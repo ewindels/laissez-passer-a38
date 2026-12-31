@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -130,7 +129,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Anciens combattants, mémoire et liens avec la Nation
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la Nation Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -162,7 +160,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Anciens combattants, mémoire et liens avec la Nation Récapitulation des crédits et des emplois Mission 9 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -196,7 +193,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la Nation Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -226,7 +222,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Anciens combattants, mémoire et liens avec la Nation Récapitulation des crédits et des emplois Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -276,7 +271,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 169 : Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -299,7 +293,6 @@ L’exécution 2022 a été marquée par une mesure nouvelle historique en faveu
 Parallèlement à ces mesures nouvelles, le dispositif de solidarité en faveur des enfants de supplétifs mis en place en 2019 a enregistré un nombre de demandes supérieur aux prévisions pour l’année 2022. Cela s’explique par la conjonction de l’approche de la date de forclusion (31 décembre 2022) et par l’effet d’entraînement du droit à réparation. Afin de permettre à l’ONAC-VG de répondre à ces demandes, une subvention complémentaire de 15,8  M€ a été versée à cet établissement. Le nombre de dossiers ayant fait l’objet d’une décision favorable s’est élevé à 2  394 pour un montant moyen d’aide s’élevant à 4 670 €. Les derniers dossiers en cours d’instruction seront payés en 2023.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Bilan stratégique liens avec la Nation Programme n° 169 15 -->
 
 Sur le plan de la politique en faveur de la jeunesse, le plan ambition armée jeunesse est monté en puissance au cours de l’année 2022 renforçant ainsi des dispositifs comme les classes défense ou les cordées de la réussite. En parallèle, et après un déroulé en format adapté d’une demi-journée du 1er janvier au 31 août 2022, la journée défense citoyenneté (JDC) a repris en présentiel au 1er septembre 2022. 762 785 jeunes ont été reçus en JDC au cours de l’année.
 
@@ -342,7 +335,6 @@ Enfin, la politique de modernisation des opérateurs s’est poursuivie et les m
 ##### INDICATEUR 6.1 : Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -398,7 +390,6 @@ Explications sur la construction de l’indicateur : en fin de JDC, il est dema
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 17 -->
 
 Commentaires techniques
 
@@ -457,7 +448,6 @@ Numérateur : Nombre de jeunes filles ou de jeunes garçons intéressés par au
 Dénominateur : Nombre de jeunes filles et garçons reçus en JDC
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les modalités de calcul de l’intérêt des jeunes garçons et des jeunes filles pour les métiers de la défense sont amenées à évoluer. Cette évolution, prise en compte dans le PAP 2023, sera déclinée dans le rapport annuel 2023.
 
@@ -496,7 +486,6 @@ En 2022, le coût moyen de la JDC par participant est inférieur à la cible en 
 En 2022, tous les postes de dépenses sont revenus à un niveau de consommation comparable à une année courante, à l’exception des économies réalisées sur l’alimentation des jeunes en raison de la JDC adaptée sur une demi-journée jusqu’au 31 août 2022. Par ailleurs, des actions volontaristes ont été menées sur l’ensemble du territoire pour générer des économies : ainsi, la passation de conventions avec les sociétés ou les régies locales de transport a permis de réduire le coût global du transport par jeune.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 19 -->
 
 ##### INDICATEUR 1.3 « Intérêt des jeunes pour les métiers de la défense »
 
@@ -541,7 +530,6 @@ Le délai de traitement d’un dossier correspond à la période se situant entr
 Les instances 2021-2022 ont été traitées en 230 jours en moyenne, en conformité avec la prévision initiale annoncée au PAP 2022. L’atteinte de cette cible ambitieuse a notamment été rendue possible par le traitement d’un flux en hausse de demandes de révision au taux du grade, aux délais d’instruction réduits.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le déploiement du portail PMI s’est poursuivi en 2022, contribuant à simplifier les démarches en matière de constitution des dossiers. Ainsi, depuis le 1er novembre 2022, les services de l’ONAC-VG ont accès au portail PMI. Cette solution permet aux militaires rayés des contrôles (RDC), aux anciens combattants et aux victimes civiles de guerre de déposer et suivre leurs demandes de PMI dans les services départementaux de l’ONAC-VG.
 
@@ -586,7 +574,6 @@ Source des données  : Système automatisé de gestion et d’information – S
 Mode de calcul : [Nombre de volontaires stagiaires VS insérés entre la signature du primo contrat et jusqu’à 6 mois après leur fin de contrat] / [(nombre de VS RDC (hors dénonciation ou résiliation de contrat sans insertion) + VS insérés avant le terme prévu de leur contrat)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 21 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -629,7 +616,6 @@ Le dénominateur représente le nombre d’agents de catégorie B (encadrants de
 La cible initiale fixée au PAP 2022 (19 900 dossiers traités par agent en moyenne) a été largement dépassée : la moyenne s’établit 21 551 dossiers par agent. Ce résultat, en légère diminution par rapport à celui atteint en 2021, s’explique par un nombre de dossiers de soins, reçus et traités en 2022, relativement stable par rapport à l’année précédente (-3 % en 2022), dont la tendance s’inscrit cependant dans un contexte de baisse continue du nombre de dossiers de soins (-1,04 % en 2021) liée à la diminution des effectifs bénéficiaires potentiels, en raison de l’âge avancé de la majorité d’entre eux. Par ailleurs, ce résultat est à analyser à l’aune de la particularité de l’année 2021, qui avait vu le nombre de dossiers complexes augmenter, liée principalement à la reprise des activités de cures. Les effectifs dédiés à cette activité ont été ajustés en conséquence pour maintenir une productivité moyenne optimisée.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le levier d’action principal pour augmenter la productivité des agents demeure l’accroissement de la dématérialisation des feuilles de soins (FSE), via SESAM-Vitale, même si celui-ci est dépendant du déploiement des logiciels de facturation idoines chez les professionnels de santé et de leur bonne utilisation par ceux-ci (+6  % de feuilles de soins électroniques réglées en 2022 par rapport à 2021, mais un taux de rejet toujours très important, nécessitant un retraitement long du dossier).
 
@@ -687,7 +673,6 @@ L’indicateur est calculé pour tous types d’instances (ou demandes) confondu
 Le délai de traitement d’un dossier correspond à la période se situant entre le premier enregistrement de la demande de pension auprès de l’administration (SDP, hôpital d’instruction des armées (HIA), base de défense ou ONACVG) et l’envoi de la décision. La date de dépôt est connue puisqu’elle conditionne la date de paiement de la pension. Elle constitue en outre la date d’ouverture de l’instance.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 23 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -730,7 +715,6 @@ Dénominateur : nombre de journées réalisées au centre des pensionnaires au 
 Sources des données :  département achats finances, patientèle et systèmes d’information de l’INI.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -739,7 +723,6 @@ Le coût de la journée d’un pensionnaire de l’INI en 2022 s’établit à 4
 Elle s’explique également par la reprise des activités de consultation externes, au bénéfice des pensionnaires de l’Institution (augmentation des dépenses de personnel) et, malgré une maîtrise des dépenses de fonctionnement, un surenchérissement des prestations de restauration des pensionnaires en raison de la conjoncture économique inflationniste.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 25 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -794,7 +777,6 @@ Elle s’explique également par la reprise des activités de consultation exter
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p026-t164 pages=26 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -845,7 +827,6 @@ Elle s’explique également par la reprise des activités de consultation exter
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 27 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -895,7 +876,6 @@ Elle s’explique également par la reprise des activités de consultation exter
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p028-t164 pages=28 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -943,7 +923,6 @@ Elle s’explique également par la reprise des activités de consultation exter
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 29 -->
 
 <!-- tableau id=p029-t222 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -980,7 +959,6 @@ Elle s’explique également par la reprise des activités de consultation exter
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1025,7 +1003,6 @@ Elle s’explique également par la reprise des activités de consultation exter
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -1074,7 +1051,6 @@ Elle s’explique également par la reprise des activités de consultation exter
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1105,7 +1081,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 33 -->
 
 ## Justification au premier euro
 
@@ -1162,7 +1137,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1203,7 +1177,6 @@ Le programme 169 a fait l’objet de décrets de virement sortants d’un montan
 Le programme 169 a fait l’objet d’un décret de transfert d’un montant de 0,02 M€ à destination du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » ayant pour objet le financement de la campagne de communication relative au développement de la marque «  Choisir le service public », qui vise à renforcer l’attractivité de l’État employeur (décret n° 2022-934 du 27 juin 2022).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 37 -->
 
 ##### Décret d’avance
 
@@ -1248,7 +1221,6 @@ Un montant de 45,7 M€ AE/CP a été annulé par le décret d’avance n° 20
 En fin de gestion, une annulation à hauteur de 19,76 M€ en AE/CP a été effectuée en application de la loi de finances rectificative n° 2022-1499 du 1er décembre 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p038-t164 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1282,7 +1254,6 @@ En fin de gestion, une annulation à hauteur de 19,76 M€ en AE/CP a été eff
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 39 -->
 
 ### Justification par action
 
@@ -1318,7 +1289,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Dans le cadre des engagements pris par la ministre déléguée auprès de la ministre des armées, chargée de la mémoire et des anciens combattants, les travaux de la commission tripartite (administrations - ministère des Armées et ministère chargé du Budget - associations, parlementaire) sur l’évolution de la valeur du point de pension militaire d’invalidité (point de PMI) qui ont fait l’objet de la publication d’un rapport le 17 mars 2021 ont permis de constater que l’évolution de la valeur de l’indice du point de PMI a été moins dynamique que celle de de l’indice des prix à la consommation hors tabac (IPC-HT) depuis 2005. Prenant appui sur ce constat, il a été décidé de porter la valeur du point de PMI à 15,05 € au 1er janvier 2022, afin de compenser la différence constatée, entre 2018 et 2021, entre l’évolution de la valeur du point de PMI et l’IPCHT[1].
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 Le coût de cette mesure a été estimé à 32,8 M en PLF 2022 (18,8 M€ pour les PMI et 14 M€ pour les retraites du combattant).
 
@@ -1414,7 +1384,6 @@ Le coût moyen unitaire par personne, sur la base de l’effectif moyen de 2022 
 [^1]: [1] Article 174 de la loi de finances initiale pour 2022 (loi n° 2021-1900 du 30 décembre 2021).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 41 -->
 
 2022 808 549 719 -4,97 % 803 290 368 -5,69 % 161 865 -5,58 % 4 820
 
@@ -1525,7 +1494,6 @@ En 2022, 602,1 M€ ont été versés aux bénéficiaires par le CAS « Pensio
 (2) Source : Ministère de l’économie et des finances – Services des Retraites de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 (3) Ce ratio est obtenu en divisant les crédits consommés par l’effectif moyen de l’année.
 
@@ -1565,7 +1533,6 @@ En 2022, 602,1 M€ ont été versés aux bénéficiaires par le CAS « Pensio
 [^1]: [1] Cette méthode imposait de lier l’évolution du point de PMI à l’évolution constatée de l’indice de traitement brut – grille indiciaire (ITB-GI). Ce mécanisme, qui imposait une concordance calendaire entre l’évolution de l’ITBGI et celle du point de PMI, est caduc à compter du 1 er janvier 2023 en application du décret n° 2022-128 du 4 Février 2022 modifiant les modalités de fixation de la valeur du point de PMI, complété par le décret n° 2022-1649 du 23 décembre 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 43 -->
 
 #### SOUS-ACTION
 
@@ -1602,7 +1569,6 @@ Les bénéficiaires potentiels de soins médicaux gratuits sont des invalides de
 L’écart constaté par rapport à la prévision initiale est de +1,04 M€. Après une diminution sensible en 2020 (-15 %), dans un contexte de crise sanitaire (restrictions de circulations), la dépense a augmenté par effet de rattrapage en
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 2021 (+2,3 %), à l’encontre de la tendance structurelle à la baisse liée à la diminution des effectifs. La diminution de la dépense effective en 2022 (-9 %) est similaire à celle de 2019, sans accélération. La diminution de la population a dû être compensée par des soins plus nombreux et/ou coûteux au bénéfice d’une population moins nombreuse mais plus âgée.
 
@@ -1651,7 +1617,6 @@ Pour l’appareillage également, les dépenses d’intervention sont partagées
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 45 -->
 
 ###### 3. Les dépenses liées aux frais d’expertises médicales des pensions militaires d’invalidité :
 
@@ -1690,7 +1655,6 @@ Les réductions accordées par la SNCF représentent 50 % ou 75 % des tarifs d
 Dans un souci de simplification, en lien avec la SNCF (fournisseur) et les services de l’ONACVG (producteur des statistiques de titulaires de la carte d’invalidité), il a été convenu de mettre un terme à la procédure de la provision à compter de la gestion 2021. Ainsi, la facture honorée lors de la gestion 2022 (remboursement des réductions de tarifs accordées en 2021) n’a pas porté de provision à déduire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 Une provision au titre de l’année 2022 avait été intégrée dans la prévision 2022. Elle n’a donc pas été utilisée. Hors effet provision, la dépense réelle (perte de recette occasionnée par l’opérateur ferroviaire du fait de l’application du tarif spécifique aux porteurs d’une carte d’invalidité) est stable, de 0,72  M€ en 2020 (facturé en 2021) à 0,76 M€ en 2021 (facturé en 2022).
 
@@ -1739,7 +1703,6 @@ La sous-action 23 a vocation à financer la section « Invalides de guerre » 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 47 -->
 
 Pour 2022, la dépense constatée s’élève à 69,1 M€. Ce montant facturé par l’URSSAF – caisse nationale comprend la déduction du trop versé au titre de 2021 de 7,4 M€ (la contribution de l’État au régime en 2021 étant inférieure au coût final) et la contribution 2021 basée sur le coût des actes supportés par le régime en 2021 (76,5 M€).
 
@@ -1841,7 +1804,6 @@ au 31 décembre N-1
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : SUIVI DES FONDS DE CONCOURS ET ADP
@@ -1889,7 +1851,6 @@ Le programme 169 dispose d’une attribution de produits au titre du « rembour
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 49 -->
 
 #### SOUS-ACTION
 
@@ -1934,7 +1895,6 @@ ACT Majoration des rentes
 [^289]: 289 20 3 Nb bénéficiaires
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p050-t114 pages=50 -->
 |  | mutualiste s |  |  |  |  |  |  |  |  |
@@ -1983,7 +1943,6 @@ Cette sous-action retrace les subventions de fonctionnement versées à des asso
 [^2]: [2] Arrêté du 18 décembre 2019 portant majoration de certaines rentes viagères.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 51 -->
 
 <!-- tableau id=p051-t140 pages=51 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -2045,7 +2004,6 @@ Les crédits d’action sociale financent :
 - les divers dispositifs d’aides individuelles assurés par l’ONACVG à travers ses services départementaux et ses services de Polynésie française, de Nouvelle-Calédonie, d’Algérie et du Maroc ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 - la reconversion et la rééducation professionnelle des pensionnés au titre du code des pensions militaires d’invalidité et des victimes de guerre (CPMIVG), en particulier des militaires blessés en opération ;
 
@@ -2109,7 +2067,6 @@ L’ONACVG perçoit une subvention pour charges de service public (SCSP) pour co
 [^1]: [1] Les chèques service sont des aides de secours de faibles montants et ne sont pas comptabilisés par ressortissants. Ces chèques sont achetés par l’ONaC sur un marché et mis à disposition des services départementaux afin de répondre à des aides d’urgence hors commission action sociale.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 53 -->
 
 <!-- tableau id=p053-t140 pages=53 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -2163,7 +2120,6 @@ e
 OB Subventions de 1 Opérate 13 395 00
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p054-t114 pages=54 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2211,7 +2167,6 @@ La subvention a été versée intégralement.
 [^1]: [1] Point d’indice servant à calculer le traitement brut des fonctionnaires, magistrats, militaires et de certains agents contractuels
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 55 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -2258,7 +2213,6 @@ Nb bénéficiaire
 s
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 |  | Droit à |  |  |  |  |  |  |  |  |  | Nb |
@@ -2295,7 +2249,6 @@ Concernant le droit à réparation, la commission chargée de statuer sur les de
 [^2]: [2] Le différentiel de 1 M€ est également versé à l’ONaC au titre des autres dispositifs destinés aux rapatriés (bourses, aides aux conjoints survivants…).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 57 -->
 
 <!-- tableau id=p057-t161 pages=57 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Liens armées-jeunesse
@@ -2327,7 +2280,6 @@ Cette OS regroupe également la coordination de l’ensemble des dispositifs en 
 Sous enveloppe, l’UO JDC finance aussi les dépenses afférentes à la journée défense et mémoire nationales (JDM) dans le cadre de l’expérimentation du SNU. Ces dépenses ne concernent quasi exclusivement que les frais de déplacement et de formation des encadrants JDM.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p058-t142 pages=58 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -2370,7 +2322,6 @@ Cette OB regroupe les dépenses de transport et d’alimentation des jeunes soit
 L’écart entre la consommation et la prévision s’élève à -4,30 M€ en AE et -5,38 M€ en CP et s’explique principalement par une sous consommation sur l’activité alimentation (-4 M€ en AE et -4,85 M€ en CP). En effet, le PLF 2022 a été construit sur l’hypothèse d’une reprise des JDC en présentiel dès le 1 er janvier 2022 or, suite à une décision ministérielle, les jeunes convoqués du 1er janvier au 31 août 2022 n’ont pas bénéficié de prestation d’alimentation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 59 -->
 
 Concernant le transport des jeunes dont le montant est moins important que prévu pour les mêmes raisons, l’écart s’élève à -0.30 M€ en AE et -0,53 M€ en CP.
 
@@ -2407,7 +2358,6 @@ Les prévisions LFI de ressources FdC ne prennent en compte que ceux dont le rat
 19,5 M€ de FdC ont été rattachés en 2022 :
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 - 2,18 M€ ont été perçus au titre du FdC 1-2-00583 recouvrant les subventions versées par les régions Nouvelle-Aquitaine et Grand Est au titre du financement des formations professionnelles et, minoritairement, divers produits de la taxe d’apprentissage ; la baisse du recrutement a engendré une consommation de ces fonds moindre qu’escomptée.
 
@@ -2462,7 +2412,6 @@ Cette OB a vocation à transcrire l’utilisation du FdC FSE. Les écarts positi
 [^4]: [4] Dont 32 JDM en février, 124 en juin et 127 en juillet.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 61 -->
 
 <!-- tableau id=p061-t136 pages=61 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS TITRE 2
@@ -2510,7 +2459,6 @@ Cette OB a vocation à transcrire l’utilisation du FdC FSE. Les écarts positi
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -2552,7 +2500,6 @@ L’écart entre les crédits LFI et l’exécution est de -0,39 M€ (AE=CP) e
 Par ailleurs, la DMCA a soutenu le fonctionnement global de 18 fondations et associations qui apportent un soutien aux victimes du terrorisme, organisent des événements, mènent des recherches historiques ou encore assurent le ravivage quotidien de la Flamme sous l’Arc de Triomphe.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 63 -->
 
 - La subvention de 0,35 M€ versée à l’ONACVG a financé les subventions aux projets mémoriels locaux d’associations ou de collectivités locales (150 k€), les contributions au concours national de la Résistance et de la Déportation (75 k€), les actions mémorielles centrales de l’Office (10 k€) et les actions menées par les services départementaux (115 k€).
 
@@ -2592,7 +2539,6 @@ En outre, 0,8 M€ sont consacrés aux financement de projets mémoriels porté
 Pour les hauts lieux de mémoire, en 2022, la restauration des sept ossuaires de la nécropole de Notre-Dame de Lorette (Pas-de-Calais) a été finalisée, ainsi que la réfection du parking sud du site mémoriel. D’autres opérations ont également été finalisées en 2022 : le réaménagement du mémorial de la guerre d’Algérie et des combats du Maroc et de la Tunisie (Paris) – qui a été inauguré lors de la Journée nationale du 19 mars, date du 60e anniversaire de la fin de la guerre d’Algérie – ainsi que la restauration de la chambre à gaz de l’ancien camp du Struthof (Bas-Rhin).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 Concernant les nécropoles en France, ont été achevés les travaux de création d’un ossuaire à Pierrepont (Meurthe-et-Moselle) afin d’accueillir les dépouilles des 400 soldats retrouvés à Spincourt (Meuse). Les travaux de restauration du mémorial de la nécropole nationale de Chasseneuil-sur-Bonnieure (Charente), de la réfection du monument ossuaire de Navarin (Marne) ainsi que des chapelles situées dans les nécropoles de Riche et de Metz Chambière (Moselle) et celle de Sillery (Marne) ont été engagés tout comme la rénovation de la chapelle de la nécropole de Vitry le François (51). Au sein des nécropoles de nombreuses opérations ont été menées dans la cadre de la mise en œuvre de la charte paysagère (Dunkerque-59, Plaine-67, Haubourdin-59, Noyer-Saint-Martin-60…) et afin de restaurer des ossuaires ou des petits bâtis architecturaux (Vauquois-55, Plaine-67, Braine-02, Belfort-90, Navarin-51…).
 
@@ -2629,10 +2575,8 @@ En Algérie, la restauration du cimetière de Saint-Eugène Bologhine a été r�
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 65 -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 [^1]: [1] En 2022, les thématiques retenues par la DMCA sont le 80 eme anniversaire de 1942 dont la rafle du Vel d’Hiv, le 60eme anniversaire de la guerre d’Algérie, les opérations extérieures au Liban à partir de 1982 et le 30 eme anniversaire du début de l’engagement de la France dans la FORPRONU en ex-Yougoslavie. Enfin, à ces thèmes s’ajoute la possibilité de présenter un projet en lien avec la politique de mémoire des conflits contemporains auxquels la France a participé depuis 1870.
 
@@ -2641,7 +2585,6 @@ En Algérie, la restauration du cimetière de Saint-Eugène Bologhine a été r�
 [^3]: [3] Hormis pour le parc confié à l’ONACVG pour lequel le financement de l’entretien est intégrée à la SCSP versé à l’établissement public.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 65 -->
 
 <!-- tableau id=p065-t194 pages=65 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS TITRE 2
@@ -2682,7 +2625,6 @@ Le montant de l’indemnité annuelle due par le Gouvernement belge aux autorit�
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2724,7 +2666,6 @@ Le montant de l’indemnité annuelle due par le Gouvernement belge aux autorit�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 67 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2774,7 +2715,6 @@ Un 16e ETP a été obtenu par le CNCCL en PLF 2022, qui dispose également touj
 Le schéma d’emplois de l’INI (-1 ETP) a été respecté.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -2803,7 +2743,6 @@ Les subventions en provenance de l’État augmentent respectivement de 0,41 M�
 Dans la continuité des efforts engagés précédemment, l’Institution maintient, comme lors exercices précédent, un bénéfice sur résultat patrimonial à hauteur de 0,22 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 69 -->
 
 Le solde budgétaire, hors opérations liées au SDI et aux autres opérations fléchées, est excédentaire de 0,92 M€
 
@@ -2833,7 +2772,6 @@ S’agissant de la SCSP, cette dernière a été abondée de 410 k€ pour pren
 Enfin, l’INI a bénéficié des levées totales de réserve de précaution relatives aux opérations de fonctionnement et d’investissement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -2887,7 +2825,6 @@ Hors opérations fléchées le résultat patrimonial reste bénéficiaire de 0,1
 - Les produits correspondent à l’ensemble des opérations budgétaires et non budgétaires qui s’inscrivent dans les écritures comptables après leurs prises en charge.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 71 -->
 
 Les éléments majeurs non budgétaires sont :
 
@@ -2951,7 +2888,6 @@ Le tableau de trésorerie est construit selon les échéances calendaires des ve
 Les dotations accumulées sur plusieurs exercices ont permis les décaissements relatifs aux opérations du Schéma Directeur de l’Infrastructure pour 9,07 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLR 2022 -->
 
 ##### Ministère de la Santé :
 
@@ -3012,7 +2948,6 @@ Au 31 décembre 2022, le niveau de trésorerie final s’élève à 40,62 M€ 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 73 -->
 
 <!-- tableau id=p073-t141 pages=73 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3074,7 +3009,6 @@ Au 31 décembre 2022, le niveau de trésorerie final s’élève à 40,62 M€ 
 Le solde budgétaire est en nette amélioration par rapport à la prévision du budget initial en raison du décalage calendaire de la tranche optionnelle des travaux d’infrastructure de l’établissement.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p074-t136 pages=74 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3106,7 +3040,6 @@ Sur le volet solidarité, les dépenses du fonds de solidarité au profit des en
 Cette année est aussi la première de la mise en application du dispositif de loi portant reconnaissance de la nation et réparation des préjudices subis par les harkis. En 2022 la dotation est de 45,94 M€, la première commission d’attribution d’indemnisations s’est réunie en juin et la dépense totale (crédits de paiement) sur l’année s’élève à 33,7 M€ (environ 6 M€ d’indemnisations ont été octroyées et engagées à la suite de la dernière commission de décembre et feront l’objet d’un paiement en 2023). Sur la ressource 45,94 M€, 0,3 M€ ont été portés, en imputation budgétaire, sur la SCSP versée à l’Office, au titre du financement du fonctionnement de la commission.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 75 -->
 
 <!-- tableau id=p075-t149 pages=75 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3161,7 +3094,6 @@ En outre, les actions 3 et 7 ont bénéficié de :
 - diverses subventions en provenance de collectivités territoriales et de l’Agence de Services et de Paiement pour les contrats aidés (ASP).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3211,7 +3143,6 @@ L’établissement dégage en 2022 un résultat positif de +24,61 M€, ainsi q
 Le fonds de roulement augmente de 25,14 M€ entre les exercices 2021 et 2022 et est porté à 47,27 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 77 -->
 
 <!-- tableau id=p077-t141 pages=77 -->
 - **Titre** : TRÉSORERIE
@@ -3263,7 +3194,6 @@ Le niveau final de trésorerie de l’ONACVG s’élève à 60,18 M€ en 2022,
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p078-t141 pages=78 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3327,7 +3257,6 @@ Le niveau final de trésorerie de l’ONACVG s’élève à 60,18 M€ en 2022,
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 79 -->
 
 L’excédent de l’établissement constaté en réalisation (au lieu d’un déficit prévu en LFI) s’explique essentiellement par le décalage de paiements prévus en 2022 vers la gestion 2023, en raison de difficultés informatiques survenues au mois de décembre, ainsi que par l’abondement de ressources supplémentaires intervenu en fin d’année pour anticiper le solde de dépenses à couvrir en 2023 au titre du dispositif de solidarité pour les enfants de Harkis.
 
@@ -3370,7 +3299,6 @@ Les résultats 2022 s’inscrivent très largement dans la continuité de l’ac
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLR 2022 -->
 
 La SCSP a été versée à hauteur de la LFI, la réserve de précaution ayant été levée.
 
@@ -3426,7 +3354,6 @@ La capacité d’auto-financement est de 763 290 €.
 Le niveau final du fonds de roulement atteint 2 481 322 €.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 81 -->
 
 <!-- tableau id=p081-t164 pages=81 -->
 - **Titre** : TRÉSORERIE
@@ -3478,7 +3405,6 @@ Le niveau final de la trésorerie de l’Ordre de la Libération-Conseil nationa
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p082-t141 pages=82 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3540,7 +3466,6 @@ L’exécution des dépenses de fonctionnement courant atteint 1 063 418 € 
 L’exécution des dépenses d’investissement atteint 285 845 € (97,5 % des CP consommés après BR2). Elle est supérieure à celle de la gestion 2021 (+48 %, soit +138 043 €).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 83 -->
 
 En effet, compte tenu de recettes supplémentaires en fonctionnement et en investissement, qui ont fait l’objet des BR1 et BR2, certaines dépenses ont été revues à la hausse et de nouveaux projets ont été initiés.
 
@@ -3582,7 +3507,6 @@ L’effectif sous plafond réalisé de l’Ordre de la Libération est conforme 
 # PROGRAMME 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3609,7 +3533,6 @@ Aux termes des trois décrets mis en œuvre au sein du programme, les décisions
 ##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de Objectifs et indicateurs de performance barbarie pendant la seconde guerre mondiale Programme n° 158 87 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3655,7 +3578,6 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 Il est rappelé que le délai moyen constaté en 2007, avant que le programme n’ait été doté d’indicateurs de performance, était de 5,4 mois pour les résidents français et de 6 mois pour les non-résidents. Depuis, les résultats de performance se sont améliorés grâce à la rationalisation des procédures de traitement des dossiers mise en œuvre par chacun des acteurs du dispositif d’indemnisation des victimes de spoliations, conduisant à une diminution du délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations et à une amélioration des indicateurs de performance sur l’exercice 2022 avec des délais moyens inférieurs à la cible.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p088-t184 pages=88 -->
 - **Titre** : Sur les exercices de 2020 à 2022, 146 recommandations en moyenne ont été traitées, correspondant à une moyenne de 319 bénéficiaires indemnisés annuellement sur la période.
@@ -3672,7 +3594,6 @@ Si le volume des dossiers traités est stable avec une hausse de 26 % en 2022, 
 Par ailleurs, la pandémie a impacté le travail d’instruction de la CIVS, conduisant à un report de certains dossiers en 2022.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de Présentation des crédits et des dépenses fiscales barbarie pendant la seconde guerre mondiale Programme n° 158 89 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3711,7 +3632,6 @@ Par ailleurs, la pandémie a impacté le travail d’instruction de la CIVS, con
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3762,7 +3682,6 @@ Par ailleurs, la pandémie a impacté le travail d’instruction de la CIVS, con
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de Présentation des crédits et des dépenses fiscales barbarie pendant la seconde guerre mondiale Programme n° 158 91 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3803,7 +3722,6 @@ Par ailleurs, la pandémie a impacté le travail d’instruction de la CIVS, con
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3830,7 +3748,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 93 -->
 
 ## Justification au premier euro
 
@@ -3871,7 +3788,6 @@ Les crédits proposés en PLF n’ont pas fait l’objet d’amendement lors du 
 La loi de finances initiale pour 2022 n’a introduit aucune modification de la maquette du programme 158 par rapport à l’exercice 2021.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3919,7 +3835,6 @@ Aucune mesure de fongibilité asymétrique n’a été opérée en 2022.
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 95 -->
 
 <!-- tableau id=p095-t127 pages=95 -->
 - **Unité** : (en ETPT)
@@ -3973,7 +3888,6 @@ Le schéma d’emplois exécuté est de +1 ETP, un agent parti en 2021 n’ayan
 Les emplois affectés à l’étranger correspondent aux agents de l’antenne de Berlin.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p096-t136 pages=96 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4020,7 +3934,6 @@ Pour un montant voté en LFI 2022 de 1,4 M€ dont 0,3 M€ de contribution au
 Aucun versement d’allocation de retour à l’emploi (ARE) n’a été réalisé en 2022.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 97 -->
 
 <!-- tableau id=p097-t149 pages=97 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4074,7 +3987,6 @@ Les principaux facteurs d’évolution de ce socle ont été les suivants :
 - le montant des autres variations des dépenses de personnels (-27 872 €) correspond à la variation des prestations sociales, et d’autres facteurs liées principalement aux dépenses HPSOP.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4098,7 +4010,6 @@ Aucune mesure catégorielle n’a été opérée en 2022.
 Les dépenses d’action sociale des agents du programme 158 sont prises en charge par le programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement ». Elles sont documentées à ce titre dans le rapport annuel de performance de ce programme.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 99 -->
 
 <!-- tableau id=p099-t164 pages=99 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4132,7 +4043,6 @@ Les dépenses d’action sociale des agents du programme 158 sont prises en char
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2022 -->
 
 En 2022, la consommation de CP hors titre 2 du programme 158 s’est élevée à 83,45 M€ et se décompose comme suit :
 
@@ -4143,7 +4053,6 @@ En 2022, la consommation de CP hors titre 2 du programme 158 s’est élevée à
 L’ensemble des restes à payer au 31 décembre 2022 devrait être couvert en 2023.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 101 -->
 
 ### Justification par action
 
@@ -4185,7 +4094,6 @@ Ces dépenses correspondent :
 - aux frais de gestion versés à l’Office national des anciens combattants et des victimes de guerre (ONACVG) au titre du traitement des dossiers d’indemnisation des orphelins de victimes de persécutions antisémites, qui se sont élevés à 57 334 € en AE et en CP.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4224,7 +4132,6 @@ Toutefois :
 - il est difficile de déterminer la date à laquelle les recommandations de la CIVS vont être présentées à la Première ministre, notamment celles concernant des patrimoines importants à fort enjeux financiers.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 103 -->
 
 ##### Action 01, sous-action 2 : indemnisation des orphelins dont les parents ont été victimes des persécutions antisémites (Décret n° 2000-657 du 13 juillet 2000)
 
@@ -4256,7 +4163,6 @@ La consommation en 2022 est inférieure de 3,7 M€ en AE et en CP à la dotati
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p104-t152 pages=104 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4301,7 +4207,6 @@ La consommation en 2022 est inférieure de 3,2 M€ en AE et CP à la dotation 
 - la prévision s’effectue également à partir de tables de mortalité statistiques, dont la fiabilité est par définition relative.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 105 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

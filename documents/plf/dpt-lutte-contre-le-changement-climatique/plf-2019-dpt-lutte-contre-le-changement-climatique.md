@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Lutte contre le changement climatique
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### LUTTE CONTRE LE CHANGEMENT CLIMATIQUE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Lutte contre le changement climatique DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -130,7 +127,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 de soins Directeur général de la santé
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique LA POLITIQUE TRANSVERSALE DPT 9 -->
 
 <!-- sommaire -->
 - Numéro et intitulé du programme Responsable Mission (cf. page) 206 – Sécurité et qualité sanitaires de Patrick DEHAUMONT Agriculture, alimentation, forêt et affaires — p. 97
@@ -159,7 +155,6 @@ de soins Directeur général de la santé
 demande d’électricité, de production Directeur général de l'énergie et du climat pour l'électrification rurale d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -186,7 +181,6 @@ Le changement climatique étant une problématique globale, la France considère
 - Le règlement sur l'utilisation des gaz fluorés adopté en 2014 doit permettre une diminution drastique de la contribution des HFC aux émissions de gaz à effet de serre de l'Union Européenne.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 11 -->
 
 Le Conseil européen des 23 et 24 octobre 2014 a fixé le cadre d'action de l'Union européenne à l'horizon 2030. Il a approuvé un objectif contraignant de réduction de 40 % des émissions de gaz à effet de serre entre 1990 et 2030, un objectif d'au moins 27 % d'énergies renouvelables dans la consommation énergétique finale de l'UE, et une amélioration d'au moins 27 % de l'efficacité énergétique en 2030 par rapport aux scenarii de consommation future d'énergie. Ces deux derniers objectifs ont été rehaussés en 2018 à hauteur respectivement de 32.5 % et 32 %. Les dispositions d'ores et déjà en vigueur, notamment au titre de la mise en œuvre du cadre énergie climat 2020 contribuent à la politique d'atténuation des émissions de gaz à effet de serre de la France :
 
@@ -205,7 +199,6 @@ Le Conseil européen des 23 et 24 octobre 2014 a fixé le cadre d'action de l'Un
 La loi relative à la transition énergétique pour la croissance verte fixe les objectifs, trace le cadre et met en place des outils nécessaires à la construction par tous – citoyens, entreprises, territoires, pouvoirs publics – d’un nouveau modèle énergétique français plus diversifié, plus équilibré, plus sûr et plus participatif. Elle confirme la volonté d’exemplarité de la France en la matière puisqu’elle introduit un objectif domestique de réduction de 40 % de ses émissions par rapport à 1990 à l’horizon 2030, soit une baisse relative aussi importante que celle de l’UE dans son ensemble alors même que la France compte d’ores et déjà parmi les pays industrialisés et les pays du G20 les moins émetteurs de gaz à effet de serre, tant en termes d’émissions par habitant que d’émissions par unité de PIB. La loi doit permettre de valoriser pleinement les deux gisements majeurs d’innovations, de performances économiques, d’emplois et de qualité de vie que sont les économies d’énergies – de la rénovation des bâtiments et des logements aux transports propres et à l’économie circulaire – et le développement des énergies renouvelables (éoliennes, solaires, géothermiques, hydrauliques, marines, issues de la biomasse) pour lesquelles la France est richement dotée par la diversité de sa géographie terrestre et l’étendue de son domaine maritime, dans l’Hexagone et dans les Outre-mer. L’atteinte des objectifs que la France s’est fixée en matière de lutte contre le changement climatique nécessitera la mobilisation de tous les secteurs économiques. En plus des politiques dédiées (comme la directive sur le système communautaire d’échange des quotas d’émissions SCEQE), il est nécessaire d’intégrer les enjeux climatiques dans l’ensemble des politiques sectorielles. En particulier, la réduction des émissions non soumises au système communautaire de quotas nécessitera un effort continu puisque la baisse a été de l’ordre de 11 % entre 2005 et 2015 (si on s’affranchit de l’effet de la variabilité climatique), et que l’objectif est de parvenir à 14 % d’ici 2020 et d’infléchir encore beaucoup plus significativement ces émissions d’ici 2030. Il s’agit notamment d’atteindre les objectifs sectoriels suivants :
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - La maîtrise de la demande en énergie dans le bâtiment au travers d’un programme de ruptures technologiques dans le bâtiment neuf et un vaste chantier de rénovation énergétique dans l’existant.
 
@@ -226,7 +219,6 @@ Afin de renforcer les moyens mis en œuvre pour atteindre les objectifs de long 
 Cette stratégie est porteuse notamment des deux grandes ambitions suivantes : placer au cœur des décisions économiques l’objectif de réduction de l’empreinte carbone et réorienter les investissements en faveur de la transition énergétique. La mise en œuvre de ses orientations et recommandations doit permettre des économies d’énergie dans tous les secteurs, le développement des énergies renouvelables, un virage vers la bio-économie (valorisation du bois et des résidus agricoles) et une amplification de l’économie circulaire (éco-conception, réemploi et recyclage). Elle renforcera également la prise en compte des impacts de long terme dans la hiérarchisation des mesures mises en œuvre.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 13 -->
 
 En effet, en raison de la longévité et du rôle central des infrastructures dans l’activité économique, les grands choix d'investissement (bâti, transport, production d'électricité,...) engagent structurellement la société sur des voies de développement à long terme. Ainsi, alors que les ressources publiques et privées sont limitées, ces choix d’investissement ont un coût d’opportunité en termes d'émissions « induites » dans le futur.
 
@@ -241,7 +233,6 @@ En termes d'investissements publics, les priorités portent donc principalement 
 À plus long terme encore, les financements de la recherche et du développement sont déterminants. Ainsi, le soutien à l'émergence des filières vertes constitue un levier essentiel pour répondre au défi de la transition énergétique. Il s’agit de répondre au changement climatique, par la maîtrise de la consommation d'énergie et la généralisation de nouveaux modes de vie et modes de production peu émetteurs, économes en ressources naturelles, dans tous les secteurs (énergie, industrie, bâtiment, transport, agriculture et forêt). Un nouveau modèle de croissance est en jeu, créateur de richesses et d’emplois.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### DES RÉSULTATS RÉCENTS DÉCEVANTS QUI NÉCESSITENT DE RENFORCER L’ACTION
 
@@ -286,7 +277,6 @@ Le ministère de la transition écologique et solidaire a pour ambition de répo
 [^2]: 2 Les données corrigées du climat ne sont pas encore disponibles à la date de publication de ce document
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 15 -->
 
 Parlement et a comme mission la collecte et la diffusion d’information sur le réchauffement, les phénomènes climatiques extrêmes, la mise en œuvre de la politique nationale d’adaptation au changement climatique et la liaison avec le GIEC.
 
@@ -307,7 +297,6 @@ L’entrée du programme 764 « Soutien à la transition énergétique » dans l
 Les autres principales évolutions méthodologiques récentes concernent la suppression à prévoir de plusieurs programmes et actions en 2019. Les dépenses recensées au programme 309 (« Entretien des bâtiments de l’État ») ont été transférées sur le programme 723. Les crédits du Fonds d’intervention régional de santé, répertoriés sur l’action 18 du programme 204 « Prévention, sécurité sanitaire et offre de soins » ont été transférés à l’Assurance maladie depuis le PLF 2017 et ne sont donc plus recensés au DPT. Le programme 341, créé exclusivement pour la réception de la COP21, disparaît également de cette édition du DPT.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La répartition sectorielle des dépenses budgétaires et fiscales pour 2019 est détaillée dans les graphiques suivants :
 
@@ -378,7 +367,6 @@ La répartition sectorielle des dépenses budgétaires et fiscales pour 2019 est
 [^3]: 3 Les données pour le secteur de l’Agriculture-forêt font l’objet d’une discussion en cours pour estimer les parts climat à appliquer aux différentes actions.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 17 -->
 
 <!-- tableau id=p017-t152 pages=17 -->
 - **Titre** : L’évolution interannuelle des dépenses budgétaires4 (avec et sans CSPE) et fiscales globales contribuant à la lutte contre le changement climatique est présentée dans le tableau ci-dessous.
@@ -402,7 +390,6 @@ Environ 486 M€ des dépenses budgétaires relèvent de la recherche sur le cli
 [^4]: 4 Programme 181 exclu
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p018-t127 pages=18 -->
 | M€ | 2017 | 2018 | 2019 |
@@ -438,7 +425,6 @@ L’absence de données pour les dépenses fiscales liées au crédit d’impôt
 [^5]: 5 Le taux de TVA est de seulement 5,5 % pour les travaux qui contribuent à l’amélioration des performances énergétiques des bâtiments contre 10 % pour les autres travaux, un taux déjà réduit par rapport au taux nominal de TVA (20%) afin de répondre à des objectifs qui ne relèvent pas de la maîtrise des consommations énergétiques et des émissions de gaz à effet de serre associées.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 19 -->
 
 La politique climatique s’appuie également sur des affectations de ressources, dont une partie finance spécifiquement des actions participant à la politique d’atténuation du changement climatique, sans transiter par le budget général de l’État. Elles ne sont donc pas comptabilisées dans le tableau ci-dessus :
 
@@ -463,7 +449,6 @@ Une annexe de ce DPT présente avec plus de détails l’ensemble de ces investi
 [^6]: 6 Résultats provisoires, publication à venir en décembre 2018 pour consolider les valeurs de 2017 et les estimations de 2018.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Autre nouveauté pour l’édition 2019, I4CE complète les estimations des investissements « climat » par une remise en contexte en évaluant les ordres de grandeur des investissements dits « gris » et « bruns » qui n’ont respectivement pas d’impact ou un impact négatif sur le climat.
 
@@ -506,7 +491,6 @@ Améliorer la connaissance des phénomènes climatiques par la recherche dans le
 Faciliter la participation des pays en développement à la lutte contre le changement climatique
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 21 -->
 
 ### RÉDUIRE LES ÉMISSIONS DE GAZ À EFFET DE SERRE
 
@@ -537,7 +521,6 @@ Programme 174 : Énergie, climat et après-mines
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -571,7 +554,6 @@ Pour les émissions « Réalisation 2017 », ce sont les chiffres de l’inventa
 Selon l’estimation provisoire disponible en juillet 2018, les émissions par habitant constatées en 2017 sont plus élevées que celle constatées en 2016 de 1,3 %. En 2015 et 2016, les émissions nationales avaient déjà dépassé les budgets annuels indicatifs prévus par la SNBC. Compte-tenu de ces dépassements, la France ne sera pas en mesure de respecter le premier budget-carbone 2015-2018. Ce dépassement s’explique pour une part minoritaire, pour les années 2015 à 2017, par des facteurs conjoncturels défavorables, dont les deux principaux sont le prix bas des énergies et, pour les années 2016 et 2017, l’indisponibilité d’une partie du parc de production électrique nucléaire. Ces effets sont respectivement estimés à 5 Mt CO2eq et 6 Mt CO2eq pour 2017, soit 13 Mt expliquées par la conjoncture, témoignant notamment d’un découplage encore imparfait entre croissance économique et émissions de gaz à effet de serre. Le dépassement semble d’ordre structurel pour environ 20 Mt CO2eq.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 23 -->
 
 Ces écarts d’ordre structurel s’expliquent par des résultats nettement moins bons que prévu dans les secteurs des transports et du bâtiment (environ + 10 Mt CO2eq par an pour chacun de ces secteurs) ainsi que de l’agriculture (environ + 3 Mt CO2eq par an). Ces mauvais résultats sont en partie compensés par des résultats meilleurs que les cibles de la SNBC dans le secteur de la production d’énergie malgré l’indisponibilité d’une partie du parc nucléaire. Outre le faible prix des énergies déjà mentionné, la stagnation des émissions dans le secteur des transports s’explique notamment par la faible amélioration des performances des véhicules neufs et les résultats moins bons qu’espérés pour le report modal dans le secteur des marchandises.
 
@@ -588,7 +570,6 @@ Le secteur résidentiel-tertiaire est le secteur économique le plus consommateu
 L’ensemble des émissions directement associées à la consommation d’énergie dans les bâtiments durant leur phase d’usage sont aussi à mettre en perspective avec les émissions associées à leur construction et destruction, qui vont dorénavant compter pour une part très significative des émissions des bâtiments nouvellement construits, compte tenu du renforcement important de la réglementation thermique. La LTECV prévoit qu’il en soit tenu compte dans la prochaine réglementation environnementale des bâtiments à l’horizon 2018. Une expérimentation (« E+C- » pour bâtiments à énergie positive et réduction carbone) a été lancée en 2016 pour accompagner les bâtiments à faible empreinte carbone sur tout leur cycle de vie, en préparation de la future réglementation pour les bâtiments neufs à l’horizon 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La limitation de l'étalement urbain contribue également à la réduction des émissions de gaz à effet de serre, à la fois parce que les consommations d’énergie pour répondre aux besoins de chauffage peuvent être moindres en habitat dense et par une maîtrise des émissions dans le secteur des transports, par une réduction de la distance moyenne parcourue par personne et par jour pour les déplacements contraints, et parce que des villes plus denses peuvent permettre de mieux maîtriser l’artificialisation des terres, qui induit un déstockage de carbone des sols et contraint la production de biens bio-sourcés.
 
@@ -632,7 +613,6 @@ Source des données : Centre d’études et de recherches économiques sur l’�
 La loi n° 2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement (dite Grenelle I) fixe des objectifs à l'horizon 2020 de diminution de la consommation d'énergie du parc de bâtiments à hauteur de 38 %. La cible 2018 en est déduite par interpolation. Cette cible s'inscrit dans le prolongement de celle définie en 2012. Une diminution de la consommation énergétique en matière de chauffage est observée depuis 2013, et est en partie liée aux effets de la mise en œuvre de la réglementation thermique et aux actions de rénovation du parc existant. Pour l'année 2020, la prévision de diminution de la consommation énergétique est nettement plus sensible du fait du rythme de croisière qui sera alors atteint par la mise en œuvre de la RT 2012 ainsi que par les actions menées sur le parc existant grâce à des incitations diverses, en application de la loi TECV : renforcement des plateformes territoriales de la rénovation énergétiques, dispositif « travaux embarqués », individualisation des frais de chauffage, construction de bâtiments exemplaires sous maîtrise d’ouvrage publique, déploiement progressif des passeports de la rénovation énergétique, préparation de la future réglementation environnementale.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 25 -->
 
 ### OBJECTIF N° 3
 
@@ -653,7 +633,6 @@ L’obtention de réductions importantes dans le secteur suppose une rationalisa
 Presque toutes les actions qui peuvent être engagées en la matière ont pour co-bénéfices de réduire les pollutions locales et les nuisances (bruit, congestion) engendrées par les transports de voyageurs et de marchandises.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -692,7 +671,6 @@ Précisions méthodologiques
 - un barème progressif de 50 € pour les véhicules émettant 117 gCO2/km à 10 500 € pour les véhicules émettant 185 gCO2/km ou plus.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -721,7 +699,6 @@ Les prévisions et la cible tiennent compte de l’effet sur les comportements d
 Si l’on adopte comme référence l’année 2012 (80,6 km/h), la vitesse moyenne des véhicules légers, tous réseaux confondus, reste globalement stable. Toutefois, cette stabilité apparente masque de fortes disparités selon les types de réseaux. On observe en effet une augmentation de 4 km/h des vitesses pratiquées par les véhicules légers sur les autoroutes limitées à 130 km/h et de 2 km/h sur le réseau limité à 110 km/h, une stabilité sur le réseau limité à 90 km/h, et une légère baisse en agglomération (de 0 à 2,5 km/h selon le type de réseau).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 5
 
@@ -762,7 +739,6 @@ Révision des données : Le rapport annuel pour l’année 2017 de la CCTN n’e
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -787,7 +763,6 @@ Le transport intérieur (en voyageurs-kilomètres) croît de 0,9 % en 2017 par r
 L’année 2017 se caractérise par une forte croissance du transport de marchandises, en particulier pour compte d’autrui. Cette croissance est tirée par le fret routier mais profite également au fret ferroviaire (augmentation pour ce dernier de 2,7 % en 2017 par rapport à 2016), le transport fluvial continuant son repli (diminution de 1,8 %) (variations en tonnes-kilomètres). S’agissant des parts modales, les modes alternatifs au transport routier ne représentent qu’une faible part du transport. La part du transport ferroviaire s’élève en 2017 à 9,6 % et celle du transport fluvial à 1,9 %. Pour les années 2018 et 2019, les prévisions s’inscrivent dans le prolongement de celles de l’année 2016, soit 9,8 % et 10,1 % pour le fret ferroviaire et 2 % et 2,1 % pour le fret fluvial. Pour autant, les cibles 2020 sont fixées respectivement à 10,4 % pour le fret ferroviaire et 2,2 % pour le fret fluvial traduisant une volonté de relance des transports non routier conjuguée à une relance de l’activité économique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDUSTRIE
 
@@ -835,7 +810,6 @@ Le développement de nouvelles énergies et l’amélioration de l’efficacité
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 31 -->
 
 Précisions méthodologiques
 
@@ -876,7 +850,6 @@ Source des données : IFPEN
 Mode de calcul : Numérateur : le chiffre d’affaires réalisé par l’IFPEN au titre de l’ensemble des redevances qu’il perçoit. Dénominateur : les charges directes retenues sont constituées par le budget total des activités de recherche et développement d’IFPEN valorisées à leur coût complet.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -922,7 +895,6 @@ Le sous indicateur 2.1.5 correspond dans la nomenclature du CEA aux segments « 
 Le sous indicateur 2.1.6 correspond dans la nomenclature aux segments « 2ème et 3ème génération, cycle actuel pour les sous segments : chimie séparative - recyclage, vitrification, caractérisation colis, amont du cycle, données nucléaires ».
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 33 -->
 
 Sous-indicateur 2.1.7 concernant le CEA dans les nouvelles technologies environnementales (NTE) :
 
@@ -968,7 +940,6 @@ Mode de calcul : Part du financement des industriels dans le domaine des nouvell
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Pour l’IFSTTAR, l’année 2016 a été marquée par des recettes contractuelles en retrait, sous l’effet mécanique de l’évolution du mode d’enregistrement des recettes encaissées avec le passage à la gestion budgétaire et comptable publique (GBCP). Depuis 2017, la progression des contrats notifiés sur les 3 années précédentes se répercutent sur les recettes sur contrats et sur subvention. Les prévisions de recettes de recherche pour 2018 et 2019 (hors projet Transpolis) s’établissent en progression par rapport aux niveaux des années antérieures, conformément à l’objectif du COP pour la période 2017-2021 d’augmentation des ressources propres par ETP (cible du COP : 21 k€/ETP). La part des contrats des partenaires économiques dans les recettes totales de l’organisme était en hausse en 2017 grâce à deux événements complémentaires :
 
@@ -987,7 +958,6 @@ Pour le CSTB, la part des contrats de recherche dans les recettes totales de rec
 Ces sous-indicateurs correspondent à trois objectifs stratégiques : apporter soutien et expertise aux industriels de la filière nucléaire, préparer le futur de la filière nucléaire et renouveler l’outil national de R&D nucléaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 35 -->
 
 Le CEA vise à répondre aux besoins des industriels pour soutenir l’exploitation du parc avec un haut niveau de sûreté et de disponibilité dans le cadre de partenariats. Il souhaite également poursuivre le développement de ses grands projets, en attirant des partenaires internationaux et au travers d’un calendrier adéquat de réalisation avec les tutelles et les industriels.
 
@@ -1016,7 +986,6 @@ Plus largement, les recommandations de la stratégie nationale bas-carbone doive
 - de développer la contribution des secteurs agricoles et forestiers à la bioéconomie (substitution de produits biosourcés à des matériaux énergivores, valorisation énergétique de produits bio-sourcés ou déchets en substitution aux combustibles fossiles,…). Cela suppose notamment une valorisation accrue de la biomasse forestière (objectif n°7).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1052,7 +1021,6 @@ Source des données : Institut national de l’information géographique et fore
 La production biologique continue d'augmenter lentement entraînant de ce fait une hausse des prélèvements. En 2017, la récolte de bois rapportée à la production biologique était de 49,6 %, elle est estimée à 48,2 % en 2018 et devrait atteindre 53 % en 2020 soit 93 Mm³ environ. Les données  prévisionnelles de l'indicateur se basent sur les objectifs fixés par le programme nationale de la forêt et du bois (PNFB), dont la finalité est de récolter 12 millions de m3 de bois supplémentaires d'ici 2026. Cet objectif correspond à une progression de la production biologique de bois de 0,54 % par an en moyenne et à un volume de prélèvements  constant durant la période de référence.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 37 -->
 
 L'objectif de + 12Mm3 de bois défini par le PNFB est tiré de l'étude ressource IGN-FCBA de 2016, dans laquelle le volume supplémentaire de bois prélevé en forêt devrait atteindre 8,8 Mm³ en volume aérien total en 2026 (volume total de l'arbre), le reste du volume soit 3,2 Mm3 provenant de la diminution des pertes d'exploitation. Pour obtenir le volume de la grume (volume bois fort tige ou volume du tronc), un coefficient de conversion de 1,34 est appliqué sur le volume de bois aérien total. Les prélèvements supplémentaires de bois entre 2017 et 2020 seront ainsi déduits de l'objectif défini pour 2026. Le volume additionnel de sciages est quant à lui fixé à 1,65 Mm³ en 2023 sur les mêmes bases définies par le programme national. Un point d'étape en 2020 permettrait de produire au total 8,7 Mm³ de bois sciés. La production totale est obtenue en ajoutant le volume de bois supplémentaire au volume de bois de sciage initial de l'année.
 
@@ -1075,7 +1043,6 @@ La politique nationale de réduction des émissions de gaz à effet de serre dan
 - l’amélioration de la valorisation vers les milieux industriels des résultats de la recherche pour un système énergétique soutenable (cf. axe Industrie) mis en œuvre notamment au travers des programmes 172 et 190 et par la mise en place d’un fonds de soutien aux démonstrateurs industriels (ADEME).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1119,7 +1086,6 @@ Mode de calcul : pour chaque filière, le mode de calcul est le suivant : montan
 Cet indicateur est issu du contrat d’objectifs entre l’État et l’ADEME dont le bilan est réalisé annuellement.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 39 -->
 
 Les aides sont calibrées pour porter la chaleur produite à partir de sources renouvelables à un coût inférieur de 5 % à la chaleur produite dans la solution de référence (gaz ou fioul). La volatilité des prix des énergies fossiles a ainsi un impact sur le montant des aides versées, et donc sur la valeur de l'indicateur.
 
@@ -1144,7 +1110,6 @@ Les émissions de méthane provenant des processus de fermentation anaérobie da
 Dans la stratégie nationale bas carbone, un objectif indicatif à l’horizon du troisième budget carbone (2024-2028) de réduction des émissions de 33 % par rapport à 2013 est retenu pour le secteur des déchets.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Afin de réduire ces émissions de gaz à effet de serre, la prévention, c’est-à-dire la limitation de la production des déchets constitue la première priorité. Le développement de l’économie circulaire y contribue également : la hiérarchie des usages prévoit en complément de privilégier la réutilisation, et à défaut la valorisation des déchets malgré tout générés, par recyclage (objectif 10), ou à défaut à des fins de production énergétique et de limiter par la même occasion les émissions diffuses des installations de stockage de déchets (objectif 11).
 
@@ -1183,7 +1148,6 @@ Définition de l’indicateur : Il s’agit d’un cumul des capacités aidées 
 Source des données : système de gestion de l’ADEME. Mode de calcul : somme des capacités prévues des opérations ayant obtenu une convention d’aide par l’ADEME dans l’année.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 41 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1204,7 +1168,6 @@ Pour les cibles 2018, 2019 et 2020, il est proposé un objectif constant à 2000
 - soutien contracyclique temporaire aux unités de recyclage (en attendant de mettre en œuvre un dispositif plus pérenne, par exemple via des contributions des éco-organismes).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### DÉVELOPPER LA COMPRÉHENSION DU CHANGEMENT CLIMATIQUE ET PRÉPARER LES MESURES D'ADAPTATION NÉCESSAIRES
 
@@ -1225,7 +1188,6 @@ Programme 159 : Expertise, information géographique et météorologie
 Afin d’améliorer la connaissance des phénomènes climatiques et la compréhension les évolutions et de leurs impacts au niveau mondial, Météo-France, opérateur unique de l’État pour le programme 159, met en œuvre des travaux de recherche (indicateur 12.1). Ceux-ci comprennent la production de scenarii climatiques régionalisés dont l’analyse permet d’évaluer les impacts auxquels les générations actuelles et futures auront à faire face, en particulier sur les ressources en eau et l’intensité et la fréquence des événements extrêmes. Les recherches portent également sur la reconstruction de l’évolution constatée du climat à partir des observations recueillies et sur la prévisibilité aux échelles saisonnières et décennales.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 43 -->
 
 ### INDICATEUR 12.1 Production et diffusion des connaissances scientifiques et techniques [Programme 159]
 
@@ -1258,7 +1220,6 @@ Le changement climatique, en modifiant les températures et les précipitations,
 La forêt est particulièrement sensible aux effets du changement climatique qui apparaît comme un facteur supplémentaire ou aggravant de risques, notamment d’incendie. Alors que les écosystèmes forestiers connaissent un cycle de développement et de reproduction long (entre cinquante et deux cent cinquante ans en moyenne), le changement climatique, décrit dans les rapports du GIEC, impose des pressions fortes et brusques qui équivalent à un choc, et peuvent menacer leur survie. Ainsi l’aire de répartition favorable à telle ou telle espèce se retrouve déplacée vers le nord ou en altitude. Les forestiers et les agroforestiers rencontrent, aujourd’hui, l’opportunité inédite de développer des actions anticipatives en s’appuyant sur les projections climatiques pour modeler un paysage résilient au climat de demain (décrites notamment dans le rapport au Premier ministre et au Parlement : L’arbre et la forêt à l’épreuve d’un climat qui change, publié en décembre 2014).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 15
 
@@ -1287,7 +1248,6 @@ L'indicateur 3.1 traduit la capacité des services à mettre en œuvre le progra
 Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre de PPRN nécessaires sur l’ensemble du territoire a été estimé en 2009 à 12 500, dont 800 sur des communes de plus de 10 000 habitants. Ces chiffres sont pris comme référence pluriannuelle pour évaluer l’avancement du programme d’élaboration des PPRN. Sur la base des résultats obtenus ces dernières années et dans un contexte de révision des PPRN approuvés (qui ne sont pas pris en compte dans l’indicateur), de forts contentieux entraînant des annulations des PPRN approuvés ainsi qu’un allongement des délais de concertation avec les collectivités territoriales, une évolution annuelle de l’ordre d’un point de l’indicateur est retenue pour 2017 à 2020.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 45 -->
 
 ### INDICATEUR 15.2 Prévention des inondations [Programme 181]
 
@@ -1320,7 +1280,6 @@ Le secteur agricole est particulièrement sensible aux effets du changement clim
 Dans ce contexte, l’État encourage le développement de l’assurance récolte en prenant en charge une partie des primes d’assurance de contrats innovants couvrant les récoltes contre la plupart des risques climatiques (indicateur 16.1).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Lutte contre le changement climatique DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### AFFIRMER L'ENGAGEMENT DE LA FRANCE SUR LA SCÈNE INTERNATIONALE ET EUROPÉENNE FACE AU DÉFI CLIMAT
 
@@ -1351,7 +1310,6 @@ Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires
 Afin de faciliter la participation des pays en développement à la lutte contre le changement climatique (objectif n°17), la France soutient des projets permettant un développement résilient et sobre en carbone dans ces pays par le biais de l’Agence Française de Développement (AFD), et appuie l’élaboration et la mise en œuvre de politiques publiques prenant en compte ce besoin Les montants financés par l’AFD qui contribuent à lutter contre le changement climatique positionnent l’institution comme l’un des principaux bailleurs sur la thématique. Cette position a été confortée par l’adoption de la stratégie
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 47 -->
 
 « climat » de l’AFD en novembre 2011, qui donne à l’AFD un objectif d’engagement financier pérenne et ambitieux en faveur du climat représentant 50 % de ses octrois dans les États étrangers (indicateur 17.1), et par la contribution française à la première capitalisation du fonds verts.
 
@@ -1384,7 +1342,6 @@ Observations méthodologiques : Cet indicateur permet de mesurer la part des pub
 La politique volontariste de partenariat avec les pays du Sud qui se traduit par un ensemble d'actions résolues de la part de la France et attendues de la part de ses partenaires au Sud en vue de générer, dans ces pays, une dynamique propre et une plus grande autonomie pour évoluer vers des « sociétés de la connaissance ». Après des années 2015 et 2016 marquées par des hausses, la cible 2020 traduit une augmentation contenue, le développement des enjeux actuels de recherche avec les pays du sud ayant vocation à renforcer les collaborations.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1504,10 +1461,8 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 51 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1535,10 +1490,8 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 53 -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1568,7 +1521,6 @@ Le ministère contribue à la lutte contre le réchauffement climatique à trave
 Par ailleurs, des agents du MEAE participent activement au suivi de la mise en œuvre de ces accords. La conférence des parties à la convention-cadre sur les changements climatiques de 2015 a permis l’adoption de l’accord de Paris. La 22e conférence des parties s’est déroulée à Marrakech en novembre 2016, et a été l’occasion de renouveler l’appel en faveur d’une ratification universelle et d’une mise en œuvre effective de l’accord de Paris. La 23 e conférence, présidée par les Fidji, s’est déroulée à Bonn du 6 au 17 novembre 2017. Celle-ci n’a pas permis d’effectuer des avancées notables par rapport à la COP-21 mais a permis de confirmer le travail international en matière de protection de l’environnement en introduisant notamment le concept de « dialogue informel » (dialogue de « Talanoa »). En administration centrale, les directions politiques, la direction de l’Union européenne, la direction des affaires juridiques et la direction générale de l’administration et la direction générale de l’administration sont concernées par cette politique transversale. Dans les postes, nos ambassades et nos représentations permanentes sont amenées à travailler sur la lutte contre le changement climatique. Par exemple, la Représentation permanente de la France à l’ONU à New York ainsi qu’un représentant de la France au Programme des Nations unies pour l’Environnement à Nairobi agissent à temps plein ou partiel sur cette question. A Genève, un agent détaché du MTES (ministère de la transition écologique et solidaire) suit les questions environnementales et climatiques au sein de la mission.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 55 -->
 
 Le MEAE est par ailleurs engagé dans une démarche de réduction de son empreinte environnementale globale qui comporte un important volet achats durables et écoresponsables. Cela se traduit par des actions concrètes visant à réduire les émissions de gaz à effet de serre (GES) et les impacts environnementaux tant en administration centrale, dans le cadre du plan « Administration exemplaire » que dans les postes dans le cadre des projets « Ambassade verte ». En outre, les actions issues de l’initiative individuelle sont encouragées, comme par exemple la mise en place d’équipes « vertes » dans les ambassades, l’achat de véhicules hybrides ou électriques, la réalisation de travaux, l’installation de matériels plus performants, la mise en œuvre d’installations renouvelables etc. Les crédits correspondants n’ont à ce jour pas pu être isolés puisqu’ils sont prélevés sur les financements existants des programmes concernés (programme 105, CAS 723 en cas de travaux). Néanmoins, le sujet prend de l’ampleur aussi bien dans les ambassades qu’en administration centrale.
 
@@ -1589,7 +1541,6 @@ Plusieurs services et directions du MEAE prennent part à la mise en œuvre de l
 Au sein de la direction des Nations unies, des organisations internationales, des droits de l’homme et de la francophonie (NUOI), la sous-direction des affaires économiques et budgétaires (NUOI/EB) assure le suivi financier des contributions, dites obligatoires, du programme 105, dont celles en matière de lutte contre le réchauffement climatique. Pour les autres directions, les diplomates concernés par la lutte contre le changement climatique sont issus principalement des services suivants : la direction des affaires stratégiques, de sécurité et du désarmement (ASD), qui suit les questions en lien avec l’Agence internationale de l’énergie atomique (AIEA); la direction générale de l’administration et de la modernisation (DGA) par la sensibilisation, la mise en œuvre de mesures internes et la formation des agents et, enfin, plusieurs représentations permanentes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p056-t164 pages=56 -->
 - **Titre** : ADMINISTRATION PÉNITENTIAIRE (107)
@@ -1621,7 +1572,6 @@ Ce mode de calcul permet d’évaluer la contribution de l’administration pén
 Le tableau ci-dessous détaille les dépenses concourant à la politique de lutte contre le changement climatique à partir des données présentées dans le document de politique transversale (DPT) « politique immobilière de l’État ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 57 -->
 
 <!-- tableau id=p057-t127 pages=57 -->
 | En euros | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | PLF 2019 › AE | PLF 2019 › CP |
@@ -1665,7 +1615,6 @@ Le programme 110 « Aide économique et financière au développement » partici
 Le programme 110 accompagne la montée en puissance au niveau international de la priorité mise sur la lutte contre les changements climatiques et les enjeux environnementaux. L’intégration de ces enjeux dans le choix du financement des projets de développement portés par le programme 110 concourt également à maintenir le rôle d’impulsion joué par la France sur la scène internationale depuis la Conférence des Parties à Paris en novembre 2015 (COP21), ainsi qu’à la montée en puissance des enjeux de protection de l’environnement (biodiversité, lutte contre la désertification, pollution des eaux, etc.).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Lors de l’Assemblée Générale des Nations Unies, en septembre 2015, la France a annoncé une augmentation de ses financements climat annuels de 3 Md€ en 2015 à 5 Md€ en 2020. Elle a également annoncé fin 2017 une augmenta-tion de la part de ces financements consacrés à l’adaptation aux changements climatiques dans les pays en dévelop - pement, qui atteindront 1,5 milliards d’euros en 2020 (contre un milliard d’euros annoncés en 2015) . Pour y répondre, elle s’appuie sur un ensemble complémentaire d’institutions et d’instruments bilatéraux et multilatéraux.
 
@@ -1692,7 +1641,6 @@ contributeur avec un total de 34,04 M€ sur les trois ans.
 [^8]: 8 Banque mondiale, Banque européenne pour la reconstruction et le développement, Banque européenne d’investissement, Banque africaine de développement, Banque asiatique de développement, banque interaméricaine de développement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 59 -->
 
 L’action 2 « Aide économique et financière bilatérale » soutient des organismes de coopération bilatérale, en particulier l'Agence française de développement (AFD), et appuie les politiques macro-économiques et les politiques d'actions de soutien aux investissements. Elle permet notamment de financer les opérations réalisées par l’AFD, le Fonds français pour l’environnement mondial (FFEM) et par la direction générale du Trésor à travers le Fonds d’études et d’aide au secteur privé (FASEP). La direction générale du Trésor intervient également à travers des prêts du Trésor (programme budgétaire 851) dont une partie des financements vise des projets ayant un co-bénéfice « climat »9.
 
@@ -1713,7 +1661,6 @@ En 2017, 128 M€ ont été engagés sous forme de prêt du Trésor concessionne
 [^10]: 10 La comptabilisation « climat » suit la logique des marqueurs de Rio du Comité d’Aide au Développement de l’OCDE. Le montant d’un projet est ainsi comptabilisé à 100 % si l’objectif « principal » du projet est la réduction des émissions de gaz à effet de serre ou l’adaptation aux changements climatiques ou à 40 % si c’est un objectif « significatif » du projet. Le montant du projet n’est pas du tout comptabilisé s’il n’a pas d’objectif significatif en lien avec la lutte contre les changements climatiques.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p060-t164 pages=60 -->
 - **Titre** : URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT (135)
@@ -1762,7 +1709,6 @@ Plusieurs mesures destinées à l’amélioration de la performance énergétiqu
 - L’éco-prêt à taux zéro (éco-PTZ) destiné au financement de travaux de rénovation lourde afin d'améliorer la performance énergétique des logements existants a été mis en place le 1 er avril 2009. Initialement prévu jusqu’au 31 décembre 2015, il a ensuite été prolongé jusqu’au 31 décembre 2018. Les critères techniques de l’éco-PTZ ont également été alignés sur ceux du CITE et la responsabilité de la vérification de l’éligibilité des travaux a été transférée des banques vers les entreprises RGE (reconnu garant de l’environnement) réalisant les travaux. Ces mesures ont été complétées en 2016 par la suppression des conditions de ressources pour bénéficier du cumul de l’éco-PTZ et du CITE. LePLF 2019 proroge l’éco-PTZ pour les trois prochaines années ; il continue de le simplifier et le rend plus accessible et plus attractif. À ce titre, le PLF 2019 prévoit de lever certaines des barrières à l’accès identifiées (suppression de la condition de bouquet de travaux, alignement du critère d’ancienneté du logement sur celui du CITE, etc.) et de simplifier drastiquement l’éco-PTZ (simplification du cumul d’éco-PTZ, souplesse entre la date de début des travaux et la date d’émission du prêt, etc).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 61 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1793,7 +1739,6 @@ Une expérimentation nationale a ainsi été lancée fin 2016 pour tester en gra
 Concernant les logements existants, le gouvernement a fait de la rénovation énergétique une priorité de son action climatique, avec l’objectif d’éradiquer la précarité énergétique en 10 ans (voire l’axe 3 du Plan Climat). Le plan de rénovation énergétique des bâtiments, a été présenté fin mars 2018, après une large concertation de trois mois. Ce plan fixe un objectif de 500 000 logements rénovés par an, dont la moitié occupée par des ménages aux revenus modestes. Au total ce plan représente 14 milliards d’euros sur 5 ans de soutien public en investissement et prime.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Par ailleurs, le Plan de rénovation énergétique des bâtiments prévoit la simplification des aides financières incitatives (principalement le CITE et l’éco-PTZ), en transformant le crédit d’impôt en une aide et en adaptant les prêts.
 
@@ -1840,7 +1785,6 @@ L’action 4 finance également des études dans le domaine de la construction, 
 - l’évolution de la réglementation thermique acoustique et aération dans les DOM (RTAA) .
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 63 -->
 
 L’action 4 contribue enfin au financement de l’ANAH. En effet, afin de mettre en œuvre les engagements du Président de la République de diviser par deux les « passoires » thermiques d’ici 2022, et en priorité ceux des propriétaires les plus modestes, les ressources de l'ANAH sont confortées, avec notamment l’inscription à ce titre sur le programme 135 d’une contribution de l’État à hauteur de 110 M€ en 2019 , comme en 2018. Ceci permettra de conforter sur la durée un scénario ambitieux de logements rénovés fixé à hauteur de 75 000 logements par an et ainsi de poursuivre la mobilisation des collectivités locales et des opérateurs dans le domaine de la rénovation énergétique des logements privés.
 
@@ -1877,7 +1821,6 @@ Sont retenus les crédits suivants :
 - les crédits de l'indemnité compensatoire de handicap naturel, pour leur effet sur la préservation des prairies permanentes et le carbone du sol, et la diversité apportée à l'élevage et donc son adaptation aux changement à venir (l'effet est considéré comme significatif suivant les marqueurs de Rio, ainsi 40 % des montants sont retenus dans le présent document) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - les crédits consacrés aux mesures agro-environnementales et climatiques et aux aides à l'agriculture biologique (l'effet est considéré comme significatif suivant les marqueurs de Rio, ainsi 40 % des montants sont retenus dans le présent document) ;
 
@@ -1908,7 +1851,6 @@ Les crédits de ces sous-actions affectés aux actions d’atténuation et d’a
 Les crédits de cette action affectés aux actions d’atténuation et d’adaptation correspondent à 65 % des dépenses d'investissements cofinancés  et à 65 % des crédits de financement d’études et de recherche (adaptation). Les pourcentages adoptés sont le reflet de l'impact majeur de la politique forêt-bois sur l’atténuation du changement climatique et sur les moyens nécessaires à l'adaptation des forêts au changement climatique. La réussite de cette adaptation conditionne la pérennité du rôle de pompe à carbone nationale terrestre, assuré par les forêts.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 65 -->
 
 ### MESURES PORTÉES PAR DES DÉPENSES FISCALES DU PROGRAMME 149
 
@@ -1939,7 +1881,6 @@ La sécurité, la qualité et le respect de l’environnement et des territoires
 - anticiper et gérer les événements climatiques extrêmes.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE CLIMATIQUE
 
@@ -1968,7 +1909,6 @@ Ces dernières participent pleinement à la lutte contre le changement climatiqu
 - Les mesures de protection des races menacées de disparition et des ressources végétales menacées d’érosions concourent à l’adaptation au changement climatique en soutenant l’utilisation de ressources génétiques rustiques, mieux adaptées localement aux écosystèmes agricoles.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 67 -->
 
 ### Action 26 "Gestion durable de la forêt et développement de la filière bois"
 
@@ -1989,7 +1929,6 @@ En matière d'adaptation au changement climatique, la filière forêt-bois requi
 Le programme 150 « Formations supérieures et recherche universitaire » rassemble l’intégralité des moyens (crédits et emplois) consacrés par l’État aux missions de formation et de recherche dévolues aux établissements d’enseignement supérieur placés sous la tutelle du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI). Au sein de ce programme, les moyens consacrés à la politique immobilière des établissements d’enseignement supérieur sont regroupés au sein de l’action 14 « Immobilier ».
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE DE LUTTE CONTRE LE CHANGEMENT CLIMATIQUE
 
@@ -2004,7 +1943,6 @@ Outre les financements mobilisables dans le cadre des CPER pour accompagner les 
 De même, le MESRI souhaite que les établissements, indépendamment des actions de performance énergétique sur le bâti qu’ils peuvent mener, agissent par des actions à moindre coût mais à fort retour sur investissement que sont la mobilisation et la sensibilisation des occupants des bâtiments. C’est la raison pour laquelle, le MESRI a lancé un appel à manifestation d’intérêt auprès d’établissements souhaitant s’engager dans ce type de démarche et concourir au concours Cube 2020 piloté par l’institut français pour la performance du bâtiment (IFPEB), en  prenant à sa charge les frais d’inscription au concours La 4e édition couvrant la période juillet 2018-juillet 2019 verra donc concourir 23 bâtiments d’établissements d’enseignement supérieur et de recherche (la prise en charge des frais d’inscription pour cette nouvelle édition s’élèvera à près de 20 000 euros HT). Ce soutien financier du MESRI s’explique par le retour positif des établissements ayant concouru à la 3 e édition (les frais d’inscription ayant aussi fait l’objet d’une prise en charge par le ministère pour les 12 bâtiments candidats, soit près de 10 000 euros HT pour cette édition). En effet, les résultats ont été encourageants puisque en moyenne, les candidats de l’enseignement supérieur et de la recherche ont réalisé près de 7,7 % d’économies d’énergie (les trois premières universités lauréates ont quant à elles réalisé 16,5 % d’économies d’énergie en moyenne).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 69 -->
 
 <!-- tableau id=p069-t164 pages=69 -->
 - **Titre** : GENDARMERIE NATIONALE (152)
@@ -2041,7 +1979,6 @@ Dans ce cadre, la contribution en crédits de paiement du programme 152 à la lu
 Il n’est pas tenu compte des travaux de petit entretien. Il n’est en effet pas possible d’identifier ceux qui sont dédiés à l’amélioration énergétique stricto sensu ou de définir un ratio permettant de les estimer forfaitairement. Au demeurant, ces dépenses restent minimes en comparaison des dépenses d’investissement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme dispose d’une convention lui permettant de bénéficier du dispositif des certificats d’économies d’énergie pour ses opérations d’investissement. Toute opération immobilière, dont la finalité est compatible avec un objectif d’optimisation et de maîtrise des consommations énergétiques, est conduite en privilégiant des matériaux permettant la valorisation des travaux dans le cadre du dispositif des CEE. L’enveloppe de fonds de concours liée aux CEE est de 244 k€ en 2018. Ces trois dernières années, le volume constaté de CEE a représenté une moyenne annuelle de 196 000 MWh cumac. Afin de créer une dynamique vertueuse fondée sur l’intéressement, la ressource dégagée à ce titre par les régions sur leur budget de fonctionnement leur est intégralement reversée avec une obligation d’emploi pour des prestations de maîtrise de la demande énergétique qui généreront à leur tour de nouveaux CEE.
 
@@ -2071,7 +2008,6 @@ Ces opérateurs, placés sous la tutelle de la direction de la recherche et de l
 Au sein du programme 159, l’action 13 « Météorologie » a pour principaux objectifs d’anticiper l’arrivée des phénomènes météorologiques dangereux afin d’être en mesure d’alerter les populations et de prendre les mesures de sécurité indispensables, d’améliorer la qualité de la prévision météorologique et de la mettre au service du grand public et des différents secteurs d’activités économiques ainsi que de poursuivre les travaux sur le changement climatique et de contribuer à la définition des politiques d’adaptation à ses conséquences. La stratégie de l’État en la matière est définie et coordonnée par le MTES et mise en œuvre par Météo-France.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 71 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE CLIMATIQUE
 
@@ -2096,7 +2032,6 @@ Au fil du temps, les outils de modélisation climatique sont  perfectionnés et 
 L’analyse détaillée de ces scénarios permet d’évaluer les impacts du changement climatique auxquels les générations actuelles et futures auront à s’adapter. La priorité porte sur la réduction des incertitudes et la régionalisation des scénarios climatiques (écosystèmes de montagne, offshore éolien) avec une focalisation particulière sur l’impact sur les ressources en eau, et l’intensité et la fréquence des événements extrêmes (canicules, tempêtes, pluies diluviennes et cyclones tropicaux).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p072-t164 pages=72 -->
 - **Titre** : SÉCURITÉ CIVILE (161)
@@ -2127,7 +2062,6 @@ Dans ce cadre, la contribution en crédits de paiement du programme 161 à la lu
 Il n’est pas tenu compte des travaux de petit entretien. Il n’est en effet pas possible d’identifier ceux qui sont dédiés à l’amélioration énergétique stricto sensu ou de définir un ratio permettant de les estimer forfaitairement. Au demeurant, ces dépenses demeurent minimes en comparaison des dépenses d’investissement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 73 -->
 
 <!-- tableau id=p073-t204 pages=73 -->
 - **Titre** : JUSTICE JUDICIAIRE (166)
@@ -2159,14 +2093,12 @@ S’agissant des projets de gros entretien renouvellement, les investissements l
 Dans ce cadre, la contribution du programme 166 à la lutte contre le changement climatique s’est élevée en 2017 à 9,9 M€ de CP. Cette contribution devrait atteindre 14 M€ en 2018 (données LFI) et 15,4 M€ en 2019 (données PLF).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Il convient de souligner que le patrimoine judiciaire fait l’objet de démarches spécifiques s’inscrivant directement dans la politique climatique. Les quatre plus significatives à l’échelle du patrimoine de la direction des services judiciaires (DSJ) sont les suivantes.
 
 La poursuite des marchés subséquents de fourniture « gaz » et « électricité » au titre des accords-cadres de la direction des achats de l’État (DAE) permet au ministère de la justice d’améliorer sa connaissance du parc énergétique et de sensibiliser les services, quant à leur consommation énergétique. Ils disposent systématiquement d’accès personnalisés au suivi internet de consommation des différents fournisseurs leur permettant d'accroître leur vigilance. En outre, le secrétariat général participe aux groupes de travail avec la DAE et la DIE pour le déploiement de l’outil de suivi des fluides. En anticipation de ce déploiement, le service de l’immobilier ministériel a adapté l’outil de gestion du patrimoine immobilier du ministère de la Justice « Patrimmo » pour permettre le suivi des consommations. Un premier import des compteurs de gaz et d’électricité a été réalisé en 2018 et un travail de fiabilisation du rapprochement entre le patrimoine immobilier judiciaire et le patrimoine énergétique sera réalisé entre le second semestre 2018 et 2019 par les services. Ainsi, s’agissant du patrimoine judiciaire dans un premier temps, une traçabilité sera définie pour les consommations annuelles par compteur et par site, dans la mesure de données transmises par les fournisseurs d’énergie. La DSJ, en lien avec l’APIJ, a mis en place des programmes génériques pour les prestations de maintenance et de services au sein des bâtiments judiciaires. Ces programmes aboutissent à des marchés multi-services favorisant l'implication du prestataire et de l’utilisateur dans la vie d’un bâtiment. Grâce au suivi d’indicateurs de performance, le titulaire doit notamment, optimiser les consommations d’eau et d’énergie ainsi que la gestion des déchets. Il doit également assurer une meilleure gestion des stocks, prolongeant ainsi la durée de vie des installations d’un site. Sur les 20 palais de justice confiés à l’APIJ concernés par cette initiative, 6 bâtiments livrés en 2016 font l’objet de cette expérimentation, auxquels ont été ajoutées les dernières livraisons de Lons-le-Saunier et de Saint-Martin. En complément, les cours d’appel participent à des sessions de formation (3 en 2018 sur les 12 tenues depuis 2014), les incitant à généraliser la démarche. En parallèle dans un objectif d’amélioration continue, deux études de retour d’expérience sont conduites par l’APIJ, en lien avec la chancellerie, sur les dernières livraisons judiciaires sur les thématiques « Énergie » et « Exploitation-Maintenance ». Outre la formulation de propositions d’amélioration des performances et du confort au niveau du site, l’objectif de ces études est de mettre à jour les guides techniques de programmation des opérations immobilières. En termes de démarches exemplaires, le TGI de Montpellier a participé au concours CUBE 2020 (Concours Usages Bâtiments Efficaces) dans le cadre de l’édition 2017. Avec l’appui du département immobilier de Toulouse, il s’est efforcé de réduire ses consommations énergétiques en agissant sur l’usage qui est fait du bâtiment et en optimisant le pilotage de l’exploitation. Sur les 179 participants classés, le TGI de Montpellier termine 60ème pour la réduction des consommations énergétiques et 49ème pour la réduction d’émission de gaz à effet de serre. En 2018, le ministère de la justice a validé les candidatures de l’administration pénitentiaire (DISP de Bordeaux) et des services judiciaires (Palais de Justice de Toulouse) en vue d’une participation à l’édition 2019. Enfin, le nouveau tribunal de Paris, mis à disposition le 11 août 2017 et ayant ouvert ses portes le 16 avril 2018, est situé dans l’éco-quartier de la ZAC des Batignolles, engagé dans une politique ambitieuse de développement durable. Les choix architecturaux de conception bioclimatique intégrés dès le démarrage du projet traduisent la volonté d’inscrire l’ouvrage comme symbole d’un bâtiment économe et respectueux de l’environnement en associant performance énergétique et confort des usagers. Il s’agit d’un bâtiment basse consommation (BBC) et labellisé  Haute Qualité Environnemental (HQE), et qui atteint des performances exceptionnelles pour un immeuble de grande hauteur (IGH). La façade bioclimatique, les dispositifs intelligents, l’optimisation des ressources et le recours aux énergies renouvelables avec la géothermie, la gestion des eaux pluviales et l’installation de 1600 panneaux photovoltaïques devront permettre d’atteindre les résultats annoncés.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 75 -->
 
 <!-- tableau id=p075-t164 pages=75 -->
 - **Titre** : RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
@@ -2191,7 +2123,6 @@ Action 2 : les appels à projets contribuant à la lutte contre le changement cl
 Le programme 172 constitue un instrument majeur pour le pilotage du système français de recherche et d’innovation et pour la mise en œuvre des politiques nationales afférentes sous l’égide du ministère de l’enseignement supérieur, de la recherche et de l’innovation, chef de file de la politique de recherche déployée par l’intermédiaire de l’ensemble des programmes de la mission interministérielle. Le programme met en œuvre la stratégie nationale de recherche (SNR) France-Europe 2020, élaborée à partir du printemps 2013 de manière interministérielle et collaborative, sous la coordination du ministère chargé de la recherche et, au plan opérationnel, de la direction générale de la recherche et de l’innovation (DGRI), la stratégie nationale de recherche France-Europe 2020 a été publiée en mars 2015 et remise officiellement au Premier ministre le 14 décembre 2015. La SNR identifie des orientations de recherche répondant à dix grands défis de société, en cohérence avec la stratégie de l’Union européenne en matière de recherche et d’innovation et le programme-cadre de recherche et d’innovation Horizon 2020 (2014-2020). Elle identifie également des programmes d’actions interdisciplinaires (biologie des systèmes, « Big data », climat, recherche et soins, culture et Homme) qui ont été soutenus par différents axes de recherche de l’appel à projets de l’Agence nationale de la recherche (ANR) ou des actions du programme d’Investissements d’avenir (PIA).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme 172 s’appuie sur six éléments essentiels :
 
@@ -2214,7 +2145,6 @@ Le premier des objectifs de ce programme est de maintenir l’excellence scienti
 La compréhension et la prévision des phénomènes climatiques, l’étude des perturbations d’origine anthropique et les conséquences en termes d’impacts environnementaux et sociaux relèvent en grande partie de ce programme. Découlent également de ce programme des recherches sur les voies de réponse à l’adaptation aux impacts prévisibles du changement climatique ainsi que sur la limitation ou la résorption des gaz à effet de serre par des sources énergétiques plus propres et des pratiques énergétiques plus respectueuses de l’environnement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 77 -->
 
 Les organismes du programme 172 participent à la mise en œuvre de recherches scientifiques contribuant à la politique de lutte contre le changement climatique notamment par le biais de deux alliances thématiques de recherche :
 
@@ -2237,7 +2167,6 @@ L’action 15 « Recherches scientifiques et technologiques en sciences de la vi
 L’action 16 « Recherches scientifiques et technologiques en sciences et techniques de l’information » a pour but de développer des recherches fondamentales en mathématiques et STIC ainsi que leurs applications par différents acteurs économiques, qu’ils soient producteurs des services associés (informatique, télécommunications et électronique), liés à l’émergence des TIC (par exemple service en ligne), utilisateurs (notamment aéronautique) ou simples particuliers. La santé, le transport, l’environnement, la gestion de crises, l’éducation, la sécurité sont autant de domaines d’application s’appuyant sur ce pilier pour élaborer des décisions complexes ou acquérir un niveau d’expertise élevé, porteur d’enjeux scientifiques, économiques et sociétaux forts notamment en matière d’adaptation et de lutte contre le changement climatique. L’Alliance des sciences et technologies du numérique, Allistène, est un lieu de concertation promouvant la convergence programmatique des grands opérateurs dans ce domaine. Les principaux opérateurs de cette action sont le CNRS, l’INRIA et le CEA. Environ 50 M€ par an sont attribuables à la prévention des risques liés au changement climatique.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L’action 17 « Recherches scientifiques et technologiques dans le domaine de l’énergie » a pour but tout autant le développement des connaissances sur les lois fondamentales dans les sciences de la matière que leur application dans le domaine de l’ingénierie des nouveaux matériaux et des interfaces avec la biologie. L’action subventionne notamment le CNRS, le CEA et l’INRA, ainsi que l’Ifremer, le Cirad, le BRGM, l’Irstea et l’IRD au titre de leurs recherches dans les disciplines de l’énergie, les procédés sobres et propres ainsi que les écotechnologies. L’Alliance nationale de coordination de la recherche pour l’énergie, Ancre, est un lieu de concertation promouvant la convergence programmatique des grands opérateurs dans ce domaine. Environ 80 M€ par an sont attribuables à la politique climatique.
 
@@ -2261,7 +2190,6 @@ Depuis 2013, les dépenses fiscales rattachées au programme 174 sont les suivan
 - le crédit d’impôt pour la transition énergétique (CITE) soutient notamment l’acquisition par les particuliers d’équipements d’énergie renouvelable et vise à diminuer la consommation énergétique des logements. Mis en place par la loi n°2014-1654 du 29 décembre 2014 de finances pour 2015, il remplace le crédit d’impôt « développement durable »(CIDD) (loi n°2004-1484 du 30 décembre 2004 de finances pour 2005) et dispose depuis le 1er septembre 2014 d’un taux unique de réduction d’impôt de 30 % sans condition de ressources ni obligation de réaliser un bouquet de travaux. Les portes d’entrée, les volets isolants et les chaudières à haute performance énergétique au fioul ont été exclus du CITE à compter du 1er janvier 2018. Néanmoins, les fenêtres, sous réserve du remplacement du simple vitrage par du double vitrage, ainsi que les chaudières à très haute performance énergétique au fioul sont restées éligibles au dispositif avec l’application d’un taux réduit de 15 % entre le 1er janvier et le 30 juin 2018, date de leur exclusion du CITE ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 79 -->
 
 - le dégrèvement égal au quart des dépenses pour les travaux d’économies d’énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM, dans le but d’aider le secteur immobilier public à réaliser des travaux d’économies d’énergie ;
 
@@ -2312,7 +2240,6 @@ L’action 5 porte les dépenses de fonctionnement nécessaires au pilotage de l
 - la contribution à la définition de la position de la France sur la scène internationale et communautaire sur le sujet du changement climatique ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - l’intégration du développement durable dans les politiques énergétiques et climatiques ;
 
@@ -2353,7 +2280,6 @@ Ce programme contribue aux objectifs d’amélioration des performances énergé
 Les investissements réalisés sur le parc immobilier du programme concernent les travaux d’entretien lourd, de réhabilitation, d’extension ou de construction neuve. Par leur nature, ils ont une incidence directe sur la performance énergétique et la diminution des émissions de gaz à effet de serre.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 81 -->
 
 La structuration des marchés afférents ne permettant pas de spécifier la part des dépenses relevant spécifiquement de ces actions, des contributions conventionnelles selon le type d’intervention ont dû être retenues. Elles s’établissent à :
 
@@ -2389,7 +2315,6 @@ Action 10 : la part qui revient spécifiquement au changement climatique concern
 Action 12 : depuis sa création au PLF 2018, cette action porte le financement public de l’ADEME constitué par une subvention pour charges de services publics pour un total de 609,2 M€ en LFI 2018 puis 603,2 M€ au PLF 2019. Cette nouvelle modalité de financement qui passe par le programme 181, remplace l’affectation directe d’une partie du produit de la taxe générale sur les activités polluantes dont bénéficiait antérieurement l’opérateur. En raison de cet important changement, les montants indiqués pour 2018 et 2019 ne sont donc pas comparables à celui apparaissant au titre de l’exécution 2017. La part de la subvention de l’ADEME contribuant à la politique climatique est calculée de la façon suivante : le total prévu en PAP 2018 des programmes « Chaleur renouvelable », « Bâtiment économe en énergie », « Démarches territoriales Énergie / Climat » et « Air / transport / mobilités » est rapporté à une assiette constituée de l’ensemble des fonds d’intervention de l’ADEME hors actions transversales. Le coefficient qui résulte de ce calcul (60,44 % pour 2018) est ensuite appliqué à la subvention versée par le programme 181, pour évaluer les crédits alloués à la politique climatique. Ce même ratio a été appliqué pour les crédits du PLF 2019.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2418,7 +2343,6 @@ Pour l’exécution 2017, les montants indiqués traduisent les actions confiée
 A partir de 2018, le financement public de l’ADEME est intégralement constitué par une subvention annuelle pour charges de service public de 609,2 M€ puis 603,2 M€. Cette nouvelle modalité de financement qui passe par le programme 181, remplace l’affectation directe d’une partie du produit de la taxe générale sur les activités polluantes dont bénéficiait antérieurement l’opérateur. Les modalités de calcul de la part de la subvention ADEME contribuant à la politique climatique sont retracées dans les précisions méthodologiques plus haut. Cette modalité de financement permet de mieux appréhender le concours de l’ADEME à la politique climatique, qui passe par les programmes
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 83 -->
 
 « Chaleur renouvelable », « Bâtiment économe en énergie », « Démarches territoriales Énergie / Climat » et« Air et transport mobilités ».
 
@@ -2457,7 +2381,6 @@ Le montant des dépenses liées à la lutte contre le changement climatique corr
 Le programme 190 « Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables » a pour finalité le développement des connaissances scientifiques qui constituent des leviers pour un développement durable, notamment en matière d’énergie, de transport, d’urbanisme et d’écologie.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE CLIMATIQUE
 
@@ -2488,7 +2411,6 @@ Le CEA développe les recherches de base nécessaires à l’essor des technolog
 - dans le domaine photovoltaïque, les travaux de recherche se poursuivront notamment sur le photovoltaïque à hétérojonction (technologie qui s’apparente au haut de gamme du photovoltaïque), pour augmenter le rendement des cellules et des modules et baisser leur coût de fabrication, ce dans le cadre élargi d’une collaboration majeure avec un équipementier européen leader ; ils seront complétés par des travaux sur l’intégration optimale de modules photovoltaïques, en particulier dans les infrastructures immobilières (BIPV) ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 85 -->
 
 - le CEA poursuivra également ses travaux dans les systèmes de stockage stationnaire afin d’adapter l’offre et la demande en électricité, dans les systèmes de stockage embarqués dédiés aux transports (naval, aéronautique, véhicules routiers), dans les systèmes de stockage portables, dédiés aux applications telles que les systèmes d’alimentation des produits électroniques nomades et les sources d’énergie embarquée pour l’internet des objets, qui sont des éléments fondamentaux pour le déploiement des technologies de l’information et de la communication ;
 
@@ -2509,7 +2431,6 @@ L’action 11 « Recherche dans le domaine des risques »finance notamment des p
 La réduction et la prévention des risques nucléaires et radiologiques sont placées au cœur des missions de l’IRSN. Grâce à son activité de recherche, l’Institut accompagne le secteur nucléaire et ses évolutions et prévient les risques qui y sont liés. Les programmes de recherche de l’IRSN contribuent à l’atteinte de ces objectifs et s’inscrivent dans les politiques de lutte contre le changement climatique dans la mesure où la production nucléaire d’électricité est faiblement émettrice en gaz à effet de serre. Parmi ses programmes de R&D, l’IRSN développe et déploie des moyens d’observation environnementale de grande sensibilité. L’IRSN mène en complément des actions ciblées de recherche sur la compréhension des mécanismes de transfert en milieu atmosphérique, ou liés à l’érosion des sols et au ruissellement des eaux de pluie, et contribuent ainsi à enrichir les connaissances mises à disposition des études sur le changement climatique. D’autres actions sont déployées avec l’objectif d’adapter les modèles probabilistes utilisés en prévention des risques ; elles concernent la connaissance des occurrences de survenue et de l’amplitude des événements climatiques extrêmes (tempêtes, crues…).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### INERIS
 
@@ -2522,7 +2443,6 @@ L’action 12 « recherche dans le domaine des transports, de la construction, d
 Signé le 2 février 2017, le Contrat d’objectifs et de performance (COP) de l’IFSTTAR positionne clairement l’institut comme un acteur important de la réduction des émissions liées aux domaines des transports, de l’utilisation rationnelle de l’énergie des systèmes de transport, de la durabilité des infrastructures de production d’énergie (nucléaire, géothermie et éolien off-shore) et de la gestion intégrée de l’énergie en ville (ville numérique). L’IFSTTAR travaille sur divers leviers d'action : l’organisation et la régulation de la mobilité (gestion et adaptation des infrastructures, analyses socio-économiques politiques de transport et de construction, comportements, logistique, etc.), la construction au sens large et les changements/évolutions des modes de vie. L’IFSTTAR participe à l’élaboration de différentes stratégies nationales, avec par exemple la participation active aux assises nationales de la mobilité et à la stratégie nationale sur le véhicule autonome, et régionales, avec a stratégie régionale des Pays de la Loire pour les spécialisations intelligentes et le schéma régional de l’enseignement supérieur, de la recherche et de l’innovation, qui place le développement des énergies marines renouvelables au cœur des grands enjeux territoriaux. Dans le domaine des transports, les recherches entreprises par l’institut portent sur les modes de gestion de la mobilité et des réseaux de transport les plus énergétiquement efficaces, au travers de planification d’itinéraires, d’assistance à l’éco-conduite (pratique d’une conduite souple et modérée), d’optimisation à grande échelle des circulations ferroviaires, et de simulation de flux de trafic et de déplacements. L’intégration dans la route d’équipements d’alimentation électrique des véhicules par induction ou conduction est déjà à l’étude dans le cadre du projet R5G (« Route de 5e génération »).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 87 -->
 
 En matière d’infrastructures, l’IFSTTAR conduit des recherches sur le développement de matériaux alternatifs, bio-sourcés à faible impact environnemental, l’augmentation du taux de réemploi et de recyclage des matériaux issus de la déconstruction, l’amélioration des procédés de mise en œuvre et de construction ainsi que les techniques de piégeage du carbone (décarbonation). L’intégration dans la route d’équipements d’alimentation électrique des véhicules par induction ou conduction est déjà à l’étude et a été remarquée lors de la conférence Electric Road (18 et 19 juin 2018). Dans le domaine de l’aménagement des territoires et de la protection des populations, des solutions de réduction ou d’atténuation des impacts des transports (pollution atmosphérique, émission de gaz à effet de serre, bruit, effet non souhaité sur les espaces et la biodiversité) font partie des travaux engagés par l’institut. Le développement de méthodes d’évaluation de l’impact du trafic, des types de véhicules, des infrastructures et des activités sur la consommation énergétique, les pollutions et leur distribution spatio-temporelle et sur la fragmentation des espaces se poursuit. L’équipement d’excellence (équipex) Sense-city, dans le cadre du programme des Investissements d’avenir, a été inauguré en avril 2018 sur le campus Descartes. La plateforme est une chambre climatique sur laquelle est construite une mini-ville équipée d’une multitude de capteurs, permettant notamment d’étudier la pollution atmosphérique, de l’eau ou des sols. Les premières expérimentations ont déjà été lancées en 2018. L’équipex devient un élément structurant de la politique scientifique sur le site de Marne-la-Vallée, en lien avec les différents projets soutenus dans le cadre du projet I-site FUTURE. Le projet Transpolis, du pôle LUTB (Lyon Urban Truck and Bus), constitue un ensemble de plateformes dédiées à l’innovation pour la mobilité, soutenu par l’État, la région Rhône-Alpes, le département de l’Ain et près de 45 partenaires publics et privés. Le projet vise notamment à optimiser les systèmes au regard des préoccupations environnementales (systèmes et véhicules propres et économes). La plateforme, qui doit être livrée en fin d’année 2018, se développe considérablement, avec pour ambition de devenir l’un des 5 premiers sites mondiaux d’expérimentations à taille réelle et en environnement maîtrisé. La lutte contre le changement climatique, rapportée à la subvention pour charges de service public, représente 27 % de l’activité globale de l’IFSTTAR en PLF 2019.
 
@@ -2535,7 +2455,6 @@ Dans le cadre de sa feuille de route sur la recherche à horizon 2025, le CSTB a
 -Concernant la vulnérabilité et l’adaptation, l’implication du CSTB se poursuit dans le projet RI-AdaptClim (Réseau international sur l’évaluation des risques et l’adaptation climatique d’ouvrages en génie civil et bâtiment), co-financé par la région Pays de la Loire. Les derniers mois ont été consacrés à la sélection des paramètres climatiques pertinents pour l’étude de l’impact du changement climatique sur des ouvrages de génie civil (dans la base de données « DRIAS »). Une étude paramétrique de l’influence des caractéristiques du sol sur le niveau de dommages observés dans une structure type maison individuelle a été réalisée. Par ailleurs, le CSTB poursuit le projet « Améliorer la réponse aux besoins psychosociaux des individus et communautés touchées par des aléas climatiques en contextes ruraux au Québec » qui a pour objet l’étude des impacts et des vulnérabilités face aux changements climatiques dans un environnement rural canadien et dont les résultats permettront d’éclairer les conséquences de ces mêmes risques en France.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 -Au titre de l’atténuation du changement climatique, le CSTB poursuivra en 2019 des projets de recherche relatifs à la performance globale grâce au développement d’une approche intégrée de l’ensemble des performances du bâtiment, fondée sur des bâtiments responsables et intégrés dans leur environnement, pour le « mieux vivre » des citoyens. Il s’agit notamment de réaliser de nouvelles avancées vers une démarche globale de performance environnementale, proposer une approche au niveau du quartier et de l'îlot urbain et prendre en compte l'énergie grise liée aux matériaux constituant le bâtiment (l’énergie grise étant la quantité d'énergie utilisée lors du cycle de vie du matériau).
 
@@ -2571,7 +2490,6 @@ La recherche industrielle a pour finalité l’émergence de nouveaux produits o
 [^11]: 11 Réduction de 75 % des émissions de CO2 par passager-kilomètre, de 90% des émissions de NOx et de 65 % des émissions acoustiques.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 89 -->
 
 La recherche et l’innovation technologique, que soutiennent le Fonds de compétitivité des entreprises (FCE hors FUI) et le Fonds Unique Interministériel (FUI), constituent des leviers stratégiques de la politique de lutte contre le changement climatique, compte-tenu des transformations profondes nécessaires à la transition vers une économie bas-carbone et résiliente aux aléas climatiques.
 
@@ -2613,7 +2531,6 @@ Dans le cadre du présent DPT, la part « climat » conventionnelle retenue pour
 Sur les crédits 2018 ont vocation à être financés les AAP 24 et 25. En 2017, un seul appel à projets du FUI a été financé sur les crédits de l’année (AAP 23).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Dans un objectif de simplification et de meilleure lisibilité du paysage des aides à l’innovation, l’ensemble des financements soutenant les projets collaboratifs de R&D (FUI, projets structurants pour la compétitivité [PSPC]) sont, à compter de 2019, regroupés dans une enveloppe unique au sein du programme d’Investissements d’avenir (PIA)
 
@@ -2644,7 +2561,6 @@ Malgré le rôle de plus en plus important des investisseurs privés dans le sec
 Le programme multilatéral du CNES tel qu’il figure au contrat d’objectifs et de performance vise à mettre en place un grand nombre de missions scientifiques pertinentes ainsi que des technologies en soutien à notre industrie à l’export, à accompagner la politique étrangère française et à contribuer au rayonnement de la France dans le domaine spatial. Pour créer une dynamique autour de projets de R&D structurant toute la filière, en optimisant l’investissement public sur la base d’engagements réciproques État -Industrie, le Comité de concertation État -Industrie sur l’Espace
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 91 -->
 
 (COSPACE) a mis en place des groupes de travail thématiques : Applications, Études économiques, Feuilles de route R&T. Il implique tous les acteurs publics et privés de la filière ainsi que les représentants des ministères concernés, des communautés scientifiques, du CNES et du Groupement des Industries Françaises Aéronautiques et Spatiales (GIFAS - qui assurent, en outre, conjointement le secrétariat exécutif de ce Comité) des industriels, des maîtres d’œuvre aux PME, des opérateurs et des fournisseurs de services.
 
@@ -2665,7 +2581,6 @@ La recherche et l’observation du changement climatique constituent des défis 
 L’action 2 « Développement de la technologie spatiale au service de l’observation de la Terre » concerne les programmes spatiaux d’observation de la Terre. L’objet de cette action est de contribuer à l’avancement des connaissances scientifiques et de préparer, développer et tester des outils spatiaux destinés à des utilisations au service des politiques nationales et européennes. C’est ainsi qu’ont été initiées les filières de satellites météorologiques (avant leur transfert sous la responsabilité d'Eumetsat), des instruments ou des satellites d’observation de l’atmosphère (IASI, Calipso…), les satellites « Spot » ou « Pléiades » d’observation optique, ou encore les satellites d’océanographie « Jason ».
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme européen « Copernicus » de surveillance mondiale pour l’environnement et la sécurité, mené conjointement par l’Agence spatiale européenne et l’Union européenne, marque l’implication croissante de cette dernière dans ce domaine. En effet, en application du Traité de Lisbonne qui confère à l'Union Européenne une compétence pour le domaine spatial, celle-ci devrait accroître son rôle dans les prochaines années.
 
@@ -2697,7 +2612,6 @@ Pour ce DPT 2019, il est tenu compte de la nouvelle nomenclature du programme 20
 Les parts climat par action retenues sont les suivantes: Action 41 : 11,4 % pour chaque sous-action relative aux transferts aux entreprises (transfert au gestionnaire du réseau ferroviaire, SNCF Réseau) ou à l’exploitation de services ferroviaires autres comme la ligne ferroviaire franco-espagnole Perpignan-Figueras) (sous-actions 02, 03, 04, 05 et 07) ; Action 42 : 3,6 % pour la subvention versée à Voies navigables de France (VNF) (sous-action 02); Action 43 : 3,6 % pour les dépenses relatives à l’entretien et le fonctionnement des portsainsi que pour le soutien et le contrôle du transport fluvial et maritimes (sous-actions 02 et 03); Action 44 : 11,4 % pour les dépenses relatives aux politiques de déplacement, aux tarifs sociaux ferroviaires et aux crédits consacrés à la compensation prévue par l’ex-loi SRU sur la mise en service des lignes à grande vitesse (sous-actions 02, 03 et 04) ; Action 45 : 8,8 % pour les dépenses relatives aux transports combinés (application des parts climats en fonction du ratio de dépenses de 2/3 pour le ferroviaire et d’1/3 pour le fluvial et le maritime) et 11,4 % pour celles relatives aux autoroutes ferroviaires (sous-actions 02 et 03).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 93 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2716,7 +2630,6 @@ Ce programme est stratégique pour la mise en œuvre de la transition énergéti
 Une partie des dépenses réalisées au titre du programme 203 « Infrastructures et services de transports » vise à réduire les émissions de gaz à effet de serre (GES) induites par le secteur des transports. Ces actions étant également menées afin d'atteindre d’autres objectifs (amélioration des services de transport, de la qualité des réseaux…), des parts climat ont été déterminées afin de rendre compte de l’importance de l’atténuation des émissions de gaz à effet de serre par rapport à d’autres bénéfices socio-économiques dans les investissements qui sont réalisés. Les parts retenues sont présentées au paragraphe ci-avant « Précisions quant à l’évaluation des crédits alloués à la politique climatique ». Par ailleurs, compte tenu du fait que l’essentiel des dépenses des actions concernées par le DPT portent sur l’entretien, le renouvellement et la régénération des réseaux existants, il a été décidé, à partir du DPT 2017, de ne plus tenir compte des dépenses correspondant au développement de nouvelles infrastructures et d’appliquer uniformément aux dépenses du programme les parts climats dédiées à la gestion du réseau existant, soit 11,4 % pour le réseau ferré et 3,6 % pour le réseau fluvial et portuaire. À partir du DPT 2019, du fait de la prise en compte de la nouvelle nomenclature du programme 203 et de la répartition modale des actions, une troisième part climat de 8,8 % a été intégrée pour le transport combiné (soit l’application des taux précédents à hauteur de 2/3 pour la part des dépenses relatives transports combinés ferroviaires et d’1/3 pour la part de celles relatives aux transports combinés fluviaux et maritimes). Ces parts climats sont calculées à partir de l'hypothèse selon laquelle en l'absence d'une telle subvention, l'ensemble des voyageurs et marchandises utilisant le réseau devrait se reporter sur la route. La quantité d'émissions de GES qui en résulterait est estimée et valorisée en utilisant la valeur tutélaire du carbone préconisée dans le rapport Quinet. Il convient enfin de noter que les chiffres indiqués pour la LFI et le PLF ne prennent pas en compte les crédits fluviaux, portuaires et de sécurité ferroviaire de l’agence de financement des infrastructures de transport de France (AFITF) qui finance par voie de fonds de concours (FDC) versés au programme 203 les investissements en matière d’infrastructures de transport. Ces crédits sont en revanche comptabilisés dans l’exécution car après encaissement ils sont dépensés par le programme. Ils représentent un montant marginal, de l’ordre de 3 % du total des crédits dépensés par les actions concernées par le DPT. L’impact de cette divergence de périmètre entre prévision et exécution sur le montant total de la part climat est donc négligeable.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les actions visées dans ce DPT concourent toutes à la politique de lutte contre le changement climatique en donnant la priorité au développement des modes de transport non routiers. Le report modal depuis la route est un enjeu de première importance, justifiant une intervention volontariste des pouvoirs publics dans le respect des contraintes économiques et budgétaires.
 
@@ -2752,7 +2665,6 @@ L’action 45 « Transports combinés » favorise également le report modal en 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 95 -->
 
 Précisions quant à l’évaluation des crédits alloués à la politique climatique
 
@@ -2777,7 +2689,6 @@ Par ailleurs, les épisodes de chaleur extrême demeurent un risque environnemen
 Pour répondre à ces enjeux, la direction santé-environnement de l’ANSP poursuit l’animation de ses systèmes de surveillance et le développement d’outils pour aider à la décision, tant en période d’alerte que sur la prise en compte des risques chroniques. Les études s’articulent autour de trois grandes thématiques ; les risques liés à la chaleur, les risques liés au froid, et les risques liés au changement climatique. La direction des alertes et des crises (DAC, au sein de la nouvelle organisation de l’Agence nationale de santé publique) assure notamment le fonctionnement en période estivale du système d'alerte canicule et santé (SACS) mis en place depuis 2004, avec la participation des cellules interrégionales d’épidémiologie (CIRE) et du système de surveillance non spécifique – Sursaud. SACS est intégré dans le Plan national canicule (PNC) qui définit les actions destinées à prévenir ou à limiter l’impact sanitaire des épisodes de fortes chaleurs et coordonné par Santé Publique France en étroite collaboration avec Météo-France. Il repose sur l’évaluation concertée des risques météorologiques par Météo-France et des risques sanitaires par Santé Publique France, sur la base d’indicateurs de mortalité et de morbidité en lien avec la chaleur et suivis quotidiennement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Santé Publique France développe également des études étiologiques afin de quantifier l’impact de la température sur la mortalité, et collabore avec des équipes de chercheurs français et internationaux dans le but de prédire les impacts présents et futurs du changement climatique pour orienter la prévention, et pour évaluer les bénéfices sanitaires des mesures d’adaptation et des politiques d’atténuation.
 
@@ -2794,7 +2705,6 @@ La prévention des risques infectieux émergents comporte l’élaboration et la
 S’agissant de la préparation des crises sanitaires, La DGS conduit une politique d’exercices de crises sanitaires visant à renforcer la préparation et la professionnalisation de l’ensemble des acteurs concernés. L’action 16 contribue à financer cette politique, prépondérante dans le contexte actuel de menaces, notamment terroristes.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 97 -->
 
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION (206)
 
@@ -2827,7 +2737,6 @@ En matière de santé animale, l’action 2 « Lutte contre les maladies animale
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Précisions quant à l’évaluation des crédits alloués à la politique climatique Action 2 : Les montants sont estimés à partir de l’hypothèse de « parts climat constantes » par rapport à la constatation sur les crédits réalisés 2014. Action 7 : Une partie des versements effectués par la France au Fonds Européen de Développement (FED) finance la lutte contre le changement climatique dans des pays de la ZSP ou des PMA. Mais il n’est pas possible d’évaluer la part exacte de la contribution française au FED dévolue à la lutte contre les changements climatiques. Action 8 : Le montant est évalué à 1 M€.
 
@@ -2852,7 +2761,6 @@ Action 7 : « coopération communautaire ». Une partie des versements effectué
 La part du FED dévolue au changement climatique n’est pas connue précisément : d’une part, car dans le système de comptabilisation du FED, le climat est regroupé avec l’environnement et les ressources naturelles ; d’autre part, car tous les projets à co-bénéfices climat dans les secteurs tels que l’agriculture durable ou les infrastructures ne sont pas actuellement comptabilisés.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 99 -->
 
 La France contribue de manière globale au FED avec une clé de contribution de 17,81 %. Elle est ainsi le deuxième contributeur du FED et sa contribution totale s’élève à 5,43 Md€.
 
@@ -2875,7 +2783,6 @@ Ainsi, en Afrique subsaharienne et dans les pays les moins avancés (PMA), l’a
 Le soutien à la mise en œuvre des NDC de 15 pays d’Afrique, de PMA et de petits États insulaires en développement, s’appuie sur un financement de 30 M€ de l’AFD. Cette Facilité est mise en œuvre pour une de ses composantes par Expertise France, qui est également l'opérateur désormais en charge de la gestion de nos experts techniques internationaux (ETI).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p100-t164 pages=100 -->
 - **Titre** : SOUTIEN DE LA POLITIQUE DE LA DÉFENSE (212)
@@ -2911,7 +2818,6 @@ Le déploiement d’un outil de suivi des fluides (OSF), complété d’un dispo
 [^12]: 12 La rénovation énergétique du quartier militaire Roc Noir hébergeant le 13 e bataillon de Chasseurs Alpins à Chambéry, a fait l’objet d’un CPE, notifié en 2011, qui prévoit que les performances énergétiques (46 % d’économies d’énergie) et environnementales (émissions de CO2 réduites de 50 %) du quartier sont garanties par le partenaire privé (EDF Optimal Solutions) pendant 18 ans, à travers un système de bonus/malus. Pour le ministère, la charge de l’investissement réalisé par le partenaire est lissée dans le temps sous forme de loyers annuels fixes, dont une partie est financée par les économies d’énergies réalisées. Au-delà des strictes économies d’énergie, l’opération permet l’amélioration du confort thermique des occupants, ainsi que la modernisation et, donc, la valorisation du patrimoine.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 101 DPT -->
 
 2013, démontre l’intérêt de ce type de contrat, avec une réduction des consommations et des émissions de gaz à effet de serre de l’ordre de 50 %, pour des investissements variant entre 200 et 250 €/m² chauffé.
 
@@ -2947,7 +2853,6 @@ Le programme 214 finance notamment des actions d’amélioration des performance
 [^13]: 13 Décret n° 2016-1821 du 21 décembre 2016 relatif aux constructions à énergie positive et à haute performance environnementale sous maîtrise d’ouvrage de l’État, de ses établissements publics ou des collectivités territoriales ; décret n° 2017-918 du 9 mai 2017 relatif aux obligations d’amélioration de la performance énergétique dans les bâtiments existants à usage tertiaire.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE CLIMATIQUE
 
@@ -2985,7 +2890,6 @@ Précisions quant à l’évaluation des crédits liés à la politique climatiq
 Pour l'action 1, sont considérés la réalisation d'un bilan carbone, l'achat de véhicules électriques et l'installation de bornes de recharges pour ces véhicules ; Pour l'action 2, les crédits pris en compte correspondent à des crédits de la sous-action 22 « Études » engagés en 2018. Ils concernent les études visant l’atténuation des impacts sur le changement climatique ; Pour l'action 4, le chantier le plus significatif est lié à la rénovation thermique du site parisien de Lowendal, qui relève à partir du PLF 2019 du programme 723 et non du programme 215.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 103 DPT -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3030,7 +2934,6 @@ L'analyse de l'efficience des aides du second pilier de la PAC, de la durabilit�
 Le nouveau schéma pluriannuel de stratégie immobilière prévoit une amélioration de la performance environnementale grâce à la réhabilitation énergétique des deux pôles d'administration centrale, en particulier le site de Lowendal et de certaines DAAF. Les travaux de rénovation privilégient aussi la lumière naturelle, l'utilisation de détecteurs de présence et de LEDs afin de diminuer la consommation d'énergie tout en conservant le confort des agents.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le ministère de l’agriculture s'est engagé également avec le ministère de l’environnement dans la réalisation d'une plate-forme d'hébergement de baies informatiques et d'infrastructure à la demande (type cloud privé) afin de gagner en efficacité, en autonomie et en qualité, et de réduire leur empreinte énergétique. OSHIMAE (offre de service d’hébergement inter-ministériel agriculture-écologie) est aussi novateur car le projet se veut ouvert à de nouveaux bénéficiaires (IGN, ENFA, SGAR, etc.). Le site d'Auzeville du MAA sera éco-responsable démontrant ainsi la capacité de l’État à se montrer innovant dans sa démarche et son organisation tout en étant soucieux de développer des projets respectueux de l’environnement. Le projet est à ce titre financé par le programme d’investissements d’avenir (PIA).
 
@@ -3068,7 +2971,6 @@ Pour l’action 7 : les crédits de personnel des agents de la DAEI ayant une mi
 Pour l’action 23 : l’estimation des crédits de personnel des agents de la DGEC et des services déconcentrés ayant une mission directement ou indirectement en lien avec la lutte contre le changement climatique, correspond à 218,5 ETP en 2018.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 105 DPT -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3107,7 +3009,6 @@ Au titre de l'action 23 seront mobilisés en PLF 2018 la somme de 19,7 M€corre
 - Au sein des services déconcentrés, il s'agit des agents participant à la mise en œuvre de la politique climatique, par la comptabilisation du temps de travail prévu pour la prise en compte des enjeux de l’énergie, du climat et de l’air dans les outils de planification territoriale (volets CAE des SRADDET, PCAET), l’amélioration de l’efficacité énergétique (audits énergétiques, bilans GES, plans de performance énergétique des électrointensifs),la promotion et l’accompagnement du développement des énergies renouvelables, le suivi et le renouvellement des concessions hydroélectriques.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES (302)
 
@@ -3136,7 +3037,6 @@ Les dispositifs destinés à favoriser le développement des biocarburants. La f
 L’action n° 5 « Fiscalité douanière, énergétique et environnementale » (anciennement « Encadrement des filières économiques et fiscalité douanière, énergétique et environnementale ») du programme 302 a pour finalité, notamment, la gestion des droits et taxes confiés à la DGDDI selon des procédures optimisées assurant à la fois un niveau élevé de contrôle et une qualité de service fiscal aux entreprises et aux particuliers par la dématérialisation, la simplification des procédures et la réduction des délais de traitement en lien avec les dispositifs de dédouanement. Elle représente 16,8 % des crédits affectés au programme 302.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 107 DPT -->
 
 Le programme 302 est chargé de la mise en œuvre de mesures réglementaires « climat » (défiscalisation des biocarburants, taxes intérieures de consommation de produits énergétiques) mais ne porte aucune mesure budgétaire ni dépense fiscale « climat ».
 
@@ -3171,7 +3071,6 @@ La structuration des marchés afférents ne permettant pas de spécifier la part
 Dans ce cadre, la contribution en crédits de paiement du programme 307 à la lutte contre le changement climatique s’est élevée en 2017 à 3,83 M€. En 2018, cette contribution atteint 4,97 M€ ; en 2019 elle représentera 5,15 M€. Il n’est pas tenu compte des travaux de petit entretien. Il n’est en effet pas possible d’identifier ceux qui sont dédiés à l’amélioration énergétique stricto sensu ou de définir un ratio permettant de les estimer forfaitairement. Au demeurant, ces dépenses demeurent minimes en comparaison des dépenses d’investissement.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p108-t204 pages=108 -->
 - **Titre** : RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS (348)
@@ -3201,7 +3100,6 @@ Ce programme a donc vocation, dans le cadre des objectifs de la politique immobi
 Ce nouveau programme contribue à la réalisation du GPI à travers deux de ses priorités : accélérer la transition énergétique et construire l’État à l’âge numérique, dans son volet « investir aujourd’hui dans l’action publique pour dépenser moins demain ». S’agissant de la transition énergétique, des travaux lourds de rénovation et de restructuration offrent l’occasion d’améliorer l’isolation des immeubles, de retenir des équipements permettant de réduire les consommations de fluides. Par ailleurs, la remise à niveau du parc immobilier permettra in fine de réduire les moyens consacrés aux dépenses d’entretien et de pouvoir développer une politique préventive d’entretien plus économique sur la durée.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 109 DPT -->
 
 Afin d’accélérer la transition énergétique du parc immobilier de l’État et de moderniser les administrations publiques, les cités administratives font l’objet d’un grand plan de rénovation sur cinq ans, doté d’un milliard d’euros. Ce programme permet également sur le plan budgétaire d’engager une rationalisation des dépenses immobilières ayant trait aux cités administratives.
 
@@ -3241,7 +3139,6 @@ Action 2 : Les crédits pris en compte correspondent à la somme des crédits re
 - Le projet SESAR Dorénavant, l’ensemble des dépenses alloués à la politique climatique sont regroupées dans cette action suite au report en action 2 de l’ensemble des opérations portées au titre du projet SESAR, dont le volet technique.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3272,7 +3169,6 @@ Au titre de cette action, la DSNA :
 La DSNA participe également à la phase de développement du programme SESAR dont l’objectif est de valider les futurs systèmes de navigation aérienne et de communication entre le sol et les aéronefs qui entreront en service dans les années à venir. La DSNA participe ainsi à la définition des outils permettant aux pilotes et aux contrôleurs aériens de concilier des profils de vol optimaux en termes de consommation avec les impératifs de sécurité.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 111 DPT -->
 
 Par exemple, le développement d’un outil d’aide à la gestion anticipée des arrivées à Londres par le centre de Reims a permis de valider ce concept permettant de réaliser des économies de carburant et d’émissions de CO2.
 
@@ -3306,7 +3202,6 @@ L’Action 1 consiste, entre autres activités, à animer le soutien à la reche
 Elle concourt aussi à l’insertion de l’aviation dans le système communautaire d’échange des quotas d’émission des gaz à effet de serre (en anglais Emission Trading Scheme – ETS). Au travers de ce dispositif, défini par la directive 2008/101/CE et par les articles L.229-5 à L.229-19 et R.229-37 du code de l’environnement et R.160 du code de l’aviation civile, en vigueur depuis 2012, l’administration (i) organise la mise en œuvre des règles européennes et vérifie notamment les déclarations des transporteurs en s’appuyant sur des outils développés par la Commission (le financement annuel de cet outil constitue la majeure partie des AE et CP de la politique climatique du P614),  (ii) participe aux travaux de révision de ces règles dans la perspective, en particulier, de la prise en compte de l’accord obtenu sur le CORSIA et (iii) assure les relations avec l’administrateur français du registre européen des quotas (caisse des dépôts et consignations) et l’assistance aux utilisateurs.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L’action 1 comporte également les mesures qui contribuent à la modernisation des flottes d’avions fréquentant la France et donc indirectement à la politique climatique. Ainsi, les restrictions d’exploitation mises en place sur les principaux aéroports français pour limiter les nuisances sonores et la taxe sur les nuisances sonores aériennes (TNSA), très fortement modulée selon les performances environnementales des aéronefs, conduisent à utiliser les appareils de nouvelle génération, offrant un meilleur bilan environnemental.
 
@@ -3341,7 +3236,6 @@ Dans le cadre de la rénovation de la politique immobilière de l’État, déci
 C’est à partir du recueil des différentes programmations et de leur analyse que le responsable de programme priorise les projets et ajuste en conséquence les niveaux de mises à disposition de crédits pour chaque BOP (budget opérationnel de programme). Cet exercice de priorisation est réalisé selon une approche globale et interministérielle et permet de privilégier, pour les mises à disposition de crédits, les projets les plus conformes aux objectifs fixés par la politique immobilière de l’État (rationalisation des surfaces, transition écologique, qualité de vie des agents, accueil des usagers) et les plus vertueux au plan économique (gains fonctionnels pour les services et marges d’optimisation budgétaire).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 113 DPT -->
 
 S’agissant en particulier de l’entretien à la charge du propriétaire, la stratégie du programme s’articule autour d'un objectif de gestion efficace et économe du parc immobilier et d’exemplarité. Il s’agit de développer la maintenance et la remise en état et en conformité des bâtiments, sources d’économies d'énergie et budgétaires sur le long terme et d’assurer la réalisation des contrôles réglementaires.
 
@@ -3366,7 +3260,6 @@ Ce programme est constitué de quatre actions, dont trois contribuent à la poli
 - Action 14 « gros entretien, réhabilitation, mise en conformité et remise en état » Une partie des dépenses relatives aux travaux lourds (remise en état et mise en conformité) est attribuable à l’effort de l’État en matière de réduction de la consommation énergétique. Ces travaux portent en effet, pour une partie substantielle sur des améliorations énergétiques, au travers d’actions sur l’isolation, le remplacement d’équipements obsolètes et fortement consommateurs d’énergie (menuiseries extérieures, chaudière…), l’optimisation de l’éclairage, l’amélioration des rendements de chauffage… Ces travaux constituent de réelles contributions à la baisse des consommations énergétiques.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p114-t164 pages=114 -->
 - **Titre** : STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE (751)
@@ -3408,7 +3301,6 @@ L’action 2 « Centre national de traitement » recouvre l’ensemble des dépe
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 115 DPT -->
 
 Précisions quant à l’évaluation des crédits alloués à la politique climatique Les dépenses du programme 764 peuvent être intégralement attribuées à la lutte contre le changement climatique.
 
@@ -3445,7 +3337,6 @@ Les coûts de ce soutien aux énergies renouvelables sont portés par le program
 Le développement des énergies renouvelables est un axe majeur de réduction des émissions de gaz à effet de serre.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L’action 2 « Soutien à l’effacement de consommation électrique » correspond au financement des appels d’offres prévus par l’article L271-4 du code de l’énergie visant à développer les capacités d’effacement de consommation électrique. Ces appels d’offres seront organisés à partir de 2018. Le montant est par conséquent nul pour 2017. Pour 2017, l’ancien dispositif de soutien aux effacements a été prolongé, celui-ci étant financé par le tarif d’utilisation des réseaux publics d’électricité (TURPE).
 
@@ -3471,7 +3362,6 @@ L’objectif stratégique du programme 775 sera donc pour la programmation 2014-
 \1. Anticipation et adaptation aux dynamiques globales de changement ; 2. Conception et conduite de systèmes de production diversifiés et économiquement viables dans tous les territoires, basés sur les principes de l’agro-écologie en valorisant l’approche systémique.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 117 DPT -->
 
 Ces thématiques prioritaires sont réparties en plusieurs sous-thématiques :
 
@@ -3516,7 +3406,6 @@ Ces thématiques prioritaires sont réparties en plusieurs sous-thématiques :
 Le programme 776 « Recherche appliquée et innovation en agriculture » est chargé de soutenir la mise en œuvre d'actions de recherche appliquée, d'études et d'expérimentations (principalement par les instituts techniques), ainsi que de détecter les innovations de terrain, de permettre leur analyse et de faciliter leur diffusion. Les orientations scientifiques et techniques du programme 776 déclinent les priorités du Programme national de développement agricole et rural (PNDAR), définies pour la période 2014-2020.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE CLIMATIQUE
 
@@ -3561,7 +3450,6 @@ Le changement climatique figure en outre explicitement parmi les thèmes des app
 - BEEF CARBON : le plan carbone de la production bovine française, porté par l’Institut de l’élevage, lauréat de l’appel à projets Innovation et Partenariat 2015, subventionné à hauteur de 496 838 € ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 119 DPT -->
 
 - RePP'Air : Réduction des Produits Phytosanitaires dans l'Air, porté par la Chambre régionale d’agriculture du Grand Est, lauréat de l’appel à projets Innovation et Partenariat 2016, subventionné à hauteur de 497 209 € ;
 
@@ -3600,7 +3488,6 @@ Le programme 785 a pour objectif de financer l’exploitation des trains d’éq
 Le programme participe à la mise en œuvre des objectifs de report modal indispensables à la réduction des émissions de gaz à effet de serre du secteur des transports en offrant une alternative attractive à l’usage de la voiture, en complément des services ferroviaires à grande vitesse et régionaux. Le programme participe indirectement à la lutte contre le changement climatique, en permettant le maintien d’une offre ferroviaire, évitant ainsi un report de déplacements du mode ferroviaire vers le mode routier individuel, plus consommateur en énergie fossile par passager kilomètre déplacé.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE CLIMATIQUE
 
@@ -3629,7 +3516,6 @@ Le programme 786 a pour objectif de garantir dans le temps la qualité du servic
 Le programme participe à la mise en œuvre des objectifs de report modal indispensables à la réduction des émissions de gaz à effet de serre du secteur des transports en offrant une alternative attractive à l’usage de la voiture, en complément des services ferroviaires à grande vitesse et régionaux. Le programme participe indirectement à la lutte contre le changement climatique en permettant le maintien d’une offre ferroviaire, évitant ainsi un report de déplacements du mode ferroviaire vers le mode routier individuel, plus consommateur en énergie fossile par passager kilomètre déplacé.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 121 DPT -->
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE CLIMATIQUE
 
@@ -3661,7 +3547,6 @@ Le mécanisme incitatif d’aides à l’acquisition de véhicules propres du pr
 - stimuler l’innovation technologique des constructeurs pour que leur offre soit constituée de gammes de véhicules électriques et hybrides rechargeables.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE CLIMATIQUE
 
@@ -3695,7 +3580,6 @@ Ce dispositif vise d’une part à renforcer le développement des véhicules é
 L’importance relative de ces deux objectifs peut être estimée à environ 60% pour la qualité de l’air et 40 % pour la réduction des émissions de gaz à effets de serre. La part climat appliquée au total des dépenses pour la prime à la conversion est donc de 40 %.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 123 DPT -->
 
 <!-- tableau id=p123-t188 pages=123 -->
 - **Titre** : OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES (LIBELLÉ MODIFIÉ) (794)
@@ -3728,7 +3612,6 @@ Les dépenses du programme concourant à cette politique ont vocation à :
 Le programme 794 a donné lieu à une très faible consommation de crédits en 2017, qui tient principalement à l’absence de projets significatifs présentés en outre-mer. La reprise du programme d’électrification du cirque de Mafate sur l’île de La Réunion, engagée en 2018 et qui devrait mobiliser des moyens financiers importants d’ici 2020, devrait favoriser une meilleure consommation dans les années à venir.
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES -->
 
 # Lutte contre le changement climatique
 
@@ -3737,7 +3620,6 @@ Le programme 794 a donné lieu à une très faible consommation de crédits en 2
 ### LUTTE CONTRE LE CHANGEMENT CLIMATIQUE
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p126-t203 pages=126 -->
 - **Titre** : TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
@@ -3768,7 +3650,6 @@ Le programme 794 a donné lieu à une très faible consommation de crédits en 2
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 127 DPT -->
 
 ### RENFORCEMENT DE LA TERRITORIALISATION DE LA POLITIQUE CLIMATIQUE ET ÉNERGÉTIQUE
 
@@ -3803,7 +3684,6 @@ Chaleur ;
 La définition et la réalisation des contrats de projet État-région (CPER) et des Programmes Opérationnels (PO) du FEDER continuent de faire l’objet d’un objectif de neutralité carbone. La méthode NECATER de la Délégation interministérielle à l'aménagement du territoire et à l’attractivité régionale (DATAR) permet ainsi d’évaluer l’impact carbone d’un programme d’investissement en prenant en compte l’ensemble du cycle de vie des projets financés. NECATER a fait l'objet d'un développement en 2010. Sa version 3, dont les résultats sont présentés ci-dessous, permet désormais d'affiner les calculs initialement réalisés à partir des seules maquettes financières pour valoriser les données financières et qualitatives réelles des programmes. Il n’en demeure pas moins important de considérer les résultats avec précaution, du fait des incertitudes inhérentes à toute modélisation.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 Selon le modèle, les opérations financées au titre des PO 2007-2013 émettent près de 9 Mteq.CO 2 pour leur phase de réalisation Sur la durée de vie des projets financés, les PO FEDER atteindraient la neutralité carbone en 2027 : indice variant entre + 62 et – 62 selon les PO 2007-2013, pour une moyenne nationale de +6 (la neutralité étant comprise entre -15 et +15). Le thème prioritaire UE « R&D » est le principal émetteur du fait d’une orientation marquée sur la construction neuve et le développement économique. Il est suivi des thèmes prioritaires « culture », « rénovation / réhabilitation urbaine » et « infrastructures sociales ». Le thème prioritaire « énergie » concentre l’essentiel des compensations, grâce aux opérations de maîtrise de l’énergie, d’énergies renouvelables, et de réhabilitation de bâtiments. Le bâtiment constitue le principal levier d’action pour améliorer la neutralité (renforcer la performance énergétique et privilégier la réhabilitation plutôt que la construction neuve).
 
@@ -3814,7 +3694,6 @@ Les axes « agriculture et pêche », « enseignement supérieur », et « amén
 Les compensations en termes d’émissions sont principalement liées à l’axe ADEME (maîtrise de l’énergie, énergies renouvelables, etc.) et à l’axe « équipement de transport » (transport collectif, transport multimodal, etc.).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 129 DPT -->
 
 Le lien suivant donne des informations complémentaires sur le modèle NECATER ainsi que des résultats plus détaillés sur l’évaluation des PO et CPER. En annexe de ce document, une note commune DATAR/ADEME/MEDDTL vient préciser les champs de pertinence de chacun des outils nationaux de mesure des émissions de GES, dans un but de clarification de la complémentarité de ces outils. http://www.europe-en-france.gouv.fr/content/download/13622/107000/file/Necater.pdf
 
@@ -3827,7 +3706,6 @@ La gestion des fonds européens est encadrée en France par l’accord de parten
 [^14]: 14 Plus de détails sur http://www.partenariat20142020.fr/
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 La production primaire (forêt, agriculture, pêche et aquaculture) est devenue un enjeu majeur de la transition vers une économie à faible teneur en carbone dans tous les secteurs économiques. L’amélioration de la performance énergétique des bâtiments le principal levier 16 pour atteindre les objectifs d’efficacité énergétique et de réduction de GES que s’est fixée la France, mais cette politique devra également viser une amélioration de la qualité de l’air intérieur et extérieur17.
 
@@ -3844,7 +3722,6 @@ Les priorités d’investissement devront être définies en étroite cohérence
 [^17]: 17 « Cette politique devra être compatible avec une amélioration de la qualité de l’air intérieur et extérieur »
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 131 DPT -->
 
 ### ACTIVITÉS CLIMAT DE L’AGENCE DE L’ENVIRONNEMENT ET DE LA MAÎTRISE DE L’ÉNERGIE (ADEME)
 
@@ -3859,7 +3736,6 @@ L’État a missionné l’ADEME pour accompagner la mise en œuvre de la politi
 Concernant la recherche et l'innovation, l’ADEME soutient des projets de recherche et d'innovation au travers d'appels à projets de recherche et des appels à projets sur les investissements d'avenir dans les domaines des technologies bas carbone (hors nucléaire), de l'efficacité énergétique des transports (dont mobilité) et des bâtiments, de l'urbanisme et de l'agriculture. Du fait du programme des Investissements d'Avenir, les efforts budgétaires portent à partir de 2011 en majorité sur les technologies bas-carbone (énergies renouvelables, hydrogène, CSC et stockage), le transport et les bâtiments.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 En 2016, deux appels à projets de recherche ont été lancés autour de la comptabilité carbone et du changement climatique :
 
@@ -3890,7 +3766,6 @@ Bâtiments : dans le cadre du Plan de rénovation énergétique de l'habitat, l�
 - Nouvelle édition de l’appel à projets dans le cadre des Investissements d’Avenir : « Méthodes industrielles pour la rénovation et la construction »
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 133 DPT -->
 
 Agriculture et forêt : l'ADEME contribue à l'amélioration des connaissances sur l'atténuation du changement climatique par les secteurs agricole et forestier et la sensibilisation des acteurs concernés. Ainsi, dans la suite de l'appel à projet de recherche REACCTIF (Recherche sur l'Atténuation du Changement ClimaTique pour l'agriculture et la Forêt), l'Agence a lancé en 2016 un nouvel appel intitulé GRAINE (Gérer, produire, valoriser les biomasses, pour une bioéconomie au service de la transition écologique et énergétique) où les questions climatiques gardent toute leur place. L'ADEME a de plus accompagné plusieurs études prospectives sur l'agriculture et le changement climatique, dans lesquelles notamment elle actualise ses scénarios énergie – GES dans le secteur agricole à 2035 et où elle propose une première analyse des dimensions socio-économiques des scénarios. Par ailleurs, dans la suite de son recueil de fiches sur les pratiques agricoles durables, notamment pour la préservation du climat, l'ADEME réalise actuellement une brochure pour mettre en évidence le rôle des acteurs des filières agroalimentaires dans la diffusion des pratiques sur le terrain. L'ADEME soutient par ailleurs le volet "changement climatique" du programme de surveillance de la qualité des sols dans le cadre du GIS Sol. L'Agence s'investit également sur le sujet du changement d'affectation des sols et ses impacts sur le changement climatique. Dans le cadre de la COP 21, elle a animé plusieurs évènements sur la question du stockage de carbone dans les sols, en vue d'accompagner l'initiative 4 pour 1000. L'ADEME poursuit son action sur l'aide à la décision via les outils et démarches de diagnostic notamment ClimAgri®, à l'échelle des territoires avec une cinquantaine de diagnostics territoriaux réalisés ou en cours. AGRIBALYSE, à l'échelle des produits, présente désormais une base de données de plus de 144 ICV (Inventaires de cycle de vie) des productions agricoles françaises, avec notamment un indicateur d'impact GES. Le projet AGRIBALYSE se poursuit dans un objectif d'Eco-Conception. L'ADEME s'investit par ailleurs depuis quelques années sur le sujet de l'alimentation durable et notamment les liens entre l'alimentation et le changement climatique (en 2014, elle a publié la prospective sur la consommation durable, comprenant une partie sur l'alimentation). Sur le sujet de l'adaptation, elle accompagne les chambres d'agriculture sur des démarches d'observation et de prospective (ORACLE et Agriaccept). Dans le domaine de la forêt, l'ADEME a conduit un appel à projets sur la mobilisation de la biomasse visant le développement des filières bois énergie et une amélioration de la gestion sylvicole permettant d'augmenter le stockage de carbone. En deux ans, 43 projets collectifs ont été retenus permettant une implication de plus de 200 acteurs de la filière et de milliers de propriétaires forestiers.Par ailleurs, l'ADEME et le MAAF sont impliqués dans l'ERANET + "WoodWisdom" visant l'innovation dans les filières bois, notamment par rapport au changement climatique. 12 projets de recherche internationale impliquant des équipes françaises ont été retenus en 2014.Via le programme des Investissements d'avenir, l'Agence s'implique sur la partie amont des secteurs agricole et forestier. Avec l'appel à projet "Agriculture éco-efficiente", elle accompagne les projets innovants portés par les entreprises diffusant une offre technologique en France et à l'étranger avec pour objectif de réduire l'intensité énergétique et les gaz à effet de serre et de favoriser les économies de ressources de l'agriculture et de la filière bois.
 
@@ -3899,7 +3774,6 @@ La nouvelle loi de transition énergétique conforte la généralisation des pla
 Dans le cadre de ces travaux de prospective, l'ADEME a évalué l'impact économique de son scenario "mix électrique 100 % renouvelable à 2050" et accompagne techniquement la DGEC dans le nouvel exercice biennal d'élaboration de scénarios énergétiques pour la France. L'ADEME finance par ailleurs des travaux sur l'identification des flux financiers dédiés au climat en France.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 Les actions de l’ADEME consacrées à l’aide à la réalisation dans le domaine de l’efficacité énergétique et des énergies renouvelables ont été évaluées. Elles correspondent en 2014 à environ 818 000 Téq CO 2 évitées, sur un périmètre limité :
 
@@ -3925,7 +3799,6 @@ Les EIE constituent également un des socles du réseau des PRIS évoqué préc�
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 135 DPT -->
 
 ### MARCHÉ INTERNATIONAL DU CARBONE – ÉVOLUTION DES MARCHÉS CARBONE
 
@@ -3952,7 +3825,6 @@ Si le protocole de Kyoto a constitué la pièce maîtresse de la mise en œuvre 
 À la suite des difficultés rencontrées en 2009 lorsqu'un accord contraignant n'a pu être adopté à la COP15 (Copenhague), les COP suivantes ont privilégié une approche de prise d’engagements « venant du bas » (bottom-up) et délaissant celle imposée « par le haut » (top-down) appliquée dans le cadre du protocole de Kyoto. Les Parties se sont ainsi mises d’accord pour s'engager de leur propre initiative, selon leurs capacités et leur contexte national. Cette nouvelle approche a permis de partir sur de nouvelles bases mieux acceptées, ce qui a contribué à l’adoption de l’Accord de Paris à la COP21. Parmi les décisions importantes prises durant cette période, on citera l’engagement de la part des pays développés de mobiliser conjointement 100 milliards de dollars par an d’ici 2020 pour aider les pays en développement, notamment via le Fonds Vert, ou la poursuite des travaux initiés sur les pertes et dommages permettant un approfondissement de la question de la gestion du risque climatique.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 ### Obtention du premier accord universel pour le climat à Paris
 
@@ -3983,7 +3855,6 @@ Entre 2005 et 2013, la part des émissions mondiales couvertes par un système d
 Le marché carbone européen n’est donc plus le seul en son genre au niveau mondial, même s’il est de loin le plus important marché en volume et en valeur (EU ETS : 2 Gt en 2013).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 137 DPT -->
 
 Les marchés carbone couvrent 40 % du PIB mondial et 9 % des émissions dans 35 pays, 13États ou Provinces et 7 villes (sources : ICAP status report 2015-I4CE, octobre 2015). Ce succès grandissant est lié au fait que les marchés carbone ont des modalités adaptables en fonction des spécificités domestiques, et notamment des structures d’émissions de gaz à effet de serre. Un prix unique du carbone au niveau international n’est pas encore atteint comme cela était envisagé dans le cadre du Protocole de Kyoto, mais le développement des initiatives de connexion entre marchés pourrait mener à terme à une convergence progressive des prix du carbone.
 
@@ -4004,7 +3875,6 @@ En complément des enchères, des échanges de quotas européens sont réalisés
 [^19]: 19 Les installations du secteur de la production d’électricité ne sont plus éligibles à des allocations gratuites, sauf exemption temporaire pour huit pays d’Europe centrale et orientale. Pour les autres secteurs, les allocations gratuites sont désormais calculées sur la base de référentiels sectoriels harmonisés au niveau communautaire : les secteurs considérés comme exposés à un risque de « fuites de carbone » (c’est-à-dire à la délocalisation des industries les plus intensives en énergie vers des pays n’imposant pas de réglementation contraignante sur l’émission de gaz à effet de serre.) reçoivent des quotas gratuits à hauteur de 100% du référentiel sectoriel, pour les autres secteurs, la part de quotas gratuits décroît de 80% du référentiel en 2013 à 30% en 2020.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 ### La proposition de réforme structurelle pour l’EU ETS
 
@@ -4027,7 +3897,6 @@ Du fait de ses obligations au titre du protocole de Kyoto, la France dispose d�
 Fin octobre 2015 la France s’est mise en conformité au titre de ses engagements pour la première période du protocole de Kyoto (2008-2012). Un rapport, dit d’ « apurement » (angl. true-up), qui rend compte des activités comptables de la Partie durant les 100 derniers jours, où est fourni notamment le détail des unités utilisées pour la conformité, a été rendu à la CCNUCC.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 139 DPT -->
 
 Pour information, la conformité a été réalisée avec :
 
@@ -4056,7 +3925,6 @@ Cette mesure concourt à l’atteinte des engagements communautaires de la Franc
 L’affectation des produits des enchères de quotas carbone à l’Anah permet également de respecter les dispositions de la directive européenne du 13 octobre 2003 qui prévoit que 50 % au moins des recettes tirées de la mise aux enchères des quotas soient utilisés notamment pour financer des mesures destinées à améliorer l'efficacité énergétique et l'isolation ou à fournir une aide financière afin de prendre en considération les aspects sociaux en ce qui concerne les ménages à revenus faibles et moyens.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 ### PANORAMA DES FINANCEMENTS CLIMAT
 
@@ -4069,7 +3937,6 @@ Ces investissements se répartissent entre 12,7 milliards d’euros pour l’eff
 La figure ci-dessous présente, de gauche à droite, les canaux par lesquels les financements sont mobilisés par les porteurs de projet pour réaliser les investissements dans les secteurs de consommation et de production d’énergie.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 141 DPT -->
 
 Le financement des investissements est rendu possible par une combinaison d’instruments :
 
@@ -4108,7 +3975,6 @@ La Stratégie nationale bas-carbone (SNBC) s’accompagne d’une étude d’imp
 - Le Panorama des financements climat inclut les investissements dans la filière nucléaire, pour la construction de nouveaux réacteurs et, dans l’édition 2016, pour la prolongation de la durée de vie des réacteurs existants. La filière nucléaire n’est pas couverte dans le DPT Climat.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 ### CONTRIBUTION DU MINISTÈRE DE L’ÉDUCATION À LA LUTTE CONTRE LE CHANGEMENT CLIMATIQUE
 
@@ -4133,7 +3999,6 @@ Deux autres exemples illustrent les actions concrètes prises pour participer à
 - Soutien annuel à l’association « Météo et Climat », présidée par Jean Jouzel, climatologue, récipiendaire du prix Nobel de la Paix, par le biais de subventions et de mobilisation de la communauté éducative pour la participation au « Forum annuel de la météo et du climat ». L’association porte aussi le prix annuel « météo et climat » marc-Perrin de Brichambaut en direction des écoles.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 143 DPT -->
 
 ### UN RENFORCEMENT DE LA MOBILISATION ACCOMPAGNANT L’ORGANISATION DE LA COP 21
 
@@ -4160,7 +4025,6 @@ On peut citer également d’autres actions en marge de la COP 21 :
 Enfin, l’administration centrale du MENESR a mis deux administrateurs civils à disposition du Secrétariat général de la COP pendant 15 mois, afin de soutenir l’effort de l’État pour l’accueil de la COP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
 ### PRINCIPALES ÉVOLUTIONS MÉTHODOLOGIQUES ENTRE DPT CLIMAT SUCCESSIFS
 
@@ -4193,7 +4057,6 @@ La part climat des dépenses en faveur des modes de transport les moins émetteu
 Dans le DPT Climat 2013, le prêt à taux-zéro bonifié (PTZ+) est sorti du périmètre de ce DPT, dans la mesure où son objectif principal est de faciliter l’accession à la propriété, et où son intérêt en termes d’émissions de gaz à effet de serre n’est que marginal (lié à la bonification accordée en cas d’acquisition de logements bénéficiant de labels de performance), qui s’est achevée en 2013 avec l’entrée en vigueur de la nouvelle réglementation thermique. À partir de ce même DPT, une attention particulière a également été accordée au non recouvrement des dépenses retenues dans le DPT Climat et le jaune environnement, afin que la somme des estimations budgétaires proposées dans ces documents puisse être utilisée pour l’estimation. Cette évolution méthodologique a notamment conduit à réviser la part des dépenses des programmes 149 et 154 (forêt et agriculture) retenues dans le DPT Climat. De même, la distinction entre dépenses d’adaptation et de prévention des risques plus généralement à également été affinée. Ainsi, alors que la totalité des crédits de l’action 11 « Recherche dans le domaine des risques » du programme 190 était comptabilisée jusqu’au DPT 2012 (213 M€ cette année-là) ; seuls les crédits de projets de recherche sur l’évaluation, la connaissance et la prévention des risques induits directement liés au changement climatique sont recensés, ne représentant que 2 % du montant total de l’action (4 M€ en 2013). De la même manière, alors que la totalité des crédits de l’action 10 « Prévention des risques naturels et hydrauliques » du programme 181 étaient jusque-là comptabilisées (63 M€ en 2012), seuls les crédits alloués aux études sur le littoral, liées aux risques de submersions marines et au plan national d’adaptation au changement climatique sont désormais pris en compte. Ils représentaient 3 M€ en 2013.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 Lutte contre le changement climatique ANNEXES 145 DPT -->
 
 À l’occasion de la préparation du même DPT, une nouvelle estimation des dépenses des organismes de recherche recensées dans le programme 187 a été utilisée lors de la compilation du DPT 2013 (74 M€ en 2012 alors que l’ancienne estimation présente dans le DPT 2012 évaluait à 44 M€ ces dépenses pour la même année).
 

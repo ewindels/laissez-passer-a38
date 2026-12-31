@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -158,7 +157,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## ACTION EXTÉRIEURE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -193,7 +191,6 @@ Trois programmes budgétaires concourent à l’accomplissement de ces objectifs
 Sous l'autorité du directeur général des affaires politiques et de sécurité, le programme 105 réunit une part majeure des moyens dévolus au MEAE pour conduire la politique étrangère de la France. Ces moyens représentaient, en 2020, 59 % des crédits hors personnel et 68 % des crédits de personnel de la mission (respectivement 29 % et 59 % à l’échelle du ministère).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 9 -->
 
 Au service de la mise en œuvre des trois objectifs assignés au programme 105 (« renforcer la sécurité internationale et la sécurité des Français », « promouvoir le multilatéralisme et construire l’Europe » et «assurer un service diplomatique efficient et de qualité »), ces moyens ont en 2020 :
 
@@ -218,7 +215,6 @@ Durant la crise, les consulats, service public de proximité, ont continué de f
 Par ailleurs, le réseau consulaire se réorganise et ses efforts sont particulièrement légitimés dans la perspective du monde de l’après Covid-19. Depuis de nombreuses années, l’administration consulaire est engagée sur la voie d’un recentrage de ses missions ainsi que d’une simplification et d’une dématérialisation de ses procédures : simplifier les démarches des usagers tout en réalisant des gains de productivité. La crise sanitaire a montré le besoin d’une dématérialisation accrue de nos procédures, pour simplifier les démarches de nos usagers, mais aussi pour sécuriser, sur le plan sanitaire, leurs relations avec l’administration.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### Programme 185 : diplomatie culturelle et d'influence
 
@@ -257,7 +253,6 @@ En 2020, les réflexions visant à définir les modalités de développement de 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 11 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -282,7 +277,6 @@ Concernant l’exploitation, malgré des difficultés liées à l’impossibilit
 La fermeture des frontières extérieures de l’Union européenne ainsi qu’une forte diminution des déplacements internationaux a provoqué une très forte chute de l'activité "visas" dans le réseau consulaire et explique la baisse significative de cet indicateur.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIF 2 : Développer l'attractivité de la France (P185)
 
@@ -312,7 +306,6 @@ Les actions de promotion de la Destination France ciblant les clientèles étran
 Il est à noter qu'Atout France travaille à la consolidation des données communiquées par les différents acteurs du tourisme au sein d’un observatoire destiné à permettre une meilleure analyse du secteur (remarque également valable concernant le sous-indicateur 2). Le développement de cette plateforme, qui permettra de remédier aux difficultés de chiffrage propres au secteur touristique, est par ailleurs inscrit dans les objectifs fixés au sein du contrat d’objectifs et de performance de l’opérateur Atout France. Elle devrait être opérationnelle en 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 13 -->
 
 ### Sous-indicateur « Recettes issues du tourisme »
 
@@ -325,7 +318,6 @@ L'écart entre le prévisionnel révisé (24 milliards d’euros) et le réalis�
 Ces résultats en berne de l'activité touristique nationale se retrouvent à l'échelle internationale. L'OMT a estimé la chute du nombre d'arrivées internationales à l'échelle mondiale à plus d'un milliard. Cette baisse brutale, qui suit des résultats en constante progression en 2018 et 2019, oblige mécaniquement à infléchir les objectifs initiaux pour envisager,en première approche, un retour à un niveau de recettes internationales équivalent à celles de 2019 seulement pour l’exercice 2023. Cette crise menace en outre selon l'OMT 100 à 130 millions d'emplois de par le monde.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -365,7 +357,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -413,7 +404,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -475,7 +465,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 17 -->
 
 <!-- p. 19 -->
 
@@ -486,7 +475,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -507,7 +495,6 @@ La France continue de mobiliser tous ses efforts, aux côtés de ses partenaires
 En Libye, elle a continué à appuyer les efforts des Nations unies pour mettre fin au conflit en cours et parvenir à une solution politique, indispensable pour stabiliser le pays et lutter durablement contre le terrorisme et les trafics de migrants. En Irak, la France a poursuivi ses efforts pour accompagner ce pays dans la réponse aux défis auxquels il fait face en matière de sécurité, de stabilisation, de reconstruction (projets emblématiques à Mossoul et dans le Sinjar), de réconciliation nationale et de mise en œuvre d’une gouvernance inclusive. En Syrie, la France a continué à appuyer les efforts des Nations unies, au Conseil de sécurité et en lien avec tous les acteurs concernés, en vue de la mise en place d’une transition politique crédible, conformément à la résolution 2533 du Conseil de sécurité des Nations unies, seule voie pour lutter durablement contre Daech, mettre fin à la guerre civile et permettre le retour volontaire des personnes réfugiées et déplacées. La France a agi sur le plan humanitaire, en Syrie et auprès des pays affectés par la crise des réfugiés (programme de 50 M€). S’agissant du conflit israélo-palestinien, l’action de la France en faveur du processus de paix en 2020 est demeurée concentrée sur la réaffirmation des paramètres internationaux et un soutien sur le terrain à la solution des deux États, au plus haut niveau comme dans le cadre du « groupe d’Amman » (réunions ministérielles France, Allemagne, Égypte et Jordanie), ainsi que sur la poursuite de l’assistance humanitaire. La France s’est également fortement mobilisée face à la crise économique et politique traversée par le Liban et qu’a aggravée l’explosion survenue dans le port de Beyrouth le 4 août, tant au plan politique (organisation de deux conférences internationales avec les Nations unies, trois déplacements du Président de la République) qu’en termes d’assistance humanitaire (pont aérien et maritime).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde BILAN STRATÉGIQUE Programme n° 105 21 -->
 
 Outre son investissement au Sahel, à titre bilatéral comme pour entretenir la mobilisation de la communauté internationale en faveur de la sécurité et du développement des pays de la région, la France s’est mobilisée pour catalyser l’aide aux États et aux populations les plus vulnérables du continent africain à faire face aux effets de la crise sanitaire, en lançant une initiative de soutien aux systèmes de santé africains, et en agissant dans le cadre du G20 et du Club de Paris pour obtenir un moratoire sur le remboursement des dettes publiques. Dans la région des Grands Lacs, la France a continué d’accompagner le processus de réforme en RDC et a contribué à l’élaboration de la Stratégie des Nations unies pour la consolidation de la paix, la prévention et la résolution des conflits dans la région. En RCA, la France a joué un rôle moteur pour favoriser la tenue des élections présidentielles et législatives. La France s’est également mobilisée politiquement et sous forme d’appui technique, en coordination avec l’UE, l’UA, la CEDEAO et les Nations unies pour favoriser la tenue d’élections dans de bonnes conditions au Burkina Faso, au Niger et au Ghana. Elle est également intervenue pour apaiser les tensions post-électorales en Côte d’Ivoire. La France a par ailleurs soutenu activement la transition démocratique au Soudan (organisation à Paris le 7 mai d’une réunion de coordination). La France a enfin cherché à affirmer sa présence dans l’océan indien (visites ministérielles au Mozambique, à Maurice et à Madagascar, adhésion à l’Association des États riverains de l’océan indien).
 
@@ -518,7 +505,6 @@ S’agissant de l’Europe centrale et orientale, la France est tout d’abord r
 La défense des droits de l’Homme et du droit international humanitaire sont de manière générale demeurés au cœur de notre action diplomatique en 2020. La France est restée pleinement mobilisée pour lutter contre l’impunité des crimes, notamment en Syrie, pour protéger les défenseurs des droits et pour préserver la possibilité pour les citoyens d’accéder à une information libre, plurielle et fiable. Elle a continué d’agir pour les droits des femmes, y compris les droits et la santé sexuels et reproductifs.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 BILAN STRATÉGIQUE PLR 2020 -->
 
 2) La France a, dans le contexte de la crise sanitaire, accru ses efforts pour affermir la souveraineté et l’unité de l’Union européenne et pour accroître la protection qu’elle assure aux citoyens européens . La France a ainsi d’abord agi pour renforcer la coopération entre États membres dans la gestion de la crise sanitaire et pour apporter une réponse à ses conséquences économiques. L’initiative lancée par la France et l’Allemagne au printemps 2020 a ainsi non seulement permis la création d’un ambitieux fonds de relance de 750 milliards d’euros mais également tracé la voie menant à la mise en place d’une stratégie santé de l’UE, au renforcement de la capacité de coordination et de réaction de l’Union européenne en matière sanitaire. La France s’est parallèlement impliquée dans la définition du cadre financier pluriannuel (CFP) adopté pour la période 2021-2027 comme, plus largement, dans la défense des intérêts économiques européens, à travers notamment les initiatives auxquelles elle a contribué pour renforcer la zone euro.
 
@@ -553,7 +539,6 @@ Elle a enfin poursuivi son soutien aux initiatives en matière de défense europ
 ### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -604,7 +589,6 @@ Sous-indicateur 1.2.1 « Nombre de consultations de la rubrique ‘Conseils aux 
 Les actions de la DCSD concourant aux thématiques prioritaires retenues dans le cadre des directives gouvernementales sont mises en œuvre géographiquement tant en Afrique que dans le reste du monde. Au regard de ces thématiques et des zones géographiques concernées, l’évaluation conduite est fondée pour chacune de ces zones sur dix pays prioritaires correspondant aux efforts majeurs en termes d’actions et de financements associés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ainsi déterminée, la réalisation pour 2020 de l’indicateur de la politique de coopération structurelle de sécurité et de défense s’établit à 75%.
 
@@ -643,7 +627,6 @@ La typologie des appels concernait des questions liées aux difficultés rencont
 Très peu d’appels ont nécessité un appui consulaire d’urgence.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 #### AXE 1 : LE TRAITEMENT DES PRINCIPALES CRISES PAR ZONES GÉOGRAPHIQUES
 
@@ -676,7 +659,6 @@ En 2020, le MEAE a poursuivi son action en faveur du traitement des principales 
 - Grands Lacs : la France a continué d’accompagner le processus de réforme en RDC et les efforts de stabilisation de l’Est du pays, à la fois sur le plan bilatéral et à travers son action aux Nations unies. C’est à l’initiative de la France qu’ont été adoptées des sanctions onusiennes contre le chef du groupe d’inspiration djihadiste ADF en février 2020, et que le Conseil de sécurité a renouvelé pour un an le mandat de la
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 MONUSCO en décembre. Dans le cadre du dialogue des partenaires du Groupe international de contact sur les Grands Lacs, la France a ontribué à l’élaboration de la Stratégie des Nations unies pour la consolidation de la paix, la prévention et la résolution des conflits dans la région des Grands Lacs, qui a été approuvée par le Secrétaire général des Nations unies et transmise au Conseil de sécurité fin 2020.
 
@@ -705,7 +687,6 @@ MONUSCO en décembre. Dans le cadre du dialogue des partenaires du Groupe intern
 - Dans le même temps, le ministère de l’Europe et des Affaires étrangères a coordonné pendant la 1ère vague (mars-juin) l’organisation du retour de nos compatriotes de passage ou vulnérables bloqués par la fermeture des frontières (plus de 53 000 personnes concernées en Afrique subsaharienne).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 - En parallèle à cette action de réponse aux crises, le ministère de l’Europe et des Affaires étrangères a continué son action en faveur du renouveau de notre relation avec le continent africain : le 28e sommet Afrique-France, qui devait se tenir à Bordeaux en juin 2020 sur le thème de « la ville durable », ayant dû être annulé en raison du contexte sanitaire mondial, les préparatifs d’un Nouveau Sommet Afrique France ont été engagés, qui se tiendra en juillet 2021 à Montpellier, sera centré sur les sociétés civiles et mettra en valeur les programmes menés en faveur de la jeunesse, de la culture, de l’entrepreneuriat, et du rôle des diasporas. Le vote de la loi du 24 décembre 2020 relative à la restitution de biens culturels à la république du Bénin et à la république du Sénégal s’inscrit également dans une nouvelle politique de coopération patrimoniale, scientifique et muséale avec les pays africains.
 
@@ -730,7 +711,6 @@ MONUSCO en décembre. Dans le cadre du dialogue des partenaires du Groupe intern
 - Adoption en février de la nouvelle méthodologie pour le processus d’adhésion à l’UE , appliquée en priorité aux pays des Balkans occidentaux.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 - Ouverture en mars des négociations d’adhésion à l’UE pour l’Albanie et la Macédoine du Nord.
 
@@ -759,7 +739,6 @@ En 2020, la direction ASD a porté une attention particulière aux évènements 
 - Soutien à la préservation du JCPoA face au retrait américain et au désengagement de l’Iran et promotion d’actions de surveillance et d’interception des transferts illicites en appui aux sanctions contre la Corée du Nord et à de nouvelles mesures. Réflexion en format européen sur les paramètres d’un instrument de maîtrise des armements relatif aux systèmes de portée intermédiaire et de plus courte portée au service de la sécurité européenne. Élaboration d’initiatives du P5 en vue de la Conférence d’examen du TNP reportée à 2021. Sensibilisation internationale à la nécessité de normes de comportement responsable dans l’espace.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 En 2020, les efforts de la DCSD ont porté sur les éléments suivants :
 
@@ -809,7 +788,6 @@ Sous-indicateur 2.1.1 - Evolution des mandats des opérations de maintien de la 
 = Nombre de mandats OMP clôturés ou en baisse à leur date de renouvellement / nombre de mandats OMP nouveaux ou renouvelés dans l’année. L’évolution du mandat s’apprécie au vu du nombre de personnels en uniforme (effectifs militaires et de police) dont le déploiement est autorisé par le Conseil de sécurité, et non plus au vu du budget de la mission comme présenté dans le PAP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Sous-indicateur 2.1.2 - Effectifs totaux des fonctionnaires internationaux français et comparaison avec autres effectifs
 
@@ -853,7 +831,6 @@ Concernant les administrateurs au sein du Secrétariat des Nations unies à New-
 ### Indicateur 2.2 « Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux »
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 ### Sous-indicateur 2.2.1 « Nombre de dossiers préparés dans le cadre des échéances européennes »
 
@@ -876,7 +853,6 @@ La réponse à la crise de la Covid a orienté les travaux des Nations unies aut
 Dans ce contexte, la France s’est particulièrement mobilisée pour la relance du multilatéralisme, notamment en organisant conjointement, avec l’Allemagne, une série de réunions de l’Alliance pour le multilatéralisme, portant notamment sur les enjeux de la réforme de la santé mondiale, autour de l’OMS.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La France a, par ailleurs, présidé le Conseil de Sécurité des Nations unies en juin 2020. Parmi les   résolutions adoptées sous cette présidence, on retiendra en particulier :
 
@@ -897,7 +873,6 @@ En 2020, la France a poursuivi son soutien actif et son suivi attentif de la ré
 \3. Troisième pilier de l’agenda de réforme du Secrétaire général, la réforme de la gestion vise à moderniser l’Organisation des Nations unies pour la rendre plus réactive et efficace, et à garantir le succès des réformes des deux autres piliers. Bien qu’encore en cours, la réforme a déjà permis de mettre en place les bases nécessaires pour la consolidation d’une culture de résultats à l’ONU. La procédure budgétaire a été ramenée à une base annuelle (à titre expérimental), refondue sur une logique de performance et rendue plus lisible. Les gestionnaires opérationnels, sur le terrain notamment, se sont vu conférer une délégation de pouvoir renforcée, accompagnée d’une transparence et d’un contrôle accru mais a posteriori. Sur le terrain et face à la crise liée à la Covid-19, cette décentralisation a permis aux Nations unies de réagir plus vite et de manière plus coordonnée que par le passé.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 #### AXE 3 : CONSTRUIRE L’EUROPE
 
@@ -930,7 +905,6 @@ Commentaires techniques
 Source des données : Direction des ressources humaines
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul :
 
@@ -982,7 +956,6 @@ Le sous-indicateur 2 « Ratio d’efficience bureautique » représente le coût
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 Commentaires techniques
 
@@ -1044,7 +1017,6 @@ Commentaires techniques
 Source des données : Mission des achats / Bureau de la politique et de l’ingénierie des achats
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul :
 
@@ -1077,7 +1049,6 @@ En 2020, le ratio s’est établi à 2,26%. Après application du schéma d’em
 Le ratio 2020 s’établit à 1 595 € par poste. Il est en baisse par rapport à la prévision actualisée 2020 (1  644 € /poste) en raison de dépenses moins élevées que prévues sur les trois activités principales : les postes de travail (8 M€), les solutions d’impression (0.6 M€) et les télécommunications individuelles (3,4 M€). Cette baisse est liée essentiellement au développement du travail à distance mis en place depuis le début de la crise sanitaire.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 ### 3.3 Efficience de la gestion immobilière
 
@@ -1110,7 +1081,6 @@ Les projets en cours sont SAPHIR et CROCUS.
 Le projet SAPHIR (Système d’Archivage Pour l’Histoire, l’Information et la Recherche) a pour but de mettre en œuvre un système d’archivage électronique et permet de répondre aux besoins de conservation au format électronique et sur le long terme de la totalité de la production dématérialisée du MEAE. L'écart calendaire (+ 33 %) s'explique par le nécessaire décalage des livraisons de Vitam, dont la dernière version a été livrée en 2020. L'augmentation du coût du projet (+ 46 %) résulte, quant à lui, de l'évolution du choix d'infrastructure (initialement Cloud externe, et revu pour un Cloud ministériel), mais surtout de la complexité fonctionnelle et technique de la mise en œuvre du logiciel Vitam.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Le projet CROCUS porte sur le développement d’un nouveau logiciel de gestion budgétaire et comptable à l’étranger en remplacement de COREGE. Le chantier est interministériel, la DGFiP/DSFiPE et l’AIFE (agence pour l’informatique financière de l’État) étant associées au projet. Au 01/01/2021, les pays de la zone euro et quelques autres pays utilisent l’application dont le déploiement généralisé à l’ensemble des postes est prévu en 2022. Le coût de projet (12,6 M€) est à ce jour conforme aux prévisions mais on constate un décalage calendaire d’une année.
 
@@ -1143,7 +1113,6 @@ Pour la performance économique 2020 (calculée à partir des marchés ministér
 Le contexte 2020 n’a pas été favorable à la performance économique, les objectifs premiers étant de s’assurer de réponse dans les mises en concurrence, des approvisionnements dans des délais acceptables, du maintien de la qualité des prestations attendues.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 39 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1198,7 +1167,6 @@ Le contexte 2020 n’a pas été favorable à la performance économique, les ob
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1245,7 +1213,6 @@ Le contexte 2020 n’a pas été favorable à la performance économique, les ob
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
 <!-- tableau id=p041-t225 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1288,7 +1255,6 @@ Le contexte 2020 n’a pas été favorable à la performance économique, les ob
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1333,7 +1299,6 @@ Le contexte 2020 n’a pas été favorable à la performance économique, les ob
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -1384,7 +1349,6 @@ Le contexte 2020 n’a pas été favorable à la performance économique, les ob
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1414,7 +1378,6 @@ Le contexte 2020 n’a pas été favorable à la performance économique, les ob
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1461,7 +1424,6 @@ Le contexte 2020 n’a pas été favorable à la performance économique, les ob
 Un amendement gouvernemental au PLF 2020 de 4 763 863 € en AE et CP a réduit les crédits HT2 du programme 105. Cet amendement a porté intégralement sur les opérations de maintien de la paix (OMP).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Crédits de titre 2
 
@@ -1504,7 +1466,6 @@ Une annulation de crédits hors titre 2 par décret en date du 3 septembre 2020 
 Aucun crédit n’a fait l’objet d’une annulation en loi de finances rectificative (LFR) sur le P105 HT2 en 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 47 -->
 
 ### Crédits de titre 2 :
 
@@ -1533,7 +1494,6 @@ Sur l'ensemble du périmètre ministériel, un gain au change est dégagé, nota
 Les fonds de concours et attributions de produits (hors titre 2) rattachés au titre de la gestion 2020 s’élèvent à 21,3 M€ (17,4 M€ au titre des fonds de concours et 3,9 M€ au titre des attributions de produits). Ils concernent principalement les participations de la Commission européenne aux dépenses de coopération militaire et de sécurité exposées par la France (2,7 M€), les dépenses du centre de crise et de soutien (6,9 M€) et les participations diverses aux dépenses du centre de crise et de soutien (6,5 M€). Ces deux derniers fonds ont été créés en 2020 dans le cadre de la crise sanitaire pour collecter les crédits liés aux divers remboursements, par l'UE (mécanisme de protection civile), les passagers ou les compagnies d'assurances, liés aux vols d’évacuation de Wuhan, aux vols de rapatriements ainsi qu'à la prise en charge de certaines évacuations sanitaires). Ils concernent également le produit des recettes perçues au titre de la location d'immeubles diplomatiques et consulaires situés à l'étranger (Investissement : 2,4 M€), la valorisation du patrimoine immatériel du ministère des affaires étrangères et européennes à l' étranger (771 K€) et les contributions au financement des dépenses de représentation des postes à l'étranger (participations de mécènes et l’organisation de la Fête nationale : 610 K€ ; en baisse par rapport l’an dernier en raison du contexte de la crise sanitaire, il a été recommandé à l’ensemble du réseau diplomatique d’effectuer des réceptions relatives au 14 juillet dans un format restreint et de recourir à une alternative de célébration notamment virtuelle et numérique).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1575,7 +1535,6 @@ Les crédits du programme 105 mis en réserve ont été dégelés en fin de gest
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 49 -->
 
 <!-- tableau id=p049-t128 pages=49 -->
 - **Unité** : (en ETPT)
@@ -1625,7 +1584,6 @@ Par catégorie LOLF, l’exécution 2020* s’établit comme suit :
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Sur l'ensemble du périmètre ministériel :
 
@@ -1667,7 +1625,6 @@ En gestion 2020, toutes catégories d’emplois confondues, la mise en œuvre du
 Les résultats présentés ci-dessous constituent le solde des mesures prises à l’étranger : le MEAE mène une gestion dynamique de son réseau afin de préserver son adaptation aux enjeux auxquels la diplomatie française est confrontée, dans le domaine politique, comme dans le domaine consulaire, celui de la sécurité, de la coopération militaire et de la coopération et l’action culturelle.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 51 -->
 
 Dans le cadre de la réforme des réseaux de l’État à l’étranger (RREE), le MEAE a été conduit à mettre en œuvre plusieurs leviers d’action pour parvenir à l'objectif d'économie de sa masse salariale à l'étranger : suppressions nettes de postes de travail ; recours à des profils moins coûteux (notamment des contrats de recrutement sur place - CRSP) ; transformation en postes de droit local ; réduction du taux de fonctions soutien ; ajustement des missions ; mutualisation de compétences à l'échelle régionale.
 
@@ -1717,7 +1674,6 @@ Il n’est pas possible de répartir de façon prévisionnelle dans le PAP les p
 A titre indicatif, sur le périmètre ministériel, la consommation de la catégorie G3 s’élève à 1 777,4 ETPT (73%) à l'étranger et à 671,5 ETPT (27%) en administration centrale. La catégorie G4 compte 571,53ETPT (90%) à l'étranger et 63 ETPT (10%) en administration centrale.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1766,7 +1722,6 @@ En 2020, le ratio s’est établi à 2,26% sur le périmètre ministériel. Apr�
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 53 -->
 
 La ventilation des crédits de titre 2 du programme 105 se présente de la façon suivante :
 
@@ -1810,7 +1765,6 @@ Le montant du versement de l'allocation d'aide au retour à l'emploi s'est élev
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le socle d’exécution 2019 hors CAS Pensions du programme 105 à hauteur de 556,22 M€ HCAS tient compte du débasage de dépenses au profil atypique, parmi lesquelles la garantie individuelle du pouvoir d’achat, le compte épargne-temps ainsi que le report de charges sur 2019 liés à des remboursements de mises à disposition au titre de l’année 2018, pour un total de 2,07 M€.
 
@@ -1837,7 +1791,6 @@ Enfin, la ligne « Autres » de la rubrique « Autres variations des dépenses d
 Pour les catégories LOLF G4 et G5 (militaires et agents de droit local), le coût moyen d'entrée supérieur au coût moyen de sortie s'explique par le recrutement de profils expérimentés ainsi que par une politique de fidélisation et de montée en compétence des agents de droit local. En outre, le ministère des Armées a relevé le niveau des indemnités accordées aux fonctionnaires militaires afin d'accroître l'attractivité de ses emplois.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 55 -->
 
 <!-- tableau id=p055-t164 pages=55 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1878,7 +1831,6 @@ POUR L’ENSEMBLE DU MINISTÈRE :
 Les dépenses de restauration concernent la participation du ministère au coût des repas pris par ses agents dans les restaurants administratifs du ministère à Paris et à Nantes ainsi que dans les restaurants inter-administratifs ou d'entreprise pour les agents travaillant sur des sites extérieurs en région parisienne et à Nantes. Le montant des dépenses de restauration sont restés à un niveau élevé en 2020 malgré la baisse importante des effectifs sur site en raison de la prise en charge des surcoûts liés aux mesures sanitaires mises en place dans les restaurants administratifs du ministère. Ces dépenses impliquent également le coût d'une assistance à maîtrise d'ouvrage pour le suivi du marché de restauration à Paris et son renouvellement ainsi que le renouvellement de matériels de cuisine pour les restaurants du MEAE.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de logement concernent principalement les conventions de réservation passées avec des bailleurs sociaux dans le but de maintenir le niveau du parc des logements sociaux affectés aux agents, et dans une moindre mesure, le paiement de loyers d’inoccupation ainsi que l’hébergement d’urgence. Un effort important a été fait en 2020 pour le logement social des agents du MEAE. En 2020, 1,234 M€ d'AE et 0,796 M€ de CP ont ainsi été consacrés à la signature de conventions pour la réservation de 29 logements et à la livraison de 15 logements. La différence entre AE et CP s'explique par le fait que l'administration engage la totalité des AE à la signature d'une convention, et liquide, conformément aux conventions signées avec les bailleurs sociaux, la moitié des CP de la réservation à la signature et le solde à l’entrée dans les lieux du locataire.
 
@@ -1891,7 +1843,6 @@ Les dépenses de prévention (0,325 M€) concernent la prise en charge des frai
 Les autres types de dépenses concernent notamment l'organisation d'événements comme l'arbre de Noël au bénéfice des enfants des agents du ministère, les consultations facturées par divers intervenants sociaux ainsi que le paiement de cotisations.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 57 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1935,7 +1886,6 @@ L'outil de comptabilité à l'étranger « Crocus », successeur de « Corège �
 En janvier 2020, CROCUS « Minimus » a été déployé dans 8 postes à présence diplomatique et dans les directions en administration centrale. CROCUS a été étendu à l’ensemble des postes de la zone euro en janvier 2021  ; le reste des postes passeront sous ce nouveau logiciel au 1er janvier 2022.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### GAINS DU PROJET
 
@@ -1979,7 +1929,6 @@ Le projet « Saphir » (système d’archivage pour l’histoire, l’informatio
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 59 -->
 
 <!-- tableau id=p059-t130 pages=59 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1999,7 +1948,6 @@ Le projet s'inscrit dans le « cadre stratégique commun de modernisation des ar
 Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont difficilement chiffrables étant donné qu'il est question d'une valeur non destructive ; le projet ne permet pas d'engendrer des gains, mais de se prémunir d'une perte.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p060-t157 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2034,14 +1982,12 @@ Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 61 -->
 
 Le montant total des restes à payer (engagements non couverts par des paiements) au 31 décembre 2020 s'établit à 128,1 M€. L'essentiel des restes à payer fin 2020 porte sur l'opération de partenariat public/privé relative au bâtiment de La Courneuve (engagement de 141,7 M€ passé en 2008) qui représentent 81,18 M€ pour cette seule opération. Cet engagement est liquidé à raison de près de 5 M€ chaque année.
 
 Les restes à payer concernent également d'autres engagements pluriannuels tels que des baux fermes de location et des contrats de maintenance à l'étranger, le règlement de contrats d'investissement relatifs à des logements sociaux,des opérations informatiques ou d'investissement immobilier, des travaux de sécurisation de postes diplomatiques et consulaires.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2093,7 +2039,6 @@ Consommation AE :  40,32 M€
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 63 -->
 
 ### Fonctionnement du centre de crise
 
@@ -2131,7 +2076,6 @@ Consommation AE :    3,4 M€
 Les dépenses de fonctionnement de l’Hôtel du ministre ont pour objet de permettre la réception des homologues du ministre et d’autorités étrangères, l’organisation de réunions, colloques, séminaires, débats, tables rondes, expositions, réceptions, déjeuners, dîners avec les partenaires et interlocuteurs français et étrangers. Elles concernent principalement l’achat de denrées alimentaires, de boissons, les prestations de traiteur, la décoration florale, les frais de sonorisation des salles, le personnel intérimaire de service en salle et cuisine, les frais de blanchisserie et divers accessoires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, la consommation est en baisse de 23% par rapport à 2019 du fait de la diminution de 50% du nombre d’événements en raison du contexte sanitaire. Néanmoins, l’ouverture de la cellule de crise a entraîné un doublement des frais relatifs aux plateaux repas au bénéfice des agents du ministère mobilisés par la crise sanitaire. La baisse de la consommation est pour partie compensée par ces surcoûts.
 
@@ -2175,7 +2119,6 @@ La crise sanitaire a considérablement réduit le nombre de visites en France. E
 Cette ligne couvre les frais occasionnés par l’ouverture de pavillons ou de salons d’honneur dans les aéroports de Paris et de Strasbourg pour l’accueil des personnalités étrangères invitées en France et la délivrance de badges d’accès. La consommation sur cette ligne a été fortement réduite en raison de la réduction des visites en France pendant la crise sanitaire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 65 -->
 
 ### Déplacements du Premier ministre à l’étranger
 
@@ -2222,7 +2165,6 @@ Cette activité a été maintenue en 2020 pour permettre le paiement des derniè
 .
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 COMMUNICATION
 
@@ -2269,7 +2211,6 @@ La consommation sur cette ligne a été fortement affectée par la crise sanitai
 Enfin, pour les mêmes raisons, la refonte du logiciel d’accréditations des journalistes étrangers a été ajournée.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 67 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -2318,7 +2259,6 @@ Les subventions du délégué interministériel à la Méditerranée se sont él
 Le taux de consommation de cette enveloppe est supérieur à la dotation initiale. Les sous-consommations enregistrées sur d’autres lignes en gestion ont permis de supporter ces dépenses additionnelles, et notamment une participation au financement de l’instrument Instex, à hauteur de 0,56 M€
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Subventions du centre d’analyse, de prévision et de stratégie
 
@@ -2374,7 +2314,6 @@ Les montants de l'exécution 2020 reportés infra sont corrigés des principales
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 69 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -2418,7 +2357,6 @@ Consommation d’AE :  39,37 M€
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le taux de consommation s’établit à 87%. Cette sous consommation tient en particulier à une moindre  dépense sur l’ajustement fiscal des retraités du Conseil de l’Europe. Les organisations coordonnées (OCDE, Conseil de l’Europe, OTAN, Agence spatiale européenne, EUMETSAT, CEPMMT) ont mis en place en 1974 un régime de pensions commun à prestations définies. Au titre de ce régime coordonné de pensions, la France est tenue de rembourser la moitié de l’impôt sur le revenu des retraités qui résident sur son sol. En pratique, cet ajustement fiscal est collecté par les organisations coordonnées auprès des États puis reversé, avec leurs pensions, aux retraités des organisations. L’impôt sur le revenu 2018 n’ayant pas été collecté par les services fiscaux français, l’ajustement fiscal pour 2020 a été diminué de l’ajustement fiscal 2018. Cette moindre dépense est donc conjoncturelle.
 
@@ -2456,7 +2394,6 @@ Consommation d’AE :  327,42 M€
 Consommation de CP :  327,42 M€
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 71 -->
 
 La consommation s’établit à 108%. Cette surconsommation s’explique par deux facteurs :
 
@@ -2501,7 +2438,6 @@ La consommation est inférieure de 3,8 M€ aux crédits votés en raison :
 Il convient également de noter un transfert de crédits de 0,1 M€, du ministère des Armées (programme 144) vers le programme 105, en faveur de l’Organisation pour l'interdiction des armes chimiques (OIAC). Il s’agit pour la France de soutenir la création d’un nouveau laboratoire permettant de renforcer les mécanismes d’inspection de l’organisation. Sur ce point, un soutien de 0,5 M€ est attendu sur une période de trois ans (2019-2021).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p072-t133 pages=72 -->
 | Contributions internationales payables en euros (M€) | LFI 2020 AE = CP | Exécution 2020 AE | Exécution 2020 CP |
@@ -2559,7 +2495,6 @@ Le taux de consommation s’élève à près de 100% des crédits ouverts en LFI
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 73 -->
 
 ### ACTION
 
@@ -2599,7 +2534,6 @@ Consommation d’AE :  3,17 M€
 Consommation de CP :  3,16 M€
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits de fonctionnement sont principalement dédiés à la prise en charge des frais de déménagement des coopérants et de leurs familles. Toutes les dépenses de fonctionnement sont réalisées, soit depuis l’administration centrale, soit par le biais de services exécutants du ministère des Armées et du ministère de l’Intérieur, soit depuis les postes à l’étranger qui reçoivent des crédits délégués.
 
@@ -2635,7 +2569,6 @@ Les crédits d’intervention sont dédiés à des projets participant au renfor
 - les missions d’expertise et de conseil consistent à envoyer des experts à l’étranger pour des missions d’évaluation des dispositifs de sécurité intérieure et de défense, de conseil de haut niveau, d’instruction des unités d’intervention et des formateurs des États partenaires. Les montants engagés dans ce domaine ont atteint 1,02 M€ en 2020, soit une baisse de 66% par rapport à 2019 en raison de la crise sanitaire qui a contraint la Direction de la coopération de sécurité et de défense (DCSD) à annuler ou reporter de nombreuses missions.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 75 -->
 
 - l’aide logistique directe vise à acquérir puis à transférer aux partenaires des équipements permettant de renforcer les capacités de ces derniers dans des domaines présentant également un intérêt pour la sécurité de la France et de ses ressortissants. Ces matériels ont concerné le secteur de la défense (cyber, matériel de mobilité terrestre), de la sécurité intérieure (cyber, déminage, matériel de mobilité terrestre, matériel de maintien de l’ordre), de la protection civile (véhicules de secours) ainsi que du matériel médical pour aider à la lutte contre la Covid-19. Les montants engagés dans ce domaine ont atteint 7,64 M€, soit une hausse de 15% par rapport à 2019.
 
@@ -2680,7 +2613,6 @@ Consommation AE : 12,66 M€
 Consommation CP  : 14,43 M€
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p076-t114 pages=76 -->
 | en M€ | LFI 2020 › AE | LFI 2020 › CP | EXÉCUTION 2020 › AE | EXÉCUTION 2020 › CP |
@@ -2724,7 +2656,6 @@ En 2020, le principal poste de dépenses a concerné la convention UGAP pour l�
 Les autres postes de dépenses ont concerné l’approvisionnement courant des services en mobilier, les fournitures de bureau, le papier (photocopies et reprographie), les travaux d’édition, les boites d’archives, les commandes de titres de séjours, de médailles, de tampons officiels, l’habillement professionnel réglementaire, les fontaines à eau et le pavoisement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 77 -->
 
 Les dépenses liées au Covid-19 dépassent 0,7 M€ toutes activités confondues, dont plus de la moitié sur cette ligne (0,35 M€ en AE et  0,33 M € en CP). Ces dépenses concernent principalement des prestations de nettoyage supplémentaire, ainsi que l’achat de rubans de signalisation, de gel, lingettes désinfectantes et de distributeurs de gel hydro-alcoolique.
 
@@ -2773,7 +2704,6 @@ Les dépenses se décomposent de la manière suivante :
 - Organisation et logistique des concours et examens professionnels : 0,65 M€ en AE et 0,48 M€ en CP ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Dépenses diverses de logistiques, programmes particuliers, et délégations de crédits dans les postes pour financer les frais de mission des agents titulaires et recrutés localement qui viennent suivre une formation en France: 0,63 M€ en AE et 0,58 M€ en CP ;
 
@@ -2826,7 +2756,6 @@ Consommation en AE : 14,61 M€
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 79 -->
 
 ### Entretien et maintenance courants à Paris
 
@@ -2855,7 +2784,6 @@ Une large part du budget du secteur patrimoine est toujours consacrée aux rapat
 Les principales dépenses locatives ont concerné les locaux de la valise diplomatique à Châtillon avec l’engagement en 2020 du bail pluriannuel à hauteur de 1,1 M€ en AE pour 3 ans et des paiements à hauteur de 0,37 M€, les taxes de balayage, foncières, de bureau et de stationnement (1,1 M€) pour les différents sites franciliens et nantais du ministère, la redevance pour le restaurant administratif du Quai d’Orsay (0,15 M€ pour la Mairie de Paris et 0,03 M€ pour le Réseau Ferré de France-Nexity), le loyer pour les locaux de la représentation permanente auprès de l’Unesco (0,1 M€) ainsi que les diverses charges de copropriété (site Oudinot-Invalides essentiellement) pour 0,09 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Loyer La Courneuve
 
@@ -2896,7 +2824,6 @@ Consommation en AE : 33,54 M€
 Consommation en CP : 32,96 M€
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 81 -->
 
 <!-- tableau id=p081-t114 pages=81 -->
 | en M€ | LFI 2020 › AE | LFI 2020 › CP | EXÉCUTION 2020 › AE | EXÉCUTION 2020 › CP |
@@ -2944,7 +2871,6 @@ Consommation en AE : 0,35 M€
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Fin 2019, le parc automobile du ministère (réparti entre Paris et Nantes) était constitué de 115 véhicules (dont 27 véhicules électriques) et six scooters. En application des circulaires régissant le parc automobile des administrations, le MEAE est engagé dans une politique volontariste de réduction et de verdissement de son parc automobile. Entre 2010 et 2019, le parc automobile a été réduit de 34,15 %.
 
@@ -2994,7 +2920,6 @@ Consommation en AE : 5,49 M€
 Voir descriptif supra.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 83 -->
 
 ### ACTION
 
@@ -3057,7 +2982,6 @@ Consommation AE : 85,35 M€
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les montants votés en LFI ont été complétés par des ressources issues des fonds de concours et attributions de produits suivants :
 
@@ -3076,7 +3000,6 @@ Le « budget pays » du fonctionnement courant d’une ambassade concerne l’
 Année après année, l’optimisation du fonctionnement courant des ambassades permet de faire face à la hausse tendancielle des charges à l’étranger, la hausse des tarifs de l’énergie ou du coût du travail qui se répercute sur les contrats. Au-delà de cette première contrainte de maîtrise voire de réduction des dépenses courantes (énergie et fluides, téléphonie, voyages), il s’agit encore de redéployer des crédits pour doter suffisamment les rubriques qui relèvent d’une approche de moyen terme (entretien, petits travaux et maintenance des bâtiments et des matériels techniques comme les groupes électrogènes).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 85 -->
 
 La baisse de consommation entre 2020 et 2019 (85,3 M€ contre 99 M€ en 2019) recouvre plusieurs facteurs, liés en grande partie au contexte sanitaire qui a prévalu durant l’essentiel de l’année :
 
@@ -3117,7 +3040,6 @@ Cette ligne couvre les dépenses de représentation engagées par la représenta
 L'activité de représentation est un outil d’échange d’informations et de promotion de nos approches. La baisse significative relevée par rapport à 2019 (6,8 M€ en 2020 contre 14,9 M€ en 2019) est très étroitement liée au fort ralentissement de l’activité de représentation dans un contexte sanitaire très contraignant en 2020.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La levée du mécénat sous forme de fonds de concours (01-1-3-240 « contributions au financement des dépenses de représentation des postes à l'étranger ») destiné à financer les réceptions de notre fête nationale a connu un fort ralentissement, les conditions n’étant pas réunies pour organiser une réception dans sa dimension habituelle et pour solliciter des mécènes en difficulté.
 
@@ -3160,7 +3082,6 @@ Consommation AE : 38,11 M€
 Consommation CP :  39,65 M€
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 87 -->
 
 <!-- tableau id=p087-t114 pages=87 -->
 | en M€ | LFI 2020 › AE | LFI 2020 › CP | EXÉCUTION 2020 › AE | EXÉCUTION 2020 › CP |
@@ -3234,7 +3155,6 @@ Le paiement d’une partie des baux à l’étranger de certains postes listés 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 INDEMNITÉ DE CHANGEMENT DE RÉSIDENCE (ICR)
 
@@ -3261,7 +3181,6 @@ Consommation AE:  27,12 M€
 Consommation CP:  26,31 M€
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 89 -->
 
 <!-- tableau id=p089-t114 pages=89 -->
 | en M€ | LFI 2020 › AE | LFI 2020 › CP | EXÉCUTION 2020 › AE | EXÉCUTION 2020 › CP |
@@ -3308,7 +3227,6 @@ Consommation AE : 1,77 M€
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Après le transfert en 2019 sur le programme 105 du parc automobile des autres ministères, la politique de rationalisation et de rajeunissement du parc automobile des postes à l'étranger a prévalu en 2020. Le contexte sanitaire a sensiblement allongé le délai de traitement des dossiers. Le remplacement des véhicules est désormais systématiquement soumis à un examen de la rationalisation du parc de chaque ambassade.
 
@@ -3390,7 +3308,6 @@ A fin 2020, près de 36 autres projets étaient en phase opérationnelle d’ét
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 91 -->
 
 ### 1. Missions transversales
 
@@ -3405,7 +3322,6 @@ Consommation en AE:  12 M€
 Consommation en CP:  11,01 M€
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p092-t114 pages=92 -->
 | en M€ | LFI 2020 › AE | LFI 2020 › CP | EXÉCUTION 2020 › AE | EXÉCUTION 2020 › CP |
@@ -3441,7 +3357,6 @@ En 2019 et 2020, les projets immobiliers structurants ont été imputés sur le 
 Ces dépenses concernent la maintenance du parc des véhicules blindés déployés dans les postes (près de 200 véhicules), des locations pour certaines situations urgentes (Irak, Libye, Côte d’Ivoire) et des actions de formation à destination des chauffeurs. Comme pour la maintenance des installations de sécurité passive, l’extension du parc des véhicules blindés, notamment par l’intégration du parc des autres services ministériels entraîne un accroissement des dépenses consacrées à leur entretien. Par ailleurs, 15 nouveaux véhicules blindés ont été commandés auprès de l’UGAP en fin d’année.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 93 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3473,7 +3388,6 @@ Ces dépenses concernent la maintenance du parc des véhicules blindés déploy�
 ## DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Diplomatie culturelle et d'influence Programme n° 185 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3498,7 +3412,6 @@ La diffusion, la promotion et l’enseignement du français et en français sont
 Ainsi, la mise en œuvre des mesures du plan pour la langue française et le plurilinguisme s’est poursuivie en 2020 malgré les conditions particulières liées à la crise sanitaire et ses effets. Le réseau de coopération et d’action culturelle à l’étranger est resté fortement mobilisé et a su réorienter ses actions en tant que de besoin notamment dans le domaine prioritaire de l’éducation, afin d’atteindre les objectifs fixés par le Président pour le développement d’un enseignement français et en français de qualité dans le monde. Ces actions ont notamment permis de former près de 32 000 enseignants de français en 2020. Nos postes diplomatiques ont élaboré un plan éducation pluriannuel (2020-
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence BILAN STRATÉGIQUE Programme n° 185 97 -->
 
 2024) présentant leur stratégie globale de mise en œuvre des objectifs du plan présidentiel, intégrant la crise sanitaire, ses contraintes spécifiques et ses conséquences sur les actions de coopération.
 
@@ -3519,7 +3432,6 @@ Le déploiement de la stratégie « Bienvenue en France » a été ralenti par l
 Par ailleurs, la crise sanitaire mondiale a été l'occasion de positionner la France dans la coopération internationale scientifique pour lutter contre la Covid-19, à travers les actions emblématiques de l'Institut de recherche pour le développement (IRD), du Centre de coopération internationale en recherche agronomique pour le développement
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Diplomatie culturelle et d'influence Programme n° 185 BILAN STRATÉGIQUE PLR 2020 -->
 
 (CIRAD), de l'Institut national de la santé et de la recherche médicale (INSERM), de l'Agence nationale de recherche sur le sida et les hépatites virale (ANRS) et le soutien de l'Institut Pasteur au réseau international des Instituts Pasteur dans le monde, en plus des actions mises en œuvre à travers les experts techniques mis à disposition des Instituts Pasteur et des implantations de l'ANRS dans les pays du sud sur financement français. La coopération scientifique du MEAE, portée par l’ensemble du réseau des Unités mixtes de recherche à l’étranger (UMIFRE), a par ailleurs permis de positionner ces établissements sur des travaux liés à l'analyse de la crise et sur des travaux scientifiques relatifs à la liberté de la recherche dans le monde et l'islamologie française.
 
@@ -3540,7 +3452,6 @@ La valorisation de l’expertise culturelle de la France et de ses institutions 
 ### L'appui au réseau de coopération et d'action culturelle français à l'étranger s'est caractérisé en 2020 par l'accent mis sur le soutien financier aux structures les plus fortement atteintes par les effets de la pandémie,
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence BILAN STRATÉGIQUE Programme n° 185 99 -->
 
 qu'il s'agisse d'Instituts français ou d'Alliances françaises au niveau local. Près d'un tiers des établissements culturels locaux (instituts français, alliances françaises) s’est retrouvé en difficulté financière, et un autre tiers des établissements a fait part de ses inquiétudes sur les conséquences que pourrait avoir la crise si elle se prolongeait, compte tenu principalement de la baisse des recettes. Dans ce contexte, le ministère a pu mettre en place par redéploiement de crédits un soutien exceptionnel de 13 M€ en appui aux établissements culturels les plus fragilisés.
 
@@ -3571,7 +3482,6 @@ Les dispositifs de structuration mis en place ces dernières années, tant dans 
 Le Gouvernement, les régions, les administrations et l’ensemble des opérateurs et partenaires se sont mobilisés afin d’apporter une réponse à l’urgence de la crise afin de résister au choc (mesures massives de soutien adaptées, concertations et réunions de coordination régulières, diffusion d’informations et suivi personnalisé par la Team France
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d'influence Programme n° 185 BILAN STRATÉGIQUE PLR 2020 -->
 
 Export et ses partenaires, etc.) puis de préparer « l’après-crise » (plan « France Relance » avec un volet export ambitieux, doté de 247 M€, plan de transformation du tourisme, etc.). Ces travaux ont impliqué l’ensemble des acteurs et les opérateurs, parfois sur des missions inédites, comme la campagne de communication à visée nationale (#CetEteJeVisiteLaFrance) menée par Atout France.
 
@@ -3616,7 +3526,6 @@ En ce sens, en 2020, les travaux se sont poursuivis et intensifiés, notamment s
 ### INDICATEUR 4.1 Autofinancement et partenariats
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3666,7 +3575,6 @@ Périmètre : SCAC de l'ambassade, établissements à autonomie financière plur
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -3703,7 +3611,6 @@ Sous-indicateur 2 : « Nombre d'élèves inscrits dans une section ou un établi
 Sous-indicateur 3 : « Nombre de professeurs formés par le réseau » Sources des données : MEAE/direction générale de la mondialisation, de la culture, de l'enseignement et du développement international (DGM) Le sous-indicateur fait référence aux enseignants des systèmes éducatifs locaux, partenaires de nos actions de coopération éducative, formés par le réseau, y compris des enseignants du réseau LabelFrancÉducation. Périmètre : Établissements d'enseignement locaux en lien avec les SCAC de l'ambassade dans le pays disposant d'un service de coopération et d'action culturelle
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 103 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3736,7 +3643,6 @@ Compte tenu de la crise sanitaire, la prévision annuelle pour 2020 avait été 
 Après avoir augmenté de 1,62 % entre 2018 et 2019 (passant de 39 999 043 à 40 646 909), le nombre d'heures/élèves de cours de langue des établissements du réseau culturel et de coopération et du réseau des Alliances françaises baisse d'environ 40%  entre 2019 et 2020 pour passer de 40 646 909 à 24 050 989 heures/élèves.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Les restrictions imposées à travers le monde par la crise sanitaire de la Covid-19 aux voyages internationaux ont entraîné la forte contraction observée du volume des cours de langue dispensés par notre réseau culturel.
 
@@ -3763,7 +3669,6 @@ En outre, compte tenu des enjeux des certifications de langue française en term
 Enfin, malgré la crise, plusieurs pays ont maintenu leurs projets. L'Allemagne a poursuivi son implantation du DELF scolaire intégré dans les systèmes éducatifs décentralisés (Brandebourg, Basse-Saxe et Barre). L'Espagne a organisé un grand concours autour du DELP Prim. La Chine a mis en place deux conventions autour du DELF Prim dans des établissements scolaires publics. Le DELF est le seul diplôme européen intégralement présenté et corrigé en Chine par des équipes franco-chinoises. Certains pays ont été très réactifs dans le cadre de la crise sanitaire : l'Espagne a été force de propositions, pays pilote pour des expérimentations portant sur les stages d'habilitation d'examinateurs-correcteurs DELF-DALF à distance et sur la passation de la production orale du DELF « à distance » (examinateurs et candidats séparés dans deux salles). Le Maroc, en plein confinement local, a basculé vers le TCF sur ordinateur en achetant 200 ordinateurs. La perte de candidats a ainsi été limitée.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 Sur les trois dernières années, malgré une dynamique à la baisse des certifications en particulier en 2020 du fait de la conjoncture liée à la Covid-19, les certifications constituent un produit de « haut de gamme » répondant aux standards internationaux de l’enseignement des langues, permettant de renforcer l’attractivité des centres de langue des Instituts français et des Alliances françaises et participant ainsi à l’amélioration des résultats de ces derniers en terme d’autofinancement. Par ailleurs, le MEAE accompagne le développement des certifications au sein de son réseau de coopération : dans leur stratégie 2020-2024 en matière de coopération éducative, les postes ont intégré le volet linguistique de cette coopération. Enfin, les certifications et diplômes de langue française répondent pleinement à l’ambition du Président en contribuant à la promotion de l’expertise française en matière d’enseignement et d’apprentissage du français, et à la valorisation des cursus d’apprentissage du français, les rendant ainsi plus attractifs.
 
@@ -3788,7 +3693,6 @@ En raison de la crise sanitaire, un grand nombre des établissements labellisés
 L’objectif d’atteindre les 500 filières labellisés en 2022, fixé par le Président de la République en 2018, sera très certainement atteint. L’enjeu est de pérenniser, d’animer et de valoriser ce réseau par une offre pédagogique qualitative ainsi que de les accompagner sur les nouveaux besoins apparus lors de la crise sanitaire.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’enjeu majeur est de consolider l’accompagnement de ce réseau. Le ministère de l'Europe et des affaires étrangères soutient cette montée en puissance par la prise en charge d'une offre spécifique à disposition des établissements labellisés dont l'élaboration a été confiée à l'AEFE. Cette offre se décline en trois volets, le premier sur la formation des enseignants, le deuxième sur la mise à disposition d'une offre de ressources pédagogiques numériques et le troisième sur le développement d'un environnement francophone.
 
@@ -3819,7 +3723,6 @@ A titre d'exemple, au Cameroun, le poste a mobilisé l’expertise du dispositif
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 Commentaires techniques
 
@@ -3869,7 +3772,6 @@ Sources des données : Atout France, d'après DGE-EVE Le sous-indicateur permet 
 Sous-indicateur 2 : « Recettes issues du tourisme international » Sources des données : Atout France, d'après DGE-EVE Le sous-indicateur permet de mesurer le niveau des recettes annuelles générées par les touristes étrangers en France. Périmètre : touristes étrangers en France.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.3 – Attractivité de la France en termes d'investissements
 
@@ -3908,7 +3810,6 @@ La réalisation 2020 est de 202 140 étudiants étrangers en mobilité internati
 Pour la première année de la mise en place des actions prévues dans le cadre de la stratégie d'attractivité étudiante Bienvenue en France, le résultat 2020 est strictement conforme à la prévision actualisée qui avait été faite à la fin de l'année 2019, laquelle s'appuyait sur des chiffres quasiment stabilisés à cette date.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 Il doit être rappelé que ces chiffres permettent de consolider l'analyse de l'année 2019, et non celle de l'année 2020 (faute de chiffres disponibles de la part du service de statistiques du MESRI).
 
@@ -3929,7 +3830,6 @@ Dans ce contexte incertain, l'objectif fixé, dans le cadre du lancement de la s
 Les PHC sont des programmes bilatéraux ou régionaux de soutien à la mobilité des chercheurs qui constituent un instrument privilégié de la coopération scientifique française avec ses partenaires. Leur objectif est de développer les échanges scientifiques et technologiques d’excellence entre les laboratoires de recherche des deux pays concernés, en favorisant les nouvelles coopérations impliquant de jeunes chercheurs. Le fonctionnement des PHC se caractérise par des appels à propositions (annuels ou bisannuels selon le pays) lancés simultanément en France et à l’étranger ; une double évaluation des propositions co-déposées, en parallèle en France et à l’étranger ; une sélection des projets par un comité mixte qui se réunit alternativement en France et à l’étranger ou parfois par visioconférence.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Les projets sont le plus souvent le résultat d’un engagement bilatéral, et financés à parité par la France et le partenaire étranger. Les soutiens alloués sont destinés à financer la mobilité (transport et séjour) des chercheurs engagés dans les projets. Les financements sont accordés sur une base annuelle pour une durée d’un à deux ans, exceptionnellement trois.
 
@@ -3956,7 +3856,6 @@ Il est à noter qu'Atout France travaille à la consolidation des données commu
 L'année 2020 a été particulièrement mauvaise pour les professionnels du tourisme et l'économie nationale.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 La crise sanitaire a très fortement impacté le secteur du tourisme, générant une baisse de près de 52 % des recettes internationales par rapport à 2019 pour un résultat estimé à 28,6 Md€ en 2020.
 
@@ -4000,7 +3899,6 @@ Sous indicateur 2 « Nombre de changements favorables aux intérêts français o
 Sources des données: enquête annuelle auprès des ambassades
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Il s'agit d'évaluer l’influence des actions du poste en matière d’environnement des affaires ayant conduit à lever des barrières et des freins rencontrés par les entreprises françaises.
 
@@ -4031,7 +3929,6 @@ Statistiquement plus pertinent, le nombre moyen d'entreprises rencontrées par u
 Ces chiffres témoignent toutefois de la mobilisation constante des ambassades en matière de diplomatie économique, y compris en situation de crise. En particulier, leur rôle clé dans le soutien aux entreprises françaises faisant face à des difficultés liées à la crise sanitaire et nombre de rencontres ont eu lieu à cette fin.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 ### OBJECTIF
 
@@ -4099,7 +3996,6 @@ Il doit être noté que :
 Afin de maintenir le même périmètre de comparaison, les valeurs manquantes sont remplacées par la dernière valeur connue.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Sous-indicateur 4 « Part des cofinancements d'Atout France »
 
@@ -4136,7 +4032,6 @@ Les différences entre les taux selon les zones géographiques reflètent la gra
 Le taux d'autofinancement des EAF en 2020 se maintient à un niveau appréciable. Les ressources propres des EAF reposent sur le développement et la diversification des activités génératrices de recettes, telles la location d’espaces disponibles dans les locaux des instituts, la mise en place d’activités de cours, l’organisation de sessions d’examens, le lancement de modules de formation professionnelle, mais aussi sur le développement des partenariats publics et privés (entreprises, organisations internationales, collectivités locales, appels à projet de l’Institut français Paris ou encore de fonds européens).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 ### Sous indicateur 4.1.3 « Montant des participations externes mobilisées par le réseau culturel et de coopération »
 
@@ -4173,14 +4068,12 @@ Le GIE s'est néanmoins rapidement adapté en mettant en place des workshops et 
 Dans ces conditions, Atout France a géré un budget total de produits de 51,2 M€, soit 72 % de son budget initial (70,3 M€) et 66 % des produits 2019 (77,4 M€).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Pour mener ses actions, Atout France a bénéficié de 30,3 M€ de subventions publiques (dont 29 M€ de SCSP et 1,6 M€ de subventions spécifiques – environ 10 M€ de subventions spécifiques étant par ailleurs reportées en 2021 pour supporter la reprise), ce qui représente 59 % de ses produits.
 
 Sur les autres produits représentant 41 % des produits, soit environ 20,9 M€, il convient de relever le bon niveau des cotisations, à 2,02 M€ (contre 2,05 M€ au budget), qui démontre le maintien de la confiance et de l’adhésion des membres du GIE malgré un contexte difficile. Sur les autres prestations de services, si les produits liés aux salons connaissent une baisse importante (-80 %), la baisse est moins forte pour les campagnes (-51 %), grâce notamment aux actions portées vers le public français et européen de proximité.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4213,7 +4106,6 @@ Sur les autres produits représentant 41 % des produits, soit environ 20,9 M€,
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p118-t192 pages=118 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -4242,7 +4134,6 @@ Sur les autres produits représentant 41 % des produits, soit environ 20,9 M€,
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4293,7 +4184,6 @@ Sur les autres produits représentant 41 % des produits, soit environ 20,9 M€,
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p120-t225 pages=120 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4333,7 +4223,6 @@ Sur les autres produits représentant 41 % des produits, soit environ 20,9 M€,
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4375,7 +4264,6 @@ Sur les autres produits représentant 41 % des produits, soit environ 20,9 M€,
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p122-t136 pages=122 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4424,7 +4312,6 @@ Sur les autres produits représentant 41 % des produits, soit environ 20,9 M€,
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 123 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4465,7 +4352,6 @@ Les bourses du gouvernement français structurées par le réseau de coopératio
 Elles permettent à la France de s’attacher les futures élites mondiales et d'attirer des ressources humaines pour ses laboratoires de recherche. Elles visent à attirer et à accompagner en France les meilleurs étudiants internationaux (qui n’auraient soit pas choisi notre pays, soit pas eu les moyens d’y suivre des études). Ainsi, les alumni boursiers deviennent des relais d’influence sur lesquels nos postes diplomatiques s’appuient et capitalisent. Les chercheurs étrangers constituent 20 % des ressources humaines de nos laboratoires de recherche en France et les doctorants étrangers 40 % du total des futurs docteurs (ce dernier chiffre étant comparable aux pays les plus attractifs comme les États-Unis et le Royaume-Uni). Au-delà de la diplomatie d’influence, cette politique relève aussi à certains égards de l’aide au développement dans la mesure où certaines des enveloppes les plus importantes sont dans les pays les moins avancés (PMA).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Avec la crise des mobilités internationales liée aux effets de la pandémie, le nombre de boursiers en gestion en 2020 (10 245) est en léger recul par rapport à 2019 (10 854), restant un peu au-dessus du niveau de 2018 (10 197). La baisse de cette mobilité a surtout concerné celle venant d'Asie et d'Amérique (-50 %), pays prioritaires de la stratégie gouvernementale, qui visait un doublement de la mobilité à partir des pays émergents de 2017 à 2027. En revanche, la mobilité en provenance d'Afrique a moins baissé qu'ailleurs et celle en provenance du Maghreb et du Liban a même augmenté.
 
@@ -4504,7 +4390,6 @@ A ces crédits s’ajoutent :
 ·420 000 € de bourses attribuées par la commission franco-américaine « Fulbright » (22 000 lauréats financés depuis 1948) ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
 - 20 K€ en subvention à des bourses au Collège d’Europe ;
 
@@ -4539,7 +4424,6 @@ En 2020, 187 nouveaux lauréats ont été sélectionnés parmi 573 candidats ori
 La politique de bourse du MEAE s'inscrit dans une logique de partenariat : nos ambassades sont encouragées à constituer des commissions de bourses avec leurs partenaires locaux, et intègrent leurs programmes de bourses dans les partenariats bilatéraux universitaires et scientifiques existants. Sur le volet budgétaire, elles cherchent à monter des programmes à coûts partagés ou cofinancés par des partenaires locaux étrangers.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Les bourses cofinancées avec les institutions locales :
 
@@ -4586,7 +4470,6 @@ En 2020, la répartition des boursiers du gouvernement français par domaines di
 * en 2020 le domaine d'études n'est pas communiqué pour 1 % des boursiers
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 127 -->
 
 Alors que les étudiants étrangers en France en 2018-2019 étudiaient à 49 % en licence, 41 % en master et 10 % en doctorat, la répartition de nos boursiers montre la priorité donnée aux niveaux master et doctorat. En 2020, les bourses attribuées pour études étaient à 69 % pour des niveaux master, à 20 % pour des niveaux doctorat et post-doctorat, et à 11 % pour des niveaux licence.
 
@@ -4627,7 +4510,6 @@ Les principaux mouvements qui ont modifié les crédits ouverts en cours d’exe
 - le dégel technique puis l'annulation de la réserve de précaution de 0,37 M€ (dont 0,04 M€ de crédits CAS "Pensions").
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Après réalisation de ces mouvements, les crédits de titre 2 ouverts en 2020 se sont élevés à 70,5 M€ dont 8,5 M€ de crédits CAS « Pensions » sur le programme 185.
 
@@ -4673,7 +4555,6 @@ Le programme 185 a reçu 7 857 628 € de crédits issus de fonds de concours et
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 129 -->
 
 ### Crédits de titre 2 :
 
@@ -4717,7 +4598,6 @@ La consommation du programme 185 s’établit au total à 745 ETPT pour une dota
 Les corrections techniques correspondent au rétablissement nécessaire d’écarts liés à des arrondis sur les dates moyennes d’entrée et/ou sortie, ou de distorsions liées à l’existence des flux entre programmes en cours d’année (les corrections techniques en catégorie G2 étant neutres sur l’ensemble du périmètre ministériel), ou encore l’effet report, pris en compte pour les transferts, alors que ceux-ci n’apparaissent plus dans les flux en 2020.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p130-t150 pages=130 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4768,7 +4648,6 @@ Nombre d’apprentis pour l’année scolaire 2019-2020 :  0
 Les informations relatives à l'emploi d'apprentis au ministère de l'Europe et des affaires étrangères sont inscrites au programme n°105.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 131 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -4832,7 +4711,6 @@ La catégorie 23 "Prestations sociales et allocations diverses" intègre notamme
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le socle d’exécution 2019 hors CAS Pensions du programme 185 à hauteur de 63,78 M€ HCAS tient compte du débasage de dépenses non reconductibles au profil atypique, parmi lesquelles la garantie individuelle du pouvoir d’achat et le rachat de jours sur les comptes épargne-temps (CET), pour un total de -0,06 M€.
 
@@ -4874,7 +4752,6 @@ Un commentaire d’explication des coûts se trouve dans la partie relative au p
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 133 -->
 
 L’enveloppe consacrée au retour catégoriel a été consommée à hauteur de 0,16 M€ sur le programme 185. Sa répartition est restée conforme aux prévisions, avec de légers ajustements, notamment pour abonder l’enveloppe dédiée à la création d’un bonus annuel pour les agents contractuels.
 
@@ -4883,7 +4760,6 @@ L’enveloppe consacrée au retour catégoriel a été consommée à hauteur de 
 Le budget de l'action sociale relevant du programme 105, les dépenses (hors titre 2) de l'action sociale sont retracées plus haut dans la partie des éléments transversaux relatifs à ce programme.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4920,7 +4796,6 @@ Le budget de l'action sociale relevant du programme 105, les dépenses (hors tit
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 135 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2020 s’établissent à 193 949 €, dont 179 925, 34 € de restes et charges à payer.
 
@@ -4939,7 +4814,6 @@ Le montant total des charges à payer est de 162 005,34 €. Il correspond princ
 Hors charges à payer, le montant total des restes à payer s’élève à 17 920 € (CP uniquement), et correspond à la dernière tranche de l’étude sur l’architecture française à l’export, et aux prestations ADMILIA et CUF).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4987,7 +4861,6 @@ Après retraitement des erreurs d’imputation entre titres et activités, la co
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
 Cette rubrique regroupe les dépenses de fonctionnement de l’administration centrale (communication, évaluation, information – par exemple la dématérialisation de la gestion comptable des EAF, frais de justice, frais de missions et représentations) – les frais de tournée des services de coopération et d’action culturelle étant pris en charge sur le programme 105 depuis le transfert en base inscrit en loi de finance initiale pour 2019.
 
@@ -5026,7 +4899,6 @@ Les crédits relatifs à l’appui logistique concernent les dépenses liées à
 Ces crédits sont davantage inférieurs aux niveaux constatés ces dernières années du fait de l'impact de la crise et de l'impossibilité pour les SCAC de mettre en place des projets et les dépenses logistiques afférentes.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Autres crédits d’intervention :
 
@@ -5076,7 +4948,6 @@ La ligne de dépense négative de - 24 500 € imputée sur cette action corresp
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 139 -->
 
 Malgré le contexte difficile lié à la pandémie, la mobilisation du réseau de coopération et d’action culturelle et du réseau d’enseignement français à l’étranger est restée forte. Les postes ont su adapter ou réorienter leurs actions afin de répondre aux priorités définies par le plan langue française et plurilinguisme au service de la diffusion, de la promotion et de l’enseignement du français et en français dans le monde. A ce titre, ils ont été appelés à élaborer un plan stratégique éducation pluriannuel 2020-2024 qui précise le contexte dans lequel se déploie leur action, les stratégies adoptées pour la mettre en place ainsi que les moyens et les partenariats qu’ils mobilisent pour ce faire. Le contexte sanitaire mondial a fait émerger de nouveaux besoins et a imposé, parfois dans l’urgence, de trouver des solutions permettant d’y répondre. Le recours aux technologies numériques a en partie permis de proposer des réponses adaptées. A titre d'exemple :
 
@@ -5095,7 +4966,6 @@ Enfin, objectif transversal de l’ensemble de notre stratégie en faveur du fra
 Dans le domaine de l’action culturelle et des activités culturelles internationales, la crise sanitaire a fortement touché le secteur. La fermeture des frontières et des lieux culturels ont contraint le réseau de coopération et d'action culturelle français à l'étranger à évoluer dans l'urgence vers des modes d'action numérique et/ou hybride. Les annulations de grands événements culturels prescripteurs (à l'instar de la Foire du Livre de Francfort) ou les reports successifs ont rendu particulièrement complexe la mise en œuvre de programmations culturelles en 2020. Le calendrier des saisons culturelles dont l'Institut Français Paris est l'opérateur a été particulièrement affecté par cet effet-domino : les saisons Africa2020, France au Japon et France-Portugal ont été reportées de même que les Biennales de Venise pour l'architecture et les arts visuels.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les colloques et débats d'idées ont, pour la plupart, effectué un passage au numérique, ou dans certains cas, quand les contraintes sanitaires le permettaient, à un format hybride (intervenants dialoguant en présentiel et partiellement à distance).
 
@@ -5142,7 +5012,6 @@ Après retraitement des erreurs d’imputation entre titres et activités, la co
 ### Transferts aux ménages
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 141 -->
 
 <!-- tableau id=p141-t161 pages=141 -->
 - **Titre** : Bourses et stagiaires FLE
@@ -5189,7 +5058,6 @@ De même que les bourses, ces crédits ont principalement été versés à Campu
 Les dépenses de cette rubrique correspondent à des erreurs d’imputation portant sur le compte budgétaire. Elles concernent pour la quasi-totalité d’autres crédits d’intervention en compte 64 de la même action.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Transfert aux collectivités territoriales
 
@@ -5227,7 +5095,6 @@ Les EAF sont également des acteurs pivots de notre action en matière de coopé
 - au Nigéria, le soutien de l’Institut français au réseau des Alliances françaises a été maintenu et a permis l'organisation d'événements communs : tournées artistiques, cycle de débats d’idées autour du Monde d'après, enregistrement d’un concert à distance.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 143 -->
 
 <!-- tableau id=p143-t147 pages=143 -->
 - **Titre** : Subvention à la Fondation Alliance française et aux délégations générales de l’Alliance française
@@ -5278,7 +5145,6 @@ Ce montant de 8,7 M€ inclut aussi les dépenses relatives à la sécurisation 
 Les subventions aux alliances intègrent également 0,27 M€ en faveur de l’accompagnement à la création de nouvelles alliances locales dans 57 pays. Ainsi, en 2020, 3 nouvelles alliances ont été labellisées : une antenne de l’AF de Bangkok en Thaïlande, Cancun au Mexique et Puerto Ordaz au Venezuela.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Enfin, en 2020, les subventions aux alliances françaises ont été abondées de 2,75 M€ supplémentaires afin de les aider à surmonter la crise sanitaire et faire face aux baisses de recettes. En effet, le confinement quasi mondial à causé la fermeture, pour des durées variables selon les géographies, de la majorité des établissements, et entraîné de fait la chute de leur activité liée aux cours de langues et aux activités culturelles.
 
@@ -5310,7 +5176,6 @@ Dans le domaine du français, la mise en œuvre des mesures du plan pour la Lang
 La plateforme a enregistré en 2020 près de 21 760 visites avec une moyenne de 5 actions par visite et 85 854 pages vues. On constate une diversité géographique globale et équilibrée avec dans plus de 90 % des pays plus de 464 visites. Les 5 langues supportées sont le français, l’anglais, l’espagnol, le portugais et l’arabe. Afin d’accroître son rayonnement hors de nos frontières, la plateforme sera traduite en mandarin au mois de février 2021.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 145 -->
 
 Le réseau culturel participe pleinement au déploiement des actions en faveur de la promotion français. A titre d’exemple :
 
@@ -5345,7 +5210,6 @@ Ces projets, dans des secteurs très différents participent d’une influence f
 295 744 € en AE=CP de crédits liés aux bourses et échanges d’expertise ont été imputés par erreur en compte 64, et ont fait l’objet d’une réimputation en transferts aux ménages.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -5400,7 +5264,6 @@ Ce volume concentre très majoritairement les mobilités mises en œuvre à l'ai
 Cf. partie « GRANDS PROJETS TRANSVERSAUX »
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 147 -->
 
 <!-- tableau id=p147-t147 pages=147 -->
 - **Titre** : Échanges d’expertise
@@ -5451,7 +5314,6 @@ Les dotations pour opérations aux EAF en matière d’ODD s’élèvent à 76 3
 Plusieurs actions ont fait l’objet d’une annulation suite aux mesures restrictives liées à la crise sanitaire.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p148-t147 pages=148 -->
 - **Titre** : Autres crédits d’intervention et des postes
@@ -5495,7 +5357,6 @@ L’attractivité de l’enseignement supérieur et de la recherche français es
 S’agissant du renforcement de l’attractivité universitaire, le déploiement de la de la stratégie Bienvenue en France, lancée en 2019, a été retardé par l'irruption de la crise sanitaire et ses conséquences sur les mobilités. Les modalités de promotion, d'accompagnement des candidatures et d'accueil des étudiants internationaux ont dû être adaptées, avec une forte importance des formes numériques (salons virtuels, dématérialisation des procédures via Etudes en France, développement de l'enseignement à distance). La plateforme Études en France, entièrement opérée par le MEAE et qui permet un meilleur contrôle des flux tout en favorisant notre attractivité, continue de faire l'objet de profondes adaptations en application de la stratégie Bienvenue en France (meilleure prise en compte de l'excellence, prise en compte des exonérations de frais d'inscription, plus grand choix offert aux étudiants, élargissement des catalogues etc.). Elle devra encore être modernisée et rendue plus attractive.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 149 -->
 
 La gestion de la crise sanitaire et de ses effets sur le réseau de coopération et d'action culturelles et les actions qu'il met en œuvre a fortement mobilisé le Département et les postes diplomatiques, en lien étroit avec le MESRI et les établissements d'enseignement supérieur, sur l'accompagnement et le rapatriement des étudiants français à l'étranger, par exemple.
 
@@ -5532,7 +5393,6 @@ Après retraitement des erreurs d’imputation entre titres et activités, la co
 Ces dotations de fonctionnement ont été versées pour un montant total de 4,4 M€ à 22 Instituts français de recherche à l’étranger (IFRE), structures de recherches en archéologie et en sciences humaines et sociales gérées sous la tutelle conjointe du MEAE et du CNRS. Ces dotations étaient comprises entre 30 K€ pour l’IFRE d’Irak à 92,7 K€ pour l’IFRE de Syrie.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Dotations pour opérations aux EAF
 
@@ -5589,7 +5449,6 @@ Après retraitement des erreurs d’imputation entre titres et activités, la co
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 151 -->
 
 Ces dépenses comprennent les crédits versés à Campus France au titre des bourses du gouvernement français relevant du périmètre de l’enseignement supérieur et de la recherche, et pilotées par les SCAC ou l’administration centrale. Cette rubrique concerne aussi des crédits versés à d’autres partenaires pour des programmes de bourses spécifiques, ainsi que les crédits mis en oeuvre directement par les postes pour participer à des programmes de bourses locaux.
 
@@ -5621,7 +5480,6 @@ A titre d’exemple, le programme Hubert Curien Maghreb, seul programme réuniss
 Au cours des dix dernières années, environ 70 % des projets aboutissent à la publication d’un ou plusieurs articles dans une revue référencée (chiffre qui s’accroît significativement pour les projets récents). De nombreux partenariats bâtis grâce aux PHC ont donné lieu à des projets du Programme cadre de recherche et d’innovation de la Commission européenne (PCRI).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, le nombre de projets de recherche mis en œuvre dans le réseau de coopération et d'action culturelle dans le cadre d'un partenariat Hubert Curien a connu une baisse liée aux effets de la crise sanitaire. Ainsi, certains partenaires, constatant les freins qui se posaient à la mobilité internationale, ont choisi de ne pas lancer de nouveaux appels à projets en 2020, de sorte que le nombre de projets sélectionné a baissé (le nombre de projets de recherche est de 1 263 alors que les prévisions étaient à 1 400).
 
@@ -5654,7 +5512,6 @@ Plusieurs dépenses ont été imputées par erreur sur les transferts aux entrep
 - sur le compte 64 (transferts aux autres collectivités) à hauteur de 60 856 €.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 153 -->
 
 ### Transferts aux autres collectivités
 
@@ -5699,7 +5556,6 @@ Les subventions versées par le Département visant à encourager la mobilité �
 - les collèges universitaires franco-russes (CUF) (subvention à hauteur d’environ 100 000 € en 2020), programme majeur d’influence en Russie : en 2020, 562 étudiants étaient inscrits dans les programmes franco-russes des deux CUF (Moscou et Saint-Pétersbourg), dont les diplômes sont plébiscités ;
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - le Conseil franco-québecois de coopération universitaire (CFQCU) : la subvention à la CFQCU a permis de financer deux programmes, en cofinancement avec le gouvernement québécois (le programme Samuel de Champlain qui finance chaque année une quinzaine de projets bilatéraux innovants, dans les domaines de la recherche ou de formation, et le programme Frontenac qui finance la mobilité d’une trentaine d’étudiants québécois vers la France au niveau master).
 
@@ -5734,7 +5590,6 @@ Au sein du réseau, les SCAC et les services pour la science et la technologie (
 - sur cette action, alors qu’il s’agit d’autres crédits d’intervention de l’action 2 ( 7230 €).
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 155 -->
 
 #### Dotations de fonctionnement aux IFRE
 
@@ -5782,7 +5637,6 @@ Hors réserve de précaution, la SCSP sur l’exercice 2020 s’est élevée au 
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p156-t155 pages=156 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5831,7 +5685,6 @@ Hors réserve de précaution, la SCSP sur l’exercice 2020 s’est élevée au 
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 157 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5892,7 +5745,6 @@ La consommation corrigée de ces crédits provient notamment :
 31 000 € en AE et en CP ont été imputés par erreur au sein de l’action 7. Ils correspondent à des crédits d’intervention de l’action 2.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5983,7 +5835,6 @@ La consommation corrigée de ces crédits provient notamment :
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les écarts entre la prévision et la réalisation tiennent à plusieurs facteurs :
 
@@ -6022,7 +5873,6 @@ Les écarts entre la prévision et la réalisation tiennent à plusieurs facteur
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 161 -->
 
 <!-- tableau id=p161-t136 pages=161 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -6061,7 +5911,6 @@ Ces soldes négatifs sont légèrement tempérés par le schéma d’emplois 202
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -6094,7 +5943,6 @@ En LFI 2020, la SCSP de l’AEFE a été augmentée de 24,6 M€ pour contribuer
 En 2019, les crédits dédiés à la sécurisation du réseau d'établissements de l'Agence ont été débasés du P185 pour être financés sur le compte d'affectation spécial consacré à la gestion du patrimoine immobilier de l’État (CAS 723) en 2019 et 2020. Sur cette période, l’AEFE a reçu des crédits à hauteur de 3,15 M€ en AE et en CP. Le dispositif n’a permis de réaliser qu’une partie des crédits sécurité programmés sur 2019 et 2020. Le financement partiel des besoins de travaux de sécurité des établissements du réseau de l’AEFE est lié d’une part, au champ d’éligibilité des dépenses restrictif du financement sur le CAS 723 et d’autre part, à la faible mobilisation des produits de cession de bien domaniaux du MEAE qui abondent le CAS 723. En LFI 2021, la SCSP a été abondée de 9 M€ afin de poursuivre la réalisation des opérations de sécurité programmées.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 163 -->
 
 Malgré la crise sanitaire, le soutien significatif obtenu en LFR3 a permis de maintenir la situation financière du réseau. Les orientations du plan de développement de l’enseignement français à l’étranger présenté le 3 octobre 2019 visant à atteindre l’objectif fixé par le président de la République d’un doublement du nombre d’élèves scolarisés dans les établissements du réseau d’ici 2030 restent d’actualité. Repoussé d’une année suite à la crise sanitaire, le nouveau contrat d'objectifs et de moyens (COM) 2021-2023 qui sera adopté au premier semestre 2021 a été conçu comme la déclinaison stratégique et opérationnelle du plan de développement de l’enseignement français à l’étranger.
 
@@ -6133,7 +5981,6 @@ Le montant de la dotation à l’Agence s’établit en 2020 :
 - au titre du programme 214 « Soutien de la politique de l'éducation nationale » à 30 000 €, mobilisé dans le cadre d’une convention entre le MENJS et l’AEFE pour le soutien à la plateforme d’homologation des établissements.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6183,7 +6030,6 @@ Le fonds de roulement de l’AEFE augmente en 2020 du fait d’un résultat bén
 Le budget de l'AEFE a été exécuté en tenant compte des doubles flux. Le compte financier 2020 de l'opérateur est donc présenté avec doubles flux. Cela explique notamment la divergence constatée entre les subventions de l’État inscrites en compte financier et les ressources présentées dans le tableau de financement de l’État, le compte financier retraçant, en doubles flux, les bourses affectées dans les EGD.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 165 -->
 
 <!-- tableau id=p165-t144 pages=165 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6242,7 +6088,6 @@ Le budget de l'AEFE a été exécuté en tenant compte des doubles flux. Le comp
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p166-t142 pages=166 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6296,7 +6141,6 @@ La baisse des charges de fonctionnement de -25,5 M€ en AE et -31,5 M€ en CP 
 La diminution des dépenses d’intervention d’environ -11 M€ en AE et en CP par rapport au budget est liée au basculement d’une partie du plan d’urgence du P151 en 2021, initialement prévu en 2020. Les moyens exceptionnels qui ont été mobilisés par l’Etat pour répondre à la situation d’urgence rencontrée par des familles françaises en difficulté du fait de la crise sanitaire, ne se traduisent pas immédiatement dans les consommations de crédits en 2020. En effet le décalage dans le temps des campagnes en 2020 (3 mois) et les ajustements réalisés afin de prendre en compte les montants de bourses parascolaires non consommés en raison de la fermeture des établissements ont retardé la date de versement des bourses et réduit l’impact budgétaire des attributions d’aide à la scolarité. Ainsi, sur l’exercice 2020 le montant des crédits consommés au titre de l’aide à la scolarité s’est élevé à 89,9 M€ en AE et à 89,2 M€ en CP. Le versement des bourses se poursuit en 2021.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 167 -->
 
 La diminution des dépenses d’investissement de -35,5 M € en AE et -34,9 M€ en CP par rapport au budget initial est principalement portée par les EGD à hauteur d’environ -30 M€ en AE et CP. La situation sanitaire a retardé la mise en œuvre des projets immobiliers programmés dans le cadre du SPSI, soit en entraînant des retards dans le déroulement des chantiers (Casablanca, Rabat, Meknès, Niamey) soit en retardant les procédures de délivrance d’autorisation administrative (Lisbonne, Prague, Moscou). Pour les services centraux, la crise a pesé sur la mise en œuvre du schéma directeur des systèmes d’information (développement des outils et matériel) et l’acquisition de quelques biens mobiliers et travaux.
 
@@ -6322,7 +6166,6 @@ La consommation 2020 s'élève à 10 413 ETPT, dont 5 541 ETPT sous plafond et 4
 Dans la continuité des années précédentes et compte tenu de la diminution chaque année des emplois sous plafond, l’AEFE a rationalisé la gestion de ses emplois. Elle a adopté un schéma d’emplois négatif sur les effectifs payés par les services centraux sous plafond et les a remplacé, à chaque fois que possible, par des emplois recrutés localement par les établissements, ces personnels étant imputés sur l’effectif dit hors plafond car à la charge directe des établissements d’enseignement.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 ### ATOUT-FRANCE
 
@@ -6359,7 +6202,6 @@ Enfin, dans le cadre de la réforme des réseaux de l'Etat à l'étranger, Atout
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 169 -->
 
 La subvention pour charges de service public versée du P185 s’élève à 33,968 M€ en exécution. La SCSP, nette de réserve (réserve initiale majorée par un surgel de 2,6 M€ correspondant à une provision visant à financer en priorité les mesures d’accompagnement liées à la rationalisation des ressources humaines), était de 27,67 M€. A ce montant s’ajoutent 5 M€ versés en loi de finances rectificative ainsi qu’un dégel partiel du surgel en fin de gestion à hauteur de 1,3 M€, soit un total de 33,97 M€.
 
@@ -6392,7 +6234,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p170-t142 pages=170 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6433,7 +6274,6 @@ D'une part, les charges d’intervention du GIE représentent 20,4 M€ (40 % du
 Le montant global des frais de fonctionnement hors personnel, à 11,7 M€, inclut 4,1 M€ d’amortissements et provisions. Les amortissements, à près de 0,7 M€ , se placent à un niveau important compte tenu d’investissements réalisés pour équiper en matériel informatique adéquat les salariés en situation de télétravail. Les provisions pour risques sont également à un niveau significatif, avec 2,6 M€ de provisions pour le règlement de la situation des personnels mis à disposition par le ministère de l’économie, des finances et de la relance, en lien avec les tutelles, et près de 0,7 M€ pour des provisions pour risque dans le cadre de contentieux.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 171 -->
 
 Enfin Atout France présente un résultat quasiment à l'équilibre, sous réserve d’ajustements comptables dans le cadre de la certification des comptes, avec un bénéfice de 56 K€, sixième exercice bénéficiaire grâce à la gestion fine des activités du GIE, et ce malgré le contexte exceptionnel de la crise sanitaire. Ainsi, la capacité d’autofinancement sur l'exercice 2020 s'élève à 3,2 M€.
 
@@ -6486,7 +6326,6 @@ Enfin Atout France présente un résultat quasiment à l'équilibre, sous réser
 En 2020, le nombre total d'ETPT s'élève à 270 contre 293 ETPT en exécution 2019 (39 ETPT étaient aussi en fonction dans l'opérateur mais ne figurent pas dans le tableau, dont 22 rémunérés par l'Etat par d'autres programmes et 17 rémunérés par d'autres collectivités ou organismes.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 En France, une rupture conventionnelle collective (RCC) a été mise en place en 2020 pour les salariés sous contrat de travail de droit français, entraînant le départ de 14 collaborateurs. Dans le réseau international, certains recrutements ont été gelés pour tenir compte de l'impact de la crise sanitaire sur l'activité. Par ailleurs, les salariés de Atout France sous convention avec Air France en Chine Continentale sont passés, à partir du 1er janvier 2020, sous contrat de Atout France à la suite de l'obtention de la licence de création d'un  bureau de représentation à Pékin. Ce qui explique l'importante diminution du nombre d'emplois rémunérés par d'autres organismes entre le BI et l'exécution (17 ETPT rémunérés par d’autres organismes au BI contre 6 ETPT en exécution).
 
@@ -6509,7 +6348,6 @@ L’opérateur a cherché à innover en adaptant ses activités de promotion, gr
 La crise a également conduit à revoir le calendrier d'adoption de la nouvelle convention cadre de mandat entre le ministère de l'Europe et des affaires étrangères et Campus France, prorogée d'une année : des réunions de travail se tiennent depuis 2020 afin d’élaborer la prochaine convention cadre en vue d’une approbation avant la fin de l'année 2021. Il en est de même pour le contrat d'objectifs et de moyens (COM), dont l'adoption prévue avant la finde l'année 2020 est reportée à juillet 2021.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 173 -->
 
 En 2020, l’opérateur a présenté une cartographie des risques ainsi qu’un plan d’action actualisés pour 2021 lors du CA de novembre. Une attention particulière est portée aux risques liés aux opérations sous mandat de gestion, notamment celles du MEAE pour lesquelles la convention cadre de mandat établit des dispositions de contrôle précises. L’opérateur a élaboré des documents de qualité et le CBCM a souligné la maturité de la cartographie des risques et du plan d’action qui en découle.
 
@@ -6543,7 +6381,6 @@ En 2020, l’opérateur a présenté une cartographie des risques ainsi qu’un 
 L'écart observé entre la prévision (3 847 241 €) et l'exécution (3 773 584 €) de la SCSP versée par le MEAE s'explique par la mise en réserve qui s'est élevée à 4 %.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6591,7 +6428,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Les charges de l’exercice 2020 s'élèvent à 23,801 M€ pour un niveau de produits de 28,070 M€. Le résultat annuel de l’établissement s’établit en conséquence à 4,269 M€. Ce résultat particulièrement positif dans un contexte de crise doit être nuancé car il s’explique par des régularisations fiscales par nature exceptionnelles. L’établissement a mené un travail de clarification de sa situation au regard de l’impôt sur les sociétés, de la Contribution Economique Territoriale (composée de la CVAE et de la CFE) et de la taxe sur les salaires. Ces opérations ont donné lieu à des reprises sur provisions (produits) et à des dotations aux provisions (charges) ayant impacté le résultat à hauteur de 3,945 M€ environ. Le résultat de l’établissement retraité après ces opérations est estimé à 324 k€ soit un montant inférieur aux prévisions du budget initial 2020.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 175 -->
 
 <!-- tableau id=p175-t144 pages=175 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6654,7 +6490,6 @@ Les charges de l’exercice 2020 s'élèvent à 23,801 M€ pour un niveau de pr
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p176-t163 pages=176 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6704,7 +6539,6 @@ Le solde budgétaire 2020 de Campus France est positif de 882 K€ alors que le 
 Hors ces opérations exceptionnelles, l’excédent lié à l’exécution de l’année ressort à 192 k€.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 177 -->
 
 <!-- tableau id=p177-t161 pages=177 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6736,7 +6570,6 @@ Le contexte de crise sanitaire a affecté un grand nombre d’opérations et d�
 Enfin, après une augmentation exceptionnelle de la subvention pour charges de service public en 2019, cette dernière est rétablie en 2020 à son niveau de 2018, à savoir 27,97 M€.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p178-t150 pages=178 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6771,7 +6604,6 @@ La consommation de la subvention pour charges de service public (SCSP) allouée 
 Par ailleurs, le MEAE a procédé à des transferts pour un montant de 325K€ au titre d'une part de FSPI (programme 209) et d'autre part de l'accompagnement à la transformation digitale du réseau (programme 185).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 179 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6819,7 +6651,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 L'exécution 2020 présente un résultat comptable bénéficiaire de +9 M€. Ce bénéfice, en hausse de +3,5 M€ par rapport au budget initial 2020, s'explique tout d'abord par une sous-exécution des charges. Le total des charges de l'Institut français est en baisse de -5,5 M€ par rapport aux prévisions inscrites au budget initial 2020. Cette baisse tient principalement à la diminution des charges de personnel et de fonctionnement (reports d'événements en raison de la crise sanitaire). Par ailleurs, s'agissant des produits en augmentation de +3,5 M€ par rapport au budget initial 2020, si la subvention pour charges de service public du MEAE demeure inchangée en exécution, de nouvelles subventions ont été intégrées en cours de gestion telles que l’augmentation de celle du ministère de la Culture. Concernant la ligne « Autres produits », elle intègre principalement les levées de fonds de mécénat au titre de la Saison Africa 2020 mais également des produits issus de l'AFD ou de projets européens. En outre, contrairement à 2019, en fin d'exercice, l'Institut français ne constate pas d'avance la partie des produits non exécutée en "produits constatés d'avance" mais en produits comptables.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p180-t144 pages=180 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6878,7 +6709,6 @@ L'exécution 2020 présente un résultat comptable bénéficiaire de +9 M€. Ce
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 181 -->
 
 <!-- tableau id=p181-t173 pages=181 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6935,7 +6765,6 @@ Cette progression du solde budgétaire tient à l’encaissement de recettes com
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -6954,7 +6783,6 @@ Par ailleurs, la LFI 2020 indiquait 3 ETPT hors plafond tandis que le réalisé 
 ## FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l'étranger et affaires consulaires Programme n° 151 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6983,7 +6811,6 @@ Le 30 avril 2020, le Gouvernement a annoncé la mise en place d’un dispositif 
 - aider les Français à l’étranger impactés par la crise en mettant en place un secours occasionnel de solidarité (SOS) à destination des foyers les plus modestes. L’abondement de 50 M€ obtenu au titre de l’aide sociale en LFR3 ayant été gelé, le financement du SOS a été assuré par le redéploiement de marges identifiées sur le programme 151 et d’une partie du reliquat des crédits obtenus au titre de l’aide à la scolarité en LFR3 (voir supra). Au total, un peu plus de 4,7 M€ d’aides ont été allouées pour près de 30 000 SOS, en complément des 13,4 M€ octroyés à un peu plus de 4 000 bénéficiaires dans le cadre de la commission permanente pour la protection sociale des Français de l'étranger de mars 2020. En parallèle, 2,2 M€ de subventions ont été attribuées aux organismes locaux d’entraide et de solidarité (OLES) qui ont aussi porté assistance aux Français en difficulté, soit 1,8 M€ de plus que les crédits initialement prévus, et la subvention de la Caisse des Français de l’étranger (CFE) a été augmentée de 0,6 M€, la portant donc à 0,9 M€.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2020 Français à l'étranger et affaires consulaires BILAN STRATÉGIQUE Programme n° 151 185 -->
 
 Par la suite, la loi du 30 novembre 2020 de finances rectificative pour 2020 (LFR4) a annulé 9 360  071 € en AE et 9 819 155 € en CP sur le programme 151, correspondant principalement à la réserve de précaution et à un ajustement du montant alloué aux bourses scolaires. Le décret n° 2020-1449 du 24 novembre 2020 a aussi autorisé le virement de 2 713 907 € vers le programme 209.
 
@@ -7018,7 +6845,6 @@ L’objectif 2 « simplification des démarches administrative », qui suit la d
 ### INDICATEUR 2.1 Dématérialisation des services consulaires
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7072,7 +6898,6 @@ L’indicateur 1.1 permet la mesure d’une productivité moyenne mensuelle.
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 187 -->
 
 Commentaires techniques
 
@@ -7115,7 +6940,6 @@ Pour mémoire, la lecture de cet indicateur suppose des précautions méthodolog
 La pandémie de Covid-19 a entraîné la fermeture des frontières extérieures de l’Union européenne ainsi qu’une forte diminution voire un arrêt des déplacements. Les équipes consulaires ont dû, au plus fort de la crise, se concentrer sur des services d’urgence comme le retour au printemps 2020 (avril à juin) des Français de passage à l’étranger mais aussi celui de compatriotes installés sur place désireux de rentrer en France (370 000 personnes au total) et l’assistance aux compatriotes en situation de vulnérabilité (dispositif de soutien médical, social et éducatif). Conséquemment, le volume de documents « administration des Français » (dont les passeports et les cartes nationales d’identité) sollicités par les usagers et traités par les postes consulaires dans le réseau a fortement diminué.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Etat civil (SCEC)
 
@@ -7148,7 +6972,6 @@ Suite à la mobilisation totale des agents du service central d'état civil en 2
 Le délai moyen de traitement ne correspond pas à la cible fixée. En 2020, la crise sanitaire (fermeture des frontières) a en effet largement entravé le travail de nos postes ce qui, ajouté au retard pris dans le déploiement de France Visas, a impacté cet objectif.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 189 -->
 
 ### OBJECTIF
 
@@ -7186,7 +7009,6 @@ Le taux de dématérialisation des demandes d’actes d’état civil est très 
 Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invités à privilégier la dématérialisation de certaines démarches administratives afin que les postes consulaires puissent, en retour, se concentrer sur les services indispensables à la gestion de crise. Ainsi, l'inscription au registre des Français établis hors de France par voie dématérialisée sur le site "service-public.fr" a été favorisée. Cette cible est donc stable et devrait augmenter dans les années à venir.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -7229,7 +7051,6 @@ Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invi
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 191 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7289,7 +7110,6 @@ Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invi
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p192-t352 pages=192 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7322,7 +7142,6 @@ Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invi
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 193 -->
 
 <!-- tableau id=p193-t164 pages=193 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -7371,7 +7190,6 @@ Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invi
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7414,7 +7232,6 @@ Suite à un amendement minorant de 583 523 € les AE/CP,  les crédits hors ti
 Aucune modification de la maquette n'est intervenue en 2020.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 195 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7463,7 +7280,6 @@ En outre, l’épidémie de Covid-19 a entraîné des vacances de postes liées 
 Enfin, certaines mesures de licenciements nécessaires à la suppression de postes de G5 ont dû être reportées du fait des difficultés conjoncturelles causées par la crise sanitaire pour les agents.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -7501,7 +7317,6 @@ Aucun dégel de la réserve de précaution n'a été demandé en gestion sur le 
 En fin de gestion 2020, Il a été procédé à un dégel technique de la réserve de précaution du programme 151 à hauteur de  1,18 M€ dont 0,14 M€ de crédits CAS "Pensions" en vue de son annulation en loi de finances rectificative.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 197 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7548,7 +7363,6 @@ Les corrections techniques correspondent au rétablissement nécessaire d’éca
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Nota : les commentaires sur l’évolution des emplois et les hypothèses d’entrées et de sorties ainsi que l’évolution de la rémunération pour l’ensemble des programmes du périmètre ministériel sont détaillés dans la justification au premier euro du programme 105.
 
@@ -7591,7 +7405,6 @@ Les informations relatives à l'emploi d'apprentis au ministère de l'Europe et 
 L’indicateur de gestion des ressources humaines pour le périmètre ministériel est affiché en tant qu’indicateur de performance 3.2 au niveau du programme 105.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 199 -->
 
 <!-- tableau id=p199-t136 pages=199 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -7653,7 +7466,6 @@ La catégorie 23 "Prestations sociales et allocations diverses" intègre notamme
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le socle d’exécution 2019 hors CAS Pensions du programme 151 à hauteur de 203,13 M€ HCAS tient compte du débasage de dépenses au profil atypique, parmi lesquelles la garantie individuelle du pouvoir d’achat et le compte épargne-temps, et la consommation en 2019 de l’attribution de produits « visas » (1,61 M€).
 
@@ -7677,7 +7489,6 @@ Enfin, la ligne « Autres » de la rubrique « Autres variations des dépenses 
 Un commentaire d’explication des coûts se trouve dans la partie relative au programme n°105.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 201 -->
 
 <!-- tableau id=p201-t136 pages=201 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -7704,7 +7515,6 @@ L’enveloppe consacrée au retour catégoriel a été consommée à hauteur de 
 Le budget de l'action sociale relevant du programme 105, les dépenses (hors titre 2) de l'action sociale sont retracées plus haut dans la partie des éléments transversaux relatifs à ce programme.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7741,7 +7551,6 @@ Le budget de l'action sociale relevant du programme 105, les dépenses (hors tit
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 203 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2020 s’établissent à 1 486 989 €, dont 661 633 M€ de restes et charges à payer.
 
@@ -7758,7 +7567,6 @@ Hors charges à payer, le montant total des restes à payer s’élève à 533 3
 \4. Le paiement de l’acheminement des titres d’identité sécurisés pour le dernier trimestre 2020 : 35 k€.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7804,7 +7612,6 @@ Consommation AE : 1,96 M€
 Consommation CP : 1,96 M€
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 205 -->
 
 Les dépenses les plus importantes de l’AFE sont essentiellement liées aux indemnités et allocations d’assurance des élus. Dans le détail, la répartition des dépenses 2020 s’est établie comme suit :
 
@@ -7839,7 +7646,6 @@ Consommation AE : 0,88 M€
 Consommation CP : 0,85 M€
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En raison de la crise sanitaire qui a imposé un ralentissement de l’activité, le coût d’affranchissement annuel, qui représente 85 % du budget du service central d’état civil, s’est élevé à 720 k€, soit 6,9 % de moins qu’en 2019.
 
@@ -7882,7 +7688,6 @@ Consommation AE : 0,01 M€
 Consommation CP : 0,01 M€
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 207 -->
 
 L’utilisation de la dotation 2020 de la mission de l’adoption internationale a été conditionnée aux effets de la crise sanitaire qui a successivement frappé les continents et les pays d’origine des enfants adoptés en France au cours de l’année. De fait, cette crise a eu des effets directs sur le fonctionnement et les actions de la MAI : annulation du colloque annuel, réduction du nombre de missions dans les pays d’accueil et annulation de déplacements, y compris en région, annulation de la réunion à Paris du groupe informel d’autorités centrales de pays d’accueil (ICAN).
 
@@ -7921,7 +7726,6 @@ Consommation CP : 1,03 M€
 Le réseau comprend actuellement près de 500 agences consulaires en activité situées dans 103 pays. En complément de leur rôle d’influence, de représentation et de soutien aux intérêts français à l’étranger, les consuls honoraires assurent un réel travail de gestion administrative de plus en plus lourd qui s’apparente aux tâches dévolues aux consulats de plein exercice (remise des passeports, tenue de bureaux de vote). Les dotations versées par le MEAE, destinées à la prise en charge totale ou partielle des dépenses incompressibles de fonctionnement des agences, permettent d’assurer la bonne marche de ce réseau.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’activité des agences consulaires a été particulièrement impactée par la crise de 2020. Beaucoup ont dû fermer momentanément alors que d’autres ont été bien plus sollicitées qu’à l’accoutumée. C’est la raison pour laquelle les crédits ont été consommés de manière inégale et qu’une faible partie des crédits alloués est restée inutilisée. La solidité et l’étendue de ce réseau indispensable à l’activité consulaire notamment en gestion de crise ont permis aux consulats de pouvoir absorber la charge de travail supplémentaire engendrée par la crise sanitaire.
 
@@ -7960,7 +7764,6 @@ Cet exercice a dû néanmoins intégrer un certain nombre de contraintes liées 
 Ainsi dans le domaine des Français à l’étranger, la dépense (1,3 M€ en CP) a principalement concerné la consolidation et la poursuite des évolutions de l’application ELECTIS, suite à l’entrée en vigueur du répertoire électoral unique (REU) et dans la perspective des prochaines échéances électorales, permettant notamment la mise en place d’une solution de vote par internet homologuée. Les développements qui auraient dû être interrompus après les élections consulaires ont dû être poursuivis en raison du report du scrutin et de nouveaux besoins comme la réforme des procurations de vote dont la mise en application est prévue pour début 2022.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 209 -->
 
 Une partie importante de la dépense a également été consacrée à la maintenance et à l’évolution des applications liés à la délivrance des titres d’identité et de voyage ; au déploiement de l’outil de mobilité Consuleo qui permet le recueil des demandes de CNIS et passeports depuis l’application TES ainsi que l’accès aux applications consulaires lors des tournées consulaires.
 
@@ -7979,7 +7782,6 @@ Le nouveau marché relatif aux élections législatives de 2022 a été notifié
 Enfin, au regard des difficultés liées à la mise en œuvre des prestations nécessaires, l’expérimentation d’une plateforme d’accueil consulaire (Service France consulaire), lancée fin 2019, a été décalée d’un an, permettant ainsi de redéployer la quasi-totalité des crédits prévus en 2020 vers le dispositif de soutien social aux Français à l’étranger. Ainsi, sur les 0,5 M€ initialement prévus, seuls 0,07 M€  (dont 0,03 M€ engagés en 2019) ont été dépensés pour les études techniques préalables à la création du service et la rédaction des marchés portant sur la gestion du centre et sa téléphonie.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### POLE ÉLECTIONS
 
@@ -8022,7 +7824,6 @@ Consommation CP : 0,34 M€
 Les crédits d’intervention de la mission de l’adoption internationale (MAI) poursuivent deux objectifs principaux  : d’une part, le soutien et l’amélioration du fonctionnement des opérateurs privés de l’adoption internationale dont la MAI est chargée du pilotage et du contrôle des activités dans le double cadre posé par la Convention de La Haye de 1993 sur la protection des enfants et de la coopération en matière d’adoption internationale et par les articles pertinents du code de l’action sociale et des familles, et, d’autre part, le soutien de projets de coopération mis en œuvre dans des pays d’origine retenus comme prioritaires afin de les appuyer dans l’application des grands principes de la Convention de La Haye et des mesures de protection de l’enfance.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 211 -->
 
 En 2020, les crédits de subvention ont permis le financement de 4 conventions triennales d’objectifs et de moyens, l’octroi de subventions à 5 opérateurs qui font toutes l’objet de compte rendu d’utilisation et de présentation de justificatifs, d’une subvention à une association de parents adoptifs et de majeurs adoptés ainsi qu’une subvention au Service Social International pour un total de 0,27 M€. Deux des quatre conventions triennales d’objectifs et de moyens sont arrivées à échéance en 2020 et n’ont pas été renouvelées. Les deux autres ont été renouvelées dont l’une concerne la Fédération Française des Organismes Agréés pour l’Adoption (FFOAA) qui regroupe une quinzaine d’opérateurs auprès desquels elle assure une mutualisation des moyens et des opérations.
 
@@ -8051,7 +7852,6 @@ Trois évacuations sanitaires (rapatriement en avion médicalisé de patients do
 Dans des cas très exceptionnels où le pronostic vital d’un compatriote est engagé à court terme, que l’intéressé nécessite d’être hospitalisé en urgence et que les infrastructures médicales locales permettent la réalisation d’actes chirurgicaux dans des conditions satisfaisantes (sans qu’un rapatriement vers la France n’apporte une offre supérieure au regard de la qualité des soins disponibles localement), le MEAE a été amené à prendre en charge certains frais liés à l'hospitalisation de nos compatriotes à l'étranger.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces dispositifs de financement s’appliquent à des ressortissants en situation d’indigence avérée et obéissent, tout comme les rapatriements sanitaires, à une logique d’avance de frais accordée sur engagement de remboursement.
 
@@ -8092,7 +7892,6 @@ Consommation AE : 17,77 M€
 Consommation CP : 17,77 M€
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 213 -->
 
 En 2020, l’aide sociale a particulièrement été impactée par la pandémie de Covid-19. Alors   que 13,3 M€ étaient prévus en LFI 2020, ce sont finalement près de 17,8 M€ qui ont été alloués aux Français de l’étranger en difficulté.
 
@@ -8133,7 +7932,6 @@ Quelques points méritent d’être soulignés :
 - Alors que le nombre de bénéficiaires des allocations pour adultes connaît une baisse modérée (- 2,2% pour l’allocation de solidarité, -7,6 % pour l’allocation adulte handicapé et -9,4 % pour la prestation d’assistance consulaire), le nombre des allocataires enfants enregistre une forte hausse : +15,2 % pour l’allocation enfant handicapé, +12,4 % pour le secours mensuel spécifique enfant.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - La baisse du nombre des allocataires adultes (à l’exception des bénéficiaires de l’allocation à durée déterminée, cf. supra) s’explique en partie par le vieillissement de la communauté concernée, en partie aussi par la baisse du taux de base dans de nombreux postes en Amérique du Nord, du Sud et en Europe ayant pour conséquence la mise hors barème de certains demandeurs d’allocations.
 
@@ -8170,7 +7968,6 @@ Consommation CP : 0,19 M€
 En 2020, 0,2 M€ ont été inscrits en LFI au titre des centres médico-sociaux (CMS).
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 215 -->
 
 Au total, 0,19 M€ ont été versés aux CMS, sous forme de délégation de crédits ou de subventions, après étude de la situation budgétaire de ces organismes.
 
@@ -8214,7 +8011,6 @@ Compte-tenu de la situation sanitaire et des restrictions mondiales concernant l
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Aide à la scolarité
 
@@ -8248,7 +8044,6 @@ Les crédits versés et non utilisés en 2020 viendront renforcer le budget 2021
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 217 -->
 
 <!-- tableau id=p217-t145 pages=217 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8281,7 +8076,6 @@ Les crédits FAMI liés à la vérification des actes d’état civil ont été 
 Les trois projets FSI ont été renouvelés pour une période de 2 ans (2020-2021) subventionnés par les fonds européens 2014-2020 et les trois avances de 50% ont été versées sur le Fonds fin 2020 (pour un total de 202  500 €). Le projet FAMI s’est terminé le 31 décembre 2020, une demande de subvention pour le renouvellement du projet devrait être formulée en 2021, dès que les objectifs des fonds européens 2021-2027 auront été fixés.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 

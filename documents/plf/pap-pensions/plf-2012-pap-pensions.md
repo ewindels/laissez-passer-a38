@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -90,7 +89,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Mission Pensions 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -135,7 +133,6 @@ La première section retrace principalement :
 - les allocations temporaires d’invalidité (ATI).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PLF 2012 -->
 
 ### La deuxième section retrace :
 
@@ -146,7 +143,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Pensions 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -179,7 +175,6 @@ Pr 743: Pensions militaires d'invalidité et des victimes de guerre et autres pe
 46,6
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 Le programme 741 est consacré aux régimes de retraite et d’invalidité des fonctionnaires de l’État et alimenté essentiellement par des contributions et cotisations.
 
@@ -240,7 +235,6 @@ Le programme 741 reçoit également divers transferts : recettes de validations 
 Il peut également recevoir une contribution exceptionnelle du programme n° 195 : « Régimes de retraite des mines, de la SEITA et divers », inscrit au budget général, dans la mission « Régimes sociaux et de retraite ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Pensions 11 -->
 
 Le programme 742, porteur du régime spécial des ouvriers d’État, est équilibré par une subvention du budget général.
 
@@ -297,7 +291,6 @@ Les pensions militaires d’invalidité et les retraites du combattant représen
 Le financement de ces pensions et allocations provient de versements des programmes du budget général concernés par ces dépenses : « Coordination des moyens de secours », « Coordination du travail gouvernemental », « Mémoire, reconnaissance et réparation en faveur du monde combattant », « Prévention de l’exclusion et insertion des personnes vulnérables », « Régime de retraite des mines, de la SEITA et divers », « Régimes sociaux et de retraite des transports terrestres » et « Conduite et pilotage des politiques de l’intérieur »1.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ### Dépenses du programme 743 en 2010 (M€)
 
@@ -336,7 +329,6 @@ Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d
 [^1]: 1 Programmes 128, 129, 169, 177, 195, 198 et 216.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Pensions 13 -->
 
 <!-- tableau id=p013-t131 pages=13 -->
 - **Titre** : Taux de contribution employeur de l’État
@@ -465,7 +457,6 @@ Malgré l’augmentation régulière des taux de contribution des employeurs, la
 Le CAS Pensions est doté, depuis sa création, d'une marge de trésorerie permettant d’assurer l’équilibre infra-annuel, annuel et pluriannuel du compte dans le respect de la LOLF. En effet, l’essentiel des recettes du CAS Pensions est constitué par des contributions des employeurs publics; depuis la réforme de 2003, la masse des prestations est sensible aux aléas comportementaux des agents en matière de départ en retraite. Le CAS Pensions a donc besoin d'une réserve de trésorerie couvrant les aléas de prévisions et le décalage des encaissements et décaissements.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 La loi de finances initiale pour 2006 a doté le CAS Pensions d’1 Md€ de marge de trésorerie. Le solde cumulé du compte était égal à 1 253 M€ en fin d’exercice 2010 et devrait s’établir à un niveau estimé à 937 M€ au 1er janvier 2012.
 
@@ -515,7 +506,6 @@ Indicateur 741-2.2 Indicateur 742-1.2 :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Pensions 15 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -540,7 +530,6 @@ Indicateur 741-2.2 Indicateur 742-1.2 :
 (+ : excédent ;   - : charge)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -626,7 +615,6 @@ Indicateur 741-2.2 Indicateur 742-1.2 :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ### Justifications des recettes affectées à la section n° 1 :
 
@@ -647,7 +635,6 @@ Ces lignes correspondent aux contributions de l’État employeur ainsi qu’à 
 L’État, en tant qu'employeur de personnels civils, doit s’acquitter d'une contribution au titre de l’article L. 61 du code des pensions civiles et militaires de retraite, pris en application des dispositions de l’article 63 de la loi n° 2003-775 du
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Pensions 19 -->
 
 21 août 2003 portant réforme des retraites. Cette contribution employeur est établie à partir d’un taux de contribution fixée pour 2012 à 68,59 % du traitement indiciaire brut pour les personnels civils.
 
@@ -684,7 +671,6 @@ Cette ligne est relative à la contribution employeur de l’État au titre des 
 Ces lignes correspondent aux cotisations salariales versées par les militaires. Le taux de cotisation salariale est, de manière générale, appliqué sur la solde brute des militaires. La prévision 2012 est opérée à partir des résultats de l’année 2010 (670 M€), des hypothèses concernant l’évolution de la masse salariale des militaires en 2011 et 2012 et de la mesure de relèvement du taux de cotisation des fonctionnaires prévue par la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites (8,39 % en 2012).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 #### Lignes 51 à 57 :
 
@@ -721,7 +707,6 @@ Ligne 69 :
 Cette ligne enregistre diverses recettes, notamment les arrérages de pensions prescrits. En 2012, elle est dotée de 250 M€, correspondant à la dotation centralisée de crédits constituée sur l’action 9 « Contributions exceptionnelles au compte d’affectation spéciale « Pensions » » du programme « Régimes de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Pensions 21 -->
 
 ### Justifications des recettes affectées à la section n° 2 :
 
@@ -748,7 +733,6 @@ Cette contribution au Fonds spécial des pensions des ouvriers des établissemen
 Cette ligne de recettes correspond aux transferts de compensation entre régimes obligatoires de base de sécurité sociale. Ces mécanismes visent à corriger les effets financiers des déséquilibres démographiques, en organisant des transferts des régimes en situation démographique favorable vers les régimes en situation démographique dégradée. Une recette est attendue s’agissant des personnels ouvriers, estimée à 31,6 M€, en fonction des évaluations réalisées par le secrétariat de la commission de compensation prévue à l’article 2 de la loi du 24 décembre 1974.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 #### Ligne n° 74 :
 
@@ -799,7 +783,6 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 Ces recettes ne proviennent pas de versements du budget général.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Pensions 23 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -832,7 +815,6 @@ Ces recettes ne proviennent pas de versements du budget général.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -858,7 +840,6 @@ Ces recettes ne proviennent pas de versements du budget général.
 # PROGRAMME 741
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 27 -->
 
 ### PROGRAMME 741
 
@@ -875,7 +856,6 @@ Ces recettes ne proviennent pas de versements du budget général.
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -912,7 +892,6 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 ### INDICATEUR 3.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -941,7 +920,6 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -968,7 +946,6 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -983,7 +960,6 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1007,7 +983,6 @@ Action n° 02 (19,64 %)
 Action n° 03 (0,28 %)
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 741 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1034,7 +1009,6 @@ Cette traçabilité permet ainsi aux gestionnaires de personnels de mieux mesure
 Le CAS Pensions permet, en outre, d’identifier les engagements viagers de l’État qui ne sont pas retracés directement en tant que tels au bilan de l’État. Ils sont retracés, chaque année, en annexe au projet de loi de règlement, dans le compte général de l’État, au titre des engagements hors bilan.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### 5. Développer la performance du programme.
 
@@ -1069,7 +1043,6 @@ a) Responsable du programme 741, il élabore les prévisions de dépenses de pen
 [^2]: 2 Services maintenus : Ajaccio, Bordeaux, Clermont- Ferrand, Lille, Limoges, Marseille, Montpellier, Nantes, Paris, Toulouse, Tours, Rennes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 741 35 -->
 
 b) « Ordonnateur » des pensions de l'État, il reçoit les dossiers de demande d'admission à la retraite, vérifie les droits, concède et liquide la pension. Il paie directement certaines autres dépenses, notamment les dépenses de compensation et les affiliations rétroactives au régime général pour les titulaires qui n’ont pas rempli la clause de stage du régime. Il gère les réclamations et le contentieux éventuels. Il assure le droit à l'information sur les droits à retraite des agents de la fonction publique d'État ;
 
@@ -1096,7 +1069,6 @@ ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires d
 ACTION n° 03 : Allocations temporaires d’invalidité
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1131,7 +1103,6 @@ Les recettes qui s’inscrivent en regard de cette action comprennent, outre la 
 Par ailleurs, cette action est susceptible de recevoir des recettes relatives aux transferts de compensation généralisée vieillesse et spécifique entre les régimes spéciaux d’assurance vieillesse lors des apurements définitifs des montants annuels. En 2012, le CAS Pensions devrait recevoir une recette au titre des régularisations pour l’année 2011.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 741 37 -->
 
 Ces recettes permettent de financer :
 
@@ -1174,7 +1145,6 @@ Ces recettes permettent de financer les dépenses de la présente action, à sav
 - les dépenses de transferts correspondant aux versements à la CNAV et à l’IRCANTEC au titre des titulaires sans droit à pension, ainsi que les acomptes de compensation généralisée vieillesse.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Par ailleurs, cette action est susceptible de supporter des dépenses relatives aux transferts de compensation généralisée vieillesse (et spécifique) entre les régimes spéciaux d’assurance vieillesse lors des apurements définitifs des montants annuels.
 
@@ -1197,7 +1167,6 @@ Le taux de la contribution employeur au titre du financement des ATI est fixé, 
 Le financement de l’allocation temporaire d’invalidité est assuré par les versements en provenance des programmes du budget général, des budgets annexes ou des établissements publics qui supportent la rémunération principale des agents couverts contre le risque invalidité.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1235,7 +1204,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Précisions méthodologiques
 
@@ -1268,7 +1236,6 @@ Pour les militaires, le début d'année 2011 laisse attendre un tassement des â
 Les anticipations de moindre recours à la décote et à la surcote en 2011 tiennent à un afflux de parents de trois enfants en 2011, moins fréquemment concernés par ces dispositifs. En 2012, cet effet cessera. La prévision de la part des surcotés et décotés en 2012 est obtenue en projetant les tendances récentes en tenant compte de la baisse attendue du nombre de départs anticipés de parents de trois enfants. La montée en charge de la mesure d'âge conjuguée à l'accélération de la montée en charge de la décote pourrait modifier les tendances passées. Ces effets conjoints sont encore difficiles à anticiper.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 41 -->
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
@@ -1326,7 +1293,6 @@ Cet indicateur est établi sur la base de l'ensemble des départs en retraite. L
 Source des données : DGFIP - Service des retraites de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### OBJECTIF n° 3 : Optimiser la prévision de dépenses et recettes des pensions
 
@@ -1359,7 +1325,6 @@ En ce qui concerne la prévision, les données du calcul portent sur les seules 
 Sources des données : Direction du budget / DGFIP - Service des retraites de l’État.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1405,7 +1370,6 @@ Les dépenses de pensions civiles, y compris celles de La Poste et de France Té
 - impact de la réforme des retraites de 2010: du fait de la réforme, la progression de la dépense de pensions devrait être réduite de 187 M€ entre 2011 et 2012. En effet, alors que la réforme devrait se traduire par une augmentation de la dépense de pensions de 83 M€ (inclus dans les 37 762 M€ prévus) en 2011, l'impact sur la dépense de 2012 consisterait en une économie de 104 M€ (également incluse dans les 39 422 M€ de dépense prévue). En 2012, les bénéfices financiers de la mesure d'âge commencent à excéder le coût, transitoire, des départs de parents de trois enfants ayant liquidé leur pension en 2011 ainsi que le surcoût consécutif au changement de calendrier des départs suite à la modification de la règle du traitement continué. Le coût des départs de parents de trois enfants enregistrés en 2011 diminuera régulièrement pour s’estomper en 2015, tandis que les économies liées au décalage des bornes d’âge de départ à la retraite montent en puissance et produisent des effets beaucoup plus durables.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p044-t162 pages=44 -->
 |  |  |
@@ -1451,7 +1415,6 @@ La charge des pensions militaires de retraite est estimée, en exécution pour 2
 - des révisions de l'année 2012 : + 6 M€ ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 45 -->
 
 - d'un supplément de dépense de 41 M€ au titre de la poursuite en 2012 de la décristallisation des pensions militaires de retraite à tous les concernés indépendamment de leur lieu de résidence et, de manière très secondaire, de l'extension sur l'ensemble de l'année de la modification de la règle du traitement continué.
 
@@ -1490,7 +1453,6 @@ La dépense pour 2012 est estimée à 143 M€. Les déterminants de l’évolut
 - effet revalorisation : la revalorisation des ATI varie selon que le bénéficiaire est retraité ou en activité : pour les retraités, qui représentent environ 65 % de la population, il est fait application de la revalorisation prévue à l'article L. 16 du code des pensions civiles et militaires de retraite alors que les bénéficiaires en activité voient leur allocation indexée sur le point de la fonction publique.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p046-t173 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1524,7 +1486,6 @@ La dépense pour 2012 est estimée à 143 M€. Les déterminants de l’évolut
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1552,7 +1513,6 @@ Les dépenses inscrites sous cette action s’imputent en quasi-totalité sur le
 Les dépenses inscrites sur ce titre correspondent au paiement des frais de justice et intérêts de retard faisant suite à des contentieux relatifs aux pensions civiles.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p048-t190 pages=48 -->
 - **Titre** : ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
@@ -1593,7 +1553,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 # PROGRAMME 742
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 Ouvriers des établissements industriels de l’État Programme n° 742 51 -->
 
 ### PROGRAMME 742
 
@@ -1610,7 +1569,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1657,7 +1615,6 @@ La performance du programme sera aussi évaluée, pour la première fois à part
 ### INDICATEUR 4.1 Dépenses de pensions des ouvriers des établissements industriels de l’État: écart entre la prévision et l’exécution
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 742 Ouvriers des établissements industriels de l’État 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1688,7 +1645,6 @@ La performance du programme sera aussi évaluée, pour la première fois à part
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l’État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1719,7 +1675,6 @@ La performance du programme sera aussi évaluée, pour la première fois à part
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 742 Ouvriers des établissements industriels de l’État 55 -->
 
 <!-- tableau id=p055-t237 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1734,7 +1689,6 @@ La performance du programme sera aussi évaluée, pour la première fois à part
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l’État Programme n° 742 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1761,7 +1715,6 @@ Action n° 04 (0,44 %)
 Action n° 05 (3,18 %)
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 742 Ouvriers des établissements industriels de l’État 57 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1788,7 +1741,6 @@ ACTION n° 04 : Gestion du régime
 ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l’État Programme n° 742 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1824,7 +1776,6 @@ Le fonds RATOCEM assure, pour le compte du ministère de la défense, le rôle d
 Le ministère de la défense verse au fonds (section n° 2 : ligne de recettes n° 72) les sommes nécessaires au paiement des rentes, ainsi que les frais de gestion facturés au fonds.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1875,7 +1826,6 @@ Précisions méthodologiques
 Les départs à la retraite pour ancienneté et par anticipation sont pris en compte. En revanche, les départs pour invalidité ne le sont pas. Il est précisé qu'il s’agit ici de la durée des services et bonifications retenus en liquidation après application éventuelle de règles d’écrêtement (une pension qui ne rémunère que des services effectifs ne peut être supérieure à 75 % des émoluments de base. Une pension qui rémunère des services effectifs et des bonifications ne peut pas dépasser 80 % des derniers émoluments de base perçus). Le champ couvert est le flux annuel des pensionnés de droit direct vieillesse du FSPOEIE. Les paiements sous avance ne sont pas pris en compte dans le périmètre de calcul (c’est pourquoi le nombre de titres définitifs est présenté en référence). Cet indicateur présente un biais inhérent à la mise en paiement de pensions sous avances antérieurement à la liquidation définitive. Les pensions sous avances rentrent dans le périmètre du calcul de l’indicateur dès lors qu’elles passent en titres définitifs. Par conséquent le flux des nouvelles pensions évolue en fonction de la date de calcul de l’indicateur.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Suite à la réforme de 2010, il est anticipé que la durée moyenne de cotisations progresse d’un trimestre à compter de 2011.
 
@@ -1928,7 +1878,6 @@ La maîtrise de cette dépense, sur la durée, est recherchée. Cette dépense e
 Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 61 -->
 
 ### OBJECTIF n° 3 : Optimiser le taux de recouvrement
 
@@ -1975,7 +1924,6 @@ Cet indicateur rapporte les cotisations versées par les employeurs (trésorerie
 Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### OBJECTIF n° 4 : Optimiser la prévision de dépenses et recettes des pensions
 
@@ -2008,7 +1956,6 @@ La fiabilité de la prévision dépend de la pertinence des valeurs de paramètr
 Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2051,7 +1998,6 @@ Les comptes prévisionnels pour 2012 des deux régimes, le Fonds spécial des pe
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### ACTION N° 01
 
@@ -2072,7 +2018,6 @@ Cette action correspond à une évaluation des frais facturés par la Caisse des
 Les crédits de cette action correspondent aux dépenses prévisionnelles des rentes accidents du travail des ouvriers civils des établissements militaires. Le montant total de la dépense devrait s’élever à 58,1 M€ pour 2012. En 2010, le nombre total de bénéficiaires de rentes s’est élevé à 9 939.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 65 -->
 
 <!-- tableau id=p065-t173 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2100,7 +2045,6 @@ Les crédits de cette action correspondent aux dépenses prévisionnelles des re
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les versements réalisés par ce programme et destinés à assurer l’équilibre financier de régimes de retraite sont réalisés en autorisations d’engagement et crédits de paiement identiques. L’écart de 13 543 775 € entre AE et CP fera l’objet d’un retrait en loi de règlement pour 2011.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2133,7 +2077,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 Cette action regroupe les prestations diverses et les allocations supplémentaires au titre de la vieillesse et de l’invalidité, telles les transferts de cotisations réalisés avec le régime général d’assurance vieillesse (CNAVTS) et le régime complémentaire des agents non titulaires des collectivités publiques (IRCANTEC), au titre des titulaires sans droit, les charges financières, ainsi que les charges techniques correspondant aux pertes sur créances irrécouvrables et aux excédents de cotisation sur validations.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 67 -->
 
 <!-- tableau id=p067-t180 pages=67 -->
 - **Titre** : ACTION n° 04 : Gestion du régime
@@ -2184,7 +2127,6 @@ Les crédits prévus au titre de cette action correspondent aux dépenses engag�
 # PROGRAMME 743
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 69 -->
 
 ### PROGRAMME 743
 
@@ -2199,7 +2141,6 @@ Les crédits prévus au titre de cette action correspondent aux dépenses engag�
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2236,7 +2177,6 @@ Les crédits prévus au titre de cette action correspondent aux dépenses engag�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 71 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2271,7 +2211,6 @@ Les crédits prévus au titre de cette action correspondent aux dépenses engag�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p072-t237 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2286,7 +2225,6 @@ Les crédits prévus au titre de cette action correspondent aux dépenses engag�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 743 73 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2322,7 +2260,6 @@ Action n° 06 (0,56 %)
 Action n° 07 (0,02 %)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2363,7 +2300,6 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 Les crédits finançant les actions dont il est composé sont issus des crédits de divers programmes du budget général et s’inscrivent dans leurs objectifs et indicateurs respectifs. Les références au programme et à l’action source sont signalées dans la présentation de chacune des actions, ainsi que dans le cadre de la justification au premier euro de leurs crédits.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 743 75 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -2382,7 +2318,6 @@ ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense p
 ACTION n° 07 : Pensions de l’ORTF
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2425,7 +2360,6 @@ Il est à noter qu’un grand nombre d’ayants droits de la Légion d’honneur
 Le programme n° 129 : « Coordination du travail gouvernemental », placé sous la responsabilité du Premier ministre, prévoit les crédits nécessaires au financement de ces traitements.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 743 77 -->
 
 ### ACTION n° 02 Réparation
 
@@ -2464,7 +2398,6 @@ Ce régime bénéficie, au 31 décembre 2010, à 841 personnes pour 1 375 minist
 Le programme n° 216 : « Conduite et pilotage des politiques intérieures », placé sous la responsabilité du ministre de l’intérieur, de l’outre-mer, des collectivités territoriales et de l'immigration, et inscrit au sein de la mission « Administration générale et territoriale de l’État », prévoit les crédits nécessaires au financement de ces pensions.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### ACTION n° 04 Allocations de reconnaissance des anciens supplétifs
 
@@ -2503,7 +2436,6 @@ La gestion de ce régime a été confiée à la Caisse des dépôts et consignat
 Au 31 décembre 2010, 31 pensions d’invalidité et de veuves, régies par la loi n° 62-873 du 31 juillet 1962 et calculées sur les bases des pensions accordées aux victimes civiles de la guerre, sont en paiement. La gestion de ces pensions a été confiée à la Caisse des dépôts et consignations.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 743 79 -->
 
 ### ACTION n° 07 Pensions de l’ORTF
 
@@ -2522,7 +2454,6 @@ A ce titre, un certain nombre d'avantages de pension, aujourd’hui gérés par 
 Le financement de ces deux catégories de pensions s’effectue à partir de crédits inscrits au programme n° 195 : « Régime de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite », à l’action « Versements liés à la liquidation de l’ORTF ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2558,7 +2489,6 @@ A ce stade, les dépenses anticipées pour cette action en 2012 s’élèvent à
 C’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 81 -->
 
 <!-- tableau id=p081-t173 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2592,7 +2522,6 @@ C’est au programme du budget général que se trouve développée la justifica
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2641,7 +2570,6 @@ Les crédits du budget général alimentent les recettes inscrites en regard de 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 83 -->
 
 Les crédits inscrits à cette action sont retracés au programme du budget général n° 169, intitulé « Reconnaissance et réparation en faveur du monde combattant », relevant de la mission « Anciens combattants, mémoire et liens avec la nation » ; les crédits du budget général alimentent les recettes inscrites en regard de la présente action, sous la section de compte « PMIVG et autres pensions ».
 
@@ -2684,7 +2612,6 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 C’est dans le projet annuel de performances de ce programme que se trouve développée la justification des crédits de la présente action.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p084-t195 pages=84 -->
 - **Titre** : ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
@@ -2733,7 +2660,6 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 C’est dans le projet annuel de performances de ce programme que se trouve développée la justification des crédits de la présente action.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 85 -->
 
 <!-- tableau id=p085-t180 pages=85 -->
 - **Titre** : ACTION n° 07 : Pensions de l’ORTF

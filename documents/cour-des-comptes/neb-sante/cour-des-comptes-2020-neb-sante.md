@@ -64,7 +64,6 @@ Si les dispositifs d’accès à l’aide médicale d’Etat (AME) et le maintie
 L’année 2020 devait voir la mise en œuvre de réformes de l’AME, portant sur son périmètre, sur des conditions plus strictes d’éligibilité et sur le renforcement des contrôles, dans l’objectif de mieux maîtriser la dépense et de décourager les fraudes. En raison de la crise sanitaire, une part importante des réformes n’a pas été mise en œuvre. Les impacts de la crise sanitaire survenus en parallèle des mesures appliquées n’ont pas permis d’en observer les effets de manière séparée.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Des dépenses d’AME contenues du fait de la crise sanitaire, une nouvelle méthode de prévision à présenter dans les documents budgétaires
 
@@ -107,7 +106,6 @@ Introduction ...................................................................
 2.1 La situation financière de l’INCa, dernier opérateur financé à titre principal par le programme 204 .................................... 45 2.2 Une structure de dépense fortement modifiée en 2020 ........ 49 2.3 Des dépenses fiscales qui n’ont pas été assez réévaluées dans la période récente ................................................................. 54 2.4 Des indicateurs de performance qui restent centrés sur la gestion et les moyens............................................................ 56
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -122,7 +120,6 @@ De manière marginale, la mission présente, en plus des crédits relevant des t
 [^1]: 1 L’AME de droit commun consiste en la prise en charge des soins des étrangers en situation irrégulière, présentes depuis plus de trois mois sur le territoire, et qui ne peuvent donc bénéficier de la protection universelle maladie. Les soins urgents assurés par des hôpitaux pour des patients étrangers en situation irrégulière qui ne peuvent pas bénéficier de l’AME de droit commun faute de remplir la condition de durée de séjour, sont aussi pris en charge (AME « soins urgents »). Les autres dépenses d’AME recouvrent des prises en charge, à la discrétion du ministre chargé de la santé, de soins de personnes ne résidant pas en France, les évacuations sanitaires d’étrangers résidant à Mayotte et l’aide médicale pour les personnes gardées à vue.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTÉ 11 -->
 
 Les crédits de la mission ne résument toutefois pas l’effort financier en matière de santé publique, puisque cette politique relève de nombreux autres acteurs (organismes de sécurité sociale, agences régionales de santé, agences sanitaires) et d’autres programmes du budget de l’État, notamment le programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative. La mission comporte aussi des dépenses fiscales, considérées comme des outils de la politique de santé.
 
@@ -135,7 +132,6 @@ Par ailleurs, l’accompagnement des groupements hospitaliers de territoire par 
 À l’inverse, les composantes du programme 183 - Protection maladie sont restées stables.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTÉ 13 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -158,7 +154,6 @@ De façon conjoncturelle, la programmation a tiré les conséquences d’un ryth
 [^2]: 2 En l’absence de précision, tous les montants de crédits cités sont des CP.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En sens inverse, une hausse de 7 M€ est consentie pour le fonctionnement de cet opérateur de soins (+19 %).
 
@@ -173,7 +168,6 @@ Le montant des autorisations d’engagement (AE) de la mission est inférieur à
 [^3]: 3 Les crédits consacrés au remboursement de cette dette ont été engagés en totalité en 2015 à hauteur de 26,6 M€. Un premier versement a été réalisé en 2016 pour 1,44 M€, les annuités versées à compter de 2017 s’élevant à 1,33 M€. 4 La convention signée le 21 décembre 2017 entre la métropole de Lyon et le ministère des Solidarités et de la Santé prévoit une participation de ce dernier à hauteur de 5,3 M€. Les autorisations d’engagement correspondantes ont été engagées en totalité en 2017 pour des paiements de 0,33 M€ en 2018, 1 M€ en 2019 et 2 M€ en 2020 et 2021.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTÉ 15 -->
 
 <!-- tableau id=p015-t182 pages=15 -->
 - **Titre** : Tableau n° 1 : Budgétisation initiale de la mission Santé (CP, M€)
@@ -208,7 +202,6 @@ Le montant des autorisations d’engagement (AE) de la mission est inférieur à
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 1.1.2 Les visas et avis du CBCM
 
@@ -229,7 +222,6 @@ Les crédits inscrits au PLF 2020 prévoyaient 942,4 M€ sur le programme 183 P
 [^5]: 5 Le CBCM fondait son analyse sur une consommation prévisionnelle de 889 M€, à comparer à un montant de crédits disponibles après mise en réserve de 865 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTÉ 17 -->
 
 Une telle stabilisation d’une année sur l’autre de la budgétisation initiale n’était pas intervenue depuis 2013. Elle pouvait représenter une prévision risquée dans la mesure où les dépenses, telles que facturées par la CNAM, ont maintenu une croissance moyenne de 3,5 % par an sur la période 2014-20196. Après plusieurs années de sous-budgétisation, qui se traduisaient par des dépenses jusqu’à 30 % supérieures en exécution, la Cour des comptes avait noté une nette amélioration de la sincérité de la programmation sur les exercices 2018 et 20197.
 
@@ -242,7 +234,6 @@ Les hypothèses qui sous-tendent cette programmation restent mal documentées po
 [^6]: 6 La croissance annuelle des crédits de paiement réalisés du programme 183 sur la même période est de 4,7 %. Les trop-versés de 2016, 2018 et 2019 contribuent au remboursement progressif de la dette de l’Etat à la CNAM au titre de l’AME. 7 Après 2,4% en 2018, l’exercice 2019 a connu une surexécution marginale de 0,5 % (4,8 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### Recommandation n° 1. (DSS) Présenter dans le projet annuel de performances la méthode utilisée pour la construction des hypothèses sous-jacentes à la prévision des dépenses d’AME (recommandation réitérée).
 
@@ -255,7 +246,6 @@ Or, selon le PAP 2020, « en 2018, 10,8 % des dossiers d’AME ont été contrô
 [^8]: 8 Dans le PLF a été ajoutée à la description des hypothèses de prévision des dépenses d’AME une phrase précisant l’évolution des effectifs mais qui ne détaille pas le modèle de prévision, en particulier l’articulation des différentes variables utilisées.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTÉ 19 -->
 
 ###### 1.1.3.2 La prise en compte en discussion parlementaire des mesures de réforme de l’aide médicale d’Etat
 
@@ -276,7 +266,6 @@ En moindres dépenses, la réforme comprend des mesures de régulation et de lut
 [^9]: 9 Articles 264 et 265 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. 10 La liste de ces soins fait l’objet du décret d’application n° 2020-1325 du 30 octobre 2020 relatif à l'aide médicale de l'Etat et aux conditions permettant de bénéficier du droit à la prise en charge des frais de santé pour les assurés qui cessent d'avoir une résidence régulière en France. A titre d’exemples peuvent être cités certains actes de chirurgie oculaire, plastique, les prothèses ou certains actes de kinésithérapie. Le même décret fixe l’entrée en vigueur de cette mesure au 1er janvier 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les économies en résultant ont été chiffrées à une nouvelle réduction de dépense de 60 M€, intervenant en sus de la réduction de 60 M€ déjà décomptée avant le dépôt du PLF. Le chiffrage des sous-jacents de ces 60 M€ n’est pas documenté.
 
@@ -311,7 +300,6 @@ Lors de la répartition initiale des crédits, 30 M€ ont été ajoutés à la 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTÉ 21 -->
 
 #### 1.1.4 Une budgétisation plus sincère des dépenses de l’agence de santé de Wallis-et-Futuna
 
@@ -326,7 +314,6 @@ Les dépenses exécutées en 2019 s’étaient élevées à 42,7 M€, financée
 Ce poste présente donc un effort de sincérité répondant à la recommandation formulée par la Cour des comptes dans sa NEB 2019. La vigilance devra néanmoins se maintenir sur le dynamisme des dépenses d’EVASAN et sur le développement de l’offre de soins locale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### 1.2 Une très forte surconsommation des crédits du fait des achats liés à la crise sanitaire
 
@@ -339,7 +326,6 @@ Le montant de la réserve de précaution, de 43,5 M€, a été établi conform�
 Le programme 183 – Protection maladie a ainsi fait l’objet d’une mise en réserve de 37,1 M€ en AE et en CP, soit 4 % du montant des crédits ouverts en LFI 2020, le programme ne comprenant que des dépenses d’intervention.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTÉ 23 -->
 
 <!-- tableau id=p023-t182 pages=23 -->
 - **Titre** : Tableau n° 4 : Gestion de la réserve du programme 183 (en €)
@@ -358,7 +344,6 @@ La réserve de précaution a été répartie proportionnellement entre les BOP �
 S’agissant du programme 204 - Prévention, sécurité sanitaire et offre de soins, la mise en réserve initiale s’est élevée à 6,4 M€ en AE et 6,5 M€ en CP, soit respectivement 3,2 % et 3,3 % des AE et CP ouverts en LFI 2020. Ce taux correspond à l’application d’un taux de 4 % aux crédits du programme hors titre 2. Le taux de 0,5 % a été appliqué aux crédits ouverts sur le titre 2 ainsi que sur la part de la subvention pour charge de service public (SCSP) des opérateurs destinée à financer des dépenses de personnel, conformément à la circulaire du 29 juillet 2019 relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État pour 2020. Compte tenu de sa situation financière, l’agence de santé de Wallis-et-Futuna a exceptionnellement bénéficié de la même modulation du taux de réserve que les opérateurs. Par ailleurs, la dépense liée au remboursement de sa dette, dont les annuités s’élèvent à 1,3 M€, a été exemptée de mise en réserve eu égard à son caractère inéluctable. Cette exonération a été compensée par une augmentation de 52 000 € en CP de la réserve relative à la modernisation de l’offre de soins.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’ensemble des crédits mis en réserve sur le programme 204 - Prévention, sécurité sanitaire et offre de soins a été dégelé en gestion.
 
@@ -382,7 +367,6 @@ L’ensemble des crédits mis en réserve sur le programme 204 - Prévention, s�
 La très forte surconsommation du programme 204 - Prévention, sécurité sanitaire et offre de soins, à hauteur de 587 M€ en CP s’explique essentiellement par les dépenses effectuées sur le fonds de concours 1-2-00640 « Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins ».
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTÉ 25 -->
 
 Encadré : Le fonds de concours créé pour les achats de crise
 
@@ -397,7 +381,6 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 [^11]: 11 Il s’agit d’un acte de gestion budgétaire, avalisé par l’arrêté du 27 mars 2020 qui constate le premier versement. 12 Convention relative à certaines modalités de gestion et règles applicables au fonds de concours signée le 14 septembre 2020 entre la DGS et Santé publique France.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t170 pages=26 -->
 - **Titre** : Tableau n° 6 : Des crédits initiaux aux crédits consommés
@@ -429,7 +412,6 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTÉ 27 -->
 
 #### 1.2.3 Des mouvements en gestion essentiellement externes, dans un contexte de sous-exécution
 
@@ -460,7 +442,6 @@ Concernant le programme 204, se sont ajoutés à la budgétisation initiale de l
 Des virements ont été effectués vers le programme 124 Conduite et soutien des politiques sanitaires et sociales, à hauteur de 4 M€, pour financer l’application « Mes conseils Covid », une plateforme de référence des outils numériques, et l’enquête de la Drees « Epicov ». Ces virements atteignent, en AE et en CP, 2% des crédits ouverts en LFI sur le programme 204, soit le plafond autorisé par la LOLF pour les virements.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Un transfert a également été opéré à destination du programme 161 Sécurité civile pour financer les tests virologiques aux frontières, pour 4,5 M€. Ce transfert décidé en conseil de défense sanitaire concerne une dépense qui devait être imputée sur le fonds de concours. D’autres transferts depuis et en provenance des programmes 129 Coordination du travail gouvernemental et P162 Interventions territoriales de l’Etat à hauteur de 0,15 M€ en CP nets sont sans rapport avec la crise sanitaire.
 
@@ -490,14 +471,12 @@ La LFR4 a annulé 31,6 M€ d’AE et 32,3 M€ de CP non consommés.
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTÉ 29 -->
 
 ### 1.3 Une année exceptionnelle pour l’évolution des dépenses
 
 ###### Graphique n° 3 : Exécution 2016-2020 (Mds €)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Les dépenses 2016-2020 de la mission par titre (CP, en M€)
 
@@ -506,7 +485,6 @@ Les dépenses de la mission Santé ont connu en 2020 une hausse importante de 36
 #### 1.3.1 Une hausse de dépenses due aux dépenses imputées sur le fonds de concours « Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins – P204 »
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTÉ 31 -->
 
 La DGS a rendu compte de la gestion du fonds de concours à Santé publique France par un rapport de fin de gestion en date du 29 janvier 2021. Au 31 décembre, 659,22 M€ ont été consommés en AE et 621,97 M€ en CP.
 
@@ -517,7 +495,6 @@ Les achats réalisés sur le fonds de concours se répartissent de la façon sui
 o masques FFP2 et chirurgicaux pour 148 M€, incluant le transport aérien, o tests, automates de tests et écouvillons pour 106 M€, o respirateurs pour 62 M€, o pompes de nutrition, congélateurs, oxygène pour 1,35 M€ ; 2. vaccins : 132,44 M€ versés au titre de la participation de la France à l’abondement de l’instrument européen de soutien d’urgence (ESI) pour le financement d’acomptes sur les contrats de précommande de vaccins ; 3. transport de marchandises : recours à un marché interministériel pour 112 M€, un marché de transport aérien pour 11 M€ ; 4. distribution de masques aux personnes en situation de précarité pour 23 M€ ; 5. systèmes d’information : SI-DEP pour la collecte des données de dépistage (15,2 M€) ; INRIA pour l’application « StopCovid » devenue « TousAntiCovid » (1,8 M€) ; plateforme interhôpitaux afin de disposer d’une visibilité sur les stocks de médicaments nécessaires aux réanimations (1,7 M€) ; adaptation du SI Victimes (SIVIC) pour le dénombrement des cas hospitaliers (1,2 M€) ; adaptation du site Santé.fr à l’afflux d’audience (0,9 M€) ; adaptation des centres d’appel SAMU (0,2 M€) ; la DNUM a consommé par délégation de gestion 0,24 M€ pour le développement des SI MesConseilsCovid, CNRIPH, RenfortRH, VAC-SI et DGS Urgent ; 6. infrastructure logistique d’approvisionnement d’EPI pour les établissements sanitaires et médico-sociaux (13,76 M€) ; 7. prestations de conseil : 15 phases contractuelles pour un total de 9 M€ ; 8. recherche : réalisation des études et enquêtes « Covireivac », « Epicov » et « Transcov » pour un total de 6,54 M€ ; 9. gestion du numéro vert Covid-19 pour 5 M€ ; 10. versement d’une dotation spécifique Covid pour les agences de santé de Wallis-et-Futuna et St Pierre et Miquelon (1,32 M€ et 0,23 M€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t143 pages=32 -->
 |  |
@@ -537,7 +514,6 @@ Il s’agit notamment :
 Au total, des crédits de 8,45 M€ en AE et de 8,52 M€ en CP ont été pris sur le programme 204 en lien avec la gestion de la crise Covid sans être imputés sur les crédits du fonds de concours.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTÉ 33 -->
 
 En plus de ces deux derniers virements, la direction du numérique (DNUM) a consommé par délégation de gestion sur le fonds de concours la somme de 0,24 M€. La DNUM aura donc consommé au total 1,33 M€ pour des dépenses en lien avec la crise, à partir du programme 204. L’utilisation de la délégation de gestion à la place de virements aurait permis d’imputer l’ensemble sur le fonds de concours.
 
@@ -554,7 +530,6 @@ En application de l’article 15-III de la LOLF, « les crédits ouverts sur un 
 [^13]: 13 Ce mouvement a été réalisé par arrêté du 29 janvier 2021 portant report de crédit.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Au bilan, l’emploi du fonds de concours sur le P204 n’aura pas permis de tracer l’intégralité des dépenses opérationnelles de santé spécifiquement liées à la crise.
 
@@ -581,7 +556,6 @@ Hors dépenses imputées sur le fonds de concours, la mission Santé présente u
 [^14]: 14 Elles consistent notamment dans des dépenses d’actions juridiques et contentieuses, des subventions à des organismes contrôlés par l’Etat (hors SCSP), et certains marchés.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTÉ 35 -->
 
 <!-- tableau id=p035-t182 pages=35 -->
 - **Titre** : Tableau n° 10 : Évolution des dépenses de la mission en CP (en M€)
@@ -600,7 +574,6 @@ Hors dépenses imputées sur le fonds de concours, la mission Santé présente u
 La baisse de 11 M€ des dépenses d’intervention du programme 183 résulte pour l’essentiel de la diminution des dépenses d’AME de droit commun développée ci-dessous (-41 M € par rapport à 2019), et d’une augmentation de 30 M€ du forfait de couverture par l’État des dépenses de soins urgents prévue en LFI pour prendre en compte l’impact sur ces dépenses de la réforme de l’AME.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t182 pages=36 -->
 - **Titre** : Tableau n° 11 : Évolution des dépenses d’intervention du programme 183 en CP (en M€)
@@ -622,7 +595,6 @@ La baisse de 11 M€ des dépenses d’intervention du programme 183 résulte po
 Les dépenses du programme 204, hors fonds de concours, ont diminué de 242 M€. En effet, les dépenses de fonctionnement du programme ont diminué de 257 M€, du fait du transfert du financement de l’ANSP et de l’ANSM à l’Assurance maladie. À périmètre constant, ces dépenses ont augmenté de 6M€, du fait de la hausse de la SCSP de l’ANSES, conformément à la programmation.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTÉ 37 -->
 
 <!-- tableau id=p037-t194 pages=37 -->
 - **Titre** : Tableau n° 12 : Évolution des dépenses de fonctionnement du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
@@ -653,7 +625,6 @@ Les dépenses du programme 204, hors fonds de concours, ont diminué de 242 M€
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Par ailleurs, les dépenses d’intervention du programme 204 sont en hausse de 16,3 M€, essentiellement du fait du versement de 5 M€ à la CNAM pour l’indemnisation des professionnels de santé libéraux atteints d’une maladie liée au coronavirus, et de la hausse des transferts à l’Oniam, pour 4 M€ pour le contentieux Dépakine et 2 M€ pour l’indemnisation des victimes de la vaccination de la grippe H1N1. S’y ajoutent 2 M€ transférés à l’Organisation mondiale de la santé pour la construction de son académie de santé à Lyon et le versement de 2 M€, soit 1 M€ de plus qu’en 2019 conformément au calendrier prévisionnel, pour la construction du nouveau centre international de recherche contre le cancer. Certaines dépenses ont par ailleurs été reportées du fait de la crise sanitaire, comme celles du projet PHARE, pour 2 M€. Les crédits exécutés au profit de l’agence de santé de Wallis-et-Futuna sont restés constants, s’élevant à 42,8 M€ contre 42,7 M€ en CP en 2019, du fait notamment de la réduction du nombre d’évacuations sanitaires et du retard de certaines dépenses du fait de la crise sanitaire (embauches de professionnels de santé, organisation de la Conférence territoriale de santé).
 
@@ -673,7 +644,6 @@ Par ailleurs, les dépenses d’intervention du programme 204 sont en hausse de 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SANTÉ 39 -->
 
 #### 1.3.3 L’impact de la crise sanitaire en moindre consommation de soins a permis le respect de la budgétisation de l’AME de droit commun
 
@@ -707,7 +677,6 @@ En dépit de ces mesures et d’une activité de contrôle réduite, la consomma
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Tableau n° 17 : Taux d’évolution en glissement annuel des dépenses AME en date de remboursement par poste
 
@@ -734,7 +703,6 @@ Les dépenses d’AME de droit commun, exécutées à hauteur de 857 M€ après
 Malgré leur progression, les dépenses de la mission s’établissent en 2020 à un niveau inférieur au plafond défini dans la loi de programmation des finances publiques (LPFP) pour la période 2018-2022, en raison de la non-comptabilisation dans la norme des dépenses réalisées sur les crédits du fonds de concours. Les crédits du fonds de concours proviennent en effet d’un tiers (Santé publique France) et ne font pas partie des crédits votés en loi de finances.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTÉ 41 -->
 
 Le périmètre constant, en 2018, de la mission est apprécié en restaurant les 217 M€ sortis du périmètre en LFI 2020, à savoir en particulier les dotations de l’ANSP et de l’ANSM.
 
@@ -765,7 +733,6 @@ Le programme 183 ne présentait quant à lui aucune charge à payer à l’issue
 Les restes à payer ont augmenté entre le 31 décembre 2019 et le 31 décembre 2020, passant de 28M€ à 33M€. Ils représentent un montant significatif qui devra être financé en 2021 et les années suivantes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 S’agissant du programme 204, 60% des restes à payer concernent le remboursement du prêt de 26,7 M€ consenti à l’agence de santé de Wallis-et-Futuna en 2015 par l’Agence française de développement (AFD). Les autorisations d’engagement correspondantes ont été engagées en totalité la même année. Le remboursement du prêt a commencé en 2016 et son échelonnement est prévu sur une période de vingt ans, à raison de 1,3 M€ par an. Au 31 décembre 2020, le solde restant à rembourser s’élevait ainsi à 19,9 M€.
 
@@ -790,7 +757,6 @@ Un report de crédits entre 2020 et 2021, du montant des restes à payer, va êt
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SANTÉ 43 -->
 
 #### 1.4.3 Des facteurs de risque en dépenses pour les exercices futurs
 
@@ -807,7 +773,6 @@ Concernant l’AME, si les réformes de l’AME introduites par la LFI pour 2020
 [^15]: 15 Elles consistent en trois mesures : 1) subordination de l’accès à certaines prestations à une ancienneté de 9 mois dans le dispositif d’AME ; 2) interdiction de l’accès à l’AME aux personnes titulaires d’un visa régulier ; 3) comparution physique en CPAM ou en établissement de santé pour déposer une demande d’AME.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : Dépenses d’aide médicale d’Etat (droit commun + soins urgent) 2017-2021 (M€)
 
@@ -852,7 +817,6 @@ Concernant l’AME, si les réformes de l’AME introduites par la LFI pour 2020
 Enfin, le risque d’impact de la crise sanitaire sur la mission Santé est modéré. Elle ne devrait théoriquement pas avoir d’impact majeur durable sur les dépenses de la mission, les nouvelles dépenses logistiques liées à la crise ayant vocation à être plutôt prises en charge par Santé publique France, et le dispositif de fonds de concours permettant le financement des achats par le ministère de la Santé étant exceptionnel. Néanmoins, le report de 38,25 M€ en AE et 75,55 M€ en CP non consommés en 2020 sur ce fonds de concours a été réalisé par arrêté du 29 janvier 2021, et de nouveaux versements de crédits sur le fonds sont probables a minima pour des dépenses au titre des marchés encore en cours d’exécution.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SANTÉ 45 -->
 
 # 2 AUTRES ELEMENTS D’EVALUATION BUDGETAIRE
 
@@ -867,7 +831,6 @@ Après le transfert du financement de plusieurs opérateurs à l’Assurance mal
 [^16]: 16 Dans un référé du 8 octobre 2013, la Cour des comptes avait recommandé la désignation d’un ministère « chef de file » parmi les 5 ministères qui exercent la cotutelle.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’attrition du nombre d’opérateurs rattachés au programme 204 et le chantier en cours de clarification et de formalisation de la gouvernance financière de l’ensemble des opérateurs de santé appelle la mise en œuvre de la recommandation formulée par la Cour des comptes dans la note d’exécution budgétaire 2018, appelant à une clarification de la doctrine de répartition des financements entre le champ budgétaire et le champ de l’ONDAM.
 
@@ -890,7 +853,6 @@ L’Institut a été mobilisé dans le cadre de la crise pour apporter son exper
 Pour l’ensemble des projets de recherche actifs au moment du confinement, les demandes de prolongation de subvention ont été acceptées de manière implicite.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SANTÉ 47 -->
 
 Pour les projets sélectionnés en 2020 qui n’avaient pas encore débuté, l’INCa a maintenu les délais de versement proposés initialement. Néanmoins, si ces porteurs de projets rencontraient des difficultés de respect du calendrier, le délai pouvait être allongé sur demande motivée, au-delà de la durée maximale prévue par le règlement de subventions. Les dates limites de soumission aux appels à projets et de leur évaluation par les Comités d’Expertise ont été repoussées de quelques semaines.
 
@@ -907,7 +869,6 @@ Diverses mesures d’économies étaient inscrites au budget 2020. Elles visaien
 Le compte financier pour 2020 de l’INCa établit son fonds de roulement au 31 décembre 2020 à 27 M€, soit plus de trois mois de fonctionnement courant et une variation de +4 M€ par rapport à 2019.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t182 pages=48 -->
 - **Titre** : Tableau n° 21 : Évolution des dépenses de l’opérateur rattaché au programme 204 en CP (en M€)
@@ -937,7 +898,6 @@ Les effectifs hors plafond sont de 10 ETPT. Les personnels ont été recrutés e
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SANTÉ 49 -->
 
 ### 2.2 Une structure de dépense fortement modifiée en 2020
 
@@ -952,7 +912,6 @@ Cette inversion s’explique par la fin de la comptabilisation comme une dépens
 Compte tenu des évolutions de périmètre de la mission, les dépenses des opérateurs n’y sont plus que résiduelles.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t182 pages=50 -->
 - **Titre** : Tableau n° 23 : Montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2020
@@ -970,7 +929,6 @@ Compte tenu des évolutions de périmètre de la mission, les dépenses des opé
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SANTÉ 51 -->
 
 <!-- tableau id=p051-t201 pages=51-52 -->
 - **Titre** : Tableau n° 24 : Dépenses fiscales du programme 204 depuis 2012 (en M€)
@@ -992,12 +950,10 @@ Compte tenu des évolutions de périmètre de la mission, les dépenses des opé
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Note : l’évaluation du coût du taux de 2,10 % de TVA applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins a été affectée par la hausse du taux intermédiaire de TVA de 7 % à 10 % en 2014, le taux intermédiaire étant utilisé comme norme fiscale de référence pour évaluer le coût de cette dépense fiscale. Ce tableau présente donc l’évaluation de cette dépense fiscale à taux de TVA intermédiaire constant. * À partir de 2020, le taux de TVA de 2,10% applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins n’est plus comptabilisé comme une dépense fiscale. Son coût n’est donc plus pris en compte à compter de l’année d’incidence budgétaire 2018. Source : PAP 2020 et 2021, DLF.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION SANTÉ 53 -->
 
 <!-- tableau id=p053-t194 pages=53 -->
 - **Titre** : Tableau n° 25 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
@@ -1014,7 +970,6 @@ Note : l’évaluation du coût du taux de 2,10 % de TVA applicable aux médicam
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### 2.3 Des dépenses fiscales qui n’ont pas été assez réévaluées dans la période récente
 
@@ -1027,7 +982,6 @@ L’essentiel du coût des dix dépenses fiscales de la mission, de 1 Md€ d’
 Néanmoins, en l’absence d’évaluation nouvelle, en dehors des conférences fiscales annuelles, depuis le rapport du comité d’évaluation des dépenses fiscales et des niches sociales de 2011, l’efficacité et l’efficience de ces dépenses fiscales demeurent sujettes à caution. Ce rapport critiquait notamment le caractère redondant de l’exonération partielle d’impôt sur le revenu des indemnités et prestations AT-MP avec l’écart de taux de remplacement dont bénéficient déjà les indemnités journalières AT-MP (60 % jusqu’au 28e jour d’arrêt) relativement aux indemnités journalières maladie (50 %).
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION SANTÉ 55 -->
 
 De même, le rapport du comité d’évaluation suggérait que l’exonération d’impôt sur le revenu pour les rémunérations au titre de la permanence des soins (PDS) avait vraisemblablement eu un effet d’aubaine. La participation des médecins installés dans les zones rurales à la PDS atteignait déjà un niveau satisfaisant et l’exonération n’aurait par ailleurs pas conduit à une hausse du nombre d’installations dans ces territoires. Cette situation a pu évoluer au cours des dernières années, la Cour ayant récemment souligné l’insuffisance de l’offre de soins de ville non programmés17, ce qui invite à réévaluer cette dépense fiscale.
 
@@ -1040,7 +994,6 @@ Recommandation n° 2. (DSS, DGS, DLF, DB) Procéder à la revue des dépenses fi
 [^17]: 17 Cour des comptes, Rapport public annuel 2019, Tome II. Les urgences hospitalières : des services toujours trop sollicités, p. 211-239. La Documentation française, février 2019, disponible sur www.ccomptes.fr. 18 Cour des comptes, Rapport public annuel 2019, Tome I. Thermalisme et collectivités territoriales, un système fragile : le cas occitan, p. 433-504. La Documentation française, février 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ### 2.4 Des indicateurs de performance qui restent centrés sur la gestion et les moyens
 
@@ -1066,14 +1019,12 @@ Ainsi, pour ce qui concerne le programme 183 – Protection maladie, l’atteint
 [^19]: 19 En 2018, des contrôles ciblés de la CNAM sur les montants anormalement élevés ou atypiques ont stoppé un préjudice de 0,5 M€. En 2019, le contrôle des dossiers frauduleux a détecté a posteriori un préjudice de 30 414 € pour 227 dossiers frauduleux (soit 0,95% des 11,7% de dossiers contrôlés). Données en commentaire libre, ces informations ne sont pas normées, ni fournies annuellement ni reliées à un indicateur qui permettrait d’en augmenter la performance.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION SANTÉ 57 -->
 
 De même, s’agissant du programme 204 - Prévention, sécurité sanitaire et offre de soins, plusieurs indicateurs liés à l’objectif relatif à la prévention et à la maîtrise des risques sanitaires se limitent à mesurer une activité opérationnelle. C’est le cas du suivi du taux de signalements traités en une heure par le centre opérationnel de régulation et de réponse aux urgences sanitaires et sociales (CORRUSS) ou du délai de traitement des autorisations de mise sur le marché (AMM)20. Ce faisant, les résultats relatifs à la mise en œuvre de plusieurs axes d’amélioration majeurs de la prévention identifiés par la stratégie nationale de santé 2018-2022 (SNS)21 ne sont pas intégrés au débat budgétaire. Il en va ainsi, par exemple, de la maîtrise des risques liés aux épidémies d’infections sexuellement transmissibles, dans un contexte où cette thématique représente une part importante des crédits transférés aux associations.
 
 [^20]: 20 Dans le cadre du transfert du financement de l’ANSM à l’Assurance maladie, l’indicateur relatif au délai de traitement des AMM est abandonné à compter de 2020. 21 La stratégie nationale de santé constitue le cadre de la politique de santé en France. Elle est définie par le Gouvernement et se fonde sur l’analyse dressée par le Haut Conseil de la santé publique sur l’état de santé de la population, ses principaux déterminants, ainsi que sur les stratégies d’action envisageables.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

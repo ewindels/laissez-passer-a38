@@ -97,7 +97,6 @@ Les mises en réserve ont permis sans difficulté d’absorber les mesures de r�
 Deux éléments majeurs affectent les ressources de la mission en cours de gestion, essentiellement sur le programme 129, sans que le responsable de programme n’en ait la maîtrise. Tout d’abord les crédits reportés de fonds de concours et d’attribution de produits s’élèvent à 62,4 M€ en AE et 101,9 M€ en CP (contre 63,3 en AE et 89,4 en CP en 2024), la très grande majorité de ces reports provenant du fonds de concours « Produit des cessions de biens confisqués dans le cadre de la lutte contre les produits stupéfiants » géré par le budget opérationnel de programme (BOP) MILDECA. Ensuite, les transferts de crédits dont le solde est négatif, bien qu’en diminution (- 56,1 en AE=CP contre -70,9 en 2025) se maintiennent à un niveau significatif.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Les mouvements réglementaires qui ont été opérés en cours d’exercice, conjugués aux mesures de fin de gestion, ont eu pour conséquence de modifier à la hausse les crédits initiaux de la mission et plus particulièrement ceux du programme 129. Les ressources complémentaires ont tout d’abord bénéficié au BOP Secrétariat général de la défense et de la sécurité nationale (SGDSN) qui a vu ses crédits augmenter de 52 M€ en AE et 42,7 M€ en CP hors titre 2 pour faire face à des besoins accrus liés à l’évolution de la situation internationale. Le BOP Soutien s’est vu attribuer des crédits complémentaires qui ont permis de disposer de 160,4 M€ de crédits de paiement pour les fonds spéciaux contre 67 M€ initialement programmées.
 
@@ -146,7 +145,6 @@ En 2025, l’architecture budgétaire interne comporte toujours huit budgets op�
 [^1]: 1 - Sept autorités administratives indépendantes : le Défenseur des droits, la commission nationale de l’informatique et des libertés (CNIL), le contrôleur général des lieux de privation de liberté (CGLPL), la commission d’accès aux documents administratifs (CADA), la commission nationale de contrôle des techniques de renseignement (CNCTR), la commission du secret de la défense nationale (CSDN) et la Haute autorité pour la transparence de la vie publique (HATVP) ; - Une autorité publique indépendante, l’autorité de régulation de la communication audiovisuelle et numérique (ARCOM) ; - Deux instances de consultations, le comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE), la commission nationale consultative des droits de l’homme (CNCDH).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Si l’année 2024 avait vu apparaître trois nouvelles priorités pour la mission, l’exercice 2025 est marqué par une phase de stabilisation, sans pour autant que soit réduite la diversité des actions, qui demeure révélatrice de la pluralité des enjeux.
 
@@ -239,7 +237,6 @@ La programmation des crédits de personnel (titre 2) est marquée par une évolu
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après LFI pour 2025
 
@@ -267,7 +264,6 @@ Pour faire face à cette programmation très contrainte par rapport à l’exerc
 [^2]: 2 Arrêté du 4 décembre 2024 fixant les modalités de règlement des frais occasionnés par les déplacements temporaires des agents au sein des services et autorités budgétairement rattachés au Premier ministre, abrogeant l’arrêté du 21 avril 2021
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 <!-- tableau id=p015-t114 pages=15 -->
 |  | LFI 2024 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2025 |
@@ -292,7 +288,6 @@ La réunion des crédits de la DINUM au sein programme 129 résulte d’une réf
 [^3]: 3 Recommandation de la Cour des comptes en 2020 dans la note d’analyse de l’exécution budgétaire (NEB) de la mission Innovation et transformation publiques: « Rattacher les actions portées par le programme 352 - Innovation et transformation numériques au programme 129 - Coordination du travail gouvernemental »,puis recommandation réitérée dans les NEB de 2021 et 2022 et reformulée dans la NEB de 2023 « Unifier les programmes budgétaires portant les actions en faveur de l’innovation et de la transformation numérique (DINUM) ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 D’autre part, si le rattachement des crédits du programme 352 au programme 129 contribue à renforcer l’assise interministérielle de la DINUM, il a toutefois pour effet de rendre moins immédiatement lisible l’identification des crédits consacrés à l’innovation numérique, désormais intégrés au sein d’une action relevant d’un programme de coordination plus large.
 
@@ -324,7 +319,6 @@ Les autres mesures de transferts d’ampleur plus limitée ont concerné le prog
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Parmi les mesures nouvelles, les économies non reconductibles, de l’ordre de 40,7 M€, introduites par amendement, sont de loin les plus importantes, alors que les économies structurelles sont plus modestes (2,1 M€). Elles compensent très largement les dépenses exceptionnelles et les nouvelles dépenses qui atteignent 4,5 M €.
 
@@ -345,7 +339,6 @@ Sur les crédits T2, la programmation initiale des crédits ne dépassait ni les
 [^4]: 4 Notes de la DSAF du 31 janvier et du 12 février pour le P129 et P308 et l’avis du CBCM du 18 février
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Concernant la programmation initiale des crédits du programme 308, le CBCM a rendu un avis favorable sur la programmation des crédits T2, assorti de réserves pour les crédits HT2 au regard du besoin de financement exprimé sur l’ARCOM.
 
@@ -382,7 +375,6 @@ Concernant la programmation initiale des crédits du programme 308, le CBCM a re
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 Source : Cour des comptes
 
@@ -391,7 +383,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### A - Des mises en réserve ayant permis de faire face aux annulations de crédits et aux aléas de gestion
 
@@ -422,7 +413,6 @@ Ces annulations ont eu un impact beaucoup plus limité sur la programmation que 
 [^5]: 5 Un traitement particulier est appliqué aux crédits de fonctionnement destinés au financement de chaque subvention pour charges de service public (SCSP) sur le titre 3 et aux crédits à verser à l’ARCOM sur le titre 6 6 3,1 Md€ en autorisations d'engagement (AE) et de 2,7 Md€ en crédits de paiement (CP) ont été annulés dans le cadre du décret n° 2025-374 du 25 avril 2025. Cet effort porte essentiellement sur les crédits hors masse salariale mis en réserve en début d'année.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Sur le programme 129, le reliquat de la réserve de précaution a été utilisé au bénéficie du Secrétariat général à la défense et la sécurité nationale (SGDSN), en deux temps (cf. infra).
 
@@ -445,7 +435,6 @@ Parallèlement à la baisse globale des crédits reportés hors fonds de concour
 [^7]: 7 Pour mémoire, le fonds de concours « drogues » redistribue le produit de la cession des biens confisqués dans le cadre de la lutte contre les produits stupéfiants. Les crédits sont répartis selon une clef de répartition précise entre les ministères chargés de l’intérieur, de la justice et des comptes publics, en vue de financer des projets en matière de lutte contre les trafics de stupéfiants. Les crédits sont consommés au fur et à mesure de la réalisation des projets des différents bénéficiaires
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 (AEANE), d’un montant de 12,3M€, ne connait pas, pour sa part, de baisse significative et reste essentiellement concentré sur le BOP SGDSN (4,6 M€ et 7,6 M€ pour le BOP soutien pour des projets bâtimentaires).
 
@@ -474,7 +463,6 @@ Tout d’abord, le SGDSN a obtenu des moyens supplémentaires en début de gesti
 [^8]: 8 La mission comprend un nombre important de fonds de concours, ce qui est cohérent d’une part avec ses missions de coordination de l’action du gouvernement et d’autre part avec la présence d’acteurs éligibles au plan d’investissement d’avenir.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 - le recours aux crédits destinés aux dépenses accidentelles et imprévisibles (DDAI) pour 44
 
@@ -499,7 +487,6 @@ Cet abondement de crédits en cours d’année au bénéfice des fonds spéciaux
 [^9]: 9 De fait, l’intégralité des crédits accordés au SGDSN, en « socle » LFI ou en crédits complémentaires en cours d’année ont été consommés. (cf. supra) 10 Les fonds spéciaux sont destinés à financer les opérations des services de renseignement qui doivent demeurer couvertes par le secret de la défense nationale, afin d'assurer la sécurité extérieure et intérieure de la Nation. Le contrôle parlementaire de l'exécution de ces dépenses relève de la compétence de la seule commission de vérification des fonds spéciaux (CVFS), en application de l'article 154 de la loi n° 2001-1275 du 28 décembre 2001 de finances pour 2002.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t189 pages=24 -->
 - **Titre** : Tableau n° 6 :  évolution de la comparaison des crédits dévolus aux fonds spéciaux programmés et exécutés (en M€)
@@ -526,7 +513,6 @@ Sur le programme 308 des réallocations entre actions d’ampleur limitée ont �
 Aucune ouverture de crédits supplémentaires n’a été réalisée en fin de gestion. Des annulations ont été opérées exclusivement sur des crédits hors titre 2, pour 11,93 M€ en AE et 1,64 M€ en CP. Ces annulations portaient sur le solde résiduel de réserve de précaution des deux programmes et, en complément pour le programme 129, (concerné seulement par des annulations en AE) sur un report d’un marché pluriannuel de gardiennage et des marges dégagées par le programme.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ### III - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -549,7 +535,6 @@ Le 28 janvier 2025, la direction des services administratifs et financiers a él
 En complément des dispositions interministérielles, un tableau permettant de distinguer les dépenses relevant des services votés de celles qui devaient être reportées a été élaboré. Des contrôles ont été conduits à l’engagement des dépenses, et de façon systématique à partir d’un montant de 1 000 €, afin de vérifier le caractère nécessaire de la dépense.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 3 - Un impact limité sur les dépenses pendant la période de services votés et en exécution finale
 
@@ -577,7 +562,6 @@ La prudence du responsable de programme a été confirmée par le taux d’exéc
 Entre 2021 et 2025, la mission DAG a connu trois modifications de périmètre : en 2021, la mission intègre le nouveau programme 359 - Présidence française du Conseil de l’Union européenne, qui monte progressivement en puissance avec 126 M€ en AE et 46,8 M€ en CP en 2021, 90,6 M€ en AE et 103 M€ en CP en 2022, puis se fond à partir de 2023 dans le programme 129, qui prend en charge les reliquats ; en 2024, la mission intègre au sein du programme 129 l’opérateur INSP, pour 40,1 M€ ; en 2025, la mission intègre les crédits du programme 352 - Innovation et transformation numériques, à hauteur de 19 M€ en AE et en CP de crédits hors titre 2, de 3 M€ en AE et en CP de crédits de titre 2.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 L’évolution des crédits du SGAE : un cadre contraint en dépenses hors T2,
 
@@ -592,7 +576,6 @@ La composition des dépenses est particulièrement contrainte pour presque la mo
 Les dépenses de personnel du SGAE, de l’ordre de 14,7 M€, sont de loin les plus importantes. Le plafond du SGAE fixé à 160 ETPT connaît une évolution notable en 2025 puisqu’il s’élevait à 148 ETPT en 2024. Le SGAE explique qu’il connaît un triple phénomène qui a des conséquences dans la structure et les mouvements des effectifs : une technicité accrue en compétences, précisément sur les sujets européens, un turn-over important en raison d’une charge de travail significative et de moins en moins de candidatures de titulaires adaptées à ses offres d’emploi. En 2025, le SGAE a connu neuf transferts à son bénéfice, pour permettre le recrutement sur des postes non pourvus par voie de mise à disposition dans de nombreux secteurs. Ces transferts devraient s’amplifier en 2026, notamment avec la création d’un pôle « mobilisation des fonds européens ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : LFI et exécution 2021-2025 (AE CP, périmètre courant, en M€)
 
@@ -661,7 +644,6 @@ Entre 2021 et 2025, la mission connaît une augmentation globale des crédits en
 Sur la période 2021-2024, si la consommation des crédits en AE n’a cessé de progresser à l’exception des exercices 2020-2021, elle est restée inférieure à la programmation initiale. La consommation des crédits en CP a suivi une dynamique globalement identique, restant elle aussi en deçà de la programmation initiale. L’exercice 2025 s’inscrit dans cette dynamique d’augmentation de crédits consommés. Il marque cependant une rupture au regard de la sur consommation des crédits programmés en LFI, de l’ordre de 105 % en AE et 103,4 % en CP, contre 95,5 % en AE et 97 % en CP en 2024. Cette surconsommation s’inscrit dans un contexte de baisse des crédits programmés en LFI par rapport à 2024, sensiblement atténuée par l’octroi de crédits complémentaires en cours d’année (cf. supra).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### Graphique n° 4 : dépenses 2021-2025 de la mission par titre (CP, en M€)
 
@@ -710,7 +692,6 @@ Les évolutions de la mission DAG sont encore davantage que les autres années f
 Alors que les moyens octroyés à la planification et la coordination s’inscrivent désormais dans une logique de stabilisation, ceux octroyés aux autorités administratives ou publiques indépendantes (AAI et API) connaissent une évolution très modérée, destinée à leur permettre de remplir les missions confiées par le législateur national ou l’Union européenne.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### C - Des dépenses de personnel finalement contenues grâce à un effort de pilotage renforcé
 
@@ -727,7 +708,6 @@ C’est sur ces coûts moyens par entité que la DSAF s’appuie pour identifier
 [^11]: 11 Les données INDIA-LOLF sont issues des données de paie transmises par les ministères, centralisées dans l’outil interministériel INDIA (DGAFP) et structurées en lien avec la DB dans un format budgétaire LOLF (dépenses de personnel du titre 2, prise en compte du CAS Pensions).
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 En gestion, la prévision d’exécution est retraitée du complément indemnitaire annuel (CIA) s’agissant des titulaires et des compléments de rémunération prévus s’agissant des contractuels.
 
@@ -765,7 +745,6 @@ Le rapport de la commission d’enquête du Sénat sur les missions des agences,
 [^12]: 12 Annexe au projet de loi dit « jaune », portant sur les commissions et instances consultatives ou délibératives placées directement auprès du Premier ministre et des ministres
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Si le nombre de ces instances ou commissions a pu globalement être réduit, notamment grâce
 
@@ -780,7 +759,6 @@ L’évolution du plafond d’emplois observée entre 2024 et 2025, pour chacun 
 Sur le programme 129, le plafond d’emplois pour 2025 s’élève à 3 211 ETPT. À périmètre constant et hors effets des précédents schémas d’emploi, ce plafond reflète une progression des effectifs plus limitée qu’en 2024. En effet, en 2024, l’augmentation significative du plafond d’emplois (+146 ETPT) résultait principalement de l’impact du schéma de 2023 en année pleine et de l’effet d’un schéma d’emploi de 2024, particulièrement favorable (+80 ETPT). Par contraste, en 2025, l’augmentation plus modérée du plafond d’emplois (+38 ETPT) est principalement imputable aux effets positifs du schéma d’emploi de 2024 en année pleine (+47 ETPT), ainsi qu’à un solde de transferts de périmètre positif (+43 ETPT). Elle intervient dans un contexte marqué par une inflexion à la baisse du volume d’emplois autorisé sur l’exercice, matérialisée par l’impact négatif en 2025 du schéma d’emplois de l’année (–19 ETPT) et conforté par un amendement parlementaire prévoyant une réduction du plafond d’emplois de 10 ETPT. Ces éléments de modération sont complétés par des ajustements techniques liés aux annulations de crédits de 2024 (–23 ETPT).
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Sur le programme 308, le plafond d’emplois s’élève à 750 ETPT. Il ressort, hors effets du schéma d’emploi antérieur, que l’évolution du plafond d’emplois demeure positive, tout en connaissant un ralentissement en 2025, marquant ainsi une modération de la dynamique de création d’emplois. En 2024, l’évolution de + 37 ETPT s’expliquait également par des effets des schémas d’emploi de 2023 et de 2024 et par un amendement parlementaire qui convergeaient vers un renforcement du volume d’emplois autorisé. En 2025, cette évolution de + 19 ETPT par rapport à 2024 résulte de l’impact positif principalement du schéma d’emploi de 2024 et dans une moindre mesure de celui de 2025, ciblant à nouveau certaines autorités indépendantes comme la Commission nationale de l’informatique et des libertés, le Défenseur des droits ou la Haute autorité pour la transparence de la vie publique.
 
@@ -823,7 +801,6 @@ La sous-consommation de son plafond d’emplois par le programme 129 est concent
 La sous-consommation du plafond d’emplois du programme 308 est liée principalement aux reports de recrutements décidés par les entités afin de respecter la cible de masse salariale 2025, aux vacances frictionnelles et à la situation particulière de la Commission du secret et de la défense nationale (CSDN). En effet, dans cette commission, les effectifs mis à disposition et rémunérés par leur administration d’origine ne consomment pas d’emplois sur le plafond du programme 308.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : Tableau n° 9 :  schéma d’emploi 2025 de la mission (périmètre courant, en ETP)
@@ -855,7 +832,6 @@ En cours de gestion, des révisions sont intervenues portant ce schéma à +40 E
 [^13]: 13 décret n° 2025-67 du 25 janvier 2025
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 5 membres de plus, et à la révision à la hausse du schéma d’emploi de la DIJOP à hauteur de +5 ETP en raison des JO d’hiver organisés en France en 2030.
 
@@ -890,7 +866,6 @@ Le schéma d’emploi du programme 308 qui s’élevait à +13 ETP en LFI 2025 a
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Sur la totalité de la mission, la consommation des crédits de titre 2 au 31 décembre 2025 s’élève à 356,6 M€, alors que les crédits s’élevaient à 366,8 M€ en LFI.
 
@@ -907,7 +882,6 @@ Les conditions d’exécution de la masse salariale en 2025 ont ainsi été marq
 Sur le programme 308, la consommation des crédits de titre 2 s’élève, au 31 décembre 2025, à 65,2 M€, dont 60,3 M€ de crédits hors CAS et 4,9 M€ de CAS Pensions. Pour rappel, la dotation accordée en LFI 2025 s’élevait à 67,8 M€, dont 62,8 M€ de crédits hors CAS et
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 5 M€ de crédits CAS. Les écarts entre la masse salariale exécutée et les crédits initiaux proviennent essentiellement des décalages de recrutement et de l’impact de l’amendement de réduction du schéma d’emplois.
 
@@ -937,7 +911,6 @@ Les facteurs principaux d’évolution des dépenses T2 hors CAS sont les mesure
 Les montants des mesures générales s’inscrivent dans une trajectoire de baisse (passant de 4 M€ en 2023 à 1,6 M€ et sont presque nulles en 2025), alors que le montant des évolutions des mesures catégorielles sont très modestes et limitées au SGDSN (au titre de la revalorisation du ticket mobilité correspondant à la possibilité de revaloriser le régime indemnitaire dans différentes situations de mobilité). Le GVT positif (plus important proportionnellement sur le programme 308) augmente légèrement par rapport à 2024, traduisant l’augmentation de la masse indiciaire des agents présents sur les deux dernières années consécutives et le coût moyen plus élevé des agents entrants par rapport à celui des agents sortants. Le rebasage des dépenses atypiques est essentiellement dû à des transferts en gestion et des dépenses sur fonds de concours. La diminution des « autres variations de dépenses » retrouve son niveau de 2023 notamment avec la suppression des primes JO versées en 2024 (8 M€).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### D - Des dépenses de fonctionnement en hausse constante et sous-budgétisées
 
@@ -962,7 +935,6 @@ Toutefois, les dépenses exécutées de la mission sont en augmentation par rapp
 Comme en 2024, les dépenses de fonctionnement du programme 129 sont sur-exécutées par rapport à la LFI et cette sur-exécution est en hausse (137,7 % en 2025 contre 120 % en 2024). Toutefois, les rattachements de fonds de concours et les différents transferts et virements en gestion ont permis de financer la surconsommation. Le programme 129 a également bénéficié de plusieurs décrets pour dépenses accidentelles et imprévisibles (DDAI), notamment 43 M€ pour alimenter les fonds spéciaux. Initialement programmées à hauteur de 67 M€, les dépenses des fonds spéciaux s’élèvent à 160,4 M€, en hausse de 41 % par rapport à 2024 (114 M€ exécutés pour une programmation de 76 M€) (cf. supra).
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : Tableau n° 13 :  évolution de certaines dépenses de fonctionnement (en CP et M€)
@@ -998,7 +970,6 @@ Enfin, les dépenses de communication augmentent de près de 18 %, s’élevant 
 [^14]: 14 ESPER : « les Entreprises et les Services Publics s’Engagent Résolument ». Ce réseau a pour but de « briser les tabous » et de « mobiliser tous les acteurs du milieu professionnel pour la prévention des conduites addictives ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Si les dépenses de la MILDECA sont complexes à programmer du fait de leur pluriannualité, le BOP SGDSN fait régulièrement l’objet de mouvements en gestion, destinés à obtenir des crédits supplémentaires.
 
@@ -1013,7 +984,6 @@ En ce qui concerne le programme 308, la consommation est en légère progression
 Les crédits d’investissement ouverts en loi de finances initiale pour 2025 représentaient 135 M€ en autorisations d’engagement (en baisse de 8,7 %) et 127,7 M€ en crédits de paiement (en baisse de 14,8 %).
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 <!-- tableau id=p041-t136 pages=41 -->
 - **Titre** : Tableau n° 14 :  évolution des dépenses d’investissement de la mission
@@ -1038,7 +1008,6 @@ Pour le SGDSN, les dépenses s’élèvent à 6,3 M€ en AE et 0,4 M€ en CP. 
 Les dépenses d’investissement de la DINUM se sont élevées à 0,4 M€ en AE et 0,5 M€ en CP en 2025 du fait de l’intégration du programme 352 au sein du programme 129 (la DINUM n’avait fait aucune dépense d’investissement en 2024). Ce faible montant s’explique par les dispositifs de partenariat avec les acteurs de la transformation numérique, qui ne donnent pas lieu à des dépenses de titre 5 mais à des versements ponctuels à diverses associations.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Par ailleurs, la MILDECA ne procède à aucune opération d’investissement en propre, les dépenses constatées (12,2 M€ en AE et 12,9 M€ en CP) étant réalisées par les ministères bénéficiaires du fonds de concours « Drogues », principalement pour l’acquisition de matériels destinés à la lutte contre les trafics de produits stupéfiants.
 
@@ -1065,7 +1034,6 @@ En loi de finances initiale, les crédits d’intervention ouverts au profit de 
 En exécution, ces crédits représentent 10,7 % des dépenses totales (contre 12 % en 2024) et 16 % des dépenses hors titre 2 (contre 18 % en 2024). Après avoir progressé en 2023 et 2024, elles régressent de 6,8 % en 2025. Ces dépenses restent toutefois en sur-exécution par rapport à la programmation, mais leur financement a été rendu possible par différents mouvements en gestion et l’affectation de fonds de concours.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 Pour le programme 129, en 2025, la principale augmentation bénéficie aux crédits d’intervention de la MILDECA, supérieurs aux crédits programmés de 6,2 M€ avec une exécution de 16,5 M€. Il s’agit majoritairement des crédits versés aux préfectures chargées de la déclinaison locale de la mise en œuvre de la politique de lutte contre les conduites addictives (8,6 M€). Les dépenses d’intervention sont également destinées à l’action internationale par le biais de contributions à l’organisation des Nations-Unies contre la drogue et le crime (ONUDC). Par ailleurs, les crédits d’intervention de la coordination de la sécurité et de la défense dépassent de 5,2 M€ les crédits programmés en LFI (10 M€ exécutés). Cette évolution correspond, d’une part, à l’obtention des crédits complémentaires destinés à financer 17 subventions versées dans le cadre d’un appel à manifestation d’intérêt en vue de consolider l’écosystème de résilience face aux cyber-attaques dans l’ensemble des régions françaises et, d’autre part, à des dépenses classifiées dans le cadre des activités de protection et de sécurité de l’État (PSE). Pour rappel, en 2024, le SGDSN avait engagé et payé 13 M€ à l’opérateur du patrimoine et des projets immobiliers (OPPIC) au titre d’une convention destinée à la rénovation du bâtiment 10 de l’Hôtel des Invalides. Enfin, les dépenses de la DINUM excèdent de 2,4 M€ les crédits programmés (2,9 M€ exécutés). Ces dépenses financent les subventions versées par le département Etalab ainsi que des dépenses portées par les ministères bénéficiant d’un financement sur le guichet accessibilité, l’incubateur des services numériques et les produits interministériels. Les évolutions à la hausse des dépenses d’intervention observées entre 2024 et 2025 traduisent également, au-delà de l’obtention de crédits supplémentaires en gestion, l’intégration du programme 352 au sein du programme 129.
 
@@ -1082,7 +1050,6 @@ L’augmentation des charges à payer est essentiellement due aux dettes fournis
 [^15]: 15 La montant prévu en LFI a toutefois été augmenté en gestion (voir supra).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La baisse des charges à payer du programme 308 (- 12 %) traduit une disparité entre les BOP (forte hausse pour le Défenseur des droits, avec l’apurement d’une dette relative à des dépenses informatiques, et la CNIL, avec une exécution tardive).
 
@@ -1107,7 +1074,6 @@ En revanche, les restes à payer du programme 308 augmentent de plus de 250 % (s
 L’échéancier prévisionnel des crédits de paiement, établis jusqu’à 2028 et au-delà, fait état d’un pilotage conforme à la programmation en AE et CP.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : Tableau n° 17 :  restes à payer en fin d’exercice (en M€)
@@ -1146,7 +1112,6 @@ Les dépenses identifiées comme « vertes » essentiellement sur le BOP Soutien
 - valorisation des déchets et recyclage des mégots ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - installation d’une borne de recharge électrique ;
 
@@ -1161,7 +1126,6 @@ Les dépenses identifiées comme « vertes » essentiellement sur le BOP Soutien
 Ce sont ainsi, 430 000 € de dépenses de fonctionnement et 300 000 € de dépenses d’investissement qui ont été dépensées en 2025 sur le BOP Soutien.
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
 <!-- tableau id=p047-t069 pages=47 -->
 |  |
@@ -1194,7 +1158,6 @@ Enfin, pour faire suite à la signature du contrat d’objectifs et de performan
 Ces quatre opérateurs sont soumis à un plafond d’emplois qui est sous-exécuté.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### A - Des subventions en légère baisse
 
@@ -1260,7 +1223,6 @@ Seul le programme 129 est concerné par le plan de relance et le plan France 203
 Ces dépenses étaient destinées :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 - à l’ANSSI, avec 0,3 M€ sur le programme 363 (essentiellement pour les centres de ressources cyber territoriaux) et 6,3 M€ sur le programme 424 (pour le soutien au déploiement) ;
 
@@ -1291,7 +1253,6 @@ Enfin, concernant l’objectif 9 – Optimiser le coût et la gestion des foncti
 [^18]: 18 Circulaire du 13 avril 2023 du ministre délégué chargé des comptes publics, relative à la préparation des volets « performance » des projets annuels de performance du projet de loi de finances pour 2024. 19 Le pilotage de la transformation numérique de l’État par la direction interministérielle du numérique, observations définitives de la Cour, juillet 2024. 20 Surface utile brute.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les objectifs du programme 308 ont été réorganisés afin de regrouper, au sein d’un même objectif, l’ensemble des indicateurs relevant d’une même autorité administrative. Le programme comprend désormais cinq objectifs.
 
@@ -1374,7 +1335,6 @@ Si le taux d’application des lois de plus de six mois promulguées depuis le d
 [^22]: 22 Les résultats sont obtenus à partir du quotient dont le numérateur correspond au nombre de directives européennes applicables au marché intérieur et non complètement transposées en droit interne à l’échéance de transposition fixée au 31 mai ou au 30 novembre, et dont le dénominateur correspond au nombre de directives européennes applicables au marché intérieur et devant être complètement transposées en droit interne à l’échéance de transposition fixée à la date t (désormais 31 mai ou 30 novembre).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 S’agissant du niveau de sécurité des systèmes d’information de l’État, les résultats sont hétérogènes, en hausse pour la maturité globale23, avec une note de 3,6 contre 3,3 et 2023, stables pour le niveau d’avancement des grands projets interministériels (à 96 %) et en forte régression, de 7 points, pour le taux de réalisation du schéma directeur des systèmes d’information interministériels classifiés (76 % contre 83 % en 2023, alors qu’il avait atteint sa cible de 100 % en 2022). Enfin, le taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à quatre heures est en forte baisse (il passe de 2,3 à 0,03).
 
@@ -1401,7 +1361,6 @@ Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien
 avec les politiques publiques concernées par la NEB ................................ 58
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

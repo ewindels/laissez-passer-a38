@@ -122,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ### Présentation stratégique de la politique transversale
 
@@ -139,7 +138,6 @@ Hors du budget général, le Fonds de solidarité pour le développement (FSD), 
 La politique de développement est un pilier de la politique étrangère de la France et s’inscrit dans un cadre multilatéral, à travers l’engagement partagé de mettre en œuvre à la fois l’Agenda 2030, qui fixe des Objectifs de développement durable (ODD), l’Accord de Paris sur le climat et le Programme d’action d’Addis-Abeba sur le financement du développement. Elle s’intègre également dans le cadre européen, à la suite de l’adoption en juin 2017 du consensus européen pour le développement, cadre commun aux institutions de l’Union européenne et à tous les États membres, et du renouvellement du consensus européen pour l’aide humanitaire, en octobre 2017. Par ailleurs, le Sommet pour un nouveau pacte financier mondial (NPF), qui s’est tenu le 22 et 23 juin 2023 à Paris, réunissant les représentants d’une centaine de pays, des organisations et institutions financières internationales, les acteurs de la société civile et du monde académique, ainsi que des entreprises et investisseurs privés, a permis d’accélérer la réflexion vers un système financier international renouvelé, créant les conditions d’un choc de financement pour qu’aucun pays n’ait à choisir entre la réduction de la pauvreté, la lutte contre le dérèglement climatique et la préservation de la biodiversité.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 9 -->
 
 ##### Encadré n° 1 : Qu’est-ce que l’aide publique au développement (APD) ?
 
@@ -178,7 +176,6 @@ Cette doctrine repose sur un pilotage politique au service de 10 objectifs prior
 ##### 4. Renforcer la résilience face aux risques sanitaires, y compris les pandémies, en investissant dans les systèmes de santé primaires et en appuyant la formation des soignants dans les pays fragiles
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ##### 5. Promouvoir l’innovation et l’entreprenariat africain qui participent au destin partagé entre les jeunesses d’Europe et d’Afrique
 
@@ -217,7 +214,6 @@ Le pilotage de la politique de développement est assuré par le Conseil présid
 Instance dédiée de coordination interministérielle, le CICID réunit, sous l’autorité de la Première ministre, autour de la ministre de l’Europe et des affaires étrangères et du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, l’ensemble des membres du gouvernement concourant à la politique de développement (armées, transition écologique, éducation, agriculture, intérieur, etc.). Son co-secrétariat permanent, sous présidence alternée de la direction générale de la mondialisation (DGM) et de la direction générale du Trésor (DG Trésor), se réunit tous les 3 à 4 mois. Il constitue une structure opérationnelle qui permet la mise en œuvre des décisions du CICID et de suivre l’évolution de la politique de développement. Il définit la stratégie française et valide les décisions importantes (comme l’ouverture de l’activité de l’Agence française de développement (AFD) dans de nouveaux États). L’AFD assiste, sur invitation de la présidence, aux réunions du co-secrétariat.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 11 -->
 
 ##### Encadré n° 3 : Où trouver les documents de cadrage stratégique de l’aide française ?
 
@@ -254,7 +250,6 @@ Le Pacte continue de recueillir des soutiens et rassemble désormais 32 pays aux
 Le Sommet a par ailleurs permis de développer une vision de l’évolution des banques multilatérales de développement détaillée dans une déclaration soutenue par 52 pays et 11 organisations internationales, dont l’ensemble du G7, l’Union européenne, l’Inde, ainsi que des petites îles, l’Union africaine et l’ONU. Cette déclaration met en avant la nécessité de faire évoluer les missions des BMD pour mieux intégrer la préservation des biens publics mondiaux dans leur mandat, sans préjudice de la lutte contre la pauvreté.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ##### III. Des paroles aux actes
 
@@ -285,7 +280,6 @@ En 2022, l’APD bilatérale française en faveur de la recherche et de l’inno
 Plusieurs partenariats ont été mis en place avec des think tanks et des centres de recherche français pour promouvoir la pensée francophone dans le domaine du développement : les partenariats avec les principaux centres de recherche français sur le développement (FERDI, IDDRI, IDGM, IEDES) permettent d’entretenir un dialogue régulier avec les chercheurs sur leurs thématiques de travail, la production d’études sur des priorités définies et l’organisation de séminaires. Ces partenariats enrichissent la réflexion, éclairent la décision politique et contribuent à faciliter la définition des positions françaises sur de nombreux sujets. Ils permettent également de promouvoir la vision française du développement et de renforcer la place de la France et de l’espace francophone dans le débat en matière d’enjeux globaux. L’Agence française de développement (AFD) est encouragée à s’appuyer sur le réseau partenarial des établissements français pour promouvoir plus systématiquement la recherche et l’enseignement supérieur dans ses opérations. En mars 2019, l’Institut de recherche pour le développement (IRD) a ainsi significativement renforcé sa coopération avec l’AFD via la signature d’un ambitieux accord-cadre de partenariat.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 13 -->
 
 ##### Plusieurs initiatives ont permis de renforcer la place de la recherche et de l’évaluation dans la politique de l’aide publique au développement :
 
@@ -296,7 +290,6 @@ Plusieurs partenariats ont été mis en place avec des think tanks et des centre
 (3) Renforcement de l’expertise de Clermont-Ferrand en économie du développement. Clermont-Ferrand a accumulé depuis plusieurs décennies une expertise reconnue internationalement sur les questions d’économie du développement, grâce à la présence du CERDI (Centre d’études et de recherche sur le développement international), unité mixte de recherche rattachée au CNRS et à l’Université Clermont Auvergne (UCA), ainsi qu’à la FERDI (Fondation pour les études et recherches sur le développement international). Un nouvel essor de cette expertise a été impulsé à travers trois canaux : (i) l’implantation à Clermont-Ferrand du Global Development Network (GDN), organisation internationale dont le siège est à New Delhi et qui met en œuvre des projets internationaux, permettra de renforcer le positionnement de Clermont-Ferrand comme pôle d’expertise reconnu à l’international en matière d’études et de recherches sur le développement ; (ii) Le développement d’une nouvelle ambition pour le Master MODEV (Master maîtrise d’ouvrage pour le développement) délivré par l’UCA pour développer des formations similaires dans des pays partenaires et participer au renforcement des capacités des institutions d’enseignement supérieur dans les pays en développement ; (iii) Un appui renforcé à la FERDI pour maintenir sa capacité de recherche et de contribution au débat international sur les grandes questions de développement et les sujets prioritaires pour la politique française tels que le climat et l’éducation des jeunes filles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 (4) Soutien à l’Institut du développement durable et des relations internationales (Iddri). Think tank français indépendant, au statut de fondation reconnue d’utilité publique, l’Iddri œuvre à accélérer la transformation des modes de développement, dans la continuité des Objectifs de développement durable et l’Agenda 2030. Les missions de l’Iddri sont alignées stratégiquement avec les objectifs de la France en matière de gouvernance mondiale et de développement durable. Les travaux de l’Iddri contribuent à renforcer l’influence française sur la scène internationale dans ses relations bilatérales ou multilatérales avec tous les acteurs concernés.
 
@@ -317,7 +310,6 @@ Source : OCDE, DG Trésor. Données provisoires
 [^1]: [1] Derrière les États-Unis, l’Allemagne et le Japon.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 15 -->
 
 Repartie à la hausse depuis 2015, l’aide française a dépassé pour la première fois la barre des 10 Md€ en 2017, pour s’établir à 10,9 Md€ en 2019 (0,44 % du RNB), 12,4 Md€ en 2020 (0,53 % du RNB), 13,1 Md€ en 2021 (0,51 % du RNB), puis atteindre 15,3 Md€ en 2022 (0,56 % du RNB), son plus haut niveau historique. La France dépasse ainsi l’engagement d’atteindre 0,55 % de RNB fixé par les conclusions du CICID de 2018 et entériné par la loi de programmation du 4 août 2021.
 
@@ -332,7 +324,6 @@ Avec 0,56 % du RNB, la France est ainsi au deuxième rang des membres du G7 apr
 Source : OCDE, données provisoires
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ##### Encadré n° 6 : Où trouver des données sur l’APD française ?
 
@@ -355,7 +346,6 @@ Retrouver les données sur le site de l’OCDE : https ://www.oecd.org/develop
 ##### Au niveau mondial, elle ne représente toutefois qu’une faible part des financements externes des pays en développement. D’autres flux internationaux énumérés ci-dessous contribuent au financement des pays en développement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 17 -->
 
 Source : Banque mondiale, Migration and Development Brief 38, Juin 2023
 
@@ -378,7 +368,6 @@ Au cours des réunions de haut niveau du Comité d’aide au développement de 2
 - Comptabilisation des prêts au secteur public et aux organisations multilatérales de développement en équivalent don à compter des données de l’année 2018 : auparavant, un prêt était comptabilisé en flux nets (intégralité des versements en positifs et des remboursements en négatifs), s’il comportait au moins 25 % d’« élément don ». La nouvelle méthodologie consiste à ne comptabiliser comme APD positive que l’équivalent-don du prêt. Pour être comptabilisable en APD, un prêt devra comporter un élément-don d’au moins 45 % dans les pays les moins avancés (PMA) et autres pays à faible revenu (PFR), 15 % dans les pays à revenu intermédiaire - tranche inférieure (PRITI) et 10 % dans les pays à revenu intermédiaire - tranche supérieure et pour les prêts aux organisations multilatérales.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 - Comptabilisation des prêts et autres instruments à destination du secteur privé (ISP) à compter des données de l’année 2018 en flux nets ou capitalisation : un consensus n’a malheureusement pas été trouvé sur la comptabilisation en équivalent don des instruments d’aide au secteur privé, principalement du fait de divergence sur les taux d’actualisation à retenir. Les prêts accordés à des entités du secteur privé dans les pays en développement continuent donc d’être comptabilisés en flux nets, s’ils ont un élément don d’au moins 25 % (ancienne méthode), en utilisant un taux d’actualisation de 10 %. Une réforme de la comptabilisation des instruments d’aide au secteur privé, qui pourrait inclure une comptabilisation en APD des garanties, devrait être adoptée au CAD pour fin 2023 et devenir effective pour la notification 2024 portant sur les flux de 2023.
 
@@ -397,7 +386,6 @@ L’élaboration de cet indicateur, dont les instructions ont été finalisées 
 Il repose sur deux piliers : l’un comprenant les flux transfrontaliers, l’autre le financement des biens publics mondiaux. Ce deuxième pilier comprend notamment certaines dépenses réalisées sur le sol des pays donateurs, qui concernent la lutte contre le changement climatique, la paix et la sécurité et la construction d’un système commercial juste et stable. La crise économique et sanitaire liée au coronavirus illustre l’utilité de ce pilier, qui permet de retracer des dépenses comme le financement des activités de recherche pour un vaccin ou de réglementation pour la santé mondiale qui ont un bénéfice mondial, mais ne sont pas éligibles à l’APD car elles ne bénéficient pas uniquement aux pays en développement.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 19 -->
 
 Plusieurs éléments distinguent le TOSSD de l’APD : objectif de développement durable (exclusion des dépenses nuisibles à un ODD) ; mesure en flux bruts ; périmètre plus large comprenant la coopération sud-sud, les flux non concessionnels (même si la concessionnalité reste évaluée pour information au regard des critères du FMI), les flux privés mobilisés, certains crédits exports, des financements de biens publics mondiaux (y compris les dépenses réalisées sur le sol des pays développés), etc.
 
@@ -424,7 +412,6 @@ En 2022 – dernière année sur laquelle des données constatées sont disponib
 [^1]: [1] La concessionnalité suffisante pour l’APD est définie par le CAD de l’OCDE avec des seuils et taux d’actualisation variant selon la catégorie de revenu du pays bénéficiaire. Le TOSSD mentionne à titre indicatif si le prêt est concessionnel ou pas sur la base d’une autre définition, celle du FMI (5 % de taux d’actualisation pour un seuil de 35 %).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 - les autres programmes du budget de l’État et de ses opérateurs représentent 3,4 Md€ soit 22 % de l’aide française totale. Ils comprennent en particulier les frais de formation en France d’étudiants issus de pays en développement (écolages), les frais d’accueil de réfugiés provenant de ces mêmes pays, y compris les frais de santé à compter de 2019, ainsi que les travaux de recherche sur le développement, conduits notamment par l’Institut de recherche pour le développement (IRD) et le Centre de coopération internationale en recherche agronomique pour le développement (CIRAD) ;
 
@@ -443,7 +430,6 @@ En 2022 – dernière année sur laquelle des données constatées sont disponib
 [^3]: [3] Mais encore provisoires, en attente de validation par l’OCDE.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 21 -->
 
 ##### Encadré n° 10 : Crédits budgétaires et APD
 
@@ -468,7 +454,6 @@ Dans certains cas, seule une part de la dépense est comptabilisée, notamment p
 La réforme du mode de comptabilisation à compter des opérations réalisées en 2018 réduit la première de ces 2 causes d’écart : seul l’« élément don » du prêt sera comptabilisé, non son montant total, et les remboursements ne seront plus déduits (voir encadré n° 16).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ##### 1.3) Une APD qui repose pour partie sur des taxes affectées
 
@@ -506,7 +491,6 @@ En 2023, le plafond des ressources du FSD s’élève, comme en 2022, à 738 M�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 23 -->
 
 ##### 1.4) Une APD française en hausse qui devrait se stabiliser autour des 0,55 % du RNB
 
@@ -529,7 +513,6 @@ En 2022, la part de l’aide bilatérale dans l’APD française diminue légèr
 La hausse de 1,1 Md€ de l’aide bilatérale en 2022 est notamment due à un accroissement de notre engagement sur le continent africain, notre APD y augmentant de 2,8 Md€ à 3,6 Md€ dans un contexte de montée en puissance de l’AFD malgré la diminution de la concessionnalité moyenne de ses prêts. Elle est également en partie liée au contexte de la guerre en Ukraine. Celui-ci explique l’importante progression de l’APD générée par l’accueil des réfugiés, mais aussi des flux bilatéraux éligibles à l’APD adressés à l’Ukraine. En outre, après une diminution attribuable à l’arrêt de la comptabilisation de l’APD au bénéfice de la Chine, l’aide générée par les frais d’écolages s’accroît légèrement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 *Prévisions
 
@@ -558,7 +541,6 @@ Les activités pour compte propre de l’AFD sont financées à partir de trois 
 - du MEFSIN (programme 110) : crédits de bonification d’intérêts pour les prêts aux États étrangers, permettant d’équilibrer les opérations financières de l’AFD consenties à des conditions très concessionnelles; crédits permettant de financer les aides budgétaires globales, accordées sous forme de dons, et de rémunérer l’AFD pour la gestion de différents concours hors prêts (aides budgétaires globales, opérations de conversions de dettes, programme de renforcement des capacités commerciales, fonds d’expertise technique et d’échange d’expériences etc.);
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 25 -->
 
 - du MEAE (programme 209) : crédits pour financer les dons-projets et la part AFD des C2D ; depuis 2010, la part de rémunération correspondant aux activités que l’AFD entreprend pour le compte du MEAE.
 
@@ -583,7 +565,6 @@ L’aide multilatérale constitue un outil complémentaire indispensable à l’
 Cette implication est notamment essentielle s’agissant de la production et de la protection des biens publics mondiaux (la stabilité financière, la santé, la lutte contre le changement climatique et l’insécurité alimentaire, la préservation de la biodiversité, la protection de l’environnement, la diffusion du savoir, etc.), qui nécessitent une action coordonnée de tous les pays. Le multilatéralisme apparaît ainsi comme l’une des réponses aux déséquilibres et dysfonctionnements mondiaux et comme un important levier d’action pour apporter une solution efficace aux questions de développement et de stabilité financière, sur lesquelles aucun État ne peut aujourd’hui apporter seul des solutions satisfaisantes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Les crédits d’aide multilatérale permettent de participer à l’effort international répondant aux priorités thématiques fixées par la loi du 4 août 2021, au travers des contributions au budget de l’UE affecté au développement, au nouvel outil « L’Europe dans le monde » (NDICI) ainsi qu’au reliquat du Fonds européen de développement (FED), aux fonds concessionnels des institutions financières multilatérales (Association internationale de développement – AID – du groupe Banque mondiale par exemple), aux fonds sectoriels (comme le Fonds vert pour le climat ou le Fonds mondial de lutte contre le sida, la tuberculose et le paludisme) et au système des Nations unies.
 
@@ -608,7 +589,6 @@ Sources : DG-Trésor et CAD.
 [^1]: [1] A noter que le coût du risque pour les prêts souverains est couvert par un compte de réserve abondé par les crédits du programme 110 du MEFSIN.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 27 -->
 
 ##### Répartition de l’APD multilatérale de la France en 2022 (6,3 Md€)
 
@@ -621,7 +601,6 @@ Figure 1 - Types d’apports d’aide publique au développement (APD). Source 
 ##### L’aide publique au développement est composée d’un volet bilatéral, directement versé par les pays donneurs aux entités publiques ou privées des pays bénéficiaires, et d’un volet multilatéral, correspondant aux activités d’aide financées par les budgets centraux des organisations multilatérales dans les pays bénéficiaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Pour obtenir le montant total de l’aide publique au développement allouée à un pays ou à un secteur, il est nécessaire d’additionner l’aide bilatérale, dont la ventilation est directement disponible sur la base de données en ligne de l’OCDE, et l’aide multilatérale « imputée » (à un État), qui nécessite un retraitement.
 
@@ -650,7 +629,6 @@ Une partie substantielle des PMA étant situés en Afrique, la politique de dév
 Dans les pays à revenu intermédiaire, en particulier en Amérique latine et en Asie, la France s’appuie sur des prêts, dont elle se sert pour mobiliser d’autres apports financiers en faveur de la préservation des biens publics mondiaux et de lutte contre le changement climatique. Elle a développé une gamme d’instruments étendue avec des acteurs non-souverains, en particulier le secteur privé, les collectivités locales et les sociétés civiles.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 29 -->
 
 ##### Encadré n° 12 : Liste des pays moins avancés (PMA)
 
@@ -667,7 +645,6 @@ Source : OCDE, CAD1
 Note : pour un détail de la part des prêts et des dons pour l’APD bilatérale par zones géographiques prioritaires et par catégories de revenus de pays, voir les annexes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ##### Carte 1 - Répartition géographique de l’APD nette totale française en 2021
 
@@ -705,7 +682,6 @@ Source : base de données ouverte data.aide-developpement.gouv.fr
 *APD bilatérale nette + APD multilatérale imputée (versée indirectement aux pays récipiendaires via les organisations multilatérales et imputable à la France).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 31 -->
 
 3) Les priorités thématiques : le volume d’APD bilatérale alloué aux priorités du CICID a augmenté de plus de 23 % entre 2020 et 2021.
 
@@ -738,7 +714,6 @@ En 2022, la France a consacré plus de 650 M€ à la stabilité internationale
 La réponse aux fragilités et aux crises exige de la France une approche globale, qui articule les instruments de temps long, liés à l’action diplomatique, de paix et de développement, et les instruments de temps court, liés aux actions d’urgence et humanitaires. Cette action est guidée par deux nouvelles stratégies adoptées en 2018 et actuellement en cours de révision, la stratégie humanitaire de la République française et la stratégie « Prévention, Résilience et Paix durable » (2018-2022), qui consolident le cadre doctrinal de l’aide française. L’approche française de la stabilisation complète cet édifice doctrinal.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 En 2023, le CICID a décidé de porter à 1 Md€ d’ici 2025 le montant annuel (bilatéral et multilatéral) de l’action d’urgence humanitaire et pour la stabilisation en sortie de crise. Dans le cadre de cet objectif, les fonds dédiés à l’aide humanitaire (crédits dédiés à la gestion et sortie de crise, auxquels s’ajoutent une partie importante des contributions multilatérales) augmentent en 2021, et représentent au total près de 365 M€. Le Fonds « Paix et résilience » (Minka) de l’AFD, créé en 2017, a permis le lancement d’ « initiatives » sur quatre des principaux bassins de crise prioritaires pour la France (Syrie et pourtour syrien, région du Lac Tchad, RCA, Sahel). Les financements du fonds sont en forte croissance, conformément aux conclusions du CICID de 2018 : de 108,9 M€ en 2018, ils sont passés à 263,8 M€ (en AE) en 2019, et 194,9 M€ en 2020. Conformément à l’objectif fixé lors de sa création, les financements du fonds Minka ont été stabilisés à hauteur de 200 M€ par an à compter de 2020.
 
@@ -790,7 +765,6 @@ reconstitution de l’AID. La contribution de la France à cette reconstitution 
 En 2022, la France a consacré environ 1,4 Md€ au secteur de l’éducation (APD bilatérale seulement). Les engagements de l’AFD dans le secteur de l’éducation, de la formation et de l’emploi des jeunes sont en hausse et s’élèvent en 2022 à 629 M€ (contre 281 M€ en 2021 et 397 M€ en 2020), dont 339 M€ en prêts souverains, 26 M€ en prêt outremer, 99 M€ en subventions, 107 M€ en C2D et 58 M€ en délégations de fonds (Canada, Luxembourg et UE). L’essentiel des engagements 2022 concerne l’Afrique (plus de 85 % des financements) et les pays francophones représentent 62 % des financements. Enfin, 131 M€ ont été alloués à des projets pour l’éducation de base (primaire et secondaire).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 33 -->
 
 Concernant le Partenariat Mondial pour l’Éducation et comme annoncé par le Président de la République en juillet 2021 à Londres, la France contribue à hauteur de 333 millions d’euros au Partenariat mondial pour l’éducation (PME) sur le cycle 2021-2025, dont la moitié est fléchée sur les actions en faveur de l’égalité de genre et l’éducation des filles. Cette thématique constitue un pilier de la stratégie du PME pour le cycle actuel et une priorité partagée par de nombreux bailleurs aux côtés de la France. A fin 2022, un peu plus de 30 % de l’engagement a été honoré.
 
@@ -817,7 +791,6 @@ En 2015, l’Accord de Paris, premier accord universel sur le climat, a fixé un
 ##### Dans le cadre de la Convention cadre des Nations unies pour la lutte contre le changement climatique (CNUCC), la France s’est engagée à allouer 5 Md€ de financements climat en 2020, dont 1,5 Md€ par an pour l’adaptation au
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 changement climatique dans le cadre du suivi du « One Planet Summit » de décembre 2017, avec une priorité en Afrique, dans les PMA et les pays les plus vulnérables, notamment dans le secteur agricole. Cet objectif a été atteint dès 2018 avec 5,1 Md€.
 
@@ -846,7 +819,6 @@ Les chiffres présentés dans le DPT sont ceux transmis à l’OCDE pour la part
 L’égalité entre les femmes et les hommes constitue un principe directeur et transversal de l’action extérieure de la France. La diplomatie féministe de la France, adoptée en 2019 et dont le ministère de l’Europe et des Affaires étrangères (MEAE) est chef de file, se matérialise dans les engagements d’aide publique au développement et la mobilisation des opérateurs publics autour de l’égalité entre les femmes et les hommes, objectif transversal à toutes les interventions de la France. Le Conseil présidentiel du développement du 5 mai 2023 a confirmé la priorité accordée aux droits des femmes et de l’égalité entre les femmes et les hommes dans la politique française en matière d’investissement solidaire et durable. Cette priorité a été rappelée et déclinée dans les nouvelles orientations de la politique de coopération internationale et de l’aide publique au développement adoptées par le comité interministériel de la coopération internationale et du développement (CICID) de juillet 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 35 -->
 
 Dans son aide bilatérale également, renforcée depuis la loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales du 4 août 2021, la France s’est engagée à ce que d’ici 2025, 75 % de son aide publique au développement bilatérale soit affectée à des projets ayant pour objectif significatif ou principal l’égalité entre les femmes et les hommes (projets marqués CAD 1 et CAD 2 selon les critères de l’OCDE), dont 20 % de manière principale (projets marqués CAD 2).
 
@@ -867,7 +839,6 @@ L’aide publique au développement passe aussi par les contributions aux organi
 En outre, la France contribue à plusieurs autres organisations multilatérales qui œuvrent en faveur de la réduction des inégalités entre les femmes et les hommes dans leurs champs d’action respectifs, comme le Fonds Français Muskoka, le Partenariat Mondial pour l’Éducation (PME), l’initiative AFAWA (Affirmative Finance Action for Women in Africa), les initiatives en faveur de l’inclusion financière numérique des femmes en Afrique[2], le Fonds Mondial pour les Survivant(e)s de Violences Sexuelles liées aux Conflits (initié par les prix Nobel de la paix 2018, le Dr Denis Mukwege et Nadia Murad), ou encore, l’initiative « Priorité à l’Égalité ». Les engagements pris dans le cadre du
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Forum Génération Égalité s’ajoutent également à cette liste, avec 400 M € sur cinq ans (2021-2025), notamment en faveur des droits et santé sexuels et reproductifs.
 
@@ -908,7 +879,6 @@ L’action de la France en faveur de la sécurité alimentaire, de la nutrition 
 [^2]: [2] Les fonds ADFI (African Digital Financial Inclusion Facility) de la Banque africaine de développement, ID4D (Identity for development initiative) de la Banque mondiale et UNCDF (United Nations Capital Development Fund) des Nations Unies ainsi que le programme Digital identification and finance initiative in Africa (DigiFi) du laboratoire d’action contre la pauvreté J-Pal Africa (Abdul Latif Jameel Poverty Action Lab)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 37 -->
 
 En matière d’eau et d’assainissement, les versements d’APD bilatérale de la France ont atteint près de 608 millions d’euros en 2022, à destination principalement de l’Afrique, suivie de l’Asie. Les actions en matière de gestion durable de la ressource, de prévention des catastrophes liées à l’eau et de réponses aux situations d’urgence contribuent également à atteindre les objectifs de la France en matière d’adaptation aux effets du changement climatique, conformément à la Stratégie internationale de la France pour l’eau et l’assainissement (2020-2030).
 
@@ -949,7 +919,6 @@ La France a consacré 1 519 M€ d’APD bilatérale au secteur de la gouverna
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Source : OECD.Stat, SNPC.
 
@@ -1004,7 +973,6 @@ Points d’attention : 1- Ici, il s’agit bien d’APD multilatérale au sens 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française en faveur du développement DPT 39 -->
 
 Source : OECD.Stat, SNPC.
 
@@ -1057,7 +1025,6 @@ OBJECTIF DPT-756 : Contribuer au développement du Sud par le partenariat scient
 OBJECTIF DPT-2686 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique française en faveur du développement DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 OBJECTIF DPT-761 : Permettre la réalisation de projets de développement durable dans les pays émergents,
 
@@ -1072,7 +1039,6 @@ OBJECTIF DPT-1373 : Renforcement des partenariats et évolution de la performanc
 OBJECTIF DPT-2685 : Mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Évaluation des crédits consacrés à la politique transversale Politique française en faveur du développement DPT 41 -->
 
 ### Évaluation des crédits consacrés à la politique transversale
 
@@ -1108,7 +1074,6 @@ OBJECTIF DPT-2685 : Mettre en oeuvre les partenariats différenciés et promouvo
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique française en faveur du développement DPT Évaluation des crédits consacrés à la politique transversale PLF 2024 -->
 
 ##### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1121,7 +1086,6 @@ P117 Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 # AXE 1 : Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique de coopération
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique française en faveur du développement DPT Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique de coopération PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -1165,7 +1129,6 @@ On notera néanmoins des incertitudes pesant sur les prévisions de décaissemen
 - de la décision du Conseil de l’UE du 12 juillet 2022 relative à la mobilisation des fonds désengagés (reliquats mis en réserve durant la mise en œuvre des programmes et ayant vocation à être restitués aux États membres) du 10e et 11e FED (600 M€) pour faire face à la crise de sécurité alimentaire et au choc économique dans les pays Afrique Caraïbes et Pacifique (ACP) à la suite de l’agression de la Russie contre l’Ukraine. Cette décision devrait contribuer à la Mission de résilience alimentaire et agricole (initiative FARM) visant à soutenir les pays les plus touchés par la crise alimentaire mondiale. Pour la France, la décision du Conseil du 12 juillet 2022 a représenté un coût budgétaire total de
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique Politique française en faveur du développement de coopération DPT 45 -->
 
 135 M€, dont 112 M€ au titre du 10e FED et 23 M€ au titre du 11e FED.
 
@@ -1190,7 +1153,6 @@ En 2024, la part des versements du FED pour la stabilité internationale et la r
 Il est à noter que l’instrument NDICI-Europe dans le monde finance notamment un pilier thématique pour la paix, la stabilité et la prévention des conflits. De même, son pilier de réaction rapide permet à l’UE d’intervenir rapidement et efficacement pour prévenir des conflits et réagir à des situations de crise ou d’instabilité. Pour les années 2024, 2025 et 2026, nous proposons de maintenir des cibles à un niveau stable et correspondant à la moyenne des trois années précédentes
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique française en faveur du développement DPT Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique de coopération PLF 2024 -->
 
 ##### Sous-indicateur 3 : « Part des versements du FED sur l’adaptation et l’atténuation face au changement climatique (marqueurs de Rio) »
 
@@ -1217,7 +1179,6 @@ On notera toutefois que face à la crise sanitaire de la COVID-19, d’autres in
 Il convient par ailleurs de noter que le pilier thématique de l’instrument NDICI-Europe dans le monde permet le financement de projets d’aide au développement en réponse aux défis mondiaux (à hauteur de 2  726 M€, auxquels s’ajoutent 600 M€ de la réserve pour les défis et priorités émergents), comprenant notamment l’éducation, l’autonomisation des femmes ou encore la santé. Pour les années 2024, 2025 et 2026, nous proposons de maintenir des cibles à un niveau stable et correspondant à la moyenne des trois années précédentes
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique Politique française en faveur du développement de coopération DPT 47 -->
 
 #### OBJECTIF DPT-2684 Préserver les biens publics mondiaux
 
@@ -1272,7 +1233,6 @@ Chaque indicateur se calcule comme suit :
 Périmètre : P209. À partir de 2019, le FSD ne finance globalement plus d’aide bilatérale mais en 2020 il a toutefois financé, à titre exceptionnel, une partie de l’aide projet AFD.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique française en faveur du développement DPT Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique de coopération PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1301,7 +1261,6 @@ Les financements bilatéraux du MEAE en faveur de l’éducation proviennent en 
 Le réengagement dans le secteur de l’éducation devrait se poursuivre dans le cadre du renouvellement de la stratégie de la France pour l’action extérieure en matière d’éducation pour la période 2023-2027 et conformément aux orientations du CICID de juillet 2023 et du conseil présidentiel de développement du 5 mai 2023 définissant, parmi les 10 objectifs prioritaires, l’objectif 3 consacré à l’éducation : « Investir dans la jeunesse en soutenant l’éducation et la formation des professeurs dans les pays en développement » .
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique Politique française en faveur du développement de coopération DPT 49 -->
 
 ##### Sous-indicateur 4 : Part des crédits bilatéraux pour l’égalité femmes/hommes (marqueur genre)
 
@@ -1330,7 +1289,6 @@ Un rééquilibrage entre les soutiens d’ordre bilatéral et multilatéral est 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique française en faveur du développement DPT Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique de coopération PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -1357,7 +1315,6 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 # mobiliser des leviers d'action multiples
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique française en faveur du développement DPT Une approche globale du développement : mobiliser des leviers d'action multiples PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -1409,7 +1366,6 @@ Le calcul de l’indicateur intègre les dons et comptabilise l’élément conc
 La détermination de cible pour cet indicateur doit tenir compte du fait que son évolution est déterminée par les décisions stratégiques des différentes institutions auxquelles la France contribue en tant que l’un des principaux actionnaires mais qu’elle n’est pas seule à prendre. Malgré cette contrainte, un objectif de ciblage géographique de l’aide a été fixé à 65 % sur l’Afrique subsaharienne et à 70 % sur les PMA pour 2022, permis notamment par la concentration croissante des actions de l’Association internationale de développement et du Fonds africain de développement en Afrique subsaharienne et dans les pays les plus pauvres, reflet des efforts déployés par la France pour faire valoir ses priorités lors des dernières négociations. À noter que l’intégration dans le calcul de cet indicateur du Fonds vert pour le climat et du Fonds pour l’environnement mondial a eu pour effet de revoir la cible à la baisse, leur action étant relativement moins concentrée sur l’Afrique et les PMA.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Une approche globale du développement : mobiliser des leviers d'action Politique française en faveur du développement multiples DPT 53 -->
 
 #### OBJECTIF DPT-756 Contribuer au développement du Sud par le partenariat scientifique et technologique
 
@@ -1442,7 +1398,6 @@ La liste des pays retenus est la liste des bénéficiaires de l’aide publique 
 La politique volontariste de partenariat avec les pays du Sud se traduit par un ensemble d’actions résolues de la part de la France qui répondent aux attentes de ses partenaires du Sud en vue de générer, dans ces pays, une dynamique propre et une plus grande autonomie pour évoluer vers des « sociétés de la connaissance ». La mise en place de nouveaux programmes de mobilité de chercheurs de type Programme Hubert Curien (PHC) avec des pays du Sud, en particulier africains, l’attractivité croissante et la montée en qualité constatée de programmes existants (par exemple le PHC « Maghreb »), doivent logiquement induire une augmentation des flux de co-publications, tout comme la participation active de la France aux partenariats bi-régionaux de l’UE avec l’Union Africaine, la zone Amérique latine-Caraïbes et l’Asie (Dialogue ASEM). L’efficacité des mesures mises en place face à la crise sanitaire et le lancement d’initiatives nouvelles en Afrique et dans la zone indopacifique permettent d’envisager une progression lente sur la période 2023-2026.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique française en faveur du développement DPT Une approche globale du développement : mobiliser des leviers d'action multiples PLF 2024 -->
 
 #### OBJECTIF DPT-761 Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français
 
@@ -1487,7 +1442,6 @@ La prévision 2024 est fixée à 75 % (sur les 8 signés au total).
 # AXE 3 : Renforcer la culture du résultat et développer la performance
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique française en faveur du développement DPT Renforcer la culture du résultat et développer la performance PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -1524,7 +1478,6 @@ Par ailleurs, l’indicateur rapporte le montant d’APD générée pendant l’
 La prévision 2022 et 2023 de baisse de cet indicateur prend donc en compte l’impact de ces deux facteurs.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Renforcer la culture du résultat et développer la performance Politique française en faveur du développement DPT 57 -->
 
 #### OBJECTIF DPT-2685 Mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
@@ -1567,7 +1520,6 @@ Le comité interministériel de coopération internationale et de développement
 Pour rappel, le CICID de juillet 2023, sous l’autorité de la Première ministre, a confirmé l’introduction d’une cible de concentration de l’effort financier bilatéral de l’État à destination des pays les moins avancés (PMA) et, à partir de 2025 et sur la base de travaux méthodologiques, des pays particulièrement vulnérables aux dérèglements climatiques, à hauteur de 50 %. Par conséquent, le renseignement de cet indicateur pour 2024, 2025 et 2026 est caduc.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique française en faveur du développement DPT Renforcer la culture du résultat et développer la performance PLF 2024 -->
 
 #### OBJECTIF DPT-1373 Renforcement des partenariats et évolution de la performance des opérateurs
 
@@ -1616,7 +1568,6 @@ La Base 100 définie dans ce PAP concerne l’année budgétaire 2018.
 Sources des données  : Les données sont collectées auprès des différents services du MEAE, bailleurs des collectivités territoriales françaises au titre du P.209 et consolidées par la Délégation pour l’action extérieure des collectivités territoriales (DAECT) en année N, sur la base des décaissements de l’année N-1.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Renforcer la culture du résultat et développer la performance Politique française en faveur du développement DPT 59 -->
 
 Mode de calcul : 100 = année de base 2018 = APD support du P.209 transitant par les collectivités territoriales françaises via, en particulier, les appels à projets de la DAECT et les subventions aux associations faîtières œuvrant à l’internationalisation des territoires. La réalisation pour 2018 est de 100 = 6,8 M€.
 
@@ -1655,7 +1606,6 @@ Enfin, une réflexion est menée sur la mise en place de nouvelles formes de sou
 # Présentation des crédits par programme
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
@@ -1694,7 +1644,6 @@ L’aide publique au développement mise en œuvre par le programme suit plusieu
 - la coopération multilatérale, qui concentre les contributions volontaires aux agences des Nations unies, les contributions à l’Organisation internationale de la francophonie (OIF) et les grands fonds verticaux correspondant aux priorités du CICID ainsi qu’à différents engagements internationaux pris par la France dans le domaine de l’APD ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 63 -->
 
 - la coopération européenne mise en œuvre à travers le 11e Fonds européen de développement (FED), sur la période 2014-2020. Dans le cadre financier pluriannuel 2021-2027 de l’Union européenne, le FED a fusionné avec l’instrument européen pour le voisinage (IEV) pour former le NDICI (instrument de voisinage, de coopération au développement et de coopération internationale). Le NDICI étant financé dans le cadre du budget général, seules demeurent sur le P209 les contributions aux FED correspondant à l’épuisement du reste à liquider, a priori jusqu’en 2026.
 
@@ -1723,7 +1672,6 @@ Les contrats de désendettement et de développement (C2D) liés à l’Initiati
 L’enveloppe de crédits dédiés à la coopération décentralisée sera maintenue à 15 M€ en PLF 2024, dans la continuité de l’objectif du doublement des moyens transitant par les collectivités territoriales fixé par le CICID de 2018 entre 2018 et 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### Action n° 5 « Coopération multilatérale »
 
@@ -1760,7 +1708,6 @@ Le 11e FED est arrivé à son terme à la fin de l’année 2020 et le nouveau c
 À titre d’information, le P209 regroupe sur l’action 8 tous les crédits alloués aux dépenses de personnels. Ces crédits s’élèvent en PLF 2024 à 169,5 M€ soit une hausse de +8 M€ (154,9 M€ hors CAS Pensions).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 65 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -1791,7 +1738,6 @@ Le programme 150 participe à la politique française en faveur du développemen
 Les établissements d’enseignement supérieur mobilisent également, dans le cadre de leurs politiques internationales, les moyens budgétaires issus du programme 150 qui leur sont attribués par la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### Les enjeux majeurs du programme liés à la politique transversale portent sur :
 
@@ -1820,7 +1766,6 @@ France Éducation International (FEI) et le Centre national des œuvres universi
 Par ailleurs, Campus France, opérateur sous la double tutelle du MEAE et du MESR, mène une action visant à renforcer l’attractivité des études dans notre pays.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 67 -->
 
 #### PROGRAMME P110 – Aide économique et financière au développement
 
@@ -1855,7 +1800,6 @@ L’aide multilatérale constitue un outil complémentaire indispensable à l’
 La France est actionnaire des entités du groupe de la Banque mondiale, ainsi que des banques régionales de développement : Banque africaine de développement (BAD), Banque interaméricaine de développement (BID), Banque asiatique de développement (BASD), Banque européenne de reconstruction et de développement (BERD), Banque européenne d’investissement (BEI), Banque asiatique d’investissement pour les infrastructures (BAII), Banque de développement du Conseil de l’Europe (BDCE), Banque de développement des États de l’Afrique centrale (BDEAC) et Banque ouest-africaine de développement (BOAD).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 La France participe également aux fonds de développement qui y sont rattachés et qui fournissent des ressources aux pays les plus pauvres à des conditions très privilégiées (c’est-à-dire des dons ou des prêts à taux d’intérêt bonifiés) tels que l’Association internationale de développement (AID), guichet concessionnel de la Banque mondiale, avec une contribution de 918,2 M€ en 2023, ou au Fonds africain de développement
 
@@ -1880,7 +1824,6 @@ L’AFD accorde également, pour son compte propre ou pour celui de l’État, d
 Les interventions en dons et en prêts de l’AFD sont complémentaires, les dons permettant de soutenir des projets relativement modestes, non rentables, dans des pays prioritaires et les prêts permettant de mobiliser des montants plus importants avec un coût État moindre. Indépendamment du mode d’intervention, l’effort financier de l’État est consacré à 85 % à l’Afrique et au Moyen-Orient.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 69 -->
 
 Le programme 110 finance par ailleurs des actions de renforcement des capacités des pays bénéficiaires de l’aide française en matière de gestion des finances publiques, de développement économique et d’intégration commerciale, à travers notamment des crédits alloués à Expertise France, aux programmes d’aide au commerce, en particulier le Programme de renforcement des capacités commerciales (PRCC) ainsi qu’au déploiement d’experts techniques internationaux dédiés à l’influence économique depuis 2022.
 
@@ -1901,7 +1844,6 @@ Ces opérations sont financées conjointement par le programme 110 et par le pr
 Les institutions multilatérales de développement (Association internationale de développement et Fonds africain de développement) sont, elles aussi, indemnisées au titre des annulations de dette décidées au cours des dernières années et en particulier au G8 Finances de Londres (juin 2005). Ces dépenses participent directement au calcul de l’APD au sens du CAD.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DE L’ACTION
 
@@ -1928,7 +1870,6 @@ Le programme 110 est mis en œuvre par le service des affaires multilatérales 
 [^1]: [1] Concernant ces prêts bilatéraux, seul l’équivalent-don des prêts aux États étrangers inscrits sur la liste du CAD des pays éligibles à l’APD est comptabilisable. L’équivalent-don des prêts aux collectivités publiques et aux PME d’outre-mer n’est pas comptabilisable en APD, à l’exception de Wallis-et-Futuna.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 71 -->
 
 #### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -1961,7 +1902,6 @@ Parmi ces organismes, de par leur vocation, l’Institut de recherche pour le d�
 Ces deux organismes sont en capacité d’accompagner l’implication de nouveaux acteurs de la recherche publique française au service du développement, tel l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) en Afrique comme l’illustre l’initiative One Forest Summit, lancée en 2023, en partenariat avec les pays de la région. Ils portent des projets de recherche avec le Sud et pour le Sud au sein de trois des cinq alliances nationales de recherche qui construisent une programmation au niveau national : AllEnvi pour les sciences de l’environnement, Ancre pour les énergies renouvelables et Aviesan pour la santé. Ils font partie des membres fondateurs de la Fondation pour la recherche sur la biodiversité (FRB) qui porte la participation française à la plateforme scientifique intergouvernementale sur la biodiversité et les services écosystémiques (IPBES). Par ailleurs, le CIRAD contribue avec INRAE à promouvoir une offre de recherche et de formation coordonnée à l’international dans le domaine de l’agronomie via Agreenium, l’Alliance de la formation et la recherche pour l’agriculture, l’alimentation, l’environnement et la santé globale.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Les stratégies sont mises en œuvre à la fois par l’intermédiaire des programmes bilatéraux et par la participation à des initiatives de la Commission européenne (comme DESIRA), ou à des systèmes multilatéraux (comme CGIAR). Les centres de recherche implantés outre-mer promeuvent des systèmes de cultures, d’élevage et de production appropriés, basés sur la connaissance des milieux tropicaux et de leurs contraintes.
 
@@ -1998,7 +1938,6 @@ Par convention, les SCSP versées par le MESR au CIRAD et à l’IRD via le P172
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 73 -->
 
 ##### MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -2031,7 +1970,6 @@ La réglementation prévoit que, outre les conditions générales, l’étudiant
 - être titulaire d’une carte de séjour temporaire ou d’une carte de résident délivrée en application du code de l’entrée et du séjour des étrangers et du droit d’asile. Dans ce cas, l’étudiant doit en outre être domicilié en France depuis au moins deux ans et attester d’un foyer fiscal de rattachement (père, mère, tuteur légal ou délégataire de l’autorité parentale) en France depuis au moins deux ans. Cette dernière condition est appréciée au 1er septembre de l’année universitaire pour laquelle la bourse est sollicitée ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 - être Andorran de formation française ou andorrane. Les étudiants étrangers dont les parents résident en Andorre peuvent bénéficier d’une bourse d’enseignement supérieur sur critères sociaux dans les mêmes conditions que l’étudiant étranger domicilié en France.
 
@@ -2058,7 +1996,6 @@ Trois des quatre actions du programme « Vie étudiante » participent à l’
 - Pour l’action 1 qui concerne les aides directes, la part la plus importante des dépenses à destination des étudiants ressortissants des pays en développement est constituée par des dépenses de bourses déterminées en fonction de la répartition des boursiers par échelon. Pour les autres dépenses de cette action, un coût moyen par étudiant ressortissant de pays en développement est déterminé en fonction des crédits inscrits au programme.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 75 -->
 
 - Pour les actions 2 et 3, un coût moyen par étudiant ressortissant de pays en développement est également appliqué par rapport aux crédits du programme.
 
@@ -2087,7 +2024,6 @@ En application des articles L. 812-1 et L. 813-10 du Code rural et de la pêche 
 En 2022, 988 des 1 317 étudiants étrangers inscrits à une des formations de l’enseignement supérieur agricole sont issus d’un des pays prioritaires bénéficiaires de l’aide publique au développement. Ce chiffre est en augmentation par rapport à l’année précédente, encore affecté par la crise sanitaire. La France a fait le choix de rester ouverte aux étudiants étrangers depuis 2020, les séjours académiques étant considérés comme un motif impérieux. Ils ont contribué à maintenir l’attractivité de l’enseignement supérieur français et accompagner les établissements dans leur effort d’internationalisation. Pour les années 2023 et 2024, l’objectif est de maintenir le nombre d’étudiants accueillis.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Sur la base du dernier coût moyen de formation d’un étudiant de l’enseignement supérieur agricole connu et d’un nombre d’étudiants accueillis similaire, la contribution du programme 142 « Enseignement supérieur et recherche agricoles » à l’aide publique au développement est estimée à 13,8 M€ en 2023 et 14,1 M€ en 2024 (en AE et en CP).
 
@@ -2124,7 +2060,6 @@ Les entreprises françaises susceptibles d’exécuter ces projets disposent de 
 La répartition des projets par secteur confirme l’importance accordée par la France à l’objectif de développement durable dans les pays émergents bénéficiaires. En effet, les projets dans le secteur des transports, de l’eau et de l’environnement représentent la majorité des crédits octroyés et prennent également en compte les objectifs de réduction de la pollution ou des émissions de gaz à effet de serre.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 77 -->
 
 À ce titre, nourrissant le double objectif de s’inscrire dans le cadre de l’aide publique au développement et de contribuer au développement international des entreprises, les engagements des prêts concessionnels du Trésor contribuent à la promotion d’une croissance verte et d’un développement durable.
 
@@ -2151,7 +2086,6 @@ La responsable du programme est le directeur général du Trésor.
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -2174,7 +2108,6 @@ Le programme comporte une action unique « Prêts à l’Agence française de d
 Hors participations aux différents fonds, les décaissements du programme 853 ne sont pas directement comptabilisables en APD selon la nouvelle méthodologie adoptée par le CAD de l’OCDE. En effet, les prêts correspondants octroyés par l’AFD dans les États Étrangers étant comptabilisés à la hauteur de leur élément don, du fait de l’utilisation du programme 853 en mixage avec des ressources levées sur les marchés par l’AFD, il n’est pas possible de calculer un chiffre d’APD attribuable spécifiquement au programme 853.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 79 -->
 
 Le programme 853 ne présente pas de nouvelles autorisations d’engagements depuis quelques années du fait de sa comptabilisation actuelle en déficit public. En 2022, et de façon très exceptionnelle, 415  M€ ont néanmoins été engagés sur ce programme 853 afin de permettre l’octroi de prêts d’urgence de soutien à l’Ukraine (300 M€ et 100 M€) et à la Moldavie (15 M€) dans le contexte de la guerre russo-ukrainienne. En 2023, le programme revient à son rythme d’extinction sans ouverture de nouvelle autorisation.
 
@@ -2199,7 +2132,6 @@ Dans la très grande majorité des cas, les traitements de dette mis en œuvre p
 Les crédits du programme 852 correspondent aux opérations de refinancement qui permettent de mettre en œuvre les traitements de dette accordés par la France, généralement dans le cadre du Club de Paris. Un refinancement consiste à octroyer un nouveau prêt aux conditions conclues dans l’accord de restructuration — nouvelle maturité, nouvel échéancier, avec éventuellement une période de grâce et un nouveau taux d’intérêt. Ce nouveau prêt permet à l’État français de racheter (et ainsi d’éteindre) la créance qui était portée initialement par un opérateur, que ce soit l’AFD (prêts liés à un projet de développement), BPI-AE (prêts du Trésor et prêts concessionnels du Trésor) ou la Banque de France (prêts issus d’une précédente restructuration). La Banque de France est ensuite chargée de gérer ces créances pour le compte de l’État. Les recettes du programme sont constituées des remboursements en capital qui sont effectués par les pays emprunteurs. Les remboursements en intérêts sont enregistrés au budget général de l’État.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Lorsque le traitement conduit à des annulations de créances : (i) soit des crédits budgétaires sont inscrits au programme 110 pour indemniser l’AFD de ses créances ; (ii) soit la créance est apurée en loi de règlement — pour les prêts du Trésor (programme 851) ou les créances déjà refinancées sur le programme 852.
 
@@ -2222,7 +2154,6 @@ La méthodologie édictée par le Comité d’aide au développement de l’OCDE
 Le Club de Paris a conclu un accord de traitement de dette avec le Suriname en juin 2022. La France a signé l’accord bilatéral formalisant cette restructuration en octobre 2022. Cette dernière consiste en un rééchelonnement des arriérés et de toutes les échéances arrivant à maturité pendant la période du programme FMI (2022-2024). Les créances d’APD seront remboursées sur une période de 20 ans (dont 7 ans de grâce) et les créances non APD sur 15 ans (dont 8 ans de grâce). Les arriérés doivent être remboursés en deux versements en 2022 et 2024. Si le Suriname respecte tous les engagements pris au titre de l’accord de restructuration, en particulier la comparabilité de traitement et la poursuite de politiques macroéconomiques compatibles avec la viabilité de la dette du pays à long terme, les créanciers du Club de Paris se sont engagés à rééchelonner toutes les échéances en capital arrivant à maturité à partir de janvier 2025. Si cette clause venait à être activée, la nouvelle maturité proposée serait de 17 ans (y compris un délai de grâce de 4 ans) pour les créances APD et de 12 ans (y compris un délai de grâce de 5 ans) pour les créances non APD.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 81 -->
 
 Le rééchelonnement de dette accordé au Suriname a généré 11,3 M€ d’APD en 2022.
 
@@ -2253,7 +2184,6 @@ Les orientations du programme se déclinent selon les axes stratégiques suivant
 \2. la poursuite d’une politique d’attractivité de qualité en direction des élites étrangères, en particulier en faveur des étudiants issus des pays émergents, en s’appuyant sur la coopération universitaire et l’octroi de bourses. Lors du lancement de la stratégie Bienvenue en France en novembre 2018, le Premier ministre s’est engagé à un triplement du nombre de bourses pour les étudiants internationaux (dont un doublement du nombre de bourses d’études délivrées par le MEAE) ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 \3. le renforcement de la position du français comme langue internationale et l’affirmation de la vision française dans les débats relatifs aux objectifs de développement durable (environnement, santé, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance) ;
 
@@ -2292,7 +2222,6 @@ L’action 3, dont 23 % des crédits sont valorisés en APD, œuvre notamment �
 L’action 4 couvre les bourses de l’enseignement supérieur à destination des pays en développement. 36  % des crédits de l’action 4 sont comptabilisés dans l’APD. Les bourses d’études représentent à la fois le principal outil de l’attractivité de l’excellence académique et scientifique en France et l’un des principaux investissements d’influence à moyen terme auprès de nos partenaires étrangers.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 83 -->
 
 En 2022, les boursiers originaires d’Afrique du Nord et du Moyen-Orient (ANMO) représentent 29  % du total des boursiers, suivi des boursiers d’Afrique subsaharienne (23 %), d’Europe (20 %), d’Asie-Océanie hors Moyen-Orient (17 %) et des Amériques (11 %). Les bourses du gouvernement français (BGF) attribuées par le réseau de coopération et d’action culturelle dans les ambassades et les services centraux, puis mises en œuvre par l’opérateur Campus France, ont été consommées sur les actions 2, 3 et 4 du programme, pour un montant de 46,9 M€ en 2022 (36,9 M€ en 2021). Elles contribuent de fait à l’aide publique au développement.
 
@@ -2331,7 +2260,6 @@ Le MEAE s’appuie en outre sur les opérateurs suivants :
 - L’Institut français : principal opérateur en matière de politique culturelle extérieure de la France. L’Institut français est chargé de porter une ambition renouvelée pour notre diplomatie d’influence, de contribuer au rayonnement de la France à l’étranger dans un dialogue renforcé avec les cultures étrangères et dans une démarche d’écoute et de partenariat. Ses activités concourent à la promotion et à la diffusion de la création artistique et audiovisuelle française ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 - L’AEFE : opérateur public pivot en charge de la coordination du réseau des établissements d’enseignement français pour les communautés expatriées et locales dans le monde ;
 
@@ -2368,7 +2296,6 @@ La direction des Nations Unies, des organisations internationales, des droits de
 Au sein de cette direction, la sous-direction des droits de l’Homme et des affaires humanitaires (NUOI/H) veille à la bonne prise en compte des enjeux climatiques, environnementaux et de ceux liés au développement durable dans l’action humanitaire de la France et des organisations internationales.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 85 -->
 
 Celle des affaires économiques et budgétaires (NUOI/EB) procède au versement de contributions obligatoires à des organisations internationales chargées d’une mission de développement et veille au suivi de leur mise en œuvre. Les principales contributions pouvant être comptabilisées comme contribuant à la mise en œuvre de la politique transversale d’aide publique au développement sont celles allouées au Programme des Nations unies pour l’environnement, à l’Organisation de coopération et de développement économiques et au Comité international de la Croix Rouge, mesurées comme étant ciblées à hauteur de 100 % sur l’APD, puis celles allouées au budget ordinaire de l’ONU, à l’UNESCO et au budget de l’Organisation mondiale de la Santé, comptabilisées respectivement à hauteur de 18 %, 60 % et 76 %. Entrent également dans cette catégorie le financement de certaines opérations de maintien de la paix (OMP), comptabilisées à hauteur de 15 % au titre de l’APD, conformément aux directives de l’OCDE, et des contributions versées au titre de l’action européenne, au Conseil de l’Europe (40 % de la contribution comptabilisée). L’évolution des crédits consacrés à l’APD entre 2022 et 2023 résulte de plusieurs facteurs, dont notamment la sortie de la Russie du Conseil de l’Europe, qui a eu pour double conséquence une augmentation globale des contributions européennes, et l’augmentation de la part de ces contributions revenant à la France.
 
@@ -2399,7 +2326,6 @@ L’action de la direction de la coopération de sécurité et de défense (DCSD
 En outre, des fonds sont affectés à des formations et stages en France dans ces mêmes domaines au profit de stagiaires issus des pays prioritaires tels que définis par le Comité Interministériel de la Coopération Internationale et du Développement (CICID) de 2018. De même, dans ces domaines et au profit des pays prioritaires, la DCSD finance et met en œuvre l’envoi d’experts chargés de former, d’auditer, d’évaluer et de conseiller les structures des États partenaires.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -2432,7 +2358,6 @@ La mise en œuvre des crédits du programme 105 concourant à la politique en fa
 Le programme 303 contribue à la politique française en faveur du développement au titre de la prise en charge des demandeurs d’asile qui sollicitent la protection de la France. Le dossier de chaque demandeur d’asile est instruit par l’Office français de protection des réfugiés et apatrides (OFPRA) et, en cas de recours, par la Cour nationale du droit d’asile (CNDA).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 87 -->
 
 Durant toute la durée d’instruction de leur dossier, les demandeurs d’asile peuvent bénéficier d’une prise en charge sous la forme d’un hébergement (en centre d’accueil pour demandeurs d’asile ou en hébergement d’urgence pour demandeurs d’asile) et de l’allocation pour demandeur d’asile (ADA).
 
@@ -2471,7 +2396,6 @@ La loi confie à l’OFII les missions suivantes :
 - gérer le dispositif d’hébergement des demandeurs d’asile dans le cadre d’un schéma national d’accueil et d’une répartition des demandeurs sur l’ensemble du territoire.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Pour mettre en œuvre ces missions, l’OFII organise le dispositif de premier accueil des demandeurs d’asile, géré par des associations, dont la mission est de réaliser certaines tâches avant l’enregistrement de la demande d’asile par le guichet unique.
 
@@ -2502,7 +2426,6 @@ Ce programme retrace, au sein du compte d’affectation spéciale « Participat
 Dans le cadre des décisions prises au sein du G20, en réponse à la crise financière, il a été décidé en 2009 une revue du capital des banques multilatérales de développement (BMD) afin de leur permettre de mobiliser des ressources additionnelles. Cette revue a débouché au premier semestre 2010 sur plusieurs plans de recapitalisations dont les premières tranches ont été honorées en 2011[1]. Ainsi, comme indiqué dans le compte général de l’État de 2012, la France a contribué à la recapitalisation de la Banque internationale pour la reconstruction et le développement (BIRD), de la Banque asiatique de développement (BAsD), de la Banque africaine de développement (BAfD), de la Banque interaméricaine de développement (BID), ainsi qu’à celles de la Banque de développement des États d’Afrique centrale (BDEAC) et de la Banque ouest africaine de développement (BOAD). À cette occasion, le modèle économique de ces institutions a été revu.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 89 -->
 
 En 2015, la France a décidé de souscrire au capital de la Société interaméricaine d’investissement (SII) du groupe BID et en 2016, à celui de la Banque asiatique d’investissement dans les infrastructures (acronyme anglais AIIB).
 
@@ -2545,7 +2468,6 @@ Enfin, deux nouvelles opérations de capital sont prévues à compter de 2024 :
 Le montant comptabilisé en APD correspond à l’ensemble des crédits du programme. Hors augmentation de capital à l’AIIB dont la dernière échéance a été payée en 2019, toutes les autres contributions portées par le programme 731 relevant des BMD sont éligibles à l’APD à 100 %.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE D’AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -2592,7 +2514,6 @@ Les ETPT correspondent principalement :
 [^1]: [1] Avant 2011, les recapitalisations des BMD étaient financées à partir du programme 110 « Aide économique et financière au développement ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 91 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -2633,7 +2554,6 @@ Dans ce cadre, la gendarmerie nationale assure des missions :
 - d’accompagnement et d’appui des armées françaises : il s’agit d’une part de la gendarmerie prévôtale (au total 64 militaires dont 30 en missions de courte durée et 34 en mission permanente), présente dans 13 pays et qui assure la police judiciaire militaire là où les armées françaises sont pré positionnées. C’est aussi la participation à des missions de sécurité publique ou de maintien de l’ordre (voire de rétablissement de l’ordre) ou encore l’exécution de missions exigeant la mise en œuvre de technicités spécifiques : techniciens en identification criminelle, spécialistes des engins explosifs improvisés (« Improvised Explosive Device » - IED), groupes d’enquêtes sur les armes (« Weapons Investigation Teams » - WITs) ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 - de préservation des intérêts nationaux ou internationaux : il s’agit essentiellement d’assurer la protection d’une partie des emprises diplomatiques françaises à l’étranger et de certains diplomates particulièrement exposés (au total 303 militaires déployés en 2023 en permanence, avec un renfort de 109 personnels pour les sites les plus sensibles). En 2022, la gendarmerie a ainsi contribué à l’évacuation de l’ambassade de France en Ukraine et à sa réinstallation quelques mois plus tard dans le pays. Elle a assuré également, fin 2022, la protection de l’ambassade de France au Burkina-Faso par la projection d’un peloton de gendarmes mobiles et de personnels du GIGN, dans le cadre de troubles liés à un coup d’État. En 2023, elle a à nouveau contribué à l’évacuation de l’ambassade de France à Khartoum ;
 
@@ -2652,7 +2572,6 @@ En complément des militaires détachés temporairement de leurs unités, la gen
 Mission : Défense Responsable du programme : Alice RUFO, Directrice générale des relations internationales et de la stratégie
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 93 -->
 
 ##### PRÉSENTATION DU PROGRAMME CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2687,7 +2606,6 @@ Le programme 178 « Préparation et emploi des forces » contribue à la polit
 - le soutien médical apporté aux populations locales incluant les consultations et la cession ou l’utilisation de produits médicaux du service de santé des armées (SSA), hors et en opérations extérieures.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2730,7 +2648,6 @@ Par ailleurs, les cessions à titre gratuit de produits pharmaceutiques et dispo
 Pour 2024, un montant comparable à 2023 est prévu au titre de l’effort de soins consenti au titre de l’aide au développement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 95 -->
 
 #### PROGRAMME P124 – Conduite et soutien des politiques sanitaires et sociales
 
@@ -2767,7 +2684,6 @@ En 2022, les crédits de l’action 15 ont financé :
 - Pour 222 066 €, les contributions volontaires avec l’OCDE. Les actions financées portent notamment sur le Global Deal, mais également sur la résistance aux antimicrobiens dans les établissements de soins de longue durée.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 - Pour 45 000 €, les autres contributions volontaires, dont soutien à des projets « Ukraine » (réfugiées ukrainiennes en Pologne).
 
@@ -2810,7 +2726,6 @@ L’enseignement technique agricole, piloté par la direction générale de l’
 Au sein du service public national de l’éducation et de la formation, l’enseignement et la formation agricoles visent à accompagner les transitions : accompagner le cheminement de jeunes en devenir ; accompagner la transition dans les territoires et dans les secteurs professionnels, en particulier pour combiner production agricole, autour d’un enjeu d’autonomie et de souveraineté alimentaire, et préservation des ressources naturelles, dans le contexte d’un défi climatique majeur.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 97 -->
 
 L’originalité de l’enseignement technique agricole réside, outre la mission de formation initiale et continue, dans la mise en œuvre de quatre autres missions, inscrites dans la loi (Code rural et de la pêche maritime) : la contribution à l’insertion scolaire, sociale et professionnelle, la contribution à l’innovation et à l’expérimentation agricole et agroalimentaire, la participation à l’animation et au développement des territoires et la participation aux actions de coopération internationale.
 
@@ -2841,7 +2756,6 @@ Le pilotage de ces actions est assuré par la direction générale de l’enseig
 Le ministère des sports et des Jeux olympiques et paralympiques contribue à l’aide publique au développement par des actions de coopération menées dans le cadre de la Francophonie via la conférence des ministres de la jeunesse et des sports ayant le français en partage (CONFEJES, 43 États et gouvernements francophones). La CONFEJES est une organisation internationale multilatérale qui œuvre pour la promotion de la jeunesse, des sports et des loisirs au sein de l’espace francophone dont le siège est à Dakar. Sa mission est de mobiliser les pays, les ressources et les énergies dans une perspective de concertation afin de promouvoir la participation et l’insertion des jeunes au sein de la société.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Le programme « sport » de la CONFEJES concerne à la fois le développement du sport pour tous, et en particulier les personnes éloignées de la pratique sportive (femmes et jeunes filles, personnes handicapées…), la lutte contre le dopage, la formation des cadres et officiels sportifs ainsi que le développement du sport d’élite et de la promotion des sportifs de haut niveau via l’attribution de bourses à de jeunes espoirs, l’organisation de camps d’entraînement et des opérations de détection de jeunes talents en vue de leur participation aux grands événements sportifs.
 
@@ -2878,7 +2792,6 @@ Il contribue par ailleurs financièrement au programme « Jeunesse » de la CO
 - le soutien au Programme de promotion de l’entreprenariat des jeunes et de son nouveau dispositif d’accompagnement des jeunes entrepreneurs, sur le renforcement des capacités des Conseils nationaux de la Jeunesse ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 99 -->
 
 - la promotion du volontariat et du bénévolat des jeunes.
 
@@ -2915,7 +2828,6 @@ Les risques naturels, les risques technologiques, les risques miniers et les ris
 Le programme « Prévention des risques » élabore et met en œuvre notamment les politiques relatives à la connaissance, l’évaluation, la prévention et la réduction des risques industriels et des pollutions chimiques, biologiques, sonores, électromagnétiques, lumineuses, radioactives.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Une des spécificités de ce programme réside dans l’accroissement des exigences communautaires et la multiplicité des conventions internationales. Cette spécificité se traduit par la nécessité d’honorer des engagements, tant qualitatifs que quantitatifs, afin d’atteindre un niveau élevé de protection des populations, des biens et des milieux écologiques.
 
@@ -2946,7 +2858,6 @@ Le montant comptabilisé en aide publique au développement correspond au surplu
 Le 21 décembre 2019, un nouvel accord de coopération monétaire a été signé entre la France et les États membres de l’Union économique et monétaire ouest-africaine (UEMOA / UMOA). Cette réforme, qui préserve la parité fixe de la monnaie de l’UEMOA avec l’euro et la garantie de change illimitée apportée par la France, met fin à la centralisation des réserves de change de la Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) sur le compte d’opérations de la BCEAO. La loi n° 2021-108 du 3 février 2021 a autorisé l’approbation de l’accord de coopération par la France.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 101 -->
 
 #### PROGRAMME P365 – Renforcement des fonds propres de l'Agence française de développement
 
@@ -2979,7 +2890,6 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale «�
 Le responsable du programme est le directeur général du Trésor
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
@@ -3012,7 +2922,6 @@ L’action 149-21 a pour finalité, à travers diverses formes d’interventions
 La sous-action 149-21-04, plus orientée sur les « actions internationales », permet notamment de favoriser et de soutenir la présence des entreprises françaises à l’international, de promouvoir les spécificités de l’offre française en matière d’agriculture, d’alimentation et de forêt et de contribuer à l’évolution des normes et standards internationaux.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 103 DPT -->
 
 Outre la valorisation et la promotion des produits, le volet international de la politique économique agricole est fondé sur quatre axes principaux, définis dans la stratégie « Europe et International » du ministère de l’agriculture et de la souveraineté alimentaire (MASA), adoptée en 2018 :
 
@@ -3045,7 +2954,6 @@ La mise en œuvre de ce volet est assurée par le MASA.
 # Annexes
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ### Table de correspondance des objectifs du DPT et des objectifs des PAP
 
@@ -3065,7 +2973,6 @@ La mise en œuvre de ce volet est assurée par le MASA.
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 107 DPT -->
 
 ### Concept d’aide publique au développement
 
@@ -3094,7 +3001,6 @@ La liste des pays éligibles à l’APD est revue tous les trois ans par le CAD.
 La terminologie du CAD d’« apport de ressources » s’entend au sens d’un transfert, qui se matérialise par un versement monétaire, en expertise ou en nature. Les prêts, les dons et prises de participation publics et les prises de participation remplissant les critères énoncés ci-dessus sont comptabilisables en APD, contrairement, par exemple, aux garanties publiques. Il faut par ailleurs noter que certaines dépenses en faveur de ressortissants de pays éligibles à l’aide domiciliés dans le pays donneur, telles les dépenses d’écolage ou d’aide aux réfugiés, sont comptabilisables en APD.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### RÉFORME DES RÈGLES D’ÉLIGIBILITÉ ET DE COMPTABILISATION
 
@@ -3119,7 +3025,6 @@ Un consensus n’a pas été trouvé sur la comptabilisation en équivalent-don 
 Après la réforme décidée pour les prêts, une nouvelle méthodologie de comptabilisation des annulations de dette suivant une logique d’élément don a été adoptée en juillet 2020 après plusieurs années de négociations. Cette nouvelle méthodologie a été mise en œuvre à partir de la déclaration 2021 sur les de flux
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 109 DPT -->
 
 2020[2]. Selon les nouvelles règles, un traitement de dette (annulation ou rééchelonnement) est comptabilisé en APD au moment de la signature de l’accord. On observe deux cas de figure :
 
@@ -3150,7 +3055,6 @@ Les interventions de type projet constituent le plus grand ensemble de l’aide 
 [^2]: [2] Voir le texte de l’accord sur les annulations de dette.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Les montants notifiés au titre de l’assistance technique concernent le personnel expert du pays donateurs.
 
@@ -3163,7 +3067,6 @@ Les autres frais administratifs concernent les frais d’administration des prog
 Enfin, les autres dépenses dans le pays donneur concernent la sensibilisation au développement et les frais d’accueil des réfugiés et demandeurs d’asile. Depuis la déclaration de 2019, la distinction est faite sur la base d’estimations entre demandeurs d’asile finalement acceptés, déboutés ou réfugiés, toujours dans la limite de 12 mois.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 111 -->
 
 ### L’agence française de développement (AFD), ses instruments et ses moyens financiers
 
@@ -3198,7 +3101,6 @@ L’AFD met en œuvre ses projets et programmes à l’aide d’une gamme varié
 - elle contribue à mettre en œuvre les annulations additionnelles de dette bilatérales consenties par la France dans le cadre de l’initiative en faveur des Pays pauvres très endettés (PPTE), à travers les Contrats de désendettement et de développement (C2D) qui permettent aux pays éligibles d’affecter les ressources issues d’échéances annulées au financement de projets de développement, en cohérence avec les domaines prioritaires identifiés par leur stratégie nationale de lutte contre la pauvreté ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 - elle octroie également des garanties pour des financements accordés par des banques à des entreprises de pays en développement, ou pour des émissions obligataires d’établissements financiers ou d’États ;
 
@@ -3233,7 +3135,6 @@ b. la gestion du fonds de solidarité pour le développement (FSD) : une part d
 Les objectifs stratégiques des interventions de l’AFD sont définis dans son contrat d’objectifs et de moyens (COM) conclu avec l’État. Le COM 2020-2022 déclinait les grandes orientations de la politique d’aide publique au développement de la France redéfinies par le CICID du 8 février 2018, à savoir la stabilité internationale, le climat, l’éducation, l’égalité entre les femmes et les hommes et la santé. Le
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 113 -->
 
 CICID avait donné au Groupe AFD un mandat clair et des moyens budgétaires renforcés, et avait acté l’élargissement du Groupe pour accueillir Expertise France, opérateur français en charge de l’expertise technique internationale.
 
@@ -3306,12 +3207,10 @@ Le COM 2024-2026 est en cours de finalisation afin de refléter les conclusions 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Sur le FSD, seules sont comptabilisées les opérations impliquant une activité de l’AFD, non les simples versements à des organisations multilatérales transitant par l’AFD en tant que gestionnaire du FSD.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 115 -->
 
 ##### ACTIVITÉ OPÉRATIONNELLE DE L’AFD
 
@@ -3326,7 +3225,6 @@ S’agissant de la ventilation géographique des engagements de l’AFD (octrois
 (2) Liste des pays de la Zone franc : Bénin, Burkina Faso, Côte d’Ivoire, Guinée Bissau, Mali, Niger, Sénégal, Cameroun, République centrafricaine, Congo, Gabon, Guinée Équatoriale, Tchad, Togo, Comores.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 (3) Liste des pays grands émergents : Afrique du Sud, Chine, Inde, Indonésie, Turquie, Brésil, Mexique.
 
@@ -3347,7 +3245,6 @@ En dépit des vagues successives d’élargissement géographique du champ d’i
 ##### Le tableau suivant représente la répartition des autorisations d’engagements sectoriels par instrument de l’AFD dans les États Étrangers, en 2022 (en millions d’euros)
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 117 -->
 
 ### Effort d’aide publique au développement de l’État
 
@@ -3376,7 +3273,6 @@ Trois autres missions contribuent pour des montants élevés à l’effort d’A
 \1. la mission « Recherche et enseignement supérieur » pour environ 11 % de l’APD en 2022. Cette contribution s’explique essentiellement par des dépenses d’écolage, ainsi que de coopération technique au titre de la recherche consacrée au développement et au traitement de certaines maladies affectant particulièrement les pays en développement ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 \2. la mission « Action extérieure de l’État » pour environ 4 % de l’APD en 2022 (coopération technique et, dans une moindre mesure, contributions à des organismes internationaux et opérations de maintien de la paix, dont une faible part est comptabilisable en APD) ;
 
@@ -3425,7 +3321,6 @@ Les dotations en capital des banques de développement, qui interviennent à par
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 119 -->
 
 Les montants utilisés pour calculer l’effort d’APD correspondent à la somme des CP comptabilisables en APD de l’ensemble des programmes consacrés à la politique transversale.
 
@@ -3454,7 +3349,6 @@ Conformément au règlement européen établissant le NDICI, une évaluation à 
 L’effort de l’État en faveur de l’aide au développement ne se limite pas au budget général : le décaissement et le remboursement de prêts accordés aux conditions de l’APD a également un impact sur les statistiques d’APD de la France.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Dans le cadre de sa politique d’aide publique au développement, la France accorde des prêts concessionnels à des États étrangers et organisations internationales.
 
@@ -3483,7 +3377,6 @@ Les entreprises françaises susceptibles d’exécuter ces projets disposent de 
 Ces interventions répondent aux orientations de l’aide française, avec un accent mis tout particulièrement sur le développement durable et les Objectifs de développement durable (ODD), dans les secteurs des transports de masse, de l’énergie, de l’environnement et de la lutte contre le changement climatique, de l’alimentation en eau potable, de la gestion des déchets liquides et solides ou encore de la santé.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 121 -->
 
 Les services de la direction générale du Trésor ont proposé d’élargir l’octroi de ces prêts concessionnels, réservés aux pays de la catégorie PRITI (pays à revenu intermédiaire de tranche inférieure), aux pays appartenant à la catégorie PMA (pays moins avancés). En effet, les contraintes d’endettement commercial des PMA, conjuguées à la hausse des taux qui renchérit les prêts non concessionnels, limitent dès lors le soutien aux investissements dans les PMA. Afin de répondre aux besoins de financement de ces pays, il a été proposé d’y étendre les prêts concessionnels en adossant une enveloppe de dons à des prêts concessionnels aux conditions financières d’octroi actuelles. Une enveloppe de 50 M€ de subventions permettrait de produire approximativement 250 M€ de prêts concessionnels dans les PMA.
 
@@ -3520,7 +3413,6 @@ L’AFD finance les prêts concessionnels qu’elle octroie dans les États étr
 La ressource de marché seule permet de financer des prêts à conditions de marché. Les crédits de bonification permettent d’abaisser le taux de sortie du prêt, en réduisant sur toute la durée du prêt les échéances en intérêt dues par le bénéficiaire. La RCS procure un avantage financier à l’AFD qui est fonction de la différence entre son taux de refinancement sur les marchés et 0,25 % ; cet avantage peut être répercuté sur le bénéficiaire sous forme d’un « équivalent bonification » du taux d’intérêt.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Les prêts très concessionnels étaient précédemment adossés à la RCS. À la suite de son traitement en déficit maastrichtien, les nouveaux octrois de RCS sont figés et tous les prêts, qu’ils soient souverains ou non souverains, sont financés par des ressources de marché et sont éventuellement bonifiés par des crédits du programme 110.
 
@@ -3554,7 +3446,6 @@ L’AFD peut également mettre en œuvre des prêts à des organisations interna
 La France met en œuvre des traitements de dette en faveur des Pays à faible revenu (PFR) et des Pays à revenu intermédiaire (PRI). Dans la très grande majorité des cas, ces traitements sont négociés et décidés dans le cadre du Club de Paris, qui, est un groupe informel de 22 pays créanciers dont la présidence et le secrétariat sont assurés par la France, depuis sa création en 1956. Le club de Paris a pour but de remédier de manière ordonnée et transparente aux problèmes de surendettement des pays en développement grâce à une coordination approfondie entre les créanciers et les débiteurs, en relation étroite avec le Fonds monétaire international (FMI) et la Banque mondiale. Les termes des restructurations négociés en Club de
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 123 DPT -->
 
 Paris sont ensuite transcrits en accord bilatéraux entre chaque pays créancier du Club et le pays emprunteur, qui sont juridiquement contraignants (contrairement aux accords conclus en Club de Paris qui sont des engagements politiques), afin de permettre leur mise en œuvre.
 
@@ -3573,7 +3464,6 @@ Depuis 2003, les pays dont la dette n’est pas viable mais qui ne sont pas éli
 Dans le contexte de la crise de la Covid-19, les membres du G20 et du Club de Paris ont décidé conjointement, en avril 2020, de proposer à 73 PFR éligibles, une suspension de leur service de la dette pour les aider à faire face à d’éventuels problèmes de liquidité (court terme). Prolongée à deux reprises, en janvier et en avril 2021, l’Initiative de suspension du service de la dette (ISSD) a été mise en œuvre entre le 1 er mai 2020 et le 31 décembre 2021. Dans le prolongement de cette initiative temporaire, le «  Cadre commun pour les traitements de dette au-delà de l’ISSD » (dit « Cadre commun ») a été adopté par les membres du Club de Paris et du G20 en novembre 2020, afin de répondre aux problèmes de viabilité de la dette de ces pays. Le
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 Cadre commun vise à instaurer un modèle de restructuration des dettes élargi aux pays du G20 non membres du Club de Paris. À ce stade, quatre pays ont soumis une demande officielle pour bénéficier d’une restructuration au titre du Cadre commun : l’Éthiopie, le Ghana, le Tchad et la Zambie. Le Tchad a bénéficié du premier accord au titre du Cadre commun en octobre 2022. Les paramètres principaux d’un accord de restructuration pour la Zambie ont été agréés en juin 2023, permettant l’approbation par le FMI de la deuxième revue du programme en cours de mise en œuvre. L’enjeu est désormais d’accélérer la mise en œuvre du Cadre commun, pour traduire en accords de restructurations concrets les sollicitations des PFR en difficulté. Il va aussi consister, pour ces mêmes créanciers, à trouver un mode de coordination original pour les pays qui ne sont pas éligibles au Cadre commun, mais dont la situation requiert un traitement, à l’exemple du Sri Lanka actuellement.
 
@@ -3600,7 +3490,6 @@ En mars 2020, les pays créanciers du Club de Paris sont convenus avec les autor
 Lorsque le traitement conduit à des rééchelonnements (c’est-à-dire que les conditions de remboursement d’une créance sont modifiées en des termes plus favorables pour le débiteur — allongement de la maturité, introduction d’une période de grâce, éventuellement modification du taux d’intérêt etc.), l’État procède à un refinancement de tout ou partie de la créance concernée (à l’exception donc des créances BPI-AE issues de garanties). Un refinancement consiste à octroyer un nouveau prêt aux conditions conclues dans l’accord de restructuration. Ce nouveau prêt permet à l’État français de racheter (et ainsi d’éteindre) la créance qui était portée initialement par un opérateur, que ce soit l’AFD (prêts de développement), la Banque de France (prêt issus d’une précédente restructuration) et désormais BPI-AE (prêts du Trésor). La Banque de France est chargée de gérer ces créances pour le compte de l’État). Les prêts de refinancement sont décaissés depuis le programme 852 « Prêts à des États étrangers en vue de la consolidation de dettes envers la France » de la mission « Prêts à des États étrangers ».
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 125 DPT -->
 
 <!-- tableau id=p125-t142 pages=125 -->
 - **Titre** : Impact budgétaire des opérations de refinancement de dette inscrites dans le programme 852 (en M€)
@@ -3647,7 +3536,6 @@ En conclusion, un traitement de dette, comprenant une annulation et/ou un rééc
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### Encadré n° 3 : L’accord de traitement de la dette conclu avec le Suriname en 2022
 
@@ -3682,7 +3570,6 @@ Ces dernières années, les annulations bilatérales additionnelles ont concern�
 - en 2014, la Bolivie, le Cameroun, le Congo, la Côte d’Ivoire, la Guinée, le Honduras, le Liberia, le Malawi, la Mauritanie, le Mozambique, la Tanzanie, le Tchad et la République démocratique du Congo ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 127 DPT -->
 
 - en 2015, la Côte d’Ivoire, la Guinée, le Honduras, le Liberia, le Malawi, le Mozambique, les Seychelles, la Tanzanie, le Tchad et la République démocratique du Congo ;
 
@@ -3713,7 +3600,6 @@ L’article 64 de la loi de finances rectificative pour 1991 (modifiée par la L
 Depuis 2013, le relèvement de ces plafonds d’annulation en loi de finances est annuel, sur la base d’une évaluation des annulations prévues au cours de l’année et en préservant les marges de manœuvre nécessaires lors des négociations avec les pays débiteurs. L’article 139 de la loi de finances rectificative pour 2016 rehausse les plafonds des annulations multilatérales et bilatérales additionnelles pour atteindre respectivement 21 700 M€ et 4 750 M€ afin de comptabiliser les annulations réalisées courant 2016.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 L’utilisation de ces plafonds est retracée ci-dessous :
 
@@ -3757,7 +3643,6 @@ Les annulations multilatérales ont concerné :
 - en 2020, la Somalie.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 129 DPT -->
 
 ### Effort d’aide publique au développement des collectivités territoriales
 
@@ -3784,7 +3669,6 @@ L’APD des collectivités territoriales pour 2022 s’est élevée à 174 M€
 Le montant d’APD des collectivités territoriales figurant ci-dessus est constitué sur la base des réponses fournies à une déclaration en ligne menée par la délégation pour l’action extérieure des collectivités territoriales du ministère de l’Europe et des affaires étrangères (DAECT, au sein de la direction générale de la mondialisation). Une meilleure communication, la diffusion d’une plaquette d’information sur l’APD auprès des collectivités territoriales et la dématérialisation complète de la déclaration des données d’APD ont permis ces dernières années d’obtenir un aperçu plus fidèle des dépenses d’APD des collectivités.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 ### États et territoires éligibles à l’APD
 
@@ -3797,7 +3681,6 @@ Le montant d’APD des collectivités territoriales figurant ci-dessus est const
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 131 -->
 
 Paraguay
 
@@ -3933,7 +3816,6 @@ Source : DG Trésor, données 2022 en cours de validation par l’OCDE.
 [^1]: [1] Cette liste de pays prioritaires a été supprimée par le CICID de juillet 2023.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 <!-- tableau id=p132-t156 pages=132 -->
 - **Titre** : Répartition de l’APD par zones d’intervention et type de financement
@@ -3982,7 +3864,6 @@ Source : DG Trésor, données 2022 en cours de validation par l’OCDE.
 Pays Méditerranéens jusqu’en 2018 : Algérie, Cisjordanie et bande de Gaza, Égypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Turquie ; pays d’Afrique du nord et du proche et moyen orient à partir de 2018 : Algérie, Cisjordanie et bande de Gaza, Égypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Yémen, Irak.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 133 DPT -->
 
 <!-- tableau id=p133-t127 pages=133 -->
 | Pays fragiles : APD en équivalent-don en millions d’euros | 2019 | 2020 | 2021 | 2022* |
@@ -4019,7 +3900,6 @@ Pays du G5 Sahel : Burkina Faso, Mali, Mauritanie, Niger, Tchad.
 Source : SNPCs, DG Trésor et CAD2a (site de l’OCDE) ; les données 2022 sont en cours de validation par l’OCDE ; conformément aux directives de l’OCDE, si les prêts au secteur public sont désormais comptabilisés en équivalent-don depuis 2018, les instruments d’aide au secteur privé sont toujours comptabilisés en flux nets.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
 <!-- tableau id=p134-t157 pages=134 -->
 - **Titre** : Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
@@ -4074,7 +3954,6 @@ b : Méthode de calcul de l’aide multilatérale imputée par l’OCDE : calc
 Acronymes : Pays les moins avancés (PMA), Pays à faible revenu (PFR), Pays à revenu intermédiaire – tranche inférieure (PRITI), Pays à revenu intermédiaire – tranche supérieure (PRITS).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 135 DPT -->
 
 ### Glossaire des termes de l’aide publique au développement
 
@@ -4156,4 +4035,3 @@ Acronymes : Pays les moins avancés (PMA), Pays à faible revenu (PFR), Pays à
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 139 DPT -->

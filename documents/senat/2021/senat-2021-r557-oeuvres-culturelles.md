@@ -50,7 +50,6 @@ Voir les numéros :
 Sénat : 522, 523, 558 et 559 (2020-2021)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -85,7 +84,6 @@ Sénat : 522, 523, 558 et 559 (2020-2021)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
   - EXAMEN DES ARTICLES — p. 17
@@ -124,7 +122,6 @@ Sénat : 522, 523, 558 et 559 (2020-2021)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - • Article 19 bis (nouveau) Mise en œuvre transitoire des dispositions relatives à la lutte contre le piratage des contenus sportifs en direct — p. 94
@@ -141,7 +138,6 @@ Sénat : 522, 523, 558 et 559 (2020-2021)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -164,7 +160,6 @@ Son examen la semaine du 2 mars 2020 par la commission des affaires culturelles 
 Le Sénat n’a donc pas pu débattre de ce projet de loi ambitieux et global. S’il est donc impossible de se prononcer sur l’accueil que la Haute Assemblée lui aurait réservé, force est de reconnaître que ce projet de loi proposait une réforme de grande ampleur de la loi fondatrice du 30 septembre 1986 relative à la liberté de communication, allant de la lutte contre le piratage à la réforme tant attendue de l’audiovisuel public en passant par la transposition de directives européennes essentielles sur les droits d’auteur et sur les médias. L’examen de ce texte aurait été l’occasion, dans les deux assemblées, de mener enfin le grand débat sur l’avenir de l’audiovisuel et de la création à l’heure du numérique.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Le projet de loi relatif à la régulation et à la protection de l’accès aux œuvres culturelles à l’ère numérique ne constitue qu’une version amoindrie de cette grande ambition. Examiné dans un délai contraint, inscrit péniblement à l’ordre du jour, il ne propose plus la vision cohérente du projet de loi « Riester ».
 
@@ -187,7 +182,6 @@ Ce faisant, ce sont des dispositions structurantes sur l’évolution de notre �
 [^2]: 2 https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042722588.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Dans ce contexte, les discussions se sont déplacées « en coulisse », et les acteurs sont aujourd’hui placés dans une situation de blocage qui résulte largement de l’absence de possibilité pour eux d’exposer publiquement leurs positions.
 
@@ -210,7 +204,6 @@ Le cœur du projet de loi est constitué par le rapprochement entre le Conseil s
 La commission approuve pleinement cette orientation, qu’elle a déjà plusieurs fois appelée de ses vœux. Il est nécessaire de constituer un grand régulateur des contenus, quel que soit le canal de diffusion, et le nouvel organisme est doté de toutes les compétences nécessaires.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 La commission attire cependant l’attention sur la nécessité de doter l’Arcom de moyens à la hauteur des ambitions. Le régulateur sera en effet en relations régulières avec des acteurs économiques internationaux à la surface financière considérable, et il doit être à même de demeurer un interlocuteur technique et juridique crédible. Dès lors, la commission invite le Gouvernement et les instances de la future Arcom à planifier dès à présent une montée en puissance budgétaire adaptée.
 
@@ -235,7 +228,6 @@ L’article 3 relatif à la lutte contre le piratage des retransmissions sportiv
 Un tel mécanisme ne pourra fonctionner que si l’ensemble des acteurs créent ensemble les conditions permettant d’identifier et d’échanger des informations pertinentes pour agir. Par ailleurs, le Conseil d’État a veillé d’une part à préserver un principe de proportionnalité dans la définition de ce mécanisme innovant et d’autre part à s’assurer du respect des principes du droit et notamment du respect d’un débat contradictoire, à chaque étape du processus.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 ## 3. Une nouveauté : la protection de l’accès du public aux œuvres audiovisuelles et cinématographiques (article 17)
 
@@ -254,7 +246,6 @@ In fine, cette mesure s’analyse comme une étape dans la protection de notre p
 Les articles 12, 13 et 16 du projet de loi permettent d’assurer une meilleure effectivité des obligations de production dans les œuvres audiovisuelles et cinématographiques. Ces obligations sont essentielles, notamment avec la transposition de la directive « SMA », qui permet de fixer le cadre d’investissement des grandes plateformes en ligne. Or, la règle de la mise en demeure préalable pourrait conduire à ne disposer d’outils juridiques adaptés qu’une année sur deux. Dès lors, ces articles, qui ont bénéficié d’une réécriture partielle du Conseil d’État, permettent de concilier les règles propres à un procès équitable avec l’exigence de crédibilité de la sanction.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## II. LE RÔLE DU SÉNAT : DONNER DE L’AMBITION AU PROJET DE
 
@@ -283,7 +274,6 @@ Concrètement, lorsque le comportement délictueux répété de l’internaute n
 Sur une proposition de Michel Laugier, la commission a cherché à donner plus de latitude à l’Arcom dans la liste des intermédiaires techniques qu’elle pourrait solliciter pour participer au blocage des « sites miroir »
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 (COM-35). L’Arcom pourrait s’adresser à l’ensemble des intermédiaires identifiés par la décision judiciaire, elle-même basée sur le travail des ayants droit.
 
@@ -304,7 +294,6 @@ B. ASSURER L’EFFECTIVITÉ DES DROITS D’AUTEUR ET DES DROITS VOISINS
 [^1]: 1 L’article unique du projet de loi organique vise à substituer le président de l’Arcom au président du CSA dans l’annexe de la loi organique n° 2010-837 du 23 juillet 2010 relative à l’application du cinquième alinéa de l’article 13 de la Constitution.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## 2. Faire enfin respecter les droits voisins des éditeurs et des agences de presse
 
@@ -325,7 +314,6 @@ Les programmes seraient exclusivement consacrés à la jeunesse de 6 heures à 2
 La commission a souhaité simplifier la réglementation relative à la production en supprimant dans l’article 71-1 de la loi de 1986 les restrictions imposées aux chaînes en matière de mandats de commercialisation et de parts de coproduction (COM-84). Sans remettre nullement en cause le rôle et la qualité des producteurs indépendants, il s’agit de rétablir un équilibre avec les grandes plateformes américaines qui obtiennent systématiquement des « droits monde » pour les programmes qu’ils financent et qui n’hésitent pas, par ailleurs, à racheter les droits des programmes financés et diffusés par les chaînes historiques françaises avec pour conséquence de limiter drastiquement leur développement numérique.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Cette simplification législative doit permettre de redonner de la souplesse à la négociation professionnelle qui aurait ainsi la charge de déterminer les modalités d’investissement des éditeurs dans les œuvres déclarées au titre de la production indépendante, en concertation avec les acteurs concernés (éditeurs, producteurs et distributeurs) en tenant compte de la spécificité de chacun des genres de la production.
 
@@ -342,7 +330,6 @@ La commission a adopté plusieurs amendements ayant pour objectif commun de pré
 Par ailleurs, afin de tenir compte de la montée en puissance de la distribution des chaînes sur les boxes, la commission a souhaité établir un principe général d’accès aux données d’usage des éditeurs sur leurs programmes consommés sur les boxes internet des opérateurs ou depuis des plateformes numériques tierces (COM-73).
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Concernant plus particulièrement le service public, la commission a souhaité veiller à ce que les programmes locaux de France 3 soient directement accessibles sur les boxes des opérateurs (COM-76) et que les opérateurs de télécommunication respectent davantage l’intégrité du signal du groupe public (COM-77).
 
@@ -355,7 +342,6 @@ Elle a également souhaité préciser une disposition ajoutée en 2016 à l’ar
 La commission a par ailleurs décidé (COM-75) de faire passer de 150 millions à 160 millions le plafond de concentration pour la radio analogique et, à l’initiative de Céline Boulay-Espéronnier (COM-42 rect. bis), elle a porté de 12 millions à 30 millions le seuil de couverture d’un réseau de chaînes locales.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -384,7 +370,6 @@ En termes légistiques, le choix a été fait de conserver les dispositions conc
 L’article 1er procède pour opérer la fusion à la modification et à la renumérotation de 22 articles au sein du titre III « Prévention, procédures et sanctions » du livre III « Dispositions générales relatives au droit d’auteur, aux droits voisins et droits des producteurs de bases de données » du CPI.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Le tableau suivant permet d’établir une correspondance entre la numérotation actuelle et la numérotation proposée et de visualiser la structure envisagée pour la section 3 du code précité.
 
@@ -438,7 +423,6 @@ de l’offre légale et d’observation de l’utilisation licite et illicite d�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Sous-section 4 (sans changement) : Mission de régulation et de veille dans le domaine des mesures techniques de protection et d’identification des œuvres et
 
@@ -481,7 +465,6 @@ Cependant, la nouvelle rédaction présente deux divergences essentielles :
 Alors qu’elle occupe dans l’actuel article L. 331-13 le 2°, derrière l’encouragement et le développement de l’offre légale, la mission de protection des œuvres se trouverait placée en première position (1°). Cette interversion marque symboliquement le primat d’une réorientation des priorités du nouvel établissement vers une protection renforcée des droits d’auteurs, dans un contexte où la Hadopi est parfois décriée pour son manque d’efficacité due au primat des mesures pédagogiques.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Le champ d’intervention serait par ailleurs étendu et précisé. Il couvrirait dorénavant les droits sportifs, suivant une procédure définie par l’article 3 du présent projet de loi pour l’article L. 333-10 du code du sport. Ces mêmes droits seraient également inclus au 2° au titre de la mission d’encouragement.
 
@@ -506,12 +489,10 @@ Ainsi, en 2019, 619 687 premières recommandations ont été adressées, 208 104
 [^1]: 1 Par exemple avec la loi du 22 décembre 2018 relative à la lutte contre la manipulation de l’information. 2 Elle est ici décrite avec précision : https://www.hadopi.fr/organisation/reponse-graduee
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Source : Hadopi
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Ces dernières années, les saisines au titre de la réponse graduée ont connu une forte baisse, passant de plus de 20 millions en 2016 à 8 millions en 2019.
 
@@ -538,7 +519,6 @@ En dehors de ce changement, la procédure en elle-même ne connaitrait que des �
 [^1]: 1 https://hadopi.fr/sites/default/files/sites/default/files/ckeditor_files/ Hadopi_REPONSE%20GRADUEE_N9.pdf
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 (L. 331-18). Les faits devraient remonter à six mois maximum, délai porté à 12 mois dans le cas d’une saisine du Procureur de la République ;
 
@@ -561,7 +541,6 @@ Il serait confié à l’Arcom avec l’article L. 331-30 une mission générale
 [^1]: 1 Ce qui reprend une recommandation du rapport de la commission de la culture du Sénat consacré à la Hadopi (« La Hadopi, totem et tabou », par Loic Hervé et Corinne Bouchoux, déposé le 8 juillet 2015) https://www.senat.fr/rap/r14-600/r14-600.html
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 ## 5. Des dispositions peu utiles supprimées
 
@@ -592,7 +571,6 @@ Ensuite, dans le cas de la réponse graduée (II de l’article L. 331-21), les 
 Enfin, (III de l’article L. 331-14), dans le cas de l’établissement de la « liste noire » de sites massivement contrefaisants tels que définis au nouvel article L. 331-24 du code précité (voir infra), les agents bénéficieraient de pouvoirs d’enquête et d’investigations supplémentaires. Sans être tenus pénalement responsables, les agents pourraient adopter des comportements par nature « délictueux », afin de prouver le non-respect des droits d’auteur par le site. En particulier, ils ont la capacité d’user de pseudonymes, de reproduire des œuvres protégées ou encore d’acquérir et d’étudier les logiciels utilisés pour mettre en œuvre la contrefaçon. D’une certaine manière, ces agents ont donc la faculté d’agir de manière « illégale » en se faisant passer pour de simples usagers, afin d’apporter la preuve du comportement illicite des services en ligne.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Ces pouvoirs sont identiques à celles accordées aux agents de l’Autorité de régulation des jeux en ligne (Arjel) par l’article 59 de la loi n° 2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne. La commission, à l’initiative de Elsa Schalck, a également doté les agents de l’Autorité Française de lutte contre le dopage (AFLD) de telles prérogatives à l’occasion de l’examen du projet de loi habilitant le Gouvernement à prendre les mesures relevant du domaine de la loi nécessaires pour assurer la conformité du droit interne aux principes du code mondial antidopage et renforcer l’efficacité de la lutte contre le dopage1.
 
@@ -615,7 +593,6 @@ Elle laisse aux parties prenantes la capacité d’établir une liste de sites i
 [^1]: 1 http://www.senat.fr/rap/l20-334/l20-334.html
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 ## permet aux différents acteurs de la publicité en ligne, sur une base volontaire, de dénouer les éventuels liens commerciaux avec ces sites.
 
@@ -642,7 +619,6 @@ Elle repose sur l’interaction entre :
 - le rapporteur indépendant nommé par le vice-président du Conseil d’État en application de l’article 42-7 de la loi du 30 septembre 1986 pour une durée de quatre ans. Ce rapporteur, distinct du collège, a été institué afin de garantir l’impartialité ;
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 - le collège de l’Autorité ;
 
@@ -663,7 +639,6 @@ Cinquième étape, l’Autorité délibère. Les sites inscrits sur la liste ne 
 Sixième étape, le site peut demander à être retiré de la liste, mais doit pour ce faire apporter la preuve de son respect des droits d’auteur et des droits voisins. La procédure est identique à celle permettant le premier examen, avec notamment une audience publique.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Les conséquences de l’inscription sur la liste noire sont doubles.
 
@@ -688,7 +663,6 @@ Aucune autre sanction n’est cependant prévue – il semble en effet juridique
 Un décret en Conseil d’État devra préciser les conditions d’application de ces dispositions.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ## 2. La lutte contre les sites « miroirs » (article L. 331-26), ou « sites de contournement »
 
@@ -713,7 +687,6 @@ Le point de départ de la procédure prévue au nouvel article L 331-26 est une 
 Si l’interdiction d’accès est mise en œuvre, un site miroir peut très rapidement être mis en ligne. La définition en serait « tout service de communication au public en ligne reprenant en totalité ou de manière substantielle le contenu du service visé par ladite décision ».
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 La lutte contre les « sites miroirs » ne se limite pas à la violation des droits d’auteur, mais s’étend également aux contenus dits « haineux ». L’article 19 du projet de loi confortant le respect des principes de la République, comporte ainsi un dispositif proche, qui insère un nouvel article 6-4 à la loi 21 juin 2004 pour la confiance dans l’économie numérique, avec une formulation différente.
 
@@ -730,7 +703,6 @@ Il s’agit cependant d’une simple sollicitation, qui n’est assortie d’auc
 D’une part, dans une logique de « droit souple », l’Arcom va chercher à faire entrer en relation préalablement à toute procédure avec les ayants droit et les fournisseurs d’accès afin de leur faire adopter un « accord type » prévoyant des mesures d’informations réciproques, par exemple, la communication des décisions judiciaires portant sur tel ou tel contenu. L’accord doit permettre « d’engager » (là encore, sans possibilité de sanction) les fournisseurs d’accès à bloquer ou déréférencer les sites incriminés. Le bénéfice attendu de ces accords est la réactivité, mais il repose entièrement sur la « bonne volonté » des entreprises.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 D’autre part, et si les précédentes étapes n’ont pas permis le blocage du site, l’autorité judiciaire est saisie par les ayants droit pour ordonner toute mesure destinée à faire cesser l’accès au contenu. On retrouve la fonction du juge judiciaire, seul à même de limiter en dernier ressort la liberté d’expression que constitue un site internet.
 
@@ -757,7 +729,6 @@ D’autre part, les deux nouvelles procédures introduites par le présent artic
 Cette succession repose cependant sur la coopération volontaire des prestataires des sites contrefaisants, qu’il n’est pas prévu de sanctionner.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 ### II. – La position de la commission : plus de clarté et d’efficacité pour l’Arcom
 
@@ -792,7 +763,6 @@ Ensuite, la commission a voulu assurer les pouvoirs de l’Arcom.
 Elle a donc étendu les pouvoirs des agents habilités et assermentés à la mission de lutte contre les « sites miroirs » (COM-64), et a étendu la mission d’encouragement et de développement de l’offre légale aux droits d’exploitation des manifestations sportives (COM-65).
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 À l’initiative de Michel Laugier, la commission a offert plus de latitude à l’Arcom dans la liste des intermédiaires techniques qu’elle pourrait solliciter pour participer au blocage des « sites miroirs » (COM-35). L’Arcom pourrait s’adresser à l’ensemble des intermédiaires identifiés par la décision judiciaire, elle-même basée sur le travail des ayants droit.
 
@@ -811,7 +781,6 @@ Concrètement, lorsque le comportement délictueux répété de l’internaute n
 [^1]: 1 https://www.hadopi.fr/actualites/la-faisabilite-juridique-des-differentes-possibilites-devolution-de-la-reponse-graduee
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Cette mesure, très attendue par les ayants droit, présente trois avantages :
 
@@ -838,7 +807,6 @@ Cet article additionnel, adopté à l’initiative de Sylvie Robert (COM-31), vi
 Adopté à l’unanimité à l’initiative de notre ancien collègue Jean-Pierre Leleux, l’article 30 de la loi du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP) a mis en place un système de gestion collective obligatoire destiné à assurer une rémunération par les services de référencement pour les œuvres graphiques (photographies, images..) qu’ils rendent accessibles à tous.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Cependant, les décrets d’application ne sont jamais parus. Le ministère de la culture avait souligné en 2016 trois points d’attention.
 
@@ -861,7 +829,6 @@ L’amendement portant article additionnel après l’article 2 adopté par la c
 [^1]: 1 Le commentaire de la rapporteure Laure Darcos pour l’article 16 du projet de loi initial présente une analyse complète de ce dispositif : https://www.senat.fr/rap/l20-051/l20-0516.html#toc87 2 https://www.culture.gouv.fr/Sites-thematiques/Propriete-litteraire-et-artistique/Conseil-superieur-de-la-propriete-litteraire-et-artistique/Travaux/Missions/Mission-du-CSPLA-sur-les-services-automatises-de-referencement-d-images-sur-internet
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Il propose une solution susceptible de débloquer une situation figée depuis 2016 au détriment des créateurs.
 
@@ -888,7 +855,6 @@ Dès lors, l’équilibre économique même du podcast est fragilisé, comme le 
 [^1]: 1 Arrêt More Entertainment du 26 mars 2015. 2 Arrêt « Svensson » du 13 février 2014. 3 Rapport du 19 novembre 2020 : « L’écosystème de l’audio à la demande ("podcasts") : enjeux de souveraineté, de régulation et de soutien à la création audionumérique » https://www.culture.gouv.fr/Espace-documentation/Rapports/L-ecosysteme-de-l-audio-a-la-demande-podcasts-enjeux-de-souverainete-de-regulation-et-de-soutien-a-la-creation-audionumerique
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Le présent article propose donc d’étendre la protection prévue à l’article L. 216-1 du CPI à toute mise à disposition du public en ligne. Ainsi, les sites d’agrégation devraient obtenir une autorisation de la société de production avant de rendre les œuvres disponibles sur leur site. Par ailleurs, cette protection couvre également la reprise sur internet d’une émission en direct, par exemple dans le domaine sportif.
 
@@ -915,7 +881,6 @@ La France est ainsi devenue le premier État de l’Union européenne à transpo
 [^1]: 1 http://www.senat.fr/dossier-legislatif/ppl17-705.html
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ### II. – ... et destinée à armer les éditeurs et les agences de presse face aux géants du numérique
 
@@ -938,7 +903,6 @@ Au-delà de cette question de principe, le premier message adressé par Google �
 L’attitude de Google a finalement évolué, face à une double pression.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 ## La plainte devant l’Autorité de la concurrence
 
@@ -963,7 +927,6 @@ Le cas de l’Australie, actuellement engagée dans des négociations tendues av
 [^1]: 1 La présidente de l’Autorité de la concurrence, Isabelle de Silva, s’est exprimée sur ce point lors de son audition devant la commission le 7 avril 2021 : http://www.senat.fr/compte-rendu-commissions/20210405/cult.html#toc5
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 De même, le nouveau président américain Joe Biden se montre offensif sur la responsabilité des plateformes, avec la nomination de la juriste Lina Khan, connue pour son hostilité aux monopoles des géants de la Tech, à l’autorité américaine de la concurrence (FTC). Il a de plus lancé l’idée d’un débat plus large sur le cadre législatif applicable aux GAFA, sans plus de précisions pour l’instant.
 
@@ -988,7 +951,6 @@ L’amendement portant article additionnel adopté par la commission à l’init
 [^1]: 1 https://www.senat.fr/compte-rendu-commissions/20210412/cult.html#toc6
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Sur la base de cette ordonnance, les sites non identifiés à la date du jugement mais retransmettant la compétition pourront également être bloqués. Pour ce faire, les titulaires de droits devront transmettre à l’Hadopi - puis à l’Arcom à l’issue de la fusion entre la Hadopi et le CSA - tous renseignements utiles à la caractérisation des sites pirates, à charge ensuite pour la Haute Autorité de vérifier le bien-fondé de ces demandes puis de transmettre, le cas échéant, les données d’identification des sites concernés aux défendeurs à l’instance.
 
@@ -1009,7 +971,6 @@ Comme le précisait alors Mathieu Moreuil, directeur des affaires européennes d
 [^1]: 1 http://www.senat.fr/compte-rendu-commissions/20190121/cult.html
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 B. L’INSUFFISANCE D’UNE DÉMARCHE FONDÉE SUR LA NÉGOCIATION D’UN ACCORD PROFESSIONNEL
 
@@ -1026,7 +987,6 @@ Le dispositif juridique retenu vise à permettre à un juge d’enjoindre un int
 [^1]: 1 http://www.senat.fr/dossier-legislatif/ppl15-826.html
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Le présent article tient compte des avancées intervenues lors du débat à l’Assemblée nationale en mars 2020 à l’occasion de l’examen en première lecture par la commission des affaires culturelles de l’article 23 du projet de loi relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère numérique. Le texte du projet de loi prévoyait alors un mécanisme judiciaire en deux temps qui obligeait à saisir le juge une seconde fois afin qu’il prononce une injonction de blocage ou de déréférencement à l’encontre de l’ensemble des sites contrefaisants, qu’ils soient ou non identifiés à la date de cette injonction. Ce dispositif a été profondément remanié par la commission des affaires culturelles de l’Assemblée nationale et le présent article 3 tient compte de cette évolution en consacrant une phase judiciaire unique.
 
@@ -1041,7 +1001,6 @@ Le dernier alinéa du paragraphe II prévoit que le juge peut ordonner toute mes
 L’étude d’impact jointe au projet de loi précise à juste titre qu’il ne saurait y avoir de doutes quant au caractère ou non licite des diffusions sportives : « soit une diffusion d’un événement sportif est effectuée par un diffuseur autorisé et elle est alors licite ; soit une diffusion d’un événement sportif n’est pas effectuée par un diffuseur autorisé et elle est alors illicite.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 L’intervention du juge pour trancher cette question n’est donc pas jugée nécessaire au-delà de l’ordonnance initiale »1.
 
@@ -1060,7 +1019,6 @@ Les pouvoirs importants accordés aux agents de l’Arcom font l’objet d’un 
 [^1]: 1 Projet de loi n° 523 (2020-2021), p. 117.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 B. LES MODIFICATIONS APPORTÉES PAR LA COMMISSION POUR ASSURER L’EFFECTIVITÉ DU DISPOSITIF
 
@@ -1077,7 +1035,6 @@ Une autre modification adoptée par la commission à l’initiative de Michel Sa
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Article 4
 
@@ -1105,7 +1062,6 @@ Cet article détermine la composition et les modalités de désignation des memb
 Le projet de loi organique relatif à la protection de l’accès du public aux œuvres culturelles à l’ère numérique complète cet article 5 en prévoyant que la nomination du président de l’Arcom s’effectue conformément aux dispositions du cinquième alinéa de l’article 13 de la Constitution.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 <!-- tableau id=p047-t057 pages=47 -->
 |  |
@@ -1130,7 +1086,6 @@ Le mandat des sept membres du CSA est de six ans non renouvelables et n’est pa
 [^1]: 1 https://www.legifrance.gouv.fr/loda/id/JORFTEXT000022511151/ 2 « Le Président de la République ne peut procéder à une nomination lorsque l’addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions ».
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Les membres du conseil ne peuvent être nommés au-delà de l’âge de soixante-cinq ans. Lors de la désignation d’un nouveau membre appelé à remplacer un membre dont le mandat a pris fin avant le terme normal, le nouveau membre est de même sexe que celui qu’il remplace. Dans le cas où le mandat de ce membre peut être renouvelé, le président de l’autre assemblée désigne un membre de l’autre sexe.
 
@@ -1151,7 +1106,6 @@ Le présent projet de loi s’avère moins ambitieux concernant « l’inter-ré
 ## Le rapprochement institutionnel à travers des nominations croisées constituait pourtant déjà un compromis par rapport à des solutions plus radicales comme la fusion des collèges ou des services du
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 ## CSA et de l’Arcep. La solution proposée aujourd’hui des « coopérations renforcées » constitue donc un minimum minimorum qui illustre un recul dans les ambitions du projet de loi.
 
@@ -1177,7 +1131,6 @@ Le collège de l’Arcom comprendrait ainsi un membre en activité du Conseil d�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 <!-- tableau id=p050-t099 pages=50 -->
 | Membres nommés par les Présidents des assemblées parlementaires | 3 membres désignés par le Président de l’Assemblée nationale et 3 membres désignés par le Président du Sénat. | 2 membres désignés par le Président de l’Assemblée nationale et 2 membres désignés par le Président du Sénat. | 2 membres désignés par le Président de l’Assemblée nationale et 2 membres désignés par le Président du Sénat. |
@@ -1191,7 +1144,6 @@ Dans son avis du 22 mars 2021 précité, le CSA « s’interroge sur la nécessi
 Le CSA considère ensuite que la loi du 30 septembre 1986 fait déjà obligation aux autorités de nomination de désigner des personnalités en raison de « de leurs compétences en matière économique, juridique ou technique ou de leur expérience professionnelle dans le domaine de la communication, notamment dans le secteur audiovisuel ou des communications électroniques ». Il estime que « cette rédaction autorise déjà la désignation par les autorités de nomination de membres des hautes juridictions au sein du collège ». Le CSA rappelle que le collège comprend déjà « aujourd’hui un membre issu du Conseil d’État et l’institution étant présidée par un magistrat de la Cour des comptes ».
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Dans son avis1 du 1er avril 2021, le Conseil d’État indique que « compte tenu de la nature de cette mission, ni la séparation prévue par le projet de loi, ni la désignation par la loi d’un membre de la Cour de cassation ou d’un membre du Conseil d’État pour l’exercer, ne résultent d’une exigence constitutionnelle. Aussi le législateur dispose-t-il d’une marge de choix dans l’organisation du transfert de la mission au sein de l’Arcom. » Il estime « préférable, pour assurer le plein exercice par l’Arcom de ses nouvelles compétences en matière de protection de la propriété intellectuelle comme l’unité de sa doctrine en la matière, de laisser au régulateur la liberté de confier l’exercice de la réponse graduée à un ou plusieurs membres de son collège. »
 
@@ -1206,7 +1158,6 @@ Les nouvelles modalités de nomination prévues par le projet de loi ne sont pas
 [^1]: 1 http://www.senat.fr/leg/pjl20-523-avis-ce.pdf
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Cette période de quatre années sans nomination apparaît de nature à distendre les liens entre le Parlement et le régulateur des médias alors même que le rôle de l’institution a été renforcé au cours des dernières années pour défendre le respect du pluralisme et des principes républicains. Or, comme le rappelle le troisième alinéa de cet article, les membres désignés par le Parlement bénéficient d’une légitimité particulière puisqu’ils « sont désignés après avis conforme de la commission permanente chargée des affaires culturelles statuant à bulletins secret à la majorité des trois cinquièmes des suffrages exprimés ». Le rapporteur estime donc que la réduction du nombre de membres du collège désigné par le Parlement a pour conséquence mécanique d’amoindrir la légitimité démocratique de l’Arcom.
 
@@ -1231,7 +1182,6 @@ A. DES MODALITÉS DE NOMINATION DES MEMBRES DU COLLÈGE DU CSA QUI FAISAIENT CON
 Les modalités de nomination des membres du collège du CSA font aujourd’hui l’objet d’un certain consensus. Elles permettent, en effet, de faire émerger des profils qui dépassent les clivages politiques. Si la nomination du président du CSA se fait à l’initiative du Président de la République, cette dernière doit être avalisée par un vote des commissions parlementaires compétentes qui peuvent s’y opposer à la majorité des 3/5èmes conformément aux dispositions du cinquième alinéa de l’article 13 de la Constitution.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Les nominations des six autres membres du collège du CSA sont également soumises à des garanties fortes puisqu’elles doivent rassembler les 3/5èmes des suffrages exprimés dans l’une ou l’autre des commissions chargées des affaires culturelles.
 
@@ -1252,7 +1202,6 @@ Par ailleurs, la commission a également adopté un amendement proposé par Alex
 Le cinquième alinéa de l’article 5 prévoit, en particulier, qu’à l’expiration de leur mandat les membres du CSA continuent de percevoir leur traitement pendant une durée maximale d’un an. Toutefois si les intéressés reprennent une activité rémunérée, perçoivent une retraite ou, pour les fonctionnaires ou les magistrats, sont réintégrés, le versement de ce traitement cesse. Il cesse également sur décision du conseil statuant à la majorité de ses membres après que les intéressés ont été mis à même de présenter leurs observations si ceux-ci manquent aux obligations prévues au deuxième alinéa de l’article 5 qui liste les incompatibilités professionnelles.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 La dernière phrase de l’alinéa prévoit que le versement du traitement cesse également partiellement ou totalement, dans les mêmes conditions que celles exposées ci-dessus, en cas de manquement aux obligations résultant du même cinquième alinéa. L’article 6 du projet de loi vient remplacer cette dernière référence au « cinquième alinéa » par une référence au dernier alinéa de l’article 9 de la loi n°2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des autorités publiques indépendantes.
 
@@ -1271,7 +1220,6 @@ Le dernier alinéa de cet article 9 de la loi du 20 janvier 2017 définie de man
 Actuellement, le principe du rapport annuel de la Hadopi est fixé à l’article L. 331-14 du CPI, qui indique simplement qu’y figure un compte rendu « du respect de leurs obligations et engagements par les professionnels des différents secteurs concernés ». Les rapports d’activité de la Haute Autorité sont en réalité d’une grande richesse et présentent un état des lieux clair et pédagogique de la politique de lutte contre le piratage.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 L’article 1er du présent projet de loi abrogeant l’article L. 331-14 du CPI, le présent article vise à compléter les éléments constitutifs de l’actuel rapport annuel du CSA figurant à l’article 18 de la loi du 30 septembre 1986.
 
@@ -1298,7 +1246,6 @@ La commission a adopté cet article ainsi modifié.
 [^1]: 1 Voir commentaire de l’article 1er du présent projet de loi.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Article 8
 
@@ -1319,7 +1266,6 @@ B. UN ÉLARGISSEMENT DE LA MISSION DE CONCILIATION
 Le second apport de l’article 8 prévu au quatrième alinéa concerne l’élargissement de la mission de conciliation devant l’Arcom aux éditeurs de services, aux distributeurs de services, aux opérateurs de réseau satellitaires, aux opérateurs de plateformes en ligne, aux prestataires techniques auxquels ces personnes recourent, aux personnes mentionnées à l’article 95 de la loi du 30 septembre 1986, aux auteurs, aux producteurs, aux distributeurs de programmes audiovisuels ou aux organisations professionnelles qui les représentent. Cet élargissement de la procédure de conciliation devant l’Arcom est conforme à la priorité que souhaite donner le régulateur depuis plusieurs années à des formes de droit souple non contentieuse pour résoudre les litiges entre les parties.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 <!-- tableau id=p057-t057 pages=57 -->
 |  |
@@ -1342,7 +1288,6 @@ La commission a adopté cet article ainsi modifié.
 [^1]: 1 http://www.senat.fr/compte-rendu-commissions/20201214/culture.html
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Article 8 bis (nouveau)
 
@@ -1365,7 +1310,6 @@ Force est de constater aujourd’hui que l’accès à ces données est cependan
 Le présent article additionnel vise donc à créer un cadre juridique permettant aux éditeurs d’accéder aux données d’usage de leurs programmes.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 ### II. – Une disposition législative nécessaire pour sécuriser l’accès aux données d’usage
 
@@ -1390,7 +1334,6 @@ Le CSA dispose en effet de larges pouvoirs d’investigation, fixés à l’arti
 Les nouvelles compétences que le présent projet de loi propose de lui accorder en matière de lutte contre le piratage, mais également la nécessité de faire respecter les obligations de productions cinématographiques et audiovisuelles telles qu’elles découlent de la directive « SMA » du 14 novembre 2018, elle-même transposée en droit français par l’ordonnance du 21 décembre 2020, rendent nécessaires un élargissement tant du champ que du niveau de ses pouvoirs de contrôle.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 A. UN ÉLARGISSEMENT DU CHAMP ET DES OBJECTIFS DES INFORMATIONS RECUEILLIES
 
@@ -1413,7 +1356,6 @@ C. DES AGENTS ASSERMENTÉS
 Les enquêtes seraient menées par des agents de l’Autorité spécialement habilités à cet effet, comme dans le cadre de l’article 1er pour les actions de lutte contre le piratage. Ces deux mécanismes répondent cependant à des finalités très différentes et il sera nécessaire d’organiser pour chacune une procédure d’habilitation ad hoc, qui doit être précisée par décret en Conseil d’État. Rien n’interdirait a priori à un même agent d’être doublement habilité.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Dans le cadre de leurs fonctions, ces agents ne pourraient se voir opposer le secret des affaires dans la communication de documents. Ils disposeraient des pouvoirs classiques d’enquêtes, comme la faculté de procéder à des auditions. Par ailleurs, ils peuvent, sans être tenus pour pénalement responsables, participer sous pseudonyme à des échanges électroniques susceptibles de se rapporter aux infractions, sans toutefois pouvoir eux-mêmes inciter à commettre un acte illégal.
 
@@ -1440,7 +1382,6 @@ Article 10
 Cet article vise à coordonner la loi du 30 septembre 1986 avec le code du sport en matière de lutte contre la retransmission illicite des manifestations et compétitions sportives.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Cet article complète le titre Ier de la loi du 30 septembre 1986 relatif au Conseil supérieur de l’audiovisuel par un nouvel article 20-8 qui précise que les conditions de la lutte contre la retransmission illicite des manifestations et compétitions sportives sont définies par l’article L. 333-10 du code du sport. Cet article L. 333-10 est créé par l’article 3 du présent projet de loi.
 
@@ -1461,7 +1402,6 @@ Le raisonnement tenu par le Conseil d’État dans ses décisions du 17 juin 201
 - d’une part, qu’à compter de la publication de l’étude d’impact, le demandeur et les tiers adressent leurs contributions à l’Arcom dans le délai qu’elle a imparti ;
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 - d’autre part, que l’Arcom peut, si elle l’estime utile, entendre le demandeur et les tiers qui le lui demandent.
 
@@ -1494,7 +1434,6 @@ Alors que les nouveaux réseaux de communication mobile nécessitent de plus en 
 [^2]: 2 L’ensemble des foyers pourrait être raccordé à la fibre optique autour de 2025/2026 selon les opérateurs de télécommunication.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Alors que les articles 12 à 15 du projet de loi relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère numérique prévoyaient des dispositions relatives à la modernisation de la TNT afin de favoriser en particulier le développement de l’UHD, celles-ci n’ont pas été reprises par l’actuel projet de loi. Ces dispositions visant à engager dès 2021/2022 des expérimentations afin de proposer une retransmission en UHD des Jeux Olympiques et Paralympiques de Paris 2024 et à préparer la généralisation de l’UHD après 2025 ont cependant été reprises par notre collègue Catherine Morin-Desailly dans une proposition de loi2 déposée le 4 février 2021.
 
@@ -1511,7 +1450,6 @@ Dans ces conditions, la modernisation de la TNT à travers en particulier le dé
 [^2]: 2 http://www.senat.fr/leg/ppl20-340.html
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Le coût de la TNT et les contraintes qui y sont attachées ne plaident pas nécessairement aujourd’hui en sa faveur et de nombreux éditeurs de programmes s’interrogent sur l’intérêt d’abandonner cette technologie pour se concentrer sur la réception par internet et le satellite. L’arrivée à leur terme de certaines autorisations d’émettre constitue dans ces conditions une source d’incertitude supplémentaire qu’il apparaît urgent de prendre en compte afin de préserver l’attractivité de la TNT.
 
@@ -1528,7 +1466,6 @@ Alors que l’avenir de la TNT est devenu incertain à l’horizon de 2030, il a
 [^1]: 1 La chaîne payante a obtenu un renouvellement de son autorisation de 3 ans jusqu’au 6 décembre 2023 et laisse entendre qu’elle pourrait utiliser ce délai pour achever la migration de ses abonnés TNT sur d’autres supports de diffusion.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Le débat sur la reconduction des autorisations d’émettre n’est pas nouveau et a pu susciter des interrogations au regard du droit européen. Il est cependant aujourd’hui possible de penser que les États membres disposent d’une marge de manœuvre certaine concernant tant les procédures d’attribution de la ressource que la durée des autorisations délivrées. La directive « Autorisation » 2002/20/CE du Paquet Télécom reconnaît en effet la possibilité de ne pas recourir à une procédure ouverte lorsqu’un objectif d’intérêt général le justifie. Or la modernisation de la plateforme TNT répond précisément à cet objectif d’intérêt général.
 
@@ -1545,7 +1482,6 @@ Cette prolongation des autorisations répond à un objectif d’intérêt géné
 La commission a adopté le présent article additionnel.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Article 10 quater (nouveau)
 
@@ -1568,7 +1504,6 @@ Cette évolution emporte deux conséquences pour la visibilité des programmes r
 - par ailleurs, pour ces foyers, la touche 3 des télécommandes ne permet pas aujourd’hui d’accéder automatiquement, systématiquement et par défaut au programme régional de France 3. Dans la plupart des cas, la touche 3 renvoie le téléspectateur à une édition d’information inter-régionale produite par France 3 mais qui n’est pas un programme de proximité correspondant à la zone où réside ce téléspectateur. Pour retrouver leur édition régionale d’information, ces téléspectateurs doivent sélectionner un numéro situé, chez l’ensemble des distributeurs, après le numéro 200, 300, voire au-delà de 470.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 <!-- tableau id=p068-t057 pages=68 -->
 |  |
@@ -1586,7 +1521,6 @@ Cette évolution emporte deux conséquences pour la visibilité des programmes r
 Cet article additionnel adopté par la commission à l’initiative du rapporteur vise à renforcer les modalités du « must carry » en prévoyant d’une part, l’obligation faite à l’ensemble des distributeurs de services de contractualiser avec les éditeurs, y compris les éditeurs de service public soumis au « must carry » et, d’autre part, en inscrivant un principe général de protection de l’intégrité et de la qualité des contenus distribués, notamment la reprise intégrale des moyens d’accessibilité aux personnes handicapées et des versions multilingues.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 ### I. – Une application du « must carry » préjudiciable aux chaînes du service public
 
@@ -1609,7 +1543,6 @@ Cet article additionnel adopté par la commission à l’initiative du rapporteu
 - d’autre part en inscrivant un principe général de protection de l’intégrité et de la qualité des contenus distribués aux mêmes standards de qualité que ceux appliqués par l’éditeur sur son service hertzien, notamment la reprise intégrale des moyens d’accessibilité aux personnes handicapées et des versions multilingues.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Par ailleurs, l’article modifie l’article 17-1 de la loi du 30 septembre afin que le CSA puisse être saisi en cas de refus d’établir les relations contractuelles qui ont été mentionnées à l’article 34-2.
 
@@ -1634,7 +1567,6 @@ Lors de l’examen en première lecture du projet de loi relatif à la communica
 [^1]: 1 https://www.assemblee-nationale.fr/dyn/15/amendements_alt/2488/CION-CEDU/AC1249
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 À l’initiative du rapporteur, la commission a décidé d’insérer cette disposition dans le présent projet de loi (COM-75) afin de ne pas interdire des opérations limitées de rapprochements entre réseaux. La hausse du seuil de 10 millions ne change pas l’équilibre entre les groupes de radio à dimension nationale et les radios indépendantes soucieuses d’éviter une trop grande concentration.
 
@@ -1655,7 +1587,6 @@ Ce seuil est aujourd’hui atteint par un réseau de chaînes d’information lo
 Lorsque le seuil a été créé et fixé à 6 millions d’habitants dans la loi du 1er août 2000, puis rehaussé à 12 millions d’habitants dans la loi du 9 juillet 2004, la télévision par voie hertzienne était le mode de diffusion prépondérant. Depuis lors, les usages ont connu une révolution avec la généralisation de la diffusion nationale des chaînes locales hertziennes par les distributeurs de services de télévision en IPTV.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Le seuil anti-concentration constitue par ailleurs aujourd’hui une difficulté supplémentaire pour les chaînes locales. Nombreuses sont celles, en effet, à connaître des déficits d’exploitation et à voir leur existence menacée faute d’avoir pu trouver modèle économique satisfaisant.
 
@@ -1676,7 +1607,6 @@ Dans ces conditions, la commission a adopté un amendement de Céline Boulay-Esp
 Cet article additionnel adopté par la commission à l’initiative d’Anne Ventalon (COM-59) prévoit de décliner aux territoires d’outre-mer, l’obligation faite aux distributeurs de respecter la numérotation logique des services de télévision sur le territoire métropolitain.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Aujourd’hui, seules les chaînes publiques de France Télévisions, Arte et les chaînes locales sont accessibles gratuitement sur la TNT en outre-mer. Il est donc légitime que ces chaînes bénéficient d’une exposition favorable dans les bouquets des distributeurs outre-mer, notamment satellitaires, en contrepartie de l’investissement important qu’elles consentent pour leur diffusion hertzienne.
 
@@ -1695,7 +1625,6 @@ Cet article prévoit, par ailleurs, que dans le cas prévu par le troisième ali
 Le premier alinéa de l’article 41-4 de la loi du 30 septembre 1986 organise les relations entre le CSA et l’Autorité de la concurrence lorsqu’une opération de concentration concernant, directement ou indirectement, un éditeur ou un distributeur de services de radio et de télévision fait l’objet d’un examen approfondi. L’Autorité de la concurrence doit alors recueillir l’avis du CSA et lui communique pour cela toute saisine relative à de telles opérations. Le CSA doit répondre dans le mois. Un même mécanisme de consultation est également prévu par le deuxième alinéa de l’article concernant les pratiques anticoncurrentielles dans les secteurs de la radio, de la télévision et des services de médias audiovisuels à la demande.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Or l’article 41-4 de la loi du 30 septembre 1986 ne permet pas lors de ces consultations pour avis de transmettre des éléments qui seraient couverts par le secret des affaires tel qu’il est défini par l’article L. 151-1 du code de commerce.
 
@@ -1722,7 +1651,6 @@ L’article 42-1 a été modifié suite à l’arrêt du Conseil d’État « So
 Le CSA peut alors suspendre la diffusion du service, réduire la durée de la convention, prononcer une sanction pécuniaire ou retirer l’autorisation d’émettre ou la convention.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 B. LA POSSIBILITÉ DANS CERTAINS CAS DE NE PAS ÉMETTRE DE MISE EN DEMEURE
 
@@ -1745,7 +1673,6 @@ Tout d’abord, il pourrait concerner des faits ou des périodes déjà couverts
 - la sanction est actée par les quatre autres membres, président compris, trois au moins devant être présents.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 De cette façon, la formation de jugement est différente pour le prononcé de la mise en demeure et de la sanction, ce qui satisfait les exigences d’un procès équitable.
 
@@ -1770,7 +1697,6 @@ La commission a adopté cet article sans modification.
 [^1]: 1 Décision QPC 2013-329 du 28 juin 2013.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Article 13
 
@@ -1797,7 +1723,6 @@ Le montant de la pénalité infligée ne pourrait excéder deux fois le montant 
 Cet article additionnel issue d’une initiative de Claude Kern (COM-60 rect.) met en œuvre une recommandation formulée par le CSA dans son avis sur le projet de loi « Riester » discuté l’année dernière à l’Assemblée nationale visant à lui permettre de faire évoluer de façon plus souple les conventions conclues avec les éditeurs de programmes.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Ainsi, l’Arcom pourra modifier, par une décision motivée, les obligations liées à la programmation d’un service, dès lors que le format de la chaîne n’est pas remis en cause et que la modification est compatible avec l’intérêt du public.
 
@@ -1822,7 +1747,6 @@ Dans son rapport1 au nom de la commission de la culture, notre collègue Catheri
 [^1]: 1 https://www.senat.fr/rap/l15-518/l15-5182.html#toc15
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Notre collègue avait également observé que « si la rédaction adoptée par l’Assemblée nationale prévoit, en effet, une exception concernant une modification du capital d’une société́ qui serait justifiée par des difficultés économiques menaçant sa viabilité́, aucune disposition ne permettrait, de la même manière, d’autoriser un projet de rapprochement fondé sur un projet industriel de développement qui serait bénéfique pour l’entreprise ». Elle en concluait que « cette disposition ne fait pas suffisamment la différence entre les opérations de nature spéculative qu’il convient de sanctionner et les projets de développement qu’il ne faut pas nécessairement condamner ».
 
@@ -1841,7 +1765,6 @@ Dans ces conditions, la commission a adopté à l’initiative du rapporteur un 
 La commission a adopté le présent article additionnel.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Article 14
 
@@ -1868,7 +1791,6 @@ Ensuite, le deuxième alinéa de l’article 42-4 serait complété afin de pré
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Article 17
 
@@ -1893,7 +1815,6 @@ Une première version du présent article 17 proposait une définition explicite
 Dans son avis, le Conseil d’État a exprimé sans ambiguïté une position très ferme face à ces mesures : « Le Conseil d’État aurait été conduit à donner un avis défavorable à ces dispositions : leur champ d’application était défini de manière trop vague pour n’être pas exposé au risque d’incompétence négative ; les atteintes aux droits et libertés étaient excessives eu égard aux pouvoirs de suspension ou d’opposition donnés au ministre, sans qu’ait été envisagée de procédure d’indemnisation ; les sanctions présentaient un caractère disproportionnée et ne satisfaisaient pas au principe de la légalité des délits et des peines. Enfin, faute de pouvoir s’insérer dans le cadre européen régissant le contrôle des investissements étrangers, le dispositif méconnaissait le droit de l’Union ».
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Le Gouvernement a donc renoncé à ce premier projet pour proposer un dispositif moins ambitieux mais plus respectueux des droits de propriété et de la réglementation européenne.
 
@@ -1912,7 +1833,6 @@ Les œuvres cinématographiques et les œuvres audiovisuelles
 L’œuvre audiovisuelle fait l’objet d’une définition « en négatif » à l’article 4 du décret du 17 janvier 1990 modifié : « Constituent des œuvres audiovisuelles les émissions ne relevant pas d’un des genres suivants : œuvres cinématographiques de longue durée ; journaux et émissions d’information ; variétés ; jeux ; émissions autres que de fictions majoritairement réalisées en plateau ; retransmissions sportives ; messages publicitaires ; téléachat ; autopromotion ; services de télétexte. » On considère que rentrent dans ce champ les œuvres de fiction, les œuvres d’animation, les documentaires, les magazines et les divertissements s’ils sont réalisés en plateau de manière minoritaire, les vidéomusiques, les œuvres cinématographiques de court métrage, les captations et recréations de spectacles vivants. Ces œuvres sont dites « de stock », car elles peuvent être rediffusées. Il convient de relever que la directive SMA n’exclut pas les émissions de variété et les émissions majoritairement réalisées en plateau.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 L’œuvre cinématographique est définie à l’article 2 du décret du 17 janvier 1990 susmentionné : « Constituent des œuvres cinématographiques : 1° Les œuvres qui ont obtenu un visa d’exploitation au sens de l’article 19 du code de l’industrie cinématographique susvisé à l’exception des œuvres documentaires qui ont fait l’objet d’une première diffusion en France à la télévision. 2° Les œuvres étrangères qui n’ont pas obtenu ce visa mais qui ont fait l’objet d’une exploitation cinématographique commerciale dans leurs pays d’origine. »
 
@@ -1939,7 +1859,6 @@ La déclaration préalable ne serait nécessaire qu’en cas de cession à une p
 L’article ne réserve pas la déclaration préalable au seul cas de cession, mais, de manière moins précise, à « toute autre opération d’effet équivalent à une cession quant au droit d’exploiter les œuvres ». Cette mention permet d’éviter les contournements du dispositif par le biais d’opérations qui ne constitueraient pas à proprement parler un transfert de propriété des œuvres en elles-mêmes mais aboutiraient à un résultat équivalent en termes d’emprise sur leur exploitation. Tel serait le cas de la prise de contrôle d’une entreprise de production française qui transférerait à son bénéficiaire le pouvoir de décision sur le devenir des œuvres s’apparentant au droit de disposition d’un propriétaire.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 En outre, le dispositif visant la cession d’une ou plusieurs œuvres permet d’appréhender les éventuels contournements qui auraient pu consister à découper artificiellement des catalogues pour procéder à des cessions séparées œuvre par œuvre.
 
@@ -1966,7 +1885,6 @@ E. LA DÉCLARATION PRÉALABLE
 Si l’ensemble de ces quatre éléments sont réunis, le producteur qui souhaite céder son catalogue doit adresser, six mois avant le terme prévu, une déclaration accompagnée de tous les éléments nécessaires au ministre en charge de la culture. En particulier, il doit fournir des assurances quant à la capacité du nouveau propriétaire (par hypothèse non déjà soumis à l’obligation) à assurer une exploitation continue de l’œuvre. La portée de la protection n’est donc plus, comme initialement envisagé, de défendre certaines œuvres jugées « patrimoniales » ou emblématiques, mais de s’assurer, pour toutes les œuvres, d’une exploitation continue.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 ## 2. Deuxième étape à la discrétion du ministère : la saisine d’une commission de protection de l’accès aux œuvres
 
@@ -1989,7 +1907,6 @@ La seule sanction pécuniaire possible est celle constatée en cas d’absence d
 Dans ce cas, la sanction, due par le vendeur, s’élève à un montant maximum de 10 % du montant de la vente.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 <!-- tableau id=p086-t057 pages=86 -->
 |  |
@@ -1998,7 +1915,6 @@ Dans ce cas, la sanction, due par le vendeur, s’élève à un montant maximum 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Sur proposition de Laure Darcos (COM-10), la commission a par ailleurs prévu le principe d’un avis motivé rendu par la commission de protection de l’accès aux œuvres si elle choisit d’imposer des obligations.
 
@@ -2024,7 +1940,6 @@ Cette disparition de France 4, qui a été officialisée dans le contrat d’obj
 [^1]: 1 http://www.senat.fr/compte-rendu-commissions/20201116/cult.html#toc4 2 https://www.senat.fr/rap/r20-309/r20-3095.html#toc39
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 B. UNE DISPARITION DE FRANCE 4 PRÉJUDICIABLE À LA JEUNESSE ET AU SECTEUR DE L’ANIMATION
 
@@ -2037,7 +1952,6 @@ A contrario, alors que la BBC souhaite étendre son audience auprès de la jeune
 [^1]: 1 https://sacd.fr/suppression-de-france-4-en-2020-lurgence-dun-moratoire-0
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 <!-- tableau id=p089-t057 pages=89 -->
 |  |
@@ -2052,7 +1966,6 @@ France Télévisions a diffusé depuis le 1er février dernier une nouvelle cha�
 [^1]: 1 https://www.legifrance.gouv.fr/loda/id/JORFTEXT000020788471/
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Le rapporteur considère que le maintien de France 4 avec une programmation en journée consacrée à la jeunesse permettrait à France Télévisions de pérenniser en soirée le programme Culturebox afin d’accompagner le redressement du secteur de la culture qui reste profondément marqué par la crise sanitaire.
 
@@ -2073,7 +1986,6 @@ Alors que la diffusion de ce programme culturel a cessé sur le canal 19 depuis 
 Le développement exponentiel des plateformes américaines de vidéos à la demande par abonnement (SVOD) a mis en évidence l’asymétrie réglementaire qui existe entre ces nouveaux acteurs et les chaînes historiques qui continuent à disposer de droits très limités sur les œuvres qu’elles financent pourtant de manière très majoritaire.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Cet article additionnel adopté par la commission à l’initiative du rapporteur (COM-84) est la conséquence du bilan tiré des négociations professionnelles entamées en 2013 et visant à rééquilibrer les relations entre producteurs et éditeurs, et plus particulièrement le partage de la valeur de l’exploitation des œuvres.
 
@@ -2098,7 +2010,6 @@ De même en 2019, alors que le nombre des coproductions s’est élevé à 93 do
 Plus généralement, le bilan de l’ « accord mandats » de France Télévisions établit que les producteurs travaillant avec l’entreprise publique ne respectent jamais leur obligation de lui fournir tout accord de développement préexistant à la présentation du projet.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Lorsque le producteur est dépourvu de capacité ou d’accord de distribution, le bilan transmis au rapporteur indique que les producteurs concernés ne fournissent jamais la plupart des notifications qu’ils sont pourtant dans l’obligation d’adresser à l’entreprise qu’il s’agisse de la notification écrite du démarrage de la procédure de mise en concurrence avec la sollicitation d’au moins un distributeur tiers, de la copie de toute offre de tiers requise pour assurer une concurrence transparente et équitable, de la notification relative au distributeur choisi et des sollicitations de producteurs tiers pour transmission au CSA.
 
@@ -2115,7 +2026,6 @@ Cette simplification législative permettrait de redonner de la souplesse à la 
 En effet, il paraît légitime, sur le principe et au regard des pratiques régissant habituellement les rapports entre partenaires associés pour la production d’une œuvre, que la coproduction puisse redevenir, plus fréquemment qu’aujourd’hui, le support de l’implication conjointe, au service de l’œuvre, d’un producteur délégué indépendant et d’une chaîne de télévision lui apportant l’essentiel du financement nécessaire, et que les mandats puissent être attribués selon un principe général de mise en concurrence entre distributeurs indépendants, distributeurs intégrés et filiales des éditeurs, afin de garantir que le meilleur distributeur pour l’œuvre soit sélectionné.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 Ces ajustements indispensables seraient de nature à permettre à la télévision de conserver une place spécifique entre les producteurs indépendants et les acteurs internationaux, afin de pouvoir continuer à proposer à ses téléspectateurs une offre de programmes attrayante et adaptée aux nouveaux usages, et permettre de protéger l’exception culturelle française.
 
@@ -2140,7 +2050,6 @@ La commission a adopté trois amendements rédactionnels sur cet article (COM-85
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Article 19
 
@@ -2167,7 +2076,6 @@ L’article 3 ne prévoit pas de modalités de mise en œuvre transitoires entre
 Afin de ne pas retarder davantage la mise en œuvre de ce dispositif de lutte contre le piratage que les ayants droit attendent avec impatience, cet article additionnel proposé par deux amendements identiques de Claude Kern (COM-5 rect. ter) et Michel Savin (COM-15) prévoit que dès la promulgation de la présente loi et jusqu’à la création définitive de l’Arcom, la Hadopi assure la mise en œuvre des dispositions prévues aux articles L. 331-10 et L. 331-11 du code du sport.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Même si cette période transitoire devrait être marquée par la publication des décrets d’application qui pourrait retarder la mise en œuvre du dispositif le rapporteur estime essentiel d’affirmer la nécessité d’appliquer dès que possible ce dispositif.
 
@@ -2188,7 +2096,6 @@ Le premier paragraphe tire une conséquence immédiate de l’arrivée des deux 
 Le troisième paragraphe adapte les règles de quorum pour la durée pendant laquelle le nombre de membres du collège de l’Arcom sera porté à neuf. L’Autorité ne pourra alors délibérer que si au moins cinq de ses membres sont présents. Le quatrième paragraphe procède à une adaptation du même ordre concernant les modalités de fonctionnement de la formation chargée de statuer sur les sanctions en prévoyant qu’elle sera composée de six membres pendant cette période transitoire et ne pourra statuer que si quatre au moins de ses membres sont présents.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Enfin, afin d’assurer un renouvellement biennal des membres de l’Arcom par tiers et par dérogation au principe d’un mandat de six ans, la durée du premier mandat des deux magistrats est portée à sept ans par le cinquième paragraphe.
 
@@ -2210,7 +2117,6 @@ Par coordination, l’amendement de la commission supprime également le troisi�
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Saint-Pierre-et-Miquelon). Pour les autres collectivités, il appartient à la loi, dans le respect de leurs prérogatives, de préciser le champ d’application. Tel est l’objet du présent article.
 
@@ -2235,7 +2141,6 @@ La commission a adopté le projet de loi relatif à la régulation et à la prot
 La commission a adopté le projet de loi organique modifiant la loi organique n° 2010-837 du 23 juillet 2010 relative à l’application du cinquième alinéa de l’article 13 de la Constitution sans modification.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 # TRAVAUX EN COMMISSION
 
@@ -2266,7 +2171,6 @@ Quelle déception après avoir tant espéré que de se retrouver face à un text
 Permettez-moi de rappeler en quelques mots la situation du secteur de l’audiovisuel au terme de ce quinquennat. C’est un secteur qui - pour diverses raisons - a été privé de grande loi depuis plus de dix ans.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Le cadre juridique qui régit le secteur a été défini en 1986 quand il n’y avait que six chaînes toutes puissantes, une myriade de producteurs fragiles, pas d’internet et encore moins de Netflix. Le cadre adopté à l’époque réservait les droits des programmes aux producteurs et les fréquences aux chaînes. Ce « Yalta » ne correspond évidemment plus du tout à la situation actuelle où les diffuseurs, pour survivre, doivent pouvoir transformer leurs investissements en patrimoine et maîtriser leurs catalogues pour le mettre en valeur sur tous les supports et à l’international.
 
@@ -2279,7 +2183,6 @@ Le projet de loi qui nous a été transmis apparaît donc décevant. Au lieu de 
 La concentration en cours dans le secteur de la production se réalise au profit d’acteurs étrangers faute, pour les acteurs français, du fait de la réglementation, de pouvoir faire émerger des champions de taille européenne. La direction du groupe Bertelsmann a tiré une conclusion radicale de cette situation en annonçant son intention de sortir du marché français en mettant en vente le groupe M6-RTL. Autant dire que le premier groupe de médias allemand et européen nourrit plus que des doutes sur l’avenir du secteur audiovisuel français.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Dans ces conditions, je le dis avec un peu de solennité, si rien n’est fait, il n’y aura plus d’ici à cinq ans de groupes audiovisuels français significatifs à part peut-être le secteur public. Le projet Salto devrait pour sa part avoir beaucoup de mal à émerger compte tenu, là encore, des contraintes réglementaires qui sont imposées aux acteurs français.
 
@@ -2296,7 +2199,6 @@ Je vous proposerai de revenir sur cette composition en maintenant la désignatio
 Le deuxième apport de ce projet de loi concerne la lutte contre les différentes pratiques de piratage, qu’il s’agisse des contenus culturels – films et séries – ou sportifs. C’est sans doute là l’aspect le plus intéressant de ce texte et celui qui recueille notre assentiment le plus large d’autant que notre commission a été pionnière pour accompagner la prise de conscience d’une nécessaire action législative. Les dispositifs novateurs prévus aux articles 1er et 3 afin de permettre à l’Arcom de demander aux fournisseurs d’accès à internet de couper le signal des sites pirates me semble constituer un compromis intelligent et équilibré qu’il nous appartiendra de ne pas dénaturer pour assurer sa pérennité et son efficacité. En particulier, je crois essentiel de faire confiance au nouveau régulateur pour assurer cette mission et, pour ce faire, en toute cohérence, de nous assurer que les moyens nécessaires lui seront alloués dès le prochain projet de loi de finances, car son efficacité et sa rapidité conditionneront toute la crédibilité de la lutte contre le piratage.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Le troisième apport important du projet de loi aurait dû être constitué par l’article 17 relatif au contrôle de la cession des catalogues. Alors que les grandes plateformes américaines sont frappées par une fringale d’achats de nos catalogues, la disposition envisagée dans l’avant-projet de loi laissait penser qu’un dispositif protecteur pour notre exception culturelle allait pouvoir être adopté. Malheureusement, l’examen par le Conseil d’État de cette disposition semble avoir eu raison de cette ambition qui, il faut le reconnaître, mettait à mal le droit de propriété.
 
@@ -2315,7 +2217,6 @@ En somme, le projet de loi devait avoir pour ambition d’aider les acteurs fran
 La première disposition d’importance que je vous proposerai d’adopter concerne la pérennisation de France 4 dans la loi. La quasi-totalité des parlementaires, y compris dans la majorité gouvernementale, a fait part de son soutien à la chaîne publique de la jeunesse. Pourtant il n’en a été tenu aucun compte par le Gouvernement qui persiste à vouloir fermer cette chaîne au moment même où la BBC prévoit de rouvrir sa chaîne dédiée à la jeunesse, BBC 3.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 Je proposerai un amendement pour préciser dans la loi qu’une des chaînes de France Télévisions est consacrée à des programmes destinés à la jeunesse de 6 heures à 20 heures. Cette rédaction permettrait à France Télévisions de pérenniser le programme Culturebox en soirée sur France 4, alors que cette initiative est aussi appelée à disparaître en août prochain.
 
@@ -2328,7 +2229,6 @@ L’amendement que je vous propose vise donc à rétablir l’équité de la con
 Enfin, la troisième mesure très significative à l’article 1er vise à mettre en place une transaction pénale pour les internautes contrevenants. Il s’agit d’une demande qui fait l’unanimité, des ayants droit aux producteurs en passant par les chaînes, sans oublier la rapporteure du projet de loi « Riester » à l’Assemblée nationale qui n’avait pas réussi à convaincre sa propre majorité. Cette disposition, éprouvée juridiquement, permet de responsabiliser enfin l’internaute, et de bien souligner que le piratage constitue une faute qui n’est pas dépourvue de sanction. Là encore, j’ai le sentiment que son adoption donnerait enfin de la densité à ce projet de loi.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Au-delà de ces trois amendements majeurs qui pourront constituer des marqueurs fondamentaux des apports du Sénat dans ce texte, je vous propose également un nombre limité d’ajustements qui visent à préserver l’attractivité de la télévision numérique terrestre (TNT). Chacun connaît l’intérêt de cette technologie gratuite et fiable qui permet de couvrir tout le territoire. Pourtant, son avenir est devenu incertain à l’horizon de 2030, du fait de l’appétit des opérateurs de télécommunication en fréquences hertziennes. Il me semble donc indispensable d’ajuster la réglementation afin d’inciter le plus possible les chaînes historiques à maintenir leur présence sur la TNT le plus longtemps possible alors que la montée en puissance inexorable de la fibre optique pourrait réserver la portion congrue de cette technologie de diffusion après 2025.
 
@@ -2345,7 +2245,6 @@ M. Jean-Raymond Hugonet, rapporteur. – Pour le projet de loi organique, je vou
 Pour le projet de loi ordinaire, je vous propose d’inclure tout d’abord les dispositions relatives à la régulation du secteur de l’audiovisuel à l’ère numérique, en particulier les modalités d’organisation, les missions et les pouvoirs de l’Arcom, les règles sectorielles relatives à la concurrence et à la concentration, les rapports entre les éditeurs et les producteurs de programmes, les modalités de diffusion des chaînes de la TNT et les modalités d’accès aux œuvres culturelles, notamment à la télévision, pour l’ensemble des publics.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Pour ce même projet de loi, je vous propose d’inclure par ailleurs les dispositions relatives à la protection de l’accès aux œuvres culturelles à l’ère numérique, et en particulier les dispositions permettant de lutter contre le piratage des œuvres culturelles et des retransmissions sportives, et les dispositions relatives au respect des droits voisins et des droits d’auteur dans le numérique.
 
@@ -2364,7 +2263,6 @@ Le projet de loi qui nous est présenté, qualifié de « resserré » par la mi
 Notre groupe s’attachera néanmoins à examiner ce texte de manière constructive. Nous soutiendrons la proposition du rapporteur d’instaurer une transaction pénale sur le modèle du Défenseur des droits pour sanctionner les fraudeurs et mettre un terme à leur sentiment d’impunité.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Les autres dispositions permettant de mieux réguler les médias et de garantir l’accès aux œuvres culturelles vont également dans le bon sens.
 
@@ -2383,7 +2281,6 @@ Le texte qui nous occupe est cependant nécessaire, et je le soutiendrai. Certai
 Je partage le regret du rapporteur sur le fait que le lien avec l’Arcep ne soit pas sanctuarisé dans ce texte, car tout nous conduit à cette évolution.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Notre groupe reste préoccupé par le fait que le modèle économique n’est pas assuré. Or la suppression de la taxe d’habitation enlève toute visibilité sur la ressource de l’audiovisuel public, de sorte que celui-ci n’a pas les moyens de sa pérennisation.
 
@@ -2406,7 +2303,6 @@ Par exemple, à l’époque, l’un des enjeux importants était la concurrence 
 Cette petite loi n’envisage comme seul impératif que la prolongation des membres de la Hadopi et la fusion entre le CSA et la Hadopi. Les catalogues sont un cavalier que le Gouvernement se permet. La loi se réduisait à cette fusion, et je remercie le rapporteur, tout en respectant son esprit, d’en avoir élargi le champ.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Depuis 2013, j’ai tenté de lancer des initiatives fortes, dont la fusion entre la Hadopi et le CSA. En effet, il est aberrant que, à l’heure du numérique, la modération et la régulation de l’audiovisuel ne concernent que les contenus télévisuels et pas ceux qui circulent sur internet.
 
@@ -2425,7 +2321,6 @@ La concentration dans les médias est un sujet dont il faut discuter avec pruden
 Je suis favorable à la lutte contre le piratage des émissions sportives. Cependant, pourquoi faut-il payer pour les regarder ? Le sport est une communion populaire. Désormais, le peuple en est exclu et il faut être riche pour pouvoir voir ce que nos parents et grands-parents regardaient sans limite. Arrêtons avec ce système !
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 M. Jérémy Bacchi. – Ce projet de loi n’a pas l’ambition qu’il portait initialement sur la réforme de l’audiovisuel public. Nous prenons un retard monstrueux. Les défenseurs du service public reconnaissent désormais que même les chaînes privées tardent à mettre en œuvre la refonte de l’audiovisuel. Le service public est d’autant plus marginalisé.
 
@@ -2448,7 +2343,6 @@ Pour ce qui est de la transaction pénale, le groupe RDPI ne souhaite pas instau
 De même, il est nécessaire de conserver la présence de deux magistrats dans la composition du collège de l’Arcom, compte tenu d’abord des enjeux juridiques, tels que la garantie d’indépendance, liée à la mission de la réponse graduée aujourd’hui dévolue à la commission de protection des droits de la Hadopi qui est composée de magistrats. Ensuite, cette présence est cohérente avec les nouvelles missions confiées à cette autorité qui incluent le droit confortant les principes républicains ou la manipulation de l’information. À titre personnel, je comprends le souci de vouloir réduire le collège de cette instance, mais la présence de neuf membres – plutôt que sept – et de deux magistrats ne me semble pas choquante et éviterait la réduction du nombre de membres désignés par le Parlement. Je sais bien que Roch-Olivier Maistre tient à un collège réduit, mais il serait sage d’aboutir à une solution de compromis dès maintenant. Nous resterons ouverts sur la question, mais nous attendons l’issue des travaux de la commission et les débats d’amendements en séance pour affiner notre position.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Mme Monique de Marco. – Je remercie le rapporteur de sa comparaison avec les Fables de La Fontaine et de son argumentaire en général. Quant à ses amendements fort intéressants, nous les soutiendrons tous. En revanche, je ne partage pas la position de M. Assouline, car le monde a changé, notre vision a évolué et le texte n’est pas suffisamment adapté. Je suis favorable au maintien non seulement de la TNT, mais aussi de France 4, et j’espère que M. Bargeton sera d’accord avec moi.
 
@@ -2459,7 +2353,6 @@ M. Michel Savin. – Je souhaite à mon tour remercier le rapporteur de sa prés
 Nous convenons tous qu’il faut adapter le cadre juridique en vigueur aux nouveaux défis que pose le piratage sportif. Une première étape avait effectivement été franchie avec l’adoption de la loi du 1er mars 2017 visant à préserver l’éthique du sport, à renforcer la régulation et la transparence du sport professionnel et à améliorer la compétitivité des clubs, dont l’article 24 – porté par le Sénat – encourageait les acteurs du sport et du numérique à négocier la conclusion d’accords de bonnes pratiques dans la lutte contre le piratage. C’est dans ce cadre qu’a été créée l’Association pour la protection des programmes sportifs qui regroupe ayants droit et diffuseurs. Toutefois, à ce jour, le dispositif se révèle insuffisant, et après des mois de dialogue entre les professionnels concernés, il est nécessaire que des mesures législatives plus protectrices viennent renforcer la lutte contre le piratage. C’est pourquoi nous espérons que le dispositif innovant tel qu’il est proposé dans ce texte sera adopté. Il y va de l’avenir du financement du sport, car si rien n’est fait, les diffuseurs pourraient diminuer, voire arrêter complètement leur participation financière, ce qui serait très préjudiciable pour le sport professionnel et amateur.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 EXAMEN DES ARTICLES
 
@@ -2488,7 +2381,6 @@ M. Jean-Raymond Hugonet, rapporteur. – Les amendements en discussion commune C
 Actuellement, les moyens d’action de la Hadopi sont essentiellement réduits à la phase dite « pédagogique ». Initialement, la Haute Autorité pouvait ordonner la suspension de l’accès à internet en cas de manquements répétés. Le Conseil constitutionnel, dans sa décision du 10 juin 2009, a cependant jugé que le droit de se connecter relevait de la liberté de communication. Ainsi, plus de 85 % du procureur ne donnent lieu à aucune poursuite. Il n’est nullement question aujourd’hui de réprimer tous azimuts, mais il convient au contraire de calquer la transaction pénale sur le modèle du Défenseur des droits. Concrètement, le montant de la transaction proposé pour éteindre l’action publique est de 350 euros, soit le tiers de la sanction maximum aujourd’hui encourue.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 Cette transaction, qui doit être homologuée par le procureur de la République, présente trois avantages. D’abord, elle met un terme au sentiment d’impunité des internautes « pirates ». Ensuite, elle renforce et complète la réponse graduée en étant son point d’orgue, afin de bien montrer que le piratage est une action répréhensible. Enfin, elle soulagerait les tribunaux en permettant à l’internaute d’éteindre en amont le travail de la justice.
 
@@ -2507,7 +2399,6 @@ Mme Monique de Marco. – Nous comprenons l’esprit qui sous-tend ces deux amen
 L’amendement COM-51 rectifié est retiré.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 L’amendement COM-67 est adopté.
 
@@ -2538,7 +2429,6 @@ M. Jean-Raymond Hugonet, rapporteur. – Les amendements identiques COM-50 recti
 Le dispositif envisagé présente l’avantage de rendre la procédure de blocage des sites en théorie plus rapide, en établissant un lien direct entre l’ayant droit et le fournisseur d’accès. Cette procédure concurrence celle qui est mise en place par le même article 1er pour lutter contre les « sites miroir ». Deux différences essentielles séparent cependant les deux mécanismes : d’une part, la procédure applicable aux « sites miroirs » est plus large, puisqu’elle concerne non seulement les sites identiques, mais également les sites qui reprennent les contenus de manière substantielle ; d’autre part, l’injonction dynamique fait l’économie du passage par le filtre de l’Arcom en mettant en relation directe les ayants droit et les fournisseurs d’accès.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 La mise en place de l’injonction dynamique pose deux séries de problèmes : d’abord, elle vide le futur régulateur d’une extension de ses compétences, alors que l’objet même du projet de loi est de le renforcer et d’éviter que les prestataires soient submergés de demandes faites sans concertation – même dans le cas du piratage sportif de l’article 3, il revient à l’Arcom de jouer ce rôle de filtre ; ensuite, elle est juridiquement fragile, car il y a autant d’avis affirmant la parfaite validité du dispositif que d’avis contraires ! En réalité, cette procédure met les ayants droit, parties au procès initial, en position d’arbitre pour le blocage d’un site, même si l’amendement fait reposer la responsabilité sur eux en cas de dénonciation abusive. Or la jurisprudence constitutionnelle et européenne considèrent un blocage comme une limitation d’une liberté publique qu’il convient de réserver au juge judiciaire. Le rapport de l’Office de l’Union européenne pour la propriété intellectuelle (EUIPO) de mars 2021 est en réalité très ambigu et indique simplement que les seuls cas d’injonction dynamique en Europe, en Irlande, en Espagne et au Royaume-Uni sont réservés aux évènements sportifs en direct. Ce rapport souligne également l’équilibre nécessaire avec les droits et libertés – il est repris sur ce point par la jurisprudence constitutionnelle.
 
@@ -2551,7 +2441,6 @@ Mme Catherine Morin-Desailly. – Il était important que nous discutions en com
 Mme Laure Darcos. – Je m’inscris dans la même ligne que Mme Morin-Desailly, mais je vais maintenir mon amendement, même si l’espoir d’une issue favorable est faible… Tous les acteurs culturels ont sollicité un contrôle supplémentaire, sans pour autant critiquer ou vouloir affaiblir l’Arcom avant sa naissance. Et face à l’inquiétante réalité de ses moyens humains et financiers, c’était une manière d’avoir « ceinture et bretelles » ! Comme vous l’avez dit, monsieur le rapporteur, vous avez entendu autant d’arguments en faveur du dispositif que d’arguments contraires. Les raisonnements juridiques d’avocats m’ont convaincue du bien-fondé de cet amendement, mais je reconnais que la technicité de vos propositions visant à lutter contre le piratage des « sites miroirs » va dans le bon sens.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 M. David Assouline. – Voilà le sujet par excellence où le problème réside non dans le principe des mesures, mais dans leur rédaction et leur solidité juridique. Nous allons nous abstenir, mais j’appelle les membres de la commission à travailler ensemble, d’ici à l’examen en séance publique, à une rédaction plus claire et moins sujette à interprétations. Face à l’inquiétude du monde culturel, il faut apporter une réponse juridiquement expertisée.
 
@@ -2576,7 +2465,6 @@ L’amendement COM-41 rectifié bis est retiré.
 M. Jean-Raymond Hugonet, rapporteur. – L’amendement COM-31 propose de remplacer le système issu de l’article 30 de la loi relative à la liberté de la création, à l’architecture et au patrimoine de 2016 relatif à la rémunération des images stockées par les moteurs de recherche, et jamais mis en place, par le mécanisme de la gestion étendue. C’est revenir sur un très vieux débat, qui fait suite à l’adoption à l’unanimité par le Parlement de cet article, sur la proposition du rapporteur de l’époque auquel je rends hommage, M. Jean-Pierre Leleux. L’idée était alors de pousser les moteurs de recherche à rémunérer les œuvres graphiques présentes sur Internet par un système de gestion collective obligatoire. Or les décrets d’application ne sont jamais parus – comme souvent. En effet, la Cour de justice de l’Union européenne a rendu en novembre 2016 un arrêt Soulier et Doke qui a conclu à l’incompatibilité de cette procédure avec le droit communautaire. Dès lors, le ministère de la culture a refusé de s’engager, et la situation est restée bloquée.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Cependant, l’article 12 de la directive sur les droits d’auteur du 17 avril 2019 a changé la donne, en consacrant un principe de licence collective étendue, que nous avons d’ailleurs évoqué dans la loi de programmation de la recherche pour l’utilisation d’images dans le cadre de travaux de recherche. Dès lors, une mission du Conseil supérieur de la propriété littéraire et artistique, menée par le professeur Pierre Sirinelli et achevée en novembre 2019, a estimé que la licence collective étendue, qualifiée dans son rapport de « gestion collective présumée », était adaptée à ce cas.
 
@@ -2595,7 +2483,6 @@ L’article 2 du projet de loi vise à clarifier un état du droit assez flou su
 La combinaison des amendements identiques COM-43 rectifié bis et COM-48 rectifié bis et des amendements COM-44 rectifié bis, COM-56 rectifié, COM-49 rectifié bis et COM-57 rectifié va beaucoup plus loin que ce progrès déjà notable. Ces amendements prévoient en effet que les entreprises de communication puissent négocier des conditions légales et financières pour la reprise de leurs programmes, ce qui reviendrait à créer une très forte complexité pour l’ensemble des usagers et détruirait les agrégateurs. Plus important, ces amendements auraient pour effet de conditionner au paiement d’une redevance la diffusion, par exemple, d’une radio ou d’une télévision dans un lieu ouvert au public, comme un salon de coiffure ou un évènement retransmis par une collectivité. Concrètement, la redevance Sacem déjà acquittée serait partagée avec les auteurs, ce qui implique ou bien son augmentation, afin de maintenir le pouvoir d’achat des artistes, ou bien sa diminution pour ces derniers si elle devait rester stable.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 On comprend bien l’intérêt de ces mesures pour les entreprises de communication, mais elles paraissent quelque peu dangereuses, car elles font in fine reporter la charge sur les commerces ou les collectivités. Dès lors, et sous le bénéfice de ces explications, je vous propose – surtout dans les circonstances actuelles – un avis défavorable aux amendements portant sur l’article 2, ainsi qu’aux quatre amendements susmentionnés placés en articles additionnels après l’article 2. Nous savons que Radio France est satisfaite de la rédaction actuelle de l’article 2.
 
@@ -2614,7 +2501,6 @@ Dès lors, je comprends bien la volonté de notre collègue de marquer notre sou
 M. David Assouline. – J’avais hier encore les représentants de l’Alliance de la presse au téléphone. Voilà plusieurs années que la loi permettant une rémunération a été adoptée, et que Google joue la montre et le bras de fer. Il a dit qu’il estimait que c’était aux éditeurs de le rémunérer et que, s’il donnait, il le ferait comme bienfaiteur. Mais il y a un élément nouveau : dans l’accord, il a reconnu le droit voisin – même si les montants sont dérisoires. On attend les conclusions de l’Autorité de la concurrence. Je n’ai pas déposé d’amendement sur les agences de presse, qui se sentent lésées, car je ne veux pas que nos débats servent Google dans le contentieux qu’elles ont avec lui. Nous avons misé sur la confiance, peut-être à tort. Mon amendement propose de discuter globalement. Si on n’y arrive pas, ce sera l’État qui prendra la main, avec des sanctions à la clef. Merci de votre soutien : cet amendement pèsera dans le débat.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Mme Catherine Morin-Desailly. – Je soutiens cet amendement, sur la base de l’analyse proposée par le rapporteur. Désormais, des textes européens contraignent les plateformes, mais ce sont des géants, et elles peuvent se permettre de botter en touche et de refuser les réformes. D’où l’importance d’envoyer des signaux forts.
 
@@ -2637,7 +2523,6 @@ M. Jean-Raymond Hugonet, rapporteur. – Les amendements identiques COM-2 rectif
 La notion de délai utile est peu opérante car elle ne détermine pas de délai particulier et que rien ne vient assurer son effectivité. Personne n’est chargé de vérifier que le délai pris par le juge sera réellement adapté à la situation. On comprend bien l’idée de ces amendements, qui visent à obtenir une ordonnance dans un délai qui permettra de l’appliquer au mieux. Cependant, une recherche menée avec les services de la Hadopi a permis d’établir que la notion de délai utile n’existait pas dans notre droit. Lorsque le juge est contraint par un délai, celui-ci est toujours déterminé précisément par la loi. En imposant une obligation floue au juge, ces amendements introduisent une insécurité juridique regrettable. Mes échanges avec la Hadopi avaient d’ailleurs abouti à la conclusion qu’il valait mieux ne pas s’engager dans cette voie, sauf à vouloir prendre le risque d’une annulation par le juge constitutionnel, qui pourrait concerner tout ou partie de l’article. Si je partage donc l’objectif des auteurs de ces amendements, je suis obligé de leur demander de les retirer. À défaut, je donnerai un avis défavorable.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 M. Claude Kern. – Je retire l’amendement COM-2 rectifié bis.
 
@@ -2674,7 +2559,6 @@ M. Jean-Raymond Hugonet, rapporteur. – Mon amendement COM-71 rectifié vise à
 Compte tenu de la réalité de la charge de travail que cela représente, la présence de deux magistrats pour exercer la compétence de la réponse graduée dévolue aujourd’hui à la Hadopi n’est souhaitée ni par cette dernière ni par le CSA. En outre, dans son avis, le Conseil d’État a précisé que la présence de magistrats pour exercer cette compétence ne constituait pas une exigence constitutionnelle.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Mon amendement prévoit donc de confier la mission d’exercer la riposte graduée à l’un des membres de l’Arcom, que l’Autorité aurait pour mission de désigner parmi ses membres, ayant une compétence juridique. Le deuxième alinéa de l’article 4 de la loi du 30 septembre 1986 prévoit, en effet, que les six membres désignés par le Parlement le sont en fonction « de leurs compétences en matière économique, juridique, technique ou de leur expérience professionnelle dans le domaine de la communication ». Or l’expérience montre que les présidents des assemblées ont régulièrement choisi de nommer des membres ayant une compétence juridique affirmée qui pourrait les amener à exercer la compétence de la riposte graduée.
 
@@ -2693,7 +2577,6 @@ M. Laurent Lafon, président. – À ce stade, il est important d’affirmer le 
 L’amendement COM-18 n’est pas adopté.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 M. Jean-Raymond Hugonet, rapporteur. – Compte tenu de la réécriture complète de l’article 5, il convient de transformer l’amendement COM-36 en sous-amendement de l’amendement COM-71 rectifié, en précisant qu’il supprime l’alinéa 7 de l’article 4 de la loi du 30 septembre 1986. À cette condition, avis favorable à cet amendement, qui supprime la limite d’âge de 65 ans pour devenir membre de l’Arcom. En effet, être membre de l’Arcom n’est pas une rente de situation. Si l’on veut des personnalités qualifiées, il est évident qu’elles n’ont pas grand intérêt à siéger tant qu’elles occupent des positions importantes de cadres en entreprise. Or des personnes ayant une expérience très importante peuvent être particulièrement utiles, sans avoir nécessairement atteint un âge avancé.
 
@@ -2722,7 +2605,6 @@ L’article 7 est adopté dans la rédaction issue des travaux de la commission.
 M. Jean-Raymond Hugonet, rapporteur. – L’attribution à l’une des sociétés de l’audiovisuel public du titre de référente en matière de sport aurait pour conséquence d’exclure les autres. Pourquoi, par exemple, privilégier France Télévisions en citant France 3 au détriment de Radio France et de France Bleu ? L’attribution de cette nouvelle mission sans définir les moyens correspondants pose par ailleurs une autre question relative au financement. Je préfère inscrire dans la loi la préservation d’une chaîne consacrée dans la journée à la jeunesse et précisant que les programmes en soirée pourraient être consacrés à des retransmissions culturelles ou sportives. Avis défavorable à l’amendement COM-29, par conséquent.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 M. David Assouline. – Ce n’est pas contradictoire, et je ne comprends pas pourquoi l’avis est défavorable. Dire qu’un service édite et diffuse des programmes éducatifs et culturels à destination de la jeunesse, c’est rétablir la vocation de France 4, et cela n’empêche pas de diffuser des programmes culturels et sportifs le soir. Puisqu’il s’agit avant tout d’une bataille politique, autant dire que notre pays a besoin d’une chaîne consacrée à la jeunesse et aux programmes éducatifs. Peut-être préférez-vous faire adopter votre amendement… Ce n’est pas grave, du moment qu’il va dans le même sens !
 
@@ -2737,7 +2619,6 @@ M. David Assouline. – C’est une rupture d’explication ! Vous dites que c�
 M. Jean-Raymond Hugonet, rapporteur. – Nous sommes d’accord sur l’objectif, mais ne nous trompons pas de cible ! J’ai donné l’ensemble des explications. L’article 8 vise, à l’alinéa 1, l’article 3-1 de la loi du
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 30 septembre 1986 : ce n’est pas au CSA ou à l’Arcom de définir la ligne éditoriale des chaînes.
 
@@ -2762,7 +2643,6 @@ M. Jean-Raymond Hugonet, rapporteur. – Mon amendement COM-73 fixe un principe 
 Dans ce contexte, l’accès des éditeurs de télévision aux données d’usage des contenus, par exemple l’historique des programmes visionnés par un usager depuis une box Internet, est une condition indispensable au maintien d’un lien direct entre les éditeurs et leurs publics, sous peine de voir les chaînes devenir de simples producteurs ou fournisseurs de programmes, sans capacité de proposer une offre cohérente et éditorialisée.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Les données d’usage donnent en effet accès aux éditeurs à une connaissance fine de leur public. Force est de constater aujourd’hui que l’accès à ces données est cependant extrêmement limité, souvent contesté par les distributeurs, et ne prospère le cas échéant que par la voie de négociations très difficiles – les distributeurs ayant tout intérêt à conserver cette donnée à leur profit, alors même qu’elle n’existerait pas sans les contenus des éditeurs de services audiovisuels.
 
@@ -2793,7 +2673,6 @@ L’amendement COM-19 est retiré.
 M. Jean-Raymond Hugonet, rapporteur. – L’amendement COM-20 crée une instance permanente de concertation entre sport et audiovisuel, réunissant des représentants des fédérations, des ligues et des éditeurs et distributeurs de services de télévision et de radio, sous l’égide de l’Arcom.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Cet amendement pourrait davantage trouver sa place dans la loi visant à démocratiser le sport en France, à l’issue d’une concertation avec les intéressés. Avis défavorable.
 
@@ -2824,7 +2703,6 @@ L’amendement COM-78 est adopté.
 M. Jean-Raymond Hugonet, rapporteur. – Mon amendement COM-74, très important, reconnaît la possibilité à l’Arcom de prolonger une seconde fois pour cinq ans les autorisations d’émettre des télévisions numériques, nationales et locales. C’est un objectif d’intérêt général concernant la préservation de la plateforme TNT. La prolongation de ces autorisations doit permettre de préserver la couverture territoriale, la diversité de l’offre et le pluralisme des programmes et de favoriser les investissements dans la création audiovisuelle. Donner de la visibilité à la plateforme TNT jusqu’à 2028 n’est pas un vain objectif : l’arrivée de l’échéance, en 2023, de plusieurs autorisations d’émettre, nous y presse.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 L’amendement COM-74 est adopté.
 
@@ -2845,7 +2723,6 @@ M. Laurent Lafon, président. – Les amendements COM-42 rectifié bis, COM-61, 
 M. Jean-Raymond Hugonet, rapporteur. – Le sixième alinéa de l’article 41 de la loi de 1986 prévoit que les chaînes TNT locales appartenant à un même groupe ne peuvent pas couvrir plus de 12 millions d’habitants. Cette disposition fait obstacle au développement de réseaux de chaînes d’information locale sur l’ensemble du territoire alors que de tels réseaux participent à la diversité des sources d’information et à l’animation de la vie locale. Ce seuil de 12 millions date de 2004, une époque où la télévision par voie hertzienne était prépondérante. Il n’est plus adapté à la situation actuelle, où prédomine la diffusion des chaînes locales hertziennes par les distributeurs de services en IPTV. Cet amendement propose donc de porter ce seuil de 12 à 30 millions, afin de permettre à un même réseau de couvrir l’ensemble des métropoles du territoire et de pérenniser un modèle de chaînes locales d’information.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 M. David Assouline. – Pour éclairer nos débats : quels sont les diffuseurs qui défendent cela ? Les auteurs de ces amendements peuvent-ils nous dire quels sont les éditeurs qui pourraient passer à ce seuil ? BFM ? CNews ?
 
@@ -2870,7 +2747,6 @@ M. Jean-Raymond Hugonet, rapporteur. – L’amendement COM-59 prévoit de décl
 L’amendement COM-59 est adopté, et devient article additionnel.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 ## Article 11
 
@@ -2899,7 +2775,6 @@ L’amendement COM-21 n’est pas adopté.
 ## Article 12
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 M. Jean-Raymond Hugonet, rapporteur. – L’amendement COM-28 permet à l’autorité de régulation d’appliquer, sans être contestée, le retrait ou la résiliation de l’autorisation d’un service lorsque celui-ci aura diffusé un programme présentant des propos d’incitation à la haine. Sans doute, une chaîne particulière est-elle visée.
 
@@ -2930,7 +2805,6 @@ M. Laurent Lafon, président. – Les amendements COM-60 rectifié et COM-47 rec
 M. Jean-Raymond Hugonet, rapporteur. – L’amendement COM-60 rectifié résulte d’une recommandation formulée par le CSA qui lui permet de faire évoluer de façon plus souple les conventions conclues avec les éditeurs. Ainsi, l’Arcom pourra modifier, par une décision motivée, les obligations liées à la programmation de service dès lors que le format de la chaîne n’est pas remis en cause et que la modification est compatible avec l’intérêt du public. Avis favorable.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 L’amendement COM-47 rectifié, lui, aurait pour effet d’amoindrir significativement la portée des appels d’offres du CSA, puisque les termes de l’autorisation pourraient être aisément modifiés en cours d’application. Par ailleurs, on a du mal à cerner le motif d’intérêt général qui pourrait être invoqué pour justifier les modifications apportées à l’autorisation. Avis défavorable.
 
@@ -2955,7 +2829,6 @@ L’article 15 est adopté sans modification.
 L’article 16 est adopté sans modification.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 ## Article 17
 
@@ -2974,7 +2847,6 @@ M. Laurent Lafon, président. – Il n’est pas besoin, pour chaque amendement,
 M. Laurent Lafon, président. – D’abord, car ce n’est pas nécessairement vrai. Ensuite car cela ne crédibilise pas le travail de chacun d’entre nous.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 M. David Assouline. – Moi, je dis à chaque fois qui m’inspire tel ou tel amendement. Et je dirai à chaque fois, pour les autres, d’où ils viennent.
 
@@ -2997,7 +2869,6 @@ M. Jean-Raymond Hugonet, rapporteur. – Les amendements identiques COM-8 et COM
 M. Jean-Raymond Hugonet, rapporteur. – L’amendement COM-26 apporte une clarification technique sur l’identité du bénéficiaire de l’opération de cession. Il s’agit d’une bonne idée, mais il me semble que mon amendement COM-82 suffit à clarifier le texte. Retrait, ou avis défavorable. L’amendement COM-9, qui fait suite à l’amendement COM-8 du même auteur, remplace le délai de trois mois au terme duquel le ministre doit se prononcer par un délai fixé par décret. Mon analyse va dans le même sens, mais il est regrettable de renvoyer au décret ce qui relève de la loi. Par ailleurs, je suis persuadé que tout le monde aura intérêt à agir avec toute la célérité souhaitable. Avis défavorable, donc.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 L’amendement COM-10 renvoie à un décret en Conseil d’État le soin de fixer le délai dans lequel la Commission de protection de l’accès aux œuvres se prononce à compter de sa saisine. Un délai de trois mois ne peut être retenu pour la cession d’une seule œuvre et est contraire à la pratique des affaires pour un catalogue complet. Un palier pourrait être envisagé : quinze jours pour la cession d’une seule œuvre, et un mois pour la cession de plus de deux œuvres. Par ailleurs, il y a lieu de prévoir la motivation de l’avis de ladite commission, cet avis devant être justifié et conforme à l’article L. 132-27 du code de la propriété intellectuelle, qui définit une obligation de moyens et non de résultat. Enfin, il confie au juge administratif la compétence pour statuer sur la décision de cette commission administrative, placée sous la tutelle du ministère chargé de la culture. En ce qui concerne le délai, il me paraît préférable de le fixer dans la loi. Sur la question du contentieux, pour un sujet qui concerne avant tout les droits de propriété des personnes privées, il me paraît plus sage d’en confier la gestion au juge judiciaire. Par contre, sur la question des obligations – le II de l’amendement – je trouve votre formulation plutôt heureuse, qui donne la possibilité d’une justification et donc d’un dialogue. Je propose donc un avis favorable au II, qui concerne l’alinéa 15, et un avis défavorable sur les I et III de l’amendement.
 
@@ -3018,7 +2889,6 @@ L’amendement COM-8 est retiré.
 Les amendements COM-54 rectifié et COM-26 ne sont pas adoptés.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 L’amendement COM-9 est retiré.
 
@@ -3049,7 +2919,6 @@ M. David Assouline. – Vous n’expliquez rien.
 M. Jean-Raymond Hugonet, rapporteur. – Vous n’êtes pas du même avis, c’est tout.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 L’amendement COM-32 est déclaré irrecevable en application de l’article 45 de la Constitution.
 
@@ -3068,7 +2937,6 @@ M. Jean-Raymond Hugonet, rapporteur. – Mon amendement COM-84 simplifie la rég
 L’amendement COM-84 est adopté et devient article additionnel.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 ## Article 18
 
@@ -3141,10 +3009,8 @@ Le sort des amendements examinés par la commission est retracé dans le tableau
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 <!-- tableau id=p138-t099 pages=138 -->
 | Mme DELATTRE › M. ASSOULINE | 57 rect. › 33 rect. | idem › Cet amendement vise à imposer aux plateformes une négociation et la conclusion d’un accord avec les éditeurs et les agences de presse pour faire respecter les droits voisins. | Rejeté › Adopté |
@@ -3171,7 +3037,6 @@ Le sort des amendements examinés par la commission est retracé dans le tableau
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 <!-- tableau id=p139-t099 pages=139 -->
 | Chapitre II : Dispositions relatives aux pouvoirs et compétences de l’Autorité de régulation de la communication audiovisuelle et numérique | Chapitre II : Dispositions relatives aux pouvoirs et compétences de l’Autorité de régulation de la communication audiovisuelle et numérique | Chapitre II : Dispositions relatives aux pouvoirs et compétences de l’Autorité de régulation de la communication audiovisuelle et numérique | Chapitre II : Dispositions relatives aux pouvoirs et compétences de l’Autorité de régulation de la communication audiovisuelle et numérique |
@@ -3198,7 +3063,6 @@ Le sort des amendements examinés par la commission est retracé dans le tableau
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 <!-- tableau id=p140-t099 pages=140 -->
 | Article(s) additionnel(s) avant Article 12 | Article(s) additionnel(s) avant Article 12 | Article(s) additionnel(s) avant Article 12 | Article(s) additionnel(s) avant Article 12 |
@@ -3227,7 +3091,6 @@ Le sort des amendements examinés par la commission est retracé dans le tableau
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 <!-- tableau id=p141-t099 pages=141 -->
 | Mme MORIN-DESAILLY | 54 rect. | idem | Rejeté |
@@ -3254,7 +3117,6 @@ Le sort des amendements examinés par la commission est retracé dans le tableau
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 <!-- tableau id=p142-t099 pages=142 -->
 | Section 2 : Dispositions transitoires | Section 2 : Dispositions transitoires | Section 2 : Dispositions transitoires | Section 2 : Dispositions transitoires |
@@ -3271,7 +3133,6 @@ Le sort des amendements examinés par la commission est retracé dans le tableau
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 # PROJET DE LOI ORGANIQUE N°522 MODIFIANT LA LOI ORGANIQUE N°2010-837 DU 23 JUILLET 2010 RELATIVE À L’APPLICATION DU CINQUIÈME ALINÉA DE L’ARTICLE 13
 
@@ -3300,7 +3161,6 @@ Pour les lois ordinaires, le seul critère d’analyse est le lien matériel ent
 [^2]: 2 Cf. par exemple les décisions n° 2015-719 DC du 13 août 2015 - Loi portant adaptation de la procédure pénale au droit de l’Union européenne et n° 2016-738 DC du 10 novembre 2016 - Loi visant à renforcer la liberté, l’indépendance et le pluralisme des médias. 3 Décision n° 2007-546 DC du 25 janvier 2007 - Loi ratifiant l’ordonnance n° 2005-1040 du 26 août 2005 relative à l’organisation de certaines professions de santé et à la répression de l’usurpation de titres et de l’exercice illégal de ces professions et modifiant le code de la santé publique. 4 Décision n° 2020-802 DC du 30 juillet 2020 - Loi organique portant report de l’élection de six sénateurs représentant les Français établis hors de France et des élections partielles pour les députés et les sénateurs représentant les Français établis hors de France.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 En application des articles 17 bis et 44 bis du Règlement du Sénat, il revient à la commission saisie au fond de se prononcer sur les irrecevabilités résultant de l’article 45 de la Constitution, étant précisé que le Conseil constitutionnel les soulève d’office lorsqu’il est saisi d’un texte de loi avant sa promulgation.
 
@@ -3329,7 +3189,6 @@ Pour ce même projet de loi, elle a considéré que ce périmètre incluait par 
 En revanche, la commission a estimé que ne présentaient pas de lien, même indirect, avec le texte déposé, des dispositions relatives à l’organisation et au financement des sociétés de l’audiovisuel public ainsi qu’à la publicité et au parrainage.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -3356,7 +3215,6 @@ En revanche, la commission a estimé que ne présentaient pas de lien, même ind
 - Groupe M6 : Mme Karine BLOUËT, secrétaire générale, Mme Marie GRAU-CHEVALLEREAU, directrice des études réglementaires, Mme Julie B’TIT, chargée de mission au secrétariat général.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 ### Mercredi 21 avril 2021
 
@@ -3381,7 +3239,6 @@ En revanche, la commission a estimé que ne présentaient pas de lien, même ind
 - Conseil supérieur de l’audiovisuel (CSA) : M. Roch-Olivier MAISTRE, président.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 # LA LOI EN CONSTRUCTION
 
@@ -3390,7 +3247,6 @@ Pour naviguer dans les rédactions successives du texte, visualiser les apports 
 https://www.senat.fr/tableau-historique/pjl20-523.html https://www.senat.fr/tableau-historique/pjl20-522.html
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 # ANNEXES
 
@@ -3413,7 +3269,6 @@ J’ajoute que la réforme de la contribution à l’audiovisuel public - l’ex
 Cela étant, le Sénat étant saisi, en premier, de votre projet de loi, notre commission l’examinera de manière constructive en tâchant de nous limiter à son nouveau périmètre, qui porte sur les dispositions relatives à la régulation du secteur des médias et d’accès aux oeuvres. Nous espérons qu’il sera possible de l’enrichir pour tenir compte de la nécessité d’aider nos entreprises à se renforcer pour produire et diffuser des contenus aussi attractifs que ceux des plateformes. Si nous arrivons à moderniser notre réglementation en ce sens, ce projet de loi aura été utile et constituera une étape importante avant l’indispensable réforme de la loi de 1986 que notre commission appelle de ses voeux depuis 2015, avec les propositions de nos collègues Jean-Pierre Leleux et André Gattolin.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Je rappelle que cette audition est captée et diffusée en direct sur le site du Sénat.
 
@@ -3430,7 +3285,6 @@ Premièrement, le Gouvernement a choisi de recourir aux ordonnances. La loi port
 Deuxièmement, le Gouvernement a choisi de ne pas reprendre le volet législatif concernant la transformation de l’audiovisuel public, mais les objectifs de renforcement des coopérations entre les différentes entreprises du service public de l’audiovisuel ont néanmoins été confirmés dans les contrats d’objectifs et de moyens, qui sont en cours de finalisation.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 Troisièmement, enfin, le Gouvernement a fait le choix de présenter un projet de loi resserré et recentré sur un nombre de dispositions urgentes et consensuelles, en vue de son adoption avant la fin de cette année.
 
@@ -3447,7 +3301,6 @@ Le deuxième enjeu concerne la modernisation de la régulation des contenus audi
 Ce nouveau régulateur, qui sera compétent pour ce qui concerne les contenus audiovisuels et numériques, sera mieux armé et plus efficace grâce à trois évolutions : son collège sera recomposé, ses missions seront élargies et ses pouvoirs de contrôle et d’enquête étendus. Cette modernisation permettra de mieux réguler les communications sur internet, de protéger les oeuvres culturelles et de veiller au respect du droit d’auteur et des droits voisins.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 Le troisième et dernier enjeu a trait à la protection de l’accès du public aux oeuvres cinématographiques et audiovisuelles françaises, un chapitre nouveau par rapport au texte examiné par l’Assemblée nationale. Les catalogues de nos oeuvres cinématographiques et audiovisuelles constituent notre patrimoine ; ils forgent notre identité culturelle et sont un élément de notre souveraineté nationale.
 
@@ -3462,7 +3315,6 @@ Je sais que votre travail de qualité permettra à la commission de conserver la
 M. Jean-Raymond Hugonet, rapporteur. - Certaines chaînes s’interrogent aujourd’hui sur l’avenir de la télévision numérique terrestre
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 (TNT) et estiment que les contraintes qui y sont attachées sont trop importantes compte tenu de la baisse de la part de cette technologie dans les modes de réception de la télévision. Ce projet de loi ne pourrait-il pas permettre de lever certains obstacles concernant l’avenir de la TNT ? Je pense, en particulier, à la nécessité pour le CSA de lancer un appel à candidatures pour le second renouvellement des autorisations d’émettre, ainsi qu’à la possibilité d’imposer la norme HbbTV sur les téléviseurs afin de favoriser l’interactivité.
 
@@ -3479,7 +3331,6 @@ Mme Roselyne Bachelot, ministre. - Pour répondre à votre première question, l
 Le Gouvernement demeure favorable aux mesures prévues dans le projet de loi précité. Permettez-moi tout de même de rappeler que si des amendements étaient déposés sur ce sujet - je les examinerai avec bienveillance -, ils seraient susceptibles d’être déclarés irrecevables au regard de l’architecture actuelle du texte ou a posteriori comme cavaliers législatifs par le Conseil constitutionnel.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 La norme HbbTV permet de combiner les avantages de la diffusion hertzienne et ceux des services OTT - Over The Top. Le CSA a lancé des expérimentations que nous suivons avec attention, mais il est trop tôt pour envisager d’imposer cette norme aux équipementiers. En outre, cette mesure serait fragile d’un point de vue juridique. En revanche, nous avons introduit dans l’ordonnance du 21 décembre 2020 un principe d’intégrité du signal sur lequel le CSA pourrait s’appuyer pour s’assurer que le distributeur n’ampute pas le signal de l’éditeur lorsque celui-ci fait le choix de recourir au HbbTV.
 
@@ -3490,7 +3341,6 @@ La question de la réglementation de la production est très importante. Vous po
 Enfin, concernant la lutte contre le piratage et la transaction pénale, j’entends la volonté de certaines parties prenantes d’aller plus loin, mais ce sujet est complexe. De longs débats ont eu lieu sur ce sujet à l’Assemblée nationale, et le Gouvernement avait alors été défavorable à l’introduction de ce dispositif. Ce serait une erreur de se focaliser sur le mécanisme de réponse graduée qui cible uniquement les échanges de pair à pair et ignorer les autres formes de piratage, telles que la lecture en flux ou le téléchargement direct, qui représente d’ailleurs la majorité des piratages.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 Le projet de loi prévoit pour la première fois des dispositions visant à lutter efficacement contre les sites pirates, en vue de responsabiliser les entreprises ayant des liens commerciaux avec eux, ainsi que contre les sites miroirs. Un référé spécifique est prévu pour les compétitions sportives et un régulateur unique est chargé de la lutte contre le piratage.
 
@@ -3505,7 +3355,6 @@ Nous sommes donc ici face à une petite loi, qui s’attaque à des problèmes d
 J’étais favorable à la réduction du nombre des membres du CSA, qui est passé à sept. Pour autant, il importe de garantir l’indépendance de l’autorité : un membre est nommé par le Président de la République, trois membres sont désignés par le président de l’Assemblée nationale et trois autres par le président du Sénat. Voilà pourquoi le CSA n’a jamais été contesté dans son pluralisme. Or ce texte affaiblit le Parlement puisqu’une nomination incombera désormais au Conseil d’État et une autre à la Cour de cassation. J’aimerais que l’on y réfléchisse, car l’époque est à l’affaiblissement du Parlement dans tous les domaines. Nous sommes trop souvent contournés : tout se fait par ordonnance ou sur décision unilatérale de l’exécutif. Par exemple, on redéfinit le périmètre de France Télévisions, on supprime deux chaînes, mais cela n’est pas voté par le Parlement. Il s’agit d’une simple décision gouvernementale ! Or nous sommes unanimes, y compris notre président de commission, pour demander le maintien de France 4.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 De surcroît, les ordonnances traînent à être publiées, même si nous les acceptons et les votons dans leur principe afin d’aller vite et d’aider le secteur.
 
@@ -3520,7 +3369,6 @@ En ce qui concerne les sites sportifs illégaux de piratage, j’abonderai dans 
 M. Jérémy Bacchi. - En ce qui concerne la protection des catalogues, pouvons-nous imaginer un système de préemption par l’État d’oeuvres françaises ? Si oui, sur quelles bases de choix d’oeuvres afin de les protéger et surtout de les rendre accessibles ? Toujours en ce qui concerne la protection des catalogues, qu’en sera-t-il en matière de coproductions ? Imaginons, par exemple, un film cofinancé par M6 Studio et Netflix. Si le groupe de Nicolas de Tavernost envisageait de céder une partie de ses droits à Netflix, le ministère aura-t-il son mot à dire ? Ma dernière question concerne la concentration des médias : les jauges actuelles prévues par le CSA seront-elles amenées à bouger ?
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 Mme Laure Darcos. - Madame la ministre, je suis très heureuse de vous retrouver. Je partage l’avis de mes collègues, nous sommes tous frustrés quant au périmètre de la loi. Les questions posées par le rapporteur sur la TNT valent la peine d’être soulevées. Cette loi est importante à la fois pour la Hadopi et le CSA. L’ancien président de la Hadopi a reconnu que cela devenait très compliqué en termes de personnels et de motivation des équipes. Pour l’Arcom à venir, il est important d’aboutir enfin à cette transformation.
 
@@ -3535,7 +3383,6 @@ Monsieur Assouline, je me suis expliquée sur les raisons qui ont conduit à ce 
 Vous m’avez également interrogée, ainsi que plusieurs de vos collègues, sur la composition de l’Arcom. Le collège de la future Arcom comprendra, outre son président, deux membres désignés par le président de l’Assemblée nationale, deux membres désignés par le président du Sénat et deux magistrats, chargés notamment de la réponse graduée prévue par le code de la propriété intellectuelle. Dès le projet de loi de 2019, la composition du collège de la future Arcom répondait à l’objectif de ne pas augmenter le nombre de ses membres. Ce texte introduisait au sein du collège de l’Arcom un magistrat désigné par le Président de la République, chargé de la réponse graduée, et un membre du collège de l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep).
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 Pour maintenir le nombre de membres du collège à sept, le projet de loi réduisait donc de trois à deux les membres désignés par les présidents des deux assemblées. Le présent projet de loi maintient ce principe en l’adaptant : il ne prévoit plus la présence au sein du collège de l’Arcom d’un membre de l’Arcep ni la présence réciproque d’un membre de l’Arcom dans le collège de l’Arcep. Comme les deux autorités l’ont souligné dans leurs avis respectifs, le renforcement de la coopération entre elles est déjà largement engagé et rend moins nécessaire l’instauration de ce mécanisme complexe de participation croisée.
 
@@ -3550,7 +3397,6 @@ Par ailleurs, le CSA s’est interrogé dans son avis sur la question de savoir 
 Michel Laugier s’est aussi intéressé à la question du sport. Je trouve quand même un peu curieux que vous militiez en faveur d’une sorte de droit au piratage des manifestations sportives. Je signale, d’ailleurs, que les dispositifs qui combattent le piratage de ces manifestations n’ont pas la même nature que ceux qui concernent les biens culturels. Par définition, le bien culturel est pérenne alors que les manifestations sportives ne le sont pas puisqu’elles s’inscrivent dans une saison sportive. Le sport, ce n’est pas seulement le football, c’est aussi tout un catalogue de manifestations. Je ne peux pas défendre l’idée d’un droit au piratage illimité des manifestations sportives, ce qui serait gravement dommageable à l’ensemble du sport français.
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 M. David Assouline. - Je n’ai pas dit ça !
 
@@ -3565,7 +3411,6 @@ Ces grandes sociétés de production ou leurs catalogues peuvent être achetés 
 Par ailleurs, des concertations ont été menées par le CNC. Elles se poursuivent avec les différentes parties prenantes sur ce sujet. Il y a donc bien eu concertation, je ne comprends pas cette polémique.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 Nous soumettrons les oeuvres cinématographiques et audiovisuelles à un dispositif de protection quand elles sont rachetées par des entreprises qui aujourd’hui ne sont pas tenues à ce principe d’exploitation suivie. L’article 17 étend donc à toutes les personnes qui rachètent une ou plusieurs oeuvres françaises l’obligation de recherche d’exploitation suivie. Tout projet de cession d’oeuvre doit faire l’objet d’une déclaration préalable auprès de mes services au moins six mois avant la date de l’opération envisagée. Ce délai permet de vérifier que l’acheteur présente bien toutes les garanties pour assurer la recherche d’une exploitation suivie. À défaut, des garanties peuvent lui être imposées par une commission de protection de l’accès aux oeuvres. C’est un dispositif nécessaire, c’est un dispositif proportionné. Nous ne pouvions d’ailleurs pas, en l’état du droit, aller plus loin. La liberté de circulation des capitaux telle que définie dans le droit de l’Union européenne nous interdit de soumettre les projets de rachat à une autorisation préalable et de faire juridiquement obstacle à la vente.
 
@@ -3578,7 +3423,6 @@ Je suis toujours étonnée que l’on oppose trop souvent le droit des consommat
 M. David Assouline. - Madame la ministre, je n’appelle pas au piratage. Je trouve simplement dommage que cette loi n’aborde le sport à la télévision que sous le prisme de la lutte contre le piratage. Cela dénature le débat. Il y a cinq ans, à la demande du Gouvernement, j’ai remis un rapport pour l’accès du plus grand nombre au sport à la télévision, de façon gratuite. Le gouvernement auquel vous appartenez, malgré ses promesses, n’a donné aucune suite à mes préconisations. Je suis contre le piratage, mais je suis favorable à ce que nos concitoyens aient accès au sport de manière démocratique.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 Mme Monique de Marco. - Le bilan de la Hadopi a montré que l’outil le plus efficace pour lutter contre le piratage des oeuvres est de proposer une offre légale séduisante. Je pense à Netflix. Concernant les retransmissions sportives, l’éclatement de l’offre a largement contribué à diminuer l’accès légal aux matchs en direct, favorisant le retour des plateformes de piratage. Pensez-vous que ce projet de loi permettra de développer et d’encourager davantage l’offre légale de contenus ? Quels moyens pourraient être envisagés à cette fin ?
 
@@ -3591,7 +3435,6 @@ Mme Roselyne Bachelot, ministre. - Si la crise continue, la prolongation de Cult
 M. Jean-Pierre Decool. - Madame la ministre, je ne vous cache pas mon plaisir de vous retrouver en forme ascendante. Ce projet de loi est de bon aloi. Toutefois, je m’interroge sur le volet relatif à la protection de l’oeuvre à l’heure du numérique. Vous n’êtes pas sans savoir que nombre de jeunes artistes, créateurs ou artisans sont contraints, à des fins de communication, de diffuser leurs oeuvres sur les réseaux sociaux.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 Cette pratique, bien que de nature à les exposer au plagiat et à toutes sortes de dépossessions de leur création, est incontournable pour quiconque aujourd’hui se lance dans une carrière créative. Certaines grandes marques de prêt-à-porter se sont déjà fait remarquer par des faits litigieux à cet égard.
 
@@ -3602,7 +3445,6 @@ Mme Roselyne Bachelot, ministre. - Vous êtes, cher Jean-Pierre Decool, au coeur
 M. Laurent Lafon, président. - Je vous remercie de l’ensemble de vos réponses, madame la ministre.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 ## Audition de M. Nicolas de Tavernost, président, et Mme Karine Blouët, secrétaire générale du Groupe M6
 
@@ -3617,7 +3459,6 @@ Alors que le Gouvernement s’apprête à transmettre au Parlement un projet de 
 Depuis que votre actionnaire principal, le groupe allemand Bertelsmann, a annoncé son intention de se retirer du marché français, la possible vente du groupe M6/RTL constituerait évidemment un changement structurel, qui soulève des questions en termes de maintien de la diversité des programmes, de concentration des acteurs et de formation d’un géant sur le marché de la publicité. Comment faut-il analyser l’annonce de votre actionnaire ? La réglementation française empêche-t-elle l’émergence de leaders locaux, que les dirigeants de Bertelsmann appellent pourtant de leurs voeux ? Est-ce que le législateur doit envisager des évolutions pour permettre l’émergence de grands groupes de médias français de taille européenne ?
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 Pour évoquer tous ces sujets, je vous céderai la parole pour dix à quinze minutes avant de laisser notre rapporteur sur le projet de loi relatif à la régulation et à la protection de l’accès aux oeuvres culturelles à l’ère numérique, M. Jean-Raymond Hugonet, vous poser une première série de questions. Cette audition fait l’objet d’une captation vidéo et d’une diffusion sur le site du Sénat.
 
@@ -3630,7 +3471,6 @@ En 2005, la télévision numérique terrestre (TNT) est arrivée. Notre position
 Notre actionnaire de contrôle a accompagné le développement de notre société et pris des risques depuis 34 ans. Après le 5 mai 2023, s’il venait à demeurer l’actionnaire de contrôle, il serait « coincé » jusqu’au 5 mai 2028, car il ne pourrait revendre le contrôle de la société qu’il a accompagnée pendant 34 ans. Je rappelle que notre société a été créée par deux actionnaires, respectivement français et européen. L’actionnaire français (la Lyonnaise des Eaux), pour des raisons qui lui appartiennent, a cédé sa participation dans les années 2000. Il n’y avait pas de « jurisprudence » Azoulay à l’époque ! Ensuite, le groupe RTL est resté l’actionnaire de contrôle. Il continue de faire son travail de manière correcte. Pour des raisons que je pourrai vous expliciter, il a souhaité examiner les conditions d’un éventuel retrait du marché. Paradoxalement, l’amendement Azoulay a pour conséquence d’accélérer la sortie, plutôt que de l’organiser. Cet amendement a totalement rigidifié le marché français.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 La TNT a créé de nouvelles chaînes incontestablement intéressantes, mais a surtout conduit à l’émergence de multiples opérateurs. Cet excès concurrentiel a rendu les acteurs locaux plus vulnérables. Lorsque nous avons défendu notre position avec nos collègues de TF1, nous souhaitions que les opérateurs installés sur ce marché apportent des gages de la diversité. Il existait déjà une forte concurrence en 2005. Cette concurrence entre grands opérateurs aurait été plutôt créatrice de valeur, en comparaison des multiples opérateurs qui n’ont eu de cesse de revendre leurs chaînes (souvent avec de fortes plus-values) et n’ont démontré aucun intérêt dans la création et dans le développement d’une industrie culturelle.
 
@@ -3641,7 +3481,6 @@ Nous n’avons pas de difficulté sur le plan technique. Les difficultés survie
 Nous pensons que les acteurs français locaux sont les seuls à pouvoir résister à l’envahissement des plateformes. Défendre les acteurs français est utile sur le plan de l’information. Nous l’avons vu par rapport aux réseaux sociaux. Nous avons des rédactions de journalistes. Ceci coûte de l’argent aussi bien à la télévision qu’à la radio, et donne une responsabilité éditoriale. Nous pensons que sur le plan de la démocratie, il est utile d’avoir des acteurs historiques qui peuvent exercer leur métier et avoir une responsabilité éditoriale dans le traitement de l’information.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 En ce qui concerne la production et la création, des acteurs tels que Netflix vont pouvoir produire et exporter dans le monde entier des programmes français. Pour autant, je pense qu’il est utile de défendre les acteurs historiques. Aujourd’hui, il faut être soit local, soit international. Or, nous n’avons jamais eu les moyens d’être présents à l’international. Les grands studios américains et, demain, les grands studios chinois, ont une capacité que nous n’avons pas ou plus depuis de très nombreuses années. La compétition est-elle finie ? Faut-il rendre les armes ? Il nous semble que non. Les décisions de création ne peuvent pas toutes se prendre sur la côte ouest américaine ou dans le sud de la Chine. Si l’audiovisuel français représente entre 7 et 8 % de l’audiovisuel mondial, nous serons traités à hauteur de 7 ou 8 % dans les décisions d’investissement. Le rapport de forces est déjà difficile et ne pourra plus être inversé. Il sera terriblement difficile de sanctionner les plateformes dans la mesure où nous ne pouvons pas couper l’accès à ce qui constitue l’essentiel de l’audiovisuel français.
 
@@ -3650,14 +3489,12 @@ Nous avons donc intérêt à prévoir des contrepoids en nous appuyant sur les a
 L’intégration verticale est donc un point absolument fondamental. Il ne s’agit pas de renier l’intérêt de la production indépendante, mais de rétablir un équilibre pour inciter les opérateurs historiques à se développer et investir dans les séries, les films et les programmes de flux. Les producteurs sont généralement de très grands groupes. La filiale d’ITV est aujourd’hui plus protégée que la filiale de M6, ce qui nous paraît un peu abusif. Profitons du fait que les producteurs vont recevoir des commandes importantes des plateformes pour rééquilibrer le secteur et ainsi, comme l’avait suggéré un ministre, porter le curseur de productions simplement dépendantes à 50 %. Nous sommes même ouverts à un taux légèrement différent. Nous ne demandons pas à négocier avec les organisations professionnelles - qui bénéficient pour certaines d’entre elles d’une rente sous prétexte de protéger le petit producteur. Ces négociations n’aboutiraient à rien. Il faut que les pouvoirs publics prennent leurs responsabilités. S’ils veulent défendre l’audiovisuel français, il faut rétablir un curseur.
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 Par exemple, nous avons repéré en Europe un concept qui est devenu un succès quotidien de la fiction française : Scènes de ménages. Plus de 4 millions de Français regardent ce programme tous les soirs. Cette fiction fait travailler un nombre incalculable d’auteurs, de comédiens et de réalisateurs, mais ne rentre pas dans nos obligations de production. Pourquoi ? Parce que nous protégeons nos droits, pour éviter que cette série ne revienne sur une chaîne concurrente dans quatre ans ou 42 mois plus tard. Nous avons conclu un contrat de longue durée avec un producteur talentueux et par ailleurs formidablement bien rémunéré. Nous sommes limités, car nous devons produire 85 % de l’activité restante selon des conditions différentes. Comme je le dis souvent, nous payons le prix du propriétaire pour être simplement locataires. Il me paraît très important que les sociétés de diffusion comme tous les pays nord-américains s’équipent pour produire avec des créateurs. Disney en est le parfait exemple. Nous souhaiterions faire la même chose. En Europe, il y a ITV Studios et les chaînes d’ITV.
 
 Lorsque nous avons créé TPS, nous avons réuni Orange, le service public, TF1 et M6. TPS a duré dix ans. Finalement, nous avons recédé à Canal+ notre participation, dans un esprit de concentration. Par la suite, nous sommes allés à la rencontre de nos concurrents et collègues pour leur proposer de concevoir une plate-forme de contenus français destinée à lutter efficacement contre Netflix, Disney et Amazon. Nous avons été les premiers en Europe à lancer une telle plate-forme. Les complexités que l’Autorité de la concurrence a introduites dans la définition actuelle des marchés sont d’une rigueur inimaginable. Disney, lorsqu’il s’est marié avec Fox, avant de créer Disney+ et un deuxième service, n’a pas rencontré de telles complexités. Nous sommes obligés de faire deux à trois fois plus d’efforts pour que Salto soit un succès. L’Autorité de la concurrence est certes obligée de veiller à l’équilibre du secteur, mais je n’ai pas le droit de savoir ce qu’achète Salto en termes détaillés, bien que je sois actionnaire à 33 %. Nous avons été contraints de démissionner, avec mes collègues du Conseil de Salto, puisqu’un mandataire est présent à chaque réunion. Compte tenu des règles actuelles de compétition, lancer une initiative commune telle que Salto est un parcours du combattant.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 Nous sommes trop petits et insuffisamment puissants pour résister aux plateformes qui opèrent en France. La concentration verticale doit donc s’accompagner de possibilités de concentration horizontale. Pour notre part, nous avons acheté un groupe de radio en octobre 2017, car nous estimons que la télévision et la radio s’enrichissent mutuellement. Dans le digital, nous ne sommes pas restés inactifs : nous avons été les premiers, en 2008, à lancer une plateforme de replay. Aujourd’hui, nous disposons d’une plate-forme d’AVoD visitée par 1,5 million de Français quotidiennement. Nous développons ces activités, mais avons besoin de regroupements pour éviter une compétition acharnée avec des plateformes extrêmement riches.
 
@@ -3666,7 +3503,6 @@ Dernier point : la TNT mérite d’être défendue. Elle présente plusieurs ava
 J’aurais pu parler de la radio, qui connaît la même compétition face au streaming, notamment celui de Spotify. Si je veux diffuser Benjamin
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 Biolay toute la journée sur RTL, cela va être très compliqué, car nous sommes soumis à des réglementations extrêmement violentes. Si l’auditeur veut écouter Benjamin Biolay sur une plate-forme de streaming, il le fera autant de fois qu’il le jugera nécessaire. Nous ne demandons pas une suppression de l’encadrement de l’occupation du domaine public, mais demandons une adaptation du cadre à des circonstances qui sont différentes, et qui nous conduisent à porter un regard très critique sur la réglementation d’aujourd’hui, qui date des années 80.
 
@@ -3679,7 +3515,6 @@ M. Jean-Raymond Hugonet. - Merci. Président, je vous remercie, pour un homme de
 Ma deuxième question concernera les programmes et la réglementation de la production. La situation actuelle est marquée par la persistance d’une très forte asymétrie entre les nouveaux acteurs et les acteurs historiques. Comment le législateur pourrait-il faire évoluer la législation afin de préserver un secteur de la production indépendante dynamique et, parallèlement, mieux armer les chaînes face à leurs nouveaux concurrents ? Que penseriez-vous de l’instauration d’une règle des 50 %-50 %, 50 % de recours à la production indépendante et 50 % de souplesse permettant aux chaînes de produire en interne ou de conserver les droits négociés de gré à gré ?
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 M. Nicolas de Tavernost. - Nous souhaitons continuer d’émettre sur la TNT tout en bénéficiant d’un cadre assoupli afin que les autorisations soient accordées sur une durée plus longue. Nous devons réaliser des investissements dans l’UHD. Vous avez souligné l’importance d’imposer une norme HbbTV aux constructeurs de téléviseurs afin de déployer les mêmes possibilités d’interaction que les programmes diffusés à travers les box.
 
@@ -3694,7 +3529,6 @@ Mme Karine Blouët, secrétaire générale du groupe M6. - Ce problème ne conce
 Arte, qui n’est pas soumise à cette règle de production, peut mieux rentabiliser ses investissements. Radio France n’est pas non plus soumise à cette réglementation et finance des contenus propres qu’elle fait vivre à travers ses podcasts. Le financement du service public de l’audiovisuel repose essentiellement sur l’argent du contribuable. Celui-ci doit-il être investi dans des sociétés de production ? Le dernier rapport du CSA montre que 40 % des investissements de France Télévisions en matière de production indépendante sont orientés vers Mediawan Newen (filiale de TF1) ou encore Lagardère Studios. Certaines séries qui ont été financées par France Télévisions, comme Les Hommes de l’ombre et Un Village français, ont été produites par Tetra Media avant d’être rachetées en 2017 par ITV, premier groupe de télévision britannique. Nous pensons qu’il faut absolument mettre un terme à cette situation, dans l’intérêt de l’ensemble du secteur.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 Mme Laure Darcos. - Merci, monsieur le président. J’ai beaucoup apprécié votre dernière intervention sur l’audiovisuel public. Je souhaitais vous poser une question piège : si vous étiez à la place de Delphine Ernotte, quelle première mesure aurait-il fallu prendre ? Je sens votre frustration que la loi sur l’audiovisuel ne soit pas aussi ambitieuse qu’elle devait l’être.
 
@@ -3711,7 +3545,6 @@ Le Conseil d’État a retoqué une disposition du projet de loi qui visait à i
 Enfin, en ce qui concerne les dîners mondains, je pense que vous avez bien fait votre travail. Le rôle d’un média est de parler de ce qu’il se passe. J’ai vu qu’un communiqué de la Société des journalistes avait été diffusé. J’ai été choqué de l’attitude de la personne mise en cause, qui prétexte que cette information était destinée à faire tomber le Gouvernement, et surtout de l’emploi de termes outranciers faisant référence à la Révolution française et Vichy. Est-ce que vous vous réservez le droit de déposer plainte ?
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 M. Jérémy Bacchi. - Merci, monsieur de Tavernost pour votre exposé. Je partage les remarques de mes collègues quant à l’avenir du groupe M6. La chaîne conservera-t-elle son identité ? Par ailleurs, nous nous interrogeons sur le devenir de la plateforme Salto. Les difficultés que vous avez évoquées au sujet de sa gouvernance ne sont-elles pas de nature à parasiter son développement ?
 
@@ -3728,7 +3561,6 @@ Notre actionnaire a été fidèle, puisqu’il nous a accompagnés pendant 34 an
 Mme Karine Blouët. - Les articles 4 et 5 du projet de loi climat nous semblent garantir un équilibre plutôt convenable entre les objectifs environnementaux et l’impact économique. Une restriction a été apportée à la publicité sur la promotion des énergies fossiles. Un code de bonne conduite est également prévu. Le groupe M6 est effectivement très engagé dans les questions environnementales. Nous avons lancé une semaine Green bien avant le projet de loi climat et avons diffusé le documentaire Legacy de Yann Arthus-Bertrand en prime time sur M6. Nous nous sommes engagés en faveur de la conclusion d’un contrat climat pour continuer à accompagner cette réflexion. Évidemment, nous regarderons de très près tout ce qui pourrait restreindre les recettes publicitaires, qui sont notre seule source de revenus.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 M. Nicolas de Tavernost. - Nous avons délibérément accepté de nous engager, sous la responsabilité du CSA, dans ces accords. Nous avons lancé Ecolo 6 en 1990. Simplement, il y a un momentum. La publicité aide à la relance et la relance est aussi ce qui peut permettre de défendre l’écologie. Veillons à ne pas accroître la distorsion de concurrence entre le digital et les médias historiques.
 
@@ -3741,7 +3573,6 @@ S’agissant des recettes publicitaires, il faut procéder à un arbitrage perma
 M. Laurent Lafon, président. - S’agissant de la TNT, il nous semble que la question de l’ultra haute définition (UHD) ne sera pas évoquée dans le projet de loi. Pourriez-vous nous préciser quels seraient les avantages de la TNT UHD pour les consommateurs ? Le fait de développer la TNT UHD pourrait-il limiter le nombre de fréquences accordées aux opérateurs de télécom ?
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 En ce qui concerne la vente de M6, un calendrier a-t-il été fixé ? Les éventuelles évolutions apportées au projet de loi sont-elles susceptibles d’avoir une incidence sur celui-ci ?
 
@@ -3758,7 +3589,6 @@ M. Laurent Lafon, président. - Merci, monsieur le président pour votre langage
 Nous vous remercions de votre regard sur le secteur de l’audiovisuel. Votre connaissance de ses acteurs et de ses enjeux nous est précieuse.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 ## Audition de Mme Isabelle de Silva, présidente de l’Autorité de la concurrence
 
@@ -3781,7 +3611,6 @@ La préservation de notre exception culturelle face à l’uniformisation de l�
 Afin de répondre à ces questions, je vous propose, madame la présidente, de vous céder la parole pour une dizaine de minutes, avant de laisser notre rapporteur pour avis sur les crédits de l’audiovisuel, Jean-Raymond Hugonet, par ailleurs rapporteur du projet de loi relatif à la régulation et à la protection de l’accès aux oeuvres culturelles à l’ère numérique, vous poser une première série de questions.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 J’ajoute que cette audition fait l’objet d’une captation vidéo et d’une diffusion sur le site du Sénat.
 
@@ -3802,7 +3631,6 @@ Pour autant, il ne s’agit pas d’opérations de la même ampleur que celle qu
 Dans nos critères, l’un des éléments de référence réside dans l’appréciation du marché pertinent. Une même opération peut affecter différents marchés pertinents, par exemple les marchés de la publicité, de l’acquisition des droits audiovisuels ou de cinéma. À chaque fois que nous nous penchons sur l’effet d’une opération sur ces marchés, nous réalisons une analyse détaillée de la façon dont ils fonctionnent, en écoutant les acteurs, en les interrogeant et en essayant de nous placer dans la perspective des années qui viennent pour prévoir les évolutions concurrentielles et prévenir les conséquences concurrentielles néfastes.
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 Nous pouvons également, dans une certaine mesure, prendre en compte des éléments plus qualitatifs, comme l’effet d’une opération sur la diversité culturelle ou éditoriale. C’est un type d’appréciation que nous avons pris en compte dans un certain nombre de rachats intervenus dans le secteur de la presse, en imposant le maintien de rédactions séparées lorsqu’un certain nombre de groupes de la presse quotidienne régionale (PQR) s’étaient rapprochés, notamment dans le Nord.
 
@@ -3817,7 +3645,6 @@ Nous sommes partis de l’émergence de ces plateformes OTT, comme Netflix, Disn
 Le fait de pouvoir être diffusé en multi-écrans, d’accompagner le consommateur à tout moment, jusque dans les transports où il peut regarder des contenus sur son smartphone, d’offrir aux consommateurs une diversité de contenus considérable et des modes de consommation très souples a permis à ces plateformes de développer avec succès une ergonomie des algorithmes de recommandation. Chaque utilisateur verra différentes variétés de contenus en fonction de ses propres choix ce qui, jusqu’à présent, n’était pas possible pour la télévision, et qui a représenté un facteur de succès.
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 En second lieu, les plateformes numériques, notamment lorsqu’elles sont bifaces, peuvent faire jouer à plein les effets de réseau. On l’a bien vu avec le développement de Netflix : le fait de pouvoir jouer sur un nombre d’utilisateurs très important à travers le monde, en déclinant des programmes nationaux qui peuvent avoir beaucoup de succès et qui ne sont pas uniquement américains, avec des budgets d’investissement considérables, a permis en quelques années à ces plateformes de concurrencer des acteurs nationaux très puissants, également présents dans des activités de production.
 
@@ -3830,7 +3657,6 @@ Le troisième élément important réside dans l’émergence d’acteurs de la 
 On a vu cette publicité en ligne se développer très fortement, avec des taux de croissance à deux chiffres depuis plusieurs années. Cela répond, semble-t-il, à une demande et un besoin des annonceurs, qui se sont montrés très friands de ce type de publicité et de cette souplesse de format permettant d’atteindre un consommateur en train de rechercher un produit déterminé.
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 À l’inverse, nous avions montré dans l’avis de 2018 que la publicité télévisée était très corsetée, avec interdiction de toute forme de décrochages locaux ou de ciblage des usagers. De ce constat, nous tirions des inquiétudes pour la capacité des acteurs de la télévision traditionnelle à faire face à cette concurrence, notamment une grande difficulté à obtenir un retour sur leur investissement dans la production, les obligations de production ne s’accompagnant pas de la possibilité de maîtriser ensuite les contenus pour les faire fructifier dans la durée ou les diffuser à l’étranger, par exemple. C’était une situation très paradoxale, dans laquelle un acteur télévisé pouvait avoir financé une série ou un film et perdre ensuite tout droit sur son exploitation.
 
@@ -3843,7 +3669,6 @@ La deuxième avancée portait sur le rééquilibrage entre les obligations de pr
 Ce rééquilibrage est-il suffisant ? Nous pensons pour notre part qu’il serait nécessaire d’aller plus avant en termes de libération de la capacité à investir et à produire dans les contenus, y compris dans la notion de production indépendante. Nous avions fait différentes propositions sur la façon dont les obligations de production pourraient être assouplies pour les acteurs de la télévision et afin de répondre aux besoins du public. Nous notons par exemple dans notre avis que le public montre une forte appétence pour les séries : faut-il interdire aux acteurs de la télévision d’adapter leur programme pour aller vers plus de séries de qualité - sachant qu’il existe aujourd’hui dans les dispositions un quota pour les films et un quota pour les séries, qu’il n’est pas possible de mutualiser ?
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 Nous pensons qu’il est nécessaire de faire preuve de beaucoup plus de souplesse et - c’est un point capital - de donner plus de maîtrise sur les droits associés à l’investissement dans la production. Il nous paraît dommageable, sur un plan économique, qu’un acteur de la télévision qui investit dans une série de qualité à fort potentiel de rayonnement ne puisse en retirer les fruits en la multi-diffusant. On peut le faire sans pour autant remettre totalement en cause les fondements du paysage de la production audiovisuelle et cinématographique en France. Nous pensons qu’il y a là matière à avancer.
 
@@ -3858,7 +3683,6 @@ Ce sera un sujet pour les prochains mois et les prochaines années car, faute de
 En l’état, voilà le cadre réglementaire tel qu’il est. Je pense qu’il serait bon, à un moment donné, de prendre le temps de démonter tous ces aspects de la loi de 1986 pour inventer un système complètement nouveau, ou admettre que le système de contrôle des concentrations de droit commun pourrait suffire à un contrôle qui reste exigeant.
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 Nous avions voulu montrer l’urgence de cette réflexion, sans que cela soit au coeur de notre avis, qui était plutôt concentré sur les contraintes pesant sur la programmation audiovisuelle et les autres inégalités de traitement entre les acteurs traditionnels et les plateformes.
 
@@ -3877,7 +3701,6 @@ Comment une autorité de régulation examine-t-elle ce type de rapprochement ? Q
 Enfin, la plateforme Salto a fait l’objet d’un encadrement très strict de la part de l’Autorité de la concurrence, ce qui a pour effet de limiter très fortement les synergies et le partage d’informations entre la plateforme et ses trois actionnaires. Pouvez-vous nous rappeler les motivations qui ont amené l’Autorité de la concurrence à imposer ces contraintes ? Vous semblent-elles encore justifiées, compte tenu de l’écrasante domination des plateformes américaines, dont le nombre d’abonnés est 30 à 40 fois supérieur ? Dans quelles conditions l’Autorité de la concurrence peut-elle être amenée à revoir les règles pour un acteur comme Salto ?
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 Mme Isabelle de Silva. - S’agissant de la limitation du nombre d’autorisations qui peuvent être cumulées par un même acteur en matière de TNT, la logique qui inspire la loi de 1986 réside dans le partage d’une ressource rare. Pour favoriser la diversité sur les antennes, il avait été décidé à l’époque qu’un même acteur ne pourrait disposer de toutes les chaînes de la TNT. Ceci semble assez raisonnable dès lors qu’il s’agissait de partager une ressource limitée.
 
@@ -3892,7 +3715,6 @@ La mise en vente du groupe M6-RTL, qui a été annoncée par la presse, est une 
 Le contrôle que l’Autorité de la concurrence exercera si elle est saisie va se déployer sur plusieurs points, selon la nature de l’entreprise qui souhaiterait racheter M6 et RTL. Quel sera l’effet de cette acquisition sur les différents marchés ? L’analyse portera à la fois sur les marchés liés au secteur de la télévision gratuite ou payante, selon la nature des acquéreurs, et ceci se décline sur toute une série de questions. J’ai mentionné tout à l’heure les acquisitions de droits : on peut avoir, selon l’acquéreur qui se présenterait, des effets très différents, par exemple sur les acquisitions de films récents.
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 Or c’est un élément important. Comme vous le savez, la chronologie des médias structure fortement notre analyse concurrentielle, puisque nous considérons que l’acquisition d’un film récent n’est pas du tout équivalente à l’acquisition d’un film de catalogue, qui présente une attractivité supérieure. Il existe en outre toute une série de contraintes à propos du moment auquel tel ou tel film peut passer à la télévision, notamment sur les chaînes gratuites ou payantes, de type Canal Plus.
 
@@ -3907,7 +3729,6 @@ C’est une analyse qui sera certainement longue, approfondie et très ouverte d
 On a un ordre logique d’analyse dans ce type d’opération : quels sont les marchés pertinents ? Quel est l’effet de l’opération ? Si cet effet présente une menace sur le plan de la concurrence, quelles sont les façons d’y remédier ? C’est à ce stade que peut intervenir le débat sur des engagements, qui peuvent être structurels, et que l’on peut demander à l’un des acteurs de revendre une partie de la cible qu’il souhaite acheter.
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 Ce peut être une option sur la table. On sait par ailleurs que, dans certaines configurations, toutes les chaînes, compte tenu des contraintes qui résultent de la loi de 1986, ne pourraient être conservées. Cela ajoute un élément de complexité à l’exercice.
 
@@ -3924,7 +3745,6 @@ Dans un autre ordre d’idées, lorsque nous sommes saisis des accords de centra
 Je crois aussi utile de mentionner que la décision d’autorisation que nous avons rendue a été fortement contestée par certains acteurs du marché et a fait l’objet d’un contentieux émanant de plusieurs d’entre eux, toujours devant le Conseil d’État, ceux-ci estimant que nous avions autorisé ce projet à leur détriment. Nous étudierons avec attention ce que le Conseil d’État dira sur cette opération dans les prochains mois.
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 Nous entendons fréquemment les responsables des trois entreprises concernées. Un certain nombre de points leur posent quelques difficultés, comme le mandataire, la « muraille de Chine », le partage d’informations.
 
@@ -3943,7 +3763,6 @@ Canal Plus, par exemple, avait une contrainte importante s’agissant des achats
 Les engagements pèsent fortement sur l’autorisation de concentration, mais ils ne sont pas figés pour l’éternité : ils peuvent être réexaminés si les acteurs nous présentent de bonnes justifications pour ce faire. Nous sommes toujours prêts à regarder si des éléments fondent la demande.
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 M. Michel Laugier. - Madame la présidente, le Sénat est à l’origine de la loi du 24 juillet 2019 créant un droit voisin au profit des agences de presse et des éditeurs de presse, à l’initiative de notre collègue David Assouline.
 
@@ -3962,7 +3781,6 @@ Lorsque, courant 2019, cette loi qui avait transcrit la directive relative aux d
 Je tiens à souligner que nous avons traité cette affaire avec la plus grande diligence, car il nous semblait extrêmement important de pouvoir entendre les acteurs très vite, dans des délais appropriés à l’urgence économique de l’affaire. Après quelques mois d’instruction, la décision que nous avons rendue l’année dernière sur ce sujet tirait un certain nombre de constats et ordonnait à Google d’entrer en négociation de bonne foi sur ce sujet afin de définir les rémunérations appropriées des éditeurs de presse.
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 Je précise aussi - cette décision de mesures conservatoires ayant été contestée par Google - que la cour d’appel a statué rapidement et, dans une décision d’octobre 2020, a confirmé la décision de l’Autorité de la concurrence, ce qui était un point très important pour l’ensemble des acteurs. Ceci a confirmé le cadre d’analyse de l’Autorité de la concurrence et l’injonction prononcée.
 
@@ -3979,7 +3797,6 @@ Des questions juridiques nouvelles se présentent par ailleurs. Les autorités d
 Ceci est suivi de très près par les autres États européens, eux-mêmes en train de transposer la directive, mais aussi aux États-Unis et en Australie. Comme vous le savez, le gouvernement australien envisage d’approuver un code des médias qui s’inspire de ce qui a été fait en Europe. Des discussions sont menées de façon très ferme aux États-Unis, avec des réflexions sur des dispositifs qui pourraient être similaires aux dispositifs européens. Toutes les réflexions conduites en France seront donc utiles dans le concert européen et vis-à-vis des autres États qui envisagent de mettre en place des dispositifs similaires.
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 Quant à l’opération Hachette-Editis, elle n’en est pas encore, à ma connaissance, au stade de la notification. Lorsqu’une telle affaire se présente devant nous, nous regardons sur quel marché l’entreprise est présente. Dans le cas d’espèce, il s’agit principalement de l’édition mais, au-delà, des limitations plus fines doivent être apportées. Nous étudions toujours ces affaires sans aucun a priori, en nous fondant sur la pratique décisionnelle, c’est-à-dire la jurisprudence qui a pu se développer en France et en Europe.
 
@@ -4000,7 +3817,6 @@ Des réflexions se dessinent-elles au niveau européen sur ces questions de marc
 Mme Isabelle de Silva. - Cette notion de marché pertinent est en effet un point essentiel, à la fois pour l’examen du contrôle des concentrations, mais aussi pour l’application du droit de la concurrence, notamment concernant les abus de position dominante. Il en découle des obligations particulières, l’opérateur en position dominante ne pouvant faire ce qu’une entreprise qui ne serait pas dans cette position est habilitée à faire par ailleurs.
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 C’est une notion qui repose sur beaucoup de jurisprudences et de pratiques. Lorsqu’on délimite un marché pertinent, on essaye de voir quel est le marché où se rencontrent les acteurs économiques pour la confrontation de l’offre et de la demande. Un certain nombre de tests économétriques peuvent nous aider dans ces délimitations.
 
@@ -4019,7 +3835,6 @@ Il peut y avoir concurrence des plateformes numériques sans que cela affecte la
 Il est arrivé par le passé que nous changions des délimitations de marché sous l’influence d’un certain nombre d’évolutions. L’affaire Fnac-Darty est très souvent citée dans ce domaine. Après une analyse très approfondie, nous avions considéré qu’on pouvait estimer que, pour certains produits, notamment électroniques, les magasins physiques étaient désormais dans un même marché que les sites de vente en ligne.
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 Une analyse très fine nous avait conduits à comparer les prix pratiqués de part et d’autre, les conditions de service après-vente, la façon dont le consommateur achetait ces produits en magasin ou en ligne. Il a donc pu arriver par le passé qu’on fasse évoluer des délimitations de marché en prenant ce type d’évolution en considération. Cela sera-t-il pertinent pour la publicité à la télévision ? Ce sera à voir dans les prochains mois.
 
@@ -4040,7 +3855,6 @@ Ceci doit être pris en compte. Certains ont pu décider d’entrer dans un dial
 On est aujourd’hui dans une situation à front renversé : depuis la loi de 1986, l’enjeu était plutôt d’obtenir une licence pour diffuser en hertzien, puis par des fréquences TNT. Aujourd’hui, certains acteurs se posent la question, considérant que le jeu n’en vaudrait pas la chandelle. Les contraintes sont telles qu’ils pensent s’en tirer à meilleur compte en rendant leur autorisation.
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 C’est une réflexion à mener pour le législateur et le CSA, régulateur du secteur. Cela illustre bien le constat qui figure dans notre avis, qui souligne la disproportion entre les contraintes réglementaires qui pèsent sur les acteurs soumis à licence - donc ceux de la télévision traditionnelle - et les autres acteurs des plateformes, qui ont pu se développer pratiquement sans aucune entrave, même si ce constat peut être quelque peu relativisé avec la directive SMA.
 
@@ -4059,7 +3873,6 @@ Nous prenons en compte l’accès aux droits de diffusion. Il existe pour le cou
 Nous prenons donc en compte le statut réglementaire d’un acteur dans l’analyse concurrentielle. Pour autant, il peut arriver que nous considérions que des acteurs qui peuvent avoir un statut différent au regard de fréquences TNT sont en concurrence sur un même marché.
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 Nous ne serions nullement empêchés de mener une analyse concurrentielle. Il pourrait y avoir des changements assez importants dans cette analyse compte tenu de ces choix réglementaires s’ils étaient menés à bien par ceux qui les évoquent actuellement.
 
@@ -4080,7 +3893,6 @@ Nous avions notamment pointé le sujet des contraintes et de leur proportionnali
 Le développement de plateformes comme Deezer ou Spotify modifie-t-il les choses ? Il est aujourd’hui incontestable, dans le domaine de la musique notamment, que cela constitue une réelle alternative. On pourrait dire que l’écoute d’une radio musicale est concurrencée par des formats comme YouTube, Deezer ou Spotify. Nous l’admettons tout à fait. C’est un élément à prendre en compte aussi bien en matière de réglementation que d’analyse concurrentielle. Cela ne signifie pas que ceci affecte l’analyse en tant que telle, puisque la plupart des plateformes ont un usage de publicité assez différent, mais la question pourrait se poser.
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 Un point intéressant concerne l’avenir des podcasts, qui connaissent un certain succès mais qui, pour le moment, n’arrivent pas forcément à se monétiser. L’évolution est à suivre, car le consommateur trouve un réel bénéfice dans les podcasts ou le replay, et un certain nombre de groupes radio investissent fortement dans ce domaine. Cela me paraît un sujet à suivre de près.
 
@@ -4099,7 +3911,6 @@ Mme Isabelle de Silva. - C’est un vrai sujet lorsqu’on souhaite viser des ob
 L’une des difficultés est d’appliquer les règles à des plateformes mondiales, à propos desquelles il peut y avoir des débats sur les règles applicables en termes de territorialité.
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 L’Autorité de la concurrence est très mobilisée sur l’équité des conditions de concurrence, alors qu’il existe bien sûr de multiples dimensions, à commencer par la dimension fiscale. Il existe aujourd’hui un enjeu entre les impôts auxquels sont soumis les plateformes et les acteurs plus traditionnels de l’économie française.
 
@@ -4118,7 +3929,6 @@ Il ne faut pas oublier l’effet que peut avoir le RGPD sur l’univers de la pu
 Comment vont évoluer l’écosystème de la publicité en ligne d’une part et les publicités sur les médias traditionnels d’autre part ? Certaines évolutions dépendent du législateur. Concernant la publicité à la radio, peut-être faudrait-il renoncer à ces mentions obligatoires qui pénalisent aujourd’hui énormément les radios et les publicitaires. Ce choix relève du législateur français ou européen, selon les cas. C’est une question d’arbitrage entre la promotion de la santé, par exemple dans le domaine des produits alimentaires, et le développement économique d’un secteur.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 Pour ce qui est de la télévision, la PQR était très opposée à tout desserrement des contraintes. D’autres acteurs craignaient d’être pénalisés par la plus grande liberté donnée à la télévision. Un premier pas a été fait.
 
@@ -4137,7 +3947,6 @@ M. Laurent Lafon, président. - Il me reste à vous remercier pour vos réponses
 Il était important de vous recevoir à ce stade, puisque le projet de loi relatif à la régulation et à la protection de l’accès aux oeuvres culturelles à l’ère numérique que nous aurons à examiner en première lecture dans un peu plus d’un mois sera présenté demain en conseil des ministres. Même si le contenu en est limité, cela n’interdit pas au législateur de l’enrichir, notamment sur la base de l’avis rendu par l’Autorité de la concurrence en février 2019 et de ce que vous venez de nous dire ce matin.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 Il me semble qu’il y a là matière à essayer d’avancer. Il était important de connaître l’avis de l’autorité indépendante que vous représentez, qui a une vision systémique de ce secteur.
 

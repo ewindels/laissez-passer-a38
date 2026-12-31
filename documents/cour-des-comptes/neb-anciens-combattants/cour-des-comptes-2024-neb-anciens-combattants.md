@@ -84,7 +84,6 @@ La mission a connu des aléas de gestion affectant exclusivement le programme 16
 Par ailleurs, 20,1 M€ d’économies ont été constatées au cours de l’exercice 2024 dont la majorité relève du programme 169 (16,4 M€). Elles sont principalement dues aux 15 M€ de moindres dépenses du droit à réparation en raison de difficultés à traiter l’augmentation du flux de dossiers. Des mesures discrétionnaires d’économies ont également été mises en œuvre pour un montant de 25,4 M€ (dont 15,8 M€ pour le programme 169, la majorité correspondant aux économies réalisées sur la politique de mémoire et l’action sociale de l’Office national des combattants et victimes de guerre pour un montant de 11,4 M€).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Enfin, 23,3 M€ de crédits ont été reportés de 2024 vers 2025. Ces reports correspondent uniquement à des fonds de concours « Contribution du FSE au financement du SMV ».
 
@@ -125,7 +124,6 @@ Pour réaliser ses objectifs, la mission fait appel à trois opérateurs, l’Of
 La mission se caractérise aussi par le rattachement de cinq dispositifs de dépenses fiscales (exonération, déduction voire réduction fiscale et octroi d’une demi-part supplémentaire) dont le montant est évalué à 598 M€, ce qui représente, par comparaison, 31 % des ressources budgétaires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission Anciens combattants, mémoire et liens avec la Nation
 
@@ -164,7 +162,6 @@ Les dépenses de guichet sont prévues en baisse significative de 42 M€ (solde
 Les dépenses discrétionnaires augmentent de 16,5 M€ pour atteindre 118,3 M€ en raison notamment du financement du droit à réparation envers les harkis et les autres personnes rapatriées d’Algérie, ouvert par la loi du 3 février 2022 (+ 9,2 M€), l’année 2024 étant la seconde année pleine du dispositif et ayant vu l’ouverture de 45 nouveaux sites ouvrant droit à indemnisation au titre de ce dispositif.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t147 pages=14 -->
 - **Titre** : évolution des prévisions de dépenses d’intervention de la mission en LFI (en €)
@@ -240,7 +237,6 @@ La mission a connu des aléas de gestion relevant exclusivement du programme 169
 Par ailleurs, 20,1 M€ d’économies ont été constatées au cours de l’exercice 2024 dont la majorité relève du programme 169 (16,4 M€). Elles sont principalement dues aux 15 M€ de moindres dépenses du droit à réparation en raison de difficultés à traiter l’augmentation du flux de dossiers. Des mesures discrétionnaires d’économies ont également été mises en œuvre pour un montant de 25,4 M€ (dont 15,8 M€ pour le programme 169, la majorité correspondant aux économies réalisées sur la politique de mémoire et l’action sociale de l’ONACVG pour un montant de 11,4 M€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Enfin, 23,3 M€ ont été reportés de 2024 vers 2025. Ces reports correspondent uniquement aux fonds de concours « Contribution du FSE au financement du SMV ».
 
@@ -291,7 +287,6 @@ En valeur, les crédits de paiement de la mission effectivement consommés, d’
 [^2]: 2 Action 8 : « liens armées jeunesse ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Dans le temps, et sur la période 2019-2024, cette stabilité apparaît en rupture avec la dynamique baissière constatée ces dernières années qui était de l’ordre de 4 % par an.
 
@@ -336,7 +331,6 @@ Les dépenses du titre 6, qui regroupent à la fois les dépenses dites de guich
 [^3]: 3 La CIVS est la commission chargée d’instruire le bien fondé des demandes d’indemnisation ou de restitution de biens en vue de les soumettre à la décision du Premier ministre. Placée sous l’autorité de la SGG, elle est installée à Paris et elle dispose d’une antenne à Berlin. 4 La LPM 2024-2030 a codifié le principe d’un droit à réparation intégrale à l’article L. 4123-2-2 du code de la défense. 5 Office national des combattants et victimes de guerre, l’Institution nationale des invalides et le Conseil national des communes « Compagnon de la Libération » (CNCCL).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 1 823 M€. Contrairement aux exercices précédents, elles augmentent de 7,6 M€ comparativement à l’exécution 2023 (1 816 M€) sous l’effet conjugué de stabilité des dépenses de guichet et de l’augmentation des dépenses discrétionnaires :
 
@@ -365,7 +359,6 @@ En 2024, 2025 et 2026, les plafonds de crédits alloués à la mission, hors con
 [^6]: 6 Cf. article 13 loi n° 2023-1195 du 18 décembre 2023 : Loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027 (1) - Légifrance (legifrance.gouv.fr)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t138 pages=22 -->
 - **Titre** : les plafonds de crédits alloués à la mission de 2023 à 2026
@@ -410,7 +403,6 @@ D’après le rapport sur l’impact environnemental du budget de l’État anne
 [^7]: 7 Voir avis du RFFIM sur le programme 169 dans le cadre de suivi de gestion.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les dépenses de la mission Anciens combattants, mémoire et liens avec la Nation relèvent de cette dernière catégorie. En effet, pour cette mission, la nature des dépenses et leur faible volume apparaissent comme insusceptibles d’affecter significativement l’environnement.
 
@@ -446,7 +438,6 @@ Ce programme rassemble trois dispositifs d’indemnisation en faveur de victimes
 - les victimes de spoliations intervenues du fait de législations antisémites en vertu du décret n° 2024-11 du 5 janvier 2024 instituant une commission pour la restitution des biens et l'indemnisation des victimes de spoliations antisémites et pris en application des articles L. 115-3, L. 115-4 et L. 451-10-1 du code du patrimoine;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - les orphelins dont les parents ont été victimes de persécutions antisémites en vertu du décret n° 2000-657 du 13 juillet 2000 ;
 
@@ -491,7 +482,6 @@ Pour mémoire, l’affiliation des PMI à l’action 02 et l’affiliation de l�
 Il est à noter enfin la création d’une activité nouvelle « droit à réparation intégrale » rattachée à la sous-action 02-21 « droits dérivés liés à l’invalidité ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### B - Présentation générale de l’exécution
 
@@ -558,7 +548,6 @@ Le taux global d’exécution du programme 169 est de 102, 3 % par rapport à la
 Pour procéder au paiement de l’allocation de reconnaissance du combattant et des pensions militaires d’invalidité, le programme 169 « Reconnaissance et réparation en faveur du monde combattant » verse des crédits au compte d’affectation spéciale (CAS) Pensions, géré par le service des retraites de l'État (SRE), sur son programme 743 « Pensions militaires d’invalidité et des victimes de guerre et autres pensions ». Le responsable du programme 743 se charge ensuite de servir les pensions aux bénéficiaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le solde cumulé du programme 743 au 31 décembre 2024 est excédentaire à hauteur de 6,2 M€, soit une diminution de 0,46 M€ par rapport au solde cumulé au 31 décembre 2023.
 
@@ -609,7 +598,6 @@ La DSNJ utilise depuis 2023 un nouveau modèle de comptabilité analytique afin 
 [^8]: 8 Le SMV s’appuie sur une politique partenariale avec les acteurs de la formation professionnelle, de l’insertion et de l’emploi, dont les collectivités locales. 9 Le ministère des armées n’a pas été en mesure de préciser les montants qui relevaient des régions et du FSE.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En termes de dépenses unitaires, la dépense d’alimentation par participant diminue de 20 % par rapport à 2023, passant de 9,5 € à 7,6 € pendant que la dépense de transport demeure strictement identique, à 11 € par participant.
 
@@ -652,7 +640,6 @@ Les mesures nouvelles prévues au PLF 2025 s’élèvent à 71 M€, partielleme
 - l’augmentation de la subvention pour charge d'investissement (SCI) versée à l’Institution nationale des invalides (+7,2 M€) pour financer les travaux de son schéma directeur d’infrastructure ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - 3 M€ supplémentaires alloués à l’ONAC-VG, notamment pour le plan blessés (dispositif
 
@@ -697,7 +684,6 @@ Les dépenses fiscales qui concernent le programme 169 représentent 31 % du bud
 Source : Cour des comptes
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t151 pages=36 -->
 - **Titre** : les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
@@ -737,7 +723,6 @@ Considérant qu’au regard de leurs coûts, l’évaluation régulière de ces 
 La mise en œuvre des dispositifs de la mission Anciens combattants, mémoire et liens avec la Nation s’appuie sur les trois opérateurs de l’État, rattachés au programme 169 : l’Office national des combattants et des victimes de guerre (ONAC-VG), l’Institution nationale des invalides (INI) et l’Ordre de la libération.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : ressources et dépenses des opérateurs (données budgétaires, en M€)
@@ -808,7 +793,6 @@ Pour financer ces deux dispositifs et notamment le DAR, l’office a utilisé en
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - La situation de l’Institution nationale des invalides
 

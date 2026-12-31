@@ -27,7 +27,6 @@ errata: []
 ##### Fonds d’ intervention régional Rapport d'activité 2023
 
 <!-- p. 3 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ## Sommaire
 
@@ -51,7 +50,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 <!-- sommaire -->
 - PARTIE 2 : BILAN D’EXÉCUTION DES MISSIONS DU FIR — p. 19
@@ -80,7 +78,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ###### Exemples de dispositifs nouvellement financés par le FIR
 
@@ -116,7 +113,6 @@ errata: []
 © Jeanne Accorsini
 
 <!-- p. 8 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Quelques éléments de référence relatifs au FIR
 
@@ -137,7 +133,6 @@ Depuis 2015 et l’article 56 de la LFSS, les missions du FIR sont articulées a
 - La promotion de la santé et la prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie (mission n°1) ; — L’organisation et la promotion de parcours de santé coordonnés ainsi que la qualité et la sécurité de l’offre sanitaire (mission n°2) ; — La permanence des soins et la répartition des professionnels de santé et des structures de santé sur le territoire (mission n°3) ; — L’efficience des structures sanitaires et médico- sociales et l’amélioration des conditions de travail de leurs personnels (mission n°4) ; — Le développement de la démocratie sanitaire (mission n°5).
 
 <!-- p. 9 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ### Le cadre de gouvernance et de pilotage du FIR
 
@@ -158,7 +153,6 @@ internes qui étudient, sur la base des rapports intermédiaires ou finaux remis
 Les crédits du FIR sont réputés fongibles, ce qui signifie que les ARS ont la possibilité juridique de redéployer librement les crédits qui leur sont affectés au sein des différentes missions financées dans le cadre du FIR. Cette absence de « fléchage » impératif offre ainsi aux ARS la possibilité de s’écarter de l’utilisation historique des crédits pour les redéployer au profit de l’amplification du financement de dispositifs existant, de l’accompagnement d’initiatives ou innovations régionales, voire de réponses à des situations d’urgence. Cette fongibilité est limitée juridiquement par le mécanisme de protection des enveloppes de crédits « prévention » et « médico-social », parfois appelé « fongibilité asymétrique », et par la sanctuarisation par la loi de crédits dévolus à certains dispositifs. Elle est également limitée, à la marge, du fait du besoin de mobilisation du FIR au profit de dispositifs dont le niveau de financement est fixé au niveau national (par exemple dans le cas des appels à projets pilotés au niveau national). Enfin, elle est structurellement contrainte du fait de la nature des dispositifs financés par le FIR. Celle-ci génère des besoins de financement incompressibles ou fortement rigides.
 
 <!-- p. 10 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 Des exceptions aux principes de fongibilité existent, notamment en ce qui concerne les enveloppes « prévention » et « médico-social » qui ne peuvent être utilisées pour le financement d’autres dispositifs. D’autres crédits pour le financement d’expérimentations nationales de télémédecine (programmes ETAPES) sont sanctuarisés par exception aux principes de fongibilité du FIR (pour plus d’informations sur ces dispositifs, se reporter à l’annexe 2).
 
@@ -189,7 +183,6 @@ Ainsi, si les crédits « prévention » sont restés dans le champ de l’ancie
 Si une assiette de 80 % du FIR était initialement envisagée pour appliquer la péréquation, cette part du FIR a été réduite à 60 %. Ont ainsi été exclus du périmètre de la péréquation : les crédits « prévention » sur lesquels la péréquation appliquée en 2012 continue d’être mise en œuvre ainsi qu’un certain nombre d’autres crédits rattachés à des dispositifs devant prendre en compte d’autres impératifs, notamment la répartition territoriale de l’offre de soins (dispositifs relatifs à la permanence des soins et les mesures relatives au pacte territoire santé notamment). Ce mécanisme de péréquation s’est appliqué dès l’année 2015 en anticipant la carte territoriale des régions de 2016. Il a été mis en œuvre de manière progressive en encadrant l’évolution des dotations de chaque région de sorte que l’évolution annuelle de la dotation d’une région au titre de la péréquation ne puisse conduire une baisse supérieure à 1 % au titre de la péréquation. Ainsi, la péréquation génère une cible de réduction des dotations FIR de six ARS au profit de l’augmentation du FIR de six autres ARS, qui sera atteinte en 2025. Les DOM (ARS La Réunion, Mayotte, Guadeloupe, Guyane et Martinique) sont exclus du champ d’application de la péréquation, les trois critères retenus amenant à des perspectives d’évolution à la baisse trop significatives pour ces territoires. La Corse a été retirée du dispositif de péréquation en 2017 pour la même raison.
 
 <!-- p. 11 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 <!-- tableau id=p011-t091 pages=11 -->
 - **Unité** : En 2023, l’impact de la péréquation aura été le suivant :
@@ -211,7 +204,6 @@ Si une assiette de 80 % du FIR était initialement envisagée pour appliquer la 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Bilan d’exécution 2023
 
@@ -234,7 +226,6 @@ En 2023, les priorités ministérielles relatives aux financements du FIR se son
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 <!-- tableau id=p014-t102 pages=14 -->
 - **Titre** : Tableau de répartition annexé à l’arrêté du 18 septembre 2023, montants en k€ :
@@ -265,7 +256,6 @@ En 2023, les priorités ministérielles relatives aux financements du FIR se son
 (1) : crédits mentionnés au a) de l’article L1435-9 du code de la santé publique (2) : crédits mentionnés au b) de l’article L1435-9 du code de la santé publique (3) :  A l’exception d’une liste réduite d’exceptions, l’ensemble des ressources du FIR est fongible, c’est-à-dire qu’il appartient à chaque directeur d’agence régionale de santé d’en décider des modalités d’usage (circulaire FIR du 16 février 2022) (4) : Crédits sanctuarisés : par exception aux principes généraux du fonds d’intervention régional, les crédits sanctuarisés ne peuvent être employés à d’autres usages que ceux au titre desquels ils ont été délégués
 
 <!-- p. 15 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 <!-- tableau id=p015-t102 pages=15 -->
 | Crédits sanctuarisés (4) › Niveau de dotation "sanctuarisé" | dont enveloppe protégée "prévention" (1) | dont enveloppe protégée "médico-social" (2) |
@@ -292,7 +282,6 @@ En 2023, les priorités ministérielles relatives aux financements du FIR se son
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ###### Répartition des dotations du FIR en 2023
 
@@ -309,7 +298,6 @@ En 2023, les priorités ministérielles relatives aux financements du FIR se son
 ###### Enveloppe non protégée : 83 %
 
 <!-- p. 17 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 <!-- tableau id=p017-t131 pages=17 -->
 - **Titre** : Évolution des délégations de crédits aux ARS (en M€) (campagne 2022 et campagne 2023)
@@ -338,7 +326,6 @@ En 2023, les priorités ministérielles relatives aux financements du FIR se son
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ### La ventilation des dépenses par mission
 
@@ -370,7 +357,6 @@ En 2023, le montant des dépenses des budgets FIR des ARS s’élève à 5 310,5
 Parcours de santé coordonnés, qualité et sécurité de l’offre sanitaire et médico-sociale 24,7 % • Mission 3 : Permanence des soins
 
 <!-- p. 19 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ©Tristan Reynaud
 
@@ -385,7 +371,6 @@ Parcours de santé coordonnés, qualité et sécurité de l’offre sanitaire et
 # MISSION 1 : Prom Promotion de la santé et prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie
 
 <!-- p. 23 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Le périmètre de la mission 1
 
@@ -414,7 +399,6 @@ La loi prévoit la possibilité de prendre en charge des dépenses liées à la 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ###### Répartition des dépenses au sein de la mission 1
 
@@ -435,7 +419,6 @@ La loi prévoit la possibilité de prendre en charge des dépenses liées à la 
 ###### que des risques environnementaux
 
 <!-- p. 25 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2023
 
@@ -460,7 +443,6 @@ L’augmentation du nombre de maladies dépistées en France dans le cadre du d�
 Montants 2023 (en CP) : 12,3 M€ contre 10,3 M€ en 2022 (imputation 1.2.27).
 
 <!-- p. 26 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ### Plan national anti-chutes des personnes âgées
 
@@ -497,7 +479,6 @@ Montants 2023 (en CP) : 14,9 M€ contre 12,6 M€ en 2022 (imputation 1.2.22).
 Organisation et promotion de parcours de santé coordonnés et amélioration de la qualité et de la sécurité de l’offre sanitaire et médico-sociale
 
 <!-- p. 29 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Le périmètre de la mission 2
 
@@ -524,7 +505,6 @@ et organisations entre structures). Ils financent également l’exercice plurid
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ###### Répartition des dépenses au sein de la Mission 2
 
@@ -553,7 +533,6 @@ et organisations entre structures). Ils financent également l’exercice plurid
 ©Shutterstock/Tommy Larey
 
 <!-- p. 31 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2023
 
@@ -574,7 +553,6 @@ Les financements FIR permettent d’accompagner la structuration des filières d
 Montants 2023 (en CP) : 3,9 M€ contre 0,9 M€ en 2022 (imputation 2.3.33).
 
 <!-- p. 32 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ### Lits à la demande en psychiatrie
 
@@ -615,7 +593,6 @@ Montants 2023 (en CP) : 157, 5 M € contre 64,5 M€ en 2022 (imputation 2.3.28
 # MISSION 3 : Per Permanence des soins et amélioration de la répartition des professionnels et des structures de santé sur le territoire
 
 <!-- p. 35 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Le périmètre de la mission 3
 
@@ -640,7 +617,6 @@ en établissements et en ambulatoire (rémunérations des médecins, actions d�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ###### Répartition des dépenses au sein de la mission 3
 
@@ -665,7 +641,6 @@ en établissements et en ambulatoire (rémunérations des médecins, actions d�
 ©Gwenn Dubourthoumieu
 
 <!-- p. 37 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2023
 
@@ -690,7 +665,6 @@ L’exercice en pratique avancée fait partie intégrante de la démarche de tra
 Montants 2023 (en CP) : 10,6 M€ contre 9,5 M€ en 2022 (imputation 3.4.10).
 
 <!-- p. 38 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ### Psychologues et infirmiers de pratique avancée (IPA) pour les lieux d’hébergement et d’accueil
 
@@ -727,7 +701,6 @@ Montants 2023 (en CP) : 54,7 M€ contre 35,3 M€ en 2022 (imputation 3.7).
 # MISSION 4 : Ef Efficience des structures sanitaires et médico-sociales et amélioration des conditions de travail de leurs personnels
 
 <!-- p. 41 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Le périmètre de la mission 4
 
@@ -738,7 +711,6 @@ des actions visant à améliorer la performance des structures sanitaires, des o
 ©Jeanne Accorsini
 
 <!-- p. 42 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 <!-- tableau id=p042-t090 pages=42 -->
 - **Titre** : Tableau des dépenses FIR 2021-2023 pour la mission 4 (en CP, en M€)
@@ -765,7 +737,6 @@ des actions visant à améliorer la performance des structures sanitaires, des o
 Le fort accroissement de la ligne 4.98 en 2023 s’explique par l’imputation du fonds d’aide exceptionnelle destiné aux établissements et services médico-sociaux du grand âge.
 
 <!-- p. 43 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ###### Répartition des dépenses au sein de la mission 4
 
@@ -792,7 +763,6 @@ Le fort accroissement de la ligne 4.98 en 2023 s’explique par l’imputation d
 ###### 1,9 % Efficience dans les structures sanitaires (hors RH)
 
 <!-- p. 44 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2023
 
@@ -813,7 +783,6 @@ Face aux difficultés financières que rencontrent les EHPAD et les services à 
 # MISSION 5 : Dé Développement de la démocratie sanitaire
 
 <!-- p. 47 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # Le périmètre de la mission 5
 
@@ -842,7 +811,6 @@ d’une part de toute action visant à améliorer la prise en compte des attente
 ###### 45,5 % Recueil de la parole des usagers et citoyens
 
 <!-- p. 48 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 Cette mission correspond aux actions visant à renforcer l’exercice de la démocratie sanitaire dans le cadre notamment des thématiques suivantes :
 
@@ -865,7 +833,6 @@ En revanche, la mission 5 ne finance pas :
 - Les actions de formation de base menées directement par les Uraass. En effet, une subvention nationale du FNDS est versée directement à France Asso Santé pour financer toutes les actions de formations de base qu’elle organise (y compris à travers ses délégations régionales) ; — Le fonctionnement et les activités des Uraass (qui relèvent désormais de l’enveloppe financière allouée directement à France Asso Santé par le FNDS).
 
 <!-- p. 49 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ### FOCUS
 
@@ -896,7 +863,6 @@ De nombreux projets issus du CNR santé ont été amorcés en 2023 grâce à des
 ©Tristan Reynaud
 
 <!-- p. 52 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ## Annexe n° 1
 
@@ -921,7 +887,6 @@ FATESAT : Fonds d’accompagnement de la transformation des ESAT FIR : fonds d�
 ###### GEM : groupe d’entraide mutuelle GHT : groupement hospitalier de territoire
 
 <!-- p. 53 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 # H
 
@@ -952,7 +917,6 @@ SAAD : Service d’aide et d’accompagnement à domicile SAMU : service d’aid
 URPS : union régionale des professionnels de santé UNAASS : union nationale des associations agréées d’usagers du système de santé URAASS : union régionale des associations agréées d’usagers du système de santé
 
 <!-- p. 54 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ## Annexe n°2
 
@@ -977,7 +941,6 @@ de la gestion du fonds ; — Arrête le bilan annuel du FIR.
 Le secrétariat général des ministères chargés des affaires sociales (SGMCAS) coordonne, en lien avec l’ensemble des directions du ministère et la Caisse nationale de solidarité et de l’autonomie (CNSA), le pilotage opérationnel du FIR. Cette action s’incarne notamment au travers de la préparation des grands rendez-vous budgétaires et de l’élaboration du rapport d’activité FIR remis au Parlement. Le SGMCAS assure également le pilotage du plan d’amélioration continue du FIR et le respect de ses principes spécifiques définis par le législateur, notamment en matière de non-fléchage des crédits. Il anime en outre, depuis 2019, l’exercice de dialogue de gestion annuel FIR avec l’ensemble des ARS. Au sein du SGMCAS, la direction des finances, des achats et des services (DFAS) assure le rôle de tutelle budgétaire des ARS, ce qui inclut l’approbation des budgets FIR.
 
 <!-- p. 55 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ###### AU NIVEAU RÉGIONAL
 
@@ -1012,7 +975,6 @@ En revanche, les ARS peuvent s’écarter du montant délégué au titre de ces 
 L’article 36 de la LFSS 2014 concernant le programme Expérimentations de télémédecine pour l’amélioration des parcours en santé (ÉTAPES), ainsi que l’article 92 de la loi du 26 janvier 2016 de modernisation de notre système de santé, pour l’accompagnement d’une série de projets, portent dérogation au principe de fongibilité : les crédits délégués au titre de ces dispositifs ne peuvent être affectés au financement d’autres activités.
 
 <!-- p. 56 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ## Annexe n° 3
 
@@ -1045,7 +1007,6 @@ Le décret n°2012-271 du 27 février 2012 relatif au fonds d’intervention ré
 Modifié par ordonnance n°2018-20 du 17 janvier 2018 – art. 10 Un fonds d’intervention régional finance, sur décision des agences régionales de santé, des actions, des expérimentations et, le cas échéant, des structures concourant :
 
 <!-- p. 57 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 1° À la promotion de la santé et à la prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie ; 2° À l’organisation et à la promotion de parcours de santé coordonnés ainsi qu’à la qualité et à la sécurité de l’offre sanitaire et médico-sociale ; 3° À la permanence des soins et à la répartition des professionnels et des structures de santé sur le territoire ; 4° À l’efficience des structures sanitaires et médico-sociales et à l’amélioration des conditions de travail de leurs personnels ; 5° Au développement de la démocratie sanitaire.
 
@@ -1072,7 +1033,6 @@ national de pilotage des agences régionales de santé (CNP), les modalités de 
 Modifié par loi n°2017-1836 du 30 décembre 2017 – art. 69 Les orientations nationales du fonds sont déterminées par le Conseil national de pilotage des agences régionales de santé.
 
 <!-- p. 58 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 La répartition régionale des crédits est fixée chaque année par arrêté des ministres chargés de la santé, du budget, de la sécurité sociale, des personnes âgées et des personnes handicapées, après avis du conseil national de pilotage des agences régionales de santé. Les crédits du fonds, délégués aux agences régionales de santé, sont gérés dans le cadre du budget annexe mentionné à l’article L. 1432-5. Le paiement des dépenses des budgets annexes des agences régionales de santé peut être confié, par arrêté des ministres chargés de la santé, du budget et de la sécurité sociale, à un organisme chargé de la gestion d’un régime obligatoire de l’assurance maladie lorsque les sommes sont directement versées aux professionnels de santé. Les crédits des budgets annexes non consommés en fin d’exercice peuvent être reportés sur l’exercice suivant, dans la limite d’un plafond fixé par arrêté des ministres chargés de la sécurité sociale et de la santé. Les sommes notifiées par les agences régionales de santé au titre d’un exercice pour des actions, expérimentations et structures financées par les crédits du fonds sont prescrites au 31 décembre du troisième exercice suivant celui de leur notification. Les crédits non consommés qui ne sont pas reportés sur l’exercice suivant et les crédits correspondant aux sommes notifiées prescrites sont pris en compte pour le calcul du montant des crédits attribués l’année suivante au titre du fonds d’intervention régional fixé par l’arrêté mentionné au deuxième alinéa du présent article. En vue d’assurer un suivi de l’utilisation des dotations affectées au fonds d’intervention régional, le ministre chargé de la santé est informé de l’exécution des budgets annexes, dans des conditions fixées par décret. Un bilan de l’exécution des budgets et des comptes de l’année précédente, élaboré sur la base des données transmises par chaque agence régionale de santé, est adressé au Parlement avant le 15 octobre de chaque année. Ce bilan contient notamment une analyse du bien-fondé du périmètre des actions mentionnées à l’article L. 1435-8, de l’évolution du montant des dotations régionales annuelles affectées au fonds ainsi qu’une explicitation des critères de répartition régionale.
 
@@ -1093,7 +1053,6 @@ Le I précise les principales actions relevant de la mission 1 du FIR : promotio
 Le II précise les principaux dispositifs et actions relevant de la mission 2 du FIR : organisation et promotion de parcours de santé coordonnés ainsi que la qualité et la sécurité de l’offre sanitaire et médico-sociale. II.-Au titre des missions mentionnées au 2° de l’article L. 1435-8, le fonds participe notamment au financement : 1° Du développement des parcours de santé coordonnés et des modes d’exercice dont l’objectif est d’expérimenter de nouvelles pratiques, organisations ou coopérations entre les structures sanitaires et médico-sociales et les professionnels de santé, en particulier grâce aux systèmes d’information de santé ; 2° Des réseaux de santé mentionnés à l’article L. 6321-1 ; 3° Des actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre sanitaire ;
 
 <!-- p. 59 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 4° Des actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre médico-sociale, particulièrement lorsque la complexité et l’urgence des situations le nécessitent ; 5° Des actions favorisant un exercice pluridisciplinaire et regroupé des professionnels de santé ; 6° Des actions des centres périnataux de proximité mentionnés à l’article R. 6123-50, en vue d’améliorer la qualité et la sécurité des soins.
 
@@ -1108,7 +1067,6 @@ Le V précise que la mission 5 du FIR : développement de la démocratie sanitai
 du FIR : professionnels, collectivités publiques, organismes quel que soit leur statut et prestataires extérieurs dans le respect des contrats passés selon les règles de la commande publique Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 1 Les sommes engagées par les agences régionales de santé au titre des missions mentionnées à l’article R. 1435-16 sont versées aux professionnels, aux collectivités publiques ou aux organismes, quel que soit leur statut, chargés de leur mise en œuvre. Les rémunérations forfaitaires engagées au titre du 1° du III de l’article
 
 <!-- p. 60 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 R. 1435-16 peuvent être attribuées au centre de santé employant un médecin salarié qui participe à la permanence des soins. Le fonds d’intervention régional peut également rémunérer des prestataires extérieurs qui contribuent à ces missions, dans le cadre de contrats passés selon les règles de la commande publique. Les articles R. 1435-30, R. 1435-31 et R. 1435-33 ne s’appliquent pas à ces rémunérations.
 
@@ -1137,7 +1095,6 @@ Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Les ministres en 
 - Article R. 1435-28 du CSP relatif à l’élaboration annuelle du budget du FIR par chaque DGARS et à sa transmission pour information au CNP
 
 <!-- p. 61 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 Modifié par décret n°2012-1247 du 7 novembre 2012 – art. 2 (V) Dans le cadre des orientations définies par le Conseil national de pilotage des agences régionales de santé et de celles résultant du projet régional de santé, le directeur général de l’agence régionale de santé établit chaque année un budget du fonds dans la région, qu’il transmet pour information au Conseil national de pilotage.
 
@@ -1168,7 +1125,6 @@ Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Les organismes d�
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 En cas d’inexécution partielle ou totale des engagements prévus au contrat mentionné à l’article R. 1435-30, le directeur général de l’agence régionale de santé adresse au titulaire du contrat une mise en demeure motivée de prendre, dans un délai d’un mois, les mesures nécessaires au respect de ses engagements. Le titulaire du contrat peut présenter des observations écrites ou orales dans ce délai. Compte tenu de ces éléments de réponse, ce délai peut être renouvelé une fois pour la même durée. Si, au terme du délai accordé par l’agence régionale de santé, les mesures nécessaires au respect des engagements n’ont pas été prises sans justification valable, le directeur général de l’agence régionale de santé peut modifier ou résilier le contrat. Il peut décider le reversement de tout ou partie des financements déjà versés au titre des engagements non mis en œuvre.
 
 <!-- p. 62 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 - Article R. 1435-34 du CSP relatif à l’évaluation des actions financées par le FIR et au rapport annuel sur le FIR élaboré par les ARS
 
@@ -1185,7 +1141,6 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le Conseil nationa
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le fonds d’intervention régional est soumis au contrôle économique et financier de l’État dans les conditions fixées par le décret n° 55-733 du 26 mai 1955.
 
 <!-- p. 64 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ## Annexe n°4
 
@@ -1218,7 +1173,6 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le fonds d’inter
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 <!-- tableau id=p065-t273 pages=65 -->
 | Mission 3 › 2022 | Mission 4 › 2023 | 2022 | 2023 | Mission 5 › 2022 | 2023w |
@@ -1245,7 +1199,6 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le fonds d’inter
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 ## Annexe n°5
 
@@ -1485,7 +1438,6 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le fonds d’inter
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2023 -->
 
 <!-- p. 76 -->
 

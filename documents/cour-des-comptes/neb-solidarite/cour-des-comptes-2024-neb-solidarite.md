@@ -97,7 +97,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - C - Des indicateurs de performance précisés — p. 53
@@ -138,7 +137,6 @@ Les dépenses fiscales rattachées à la mission sont évaluées à 12 663 M€ 
 [^1]: 1 Dernière estimation figurant dans l’annexe Voies et moyens du PLF 2025.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Les principales observations
 
@@ -187,7 +185,6 @@ Avec 31,098 Md€, la mission représente 7 % des crédits de paiement du budget
 [^4]: 4 Le programme 124 est fusionné avec le programme support de la mission Travail et emploi (programme 155) en LFI 2025 afin notamment de générer des gains d’efficacité en matière de pilotage.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : les dépenses de la mission par programme - exécution 2024 (CP, en Md€)
 
@@ -278,7 +275,6 @@ En 2024 la mission est affectée par des mesures de périmètre et de transferts
 Au sein de la mission, deux nouvelles actions ont été créées en 2024, l’action 23 du programme 304 relative au Pacte des solidarités dotée de 205,7 M€ en AE et CP et l’action 26 du programme 137 relative à l’aide universelle d’urgence pour les victimes de violences conjugales dotée de 13 M€ en AE et en CP.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### B - Une évolution tendancielle toujours importante des principales dépenses de guichet
 
@@ -335,7 +331,6 @@ Par rapport à la LFI 2024, l’exécution 2024 présente un écart de - 41,4 M�
 - sur le programme 157, l’écart de – 65 M€ en AE et de – 66 M€ en CP, correspond essentiellement à la moindre montée en charge de la déconjugalisation de l’AAH ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : de la LFI à l’exécution (CP, en M€)
 
@@ -388,7 +383,6 @@ Le programme 157 a fait l’objet d’un gel supplémentaire à hauteur de 149,3
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### C - Des annulations de crédits dont les effets ont été limités
 
@@ -473,7 +467,6 @@ Seul le programme 124 – Conduite et soutien des politiques sanitaires et socia
 Le plafond d’emplois de la mission Solidarité, insertion et égalité des chances voté pour 2024 en LFI était de 5 074 équivalents temps plein travaillés (ETPT), soit une hausse de 75 ETPT par rapport au plafond voté en LFI 2023 (4 999 ETPT). Il est actualisé à 5 086 ETPT par deux décrets de transferts en gestion. La loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024 n’a en revanche pas modifié le plafond d’emplois. L’exécution 2024 est de 5 062 ETPT.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le plafond d’emplois est relativement stable depuis 2021. La réforme de l’organisation territoriale de l’État (OTE) avait conduit, entre 2019 et 2021, à une diminution de près de moitié des effectifs rattachés à la mission, à la suite des transferts vers les ministères de l’intérieur et de l’éducation nationale.
 
@@ -550,7 +543,6 @@ Il est enfin à noter que d’importants redéploiements de crédits (8 M€, do
 [^7]: 7 Données provisoires en cours de consolidation. 8 Ce qui s’est traduit par une annulation de 8,3 M€ en loi de fin de gestion.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t138 pages=22 -->
 - **Titre** : Tableau n° 4 : les dépenses de personnel 2023/2024 portées par le programme 124
@@ -612,7 +604,6 @@ Deux dispositifs dominent, en montant, les dépenses d’intervention : l’allo
 [^9]: 9 L’augmentation des crédits dédiée à l’action « affaires européennes et internationales » est notamment liée à l’augmentation du versement des indemnités de changement de résidence (ICRE) des conseillers aux affaires sociales en poste à l’étranger, ce montant étant très fluctuant en fonction des années car variable en fonction des arrivées/départs des conseillers et de leur situation familiale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -675,7 +666,6 @@ Sur les autres programmes, les restes à payer sont moindres en raison de la str
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### V - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -706,7 +696,6 @@ D’autre part, le Pacte des solidarités (action 23), comme la Stratégie de pr
 [^11]: 11 L’action 19 a été conservée en 2024 pour solder les engagements pluriannuels pris lors de la dernière année de la Stratégie de lutte contre la pauvreté. 12 En LFI 2024, 1 558 M€ pour la recentralisation du RSA et 448 M€ pour les primes de fin d’année.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### A - Une dépense de prime d’activité qui demeure soutenue en dépit d’une légère baisse en 2024
 
@@ -721,7 +710,6 @@ La dépense annuelle de prime d’activité s’est finalement établie en 2024 
 [^13]: 13 DREES, Minima sociaux, Edition 2024. 14 Outre l’effet barème lié à la revalorisation du montant forfaitaire au 1er avril 2024, elle intègre une hypothèse de légère hausse des effectifs de bénéficiaires, à 4,57 millions de foyers en moyenne annuelle, et anticipe l’incidence de la dynamique de l’emploi salarié. 15 Ce montant ne tient pas compte des frais de gestion de la Cnaf (à hauteur de 44 M€ en 2024).
 
 <!-- p. 29 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 29 -->
 
 Le « montant net social » et la « solidarité à la source »
 
@@ -746,7 +734,6 @@ Le montant ouvert en LFI 2024 pour la prime d’activité est de 10 660,2 M€ e
 [^16]: 16 Article R. 844-1 du code de la sécurité sociale. 17 Cette différence entre les AE et les CP trouve son origine dans l’application d’une « cale différenciée » en AE et CP sur la ligne de la prime d’activité de 1 161 334 €.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le décret n° 2024-124 du 21 février 2024 a annulé 50 M€ en AE/CP sur le programme 304, dont 37 M€ sur la prime d’activité (ces annulations ont porté sur une partie de la réserve de précaution). A cela, est venu s’ajouter, dès le mois de février 2024, un surgel de 173 M€, dont 24 M€ au titre de mesures d’économies. Ces économies devaient être réalisées au moyen d’une mesure d’ordre paramétrique, mais n’ont en définitive pas été mises en œuvre en 2024. Un deuxième surgel de 299 M€ est intervenu en juillet 2024.
 
@@ -765,7 +752,6 @@ Les sous-indicateurs de la part des foyers bénéficiaires de la prime d'activit
 [^18]: 18 La bonification est ouverte, pour une personne seule, lorsque le revenu d’activité mensuel dépasse 0,5 SMIC. Ainsi, les personnes bénéficiant de bonification occupent une activité relativement stable et rémunératrice, témoignant d’une plus grande autonomie financière que les bénéficiaires de la prime d’activité non bonifiée.
 
 <!-- p. 31 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 31 -->
 
 2022) et se situe en deçà de la cible 2023 (à 41 %). Dans ce contexte, la cible 2024 semble difficile à atteindre (40 %).
 
@@ -784,7 +770,6 @@ En 2024, les crédits exécutés (464 M€) ont été supérieurs au montant ouv
 [^19]: 19 À condition que ces personnes soient le conjoint, le partenaire lié par un pacte civil de solidarité ou le concubin de l'intéressé ou soient à sa charge.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### C - Une dépense de RSA recentralisée qui mérite des indicateurs de suivi
 
@@ -811,15 +796,12 @@ Globalement les dépenses de RSA recentralisé (1 616 M€) s’établissent en 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 33 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 [^20]: 20 Ce choix a été critiqué par la Cour dans son rapport « Le revenu de solidarité active », publié en janvier 2022, au motif que « la recentralisation « à la carte » du financement de l’allocation à la charge de l’État ne constitue pas une réponse globale et soutenable à une difficulté qui concerne tous les départements, alors qu’elle affaiblit par ailleurs l’identité « décideur = financeur », au cœur de la décentralisation du RMI ».
 
 <!-- p. 33 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 33 -->
 
 Source : DGCS
 
@@ -836,7 +818,6 @@ L’action 16 relative à la Protection juridique des majeurs constitue la deuxi
 Cette tendance intègre pour les services mandataires l’augmentation du nombre de mesures de protection juridiques (+ 1,6 %) et l’augmentation du coût de la masse salariale ; et pour les mandataires individuels la hausse du nombre de mesures de protection (+ 7,6 %) et le profil des personnes protégées, qui se paupérisent.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le taux d’exécution de l’action 16 est de 99,6 % en AE et en CP, présentant donc une légère sous-exécution. Concernant les services tutélaires, l’écart à la LFI est de 2,9 M€ en AE et 2,8 M€ en CP. Il s’explique principalement par la sous-consommation de l’enveloppe dédiée au financement de projets et d’expérimentation (1,4 M€ consommés sur les 2,5 M€ programmés). Pour les crédits correspondant aux mandataires individuels, le taux d’exécution est de 99 % en AE et CP, en légère progression par rapport à l’exercice 2022 (97 %). Enfin, les crédits finançant l’information et le soutien des tuteurs familiaux ont connu un taux d’exécution de 94 % en AE et de 95 % en CP.
 
@@ -862,7 +843,6 @@ La protection juridique des majeurs fait l’objet de plusieurs chantiers de mod
 - une liste nationale des mandataires judiciaires à la protection des majeurs habilités et des délégués aux prestations familiales habilités (« liste blanche ») pour garantir l’authentification du mandataire en fonction de son périmètre d’habilitation et sécuriser les accès au programme Mandoline ;
 
 <!-- p. 35 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 35 -->
 
 - la liste des mandataires judiciaires à la protection des majeurs et des délégués aux prestations familiales radiés et suspendus au niveau national (« liste grise ») qui permettra de sécuriser la délivrance des habilitations de mandataires.
 
@@ -894,7 +874,6 @@ Le taux d’exécution est de 94,6 % en AE et en CP. Cependant, compte tenu des 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Source : DGCS
 
@@ -917,7 +896,6 @@ Le financement du dispositif d’accueil des mineurs non accompagnés (MNA) par 
 [^21]: 21 Instruction DGCS/SD2B/DGS/SP1/2024/72 du 14 août 2024 relative à la contractualisation préfet/agence régionale de santé (ARS)/conseil départemental en prévention et protection de l'enfance pour l’année 2024
 
 <!-- p. 37 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 37 -->
 
 La LFI 2024 a ouvert des crédits à hauteur 100 M€ en AE et en CP (dont 32,3 M€ issus d’un amendement parlementaire). En LFG les crédits ont été minorés de - 6 M€. L’exécution 2024 s’est élevée à 93,85 M€ contre 79,56 M€ en 2023.
 
@@ -965,7 +943,6 @@ Après une baisse des flux d’arrivée initiée en 2019, la tendance est repart
 Si la budgétisation a été un peu supérieure à l’exécuté, elle l’a notamment été à cause d’un amendement parlementaire qui a augmenté de 32,3 M€ l’enveloppe des crédits dédiés au financement des mineurs non accompagnés qui était prévue en PLF 2024. Ainsi la budgétisation a gagné en pertinence après plusieurs exercices au cours desquels avaient été relevées des difficultés de prévision au regard de la forte variabilité des arrivées.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La LFI 2025 porte une enveloppe de 101,3 M€, soit + 1,3 M€ par rapport à la LFI 2024 sur la base d’une hypothèse de 7 800 jeunes supplémentaires.
 
@@ -992,7 +969,6 @@ Avec 281,1 M€ en LFI 2024, le programme 304 représente près de la moitié de
 [^22]: 22 Les Conseils départementaux sont invités à contractualiser avec l’État sur trois axes du Pacte des solidarités : la prévention de la pauvreté dès le plus jeune âge, l’accès aux droits essentiels et la transition écologique solidaire. Les Métropoles ont vocation à s'engager sur l’ensemble des quatre axes. Les alliances locales entre l’État, les associations, ainsi que les collectivités territoriales visent à soutenir des initiatives locales alignées sur les axes du Pacte.
 
 <!-- p. 39 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 39 -->
 
 - le plan pour la santé nutritionnelle des enfants et des jeunes avec la tarification sociale des cantines (36,5 M€) et les petits déjeuners à l’école (17 M€) ;
 
@@ -1058,14 +1034,12 @@ Avec 202 M€ de crédits exécutés en AE et 198,9 M€ en CP, les taux d’ex�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Source : DGCS
 
 Certaines sous-actions ont été sous-consommées :
 
 <!-- p. 41 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 41 -->
 
 - D’une part, l’essentiel des crédits pour la lutte contre la malnutrition infantile ayant vocation à être exécutés sur le programme 230 - Vie de l’élève, dont le ministère chargé de l’Éducation nationale est responsable. Un transfert de 23 M€ est intervenu par décret en gestion 2024, afin de financer la mesure des petits déjeuners gratuits à l’école. En conséquence, seuls 200 000 €, destinés au programme de coaching parental sur l’alimentation infantile (programme Malin), figurent dans l’exécution budgétaire 2024.
 
@@ -1090,7 +1064,6 @@ L’aide alimentaire consiste en la mise à disposition de denrées aux personne
 [^23]: 23 Seul l’indicateur de performance 28 1.1 – Nombre d’élèves bénéficiant de repas à la cantine à un tarif inférieur ou égal à 1€ correspond à une mesure financée dans ce pacte.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 - la contribution de la France au FSE + (11,2 M€ AE/CP) qui finance à hauteur de 90 % les marchés centralisés de denrées passés par l’établissement FranceAgriMer (FAM) 24 ensuite redistribuées aux réseaux associatifs25 ;
 
@@ -1127,15 +1100,12 @@ L’aide alimentaire consiste en la mise à disposition de denrées aux personne
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 43 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 [^24]: 24 Chaque campagne annuelle du FSE+ repose sur le versement à France AgriMer (FAM), intervenant comme organisme intermédiaire avec les associations, d’une contribution nationale sur le programme 304 à hauteur de 10 % du montant total annuel des dépenses prévues. D’autre part, la Commission rembourse à FAM 90 % du montant des dépenses réalisées, financées pour partie par la trésorerie de l’organisme. 25 La Fédération française des banques alimentaires (FFBA), la Croix rouge française, les Restaurants du cœur et le Secours populaire français.
 
 <!-- p. 43 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 43 -->
 
 Source : DGCS
 
@@ -1158,7 +1128,6 @@ Les dépenses du programme connaissent une hausse ininterrompue depuis plusieurs
 [^26]: 26 Arrêté du 14 mars 2024 relatif au report général des crédits
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le programme est constitué de deux actions, la première (action 12 : Allocation et aides en faveur des personnes handicapées) portant l’allocation aux adultes handicapés (AAH), qui représente elle-même 89 % des crédits disponibles du programme, constitue le principal point d’attention compte tenu de l’augmentation continue des dépenses qui y sont associées.
 
@@ -1183,7 +1152,6 @@ Dans ce contexte, l’augmentation de la dépense consacrée à l’AAH sur moye
 [^27]: 27 Il est rappelé que l’AAH est cumulable avec d’autres ressources et prend alors un caractère différentiel dans ses modalités de calcul.
 
 <!-- p. 45 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 45 -->
 
 Plusieurs raisons peuvent expliquer l’augmentation du nombre de bénéficiaires de l’AAH et de la dépense associée, au-delà de l’effet mécanique de la revalorisation du barème en fonction de l’inflation28 : la forte visibilité de cette prestation, des réformes favorables aux bénéficiaires, le faible taux de sortie du dispositif ainsi que l’extension du champ et de la reconnaissance du handicap ces dernières années.
 
@@ -1200,7 +1168,6 @@ Quelques mesures d’économie ont été mises en œuvre ces dernières années,
 [^28]: 28 Le montant mensuel de l’AAH est revalorisé au 1er avril de chaque année en application de l’article L. 161-25 du code de la sécurité sociale. Il a été revalorisé en avril 2024 de 4,6 % pour atteindre 1 016,05 €. 29 Loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat. Le décret n° 2023-360 du 11 mai 2023 supprime à compter du 1er octobre 2023 les dispositions relatives aux majorations du plafond des ressources et à l’abattement forfaitaire sur les revenus du conjoint. 30 Le calcul de l’AAH reste toutefois conjugalisé pour les personnes déjà bénéficiaires de la prestation à l’entrée en vigueur de la réforme et qui seraient perdants à la déconjugalisation. 31 Note Cnaf-Drees 2022-116. 32 Article 136 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’État s’est par ailleurs récemment efforcé de mettre en place des outils de maîtrise de la dépense d’AAH, notamment en favorisant l’harmonisation des pratiques des MDPH et en œuvrant à renforcer leurs dispositifs de contrôle interne. Mais ces dispositifs restent pour l’heure insuffisamment développés, ainsi que l’a relevé la Cour dans son rapport sur la certification des comptes du régime général de sécurité sociale pour 2023, dans le chapitre concernant la branche autonomie.
 
@@ -1223,7 +1190,6 @@ L’exécution de l’AAH pour 2024 s’est élevée à 13,681 Md€, soit 22 M�
 [^33]: 33 LFI 2024 (13,703 Md€) = LFI 2023 (12,532 Md€) + 1277 M€ (tendanciel) – 120 M€ (économies) + 13,4 M€ (maintien de la RSDAE). 34 La DGCS inclut dans le tendanciel pour 2024 les effets de la déconjugalisation de la prestation entrée en vigueur en 2023. 35 Note DANSE 2024-036 du 28 octobre 2024 Prévisions actualisées de dépenses de l’AAH à l’horizon 2028.
 
 <!-- p. 47 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 47 -->
 
 Le décret n° 2024-124 du 21 février 2024 a annulé 230 M€ sur le programme 157. Il a été décidé de faire porter ces annulations sur l’AAH, par anticipation d’une moindre montée en charge de la déconjugalisation. Un surgel supplémentaire de la réserve de précaution est intervenu le 16 juillet 2024, à hauteur de 149,3 M€ pour le programme 157.
 
@@ -1238,7 +1204,6 @@ Depuis fin 2013, la croissance des effectifs de l’AAH est quasi exclusivement 
 [^36]: 36 Exécution prenant en compte la dette de 72 M€ de l’Etat auprès de la sécurité sociale. 37 Note DANSE 2024-036 du 28 octobre 2024 Prévisions actualisées de dépenses de l’AAH à l’horizon 2028 38 Depuis 2017, la progression des effectifs de l’AAH-2 s’établit comme suit : + 7,1 % en 2017, + 5,5 % en 2018, + 4,6 % en 2019, + 4,0 % en 2020, + 2,7 % en 2021 et + 5,1 % en 2022. Source : Minima sociaux, édition 2024, DREES. 39 Recommandation n° 1 : « Dans les documents budgétaires (PAP et RAP), présenter de manière distincte les crédits prévus pour l’AAH-1 et ceux prévus pour l’AAH-2, en détaillant tous les éléments pris en compte pour la formation des prévisions de dépenses ». 40 Cour des comptes, rapport annuel sur le suivi des recommandations des juridictions financières, 2023 41 Dans le cadre de la note d’exécution budgétaire pour 2022 (annexe 3), la DGCS avait indiqué que la Cnaf n’était pas en mesure de modifier son modèle de prévision de l’AAH pour y intégrer la distinction entre AAH-1 et AAH-2 ; qu’une telle évolution nécessiterait de construire deux nouveaux modèles à tester de façon rétrospective et que les capacités en temps / homme de la Cnaf ne leur permettent pas d’envisager à court ni même moyen terme un tel chantier.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t138 pages=48 -->
 - **Titre** : Tableau n° 14 :  impacts de la déconjugalisation jusqu’en 2028
@@ -1269,7 +1234,6 @@ L’exécution s’élève à 1,568 Md€ en 2024 et correspond au montant des c
 Les mesures destinées à renforcer les droits sociaux des travailleurs en ESAT, issues de la conférence nationale du handicap (CNH) du 26 avril 2023 et adoptées par la loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi (droit de grève, droit de retrait, prise en charge des frais de transports, tickets restaurant, accès à la complémentaire santé notamment), ne sont pas toutes entrées en vigueur en 2024, faute d’ouverture de crédits durant l’exercice.
 
 <!-- p. 49 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 49 -->
 
 ###### 2 - Une enveloppe consacrée à l’emploi accompagné en très forte augmentation en 2024
 
@@ -1286,7 +1250,6 @@ Au sein de l’objectif n° 1 « accroître l’effectivité et la qualité des 
 [^42]: 42 Ce dispositif est également financé par l’État au moyen de l’association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (Agefiph) et par le fonds pour l’insertion des personnes handicapées dans la fonction publique (Fiphfp). 43 Les données diffusées au titre de 2022 comportaient deux erreurs. Des corrections ont également été faites sur les chiffres de 2021. En conséquence et après correction, l’écart-type est en réalité de 2,8 sur 2021 et 2,5 sur 2022. La réalisation 2023 de cet indicateur à 2 présente ainsi une amélioration par rapport aux deux années précédentes.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Au sein de l’objectif n° 2 « développer l’insertion professionnelle des travailleurs handicapés », les sous-indicateurs qui composent l’indicateur qualité de l’accueil, de la formation et de l’accompagnement en ESAT connaissent des évolutions globalement positives mais les valeurs atteintes restent pour la plupart en deçà des cibles fixées. C’est le cas notamment du sous-indicateur ratio d’égalité femmes-hommes pour l’accès en ESAT (égal à 38 % en 2023 pour une cible à 40 %). Le sous-indicateur part de travailleurs handicapés en ESAT en double activité (ESAT et milieu ordinaire de travail), créé en 2023, se situe à un niveau très largement inférieur à la cible (0,3 % en 2023 pour une cible à 15 %).
 
@@ -1295,7 +1258,6 @@ En ce qui concerne l’objectif n° 3 « accompagner le retour vers l’emploi p
 [^44]: 44 Les données de l’année 2022 portent sur une population de 20 à 59 ans au sein d’un échantillon de 65 MPDH. A noter que les données de l’année 2021 étaient basées sur un échantillon de 86 MDPH. 45 La distinction entre AAH-1 et AAH-2 ne peut pas être réalisée sur les premières demandes, elle a donc été introduite uniquement sur l’indicateur relatif aux demandes de renouvellement. 46 Source : RAP programme 157 au titre de l’exercice 2022
 
 <!-- p. 51 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 51 -->
 
 ### III - Le programme n° 137 – Égalité entre les femmes et les hommes
 
@@ -1314,7 +1276,6 @@ La forte hausse des dépenses du programme par rapport à 2023 (+ 34,4 M€ en A
 En LFI 2025, le montant des crédits alloués au programme 137 est de 85,1 M€ en AE / CP, soit une augmentation de 7,7 M€ par rapport à la LFI 2024, destinée pour l’essentiel au financement de l’aide universelle d’urgence aux victimes de violences conjugales.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### B - Une maquette budgétaire actualisée en 2024 pour mieux identifier les crédits en faveur de l’aide universelle d’urgence pour les victimes de violence conjugale
 
@@ -1329,7 +1290,6 @@ L’action 25 Prévention et lutte contre les violences et la prostitution contr
 [^47]: 47 Les crédits versés par l’Etat à la Cnaf en 2024 sont supérieurs de 5,8 M€ aux aides effectivement versées aux bénéficiaires, ce qui a permis de solder la dette de l’Etat de 3,6 M€ au titre de décembre 2023, les aides versées aux bénéficiaires lors de ce premier mois de mise en œuvre de l’aide ayant été supérieures aux crédits versés par l’Etat à la Cnaf. Le solde de 2,2 M€ permettra de couvrir une partie de l’insuffisance de financement qui risque d’apparaître en 2025.
 
 <!-- p. 53 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 53 -->
 
 La plate-forme d’écoute téléphonique 39.19 pour les femmes victimes de violences a bénéficié d’une enveloppe de 5,4 M€ en CP (en hausse de 0,7 M€ par rapport à 2023).
 
@@ -1350,7 +1310,6 @@ Concernant l’objectif n° 2 mesurer l’effet de levier de crédits du program
 [^48]: 48 Au premier semestre 2024, 582 personnes ont pu bénéficier d'un paiement Afis contre 446 pour le premier semestre 2023, soit + 30,5 % de bénéficiaires. Sur l’ensemble de l’année 2024 les dernières données reçues montrent une augmentation de 20 % du nombre de bénéficiaires entre 2023 et 2024.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Enfin, l’objectif n° 3 mesurer l’impact de la culture de l’égalité et l’indicateur associé ont été supprimés et remplacés en 2023 par un nouvel objectif aider à la sortie de la prostitution et lutter contre son développement, lui-même assorti d’un nouvel indicateur nombre de parcours de sortie de prostitution en cours. Au 31 décembre 2023, 845 parcours de sortie de la prostitution en cours ont été autorisés par décision préfectorale (après 446 en 2021 et 643 en 2022), soit une augmentation de 31 % entre fin 2022 et fin 2023. Ces résultats sont très supérieurs à la cible fixée pour 2023 (à 650) du fait de la forte mobilisation des préfets en vue de la mise en place et de l’animation des commissions départementales qui étudient les demandes d’entrée en parcours de sortie de prostitution.
 
@@ -1375,7 +1334,6 @@ Aucune dépense fiscale rattachée à la mission n’a été créée en 2024. Le
 [^49]: 49 Ce montant est celui du tome 2 « Voies et moyens » du PLF 2025, qui actualise l’estimation portée pour 2023 en annexe du PLF 2024 (11 870 M€). Les chiffres définitifs pour 2024 ne seront connus que dans le courant du second semestre 2024, sur la base notamment des remontées fiscales liées à l’impôt sur le revenu. 50 120202 : Exonération des prestations familiales et de l’AAH. 51 110110 : Demi part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés. 52 120501 : Régime spécial d'imposition des assistants maternels et des assistants familiaux régis par les articles L. 421-1 et suivants et L. 423-1 et suivants du code de l'action sociale et des familles 53 110203 : crédit d’impôt pour frais de garde des enfants de moins de 6 ans. 54 050202 : dépenses pour faciliter l’accessibilité des personnes handicapées.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Selon le PLF 2025, sur l’ensemble du budget général (85 098 M€) la mission Solidarité en 2025 (12 858 M€) est, pour la seconde année consécutive, en première position au regard de ses dépenses fiscales.
 
@@ -1446,7 +1404,6 @@ De la même façon, certaines dépenses fiscales rattachées au programme 157 - 
 [^57]: 57 Dépenses n° 150121, n° 730227, n° 970102, n° 940101 et n° 050202. 58 Dépenses n° 110203 Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans ; n° 120202 Exonération des prestations familiales et de l'allocation aux adultes handicapés ; n° 120501 Régime spécial d'imposition des assistants maternels et des assistants familiaux ; n° 210308 Crédit d'impôt famille.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La DB partage le constat de la fragilité du rattachement à la mission de certaines dépenses fiscales, telles que l’abattement de 10% sur le montant des pensions et des retraites (n° 120401).
 
@@ -1487,7 +1444,6 @@ Dix-neuf opérateurs sont rattachés à la mission Solidarité, insertion et ég
 [^61]: 61 Cette dépense fiscale est abordée de façon globale dans l’ensemble constitué des différentes mesures fiscales mobilisées dans le financement des modes d’accueil de la petite enfance (Crédit d’impôt pour frais de garde, Crédit d'impôt au titre de l'emploi d'un salarié à domicile, Régime spécial d'imposition des assistants maternels et Crédit d'impôt famille). La Cour recommande, sous réserve de redéployer des moyens équivalents en faveur du développement de l’offre dans les territoires sous-dotés, de supprimer le crédit d’impôt famille. 62 Extrait de la NEB 2020 consacrée aux dépenses fiscales : « Les dépenses fiscales souffrent d’un défaut de pilotage et d’appropriation. Par ailleurs, comme pour 2018, la Cour relève un défaut d’évaluation et l’insuffisante articulation des dispositifs avec les objectifs des politiques publiques auxquelles ils sont rattachés, même si elle note que des travaux d’évaluation confiés à l’inspection générale des finances permettent d’envisager pour l’avenir une meilleure prise en compte de ces impératifs. À ce jour, les critères permettant de s’assurer de leur efficience ne sont donc pas réunis. ». 63 Les ARS disposent chacune de deux budgets : un budget principal qui vise à couvrir le fonctionnement courant de l’agence (dépenses de personnel, de fonctionnement et d’investissement) et un budget annexe qui vise à couvrir le fonds d’intervention régional (FIR) et le plan d’aide à l’investissement (PAI) piloté par la CNSA et qui permet de financer des projets d’investissement dans les établissements médico-sociaux pour personnes âgées et handicapées.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Aucune taxe n’est affectée au financement de ces opérateurs.
 
@@ -1548,7 +1504,6 @@ La LFI 2024 a fixé le plafond d’emplois des ARS à 8 342 ETPT, soit une hauss
 [^66]: 66 609,1 M€ (exécution 2024) = 630,2 M€ (LFI 2024) – réserve de précaution (7,1 M€) – 9,0 M€ (transfert SI mutualisé) – 4,6 M€ (annulations de crédits) – 0,4 M€ (mise à dispositions de l’UCANSS).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 (+ 5 ETPT), le renforcement des moyens de certaines ARS dans le cadre de la préparation des jeux olympiques et paralympiques de 2024 (+ 11,5 ETPT) et une correction technique (+ 5 ETPT).
 
@@ -1597,7 +1552,6 @@ L’article 27 de la loi du 5 mars 2007 réformant la protection de l’enfance 
 Depuis, il n’était financé que par le programme 304 de la mission Solidarité. Le FNFPE n’a pris en charge que des dépenses relatives aux mineurs non accompagnés et ce, jusque 2018. En 2019, dans le cadre du nouveau dispositif de prise en charge des MNA le recours au FNFPE pour financer ces dépenses a été supprimé. Depuis 2019, le FNFPE n’a donc soutenu aucune action du programme 304 en 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 La Cour avait recommandé, dès 2019, de supprimer ce fonds que rien ne justifie de maintenir. Lors de l’examen de la loi du 7 février 2022 sur la protection de l’enfance, l’amendement consacré à la suppression de ce dispositif n’a finalement pas été retenu par le législateur. Depuis, il n’a été trouvé aucun vecteur législatif pour la suppression de ce dispositif devenu obsolète. La DGCS confirme son intention de suivre cette recommandation qui nécessite un véhicule législatif adapté, la suppression de ce fonds de financement ne pouvant pas être portée en projet de loi de finances.
 
@@ -1708,7 +1662,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1737,7 +1690,6 @@ Taux de consommation 98,8% 97,1% 99,8% 99,3% 100,0% 100,0% 99,9% 99,8% 99,9% 99,
 Source : LFI, infocentre Chorus
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t161 pages=70 -->
 - **Titre** : Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2023
@@ -1768,7 +1720,6 @@ Non mis en
 de cette recommandation.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t114 pages=72 -->
 |  | d’estimer l’incidence effective de ces mesures sur les publics visés. La dépense fiscale relative au crédit d’impôt pour frais de garde des enfants âgés de moins de 6 ans a fait l'objet d'un rapport de la Cour des comptes, intitulé "La politique d'accueil du jeune enfant" qui évalue les financements publics pour l’accueil du jeune enfant, y compris certaines dépenses fiscales (Crédit d’impôt pour frais de garde, Crédit d'impôt au titre de l'emploi d'un salarié à domicile, Régime spécial d'imposition des assistants maternels et Crédit d'impôt famille). |  |  |

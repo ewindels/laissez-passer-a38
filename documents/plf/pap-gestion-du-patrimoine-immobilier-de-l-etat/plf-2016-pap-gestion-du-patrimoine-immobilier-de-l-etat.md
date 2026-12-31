@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l'État
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLF 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -134,7 +131,6 @@ c) Des versements en recettes du budget de l’État ;
 d) Des versements opérés au profit du budget annexe « Contrôle et exploitation aériens ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Gestion du patrimoine immobilier de l'État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -154,7 +150,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2016 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -166,7 +161,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -182,7 +176,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -199,7 +192,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l'État
 
@@ -217,7 +209,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contribution au désendettement de l'État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -246,7 +237,6 @@ Le chef du service France Domaine est le responsable du présent programme. Apr�
 L’estimation de la contribution au désendettement 2016 est calculée en appliquant le taux de 30 % aux prévisions de recettes pour 2016, déduction faite de la part relative aux cessions des administrations précitées exonérées de contribution au désendettement, et en ajoutant la contribution minimale forfaitaire annuelle versée par le ministère des Affaires étrangères au titre de 2016. Compte tenu des exonérations précitées, le taux de contribution 2015 est évalué à 16 % des recettes estimées. Les produits de cession pour l’année 2016 sont estimés à un montant de 500 M€ environ . La contribution au désendettement est donc estimée à un montant de 155 M€, tenant compte du fait que la contribution du ministère des Affaires étrangères est de 100 M€ en 2016 (contribution minimale forfaitaire annuelle de 25 M€, à laquelle s’ajoute 75 M€ de contribution exceptionnelle).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Contribution au désendettement de l'État Programme n° 721 15 -->
 
 ### Objectifs
 
@@ -259,7 +249,6 @@ Le programme 721 étant alimenté par une partie des produits de cessions, sa pe
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au désendettement de l'État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -278,7 +267,6 @@ L’inscription d’une date d’inutilité ne correspond pas nécessairement au
 Les cibles annuelles ont été ajustées pour tenir compte de plusieurs facteurs ayant une incidence directe sur la durée moyenne de cession. Il convient tout d'abord de noter que la conjoncture économique actuelle n'est pas favorable aux transactions immobilières. De manière générale, l'immobilier professionnel se vend mal dès lors qu'il n'est pas neuf ou entièrement rénové. Cette tendance est d'autant plus prégnante pour l’État dont les biens les plus liquides ont été cédés ces dernières années. De fait, si le nombre de biens cédés tend à diminuer chaque année depuis 2011 (on est ainsi passé de 1 800 biens cédés en 2011 à moins de 900 annoncés pour 2016), il en va de même de la qualité des immeubles cédés. A l'exception de quelques biens emblématiques dans la capitale où à l'étranger, France Domaine est de plus en plus confronté à des biens situés en dehors des zones attractives et / ou en état médiocre et pas aux dernières normes environnementales et d'accessibilité. Enfin, la loi du 18 janvier 2013 sur la mobilisation du foncier public a également produit un effet de ralentissement sur les cessions publiques. Outre l'allongement des durées de cession en raison de l'instruction plus complexe des dossiers, près de 260 biens, inscrits sur les listes régionales, attendent, pour être cédés, qu'un projet soit présenté par un acheteur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Contribution au désendettement de l'État Programme n° 721 17 -->
 
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
@@ -315,7 +303,6 @@ En 2015, France Domaine a mis en place une démarche de suivi renforcé des cess
 L’objectif cible est que la durée moyenne diminue progressivement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -340,7 +327,6 @@ L’objectif cible est que la durée moyenne diminue progressivement.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution au désendettement de l'État Programme n° 721 19 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -363,7 +349,6 @@ L’objectif cible est que la durée moyenne diminue progressivement.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -376,7 +361,6 @@ L’objectif cible est que la durée moyenne diminue progressivement.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Contribution au désendettement de l'État Programme n° 721 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -390,7 +374,6 @@ L’objectif cible est que la durée moyenne diminue progressivement.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -463,7 +446,6 @@ Estimation des restes à payer au 31/12/2015. Le montant des engagements non cou
 Échéancier des CP à ouvrir. Pour les motifs indiqués ci-dessus, il n’y a pas d’engagements non couverts par des paiements au 31/12/2015 pour les années 2016 à 2018 et au-delà de 2018. Il n’y a pas de CP demandés sur les années 2017 et suivantes au titre des AE nouvelles de 2016.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Contribution au désendettement de l'État Programme n° 721 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -489,7 +471,6 @@ ACTION N° 01 100,0 %
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -507,7 +488,6 @@ ACTION N° 01 100,0 %
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -534,7 +514,6 @@ Le chef du service France Domaine de la DGFiP est le responsable du présent pro
 Dans le cadre de l’objectif général de redressement de nos finances publiques, les dépenses du CAS feront l’objet à compter de 2016 d’un suivi renforcé. Il s’agira de mieux prioriser les projets dans le cadre d’une approche plus globale et interministérielle qui permettra de privilégier encore davantage les projets les plus conformes aux objectifs fixés par la politique immobilière de l’État (rationalisation des surfaces, qualité de vie des agents, accueil des usagers) et les plus vertueux au plan économique (gains fonctionnels pour les services et marges d’optimisation budgétaire) pour les mises à disposition de crédits.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Contribution aux dépenses immobilières Programme n° 723 27 -->
 
 A ce titre, le responsable de programme analyse la programmation des dépenses présentée par chaque responsable de BOP :
 
@@ -557,7 +536,6 @@ Les objectifs du programme 723 visent à rendre compte de la performance du serv
 ### INDICATEUR 1.1 Rendement d'occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -586,7 +564,6 @@ La lecture de cet indicateur doit être complétée avec le document de politiqu
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Contribution aux dépenses immobilières Programme n° 723 29 -->
 
 Précisions méthodologiques
 
@@ -607,7 +584,6 @@ L'amélioration du ratio m² de SUN / poste de travail est obtenue notamment par
 La prévision 2015 et la cible 2017 ont été maintenues, confirmant ainsi la volonté de dynamiser le ratio d'occupation. Différents travaux concourent à l'amélioration et à la précision du ratio de performance immobilière. Dans le cadre de l'expérimentation des schémas directeurs immobiliers en région (SDIR), plusieurs leviers d'action ont été définis pour réduire les coûts d'occupation dont l'optimisation des m² (suppression des m² vides/non occupés ou des m² sous-densifiés), la gestion des emprises (regroupement géographique des implantations) et la gestion des sites (multi-occupations). Par ailleurs, les données immobilières relatives au parc de bâtiments à majorité relative de bureaux ont fait l'objet d'une campagne générale de fiabilisation dans le logiciel « Chorus Re-Fx ». Le service France Domaine continue d'apporter son support aux ministères et aux opérateurs en matière de fiabilisation et de maintien en qualité des données de base de l'inventaire physique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -632,7 +608,6 @@ La prévision 2015 et la cible 2017 ont été maintenues, confirmant ainsi la vo
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 31 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -655,7 +630,6 @@ La prévision 2015 et la cible 2017 ont été maintenues, confirmant ainsi la vo
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -674,7 +648,6 @@ La prévision 2015 et la cible 2017 ont été maintenues, confirmant ainsi la vo
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -688,7 +661,6 @@ La prévision 2015 et la cible 2017 ont été maintenues, confirmant ainsi la vo
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -731,7 +703,6 @@ Ces prévisions de dépenses s’établissent comme suit :
 - 420 M€ en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 35 -->
 
 En ce qui concerne plus particulièrement les CP, les 420 M€ de dépenses correspondent à la somme des restes à payer et des besoins à arbitrer pour 2016. L’apurement des restes à payer est constaté en moyenne sur trois années. Les engagements sur années antérieures non couverts par des paiements s’élèvent à 311 M€ au 31 décembre 2014.
 
@@ -760,7 +731,6 @@ La prise en compte en prévision 2016 de la répartition moyenne par titre de la
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -82,7 +81,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -115,7 +113,6 @@ b) Les dépenses d'investissement et de fonctionnement liées à l'interception 
 c) Les versements au profit du budget général ou du désendettement de l'État pour un montant qui ne peut être inférieur à 15 % du produit visé au a du 1°. La contribution au désendettement de l'État ne s'applique pas au produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par le ministère de la défense jusqu'au 31 décembre 2014.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2011 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -135,7 +132,6 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -155,7 +151,6 @@ Le montant des prévisions de recettes du compte d’affectation spéciale corre
 Une recette globale de 850 M€ a été inscrite pour l’année 2011. Ce montant correspond aux prévisions de dépenses inscrites pour l’année 2011. Il est retenu à titre conventionnel, pour ne pas préjuger du résultat des procédures relatives tant à l’attribution des bandes de fréquences susmentionnées qu’à la cession de l’usufruit des systèmes de communication militaires par satellites qui permettront de préciser la répartition de ces recettes sur la période 2011-2013.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -172,7 +167,6 @@ Une recette globale de 850 M€ a été inscrite pour l’année 2011. Ce montan
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -191,7 +185,6 @@ Une recette globale de 850 M€ a été inscrite pour l’année 2011. Ce montan
 # PROGRAMME 761
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 Désendettement de l’État Programme n° 761 13 -->
 
 ### PROGRAMME 761
 
@@ -206,7 +199,6 @@ Une recette globale de 850 M€ a été inscrite pour l’année 2011. Ce montan
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Désendettement de l’État Programme n° 761 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -219,7 +211,6 @@ Une recette globale de 850 M€ a été inscrite pour l’année 2011. Ce montan
 La finalité du programme est de contribuer, grâce à la meilleure valorisation possible du domaine public que constituent les fréquences hertziennes, au désendettement de l’État. Cette contribution correspond à une part du produit des redevances versées par les opérateurs privés pour l’utilisation des fréquences libérées par les ministères.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 761 Désendettement de l’État 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -244,7 +235,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Désendettement de l’État Programme n° 761 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -267,7 +257,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 761 Désendettement de l’État 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -279,7 +268,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Désendettement de l’État Programme n° 761 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -293,7 +281,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 761 Désendettement de l’État 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -308,7 +295,6 @@ Le responsable du programme est le sous-directeur du Budget en charge des télé
 ACTION n° 01 : Désendettement de l’État
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Désendettement de l’État Programme n° 761 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -321,7 +307,6 @@ La présentation du programme vaut pour l’unique action qui lui est rattachée
 # PROGRAMME 762
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 Optimisation de l’usage du spectre hertzien Programme n° 762 23 -->
 
 ### PROGRAMME 762
 
@@ -337,7 +322,6 @@ La présentation du programme vaut pour l’unique action qui lui est rattachée
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Optimisation de l’usage du spectre hertzien Programme n° 762 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -350,7 +334,6 @@ La présentation du programme vaut pour l’unique action qui lui est rattachée
 Les dépenses supportées par ce programme sont, d’une part, des dépenses liées aux services de télécommunications utilisant le spectre hertzien ou visant à en améliorer l’utilisation et, d’autre part, des dépenses liées à l’interception ou au traitement des émissions électromagnétiques à des fins de surveillance ou de renseignement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 Optimisation de l’usage du spectre hertzien 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -377,7 +360,6 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Optimisation de l’usage du spectre hertzien Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -402,7 +384,6 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 Optimisation de l’usage du spectre hertzien 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -417,7 +398,6 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Optimisation de l’usage du spectre hertzien Programme n° 762 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -438,7 +418,6 @@ Action n°01 (79,28%)
 Action n°02 (20,72%)
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 762 Optimisation de l’usage du spectre hertzien 29 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -461,7 +440,6 @@ ACTION n° 01 : Amélioration de l’usage du spectre hertzien
 ACTION n° 02 : Interception et traitement des émissions électromagnétiques
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Optimisation de l’usage du spectre hertzien Programme n° 762 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -496,7 +474,6 @@ Cette action concerne des dépenses d’investissement portant sur :
 - les systèmes terrestres, navals, aéroportés ou spatiaux de recueil et d’exploitation du renseignement d’origine électromagnétique (interception, localisation, analyse, écoute de signaux émis par des émetteurs radars ou de télécommunications).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -511,7 +488,6 @@ Cette action concerne des dépenses d’investissement portant sur :
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p032-t173 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -545,7 +521,6 @@ Cette action concerne des dépenses d’investissement portant sur :
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -603,7 +578,6 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 - sous-action 39 : « Renseigner, surveiller, acquérir et reconnaître - Autres opérations » : opération IFF NG (identification ami-ennemi air de nouvelle génération contre les actions de guerre électronique) et MINREM (moyen interarmées naval de recherche électromagnétique) ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - au programme 178 : « Préparation et emploi des forces » :
 
@@ -659,7 +633,6 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 - action 7 : « Commandement et maîtrise de l’information » :
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 35 -->
 
 - sous-action 24 : « Commander et conduire » ; programme « Système de commandement et de conduite des opérations aériennes » (SCCOA), visant à permettre le renouvellement de la composante radar de surveillance au-dessus du territoire métropolitain ;
 

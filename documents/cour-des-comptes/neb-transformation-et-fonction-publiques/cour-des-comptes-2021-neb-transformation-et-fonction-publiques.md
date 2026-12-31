@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Transformation et fonction publiques
 
@@ -49,7 +48,6 @@ errata: []
 [^1]: 1 Le programme 352 s’intitulait jusqu’à l’exercice budgétaire 2021 « Fonds pour l’accélération du financement des start-up d’État ».
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 3 -->
 
 # Synthèse
 
@@ -64,7 +62,6 @@ En 2022, la mission continue d’être caractérisée par l’instabilité : le 
 [^2]: 2 Le programme 348 relève du ministère de l’économie, des finances et de la relance. 3 Ce programme relevait précédemment de la mission Gestion des finances publiques et des ressources humaines. 4 Comme la Cour le recommandait dans la note d’analyse de l’exécution budgétaire (NEB) pour 2020.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### Une budgétisation toujours volontariste au regard de la lente montée en charge des fonds de la mission
 
@@ -73,14 +70,12 @@ Quatre ans après sa création, la mission demeure l’une dont l’exécution d
 En pratique, la montée en charge des dispositifs s’avère plus lente qu’annoncée. Si cette situation trouve pour partie sa cause dans les modalités de fonctionnement de la mission, sous forme d’appels à projets sources de délais incompressibles et d’incertitudes quant aux trajectoires de décaissement des projets lauréats et par les effets – limités – de la crise sanitaire sur la mission, les difficultés d’exécution proviennent également d’un suivi insuffisant des lauréats des principaux fonds, lesquels sont peu accompagnés malgré des récentes améliorations (mise en place d’une nouvelle plateforme d’enquête sur l’avancement des lauréats du FTAP, élargissement par la direction de l’immobilier de l’État (DIE) du périmètre des projets en « suivi renforcé »). Outre des retards dans la mise en œuvre de certains projets, ces lacunes ont engendré des économies moindres qu’annoncées voire des coûts supplémentaires : sur le programme 348, la passation des marchés pour la rénovation des cités administratives ayant été retardée, la DIE ne peut faire face, dans le cadre d’un budget à enveloppe fermée, au renchérissement des coûts de matériaux lié au redémarrage de l’inflation que grâce au retrait du projet de rénovation de la cité administrative de Melun, les sommes en cause ayant été provisionnées. À cet égard, la combinaison du démarrage de l’essentiel des travaux de rénovation des cités administratives et d’une hausse générale des prix supérieure à celles constatées antérieurement crée des tensions sur le pilotage du programme 348.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 5 -->
 
 ##### Une amélioration indispensable du suivi des dossiers pour la réalisation d’objectifs aujourd’hui encore hors d’atteinte
 
 Initialement programmes support du grand programme d’investissement (GPI), les programmes de la mission auraient dû s’achever en 2022. S’il est courant que des programmes immobiliers connaissent des vicissitudes, les résultats obtenus par certains programmes – notamment le fonds de transformation de l’action publique (FTAP) – sont loin des projections initiales, sans que la crise sanitaire en soit la raison principale. Cette occurrence intervient alors même que le gouvernement a fait du FTAP et du fonds d’accompagnement interministériel Ressources humaines (FAIRH) des outils importants de sa démarche de réduction de la dépense publique dans son programme de stabilité 2021-2027 et dans son plan national de relance et de résilience. Or, à ce stade, ni le FTAP, ni le FAIRH ne paraissent avoir enclenché une dynamique d’ensemble d’innovation au service de l’action publique ou une politique de ressources humaines accompagnant les restructurations des administrations centrales et des opérateurs, malgré des réussites comme la plateforme commune de recouvrement. La poursuite de la mission plaide pour des mutualisations d’indicateurs et d’outils de suivi ainsi que le partage au sein des administrations responsables d’appels à projets des bonnes pratiques pour l’accompagnement des lauréats.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -89,7 +84,6 @@ Initialement programmes support du grand programme d’investissement (GPI), les
 \2. Compléter les indicateurs de performance des fonds des programmes de la mission afin de mesurer l’efficacité du suivi de l’avancement des projets financés et de leur impact (recommandation nouvelle). (DIE, DITP, DGAFP, DINUM)
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 7 -->
 
 ## Sommaire
 
@@ -109,7 +103,6 @@ Initialement programmes support du grand programme d’investissement (GPI), les
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Introduction
 
@@ -122,7 +115,6 @@ Le programme 348 – Rénovation des cités administratives7 et autres sites dom
 [^5]: 5 La mission Action et transformation publiques comportait jusqu’en 2020 des crédits non soumis à la régulation budgétaire et bénéficiant d’une exonération de mise en réserve, en raison de la labellisation de l’intégralité des crédits par le GPI. 6 En outre, l’Institut national du service public (INSP), créé le 1er janvier 2022, est rattaché au programme 148 Fonction publique, comme auparavant l’École nationale d’administration (ENA). 7 L’instruction n° 07-035-D8 du 19 janvier 2007 de la direction générale de la comptabilité publique définit la notion de cité administrative comme « un ensemble immobilier où sont logés au moins trois services administratifs, cette condition devant s’apprécier au regard de départements ministériels différents. »
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 9 -->
 
 Le programme 349 – Fonds pour la transformation de l’action publique, créé lui aussi en 2018 et placé depuis 2021 sous la responsabilité du délégué interministériel de la transformation publique (DITP) finance des projets visant à adapter les services publics aux besoins des usagers ou à améliorer les conditions de travail des agents publics. Il était précédemment confié depuis 2019 à la directrice du budget (DB). Initialement bénéficiaire d’une enveloppe totale de 700 M€, il est désormais doté d’une enveloppe de 765 M€ après le vote de la LFI pour 2022. À l’origine, chaque projet devait générer au bout de trois ans un montant d’économies annuelles pérennes au moins égal au montant du financement demandé. Dans le cadre de la réforme de l’organisation territoriale de l’État8 (OTE), le Premier ministre a décidé la mise à la disposition des préfets de région d’une enveloppe du fonds de transformation de l’action publique (FTAP) à hauteur de 34 M€. Depuis le 1er janvier 2022, le programme 349 est renommé Transformation publique et porte également les crédits de fonctionnement, hors titre 2, de la DITP9.
 
@@ -135,7 +127,6 @@ Enfin, la mission est dotée en 2022 d’un nouveau programme 368 Conduite et pi
 [^8]: 8 Circulaire du 12 juin 2019 relative à la mise en œuvre de la réforme de l’organisation territoriale de l’État. 9 Ces crédits étaient précédemment portés par le programme 218 Conduite et pilotage des politiques économiques et financières de la mission Gestion des finances publiques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Pour la quatrième année consécutive, la sous-exécution constatée en 2020 a conduit à d’importants reports en AE (1,1 Md€) de l’exercice 2020 vers l’exercice 2021, limitant les besoins des programmes en AE : hors programme 148 rattaché à la mission en 2021, les AE ouvertes en LFI pour 2021 (89,9 M€) ont été divisées par plus de 3,5 pour la deuxième année consécutive (-73,5 % par rapport à la LFI 2020). Quant aux CP, hors programme 148, ils ont crû de 6,9 % (passant de 434,8 M€ à 467 M€) après une hausse de 40 % entre les LFI pour 2019 et 2020 et une multiplication par 15 entre la LFI pour 2018 et la LFI pour 2019, ces hausses étant corrélées à la montée en charge de dispositifs créés en 2018 et 2019.
 
@@ -159,7 +150,6 @@ Pour autant, à nouveau en 2021, de nombreux projets financés par les programme
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 11 -->
 
 # Chapitre I
 
@@ -172,7 +162,6 @@ Les crédits ouverts sur la mission, dans la LFI pour 2021, s’élèvent à 323
 Ces variations doivent cependant tenir compte du rattachement du programme 148 Fonction publique à la mission (233,5 M€ d’AE et 224,4 M€ de CP ouverts en LFI). À périmètre inchangé par rapport à 2020, les AE ouvertes sur la mission, par la LFI pour 2021, auraient diminué de 249,3 M€ se situant à 89,9 M€. Les CP, quant à eux, n’auraient augmenté que de 32,2 M€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Mission Action et transformations publiques puis Transformation et fonction publiques – évolution des crédits votés en loi de finances 2020 et 2021 (en M€)
 
@@ -187,7 +176,6 @@ Le programme 148 Fonction publique rattaché à la mission en 2021 porte la plus
 Les programmes 351 Fonds d’accompagnement interministériel ressources humaines et surtout 352 Innovation et transformation numériques sont quant à eux respectivement dotés de 39,3 M€ et 10,6 M€ en AE et 41,3 M€ et 10,6 M€ en CP.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 13 -->
 
 #### B - Une budgétisation encore excessivement volontariste pour les programmes issus de la mission Action et transformation publique
 
@@ -202,7 +190,6 @@ Après plusieurs années de sous-consommation ayant occasionné des annulations 
 [^10]: 10 Il s’agit des crédits budgétaires ouverts en LFI pour 2021 et des crédits reportés de l’exercice 2020 vers l’exercice 2021
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Pour le programme 351, après application des règles de mise en réserve, les montants alloués étaient en diminution avec 38,92 M€ en AE et 40,84 M€ en CP (soit des baisses respectives 10,7 M€ et 8,7 M€). Cette réduction des moyens du programme résulte d’amendements parlementaires pris lors du vote de la loi de finances initiale. Malgré cette baisse, les moyens du FAIRH sont demeurés insuffisamment corrélés à ses besoins : la programmation initiale prévoyait une consommation de 31 M€, montant auquel s’est astreint le comité de sélection – soit 21% de moins que les AE disponibles. En raison du rattachement du programme au programme 148 Fonction publique, la DGAFP ne sollicite pas pour 2022 de report des crédits non consommés.
 
@@ -217,14 +204,12 @@ Dès la mise en place des programmes 348 et 349, la volonté d’affichage de l�
 [^11]: 11 Note accompagnant le compte-rendu de gestion n°2 à l’attention du CBCM : « Il a été demandé aux projets de repousser certaines dépenses pour assurer l’atterrissage en matière de CP. En effet, les projections de l’ensemble des projets dépassaient le solde disponible de CP. »
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 15 -->
 
 En effet le programme 348 non doté d’AE en LFI a bénéficié d’un report d’AE de 737,8 M€ tandis que le programme 349 doté de 40 M€ d’AE en LFI a été abondé par 392,58 M€ d’AE reportés. En conséquence, 77% des AE disponibles de la mission résultent d’arrêtés de reports et même 92 % hors programme 148. Or, en application du principe de l’annualité budgétaire, il ne doit pas être procédé à des reports systématiques d’AE, excepté lorsqu’elles sont affectées pour servir de support à une opération d’investissement dont il convient de respecter le caractère fonctionnel. En outre, aux termes des dispositions de l’article 158 du décret GBCP12 lorsqu’aucune consommation d’AE affectées sur des tranches fonctionnelles au titre d’une opération d’investissement n’a eu lieu au cours des deux exercices 2019 et 2020, les AE restant affectées et non engagées ne pouvaient être proposées au report en 2021, sauf dérogation du ministre du budget13, à l’exception de celles provenant de fonds de concours. Un tel mécanisme ne s’accommodait donc pas pour 2021 d’un report d’AE aussi important (737,8 M€) – alors que près de 640 M€ d’AE votés en LFI pour 2019 n’avaient pas été consommés en 2019 et 2020. Par ailleurs, 148,6 M€ ont d’ores et déjà été reportés de l’exercice 2021 à 202214, tandis que la DIE demandera également un report supplémentaire de 180,3 M€ de crédits libres (non affectés et non engagés).
 
 D’autre part, une partie des reports d’AE risque d’être contraire aux règles fixées aux articles 157 et suivants du décret GBCP. En effet, les AE issues du retrait d’une affectation ou d’un engagement d’une année antérieure ne sont pas éligibles aux reports15. Or, la DIE a annoncé en 2021 le retrait du projet de rénovation de la cité administrative de Melun, qui portait depuis 2020 des AE affectées sur une tranche fonctionnelle à hauteur de 17,2 M€. La décision de la DIE de conserver ces AE pourtant préalablement affectées, en vue d’une provision pour aléas, nécessitera en 12 Art. 158 : « A l'exception de celles provenant de fonds de concours, les autorisations d'engagement affectées à une opération d'investissement en application de l'article 156 ne sont pas reportées dès lors qu'aucune consommation d'autorisations d'engagement n'a eu lieu au cours des deux exercices précédant celui au titre duquel l'ouverture de crédits de report est demandée, sauf dérogation accordée par le ministre chargé du budget. » 13 Cette dérogation du ministre du budget n’a pas été formellement accordée selon les indications données par les administrations. 14 Arrêté du 25 janvier 2022 portant report de crédits. 15 Art. 157 : « Seul le retrait d’une affectation de l’année en cours rend les autorisations d’engagement correspondantes disponibles. » ; Art. 160 : « Seul le retrait d’un engagement de l’année en cours rend les autorisations d’engagement correspondantes disponibles », sauf exceptions listées par arrêté.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 2022 la levée de leur affectation par un arrêté du ministère chargé du budget, au titre des exceptions ouvertes dans le cadre du décret GBCP.
 
@@ -241,7 +226,6 @@ Cette annulation significative de CP en LFR a trois raisons principales : une su
 [^16]: 16 Hors fonds de concours et hors annulations en LFR. 17 Pour les programmes 348, 349, 351 et 352.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 17 -->
 
 Les processus de sélection des nouveaux lauréats de chacun des programmes n’ont pas été retardés en 2021 contrairement à 2020. En revanche, les retards dans l’avancement des projets lauréats des différents programmes n’ont pas été résorbés au cours de l’année.
 
@@ -254,7 +238,6 @@ De même, le financement des projets liés à la réforme de l’organisation te
 [^18]: 18 Écart constaté par la DIE.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### C - Le programme 352 gagnerait à être absorbé par le programme 129 pour mettre fin à la partition des crédits de la DINUM entre deux programmes distincts
 
@@ -267,14 +250,12 @@ Un mouvement inverse serait à réaliser pour le programme 352 Innovation et tra
 [^19]: 19 En 2022, le programme 148 est doté de 294 M€ en CP, dont 20 M€ au titre du FAIRH. 20 À l’exception du dispositif des entrepreneurs d’intérêt général (EIG) qui étaient financés dans le cadre du programme d’investissements d’avenir. 21 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2020, avril 2021, Cour des comptes.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 19 -->
 
 ##### Recommandation n°1 (DINUM) : Rattacher les actions portées par le programme 352 Fonds d’accélération des startups d’État au programme 129 Coordination du travail gouvernemental (recommandation réitérée).
 
 Par ailleurs, le programme 348 poursuit des objectifs et des actions similaires au programme 362 Écologie, au sein de la mission Plan de relance. D’ailleurs, la transition énergétique des bâtiments publics étant l’un des objectifs centraux du programme 362 qui finance les opérations de rénovation thermique de l’État, certaines cités administratives non retenues en 2018 par le programme 348 l’ont été par le programme 362 (ainsi celle d’Évry) faute de crédits supplémentaires pour le programme 348. La DIE a également dû accorder la priorité aux actions du programme 362 Écologie de la mission Plan de relance, ce qui s’est répercuté sur la conduite du programme 348.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le programme 362 Écologie et le compte d’affectation spéciale
 
@@ -289,7 +270,6 @@ Si un rattachement des actions du programme 348 au programme 362 permettrait de 
 [^22]: 22 Un tel choix aurait impliqué une modification des règles de fonctionnement du CAS car, aux termes de l’article 19 de la LOLF, un CAS retrace des opérations budgétaires financées au moyen de recettes particulières qui sont, par nature, en relation directe avec les dépenses concernées. De telles recettes auraient pu être des crédits budgétaires, comme dans le cas du CAS Participations financières de l’État ou du CAS Pensions.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 21 -->
 
 ## III - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -302,7 +282,6 @@ Or, le FTAP a soutenu depuis sa création 8 projets ayant un impact direct sur l
 [^23]: 23 Ces 8 projets et leurs porteurs sont : Systèmes experts en météorologie et climat (Météo France), Géoplateforme (IGN), Data Hub de la transition écologique en Grand Est (DREAL Grand Est), Observatoire de l’artificialisation des sols (DGALN), Trackdéchets (DGPR), Forêt 4.0 (ONF), Programme national Lidar Haute Densité (IGN), Contrôles automatisés des véhicules polluants (DGITM)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -321,7 +300,6 @@ En raison d’un gel des barèmes de plusieurs prestations sociales et de la dé
 [^24]: 24 Ces crédits ont fait l’objet de décrets de transfert vers le programme 348. Cette procédure permet d’éviter d’avoir à réaliser des marchés à multi-imputations budgétaires par nature plus complexes. 25 Ce chiffre inclut les reports de crédits de 2020 vers 2021 ainsi que les crédits issus de fonds de concours.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 23 -->
 
 #### B - Des moyens stables accordés à l’ENA et aux cinq IRA
 
@@ -332,7 +310,6 @@ Les dépenses exécutées à ce titre en 2021 ont été de 72,3 M€, dont 31,7 
 [^26]: 26 Formation des élèves attachés sur douze mois mais avec placement dans leur future affectation au cours des quatre derniers mois, permettant à l’IRA de ne rémunérer leurs élèves que sur huit mois au lieu de douze.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t201 pages=24 -->
 - **Titre** : Tableau n° 2 :  Financement des écoles de formation des fonctionnaires (CP en exécution)
@@ -361,7 +338,6 @@ Alors que les moyens de l’ENA étaient globalement en baisse depuis 2018, l’
 [^27]: 27 Exposé des motifs, amendement n° 927 du PLF pour 2022 à l’article 20 (état B).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 25 -->
 
 La création de l’INSP
 
@@ -376,7 +352,6 @@ La maquette de performance décompose depuis 2021 le coût unitaire d’un élè
 Ces évolutions gagneraient à être complétées par l’ajout d’indicateurs mesurant la qualité de la formation (taux de satisfaction des élèves ou des primo-employeurs des élèves) mesurée par exemple à l’aide d’enquêtes sur les diverses compétences reconnues lors du premier entretien d’évaluation annuelle.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ## II - Programme 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants
 
@@ -391,7 +366,6 @@ Source : Chorus, traitement Cour des comptes
 [^28]: 28 Ces décrets ont permis au programme 148 Fonction publique de financer les opérations de rénovation des restaurants inter-administratifs d’Alençon, Nantes, Lille et Strasbourg (en AE et CP) ainsi que des études de faisabilité de crèches au sein des cités administratives de Lille et d’Amiens (uniquement en AE, 72 000 €). 29 Il s’agit des crédits budgétaires ouverts en LFI pour 2021, des crédits reportés de l’exercice 2020 vers l’exercice 2021 et des virements opérés en provenance d’autres programmes pour abonder le programme 348.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 27 -->
 
 #### A - Une trajectoire de consommation des AE et des CP en décalage de deux ans sur celle envisagée
 
@@ -406,7 +380,6 @@ Suivant l’avis du Conseil de l’immobilier de l’État (CIE) qui s’était 
 [^30]: 30 Conseil de l’immobilier de l’État, Avis sur la rénovation des cités administratives et autres sites domaniaux multi-occupants (programme 348), séance du 17 mai 2018.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le décalage calendaire constaté est en partie imputable au fait que la DIE a dû retravailler avec certaines équipes afin de s’assurer que leur projet s’inscrirait dans l’enveloppe initialement prévue31.
 
@@ -423,7 +396,6 @@ En 2021, les dépenses de travaux ne représentent que 37 % des AE et 45 % des C
 [^31]: 31 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2020, avril 2021, Cour des comptes. 32 Projet annuel de performance 2022 de la mission Transformation et fonction publiques.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 29 -->
 
 ###### Graphique n° 6 : Ventilation des AE et CP consommés en 2021 par actions
 
@@ -436,7 +408,6 @@ En outre, la DIE doit parvenir à atteindre les objectifs qui lui sont assignés
 [^33]: 33 Calculé mensuellement par l’INSEE, l’indice BT01 reflète l'évolution des coûts dans le secteur du bâtiment (salaires et charges, coût des matériaux et du matériel, frais de transports, frais d’énergie).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Si la DIE a cherché à atteindre les objectifs du décret EET37 dans le cadre des MGP qu’elle a conclus, pour autant le programme dans son ensemble risque de ne pas couvrir les objectifs fixés par ce décret. Enfin, le programme 348 prévoit également des économies de fonctionnement annuelles de 40 M€ avec les cités administratives rénovées et des produits de cession immobilière de 160 M€. Cependant, une partie des bâtiments à céder se trouvant dans des communes où le marché immobilier est atone ou peu fluide, l’atteinte de cet objectif de vente est incertaine.
 
@@ -447,7 +418,6 @@ de l’action publique Avec 40 M€ d’AE ouverts en LFI pour 2021 et 392,6 M�
 [^34]: 34 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2019, avril 2020, Cour des comptes. 35 Conseil de l’immobilier de l’État, Avis de suite sur la rénovation des cités administratives et autres sites domaniaux multi-occupants, 27 mai 2021 36 Éco-énergie tertiaire est une obligation réglementaire engageant les acteurs du tertiaire vers la sobriété énergétique. Il impose une réduction progressive de la consommation d'énergie dans les bâtiments à usage tertiaire afin de lutter contre le changement climatique. 37 Décret n° 2019-771 du 23 juillet 2019 relatif aux obligations d'actions de réduction de la consommation d'énergie finale dans des bâtiments à usage tertiaire
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 31 -->
 
 CP disponibles ont été consommés, confirmant en partie la montée en charge partielle du programme.
 
@@ -466,14 +436,12 @@ Le FTAP a ainsi sélectionné 30 projets lauréats en 2018, 32 projets lauréats
 [^38]: 38 Montant consolidé tenant compte de l’abandon de trois projets lauréats (France Connect, France Cloud et Padotems) et des sommes mises à disposition dans le cadre de l’enveloppe déconcentrée. 39 Un amendement gouvernemental dans le cadre des débats sur le PLF pour 2021 a retiré 10 M€ à ce programme en AE et en CP, afin de contribuer au financement du développement de l’apprentissage dans la fonction publique d’État. Enfin, la LFI pour 2022 l’a doté de 80 M€ supplémentaires – soit une enveloppe totale de 765°M€ en AE entre 2018 et 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 L’année 2022 et les suivantes seront essentiellement consacrées au suivi et à l’accompagnement des lauréats. L’adoption en 2021 d’un outil spécifique au suivi des projets a révélé les nombreuses difficultés remontées par les lauréats : d’après les données de la DITP : 51 projets donnent lieu à une sur ou sous-consommation notable, 49 projets connaissent un retard supérieur à 3 mois dont 30 présentent un retard supérieur à un an. Au total, ce sont 27 projets que la DITP a classés en « vigilance accrue » ou « poursuite compromise », représentant 269 M€ de financement FTAP. La DITP devra impérativement mettre en œuvre les outils de suivi lui permettant de s’assurer que les lauréats respectent le calendrier et les objectifs d’impact sur les conditions de travail des agents et la qualité des relations avec les usagers sur lesquels ils se sont engagés.
 
 [^40]: 40 La DITP prévoit d’ouvrir des crédits pour soutenir des projets de lean management, des projets de convergence des outils utilisés et de financement de systèmes d’information dans le domaine des ressources humaines.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 33 -->
 
 Le projet Health Data Hub
 
@@ -482,7 +450,6 @@ Issu de la première vague des lauréats du FTAP, le projet Health Data Hub doit
 Au premier semestre 2021, les économies déclarées réalisées étaient de 11,3 M€, qui correspondent au coût évité par la création de multiples bulles sécurisées pour chacun des acteurs publics portant un projet en lien avec le Health Data Hub. À ce titre, ces économies ne représentent que 13 % des 90,2 M€ attendus le temps du projet pour un objectif d’économies pérennes annuelles post-déploiement de 51,1 M€, dont la méthode de calcul n’a pas été arrêtée dans le contrat de transformation signé entre la DITP, la DB et la direction de la recherche, des études, de l’évaluation et des statistiques (DREES) des ministères sanitaires et sociaux.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : Enveloppe allouée aux lauréats par le FTAP depuis 201841 (en M€)
 
@@ -497,7 +464,6 @@ Après que l’année 2020 ait été marquée par une diminution de la part des 
 [^41]: 41 Ces montants incluent l’enveloppe déconcentrée mise à disposition des préfets de région pour financer des projets territoriaux liés à la réforme de l’organisation territoriale de l’État. 42 Le FAIRH a par ailleurs versé 17 M€, depuis sa création, dans le cadre de la réforme de l’OTE.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 35 -->
 
 #### C - Une disparition du critère d’économie pérenne portée par chaque projet, qui compromet les objectifs affichés du FTAP
 
@@ -510,7 +476,6 @@ La Cour relève que l’objectif initial, lié au GPI, d’une extinction du pro
 [^43]: 43 Créé en 2020, dans le cadre de France Relance et copiloté par la DITP et la DINUM, le FITN vise à stimuler l’innovation numérique et accélérer la transformation numérique de l’État et des territoires. 44 Et ce, alors que le programme de stabilité 2021-2027 indique que les projets cofinancés par le FTAP « devraient générer, de manière prévisionnelle, au moins 850 M€ annuels d’économies pérennes sur le moyen terme. » 45 Projet annuel de performance 2022 de la mission Transformation et fonction publiques.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## IV - Programme 351 – Fonds d’accompagnement interministériel Ressources humaines
 
@@ -554,7 +519,6 @@ La Cour, en 2019 et en 2020, faisait le constat que l’utilité du programme 35
 En 2021, pour la première fois depuis 2019 et sur un total de 22 dossiers présentés, le comité de sélection du FAIRH a refusé un dossier, proposé par le ministère des armées, dont la demande de cofinancement d’indemnités ne s’inscrivait pas dans un projet global de transformation RH. La rareté des refus s’explique par le fait que la DGAFP conduit un travail en amont du dépôt des dossiers afin d’identifier les candidats potentiels ou, au contraire, de dissuader certains porteurs dont les projets ne seraient pas éligibles au fonds.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 37 -->
 
 La valeur ajoutée du FAIRH en matière de détection de projets est limitée : les projets soutenus par le fonds sont souvent déjà connus longtemps avant leur lancement, que ce soit les projets liés à la réforme de l’OTE46 (17 M€) ou les projets concernant des réorganisations d’administrations ayant fait l’objet de nombreux échanges avec les services compétents (27,3 M€)47. En trois ans, seuls quelques administrations et opérateurs se sont saisis de ce fonds : parmi les 22 projets présentés depuis 2019, 7 projets sont portés par le ministère de la transition écologique, 5 par le ministère de l’intérieur et 4 par le ministère de l’économie, des finances et de la relance.
 
@@ -567,7 +531,6 @@ Or, le projet d’agence d’accompagnement à la mobilité et la reconversion d
 [^46]: 46 Création des secrétariats généraux communs aux préfectures de département et aux DDI, réforme des services de développement économique au sein des DIRECCTE, réforme au sein des services des ministères sociaux 47 Nouveau réseau de proximité des finances publiques (DGFiP), réorganisation de la direction générale des entreprises.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Ces indicateurs attestent que la consommation des plafonds de crédits ne s’est pas substantiellement améliorée dans le temps. En 2021, le taux de consommation des plafonds de crédits accordés a été de 66,4 % pour les lauréats du FAIRH : les plafonds étant fixés annuellement par projets, seuls les projets lancés en 2019 ont consommé 96,2% de leurs plafonds prévus en 2021 tandis que les lauréats 2020 et 2021 ont consommé respectivement 50,2% et 36,9% des crédits accordés. En 2020, le taux de consommation était de 31,5% pour les nouveaux lauréats de 2020 l’année de leur sélection, et de 50,2% en 2021. Il convient toutefois de noter que la DGAFP réalise depuis 2021 une enquête annuelle auprès des lauréats afin de présenter l’avancement des projets et la consommation par les porteurs de projets des crédits accordés. La Cour souligne la nécessité d’améliorer la consommation des crédits accordés par le FAIRH, afin de ne pas reporter sur les années ultérieures les dépenses nécessaires à l’amélioration des transformations en matière de ressources humaines.
 
@@ -603,7 +566,6 @@ Lauréats 2019 Lauréats 2020 Lauréats 2021 Tous lauréats
 Source : DGAFP, traitement Cour des comptes
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 39 -->
 
 ## V - Programme 352 – Innovation et transformation numériques
 
@@ -616,7 +578,6 @@ La sous-exécution constatée au cours de l’année a conduit à une annulation
 Source : Chorus, traitement Cour des comptes Note de lecture : le financement du recours à des entrepreneurs d’intérêt général ou à d’autres dispositifs de soutien à l’emploi sont retracés par la rubrique Dépenses de T2 sous forme de décrets de transfert.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### A - Un programme finançant de nombreuses actions en faveur de l’innovation numérique
 
@@ -629,7 +590,6 @@ Source : Chorus, traitement Cour des comptes
 La Cour relève que les difficultés de gestion en matière de recrutement de profils rares ont été partiellement pris en compte par la DINUM49. En 2021, alors que la DINUM n’a plus eu recours aux décrets de virement, des difficultés de décaissement se sont produites en lien avec les règles de calcul des cofinancements nécessaires selon chaque ministère : cette phase 48 Chiffres hors fonds de concours mais incluant les décrets de transfert liés à la prise en charge des dépenses de personnel des dispositifs Entrepreneurs d’intérêt général (EIG), Designers d’intérêt général (DIG) et Commando UX. 49 En 2020, la Cour avait signalé les difficultés liées au recours à des décrets de virement pour financer des recrutements, s’agissant d’un programme dont les crédits disponibles étaient très faibles.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 41 -->
 
 de calcul des montants accordés a pris en moyenne 6 mois selon la DINUM. Dès lors, il a été décidé pour 2022 de fonctionner avec des conventions de transfert et un montant forfaitaire unique de 20 000 € de cofinancement d’un profil rare.
 
@@ -650,7 +610,6 @@ Enfin, le commando UX (User Experience, expérience utilisateur) lancé à l’�
 La séparation entre l’accompagnement financier et l’appui en expertise humaine et informatique de la DINUM explique en partie les faiblesses du suivi des projets lauréats : le cofinancement n’a pas permis, selon la DINUM, d’orienter les lauréats vers les résultats escomptés tandis que certains projets n’ont pas suivi les recommandations préconisées par l’incubateur de start-up. Pour répondre à ces lacunes, la DINUM propose à partir de 2022 de fusionner l’accompagnement financier (FAST) et l’accompagnement en coaching (programme GAMMA). Par ailleurs, afin de répondre aux candidats qui ayant bénéficié du FAST sollicitent ensuite le FITN, la DINUM autorise désormais les lauréats du FAST à candidater une fois pour un ticket de « construction » (jusqu’à 150 000 € de cofinancement) et pour un ticket d’« accélération » (jusqu’à 300 000 € de cofinancement) du produit développé. La Cour souligne que cette ouverture ne doit pas se traduire par une moindre sélectivité de la qualité des projets déposés.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Enfin, la Cour relève que si la DINUM s’est dotée d’un tableau de bord public concernant les produits lauréats du FAST ou soutenus par son incubateur50, celui-ci ne compte aucun indicateur d’impact sur les usagers, qu’ils soient d’ordre quantitatif (nombre de visiteurs uniques, nombre de comptes ouverts) ou qualitatif pour s’assurer de la pertinence des projets soutenus.
 
@@ -661,12 +620,10 @@ Pour la première fois en 2021, s’agissant des programmes de la mission foncti
 [^50]: 50 https://dashlord.incubateur.net/
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 43 -->
 
 ##### Recommandation n° 2 : (DIE, DITP, DGAFP, DINUM) : compléter les indicateurs de performance des fonds des programmes de la mission afin de mesurer l’efficacité du suivi de l’avancement des projets financés et de leur impact (recommandation nouvelle).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### Annexe n° 1 : : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

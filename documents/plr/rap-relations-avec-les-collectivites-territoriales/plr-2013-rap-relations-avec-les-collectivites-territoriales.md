@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Relations avec les collectivités territoriales
 
@@ -123,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -154,7 +151,6 @@ En 2013, comme les années précédentes, le volet de la mise en œuvre du Plan 
 Le dispositif de subventions aux communes minières a pris fin depuis 2011 : les aides aux communes dont l’éligibilité a été constatée jusqu’en 2010 ont été versées en 2013 pour la dernière année, selon les règles en vigueur.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Relations avec les collectivités territoriales 9 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -174,7 +170,6 @@ Le choix des deux indicateurs principaux de la mission « Relations avec les col
 -le renforcement de la péréquation : celui-ci est illustré par les trois indicateurs de l’annexe prélèvements sur recettes (PSR) du Projet Annuel de Performance relatifs aux « Volumes financiers relatifs consacrés à la péréquation » qui traduisent l’effort spécifique fourni en faveur de la redistribution par le biais des dotations de péréquation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -208,7 +203,6 @@ Le choix des deux indicateurs principaux de la mission « Relations avec les col
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Relations avec les collectivités territoriales 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -244,7 +238,6 @@ Le choix des deux indicateurs principaux de la mission « Relations avec les col
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -284,7 +277,6 @@ Le choix des deux indicateurs principaux de la mission « Relations avec les col
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 119 -->
 
 # Concours financiers aux communes et groupements de communes
 
@@ -302,7 +294,6 @@ Le choix des deux indicateurs principaux de la mission « Relations avec les col
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -317,7 +308,6 @@ Les transferts financiers de l’État en faveur des collectivités territoriale
 La fusion, à partir du 1er janvier 2011, de la dotation globale d’équipement (DGE) des communes et de la dotation de développement rural (DDR) en une dotation unique, la Dotation d’Equipement des Territoires Ruraux (DETR), a eu comme objectif de mieux répondre aux attentes des territoires ruraux et d’optimiser l’effet des masses budgétaires dédiées aux communes rurales. Elle doit permettre à la fois d’accroître l’effet de levier recherché dans l’accompagnement de l’Etat par le biais d’une enveloppe globale unique et un champ d’action plus large, et un suivi des opérations plus rigoureux par les services par une gestion unifiée de l’ensemble des opérations subventionnées. Il a donc été décidé de transposer, en les adaptant, les objectifs et indicateurs associés de la DGE des communes et de la DDR vers la DETR, le pourcentage de projets bénéficiant d’un taux de subvention compris entre 25 % et 35 % et le délai séparant la décision de subvention de la fin de réalisation du projet. Ainsi, le recentrage des subventions au titre de la DETR sur des projets plus structurants demeure un indicateur illustrant la capacité de l’Etat à soutenir efficacement le dynamisme du monde rural. Les résultats obtenus en 2013 font apparaître un taux de 47,70 % de projets bénéficiant d’un taux de subvention compris entre 25 % et 35 %.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2013 Concours financiers aux communes et groupements de communes RAPPORT ANNUEL DE PERFORMANCES Programme n° 119 15 -->
 
 La mesure du délai séparant la décision d’attribution de subvention de la fin de réalisation du projet traduit quant à elle l’efficacité de l’action de l’État pour soutenir une réalisation rapide des investissements subventionnés dans le cadre de cette nouvelle dotation. Pour les anciennes opérations DGE /DDR un délai moyen de 19,6 mois a été constaté entre la date d’attribution de la subvention et la fin de réalisation de l’opération, un délai en augmentation de 1,6 mois par rapport à 2012, la valeur cible ayant été fixée à moins de 3 ans. 3 - Le renforcement de la péréquation emprunte à la fois le canal de la dotation globale de fonctionnement (DGF) financée par un prélèvement sur recettes, et non par des crédits budgétaires et celui de fonds de péréquation portant sur les ressources du bloc communal (péréquation dite « horizontale ») avec le fonds national de péréquation des ressources intercommunales et communales (FPIC), et le fonds de solidarité des communes de la région d’Ile de France. Le présent programme ne comprend donc pas d’indicateurs afférents à cet objectif stratégique. L’annexe jointe au présent Rapport annuel de performances permet néanmoins d’illustrer l’efficacité de l’effort de péréquation poursuivi par l’État, qui passe à la fois par le développement de la péréquation verticale au sein de la DGF et par le développement des fonds de péréquation horizontale. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -328,7 +318,6 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -366,7 +355,6 @@ Commentaires techniques
 Sources des données : Préfectures. Explications sur la construction de l’indicateur : L’indicateur représente le délai moyen écoulé entre l’année d’attribution de la subvention et l’année de clôture correspondant au versement du solde du paiement. Les articles R.2334-28 et R.2334-29 du code général des collectivités territoriales prévoient que le bénéficiaire d’une subvention dispose d’un délai de deux ans pour commencer l’opération à compter de la notification de la subvention pour des opérations pouvant être réalisées à brève échéance (le préfet peut cependant fixer un délai inférieur) et d’un délai de quatre ans à compter de la déclaration de commencement des travaux pour réaliser l’opération. L’objectif de limiter la durée des opérations à trois ans nécessite un effort important des services préfectoraux pour contenir la réalisation des opérations dans ce délai.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Concours financiers aux communes et groupements de communes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 17 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -381,7 +369,6 @@ En 2013, la proportion de projets DETR ayant bénéficié d’un taux subvention
 Le délai séparant la décision de subvention de la fin de réalisation des projets subventionnés au titre de la DETR connaît un allongement de deux mois en 2013 par rapport à 2012. Cette augmentation du délai s’explique par le fait qu’un nombre important d’anciens dossiers relatifs à la dotation globale d’équipement des communes et à la dotation de développement rural ont été clôturés en 2013.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux communes et groupements de communes Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -420,7 +407,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 Concours financiers aux communes et groupements de communes 19 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -451,7 +437,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux communes et groupements de communes Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -472,7 +457,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 Concours financiers aux communes et groupements de communes 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -501,7 +485,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux communes et groupements de communes Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -525,7 +508,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -556,7 +538,6 @@ Le passage du PLF à la LFI n’a connu un seul changement en 2013 : les crédit
 La principale caractéristique de la mission « Relations avec les collectivités territoriales » est que le Gouvernement ne dispose d’aucune marge de manœuvre pour environ 80 % des crédits dont la répartition découle mécaniquement de l’application de la loi. Dans ce cadre, l’Etat a consacré en 2013 une enveloppe globale de 840,8 € d’autorisations d’engagement (AE) et 767,7 M€ de crédits de paiements (CP) aux communes et groupements de communes dans le cadre du programme 119. 839,6 M€ d’AE et 806,7 M€ de CP ont été votés en loi de finances initiale pour 2013. Ces crédits ont été complétés, par arrêté du 29 mars 2013, par 1,3 M€ d’AE et 0,6 M€ de CP non consommés en 2012 et reportés en 2013. Une annulation de 0,1 M€ en AE et de 39,6 M€ a été effectuée par la loi de finances rectificative du 29 décembre 2013. La quasi-totalité des AE et CP ouverts en 2013 a été consommée, soit 839,5 M€ en AE et 767,2 M€ en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Un écart en AE de 50,9 M€ apparaît entre la consommation totale au niveau du programme indiquée dans le tableau de synthèse restitué par l’infocentre Chorus et le montant correspondant à l'addition des sommes mentionnées dans la justification par action issues des restitutions du cœur de Chorus (FMAVCR-01). En effet, la restitution de l’infocentre Chorus intègre au titre d’une année l’ensemble des minorations d’AE observées qui portent sur tous les millésimes d’AE encore ouvertes. A contrario, la restitution du cœur Chorus utilisée par la DGCL permet de neutraliser les minorations d’AE au titre des exercices précédents. Ainsi le volume d’AE réellement non engagées en 2013 s’établit à moins de 1,4 M€ contre 50,4 M€ mentionnés dans le tableau de suivi des CP associés à la consommation d’AE. La justification par action effectuée ci-après retrace précisément la réalité de la ventilation, action par action, des crédits consommés sur le programme 119.
 
@@ -569,7 +550,6 @@ La réserve initiale était de 50 377 538 € en AE et 48 399 435 € en CP, mon
 Le solde de la réserve au 31 décembre 2013 était de 70 865 € en AE et 39 570 865 € en CP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 25 -->
 
 <!-- tableau id=p025-t170 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -605,14 +585,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les dispositifs concernés par les restes à payer au 31/12/2013 sont la dotation globale d’équipement (DGE des communes), la dotation de développement rural (DDR), la dotation d’équipement des territoires ruraux (DETR) ainsi que la dotation de développement urbain (DDU). La DGE des communes, la DDR et la DETR correspondent à des subventions attribuées aux communes et à leurs groupements sur la base des projets qu’ils présentent. Ces dispositifs sont exécutés en AE différents de CP, les CP étant mandatés au fur et à mesure de l’avancée des projets sur le terrain. Les deux premières dotations ont été fusionnées en LFI 2011 dans la nouvelle dotation d’équipement des territoires ruraux (DETR). La DDU, créée par la LFI pour 2009, est également exécutée en AE différents des CP selon la nature des projets subventionnés. La ventilation de la consommation des CP 2013 selon le millésime d’AE et la détermination des besoins de CP en 2014 destinés à solder les AE engagées en 2013 ou antérieurement ont été actualisées à partir des bilans transmis par les préfectures via Orip2 (Outil de Remontée d’Information des Préfectures) et qui ont été contrôlés par le responsable de BOP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -654,7 +632,6 @@ Un écart en AE de 50,9 M€ apparaît entre la consommation totale au niveau de
 Compte tenu des mouvements de crédits intervenus en gestion au titre des reports de crédits de 2012 sur 2013 pour la dotation de développement urbain et pour les indemnités régisseurs de police municipale (791 308 € en AE), ainsi que des annulations opérées en loi de finances rectificative (70 865 € en AE et en CP sur les indemnités « régisseur de police », 4,5 M€ en CP sur la DETR, et 35 M€ en CP sur la DDU), et des mouvements opérés en gestion (Abondement de la DETR de 1, 6 M€ en CP en provenance de diverses lignes des actions 1 et 2 du programme 119) les crédits ouverts au titre de l’action n°1 du programme 119 ont été répartis comme suit : - 615,7 M€ d’AE et 574,8 M€ de CP pour la DETR ; - 0,4 M€ d’AE et de CP pour la dotation « régisseurs de police municipale » ; - 17,7 M€ d’AE et 17,9 M€ de CP pour la dotation « Titres sécurisés » ; - 76,3 M€ d’AE et 43,6 M€ de CP pour la DDU.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### CRÉDITS CONSOMMÉS
 
@@ -673,7 +650,6 @@ L’article 102 de la loi de finances rectificative pour 2004 prévoit que les c
 En 2013, la consommation s’est élevée à 0,4 M€ en AE et en CP au titre du remboursement versé par l’Etat sur la base des indemnités dues au titre de l’exercice 2012, soit une augmentation de 2,28 % en AE et 2,15 % en CP par rapport à l’exercice budgétaire précédent.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ### TITRES SÉCURISÉS
 
@@ -702,7 +678,6 @@ L’action 1 du programme 119 comprend, depuis 2009, la dotation de développeme
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 L’action 2 regroupe les crédits de la DGD affectés : - au concours particulier relatif à l’élaboration des documents d’urbanisme (le concours particulier relatif au financement des assurances liées aux autorisations de l’utilisation des sols ayant fusionné avec celui-ci) ; - au concours particulier relatif au financement des services communaux d’hygiène et de santé ; - au concours particulier pour l’entretien de la voirie nationale de Paris ; - au concours particulier relatif au financement du transfert des monuments historiques ; - au concours particulier pour le financement du transfert de compétences prévu à l’article L. 631-7-1 du CCH. Le montant total des crédits ouverts en loi de finances initiale pour 2013 au titre de la DGD s’élève à 130,3 M€ en AE comme en CP. Ces crédits ont été majorés en cours de gestion à hauteur de : 0,5 M€ en AE et 0,7 M€ en CP au titre de crédits non consommés en 2012, dont 0,1 M€ ouverts en loi de finances rectificative pour 2012. Par ailleurs, divers mouvements internes ont été effectués en provenance ou à destination de la dotation d’équipement des territoires ruraux (DETR) pour un solde négatif de 0,1 M€ en AE. Au total 130,7 M€ en AE et 130,9 M€ en CP ont ainsi été ouverts en 2013 sur l’action 2 du programme 119. La consommation 2013 s’est élevée à 130,6 M€ en AE et 130,9 M€ en CP. La justification effectuée ci-après retrace précisément la ventilation des crédits consommés sur l’action n°2 du programme 119.
 
@@ -727,7 +702,6 @@ Le montant des crédits de la DGD ouvert en loi de finances pour 2013 au titre d
 Le montant des crédits de la DGD ouverts en loi de finances pour 2013 au titre du financement des transferts des monuments historiques au bénéfice des communes s’élève à 0,6 M€ en AE et en CP, sur lesquels 1127 € n’ont pas été consommés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 ### LE CONCOURS PARTICULIER POUR LE FINANCEMENT DU TRANSFERT DE COMPÉTENCES PRÉVU À L’ARTICLE L. 631-7-1 DU CCH
 
@@ -742,7 +716,6 @@ Le montant des crédits de DGD ouverts en loi de finances pour 2013 au titre du 
 La consommation des crédits s’est élevée pour l’année 2013 à 0,6 M€ en AE et en CP, soit la totalité des crédits disponibles.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 120 -->
 
 # Concours financiers aux départements
 
@@ -759,7 +732,6 @@ La consommation des crédits s’est élevée pour l’année 2013 à 0,6 M€ e
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -774,7 +746,6 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 1- Compenser les charges transférées : les crédits affectés aux collectivités territoriales dans le cadre de transferts de compétences ou de compensation de charges nouvelles obéissent à des règles de calcul et d’évolution strictement définies par les textes. C’est en particulier le cas de la DGD, versée en compensation de compétences transférées. Pour cette dotation, l’État ne saurait se fixer d’autre objectif que celui de respecter les engagements que lui imposent les textes constitutionnels et législatifs. 2- Accompagner l’investissement : la dotation globale d’équipement (DGE) des départements, qui se limite à une seule part depuis 2006, est destinée à favoriser la réalisation de travaux d’aménagement foncier et d’équipement rural. Les marges de manœuvre laissées par la loi au responsable de programme en matière de DGE des départements sont toutefois limitées. En effet, une fois que le taux de concours national sur la base duquel les dotations sont évaluées est calculé (23,35 % en 2013), la DGE des départements est versée « à la demande » aux conseils généraux en fonction de critères d’éligibilité strictement définis par la loi. 3- Renforcer la péréquation : le renforcement de la péréquation à l’échelon départemental emprunte à la fois le canal de la dotation globale de fonctionnement (DGF), qui est financée par un prélèvement sur recettes, et non par des crédits budgétaires, el celui de la péréquation horizontale, avec la mise en place en 2012 d’un fonds de péréquation portant sur la part départementale des droits de mutation à titre onéreux (DMTO), puis en 2013 d’un fonds de péréquation de la cotisation sur la valeur ajoutée des entreprises (CVAE) perçue par les départements. Le présent programme ne comprend pas d’indicateur afférent à cet objectif stratégique, mais l’annexe jointe au présent Rapport annuel de performances permet néanmoins d’illustrer l’efficacité de l’effort de péréquation poursuivi par l’État au profit des départements.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 120 Concours financiers aux départements 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -813,7 +784,6 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux départements Programme n° 120 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -844,7 +814,6 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 120 Concours financiers aux départements 37 -->
 
 <!-- tableau id=p037-t236 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -862,7 +831,6 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux départements Programme n° 120 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -891,7 +859,6 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -926,7 +893,6 @@ Le passage du PLF à la LFI s’est traduit pour le programme 120 par une augmen
 Les crédits ouverts en 2013 sur le programme 120 correspondent aux 488,3 M€ d’AE et de CP votés en loi de finances initiale pour 2013, corrigés des mouvements de crédits intervenus en cours de gestion : - 7,6 M€ d’AE et 4,4 M€ de CP non consommés en 2012 ont été reportés sur l’année 2013. - 1,3 M€ d’AE et de CP ont été ouverts en loi de finances rectificative pour 2013 du 29 décembre 2013 dont 0,3 M€ pour la DGD de droit commun et 1 M€ pour la DGC de Saint-Martin. - 14 M€ en AE et 10 M€ en CP ont été annulés en loi de finances rectificative pour 2013 du 29 décembre 2013. Au total, ce sont donc 483,3 M€ d’AE et 484,1 M€ de CP qui ont été ouverts sur ce programme en 2013. Ces crédits ont été répartis entre les deux actions du programme de la façon suivante : - 212,4 M€ d’AE et 213,160 M€ de CP pour l’action 1 : « Aides à l’équipement des départements » ; - 270,9 M€ d’AE et de CP pour l’action 2 : « Dotation générale de décentralisation ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -937,7 +903,6 @@ Elle a été dégelée à hauteur de 15 296 880 € en AE et 19 296 880 € en C
 Au 31 décembre 2013, le solde sur la réserve est ainsi de 14 000 000 € en AE et 10 000 000 € en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 41 -->
 
 <!-- tableau id=p041-t170 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -973,14 +938,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les crédits de la DGD font l’objet d’une consommation annuelle en AE = CP et n’induisent donc pas de crédits de paiement au-delà de 2013. De la même façon, les crédits de la DGE des départements sont répartis et délégués en AE = CP et consommés sur l’année.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1006,7 +969,6 @@ Les crédits de la DGD font l’objet d’une consommation annuelle en AE = CP e
 L’action 1 regroupe les crédits affectés à la dotation globale d’équipement des départements (DGE). Pour mémoire, l’article 41 de la loi de finances pour 2008 a transformé la dotation départementale d’équipement des collèges (DDEC), auparavant inscrite dans cette action en prélèvement sur recettes. Depuis 2006, la DGE des départements ne comporte plus qu’une seule part (ancienne deuxième part). Cette dotation est répartie entre les départements : - pour 76 % de son montant sur la base d’un taux de concours et en fonction des dépenses effectuées directement ou par le biais de subventions par chaque département en matière d’équipement rural (en 2013, ce taux de concours a atteint 23,35 %) ; - pour 9 % de son montant afin de majorer les attributions versées aux départements au titre de leurs dépenses d’aménagement foncier du dernier exercice connu (dépenses 2011 pour la DGE 2013) ; - et pour 15 % de son montant afin de majorer la dotation des départements dont le potentiel fiscal est faible par rapport au potentiel fiscal des autres départements (33 départements de métropole, ainsi que les 4 départements d’outre-mer, le Département de Mayotte, et les collectivités de Saint-Pierre-et-Miquelon, Saint Barthélemy et Saint-Martin ont été concernés par cette majoration en 2013). En 2013, 219,5 M€ d’AE et de CP ont été ouverts au titre de la LFI 2013 pour la DGE des départements et 6,8 M€ en AE et 3,7 M€ en CP ont été reportés de la gestion 2012 sur la gestion 2013. La LFR du 29 décembre 2013 a annulé 14 M€ en AE et 10 M€ en CP. Le montant total de crédits ouverts au titre de la DGE des départements en 2013 est donc de 212,3 M€ en AE et 213,2 M€ en CP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### UTILISATION DES CRÉDITS CONSOMMÉS EN 2013
 
@@ -1042,7 +1004,6 @@ Au total, 269,5 M€ en AE et CP ont ainsi été ouverts en 2013 sur l’action 
 La justification effectuée ci-après retrace précisément la réalité de la ventilation des crédits consommés sur l’action n°2 du programme 120.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 45 -->
 
 ### DOTATION GENERALE DE DECENTRALISATION (DGD) DE DROIT COMMUN DES DEPARTEMENTS
 
@@ -1063,7 +1024,6 @@ La dotation globale de compensation de Saint-Martin a été créée par l’arti
 La loi de finances rectificative a par ailleurs ouvert des crédits pour un montant de 1 M€ en AE et CP sur la DGC de Saint-Martin au titre de l’ajustement de la compensation pour 2011 à 2013 de la généralisation du RSA, dont le report sur 2014 est demandé.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 121 -->
 
 # Concours financiers aux régions
 
@@ -1080,7 +1040,6 @@ La loi de finances rectificative a par ailleurs ouvert des crédits pour un mont
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1093,7 +1052,6 @@ La loi de finances rectificative a par ailleurs ouvert des crédits pour un mont
 Les transferts financiers de l’État en faveur des collectivités territoriales constituent un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Les crédits budgétaires que l’État a consacrés en 2013 à son effort financier en faveur des régions ont obéi à des règles de calcul et d’évolution strictement définies par les textes constitutionnels et législatifs. En effet, la dotation générale de décentralisation (DGD) est destinée à compenser les charges résultant pour les régions d’un transfert, d’une création ou d’une extension de compétences. A ce titre, l’État n’a pu se fixer d’autre objectif que celui de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Le renforcement de la péréquation à l’échelon régional a emprunté en 2013 à la fois le canal de la dotation globale de fonctionnement (DGF) financée par un prélèvement sur recettes, et non par des crédits budgétaires et celui du fonds de péréquation des ressources des régions, qui relève d’une logique de péréquation dite « horizontale », et porte sur les ressources post taxe professionnelle des régions. Le présent programme ne comprend donc pas d’indicateur afférent à cet objectif stratégique. L’annexe jointe au présent Rapport annuel de performances permet néanmoins d’illustrer l’efficacité de l’effort de péréquation poursuivi par l’Etat dans le cadre de la gestion de la DGF.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 121 Concours financiers aux régions 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1128,7 +1086,6 @@ Les transferts financiers de l’État en faveur des collectivités territoriale
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours financiers aux régions Programme n° 121 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1155,7 +1112,6 @@ Les transferts financiers de l’État en faveur des collectivités territoriale
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 121 Concours financiers aux régions 51 -->
 
 <!-- tableau id=p051-t236 pages=51 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1172,7 +1128,6 @@ Les transferts financiers de l’État en faveur des collectivités territoriale
 (*) y.c. FDC et ADP
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours financiers aux régions Programme n° 121 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1201,7 +1156,6 @@ Les transferts financiers de l’État en faveur des collectivités territoriale
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1234,7 +1188,6 @@ Le passage du PLF à la LFI s’est traduit pour le programme 121 par une augmen
 -majoration de 6 282 € au titre de la compensation des charges nettes résultant pour les régions de Guadeloupe et de Martinique de la mise en œuvre de la réforme du diplôme d’infirmier-anesthésiste introduite par l’arrêté du 23 juillet 2012.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1249,7 +1202,6 @@ La réserve initiale était de 54 367 972 en AE = CP.
 Cette réserve a été dégelée en intégralité, afin de couvrir les dépenses de la dotation générale de décentralisation, constitutionnellement due au titre de la compensation des compétences transférées.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 55 -->
 
 <!-- tableau id=p055-t170 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1285,14 +1237,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2013.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1336,7 +1286,6 @@ Au total, le montant des crédits ouverts en 2013 s’est élevé à 502,3 M€ 
 La consommation des crédits s’est élevée à 501,8 Me en AE et en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### LA DGD CORSE
 
@@ -1349,7 +1298,6 @@ Le montant des crédits ouverts en loi de finances pour 2013 au titre de la DGD 
 Le montant de la DGD « STIF » (Syndicat des transports d’Ile de France) ouvert en loi de finances pour 2013 s’élève à 128,1 M€ en AE comme en CP. Ces crédits ont été majorés en cours de gestion à hauteur de 0,2 M€ en AE et en CP au titre des reports sur 2013 des crédits non consommés en 2012, exclusivement ouverts en LFR 2012. Au total, le montant des crédits ouverts en 2012 s’est élevé à 128,3 M€ en AE et en CP. La totalité des crédits disponibles, soit 128,3 M€ en AE et en CP, a été consommé au 31 décembre 2013.
 
 <!-- p. 59 -->
-<!-- entete-page: PROGRAMME 122 -->
 
 # Concours spécifiques et administration
 
@@ -1368,7 +1316,6 @@ Le montant de la DGD « STIF » (Syndicat des transports d’Ile de France) ouve
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1385,7 +1332,6 @@ Outre les dotations que l’Etat attribue aux collectivités locales de manière
 ### INDICATEUR 1.1 Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 122 Concours spécifiques et administration 61 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1410,7 +1356,6 @@ Sources des données : Direction générale des collectivités locales (DGCL). C
 Cet indicateur devient le seul indicateur dans le projet de loi de finances pour 2013 et est circonscrit uniquement aux décrets d’application des lois. La DGCL se rapproche cette année de l’objectif cible avec une nette amélioration des délais par rapport à 2012. 8 décrets interministériels ont été pris pour la mise en œuvre de 3 dispositions législatives. Le délai de publication est passé de 14 mois à 8,5 mois en 2013. Ainsi, en 2013, les délais de production des décrets d’application ont bénéficié tant d’une réduction des délais internes à la DGCL que d’une meilleure coordination entre ministères.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1457,7 +1402,6 @@ Cet indicateur devient le seul indicateur dans le projet de loi de finances pour
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 122 Concours spécifiques et administration 63 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1496,7 +1440,6 @@ Cet indicateur devient le seul indicateur dans le projet de loi de finances pour
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1515,7 +1458,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 122 Concours spécifiques et administration 65 -->
 
 <!-- tableau id=p065-t236 pages=65 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1549,7 +1491,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1597,7 +1538,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 122 Concours spécifiques et administration 67 -->
 
 <!-- tableau id=p067-t163 pages=67 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1608,7 +1548,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1649,7 +1588,6 @@ Lors du passage du PLF à la LFI, deux amendements ont majoré les crédits insc
 -43 012 € pour la DGC de Polynésie Française au titre de l’ajustement de la compensation du transfert au 1er janvier 2012 des services des affaires maritimes.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 69 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1683,7 +1621,6 @@ La réserve initiale était de 23 378 594 € en AE et 24 690 930 € en CP, por
 L’article 141 de la loi du 30 décembre 2005 portant loi de finances pour 2006 a réformé les concours particuliers de la dotation générale de décentralisation (DGD) relatifs aux bibliothèques municipales et aux bibliothèques départementales de prêt. Cet article prévoit ainsi la création d’un concours particulier unique, doté depuis 2008 de 80,42 € M€ destinés au financement des investissements en faveur des bibliothèques municipales et départementales de prêt. L’article 142 de la loi de finances pour 2012 a ouvert, à périmètre financier constant, le champ de la participation de l'Etat aux dépenses de fonctionnement non pérennes dès lors qu’elles correspondent à la mise en œuvre d’un projet et ne sont pas renouvelables.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 L’architecture de ce concours particulier prévue par le décret n° 2006-1247 du 11 octobre 2006, dont certaines dispositions ont été modifiées par le décret n°2010-767 du 7 juillet 2010 et le décret n° 2012-717 du 7 mai 2012, est constituée autour de deux fractions :
 
@@ -1692,7 +1629,6 @@ L’architecture de ce concours particulier prévue par le décret n° 2006-1247
 L’écart par rapport à la prévision figurant dans le PAP 2013 (12,06 € M€) s’explique par l’abandon de plusieurs projets dont la construction de la bibliothèque de Rouen.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 71 -->
 
 <!-- tableau id=p071-t170 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1728,14 +1664,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les consommations du titre 6 se rapportant à des engagements antérieurs correspondent essentiellement aux subventions aux collectivités locales pour la réparation des dégâts causés par les calamités publiques et aux subventions pour travaux d’intérêt local.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1774,7 +1708,6 @@ Au total, 232,2 M€ en AE et 172,8 M€ en CP ont été ouverts sur cette ligne
 Les anciennes communes minières bénéficient d'une aide au fonctionnement versée par l'État en raison de l'accroissement de leurs charges d'entretien résultant de l'intégration, dans leur patrimoine, d'équipements appartenant aux houillères de bassin. L'aide, d'abord instaurée en faveur des communes minières du bassin houiller du Nord-Pas-de-Calais par décision du comité interministériel du 9 février 1981, a ensuite été étendue aux bassins houillers de la Lorraine et du Centre Midi par décisions respectives des 19 novembre 1981 et 6 mai 1982.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 La loi de finances pour 2013 a ouvert 0,1 M€ en AE et CP sur cette ligne et 0,2 M€ en AE et CP ont été reportés de 2012 sur 2013. Seuls 16 568 € en AE et CP ont été engagés en 2013, dernière année de ce dispositif d’aide aux communes minières. La totalité des crédits en AE et CP non utilisés pour cette sous-action a fait l’objet de mouvements de fongibilité au sein de l’action n° 122-01.
 
@@ -1809,7 +1742,6 @@ Les montants ouverts sur cette ligne en 2013 ont donc été de 0,5 M€ en AE et
 Par ailleurs, les 25 M€ en AE et CP reportés sur l’exercice 2013 destinés à alimenter le fonds de 50 M€ pour soutenir les collectivités locales ayant contracté des emprunts structurés, financé à parts égales par l’État et par les collectivités locales ont été consommés en 2013.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 75 -->
 
 ### PROGRAMME DE SÉCURITÉ DES ÉTABLISSEMENTS SCOLAIRES
 
@@ -1838,7 +1770,6 @@ Le reliquat des crédits non délégués s’explique d’une part par les modal
 Enfin, la sensibilisation entreprise auprès des gestionnaires locaux depuis 2008, les invitant à clôturer systématiquement les opérations achevées et à suivre les minorations de l’ensemble des opérations ouvertes et non clôturées, a permis d’évaluer précisément à 64,4 M€ le volume des engagements réels restant à couvrir au 31 décembre 2013.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### AIDES AUX COMMUNES POUR LA RESTRUCTURATION DU MINISTÈRE DE LA DÉFENSE
 
@@ -1865,7 +1796,6 @@ La consommation de crédits constatée au 31 décembre 2013 était de 109,6 M€
 Les crédits disponibles au 31 décembre 2013 s’élevaient donc à 4,9 M€ en AE et à 0,1 M€ en CP.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 77 -->
 
 <!-- tableau id=p077-t147 pages=77 -->
 - **Titre** : ACTION n° 02 : Administration des relations avec les collectivités territoriales
@@ -1905,7 +1835,6 @@ La justification des crédits présentés ci-dessous s’appuie sur une dépense
 Les dépenses d’informatique concernent plusieurs projets : L’année 2013 a été marquée par le lancement de la version 1.10 de l’application « Actes », ainsi que par la montée en puissance de l’application « Actes budgétaires » et par la migration des plateformes Actes vers la plateforme ISOCELE.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Pour l’application Colbert, la campagne de répartition des dotations a été réalisée dans les délais. Les opérations de migration des calculs en cours sur la nouvelle architecture ont permis une meilleure réactivité.
 
@@ -1947,7 +1876,6 @@ Par ailleurs, les crédits de l’action 3 ont été minorés à hauteur de -0,1
 Au total, les crédits ouverts en 2013 sur l’action 3 du programme 122 se sont élevés à 222 M€ en AE et en CP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 79 -->
 
 ### DGD – CONCOURS PARTICULIER EN FAVEUR DES AUTORITÉS COMPÉTENTES POUR L’ORGANISATION DES TRANSPORTS URBAINS (DGD ACOTU)
 
@@ -1978,7 +1906,6 @@ Le montant total des crédits ouverts en loi de finances initiale pour 2013 au t
 La totalité des crédits ouverts en 2013 a été consommée.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p080-t160 pages=80 -->
 - **Titre** : ACTION n° 04 : Dotations Outre-Mer
@@ -2002,7 +1929,6 @@ La totalité des crédits ouverts en 2013 a été consommée.
 La loi de finances initiale pour 2013 a inscrit 153,4 M€ en AE et en CP sur l’action 4 du programme 122 « dotations outre-mer ». Ces crédits ont été abondés de 0,15 M€ en AE et CP au titre des reports de crédits 2012 sur 2013 et minorés de 0,15 M€ par un mouvement de fongibilité vers la sous-action 122-01-07 « autres subventions aux collectivités territoriales et organisme public local ». Le montant total des crédits ouverts en 2013 sur cette action a donc été de 153,4 M€ en AE et en CP. En 2013, la totalité de ces crédits a été consommée. Cette action comprend la dotation globale de fonctionnement (DGF) des provinces de la Nouvelle-Calédonie (consommation de 82,7 M€ en AE et CP), la dotation globale de compensation versée à la Nouvelle-Calédonie au titre des services et établissements publics transférés (DGC) Nouvelle-Calédonie (consommation de 47 M€ en AE et CP), la dotation globale de construction et d'équipement des collèges de Nouvelle-Calédonie (DGEC) Nouvelle-Calédonie (consommation de 12,2 M€ en AE et CP), la dotation globale de compensation versée à la Polynésie française au titre des services et établissements publics transférés (DGC) (consommation de 0,1 M€ en AE et CP) et la dotation spéciale bâtiments scolaires de Mayotte (consommation de 10,5 M€ en AE et CP).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2013 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 81 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2048,7 +1974,6 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLR 2013 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -2100,7 +2025,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du RAP 2013 du programme « Concours spécifiques et administration » se caractérisent par leur stabilité par rapport à celles qui ont été retenues au titre de la LFI 2013.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2013 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 83 -->
 
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, conformes en proportion aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions.
 
@@ -2143,7 +2067,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLR 2013 -->
 
 ### CHARGES ET PRODUITS CALCULÉS OU RATTACHÉS
 
@@ -2168,7 +2091,6 @@ Une baisse des charges calculées est constatée sur le programme 122 « Concour
 La comptabilité d’analyse des coûts en charges a été réalisée à partir des données de la comptabilité générale relatives aux charges. Les montants repris correspondent aux soldes nets des comptes de classe 6 de l’exercice après prise en compte des charges calculées rattachées à l’exercice 2013 : dotations aux amortissements et aux provisions, charges à payer et charges constatées d’avance. Les dotations aux provisions de l’exercice ont été prises en compte avec déduction des reprises. Les charges à payer ont été intégrées au niveau de chaque action. Les charges constatées d’avance ont été déduites puisqu’elles seront rattachées à l’exercice 2014. Les investissements comptabilisés en classe 2 ont été intégrés uniquement pour la valeur des amortissements s’y rapportant, ce qui contribue à minorer les charges par rapport aux dépenses budgétaires. Cette minoration peut être très sensible pour les programmes pratiquant un haut niveau d’investissement. D’un point de vue méthodologique, les ventilations internes et externes ont été opérées selon les mêmes règles que celles adoptées au niveau de la comptabilité d’analyse des coûts sur les dépenses budgétaires. Le coût complet du programme « Concours spécifiques et administration» après prise en compte de l’ensemble des déversements et des transferts en gestion s’élève à 569,7 M€ au terme de l’exécution 2013 soit une augmentation de 10,2 % par rapport à 2012.
 
 <!-- p. 85 -->
-<!-- entete-page: ANNEXE 1 -->
 
 # Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -2177,14 +2099,12 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2013 -->
 
 ## BILAN STRATÉGIQUE
 
 Les transferts financiers de l’État aux collectivités territoriales sous forme de prélèvements sur recettes constituent un vecteur puissant de soutien des initiatives qu’elles portent, dans le respect de leur libre administration. Les concours financiers de l'État se sont élevés en 2013 à près de 73 milliards d’euros, dont les trois quarts sont gérés par le ministère de l'intérieur et le ministère de la réforme de l’État, de la décentralisation et de la fonction publique. Les prélèvements sur recettes, qui se sont élevés à 55,7 milliards d’euros, représentent 76 % des concours financiers. Ils sont essentiellement constitués des dotations de l’État sous enveloppe normée (50,5 milliards d’euros). La loi organique relative aux lois de finances ne prévoit pas l’obligation de fixer aux collectivités territoriales des objectifs et des indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Pour autant, au vu des montants en jeu, sont joints aux projets et aux rapports annuels de performances de la mission “relations avec les collectivités territoriales” (RCT) les objectifs et indicateurs associés aux prélèvements sur recettes.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 87 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES
 
@@ -2226,7 +2146,6 @@ La valeur concernant la cible 2013 a été ajustée par rapport au PAP 2011. Cet
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2013 -->
 
 ### OBJECTIF n° 2 : Assurer la péréquation des ressources entre collectivités
 
@@ -2263,7 +2182,6 @@ Précisions méthodologiques
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution pour chaque niveau de collectivités. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l'augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice de la DGF. Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit deux fois plus les inégalités qu’un euro de dotations compensatrices (dotation forfaitaire notamment). A l’inverse, la capacité correctrice de la dotation forfaitaire décroît au fil des années sous l’effet de l’intégration de certaines compensations fiscales (et notamment de la compensation de la suppression de la part salaires de la taxe professionnelle). Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 89 -->
 
 Explications sur la construction de l’indicateur : - pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ; - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées au numérateur les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements ; - pour le sous-indicateur relatif à la péréquation verticale régionale, sont comptabilisés au numérateur le montant des dotations de péréquation et au dénominateur le montant total de la DGF notifiée aux régions.
 
@@ -2302,7 +2220,6 @@ Une politique ambitieuse d’incitation au regroupement intercommunal est menée
 Parallèlement à ce premier objectif, il s’agit également de veiller à ce que les groupements à fiscalité propre soient effectivement un acteur central du développement local.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2013 -->
 
 Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
@@ -2354,7 +2271,6 @@ Précisions méthodologiques Sont comptabilisées au numérateur la population t
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2013 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 91 -->
 
 ## CONCOURS SPÉCIFIQUES : LE FONDS DE SOLIDARITÉ EN FAVEUR DES COLLECTIVITÉS TERRITORIALES TOUCHÉES PAR DES CATASTROPHES NATURELLES
 
@@ -2377,7 +2293,6 @@ Précisions méthodologiques
 Sources des données : cet indicateur est renseigné annuellement par la DGCL. Explications sur la construction de l’indicateur : rapport du nombre de mois pour le traitement de l’ensemble des demandes ayant abouti à un arrêté de subvention dans l’année sur le nombre de demandes ayant abouti à un arrêté de subvention dans l’année.
 
 <!-- p. 93 -->
-<!-- entete-page: ANNEXE 2 -->
 
 # Transferts financiers de l’État aux collectivités locales
 
@@ -2386,7 +2301,6 @@ Sources des données : cet indicateur est renseigné annuellement par la DGCL. E
 ### TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Transferts financiers de l’État aux collectivités locales Annexe 2 PLR 2013 -->
 
 ### TRANFERTS FINANCIERS DE L’ÉTAT EN FAVEUR DES COLLECTIVITÉS TERRITORIALES, HORS FISCALITÉ TRANSFÉRÉE
 
@@ -2441,7 +2355,6 @@ Sources des données : cet indicateur est renseigné annuellement par la DGCL. E
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2013 Transferts financiers de l’État aux collectivités locales Annexe 2 95 -->
 
 ### FISCALITÉ TRANSFÉRÉE AUX COLLECTIVITÉS TERRITORIALES
 
@@ -2475,7 +2388,6 @@ Sources des données : cet indicateur est renseigné annuellement par la DGCL. E
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Transferts financiers de l’État aux collectivités locales Annexe 2 PLR 2013 -->
 
 La réforme de la fiscalité directe locale a entrainé depuis 2011 le transfert de nouvelles ressources pour les collectivités territoriales par rapport à 2010 : affectation de parts supplémentaires de TSCA dite « article 77 de la LFI pour 2010 » et de DMTO aux départements et de la TASCOM aux communes/EPCI3. La répartition des recettes 2013 de DMTO de 7 262 M€ entre ce qui relève, d’une part, de la fiscalité transférée au titre de l’acte I de la décentralisation et, d’autre part, de la fiscalité transférée suite à la réforme de la fiscalité directe locale, doit être considérée comme indicative.
 

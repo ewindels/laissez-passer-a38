@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Culture
 
@@ -41,7 +40,6 @@ errata: []
 ###### Programme 224 – Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CULTURE 3 -->
 
 ## Synthèse
 
@@ -50,7 +48,6 @@ errata: []
 ###### 0,9 % du budget général hors R & D
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CULTURE 5 -->
 
 ###### Nombre de dépenses fiscales : 22
 
@@ -61,7 +58,6 @@ errata: []
 - Centre national d’art et de culture – Georges Pompidou
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -86,7 +82,6 @@ Les dépenses d’investissement (titre 5) enregistrent une hausse très signifi
 Comme en 2016, les dépenses d’intervention (titre 6) continuent à augmenter en 2017 (+ 4,62 % en AE et + 3,51 % en CP). Cette évolution à la hausse est d’autant plus inquiétante que le titre 6, composé de presque
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CULTURE 7 -->
 
 96 % de dépenses discrétionnaires, constitue le seul levier d’économies possible de la mission Culture.
 
@@ -111,7 +106,6 @@ Ce projet est intrinsèquement lié à la relocalisation sur le site de Bastille
 [^1]: 1 Part MC (hors part EP) : 56,9 M€ 2 Part MC (hors part EP) : 86 M€
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le projet de loi de finances pour 2018 prévoit 27 M€ en AE et 7 M€ en CP nécessaires à la réalisation des études de maîtrise d’œuvre pour les sites de Berthier et de Bastille.
 
@@ -132,7 +126,6 @@ Grand-Palais (P-175/186), dont la réalisation est prévue pour 2020-2024, est e
 [^3]: 3 Part MC (hors part EP) : 88,1 M€ 4 Pour mémoire, les travaux de la phase I ont déjà été engagés et doivent s’achever en 2018. 5 Part MC (hors part EP) : 107,96 M€ 6 Part MC (hors part EP) : 183,74 M€ 7 Les détails du montage financier sont les suivants : subventions du MCC : 128 M€ ; subvention sur PIA : 160 M€ ; emprunt de la RMN-GP garanti par l’État : 150 M€ ; mécénat de Chanel : 25 M€ ; partenariats pour la nouvelle muséographie d’Universcience : 3 M€ ; subvention du ministère de l’Intérieur pour les travaux de rénovation du commissariat : 22 M€.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CULTURE 9 -->
 
 Parmi les autres projets nécessitant des investissements importants, figure la rénovation du Centre Pompidou estimée, sans tenir compte ni de la fermeture du musée ni du chantier de désamiantage, à plus de 150 M€. À ce stade, aucune opération n’est engagée, le ministère et l’établissement ne disposant pas des fonds suffisants. Toutefois, compte tenu de l’état du bâtiment, des travaux de rénovation de grande envergure seront inéluctables à moyen ou long terme.
 
@@ -147,7 +140,6 @@ Le total des annulations de crédits faisant suite aux décrets d’avance de ju
 [^8]: 8 P.24 du PAP 2018
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Il apparaît que seuls 41,61 M€ en AE (soit 27 % du total des AE annulées) et 34,74 M€ en CP (soit 42 % du total des CP annulées) provenaient de la réserve de précaution, les autres annulations portant sur des crédits « frais ». Ces dernières étaient notamment liées à la sous-consommation des crédits FONPEPS (10 M€ en CP pour une budgétisation à hauteur de 55 M€ en CP).
 
@@ -164,7 +156,6 @@ Depuis 2016, la redevance d’archéologie préventive (RAP) est entièrement re
 En 2017, aucun complément de trésorerie n’a été versé à l’INRAP. Cependant, ce dernier a bénéficié de 130 M€ de subventions du ministère de la Culture (contre 122 M€ en 2016), décomposées comme suit :
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CULTURE 11 -->
 
 - une SCSP de 79 M€ (88 M€ en 2016) : une subvention de fonctionnement notifiée initialement à hauteur de 76,5 M€ + un complément en gestion de 2,5 M€ pour couvrir des missions nouvelles (conservation du mobilier archéologique de l’État et intervention en milieu maritime) ;
 
@@ -185,7 +176,6 @@ Il en résulte en 2017 un écart de + 251 ETPT (hors Sauvadet) entre plafond d�
 [^9]: 9 Ecart entre plafond et exécution = plafond d’emplois + transferts en gestion – exécution
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Selon la direction du Budget, la question de l’ajustement du plafond d’emplois et des montants de crédits votés aux montants exécutés révèle une difficulté propre au ministère de la Culture : celle de pourvoir les vacances de postes.
 
@@ -208,7 +198,6 @@ Toujours pour les opérateurs, le plafond d’emplois autorisé et exécuté en 
 Dans la limite de ses contrôles et à ce stade, la Cour n’a relevé aucune irrégularité au titre de l’exercice 2017 dans l’application de la LOLF.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CULTURE 13 -->
 
 ###### 8 - Performance
 
@@ -227,7 +216,6 @@ La situation pourrait rapidement se dégrader sous l’effet concomitant de la h
 Dans un contexte économique et sécuritaire contraint, où les établissements publics culturels peinent à dégager des ressources propres, la montée en charge des plans pluriannuels d’investissement de plusieurs grands opérateurs (cf. supra), dont les chantiers devraient démarrer approximativement en même temps, représentent un risque d’insoutenabilité à moyen ou long terme.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t145 pages=14 -->
 |  |
@@ -253,7 +241,6 @@ Analyse de la Cour : La baisse du taux de mise en réserve de 8 % à 3 % des cr�
 - ne pas valider les plans pluriannuels d’investissement des opérateurs dès lors qu’ils emporteraient une augmentation future des subventions de l’État qui ne serait pas gagée sur d’autres crédits de la mission (dépenses d’intervention prioritairement).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CULTURE 15 -->
 
 - suivre avec une attention particulière les grands chantiers de rénovation et d’aménagement à venir, en particulier ceux de la RMN-Grand Palais et de l’Hôtel de la Marine.
 
@@ -288,7 +275,6 @@ Ces recommandations sont reprises, avec une formulation parfois un peu différen
 Compte tenu de la fragilité de la situation financière de l’INRAP, cette dernière fera de nouveau l’objet d’une recommandation au titre de l’exercice 2017, malgré les réformes structurelles engagées.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 3 – Une recommandation 2016 partiellement mise en œuvre
 
@@ -313,14 +299,12 @@ La Cour propose de formuler huit recommandations au titre de la gestion 2017 (la
 [^10]: 10 Pour mémoire, la situation de l’INRAP et les conditions de son financement ont été évoquées dans l’insertion consacrée à l’archéologie préventive du rapport public annuel de la Cour des comptes de février 2016. Il y est notamment souligné la nécessité, pour l’INRAP, de procéder à des réformes structurelles. Cf. « La politique d’archéologie préventive : des mesures d’ajustement tardives, un opérateur à réformer en profondeur ».
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CULTURE 17 -->
 
 7 - Ajuster le plafond d’emplois opérateurs autorisé (T 3) au plafond réellement exécuté.
 
 8 - Généraliser à l’ensemble des opérateurs entrant dans le champ de la mission Culture la passation d’un contrat de performance.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -343,7 +327,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 82 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 84
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CULTURE 19 -->
 
 ## Introduction
 
@@ -362,7 +345,6 @@ Outre les crédits budgétaires, la mission Culture bénéficie :
 [^11]: 11 En LFI 2017, les crédits destinés au ministère de la Culture et de la communication s’élèvent à 3,6 Md€, dont 2 911,57 M€ pour la mission Culture, 569,28 M€ pour la mission Médias, livre et industries culturelles et 1 16,57 M€ pour le programme 186. En 2015, la mission Culture ne représentait que 76 % des crédits destinés au ministère.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - de dépenses fiscales s’élevant à 293 M€ en 2017 (contre 376 M € en
 
@@ -375,7 +357,6 @@ En 2017, la mission Culture compte 74 opérateurs (un de plus qu’en 2016), qui
 [^12]: 12 Jusqu’en 2015, il y avait 26 dispositifs fiscaux, mais cinq d’entre eux ont été transférés depuis cette date à la mission Médias, Livre et Industries culturelles, tandis qu’un crédit d’impôt en faveur du spectacle vivant a été créé en 2016 et rattaché au P-131. 13 L’Association pour le soutien du théâtre privé (ASTP), qui n’est pas un opérateur de l’État, bénéficie également d’une taxe affectée.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CULTURE 21 -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -396,7 +377,6 @@ Aucun transfert de charges vers des opérateurs, hors budget général de l’É
 [^14]: 14 Pour les AE, entre les LFI 2013 et 2014 : - 20,25 M€ ; entre les LFI 2014 et 2015 : - 7,97 M€ ; entre les LFI 2015 et 2016 : + 22 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Modifications intervenues en 2017, puis 2018, dans la déclinaison des programmes en actions :
 
@@ -413,7 +393,6 @@ En 2018, le périmètre des programmes 131 et 175 reste inchangé. Cependant, co
 Deux modifications ont également été apportées au périmètre du P.224 en 2018 :
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CULTURE 23 -->
 
 -Création d’une sous-action 26 « Pass Culture Jeunes » au sein de l’action 02 « Soutien à la démocratisation et à l’éducation artistique et culturelle », afin de tenir compte des priorités présidentielles et de la mise en place du Pass Culture Jeunes (5 M€ sont prévus pour le déploiement de l’outil en 2018) ; - Modification du libellé de l’action 08 comme suit : « Développement et professionnalisation de l’emploi dans le spectacle », afin de prendre en compte l’extension du périmètre de cette action au fonds de professionnalisation.
 
@@ -432,7 +411,6 @@ Le budget du programme 175 « Patrimoines » s’établit pour 2017 à 964,02 M�
 La description détaillée du déploiement des crédits par actions du P.175 figure dans l’annexe consacrée à la budgétisation 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Programme 131 Création
 
@@ -459,7 +437,6 @@ En 2017, le ministère de la culture a utilisé pour la cinquième fois les docu
 - L’autre portant sur la méthode retenue dans les DRICE pour apprécier le caractère soutenable de la réserve de précaution.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CULTURE 25 -->
 
 Concernant la première réserve, le CBCM rappelle que « l’effectivité du dispositif de mise en réserve impose que la répartition des ressources disponibles entre les BOP, effectuée par le RPROG, préserve le financement des dépenses obligatoires et inéluctables des BOP. Chaque RPROG doit également veiller à ne pas imputer le gel sur des dépenses obligatoires et inéluctables au sens de l’article 95 du GBCP. Ce principe doit s’appliquer dès le début de la gestion 2017. Or, tel n’est pas le cas pour les dépenses liées aux bourses et aux loyers budgétaires qui supporteraient une partie de la mise en réserve assignée au P 224, malgré la lettre du CBCM au secrétaire général du ministère de la Culturen°2016-030 en date du 22 mars 2016, demandant que le DRICE de 2017 traduise, sur ce point, une évolution dans la ventilation de la mise en réserve applicable au P.224 ».
 
@@ -478,7 +455,6 @@ Sur le programme 175 – Patrimoines, les réserves résultaient des risques d�
 - une provision de 2 000 000 € en prévision d’une cérémonie de panthéonisation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Sur le programme 131 – Création, les réserves avaient trait aux risques de non soutenabilité liés aux impasses relevées au titre de l’Agence France Trésor (remboursement à l’AFT de l’avance consentie pour le rachat de la salle Pleyel : 2 à 4,5 M€ en AE=CP), du Fonds d’urgence du spectacle vivant (à hauteur de 4 M€ en AE=CP) et des réclamations probables des entreprises de rénovation des théâtres de l’Opéra Comique et de Chaillot. Fin mars 2017, le RPROG demandait le dégel des crédits résiduels restant encore gelés pour un montant de 9,8 M€ en AE et 8,3 M€ en CP.
 
@@ -499,7 +475,6 @@ Le CBCM n’a pas constaté de contraintes particulières sur la gestion 2017 de
 [^15]: 15 Le MC souhaiterait que les bourses sur critères sociaux et les loyers budgétaires soient exclus de l’assiette de calcul du gel ou qu’un taux de gel ad hoc leur soit appliqué (forfaitairement et nécessairement réduit, ou assimilé à celui des dépenses de personnel).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CULTURE 27 -->
 
 Les programmes du ministère ont bénéficié en PLF 2017 d’une augmentation substantielle de leurs crédits par rapport à la LFI 2016. Cette augmentation couvrait notamment la mesure nouvelle de création en 2017 du fonds national pour l’emploi pérenne dans le spectacle (FONPEPS – Programme 224) budgété à hauteur de 90 M€ en AE et 55 M€ en CP. Or, la première année d’exécution de cette dépense de guichet s’est élevée à 10,17 M€ en AE et en CP. Par ailleurs, l’année 2017 n’a pas été marquée par des aléas financiers significatifs en cours de gestion, à la différence de l’année 2016, qui avait connu une baisse de la fréquentation des musées, ainsi que des désordres liés aux crues exceptionnelles du mois de juin.
 
@@ -514,7 +489,6 @@ Aucun report de charges sur la gestion 2018 n’est à constater sur le périmè
 En cours de gestion, aucun refus de visa ou avis défavorable n'a été formulé par le CBCM. La quasi-totalité des observations adressées aux gestionnaires ministériels a porté sur des projets d’actes de titre 2 (recrutements, détachements, mises à disposition, etc.) afin d’améliorer la forme des projets présentés ou de faire corriger des anomalies en termes de soutenabilité ou de régularité, avant leur visa par le contrôle.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Cette situation semble liée à la qualité du dialogue de gestion que le contrôleur entretient avec les services du ministère, ces échanges permettant de désamorcer les éventuels sujets de blocage, que ce soit sur des actes T2 ou HT2.
 
@@ -529,7 +503,6 @@ Pour les trois programmes de la mission Culture, la réserve de précaution init
 [^16]: 16 Cf. P.36 du PLF 2017 : « Pour la gestion 2017, le gouvernement reconduit les taux de mise en réserve initiale de 2016 : 0,5 % des crédits ouverts sur le titre 2 : « Dépenses de personnel » ; 8 % des AE et des CP ouverts sur les autres titres en moyenne sur l’ensemble des programmes dotés de crédits limitatifs, avec une possibilité de modulation en fonction de la nature des dépenses. Ce taux moyen est supérieur au seuil minimal de 6 % fixé par l’article 12 de la loi de programmation des finances publiques pour les années 2014 à 2019. »
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CULTURE 29 -->
 
 <!-- tableau id=p029-t197 pages=29 -->
 - **Titre** : Tableau n° 1 : Évolution de la réserve de précaution
@@ -559,7 +532,6 @@ Par mesure de régulation budgétaire, l’intégralité des reports hors fonds 
 Compte tenu de la priorité gouvernementale accordée au financement de la création, le P.131 a fait l’objet d’un dégel partiel à hauteur de 37 061 239 € en AE=CP (tamponné n°14 du 28 mars 2017) afin de consolider le soutien aux artistes, aux institutions, aux réseaux labellisés, aux festivals et aux lieux d’art contemporain.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Enfin, dans le cadre du schéma de fin de gestion, le programme 131 a bénéficié d’un dégel de 7 000 000 € en AE et 7 359 773 € en CP. Le reliquat de la réserve de précaution a été annulé, à hauteur de 5 656 314 € en AE et 1 146 931 € en CP, par décret n°2017-1639 du 30 novembre 2017.
 
@@ -580,7 +552,6 @@ Par mesure de régulation budgétaire, l’intégralité des reports hors fonds 
 [^17]: 17 Dans sa réponse à la Cour, le ministère de la Culture affirme avoir tenu compte des observations de la juridiction financière : « A partir de 2018, la subvention accordée à l’ONP est intégrée dans l’assiette de calcul du gel du programme 131 ».
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CULTURE 31 -->
 
 Afin d’assurer le financement de priorités patrimoniales (contribution de la France au fonds pour le patrimoine en péril et schéma directeur de rénovation et d’aménagement du Grand Palais), le programme 175 a fait l’objet d’un dégel partiel à hauteur de 7 700 000 € en AE=CP (tamponné n°14 du 28 mars 2017).
 
@@ -609,7 +580,6 @@ Les crédits du programme 224 ont été surgelés à hauteur de 22 M€ en AE=CP
 Le décret n°2017- 1182 du 20 juillet 2017 a procédé à l’annulation de 30 231 872 € en AE et 29 214 005 € en CP de crédits mis en réserve.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Enfin, dans le cadre des arbitrages de fin de gestion, le décret n°2017-1639 du 30 novembre 2017 a annulé 10 366 629 € en AE et 10 547 163 € en CP sur la réserve de précaution du programme 224.
 
@@ -630,7 +600,6 @@ Il convient de noter que, malgré la hausse significative des crédits votés en
 Par ailleurs, pour la première fois depuis les cinq exercices précédents, le P-131 a connu une annulation de crédits à hauteur de 5,66 M€ en AE et 1,15 M€ en CP (par décret du 30 novembre 2017). Cette annulation du reliquat de la réserve de précaution du P-131 demeure mineure par rapport à celle des deux autres programmes de la mission Culture (35,03 M€ en AE et 28,16 M€ en CP pour le P-175 ;
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CULTURE 33 -->
 
 10,37 M€ en AE et 10,55 M€ en CP pour le P-224 à la suite du décret du 30 novembre 2017), mais elle est notable pour un programme qui avait, jusqu’à ce jour, bénéficié du dégel intégral de ses crédits. La contrainte budgétaire pesant sur les trois programmes au titre de la réserve de précaution paraît ainsi un peu mieux répartie en 2017.
 
@@ -657,7 +626,6 @@ Les reports de crédits de 2016 sur la gestion 2017 s’établissent à 111,36 M
 Les reports de la gestion 2016 vers la gestion 2017 enregistrent, par rapport à l’exercice précédent, une hausse significative des reports en AE (+ 29,48 M€) et une baisse assez nette des reports en CP (- 15,16 M€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les reports de crédits en CP ont eu tendance à chuter au cours des trois derniers exercices (passant de 60,05 M€ en 2015 à 19,61 M€ en CP en 2017). Cette évolution, qui répond à une orientation de la direction du Budget, doit également être mise en lien d’une part avec l’augmentation des crédits consommés, les décrets d’avance de juillet et novembre ayant entraîné des annulations de crédits très importantes, notamment sur crédits « frais », d’autre part avec les arbitrages de fin d’année (dégels de la réserve de précaution).
 
@@ -670,7 +638,6 @@ La plupart des objets visés en décrets de transferts constituent des ajustemen
 Selon le ministère de la culture et de la communication, les annulations intervenues en cours de gestion sur la réserve de précaution (-32,2 M€), ainsi que le surgel appliqué au titre des mesures de redressement entreprises dans le cadre de la sécurisation de la trajectoire de finances publiques inscrite dans le programme de stabilité 2017-2020 (-22 M€), n’ont pas déséquilibré la gestion. En effet, les annulations ont intégralement porté sur des crédits identifiés comme des marges en gestion. Elles ont, en revanche, rendu le schéma de fin de gestion complexe à élaborer : les prévisions d’impasses identifiées lors des comptes rendus de gestion d’automne (Fonds d’urgence et INRAP notamment) se sont avérées exactes, ce qui a conduit au dégel partiel des réserves en fin de gestion (30,62 M€).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CULTURE 35 -->
 
 En revanche, toujours selon le MC, le surgel de l’intégralité des reports (6,25 M€) début avril 2017, destinés principalement à couvrir des charges à payer issues de la gestion 2016, a quelque peu déséquilibré la gestion puisque ces crédits n’ont trouvé un règlement que dans le cadre global du schéma de fin de gestion (contrairement à l’année précédente où une partie de ces reports avait été rendue disponible à la mi-année). Si ce changement de paradigme a nécessité un certain nombre de redéploiements afin de financer les objets couverts par les reports, il n’a pas eu d’impact in fine sur le financement des besoins ministériels.
 
@@ -691,7 +658,6 @@ Enfin, 0,32 M€ ont été consentis à l’Opéra-Comique au titre d’une dota
 Afin de préserver la soutenabilité du programme, le financement de ces dépenses exceptionnelles, et plus largement des besoins de fin de gestion, a été réalisé en mobilisant une partie de la réserve résiduelle du programme, dégelée à hauteur de 7 M€ en AE et 7,36 M€ en CP dans le cadre du schéma de fin de gestion.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Programme 175 Patrimoines
 
@@ -716,7 +682,6 @@ Selon le ministère de la culture et de la communication, pour les programmes 17
 - 17 215 € ouverts sur le programme 131 Création ;
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CULTURE 37 -->
 
 - 16 908 € ouverts sur le programme Patrimoine ;
 
@@ -743,7 +708,6 @@ Sur le programme 175 – Patrimoines, les reports de 2017 vers 2018 s’élèven
 Sur le programme 224 – Transmission des savoirs et démocratisation de la culture, les reports de 2017 vers 2018 s’élèvent, à ce stade et à titre prévisionnel, à 2,42 M€ en AE et 2,8 M€ en CP et se décomposent de la manière suivante :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 - 1,12 M€ en AE=CP au titre de reports de fonds de concours reçus mais non versés en 2017 ;
 - 567 799 € en AE au titre des reports d’AENE ;
@@ -777,7 +741,6 @@ Les crédits exécutés en 2017 demeurent inférieurs aux crédits disponibles �
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CULTURE 39 -->
 
 <!-- tableau id=p039-t194 pages=39 -->
 - **Titre** : Tableau n° 3 : Crédits autorisés, disponibles et exécutés en 2017 (CP)
@@ -811,7 +774,6 @@ L’exécution 2017 confirme donc l’évolution à la hausse des crédits conso
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Lors de l’exercice précédent, tous les titres de dépenses avaient enregistré une hausse, à l’exception des dépenses d’investissement (titre 5) dont les crédits avaient diminué de - 25,46 % en AE et -27,45 % en CP. En 2017, la tendance à l’augmentation des dépenses perdure, tous titres confondus. Si le titre 3 (dépenses de fonctionnement) reste stable l’exécution des crédits de titre 5 connaît une hausse de + 74 % en AE et + 43 % en CP.
 
@@ -848,7 +810,6 @@ Les dépenses de personnel (titre 2) connaissent une augmentation de + 4,19 %, n
 La Cour avait constaté dans les NEB 2015 et 2016 que la consommation des crédits de fonctionnement (titre 3) était nettement repartie à la hausse pendant ces deux années consécutives (+ 6,41 % en AE et + 5,24 % en CP en 2015 ; +10,11 % en AE et +11,08 % en CP en 2016). En 2017 au contraire, le titre 3 reste stable, voire diminue légèrement (- 0,07 % en AE et – 0,94 % en CP).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION CULTURE 41 -->
 
 Comme indiqué supra, les dépenses d’investissement (titre 5) enregistrent une hausse très significative (+ 74 % en AE et + 43 % en CP), liée à la reprise des grands projets d’investissement, mentionnée dans les NEB 2015 et 2016, dont les chantiers commencent à se mettre en place.
 
@@ -875,7 +836,6 @@ Selon le ministère, les taux d’exécution sur les programmes de la mission Cu
 Ces taux d’exécution sur les programmes 175, 131 et 224 sont très comparables à ceux de 2016. La consommation quasi-totale des crédits
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### ne laisse subsister que des reports (de crédits) marginaux, tous intégralement fléchés.
 
@@ -907,7 +867,6 @@ Fin 2017, les restes à payer (RAP) qui correspondent au solde des engagements (
 [^18]: 18 Source Chorus : restitution INF-BUD-42 « État des restes à payer ».
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION CULTURE 43 -->
 
 L’immense majorité des RAP (85,13 % en 2017 ; 84,18 % en 2016, 81 % en 2015) est portée par le programme 175 – Patrimoines (638,75 M€). Le solde des engagements non couverts par des CP va donc peser lourdement sur les crédits de paiement du programme 175 dans les années à venir.
 
@@ -930,7 +889,6 @@ Pour ce qui concerne les crédits centraux, les CP demandés au titre d’AE d�
 Pour ce qui concerne les crédits d’investissement déconcentrés, on estime qu’en moyenne près de 60 % des CP consommés sur une année correspondent à l’apurement des AE engagées sur les années antérieures.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En 2018, il s’agira pour partie de solder les opérations d’investissement déconcentrées encore en cours de financement (Centre d’art contemporain Espace de l’art concret de Mouans-Sartroux, site verrier de Meisenthal, Espace des arts de Chalon-sur-Saône ou MC93 à Bobigny).
 
@@ -949,7 +907,6 @@ L’année 2017 marque un retournement de tendance. En effet, avec le retour pro
 Fin 2017, les charges à payer (CAP) de la mission Culture qui correspondent aux charges ayant donné lieu à service fait, mais qui n’ont pas été comptabilisées au cours de l’exercice, s’établissent à 12,88 M€, en chute de près de 38 % par rapport au niveau enregistré en 2016 (20,72 M€). En 2016 et 2015, des baisses importantes avaient déjà été relevées19.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION CULTURE 45 -->
 
 Les charges à payer au niveau central (2,61 M€) représentent environ un quart des CAP constatées au niveau déconcentré (10,27 M€).
 
@@ -978,7 +935,6 @@ Pour le programme 131, le montant des AENE à fin 2017 s’élève à 2,25 M€,
 [^19]: 19 Méthodologie de calcul des charges à payer : comprend les charges à payer automatiques, c’est-à-dire celles pour lesquelles le service fait a été certifié dans Chorus avant le 31 décembre de l’exercice N-1, et les demandes de paiement enregistrées par le comptable dans Chorus avant le 31 décembre de l’exercice N-1. Les données relatives aux charges à payer renseignées dans le tableau du même nom ont été retraitées à partir des fichiers fournis par l’AIFE, en vue d’une neutralisation des dépenses ne constituant pas des charges à payer mais des restes à payer (ces dépenses avaient fait l’objet d’une saisie erronée du service fait dans l’outil Chorus).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Pour le programme 175, le montant des AENE à fin 2017 s’élève à 54,7 M€, dont un montant prévisionnel des AENE ouvertes en 2018 à 54,21 M€ pour un montant prévisionnel des AENE annulées de 0,49 M€.
 
@@ -997,7 +953,6 @@ Le ministère précise qu’à la différence de la LFI 2016 (construite à part
 [^20]: 20 P-186 : Recherche culturelle et culture scientifique
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION CULTURE 47 -->
 
 ###### Mesures nouvelles :
 
@@ -1030,7 +985,6 @@ Au sein de la mission Culture, les mesures nouvelles figurant en LFI 2017 se dé
 - 9 M€ consacrés au fonctionnement des établissements ouverts au public ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - 4 M€ de moyens nouveaux en faveur des politiques de préservation et de mise en valeur du patrimoine urbain et paysager (Sites patrimoniaux remarquables) ;
 
@@ -1043,7 +997,6 @@ En 2016, ceux-ci concernent notamment la compensation de la gratuité d’accès
 En 2017, les transferts ont concerné principalement la mise en œuvre de la politique d’optimisation des moyens de fonctionnement des services déconcentrés de l’État. 12,7 M€ ont ainsi été transférés depuis le programme 224 Transmission des savoirs et démocratisation de la culture vers le programme 333 Moyens mutualisés des administrations déconcentrées de la mission Direction de l’action du gouvernement. 2,1 M€ ont par ailleurs été transférés des crédits hors titre 2 des programmes de la mission Culture vers le titre 2 au titre des titularisations d’agents effectuées dans le cadre du dispositif « Sauvadet ». Il convient enfin de préciser que 5,3 M€ ont été transférés depuis le programme 224 vers le programme 175 Patrimoines au titre du transfert de l’établissement public du Palais de la porte dorée au programme 175.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION CULTURE 49 -->
 
 ###### Amendements hors réserve parlementaire :
 
@@ -1070,7 +1023,6 @@ La principale mesure de périmètre intervenue entre la LPFP 2015-2017 et la LFI
 La RAP, taxe affectée finançant les acteurs des diagnostics d’archéologie préventive (INRAP et services agréés de collectivités territoriales) et le FNAP (Fonds national pour l’archéologie préventive), est budgétisée depuis le 1er janvier 2016 à hauteur de 118 M€ en AE=CP. 118 M€ de crédits sont ainsi ajoutés à l’action 9 patrimoine archéologique à compter du PLF 2016, le produit de la redevance alimentant désormais directement les comptes de l’État.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Les mesures techniques, hors rebudgétisation de la RAP, correspondent à des inscriptions d’autorisations d’engagements nécessaires à la passation, par les services à compétence nationale et plus marginalement les DRAC, des marchés interministériels concernant l’électricité et le gaz.
 
@@ -1079,7 +1031,6 @@ Les mesures techniques, hors rebudgétisation de la RAP, correspondent à des in
 Au vu de l’exécution 2017, les ajustements opérés dans le cadre de la construction de la LFI 2018 ne concernent que le P-224. En effet, dans le cas particulier du fonds national pour l’emploi pérenne dans le spectacle (FONPEPS), la consommation 2017, moindre qu’anticipée à la création du dispositif (10,2 M€ en CP pour une budgétisation en LFI à 55 M€), a donné lieu à un recalibrage de la budgétisation en LFI 2018 (25 M€ en CP).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION CULTURE 51 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -1110,7 +1061,6 @@ Les dépenses de titre 2 se sont élevées à 696,77 M€ en 2017 (668,74 M€ e
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’exercice 2017 n’a été marqué par aucune mesure significative d’externalisation d’emplois.
 
@@ -1125,7 +1075,6 @@ Selon la direction du Budget, la question de l’ajustement du plafond d’emplo
 [^21]: 21 Ecart entre plafond et exécution = plafond d’emplois + transferts en gestion – exécution 22 Dans ses réponses à la Cour, le ministère de la Culture relève que le décalage entre plafond et réalisation, tel que constaté en 2017, ne saurait perdurer puisque l’article 11 de la loi n°2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 dispose qu’ « à compter de l’exercice 2019, le plafond des autorisations d’emplois prévu en loi de finances initiale, spécialisé par ministère, conformément à l’article 7 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d’emplois constatée dans la dernière loi de règlement, corrigée de l’incidence des schémas d’emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus ».
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION CULTURE 53 -->
 
 L’évolution des effectifs, globalement maîtrisée, a cependant tendance à repartir légèrement à la hausse en 2017, aussi bien pour le plafond d’emplois autorisé (+ 1,34 %) que pour le plafond d’emplois exécuté (+ 1 %).
 
@@ -1144,7 +1093,6 @@ La compensation de la prise en charge sur le titre 2 des agents du titre 3 nouve
 Un transfert du titre 3 vers le titre 2 portant sur 21 ETPT et la masse salariale correspondante a été inscrit en loi de finances initiale pour 2018. Ce transfert ne concerne que les agents titularisés appartenant aux corps des attachés, des secrétaires administratifs et certains ingénieurs des services culturels et du patrimoine. Il permet également la régularisation de plusieurs opérations intervenues les années antérieures, concernant notamment les maîtres-assistants des écoles d’architecture, les professeurs d’écoles d’arts et les ingénieurs d’études titularisés en 2016, mais de façon trop tardive pour permettre un transfert au PLF 2017. Cette opération a vocation à être reconduite s’agissant des titularisations intervenues après l’été 2017, qui n’ont pas pu être prises en compte pour le PLF 2018.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### 2.1.1.3 Schéma d’emplois : des économies plus importantes que prévu
 
@@ -1171,7 +1119,6 @@ Le nombre de recrutements par concours a été moins important que prévu : 200 
 Les différences constatées dans la réalisation du schéma par filières sont également liées en grande partie au calendrier des concours. Il y a eu peu de recrutements dans la filière surveillance dans l’attente des résultats des concours d’adjoints d’accueil, de surveillance et de magasinage et d’ingénieurs des services culturels en 2018. A contrario, la filière scientifique a bénéficié d’un grand nombre de nominations dans les corps de chargés d’études documentaires et d’ingénieurs d’études. Parallèlement, les sorties ont été plus importantes que prévu dans la filière surveillance et moins importantes dans la filière scientifique.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION CULTURE 55 -->
 
 <!-- tableau id=p055-t266 pages=55 -->
 - **Titre** : Tableau n° 12 : Schéma d’emploi 2015-2017
@@ -1197,7 +1144,6 @@ Le montant total de crédits consommés s’est élevé à 696,77 M€, qui s’
 Il convient de relever que les dépenses de titre 2 ont augmenté de + 28,03 M€ en un an, soit + 4,19 % (contre + 1,07 % en 2016, +1,32 % en 2015 et + 1,67 % en 2014). Cette hausse assez sensible de la masse salariale appelle à la vigilance pour 2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 L’enveloppe de crédits catégoriels obtenue en LFI 2017 a été consommée en totalité (5,12 M€). Cf. annexe « Exécution des mesures catégorielles 2017 ».
 
@@ -1225,7 +1171,6 @@ Non seulement la consommation demeure en 2017 sensiblement supérieure aux créd
 Comme en 2014, 2015 et 2016, le ministère de la culture indique que « la plupart des dépenses de catégorie 31 apparaissent désormais difficilement pilotables, et l’impact des économies réalisées difficilement évaluables. Les dépenses immobilières sont les plus facilement chiffrables (loyers budgétaires principalement), mais leur évolution est tributaire du taux d’indice des loyers des activités tertiaires (ILAT) variable exogène définie par la direction générale des finances publiques. Sur ce poste, des économies pérennes sont à attendre à terme des réimplantations à venir dans le cadre du SPSI de l’administration centrale « Camus 2019 », qui vise à réduire le nombre d’implantations du ministère et rationaliser son parc immobilier à horizon 2019. »
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION CULTURE 57 -->
 
 Comme il le met lui-même en exergue (cf. annexe sur les économies de fonctionnement), le ministère poursuit toutefois une politique volontariste d’économies, mais ces dernières représentent des sommes marginales au regard de l’ensemble des dépenses de fonctionnement.
 
@@ -1251,7 +1196,6 @@ D’un montant de 870,05 M€ en CP (contre 840,5 M€ en 2016), les dépenses d
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Seules les bourses sur critères sociaux et les aides (type aides à la mobilité ou aides à l’emploi) entrent dans le champ des dépenses de guichet, soit environ 4 % du total des crédits sur titre 6, pour un montant de 35,68 M€. Le reste des crédits est constitué de dépenses dites discrétionnaires à hauteur de 834,37 M€, soit près de 96 % du total (cf. annexe sur les dépenses d’intervention 2017 par catégories).
 
@@ -1280,7 +1224,6 @@ En 2016, deux évènements majeurs ont modifié le périmètre des dépenses d�
 intervenue dans le cadre du PLF 2016, qui a augmenté le périmètre des dépenses d’intervention du programme 175 Patrimoines  à hauteur de 45,4 M€, répartis entre 35,4 M€ à destination du FNAP et 10 M€ correspondant à la part reversée aux collectivités territoriales.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION CULTURE 59 -->
 
 Même si le ministère de la Culture estime avoir pu réaliser, sur la période 2015-2017, quelques économies sur certaines dépenses d’intervention (Cf. annexe « Dépenses d’intervention : des économies à la marge »), ces dernières, qui ne concernent que le programme 224, demeurent extrêmement marginales.
 
@@ -1310,7 +1253,6 @@ Les dépenses exécutées en 2017 s’élèvent à 177,82 M€ en AE et 145,88 M
 Le programme 175 – Patrimoines continue de concentrer la majeure partie des crédits d’investissement (122,36 M€ en AE et 92,89 M€ en CP, soit respectivement 68,81 % des AE et 63,67 % des CP de titre 5 consommés par la mission), suivi des programmes 224 (33,96 M€ en AE et 35,72 M€ en CP) et 131 (15,5 M€ en AE et 17,27 M€ en CP).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### 2.4.2 Les investissements du titre 7, des dépenses à surveiller
 
@@ -1343,7 +1285,6 @@ En 2017, l’exécution des opérations d’investissement (titres 5 et 7 confon
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION CULTURE 61 -->
 
 Plusieurs projets d’aménagement méritent une attention particulière en raison des investissements significatifs qu’ils nécessiteront à court terme. Pour ne citer que quelques un d’entre eux :
 
@@ -1364,7 +1305,6 @@ Le projet Ateliers Berthier / Bastille, en tant qu’offre culturelle nouvelle, 
 [^23]: 23 Part MCC (hors part EP) : 56,9 M€ 24 Part MC (hors part EP) : 86 M€
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 - Le schéma directeur immobilier de l’EP de Versailles (phase 2 sur 2011-
 
@@ -1393,7 +1333,6 @@ Grand-Palais (P-175/186), dont la réalisation est prévue pour 2020-2024, est e
 [^25]: 25 Part MC (hors part EP) : 88,1 M€ 26 Pour mémoire, les travaux de la phase I ont déjà été engagés et doivent s’achever en 2018. 27 Part MC (hors part EP) : 107,96 M€ 28 Part MC (hors part EP) : 183,74 M€ 29 Part MC (hors part EP) : 128 M€
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION CULTURE 63 -->
 
 La capacité de la RMN-GP à rembourser l’emprunt de 150 M est apparue consolidée par l’actualisation des projections financières présentée au conseil d’administration de l’établissement le 29 juin 2017, sur la base des travaux du cabinet Finance Consult associé au cabinet Axequo pour l’évaluation des recettes commerciales. Les nouvelles hypothèses aboutissent à retenir des estimations de recettes significativement plus prudentes que celles initialement retenues par Lazard. Les APS ont également été révisées pour alléger certaines parties du programme, notamment le périmètre des excavations envisagées. Il en résulte que la reprise de l’exploitation du Grand Palais rénové dégagera une capacité d’autofinancement considérée comme suffisante pour y inclure les charges de remboursement de l’emprunt.
 
@@ -1406,7 +1345,6 @@ Parmi les autres projets nécessitant des investissements importants, figure la 
 [^30]: 30 Les NEB 2015 et 2016 relevaient que le choix du financement sur le PIA 3 appelait à la réflexion, ce dernier n’ayant pas vocation à financer des travaux de rénovation et d’aménagement, mais plutôt l’enseignement, la formation et la recherche publique, la valorisation de la recherche, ainsi que l’innovation et le développement des entreprises.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Au regard de la hausse sensible des crédits de titre 5 et de titre 7 constatée en 2017, le principe qui préside à la recommandation des NEB 2014, 2015 et 2016 relative aux investissements reste d’actualité.
 
@@ -1425,7 +1363,6 @@ Les modifications ayant eu un impact sur le périmètre ou les missions dévolue
 [^31]: 31 Dont 15 rattachés au P-131, 41 au P-224 et 18 au P-175. 32 Total des crédits budgétaires en CP versés aux opérateurs : SCSP + Dotation en fonds propres + Autres subventions
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION CULTURE 65 -->
 
 - l’établissement public du palais de la porte Dorée (MNHI) a été transféré du programme 224 Transmission des savoirs et démocratisation de la culture au programme 175 Patrimoines ;
 
@@ -1448,7 +1385,6 @@ La mise en réserve est appliquée à l’ensemble des opérateurs sous tutelle 
 À cette mesure dérogatoire près, la méthodologie de calcul de la mise en réserve est identique pour l’ensemble des établissements et conforme aux modalités décrites dans la circulaire annuelle de la direction du budget et de la direction générale des finances publiques relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 En 2017, le montant global de la mise en réserve de précaution n’a fait l’objet d’aucune re-ventilation par les responsables de programme.
 
@@ -1467,7 +1403,6 @@ Les exercices 2015 et 2016 s’étaient caractérisés par une hausse rapide des
 Ainsi, à périmètre courant, le total des crédits budgétaires en CP (SCSP + Dotation en fonds propres + Autres subventions) versés aux opérateurs est passé de 950 M€ en 2015 à 1081,83 M€ en 2016, puis 1 118,46 M€ en 2017 (+36,63 M€, soit + 3,4 % en un an).
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION CULTURE 67 -->
 
 <!-- tableau id=p067-t206 pages=67 -->
 - **Titre** : Tableau n° 18 : Évolution des crédits budgétaires alloués aux opérateurs de la mission Culture, à périmètre courant (en M€)
@@ -1500,7 +1435,6 @@ Ainsi, à périmètre courant, le total des crédits budgétaires en CP (SCSP + 
 - en 2017 de la SCSP (79 M€), de la dotation en fonds propres (18 M€) et des crédits d'intervention (33 M€) versés à l'INRAP ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 - en 2016 de la SCSP (88 M€) et de la dotation en fonds propres (1,5 M€) versées à l'INRAP;
 
@@ -1525,7 +1459,6 @@ Les travaux de l'Opéra-Comique intervenus courant 2016 ont engendré une diminu
 Comme lors de l’exercice précédent, l’Institut national de recherches archéologiques préventives (INRAP) mérite une attention particulière en raison de l’évolution inquiétante de sa situation financière. Ci-dessous figure un tableau détaillé des subventions du ministère de la Culture à l’INRAP, communiqué par le contrôleur budgétaire et comptable ministériel (CBCM).
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION CULTURE 69 -->
 
 <!-- tableau id=p069-t145 pages=69 -->
 |  |
@@ -1552,7 +1485,6 @@ En 2017, aucun complément de trésorerie n’a été versé à l’INRAP. Cepen
 - des crédits d’intervention à hauteur de 33 M€ (idem en 2016, au titre de la subvention au FNAP).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 En plus des subventions du MC mentionnées ci-dessus, l’encaissement du crédit impôt recherche, soit 12 M€, au titre des dépenses de recherche engagées dans le cadre d’opérations de fouilles préventives, a permis à l’établissement de terminer l’exercice 2017 sans apport de trésorerie complémentaire de l’État.
 
@@ -1573,7 +1505,6 @@ La direction du Budget (DB) confirme qu’en 2017 la nouvelle gouvernance de l�
 ###### Il n’en demeure pas moins que la situation financière de cet établissement est fragile et doit rester sous surveillance. La recommandation qui avait été formulée par la Cour lors de la précédente NEB demeure donc pertinente.33
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION CULTURE 71 -->
 
 Recommandation n°5 :  Cesser de compenser systématiquement les difficultés de trésorerie de l’INRAP par des subventions de l’État, et accélérer les réformes structurelles au sein de cet établissement.
 
@@ -1596,7 +1527,6 @@ Une brève présentation de l’historique et du rôle de la taxe sur les specta
 [^33]: 33 Pour mémoire, la situation de l’INRAP et les conditions de son financement ont été évoquées dans l’insertion consacrée à l’archéologie préventive du rapport public annuel de la Cour des comptes de février 2016. Il y est notamment souligné la nécessité, pour l’INRAP, de procéder à des réformes structurelles. Cf. « La politique d’archéologie préventive : des mesures d’ajustement tardives, un opérateur à réformer en profondeur ». 34 Il convient toutefois de noter que l’Association pour le soutien du théâtre privé (ASTP) bénéficie également d’une taxe affectée, même si elle n’est pas un opérateur de l’État. 35 Cf. Evolution des voies et moyens, tome 1, PLF 2018, P.144
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Compte tenu de l’ampleur du relèvement de la TA au CNV, il conviendra à l’avenir de se montrer vigilant, afin que cette mesure ne se traduise pas, à court ou moyen terme, par un déplafonnement pur et simple de la taxe.
 
@@ -1617,7 +1547,6 @@ Recommandation n°6 : Doter le secrétaire général d’outils de pilotage des 
 Il apparaît que, en LFI 2017, le plafond d’emplois opérateurs diminue de 69 ETPT, passant de 14 539 ETPT en 2016 à 14 470 ETPT en 2017. En exécution, le plafond d’emplois opérateurs a été de 13 868 ETPT en 2017, soit en baisse de 87 ETPT par rapport à 2016 (13 955 ETPT). Lors de l’exercice précédent, une baisse assez significative des emplois rémunérés par les opérateurs (T3) avait déjà été observée.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION CULTURE 73 -->
 
 A noter par ailleurs un écart de 602 ETPT entre le plafond LFI 2017 et l’exécution.
 
@@ -1648,7 +1577,6 @@ Passé de 397 M€ en 2013 à 432 M€ en 2014, puis à 467 M€ en 2015, le co�
 En 2016, cinq dispositifs fiscaux et 177 M€ de crédits d’impôt ont été transférés à la mission Médias Livre et Industries culturelles, faisant logiquement diminuer le coût des dépenses fiscales de la mission Culture, ramené à 362 M€ en 2016, puis 293 M€ en 2017.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t206 pages=74 -->
 - **Titre** : Tableau n° 20 : Évolution du coût des dépenses fiscales de la mission Culture en M€
@@ -1672,7 +1600,6 @@ La baisse observée sur le programme 175-Patrimoines entre 2016 et 2017 (- 85 M�
 Un crédit d’impôt en faveur du spectacle vivant a été institué par l’article 113 de la LFI pour 2016, et rattaché au programme 131. Il s’adresse aux entreprises exerçant l'activité d'entrepreneur de spectacles vivants, au sens de l'article L. 7122-2 du code du travail et soumises à l'impôt sur les sociétés. Elles peuvent bénéficier d'un crédit d'impôt (au 36 Cf PAP 2018, P.36. Les chiffrages pour 2016, 2017 et 2018 sont respectivement de 86 M€, 3 M€ et de nouveau 3 M€. 37 Réduction d'impôt égale à 90 % des versements effectués en faveur de l'achat de biens culturels présentant le caractère de trésors nationaux ayant fait l'objet d'un refus de délivrance d'un certificat d'exportation par l'autorité administrative et pour lesquels l'État a fait au propriétaire du bien une offre d'achat ou pour  l'achat de  biens culturels situés en France ou à l'étranger dont l'acquisition présenterait un intérêt majeur pour le patrimoine national au point de vue de l'histoire, de l'art ou de l'archéologie.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION CULTURE 75 -->
 
 taux de 15 %) au titre des « dépenses de création, d'exploitation et de numérisation d'un spectacle vivant musical ou de variétés » dans des conditions limitativement définies par l’article 220 quindecies du CGI38. D’après le PAP 2018, son coût s’élève à 2 M€ en 2017 et est estimé à 6 M€ pour 2018.
 
@@ -1687,7 +1614,6 @@ Ainsi, il ressort de l’analyse de ces 24 fiches que le seul dispositif dont le
 [^38]: 38 Aux termes du II de l’article 220 quindecies du CGI, les dépenses pourront être éligibles au crédit d’impôt nouvellement créé selon les conditions suivantes : « 1° Etre réalisées par des entreprises établies en France, dans un autre État membre de l'Union européenne ou dans un autre État partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales et qui y effectuent les prestations liées à la réalisation d'un spectacle musical ou de variétés ; 2° Porter sur un spectacle dont les coûts de création sont majoritairement engagés sur le territoire français ; 3° Porter sur des artistes ou groupes d'artistes dont aucun spectacle n'a comptabilisé plus de 12 000 entrées payantes pendant les trois années précédant la demande d'agrément mentionnée au VI, à l'exception des représentations données dans le cadre de festivals ou de premières parties de spectacles. »
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Une évaluation du crédit d’impôt pour dépenses de production de spectacles vivants, créé par l’article 113 de la loi de finances initiale pour 2016, devrait être prochainement engagée.
 
@@ -1698,7 +1624,6 @@ Ainsi, dans le secteur patrimonial, sur lequel la Cour appelait à un plus grand
 [^39]: 39 Dispositif N°320118 « Réduction d’impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l’achat de Trésors Nationaux et autres biens culturels spécifiques ».
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION CULTURE 77 -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -1728,7 +1653,6 @@ Hors PIA, la mission Culture bénéficie en 2017, selon le MC, de rétablissemen
 [^40]: 40 Ni en 2015, ni en 2016, la mission Culture n’avait été concernée par des rétablissements de crédits provenant des fonds du programme des investissements d’avenir (PIA).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t206 pages=78 -->
 - **Titre** : Tableau n° 22 : Mission Culture - Synthèse des rétablissements de crédits (RDC) 2017 en M€
@@ -1758,7 +1682,6 @@ Toutefois, en interne comme avec la direction du budget, l’utilisation faite p
 Les indicateurs de performance peuvent être utilisés dans le cadre du dialogue de gestion conduit avec les responsables de budget opérationnel de programme (RBOP), en DRAC. Un volet performance est renseigné par chaque RBOP afin d’évaluer la performance des structures recevant des aides de l’État en région. Le cas échéant, ce document vient étayer les échanges qui ont lieu lors des conférences budgétaires.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION CULTURE 79 -->
 
 Selon le ministère, les indicateurs de performance sont également utilisés pour la gouvernance et le pilotage stratégique des opérateurs publics. Cela se traduit principalement par l’intégration d’indicateurs de performance dans les contrats d’objectifs et de performance (COP). On notera également que la rémunération de certains dirigeants d’établissements publics comporte une part variable, déterminée en fonction de l’atteinte d’objectifs qui, pour quelques uns d’entre eux, sont issus des COP et déclinent par conséquent des indicateurs de performance inscrits aux PAP.
 
@@ -1771,7 +1694,6 @@ Par ailleurs, comme l’illustre l’indicateur 1-1 du programme 175 « Part des
 [^41]: 41 P.24 du PAP 2018
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Enfin, on peut regretter que sur les trois programmes, un seul indicateur (2-3 « Taux de satisfaction du public des institutions et des sites patrimoniaux ») permette de mesurer la qualité de service du point de vue de l’usager.
 
@@ -1794,7 +1716,6 @@ Enfin, on peut regretter que sur les trois programmes, un seul indicateur (2-3 �
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION CULTURE 81 -->
 
 Les travaux entrepris par le ministère pour relancer la démarche de performance auprès des opérateurs culturels, notamment via la Directive nationale d’orientation 2016-2017 du 18 janvier 2016 et la fixation d’un objectif COP au titre de la part variable de plusieurs dirigeants, ont commencé à porter leurs fruits. En 2017, 11 nouveaux COP ont été signés (+ 9 en 2016). Sont ainsi couverts 58 % du montant total des subventions pour charge de service public versées par le ministère, soit un progrès de 5 points par rapport à l’exercice précédent et de 23 points par rapport à 2015. Les 18 COP en cours de préparation laissent supposer que cette tendance se poursuivra en 2018.
 
@@ -1805,7 +1726,6 @@ Les instruments de suivi et de contrôle de la performance des opérateurs ayant
 Recommandation n°8 : Généraliser à l’ensemble des opérateurs entrant dans le champ de la mission Culture la passation d’un contrat de performance.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1826,7 +1746,6 @@ Analyse de la Cour : La baisse du taux de mise en réserve de 8 % à 3 % des cr�
 - Consolider la programmation pluriannuelle des investissements du ministère et les plans de financement qui leur sont associés et, dans ce cadre :
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION CULTURE 83 -->
 
 - ne pas valider les plans pluriannuels d’investissement des opérateurs dès lors qu’ils emporteraient une augmentation future des subventions de l’État qui ne serait pas gagée sur d’autres crédits de la mission (dépenses d’intervention prioritairement).
 
@@ -1857,7 +1776,6 @@ Année de première publication : 2013
 Ces recommandations sont reprises, avec une formulation parfois un peu différente, au titre de la gestion 2017.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### 4.1.2 Une recommandation 2016 non mise en œuvre (mais ne figurant pas dans le référé de 2017 du Premier président de la Cour)
 
@@ -1880,7 +1798,6 @@ La Cour propose de formuler huit recommandations au titre de la gestion 2017 (la
 4 - Veiller à ne pas engager de projets d’investissements nouveaux sans que soit assurée la soutenabilité de l’ensemble des projets d’investissement faisant l’objet d’un financement du ministère.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION CULTURE 85 -->
 
 5 - Cesser de compenser systématiquement les difficultés de trésorerie de l’INRAP par des subventions de l’État et accélérer les réformes structurelles 42 au sein de cet établissement.
 
@@ -1893,7 +1810,6 @@ La Cour propose de formuler huit recommandations au titre de la gestion 2017 (la
 [^42]: 42 Pour mémoire, la situation de l’INRAP et les conditions de son financement ont été évoquées dans l’insertion consacrée à l’archéologie préventive du rapport public annuel de la Cour des comptes de février 2016. Il y est notamment souligné la nécessité, pour l’INRAP, de procéder à des réformes structurelles. Cf. « La politique d’archéologie préventive : des mesures d’ajustement tardives, un opérateur à réformer en profondeur ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Modifications de la cartographie des BOP et UO 2017 et 2018
 
@@ -1922,7 +1838,6 @@ Un BOP mono-UO préexistant avait été désigné au sein de chaque région fusi
 Les BOP de transition sont supprimés au 1er janvier 2017 au profit de la mise en œuvre de la cartographie budgétaire élaborée dans le cadre de la réforme territoriale : 18 BOP mono-UO pour l’ensemble des DRAC / DAC.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION CULTURE 87 -->
 
 Par ailleurs, en 2017 Mayotte devenant une direction des affaires culturelles (DAC); s’ajoute donc aux 4 BOP DAC déjà existants, le BOP Mayotte.
 
@@ -1941,7 +1856,6 @@ Programme 224
 Sur le programme 224, les UO 0224-CSGC-C101 (UO DGPAT), 0224-CSGC-C201 (UO DGCA) et 0224-CSGC-C103 (UO DGMIC) du BOP CSGC sont supprimées en 2018. Ces UO correspondaient aux crédits DGP, DGCA et DGMIC qui transitent désormais respectivement par les BOP dédiés 0224-CPAT, 0224-CGCA et 0224-CMIC du programme 224.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : Budgétisation 2017
 
@@ -1962,7 +1876,6 @@ Les dépenses d’investissement (74 M€ en CP) permettent quant à elles de fi
 Les dépenses d’opérations financières financent, à hauteur de 11,4 M€, les travaux de clos et couverts du château de Chambord, de l’Académie de France à Rome, du Louvre et du Château de Fontainebleau, ainsi que la deuxième phase du schéma directeur de Versailles (14,6 M€ en CP) et la phase initiale du schéma directeur de rénovation et d’aménagement du Grand Palais (18,9 M€ en CP).
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION CULTURE 89 -->
 
 Enfin, les crédits de fonctionnement (26,9 M€ en AE=CP) permettent de financer le fonctionnement courant des MH appartenant à l’État, notamment le CMN au titre de l’entretien des monuments nationaux, et près de 86 cathédrales sur l’ensemble du territoire.
 
@@ -1981,7 +1894,6 @@ Les dépenses de fonctionnement (283,61 M€ en AE et 286,94 M€ en CP) sont es
 Concernant les dépenses d’investissement (16,03 M€ en AE et 16,24 M€ en CP), 9,6 M€ en CP financent les opérations de travaux de mise aux normes de sécurité et de sureté, d’accessibilité aux personnes en situation de handicap, de développement de l’offre muséale et d’optimisation des conditions d’accueil du public et de conservation des œuvres. Par ailleurs, la rénovation du musée de Cluny, le PPP du MUCEM et les aménagements du fort Saint Jean ainsi que la restauration des collections des SCN sont également financés sur ces crédits.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Les dépenses d’intervention (28,23 M€ en AE et 27,23 M€ en CP) financent notamment les opérations d’investissement dans les musées territoriaux ainsi que les charges de fonctionnement de ces établissements. Les dépenses d’EAC comme le dispositif « Les portes du Temps » sont également financés sur ces crédits.
 
@@ -2000,7 +1912,6 @@ Les crédits consacrés au patrimoine linguistique (action 7) s’élèvent à 3
 Les dépenses de fonctionnement (0,05 M€ en AE=CP) correspondent à la participation de la délégation générale à la langue française et aux langues de France (DGLFLF) au salon Expolangues, tandis que les dépenses d’intervention (3,13 M€ en AE=CP) permettent à la DGLFLF de mener à bien sa mission de promotion et d’enrichissement de la langue française.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION CULTURE 91 -->
 
 Les crédits consacrés à l’acquisition et à l’enrichissement des collections publiques (action 8) s’élèvent à 9,94 M€ en AE=CP (+12% en AE et en CP par rapport à 2016) et permettent à la fois d’assurer l’accès de tous les publics aux œuvres du patrimoine de la France et de l’humanité et de maintenir, sur le territoire national, des trésors nationaux grâce à la réglementation en vigueur sur la circulation des biens culturels.
 
@@ -2021,7 +1932,6 @@ Concernant les autres crédits dédiés à l’archéologie préventive, il s’
 Dans un contexte contraint de redressement des comptes publics, la priorité accordée par le Gouvernement à la création a été renouvelée en vue de la construction du budget 2017 du programme 131. L’année 2017 est marqué par un accroissement important des moyens alloués à la création artistique (+31,5 M€ par rapport au PLF 2016), traduisant la place essentielle accordée par le Gouvernement aux secteurs du spectacle vivant et des arts plastiques.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Au total, le budget du programme 131 s’établit en PLF 2017 à 795,66 M€ en AE et 777,29 M€ en CP. Ce montant représente une augmentation de près de 4,22 % par rapport au budget 2016.
 
@@ -2044,7 +1954,6 @@ Les crédits d’investissement (titre 5), d’un montant de 22 M€ en AE et 15
 - 5 M€ en AE et 2 M€ en CP sont mobilisés pour permettre le lancement des différentes études relatives au Projet Berthier visant à la création d’une Cité du théâtre sur le site de la ZAC de Clichy-Batignolles, et regroupant des acteurs clefs du secteur dont la Comédie-Française, le Théâtre national de l’Odéon et le Conservatoire national supérieur d’art dramatique ;
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION CULTURE 93 -->
 
 - 7,8 M€ en AE et 5 M€ en CP sont destinés à la poursuite des travaux relatifs à la mise aux normes d’accessibilité, de sécurité et de fonctionnalité des bâtiments du spectacle vivant relevant de la responsabilité de l’État ; il convient de préciser que 3 M€ en AE et 1,3 M€ en CP sont dédiés à la première tranche des travaux de rénovation des façades du CND, et que 1,35 M€ en AE et 0,42 M€ en CP sont consacrés à la participation du programme « création » aux travaux de désamiantage de l’IRCAM.
 
@@ -2057,7 +1966,6 @@ Au titre du PLF 2017, les crédits d’intervention consacrés au soutien du spe
 La priorité donnée aux interventions apporte aux directions régionales des affaires culturelles (DRAC) les moyens de conforter leurs missions : aider les structures subventionnées à fonctionner dans des conditions financières soutenables afin de garantir leurs capacités de création, de production et de diffusion, ainsi que le développement des publics et le travail d’éducation artistique. Le secteur de la création artistique indépendante a été également conforté. Au total, les crédits déconcentrés d’intervention en fonctionnement de l’action 1 représentent 302,29 M€ en CP, soit près de 95 % du total de cette nature de dépenses.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 En matière d’intervention en investissement, les crédits pour 2017 s’élèvent à 24,36 M€ en AE et 23 M€ en CP, en hausse de 28 % par rapport à 2016.
 
@@ -2074,7 +1982,6 @@ Ces dépenses sont effectuées au titre des subventions pour charges de service 
 Les crédits d’investissement, d’un montant de 21,59 M€ en AE et 8,27 M€ en CP, en nette hausse par rapport à 2016, sont consacrés à des opérations de travaux relatives à la Cité de la céramique, mais également à la poursuite des chantiers sur les sites du Mobilier National (notamment dans le cadre du schéma directeur du Mobilier National). 0,22 M€ sont également inscrits au titre des acquisitions du Mobilier national. En outre, 6 M€ sont budgétés pour préparer le relogement du CNAP, le bail conclu avec l’établissement public aménageur de la Défense (EPAD) arrivant à échéance le 31 mars 2018.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION CULTURE 95 -->
 
 Les crédits d’intervention des arts plastiques s’élèvent à 49,53 M€ en AE=CP et ont pour vocation principale de consolider l’effort en faveur des institutions d’art contemporain en région, des Fonds régionaux d’art contemporain (FRAC), et de développer le soutien aux galeries d’art les plus fragiles dans un marché fortement concurrentiel.
 
@@ -2083,7 +1990,6 @@ Au niveau central, les crédits d’intervention en fonctionnement ainsi qu’en
 Au niveau déconcentré, les crédits d’intervention en fonctionnement s’élèvent à 21,06 M€ en AE=CP et présentent une augmentation de près de 1,36 M€ par rapport à 2016. Les actions de soutien aux artistes et de diffusion des arts plastiques s’appuient sur un réseau de structures réparti sur l'ensemble du territoire, auquel le ministère de la Cultureapporte son concours financier : vingt-deux Fonds régionaux d’art contemporain (FRAC, financés à hauteur de 7,95 M€, soit + 0,15 M€ par rapport à 2016) et quarante-huit centres d’art (pour un montant total de 6,25 M€ soit + 0,7 M€), qui s'adressent chaque année à plus de deux millions de visiteurs. Elles consistent aussi en des concours apportés à des associations, à des collectivités territoriales ou à des sociétés organisant des expositions, des festivals (biennales de Lyon, de Rennes etc.) ou des résidences d’artistes. Ces lieux et initiatives contribuent au dynamisme artistique et culturel, en complémentarité et souvent en collaboration avec les réseaux institutionnels. Pour les publics, ces structures de proximité concourent à la familiarisation avec l’art et les artistes. L'aide de l’État concerne plus de 300 organismes implantés dans près de 200 communes différentes.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 En matière d’investissement, les crédits déconcentrés d’intervention, d’un montant de 7,61 M€ en AE=CP, sont consacrés aux acquisitions des FRAC (2,21 M€), mais également à la construction, à la réhabilitation ou à la mise aux normes d’équipements dédiés à l’art contemporain en région (3,76 M€ en AE et 3,48 M€ en CP). En outre, 0,4 M€ en AE=CP permettent de financer un plan pluriannuel de rééquipement des structures à la suite du diagnostic des équipements engagé en 2016. 1,24 M€ d’AE et 1,52 M€ de CP sont par ailleurs destinés au financement des opérations ayant fait l’objet d’engagement de tous les partenaires publics et de réduire ou de solder des opérations déjà engagées telles que le Centre international du graphisme de Chaumont (Grand Est) ou la villa Perrochon à Niort.
 
@@ -2102,7 +2008,6 @@ Les crédits consacrés au soutien aux établissements d’enseignement supérie
 Les crédits dédiés au soutien à la démocratisation et à l’éducation artistique et culturelle (action 2) s’élèvent en PLF 2017 à 111 M€ en AE=CP, en forte progression (+13%) reflétant la priorité ministérielle accordée à l’EAC :
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION CULTURE 97 -->
 
 - 3 M€ supplémentaires sont consacrés aux conservatoires afin d’encourager des actions en faveur de la jeunesse, de la diversité artistique et culturelle et de l’égalité des territoires ;
 
@@ -2127,7 +2032,6 @@ de l’administration centrale ;
 Enfin, la création de l’action 8 « Fonds pour l’emploi pérenne dans le spectacle » fait suite à la création de ce dispositif, doté en PLF 2017 de 90 M€ en AE et de 55 M€ en CP, qui finance des aides encourageant l’emploi durable dans le domaine du spectacle vivant et enregistré.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : Exécution générale
 
@@ -2154,7 +2058,6 @@ Enfin, la création de l’action 8 « Fonds pour l’emploi pérenne dans le sp
 (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits-blocages REJB Source : Ministère de la Culture et de la communication
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION CULTURE 99 -->
 
 ##### Annexe n° 4 : Restes à payer en fin d’exercice
 
@@ -2172,7 +2075,6 @@ Enfin, la création de l’action 8 « Fonds pour l’emploi pérenne dans le sp
 Source Chorus : restitution INF-BUD-42 « État des restes à payer »
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : Mouvements de crédits du titre 2 intervenus en cours de gestion
 
@@ -2181,7 +2083,6 @@ Source Chorus : restitution INF-BUD-42 « État des restes à payer »
 Source : Ministère de la culture et de la communication
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION CULTURE 101 -->
 
 ##### Annexe n° 6 : Exécution des mesures catégorielles 2017
 
@@ -2208,7 +2109,6 @@ Tableau n° 27 : Exécution des mesures catégorielles 2017
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ##### Annexe n° 7 : Des économies de fonctionnement
 
@@ -2223,7 +2123,6 @@ Le ministère de la culture poursuit par ailleurs une politique volontariste d�
 A ce titre, l’inscription de la programmation des achats dans le cadre d’un plan annuel d’achat, validé par le comité ministériel des achats, contribue à rationaliser les achats du ministère par l’anticipation - permettant l’adéquation préalable de l’expression des besoins selon l’offre du marché économique - et par la mutualisation des procédures à conduire. L’effort opéré pour améliorer la programmation des achats, et notamment sa bonne articulation avec la programmation budgétaire avec l’organisation de conférences « budget - achat » entre la mission achat du ministère et les différents responsables de programmes, a porté ses fruits. Parmi les marchés passés en 2017, seuls 10 % n’avaient pas été programmés, dont la moitié correspondent à des besoins nouveaux en cours d’année et l’autre moitié à un défaut de programmation.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION CULTURE 103 -->
 
 L’adhésion aux marchés interministériels constitue l’une des principales sources d’économies. En 2017, le ministère a en effet adhéré à de nouveaux marchés interministériels d’abonnements à des périodiques, d’entretien de la flotte automobile, de gaz et d’électricité, et à la fourniture d’équipements bureautiques. Pour ces derniers, l’économie d’achat est estimée à 27 260 € par an, sur les 4 ans du marché. Un gain substantiel est attendu également sur les marchés d’énergie. Ces économies seront calculables seulement en 2018 et 2019 en raison de tarifs provisoires à consolider chaque année.
 
@@ -2236,7 +2135,6 @@ Les efforts menés par le ministère de la culture concernant les frais de missi
 -après une baisse continue des frais de mission entre 2010 et 2015 (-20 % soit 365 k€), les crédits ont connu une augmentation en 2016 en raison de la mise en place du « qui invite paye » selon lequel l’organisme qui organise des formations, en l’occurrence le ministère pour ses opérateurs, prend en charge les frais de mission afférents (déplacements, hébergement, restauration …) ; cette augmentation se poursuit en 2017, première année pleine de la réforme ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 -après une stabilisation en 2016, les frais de représentation baissent à nouveau de 4 % en 2017 soit 15k€.
 
@@ -2247,7 +2145,6 @@ Enfin les frais de gestion du parc automobile et notamment des frais de carburan
 Source : Ministère de la Culture et de la communication
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION CULTURE 105 -->
 
 ##### Annexe n° 8 : Dépenses d’intervention par catégories
 
@@ -2276,12 +2173,10 @@ Source : Ministère de la Culture et de la communication
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Source : Ministère de la Culture et de la communication
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION CULTURE 107 -->
 
 ##### Annexe n° 9 : Dépenses d’intervention : des économies à la marge
 
@@ -2292,7 +2187,6 @@ Depuis 2012, le ministère a recentré son action sur ses missions d’expertise
 Source : Ministère de la Culture et de la communication
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ##### Annexe n° 10 : L’INRAP engagé dans des réformes structurelles
 
@@ -2307,7 +2201,6 @@ Enfin, l’établissement fait face à des enjeux en matière de gestion des res
 Source : Ministère de la Culture et de la communication
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION CULTURE 109 -->
 
 ##### Annexe n° 11 : Historique et rôle de la taxe sur les spectacles de variété
 
@@ -2330,7 +2223,6 @@ Le mécanisme du fonds de soutien permet en effet, grâce à la perception et à
 Compte tenu de ces éléments, le plafond à 50 M€ a été maintenu en loi de finances pour 2018. »
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ##### Annexe n° 12 : Dispositifs fiscaux ayant connu des modifications en 2016 et en LFI 2017
 
@@ -2359,7 +2251,6 @@ Prorogation du dispositif jusqu’au 31 décembre 2019 et extention au profit de
 Mise en conformité du délai prévu pour obtenir l’agrément définitif avec les règles de la prescription fiscale (36 mois).
 
 <!-- p. 111 -->
-<!-- entete-page: MISSION CULTURE 111 -->
 
 ##### Annexe n° 13 : Changements intervenus entre 2016 et 2017 sur les indicateurs des programmes de la mission Culture
 
@@ -2384,7 +2275,6 @@ Le calcul des indicateurs ne soulève pas de difficulté particulière.
 Pour le programme 224, le dispositif de mesure de la performance se compose de trois objectifs et dix indicateurs, décomposés ensuite en dix-sept sous-indicateurs. Les indicateurs se répartissent de la manière suivante sur les axes de performance : deux indicateurs d'impact (point de vue du citoyen), cinq indicateurs d'efficience (point de vue du contribuable) et trois indicateurs de résultats (points de vue de l’usager).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Comme lors des années précédentes, le ministère s’est efforcé de mettre en œuvre une rationalisation des objectifs et des indicateurs intégrés PAP. Cette volonté de simplification et d’amélioration de la qualité du volet performance des PAP s’inscrit dans la démarche, déjà engagée lors des précédents exercices, de suppression ou de simplification des indicateurs et sous-indicateurs jugés les moins fiables ou les moins pertinents.
 

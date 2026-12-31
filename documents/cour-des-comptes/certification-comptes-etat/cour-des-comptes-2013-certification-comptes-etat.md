@@ -153,7 +153,6 @@ Le législateur organique a voulu que l'État se dote d'outils lui permettant d'
 Comme prévu par la loi organique en son article 27, l’État tient deux comptabilités, l’une budgétaire, retraçant conformément à l’article 8 la gestion et la consommation des autorisations d’engagement et des crédits de paiement ainsi que l’exécution des recettes et des dépenses budgétaires, et l’autre générale, décrivant l’ensemble de ses opérations, y compris celles touchant à son patrimoine, notamment ses immobilisations incorporelles et corporelles, ses stocks, ses immobilisations financières, ses créances ses dettes financières et non financières, ses provisions et ses engagements hors bilan.
 
 <!-- p. 12 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 Ces deux comptabilités sont étroitement articulées entre elles afin d’assurer la cohérence de l’ensemble des comptes de l’État. Pour autant, seule la comptabilité générale fait actuellement l’objet d’un cadre normatif formalisé et complet.
 
@@ -186,7 +185,6 @@ Le compte général de l’État de 2013 a été préparé sous la responsabilit
 [^1]: 1 Pour celles de leurs dispositions applicables au 31 décembre 2013.
 
 <!-- p. 14 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Il a été arrêté le 16 mai 2014 par le ministre des finances et des comptes publics. Il est joint avec le présent acte de certification et le rapport de gestion au projet de loi de règlement pour l’année 2013, dont le dépôt intervient au plus tard le 1er juin 2014 conformément à la LOLF.
 
@@ -227,7 +225,6 @@ Au travers d’un dialogue constant et nourri entre le certificateur et le produ
 En 2013, la dynamique d’amélioration de la qualité des comptes de l’État a été amplifiée, après avoir été relancée en 2012 à la suite du passage réussi des comptes de l’État dans le progiciel Chorus, qui avait nécessité une importante mobilisation de l’administration.
 
 <!-- p. 16 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le cœur du système d’information financière de l’État étant désormais stabilisé, celle-ci a poursuivi activement ses travaux de fiabilisation du recensement et de l’évaluation du patrimoine immobilier de l’État, ainsi que des obligations de remise en état ou aux normes qui s’y attachent.
 
@@ -256,7 +253,6 @@ Levées de parties de réserves formulées sur les comptes de 2012
 autres immobilisations financières, cinq parties concernant la méthode comptable des composants et les biens historiques et culturels, la réconciliation des dettes et créances entre l’État et les entités qu’il contrôle, l’information concernant certaines participations non contrôlées et la comptabilisation des droits détenus par l’État sur certains fonds sans personnalité morale ; ˗ au titre de la réserve n° 6 sur le patrimoine immobilier, trois parties concernant le contrôle par l’État des biens immobiliers inscrits à l’actif de son bilan, la remise en état ou aux normes de certains d’entre eux et les coefficients des prix utilisés pour les évaluer ; ˗ au titre de la réserve n° 7 sur les passifs non financiers, trois parties
 
 <!-- p. 18 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 concernant l’incidence comptable des dispositifs d’intervention de l’État, les contentieux fiscaux de série et les passifs non financiers résultant d’accords bien définis.
 
@@ -291,7 +287,6 @@ Le dispositif de contrôle interne relatif à la trésorerie des collectivités 
 \11. Ce point est levé au 31 décembre 2013.
 
 <!-- p. 20 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’information présentée en annexe dans le tableau des impôts et taxes affectés (partie de la réserve n° 3 sur les comptes de 2012)
 
@@ -310,7 +305,6 @@ Les immobilisations et les stocks mis à la disposition de partenaires industrie
 \17. Ce point est levé au 31 décembre 2013.
 
 <!-- p. 21 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 11 -->
 
 Les demandes d’information concernant les actifs gérés par la SIMMAD (partie de la réserve n° 4 sur les comptes de 2012)
 
@@ -329,7 +323,6 @@ La comptabilisation du programme d’armement Félin (partie de la réserve n° 
 \23. Ce point est levé au 31 décembre 2013.
 
 <!-- p. 22 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’approche par composants dans les comptes des entités contrôlées par l’État (partie de la réserve n° 5 sur les comptes de 2012)
 
@@ -352,7 +345,6 @@ opérateurs.
 \29. Ce point est levé au 31 décembre 2013.
 
 <!-- p. 23 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 13 -->
 
 Les règles de comptabilisation par les établissements publics des biens historiques et culturels (partie de la réserve n° 5 sur les comptes de 2012)
 
@@ -371,7 +363,6 @@ L’information en annexe relative à certaines participations non contrôlées 
 \35. Ce point est levé au 31 décembre 2013.
 
 <!-- p. 24 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les droits détenus par l’État sur certains fonds sans personnalité morale (partie de la réserve n° 5 sur les comptes de 2012)
 
@@ -394,7 +385,6 @@ La remise en état ou aux normes des biens immobiliers de l’État (partie de l
 \42. Au 31 décembre 2012, les obligations de remise en état ou aux normes qui incombent à l’État du fait du contrôle qu’il exerce sur un vaste ensemble de biens immobiliers n’avaient fait l’objet d’aucune analyse documentée, ce qui empêchait de se prononcer avec une assurance raisonnable sur leur correcte retranscription dans les comptes (§ 348 et 349, § 351 à 353).
 
 <!-- p. 25 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 15 -->
 
 \43. En 2013, l’administration a procédé de manière satisfaisante au recensement et à l’examen des dispositions légales et réglementaires qui s’attachent au patrimoine immobilier de l’État, s’agissant en particulier de la mise aux normes des ascenseurs, de l’efficacité énergétique des bâtiments publics et de leur accessibilité aux personnes handicapées. Elle en a tiré les conséquences dans les comptes au 31 décembre 2013.
 
@@ -411,7 +401,6 @@ Les coefficients d’évolution des prix du marché immobilier (partie de la ré
 \48. Ce point est levé au 31 décembre 2013.
 
 <!-- p. 26 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’incidence comptable des dispositifs d’intervention de l’État (partie de la réserve n° 7 sur les comptes de 2012)
 
@@ -434,7 +423,6 @@ Les contentieux fiscaux de série (partie de la réserve n° 7 sur les comptes d
 \54. Au titre de l’exercice 2013, le producteur des comptes a évalué la sortie de ressources correspondant aux obligations de l’État en matière de litiges fiscaux au moment où il a arrêté les comptes de l’État, et non pas uniquement au 31 décembre de l’exercice clos.
 
 <!-- p. 27 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 17 -->
 
 \55. Par ailleurs, le producteur des comptes a apporté à la Cour des éléments probants permettant d’établir qu’au moment de l’arrêté des comptes de l’État de 2013, les réclamations contentieuses non déclarées mais susceptibles d’être introduites dans le cadre de ces contestations de masse déjà identifiées représentaient un enjeu financier non significatif.
 
@@ -453,7 +441,6 @@ Les passifs non financiers résultant d’accords bien définis (partie de la r�
 \61. Ce point est levé au 31 décembre 2013.
 
 <!-- p. 29 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 19 -->
 
 ### B - Réserves substantielles sur les comptes de l’État de 2013
 
@@ -470,7 +457,6 @@ en valeur absolue) et au compte de résultat (0,5 Md€ en valeur absolue).
 ˗ un encadré qui fait la synthèse des constats relatifs à la réserve considérée ; ˗ des paragraphes grisés présentant les constats saillants relatifs aux points d’audit ; ˗ des paragraphes non grisés explicitant ces constats.
 
 <!-- p. 31 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 21 -->
 
 #### 1 - Le système d’information financière
 
@@ -485,7 +471,6 @@ en valeur absolue) et au compte de résultat (0,5 Md€ en valeur absolue).
 \69. À l’avenir, l’administration devrait s’attacher, en priorité, à faire évoluer les échanges entre ces applications et Chorus vers la modalité technique préférentielle prévue dans le progiciel mais encore trop peu utilisée – le compte rendu d’évènement – et, dans le même temps, à revoir les schémas d’enregistrement comptable, souvent anciens et inadaptés à la logique de fonctionnement du progiciel.
 
 <!-- p. 32 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le progiciel Chorus et son intégration au sein du système d’information financière de l’État
 
@@ -504,7 +489,6 @@ Le progiciel Chorus et son intégration au sein du système d’information fina
 \76. Ainsi, le format CRE, qui devait initialement être utilisé pour gérer l’interfaçage avec Chorus des dix-neuf applications remettantes, n’est utilisé, fin 2013, que par trois d’entre elles.
 
 <!-- p. 33 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 23 -->
 
 \77. La trajectoire de mise en place de ce format d’échange reste d’autant plus incertaine que, par exemple, la nouvelle application Saturne utilisée en 2014 à la Caisse des dépôts et consignations sera raccordée à Chorus sans y recourir et en utilisant l’ancien référentiel comptable.
 
@@ -521,7 +505,6 @@ Le progiciel Chorus et son intégration au sein du système d’information fina
 \83. Dans Chorus, plus de 19 000 schémas comptables permettent de comptabiliser les flux de données des applications remettantes. Leur nombre, leur insuffisante documentation, leur instabilité d’un exercice à l’autre et leur complexité ne permettent pas à la Cour de s’assurer de leur cohérence et de leur bien-fondé.
 
 <!-- p. 34 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 \84. L’intégration des écritures dans les modules comptables de Chorus fait l’objet d’un suivi quotidien par l’administration. Cependant, la réconciliation annuelle des soldes qui ressortent des applications « remettantes » et ceux de la comptabilité générale fait défaut dans le dispositif de contrôle. Ce dernier n’offre pas une assurance raisonnable sur l’exhaustivité des enregistrements en fin d’exercice.
 
@@ -538,7 +521,6 @@ Le progiciel Chorus et son intégration au sein du système d’information fina
 \90. Les vérifications manuelles réalisées a posteriori sur les pièces comptables ne compensent pas l’insuffisance des contrôles automatiques et ne valident que partiellement certaines natures d’opérations. Elles ne sont pas suffisantes pour justifier l’exhaustivité et la réalité des enregistrements.
 
 <!-- p. 35 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 25 -->
 
 \91. En outre, compte tenu de leur nombre, la Cour n’est pas en mesure de s’assurer, dans des délais compatibles avec sa mission, de l’effectivité des contrôles manuels réalisés.
 
@@ -557,7 +539,6 @@ Les autres applications du système d’information financière de l’État
 \97. Les ressaisies manuelles, au niveau déconcentré, des situations de trésorerie des collectivités territoriales et des établissements publics locaux issues du progiciel Hélios, maintiennent des risques d’erreur.
 
 <!-- p. 36 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 \98. Les modalités de déversement des données de la solde des militaires issues du logiciel Louvois, et les anomalies constatées sur ses états de restitution, ne permettent pas de réaliser la réconciliation de ses données avec les écritures comptables enregistrées dans Chorus.
 
@@ -572,7 +553,6 @@ Les autres applications du système d’information financière de l’État
 \103. Les contraintes liées à la gestion des processus budgétaires se traduisent par des écritures qui ne sont pas produites automatiquement. Elles imposent de procéder à de nombreux retraitements manuels pour arrêter les comptes de l’exercice. Le nombre des écritures comptables liées à ces opérations complexifie l’analyse des comptes et alourdit les travaux de justification.
 
 <!-- p. 37 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 27 -->
 
 \104. En l’absence d’un contrôle interne efficace et en raison de la persistance des dysfonctionnements graves du système d’information Louvois au ministère de la défense, la Cour constate une incertitude sur la qualité des comptes de charges de personnel relatifs à la solde des militaires en 2013.
 
@@ -591,7 +571,6 @@ Les autres applications du système d’information financière de l’État
 \111. Jusqu’à l’abandon effectif de Louvois et pendant la durée de son maintien, les actions de contrôle devront faire l’objet d’une évolution permanente.
 
 <!-- p. 39 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 29 -->
 
 ##### 2 - Le contrôle interne et l’audit interne ministériels
 
@@ -614,7 +593,6 @@ Les autres applications du système d’information financière de l’État
 \119. En outre, les vérifications de la Cour en 2013 sur plusieurs processus à enjeux font apparaître des insuffisances significatives.
 
 <!-- p. 40 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 \120. La levée de la réserve formulée de manière constante par la Cour depuis 2006 suppose que les administrations soient en mesure de s’engager sur l’effectivité et l’efficacité des dispositifs de maîtrise des risques sur les processus de gestion à enjeux financiers significatifs au sein de leurs périmètres de responsabilité respectifs.
 
@@ -633,7 +611,6 @@ La démarche ministérielle de renforcement du contrôle interne
 \126. Cinq ministères se distinguent par la performance de l’organisation et du fonctionnement de leur structure de pilotage (affaires étrangères) et de leur réseau de référents contrôle interne (ministères chargés de l’écologie, de l’agriculture, de l’éducation nationale et de la santé). Parmi eux, seuls les ministères chargés de l’éducation nationale et de la santé satisfont toutefois à l’ensemble des exigences définies dans ce domaine.
 
 <!-- p. 41 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 31 -->
 
 \127. Les travaux d’identification et de formalisation des processus de gestion se sont poursuivis dans la plupart des ministères, mais six d’entre eux ne sont toujours pas en mesure de produire une carte des processus ministériels (ministères chargés de la défense, de l’intérieur, de la santé, de la justice, de l’agriculture, du travail et de l’emploi).
 
@@ -648,7 +625,6 @@ La démarche ministérielle de renforcement du contrôle interne
 \132. Toutefois, à ce stade, la carte des risques peine à devenir un réel outil de pilotage de la maîtrise des risques sur les processus à enjeux. L’exercice demeure souvent trop formel, orienté sur les outils et non sur les risques.
 
 <!-- p. 42 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 \133. Dans l’ensemble des ministères à l’exception du ministère de l’intérieur, des ministères économique et financier et dans une moindre mesure du ministère de la défense, le plan d’action ministériel s’articule de manière satisfaisante avec les principaux risques identifiés dans la carte des risques. Néanmoins, la lisibilité et la traçabilité de ce chaînage pourrait être améliorée, comme constaté au ministère des affaires étrangères.
 
@@ -663,7 +639,6 @@ Les outils d’évaluation de l’effectivité et de l’efficacité du contrôl
 \137. Malgré les progrès observés dans les autres ministères, la construction des reportings et/ou la qualité des informations qui y sont agrégées restent insuffisantes pour apprécier la mise en œuvre des dispositifs de maitrise des risques sur l’ensemble des processus à enjeu du ministère, et pour en mesurer l’effectivité sur la base du résultat des plans de contrôle.
 
 <!-- p. 43 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 33 -->
 
 \138. À l’exception des ministères chargés de la défense et de l’écologie, le rythme de remontée des résultats des plans de contrôle et des informations sur l’usage des outils de maitrise des risques n’apparait pas suffisamment adapté au calendrier comptable et au fonctionnement des ministères pour que les instances de gouvernance puissent disposer d’un compte rendu régulier sur l’effectivité du dispositif.
 
@@ -682,7 +657,6 @@ Les outils d’évaluation de l’effectivité et de l’efficacité du contrôl
 \145. Ainsi, cette indépendance doit être renforcée par la participation d’un plus grand nombre de personnalités extérieures (ministère de la défense), une séparation plus nette avec les instances de pilotage du contrôle interne (ministères de l’agriculture et de la défense) ou les missions de conseil (ministères économique et financier), ou la présidence effective du comité par les ministres concernés (ministères du travail et de l’emploi, et de la santé).
 
 <!-- p. 44 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 \146. Le caractère structuré et opérationnel de la fonction d’audit interne a été constaté en 2013 dans deux nouveaux ministères (ministères chargés des affaires étrangères et de la justice). A contrario, deux ministères (ministères chargés de l’éducation nationale et de la culture) se singularisent par la fragilité du développement de leur audit interne.
 
@@ -699,7 +673,6 @@ L’effectivité et l’efficacité du contrôle interne de certains processus e
 \151. De nombreuses défaillances ont été relevées dans le contrôle interne relatif à l’émission de chèques sur le Trésor. Le suivi des comptes d’emploi de ces chèques demeure insuffisant. Il en est de même du suivi des formules de chèques qui ne parviennent pas à leur destinataire. Les cas de fraude portant sur ce moyen de paiement ne sont pas recensés de manière satisfaisante, et le dispositif de prévention de la fraude apparaît perfectible.
 
 <!-- p. 45 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 35 -->
 
 \152. Le contrôle interne se rapportant à l’enregistrement des relevés bancaires journaliers de la Banque de France comporte des anomalies ponctuelles. Certains relevés bancaires font l’objet d’un enregistrement agrégé en comptes d’imputation provisoire, en lieu et place d’un enregistrement régulier en comptes de discordance bancaire.
 
@@ -716,7 +689,6 @@ L’effectivité et l’efficacité du contrôle interne de certains processus e
 \158. Le tableau des flux de trésorerie est élaboré à l’aide d’un outil informatique inadapté, qui nécessite l’utilisation de plusieurs bases de données retraitées manuellement. Les volumes en jeu et les différents niveaux d’agrégations retenus rendent parfois impossible l’affectation des flux de trésorerie par catégorie.
 
 <!-- p. 46 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 \159. Les flux de trésorerie reconstitués ne font l’objet d’aucun rapprochement de concordance avec les flux constatés sur les comptes d’opérations du Trésor à la Banque de France. En l’absence de contrôles de cohérence de cette nature, la fiabilité des flux de trésorerie n’apparaît pas suffisamment garantie.
 
@@ -735,7 +707,6 @@ L’effectivité et l’efficacité du contrôle interne de certains processus e
 \166. Lorsque l’État est propriétaire d’un bien et que celui-ci est occupé par une entité tierce (ou inversement), la connaissance de la nature du contrat d’occupation est nécessaire pour apprécier le contrôle par l’État. Sur une partie du parc évaluée à environ 5,3 Md€, les données concernées dans Chorus RE-FX sont difficilement exploitables.
 
 <!-- p. 47 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 37 -->
 
 \167. Les incertitudes relatives aux encours immobiliers anciens concernent 13 % de la valeur du parc contrôlé par l’État à fin 2013. La procédure de fiabilisation des encours et de suivi des mises en service établie par l’administration reste insuffisamment efficace. Il en résulte un risque que ces travaux figurent au bilan de l’État de façon erronée, soit parce qu’ils sont déjà pris en compte dans la valeur de marché des biens constituant le parc de l’État, soit parce qu’ils sont achevés et donc déjà contrôlés par un opérateur lorsque l’État a été le maître d’ouvrage pour le compte de celui-ci.
 
@@ -754,7 +725,6 @@ coefficients d’évolution des prix présente des faiblesses que les contrôles
 \172. Les modalités actuelles de suivi des travaux réalisés par les concessionnaires ne permettent pas d’assurer une comptabilisation exhaustive de ces éléments, et le cas échéant de les rattacher précisément à des actifs sous-jacents existants.
 
 <!-- p. 48 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 \173. Par ailleurs, la procédure d’inventaire relative aux concessions hydrauliques ne permet ni d’identifier l’exhaustivité des indices de perte de valeur affectant les actifs ni de corriger l’évaluation des actifs concernés lorsque la valeur vénale résultant d’un test de dépréciation devient inférieure à la valeur comptable.
 
@@ -775,7 +745,6 @@ coefficients d’évolution des prix présente des faiblesses que les contrôles
 \181. En dépit des progrès notables constatés dans le recensement et l’évaluation des intérêts de la dette garantie, la Cour a constaté que la comptabilisation des intérêts continuait de présenter des incohérences.
 
 <!-- p. 49 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 39 -->
 
 \182. La procédure de confirmation externe n’a pas été appliquée aux garanties liées à des missions d’intérêt général, aux garanties de passif, ni à certains encours de dette garantie alors même que leurs encours étaient supérieurs au seuil de 1 Md€ prévu par le guide de procédures pour les garanties accordées par l’État.
 
@@ -796,7 +765,6 @@ coefficients d’évolution des prix présente des faiblesses que les contrôles
 \190. Les insuffisances marquées du contrôle interne des prestations légales avaient conduit la Cour à exprimer une réserve sur les comptes de la branche Famille de l’exercice 2012.
 
 <!-- p. 50 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 \191. Le contrôle interne de la branche Famille comporte toujours des insuffisances structurelles qui affectent, dans une mesure accrue en 2013, la maîtrise des risques financiers relatifs aux prestations versées et ne permettent pas d’obtenir une assurance suffisante sur la réalité et l’exactitude des charges d’intervention de l’État relatives aux prestations dont il assure le financement (22,8 Md€ en 2013 au titre des aides au logement, de l’allocation aux adultes handicapés et du revenu de solidarité active – part activité).
 
@@ -805,7 +773,6 @@ coefficients d’évolution des prix présente des faiblesses que les contrôles
 \193. Si des progrès ont pu être constatés, l’essentiel des constats établis dans le cadre de l'audit des comptes de 2012 est reconduit au 31 décembre 2013, notamment le manque de fiabilité des traitements informatiques de données et la portée limitée des supervisions sur le traitement des anomalies.
 
 <!-- p. 51 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 41 -->
 
 #### 3 - Les produits régaliens
 
@@ -824,7 +791,6 @@ l’information utile et de manière conforme aux principes de rattachement déf
 \198. En 2013, l’administration a commencé à progresser sur cette trajectoire partagée, sans que cela se traduise à brève échéance par des résultats mesurables.
 
 <!-- p. 52 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 L’environnement comptable en matière de produits régaliens
 
@@ -843,7 +809,6 @@ L’environnement comptable en matière de produits régaliens
 \205. Les chaînes informatiques qui gèrent la comptabilisation des produits régaliens n’ont pas été conçues pour répondre aux exigences de la tenue d’une comptabilité fondée sur la constatation des droits et obligations prévue à l’article 30 de la LOLF. Pour corriger les lacunes qui en résultent, des écritures d’inventaire à fort enjeu financier sont enregistrées à la clôture de l’exercice.
 
 <!-- p. 53 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 43 -->
 
 \206. Or, les données fiscales nécessaires à la constatation des droits et obligations ainsi qu’à la détermination des écritures d’inventaire ne sont pas systématiquement rapprochées de la comptabilité.
 
@@ -862,7 +827,6 @@ L’environnement comptable en matière de produits régaliens
 \213. De plus, la dispersion des pièces justificatives dans les services, au niveau le plus déconcentré, empêche de faire du dossier de clôture un outil de contrôle efficace pour l’administration centrale et suffisamment probant pour la Cour.
 
 <!-- p. 54 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 \214. Enfin, la qualité des analyses menées sur les comptes reste insuffisante et se limite trop souvent à la validation de la saisie des données chiffrées en comptabilité. Les informations transmises par les bureaux de la gestion fiscale ne sont pas suffisamment examinées pour valider la qualité et l’intégrité des données avant leur comptabilisation.
 
@@ -885,7 +849,6 @@ La présentation dans les comptes de l’État de certaines dispositions fiscale
 \222. Par ailleurs, la contribution représentative de l’impôt sur les sociétés, versée chaque année à l’État par la Caisse des dépôts et consignations (0,5 Md€ en 2013), est calculée et versée en application du régime fiscal dérogatoire dont elle relève. Cet encaissement est présenté dans les comptes de l’État comme un produit financier alors qu’il s’agit, par nature, d’un produit régalien qui doit être comptabilisé comme tel.
 
 <!-- p. 55 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 45 -->
 
 \223. Les données à caractère fiscal ne sont pas enregistrées selon un référentiel comptable suffisamment développé pour permettre des analyses pertinentes a posteriori. Cette situation dégrade la qualité de l’information restituée dans les comptes de l’État.
 
@@ -904,7 +867,6 @@ La présentation dans les comptes de l’État de certaines dispositions fiscale
 référençant les redevables ne sont toujours pas partagées entre la direction générale des finances publiques et la direction générale des douanes et droits indirects, ce qui empêche de mutualiser la connaissance des risques de non recouvrement identifiés dans ces deux réseaux.
 
 <!-- p. 57 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 47 -->
 
 #### 4 - Les actifs et passifs du ministère de la défense
 
@@ -923,7 +885,6 @@ référençant les redevables ne sont toujours pas partagées entre la direction
 opérationnelle des matériels aéronautiques de la défense (SIMMAD), qui a porté principalement sur la tenue d’inventaires physiques et le recensement des biens mis à disposition des industriels ;
 
 <!-- p. 58 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ˗ la fiabilisation des immobilisations dites anciennes, acquises antérieurement à l’exercice 2006 ; ˗ le rapprochement entre les données issues de Chorus relatives au matériel immobilisé et celles figurant dans les systèmes d’information logistique (SIL) des services gestionnaires de biens ; ˗ le recensement et le traitement comptable des biens immobiliers propres au ministère de la défense ; ˗ le recensement des biens mis à disposition des industriels.
 
@@ -946,7 +907,6 @@ Les stocks
 \241. La valeur des stocks de la Structure intégrée de maintien en condition opérationnelle du matériel terrestre (SIMMT) fait l’objet d’une fiabilisation depuis 2008, sans qu’aucun suivi ni contrôle de ces travaux n’ait été mis en place, ce qui rend incertain le résultat de cette démarche.
 
 <!-- p. 59 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 49 -->
 
 \242. Le rapprochement des fichiers informatisés d’inventaire des biens suivis à l’aide du système d’information logistique SIM@T à fin 2008 avec ceux à fin 2013 permet de déduire que les travaux réalisés n’ont pu couvrir plus de 30 % des références stockées au 31 décembre 2013.
 
@@ -967,7 +927,6 @@ Les stocks
 \250. Les flux d’entrée et de sortie de l’exercice ne différencient pas les mouvements externes des transferts internes au ministère.
 
 <!-- p. 60 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 \251. Les contrôles effectués sur ces fichiers portent, pour l’essentiel, sur la compatibilité de leur format pour leur intégration dans Chorus et n’offrent ainsi qu’une assurance réduite sur la fiabilité des données.
 
@@ -988,7 +947,6 @@ Les stocks
 \259. La dépréciation des stocks de munitions gérées par le SIMu ne prend pas en compte l’abandon des armements correspondants.
 
 <!-- p. 61 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 51 -->
 
 Les matériels
 
@@ -1011,7 +969,6 @@ Les matériels
 \268. En dépit des travaux réalisés en 2013, ayant permis de fiabiliser les immobilisations en cours à hauteur de 0,5 Md€, une partie d’entre elles reste évaluée de manière globale, en appliquant un coefficient de répartition à des cumuls de dépenses budgétaires.
 
 <!-- p. 62 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Ces immobilisations ne répondent pas au critère d’identification requis par les normes n° 5 et n° 6 du RNCE.
 
@@ -1036,7 +993,6 @@ Les terrains et constructions
 \277. Le périmètre de recensement des biens dans G2D demeure non exhaustif car certaines catégories d’immobilisations en sont toujours exclues au 31 décembre 2013, comme les biens situés à l’étranger ou certains biens du Service des essences des armées (SEA), ce qui contribue à aggraver les divergences avec Chorus.
 
 <!-- p. 63 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 53 -->
 
 \278. L’absence d’analyse de l’antériorité des encours immobiliers du ministère de la défense et la méthode retenue pour évaluer les actifs issus de la mise en service de ces encours font peser une incertitude sur leur réalité et leur évaluation dans les comptes de l’État.
 
@@ -1055,7 +1011,6 @@ Les terrains et constructions
 \285. Par ailleurs, au moins 248 M€ de biens situés sur des communes concernées par ce dispositif ont fait l’objet de contrats de redynamisation de sites de défense signés au cours des années précédentes qui actent la cession à l’euro symbolique, sans qu’aucune analyse complémentaire n’ait été réalisée depuis.
 
 <!-- p. 64 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 \286. L’absence de prise en compte de certains indices de perte de valeur comptable ou de dégradation des biens immobiliers du ministère de la défense, évalués en valeur de marché, fait peser une incertitude sur leur évaluation dans les comptes de l’État.
 
@@ -1070,7 +1025,6 @@ Les terrains et constructions
 \291. Le dispositif actuel ne couvre que les cas exceptionnels résultant d’événements s’apparentant à la force majeure et ne peut suffire à recenser l’ensemble des pertes de valeurs susceptibles d’intervenir à la clôture de l’exercice.
 
 <!-- p. 65 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 55 -->
 
 Les passifs liés à certaines immobilisations du ministère
 
@@ -1089,7 +1043,6 @@ Les passifs liés à certaines immobilisations du ministère
 [^2]: 2 Le niveau 1 correspond au déchargement du combustible nucléaire et à la vidange des circuits, le niveau 2 à la décontamination et à la destruction de tous les éléments extérieurs au réacteur nucléaire.
 
 <!-- p. 66 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 \298. Par ailleurs, les deux réacteurs assurant la propulsion du porte-avions Charles de Gaulle, qui sont identiques à ceux des sous-marins lanceurs d’engins, ne font l’objet d’aucune provision dans les comptes de l’État au 31 décembre 2013. La DGA s’est cependant engagée à fournir une estimation pour fin 2014.
 
@@ -1102,7 +1055,6 @@ Les passifs liés à certaines immobilisations du ministère
 \302. Cependant, le traitement comptable des obligations du ministère se limite actuellement à la comptabilisation d’une provision destinée à en couvrir les coûts prévisionnels dans le seul cas où les sites concernés font l’objet d’une vente immobilière, d’une cession à une autre administration ou d’une réaffectation de locaux. Le montant des provisions constituées à ce titre au niveau du ministère de la défense s’élève ainsi seulement à 225 M€ au 31 décembre 2013.
 
 <!-- p. 67 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 57 -->
 
 ##### 5 - Les immobilisations financières
 
@@ -1119,7 +1071,6 @@ Les passifs liés à certaines immobilisations du ministère
 \308. Au 31 décembre 2013, la Cour n’est cependant pas en mesure de se prononcer avec une assurance raisonnable sur l’évaluation d’une part significative du patrimoine financier de l’État.
 
 <!-- p. 68 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Les participations contrôlées par l’État
 
@@ -1138,7 +1089,6 @@ Les participations contrôlées par l’État
 \315. Pour apprécier la qualité des comptes des participations contrôlées par l’État, la Cour s’appuie prioritairement, sur les rapports de commissaires aux comptes, lorsqu’une certification externe est prévue. Le nombre des entités dans cette situation est passé de 221 fin 2012 à 230 au 31 décembre 2013.
 
 <!-- p. 69 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 59 -->
 
 \316. À défaut, la Cour exploite les rapports d’audit interne, les comptes-rendus de missions d’inspection, de vérification ou de contrôle éventuellement disponibles, ses propres travaux de contrôle organique et, enfin, les réponses aux questionnaires qu’elle adresse directement à un échantillon d’entités.
 
@@ -1159,7 +1109,6 @@ réserves.
 \322. Le calendrier d’arrêté des comptes des participations contrôlées n’est, pour la plupart d’entre elles, pas encore compatible avec celui de l’État, la mise en œuvre du décret du 7 novembre 2012 précité n’étant que progressive.
 
 <!-- p. 70 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 \323. Les comptes des entités contrôlées sont ainsi arrêtés, le plus souvent, trop tardivement pour pouvoir être utilisés dans les délais de l’arrêté des comptes de l’État :
 
@@ -1176,7 +1125,6 @@ de comptes provisoires et, le plus souvent, non encore audités par leurs commis
 \327. Le recensement et la comptabilisation des autres actifs incorporels et corporels de 73 entités, représentant une valeur totale de 12,0 Md€, présentent également des insuffisances, relevées notamment par leurs commissaires aux comptes et les auditeurs internes.
 
 <!-- p. 71 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 61 -->
 
 \328. La Cour a également constaté que les instructions comptables relatives aux passifs et aux engagements hors bilan, qui datent respectivement de janvier 2006 et décembre 2008, restent insuffisamment respectées au 31 décembre 2013 : pour 29 entités représentant une valeur d’équivalence totale de 4,6 Md€, des lacunes ont été constatées par les commissaires aux comptes ou les auditeurs internes.
 
@@ -1193,7 +1141,6 @@ de comptes provisoires et, le plus souvent, non encore audités par leurs commis
 \332. Au 31 décembre 2013, les comptes de 13 universités pour lesquelles la Cour a reçu dans les délais les rapports de certification, évaluées à hauteur de 3,2 Md€, ont fait l’objet de réserves en raison du traitement comptable retenu pour les contrats de recherche pluriannuels conclus avec des tiers et des insuffisances concernant les procédures de contrôle interne qui s’attachent au suivi de ces contrats.
 
 <!-- p. 72 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les autres immobilisations financières
 
@@ -1214,7 +1161,6 @@ Les autres immobilisations financières
 \340. La persistance de ce désaccord met en lumière les difficultés d’interprétation des dispositions de la norme n° 7 et leur application malaisée à ces entités publiques, pour lesquelles les critères généraux de détermination du contrôle, habituellement utilisés en comptabilité privée, sont peu opérants. La Cour recommande donc une clarification de la norme, susceptible de concerner également les entités relevant du champ de la loi de financement de la sécurité sociale.
 
 <!-- p. 73 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 63 -->
 
 \341. La Cour maintient son désaccord sur le classement et la méthode d’évaluation retenus par l’administration pour le Fonds d’épargne au 31 décembre 2013.
 
@@ -1239,7 +1185,6 @@ Les autres immobilisations financières
 \351. La Cour a ainsi constaté que les prêts concessionnels accordés aux villes nouvelles d’une valeur initiale de 158 M€ auraient dû faire l’objet d’une dépréciation de 89 M€ à la clôture de l’exercice 2013.
 
 <!-- p. 74 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 \352. D’autres dispositifs de prêts sur le territoire français, d’un montant total de 507 M€, sont également conclus à des conditions préférentielles et pourraient devoir être dépréciés dans les comptes de l’État de 2013.
 
@@ -1256,7 +1201,6 @@ Les autres immobilisations financières
 \358. Enfin, malgré des demandes réitérées auprès de l’Agence française de développement, mandataire de l’État pour la gestion administrative des C2D, les données de gestion nécessaires aux vérifications de la Cour ne lui ont pas été communiquées dans des délais suffisants pour permettre leur exploitation.
 
 <!-- p. 75 -->
-<!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 65 -->
 
 \359. Une incertitude pèse sur le recensement, le classement et l’évaluation des autres entités ad hoc de l’État au 31 décembre 2013.
 
@@ -1283,7 +1227,6 @@ Les autres immobilisations financières
 conformément à des référentiels à caractère spécifique », ISA 805 « Aspects particuliers : audits d'états financiers pris isolément et d'éléments, de comptes ou de rubriques spécifiques d'un état financier » et ISA 810 « Missions ayant pour but d'émettre un rapport sur des états financiers résumés », ces trois normes concernant des missions sans équivalent dans le cadre de la certification des comptes de l’État.
 
 <!-- p. 78 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 \366. Dans le cadre de la certification des comptes de l’État de 2013, les normes suivantes n’ont pas trouvé à s’appliquer :
 
@@ -1318,7 +1261,6 @@ Société de financement local ; ˗ le prêt bilatéral à la Grèce ; ˗ les in
 ˗ les systèmes d’information ; ˗ les dispositifs de contrôle interne et d’audit interne ; ˗ la trésorerie ; ˗ les immobilisations incorporelles, corporelles et financières ; ˗ les stocks ; ˗ les engagements et les risques de l’État ; ˗ la fiabilité de l’évaluation de certains passifs d’intervention et des engagements de retraite ; ˗ les charges de personnel ; ˗ les produits régaliens.
 
 <!-- p. 80 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 \375. Les échanges entre la Cour, le producteur des comptes et les principales administrations concernées ont été continus dans le cadre du comité d’échange et de suivi coprésidé par le président de la formation interchambres « Exécution du budget et comptes de l’État » de la Cour et le directeur général des finances publiques et dans le cadre d’une instance technique de préparation.
 
@@ -1345,7 +1287,6 @@ COMPTE RENDU DES VÉRIFICATIONS 71
 \382. Des tests ont ainsi été conduits sur certains processus clés – relatifs aux interventions de l’État, aux charges de personnel, aux infrastructures routières non concédées, aux immobilisations et stocks à caractère militaire, au parc immobilier, aux provisions pour litiges, aux garanties, aux relations entre l’État et la sécurité sociale – pour évaluer le degré de maturité des contrôles internes ministériels.
 
 <!-- p. 82 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 \383. Le ministère de l’économie et des finances a, en outre, fait l’objet de vérifications appropriées pour les procédures qui sont de son seul ressort (produits régaliens, dette financière et instruments financiers à terme, trésorerie, participations non contrôlées et autres immobilisations financières, garanties données par l’État).
 
@@ -1392,7 +1333,6 @@ COMPTE RENDU DES VÉRIFICATIONS 75
 \393. Des analyses informatisées de données ont porté sur le recensement et l’évaluation du parc immobilier dans le module RE-FX de Chorus, ainsi que sur les réconciliations entre les données budgétaires, de paye (applications PAY et ETR) et de pensions (PEZ) avec celles de comptabilité générale. Les analyses réalisées sur les données de Chorus ont eu pour objectif de tester l’évaluation des charges à payer, d’identifier les écritures saisies postérieurement à la remise au certificateur des comptes arrêtés provisoirement au 27 février 2014 et, plus globalement, d’apprécier la qualité des enregistrements comptables.
 
 <!-- p. 86 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 \394. Les données issues de la comptabilité générale ont également fait l’objet d’analyses informatisées, conduites en collaboration avec le bureau Contrôle de la qualité des comptes de la direction générale des finances publiques, sur la totalité des comptes de gestion des postes comptables centralisateurs. Ces travaux ont consisté à collecter des éléments probants permettant d'obtenir une assurance raisonnable quant à la qualité et à l'intégrité de l'information issue de Chorus.
 
@@ -1419,7 +1359,6 @@ COMPTE RENDU DES VÉRIFICATIONS 77
 \402. Elle a également pris connaissance des informations données dans le rapport de présentation, dans le rapport sur le contrôle interne et dans le document synthétique de quatre pages de communication financière, afin d’en vérifier la concordance avec celles qui figurent dans le compte général de l’État.
 
 <!-- p. 88 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 #### 2 - L’incidence des vérifications réalisées au cours des missions finales
 
@@ -1454,7 +1393,6 @@ Seuls le bilan, le compte de résultat et le tableau des flux de trésorerie son
 Le compte général de l’État, arrêté le 16 mai 2014 par le ministre des finances et des comptes publics, est joint au projet de loi portant règlement définitif du budget de 2013, avec le présent acte de certification.
 
 <!-- p. 90 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Le bilan au 31 décembre 2013 (en M€)
 
@@ -1465,7 +1403,6 @@ ANNEXES 81
 Le compte de résultat de 2013 : tableau des charges nettes (en M€)
 
 <!-- p. 92 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Le compte de résultat de 2013 : tableau des produits régaliens nets et tableau de détermination du solde des opérations de l’exercice (en M€)
 
@@ -1476,7 +1413,6 @@ ANNEXES 83
 Le tableau des flux de trésorerie de 2013 (en M€)
 
 <!-- p. 94 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ### B - La position de la Cour sur les comptes des exercices 2006 à 2013
 

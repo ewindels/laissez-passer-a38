@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -115,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -144,7 +142,6 @@ Dans un souci constant d’améliorer la qualité de service, les évolutions se
 Enfin, outre le renouvellement des marchés d’hébergement en cours qui aura un fort impact le budget 2023, des opérations de renforcement de la sécurité des systèmes d’information sont réalisées et programmées sur les années à venir. Compte tenu des contraintes, qui concernent notamment les risques de cyber-attaques et les obligations du référentiel général de protection des données (RGPD), la DILA met en place des mesures de protection de ses infrastructures, de ses sites et applications sensibles ainsi que du traitement des données à caractère personnel.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Publications officielles et information administrative Présentation stratégique de la mission Mission 9 -->
 
 Le secteur de l’édition publique poursuit sa mutation. Conformément aux orientations du plan stratégique, de travaux sont menés pour améliorer la complémentarité entre la marque La Documentation française et le site « vie-publique.fr ». Cela se traduira notamment en 2023 par de nouvelles fiches sur vie-publique, présentant différents niveaux de lecture et valorisant notamment les ouvrages de la Documentation française correspondant à la thématique, par de nouvelles maquettes pour les différentes collections et une politique tarifaire révisée.
 
@@ -169,7 +166,6 @@ Les transferts du P623 sont réalisés dans le cadre de partenariats avec la dir
 Au profit du programme 624, est réalisé, depuis le programme 129 précité, un transfert de 6 ETPT et de la masse salariale correspondante (0,6 M€) pour la reprise, par la DILA, de la mission « modernisation des outils numériques de production du droit » du Secrétariat général du gouvernement (SGG), prévue à compter du 1er septembre 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -212,7 +208,6 @@ Le trafic en 2022 continue de progresser (+21 % sur les 6 premiers mois 2022/20
 Le 18 juillet 2022, une refonte du site service-public.fr intégrant le système de design de l’État et co-construite avec des usagers a été mise en production. Elle est basée sur les parcours de vie des usagers. L’enjeu de ce changement est d’offrir à l’ensemble des usagers une plus grande facilité de navigation grâce à des repères communs avec l’ensemble des sites internet de l’État. Le système de design de l’État contribue également à la bonne accessibilité des sites internet pour les personnes en situation de handicap.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Publications officielles et information administrative Présentation stratégique de la mission Mission 11 -->
 
 Cette nouvelle version du site apporte des évolutions au service de la simplicité. La présentation de la page d’accueil en plus de l’accès habituel par thématiques (famille ; travail ; papiers-citoyenneté ; logement ; etc.) met en avant des évènements de vie (je déménage ; je recherche un emploi ; etc.) et les démarches les plus utilisées ainsi que les fiches d’informations pratiques les plus lues. Les services, modèles de lettres et simulateurs sont accessibles directement depuis les fiches pratiques, permettant une recherche simplifiée dans une logique d’efficacité et de facilité d’accès. De plus, les pages de service-public.fr sont disponibles en audio et également traduites automatiquement en anglais.
 
@@ -237,7 +232,6 @@ Le 8 février 2022, un nouveau site destiné aux entrepreneurs et créateurs d�
 Organisé autour des évènements de la vie d’une entreprise, entreprendre.service-public.fr regroupe des ressources utiles, actualisées, personnalisées et gratuites ainsi que des outils (démarches en ligne ; simulateurs ; etc.) pour créer, conduire, développer, transmettre ou cesser une activité économique. Le site a été conçu avec le système de design de l’État. Une rubrique d’actualités dédiées aux entreprises a été ajoutée en juin 2022. Le site continuera à s’enrichir en 2023 par de nouvelles fiches, par un parcours fluidifié vers d’autres services, notamment le rappel par des conseillers proposé par Place des entreprises. Un questionnaire diffusé en juin 2022 auprès des utilisateurs permettra également d’identifier d’autres besoins ou pistes d’amélioration du site, pour répondre au mieux aux attentes des entreprises.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission Présentation stratégique de la mission PLF 2023 -->
 
 L’intégration progressive des différentes améliorations du site service-public.fr et la participation des usagers à la définition des nouvelles fonctionnalités devraient permettre d’augmenter le taux de satisfaction des visiteurs, même si la volonté de toucher un public plus éloigné du numérique et de l’administration peut se traduire paradoxalement par un taux de satisfaction moindre de personnes moins à l’aise dans la compréhension de l’information administrative ou l’utilisation du numérique. En complément du baromètre de satisfaction annuel, un système de notation sur chaque fiche permet d’évaluer en continu la satisfaction des usagers sur la clarté de l’information administrative pour cibler au mieux les améliorations éditoriales.
 
@@ -273,7 +267,6 @@ Pour rappel, le nombre de visites de l’année 2021 ne reflète pas la réalit�
 La tendance croissante des cibles de fréquentation à partir de 2021 repose sur les évolutions du site qui sont apportées en continu afin d’élargir progressivement l’audience. Plusieurs ont déjà été réalisées comme l’ajout du bouton « Aujourd’hui » pour permettre d’accéder en un clic à la version du texte / de l’article consultée à la date du jour ou l’accès simplifié au contenu des articles abrogés. Des tutos « cas d’usage » en vidéo ont également été diffusés sur la chaîne « Youtube » de Légifrance afin d’enrichir les outils pédagogiques de prise en main de l’utilisation du site à destination du plus grand nombre d’usagers. Le nombre de visites est ainsi en progression de 22  % sur les 6 premiers mois de 2022.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Publications officielles et information administrative Présentation stratégique de la mission Mission 13 -->
 
 D’ici fin 2022, de nouvelles évolutions sont prévues comme la refonte de la page de recherche avancée de jurisprudence, l’ajout du plan de classement des jurisprudences judiciaire et administrative ou le positionnement à la bonne page sur les pdf des JO anciens numérisés.
 
@@ -319,7 +312,6 @@ Les cibles de la fréquentation définies pour les années 2023 à 2025 reposent
 - la refonte du corpus encyclopédique « Les Fiches », qui sera mis à jour et restructuré de manière à répondre à l’ensemble des besoins. Il s’agit d’enrichir les fiches avec des contenus multimédias ainsi que de donner des accès à différents niveaux de lecture selon les différents types de publics cibles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission Présentation stratégique de la mission PLF 2023 -->
 
 Le site passera également au système de design de l’État en 2022.
 
@@ -334,7 +326,6 @@ De plus, l’ensemble du « parcours usager » depuis vie-publique.fr vers l�
 Avec la mise en valeur des contenus et la mise en place d’actions de communication et de promotion, les cibles de fréquentation sont plus ambitieuses.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Publications officielles et information administrative Présentation budgétaire Mission 15 -->
 
 ## Présentation budgétaire
 
@@ -370,7 +361,6 @@ Avec la mise en valeur des contenus et la mise en place d’actions de communica
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission Évaluation des recettes PLF 2023 -->
 
 <!-- tableau id=p016-t177 pages=16 -->
 - **Titre** : Évaluation des recettes d'activité
@@ -425,7 +415,6 @@ Les recettes d’annonces légales, qui représentent 98 % au montant total des
 - bulletin officiel des annonces civiles et commerciales (BODACC) ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Publications officielles et information administrative Évaluation des recettes Mission 17 -->
 
 - Journal Officiel-Lois et Décrets (JOLD).
 
@@ -458,7 +447,6 @@ L’impact de cette évolution est néanmoins compensé pour partie sur l’équ
 - en ce qui concerne la fin de la DSP du CIGPC, par l’arrêt en 2024 du versement de la redevance due chaque année sur les recettes encaissées l’année précédente (0,2 M€) ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission Évaluation des recettes PLF 2023 -->
 
 - en ce qui concerne les prestations et travaux d’édition, par l’inscription en rétablissements de crédits et non plus en recettes du budget annexe des remboursements perçus d’autres administrations au titre des démarches en ligne. Elles représentaient 0,9 M€ en 2021.
 
@@ -473,7 +461,6 @@ En outre, la DILA a lancé un certain nombre d’actions qui permettent d’anti
 Compte tenu de ce qui précède, la prévision globale des recettes retenue pour 2023 se chiffre à hauteur de 167,2  M€, soit une augmentation de 3,85 M€ (+2 %) par rapport à la prévision inscrite en LFI pour 2022. Plutôt stables en 2024 (167,3 M€), les recettes budgétaires sont évaluées à la hausse l’année suivante (169,2 M€) sous l’effet de la hausse des publications au BOAMP.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Publications officielles et information administrative Récapitulation des crédits et des emplois Mission 19 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -501,7 +488,6 @@ Compte tenu de ce qui précède, la prévision globale des recettes retenue pour
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Publications officielles et information administrative Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -561,7 +547,6 @@ Compte tenu de ce qui précède, la prévision globale des recettes retenue pour
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -598,7 +583,6 @@ L’amélioration de la réponse aux usagers par mail, téléphone, réseau soci
 Compte tenu de la forte augmentation des cyberattaques en 2021 et du conflit international en cours, le renforcement des mesures de sécurité est primordial. La prévision triennale anticipe une hausse sensible des dépenses de sécurité informatique tant en fonctionnement (+0,8 M€ par an) qu’en investissement. Ainsi, des opérations de renforcement et de modernisation de l’infrastructure sont programmées. Une plateforme d’intégration continue (PIC) sécurisée sera développée pour un coût total de 2 M€ sur les années 2023 à 2025. La sécurité des données personnelles sur les sites et applications de la DILA est également renforcée dans le cadre du règlement général sur la protection des données (RGPD).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Édition et diffusion Programme n° 623 23 -->
 
 Les secteurs de l’édition et de l’impression poursuivent leur évolution conformément aux orientations du plan stratégique. La modernisation des activités est en cours avec notamment le développement de l’écosystème « vie-publique » renforcé par la complémentarité avec La Documentation française. L’imprimerie s’adapte aux évolutions à la fois économiques et environnementales. L’arrêt de la rotative en fin d’année 2022 s’inscrit dans ces objectifs d’optimisation des processus de production.
 
@@ -615,7 +599,6 @@ Les crédits dédiés à la réalisation de ces missions s’élèvent à 46,9 
 ##### INDICATEUR 1.3 : Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -644,7 +627,6 @@ Cet indicateur répond au renforcement du lien entre le dispositif de performanc
 L’imprimerie de la DILA a connu une évolution majeure depuis 2016 à la suite de l’arrêt de l’impression du Journal officiel en se tournant vers l’impression de livres et de revues pour des administrations mais également pour ses propres publications sous la marque La Documentation française. Elle offre une large gamme de produits grâce à un équipement étendu (rotative, machines feuilles, presses numériques), répondant aux différentes attentes de ses clients.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Édition et diffusion Programme n° 623 25 -->
 
 La stratégie est de poursuivre l’adaptation de l’activité d’imprimerie en cohérence avec les évolutions du marché tout en visant une meilleure productivité et des produits de qualité.
 
@@ -684,7 +666,6 @@ Après une période de stabilisation du nombre de visites autour de 3 millions p
 La modernisation du site BOAMP.fr, mise en production entre juin 2021 et juillet 2022, améliore l’ergonomie et facilite la réutilisation des données économiques grâce aux interfaces de programmation applicative (API). De la simple recherche à l’analyse, les nouvelles fonctionnalités ont été pensées pour simplifier chaque utilisation, tout en assurant la protection des données des entreprises. Concrètement, le site modernisé intègre de nouveaux critères de recherche pour accéder directement aux marchés de fournitures, services ou travaux. Des filtres offrent la possibilité d’affiner les recherches.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLF 2023 -->
 
 Ces évolutions ont plus largement été mises en œuvre pour tous les sites économiques (bodacc.fr, journal-officiel.gouv.fr, info-financière.fr). Les objectifs poursuivis par ces travaux sont :
 
@@ -731,7 +712,6 @@ La cible 2022 actualisée est de 10 rectificatifs.
 Si les années 2018 à 2020 ont connu une baisse très significative (-50 %) du nombre de rectificatifs imputables à la DILA, l’année 2021 a connu une augmentation du nombre d’erreurs (à mettre en regard des 39  668 textes publiés au JORF contre 35 916 en 2020) en raison des conditions de travail des agents pendant la période de la crise sanitaire avec la nécessité du maintien du travail à distance, limitant ainsi les interactions entre les équipes et rendant certains contrôles moins aisés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Édition et diffusion Programme n° 623 27 -->
 
 Toutefois, l’objectif pour les prochaines années est de continuer à améliorer l’efficience des contrôles, à réduire les interventions manuelles permettant ainsi de gagner en productivité et en qualité pour toujours mieux maîtriser le nombre de rectificatifs imputables à la DILA, et tendre vers le « zéro défaut » tout en garantissant les délais de publication.
 
@@ -768,7 +748,6 @@ Commentaires : la consommation papier comprend les feuilles utilisées sur les 
 La gâche papier est générée principalement lors de la mise en production et la production des machines à imprimer. Elle est principalement générée lors du « calage » et du démarrage de ces machines. En effet, afin de livrer des exemplaires au niveau de qualité attendu par les clients de l’imprimerie, les exemplaires d’un niveau de qualité insuffisant sont éliminés. Afin d’optimiser ce processus de production, des actions de maintenance préventive et curative sont mises en place afin de fiabiliser et de conserver les machines de production dans un état optimal. Le processus de production est analysé en permanence avec les imprimeurs, dans des ateliers qualité hebdomadaires qui sont l’occasion d’analyser la gâche papier constatée, ses causes et de décider d’actions à mettre en place pour la réduire. Grâce notamment à ces actions, la gâche papier de l’imprimerie est passée de 311 tonnes en 2016 à 81 tonnes en 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLF 2023 -->
 
 Depuis la fin de l’année 2021, la forte pression économique sur les hausses de prix des matières premières (les tarifs ont été multipliés par deux en une année) et les difficultés d’approvisionnement en quantité suffisante de papier, influent fortement sur nos activités. En effet, ce contexte de pénurie a eu un impact important sur nos performances en termes de qualité et donc de gâche. Des difficultés ont été rencontrées pour trouver du papier couché brillant en bobine en quantité suffisante pour continuer l’ensemble de nos productions sur la rotative. Par conséquent, une partie de la production a dû être basculée sur les machines à feuilles. Les papiers à plat n’étaient pas n’ont plus disponibles en quantité suffisante sur le marché, tant au niveau qualité que format. Cette situation nous a contraint à devoir couper le papier reçu aux formats adaptés à nos productions, entraînant ainsi de la gâche supplémentaire inévitable. En dépit de ces écueils qui perdurent sur 2022, l’objectif fixé à 7 % de gâche devrait être atteint grâce aux actions d’amélioration de nos processus engagées ces dernières années.
 
@@ -777,7 +756,6 @@ Les cibles en diminution de 2023 à 2025 sont en lien avec la baisse de l’acti
 Afin de réduire l’impact environnemental lié à l’utilisation du papier, une filière de recyclage est en place et la DILA est labélisée « Imprim’Vert » pour le recyclage de ses déchets industriels et « PEFC » pour la traçabilité des fibres utilisées (recyclées ou vierges). Les fibres de papier sont ainsi recyclées entre cinq et huit fois.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Édition et diffusion Programme n° 623 29 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -810,7 +788,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p030-t226 pages=30 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -851,7 +828,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Édition et diffusion Programme n° 623 31 -->
 
 ## Justification au premier euro
 
@@ -881,7 +857,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -936,7 +911,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 Lancé en janvier 2021 par le secrétariat général du Gouvernement (SGG) et la direction de l’information légale et administrative (DILA), le programme « nouveaux outils de production normative » (NOPN) vise à la transformation numérique de la chaîne de production des normes françaises, en combinant la modernisation des outils, l’évolution des métiers et la simplification des pratiques de rédaction en lien avec l’ensemble des acteurs concernés (ministères, Conseil d’État, Assemblée nationale, Sénat…).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Édition et diffusion Programme n° 623 33 -->
 
 Les gains recherchés sont de :
 
@@ -969,7 +943,6 @@ Outre l’évolution des applications existantes, le programme prévoit notammen
 Le programme s’inscrit dans les dernières exigences en matière de sécurité des systèmes d’information, de protection des données personnelles, d’ouverture des données ainsi que des codes sources.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2023 -->
 
 ##### COÛTS DU PROGRAMME
 
@@ -1002,7 +975,6 @@ La mise en production du nouveau système d’information réduira les tâches d
 La réduction partielle de la charge de travail des agents de l’administration (des services du Premier ministre comme des ministères) n’entraînera pas obligatoirement une réduction en nombre d’effectifs correspondants, ceux-ci pouvant être redéployés sur d’autres activités (y compris sans lien avec la production normative) jusqu’alors insuffisamment accomplies ou mêmes non accomplies. Il est à noter que l’accroissement et la création de nouvelles activités liées aux nouveaux outils ont été déduits des projections retenues ci-après au titre de la réduction de la charge de travail.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Édition et diffusion Programme n° 623 35 -->
 
 Seules ont été retenues les réductions de charge de travail pour les agents de l’administration (excluant les économies et gains pour l’État non chiffrables et ceux pour les acteurs économiques). Ces gains ont été estimés une fois l’ensemble des outils déployés et utilisés, soit au plus tôt à horizon 2026. Ils sont intégrés de manière progressive afin de tenir compte de différents délais (mise en production, adhésion par les utilisateurs, réorganisation…).
 
@@ -1011,7 +983,6 @@ L’effet cumulé des espérances de gains directs et indirects, excluant les ga
 Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de la charge de travail au sein de l’administration, le gain réel en termes d’ ETP sera difficile à contrôler.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1055,7 +1026,6 @@ En fonctionnement, la majorité des engagements pluriannuels concernent le domai
 Parmi les investissements, les CP demandés en 2023 au titre des autorisations d’engagement antérieures à 2023 portent sur les projets d’envergure tels que les « Nouveaux outils de production normative » (NOPN) pour 3 040 000 €, les évolutions sur l’application STILA pour 236 000 €, les évolutions du site « service-public.fr » estimées à 300 000 € ou encore les démarches en ligne engagées en 2022 pour 300 000 €.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Édition et diffusion Programme n° 623 37 -->
 
 ### Justification par action
 
@@ -1099,7 +1069,6 @@ Les dépenses d’hébergement des applications et sites d’information légale
 Le montant total des dépenses liées aux études et aux travaux d’e-mailing est évalué à 100 000 € en AE et en CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2023 -->
 
 ###### Justification des crédits d’investissement
 
@@ -1143,7 +1112,6 @@ Les dépenses liées aux services d’infrastructures informatiques sont prévue
 - 1 576 865 € en AE et en CP pour les services de sécurité. Les changements du contexte de cybersécurité et les obligations qui découlent du respect du RGPD obligent à la mise en place de mesures de protection des infrastructures, des SI et des traitements des données à caractère personnel. Ces mesures se traduisent par une augmentation des besoins de prestations :
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Édition et diffusion Programme n° 623 39 -->
 
 - en sécurité opérationnelle (prestations d’expertise en sécurité opérationnelle, certificats nécessaires à la sécurité opérationnelle) ;
 
@@ -1192,7 +1160,6 @@ Les immobilisations incorporelles correspondent aux évolutions des applications
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p040-t179 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1233,7 +1200,6 @@ Les crédits en titre 3 sont retracés selon les activités budgétaires suivant
 Cette activité budgétaire finance la maintenance et le support des applications informatiques dédiées à l’information administrative et comporte notamment la maintenance du système de l’administration numérique (SIAN) ainsi que le référencement et les tests utilisateurs. Elle se chiffre en 2023 à hauteur de 2 633 882 € en AE et 2 479 382 € en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Édition et diffusion Programme n° 623 41 -->
 
 ###### 2) Domaine échange
 
@@ -1266,7 +1232,6 @@ L’ensemble de ces crédits permettra de développer de nouveaux services et fo
 Les crédits en T5 font l’objet de transferts budgétaires dans le cadre de partenariats avec la DINUM. Le premier concerne un transfert entrant de 582 331 € en AE et 794 331 € en CP correspondant à la restitution de crédits transférés par la DILA pour le développement du HUB d’échange interministériel. Le deuxième porte sur le transfert sortant de crédits à hauteur de 250 000 € en AE et CP destiné à la reprise, par la DINUM, de la gestion de l’annuaire ministériel MAIA (méta-annuaire inter-administrations).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p042-t156 pages=42 -->
 - **Titre** : Le tableau ci-dessous présente les projets programmés sur la sous-action 1 :
@@ -1313,7 +1278,6 @@ Estimée à 495 000 € en AE et en CP, cette activité budgétaire regroupe l
 Une prévision de crédits de 760 000 € en AE et en CP est dédiée pour 2023 aux prestations de diffusion d’ouvrages, à la gestion externalisée des abonnements ainsi qu’aux actions promotionnelles et campagnes publicitaires menées par la DILA.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Édition et diffusion Programme n° 623 43 -->
 
 ###### 4) Autres activités transverses
 
@@ -1355,7 +1319,6 @@ Le montant global des investissements imputés sur la sous-action 2 « Édition
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1386,7 +1349,6 @@ Les dépenses au profit de la SACIJO, principalement constituées de frais de pe
 Le programme 624 porte également les dépenses de fonctionnement général et d’immobilier de la DILA pour 7,4 M€. Les efforts de rationalisation des moyens vont être poursuivis notamment dans le cadre de la gestion immobilière et des travaux de réaménagement du site Desaix conformément au schéma directeur immobilier mis en place. Ces travaux, prévus pour 2,2 M€ en 2023, contribuent en outre au rapatriement progressif des agents installés au centre de gouvernement de Ségur vers les locaux du site historique de Desaix. Depuis 2018, ces opérations ont ainsi permis d’économiser 1 M€ de crédits au titre du loyer du site de Ségur.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Pilotage et ressources humaines Programme n° 624 47 -->
 
 Soucieuse de l’impact environnemental de ses activités, la DILA réalise en 2022 un bilan carbone qui figure au plan stratégique de la direction. Destiné à calculer les émissions de gaz à effet de serre, principalement le dioxyde de carbone (CO2), ce bilan doit déboucher sur des préconisations de réduction de ces émissions.
 
@@ -1399,7 +1361,6 @@ Les indicateurs et objectifs de ce programme concernent l’optimisation des fon
 ##### INDICATEUR 1.1 : Efficience de la gestion immobilière
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1444,7 +1405,6 @@ Commentaires : la cible 2022 actualisée est de 12,8 m².
 La DILA poursuit sa rationalisation immobilière dans un double objectif : réaliser des économies substantielles de loyer ; faciliter les échanges entre les équipes « métiers » en optimisant leur implantation sur le site de « Desaix » tout en tenant compte des aménagements nécessaires au développement d’un mode de travail plus collaboratif et du télétravail.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Pilotage et ressources humaines Programme n° 624 49 -->
 
 Pour cela, une étude d’implantation des services a été lancée début 2021 afin d’optimiser et d’adapter l’utilisation des surfaces du site principal à « Desaix » et a débouché en 2022 sur un schéma directeur immobilier pluriannuel.
 
@@ -1455,7 +1415,6 @@ La DILA prévoit également de rénover à l’horizon 2025 le 6e étage du bât
 Ces travaux s’étaleront sur plusieurs années et l’impact sur le ratio de la gestion immobilière se fera ressentir positivement à terme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1492,7 +1451,6 @@ Ces travaux s’étaleront sur plusieurs années et l’impact sur le ratio de l
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Pilotage et ressources humaines Programme n° 624 51 -->
 
 <!-- tableau id=p051-t226 pages=51 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1543,7 +1501,6 @@ Ces travaux s’étaleront sur plusieurs années et l’impact sur le ratio de l
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1584,7 +1541,6 @@ Ces travaux s’étaleront sur plusieurs années et l’impact sur le ratio de l
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 53 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1639,7 +1595,6 @@ Ce dispositif repose sur le volontariat et donne aux salariés éligibles une la
 -23 primo-recrutements programmés sur des emplois de droit public dans les secteurs identifiés comme stratégiques par la DILA au regard de ses missions.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2023 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1685,7 +1640,6 @@ Ce dispositif repose sur le volontariat et donne aux salariés éligibles une la
 28 contrats d’apprentissage sont prévus pour la rentrée scolaire 2022-2023 dans les métiers du numérique, de la communication, de l’édition, de l’impression, de la gestion et des ressources humaines, soit 2 contrats supplémentaires par rapport au PLF 2022.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 55 -->
 
 <!-- tableau id=p055-t136 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1751,7 +1705,6 @@ Les prestations sociales et allocations diverses prévues en 2023 portent sur la
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2023 -->
 
 ###### La mesure de transfert
 
@@ -1788,7 +1741,6 @@ Dans un contexte marqué par une diminution régulière des effectifs, le GVT po
 Les économies dégagées par le schéma d’emplois seront de l’ordre de 0,73 M€ en 2023 (-0,46 M€ au titre de l’effet en année pleine du schéma d’emplois 2022 et -0,27 M€ au titre du schéma d’emplois 2023).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1843,7 +1795,6 @@ Une subvention est accordée à l’association sportive de la DILA (ASDILA) afi
 Enfin, la DILA contribue au financement de diverses associations pour un total de 6 000 € en AE et CP. Il s’agit notamment de l’association « culture et loisirs » des services du Premier ministre (CLPM).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2023 -->
 
 ###### Autres
 
@@ -1854,7 +1805,6 @@ Certaines dépenses de santé (visites médicales, soins…) sont prises en char
 Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emploi relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA sont estimés à 4 000 € en AE et en CP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 59 -->
 
 ### Dépenses pluriannuelles
 
@@ -1894,7 +1844,6 @@ Le programme 624 regroupe les activités dites « supports » de la DILA, les 
 Par ailleurs, les CP 2023 demandés pour couvrir des AE antérieures à 2023 serviront principalement aux paiements des engagements pluriannuels sur marchés relatifs à certaines prestations de gestion du parc ainsi que les conventions d’apprentissage.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1946,7 +1895,6 @@ D’un montant global de 1 379 181 € en AE et CP contre 990 000 € en CP
 Les crédits de fonctionnement destinés aux prestations relatives à la gestion du parc immobilier (913 900 € en AE et en CP) contribuent principalement à couvrir les dépenses dédiées au nettoyage des locaux (400  000 € en AE et CP) et des vitres (15 000 € en AE et CP) du site Desaix, au gardiennage des bâtiments de Desaix (260 000 € en AE et CP) ou encore aux interventions, à la maintenance des installations de sécurité incendie et aux acquisitions de matériels afférents (86 000 € en AE et CP). Les autres dépenses (152 900 € en AE et CP) concernent principalement l’entretien des espaces verts, la gestion des déchets non dangereux ou encore les opérations de désinfection.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 61 -->
 
 Les dépenses d’entretien courant estimées à 755 700 € en AE et en CP concourent notamment au financement des prestations de maintenance bâtimentaire, au démontage des algecos, à la réalisation de travaux légers de maintenance préventive et corrective (peinture, sols…).
 
@@ -1973,7 +1921,6 @@ Ils ont vocation à couvrir les activités budgétaires présentées ci-après 
 Les crédits en AE/CP dévolus aux dépenses de formation et gestion des ressources humaines pour 838 000 € permettent notamment de financer la mise en œuvre du plan de formations métiers et managériales à destination des agents de la DILA (535 000 € en AE et CP), les versements aux organismes d’apprentissage (230 000 € en AE et CP) et des gratifications aux stagiaires (20 000 € en AE et CP), les prestations RH dont le recours occasionnel à des cabinets de recrutement, les prestations de coaching… (47 000 € en AE et CP) et les prestations autres pour 6 000 € en AE et en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2023 -->
 
 Les dépenses d’action sociale et santé  pour une prévision initiale de 194 000 € en AE et en CP et regroupant les dépenses suivantes :
 
@@ -2010,7 +1957,6 @@ Les crédits programmés au titre des autres activités s’élèvent à 86 500
 Les crédits d’investissement inscrits sur le programme 624 portent sur les opérations de restructuration, de transformation et de mise aux normes des bâtiments de la rue Desaix.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 63 -->
 
 Sont prévus au PAP 2023, la réalisation de travaux structurants pour un montant global de 3 212 000 € en AE et 2 172 000 € en CP et le renouvellement du parc automobile chiffré à hauteur de 75 000 € en AE et 25 000 € et en CP.
 
@@ -2055,7 +2001,6 @@ Cette action n’a plus vocation à être utilisée en 2023.
 Les dépenses de personnel sont détaillées dans la rubrique relative aux éléments transversaux du programme.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p064-t177 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2103,7 +2048,6 @@ La programmation 2023 s’élève à 30 800 000 € en AE et en CP et est r�
 - le financement des caisses de retraite complémentaire (caisse de pensions de retraite SACIJO, régime complémentaire de retraite des cadres des Journaux officiels, et caisse de prévoyance et de décès des Journaux officiels) est estimé à 10 000 000 € en AE et en CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 65 -->
 
 <!-- tableau id=p065-t156 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

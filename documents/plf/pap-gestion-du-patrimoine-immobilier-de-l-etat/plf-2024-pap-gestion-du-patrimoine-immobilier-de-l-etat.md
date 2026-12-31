@@ -99,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion du patrimoine immobilier de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission Présentation du compte PLF 2024 -->
 
 ## Présentation du compte
 
@@ -146,7 +145,6 @@ Le compte retrace :
 - le produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d’immeubles de son domaine privé, ainsi que les redevances et les loyers du domaine public et privé dont le ministre des armées est le gestionnaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Gestion du patrimoine immobilier de l'État Présentation du compte Mission 9 -->
 
 2° en dépenses :
 
@@ -161,7 +159,6 @@ Le compte retrace :
 - jusqu’au 31 décembre 2025, des dépenses d’investissement ou d’entretien du propriétaire réalisées par l’État sur les infrastructures opérationnelles de la défense nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -192,7 +189,6 @@ Cet objectif fera l’objet d’un suivi renforcé dans le cadre de l’élabora
 Cet indicateur figure également dans le document de politique transversale immobilière de l’État. Il est en outre décliné sur le périmètre de huit programmes du budget général.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 <!-- tableau id=p011-t150 pages=11 -->
 - **Titre** : Indicateur 1.1 : Rendement d'occupation des surfaces
@@ -233,7 +229,6 @@ Ainsi construit avec les m² de SUB en numérateur et le nombre de postes en d�
 La prévision pour 2024 et les objectifs 2025-2026 sont baissiers, dans la logique de la politique de densification et d’optimisation des surfaces de la politique immobilière de l’État.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -274,7 +269,6 @@ En 2024, il est prévu que le CAS encaisse :
 - des fonds de concours et des versements du budget général (positionnés sur la ligne 01), dont le montant est évalué globalement à ce stade à 20 M€ et très inférieur comparativement aux deux typologies de recettes précitées.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 Le bilan d’application, arrêté au 31 décembre 2022, de la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social fait état de 139 fonciers domaniaux cédés (1 en 2013, 12 en 2014, 21 en 2015, 34 en 2016, 21 en 2017, 18 en 2018, 13 en 2019, 6 en 2020 et 10 en 2021, 3 en 2022). Ces emprises permettront la réalisation de près de 13 000 logements, dont plus de 9 000 logements sociaux.
 
@@ -293,7 +287,6 @@ S’agissant des redevances domaniales, la loi de finances pour 2023 prévoyait 
 Depuis 2016, la DIE a entrepris une politique de dynamisation des redevances de manière à valoriser le Domaine de l’État. Cette dynamisation constitue un enjeu majeur pour assurer la préservation des intérêts financiers de l’État et la valorisation de son patrimoine immobilier. Le chantier d’accompagnement des gestionnaires du Domaine par la DIE et de mutualisation des bonnes pratiques a nécessité la mobilisation et la collaboration de l’ensemble des acteurs intéressés, avec la DIE et le réseau des services locaux du Domaine.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -317,7 +310,6 @@ Depuis 2016, la DIE a entrepris une politique de dynamisation des redevances de 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Gestion du patrimoine immobilier de l'État Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -363,7 +355,6 @@ Depuis 2016, la DIE a entrepris une politique de dynamisation des redevances de 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -380,7 +371,6 @@ Aucune programmation de crédits n’est envisagée pour 2024.
 Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Contribution des cessions immobilières au désendettement de l'État Présentation des crédits et des dépenses fiscales Programme n° 721 19 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -414,7 +404,6 @@ Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -430,7 +419,6 @@ Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Contribution des cessions immobilières au désendettement de l'État Justification au premier euro Programme n° 721 21 -->
 
 ### Dépenses pluriannuelles
 
@@ -476,7 +464,6 @@ Il n’y a pas d’engagements non couverts par des paiements au 31/12/2023 pour
 En l’absence d’autorisation d’engagement en 2024, aucun crédit de paiement n’est attendu les années 2025 et suivantes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -498,7 +485,6 @@ En l’absence d’autorisation d’engagement en 2024, aucun crédit de paiemen
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -527,7 +513,6 @@ S’agissant en particulier de l’entretien à la charge du propriétaire qui �
 - contribuer à la transition écologique en finançant des opérations conduisant à une meilleure maîtrise de la consommation énergétique.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Opérations immobilières et entretien des bâtiments de l'État Présentation stratégique Programme n° 723 25 -->
 
 La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
@@ -542,7 +527,6 @@ Les objectifs du programme 723 visent à rendre compte pour partie de la perform
 ##### INDICATEUR 1.1 : Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -575,7 +559,6 @@ Précisions méthodologiques
 Source des données : le module d’inventaire REFX, tenu par la direction de l’immobilier de l’État, conformément au code général de la propriété des personnes publiques. Cet inventaire fait l’objet annuellement d’une procédure de certification des comptes par la Cour des comptes.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Opérations immobilières et entretien des bâtiments de l'État Objectifs et indicateurs de performance Programme n° 723 27 -->
 
 Mode de calcul : Calcul d’un taux entre le total de la valeur nette comptable des bureaux remis au Domaine depuis 36 mois et plus, et le total de la valeur nette comptable de bureaux remis au Domaine à la fin de l’exercice.
 
@@ -598,7 +581,6 @@ L’exégèse de cet indicateur comporte ainsi un écueil : l’évolution favo
 En effet, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) avaient une valeur de 221,6 M€ au 31 décembre 2020, ils représentaient 169,4 M€ au 31 décembre 2021 et 159,1 M€ au 31 décembre 2022 la dynamisation de la politique de cessions et de remplois des immeubles de bureaux initiée par la DIE conduit à une réduction tendancielle des biens remis au Domaine, et à amplifier l’importance relative des immeubles difficilement valorisables. Dès lors, les prévisions d’évolution de l’indicateur demeurent relativement prudentes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -639,7 +621,6 @@ En effet, alors que les bureaux remis au Domaine (dénominateur de l’indicateu
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Opérations immobilières et entretien des bâtiments de l'État Présentation des crédits et des dépenses fiscales Programme n° 723 29 -->
 
 <!-- tableau id=p029-t227 pages=29 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -682,7 +663,6 @@ En effet, alors que les bureaux remis au Domaine (dénominateur de l’indicateu
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -717,7 +697,6 @@ La décomposition par action permet de ventiler l’utilisation des crédits du 
 Les prévisions de dépenses sur les actions 12, 13 et 14 reposent sur la priorisation de l’entretien du propriétaire des immeubles de bureau. En conséquence, ces dépenses sont portées à 200 M€ en AE et en CP dès 2024.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 31 -->
 
 ### Dépenses pluriannuelles
 
@@ -757,7 +736,6 @@ Le solde prévisionnel des engagements non couverts par des paiements au 31 dé
 L’évaluation des restes à payer 2023 est réalisée sur la base des restes à payer 2022 des BOP ministériels et régionaux au titre de leurs projets immobiliers et de leurs dépenses d’entretien du propriétaire.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2024 -->
 
 Les rythmes d’apurement des restes à payer sont différents selon que les dépenses sont réalisées au niveau ministériel ou déconcentré, et notamment qu’elles concernent des opérations structurantes et de cessions ou des opérations d’entretien immobilier à la charge du propriétaire. Des clés d’écoulement des crédits de paiement ont été établies à titre indicatif à partir des données statistiques des années précédentes.
 
@@ -766,7 +744,6 @@ Sur cette base et compte tenu des prévisions de consommation en AE et en CP sur
 La prévision de dépenses 2024 du programme n° 723 s’élève à 340 M€ en CP, dont 140 € au titre des opérations structurantes et 200 M€ pour les dépenses d’entretien du propriétaire. La consommation en 2024 de CP se rapportant aux AE antérieures à 2024 est estimée à 187 M€. La consommation en 2024 de CP se rapportant aux AE nouvelles en 2024 s’élèverait à 153 €, soit 45 % du total des AE.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 33 -->
 
 ### Justification par action
 
@@ -815,7 +792,6 @@ Pour l’année 2024, 41,2 % de l’enveloppe totale d’AE du programme sera c
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2024 -->
 
 En 2024, le programme 723 finance principalement des dépenses d’investissement (123 M€ en AE et 121 M€ en CP) et, dans une moindre mesure, des dépenses de fonctionnement (17 M€ en AE et 19 M€ en CP).
 
@@ -849,7 +825,6 @@ La mise en sécurité constitue une part incontournable de la programmation des 
 Plus précisément sur l’action 12, les contrôles réglementaires ont pour objectif d’effectuer le diagnostic des composants et des équipements d’un immeuble en vérifiant leur bon fonctionnement et en anticipant les risques qui leur sont inhérents. Ces contrôles peuvent porter sur l’électricité, la protection incendie, les installations de froid, les appareils de levage et élévateurs, les portes et portails, la qualité de l’air, de l’eau, le bruit, etc. Ces contrôles ont donc vocation à assurer la sécurité des biens et des personnes et permettent d’améliorer la connaissance du bâti.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 35 -->
 
 Les audits, expertises et diagnostics peuvent être financés sur le programme dans la mesure où ils sont jugés économiquement indissociables de l’action qu’ils servent. Il peut s’agir :
 
@@ -897,7 +872,6 @@ La maintenance préventive permet de réduire la probabilité de défaillance ou
 - conditionnelle, lorsqu’elle résulte du constat de la dégradation d’un composant ou d’un équipement à l’issue d’un diagnostic et/ou d’un audit.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2024 -->
 
 La maintenance corrective correspond à l’ensemble des activités réalisées après la défaillance ou la dégradation d’un bien pour lui permettre d’accomplir une fonction requise, au moins provisoirement. Elle a pour objectif la remise en état de fonctionner ou d’assurer une fonction.
 
@@ -939,7 +913,6 @@ Les travaux lourds à la charge du propriétaire, sont scindés en deux rubrique
 - des travaux lourds de mise aux normes du bâti suite à des réglementations nouvelles, dans les domaines de l’hygiène, de la sécurité des biens et des personnes, de l’environnement, et des économies d’énergie. Les opérations relatives aux objectifs de performance énergétique et à la mise en accessibilité sont ainsi des travaux lourds (exemple : les Ad’ap - Agendas d’accessibilité programmée) ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 37 -->
 
 - des travaux de remise en état du bâti ou de ses équipements suite à une dégradation continue d’un bien. À la différence de la maintenance corrective, ces travaux n’interviennent pas suite à une défaillance ou à la constatation d’un dégât mais compte tenu de la nécessité de remettre le bien à niveau, c’est-à-dire dans un état satisfaisant de fonctionnement et d’utilisation.
 

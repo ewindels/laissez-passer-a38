@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -83,7 +82,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Sport, jeunesse et vie associative Mission 7 -->
 
 #### MISSION
 
@@ -94,7 +92,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 12
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -142,7 +139,6 @@ La mission interministérielle « Sport, jeunesse et vie associative » a pour o
 L’autorisation de dépenses demandée au Parlement pour les années 2011 à 2013, s’élève à structure courante, à 420,9 M€ (2011), 434,5 M€ (2012), et 470,3 M€ (2013) en crédits de paiement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sport, jeunesse et vie associative 9 -->
 
 L’évolution par rapport à la LFI 2010 (854,9 M€) doit être mise en perspective du fait de 4 principaux changements portés par le PLF 2011 : 1. La fusion du programme 210 au sein du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances ». Cette mutualisation des moyens au sein d'un programme support unique aux ministères sociaux vise avant tout à une gestion plus économe dans un contexte budgétaire fortement contraint et permet également une simplification des procédures ainsi qu’une meilleure utilisation des ressources humaines. Les moyens budgétaires en personnels affectés à la politique du sport et à ceux de la jeunesse et de la vie associative seront clairement identifiés au sein d'actions distinctes. 2. Les dispositifs supprimés ou créés, dont les principaux sont les suivants :
 
@@ -167,7 +163,6 @@ L’essentiel des réformes initiées lors de la première vague de la RGPP ont 
 - la suppression totale du dispositif d’exonération des charges sociales au titre du droit à l’image collective des joueurs des sports collectifs professionnels intervenue à la mi 2010, qui génère une économie de 24,7 M€ au budget 2011 (programme 219) ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 - l’accroissement de l’autonomie de gestion des établissements publics en leur confiant la gestion de leur masse salariale, ce qui conduit à des mesures de transfert au bénéfice du programme 219. Les réformes de la deuxième phase de la RGPP s’inscrivent à la fois dans la cohérence de la phase précédente et permettent le non remplacement d’un départ à la retraite sur deux, sans porter atteinte au niveau de professionnalisation. A ce titre, il est prévu :
 
@@ -202,7 +197,6 @@ L’essentiel des réformes initiées lors de la première vague de la RGPP ont 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sport, jeunesse et vie associative 11 -->
 
 #### OBJECTIF : Conforter le rang de la France parmi les grandes nations sportives.
 
@@ -226,7 +220,6 @@ L’essentiel des réformes initiées lors de la première vague de la RGPP ont 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport, jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -248,7 +241,6 @@ L’essentiel des réformes initiées lors de la première vague de la RGPP ont 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Sport, jeunesse et vie associative 13 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -274,7 +266,6 @@ L’essentiel des réformes initiées lors de la première vague de la RGPP ont 
 # PROGRAMME 219
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 Programme n° 219 Sport 15 -->
 
 #### PROGRAMME 219
 
@@ -293,7 +284,6 @@ L’essentiel des réformes initiées lors de la première vague de la RGPP ont 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport Programme n° 219 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -306,7 +296,6 @@ L’essentiel des réformes initiées lors de la première vague de la RGPP ont 
 La stratégie du programme « Sport » repose sur une finalité unique : promouvoir, dans un cadre sécurisé et de qualité, la pratique physique et sportive à tout niveau, ainsi que les valeurs qu’elle véhicule : sens de l’hygiène corporelle, de l’effort, du progrès, du dépassement de soi, du respect de l’autre, apprentissage des règles collectives, renforcement du lien social, universalité… Toutefois, cette unité stratégique ne peut se traduire efficacement qu’en étant déclinée en une multiplicité d’actions, puisque les publics qui ont vocation à pratiquer le sport, soit la quasi-totalité du corps social, recèlent en eux-mêmes une très grande diversité. Cette politique doit tenir compte de l’impératif du développement durable ; c’est pourquoi, le ministère chargé des sports poursuit l’élaboration dans un cadre partenarial, de la stratégie nationale « sport et développement durable ». Le ministère, comme l’ensemble des acteurs sportifs, constate une croissance modérée des licences mais supérieure à celle de la population, l’émergence de pratiques de loisirs concurrentielles au sport, la difficulté de fidéliser les adolescents dans certains sports parallèlement à un engouement marqué pour d’autres disciplines, la proportion encore faible des jeunes filles et des femmes dans les licences sportives bien qu’en augmentation. Dans les zones urbaines sensibles, le taux de licences est plus de deux fois inférieur au taux national. La concurrence internationale toujours plus forte dans le domaine du sport de haut niveau et les enjeux financiers qui en découlent induisent des contraintes de préparation qui peuvent entraîner des comportements déviants au plan de l’éthique (violence) et de la santé (dopage). Elles rendent, par ailleurs, difficile la poursuite d’études nécessaires à l’exercice d’un métier après la carrière sportive, d’autant plus que la réussite dans les plus grandes compétitions internationales ne concerne, en définitive, qu’une partie limitée des sportifs de haut niveau. L’évolution de la démographie et de la répartition territoriale de la population (croissance urbaine et périurbaine) modifie par ailleurs les attentes quant à la nature et la localisation des équipements sportifs. Nos concitoyens souhaitent en outre que les structures d’accueil apportent une compétence technique et des garanties d’hygiène et de sécurité. L’organisation des pratiques sportives, sous l’impulsion des dirigeants sportifs et des bénévoles, suscite un besoin structurel en encadrement professionnel qualifié. En déployant tout un spectre d’actions adaptées aux différentes catégories de publics prioritaires – et, en tant que de besoin, de territoires – l’État pourra tirer de l’encouragement à la pratique sportive des bénéfices nombreux qui dépassent très largement le seul domaine du sport : rayonnement international de la France à travers le soutien au sport de haut niveau, égalité des citoyens devant l’accès au sport, prévention des risques sanitaires grâce à une pratique sportive adaptée et sécurisée (par la promotion du sport pour le plus grand nombre), intégration sociale (par des efforts particuliers en faveur des publics socialement défavorisés ou des personnes handicapées), émancipation féminine (par des actions ciblées en faveur des jeunes filles et femmes, notamment celles résidant dans les quartiers dits « sensibles »), aménagement harmonieux du territoire, création d’emplois qualifiés rémunérés et déclarés. Dans le domaine du sport pour le plus grand nombre, le ministère est désormais centré sur le pilotage national du développement du sport pour tous via la négociation des conventions d’objectifs avec les fédérations sportives. Il  a accru sa capacité d’expertise en renforçant le pôle ressource « sport, éducation, mixités et citoyenneté » situé au CREPS de PACA et en créant le pôle « sport et santé » au CREPS de Vichy. Le CNDS est le financeur exclusif du sport pour tous au plan territorial, en cohérence avec les orientations ministérielles se traduisant par des engagements particuliers formalisés dans un contrat de performance. S’agissant des modalités d’attributions des subventions allouées par le CNDS, la politique visant à cibler davantage les subventions de fonctionnement sur des projets de développement du sport assortis d’indicateurs de résultats et à relever le seuil plancher de subvention sera poursuivie. S’agissant des subventions d’investissement, le CNDS continuera à cibler davantage son intervention sur des projets réellement structurants aux niveaux national, régional et interrégional tout en veillant à maintenir un niveau d’engagement suffisant vis-à-vis des départements « sous-équipés ». Par ailleurs, le CNDS sera le support de la contribution nationale de l’Etat qui permettra la construction et la rénovation des stades nécessaires à l’organisation de l’Euro 2016. La refonte du dispositif national du sport de haut niveau s’est traduit notamment par la mise en œuvre de Parcours de l’Excellence Sportive (PES) validés pour l’olympiade 2009-2012 avec une exigence de projection jusqu’en 2016. Appuyés sur les projets fédéraux, ils permettent de reconnaître les modalités de formation et de préparation les plus efficaces au regard des spécificités de chaque discipline pour permettre l’accès des sportifs de haut niveau aux finales et podiums des compétitions de référence. Les réformes entreprises ont permis de constituer autour de l’Institut national du sport, de l’expertise et de la performance (INSEP), des 3 écoles nationales des sports (ENSA, ENVSN et IFCE) et des 16 Centres d'Éducation Populaire et de Sport (CREPS) un réseau resserré, centré autour de la réussite du double projet des sportifs de haut niveau permettant d’atteindre l’« excellence sportive » et l’insertion sociale et professionnelle. L’exercice de la tutelle se fonde sur une contractualisation pluriannuelle. Afin d’accroitre l’autonomie de gestion des établissements, la politique de transfert de leur masse salariale sera poursuivie. Après l’INSEP en 2010, l’ENSA et l’ENVSN se verront confier en 2011 cette nouvelle responsabilité. En matière de certification et de formation aux métiers du sport, l’effort initié en 2009 pour recentrer l’offre publique de formation aux métiers de l’animation et du sport sur le secteur monopolistique (activités en environnement spécifique) et les secteurs où l’offre de formation privée – associative ou marchande – est insuffisante sera poursuivi dans le cadre des contrats de performance négociés avec chacun des établissements, en prenant en compte les besoins locaux dans la définition des secteurs en tension. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 219 Sport 17 -->
 
 <!-- tableau id=p017-t483 pages=17 -->
 |  |  |
@@ -330,7 +319,6 @@ La stratégie du programme « Sport » repose sur une finalité unique : promouv
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport Programme n° 219 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 #### INDICATEUR 5.3 Nombre de contrôles hors compétition / nombre total de contrôles
 
@@ -343,7 +331,6 @@ La stratégie du programme « Sport » repose sur une finalité unique : promouv
 #### INDICATEUR 6.3 Taux d’insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -374,7 +361,6 @@ La stratégie du programme « Sport » repose sur une finalité unique : promouv
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -403,7 +389,6 @@ La stratégie du programme « Sport » repose sur une finalité unique : promouv
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -426,7 +411,6 @@ La stratégie du programme « Sport » repose sur une finalité unique : promouv
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### DÉPENSES FISCALES1
 
@@ -461,7 +445,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 219 Sport 23 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -488,7 +471,6 @@ Action n°03 (9,99%)
 Action n°04 (16,09%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -511,7 +493,6 @@ Le partenariat avec les collectivités territoriales est particulièrement marqu
 La direction des sports a le souci et la volonté d’adapter son organisation et ses modes d’intervention aux besoins et attentes de ses interlocuteurs. Elle intervient, à cet endroit, sur cinq axes : fonctions observation-analyse-prospective ; information-conseil ; formation/qualification des responsables et acteurs ; définition et contrôle de la réglementation ; promotion et développement en faveur des publics prioritaires. Tel est notamment le cas depuis quelques années dans les secteurs de la protection des usagers, de l’observation et de l’analyse des réalités actuelles et des évolutions à prévoir des activités physiques et sportives, de la prévention et de la lutte contre le dopage et de l’adaptation du cadre légal et réglementaire aux besoins des pratiquants et des usagers.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 219 Sport 25 -->
 
 La prise en compte des évolutions passe, au plan du droit, par la publication régulière de textes législatifs et réglementaires, mais aussi par la diffusion de très nombreux documents techniques d’information et de conseil, grâce à l’usage renforcé des technologies de l’information et de la communication mais aussi des regroupements de formation. Ces textes et documents sont toujours établis à l’issue de concertations approfondies et directes avec les partenaires (collectivités territoriales, mouvement sportif) et les autres acteurs (monde économique).
 
@@ -548,7 +529,6 @@ ACTION n° 03 : Prévention par le sport et protection des sportifs
 ACTION n° 04 : Promotion des métiers du sport
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -569,7 +549,6 @@ Les équipements sportifs sont la propriété, pour la plupart, des collectivit�
 Le recensement intégral des équipements sportifs, sites et espaces de pratique a été mené à bien fin 2005. Ses résultats et leur exploitation fournissent une connaissance partagée très précise de l’état du patrimoine sportif de notre pays et contribuent à la définition et la mise en œuvre de stratégies mieux adaptées. Un rapport déposé au Parlement au mois de juin 2008 en rend compte. Le recensement fait l’objet d’une actualisation en continu et d’une vérification quadriennale exhaustive de ses données.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 219 Sport 27 -->
 
 #### Mémoire du sport
 
@@ -596,7 +575,6 @@ Les 1675 agents exerçant les missions de conseillers techniques sportifs auprè
 Le ministère via l’INSEP soutient des projets de recherche appliquée à la performance sportive émanant des fédérations, des établissements jeunesse et sports ou de partenaires extérieurs (universités).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 L'État, au travers du CNDS, soutient également l'organisation en France de grandes manifestations sportives internationales, championnats du monde, championnats d’Europe, en particulier par le biais d'aides financières à la réalisation d’équipements d’envergure mondiale, ainsi qu’aux organisateurs (fédérations, associations, groupements d’intérêt public constitués spécifiquement). La direction des sports contrôle la bonne exécution du contrat de concession du Stade de France.
 
@@ -617,7 +595,6 @@ Le ministère chargé des sports assure la promotion du sport en faveur de la sa
 Au niveau Européen, le ministère chargé des sports contribue aux travaux du groupe informel « sport et santé » de la Commission Européenne.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 219 Sport 29 -->
 
 #### La prévention des accidents
 
@@ -638,7 +615,6 @@ Les certifications sont créées en lien avec les partenaires sociaux de la comm
 La formation professionnelle initiale et continue conduisant aux qualifications du sport permet aux employeurs de s’attacher le concours de personnels qualifiés. Les établissements publics de formation relevant du ministère chargé des sports et leurs structures associées de formation mettent l’accent, dans le cadre de leur mission de service public, sur la formation professionnelle initiale des jeunes, la formation relative aux activités se déroulant en environnement spécifique (mesures de sécurité accrues) et la formation professionnelle continue dans les secteurs en tension. Par ailleurs, ils conduisent en tant qu’opérateurs contractuels pour les conseils régionaux et les organismes paritaires collecteurs agréés (OPCA) des formations en apprentissage et des formations professionnelles continues. Ces activités sont inscrites dans le contrat de performance de chaque établissement en tenant compte du contexte propre à chacun d’entre eux.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -661,7 +637,6 @@ La stratégie volontariste suivie depuis plusieurs années par le ministère se 
 Le sous-indicateur « nombre de licences délivrées par les fédérations sportives » mesure l’efficacité socio-économique de la politique publique. Il fait l’objet de séries statistiques depuis 1945 et d’un suivi rigoureux de la part du ministère. Il est reconnu au plan international et permet des comparaisons.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 31 -->
 
 En un demi-siècle, le nombre de licences a été multiplié par 8 alors que la population n’augmentait que de 43%. Sur la période 1987-2006, le taux de croissance annuel est de 1% alors que la population n’a augmenté en moyenne que de 0,5 % par an.
 
@@ -698,7 +673,6 @@ Précisions méthodologiques
 Le champ géographique est la France métropolitaine et les départements d’outre mer hors collectivités d’outre mer (COM) à l’exception du sous-indicateur nombre de licences qui inclut les COM. Les chiffres indiqués regroupent les licences stricto sensu et les autres titres de participation délivrés, par exemple, pour une pratique sportive occasionnelle. Les données définitives sont disponibles au mois de septembre de l’année n + 1. Le nombre de licences est obtenu à partir d’une enquête annuelle effectuée auprès des fédérations sportives par la mission des études, de l’observation et des statistiques (MEOS), service statistique ministériel jeunesse et sports, qui contrôle la cohérence interne et l’évolution des données transmises par les fédérations. Cet indicateur rend compte de la pratique sportive licenciée dans un club sportif affilié à une fédération française sportive agréée. Mais il ne permet pas de mesurer la totalité de la pratique sportive. Ainsi, l’enquête réalisée en 2003 estimait que « 2/3 des pratiquants de plus de 15 ans ont une pratique entièrement autonome » (hors clubs affiliés ou non). La MEOS et l’INSEP mettent en œuvre en 2010 pour le compte du CNDS et du ministère en charge des sports une nouvelle enquête sur la pratique sportive qui permettra de mieux identifier les différents modes de pratique et de cibler certains publics. Le nombre de licences y compris COM est finalement évalué à 17,2 millions en 2009 (17,03 sur la base de données non définitives dans le RAP 2009).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Le taux de licences des jeunes de moins de 20 ans (19 ans et moins) est estimé en 2009 à 37,7 % (5,68 millions de licences de jeunes de 19 ans et moins  hors COM / 15,1 millions de jeunes de moins de 20 ans hors COM). Les licences des jeunes de 19 ans et moins concernent l’ensemble de cette population sans restriction. Le taux de licences féminines est estimé en 2009 à 18,5 % (6,1 millions de licences féminines et ATP hors COM / 33 millions de femmes hors COM) alors que le taux de licences y compris ATP au plan national, en 2009, est estimé à 26,4 % (17 millions de licences et ATP) hors COM / 63,9 millions de personnes)  Ces taux étaient estimés respectivement à seulement 18,3% pour les licences féminines et à 26,1% pour les licences y compris ATP au plan national dans le RAP 2009 sur la base de données non définitives. Le taux de licences en ZUS est calculé sur la base du recensement rénové de la population qui fournit chaque année les données de population en ZUS. Les populations en ZUS utilisées pour le calcul de l’indicateur sont celles de l’année 2006. Les données relatives aux licences en ZUS ont été élaborées d’une part à partir d’enquêtes spécifiques de terrain effectuées de décembre 2009 à février 2010 par les services déconcentrés du ministère auprès des clubs sportifs répertoriés, en très étroite relation avec les communes et comités départementaux sportifs et d’autre part à partir du géocodage des fichiers licences fournis par les comités départementaux et ligues régionales. Le taux de licences en ZUS, en 2009 est estimé à 11,3 % (499 778 licences ZUS / 4,44 millions de personnes en ZUS). Ce résultat ne doit être considéré que comme un ordre de grandeur. La baisse du taux de licences en ZUS entre 2008 et 2009 s’explique en particulier par une baisse conséquente du nombre de licences en ZUS dans une région importante par sa population et dont le taux de licences en ZUS en 2008 était probablement surestimé. Le taux de licences en ZUS est susceptible d’être révisé lors de l’actualisation des données de population en 2011 et 2012 et de la mise en place d’une nouvelle méthode d’exploitation des fichiers de licenciés par l’INSEE. A partir des taux de licences des différents types de publics, il peut être calculé des écarts de pratique sous forme d’indice en comparant le taux de licences au plan national et le taux de licences d’une catégorie particulière : jeunes de moins 20 ans, femmes, habitants des ZUS :
 
@@ -733,7 +707,6 @@ La part des subventions dans chaque tranche est calculée en référence au nomb
 Source des données : Base de données ORASSAMIS du Centre National pour le Développement du Sport (CNDS)
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 #### INDICATEUR 1.3 : Proportion des crédits de la part territoriale du CNDS affectée aux publics prioritaires
 
@@ -775,7 +748,6 @@ Afin de renforcer son influence sur la rigueur financière et l’efficacité de
 - inciter les fédérations sportives en situation financière fragile ou dégradée, ou bénéficiant d’un fort taux de subvention du ministère chargé des sports, à négocier leur convention d’objectifs dans les premiers mois de l’année ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 - mettre en place un module de formation à la compréhension des comptes financiers dans le cadre de la formation continue des personnels de l’administration centrale et de la formation initiale d’adaptation à l’exercice de leurs missions des directeurs techniques nationaux nouvellement nommés.
 
@@ -814,7 +786,6 @@ Précisions méthodologiques
 Le taux d’autofinancement d’une fédération correspond au pourcentage des ressources ne provenant pas des subventions du ministère rapporté à l’ensemble des ressources de cette fédération. Le champ de l’indicateur est limité aux fédérations unisport bénéficiant d’un soutien financier du ministère : 82 en 2007 et 2008, 81 en 2009. Les données financières des fédérations unisport agréées bénéficiant d’un soutien financier du ministère chargé des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. Sources des données : Comptabilités des fédérations recueillies au cours de la campagne de conventions d’objectifs par la cellule de veille financière du bureau des fédérations unisport et du sport professionnel – Direction des sports.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
 #### OBJECTIF n° 3 : Apporter une attention particulière à une répartition équilibrée des équipements sportifs sur le territoire national, et promouvoir la réalisation d’équipements structurants.
 
@@ -837,7 +808,6 @@ L’unité considérée est le nombre de départements dont le nombre d’équip
 [^3]: 3 NB : la base de calcul de cet indicateur est égal au nombre total de m² de bassin divisé par 250 m². Ce résultat donne un nombre moyen de bassins (de 250 m²) qui est ensuite rapporté à la population pour calculer un taux d’équipement pour 10 000 habitants. 4 Chacun d’eux peut être défini par plus de 100 variables clés. 5 Rapport au Parlement sur le bilan des modalités de mise en œuvre du recensement des équipements sportifs, espaces et sites de pratiques (RES), de son actualisation ainsi que de l'exploitation de ses résultats conformément à l’article 126 de la loi n°2007-1822 du 24/12/2007 de finances pour 2008.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Le ministère collabore également avec l’Institut géographique national (IGN) et l'Institut national de la statistique et des études économiques (INSEE) afin d’intégrer les données du RES aux bases gérées par ces deux organismes, respectivement le Référentiel à Grande Échelle6 (RGE®)  et la base permanente des équipements (BPE). L’année 2009 a été consacrée à la mise en place de la première tranche de la procédure quadriennale de révision des fiches du RES, c'est-à-dire le contrôle des fiches de recensement de l’ensemble des équipements sportifs, espaces et sites de pratiques des communes de moins de 750 habitants des CTOM. Toutes familles confondues, le recensement des équipements sportifs a permis de comptabiliser 260 064 équipements sportifs et 52 826 espaces et sites de pratiques de sports de nature sur l’ensemble du territoire national (métropolitain et d’outre-mer), dont 121 512 équipements concernant les 5 familles retenues par l’indicateur (47%). Les plus faibles densités d’équipements sportifs se situent dans les départements les plus urbains ; il s’agit principalement des départements des agglomérations parisienne (Paris, et petite couronne,), lilloise, lyonnaise, azuréennes (Bouches du Rhône, Alpes maritimes, Var) et des quatre départements d’outre-mer. Aussi cet indicateur ne pourra évoluer que très lentement. La consolidation des chiffres de population (publié par l’INSEE début 2008) par département avait d’ailleurs accentué le nombre de départements en dessous de 80% de la moyenne nationale (13 en 2007, 14 en 2008). Dans le calcul de l’indicateur, le ministère tient compte de la mise à jour annuelle, par l’INSEE, de ces informations. En effet, les très fortes densités de population de ces territoires posent d’importantes difficultés de développement des infrastructures sportives. Les centres urbains n’arrivent pas à doter leur territoire du nombre suffisant d’équipements pour combler la demande induite par les très fortes densités de population. Par ailleurs, le manque de foncier disponible et le prix élevé des terrains rendent difficile le développement d’équipements sportifs en centre-ville, alors qu’ils y seraient proches des besoins de la population. A l’opposé de ce manque d’infrastructures sportives, lié à la très forte demande des centres urbains, certains territoires à dominante rurale ont des densités d’équipements sportifs fortement supérieures à la moyenne nationale : Allier, Aveyron, Cantal, Lozère… Ces départements sont souvent faiblement peuplés. Or, le souhait d’avoir des équipements sportifs structurants, répartis de manière homogène sur le territoire a permis à ces espaces de se doter d’infrastructures en nombre significatif au regard de la faible densité de population. Cependant, l’utilisation de cet indicateur dans l’analyse de l’offre d’équipements sportifs a ses limites. Au sein d’un même département d’autres inégalités peuvent apparaître, tant pour ce qui concerne les quartiers prioritaires de la politique de la ville que pour les territoires ruraux en voie de dépeuplement, l’état des équipements, leur situation géographique. Cette répartition ne tient pas compte de la desserte des équipements, notamment par les réseaux de transport en commun. L’offre d’équipements sportifs peut également trouver des facteurs explicatifs dans la demande sociale d’un territoire (demande pouvant varier selon les classes d’âge, le sexe ou la catégorie socioprofessionnelle, …). Sources des données : Données au 3 janvier 2010 de la Mission Recensement national des équipements sportifs (RES) du bureau des équipements sportifs – Direction des sports. Pour les réalisations 2007, 2008 et 2009, sont prises en compte les données du recensement de la population légale publiées par l’INSEE en janvier de chaque année.
 
@@ -858,7 +828,6 @@ L’unité considérée est la part (pourcentage) des subventions attribuées (d
 [^6]: 6 Convention signée le 6 janvier 2009.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 37 -->
 
 #### OBJECTIF n° 4 : Conforter le rang de la France parmi les grandes nations sportives.
 
@@ -888,7 +857,6 @@ Précisions méthodologiques
 Sous-indicateur 4.1.1 Un nombre de points est attribué à chaque nation ayant des représentants parmi les 8 premiers de chacune des 302 épreuves olympiques d’été et des 86 épreuves d’hiver selon le barème suivant : 8 points au 1er, 7 au 2ème, 6 au 3ème, …, 1 au 8ème. La nation classée au 1er rang est celle qui a obtenu le plus grand nombre de points sur l’ensemble des épreuves disputées au cours de ces 2 compétitions. Le classement complet des nations est établi par ordre décroissant du nombre de points obtenus. Cette méthode est appelée « indice POP » (du nom de la Préparation Olympique et Paralympique, service à compétence nationale placé auprès du ministre chargé des sports, qui a conçu ce barème). Les résultats aux épreuves des JO des 31 sports suivants sont pris en compte dans cet indicateur : athlétisme, aviron, badminton, baseball, basket-ball, boxe, canoë-kayak, cyclisme, équitation, escrime, football, gymnastique, haltérophilie, handball, hockey sur gazon, hockey sur glace, judo, lutte, natation, pentathlon moderne, ski, softball, sports de glace, taekwondo, tennis, tennis de table, tir, tir à l’arc, triathlon, voile, volley-ball. Il convient de noter que les résultats enregistrés aux Jeux Paralympiques ne sont pas pris en compte dans cet indicateur. Le renseignement de ce sous-indicateur n’est réactualisé que tous les deux ans, à l’occasion des Jeux Olympiques d’hiver ou d’été, soit à la fin de chaque année paire. La réalisation 2009 est donc, par construction, identique à la réalisation 2008 déterminée par le cumul des performances réalisées à Turin (2006) et à Pékin (2008). La prise en compte, en 2010, des résultats des Jeux de Vancouver devrait conforter ce 5ème rang. Selon cet indicateur, la hiérarchie 2009 des 10 premières nations mondiales est la suivante :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p038-t113 pages=38 -->
 | Rang 2009 | Pays | JO Turin 2006 | JO Pékin 2008 | Cumul Indice POP |
@@ -927,7 +895,6 @@ Les très bons résultats d’ensemble obtenus aux JO de Pékin (41 médailles, 
 Au regard des critères économiques et démographiques (l’Australie est le seul pays moins peuplé que la France qui la précède), notre pays conserve toutefois une place de choix dans le classement des nations sportives.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 39 -->
 
 Globalement, la très bonne tenue des résultats de la France, s’explique moins par une domination forte dans quelques disciplines que par une grande homogénéité d’ensemble des performances obtenues dans les compétitions internationales organisées par les 25 fédérations du panel. Ainsi, notre pays se situait à 10 reprises parmi les 10 meilleures nations mondiales. La part des sports collectifs plus conséquente dans cet indicateur que dans celui qui concerne les résultats dans les différentes épreuves des JO explique que la France s’y retrouve moins bien classée de deux places. En effet, à l’exception notable du handball, sport dans lequel elle occupe le 1er rang dans le monde, la France a semblé stagner dans les autres sports collectifs (5ème en rugby, 7ème en football, 11ème en basket-ball, 15ème en hockey sur glace et en volley-ball, 21ème en hockey sur gazon selon le classement de la fédération internationale concernée fin 2009). Il est vrai que les grands sports collectifs se caractérisent aujourd’hui par l’existence d’un secteur professionnel puissant, ce qui ne permet pas à l’État, eu égard à l’importance des enjeux financiers, de disposer d’un levier d’action sur leur performance sportive aussi efficace que dans d’autres sports où la part de sa contribution dans le cadre de la convention d’objectif rapportée au budget fédéral est beaucoup plus conséquente. Pour autant, la France ambitionne de retrouver sa 6ème place dès 2010 et vise le 5ème rang mondial pour 2012. Source des Données : Bureau du sport de haut niveau, des filières et des établissements nationaux – Direction des sports
 
@@ -952,7 +919,6 @@ L’État met en place une réglementation, ainsi que des actions d’informatio
 Trois indicateurs sont associés à cet objectif. Le premier indicateur retrace l’évolution du nombre de sportifs de haut niveau ou espoirs ayant satisfait aux obligations de suivi médical au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs. Le second vise à établir le coût moyen des contrôles et des analyses antidopage. Le troisième évalue la proportion de contrôles effectués en dehors des compétitions. Les analyses réalisées à l’occasion des contrôles hors compétition ne produisent qu’une fraction minime de résultats positifs, en raison de la liste de produits interdits plus limitée à l’entraînement qu’en compétition (excluant notamment le cannabis, les corticoïdes, les stimulants…).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 5.1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs
 
@@ -1000,7 +966,6 @@ La mise en place d’une comptabilité analytique permet de renseigner depuis 20
 [^2]: 2 484 865,65 € / 8979 = 276,74 €. 5.2.3 - Coût moyen global des contrôles et des analyses antidopage hors compétition : 342,56 € en 2009 - Somme de toutes les dépenses regroupées sous le code d’activités « contrôles HC » divisée par le nombre de contrôles HC : 142 357,49 / 1481 =
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 41 -->
 
 Deux explications majeures à l’augmentation entre 2008 et 2009 de ce coût moyen des contrôles, passant de 127 € à 142 € (+11,8 %) :
 
@@ -1039,7 +1004,6 @@ L’année 2009, quant à elle, a été marquée par la mise en place d’une ma
 Pour information, sur les 1 399 contrôles réalisés hors compétition par l’AFLD de sa propre initiative, 227 ont été faits sur des sportifs appartenant au groupe cible, soit 16,2 %.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 S’agissant du nombre de cas déclarés positifs aux contrôles antidopage / nombre de contrôles, il semble utile de préciser que la notion de déclarés « positifs » retenue jusqu’à présent comprend les cas déclarés positifs après analyse des échantillons, les soustractions et oppositions ainsi que les défauts de localisation. Le terme d’infraction serait sans doute plus approprié. La nouvelle baisse, contrairement à celle de 2008, ne peut s’expliquer par la baisse des cas de soustractions et oppositions qui sont, au contraire, en augmentation (19 cas au lieu de 14 en 2008), mais réside en partie dans un assouplissement de la réglementation, notamment pour les corticoïdes.
 
@@ -1074,7 +1038,6 @@ Précisions méthodologiques
 Depuis 2005, un système de recueil annuel de données du ministère de la santé et des sports auprès des services déconcentrés « Jeunesse et Sport » a été mis en place sur la base de questionnaires auto-administrés via courrier postal ou internet pour mesurer l’insertion professionnelle des diplômés de niveau IV du champ sport (BEES 1er degré et les spécialités sportives du BPJEPS) et plus particulièrement la proportion de ceux qui au sein de leur emploi, exercent les qualifications obtenues lors de la délivrance du diplôme considéré. Sont comptabilisés comme occupant effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme les individus occupant des postes d’animateur sportif, d’animateur socioculturel, de responsable de structure d’animation, de personnel pédagogique dans une structure d’animation ou de responsable de projet d’animation ou relatif à la jeunesse, aux sports ou à la vie associative. Les services déconcentrés interrogent les titulaires d’un des diplômes délivrés par leurs soins au cours d’une période de référence et ce sept mois après la conclusion des dernières sessions. Pour l’année 2009, la période de référence de délivrance va de mai 2008 à avril 2009 et la période d’interrogation va de décembre 2009 à février 2010. Les services déconcentrés des collectivités d’outremer ne rentrent pas dans le champ de cette enquête. Près de 10 300 diplômes de niveau IV du ministère champ sport (BEES 1er degré + BPJEPS « sport ») ont été délivrés pendant la période de référence. Plus de 9 150 diplômés ont été interrogés et environ 4 500 ont répondu, soit un taux de réponse de 49,2 % qui diminue par rapport au RAP de l’année précédente de 2,5 points. En 2009, parmi les titulaires d’un BEES 1er degré ou d’un BPJEPS « sport » en emploi, 70,9 % occupent un poste en relation directe avec le diplôme obtenu. Les résultats sont contrastés selon le type de diplôme. Les BPJEPS « sport » ont une propension nettement plus importante que les BEES 1er degré à exercer, au sein de leur emploi, les qualifications obtenues lors de la délivrance du diplôme considéré. Parmi les titulaires d’un BPJEPS « sport » en emploi, 81,5 % occupent un poste en relation directe avec le diplôme obtenu contre 62,8 % pour les titulaires d’un BEES 1er degré. Il apparaît donc que les qualifications rénovées apportent une véritable plus-value à leurs titulaires.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 43 -->
 
 Malgré un contexte économique défavorable, les prévisions anticipent une stabilisation pour 2010 puis une amélioration d’un point chaque année jusqu’à 2013. S’agissant de la proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme du champ animation, un peu moins de 2 900 diplômes de niveau IV du ministère champ animation (BEATEP + BP JEPS « animation ») ont été délivrés pendant la période de référence. 83% d’entre eux (plus de 2 400) ont été interrogés, la moitié (1 200 soit 50.1%) ont répondu, un taux de réponse en baisse d’environ 2 points par rapport au dernier RAP. En 2009, parmi les titulaires d’un BEATEP ou d’un BPJEPS « animation » en emploi, 84,6 % occupent un poste en relation directe avec le diplôme obtenu. Les résultats sont légèrement différents selon le type de diplôme. Les BPJEPS « animation » ont une propension un peu plus importante que les BEATEP à exercer, au sein de leur emploi, les qualifications obtenues lors de la délivrance du diplôme considéré. Parmi les titulaires d’un BPJEPS « animation » en emploi, 85 % occupent un poste en relation directe avec le diplôme obtenu (83 % pour les titulaires d’un BEATEP). Par ailleurs, le taux d’emploi est nettement plus élevé chez les titulaires d’un BP JEPS que chez les titulaires d’un BEATEP.
 
@@ -1109,7 +1072,6 @@ L’indicateur est calculé en divisant le volume d’activité de formation cor
 - soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20. L’analyse des résultats sur l’année 2009 impose d’avoir une approche moins restrictive de la notion de secteur en tension. En effet, aux termes des négociations du contrat de performance de chaque établissement, il apparaît que le directeur régional, autorité académique, peut prendre en compte des besoins locaux non couverts et qu’à ce titre, il devienne prescripteur auprès des EPN. Il y a, en conséquence, de grandes différences d’une région à une autre sur cette notion de secteur en tension que la liste « nationale », calculée en moyenne, ne reflète pas. Il faut également noter que les résultats 2008 s’appuyaient sur 24 CREPS alors que le resserrement du réseau a eu un effet de report de l’activité vers les établissements qui demeurent. Enfin, les EPN doivent s’investir dans l’ingénierie et la mise en œuvre des nouveaux diplômes (niveaux III et II) à fortiori quand ils sont en lien avec le sport de haut niveau. Cette orientation a contribué à un meilleur résultat. Ainsi, le réalisé 2009 de l’indicateur est estimé à 73,5%. La valeur prévisionnelle actualisée de l’indicateur pour 2010 prend en compte certaines autres activités prioritaires, dont les nouveaux diplômes, pour lesquelles les établissements ont un rôle essentiel à jouer. Sources des données : Bureau de la coordination des certifications et du service public de formation – Direction des sports
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 6.3 : Taux d’insertion professionnelle des sportif(ve)s de haut niveau
 
@@ -1126,7 +1088,6 @@ Précisions méthodologiques
 Cet indicateur mesure l’insertion professionnelle des sportif(ve)s de haut niveau deux ans après leur dernière inscription sur la liste des sportifs de haut niveau conformément à l’objectif de double projet sportif et professionnel assigné aux sportif(ve)s de haut niveau. Le champ de l’indicateur couvre l’ensemble des disciplines reconnues de haut niveau dont la gymnastique. Ce sport présentait pour particularité d’avoir un nombre important de sportif(ve)s de haut niveau très jeunes et qui pouvaient difficilement être en situation d’emploi deux ans après leur dernière inscription sur la liste des sportifs de haut niveau. Toutefois, la moyenne d’âge (24 ans) du public relevée par l’enquête 2009 autorise la prise en compte de cette discipline dans le calcul de l’indicateur. Afin d’obtenir des données comparables, l’indicateur 2008 a été recalculé en fonction du nouveau périmètre. Il passe ainsi de 78,6% à 77,2%. Les données utilisées pour renseigner cet indicateur sont issues d’une enquête réalisée auprès des directeurs techniques nationaux (DTN) à partir des états, fournis par le ministère, de sportif(ve)s de haut niveau classés « Seniors » ou « Elite » deux ans après leurs dernières inscriptions en liste. Sur un total de 749 sportifs concernés par l’enquête 2009, 573 sont considérés comme insérés professionnellement soit 76,5 %. Les sportif(ive)s exerçant une activité salariée en qualité de sportif(ive) professionnel(le) (21,23% des ancien(ne)s sportif(ive)s « Elite » et « Senior » déclaré(e)s en situation d’emploi au 12 février 2010) sont intégré(e)s dans le calcul de l’indicateur. Il est constaté un nombre significatif de sportif(ive)s de haut niveau bénéficiant d’un contrat professionnel dans de multiples disciplines autres que les sports professionnels rémunérateurs traditionnels. La baisse de 0,7 point de ce taux par rapport à 2008 est notamment due aux difficultés des fédérations à avoir connaissance de l’ensemble des situations individuelles des sportifs concernés par cette enquête. Le changement d’un nombre important de directeurs techniques nationaux (et le staff associé) à l’issue des Jeux olympiques et paralympiques de 2008 est un facteur d’explication. Il a été ainsi appliqué aux situations inconnues, un redressement statistique par l’application du taux moyen de la discipline concernée. L’objectif est de réduire sensiblement la proportion d’anciens sportif(ve)s de haut niveau en situation de recherche d’emploi ou en formation deux ans après leur dernière inscription sur la liste des sportifs de haut niveau, ce qui peut être considéré pour une partie d’entre eux comme un échec au regard de la notion de double projet. Cette interprétation est cependant à prendre avec beaucoup de précautions car de nombreux sportif(ve)s de haut niveau effectuent des formations universitaires ou des cursus professionnels longs qu’il n’ont pas pu toujours achever parallèlement à leur carrière de sportif de haut niveau, soit faute parfois d’aménagements de formation suffisants, soit en raison d’un étalement important du cursus de formation. Source des Données : Bureau du sport de haut niveau, des filières et des établissements nationaux – Direction des sports
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1168,7 +1129,6 @@ La colonne « 2009 » comprend en outre les dépenses réalisées des années 20
 Le projet porte sur la rénovation de 12 bâtiments situés dans la partie nord du site de l’INSEP. Ces bâtiments, d’une surface de 34 000 m², sont destinés essentiellement à l’hébergement, à la restauration, à la formation, à la recherche, aux services médicaux et à l’administration. La maîtrise d’ouvrage relève de la société Sport Partenariat (40% GTM Construction, 60% BEIL-Barclays European Infrastructure Limited) et la maîtrise d’œuvre du cabinet Barthélémy & Griño. Le coût de construction assumé par les cocontractants s’élève à 77,165 M€, y compris les frais financiers et annexes, toutes taxes comprises. L’Etat s’engage de son côté à verser pendant les trente ans un loyer annuel d’un montant de 12,09 M€ TTC (valeur 2010), à compter de la livraison définitive intervenue le 17 mai 2010, en contrepartie de l’investissement réalisé (loyer fixe) et des prestations de services fournies (prestations actualisables). En 2007, il a versé au titulaire du contrat une contribution financière de 20 M€ de CP après avoir engagé, en décembre 2006, 88 M€ d’AE dont 10,8 M€ pour couvrir un éventuel dédit. En 2008, 2009 et 2010, le loyer est fonction de l'état d'avancement de la mise en œuvre du PPP : il a représenté 3,5 M€ auxquels s’est ajouté 1 M€ pour la balnéothérapie ; un montant de 9,1 M€ a été versé en 2009 et 15 M€ sont prévus pour 2010, comprenant 1,4 M€ de prestations supplémentaires demandées (par exemple, création de chambres hypoxies permettant de simuler les séjours en altitude). Le loyer est financé sur le programme « sport ». Selon les termes du contrat, il sera diminué d’une partie des recettes annexes que tirera directement le cocontractant de l’exploitation du site (accueil de séjours loisirs sportifs, de séminaires et de soirées d’entreprises principalement). Les montants rétrocédés à l’État devraient s’accroître au fil du temps. Il convient de tenir compte également de l’allègement de charges qu’a représenté pour le ministère le départ de 119 agents de l’INSEP, 115 étant effectifs à la date de juin 2010 du fait de la reprise des missions de gestion et d’entretien par les prestataires. Ces départs ont permis in fine une économie de masse salariale significative. L’opération se déroule de manière satisfaisante malgré les fortes contraintes résultant de la poursuite de l’activité pendant les travaux. Les travaux ont débuté après délivrance du permis de construire le 15 juin 2007 ainsi que, progressivement, les prestations sécurité/sûreté, maintenance, hébergement, restauration et entretien. La réception définitive de l’ensemble des travaux a été faite le 16 mai 2010. Objectif de performance assigné au partenaire privé
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Des critères de performance sont définis au contrat de partenariat pour les prestations de services qui seront à la charge du partenaire, les consommations d’énergie ainsi que les recettes annexes enregistrées par le partenaire. Le contrat prévoit par ailleurs une procédure dite de « Benchmark » (analyse comparative des coûts) permettant de s’assurer, tous les cinq ans, que la prestation fournie par le titulaire du contrat est conforme à celle réalisée par d’autres prestataires dans des conditions économiques similaires. Raisons d’éventuelles modifications au contrat
 
@@ -1196,7 +1156,6 @@ A la suite d’un recours, le tribunal administratif de Paris a considéré, par
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 47 -->
 
 Le montant contractuel initial de 2,8 M€, qui figurait déjà dans le PAP 2010, concerne deux opérations de restructuration :
 
@@ -1205,7 +1164,6 @@ Le montant contractuel initial de 2,8 M€, qui figurait déjà dans le PAP 2010
 - 2,2 M€ pour le Centre d’éducation populaire et de sport (CREPS) de Pointe-à-Pitre (Guadeloupe). Le calendrier de réalisation de l’ensemble de ces opérations a subi du retard en 2009 et 2010, mais les autorisations d’engagement devraient être mobilisées en 2011 pour le lancement effectif des travaux ; les crédits de paiement seront mis en place au fur et à mesure de leur exécution.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p048-t173 pages=48 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1247,7 +1205,6 @@ Le montant contractuel initial de 2,8 M€, qui figurait déjà dans le PAP 2010
 - les opérations de modernisation des CREPS et des écoles nationales (de l’ordre de 24 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 49 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1288,7 +1245,6 @@ Il s’agit de poursuivre le recensement des équipements sportifs, fondé sur l
 Il est prévu une subvention pour charges de service public au Musée National du Sport (MNS) d’un montant de 1,572 M€ en AE=CP. Cette dotation est destinée à couvrir les charges de service public du Musée, opérateur du programme « sport » (secondaire jusqu’en 2010, la distinction entre opérateurs principaux et secondaires a été supprimée), ainsi que le fonctionnement de l’espace d’exposition des collections du Musée, situé avenue de France à Paris et ouvert au public depuis le mois de juin 2008. L’établissement bénéficie de 16 ETP sous plafond d’emplois du ministère et rémunérés à ce titre sur le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative», de 6 ETP sous plafond d’emploi rémunérés sur le budget de l’établissement (4 ETP supplémentaires ont été alloués pour assurer l’inventaire des collections et leur stockage dans des locaux provisoires dans le cadre du déménagement du Parc des Princes et de la préparation de l’implantation à Nice en 2013) et d’1 ETP mis à disposition par le ministère chargé de la culture. La dotation 2011 est abondée de 0,176 M€ par rapport à la LFI 2010 pour achever le déménagement provisoire des réserves, jusqu’à présent entreposées au Parc des Princes. Accès de publics prioritaires à la pratique sportive : 0,3 M€ en AE = CP
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Une enveloppe de 0,3 M€ en AE=CP permet de financer les actions et le fonctionnement de 2 pôles ressources nationaux : « sport et handicaps » (CREPS du Centre) et « sport, éducation, mixités et citoyenneté » (CREPS de PACA, site d’Aix-en-Provence). Les pôles ressources nationaux sont des outils de conseil et d’expertise qui agissent comme tête de réseau non seulement entre les établissements et les services du ministère mais aussi avec les fédérations sportives, les associations, les collectivités territoriales et les autres ministères. Leur vocation est de diffuser des savoir-faire et de valoriser les bonnes pratiques et les actions innovantes.
 
@@ -1323,7 +1279,6 @@ Cette nouvelle ligne budgétaire est destinée à financer en 2011 les études p
 Depuis 2009, avec la révision générale des politiques publiques (RGPP), il est rappelé que le Centre National pour le Développement du Sport (CNDS), placé sous la tutelle du ministère chargé des sports, est le financeur exclusif du développement du sport pour tous sur le plan territorial. Le ministère conserve des fonctions d’observation, d’analyse et de prospective pour assurer le pilotage national des pratiques sportives pour tous (et en particulier dans l’accès des publics spécifiques à la pratique sportive) en lien avec les fédérations sportives avec lesquelles il négocie des conventions d’objectifs.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 51 -->
 
 #### Développement des pratiques sportives pour tous : 5,88 M€ en AE = CP
 
@@ -1350,7 +1305,6 @@ En outre, des subventions sont versées aux fédérations et associations pour l
 L’enveloppe de la LFI 2010 (0,149 M€ en AE et CP) est consolidée à hauteur de 0,142 M€ en AE=CP (après application de la norme d’économie gouvernementale de – 5 % en 2011) pour des projets sportifs prenant en compte le développement durable et la préservation de l’environnement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1383,7 +1337,6 @@ Diverses dépenses de fonctionnement courant sont nécessaires à la mise en œu
 Par un nouveau marché signé pour 3 ans débutant en août 2010, le ministère s’est associé les services de la SEM Plaine commune développement pour assurer le suivi de l’exploitation de la concession du Stade de France. En 2011, 0,104 M€ en CP sont provisionnés à ce titre.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 53 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1424,7 +1377,6 @@ permettre :
 0,156 M€. Ces crédits résultent d’un transfert à partir de l’ex programme soutien 210. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances. Par ailleurs, le ministère devrait bénéficier en 2011 d’un fonds de concours de 0,1 M€ (en AE et en CP) résultant de la liquidation du CREPS de Dinard (la dissolution de ce CREPS devant intervenir au 31 décembre 2010).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p054-t154 pages=54 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1467,7 +1419,6 @@ La partie Sud du site, où sont situés les équipements sportifs, est réalisé
 (1) : Dont 10,80 M€ d’AE prévues pour un éventuel dédit. Ces montants ne comprennent pas le coût de la redevance à la ville de Paris pour la mise à disposition des terrains.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
 Les autres dépenses d’investissement, d’un montant de 14,7 M€ en AE et de 16,35 M€ en CP, concernent les travaux de modernisation à poursuivre dans les centres d’éducation populaire et de sport (CREPS) et les écoles nationales. Ces travaux sont indispensables :
 
@@ -1512,7 +1463,6 @@ Les crédits de recherche scientifique dans le domaine du sport de haut niveau f
 En outre, une dotation de 1,9 M€ en AE = CP permet d’accompagner le déploiement des parcours de l’excellence sportive hors établissements, dans le cadre des BOP régionaux.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p056-t141 pages=56 -->
 - **Titre** : Formation, insertion sociale et professionnelle des sportifs  de haut niveau : 11,095 M€ en AE = CP
@@ -1552,7 +1502,6 @@ Les principales mesures ayant une incidence en 2011 sont :
 - le renforcement du suivi et de l’accompagnement socioprofessionnel des sportifs de haut niveau.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
 <!-- tableau id=p057-t177 pages=57 -->
 - **Titre** : ACTION n° 03 : Prévention par le sport et protection des sportifs
@@ -1597,7 +1546,6 @@ Des actions de recherche sont menées au niveau national avec l’Institut de Re
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### Actions de protection et de préservation de la santé par le sport : 8,02 M€ en AE = CP
 
@@ -1624,7 +1572,6 @@ Au niveau national, le ministère de la santé et des sports mène une action pa
 Créée par la loi n° 2006-405 du 5 avril 2006 relative à la lutte contre le dopage et à la protection des sportifs, l’agence française de lutte contre le dopage (AFLD), autorité publique indépendante dotée de la personnalité morale, définit et met en œuvre les actions de lutte contre le dopage. L’AFLD n’est pas un opérateur de l’État. En 2010, l’Agence a arrêté son budget initial à 8,751 M€.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
 Par rapport à la LFI 2010, la subvention à l’AFLD augmente fortement en 2011 (7,8 M€ en AE = CP, contre 3,8 M€ prévu dans le PLF 2010) en raison de l’abandon de l’hypothèse conduisant à doter l’agence de ressources propres extrabudgétaires. Toutefois, cette dotation de 7,8 M€ correspond à une stabilité des dotations de l’AFLD par rapport au montant notifié en 2010. La contribution annuelle de la France au fonctionnement de l’Agence mondiale antidopage (AMA) reste prévue pour 0,556 M€ en AE = CP. Elle représente 3% du budget voté par cette institution.
 
@@ -1667,7 +1614,6 @@ Il s’agit des dépenses d’organisation des certifications mises en œuvre au
 Au niveau central, diverses dépenses de fonctionnement courant à hauteur de 0,207 M€ en AE = CP sont nécessaires à la mise en œuvre des actions de formation et de promotion des métiers du sport : frais d’organisation de regroupements et groupes de travail notamment investis dans la rénovation des formations, fonctionnement et prise en charge des déplacements de la Commission Professionnelle Consultative (CPC) des métiers de l'animation et du sport et de la Commission de reconnaissance des qualifications (CRQ), achat de documentation, études,…
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1699,7 +1645,6 @@ Les crédits d’intervention de cette action s’élèvent à 11,568 M€ en AE
 Entre 30 et 60% des stagiaires inscrits dans les établissements du ministère préparent un diplôme au titre de la formation initiale conduisant aux qualifications sportives, dans la continuité d’un cursus scolaire ou universitaire, soit plus de 6 500 stagiaires concernés. Le prix moyen d’un cursus complet permettant d’accéder à un brevet d’État est d’environ 4 500 €. Il est prévu pour 2011 un montant de 3,798 M€ en AE = CP (dont 3,368 M€ dans le cadre des BOP régionaux – CREPS et hors CREPS – et 0,430 M€ pour l’INSEP et les écoles nationales) permettant la prise en charge partielle des frais de formation pour 2.375 stagiaires de formation initiale sur la base d’un taux moyen par stagiaire d’environ 1 600 €. Les stagiaires de l’INSEP et des écoles nationales qui relèvent de la formation professionnelle continue et qui sont inscrits dans des formations à recrutement national peuvent bénéficier de rémunérations versées par l’État. Pour 2011, il est prévu 0,4 M€ en AE = CP au titre de la rémunération de ces stagiaires en formation professionnelle, sur la base de 727 mois stagiaires pour un coût moyen du mois stagiaire de 550 €. Par ailleurs, le dispositif « parcours animation sport » (PAS), mis en œuvre depuis 2006 par les services déconcentrés au sein des BOP régionaux permet à des jeunes issus notamment des 751 zones urbaines sensibles (ZUS) d’acquérir une formation qualifiante pour accéder à un emploi d’animateur ou d’éducateur dans le champ du sport et de l’animation, tout en bénéficiant d’un contrat aidé prévu par le plan de cohésion sociale. Le parcours de formation est susceptible de durer de 18 mois à 24 mois pour les jeunes nécessitant des actions de préqualification. 3,183 M€ en AE = CP sont prévus en 2011 afin de permettre de financer environ 400 000 heures de formation, sur la base d’un coût de l’heure stagiaire évalué à 8 €. Un parcours type comprend 240 heures de préqualification et 500 heures en centre de formation, soit l’équivalent de 537 parcours complets.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 61 -->
 
 #### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1718,7 +1663,6 @@ Il s’agit des actions menées par les fédérations sportives en faveur de la 
 - Le renforcement de l’autonomie des établissements publics se traduit pour l’ENSA et l’ENVSN par l’attribution d’une subvention pour charges de service public intégrant leur masse salariale et leurs crédits de formation continue des personnels.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -1755,7 +1699,6 @@ Il s’agit des actions menées par les fédérations sportives en faveur de la 
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. Pour 2009, 2010 et 2011, le plafond d’emplois des écoles ne comprend pas les emplois de l’IFCE (ex ENE) transférés sur le programme 154 « Économie et développement durable de l’agriculture, de la pêche et des territoires » (160 ETP en 2009 et 2010, 158 ETP en 2011). Le plafond d’emplois des écoles augmente en 2011 suite au transfert de la masse salariale et des emplois (168 ETP) de deux écoles nationales (ENSA – ENVSN) en provenance du programme 124 « conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (fusionné avec l’ex-programme 210, auparavant sur cette mission).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 219 Sport 63 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1764,7 +1707,6 @@ Il s’agit des actions menées par les fédérations sportives en faveur de la 
 Au cours de ces deux dernières années, les centres d’éducation populaire et de sport (CREPS) auront connu une réforme d’une envergure sans précédent. Celle-ci se caractérise par la création d’un véritable réseau resserré dont les missions ont été précisées et par une évolution statutaire en cours de finalisation et des relations avec le ministère de tutelle largement modernisées. Longtemps, les CREPS, financièrement dépendants des directions régionales de la jeunesse et des sports jusqu’en 2008, ont fonctionné isolément les uns des autres. L’esprit des réformes engagées depuis deux ans a consisté tout à la fois à développer les synergies entre eux et à les recentrer sur des missions d’intérêt national. La création d’un réseau national d’établissements digne de ce nom s’appuie en premier lieu sur l’INSEP érigé en tête de réseau du sport de haut niveau sur des thématiques dans lesquelles sa technicité et son savoir-faire peuvent profiter à tous les établissements (recherche, formation des entraîneurs, relations internationales…). Les CREPS, recentrés quant à eux sur les deux missions ministérielles prioritaires que sont la haute performance sportive et la formation de l’encadrement sportif, notamment dans les disciplines dites « en environnement spécifique », ont également vocation à rayonner au-delà de leur région d’implantation dans les secteurs où ils développent une compétence particulière d’intérêt national (récupération, rééducation, entraînement en altitude simulée ou réelle,…). Cette exigence d’excellence s’est accompagnée d’une concentration du réseau et des moyens sur un périmètre resserré d’établissements, et aura conduit, avant la fin de l’année 2010, à la fermeture de huit CREPS en moins d’un an et demi, dont une partie des ressources humaines et financières sont redéployées au service d’une efficacité optimale à l’échelle du réseau tout entier. Les CREPS (dont l’acronyme signifiera à terme « centres de ressources, d’expertise et de performance sportive ») feront l’objet, avant la fin de l’année 2010, d’une réforme statutaire visant à les conforter dans leurs deux missions dites « cœur de métier » et à renforcer leur dimension nationale au niveau de leurs instances délibérantes. La clarification des missions, la mise en réseau au service de l’efficience et la volonté de moderniser leur gouvernance se sont traduits par des relations renouvelées avec l’administration centrale qui assure leur tutelle. A l’instar de l’État, pleinement entré dans l’ère du contrôle de gestion depuis la mise en œuvre de la LOLF et des projets annuels de performance qui en découlent, les CREPS concluent aujourd’hui avec leur ministère de tutelle des contrats de performance présentant un descriptif de leurs projets prioritaires, leurs crédits par mission (prélude au développement d’une comptabilité analytique) et leurs objectifs assortis d’indicateurs et de cibles chiffrés. Le pilotage de l’État au moyen de cette contractualisation donne lieu à un dialogue de gestion annuel avec chaque CREPS, qui s’est déroulé pour la première fois au 4ème trimestre 2009. Au terme du 1er semestre 2010, un contrat de performance a été signé avec 11 des 16 CREPS maintenus. En 2011, la ventilation des subventions prévues pour les CREPS par action du programme sport est la suivante : 0,6 M€ sur l’action 01 (financement de trois pôles ressources nationaux « sports et handicaps », « sports de nature » et « sport, éducation, mixité, citoyenneté ») ; 5,549 M€ inscrits sur l’action 02 (3,691 M€ pour le sport de haut niveau en CREPS ; 1,702 M€ essentiellement pour la mise aux normes et la sécurisation du patrimoine et 0,156 M€ pour la formation professionnelle continue des agents affectés dans les CREPS) ; 0,1 M€ sur l’action 03 pour le fonctionnement du pôle ressources national « sport et santé » ; 3,368 M€ sur l’action 4 de crédits d’intervention sous forme d’aides à la formation (transfert indirect aux ménages catégorie 61).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p064-t144 pages=64 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1822,7 +1764,6 @@ Au cours de ces deux dernières années, les centres d’éducation populaire et
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 219 Sport 65 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1871,7 +1812,6 @@ Le CNDS exerce ses missions dans trois domaines principaux :
 - le soutien à l’organisation de grands évènements sportifs internationaux en France et la contribution au financement des activités du CNOSF et du Comité Paralympique et sportif français.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 OPÉRATEURS PLF 2011 -->
 
 L’établissement bénéficiera des recettes affectées suivantes en 2011 :
 
@@ -1904,7 +1844,6 @@ Le CNDS collabore à la mise en œuvre des réformes inscrites dans le cadre de 
 2) s’agissant de l’architecture des services déconcentrés du ministère chargé des sports : Le décret n°2009-548 du 15 mai 2009 a pour objectif de simplifier la gouvernance territoriale du CNDS au profit d’un pilotage des politiques à l’échelon régional. Cette évolution permet de recentrer les subventions sur les actions les plus structurantes et sur certaines «  têtes de réseau » sans méconnaître pour autant les préoccupations départementales et infra-départementales.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 219 Sport 67 -->
 
 Le contrat de performance triennal entre l’État et le CNDS a été signé le 8 juin 2009 pour la période 2009-2011. Les principaux objectifs poursuivis par cette démarche sont :
 
@@ -1949,7 +1888,6 @@ L’État a annoncé une contribution publique nationale de 150 M€ pour la ré
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2010,7 +1948,6 @@ pour 2011
 A la demande du ministère chargé des sports, le CNDS, qui est le vecteur des politiques contractuelles de l’État en matière de subventions d’équipement sportif destinées aux collectivités territoriales, a été étroitement associé au travail interministériel préalable à la passation des contrats. Conformément aux dispositions du Code du sport, le conseil d’administration de l’établissement a été consulté préalablement à la signature des contrats. Le cadrage financier de ces contrats représente une annuité moyenne sur la durée des contrats de 7,63 M€ pour le CNDS, soit 11 à 12% de ses moyens d’interventions annuels en matière de subventions d’équipement. Les équipements sportifs susceptibles de nécessiter le concours financier du CNDS sont des équipements structurants (par exemple de grands équipements prévus au dossier de candidature à l'organisation des Jeux olympiques de 2012), deux instituts de formation outre-mer et des équipements liés aux sports de nature (Limousin, massif alpin). 1) Équipements sportifs structurants :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 219 Sport 69 -->
 
 - pour l’Île-de-France, les équipements figurant au dossier de la candidature de Paris à l’organisation des Jeux olympiques de 2012 : base nautique de Vaires-sur-Marne, centre aquatique de la Plaine Saint-Denis, vélodrome de Saint-Quentin-en-Yvelines, pour un montant global de 30 M€ (hors 3,05 M€ déjà accordés par le FNDS pour le projet de Vaires-sur-Marne) ;
 
@@ -2035,14 +1972,12 @@ La création d’un institut de formation et d’accès au sport de haut niveau 
 - dans le massif alpin, l’effort de modernisation des refuges de montagne sera accompagné. Par ailleurs, s’agissant du financement des équipements sportifs outre-mer par le CNDS, il fait l’objet de contrats pluriannuels de développement ou de contrats de projet à hauteur de 16,41 M€ se répartissant entre la Nouvelle Calédonie (contrat 2006-2010 à hauteur de 12 M€), Wallis et Futuna (contrat 2007-2011 de 1,91 M€), Mayotte (contrat 2008-2014 de 4 M€) et Saint Pierre et Miquelon (contrat 2007-2013 de 0,58 M€). Ces financements accompagnent la préparation d’évènements sportifs appelés à se dérouler outre-mer tels que les 14èmes jeux du Pacifique en Nouvelle Calédonie en 2011. Enfin, il est prévu 14,9 M€ au titre du PEI Corse 2007-2013.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 OPÉRATEURS PLF 2011 -->
 
 #### ECOLES NATIONALES DES SPORTS
 
 Le réseau national des établissements comprend trois écoles : L’École Nationale de Voile et des Sports Nautiques (ENVSN), l’École nationale de ski et d’alpinisme (ENSA) et l’Institut Français du Cheval et de l’Équitation (IFCE). A partir du PLF 2011, l’IFCE est présenté à titre individuel dans le volet opérateurs du programme 154 de la mission « Agriculture, pêche, alimentation, forêt et affaires rurales ». Néanmoins, dans la mesure où l’IFCE gère une école située à Saumur dont les professeurs d’équitation sont les écuyers du Cadre noir, elle fait l’objet d’une présentation dans le volet opérateurs de ce programme. La catégorie d’opérateurs « Ecoles nationales des sports » agrège uniquement les budgets prévisionnels et les emplois relatifs à l’ENVSN et à l’ENSA. L’École Nationale de Voile et des Sports Nautiques (ENVSN) a pour mission la formation et le perfectionnement des professionnels et des autres acteurs du nautisme dans les domaines de l’animation, de l’entraînement, du développement sportif et de la gestion des structures nautiques. L’ENVSN contribue également à la mise en œuvre des politiques sportives des fédérations nautiques, au développement du nautisme en général et à la protection de ses usagers. Par son action, elle contribue au respect de l’espace naturel littoral dans une politique de développement durable. Pour ce faire, elle développe des recherches appliquées dans les domaines de la performance sportive et de l’ingénierie de formation ; elle anime et enrichit un centre de ressources techniques, scientifiques, pédagogiques et juridiques indispensables à la pratique sportive nautique. Ainsi, la mise en place du Parcours de l’Excellence Sportive de la Fédération Française de Voile pour l’olympiade 2009-2012 renforce les missions de l’école relatives à son « centre multi ressources » et au sport de haut niveau. Une convention de partenariat entre la FFV et l’ENVSN a été signée à l’automne 2009, elle assure l’école d’une activité dense puisque le plan d’eau des jeux olympiques de Londres (Weymouth) présente des similitudes avec celui de la presqu’ile de Quiberon. L’École nationale de ski et d’alpinisme (ENSA) œuvre principalement dans le champ de la formation et de la certification des professionnels de la montagne. A ce titre, l’école élabore les méthodes d’enseignement en matière de ski et de sports de montagne. Elle met en œuvre les actions de formation à destination des candidats aux différents diplômes d’État nécessaires pour enseigner ces disciplines sur le territoire national. Elle développe également une activité liée à l'expertise dans les domaines juridiques, scientifiques et documentaires sur l'ensemble des pratiques tant sportives que de haut niveau, en environnement spécifique montagnard. Elle assure le secrétariat général du conseil supérieur des sports de montagne. De plus, son évolution statutaire devrait être finalisée en 2010 avec la création de l’École Nationale des Sports de Montagne (ENSM) intégrant le site historique de l’ENSA localisé à Chamonix et le Centre National de Ski Nordique et de Moyenne Montagne (CNSNMM) de Prémanon. Les deux sites fonctionnent déjà en synergie depuis le 1er septembre 2009 suite à la fermeture du CREPS de Franche Comté. Ce rapprochement renforce la mission relative au sport de haut niveau assignée à l’école, le CNSNMM ayant largement participé à la réussite du ski nordique lors des Jeux olympiques de Vancouver en 2010. Le contrat de performance, signé le 22 avril 2009, a été actualisé en tenant compte de ce nouveau positionnement. Il comprend, ainsi, 10 objectifs prioritaires et 21 indicateurs de performance dont 6 concernent le sport de haut niveau. Dans le but d’accroitre l’autonomie de gestion des établissements, le transfert de leur masse salariale sera effectif en 2011 pour l’ENVSN et l’ENSM. L’Institut Français du Cheval et de l’Équitation (IFCE) a été créé par décret en date du 22 janvier 2010 ; il fusionne les Haras nationaux et l’École Nationale d’Équitation (ENE). Cet institut, sous double tutelle avec le ministère chargé de l’Agriculture se trouve rattaché au programme 154 de la mission « Agriculture, pêche, alimentation, forêt et affaires rurales ». Le ministère chargé des sports garde des indicateurs de performance relatifs à certaines missions de l’IFCE, tels que : l’indicateur 4.2 (Part des sportifs de haut niveau accueillis dans le réseau des établissements) et l’indicateur 6.2 (Part des formations assurées dans le réseau des établissements correspondant aux activités en environnement spécifique et aux secteurs en tension). A ce titre, la subvention pour charges de service public est maintenue afin de conduire les missions dévolues à cet établissement dans le champ du sport de haut niveau et de la formation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 219 Sport 71 -->
 
 Au-delà des moyens de fonctionnement globaux intégrant la masse salariale à hauteur de 17,097 M€, le ministère financera, sur le programme « Sport », en 2011, les trois écoles pour leur participation aux dispositifs suivants : relations internationales (0,05 M€  prévus sur l’action 1) ; filières de haut niveau (0,370 M€ prévus sur l’action 2) ; bourses de formation initiale conduisant aux qualifications sportives (0,326 M€ prévus sur l’action 4) et actions de formation et d’ingénierie pédagogique (0,381 M€ prévus sur l’action 4).
 
@@ -2095,7 +2030,6 @@ Au-delà des moyens de fonctionnement globaux intégrant la masse salariale à h
 L’exécution 2009 intègre les 3 écoles nationales (ENSA, ENVSN, IFCE) et le CNSN de Prémanon sur 4 mois (Septembre 2009 à décembre 2009). Quant aux données 2010, le prévisionnel ne concerne plus que l’ENSA (avec le CNSN en année pleine) et l’ENVSN.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2133,7 +2067,6 @@ Le décret du 25 novembre 2009 créant le Grand établissement dénommé « Inst
 - Mais aussi l’animation, sur des thématiques techniques dans lesquels l’établissement a développé un savoir faire particulier (recherche, formation des entraineurs,...) du réseau national du sport de haut niveau, qui réunit l’ensemble des établissements du ministère accueillant des sportifs, ainsi que les structures regroupées dans les parcours de l’excellence sportive des fédérations sportives.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 219 Sport 73 -->
 
 - En matière de formation, l’établissement a désormais la possibilité de délivrer des diplômes nationaux, relevant du ministre chargé des sports ou du ministre chargé de l’enseignement supérieur.
 
@@ -2161,7 +2094,6 @@ Le décret du 25 novembre 2009 créant le Grand établissement dénommé « Inst
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 OPÉRATEURS PLF 2011 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -2210,7 +2142,6 @@ Le décret du 25 novembre 2009 créant le Grand établissement dénommé « Inst
 La ventilation des crédits par destination s’appuie sur les règles définies dans la version actualisée du contrat de performance au titre de l’année 2010 et qui font état des clés de répartition suivantes : dépenses de personnel et de fonctionnement : 58% pour le sport de haut niveau, 27% pour la formation et 15% pour la logistique ; dépenses d’investissement : 70% pour le sport de haut niveau, 9,5% pour la formation et 20,5% pour la logistique. Le principe consiste à répartir les charges correspondant aux fonctions support dans les missions qu’elles soutiennent.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 219 Sport 75 -->
 
 <!-- tableau id=p075-t137 pages=75 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2248,7 +2179,6 @@ Pour 2011, il est prévu une subvention pour charges de service public pour le M
 Par ailleurs, dans le cadre de sa future installation à Nice, le Musée national du sport bénéficie dès 2011 d’un montant de 0,15 M€ en crédits de paiement d’investissement (0,5 M€ en AE) qui permettent de financer les études relatives à l’aménagement muséographique.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p076-t157 pages=76 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2309,7 +2239,6 @@ Le budget prévisionnel 2010 tient compte du budget primitif et de la décision 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 219 Sport 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2325,7 +2254,6 @@ Le budget prévisionnel 2010 tient compte du budget primitif et de la décision 
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. 4 ETP supplémentaires, rémunérés par l’opérateur, ont été alloués en 2010 pour le déménagement des collections du Parc des Princes. Ces ETP sont maintenus en 2011 compte tenu des travaux à réaliser sur les collections dans la perspective du déménagement à Nice en 2013.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2404,7 +2332,6 @@ Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeuness
 associative (Mission « Solidarité, insertion et égalité des chances »)
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 219 Sport 79 -->
 
 #### OBSERVATIONS
 
@@ -2429,7 +2356,6 @@ De plus, le constat peut être fait que, sur l’ensemble de la masse salariale 
 b) : la seconde clé de répartition adoptée est la suivante : 13 % du solde de la subvention pour charge de service public (après le déversement ci-dessus), représente des frais de formation. Cette part est donc déversée vers l’action 04.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 ANALYSE DES COÛTS PLF 2011 -->
 
 Puis, sur la fraction des 17 % de frais de logistique, est imputé un pourcentage de 13 %, sachant que ces frais de logistique concourent au fonctionnement des charges de formation. La  somme totale ainsi déversée sur l’action 04 « Promotion des métiers du sport » s’élève à 11,249 M€. Ce déversement interne, qui repose sur des éléments budgétaires bien définis, permet ainsi d’obtenir une lisibilité plus fidèle et représentative de la réalité du travail mené par les agents de l’INSEP, notamment quant à la formation, qui relève des missions prioritaire du secteur « Sport » du ministère. Déversement vers l’action 02 d’une partie de la subvention pour charge de service public des écoles nationales :
 
@@ -2456,7 +2382,6 @@ Aussi, pour mieux éclairer l’analyse des coûts, et afin de considérer l’�
 a) Au sein même du programme support 124 est opéré un premier déversement interne entre les actions 08 « gestion des politiques du sport » et 09 « gestion des politiques de la jeunesse et de la vie associative ». Les enquêtes-temps élaborées lors des précédents PLF ont en effet permis de mettre en avant la part du temps consacré par chaque agent à chacune des deux politiques publiques. Les clés de déversement élaborées sont reprises pour le présent PLF :
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 219 Sport 81 -->
 
 - Les enquêtes-temps ont permis d’établir que les personnels rattachés au programme 219 consacraient 6 % de leur temps de travail à des actions relevant du programme 163 « Jeunesse et vie associative » ;
 
@@ -2481,7 +2406,6 @@ Au sein de ce programme,  le poids des actions, après analyse des coûts, évol
 # PROGRAMME 163
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2011 Jeunesse et vie associative Programme n° 163 83 -->
 
 #### PROGRAMME 163
 
@@ -2502,7 +2426,6 @@ Au sein de ce programme,  le poids des actions, après analyse des coûts, évol
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Jeunesse et vie associative Programme n° 163 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2531,7 +2454,6 @@ La conférence nationale de la vie associative de décembre 2009 a rappelé que 
 L’action des associations dans des domaines tels que l’accès partagé à la culture, la lutte contre les discriminations ou l’exclusion des personnes handicapées contribue au renforcement du tissu social et est un appui précieux aux politiques publiques. Les associations sont également un lieu d’apprentissage et de formation à la démocratie participative, à l’innovation sociale, à l’engagement civique. Elles permettent à un grand nombre d’individus d’acquérir des compétences sociales, relationnelles et professionnelles qu’il convient de reconnaître et de valoriser dans le prolongement de la conférence de la vie associative et dans la perspective de l’Année européenne du volontariat et du bénévolat 2011. L’ancrage territorial revêt une importance particulière dans ce paysage associatif. Le soutien du ministère aux têtes de réseau et aux associations locales de jeunesse et d’éducation populaire sera poursuivi afin de conforter leur rôle structurant en matière de cohésion sociale et d’éducation non formelle, au moyen notamment des crédits en faveur des politiques éducatives locales et des subventions versées par l'intermédiaire du FONJEP. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 163 Jeunesse et vie associative 85 -->
 
 #### OBJECTIF 1 Favoriser l’engagement des jeunes en service civique
 
@@ -2560,7 +2482,6 @@ L’action des associations dans des domaines tels que l’accès partagé à la
 #### INDICATEUR 4.2 Part des expérimentations contrôlées dans l’ensemble des expérimentations
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2589,7 +2510,6 @@ L’action des associations dans des domaines tels que l’accès partagé à la
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 87 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -2618,7 +2538,6 @@ L’action des associations dans des domaines tels que l’accès partagé à la
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p088-t237 pages=88 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2639,7 +2558,6 @@ L’action des associations dans des domaines tels que l’accès partagé à la
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 89 -->
 
 #### DÉPENSES FISCALES7
 
@@ -2723,20 +2641,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 89 -->
 
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 [^8]: 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 91 -->
 
 <!-- tableau id=p091-t162 pages=91 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -2755,7 +2669,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2779,14 +2692,12 @@ Action n°02 (36,06%)
 Action n°04 (57,63%)
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 163 Jeunesse et vie associative 93 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
 Le programme Jeunesse et vie associative n’a pas vocation à prendre en compte l’ensemble des politiques publiques orientées vers la jeunesse ou destinées à l’accompagnement et au développement de la vie associative qui relèvent, pour beaucoup d’entre elles, d’autres ministères (éducation nationale, logement, culture, etc.). Le programme lui-même regroupe des activités susceptibles de concerner une large tranche d’âge de 3-30 ans, avec des objectifs à vocation transversale : soutenir la participation des jeunes à la vie citoyenne, contribuer à la qualité éducative de leurs activités pendant leurs loisirs et assurer leur information, leur protection physique et morale en accueils collectifs, leur mobilité internationale et leur engagement dans une société qui a besoin de leur dynamisme, de leur générosité et de leur imagination. Le soutien à la mise en œuvre du service civique relève à ce titre du programme qui intègre également la majeure partie de la contribution de l’État au Fonds d’expérimentations pour la jeunesse. Ce fonds, dont l’animation est assurée par la direction de la jeunesse, de l’éducation populaire et de la vie associative et dont la gestion est confiée à la Caisse des Dépôts et Consignations, est conçu pour soutenir des actions expérimentales innovantes et scientifiquement évaluées et constitue un outil privilégié d’intervention au service d’une politique transversale en faveur de la jeunesse. Le soutien plus sectoriel apporté aux démarches d’éducation populaire, c’est-à-dire d’éducation non formelle, vise quant à lui un public intergénérationnel désireux d’accéder, en dehors des circuits institutionnels, à diverses formes d’engagement citoyen et de loisirs généralement proposées par des associations. Ces démarches participent d’actions de démocratisation de l’accès aux services et au développement individuel et à ses dynamiques. Les acteurs associatifs, implantés sur tous les territoires (citadins et ruraux), sont dans cette perspective les partenaires privilégiés du ministère qui s’appuie sur eux pour mettre en œuvre sa politique, celle-ci étant souvent menée en partenariat avec les collectivités territoriales. En matière de vie associative, le ministre a compétence, au-delà du champ sectoriel des associations de jeunesse et d’éducation populaire, sur l’ensemble des dossiers transversaux visant à la connaissance, à la reconnaissance et au développement de la vie associative. La promotion du bénévolat et du volontariat a été traditionnellement associée à ce champ de compétence, les bénévoles et les volontaires exerçant leurs activités majoritairement au sein des associations et des organismes sans but lucratif. La mise en place du service civique, soutenu financièrement par l’État s’agissant des jeunes et susceptible d’être effectué dans des structures privées sans but lucratif ou dans des collectivités publiques, s’inscrit dans cette démarche. Les politiques de jeunesse et d’accompagnement des associations et de soutien à leur dynamisme ont ainsi une forte dimension interministérielle. Il en résulte une fonction importante d’animation de groupes de travail et de réflexion sur ces champs. Ils associent ordinairement les services déconcentrés chargés de la jeunesse et de la vie associative, acteurs de terrain essentiels pour la mise en œuvre des politiques de l’État dans ces deux champs, des structures associatives et de nombreux ministères (éducation, enseignement supérieur, culture, intérieur, affaires sociales, santé, environnement, sports, affaires étrangères, justice, tourisme). Ces départements ministériels participent, aux côtés des collectivités territoriales et des caisses d’allocations familiales, au financement et à la mise en œuvre de ces politiques. Le responsable du programme est le directeur de la jeunesse, de l’éducation populaire et de la vie associative. Il s’appuie sur l’administration centrale et les services déconcentrés (directions régionales de la jeunesse, des sports et de la cohésion sociale, directions départementales interministérielles de la cohésion sociale ou de la cohésion sociale et de la protection des populations) ainsi que sur l’Institut national de la jeunesse et de l’éducation populaire et sur l’Agence du Service Civique, organismes dont il assure la tutelle. Des personnels d’inspection et des personnels techniques et pédagogiques (conseillers d’éducation populaire et de jeunesse principalement) exercent dans ces services des missions de direction, d’encadrement, d’inspection, d’évaluation et de contrôle, de formation, de conseil, d’expertise, d’expérimentation d’observation et d’études. Les délégués à la vie associative désignés par les préfets animent, au niveau départemental, les politiques d’accompagnement et de développement de la vie associative. Pour la mise en œuvre de ces politiques, le directeur de la jeunesse, de l’éducation populaire et de la vie associative établit des partenariats avec les associations de jeunesse et d’éducation populaire, avec des coordinations et des têtes de réseau associatives ainsi qu’avec des fondations. Les services régionaux ou départementaux concluent également des partenariats avec les collectivités pour soutenir les actions et les politiques éducatives ou associatives locales. Le programme vise trois cibles essentielles :
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 - favoriser le maintien du lien social à travers la promotion de la vie associative, des démarches d’éducation populaire et de la qualité de l’animation et de l’encadrement associatif ;
 
@@ -2803,7 +2714,6 @@ ACTION n° 02 : Actions en faveur de la jeunesse et de l’éducation populaire
 ACTION n° 04 : Actions particulières en direction de la jeunesse
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 163 Jeunesse et vie associative 95 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -2840,7 +2750,6 @@ Dans le domaine de la jeunesse et de l’éducation populaire, c’est-à-dire d
 Le réseau information jeunesse a pour mission de mettre à la disposition des jeunes une information de qualité, objective, généraliste et fiable dans 1600 structures de proximité réparties sur l’ensemble du territoire. L’offre de ce réseau répond à une réelle attente d’information et d’accompagnement au projet exprimée par les jeunes. Le ministère subventionne les associations structurant le réseau : le centre d’information et de documentation jeunesse (CIDJ), tête de réseau nationale, ainsi que les centres régionaux d’information jeunesse (CRIJ), qui animent chacun un réseau régional financé par les collectivités territoriales constitué de bureaux et de points information jeunesse (BIJ-PIJ). Le CIDJ et les CRIJ agissent tous en partenariat étroit avec l’ensemble des collectivités territoriales, qui cofinancent leurs actions.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### Prise d’initiatives et participation des jeunes
 
@@ -2863,7 +2772,6 @@ Conformément aux orientations ministérielles et au décret du 26 janvier 2010 
 Les séjours de vacances et les accueils de loisirs constituent un enjeu et un outil essentiels dans le parcours vers l’autonomie des plus jeunes, en leur offrant souvent les premières expériences de vie en dehors du cadre familial tout en favorisant la mixité sociale. Ce secteur, qui recouvre des enjeux économiques et sociaux forts rassemble environ 1 100 000 enfants (encadrés par 110 000 animateurs) qui bénéficient chaque année d'un séjour avec hébergement d’une durée de plus de cinq nuits. Les accueils sans hébergement, centres de loisirs de proximité, concernent chaque année quelques 3 500 000 enfants et environ 310 000 animateurs. Il appartient à l’État de veiller à ce que les organisateurs assurent la sécurité physique et morale et la protection des mineurs accueillis collectivement hors du domicile parental à l’occasion des vacances scolaires, des congés professionnels et des loisirs. Le ministre chargé de la jeunesse a compétence pour élaborer la réglementation applicable en ce domaine et pour veiller à son respect.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 163 Jeunesse et vie associative 97 -->
 
 #### Soutien aux projets associatifs "jeunesse et éducation populaire"
 
@@ -2896,7 +2804,6 @@ Peuvent être également financées des études portant sur des diagnostics terr
 Le conseil de gestion est présidé par le ministre chargé de la jeunesse, la direction de la jeunesse, de l’éducation populaire et de la vie associative assurant son animation et la Caisse des dépôts et consignations sa gestion. L’État contribue à son financement en partenariat avec des acteurs privés qui en partagent les objectifs.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### Nouveaux outils d’action et de concertation
 
@@ -2907,7 +2814,6 @@ Dans ce cadre, il est apparu opportun et utile de créer dans quelques territoir
 De même, la création de plates-formes locales de coordination des acteurs de la lutte contre le décrochage devrait faciliter la concertation entre les acteurs afin d’agir dans la proximité et l’efficacité au profit des jeunes les plus en difficulté et de les réintégrer dans une démarche positive de formation et d’insertion.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 99 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2950,7 +2856,6 @@ Source des données : déclaration sur l'honneur de la structure d'accueil fourn
 Le développement de la vie associative repose sur la dynamisation du secteur ainsi que sur sa maîtrise des règles notamment de droit et de gestion qui lui sont applicables. L’action du ministère contribue à favoriser un accès simple et équitable des usagers, bénévoles ou associations à une information de qualité sur les règles juridiques encadrant le secteur associatif. Au plan local, cette mission est animée par les délégués départementaux à la vie associative et la mise en place de « centres de ressources » publics et privés, centres de ressources et d’information des bénévoles (CRIB), points d’appui et réseaux associatifs. L’information claire des usagers institutionnels (élus, syndicats, fédérations,….) permet la diffusion de renseignements de qualité qui sont ensuite relayés auprès des usagers associatifs (indicateur 2.1) et contribue à la structuration du secteur.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Contribuer à la structuration du secteur associatif passe également par la pérennisation d’actions rendues possibles par la compétence de permanents. C’est l’optique des subventions de nature particulière que constituent les subventions « postes » FONJEP ; elles représentent un soutien au projet associatif par une aide à l’emploi d’un montant équivalent à un tiers de SMIC. Dans la perspective d’une dynamisation du secteur, il est veillé à améliorer la répartition de ces subventions entre les associations, attribuées pour une durée renouvelable de 3 ans.
 
@@ -2998,7 +2903,6 @@ Le taux de rotation est le rapport entre le nombre de subventions allouées à d
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 101 -->
 
 Précisions méthodologiques
 
@@ -3045,7 +2949,6 @@ On entend par :
 - injonction : toute demande expresse et écrite, émise par le service déconcentré à un organisateur ; cette demande est assortie d’un délai de mise en conformité.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 - contrôles : toutes les visites et inspections réalisées, dans un département, au cours d’une même année civile, par tout fonctionnaire d’un même service déconcentré du ministère chargé de la jeunesse. Source des données : Informations communiquées par les directions départementales chargées de la jeunesse. OBJECTIF n° 4 : Améliorer la capacité des expérimentations à préfigurer des politiques de jeunesse innovantes
 
@@ -3088,7 +2991,6 @@ Précisions méthodologiques
 Les projets financés par le Fonds font l’objet d’une expérimentation, si possible contrôlée. Une expérimentation « contrôlée » repose sur l’observation d’un groupe test et d’un groupe témoin ne bénéficiant pas du dispositif, ces groupes étant construits en y affectant les personnes par tirage au sort. Cette démarche d’évaluation quantitative, pratiquée notamment dans les pays anglo-saxons depuis plusieurs décennies reste en effet largement à développer, tout particulièrement dans le domaine des politiques publiques. Elle doit s’appuyer sur des échantillons représentatifs (de quelques centaines à quelques milliers d’individus, voire davantage). Source des données : Fonds d’expérimentation jeunesse.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 103 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3104,7 +3006,6 @@ Les projets financés par le Fonds font l’objet d’une expérimentation, si p
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p104-t173 pages=104 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3140,7 +3041,6 @@ Les projets financés par le Fonds font l’objet d’une expérimentation, si p
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le financement de l’ensemble des dispositifs inscrits au programme « jeunesse et vie associative » correspond à un montant de crédits de paiement identique au montant des autorisations d’engagement. Le solde des engagements non couverts par des CP au 31/12/2011 (238 718 €) correspond à des opérations d’investissements dans les centres de vacances et de loisirs qui doivent être clôturées à terme.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 105 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3188,7 +3088,6 @@ L’enveloppe de 0,50 M€ en AE et CP doit permettre aux DDVA d’assurer un fo
 Les crédits prévus sont de 0,9 M€ en AE et en CP. 10 conventions pluriannuelles à 70 000 € en moyenne et 10 conventions annuelles à 20 000 € en moyenne sont prévues. Ces subventions allouées aux fédérations nationales et régionales sont réparties en fonction des priorités du ministre chargé de la vie associative : développement du bénévolat et de l'engagement citoyen.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ##### Centres de ressources et d’information des bénévoles (CRIB)
 
@@ -3227,7 +3126,6 @@ Le Conseil du développement de la vie associative est un outil de gestion de fo
 0,49 M€ en AE et CP sont consacrés à diverses dépenses liées aux activités de l’administration centrale : communication, abonnement, remboursement des frais de déplacements des représentants associatifs aux instances consultatives nationales (CNEPJ et CNJ), organisation de colloques et séminaires, et diverses études liées aux dispositifs de jeunesse et d’éducation populaire.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 107 -->
 
 #### Sous-action « Échanges internationaux des jeunes » : 0,12 M€ en AE et CP
 
@@ -3266,7 +3164,6 @@ Les crédits alloués à l’INJEP permettent de financer la rémunération des 
 Le ministère délivre des bourses individuelles pour les stagiaires préparant le BAFA ou le BAFD, diplômes non professionnels d’encadrement des centres de vacances et de loisirs. Le montant de cette aide modulable est fixé à 305 € maximum par stagiaire BAFA et à 500 € maximum par stagiaire BAFD pour l’ensemble de la formation. Les candidats éligibles à une bourse sont en priorité : les lycéens et étudiants boursiers, les candidats dont les parents ne sont pas imposables, les demandeurs d’emplois non indemnisés, les bénéficiaires du RSA socle. Le taux moyen des bourses constaté est de 180 € pour le BAFA et de 320 € pour le BAFD. 0,7 M€ en AE et CP sont prévus afin de financer ce dispositif qui bénéficiera en priorité aux publics les plus en difficulté. Parcours Animation Sport (PAS)
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le programme dit « parcours animation sport » (PAS) permet à des jeunes issus notamment des zones urbaines sensibles (ZUS) d’acquérir une formation pour accéder à un emploi d’animateur ou d’éducateur dans le champ du sport et de l’animation, tout en bénéficiant d’un contrat aidé prévu par le plan de cohésion sociale. Le parcours de formation est susceptible de durer de 18 à 24 mois pour les jeunes nécessitant des actions de pré-qualification. 1 M€ en AE et CP sont prévus en 2011 pour assurer le financement du volet "animation" de ces parcours de formation.
 
@@ -3293,7 +3190,6 @@ Le ministère accorde une subvention de 2,64 M€ au centre d’information et d
 Le ministère assure la promotion des actions en faveur de l’éducation populaire à travers son soutien à la structuration des actions associatives par des emplois pérennes dans le secteur associatif au travers de subventions assises sur un emploi versées par l’intermédiaire du FONJEP. Conformément aux dispositions de la loi n°2006-586 du 23 mai 2006 relative au volontariat associatif et à l’engagement éducatif, le ministère utilise en effet le FONJEP comme un intermédiaire ; il lui verse ainsi 24 ,97 M€ auxquels s'ajoute le reliquat des années précédentes. Ces crédits correspondent, pour une part faible, à une participation au fonctionnement du FONJEP, et pour l’essentiel aux crédits confiés à l’organisme pour gérer et verser des subventions (plus de 3 500) dites « postes FONJEP » au profit d’environ 2 500 associations bénéficiaires de l’agrément jeunesse et éducation populaire. La plupart des subventions attribuées le sont au plan déconcentré (plus de 84%) et elles bénéficient à près de 2 850 implantations. Soutien national aux associations agréées jeunesse et éducation populaire
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 109 -->
 
 Le ministère apporte également une aide au secteur associatif à travers les subventions qu’il alloue aux associations agréées de jeunesse et d’éducation populaire pour un montant global de 9,5 M€. Les associations nationales agréées, qui ont à l’égard de leurs réseaux des fonctions d’information, d’ingénierie de formation, de coordination et d’impulsion et sont à ce titre des acteurs fondamentaux et structurants du domaine. Les associations de jeunesse et d’éducation populaire ont vocation à intervenir en direction de la jeunesse et/ou à développer des actions intergénérationnelles dans des domaines qui concernent notamment les loisirs de proximité (ex : scoutisme, chantiers de jeunes, maisons des jeunes et de la culture), le développement de la citoyenneté, les actions de prévention et celles en direction de publics spécifiques (ex : handicapés), l’engagement au service de l’intérêt général (solidarité nationale ou internationale) et la formation des animateurs. Les subventions sont allouées soit sur projet annuel donnant lieu à convention dès 23 000 euros annuels, soit dans le cadre de conventions pluriannuelles.
 
@@ -3325,7 +3221,6 @@ Les crédits destinés à la rénovation des centres d’accueils avec ou sans h
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3368,7 +3263,6 @@ Les autres dépenses pour un total de 7,85 M€ comprises dans le budget attribu
 - les frais de gestion de l’ASP pour 1,7M€.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 111 -->
 
 <!-- tableau id=p111-t154 pages=111 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3396,7 +3290,6 @@ L’entreprise TOTAL s’est ainsi engagée à apporter au fonds d’expériment
 L’UIMM s’est quant à elle engagée à apporter au fonds d’expérimentations pour la jeunesse une contribution nette globale de trois millions d’euros sur la période 2009-2010 (2 M€ en 2009 et 1 M€ en 2010), en soutien d’actions relatives à l’orientation professionnelle des jeunes et la découverte des métiers de l’industrie, à l’accompagnement renforcé des contrats de professionnalisation et d’apprentissage, notamment en matière de mobilité et de logement, à la prévention des ruptures anticipées de ces contrats et à l’accompagnement des jeunes, à la sortie, vers l’emploi industriel.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p112-t141 pages=112 -->
 - **Titre** : FONDS D'EXPERIMENTATIONS POUR LA JEUNESSE Emploi prévisionnel des crédits (y compris ceux des partenaires privés)
@@ -3446,7 +3339,6 @@ Comme précisé supra dans la partie consacrée aux subventions pour charges de 
 En fonction de l’entrée en service civique des jeunes courant 2011 et de la durée moyenne de leurs contrats observée dans le précédent dispositif de service civil volontaire (soit 7 à 8 mois) le coût des charges sociales remboursées à l’ACOSS a été estimé à 22,142 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 113 -->
 
 ## OPÉRATEURS
 
@@ -3480,7 +3372,6 @@ En fonction de l’entrée en service civique des jeunes courant 2011 et de la d
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2011 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3513,7 +3404,6 @@ Les crédits alloués par l’État à l’établissement se monteront en 2011 �
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 115 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -3570,7 +3460,6 @@ En 2010, un budget prévisionnel de 27, 676 M€ lui a été attribué se décom
 - 0,803 M€ de crédit de fonctionnement ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2011 -->
 
 - 25,628 M€ de crédits d’intervention pour 10 000 engagés sur 6 mois se décomposant en 24,128 M€ dans le cadre d’une convention passée avec l’ASP gestionnaire des allocations service civique et 1,5 M€ destinés à la formation citoyenne des jeunes engagés ;
 
@@ -3636,7 +3525,6 @@ En 2011, une allocation de 75,258 M€ est prévue afin d’assurer :
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 117 -->
 
 Crédits prévus en LFI 2010 en crédits d'intervention (transfert aux autres collectivités) basculés en subventions pour charges de service public en cours d’année après la création du GIP.
 
@@ -3652,7 +3540,6 @@ Crédits prévus en LFI 2010 en crédits d'intervention (transfert aux autres co
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. L’Agence du Service Civique bénéficie également de 4 ETP mis à disposition par l’ACSé (Agence nationale pour la cohésion sociale et l’égalité des chances – 2 ETP) et par le programme 124 (2 ETP).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3715,7 +3602,6 @@ Actions particulières en direction de la jeunesse
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 119 -->
 
 <!-- tableau id=p119-t126 pages=119 -->
 |  |  |
@@ -3747,7 +3633,6 @@ La construction de ce déversement repose sur l’élaboration de clefs de répa
 Ceci a donc entraîné une modification des clés de répartition, celle qui était jusqu’alors spécifique au programme 210 étant devenue en partie caduque. a/ Au sein même du programme support 124 est opéré un premier déversement interne entre les actions 08 « gestion des politiques du sport » et 09 « gestion des politiques de la jeunesse et de la vie associative ». Les enquête-temps élaborées lors des précédents PLF ont en effet permis de mettre en avant la part du temps consacré par chaque agent à chacune des deux politiques publiques. Les clés de déversement élaborées sont reprises pour le présent PLF.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLF 2011 -->
 
 b/ Par ailleurs, l’action 06 du programme 124 est majorée des crédits provenant du programme 309 « Entretien des bâtiments de l’état » et du nouveau programme 333 « Moyens mutualisés des administrations déconcentrées ». Ceci introduit une modification par rapports aux précédents PLF, dans la mesure où ce déversement (qui ne concernait alors que le programme 309) se faisait alors directement sur les programmes de la mission « Sport, jeunesse et vie associative ». c/ En externe, le déversement des crédits entre le programme 124 et le programme 163 s’opère, de façon générale, à partir de l’évaluation de la part des ETPT rattachée au programme 163 par rapport au total des ETPT gérés sous ce programme-support. d/ Enfin, la ventilation des crédits au sein de chacune des actions du programme 163 obéit ensuite à des clés de répartition établies à partir d’enquêtes-temps spécifiques à la mission « sport, jeunesse et vie associative » et réalisées pour les précédents PAP. B/ Modalités de déversement :
 
@@ -3772,7 +3657,6 @@ Ainsi, les crédits de l’action 09 « Gestion des politiques de la jeunesse et
 - l’action 03 augmente de 22,6 %. Le programme 163, dans son ensemble, augmente de 34,3 % par rapport à son montant initial. Par la méthode du déversement, il récupère ainsi 72,9 M€ de crédits correspondant aux rémunérations des personnels et aux divers moyens de fonctionnement (logistique, loyers, équipement,…).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 121 -->
 
 ##### B/ Évolution du PLF 2011 par rapport à la LFI 2010 retraitée – après déversements :
 

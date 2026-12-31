@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -101,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Contrôle de la circulation et du stationnement routiers
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -153,7 +150,6 @@ Le programme 751 « Structures et dispositifs de sécurité routière »particip
 Les radars automatiques luttent contre la vitesse excessive ou inadaptée, premier vecteur de mortalité. Au 31 décembre 2018, le parc des radars est composé de 4 428 équipements de terrain, soit une baisse exceptionnelle de 18 équipements, consécutive à l’épisode de vandalisme sans précédent. Cette baisse tend néanmoins à masquer les actions de modernisation du parc des radars qui se sont poursuivies en 2018.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 9 -->
 
 L’ANTAI gère le traitement des avis de contraventions, en particulier du contrôle automatisé. Le nombre d’infractions, relevé par les radars automatiques, est passé de 26 millions en 2017 à 23,8 millions en 2018, soit une baisse de 8,8 %. Les avis de contravention émis ont baissé de 17,4 % par rapport à 2017 (14,1 millions en 2018). Ce recul s’explique par un taux de disponibilité des radars en baisse en 2018 (88,87 % contre 93,08 % en 2017)liée notamment à la forte progression des dégradations sur les radars pendant l’été et en fin d’année 2018.
 
@@ -170,7 +166,6 @@ Les recettes engendrées contribuent à l’amélioration de la prévention à t
 Enfin le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 S’agissant des indicateurs du programme, sauf exception mentionnée et expliquée dans les commentaires, les cibles 2020 ont été fixées en début de triennal.
 
@@ -185,7 +180,6 @@ Les actions menées en 2018 seront prolongées en 2019, notamment par la mise en
 Ces trois axes renvoient à 18 mesures fortes dont la baisse de la vitesse maximale sur les routes à double sens sans séparateur central, une plus grande sévérité pour les conduites addictives et l’usage des téléphones mobiles en conduisant, et une protection accrue des piétons.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 Contrôle de la circulation et du stationnement routiers ÉQUILIBRE DU COMPTE ET RECETTES Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -214,7 +208,6 @@ Ces trois axes renvoient à 18 mesures fortes dont la baisse de la vitesse maxim
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -236,7 +229,6 @@ La section « Contrôle automatisé » retrace la part affectée au CAS du produ
 La hausse du produit constaté en section « Amendes forfaitaires majorées ou hors radars » s’explique notamment par une sous-estimation du produit des amendes forfaitaires de la police de la circulation et amendes forfaitaires majorées, à l’occasion de la mise en œuvre du forfait post-stationnement en 2018 et de la modification du périmètre du CAS qui en a résulté.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -268,7 +260,6 @@ La hausse du produit constaté en section « Amendes forfaitaires majorées ou h
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -291,7 +282,6 @@ La hausse du produit constaté en section « Amendes forfaitaires majorées ou h
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -315,7 +305,6 @@ La hausse du produit constaté en section « Amendes forfaitaires majorées ou h
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 751 -->
 
 # Structures et dispositifs de sécurité routière
 
@@ -331,7 +320,6 @@ La hausse du produit constaté en section « Amendes forfaitaires majorées ou h
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -356,7 +344,6 @@ Selon les premières estimations pour 2018 de l’Observatoire national intermin
 La DSR soutient également un projet d’importance qui favorise les synergies entre les chercheurs et les constructeurs automobiles sur la thématique de la sécurité des occupants de véhicules autonomes et des autres usagers de la route dans le cadre de la mise en circulation des véhicules autonomes selon les différents niveaux d’autonomie.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Structures et dispositifs de sécurité routière Programme n° 751 19 -->
 
 Plusieurs actions de recherche sont en outre conduites en partenariat avec le centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA) telles que l’étude des accidents mortels de piétons ou celle fondée sur l’accidentologie des deux-roues motorisés.
 
@@ -384,7 +371,6 @@ Il s’agit de lettres éditées et expédiées par l’Imprimerie nationale dan
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -434,7 +420,6 @@ Les résultats relatifs a l’année 2018 ne seront disponibles que courant 2019
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 21 -->
 
 Commentaires techniques
 
@@ -479,7 +464,6 @@ En 2017, la vitesse moyenne pratiquée sur notamment les routes à 2 ou 3 voies 
 Les mesures de vitesses et leur analyse pour 2018 mais aussi pour 2019 pourraient apporter un éclairage supplémentaire à l’évaluation de la mesure portant à 80 km/h la vitesse maximale autorisée sur les routes bidirectionnelles depuis le 1er juillet 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### Indicateur 1.2 « Taux de transformation des mesures d’infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention »
 
@@ -525,7 +509,6 @@ Les lettres de retrait figurent sous la référence « lettre 48 ». Elles sont 
 Les lettres de restitution portent la référence « lettre 46 » et informent les conducteurs de la reconstitution du capital maximum de 12 points de leur permis de conduire à l’issue d’un délai de 2 ou 3 ans sans infraction nouvelle, ce délai variant selon la nature des infractions déjà enregistrées dans leur dossier. Depuis 2013, les valeurs « Lettres 46 » portent à la fois sur les lettres 46 et 46D. Les lettres 46D sont envoyées aux auteurs d’une infraction n’ayant entraîné le retrait que d’un point. Celui-ci leur est rendu lorsqu’aucune nouvelle infraction n’a été constatée durant les 6 mois suivant la date à laquelle cette infraction a entraîné un retrait de points.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -538,7 +521,6 @@ Entre 2016 et 2018, le nombre de lettres de restitution de points continue d’a
 La ventilation en deux sous-indicateurs vise à permettre des corrélations entre les retraits et les restitutions de points, autrement dit entre le volet « sanction » et le volet « prévention » de la politique de sécurité routière, même si l’évolution du sous-indicateur relatif au nombre de lettres de retrait de points est la plus importante à suivre. L’enjeu est que le nombre de lettres de retrait de points et corrélativement (avec un décalage dans le temps) le nombre de lettres de restitution de points baissent sous l’effet d’une amélioration du comportement des titulaires du permis de conduire sur les routes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -585,7 +567,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 25 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -624,7 +605,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -650,7 +630,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 (*) y.c. FDC et ADP
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 27 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -681,7 +660,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -730,7 +708,6 @@ Le montant des crédits ouverts pour 2018 était de 313,24 M€ en AE et 307,83 
 - 38,24 M€ de CP annulés par la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 29 -->
 
 <!-- tableau id=p029-t165 pages=29 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -750,7 +727,6 @@ Le montant des crédits ouverts pour 2018 était de 313,24 M€ en AE et 307,83 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p030-t161 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -786,7 +762,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -795,7 +770,6 @@ Les engagements non couverts par des paiements fin 2018 (140,59 M€) sont essen
 En effet, les travaux de déploiement et de maintenance des radars s’effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d’année 2018 afin d’assurer une couverture des premiers mois de l’année 2019 de manière à éviter toute rupture d’activité.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -843,7 +817,6 @@ Au 31 décembre 2018, 4 428 appareils étaient déployés :
 - 262 radars autonomes (chantiers), soit 18 équipements en moins par rapport à 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 33 -->
 
 <!-- tableau id=p033-t128 pages=33 -->
 - **Titre** : La composition du parc de radars est détaillée ci-dessous :
@@ -885,7 +858,6 @@ Sont également financées au titre de la maintenance des radars pédagogiques l
 Le montant total de la dépense (tous titres confondus) est de 53,90 M€ en AE et de 51,91 M€ en CP : 53,90 M€ en AE et 50,58 M€ en CP ont été exécutés en fonctionnement et 1,33 M€ en CP en investissement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p034-t143 pages=34 -->
 - **Titre** : Il se décline de la façon suivante :
@@ -942,7 +914,6 @@ Le poste « pilotage du déploiement et du maintien en condition opérationnelle
 - l’assistance à maîtrise d’ouvrage confiée à des prestataires chargés de coordonner les différents acteurs des marchés, d’assurer le suivi financier ainsi que celui des stocks des pièces de rechange.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 35 -->
 
 Ces dépenses correspondent aux dépenses transverses relatives à la fois au déploiement et à la maintenance des dispositifs de contrôle. Il s’agit en particulier :
 
@@ -991,7 +962,6 @@ Après correction des erreurs d’imputation comptable et en tenant  compte de l
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Déploiement des nouveaux dispositifs de contrôle : 17,79 M€ en AE et 13,37 M€ en CP
 
@@ -1037,7 +1007,6 @@ Ce poste de dépenses porte la subvention pour charges de service public versée
 Ces crédits permettent de financer le fonctionnement courant du CNT, ainsi que l’exploitation informatique, l’éditique et l’affranchissement des différents documents issus de la chaîne du contrôle automatisé. Ils permettent également de financer les dépenses liées au traitement des courriers adressés au CNT.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 37 -->
 
 <!-- tableau id=p037-t151 pages=37 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -1082,7 +1051,6 @@ Après correction des erreurs d’imputation comptable et en tenant prise en com
 Le budget consacré au financement de ce poste de dépenses a permis la réalisation d’études confiées au centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA). Ces études portent sur des sujets relatifs aux deux roues-motorisés ainsi que sur l’assistance à la mise en œuvre des mesures prises dans le cadre du dernier CISR et au développement du nouveau « système d’information accidents ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Communication : 10,91 M€ en AE et 10,54 M€ en CP
 
@@ -1141,7 +1109,6 @@ Les montants ci-dessus ne tiennent pas compte de l’impact des retraits d’AE 
 Après correction, le montant des dépenses exécutées sur l'action 04 est de 28,25 M€ en AE et 28,06 M€ en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 39 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1193,7 +1160,6 @@ Au titre des dépenses informatiques, ont été financés en 2018 :
 - la mise en œuvre des évolutions législatives et réglementaires du système d’information et la poursuite de la refonte des procédures de délivrance des titres avec leur dématérialisation dans le cadre du plan préfecture nouvelle génération (PPNG), pour un montant de 3,99 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 753 -->
 
 # Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
@@ -1210,7 +1176,6 @@ Au titre des dépenses informatiques, ont été financés en 2018 :
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1235,7 +1200,6 @@ Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnemen
 En 2018, l’agence a également adapté sa chaîne de production aux nouveaux dispositifs de forfaitisation des délits (conduite sans permis et conduite sans assurance), conformément à la loi du 18 novembre 2016 de modernisation de la justice du XXIe siècle et aux priorités gouvernementales. Les premiers envois d’amendes forfaitaires délictuelles sont intervenus en novembre 2018.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du RAPPORT ANNUEL DE PERFORMANCES stationnement routiers Programme n° 753 43 -->
 
 Le programme compte une unique action destinée à porter la subvention pour charges de service public versée à l’ANTAI au titre de sa mission de déploiement et de gestion du PVé pour le compte de l’État et des collectivités territoriales.
 
@@ -1248,7 +1212,6 @@ Le délégué à la sécurité routière, responsable de programme, s’appuie s
 ### INDICATEUR 1.1 Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1289,7 +1252,6 @@ Le ratio ACO/MIF 2018 (98,1 %) est à un niveau supérieur à la cible de 96 %. 
 En effet, depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVé en lieu et place des anciens PDA et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2018, 39 783 terminaux NEO étaient opérationnels.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1324,7 +1286,6 @@ En effet, depuis fin 2017, les outils de verbalisation ont été remplacés prog
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1351,7 +1312,6 @@ En effet, depuis fin 2017, les outils de verbalisation ont été remplacés prog
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1371,7 +1331,6 @@ En effet, depuis fin 2017, les outils de verbalisation ont été remplacés prog
 (*) y.c. FDC et ADP
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1415,7 +1374,6 @@ La dotation prévue dans le projet de loi de finances pour 2018 (26,2 M€) n’
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 49 -->
 
 <!-- tableau id=p049-t161 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1451,14 +1409,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La dépense correspond au versement d’une subvention pour charges de service public à l’Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s’exécute en AE = CP. Le programme ne présente donc pas de restes à payer en fin d’année.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 51 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1498,7 +1454,6 @@ Le détail de ces dépenses est présenté dans la partie « Opérateurs » du p
 1 M€ ont été consommés en dotation en fonds propres afin de financer les investissements, conformément à la prévision initiale.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -1530,7 +1485,6 @@ En 2018, l’ANTAI a bénéficié du versement d’une dotation de 26,2 M€ (25
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 53 -->
 
 <!-- tableau id=p053-t138 pages=53 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1557,7 +1511,6 @@ Au 31 décembre 2018, l’effectif de l’ANTAI s’établissait à 40 ETP pour 
 Les recrutements autorisés (+6 ETP en LFI 2018) ont été réalisés. Le décalage entre le plafond d’emplois autorisé (41 ETPT) et son exécution (34,2 ETPT) s’explique par des vacances de poste infra annuelles.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1591,7 +1544,6 @@ Les dépenses exécutées intègrent par ailleurs l’effet année pleine des d�
 En 2017, l’ANTAI a rénové son site web pour faciliter la navigation par smartphone et développer l’utilisation de ses services en ligne notamment pour la contestation. En 2018, la contestation en ligne a ainsi représenté 46,9 % de la contestation pour le contrôle automatisé, soit une hausse de 7,1 points par rapport à 2017.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 55 -->
 
 Pilotage stratégique de l’opérateur
 
@@ -1636,7 +1588,6 @@ Enfin, les travaux engagés en 2017 dans l’élaboration d’un nouveau schéma
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1681,7 +1632,6 @@ Les dépenses du compte financier 2018, qui s’élèvent à un total de 107,6 M
 - Les dépenses liées à la gestion du centre national de traitement de Rennes (5 M€ en CP) comprennent l’ensemble des dépenses d’entretien, de sécurité et d’immobilier liées aux deux bâtiments de Rennes : le centre national de traitement et le centre de secours.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 57 -->
 
 - Les dépenses du marché relatif au centre d’appels (5,2 M€) ont permis de traiter quant à elles près d’1,4 million d’appels.
 
@@ -1733,7 +1683,6 @@ Il s’agit du premier poste de dépenses de l’agence (85 %) correspondant pou
 En légère progression par rapport à l’exécution 2017, elles concernent principalement des dépenses d’évolutions et de développements informatiques. Ces dépenses intègrent les différents paliers d’évolution ou demandes de travaux réalisés sur les principaux marchés (lot 1 « Informatique » et lot 2 « Editique »).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2018 -->
 
 ### Les dépenses de personnel (3,1 M€ en CP)
 
@@ -1781,7 +1730,6 @@ S’agissant des recettes 2018, celles-ci se décomposent comme suit :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 59 -->
 
 <!-- tableau id=p059-t149 pages=59 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1807,7 +1755,6 @@ Au 31 décembre 2018, la consommation du plafond d’emplois de l’ANTAI s’é
 Les 11 nouveaux recrutements autorisés (+ 6 ETP sous plafond d’emplois et + 5 ETP hors plafond d’emplois) ont été réalisés.
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME 754 -->
 
 # Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
@@ -1822,7 +1769,6 @@ Les 11 nouveaux recrutements autorisés (+ 6 ETP sous plafond d’emplois et + 5
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1831,7 +1777,6 @@ Bruno DELSOL Directeur général des collectivités locales Responsable du progr
 Le programme 754 « Contribution à l'équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières » concerne le reversement d’une fraction des recettes encaissées par l’État au titre des amendes de police relatives à la circulation routière à certaines collectivités territoriales. Le produit des amendes de police, qui faisait l’objet d’un prélèvement sur les recettes de l’État, est, depuis 2011, affecté au compte d’affectation spéciale (CAS) « Contrôle de la circulation et du stationnement routiers ». L’ancien CAS « Contrôle et sanction automatisés des infractions au code de la route » a en effet été élargi afin qu’y soit intégrée la plus grande partie du produit des amendes de la police de la circulation. La création d’un CAS permet de disposer d’une architecture plus simple et plus lisible facilitant l’information du Parlement, en particulier sur les actions mises en œuvre en matière de renforcement de la sécurité routière. La création de ce programme stabilise les modalités de répartition des ressources entre l’Etat et les collectivités territoriales et permet un partage équitable des recettes engendrées par la généralisation du procès verbal électronique depuis 2011. Le comité des finances locales procède à la répartition du produit des amendes entre les collectivités territoriales. Les modalités de répartition permettent d’assurer une redistribution équitable de ces recettes et leur mutualisation entre collectivités de niveaux différents et aux ressources inégales, notamment pour réaliser des projets de plus grande ampleur en matière de circulation routière. La liste des opérations susceptibles d’être financées par le produit des amendes de la circulation a été définie afin de laisser aux communes, aux EPCI et aux départements une plus grande latitude dans le choix des opérations à financer en matière de circulation routière et de transports en commun. Les collectivités territoriales sont en effet les mieux à même d’identifier les besoins prioritaires au plan local. La sécurité routière est ainsi améliorée grâce aux projets locaux en matière d’infrastructures routières et de modes de transport qui sont financés par un grand nombre de collectivités territoriales.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 l'amélioration des transports en commun, de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 63 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1866,7 +1811,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1893,7 +1837,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 l'amélioration des transports en commun, de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 65 -->
 
 <!-- tableau id=p065-t237 pages=65 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1910,7 +1853,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 (*) y.c. FDC et ADP
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1931,7 +1873,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1974,7 +1915,6 @@ La particularité du programme 754 réside dans le fait que le produit des amend
 Les crédits non utilisés en 2018 s’élèvent à 430 602 705 € en AE et 430 899 483 € en CP. Ces crédits ont été demandés en report sur 2019 afin d’être versés aux communes et groupements de communes pour la répartition du produit des amendes de police de mars 2019.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p068-t161 pages=68 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2010,14 +1950,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 69 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Au 31 décembre 2018, il reste 96 778 € en CP à payer. Ces CP n’ont pas été consommés par la préfecture de la Guadeloupe au titre des amendes radars 2018. Les AE ayant été engagées tardivement au mois de décembre, les DRFIP n’ont pas pu traiter intégralement les CP au 31 décembre 2018.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2049,7 +1987,6 @@ Au total, 516,56 M€ en AE et en CP ont été ouverts sur cette ligne en 2018. 
 Les dépenses 2018 du programme 754 s’élèvent à 689 972 281 € en AE et 689 875 503 € en CP (source CHORUS au 31/12/2018). La consommation réelle s’élève cependant à 691 052 779 € en AE et à 690 956 001 € en CP soit 1 575 157 € au titre de la répartition 2016 en AE/CP, 626 113 370 € en AE et en CP au titre de la répartition 2017, et 63 364 252 € en AE et 63 267 474 € en CP au titre de la répartition 2018. La différence entre Chorus et la consommation réelle des crédits atteint la somme de 1 080 498 € en AE et CP correspondant à un rétablissement de crédits opéré par la préfecture des Bouches-du-Rhône suite à une rectification de la répartition 2016 pour la métropole d’Aix-Marseille-Provence. Ces crédits revenant à des communes de moins de 10 000 habitants des départements des Bouches-du-Rhône et du Var seront répartis par les conseils départementaux en 2019. L’écart de 661 518 €, entre 689 213 985 € et 689 875 503 €, provient d’une sur-consommation de CP en 2018 pour 758 296 € (718 753 € au titre des amendes radars 2017 pour la Seine-et-Marne et 39 543 € au titre des amendes 2016 des communes de moins de 10 000 habitants de la Guadeloupe) et d’une sous-consommation de CP en 2018 pour 96 778 € correspondant à la répartition 2018 des amendes radars de la Guadeloupe,
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 71 -->
 
 Les sommes affectées au programme 754 sont attribuées, aux communes et aux groupements de communes selon le nombre d’amendes dressées sur le territoire de chaque collectivité concernée au cours de l’exercice n-2, aux départements et métropoles en fonction de la longueur de leur voirie départementale, à la Région Île-de-France et au Syndicat des transports d’Île-de-France. Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en conseil d’État fixe les modalités de répartition des recettes des amendes et la destination des crédits. Ainsi, selon l'article R. 2334-12 de ce même code, les sommes allouées aux communes et à leurs groupements au titre des amendes de police (programme 754) doivent être utilisées au financement des opérations suivantes :
 
@@ -2062,7 +1999,6 @@ Selon les dispositions de l’article 1er du décret 2009-115 du 30 janvier 2009
 a) Aménagements et équipements améliorant la sécurité des usagers et l'accès aux réseaux de transport en commun, y compris la création, l'amélioration ou l'aménagement de points d'arrêt pour les usagers b) Aménagements de sécurisation des infrastructures et de leurs équipements, aménagement de carrefours, différenciation du trafic; c) Équipements assurant l'information des usagers et la gestion du trafic.
 
 <!-- p. 73 -->
-<!-- entete-page: PROGRAMME 755 -->
 
 # Désendettement de l'État
 
@@ -2077,7 +2013,6 @@ a) Aménagements et équipements améliorant la sécurité des usagers et l'acc�
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Désendettement de l'État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2090,7 +2025,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 En 2018, le montant reversé au budget général s’est élevé à 486,57 M€, soit un montant identique à la LFI.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 75 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2123,7 +2057,6 @@ En 2018, le montant reversé au budget général s’est élevé à 486,57 M€,
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Désendettement de l'État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2150,7 +2083,6 @@ En 2018, le montant reversé au budget général s’est élevé à 486,57 M€,
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 77 -->
 
 <!-- tableau id=p077-t237 pages=77 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2168,7 +2100,6 @@ En 2018, le montant reversé au budget général s’est élevé à 486,57 M€,
 (*) y.c. FDC et ADP
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2199,7 +2130,6 @@ En 2018, le montant reversé au budget général s’est élevé à 486,57 M€,
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Désendettement de l'État Programme n° 755 79 -->
 
 <!-- tableau id=p079-t161 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2235,7 +2165,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 

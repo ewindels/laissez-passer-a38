@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Services nationaux de transport conventionnés de voyageurs PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -124,7 +122,6 @@ Le compte d’affectation spéciale a été créé par la loi de finances pour 2
 Ces modalités de règlement fractionné expliquent que seuls 175 M€ aient été versés en 2011. Les 35 M€ restants ont été reportés sur le compte en 2012 pour couvrir le paiement du solde de la facture.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -155,7 +152,6 @@ Ces modalités de règlement fractionné expliquent que seuls 175 M€ aient ét
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 Services nationaux de transport conventionnés de voyageurs PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -171,7 +167,6 @@ Ces modalités de règlement fractionné expliquent que seuls 175 M€ aient ét
 Cet écart de recettes par rapport à la prévision correspond pour l’essentiel aux intérêts de retard imposés par la Direction des grandes entreprises (Direction générale des finances publiques) à la SNCF en raison du règlement tardif de la contribution de solidarité territoriale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -191,7 +186,6 @@ Cet écart de recettes par rapport à la prévision correspond pour l’essentie
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 Services nationaux de transport conventionnés de voyageurs PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -205,7 +199,6 @@ Cet écart de recettes par rapport à la prévision correspond pour l’essentie
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -223,7 +216,6 @@ Cet écart de recettes par rapport à la prévision correspond pour l’essentie
 # PROGRAMME 785
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 15 -->
 
 ### PROGRAMME 785
 
@@ -238,7 +230,6 @@ CONTRIBUTION À L’EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONN
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -283,7 +274,6 @@ Les trains de nuit ont par ailleurs fait l’objet d’actions spécifiques afin
 - de veiller à une meilleure prise en charge des passagers en cas de perturbation du trafic.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Contribution à l’exploitation des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 785 17 -->
 
 Le comité de suivi de la convention qui a été installé en mai 2011 constitue une instance de consultation pour diagnostiquer les problèmes au niveau de la qualité de service et, le cas échéant, proposer des pistes d’amélioration. Il regroupe notamment des représentants nationaux des collectivités territoriales et des fédérations d’usagers.
 
@@ -302,7 +292,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -335,7 +324,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Contribution à l’exploitation des services nationaux de transport conventionnés CRÉDITS DU PROGRAMME Programme n° 785 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -353,7 +341,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -368,7 +355,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 Contribution à l’exploitation des services nationaux de transport conventionnés RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 785 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -382,7 +368,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -393,7 +378,6 @@ Les finalités du programme sont exposées dans la partie « Bilan stratégique 
 ACTION n° 01 : Contribution à l’exploitation des services nationaux de transport conventionnés
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 Contribution à l’exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -448,7 +432,6 @@ Le remplissage est calculé comme le rapport entre le nombre total de voyageurs-
 La convention ayant été signée le 13 décembre 2010, l’indicateur « taux de remplissage » ne peut pas être renseigné pour les années 2009 et 2010.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -491,7 +474,6 @@ La régularité pour cette première année de convention dépasse les objectifs
 Dans le cadre de la convention est également suivie la régularité des trains de nuit qui correspond selon la même démarche au pourcentage des trains arrivant avec moins de quinze minutes de retard. En 2011, elle est de 87,7 % pour les trains TET de nuit, également supérieure à l’objectif contractuel de 86,5 %.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 Contribution à l’exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -512,7 +494,6 @@ Dans le cadre de la convention est également suivie la régularité des trains 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -631,7 +612,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^100]: 100 000 000 100 000 000 0
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Contribution à l’exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -663,7 +643,6 @@ Les autorisations d’engagement et les crédits de paiement qui n’ont pas ét
 # PROGRAMME 786
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 29 -->
 
 ### PROGRAMME 786
 
@@ -678,7 +657,6 @@ CONTRIBUTION AU MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTION
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -719,7 +697,6 @@ Seuls les automoteurs ont une moyenne d’âge de l’ordre d’une dizaine d’
 ### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 Contribution au matériel roulant des services nationaux de transport conventionnés CRÉDITS DU PROGRAMME Programme n° 786 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -752,7 +729,6 @@ Seuls les automoteurs ont une moyenne d’âge de l’ordre d’une dizaine d’
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p032-t236 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -770,7 +746,6 @@ Seuls les automoteurs ont une moyenne d’âge de l’ordre d’une dizaine d’
 (*) y.c. FDC et ADP
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Contribution au matériel roulant des services nationaux de transport conventionnés CRÉDITS DU PROGRAMME Programme n° 786 33 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -785,7 +760,6 @@ Seuls les automoteurs ont une moyenne d’âge de l’ordre d’une dizaine d’
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -799,7 +773,6 @@ Seuls les automoteurs ont une moyenne d’âge de l’ordre d’une dizaine d’
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 Contribution au matériel roulant des services nationaux de transport conventionnés RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 786 35 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -810,7 +783,6 @@ Les finalités du programme sont exposées dans la partie « Bilan stratégique 
 ACTION n° 01 : Contribution au matériel roulant des services nationaux de transport conventionnés
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -859,7 +831,6 @@ Ces premiers éléments d’explication pourront être également complétés un
 Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2013 permettra de communiquer la valeur exacte de la contribution au matériel roulant rapportée aux véhicules-kilomètres pour 2011 et de la commenter en comparaison des valeurs prévisionnelles.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 Contribution au matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -880,7 +851,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -999,7 +969,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^75]: 75 000 000 75 000 000 0
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 Contribution au matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 ### JUSTIFICATION PAR ACTION
 

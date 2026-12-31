@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l’État
 
@@ -110,7 +108,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 :
 - article 48 : création du compte-mission intitulé « Participations financières de l’État ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PLF 2015 -->
 
 ### OBJET
 
@@ -127,7 +124,6 @@ Les opérations retracées sur le compte sont de deux types : 1. L’investissem
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Participations financières de l’État 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -147,7 +143,6 @@ Le Commissaire aux participations de l’État, directeur général du service �
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -166,7 +161,6 @@ Le Commissaire aux participations de l’État, directeur général du service �
 Ligne n° 01 : Pour des raisons de confidentialité, inhérentes notamment à la réalisation de cessions de titres de sociétés cotées, il n’est pas possible au stade de l’élaboration du projet de loi de finances, de détailler la nature des cessions envisagées. La stratégie de cession dépend en effet très largement de la situation des marchés, très difficile à anticiper, des projets stratégiques des entreprises intéressées, de l’évolution de leurs alliances ainsi que des orientations industrielles retenues par le Gouvernement. Dans ce contexte, le responsable du programme évalue les opportunités, en ligne avec les lignes directrices de l’État actionnaire, et peut proposer au ministre de réaliser une opération. Ligne n° 02 : Aucun reversement de produits résultant des cessions de titres, parts et droits de sociétés détenus indirectement par l’État n’est prévu pour 2015 à la date de l’élaboration du présent document. Ligne n° 03 : Aucun reversement de dotations en capital et de produits de réduction de capital ou de liquidation significatifs n’est prévu pour 2015 à la date de l’élaboration du présent document. Ligne n° 04 : Cette ligne couvre les remboursements en principal des avances d’actionnaire. Les intérêts sur avances d’actionnaire sont depuis 2009 comptabilisés sur le budget général de l’État. À la date de l’élaboration du présent document, seule la quatrième tranche de remboursement par la société immobilière de Guyane (SIGUY) pour un montant de 2,5 M€, via l’Agence française de développement, a été identifiée. Ligne n° 05 : Cette ligne couvre les retours sur investissement pour l’État de plusieurs fonds de capital-risque (fonds de co-investissement pour les jeunes entreprises, fonds de promotion pour le capital-risque 2000, fonds public pour le capital-risque, fonds de fonds technologique 3), pour 20 M€. Ce montant est indicatif dans la mesure où les recettes afférentes dépendent des décisions prises par les gestionnaires des fonds en fonction des opportunités de réalisation de cessions de participations. Ligne n° 06 : Cette ligne couvre les versements du budget général envisagés. Aucun versement n’est prévu en 2015. Les recettes du compte ne font pas l’objet d’une affectation entre les deux programmes (731 et 732) qui composent la mission.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Participations financières de l’État 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -186,7 +180,6 @@ Ligne n° 01 : Pour des raisons de confidentialité, inhérentes notamment à la
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -201,7 +194,6 @@ Ligne n° 01 : Pour des raisons de confidentialité, inhérentes notamment à la
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l’État
 
@@ -219,7 +211,6 @@ Ligne n° 01 : Pour des raisons de confidentialité, inhérentes notamment à la
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -244,7 +235,6 @@ Face aux défis liés aux transitions économiques, industrielles et technologiq
 - assurer le succès des opérations de cession de certaines de ses participations financières. Outre ces objectifs, l’APE veille à la généralisation des bonnes pratiques en matière de gouvernance d’entreprise et assure un suivi renforcé des résultats et des perspectives des entreprises, de leur stratégie, et notamment de leurs opérations de croissance externe sous des aspects économiques, industriels et sociaux. Les activités correspondantes sont décrites dans le rapport annuel sur l’État actionnaire, rédigé chaque année par l’APE, en application de l’article 142 de la loi sur les nouvelles régulations économiques (NRE).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 Opérations en capital intéressant les participations financières de l’État PROJET ANNUEL DE PERFORMANCES Programme n° 731 15 -->
 
 Du fait de son inscription dans un compte d’affectation spéciale, ce programme n’appréhende pas les moyens humains et de fonctionnement utilisés par l’APE, qui sont retracés dans le programme « Stratégie économique et fiscale » de la mission « Économie ». Par conséquent, ceux-ci ne sont pas placés directement en regard des objectifs fixés et des résultats obtenus ; la présentation de ces moyens figure également dans le rapport annuel sur l’État actionnaire, produit par l’APE et annexé chaque année au projet de loi de finances. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -263,7 +253,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR 2.2 Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -290,7 +279,6 @@ Le portefeuille de participations de l’État est toutefois spécifique (certai
 - le taux de rendement de l’actionnaire (ou Total Shareholder Return) correspond au taux de rentabilité d'une action sur une période donnée et intègre les dividendes reçus et la plus-value réalisée.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 17 -->
 
 Après la détérioration des indicateurs de rentabilité opérationnelle et financière sur les exercices 2008 et 2009, l’exercice 2010 avait été plus contrasté avec une amélioration de l’EBITDA et du résultat net. Les exercices 2011 et 2012 ont confirmé cette amélioration avec une progression de la marge opérationnelle à 9,4 % (8,5 % en 2011) et de la rentabilité des capitaux employés à 8,4 % (7,3 % en 2011). L’exercice 2013 marque la poursuite de cette amélioration avec une progression de la marge opérationnelle à 11,7 % (9,4 % en 2012) et de la rentabilité des capitaux employés à 10,9 % (8,4 % en 2012). Cette évolution résulte des mouvements de périmètre et de titres de l’exercice 2013, dont principalement l’entrée de la SFIL, de l’EPIC BPI-Groupe, et la cession des titres Airbus Group par Sogepa (profit de 0,6 Md€), mais est également liée aux effets conjugués de la reprise de la dette de l’EPFR par l’État à hauteur de 4,5 Md€ et des augmentations relatives des provisions (dépréciation d’actifs miniers et solaire d’Areva (+0,5 Md€) et des actifs TGV France et Europe hors Eurostar de la SNCF (+1 Md€). Il en ressort un résultat net des sociétés intégrées en augmentation de 4,2 Md€. Par ailleurs, la détérioration du résultat des sociétés mises en équivalence se poursuit sur 2013, le résultat de ces sociétés s’élève à -2,5 Md€ contre 1,1 Md€ à fin 2012 et 3,3 Md€ en 2011. Cette diminution résulte essentiellement de la détérioration des résultats des sociétés détenues en direct (-3,4 Md€ à fin 2013 contre 0,4 Md€ en 2012) liée à la dégradation du résultat de GDF SUEZ à -3,5 Md€ (pour un résultat de 0,5 Md€ en 2012), et de l’entrée de Dexia en 2013 (-0,5 Md€). Des explications détaillées sont fournies pour chaque indicateur. En outre, les indicateurs présentés sont déclinés par grands secteurs d’activité. La comparaison des résultats prévus et réalisés avec ceux de l’ensemble des entreprises françaises de ces mêmes secteurs apparaît néanmoins difficile, faute d’une normalisation de ces indicateurs et étant donné la spécificité des participations de l’État dans plusieurs de ces secteurs (énergie, défense). Pour ces raisons, cette comparaison n’est pas effectuée.
 
@@ -327,7 +315,6 @@ Globalement, la rentabilité opérationnelle des capitaux employés augmente de 
 - l’augmentation du résultat opérationnel de +3,5 Md€, liée à la croissance du chiffre d’affaires (+4,4 Md€) tirée par le secteur de l’énergie (+3,5 Md€), au produit exceptionnel de l’EPFR (+4,5 Md€) suite à la reprise par l’État de la dette Crédit Lyonnais, et à l’augmentation des dotations aux amortissements et provisions ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 - la diminution des capitaux employés de 2,2 Md€ en raison d’une part des augmentations des projets d'acquisitions et productions d'immobilisation du réseau ferré de RFF (renouvellement et mises aux normes, avancement des constructions des quatre lignes à grande vitesse (LGV)) et d’autre part de l’augmentation des provisions pour fin d’exploitation des sites nucléaires. JUSTIFICATION PRÉVISIONS 2014 et 2015 et CIBLE 2017 La prévision 2014, portant sur les comptes combinés 2014, comporte encore de nombreuses incertitudes à la date d’élaboration du PAP 2015. Il est par ailleurs difficile de fixer une cible deux années à l’avance, s’agissant d’un portefeuille très divers de sociétés soumises aux conditions économiques futures.
 
@@ -382,7 +369,6 @@ Explication sur la construction de l’indicateur : ce ratio est composé :
 - au dénominateur, de la valeur de marché du portefeuille coté en début de période calculée sur les derniers cours de bourse. Source des données : cours de bourse, données budgétaires pour les dividendes perçus.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 <!-- tableau id=p019-t123 pages=19 -->
 - **Titre** : Dividendes perçus par l'État actionnaire (en Md€ par exercice budgétaire)
@@ -420,7 +406,6 @@ Précisions méthodologiques
 * Non significatif Explications sur la construction de l’indicateur : cet indicateur reflète les conditions d’exécution des opérations ainsi que leur caractère opportun. Il est fixé en valeur et en pourcentage en rapportant les produits de cessions effectifs à ceux qui résulteraient si les opérations avaient été effectuées au cours moyen constaté sur les 6 mois précédents et les 6 mois suivants. Pour 2012, aucune opération n’a été effectuée du fait des conditions de marché. Pour 2013, il s’agit de deux cessions de titres Safran (mars 2013 et novembre 2013), de deux cessions de titres EADS en avril 2013 dont une dans le cadre du rachat de ses titres par la société, et d’une cession de titres ADP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Pour 2014 il s’agit de la cession concernant les titres GDF Suez.
 
@@ -459,7 +444,6 @@ Précisions méthodologiques
 Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance à la réalisation certaine de cessions au cours de l’année 2015, aucune prévision ne peut être avancée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -496,7 +480,6 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -531,7 +514,6 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -546,7 +528,6 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -564,7 +545,6 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 25 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -627,7 +607,6 @@ Totaux 1 000 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -669,7 +648,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 - Les banques multilatérales de développement : la France a pris l’engagement de contribuer aux recapitalisations des banques multilatérales de développement (BIRD, BAfD, BAsD, BID et BOAD) qui porte à la fois sur le montant des actions à souscrire et sur un calendrier de versement impératif. Ces recapitalisations étaient assurées à partir du programme 110 « Aide publique au développement ». Depuis 2011 elles le sont à partir du CAS PFE pour un montant en 2015 prévu à 56 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 ### ACTION n° 03 Achats ou souscriptions de titres, parts ou droits de société
 
@@ -706,7 +684,6 @@ En 2015, un achat de titres Areva auprès du Commissariat à l’énergie atomiq
 L’État peut réaliser des opérations financières qui ne sont ni des prêts ni des avances, mais qui ne peuvent pas non plus être rattachées immédiatement et directement à une de ses participations financières. Seules les opérations qui impliquent, en contrepartie au bilan de l’État, la création d’un actif financier, l’acquisition d’un actif ou la souscription d’un engagement, peuvent rentrer dans cette catégorie. L’État doit se comporter comme un investisseur avisé et espérer un retour futur sur son investissement, qu’il s’agisse d’une augmentation de la valeur de son actif, des dividendes ou des intérêts rémunérant la mise à disposition de ressources et/ou la prise de risques. Les dotations aux fonds publics de capital-risque sont une illustration de ce type d’investissement de nature patrimoniale.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p028-t149 pages=28 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -746,7 +723,6 @@ La création de l’Agence des participations de l’État a permis de renforcer
 - les achats ou souscriptions de titres, de parts ou droits de sociétés.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 <!-- tableau id=p029-t149 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -761,7 +737,6 @@ La création de l’Agence des participations de l’État a permis de renforcer
 Cette action intéresse essentiellement les commissions versées aux banques (commissions de garantie, de placement et de direction, et honoraires accordés discrétionnairement au vu du succès de l’opération : incentive fees) au titre des opérations réalisées. Ces commissions sont évaluées forfaitairement à 2 % du produit des cessions prévues.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l’État et d’établissements publics de l’État
 
@@ -779,7 +754,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -798,7 +772,6 @@ Ce programme spécifique, créé en 2007, retrace les contributions apportées, 
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l’État et d’administrations publiques
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -846,12 +819,10 @@ Explications sur la construction de l’indicateur : l’indicateur mesure la pa
 En 2014, il est prévu un volume de 5 Md€ de recettes de cessions, dont 1,5 Md€ consacrés au désendettement de l’État et 3,5 Md€ consacrés au réinvestissement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md€ consacrés au désendettement de l’État et 1 Md€ consacré au réinvestissement.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -876,7 +847,6 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -899,7 +869,6 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 37 -->
 
 <!-- tableau id=p037-t237 pages=37 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -912,7 +881,6 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -926,7 +894,6 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -989,7 +956,6 @@ Totaux 4 000 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 

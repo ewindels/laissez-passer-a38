@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -67,7 +66,6 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Mission Pouvoirs publics 7 -->
 
 ### MISSION
 
@@ -76,7 +74,6 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLR 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -102,14 +99,12 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 11 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES À LA
 
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2011 -->
 
 La présente annexe explicative est jointe au projet de loi de règlement, conformément aux termes du paragraphe II de l’article 115 de la loi de finances pour 2002. PRÉSENTATION DES COMPTES DE LA PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -150,7 +145,6 @@ Le résultat positif à la fin de l’année est de 560 267,21 €.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 13 -->
 
 ### DESCRIPTION DES CHARGES
 
@@ -193,7 +187,6 @@ Les principales baisses résultent soit de la poursuite de la mise en concurrenc
 Dans la première catégorie se situent les dépenses de nettoyage, de téléphonie, d’honoraires ainsi que le coût du spectacle de Noël pour les enfants (-9 %). Les frais de traiteurs et de personnel extérieur à l’entreprise, en réduction, entrent dans la seconde catégorie.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2011 -->
 
 A l’opposé, les frais d’assurance, d’affranchissement, d’études ont légèrement progressé, en liaison avec une progression en nombre des actions.
 
@@ -238,7 +231,6 @@ En 2011, la masse salariale a été répartie entre :
 Les impôts et taxes représentent 0,19 % du total des dépenses. Ils progressent de 4,7 % par rapport à 2010.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 15 -->
 
 ### 5°) Les charges exceptionnelles
 
@@ -289,7 +281,6 @@ La somme provisionnée correspond au tiers des débours estimés pour couvrir le
 - travaux de mise en sécurité du site du Palais de l’Élysée : 500 000 €.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2011 -->
 
 ### DESCRIPTION DES PRODUITS
 
@@ -330,7 +321,6 @@ Ils se ventilent en :
 - une reprise sur provision constatée en 2010 pour les travaux relatifs à la Grille du Coq, pour utilisation (784 087,14 €) et pour solde du montant provisionné et non utilisé (715 902,86 €).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 17 -->
 
 ### RÉSULTAT
 
@@ -343,14 +333,12 @@ Pour mémoire, il était de :
 6 420 € en 2007, 20 660 € en 2008, 222 536 € en 2009, 454 803 € en 2010. En régulière augmentation, il traduit l’excellence de la gestion opérée sur ces mêmes années ainsi que des progrès accomplis chaque année.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES AUX
 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires RAPPORT RELATIF AUX DOTATIONS PLR 2011 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -363,7 +351,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 21 -->
 
 ## SÉNAT
 
@@ -379,7 +366,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires RAPPORT RELATIF AUX DOTATIONS PLR 2011 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -394,14 +380,12 @@ L'utilisation de la dotation de la chaîne parlementaire et les résultats des s
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 25 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES AU
 
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil constitutionnel RAPPORT RELATIF AUX DOTATIONS PLR 2011 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -450,7 +434,6 @@ Les dépenses s’élèvent à plus du double du budget alloué (+107,1 %), ce q
 Les dépenses consacrées aux relations extérieures dépassent de peu le budget alloué (+2,15 %). Ce dépassement est dû pour l’essentiel aux dépenses de publication, avec le passage à une édition trimestrielle et non plus semestrielle des Cahiers du Conseil constitutionnel, non prévue lors de la préparation du budget pour 2011.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 27 -->
 
 <!-- tableau id=p027-t144 pages=27 -->
 - **Titre** : Action IV : Entretien et travaux
@@ -475,7 +458,6 @@ Les frais généraux restent maîtrisés (-2,09 %), malgré l’anticipation des
 La dotation budgétaire allouée en 2011 est déficitaire de 2 328 120 €. Précisons néanmoins que ce déficit n’est qu’apparent car il est la traduction de dépenses en 2011 budgétées les années précédentes et non consommées alors, pour un total de 3 281 837 €. Le résultat réel s’élève à -510 541 € compte tenu de crédits non encore consommés mais engagés, pour un total de 1 464 257 €. Ce déficit, dû à l’anticipation de travaux (accès secondaire aux normes d’accessibilité, dernière tranche du 4e étage) dont le financement sera demandé sur le budget 2013 pour un total de 900 000 €, est financé provisoirement sur le fonds de roulement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil constitutionnel RAPPORT RELATIF AUX DOTATIONS PLR 2011 -->
 
 ### DÉPENSES 2011 – RÉPARTITION EN ACTIONS
 
@@ -498,14 +480,12 @@ Recettes diverses 115 408
 Solde général global -2 328 120
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Cour de justice de la République 31 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES À LA
 
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Cour de justice de la République RAPPORT RELATIF AUX DOTATIONS PLR 2011 -->
 
 ### DOTATION 2011 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
 

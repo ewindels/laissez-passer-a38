@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à l'audiovisuel public
 
@@ -112,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À L'AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -147,7 +144,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Avances à l'audiovisuel public Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -173,7 +169,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -185,7 +180,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Avances à l'audiovisuel public Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -222,7 +216,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -242,7 +235,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Avances à l'audiovisuel public Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -262,7 +254,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 841 -->
 
 # France Télévisions
 
@@ -280,7 +271,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -309,7 +299,6 @@ Toutefois, en dépit de la baisse des recettes nettes disponibles, les investiss
 Par ailleurs, dans un contexte marqué par une concurrence accrue et par le recul de la durée d’écoute de la télévision pour la deuxième année consécutive, le groupe France Télévisions est parvenu à maintenir ses audiences au niveau observé en 2013. Ainsi, en 2014, la part d’audience du groupe, qui inclut désormais la mesure de France Ô, s’élève à 28,8 % (contre 28,6 % en 2013). En 2014, et conformément aux orientations de l’avenant au COM, France Télévisions a opéré un repositionnement de sa chaîne France 4, qui s’adresse désormais aux enfants en journée, et aux jeunes adultes en soirée.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES France Télévisions Programme n° 841 17 -->
 
 Les développements numériques se sont largement poursuivis en 2014. La plate-forme jeunesse « Ludo » a été lancée en octobre. Les résultats enregistrés sur l’année soulignent la progression continue de la fréquentation des sites du groupe.
 
@@ -342,7 +331,6 @@ Les efforts d’économies réalisés par France Télévisions depuis septembre 
 ### INDICATEUR 3.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -375,7 +363,6 @@ Sources des données : France Télévisions et avenant 2013-2015 au COM 2011-201
 Précisions méthodologiques : Sources des données : France Télévisions et avenant 2013-2015 au COM 2011-2015. Mode de calcul : Le niveau des investissements dans la production audiovisuelle et des dépenses consacrées, parmi ceux-ci, à l’écriture et au développement ne pourront être considérés comme définitifs qu’à l’issue de l’instruction, par le CSA, des déclarations de production de France Télévisions. Depuis 2011, par « investissements dans la création », on entend les investissements dans les œuvres audiovisuelles au sens du contrat d’objectifs et de moyens (COM) 2011-2015 de France Télévisions et de son avenant pour la période 2013-2015, à savoir les dépenses consacrées à la production audiovisuelle conformément aux obligations réglementaires du groupe, auxquelles sont ajoutés les investissements dans les documentaires régionaux et ultramarins.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 19 -->
 
 ### INDICATEUR 1.2 Part des dépenses de programmes dans les dépenses totales
 
@@ -422,7 +409,6 @@ Commentaires techniques
 Source des données : France Télévisions et avenant 2013-2015 au COM 2011-2015. Mode de calcul : La prévision 2014 et la cible 2015 correspondent aux dispositions de l’avenant 2013-2015 au COM 2011-2015.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -449,7 +435,6 @@ S’agissant de la part des investissements dans la création consacrés à l’
 - comme un effet de la politique de soutien au développement des œuvres, affirmée par l’avenant au COM et formalisée notamment par la conclusion, en juillet 2011, d’une Charte pour le développement de la fiction, signée avec les professionnels de la création. Cet engagement vise à favoriser l’essor d’une création innovante et audacieuse en accompagnant et en dynamisant le processus d’écriture et de développement, à chacune de ses étapes.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 21 -->
 
 ### Part des dépenses de programmes dans les dépenses totales
 
@@ -474,7 +459,6 @@ En 2014, au-delà des cases désormais bien identifiées auprès du public comme
 Il est à noter également que Vestiaires, le programme court humoristique sur le handicap de France 2, est diffusé en audio-description à une heure d’écoute particulièrement forte. Ce programme n’est pas comptabilisé dans l’indicateur, en raison de son format.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Enfin, l’audio-description est disponible, depuis fin 2013, sur la version mobile de Pluzz, en direct.
 
@@ -532,7 +516,6 @@ Commentaires techniques
 Source des données : France Télévisions, AT Internet Mode de calcul : Nombre moyen mensuel de visites sur les sites internet du groupe (en millions). L’agrégat « sites internet du groupe FTV » est composé des sites web suivants : francetv.fr, francetelevisions.fr, france2.fr, france3.fr, france4.fr, france5.fr, franceo.fr, la1ere.fr, pluzz.francetv.fr, pluzzvad.francetv.fr, Ludo.fr, nouvelles-ecritures.francetv.fr, francetvinfo.fr, geopolis.francetvinfo.fr/francetvsport.fr,culturebox.francetvinfo.fr, education.francetv.frmon-ludo.fr, leclub.francetv.fr, lesite.tv, allodocteurs.fr, legrantour.fr, meta-media.fr, dofus-la-serie.com. Pour la logique de continuité des méthodes, ont été maintenus pour cet indicateur les résultats issus de l’outil AT internet, outil utilisé au moment de la fixation des objectifs, qui comptabilise les visites « non dédupliquées ». Depuis février 2012, le nombre de visites « dédupliquées » est également suivi et certifié par l’OJD. Sur la base de cet indicateur, le nombre de visites en 2013 s’élevait à 40M de visites mensuelles, et 47M de visites en 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -565,7 +548,6 @@ Dans le détail :
 Les programmes de création obtiennent en particulier d’excellents résultats. À ce titre, la saison 2013-2014 a vu la fiction française enregistrer ses meilleurs résultats en première partie de soirée depuis cinq saisons sur France 2 (3,6 millions de téléspectateurs en moyenne pour 14,3 % de part d'audience), et depuis quatre saisons sur France 3 (3,2 millions de téléspectateurs en moyenne pour 12,7 % de part d'audience). L’offre documentaire connaît la même dynamique : particulièrement exposée en première partie de soirée, elle a obtenu ses meilleures performances depuis cinq saisons sur France 2, et des records historiques sur les deux cases hebdomadaires qui lui sont dévolues sur France 5. Le monde en face signe ainsi une nouvelle année record, rassemblant en moyenne 665 000 téléspectateurs pour 2,5% de part d’audience (+32 % par rapport à 2013). Le Doc du dimanche se maintient pour la seconde année consécutive au-dessus du million de téléspectateurs pour une part d’audience de 3,8 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### Part de l’audience des chaînes de France Télévisions dans celle des chaînes du même univers
 
@@ -598,7 +580,6 @@ Le déploiement d'une stratégie numérique complète constituait un axe central
 Le nombre de visites des sites internet témoigne de l’étendue de ces initiatives, avec une progression de 30 % des visites entre 2013 et 2014 (après une hausse de 12 % de 2012 à 2013), des réalisations supérieures à l’objectif fixé par le COM.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 25 -->
 
 ### OBJECTIF N° 3 Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -643,7 +624,6 @@ Source des données : France Télévisions et avenant 2013-2015 au COM 2011-2015
 Dans les PAP/RAP 2012 et PAP/RAP 2013, et en cohérence avec les cibles du COM 2011-2015, les coûts techniques de diffusion ne sont pas pris en compte, car leur évolution sur cette période était pour l’essentiel exogène aux décisions de l’entreprise (processus d’extinction de l’analogique). Sont en revanche pris en compte au dénominateur : les coûts techniques de la télévision mobile personnelle (TMP) et de la bande passante Internet et la part de France Télévisions dans le financement du GIP “ France Télé Numérique ”.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Au PAP 2014, l'indicateur a été revu en cohérence avec l'avenant 2013-2015. Les coûts techniques de diffusion sont réintégrés au dénominateur compte tenu de l'achèvement du déploiement de la TNT. Par souci de simplicité et pour faciliter les comparaisons, seules sont affichées les données 2012 et 2013 recalculées avec la nouvelle méthodologie.
 
@@ -688,7 +668,6 @@ L’avenant au COM 2013-2015 repose sur une hypothèse de réduction du volume d
 En 2014, France Télévisions a poursuivi ses efforts de réduction du taux de précarité avec une baisse du recours aux non permanents qui devrait être de 0,8 point par rapport à 2013 (14,6 % contre 15,4 % en 2013) et de 3,6 points par rapport à 2012 (18,2 %). L’évolution de cet indicateur traduit une action volontariste de l’entreprise grâce notamment à l’optimisation des processus de planification des activités et des personnels.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 27 -->
 
 ### Part des charges de fonctionnement hors programmes et hors personnels rapportées aux charges opération - nelles hors coût de diffusion
 
@@ -707,7 +686,6 @@ Les ressources propres hors publicité et parrainage s’élèvent à 10,6 M€,
 Dans ces conditions, la décroissance des ressources propres (-6,2 %) étant plus forte que la diminution des ressources totales (-1,1 %), le ratio affiche une tendance défavorable.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -742,7 +720,6 @@ Dans ces conditions, la décroissance des ressources propres (-6,2 %) étant plu
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 29 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -769,7 +746,6 @@ Dans ces conditions, la décroissance des ressources propres (-6,2 %) étant plu
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -787,7 +763,6 @@ Dans ces conditions, la décroissance des ressources propres (-6,2 %) étant plu
 (*) y.c. FDC et ADP
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -808,7 +783,6 @@ Dans ces conditions, la décroissance des ressources propres (-6,2 %) étant plu
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -833,7 +807,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -874,7 +847,6 @@ En loi de finances rectificative (LFR) du 8 août 2014, la dotation publique tot
 - partiellement compensée par un relèvement des crédits à hauteur de 2,1 M€ HT du programme 841 « France Télévisions » de la mission « Avances à l’audiovisuel public »
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -909,7 +881,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -945,7 +916,6 @@ Les échanges conduits entre France Télévisions et l’État dès l’été 20
 Les objectifs portent en particulier sur la diversité de l’offre d’information, la préservation d’une offre gratuite de sport de référence, la poursuite des développements numériques, un niveau élevé de soutien à la création accompagné d’une évolution des relations entre diffuseurs et producteurs, la présence territoriale en régions métropolitaines comme en Outre-mer, la réorientation de France 4 vers la jeunesse et les nouvelles écritures, l’accessibilité des programmes aux personnes handicapées ou encore l’égalité entre les femmes et les hommes, dans les programmes comme dans la politique de ressources humaines. Les aménagements qui seront portés à l’organisation des différentes activités, dans un objectif d’économie, s’appuieront prioritairement sur des gains d’efficacité et de productivité, qu’il s’agisse des charges de structure ou du coût unitaire des programmes, dans le cadre de la politique d’audits de production et de renégociation des contrats de grille progressivement généralisée depuis 2010. France Télévisions s’attachera ainsi à préserver à moindre coût tout à la fois son volume d’activité et la qualité de ses contenus.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Dans ce contexte de maintien des grands objectifs assignés au service public, certains axes de développement du COM 2011-2015 connaissent toutefois une dynamique moins forte que prévu, tout en conservant des niveaux très substantiels. C’est le cas du volume de diffusion des programmes régionaux, du montant plancher d'investissement dans la création audiovisuelle et cinématographique (en valeur absolue) ou du volume d’acquisition des droits sportifs.
 
@@ -978,7 +948,6 @@ Le budget 2014 s’inscrivait dans le respect des équilibres et des engagements
 Pour absorber cette baisse de ressources, un effort complémentaire portait principalement sur les charges hors programmes (en baisse sur 2014) et la poursuite de la diminution des effectifs permettant de préserver le niveau de résultat prévu à l’avenant au COM.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 37 -->
 
 Le budget 2014 prévoyait donc un résultat en phase avec cet avenant : la perte prévisionnelle 2014 était estimée à 40,5 M€, en ligne avec le résultat prévu au plan d’affaires de l’entreprise (-38,3 M€), l’écart résultant d’une mesure transversale intervenue en LFI pour 2014 (abattement de 2,5 M€ de la dotation budgétaire). Ce budget était par ailleurs cohérent avec l’objectif de retour à l’équilibre financier à l’horizon 2015.
 
@@ -1017,7 +986,6 @@ Le coût des programmes, qui bénéficie d’une allocation prioritaire de resso
 - de la diffusion d’événements non budgétés tels que l’European Rugby Champions Cup, la Challenge Cup, la finale de l’Euro de handball, la demi-finale de la Coupe du monde de basket, des phases finales de la coupe
 
 <!-- p. 38 -->
-<!-- entete-page: 38 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Davis. Ces dépassements sont partiellement compensés par des économies constatées principalement sur les prestations techniques, les missions (mise en œuvre notamment des nouveaux dispositifs unifiés, plus économiques, régissant les frais de missions) et par l’optimisation des dispositifs de production.
 
@@ -1048,7 +1016,6 @@ Lesautres résultats opérationnelsliés aux activités de diversification de Fr
 Le résultat financier s’élève à -2,8 M€, en amélioration de 1,4 M€ avec la prévision initiale (-4,2 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 39 -->
 
 Le résultat net  s’établit à -47,7 M€, inférieur de 7,2 M€ au budget initial (-40,5 M€).
 
@@ -1057,12 +1024,10 @@ Concernant les effectifs, les projections retenues pour 2014 exprimées en terme
 COMPTE DE RÉSULTAT MÉTIER
 
 <!-- p. 40 -->
-<!-- entete-page: 40 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 COMPTE DE RÉSULTAT NATURE
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 842 -->
 
 # ARTE France
 
@@ -1080,7 +1045,6 @@ COMPTE DE RÉSULTAT NATURE
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1121,7 +1085,6 @@ Enfin, ARTE France a poursuivi en 2014 ses efforts de bonne gestion, notamment e
 Note : la clôture des comptes d'ARTE France n'est pas définitive à la date de rédaction de ce RAP 2014 et les chiffres présentés ci-dessous n'ont pas été validés par les commissaires aux comptes de la société.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 842 ARTE France 43 -->
 
 <!-- tableau id=p043-t156 pages=43 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1141,7 +1104,6 @@ Note : la clôture des comptes d'ARTE France n'est pas définitive à la date de
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1192,7 +1154,6 @@ Sources des données : ARTE France et COM 2012 – 2016.
 Commentaires techniques Part des investissements dans la création audiovisuelle et cinématographique française et européenne (fiction, cinéma, animation, documentaire, spectacle vivant) consacrés aux conventions de développement.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 45 -->
 
 Réalisation 2014 : Les conventions de développement se situent à un niveau 2014 (2,7 M€) en valeur absolue comparable à celui de 2012 (3,2 M€) et 2013 (3,7 M€). L’évolution à la baisse du pourcentage observée en 2014 tient au niveau important d’investissements dans des programmes de création européenne (86 M€), priorité de la chaîne.
 
@@ -1245,7 +1206,6 @@ Commentaires techniques
 Pourcentage des contrats engagés par la filiale AFC ayant fait l’objet d’une demande de livraison d’une version en audio-description exploitable à l’occasion de la sortie du film en salle. Réalisation 2014 : Le résultat 2014 est conforme à la volonté d’ARTE France de doter la totalité de ses coproductions cinémas éligibles d’une version audiodécrite.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Source des données : ARTE France Cinéma.
 
@@ -1290,7 +1250,6 @@ La progression régulière de cet indicateur depuis 2012 témoigne de la volont�
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 47 -->
 
 Commentaires techniques
 
@@ -1348,7 +1307,6 @@ Outre son résultat en France en 2014 qui confirme la progression de + 33 % (dep
 ARTE consolide son audience record en 2014 (au même niveau que 2013) à 2 % de part d’audience, soit une hausse de + 33 % par rapport à 2011 (1,5 % de part d’audience).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La baisse du pourcentage de téléspectateurs en France, passant de 20,7 % à 20,2 % (de 15 ans et plus ayant regardé ARTE au moins 15 minutes non consécutives dans la semaine), est minime et surcompensée par une durée d’écoute moyenne qui progresse, ce qui explique qu'ARTE consolide sa part d’audience en 2014 à 2 %. L’audience cumulée en Europe atteint 86,8 millions, soit à un niveau proche de celui des deux dernières années et supérieur à l’objectif fixé initialement en cohérence avec le COM (76 millions pour 2014). À noter qu'en France et en Allemagne, l’audience cumulée poursuit sa progression et passe de 20,4 millions en 2013 à 20,8 millions en 2014.
 
@@ -1398,7 +1356,6 @@ Sources des données: ARTE France - rapports de gestion
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 49 -->
 
 Commentaires techniques
 
@@ -1419,7 +1376,6 @@ Les dépenses de personnel respectent les cibles fixées par le COM. À noter qu
 Comme les années précédentes, ARTE France a poursuivi sa démarche d’optimisation de ses frais généraux, grâce notamment aux appels d’offres (hébergement internet, assistance informatique, impression) et à la mise en place progressive d’outils métiers modernes et performants (ARTE Budget, SOPHIA Projet, parc de copieurs multi-fonctions).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1452,7 +1408,6 @@ Comme les années précédentes, ARTE France a poursuivi sa démarche d’optimi
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 51 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1479,7 +1434,6 @@ Comme les années précédentes, ARTE France a poursuivi sa démarche d’optimi
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p052-t237 pages=52 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1497,7 +1451,6 @@ Comme les années précédentes, ARTE France a poursuivi sa démarche d’optimi
 (*) y.c. FDC et ADP
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1530,7 +1483,6 @@ Comme les années précédentes, ARTE France a poursuivi sa démarche d’optimi
 Le montant de la LFI est inférieur de 0,4 M€ par rapport au PLF. Les crédits du programme n’ont pas été modifiés en LFR.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p054-t161 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1565,7 +1517,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1599,7 +1550,6 @@ Les audiences d’ARTE se stabilisent en France au niveau record de 2 % de part 
 Ce redressement a été réalisé en restant cohérent avec les valeurs de la chaîne : engagement pour la culture, soutien à la création européenne, attachement à la diversité des genres et des sensibilités artistiques. Le magazine « 28 minutes » présenté par Elizabeth Quin, les documentaires « L’image manquante » de Rithy Panh, « Goldman Sachs » de Jérôme Fritel et Marc Roche, « Le ventre, notre 2ème cerveau » de Cécile Denjean, les séries documentaires « Médecines d’ailleurs », « l’Europe des écrivains », « Capitalisme », « Graines d’étoiles », « Let’s dance », la mini-série « P’tit Quinquin » de Bruno Dumont, les séries suédoise « Real Humans » et danoise « Borgen », les programmes courts « Silex and the city » et « La minute vieille », les cycles cinéma, les programmes transmédias « Type Rider », et « Fort McMoney » ou la journée spéciale consacrée à Picasso sont desexemples, parmi de nombreux autres de la relance éditoriale initiée en 2012. Outre la qualité des programmes, la professionnalisation de la programmation et le développement d’une communication multimédia ont contribué à ces résultats. Cette stratégie s’est révélée particulièrement efficace pour fidéliser les téléspectateurs qui regardent le plus ARTE, âgés de 50 et plus, et devra permettre à ARTE de progresser sur des cibles de conquête.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Le développement numérique, bien engagé, étend cette dynamique positive au-delà de l’antenne classique
 
@@ -1628,7 +1578,6 @@ Au total, la société affiche au titre de l’exercice 2014 un résultat budgé
 La société s’est efforcée, en cours d’année, pour préserver les investissements dans les programmes et limiter la mobilisation du fonds de roulement, de rechercher des économies sur la partie hors programmes. Cependant, ces économies ne sont pas susceptibles d’être retrouvées chaque année, en particulier sur les charges de diffusion (en économie de –0,27 M€ vs 2013). Elle a également développé ses capacités de mobilisation de ressources propres. Ainsi, les recettes commerciales (1,88 M€) sont in fine supérieures de +18 % aux prévisions initiales au budget 2014, résultat d’autant plus remarquable dans un contexte de crise du marché des éditions de biens culturels.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 57 -->
 
 Les frais de structure sont également maîtrisés avec un total de 8,4 M€ (en économie de -0,35 M€ vs 2013), tout comme les charges de personnels qui s’élèvent à 20,8 M€ (en hausse modérée de +0,17 M€ contre 2013) pour un effectif moyen mensuel de 274 équivalents temps plein (ETP) en 2014.
 
@@ -1637,7 +1586,6 @@ La maîtrise de ces charges, associée à l’augmentation des ressources propre
 Les comptes sociaux seront définitivement approuvés par l’Assemblée générale des actionnaires en juin 2015. Ils sont fournis dans leur version provisoire, ainsi que le tableau budgétaire.
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 843 -->
 
 # Radio France
 
@@ -1655,7 +1603,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1696,7 +1643,6 @@ Selon les dernières estimations disponibles, l’entreprise devrait présenter 
 Note : la clôture des comptes 2014 de Radio France n'est pas effective au moment de la finalisation de ce RAP. Ces éléments n’ont pas encore été présentés ni approuvés par les organes sociaux de Radio France, et doivent donc être considérés comme provisoires.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 843 Radio France 65 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1723,7 +1669,6 @@ Note : la clôture des comptes 2014 de Radio France n'est pas effective au momen
 ### INDICATEUR 3.3 Part des ressources propres dans les ressources totales
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1768,7 +1713,6 @@ Source des données : Radio France, COM 2010-2014 (qui ne comporte toutefois pas
 Mode de calcul : La méthodologie de calcul du volume d’heures produites et diffusées inscrite dans le COM 2010-2014 évite de comptabiliser plusieurs fois une même heure si elle était diffusée sur des réseaux différents (FM ou en ondes moyennes) ou à l’intention de publics différents (programmes de la tête de réseau de France Bleu diffusés sur les 44 locales).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 67 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1805,7 +1749,6 @@ En 2014, Radio France a poursuivi la mise en place d’une offre de musique en l
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -1860,7 +1803,6 @@ Commentaires techniques
 Source des données : Médiamétrie e-stat, Radio France, COM 2010-2014.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 69 -->
 
 Mode de calcul : Le nombre de téléchargements comptabilise le nombre de fois où l’appel à un téléchargement d’une émission en podcast a été mesuré par Médiamétrie e-stat. Les anciens chiffres de podcasts provenaient de TV radio, alors que Radio France se base désormais sur les chiffres d’eStat, exprimés en moyenne mensuelle. La mesure des podcasts par Médiamétrie eStat a commencé en novembre 2009.
 
@@ -1895,7 +1837,6 @@ L’année 2014 a été peu favorable au média radio dans son ensemble. Avec un
 France Inter est en baisse légère de 0,3 point tout comme France Info qui recule de 0,3 point également – dans un univers médiatique où la place de l’information est fortement concurrentielle. Ces résultats en année civile recouvrent toutefois une reprise des audiences des deux antennes depuis la mise en place de nouvelles grilles, fortement revues en septembre 2014, et dont les premiers résultats positifs sont apparus dès le dernier trimestre 2014. Sur la vague septembre/octobre 2014, France Inter gagne 1 point d’audience par rapport à la précédente vague Médiamétrie et France Info 0,3 point. France Bleu, avec une audience cumulée de 7,6 %, progresse pour sa part pour la deuxième année consécutive et confirme sa place de radio de proximité. La place singulière de France Culture au sein du paysage radiophonique attire de nouveaux publics avec désormais 9,6 % d’audience cumulée sur 3 semaines (soit +0,5 pt). France Musique atteint en 2014 l’objectif fixé dans le PAP, avec 11,2 % d’audience cumulée sur 3 semaines en 2013 (hausse significative de 1,3 point), démontrant ainsi sa capacité à fidéliser son public. Enfin, les audiences du Mouv’ sur 2014 demeurent constantes (0,4 %). À noter que la programmation musicale de l’antenne a été largement renforcée la deuxième partie de l’année – atteignant près de 70 % du temps d’antenne pour accompagner la transformation de Le Mouv’ vers Mouv’.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 - Nombre de podcasts téléchargés
 
@@ -1937,7 +1878,6 @@ Ces données s'entendent hors stagiaires et contrats de formation en alternance,
 Sources des données : Radio France rapports d’exécution du COM 2010-2014.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 71 -->
 
 ### INDICATEUR 3.2 Volume d'heures produites et diffusées, rapporté au total des effectifs permanents
 
@@ -1990,7 +1930,6 @@ La réalisation 2014 de l’indicateur « Part des charges de personnel sur les 
 En ce qui concerne l’indicateur de suivi « Nombre d’ETP permanents et non permanents », l’augmentation de +39,1 ETP entre 2013 et 2014 est liée principalement aux recrutements réalisés dans le cadre de la politique des « nouveaux médias » et à l’impact de la mise en année pleine de la création d’une station France Bleu à Saint-Etienne (création à la rentrée 2013).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### Analyse de l’indicateur 3.2
 
@@ -2005,7 +1944,6 @@ L’indicateur « Volume d'heures produites et diffusées, rapporté au total de
 La réalisation de l’indicateur « Part des ressources propres dans les ressources totales » est conforme à la prévision 2014 en raison principalement des bons résultats enregistrés sur les recettes publicitaires. Par ailleurs, Radio France développe et renforce depuis deux ans sa stratégie de diversification de ses activités afin de développer ses ressources propres – à travers notamment la billetterie, les éditions, les locations d’espaces, l’accueil d’événements nouveaux, etc.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 73 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2040,7 +1978,6 @@ La réalisation de l’indicateur « Part des ressources propres dans les ressou
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2067,7 +2004,6 @@ La réalisation de l’indicateur « Part des ressources propres dans les ressou
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 75 -->
 
 <!-- tableau id=p075-t237 pages=75 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2085,7 +2021,6 @@ La réalisation de l’indicateur « Part des ressources propres dans les ressou
 (*) y.c. FDC et ADP
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2106,7 +2041,6 @@ La réalisation de l’indicateur « Part des ressources propres dans les ressou
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 77 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2129,7 +2063,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2166,7 +2099,6 @@ Le montant du PLF a été diminué de 0,7 M€ par rapport à la LFI.
 Le budget 2014 de Radio France a été voté à l’équilibre. La somme effectivement versée à l’entreprise a finalement été inférieure de 1,5 M€ HT au montant prévu en LFI 2014, la LFR du 8 août 2014 ayant opéré une diminution à due concurrence, dans un contexte où la prévision en déficit n’était pas encore connue (travaux de reprévision réalisés en octobre 2014).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 79 -->
 
 <!-- tableau id=p079-t161 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2201,7 +2133,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2233,7 +2164,6 @@ L’année 2014 a été peu favorable au média radio dans son ensemble. Avec un
 France Inter est en baisse légère de 0,3 point tout comme France Info qui recule de 0,3 point également – dans un univers médiatique où la place de l’information est fortement concurrentielle. Ces résultats en année civile recouvrent toutefois une reprise des audiences des deux antennes depuis la mise en place de nouvelles grilles, fortement revues en septembre 2014, et dont les premiers résultats positifs sont apparus dès le dernier trimestre 2014. Sur la vague septembre/octobre 2014, France Inter gagne 1 point d’audience par rapport à la précédente vague Médiamétrie et France Info 0,3 point. France Bleu, avec une audience cumulée de 7,6 %, progresse pour sa part pour la deuxième année consécutive et confirme sa place de radio de proximité. La place singulière de France Culture au sein du paysage radiophonique attire de nouveaux publics avec désormais 9,6 % d’audience cumulée sur 3 semaines (soit +0,5 point). France Musique atteint en 2014 l’objectif fixé dans le PAP, avec 11,2 % d’audience cumulée sur 3 semaines en 2013 (hausse significative de 1,3 point), démontrant ainsi sa capacité à fidéliser son public. Enfin, les audiences du Mouv’ sur 2014 demeurent constantes à 0,4 points. À noter que la programmation musicale de l’antenne a été largement renforcée la deuxième partie de l’année – atteignant près de 70 % du temps d’antenne pour accompagner la transformation de Le Mouv’ vers Mouv’.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 81 -->
 
 ### Les nouveaux médias
 
@@ -2276,7 +2206,6 @@ Les concours publics versés sont passés de 605,5 M€ HT en 2013, décomposés
 Le budget 2014 de Radio France a été voté à l’équilibre. La somme effectivement versée à l’entreprise a  finalement été inférieure de 1,5 M€ HT au montant prévu en LFI 2014, la LFR du 8 août 2014 ayant opéré une diminution à due concurrence, dans un contexte où la prévision de déficit n’était pas encore connue (travaux de reprévision réalisés en octobre 2014).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Radio France présente un résultat d’exploitation négatif d’un montant de -8,2 M€ (après réintégration dans les produits d’exploitation des subventions d’investissement virées au compte de résultat, dont le montant s’élève à 6,4 M€). Celui-ci est en forte diminution par rapport à 2013 (-7,1 M€), ce qui s’explique par :
 
@@ -2303,7 +2232,6 @@ Après prise en compte du Crédit d’Impôt Compétitivité Emploi, qui s’él
 La trésorerie nette au 31 décembre 2014 s'établit à 8,4 M€ contre 23,8 M€ au 31 décembre 2013, soit une diminution de 15,3 M€ imputable aux décaissements intervenus dans la cadre des travaux de réhabilitation de la Maison de la radio.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 83 -->
 
 <!-- tableau id=p083-t140 pages=83 -->
 - **Titre** : Les principales données financières issues du projet de comptes 2014 sont présentées ci-après :
@@ -2340,7 +2268,6 @@ La trésorerie nette au 31 décembre 2014 s'établit à 8,4 M€ contre 23,8 M�
 Les investissements hors réhabilitation se sont élevés à 21,7 M€ en 2014.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p084-t152 pages=84 -->
 - **Titre** : S’agissant du financement de l’investissement nécessaire à la réhabilitation de la Maison de la radio, le tableau ci-dessous présente les réalisés 2011 à 2014 :
@@ -2361,7 +2288,6 @@ Les investissements hors réhabilitation se sont élevés à 21,7 M€ en 2014.
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 844 -->
 
 # Contribution au financement de l'action audiovisuelle extérieure
 
@@ -2378,7 +2304,6 @@ Les investissements hors réhabilitation se sont élevés à 21,7 M€ en 2014.
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Contribution au financement de l'action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2409,7 +2334,6 @@ Les relations entre FMM, Radio France et TV5 Monde ont été formalisées sous l
 Enfin, en mars 2014, la direction de la société a lancé les négociations avec les organisations syndicales d’un accord d’entreprise unique, principal enjeu social du COM.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'action audiovisuelle extérieure PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 87 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2444,7 +2368,6 @@ Enfin, en mars 2014, la direction de la société a lancé les négociations ave
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Contribution au financement de l'action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2471,7 +2394,6 @@ Enfin, en mars 2014, la direction de la société a lancé les négociations ave
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'action audiovisuelle extérieure PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 89 -->
 
 <!-- tableau id=p089-t237 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2489,7 +2411,6 @@ Enfin, en mars 2014, la direction de la société a lancé les négociations ave
 (*) y.c. FDC et ADP
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Contribution au financement de l'action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2510,7 +2431,6 @@ Enfin, en mars 2014, la direction de la société a lancé les négociations ave
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 91 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2541,7 +2461,6 @@ Enfin, en mars 2014, la direction de la société a lancé les négociations ave
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Contribution au financement de l'action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p092-t161 pages=92 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2576,7 +2495,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 93 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2622,7 +2540,6 @@ L’année 2014 s’est inscrite dans le cadre du Contrat d’Objectifs et de Mo
 - Le développement des nouveaux médias ; Après la refonte des sites internet des 3 antennes de FMM en 2013 (et début 2014 pour RFI), le groupe a poursuivi en 2014 la mise en œuvre progressive de sites et d’applications dédiées au service de ces mêmes antennes et accessibles sur tous les nouveaux supports de diffusion ainsi que son développement sur les réseaux sociaux (Facebook, Twitter) et plate-formes partenaires (YouTube, iTunes, MSN, etc.) ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Contribution au financement de l'action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - L’accompagnement des virages technologiques avec notamment la migration progressive en haute définition (HD) des équipements de production et diffusion TV au cours de l’année 2014 ainsi que le renouvellement des décors des studios ;
 
@@ -2651,7 +2568,6 @@ Les principaux facteurs d’évolution entre 2013 et 2014 sont les suivants :
 - une augmentation du coût des grilles de programme de 4,8 M€ (+2,9 %) dans le cadre d’une actualité internationale très soutenue tout au long de l’année 2014, du renforcement des grilles et contenus des différentes antennes et du glissement de la masse salariale dans la mesure où les programmes sont essentiellement réalisés par les équipes de journalistes et techniciens en interne;
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 95 -->
 
 - une diminution des coûts de distribution et de diffusion grâce aux économies générées dans le cadre de la renégociation de contrats, à l’optimisation de la diffusion radio par satellite et à l’effet d’aubaine d’un taux de change $/€ favorable (pour les contrats libellés en dollars). Ces économies ont permis notamment de financer le coût de la diffusion de France 24 sur la TNT en Île-de-France ainsi que l’extension de la couverture géographique de la chaîne à l’étranger ;
 
@@ -2670,12 +2586,10 @@ Conformément à ses engagements, France Médias Monde a réduit en 2014 son tau
 Malgré une progression limitée de l’ensemble de ses ressources (+ 0,5 %), France Médias Monde a pu consolider en 2014 ses acquis et préserver l’essentiel de ses projets de développement grâce à la poursuite de ses efforts d’économies et de productivité, ceci dans le respect d’un résultat net à l’équilibre.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Contribution au financement de l'action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le compte de résultat analytique 2014 de France Médias Monde se présente comme suit :
 
 <!-- p. 97 -->
-<!-- entete-page: PROGRAMME 845 -->
 
 # Institut national de l'audiovisuel
 
@@ -2693,7 +2607,6 @@ Le compte de résultat analytique 2014 de France Médias Monde se présente comm
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Institut national de l'audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2742,7 +2655,6 @@ En 2014, l’INA s’est attaché à poursuivre les objectifs fixés par le COM,
 - l’amélioration de l’efficacité et la qualité de la gestion.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Institut national de l'audiovisuel Programme n° 845 99 -->
 
 Ces priorités sont ici regroupées en trois objectifs.
 
@@ -2773,7 +2685,6 @@ En matière de gestion, les charges d’exploitation de l’Institut progressent
 ### INDICATEUR 3.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2816,7 +2727,6 @@ Concernant la part des fonds menacés de dégradation sauvegardée en numérique
 Fin décembre 2014, le nombre d’heures de programmes audio et vidéo consultables par le grand public s’élevait à 43 344 heures, dont 33 175 heures de programmes de vidéo et 10 169 heures de programmes audio, dépassant ainsi l’objectif fixé dans le PAP 2014.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 101 -->
 
 Le travail d’enrichissement du fonds disponible en ligne sur Ina.fr se poursuit par un étoffement de l’offre « vidéo à la demande »  (fictions et séries, documentaires, collections, animation), un élargissement et une diversification de l’offre audio et le lancement de web productions.
 
@@ -2857,7 +2767,6 @@ Cette progression s’explique notamment par un marché de l’emploi redevenu p
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -2923,7 +2832,6 @@ Commentaires : Les données communiquées n’ont pas fait l’objet d’un audi
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 103 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2946,7 +2854,6 @@ En 2014, la dotation publique totale allouée à l’INA a été réduite de 20,
 En 2014, le chiffre d’affaires commercial de l’INA atteint 38,1 M€, en recul de 1,7 M€ par rapport à 2013 et de 2,4 M€ (5,9%) par rapport à la prévision inscrite au budget 2014.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Cette baisse du chiffre d’affaires est principalement imputable au recul de 1,1 M€ des cessions de droits de la direction des contenus. À périmètre constant, hors réaffectation du chiffre d’affaires de 0,6 M€ des délégations régionales aux directions opérationnelles, la baisse du chiffre d’affaires des cessions de droits atteint 1,7 M€.Cette baisse est essentiellement liée aux ventes de programmes et de l’édition vidéo. Des mesures correctives ont été prises afin d’adapter la politique commerciale aux nouvelles exigences des médias et des modes de diffusion en 2015.
 
@@ -2955,7 +2862,6 @@ Les recettes issues des activités de la direction de l’enseignement de la rec
 Les activités commerciales de la direction des collections progressent, quant à elles, de 0,2 M€ par rapport à 2013 en raison du renouvellement de la convention Radio France et de la progression des cessions d’archive à France télévisions non compris dans le forfait.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 105 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2988,7 +2894,6 @@ Les activités commerciales de la direction des collections progressent, quant �
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3015,7 +2920,6 @@ Les activités commerciales de la direction des collections progressent, quant �
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 107 -->
 
 <!-- tableau id=p107-t237 pages=107 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3033,7 +2937,6 @@ Les activités commerciales de la direction des collections progressent, quant �
 (*) y.c. FDC et ADP
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -3056,7 +2959,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 109 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3087,7 +2989,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p110-t161 pages=110 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3122,7 +3023,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 111 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3156,7 +3056,6 @@ Pour garantir la continuité d’exploitation de l’activité de vente des arch
 Entamée en 2012, la migration sur fichiers de programmes numériques s’est poursuivie en 2014 sur un rythme beaucoup plus soutenu qui a permis de rattraper sur 1 an le retard initial induit par la mise en place tardive du dispositif technique en 2013. 42 087 heures ont été dématérialisées portant le total à 60 803 heures (soit 90 % du volume estimé).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En perpétuelle croissance, les fonds du patrimoine audiovisuel gérés par l’INA sont aujourd’hui principalement alimentés :
 
@@ -3187,7 +3086,6 @@ Sur le plan de la production, l’INA a produit ou coproduit, en 2014, des docum
 Dans le domaine de la formation, l'INA a poursuivi la refonte de son catalogue d’offre de formation professionnelle 2015. Ce nouveau catalogue, sorti début septembre 2014, vise à proposer une offre enrichie et innovante. Il présente 25% de nouveautés, 2 filières totalement remaniées (Gestion de production et Droit de audiovisuel et du numérique), la création du CICP (Certificat Ina de Compétences Professionnelles) qui permet d’acquérir, de consolider et d’évaluer un ensemble de capacités et de connaissances professionnelles (ce CICP rencontre une forte audience auprès des clients de l’INA) et l’intégration de compléments pédagogiques mis en ligne grâce à une plateforme d’e-learning. Par ailleurs, les diplômes Bac+5 “ Ina sup ” dispensées à l’INA ont obtenu le grade de Master, attribué par le Ministère de l’enseignement supérieur et de la recherche.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 113 -->
 
 Afin de renforcer ses activités de formation en se rapprochant au plus près de ses clients, l’INA a inauguré en novembre 2013 un nouveau Centre de formation à Issy-les-Moulineaux, au cœur du quartier d’affaires “ Issy-Val de Seine ”. Ce plateau de plus de 1 000 mètres carrés comprend 10 salles de formation, principalement dédiées aux formations de Management des contenus, de Droit, de Gestion de production, de Journalisme, de Réalisation, mais aussi d’Informatique et de Post-production. Les résultats obtenus grâce à ce nouveau centre de formation apportent un chiffre d’affaires pour une première année d’exploitation de 771 K€, dont plus de 50 % correspondent à une nouvelle offre et 46 % à des clients Média.
 
@@ -3212,7 +3110,6 @@ Les ressources propres de l’INA en 2014 s’établissent à 38,1 M€, en retr
 La direction des Contenus affiche un chiffre d’affaires en décroissance de 1,1 M€ par rapport à 2013. Les cessions d’archives (extraits, intégrales et licences vidéo) perdent 0,6 M€, pour atteindre 10,7 M€. Le chiffre d’affaires des productions audiovisuelles est en net retrait par rapport à 2013 (-0,35 M€) Les éditions multimédia réalisent un chiffre d’affaires inférieur à 2013 de 130 K€. Enfin, le chiffre d’affaires du service des actions culturelles et éducatives est quasiment à l’égal de 2013 (-29 K€).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le chiffre d’affaires de la direction des Collections est en progression de 0,2 M€ par rapport à 2013, à 12,1 M€. Cette légère progression s’explique par la prise en compte du chiffre d’affaires des deux conventions France Télévisions et Radio France en année pleine.
 
@@ -3233,7 +3130,6 @@ Parallèlement, les provisions pour congés payés et pour contentieux diminuent
 Le résultat d’exploitation de l’INA s'élève à -22,4 M€. Le résultat exceptionnel de 7,9  M€ comprend principalement l’étalement de la dotation publique d’investissement pour 5,3 M€ et 2,6 M€ de reprise d’amortissements dérogatoires. Au final, le résultat net de l’INA avant impôt et intéressement s’élève à -14,5  M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 115 -->
 
 <!-- tableau id=p115-t140 pages=115 -->
 - **Titre** : Compte de résultat
@@ -3288,7 +3184,6 @@ La direction des systèmes d’information réalise des investissements pour 6 M
 - 0,8 M€ d’investissements liés à la virtualisation
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - 1 M€ d’investissements liés à la refonte des moyens de stockage pour absorber l’accroissement des volumes
 

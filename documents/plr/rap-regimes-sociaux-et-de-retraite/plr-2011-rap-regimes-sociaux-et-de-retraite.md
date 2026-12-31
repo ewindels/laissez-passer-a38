@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -85,7 +84,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Régimes sociaux et de retraite Mission 7 -->
 
 ### MISSION
 
@@ -96,7 +94,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits 9
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -109,7 +106,6 @@ La mission regroupe les subventions versées par l’État aux principaux régim
 RATP, etc.) ou dans une profession (marins, dispositifs de préretraite et de complément de pension des conducteurs routiers). Le budget de 2011 de la mission Régimes sociaux et de retraite est le troisième à être exécuté dans le cadre des nouvelles règles instaurées par la réforme de 2008 des régimes spéciaux de la SNCF et de la RATP. Cette réforme a notamment modifié les règles de revalorisation des pensions qui étaient jusqu’à présent indexées sur les mesures salariales des entreprises et désormais revalorisées selon la règle de droit commun (indexation sur l’inflation). L’exercice 2011 confirme la tendance, observée depuis 2009, de changements de comportements induits par la réforme, principalement à la SNCF. En effet, la fin des retraites d’office a conduit à un mouvement de décalage des départs : seuls 30% environ des agents de la SNCF en mesure de partir à la retraite en 2011 ont effectivement fait valoir leurs droits à retraite. Le nombre des départs en retraite a ainsi connu une légère diminution en 2011. Les crédits exécutés sur la mission sont supérieurs de 332 M€ aux crédits prévus en loi de finances initiale. Cet écart s’explique en premier lieu par l’imputation sur la mission de la participation du budget général (226 M€) à l’équilibre du compte d’affectation spéciale Pensions pour compenser l’érosion des assiettes de cotisations et contributions employeurs. Il provient par ailleurs du financement de dépenses non prévues en loi de finances pour 49 M€ au total (ancienne caisse autonome mutuelle de retraite pour 35 M€ et caisse de retraite des fonctionnaires de Mayotte pour 14 M€). Il a enfin pour origine une évolution de la subvention aux régimes de retraite de la SNCF et de la RATP (+25M€ au total, en raison notamment d’une évolution défavorable des cotisations), des marins (+20 M€) et des Mines (+14 M€ en raison d’une diminution des compensations attendues). Les indicateurs de performance montrent, pour une grande majorité d’entre eux, une progression au moins égale aux prévisions pour 2011. C’est particulièrement le cas pour les indicateurs de gestion, les coûts des régimes demeurent en effet maîtrisés ans un contexte de baisse de primo-liquidation, particulièrement dans les régimes quasi-éteints. Seuls deux indicateurs relatifs à la récupération des indus sont en retrait par rapport aux prévisions 2011, tout en restant à un niveau très élevé.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS Mission Régimes sociaux et de retraite 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -138,7 +134,6 @@ RATP, etc.) ou dans une profession (marins, dispositifs de préretraite et de co
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -175,7 +170,6 @@ RATP, etc.) ou dans une profession (marins, dispositifs de préretraite et de co
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS Mission Régimes sociaux et de retraite 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -214,7 +208,6 @@ RATP, etc.) ou dans une profession (marins, dispositifs de préretraite et de co
 # PROGRAMME 198
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 Régimes sociaux et de retraite des transports terrestres Programme n° 198 13 -->
 
 ### PROGRAMME 198
 
@@ -231,7 +224,6 @@ RATP, etc.) ou dans une profession (marins, dispositifs de préretraite et de co
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -278,7 +270,6 @@ Le résultat des indicateurs dans lesquels interviennent ces composants doit êt
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Régimes sociaux et de retraite des transports terrestres CRÉDITS DU PROGRAMME Programme n° 198 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -321,7 +312,6 @@ Le résultat des indicateurs dans lesquels interviennent ces composants doit êt
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -356,7 +346,6 @@ Le résultat des indicateurs dans lesquels interviennent ces composants doit êt
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Régimes sociaux et de retraite des transports terrestres CRÉDITS DU PROGRAMME Programme n° 198 17 -->
 
 <!-- tableau id=p017-t236 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -374,7 +363,6 @@ Le résultat des indicateurs dans lesquels interviennent ces composants doit êt
 (*) y.c. FDC et ADP
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -405,7 +393,6 @@ Le résultat des indicateurs dans lesquels interviennent ces composants doit êt
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 198 Régimes sociaux et de retraite des transports terrestres 19 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -429,7 +416,6 @@ Action n°04 (13,51 %)
 Action n°05 (4,98 %)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -452,7 +438,6 @@ ACTION n° 04 : Régime de retraite du personnel de la RATP
 ACTION n° 05 : Autres régimes
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -485,7 +470,6 @@ A noter : l’accord du 30 mai 2011 a repoussé l‘âge de départ en CFA de 55
 L’évolution de la situation économique et ses répercussions sur l’ensemble du transport routier ont permis une augmentation de près de 3 % des recrutements totaux par rapport à l’année 2010. Les embauches de jeunes conducteurs dans le cadre du CFA ont augmenté de 4 % en 2011 en dépassant le niveau de 2009. Le ratio d’embauches de jeunes conducteurs liées au CFA a augmenté en 2011 de près de 9 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### OBJECTIF n° 2 : Contribuer à l’équilibre du régime de retraite de la SNCF, avec un objectif d’efficacité de gestion
 
@@ -540,7 +524,6 @@ Commentaires techniques
 Source des données : CPRPSNCF
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -587,7 +570,6 @@ Source des données : CRPRATP
 Cet indicateur rapporte les frais de personnel (coûts directs) au nombre de liquidations effectuées sur l'année.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 3.3 : Taux de récupération des "indus"
 
@@ -616,7 +598,6 @@ La conjugaison des variations des charges et du nombre de dossiers traités en 2
 La baisse de cet indicateur en 2011 est liée à une hausse du nombre d’indus générés due essentiellement à la découverte d’indus frauduleux, à la suite de contrôle interne, tandis que le montant d’indus recouvrés est resté stable.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -661,7 +642,6 @@ La baisse de cet indicateur en 2011 est liée à une hausse du nombre d’indus 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p026-t131 pages=26 -->
 - **Titre** : Crédits de paiement
@@ -690,7 +670,6 @@ Les ouvertures résultent essentiellement d’une revalorisation des retraites s
 La réserve de précaution d’un montant de 190 718 812 € en AE et 190 415 649 € en CP a été totalement levée.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 <!-- tableau id=p027-t170 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -726,7 +705,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -758,7 +736,6 @@ La dotation initiale du budget pluriannuel de la Caisse de prévoyance et de ret
 Pour ce qui concerne les ressources, la baisse significative du produit des cotisations, entre la LFI et l’exécution, est compensée, en quasi totalité, par une hausse de la subvention d’équilibre.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 <!-- tableau id=p029-t131 pages=29 -->
 - **Titre** : Régime de retraite des agents SNCF en M€
@@ -797,7 +774,6 @@ Pour ce qui concerne les ressources, la baisse significative du produit des coti
 Les crédits inscrits sur cette action représentent une dotation d’équilibre calculée notamment sur la base de prévisions démographiques et concernent exclusivement les charges de retraite de la Caisse de retraites du personnel de la RATP. Cette dotation est versée selon un calendrier mensuel préétabli pour des montants correspondant le plus précisément possible aux besoins de la caisse. La dotation budgétaire 2011 de la Caisse de retraites du personnel de la RATP n’intégrait aucune perspective d’adossement. Les versements de fin d’année ont fait l’objet d’une demande d’ajustement émanant de la caisse RATP. Comme dans le cas des agents SNCF, les écarts constatés entre le budget triennal initial 2009-2011 et la LFI 2011 peuvent s’expliquer par la difficulté à prévoir les comportements des agents de la RATP à la suite de la réforme des régimes spéciaux de retraite mise en place en 2008. Par ailleurs, les prévisions de compensation inter-régimes se sont révélées délicates à cause de la difficile estimation de l'extinction progressive de la surcompensation (compensation spécifique entre les régimes spéciaux) d'ici 2012, le taux de surcompensation ayant été modifié entre-temps.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Le tableau suivant compare le compte de résultat prévisionnel du PAP 2011 à celui résultant de l’exécution 2011.
 
@@ -839,7 +815,6 @@ Résultat : -0,7 M€ Les charges de la CRPRATP s’élèvent à 975,9 millions 
 Les crédits destinés aux pensions garanties des anciens agents des chemins de fer d’Afrique (Afrique du Nord, Niger-Méditerranée, réseau franco-éthiopien) ainsi que pour les autres régimes également en extinction (chemin de fer de La Mure et Transports en commun de la région lyonnaise) sont calculés sur la base de prévisions démographiques et versés selon un calendrier trimestriel préétabli mais pour des montants correspondant le plus précisément possible aux besoins des différentes caisses. Figurent également dans l’action 5 du programme 198 les compléments de pension de la CARCEPT ainsi que les congés de fin d’activité des conducteurs du transport routier de marchandises et de voyageurs.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
 <!-- tableau id=p031-t151 pages=31 -->
 - **Titre** : Pour l’ensemble des régimes de l’action 5, les dépenses ont été supérieures aux prévisions de la LFI comme l’indique le tableau suivant :
@@ -873,7 +848,6 @@ La forte différence entre la dotation totale (161,2 M€) et la consommation to
 # PROGRAMME 197
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins Programme n° 197 33 -->
 
 ### PROGRAMME 197
 
@@ -892,7 +866,6 @@ La forte différence entre la dotation totale (161,2 M€) et la consommation to
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -927,7 +900,6 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 ### INDICATEUR 1.3 Taux de recouvrement « global »
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins CRÉDITS DU PROGRAMME Programme n° 197 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -964,7 +936,6 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -993,7 +964,6 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins CRÉDITS DU PROGRAMME Programme n° 197 37 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1009,7 +979,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p038-t236 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1030,7 +999,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins CRÉDITS DU PROGRAMME Programme n° 197 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1053,7 +1021,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1074,7 +1041,6 @@ Action n°01 (100,00 %)
 Action n°03 (0,00 %)
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 197 Régimes de retraite et de sécurité sociale des marins 41 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1085,7 +1051,6 @@ ACTION n° 01 : Pensions de retraite des marins
 ACTION n° 03 : Action sanitaire et sociale des marins
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1149,14 +1114,12 @@ Il s’agit donc du taux de recouvrement brut, directement lisible dans les comp
 Le taux de réalisation à 1 an est une prévision, l’analyse comptable des données étant toujours en cours.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 197 Régimes de retraite et de sécurité sociale des marins 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’objectif visant à optimiser les coûts de gestion du service est entièrement atteint en 2011. Concernant le coût unitaire d’une primo liquidation de pensions de retraite (indicateur 1.1), la diminution des dépenses de personnel a permis de compenser la baisse prévisible du nombre de primo liquidations de retraite. La visibilité sur l’évolution de l’indicateur à compter de 2012-2013 sera plus incertaine du fait de la forte diminution du nombre de liquidations de pensions spéciales (moins de 15 ans de service) suite à la réforme des retraites, qui conduit à une baisse de leur flux annuel qui pourrait être de 30 à 40 %. Par ailleurs, la mise en place du nouveau système information vieillesse Penhir devrait permettre, à terme, de réduire le coût d'une primo-liquidation via une réduction des effectifs, dont le coût moyen est structurellement à la hausse suite au relèvement annuel du taux de cotisation employeur vieillesse pour les fonctionnaires (de l’ordre de 2 à 3 % par an). Concernant les dépenses de gestion pour 1 € de dépenses de pensions (indicateur 1.2), nouvel indicateur inscrit au PAP 2011 en cohérence avec les autres programmes de la mission, le ratio est plus favorable que les prévisions inscrites au PAP 2011. Le coût de gestion s’est en effet réduit par rapport à 2010 (-2 %) alors que parallèlement le volume de prestations servies a progressé sur la même période (+1 %). Ceci résulte à la fois d’une réduction structurelle des dépenses de gestion vieillesse ainsi que de l’évolution des dépenses de prestations, suite à leur revalorisation. Cette tendance devrait se poursuivre au cours des prochains exercices. Enfin, s’agissant du taux de recouvrement global (indicateur 1.3), les cibles fixées au PAP 2011 ont été dépassées. L’achèvement à venir de la modification du traitement des émissions de cotisations et contributions de charges sociales pour les déclarations trimestrielles des services  (passage du trimestre glissant au trimestre civil) permettra de revoir ces cibles à la hausse à partir du PAP 2013.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1182,7 +1145,6 @@ L’objectif visant à optimiser les coûts de gestion du service est entièreme
 La dernière LFR pour 2011 (loi n° 2011-1978 du 28 décembre 2011) a porté une ouverture de crédits afin de permettre à l’ENIM de faire face à une dépense supérieure à celle envisagée en budgétisation au titre de l’action 1. Au 30 septembre 2011, les prévisions de dépenses de pension s’élevaient en effet à 1 082 M€ contre 1 067,7 M€ au budget prévisionnel. Cet écart résulte pour une part de l’effet "base" (niveau effectif de dépenses 2010 plus élevé que celui anticipé au printemps 2010) et, d’autre part, du surcroît de revalorisation 2011 des pensions par rapport au taux prévu (2,1 % au premier avril 2011 au lieu de 1,5 % prévu au moment de la budgétisation). Les neuf euros restant correspondent à une erreur technique dans le versement de la subvention.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 45 -->
 
 <!-- tableau id=p045-t170 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1218,7 +1180,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1261,7 +1222,6 @@ Au total, 11,19 M€ ont été versés à l’ENIM. La différence notable entre
 Le régime social des marins est en déficit structurel avec 30 017 actifs pour 117 765 pensionnés en 2011. Le déficit constaté sur la branche retraite est couvert par le budget de l’État au titre de la solidarité nationale.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 47 -->
 
 A la différence des régimes spéciaux qui sont des régimes d’entreprises, le régime des marins ne dispose pas de données suffisantes sur les comportements individuels pour établir des scénarios d’évolution à court terme des effectifs et des montants basés sur cette approche.
 
@@ -1309,7 +1269,6 @@ Dans l’exécution budgétaire 2011, il n’y a pas de distinction entre les ac
 Dans l’exécution budgétaire 2011, il n’y a pas de distinction entre les actions n° 1 et n° 3, le tout étant porté par l’action n°1.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2011 -->
 
 ## OPÉRATEURS
 
@@ -1340,7 +1299,6 @@ Dans l’exécution budgétaire 2011, il n’y a pas de distinction entre les ac
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2011 fait référence aux plafonds votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificative 2011.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 49 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1366,7 +1324,6 @@ L'exercice 2011 a été marqué par une évolution à la hausse des dépenses de
 Dans l’exécution budgétaire 2011, il n’y a pas de distinction entre les actions n° 1 et n° 3, le tout étant porté par l’action n°1.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2011 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -1421,7 +1378,6 @@ Dans l’exécution budgétaire 2011, il n’y a pas de distinction entre les ac
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 51 -->
 
 <!-- tableau id=p051-t137 pages=51 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1437,7 +1393,6 @@ Dans l’exécution budgétaire 2011, il n’y a pas de distinction entre les ac
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les chiffres indiqués pour la réalisation correspondent à l’effectif au 31 décembre de l’année et non aux ETP présents en moyenne dans l’année. Sur les 427 ETP dans le plafond, 2 ETP sont des mises à disposition remboursées à l’employeur d’origine.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1494,7 +1449,6 @@ Action sanitaire et sociale des marins
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 Régimes de retraite et de sécurité sociale des marins ANALYSE DES COÛTS Programme n° 197 53 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1527,7 +1481,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Les crédits de fonctionnement des services des affaires maritimes inscrits sur le programme «Sécurité et affaires maritimes» (et plus spécifiquement les crédits de formation, d’informatique courant et d’entretien) se déversent pour partie vers le programme «Régimes de retraite et de sécurité sociale des marins», au prorata des ETP affectés aux services des affaires maritimes et travaillant pour le compte de l’opérateur ENIM. Pour rendre compte de l’exécution du programme «Régimes de retraite et de sécurité sociale des marins», le déversement en provenance du programme «Sécurité et affaires maritimes» a été réparti sur les actions 1 et 3 au prorata des dépenses de fonctionnement de ces actions sur les dépenses de fonctionnement total (92 % pour l’action 1 et 8 % pour l’action 3).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite et de sécurité sociale des marins Programme n° 197 ANALYSE DES COÛTS PLR 2011 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1555,7 +1508,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 # PROGRAMME 195
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 57 -->
 
 ### PROGRAMME 195
 
@@ -1572,7 +1524,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1585,7 +1536,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 Les régimes spéciaux de retraite concernés par ce programme ont pour caractéristique commune d’être en rapide déclin démographique. Certains sont quasiment éteints. Cette situation spécifique conduit l’État à leur verser des subventions afin de préserver leur équilibre. Les subventions portées par ce programme constituent ainsi l’expression de la solidarité nationale envers les bénéficiaires de ces différents régimes. En 2011, les subventions versées aux régimes de retraite se sont ainsi élevées à 1.607,0 M€, soit un niveau supérieur aux crédits ouverts en loi de finances initiale d’environ 254 M€. Cet écart comprend 28 M€ de dépenses d’intervention supplémentaires en raison de cessions immobilières réalisées par le régime des Mines pour un montant plus faible que prévu, et 226 M€ de crédits de titre 2 au titre de contributions exceptionnelles au compte d’affectation spéciale "Pensions". En raison de ce financement par la solidarité nationale, l’État demande aux organismes chargés de leur gestion une action efficace réalisée à un coût maîtrisé, mesurée notamment au travers des indicateurs de performance du programme. Afin de mesurer les progrès réalisés, la méthodologie de la plupart de ces indicateurs a été uniformisée au sein de la mission « Régimes sociaux et de retraite » en adoptant les méthodes définies par la direction de la sécurité sociale pour les indicateurs cibles communs des organismes de sécurité sociale. En 2011, les objectifs de performance ont été, pour la plupart des indicateurs, atteints voire dépassés. Lorsque les résultats sont inférieurs aux prévisions fixées dans le projet annuel de performances pour 2011, les indicateurs concernés traduisent néanmoins une amélioration de la performance par rapport aux années passées. Cette performance doit être soulignée dans un contexte de diminution tendancielle du nombre de bénéficiaires qui conduit, en raison de la présence de coûts fixes, à rendre plus exigeante l’atteinte des cibles déterminées à l’horizon 2012.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 59 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1602,7 +1552,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 ### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1635,7 +1584,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 Régimes de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 61 -->
 
 <!-- tableau id=p061-t254 pages=61 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -1664,7 +1612,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1707,7 +1654,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 Régimes de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 63 -->
 
 <!-- tableau id=p063-t236 pages=63 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1728,7 +1674,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 (*) y.c. FDC et ADP
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1767,7 +1712,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 65 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1803,7 +1747,6 @@ Action n°09 (14,05 %)
 Action n°10 (0,85 %)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1824,7 +1767,6 @@ ACTION n° 09 : Contributions exceptionnelles au compte d’affectation spécial
 ACTION n° 10 : Caisse de retraite des fonctionnaires de Mayotte (CRFM)
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 67 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1884,7 +1826,6 @@ Les prévisions pour l’année 2011 ont été réactualisées pour tenir compte
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -1920,14 +1861,12 @@ Pour la retraite des Mines, le ratio apporte le montant recouvré dans l’anné
 Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2011 s’élevait à 49 527 € provisionnés à hauteur de 28 095 €. La méthodologie adoptée par l’APC conduit à ne pas provisionner les créances de l’année, à provisionner les créances de l’année N-1 à hauteur de 50 %, et à provisionner la totalité du montant des créances des années antérieures. Le recouvrement des indus s’effectue souvent de manière échelonnée par prélèvement sur les échéances de la pension de réversion ; les indus constatés en fin d’année N dégradent mécaniquement le taux de recouvrement de l’exercice N.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 69 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Pour le régime de retraite des Mines, les trop-versés correspondent le plus souvent à des prestations servies postérieurement au décès du titulaire. Or, la retraite des Mines est caractérisée par une forte population de retraités résidents à l’étranger (19%) pour lesquels le délai de connaissance des décès est plus long qu’en France. Le nombre de décès enregistrés par le régime minier est supérieur à celui des admissions, le Régime Minier se caractérise par une proportion croissante des veuves (elles y seront majoritaires aux alentours de 2020). Pour les pensions de réversion, il est plus délicat de récupérer les éventuels trop-versés après décès, faute de connaître les héritiers. Dans ces conditions de démographie et de localisation, le nombre de trop-versés a tendance à augmenter d’une année sur l’autre. Pour contrer cette tendance, une enquête d’existence est diligentée chaque année pour les résidents à l’étranger et le versement de la pension est suspendu dès la présomption du décès. A titre d’information, les indus recouvrés en 2011 portaient pour 32 % sur des contrats en cours et pour 68 % sur des contrats annulés. Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de la petite taille de la population des bénéficiaires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1969,7 +1908,6 @@ La LFR pour 2011 (loi n°2011-1978 du 28 décembre 2011) a ouvert 102  M€ de c
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 71 -->
 
 <!-- tableau id=p071-t137 pages=71 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1985,7 +1923,6 @@ La LFR pour 2011 (loi n°2011-1978 du 28 décembre 2011) a ouvert 102  M€ de c
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2106,7 +2043,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^63]: 63 000
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2156,7 +2092,6 @@ Les charges du régime sont légèrement inférieures aux prévisions, la hausse
 Les recettes du régime hors subvention sont inférieures aux prévisions compte tenu de cessions immobilières inférieures aux objectifs de 75 M€. Aucun produit de cession n’a été enregistré en 2011, comme en 2010. Il convient de noter, à la différence de 2010, que le programme de cessions du régime a été relancé en fin d’année 2011, sans toutefois pouvoir générer de recettes sur cet exercice.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La subvention versée par l’État progresse de 14 M€ par rapport aux dotations prévues en LFI. Le régime a bénéficié d’une ouverture en LFR pour 2011.
 
@@ -2210,7 +2145,6 @@ Au 31 décembre 2011, le régime comptait 9 723 pensionnés dont 6 965 de droits
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 75 -->
 
 <!-- tableau id=p075-t190 pages=75 -->
 - **Titre** : La gestion 2011 conduit à un résultat nul. ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
@@ -2253,7 +2187,6 @@ Au 31 décembre 2011, le régime comptait 9 723 pensionnés dont 6 965 de droits
 Le régime comptait 199 bénéficiaires au 31 décembre 2011, dont 50 de droits directs et 149 de droits dérivés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p076-t147 pages=76 -->
 - **Titre** : ACTION n° 07 : Versements liés à la liquidation de l’ORTF
@@ -2296,7 +2229,6 @@ Cette action centralise des crédits destinés à alimenter le CAS Pensions afin
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2011 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 77 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

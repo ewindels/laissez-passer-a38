@@ -84,7 +84,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- tableau id=p004-t221 pages=4 -->
 - **Titre** : Synthèse
@@ -107,7 +106,6 @@ L'exécution 2013 a été marquée par les importantes annulations opérées sur
 Les plafonds d'emplois ont été respectés, ainsi que les crédits du titre 2 accordés en loi de finances initiale, malgré une exécution des schémas d'emplois qui s'est souvent écartée de la prévision. Le plafond d’emploi de la gendarmerie nationale reste sensiblement en deçà de ses objectifs en dépit d’une exécution correcte du schéma prévu. Malgré la volonté initialement affichée de renforcer les effectifs assurant la mission, le schéma d’emploi du programme 176-Police nationale est nettement sous-exécuté et présente donc moins d'effectifs physiques en fin d'exercice qu'au début. Dans une moindre mesure, l’exécution du schéma d’emploi du programme 207-Sécurité et éducation routières, a également rencontré des difficultés.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SECURITE 5 -->
 
 La Cour renouvelle ses inquiétudes, exprimées déjà au titre de l'exercice précédent, sur les conséquences d'une compression des dépenses hors titre 2 par la hausse des dépenses du titre 2,. Cet effet d'éviction, créant une tension sur les dépenses hors titre 2, se double, au niveau de la structure de dépenses des principaux programmes de la mission, d’un report de l'investissement (titre 5) pour assurer les dépenses de fonctionnement courant (titre 3). La question du maintien de la capacité opérationnelle des forces de sécurité à assurer l’intégralité de leurs missions au cours des exercices futurs continue donc de se poser, compte tenu de la faiblesse de l'investissement  et de l’absence de corrélation entre la programmation des crédits du titre 2, en hausse, et celle des crédits hors titre 2, en baisse ou au mieux stabilisés. Cette situation conduit la Cour à s’interroger sur la cohérence et la sincérité du budget de la mission.
 
@@ -126,7 +124,6 @@ La Cour formule six recommandations principales au titre de 2013 :
 -4. mettre fin aux mises à disposition gratuites de personnels de la police nationale ;
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 -5. fonder en droit les dépenses fiscales relatives aux indemnités des réservistes et aux indemnités journalières d’absence temporaire (IJAT) ; les détailler dans les documents budgétaires ainsi que les indemnités versées aux gendarmes participant à des opérations extérieures (OPEX) ;
 
@@ -145,7 +142,6 @@ En 2013, l'architecture de la mission a connu une évolution. Compte tenu du rat
 En 2013, la mission représentait en loi de finances initiales, 17,621 Md€ d'autorisations d’engagement et 17,620 Md€ de crédits de paiement. La répartition était la suivante :
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t179 pages=8 -->
 |  | AE | CP |
@@ -170,7 +166,6 @@ Le programme Gendarmerie nationale se décompose en dix BOP. Au niveau central, 
 Ainsi que la Cour l'avait déjà relevé l'an passé, malgré cette organisation, les flux financiers des deux programmes restent faiblement déconcentrés, avec des crédits qui, sur le plan budgétaire, sont majoritairement gérés en administration centrale. Il en va ainsi pour  la totalité des crédits du titre 2, qui représentent 15,425 Mds€ soit 87,6 % des crédits de la mission ; les crédits hors titre 2 restent gérés budgétairement en administration centrale dans une proportion de 42 % dans la gendarmerie nationale et 57 % dans la police nationale. En 2014 la situation n’évoluera pas.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SECURITE 9 -->
 
 La mission reste donc fortement marquée par le poids des administrations centrales dans la gestion budgétaire de moyens humains importants qui tendent à se renforcer. Le plafond d’emplois affiché dans le projet annuel de performance pour le programme 176 était en baisse à 142 317 ETPT, mais avec un schéma d’emplois positif de 288 ETP. Pour le programme 152, le plafond était en hausse à 97 093 ETPT, avec un schéma d’emplois positif de 192 ETP.
 
@@ -181,7 +176,6 @@ Le choix d’un rattachement du programme 207 à la mission Sécurité plutôt q
 Ce mouvement préfigure les réaménagements qui interviendront au sein de la mission en 2014 suite à la réorganisation du ministère mise en œuvre par le décret n° 2013-728 du 12 août 2013. Outre les évolutions déjà engagées vers une plus grande mutualisation et un rapprochement de certains services (extension des missions  de la direction de la coopération internationale - DCI - , créée en 2010,  à l’ensemble de la coopération technique du ministère et plus seulement de la police et de la gendarmerie, création au 1er janvier 2014 du service de l’achat, des équipements et de la logistique de la sécurité intérieure - SAELSI -, objectif de mutualisation des moyens héliportés de la gendarmerie et de la sécurité civile), le programme 161-Sécurité civile rejoindra en 2014 la mission.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## I - LES DEPENSES DE L’EXERCICE ET LA GESTION DES CREDITS
 
@@ -225,7 +219,6 @@ Ce mouvement préfigure les réaménagements qui interviendront au sein de la mi
 (Source : Cour des comptes d’après données DEPAFI)
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SECURITE 11 -->
 
 La mission a engagé 17,657 Md€ d’AE et dépensé 17,519 Md€ de CP. Ces consommations ont dépassé l’autorisation initiale en AE mais lui sont restées inférieures en CP.
 
@@ -240,7 +233,6 @@ D’importants reports d’AE sont intervenus tant au programme 176 qu’au prog
 Sur les programmes 207-Sécurité et éducation routières et 152-Gendarmerie nationale les soldes de CP disponibles en fin d’exécution sont faibles (respectivement 0,63 et 1,95 M€). Compte tenu du volume de crédits confiés au gestionnaire du programme 152, cette gestion tendue des crédits disponibles mérite d’être relevée.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En sens inverse, 16,1 M€ de CP, dont 10,4 M€ de crédits du titre 2, sont encore disponibles en fin d’exécution au programme 176. La DGPN demande un report en fongibilité asymétrique de ces crédits hors titre 2 pour 2014.
 
@@ -249,7 +241,6 @@ En sens inverse, 16,1 M€ de CP, dont 10,4 M€ de crédits du titre 2, sont en
 Le tableau ci-après reprend les données d’exécution des deux principaux programmes de la mission sur la période 2011-2013. La neutralisation des effets de périmètre liés au rattachement du programme 207-Sécurité et éducation routières permet d’établir une comparaison des différents titres quant à la dynamique de la dépense.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SECURITE 13 -->
 
 <!-- tableau id=p013-t192 pages=13 -->
 - **Titre** : Dépenses de la mission Sécurité, en CP, de 2011 à 2013
@@ -286,12 +277,10 @@ La Cour renouvelle pour 2013 le constat opéré l’an dernier d’une compressi
 Parallèlement, les crédits hors titre 2 continuent à subir une érosion régulière, spécialement ceux du titre 5. Les crédits du titre 3 du programme 152-Gendarmerie nationale ont ainsi légèrement augmenté par rapport à l’exercice 2012 mais sont restés en-deçà du volume exécuté en 2011. Ils ont continué de baisser sur le programme 176-Police nationale. S’agissant des crédits du titre 5, leur légère augmentation n’a pas compensé l’affaissement observé depuis plusieurs exercices. Le sous-investissement chronique observé régulièrement par la Cour se poursuit. Le risque est de plus en plus grand d’aboutir à l’impossibilité, à terme, de maintenir la capacité opérationnelle des forces de sécurité à assurer leur mission.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 De 2006 à 2013 les dépenses du titre 2 de la police nationale ont crû de 23 %, celles de la gendarmerie de 16 %. Parallèlement, les dépenses inscrites sur les autres titres ont décru respectivement de -20 % et -18 %. Les courbes ci-après illustrent le phénomène d’éviction des dépenses hors titre 2 par les dépenses du titre 2, constaté en programmation sur moyenne période.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SECURITE 15 -->
 
 Évolution comparée des crédits consommés sur le titre 2 et hors titre 2
 
@@ -322,7 +311,6 @@ P176 T2
 (Source : CBCM)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Nota : les dépenses de titre 2 incluent les dépenses au CAS Pensions et n’intègrent donc pas l’impact différent des variations des taux sur les deux
 
@@ -343,7 +331,6 @@ Les principaux transferts de l’exercice ont concerné le rattachement du progr
 En construction budgétaire au moment du projet de loi de finances initiale, le programme 207  a été doté de 77,2 M€ en crédits du titre 2 pour la prise en charge de ses emplois, auparavant imputée sur le programme support du ministère de l’écologie (programme 217-Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de la mer). Cette budgétisation s’avérait insuffisante compte tenu des besoins et le gestionnaire en avait alerté les secrétariats généraux des deux ministères1. La tension qu’a connue le programme dans l’exécution de son titre 2 durant l’exercice avait donc été anticipée (cf. infra).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SECURITE 17 -->
 
 b) Les personnels mis à disposition
 
@@ -356,7 +343,6 @@ La direction générale de la police nationale indique qu’en 2013, 346 personn
 [^1]: 1 Le besoin a été arbitré en réunion interministérielle en août 2012, la DSCR n’étant pas représentée. 1 526 ETPT ont été transférés en plafond d’emplois mais la masse salariale transférée ne correspondait qu’aux 1428 ETPT alors présents, sans tenir compte du recrutement de 45 inspecteurs qui était programmé. Le programme 217 a ainsi été « débasé » d’un montant inférieur aux besoins réels et la charge de couverture a été reportée sur le budget général via le décret d’avance. Le programme 217 termine l’exercice 2013 avec un solde positif de 6,9 M€ de crédits du titre 2. 2 Présidence de la République, Premier ministre, associations, mutuelles de la police, conseil général des Hauts-de-Seine, etc.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 2 - Une programmation fortement contrainte hors titre 2
 
@@ -367,7 +353,6 @@ La progression des autorisations ouvertes en loi de finances initiale apparaît 
 [^3]: 3 Cette précision n’ayant pas été apportée l’an passé, il n’est pas possible de déterminer l’évolution de ce nombre d’une année sur l’autre.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SECURITE 19 -->
 
 Progression 2012-2013 des autorisations de crédits en loi de finances
 
@@ -397,7 +382,6 @@ Dès la programmation, la forte tension sur les crédits hors titre 2 pouvait ê
 Compte tenu d’une exécution difficile en 2012 pour les crédits du titre 2 du programme 176-Police nationale, puisqu’il avait fallu abonder le programme de 34,85 M€ en fin d’exercice par décret d’avance, la loi n° 2012-1509 de finances initiale pour 2013 a accordé un « rebasage » significatif des crédits du titre 2 de 341 M€ de crédits supplémentaires (+ 4,1%). Cette progression s’est faite en contrepartie d’une baisse de 2 % des crédits hors titre 2 (après la baisse de 6,4 % des crédits hors titre 2 déjà  observée entre 2010 et 2011).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le programme 152-Gendarmerie nationale, dont l’exécution 2012 avait été marquée par une moindre tension en crédits du titre 2 mais un dégel important de la réserve en crédits hors titre 2 dès le début de l’exercice, finalement consommée à 93,5 %, a connu pour sa part une moindre progression de ses crédits du titre 2, en contrepartie d’une hausse très limitée de ses crédits hors titre 2 (0,9 %), qui n’a pas permis de retrouver le niveau de 2011.
 
@@ -408,7 +392,6 @@ D’une manière générale, la forte contrainte sur les crédits hors titre 2 a
 Au moment où le DPG était soumis à l’avis du CBCM, une décision de mise en réserve complémentaire de crédits hors titre 2 avait été prise et venait alourdir les contraintes de gestion sur ces crédits, les arbitrages définitifs quant au volume exact de crédits gelés et aux dépenses sur lesquelles il faudrait les faire porter n’ayant pu être totalement arrêtés.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SECURITE 21 -->
 
 La même contrainte était portée sur la programmation des crédits hors titre 2 de la gendarmerie nationale. La tension sur la programmation conduisait d’emblée la direction générale de la gendarmerie nationale à demander un dégel de 2 M€ sur la réserve de précaution dès le début de l’exercice. Par ailleurs, la programmation sur le titre 5 s’avérait très inférieure aux besoins réels estimés4. Le CBCM relevait que la programmation ne comportait aucun investissement significatif dans les domaines informatique et immobilier et qu’aucun renouvellement des moyens automobile et motocycliste n’était prévu. Il émettait cependant un avis favorable avec observation à la programmation.
 
@@ -425,7 +408,6 @@ La gestion en cours d’exercice a été marquée par les fortes tensions sur le
 [^4]: 4 La DGGN évalue ses besoins en crédits du titre 5 à 522 M€, répartis entre investissement immobilier (325 M€), équipement et logistique (147 M€), systèmes d’information et de communication (50 M€). Pour ces trois rubriques de dépenses, la programmation en AE pour 2013 s’élevait à seulement 170 M€, soit une couverture de 32,6 % du besoin.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 a) Le programme 176-Police nationale
 
@@ -456,7 +438,6 @@ S’agissant des crédits du titre 2, dont le « rebasage » en loi de finances 
 A la différence de l’exercice précédent, où aucune de ces autorisations parlementaires n’avait été respectée, le programme respecte cette année à la fois son plafond d’emploi et son enveloppe de crédits du titre 2. Au total, le programme a restitué 154,3 M€ de crédits du titre 2, essentiellement à travers le décret d’avance n° 2013-1072 du 28 novembre 2013 (-33,3 M€), le décret d’annulation n° 2013-1252 du 23 décembre 2013 (-36,3 M€) et surtout la correction technique sur le CAS Pensions introduite en loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 (-85,2 M€). Même à l’issue de ces différentes annulations, il reste encore un solde de 10,4 M€ de crédits du titre 2 sans emploi en fin d’exercice dont le report en fongibilité asymétrique, comme il a été dit, est demandé.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SECURITE 23 -->
 
 Le gestionnaire minimise l’importance de ces annulations en renvoyant au volume de crédits annulés du fait des mesures touchant la correction sur le CAS Pensions. Il apparaît cependant que le besoin de crédits du titre 2 a été surévalué sur la base de l’exercice 2012 où 34,84 M€ de crédits du titre 2 avaient été accordés au programme par le décret d’avance n°2012-1333. La Cour relève que, malgré la surbudgétisation des crédits du titre 2 du programme en 2013, la loi n° 2013-1278 de finances initiale pour 2014 accorde une nouvelle augmentation de ces crédits au gestionnaire avec une autorisation initiale en hausse de 1,42 % par rapport à celle de 2013. Ces autorisations successives ne semblent pas œuvrer dans le sens d’une meilleure discipline budgétaire quant à l’emploi de ces crédits.
 
@@ -497,7 +478,6 @@ S’agissant des dépenses hors titre 2, l’exécution s’est faite sous forte
 [^5]: 5 Données CBCM au 03/02/2014.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SECURITE 25 -->
 
 Le sur-gel de février (14,5 M€) a porté à nouveau sur la gendarmerie mobile et, pour le reste, sur le fonctionnement courant dans les BOP régionaux (hors dépenses obligatoires). Les responsables de BOP ont reçu des « renotifications » d'enveloppes.
 
@@ -510,7 +490,6 @@ c) Le programme 207-Sécurité et éducation routières
 Le responsable de programme avait à exécuter les dépenses du titre 2 pour la première fois en 2013 puisque celles-ci étaient auparavant sous la responsabilité du responsable du programme 217 (cf. supra). Compte tenu d’une enveloppe initiale de crédits du titre 2 dont l’insuffisance était anticipée, le CBCM a demandé en ouverture d’exercice un gel conservatoire de 3,8 M€ sur les crédits hors titre 2, en garantie pour le titre 26. En cours d’exercice, le besoin en crédits du titre 2 a conduit à abonder le programme à hauteur de 3 M€ par le décret d’avance n° 2013-1072 du 28 novembre 2013.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t239 pages=26 -->
 - **Titre** : Détail de l’exécution du programme 207-Sécurité et éducation routières
@@ -539,7 +518,6 @@ S’agissant des dépenses hors titre 2, le programme connaît une érosion rég
 [^6]: 6 La même mesure a été mise en place en 2014 avec une demande de gel conservatoire de 5 M€. 7 Sur ce solde d’AE non consommées, 1,1 M€ faisaient l’objet d’une affectation en fin d’exercice.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SECURITE 27 -->
 
 ###### 2 - Des restitutions inégales de la réserve de précaution
 
@@ -567,7 +545,6 @@ Proportion des crédits gelés en 2013 par rapport à la loi de finances
 Le tableau ci-après décrit l’intégralité des mouvements affectant la réserve au cours de l’exercice, par programme et sur l’ensemble de la mission :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t197 pages=28 -->
 - **Titre** : Mouvements affectant la réserve au cours de l’exercice 2013
@@ -613,7 +590,6 @@ Le tableau ci-après décrit l’intégralité des mouvements affectant la rése
 Compte tenu de ces mouvements, la proportion des annulations et des restitutions par programme ressort de la façon suivante.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SECURITE 29 -->
 
 <!-- tableau id=p029-t188 pages=29 -->
 - **Titre** : Restitutions et annulations ayant affecté la réserve en 2013
@@ -641,7 +617,6 @@ Le solde de la réserve ainsi que les proportions d’annulations et de restitut
 La mission a connu d’importantes annulations de crédits (147,12 M€ en AE et 157,04 M€ en CP) par la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013. Ces annulations, dont une large part était due à la correction technique sur le CAS Pensions, se sont essentiellement imputées en volume sur le programme 176 (pour un total de 124,4 M€ (CP) dont 85,2 M€ en titre 2) et, dans une moindre mesure sur le programme 152 (24,3 M€ (CP) dont 1,3 M€ en titre 2). Proportionnellement, l’annulation était cependant la plus importante pour le programme 207-Sécurité et éducation routières dont 9 % des CP hors titre 2 (8,37 M€) ont été ainsi annulés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Auparavant, le décret d’avance n° 2013-1272 du 28 novembre 2013 était venu abonder le programme 207 à hauteur de 3 M€ en titre 2, tandis que le programme 176-Police nationale était amputé de 33,3 M€ de crédits du même titre. 36,3 M€ de crédits du titre 2 ont à nouveau été annulés pour le programme 176 par le décret n°2013-1252 du 23 décembre 2013.
 
@@ -656,7 +631,6 @@ Les transferts et virements concernant le programme 152-Gendarmerie nationale so
 Sur le programme 207-Sécurité et éducation routières, un transfert sortant de 0,98 M€ et 1 ETPT a été réalisé à destination du programme 217-Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de la mer, dans le cadre de la mise en œuvre de la convention associant le ministère de l’intérieur et le ministère de l’écologie suite au transfert de la DSCR.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SECURITE 31 -->
 
 L’ensemble de ces mouvements n’appelle pas de remarque particulière hormis le caractère tardif (dernier trimestre) de beaucoup d’entre eux alors qu’ils pouvaient être anticipés dès avant le début de l’exercice.
 
@@ -671,7 +645,6 @@ Sur le programme 152-Gendarmerie nationale, la mise en œuvre, cette année, d�
 Sur l’ensemble de la mission, aucune dépense habituelle de l’exercice 2013 n’a été reportée sur 2014 et aucune dépense de 2014 n’a été anticipée en 2013.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Selon les services du CBCM, les charges à payer automatiques8 se sont élevées pour l’exercice à 15,56 M€ sur le programme 176 et 22,32 M€ sur le programme 152, soit un total de 37,88 M€ moins élevé qu’en 2012 (48,29 M€). Sur le programme 176, il s’est agi essentiellement de dépenses de fonctionnement courant dans les SGAP.
 
@@ -707,7 +680,6 @@ Pour le programme 207-Sécurité et éducation routières, les charges à payer,
 [^8]: 8 Service fait enregistré au 31 décembre de l’exercice, mais sans ordre de paiement à cette date. 9 Charges calculées d’après les restitutions locales des services comptables sur les charges susceptibles d’être exigées au titre de l’exercice et validées manuellement par les services gestionnaires.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SECURITE 33 -->
 
 ## II - LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -720,7 +692,6 @@ Ainsi qu’il a été rappelé précédemment, les crédits du titre 2 accordés
 Malgré cette hausse de la consommation de crédits du titre 2, la mission sous-exécute son plafond d’emplois, en hausse dans la loi de finances initiale par rapport à 2012. Au terme de l’exercice, le plafond exécuté est même légèrement inférieur à celui de 2012, en dépit du rattachement du programme 207.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Plafond d’emplois par programmes de la mission Sécurité et exécution
 
@@ -756,7 +727,6 @@ Le plafond d’emplois autorisés de la mission  a augmenté en 2013 sous le dou
 [^10]: 10 Répartitions indicatives par programmes du plafond ministériel d’emplois
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SECURITE 35 -->
 
 Les plafonds d’emplois de tous les programmes ont été sous-exécutés. Sur le programme 152-Gendarmerie nationale, cette sous-exécution a atteint des niveaux particulièrement importants (-1 812 ETPT), comparables à ceux constatés en 2011. Sur le programme 176-Police nationale, la sous-exécution a été moindre. Elle n’a pas été négligeable sur le programme 207-Sécurité et éducation routières (5,4 % des ETPT prévus). Ces sous-exécutions recouvrent des réalités différentes mais posent la question du respect de l’autorisation parlementaire initiale dans la gestion des effectifs alors même que les crédits du titre 2 ont été exécutés en hausse sensible.
 
@@ -769,7 +739,6 @@ Malgré une autorisation initiale favorable, le schéma d’emplois prévu n’e
 [^11]: 11 En tenant compte de la réintégration des 1045 personnels mis à disposition pour la surveillance des installations nucléaires au programme 152, le plafond d’emplois du programme évolue de +193 ETPT, ce qui accentue encore la baisse du plafond de la mission, à périmètre constant (-1159 ETPT).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Programme 176. Schémas d’emplois prévu et exécuté en 2013 (hors
 
@@ -791,7 +760,6 @@ Les prévisions de sorties, qui étaient affichées en hausse très sensible dan
 D’une manière générale, le gestionnaire est parvenu à rester sous son plafond d’emplois grâce à une augmentation, non anticipée, de départs en fin d'année. En cours d’exercice le plafond d’ETPT a en effet failli être dépassé compte tenu de départs en retraite moins nombreux qu’anticipés ; en juin, le recrutement de 932 gardiens de la paix avait été prévu, mais, compte tenu de la situation, le CBCM a refusé de viser ce recrutement dont le nombre avait été ramené à 557 gardiens. Un redéploiement du plafond d’emplois ministériel au bénéfice du programme 176 a alors été négocié avec la direction du budget et le CBCM a reçu instruction de viser le recrutement à la fin de juillet. Par la suite, un retour à des sorties plus conformes aux prévisions a permis au gestionnaire de rester sous le plafond initial. Au final la police nationale est donc restée sous son plafond d’ETPT mais sans avoir réalisé son schéma d'emploi. Par ailleurs, contrairement à l'intention affichée au moment de la discussion budgétaire, le programme n'a pas créé de nouveaux emplois mais en a détruit.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SECURITE 37 -->
 
 Dans le document prévisionnel, le GVT positif avait été réévalué à 1,9 % contre 1,6 % au cours de l'année précédente, sur la base de l'exécution réalisée. Le solde du GVT s'établissait ainsi à 43,2 M€, entre un GVT positif calculé à 83,7 M€ et un GVT négatif minorant la masse salariale de 40,5 M€. En exécution, le GVT réalisé ressort à 1,41 %, très en recul par rapport à la prévision. Il ressort des informations fournies à la Cour que le taux du GVT exécuté en 2013 s’est avéré atypique en raison de la réforme de la catégorie B en 2011. Les reclassements opérés dans la nouvelle grille ont réduit les avancements d’échelon en 2013. Le gestionnaire annonce que, pour la programmation 2014, un GVT positif de 1,78 % a été prévu.
 
@@ -802,7 +770,6 @@ La direction souligne également un problème de traitement des carrières de ce
 La répartition par catégories d’emplois exécutés est conforme au tableau ci-après.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t190 pages=38 -->
 - **Titre** : Répartition des effectifs réalisés au programme 176 en 2013
@@ -826,7 +793,6 @@ b) Le programme Gendarmerie nationale
 Au cours de l'exercice 2013, la direction générale de la gendarmerie nationale a réalisé son objectif de schéma d'emplois à 3 ETP près (hors transferts) malgré une exécution des entrées et des sorties très peu en rapport avec la prévision.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SECURITE 39 -->
 
 Programme 152. Schéma d’emplois prévu et exécuté en 2013 (hors
 
@@ -848,7 +814,6 @@ Si la réalisation du schéma d’emplois est à mettre à l’actif du gestionn
 La répartition des effectifs selon les catégories d'emploi est conforme au tableau suivant.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t190 pages=40 -->
 - **Titre** : Répartition des effectifs réalisés au programme 152 en 2013
@@ -873,7 +838,6 @@ Le GVT positif avait été calculé dans les documents prévisionnels à 1,9 % ;
 Une enveloppe de 31,5 M€ avait été également programmée au titre des mesures catégorielles, destinée à financer l'extension en année pleine du plan d'adaptation des grades aux responsabilités exercées (PAGRE), l'application des dispositions relatives au nouvel espace statutaire (NES) visant à rapprocher le corps de sous-officiers de gendarmerie et le corps d'encadrement et d'application de la police, et la revalorisation de l'indemnité de sujétions spéciales police des officiers supérieurs. La direction annonce une exécution en tous points conforme à la prévision.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SECURITE 41 -->
 
 <!-- tableau id=p041-t224 pages=41 -->
 - **Titre** : Exécution des mesures catégorielles du programme 152 en 2013
@@ -898,7 +862,6 @@ Le programme était donc doté de 1526 emplois à compter de 2013, il affichait 
 Cependant, il est rapidement apparu que ce schéma d'emplois ne pourrait être réalisé sans réduire les effectifs des inspecteurs du permis de conduire. Or, une telle décision paraissait impossible compte tenu de l'allongement des délais de présentation aux examens du permis de conduire qui en aurait résulté. L'effort de réduction des emplois a été reporté sur le programme 216 et l'objectif du schéma d'emplois a été ramené à -6. Jusqu'au mois de décembre, le schéma d'emplois a été exécuté conformément à la prévision mais en fin d'exercice la démission du DSCR et le départ imprévu de six agents détachés au ministère de l'écologie a conduit à une sur-exécution du schéma initialement fixé.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t191 pages=42 -->
 - **Titre** : Programme 207. Schéma d’emplois prévu et exécuté en 2013
@@ -922,7 +885,6 @@ Comme il a déjà été précisé, un complément de crédits de 3 M€ a été 
 L'an passé, la Cour avait relevé qu’entre 2008 et 2012, les crédits du titre 2 (CAS Pensions inclus) consommés par les programmes 152-Gendarmerie nationale et 176-Police nationale avaient progressé respectivement de 9,2 % et 12,9 % alors que, dans le même temps, les effectifs réalisés (ETPT) diminuaient respectivement de 5,3 % et de 2,5 %. L'exercice 2013 n’infirme en rien cette tendance. La progression des crédits du titre 2 continue sur les deux programmes, en l’absence de corrélation entre les dépenses de personnel et les moyens accordés.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SECURITE 43 -->
 
 Evolution de l’effectif rémunéré et part des dépenses du titre 2 dans les programmes 176-Police nationale et 152-Gendarmerie nationale, de 2006
 
@@ -949,7 +911,6 @@ Il est paradoxal, par exemple, que le schéma d’emplois du programme 176-Polic
 [^12]: 12 De 2009 à 2013 le taux d'absentéisme dans la police nationale pour maladie ordinaire, congés de longue maladie, congés de longue durée, blessures ou accident a plus que doublé, passant de 2,3 % à 5,1 %.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### B - Une tension générale sur le fonctionnement courant reportée sur l’investissement
 
@@ -1053,7 +1014,6 @@ En loi de finances initiale, seuls les crédits votés pour le programme 176-Pol
 En exécution, seuls les programmes 176-Police nationale et 207-Sécurité et éducation routières  respectent cette contraction de 7 % de la dépense. Cependant un dépassement des crédits votés en loi de finances initiale est constaté pour le programme 176, tandis que les crédits initialement votés du programme 207 sont sous-exécutés. Le programme 152, quant à lui, s'inscrit en hausse de 3 % quant aux dépenses du titre 3, avec un dépassement de 4,1% de l’autorisation initiale.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Crédits de paiement exécutés au titre du fonctionnement courant
 
@@ -1099,7 +1059,6 @@ Les écarts successifs entre l'autorisation initiale et l'exécution montrent qu
 Les dépenses du titre 5 de la mission ont été exécutées selon le tableau suivant. Le programme 152-Gendarmerie nationale continue à isoler dans le périmètre de l'investissement des dépenses du titre 3 dites « hors fonctionnement courant ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Evolution des dépenses du titre 5 exécutées sur la mission Sécurité de
 
@@ -1127,7 +1086,6 @@ a) Le programme 176-Police nationale
 Le gestionnaire explique la sous-exécution des CP du titre 5 par l’impact de la mise en réserve, le sur-gel de février 2013, ayant notamment conduit à annuler certaines dépenses prévues pour le renouvellement du parc automobile (11 M€). Il reconnaît par ailleurs que la sous exécution en titre 5 peut être due à l’exécution en titre 3 de crédits initialement budgétés en titre 5 : « Il convient par ailleurs de signaler qu’une part des crédits d’investissement initialement programmés en titre 5 peut être localement exécutée par le comptable en titre 3 (dépenses de maintenance simple notamment) ».
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SECURITE 51 -->
 
 L’important report d'AE concerne, pour la moitié, le projet d'implantation de la direction régionale de la police judiciaire de la préfecture de police sur le site des Batignolles. Les AE auraient dû être consommées en 2012 mais ont été reportées en 2013.
 
@@ -1154,7 +1112,6 @@ Le programme était le seul à engager des crédits d’investissement (113,7 M�
 Le tableau ci-dessous retrace l’exécution des crédits LOPPSI en 2013.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Ecarts entre prévision et exécution 2013 des crédits LOPSI pour le
 
@@ -1209,7 +1166,6 @@ La situation de sous-investissement soulignée par la Cour l’an dernier perdur
 Au niveau immobilier, la contrainte se traduit par la faiblesse des opérations nouvelles. Les consommations d’AE correspondent à la poursuite de mesures programmées antérieurement. Sur les moyens en véhicules et sur les systèmes d’information et de communication, la direction évoque une année presque « blanche » en matière d'investissement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Conformément aux dispositions de l’article 158 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, les AE affectées mais non consommées sur les blindés (97 M€) et sur les hélicoptères (76,8 M€) ne seront pas reportées en 2014 car elles ne sont pas soutenables.
 
@@ -1224,7 +1180,6 @@ L’investissement du programme consiste essentiellement dans l’aménagement e
 Les dépenses d'intervention de la mission Sécurité recouvrent, selon les programmes, des natures de dépenses et des objets différents. Le volume total de crédits dépensés, qui restait limité jusqu'en 2011, s'est accru en 2012 suite au transfert en titre 6 de la subvention versée par le programme 176 au budget spécial de la préfecture de police de Paris (auparavant exécutée en titre 3). Les dépenses se sont encore accrues en 2013 suite au rattachement du programme 207 à la mission et à une hausse conjoncturelle liée à une subvention du programme 176 aux travaux d’aménagement de la ZAC des Batignolles par la ville de Paris.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION SECURITE 55 -->
 
 <!-- tableau id=p055-t275 pages=55 -->
 - **Titre** : Dépenses du titre 6 exécutées par la mission Sécurité de 2011 à 2013
@@ -1259,7 +1214,6 @@ a) Le programme 176-Police nationale
 Les dépenses d’intervention du programme Police nationale n’ont pas changé de périmètre. Elles recouvrent les subventions versées aux organisations syndicales et à l’association sportive de la police nationale (FSPN), la contribution de la France au budget d’INTERPOL et la contribution au budget spécial de la préfecture de police de Paris.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La différence en exécution entre 2011 et 2012 correspondait à la prise en compte, recommandée par la Cour, de la subvention du budget spécial de la préfecture de police à la ville de Paris en titre 6 et non plus en titre 3 comme auparavant. La nouvelle augmentation constatée en exécution en 2013, entraînant un dépassement des crédits initiaux, résulte d'une subvention à la Ville de Paris pour remboursement des frais d'aménagement de la ZAC Batignolles dans le cadre du projet immobilier concernant la direction régionale de la police judiciaire de la préfecture de Paris (DRPJPP). Cette dépense, initialement programmée en titre 5, est conjoncturelle et ne se reproduira donc pas. La subvention au budget spécial de la préfecture de police de Paris a été exécutée conformément à la prévision et n'a pas entraîné de dépassements  à la différence de précédents exercices.
 
@@ -1288,7 +1242,6 @@ Evolution des crédits du titre 6 autorisés et exécutés pour le programme
 La consommation de crédits du titre 6, malgré un ressaut en 2012, atteint son niveau le plus bas sur la période en 2013. Le niveau des AE consommées est particulièrement réduit. Ce constat est corroboré par les chiffres de mises en chantier et livraisons d’Équivalent Unités Logement (EUL) par lesquels la direction mesure les réalisations immobilières concernées.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION SECURITE 57 -->
 
 Mises en chantiers et livraisons d’Équivalents Unités Logement de 2008
 
@@ -1329,7 +1282,6 @@ Quatre types de dépenses sont inscrits parmi les dépenses d'intervention du pr
 Le niveau de dépenses exécutées demeure stable sur les derniers exercices.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ### F - Les dépenses fiscales
 
@@ -1344,7 +1296,6 @@ S'agissant de l'exonération relative aux IJAT, les deux directions s'accordent 
 Le 22 juillet 2013, le procureur général près la Cour a adressé au secrétaire général du ministère et aux responsables de programmes une communication relative au défaut de base juridique des exonérations pratiquées ainsi qu'aux lacunes d'information relatives à ces dépenses dans la présentation des documents budgétaires. Une réponse du 7 octobre 2013 du directeur de cabinet du ministre a reconnu l’insuffisance de la base juridique de l’exonération des IJAT tout en insistant sur le fait que toute évolution sur ce point devait s’accompagner d’une réflexion quant aux effets possibles sur ce qui constitue un élément important de rémunération pour les personnels concernés.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION SECURITE 59 -->
 
 S’agissant de l’exonération relative à la réserve civile, le directeur de cabinet s’appuie sur la décision du ministre de l’économie de 2004, confirmée selon lui par la note de la directrice de la législation fiscale de mars 2012. La Cour a déjà indiqué ne pouvoir se satisfaire de ces réponses.
 
@@ -1363,7 +1314,6 @@ Les opérateurs de la mission sont l’école nationale supérieure de police (E
 Depuis le 1er janvier 2013, l’ENSP assure la formation initiale et continue des officiers de police, suite à la fusion avec l'école nationale supérieure des officiers de police (ENSOP). Elle a repris le site de
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Cannes-Ecluse. De ce fait, l'opérateur a vu son plafond d'emplois augmenter de 181 ETPT exécutés en 2013 à 303 en 2013 (pour une autorisation de 308).
 
@@ -1385,7 +1335,6 @@ L’ENSP a rédigé un nouveau contrat d'objectifs et de performance pour la pé
 L'activité de l’INPS a connu une très forte progression en 2013, dépassant les objectifs initialement assignés. En 2013, 78 206 dossiers ont été traités, dont 56 477 pour les seules enquêtes génétiques ; la production a doublé en trois ans et triplé en cinq ans. La rationalisation de l’activité a cependant permis une résorption du stock en 2012 et un retour à une activité à flux tendu en 2013. Les progrès réalisés dans les acquisitions de matériels d’analyse ont permis une compression des coûts : en 2013, la subvention pour charges de service public versée à l'établissement a diminué de 5 % malgré une augmentation de 39 % de dossiers traités. Par ailleurs, des marchés préalablement externalisés ont été repris par l’INPS, ce qui a permis des économies substantielles pour l’État : il s’agit du marché alloti par le ministère de la justice pour l’analyse des traces génétiques en police technique et scientifique, et des marchés relatifs au génotypage des individus mis en cause par les services de police.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION SECURITE 61 -->
 
 ## III - REGULARITE, PERFORMANCE ET SOUTENABILITE
 
@@ -1402,7 +1351,6 @@ La Cour relève que plusieurs arrêtés prévus par les textes réglementaires e
 La DGGN conteste l’intérêt de cette disposition réglementaire en faisant valoir que son organisation actuelle, par le biais notamment du tableau des effectifs autorisés (TEA), lui permet d’arriver à une adéquation correcte entre les grades et les fonctions et à un pyramidage satisfaisant. Elle se dit néanmoins prête à engager une réflexion sur le sujet. Selon la direction du budget, un travail de régularisation a été engagé au niveau interministériel. La Cour sera attentive aux suites qui lui seront données.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Des lacunes similaires sont relevées dans la police nationale où l'arrêté prévu par le décret n° 2005-1622 du 22 décembre 2002 instituant des emplois fonctionnels de responsable d’unité locales de police (RULP), qui doit fixer la nomenclature des postes permettant la promotion à cet emploi fonctionnel, n'a pas été pris. Selon la direction du budget, l’arrêté attendu serait en cours de publication.
 
@@ -1417,7 +1365,6 @@ La gendarmerie et la police nationales partagent cinq objectifs : réduire l'ins
 En janvier 2013, le ministre a annoncé l'abandon d'objectifs chiffrés en matière de lutte contre la délinquance et la mise en place d'objectifs tendanciels pour les actions menées. Une nouvelle nomenclature est entrée en vigueur en avril 2013 à la suite d'un travail conjoint de la gendarmerie, de la police et de l'observatoire national de la délinquance et des réponses pénales (ONDRP). La nouvelle nomenclature conserve les indicateurs historiques issus de l'état 4001 dans un souci de continuité. Ceux-ci sont désormais enrichis d'agrégats tels que le suivi des interventions et des infractions contraventionnelles, qui offre une meilleure vision de l'activité des forces de sécurité. D'autres indicateurs sont mis en place afin de suivre l'ensemble des missions des forces.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t179 pages=64 -->
 | Objectif | Indicateur | Indicateur | Indicateur | Réalisé 2012 | Cible PAP 2013 | Réalisé |
@@ -1448,7 +1395,6 @@ En janvier 2013, le ministre a annoncé l'abandon d'objectifs chiffrés en mati�
 Les résultats fournis ne sont que des estimations. Ils ne seront consolidés qu’au moment du rapport annuel de performance de la mission Sécurité.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION SECURITE 65 -->
 
 ### C - La soutenabilité budgétaire
 
@@ -1476,7 +1422,6 @@ Sur le programme 207, il s’agit pour 56 % de dépenses de communication, pour 
 Sur le programme 176, on compte 266,8 M€ de restes à payer « qui ne seront pas tous exécutés sur la gestion 2014 » selon le gestionnaire. La direction générale de la police nationale souligne l'importance notamment de la relocalisation de la DRPJPP sur la ZAC des Batignolles (120M€), des PPP immobiliers (66,4 M€), des dépenses de transport (40M€) du fait de la nouvelle convention avec la RATP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Les montants des AE affectées non engagées sont en forte décrue à 23,3 M€ en 2013 sur le programme 152 contre 216,2 M€ en 2012. Ce recul correspond notamment à l'abandon des AE initialement affectées aux achats d'hélicoptères et de blindés, que la DGGN a été contrainte d'abandonner faute de couverture en CP. Sur le programme 176, le montant des AE affectées non engagées qu’il est proposé de reporter en 2014 s’élève à 84,8 M€ en 2013 contre 253 M€ en 2012. La DGPN indique que les retraits d’affectation et réaffectations les plus importants proviennent de transferts de projets immobiliers (LOA) suite à la fusion des SGAP de Paris et Versailles et au changement de comptable assignataire.
 
@@ -1489,7 +1434,6 @@ Ces aménagements, inscrits dans la loi de programmation des finances publiques 
 [^14]: 14 Ceux du programme 152 augmentent dans le même temps de 57,6 M€ (0,9 %).
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION SECURITE 67 -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 
@@ -1512,7 +1456,6 @@ Certaines de ces recommandations ont été satisfaites. Ainsi le plafond d’emp
 Les gestionnaires n’ont pas véritablement limité, en programmation initiale, leurs demandes de dégel anticipé de la réserve.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Ainsi le responsable du programme 176-Police nationale demandait-il, en programmation initiale, le financement des frais de fourrière sur la réserve de précaution à hauteur de 10,5 M€, ce qui contrevient à deux des recommandations de la Cour et explique en partie l’avis défavorable du CBCM sur cette partie du document prévisionnel de gestion. Le responsable du programme 152-Gendarmerie nationale demandait un dégel anticipé de 20 M€ en crédits du titre 2 et de 2 M€ hors titre 2. Le CBCM émettait donc, comme il a été dit, un avis défavorable sur la programmation en titre 2. Les responsables des programmes 176 et 152 font tous deux valoir que la mise en réserve ampute les crédits disponibles en exécution alors que les conditions de gestion sont très contraintes.
 
@@ -1521,7 +1464,6 @@ S’agissant des dépenses fiscales, le ministère s’est engagé à mettre en 
 S’agissant de la gestion des emplois et de leur adaptation aux missions, le déroulement de l’exercice 2013 semble montrer que des marges de progression existent encore. On peut regretter l’arrêt provisoire du transfert au ministère de la justice de la mission de transfèrements judiciaires et le report à 2015 des transferts restant à effectuer. La direction générale de la police nationale répond que « il avait été indiqué, au titre de la NEB 2011, que la programmation pluriannuelle de la police nationale s’appuie sur le renforcement de ses missions mais est perturbée, à la fois, par des difficultés de prévision des mouvements de sortie (départs en retraite), l’application des directives gouvernementales de réduction des effectifs et les décisions ministérielles difficiles à anticiper sur une mission aussi sensible que la mission Sécurité. Ces observations sont tout aussi justifiées au titre de la NEB 2012, malgré la hausse des effectifs décidée par le gouvernement ». La direction générale de la gendarmerie nationale répond pour sa part : « La nature des missions de la gendarmerie a évolué dans le cadre du recentrage de ses personnels sur leur cœur de métier. Ces changements, au premier rang desquels figure la reprise de la mission des transfèrements judiciaires par l’administration pénitentiaire, font l’objet d’études préalables auxquelles la gendarmerie est partie prenante. Bien que préparée et réfléchie, la mise en œuvre de cette réforme s’est heurtée à des difficultés exogènes qui ne relèvent pas du périmètre du programme 152. S’agissant des effectifs, chaque document budgétaire triennal fixe un cadre de gestion au travers des plafonds et des schémas d’emplois. La gendarmerie analyse par ailleurs les effets prévisibles des réformes pouvant impacter les comportements individuels (réforme des retraites, mise en œuvre de la catégorie B…) de manière à évaluer et à anticiper les flux. Au niveau infra annuel, la gestion dynamique des flux, bien que perfectible, vise à permettre la réalisation du schéma d’emplois et à respecter l’enveloppe allouée à la masse salariale ».
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION SECURITE 69 -->
 
 ### B - Récapitulatif des recommandations de la Cour
 

@@ -66,7 +66,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ANNEXE N° 7. DISPOSITIFS DU DÉVELOPPEMENT INTERNATIONAL DE L’ÉCONOMIE FRANÇAISE 53
 
@@ -87,7 +86,6 @@ Le programme 117 – Charge de la dette et trésorerie de l’État, a été ex�
 [^1]: 1 Le programme 338 – Augmentation en capital de la Banque européenne d’investissement n’est plus abondé depuis 2013.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 2022, qui a entraîné un renchérissement de la charge d’indexation du capital des titres de dette de moyen à long terme indexés. En effet, l’impact d’une variation de l’inflation, à la hausse ou à la baisse, se répercute directement sur l’ensemble de l’encours total de ces titres, qui représente près d’un dixième du total de la dette de l’État. Par conséquent, la dépense correspondante à cette charge d’indexation, prévue à 4,055 Md€ dans la LFI pour 2022 s’est finalement élevée à 15,53 Md€ sur 2022.
 
@@ -142,7 +140,6 @@ P 117 38 656
 Source : Cour des comptes
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### Mission engagements financiers de l’État
 
@@ -203,7 +200,6 @@ Ce programme a été créé en LFI pour 2022 pour répondre au double objectif d
 [^2]: 2 cf. les précisions apportées sur ce mécanisme dans la note d’exécution budgétaire relative au compte de commerce Gestion de la dette et de la trésorerie de l’État.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : répartition des différents programmes de la mission, CP ouverts en LFI pour 2022
 
@@ -251,7 +247,6 @@ Alors que la dépense baissait en tendance depuis 2017, en lien avec la trajecto
 [^3]: 3 La variation des taux d’intérêt contribue à l’évolution de la charge de la dette avec d’autres facteurs tels que le volume de dette et l’inflation.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t213 pages=14 -->
 - **Titre** : Tableau n° 2 : exécution 2017-2022 par programme (CP - en M€)
@@ -321,7 +316,6 @@ Les 4,6 % de dépenses de fonctionnement restantes proviennent du programme 114 
 [^4]: 4 Sur le programme 145, les versements de primes épargne-logement ont diminué de 8 M€. 5 Les dépenses des programmes 145 et 344 sont respectivement de 7,8 K€ et de 1,0 K€. 6 Toutefois, les dépenses finales, effectuées sur le compte de commerce, sont à destination des entreprises assurées, ce qui explique que les crédits prévus en loi de finances le soient en titre 6 « dépenses d’intervention ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : les dépenses 2018-2022 de la mission par titre (CP, en M€)
 
@@ -382,7 +376,6 @@ Les dépenses favorables s’élèvent à 0,12 Md€ (dont 0,06 Md€ de crédit
 - les dépenses liées à l’épargne-logement, pour 60,1 M€ inscrits au PLF 2022, du fait de la modulation des bonifications des plans épargne-logement en fonction du diagnostic énergétique du logement (contre 64,6 M€ en exécution 2021, et 52 M€ en PLF pour 2021).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Concernant les garanties publiques à l’export opérées par Bpifrance Assurance Export (AE) (assurance-crédit export pour couvrir les banques contre le risque de non remboursement des crédits octroyés aux acheteurs étrangers pour l’achat de biens et services français, ou pour couvrir les exportateurs contre le risque d’interruption de leurs contrats pour des motifs politiques), les crédits n’interviennent que pour compenser d’éventuels déficits, par exemple si les indemnisations liées aux sinistres sont supérieures à la somme des primes d’assurance et des récupérations sur d’anciens sinistres.
 
@@ -419,7 +412,6 @@ Ces évolutions normatives n’ont pas eu d’effet sur les dépenses budgétair
 [^8]: 8 Par exemple, par la hausse du prix de certaines matières premières, des ruptures de chaînes d’approvisionnement, la suspension de paiements en provenance de la Russie ou d’Ukraine ou la perte de débouchés commerciaux, etc. 9 Depuis 2022, la durée de remboursement des PGE, initialement de six ans, peut être allongée de quatre ans pour les TPE, et la durée de différé, d’une année ou de deux sur option, de six mois supplémentaires.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Du 30 juin 2022 au 31 décembre 2022, un nombre de 1 023 dossiers de PGE « Résilience » a été décaissé pour un montant d’encours de prêt cumulé de 488,1 M€ représentant un risque de 439,3 M€. Ces PGE Résilience s’ajoutent aux dossiers de PGE « classiques » octroyés jusqu’au 30 juin 2022, qui comptent en particulier quatre PGE accordés à de grandes entreprises par arrêté interministériel (en raison de leur nombre de salariés et de leur chiffre d’affaires) pour un montant total d’encours de 153,5 M€, garantis à hauteur de 80 % (122,8 M€).
 
@@ -445,7 +437,6 @@ Hors PGE, six dispositifs de garantie ont été mis en place pour un total maxim
 [^10]: 10 La société publique des écoles marseillaises, dont la ville de Marseille et l’État sont actionnaires, est chargée par la ville de la rénovation de 188 écoles. Elle sera financée par une subvention de l’État et des emprunts d’une durée maximale de 35 ans qui seront remboursés via des redevances versées par la ville. La garantie des emprunts de la société, qui porte sur le principal et les intérêts, dans la limite d’un montant en principal de 650 M€, n’a pas encore été activée. Elle doit faire l’objet d’une convention entre l’État et la société. 11 Un fonds public de « Garantie des opérateurs de voyages et de séjours » (FGOVS) a été instauré par la loi de finances pour 2022. 12 Garantie accordée chaque année en loi de finances à l’Unédic pour qu’il puisse procéder à des émissions obligataires, pour les emprunts obligataires visant à couvrir le besoin de financement nécessaire à la continuité de l’indemnisation du chômage.
 
 <!-- p. 21 -->
-<!-- entete-page: DES ÉCARTS ENTRE LA PRÉVISION ET L’EXÉCUTION 21 -->
 
 L’encours total sur lequel portent les garanties de l’État s’est accru en 2022 de près de 12 Md€13, qui inclura l’encours des nouveaux dispositifs mentionnés ci-dessus pour atteindre 962 Md€14 : l’encours portant sur les dettes garanties a baissé de près de 20 Md€, celui sur les garanties liées à des missions d’intérêt général a crû de 42 Md€ du fait de l’augmentation des garanties apportées aux épargnants. Les garanties de passif auraient baissé de plus de 6 Md€.
 
@@ -473,7 +464,6 @@ Pour l’exercice budgétaire 2022, 1,51 Md€ de crédits ont été consommés 
 [^13]: 13 Données provisoires en attente de l’arrêté définitif des comptes certifiés par la Cour. 14 Source : CGE prévisionnel 2022 (périmètre dette garantie + garanties liées à des missions d’intérêt général + garanties de passif). Au-delà des engagements hors bilan retracés ci-dessous, une partie des encours fait désormais l’objet de provisions inscrites au bilan (6,05 Md€ en 2022 dont 4,82 Md€ au titre des PGE, contre 6,2 Md€ en 2021, 8,9 Md€ en 2020, 1,9 Md€ en 2019 et 3,5 Md€ en 2018). De même, les promesses de garantie sont retracées dans un autre agrégat (données à venir pour 2022, 9,2 Md€ en 2021, 10,8 Md€ en 2020, 7,7 Md€ en 2019 et 7 Md€ en 2018).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : répartition par dispositif des dépenses appelées en garantie du P 114, en M€
 
@@ -502,7 +492,6 @@ Les prêts garantis par l’État, une sinistralité en 2022 nettement plus éle
 Les estimations transmises en août 2021 pour la préparation du PLF pour 2022, qui prévoyaient 2,65 Md€ de pertes en 2022, ont été révisées à 2,3 Md€ en janvier 2022 et à 2 Md€ en juillet 2022 sur la base des modélisations de la Banque de France (cf. encadré).
 
 <!-- p. 23 -->
-<!-- entete-page: DES ÉCARTS ENTRE LA PRÉVISION ET L’EXÉCUTION 23 -->
 
 L’évolution des modalités d’estimation des pertes sur les PGE
 
@@ -515,7 +504,6 @@ En décembre 2022, 26 730 dossiers de PGE, sur un total de 800 550 (pour un volu
 [^15]: 15 L’Institut des politiques publiques a également procédé à des estimations mais selon une logique un peu différente, en évaluant la valeur de la garantie pour les banques. Tous ces travaux, établis sur des hypothèses maximalistes en termes de maturité des PGE et de choix par les entreprises d’un différé de deux ans, ont conduit initialement à estimer des taux de défaut de l’ordre de 5 %. 16 Le nombre de dossiers de PGE se distingue du nombre d’entreprises bénéficiaires de PGE, dont le suivi n’est pas réalisé précisément.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t151 pages=24 -->
 - **Titre** : Tableau n° 7 : appels en garantie versés pour les PGE en 2022 et en cumulé jusqu’en janvier 2023 (en M€)
@@ -548,7 +536,6 @@ Le montant de la garantie appelée en 2022 se rapproche du montant de 1,602 Md�
 [^17]: 17 La sauvegarde (ordinaire ou accélérée) est une procédure préventive qui doit permettre de traiter les difficultés insurmontables d'une entreprise avant qu'elle soit en état de cessation de paiement. Elle a pour but, par la mise en place d'un plan de sauvegarde, de permettre à l'entreprise de continuer son activité (au besoin en procédant à sa réorganisation), de maintenir l'emploi et de payer ses dettes. 18 La déchéance du terme est une mesure qui peut être prise par une banque ou par un organisme de crédit si un emprunteur ne paie pas ses mensualités à bonne date. 19 Le montant cumulé de la dépense de 1 663 M€ se répartit en 5 M€ en 2020, 191 M€ en 2021 (déc. 20 – nov. 21), 1 373 M€ en 2022 (déc. 21-nov. 22) et 94,7 M€ en 2023 (déc. 22, montant qui sera comptabilisé en dépense pour l’État en 2023.
 
 <!-- p. 25 -->
-<!-- entete-page: DES ÉCARTS ENTRE LA PRÉVISION ET L’EXÉCUTION 25 -->
 
 Le coût pour l’État dépendra in fine du taux de défaut de l’ensemble des bénéficiaires des PGE. Les estimations disponibles à ce jour ne laissent pas présager un coût massif20. En effet, au 31 décembre 2022, le montant de l’appel en garantie ne représentait que 1,16 % du montant accordé (cf. tableau n° 8).
 
@@ -580,7 +567,6 @@ Le fonds de garantie paneuropéen a été créé par la Banque européenne d’i
 [^20]: 20 Cour des comptes, « Le déploiement des prêts garantis par l’État », rapport public annuel 2022, février 2022. 21 Pour mémoire, une provision de 2,3 Md€ au titre des appel de garantie de l’État a été prévue pour 2022 dans le projet de loi de programmation des finances publiques pour 2022-202721, pour une provision totale de 7,8 Md€ sur la période, plus prudente que le modèle actualisé de la Banque de France.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Ce fonds paneuropéen de garantie est de nature temporaire, avec une période d’investissement initialement fixée jusqu’au 31 décembre 2021. La date limite pour que les intermédiaires financiers déploient les garanties et donc décaissent a été étendue de décembre 2021 à juin puis décembre 202222.
 
@@ -593,7 +579,6 @@ La crise sanitaire a nécessité la mise en place de dispositifs de garantie por
 [^22]: 22 Hors produits d'achat d'actifs titrisés dits ABS (asset backed securities) qui peuvent être décaissés jusqu'à fin 2023.
 
 <!-- p. 27 -->
-<!-- entete-page: DES ÉCARTS ENTRE LA PRÉVISION ET L’EXÉCUTION 27 -->
 
 <!-- tableau id=p027-t138 pages=27 -->
 - **Titre** : Tableau n° 9 : garanties émises par l’État en réponse à la crise de la Covid-19 (en Md€)
@@ -626,7 +611,6 @@ La crise sanitaire a nécessité la mise en place de dispositifs de garantie por
 [^23]: 23 La France ne garantit que sa quote-part. 24 Chiffres au 30/09/2022. L’écart entre le montant approuvé par le Comité des contributeurs et le montant signé de la garantie s’explique par des annulations (correspondant aux opérations approuvées qui ne sont in fine pas signées et sont donc annulées) et par une sous-consommation des autorisations globales. 25 Libellé en DTS à 2 Md DTS. Le taux officiel de change au 14/01/2021 est de 1 DTS = 1,2145 €.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### 4 - Les garanties antérieures à la crise sanitaire, des montants moins élevés
 
@@ -653,7 +637,6 @@ Au total, les dépenses budgétaires pour ces dispositifs anciens se sont élev�
 [^26]: 26 Versés sur le compte de commerce 915 – Soutien financier au commerce extérieur (retraçant les opérations relatives aux garanties publiques de soutien à l’export - Bpifrance Assurance Export) afin de compenser les déficits nets de trésorerie de 2021. 27 Le PGE « aéronautique » bénéficie aux fournisseurs et aux plateformes de la filière, pour lesquels le plafond d’emprunt, qui tient compte du montant des stocks, a été relevé. 28 Versés à la Caisse des dépôts et consignations au titre des difficultés d’Airbus et de ses partenaires. 29 Société de Gestion des Financements et de la Garantie de l’Accession Sociale à la propriété. 30 S’ajoutent 1,2 M€ versés à la BEI pour trois appels en garantie du fonds de garantie paneuropéen ; 0,5 M€ versés à la Société nationale des poudres et explosifs (SNPE) pour trois appels en garantie dans le cadre de la convention de garantie environnementale entre SNPE et SAFRAN et 0,3 M€ versés à la Caisse régionale de Crédit Agricole de la Corse pour trois appels de garantie au titre du « protocole HIREL ».
 
 <!-- p. 29 -->
-<!-- entete-page: DES ÉCARTS ENTRE LA PRÉVISION ET L’EXÉCUTION 29 -->
 
 ### II - Programme n° 117 – Charge de la dette et trésorerie de l’État : un écart élevé entre prévision et exécution dû aux évolutions de l’inflation et des taux
 
@@ -668,7 +651,6 @@ Les opérations de gestion de la dette et de la trésorerie sont examinées dans
 [^31]: 31 Au total, le compte de commerce 903 a été alimenté à hauteur de 51 537 M€ dont 50 713 M€ du P117 et 824 M€ provenant du programme 355 consacré à la reprise de la dette SNCF. 32 Avec un encours d’OATi et OAT€i de 236 Md€ en 2021, une hausse des prix à la consommation de 1 % en France et dans la zone euro une année N entraîne la même année une augmentation de la charge d’intérêts d’un peu plus de 2 Md€. 33 Dont 2,6 Md€ pour les OAT indexées sur l’inflation française et 12,9 Md€ pour les OAT indexées sur l’inflation européenne.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### III - Programme n° 145 – Épargne : une exécution budgétaire proche de la dotation initiale, des dépenses principalement fiscales
 
@@ -695,7 +677,6 @@ Les crédits budgétaires ont été exécutés à hauteur de 56 M€ en AE et en
 [^34]: 34 2 % pour les PEL ouverts à partir du 1er janvier 2023 (ce taux s'applique également aux PEL ouverts entre février 2015 et janvier 2016), 1 % pour les PEL ouverts entre le 1er août 2016 et le 31 décembre 2022, 1,5 % pour les PEL ouverts entre février et juillet 2016, 2,5 % pour les PEL ouverts entre août 2003 et janvier 2015, 3,27 % pour les PEL ouverts entre juin 2000 et juillet 2003 et 2,61 % pour les PEL ouverts ente juillet 1999 et mai 2000.
 
 <!-- p. 31 -->
-<!-- entete-page: DES ÉCARTS ENTRE LA PRÉVISION ET L’EXÉCUTION 31 -->
 
 La dépense budgétaire baisse depuis 201035. L’exécution s’établit comme suit :
 
@@ -724,7 +705,6 @@ Au 30 septembre 2022, l’encours des PEL et CEL s’élevait à 322,5 Md€ con
 [^35]: 35 En 2010, la dépense budgétaire s’élevait à 1,3 Md€ sur le programme. 36 Cour des comptes, L’épargne réglementée, juin 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 (235,5 Md€). Sur les trois premiers trimestres 2022, le nombre de PEL et leur encours total d’ouvertures par trimestre décroissent régulièrement. L’évolution du contexte économique 2022 probablement doublée par un effet d’attente de la part des ménages sur l’évolution du taux de rémunération des PEL 202337 peuvent expliquer ce constat.
 
@@ -753,7 +733,6 @@ La Cour a procédé à l’analyse de ce dispositif dans le cadre de son rapport
 [^37]: 37 Depuis le 1er janvier 2023, le taux de rémunération des PEL est fixé à 2 % contre 1 % auparavant. 38 Étendues à leurs groupements, établissements publics locaux et services départementaux d’incendie et de secours. 39 Dont 74 prêts relevant initialement du dispositif dérogatoire ayant fait l’objet d’un remboursement anticipé entre 2016 et 2020. 40 Cf. article 6 du décret n° 2014-444 du 29 avril 2014. 41 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », février 2018, page 93 et suivantes.
 
 <!-- p. 33 -->
-<!-- entete-page: DES ÉCARTS ENTRE LA PRÉVISION ET L’EXÉCUTION 33 -->
 
 Une large part des 3 Md€42 d’AE ouvertes en 2015 a été engagée dès cet exercice. Ce fonds n’a pas été réouvert à l’examen de nouveaux dossiers lors de l’examen des lois de finances suivantes. Le montant initial d’AE a été ajusté à quatre reprises pour le rapprocher des besoins financiers nécessaires pour couvrir l’ensemble des demandes d’aides. Une partie du reliquat des AE n’ayant pas induit la consommation de CP a été retirée par étapes (43,5 M€ en 2016, 50 M€ en 2017, 250 M€ en 2018 et enfin 120 M€ en 2021). Une opération neutre de rattachement et d’annulation d’AE et de CP issus de fonds de concours pour Dexia et la SFIL est réalisée chaque année pour 11,5 M€ (voir annexe n° 3).
 
@@ -780,7 +759,6 @@ Les CP sont versés à l’ASP pour le paiement des aides aux collectivités. Un
 [^42]: 42 Initialement doté de 50 M€ d’AE en LFI pour 2014 puis de 1,4 Md€ d’AE supplémentaires en LFI pour 2015, le fonds a été porté à 3 Md€ d’AE par la loi de finances rectificative pour 2015. 43 La Cour avait formulé une recommandation allant dans le sens de cet ajustement dans la NEB 2019, suivie en gestion à partir de 2021. 44 Le total des CP ouverts était de 197,1 M€ après report de CP et fonds de concours ; celui des crédits disponibles de 189,7 M€ après gel initial, surgels et annulation de crédits gelés. 45 L’ASP bénéficiait au titre du fonds d’un solde de trésorerie de 4,6 M€ qui lui a permis de décaisser un total de 192,6 M€ en 2022, les ressources disponibles ayant été pour l’année égales aux décaissements.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### V - Programme n° 369 – Amortissement de la dette de l’État liée à la Covid-19 : une volonté de traçabilité au prix d’une perte de lisibilité budgétaire
 
@@ -795,7 +773,6 @@ Une fois calculés, ces crédits correspondent à une dotation de la Caisse de l
 [^46]: 46 L’estimation résulte de l’écart entre l’évaluation de la trajectoire du déficit de l’Etat qui existait, fin 2019, en LFI pour 2020 et celle observée lors de la crise sur les exercices 2020 et 2021. 47 Somme à laquelle s’ajoutent les 65 Md€ du surcroît de dette sociale liée à la crise sanitaire, qui ont déjà été intégrés dans le transfert de 136 Md€ de dette sociale de l’Agence centrale des organismes de Sécurité sociale (Acoss) vers la Caisse d’amortissement de la dette sociale (Cades) effectué à l’été 2020 (loi organique n° 2020-991 et la loi ordinaire n° 2020-992 du 7 août 2020 relatives à la dette sociale et à l’autonomie). 48 Les modalités de calcul de l’abondement annuel de l’État à la CDP sont prévues par la LF pour 2022. Le chiffre de 5,9% est celui qui permet, avec les hypothèses de trajectoire de croissance définies lors du PLF 2022 d’amortir 165 Md€ de principal de dette entre 2022 et 2042.
 
 <!-- p. 35 -->
-<!-- entete-page: DES ÉCARTS ENTRE LA PRÉVISION ET L’EXÉCUTION 35 -->
 
 Une première inscription budgétaire en LFI pour 2022, à hauteur de 1,88 Md€ en CP a été effectuée en LFI 2022. L’AFT a indiqué au rapporteur spécial de l’Assemblée nationale49 que le montant des CP inscrits dans chaque PLF était « définitif » : en cas de modification de la prévision du volume des recettes avant l’adoption du PLF ou en cours d’année, l’ajustement ne sera pas réalisé par voie d’amendement ou en LFR.
 
@@ -814,7 +791,6 @@ Le MES avait effectué trois dépôts de fonds auprès de la Banque de France en
 [^49]: 49 Engagements financiers de l'État (assemblee-nationale.fr) 50 6,5 Md€ en 2012, 6,5 Md€ en 2013 et 3,3 Md€ en 2014. 51 La BCE a adopté pour la première fois en juin 2014 un taux de dépôt négatif. Elle l’a encore abaissé en mars 2016, le taux passant de - 0,3 % à - 0,4 %. Il est passé de -0,4 % à -0,5 % sur décision de la BCE du 12 septembre 2019, entrée en vigueur à partir du 18 septembre 2019. Il est depuis remonté à 0% le 27 juillet 2022 et 0,75% le 14 septembre 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Par courrier du 10 mai 2017 et suivant la pratique allemande, le ministre des finances s’était engagé auprès du directeur général du MES à assurer la neutralité du placement des fonds à la Banque de France sur le capital de l’institution. Il indiquait que la France était disposée à restituer au MES l’équivalent des intérêts qui seront perçus par la Banque de France sur ce dépôt, sous réserve que d’autres États membres prennent un engagement similaire. Cet engagement concernait les années suivantes, dans les mêmes conditions et tant que le taux de la facilité de dépôt serait maintenu négatif.
 
@@ -849,7 +825,6 @@ La mission Engagements financiers de l’État se compose de crédits budgétair
 [^53]: 53 La norme de dépenses pilotable de l’État résulte de la loi de programmation des finances publiques pour 2018-2022. Le projet de loi de programmation pour 2023-2027 ne reprend pas ce concept et lui substitue une norme de dépense totale. 54 Chiffrages 2021 Cour des comptes sur la base des prévisions 2021 inscrites dans le PLF 2022 et complétées pour les dépenses fiscales non chiffrées (« nc ») par les derniers chiffrages connus.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : présentation élargie de l’exécution 2022 des dépenses budgétaires de la mission et des dépenses fiscales associées (en M€)
 
@@ -921,7 +896,6 @@ Source : Cour des comptes, données Chorus
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t156 pages=40 -->
 - **Titre** : Tableau n° 13 : dépenses fiscales rattachées au programme 145 – Épargne présentée par regroupements thématiques (au périmètre 2022)
@@ -972,7 +946,6 @@ Enfin, les dépenses fiscales, dont le périmètre a très peu évolué, ont for
 [^56]: 56 La chronique de dépenses fiscales est établie sur la base du périmètre 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### III - Un suivi de la performance à améliorer
 
@@ -1009,7 +982,6 @@ La Cour recommande de proposer pour le projet de loi de finances pour 2024 des i
 ## Annexes
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t156 pages=46 -->
 - **Titre** : Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
@@ -1043,7 +1015,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### Annexe n° 3. le mécanisme de rattachement de fonds de concours en autorisations d’engagement et la consommation des AE
 
@@ -1090,7 +1061,6 @@ Ce niveau de capital total de la BEI de 243,3 Md€ et le poids de ses actionnai
 [^60]: 60 La sortie du Royaume-Uni de l’Union européenne implique que celui-ci n’est plus actionnaire de la BEI, qui perd ainsi le capital appelé britannique (3,5 Md€) et le capital appelable britannique (35,7 Md€), soit un total de capital souscrit de 39,2 Md€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### Annexe n° 5. présentation du fonds de garantie paneuropéen
 
@@ -1119,7 +1089,6 @@ Au 30 septembre 2022, le montant total de la garantie approuvée par le Comité 
 Le volume de signature s’élève à 24,1 Md€ au 30 septembre 2022, dont 5,2 Md€ ont été décaissés. Le Comité des contributeurs a approuvé au total pour 26 Md€ de garantie pour des opérations à fin novembre 2021, comprenant à la fois des opérations individuelles et des autorisations globales. L’écart entre le montant total approuvé par le Comité des contributeurs (23,7 Md€) et le montant de la garantie approuvée (21,4 Md€) s’explique d’une part par un taux d’annulation élevé d’environ un quart (correspondant aux opérations approuvées qui ne sont in fine pas signées et sont donc annulées) et d’autre part par une sous-consommation des autorisations globales.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### Annexe n° 6. Présentation des différentes actions du programme 114
 

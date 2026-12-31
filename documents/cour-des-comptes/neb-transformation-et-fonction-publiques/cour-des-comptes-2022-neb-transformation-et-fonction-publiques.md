@@ -74,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - V - PROGRAMME 368 – CONDUITE ET PILOTAGE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES — p. 51
@@ -100,7 +99,6 @@ En 2023, la mission demeure en mutation, avec notamment la création d’une act
 [^1]: 1 Le programme 348 relève des ministères économiques et financiers (MEF), le programme 368, bien que sous la responsabilité du secrétariat général des MEF, relève du ministère de la transformation et de la fonction publiques. 2 Ce programme relevait précédemment de la mission Gestion des finances publiques et des ressources humaines. 3 Comme la Cour le recommandait dans la note d’analyse de l’exécution budgétaire (NEB) pour 2020. 4 Les crédits du CISIRH étaient auparavant portés par le programme 218 Conduite et pilotage des politiques économiques et financières.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Une budgétisation toujours volontariste, une amélioration de la consommation des crédits compte tenu de la montée en charge des fonds et programmes
 
@@ -153,7 +151,6 @@ Le programme 349 – Transformation publique9, créé lui aussi en 2018 et plac�
 [^5]: 5 La mission Action et transformation publiques comportait jusqu’en 2020 des crédits non soumis à la régulation budgétaire et bénéficiant d’une exonération de mise en réserve, en raison de la labellisation de l’intégralité des crédits par le GPI. 6 En outre, l’Institut national du service public (INSP), créé le 1er janvier 2022, est rattaché au programme 148 Fonction publique, comme auparavant l’École nationale d’administration (ENA). 7 L’instruction n° 07-035-D8 du 19 janvier 2007 de la direction générale de la comptabilité publique définit la notion de cité administrative comme « un ensemble immobilier où sont logés au moins trois services administratifs, cette condition devant s’apprécier au regard de départements ministériels différents. » 8 La DIE est une des directions de la direction générale des finances publiques. 9 Depuis le 1er janvier 2022, le programme Transformation de l’action publique est renommé Transformation publique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le programme 352 – Innovation et transformation numériques est placé sous la responsabilité de la directrice interministérielle du numérique (DINUM). Initialement support budgétaire du fonds pour l’accélération du financement des start-up d’État (FAST), ce programme agrège désormais deux actions : la première action continue de porter le FAST – tant en cofinancement qu’en financement direct de start-ups d’État par la DINUM – tandis que la seconde action cofinance, depuis 2021, le recrutement de profils rares dans le domaine de l’innovation numérique. Ce programme porte des moyens budgétaires limités, de l’ordre de 10 M€ par an, depuis sa création.
 
@@ -220,7 +217,6 @@ Comme en 2021, le montant des AE allouées à la mission tient compte de l’imp
 Ces reports importants résultent essentiellement des modalités de fonctionnement budgétaire des programmes 348 - Rénovation des cités administratives et autres sites domaniaux multi-occupants et 349 - Transformation de l’action publique (respectivement 328,9 M€ et 258,6 M€ de crédits reportés de 2021 à 2022 en AE). Cependant, la Cour relève que les reports sont en baisse notable en 2022 au regard des crédits reportés de 2020 à 2021 (respectivement 737,8 M€ et 392,6 M€ pour ces deux programmes).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### B - Une budgétisation encore volontariste pour plusieurs programmes de la mission
 
@@ -237,7 +233,6 @@ S’agissant du programme 349, les prévisions budgétaires en AE concernant le 
 [^17]: 17 En incluant les fonds de concours. 18 L’opération a été ajournée au profit d’une réflexion plus globale sur la stratégie immobilière de l’Etat à Melun.
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -254,7 +249,6 @@ Il convient cependant de relever que la consommation des crédits s’est quelqu
 [^19]: 19 L’hébergement, les coûts de licences ainsi que la maintenance applicative et évolutive de la plateforme Services Publics+, de PILOTE (pilotage des politiques prioritaires par la donnée) et du baromètre des résultats de l’action publique seront intégrés aux immobilisations incorporelles de l’Etat
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Au total, sur l’ensemble de la mission, la qualité de la programmation des CP s’est globalement améliorée en 2022, mais celle des AE continue d’entraîner des reports répétés et significatifs. Des démarches ont cependant été engagées pour réduire le report des AE (voir infra, s’agissant du programme 349).
 
@@ -271,7 +265,6 @@ La note d’analyse de l’exécution budgétaire 2021 soulignait qu’en applic
 [^20]: 20 Ces crédits correspondent aux budgets pour les projets de Toulon, Toulouse, à des crédits transférés du programme 148 et restant à mettre à disposition de certaines opérations, ainsi que des aléas et révisions de prix positionnés au niveau du programme et restant à mettre à disposition des porteurs de projets après validation de la DIE. 21 Par ailleurs, même si les montants de crédits sont nettement réduits par rapport aux années précédentes du fait de l’arrivée à maturité du programme, la DIE a demandé le report de l’exercice 2022 à 2023 d’AE affectées non engagées à hauteur de 44,3 M€ et de « crédits libres » à hauteur de 96,9 M€ en AE (soit l’intégralité des crédits libres). 22 Art. 158 : « A l'exception de celles provenant de fonds de concours, les autorisations d'engagement affectées à une opération d'investissement en application de l'article 156 ne sont pas reportées dès lors qu'aucune consommation d'autorisations d'engagement n'a eu lieu au cours des deux exercices précédant celui au titre duquel l'ouverture de crédits de report est demandée, sauf dérogation accordée par le ministre chargé du budget. »
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -292,7 +285,6 @@ Cependant, alors qu’à la fin de l’exercice 2022, seuls 65,4 % des AE et 87,
 [^23]: 23 Art. 157 : « Seul le retrait d’une affectation de l’année en cours rend les autorisations d’engagement correspondantes disponibles. » ; Art. 160 : « Seul le retrait d’un engagement de l’année en cours rend les autorisations d’engagement correspondantes disponibles », sauf exceptions listées par arrêté. 24 Hors fonds de concours et hors annulations en LFR.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ces annulations de crédits significatives en LFR au niveau des AE ont deux raisons principales : une surbudgétisation marquée en LFI pour les programmes 349 et 352, et le fonctionnement sous forme d’appels à projets25 induisant des délais de sélection ainsi que des trajectoires de consommation de crédits difficiles à anticiper. Les retards dans l’avancement des différents programmes n’ont pas été totalement résorbés au cours de l’année.
 
@@ -307,7 +299,6 @@ Source : Chorus, traitement Cour des comptes
 [^25]: 25 Pour les programmes 348, 349 et 352. 26 Selon la DITP, il s’agit de difficultés à recourir aux bonnes expertises au bon moment, à dédier un directeur de projet à 100 %, à éviter la déperdition des compétences en raison d’un faible taux de leur internalisation.
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -328,7 +319,6 @@ L’évolution de la dépense sur la mission est largement tributaire de l’ext
 [^27]: 27 À l’exception du dispositif des entrepreneurs d’intérêt général (EIG) qui étaient financés dans le cadre du programme d’investissements d’avenir. 28 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2020, avril 2021, Cour des comptes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En 2018, les deux programmes initiaux, 348 et 349, se caractérisent par l’ouverture d’une enveloppe pluriannuelle sur la période 2018-2022 (1Md€ et 700 M€ respectivement). Les deux dispositifs sous-exécutent des crédits ouverts en AE et en CP (220M€ et 20M€ de CP ouverts en LFI 2018, 25,8M€ et 1,8M€ exécutés respectivement) pour atteindre une consommation de 11,7% des AE et de 9,2% des CP engagés sur la mission29. Dès 2019, le périmètre de la mission est élargi de deux fonds via la création du programme 351 soutenant les crédits du FAIRH et du programme 352 portant le FAST, et la mission reste marquée par une sous-consommation des crédits disponibles.
 
@@ -374,7 +364,6 @@ Source : Chorus, traitement Cour des comptes
 [^29]: 29 Mission Action et transformation publiques - Note d’analyse de l’exécution budgétaire 2018, p.4, Cour des comptes.
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -455,7 +444,6 @@ LFI (CP) Exécution (CP)
 Source : Chorus, traitement Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 S’agissant de la consommation des CP, on relève en 2022 une nette amélioration (722,5 M€ de CP consommés pour une programmation initiale en LFI de 795 M€, contre 455,3 M€ consommés en 2021 avec une programmation initiale de 691,5 M€). Cette évolution est d’autant plus significative que le montant des CP annulés en LFR s’est beaucoup réduit en 2022 (voir supra).
 
@@ -508,7 +496,6 @@ Dépenses d'opérations financières (T7)
 Source : Chorus, traitement Cour des comptes
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -529,7 +516,6 @@ Enfin, les crédits du programme 368 sont également en hausse en 2023 (44,4 M�
 Dans ce contexte, la Cour sera donc particulièrement attentive à l’évolution de l’exécution budgétaire de la mission en 2023.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### V - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -566,7 +552,6 @@ Le programme a bénéficié des crédits de deux fonds de concours au titre de l
 [^33]: 33 Ces crédits ont pour objet d’une part de financer la masse salariale correspondant aux 20 ETP supplémentaires accordés, et d’autre part, les futures missions de l’institut et le renforcement des actions internationales. 34 Voir décret n° 2022-934 du 27 juin 2022 portant transfert de crédits. Un premier versement de 6 M€ a été effectué en 2022 dans l’attente du solde définitif qui sera versé en 2023. Ainsi, 9 M€ sont reportés sur 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Avec 315 M€ d’AE et 310,6 M€ de CP disponibles en 202235, le programme affiche un taux de consommation de 90,2 % des AE (284,27 M€) et de 82,5 % des CP (256,40 M€). En effet, le taux de consommation des crédits a baissé par rapport à celui constaté en 2021 (97,3 % en AE et 95 % en CP). Cette dégradation de la consommation des crédits est notamment attribuable à la consommation de seulement 7,5 M€  en AE (et 6 M€ en CP) des crédits dédiés à l’apprentissage dans la fonction publique territoriale, s’agissant d’une année de lancement de ce dispositif, à l’insuffisante consommation des crédits du CISIRH (4,9 M€ de CP non consommés, notamment du fait de factures non déposées), à la sous-exécution des crédits du dispositif du chèque emploi service garde d’enfants 0-6 ans  (CESU, 7,8 M€ de CP non consommés), ainsi qu’au retard pris dans l’exécution des travaux des restaurants inter-administratifs (RIA, 6,8 M€ de CP non consommés en 2022).
 
@@ -583,7 +568,6 @@ La revalorisation des barèmes du revenu fiscal de 5 % ainsi que l’ouverture �
 [^35]: 35 Ce chiffre inclut les reports de crédits de 2021 vers 2022 ainsi que les crédits issus de fonds de concours (et hors décret de transfert). 36 Mission Transformation et fonction publiques - Note d’analyse de l’exécution budgétaire 2021, Cour des comptes. 37 Mission Transformation et fonction publiques - Note d’analyse de l’exécution budgétaire 2021, Cour des comptes.
 
 <!-- p. 29 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 29 -->
 
 90 % des crédits en CP de l’action 2 du programme ont donc été consommés en 2022, soit 129,9 M€. La consommation a été particulièrement dynamique, notamment sur les chèques-vacances, l’aide à l’installation des personnels d’Etat (AIP), l’aide au maintien à domicile (AMD) et les réservations de places de crèches, avec des taux de consommation proches de 100 % des crédits disponibles. En revanche, le dispositif du « CESU-garde d’enfants 0-6 ans » a sous-consommé ses crédits (- 7,8 M€), même si cet écart tient compte d’un rétablissement de crédits de 3,7 M€ intervenu en 2022, ce qui a eu pour conséquence de diminuer les dépenses, dont le montant réel a été de 34,3 M€. La DGAFP indique que les marges de progression en matière de consommation de ce dispositif nécessiteront un accroissement de la communication sur ce dispositif en direction des agents.
 
@@ -600,7 +584,6 @@ Pour les années 2019, 2020 et 2021, le programme 351 s’était caractérisé p
 [^38]: 38 La transformation de la DGDDI liée à l’évolution de ses missions et à l’accompagnement du transfert des missions fiscales à la DGFIP ainsi qu’à la Direction des affaires maritimes, la réorganisation de l’IGN liée à la mise en place d’une nouvelle stratégie visant une transformation de l’établissement et de ses métiers, la réorganisation d’Atout France dans le cadre de la réforme des réseaux de l’Etat à l’étranger. Deux projets ont été particulièrement soutenus par le FAIRH en 2022, l’accompagnement du transfert des missions fiscales à la DGFiP et la transformation du CEREMA.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En 2022, la DGAFP indique que le comité de sélection a été plus attentif à la qualité de la prévision de dépense afin d’avoir un taux de consommation en hausse.
 
@@ -615,7 +598,6 @@ Le fonds étant supprimé en 2023, pour les projets ayant vocation à se poursui
 [^39]: 39 Mission Transformation et fonction publiques, Note d’analyse de l’exécution budgétaire 2021, Cour des comptes. 40 Mission Transformation et fonction publiques, Note d’analyse de l’exécution budgétaire 2021, Cour des comptes. 41 Mission Transformation et fonction publiques - Note d’analyse de l’exécution budgétaire 2021, Cour des comptes. 42 Création des secrétariats généraux communs aux préfectures de département et aux DDI, réforme des services de développement économique au sein des DIRECCTE, réforme au sein des services des ministères sociaux 43 Nouveau réseau de proximité des finances publiques (DGFiP), réorganisation de la direction générale des entreprises.
 
 <!-- p. 31 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 31 -->
 
 #### D - Une hausse des moyens accordés à l’INSP, une stabilité pour les cinq IRA
 
@@ -650,7 +632,6 @@ En effet, alors que les moyens de l’ENA étaient globalement en baisse depuis 
 Dans le cadre du maintien de la rémunération des élèves internes en scolarité dans les IRA, 830 000 € ont été répartis, par arrêté du 25 octobre 2022, depuis le programme 551 - Provision relative aux rémunérations publiques sur le programme 148. Ces crédits de titre 2 ont fait l’objet d’une fongibilité asymétrique arbitrée par la direction du budget afin d’être versés aux IRA dans le cadre de leur subvention pour charges de service public.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Une hausse de la subvention pour charges de service public des IRA et de l’INSP devrait de nouveau intervenir en 2023 (légère augmentation à 81,1 M€ en AE/CP en LFI pour 2023 – 42 M€ pour les IRA et 39,1 M€ pour l’INSP), correspondant au maintien de la rémunération des élèves dans les IRA, ainsi qu’à la prise en charge du coût de la revalorisation du point d’indice à l’INSP et dans les IRA.44
 
@@ -667,7 +648,6 @@ Par ailleurs, la DGAFP indique que des enquêtes qualitatives sur la formation s
 [^44]: 44 Projet annuel de performance annexé au PLF pour 2023. 45 En 2022, 8,9 M€ de CP ont été exécutés, sur les 12,2 M€ de crédits disponibles, et 4,8 M€ de CP ont été exécutés en 2021 sur 5,7 M€ de CP disponibles.
 
 <!-- p. 33 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 33 -->
 
 Il est prévu que le bilan annuel d’activité réalisé transmis à la DGAFP comporte des données relatives aux profils des élèves, au suivi du fonctionnement des « Prépa Talents », ou encore à leur impact (taux de réussite aux concours et taux de diplomation). La DGAFP assure également un suivi qualitatif du dispositif en réalisant un bilan à mi-parcours d’exécution, à travers la mise en place en décembre 2022-janvier 2023 de groupes de travail comprenant un panel représentatif associant des élèves issus des « Prépas Talents » ou encore en animant un réseau de la communauté des « Prépa Talents ». Compte tenu des moyens croissants dont bénéficie ce dispositif, et de sa sous-consommation actuelle, il conviendra que la DGAFP suive en effet attentivement l’efficacité du dispositif, point sur lequel la Cour sera attentive à l’issue du premier bilan d’exécution. La DGAFP indique qu’un suivi attentif de l’efficacité de ce dispositif a bien été intégré dans le bilan annuel d’activité des « Prépa Talents ».
 
@@ -686,7 +666,6 @@ Du fait de l’absence d’AE ouvertes en LFI46, la plus grande partie des AE di
 [^46]: 46 Il n’y a pas d’AE ouvertes en LFI en 2022 car les études, les travaux, les constructions neuves et les acquisitions sont inclus dans les montants affectés sur tranche fonctionnelle ouverte à l’issue de la validation du programme de travaux.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 17,74 M€ en AE et 19,66 M€ en CP est intervenue en cours d’année au bénéfice du programme via deux décrets de transfert47.
 
@@ -699,7 +678,6 @@ En 2022, 59,2 % des AE disponibles49 ont été consommées, soit une consommatio
 [^47]: 47 Ces décrets ont permis au programme 148 Fonction publique de financer les opérations de rénovation des restaurants inter-administratifs d’Alençon, Nantes, Lille et Strasbourg (en AE et CP) ainsi que des études de faisabilité de crèches au sein des cités administratives de Lille et d’Amiens (uniquement en AE, 72 000 €). 48 En décembre 2022, le programme 348 a ainsi engagé et payé par facture interne le montant de 35,3 M€. Ce montant minoré est lié au fait que la LOLF limite à 10 % du montant des CP ouvertes en LFI les versements du budget général vers un CAS. Ce plafond était de 41,5 M€ en 2022. D’autres versements étant intervenus par ailleurs, le montant total du versement du budget général vers le CAS immobilier s’est établi à 40,9 M€ en 2022. Le reliquat sera donc versé en 2023. 49 Incluant reports de crédits, crédits ouverts en LFR et décrets de transfert. 50 Incluant crédits ouverts en LFI, reports de crédits, crédits ouverts en LFR et décrets de transfert.
 
 <!-- p. 35 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 35 -->
 
 ###### Graphique n° 7 : écart entre les crédits disponibles en 202251 et les crédits consommés
 
@@ -714,7 +692,6 @@ La LFI 2023 a rouvert 15,9 M€ correspondant aux autorisations d’engagement a
 [^51]: 51 Il s’agit des crédits budgétaires ouverts en LFI pour 2022, des crédits reportés de l’exercice 2021 vers l’exercice 2022, des virements opérés en provenance d’autres programmes pour abonder le programme 348, ainsi que des crédits ouverts en LFR.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : trajectoires d’ouverture et de consommation des AE depuis le lancement du programme 348
 
@@ -729,7 +706,6 @@ La trajectoire de décaissement des CP apparaît encore incertaine. Certes, la c
 [^52]: 52 Conseil de l’immobilier de l’État, Avis sur la rénovation des cités administratives et autres sites domaniaux multi-occupants (programme 348), séance du 17 mai 2018. 53 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2020, avril 2021, Cour des comptes.
 
 <!-- p. 37 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 37 -->
 
 #### C - Résultant du redémarrage de l’inflation, un risque important de moindre ambition des travaux de rénovation, notamment en matière énergétique
 
@@ -746,7 +722,6 @@ Alors que de nombreux marchés de travaux de rénovation des cités administrati
 [^54]: 54 Calculé mensuellement par l’INSEE, l’indice BT01 reflète l'évolution des coûts dans le secteur du bâtiment (salaires et charges, coût des matériaux et du matériel, frais de transports, frais d’énergie). 55 Dernier mois disponible.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La DIE indique qu’elle devrait pouvoir faire face à ces surcoûts grâce au pilotage renforcé de l’exécution des MGP et des marchés de travaux. Ainsi, elle souligne que les projets qui n’ont pas encore donné lieu à notification (Soissons, Dijon, Tours et Bourges) sont placés en suivi renforcé, et que s’agissant des projets dont les marchés de travaux ont été notifiés, toute demande d’abondement au titre des aléas est étudiée en vérifiant l’impact des modifications des programmes de travaux sur les objectifs de densification et de performance énergétique. Elle indique également suivre les gains énergétiques contractualisés dans les MGP, et avoir développé un outil de suivi permettant de simuler, selon les tous derniers indices connus ou projetés, le montant prévisionnel des révisions sur l’ensemble du programme. Elle considère que ce dispositif de pilotage permet, si nécessaire, d’actualiser la répartition entre aléas et révisions prévues initialement, au plus près des besoins, et d’abonder les projets au regard des tendances haussières actuelles, cette priorité étant maintenue en 2023.
 
@@ -761,7 +736,6 @@ Par ailleurs, la DIE doit parvenir à atteindre les objectifs qui lui sont assig
 [^56]: 56 De l’ordre de 100 000 €. 57 Gestion 2022 – Examen préalable des documents prévisionnels de gestion valant avis sur le programme 348 « rénovation des cités administratives et autres sites domaniaux multi-occupants » et le BOP 0348-CDIE.
 
 <!-- p. 39 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 39 -->
 
 Deux difficultés se posent : d’une part, comme l’avait relevé la Cour58, aucun indicateur d’avancement n’est proposé par la DIE pour suivre les économies d’énergie en cours de réalisation, la DIE proposant uniquement des indicateurs de résultat dont l’atteinte ne pourra être connue qu’à l’issue de la totalité des opérations de construction et de rénovation. Si la DIE confirme son pilotage des projets en tenant compte des gains énergétiques pérennes actualisés à chaque mise à jour des fiches navettes par les porteurs de projets, ce pilotage reste peu transparent. D’autre part, comme l’a également souligné le Conseil de l’immobilier de l’État en 202159, la Cour relève que plus de la moitié des gains énergétiques attendus (74,2 GWhep) sont le fait des cessions de bâtiments énergivores alors même que ces économies ne sont pas prises en compte dans les objectifs fixés par les obligations du dispositif Éco-Énergie-Tertiaire60.
 
@@ -774,7 +748,6 @@ La Cour conclut donc que, dans ce contexte d’inflation des coûts, la DIE devr
 [^58]: 58 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2019, avril 2020, Cour des comptes. 59 Conseil de l’immobilier de l’État, Avis de suite sur la rénovation des cités administratives et autres sites domaniaux multi-occupants, 27 mai 2021. 60 Éco-énergie tertiaire est une obligation réglementaire engageant les acteurs du tertiaire vers la sobriété énergétique. Il impose une réduction progressive de la consommation d'énergie dans les bâtiments à usage tertiaire afin de lutter contre le changement climatique. 61 Décret n° 2019-771 du 23 juillet 2019 relatif aux obligations d'actions de réduction de la consommation d'énergie finale dans des bâtiments à usage tertiaire.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Il convient également de souligner que le périmètre du programme est élargi en 2023 afin de contribuer à l’accélération de la transition énergétique du parc immobilier de l’État. Ainsi, dans l’enveloppe de 165,9 M€ en AE dont le programme a été doté dans la LFI 2023, 150 M€ sont consacrés à la mesure Résilience II qui vise à réduire la dépendance aux énergies fossiles et améliorer la performance environnementale du parc immobilier de l’État et de ses opérateurs62. L’objet du programme porte désormais sur la « Performance et résilience des bâtiments de l’État et de ses opérateurs ». Ainsi, des réflexions ont été engagées en vue de 2024 sur la pertinence de constituer le programme 348 comme programme référent pour mener la transition environnementale des bâtiments de l’État. A cet égard, la DIE indique travailler sur deux priorités : la transition environnementale et l’adaptation du parc immobilier de l’État aux nouvelles organisations de travail.
 
@@ -791,7 +764,6 @@ Depuis 2021, la DITP a la responsabilité du programme 349, auparavant confiée 
 [^62]: 62 La DIE indique que les deux enveloppes seront pilotées de manière séparée. 63 À noter que de 2018 à 2022, les dépenses de la direction ont été portées par 4 programmes budgétaires différents (218, 349, 368 et 363). 64 L’État subventionne la formation et l’activité de plus de 3 600 conseillers numériques France Services accueillis par des collectivités territoriales et les acteurs privés et associatifs ou relevant de l’économie sociale et solidaire, afin de permettre l’accompagnement dans les usages numériques du quotidien. Le dispositif a été mis en place grâce à la mobilisation de 250 M€ du plan France Relance qui financeront encore le programme à hauteur de 28 M€ en 2023. Il a été décidé une pérennisation du soutien de l’État à ce dispositif avec l’ouverture d’une ligne budgétaire dédiée.
 
 <!-- p. 41 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 41 -->
 
 Pour la deuxième année consécutive, la plus large part des AE disponibles provient de reports de 2021 vers 2022 (258,61 M€), et 95,2 M€ d’AE ont été ouverts en LFI pour 2022. En CP, en complément des 183,94 M€ ouverts en LFI, 9,24 M€ ont été reportés de 2021 vers 2022.
 
@@ -804,7 +776,6 @@ En tenant compte des LFR et de l’ensemble des mouvements réalisés sur l’ex
 [^65]: 65 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2021.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : Crédits disponibles66 et exécutés sur le programme 349 en 2022
 
@@ -817,7 +788,6 @@ Cependant, à titre liminaire, il doit être relevé que l’action 2 a été ma
 [^66]: 66 Les crédits disponibles incluent les crédits accordés en LFI ainsi que les reports de crédits hors fonds de concours.
 
 <!-- p. 43 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 43 -->
 
 #### A - Le FTAP, une action du programme dont les modalités de pilotage, rénovées en 2022, visent à améliorer la consommation des crédits
 
@@ -832,7 +802,6 @@ Cependant, au 4 janvier 2023, malgré un relatif rattrapage au cours de l’exer
 [^67]: 67 Sur l’enveloppe initiale de 700 M€, 683 M€ avaient été accordés fin 2021. 5 M€ de l’enveloppe initiale ont été alloué au FTAP en 2019, 10 M€ repris en LFR 2020 et 2,265 M€ annulés en LFR 2021. 68 La DITP prévoit d’ouvrir des crédits pour soutenir des projets de lean management, des projets de convergence des outils utilisés et de financement de systèmes d’information dans le domaine des ressources humaines. 69 Un tiers de ces montants vise plus particulièrement à appuyer les dispositifs accompagnant la transformation publique dans les territoires, deux projets sont portés par le Ministère de l’Intérieur en lien avec le CISIRH et destinés à harmoniser les pratiques en matière de pilotage RH, un appel à projets est piloté par la DIE destiné à la création de nouveaux espaces de travail, ou encore un projet visant réduire la consommation énergétique à travers des bonnes pratiques. Réponses 20 et 23 au questionnaire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Par conséquent, l’année 2022 et les suivantes sont en grande partie consacrées au suivi et à l’accompagnement des lauréats. L’adoption en 2021 d’un outil spécifique au suivi des projets a révélé les nombreuses difficultés remontées par les lauréats : d’après les données de la DITP, plus de la moitié des projets ont un retard supérieur à 3 mois, un tiers un retard supérieur à une année, 32 projets ont subi un retard dû à la crise sanitaire supérieur à 6 mois, 9 un retard supérieur à 12 mois. Au total, ce sont 20 projets que la DITP a classés en « vigilance accrue » ou « poursuite compromise », représentant 276 M€ de financement FTAP. L’action 1 du programme se caractérise donc par une faible consommation des crédits de l’enveloppe initiale, des montants importants qui restent à engager, d’où d’importants reports de crédits d’un exercice à l’autre.
 
@@ -849,7 +818,6 @@ Source : DITP
 [^70]: 70 119 M€ en T2 et HT2. 71 La DITP indique notamment que 3,6 M€ devaient solder l’enveloppe FTAP OTE, mais que plusieurs régions n’ont pas été en mesure d’honorer les consommations attendues. Enfin, elle indique que les projets « Secourir » et « Health Data Hub », qui devaient bénéficier respectivement de 4 M€ et 4,4 M€ ont pris du retard. 72 140 M€ en T2 et HT2.
 
 <!-- p. 45 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 45 -->
 
 Afin de mieux anticiper les échéanciers d’avancement des projets et d’obtenir une vision consolidée des prévisions de consommation, la DITP a réalisé deux enquêtes infra-annuelles auprès des porteurs de projets et l’accent a été mis en 2022 pour chaque candidature sur une analyse approfondie des phases amont du projet. A cet égard, le projet annuel de performance annexé au PLF pour 2023 indique que le FTAP s’est vu doter de la capacité de financer l’amorçage des projets (contours, besoins et modalités de financement) afin de stabiliser ses fondements et son financement ; une enveloppe dédiée doit permettre de financer une partie du cadrage d’un projet qui paraît prometteur mais insuffisamment abouti. De surcroît, afin de réduire les délais de contractualisation et d’assurer l’effectivité des projets, le cahier des charges mis en place à partir de l’été 2022 impose désormais aux porteurs de projets de finaliser le contrat de transformation dans un délai d’un mois à compter de la date d’attribution des crédits. Dans le cas contraire, la DITP se réserve le droit d’annuler le cofinancement. Par ailleurs, les financements alloués aux projets n’ayant pas consommé d’AE au bout de six mois, ou n’ayant pas atteint les jalons prévus en termes de mise en œuvre, pourront être remis en cause. Il est en effet indispensable que la DITP renforce les outils de suivi, absents lors de la création du fonds, lui permettant de s’assurer que les lauréats respectent le calendrier et les objectifs d’impact sur les conditions de travail des agents et la qualité des relations avec les usagers sur lesquels ils se sont engagés.
 
@@ -862,7 +830,6 @@ Si le manque de projets locaux a été pointé par la Cour en 2020, la mise en p
 Le suivi des projets liés à la réforme de l’organisation territoriale de l’État  a été amélioré en 2022. En décembre 2021, une évaluation de l’usage de ces crédits a permis d’identifier début 2022 plus précisément les postes de dépenses et la typologie des projets financés, ce qui a donné lieu courant 2022 à une revue région par région de la légitimité des financements demandés, entraînant le retrait des crédits de certains projets et leur réaffectation à d’autres davantage alignés avec le cadre des attendus du FTAP. Un point semestriel avec les régions a été mis en place fin 2022, afin de faire un point d’actualité sur les projets avec les régions et d’anticiper et accompagner les différentes phases des projets. Selon la DITP, il résulte de ce processus d’évaluation que 40 % des projets et des crédits octroyés ont bénéficié à des actions d’accompagnement des services telles que les études préalables au processus de transformation, ou la mise en œuvre opérationnelle des impacts organisationnels de la réforme. Un tiers des crédits a été dédié à des actions de modernisation matérielle et informatique. L’acquisition de mobilier et l’aménagement des environnements de travail se sont avérés moins exceptionnels qu’escomptés mais participent néanmoins de l’accompagnement de la réforme de l’organisation territoriale de l’État.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Par ailleurs, pour l’année 2022, les crédits n’ont été mis à la disposition des différents SGAR qu’à la condition expresse que ceux-ci fournissent une évaluation des économies prévues et s’engagent à faire part des économies réalisées.
 
@@ -879,7 +846,6 @@ Entre 2021 et 2022, sur le périmètre du FTAP, la maquette de performance a év
 [^73]: 73 Créé en 2020, dans le cadre de France Relance et copiloté par la DITP et la DINUM, le FITN vise à stimuler l’innovation numérique et accélérer la transformation numérique de l’État et des territoires. 74 Et ce, alors que le programme de stabilité 2021-2027 indique que les projets cofinancés par le FTAP « devraient générer, de manière prévisionnelle, au moins 850 M€ annuels d’économies pérennes sur le moyen terme. »
 
 <!-- p. 47 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 47 -->
 
 Cependant, le suivi des économies réalisées se fonde sur des remontées déclaratives des porteurs de projets à l’occasion d’enquêtes. En dépit d’un processus engagé en 2022 par la DITP visant à établir le panorama des économies annoncées par les porteurs de projets pour les expertiser, cette dernière n’a pas encore engagé de mécanisme effectif conduisant les porteurs de projets à démontrer les économies qu’ils déclarent. Ainsi, l’objectif initialement annoncé d’économies allant jusqu’à 1,4 Md€ (revu à 1,3 Md€) dont 500 M€ au seul titre du plan achat de l’État se traduit aujourd’hui par seulement 156,27 M€ d’économies déclarées comme réalisées, avec une réévaluation des prévisions d’économies dégagées par les projets lauréats à 600 M€, soit un écart important avec l’objectif initial, même si la DITP indique qu’à ce stade, très peu de projets ont été menés à leur terme. La Cour constate donc que les économies annoncées lors de la création du FTAP demeurent hors d’atteinte en l’état de la trajectoire présentée.
 
@@ -898,7 +864,6 @@ En effet, en LFI pour 2023, 241,5M€ de crédits en AE et 190,3 M€ de CP ont 
 Dans les prévisions indicatives de budgétisation triennales, une nouvelle capacité d’engagement de 330 M€ en AE sur 3 ans, qui pérennise le FTAP, avec une clause de revoyure est fixée en 2025 pour apprécier l’efficacité et la mobilisation effective des crédits du fonds avant toute ouverture additionnelle.  Le Projet annuel de performance annexé à la LFI pour 2023 estime que d’après le dernier bilan, sur le périmètre des 682,5 M€ de l’enveloppe initiale 2018-2022, 35 % des projets seront achevés (en cumulé), 75 % le seront à fin 2023 et 95 % le seront à fin 2024. Cependant, ces prévisions seraient revues à la baisse pour tenir compte de l’attribution de la nouvelle enveloppe de 80 M€ par la LFI pour 2022, avec 90 % des projets achevés à fin 2025. La Cour note que cette trajectoire est d’autant plus incertaine que cette enveloppe a été réabondée par la LFI pour 2023. La pérennisation du FTAP nécessite donc à la fois des modalités de suivi renforcé de l’avancement des projets, ainsi qu’une vigilance particulière sur le montant des nouvelles enveloppes attribuées. A cet égard, il n’est à ce stade pas précisé si le bilan des économies générées par les projets soutenus par le FTAP a été pris en compte lors de la revue de dépenses du premier semestre 2023.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### IV - Programme 352 – Innovation et transformation numériques
 
@@ -915,7 +880,6 @@ Le programme a connu sur l’exercice 2022 deux mouvements liés aux LFR : une o
 [^78]: 78 La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 a rétabli les 214 154 € que le décret d’avance avait annulé sur la réserve de précaution.
 
 <!-- p. 49 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 49 -->
 
 CP, correspondant à des crédits de l’action 1 que le programme n’aurait pas été en mesure de consommer.
 
@@ -926,7 +890,6 @@ Le programme concourt à deux objectifs principaux : favoriser l’émergence de
 Source : Chorus, traitement Cour des comptes Crédits disponibles : crédits ouverts en LFI + reports de crédits de 2021 vers 2022 Note de lecture : le financement du recours à des entrepreneurs d’intérêt général ou à d’autres dispositifs de soutien à l’emploi sont retracés dans la rubrique « Dépenses de T2 sous forme de décrets de transfert ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### A - Un programme finançant de nombreuses actions en faveur de l’innovation numérique
 
@@ -943,7 +906,6 @@ La séparation entre l’accompagnement financier et l’appui en expertise huma
 [^79]: 79 En 2020, la Cour avait signalé les difficultés liées au recours à des décrets de virement pour financer des recrutements, s’agissant d’un programme dont les crédits disponibles étaient très faibles. 80 Les entrepreneurs d’intérêt général (EIG) sont des datascientists, des designers, des développeurs, des juristes qui travaillent sur des défis ciblés d’amélioration des services publics.
 
 <!-- p. 51 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 51 -->
 
 GAMMA), dispositif que la DINUM considère comme plus efficace81. Un bilan de cette fusion sera réalisé au premier semestre 2023.
 
@@ -960,7 +922,6 @@ Afin de renforcer la cohérence de l’organisation gouvernementale, les emplois
 [^81]: 81 La DINUM va réaliser un bilan de ce dispositif en février 2023. 82 https://dashlord.incubateur.net/
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le plafond d’emplois 2022 du programme 368 a été construit en PLF 2022 par transfert d’emplois entrant depuis le programme 218 Conduite et pilotage des politiques économiques et financières à hauteur de 423 ETPT, d’un transfert d’emplois sortant du programme 368 vers le programme 308 Protection des droits et libertés à hauteur de 2 ETPT84, auxquels s’ajoutent 12 ETPT liés à l’effet en année pleine 2022 de créations d’emplois supplémentaires au sein de la DITP85 décidés par voies d’amendement parlementaire (emplois destinés à consolider le pôle d’achat interministériel et à internaliser certaines prestations de conseil à la DITP), portant le plafond d’emplois du programme 368 en LFI 2022 à 433 ETPT, correspondant à une masse salariale de 38,52 M€.
 
@@ -973,7 +934,6 @@ Pour 2023, le plafond d’ETPT s’élève 470 en hausse de 8,5 % par rapport à
 [^83]: 83 Dans le même temps, les programmes 148 et 349 ont absorbé respectivement les crédits hors titre 2 du CISIRH et de la DITP portés auparavant par le programme 218. 84 Au titre de la régularisation du transfert en gestion 2021 des activités de la DGAFP vers la HATVP. 85 Cette dernière avait en outre d’ores et déjà bénéficié de la création de 15 ETPT supplémentaires dans le cadre de la lettre plafond du Premier ministre. 86 Dans ses observations sur le relevé d’observations provisoires, la direction du budget indique également que la sous-consommation de la masse salariale du programme est liée à une sous-exécution de son schéma d’emplois de -2,1 ETP (le programme a exécuté un schéma d’emplois à hauteur de 27,9 ETP pour une cible fixée en LFI pour 2022 à + 30 ETP. 87 Seule la mission Cohésion des territoires et relations avec les collectivités territoriales compte moins d’ETPT (291) que la mission Transformation et fonction publiques. 88 Le SG des MEF indique, dans le cadre de la contradiction sur le relevé d’observations provisoires, que les dialogues de gestion, qui se tiendront lors des exercices budgétaires 2023, seront l’occasion de faire le point avec la DITP sur la consommation des emplois accordés.
 
 <!-- p. 53 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 53 -->
 
 <!-- tableau id=p053-t078 pages=53 -->
 |  |
@@ -988,7 +948,6 @@ Pour 2023, le plafond d’ETPT s’élève 470 en hausse de 8,5 % par rapport à
 ## Annexes
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1015,7 +974,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 mesurer l’efficacité du suivi de l’avancement des projets financés et de leur impact (recommandation réitérée)
 

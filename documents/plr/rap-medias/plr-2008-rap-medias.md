@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -85,7 +84,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS Mission Médias 7 -->
 
 #### RÉCAPITULATIONS DES CRÉDITS DE LA MISSION
 
@@ -116,7 +114,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias Mission RÉCAPITULATIONS DES CRÉDITS PLR 2008 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -140,7 +137,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS Mission Médias 9 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -177,7 +173,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 180
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 Programme n° 180 Presse 11 -->
 
 #### PROGRAMME 180
 
@@ -195,7 +190,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -208,7 +202,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 La presse écrite contribue de manière essentielle à l’information des citoyens et à la diffusion des courants de pensées et d’opinions. Ce support permet en effet une appropriation active de l’information, une mise en perspective des événements, une confrontation des commentaires et des analyses et, à travers cela, la construction d’une véritable conscience culturelle et politique. Sa vitalité et son avenir sont ainsi des enjeux majeurs de notre vie démocratique. C'est la raison pour laquelle l’État s’attache, de longue date, à soutenir ce secteur stratégique. Une loi du 4 thermidor an IV posait déjà les principes de l’aide postale au transport de presse en reconnaissant à cette dernière un tarif privilégié. Bien évidemment, les dispositifs d’aide à la presse ont continûment évolué depuis. Plusieurs objectifs principaux les animent aujourd’hui : garantir la liberté de la presse, soutenir le développement de sa diffusion, conforter les conditions de son pluralisme et de son indépendance et favoriser sa modernisation. La modernisation du secteur constituant un objectif intermédiaire, la stratégie de l’État en matière d’aides à la presse poursuit en définitive deux objectifs fondamentaux : le développement de la diffusion de la presse et la préservation de son pluralisme et de sa diversité. Ces axes majeurs de la politique publique en faveur de la presse se retrouvent dans les principaux objectifs de performance retenus pour le programme. En 2008, l’action des pouvoirs publics visait prioritairement, comme les années précédentes, à soutenir les initiatives structurantes ou innovantes du secteur, avec pour objectif de créer ou de conforter, sur le long terme, les conditions du développement de la presse écrite et de son indépendance économique. Dans un contexte marqué par l’essor accéléré des nouvelles technologies de l’information et l’avènement d’une double culture de l’immédiateté et de la gratuité, l’action des pouvoirs publics visait également à accompagner les mutations profondes que connaît la presse et à l’épauler face aux défis qu’elle doit relever pour assurer son avenir : maîtriser ses coûts de fabrication, optimiser ses conditions de distribution et de diffusion, s’adapter aux attentes évolutives du lectorat, conforter son autonomie financière et sa capacité d’investir pour garantir son indépendance. Un effort tout particulier a ainsi été consenti en 2008 à l’appui du plan de modernisation des Nouvelles messageries de la presse parisienne (NMPP), destiné à faire franchir à cette structure, qui assume seule la distribution des quotidiens nationaux d’information politique et générale sur l’ensemble du territoire, un saut qualitatif important dans sa stratégie de modernisation. Les crédits mobilisés à cet effet ont ainsi progressé de 50 %. 2008 a été également une année de fort soutien à la modernisation sociale du secteur, les deux dispositifs destinés à accompagner l’apurement des sureffectifs apparus dans les services chargés de la fabrication de la presse quotidienne nationale et de la presse quotidienne en régions, montant en régime. Globalement, les aides à la modernisation ont connu en 2008 une augmentation de 8,6 %, marquant la priorité donnée par le Gouvernement à l’accompagnement des efforts déployés par le secteur pour retrouver des sentiers de croissance. Par ailleurs, en accord avec les exigences de transparence et d’efficacité posées par la LOLF, l’effort de rénovation des aides à la presse engagé au cours des dernières années s’est poursuivi, répondant au triple souci de simplifier les procédures, de recentrer le soutien public sur le « cœur de cible » que constitue la presse quotidienne d’information politique et générale et de privilégier davantage les aides aux projets. En 2008, la première section du fonds d’aide à la distribution et à la promotion de la presse française à l’étranger a ainsi été resserrée sur la seule presse d’information politique et générale. D’un point de vue opérationnel, ce mouvement s’est accompagné du déploiement d’une nouvelle phase de dématérialisation des procédures permettant de fiabiliser et d’accélérer le traitement des dossiers. Ce souci de plus grande efficacité et de meilleur ciblage se retrouve dans un objectif de performance complémentaire (Améliorer le ciblage et l’efficacité des aides).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 180 Presse 13 -->
 
 S’agissant de l’Agence France-Presse, avec un résultat net progressant de -6 M€ en 2004 à 0,9 M€ en 2008, la rentabilité de l’Agence s’est sensiblement améliorée. Elle recueille les fruits de ses efforts de rationalisation et de développement commercial avec le multimédia. Néanmoins, les évolutions récentes du contexte économique mondial et les mutations profondes du marché de l’information obligent l’Agence à opérer un tournant stratégique. En signant le 18 décembre 2008 le nouveau Contrat d’objectifs et de moyens (COM) pour la période 2009-2013, l’État a décidé de soutenir la modernisation de l’Agence et de lui apporter les moyens nécessaires à son développement. D’une manière plus générale, dans un contexte toujours aussi difficile pour le secteur de la presse, le bilan qui peut être tiré est globalement satisfaisant. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -243,7 +236,6 @@ S’agissant de l’Agence France-Presse, avec un résultat net progressant de -
 #### INDICATEUR 5.2 Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -282,7 +274,6 @@ S’agissant de l’Agence France-Presse, avec un résultat net progressant de -
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 180 Presse 15 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -313,7 +304,6 @@ S’agissant de l’Agence France-Presse, avec un résultat net progressant de -
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -330,7 +320,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 180 Presse 17 -->
 
 <!-- tableau id=p017-t236 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -352,7 +341,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -381,7 +369,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 180 Presse 19 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -414,7 +401,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p020-t137 pages=20 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -430,7 +416,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 180 Presse 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -451,14 +436,12 @@ Action n°01 (41,08%)
 Action n°02 (58,92%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
 Les aides accordées par l’État au secteur de la presse écrite constituent l'un des volets de la politique de la communication, qui vise à faciliter l’exercice de la liberté d’expression et de la liberté d’information indispensables à la vie démocratique. Les aides à la presse écrite prennent la forme d’aides directes et d’aides indirectes. Les aides directes dont les crédits sont inscrits au sein de la mission « Médias » sont destinées à soutenir la diffusion des publications de presse, à permettre le maintien de celles qui bénéficient de faibles ressources publicitaires et à soutenir la modernisation de la presse écrite. Il faut cependant préciser qu’une partie de l’aide au transport postal de la presse, l’aide à la distribution en zones peu denses, voit ses crédits inscrits au sein du programme « Développement des entreprises » de la mission « Développement et régulation économique ». Figurent également au sein du programme « Presse » les crédits consacrés par l’État au financement des abonnements qu’il souscrit auprès de l’Agence France-Presse (AFP). La mise en œuvre de la politique publique présentée dans ce programme s'appuie également sur des dépenses fiscales en faveur de la presse. Le taux « super réduit » de la TVA réservé depuis 1977 aux quotidiens et assimilés a été étendu à tous les périodiques à partir du 1er janvier 1989, par l'article 88 de la loi n° 87-1060 du 30 décembre 1987. L'imposition des publications de presse au taux de TVA de 2,10 % a représenté, par rapport à l'assujettissement au taux réduit de 5,5 %, une dépense fiscale de 200 millions d’euros en 2007 et 205 millions d’euros en 2008. Les dispositions de l'article 39 bis A du code général des impôts permettaient, jusqu'au 31 décembre 2006, aux entreprises de presse éditant soit un quotidien ou un hebdomadaire, soit une publication mensuelle ou bimensuelle consacrée pour une large part à l'information politique d'affecter en franchise d'impôt une partie de leurs profits à des investissements nécessaires à leur exploitation. Les entreprises concernées pouvaient ainsi retrancher de leur bénéfice imposable, dans certaines limites, soit les dépenses effectuées au cours de l'exercice pour l'acquisition d’équipements, soit une provision destinée à leur permettre de faire face au financement ultérieur de ce type d'investissements. La dépense fiscale relative à cette aide indirecte a correspondu à moins de 500 000 € pour les années 2005 et 2006. Ce dispositif a été prorogé jusqu’en 2010 par la loi de finances pour 2007 qui a introduit deux aménagements : le resserrement du champ des bénéficiaires autour de la seule presse d’information politique et générale pour les publications non quotidiennes et l’extension du périmètre des investissements éligibles à la prise de participation dans d’autres entreprises de presse ou des entreprises intervenant dans la chaîne de fabrication ou de distribution de la presse. Par ailleurs, un nouveau mécanisme de réduction d’impôt sur les sociétés est également prévu pour les entreprises entrant dans le capital des entreprises de presse éditant des publications d’information politique et générale (article 220 undecies). La réduction d’impôt est égale à 25 % du montant des sommes versées au titre des souscriptions en numéraire au capital de ces sociétés. D’autres mécanismes d’aides indirectes complètent le dispositif de soutien à la presse. Sur le plan fiscal, on peut évoquer l’exonération de la taxe professionnelle pour les entreprises de presse, la faculté pour les collectivités locales d’exonérer les diffuseurs de presse de la taxe professionnelle ou l’allocation forfaitaire pour frais d’emploi des journalistes. Sur le plan des cotisations sociales, on peut mentionner le régime dérogatoire de calcul des cotisations des vendeurs colporteurs et des porteurs de presse, les modalités de calcul des cotisations sociales des journalistes et le statut social des correspondants locaux de presse. Dans le tableau ci-après, ne sont intégrées que les aides ayant une incidence directe sur le budget de l’État dont une évaluation fine a pu être établie par la direction de la législation fiscale. Le responsable du programme est le directeur du développement des médias.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 180 Presse 23 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -467,7 +450,6 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 ACTION n° 02 : Aides à la presse
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -507,7 +489,6 @@ Ces données représentent le nombre de clients utilisateurs actifs à la fin de
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 25 -->
 
 Commentaires techniques
 
@@ -530,7 +511,6 @@ Commentaires techniques
 Les chiffres sur le réalisé sont donnés aux taux de change réels. Pour les prévisions 2008, on a fait figurer le chiffre du budget 2008, mais retranscrit aux taux de changes réels 2008. Sources des données : AFP, données certifiées par le commissaire aux comptes s’agissant du réalisé, sauf pour l’année 2008 en cours de validation définitive.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 2.2 : Excédent brut d’exploitation (EBE) de l’AFP
 
@@ -563,7 +543,6 @@ Commentaires techniques
 L’indicateur présente l’évolution de la diffusion payée annuelle (France + étranger) entre 2005 et 2006 des titres qui ont bénéficié en 2006 de 75 % des aides directes allouées au secteur de la presse. Sources des données : Données OJD (organisme diffusion contrôle).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 27 -->
 
 #### INDICATEUR 3.2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces
 
@@ -592,7 +571,6 @@ S’agissant du développement de la diffusion de la presse, les deux indicateur
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 4.2 : Nombre de quotidiens d’information politique et générale
 
@@ -635,7 +613,6 @@ L’effet de levier des aides à l’investissement attribuées dans le cadre du
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 29 -->
 
 Commentaires techniques
 
@@ -644,7 +621,6 @@ En application de l’article 39 bis A du code général des impôts, sont assim
 Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides publiques à la presse est au cœur de la démarche du programme 180. Deux indicateurs s’efforcent de mesurer le degré d’atteinte de cet objectif. Le premier mesure l’effet de levier des principales aides au projet accordées dans le cadre du programme presse : l’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale, l’aide au développement des services en ligne des entreprises de presse, l’aide à la modernisation des diffuseurs de presse. La part des aides couvertes par cet indicateur représente 17,4 % des aides à la presse. On constate ainsi qu’avec un euro d’argent public, on finance des projets d’un montant plus de trois fois supérieur en 2008, avec un impact déterminant sur la capacité du secteur à mettre en œuvre les réformes nécessaires de ses processus de production. L’écart observé par rapport à 2007 s’explique par le montant global des investissements soutenus par le fonds d’aide à la modernisation de la presse en 2008, inférieur à celui constaté en 2007. Le nombre de demandes (plus important en 2007 qu’en 2008) et la nature des investissements (acquisition de rotatives notamment) justifient l’écart. Le second mesure la part des aides attribuées chaque année aux quotidiens d’information politique et générale sur l’ensemble des aides. L’indicateur a été adapté afin de donner une vue plus complète de la politique de soutien à la presse. Il distingue désormais entre aides directes et aides indirectes. S’agissant des aides directes, du fait du resserrement progressif des dispositifs d’aide sur cette catégorie de titres mené depuis trois ans (réforme en ce sens de l’aide à la SNCF), ce taux s’établit cette année à un niveau de 90,3 %. Ce taux est en léger recul par rapport à l’an passé, la part de l’aide postale destinée au transport des magazines d’information politique et générale ayant augmenté. Ce chiffre atteint près de 98 % si l’on exclut l’aide postale, destinée au financement de l’ensemble de la presse d’information politique et générale, qui comprend donc les hebdomadaires nationaux ainsi que des publications étrangères bénéficiant du ciblage. Le bénéfice des aides indirectes est en revanche moins concentré sur la presse quotidienne d’information politique et générale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -669,7 +645,6 @@ Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides pub
 Il est à noter que la consommation brute d’AE sur l’action 02 « Aides à la presse » du programme Presse pour 2008 s’élève à 167 159 068 €. L’écart observé d’un montant de 10 255 397 € par rapport au montant (net des retraits d’engagement) indiqué dans le tableau correspond à des ressources engagées au titre de l’aide à la modernisation de la presse sur les exercices antérieurs, pour lesquelles la dépense effective a été inférieure au montant engagé, et qui n’ont pas fait l’objet de retraits d’engagement avant 2008.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 31 -->
 
 <!-- tableau id=p031-t174 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -695,7 +670,6 @@ Il est à noter que la consommation brute d’AE sur l’action 02 « Aides à l
 Les crédits de paiement consommés sur des engagements antérieurs à 2008 correspondent au versement à La Poste du reliquat dû au titre de 2007 pour le transport postal de la presse d'IPG, et au versement aux éditeurs des subventions au titre de l'aide à la modernisation de la presse, après réalisation des projets aidés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -739,7 +713,6 @@ Les autorisations d’engagement et les crédits de paiement ont été consommé
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 33 -->
 
 #### SOUS-ACTION N° 1 : AIDES À LA DIFFUSION
 
@@ -768,7 +741,6 @@ Les règles régissant le fonds d’aide à l’impression décentralisée sont 
 La 1ère section est destinée à alléger les coûts d’impression décentralisée des quotidiens appartenant à une société coopérative d’impression associant au moins trois sociétés éditrices n’ayant aucun lien capitalistique entre elles. Cette section est destinée à répondre aux difficultés spécifiques que rencontre le système coopératif d’impression décentralisée des quotidiens nationaux, dont il importe de préserver la pérennité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 La 2nde section est destinée à rembourser en partie les dépenses résultant de l’utilisation par les quotidiens des réseaux et services de télécommunications pour leur transmission en vue de leur impression décentralisée.
 
@@ -805,7 +777,6 @@ Le montant total de la dotation du fonds d’aide au portage de la presse fixé,
 Par famille de presse, la répartition des crédits du fonds s’établit ainsi : presse quotidienne nationale (7 titres bénéficiaires) : 1 954 632 €, soit 23,7 % de la dotation du fonds ; presse quotidienne régionale (34 titres bénéficiaires) : 5 724 420 €, soit 69,4 % de la dotation du fonds ; presse quotidienne départementale (22 titres bénéficiaires) : 570 948 €, soit 6,9 % de la dotation du fonds. La part de l’aide allouée aux trois premiers bénéficiaires s’est élevée à 39,7 %.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 35 -->
 
 #### SOUS-ACTION N° 2 : AIDES AU PLURALISME
 
@@ -846,7 +817,6 @@ Les règles régissant le fonds d’aide à la presse hebdomadaire régionale so
 La 1ère section du fonds est destinée à favoriser la diffusion des publications vendues au numéro et respectant un certain nombre de conditions posées par le décret n° 2004-1312 du 26 novembre 2004 (principalement en matière de contenu, de nombre de parutions et de prix de vente). L’aide attribuée à chaque titre est calculée en multipliant le taux unitaire de subvention par le nombre moyen d’exemplaires effectivement vendus au numéro au cours de l’année précédant l’année d’attribution de l’aide. La diffusion prise en compte ne peut toutefois être inférieure à 2 000 exemplaires, ni supérieure à 20 000 exemplaires par parution.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 La 2nde section est réservée aux publications qui, ayant satisfait aux conditions de la 1ère section, sont majoritairement diffusées par abonnement postal et dont les numéros pèsent moins de 100 grammes. L’aide attribuée à chaque titre est calculée en multipliant le taux unitaire de subvention par le nombre d’exemplaires effectivement vendus par abonnement postal au cours de l’année précédant l’année d’attribution de l’aide. La diffusion prise en compte ne peut toutefois être supérieure à 10 000 exemplaires par parution. Les aides versées au titre de la 2nde section peuvent se cumuler avec les aides versées au titre de la 1ère
 
@@ -873,7 +843,6 @@ Les coûts propres à la distribution des quotidiens vendus au numéro sont actu
 Dans ce contexte, le décret n° 2002-629 du 25 avril 2002 a institué une aide à la distribution de la presse quotidienne nationale d’information politique et générale. L’objectif initial de cette aide était d’accompagner le plan de modernisation mis en œuvre par les NMPP pour la période 2000-2003, en couvrant une partie des surcoûts spécifiques occasionnés par le traitement des quotidiens nationaux d’information politique et générale, lesquels concourent tout particulièrement à la défense du pluralisme et de la diversité de l’information. Malgré les progrès réalisés dans le cadre du plan de modernisation 2000-2003, le déficit de la branche « quotidiens » considérée isolément restait préoccupant. L’aide à la distribution a donc été reconduite à l’appui du nouveau plan de modernisation mis en œuvre par les NMPP pour la période 2004-2007 (décret n° 2004-1310 du 26 novembre 2004). Celui-ci n’a cependant pas permis d’atteindre les résultats escomptés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 37 -->
 
 L’évolution défavorable du marché de la presse et le retournement de tendance pour les produits multimédias ont donc conduit les NMPP à engager une profonde réflexion stratégique débouchant sur la conception d’un nouveau plan à la fois ambitieux et réaliste. Celui-ci, intitulé Défi 2010 mais dont les actions s’échelonnent en fait jusqu’en 2012, s’efforce de prendre la mesure des nouveaux défis que l’entreprise doit relever. La stratégie préconisée repose sur trois grands axes : la reconquête des ventes par un dimensionnement du réseau plus adapté aux attentes des lecteurs, la réforme des processus et la rationalisation des structures, le développement de nouvelles ressources.
 
@@ -906,7 +875,6 @@ Créé en 1998, le fonds d’aide à la modernisation de la presse quotidienne e
 Depuis sa création jusqu’au 31 décembre 2005, le fonds était adossé à un compte spécial du trésor (compte d’affectation spéciale n° 902-32 – 1ère section) lui-même alimenté par une taxe de 1 % sur certaines dépenses de publicité hors médias. Dans le cadre de la loi de finances initiale pour 2006, il a été procédé à la budgétisation de ce fonds, par ailleurs préconisée dans un rapport effectué par M. Loridant en 2004 au nom de la Commission des finances du Sénat.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Dans ce contexte, la dotation budgétaire nécessaire, compte tenu des besoins de modernisation du secteur, avait été estimée, en LFI 2008, à 25 M€ en autorisations d’engagement, dont 3,5 M€ spécifiquement dédiés aux projets liés au développement de la lecture de la presse par les jeunes. S’agissant des crédits de paiement, 20 M€ avaient été prévus pour couvrir des engagements passés sur ce fonds.
 
@@ -927,7 +895,6 @@ S’agissant du montant consommé des crédits de paiement, celui-ci dépendant 
 Les montants indiqués en AE et CP correspondent aux aides attribuées en 2008 au titre du fonds d'aide au développement de services en ligne des entreprises de presse (cf. commentaires relatifs à la JPE de la sous-action n° 3-4).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 180 Presse 39 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -982,7 +949,6 @@ Aides à la presse
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2008 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1015,7 +981,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 L’écart entre la LFI et la dépense complète résulte quasi exclusivement de l’exécution budgétaire (reports, annulations et consommation de crédits en cours d’année). Le résultat n’est que très légèrement amendé par le déversement depuis le programme « Coordination du travail gouvernemental ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 180 Presse 41 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1047,7 +1012,6 @@ Les coûts complets du programme « Presse » comprennent des charges de fonctio
 # PROGRAMME 116
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 Chaîne française d’information internationale Programme n° 116 43 -->
 
 #### PROGRAMME 116
 
@@ -1065,7 +1029,6 @@ Les coûts complets du programme « Presse » comprennent des charges de fonctio
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Chaîne française d’information internationale Programme n° 116 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1092,7 +1055,6 @@ France 24 a commencé d’émettre le 6 décembre 2006. Ce rapport fait donc le 
 #### INDICATEUR 2.4 Frais généraux rapportés aux dépenses totales
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1127,7 +1089,6 @@ France 24 a commencé d’émettre le 6 décembre 2006. Ce rapport fait donc le 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Chaîne française d’information internationale Programme n° 116 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1154,7 +1115,6 @@ France 24 a commencé d’émettre le 6 décembre 2006. Ce rapport fait donc le 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 47 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1170,7 +1130,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Chaîne française d’information internationale Programme n° 116 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p048-t236 pages=48 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1188,7 +1147,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 49 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1209,7 +1167,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Chaîne française d’information internationale Programme n° 116 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1223,7 +1180,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 116 Chaîne française d’information internationale 51 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1234,7 +1190,6 @@ Le programme 116 intitulé « Chaîne française d’information internationale 
 ACTION n° 01 : Chaîne d’information internationale
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Chaîne française d’information internationale Programme n° 116 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1263,7 +1218,6 @@ La chaîne a pour objectif de développer la présence française dans le paysag
 Le total des foyers France 24 passe de 85 Millions (fin 2007) à 90 millions fin 2008, soit une augmentation de 5 millions (+6%). Ainsi, la cible 2010 du PAP 2008 est déjà atteinte. Cette hausse est à répartir entre les foyers pouvant recevoir France 24 en clair par satellite (« free-to-air ») qui restent stables à 47 millions, et les foyers pouvant accéder à France 24 via des offres commerciales (satellite, câble, adsl/iptv) qui passent de 38 à 43 millions, soit environ 5 millions d'abonnés en plus (+13%).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 116 Chaîne française d’information internationale 53 -->
 
 L’augmentation des foyers atteints par les offres commerciales est liée aux progrès de :
 
@@ -1312,7 +1266,6 @@ La part des ressources propres dans les ressources totales est égale au chiffre
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Chaîne française d’information internationale Programme n° 116 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Commentaires techniques
 
@@ -1351,7 +1304,6 @@ La chaîne doit s’attacher à une bonne gestion des fonds publics qui lui sont
 La part des ressources propres dans les ressources totales de France 24 est de 2% (1,9 M€), soit un résultat en deçà de la prévision du PAP 2008 (2,6%). Si la progression conséquente par rapport à 2007 (+300%) confirme la réussite du lancement de la chaîne, ces résultats légèrement en retrait par rapport aux prévisions témoignent de l’impact de la morosité du marché publicitaire sur les recettes de France 24. La société indique qu’en dépit de cette conjoncture difficile, sa régie publicitaire poursuivra ses efforts afin de développer au maximum les ressources propres de la chaîne. Part de la masse salariale dans les dépenses totales
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 116 Chaîne française d’information internationale 55 -->
 
 La part de la masse salariale dans les dépenses totales s’élève à 33%. Le plafond initial de 40% a été respecté, mais la réalisation 2008 est légèrement supérieure à la prévision actualisée 2008 (+6,4%) et augmente fortement par rapport à 2007 (+18%). Cette augmentation est due à la prise en compte en année pleine du personnel nécessaire à la réalisation des 4h de programmes quotidiens en arabe ainsi qu’à l’intégration de 5 personnes collaborateurs de prestataires techniques, qui assuraient des fonctions clefs pour France 24 (développement Web, maintenance broadcast). En tenant compte du personnel de la société Technicolor Network Services France pour l’année 2008, la masse salariale représente 43% des dépenses totales. Coût de la grille de programme rapporté aux dépenses totales
 
@@ -1364,7 +1316,6 @@ En 2008, le coût de la grille de programme représente les trois quarts des dé
 Les frais généraux (fonctions supports, immeubles, provisions et taxes) représentent 13,7% des dépenses totales de France 24. Ce pourcentage est inférieur à 15% et donc conforme au critère de la convention de subvention. La progression du ratio par rapport à 2007 (+5,4 %) s’explique par l’augmentation du loyer et l’ajustement des prestations de l’immeuble (restauration, nettoyage,…).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Chaîne française d’information internationale Programme n° 116 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1385,7 +1336,6 @@ Les frais généraux (fonctions supports, immeubles, provisions et taxes) repré
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 116 Chaîne française d’information internationale 57 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1450,7 +1400,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Chaîne française d’information internationale Programme n° 116 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1494,7 +1443,6 @@ pour 2008. En ce qui concerne la société AEF, la subvention de fonctionnement 
 - 0,7 M€ pour le loyer et autres charges de fonctionnement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 116 Chaîne française d’information internationale 59 -->
 
 #### 2. L’activité de France 24 en 2008 : la chaîne a continué sa montée en puissance dans ses zones de diffusion initiales.
 
@@ -1520,7 +1468,6 @@ En 2008, le montant de la subvention versée à France 24 s’est élevé à 88,
 On constate que la subvention a été principalement affectée aux dépenses de programmes de la société. En ce qui concerne la masse salariale, celle-ci représente 31,7 M€ au 31 décembre 2008, pour un effectif annuel moyen de 435 ETP. Les comptes sociaux de la société sont communiqués ci-après, dans leur version provisoire. En effet, ceux-ci n’ont pas encore été approuvés par le conseil d’administration de la société. Le résultat d’exploitation est de -6,3 M€. Corrigé des reprises de subvention d’investissement normalement enregistrées en produits exceptionnels, il est de -0,7 M€. Grâce au résultat financier, résultant d’une optimisation de la trésorerie, France 24 compense ces -0,7 M€ pour afficher un résultat net à l’équilibre (+22 K€). Par ailleurs, l’ensemble des critères de la Convention a été respecté en 2008.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Chaîne française d’information internationale Programme n° 116 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p060-t127 pages=60 -->
 - **Titre** : COMPTE DE RESULTAT :
@@ -1573,7 +1520,6 @@ On constate que la subvention a été principalement affectée aux dépenses de 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 116 Chaîne française d’information internationale 61 -->
 
 <!-- tableau id=p061-t140 pages=61 -->
 - **Titre** : BILAN – ACTIF :
@@ -1604,7 +1550,6 @@ On constate que la subvention a été principalement affectée aux dépenses de 
 ##### 55 511 291 11 142 274 44 369 017 57 506 664 TOTAL GENERAL ( I à IV )
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Chaîne française d’information internationale Programme n° 116 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p062-t140 pages=62 -->
 - **Titre** : BILAN – PASSIF :
@@ -1636,7 +1581,6 @@ On constate que la subvention a été principalement affectée aux dépenses de 
 44 369 017 57 506 664
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2008 Chaîne française d’information internationale ANALYSE DES COÛTS Programme n° 116 63 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1686,7 +1630,6 @@ Chaine d’information internationale
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Chaîne française d’information internationale Programme n° 116 ANALYSE DES COÛTS PLR 2008 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1717,7 +1660,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Ce montant (36 491 €) correspond aux dépenses de fonctionnement liées à l’activité (au prorata) des agents de la DDM (financée par le programme « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement ») soutenant le programme « Chaîne française d’information internationale », soit 0,3 ETPT.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2008 Chaîne française d’information internationale ANALYSE DES COÛTS Programme n° 116 65 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1741,7 +1683,6 @@ Le montant de déversement entre programmes (35 100 €) correspond aux charges 
 # PROGRAMME 115
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2008 Audiovisuel extérieur Programme n° 115 67 -->
 
 #### PROGRAMME 115
 
@@ -1759,7 +1700,6 @@ Le montant de déversement entre programmes (35 100 €) correspond aux charges 
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Audiovisuel extérieur Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1786,7 +1726,6 @@ Dans le cadre de la réforme de l’audiovisuel extérieur de la France, TV5 Mon
 Entre mai et août 2008, sous l’impulsion de sa nouvelle direction, l’ensemble des collaborateurs de TV5 Monde s’est mobilisé, avec le soutien des partenaires de la chaîne, pour élaborer un plan stratégique dont l’objectif est clair : faire de TV5 Monde un média global utilisant tous les supports et tous les écrans pour offrir une ligne éditoriale singulière et forte dans une offre audiovisuelle mondiale de plus en plus pléthorique. Ce plan stratégique pour quatre ans a été validé par le Conseil d’administration et les gouvernements bailleurs de fonds.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 115 Audiovisuel extérieur 69 -->
 
 Après cette phase d’élaboration du plan, la chaîne a poursuivi sa mobilisation pour préparer le lancement de ses nouveaux objectifs. Elle a amélioré la réactivité de l’information, lancé de nouvelles émissions, et fait évoluer sa programmation avec pour première étape des grilles intermédiaires dès octobre 2008, puis de nouvelles grilles en janvier 2009 accompagnées d’un nouvel habillage d’antenne.
 
@@ -1819,7 +1758,6 @@ Au Niger, la première mesure d’audience après le lancement des émissions en
 A Dakar et Bamako, Rfi reste stable tandis qu’elle enregistre une baisse d’audience à Abidjan, à Conakry et à Yaoundé.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Audiovisuel extérieur Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 #### Monte Carlo Doualiya (MCD)
 
@@ -1854,7 +1792,6 @@ En matière de formation, CFI a clos en 2008 le FSP « appui aux télévisions �
 Les paysages audiovisuels africains s’ouvrent à la concurrence et les partenaires historiques font appel à CFI pour se développer dans un environnement en pleine mutation. Au total, CFI a conduit 47 missions sur cette zone, des relations prometteuses étant tissées avec de nouveaux partenaires au Cap Vert, en Ethiopie, au Sud Soudan ou en Angola. A l’image de ce qui existe déjà pour les opérateurs publics francophones, une approche collective des télévisions lusophones a été initiée.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 115 Audiovisuel extérieur 71 -->
 
 Autres zones : Le foisonnement des chaînes satellitaires, la marginalisation des partenaires historiques de CFI et l’accès facile aux chaînes françaises ont conduit à décider l’arrêt de la fourniture de programmes dans le monde arabe. CFI veillera en revanche à intensifier les missions d’expertise autour des enjeux de contenu dans la région, tout comme dans l’Europe de l’est.
 
@@ -1885,7 +1822,6 @@ Cette radio représente selon les autorités marocaines un cadre unique et exemp
 Par ailleurs elle réalise d'importants investissements techniques pour rénover les installations du centre émetteur et passer à la technologie numérique.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Audiovisuel extérieur Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1902,7 +1838,6 @@ Par ailleurs elle réalise d'importants investissements techniques pour rénover
 #### INDICATEUR 2.2 Coût journalier des actions de coopération menées par CFI
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 115 Audiovisuel extérieur 73 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1937,7 +1872,6 @@ Par ailleurs elle réalise d'importants investissements techniques pour rénover
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Audiovisuel extérieur Programme n° 115 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1964,7 +1898,6 @@ Par ailleurs elle réalise d'importants investissements techniques pour rénover
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 115 Audiovisuel extérieur 75 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1980,7 +1913,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Audiovisuel extérieur Programme n° 115 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p076-t236 pages=76 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1998,7 +1930,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 115 Audiovisuel extérieur 77 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2027,7 +1958,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Audiovisuel extérieur Programme n° 115 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2041,7 +1971,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 115 Audiovisuel extérieur 79 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2050,7 +1979,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 ACTION n° 01 : Audiovisuel extérieur
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Audiovisuel extérieur Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2096,7 +2024,6 @@ Source de données : CFI L’indicateur est construit à partir d’une enquête
 La nouvelle équipe nommée à la tête de TV5 Monde fin avril 2008 a procédé à une remise à plat nécessaire des chiffres qui explique la baisse des indicateurs. Ce réajustement se fonde sur des changements méthodologiques importants dans les outils de mesure. L’impact porte principalement sur le Maghreb, où jusqu’à présent les instituts d’études fournissaient des indicateurs de fréquentation de la chaîne (habitude d’écoute) alors que sont désormais disponibles des mesures « d’audience veille » ou « 7 derniers jours », plus précises par définition mais moins « généreuses » en termes de résultats. Ainsi, si l’on recalculait rétroactivement selon cette nouvelle méthodologie les chiffres d’audience cumulée hebdomadaire de TV5 Monde, ils seraient en réalisation de 60,4 % en 2006 et 2007. Par ailleurs, à outils de mesure constants, le bilan des audiences 2008 par rapport à 2007 fait apparaître une baisse de l’audience cumulée hebdomadaire d’un peu plus de 6 millions de téléspectateurs, soit 10,6%. Cette baisse est principalement due 1) à la mise à jour de chiffres d’audience dont les dernières études dataient de plus de quatre ans, voire 7 ans pour certains pays 2) aux pertes de distribution et de pénétration constatées en 2007 qui impactent directement l’audience de la chaîne, même si le solde de distribution reste positif du fait de l’implantation de la chaîne sur de nouveaux modes de distribution numériques (ADSL, IPTV, téléphonie mobile). Ces nouveaux modes de distribution ne sont néanmoins pas encore pris en compte par les instituts d’études dans le cadre de leurs échantillons. La population couverte par TV5 Monde correspond à la part du public potentiel (nombre de foyers couverts x 3,7 personnes par foyer en moyenne) enregistré dans les mesures d’audience. A cet égard, la chaîne est parvenue à maintenir sa distribution 24h/24 dans plus de 183 millions de foyers. Elle a cependant enregistré des baisses significatives sur certains territoires (pertes de 5 millions de foyers en 2007) compensées par des gains sur d’autres zones. Ce mouvement se poursuit notamment en Europe avec la bascule progressive des réseaux câblés de l'analogique vers le numérique Ce phénomène, conjugué à la multiplication des chaînes locales et internationales et à la fragmentation des audiences liée au multimédia, exerce une pression à la baisse sur les audiences de toutes les chaînes. Taux de reprise Zone Afrique :
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur 81 -->
 
 Les résultats constatés en 2008 sont légèrement inférieurs aux prévisions notamment en raison des facteurs suivants :
 
@@ -2115,7 +2042,6 @@ Sur une zone particulièrement hétérogène en termes culturels et économiques
 Le taux de reprise de 87% est quasiment en ligne avec la prévision 2008. L’activité de fourniture de programmes en Europe orientale et en Asie centrale semble avoir atteint sa maturité en 2007, après avoir connu des taux d’augmentation annuelle élevés de 2002 à 2006. L’analyse des résultats des diffusions CFI fait apparaître des situations contrastées en fonction des contextes locaux.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Audiovisuel extérieur Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 A la demande du MAEE, CFI a mis en œuvre en 2008 une politique de désengagement des cinq pays entrés dans l’Union européenne (Estonie, Lettonie, Lituanie, Bulgarie et Roumanie), avec une diminution progressive de l’offre des programmes, un arrêt complet au 1er janvier 2009 et la mise en place d’un système transitoire de stimulation des achats de programmes audiovisuels français, en concertation avec TVFI. La crise de l’été 2008 en Georgie a par ailleurs entraîné l’arrêt du partenariat très actif avec la chaîne privée MZE et pesé négativement sur les résultats de la zone. Zone monde arabe :
 
@@ -2156,7 +2082,6 @@ Commentaires techniques
 Source de données : CFI Mode de calcul : cet indicateur est calculé sur la base des dépenses directes affectées aux actions de coopération menées par CFI divisées par le nombre de jours consacrés à ces actions, en distinguant les actions par nature : assistance technique, expertise, formation et aide à la production.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur 83 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2167,7 +2092,6 @@ TV5 Monde: La subvention du MAEE a été en 2008 de 65,41 M€. Cet indicateur e
 En 2008, 112 missions d’expertise et de formation ont été réalisées par CFI. A l’exception de l’assistance technique, qui mobilise essentiellement des ressources internes, les coûts journaliers réalisés sont plus élevés que la prévision, du fait de la moindre utilisation des experts de France Télévisions pendant la phase de renégociation de l’accord de mise à disposition, au profit d’experts indépendants plus coûteux. Par ailleurs, à partir de l’été 2008, les règles d’indemnisation des mises à disposition par France Télévisions ont été révisées et sont devenues moins favorables à CFI (prise en compte du salaire du collaborateur mis à disposition dès le premier jour et non plus à compter du dixième jour). Cette évolution était indispensable pour permettre la mise en œuvre efficace d’un accord jugé jusque là trop déséquilibré. L’augmentation des coûts provient également de la montée en puissance des opérations en Asie-Pacifique, où les frais logistiques (avion notamment) sont plus élevés que sur les autres zones. Il est intéressant de mentionner un coût moyen général de 1 496 € par journée de travail sur le terrain, toutes zones et toutes natures de mission confondues. Rapporté aux 1 483 bénéficiaires étrangers de ces actions, il donne un coût moyen d’environ 1000 euros par bénéficiaire. Ce chiffre permet de comparer CFI aux institutions qui bénéficient de bourses pour accueillir des stagiaires en France pour des formations internationales courtes. Pour 2009, il est prévu une stabilisation des coûts-cibles, résultant d’une prise en compte des augmentations des frais logistiques qui devrait être compensée par un recours accru aux collaborateurs de France Télévisions.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Audiovisuel extérieur Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2188,7 +2112,6 @@ En 2008, 112 missions d’expertise et de formation ont été réalisées par CF
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 115 Audiovisuel extérieur 85 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -2253,7 +2176,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Audiovisuel extérieur Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2294,7 +2216,6 @@ Le budget 2008 a été élaboré dans le cadre de la simple reconduction de l'ac
 Les comptes 2008 étant encore provisoires, les grandes masses de dépenses se répartissent de la manière suivante : les dépenses de programmes (hors charges de personnel) ont représenté 7,0 % des charges budgétaires totales de RFI avec 10,0 M€, les coûts de diffusion 14,8 % avec 21 M€, les fonctions supports 4,6 % avec 6,6 M€, les dépenses de personnel 50,3% avec 71,6 M€, les dépenses communes 15,2 % avec 21,6 M€, et enfin les subventions aux filiales 8,1% avec 11,5 M€ (contre 5,4 M€ en 2007), du fait du reversement de la subvention du MAEE pour MCD et du complément de financement accordé à MCD pour combler partiellement un dépassement important au niveau de ses charges (environ +2,5 M€).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 115 Audiovisuel extérieur 87 -->
 
 Au final, et compte tenu notamment du poids des provisions non budgétées et du dépassement budgétaire enregistré par MCD, le résultat comptable 2008 de RFI devrait se situer aux environs de -8,7 M€ et celui de MCD à environ - 0,9 M€.
 
@@ -2323,7 +2244,6 @@ CFI a donc poursuivi en 2008 une politique de rigueur engagée dès 2005, entra�
 Il faut noter qu’en matière de recherche de financements extérieurs, l’une des priorités assignées par le MAEE, CFI n’a obtenu que des résultats limités en 2008, puisque ceux ci représentent 5 % du budget de l’entreprise. Cela est lié principalement au fait que CFI ne disposait pas d’une expérience préalable dans un domaine où la connaissance des réseaux et des pratiques des organisations multilatérales compte beaucoup, et d’autre part parce que l’opérateur ne pouvait pas jusqu’ici s’appuyer sur un nombre suffisant de projets menés à bien pour asseoir ses propositions. Les premiers mois de 2009 sont à cet égard très prometteurs, CFI ayant remporté plusieurs appels d’offres de l’Union européenne ou encore de la coopération britannique (DFID) pour différents projets d’assistance aux médias du Sud. L’apport des financements externes escompté en 2009 s’élève à 20 % du budget de CFI.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Audiovisuel extérieur Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 La décrue des charges de l'entreprise, continue depuis 2005, marquera une pause en 2009, du fait du coût de la réorganisation en cours (qui porte à la fois sur les effectifs et les moyens techniques), dont les premiers effets en termes de nouvelles économies apparaîtront dès 2010. Cependant, le solde des reprises de provisions programmé en 2010 (0,946 M€) ne suffira pas à équilibrer cet exercice, d'où une demande de réévaluation de la subvention de base de 3% (+ 0,5 M€).
 
@@ -2334,7 +2254,6 @@ En PLF 2009, la subvention à CFI sera transférée au programme 209 "solidarit�
 La subvention du MAEE, qui n'a jamais été revalorisée depuis 1989 a été diminuée de la réserve de précaution (elle était de 1, 070 M€ en LFI) et a, de fait, baissé par rapport à 2007, de sorte qu’elle ne couvre qu'une partie décroissante des dépenses de personnel (le personnel français), induisant un résultat déficitaire en exploitation, d'autant que les ressources complémentaires de la CIRT (dividendes de sa participation dans la régie publicitaire Régie 3) sont aléatoires. Ces dépenses de personnel se sont élevées à 2 110 000 € en 2008 dont environ 639 000 € d'indemnités de départ en retraite. Le déficit d'exploitation a été financé pour l'essentiel par des avances en compte courant de l'actionnaire de la Cirt.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 115 Audiovisuel extérieur 89 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2388,7 +2307,6 @@ Audiovisuel extérieur
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Audiovisuel extérieur Programme n° 115 ANALYSE DES COÛTS PLR 2008 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -2426,7 +2344,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Le coût de la tutelle exercée sur les opérateurs audiovisuels par les services de la Direction Générale de la Coopération Internationale et du Développement (DGCID) du Ministère des Affaires étrangères et européennes a été estimé à 0,3 M€ en soutien au présent programme en provenance du programme « Rayonnement culturel et scientifique (de la mission « Action extérieure de l’Etat »), composé essentiellement d’agents contribuant à la tutelle de ces opérateurs. L’écart de 1,6 M€ entre la prévision LFI 2008 et l’exécution 2008 après ventilation externe est la conséquence des mouvements de crédits du programme tout au long de l’exercice.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 115 Audiovisuel extérieur 91 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

@@ -87,7 +87,6 @@ Les dépenses du CAS ont progressé de 3,1 % en 2022, contre 1,4 % en 2021. Cett
 Les recettes se sont élevées à 61 729 M€ contre 61 256 M€ prévus en loi de finances initiale, soit une sur-exécution de 0,8 % (474 M€), alors que l’exercice précédent s’était terminé sur une sous-exécution de 0,4 % des recettes (- 220 M€ par rapport à la LFI).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les recettes progressent de 1,6 % par rapport à 2021 (après une baisse de 0,1 % en 2021 et une hausse de 0,8 % en 2020). Comme les dépenses, cette augmentation provient principalement de la mise en œuvre des mesures de soutien au pouvoir d’achat, en particulier l’augmentation de 3,5 % de la valeur du point d’indice de la fonction publique au 1er juillet 2022, qui a généré une recette supplémentaire de 966 M€ pour le seul programme 741 du fait de l’augmentation de l’assiette des cotisations et contributions.
 
@@ -136,7 +135,6 @@ La troisième section, correspondant au programme 743 – Pensions militaires d�
 [^1]: 1 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. 2 Ces pensions concernent les seuls fonctionnaires titulaires. Les agents contractuels relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’Ircantec pour leur retraite complémentaire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Compte d’affectation spéciale « pensions »
 
@@ -203,7 +201,6 @@ INTRODUCTION
 ###### Graphique n° 3 : variation annuelle du solde (en M€)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : solde cumulé (en M€)
 
@@ -267,7 +264,6 @@ Les dépenses réalisées en 2022 ont été de 1 176 M€ supérieures à la pr�
 Cette augmentation des dépenses n’a été que partiellement compensée par une augmentation des recettes, de 474 M€ supérieures à la prévision (dont 459 M€ pour le programme 741). La croissance des recettes est de 1,6 % en 2022 contre – 0,1 % l’année précédente et + 0,5 % en moyenne annuelle 2016-2021.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : dépenses et recettes du CAS Pensions 2010-2022 (en M€)
 
@@ -319,7 +315,6 @@ Trois mesures en faveur du pouvoir d’achat ont eu une incidence notable sur le
 [^3]: 3 L’incidence financière sur le programme 742 de la revalorisation des pensions et de l’augmentation de la valeur du point d’indice de la fonction publique n’est pas connue.
 
 <!-- p. 15 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2022 15 -->
 
 ###### 1 - L’aide exceptionnelle pour lutter contre les effets de l’inflation
 
@@ -354,7 +349,6 @@ La revalorisation exceptionnelle, appliquée de manière rétroactive à partir 
 [^4]: 4 Loi n° 2021-1549 du 1er décembre 2021. 5 Loi n° 2022-1158 du 16 août 2022. 6 Défini à l’article L. 161-25 du code de la sécurité sociale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 3 - L’augmentation de la valeur du point d’indice de la fonction publique
 
@@ -397,7 +391,6 @@ Les contributions employeurs sont acquittées par les différents organismes emp
 [^7]: 7 Dont les corps de fonctionnaires ont par ailleurs été mis en extinction.
 
 <!-- p. 17 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2022 17 -->
 
 Les taux de contribution des employeurs correspondant aux pensions civiles et militaires de retraite et aux allocations temporaires d’invalidité peuvent évoluer en fonction de la prévision de dépense du CAS, des autres recettes (en particulier des cotisations salariales) et de la prévision d’évolution de l’assiette contributive8. Dans les faits, les taux appliqués au traitement indiciaire sont inchangés depuis 2013 s’agissant des contributions pour la retraite des militaires (126,07 %) et les ATI (0,32 %), et depuis 2014 pour la retraite des fonctionnaires civils9 (74,28 %).
 
@@ -434,7 +427,6 @@ La LFI pour 2022 prévoyait 7 132 M€ de recettes de cotisations salariales et 
 [^8]: 8 L’assiette contributive correspond à la partie de la masse salariale des agents publics dite « indiciée ». Elle comprend les traitements et soldes, les bonifications indiciaires, ainsi que certaines indemnités prises en compte pour le calcul de la pension de retraite, telles que les indemnités de sujétion spéciale de police ou de gendarmerie etc. 9 Hors fonctionnaires employés par Orange et La Poste, pour lesquels un taux d’équité concurrentielle est calculé chaque année. En 2022, il était respectivement de 51,25 % et 20,20 %. 10 Article 11 du décret n° 2014-1531 du 17 décembre 2014 relatif au taux des cotisations d’allocations familiales et d’assurance vieillesse de divers régimes de sécurité sociale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les autres recettes attendues (1 187 M€) étaient principalement constituées de compensations inter-régimes (470 M€), de transferts de la CNRACL (450 M€) et des contributions employeurs au titre des allocations temporaires d’inactivité (167 M€).
 
@@ -477,7 +469,6 @@ Les recettes du programme ont été de 58 315 M€ sur l’exercice, soit une su
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2022 19 -->
 
 Cette évolution des recettes par rapport à la prévision initiale s’explique principalement par l’augmentation du produit des contributions employeurs (+ 363 M€ soit + 0,7 %) :
 
@@ -506,7 +497,6 @@ Les recettes du programme 742 – Ouvriers des établissements industriels de l�
 Le taux de cotisation salariale s’appliquant aux ouvriers de l’État est le même que celui des fonctionnaires civils de l’État, soit 11,10 % depuis 2020. Le taux de la contribution employeurs est quant à lui fixé à 35,01 % depuis 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le régime de retraite des ouvriers des établissements industriels de l’État se caractérise par un nombre de pensionnés très supérieur à celui des cotisants (95 372 pensionnés de droits directs et dérivés pour 19 655 cotisants fin 2021). Ce déséquilibre est accentué par une baisse de l’effectif des cotisants plus rapide que celle de l’effectif des pensionnés (– 7,3 % en moyenne annuelle entre 2015 et 2021 pour l’effectif cotisant contre – 1,2 % pour l’effectif pensionné). Il en résulte une nette dégradation du ratio démographique11, passé de 0,60 en 2011 à 0,30 en 2021.
 
@@ -570,7 +560,6 @@ Ces prévisions de recettes n’ont pas été modifiées en cours d’année.
 [^11]: 11 Ratio entre le nombre de cotisants et le nombre de pensionnés de droit direct uniquement.
 
 <!-- p. 21 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2022 21 -->
 
 ###### 2 - L’exécution des recettes du programme 742
 
@@ -610,7 +599,6 @@ Ces prévisions n’ont pas été modifiées en cours d’exercice.
 Les recettes réalisées sur le programme 743 ont été de 1 477 M€, soit 2 M€ (0,3 %) de moins que la prévision de la LFI, alors que les exercices précédents affichaient des sur-réalisations des recettes (+ 0,4 % en 2021 et + 2,3 % en 2020).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t134 pages=22 -->
 - **Titre** : Tableau n° 7 : recettes du programme 743, en M€
@@ -650,7 +638,6 @@ S’agissant de la démographie du régime des pensions civiles et militaires, l
 [^12]: 12 Article L. 16 du CPCMR et articles L. 161-23-1 et L. 161-25 du code de la sécurité sociale. 13 Articles L. 27 à L. 30 ter, L. 34 et L. 50 du CPCMR.
 
 <!-- p. 23 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2022 23 -->
 
 2021 (68 500). La LFI pour 2022 prévoyait par ailleurs 28 000 nouvelles pensions de droit dérivé (20 300 pour les fonctionnaires civils et 7 700 pour les militaires), en diminution par rapport à la LFI pour 2021 (29 600) mais en légère hausse par rapport au flux constaté en 2021 (27 600).
 
@@ -689,7 +676,6 @@ Les dépenses exécutées au cours de l’exercice ont été de 58 838 M€, soi
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les dépenses du programme ont augmenté de 3,3 % (+ 1 905 M€) par rapport à 2021, une progression deux fois plus importante que celle observée précédemment (+ 966 M€ entre 2020 et 2021, soit + 1,7 %) en raison principalement de la revalorisation des pensions intervenue le 1er juillet 2022, dont l’incidence sur les dépenses est estimée à 1 092 M€.
 
@@ -726,7 +712,6 @@ Ces écarts sont supérieurs à ceux constatés sur la période récente. En eff
 [^14]: 14 D’après une analyse réalisée par le SRE.
 
 <!-- p. 25 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2022 25 -->
 
 ###### Graphique n° 8 : prévisions et réalisations des entrées et sorties en paiement
 
@@ -765,7 +750,6 @@ Enfin, les autres dépenses du programme 741 ont augmenté de 58 M€ en 2022, c
 La LFI pour 2023 prévoyait des dépenses à hauteur de 1 936 M€, dont 97 % correspondant aux pensions de retraite et d’invalidité attribuées aux ouvriers de l’État au titre du FSPOEIE (1 875 M€). Celles-ci obéissent globalement aux mêmes règles de revalorisation que les pensions du programme 741.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les autres dépenses du programme sont principalement constituées :
 
@@ -804,7 +788,6 @@ L’écart entre la prévision et l’exécution s’explique par plusieurs fact
 Le programme couvre principalement les pensions militaires d’invalidité et des victimes de guerre et la retraite du combattant (96 % du total des dépenses prévues). Plus marginalement, il comporte les traitement attachés à la Légion d’honneur et à la Médaille militaire ainsi que divers dispositifs spécifiques (pensions des ministres des cultes d’Alsace-Moselle, reconnaissance des anciens supplétifs, invalidité des sapeurs-pompiers etc.).
 
 <!-- p. 27 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2022 27 -->
 
 Les principaux déterminants des dépenses du programme 743 sont, d’une part, le nombre de bénéficiaires des différents dispositifs et, d’autre part, les modalités de calcul des pensions : nombre et valeur du point PMI (pensions militaires d’invalidité), taux d’invalidité des bénéficiaires etc. Ces différentes dépenses sont tendanciellement en baisse du fait de la diminution des effectifs de pensionnés, en dépit de la revalorisation régulière des pensions.
 
@@ -882,7 +865,6 @@ Au 31 décembre 2022, le CAS affichait un solde cumulé de 8 939 M€, en diminu
 [^2]: 2 000
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : évolution du solde cumulé au 31 décembre, en Md€
 
@@ -948,7 +930,6 @@ Source : direction du budget
 [^10]: 10 000
 
 <!-- p. 31 -->
-<!-- entete-page: 31 -->
 
 LA SOUTENABILITÉ DU COMPTE
 
@@ -994,7 +975,6 @@ Source : direction du budget
 [^16]: 16 Cour des comptes, Compte d’affectation spéciale Pensions, Note d’analyse de l’exécution budgétaire 2021, juillet 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ### III - Des approches de long terme à réconcilier
 
@@ -1015,7 +995,6 @@ Dans le scénario principal, les charges seraient supérieures aux produits jusq
 [^17]: 17 Chapitre 25.1.2 du compte général de l’État 2021. 18 Rapport sur les pensions de retraite de la fonction publique annexé au PLF pour 2023.
 
 <!-- p. 33 -->
-<!-- entete-page: 33 -->
 
 LA SOUTENABILITÉ DU COMPTE
 
@@ -1030,7 +1009,6 @@ Enfin, le Conseil d’orientation des retraites exploite des projections d’eff
 L’affichage d’une trajectoire budgétaire triennale dans les annexes du projet de loi de finances constitue un progrès par rapport à la situation précédente. Compte-tenu de la rapide dégradation du solde du CAS Pensions anticipée pour les années à venir, ces projections doivent toutefois aller au-delà d’un horizon triennal afin d’éclairer les perspectives à plus long terme dans les documents budgétaires (PAP ou Jaune Pensions). Cette présentation doit par ailleurs être complétée par une explicitation des principales hypothèses sous-jacentes (démographie, taux des contributions et cotisations, assiette des contributions etc.) et de la sensibilité des résultats aux paramètres retenus. Ces différents exercices de projection doivent enfin être réconciliés en vue de la cohérence des choix financiers à moyen et long termes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t069 pages=34 -->
 |  |
@@ -1075,7 +1053,6 @@ Depuis 2019, les crédits reportés sur les programmes 742 et 743 ne sont pas co
 [^19]: 19 Arrêté du 17 mars 2022 portant report de crédits.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t134 pages=36 -->
 - **Titre** : Tableau n° 13 : crédits non-consommés et reportés sur l’exercice suivant, en M€
@@ -1123,7 +1100,6 @@ Le report systématique des crédits non consommés devrait par conséquent êtr
 Le CAS est assorti de plusieurs objectifs et indicateurs de performance figurant dans les documents budgétaires.
 
 <!-- p. 37 -->
-<!-- entete-page: 37 -->
 
 LA QUALITÉ DE LA GESTION ET LA DÉMARCHE DE PERFORMANCE
 
@@ -1150,7 +1126,6 @@ La mise en œuvre de la réforme a fait l’objet de nombreux décalages de cale
 Les usagers civils et militaires ont accès, tout au long de leur carrière, à l’offre de conseil retraite du SRE en autonomie sur l’espace numérique sécurisé de l’agent public (Ensap) : visualisation et demande de correction du compte individuel, simulation des montants de pension, demande de départ, suivi des étapes de traitement du dossier de demande départ, etc. Ces services en ligne peuvent être complétés, sur demande, par l’appui de gestionnaires experts. La relation avec l’usager permet au SRE de s’assurer progressivement de l’exhaustivité et de la fiabilité des données présentes dans les CIR.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Le coût global de gestion d’un ressortissant était de 19,35 € fin 2021, dont 18,29 € supportés par la DGFiP. Ces deux coûts ont convergé à mesure que le SRE a récupéré les tâches auparavant effectuées par les employeurs, qui ont réduit les effectifs correspondants. La différence, qui correspond aux dépenses supportées par les employeurs, était de 1,06 € fin 2021.
 
@@ -1187,7 +1162,6 @@ La cible pour 2022 (un coût global de 0,153 € pour 100 € de pensions versé
 Ces indicateurs présentent toutefois une limite importante : le calcul du coût employeur ne prend en compte que les effectifs déclarés pour les activités relatives à la validation des services auxiliaires et au rachat d’années d’études, à l’exclusion de toutes les activités liées aux retraites et réalisées par les employeurs (alimentation des comptes individuels retraite, radiation des cadres, information de premier niveau…). Ainsi, les effectifs retenus pour le calcul de l’indicateur à l’occasion du PLF 2022 correspondaient à 69 ETP seulement pour l’ensemble des employeurs alors même que ceux-ci déclaraient 901 ETP pour la totalité des activités liées à la gestion des retraites.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 LA QUALITÉ DE LA GESTION ET LA DÉMARCHE DE PERFORMANCE
 
@@ -1222,7 +1196,6 @@ La cible pour 2022 n’a pas été actualisée à l’occasion du PLF pour 2023.
 L’indicateur a connu une nette dégradation en 2020 en raison de la crise sanitaire liée à la Covid-19. Les cibles définies pour 2022 et 2023 sont élevées par rapport à la situation antérieure et les données pour 2022 ne sont pas encore définitives.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - Les indicateurs du programme 742
 
@@ -1263,7 +1236,6 @@ Le second indicateur mesure la dépense de gestion pour 100 € de pension vers�
 [^20]: 20 Loi du 21 mars 1928 portant réforme des régimes de retraite des ouvriers des établissements industriels de l'État.
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 LA QUALITÉ DE LA GESTION ET LA DÉMARCHE DE PERFORMANCE
 
@@ -1294,7 +1266,6 @@ Bien que le nombre de créances abandonnées soit comparable à l’année derni
 Comme le programme 741, le programme 742 comprend un indicateur mesurant l’écart entre la prévision et l’exécution des dépenses de pensions des ouvriers des établissements industriels de l’État. La précision de l’indicateur est toutefois faible dans la mesure où la cible est considérée comme atteinte dès lors que l’écart est inférieur à 1 % du montant total des pensions versées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t138 pages=42 -->
 - **Titre** : Tableau n° 20 : écart entre la prévision et l’exécution des dépenses de pensions
@@ -1323,7 +1294,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t156 pages=44 -->
 - **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021

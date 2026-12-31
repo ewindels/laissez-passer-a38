@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -170,7 +169,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Agriculture, alimentation, forêt et affaires rurales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -191,7 +189,6 @@ Enfin, l’intervention budgétaire de l’État s’exerce aussi au travers des
 Le programme 149 contribue à la « Compétitivité et à la durabilité de l’agriculture, de l’agroalimentaire et de la forêt » en structurant et en soutenant les filières agricoles et forestières pour permettre la souveraineté alimentaire française tout en sécurisant la chaîne alimentaire et son approvisionnement, ainsi que le soutien à l’économie à travers le développement de l’emploi et de l’activité économique dans les territoires. Les politiques ainsi portées permettront d’améliorer la réponse de ces acteurs aux attentes du consommateur et du citoyen, ce qui nécessite une évolution des pratiques, des modes de production et de l’offre de produits. Elles contribuent aussi à une transformation des modèles de production visant, avec l’ensemble des parties prenantes, à améliorer la performance économique et environnementale de l’agriculture. Elles favorisent également la création de valeur et sa répartition équilibrée entre les différents maillons des filières et contribuent à soutenir les revenus des producteurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Agriculture, alimentation, forêt et affaires rurales Mission 9 -->
 
 La politique menée en faveur de l’agriculture repose fortement sur la Politique agricole commune (PAC). L’année 2023 est ainsi la première année de mise en œuvre de la nouvelle PAC 2023-2027 dont les orientations ont été définies par le Plan stratégique national (PSN) élaboré sur la base d’un diagnostic partagé de l’agriculture française, de la forêt et des espaces ruraux dans le cadre d’une concertation étroite avec les Régions et les différentes parties prenantes. Un nouveau partage des compétences interviendra à cette occasion entre les Régions et l’État, ce dernier étant responsable de la mise en œuvre des interventions du FEADER de nature surfacique et des dispositifs nationaux de gestion des risques et de lutte contre la prédation. Les Régions seront quant à elles en charge de la gestion des interventions du FEADER de nature non surfacique, en particulier les aides à l’investissement et à l’installation, et elles recevront, en contrepartie de leurs nouvelles missions, le transfert des emplois budgétaires nécessaires à l’instruction des dossiers et les crédits d’intervention afférents aux mesures transférées pour un montant fixé à 100  M€ dont 91,5 M€ de crédits du programme 149. Le budget reflète également le choix du Ministère de maintenir le niveau des co-financements nationaux.
 
@@ -212,7 +209,6 @@ La performance sanitaire est devenue un enjeu majeur de compétitivité de nos s
 ##### .
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Agriculture, alimentation, forêt et affaires rurales Mission Présentation stratégique de la mission PLF 2023 -->
 
 Elle est ainsi pleinement engagée pour relever les importants défis du secteur de l’alimentation afin de répondre aux attentes fortes et diversifiées des citoyens, comme celles relatives à la réduction de l’utilisation des produits phytopharmaceutiques, la prise en compte du bien-être animal ou encore pour atteindre l’objectif de 50  % de produits de qualité (dont 20 % de produits bio) dans la restauration collective, afin de développer un système alimentaire durable et résilient.
 
@@ -249,7 +245,6 @@ Le nouveau dispositif de soutien à l’assurance récolte, mis en œuvre à com
 - enfin, les aléas exceptionnels déclencheront une intervention de l’État, y compris pour les agriculteurs non-assurés.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Agriculture, alimentation, forêt et affaires rurales Mission 11 -->
 
 Afin d’accompagner cette ambition, la contribution de l’État viendra s’ajouter à l’enveloppe annuelle de crédits européens du FEADER. Les dépenses publiques résultant de la mise en œuvre de ce nouveau système s’inscrivent dans une enveloppe qui pourra atteindre un montant annuel de 600 M€ à horizon 2025, au fur et à mesure du développement assurantiel, soit un doublement des moyens dévolus à la gestion des risques avant la réforme.
 
@@ -284,7 +279,6 @@ Ainsi, le MASA sera responsable, à terme, de la sécurité sanitaire pour l’e
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Agriculture, alimentation, forêt et affaires rurales Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIF 2 : Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement (P206)
 
@@ -301,7 +295,6 @@ Ainsi, le MASA sera responsable, à terme, de la sécurité sanitaire pour l’e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Agriculture, alimentation, forêt et affaires rurales Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -358,10 +351,8 @@ Ainsi, le MASA sera responsable, à terme, de la sécurité sanitaire pour l’e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Agriculture, alimentation, forêt et affaires rurales Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Agriculture, alimentation, forêt et affaires rurales Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -443,10 +434,8 @@ Ainsi, le MASA sera responsable, à terme, de la sécurité sanitaire pour l’e
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Agriculture, alimentation, forêt et affaires rurales Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Agriculture, alimentation, forêt et affaires rurales Mission 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -496,7 +485,6 @@ Ainsi, le MASA sera responsable, à terme, de la sécurité sanitaire pour l’e
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -525,7 +513,6 @@ L’année 2023 est également marquée par la réforme de l’assurance récolt
 - indemnisation directe de l’État contre les risques dits « catastrophiques ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation stratégique Programme n° 149 21 -->
 
 Il est prévu une nouvelle enveloppe de 255 M€ de crédits budgétaires pour 2023 qui seront affectés au Fonds National de Gestion des Risques en Agriculture (FNGRA), le doublement de la taxe additionnelle (60 M€ à 120 M€) ainsi que l’augmentation de l’enveloppe de FEADER dévolue aux subventions à l’assurance récolte (184,5 M€ en moyenne par an pour la programmation 2023 à 2027).
 
@@ -560,7 +547,6 @@ Le programme 149 ainsi que le plan d’investissement France 2030 porteront les 
 ##### INDICATEUR 3.1 : Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -591,7 +577,6 @@ Par ailleurs, indépendamment de la nouvelle PAC, il s’agit également d’am�
 La nouvelle maquette de performance du PLF 2023 sera désormais composée d’un intitulé modifié du programme 149, de 3 objectifs stratégiques évalués par 8 indicateurs principaux contre 4 objectifs et 13 indicateurs précédemment décrit dans le PAP 2022. En conséquence, 1 objectif et 5 indicateurs sont supprimés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 23 -->
 
 #### OBJECTIF mission
 
@@ -630,7 +615,6 @@ Cet enjeu est évalué par l’indicateur « Part des superficies cultivées en
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -677,7 +661,6 @@ En 2021, l’indicateur est reparti fortement à la baisse 23 % par rapport à 
 L’année 2022 est marquée par des crises majeures. La « part des concours publics à l’agriculture / Excédent brut d’exploitation des entreprises agricoles » devrait repartir à la hausse et revenir au niveau de 2020 (27,52 % en 2020 contre 23 % en 2021) dans la perspective d’une baisse de la rentabilité économique des entreprises tous secteurs confondus. En effet les aléas climatiques inédits (sécheresse, incendies géants, grêles)..), les crises sanitaires (Covid-19, grippe aviaire...), combinés aux retombés économiques dues à l’inflation et à la guerre Russo-Ukrainienne sur les coûts de production (engrais, semences et énergie...) sont autant d’éléments qui vont négativement influencer la valeur de l’indicateur. Le déploiement massif des aides de crise par les pouvoirs publics en faveur des secteurs sinistrés pourraient également infléchir la courbe de l’indicateur à la hausse.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 25 -->
 
 Cependant pour le triennal 2023-2025, une note d’optimisme est donnée sur la cible fixée à <25  %. Cette cible est définie dans une perspective de sortie de crises ou d’un regain d’activité de la branche agricole malgré un contexte économique et géopolitique difficile. Elle sera toutefois révisée en cours de période au regard des réalisations de l’indicateur.
 
@@ -710,7 +693,6 @@ L’année 2022 a été marquée par l’entrée en vigueur du nouveau règlemen
 Bien qu’en hausse, la dynamique de conversion à l’agriculture bio observée entre 2015 et 2017 semble se tasser. En effet, les années 2021 et 2022 sont des années de transition de la PAC, entre deux programmations. Or, les années de pré-lancement d’une nouvelle programmation sont naturellement des années moins dynamiques en termes d’investissement dans le secteur agricole, les opérateurs économiques attendant de connaître les nouvelles modalités de soutien à l’agriculture biologique pour s’engager. Une importante vague de conversion a été observée en 2015, première année de la programmation 2015-2020 de la PAC.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2023 -->
 
 En 2023, la cible de l’indicateur définie dans le PAP 2021 est ramenée à 13,10 % contre 18 % au regard des résultats des années antérieures. L’année 2023 sera la 1re année de mise en œuvre de la nouvelle PAC et du futur Programme Ambition bio 2027. La cible française de 18 % de SAU bio pour 2027 est fixée en lien avec l’objectif européen de 25 % de SAU bio à l’échelle européenne, à l’horizon 2030, inscrit dans la Stratégie « Farm to Fork » et du Plan d’action bio européen paru en mars 2021. Cette cible se retrouve dans le Plan stratégique national français de la PAC pour une mise en œuvre début 2023 et qui contient l’ensemble des soutiens directs aux agriculteurs s’engageant dans la transition vers l’agriculture biologique.
 
@@ -741,7 +723,6 @@ Mode de calcul : L’indicateur est un pourcentage d’évolution entre N-1 et N
 Le nombre d’entreprises exportatrices correspond aux « unités légales » exportatrices : un code SIREN est attribué par l’INSEE pour chaque unité légale (à savoir ; une entreprise peut avoir plusieurs unités légale).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 27 -->
 
 Construction de l’indicateur : L’indicateur traduit l’évolution des parts de marché des entreprises françaises à l’international qui est l’objectif majeur du gouvernement dans ce domaine. Il est commun au ministère chargé du commerce et au MAA. L’interprétation des résultats de cet indicateur se fait dans la durée compte tenu des rythmes longs caractérisant le temps de retour des politiques mises en œuvre. Cet indicateur permet également des comparaisons entre États membres de l’UE.
 
@@ -768,7 +749,6 @@ Le MASA a affecté en 2021 près de 11 M€ aux actions internationales dont 8�
 Face à des fondamentaux économiques de période de crise, accentuée en 2022 par les effets sur les marchés mondiaux du conflit en Ukraine, la mise en œuvre de ces mesures doit permettre de consolider les capacités de l’offre française tout au long de l’année 2022 et permettre une stabilisation de nos positions à l’exportation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -804,7 +784,6 @@ L’indicateur « Récolte de bois rapportée à la production biologique » t
 En 2021, les données publiées par l’IGN sur la période de 2016-2020 ont permis de détecter une baisse de la production biologique et une mortalité plus importante des forêts. Ce constat est la conséquence d’épisodes répétés de crises et de l’impact sur les forêts du changement climatique. A cet effet le calcul de l’indicateur « Récolte de bois rapportée à la production naturelle » a été revu afin de tenir compte de l’évolution de la mortalité. Le taux de prélèvement calculé est ainsi un taux net, correspondant au volume de bois prélevé sur la production biologique nette, c’est à dire déduction faite du volume de bois mort en forêt. Ce taux de prélèvement net a été recalculé de 63,6  % en 2020. La valeur prévisionnelle a été évaluée sur la base des données constatées, c’est à dire en considérant la part de récolte de bois rapportée à la production naturelle nette de la mortalité.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 29 -->
 
 Entre 2022 et 2025, les valeurs cibles sont évaluées à 63,6 %. Elles seront révisées au regard des résultats de l’indicateur obtenus au cours du triennal. les incendies géants qui ont sévit cet été dans le sud ouest de la France devraient perturber ces objectifs. Cependant du fait de la construction de l’indicateur, leur effet sur la performance des dispositifs ne sera visible qu’ à moyen terme.
 
@@ -833,7 +812,6 @@ Les trois indicateurs suivants permettent d’évaluer cet objectif :
 - le « taux de bois façonnés en forêt domaniale ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -870,7 +848,6 @@ En 2022, l a France a proposé un dispositif de l’ICHN quasi inchangé à la C
 Entre 2023 et 2027, le dispositif devrait rester stable dans le cadre de la mise en œuvre de la prochaine programmation. Les critères d’octroi de l’aide ou du montant qui sera consacré aux bénéficiaires seront définitivement fixées à partir de 2023. En tout état de cause la trajectoire en légère hausse de l’indicateur sera maintenue, avec une cible pour 2027 fixée à 32,5 %. Cette cible s’explique par la baisse prévisionnelle du nombre de bénéficiaires PAC qui induirait une légère hausse de l’indicateur. La valeur cible de l’indicateur sera de facto ajustée au regard des réalisations de l’indicateur en cours de période.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 31 -->
 
 #### INDICATEUR
 
@@ -914,7 +891,6 @@ Il atteint 96,6 % des surfaces des forêts publiques en 2021. La surface géré
 Les règlements types de gestion, mis en œuvre à compter de 2018 dans le cadre du COP, contribuent peu à l’amélioration de cet indicateur en surface, puisqu’ils ne concernent que des petites forêts. En revanche, l’assouplissement des seuils d’éligibilité au modèle d’aménagement synthétique par modification des seuils des orientations nationales d’aménagement et de gestion (ONAG) acté à la fin 2019 permet d’optimiser la production des DGD et a aidé à l’atteinte de l’objectif 2021.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2023 -->
 
 La modification des orientations nationales d’aménagement et de gestion (ONAG) actée en avril 2020, ouvre de nouvelles possibilités d’adaptation des aménagements en cas de crise massive, et contribue ainsi à limiter l’impact négatif de ces crises sur l’indicateur, dans les agences les plus concernées, en facilitant le maintien d’un DGD applicable pour les forêts touchées.
 
@@ -957,7 +933,6 @@ Source   :Volumes vendus collectés mensuellement par la direction générale 
 Le COP État-ONF 2016-2020 a eu pour objectifs d’améliorer la valeur des bois issus des forêts domaniales vendus par l’ONF, de répondre aux besoins des clients et de professionnaliser la filière bois. Ce triple objectif, toujours d’actualité, a été reconduit dans le nouveau contrat État-ONF (2021-2025) qui par ailleurs a pour priorité supplémentaire de développer la contractualisation.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 33 -->
 
 Le nouveau contrat État-ONF 2021-2025 signé le 22 avril 2022 fixe des objectifs de contractualisation des bois issus des forêts domaniales et met l’accent sur l’augmentation de la part de bois contractualisés. L’objectif du COP est de développer la contractualisation, ce qui nécessite tout de même de continuer à développer le bois façonné (enjeu double : pour l’ONF, mais également pour la filière bois), afin d’optimiser les gains financiers de l’ONF.
 
@@ -986,7 +961,6 @@ L’enjeu est triple et consiste à :
 L’atteinte de cet objectif repose notamment sur la réingénierie et la simplification des procédures de gestion et la réorganisation du dispositif de contrôles sur place. Cet objectif est évalué par l’indicateur issu du plan de transformation ministériel (PTM) à partir de 2020 : « Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1029,14 +1003,12 @@ En fin de programmation 2023-2027 la cible de l’indicateur devrait atteindre 9
 L’année 2023 sera marquée par le démarrage de la nouvelle programmation de la PAC 2023-2027. Les nouvelles modalités d’intervention sont décrites dans le plan stratégique national (PSN), document programmatique couvrant les aides directes et les aides du Feader.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 35 -->
 
 L’agence de services et de paiement (ASP) a entamé l’instrumentation des nouvelles modalités d’aides.
 
 La nouvelle PAC qui entrera en vigueur au 1er janvier 2023 déploie de nouveaux dispositifs (tels que l’écorégime), de nouvelles modalités de contrôle (telles que le système de suivi des surfaces en temps réel) et conduit également à modifier certains des dispositifs d’aides déjà existants. Le gouvernement s’est attaché à porter le principe de simplification tant dans la négociation que dans la mise en œuvre afin d’assurer un taux important de paiement dès la première année de la réforme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1089,7 +1061,6 @@ La nouvelle PAC qui entrera en vigueur au 1er janvier 2023 déploie de nouveaux 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation des crédits et des dépenses fiscales Programme n° 149 37 -->
 
 <!-- tableau id=p037-t226 pages=37 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1148,10 +1119,8 @@ La nouvelle PAC qui entrera en vigueur au 1er janvier 2023 déploie de nouveaux 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation des crédits et des dépenses fiscales Programme n° 149 39 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1203,7 +1172,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p042-t444 pages=42-43 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1221,7 +1189,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation des crédits et des dépenses fiscales Programme n° 149 43 -->
 
 <!-- tableau id=p043-t297 pages=43 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1239,7 +1206,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1279,7 +1245,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1292,7 +1257,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1325,7 +1289,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 L’évolution à la hausse des engagements non couverts par des paiements à la fin de l’année s’explique par les dotations importantes d’AE pour les lignes à décaissements pluriannuel, comme le fonds avenir bio, les interventions de FAM, la DJA, le PCAE, les MAEC qui en constituent la part principale, ainsi que toutes les dépenses d’investissements, notamment forestiers.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 47 -->
 
 ### Justification par action
 
@@ -1379,7 +1342,6 @@ La mise en œuvre de ce volet est assurée par FranceAgriMer.
 Le cas échéant, des dispositifs répondant aux diverses crises traversées par les filières sont mis en place plus particulièrement par FranceAgriMer.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p048-t190 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1424,7 +1386,6 @@ Pour accompagner le plan Ambition bio 2022 dont l’objectif est d’atteindre 1
 L’enjeu majeur pour l’avenir est d’accompagner la structuration des filières pour que la production, certifiée bio après la phase de conversion, puisse être transformée et mise sur le marché pour satisfaire la demande des consommateurs en produits locaux, tout en maintenant des prix satisfaisants aux différents stades.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 49 -->
 
 Depuis sa création en 2008, le fonds a soutenu 139 projets de structuration de filières, associant environ 5000 partenaires de l’amont à l’aval sur l’ensemble du territoire et représentant un montant total d’investissement de 210 M€, dont 50 M€ par le Fonds Avenir Bio.
 
@@ -1469,7 +1430,6 @@ Ces crédits d’intervention permettent à l’opérateur le financement de ses
 - les aides à l’amélioration de l’organisation économique des filières ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 - les aides à l’amélioration de la connaissance des marchés (études, panels) ;
 
@@ -1510,7 +1470,6 @@ Ces crédits financent des contributions obligatoires de la France aux organisat
 Un débasage de 140 k€ est effectué sur la ligne actions internationales en faveur du programme 215 «  Conduite et pilotage des politiques de l’agriculture » pour financer le Centre national des expositions et concours agricoles (CENECA).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 51 -->
 
 #### ACTION (12,6 %)
 
@@ -1554,7 +1513,6 @@ Ces dispositifs sont payés par l’ASP et, en Corse, par l’Office du dévelop
 L’enveloppe du dispositif est stabilisée par rapport à la LFI 2022 et s’inscrit pleinement dans le cadre de l’action générale du Gouvernement pour aider les agriculteurs en difficulté à la suite du rapport Damaisin. La diminution de l’enveloppe de CP correspond au décaissement pluriannuel du dispositif.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 ##### Fonds d’allègement des charges (FAC) : AE = 1 741 364 € et CP = 1 741 364 €
 
@@ -1590,7 +1548,6 @@ Les crédits à destination de Mayotte (compétences non transférées) et les f
 Le transfert de ces crédits aux régions implique la création d’une sous-action spécifique dotée d’une enveloppe de crédits correspondant au montant total transféré.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 53 -->
 
 <!-- tableau id=p053-t156 pages=53 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1633,7 +1590,6 @@ Ces crédits financent les indemnités que sont susceptibles de recevoir les ma�
 Ces dispositifs sont payés par l’ASP, ou, en Corse, par l’ODARC.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 ##### Aides aux CUMA : AE = 1 534 076 € et CP = 1 534 076 €
 
@@ -1679,7 +1635,6 @@ Dans le cadre de la nouvelle programmation PAC 2023-2027, les mesures non-surfac
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 55 -->
 
 Cette action vise à favoriser l’attractivité et la durabilité des territoires ruraux. Cela passe par le maintien de la population (notamment agricole) sur ces territoires, l’amélioration des pratiques agricoles respectueuses de l’environnement, le développement de l’emploi, la diversification des activités et l’identification et la valorisation de pratiques innovantes. Les collectivités territoriales, de nombreuses associations ainsi que les syndicats et organisations professionnelles agricoles participent, en particulier au niveau local, à la mise en œuvre de cette action aux côtés de l’État. Cette action s’articule autour des enjeux suivants :
 
@@ -1710,7 +1665,6 @@ Les crédits de l’action permettent également de financer des études qui s�
 Le cheval est une composante importante du développement des territoires ruraux, la base d’une filière créatrice d’emplois et le support d’activités sportives, sociales et culturelles. On compte ainsi 1 000 000 d’équidés, 30 000 élevages, 240 hippodromes (la moitié du parc européen), 9000 centres équestres et fermes équestres, près de 700 000 licenciés en équitation (3e fédération française). La pratique régulière de l’équitation concerne plus de 1,5 millions de français. Au total, la filière équine représente près de 180 000 emplois directs ou indirects. La politique du cheval vise ainsi à assurer le développement durable d’activités dans les territoires.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p056-t156 pages=56 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1758,7 +1712,6 @@ En fonction des modalités pratiques de mise en œuvre de ces crédits, une part
 Ces crédits financent pour l’essentiel des aides à la filière pour encourager l’amélioration génétique des équidés, des actions de formation, d’information des éleveurs et des actions de promotion s’inscrivant dans les régimes d’aides correspondants. Ils sont essentiellement mis en œuvre par les associations nationales des races équines et asines ou par les fédérations qui les regroupent.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 57 -->
 
 Ces actions sont destinées à soutenir l’amélioration, le développement et la promotion de l’élevage français d’équidés et le développement des activités équestres et d’insertion par le cheval. Ces aides permettent également l’attribution de subventions aux organisateurs de concours d’élevage pour des épreuves d’importance participant à l’amélioration des races ou d’autres manifestations équestres d’envergure. Ils accompagnent aussi quelques opérations de vulgarisation ou d’actions ciblées autour des différentes fonctions du cheval et des activités socio-économiques qui lui sont associées, y compris la veille juridique dans le domaine du cheval.
 
@@ -1789,7 +1742,6 @@ Ces crédits financent des mesures agro-environnementales et climatiques (MAEC) 
 Ces mesures sont souscrites au travers d’un engagement agro-environnemental. En contrepartie du respect d’un cahier des charges de la mesure souscrite, le bénéficiaire perçoit une aide annuelle pendant la durée de son engagement. Les niveaux d’aide ont été définis à partir du calcul des surcoûts ou pertes de revenus engendrés par les pratiques agro-environnementales. L’ensemble de ces mesures permet principalement la mise en œuvre des engagements européens liés aux volets agricoles de la directive habitats naturels (Natura 2000) et de la directive-cadre sur l’eau (DCE).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 Ces financements de l’État sont complétés, de manière importante, par les collectivités territoriales et les agences de l’eau dont l’action porte sur la reconquête de la qualité de l’eau au titre de la DCE. Les crédits MAEC du programme 149 contribuent également au financement du plan algues vertes Bretagne et de la nouvelle action du PITE en Pays de la Loire.
 
@@ -1824,7 +1776,6 @@ La nouvelle programmation PAC prévoit une enveloppe budgétaire de 35 M€ par
 - Le soutien au pastoralisme dans le cadre des CPIER, un transfert vers les régions est opéré à partir de 2023 pour l’enveloppe dédiée aux Pyrénées, l’enveloppe État sera donc consacrée au Massif Central et au massif des Alpes.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 59 -->
 
 Un débasage de 72 000 € en AE=CP est intervenu au profit du P113 pour le financement d’un ETP pour l’établissement pblic du marais poitevin.
 
@@ -1866,7 +1817,6 @@ Ces crédits sont destinés au fonctionnement des syndicats agricoles conformém
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 Cette action vise principalement à soutenir les entreprises et exploitations agricoles par la mise en œuvre de mesures d’exonération de charges sociales, en particulier l’exonération des cotisations sociales pour l’emploi de salariés saisonniers.
 
@@ -1901,7 +1851,6 @@ Ces crédits correspondent à la compensation, par l’État, des moindres recet
 Ce dispositif prévoit que les employeurs relevant du régime agricole et employant des travailleurs occasionnels pour des tâches temporaires liées au cycle de la production animale et végétale, et aux activités de transformation, de conditionnement et de commercialisation de produits agricoles, lorsque ces activités, accomplies sous l’autorité d’un exploitant agricole, constituent le prolongement direct de l’acte de production, bénéficient d’une exonération dégressive de charges sociales patronales.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 61 -->
 
 L’exonération est limitée à une durée maximum de 119 jours ouvrés consécutifs ou non par année civile pour un même salarié, que ce soit en qualité d’employeur ou en qualité d’adhérent à un groupement d’employeurs.
 
@@ -1939,7 +1888,6 @@ Pour accélérer le développement de la filière forêt-bois porté par le PNFB
 La politique forestière doit également s’articuler avec les politiques économique, climatique, énergétique, environnementale et sociale du gouvernement sachant que la forêt fournit une ressource en bois qui est à la base d’une filière industrielle et qu’elle est également utilisée comme énergie renouvelable. Mobiliser et transformer davantage de bois en France dans le cadre d’une filière économique structurée est l’objectif prioritaire de la politique forestière.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 Quatre acteurs majeurs contribuent à la mise en œuvre effective de la politique forestière française :
 
@@ -1962,7 +1910,6 @@ Au-delà des soutiens financiers aux activités des établissements cités ci-de
 - enfin, le fonds stratégique de la forêt et du bois (FSFB) est destiné au financement de projets d’investissements, prioritairement en forêt, et d’actions de recherche, de développement et d’innovation qui s’inscrivent dans le cadre des orientations stratégiques du programme national de la forêt et du bois 2016-2026 (PNFB) et des priorités arrêtées dans les programmes régionaux de la forêt et du bois (PRFB). Il concoure également à la mise en œuvre des actions prioritaires identifiées dans le cadre des Assises de la forêt et du bois (mars 2022).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 63 -->
 
 Aussi, ce fonds intervient notamment pour l’appui aux investissements immatériels structurants, notamment collectifs, rassemblant des entreprises qui ne peuvent assurer seules leur développement, l’appui à l’exploitation et à la transformation des bois, le soutien d’itinéraires sylvicoles augmentant la résilience des forêts face au changement climatique, ou encore la préservation de la santé des forêts (actions préventives vis-à-vis des risques sanitaires). Le fonds finance également des actions d’animation, études, recherche et innovation destinées à favoriser l’évolution et l’adaptation de la production forestière face au changement climatique et face aux demandes du marché.
 
@@ -1998,7 +1945,6 @@ Cette enveloppe finance également des aides pour la mise en œuvre d’opérati
 En ce qui concerne les forêts du domaine privé de l’État, l’Office national des forêts (ONF) assure la gestion durable des forêts domaniales pour le compte du ministère chargé des forêts. Il bénéficie du produit de l’exploitation et de l’entretien de ces forêts qui s’est établi à 336,4 M€ en 2021 grâce à ses actions de valorisation.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 La mise en œuvre du régime forestier dans les forêts appartenant aux collectivités publiques (métropoles et collectivités territoriales) est confiée à l’ONF. Cette mission de service public garantit une gestion durable de ce patrimoine forestier et permet de répondre aux attentes de la société, comme la protection de l’environnement et l’accueil du public, tout en assurant la pérennité des forêts concernées. Le régime forestier comprend la gestion foncière, la surveillance générale, l’aménagement forestier, le règlement et le marquage des coupes, ainsi que leur mise en vente.
 
@@ -2037,7 +1983,6 @@ L’établissement a pour mission le développement de la gestion forestière de
 Ces crédits permettent le financement, par appels d’offres, de travaux de restauration des terrains de montagne (RTM) par l’État sur les terrains domaniaux, notamment la création de nouveaux ouvrages de génie-civil (pare-avalanches, barrages pour la prévention des coulées boueuses dans le lit des torrents, etc) ou de nouvelles pistes d’accès, dont la finalité est d’assurer la sécurité des personnes et des biens face aux risques naturels en montagne (glissements de terrains, crues torrentielles, avalanches, érosion des sols, chutes de blocs rocheux, etc.).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 65 -->
 
 ##### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES AE = 46 234 678 € CP = 46 899 370 €
 
@@ -2076,7 +2021,6 @@ Institut technologique Forêt cellulose bois-construction ameublement (FCBA) : 
 L’institut technologique Forêt cellulose bois construction (FCBA) est le centre technique de la filière forêt-bois placé sous la double tutelle des ministères chargés des forêts et de l’industrie. Il conjugue des actions de recherche, d’assistance technique, d’essai, de formation et de conseil dans le domaine du bois et de sa mise en valeur. Issu de la fusion du Centre technique du bois et de l’ameublement (CTBA) et de l’Association forêt cellulose (AFOCEL), cet institut technologique a une activité stratégique pour la filière forêt-bois française. Il permet la mise en œuvre de synergies entre les acteurs de la forêt, de l’industrie et des territoires. Les actions aidées sont collectives et concernent la recherche, le développement, la normalisation, la veille et la diffusion de l’information.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 Évaluation, prospectives forestières et appuis aux démarches collectives : AE = 778 865 € CP = 809 883 €
 
@@ -2122,7 +2066,6 @@ Cette action regroupe les moyens de fonctionnement des opérateurs chargés de l
 - l’Agence française pour le développement et la promotion de l’agriculture biologique (Agence BIO) ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 67 -->
 
 - l’Établissement national des produits de l’agriculture et de la mer (FranceAgriMer), chargé de l’adaptation des filières et des marchés. Il est organisme payeur des aides européennes, aides de marchés ;
 
@@ -2166,7 +2109,6 @@ L’INAO, établissement public administratif, sous la tutelle du MASA, est char
 L’Agence BIO est un groupement d’intérêt public (GIP) chargé du développement et de la promotion de l’agriculture biologique. Ces crédits sont destinés à assurer le financement des dépenses de personnel et de fonctionnement du GIP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 ##### FranceAgriMer : AE = 97 033 834 € et CP = 97 033 834 €
 
@@ -2209,7 +2151,6 @@ Cette dotation permet l’actualisation du registre parcellaire graphique par l�
 Cette dotation vise à gérer les dépenses imprévisibles du programme 149, en particulier les aides de crises et les refus d’apurement communautaire qui seront susceptibles d’être notifiées par la Commission européenne en 2023.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 69 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2254,7 +2195,6 @@ Cette dotation vise à gérer les dépenses imprévisibles du programme 149, en 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 Les subventions pour charge de service public allouées par le programme 149 contrinuent au financement des dépenses de fonctionnement et de personnel des opérateurs. Elles progressent de 9 M€ par rapport à la LFI 2022. Cet effort est adapté à la situation de chacun des opérateurs :
 
@@ -2295,7 +2235,6 @@ Les transferts à l’ODEADOM depuis le P149 se décomposent en trois catégorie
 - les crédits d’intervention relatifs à l’aide Sucre DOM, visant à compenser la fin des quotas sucriers, s’élèvent à 38 M€.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 71 -->
 
 Le montant des transferts vers l’IFCE est stable. D’un montant de 4,5 M€, ces crédits financent par l’intermédiaire de l’Institut :
 
@@ -2330,7 +2269,6 @@ Les transferts au profit de l’ONF visent à financer les missions d’intérê
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p072-t140 pages=72 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2350,7 +2288,6 @@ Les transferts au profit de l’ONF visent à financer les missions d’intérê
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 73 -->
 
 ## Opérateurs
 
@@ -2393,7 +2330,6 @@ Le COP 2019-23 est structuré en trois chapitres :
 Au terme de la troisième année du COP, la quasi-totalité des engagements a été réalisée ou a atteint sa valeur cible.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -2477,7 +2413,6 @@ L’année 2023 sera particulièrement consacrée aux dispositifs suivants :
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 75 -->
 
 Au titre de 2023, le ministère chargé de l’agriculture prévoit de verser à l’ASP une subvention pour charges de service public (SCSP) de 120,35 M€, en hausse de 5,5 M€ au regard de la LFI 2022 (dont 3,57 M€ destinés à compenser la revalorisation du point d’indice et 2,0 M€ afin de couvrir les dépenses de fonctionnement informatique liées à la mise en œuvre de la nouvelle PAC ainsi que l’augmentation de la masse salariale associée au renforcement des équipes d’ingénierie informatique).
 
@@ -2502,7 +2437,6 @@ Ils permettent notamment de financer :
 - les aides à la filière forêt-bois (Chablis Klaus, défense des forêts contre les incendies, investissements et animation dans le cadre du fonds stratégique de la forêt et du bois) pour plus de 10 M€ en AE et en CP.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 S’agissant du P 174 « énergie, climat et après-mines » :
 
@@ -2540,7 +2474,6 @@ L’enveloppe hors plafond, s’élevant à 473 ETPT en 2023, est en baisse par
 Le CNPF est un établissement public de l’État à caractère administratif, placé sous la tutelle du ministre chargé des forêts.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 77 -->
 
 Il est compétent pour développer, orienter et améliorer la gestion forestière des bois, forêts et terrains privés autres que ceux mentionnés à l’article L. 321-1 du code forestier, en particulier pour :
 
@@ -2581,7 +2514,6 @@ Le plan de relance gouvernemental (2020-2022) a prévu un volet « renouvelleme
 Dans le cadre de sa mission d’animation auprès des propriétaires forestiers, le CNPF assure la promotion de cette opération et les encourage afin que le plus grand nombre d’entre eux dépose une demande d’aide auprès de porteurs de projets.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p078-t178 pages=78 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2631,7 +2563,6 @@ Enfin, diverses conventions sont l’objet d’un financement du programme 113 �
 (1) LFI et LFR le cas échéant
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 79 -->
 
 Le plafond d’emplois du CNPF est fixé à 348 ETPT pour 2023, associé à un schéma d’emplois nul.
 
@@ -2674,7 +2605,6 @@ En 2023, FranceAgriMer sera également impliqué dans la mise en œuvre du Plan 
 L’opérateur poursuivra en 2023 la mise en œuvre des mesures agricoles qui lui ont été confiées au titre du plan de relance.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p080-t178 pages=80 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2728,7 +2658,6 @@ L’opérateur poursuivra en 2023 la mise en œuvre des mesures agricoles qui lu
 - les aides à l’amélioration de la connaissance des marchés (études, panels) ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 81 -->
 
 - le cas échéant, des mesures de crise (notamment celles gérées dans le contexte du gel, de la sécheresse, de la grippe aviaire, du Plan de résilience économique et social présenté par le Gouvernement pour faire face aux conséquences de la guerre en Ukraine).
 
@@ -2780,7 +2709,6 @@ Pour le BI 2022, l’écart entre le compte de résultat et le tableau des finan
 (1) LFI et LFR le cas échéant
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 Pour 2023, les emplois rémunérés par FAM s’établissent à 965 ETPT sous-plafond, du fait de l’extension année pleine du schéma d’emploi 2022. Le schéma d’emplois en 2023 est nul.
 
@@ -2825,7 +2753,6 @@ L’Agence Bio procèdera au renouvellement de son COP pour la période 2024-202
 - le portail de notification des agriculteurs Bio dédié aux opérateurs (producteurs, transformateurs, grossistes, importateurs, etc.) et destiné essentiellement aux organismes et autorités de contrôle, et l’annuaire des acteurs de la Bio avec le développement d’une base de données relationnelle ou « datawarehouse ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 83 -->
 
 Elle concentrera ses efforts sur la communication afin de relancer la consommation de produits Bio. L’Agence Bio a ainsi candidaté auprès de l’UE pour la mise en place d’un programme de communication dans le domaine de la restauration commerciale.
 
@@ -2856,7 +2783,6 @@ Les transferts à hauteur de 12 M€ dans le compte de résultat comprennent le
 Les autres financements État à hauteur de 170 k€ figurant dans le tableau d’autorisations budgétaires correspondent au versement par l’office français de la biodiversité d’une contribution au financement du système d’information Cartobio.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2898,7 +2824,6 @@ Enfin, l’IFCE a reçu en 2018 la qualification d’Institut technique agricole
 L’IFCE est administré par un conseil d’administration composé de 23 membres, représentant l’État, les collectivités territoriales, le personnel de l’établissement ainsi que les professionnels de la filière. Son président est nommé parmi ses membres par décret.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 85 -->
 
 Il est dirigé par un directeur général nommé par décret, sur proposition du ministre chargé de l’agriculture et du ministre chargé des sports, pour une durée de 3 ans.
 
@@ -2944,7 +2869,6 @@ Le montant des transferts du MASA (P149) vers l’IFCE est stable. D’un montan
 - des actions d’assistance technique auprès des éleveurs à travers des projets de promotion et de transfert d’information au bénéfice des éleveurs.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2987,7 +2911,6 @@ L’Institut national de l’origine et de la qualité (INAO) est un établissem
 L’établissement se caractérise par une gouvernance mixte qui associe les pouvoirs publics et plus de 200 professionnels réunis au sein de ses instances. Cette organisation originale permet la co-construction des règles que s’imposent volontairement des professionnels pour différencier et valoriser leur production.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 87 -->
 
 L’INAO est doté d’un conseil permanent chargé de définir la politique de l’institut et de voter le budget. Par ailleurs, cinq comités nationaux ont pour mission de proposer la reconnaissance d’un produit sous signe de qualité et d’origine, d’examiner le contenu des cahiers des charges, la conformité à la définition du signe, la définition des points à contrôler et leurs méthodes d’évaluation. Ils étudient et proposent toute mesure de nature à favoriser l’amélioration de la qualité et des caractéristiques des produits.
 
@@ -3018,7 +2941,6 @@ Suite à l’audit d’urbanisation de son système d’information, l’INAO en
 En 2023, le montant de subvention pour charges de service public prévu pour l’INAO s’élève à 18,03  M€. Il est en hausse de 0,32 M€ par rapport à la LFI 2022. Cette hausse vise à compenser la revalorisation du point d’indice de rémunération de la fonction publique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3062,7 +2984,6 @@ Le contrat d’objectifs et de performance (COP) de l’Office couvrant la péri
 - axe 4 : poursuivre la modernisation et l’optimisation de l’organisation interne et des moyens afin d’améliorer l’efficience et la qualité de l’action publique.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 89 -->
 
 ##### Perspectives 2023
 
@@ -3108,7 +3029,6 @@ Les transferts à l’ODEADOM depuis le P149 se décomposent en trois catégorie
 - les crédits d’intervention relatifs à l’aide Sucre DOM, visant à compenser la fin des quotas sucriers, s’élève à 38 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 Par ailleurs, est prévu une versement à l’office de 6 M€ à partir du P123 au titre de la participation du ministère des outre-mer au Programme d’options spécifiques à l’éloignement et à l’insularité (POSEI).
 
@@ -3146,7 +3066,6 @@ L’Office national des forêts (ONF) est un établissement public à caractère
 - Les activités contractuelles. L’ONF intervient également dans ses domaines de compétence pour différents clients, publics ou privés.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 91 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3214,7 +3133,6 @@ Le ministère a confié à l’ONF, sur la base de l’article L.221-6 du code f
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2023 -->
 
 Le total des subventions de l’État est de 235,7 M€ en AE et 235,1 M€ en CP, dont 210,92 M€ apportés par le ministère de l’agriculture et de la souveraineté alimentaire.
 
@@ -3241,7 +3159,6 @@ Au titre du programme 123 « conditions de vie outre-mer », 2,5 M€ sont pr
 Au titre du programme 174 « énergie, climat et après-mines », 0,4 M€ sont versés au titre de la contribution du ministère chargé de l’écologie au réseau RENECOFOR.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 93 -->
 
 Au titre du programme 181 « prévention des risques », 4,6 M€ en AE et en CP sont versés à l’ONF au titre des MIG qui lui sont confiées (risques en montagne, risques littoraux, lutte contre les feux de forêts), un niveau relativement stable par rapport à 2022.
 
@@ -3277,7 +3194,6 @@ Le total des emplois pouvant être rémunérés par l’établissement en 2023 s
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3302,7 +3218,6 @@ Ces mesures représentent un puissant levier pour favoriser le changement de pra
 En outre, le plan de relance présenté par le Gouvernement le 3 septembre 2020 consacre 1,5 milliard d’euros au secteur agricole et alimentaire. Plusieurs des mesures de ce plan concernent le champ de compétence de la DGAL, avec notamment un volet « alimentation » sans précédent de près de 175,6 millions d’euros. En 2023 comme en 2022 et 2021, le déploiement de ces mesures en synergie avec les actions historiquement menées par la DGAL servira de catalyseur aux évolutions précédemment évoquées.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Présentation stratégique Programme n° 206 97 -->
 
 Les différentes menaces sanitaires, dont la crise de l’Influenza aviaire hautement pathogène, ont mis en évidence la nécessité de renforcer la préparation à la gestion des crises ainsi que la capacité collective d’anticipation dans l’appréhension des risques et de leur gestion. Les services déconcentrés en DRAAF et en DDI poursuivront en 2023 la réalisation d’exercices de gestion de crises sanitaires intégrés au plan ORSEC, qui visent à s’assurer de la réactivité des différents acteurs en cas d’apparition d’un danger sanitaire majeur sur le territoire national. En outre, un plan d’action ambitieux a été adopté en juillet 2022 à l’issue d’un large travail de concertation avec l’ensemble des professionnels pour adapter les dispositifs de prévention et de lutte contre l’influenza aviaire hautement pathogène. Il prévoit notamment le renforcement des capacités de détection précoce, une maîtrise accrue de l’exposition au risque sanitaire pendant la période à risque ou encore la transformation des modes d’organisation des élevages pour les rendre plus résilients.
 
@@ -3331,7 +3246,6 @@ Enfin, un arbitrage du Premier ministre rendu en mai 2022 prévoit la mise en pl
 ##### INDICATEUR 3.2 : Efficacité des services de contrôle sanitaire
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3350,7 +3264,6 @@ Le troisième sous-indicateur porte sur le plan Écoantibio qui est un plan de r
 Le second indicateur rend compte de la couverture géographique des projets alimentaires territoriaux (PAT). Ces projets collectifs visent à rapprocher les acteurs locaux liés à l’alimentation  : producteurs, transformateurs, distributeurs, collectivités territoriales, acteurs de la société civile et consommateurs. Ils permettent de  développer l’agriculture ainsi que la qualité de l’alimentation sur un territoire donné. Les PAT sont élaborés par les acteurs locaux, à l’appui d’un diagnostic partagé portant sur la production agricole et alimentaire locale, le besoin alimentaire du bassin de vie, ainsi que les atouts et contraintes socio-économiques et environnementales du territoire.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 99 -->
 
 #### INDICATEUR mission
 
@@ -3397,7 +3310,6 @@ Pour le calcul des années antérieures, la base de données a été reconstitu�
 - Mode de calcul de l’indicateur : L’indicateur correspond à la somme du nombre d’autorisations de mise sur le marché de produits à base de glyphosate, pour tous ses usages. Les usages non-redondants de chaque produit à base de glyphosate en cours de validité sont recensés sur le catalogue Éphy. Ce traitement des doublons permet de comptabiliser les usages indépendamment de leurs doses d’homologation. La liste de tous les usages recensés pour les produits à base de glyphosate est ensuite compilée afin de comptabiliser, pour chaque usage, le nombre d’autorisations de mise sur le marché, c’est-à-dire le nombre de produits autorisés.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2023 -->
 
 Niveau de traitement des animaux à la colistine (plan Écoantibio) :
 
@@ -3438,7 +3350,6 @@ Les évolutions prévues pour les années 2024 et 2025 dépendent de la décisio
 La maîtrise de l’usage de la colistine en médecine vétérinaire a été inscrite dans le second plan Écoantibio lancé en 2017 à la suite de la ré-évaluation du risque encouru d’antibiorésistance. Un objectif chiffré de réduction de l’exposition des filières bovine, porcine et avicole vis-à-vis de cette substance a été fixé à 50 % d’ici 2022 par rapport à l’exposition moyenne en 2014-2015.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 101 -->
 
 Les actions mises en place, pour beaucoup d’entre elles préconisées par l’Anses, ont produit leurs effets : évolution de la réglementation, renforcement de la surveillance de l’utilisation de cette substance (avec notamment des financements de la DGAL), développement d’outils de communication et de formation auprès des vétérinaires et appel à une vigilance renforcée vis-à-vis de cet antibiotique de dernier recours en médecine humaine, mobilisation des professionnels vétérinaires, des filières d’élevage concernées et du monde de la recherche.
 
@@ -3483,7 +3394,6 @@ Ainsi, la procédure de reconnaissance officielle des projets alimentaires terri
 La reconnaissance a ainsi été déconcentrée pour être transférée aux DRAAF/DAAF, échelon le plus pertinent pour instruire les demandes des porteurs de projet et, par ailleurs, deux niveaux de reconnaissance ont été introduits, un niveau 1 pour labelliser des PAT en émergence tels que ceux soutenus dans le cadre du PNA, et un niveau 2 pour des PAT arrivés à un stade plus avancé.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2023 -->
 
 Par ailleurs, la dynamique de déploiement des PAT est fortement soutenue par le plan de relance qui consacre une enveloppe de 80 millions d’eurosà leur développement. Cette mesure comporte 2 volets : le volet A vise à favoriser l’émergence de nouveaux PAT, en accordant une subvention au porteur de projet pour financer en partie le diagnostic, l’animation, la mise en place de la gouvernance, l’élaboration d’un plan opérationnel d’actions ; le volet B permet de soutenir la mise en œuvre des actions prévues par les PAT labellisés ou en cours de labellisation, grâce à des aides aux investissements matériels ou immatériels (et l’animation des PAT).
 
@@ -3515,7 +3425,6 @@ Le taux d’inspections non conformes ayant donné lieu à une suite administra
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 103 -->
 
 Précisions méthodologiques
 
@@ -3556,7 +3465,6 @@ Le pourcentage des saisines urgentes traitées dans le délai contractuel par l�
 Le taux de saisines urgentes traitées dans les délais a toujours été élevé ces dernières années, mais sans toutefois atteindre la cible fixée dans le COP à 95 % (83 % en 2020 par exemple) à l’exception de 2021 où 100 % des saisines en urgence de la direction générale de l’alimentation (saisines conjointes ou non avec d’autres tutelles) furent traitées dans les délais contractuels. L’amélioration du résultat de l’indicateur est liée, d’une part au fait que l’Anses a instruit un nombre de saisines en urgence en 2021 beaucoup plus faible qu’en 2020, et que le délai contractuel pour traiter la saisine en urgence a été augmenté. Dans ces conditions il est proposé de garder la cible à 95 % pour 2022 et les années suivantes.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3601,7 +3509,6 @@ L’objectif n° 3 du programme 206 vise à s’assurer de la réactivité et d
 Le premier sous-indicateur, relatif au « taux de réalisation des exercices interministériels de préparation à la gestion de crise sanitaire », vise à s’assurer de la réactivité des différents acteurs en cas d’apparition d’un danger sanitaire majeur sur le territoire national. L’indicateur du précédent triennal relatif au taux de réalisation des exercices de gestion d’épizooties majeures a ainsi été reconduit dans le cadre d’un nouveau cycle (2022-2024) d’exercices interministériels de préparation à la gestion de crise sanitaire, qui s’inscrit dans la composante « épizootie » du dispositif ORSEC (organisation de la réponse de sécurité civile). L’objectif est la réalisation d’au moins un exercice interministériel par département au cours du cycle 2022-2024. Ces opérations renforcent la compétence et la coordination de tous les acteurs, publics ou privés, susceptibles d’intervenir dans le cadre du dispositif ORSEC pour les dispositions spécifiques aux épizooties.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 105 -->
 
 Par ailleurs, le deuxième sous-indicateur mesure le délai moyen de transmission des rapports d’inspection aux professionnels. Ce suivi constitue un indicateur de qualité du service de la DGAL vis-à-vis des professionnels inspectés. L’indicateur couvre l’ensemble des domaines de compétence de la DGAL, soit la protection des végétaux, la sécurité sanitaire des denrées alimentaires et la santé et protection animales. Il s’applique aussi bien aux inspections réalisées en propre par les services déconcentrés qu’aux inspections déléguées à un organisme tiers.
 
@@ -3640,7 +3547,6 @@ La politique d’exercices fait partie du dispositif d’amélioration continue 
 Depuis 2021, une dynamique a bien été enclenchée au niveau des SIDPC (service interministériel de défense et protection civiles). Toutefois le contexte sanitaire de la France face à l’influenza aviaire hautement pathogène (IAHP) a freiné cette programmation. Depuis deux ans, de nombreux départements ont été impactés par la maladie. L’accent est donc mis sur la valorisation de ces expériences, ce qui contribue à maintenir leur compétence à la gestion de crise.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3698,7 +3604,6 @@ Cet indicateur mesure le taux de prélèvements officiels réalisés par les ser
 Dans cet objectif, la DGAL a initié en 2016 un projet transversal d’application informatique à l’ensemble des plans de surveillance et des plans de contrôle (PSPC) des contaminants de la chaîne alimentaire. L’application dénommée Qualiplan vise à identifier et améliorer l’efficience du dispositif par la mise en lumière des défauts de qualité des données auprès des services déconcentrés de l’État et des laboratoires de référence.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 107 -->
 
 Aux trois principaux plans de prélèvements réalisés dans le domaine vétérinaire par les services déconcentrés initialement intégrés au dispositif Qualiplan, les plans relatifs à la recherche des contaminants de l’environnement et certains plans de surveillance de la contamination biologique des aliments ont été ajoutés en 2022.
 
@@ -3709,7 +3614,6 @@ Une reprise de l’amélioration continue est envisageable pour les années ult�
 En conséquence, la cible est fixée à 83 % pour 2022 et pour 2023. La poursuite de l’amélioration dans la qualité des résultats est ainsi attendue pour 2024, avec une prévision maintenue à 84 % et une progression régulière vers une cible 2025 fixée à 85 %.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3762,7 +3666,6 @@ En conséquence, la cible est fixée à 83 % pour 2022 et pour 2023. La poursui
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Sécurité et qualité sanitaires de l'alimentation Programme n° 206 109 -->
 
 <!-- tableau id=p109-t226 pages=109 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3838,10 +3741,8 @@ En conséquence, la cible est fixée à 83 % pour 2022 et pour 2023. La poursui
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 111 -->
 
 ## Justification au premier euro
 
@@ -3886,7 +3787,6 @@ En conséquence, la cible est fixée à 83 % pour 2022 et pour 2023. La poursui
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 A partir de 2023, dans le cadre de la mise en place d’une police unique en matière de sécurité sanitaire de l’alimentation (SSA) sous l’autorité de la DGAL, un transfert de 37 ETPT, associé à une masse salariale de 1,94 M€ hors CAS est réalisé depuis la DGCCRF (programme 134). Un ajustement interviendra en gestion 2023 en fonction du coût réel des agents ainsi transférés.
 
@@ -3917,7 +3817,6 @@ L’effet des corrections techniques se décompose comme suit :
 L’impact du schéma d’emplois 2023 sur 2023 au titre de la mise en place de la nouvelle police unique de la sécurité sanitaire des aliments est de +90 ETPT.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 113 -->
 
 <!-- tableau id=p113-t150 pages=113 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -3965,7 +3864,6 @@ Le nombre de primo recrutements ne peut être déterminé a priori. Il sera ajus
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Le projet de loi de finances pour 2023 prévoit un schéma d’emplois de +90 ETP sur le programme 206, destinés à renforcer les services départementaux (DDETSPP) de la direction générale de l’alimentation, désormais en charge de la nouvelle police unique en charge de la sécurité sanitaire des aliments.
 
@@ -4003,7 +3901,6 @@ Pour le cycle 2022-2023, les objectifs de recrutement ont été réévalués afi
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 « Conduite et pilotage des politiques de l’agriculture ». Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme de la mission agriculture, alimentation, forêt et affaires rurales.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4063,7 +3960,6 @@ Il est prévu un versement d’allocations d’aide au retour à l’emploi (ARE
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Les dépenses de personnel du programme 206 sont fixées pour le PLF 2023 à 265,1 M€ (hors contribution au CAS Pensions) contre 249,98 M€ inscrits en LFI 2022, soit une augmentation de 6 %.
 
@@ -4098,7 +3994,6 @@ Les mesures de restructuration (0,81 M€) correspondent aux mesures d’accomp
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 117 -->
 
 ### Dépenses pluriannuelles
 
@@ -4134,7 +4029,6 @@ Les mesures de restructuration (0,81 M€) correspondent aux mesures d’accomp
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Les engagements non couverts portent principalement sur des factures émises par les laboratoires d’analyse dans le cadre de la surveillance et de la lutte contre les maladies animales et les organismes nuisibles aux végétaux (dont les tests de dépistage de l’encéphalie spongiforme bovine en abattoir et en équarrissage et certaines analyses des plans de surveillance et de contrôle) ainsi que sur le paiement des visites sanitaires compte tenu de leur calendrier de réalisation et de saisie dans le système d’information de l’alimentation.
 
@@ -4147,7 +4041,6 @@ Par ailleurs, les nouveaux projets informatiques en administration centrale sont
 Dans les services déconcentrés, le caractère pluriannuel des conventions est moins marqué.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 119 -->
 
 ### Justification par action
 
@@ -4195,7 +4088,6 @@ Les crédits de cette action sont en baisse de près de 2,7 M€ par rapport à
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 10 055 087 € ; CP = 9 781 150 €
 
@@ -4226,7 +4118,6 @@ Pour 2023, les mesures de gestion, de surveillance et d’analyses gérées par 
 Concernant la lutte contre le capricorne asiatique, insecte ravageur des forêts de feuillus, notamment présent à Gien (Loiret) et à Divonne-les-Bains (Ain), sa gestion nécessite d’une part une surveillance renforcée qui consiste en des prestations de prospection, notamment par l’intervention de brigades cynophiles (chiens renifleurs) et de grimpe aux arbres, d’autre part une action d’arrachage et de destruction des arbres impactés par l’organisme nuisible.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 121 -->
 
 Pour 2023, le coût est estimé à environ 1,7 M€ au titre de la gestion des différents foyers de capricorne asiatique. Pour le foyer de Gien, par exemple, qui concentre l’essentiel de la dépense (de l’ordre de 1,2 M€), des marchés publics sont négociés et passés avec des entreprises expertes en la matière, ainsi que l’Office national des forêts, opérateur public, pour assurer des campagnes de recensement et de diagnostic des arbres hôtes du capricorne asiatique.
 
@@ -4265,7 +4156,6 @@ Dans les faits, un marché public a été contracté par la DGAL avec plusieurs 
 Une économie budgétaire de 1,3 M€ sera réalisée sur cette sous-action par rapport à la LFI 2022.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Surveillance de la santé des forêts
 
@@ -4298,7 +4188,6 @@ Le règlement 2016/2031/UE introduit une nouvelle classification des organismes 
 Enfin, le règlement 2016/2031/UE prévoit de nouvelles dispositions en lien avec la circulation des végétaux, produits végétaux et autres objets sur le territoire de l’UE, et notamment la délivrance du passeport phytosanitaire européen (PPE). Ce règlement étend l’exigence de PPE à tous les végétaux destinés à la plantation, sauf certaines semences. Le PPE atteste de l’absence d’organisme nuisible de quarantaine et de l’absence d’organisme réglementé non de quarantaine au-delà d’un certain seuil.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 123 -->
 
 In fine, cela s’est traduit par l’augmentation de la charge de travail pour la surveillance officielle et la délivrance du passeport. Les FREDON assureront la majeure partie de ces activités officielles pour une enveloppe totale d’environ 21 M€.
 
@@ -4344,7 +4233,6 @@ Plus globalement, ces dépenses d’intervention permettront d’apporter aux ge
 Cette action vise à assurer la maîtrise des maladies animales susceptibles d’être transmissibles à l’homme et/ou de mettre en danger l’économie de l’élevage, à surveiller la bonne utilisation des substances administrées à l’animal et à veiller au respect des règles de bientraitance des animaux de rente comme de compagnie.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 La mise en œuvre de la gouvernance sanitaire s’est traduite depuis l’année 2015 par la formalisation des conventions de délégation entre les autorités administratives et les organismes à vocation sanitaire régionaux dans le domaine animal (OVS), structures opérationnelles professionnelles exerçant une compétence sanitaire. Les conventions seront poursuivies en 2023 pour les fédérations régionales des groupements de défense sanitaire (FRGDS) désignées comme OVS dans les différentes régions.
 
@@ -4376,7 +4264,6 @@ Les crédits de cette action sont en hausse de 20,6 M€ par rapport en 2022, n
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 125 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 75 696 494 € ; CP = 75 407 049 €
 
@@ -4423,7 +4310,6 @@ La LSA fixe les grands principes de prévention, de surveillance, de lutte et d�
 Sur le plan de la surveillance et de la notification des maladies, la LSA implique le renforcement des mesures de prévention des maladies animales, ce qui nécessite une surveillance accrue et une certification aux échanges renforcée pour éviter la propagation des maladies.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 La surveillance est soit programmée (plan de surveillance), soit évènementielle (lors de la découverte d’un cas).
 
@@ -4460,7 +4346,6 @@ Gestion des encéphalopathies spongiformes subaiguës transmissibles (ESST)
 L’épidémiosurveillance des ESST consiste essentiellement en la réalisation de tests à l’abattoir et à l’équarrissage pour le dépistage de l’encéphalopathie spongiforme bovine (ESB) et de la tremblante des petits ruminants.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 127 -->
 
 La surveillance de l’ESB s’appuie sur trois dispositifs :
 
@@ -4503,7 +4388,6 @@ La maîtrise d’une épizootie sur le territoire national nécessite une très 
 La mise en place de banques d’antigènes permettant l’élaboration rapide de vaccins contre la fièvre aphteuse et la fièvre catarrhale ovine (FCO) constitue un élément essentiel de ce dispositif de préparation à la gestion de crises sanitaires.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Les visites sanitaires organisées dans les élevages sont un élément du dispositif d’épidémiosurveillance vétérinaire. Elles contribuent au maintien du maillage territorial des vétérinaires sanitaires et visent à améliorer le niveau sanitaire des élevages, ainsi que la connaissance que les services de l’État en ont. Les modalités de rémunération pour la réalisation de ces visites sanitaires sont fixées par l’arrêté du 24 septembre 2015 mettant en place les visites sanitaires dans les élevages, ainsi que l’arrêté du 8 août 2018 fixant le montant de l’acte médical vétérinaire (AMV).
 
@@ -4548,7 +4432,6 @@ Au total, ce sont plus de 45 000 prélèvements qui sont effectués chaque ann�
 Un cofinancement européen est rattaché aux actions de prévention du phénomène de résistance des bactéries aux antibiotiques employés dans les élevages (antibiorésistance). Ce fonds est budgété à hauteur de 0,06 M€ en 2023.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 129 -->
 
 ##### DÉPENSES D’INVESTISSEMENT : AE = 6 600 000 € ; CP = 6 200 000 €
 
@@ -4593,7 +4476,6 @@ Il s’agit de compensations des abattages totaux ou partiels de troupeaux ordon
 En 2022 comme en 2021, les dépenses d’intervention sur cette activité seront exceptionnellement élevées en raison de la crise liée à l’IAHP.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 La tuberculose bovine a également généré d’importantes dépenses d’indemnisations aux éleveurs, comme chaque année, le nombre de foyers détectés étant continuellement élevé. Pour 2022, il est ainsi prévu une enveloppe de 15,61 M€ de crédits spécifiquement dédiés à la gestion des foyers de tuberculose bovine, dont une part majoritaire sera constituée de ces indemnisations aux éleveurs concernés par ces foyers. Des proportions de dépenses similaires devraient se reproduire en 2023.
 
@@ -4620,7 +4502,6 @@ Il est à noter que tous ces développements propres à CALYPSO se répercuteron
 Grâce à CALYPSO, il est estimé que les vétérinaires sanitaires bénéficieront de 199 000 heures annuelles de gains de productivité. Une partie de ce temps pourra être redéployé sur les activités cœur de métier des vétérinaires sanitaires (surveillance, prévention et lutte contre les maladies animales) ; activités qui revêtent un caractère essentiel pour l’État (elles permettent de réduire la fréquence et l’ampleur des crises sanitaires animales et donc des coûts qui y sont associés).
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 131 -->
 
 Gestion des maladies animales (hors ESST), par délégations des missions aux OVS
 
@@ -4659,7 +4540,6 @@ Contrôle de l’alimentation animale et du médicament vétérinaire
 Cette ligne porte les crédits pour les conventions dans le cadre de l’appel à projets du plan «  Écoantibio », lequel vise la réduction des risques d’antibiorésistance en médecine vétérinaire.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 #### ACTION (3,5 %)
 
@@ -4691,7 +4571,6 @@ Cette action est menée par les directions départementales en charge de la prot
 Cette action est encadrée par un corpus législatif et réglementaire découlant directement de la réglementation de l’Union européenne (les législations alimentaire et vétérinaire sont en effet une compétence de l’UE) et s’inscrivant, par ailleurs, dans un contexte international précis (accord sur l'application des mesures sanitaires et phytosanitaires de l’organisation mondiale du commerce et normes du Codex alimentarius). Ces dispositions sont reprises dans le code rural et de la pêche maritime (titre III du livre II concernant « le contrôle sanitaire des animaux et des aliments »), ainsi que dans le code de la consommation (article L. 214-1 et livre II, titre I, chapitres 2 à 6 concernant la répression des fraudes).
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 133 -->
 
 <!-- tableau id=p133-t156 pages=133 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4738,7 +4617,6 @@ Entre autres, l’activité d’inspection (abattoirs et autres établissements)
 - Conseil en ergonomie dans des projets de conception/reconception de postes d’inspection vétérinaire en abattoir de boucherie : 0,09 M€
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Lutte contre les zoonoses dans la chaîne alimentaire
 
@@ -4783,7 +4661,6 @@ Surveillance sanitaire des zones conchylicoles
 Le règlement (CE) n° 854/2004 prévoit un classement des zones de production conchylicole et un suivi régulier des zones classées. L’Institut français de recherche pour l’exploitation de la mer (IFREMER) était chargé, pour le compte de l’État, de l’organisation et du suivi du dispositif national de surveillance littorale de la qualité sanitaire des ressources conchylicoles. Depuis 2018, les services déconcentrés prennent directement en charge cette surveillance.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 135 -->
 
 ##### DÉPENSES D’INTERVENTION : AE = 9 198 899 € ; CP = 8 779 127 €
 
@@ -4808,7 +4685,6 @@ Cette ligne comprend les crédits (2,9 M€) versés à l’IFREMER, pour la mi
 Pour 2023, une enveloppe de 0,21 M€ en CP sera dédiée au financement d’une étude initiée par l’ANSES fin 2021 : l’étude de l’alimentation totale (« EAT 3 »). Cette étude a fait l’objet d’un engagement de 0,63 M€ en 2021 (le décaissement des CP est prévu sur la durée de l’étude, soit 3 ans). L’étude consiste à prélever sur différents points de vente les aliments régulièrement consommés par la population, à les préparer tels qu’ils sont consommés, à les mixer en des échantillons dits « composites » pour en réduire le nombre, puis à les analyser pour rechercher un certain nombre de substances toxiques et de nutriments (résidus de produits phytosanitaires, contaminants de l’environnement, composés néoformés, toxines naturelles, additifs, substances migrant des matériaux au contact des denrées alimentaires, éléments traces ou minéraux). Ces études sont configurées pour mesurer la quantité de substances chimiques ingérées par la population générale et au sein de différents sous-groupes (région, âge, etc.). De telles données sont nécessaires pour évaluer le risque pour la santé du consommateur associé aux substances chimiques.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 #### ACTION (14,1 %)
 
@@ -4850,7 +4726,6 @@ Les missions de la Brigade nationale d’enquêtes vétérinaires et phytosanita
 Les contrôles sanitaires et phytosanitaires à l’importation en provenance des pays tiers harmonisés au niveau de l’Union européenne  : les crédits permettent aux services de contrôle de réaliser les inspections et les analyses nécessaires afin de s’assurer de l’innocuité des produits importés.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 137 -->
 
 Le versement de cotisations annuelles à des organisations internationales opérant dans le domaine sanitaire (principalement l’Organisation mondiale de la santé animale (OIE) et l’Organisation des Nations unies pour l’alimentation et l’agriculture (FAO) et l’Organisation européenne et méditerranéenne pour la protection des plantes (OEPP)).
 
@@ -4887,7 +4762,6 @@ Les dépenses de fonctionnement de l’action 4 couvrent la subvention pour char
 Le montant de la SCSP de l’ANSES pour 2023 est de 67,90 M€ en AE et en CP, en augmentation par rapport à 2022 (+1,7 M€), afin de couvrir l’évolution de sa masse salariale (RIFSEEP, télétravail et PSC) et de permettre la mise en œuvre de la mission d’analyse socio-économique qui lui a été confiée depuis début 2022 dans le cadre de la dissolution du haut conseil des biotechnologies.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Autres moyens scientifiques et techniques
 
@@ -4920,7 +4794,6 @@ La BNEVP a pour mission de mener à bien des investigations dans le cadre de la 
 - La lutte contre la délinquance sanitaire et phytosanitaire organisée ;
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 139 -->
 
 - La réalisation d’enquêtes nationales pour le compte de la DGAL ;
 
@@ -4957,7 +4830,6 @@ Destinée à l’établissement public FranceAgriMer, cette enveloppe budgétair
 Lors du PLF pour 2021, il a été acté la suppression de la taxe mise en place pour l’utilisation de cette plate-forme. Depuis lors, le produit de cette taxe est affecté sur le programme 206 de la DGAL, à hauteur d’un plafond réglementaire de 2 M€ en AE et en CP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Système d’information de l’alimentation
 
@@ -4998,7 +4870,6 @@ Il en est de même pour le Laberca, une unité de recherche de l’École natio
 Enfin, une contribution de la DGAL est versée à l’Institut de radioprotection et de sûreté nucléaire (IRSN), LNR pour les analyses de contrôle officiel des radionucléides (financement à hauteur de 0,13 M€ en AE et en CP).
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 141 -->
 
 #### ACTION (0,6 %)
 
@@ -5043,7 +4914,6 @@ On distingue donc deux types d’intervention compris dans le SPE :
 On peut ajouter un troisième type d’intervention qui ne relève pas du SPE mais qui lui est complémentaire et dont le coût est aussi pris en charge par le programme 206. Il s’agit du dépeçage des cadavres d’animaux (hors élevage) de très grande taille et de la collecte des cadavres d’animaux inaccessibles par voie terrestre. Ces deux actions relèvent de la compétence du Préfet qui procède par arrêté de réquisition.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 Le MASA a délégué à FranceAgriMer la gestion du SPE au travers du décret n° 2006-877 du 13 juillet 2006. L’opérateur est donc chargé de conclure et d’exécuter le marché du SPE. Depuis la libéralisation du SPE, il gère à la fois le marché SPE et le marché d’équarrissage financé par les filières. Quatre entreprises sont titulaires du marché d’intérêt général et interviennent de manière complémentaire dans les départements de la métropole.
 
@@ -5091,7 +4961,6 @@ Action sanitaire et sociale des services de l’alimentation
 Cette action regroupe les crédits relatifs à l’action sociale et à la restauration collective au sein des directions départementales en charge de la protection des populations. Elle concerne les subventions de restauration collective, le coût de surveillance médicale des agents des services en charge de la sécurité sanitaire de l’alimentation et de la mise en œuvre de la politique de l’alimentation. Les dotations sont calculées sur la base d’un forfait par agent.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 143 -->
 
 Cette activité constitue un élément essentiel de la politique de gestion des ressources humaines du ministère de l’Agriculture et de la Souveraineté alimentaire.
 
@@ -5133,7 +5002,6 @@ Les crédits de cette action sont en hausse de 1 M€ par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 1 072 200 € ; CP = 1 297 200 €
 
@@ -5166,7 +5034,6 @@ La loi EGALIM a complété le code de l’éducation (article L.312-17-3) pour p
 Par ailleurs, la lutte contre le gaspillage alimentaire constitue un des axes forts de la politique publique de l’alimentation, en particulier dans le cadre du Pacte national de lutte contre le gaspillage alimentaire, formalisé le 14 juin 2013 par le ministre en charge de l’agroalimentaire, et renouvelé en 2017. Ainsi, les actions qui facilitent le don de denrées alimentaires doivent continuer à être déployées. L’objectif général de ce pacte est de réduire de moitié le gaspillage alimentaire à l’horizon 2025. Parmi les actions phares, il s’agira en 2023 d’étendre les dispositions de la loi du 11 février 2016, dite « loi Garot », aux secteurs de la restauration collective et des industries agroalimentaires.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 145 -->
 
 ###### 4. Ancrage territorial et patrimonial de l’alimentation
 
@@ -5181,7 +5048,6 @@ A noter qu’une part importante des PAT bénéficie par ailleurs de crédits de
 Enfin, il convient de noter le financement de l’Observatoire de la qualité de l’alimentation (Oqali) afin de suivre les évolutions de la qualité nutritionnelle de l’offre alimentaire, de disposer de paramètres socio-économiques dans un contexte de lutte contre les inégalités sociales, ainsi que d’évaluer l’impact des engagements contractuels pris par le secteur agroalimentaire en matière d’amélioration de la qualité de l’offre alimentaire et l’impact de la mise en œuvre de l’étiquetage nutritionnel (Nutri-Score). Un budget de 0,45 M€ en AE et 0,225 M€ en CP est prévu pour la mise en œuvre de l’Oqali par l’INRAé.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5223,7 +5089,6 @@ Enfin, il convient de noter le financement de l’Observatoire de la qualité de
 2,2 M€ de crédits de transferts sont consacrés aux écoles d’enseignement supérieur agricole et vétérinaire pour le financement des chaires « biosécurité en élevage bovin », « biosécurité aviaire » et « bien-être animal », ainsi que pour le financement d’études ou d’activités de laboratoire national de référence. 0,1 M€ seront consacrés au financement des formations des vétérinaires certificateurs organisées par VetAgro Sup.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 147 -->
 
 ###### FranceAgriMer
 
@@ -5258,7 +5123,6 @@ L’IFREMER bénéficie de 3,1 M€ de crédits de transferts permettant le fin
 Le CIRAD bénéficie d’un transfert de 0,9 M€ pour des travaux relatifs à de l’encadrement, de la référence, de l’expertise sur les vecteurs et de la veille sanitaire internationale en santés animale et végétale.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -5295,7 +5159,6 @@ En 2023, le plafond d’emplois de l’ANSES s’établira à 1 332 ETPT. Il c
 Enfin, l’ANSES bénéficie d’une mesure technique de +25 ETPT sur son plafond d’emplois pour intégrer sous plafond des emplois auparavant des emplois comptabilisés en hors plafond suite à l’évolution du cadre des mandats de référence de l’Union européenne.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Opérateurs Programme n° 206 149 -->
 
 ## Opérateurs
 
@@ -5330,7 +5193,6 @@ Son pilotage stratégique repose sur un contrat d’objectifs et de performance 
 Sa certification ISO 9 001 a été renouvelée sans réserve.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -5386,7 +5248,6 @@ L’agence n’est pas concernée par le plan de relance.
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Sécurité et qualité sanitaires de l'alimentation Opérateurs Programme n° 206 151 -->
 
 La SCSP allouée par le ministère en charge du travail au titre du programme 111 est maintenue en 2023 au niveau de 2022 pour conserver à l’opérateur la capacité d’orienter ses travaux sur les problématiques de santé au travail qui sont revenues sur le devant de la scène avec l’adoption de la Loi n° 2021-18 du 2 août 2021 pour le renforcement de la santé au travail et en accompagnement du Plan santé au travail 4 (PST4).
 
@@ -5403,7 +5264,6 @@ Les moyens mis à disposition par le ministère en charge de l’environnement a
 Le ministère chargé de la santé verse une SCSP en légère hausse. Cette hausse correspond pour partie à une dotation d’amorçage versée dans le cadre du transfert partiel de mission de l’ANSM à l’ANSES. Cette dernière assurera à compter de 2024 des missions d’expertise, d’évaluation du risque et de cosmétovigilance en cohérence avec ses missions de toxicovigilance exercées notamment via les signalements des centres antipoison.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5437,7 +5297,6 @@ L’effectif prévisionnel hors plafond d’emplois est prévu à 92 ETPT. Ces 
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5478,7 +5337,6 @@ Cette orientation concerne non seulement les usagers du ministère (agriculteurs
 L’année 2023 devrait voir des évolutions sensibles de la fonction RH dans ses métiers et son organisation, compte tenu notamment de la poursuite de la mise en œuvre des lois de transformation de la fonction publique et de programmation de la recherche et du Grenelle de l’Éducation, de la réforme de la haute fonction publique, ainsi que des chantiers de convergence RH concernant l’administration territoriale de l’État (ATE).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Présentation stratégique Programme n° 215 155 -->
 
 Au-delà, il s’agira de continuer les travaux engagés afin de réformer profondément les modalités de pilotage et de gestion RH, dans l’objectif de conjuguer l’enjeu de continuité et de soutenabilité de la gestion quotidienne des agents à celui du développement d’une approche plus stratégique de la politique RH au niveau national (poursuite du déploiement de plans de contrôle interne en matière de gestion de la paie et de la carrière, révision de processus de gestion, déconcentration de certains actes de gestion des ressources humaines…).
 
@@ -5517,7 +5375,6 @@ Le ministère poursuit ses efforts et ses investissements, conformément aux ori
 ##### Les implantations d’administration centrale sur le site de Paris sont rationalisées tandis que les travaux de rénovation du site de Varenne et de modernisation du site informatique de Toulouse vont s’achever. Les travaux permettant
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation stratégique PLF 2023 -->
 
 l’installation de plusieurs opérateurs à Maisons-Alfort pour libérer le site de l’Arborial, débutés en 2019 vont se poursuivre. Enfin, des études préalables au commencement des travaux sur le site de Maine ont été lancées début 2022. Les travaux devraient démarrer fin 2023 conformément au schéma pluriannuel de stratégie immobilière (SPSI) du MAA 2019-2023 validé par la direction immobilière de l’État le 30 juillet 2021. Un plan d’action ministériel en matière de sobriété énergétique sera déployé à l’automne 2022. Il associera également l’ensemble des opérateurs du ministère.
 
@@ -5540,7 +5397,6 @@ l’installation de plusieurs opérateurs à Maisons-Alfort pour libérer le sit
 ##### INDICATEUR 2.3 : Efficience de la fonction informatique
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Objectifs et indicateurs de performance Programme n° 215 157 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5592,7 +5448,6 @@ Ce premier indicateur est composite puisqu’il mesure l’utilisation des diff�
 - inscription aux examens de l’enseignement agricole (lycéens et candidats libres).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5627,7 +5482,6 @@ Les visites sanitaires sont obligatoires dans les filières bovine, avicole, por
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Objectifs et indicateurs de performance Programme n° 215 159 -->
 
 Précisions méthodologiques
 
@@ -5660,7 +5514,6 @@ La politique achat et les fonctions immobilière et informatique répondent à u
 - suivre les orientations de la direction de l’immobilier de l’État (DIE), de la direction des achats de l’État (DAE) et de la direction interministérielle du numérique (DINUM).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR transversal *
 
@@ -5717,7 +5570,6 @@ Sur le site de Varenne, d’importants déménagements sont en cours suite à la
 La forte augmentation du ratio entretien lourd / SUB sur les années 2021 et 2022 traduit l’activité relative à la réhabilitation du bâtiment E et au démarrage des travaux du bâtiment C de Varenne. Ce ratio augmente encore en 2023, conséquence du lancement des travaux de réhabilitation du bâtiment libéré par AgroParistech sur le site de Maine. Cet effort se poursuivra jusqu’à la livraison du bâtiment en 2026, avec un pic en 2025 dû aux travaux de restauration des façades du site de Varenne et à la réfection de l’entrée de Barbet de Jouy.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Objectifs et indicateurs de performance Programme n° 215 161 -->
 
 L’augmentation nette en 2021 du taux d’écart budgétaire s’explique par l’évolution des travaux sur le site de Varenne  : mise en œuvre de dispositifs visant à limiter les nuisances sonores, décision de profiter des échafaudages en place dans le cadre des travaux pour ravaler la façade du bâtiment E, et augmentation prévisionnelle de la rénovation du dernier bâtiment (C) compte tenu des prix pratiqués actuellement sur le marché.
 
@@ -5773,7 +5625,6 @@ La cible 2023 a été calculée sur la base des dépenses moyennes sur la durée
 .
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR transversal *
 
@@ -5809,7 +5660,6 @@ La cible 2022 intègre plusieurs projets importants dont l’achèvement conduit
 Les dépenses de fonctionnement et d’investissement de ce projet ne sont pas supportés par le programme 215. La maîtrise d’ouvrage du projet est portée par la direction générale de l’alimentation et FranceAgrimer en tant que maîtrise d’ouvrage déléguée. (Cf. Projet annuel de performance du programme « Sécurité et qualité sanitaires de l’alimentation »).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'agriculture Programme n° 215 163 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5850,7 +5700,6 @@ Les dépenses de fonctionnement et d’investissement de ce projet ne sont pas s
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p164-t226 pages=164 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -5914,10 +5763,8 @@ Les dépenses de fonctionnement et d’investissement de ce projet ne sont pas s
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'agriculture Programme n° 215 165 -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -5954,7 +5801,6 @@ Les dépenses de fonctionnement et d’investissement de ce projet ne sont pas s
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 167 -->
 
 <!-- tableau id=p167-t164 pages=167 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -5995,7 +5841,6 @@ Par ailleurs, la mise en place en mars 2022 de la nouvelle direction générale 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 Les mesures de transfert (-51 ETPT) comprennent :
 
@@ -6030,7 +5875,6 @@ HYPOTHÈSES D’ENTRÉES
 Le nombre de primo recrutements ne peut être déterminé a priori. Il sera ajusté en cours d’exécution en fonction, d’une part, de la réalisation des sorties, et, d’autre part, des volumes des autres types d’entrées (détachements et positions normales d’activité entrants, retours de congés, de disponibilité, etc).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 169 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6076,7 +5920,6 @@ La catégorie « Autres » comprend les agents mis à disposition ainsi que le
 La catégorie « Services à l’étranger » comprend les agents des représentations françaises à l’étranger et dans les organismes internationaux.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p170-t136 pages=170 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -6115,7 +5958,6 @@ Pour le cycle 2022-2023, les objectifs de recrutement ont été réévalués afi
 Les indicateurs de gestion des ressources humaines sont retracés, au niveau ministériel, au sein de la partie « Objectifs et indicateurs de performance » du projet annuel de performance.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 171 -->
 
 <!-- tableau id=p171-t136 pages=171 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6175,7 +6017,6 @@ Il est prévu un versement d’allocations d’aide au retour à l’emploi (ARE
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 Les dépenses de personnel du programme 215 sont fixées pour le PLF 2023 à 442,71 M€ (hors contribution au CAS Pensions) contre 403,41 M€ inscrits en LFI 2022, soit une évolution de +9,7 %.
 
@@ -6214,7 +6055,6 @@ Parmi les mesures de restructuration prévues (15 M€), l’essentiel des cré
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 173 -->
 
 ### Dépenses pluriannuelles
 
@@ -6255,7 +6095,6 @@ EXPADON 2 est un projet qui vise à permettre la demande en ligne des certificat
 Après la mise en production en 2017 du service de délivrance des Agréments SPS (sanitaires et phytosanitaires) et, début 2019, du portail d’accès de la plateforme Expadon 2 et du service d’Information & Communication, le programme Expadon 2 a concentré l’essentiel de ses travaux à partir de 2019 sur le cœur de sa cible  : le service de délivrance des Certificats SPS. Le ministère de l’agriculture et de la souveraineté alimentaire et FranceAgriMer se sont engagés dans la facilitation et la simplification des démarches sanitaires des exportateurs de produits agricoles et agroalimentaires par la dématérialisation des procédures avec le développement de la plateforme numérique Expadon 2. Cela se concrétise par la dématérialisation, depuis 2017, des procédures d’agrément export requis pour l’ensemble des marchés (dont Chine, USA, Russie, Chili, Japon, etc.) et, depuis 2020, par celle des demandes de certificats sanitaires accompagnant chaque marchandise exportée pour un premier périmètre de produits (lait et produits laitiers). En 2021, le déploiement de la téléprocédure Certificats s’est poursuivi dans une proportion plus faible que celle annoncée lors des prévisions 2020. Une mission d’accompagnement de la DINUM a été conduite entre avril et juillet 2021. A la suite des constats de cette mission, l’utilisation d’Expadon 2 pour les certificats concernant les produits laitiers a été maintenue sur la base du volontariat tandis que la mise à disposition des modèles concernant les produits carnés a également subi un coup d’arrêt car le processus de reprise des modèles était trop chronophage. Les objectifs et moyens 2022-2023 ont été redéfinis par la maîtrise d’ouvrage (DGAL/FAM) afin de sécuriser le programme sur une trajectoire ayant une cible à 2 ans en tenant compte des recommandations de la DINUM.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 L’ouverture de la plateforme d’échanges numériques a été réalisée au 15 mai 2022 pour permettre aux gros opérateurs de déverser leurs demandes de certificats en masse, suivie de la bascule obligatoire sur Expadon 2 pour les demandes de certificats dans le domaine des produits laitiers le 1er juin 2022. La bascule pour les produits carnés est prévue à l’automne 2022.
 
@@ -6305,7 +6144,6 @@ Le montant des engagements non couverts au 31 décembre 2022 devrait s’établi
 - le réseau d’information comptable agricole (RICA) (4,2 M€).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 175 -->
 
 ### Justification par action
 
@@ -6351,7 +6189,6 @@ Les crédits hors titre 2 de l’action 1 sont en baisse de 9,54 M€ en AE et 
 Cette diminution est contrebalancée par les mesures nouvelles (renforcement des moyens d’accompagnement dans le cadre de la réforme de la haute fonction publique, fonctionnement en année pleine du comité de règlement des différends commerciaux agricoles) et des mesures de transferts (création d’une police unique en charge de la sécurité sanitaire des aliments par le transfert de compétences du ministère en charge de l’économie vers le ministère en charge de l’agriculture - transfert entrant, création de la nouvelle direction générale des Affaires Maritimes, de la Pêche et de l’Aquaculture (DGAMPA) – transfert sortant).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p176-t204 pages=176 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6396,7 +6233,6 @@ Afin de mettre en place ces contrats collectifs, le ministère s’appuiera sur 
 Suite à la conférence salariale 2022, la participation de l’État employeur aux frais de restauration est revalorisée et étendue. Cette mesure explique la variation par rapport à la LFI 2022 observée sur cette ligne (+0,39  M€ en AE=CP pour les agents de l’administration centrale). Au total, cette mesure est valorisée à hauteur de 0,58 M€ en AE=CP dans le cadre du PLF 2023 (actions 1 et 3).
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 177 -->
 
 ##### Formation continue : AE = 2 701 652 € CP = 2 701 652 €
 
@@ -6451,7 +6287,6 @@ Par ailleurs, compte tenu de la prise en gestion de la DRIAAF par le secrétaria
 S’agissant des fluides, les montants estimés de 2023 devront être réactualisés au regard de la forte hausse des prix de l’énergie constatée dernièrement.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p178-t132 pages=178 -->
 | Adresses | AE | CP |
@@ -6500,7 +6335,6 @@ Au titre des transferts, dans le cadre de la nouvelle direction générale des A
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 179 -->
 
 Cette action regroupe l’ensemble des dispositifs et moyens mobilisés pour collecter et diffuser les informations économiques et structurelles relatives à l’agriculture et aux territoires ruraux, ainsi que les études et analyses conduites en la matière, aussi bien en termes d’évaluation des politiques qu’en vision prospective.
 
@@ -6535,7 +6369,6 @@ L’essentiel des travaux et des résultats obtenus s’inscrit dans le cadre de
 Les enquêtes et analyses sont à la charge financière des États membres, sauf pour les recensements et enquêtes apériodiques sur la structure des exploitations agricoles, ainsi que pour le réseau d’information comptable agricole (RICA), qui bénéficient d’une contribution de la Commission européenne.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 ##### Évaluation et prospective
 
@@ -6568,7 +6401,6 @@ S’agissant des moyens hors personnel, la variation par rapport à la LFI 2022 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 181 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 3 551 664 € CP = 3 551 664 €
 
@@ -6610,7 +6442,6 @@ Au niveau départemental :
 - les directions départementales des territoires (DDT ou DDTM) mettent en œuvre l’ensemble des aides destinées aux exploitants agricoles, assurent le suivi et l’orientation des politiques agricoles départementales, et mettent en œuvre les actions du programme 149 relatives au développement rural et à la politique forestière ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 - les directions départementales de la protection des populations (DDPP) et les directions départementales de l’emploi, du travail, des solidarités et de la protection des populations (DDETSPP) assurent l’ensemble des missions conduites dans le cadre de la politique de sécurité sanitaire des produits agricoles et de l’alimentation. Elles assurent également, de façon partagée avec le ministère en charge de l’écologie, les missions relatives aux installations classées pour la protection de l’environnement (ICPE) dans le domaine agricole.
 
@@ -6649,7 +6480,6 @@ Au niveau national, le secrétariat général du ministère assure le pilotage s
 Au niveau régional, le préfet et, par délégation de celui-ci, le DRAAF répartissent les moyens entre les unités opérationnelles concernées (DRAAF et DDT(M) pour l’essentiel).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 183 -->
 
 Les crédits hors titre 2 de l’action 3 augmentent, à l’instar de l’action 1, du fait de l’extension et de la revalorisation de la participation des employeurs aux frais de restauration (+0,19 M€ en AE=CP pour les agents des services déconcentrés), décidée en conférence salariale de juin 2022. Au total, cette mesure est valorisée à hauteur de 0,58  M€ en AE=CP dans le cadre du PLF 2023 pour le programme 215.
 
@@ -6686,7 +6516,6 @@ Pour 2023, la répartition prévisionnelle de cette sous-action est la suivante�
 Depuis 2012 et dans le cadre des décisions prises lors du conseil de modernisation des politiques publiques du 30 juin 2010, l’ensemble des crédits de formation continue est mutualisé. Cette action couvre donc les moyens budgétaires destinés à financer les besoins de formation continue « métier » des agents en poste dans chaque région, qu’ils soient positionnés en DRAAF, en direction départementale interministérielle ou dans les établissements d’enseignement agricole public.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 Les besoins sont les suivants :
 
@@ -6736,7 +6565,6 @@ Cette action regroupe les moyens communs à l’ensemble des services du minist�
 - défendre l’intérêt de l’État devant les juridictions.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 185 -->
 
 Dans le cadre de cette action, le secrétariat général conduit l’expertise juridique et le traitement du contentieux. Il élabore et coordonne la politique de communication. Il définit les grands axes des politiques informatique et immobilière au niveau ministériel. Il exerce la tutelle de l’institut national de formation des personnels du ministère (INFOMA).
 
@@ -6761,7 +6589,6 @@ L’action comporte les postes suivants :
 En 2023, les crédits hors titre 2 de l’action 4 connaîtront une augmentation importante (+46 % en AE et +22 % en CP par rapport à la LFI 2022). Cette augmentation (+20,90 M€ en AE et +8,62 M€ en CP) trouve, à titre principal, son origine dans la politique immobilière poursuivie par le programme 215, soit +17,15 M€ en AE et +4,96 M€ en CP, en cohérence avec les axes stratégiques portés dans le cadre interministériel : « améliorer la gestion du patrimoine immobilier de l’État » et « être un État exemplaire ». Ces objectifs de performance se traduisent par une optimisation du parc immobilier, une rationalisation du patrimoine et une efficience accrue de la gestion. Par ailleurs, les dépenses informatiques bénéficieront d’un effort de modernisation des outils du ministère et du pilotage des projets, soit +3,42 M€ en AE=CP par rapport à la LFI 2022.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p186-t156 pages=186 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6807,7 +6634,6 @@ Les dépenses se décomposent en deux blocs :
 - les dossiers plus conséquents susceptibles d’affecter le programme. Il est à noter que les contentieux « métier » dont le montant dépasse 250 000 €, tout comme les contentieux de série, sont à la charge du programme concerné par l’affaire.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 187 -->
 
 ##### Réforme de l’État : AE = 479 391 € CP = 479 391 €
 
@@ -6850,7 +6676,6 @@ Ce poste de dépenses concerne le remboursement à la mutualité sociale agricol
 Le programme 215 regroupe les dépenses permettant d’assurer le fonctionnement des systèmes d’information pour l’ensemble des politiques publiques soutenues par le ministère, hors modernisation de certains systèmes d’information totalement ou partiellement portée par les programmes de politiques publiques (143, 149, 206).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 Les besoins recensés pour l’exercice budgétaire 2023 sont de trois natures. D’une part, ils couvrent les dépenses récurrentes nécessaires au bon fonctionnement des systèmes d’information du ministère. D’autre part, ils portent le financement de programmes et de projets essentiellement pluriannuels, validés et démarrés les années précédentes. Enfin, ils couvrent les mesures liées à la mise en œuvre du plan de transformation numérique (PTN) du MASA.
 
@@ -6897,7 +6722,6 @@ En 2023, l’activité portera des dépenses sur les principaux postes suivants�
 Enfin, des actions liées aux réseaux et au transport de données seront conduites (notamment gestion des liens RIE, participation du MASA aux prestations RIE fournies par la DINUM – résilience RIE, liens RIE mutualisés).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 189 -->
 
 ##### Services applicatifs
 
@@ -6942,7 +6766,6 @@ Par ailleurs, la poursuite des actions du plan de transformation numérique (PTN
 - diverses actions et recours à des prestations de support et d’assistance liées aux offres transverses (notamment plateau PASTEL d’assistance bureautique aux agents d’administration centrale, outils de gestion de ticket incident).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 ##### DEPENSES D’INTERVENTION : AE = 590 000 € CP = 590 000 €
 
@@ -6979,7 +6802,6 @@ Enfin, le MASA prévoit pour l’ensemble des sites parisiens et son centre info
 Les montants estimés des travaux seront susceptibles d’être actualisés compte tenu de la hausse des prix des matériaux, constatée dernièrement.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 191 -->
 
 ###### Services déconcentrés d’outre-mer :
 
@@ -7018,7 +6840,6 @@ Ce projet consiste à changer le cadriciel propre au MASA et à le remplace par 
 Il s’accompagnera d’actions concernant la plateforme socle (PAAS), avec notamment l’acquisition et la mise en œuvre de la nouvelle plateforme de « conteneurisation » pour les systèmes d’information du MASA.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7055,7 +6876,6 @@ Dans le cadre de la réforme comptable introduite par la LO n° 2021-1836, une 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 193 -->
 
 <!-- tableau id=p193-t140 pages=193 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7076,7 +6896,6 @@ Dans le cadre de la réforme comptable introduite par la LO n° 2021-1836, une 
 Le plafond d’emplois de l’INFOMA est stable et s’établit à 6 ETPT. Le schéma d’emplois associé est nul.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -7121,7 +6940,6 @@ En 2023, l’activité de l’INFOMA va demeurer soutenue.
 - 30 stagiaires « concours exceptionnels » dans le cadre du transfert de missions exercées par la direction générale de la Concurrence, de la Consommation et de la Répression des fraudes (DGCCRF) à la direction générale de l’Alimentation (DGAL) pour la mise en œuvre d’une police unique en matière de sécurité sanitaire des aliments.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'agriculture Opérateurs Programme n° 215 195 -->
 
 ##### En formation continue, il s’agira de :
 
@@ -7158,7 +6976,6 @@ Le montant des subventions allouées à l’INFOMA a été majoré de 0,2 M€ 
 Dans le cadre de la réforme comptable introduite par la LO n° 2021-1836, une subvention pour charges d’investissement de 0,2 M€ est allouée à l’institut afin de financer des opérations visant notamment à améliorer la performance énergétique des bâtiments et à assurer le renouvellement des équipements informatiques.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7186,7 +7003,6 @@ Le plafond d’emplois de l’INFOMA est stable et s’établit à 6 ETPT. Le s
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7211,7 +7027,6 @@ Le programme 381 « Allègements du coût du travail en agriculture » vise à
 ##### INDICATEUR 1.1 : Impact des exonérations de cotisations et contributions sociales patronales sur l’emploi de la main-d’œuvre saisonnière agricole
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Allègements du coût du travail en agriculture (TODE-AG) Objectifs et indicateurs de performance Programme n° 381 199 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7250,7 +7065,6 @@ Construction de l’indicateur : l’indicateur rapporte le nombre d’heures s
 Source des données : Caisse centrale de la Mutualité sociale agricole (CCMSA).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7261,7 +7075,6 @@ Le maintien du nombre d’heures salariées exonérées à ce niveau, n’incite
 Le taux de 31 % correspond à la moyenne constatée de ce ratio sur les années 2015 à 2021 (à l’exclusion de l’année 2017, indisponible pour des raisons techniques).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 201 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7290,7 +7103,6 @@ Le taux de 31 % correspond à la moyenne constatée de ce ratio sur les années
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p202-t226 pages=202 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -7316,7 +7128,6 @@ Le taux de 31 % correspond à la moyenne constatée de ce ratio sur les années
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Allègements du coût du travail en agriculture (TODE-AG) Justification au premier euro Programme n° 381 203 -->
 
 ## Justification au premier euro
 
@@ -7350,7 +7161,6 @@ Ce programme est doté grâce à la mise en œuvre de mesures de périmètre. En
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -7377,7 +7187,6 @@ Ce programme est doté grâce à la mise en œuvre de mesures de périmètre. En
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 Allègements du coût du travail en agriculture (TODE-AG) Justification au premier euro Programme n° 381 205 -->
 
 ### Justification par action
 

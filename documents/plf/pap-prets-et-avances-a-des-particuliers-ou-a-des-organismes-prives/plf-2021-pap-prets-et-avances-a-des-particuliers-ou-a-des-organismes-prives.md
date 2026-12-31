@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -141,7 +140,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -196,7 +194,6 @@ Ce compte est composé de quatre sections :
 La première section ne comporte plus, depuis 2014, que les « avances aux agents de l'Etat pour l'amélioration de l'habitat » (ligne de recettes n° 02 et action n° 02 du programme n° 861) et les « avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (ligne de recettes n° 04 et action n° 04 du programme n° 861).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 9 -->
 
 La deuxième section correspond :
 
@@ -211,7 +208,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 La quatrième section comporte une unique action : « Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 » (programme n° 877) qui retrace en dépenses et en recettes les versements et les remboursements des avances remboursables et des prêts bonifiés destinés à soutenir la liquidité des petites et moyennes entreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -242,7 +238,6 @@ La quatrième section comporte une unique action : « Avances remboursables et 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -266,7 +261,6 @@ La quatrième section comporte une unique action : « Avances remboursables et 
 La prévision de 500 M€ de recettes sur la ligne 09 correspond au remboursement de la seconde échéance d'un prêt de 1 Md€ octroyé à OSEO en 2010 depuis le programme 864.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -296,7 +290,6 @@ La prévision de 500 M€ de recettes sur la ligne 09 correspond au remboursemen
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -320,7 +313,6 @@ La prévision de 500 M€ de recettes sur la ligne 09 correspond au remboursemen
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -352,7 +344,6 @@ La prévision de 500 M€ de recettes sur la ligne 09 correspond au remboursemen
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -365,7 +356,6 @@ Responsable du programme n° 861 : Prêts et avances pour le logement des agent
 Afin de faciliter la prise de fonctions des agents de l’État servant à l’étranger, un dispositif d’avances a été créé par l’article 65 de la loi de finances initiale pour 1979, facilitant les démarches relatives à la location d’un logement à proximité du poste d’affectation, Le programme « Prêts et avances pour le logement des agents de l’État » porte les crédits permettant le financement de ces avances.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -390,7 +380,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -413,7 +402,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 19 -->
 
 <!-- tableau id=p019-t226 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -426,7 +414,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -442,7 +429,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 21 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -480,7 +466,6 @@ Totaux 50 000 0 0 0
 Les dépenses du programme 861 sont des avances ; elles sont effectuées en AE et CP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -524,7 +509,6 @@ Chaque avance porte intérêt au taux de 1 % et est remboursable par mensualité
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -557,7 +541,6 @@ Il s’agit avec ces prêts participatifs d’améliorer la structure de bilan d
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -592,7 +575,6 @@ S’agissant des modalités de construction de l’indicateur relatif à la pér
 Il convient enfin de noter qu’en 2020, deux types de prêts FDES ont été accordés dans la cadre de l’action n°  1 : (i) des prêts correspondant à la doctrine « classique » d’utilisation du FDES, pour lesquels l’application des deux indicateurs ci-dessus est toujours pertinente ; (ii) des prêts correspondant à une doctrine temporaire liée à la crise covid-19, cette doctrine ne visant pas la maximisation de l’effet de levier sur les capitaux privés mais cherchant en priorité à apporter les liquidités adéquates à des entreprises coupées du marché du crédit en raison de la prudence des banques dans un contexte de crise mondiale. L'indicateur d'effet de levier s'en trouve ainsi dégradé.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.1 – Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
@@ -636,7 +618,6 @@ Pour l'année 2020, l'objectif est, pour chaque prêt participatif du FDES octro
 Les premiers prêts participatifs du FDES sont attendus pour septembre 2020.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 27 -->
 
 ### INDICATEUR 1.2 – Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
@@ -678,7 +659,6 @@ En 2020, la réalisation est de 0 %, dans la mesure où un seul prêt de 0,13 M�
 Pour 2021, la prévision est de 92 %. Sur les 23 prêts accordés par les CODEFI (dont 22 au titre du dispositif ad hoc du Calaisis), seuls 2 ont connu à ce jour un événement de crédit. Les deux prêts accordés par le CIRI aux coopératives actionnaires de Presstalis ont eux aussi été affectés par un cas de défaut suite à l’entrée en redressement judiciaire de Presstalis. Rapporté au nombre d’entreprises bénéficiaires, l’indicateur affiche donc un bon score, mais cela masque le fait que l’essentiel des montants accordés (90 M€) l’ont été au bénéfice d’une seule entreprise (Presstalis) qui a fait défaut.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### Sous-indicateur 2 :
 
@@ -687,7 +667,6 @@ Le taux de pérennité à 3 ans des entreprises aidées ne pourra être calculé
 L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des dossiers viables au moment de l’octroi des prêts, et la prise en compte des conséquences économiques de la crise covid-19 et des risques de défaillance pour une fraction des entreprises soutenues.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -714,7 +693,6 @@ L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -737,7 +715,6 @@ L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 31 -->
 
 <!-- tableau id=p031-t226 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -750,7 +727,6 @@ L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -767,7 +743,6 @@ L’objectif fixé à 80 % traduit à la fois la volonté de sélectionner des 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 33 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -805,7 +780,6 @@ Totaux 75 000 000 0 0 0
 Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960 portant organisation du compte spécial «  Prêts pour le développement économique et social ». Ils peuvent se composer de plusieurs tranches dont le paiement peut être prévu sur plusieurs années. Ce paiement peut être conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -841,7 +815,6 @@ Le prêt du FDES est rémunéré à un taux égal ou supérieur à celui du marc
 Initialement fixée à 75 M€ pour 2020, la dotation budgétaire du FDES a été portée à 1 Md€ par la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020 dans l’optique d’adapter la taille de cet outil à la situation économique inédite qui a résulté de la crise covid-19. Cette augmentation de la dotation budgétaire s’est accompagnée d’une refonte temporaire de la doctrine d’utilisation suite à l’adoption par la Commission européenne d’un Encadrement temporaire des mesures d’aide d’État visant à soutenir l’économie dans le contexte de l'épidémie de covid-19.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 35 -->
 
 Cet encadrement temporaire autorise les États membres, jusqu’au 31 décembre 2020, à accorder aux entreprises touchées par la crise des prêts à taux bonifiés dans la limite de 25 % de leur chiffre d’affaires 2019. Cette mesure vise à contenir le risque de credit crunch inhérent aux périodes de graves et brutales crises économiques, et permet ainsi d’offrir un accès au crédit à des entreprises structurellement viables mais rencontrant des difficultés ponctuelles de trésorerie.
 
@@ -875,7 +848,6 @@ Cette action vise à financer les prêts participatifs au sens de l’article L.
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -888,7 +860,6 @@ Responsable du programme n° 868 : Prêts et avances pour le développement du 
 Ce programme a pour objectif de fournir les crédits nécessaires à l’amorçage d’un outil de financement souverain des échanges commerciaux avec l’Iran, alors que les canaux de paiements et les financements privés à destination de cet État sont de plus en plus incertains.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 868 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -913,7 +884,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -934,7 +904,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 868 41 -->
 
 <!-- tableau id=p041-t226 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -945,7 +914,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -961,7 +929,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Prêts et avances pour le développement du commerce avec l'Iran JUSTIFICATION AU PREMIER EURO Programme n° 868 43 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1005,7 +972,6 @@ sur AE nouvelles en 2021 / AE 2021
 % % % %
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1033,7 +999,6 @@ Aucun crédit n'est ouvert pour 2021 au titre de cette action.
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1064,7 +1029,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 Le présent programme a pour objet de porter le financement en prêt du plan Nano 2022 dans le cadre du Programme d'investissements d'avenir (PIA) 3. A ce titre, le plan Nano 2022 est encadré par la convention du 31 décembre 2019 (portant avenant n° 2) à la Convention du 29 décembre 2017 entre l’État et la Caisse des dépôts et consignations relative au programme d’investissements d’avenir (action « Accélération du développement des écosystèmes d’innovation performants » - volet « Technologies numériques »).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Prêts octroyés dans le cadre des programmes des investissements d'avenir PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 876 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1089,7 +1053,6 @@ Le présent programme a pour objet de porter le financement en prêt du plan Nan
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1112,7 +1075,6 @@ Le présent programme a pour objet de porter le financement en prêt du plan Nan
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 Prêts octroyés dans le cadre des programmes des investissements d'avenir PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 876 49 -->
 
 <!-- tableau id=p049-t226 pages=49 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1125,7 +1087,6 @@ Le présent programme a pour objet de porter le financement en prêt du plan Nan
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1141,7 +1102,6 @@ Le présent programme a pour objet de porter le financement en prêt du plan Nan
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Prêts octroyés dans le cadre des programmes des investissements d'avenir JUSTIFICATION AU PREMIER EURO Programme n° 876 51 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1185,7 +1145,6 @@ sur AE nouvelles en 2021 / AE 2021
 % % % %
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1223,7 +1182,6 @@ Ce prêt d'un montant de 200 M€ ouvert en loi de finances pour 2020 a pour but
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1252,7 +1210,6 @@ Le besoin de financement, de 2,2 Md€, est couvert :
 - d’autre part par un emprunt pour un montant de 1,8 Md€, objet du présent programme
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION STRATÉGIQUE l'aéroport Paris-Charles de Gaulle Programme n° 869 55 -->
 
 En période d’exploitation, le service de la dette sera assuré grâce aux recettes du concessionnaire qui comprennent :
 
@@ -1263,7 +1220,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 - les produits de la taxe aéroportuaire instaurée par l’article 117 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificatives pour 2016 modifiée par la loi n°2019-1479 du 28 décembre 2019. Cette taxe s’applique aux passagers de l’aéroport Paris-Charles de Gaulle hors correspondance, dans la limite de 1,40 €/passager. Sa mise en place est prévue pour 2026.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1288,7 +1244,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'aéroport Paris-Charles de Gaulle Programme n° 869 57 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1311,7 +1266,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p058-t226 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1324,7 +1278,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1340,7 +1293,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1371,7 +1323,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1399,7 +1350,6 @@ L’article 24 de la loi organique n° 2001-692 du 1er août 2001 relative aux l
 À terme, les recettes du concessionnaire (notamment perception de la taxe aéroportuaire et des péages liés à l’utilisation de l’infrastructure) permettront les remboursements du prêt. Les remboursements s’inscriront en recettes du compte de concours financier, selon un échéancier qui a été défini lors de la signature de la convention de prêt. Le remboursement de ce prêt assurera la neutralité financière de ce projet pour l’État. Par ailleurs, le paiement des intérêts constituera quant à lui une recette non fiscale du budget général.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p062-t150 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1422,7 +1372,6 @@ L’article 24 de la loi organique n° 2001-692 du 1er août 2001 relative aux l
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1455,7 +1404,6 @@ Le programme a été doté de crédits uniquement sur 2020, il n’est pas propo
 ### ***
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la PRÉSENTATION STRATÉGIQUE crise de la covid-19 Programme n° 877 65 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1478,7 +1426,6 @@ Le programme a été doté de crédits uniquement sur 2020, il n’est pas propo
 ### INDICATEUR 2.3 Nombre d’emplois soutenus
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1517,7 +1464,6 @@ Le dispositif d’avances remboursables et de prêts à taux bonifié concerne d
 Compte tenu de l’aide apportée à ces entreprises en 2020, il est attendu un taux de défaillance en 2020 plus faible que celui associé à cette population d’entreprises (30%). La prévision est donc de 5%. De même, le taux de défaillance en année 2021 est estimé à 15%, grâce à l’aide apportée. En effet, grâce au différé de remboursement du capital (1 à 3 ans), le taux de défaillance des entreprises bénéficiaires pour les premières années sera en deçà de la moyenne de cette catégorie d’entreprises.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la OBJECTIFS ET INDICATEURS DE PERFORMANCE crise de la covid-19 Programme n° 877 67 -->
 
 ### INDICATEUR 1.2 – Effet de levier sur l’apport d’autres financements
 
@@ -1568,7 +1514,6 @@ Mode de calcul  : Montant annuel des sommes dues et échues impayées / Total du
 Compte tenu de l’aide apportée à ces entreprises en 2020, et des profils d’amortissement des prêts et avances, il est attendu un taux de recouvrement proche de 100% en 2020. Pour les années suivantes, celui-ci devrait diminuer avec l’augmentation probable des défaillances des entreprises concernées.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.4 – Part des entreprises industrielles de 50 à 250 salariés dans le volume d’avances distribué
 
@@ -1629,7 +1574,6 @@ En cas de prolongation du dispositif, le montant moyen des avances ou prêts par
 Au 31 août 2020, la moyenne constatée est de 15 140 € par emplois.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la OBJECTIFS ET INDICATEURS DE PERFORMANCE crise de la covid-19 Programme n° 877 69 -->
 
 ### INDICATEUR 2.2 – Nombre d’entreprises soutenues
 
@@ -1680,7 +1624,6 @@ Il était estimé à la création du dispositif au début de la crise sanitaire 
 En vue d'une prolongation du dispositif en 2021, le volume initialement projeté d’emplois soutenus devrait être atteint voire dépassé. Ainsi la prévision d’emplois soutenus pour 2021 est de 20000.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1705,7 +1648,6 @@ En vue d'une prolongation du dispositif en 2021, le volume initialement projeté
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES crise de la covid-19 Programme n° 877 71 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1726,7 +1668,6 @@ En vue d'une prolongation du dispositif en 2021, le volume initialement projeté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p072-t226 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1737,7 +1678,6 @@ En vue d'une prolongation du dispositif en 2021, le volume initialement projeté
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la JUSTIFICATION AU PREMIER EURO crise de la covid-19 Programme n° 877 73 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1767,7 +1707,6 @@ Aucune évolution n'est à noter en 2021.
 La maquette du programme 877 ne fait l'objet d'aucune modification en 2021.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1803,7 +1742,6 @@ La maquette du programme 877 ne fait l'objet d'aucune modification en 2021.
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la JUSTIFICATION AU PREMIER EURO crise de la covid-19 Programme n° 877 75 -->
 
 ### JUSTIFICATION PAR ACTION
 

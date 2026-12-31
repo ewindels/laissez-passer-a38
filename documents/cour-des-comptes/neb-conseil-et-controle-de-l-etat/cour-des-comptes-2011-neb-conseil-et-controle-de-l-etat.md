@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 3 -->
 
 # Mission
 
@@ -50,7 +48,6 @@ errata: []
 ## Programme 164 – Cour des comptes et autres juridictions financières
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 5 -->
 
 # Sommaire
 
@@ -81,7 +78,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - B - LA GESTION DES EMPLOIS — p. 31
@@ -106,7 +102,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 7 -->
 
 # Synthèse
 
@@ -125,14 +120,12 @@ Pour le programme 165, l’exercice a été marqué avant tout par l’opératio
 Pour le programme 126, l’exercice 2011, qui a été marqué par des réformes structurelles d’importance visant à diminuer les dépenses de fonctionnement et à améliorer l’équilibre de financement de la caisse de retraite des membres, a vu la pratique consistant à dépenser en toute fin d’exercice les crédits de titre 3 non consommés (sous forme d’avances versées au mandataire immobilier) perdurer, ce qui n’est pas conforme à l’article 15 de la LOLF. Dans l’ensemble, cet exercice révèle un problème général de sincérité de la programmation budgétaire, avec un surdimensionnement du titre 3 et du titre 2 (hors caisse de retraite) et des sous-dotations du titre 5 et des dépenses de titre 2 destinées au financement de la caisse de retraite. ___________ PRINCIPALES RECOMMANDATIONS  __________
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le CESE devrait mettre fin à la pratique d’affectation en fin d’exercice de la partie non consommée des crédits de titre 3 à des avances au mandataire immobilier du CESE et permettant de contourner la règle du plafond de 3 % posée à l’article 15 de la LOLF.
 
 Le CESE devrait procéder à une programmation budgétaire conforme aux besoins réels, (baisse des dépenses de titre 3, croissance des dépenses du titre 5). Par ailleurs, faire un meilleur usage de la fongibilité prévue par la LOLF à l’intérieur du hors titre 2.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 9 -->
 
 # Partie 1 Programme 164- Cour des comptes et
 
@@ -153,7 +146,6 @@ La loi n°2011-1862 du 13 décembre 2011 relative à la répartition des content
 Lors de l’exercice 2011, 220 M€ ont été ouverts en AE et 213 M€ en CP au titre du programme 164, soit respectivement 96 % et 99 % des crédits figurant en LFI. A l’issue de l’exercice budgétaire, 207 M€ d’AE et 200 M€ de CP ont été consommés, ce qui correspond à 94 % des crédits ouverts aussi bien pour les AE que pour les CP. Ce niveau d’exécution correspond à une progression des dépenses (en CP) de +2,5 % par rapport à l’exécution 2010, ce qui est entièrement attribuable aux dépenses de titre 2 puisque celles-ci ont augmenté (en CP) de 6,2 % entre les deux exercices alors que les dépenses du hors titre 2 ont diminué entre temps de 1,4 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’incidence budgétaire des mouvements réglementaires qui ont marqué le programme 164 est de l’ordre de –9,55 M€ en AE et -1,40 M€ en CP. Ces mouvements traduisent avant tout les reports de crédit de 2010 sur 2011, à hauteur de 7,4 M€ d’AE et de 8,5 M€ de CP et des annulations de crédits en LFR à hauteur de 15,5 M€ d’AE et 8,5 M€ en CP (dont 6,5M€ de crédits du titre 2 aussi bien en AE qu’en CP).
 
@@ -166,7 +158,6 @@ S’agissant de la comparaison entre les exécutions 2010 et 2011, près de 50 %
 [^1]: 1 Le décret n°2001-823 relatif à la rémunération de certains services rendus par la Cour des comptes dispose que les services rendus par la Cour au titre du commissariat aux comptes d’organisations internationales et des missions d’expertise, de conseil auprès d’ISC ou d’Etats étrangers peuvent donner lieu à rémunération. Le décret n°2001-824 dispose que les produits de ces recettes sont assimilés à des fonds de concours, ce qui les exonère de la règle des 3 %, en application de la dérogation prévue à l’article 15-III de la LOLF. 2 Dans le cas ou un contrat de bail ne contient pas de clause unilatérale de résiliation, l’ensemble des loyers sur la durée du contrat de bail doivent être provisionnés. Il est apparu en 2011 qu’une seule CRC était dans ce cas (Rhône-Alpes), d’où la restitution de 9 M€ d’AE en LFR. Dans le PAP 2012 l’enveloppe dédiée a été revue en conséquence.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 11 -->
 
 ### B - LA PROGRAMMATION DES CREDITS
 
@@ -212,7 +203,6 @@ MISSION CONSEIL ET CONTROLE DE L’ETAT 13
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 15 -->
 
 L’impact de la réforme, relancée pendant l’été 2011 ne pouvait être budgété au moment de l’élaboration du triennal 2011-2013 (à l’été 2010) ni au moment de la conception de la LFI 2012. Aussi, les dépenses notamment de titre 5 susceptibles de découler de la mise en œuvre de la réforme n’ont pas été prises en compte par les documents budgétaires. S’agissant plus particulièrement des hypothèses relatives aux dépenses du titre 2, le programme 164 n’étant pas soumis à la règle du non remplacement d’un départ sur deux sur son plafond d’emplois, il est prévu de remplacer l’intégralité des départs. Le tableau ci-dessous retrace, en ETP, pour les années 2010 à 2012 ces départs :
 
@@ -241,7 +231,6 @@ annulation de 6,5 M€ auxquels viennent s’ajouter 2,6 M€ de crédits destin
 Les sous-consommations constatées (14 M€ d’AE ouvertes non consommées et 13 M€ de CP, soit un ratio exécution/crédits disponibles de 94 % en AE comme en CP) affectent très majoritairement le hors titre 2 et s’expliquent essentiellement par des retards conséquents dans 3 Ce décrochage entre 2011 et 2012 s’explique par un effet de périmètre (les promotions sont incluses dans les départs en 2010  et 2011 et non en 2012 où 24 promotions sont prévues.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 l’exécution de plusieurs dossiers informatiques complexes (étude relative au schéma directeur, optimisation du réseau de données pour lequel la phase pilote a été allongée notamment), par les délais nécessaires en début de gestion pour s’approprier l’outil CHORUS (nombreux dossiers accumulés en ‘’file d’attente’’) et par le raccourcissement de la période de fin de gestion (d’une semaine), dans un contexte institutionnel difficile pour les CRC.
 
@@ -260,7 +249,6 @@ Le plafond d’emploi est stable depuis 2008 à 1 840 ETPT. L’écart entre le 
 Ce niveau d’écart, en particulier depuis 2011, s’explique par le nombre de vacances qui affectent les CRC et spécifiquement, pour 2011, le ralentissement des recrutements sur le dernier quadrimestre 2011 (conséquence d’une situation d’attente créée par la réforme des juridictions financières). La Cour conserve également un volant pour absorber les retours de magistrats en détachement ou en disponibilité (148 magistrats de la Cour des comptes et 82 magistrats des chambres régionales des comptes exercent leurs fonctions hors des juridictions au 31 décembre 2011). Ces retours sont, par construction, peu prévisibles. La résorption progressive des vacances d’emplois, le recrutement d’experts, ainsi que de fonctionnaires en détachement dans les chambres régionales des comptes et de rapporteurs à la Cour des comptes n’ont pas permis de faire varier significativement la consommation des emplois. En 2011, comme en 2010, la moindre consommation du plafond se concentre sur les catégories A+ et C.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 17 -->
 
 <!-- tableau id=p017-t215 pages=17 -->
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution |
@@ -277,7 +265,6 @@ Le programme 164 n’étant pas soumis à la règle du « 1 sur 2 », il n’y a
 Il n’y a pas eu en 2011 d’événement significatif en matière de gestion des emplois. En 2011, six transformations nettes en catégorie A (promotions incluses) et six transformations nettes en catégorie B (promotions incluses) liées à la technicité accrue des tâches administratives ont été opérées. Le montant des mesures catégorielles arrêtées pour 2011 a été de 0,26 M€. Il s’est agi de l’incidence financière de l’adhésion à la nouvelle grille interministérielle des agents de catégorie B. Il convient de souligner que la date de mise en œuvre de la prime de rendement et de résultat pour les agents de catégorie A des juridictions financières a été repoussée en 2012,  ce qui s’est traduit par un glissement de l’impact de la mesure. Le GVT de l’ensemble des personnels des juridictions financières a été de 3,7 % pour l’année 2011.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### C - GESTION BUDGETAIRE ET DEMARCHE DE
 
@@ -290,7 +277,6 @@ Le PLF 2011 a été élaboré à périmètre constant comme indiqué. Par rappor
 [^4]: 4 Cet indicateur d’efficacité socio-économique est calculé grâce à l’application RECOR. Au numérateur figurent les recommandations ayant fait l’objet d’une réforme totale ou partielle et au dénominateur toutes les recommandations publiées (y compris les référés) de n-4 à n-1 et ayant pu faire l’objet d’un suivi. Son application est suivie par chaque chambre. 5 Cet indicateur d’efficacité socio-économique est calculé avec l’aide d’un prestataire qui suit les trois types de retombées des rapports: presse écrite, presse audiovisuelle, presse en ligne. Il s’agit pour l’instant du nombre total annuel de retombées presse.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 19 -->
 
 S’agissant des résultats, ils restent en deçà des objectifs pour les indicateurs 1.1 pour la Cour des comptes et pour l’indicateur d’efficience 4.1 (en raison notamment d’une sous-consommation du plafond d’emploi sur les fonctions autres que de support). Les « nouveaux indicateurs » 2.2 et 2.3 sont trop récents pour permettre une évaluation mais l’écart entre l’objectif (2 500 pour 2011 et pour 2013) de l’indicateur 2.3 et le résultat attendu pour 2011 (1870) indiquent qu’un ajustement sera probablement nécessaire. L’importance des dépenses de titre 2 et du titre 5, limite l’impact de l’intégration des résultats des indicateurs dans la construction budgétaire.
 
@@ -307,7 +293,6 @@ S’agissant des résultats, ils restent en deçà des objectifs pour les indica
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ## III - ANALYSES SPECIFIQUES DE QUATRE
 
@@ -322,7 +307,6 @@ L’écart cumulé en CP entre les crédits inscrits au triennal 2009-2013 et le
 S’agissant de la sous-consommation sur le hors titre 2, elle résulte principalement en AE des reports dont 11 M€ sur le titre 3 (reports des fonds de concours) et 11 M€ également sur le titre 5 (bascules des AE du titre 5 affectées mais non engagées). Pour les CP hors titre 2, l’écart résulte quant à lui principalement des reports dont 17 M€ sur le titre 3 (reports des fonds de concours) et  3 M€ au titre de la règle des 3  %. Les écarts constatés entre l'exécution 2011 et les prévisions pour 2011 contenues dans le triennal 2011-2013, dus notamment aux sous-consommations observées en 2011 sur le hors titre 2 et qui s’expliquent par des difficultés conjoncturelles (mise en place de Chorus notamment) ne paraissent pas devoir remettre en cause la soutenabilité du triennal 2011-2013.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 21 -->
 
 ### B - LA GESTION DES CREDITS DU TITRE 6 : LES
 
@@ -361,7 +345,6 @@ Le programme 164 n’est pas doté de crédits d’intervention. Les consommatio
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t173 pages=22 -->
 | Mission CE - Programme 164 | Autorisations d'engagement (AE) | Autorisations d'engagement (AE) | Autorisations d'engagement (AE) |  | Autorisations d'engagement (AE) |  |
@@ -390,7 +373,6 @@ Le programme 164 n’est pas doté de crédits d’intervention. Les consommatio
 Pour le programme 165, l’exercice 2011 a été marqué avant tout par la préparation du déménagement des services administratifs du Conseil d’Etat depuis le site du Louvre des Antiquaires vers le site du 98-102 rue Richelieu, effectif en février 2012, et par la signature d’un contrat de bail pour une durée ferme de neuf ans. Par ailleurs, les juridictions administratives ont dû continuer à tirer les conséquences en termes de recrutements de la création des tribunaux administratifs (TA) de Toulon en 2008, de Montreuil en 2009 et du rattachement de la Cour nationale du droit d’asile (CNDA) au programme à compter du 1er janvier
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 23 -->
 
 \2009. L’amélioration des délais de jugement au sein de la CNDA (15 mois en moyenne en 2009, l’objectif étant de ramener cette durée à 6 mois en 2013 alors même que les entrées en contentieux sont passées de 21 600 en 2008 à 31 500 en 2011 en raison de la situation internationale) et la volonté de ne pas voir les indicateurs se détériorer pour les TA ont contraint les gestionnaires du programme à envisager en 2011 comme en 2010 une augmentation de leur plafond d’emplois.
 
@@ -407,7 +389,6 @@ Lors de l’exercice 2011, 428 M€ ont été ouverts en AE et 349 M€ en CP au
 Les principales ouvertures de crédit, dont le volume est particulièrement élevé en AE ont concerné essentiellement les crédits ouverts en AE en LFR pour un montant de 74 M€ (12 M€ en CP) pour couvrir le bail des nouveaux locaux de la rue de Richelieu sur une durée de 9 ans ainsi que les travaux d’aménagement de ce site non prévus au moment de la PBI (parking et archives). Les CP ouverts dans le cadre de l’opération de déménagement visaient essentiellement à financer des travaux informatiques (salle informatique, commutateur informatique), ainsi que le loyer des surfaces inoccupées dans l’immeuble Richelieu pour les derniers mois de 20116. Par ailleurs, 7,5 M€ d’AE ont fait l’objet d’un report de 2010 sur 2011. Il s’agit des AE affectées et non engagées 6 L’immeuble loué par le Conseil d’Etat n’est occupé qu’en partie par ses services administratifs, les locaux inoccupés devant être sous-loués dans le courant de l’année 2012, ce qui permettra d’autofinancer une partie du loyer versé. La partie du loyer correspondant à ces locaux représente une dépense supplémentaire et qui n’était pas prévue au moment de la programmation budgétaire 2011 à la charge du programme 165.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 sur le titre 5 (ensemble des opérations immobilières dans le réseau des juridictions administratives) qui font l’objet d’un report automatique. Il convient enfin de signaler un transfert de 0,42 M€ en AE et en CP depuis le ministère de l’intérieur vers le programme 165 dans le cadre du plan d’action en faveur de la Cour nationale du droit d’asile.
 
@@ -424,7 +405,6 @@ Les déterminants ayant permis d’élaborer le budget sont directement liés au
 [^7]: 7 Correspondant à 30 rapporteurs de catégorie A autofinancés en gestion 2011, le ministère de l’intérieur prenant en charge (transfert de crédits) les frais induits par l’accroissement de l’activité de la CNDA (frais de justice et d’interprétariat).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 25 -->
 
 Le programme 165-Conseil d’État et autres juridictions administratives n’est pas concerné par la règle de non remplacement d’un fonctionnaire sur deux partant à la retraite. Les mesures catégorielles ont été budgétées en année pleine et n’ont donc aucune incidence sur les années qui suivent leur mise en œuvre. En 2011, une enveloppe de 1,2 M€ a été obtenue, dont 0,6 M€ de mesures statutaires et 0,6 M€ de mesures indemnitaires. Le GVT positif pour le programme est estimé à 2,8  % en 2011.
 
@@ -463,7 +443,6 @@ MISSION CONSEIL ET CONTROLE DE L’ETAT 27
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 29 -->
 
 L’examen des mouvements de crédits sur le programme 165 en 2011 révèle avant tout la décision, imposée au Conseil d’Etat par France domaine à la fin de l’année 2010 et qui n’avait donc pas pu faire l’objet d’une traduction budgétaire en LFI 2012 de déménager ses locaux administratifs vers le site de Richelieu. 73, 61 M€ en AE et 12 M€ en CP au total ont dû être ouverts dans deux lois de finances rectificatives pour être attribués au programme, afin de financer le nouveau bail, d’une durée ferme de neuf ans et pour couvrir les frais liés au déménagement. La LFR du 21 juillet 2011, d’un montant de 70,23 M€, uniquement en AE, a permis d’engager les AE destinées à couvrir la tranche ferme de cet engagement juridique ainsi que les travaux d’aménagement permettant de prendre possession des locaux en début d’année 2012. La LFR du 31 décembre 2011, d’un montant de 12 M€ en CP et 3,38 M€ en AE, a eu pour finalité le paiement des premières échéances du bail, ainsi que des premiers travaux réceptionnés. Par ailleurs, cette LFR a également permis de budgéter des dépenses relatives aux coûts annexes au déménagement, notamment la remise en l’état du bâtiment du Louvre. L’adoption tardive de cette LFR n’a pas permis de consommer les crédits alloués avant la fin de l’exercice 2011. Le caractère imprévu de cette décision explique que l’ensemble de l’opération de déménagement n’ait pas été prise en compte lors de la PBI 2011 mais également que des coûts supplémentaires non prévus soient apparus en cours de gestion (remise en état des locaux précédents, dépenses correspondant au loyer des locaux inoccupés rue de Richelieu, coûts supplémentaires liés au retard du déménagement prévu à l’origine en octobre 2011 et réalisé en février 2012).
 
@@ -474,7 +453,6 @@ Les sous-consommations concernent presque exclusivement les crédits du hors tit
 S’agissant des dépenses de titre 2, leur progression (+35 %) sur la période 2007-2011 doit être mise en corrélation avec celle du plafond d’emplois. Hors ajustement technique intervenu en 2011, ce dernier a augmenté de 517 ETPT. Cette hausse des ETPT correspond d’une part aux créations d’emplois, essentiellement de magistrats, d’agents de greffe, d’assistants de justice et de rapporteurs, et d’autre part à l’absorption des effectifs de la Cour nationale du droit d’asile, rattachée au Conseil d’État en 2009. Les principaux bénéficiaires des créations d’emplois ont été les juridictions les plus chargées, les tribunaux créés durant la période (tribunal administratif de Toulon en 2008 et tribunal administratif de Montreuil en 2009) et la CNDA, à partir de 2010.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Par ailleurs, l’ensemble de la dépense hors titre 2 évolue de 37 % sur la période 2007 – 2011. Cette forte progression s’explique par la création des deux nouveaux TA (et l’extension consécutive du périmètre des loyers budgétaires) et le rattachement de la CNDA. La répartition entre dépenses de titre 3 et dépenses d’investissement connaît de fortes variations, d’une année sur l’autre, en fonction de la destination (immeubles en location ou appartenant à l‘Etat) des opérations immobilières.
 
@@ -491,7 +469,6 @@ S’agissant des mises en réserve de crédits, par sa lettre adressée au vice-
 Le Conseil d’État a par ailleurs utilisé la globalisation des crédits et la fongibilité entre les titres 3 et 5. En revanche, il n’a pas eu recours à la fongibilité asymétrique en cours de gestion 2011, contrairement à ce qu’il avait fait lors de l’exercice 2010.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 31 -->
 
 ### B - LA GESTION DES EMPLOIS
 
@@ -504,7 +481,6 @@ En cours de gestion 2011, 30 emplois (15 ETPT) ont été transférés depuis le 
 [^9]: 9 250 ETPT, soit 60 ETPT suite à l’adoption de la loi d’orientation et de programmation pour la justice (LOPJ) afin de réduire les délais de jugement des juridictions administratives et 190 ETPT accordés, essentiellement, pour améliorer la situation d’engorgement à laquelle étaient confrontés les tribunaux administratifs d’Île-de-France et la CNDA et éviter tout risque de dégradation des délais de jugement sous-tendu par la forte augmentation du contentieux. Par ailleurs, un nouveau tribunal administratif, le tribunal administratif de Montreuil ayant pour ressort la Seine-Saint-Denis a ouvert ses portes en septembre 2009.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### I - programme 165 -Evolution et exécution du plafond
 
@@ -527,7 +503,6 @@ En cours de gestion 2011, 30 emplois (15 ETPT) ont été transférés depuis le 
 Dans l’ensemble les couples d’objectifs et d’indicateurs présentés dans les documents budgétaires pour mesurer la performance du programme sont satisfaisants. Les objectifs associés à l’indicateur-clé 1.1. relatif au délai moyen de jugement dans chacun des niveau de juridiction (selon un calcul du délai moyen de traitement des affaires sorties dans l’année n), complété par l’indicateur 1.2 qui se concentre sur les affaires les plus susceptibles de donner lieu à des délais de traitement long car non enserrées dans des délais contraignants par la loi (affaires dites « ordinaires ») sont à la fois dynamiques et réalistes. S’agissant par exemple des TA, la cible fixée en fin de triennal en 2012 est de 10 mois 15 jours contre une réalisation 2009 de 11 mois 25 jours, ce qui laisse une marge d’amélioration réelle mais étroite (la réalisation 2011 est de 10 mois 27 jours contre 11 mois dans le PAP 2011, ce qui démontre le réalisme de l’objectif fixé pour l’indicateur). S’agissant du Conseil d’Etat, la contrainte est moindre puisque les objectifs sont stables à 10 mois entre 2011 et 2013, ce qui est nettement inférieur à la performance observée (8 mois et 12 jours en 2011). Parmi les autres indicateurs proposés par le programme, deux peuvent apparaître comme particulièrement révélateurs : le taux d’annulation des décisions juridictionnelles, dont les objectifs sont particulièrement ambitieux, s’agissant surtout des annulations par le CE des jugements des CAA (20 % en 2011 pour un objectif de moins de 16 % en 2011), et l’indicateur de productivité mesurant le nombre d’affaires réglées par membre de chaque niveau de juridiction. S’agissant de ce dernier indicateur, les objectifs sont également dynamiques mais réalistes (cible de 87 en 2013 pour un résultat de 79 en 2011 pour le CE, cible de 275 en 2013 contre un résultat de 258 en 2011 pour les TA qui fait suite il est vrai à une dégradation depuis 200910).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 33 -->
 
 Les objectifs et indicateurs retenus dans le PAP pour le programme sont déclinés en objectifs et indicateurs opérationnels au niveau de chaque juridiction administrative à l’issue d’un dialogue de gestion entre le Conseil d’État et les chefs de juridiction. La simplicité des objectifs du programme et la possibilité de les contrôler au niveau de chaque juridiction, grâce aux systèmes d’information utilisés par le Conseil d’État, ont facilité cette déclinaison.
 
@@ -536,7 +511,6 @@ Des améliorations ont été apportées aux indicateurs de performance, à l’o
 Pour ce qui concerne la CNDA, cette juridiction n’a pu atteindre en 2011 l’objectif de réduire le délai prévisible moyen de jugement des 10 Dans un contexte de complexification du droit des étrangers notamment.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 affaires en stock fixé à 6 mois lors de l’élaboration du PAP 2009, à un moment où le Conseil d’Etat n’assurait pas encore la gestion de la Cour et où le contentieux de l’asile n’était pas marqué par la forte hausse constatée depuis la fin de l’année 2009. Toutefois, suite notamment aux recrutements d’ETPT supplémentaires et à un plan de formation, le délai de jugement s’est amélioré de manière très significative, permettant de dépasser les objectifs assignés dans le PAP 2011. Alors qu’il s’élevait à 15 mois et 9 jours en 2009, il a été ramené à 14 mois et 28 jours en 2010 puis à 9 mois et 5 jours en 2011, et devrait s’élever à 6 mois avant la fin de l’année 2012.
 
@@ -558,7 +532,6 @@ affaires en stock fixé à 6 mois lors de l’élaboration du PAP 2009, à un mo
 Dans l’ensemble, les objectifs et les indicateurs de performance présentent une contrainte de gestion incontournable qui est prise en compte lors de la programmation budgétaire. Par exemple la difficulté prévisible pour la CNDA d’atteindre son objectif de réduction de ses délais de jugement, mesurée dès la fin de l’année 2009, a conduit le Conseil d’État à actualiser en 2011 ses prévisions d’évolution de l’activité de cette juridiction qui a bénéficié de créations d’emplois en 2010 et d’un plan d’action exceptionnel en 2011.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 35 -->
 
 ## III - ANALYSES SPECIFIQUES DE QUATRE
 
@@ -592,7 +565,6 @@ L’exécution 2011 traduit l’impossibilité de prévoir l’impact budgétair
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 2011-2013
 
@@ -614,7 +586,6 @@ L’exécution 2011 traduit l’impossibilité de prévoir l’impact budgétair
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 37 -->
 
 ### B - LA GESTION DES CREDITS DU TITRE 6 : LES
 
@@ -631,7 +602,6 @@ Il n’y a pas de crédits de titre 6 dans le cadre du programme 165.
 Pour le Conseil économique, social et environnemental (CESE), l’exercice 2011 s’est caractérisé par la mise en place d’importantes réformes structurelles qui ne pouvaient plus être retardées et dont la première est la refonte du régime de retraite des anciens membres du Conseil. Le nombre d’ayants droits à la Caisse de retraite du CESE est passé de 57 en 1957 à 400 en 1980 puis 867 en 2011, pour toujours 233 conseillers. Jusqu’en 1999, une subvention d’équilibre de l’Etat permettait à la Caisse de faire face à cet accroissement du nombre d’ayants droits. Depuis lors, le CESE s’est trouvé contraint d’autofinancer son régime de retraite par le biais d’une caisse de réserve dont les versements (non retracés par le budget de l’Etat) complétaient chaque année le financement par les cotisations salariales et patronales et par la subvention d’équilibre versée par le CESE. La situation de la Caisse de réserve étant devenue préoccupante (avec un stock de 12 M€ en fin d’exercice 2011), la réforme du régime de retraite mise en œuvre en juillet 2011 prévoit un alignement du taux de cotisation, des avantages familiaux, du taux de rendement sur les règles de la fonction publique ainsi qu’un alignement de l’âge de liquidation de la pension de l’ancien membre sur celui de la liquidation de la pension principale. Par ailleurs, une contribution sur les pensions de 1 % est créée et il est envisagé de financer la caisse de retraite par des recettes de valorisation du Palais d’Iéna (location de salles pour divers types d’événements) à hauteur de 0,5 M€ jusqu’en 2018, puis d’1 M€ par an entre 2019 et 2021 et d’1,5 M€ au-delà. Même si les prévisions actuelles laissent prévoir un besoin de financement de près d’1 M€ au-delà de 2018, ce train de mesures permet de redonner des perspectives viables au régime de retraite du CESE. L’autre événement marquant de l’exercice 2011 est l’augmentation des recettes de valorisation du Palais d’Iéna (0,45 M€) et la signature d’un premier contrat (sur trois ans) avec l’entreprise Prada pour la location du palais pour des défilés de mode.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -648,7 +618,6 @@ L’égalité parfaite entre les crédits dépensés et les crédits ouverts s�
 Pourtant, le CESE pourrait, ainsi que le prévoit la LOLF recourir en cours de gestion à la fongibilité entre le titre 3 et le titre 5 ainsi qu’au sein du titre 2. En effet, cette pratique et l’égalité stricte entre l’exécution et les crédits ouverts par laquelle elle se traduit, révèle surtout :
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 39 -->
 
 -Un surdimensionnement du budget du titre 3 et une sous-budgétisation du titre 5 à l’heure où le CESE a diminué très notablement ses frais de voyage mais multiplie ses opérations immobilières, ce qui est en cohérence avec son intention de valoriser le monument historique exceptionnel que représente le Palais d’Iéna.
 
@@ -695,7 +664,6 @@ MISSION CONSEIL ET CONTROLE DE L’ETAT 41
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 42 -->
 
 De fait, le financement de la Caisse de retraite est resté le problème majeur de la gestion 2011 comme lors des exercices précédents. La Caisse a dépensé 11,3 M€ (pensions versées), ce qui a été financé de la manière suivante : 1,45 M€ de cotisations salariales versées par les membres, 2,9 M€ de cotisations salariales patronales, 3,4 M€ de subvention d’équilibre budgétée, 0,4 M€ prélevés sur le fonds de concours recevant les recettes correspondant à la valorisation du Palais d’Iéna11, 2,3 M€ de prélèvement sur la caisse de réserve et 0,8 M€ prélevés sur le reste du titre 2 (dont 0,4 M€ en fin de gestion). Le seul financement par les ressources prévues au budget était donc insuffisant puisqu’il restait à financer près de 3,5 M€.
 
@@ -708,7 +676,6 @@ Aucun changement de périmètre n’est intervenu en 2011 au sein du périmètre
 En réalité, comme il a été relevé plus haut, la PBI 2011 du CESE se caractérise par plusieurs défauts de prévision. Les crédits du titre 3 sont manifestement surdimensionnés. En exécution, les dépenses du titre 3 ont chuté de 21,4 % entre 2010 et 2011, ce qui est bien plus considérable que 11 Un courrier du ministre en charge du Budget adressé le 10 mai 2011 au président du CESE propose une procédure de virement de ces recettes aux services du CBCM du Premier ministre et d’ouverture par arrêté de crédits de même montant sur le programme 126. Le courrier prévoit que les questeurs pourraient « alors librement disposer de ces crédits, y compris pour financer les dépenses de personnel qui seraient engagées au titre de la location des espaces du palais d’Iéna ». La base juridique de la création du fonds de concours est le décret n° 2009-151 du 10 février 2009 relatif à la rémunération de certains services rendus par l'Etat consistant en une valorisation de son patrimoine immatériel les 3 % « promis » et programmés. A l’inverse, les dépenses nécessaires pour payer les retraites des membres ont été manifestement sous-évaluées puisque sur 11,3 M€ dépensés par la Caisse en 2011, seuls 7,8 M€ étaient budgétés.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 43 -->
 
 Le seul mouvement réglementaire de crédit concerne le fonds de concours qui correspond aux recettes de valorisation du Palais d’Iéna. Il faut remarquer que sur 1,2 M€ de recettes perçues pendant l’année 2011 au titre de la valorisation du Palais d’Iéna, seuls 0,5 M€ ont été comptabilisés (et affectés à la Caisse de retraite), ce qui s’explique par le caractère tardif dans l’année de ces recettes (toute fin d’année).
 
@@ -729,7 +696,6 @@ Comme il a été relevé plus haut, en fin de gestion, un abondement total d'1,8
 La fongibilité asymétrique est utilisée par le CESE essentiellement pour abonder le titre 5. Ainsi, des non consommations de crédits de titre 2 liées au retard dans la nomination de personnalités associées ont permis des affectations vers le titre 5 pour 0,4 M€ (0,4 M€ ayant été versés à la Caisse de retraite).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### B - LA GESTION DES EMPLOIS
 
@@ -746,7 +712,6 @@ Depuis 2007, le plafond d'emploi est constant à 162 ETPT. Le plafond d'emploi r
 Par ailleurs, le CESE n’est pas concerné par la règle du « 1 sur 2 », même si seulement 10 % des départs à la retraite ont été remplacés. En conséquence, la règle est plus que respectée. Par ailleurs, depuis 2009, un repyramidage catégoriel a eu lieu. Le plafond budgétaire de la catégorie B est passé de 18 à 23 ETPT, celui de la catégorie A de 35 à 37 et celui de la catégorie C de 92 à 85.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 45 -->
 
 ### C - GESTION BUDGETAIRE ET DEMARCHE DE
 
@@ -755,7 +720,6 @@ Par ailleurs, le CESE n’est pas concerné par la règle du « 1 sur 2 », mêm
 Le CESE ne compte pas moins de 11 indicateurs de suivi de la performance mais dont très peu sont à proprement parler de véritables indicateurs de résultat. Les quatre premiers indicateurs sont de purs indicateurs d’activité (nombre d’avis, d’études et de communications, nombre de colloques, nombre de participants aux colloques, nombre d’audition des membres du CESE devant le Parlement, de parlementaires auditionnés, nombre de saisines par initiative citoyenne, etc) et les résultats qui sont présentés en valeur absolue sont aussi peu significatifs que les objectifs proposés. Quelle peut être la signification en termes de performance du passage du nombre d’avis sur saisine gouvernementale de 2 en 2010 à 8 en 2011 (prévision actualisée du PAP 2012), la cible à l’horizon 2013 étant également à 8 ? De même le passage de 10 auditions de parlementaires en 2009 à 14 en 2011 paraît trop peu significatif pour indiquer une meilleure visibilité du CESE dans le débat public. Le cinquième indicateur relatif à la diffusion des avis du CESE, est plus élaboré, notamment en ce qui concerne le nombre de retombées de presse ou le nombre de visites sur le site internet. Pour ces deux sous-indicateurs, les objectifs fixés en 2013 sont particulièrement ambitieux (270 000 visites et 7 000 retombées presse contre 180 000 et 5 000 réalisations en 2011). Le sixième indicateur (suites données aux travaux du CESE par les décideurs publics) mis en place dans le PAP 2012 et qui comptabilise le nombre de dispositifs législatifs ou réglementaires reprenant des propositions formulées dans les rapports du CESE (avec une réalisation de 4 en 2011 et un objectif de 6 en 2012) n’est pas non plus significatif d’une performance parce qu’il est notamment trop sujet aux biais. Les derniers indicateurs s’inscrivent davantage dans une démarche de performance, qu’il s’agisse d’indicateurs de productivité ou de qualité du service (délai d’émission des avis, assiduité aux réunions). Pour ce dernier indicateur, le résultat obtenu en 2011 est supérieur à la prévision pour le taux de présence en section (70 % contre 61 %) mais inférieur pour le taux de présence en plénière (81 % contre 84 %) et les objectifs sont particulièrement peu dynamiques. Ce faible dynamisme caractérise également l’indicateur de productivité relatif aux dépenses de fonctionnement « stricto sensu » par membre. Il faut enfin remarquer que le CESE s’est lancé dans le PAP 2012 dans le calcul d’un indicateur de
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 « bilan carbone des déplacements des membres du CESE », entreprise ambitieuse rendue notamment possible par les données fournies contractuellement par Carlson Wagon-lits. Néanmoins, la démarche de performance n’est pas assez avancée pour pouvoir être articulée avec la démarche budgétaire.
 
@@ -776,7 +740,6 @@ Les modifications principales entre les prévisions et l’exécution à l’éc
 Aucun crédit de titre 6 n’a été ouvert dans le cadre du programme 126 au cours de l’exercice 2006.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 47 -->
 
 <!-- tableau id=p047-t191 pages=47 -->
 - **Titre** : II  -  2009-2011
@@ -817,7 +780,6 @@ Aucun crédit de titre 6 n’a été ouvert dans le cadre du programme 126 au co
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 

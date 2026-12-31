@@ -97,7 +97,6 @@ La direction du budget considère que les processus de budgétisation et d’ex�
 [^1]: 1 GIC : Groupe interministériel de contrôle. 2 ANSSI : Agence nationale de sécurité des systèmes informatiques. 3 SGPE : Secrétariat général à la planification écologique. 4 DINUM : Direction interministérielle du numérique.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 D’importantes sous exécutions sont constatées, notamment sur le programme 129, tant en titre 2 (258,9 M€ consommés sur 286,3 M€ disponibles, soit un taux de consommation de 90,4 % et un écart de 27,4 M€) qu’en hors titre 2 (481,39 M€ consommés en AE et 512,7 M€ consommés en CP sur 568,31 M€ disponibles en AE et 621,62 M€ en CP, soit un écart de 82,06 M€ en AE et de 104,06 M€ en CP. Toutefois, la majeure partie de ces écarts provient de l’absence de consommation des crédits rattachés par voie de fonds de concours de la Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA), à hauteur de 62,2 M€ en AE et 88,27 M€ en CP, dont le mécanisme de gestion prévoit une consommation l’année suivante, après report intégral des crédits.
 
@@ -192,7 +191,6 @@ En termes budgétaires, les deux programmes sont très différents : le programm
 [^6]: 6 Il s’agit du Défenseur des droits (DDD), autorité administrative dont l’indépendance est garantie par la Constitution, de la Commission nationale de l’informatique et des libertés (CNIL), du Contrôleur général des lieux de privation de liberté (CGLPL), de la Commission d’accès aux documents administratifs (CADA), de la Commission nationale de contrôle des techniques de renseignement (CNCTR), de la Commission du secret de la défense nationale (CSDN) et de la Haute autorité pour la transparence de la vie publique (HATVP).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En 2023, le périmètre du programme 129 - Coordination du travail gouvernemental a été modifié avec la création par le décret n° 2022-1493 du 30 novembre 2022 d’un délégué interministériel à la jeunesse, rattaché à la Première ministre, fonction exercée auparavant par le directeur de la jeunesse, de l’éducation populaire et de la vie associative (DJEPVA). Ses principales missions visent à assurer la préparation des délibérations et le suivi des décisions du comité interministériel de la jeunesse et à coordonner la mise en œuvre des actions menées par les différents ministères en faveur des jeunes.
 
@@ -246,7 +244,6 @@ En 2023, les programmes de la mission DAG n’ont pas connu d’évolution dans 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t138 pages=14 -->
 - **Titre** : Tableau n° 3 :  de la LFI 2022 à la LFI 2023 par catégorie de dépenses (CP en M€)
@@ -286,7 +283,6 @@ En LFI 2023, les crédits de titre 2 s’élèvent à 281,1 M€ (dont 244 M€ 
 Cette hausse des crédits de personnels s’explique principalement, hors CAS Pensions, par :
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 - l’impact du schéma d’emplois de l’année 2023, à hauteur de +14,2 M€, dont +9,9 M€ d’impact en 2023 des entrées et sorties intervenues en 2022, et +4,3 M€ correspondant aux créations d'emplois 2023 ;
 
@@ -313,7 +309,6 @@ En LFI 2023, 134 postes ont été créés se décomposant majoritairement comme 
 [^7]: 7 En règle générale, l’effet de noria sur la masse salariale du programme 129, est négatif, puisqu’avec le système des échelons et des marches indiciaires, la rémunération des agents quittant a fonction publique est, du fait de leur expertise et ancienneté, plus élevée que celle versée aux nouvelles recrues. Toutefois, cet effet a tendance à s’inverser pour certains types de corps d’emplois, notamment dans la filière numérique (DINUM, SGDSN). Les agents recrutés sur des profils ciblés ont une rémunération plus élevée que les agents sortants. En neutralisant cet effet, le « GVT négatif » du programme 129 serait positif. 8 Création, auprès de la Première ministre, du secrétariat d’Etat chargé de l’économie sociale et solidaire et de la vie associative et du secrétariat d’Etat à la mer, et renforcement des équipes de soutien pour le ministre chargé du renouveau démocratique, porte-parole du gouvernement. 9 Le Groupement interministériel de contrôle (GIC) est un service à compétence nationale chargé de centraliser les demandes d'autorisation pour la mise en œuvre de techniques de renseignement émises par les services. Il les présente au Premier ministre après les avoir soumises à l'avis de la Commission nationale de contrôle des techniques de renseignement, autorité indépendante chargée de vérifier que celles-ci sont employées dans le respect de la légalité.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - +5 ETP pour la direction des services administratifs et financiers (DSAF) en vue du renforcement de la sécurité des systèmes d’informations et des emplois dévolus à l’encadrement supérieur de l’État ;
 
@@ -344,7 +339,6 @@ Les principales variations concernent :
 - Enfin, les services du Premier ministre ont obtenu, dans le cadre de leurs fonctions support, une dotation complémentaire de 22,3 M€ en AE et 9,9 M€ en CP en vue de financer des opérations de restructurations immobilières lourdes (5 M€ en AE et 2 M€ en CP en 2023), de faire face à la hausse des coûts de déplacements (2 M€ en AE et en CP) et de procéder au réengagement de différents marchés support arrivés à leur terme, notamment pour les fluides et faire face à l’inflation (15,3 M€ en AE et 5,9 M€ en CP).
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 #### C - La programmation des crédits du programme 308
 
@@ -381,7 +375,6 @@ pour faire face à la hausse de son activité liée aux récentes évolutions l�
 - 2 postes pour la mission de protection des lanceurs d’alertes et pour accompagner la montée en charge de la plateforme de lutte contre les discriminations du Défenseur des droits (DDD) ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - 2 postes en faveur du Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE), afin de doter de moyens le Comité national pilote d’éthique du numérique (CPEN) ;
 
@@ -418,7 +411,6 @@ Les crédits ouverts du programme 308 se sont élevés à 67,9 M€ en AE et 68,
 Le 29 mars 2023, la CBCM a émis un avis favorable sur la programmation initiale des crédits du programme 129 - Coordination du travail gouvernemental, assorti de réserves sur le titre 2, dont elle considérait que la programmation ne lui permettait pas pleinement d’en apprécier la soutenabilité, compte tenu des prévisions d’exécution du schéma d’emplois, du plafond d’emplois et de la masse salariale, qui présentaient un risque de saturation, voire de dépassement des plafonds autorisés. Sur le HT2, les réserves tiennent aux besoins de financement sur les BOP SGDSN et DINUM notamment, dont les arbitrages favorables n’ont pas été intégrés dans la programmation. La direction des services administratifs et financiers (DSAF) a indiqué à la Cour que, dans le DPG du programme 129, la programmation initiale des dépenses HT2 faisait apparaître des besoins de financement, notamment du SGDSN et de la DINUM, dont une partie devait être financée en mobilisant les crédits reportés de 2022 vers 2023. A la date à laquelle les services ont transmis leurs éléments de programmation au responsable de programme, aucun arrêté de report n’avait été publié. La ressource notifiée aux RBOP ne pouvait donc être que celle du DRICE (hors mouvements certains des reports de crédits budgétaires et de fonds de concours).
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 Par ailleurs, le SGDSN et la DINUM avaient programmé des dépenses qui devaient être couvertes par des transferts entrants. Comme pour ce qui est des reports, ces transferts n’étant pas jugés comme étant des ressources certaines à la date du DPG, ils n’avaient pas pu être pris en compte dans les ressources, générant de manière artificielle un besoin.
 
@@ -427,7 +419,6 @@ Enfin, en ce qui concerne le SGDSN, un arbitrage rendu après une concertation i
 Sur le programme 308, l’avis de la CBM du 29 mars 2023 sur la programmation est également favorable, avec des réserves sur la programmation du titre 2, considérée comme maximaliste par rapport aux années précédentes, et sans aucune marge de manœuvre identifiées. La CBCM considère ainsi que le RPROG ne peut pas exécuter la totalité des crédits votés en LFI, car il subsiste toujours des reliquats de crédits non consommés en fin d’année. La référence à la notion de maximalisme signifie que la programmation prévoyait une consommation intégrale du plafond d’emplois et des crédits disponibles. L’exécution montre que cette programmation était raisonnable mais optimiste : sur les 694 ETPT autorisés, 678 ont été consommés (soit 97,7%) ; pour ce qui est des crédits de titre 2, 57,23 M€ sur 59,36 M€ disponibles ont été consommés l’an dernier, soit un taux de consommation de 96,4%.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -452,7 +443,6 @@ Les crédits ont été modifiés en cours d’exercice par les mouvements suivan
 2,44 M€ pour le fonds de concours n° 1-2-00562 au bénéfice du SGPI ; 0,11 M€ pour le fonds de concours n° 1-1-00501 au bénéfice du SGMER et 0,01 M€ d’attributions de produits au bénéfice du CGSP ;
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 - les transferts de crédits dont 1,59 M€ de transferts entrants (1,15 M€ de crédits en provenance du programme 352 - Innovation et transformation numérique au bénéfice de la DINUM pour le financement de la brigade d’intervention du numérique ; 0,23 M€ de crédits depuis le programme 218 - Conduite et pilotage des politiques économiques et financières pour l’intendance de l’hôtel Rothelin-Charolais ; 0,19 M€ de crédits depuis le programme 176 - Police nationale afin de contribuer aux moyens nécessaires à la mise en place du service à compétence nationale chargé de la lutte contre les manipulations de l’information (VIGINUM) ; 0,09 M€ de crédits en provenance du programme 152 - Gendarmerie nationale au titre du transfert d’un agent au profit de l’OSIIC ; 0,06 M€ de crédits depuis le programme 147 - Politique de la ville, pour compenser le coût d’une mise à disposition dans le cadre du dispositif des délégués du préfet à la politique de la ville ; 0,03 M€ depuis le programme 217 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables au titre du transfert d’un emploi du ministère de la transition écologique et de la cohésion des territoires (MTECT) vers le SGAE ; 0,03 M€, depuis le programme 215 - Conduite et pilotage des politiques de l'agriculture , à destination du SGAE au titre du transfert d'un poste d'adjoint au secteur de l'environnement, énergie, climat) et un transfert sortant de - 0,24 M€ à destination du programme 218 - Conduite et pilotage des politiques économiques et financières suite à la dissolution du Secrétariat d’État à l’économie sociale et solidaire et la vie associative.
 
@@ -473,7 +463,6 @@ Les crédits hors titre 2 ouverts en LFI 2023 s’élèvent à 532,98 M€ en AE
 - les décrets de transferts entrants pour 15,64 M€ en AE et 15,46 M€ en CP, correspondant à 8,96 M€ en AE et 8,79 M€ en CP dans le cadre des prestations informatiques de la DINUM ; 6 M€ en AE et CP sur le BOP Soutien pour le financement des fonds spéciaux ; 0,68 M€ en AE et CP sur le BOP SGDSN pour un projet immobilier ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - un décret pour dépenses accidentelles et imprévisibles pour le financement des fonds spéciaux (20 M€ en AE et CP) ;
 
@@ -510,7 +499,6 @@ Les crédits de titre 2 votés en loi de finances initiale 2023 pour le programm
 De fait, les crédits de titre 2 disponibles pour 2023 correspondaient à la dotation votée en LFI (59,4 M€, dont 4,7 M€ de CAS Pensions).
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 L’écart entre la consommation (57,2 M€ dont 4,1 M€ de CAS Pensions) et les crédits disponibles au 31 décembre 2023 s’élève à 2,1 M€ (dont 0,6 M€ de CAS Pensions). Le taux de consommation des crédits s’établit à 96,4 %.
 
@@ -565,7 +553,6 @@ Ainsi, le montant des crédits HT2 disponibles pour 2023 était de 65,6 M€ en 
 Source : Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 À compter de la loi de finances initiale pour 2020, l’ancien programme 333 - Moyens mutualisés des administrations déconcentrées, rattaché jusqu’en 2019 à la mission Direction de l’action du Gouvernement, est supprimé. Les emplois et les crédits qu’il portait sont désormais regroupés avec ceux de l’ancien programme 307 - Administration territoriale (qui portait les emplois et les crédits des préfectures et sous-préfectures) au sein d’un nouveau programme 354 - Administration territoriale de l’État, rattaché à la mission Administration générale et territoriale de l’État.
 
@@ -608,7 +595,6 @@ LFI (AE) Exécution (AE)
 Source : Cour des comptes
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ###### Graphique n° 5 : LFI et exécution 2019-2023 (CP, périmètre courant, en Md€)
 
@@ -686,7 +672,6 @@ De 2020 à 2023, le montant des dépenses d’intervention et celui des dépense
 Au-delà des évolutions de périmètre, comme le financement de la présidence française de l’Union Européenne, à hauteur de 100 M€, supporté par le programme 359 en 2022, supprimé en 2023, cette évolution marque surtout la montée en puissance des moyens de l’Etat en matière de cyber sécurité, d’expertise numérique et de lutte contre les manipulations de l’information, à travers l’ANSSI, la DINUM et VIGINUM. Elle reflète aussi l’augmentation des moyens du secrétariat général pour l’investissement (SGPI) et du Groupement interministériel de contrôle (GIC), la création de la délégation interministérielle de l'encadrement supérieur de l'État (DIESE), l'évolution de l'activité de la CNIL, liée à la poursuite de la mise en œuvre du règlement général sur la protection des données personnelles (RGPD) et la fusion du CSA et de la HADOPI au 1er janvier 2022, pour créer l’ARCOM (Autorité de régulation de la communication audiovisuelle et numérique).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### B - Emplois et dépenses de personnel
 
@@ -743,7 +728,6 @@ L’exécution du plafond d’emplois révèle l’augmentation des effectifs de
 [^2]: 2 9 900
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 <!-- tableau id=p027-t138 pages=27 -->
 - **Titre** : Tableau n° 4 :  évolution du plafond d’emplois
@@ -779,7 +763,6 @@ Durant l’exercice 2023, le solde des transferts opérés en gestion a eu pour 
 - +5 ETPT depuis le programme 218 Conduite et pilotage des politiques économiques et financières pour l’intendance de l’hôtel Rothelin-Charolais ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - +2,5 ETPT depuis le programme 176 - Police nationale, afin de contribuer aux moyens nécessaires à la mise en place du service à compétence nationale chargé de la lutte contre les manipulations de l’information (VIGINUM) :
 
@@ -808,7 +791,6 @@ Le plafond d’emplois autorisé du programme 308 pour 2023 était de 694 ETPT (
 - + 1 ETPT (par amendement) au titre du renforcement de la commission nationale de contrôle des techniques de renseignement.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 La consommation du plafond d’emplois constatée en 2023 est de 678 ETPT, pour un plafond de 694 ETPT (après transferts), soit une sous-consommation de 16 ETPT. Le taux de consommation d’ETPT du programme est élevé (98 %), notamment pour deux des principales autorités administratives indépendantes : le Défendeur des droits (DDD) et la Haute autorité pour la transparence de la vie publique (HATVP).
 
@@ -852,7 +834,6 @@ ETP pour permettre la montée en charge de VIGINUM ;
 - + 4 ETP pour le SGAE dans le cadre de la création d’un bureau d’appui à la mobilisation de fonds européens ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - + 5 ETP pour renforcer le Haut conseil pour le climat, voté par voie d’amendement.
 
@@ -891,7 +872,6 @@ Ce schéma d’emplois a été augmenté de 3 ETP en lettre plafond 2023 :
 Le schéma d’emplois arbitré pour 2022 était donc finalement de +35 ETP pour le programme 308. Le schéma d’emplois réalisé (hors transfert) s’élève à 32,3 ETP, soit une sous-exécution de 2,7 ETP, qui s’explique principalement par des départs imprévus en fin d’année.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### 3 - La gestion des crédits du titre 2
 
@@ -926,7 +906,6 @@ Les sous-consommations constatées du SGAE (-1,3 M€ dont 0,3 M€ hors CAS Pen
 La dotation accordée en LFI 2023 s’élevait à 59,36 M€, dont 54,67 M€ de crédits hors CAS et 4,69 M€ de crédits CAS. L’écart entre la LFI 2023 et l’exécution est de 2,13 M€, dont
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 1,53 M€ de crédits hors CAS et 0,6 M€ de crédits CAS. Il s’explique notamment par des départs imprévus en cours d’année et des retards dans les recrutements en postes pérennes.
 
@@ -971,7 +950,6 @@ Les mesures catégorielles sont :
 Au-delà de ces mesures catégorielles, l’année 2023 a été marquée par l’augmentation générale de 1,5 % du point d'indice au 1er juillet 2023 (1,2 M€), le versement d’une prime de pouvoir d'achat pouvant aller jusqu'à 800 € bruts versée fin 2023 à l’ensemble des agents dont la rémunération est inférieure à 3 250 € bruts (0,7 M€) et le remboursement du forfait de transport collectif des agents passé à 75 % au 1er septembre 2023, contre 50 % auparavant (0,1 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Le montant exécuté des mesures catégorielles nouvelles en 2023 est de 0,31 M€ pour le programme 308 - Protection des droits et libertés, contre 0,30 M€ en LFI 2023.
 
@@ -999,7 +977,6 @@ Le titre 3 est en augmentation depuis 2021 pour l’ensemble de la mission. Il r
 Mais la situation est très différente entre les programmes 129 et 308. Le titre 3 représente 53,6 % des CP du programme 129, mais seulement 14,4 % des CP du programme 308.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t138 pages=34 -->
 - **Titre** : Tableau n° 9 :  exécution des dépenses de fonctionnement
@@ -1041,7 +1018,6 @@ Action 1 (+1,03 M€ en AE et -0,59 M€ en CP)
 - une sous-consommation du BOP CIVEN (-0,47 M€ en AE et -0,46 M€ en CP), en raison de moindres indemnisations cette année, induisant donc moins de frais de dossiers, supportés en titre 3.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Action 2 (+31,53 M€ en AE et +31,63 M€ en CP)
 
@@ -1076,7 +1052,6 @@ La surconsommation par rapport à la LFI est principalement due au transfert en 
 L’analyse des écarts entre l’exécution des crédits de titre 3 et les crédits ouverts en LFI fait apparaître une légère sous-exécution (-0,6 M€ en AE et -0,76 M€ en CP), liée à la mise en place de la réserve de précaution (-2,03 M€ en AE et -2,05 M€ en CP), qui n’a été dégelée en fin de gestion qu’à hauteur de 0,12 M€ en AE et une sur-exécution sur le budget de la HATVP. Celle-ci s’explique par la réimputation de dépenses budgétisées en investissement (titre 5), alors qu’il s’agissait de dépenses de titre 3.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### D - Les dépenses d’investissement
 
@@ -1110,7 +1085,6 @@ En isolant les transferts du SGDSN, le solde des écarts provient notamment :
 - pour l’action 16, par la prévision en LFI de dépenses de titre 5 pour la mise en place de la plateforme internet de nouvelle génération ; les commandes pour la PFAI-NG ont finalement été engagées en titre 3 (principalement, prestations d’entrée du socle et des services de base).
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 Les dépenses d’investissement représentent 0,04 % en AE et 0,12 % en CP des dépenses du programme 308 et concernent des dépenses informatiques de la CNIL.
 
@@ -1142,7 +1116,6 @@ Les dépenses d’intervention du programme 129 (titre 6) se sont ainsi élevés
 Sur le programme 308, les dépenses d’intervention entre l’exécution 2020 et 2023 ont augmenté de 11,05 M€ en AE et en CP. Cette augmentation s’explique notamment par la fusion au 1er janvier 2022 du CSA et de la HADOPI pour créer l’ARCOM, dotée en titre 6, les crédits précédemment inscrits au ministère de la culture pour la HADOPI étant dorénavant portés par le programme 308 (+11,08 M€ entre 2020 et 2023).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’exécution 2023 dépasse légèrement le montant des crédits disponibles mais reste en-deçà de la dotation votée en LFI. Le redéploiement de marges et le dégel de 0,12 M€ en AE ont été nécessaires pour permettre à l’ARCOM de faire face aux conséquences du rendez-vous salarial.
 
@@ -1185,7 +1158,6 @@ Le programme 129 en représente la plus grande part, avec 14 M€, le programme 
 Le volume des restes à payer du programme 129 diminue de 7,8 % entre 2022 et 2023 (soit une baisse de 31,7 M€). Cette évolution s’explique principalement par les éléments suivants :
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 - Les restes à payer de l’action 02 Coordination de la sécurité et de la défense diminuent de
 
@@ -1210,7 +1182,6 @@ Sur le programme 308, le montant des restes à payer au 31 décembre 2023 est de
 - S’agissant de la HATVP, l’évolution (+24,5 %) relève d’importants engagements relatifs à la refonte de son système d’information.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### C - Les AENE
 
@@ -1254,7 +1225,6 @@ A la date de l’enquête de la Cour des comptes, les indicateurs pour l’anné
 Dans le rapport annuel de performances (RAP) de 2022, les indicateurs les plus représentatifs de la mission sont ceux portés par le secrétariat général du Gouvernement (SGG) relatif au taux d’application des lois, celui du secrétariat général des affaires européennes (SGAE) portant sur le taux de déficit de transposition des directives européennes, et celui porté par le secrétariat général de la défense et de la sécurité nationale (SGDSN) mesurant le niveau de sécurité des systèmes d’information de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Afin de permettre une meilleure lisibilité des dispositifs de performance du secrétariat général du Gouvernement et du secrétariat général des affaires européennes, un objectif commun a été créé. Il s’agit de « favoriser l’adoption, dans les meilleurs délais, des décrets d’application des lois et des mesures de transposition des directives européennes ». Cet objectif se décline en deux indicateurs relatifs, d’une part, au taux d’application des lois, et, d’autre part, au taux de déficit de transposition des directives européennes. Le premier de ces indicateurs se décline en sous-indicateurs relatifs au taux d’application des lois de plus de six mois promulguées depuis le début de la législature, ainsi qu’au délai d’application.
 
@@ -1299,7 +1269,6 @@ S’agissant du niveau de sécurité des systèmes d’information de l’Etat, 
 Le premier rend compte de la maturité globale en sécurité des systèmes d’information de l’État, à travers une note de 0 à 5. Pour 2022, le résultat s’établit à 3,1/5, au-dessus de la cible fixée à 3,0 mais en baisse par rapport à 2021 (3,3), alors qu’il avait connu une augmentation en 2020 (2,9) et 2019 (2,8).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le second sous-indicateur, permet d’apprécier le niveau d’avancement des grands projets interministériels en matière de sécurité des systèmes d’information. Ce niveau s’élève à 95 % en 2022, au-dessus de la cible fixée à 94 % et en hausse d’un point par rapport à 2021.
 
@@ -1338,7 +1307,6 @@ L’annexe de la LPFP 2020-2024 pose le principe d'une limitation dans le temps 
 Seuls trois opérateurs relèvent de la mission DAG, tous relevant du programme 129 en 2022 : la Grande chancellerie de la Légion d’honneur (GCLH), l’Institut des hautes études de défense nationale (IHEDN) et l’Observatoire français des drogues et des toxicomanies (OFDT). Le périmètre 2022 est inchangé par rapport à celui de 2021.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Tous les opérateurs de la mission DAG respectent les trois critères relatifs à leur qualification : activité de service public, financement majoritaire par l’État et contrôle par l’État.
 
@@ -1404,7 +1372,6 @@ En 2023, l’OFDT a perçu des recettes complémentaires (2,2 M€) de la subven
 -celles directement en lien avec l’activité d’observation du GIP : contribution des autres membres prévues par l’annexe budgétaire de la convention constitutive de 2021 ; subvention annuelle de l’Agence européenne des drogues (EMCDDA) ; conventions avec des Agences régionales de santé (ARS) ; - celles permettant d’engager des programmes de recherches pluriannuels dans le cadre d’appels d’offre pour consolider la mise en œuvre de son programme de travail, notamment via le Fonds de lutte contre les addictions.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### C - Le plafond d’emplois des opérateurs
 
@@ -1474,7 +1441,6 @@ Un report de 1,17 M€ en CP sera demandé sur 2024.
 Des dépenses ont également été effectuées en 2023 sur le programme 129 dans le cadre du programme d’investissement d’avenir, via le fonds de concours 1-2-00388 « PIA transformation numérique », à hauteur de 1,4 M€ en AE et de 0,6 M€ en CP, correspondant principalement :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 - au projet OOTS10 (« Dites-le nous une fois » européen) pour un total de 0,4 M€ en AE et
 
@@ -1527,7 +1493,6 @@ MOYENS CONSACRÉS PAR L’ÉTAT AUX OBJECTIFS DE LA MISSION DAG
 ## Annexe
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

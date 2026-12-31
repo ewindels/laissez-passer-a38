@@ -154,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sécurités
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -175,7 +174,6 @@ L’ensemble des moyens mis en œuvre doit ainsi permettre à la police national
 La gendarmerie nationale couvre 96 % du territoire national. Son action se fonde sur un réseau de plus de 3 110 brigades et sur la capacité de montée en puissance qu’elle tire de son statut militaire et de son organisation intégrée. Son action s’inscrit dans un contexte stratégique marqué par une conflictualité croissante sous l’effet croisé de menaces endogènes et importées, ainsi qu’une hausse générale de la violence. En 2026, la gendarmerie consolidera son maillage territorial, socle de son système d’armes et de son action. Les brigades territoriales, lieux d’accueil du public, incarnent la proximité, la disponibilité et la réactivité de la gendarmerie. Elles fondent la capacité à être au bon endroit au bon moment et à entretenir le lien de confiance avec les français. Cette implantation territoriale partagée avec les autres acteurs du continuum de sécurité, est une force sur laquelle la gendarmerie nationale continuera de s’appuyer. Le renforcement de ce maillage territorial est porté par les schémas d’emplois positifs accordés au programme 152 qui ont permis la création de 80 nouvelles brigades en 2024 et armeront de nouvelles brigades en 2026. L’amélioration de l’immobilier domanial constitue également une priorité, que le niveau de crédits prévus en 2026 permettra de soutenir.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 La gendarmerie fortifiera également son état militaire, second pilier de son modèle, pour garantir sa capacité de montée en puissance. Cet axe d’évolution passera notamment par le renforcement du commandement exercé par finalité. Combiné à son maillage territorial, l’état militaire donne à la gendarmerie une capacité de montée en puissance, de manœuvre et de projection, dans et en dehors de sa zone de compétence et tout particulièrement en outre-mer.
 
@@ -194,7 +192,6 @@ Une tendance favorable en termes de mortalité et d’accidentalité ne saurait 
 Le programme 161 porte les moyens de l’État consacrés à la protection civile des populations et à la gestion de crises, à travers les moyens nationaux aériens et terrestres et la conduite de la politique publique de sécurité civile. Après les dévastations résultant du cyclone Chido à Mayotte ou encore face à des épisodes de feux forêts d’une intensité exceptionnelle, comme cet été 2025 dans l’Aude ou à Marseille, les priorités 2026 s’inscrivent dans le cadre d’une modernisation et d’un renforcement nécessaire des moyens de gestion de crises, qu’il s’agisse des outils de coordination, d’alerte et de pilotage ou des moyens nationaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 Dans ce cadre, la réalisation progressive des annonces présidentielles de 2022 concernant la lutte contre les feux de forêt se poursuit, notamment via les pactes capacitaires avec les services départementaux d’incendie et de secours (SDIS) et le maintien des colonnes de renforts et des locations de moyens complémentaires à un niveau élevé.
 
@@ -230,7 +227,6 @@ L’objectif est de permettre aux acteurs de la sécurité civile de faire face 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### OBJECTIF 2 : (P176.2/P152.2) Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -282,7 +278,6 @@ L’objectif est de permettre aux acteurs de la sécurité civile de faire face 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 5 : Assurer l'efficacité et l'efficience des dispositifs de lutte contre les feux de forêt (P161)
 
@@ -297,7 +292,6 @@ L’objectif est de permettre aux acteurs de la sécurité civile de faire face 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -413,10 +407,8 @@ L’objectif est de permettre aux acteurs de la sécurité civile de faire face 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -510,10 +502,8 @@ L’objectif est de permettre aux acteurs de la sécurité civile de faire face 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -563,7 +553,6 @@ L’objectif est de permettre aux acteurs de la sécurité civile de faire face 
 # : Police nationale
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -582,7 +571,6 @@ Ainsi, la police nationale bénéficie en 2026 de la création de 1 000 emplois 
 Alors que le niveau d’engagement de la police nationale reste élevé sur l’ensemble du territoire, les efforts en faveur de la reconnaissance des spécificités et des difficultés des différents métiers exercés par l’ensemble des agents de la police nationale se poursuivent. Les mesures du protocole du 2 mars 2022 sur la modernisation des ressources humaines de la police nationale continuent de produire leurs effets en 2026. Elles permettent notamment de mieux valoriser l’exercice de responsabilités, en confortant les fonctions d’encadrement et, plus largement, de compenser les sujétions auxquelles sont confrontés les policiers sur le terrain et dans leur quotidien. Une attention particulière sera en outre portée à l’attractivité de la filière judiciaire et à l’amélioration des conditions d’exercice des fonctions d’investigation. Pour tenir compte des difficultés auxquelles sont exposés les agents de la police dans l’exercice de leurs fonctions, l’accompagnement social des agents et les actions de prévention du suicide et des risques psycho-sociaux restent également une priorité du responsable de programme. Ces mesures s’inscrivent dans le renforcement de la politique RH, qui vise à reconnaître et valoriser l’action et la compétence de tous les agents de la police nationale, tout en accompagnant l’évolution de ses différents métiers.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 Par ailleurs, les ressources allouées à la police nationale en 2026 doivent lui permettre de de mieux répondre à la demande de sécurité des citoyens en s’adaptant à l’évolution des menaces, celles protéiformes du narcotrafic, du terrorisme, de la délinquance et de la cybercriminalité ainsi que celles, quotidiennes et plus ancrées, de la rue ou les violences intrafamiliales.
 
@@ -635,7 +623,6 @@ Ces crédits permettent aussi de soutenir l’amélioration du cadre de travail 
 ##### INDICATEUR 5.3 : Nombre de signalements externes reçus par l’IGPN via la plateforme dédiée
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 6 : Évaluer la dépense fiscale
 
@@ -644,7 +631,6 @@ Ces crédits permettent aussi de soutenir l’amélioration du cadre de travail 
 ##### INDICATEUR 6.2 : Nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -680,7 +666,6 @@ Les atteintes volontaires à l’intégrité physique des personnes, regroupent 
 Le nombre de victimes de violences physiques non crapuleuses et violences sexuelles et le taux de criminalité sont « suivis  », car une partie du travail des forces de police consiste à révéler ce type d’infractions, aujourd’hui non révélé par les victimes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Les consolidations effectuées par le SSMSI après la remontée de données, ainsi que la requalification de procédures peuvent entraîner a posteriori des modifications de données des RAP et des PAP.
 
@@ -725,7 +710,6 @@ Les atteintes aux biens regroupent 36 index de l’état 4001 : vols à main arm
 Pour les cambriolages, sont retenus les index 27 (locaux d’habitation principale) à 28 (résidences secondaires) de l’état 4001.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 Les consolidations effectuées par le SSMSI après la remontée de données, ainsi que la requalification de procédures peuvent entraîner a posteriori des modifications de données des RAP et des PAP.
 
@@ -776,7 +760,6 @@ Mode de calcul :
 Les données (nature d’infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d’une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base STIC-FCE 4001. Le ministère de la justice ne participe pas à l’alimentation du STIC-FCE, mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). Les indicateurs sont construits sur la base du lieu d’enregistrement des infractions constatées en zone police. Les données concernent la France entière, DOM COM compris.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -803,7 +786,6 @@ Pour la police nationale, sept indicateurs rattachés à cette mission permetten
 - le taux de signalisation papillaire des personnes mises en cause au FAED est directement lié à tous les maillons de la chaîne criminalistique et exige que les efforts du plan d’action en faveur de la police technique et scientifique interviennent conjointement sur tous ces maillons : capacité de recueil des traces, qualité des traces recueillies, alimentation en signalisations de la base de référence du fichier automatisé des empreintes digitales (FAED), performance technique du FAED et de ses spécialistes. L’alimentation du FAED contribue ensuite à l’amélioration du taux d’élucidation des crimes et délits. L’amélioration de la sécurité de nos concitoyens suppose une présence plus importante des policiers sur le terrain et doit également se traduire par des temps d’intervention raccourcis et comparables d’un espace à l’autre.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 - les indicateurs 2.4 et 2.5 (respectivement « recentrage des forces sur leur cœur de métier » et « délai moyen d’intervention ») permettent de mesurer la performance opérationnelle des forces de police sur le terrain.
 
@@ -852,7 +834,6 @@ Afin de poursuivre les efforts concernant les taux d’élucidation des vols ave
 - continue à développer les dispositifs de police scientifique (biologie génétique, génotypage).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -899,7 +880,6 @@ Afin d’orienter à la hausse le nombre de personnes mises en cause, notamment 
 Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus efficacement contre la criminalité organisée et l’économie souterraine, la police nationale a :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 - systématisé la politique de saisie au travers de l’activité de la plateforme d’identification des avoirs criminels (PIAC) de l’office central pour la répression de la grande délinquance financière (OCRGDF). Elle a instauré six cellules « avoirs criminels » dans chaque zone territoriale et des groupes d’identification des avoirs criminels (GIAC) au niveau départemental, qui viennent soutenir les enquêteurs avec une expertise technique et patrimoniale ;
 
@@ -950,7 +930,6 @@ Afin de maintenir l’orientation à la hausse du taux de couverture des cambrio
 - de maintenir les efforts d’optimisation des flux et de résorption des stocks engagés au sein des laboratoires afin de réduire les délais de traitement des saisines (séquençage des scellés, prestataire analytique unique, ciblage de recherches de molécules en toxicologie médico-légale).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1003,7 +982,6 @@ Source des données : Direction nationale de la sécurité publique et Préfectu
 L’indicateur couvre la France entière.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Mode de calcul :
 
@@ -1051,7 +1029,6 @@ Lors de leurs missions, les forces de sécurité assurent la sécurité du quoti
 La cible de ces indicateurs était à la baisse en 2025 par rapport au résultat observé en 2024 (exercice marqué par les importants renforts de policiers déployés pour la sécurisation des jeux olympiques et paralympiques de Paris). L’augmentation reprendra en 2026, 2027 et 2028 par rapport à 2025.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1100,7 +1077,6 @@ Parallèlement à ces missions spécialisées, les CRS jouent également un rôl
 L’indicateur 3.1.1 «  part d’engagement des forces mobiles en prévention de proximité », permet de mesurer la capacité des forces mobiles à épauler les unités territorialisées dans leur lutte contre la délinquance de proximité. L’indicateur 3.1.2 «  part d’engagement des forces mobiles en maintien d’ordre public », permet de mesurer la capacité opérationnelle des forces mobiles à se recentrer vers son cœur d’activité, à savoir le maintien de l’ordre.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### INDICATEUR
 
@@ -1142,7 +1118,6 @@ Cette mobilisation est également caractérisée dans le cadre des missions Vigi
 La police nationale est un acteur incontournable de la politique de sécurité routière. Elle contribue par ses missions de prévention et ses actions de contrôle, ciblées sur les zones les plus accidentogènes, à prévenir la commission d’infractions et ainsi à réduire le nombre d’accidents et de tués sur la route. Les forces de l’ordre sont donc attachées à étendre leur contrôle et à renforcer leur efficacité dans deux domaines que sont la conduite en état d’ébriété et la conduite sous l’emprise de produits stupéfiants, ces deux comportements comptant parmi les causes principales d’accidents. La conduite sous l’emprise de stupéfiants ou d’un état alcoolique est à l’origine d’un tiers des accidents mortels.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 L’indicateur 4.1 « accidentologie, infractions et dépistages liés à l’alcoolémie » permet de mesurer l’augmentation de l’efficacité des contrôles routiers sur l’une des principales causes d’accidents mortels. Les contrôles sont opérés dans les zones et périodes à risques.
 
@@ -1177,7 +1152,6 @@ En matière de contrôles, les dispositifs et équipements sont renforcés, nota
 Ces actions sont principalement orientées autour des thématiques de la lutte contre les distracteurs (smartphone, écrans divers,…) en situation de conduite, des nouvelles mobilités douces, des dangers sur la route, ainsi que des addictions en matière d’alcoolémie et de stupéfiants.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 #### INDICATEUR
 
@@ -1218,7 +1192,6 @@ L’objectif est de renforcer la communication de la police nationale sur la qua
 - l’indicateur 5.1.2 « taux d’obtention d’un rendez-vous dans les 10 jours après une préplainte en ligne » mesure la capacité des services de police à finaliser l’enregistrement des plaintes dans des délais réduits.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 - l’indicateur 5.1.3 « Nombre de signalements externes reçus par l’IGPN via la plateforme dédiée ». La plate-forme de signalements (PFS) permet aux usagers de saisir l’IGPN. Créée en 2013 dans une logique d’amélioration du lien entre la police et la population, cette plateforme est un service administratif proposé à l’usager sur internet via un formulaire en ligne, accessible sur le site du ministère de l’Intérieur. La PFS ne constitue ni un service de plainte, ni un service d’enquête, ni un service d’urgence.
 
@@ -1277,7 +1250,6 @@ Sources des données  : Extraction du logiciel de rédaction des procédures LRP
 Mode de calcul : (Nombre de préplaintes en ligne pour lesquelles le délai avant enregistrement de la plainte est inférieur ou égal à 10 jours/Nombre des préplaintes en ligne ayant donné lieu à plainte)*100.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1320,7 +1292,6 @@ Ces signalements indirects sont facilités par l’usage des réseaux sociaux, e
 La plateforme est dorénavant accessible via le portail « masecurite.interieur.gouv.fr ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 6 – Évaluer la dépense fiscale
 
@@ -1371,7 +1342,6 @@ Le nombre de vacations effectuées par les réservistes devrait continuer à aug
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 Précisions méthodologiques
 
@@ -1388,7 +1358,6 @@ Somme des agents éligibles au 31/12/N à l’indemnité journalière d’absenc
 Le nombre d’unités de force mobile ayant augmenté et le taux d’engagement étant élevé, le nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT) devrait également augmenter en conséquence.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1454,7 +1423,6 @@ Le nombre d’unités de force mobile ayant augmenté et le taux d’engagement 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t310 pages=43-44 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : CREDITS DE PAIEMENTS
@@ -1516,7 +1484,6 @@ Le nombre d’unités de force mobile ayant augmenté et le taux d’engagement 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t423 pages=44 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1546,7 +1513,6 @@ Le nombre d’unités de force mobile ayant augmenté et le taux d’engagement 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t152 pages=45 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -1586,7 +1552,6 @@ Le nombre d’unités de force mobile ayant augmenté et le taux d’engagement 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1616,7 +1581,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 ## Justification au premier euro
 
@@ -1656,7 +1620,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
@@ -1686,7 +1649,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t136 pages=49 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1727,7 +1689,6 @@ Ce total prend en compte d’une part, 8 transferts sortants pour un total de -8
 - un transfert sortant de -3 ETP au profit du programme 216 « Conduite et pilotage des politiques de l’intérieur » pour la création de postes auprès des nouveaux services du préfet des Bouches-du-Rhône pour un montant de 158 485 € CAS compris dont 115 937 € HCAS ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 - un transfert sortant de -3 ETP au profit du programme 216 « Conduite et pilotage des politiques de l’intérieur » pour des recrutements de personnels contractuels dans les directions du secrétariat général pour un montant de 179 673 € HCAS ;
 
@@ -1770,7 +1731,6 @@ Ce total prend en compte d’une part, 8 transferts sortants pour un total de -8
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Le plafond d’emplois du programme est fixé à 153 285 ETPT, répartis dans neuf catégories d’emplois, par métiers et/ou par statut. L’évolution du plafond d’emplois du programme 176 est la suivante :
 
@@ -1803,7 +1763,6 @@ En 2026, les effectifs de la police nationale progresseront de 1 000 emplois, à
 Note méthodologique : ce tableau ne recense pas les mouvements internes au programme sauf pour les policiers adjoints. En effet, quand ces derniers rejoignent le corps d’encadrement et d’application, le mouvement est comptabilisé comme une sortie nette du corps des policiers adjoints et comme une entrée nette dans le CEA. Le tableau ci-dessous présente l’évolution nette du schéma d’emplois en prenant en compte les mouvements internes entre catégories d’emplois :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Hypothèses de sortie : Parmi les 10 437 sorties figurant dans le tableau de l’évolution des emplois à périmètre constant, et au-delà des 3 479 départs à la retraite prévus, sont recensés les fins de contrat, les démissions des policiers adjoints et autres contractuels, les décès, les sorties des agents du programme « Police nationale » vers d’autres programmes du ministère de l’Intérieur ou vers un autre ministère ainsi que les fins de stage, licenciements, révocations et radiations.
 
@@ -1839,7 +1798,6 @@ Hypothèses d’entrée : Dans le tableau de l’évolution des emplois à péri
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 La ventilation par service présentée en PLF 2026 est ajustée au regard de la réalité constatée en 2024 à la suite de la pleine mise en œuvre de la réforme de la PN. La catégorie Services départementaux inclut désormais les directions interdépartementales. Ce rattachement budgétaire n’est pas exclusif de la compétence interdépartementale des services et agents concernés.
 
@@ -1885,7 +1843,6 @@ La catégorie Autres rassemble les CRS, les écoles nationales de police, les of
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t315 pages=54 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1926,7 +1883,6 @@ Les taux de contribution employeur au compte d’affectation spéciale (CAS) Pen
 - 126,07 % pour les personnels militaires ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 - 0,32 % pour l’allocation temporaire d’invalidité.
 
@@ -1978,7 +1934,6 @@ Il s’établit à 14,57 M€ avec la création de +1000 ETP et se compose d’u
 - Glissement Vieillesse Technicité (GVT)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 Le GVT positif est déterminé par la comparaison de la masse salariale des personnels indicés sur une période définie, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles.
 
@@ -2025,7 +1980,6 @@ Le rebasage de dépenses au profil atypique - hors GIPA (108,55 M€) comprend n
 Les coûts moyens du PAP 2026 sont calculés à partir des dépenses de masse salariale constatées en 2024, année marquée par l’attribution de 5 points d’indice majoré à tous les fonctionnaires à compter du 1er janvier 2024. Il est ainsi observé une hausse des coûts moyens sur plusieurs catégories d’emplois. Ils tiennent également compte de la structure des entrées/sorties, à savoir la répartition des effectifs par catégorie statutaire (A, B et C) qui peut varier en fonction du schéma d’emplois.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t151 pages=57 -->
 - **Titre** : MESURES CATEGORIELLES
@@ -2059,7 +2013,6 @@ Les coûts moyens du PAP 2026 sont calculés à partir des dépenses de masse sa
 Le montant des mesures catégorielles s’élève à 36,9 M€ hors CAS Pensions pour 2026, dont 36,6 M€ hors CAS Pensions au titre du Protocole pour la modernisation des ressources humaines de la Police nationale signé le 2 mars 2022, avec notamment l’effet en année pleine de la revalorisation en juillet 2025 de l’indemnité de travail de nuit.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t151 pages=58 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -2100,14 +2053,12 @@ En 2026, l’enveloppe prévue pour répondre à ces besoins est de 0,54 M€ en
 Des subventions sont accordées aux opérateurs sociaux à hauteur de 3,35 M€ (associations et fondations) œuvrant pour le compte du ministère. Les associations de la police nationale bénéficiaires sont FLAG !, la fédération sportive de la police nationale et l’association nationale d’action sociale dans le cadre de conventions d’objectifs et de moyens signées avec le ministère de l’intérieur. Une subvention est également allouée à la fondation Jean Moulin pour accompagner la gestion d’une salle de sport.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ##### Actions de prévention des risques psychosociaux et du suicide
 
 La prévention des risques psychosociaux et du suicide bénéficie d’un budget de 1,61 M€ pour permettre le financement d’actions de prévention, de formation, d’amélioration des conditions de travail, des réseaux de soins et de soutien, de management et de partenariats, qui sont autant de ressources en matière de prévention contre le suicide.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2156,7 +2107,6 @@ Le coût de ce projet a augmenté en raison :
 - d’ajout de matériel supplémentaire dans les kiosques, permettant d’accélérer la fluidification ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 - de la mise en place d’une cellule de déploiement en renfort de Thales, pour la coordination des sites, des équipes, des gestionnaires, des directions métier, pour l’installation des iPC dans les kiosques ;
 
@@ -2203,7 +2153,6 @@ MCIC2 est en cours de déploiement sur l’ensemble du territoire, y compris en 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t130 pages=62 -->
 - **Titre** : Évolution du coût et de la durée
@@ -2217,7 +2166,6 @@ MCIC2 est en cours de déploiement sur l’ensemble du territoire, y compris en 
 L’augmentation du coût du projet s’explique par le nombre de murs d’images à déployer supérieur à ce qui était initialement prévu. En 2025 il était prévu de déployer 8 murs d’images. A ce stade 4 murs d’images ont pu être installés et 4 devraient être commandés et installés d’ici à la fin de l’année 2025. 52 murs d’images ont déjà été déployés et 51 autres doivent encore l’être.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2252,7 +2200,6 @@ L’augmentation du coût du projet s’explique par le nombre de murs d’image
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2282,7 +2229,6 @@ L’action 01 « Ordre public et protection de la souveraineté » rassemble les
 La fonction « maintien de l’ordre et protection spécialisée » intègre une partie des effectifs des compagnies républicaines de sécurité, de la sécurité publique, de la préfecture de police de Paris (en particulier de la direction de l’ordre public et de la circulation), des directions territoriales de la police nationale (DTPN) ainsi que la totalité (par convention) des effectifs du service de recherche assistance intervention et dissuasion (RAID) et du service de la protection (SDLP). La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI), de la filière du renseignement territorial (RT) et du service national des enquêtes administratives de sécurité (SNEAS). À Paris et dans les départements de la petite couronne, la fonction « renseignement » est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 #### ACTION (29,1 %)
 
@@ -2329,7 +2275,6 @@ L’action 03 « Sécurité routière », dont l’objectif est d’améliorer l
 - la police administrative de la route et les missions de police judiciaire liées à la répression des infractions et au traitement des accidents routiers ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 - les actions de communication et d’information à destination des usagers de la route et des futurs conducteurs (sensibilisation dans les écoles notamment).
 
@@ -2359,7 +2304,6 @@ L’action 04 « Police des étrangers et sûreté des transports internationaux
 Par convention, la totalité des effectifs en charge de la police aux frontières (PAF) est affectée à cette action. Contribue également à cette action une partie des effectifs de la filière sécurité publique, de la préfecture de police et des compagnies républicaines de sécurité.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 #### ACTION (23,1 %)
 
@@ -2387,7 +2331,6 @@ L’action 05 « Police judiciaire » rassemble l’ensemble des activités de p
 L’action 05 regroupe 42 101 ETPT sur des missions d’investigations, d’enquêtes et de recherche, de coopération internationale en matière judiciaire et de police technique et scientifique. Elle intègre les effectifs de la filière investigation issue de la totalité de la police judiciaire, la totalité des effectifs du service national de police scientifique (SNPS) et de la direction de la police judiciaire de la préfecture de police de Paris, ainsi qu’une partie des effectifs de la direction de la sécurisation de proximité et de la direction de l’ordre public et de la circulation.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (22,6 %)
 
@@ -2428,7 +2371,6 @@ Concernant le hors-titre 2, les crédits qui devraient être perçus au cours de
 - 1-1-00041 – Participation de l’Union européenne au fonctionnement de la Police nationale (5,2 M€ en AE et CP) ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 - 1-2-00047 – Participation des partenaires publics et privés aux actions de formation et de lutte contre l’insécurité (3,4 M€ en AE et CP) ;
 
@@ -2485,7 +2427,6 @@ Cette sous-action est composée des dépenses suivantes :
 L’enjeu est de disposer de candidats en volume suffisant, tout en préservant le niveau de sélection. Pour atteindre ces objectifs, trois contraintes doivent être surmontées : inciter les candidats à se tourner vers le métier de policier pour avoir davantage d’inscriptions aux concours, gérer cet accroissement de candidats aux épreuves de sélection (organisation logistique des concours) et enfin disposer des moyens pédagogiques nécessaires afin de réussir les incorporations et la formation initiale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 2 – En termes de formation
 
@@ -2510,7 +2451,6 @@ L’enjeu est de disposer de candidats en volume suffisant, tout en préservant 
 - les frais de déplacement regroupant les dépenses de transport et d’hébergement et les indemnités de missions. Deux dispositifs particuliers sont notamment imputés sur cette activité : « Voyager-Protéger » et la carte de circulation des policiers en Île-de-France ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 - l’indemnisation des changements de résidence, allouée aux agents mutés, changeant de résidence administrative et, consécutivement, de résidence familiale. Plusieurs facteurs sont pris en compte pour le calcul de leur indemnité dont principalement le kilométrage et la situation familiale ;
 
@@ -2543,7 +2483,6 @@ Cette sous-action est composée des dépenses suivantes :
 - Dépenses d’immobilier d’investissement (394,3 M€ en AE et 282,8 M€ en CP) : Les crédits destinés à financer les opérations immobilières sont répartis entre les acquisitions et constructions immobilières et la maintenance lourde. Ces crédits permettront de finaliser les opérations en cours (par ex. le relogement de la CRS 54 sur le site de la CRS 53 à Marseille, le desserrement des services à l’hôtel des polices de Nantes) et d’assurer la poursuite d’opérations de grande envergure (par ex. la construction de l’hôtel des polices de Nice et du commissariat du Kremlin-Bicêtre, les relogements des commissariats de Vichy et de Valenciennes, la réhabilitation des bâtiments d’hébergements de l’École Nationale de police à Oissel).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -2570,7 +2509,6 @@ La montée en puissance de l’ANFSI s’est matérialisée par la rétrocession
 - le financement d’investissements résiduels sur les projets INPT (Infrastructure Nationale Partageable des Transmissions) : il s’agit du réseau radio de la police (ACROPOLE), de la Gendarmerie (RUBIS) et de la Sécurité Civile des Pompiers (ANTARES). Les technologies INPT utilisent des bandes de fréquences dédiées et sécurisées. Le réseau radio du futur (RRF) devrait se mettre en place en 2026, avec un essai dans le département pilote de la Loire fin 2025. Ce système de communication sera commun à tous les acteurs de la sécurité. Il sera prioritaire, sécurisé et à haut débit.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 #### SOUS-ACTION
 
@@ -2619,7 +2557,6 @@ Cette sous-action est composée des dépenses suivantes :
 Sous-action subventions et contributions aux opérateurs : 76,8 M€ en AE et CP
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 Cette sous-action est composée des dépenses suivantes :
 
@@ -2638,7 +2575,6 @@ Cette sous-action est composée des dépenses suivantes :
 - la participation de l’État au budget spécial de la préfecture de police. Celle-ci couvre à titre principal le remboursement des dépenses de personnel des agents de la ville de Paris effectuant des missions au profit des services de police ainsi que les contributions de l’État au fonctionnement de l’infirmerie psychiatrique et aux charges des immeubles mis à disposition des services de police par la ville de Paris.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2671,7 +2607,6 @@ En PLF 2026, la subvention pour charges de service public (SCSP) de l’ENSP s�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t151 pages=76 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -2692,7 +2627,6 @@ En PLF 2026, la subvention pour charges de service public (SCSP) de l’ENSP s�
 Le plafond d’emplois de l’ENSP demeure fixé à 290 ETPT en 2026 et son schéma d’emplois est nul.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 ## Opérateurs
 
@@ -2725,7 +2659,6 @@ Les perspectives 2026 s’inscrivent dans la droite des objectifs annuels issus 
 - Adapter et moderniser la formation initiale des cadres de la police nationale. Cette ambition se doit d’être conciliée avec la massification des recrutements (440 officiers et 85 commissaires désormais incorporés annuellement) et donc des cadres à former mobilisant la majeure partie des ressources (humaines, bâtimentaires, pédagogiques et logistiques de l’établissement). De nouvelles passerelles en formation des commissaires et des officiers de police seront ainsi envisagées.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 - Améliorer l’offre de formation continue des différents corps de la police nationale et ce nonobstant le poids et la priorité absolue devant être accordée à la formation initiale précitée. De nouvelles actions de formation continue verront le jour en 2026 afin notamment d’accompagner le suivi au long cours de la réforme de la police nationale.
 
@@ -2756,7 +2689,6 @@ Les perspectives 2026 s’inscrivent dans la droite des objectifs annuels issus 
 En PLF 2026, la subvention pour charges de service public (SCSP) de l’ENSP s’élève à 32,4 M€ et celle pour les charges d’investissements (SCI) à 3 M€. Ces subventions s’expliquent par une priorité donnée au soutien et aux moyens à apporter à l’ENSP. Leur augmentation par rapport à 2026 doit permettre, d’une part, concernant la SCSP, de financer la forte augmentation des effectifs, en particulier des élèves officiers formés, ainsi que le renforcement de la formation des encadrants de la police nationale et, d’autre part, pour la SCI, d’accompagner le financement des travaux sur le site de Cannes-Écluse.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2780,7 +2712,6 @@ En PLF 2026, la subvention pour charges de service public (SCSP) de l’ENSP s�
 # PROGRAMME 152 : Gendarmerie nationale
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2801,7 +2732,6 @@ Le renforcement de ce maillage est porté par les schémas d’emplois positifs 
 L’immobilier, fondement du système d’armes de la gendarmerie, constitue une priorité, considérant qu’il est à la fois le lieu de travail et de vie des militaires et de leurs familles. Cet effort de redressement est marqué par le niveau des crédits obtenus pour l’amélioration de l’immobilier domanial. Nécessaires pour permettre la sauvegarde et la remise à niveau du parc, ces crédits garantiront aussi son état dans la durée et l’amorce d’un retour en domanialité.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Ils accompagneront un effort d’ensemble couvrant également la transition écologique et tendant vers une politique patrimoniale d’ensemble, supportée par une chaîne du soutien immobilier qui sera renforcée.
 
@@ -2822,7 +2752,6 @@ Cette stratégie traduit une volonté de renforcement des missions de police jud
 Enfin, la gendarmerie fait la démonstration constante de sa capacité à affronter les crises et engagements de haute intensité. Forte de ces enseignements, la gendarmerie s’engage pleinement dans une réflexion plus large sur le renforcement de la défense territoriale, afin d’adapter sa posture dans les missions existantes, tout en intégrant des moyens spécifiques et une capacité de réaction augmentée. Cette réflexion issue du terrain, de la connaissance du territoire et des vulnérabilités, intégrera les enjeux de résilience et l’interopérabilité, notamment avec les armées. Particulièrement nourrie par les enseignements tirés de la situation outre-mer, elle prendra en compte les forts enjeux et attentes dans ses territoires.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 Ces perspectives sont cohérentes avec les efforts engagés pour développer la réserve opérationnelle, qui a atteint plus de 38 000 militaires. De même, la gendarmerie pourra capitaliser sur les travaux capacitaires, notamment s’agissant de la capacité pour la gendarmerie à investir les trois dimensions.
 
@@ -2879,7 +2808,6 @@ Ces perspectives sont cohérentes avec les efforts engagés pour développer la 
 ##### INDICATEUR 6.1 : Taux de disponibilité des flottes d’hélicoptères de la gendarmerie nationale
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2906,7 +2834,6 @@ Cet objectif vise à mesurer l’action de la gendarmerie pour empêcher la réa
 L’indicateur 1.1 « Évolution du nombre de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatée en zone gendarmerie » mesure le nombre de victimes d’AVIP. Il concerne les violences physiques crapuleuses (dont les vols à main armée), non crapuleuses (dont celles au sein de la sphère familiale) et les violences sexuelles. Il permet une mesure globale des faits, et donne une vision rapportée à la population en zone gendarmerie. Il contribue à l’évaluation de l’action en matière d’accueil et de prise en compte des victimes ainsi que des résultats obtenus dans la lutte contre toutes les formes de violences affectant physiquement les personnes, notamment dans la sphère familiale (avec en particulier un indicateur genré) mais aussi, par exemple, dans les transports en commun.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 L’indicateur 1.2 « Évolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constaté en zone gendarmerie » mesure le niveau de délinquance en matière d’AAB commises en zone gendarmerie. Cet agrégat concerne tous les faits de vols avec ou sans violences (cambriolages, vols simples, vols liés à l’automobile), ainsi que les destructions et dégradations. Il détaille notamment le niveau des cambriolages de résidences (principales et secondaires) et en présente le taux pour 1000 logements en zone gendarmerie. L’indicateur 1.3 « Évolution du nombre de crimes et délits commis à l’encontre des personnes dépositaires de l’autorité publique » mesure le nombre de victimes au sein de cette population spécifique en zone gendarmerie. Son suivi vise à prendre en compte le sujet prégnant des atteintes aux principes républicains, en cohérence avec les actions spécifiques conduites par la gendarmerie auprès des élus notamment.
 
@@ -2954,7 +2881,6 @@ Source des données
 Service statistique ministériel de la sécurité intérieure (SSMSI), base statistique des victimes enregistrées par la police et la gendarmerie.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3003,7 +2929,6 @@ Le tout s’inscrit dans la mise en place d’un parcours « usager » rénové 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -3052,7 +2977,6 @@ Afin de lutter contre les AAB, la gendarmerie :
 - participe au niveau européen au cycle EMPACT, pilote une mission de coordination nationale sur la sécurité des mobilités, pilotera les priorités Cyber « fraude en ligne » (UNC) et « criminalité environnementale (CESAN) de 2027 à 2029. L’OCLDI participera à la conduite de la priorité transverse dédiée aux réseaux criminels les plus menaçants.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 #### INDICATEUR
 
@@ -3103,7 +3027,6 @@ Afin de lutter contre les faits commis à l’encontre des personnes dépositair
 Ce deuxième objectif vise à renforcer la qualité de l’action opérationnelle et la production de sécurité des unités en permettant au gendarme de travailler plus efficacement.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 L’indicateur 2.1 « Taux d’élucidation ciblés » mesure les taux d’élucidation des faits constatés en matière d’homicides, de vols avec violences, de cambriolages de résidences et de crimes et délits d’atteintes à l’environnement. Il permet d’apprécier l’efficacité de la gendarmerie en matière de police judiciaire sur les formes de délinquance les plus graves ou les plus durement ressenties.
 
@@ -3143,7 +3066,6 @@ Sous-indicateur 2.12 = nombre annuel de faits élucidés par la gendarmerie pour
 Sous-indicateur 2.13 = nombre annuel de faits élucidés par la gendarmerie pour les index de l’état 4001 relatifs aux homicides (index 1 à 3, 6 et 51) rapporté au nombre annuel de faits enregistrés par la gendarmerie pour les mêmes index.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 Sous-indicateur 2.14 = nombre annuel de faits élucidés par la gendarmerie pour les index de l’état 4001 relatifs aux atteintes à l’environnement et à la santé publique (index 79) rapporté au nombre annuel de faits enregistrés par la gendarmerie pour les mêmes index.
 
@@ -3200,7 +3122,6 @@ Concernant la lutte contre les atteintes à l’environnement, elle :
 - organise des opérations nationales et zonales thématiques sur le sujet.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3263,7 +3184,6 @@ Afin de renforcer la lutte contre les stupéfiants, elle :
 - développe des structures et formations dédiées, avec par exemple des groupes d’enquêteurs spécialisés dans la lutte contre les stupéfiants dédiés au sein des sections de recherches et des unités locales, notamment en zone périurbaine.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 Afin de renforcer la lutte contre l’immigration irrégulière, elle :
 
@@ -3320,7 +3240,6 @@ Afin d’orienter à la hausse le taux de couverture des cambriolages et les tau
 - fiabilise les compétences clés relatives à l’exercice d’une police judiciaire de qualité ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 - s’assure du renforcement de l’utilisation des systèmes d’information et de l’optimisation des chaînes logistiques avec :
 
@@ -3377,7 +3296,6 @@ Volume horaire annuel d’activité consacré par la gendarmerie aux missions p�
 Source des données
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 Direction générale de la gendarmerie nationale (DGGN).
 
@@ -3431,7 +3349,6 @@ Afin d’améliorer l’empreinte au sol, la gendarmerie nationale :
 - profite des créations de nouvelles unités pour accroître son empreinte au sol ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 - poursuit la démarche participative « Feuille de route 2.0 » qui permet d’alléger le fonctionnement de la gendarmerie pour renforcer les missions opérationnelles dont la prévention de proximité ;
 
@@ -3480,7 +3397,6 @@ Direction générale de la gendarmerie nationale (DGGN).
 Les cibles ont été déterminées en tenant compte des objectifs politiques de montée en puissance, de mobilisation accrue de la réserve opérationnelle et de renforcement de la résilience de la nation. La réalisation desdits objectifs est tributaire d’une construction budgétaire pluriannuelle adaptée (cf. recommandation n° 2 du 18e rapport du HCECM sur les réserves de juillet 2024). Afin d’accompagner la montée en puissance de la réserve opérationnelle, la gendarmerie nationale :
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 - renforce et diversifie les campagnes de recrutement aux niveaux national et local ainsi que les divers partenariats qui visent à promouvoir l’engagement citoyen et à renforcer le lien armée-jeunesse, en s’appuyant notamment sur l’implantation et la connaissance des territoires par les unités ;
 
@@ -3531,7 +3447,6 @@ Afin de maintenir un délai moyen d’intervention inférieur à 14 minutes, la 
 - travaille actuellement à une réflexion sur la doctrine des Centre d’opérations et de renseignement de la gendarmerie (CORG).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3579,7 +3494,6 @@ Dans le domaine de la formation, la gendarmerie nationale :
 - a développé le module « Agorha formation », qui permettra de mieux appréhender les formations disponibles en gendarmerie et d’assurer le suivi du temps qui y est consacré.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 #### OBJECTIF 3 – Optimiser l'emploi des forces mobiles
 
@@ -3621,7 +3535,6 @@ Unités de gendarmerie mobile, agissant en métropole et outre-mer.
 Mode de calcul
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Sous-indicateur 3.11 = volume horaire consacré par la gendarmerie mobile à la prévention de proximité au profit des unités territoriales de la gendarmerie départementale et de la police nationale rapporté au volume horaire total d’activité de la gendarmerie mobile.
 
@@ -3674,7 +3587,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 - le temps estimé nécessaire pour se remettre à niveau au regard des évolutions techniques et réglementaires ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 - le temps de validation des savoir-faire et la garantie d’un « contrôle de certification » régulier ;
 
@@ -3699,7 +3611,6 @@ Considérant par ailleurs combien l’enjeu de sécurité routière s’inscrit 
 L’indicateur 4.1 « Accidentologie, infractions et dépistages liés à l’alcoolémie » permet de suivre en parallèle l’impact de la consommation d’alcool sur les accidents mortels et l’action opérationnelle des unités face à ce risque via les dépistages. L’indicateur 4.2 « Accidentologie, infractions et dépistages liés à l’usage de stupéfiants » permet de suivre en parallèle l’impact de la consommation de produits stupéfiants sur les accidents mortels et l’action opérationnelle des unités face à ce risque via les dépistages.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3762,7 +3673,6 @@ Périmètre
 National (métropole, outre-mer).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 Mode de calcul
 
@@ -3812,7 +3722,6 @@ Périmètre
 National (métropole, outre-mer).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul
 
@@ -3875,7 +3784,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 - développement d’outils d’aide aux réponses apportées par les opérateurs ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 - accroissement du nombre de personnels dédiés à la compagnie numérique afin d’augmenter le temps d’accompagnement des usagers.
 
@@ -3930,7 +3838,6 @@ Dotée de 56 hélicoptères (26 AS 350 dont 8 hors service, 15 EC 135 et 15 EC 1
 - les missions de souveraineté outremer, dans un environnement exigeant soumis à un contexte intense de crises ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 - les missions de projection de forces et de soutien (transport de personnels, missions logistiques, formation et entraînement des unités spécialisées de la gendarmerie et de la police, formation et entraînement des équipages, vols à caractère technique).
 
@@ -3977,7 +3884,6 @@ Direction générale de la gendarmerie nationale (DGGN).
 L’année 2025 est marquée par des difficultés croissantes d’approvisionnement en pièce qui implique un allongement significatif des visites périodiques (VP), en particulier pour l’EC145C2. Elle a également pour conséquence de décaler la programmation des VP et génère un nombre important de VP en simultané, ce qui exige la mobilisation de plots de maintenance en plus grand nombre. Parallèlement, les solutions d’externalisation de VP montrent leurs limites en terme de délais. Face à cette situation, le COMFAG a été contraint de suspendre momentanément l’activité opérationnelle de certaines unités pour y réaliser des VP, avec un effet sur le taux de disponibilité. Le vieillissement du parc et son obsolescence ne laissent pas présager d’amélioration pour 2026, mais au contraire une dégradation dans la durée. Concernant les AS350, beaucoup d’appareils (8 à ce jour) montrent des signes de corrosion graves sur les structures primaires et deviennent durablement indisponibles, faisant ainsi chuter le taux de disponibilité moyen. Tout en étant soumise au vieillissement des flottes (notamment AS350), aux difficultés d’approvisionnement des pièces et à l’impact des conditions opérationnelles sur l’état du parc, la gendarmerie mobilise plusieurs leviers pour assurer la disponibilité des moyens aériens et leur conformité aux besoins opérationnels. Dans cette perspective, la gendarmerie :
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 - pilote et suit la maintenance des aéronefs pour améliorer leur disponibilité ;
 
@@ -3986,7 +3892,6 @@ L’année 2025 est marquée par des difficultés croissantes d’approvisionnem
 - œuvre au renouvellement des flottes d’AS350 et d’EC 145 par les H 145D3 et les H 160.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -4032,7 +3937,6 @@ L’année 2025 est marquée par des difficultés croissantes d’approvisionnem
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t136 pages=109 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : CREDITS DE PAIEMENTS
@@ -4074,7 +3978,6 @@ L’année 2025 est marquée par des difficultés croissantes d’approvisionnem
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t209 pages=110 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -4133,7 +4036,6 @@ L’année 2025 est marquée par des difficultés croissantes d’approvisionnem
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -4152,7 +4054,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2026, le montant pris en compte dans le total 2026 correspond au dernier chiffrage connu (montant 2025 ou 2024); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t151 pages=112 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
@@ -4168,7 +4069,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 ## Justification au premier euro
 
@@ -4198,7 +4098,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
@@ -4250,7 +4149,6 @@ Dans le cadre du PLF 2026, plusieurs transferts de crédits en base impactent le
 - (+) 1 ETPT rétrocédé par le P216 « Conduite et pilotage des politiques de l’intérieur » du fait de la fermeture d’un poste d’officier de liaison au profit du SGAMI sud-ouest (+163 537 €) ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 - (+) 1 ETPT transféré par le P216 « Conduite et pilotage des politiques de l’intérieur » dans le cadre de la reprise de la mission carte-achat (+65 495 €) ;
 
@@ -4299,7 +4197,6 @@ Nota bene :
 - la catégorie « volontaires » comprend les aspirants de gendarmerie issus du volontariat (AGIV) et les gendarmes adjoints volontaires (GAV).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 Entre 2025 et 2026, le plafond d’emplois du P152 varie de 1,75 ETPT pour atteindre 103 078,80 ETPT :
 
@@ -4346,7 +4243,6 @@ Entre 2025 et 2026, le plafond d’emplois du P152 varie de 1,75 ETPT pour attei
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t128 pages=117 -->
 - **Unité** : (en ETP)
@@ -4407,7 +4303,6 @@ Dans la ligne « Autres » du plafond d’emplois figurent les emplois :
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -4484,7 +4379,6 @@ Le montant prévu au titre du versement de l’allocation d’aide au retour à 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 Le solde des transferts en 2025 (-40 ETPT) est de -2,42 M€ M€ hors CAS Pensions.
 
@@ -4515,7 +4409,6 @@ S’agissant des enveloppes en 2026, elles seront de :
 - 8 M€ pour l’indemnité d’absence missionnelle. Conformément à ce qui est prévu par la LOPMI qui permettra de financer l’élargissement du périmètre missionnel.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 Glissement Vieillesse-Technicité (GVT) : Le GVT positif est déterminé par comparaison de la masse salariale des présents-présents de l’année N-2 avec l’année N-1, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles.
 
@@ -4561,7 +4454,6 @@ Les personnels civils entrent et sortent du programme au fil de leur carrière, 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 Aucune mesure catégorielle nouvelle n’est prévue pour 2026. Seules les EAP des mesures 2025 ont donc été intégrées.
 
@@ -4608,12 +4500,10 @@ Au global, ces EAP représentent un montant de 44,44 M€ dont :
 Ces crédits correspondent au montant annuel versé au titre de la convention pluriannuelle d’objectifs et de moyens conclue entre la Gendarmerie nationale et la Fondation Maison de la Gendarmerie en 2023 pour 3 ans (2023-2026). Cette convention s’inscrit dans le cadre de la politique sociale mise en œuvre par le ministère des Armées. Elle permet de contribuer à l’action sociale de la fondation.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits sont notamment employés pour les stages de reconstruction des blessés par le sport et pour le financement de prestations sociales diverses telles que l’aide à l’hébergement et l’aide financière, ainsi que l’accompagnement des orphelins et des familles endeuillées, dans le cadre du programme « Bleu pupilles ».
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 ### Dépenses pluriannuelles
 
@@ -4643,7 +4533,6 @@ Les crédits sont notamment employés pour les stages de reconstruction des bles
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4678,7 +4567,6 @@ Les crédits sont notamment employés pour les stages de reconstruction des bles
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 #### ACTION (24,2 %)
 
@@ -4722,7 +4610,6 @@ Les crédits sont notamment employés pour les stages de reconstruction des bles
 #### 04.01 – Commandement, ressources humaines et logistique
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
 
@@ -4761,7 +4648,6 @@ La dotation permet de couvrir les dépenses liées aux déménagements prévues 
 ##### Alimentation des forces mobiles (53,1 M€ en AE et en CP)
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 Cette dotation couvre les dépenses liées aux déplacements des unités constituées de la gendarmerie mobile, employées hors de leur garnison d’implantation pour une durée supérieure à 12 heures, pour la préparation et l’exécution des missions de maintien de l’ordre, de sécurité et de paix publique.
 
@@ -4808,7 +4694,6 @@ Cette catégorie de dépenses comprend les achats non spécifiques nécessaires 
 Cette activité concentre les dépenses liées à l’acquisition et la location des matériels tels que des outils de diagnostic et de mesure, des éthylomètres embarqués, et des cinémomètres.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Habillement (40,7 M€ de CP)
 
@@ -4847,7 +4732,6 @@ Cette dotation couvre notamment les dépenses relatives au MCO des installations
 Cette dotation comprend les frais de développement de nombreux projets essentiels à la modernisation des unités, dont les fichiers judiciaires et les applications d’aide aux enquêtes, ou encore les logiciels de rédaction de procédure. MCO des applications titre 3 (15,4 M€ en AE et en CP)
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 Cette dotation couvre les dépenses liées à l’entretien, à la montée en puissance et à l’amélioration de l’ensemble des application métiers de la gendarmerie.
 
@@ -4886,7 +4770,6 @@ Cette dépense couvre les besoins en énergie et fluides des locaux de services 
 Cette dotation permet de couvrir les parts de financement et de fonctionnement des AOT de Châteauroux, Caen, Laval, Sathonay-Camp, Mulhouse et la Valette-du-Var.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 BRIQUE «  SUBVENTIONS ET CONTRIBUTIONS AUX OPÉRATEURS  » (1,1 M€ en AE et 2,5 M€ en CP) Cette dotation couvre les dépenses et engagements de la gendarmerie envers les tiers non étatiques :
 
@@ -4919,7 +4802,6 @@ Cette dotation permet de :
 - payer les engagements antérieurs ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 - de renouveler le parc automobile;
 
@@ -4952,7 +4834,6 @@ Par ailleurs, la gendarmerie poursuit le renouvellement de sa flotte d’hélico
 En raison de la suppression de la mission « Plan de relance », les dépenses liées à la mise en œuvre du plan d’acquisition de dix hélicoptères H160 au profit de la gendarmerie nationale feront l’objet d’une couverture dédiée par report des crédits de paiement du programme 363, correspondant aux engagements juridiques basculés.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INTERVENTION (10 M€ EN AE ET 6 M€ EN CP)
 
@@ -4996,7 +4877,6 @@ En hors titre 2, 105,5 M€ en AE et en CP devraient être perçus au cours de l
 # PROGRAMME 207 : Sécurité et éducation routières
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5023,7 +4903,6 @@ A cet effet, le CISR a retenu 7 axes majeurs qui se déclinent en 38 mesures :
 - Éduquer pour mieux partager la route ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 - Mieux détecter, évaluer et suivre les inaptitudes à la conduite ;
 
@@ -5058,7 +4937,6 @@ L’accès au permis de conduire poursuit, en outre, sa modernisation en 2026, a
 - La mise en place début juin 2025 de la traduction en langue des signes française des questions de l’examen théorique général du code de la route et examen moto (ETM) ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 - La poursuite de la mise en œuvre de la traduction en 7 langues étrangères des questions de l’examen théorique général du code de la route.
 
@@ -5083,7 +4961,6 @@ De surcroît, 53 postes d’inspecteurs du permis de conduire et de la sécurit�
 ##### INDICATEUR 2.1 : Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5125,7 +5002,6 @@ Les départements d’Outre-mer (DOM) correspondent à la Guadeloupe, la Guyane,
 En ce qui concerne le nombre de tués parmi les jeunes conducteurs (moins de 2 ans de permis), les conducteurs sans permis et les conducteurs dont la date d’obtention du permis n’est pas renseignée ne sont pas pris en compte.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 Les indicateurs du nombre de tués parmi les jeunes conducteurs et du nombre de tués hors agglomération hors autoroute concernent la France métropolitaine uniquement.
 
@@ -5162,7 +5038,6 @@ Les indicateurs retenus sont :
 - le délai d’attente médian annuel pour un candidat entre sa première et sa deuxième présentation à l’examen pratique du permis de conduire B, tout en rappelant qu’en 2024 59,4 % des candidats réussissent l’examen du permis de conduire dès leur première présentation;
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 - le coût unitaire d’obtention d’un permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière.
 
@@ -5214,7 +5089,6 @@ Le dénominateur (nombre de permis) correspond au nombre de permis moto, lourd, 
 Les confinements et les classes d’âge particulièrement nombreuses, liées au pic démographique du début des années 2000, ont une incidence importante sur l’augmentation du nombre d’inscriptions aux examens et ce, jusqu’en 2032 au moins ; l’abaissement de l’accès au permis B à 17 ans et la possibilité qui a été donnée au début de l’année 2024 de mobiliser le compte personnel de formation (CPF) pour le permis moto ont également contribué à augmenter le nombre de candidat et ont donc impacté l’offre de places d’examens du permis de conduire avec une incidence sur le délai médian. Ainsi, le délai médian annualisé en 2024 a augmenté. Cette hausse se poursuit en 2025 sous l’effet combiné des éléments mentionnés ci-dessus. Des mesures sont prévues fin 2025 et en 2026 pour réduire au maximum le délai d’attente aux examens.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 L’augmentation de l’enveloppe des examens supplémentaires (140 670 examens) en 2025, la hausse du plafond d’emplois des inspecteurs de 15 ETP en 2023 et de 38 ETP en 2024, le recrutement d’inspecteurs via les concours en 2025 pour combler au maximum les postes vacants ainsi que la mobilisation des examinateurs, des délégués et des inspecteurs des permis de conduire et de la sécurité routière doivent permettre de réduire les délais d’attente aux examens à partir de l’année 2026.
 
@@ -5223,7 +5097,6 @@ L’augmentation de l’enveloppe des examens supplémentaires (140 670 examens)
 La diminution du coût unitaire d’obtention du permis de conduire a démarré en 2022 avec une baisse de plus de 13 €. On relève cependant une augmentation du coût unitaire de plus de 20 € à partir de 2024. La diminution du coût unitaire devrait reprendre en 2026 avec l’augmentation du nombre d’examens du permis de conduire à l’issue des périodes de formation initiale des inspecteurs du permis de conduire nouvellement recrutés.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -5260,7 +5133,6 @@ La diminution du coût unitaire d’obtention du permis de conduire a démarré 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p142-t209 pages=142 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -5311,7 +5183,6 @@ La diminution du coût unitaire d’obtention du permis de conduire a démarré 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 ## Justification au premier euro
 
@@ -5329,7 +5200,6 @@ La diminution du coût unitaire d’obtention du permis de conduire a démarré 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5363,7 +5233,6 @@ L’évaluation des restes à payer à fin 2025 prend en compte les nouveaux mar
 Ces restes à payer devraient être entièrement couverts sur trois exercices.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 ### Justification par action
 
@@ -5408,7 +5277,6 @@ Les études et les expertises réalisées relèvent principalement des thèmes s
 - l’évaluation des dispositifs de la politique de sécurité routière et des impacts socio-économiques de l’insécurité routière, grâce notamment à l’accroissement des données disponibles sur les usagers et leurs comportements, conjuguées aux données se rapportant aux infrastructures routières et aux véhicules.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ***
 
@@ -5451,7 +5319,6 @@ Les observatoires locaux de l’accidentologie routière, mis en place en 2006, 
 Fonctionnement de l’Observatoire national interministériel de sécurité routière (0,06 M€ en AE et en CP) L’Observatoire national interministériel de sécurité routière (ONISR) est placé auprès de la déléguée interministérielle à la sécurité routière. L’ONISR est dirigé par une secrétaire générale assistée d’une adjointe. Il comprend le bureau de la production statistique, le bureau des études et recherches ainsi qu’une mission chargée des relations avec les forces de l’ordre.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 Au titre de sa compétence statistique, il est chargé de la collecte, de la mise en forme, de l’interprétation et de la diffusion au plan national ou international des données statistiques françaises se rapportant à la sécurité routière.
 
@@ -5484,7 +5351,6 @@ Pour répondre aux nouveaux enjeux de sécurité routière, la Délégation à l
 - les spécificités territoriales.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 La Délégation à la sécurité routière publie ainsi un appel à projets qui s’adresse à toutes les communautés scientifiques et à tous les acteurs impliqués dans la recherche en matière de sécurité routière.
 
@@ -5513,7 +5379,6 @@ La démarche évaluative du dispositif éthylotest anti-démarrage (EAD), par ex
 - la diffusion de connaissances en sécurité routière (contribution au bilan annuel de l’ONISR et production d’études des grands enjeux de sécurité routière).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 #### ACTION (58,9 %)
 
@@ -5551,7 +5416,6 @@ La communication constitue un levier fondamental de la lutte contre l’accident
 La communication passe par des campagnes de communication et d’information diffusées sur les différents médias (télévision, radio, presse, affichage, internet), la participation à des événements, des relations presse et des relations publiques soutenues, l’utilisation d’internet et des réseaux sociaux, et la mobilisation de relais (réseau public local, entreprises, associations...).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 Les dépenses pour la communication en direction du grand public se répartissent comme suit :
 
@@ -5586,7 +5450,6 @@ La DSR participe annuellement à une trentaine de salons et manifestations afin 
 Les campagnes menées font systématiquement l’objet de deux types d’évaluations : les pré-tests, qui permettent de tester un projet préalablement à sa production, et les post-tests, enquêtes qui permettent de connaître l’impact d’une campagne sur les citoyens et de tirer des enseignements pour les campagnes à venir.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 Des études d’opinion, sous forme de baromètres réguliers ou d’enquêtes ponctuelles, sont également conduites, afin de connaître l’état de l’opinion sur les enjeux et thématiques de la sécurité routière.
 
@@ -5623,7 +5486,6 @@ Les services de l’État pilotent les actions de sécurité routière inscrites
 - de campagnes locales de communication adaptées aux territoires (deux-roues motorisés, départs en vacances…) ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 - d’actions avec les entreprises ou les administrations sur les risques routiers professionnels, telles que la participation à la semaine de la sécurité routière au travail et la promotion de la signature des « 7 engagements+ » auprès des employeurs locaux et au sein des administrations. A ce jour plus de 3 200 employeurs engagés représentant plus de 5 millions de collaborateurs ont signé ces « 7 engagements+ pour une route plus sûre ». La signature des 7 engagements et l’incitation à prendre en compte le risque routier professionnel dans la politique de prévention des entreprises est un objectif majeur de la délégation à la sécurité routière ;
 
@@ -5650,7 +5512,6 @@ Ayant acté le niveau de l’accidentalité dans ces territoires, le Comité int
 - d’améliorer la prise en charge des blessés dans un accident de la route en incitant les territoires ultramarins à candidater au Fonds pour la modernisation et l’investissement en santé (FMIS).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 Partenariat associatif (2,02 M€ en AE et en CP) La DSR accorde également des subventions à des associations nationales, tête de réseau, œuvrant en faveur de la sécurité routière. Ce soutien assure un échange constructif entre le monde associatif, premier acteur de la prévention de l’insécurité routière, et la DSR ainsi qu’un relai des politiques publiques menées par cette dernière. Ce dialogue se poursuit aussi au sein du Conseil national de la Sécurité routière où ces grandes associations nationales co-construisent avec l’État et les collectivités territoriales les nouvelles priorités de la politique de sécurité routière de demain. Le Comité interministériel de la sécurité routière du 17 juillet 2023 a souhaité renforcer le soutien aux associations pour mieux les mobiliser au plus près des citoyens. Cette mesure s’est concrétisée par la mise en place d’un appel à projet national en 2024 et 2025 ouvert à l’ensemble des associations nationales œuvrant en faveur de la sécurité routière. Il est envisagé de reconduire cet appel à projet en 2026.
 
@@ -5667,7 +5528,6 @@ Une partie de ces crédits provient de la mesure de périmètre mise en œuvre p
 La prévision de dépense s’élève à 6 M€ en AE et 5,4 M€ en CP, elle couvre les SI suivants : HistoVec (historique des véhicules), Fourrière, Transports exceptionnels, Candilib (application destinée à l’inscription des candidats libres à l’examen du permis de conduire), Déclaration et identification de certains engins motorisés.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (31,6 %)
 
@@ -5709,7 +5569,6 @@ La réforme vise également à moderniser l’accès au permis de conduire, nota
 - l’adaptation des questions du code de la route aux enjeux de sécurité routière qui a été réalisée en septembre 2023.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 Enfin, dans le cadre du séjour de cohésion, réalisé à l’occasion du service national universel (SNU) la délégation à la sécurité routière a élaboré un module de 2 heures intitulé : « Sur ma route » qui, s’adresse à des groupes de 20 personnes.
 
@@ -5760,7 +5619,6 @@ Ces crédits permettent de financer les coûts de fonctionnement liés à l’or
 Ces crédits couvrent les dépenses liées à l’examen puis à la délivrance des attestations de sécurité routière destinées aux jeunes n’ayant pu obtenir cette attestation dans le cadre scolaire, notamment pour les jeunes qui ne sont plus scolarisés ou les étrangers arrivant en France. La production de cette attestation est en effet obligatoire pour la première obtention du permis de conduire, s’agissant des personnes nées à compter du 1er janvier 1988. 2) Formation des personnels et animation et fonctionnement du réseau « éducation routière » (4,73 M€ en AE et en CP)
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 ###### Formation initiale des personnels des services déconcentrés (3,6 M€ en AE et en CP)
 
@@ -5789,7 +5647,6 @@ Depuis le 1er juillet 2016, peuvent également souscrire un prêt « permis à u
 L’enveloppe consacrée au financement de ce dispositif est fixée à 4 M€ en 2026. Toutes les dépenses relatives au « permis de conduire à un euro » relèvent du titre 6.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5829,7 +5686,6 @@ L’enveloppe consacrée au financement de ce dispositif est fixée à 4 M€ en
 # PROGRAMME 161 : Sécurité civile
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5852,7 +5708,6 @@ En 2024, le projet de création d’une 4e Unité d’instruction et d’interve
 - Le développement des capacités du groupement d’intervention du déminage se prolongera grâce aux travaux de modernisation des infrastructures et à un soutien aux moyens dédiés à la gestion des restes d’explosifs de guerre (transport, stockage, destruction) ainsi qu’au NRBC. Une amélioration du dispositif de formation et de progression professionnelle des agents est aussi en cours. Enfin, en 2026, la nouvelle usine de destruction des munitions chimiques de Suippes sera prise en charge par la DGSCGC.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 La direction contribue également à la structuration de la réponse face à la menace NRBC. Le contrat capacitaire interministériel NRBC ayant été rempli pour l’organisation des JOP 2024, la DGSCGC veillera à la consolidation des capacités NRBC des unités nationales et des SIS.
 
@@ -5875,7 +5730,6 @@ Cette démarche permet de favoriser les synergies et les mutualisations entre le
 Elle se décline au travers des interventions des moyens nationaux et des renforts des SDIS à l’étranger, dans le cadre de crises multiformes, lors de catastrophes de toutes natures. Cette coopération est développée en participant à divers projets et exercices européens ou internationaux, ou par la projection de modules dans le cadre du mécanisme de protection civile de l’Union dont la France reste le premier contributeur.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 Elle se décline aussi dans le cadre de la coopération internationale avec les pays membres de l’Union européenne et du bassin méditerranéen, de la zone indopacifique ou de la communauté andine.
 
@@ -5904,7 +5758,6 @@ Elle se décline aussi dans le cadre de la coopération internationale avec les 
 ##### INDICATEUR 4.1 : Taux de déploiement du système NEXSIS 18-112 au sein des SIS
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5953,7 +5806,6 @@ Le périmètre d’étude est limité aux départements méditerranéens, soit :
 La valeur cible de l’indicateur est stable dans le temps : elle découle directement de la doctrine de lutte contre les feux de forêts et n’a pas vocation à évoluer.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF mission 2 – Assurer la disponibilité des moyens aériens et leur conformité aux besoins opérationnels
 
@@ -6005,7 +5857,6 @@ Les nombres de jours de présence dans le parc et de disponibilité sont déterm
 Un appareil est réputé disponible s’il n’a pas subi une indisponibilité de 6 heures ou plus dans une journée. Toutes les sources d’indisponibilité sont comptabilisées (réparation, maintenance obligatoire sur base, visite périodique …). Un appareil subissant une réparation de longue durée est considéré indisponible.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 Cet indicateur est une mesure technique de l’état du parc. Sa dégradation peut montrer des difficultés de maintenance, une surutilisation de la flotte entraînant une augmentation de la fréquence des périodes de maintenance obligatoire, un vieillissement accéléré de la flotte, une saturation des capacités de maintenance ou être le fruit d’incidents graves provoquant l’immobilisation d’appareils.
 
@@ -6048,7 +5899,6 @@ L’objectif - porte sur l’action 12 relative à la neutralisation des engins 
 - dans le cadre de la lutte contre le terrorisme, le GID intervient pour neutraliser les objets suspects et les engins explosifs improvisés, participe à la sécurisation des voyages officiels et des grands rassemblements et dispense des actions de sensibilisation aux services spécialisés du ministère de l’intérieur et des douanes. L’intensité de la menace terroriste et le niveau d’expertise acquis par le service le conduisent à être de plus en plus sollicité au niveau international.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -6114,7 +5964,6 @@ Premier sous-indicateur : Interventions sur objets suspects dans les délais des
 Nombre d’interventions des équipes prépositionnées dans les délais
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 Nombre total d’interventions des équipes prépositionnées
 
@@ -6143,7 +5992,6 @@ Avec le décret n° 2021-970 du 21 juillet 2021 relatif au système d’informat
 L’ANSC fournit, depuis 2020, un premier service opérationnel, l’AML (advanced mobile location), permettant la géolocalisation des appels d’urgence par satellite et wifi : cette localisation à 10 mètres près a permis de sauver de nombreuses vies en accélérant la localisation des personnes en détresse, et est partagée par de nombreux numéros en dehors des numéro 18 et 112. Cette géolocalisation est exigée par le code européen des communications électroniques.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 Le système NexSIS 18-112, proprement dit, est composé d’un système de gestion des alertes (appels et communications d’urgence), d’un système d’information géographique très avancé au regard des systèmes existants, et d’un système de gestion des opérations (envoi des moyens de secours, suivi des opérations et suivi en caserne) qui permet l’envoi de premiers échelons.
 
@@ -6175,7 +6023,6 @@ Nombre de SIS utilisant NexSIS 18-112 de façon nominale : Nombre de SIS utilisa
 Les cibles sont fixées en cohérence avec les objectifs de l’ANSC.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6216,7 +6063,6 @@ Les cibles sont fixées en cohérence avec les objectifs de l’ANSC.
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p170-t209 pages=170 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -6289,7 +6135,6 @@ Les cibles sont fixées en cohérence avec les objectifs de l’ANSC.
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -6308,7 +6153,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2026, le montant pris en compte dans le total 2026 correspond au dernier chiffrage connu (montant 2025 ou 2024); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p172-t151 pages=172 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
@@ -6336,7 +6180,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 ## Justification au premier euro
 
@@ -6383,7 +6226,6 @@ Les crédits du P161 ne sont affectés par aucune modification de maquette en 20
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 Le programme 161 est impacté par deux mesures de transfert :
 
@@ -6433,7 +6275,6 @@ Le plafond d’emplois du programme pour 2026 s’établit à 2 776,4 ETPT, duqu
 -1 ETP pour le renforcement de l’administration territoriale de l’État (emploi de catégorie B).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 Quelques retraitements techniques ont dû être réalisés sur 2 catégories de personnels, de catégorie B et les militaires, pour tenir compte des écarts dus à des arrondis issus des outils budgétaires, ainsi que ceux issus de la prise en compte des dates moyennes d’entrées-sorties pour le calcul de l’impact du schéma d’emplois.
 
@@ -6465,7 +6306,6 @@ Le schéma d’emplois du programme s’établit à +50 ETP.
 616 entrées (agents arrivant sur le programme) sont prévues en 2026 dont 23 personnels administratifs de catégorie A, 32 personnels administratifs de catégorie B, 31 personnels administratifs de catégorie C, 71 personnels techniques et 435 militaires, 8 fonctionnaires du corps de conception et de direction et du corps de commandement et 16 fonctionnaires de police appartenant au corps d’encadrement et d’application.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -6509,7 +6349,6 @@ Sont comptabilisés dans la rubrique « Autres » les personnels des services d�
 - l’action 12 « Préparation et interventions spécialisées des moyens nationaux » comprend 2501,8 ETPT. Elle se décline en 17 personnels administratifs de catégorie A, 21 personnels administratifs de catégorie B, 20 personnels administratifs de catégorie C, 479 personnels techniques, 1 583,8 personnels militaires, 38 ouvriers et ouvrières d’État, 54 personnels de la catégorie des fonctionnaires du corps de conception et de direction et corps de commandement de la police nationale et 289 personnels du corps d’encadrement et d’application de la police nationale ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 - l’action 13 « Soutien aux acteurs de la sécurité civile » comprend 29,1 ETPT dont 10 personnels administratifs de catégorie A, 7 personnels administratifs de catégorie B, 7 personnels administratifs de catégorie C, 5 personnels techniques.
 
@@ -6552,7 +6391,6 @@ L’indicateur de gestion des ressources humaines du programme est porté par le
 Le montant de la contribution employeur au CAS pensions est de 74,9 M€, dont 15,5 M€ pour les personnels civils et 59,3 M€ pour les personnels militaires. Le taux de CAS pour les personnels civils augmente en 2026 pour passer de 78,6 à 82,6 %. Il demeure inchangé pour les militaires à 126,07 %; Le montant de la cotisation employeur au FSPŒIE (subvention d’équilibre au fonds spécial des pensions des ouvriers des établissements industriels de l’État) est positionné pour l’ensemble du ministère sur le programme 216 « conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 La ligne « prestations sociales et allocations diverses » intègre une prévision de dépenses de 400 k€ au titre de la prise en charge par l’État de la protection sociale complémentaire des personnels civils du ministère de l’intérieur. Pour mémoire, la mesure a été mise en œuvre au 1er janvier 2025 pour les personnels militaires. Cette ligne inclut également un montant de 200 000 € pour 20 bénéficiaires au titre du versement de l’allocation d’aide au retour à l’emploi.
 
@@ -6606,7 +6444,6 @@ Les montants inscrits dans la ligne « Autres » de la rubrique « rebasage de d
 Les montants inscrits dans la ligne « Autres » de la rubrique « Autres variations des dépenses de personnels » portent principalement sur les dépenses de protection sociale complémentaire pour un montant de 396 k€. Sous réserve d’affiliation à une mutuelle santé identifiée par le ministère, une part de 50 % des frais est prise en charge par l’État. La mise en œuvre pour les personnels civils a été décalée au 1er janvier 2026. A noter que pour les militaires, la dépense a été mise en œuvre au 1er janvier 2025. Le glissement vieillesse technicité (GVT) :
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 Le GVT positif est déterminé par la comparaison de la masse salariale des personnels indicés sur une période définie, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles. Le GVT positif pour la prévision de masse salariale 2026 est estimé à 2,82 %, ce qui représente une progression de la masse salariale hors CAS de 2,62 M€.
 
@@ -6649,7 +6486,6 @@ Les coûts moyens d’entrée des militaires affichés sont supérieurs aux coû
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 Une enveloppe catégorielle à hauteur de 1,9 M€ est prévue pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires. Cette enveloppe couvre exclusivement les revalorisations liées à des mesures catégorielles antérieures et ayant des impacts budgétaires en 2026. Elles concernent essentiellement :
 
@@ -6672,7 +6508,6 @@ Les indicateurs immobiliers sont regroupés dans le PAP du programme 216 « Cond
 Le ratio d’efficience bureautique figure dans le PAP du programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 ### Dépenses pluriannuelles
 
@@ -6719,7 +6554,6 @@ Précisions méthodologiques
 - Évolution du coût et de la durée : il n’y a pas dévolution du coût et de la durée depuis le précédent PAP. L’estimation initiale à 52,7 M€ avait été réalisée selon la méthode d’analyse et de remontée de la valeur de la DINUM (coût de la construction de la première version de l’outil sur 36 mois +24 mois de MCO). Cette méthode n’intégrait donc pas les coûts de déploiement vers 99 SIS, les coûts de fonctionnement T2 et HT2 sur 10 ans ainsi que les autres charges associées notamment à la construction et au maintien du réseau SECOURIR (au départ du projet, la collecte et l’acheminement des appels restait à la charge des SIS). À titre d’illustration, l’enrichissement du projet par la création du réseau
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 SECOURIR adapté aux exigences d’un déploiement d’un système d’information essentiel, associé à une meilleure connaissance des coûts, engendre une évolution à la hausse du projet NexSIS de 82  M€ (31  M€ au titre de la construction et 51  M€ au titre du fonctionnement).
 
@@ -6748,7 +6582,6 @@ La mise en œuvre de la solution NexSIS 18-112 au profit des SIS a pour effet de
 Depuis le lancement de NexSIS18-112, de nombreux SIS ont renoncé au projet de renouvellement de leur solution informatique dans l’attente de disposer de la solution NexSIS 18-112. Suite aux actions de communication pour faire connaître le produit, incluant des démonstrations in situ et au Congrès annuel des sapeurs-pompiers de France, ils sont de plus en plus nombreux à y renoncer. Ainsi, sur la période 2018 à 2024, il est estimé que près de 60 SIS n’ont pas effectué ces dépenses, soit un montant de moindre dépense pour l’État de 40 M€.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 Selon un rythme régulier de renouvellement du parc informatique des SIS, le montant des économies au bénéfice de l’État est ainsi évalué à 66 M€ pour l’ensemble des SIS sur la période décennale indiquée, soit un montant annuel moyen d’environ 6,6 M€.
 
@@ -6773,7 +6606,6 @@ Alors que les missions d’urgence supposent une parfaite coordination des diff�
 C’est dans ce contexte qu’a été lancé le projet NexSIS 18-112. Ce projet a pour but de fournir à l’ensemble de la chaîne de sécurité civile un système moderne et innovant garantissant une interopérabilité effective entre les centres opérationnels des SIS et des échanges facilités avec les autres acteurs opérationnels de la chaîne des secours.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 La solution NexSIS 18-112 est conçue comme une plateforme qui offre un ensemble complet de services aux centres de traitement de l’alerte des SIS et à la population, pour faciliter l’accès aux secours, le traitement des communications d’urgence et la mobilisation des ressources qui permettent, jour après jour, de répondre aux attentes de la population.
 
@@ -6784,7 +6616,6 @@ La DGSCGC assure notamment la coordination des acteurs de la sécurité civile s
 Aussi, par son caractère unifié garantissant une interopérabilité verticale de l’échelon local vers le niveau national, la solution NexSIS18-112 offre la possibilité d’améliorer le pilotage de la communauté des SIS. Il en découlera une facilité et une efficience dans la gestion du réseau par l’administration centrale, tant dans le pilotage opérationnel quotidien et en situation de crise, que dans le pilotage administratif de l’activité des SIS.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6814,7 +6645,6 @@ Aussi, par son caractère unifié garantissant une interopérabilité verticale 
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -6850,7 +6680,6 @@ L’action n° 11 « Prévention et gestion de crises » comprend :
 - la prévention opérationnelle et la protection des populations : le développement d’une capacité nationale en matière de réponse à un événement nucléaire, radiologique, biologique ou chimique (chaînes de décontamination, véhicules de détection, d’identification et de prélèvement) et de soutien aux acteurs de la prévention des feux de forêt.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 - l’activité opérationnelle : produit retardant, carburants des aéronefs et application du protocole Héphaïstos.
 
@@ -6875,7 +6704,6 @@ Ces crédits sont destinés à contribuer au financement des exercices de gestio
 ##### Provision pour réquisitions préfectorales (0,2 M€ en AE et en CP)
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 Une provision est constituée sur le programme 161 afin d’anticiper les éventuels besoins de paiements mis exceptionnellement à la charge de la DGSCGC dans le cadre de réquisitions effectuées par les préfets. Cette provision a vocation à couvrir les réquisitions préfectorales réalisées sur la base des dispositions du code de la sécurité intérieure, dans la limite des missions de sécurité civile.
 
@@ -6902,7 +6730,6 @@ Ces crédits sont principalement destinés à permettre la poursuite du déploie
 Ce parc doit être augmenté de 290 installations supplémentaires. A l’horizon 2030, le dispositif SAIP devrait être constitué de plus de 2 550 sites qu’il faudra maintenir en condition opérationnelle.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 189 -->
 
 ##### Matériels et équipements spécialisés dans la lutte contre les menaces notamment NRBC-E (5 M€ en AE et 2,9 M€ en CP)
 
@@ -6925,7 +6752,6 @@ Ces crédits sont destinés à permettre le versement de subventions à des orga
 La DGSCGC verse enfin chaque année par convention une subvention à la Croix-Rouge française pour assurer sa mobilisation dans le cadre du dispositif Infopublic, destiné à assurer par téléphone l’information et l’aide aux victimes en cas d’évènement majeur.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (70,9 %)
 
@@ -6956,7 +6782,6 @@ L’action 12 est structurée en cinq sous-actions représentatives des différe
 - La sous-action 2 « Préparation et intervention des moyens nationaux terrestres » correspond à l’ensemble du spectre des missions de la brigade des militaires de la sécurité civile (BMSC). Elle regroupe les crédits nécessaires au maintien en condition opérationnelle des quatre unités (Nogent-le-Rotrou, Corte, Brignoles et l’implantation modulaires provisoires de Libourne dans l’attente de la réalisation de cette 4e base) et de leur état-major. Elle comprend également les crédits nécessaires à l’entretien et à l’acquisition des véhicules et matériels (renouvellement annuel du parc) et au maintien d’une capacité de projection de 300 militaires en trois heures et jusqu’à 600 militaires en 72 heures, pour intervenir en métropole, outre-mer et à l’international. Les missions confiées peuvent résulter de catastrophes naturelles, technologiques, NRBC, de crises sanitaires, d’un besoin d’assistance aux populations et prendre diverses formes de participation à la gestion de crises en France ou à l’étranger.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 À titre d’illustration, 2025 a été marqué par l’engagement massif de la BMSC à Mayotte à la suite du cyclone Chido en décembre 2024. En parallèle de la crise Chido, la BMSC a projeté un détachement de production d’eau potable en janvier 2025 à la Réunion où la population était confrontée à une sécheresse inédite, puis en mars, toujours à la Réunion, un détachement spécialisé en interventions post-cycloniques est intervenu après le passage du cyclone Garance durant deux semaines. Par ailleurs, la BMSC a participé à l’évacuation de ressortissants français du Moyen Orient depuis Chypre en juin 2025 en appui du MEAE.
 
@@ -6969,7 +6794,6 @@ Ces moyens nationaux assurent également l’armement de 17 modules d’interven
 - La sous-action 5 « Préparation et Intervention des moyens nationaux de soutien » regroupe les crédits nécessaires à l’activité des établissements de soutien opérationnel et logistique (ESOL) de Méry-sur-Oise et de Marseille : mise en œuvre des flux logistiques de matériel commandé par la DGSCGC à destination des services opérationnels, maintien en condition opérationnelle des véhicules des moyens nationaux et du matériel de la réserve nationale (RN), mise en œuvre du matériel de la RN en intervention. Outil essentiel concourant à une capacité de soutien et d’intervention nationale, les ESOL permettent ainsi, en complément des autres moyens nationaux, d’apporter une réponse adaptée lors du déroulement de crises. Cette sous-action comprend également les dépenses relatives à l’immobilier des moyens nationaux ainsi que les dépenses d’équipement de la réserve nationale et de l’ESCRIM (élément de sécurité civile rapide d’intervention médicalisée).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6994,7 +6818,6 @@ La programmation 2026 est maintenue à 1,3 M€.
 Les crédits prévus seront consacrés au traitement des engins explosifs, qu’ils soient improvisés ou liés aux conflits mondiaux, de la collecte à leur destruction. Les consommables (caisses palettes, sable, location de matériels, achats d’explosifs) nécessaires à la destruction des munitions constituent des dépenses récurrentes. La dépense concernera également le renouvellement des détonateurs et la production d’expertise sur les moyens de destruction.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 ##### Habillement des moyens nationaux terrestres (2,24 M€ en AE et en CP)
 
@@ -7019,7 +6842,6 @@ Le budget de fonctionnement de la réserve nationale a pour objet de garantir a 
 ##### ESCRIM Fonctionnement (0,13 M€ en AE et en CP)
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits programmés permettent le maintien en condition opérationnelle de l’élément de sécurité civile rapide d’intervention médicalisée (ESCRIM) mis conjointement en œuvre par le SDIS 30 et par le groupement des moyens nationaux terrestres (UIISC7). Les dépenses de fonctionnement recouvrent des vacations de sapeurs-pompiers du SDIS 30, le maintien en condition de leur matériel et un exercice majeur annuel. Le contrôle, les réparations et le renouvellement du matériel des différents détachements de l’ESCRIM (logistique, chirurgical et appui médical hospitalisé), l’achat et le stockage de médicaments et de produits de santé. Il a fait l’objet d’une certification Émergency Medical Team de niveau 2 de l’OMS depuis 2022. L’ESCRIM est déployé à l’occasion de catastrophes de toute nature, comme par exemple à Mayotte suite au cyclone Chido. Fonctionnement courant des sites délocalisés des moyens nationaux (7,73 M€ en AE et en CP)
 
@@ -7048,7 +6870,6 @@ Le budget investissement de la réserve nationale permet l’acquisition de moye
 Les crédits programmés prévoient la poursuite de l’exécution du marché de rénovation des Canadair notifié en 2022 vers un standard leur permettant l’utilisation des données satellitaires (GNSS pour global navigation satellite system).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 ##### Acquisition d’aéronefs (209,3 M€ en AE et 118 M€ en CP)
 
@@ -7079,7 +6900,6 @@ Les crédits d’investissements sont destinés aux études et aux marchés de t
 Le montant prévisionnel des recettes non fiscales bénéficiant à l’action 12 est évalué à 3,5 M€. Ce montant porte d’une part sur le remboursement des dépenses engagées dans le cadre du mécanisme de protection civile de l’Union Européenne (3 M€) et, d’autre part, sur la rémunération des services rendus par la DGSCGC (0,5 M€).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (18,7 %)
 
@@ -7131,7 +6951,6 @@ La coordination des autres acteurs de la sécurité civile comprend :
 - La réglementation de construction relative à la prévention des incendies dans les bâtiments. La veille sur les causes d’accident de la vie courante continue de constituer une préoccupation importante pour la DGSCGC qui multiplie les actions en la matière : recherche des causes et circonstances d’incendie, études statistiques sur les causes d’accidents de la vie courante, etc.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -7158,7 +6977,6 @@ En qualité de tête de réseau et de par la transversalité et la diversité de
 Le montant de la participation de l’État au budget de fonctionnement de l’ENSOSP s’inscrit dans le cadre du contrat d’établissement 2022-2026. L’ENSOSP n’étant pas considérée comme un opérateur de l’État, la participation est versée sous forme de subvention de titre 6 (dépense d’intervention).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Subvention à des associations et organismes concourant à la mission de sécurité civile et participation au financement du fonctionnement du centre national relais 114 (0,27 M€ en AE et 0,64 M€ en CP)
 
@@ -7189,7 +7007,6 @@ Les frais de fonctionnement du service interdépartemental de la protection civi
 Participation de l’État au budget spécial de la ville de Paris – Brigade de sapeurs-pompiers (113,9 M€ en AE et en CP) La brigade de sapeurs-pompiers de Paris (BSPP) est une unité militaire de l’armée de terre. Le décret n° 2000 - 1162 du 28 novembre 2000 fixe ses missions et son organisation. Les ressources de cette unité militaire proviennent de la ville de Paris, de l’État, des 3 départements de la petite couronne et des 123 communes qui la composent (articles L. 2512-18, L. 2512-19, L. 2522-2 et L. 3421-2 du CGCT). Les recettes et les dépenses de la BSPP sont inscrites au budget spécial de la préfecture de police, préparé par le préfet de police et voté par le Conseil de Paris au mois de décembre (budget primitif), la décision pouvant être amendée par un vote au mois de juillet.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 L’État participe, sur le fondement de l’article L.2512-19, aux dépenses de fonctionnement de la BSPP, y compris les dépenses d’entretien, de réparation, de loyer de casernement dans la double limite des dotations inscrites au budget de l’État et des paiements effectués par la préfecture de police au cours de l’exercice considéré. Cette participation, imputée au budget de la DGSCGC, est fixé par le CGCT à hauteur de 25 % des dépenses inscrites au budget spécial de la préfecture de police (hors dépenses d’investissement immobilier et hors dépenses remboursables par un tiers). Ces dépenses sont constituées à 78 % de dépenses de personnel. Le programme 161, verse chaque année 90 % de sa contribution prévisionnelle inscrite à ce titre à la section de fonctionnement du budget spécial de la préfecture de police voté en conseil de Paris. Le solde est acquitté au vu du résultat du compte administratif (art D.2512-17 du CGCT), l’année suivante.
 
@@ -7224,7 +7041,6 @@ L’État verse à l’ENSOSP une dotation en fonds propres destinée à couvrir
 L’action n° 14 « Soutien la politique de sécurité civile » comprend les fonctions de soutien général du programme :
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 - L’inspection générale de la sécurité civile (IGSC) ;
 
@@ -7267,7 +7083,6 @@ Ces crédits assurent la couverture des dépenses de soutien engagées par les s
 - La conduite d’actions de diffusion de la culture du risque et de promotion de supports et d’initiatives concourant à la sensibilisation de la population sur les comportements à adopter en situation de crise. Le plan individuel de mise en sûreté (PIMS) poursuivra sa diffusion. Il sera ainsi décliné sous deux nouveaux formats : un premier à destination du public scolaire et un second dématérialisé pour permettre de toucher des publics éloignés de la culture de la résilience. L’effort budgétaire est maintenu en 2026 pour la journée nationale de la résilience (JNR) afin de permettre au dispositif de se déployer pleinement. Celui-ci a été instauré par le gouvernement afin d’encourager les manifestations de sensibilisation de la population. Ce dispositif s’appuie sur un appel à projet en ligne ouvert à tout type de structures (associations, collectivités territoriales, entreprises, établissements scolaires, particuliers, services de l’État, …) ; l’objectif étant de favoriser les actions de sensibilisation aux risques majeurs (naturels et technologiques) sur l’ensemble du territoire national (France hexagonale et outre-mer) afin que chaque citoyen puisse être acteur de sa propre sécurité et de celle d’autrui. Ces porteurs peuvent bénéficier d’un accompagnement financier pour faciliter la concrétisation de leurs projets ;
 
 <!-- p. 201 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 201 -->
 
 - L’animation du réseau des acteurs territoriaux de la crise (préfectures et zones de défense et de sécurité), notamment l’organisation de séminaires et webinaires nationaux ;
 
@@ -7300,7 +7115,6 @@ Le montant programmé est destiné au renouvellement du parc automobile des serv
 La mise en service de nouvelles applications répond aux besoins de la Sécurité civile de disposer d’outils numériques efficients dans le cadre de leurs missions. Au-delà des contraintes habituelles de sécurité, l’accent est désormais mis sur le caractère interopérable des nouvelles applications ainsi que sur la valorisation des données produites, dans un but de pilotage de l’activité, opérationnel pour les services métier, stratégique au plus haut niveau de la DGSCGC et du ministère de l’Intérieur. Cette modernisation technique et fonctionnelle nécessite des efforts particuliers en termes d’accompagnement au changement. Les coûts liés à la formation spécifique des agents sont inclus dans l’enveloppe prévue.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Services d’hébergements (0,89 M€ en AE et 0,91 M€ en CP)
 
@@ -7328,7 +7142,6 @@ Le financement de l’INPT s’appuie sur des recettes collectées auprès des s
 Le montant de la subvention 2026 correspond à la trajectoire 2023-2027 de financement de l’opérateur et doit permettre de financer notamment le système de collecte et de routage intelligent des communications (SECOURIR) porté par l’ANSC.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -7364,7 +7177,6 @@ Le plafond d’emplois de l’ANSC est stable par rapport à 2025, maintenu en 2
 Le schéma d’emplois de l’opérateur pour 2026 est nul.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -7397,7 +7209,6 @@ Par ailleurs, l’agence est également chargée du développement et du suivi d
 Opérateur de l’État, l’agence du numérique de la sécurité civile dispose de la particularité d’avoir une gouvernance partagée entre l’État et des représentants des SIS et des associations représentant les membres des conseils d’administration de ces établissements. Cette gouvernance partagée se matérialise par la composition de son conseil d’administration (5 membres de l’État, 5 membres représentants les SIS, dont les présidents de l’ADF et de l’AMF, associations des départements et des maires de France, et 1 membre représentant le personnel) et par la qualité des signataires du contrat d’objectif et de performance (COP) qui détermine la stratégie de l’établissement (le ministre de l’intérieur, les présidents de l’ADF et de l’AMF, le président du conseil d’administration de l’ANSC et le directeur de l’agence).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 Conformément aux dispositions du décret constitutif de l’agence, le conseil d’administration est chargé de fixer les orientations stratégiques et budgétaires de l’ANSC. Chaque tenue de séance du conseil d’administration est l’opportunité notamment d’acter l’installation et les règles relatives à l’organisation de la vie de l’agence, les conditions de réalisation et de déroulé des projets.
 
@@ -7422,7 +7233,6 @@ Cette méthode de travail a permis de déployer NexSIS de manière opérationnel
 En vue des déploiements de 2026, l’agence à engager dès 2025 des activités de déploiement dans de nombreux SIS. Ces travaux continueront sur l’année 2026. Ainsi, ce sont 23 SIS qui se rapprochent d’une mise en exploitation nominale au cours de l’année 2026. Ces SIS bénéficient de mise à l’épreuve du réel (MER) et progressent dans les cinq destinations de la méthodologie. Ils rejoindront les 20 SIS en exploitation nominale ; objectif d’ici à fin 2025. Par ailleurs, le cockpit, espace physique, virtuel et dématérialisé de prise en charge des SIS en production pour un accompagnement réactif et de proximité (en HO et HNO) poursuit sa fonction de préfigurateur d’un véritable Centre National d’Assistance aux utilisateurs de la Sécurité Civile (CNAU-SC) et continue sa montée en charge. Ainsi l’ANSC a définitivement transité dans son rôle d’exploitant de la solution NexSIS 18-112, exploitation sécurisée lui permettant de délivrer dans des conditions opérationnelles et sous astreinte des services utilisés par les SIS. Dans cette optique, l’ANSC consolide son organisation afin de répondre aux nouveaux besoins du projet et prendre en compte ces nouvelles activités d’exploitation et de déploiement, tout en poursuivant de nouveaux développements. La mise en production d’une vingtaine de SIS prévues au terme de l’année 2026 et le service d’infogérance rendu à la vingtaine de SIS déployés depuis 2023 nécessite la mise en œuvre de services de supervision et de soutien utilisateur répondant aux besoins techniques et fonctionnels.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 Ces perspectives requièrent, notamment comme acquise par l’agence, la participation de l’État dans le cadre des crédits votés en LOPMI. Ces perspectives requièrent également la participation financière au titre du préfinancement des SIS. Or, cette participation demeure toujours précaire en raison des engagements pris au cours des exercices précédents et des engagements à venir susceptibles d’être remis en cause du fait des contraintes financières qui pèsent également sur ces services.
 
@@ -7449,7 +7259,6 @@ De ce fait, la réception des crédits de la part de l’État en adéquation au
 Compte-tenu de la structuration des dépenses prévues sur 2026 et de la nature des recettes (investissement) attendues des services d’incendie et de secours, la dotation du programme 161 versée à l’ANSC est intégralement programmée au titre de la subvention pour charge de service public à hauteur de 11,1 M€.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 

@@ -77,7 +77,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - II - LA SITUATION FINANCIÈRE DE L’INCA, DERNIER OPÉRATEUR FINANCÉ À TITRE PRINCIPAL PAR LE PROGRAMME 204 — p. 46
@@ -103,7 +102,6 @@ Pour ce qui concerne les dépenses que la mission Santé finance ordinairement, 
 Alors que la Cour avait recommandé, au titre de chacun des deux exercices précédents, la mise en extinction du fonds de concours Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins, notamment parce qu’il entretenait une confusion des rôles entre Santé publique France et le ministère chargé de la santé, cette procédure a de nouveau été reconduite en 2023 et fait l’objet de demandes de reports de crédits au titre de l’exercice 2024. Toutefois, les dépenses effectuées dans le cadre de ce fonds de concours continuent de décroître significativement. Elles sont essentiellement consacrées au développement des systèmes d’information contribuant à la gestion de crise et à la communication à destination des citoyens. L’échéancier d’arrêt progressif des dépenses, établi par le ministère chargé de la santé au premier trimestre 2024, doit désormais permettre de clôturer ce fonds de concours dans la prochaine loi de finances.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Sur ses autres postes, l’exécution du programme 204 montre une diminution des dépenses par rapport à, l’année 2022, qui avait été marquée par les conséquences financières de la condamnation de l’État à rembourser une part des indemnités versées par les laboratoires Servier aux victimes du Médiator.
 
@@ -144,7 +142,6 @@ Le programme 378 – Carte vitale biométrique, créé au cours de l’exercice 
 [^1]: 1 Dans le détail, - 63 % au titre du programme 204, hors dépenses imputées sur le fonds de concours dédié aux dépenses de gestion de la crise sanitaire, et + 12 % au titre du programme 183, soit une diminution totale équivalant à 27 % des crédits de la mission exécutés en 2012. 2 AME dite « humanitaire », aide médicale pour les personnes gardées à vue et pour les personnes placées en centre de rétention administrative. 3 Les crédits ouverts (20 M€) n’ont été exécutés qu’à hauteur de 4,3 M€. Ils ont été versés au GIE Sésam-Vitale au titre des développements informatiques et du déploiement de l’application carte Vitale (ApCV), dispositif
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 De manière marginale, la mission présente, en plus des crédits relevant des titres 3 (dépenses de fonctionnement et subventions pour charges de service public) et 6 (dépenses d’intervention), des crédits relevant du titre 2 (dépenses de personnel) qui contribuent au processus de délivrance des certifications professionnelles dans le champ sanitaire.
 
@@ -179,7 +176,6 @@ Sur le programme 204, les crédits ont été programmés à hauteur de 216 M€,
 [^6]: 6 En l’absence de précision, tous les montants de crédits cités sont des CP. 7 Au sein des personnes ayant des droits ouverts au titre de l’AME, les « consommants » sont ceux qui ont effectivement bénéficié de soins ou de produits de santé.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 À périmètre constant, les crédits programmés ont augmenté de 3,4 M€ en 2023, soit + 1,6 %. Les crédits consacrés à la politique de santé mise en œuvre en administration centrale, programmés à hauteur de 54,5 M€, progressent de 13,7 M€ par rapport à la LFI 2022 (+ 33,6 %). Cette évolution s’explique par une augmentation de 7 M€ des dépenses liées aux systèmes d’information, principalement au titre du financement de l’entrepôt national de données de biologie médicale et désormais dénommé LABOéSI. La politique de prévention en santé8 a par ailleurs bénéficié de 4 M€ supplémentaires. Enfin, 2 M€ ont été budgétés au titre des suites de la crise sanitaire, en prévision de l’extinction du fonds de concours prévu à cet effet.
 
@@ -192,7 +188,6 @@ Le montant des autorisations d’engagement (AE) de la mission est inférieur à
 [^10]: 10 Les crédits consacrés au remboursement de cette dette ont été engagés en totalité en 2015 à hauteur de 26,6 M€ Un premier versement a été réalisé en 2016 pour 1,4 M€, les annuités versées à compter de 2017 s’établissant à 1,3 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 ###### Graphique n° 2 : décomposition des hypothèses de programmation de la mission Santé (en M€)
 
@@ -234,7 +229,6 @@ Source : DSS, DGS
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### B - Les visas et avis du CBCM
 
@@ -261,7 +255,6 @@ Pour le programme 379, le CBCM a émis un avis favorable à la programmation et 
 Les crédits ouverts en LFI 2023 prévoyaient 1 220 M€ sur le programme 183, dont 1 141 M€ pour l’AME de droit commun, soit un accroissement de 12,2 % à champ constant par rapport à la LFI 2022 (+ 13,2 % sur le périmètre de l’AME de droit commun).
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 La programmation, établie en mai 2022 en vue du PLF 2023, reposait sur l’hypothèse d’un retour à l’évolution tendancielle observée avant la survenance de la crise sanitaire et d’un accroissement du nombre de personnes ayant effectivement bénéficié de soins hospitaliers. Elle anticipait aussi la fin de l’application de la garantie de financement de hôpitaux, remplacée depuis lors par la « sécurisation modulée à l'activité », l’augmentation de la dépense moyenne en prestations hospitalières du fait des revalorisations tarifaires intervenues dans le cadre du « Ségur de la santé », et la hausse du point d’indice de la fonction publique hospitalière.
 
@@ -280,7 +273,6 @@ Faisant suite à la garantie de financement appliquée à compter du 1er mars 20
 [^11]: 11 Les tendanciels sont appliqués à la consommation estimée pour 2023 au titre de chacun des postes de dépense, elle-même fondée sur l’observation des dépenses réelles intervenues en 2022. Le rebond de ces dernières dans le contexte de sortie de la crise sanitaire explique une large part des évolutions constatées entre les prévisions initiales respectivement inscrites aux PLF 2022 et 2023. 12 Ordonnance n° 2020-309 du 25 mars 2020 relative à la garantie de financement des établissements de santé et aux régimes complémentaires obligatoires de sécurité sociale. 13 Ordonnance n° 2020-1553 du 9 décembre 2020 prolongeant, rétablissant ou adaptant diverses dispositions sociales pour faire face à l'épidémie de Covid-19 ; arrêté du 24 août 2022 relatif à la garantie de financement des établissements de santé pour faire face à l'épidémie de la Covid-19 pour l'année 2022. 14 Loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023, article 44.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Transitoire dans son principe15, ce dispositif concerne l’activité de médecine-chirurgie-
 
@@ -301,7 +293,6 @@ Après avoir bénéficié, en 2022, d’une augmentation de 3,3 % de sa subventi
 [^15]: 15 Constituant une dérogation à l'article L. 162-22-3 du code de la sécurité sociale, la SMA est instituée pour la période allant du 1er janvier 2023 au 31 décembre 2025. 16 Au titre de 2023, le montant de référence est calculé sur la base du montant de la garantie de financement de l’établissement ayant prévalu en 2022, adapté au nouveau périmètre de la SMA. Ce montant est majoré d’un effet prix lié à l'évolution des tarifs des séjours et séances (pour 2/12e du prix 2022 et pour 10/12e du prix 2023). 17 C. Évin, P. Stéfanini, Rapport sur l’aide médicale de l’État, établi à l’attention du ministre de l’intérieur et de l’outre-mer, du ministre de la santé et de la prévention et de la ministre déléguée chargée de l’organisation territoriale et des professions de santé, décembre 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -320,7 +311,6 @@ La réserve de précaution a été répartie proportionnellement entre les BOP �
 [^18]: 18 Tamponné n° 8 du 23 mai 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t240 pages=18 -->
 - **Titre** : Tableau n° 2 : gestion de la réserve du programme 183 (en M€)
@@ -343,7 +333,6 @@ Les crédits mis en réserve sur le programme 204 ont été annulés à hauteur 
 [^19]: 19 La compensation s’élève au total à 106 000 €, en ajoutant l'impact du surgel de 1 % (13 000 €) intervenu au cours du second semestre 2023 ainsi que 28 000 € correspondant au différentiel entre le montant annuel du remboursement (1 328 000 €) et le montant budgété annuellement depuis 2016 (1 300 000 €).
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t138 pages=19 -->
 - **Titre** : Tableau n° 3 : gestion de la réserve du programme 204 (en CP, en M€)
@@ -376,7 +365,6 @@ Le fonds de concours créé pour les achats de crise
 Afin de réaliser des achats massifs avec réactivité et dans un contexte international très perturbé, le Gouvernement a fait le choix de confier à la direction générale de la santé (DGS), dans le cadre de la cellule de crise interministérielle logistique (CCIL), un rôle de passation de marchés et d’exécuteur de dépenses en complément de celui assuré par Santé Publique France.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 À cette fin, un fonds de concours a été créé20 sur le programme 204 et alimenté par Santé
 
@@ -387,7 +375,6 @@ Depuis sa création, 1 182 M€ ont été versés à ce fonds (700 M€ en 2020,
 [^20]: 20 Il s’agit d’un acte de gestion budgétaire, avalisé par l’arrêté du 27 mars 2020 qui constate le premier versement. 21 Convention relative à certaines modalités de gestion et règles applicables au fonds de concours signée le 14 septembre 2020 entre la DGS et Santé publique France.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 <!-- tableau id=p021-t138 pages=21 -->
 - **Titre** : Tableau n° 4 : des crédits initiaux 2023 aux crédits consommés (en M€)
@@ -418,7 +405,6 @@ Depuis sa création, 1 182 M€ ont été versés à ce fonds (700 M€ en 2020,
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### C - Une sous-exécution des crédits hors programme 379
 
@@ -448,7 +434,6 @@ Dès le stade du premier compte-rendu de gestion au CBCM, le 12 mai 2023, la DSS
 [^22]: 22 Désormais, les séries de facturation ne sont plus analysées selon un pas trimestriel mais mensuel. Elles sont de surcroît corrigées des variations saisonnières et des jours ouvrés. Ces évolutions, reconduites pour l’établissement de la prévision initiale de l’exercice 2024, devraient permettre d’établir les prévisions sur les dynamiques les plus récentes.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### 2 - Un programme 204 exécuté à 78 % des crédits disponibles
 
@@ -485,7 +470,6 @@ Dans la perspective de la clôture du fonds de concours Participations diverses 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### III - L’évolution de la dépense et de ses composantes
 
@@ -504,7 +488,6 @@ Le ministère chargé de la santé a rendu compte de la gestion du fonds à Sant
 [^23]: 23 Ce mouvement s’explique par diverses opérations techniques, notamment le retrait et le recyclage d’AE.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ###### Graphique n° 5 : évolution des dépenses du fonds de concours (en M€)
 
@@ -529,7 +512,6 @@ Comme en 2022, les dépenses réalisées au titre du fonds de concours en 2023 c
 S’agissant des systèmes d’information, le fonds de concours a permis de continuer à financer notamment LABOéSI (13,23 €, contre 47 M€ en 2022), et l’application « TousAntiCovid » (2,7 M€, contre 25 M€ en 2022).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : répartition des dépenses du fonds de concours en 2023
 
@@ -556,7 +538,6 @@ Si le montant des dépenses effectuées au titre du fonds de concours a signific
 [^24]: 24 Cour des comptes, Les dépenses publiques pendant la crise et le bilan opérationnel de leur utilisation, juillet 2021, La Documentation française, disponible sur www.ccomptes.fr. 25 L’avenant n° 7 du 26 octobre 2023 à la convention initiale conclue en septembre 2020 entre Santé publique France et le ministère des solidarités et de la santé prévoit une fin de convention au 31 mai 2024, les paiements pouvant s’étaler jusqu’au 31 mars 2023
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 #### B - Une augmentation des dépenses imputées sur les fonds de concours bénéficiant d’aides de l’Union européenne
 
@@ -575,7 +556,6 @@ Hors dépenses imputées sur les fonds de concours et sur le programme 379, les 
 [^26]: 26 La France ayant été retenue à la suite d’un second appel à projet publié sur le même périmètre (rescUE 2), 150 M€ supplémentaires abonderont ce fonds de concours en 2024. 27 Ils auraient dû être affectés au fonds de concours n° 1-1-00926 Contribution de la Commission européenne au financement d’actions en matière sociale ou de santé, rattaché au programme 124 de la mission Solidarité, insertion et égalité des chances. 28 Elles consistent notamment en des dépenses d’actions juridiques et contentieuses, en subventions à des organismes contrôlés par l’État (hors SCSP), et en certains marchés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Sur le programme 379, les dépenses se sont accrues de 56 % par rapport à l’exercice précédent (2 120 M€, contre 1 358 M€ en 2022), évolution liée à l’accroissement des recettes de la Facilité pour la relance et la résilience européenne (FRR) reversées à la sécurité sociale (1 930 M€, contre 1 125 M€ en 2022), conformément à l’échéancier prévisionnel convenu avec l’Union européenne29. Ces crédits ont été totalement reversés à la sécurité sociale (1 528,2 M€ pour l’assurance maladie et 402,2 M€ pour la CNSA).
 
@@ -602,7 +582,6 @@ Alors qu’aucune dépense n’avait été budgétisée par la LFI 2023 à ce ti
 [^29]: 29 Ces recettes sont prévues à hauteur de 5,7 Md€ sur la période 2021-2026 (dont 906,9 Md€ pour 2024, 434 Md€ pour 2025 et 519,4 Md€ pour 2026). Elles ont vocation à contribuer aux investissements programmés au titre du Ségur de la santé. Ces derniers, représentent une enveloppe de 6 Md€, consacrée au soutien aux projets d’investissement dans les établissements de santé (2,5 Md€) et médico-sociaux (1,5 Md€), ainsi qu’aux projets d’amélioration des outils numériques en santé (2 Md€). Ils sont regroupés au sein d’un plan national de relance et de résilience (PNRR), intégré au plan France Relance. Le PNNR fait l’objet d’une présentation et d’un suivi distincts visant à répondre aux exigences de contrôle applicables aux financements européens. 30 Ces vaccins, valorisés à hauteur de 196 M€ au total, ont bénéficié à 15 pays, dont plus d’un tiers à l’Éthiopie. 9,4 millions de doses ont été données au titre de Covax et 1,4 millions au titre de dons bilatéraux directs.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t138 pages=29 -->
 - **Titre** : Tableau n° 8 : évolution des dépenses de la mission en CP (en M€)
@@ -637,7 +616,6 @@ Près de la moitié des restes à payer concernent le remboursement du prêt de 
 Enfin, les autres restes à payer s’établissent à 14 M€ comprenant, pour les plus significatifs, le financement du programme Phare visant à optimiser la politique des achats des établissements de santé (2 M€, dont 1,16 M€ correspondant à des commandes passées en décembre 2023), et divers engagements pluriannuels contractés par la DGS et la DGOS auprès d’établissements publics et de bureaux d’études et de conseil.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour leur part, les restes à payer relatifs aux fonds de concours rattachés au programme 204 s’établissent à 20,5 M€ au 31 décembre 2023, contre 20,7 M€ en 2022. Ceux relatifs à la mise en œuvre du projet RescUE (15,5 M€) ont été compensés en partie par la diminution des restes à payer relatifs au financement de l’académie de santé de l’OMS (3,6 M€ 2023, contre 6,7 M€ en 2022), aux dépenses réalisées au titre du fonds de concours Covid-19 (5 M€, contre 20,7 M€ en 2022), ainsi qu’au financement des systèmes d’information en santé (5 M€, contre 6,7 M€ en 2022).
 
@@ -671,7 +649,6 @@ Trois mouvements de crédits sont ainsi intervenus : le premier, de 2 M€ a ét
 [^31]: 31 Crédits disponibles après mise en réserve de 1,5 M€ sur les 48,1 M€ ouverts en LFI 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Les projets d’investissement de l’agence constituent aussi un facteur de risques en dépenses pour l’avenir. La programmation affinée des travaux de modernisation des infrastructures hospitalières a entraîné, en 2023, une révision très importante de l’estimation de leur coût, à 32,5 M€ pour Futuna et 82 M€ pour Wallis, soit un cumul des projets de près de 115 M€, équipements inclus (contre 45 M€ initialement prévus en 2021). Dans ses réponses à la Cour, le contrôleur budgétaire et comptable ministériel relève à ce titre que l'annonce du démarrage des travaux de construction de l'hôpital de Futuna est encore entourée d'incertitudes quant à la disponibilité complète des financements.
 
@@ -682,7 +659,6 @@ S’agissant de l’indemnisation des victimes de la Dépakine, l’impact finan
 [^32]: 32 À la clôture des comptes 2023 de l’agence, les charges de personnel s’établissaient à 24,8 M€, contre 22,5 M€ au titre de l’exercice 2022, soit + 10 %. 33 Il y a eu 784 évacuations sanitaires en 2023, dont 36 vers la métropole, contre respectivement 791 et 64 en 2022, pour un coût total de 20,9 M€, contre 20,4 M€ en 2022. Le coût moyen d’une évacuation sanitaire s’établit donc à 26 709 € (soins et transports), contre 25 770 € en 2022. 34 La direction de l'agence de santé s’est dotée fin 2023 de nouveaux progiciels de gestion des ressources humaines et financière et s'est engagée à établir un plan de maîtrise de la masse salariale et des évacuations sanitaires. En ce qui concerne ces dernières, il est prévu la mise en place d'une comptabilité d'engagement par patient, un suivi hebdomadaire de l'activité et de la facturation, une négociation des tarifs appliqués par les prestataires extérieurs au territoire, une veille de l'application intégrale des règles de prise en charge par l'assurance maladie sur le territoire hexagonal et un suivi et une négociation concernant les coûts de transport et de transfert. Parallèlement, un travail d'analyse de l'évolution de la masse salariale est engagé et des organisations cibles vont être revues pour chaque service. 35 En application, d’une part, du décret n°2020-1691 du 25 décembre 2020 pris au visa des articles L. 3131-15 et L. 3131-16 du code de la santé publique, puis de l’arrêté du 1er juin 2021, pris au visa de l’article L 3131-1 du code de la santé publique et d’autre part, en application des articles 12 à 19 de la loi n° 2021-689 du 5 août 2021 relative à la gestion de la crise sanitaire.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Concernant l’AME, après une évolution constatée de 13 % en 2023, la LFI 2024 prévoit une quasi stabilisation de la dépense (1 208 M€) par rapport à la LFI 2023 (+ 5 % par rapport à l’exécuté 2023). En particulier, la dépense d’AME de droit commun s’établirait à 1 137 M€. Cette prévision repose sur l’hypothèse d’un retour à la tendance de long terme, avec une évolution du nombre de bénéficiaires retrouvant la moyenne observée au cours de la décennie passée. La dépense moyenne de prestations hospitalières et des soins de ville se stabiliserait, tandis que celle relative aux produits de santé diminuerait de 3 %.
 
@@ -697,12 +673,10 @@ Selon le rapport sur l’impact environnemental du budget de l’État annexé a
 Pour le programme 379, si les crédits budgétisés en 2023 ont pour objet des investissements pouvant avoir, par nature, une incidence sur l’environnement, cet effet a toutefois été considéré comme « neutre » car trop indirect du fait de la nature de l’instrument budgétaire concerné – un outil technique de transfert de crédits à la sécurité sociale. Cette approche rejoint le principe de prudence sur lequel repose la méthodologie de budgétisation environnementale. Selon cette dernière, l’absence de données suffisamment fiables et explicites sur l’impact favorable ou défavorable d’une dépense inviterait cependant à retenir une « non cotation » plutôt qu’une cotation « neutre ».
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 S’agissant du programme 204 – Prévention, sécurité sanitaire et offre de soins, seules les dépenses liées à la prévention des risques environnementaux et alimentaires (29,9 M€ en LFI 2023) ont été considérées comme présentant une incidence environnementale et cotées comme favorables. Elles portent notamment sur le plan chlordécone, le plan national santé environnement et la future stratégie nationale pour l'alimentation, la nutrition et le climat. Comme la Cour le relevait en 2022, les acteurs peinent toutefois à se saisir de ces résultats pour en tirer des conséquences opérationnelles en matière de gestion budgétaire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -744,7 +718,6 @@ L’accroissement de plus de 130 M€ des dépenses du programme 183 tient exclu
 Selon la facturation établie par l’assurance maladie au titre de 2023, la dépense totale réalisée au titre de l’AME de droit commun s’établit à 1 096 M€, légèrement en-deçà des prévisions formulées dans le cadre du PLF 2023 (1 141 M€ programmés, soit - 4 %). Cet écart est principalement lié à la surestimation des dépenses anticipées au titre de 2022 et portées en base de calcul de la prévision budgétaire 2023 (- 32 M€ par rapport à la dépense effectivement facturée par la Cnam). Le reste de l’écart (- 13 M€) s’explique par une évolution des dépenses moins dynamique que prévu.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t213 pages=36 -->
 - **Titre** : Tableau n° 11 :  dépenses d’AME de droit commun prévues et effectivement facturées au titre de l’année 2023 (en M€)
@@ -809,7 +782,6 @@ En 2023, les dépenses hors fonds de concours du programme 204 ont connu une bai
 [^36]: 36 L’incidence financière de cette mesure ne pourra être connue qu’à l’issue des analyses réalisées par l’ATIH sur la base des données comptables définitivement arrêtées en mars 2024. 37 Ex. : condition de séjour irrégulier de trois mois pour bénéficier de l’AME (entrée en vigueur au 1er janvier 2020), obligation de dépôt physique de la primo-demande à la Cpam (mesure suspendue en janvier et février 2022 du fait d’une nouvelle vague de contaminations), vérification du statut irrégulier des demandeurs de l’AME et des bénéficiaires de soins urgents au moyen de la base Visabio (entrée en vigueur au second semestre 2020). 38 En 2022, les dépenses afférentes avaient été particulièrement élevées, du fait de la condamnation de l’État dans le contentieux l’opposant aux laboratoires Servier.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les subventions pour charges de service public à destination des opérateurs connaissent une hausse à relativiser (65,8 M€, contre 62,6 M€ en 2022, soit + 5 %) : en 2022, la dernière part de la subvention de l’Inca n’avait pas été versée compte tenu de son niveau élevé de trésorerie. Par rapport à 2021, les dépenses sont en baisse de 3,7 %.
 
@@ -875,7 +847,6 @@ S’agissant de la compensation à la sécurité sociale du coût des dons de va
 Quant aux recettes de la Facilité pour la relance et la résilience européenne, ces dernières correspondent à une partie des mesures annoncées dans le cadre du Ségur de la santé (volet investissement) et intégrées au volet Cohésion du plan France Relance présenté en septembre 2020. Or la mission budgétaire Plan de relance, qui comprend notamment le programme 364 –
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Cohésion, a été créée en 2021 afin d’assurer le suivi des crédits financés par l’État au titre du plan France Relance. Il paraît donc singulier de ne pas y avoir intégré l’action du programme 379 portant sur la compensation par l’État à la sécurité sociale des investissements qu’elle finance au titre de ce même plan.
 
@@ -932,7 +903,6 @@ Le Gouvernement a engagé une revue des dépenses, portant à la fois sur les cr
 [^41]: 41 Dont 1 400 M€ au titre du volet « numérique en santé » en tant que tel, et 600 M€ au titre du volet médico-social.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### VI - Les crédits consacrés aux jeunes de 15 à 25 ans
 
@@ -961,7 +931,6 @@ dans le champ de la prévention des mutilations sexuelles féminines, dans le ca
 Enfin, le programme 204 soutient des études visant à améliorer la connaissance de la santé de cette population, à l’exemple du soutien à l’étude santé des jeunes sous protection judiciaire de la jeunesse, pilotée par le ministère de la justice.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1023,7 +992,6 @@ Les dépenses fiscales rattachées à la mission Santé représentent en 2023 un
 D’un montant de 1,15 Md€ selon les projets annuels de performances annexés au PLF 2023, la majeure partie de ces dépenses fiscales est issue des exonérations partielles ou totales d’impôt sur le revenu des indemnités temporaires servies aux victimes d’accidents du travail et de maladies professionnelles (487 M€ en 2023) et des indemnités journalières de sécurité sociale servies au titre des maladies « longues et coûteuses » (560 M€ en 2023).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les travaux menés dans le cadre des conférences fiscales ont conduit à la suppression en 2015 de l’exonération des plus-values réalisées à l'occasion de la reconversion des débits de boissons, et au rattachement au programme 204 de la mesure relative à déduction forfaitaire de 3% déclarée par les médecins conventionnés. Toutefois, des mesures examinées en conférence fiscale en 2020 ont été reportées, à l’instar de la suppression de la mesure relative au taux de 10 % (7 % avant 2014) pour les prestations de soins dispensées par les établissements thermaux autorisés, au motif que le secteur avait été fragilisé par la crise sanitaire.
 
@@ -1078,7 +1046,6 @@ L’Inca a connu en 2023 une stabilisation des emplois sous plafond, à 131 ETPT
 [^43]: 43 Notamment le déploiement d’un dispositif d’accompagnement de la généralisation de la vaccination contre les papillomavirus humains, le renforcement de la campagne de sensibilisation au dépistage du cancer colorectal, l’avancement du calendrier de l’initiative Cancer Grand Challenges, la prise en compte du résultat effectif des différents appels à projets, le report du marché d’évaluation du programme pilote de dépistage du cancer du poumon et les nouveaux engagements pluriannuels concernant l’hébergement des sites informatiques de l’Inca et de la plateforme des données en cancérologie : renouvellement des marchés d’hébergements, avec des coûts supplémentaires importants sur l’année 2023 (+ 1,1 M€ en CP) et des engagements à prendre sur plusieurs années (+ 2,7 M€ en AE).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t213 pages=48 -->
 - **Titre** : Tableau n° 19 : évolution des emplois réalisés de l’Inca (en ETPT)
@@ -1126,7 +1093,6 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SANTÉ
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t138 pages=50 -->
 - **Titre** : Tableau n° 21 : dépenses fiscales du programme 204 depuis 2012 (en M€)
@@ -1170,7 +1136,6 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SANTÉ
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1183,7 +1148,6 @@ La Cour formule la recommandation suivante :
 # Annexes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1218,7 +1182,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 |  |  | Le poste « produits de santé » connaîtrait encore une baisse de la dépense moyenne : -3 %. Le taux de consommants retrouverait son niveau de long terme progressivement et progresserait de +0,5 % en 2024, résultant à -1,1 % de taux d’évolution globale du poste « produits de santé » (après prise en compte de l’évolution du nombre de bénéficiaires de +1,2 %) par rapport à la prévision 2023 sous-jacente à la LFI 2024. Enfin, le poste « prestations hospitalières » se caractériserait par une évolution légèrement moins importante de la dépense moyenne par rapport à 2023, soit +0,3 %, tandis que le taux de consommants serait encore dynamique pour retrouver sa tendance d’avant-crise, soit +6,4 % en 2024. Au total, le taux d’évolution global du poste « prestations hospitalières » s’élèverait à +8 % en 2024 par rapport à la prévision 2023 sous-jacente à la LFI 2024, après prise en compte de l’évolution du nombre de bénéficiaires de +1,2 %. | consommation effective des soins pris en charge par l’AME et les écarts à la prévision ne sont toujours pas explicités. |

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l'État
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -126,7 +123,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -167,7 +163,6 @@ Au terme de l’ensemble de ces opérations, l’État détenait 24,1 % du capit
 b) la cession par l’État (via SOGEPA) à Bpifrance de la totalité des titres PSA détenus par l’État (représentant environ 12,7 % du capital) pour 1 920 M€. Le produit de cession imputé sur le CAS PFE s'est élevé à 1 900 M€ à l'issue d'une réduction de capital de SOGEPA à due concurrence ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 c) un versement du budget général de 1 500 M€ après ouverture de crédits sur le Programme 134 par le décret d'avance n° 2017-1182 du 20 juillet 2017. En effet, bien que l’État a pu réaliser 3 200 M€ de cessions au cours du premier semestre 2017 (soit 65 % du montant prévu en loi de finances initiale), les conditions de marché n’ont pas permis de procéder aux cessions de participations suffisantes pour disposer sur le CAS PFE d’un solde permettant de couvrir l’ensemble des dépenses relatives à la refondation de la filière nucléaire avant la fin juillet ;
 
@@ -190,7 +185,6 @@ Les autres recettes du compte, pour un montant de 627 M€, sont principalement 
 - Enfin, à l’initiative du Ministère des affaires étrangères, et après validation par les conseils d’administration des sociétés concernées, il a été décidé de céder la société Canal France International (CFI), jusqu’alors détenue par France Télévisions et Arte France, à France Médias Monde (FMM). Pour permettre à FMM de financer l’opération, il a été décidé d’augmenter le capital de FMM pour un montant de 1,86 M€, soit le montant de l’acquisition. Il a été procédé corrélativement à une réduction de capital de France Télévision pour 1,4 M€ (décidée lors de l’assemblée générale de l’actionnaire unique du 20 juin 2017) et d’Arte France pour 0,46 M€, 25 % de cette somme revenant à l’État (décidée lors de l’assemblée générale extraordinaire du 29 juin 2017).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 11 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -233,7 +227,6 @@ Ligne 03 Le reversement de dotations en capital et de produits de réduction de 
 Le calendrier et les montants de ces opérations n'étaient pas connus lors de l’élaboration du PLF 2017.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 Ligne 04 Cette ligne couvre les remboursements en principal des avances d'actionnaire. A ce titre, deux remboursements avaient été identifiés lors de la préparation  de la loi de finances pour 2017 :
 
@@ -262,7 +255,6 @@ Ligne 06 Les versements du budget général ont été effectués pour un montant
 Seule cette dernière opération était connue au moment de l'élaboration du PLF 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Participations financières de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -286,7 +278,6 @@ Seule cette dernière opération était connue au moment de l'élaboration du PL
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -304,7 +295,6 @@ Seule cette dernière opération était connue au moment de l'élaboration du PL
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Participations financières de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -319,7 +309,6 @@ Seule cette dernière opération était connue au moment de l'élaboration du PL
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l'État
 
@@ -335,7 +324,6 @@ Seule cette dernière opération était connue au moment de l'élaboration du PL
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -362,7 +350,6 @@ Dans ce contexte, la finalité du programme est de contribuer à la meilleure va
 Outre ces objectifs, l’APE assure un suivi renforcé des résultats et des perspectives des entreprises, de leur stratégie, et notamment de leurs opérations de croissance externe sous des aspects économiques, industriels et sociaux. Les activités correspondantes sont décrites dans le rapport annuel sur l’État actionnaire, rédigé chaque année par l’APE, en application de l’article 142 de la loi sur les nouvelles régulations économiques (NRE).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Opérations en capital intéressant les participations financières de l'État RAPPORT ANNUEL DE PERFORMANCES Programme n° 731 19 -->
 
 Du fait de son inscription dans un compte d’affectation spéciale, ce programme n’appréhende pas les moyens humains et de fonctionnement utilisés par l’APE, qui sont retracés dans le programme « Stratégie économique et fiscale » de la mission « Économie ». Par conséquent, ceux-ci ne sont pas placés directement en regard des objectifs fixés et des résultats obtenus. La présentation de ces moyens figure également dans le rapport annuel sur l’État actionnaire, produit par l’APE et annexé chaque année au projet de loi de finances.
 
@@ -383,7 +370,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR 2.2 Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -432,7 +418,6 @@ Mode de calcul : les données contribuant à la formation de l'endettement net, 
 La colonne «Réalisation» en 2017 n'a pu être renseignée à la date du présent rapport, les comptes combinés 2017 des entités relevant de l’APE étant arrêtés à fin juin 2018. Les résultats 2017 seront communiqués dans le PAP 2019.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 ### INDICATEUR 1.3 Taux de rendement de l'actionnaire
 
@@ -473,7 +458,6 @@ Parmi les valeurs du portefeuille ayant le plus progressé, il convient de disti
 (*) Y compris acomptes sur dividendes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### OBJECTIF N° 2
 
@@ -535,7 +519,6 @@ Trois types de placements, qui présentent des degrés de complexité et de mobi
 Il est égal à : Montant total des coûts / Montant total des recettes de cessions
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -550,7 +533,6 @@ Les cessions prises en compte sont les suivantes :
 Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la majorité des cessions – l’État ne rémunère les syndicats bancaires que sous la forme d’un partage de la surperformance (prix de cession effectif au-dessus du prix garanti par le syndicat). Lorsque le prix de cession correspond à celui qui était garanti contractuellement, la commission est nulle.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -599,7 +581,6 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 25 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -640,7 +621,6 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -661,7 +641,6 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 (*) y.c. FDC et ADP
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 27 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -690,7 +669,6 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -728,7 +706,6 @@ Le taux bas (0,1 %) des commissions de placement provient de ce que – dans la 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 <!-- tableau id=p029-t161 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -764,7 +741,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -805,7 +781,6 @@ L’État actionnaire avait au préalable accordé à la société Areva SA une 
 Afin de contribuer au renforcement des fonds propres de l’AFD, l’État s’est engagé conformément à l'avenant n° 1 en date du 19 mars 2015 à la Convention signée en 1998 à souscrire à hauteur de 840 M€ à des titres de fonds propres additionnels de catégorie 1 à émettre par l’AFD en plusieurs tranches. Après deux souscriptions à hauteur de 560 M€ en 2015 et 2016, il a été décidé, au regard des besoins de financement du CAS PFE en 2017 de répartir la troisième souscription prévue en 2017 pour 280 M€ en deux tranches, dont 160 M€ en 2017 (et 120 M€ en 2018).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 #### Laboratoire français de Fractionnement et de Biotechnologies (LFB)
 
@@ -842,7 +817,6 @@ La France a pris l’engagement de contribuer aux recapitalisations des banques 
 - la 1re libération de l'augmentation de capital de 2015 de la Société Interaméricaine d’Investissement à hauteur de 4,29 M€ ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - la 3e libération de l’augmentation de capital de 2010 de la Banque Ouest Africaine de Développement à hauteur de 0,487 M€.
 
@@ -878,7 +852,6 @@ Dans le cadre de l’arrêté du 12 juillet 2017 autorisant l’acquisition de t
 L’État, le Commissariat à l'énergie atomique et aux énergies alternatives (CEA), DCNS et Areva ont signé le 15 décembre 2016 un contrat d’acquisition et de cession d’actions relatif à la vente par Areva de sa participation majoritaire au capital de la Société Technique pour l’Énergie Atomique - Areva TA. Cette opération avait pour objectif la consolidation de la filière française de propulsion nucléaire navale, dont le CEA ainsi que DCNS et Areva TA sont les principaux acteurs et qui constitue un des piliers de la force de dissuasion nucléaire française. L’État a donc acquis, le 29 mars 2017, 55 708 actions de la  Société Technique pour l’Énergie Atomique pour un montant de 281,31 M€. L’État est désormais actionnaire majoritaire à hauteur de 50,3 % du capital, le CEA et DCNS détiennent chacun 20,3 % du capital et EDF conserve sa participation à hauteur de 9 %.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 #### Souscription au capital de la SCIC MEDNUM
 
@@ -912,7 +885,6 @@ La prévision sur cette action est établie de façon notionnelle sur un montant
 En 2017, deux appels de fonds ont été émis par Bpifrance Investissement au titre du Fonds de fonds technologique 3 (FFT3) à hauteur de 0,75 M€ et au titre du Fonds public pour le capital-risque 2000 (FPCR 2000) à hauteur de 0,15 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p034-t174 pages=34 -->
 - **Titre** : ACTION N° 05 Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État
@@ -961,7 +933,6 @@ Conformément aux dispositions du contrat de prêt et de consommation d’action
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l'État et d'établissements publics de l'État
 
@@ -977,7 +948,6 @@ Conformément aux dispositions du contrat de prêt et de consommation d’action
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -996,7 +966,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1045,7 +1014,6 @@ Mode de calcul : l’indicateur mesure la part des recettes du compte affectée 
 Le ratio de 1 % tel qu'affiché résulte d'un montant de désendettement (100 M€) relativement faible du fait des réinvestissements de grande ampleur réalisés en 2017, soit 8,53 Md€ principalement consacrés à la refondation de la filière nucléaire et à la souscription de l’État à l'augmentation de capital d'EDF.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1080,7 +1048,6 @@ Le ratio de 1 % tel qu'affiché résulte d'un montant de désendettement (100 M�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 39 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1105,7 +1072,6 @@ Le ratio de 1 % tel qu'affiché résulte d'un montant de désendettement (100 M�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1124,7 +1090,6 @@ Le ratio de 1 % tel qu'affiché résulte d'un montant de désendettement (100 M�
 (*) y.c. FDC et ADP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 41 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1145,7 +1110,6 @@ Le ratio de 1 % tel qu'affiché résulte d'un montant de désendettement (100 M�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1176,7 +1140,6 @@ Le ratio de 1 % tel qu'affiché résulte d'un montant de désendettement (100 M�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 43 -->
 
 <!-- tableau id=p043-t161 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1211,7 +1174,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 

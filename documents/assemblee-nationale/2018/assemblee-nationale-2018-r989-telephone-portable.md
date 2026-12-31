@@ -45,7 +45,6 @@ Voir le numéro :
 Assemblée nationale :  941.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
   - SOMMAIRE ___ Pages INTRODUCTION ........................................................................................................... — p. 5
@@ -69,7 +68,6 @@ Assemblée nationale :  941.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # INTRODUCTION
 
@@ -78,7 +76,6 @@ La Commission des Affaires culturelles et de l’Éducation est aujourd’hui sa
 Venant mettre en œuvre un engagement pris par le Président de la République lors de sa campagne, la présente proposition de loi pose le principe de l’interdiction du téléphone dans les écoles et collèges, tout en permettant des exceptions, notamment à des fins pédagogiques, expressément définies par le règlement intérieur de l’établissement.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 I.  LES ENJEUX DE L’UTILISATION DU TÉLÉPHONE PORTABLE À L’ÉCOLE
 
@@ -141,7 +138,6 @@ Si l’on ne dispose pas de statistiques précises auprès des jeunes de moins d
 (1) Baromètre du numérique 2017, publié par l’Agence du numérique, l’Autorité de régulation des communications électroniques (Arcep) et le Conseil général de l’économie, de l’industrie, de l’énergie et des technologies.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 - Au risque d’énoncer une évidence, il faut rappeler que désormais, le téléphone mobile, et plus particulièrement le smartphone, ne sert plus simplement à téléphoner, mais qu’il a une multitude d’usages, qu’il s’agisse de naviguer sur internet, de prendre des photos ou de faire des films, de visionner des vidéos, de télécharger des applications, ou encore d’échanger des messages écrits, par le biais de messages SMS ou de messageries instantanées (WhatsApp, Snapchat, Messenger…).
 
@@ -160,7 +156,6 @@ B.  LES QUESTIONS SOULEVÉES PAR CETTE ÉVOLUTION
 - Le large développement de l’usage des téléphones portables concerne surtout les collégiens, mais n’épargne pas les élèves d’école primaire, même si l’on ne dispose pas de données chiffrées précises. Or, l’usage des portables dans l’enceinte des établissements scolaires peut soulever de réelles difficultés dans les (1) Étude sur les données personnelles des jeunes sur internet réalisée par l’association Génération numérique et la Commission nationale de l’informatique et des libertés (CNIL) en juin 2017, auprès de 6 417 jeunes de 11 à 18 ans. (2) La loi relative à la protection des données personnelles, adoptée par l’Assemblée nationale le 14 mai dernier et dont le Conseil constitutionnel a été saisi le 16 mai dernier, fixe à 15 ans l’âge à partir duquel un mineur peut s’inscrire sur un réseau social sans que le consentement de ses parents ne soit requis.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 domaines pédagogiques et disciplinaires, et plus largement s’agissant du climat scolaire.
 
@@ -181,7 +176,6 @@ Les smartphones, par leurs fonctions d’appareil photo et vidéo et leur connex
 2015, Paper n 1350 du Centre for economic performance de la London School of Economics and political science. (2) Enquête de février 2018 réalisée par l’UFC-Que Choisir.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 et la diffusion des images ou vidéos sur les réseaux sociaux peut leur nuire et les affecter fortement.
 
@@ -200,7 +194,6 @@ L’Anses conclut en revanche à un effet possible de l’exposition aux radiofr
 Plusieurs études mettent en effet en évidence une association entre un usage intensif et inadéquat du téléphone mobile et des problèmes relationnels et émotionnels, des comportements à risque, des états dépressifs… – même si ces études ne permettent pas d’explorer les causes des associations observées. Comme le relève une publication de l’American Academy of Pediatrics d’octobre 2016, les enfants qui ont un usage intensif des écrans risquent davantage d’avoir des troubles du sommeil : l’exposition à la lumière des écrans, notamment la lumière bleue, et l’activité sur des écrans avant le coucher peuvent retarder l’endormissement et affecter la qualité du sommeil, en modifiant les niveaux de mélatonine des enfants. L’étude relève également que les enfants ayant une utilisation excessive des réseaux sociaux peuvent présenter des symptômes d’intérêt décroissant pour les relations dans la vie réelle ou des difficultés à réduire leur usage, soit une forme d’addiction. Un terme a d’ailleurs été forgé pour définir la peur d’être séparé de son téléphone mobile, à savoir la nomophobie (no mobile phone phobia).
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Outre ce risque de dépendance aux écrans, sont également évoqués des troubles de l’attention et de la concentration, ainsi qu’une agitation plus grande des enfants, le portable constituant une source de stress résultant de la sollicitation permanente des notifications. Ces problématiques n’épargnent les jeunes enfants, y compris les moins de trois ans. Les professionnels de la petite enfance tirent la sonnette d’alarme, en soulignant que la surexposition des tout-petits aux écrans constitue un enjeu majeur de santé publique, en ce qu’elle provoque chez eux des troubles de l’attention et du langage, et parfois de graves retards de développement. L’on peut rappeler à cet égard la recommandation formulée dès 2008 par le psychiatre M. Serge Tisseron, dite règle « 3-6-9-12 », relayée à partir de 2011 par l’Association française de pédiatrie ambulatoire (AFPA), pour limiter les risques associés à l’usage des écrans chez les enfants : pas d’écrans avant 3 ans, ou du moins les éviter le plus possible ; pas de console de jeu portable avant 6 ans ; pas d’internet avant 9 ans et internet accompagné jusqu’à l’entrée au collège ; internet seul à partir de 12 ans, avec prudence et avec l’encadrement des parents. Selon les informations recueillies par la Rapporteure, la direction générale de la santé élabore actuellement une saisine du Haut conseil de la santé publique portant sur la question des incidences, sur la santé des enfants, de l’exposition aux écrans.
 
@@ -213,7 +206,6 @@ Sont notamment intervenus lors de cette consultation Mme Sophie Rigal-Goulard, a
 Mme Sophie Rigal-Goulard a relevé que si l’interrogation autour de la surexposition de nos enfants aux écrans prenait aujourd’hui une résonance très importante, elle était latente dans notre société depuis de nombreuses années : le Québec a été en 2003 le berceau de l’expérience de 10 jours sans télévision, et ce même défi a été lancé à des enfants alsaciens en 2008. C’est cette expérience qui est à l’origine de l’ouvrage « Dix jours sans écrans », qui relate l’histoire d’une maîtresse de CM2 qui propose à ses élèves de relever le défi de rester dix jours sans écrans. La majorité des enfants accepte de le relever et le reste des indécis finit par être convaincu par l’expérience. Celle-ci implique de trouver des occupations pour pallier le manque et de faire participer les parents à cette « démarche de déconnexion ».
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 La première réaction des enfants est le plus souvent que « sans portable, c’est impossible » ; le défi est à leurs yeux inutile, voire insurmontable, mais leur regard change au cours de l’expérience. Ils réapprennent à s’occuper différemment et à communiquer avec leurs parents et leurs camarades. Au terme de l’expérience, les parents et les professeurs font part de leurs observations : les enfants dorment mieux, se concentrent plus facilement et interagissent davantage. Les enfants sont fiers d’avoir participé à cette expérience, qui est le déclencheur d’une prise de conscience des bienfaits de la déconnexion.
 
@@ -236,7 +228,6 @@ La mise en œuvre de cette disposition par les établissements scolaires n’a p
 (1) Article 183 de la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 encadrée par l’enseignant et qu’elle intervient à des fins pédagogiques – que ce soit dans le cadre de l’éducation au numérique ou pour certains apprentissages. Plusieurs interlocuteurs de la Rapporteure ont ainsi souligné que des professeurs recourent au téléphone portable dans les enseignements qu’ils dispensent mais qu’ils se trouvent en quelque sorte « hors la loi », ce qui n’apparaît pas satisfaisant.
 
@@ -249,7 +240,6 @@ La rédaction proposée permet également à mettre fin à l’interdiction de l
 La présente réforme constitue aussi l’occasion d’aborder la question de l’exposition des jeunes aux écrans et la forme de dépendance, voire d’addiction, qu’elle peut susciter. Si ce sujet concerne l’école, au regard de son impact sur les apprentissages par les élèves et sur le climat scolaire, il interroge au premier chef les parents, qui sont en règle générale ceux qui dotent leurs enfants d’un téléphone. Or en la matière, l’on observe une sorte d’inversion des rôles sur ce sujet, alors que les enfants ont souvent une meilleure maîtrise technique de ces équipements que leurs parents et que ces derniers n’ont pas nécessairement connaissance des informations et fonctionnalités auxquelles leurs enfants ont accès sur leur téléphone. La mesure proposée par le présent texte, à la mise en œuvre de laquelle les parents d’élèves seront associés lors de la révision du règlement, offre l’opportunité pour débattre de ce sujet au sein des familles.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Plus largement, une prise de conscience globale de notre société sur les dangers du numérique semble indispensable : elle implique de s’interroger sur le rôle que peuvent jouer les opérateurs de télécommunications et les constructeurs de smartphones, tablettes et autres objets connectés, ainsi que sur leur responsabilité, en tant que source d’informations pour les parents et les enfants.
 
@@ -272,14 +262,12 @@ Il est indispensable que l’éducation des élèves à l’usage du numérique 
 République.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 autres personnels éducatifs. Le comité d’éducation à la santé et à la citoyenneté (CESC) de chaque établissement a vocation à jouer un rôle actif en la matière, afin de favoriser le développement d’une cybercitoyenneté chez les jeunes. Une réflexion sur la définition d’un parcours d’éducation à la citoyenneté numérique pourrait être utilement engagée, sur le modèle du parcours d’éducation artistique et culturelle de l’élève rendu obligatoire par la loi précitée de refondation de l’école de la République de 2013.
 
 Plus largement, la diffusion des usages du numérique dans l'enseignement constitue un levier de modernisation et d'innovation pédagogique de notre système scolaire ; les établissements se sont engagés dans cette voie selon des modalités variables, liées pour partie aux investissements réalisés par les collectivités locales (acquisition de tableaux numériques et de tablettes, mise en place d’espaces numériques de travail – ENT–, expérimentation de la dématérialisation des manuels…). La présente proposition de loi ne doit nullement s’analyser comme un coup d’arrêt porté à cette évolution de fond ; au contraire, permettre l’usage pédagogique des téléphones portables lors des activités d’enseignement favorise la mise en œuvre de projets dits BYOD (Bring your own device) ou AVEC (apportez votre équipement personnel de communication), c’est-à-dire l’usage, dans le cadre scolaire, d’un équipement numérique personnel. À cet égard, développer et proposer aux élèves des apprentissages utilisant le smartphone permet de transformer ces appareils, objets d’opposition et de transgression pour les enfants, en matériel scolaire.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -300,7 +288,6 @@ Mme Cathy Racon-Bouzon, rapporteure. Monsieur le président, mes chers collègue
 Comme vous le savez, cette proposition de loi vient mettre en œuvre un engagement pris par le Président de la République lors de sa campagne ; l’objectif est que cette réforme s’applique à partir de la rentrée scolaire de 2018-2019, sous réserve bien évidemment du déroulement de nos débats à l’Assemblée, puis au Sénat.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Cette mesure s’inscrit dans une perspective plus large : si l’objectif est bien d’interdire l’utilisation du téléphone portable à l’école et aux collèges, à l’exception, pour l’essentiel, de ses usages pédagogiques, elle est indissociable d’un renforcement de l’éducation des enfants et des adolescents au numérique, et notamment à un usage responsable et éclairé d’internet et des réseaux sociaux. Tel est d’ailleurs l’objet d’amendements déposés sur le présent texte, qui visent à compléter ce principe d’interdiction du portable par un volet éducatif. Je souhaite préciser qu’il ne s’agit que d’une première étape, qui a vocation à être suivie d’une autre, afin de renforcer l’éducation au numérique : cette réflexion aura d’ailleurs vocation à tirer les enseignements des travaux de la mission d’information sur l’école dans la société du numérique, actuellement conduite par notre président, M. Bruno Studer.
 
@@ -315,7 +302,6 @@ Ensuite, d’un point de vue disciplinaire, la présence et l’usage de ces obj
 Plus largement, l’usage des téléphones à l’école, en dehors des cours, pèse sur le climat scolaire : les élèves s’enferment dans leur « bulle » pendant les récréations ou entre midi et deux ; les interactions entre élèves se réduisent, de même que leur activité physique. Plusieurs des personnes que nous avons auditionnées ont souligné que les ballons et les jeux étaient revenus dans la cour des établissements qui avaient interdit l’usage du portable pendant les récréations, et que le climat scolaire s’était considérablement amélioré.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Au-delà de ces enjeux, l’usage des téléphones portables par les enfants soulève également des questions de santé publique : certes, les effets – non plus que l’absence d’effets – de l’exposition aux radiofréquences sur la santé des enfants ne sont pas prouvés scientifiquement aujourd’hui. Pour autant, plusieurs études ont mis en évidence des liens entre un usage intensif par les jeunes des téléphones portables, et plus largement des écrans, avec des problèmes relationnels et émotionnels, des troubles du sommeil et de l’attention, des phénomènes de dépendance et d’addiction. Un terme, la « nomophobie », a d’ailleurs été créé pour désigner la peur excessive d’être séparé de son téléphone portable… Si ces risques n’épargnent pas les adultes, loin s’en faut, les enfants, du fait de leur moindre maturité, y sont particulièrement vulnérables.
 
@@ -332,7 +318,6 @@ La rédaction proposée permet par ailleurs de remédier à une faille du texte 
 Il me semble d’ailleurs utile de modifier le texte de l’article unique pour préciser dans la loi que l’interdiction ne s’applique pas lorsque le téléphone est utilisé à des fins pédagogiques – sachant qu’en application de la rédaction actuelle de la proposition de loi, c’est au règlement intérieur qu’il reviendrait de l’indiquer. Par ailleurs, le texte proposé ne vise que les téléphones portables, mais il serait opportun d’étendre l’interdiction à d’autres équipements, tels que les tablettes ou les montres connectées, pour éviter tout effet de substitution entre les équipements que les élèves apportent à l’école. Je vous proposerai une évolution sur ces points dans le cadre d’un amendement.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Comme dans le droit actuel, les dispositions de l’article L. 511-5 ne s’appliquent ni aux lycées ni aux établissements d’enseignement privés – au titre de leur autonomie d’organisation. Au total, ce sont environ 5,9 millions d’élèves en primaire et 2,6 millions de collégiens qui sont concernés.
 
@@ -345,7 +330,6 @@ Comme c’est le cas aujourd’hui, c’est aux enseignants et aux personnels é
 Le renvoi au règlement intérieur pour définir les lieux où, par exception, l’usage du portable est autorisé, doit permettre aussi d’impliquer toute la communauté éducative lors de la révision du règlement. Il est indispensable d’assurer l’appropriation de la réforme par les personnels de l’éducation nationale, mais aussi par les élèves et leurs parents ; c’est une condition de sa réussite. À titre d’anecdote, on m’a rapporté lors d’auditions que c’était parfois les parents qui étaient le plus attachés à ce que leur enfant puisse utiliser un portable à l’école, afin de pouvoir le joindre à tout moment… Pour ma part, je considère qu’il est essentiel que l’école reste un îlot protégé, réservé aux apprentissages et à la socialisation des enfants.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 En tout état de cause, et je souhaite insister sur ce point, cette mesure ne doit pas être considérée de façon isolée : elle doit être accompagnée par un renforcement de l’éducation des enfants à un usage responsable du numérique.
 
@@ -358,7 +342,6 @@ Enfin, cette mesure constitue l’occasion d’aborder la question de l’exposi
 M. Cédric Roussel. Monsieur le président, Madame la rapporteure, mes chers collègues, cette proposition de loi déposée par notre groupe, La République en Marche, vise à interdire l’usage du téléphone portable par les élèves dans les écoles maternelles, élémentaires et les collèges. Avant toute chose, je tiens à saluer le travail effectué au cours des auditions menées conjointement avec Mme la rapporteure, qui nous a permis d’interroger une quinzaine d’acteurs en une semaine – un véritable marathon qui s’est terminé hier soir. En plus de consulter la direction générale de l’enseignement scolaire (DGESCO), les associations de parents d’élèves et les syndicats d’enseignants et de chefs d’établissement, nous avons aussi auditionné l’Association des maires de France (AMF), l’Association des départements de France (ADF), ainsi que les constructeurs et les opérateurs de télécom. Au cours de ces auditions, de nombreux enseignants se sont alarmés du fléau et de la guerre sans fin que représentent les portables à l’école, dont l’usage se développe de façon très importante chez les élèves – en 2016, 93 % des 12-17 ans disposaient d’un mobile. Cette tendance gagne même l’école primaire, puisqu’on voit des écoliers en être dotés dès le CM1.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 La promesse de campagne du Président de la République consistant à interdire les téléphones portables dans les établissements scolaires a pour objectif d’empêcher les perturbations importantes engendrées par l’utilisation du téléphone mobile au sein des établissements scolaires. Comme l’a rappelé la rapporteure, interdire cet usage vise à répondre à des enjeux à la fois éducatifs et de vie scolaire. Si nos enfants sont trop souvent exposés à des contenus violents et à des images pornographiques, ils peuvent aussi être victimes de cyberharcèlement : cela commence, dès la cour de récréation, quand un enfant filme un de ses camarades et met la vidéo sur les réseaux sociaux. Selon une enquête réalisée par la Commission nationale de l’informatique et des libertés (CNIL), 63 % des 11-14 ans sont inscrits sur au moins un réseau social, et ils sont plus de quatre sur dix à mentir sur leur âge pour le faire – ces chiffres sont éloquents.
 
@@ -369,7 +352,6 @@ Cette proposition de loi est étroitement liée à la mission d’information su
 Un grand nombre d’établissements scolaires interdisent déjà le téléphone portable au-delà de la classe, c’est-à-dire dans les couloirs, voire dans la cour de récréation. Ceux qui ont fait ce choix apparaissent satisfaits, ils disent avoir constaté un effet bénéfique sur les apprentissages et la communication entre les élèves. C’est pourquoi une modification législative s’impose : l’inscription dans la loi apparaît nécessaire pour garantir une interdiction effective de l’usage du téléphone portable au sein des écoles et des collèges.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Mme Frédérique Meunier. Monsieur le président, mes chers collègues, cette proposition de loi déposée par le groupe La République en Marche et visant à interdire l’utilisation du téléphone portable dans les écoles et les collèges correspond à une promesse de campagne du candidat Emmanuel Macron. Il existe pourtant déjà une loi en la matière. En effet, la loi du 12 juillet 2010 prévoit que « dans les écoles maternelles, les écoles élémentaires et les collèges, l’utilisation durant toute activité d’enseignement et dans les lieux prévus par le règlement intérieur, par un élève, d’un téléphone mobile, est interdite ». Dans ces conditions, j’ai le sentiment que votre loi n’instaure pas une interdiction, mais crée au contraire les conditions d’une autorisation de l’usage du téléphone portable dans le cadre des enseignements. L’exposé des motifs de la proposition de loi tend à le confirmer en énonçant que cette interdiction ne porte pas sur les usages pédagogiques du téléphone portable s’inscrivant dans un projet éducatif précis et encadré par le personnel éducatif.
 
@@ -380,7 +362,6 @@ Le groupe Les Républicains souhaite obtenir des explications de la part de la m
 Sur le fond, le groupe Les Républicains considère que l’utilisation des téléphones mobiles dans l’enseignement doit faire l’objet d’études sérieuses avant d’être autorisée, ce qui n’est pas le cas à ce jour. Alors que l’addiction des jeunes aux smartphones et aux réseaux sociaux fait l’objet d’alertes, donner le feu vert à l’éducation nationale pour l’utilisation des téléphones pendant les enseignements, sans étude sérieuse sur le long terme, peut avoir des conséquences graves d’un point de vue éducatif, mais surtout en termes de santé. Il nous a été indiqué que cette dernière question ferait prochainement l’objet d’une concertation avec la ministre de la santé – ce qui confirme qu’il est question d’autoriser avant même d’avoir conscience des risques.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Dans le cadre des auditions, les agents du ministère de la santé nous ont fait savoir que le Centre international de la recherche sur le cancer (CIRC) considérait que les champs électromagnétiques de radiofréquences pouvaient être cancérigènes pour l’homme. Sachant cela, et en l’absence d’études définitives, le groupe Les Républicains ne cautionnera pas l’utilisation du téléphone portable à l’école dans le cadre des enseignements, qui présente le risque de déclencher des cancers chez nos enfants à l’école. Chacun doit être conscient du fait que ce risque est considérable, et qu’il est urgent d’attendre avant de modifier la loi.
 
@@ -393,7 +374,6 @@ Il va donc de soi que nous sommes favorables aux mesures allant dans le sens d�
 Outre ces aspects, d’autres considérations entrent en jeu, qui poussent à cette interdiction. En matière de santé publique, la réduction de l’activité physique aggrave le phénomène de surpoids, en progression chez les jeunes générations ; on note aussi une augmentation de la prévalence de la myopie en Europe – elle touche 47 % des 25-29 ans, soit le double d’il y a quarante ans –, ainsi qu’un l’effet sur le sommeil des enfants, qui se répercute sur leur développement physiologique.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Le texte préserve la possibilité d’un usage du téléphone portable, et des écrans en général, pour des activités pédagogiques ; en cela, il apporte une souplesse que nous saluons. Tous ces éléments vont donc dans la direction d’un usage plus raisonné du téléphone portable et des écrans, et l’école doit jouer ce rôle de mise à distance d’abord et de pédagogie ensuite, afin que l’apprentissage se fasse dans les meilleures conditions possible. Le groupe MODEM, qui a toujours fait de la réussite scolaire l’une de ses priorités, sera attentif à la mise en œuvre de cette mesure.
 
@@ -406,7 +386,6 @@ Enfin, il ne faut pas négliger l’enjeu de santé publique, tant les effets po
 Le dispositif de cette proposition de loi inverse la logique qui prévaut aujourd’hui. En effet, l’article L. 511-5 du code de l’éducation prévoit, dans sa rédaction actuelle, l’interdiction du téléphone portable durant les cours et dans les autres espaces scolaires, tels que la cour de récréation, si le règlement intérieur le spécifie. Avec la nouvelle rédaction, l’interdiction devient la norme dans tous les espaces, sauf si l’utilisation du téléphone portable est expressément autorisée par le règlement intérieur. Il s’agit d’une clarification bienvenue et que nous saluons, car elle renforcera la légitimité des directeurs d’établissements et des principaux de collèges et permettra de sécuriser leur action en ce sens.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Nous sommes cependant plus réservés sur la finalité de cette proposition de loi, dont nous comprenons qu’elle ne constitue qu’une étape : une autre proposition de loi visant à ouvrir le débat sur l’école numérique devrait en effet être examinée à l’automne prochain. Nous comprenons et partageons l’objectif d’un apprentissage à un usage raisonné du numérique, qu’il s’agisse de la formation d’un esprit critique face aux médias et aux fakes news ou de l’éducation civique au numérique, notamment face aux propos haineux sur internet et au harcèlement en ligne. Il est louable que l’école se saisisse de cette question en relation étroite avec les familles, tant la question d’une dépendance aux écrans intéresse toute la société et pas seulement nos enfants. Si nous abordons favorablement l’examen de ce texte, nous nous interrogeons sur l’opportunité d’une introduction massive des outils numériques dans les écoles. Nous demanderons au Gouvernement de clarifier sa position sur cette question en séance.
 
@@ -419,7 +398,6 @@ Après plusieurs fuites dans la presse, il avait été décidé, lorsque j’ét
 Mme Elsa Faucillon. Rappelons, pour commencer, que les perturbations dans les établissements scolaires ne sont pas toutes dues à l’utilisation du portable et que l’addiction aux objets connectés n’est pas l’apanage des adolescents – nous, députés, avons peu de leçons à donner aux enfants ! (Sourires.) Sans rien cacher des enjeux, des effets dangereux du portable sur la santé et des pratiques de harcèlement, nous devons aussi pouvoir parler de la créativité qu’il suscite chez les élèves et de son utilisation à bon escient – j’ai vu des collégiens organiser des maraudes citoyennes grâce à leur téléphone. Je pense aussi que ne pas faire la moindre distinction entre un enfant de cinq ans et un collégien de quinze ans, comme dans cette proposition de loi, c’est risquer d’infantiliser les adolescents.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 D’autres l’ont dit, le téléphone portable est, de fait, interdit à l’école maternelle et primaire et dans les collèges, sur les heures d’enseignement et dans les lieux définis par le règlement intérieur. La proposition de loi inverse l’interdit. Alors que le règlement intérieur prévoyait les lieux où le portable est interdit, il prévoira désormais les lieux où il est autorisé. Voilà tout le grotesque d’une démarche dont l’unique objet est de répondre à tout prix à une promesse de campagne, formulée alors qu’une loi existait déjà.
 
@@ -436,7 +414,6 @@ M. le président Bruno Studer. Veuillez poser votre question, cher collègue.
 M. Bertrand Sorre. De par mon expérience, je considère que cet objet empêche d’enseigner dans des conditions normales et qu’il est nécessaire de légiférer sur cette question.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 L’utilisation pédagogique est certes une plus-value mais elle peut être détournée par les enfants et les adolescents. Je souhaite savoir si, dans le cadre de vos auditions, vous avez pu questionner les jeunes sur leur vision de l’utilisation du portable dans le cadre scolaire ? Selon vous, cette utilisation doit-elle évoluer ?
 
@@ -451,7 +428,6 @@ Mme Stéphanie Rist. Les enfants accèdent aux écrans de façon massive, parfoi
 Une telle pédagogie doit porter sur l’usage social de ces outils, dans la mesure où les utilisateurs se détournent des relations sociales, sur l’usage éducatif, lorsque l’accès à internet met en jeu l’autorité et le rapport à l’adulte, ainsi que sur les enjeux sanitaires. Ces dernières années, le grand public a été alerté, parfois de manière catastrophiste, sur les conséquences pour la santé d’une exposition précoce et prolongée aux écrans. En raison de la relative nouveauté des terminaux mobiles et de l’attachement au bien-être des enfants, les peurs et les fantasmes permettent parfois la diffusion d’informations erronées. Des campagnes vidéo sur internet ont ainsi établi un lien direct entre écran et syndromes de type autistique, avant que cela ne soit démenti par la communauté scientifique. Ce genre de raccourci peut se reproduire.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Il est donc essentiel d’accompagner l’interdiction des portables dans les établissements d’une évaluation scientifique des conséquences sur leur usage sur la santé. Dans le cadre de vos travaux, avez-vous entendu parler de telles mesures ? Dans le cas contraire, que préconisez-vous ?
 
@@ -466,7 +442,6 @@ M. Pascal Bois. Sans présager de l’adoption des amendements, les modalités d
 Mme Constance Le Grip. Je veux aussi faire part de mon scepticisme sur l’utilité d’une telle proposition de loi, dans la mesure où la loi du 12 juillet 2010 interdit déjà les portables dans les établissements scolaires. Certes, j’ai compris qu’il s’agissait de substituer à cette interdiction une interdiction totale, hormis les moments où l’usage est autorisé… mais il y a là quelque chose qui s’apparente à une tentative quelque peu maladroite – ou très adroite ? – de forcer la mise en œuvre d’une proposition de campagne du candidat Emmanuel Macron. Lui-même a dû réaliser, après l’avoir formulée, que l’interdiction était déjà prévue par la loi !
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 Il n’est pas toujours satisfaisant pour le législateur de se trouver dans un exercice de redondance législative. Le Conseil constitutionnel comme le Conseil d’État appellent régulièrement notre vigilance sur les lois déclaratives, les lois bavardes, les lois qui se limitent à un énoncé de principes. Je suis donc très dubitative quand à cette réalisation d’une promesse de campagne.
 
@@ -483,7 +458,6 @@ Mme Céline Muschotti. Mon propos sera à la mesure de ce texte : bref. Je ne re
 Si j’ai bien compris, il s’agit de conforter les pratiques d’interdiction totale en prévoyant dans la loi que les règlements intérieurs devront désormais prévoir les lieux où l’utilisation du téléphone portable sera autorisée, plutôt que ceux où elle est interdite.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 À défaut de l’être par définition, je suis évidemment favorable par destination à cette interdiction, puisque le texte émane du groupe dont je suis membre et que cette interdiction figure déjà dans la loi depuis 2010.
 
@@ -498,7 +472,6 @@ Cette proposition de loi marque le début d’un parcours, qui passera aussi par
 Mme Cathy Racon-Bouzon, rapporteure. Je vous remercie pour ces questions et pour votre mobilisation. On le voit, ce sujet dépasse largement le cadre de l’école et nous implique tous.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 En préambule, je veux dire que je ne vois dans cette proposition de loi ni cynisme ni ridicule. Il me semble au contraire que les mots ont un sens et que l’esprit de ce texte est bien de renverser la logique de la loi.
 
@@ -515,7 +488,6 @@ Il n’y a rien de plus contre-productif que de mettre en place des mesures qui 
 La question de la confiscation nous a alertés, car les chefs d’établissement appliquent la sanction sans sécurité juridique, seuls les objets dangereux pouvant être confisqués. Cela ne relevant pas de la loi, il nous a semblé opportun de demander au ministre de confirmer par la voie d’une circulaire que la confiscation pouvait être une sanction autorisée dans l’échelle des sanctions et punitions.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 Mme Jacqueline Dubois. L’usage précoce et abusif d’objets numériques connectés a un impact sur le bien-être, la santé et les capacités cognitives et adaptatives des enfants. Je pense notamment à ces très jeunes enfants auxquels on confie un smartphone pour contenir leur activité et avoir la paix – c’est en effet un excellent capteur de leur attention ! Les conséquences d’une exposition excessive aux écrans sur le développement sont beaucoup plus graves à un âge où l’intelligence se construit par l’action, par la manipulation et par l’interaction. Madame la rapporteure, comment peut-on sensibiliser les familles sur cette question ? L’école, y compris l’école maternelle, a-t-elle un rôle à jouer dans ce domaine ?
 
@@ -528,7 +500,6 @@ La question de l’extension de la mesure au lycée a été examinée. Force est
 Enfin, la mise en place de mesures éducatives sur un usage responsable et raisonné du numérique au collège devrait préparer les lycéens à construire leur autonomie et les préparer à faire un usage responsable de l’outil. C’est pourquoi nous préférons l’éducation à l’interdiction.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 II.  EXAMEN DES ARTICLES
 
@@ -559,7 +530,6 @@ Les sorties scolaires, telles qu’une visite au musée, sont considérées comm
 (1) S’agissant des établissements d’enseignement privés sous contrat, aux termes de l’article R. 442-55 du code de l’éducation concernant les établissements d’enseignement privés sous contrat, « le chef d'établissement assume la responsabilité de l'établissement et de la vie scolaire. ». Seul l'enseignement est soumis au contrôle de l'État en application des articles L.442-1 et L.442-5 du même code.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 dans un stade ou dans un gymnase), l’interdiction est applicable puisqu’il s’agit d’une activité d’enseignement.
 
@@ -582,7 +552,6 @@ Le contenu du règlement intérieur est défini de façon distincte pour les éc
 R. 421-5 du code de l’éducation et circulaire n° 2011-112 du 1er août 2011 pour les établissements secondaires.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 <!-- tableau id=p037-t128 pages=37 -->
 - **Titre** : Le tableau ci-après présente les conditions d’élaboration du règlement intérieur, distinctes selon qu’il s’agit d’une école du premier degré ou d’un établissement secondaire :
@@ -601,7 +570,6 @@ R. 421-5 du code de l’éducation et circulaire n° 2011-112 du 1er août 2011 
 - Au-delà de l’interdiction générale édictée pour les activités d’enseignement, c’est au règlement intérieur de chaque établissement qu’il revient de déterminer les lieux dans lesquels l’usage d’un téléphone mobile est prohibé. Le règlement intérieur définit la ou les zone(s) dans lesquelles cette utilisation est autorisée et/ou interdite, et le cas échéant les périodes autorisées et/ou interdites. Selon les établissements, l’utilisation du téléphone portable peut être proscrite dans les centres de documentation et d’information, à la cantine, ainsi que dans les couloirs et les cours de récréation. Il a d’ailleurs été indiqué à la Rapporteure que certains établissements avaient instauré une interdiction totale de l’utilisation du téléphone en leur sein – la régularité juridique de tels règlements s’avérant toutefois contestable au regard des dispositions actuelles.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Les modalités pratiques de mise en œuvre de cette interdiction varient également selon les établissements. Le moyen le plus simple consiste à demander aux élèves d’éteindre leur téléphone et de le laisser au fond de leur cartable lorsqu’ils se trouvent en cours ou dans les lieux où l’usage est interdit. Les enseignants peuvent également recueillir les téléphones au début du cours, pour les restituer à la fin.
 
@@ -620,7 +588,6 @@ Les sanctions disciplinaires sont prononcées par le chef d’établissement ou 
 La liste des sanctions disciplinaires est arrêtée par l’article R. 511-13 du code de l’éducation. Elle comprend l’avertissement, le blâme, la mesure de responsabilisation, l’exclusion temporaire de la classe, l’exclusion temporaire de l’établissement et l’exclusion définitive de l’établissement. Cette échelle des sanctions doit être reproduite dans le règlement intérieur des établissements scolaires du second degré, sans modification.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 S’agissant de l’interdiction du portable, l’une des sanctions couramment évoquées par les personnes auditionnées est la confiscation de l’appareil incriminé – laquelle a toutefois vocation à intervenir en dernier recours. Le téléphone peut être restitué à la fin du cours, ou bien à la fin de la journée – l’enseignant ou le personnel d’éducation pouvant demander aux parents de venir le récupérer, afin de porter à leur connaissance le comportement de leur enfant et de les impliquer dans le processus de sanction.
 
@@ -639,7 +606,6 @@ Cette mesure ne constitue pas une interdiction générale et absolue de détenir
 (1) Circulaire n°2014-059 du 27 mai 2014 du ministère de l’éducation nationale sur l’application de la règle, les mesures de prévention et les sanctions.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 une interdiction totale contreviendrait à l’objectif de la mesure, qui s’inscrit dans une logique éducative : il s’agit de permettre l’usage encadré du téléphone portable et de favoriser l’apprentissage d’une forme de régulation.
 
@@ -660,7 +626,6 @@ B.  LA MISE EN ŒUVRE DE LA MESURE
 Le processus de révision se déroule selon les mêmes modalités que celui d’élaboration du règlement intérieur, présenté supra : c’est au conseil d’école, pour les écoles maternelles et primaires, et au conseil d’administration, pour les collèges, qu’il revient de voter la révision du règlement proposée par le directeur d’école ou la commission permanente dans les collèges (1). De par la composition de ces conseils (personnels de l’établissement, parents d’élèves, élus, et, pour les collèges, élèves), la révision du règlement suppose nécessairement l’implication de l’ensemble de la communauté éducative. Par ailleurs, les règlements intérieurs des établissements peuvent préciser des modalités de concertation dans le cadre de leur procédure de révision.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Ont notamment vocation à être associés à la révision du règlement intérieur :
 
@@ -677,7 +642,6 @@ Enfin, de façon générale, les dispositions du règlement intérieur doivent f
 (1) Aux termes de l’article R. 421-37, la commission permanente dans les collèges, qui est présidée par le chef d’établissement, comprend les membres suivants : le chef d'établissement adjoint, l’adjoint gestionnaire, un représentant de la collectivité territoriale de rattachement, quatre représentants élus des personnels, trois représentants élus des parents d'élèves et un représentant élu des élèves. (2) Prévu par les articles R. 421-46 et R. 421-47 du code de l’éducation. (3) Prévue par l’article R. 511-19-1 du code de l’éducation. (4) Prévu par les articles R. 421-41-1 et suivants du code de l’éducation. (5) Présidé par le chef d’établissement, il est composé de représentants des élèves, d’au moins deux représentants des personnels et d’au moins un représentant des parents d’élèves. (6) Article D. 422-33-2 du code de l’éducation.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 de la rentrée, et dans le cadre des heures de vie de classe pour les élèves des collèges et lycées.
 
@@ -696,7 +660,6 @@ En premier lieu, le champ de l’interdiction de l’utilisation du téléphone 
 Ensuite, il est précisé que l’interdiction de l’usage du téléphone mobile (et, désormais, des autres objets connectés) ne s’applique pas lorsque celui-ci est utilisé à des fins pédagogiques. La rédaction proposée par la proposition de loi vient bien mettre un terme à l’interdiction actuelle de l’usage du portable pendant les activités d’enseignement, qui conduisait en pratique à interdire son usage pédagogique et apparaissait contradictoire avec l’objectif d’éduquer les enfants à l’usage des outils et ressources numériques. Néanmoins, il est préférable de préciser dans la loi que l’interdiction du portable ne s’applique pas aux usages pédagogiques, plutôt que de faire figurer ces usages dans les exceptions définies par les règlements intérieurs des établissements scolaires.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Enfin, l’interdiction s’applique également pendant les activités liées à l’enseignement qui se déroulent hors de l’enceinte des établissements, ce qui permet de couvrir les cours d’éducation physique et sportive (EPS) qui ont lieu dans un gymnase ou un stade, par exemple, ainsi que les sorties scolaires.
 
@@ -715,7 +678,6 @@ M. Frédéric Reiss. L’article L. 511–5 du code de l’éducation, dans sa r
 Je veux toutefois saluer le travail de Mme la rapporteure, qui a conduit de nombreuses auditions sur un thème qui ne laisse personne indifférent. Mais elle a, tout comme notre président, engagé le débat en reconnaissant qu’il s’agissait d’une promesse de campagne du président Macron, et qu’il fallait à tout prix faire une loi. Or je pense que l’article L. 511–5 du code de l’éducation est amplement suffisant.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Mme Cathy Racon-Bouzon, rapporteure. Ce n’est pas sans fondements qu’une nouvelle rédaction de cet article est proposée, et que l’interdiction est rappelée.
 
@@ -736,7 +698,6 @@ M. Régis Juanico. Nous avons été destinataires de la contribution de la Féd�
 Ce que j'ai compris entre les lignes, c'est que ce véhicule législatif est incomplet, qu’il ne traite que d'un point très limité. Et, surtout, qu’il a vocation à permettre au ministre de l'éducation nationale, à la rentrée de septembre, de faire des annonces et déployer une communication. C’est normal : il est dans son rôle. Mais en écoutant attentivement mes collègues depuis tout à l'heure, je constate que beaucoup de sujets restent à aborder, éventuellement dans d'autres véhicules législatifs, concernant en particulier l'éducation au numérique.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Je suis membre de plusieurs conseils d’établissements de l’agglomération stéphanoise, notamment de collèges en réseau d'éducation prioritaire (REP ou REP +). Ces derniers mois, j'ai demandé aux principaux, aux enseignants et aux conseillers principaux d’éducation (CPE) qui siègent dans ces conseils si le portable était un souci pour eux. La plupart m’ont répondu que non, que leur règlement intérieur traitait assez bien cette question, aussi ai-je été interpellé tout à l'heure lorsque la rapporteure a dit que la moitié des établissements n'utilisaient pas le règlement intérieur pour interdire le portable partiellement ou complètement.
 
@@ -755,7 +716,6 @@ Mme Cathy Racon-Bouzon, rapporteure. À Mme Meunier, je répondrai que le Haut C
 Il ne faut pas céder à la caricature en affirmant que le portable est dangereux pour la santé des enfants : c’est la surexposition qui pourrait se révéler dangereuse, pas l’objet en soi ; tout est affaire de mesure. Il est évidemment louable de vouloir creuser le sujet, mais la simple remise d’un rapport ne saurait remplacer la mesure contenue dans cet article.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 Pour ces raisons, je suis défavorable à l’amendement AC2.
 
@@ -778,7 +738,6 @@ Une disposition est en outre prévue afin de ne pas pénaliser des élèves dont
 Enfin, l’amendement précise que l’interdiction s’applique également pendant les activités liées à l’enseignement qui se déroulent hors de l’enceinte des établissements, ce qui permet de couvrir les cours d’éducation physique et sportive (EPS) ayant lieu dans un gymnase ou un stade, par exemple, ainsi que les sorties scolaires, ce qui satisfait les amendements AC1 de M. Testé et AC5 de M. Galbadon.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Mme Elsa Faucillon. Je m’étonne de constater que l’on parle d’objets et absolument pas de contenus, donc de pratiques. Je peux comprendre que l’on souhaite lutter contre le mauvais usage des appareils et les comportements contrevenant aux règlements, même s’il me semble que cette proposition de loi ne répond pas à ce problème et ne relève pas du domaine de la loi.
 
@@ -805,7 +764,6 @@ Nous ne diabolisons donc pas l’outil, nous favorisons au contraire le dévelop
 Mme George Pau-Langevin. Si nous avons largement évoqué les dangers liés à l’usage des instruments numériques, cet amendement a le mérite de mettre l’accent sur le cyberharcèlement. En effet, faute d’avoir conscience des risques auxquels ils s’exposent, beaucoup de jeunes peuvent être piégés par des photos et des informations qui circulent sur internet.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 S’il faut limiter l’usage comme vous le proposez, il faut surtout promouvoir l’éducation, et en l’espèce informer les intéressés des risques de cyberharcèlement.
 
@@ -824,7 +782,6 @@ Cela fait l’objet d’un amendement que j’ai déposé. Il modifie le code de
 Certains établissements demandent d’ailleurs aux élèves d’apporter leurs propres téléphones et ont un stock d’appareils qu’ils mettent à la disposition de ceux qui n’en n’ont pas. Il faut effectivement rester vigilant face aux inégalités d’accès.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 La commission rejette l’amendement.
 
@@ -855,7 +812,6 @@ Article 3 (nouveau) Renforcement de la formation à l’utilisation des outils e
 Adopté à l’initiative de la Rapporteure, cet article vise à étoffer les dispositions relatives à la formation à l’utilisation des outils et des ressources numériques à l’école figurant à l’article L. 312-9 du code de l’éducation, en renforçant notamment l’éducation aux droits et aux devoirs liés à l’usage d’internet et des réseaux. Selon la même logique que l’article précédent, cet article vient compléter la mesure d’encadrement prévue par l’article 1er par des dispositions éducatives, destinées à favoriser un usage éclairé du numérique.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Le présent article met l'accent sur la nécessité de former les enfants à un usage responsable de ces outils et ressources numériques. Il complète les droits et les devoirs liés à l'usage d'internet, auxquels les élèves doivent recevoir une véritable éducation, et non une simple sensibilisation, en insérant les notions de respect de la liberté d'opinion et de respect de la dignité de la personne humaine ; à cet égard, il vise à renforcer la prévention du cyberharcèlement au sein des établissements scolaires.
 
@@ -876,7 +832,6 @@ Enfin, il prévoit que cette formation à l'utilisation des outils numériques d
 À cet égard, il me semblerait utile d'engager une réflexion sur la définition d'un parcours d'éducation à la citoyenneté numérique, sur le modèle du parcours d'éducation artistique et culturelle de l'élève, rendu obligatoire par la loi d’orientation et de programmation du 8 juillet 2013 pour la refondation de l'école de la République.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Le comité d'éducation à la santé et à la citoyenneté (CESC) de chaque établissement a d'ailleurs vocation à jouer un rôle actif pour favoriser le développement d'une cybercitoyenneté chez les jeunes, et donc de lutter contre le cyberharcèlement, ce qui devrait, Mme Buffet, satisfaire en partie votre amendement.
 
@@ -901,7 +856,6 @@ Mme Nadia Essayan. Ceux qui auront été attentifs à mon intervention se rendro
 La commission adopte l’amendement AC21 et le titre de proposition de loi est ainsi rédigé.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 En conséquence, l’amendement AC3 devient sans objet.
 
@@ -912,7 +866,6 @@ La commission adopte ensuite l’ensemble de la proposition de loi ainsi modifi�
 En conséquence, la commission des Affaires culturelles et de l’Éducation demande à l’Assemblée nationale d’adopter la présente proposition de loi dans le texte figurant dans le document annexé au présent rapport.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 # ANNEXE N° 1 : LISTE DES AUDITIONS CONDUITES PAR LA RAPPORTEURE
 
@@ -943,7 +896,6 @@ Lemarchand, directrice générale adjointe, M. Jean-Michel Perron, directeur de 
 l’éducation – M. Jean-Marc Merriaux, directeur, et M. Jean-Yves Capul, chef du service du développement du numérique éducatif
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
  Table ronde des syndicats d’enseignants
 
@@ -986,7 +938,6 @@ cheffe de bureau de l’environnement extérieur et des produits chimiques, sous
 responsabilité sociale de l’entreprise, et M. Jean-Baptiste Piacentino, responsable pédagogique
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 <!-- tableau id=p055-t169 pages=55 -->
 - **Titre** : ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DE LA PROPOSITION DE LOI

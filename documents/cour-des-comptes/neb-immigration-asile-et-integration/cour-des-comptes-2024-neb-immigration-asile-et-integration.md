@@ -72,7 +72,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - III - LA GESTION DES FONDS DE CONCOURS — p. 51
@@ -103,7 +102,6 @@ Dans le cadre d’une procédure budgétaire atypique en 2024, la contrôleuse b
 [^1]: 1 L’exécution des dépenses en faveur des BPT avait atteint 321,8 M€ en 2023, financés par des redéploiements et des abondements interministériels.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’exécution budgétaire 2024 met en évidence plusieurs évolutions significatives. Tout d’abord, et contrairement aux deux années précédentes, l’exécution du programme a été inférieure à la loi de finances initiale (2 145 M€ en CP hors fonds de concours, pour une LFI de 2 156 M€).
 
@@ -168,7 +166,6 @@ Programme 303 – Immigration et asile
 [^2]: 2 19 programmes du budget de l’État ont été identifiés dans le document de politique transversale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : les dépenses de la mission par programme - exécution 2024 (CP, en M€)
 
@@ -216,7 +213,6 @@ L’action 2 « Garantie de l’exercice du droit d’asile » du programme 303 
 En effet, la LFI 2024 a intégré une modification de la maquette budgétaire regroupant sur le programme 303 l’ensemble des places d’hébergement du dispositif national d’accueil (DNA) des demandeurs d’asile (Cada, CAES et Huda) et des réfugiés (CPH et autres types d’hébergements pour réfugiés).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Cette mesure poursuivait un objectif de clarification dans la présentation et le suivi des crédits de l’hébergement sur le seul programme 303, tout en concentrant sur l’action 12 « Intégration des étrangers en situation régulière » du programme 104 les crédits destinés à l’intégration des étrangers primo-arrivants, y compris les réfugiés. La mesure proposée pour 2024 consistait à transférer depuis l’action 15 :
 
@@ -235,7 +231,6 @@ En application de la lettre-plafond précitée, aucun crédit n’a été prévu
 Ce choix réitéré s’inscrivait certes dans une tendance baissière. En effet, les crédits exécutés en faveur des BPT ukrainiens pour l’Ada en faveur des BPT ont diminué de 46 M€ par rapport à 2022, et de 108 M€ de moins qu’en 2022 pour l’hébergement des BPT. A fin 2023, les places d’hébergement en faveur des BPT étaient passées de 20 000 en 2022 à 13 182. Cependant, si le budget nécessaire pouvait être estimé en baisse, il demeurait inapproprié de l’écarter entièrement en loi de finances initiale.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 ###### 2 - Des crédits en forte augmentation pour l’hébergement
 
@@ -254,7 +249,6 @@ L’action 2 a financé la subvention attribuée à l’Ofpra, en augmentation e
 [^3]: 3 Le nombre de places est celui du 31 décembre 2023, d’après les derniers chiffres du ministère de l’intérieur. 4 La LFI 2024 prévoyait la création de huit nouveaux emplois de rédacteurs affectés à la délivrance des actes d’état civil et la prise sous plafond par l’Ofpra de neuf ETPT correspondant à des agents du ministère de l’Europe et des affaires étrangères (MEAE) affectés à l’Ofpra dans le cadre de mises à disposition, soit + 17 ETPT. Un amendement a ensuite prévu le recrutement de huit agents supplémentaires au pôle protection de l’Ofpra.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’action 3 prend en charge les dépenses en matière de lutte contre l’immigration irrégulière (centre de rétention administrative-CRA, éloignement, prise en charge sanitaire et sociale des personnes en rétention).
 
@@ -273,7 +267,6 @@ La prévision de dépenses de l’Ada a été principalement établie sur l’hy
 [^5]: 5 Depuis 2019, il peut être mis un terme au versement de l’allocation avant la fin de la procédure devant la CNDA, notamment pour les demandeurs d’asile ressortissants de pays d’origine sûrs, et pour ceux qui présentent une menace grave pour l’ordre public 6 20 M€ supplémentaires avaient été mis en réserve : la dotation globale était donc susceptible de s’élever à 490,9 M€. 7 Cela correspond à 180 000 premières demandes enregistrées en guichets uniques (Guda) en 2024, tenant compte d’une croissance particulièrement forte de la demande d’asile constatée au sein de l’Union européenne. En y ajoutant le nombre prévisionnel de réexamens et en retirant les demandes sous procédure Dublin.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 #### B - Le programme 104 - Intégration et accès à la nationalité française :
 
@@ -290,7 +283,6 @@ L’action 12 s’est élevée à 174,7 M€ en AE et CP en LFI 2024, en forte h
 A l’inverse, l’inscription des contrats territoriaux d'accueil et d'intégration (CTAI) en tant que chantiers relevant d’une politique prioritaire du gouvernement (PPG), ce qui impliquait dès 2024 une croissance du nombre de contrats, correspond à une dépense de 10 M€ prévus en LFI 2024 (contre 7,6 Md€ exécuté en 2023). Il était ainsi attendu, dès l’exercice 2024, une croissance du nombre de CTAI avec pour objectif en fin d’année d’atteindre une part de signataires du CIR couverts par une contractualisation CTAI de 29 % (contre 20 % en 2023). De plus une part importante des crédits déconcentrés est également consacrée au financement de projets lauréats d’appels à projets régionaux ou départementaux en vue de la prise en charge d’actions complémentaires aux formations linguistiques et civiques délivrées par l’Ofii dans le cadre du contrat d’intégration républicaine (CIR).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### C - Une programmation initiale non approuvée par la contrôleuse budgétaire et comptable ministérielle
 
@@ -307,7 +299,6 @@ La CBCM formulait des griefs analogues pour le programme 104 : l’absence de pr
 Ces différents points d’attention, ainsi que la prévision de dépassement des crédits disponibles, ont conduit la CBCM à rendre un avis défavorable sur les deux programmes, et à maintenir la réunion du compte-rendu de gestion 1 (CRG1).
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 ###### Graphique n° 2 : décomposition des hypothèses de programmation de la mission en CP (en M€)
 
@@ -328,7 +319,6 @@ Sur le programme 303, les reports de crédits de 2023 sur l’année 2024 sont d
 [^8]: 8 Il convient de noter des reports croisés à hauteur de 2,1 M€ en AE et 10,1 M€ en CP en provenance du programme 216 au titre des rétrocessions des crédits numériques et 0,4 M€ en AE et 0,4 M€ en CP en provenance du programme 104 au titre du transfert du dispositif des CPH.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le programme 104 a également bénéficié de reports à hauteur de 12,2 M€ en AE et 13,0 M€ en CP, dont 12,2 M€ en AE et 12,3 M€ en CP de fonds de concours et 0,7 M€ en CP de crédits généraux.
 
@@ -349,7 +339,6 @@ L’ensemble des crédits gelés du programme 303 a été mobilisé au cours de 
 Pour le programme 104, le montant de la réserve de précaution initiale s’élevait à 20,9 M€ en AE et CP, soit un taux de MER de 4,9 % en AE et en CP. Un surgel à hauteur de 29,1 M€ en AE et en CP a eu lieu le 19 février 2024.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Le 19 mars 2024, 22 M€ en AE et CP ont été dégelés, rapportant ainsi le montant de la mise en réserve à 28 M€ en AE et CP, correspondant, comme pour le programme 303 aux crédits gelés au titre de la Lopmi.
 
@@ -368,7 +357,6 @@ Pour le programme 104, comme évoqué supra, le besoin complémentaire était de
 [^9]: 9 Loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024 (1) - Légifrance. 10 Un besoin complémentaire pour le programme 104 prenait par ailleurs en compte une dépense de + 0,3 M€ en AE et CP liée au transfert pour le second semestre 2024 de 2,5 ETPT de l’Ofii vers la DGEF. Cette dépense n’ayant finalement pas été prise en compte dans la LFG, cela a entraîné un rehaussement du solde positif du programme 104 et réduit à due proportion le besoin complémentaire sur le programme 303, d’où l’écart entre le solde présenté en CRG de fin d’année et le montant de LFG de 0,3 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : de la LFI 2024 à l’exécution (CP, en €)
 
@@ -385,7 +373,6 @@ Le programme 303 a été exécuté à hauteur de 1 520 M€ en AE et 1 836 M€ 
 Le programme 104 a été exécuté à hauteur de 350 M€ en AE et 355 M€ en CP (y compris les fonds de concours à hauteur de 3,0 M€ en AE et en CP), soit une exécution inférieure à la LFI 2024 de 81,8 M€ en AE et de 76,2 M€ en CP. L’exécution a été légèrement inférieure aux crédits disponibles à la suite de la LFG, qui étaient de 351 M€ en AE et 360 M€ en CP, soit 1,0 M€ d’AE et 5,3 M€ de CP reportés ou ouverts non utilisés.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### 1 - Une gestion caractérisée par le besoin de financement des dépenses d’hébergement et d’allocation pour demandeur d’asile en faveur des déplacés d’Ukraine
 
@@ -415,7 +402,6 @@ Si, pour 2025, la présence des BBT en provenance d’Ukraine est réputée êtr
 [^11]: 11 Cour des comptes : L’accueil et la prise en charge par l’État des réfugiés d’Ukraine en France en 2023, 28 février 2023 ; Note d’analyse de l’exécution budgétaire 2023 sur la mission Immigration, avril 2024, disponibles sur www.ccomptes.fr. 12 En 2024, en moyenne annuelle, 54 880 BPT ont été bénéficiaires de l’Ada, dont 30 485 étaient également bénéficiaires du pécule, pour un total de 13 567 ménages hébergés et 12 862 ménages non hébergés (bénéficiaires du pécule).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 2 - Un pilotage difficile des dépenses liées aux bénéficiaires de la protection temporaire en raison de délégations de crédits limitées
 
@@ -430,7 +416,6 @@ A partir de juillet, les crédits disponibles de l’Ada « classique » des dem
 Les 88,7 M€ de crédits disponibles de l’Huda mobilisés pendant l’année pour l’Ada n’ont été reconstitués que grâce à la loi de finance de fin de gestion (38,3 M€ sur les 64,6 M€), à l’affectation de 29 M€ du dégel à la fin novembre des 58 M€ qui avaient fait l’objet d’un surgel au premier trimestre ainsi qu’à un redéploiement de 14,8 M€ de crédits libres d’emplois d’autres actions du programme 303 et de 10,1 M€ de crédits libres d’emplois sur l’action 02 du programme 303 (sur ces 10,1 M€, 3,5 M€ n’ont en définitive pas été consommés). Ces 10,1 M€ proviennent du report des crédits 2023 de 109,6 M€ qui n’avaient pas été consommés à la suite de leur ouverture en loi de finances de fin de gestion 2023 (cf. point 1 supra).
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Pour le programme 104, ce sont les actions 11 et 12 qui ont connu une gestion budgétaire sous contrainte.
 
@@ -447,7 +432,6 @@ Ainsi, compte tenu de l’insuffisance de crédits votés en LFI au vu des besoi
 Des crédits ont ensuite été délégués, en juillet, aux services déconcentrés pour financer les six premiers mois des subventions aux gestionnaires du parc d’hébergement des BPT, ce qui a mis sous tension la trésorerie des gestionnaires qui ont dû de facto avancer six mois de dépenses sur leurs trésoreries.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En octobre, le seul besoin de financement pour le mois d’octobre des Cada et des CPH a été délégué. En novembre ont été délégués les mois de novembre et de décembre des Cada et des CPH ainsi que le second semestre de l’Huda, des CAES et des sas d’accueil temporaire. Les crédits disponibles de l’action 02 n’étaient alors plus suffisants pour déléguer le second semestre de l’hébergement des BPT d’Ukraine. Des délégations exceptionnelles ont néanmoins pu être effectuées pour des besoins urgents d’opérateurs gérant des centres d’hébergement pour les BPT d’Ukraine, en situation de rupture de trésorerie, en attendant la loi de finances de fin de gestion.
 
@@ -478,7 +462,6 @@ CP) ;
 6 décembre 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Les crédits ouverts au 31 décembre 2024 sur l’action 02 du programme 303 qui n’ont pas été consommés se sont élevés à 2,7 M€ en AE et à 3,7 M€ en CP. Un report de 0,2 M€ en AE et CP a par ailleurs été demandé pour un centre d’hébergement dans les Hauts-de-France dont la subvention n’a pas pu être versée dans les délais impartis.
 
@@ -507,7 +490,6 @@ Au titre de l’exercice 2024, les trois principaux facteurs de surcoûts identi
 [^13]: 13 Cette revalorisation salariale avait été annoncée le 15 septembre 2022 par le ministre des solidarités, de l’autonomie et des personnes handicapées.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - la prise en considération de l’inflation qui a représenté un surcoût de 36,1 M€, dont 32,2 M€ pour le programme 303.
 
@@ -548,7 +530,6 @@ dépenses d'investissement (T5)
 Source : Cour des comptes à partir des données de la DGEF
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### 1 - Les dépenses de fonctionnement (hors subventions pour charge de service public)
 
@@ -578,7 +559,6 @@ L’augmentation des dépenses du programme 303 résulte en partie des dépenses
 [^14]: 14 Le fonctionnement hôtelier comprend les prestations nécessaires au fonctionnement des structures (restauration, blanchisserie, maintenance préventive et curative des locaux, sécurité incendie, entretien immobilier des lieux de rétention) et également les frais d’interprétariat, de délivrance des laisser-passer consulaires, et frais d’assignation à résidence
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les frais d’éloignement des migrants, notamment ceux relatifs au marché « billetterie », s’inscrivent dans une croissance des éloignements et ont dépassé pour la deuxième année consécutive le niveau de dépenses de 2019 à 51,6 M€ (après 45,7 M€ en 2023 ; contre 41 M€ en 2019).
 
@@ -595,7 +575,6 @@ La programmation 2024 prévoyait 203,4 M€ en AE et 156,1 M€ en CP, en très 
 Les dépenses d’investissement (y compris fonds de concours) sont ainsi en baisse en 2024 en AE, avec 44,5 M€ contre 91,7 M€ en 2023 et en hausse en CP, avec 42 M€ contre 30,35 M€ en 2023. Les écarts de dépense entre 2023 et 2024 résultent principalement de l’évolution des dépenses d’investissement immobilier.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t138 pages=31 -->
 - **Titre** : exécution des dépenses d’investissement hors fonds de concours
@@ -643,7 +622,6 @@ Les dotations réglementées augmentent quant à elles de 4,8 % (+ 23,2 M€) en
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Source : Cour des comptes, statistiques du ministère de l’intérieur de mars 2025
 
@@ -652,7 +630,6 @@ Source : Cour des comptes, statistiques du ministère de l’intérieur de mars 
 Source : Cour des comptes
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -683,7 +660,6 @@ L’évolution des charges à payer entre 2023 et 2024, en diminution de 2 M€,
 [^16]: 16 Des travaux entrepris par la CBCM ont permis de corriger ce chiffre qui avait auparavant été annoncé à 148 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### B - La soutenabilité budgétaire à moyen terme :
 
@@ -716,7 +692,6 @@ Enfin, il convient de noter la hausse des RAP des dépenses des systèmes d'info
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 #### C - La programmation des crédits en PLF 2025 : l’intégration des dépenses pour les déplacés d’Ukraine
 
@@ -739,7 +714,6 @@ Ce dispositif n’était pas spécifiquement dédié à la préparation des JOP,
 [^17]: 17 Le programme France Visas, conduit conjointement par le ministère de l’intérieur et des outre-mer et le ministère de l’Europe et des affaires étrangères est un nouveau processus de demande de visas via un système d’information intégré et dématérialisé. France-Visas est désormais déployé dans tous consulats. France-Visas poursuit aussi les chantiers des interfaçages aux systèmes d’information européens comme EES (système d’entrée-sortie ou Entry Exit System), Interopérabilité et VIS-RECAST, mais aussi des travaux d’ouverture aux partenaires nationaux de France-Visas (frontières et préfectures).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 « consulat olympique ». Celui-ci avait pour objet de centraliser toutes les demandes de visas émanant des athlètes, de leur staff, et des familles des athlètes pour les JOP alors que celles-ci étaient d'ordinaire gérées par les services diplomatiques et consulaires français18.
 
@@ -764,7 +738,6 @@ L’analyse des nationalités des demandeurs confirme la prédominance des primo
 Sur le plan procédural, 58 % des demandes d’asile ont été enregistrées en procédure normale, soit 77 632 enregistrements. La procédure accélérée concerne 22 % des demandes (29 322 enregistrements), tandis que la procédure Dublin, visant les demandeurs déjà enregistrés dans un autre État européen, représente 20 % des cas avec 27 001 enregistrements. Parmi ces derniers, 2 595 demandeurs ont effectivement été transférés vers le pays responsable de leur prise en charge, traduisant une mise en œuvre partielle du règlement de Dublin. Le délai moyen d’enregistrement entre les structures de premier accueil (Spada) et les Guda s’est établi à 2,7 jours ouvrés, en amélioration par rapport aux 3,8 jours observés en 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t199 pages=38 -->
 - **Titre** : évolution 2023/2024 des 8 premiers pays pour la demande d’asile en guichet unique des demandeurs d’asile
@@ -821,7 +794,6 @@ L’Ofpra a rendu en 2024, 141 842 décisions, soit un niveau légèrement supé
 Le taux de protection s’établit en 2024 à 38,8 % (49,3 % après recours devant la CNDA). Il augmente par rapport à 2023 (32,9 % à l’Ofpra et 44,7 % après recours devant la CNDA) en lien avec la hausse des nationalités à fort taux de protection (Ukraine, Haïti, etc.).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Sur l’année 2024, le nombre de recours enregistré à la CNDA s’élève à 56 497, en baisse de 12,7 % par rapport à 2023, en lien avec la hausse du taux de protection constaté à l’Ofpra.
 
@@ -890,7 +862,6 @@ L’impact de ces restrictions budgétaires s’observe dans les chiffres suivan
 Dans un souci de gestion efficiente des ressources, des efforts ont été entrepris pour optimiser l’utilisation des capacités d’accueil disponibles. L’amélioration du taux d’occupation a constitué un axe majeur de cette stratégie, avec un niveau moyen atteint de 97,8 % sur l’année.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 L’indisponibilité des places a été réduite grâce à l’introduction d’un module spécifique dans l’outil DN@-NG en novembre 2023, faisant chuter le taux moyen d’indisponibilité de 5 % (5 000 places par mois) à 2,6 % (2 700 places par mois).
 
@@ -952,7 +923,6 @@ Trois objectifs sont assignés au programme 303 :
 Ces objectifs, ainsi que leurs indicateurs de performance, sont reconduits pour 2024. La dernière modification de la maquette de performance du programme 303 date de la LFI 2022 avec l’introduction de l’indicateur relatif au taux de transfert des demandeurs d’asile placés sous procédure Dublin.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### 1 - Optimisation de la prise en charge des demandeurs d’asile
 
@@ -1005,7 +975,6 @@ Les étrangers primo arrivants bénéficient d’un parcours personnalisé d’i
 Avec 114 443 CIR signés en 2024, le nombre de signataires est en baisse par rapport à 2023 (127 876), mais reste supérieur à celui des années précédentes.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Cette baisse concerne tous les motifs mais elle est plus importante pour les CIR au motif de regroupement familial, une catégorie qui avait connu un pic en 2023 et qui revient à des niveaux proches de ceux des années antérieures. Le nombre de signataires de CIR pour motif « autres » suit la tendance générale après la hausse constatée en 2022 due essentiellement à celle des CIR signés par de jeunes majeurs pris en charge par l’aide sociale à l’enfance (ASE).
 
@@ -1066,7 +1035,6 @@ Sous l’autorité du préfet, les opérateurs notifiés mettent en œuvre deux 
 L’année 2024 a été marquée par la poursuite du déploiement du programme vers une quasi généralisation. La programmation initiale 2024 prévoyait lors de la présentation du DPU 2024 un coût prévisionnel du programme Agir à hauteur de 112,2 M€ en AE et 78,4 M€ en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Cette prévision a été actualisée à la baisse au cours de l’année afin de prendre en compte le décret du 21 février 2024 portant 60 M€ d’annulation de crédits sur le programme 104 ainsi que des économies supplémentaires requises jusqu’à l’été 2024 intégrées dans le cadre des deux comptes rendus de gestion pour une dépense révisée à 41,7 M€ en AE et 51,1 M€ en CP.
 
@@ -1119,7 +1087,6 @@ Pour autant, le taux de conformité aux exigences de la grille d’évaluation d
 [^21]: 21 Le taux est établi sur les résultats de suivi de cohortes de personnes qui ont reçu une prescription de formation linguistique et dont la formation s’est achevée une année donnée. 22 Ce taux mesure la conformité des prestations au cahier des charges du marché de formation linguistique passé par l’Ofii.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 En outre, la DGEF note que le système d’information (SI) de gestion des naturalisations (Natali) permet d’évaluer la performance de cette procédure au travers d’indicateurs tel que le délai de traitement des dossiers de naturalisation. Les données issues du nouvel SI Natali sont intégrées pour la première fois en 2024. Ainsi, s’agissant des décisions favorables, le délai moyen d’instruction en 2024 (339 jours) est supérieur de 13 % à la prévision initiale (300 jours) en raison de la constitution d’un stock intermédiaire de dossiers au service central de l’état civil du ministère de l’Europe et des affaires étrangères (MEAE) qui allonge la durée moyenne d’instruction des dossiers de naturalisation avant publication des décrets au Journal officiel, stock qui s’est résorbé durant l’année. Enfin, le SI Natali, encore perfectible selon la DGEF, entraîne des aléas de gestion ne permettant pas d’optimiser suffisamment les gains d’efficience escomptés. Ces aléas sont en cours de résolution. Pour les décisions défavorables, le délai moyen d’instruction (170 jours) est supérieur de 30 % à la prévision initiale (130 jours) pour des raisons qualifiées de conjoncturelles par la DGEF liées notamment au déstockage de dossiers anciens par les plateformes d’accès à la nationalité française.
 
@@ -1156,7 +1123,6 @@ Le circuit de paiement aux porteurs de projet est modifié depuis le 1er janvier
 [^23]: 23 Ancien volet « frontières et visas » du FSI.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les deux modifications intervenues à partir du 1er janvier 2024 expliquent la hausse sensible des ressources du programme 303 et l’absence de ressources pour le programme 104.
 
@@ -1222,7 +1188,6 @@ La DB souligne par ailleurs que le nouveau circuit comptable mis en place a perm
 Ainsi, il convient de souligner l’implication de la DGEF sur le sujet des fonds de concours après une exécution 2023 qui avait poussé la Cour à s’interroger sur la pertinence d’une programmation aussi volontariste. Cet effort devra être poursuivi en 2025 afin d’améliorer encore le rapport entre montants attendus en loi de finances initiale et rattachements de fonds de concours au cours de l’année.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Au 31 décembre, le montant des rattachements de fonds de concours sur la mission s’élève ainsi à 51 M€ en AE et en CP, en baisse en valeur de 8,6 M€ par rapport à 2023 mais plus conforme à la prévision budgétaire avec un taux de complétion des remboursements attendus qui passe de 33 % à 49 %, permettant d’éviter un besoin de compensation par des crédits budgétaires d’une dépense non remboursée par les fonds de concours européens.
 
@@ -1275,7 +1240,6 @@ Pour le programme 303, l’Ofpra affiche pour 2024 un excédent budgétaire de +
 Au cours de l’année 2024, le conseil d’administration de l’Ofpra a approuvé le budget initial (BI) de l’établissement le 29 novembre 2023, avant d’adopter trois budgets rectificatifs (BR) au cours de l’exercice 2024. Le premier, le BR a été adopté le 12 mars 2024, pour tirer les conséquences du relèvement du plafond d’emplois en loi de finances et des versements du fonds asile, migration et intégration (Fami). Le second BR a été adopté le 3 juillet 2024, pour prendre notamment en compte les dépenses résultant des espaces France asile (Efa). Le troisième et dernier BR a été adopté le 26 novembre 2024, pour réévaluer le montant des recettes au regard du calendrier des versements du Fami et pour ajuster le montant des dépenses (-0,39 M€ en CP) en vue de la fin de l’exécution budgétaire.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Dans l’attente du compte financier (CF) de l’année 2024, les principales évolutions observées entre 2023 et 2024 sont les suivantes :
 
@@ -1334,7 +1298,6 @@ L’écart de 0,05 M€ entre la pré-notification et la notification définitiv
 Le budget rectificatif (BR) adopté par le conseil d’administration de l’Ofii le 29 novembre 2024 est en baisse, pour la partie dépenses par rapport au BI 2024, de 11,1 M€ en AE et de 1,6 M€ en CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Les recettes issues du programme 104 présentées dans le cadre du BR sont réévaluées à la hausse de 5,56 M€. Cet écart prend en compte, au titre du programme 104 :
 
@@ -1413,7 +1376,6 @@ En parallèle, l’Ofpra indique avoir mis en œuvre une stratégie d’optimisa
 [^25]: 25 Ces agents, qui étaient mis à disposition de l’Ofpra par le ministère de l’Europe et des affaires étrangères, figurent désormais sous le plafond d’emplois de l’Office.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 En 2024, la consommation d’emplois de l’Office correspond ainsi à 1 031 ETPT. Elle s’établit à 99,49 %, contre 98,98 % en 2023.
 
@@ -1468,7 +1430,6 @@ L’Ofii a exécuté en totalité les ETP de son schéma d’emplois. La gestion
 [^27]: 27 La loi n°2024-42 du 26 janvier 2024 introduit une nouvelle amende administrative remplaçant la contribution spéciale et la contribution forfaitaire versées à l'Office français de l'immigration et de l'intégration (OFII) qui visait à sanctionner financièrement les employeurs qui embauchent des travailleurs étrangers de façon irrégulière.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 - quelques cas d’agents en longue maladie qui impactent rétroactivement la consommation en ETPT.
 
@@ -1567,7 +1528,6 @@ Source : Cour des comptes
 ## Annexes
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1594,7 +1554,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 capacités d’accueil de ces publics vulnérables ont crû fortement depuis 2017, pour tenir compte de la hausse de la demande d’asile. Une augmentation de +45 % a ainsi été réalisée, le nombre de places augmentant de 82 762 en 2017 à 119 937 en 2024 (dont 12 039 places dédiées BPI). Le nombre de places à fin 2024 est, cependant, inférieur de 2 795 places au nombre prévu en loi de finances initiales (LFI) pour 2024, ce qui s’explique par deux mesures de régulation budgétaire : le renoncement à la création de 1 500 places nouvelles prévues en LFI 2024 et la non-reconstitution de 1 295 places prévues par la LFI précédente qui n’étaient pas effectivement ouvertes au début de l’année 2024. Cette régulation mise en œuvre dans le cadre du décret n° 2024-124 du 21 février 2024 portant annulation de crédits, est intervenue dans le contexte de l’effort continu de pilotage du parc d’hébergement rappelé plus haut. S’agissant du conventionnement des dispositifs du DNA, la direction de l’Asile a entamé en 2024 un chantier de sécurisation juridique des modalités de conventionnement entre l’État et les opérateurs de l’hébergement, conformément à la recommandation formulée par la Cour des comptes dans son rapport consacré aux « relations entre l’État et les gestionnaires de structures d’hébergement ». La démarche de transformation engagée fait également l’objet d’une articulation étroite avec le ministère chargé du Logement et de la Rénovation urbaine. Face à l’augmentation de la présence à la rue en région parisienne, le Gouvernement a décidé en 2023 de structurer les mises à l’abri des personnes qui ne peuvent être prises en charge par les dispositifs franciliens d’hébergement. Sous l’égide du ministère de l’Intérieur et des Outre-mer et du ministère du Logement, 500 places de sas de mise à l’abri, financées à parts égales par les programmes 303 et 177, ont été créés en métropole. Ces 500 places ont permis de mieux structurer, conjointement avec la DIHAL, la prise en charge des publics à la rue et de favoriser l’orientation du public des demandeurs d’asile dans le DNA. Depuis la première opération de mise à l’abri organisée le 12 avril 2023, ce dispositif a permis d’orienter 6 487 personnes à la rue en Île-de-France vers un sas d’hébergement (au 31 décembre 2024). L’examen des situations administratives a notamment permis d’orienter 33 % de ce public vers des établissements du DNA dans des régions moins tendues que l’Île-de-France. Les places de CAES permettent également de soutenir le mécanisme d’orientation directive, contribuant à une meilleure répartition sur le territoire métropolitain hors Hauts-de-France et Corse des DA enregistrés en Île-de-France. Depuis la mise en place du dispositif en 2021, plus de 74 090 demandeurs d’asile ont été orientées depuis l’Île-de-France vers les autres régions, permettant ainsi d’augmenter le nombre de demandeurs d’asile hébergés dans le DNA. En 2025, cette dynamique sera maintenue. Cette mesure devrait permettre de réduire encore la mobilisation de places d’hébergement d’urgence (HU) en Île-de-France.
 

@@ -112,7 +112,6 @@ errata:
 # Introduction
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Introduction Voies et moyens tome I PLF 2024 -->
 
 #### LA POURSUITE DE L’AMÉLIORATION DE LA PRÉSENTATION
 
@@ -135,7 +134,6 @@ Toujours dans le cadre de l’amélioration de la clarté et de la lisibilité d
 # Évaluation des recettes du budget général
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des recettes du budget général Voies et moyens tome I Prévision des recettes fiscales et non fiscales PLF 2024 -->
 
 ## Prévision des recettes fiscales et non fiscales
 
@@ -175,7 +173,6 @@ Pour chacune des recettes, cette édition comprend trois éléments : le retour
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Prévision des recettes fiscales et non fiscales Évaluation des recettes du budget général Voies et moyens tome I 9 -->
 
 L’élasticité des recettes fiscales de l’État, qui correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB, serait de 0,2 pour 2023 et de 1,4 en 2024.
 
@@ -206,7 +203,6 @@ Les recettes fiscales pour 2023 s’établiraient à 332,1 Md€, révisées en
 En 2023, les recettes non fiscales s’élèveraient à 26,0 Md€, en moins-value de -5,0 Md€ par rapport à la LFI pour 2023. Ces moindres recettes non fiscales sont dues, d’une part, à une révision à la baisse des dividendes et recettes assimilées et d’autre part à des versements de l’Union européenne plus faibles qu’anticipés en raison du nouvel échéancier de versement de la Facilité pour la reprise et la résilience avec une enveloppe totale toutefois stabilisée à horizon 2027.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des recettes du budget général Voies et moyens tome I Prévision des recettes fiscales et non fiscales PLF 2024 -->
 
 #### PRÉVISIONS DES RECETTES DE L’ÉTAT POUR L’ANNÉE 2024
 
@@ -241,7 +237,6 @@ Le projet de loi de finances pour 2024 intègre des mesures fiscales qui conduir
 # Recettes fiscales
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recettes fiscales Voies et moyens tome I Impôt net sur le revenu PLF 2024 -->
 
 ## Impôt net sur le revenu
 
@@ -290,7 +285,6 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Impôt net sur le revenu Voies et moyens tome I Recettes fiscales 13 -->
 
 ###### 1.2. Calcul de l’impôt dû au titre des revenus courants
 
@@ -331,7 +325,6 @@ De ces recettes brutes sont retranchés les remboursements et dégrèvements (R&
 Les remboursements et dégrèvements sont retracés dans quatre sous-actions du programme 200 « Remboursements et dégrèvements des impôts d’État ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recettes fiscales Voies et moyens tome I Impôt net sur le revenu PLF 2024 -->
 
 ##### La sous-action 200-11-05
 
@@ -368,7 +361,6 @@ Par ailleurs, en cours d’année, des remontées comptables - qu’elles concer
 La prévision du montant des émissions effectuées en N au titre des revenus de l’année N-1 s’effectue sur la base des revenus prévus comme décrit précédemment. Cette prévision est effectuée en simulant sur la base des déclarations de l’année précédente les évolutions des revenus catégoriels et des changements de législation.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Impôt net sur le revenu Voies et moyens tome I Recettes fiscales 15 -->
 
 Aux émissions ainsi calculées s’ajoute la prévision de celles effectuées en N au titre de revenus antérieurs à N-1 (notamment liée au contrôle fiscal), afin d’obtenir le total des émissions effectuées sur l’exercice courant.
 
@@ -391,7 +383,6 @@ En 2023, les recettes d’impôt sur le revenu seraient supérieures de +3,3 Md
 En 2024, les recettes d’impôt sur le revenu pour 2024 seraient en hausse de +3,5 Md€ par rapport à la prévision révisée 2023 pour atteindre 94,1 Md€, principalement grâce au dynamisme du prélèvement à la source. Le solde serait quant à lui quasiment stable entre 2023 et 2024, en raison de l’évolution du salaire moyen 2023 à peine plus forte que l’inflation, sur laquelle le barème est indexé.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recettes fiscales Voies et moyens tome I Impôt net sur le revenu PLF 2024 -->
 
 <!-- tableau id=p016-t114 pages=16 -->
 | En Md€ | Exécution 2022 | Prévision 2023 | Prévision 2024 |
@@ -414,7 +405,6 @@ En 2024, les recettes d’impôt sur le revenu pour 2024 seraient en hausse de +
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Autres impôts directs perçus par voie d'émission de rôles Voies et moyens tome I Recettes fiscales 17 -->
 
 ## Autres impôts directs perçus par voie d'émission de rôles
 
@@ -433,7 +423,6 @@ La prévision de ces recettes pour 2023 s’établit à 2 350 M€, soit une b
 La prévision s’établit à 2 398 M€ en 2024, quasiment stable par rapport à la prévision pour 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recettes fiscales Voies et moyens tome I Impôt net sur les sociétés PLF 2024 -->
 
 ## Impôt net sur les sociétés
 
@@ -464,7 +453,6 @@ La liquidation de l’impôt est faite par la société le 15 mai de l’année 
 Si la liquidation de l’impôt faite par l’entreprise fait apparaître un impôt dû inférieur au montant des acomptes versés, les services de la direction générale des finances publiques (DGFiP) restituent cet excédent. La restitution est imputée sur les crédits du programme 200
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Impôt net sur les sociétés Voies et moyens tome I Recettes fiscales 19 -->
 
 « Remboursements et dégrèvements d’impôt d’État », au sein de l’action « Remboursements et restitutions liés à la mécanique de l’impôt ».
 
@@ -500,7 +488,6 @@ Sont par ailleurs restitués aux entreprises les montants suivants :
 - les dégrèvements et restitutions de sommes indûment perçues.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recettes fiscales Voies et moyens tome I Impôt net sur les sociétés PLF 2024 -->
 
 ##### 2. Méthode de prévision
 
@@ -533,14 +520,12 @@ Les recettes d’impôt sur les sociétés net ont atteint 62,1 Md€ en 2022, 
 Les recettes d’impôt sur les sociétés sont estimées à 61,3 Md€ en 2023. Cette hausse de +6,0 Md€ par rapport à la LFI 2023 s’explique principalement par la révision à la hausse de la croissance du bénéfice fiscal en 2022, prévue à -3 % en LFI 2023 et finalement estimée à +2 %, engendrant une plus-value sur les acomptes 2023 et le solde 2022 versé en 2023. Cette nouvelle prévision prend notamment en compte la mesure nouvelle relative à la contribution temporaire de solidarité (0,1 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Impôt net sur les sociétés Voies et moyens tome I Recettes fiscales 21 -->
 
 #### ÉVALUATION PROPOSÉE POUR 2024
 
 En 2024, les recettes d’impôt sur les sociétés s’élèveraient à 72,2 Md€, soit +10,9 Md€ par rapport à 2023, en raison principalement du fort dynamisme du bénéfice fiscal en 2023 (+14 %) qui joue positivement sur les acomptes et sur le solde en 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recettes fiscales Voies et moyens tome I Contribution sociale sur les bénéfices des sociétés PLF 2024 -->
 
 ## Contribution sociale sur les bénéfices des sociétés
 
@@ -557,7 +542,6 @@ La prévision s’établirait à 1 578 M€ en 2023, quasiment inchangée par 
 La prévision s’établit à 1 742 M€ en 2024, soit une hausse de +164 M€ par rapport à 2023. Elle s’explique principalement par le fort dynamisme du bénéfice fiscal des entreprises en 2023 (+14 %).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Autres impôts directs et taxes assimilées Voies et moyens tome I Recettes fiscales 23 -->
 
 ## Autres impôts directs et taxes assimilées
 
@@ -590,7 +574,6 @@ La prévision s’établit à 2 390 M€ en 2023, en plus-value de +90 M€ p
 En 2024, la prévision est attendue à 2 439 M€, soit une légère hausse par rapport à la prévision révisée pour 2023.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recettes fiscales Voies et moyens tome I Autres impôts directs et taxes assimilées PLF 2024 -->
 
 ### Prélèvements de solidarité (ligne 1427)
 
@@ -601,7 +584,6 @@ Les prélèvements de solidarité, auparavant affectés au Fonds de solidarité 
 1er janvier 2019 (contre 2 % avant cette date).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Autres impôts directs et taxes assimilées Voies et moyens tome I Recettes fiscales 25 -->
 
 #### RETOUR SUR 2022
 
@@ -638,7 +620,6 @@ La prévision s’établit à 800 M€ en 2024, en hausse de +100 M€ par rap
 Les recettes se sont élevées à 2 933 M€ en 2022, contre une prévision à 3 064 M€ en loi de finances initiale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recettes fiscales Voies et moyens tome I Autres impôts directs et taxes assimilées PLF 2024 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2023
 
@@ -669,21 +650,18 @@ La prévision s’établit à 4 160 M€ en 2024, en baisse de -1 629 M€ p
 Les recettes se sont élevées à 1 319 M€ en 2022, contre une prévision à 713 M€ dans la LFI 2022. Cette plus-value de +606 M€ s’explique principalement par la réforme de la contribution à l’audiovisuel public, entraînant notamment la réaffectation de l’excédent de recettes du compte de concours financiers « Avances à l’audiovisuel public » vers le budget général. En effet, la réforme du financement du secteur de l’audiovisuel public prévoit que le compte de concours financiers « Avances à l’audiovisuel public » soit équilibré à l’euro près via le transfert d’une fraction de TVA. Ainsi, les recettes de CAP perçues au titre des millésimes antérieurs ont été réaffectées vers le budget général sur la ligne 1499 « Recettes diverses ».
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Autres impôts directs et taxes assimilées Voies et moyens tome I Recettes fiscales 27 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2023
 
 La prévision révisée s’établit à 1 002 M€ pour 2023, en progression de +156 M€ par rapport à la prévision de la LFI 2023 en raison notamment d’une hausse du rendement du plafonnement des taxes directes affectées.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recettes fiscales Voies et moyens tome I Autres impôts directs et taxes assimilées PLF 2024 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2024
 
 La prévision s’établit à 1 050 M€ pour 2024, quasiment stable par rapport à la prévision pour 2023.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Taxe intérieure de consommation sur les produits énergétiques nette Voies et moyens tome I Recettes fiscales 29 -->
 
 ## Taxe intérieure de consommation sur les produits énergétiques nette
 
@@ -720,7 +698,6 @@ C’est sur la TICPE totale (avant transferts) que s’effectue la prévision de
 Pour la prévision de l’année en cours, il est également tenu compte des recouvrements constatés à la date la plus récente.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recettes fiscales Voies et moyens tome I Taxe intérieure de consommation sur les produits énergétiques nette PLF 2024 -->
 
 ###### 2.2. Transferts de TICPE aux collectivités territoriales
 
@@ -747,7 +724,6 @@ En 2023, les recettes nettes de TICPE atteindraient 16,4 Md€, soit une légè
 En 2024, les recettes nettes de TICPE seraient stables par rapport à 2023 et atteindraient 16,4 Md€. Cette stabilité s’explique principalement par une très légère hausse de la TICPE brute totale, notamment du fait de la diminution de l’avantage tarifaire sur les gazoles non routiers, en partie compensée par un très léger accroissement des transferts à l’Agence de financement des infrastructures de transport de France (AFITF).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Taxe intérieure de consommation sur les produits énergétiques nette Voies et moyens tome I Recettes fiscales 31 -->
 
 <!-- tableau id=p031-t134 pages=31 -->
 | En Md€ | Exécution 2022 | Prévision 2023 | Prévision 2024 |
@@ -763,7 +739,6 @@ En 2024, les recettes nettes de TICPE seraient stables par rapport à 2023 et at
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recettes fiscales Voies et moyens tome I Taxe sur la valeur ajoutée nette PLF 2024 -->
 
 ## Taxe sur la valeur ajoutée nette
 
@@ -798,7 +773,6 @@ Chaque mois, l’entreprise calcule la TVA encaissée sur les ventes du mois pr�
 Les recettes budgétaires nettes de TVA sont le résultat de la différence entre recettes budgétaires brutes et remboursements et dégrèvements de TVA (dans une très grande majorité remboursements et restitutions liés à la mécanique de l’impôt – il n’existe pas de poste de remboursements et dégrèvements liés à des politiques publiques en matière de TVA).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée nette Voies et moyens tome I Recettes fiscales 33 -->
 
 Une fraction de la TVA nette budgétaire totale est par ailleurs transférée aux administrations de sécurité sociale.
 
@@ -831,7 +805,6 @@ Ce décalage comptable tient compte du fait que les recettes de TVA perçues sur
 Un écart entre comptabilité nationale et comptabilité budgétaire peut ainsi apparaître, notamment lors de l’entrée en vigueur de mesures nouvelles (transferts de fraction de TVA) ou de fortes variations de l’activité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recettes fiscales Voies et moyens tome I Taxe sur la valeur ajoutée nette PLF 2024 -->
 
 #### RETOUR SUR 2022
 
@@ -860,7 +833,6 @@ La prévision de TVA nette État budgétaire pour 2024 s’établit à 100,4 Md
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Enregistrement, timbre, autres contributions et taxes indirectes Voies et moyens tome I Recettes fiscales 35 -->
 
 ## Enregistrement, timbre, autres contributions et taxes indirectes
 
@@ -899,7 +871,6 @@ celle débutant le 1er juillet 2023 et s’achevant le 31 décembre 2023 (péri
 La prévision s’établirait à 3 680 M€ en 2023, révisée en baisse de -8 620 M€ par rapport au niveau prévu dans le cadre de la LFI 2023 (12 300 M€), essentiellement en raison de la baisse des prix constatée par rapport aux hypothèses de prix de l’énergie sous-jacentes à la LFI 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recettes fiscales Voies et moyens tome I Enregistrement, timbre, autres contributions et taxes indirectes PLF 2024 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2024
 
@@ -939,7 +910,6 @@ La prévision des recettes nettes s’établit à 1 430 M€ en 2023, en moins
 Les recettes se sont élevées à 1 056 M€ en 2022, en plus-value de +186 M€ par rapport à la prévision de la LFI 2022 (870 M€). Cet écart résulte du dynamisme de l’activité en 2021, qui induit un surplus de solde versé en 2022 et d’acomptes basés sur cet exercice.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Enregistrement, timbre, autres contributions et taxes indirectes Voies et moyens tome I Recettes fiscales 37 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2023
 
@@ -980,7 +950,6 @@ La prévision des produits des jeux s’établirait à 5 237 M€ en 2023, soit
 -Prélèvement sur les jeux de cercle en ligne (ligne 1789) : 124 M€ en 2023, soit une légère plus-value par rapport à la loi de finances initiale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recettes fiscales Voies et moyens tome I Enregistrement, timbre, autres contributions et taxes indirectes PLF 2024 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2024
 
@@ -1029,7 +998,6 @@ La prévision s’établit à 3 258 M€ en 2024.
 # Remboursements et dégrèvements d’impôts d’État
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements Voies et moyens tome I Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PLF 2024 -->
 
 ## Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -1060,7 +1028,6 @@ En 2022, le montant total de remboursements et dégrèvements d’impôts d’É
 Les remboursements et dégrèvements d’État autres que ceux concernant l’IR, l’IS, la TVA et la TICPE ont baissé en 2022, passant de 8,1 Md€ en 2021 à 7,5 Md€ en 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Remboursements et dégrèvements d'impôts d'État (crédits Remboursements et dégrèvements évaluatifs) Voies et moyens tome I 41 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES POUR 2023
 
@@ -1085,7 +1052,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 # Recettes non fiscales
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recettes non fiscales Voies et moyens tome I Récapitulation PLF 2024 -->
 
 ##### ÉVALUATION POUR 2023
 
@@ -1129,7 +1095,6 @@ Cet écart se décompose de la manière suivante :
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Récapitulation Recettes non fiscales Voies et moyens tome I 45 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2023
 
@@ -1164,7 +1129,6 @@ En LFI pour 2023, une prévision de 30,9 Md€ avait été établie. L’exécu
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recettes non fiscales Voies et moyens tome I Récapitulation PLF 2024 -->
 
 ##### PRÉVISION POUR 2024
 
@@ -1199,7 +1163,6 @@ Cette évolution s’explique par :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Dividendes et recettes assimilées Recettes non fiscales Voies et moyens tome I 47 -->
 
 ## Dividendes et recettes assimilées
 
@@ -1230,7 +1193,6 @@ En 2024, la prévision de la ligne s’établit à 1 579 M€ en hausse de +18
 Cette ligne intègre les dividendes perçus par l’État au titre de ses participations dans diverses entreprises non financières. Les principales entreprises concernées sont EDF, Engie, Orange, Renault, La Poste et Safran. Elle ne présente que les dividendes perçus en numéraire et n’intègre pas la valorisation des dividendes perçus le cas échéant en actions.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recettes non fiscales Voies et moyens tome I Dividendes et recettes assimilées PLF 2024 -->
 
 #### Exécution 2022
 
@@ -1271,7 +1233,6 @@ Le PLF pour 2024 prévoit un montant révisé de 123 M€ afin de tenir compte 
 Le PLF pour 2024 prévoit un montant de 0 €. Le taux de couverture des engagements de retraite serait inférieur à 100 %, entraînant l’absence de versement au budget général.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Dividendes et recettes assimilées Recettes non fiscales Voies et moyens tome I 49 -->
 
 ## Produits du domaine de l'État
 
@@ -1302,7 +1263,6 @@ Le PLF pour 2024 prévoit un rendement de 1 025 M€ pour tenir compte du vers
 Cette ligne comptabilise des recettes liées à des indemnités d’affectation provisoire de biens immobiliers du domaine privé non militaire. Elle intègre également les produits des locations et affectations provisoires de biens meubles, des recettes perçues par l’État en contrepartie des dépenses de reconstruction et des redevances d’occupation des constructions provisoires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recettes non fiscales Voies et moyens tome I Dividendes et recettes assimilées PLF 2024 -->
 
 #### Exécution 2022
 
@@ -1341,7 +1301,6 @@ Finalement, l’exécution 2022 s’établit à 852 M€.
 La loi de finances initiale pour 2023 prévoyait un montant de 764 M€, montant maintenu dans le PLF 2024.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Dividendes et recettes assimilées Recettes non fiscales Voies et moyens tome I 51 -->
 
 #### Prévision pour 2024
 
@@ -1358,7 +1317,6 @@ Cette ligne intègre des recettes issues notamment des produits des locations et
 Cette ligne prend en compte les produits et revenus divers résultant d’opérations du domaine, les revenus du domaine militaire (public et privé) liés aux loyers et indemnités d’occupation ainsi qu’aux indemnités d’affectation provisoire. Elle peut aussi accueillir des versements de pénalités afférentes ou encore des retenues de logement effectuées sur les émoluments de fonctionnaires et officiers logés dans des immeubles appartenant à l’État ou loués par l’État.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recettes non fiscales Voies et moyens tome I Produits de la vente de biens et services PLF 2024 -->
 
 ## Produits de la vente de biens et services
 
@@ -1391,7 +1349,6 @@ Cette ligne retrace l’ensemble des frais d’assiette et de recouvrement perç
 La ligne 2303 comprend ainsi les frais d’assiette et de recouvrement de la redevance audiovisuelle (jusqu’en 2022), les prélèvements pour frais de perception de taxes additionnelles à certains droits d’enregistrement perçus au profit des communes et départements et les frais d’assiette et de recouvrement relatifs à des impositions de toutes natures affectées à des personnes morales autres que l’État (pour celles dont le recouvrement est confié à la direction générale des finances publiques).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Produits de la vente de biens et services Recettes non fiscales Voies et moyens tome I 53 -->
 
 #### Exécution 2022
 
@@ -1428,7 +1385,6 @@ La loi de finances initiale pour 2022 prévoyait un rendement de 962 M€, rév
 Finalement, l’exécution 2022 s’établissait à 1 394 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Recettes non fiscales Voies et moyens tome I Produits de la vente de biens et services PLF 2024 -->
 
 #### Prévision pour 2023
 
@@ -1455,14 +1411,12 @@ Cette ligne retrace les recettes des établissements pénitentiaires, les produi
 Cette ligne recueille notamment le produit des recettes des transports aériens par moyens militaires et celui des rémunérations des prestations rendues par divers services ministériels : recettes résultant de prestations d’ingénierie, comme par exemple celles assurées par les laboratoires régionaux des Ponts et chaussées (LRPC) ou des centres d’études techniques de l’Équipement (CETE), des services rendus par le ministère de l’agriculture lors de la délivrance de certificats capacitaires relatifs au dressage des chiens au mordant et à l’exercice d’activités liées aux animaux d’espèces domestiques. La redevance pour service rendu relative aux coûts de traitement d’une demande d’autorisation d’exploitation de fréquence à des systèmes satellitaire s’impute également sur la ligne, ainsi que le produit des recettes perçues en cas de concours à un huissier de la police nationale et le produit des vacations prévues en cas d’intervention de la police nationale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Produits de la vente de biens et services Recettes non fiscales Voies et moyens tome I 55 -->
 
 Le niveau des recettes enregistré sur cette ligne était affecté notamment par la réorientation des prestations d’ingénierie concurrentielle opérée par l’État et en considération des règles européennes. La prestation d’ingénierie dite « concurrentielle », qui s’exerçait dans le cadre des marchés publics, est définitivement supprimée au 1er janvier 2012.
 
 Cela conduit par exemple les collectivités territoriales à un moindre recours aux services de l’État pour se faire assister dans la maîtrise d’ouvrage de leurs travaux de voirie.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Recettes non fiscales Voies et moyens tome I Produits de la vente de biens et services PLF 2024 -->
 
 ## Remboursements et intérêts des prêts, avances et autres immobilisations financières
 
@@ -1497,7 +1451,6 @@ La loi de finances initiale pour 2023 prévoyait un montant de 241 M€. Le PLF
 Le PLF pour 2024 prévoit un montant de 403 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Produits de la vente de biens et services Recettes non fiscales Voies et moyens tome I 57 -->
 
 ### Intérêts des autres prêts et avances (ligne 2409)
 
@@ -1530,7 +1483,6 @@ Cette ligne enregistre les remboursements en capital relatifs à une très grand
 Il s’agira ainsi (de façon non limitative) de remboursements relatifs aux prêts et avances aux organismes d’HLM (logements de fonctionnaires) relatifs aux constructions ou reconstructions d’immeubles d’habitation à caractère définitif, aux avances consenties par l’ex-Fonds d’aménagements foncier et d’urbanisme, aux prêts et avances à des particuliers (autres que les prêts d’honneur), aux prêts aux villes nouvelles, aux avances consolidées par transformation en prêt antérieurement à 2006, aux remboursements, soit en argent (ex-Fonds forestier national) soit sous forme de travaux de reboisement, relatifs aux prêts pour reboisement consentis, aux avances consenties par l’ex-Fonds national pour le développement du sport, aux prêts d’honneur consentis, aux avances consenties par l’ex-Fonds d’aide à la modernisation de la presse, aux prêts pour éviter le démembrement et les coupes abusives (ex-Fonds forestier national), aux prêts accordés par l’ancien Fonds national de développement des adductions d’eau, aux prêts destinés à faciliter le relogement des rapatriés (« restes à recouvrer » sur des prêts à des particuliers) à des dépôts et cautionnements, aux prêts à la modernisation de la presse, aux prêts au développement des services en ligne des entreprises de presse, etc. Cette ligne enregistre également le remboursement des avances remboursables et du capital des prêts consentis dans le cadre du programme d’investissements d’avenir (PIA).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Recettes non fiscales Voies et moyens tome I Produits de la vente de biens et services PLF 2024 -->
 
 #### Exécution 2022
 
@@ -1561,7 +1513,6 @@ Les intérêts retracés sur cette ligne sont relatifs aux produits des avances 
 A titre d’illustration ces opérations se répartissent actuellement entre les avances au BACEA (budget annexe de la mission Contrôle et exploitation aériens), à l’ASP (Agence de services et de paiement) au titre du préfinancement des aides communautaires versées aux agriculteurs et, plus ponctuellement, à divers organismes distincts de l’État et gérant des services publics.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Produits de la vente de biens et services Recettes non fiscales Voies et moyens tome I 59 -->
 
 ### Avances remboursables sous conditions consenties à l'aviation civile (ligne 2411)
 
@@ -1576,7 +1527,6 @@ Par leur nature et leur caractère assez imprévisibles, le montant des recettes
 Conformément aux préconisations de la Cour des comptes, cette ligne accueille notamment les reversements au budget général, opérés dans le cadre des mécanismes de rééchelonnement de dettes issues de prêts souverains pour lesquels l’État aura pu être appelé en garantie, ces créances s’analysant, selon la Cour, comme des créances subrogatives. Par suite, les éventuels intérêts moratoires courant sur le droit de créance acquis par l’État par son intervention en qualité de caution, ont également vocation à s’imputer sur cette ligne.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recettes non fiscales Voies et moyens tome I Amendes, sanctions, pénalités et frais de poursuites PLF 2024 -->
 
 ## Amendes, sanctions, pénalités et frais de poursuites
 
@@ -1615,7 +1565,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 900 M€, révis
 Finalement, l’exécution 2022 s’établissait à 482 M€.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Amendes, sanctions, pénalités et frais de poursuites Recettes non fiscales Voies et moyens tome I 61 -->
 
 #### Prévision pour 2023
 
@@ -1654,7 +1603,6 @@ En raison de la mise en place, depuis le 1er janvier 2011, du compte d’affecta
 Le guichet de régularisation du Service de traitement des déclarations rectificatives (STDR) est fermé depuis le 1er janvier 2018.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recettes non fiscales Voies et moyens tome I Amendes, sanctions, pénalités et frais de poursuites PLF 2024 -->
 
 #### Exécution 2022
 
@@ -1689,7 +1637,6 @@ Cette ligne comprend l’ensemble des paiements de frais émis dans le cadre de 
 Le produit de cette ligne est en baisse depuis 2013, du fait principalement de la réforme des procédures de recouvrement des produits locaux et plus particulièrement de la suppression, en 2012, des frais de commandement, suite à l’instauration de la mise en demeure sans frais.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Amendes, sanctions, pénalités et frais de poursuites Recettes non fiscales Voies et moyens tome I 63 -->
 
 ### Frais de justice et d'instance (ligne 2511)
 
@@ -1704,7 +1651,6 @@ Cette ligne comprend l’ensemble des paiements sur les intérêts moratoires li
 Cette ligne a vocation à enregistrer l’imputation de pénalités très diverses. De façon non limitative, il pourra par exemple s’agir de pénalités pour défaut d’emploi obligatoire des travailleurs handicapés et des mutilés de guerre, de pénalités sur cautions relevant d’opérations communautaires, de diverses pénalités relatives au Domaine, de pénalités relatives au dispositif des certificats d’économie d’énergie.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recettes non fiscales Voies et moyens tome I Divers PLF 2024 -->
 
 ## Divers
 
@@ -1741,7 +1687,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 100 M€, révis
 Finalement, l’exécution 2022 s’établit à 310 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Divers Recettes non fiscales Voies et moyens tome I 65 -->
 
 #### Prévision pour 2023
 
@@ -1778,7 +1723,6 @@ Le PLF pour 2024 prévoit une recette de 361 M€.
 Cette ligne de produits intègre des recettes issues d’une part de la délivrance des visas (composante principale), d’autre part d’autres recettes plus accessoires résultant de services rendus à l’étranger (traductions, actes d’état civil, actes notariaux, etc.). Le montant de ces dernières recettes pourrait évoluer à l’avenir, compte tenu des perspectives de dématérialisation.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recettes non fiscales Voies et moyens tome I Divers PLF 2024 -->
 
 #### Exécution 2022
 
@@ -1819,7 +1763,6 @@ Finalement, l’exécution 2022 s’établissait à 7 730 M€.
 La loi de finances initiale pour 2023 prévoyait un montant de 12 983 M€. Le PLF pour 2024 révise cette prévision à 10 867 M€ afin de tenir compte du nouvel échéancier de versement par la Facilité pour la reprise et la résilience pour financer le plan de relance.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Divers Recettes non fiscales Voies et moyens tome I 67 -->
 
 #### Prévision pour 2024
 
@@ -1848,7 +1791,6 @@ Le PLF pour 2023 prévoyait un montant de 350 M€. Le PLF pour 2024 révise ce
 Le PLF pour 2024 prévoit une recette de 348 M€.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Recettes non fiscales Voies et moyens tome I Divers PLF 2024 -->
 
 ### Autres produits divers (ligne 2699)
 
@@ -1875,7 +1817,6 @@ La loi de finances initiale pour 2023 prévoyait un montant de 400 M€, révis
 Le PLF pour 2024 prévoit un montant de 412 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Divers Recettes non fiscales Voies et moyens tome I 69 -->
 
 Compte tenu des enjeux peu significatifs qui s’y rattachent sur les annuités examinées, les lignes suivantes ne sont pas commentées.
 
@@ -1898,7 +1839,6 @@ Dans le cadre de la réforme des conservations des hypothèques et de leur trans
 Cette ligne intègre notamment les produits résultant de commissions interbancaires rétrocédées. En 2010 et 2011, cette ligne a accueilli également les commissions perçues par l’État à l’occasion des prêts accordés à la Grèce dans le cadre du mécanisme intergouvernemental de prêts bilatéraux coordonnés mis en place pour apaiser les tensions financières pesant sur la dette souveraine grecque.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Recettes non fiscales Voies et moyens tome I Divers PLF 2024 -->
 
 ### Frais d'inscription (ligne 2616)
 
@@ -1925,7 +1865,6 @@ Le secteur des prestations sociales est concerné par ce mécanisme de reverseme
 Les recettes enregistrées sur cette ligne correspondent aux recouvrements spontanés, constatés au comptant par les comptables publics, sur des créances qui avaient préalablement été admises en « non-valeur ». L’admission en non-valeur est généralement motivée par une impossibilité matérielle ou juridique (par exemple, refus de relevé de forclusion sur procédure collective de liquidation judiciaire d’une entreprise redevable de droits) de procéder à une mesure de recouvrement, même forcé ; elle a pour effet direct de décharger le comptable de la mission de recouvrer la créance dont il avait la charge. L’admission en non-valeur n’emportant pas annulation de la créance, tout recouvrement ultérieur viendra s’imputer sur cette ligne de recettes non fiscales.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Divers Recettes non fiscales Voies et moyens tome I 71 -->
 
 ### Reversements de fonds sur les dépenses des ministères ne donnant pas lieu à rétablissement de crédits (ligne 2623)
 
@@ -1946,7 +1885,6 @@ Cette ligne retrace les remboursements résultant des dégrèvements accordés a
 Les dégrèvements accordés au titre de l’article 109 de la loi de finances pour 1992 (« dégrèvements aux jeunes agriculteurs ») sont retracés au sein du programme 201 « Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs)  ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Recettes non fiscales Voies et moyens tome I Divers PLF 2024 -->
 
 ### Soulte sur reprise de dette et recettes assimilées (ligne 2627)
 
@@ -1959,7 +1897,6 @@ Cette ligne retrace principalement le produit des prélèvements sur fonds de ro
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prélèvements sur les recettes de l'État Voies et moyens tome I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2024 -->
 
 ## Prélèvements sur les recettes de l'État au profit des collectivités territoriales
 
@@ -2008,7 +1945,6 @@ Cette ligne retrace principalement le produit des prélèvements sur fonds de ro
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Prélèvements sur les recettes de l'État au profit des collectivités territoriales Prélèvements sur les recettes de l'État Voies et moyens tome I (en milliers d'euros) 75 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -2031,7 +1967,6 @@ La dotation spéciale pour le logement des instituteurs est destinée à compens
 Le montant de la dotation spéciale pour le logement des instituteurs en PLF pour 2024 est évalué à 4,7 M€, soit -0,5 M€ par rapport à la LFI pour 2023, tenant compte de la décroissance de cette dépense liée à la baisse mécanique du nombre de bénéficiaires.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prélèvements sur les recettes de l'État Voies et moyens tome I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2024 -->
 
 ### Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements (ligne 3104)
 
@@ -2056,7 +1991,6 @@ La LFI pour 2020 a intégré à compter du 1er janvier 2020 au périmètre des 
 La prévision 2024 du FCTVA s’établit à 7 104 M€, soit une hausse de +404 M€ par rapport à la LFI pour 2023 (6 700 M) : cette prévision repose sur l’évolution tendancielle du FCTVA et intègre l’extension du fonds aux aménagements de terrains en faveur de l’investissement local à un an des Jeux Olympiques, ce qui représente un soutien supplémentaire de 250 M€ par an en faveur de l’investissement local, particulièrement utile à un an des Jeux Olympiques et pour conduire les projets de renaturation.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Prélèvements sur les recettes de l'État au profit des collectivités territoriales Prélèvements sur les recettes de l'État Voies et moyens tome I 77 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la compensation d'exonérations relatives à la fiscalité locale (ligne 3107)
 
@@ -2085,7 +2019,6 @@ Enfin, l’article 29-III de la loi du 21 décembre 2006 de finances pour 2007 a
 Le montant de ce prélèvement sur recettes est estimé à 43 M€ en PLF pour 2024, soit un montant stable par rapport à la LFI pour 2023.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prélèvements sur les recettes de l'État Voies et moyens tome I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2024 -->
 
 ### Fonds de mobilisation départementale pour l'insertion (ligne 3111)
 
@@ -2114,7 +2047,6 @@ En matière d’investissement, le transfert de compétences des lycées est com
 Le PLF pour 2024 reconduit la dotation de l’exercice 2023 pour un montant total de 661 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Prélèvements sur les recettes de l'État au profit des collectivités territoriales Prélèvements sur les recettes de l'État Voies et moyens tome I 79 -->
 
 ### Dotation globale de construction et d'équipement scolaire (ligne 3118)
 
@@ -2141,7 +2073,6 @@ Il a été créé, à compter de 2011, un prélèvement sur les recettes de l’
 Ces variables d’ajustement permettront en PLF 2024 de neutraliser, en partie, les écarts constatés entre, d’une part, les crédits de la mission « Relations avec les collectivités territoriales » et les prélèvements sur les recettes de l’État au profit des collectivités territoriales (hors FCTVA) tels qu’ils résultent du présent projet de loi de finances et, d’autre part, le niveau des crédits fixé pour ce même ensemble par la loi de finances pour 2023. Ce redéploiement de crédits au sein de l’enveloppe permet notamment de compenser le dynamisme des prélèvements sur les recettes de l’État et, en particulier, celui assurant la compensation d’exonérations fiscales.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prélèvements sur les recettes de l'État Voies et moyens tome I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2024 -->
 
 En 2024, le montant de la minoration atteint ainsi 67 M€. Les parts communale, intercommunale, régionale et départementale de la dotation de compensation de la réforme de la taxe professionnelle (DCRTP), ainsi que le Fonds départemental de péréquation de la taxe professionnelle (FDPTP), font l’objet d’une minoration. Les autres variables d’ajustement sont maintenues à leur niveau antérieur.
 
@@ -2166,7 +2097,6 @@ Ces variables d’ajustement permettront en PLF 2024 de neutraliser, en partie, 
 En 2024, le montant de la minoration atteint ainsi 67 M€. Les parts communale, intercommunale, régionale et départementale de la dotation de compensation de la réforme de la taxe professionnelle (DCRTP), ainsi que le Fonds départemental de péréquation de la taxe professionnelle (FDPTP), font l’objet d’une minoration. Les autres variables d’ajustement sont maintenues à leur niveau antérieur.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Prélèvements sur les recettes de l'État au profit des collectivités territoriales Prélèvements sur les recettes de l'État Voies et moyens tome I 81 -->
 
 ### Dotation pour transferts de compensations d'exonérations de fiscalité directe locale (ligne 3123)
 
@@ -2195,7 +2125,6 @@ L’article 141 de la loi n° 2017-256 du 28 février 2017 de programmation rel
 Le montant prévu en PLF pour 2024 reconduit celui inscrit en LFI pour 2023, soit 107 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prélèvements sur les recettes de l'État Voies et moyens tome I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2024 -->
 
 ### Fonds de compensation des nuisances aéroportuaires (ligne 3133)
 
@@ -2226,7 +2155,6 @@ L’article 141 de la loi n° 2017-256 du 28 février 2017 de programmation rel
 Le PLF pour 2024 reconduit le montant de ce PSR à hauteur de 27 M€.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Prélèvements sur les recettes de l'État au profit des collectivités territoriales Prélèvements sur les recettes de l'État Voies et moyens tome I 83 -->
 
 ### Prélèvement sur les recettes de l'État au profit des régions au titre de la neutralisation financière de la réforme de l'apprentissage (ligne 3137)
 
@@ -2259,7 +2187,6 @@ Dispositif désormais éteint.
 Dispositif désormais éteint.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prélèvements sur les recettes de l'État Voies et moyens tome I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2024 -->
 
 ### Soutien exceptionnel de l'État au profit de St-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélémy et Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire (ligne 3144)
 
@@ -2284,7 +2211,6 @@ Ce PSR est évalué à 3 M€, soit une augmentation de +2 M€ par rapport à
 Dispositif désormais éteint.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Prélèvements sur les recettes de l'État au profit des collectivités territoriales Prélèvements sur les recettes de l'État Voies et moyens tome I 85 -->
 
 ### Prélèvement sur les recettes de l’État au titre du soutien exceptionnel pour les communes et leurs groupements face à la croissance des prix de l’énergie et de la revalorisation du point d’indice de la fonction publique en 2022 (ligne 3151)
 
@@ -2311,7 +2237,6 @@ La prévision 2023 correspond au versement estimé du solde de la dotation sur 2
 Dispositif désormais éteint.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prélèvements sur les recettes de l'État Voies et moyens tome I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2024 -->
 
 ### Prélèvement sur les recettes de l’État au titre du soutien exceptionnel, au titre de l’année 2023, pour les collectivités territoriales face à la croissance des prix de l’énergie (ligne 3158)
 
@@ -2336,7 +2261,6 @@ La loi de finances pour 2023 a étendu le périmètre des communes situées en z
 L’État s’engage à compenser intégralement, dès 2024, l’ensemble des communes et des groupements à fiscalité propre subissant une perte de recettes en 2023 au titre de leurs anciennes parts de TH-LV.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Prélèvements sur les recettes de l'État au profit des collectivités territoriales Prélèvements sur les recettes de l'État Voies et moyens tome I 87 -->
 
 ## Prélèvement sur les recettes de l'État au profit de l'Union européenne
 
@@ -2364,7 +2288,6 @@ La baisse constatée à date résulte principalement d’effets favorables en re
 Il ne s’agit à ce stade l’année que d’une prévision, le montant final du PSR-UE dépendant du niveau d’exécution en dépenses du budget à la fin de l’année 2023 et d’éventuels ajustements divers en recettes.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prélèvements sur les recettes de l'État Voies et moyens tome I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2024 -->
 
 <!-- tableau id=p088-t119 pages=88 -->
 | Ventilation du prélèvement pour 2023 | (en M€) |
@@ -2405,7 +2328,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Fonds de concours
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Fonds de concours Voies et moyens tome I Fonds de concours et attributions de produits PLF 2024 -->
 
 ## Fonds de concours et attributions de produits
 
@@ -2533,14 +2455,12 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonds de concours Voies et moyens tome I Fonds de concours et attributions de produits PLF 2024 (en milliers d'euros) -->
 
 <!-- p. 95 -->
 
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Présentation PLF 2024 -->
 
 ## Présentation
 
@@ -2573,7 +2493,6 @@ Toutefois, certains opérateurs de l’État peuvent être classés sous d’aut
 L’attention du lecteur est toutefois attirée sur les limites matérielles relatives au recensement – dans la présente partie – des opérateurs de l’État. Au regard, d’une part, des caractéristiques propres à certaines taxes affectées et, d’autre part, des montants unitaires, dans certains cas peu significatifs (inférieurs à 0,5 M€), tous les opérateurs affectataires de taxes ne sont pas nécessairement individualisés dans leur désignation (selon le cas, un terme générique est employé, tel que « agences de l’eau », ou encore « divers opérateurs de l’État »).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et moyens tome I 97 -->
 
 #### LECTURE DU DOCUMENT
 
@@ -2610,7 +2529,6 @@ L’objectif est triple :
 L’objectif n’est pas pour l’État d’accroître ses recettes mais de mettre en place des outils de maîtrise de la dépense publique, notamment celle des opérateurs ou des entités chargées de missions de service public. Le Gouvernement a ainsi décidé depuis 2013 que les recettes plafonnées seraient décomptées au sein de la norme de dépense de l’État, à l’instar des subventions versées par l’État à ses opérateurs ou aux entités chargées de missions de service public, afin d’assurer une parfaite égalité de traitement dans la procédure budgétaire entre un financement par taxe affectée et un financement par subvention budgétaire.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Présentation PLF 2024 -->
 
 Dès lors que l’objectif poursuivi n’est pas la hausse des ressources de l’État, les recettes perçues par l’État du fait des écrêtements qu’il opère ne constituent pas un indicateur significatif de l’impact du dispositif. En effet, dans certains cas, la baisse des plafonds est accompagnée d’une baisse du produit des taxes concernées : le contribuable bénéficie alors directement d’une mesure prise pour maîtriser la dépense publique.
 
@@ -2633,7 +2551,6 @@ En loi de finances initiale pour 2018, le champ du plafonnement a été élargi 
 En loi de finances initiale pour 2019, le principe du plafonnement a été étendu à cinq taxes. Cet élargissement a porté sur les recettes issues de la mise aux enchères des « quotas carbone » affectées à l’Agence nationale de l’habitat (ANAH) afin de favoriser les dispositifs de rénovations thermiques, aux taxes sur les produits de tabac et les produits de vapotage affectées à l’ANSES, à la contribution vie étudiante et de campus affectées aux établissements publics d’enseignement supérieur ainsi qu’à la fraction de taxe spéciale sur les conventions d’assurance affectée à Action Logement Services (ALS).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et moyens tome I 99 -->
 
 En loi de finances initiale pour 2020, le principe du plafonnement a été étendu à trois ressources. D’une part, elle a fixé un plafond pour la Contribution unique à la formation professionnelle et à l’alternance. D’autre part, elle a établi un plafond pour la part de la taxe de solidarité sur les billets d’avion bénéficiant à l’Agence de financement des infrastructures de transport de France (AFITF). Enfin, elle a fixé un plafond à la redevance hydraulique affectée aux Voies navigables de France (VNF).
 
@@ -2671,7 +2588,6 @@ Le PLF pour 2024 intègre une mesure de transfert pour un montant de 1 M€. Il
 Au format du PLF 2024, le champ des taxes affectées plafonnées passerait de 20,2 Md€ en 2023 à 21,8 Md€ en PLF pour 2024.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Présentation PLF 2024 -->
 
 Cette évolution s’explique notamment par :
 
@@ -2712,7 +2628,6 @@ Cette évolution s’explique notamment par :
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et moyens tome I 101 -->
 
 <!-- tableau id=p101-t145 pages=101 -->
 - **Titre** : Taxes dont le plafond diminue aux termes du PLF 2024
@@ -2749,7 +2664,6 @@ Les principaux écrêtements constatés en 2022 concernent :
 - Les redevances perçues à l’occasion des procédures et formalités en matière de propriété industrielle ainsi que de registre du commerce et des sociétés, établies par divers textes affectées à l’Institut national de la propriété industrielle (INPI) (+0,1 Md€).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Présentation PLF 2024 -->
 
 ## Répartition par catégorie juridique du bénéficiaire
 
@@ -2794,7 +2708,6 @@ Les montants figurant dans les tableaux sont arrondis au millier d’euros le pl
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et moyens tome I 103 -->
 
 ## Taxes affectées plafonnées
 
@@ -2895,10 +2808,8 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et moyens tome I (en milliers d'euros) 109 -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 -->
 
 ## Taxes affectées classées par bénéficiaire
 
@@ -3061,7 +2972,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et moyens tome I (en milliers d'euros) 115 -->
 
 <!-- tableau id=p115-t592 pages=115-117 -->
 - **Titre** : Secteur social
@@ -3125,10 +3035,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et moyens tome I (en milliers d'euros) 117 -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p118-t128 pages=118 -->
 - **Unité** : en milliers d'euros
@@ -3167,7 +3075,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et moyens tome I (en milliers d'euros) 119 -->
 
 <!-- tableau id=p119-t128 pages=119 -->
 - **Unité** : en milliers d'euros
@@ -3201,7 +3108,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p120-t128 pages=120-122 -->
 - **Unité** : en milliers d'euros
@@ -3277,7 +3183,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p122-t670 pages=122-125 -->
 - **Titre** : Autres bénéficiaires
@@ -3369,10 +3274,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et moyens tome I (en milliers d'euros) 125 -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p126-t128 pages=126-127 -->
 - **Unité** : en milliers d'euros
@@ -3431,4 +3334,3 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et moyens tome I (en milliers d'euros) 127 -->

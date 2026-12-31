@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Immigration, asile et intégration
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -134,7 +131,6 @@ En ce qui concerne l’accès à la nationalité française, 2012 a confirmé le
 Dans le domaine de l'immigration légale, les orientations adoptées pour prendre en compte la réalité du marché du travail et le niveau du chômage ont entrainé une légère baisse de l'immigration professionnelle. Parallèlement, l'immigration familiale ("liens personnels et familiaux") est stabilisée. Dans le domaine de la lutte contre l'immigration irrégulière, l'action menée se poursuit aussi bien dans le domaine de l'éloignement, que dans celui de la lutte contre les filières d'immigration clandestine qui exploitent les victimes de la misère, et ce notamment dans le cadre de la mise en œuvre et du suivi de la feuille de route adoptée le 26 avril 2012 par le conseil Justice et affaires intérieures (JAI) en vue d'apporter une réponse stratégique de l'Union aux pressions migratoires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Immigration, asile et intégration 9 -->
 
 ### BILAN DES RÉFORMES
 
@@ -169,12 +165,10 @@ Dans le domaine de l'asile, face à l’évolution importante des dépenses cons
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration, asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 Les indicateurs les plus représentatifs de la mission portent sur les enjeux liés à la réduction des délais d'examen des demandes d'asile par l'Office français des réfugiés et apatrides (OFPRA) et, en matière d'intégration, sur le taux de réussite au diplôme initial de langue française (DILF), la connaissance du français étant un levier essentiel de l'intégration d'un individu dans une société. La réduction des délais d'examen d'une demande d'asile par l'OFPRA doit permettre de faire bénéficier les demandeurs d'asile d'une décision dans des délais raisonnables tout en maîtrisant les moyens financiers consacrés par l'État à leur prise en charge durant l'instruction de leur dossier. En 2012, dans le contexte de poursuite de la hausse de la demande d’asile, l’activité de l’OFPRA reste soutenue même si le nombre de décisions rendues a été inférieur au nombre de demandes enregistrées. Le délai de traitement d'un dossier étant établi sur le nombre de jours calendaires écoulés entre le dépôt d'une demande et la prise de décision la concernant, l'accroissement et le vieillissement du stock qui en résulte allongent ce délai. Les progrès constatés en matière de succès aux examens (DILF et DELF) en fin de formation linguistique en 2012 attestent l’amélioration des formations mais également le succès des actions en faveur d’une meilleure assiduité des bénéficiaires de formation linguistique dans le cadre du contrat d’accueil et d’intégration. Toutefois, les résultats au DELF A.1 ne sont pas comptabilisables concomitamment à ceux du DILF, ce qui ne permet pas leur prise en compte dans le suivi des indicateurs au début de l‘année N+1 et minore la performance réelle. Enfin, il demeure un solde résiduel lié au fait qu’une partie de la population concernée, très peu ou pas scolarisée dans son pays d’origine, n’a pas les moyens d'accéder à un niveau suffisant pour obtenir un diplôme dans les délais impartis du contrat d'accueil et d'intégration (CAI).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Immigration, asile et intégration 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -208,7 +202,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration, asile et intégration Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -238,7 +231,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Immigration, asile et intégration 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -280,7 +272,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 303 -->
 
 # Immigration et asile
 
@@ -300,7 +291,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Immigration et asile Programme n° 303 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -323,7 +313,6 @@ L'objectif est d'adapter l'immigration régulière aux capacités d'accueil de n
 [^1]: 1 Chiffres 2012 définitifs. 2 Circulaire IOCL1200311C du 5 janvier 2012 relative aux conditions de délivrance et à la durée de validité des récépissés et des titres de séjour. 3 Circulaire INTK1229185C du 28 novembre 2012 relative aux conditions d’examen des demandes d’admission au séjour déposées par des ressortissants étrangers en situation irrégulière dans le cadre des dispositions du code de l’entrée et du séjour des étrangers et du droit d’asile.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 303 Immigration et asile 17 -->
 
 L'amélioration de l'accueil des étrangers dans les préfectures a par ailleurs donné lieu à l'établissement d'un rapport d'ensemble de l'inspection générale de l'administration (septembre 2012), à la création d'une mission d'appui et à la production d'une circulaire du 4 décembre 20125. Dans le domaine de l'immigration légale, la France a, en 2012, délivré 2 136 461 visas de court séjour et octroyé 170 839 visas de long séjour. Parmi ces visas de long séjour, 99 245 étaient des visas de long séjour valant titre de séjour (VLS-TS) qui offrent à leur détenteur la possibilité de séjourner jusqu'à un an en France après validation par l'Office français de l'immigration et de l'intégration (OFII). Par ailleurs, la circulaire du 31 mai 2012 ayant abrogé celle du 31 mai 2011, 7 470 étudiants étrangers ont pu, en 2012, bénéficier à la fin de leurs études d'un changement de statut pour occuper un emploi, contre 6 835 en 2011 (+9,3 %). La lutte contre l'immigration irrégulière est indissociable de la politique d'immigration régulière. Celle-ci s'est concentrée cette année encore sur les trafiquants, les organisateurs de filières ou les employeurs d'étrangers sans autorisation de travail : 178 filières d'immigration illégale ont été démantelées en 2012 (181 en 2011, 183 en 2010, 145 en 2009, 101 en 2008 et 17 en 2007), et 3 092 personnes ont été mises en cause pour emploi d'étrangers sans autorisation de travail, contre 3 039 en 2011 et 2 978 en 2010. Le respect de la législation dans le domaine de l'entrée et du séjour s'est traduit par 36 822 retours organisés, qu'ils soient volontaires ou non, d'étrangers en situation irrégulière. Parallèlement, dans le domaine des systèmes d'information relatifs à l'immigration, l'effort a porté sur la mise en conformité en matière de biométrie (photographie et empreintes digitales). C'est ainsi que l’Application de gestion des dossiers des ressortissants étrangers en France (AGDREF V1 Biométrie) fonctionne désormais dans une centaine de sites (préfectures, sous-préfectures..), soit la moitié de l'objectif fixé pour septembre 2013. Par ailleurs, 176 consulats sur 192 (92 %) sont dotés aujourd'hui de l'application de collecte et de contrôle biométrique VISABIO qui leur permet de délivrer des visas associés à des dossiers biométriques avec, dans 13 pays, des consulats qui s'appuient sur un service externalisé pour la collecte des données biométriques des demandeurs de visas - BIONET - couvrant ainsi le tiers de la cible fixée pour août 2014. En outre, le déploiement du système de passage automatisé aux frontières PARAFE a été poursuivi sur le territoire, portant ainsi à 31 le nombre de sas en service, dont 4 à l’aéroport de Marseille-Provence RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -344,7 +333,6 @@ L'amélioration de l'accueil des étrangers dans les préfectures a par ailleurs
 [^4]: 4 Circulaire INTV1224696C du 31 mai 2012 relative à l’accès au marché du travail des diplômés étrangers. 5 Circulaire n° 12-028975-D du 4 décembre 2012 "Améliorer l’accueil des étrangers en préfecture".
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -407,7 +395,6 @@ Au 31décembre 2012, on recensait 18 012 personnes autorisées à être héberg�
 Cet indicateur reflète les difficultés de sortie des réfugiés et déboutés des CADA.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 19 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -447,7 +434,6 @@ En 2012, la demande d'asile a poursuivi sa tendance à la hausse et a enregistr�
 [^6]: 6 49 885 au 31 décembre 2012 pour 49 087 au 31 décembre 2011, chiffres consolidés respectivement au 10 janvier 2013 et au 22 juin 2012
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Le nombre de dossiers traités par agent en 2012 est de 375, soit une quasi stabilisation par rapport à 2011 (374 dossiers). Dans le contexte de forte hausse de la demande d’asile, l’activité de l’OFPRA reste très soutenue (60 002 décisions prises en 2012) mais le nombre de décisions rendues demeure inférieur au nombre de nouvelles demandes : dès lors, le nombre de dossiers en instance n’a pu se réduire et le stock réel à la fin décembre se situe à hauteur de 15 400 dossiers. Néanmoins, en 2012, le délai moyen de traitement sur le seul flux des dossiers entrants est de 92 jours, soit un résultat quasi-équivalent à celui de 2011 (90 jours). La maîtrise des délais de traitement des dossiers déposés par les demandeurs d'asile devant l’Office français de protection des réfugiés et apatrides (OFPRA) étant un important levier d'action pour fluidifier l'ensemble du dispositif d'accueil et de prise en charge des demandeurs d'asile, la loi de finances pour 2013 prévoit un nouveau renfort de 10 officiers de protection (OP) de l’OFPRA. OBJECTIF n° 3 : Améliorer l’efficacité de la lutte contre l’immigration irrégulière
 
@@ -497,7 +483,6 @@ Sont comptabilisées les personnes mises en cause au titre de l’index 70 de l'
 Cet indicateur permet d'apprécier l'efficacité de l'action des services dans le démantèlement des filières.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 21 -->
 
 ### INDICATEUR 3.3 : Nombre de personnes mises en cause pour infraction à la législation relative à l’entrée et au séjour des étrangers
 
@@ -523,7 +508,6 @@ Sont comptabilisées les personnes mises en cause au titre de l'index 69 de l'é
 Axe d'action majeur dans la lutte contre l'immigration irrégulière, les reconduites à la frontière effectuées en 2012 qu'elles soient volontaires ou contraintes, ont augmenté de +11,9 % par rapport à 2011. Si le nombre des retours volontaires s'inscrit très légèrement à la hausse (+0,25 % par rapport à 2011), leur proportion dans l'ensemble des éloignements marque cependant un fléchissement en passant de 30 à 27 % entre 2011 et 2012. Il faut souligner que ce bilan positif a été obtenu dans un contexte particulier, entre la décision de la Cour de justice européenne de juillet 2012 et l'entrée en vigueur de la loi du 31 décembre 2012 relative à la retenue pour vérification du droit au séjour. La décision de la Cour avait en effet mis un terme à la garde à vue pour le simple fait de séjour irrégulier. La loi du 31 décembre 2012 a aussi modifié le délit d'aide au séjour irrégulier pour en exclure les actions humanitaires et désintéressées. Bien qu'en repli de 5 % par rapport à 2011, le nombre d'interpellations de trafiquants et de facilitateurs répond largement à l'objectif initialement fixé de 5 500 interpellations, sans permettre pour autant d'atteindre l'objectif revu en cours d'année à 6 500. Ce bilan se retrouve dans la constance des démantèlements de filières réalisés ces dernières années : 171 filières démantelées en 2012, 181 en 2011 et 183 en 2010. La lutte contre les filières d'immigration irrégulière nécessite un travail d'expertise et d'investigation en profondeur et une coordination entre plusieurs services spécialisés, notamment de contrôle, pour lutter efficacement contre le travail illégal ou la fraude documentaire. Aujourd'hui prioritaire, cette action sera renforcée pour répondre à des objectifs fixés en hausse continue jusqu'en 2015. Pour ce qui est du nombre de personnes mises en cause pour infraction à la législation relative à l'entrée et au séjour (index 69 de l'état 4001), le médiocre bilan 2012 – baisse pour la métropole de 20,1 % et pour les DOM et Mayotte de 23,4 % - est lié aux effets de la décision de la Cour de justice de juillet 2012 mentionnée ci-dessus. Le suivi de cet indicateur d'activité a été abandonné en PAP 2013.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -570,7 +554,6 @@ Axe d'action majeur dans la lutte contre l'immigration irrégulière, les recond
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 303 Immigration et asile 23 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -609,7 +592,6 @@ Axe d'action majeur dans la lutte contre l'immigration irrégulière, les recond
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -628,7 +610,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 303 Immigration et asile 25 -->
 
 <!-- tableau id=p025-t236 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -668,7 +649,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -712,7 +692,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 303 Immigration et asile 27 -->
 
 <!-- tableau id=p027-t137 pages=27 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -723,7 +702,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -768,7 +746,6 @@ Les crédits de la LFI ont été impactés au cours de la gestion 2012 par les m
 - une ouverture de crédits dans le cadre de la loi de finances rectificative n° 2012-1510 du 29 décembre 2012 à hauteur de 89,07 M€ en AE et 83,13 M€ en CP afin de compléter les financements des dispositifs de prise en charge des demandeurs d’asile. Au total, les crédits ouverts en 2012 se sont élevés à 687 382 663 € en AE et 668 571 961 € en CP (fonds de concours inclus).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 29 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -807,7 +784,6 @@ Par ailleurs, en 2012, deux mesures de fongibilité asymétrique sont intervenue
 Le changement de comptable assignataire des dépenses de la mission « Immigration, asile et intégration » au 1er janvier 2013 a nécessité la clôture dans le progiciel Chorus au 31 décembre 2012 de tous les engagements juridiques non soldés. Ceci n’est pas sans conséquence sur le niveau de l’exécution 2012 en AE présenté dans le RAP dans la mesure où ces clôtures ont généré des AE sans emploi au niveau du programme. Il convient par conséquent de tenir compte de ces retraits pour raison technique et de rétablir le niveau d’exécution réel. En outre, ont été observées, après la clôture de l’exercice budgétaire, quelques erreurs d’imputation en AE et en CP qui viennent modifier la ventilation de l’exécution par action et par nature de dépenses. Compte tenu de ces corrections, l'exécution du programme 303 s'établit comme suit :
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p030-t113 pages=30 -->
 | Numéro et intitulé de l’action › / sous-action › PrévisionLFI › Consommation | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
@@ -863,7 +839,6 @@ Une autre fongibilité asymétrique de 0,79 M€ a été effectuée pour finance
 La sous-consommation provient du fait que, malgré la concrétisation des recrutements programmés au premier semestre, les sorties ont été plus nombreuses que prévu sur cette période.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 31 -->
 
 <!-- tableau id=p031-t137 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -904,7 +879,6 @@ Plusieurs facteurs expliquent le niveau élevé des entrées réalisées en 2012
 - un fort recrutement de contractuels (45,5 ETP), - une importante mobilité de titulaires (79,3 ETP), - une accélération du recrutement au deuxième semestre pour combler une partie des vacances d’emplois.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -959,7 +933,6 @@ Le SGII ne dispose pas de service de paie. La pré-liquidation des rémunératio
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 33 -->
 
 <!-- tableau id=p033-t163 pages=33 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1009,7 +982,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat (GIPA), prévu
 La LFI 2012 ne prévoyait pas de mesures catégorielles pour le programme 303, même si ce dernier support le coût des mesures mises en œuvre au profit des agents de chaque ministère délégataire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -1047,7 +1019,6 @@ Le montant de la cotisation employeur à la Caisse nationales d’allocations fa
 Le nombre d’agents indiqué pour les accidents de service-travail-maladies professionnelles, allocations pour perte d’emploi, autres, correspond au nombre de bénéficiaires dans l’année. Le chiffre n’est pas disponible pour les remboursements domicile travail. La sous-direction de l’accès à la nationalité française (SDANF) a recruté des contractuels sur des durées déterminées dans le cadre de la réforme de la naturalisation, générant ainsi des attributions d’allocations pour perte d’emploi. Il s’agit ici aussi de contrats d’agents de centrale non renouvelés (saisonniers et occasionnels). Le poste « Autres » comprend 5 810 € de prestations sociales, culturelles, loisirs, et 1 682 € de prestations pour enfants handicapé.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 35 -->
 
 <!-- tableau id=p035-t150 pages=35 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1066,7 +1037,6 @@ Le nombre d’agents indiqué pour les accidents de service-travail-maladies pro
 Les dépenses d’action sociale sont réparties entre le SGII et les 4 ministères d’origine des agents, conformément aux conventions de délégation de gestion mises en œuvre lors de la création de l’ex-ministère de l’immigration. Le principal poste de dépenses concerne la restauration des agents, puis les subventions aux associations culturelles et sportives. Le poste « Autres » correspond à l’arbre de Noël de la SDANF à Rezé, du ministère de la santé et du ministère des affaires étrangères. Les activités touchant au logement sont généralement assurées par les services partenaires compte tenu de la faiblesse des effectifs du SGII.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1187,14 +1157,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^27]: 27 780 176
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant d’AE non couvertes par des paiements en 2012 ne comprend pas les clôtures d’AE sur engagements antérieurs dans Chorus au 31 décembre 2012, générées par le changement de comptable assignataire des dépenses de la mission « Immigration, asile et intégration » au 1er janvier 2013. Le montant des restes à payer s'élève à 47,5 M€ et se répartit de la façon suivante : - 31,9 M€ pour les dépenses de lutte contre l'immigration irrégulière, principalement au titre de l'investissement et de l'entretien immobilier (25,2 M€), du fonctionnement hôtelier des CRA (3,5 M€) et des charges à payer relatives aux dépenses d'éloignement (1,8 M€) et à l’accompagnement social en CRA (1,4 M€). Sur ces 31,9 M€, 24,1 M€ correspondent aux restes à payer sur le CRA et l’hôtel de police de Mayotte ; - 12,0 M€ au titre des projets informatiques ; - 3,6 M€ au titre du fonctionnement courant du SGII dont 2,6 M€ au titre des engagements pris dans le cadre des dépenses d'assistance technique des fonds européens (évaluation, contrôle de l'éligibilité des dépenses etc.) ; Les crédits nécessaires, postérieurement à 2012, pour couvrir les engagements pluriannuels concernent l'investissement et l'entretien immobilier des CRA et les projets informatiques.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1245,7 +1213,6 @@ Les crédits de fonctionnement de l'administration des visas ont concerné deux 
 1 572 593 € en AE et 1 588 086 € en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1288,7 +1255,6 @@ Un montant de 4 000 € a été ouvert en LFI sur cette action en dépenses d’
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1339,7 +1305,6 @@ La subvention pour charges de service public (SCSP) 2012 de l’OFPRA, prévue �
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 41 -->
 
 <!-- tableau id=p041-t137 pages=41 -->
 - **Titre** : L'exécution budgétaire retraitée des erreurs d’imputation est retracée dans le tableau ci-dessous :
@@ -1368,7 +1333,6 @@ Ce dispositif intervient en complément des CADA et permet, face à l’augmenta
 Le dispositif d’hébergement d’urgence est géré à deux niveaux, l’un par les services déconcentrés, l’autre par l’administration centrale (national) :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Dispositif national : Le montant de la  subvention versée à Adoma pour la gestion des 2 160 places est de 11 057 542 € en AE/CP, dont 638 643 € à la charge du Fonds européen pour les réfugiés qui a versé en 2012 l’avance de 50 % soit 319 322 €. Le coût unitaire de la place fixé dans la convention est 15,51 par jour, montant auquel s’ajoute une enveloppe forfaitaire de 5 % destinée à la prise en charge des premiers secours. Un autre dispositif est venu s’ajouter aux dépenses d’hébergement d’urgence financées au niveau national dans le cadre des suites de l’opération de démantèlement de la zone de regroupement de migrants en situation irrégulière située à proximité du port de Calais. Le ministère a financé, à ce titre, un centre spécifique pour l’accueil des mineurs étrangers isolés (CAMEI), situé en Moselle. La mobilisation de ce centre a été minime en 2011 et 2012 et a entrainé une importante reprise d’excédent. La subvention versée à Adoma pour le  fonctionnement de ce centre a ainsi été réduite à 4 466 € en 2012 avec un coût à la place de 89,78€ par jour. Dispositif à gestion déconcentrée : La consommation a atteint 124,6 M€ en AE et en CP : afin de répondre aux besoins d'hébergement d'urgence des demandeurs d'asile relevant des services déconcentrés, ce poste budgétaire a dû être abondé en gestion par le responsable de programme, dans le cadre de :
 
@@ -1383,7 +1347,6 @@ Quatre associations ont reçu des subventions d’intervention, pour un montant 
 Ces dépenses constituent un transfert aux autres collectivités.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 43 -->
 
 #### Remboursements et protocoles transactionnels FER :
 
@@ -1427,7 +1390,6 @@ Ces crédits, auxquels s’ajoutent les reports 2011, ont permis de financer des
 L'exécution budgétaire retraitée des erreurs d’imputation est retracée dans le tableau ci-dessous :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p044-t126 pages=44 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -1453,7 +1415,6 @@ Ce premier volet concerne le fonctionnement courant des CRA et LRA gérés par l
 - intégration des SGAP dans le dispositif des marchés interministériels initiés par le service des achats de l'Etat.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 45 -->
 
 Un groupe de travail, constitué de plusieurs directions du ministère de l'intérieur, du service des achats de l'Etat, mais aussi des utilisateurs (préfecture de police et CRA de Vincennes), analyse ces pistes dégagées aux fins d'apprécier leur faisabilité, les économies potentiellement réalisables et les délais de leur mise en application.
 
@@ -1480,7 +1441,6 @@ Les crédits relatifs à la coopération policière, initialement prévus en LFI
 La prévision de rattachement des crédits du fonds européen pour le retour (FR) ne s’est pas réalisée en 2012 pour ce qui concerne le remboursement des vols groupés. Ces crédits seront rattachés en 2013.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p046-t150 pages=46 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1505,7 +1465,6 @@ L'exécution en CP a augmenté de 56,49 % par rapport à 2011. En effet, de nomb
 Un montant de 2 607 304 € a été rattaché sur la ligne relative au financement de l’immobilier des CRA en provenance du Fonds européen pour les frontières extérieures (FFE). Ces crédits sont intervenus en remboursement d’actions réalisées antérieurement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 47 -->
 
 <!-- tableau id=p047-t150 pages=47 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1536,7 +1495,6 @@ Afin de garantir au retenu le droit à l'assistance d'un médecin, une conventio
 - moins de 50 places, - de 50 à 100 places, - plus de 100 places. De cette classification découlent les temps de présence du personnel sanitaire, dont il est cependant précisé dans la circulaire qu'ils ne sont qu'indicatifs et peuvent être ajustés en fonction des circonstances propres à chaque centre : La révision, amorcée fin 2011, de la circulaire du 7 décembre 1999 sur laquelle repose la tarification des prestations devrait se concrétiser vraisemblablement à l'été 2013. Cette révision aura pour objet de présenter l’organisation nécessaire pour une prise en charge sanitaire de qualité en fonction des besoins des personnes retenues et d’assurer un financement approprié qui tienne compte de l’ensemble des charges liées à cette activité (structures, personnels, moyens matériels et investissements) et des contraintes budgétaires. L'exécution 2012 s'est avérée supérieure aux crédits programmés dans la LFI 2012. Toutefois, la baisse du taux d'activité dans les CRA a contenu en 2012, pour certaines préfectures, l'augmentation du coût des conventions, certaines dépenses étant liées directement au volume et à la quantité des prestations (médication, actes biologiques, etc.).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Néanmoins, il a été nécessaire d'abonder en gestion la dotation de plusieurs préfectures pour leur permettre de conclure les négociations menées avec les centres hospitaliers compétents. En effet, il est devenu de plus en plus complexe de mettre en œuvre les dispositions de la circulaire du fait des évolutions constatées depuis sa rédaction. Non seulement la norme et les pratiques ont évolué, impliquant de fait une actualisation de son contenu, mais surtout, la population bénéficiaire de l'offre de soins connaît une fragilité physique et psychologique plus importante qu'en 1999, et les pathologies présentées par certains retenus nécessitent de réfléchir à la réponse donnée, qui se doit d'être la plus adaptée possible au public et à ses attentes dans le contexte particulier de la rétention et de la perspective raisonnable d'éloignement.
 
@@ -1566,7 +1524,6 @@ En ce qui concerne le Burkina-Faso, il a été versé la deuxième des trois tra
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 49 -->
 
 Dans le cadre du transfert au 1er janvier 2013 de l’exécution comptable vers le CBCM intérieur, le CSP du SGII a procédé à la clôture des engagements dans l’outil Chorus. Ces clôtures ont généré une remontée de crédits d’AE au programme qui se traduit par une diminution des consommations 2012. Les tableaux d’exécution sont retraités pour tenir compte de la situation réelle. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1609,7 +1566,6 @@ Les crédits votés en 2012 au titre de cette action regroupaient les frais d’
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Fonds de concours Prévision LFI 2012 : 1 761 944€ en AE/CP Rattachement 2012 : 1 698 688€ en AE/CP Exécution 2012 : 1 644 796€ en AE et 664 096€ en CP Un montant de 1 698 688€ a été rattaché en 2012, en provenance des fonds européens relevant du programme SOLID « Solidarité et gestion des flux migratoires » et de la Commission européenne au titre de sa participation au réseau européen des migrations (REM) :
 
@@ -1649,7 +1605,6 @@ Seuls 718 984 € en ont été rattachés en 2012 :
 - 664 738 € au titre du Fonds européen pour les frontières extérieures (FFE).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 51 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1686,7 +1641,6 @@ Les dépenses pour immobilisations corporelles ont principalement concerné les 
 Les dépenses d‘intervention correspondent à des versements à des associations et établissements publics pour des actions sociales ou des frais d’études pour un montant de 0,065 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -1728,7 +1682,6 @@ En 2012, le montant de la subvention pour charges de service public versés à l
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2012 fait référence aux plafonds votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificative 2012.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 303 Immigration et asile 53 -->
 
 <!-- tableau id=p053-t150 pages=53 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1742,7 +1695,6 @@ En 2012, le montant de la subvention pour charges de service public versés à l
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation Le plafond d’emplois de l’OFPRA était de 442 ETP en loi de finances initiale en 2011. La loi de finances rectificative n° 2011-1978 du 28 décembre 2011 a porté ce plafond à 452 ETP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2012 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1761,7 +1713,6 @@ Concernant le renforcement des obligations de transparence, l’OFPRA présente 
 Par ailleurs, l’opérateur coordonne ses activités avec celle du SGII en termes de communication, mais également de stratégie des systèmes d’information.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 303 Immigration et asile 55 -->
 
 Concernant la maîtrise des dépenses de personnel et la modernisation de la GRH, la rémunération des équipes dirigeantes comprend désormais une part variable et l’établissement travaille à l’instauration d’une politique de diversité et d’égalité sociale.
 
@@ -1805,7 +1756,6 @@ Le montant versé à l’OFPRA en 2012 à partir du programme 303 s’élève à
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p056-t131 pages=56 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1843,7 +1793,6 @@ Le montant versé à l’OFPRA en 2012 à partir du programme 303 s’élève à
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012. Le plafond des autorisations d’emplois de l’opérateur a été augmenté de 45 ETP en 2012 par rapport au montant prévu initialement en PLF 2012 (410 ETP), afin de faire face à la poursuite de la progression de la demande d’asile. L’absence de saturation du plafond d’emplois de l’opérateur s’explique par un décalage de recrutements initialement prévus courant 2012 au début de l’année 2013.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 303 Immigration et asile 57 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1912,7 +1861,6 @@ RESSOURCES HUMAINES
 P309 Entretien des bâtiments de l’Etat
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Immigration et asile Programme n° 303 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p058-t194 pages=58 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1950,7 +1898,6 @@ Modalités de déversement
 L'action "soutien" regroupe l’ensemble des moyens de personnel et de fonctionnement, notamment d’investissement informatique, des services en charge de la politique de l'immigration et de l'intégration, majorés du versement du programme 309 "entretien des bâtiments de l'Etat" pour les frais d'entretien des locaux mis à la disposition des services. L'ensemble de ces moyens de soutien sont ensuite versés sur l'ensemble des actions de politique publique du programme 303 "immigration et asile", du programme 104 "intégration et accès à la nationalité" et du programme 301 "développement solidaire et migrations" en s'appuyant sur une clef de répartition. La clef de répartition est établie à partir du poids relatif des ETPT de chaque action de politique publique des trois programmes en excluant les ETPT de l'action "soutien" dits personnels indivis. Dans un premier temps, le personnel indivis de l'action "soutien" est réparti dans les actions de politique publique en appliquant la clef de répartition. Les effectifs en ETPT de chaque action publique sont ainsi majorés des ETPT de l'action "soutien". Ils sont, dans un deuxième temps, valorisés du cout moyen d'un ETPT ; Les frais de fonctionnement sont répartis par application de la clef de répartition, les dépenses informatiques ayant été préalablement imputées à l'action dont elles relèvent quand cela est possible.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 303 Immigration et asile 59 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1993,7 +1940,6 @@ L'écart par rapport à l'exécution 2011 après ventilation interne (+ 9 M€) 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Immigration et asile Programme n° 303 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p060-t126 pages=60 -->
 |  |  |
@@ -2034,7 +1980,6 @@ ventilation externe. Cette différence trouve son explication dans la réduction
 - l'écart à la prévision 2012 augmente de +2 M€ - le total de 79 M€ après ventilation interne passe à 81 M€ après ventilation externe. Il convient de soustraire les 7 M€ inscrit dans l'action "soutien" du tableau précédent relatif au déversement interne pour obtenir une différence de -5 M€ qui correspondent à un moindre déversement du programme 124 « Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative » sur l'action 2 « Garantie de l'exercice du droit d'asile » (-2 M€) et du programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » (-3 M€) notamment sur l'action 1 « Circulation des étrangers et politique des visas ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 303 Immigration et asile 61 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2075,7 +2020,6 @@ L'écart constaté en 2012 (29 M€) entre les coûts complets (679 M€) et les
 - d'une variation totale pour charges à payer et provisions pour risques et charges de +36 M€, soit un solde pour charge à payer de -2,5 M€ dont notamment -2 M€ au titre de l'allocation temporaire d'attente (ATA), et un solde pour provisions pour risques et charges de +38,2 M€, dont 37,5 M€ au titre de l'ATA.
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 104 -->
 
 # Intégration et accès à la nationalité française
 
@@ -2095,7 +2039,6 @@ L'écart constaté en 2012 (29 M€) entre les coûts complets (679 M€) et les
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2112,7 +2055,6 @@ La politique d’intégration est un volet essentiel de la politique migratoire 
 L’accueil des primo-arrivants s’est renforcé. Si le nombre de signature de contrats d’accueil et d’intégration (CAI) en 2012 est en légère baisse par rapport à 2011 (101 368 CAI ont été signés en 2012 contre 102 254 en 2011, 101 355 en 2010 et 97 736 en 2009), le pourcentage de personnes qui ont fait l’objet d’une prescription de formation linguistique parmi ces signataires poursuit son augmentation par rapport aux années précédentes (24 % des signataires en 2012, contre 23,8 % en 2011, 23,7 % en 2010 et 22,3 % en 2009). L'apprentissage du français dans le cadre du CAI est normalement sanctionné par la passation du diplôme initial de langue française (DILF). Il a été expérimentalement complété depuis 2011 par la possibilité, pour ceux qui le peuvent, de passer le diplôme élémentaire de langue française (DELF), d’un niveau plus élevé. En 2012, 11 805 DILF ont été obtenus, contre 12 739 en 2011, 15 874 en 2010 et 15 101 en 2009. Toutefois, si le nombre de DILF délivrés en 2012 a diminué du fait qu’une partie des signataires a été présentée au DELF, le nombre total des certifications délivrées a augmenté (18 039 diplômés en 2012 contre 17 777 en 2011). 61 065 bilans de compétence professionnelle ont été prescrits en 2012 contre 60 035 en 2011, 62 095 en 2010 et 55 618 l’année précédente, permettant à un nombre important de bénéficiaires de se présenter sur le marché de l’emploi. Les tests de connaissance de la langue française et des valeurs de la République ainsi que les dispositifs de formation, créés par la loi du 20 novembre 2007, ont été mis en place dans 48 pays contre 45 en 2011. Fin 2012, 24 096 dossiers ont été reçus, contre 23 182 en 2011, 21 466 en 2010 et 21 814 en 2009. Enfin, l’année 2011 avait vu la création, par décret du 11 octobre 2011, d’un nouveau concept de formation linguistique, le "Français langue d’intégration" qui propose un apprentissage de la langue française aux adultes immigrés dont le français n'est pas la langue maternelle. Il vise un usage quotidien de la langue française et l'acquisition des outils permettant une meilleure intégration dans la société française, y compris la connaissance des usages, des principes et des valeurs de notre société. Il se fonde sur une labellisation qualité pour les organismes de formation. Mis en place en 2012, ce label a été délivré à 210 organismes de formation au cours de cette seule année.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 104 Intégration et accès à la nationalité française 65 -->
 
 La politique d'intégration a visé un meilleur accompagnement des publics migrants au niveau national et au niveau déconcentré. Cette politique vise à répondre aux besoins des publics spécifiques immigrés. Un appel à projet national a ainsi permis de soutenir 148 projets en faveur de l’intégration des personnes immigrées sur l’ensemble des thématiques du champ de compétences : apprentissage linguistique, promotion des valeurs, intégration professionnelle et diversité, intégration des femmes, accompagnement des personnes âgées, mémoire et histoire de l’immigration, ingénierie et centres de ressources. Un dispositif spécifique, l’opération "Ouvrir l’école aux parents", accompagne les femmes en matière de rattrapage linguistique en lien avec les établissements scolaires où sont scolarisés leurs enfants. Expérimenté sur 14 puis 31 départements, le dispositif a été étendu à 64 départements pour l’année scolaire 2011-2012. Cette politique s’efforce également d’améliorer, par le biais d’accords cadres conclus avec des partenaires économiques et sociaux, l’accès à l’emploi des migrants primo-arrivants. Elle concourt à prévenir les discriminations, en particulier au travers du label " diversité ". Depuis sa création en décembre 2008, 375 entités juridiques (contre 267 fin 2011) totalisant 830 984 salariés (contre 792 503 en 2011) se sont vu attribuer le label " diversité ". Le programme 104 « Intégration et accès à la nationalité française » promeut également l'apport des migrants à la société française par la Cité nationale de l'histoire de l'immigration (CNHI) et son réseau associé. Enfin, l’intervention des différents acteurs publics sur le terrain a été organisée à travers l’élaboration de programmes régionaux d’intégration des personnes immigrées (PRIPI) par les préfets de région et les directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS). Fin 2011, toutes les régions métropolitaines avaient finalisé leur programme, dont certains ont été déclinés en programmes départementaux. Ces programmes ont été accompagnés d’une enveloppe budgétaire déconcentrée pour faciliter leur mise en œuvre. La particularité de ces PRIPI réside dans l’optimisation de la nécessaire inter-ministérialité des actions menées dans ce cadre.
 
@@ -2125,7 +2067,6 @@ Les crédits destinés à la prise en charge des réfugiés les plus éloignés 
 En 2012, 68 385 personnes ont acquis la nationalité française par décret et au titre du mariage. Une mesure de déconcentration de certaines décisions en matière de naturalisations a été mise en place en 2010. Outre des résultats satisfaisants en matière de service rendu au citoyen (réduction des délais de décision) et de maintien de la qualité juridique, la sous-direction de l’accès à la nationalité française a assuré la formation et l’accompagnement des personnels de préfectures dans la nouvelle procédure.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 <!-- tableau id=p066-t151 pages=66 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2139,7 +2080,6 @@ En 2012, 68 385 personnes ont acquis la nationalité française par décret et a
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 104 Intégration et accès à la nationalité française 67 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2181,7 +2121,6 @@ Commentaires : La modification, en 2012, des objectifs fixés à l’OFII consis
 En 2012, l‘Office français de l'immigration et de l'intégration (OFII) a poursuivi avec succès son action en faveur d’une meilleure assiduité des bénéficiaires de formation linguistique, ce qui a eu pour effet, d’une part d’amener plus de personnes jusqu’au diplôme, d’autre part d’obtenir pour celles-ci un meilleur taux de succès. Parallèlement, l’OFII a, à la demande du ministère de l’intérieur, proposé, à titre expérimental à partir de 2011, aux signataires du CAI qui en ont les capacités, de passer un diplôme de niveau supérieur au DILF : le diplôme élémentaire en langue française (DELF A1). Ainsi, le résultat chiffré de l’indicateur 2012, fondé sur le seul succès au DILF, semble infirmer cette amélioration régulière du taux de réussite des signataires du contrat d'accueil et d'intégration (CAI) au diplôme initial de langue française (DILF), notamment, pour la métropole. Il doit être complété du nombre de personnes ayant réussi le DELF. Le nombre total de diplômes délivrés au titre du CAI au cours de l’année 2012 (données provisoires) a été de 11 805 DILF et 6 234 DELF, soit un total de 18 039 diplômes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Ainsi, par rapport à 2011, si le nombre de DILF délivrés aux signataires du CAI a diminué (12 473 en 2011) du fait qu’une partie plus importante de ces signataires a été présentée au DELF, le nombre global des certifications a augmenté de 1,5 % (17 777 lauréats au DILF + DELF en 2011). Il n’est toutefois pas possible de déterminer le nombre de DELF par cohorte annuelle de signataires du CAI permettant de finaliser de manière fiable l’évolution de l’indicateur. Dans les DOM, le taux de réussite de 84,5 % (contre 75,9 % en 2011) est largement supérieur à la moyenne nationale car la formation linguistique y fait l’objet d’une très forte assiduité. Il faut toutefois noter qu’il ne concerne que le DILF, le DELF n’y étant pas ouvert pour des raisons pratiques. Les résultats au DILF montrent enfin qu’une partie de la population concernée, très peu ou pas scolarisée dans son pays d’origine, n’a pas les moyens d'accéder à un niveau suffisant pour obtenir un diplôme dans les délais impartis du CAI. Pour autant, cette action reste bénéfique en termes d’intégration sociale car elle donne à la personne immigrée les bases linguistiques, au moins orales, nécessaires à sa socialisation et la met en contact avec diverses institutions (OFII, opérateurs de formation..) et d’autres immigrants de toutes origines. OBJECTIF n° 2 : Améliorer l’efficacité du traitement des dossiers de naturalisation
 
@@ -2229,14 +2168,12 @@ Au dénominateur : nombre de propositions favorables transmises par les préfets
 Le taux national est une moyenne et ne renseigne donc pas sur la dispersion des résultats des préfectures autour de cette même moyenne.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 104 Intégration et accès à la nationalité française 69 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Durée moyenne d’instruction d’un dossier de naturalisation : le délai moyen d’instruction des demandes de naturalisation pour 2011 était de 256 jours. Il est passé à 233 jours en 2012. La déconcentration des procédures de naturalisation permet d’expliquer cette réduction de délai : d’une part, les décisions défavorables sont désormais prises directement par les préfectures, ce qui économise le temps précédemment nécessaire à l’intervention de l’administration centrale, d’autre part la sous-direction de l’accès à la nationalité française a réalisé des gains de productivité en rationalisant la chaîne des procédures relatives aux décisions favorables. Taux de réformation pour irrecevabilité des propositions de naturalisation transmises par les préfectures : la prévision 2012 a été fixée en 2010 sur la base des premiers résultats de la procédure de déconcentration généralisée à l’ensemble des préfectures en juillet 2010. Il apparait que, du fait de l’accompagnement des préfectures par l’administration centrale (formations, désignation de référents…) pendant la période de montée en charge et de la fourniture d’un corpus de règles juridiques à appliquer, la faiblesse du taux de réformation pour irrecevabilité des propositions de naturalisation par décret se confirme : avec un taux d'erreur sur l'irrecevabilité inférieur à 1 %, il apparait que les préfectures ont bien assimilé ces règles et qu’il est inutile de maintenir cet indicateur pour l‘avenir.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2283,7 +2220,6 @@ Durée moyenne d’instruction d’un dossier de naturalisation : le délai moye
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 104 Intégration et accès à la nationalité française 71 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2322,7 +2258,6 @@ Durée moyenne d’instruction d’un dossier de naturalisation : le délai moye
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2342,7 +2277,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 104 Intégration et accès à la nationalité française 73 -->
 
 <!-- tableau id=p073-t236 pages=73 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2377,7 +2311,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2419,7 +2352,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 104 Intégration et accès à la nationalité française 75 -->
 
 <!-- tableau id=p075-t137 pages=75 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2430,7 +2362,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -2454,7 +2385,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 77 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2497,7 +2427,6 @@ Les crédits de la LFI 2012 ont été impactés au cours de la gestion 2012 par 
 29 décembre 2012. Le montant cumulé de ces annulations a atteint 6,7 M€ en AE et 4,8 M€ en CP. Au total, les crédits ouverts en 2012 se sont élevés, y compris les crédits rattachés par voie de fonds de concours, à 84 448 554 € en AE et 80 700 854 € en CP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2518,7 +2447,6 @@ Ces crédits mis en réserve ont été annulés dans le cadre de la loi de finan
 Le changement de comptable assignataire des dépenses de la mission « Immigration, asile et intégration » au 1er janvier 2013 a nécessité la clôture dans le progiciel Chorus au 31 décembre 2012 de tous les engagements juridiques non soldés. Ceci n’est pas sans conséquence sur le niveau de l’exécution 2012 en AE présenté dans le RAP dans la mesure où ces clôtures ont généré des AE sans emploi au niveau du programme. Il convient par conséquent de tenir compte de ces retraits pour raison technique et de rétablir le niveau d’exécution réel (+5,5 M€ sur le programme 104).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 79 -->
 
 En outre, ont été observées, après la clôture de l’exercice budgétaire, quelques erreurs d’imputation en AE et en CP qui viennent modifier la ventilation de l’exécution par action et par nature de dépenses. Compte tenu de ces corrections, l'exécution du programme 104 s'établit comme suit :
 
@@ -2545,7 +2473,6 @@ En outre, ont été observées, après la clôture de l’exercice budgétaire, 
 Compte tenu des observations mentionnées supra, la consommation de crédits du programme en 2012 s'établit à 83,1 M€ en AE et 79,2 M€ en CP. Les crédits disponibles au 31 décembre 2012 s'élèvent donc à 1,4 M€ en AE et à 1,5 M€ en CP. Cet écart est essentiellement lié au rattachement parfois tardif de crédits par voie de fonds de concours qui n'ont pu être consommés avant la clôture budgétaire. Le taux de consommation final des crédits ouverts atteint ainsi 98,3 % en AE et 98,1 % en CP.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2666,14 +2593,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^126]: 126 670
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 81 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Ces données extraites de Chorus nécessitent un retraitement sur le montant d’exécution des autorisations d’engagement en raison des clôtures d’engagements juridiques qui ont dû être effectuées en fin de gestion en raison du transfert de comptable assignataire pour les dépenses de la mission « Immigration, asile et intégration » au 1er janvier 2013. Le montant des restes à payer s’établit dans le tableau ci-dessus à 133 846 €. Il convient d’y ajouter 4,9 M€, dont 4,8 M€ correspondent au bail des locaux occupés par la sous-direction de l’accès à la nationalité française à Rezé (dont les AE ont été engagées pour 9 ans en 2012).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2723,7 +2648,6 @@ Après retraitement, le tableau se présente ainsi :
 L'exécution correspond à la subvention pour charges de service public versée à l'Office français de l'immigration et de l'intégration (OFII) pour un montant de 10,4 M€. Cet écart a permis de concourir, par redéploiement au sein du programme, au financement de dispositifs d'hébergement des réfugiés. L'OFII est chargé du dispositif de premier accueil des publics migrants venant s’installer durablement en France (bénéficiaires du regroupement familial, étrangers membres de famille de français, travailleurs salariés, réfugiés, etc.), auxquels est proposé le contrat d'accueil et d'intégration (CAI). A ce titre, l’opérateur assure l'organisation et le financement des prestations de formation proposées gratuitement au nouvel arrivant. L’OFII assure également les formations linguistiques destinées à l’ensemble des personnes immigrées.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 83 -->
 
 Le montant financier de ces interventions était évalué à 60 M€ au budget primitif de l’établissement pour 2012. Ce montant comprend, outre le financement des formations liées à la mise en œuvre du CAI, le financement des prestations de tests et formations à l'étranger et du contrat d’accueil et d’intégration pour la famille ainsi que les formations linguistiques hors CAI (public cibles : femmes, demandeurs d’emplois, postulants à la nationalité française). Les dépenses réalisées à ce titre en 2012 ont été de 59,7 M€.
 
@@ -2751,7 +2675,6 @@ La prévision hors FDC correspondait à une subvention au titre de la réserve p
 Fonds de concours Prévision LFI : 3,9 M€ en AE et CP Rattachement : 4,6 M€ en AE et CP Exécution 2012 : 5,1 M€ en AE et CP La prévision prévoyait le rattachement de 3 905 550 € au titre de l’avance du programme 2012 du Fonds européen d’intégration (FEI) et du solde du programme FEI 2008. Un montant supérieur à la prévision initiale a été rattaché sur l’action 11. Ces crédits, destinés à l’OFII au titre du cofinancement des prestations d’accueil et d’intégration des migrants, ont été versés en totalité à l’établissement dans le cadre de conventions de subvention du FEI. Par ailleurs, une subvention du Fonds européen pour le retour a été versée, exceptionnellement à partir de ce programme, pour un montant de 260 889 €.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p084-t147 pages=84 -->
 - **Titre** : ACTION n° 12 : Actions d’intégration des étrangers en situation régulière
@@ -2798,7 +2721,6 @@ Après retraitement des erreurs d'imputations, le tableau se présente ainsi :
 Le montant versé au titre de la subvention versée à l'établissement public de la Porte Dorée – Cité nationale de l'histoire de l'immigration (CNHI) a été de 2,7 M€ en AE et en CP correspond à la prévision de dépense inscrite en LFI après mise en réserve de précaution. La CNHI est regroupée, depuis fin 2011, avec l'Aquarium tropical au sein de l'Etablissement public de la Porte Dorée à Paris, établissement public administratif sous tutelle des ministères chargés de la culture, de l'intérieur, de l'éducation nationale et de la recherche. Elle est financée par ces ministères. La Cité propose notamment un musée national avec une exposition permanente, des expositions temporaires ainsi qu’une médiathèque. Elle anime un réseau de partenaires et des manifestations en région, propose des colloques et des séminaires scientifiques, des activités pédagogiques pour les enseignants et les scolaires, des ressources en ligne et des collections sur la présence étrangère en France depuis deux siècles.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 85 -->
 
 Les missions qui lui sont confiées au titre de l'intégration des personnes immigrées, notamment par la valorisation de la mémoire de leur apport à la France, justifient pleinement l'intervention du programme « Intégration et accès à la nationalité française ». La Cité associe à cet effet à son action un réseau de partenaires, associations, institutions culturelles, entreprises, chercheurs et collectivités locales, en France et à l’étranger, pour contribuer à l'évolution des représentations de l’immigration et, ainsi, à la cohésion sociale. En 2012, la CNHI a reçu 70 639 visiteurs. La fréquentation du musée représente 71 % de cette activité.
 
@@ -2833,7 +2755,6 @@ Les dépenses d’intervention inscrites à l'action 12 en faveur de l'intégrat
 Les principaux écarts entre les prévisions et la réalisation s'expliquent par le fait que l'aide transitoire au logement pour les résidents des FTM comptabilisée en prévision dans la catégorie « transferts aux ménages » a été comptabilisée dans la catégorie « transferts aux autres collectivités » et « transferts aux entreprises » pour les fonds gérés par les gestionnaires de FTM, bien que cette aide profite in fine aux résidents de FTM. Par ailleurs, un retrait d'AE sur des engagements juridiques antérieurs à 2012 concernant le dispositif "Parcours de réussite professionnelle" a été opéré à cause du changement de comptable assignataire du SGII en 2013. Enfin, l'écart entre la consommation AE et CP sur la catégorie « transferts aux autres collectivités » est dû à des paiements sur reports de crédits du Fonds européen pour les réfugiés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### A- Les interventions en faveur de la promotion sociale et professionnelle des personnes immigrées LFI 2012 : 27 M€ en AE et en CP Exécution 2012 : 24,8 M€ en AE et en CP
 
@@ -2874,7 +2795,6 @@ Dans ce cadre, le PRIPI appuie les politiques d'intégration menées localement 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 87 -->
 
 Les dispositifs territorialisés d’intégration ont été maintenus (postes d’agents de développement local pour l’intégration – ADLI– dans 20 départements).
 
@@ -2907,7 +2827,6 @@ Seuls 3 643 194€ au titre de l’avance 2012 ont été rattachés sur l’acti
 Ces crédits, auxquels s’ajoutent les reports 2011, ont permis de financer des actions d’intégration des primo arrivants mais n’ont pu être consommés en totalité. Le reliquat sera donc reporté sur l’exercice 2013.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p088-t147 pages=88 -->
 - **Titre** : ACTION n° 14 : Naturalisation et accès à la nationalité
@@ -2948,7 +2867,6 @@ Le montant inscrit en LFI pour 2012 sur cette action s’élevait à 8,6 M€ en
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 89 -->
 
 La sous-direction de l’accès à la nationalité française a pour mission la gestion des demandes de naturalisation par décision de l’autorité publique et des demandes d’enregistrement des déclarations de nationalité à raison du mariage. Du fait de sa délocalisation à Nantes, elle bénéficie d'un budget global de fonctionnement (hors masse salariale, action sociale et informatique prises en charge par l’action « Soutien » du programme 303) qui fait l'objet de la présente inscription budgétaire. Elle a en effet la responsabilité de ses dépenses locales : action sociale locale, loyer, impôts fonciers, micro-informatique et consommables, mais aussi fournitures documentaires à destination des préfectures en lien avec la procédure de naturalisation (production des dossiers destinés aux cérémonies d'accueil dans la nationalité réalisées dans les préfectures) et archivage. La sous-direction a mené à bien en 2010 une mesure de déconcentration aux préfectures de certaines procédures d’instruction et de décision de naturalisation. La sous-direction a, à ce titre, diminué ses effectifs de 9 agents en 2010, de 11 en 2011 et de 10 agents en 2012 sur une base de départ de 156 agents.
 
@@ -2981,7 +2899,6 @@ La consommation de 8 845 € en AE et en CP correspond à une subvention de la s
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3029,7 +2946,6 @@ Les transferts aux ménages se rapportent à des allocations servies à d'ancien
 Le montant inscrit en LFI pour 2012 s’élevait à 12,5 M€ et le montant disponible après mise en réserve de précaution à 11,9 M€ en AE et CP. La dotation allouée aux CPH a été globalement maintenue par rapport à 2011 par le report d’une partie de la mise en réserve sur les crédits relatifs aux aides aux réfugiés.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 91 -->
 
 L’exécution retracée par l'application Chorus s'établit à 14 M€. Cependant l'analyse de ces données par centre financier révèle des erreurs d'imputation. Sur cette ligne, un dispositif d'hébergement des réfugiés a été imputé à tort pour 2 M€. L'exécution 2012, corrigée de ces erreurs, s'établit à 12 M€ en AE et en CP, qui incluent une dépense de 0,1 M€ de contentieux de la tarification. Pour répondre aux obligations découlant de la Convention de Genève et en application de l’article L. 345-1 du code de l’action sociale et des familles, la France s’est dotée d’un dispositif spécifique d’hébergement pour l’accueil des réfugiés et des bénéficiaires de la protection subsidiaire, comportant 28 centres provisoires d'hébergement (CPH) disposant de 1 083 places, dont la mission principale est de préparer l'intégration dans la société française des personnes reconnues réfugiées. Le nombre de places de CPH est resté stable en 2012. Au regard des dépenses relatives au financement des CPH en 2012, le coût moyen de la place s'est établi à 30,2 € par jour.
 
@@ -3042,7 +2958,6 @@ Le montant des crédits disponibles après mise en réserve de précaution s'est
 - promotion sociale et professionnelle (accès au logement et à l’emploi), dont 0,8 M€ pour 4 associations et 0,2 M€ versés sous forme d’allocations aux réfugiés d’Afrique du Nord, marocains et tunisiens, anciens chefs ou fonctionnaires des anciens protectorats français qui, ayant choisi la France, ont dû s’y réfugier au moment de l’indépendance de leur pays. Dépense déconcentrée : 0,7 M€ ont été délégués à des responsables de BOP régionaux et consommés dans le cadre d’un appel à projets national pour l’accompagnement des réfugiés vers le logement et l’emploi. En outre, en 2012, ces aides ont pris en compte deux dispositifs d’accueil pour les réfugiés à hauteur de 2,3 M€, financés par redéploiement de crédits du programme par diminution du montant initialement prévu de la subvention à l'OFII. Fonds de concours Prévision LFI : 3 M€ en AE et CP Rattachement : 2,5 M€ en AE et CP Exécution 2012 : 2,4 M€ en AE et 2,5 M€ en CP La prévision prévoyait le rattachement de 2 971 107€ au titre de l’avance du programme 2012 du Fonds européen pour les réfugiés (FER) et du solde du programme FER 2009. Seuls 2 485 029 € ont été rattachés au titre de ces deux programmes auxquels s’ajoute le solde d’une action communautaire relative à la réinstallation des personnes sous protection en provenance de Malte (92 005 €). Ces crédits, auxquels s’ajoutent les reports 2011, ont permis de financer des actions d’intégration et d’accès au logement et à l’emploi des réfugiés mais n’ont pu être consommés en totalité.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -3071,7 +2986,6 @@ Le montant des crédits de la ligne subventions pour charges de service public c
 Ces crédits sont alloués à 2 opérateurs rattachés au programme : l'Office français de l'immigration et de l'intégration (OFII) et l'Établissement public de la Porte Dorée – Cité nationale de l'histoire de l'immigration (CNHI). En 2012, le montant des subventions pour charges de service public versées à ces opérateurs a été de 10,40 M€ en AE et CP pour l'OFII et de 2,68 M€ en AE et CP pour la CNHI. Les transferts qui s'établissent à 5,45 M€ en AE et 5,50 M€ en CP correspondent à des versements à l'OFII de crédits du Fonds européen d'intégration (FEI), du Fonds européen pour le retour (FR) et du Fonds européen pour les réfugiés (FER) qui ont été rattachés aux programmes du SGII (104 et 303) par voie de fonds de concours. L'écart entre la réalisation et la LFI 2012 (- 1,48 M€ en AE et - 1,43 M€ en CP) s'explique par le montant des crédits mis en réserve, par un ajustement du solde de la SCSP à l’OFII et par un montant de crédits européens perçus par l'OFII qui a été supérieur à la prévision 2012.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 93 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -3113,7 +3027,6 @@ Ces crédits sont alloués à 2 opérateurs rattachés au programme : l'Office f
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2012 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3156,7 +3069,6 @@ La présentation complète de l’opérateur est effectuées dans le RAP du prog
 (1) Pour la « Prévision 2012 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2012. (2) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur ( 224 Transmission des savoirs et démocratisation de la culture  ).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 95 -->
 
 ### OFII - OFFICE FRANÇAIS DE L’IMMIGRATION ET DE L’INTÉGRATION
 
@@ -3183,7 +3095,6 @@ Les politiques d’accueil et d’intégration constituent la première mission 
 Le coût complet des actions d’aide au retour et d’aide à la réinsertion des migrants dans leur pays d’origine s'est élevé à 33,50 M€, dont 24,45 M€ au titre des dépenses d’intervention. En 2012, le nombre des retours effectués par l’OFII s’élève à 17 573, contre 15 840 en 2011, soit une augmentation de 11 %. L’aide au retour humanitaire a concerné 12 090 bénéficiaires, pour la plupart roumains et bulgares, contre 10 608 en 2011. L’aide au retour volontaire a été versée à 4 859 bénéficiaires contre 4 726 en 2011 et 624 personnes ont bénéficié de l’aide au retour sans pécule. Par ailleurs, l’OFII a financé 421 projets de réinsertion économique dans 27 pays, contre 376  projets en 2011.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2012 -->
 
 #### 3 - Premier accueil des demandeurs d'asile
 
@@ -3204,7 +3115,6 @@ L’OFII est également intervenu dans les domaines de l’immigration pour un c
 - l’introduction de salariés dans des métiers en tension figurant dans des listes ministérielles ou relevant d’accords internationaux. L’OFII reçoit le dépôt des demandes de regroupement familial et effectue, en cas de carence du maire, le contrôle du logement et des ressources du demandeur. Après décision favorable au regroupement prononcée par le préfet et l’obtention du visa délivré par le consulat, l’OFII aide le demandeur du regroupement familial à préparer l’arrivée et l’installation de sa famille qui est prise en charge dans son pays d’origine et en France par le dispositif d’accueil et d’intégration de l’OFII. Il gère également la procédure de Visa Long Séjour valant Titre de séjour (VLS-TS). Ainsi, 99 245 VLS–TS ont été enregistrés par l’OFII et 87 844 validés en 2012. En matière de santé publique, la principale mission de l’OFII consiste en l’organisation de visites médicales en France, mais également à l’étranger. Cette procédure s’applique à tous les étrangers souhaitant bénéficier d’un titre de séjour (conjoints de Français, étudiants, travailleurs, etc.). En 2012, l’OFII a effectué 208 119 visites médicales, contre 221 630 en 2011, soit une réduction de 6,10 % par rapport à 2011.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2012 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 97 -->
 
 ### Pilotage stratégique de l’opérateur
 
@@ -3244,7 +3154,6 @@ Enfin, le déploiement des dispositifs de contrôle interne comptable et financi
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2012 -->
 
 Le financement de l'État stricto sensu à partir de crédits budgétaires nationaux (12,075 M€) comprend la subvention pour charges de service public versée à partir du programme 104 (10,400 M€) mais également des subventions pour charges d'interventions versées à partir du programme 301 «  Développement solidaire et migrations » (1,55 M€) en matière d'aides à la réinsertion des migrants dans leur pays d'origine.
 
@@ -3287,7 +3196,6 @@ En outre, l'opérateur bénéficie de crédits européens au titre du Fonds reto
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2012 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 99 -->
 
 Les ressources de l’établissement se décomposent de la manière suivante :
 
@@ -3339,7 +3247,6 @@ Les ressources de l’établissement se décomposent de la manière suivante :
 -15 ETP au titre du rattrapage du schéma d’emplois non réalisé en 2011.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Intégration et accès à la nationalité française Programme n° 104 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3386,7 +3293,6 @@ du sport, de la jeunesse et de la vie associative
 P303 Immigration et asile
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2012 Intégration et accès à la nationalité française ANALYSE DES COÛTS Programme n° 104 101 -->
 
 <!-- tableau id=p101-t194 pages=101 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3433,7 +3339,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Intégration et accès à la nationalité française Programme n° 104 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p102-t126 pages=102 -->
 |  |  |
@@ -3476,7 +3381,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2012 Intégration et accès à la nationalité française ANALYSE DES COÛTS Programme n° 104 103 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

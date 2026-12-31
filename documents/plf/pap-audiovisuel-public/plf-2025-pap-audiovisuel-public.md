@@ -166,7 +166,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Audiovisuel public
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -195,12 +194,10 @@ L’objectif est de renforcer la valeur ajoutée des contenus et l’utilité so
 Après avis du Parlement, les nouveaux contrats d’objectifs et de moyens (COM) devraient préciser et décliner les ambitions propres à chaque organisme pour les années à venir. En complément, et afin d’accompagner la dynamique de transformation du secteur, une enveloppe de 30 M€ de crédits sera dédiée à la mise en œuvre des projets de transformation prioritaires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Leur contenu devra être ajusté à l’aune des sous-jacents budgétaires précédemment évoqués et en fonction de l’évolution des réflexions sur la gouvernance de l’audiovisuel public et de la conduite de rapprochements structurels entre les entreprises du secteur.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -249,7 +246,6 @@ Leur contenu devra être ajusté à l’aune des sous-jacents budgétaires préc
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -319,7 +315,6 @@ Leur contenu devra être ajusté à l’aune des sous-jacents budgétaires préc
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 13 -->
 
@@ -328,7 +323,6 @@ Leur contenu devra être ajusté à l’aune des sous-jacents budgétaires préc
 ##### MINISTRE CONCERNÉE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -369,7 +363,6 @@ Dès lors, le projet de contrat d’objectifs et de moyens (COM) 2024-2028 négo
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -408,7 +401,6 @@ Mode de calcul :
 Les dépenses de programmes correspondent au coût de grille. Les dépenses totales correspondent aux charges d’exploitation du diffuseur. La réalisation 2023 correspond à l’arrêté des comptes 2023 tel qu’approuvé par le conseil d’administration de l’entreprise réuni le 14 mars 2024.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -452,7 +444,6 @@ Mode de calcul :
 Nombre d’heures de fiction diffusées sur France 2 France 3, France 4, France 5 et France Ô (jusqu’en août 2020). Ce volume intègre les heures de fiction jeunesse. A noter donc les fortes évolutions de périmètre de l’indicateur (suppression de France Ô en 2020, repositionnements de France 4 en 2020 et 2021).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -463,7 +454,6 @@ Indicateur de qualité de l’information
 France Télévisions proposera une information de service public de référence, reconnue pour son sérieux, sa rigueur et son impartialité. L’entreprise s’emploiera à déployer des initiatives renforcées pour lutter contre les infox, offrir une large couverture des grands événements de l’actualité nationale, internationale et européenne et consolider la place de franceinfo comme premier média global d’information en France.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – S'adresser au public le plus large dans un environnement numérique
 
@@ -500,7 +490,6 @@ Elle est mesurée à travers trois indicateurs de performance :
 - le nombre d’utilisateurs mensuels des offres numériques de France Télévisions (hors information) ; cet indicateur est issu du COM en vigueur et constitue un autre indicateur de référence sur le marché. Il permet de rendre compte du nombre d’utilisateurs qui consultent les pages de France Télévisions, sans pour autant consommer de programmes audiovisuels à proprement parler.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 #### INDICATEUR
 
@@ -545,7 +534,6 @@ Nombre d’utilisateurs mensuels des offres numériques de France Télévisions 
 Mode de calcul : moyenne mensuelle en millions de visiteurs uniques (mesure AT Internet), tous écrans hors interfaces FAI des box internet, offres France.tv, Lumni, Okoo et sites propriétaires, audiences non dédupliquées.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -564,7 +552,6 @@ En 2025, France Télévisions s’efforcera d’atteindre un nombre de vidéos v
 La masse salariale représente plus d’un tiers des dépenses de France Télévisions. S’agissant de l’un des principaux postes de charge de la société après les programmes, son pilotage appelle un suivi particulier.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ##### Ressources propres
 
@@ -625,7 +612,6 @@ Le nombre d’ETP en moyenne annuelle est calculé à partir du nombre d’ETP e
 La réalisation 2022 correspond à l’arrêté des comptes 2022 tel qu’approuvé par le conseil d’administration du 9 mars 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -674,7 +660,6 @@ Mode de calcul : Somme des résultats d’exploitation de France Télévisions P
 France Télévisions s’attachera à développer ses ressources propres. Le recul du marché publicitaire TV devrait toutefois se poursuivre et affecter le montant de recettes publicitaires enregistrées par la société à compter de 2025 (l’année 2024 s’inscrivant dans le contexte exceptionnel des Jeux Olympiques et Paralympiques de Paris). Le montant des recettes commerciales enregistrées par les filiales devra également être suivi. La prévision de ressources propres 2025 sera précisée lors de l’élaboration du budget.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -723,7 +708,6 @@ Source des données : France Télévisions.
 Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq paramètres : l’écart de rémunération entre les femmes et les hommes à poste égal et âge comparable, le nombre de femmes parmi les dix plus hautes rémunérations, le pourcentage de salariées ayant bénéficié d’une augmentation dans l’année de leur retour de congés maternité, l’écart de taux de promotions entre les femmes et les hommes ainsi que l’écart de taux d’augmentations individuelles de salaire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -732,7 +716,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 Depuis son instauration en 2018, l’index d’égalité professionnelle femmes / hommes de France Télévisions se maintient à un niveau élevé et progresse même (de 94/100 en 2018 à 99/100 encore en 2022), preuve de l’engagement du groupe en la matière. L’entreprise s’attachera à maintenir un résultat élevé à l’index égalité en 2025.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -761,7 +744,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t236 pages=26 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CRÉDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -792,7 +774,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ## Justification au premier euro
 
@@ -820,7 +801,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -856,7 +836,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 ### Justification par action
 
@@ -885,7 +864,6 @@ L’entreprise actualisera ses prévisions budgétaires pour l’exercice 2025 a
 ##### MINISTRE CONCERNÉE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -932,7 +910,6 @@ Dans ce contexte, les cibles des différents indicateurs du PAP 2025 ne sont pas
 ##### INDICATEUR 3.2 : Index égalité femmes-hommes
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -973,7 +950,6 @@ Sources des données : ARTE France et ARTE GEIE.
 En 2025, les investissements en matière de programmes se dirigeront prioritairement vers la création d’œuvres originales françaises et européennes. L’ambition européenne d’ARTE se traduira, en 2025 et comme les années précédentes, par la diffusion de plus de 85 % d’œuvres européennes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### INDICATEUR
 
@@ -1026,7 +1002,6 @@ Audience cumulée hebdomadaire : nombre d’individus (en millions) ayant eu au 
 Nombre de vidéos vues par mois : cumul des vidéos vues mesurées par des outils du marché pour les offres gérées directement par ARTE (ex : eStat’Streaming de Médiamétrie) et des vidéos vues communiquées par les tiers opérateurs (y compris vidéos liées à la consultation du flux ARTE en direct (live streaming), incluant Facebook au moins 10 secondes (hors « sponsorisé »).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 Sources des données : Médiamétrie, GfK, ARTE France, Projet Groupe, certification OJD.
 
@@ -1080,7 +1055,6 @@ Source : ARTE France, rapports de gestion (ETP permanents et non permanents, don
 En 2025, ARTE veillera à maîtriser ses charges, notamment de personnel.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 #### INDICATEUR
 
@@ -1107,7 +1081,6 @@ La commission nationale de labellisation de l’AFNOR a décerné à Arte France
 ARTE France mettra tout en œuvre pour atteindre, en 2025, un résultat supérieur ou égal à 98 sur 100 à l’index égalité femmes-hommes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1136,7 +1109,6 @@ ARTE France mettra tout en œuvre pour atteindre, en 2025, un résultat supérie
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t236 pages=39 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1167,7 +1139,6 @@ ARTE France mettra tout en œuvre pour atteindre, en 2025, un résultat supérie
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1199,7 +1170,6 @@ L’entreprise actualisera ses prévisions budgétaires pour l’exercice 2025 a
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ### Dépenses pluriannuelles
 
@@ -1235,7 +1205,6 @@ Totaux 298 114 886 0 0 0
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1260,7 +1229,6 @@ Total 298 114 886 298 114 886 0 0
 ##### MINISTRE CONCERNÉE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1297,7 +1265,6 @@ Dans ce contexte, les cibles des différents indicateurs du PAP 2025 ne sont pas
 ##### INDICATEUR 2.3 : Fréquentation des évènements produits à la Maison de la radio
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ##### OBJECTIF 3 : Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -1310,7 +1277,6 @@ Dans ce contexte, les cibles des différents indicateurs du PAP 2025 ne sont pas
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1347,7 +1313,6 @@ Précisions méthodologiques
 Ces données constituent des moyennes sur une année civile ; elles concernent trois grilles de programmes successives (la seconde partie de la grille de l’année radiophonique n-1, de janvier à juin, la grille d’été de l’année n, ainsi que la grille de rentrée de l’année n, de septembre à décembre).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Source des données : Yacast
 
@@ -1394,7 +1359,6 @@ Radio France s’efforcera de poursuivre cette stratégie en 2025, en concentran
 ##### 2.1 Audience des antennes de Radio France
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 L’audience cumulée permet de calculer la proportion d’auditeurs ayant été en contact au moins une fois avec les antennes du groupe au cours d’une période donnée, quelle qu’en soit la durée. Elle mesure ainsi l’impact de la politique éditoriale auprès du public recevant les programmes de Radio France sur les canaux de diffusion traditionnels.
 
@@ -1429,7 +1393,6 @@ Précisions méthodologiques
 Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 000 pour FIP), Radio France, rapports d’exécution du COM 2019, 2020, 2021 et 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1477,7 +1440,6 @@ Précisions méthodologiques
 Cet indicateur concerne deux saisons musicales successives (saison n de janvier à juin et saison n+1 de septembre à décembre).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 Il permet d’apprécier le taux de places occupées par rapport aux places proposées (jauge) pour les concerts des quatre formations musicales (Orchestre national de France, Orchestre Philharmonique de Radio France, Chœur de Radio France et Maîtrise de Radio France) donnés au sein de la Maison de la radio.
 
@@ -1500,7 +1462,6 @@ La maîtrise des coûts de Radio France suppose la maîtrise de l’évolution d
 3.4 Index égalité femmes-hommes. En tant qu’entreprise de service public qui touche chaque jour plus de 15 millions de Français, Radio France est particulièrement attentive au respect de l’égalité entre les femmes et les hommes. Elle est engagée dans une démarche d’amélioration continue dans ce domaine.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 #### INDICATEUR
 
@@ -1573,7 +1534,6 @@ Sources des données : Radio France, comptes 2019, 2020, budget 2021, COM 2020-2
 Les ressources propres comprennent les recettes publicitaires et diverses recettes commerciales (éditions, concerts, locations d’espaces, etc.), hors partenariats (qui n’ont pas d’impact sur le résultat net dans la mesure où les recettes sont strictement équilibrées par des charges).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1624,7 +1584,6 @@ Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq param
 Les prévisions 2025 seront déterminées dans le cadre de la construction du budget 2025 qui interviendra à l’automne.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1653,7 +1612,6 @@ Les prévisions 2025 seront déterminées dans le cadre de la construction du bu
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t236 pages=54 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1684,7 +1642,6 @@ Les prévisions 2025 seront déterminées dans le cadre de la construction du bu
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ## Justification au premier euro
 
@@ -1716,7 +1673,6 @@ L’entreprise actualisera ses projections budgétaires 2025 sur la base de cett
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1752,7 +1708,6 @@ L’entreprise actualisera ses projections budgétaires 2025 sur la base de cett
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ### Justification par action
 
@@ -1777,7 +1732,6 @@ Total 660 133 908 660 133 908 0 0
 ##### MINISTRE CONCERNEE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1820,7 +1774,6 @@ Dans ce contexte, les cibles des différents indicateurs du PAP 2025 ne sont pas
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1864,7 +1817,6 @@ Pour les années 2025 et suivantes, France Médias Monde s’efforcera de mainte
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -1919,7 +1871,6 @@ Pour les années 2025 et suivantes, FMM s’emploiera à conserver des niveaux �
 La combinaison d’indicateurs relatifs à l’audience des différents médias de FMM dans leurs zones de diffusion ainsi que sur les environnements numériques doit permettre de mesurer le succès de leur politique éditoriale, leur notoriété à l’étranger et leur capacité à contribuer au rayonnement de la France et de la francophonie dans le monde. La France dispose avec France 24 d’une chaîne d’information en continu désormais quadrilingue (depuis le lancement d’une déclinaison de France 24 en espagnol fin septembre 2017), avec RFI d’une radio internationale en français et en quinze langues étrangères à la qualité reconnue, et avec Monte-Carlo Doualiya (MCD) d’une radio universaliste en langue arabe. Vecteurs chargés de diffuser la culture, la langue et le regard français, y compris à travers une diffusion en langues étrangères, ces médias doivent maximiser leurs audiences dans des zones géographiques ciblées, en cohérence avec leur stratégie de diffusion.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 Pour apprécier l’atteinte de cet objectif, trois indicateurs de performance ont été retenus :
 
@@ -1942,7 +1893,6 @@ Audiences des offres numériques (2.3) Dans un contexte de mutations technologiq
 Suivi des audiences numériques de FMM sur ses environnements propres (2.3.1) En complément de l’indicateur de performance numérique ci-dessus, un indicateur de suivi permet de mesurer plus particulièrement l’audience numérique des environnements propres de FMM au travers du volume moyen mensuel du nombre de visites sur les environnements en question.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1961,7 +1911,6 @@ Précisions méthodologiques
 Cet indicateur agrège le nombre d’auditeurs hebdomadaires radio (RFI/MCD), le nombre de téléspectateurs hebdomadaires et l’« empreinte numérique hebdomadaire », soit le nombre de personnes touchées par les contenus des médias de FMM sur les environnements numériques quelle que soit la nature de ces contenus (sons, vidéos, articles, etc.).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Précisions méthodologiques (2.1.1)
 
@@ -2051,7 +2000,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2084,7 +2032,6 @@ La mesure des performances de FMM sur les environnements numériques s’appuie 
 - les nombres d’abonnés aux comptes sur les réseaux sociaux liés aux médias de la société.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 Source des données : Piano Analytics sur nos environnements propres puis YouTube Analytics, Facebook Analytics et Twitter Analytics pour le suivi de nos performances sur ces plateformes sociales.
 
@@ -2113,7 +2060,6 @@ Niveau des ressources propres (indicateur 3.2) FMM a pour objectif d’accroîtr
 Résultat opérationnel récurrent (indicateur 3.3) FMM a un objectif d’équilibre de ses résultats sur longue période afin de préserver ses capitaux propres. Ce résultat peut néanmoins varier d’une année sur l’autre en fonction de la prise en compte éventuelle de coûts exceptionnels (cas de l’année 2019 avec une perte) dès lors que FMM prévoit de dégager des résultats positifs les années suivantes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 À l’inverse, le résultat peut également être impacté d’économies et/ou recettes supplémentaires exceptionnelles (cas des années 2020 et 2021 avec des bénéfices significatifs).
 
@@ -2169,7 +2115,6 @@ Précisions méthodologiques  :
 Sources de données : France Médias Monde
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2220,7 +2165,6 @@ Source des données : Résultat d’exploitation + reprise de subventions d’in
 Pour les années 2025 et suivantes, FMM s’emploiera à résorber le déficit de son résultat opérationnel récurrent dans la mesure du possible.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2245,7 +2189,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 Pour l’année 2025 et suivantes, FMM poursuivra sa politique volontariste en faveur de l’égalité entre les femmes et les hommes tant dans sa gestion interne avec l’objectif de maintien de son score quasi-maximal obtenu à l’index de l’égalité professionnelle que sur ses antennes avec un objectif de progression de la représentation des femmes expertes et intervenantes sur France 24 et RFI.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2274,7 +2217,6 @@ Pour l’année 2025 et suivantes, FMM poursuivra sa politique volontariste en f
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t236 pages=72 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -2305,7 +2247,6 @@ Pour l’année 2025 et suivantes, FMM poursuivra sa politique volontariste en f
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ## Justification au premier euro
 
@@ -2337,7 +2278,6 @@ L’entreprise actualisera ses prévisions budgétaires pour l’exercice 2025 a
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2373,7 +2313,6 @@ L’entreprise actualisera ses prévisions budgétaires pour l’exercice 2025 a
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ### Justification par action
 
@@ -2398,7 +2337,6 @@ Total 302 883 551 302 883 551 0 0
 ##### MINISTRE CONCERNEE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2437,7 +2375,6 @@ Depuis 2015, l’INA mène une stratégie de renouveau éditorial et d’adaptat
 La dotation publique allouée à l’INA en 2025 s’établit à 105,8 M€ HT dont 0,8 M€ au titre du programme de transformation et 5,4 M€ au titre de la compensation des effets fiscaux supportés par l’établissement à la suite de la suppression de la contribution à l’audiovisuel public. Ce niveau s’inscrit en retrait de 2,2 M€ par rapport aux moyens inscrits en loi de finances initiale pour 2024. En raison de la situation contrainte des finances publiques, le montant inscrit au projet de loi de finances s’inscrit en-deçà de la trajectoire figurant dans le plan d’affaires du projet de contrat d’objectifs et de moyens (COM).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 Dès lors, le projet de contrat d’objectifs et de moyens (COM) 2024-2028 négocié entre l’entreprise et l’État et transmis à l’été au Parlement devra être réinterrogé à l’aune du niveau de dotation retenu en loi de finances initiale 2025.
 
@@ -2464,7 +2401,6 @@ Dans ce contexte, les cibles des différents indicateurs du PAP 2025 ne sont pas
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2495,7 +2431,6 @@ L’INA est ainsi un acteur reconnu des réseaux sociaux et des plateformes vid�
 Ces résultats traduisent la mise en œuvre des objectifs du COM 3 de l’INA lequel visait à restituer au public, dans le respect des ayants droit, les images et les sons qui constituent la mémoire collective de ces soixante dernières années, mais également du COM 4 pour la période 2015-2019 et du COM 5 pour la période 2020-2022 (prolongé d’un an par avenant), qui reprenaient ces éléments. L’indicateur retenu pour apprécier la performance de la valorisation des archives auprès du grand public mesure le nombre de vidéos vues sur l’ensemble des plateformes consultées.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 #### OBJECTIF 1 – Assurer la conservation et la valorisation du patrimoine audiovisuel
 
@@ -2516,7 +2451,6 @@ Cette stratégie d’hyperdistribution et d’éditorialisation des contenus, im
 L’INA est ainsi un acteur reconnu des réseaux sociaux et des plateformes vidéo, de TikTok à YouTube, d’Instagram et Snapchat (qui sera lancé au second semestre 2023) sans oublier la plateforme propriétaire ina.fr. L’INA est également éditeur d’une plateforme de SVOD, Madelen, qui compte près de 60 000 abonnés. Enfin, l’INA est résolument engagé dans les coopérations avec les autres acteur de l’audiovisuel public :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 - l’Institut produit pour Franceinfo une émission hebdomadaire, l’INAttendu, qui met l’actualité chaude en contexte à travers des archives et propose des chroniques racontant les coulisses des archives dans une démarche d’éducation aux médias et la fabrique de l’information ;
 
@@ -2563,7 +2497,6 @@ Précisions méthodologiques
 Nombre de vidéos de l’INA vues sur toutes les plateformes en ligne grand public (ina.fr, YouTube, Facebook, Twitter, Instagram, TikTok...).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Périmètre : L’indicateur 1.2 cumule le nombre de vidéos vues par an sur les sites du domaine ina.fr et sur les plateformes externes grand public sur lesquelles l’INA propose une offre (YouTube, Facebook, Twitter, Instagram, TikTok…).
 
@@ -2590,7 +2523,6 @@ La « classe Alpha  » est un cursus d’un an qui s’adresse à tous les jeune
 Toutes ces activités de formation reposent sur deux centres de formation complémentaires : le site historique de Bry-sur-Marne, destiné aux formations technico-artistiques, et le site d’Issy-les-Moulineaux, au plus près des grands acteurs audiovisuels de l’ouest parisien, destiné aux formations sur la stratégie, la conception et le marketing des contenus. L’indicateur de performance retenu pour suivre la mise en œuvre de cet objectif est le taux d’insertion professionnelle des diplômés, l’Institut devant garantir l’adéquation de ses formations professionnelles avec les besoins des entreprises du secteur. Ce taux d’insertion professionnelle des diplômés d’INA sup permet d’apprécier l’efficacité de la formation délivrée par l’école.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2637,7 +2569,6 @@ L’Institut s’est engagé à poursuivre son effort de maîtrise de sa masse s
 - Frais généraux
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 L’effort de maîtrise engagé dans les quatre précédents COM a été poursuivi dans le cadre du COM 5. Des résultats pérennes ont déjà été obtenus notamment par une politique d’optimisation des achats et une rationalisation, à titre d’exemple, des parcs de téléphonie et de photocopieurs.
 
@@ -2682,7 +2613,6 @@ Source des données : INA.
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2728,7 +2658,6 @@ Source des données : INA, rapports d’exécution du COM 5 et rapports de gesti
 L’Institut s’emploiera à poursuivre sa dynamique de croissance de ses ressources propres pour les années 2025 et suivantes, dans la mesure des moyens qui lui seront alloués.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 #### INDICATEUR
 
@@ -2753,7 +2682,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’index de l’égalité professionnelle a été instauré par la loi pour la liberté de choisir son avenir professionnel afin de lutter contre les inégalités salariales entre les femmes et les hommes. L’INA entend poursuivre la dynamique de lutte des inégalités entre femmes et hommes et maintenir un taux ambitieux d’index égalité femmes-hommes pour les années à venir.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2782,7 +2710,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t236 pages=89 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -2813,7 +2740,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2845,7 +2771,6 @@ L’établissement actualisera ses prévisions budgétaires pour l’exercice 20
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 ### Dépenses pluriannuelles
 
@@ -2881,7 +2806,6 @@ L’établissement actualisera ses prévisions budgétaires pour l’exercice 20
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2906,7 +2830,6 @@ Total 104 961 144 104 961 144 0 0
 ##### MINISTRE CONCERNÉE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2943,7 +2866,6 @@ Dans ce contexte, les cibles des différents indicateurs du PAP 2025 ne sont pas
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2982,7 +2904,6 @@ TV5 Monde s’efforcera de maintenir une part conséquente de dépenses de progr
 La combinaison d’indicateurs relatifs à l’audience des antennes de TV5 Monde, dans leurs zones de diffusion ainsi que sur Internet, doit permettre de mesurer la réussite de leur politique éditoriale, leur notoriété à l’étranger et leur capacité à contribuer au rayonnement de la France et de la francophonie dans le monde. La France et la francophonie disposent avec TV5 Monde de huit chaînes de télévision généralistes régionales couvrant toute la planète et de deux chaînes thématiques Tivi5 pour la jeunesse (USA, Afrique, Monde arabe depuis 2022) et TV5MONDE Style pour l’Art de vivre (USA, Asie, Afrique, Monde Arabe), bénéficiant de l’un des premiers réseaux de diffusion au monde (à noter que les modalités de distribution de l’offre Art de vivre vont être progressivement optimisées entre 2023 et 2026 dans une logique d’économies notamment en migrant du satellite vers l’OTT). Vecteur chargé de diffuser la culture, la langue et les valeurs françaises et francophones, TV5 Monde doit maximiser son audience mondiale, en cohérence avec sa stratégie de diffusion.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 ###### AUDIENCE RÉELLE
 
@@ -3016,7 +2937,6 @@ Consommation des contenus délinéarisés Cet indicateur mesure le nombre de vid
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 Précisions méthodologiques
 
@@ -3035,7 +2955,6 @@ Le pourcentage de notoriété totale est obtenu en divisant le nombre de répond
 Pour les années 2025 et suivantes, TV5 Monde s’efforcera de conforter ses résultats d’audience linéaire ainsi que son degré de notoriété.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3073,7 +2992,6 @@ Part des « ressources propres élargies » Les financements belges, suisses, ca
 ###### Maîtrise des charges et des effectifs
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 ###### Charges de personnel
 
@@ -3120,7 +3038,6 @@ Ce ratio permet de suivre l’évolution des ressources provenant des financemen
 TV5 Monde s’efforcera de présenter une trajectoire de ressources propres dynamique pour les années 2025 et suivantes, dans la limite des contraintes présentes sur le marché international de la publicité et de la tendance à la baisse constatée sur les recettes de distribution.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3179,14 +3096,12 @@ Source des données  : TV5 Monde
 Mode de calcul  : Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq paramètres : l’écart de rémunération entre les femmes et les hommes à poste égal et âge comparable, le nombre de femmes parmi les dix plus hautes rémunérations, le pourcentage de salariées ayant bénéficié d’une augmentation dans l’année de leur retour de congés maternité, l’écart de taux de promotions entre les femmes et les hommes ainsi que l’écart de taux d’augmentations individuelles de salaire.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 TV5 Monde s’emploiera à maintenir ses résultats d’index égalité femmes-hommes à un niveau ambitieux pour les années 2025 et suivantes.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3215,7 +3130,6 @@ TV5 Monde s’emploiera à maintenir ses résultats d’index égalité femmes-h
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t236 pages=103 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -3246,7 +3160,6 @@ TV5 Monde s’emploiera à maintenir ses résultats d’index égalité femmes-h
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3278,7 +3191,6 @@ L’entreprise actualisera à l’automne ses projections budgétaires pour 2025
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 ### Dépenses pluriannuelles
 
@@ -3309,7 +3221,6 @@ L’entreprise actualisera à l’automne ses projections budgétaires pour 2025
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3334,7 +3245,6 @@ Total 84 242 456 84 242 456 0 0
 ##### MINISTRE CONCERNÉE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3359,7 +3269,6 @@ Dans ce contexte, le détail des projets de transformation financés par ce prog
 ##### INDICATEUR 1.1 : Avancement des projets de transformation prioritaires
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3384,7 +3293,6 @@ Les entreprises s’efforceront en 2025 d’approfondir leur démarche pour accr
 S’agissant d’ARTE, cette démarche s’incarnera également par le biais de l’enrichissement de son offre numérique accessible à l’échelle européenne.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3407,7 +3315,6 @@ Précisions méthodologiques
 La cible 2025 sera définie pour chacun des projets de transformation prioritaires dans les COM 2024-2028 en cours de finalisation qui préciseront les indicateurs de suivi de la réalisation de ce projet.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3452,7 +3359,6 @@ La cible 2025 sera définie pour chacun des projets de transformation prioritair
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t236 pages=112 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -3483,7 +3389,6 @@ La cible 2025 sera définie pour chacun des projets de transformation prioritair
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 ## Justification au premier euro
 
@@ -3518,7 +3423,6 @@ La dotation allouée au « Programme de transformation » s’élève pour 2025 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3554,7 +3458,6 @@ La dotation allouée au « Programme de transformation » s’élève pour 2025 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ### Justification par action
 
@@ -3601,7 +3504,6 @@ Total 2 837 838 2 837 838 0 0
 Total 6 081 081 6 081 081 0 0
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (6,8 %)
 

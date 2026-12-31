@@ -48,7 +48,6 @@ Sénatrices
 (2) Cette commission est composée de : M. Philippe Mouiller, président ; Mme Élisabeth Doineau, rapporteure générale ; Mme Pascale Gruny, M. Jean Sol, Mme Annie Le Houerou, MM. Bernard Jomier, Olivier Henno, Xavier Iacovelli, Mmes Cathy Apourceau-Poly, Véronique Guillotin, M. Daniel Chasseing, Mme Raymonde Poncet Monge, vice-présidents ; Mmes Viviane Malet, Annick Petrus, Corinne Imbert, Corinne Féret, Jocelyne Guidez, secrétaires ; Mmes Marie-Do Aeschlimann, Christine Bonfanti-Dossat, Corinne Bourcier, Céline Brulin, M. Laurent Burgoa, Mmes Marion Canalès, Maryse Carrère, Catherine Conconne, Patricia Demas, Chantal Deseyne, Brigitte Devésa, M. Jean-Luc Fichet, Mme Frédérique Gerbaud, M. Khalifé Khalifé, Mmes Florence Lassarade, Marie-Claude Lermytte, Monique Lubin, Brigitte Micouleau, M. Alain Milon, Mmes Laurence Muller-Bronn, Solanges Nadille, Anne-Marie Nédélec, Guylène Pantel, M. François Patriat, Mmes Émilienne Poumirol, Frédérique Puissat, Marie-Pierre Richer, Anne-Sophie Romagny, Laurence Rossignol, Silvana Silvani, Nadia Sollogoub, Anne Souyris, MM. Dominique Théophile, Jean-Marie Vanlerenberghe.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -82,7 +81,6 @@ Sénatrices
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - II. LA FISCALITÉ, UN OUTIL DIVERSEMENT MOBILISÉ EN APPUI AUX POLITIQUES DE PRÉVENTION — p. 59
@@ -118,7 +116,6 @@ Sénatrices
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
   - 2. Structurer une politique de prévention globale et intensifier les efforts en faveur de l’information et de la sensibilisation des consommateurs — p. 99
@@ -154,7 +151,6 @@ Sénatrices
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
 - ANNEXES — p. 133
@@ -170,7 +166,6 @@ Sénatrices
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -195,7 +190,6 @@ La France fait partie des six États de l’OCDE où le prix du paquet de cigare
 La fiscalité n’est pas le seul outil de lutte contre le tabagisme. On peut en particulier mentionner la « loi Veil » de 1976 (encadrement de la publicité), la « loi Évin » de 1991 (interdiction de la publicité et interdiction de fumer dans les lieux à usage collectif) et, plus récemment, la campagne « Mois sans tabac » (2016), le paquet neutre (2017 – la France étant le premier État à l’instaurer après l’Australie) et un meilleur remboursement des substituts nicotiniques (2019).
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Prix d’un paquet de 20 cigarettes « premium » au 1er janvier 2024
 
@@ -221,7 +215,6 @@ selon l’OCDE (1960-2022)
 Source : D’après l’OCDE
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Le tabagisme présente ainsi un coût social important
 
@@ -248,7 +241,6 @@ Le produit de la fiscalité de l’alcool représente seulement 4 milliards d’
 La taxation de l’unité standard d’alcool (10 grammes d’alcool pur, soit un « verre standard » de la boisson concernée), forte pour les spiritueux et moyenne pour la bière, est négligeable dans le cas du vin.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Taxation de 10 g d’alcool pur (2024)
 
@@ -277,7 +269,6 @@ Les contributions sur les boissons à sucres ajoutés et les boissons édulcoré
 [^1]: 1 Initialement linéaire, son barème devient progressif, fixé en référence au taux de sucres ajoutés, afin de favoriser la réorientation des comportements des consommateurs.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 La taxation de la teneur en sucres d’une boisson poursuit deux objectifs : accroître le prix des produits les plus sucrés pour décourager leur consommation, et inciter les producteurs à modifier la composition de leurs produits pour échapper à la taxe.
 
@@ -298,7 +289,6 @@ Taxe sur les boissons sucrées Taxe sur les boissons édulcorées Décès préma
 Le recours à l’outil fiscal n’est pas isolé ; il s’accompagne de mesures diverses, telles que l’usage du Nutri-Score ou des démarches d’engagement volontaire des producteurs, mais qui demeurent insuffisantes pour structurer une politique nutritionnelle globale.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## II. SE DONNER LES MOYENS DE LA PRÉVENTION : PROPOSITIONS
 
@@ -325,7 +315,6 @@ La perspective d’une baisse importante de la prévalence du tabagisme au cours
 Cette baisse résulte notamment du prix élevé de la cigarette, qui dissuade l’entrée dans le tabagisme.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Usage du tabac au lycée
 
@@ -342,7 +331,6 @@ Sur le plan économique, il n’y a pas de corrélation évidente entre les haus
 Par ailleurs, l’argument de l’industrie du tabac selon lequel les hausses de prix favoriseraient l’augmentation du marché parallèle (c’est-à-dire le commerce transfrontalier légal, la contrebande et la contrefaçon) doit être relativisé.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Évolution du nombre de buralistes
 
@@ -361,7 +349,6 @@ En milliards de cigarettes
 Source : Mecss du Sénat, d’après les sources indiquées
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 La hausse du prix des cigarettes entraîne habituellement un moindre taux de baisse des quantités vendues, et donc une augmentation de la rémunération des buralistes (ou « remise »), définie réglementairement en proportion du prix de vente. On pourrait renforcer ce phénomène en augmentant réglementairement le taux de cette rémunération.
 
@@ -382,7 +369,6 @@ L’article 15 de la LFSS 2023 prévoit d’aligner d’ici le 1er janvier 2026 
 Les rapporteures ne proposent pas en revanche d’instaurer une taxation des produits du vapotage, afin d’éviter le risque d’un report de certains consommateurs vers le tabac.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 C. DÉFINIR UNE POLITIQUE DE LUTTE CONTRE LA CONSOMMATION
 
@@ -403,7 +389,6 @@ Actuellement, la publicité pour l’alcool est autorisée sur la quasi-totalit�
 Proposition n° 9 : Mieux encadrer la publicité pour l’alcool, en inscrivant à l’article L. 3351-7 du code de la santé publique des peines plus dissuasives et adaptées et en interdisant la publicité pour l’alcool sur internet.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 La Cour des comptes préconise, dans son rapport public thématique précité de 2016, d’« élaborer un programme national de réduction des consommations nocives d’alcool », sur le modèle de ce qui existe dans cas du tabac. Un tel programme national permettrait de fixer des objectifs clairs et favoriserait la cohérence des actions menées.
 
@@ -428,7 +413,6 @@ Le dispositif fiscal doit être lisible et aisément compréhensible par les act
 [^1]: 1 L’effet de la taxe britannique a été dix fois supérieur à celui de la taxe française, si l’on considère le moindre volume de sucres consommés par les ménages.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 En cohérence avec la proposition n° 1, la pédagogie autour de cette taxe devrait être renforcée pour améliorer son acceptabilité.
 
@@ -449,7 +433,6 @@ Enfin, les rapporteures appellent de leurs vœux une évolution de la réglement
 [^1]: 1 Haut Conseil de la santé publique, Pour une politique nationale nutrition santé 2017-2021, Avis et rapports, septembre 2017. 2 Loi n° 2016-1771 du 20 décembre 2016 relative à la suppression de la publicité commerciale dans les programmes jeunesse de la télévision publique.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 ## Proposition n° 13 : Fixer des quantités maximales de sucre, de sel ou de matières grasses pour certaines catégories d’aliments.
 
@@ -462,7 +445,6 @@ Proposition n° 14 : Produire et transmettre au Parlement dans les meilleurs dé
 Réunie le mercredi 29 mai 2024 sous la présidence de Philippe Mouiller, la commission des affaires sociales a adopté le rapport et les recommandations, et en a autorisé la publication.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 # LISTE DES PRINCIPALES PROPOSITIONS
 
@@ -493,7 +475,6 @@ Proposition n° 7 : Mener à bien, comme prévu par la loi, l’alignement de la
 Proposition n° 8 : Poursuivre, en associant les producteurs, la réflexion sur l’instauration éventuelle d’un prix minimum par unité d’alcool, afin notamment d’éviter que les augmentations de marge soient captées par les distributeurs.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Proposition n° 9 : Mieux encadrer la publicité pour l’alcool, en inscrivant à l’article L. 3351-7 du code de la santé publique des peines plus dissuasives et adaptées et en interdisant la publicité pour l’alcool sur internet.
 
@@ -516,7 +497,6 @@ Proposition n° 15 : Interdire à la télévision et sur internet les publicité
 Proposition n° 16 : Plaider pour un Nutri-Score obligatoire à l’échelle européenne grâce à une révision du règlement EU n° 1169/2011.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 # LISTE DES PRINCIPAUX SIGLES
 
@@ -575,7 +555,6 @@ LFSS Loi de financement de la sécurité sociale
 Mecss Mission d’évaluation et de contrôle de la sécurité sociale
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Mildeca Mission interministérielle de lutte contre les drogues et les conduites addictives
 
@@ -614,7 +593,6 @@ UE Union européenne
 UFC Union fédérale de consommateurs
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 LA MISSION D’ÉVALUATION ET DE CONTRÔLE DE LA SÉCURITÉ SOCIALE
 
@@ -641,14 +619,12 @@ Lors de sa réunion du 17 janvier 2024, la Mecss a nommé Elisabeth Doineau (gro
 [^1]: 1 Les pouvoirs de contrôle de la commission sont définis par l’article L.O. 111-9 du code de la sécurité sociale, qui prévoit notamment que « tous les renseignements et documents d’ordre financier et administratif qu’ils [le président, le rapporteur général, le président de la Mecss, les rapporteurs, les membres désignés à cet effet] demandent, y compris tout rapport établi par les organismes et services chargés du contrôle de l’administration, réserve faite des sujets à caractère secret concernant la défense nationale et la sécurité intérieure ou extérieure de l’Etat et du respect du secret de l’instruction et du secret médical, doivent leur être fournis ». 2 Article L.O. 111-9-1 du code de la sécurité sociale. 3 Article L.O. 111-9-3 du code de la sécurité sociale.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Des questionnaires écrits ont été adressés à l’ensemble des personnes ou entités auditionnées. Leur liste figure à la fin du présent rapport.
 
 Le rapport a été adopté par la commission des affaires sociales du Sénat le 29 mai 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 # AVANT-PROPOS
 
@@ -667,7 +643,6 @@ Selon le code de la santé publique5, la prévention « a pour but d’améliore
 [^4]: 4 Selon les estimations de la Mecss, s’appuyant notamment sur celles de l’impact sur le PIB par l’OCDE, ce supplément de déficit public pourrait être dans chaque cas compris entre 10 et 15 milliards d’euros. Il n’est toutefois pas possible d’additionner ces chiffres, du fait des personnes cumulant plusieurs risques. 5 Article L. 1417-1.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 La France accuse un retard certain dans le déploiement de politiques de prévention en santé, qu’entend combler le « virage de la prévention » annoncé par le Gouvernement dès 2017. Le budget consacré aux dépenses de prévention, historiquement faible1, a connu un rebond en 2020 et 2021 en raison de la crise sanitaire de la covid-19 – dépenses de dépistage et de vaccination. Les efforts à déployer pour structurer une politique de prévention ambitieuse restent pourtant à accomplir.
 
@@ -682,7 +657,6 @@ Dans le champ de la fiscalité applicable aux biens et aux services, la taxe sur
 [^1]: 1 Dépenses de l’ordre de 5,5 milliards d’euros jusqu’en 2019. Source : Drees, Les dépenses de santé en 2022, 2023.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 La fiscalité des jeux, bien que relevant également de la santé publique, obéit à des problématiques spécifiques. Le présent rapport ne l’abordera donc pas.
 
@@ -703,7 +677,6 @@ Tout d’abord, cette question n’a jamais cessé d’être d’actualité, com
 [^5]: 5 Capucine Grégoire, Pierre Prady, « La fiscalité nutritionnelle », Les notes du CPO n° 5, juillet 2023. 6 Cyrille Isaac-Sibille, Thierry Frappé, « Les mesures récentes relatives à la « fiscalité comportementale », in Rapport d’information en conclusion des travaux du Printemps social de l’évaluation, n° 1318 (XVIe législature), commission des affaires sociales de l’Assemblée nationale, 2 juin 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Les parlementaires n’ont pas manqué de se saisir de ces enjeux. Au Sénat, de nombreux amendements relatifs à des taxes comportementales sont discutés chaque année lors de l’examen du projet de loi de financement de la sécurité sociale (PLFSS). Ainsi, lors de l’examen du PLFSS 2024, une quarantaine d’amendements ont été déposés, tendant à alléger, alourdir ou créer certaines taxes à visée comportementale. Le Sénat en a adopté plusieurs, qui n’ont pas été maintenus dans la suite de la discussion, le Gouvernement ayant exprimé un avis défavorable à chacun d’eux1.
 
@@ -720,7 +693,6 @@ Dans le cas de l’obésité, la taxe sur les boissons sucrées a fait l’objet
 [^3]: 3 Fabrice Etilé (dir.), Effets économiques et épidémiologiques de politiques de prix des boissons alcoolisées, rapport de recherche avec le soutien financier de l’INCa et de la Mildeca, août 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Enfin, le rapport précité de la commission des affaires sociales de l’Assemblée nationale relatif au « printemps social de l’évaluation » de 2023 formule diverses recommandations. Parmi les plus audacieuses, on relèvera celles préconisant d’augmenter la fiscalité du vin1 ainsi que celle proposant de réfléchir à l’instauration d’un prix minimum par unité d’alcool2. Le rapport propose également, de façon plus consensuelle, de rapprocher le barème de la taxe sur les boissons sucrées de celui de la taxe britannique3. Il n’aborde pas le sujet de la fiscalité du tabac.
 
@@ -745,7 +717,6 @@ Pour apporter une contribution utile au débat, les rapporteures ont adopté une
 [^4]: 4 À ce sujet, cf. Cons. Const., 27 décembre 2019, n° 2019-796 DC, Loi de finances pour 2020, paragr.12.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 La première règle a été d’examiner la fiscalité comportementale non pas de manière isolée, mais en relation avec les autres instruments de politique publique envisageables en matière de lutte contre le tabagisme, la consommation nocive d’alcool et une alimentation de mauvaise qualité. En particulier, il ne s’agissait pas, pour les rapporteures, de comparer la pertinence de la fiscalité comportementale à une situation d’inertie totale ou d’absence de politique publique, mais bien d’évaluer son efficacité par rapport aux autres instruments susceptibles d’être utilisés.
 
@@ -764,7 +735,6 @@ La deuxième partie dresse un bilan des politiques conduites, y compris en ce qu
 Enfin, la troisième partie présente les propositions de la Mecss pour conduire des politiques plus volontaristes et efficientes en matière de lutte contre le tabagisme, la consommation nocive d’alcool et l’obésité liée à une alimentation de mauvaise qualité.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## I. LA FISCALITÉ COMPORTEMENTALE : FORCES ET LIMITES
 
@@ -799,7 +769,6 @@ La prévalence de l’obésité en 2020, de 9,9 % pour les cadres, était de 17,
 [^5]: 5 Source : Odoxa-Ligue contre l’obésité, Enquête épidémiologique nationale sur le surpoids et l’obésité pour la Ligue contre l’Obésité, juin 2021. Cette étude (dite « ObÉpi-Roche », financée par les laboratoires Roche) est citée notamment par l’Inrae et l’Observatoire des inégalités.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 En revanche, dans le cas de l’alcool, le dépassement des repères à moindre risque1 est d’autant plus fréquent que le revenu est élevé. Selon Santé publique France, en 2020, 23,7 % des 18-75 ans ont déclaré consommer de l’alcool au-delà des repères à moindre risque, ce taux étant de 30 % et 19,2 % pour les tiers de personnes dont les revenus étaient respectivement les plus élevés et les plus bas. Ce taux était d’environ 22,7 % parmi les personnes au chômage.
 
@@ -820,7 +789,6 @@ Les principales estimations disponibles du coût social de l’alcool, du tabac 
 [^1]: 1 10 verres standard par semaine et 2 verres standard par jour.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Principales estimations du coût social de l’alcool, du tabac et de l’obésité
 
@@ -858,7 +826,6 @@ Le coût net pour les finances publiques serait comparativement modeste, de « s
 [^1]: 1 L’estimation habituellement retenue étant d’environ 3 millions d’euros.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 d) Une augmentation du déficit public de plusieurs dizaines de milliards
 
@@ -879,7 +846,6 @@ Ce chiffrage doit être affiné. Il illustre toutefois l’importance de la pré
 1C’est-à-dire du fait d’être présent au travail avec une productivité réduite du fait de la maladie.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Chiffrage indicatif par la Mecss de l’impact de l’alcool, du tabac et de l’obésité
 
@@ -917,7 +883,6 @@ La fiscalité comportementale est de ce point de vue un instrument auquel il peu
 Si une année donnée, l’élasticité-prix peut s’écarter de ce niveau théorique, cette relation est en revanche vérifiée à moyen et long termes.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 À titre d’illustration, le graphique ci-après met en relation, dans le cas de la France, le volume des ventes de cigarettes, le prix des cigarettes et l’élasticité-prix annuelle « apparente »1 qui en résulte (c’est-à-dire le taux de croissance des ventes de cigarettes divisé par le taux de croissance du prix du tabac).
 
@@ -932,7 +897,6 @@ Source : Mecss du Sénat, d’après les données de l’Observatoire français 
 [^1]: 1 On parle ici d’élasticité-prix « apparente » parce qu’il s’agit d’un simple résultat comptable, qui ne donne pas d’indication relative à la causalité (par exemple, elle peut être optiquement majorée par d’autres instruments de politique publique).
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 b) Une source importante de recettes publiques
 
@@ -963,7 +927,6 @@ L’expérience de la taxe danoise sur les graisses1 est souvent citée pour ill
 [^1]: 1 Une taxe de 16 couronnes (2,15 euros) par kilogramme a été appliquée sur les aliments contenant plus de 2,3 % de graisses saturées (applicable à la viande, aux graisses animales et végétales, aux huiles, etc.). 2 L’impact de la taxe aurait été de 123 vies sauvées chaque année, dont 76 vies de personnes de moins de 75 ans (Smed S., Scarborough P., Rayner M., Jensen J., « The effects of the Danish saturated fat tax on food and nutrient intake and modelled health outcomes: an econometric and comparative risk assessment evaluation », European Journal of Clinical Nutrition – Nature, 2016; 70: 681–8).
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 - un signal économique négatif vis-à-vis des acteurs industriels et des difficultés de mise en œuvre par les entreprises ;
 
@@ -988,7 +951,6 @@ En France, la fiscalité comportementale dans le domaine de la santé est d’en
 [^1]: 1 Modèle Économétrique de Simulation et d’ANalyse Générale de l’Économie. 2 Source : Insee, direction générale du Trésor, « Le modèle macroéconométrique Mésange : réestimation et nouveautés », Document de travail de la Direction des Études et Synthèses Économique G 2017 / 04, mai 2017. À court-moyen terme, la hausse de la TVA constituerait un choc de demande, diminuant le pouvoir d’achat des ménages, avec un impact sur le PIB croissant au cours des cinq premières années, passant de de - 0,32 point la première année à - 0,81 point la cinquième année. À long terme, l’atténuation du choc de demande serait partiellement compensée par un choc d’offre, la réduction de l’investissement des entreprises augmentant le chômage de long terme, avec un effet négatif durable sur l’activité (- 0,70 point de PIB). 3 Contrairement au cas de la TVA (du fait du phénomène dit de « rémanence de TVA »), les investissements ne sont pas taxés par les taxes comportementales. Par ailleurs, comme le soulignent notamment diverses études de l’OCDE (cf. infra), l’amélioration de la santé de la population en âge de travailler augmente le taux d’emploi et la productivité du travail. Toutefois, comme cela est expliqué dans le II du présent rapport, l’absence d’augmentation continue des tarifs des produits du tabac et la quasi-absence de taxation du vin ont privé l’outil fiscal de l’essentiel de son efficacité sanitaire.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 b) Un impact différencié selon les filières
 
@@ -1009,7 +971,6 @@ Alors que l’essentiel de la production est orienté vers l’export, le coût 
 [^2]: 2 France Stratégie, Pour une alimentation saine et durable, Analyse des politiques de l’alimentation en France, septembre 2021. 3 Selon France AgriMer, cette dégradation est multifactorielle. Elle s’explique notamment par le coût de la main d’œuvre, globalement plus élevé que dans les autres pays européens, par une perte de compétitivité et par l’environnement fiscal et réglementaire. Voir France AgriMer, Compétitivité des filières agroalimentaires françaises, Caractériser et comprendre la dégradation du solde commercial et l’érosion de la compétitivité des filières agricoles et agroalimentaires ces dix dernières années, 2021.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Le marché des vins et spiritueux connaît par ailleurs des transformations profondes, en particulier une tendance très marquée à la déconsommation depuis les années 1960. La consommation de vin en France a ainsi diminué de 70 % en 60 ans1. Cette tendance n’est pas propre à la France, elle s’observe plus généralement au niveau européen.
 
@@ -1034,7 +995,6 @@ D’autres filières de l’agroalimentaire sont susceptibles d’être concern�
 [^3]: 3 Fabrice Etilé (dir.), Effets économiques et épidémiologiques de politiques de prix des boissons alcoolisées, rapport de recherche avec le soutien financier de l’INCa et de la Mildeca, août 2022. 4 Correspondant à une augmentation de 60,4 % du montant global des taxes actuelles.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 (2) Dans le cas du tabac, un impact qui concerne essentiellement les
 
@@ -1055,7 +1015,6 @@ On pourrait a priori supposer que les hausses de la fiscalité des produits du t
 [^1]: 1 Le chiffres d’affaires du marché du tabac s’établit à 21,6 milliards d’euros en 2021 (Observatoire français des drogues et des tendances addictives, Tabagisme et arrêt du tabac en 2021, avril 2022).
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Toutefois, il résulte du mécanisme de la « remise »1 qu’une augmentation du prix du tabac se traduit normalement par une augmentation des bénéfices des buralistes sur la vente des produits du tabac2. Par ailleurs, les produits du tabac représentent moins de la moitié des ventes des buralistes3 et une part bien plus faible de leurs marges4. L’impact de la hausse du prix du tabac sur les bénéfices des buralistes, indirect et difficilement chiffrable, vient essentiellement du fait que le tabac joue le rôle de « produit d’appel ».
 
@@ -1074,7 +1033,6 @@ Cet argument trouve un écho particulier dans un contexte d’augmentation spect
 [^5]: 5 Le commerce illégal désigne la contrebande et la contrefaçon. En dehors du réseau des buralistes, certains achats peuvent être réalisés dans un cadre légal : il s’agit des achats transfrontaliers et en duty free, sous réserve du respect des seuils autorisés.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Les saisies de tabac par la Douane
 
@@ -1093,7 +1051,6 @@ Le cabinet de conseil KPMG3 réalise depuis 2006 une étude annuelle très médi
 [^5]: 5 Un « avis important » au début du rapport de KPMG indique : « Nous nous sommes assurés, dans la mesure du possible, que les informations présentées dans ce rapport étaient cohérentes avec les sources d’informations utilisées, mais nous n’avons pas cherché à établir la fiabilité des sources d’informations par référence à d’autres éléments de preuve. Nous nous sommes appuyés sur et avons supposé, sans vérification indépendante, l’exactitude et l’exhaustivité des informations disponibles auprès de sources publiques et tierces » (traduction des rapporteures).
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 La méthodologie du rapport annuel de KPMG pour Philip Morris
 
@@ -1118,7 +1075,6 @@ Ces estimations sont contestées, tant par la direction générale des finances 
 [^6]: 6 CNCT, Lutter contre le commerce illicite de tabac en France – Un enjeu sanitaire, fiscal, sécuritaire et informationnel, 2022.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Par ailleurs, l’augmentation de la contrebande observée en 2020 selon le « rapport KPMG » ne s’explique pas par une modification des comportements, mais par un décret faisant passer au 1er août 2020 de quatre à une le nombre de cartouches pouvant être ramenées par un particulier pour son usage personnel1. À la suite d’une décision de 2023 du Conseil d’État, jugeant le nouveau plafond contraire au droit communautaire2, un décret3 a supprimé tout plafond, préférant retenir un ensemble de critères4 permettant d’apprécier le caractère personnel de la consommation.
 
@@ -1137,7 +1093,6 @@ Une mission d’information de la commission des finances de l’Assemblée nati
 [^6]: 6 Éric Woerth et Zivka Park, rapport de la mission d’information relative à « l’évolution de la consommation de tabac et du rendement de la fiscalité applicable aux produits du tabac pendant le confinement et aux enseignements pouvant en être tirés », rapport d’information n° 4498 (XVe législature), 29 septembre 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 du printemps 20201, cette période permet en effet d’observer en situation réelle le report sur les buralistes français des achats de tabac habituellement réalisés sur le marché parallèle. Selon la mission, le volume des achats réalisés sur le marché parallèle – incluant les achats transfrontaliers légaux – serait compris entre 14 % et 17 % de la consommation totale de tabac (entre 9 % et 12 % de la consommation totale de cigarettes manufacturées). Elle estime le montant des pertes fiscales associées entre 2,5 et 3 milliards d’euros par an.
 
@@ -1154,7 +1109,6 @@ Une récente enquête déclarative de l’OFDT réalisée auprès de fumeurs ind
 [^5]: 5 Comité national contre le tabagisme, Lutter contre le commerce illicite de tabac en France – Un enjeu sanitaire, fiscal, sécuritaire et informationnel, 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Répartition (en %) des lieux d’achat déclarés du dernier paquet de cigarettes
 
@@ -1175,7 +1129,6 @@ La présentation par l’industrie du tabac de ses estimations du marché parall
 Les graphiques ci-après synthétisent les principales données disponibles, selon qu’on les exprime en part du nombre total de cigarettes vendues ou en milliards de cigarettes.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Principales estimations du marché parallèle, en part et en nombre total de
 
@@ -1194,7 +1147,6 @@ En effet, si l’on raisonne en milliards de cigarettes vendues (graphique de dr
 Il s’agirait donc, en supposant que les estimations de l’industrie du tabac soient exactes, de comprendre les raisons de la hausse éventuelle du marché parallèle en 2021 et 2022 (alors que l’augmentation de la fiscalité a été réalisée, on le rappelle, en 2018-2020). La modification de la répartition entre marché transfrontalier et contrebande résultant des nouvelles règles applicables au 1er août 2020 dans le cas du commerce transfrontalier (cf. supra) rend la lecture des chiffres difficile. Par ailleurs, l’importance des corrections effectuées chaque année par KPMG aux données transmises par les industriels du tabac sur l’estimation du commerce transfrontalier (cf. encadré supra) conduit à s’interroger sur la part de cette évolution pouvant résulter de simples changements méthodologiques.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 d) Des inquiétudes soutenues par un défaut d’évaluation de l’impact de telles
 
@@ -1219,7 +1171,6 @@ Selon une première étude, la disparition de toute consommation nocive d’alco
 [^1]: 1 Dans le cas des boissons alcoolisées, on peut toutefois mentionner l’étude précitée de 2022 réalisée sous la direction de Fabrice Etilé.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Une deuxième étude1, à partir d’une évaluation du programme national de lutte contre le tabagisme en France, évalue à 19 800 ETP supplémentaires disponibles par an le gain résultant d’une réduction de la prévalence du tabagisme située entre 24 % et 17,5 % sur la période de 2023 à 2050 (scénario central).
 
@@ -1240,7 +1191,6 @@ L’inflation accentue la pression sur les budgets des ménages. Or, l’aliment
 [^2]: 2 OCDE, The Heavy Burden of Obesity – the economics of prevention, OECD Health Policy Studies, 2019. 3 C’est-à-dire la perte de productivité au travail liée à la pathologie. 4 Source : Insee, enquête Budget de famille 2017 ; Pierre-Yves Cusset, Ana Gabriela Pradra-Aranguren et Alain Trannoy, « Les dépenses pré-engagées : près d’un tiers des dépenses des ménages en 2017 », La Note d’analyse, n° 102, France Stratégie, août 2021, 12 p. 5 Note de conjoncture de l’Insee, décembre 2023.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Les inégalités de revenus reflètent en outre des différences marquées dans le modèle de consommation alimentaire des ménages, les fruits et légumes étant relativement plus consommés par les ménages les plus aisés, et les boissons de type sodas, davantage par les ménages les moins aisés. Des données de consommation précises sont présentées en annexe du dernier Programme national nutrition santé (PNNS)2.
 
@@ -1259,7 +1209,6 @@ Le mécanisme anti-redistributif est le même concernant l’alcool et le tabac.
 [^3]: 3 Françoise Cartron, Jean-Luc Fichet, Vers une alimentation durable : un enjeu sanitaire, social, territorial et environnemental majeur pour la France, rapport d’information n° 476 (2019-2020), délégation sénatoriale à la prospective, 28 mai 2020. 4 Fabrice Etilé, Céline Bonnet, Chantal Julia, Sébastien Lecocq, Valérie Orozco, Christine Boizot-Szantaï, Mathilde Touvier, Effets économiques et épidémiologiques de politiques de prix de boissons alcoolisées, étude réalisée avec le soutien de l’INCa et de la Mildeca, août 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Concernant le tabac, l’effet anti-redistributif se trouve renforcé par le fait que le tabagisme affecte davantage les catégories socio-professionnelles les plus vulnérables : la prévalence du tabagisme quotidien s’élève ainsi à 33,3 % pour les personnes du premier tercile en termes de revenus et à 18 % pour celles du tercile le plus élevé ; elle avoisine les 44 % pour les chômeurs1.
 
@@ -1280,7 +1229,6 @@ Toutefois, les études menées sur les différentes expériences de taxation com
 [^3]: 3 World Bank, Taxes on sugar-sweetened beverages: International evidence and experiences, 2020.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Concernant l’alcool, les taux de répercussion varient aussi fortement selon la catégorie d’alcool et notamment, selon la gamme de qualité. Des études menées dans les pays de l’OCDE sur la période 2003-2016 ont démontré que les taxes d’accise sur le vin ont été sur-transmises dans les prix (+ 240 %), de même que pour certains spiritueux (+ 171 % pour le cognac), alors qu’elles ont été répercutées à un taux proche de 100 % pour les autres alcools1.
 
@@ -1293,7 +1241,6 @@ Dans le secteur de l’alimentation, l’UFC-Que choisir dénonce l’opacité d
 [^1]: 1 Ce Shang, Anh Ngo, Frank J. Chaloupka, « The pass-through of alcohol excise taxes to prices in OECD countries », European Journal of Health Economics, août 2020, p. 855–867. 2 L’indexation est désormais fixée en référence au niveau d’inflation de l’année précédente (N-1) et non plus de l’année N-2, pour éviter un décalage dans l’évolution du prix du paquet de cigarettes à raison de la progression de l’inflation entre 2022 et 2023. 3 L’augmentation de 50 centimes correspond à une inflation de 4,5 % pour un paquet de cigarettes vendu 11 euros qui passe à 11,50 euros. Philip Morris a donc profité de cette hausse pour augmenter ses marges.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 De ce point de vue, la transparence des marges des distributeurs est une question qui mériterait d’être objectivée. Dans un souci d’information du consommateur et une optique d’évolution des comportements de consommation, l’Observatoire de la formation des prix et des marges des produits alimentaires pourrait procéder à l’analyse des taux de marges par catégorie de produits pour chaque industriel.
 
@@ -1314,7 +1261,6 @@ Entre 2002 et 2004, la quantité moyenne de cigarettes mises à la consommation 
 [^1]: 1 S. Cnossen, « Tobacco taxation in the European Union », CESIFO Working Paper n° 1718, 2006. https://www.cesifo.org/DocDL/cesifo1_wp1718.pdf
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Toutefois, l’OFDT relève qu’entre 2020 et 2021, les ventes de cigarettes et de tabac à rouler ont respectivement diminué de 6,9 % et 8,4 %, tandis que sur la même période, la part de marché des autres produits du tabac a augmenté de 4,8 %. Ces derniers produits représentent désormais 5,6 % des volumes vendus, soit leur plus haut niveau historique1. L’OFDT en conclut que « les stratégies de report longtemps observées entre cigarette et tabac à rouler se font désormais vers les autres produits du tabac […] souvent moins taxés et moins chers, tandis que le différentiel de prix entre tabac à rouler et cigarettes manufacturées se réduit. En 2021, une cigarette (1 g) de la marque la plus vendue coûte ainsi 0,53 € contre 0,49 € pour 1 gramme de tabac à rouler. En 2011, les prix au gramme étaient respectivement de 0,30 € contre 0,18 € ».
 
@@ -1327,7 +1273,6 @@ D’importants effets de substitution peuvent également exister sur le marché 
 [^1]: 1 M.-A. Douchet, Tabagisme et arrêt du tabac en 2021, OFDT, avril 2022. 2 Fabrice Etilé, Céline Bonnet, Chantal Julia, Sébastien Lecocq, Valérie Orozco, Christine Boizot-Szantaï, Mathilde Touvier, Effets économiques et épidémiologiques de politiques de prix de boissons alcoolisées, rapport réalisé avec le soutien de l’INCa et de la Mildeca, août 2022.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 L’élargissement de l’assiette fiscale aux produits considérés comme également néfastes pour la santé et dont les pouvoirs publics souhaitent décourager la consommation peut permettre d’éviter les effets de substitution indésirables. Toutefois, plus l’assiette fiscale est large, plus l’effet anti-redistributif peut s’avérer pesant.
 
@@ -1344,7 +1289,6 @@ Il convient dans ce cadre de veiller à préserver la capacité des ménages à 
 [^1]: 1 Allcott H., Lockwood B., Taubinsky D., Should We Tax Sugar-Sweetened Beverages? An Overview of Theory and Evidence, National Bureau of Economic Research, 2019.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 ## II. LA FISCALITÉ, UN OUTIL DIVERSEMENT MOBILISÉ EN APPUI AUX
 
@@ -1384,7 +1328,6 @@ Le prix de vente des différents produits est fixé par les fabricants et homolo
 - la « remise », qui constitue la rémunération du buraliste et dont le taux est actuellement de 10,19 % ;
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 - l’accise sur les produits du tabac, égale soit à un minimum de perception, soit à la somme du prix de vente multiplié par le taux de l’accise et du tarif de l’accise. Les minima, taux et tarifs diffèrent selon la catégorie fiscale1. Les minima et tarifs sont indexés chaque 1er janvier sur l’inflation par arrêté. La LFSS 2023 a supprimé la disposition selon laquelle leur évolution annuelle ne pouvait excéder 1,8 %2 ;
 
@@ -1416,7 +1359,6 @@ Celui-ci est d’environ 12,5 euros, dont 8,5 euros d’accise (taux en % du pri
 [^1]: 1 Cigares et cigarillos, cigarettes, tabac à rouler, tabacs à chauffer commercialisés en bâtonnets, autres tabacs à chauffer, autres tabacs à fumer ou à inhaler après avoir été chauffés, tabacs à priser, tabacs à mâcher. 2 Elle prévoit en outre que la fiscalité du tabac est dorénavant liée à l’inflation de l’année précédente (et non plus à celle de l’année n-2), à partir de la prévision de l’indice des prix figurant dans le rapport économique, social et financier (Refs) joint au projet de loi de finances pour l’année de la révision. 3 Le prix de vente étant par nature TTC, la TVA qui s’applique est égale au taux normal de TVA (ici, 20 %, soit 0,2) divisé par la somme de 1 et du taux normal (ici, 1+0,2=1,2).
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Il en résulte que la France fait partie des six États couverts par les statistiques de l’OCDE où le prix du paquet de cigarettes est le plus élevé1. En Europe, seuls le Royaume-Uni et l’Irlande ont des tarifs supérieurs (cf. annexe III).
 
@@ -1435,7 +1377,6 @@ L’interdiction de fumer dans les lieux à usage collectif étant en pratique p
 [^1]: 1 Ces six États sont les suivants (2020) : Nouvelle-Zélande (20,4 dollars PPA), Australie (19,8 dollars PPA), Irlande (17,3 dollars PPA), Singapour (16,6 dollars PPA), Royaume-Uni (14,9 dollars PPA), France (13,2 dollars PPA). 2 Loi n° 91-32 du 10 janvier 1991 relative à la lutte contre le tabagisme et l’alcoolisme. 3 Ces dispositions figurent actuellement à l’article L. 3512-5 du code de la santé publique, selon lequel « est considérée comme propagande ou publicité indirecte la propagande ou la publicité en faveur d’un organisme, d’un service, d’une activité, d’un produit ou d’un article autre que le tabac, un produit du tabac ou un ingrédient défini à l’article L. 3512-2 lorsque, par son graphisme, sa présentation, l’utilisation d’une marque, d’un emblème publicitaire ou un autre signe distinctif, elle rappelle le tabac, un produit du tabac ou un ingrédient défini à l’article L. 3512-2 ». 4 Consistant par exemple à vendre des vêtements. 5 Le décret 92-478 du 29 mai 1992, qui déterminait les conditions d’application de l’interdiction de fumer prévue par l’article 16 précité, précisait que celle-ci valait pour « tous les lieux fermés et couverts accueillant du public ou qui constituent des lieux de travail ». En pratique, c’était la règle inverse qui prévalait : l’interdiction de fumer ne s’appliquait que dans les emplacements expressément réservés aux non-fumeurs. 6 Dans le cas des lieux « de convivialité » (débits de boissons, hôtels, restaurants, débits de tabac, casinos, cercles de jeux et discothèques), la date d’application de la mesure a été fixée au 1er janvier 2008.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Plus récemment, ont été instaurés :
 
@@ -1458,7 +1399,6 @@ Ce taux est à peu près stable depuis les années soixante, la France n’ayant
 [^1]: 1 Selon l’INCa, « le risque de développer une maladie liée au tabagisme est lié au nombre de cigarettes fumées chaque jour mais surtout à la durée pendant laquelle on a fumé ». De même, selon Santé publique France, « l’objectif principal des mesures de prévention du tabagisme telles que la hausse de la fiscalité est moins d’obtenir une baisse du nombre de cigarettes fumées que des arrêts du tabac. En effet, la durée du tabagisme a un impact majeur sur le risque de cancer, tandis que les quantités fumées quotidiennement ont un impact bien moindre sur ce même risque » (réponse aux rapporteures). 2 Dans le cas de la France, la stabilité globale du tabagisme depuis les années soixante ne doit pas dissimuler une évolution de la prévalence respective des femmes et des hommes, qui serait passée entre 1960 et 2003 de 11 % à 22 % pour les femmes et de 57 % à 30 % pour les hommes (Catherine Hill, Agnès Laplanche, « Évolution de la consommation de cigarettes en France par sexe, 1900-2003 », Bulletin épidémiologique hebdomadaire n° 21-22/2005, Santé publique France).
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Prévalence du tabagisme (fumeurs quotidiens) parmi la population de 15 ans et
 
@@ -1483,7 +1423,6 @@ Puis, alors que la prévalence diminuait dans la quasi-totalité des pays, elle 
 [^1]: 1 Les autres États dont la prévalence est inférieure à 10 % sont l’Inde et certains États d’Amérique latine (Brésil, Pérou, Costa Rica, Mexique).
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 La France fait partie des six États dont la prévalence a le moins diminué entre 2000 et 2020. Sur la même période, 17 États ont vu leur prévalence diminuer de plus de 10 points, dont onze États européens1.
 
@@ -1504,7 +1443,6 @@ La baisse de 2016-2019 a été pour l’instant suivie d’une relative stabilit
 [^1]: 1 Grèce, Pologne, Finlande, Espagne, Estonie, Royaume-Uni, Irlande, Islande, Danemark, Pays-Bas, Norvège.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Ces courbes suggèrent la nécessité d’actions répétées pour entretenir la baisse de la prévalence du tabagisme1. En particulier, la direction générale de la santé (DGS) considère, d’une manière qui n’est qu’a priori paradoxale, que l’absence de mesure nouvelle dans le domaine de la fiscalité après les fortes hausses de prix de 2003-2004 constitue non un statu quo, mais un « retour en arrière des politiques fiscales »2.
 
@@ -1529,7 +1467,6 @@ La prévalence observée en 2020, 2021 et 2022 a été supérieure d’environ 2
 [^2]: 2 « On a pu constater que les fortes hausses de prix de 2003-2004 se sont accompagnées d’une baisse du tabagisme. Elles ont ensuite été suivies par un gel des taxes sur les produits du tabac a été décidé par le gouvernement, qui n’y mettra fin qu’en 2011, bien que des augmentations à la marge soient intervenues entre-temps. Or, la littérature internationale a répertorié de nombreux exemples dans lesquels le retour en arrière des politiques fiscales a eu comme conséquence une augmentation de la consommation » (DGS, réponse aux rapporteures). 3 Source : Marion Devaux, Alexandra Aldea, Aliénor Lerouge, Marina Dorfmuller Ciampi, Michele Cecchini, « Évaluation du programme national de lutte contre le tabagisme en France », Documents de travail de l’OCDE sur la santé n° 155, 8 juin 2023.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Prévalence du tabagisme quotidien (18-75 ans) : objectifs et prévalence observée
 
@@ -1552,7 +1489,6 @@ Comme le souligne la convention-cadre de l’OMS pour la lutte antitabac de 2003
 [^1]: 1 Protection contre l’exposition à la fumée, réglementation de la composition des produits, réglementation des informations sur les produits, conditionnement et l’étiquetage, éducation et communication, publicité, sevrage… 2 Lutte contre le commerce illicite, interdiction de la vente aux mineurs…
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 En matière d’évaluation, la pratique de l’OCDE, que la direction générale de la santé a indiqué approuver aux rapporteures1, est de chercher à évaluer l’impact sur la santé non d’un instrument particulier (comme la fiscalité), mais d’un ensemble d’instruments.
 
@@ -1575,7 +1511,6 @@ Par ailleurs, comme l’OCDE l’a confirmé aux rapporteures, il est possible q
 [^2]: 2 « Nous faisons l’hypothèse que l’augmentation du prix est poursuivie afin de maintenir les effets sur la consommation dans les années à venir. Nous ne faisons cependant pas d’hypothèse sur la manière et le niveau d’augmentation des prix. L’OMS recommande d’ailleurs de maintenir une augmentation du prix du tabac, a minima pour ajuster sur l’inflation » (réponse aux rapporteures).
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Selon l’étude de l’OCDE, ces mesures (incluant l’augmentation de la fiscalité, mais aussi le paquet neutre, la campagne annuelle « Mois sans tabac » et le remboursement des substituts nicotiniques) auraient eu pour effet de ramener la prévalence du tabagisme quotidien de 29,4 % à 24,0 % entre 2016 et 2019, et susciteraient ensuite (dans le scénario central) une diminution supplémentaire de 0,2 point par an, ramenant la prévalence à 17,5 % en 2050.
 
@@ -1594,7 +1529,6 @@ Dans le scénario central de l’OCDE, l’objectif du PNLT 2023-2027 de ramener
 Par ailleurs, la prévalence du tabagisme quotidien en 2022 (24,5 %) était analogue, voire légèrement supérieure, à son niveau de 2019 (24 %), ce qui suggère qu’on se situe plutôt à ce stade dans le scénario « pessimiste ».
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 b) Quelle efficacité respective des divers instruments mis en place entre 2016
 
@@ -1621,7 +1555,6 @@ Les études disponibles suggèrent que le paquet neutre n’a pu que légèremen
 [^1]: 1 Selon Santé publique France, « en ce qui concerne la hausse de la fiscalité en 2018-2020, l’instauration du paquet neutre et le remboursement des traitements de substitution nicotinique, il n’y a pas assez de données disponibles pour évaluer avec fiabilité leur impact » (réponse aux rapporteures). 2 D’après les données de l’OFDT. 3 Certes, le nombre de cigarettes consommées au niveau national et la prévalence du tabagisme sont deux notions distinctes. Toutefois, la prévalence du tabagisme quotidien a baissé de 13 % sur la période 2016-2020 (passage de 29,3 % à 25,5 %). La diminution du nombre de cigarettes consommées au niveau national n’a donc pas simplement résulté de celle du nombre moyen de cigarettes consommées par les fumeurs, mais aussi assez largement de celle du nombre de fumeurs.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Il n’en est pas moins vraisemblable qu’en supprimant un élément essentiel du marketing il contribue à la baisse constatée du tabagisme chez les jeunes, et a donc un impact substantiel à long terme.
 
@@ -1652,7 +1585,6 @@ Ils sont pris en charge partiellement depuis 2007 et totalement depuis le 1er ja
 [^1]: 1 Santé publique France, « Perception du paquet de cigarettes par les fumeurs avant et après la mise en place du paquet neutre », Études et enquêtes, janvier 2019. 2 Ann McNeill, Shannon Gravely, Sara C. Hitchman, Linda Bauld, David Hammond, Jamie Hartmann-Boyce, « Tobacco packaging design for reducing tobacco use (Review) », Cochrane Database of Systematic Reviews, 2017.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 - depuis le 1er janvier 2019, le forfait est remplacé par un remboursement classique de 65 %, le reste à payer étant généralement pris en charge par la complémentaire santé.
 
@@ -1684,7 +1616,6 @@ Quelques calculs simples suggèrent que le remboursement des substituts nicotini
 Leur impact indirect (augmentation de l’incitation à cesser de fumer…) est toutefois difficile à évaluer.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 L’impact direct du remboursement des substituts nicotiniques et de la campagne « Mois
 
@@ -1707,7 +1638,6 @@ Selon Santé publique France, le « Mois sans tabac » serait à l’origine d�
 [^1]: 1 Selon une récente « revue Cochrane » portant sur les principales études existant au niveau international, le taux de succès, d’environ 4 % sans soutien ou avec un simple soutien comportemental, serait de 6 % avec un substitut nicotinique (Nicola Lindson, Ailsa R. Butler, Hayden McRobbie, Chris Bullen, Peter Hajek, Rachna Begh, Annika Theodoulou, Caitlin Notley, Nancy A Rigotti, Tari Turner, Jonathan Livingstone-Banks, Tom Morris, Jamie Hartmann-Boyce, « Electronic cigarettes for smoking cessation », Cochrane Database of Systematic Reviews, 2024, n° 1). 2 500 000 utilisateurs supplémentaires de TNS × taux de sortie majoré de 2 points/50 millions d’adultes × 100. 3 Selon l’OCDE, en 2023-2050, les années de vie et les années de vie corrigées des incapacités (AVCI) gagnées, de respectivement 644 000 et 1 040 000 pour l’ensemble des mesures prises en 2016-2020, seraient de respectivement 107 000 et 149 000 pour le seul « Mois sans tabac ». 4 Prévalence du tabagisme quotidien de 25 % × 30 % de tentatives d’arrêt × augmentation de 4 % de ces tentatives × 5 % de succès des tentatives.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 B. L’ABSENCE, NOTAMMENT SUR LE PLAN FISCAL, DE RÉELLE
 
@@ -1736,7 +1666,6 @@ Consommation de boissons alcoolisées
 Source : Alice Cochard, Sébastien Oparowski, Les dépenses des ménages en boissons depuis 1960, Insee première n° 1794, février 2020 (b) Une consommation d’alcool divisée par plus de 2 depuis 1970
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Une évolution analogue s’observe dans le cas de la consommation d’alcool pur, comme le montre le graphique ci-après.
 
@@ -1755,7 +1684,6 @@ Malgré cette forte diminution, la France demeure parmi les États dont la conso
 Ainsi, parmi les 49 États couverts par les statistiques de l’OCDE, seuls trois avaient en 2019 une consommation par habitant supérieure, comme le montre le tableau ci-après.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Les dix États consommant le plus d’alcool par habitant, selon l’OCDE (2019)
 
@@ -1790,7 +1718,6 @@ Malgré cette diminution globale de la consommation de boissons alcoolisées, de
 Ainsi, selon Santé publique France, en 2017, 10 % des 18-75 ans consommaient 58 % de l’alcool, comme le montre le graphique ci-après.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Distribution de la quantité d’alcool consommée dans l’année parmi les
 
@@ -1807,7 +1734,6 @@ Schématiquement, les boissons alcooliques sont soumises aux droits sur les alco
 Les tarifs sont définis selon une nomenclature complexe, synthétisée en annexe II au présent rapport.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Dans le cas des droits, celle-ci comprend douze catégories : celles-ci comprennent, outre le vin (dénommé « vin tranquille »), la bière de plus de 2,8 % de degré alcoométrique et les « autres alcools » (correspondant essentiellement aux spiritueux), des catégories spécifiques pour, par exemple, le mousseux, le cidre, les liqueurs, la bière fabriquée par de petites brasseries, le rhum des départements d’outre-mer, etc. La loi de finances pour 2024 a remplacé le droit réduit des petits bouilleurs de cru par une exonération totale.
 
@@ -1834,7 +1760,6 @@ Le produit est de plus de 4 milliards d’euros, dont 0,7 milliard d’euros pou
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 (1) Une taxation du verre d’alcool pur élevée pour les spiritueux, moyenne
 
@@ -1855,7 +1780,6 @@ La taxation d’un litre de boisson est quant à elle de respectivement 4 centim
 [^1]: 1 Plus de 10 % de cette quantité se retrouve dans le sang. Le corps humain comprenant environ 5 litres de sang, chaque verre consommé fait augmenter le taux d’alcoolémie de plus de 0,2 gramme par litre de sang. En France, il est interdit de conduire avec un taux supérieur ou égal à 0,5 gramme par litre de sang, ce qui correspond donc à environ deux verres. En une heure, ce taux baisse d’environ 0,10 gramme par litre de sang. (Source : Sécurité routière.) 2 D’autres États recourent à des définitions légèrement différentes (par exemple, le Royaume-Uni retient parfois une définition de l’unité standard de 10 ml, soit environ 8 grammes).
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Taxation d’un verre standard d’alcool (10 g) pour les trois principaux
 
@@ -1893,7 +1817,6 @@ Ainsi, la fiscalité de l’alcool correspond en France à une aide de plusieurs
 [^1]: 1 Droits sur les vins, cidres, poirés et hydromels. 2 De manière analogue, on calcule que les alcools forts, trois fois plus taxés que la bière par verre standard, pour un produit de près de 3 milliards d’euros (dont 2,2 milliards d’euros de droits et 0,7 milliard d’euros de cotisation) seraient surtaxés d’environ 2 milliards d’euros. 3 La bière est trois fois moins taxée par verre standard que les alcools forts, pour un produit d’environ 1 milliard d’euros.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 (3) Du fait du plafonnement de la revalorisation annuelle, une fiscalité
 
@@ -1914,7 +1837,6 @@ On rappelle qu’un litre de vin est taxé 4 centimes, soit 3 centimes pour une 
 [^1]: 1 Selon l’Insee, l’inflation hors tabac en moyenne annuelle a été de 5,3 % en 2022 et 4,8 % en 2023. 2 En supposant une inflation de 2,5 % en 2024. 3 Article L. 313 19 du code des impositions sur les biens et services. 4 Article L. 245-9 du code de la sécurité sociale. 5 L’article 15 de la LFSS 2023 a supprimé la disposition selon laquelle l’évolution annuelle des tarifs et du minimum de perception ne pouvait excéder 1,8 %. Elle prévoit en outre que la fiscalité du tabac est dorénavant liée à l’inflation de l’année précédente (et non plus à celle de l’année n-2), à partir de la prévision de l’indice des prix figurant dans le rapport économique, social et financier (Refs) joint au projet de loi de finances pour l’année de la révision. 6 Lors de l’examen du PLFSS 2024, trois amendements identiques tendant à supprimer ce plafonnement ont été examinés, portant les numéros 448 rect. bis (Mme Guillotin), 1015 rect. ter (M. Henno) et 1101 rect. bis (Mme Canalès). Après que la commission des affaires sociales avait demandé l’avis du Gouvernement, celui-ci a donné un avis défavorable, et ces trois amendements n’ont pas été adoptés.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 b) L’absence d’avancée notable depuis la « loi Évin » de 1991, par ailleurs
 
@@ -1941,7 +1863,6 @@ La loi Évin a également interdit le parrainage, la vente aux mineurs de moins 
 [^4]: 4 Selon l’article L. 3323-3 du code de la santé publique, « est considérée comme propagande ou publicité indirecte la propagande ou publicité en faveur d’un organisme, d’un service, d’une activité, d’un produit ou d’un article autre qu’une boisson alcoolique qui, par son graphisme, sa présentation, l’utilisation d’une dénomination, d’une marque, d’un emblème publicitaire ou d’un autre signe distinctif, rappelle une boisson alcoolique ».
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 (2) L’absence d’avancées notables depuis la loi Évin
 
@@ -1964,7 +1885,6 @@ Le principal enjeu porte sur l’autorisation par la loi dite « HPST »5 de la 
 [^2]: 2 Cour des comptes, Les politiques de lutte contre les consommations nocives d’alcool, rapport public thématique – évaluation d’une politique publique, juin 2016. 3 Les objectifs en matière de lutte contre le tabagisme ont été fixés successivement par le programme national de réduction du tabagisme (PNRT) 2014-2019 puis par les programmes nationaux de lutte contre le tabac (PNLT) 2018-2022 et 2023-2027. 4 Cette stratégie porte également sur le tabac, les drogues illégales, les usages abusifs de jeux d’argent et de hasard ou des outils numériques. 5 Article 97 de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires, inséré par l’Assemblée nationale avec un avis favorable du Gouvernement (amendement de Jacques Domergue).
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Les seules interdictions1 concernent les services destinés à la jeunesse et ceux édités par certaines entités sportives ainsi que la publicité « intrusive » ou « interstitielle »2. La publicité doit par ailleurs respecter les règles de droit commun, comme la limitation de son contenu à certains éléments objectifs et la présence obligatoire d’un message précisant que l’abus d’alcool est dangereux pour la santé. Le parrainage est interdit.
 
@@ -1985,7 +1905,6 @@ La loi Évin a interdit la vente et la distribution de boissons alcooliques à l
 [^1]: 1 Selon l’article L. 3323-2 du code de la santé publique, la publicité, directe ou indirecte, en faveur des boissons alcooliques, est autorisée « sur les services de communications en ligne à l’exclusion de ceux qui, par leur caractère, leur présentation ou leur objet, apparaissent comme principalement destinés à la jeunesse, ainsi que ceux édités par des associations, sociétés et fédérations sportives ou des ligues professionnelles au sens du code du sport, sous réserve que la propagande ou la publicité ne soit ni intrusive ni interstitielle ». 2 Comme une publicité apparaissant au cours du visionnage d’une vidéo. 3 Loi n° 2023-451 du 9 juin 2023 visant à encadrer l’influence commerciale et à lutter contre les dérives des influenceurs sur les réseaux sociaux. 4 Alors Association nationale de prévention en alcoologie et addictologie. 5 Tribunal judiciaire de Paris, 5 janvier 2023, RG 22/57472.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Un arrêt du Conseil d’État ayant annulé un décret permettant des dérogations préfectorales1, l’article 21 de la loi de finances rectificative pour 19982, inséré par le Sénat avec l’avis défavorable du Gouvernement, permet au préfet d’accorder ponctuellement des dérogations. L’article 18 de la loi de finances pour 20013 a transféré cette faculté d’accorder une dérogation au maire, ce qui selon la Cour des comptes4 « facilite son obtention et limite son contrôle ».
 
@@ -2010,7 +1929,6 @@ Cet amendement avait suscité l’opposition de la présidente de la Mildeca, du
 [^7]: 7 « Le Parlement et le Gouvernement n’ont pas été sensibles aux vives réactions qu’avait suscitées la première présentation de l’amendement dans le projet de loi pour la croissance, l’activité et l’égalité des chances économiques que le Conseil constitutionnel avait finalement considéré comme un cavalier législatif. Ces réactions publiques émanaient de la présidente de la Mildeca, du directeur général de l’INPES, de la présidente de l’INCa et de l’ensemble des sociétés savantes qui avaient estimé que « rien dans le texte de l’amendement ouvrant ces exceptions n’exclut les contenus incitatifs à la consommation et les supports destinés à la
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 (4) Le principal problème : le faible respect de la loi Évin
 
@@ -2037,7 +1955,6 @@ jeunesse » (Cour des comptes, Les politiques de lutte contre les consommations 
 [^3]: 3 Addictions France, Les magasins vendent de l’alcool aux mineurs en toute impunité, octobre 2021 (achats-tests effectués par des mineurs dans des supérettes, supermarchés et hypermarchés dans le Finistère et en Loire-Atlantique).
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 C. UNE FISCALITÉ NUTRITIONNELLE ENCORE BALBUTIANTE
 
@@ -2058,7 +1975,6 @@ Le tarif de la contribution s’échelonne sur quinze paliers compris entre 3,17
 [^1]: 1 Le barème prévu par l’article 1613 ter du code général des impôts est reproduit ci-après.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 <!-- tableau id=p087-t119 pages=87 -->
 - **Titre** : Tarif de la contribution sur les boissons contenant des sucres ajoutés
@@ -2091,7 +2007,6 @@ Les contributions sur les boissons contenant des sucres ajoutés et sur les bois
 Depuis le 1er janvier 2019, le recouvrement et le contrôle de ces deux contributions sont assurés par la direction générale des finances publiques, dans un souci d’homogénéisation des circuits de recouvrement et de contrôle, et pour renforcer la lutte contre la fraude fiscale.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 <!-- tableau id=p088-t137 pages=88 -->
 - **Titre** : Montants recouvrés de la « taxe soda » de 2018 à 2023
@@ -2121,7 +2036,6 @@ De cette étude, l’Anses a conclu « qu’il n’existe pas d’élément prob
 [^1]: 1 Anses, Évaluation des bénéfices et des risques nutritionnels des édulcorants intenses, Rapport d’expertise collective, janvier 2015. 2 L’Inserm rappelle que l’aspartame et l’acésurlfame-K ont un pouvoir sucrant 200 fois supérieur à celui du saccharose, et 600 fois supérieur pour le sucralose.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 D’autres études plus récentes indiquent un lien entre la consommation d’édulcorants de synthèse et un risque accru de cancer1.
 
@@ -2146,7 +2060,6 @@ En deuxième lieu, la taxe a conduit certains industriels à reformuler la compo
 [^1]: 1 Charlotte Debras et al., « Artificial sweeteners and cancer risk: Results from the NutriNet-Santé population-based cohort study », PLOS Medicine, 24 marcs 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Le projet « soda tax » conclut à un effet de reformulation limité de la nouvelle taxe sur les boissons à sucres ajoutés1. Au total, sur la période 2014-2019, 69 reformulations à la baisse ont été identifiées, soit 12 % des produits concernés par la taxe. Mais seules 26 baisses apparaissent significatives, c’est-à-dire supérieures à 2 milligrammes pour 100 millilitres, seuil autorisant le changement de catégorie fiscale au sens de la réforme de la LFSS pour 2018. Ces reformulations ont été principalement opérées en 2018 et se poursuivent en 2019.
 
@@ -2163,7 +2076,6 @@ Les recettes fiscales associées à cette taxe n’ont cessé d’augmenter depu
 [^2]: 2 Cour des comptes, La prévention et la prise en charge de l’obésité, communication à la Commission des affaires sociales de l’Assemblée nationale, novembre 2019.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Des expériences de fiscalité nutritionnelle en progression dans le monde
 
@@ -2178,7 +2090,6 @@ Rappelons que la France a été l’un des premiers pays à expérimenter la mis
 L’évolution globale constatée à l’échelle internationale en faveur de la diffusion de politiques de taxation des boissons sucrées traduit un consensus des opinions publiques et des gouvernements, d’une part sur les finalités de santé publique poursuivies via la moindre consommation de certains produits, d’autre part sur la pertinence de l’outil fiscal pour réduire ces consommations. Les revues de littérature internationale soulignent en effet l’intérêt de cet outil et l’Organisation mondiale de la santé recommande d’y recourir pour prévenir le surpoids et l’obésité, diverses pathologies chroniques comme les maladies cardio-vasculaires ou le diabète de type 2, ainsi que les cancers.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 En revanche, peu de pays ont décidé de mettre en œuvre des taxes à visée comportementale sur des produits alimentaires autres que les boissons. En effet, les taxes ciblant des aliments de faible qualité nutritionnelle demeurent rares, en raison des difficultés de mise en œuvre auxquelles elles sont associées et de leur ciblage qui peut conduire à renchérir le prix de biens considérés comme de première nécessité (par exemple, le beurre).
 
@@ -2195,7 +2106,6 @@ En France, la volonté portée par ce concept trouve à s’incarner dans la Str
 [^1]: 1 Anikó Bíró, « Did the junk food tax make the Hungarians eat healthier? », Food Policy 2015; 54: 107–15.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 a) Des démarches d’engagement volontaires pour tenter de mobiliser les
 
@@ -2222,7 +2132,6 @@ Les données les plus récentes de l’Oqali montrent que l’utilisation du Nut
 [^2]: 2 Oqali, Suivi du Nutri-Score, bilan annuel, édition 2023.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Pourtant, les représentants du secteur de l’industrie agro-alimentaire sont globalement opposés à la mise en œuvre d’un étiquetage nutritionnel obligatoire, comme en attestent les discussions à l’échelle européenne et les oppositions qu’elles cristallisent. Les fabricants des produits les moins favorables à la santé n’ont en effet aucune incitation à afficher clairement le bilan de la composition nutritionnelle de leurs produits.
 
@@ -2237,7 +2146,6 @@ Une étude récente de l’Oqali1 fait le constat d’une diminution importante 
 [^1]: 1 Oqali, Boissons rafraichissantes sans alcool – évolution de l’offre et de la qualité nutritionnelle entre 2010, 2019 et 2023, mars 2024.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 À titre d’illustration, parmi les évolutions significatives entre 2010 et 2019, on peut relever une diminution de 4,3 grammes de sucres pour volume de 100 ml pour les colas sucrés et édulcorés, soit une baisse de 45 %, ou une diminution de 1,8 gramme de sucres pour 100 millilitres dans les eaux aromatisées sucrées et édulcorées, soit une baisse de 26 %. Cette évolution n’est toutefois pas uniforme car le taux de sucres a fortement augmenté dans d’autres boissons, par exemple les boissons au thé sucrées et édulcorées (+2,4 g / 100 ml soit +121 %). De même, le taux de sucres dans les boissons énergisantes sucrées et édulcorées avait très fortement augmenté depuis 2010, même s’il connaît une diminution entre 2013 et 2019.
 
@@ -2252,7 +2160,6 @@ La loi du 20 décembre 2016 relative à la suppression de la publicité commerci
 Cette loi, qui a constitué un premier pas dans la lutte contre le marketing alimentaire vis-à-vis des publics jeunes, apparaît aujourd’hui très insuffisante, tant vis-à-vis du public qu’elle cible, trop restreint, que s’agissant du support de communication concerné, c’est-à-dire la seule télévision publique.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 ## III. UN OUTIL PERTINENT MAIS INSUFFISANT : PROPOSITIONS
 
@@ -2279,7 +2186,6 @@ Proposition n° 1 : Orienter davantage les recettes de la fiscalité comportemen
 [^2]: 2 Cour des comptes, La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2022 (ces développements figurent au A - « Clarifier et simplifier les circuits de financement » du II- « Améliorer la lisibilité et le pilotage des comptes sociaux » du Chapitre II).
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Le Fonds de lutte contre les addictions (FLCA)
 
@@ -2312,7 +2218,6 @@ Cnam : Caisse nationale de l’assurance maladie. CCMSA : Caisse centrale de de 
 Source : Mecss du Sénat, d’après l’arrêté du 25 juillet 2023 fixant la liste des bénéficiaires et les montants alloués par le fonds de lutte contre les addictions ainsi que le montant de la dotation de la branche maladie finançant le fonds de lutte contre les addictions au titre de l’année 2023
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 ## 2. Structurer une politique de prévention globale et intensifier les efforts en faveur de l’information et de la sensibilisation des consommateurs
 
@@ -2329,7 +2234,6 @@ Proposition n° 2 : Concevoir et structurer une politique de prévention globale
 [^1]: 1 Cour des comptes, Les politiques de lutte contre les consommations nocives d’alcool, rapport public thématique – évaluation d’une politique publique, juin 2016. 2 Par exemple, M. Samuel Montgermont, président de Vin & Société, a déclaré que le vin devait être traité « en insistant sur l’éducation, la formation et la promotion de la consommation responsable ». M. Jérôme Volle, vice-président de la Fédération nationale des syndicats d’exploitants agricoles, a par ailleurs souligné l’investissement de la FNSEA dans l’éducation des consommateurs, rappelant : « En 2021, notre réseau s’est impliqué dans la campagne « Un bon vin se sert avec tout, avec modération surtout », à destination du grand public et aussi des plus jeunes ». 3 HCSP, Avis relatif à la contribution du Haut conseil de la santé publique pour la future Stratégie nationale de santé, 6 mars 2023.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 ## 3. Assurer le respect des interdictions de vente aux mineurs pour le tabac et l’alcool
 
@@ -2362,7 +2266,6 @@ En effet, un phénomène majeur est la récente baisse du tabagisme chez les jeu
 [^1]: 1 La baisse annuelle de la prévalence prévue par le PNRT 2014-2019 et le PNLT 2018-2022 était de respectivement 1,2 point (2019-2024) et 1,1 point (2020-2027). 2 Alors qu’en 2011 la prévalence du tabagisme quotidien des lycéens était de 30,8 %, soit analogue à celle de la population générale, elle était en 2022 de 6,2 %.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Une augmentation du prix des produits du tabac de par exemple 5 % par an (soit 3,25 % hors inflation de 1,75 %), permettrait d’accélérer significativement cette baisse.
 
@@ -2399,7 +2302,6 @@ Selon une récente « revue Cochrane »1 réalisée à partir du suivi de plusie
 [^1]: 1 Cochrane, dont le siège est au Royaume-Uni, est une organisation à but non lucratif fournissant des informations pour la prise de décision en santé, réunies dans la « bibliothèque Cochrane » (possédée par Cochrane et publiée par l’éditeur américain Wiley). Ses revues systématiques des travaux scientifiques disponibles sur un sujet donné font référence.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Il ne serait pas possible, selon cette étude, de déterminer si les effets indésirables de la cigarette électronique sont plus fréquents ou graves que ceux des substituts nicotiniques1.
 
@@ -2420,7 +2322,6 @@ L’« étude Cochrane » précitée suggère que l’évolution des connaissanc
 [^2]: 2 Haut Conseil de la santé publique, Avis relatif aux bénéfices-risques de la cigarette électronique, 26 novembre 2021.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 Certains États ont choisi d’adopter des politiques différentes. À titre d’illustration, au Royaume-Uni, des cigarettes électroniques sont distribuées à des populations ciblées, dans une perspective de réduction des risques. En France, le professeur Lowenstein a indiqué aux rapporteures être favorable à une telle approche.
 
@@ -2445,7 +2346,6 @@ Les données suggèrent l’absence de lien entre le recours de la population d�
 [^1]: 1 54,6 % en France en 2017-2018 (selon Silvano Gallus et al., « Electronic Cigarette Use in 12 European Countries: Results From the TackSHS Survey », Journal of Epidemiology, volume 33, n° 6, 2023).
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Corrélation entre la prévalence de l’usage régulier de la cigarette électronique (2017-2018) et l’évolution de la prévalence du tabagisme quotidien depuis 2008
 
@@ -2468,7 +2368,6 @@ Le recours à la cigarette électronique semble d’autant plus devoir être env
 [^1]: 1 Première campagne « Mois sans tabac » (2016), instauration du paquet neutre (2017), première hausse de la fiscalité (2018, d’autres hausses ayant lieu en 2019 et 2020).
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 ## 2. Augmenter le prix des produits du tabac d’au moins 3,25 % par an hors inflation d’ici 2040
 
@@ -2489,7 +2388,6 @@ On observe toutefois que même s’il n’existe pas de corrélation, au sens st
 [^1]: 1 Organisation mondiale de la Santé, Rapport de l’OMS sur l’épidémie mondiale de tabagisme, 2021 – Les produits nouveaux et émergents, 2021. 2 Centers for Disease Control and Prevention (CDC), « Response to increases in cigarette prices by race/ethnicity, income, and age groups–United States, 1976–1993 », Morbidity and Mortality Weekly Report (MMWR), 31 juillet 1998 ; 47(29):605–9. Selon cet article, aux Etats-Unis, en 1976-1993, l’élasticité-prix aurait été de - 0,15 pour la prévalence et de - 0,10 pour la consommation, conduisant à une élasticité-prix totale de - 0,25. Cet ordre de grandeur est repris dans International Agency for Research on Cancer (IARC), « Effectiveness of Tax and Price Policies for Tobacco Control », IARC handbooks of cancer prevention: tobacco control, volume 14, 2011.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Impact de la croissance du prix du paquet de cigarettes sur la prévalence du
 
@@ -2506,7 +2404,6 @@ Ce taux d’augmentation de 5 % par an suppose une inflation « normale », d’
 [^1]: 1 Selon l’hypothèse d’une inflation de 1,75 % par an.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Il s’agit d’un minimum, des augmentations de prix supérieures étant parfois suggérées. Ainsi, l’Alliance contre le tabac préconise une augmentation de 10 % par an. Toutefois une telle augmentation risque de ne pouvoir être soutenue sur le long terme. Une solution intermédiaire serait de moduler la hausse de prix de 5 % par an de manière à permettre certaines années une augmentation de plus de 10 %. En effet, le précédent de 2018-2020 suggère que l’impact sur la prévalence pourrait être considérablement accru1.
 
@@ -2521,7 +2418,6 @@ Proposition n° 4 : Augmenter le prix des produits du tabac d’au moins 3,25 % 
 [^1]: 1 En 2017-2020, les prix ont augmenté d’environ 40 % au total, et la prévalence a diminué d’environ 4 points. Toutefois cela n’a pas été le cas lors de la hausse de prix de 2003-2004 (en 2003-2004, la hausse des prix, également d’environ 40 % au total, a correspondu à une baisse de la prévalence de seulement 1 point). 2 Le mécanisme de la remise est présenté en annexe II. 3 La rémunération des buralistes, ou « remise », est fixée réglementairement en proportion du prix de vente des cigarettes (elle est actuellement fixée à 10,19 %). En supposant une élasticité-prix de la demande de -0,4, une augmentation de 10 % du prix des cigarettes réduit le nombre de cigarettes vendues de 4 % et augmente le chiffre d’affaires (et donc la rémunération des buralistes) de (0,96×1,1-1)×100 = 5,6 %.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Une nouvelle augmentation de la fiscalité du tabac rendrait d’autant plus nécessaire de renforcer la lutte contre le marché parallèle.
 
@@ -2540,7 +2436,6 @@ Un sujet connexe est celui du sur-approvisionnement volontaire des pays limitrop
 [^1]: 1 Directive 2011/64/UE, relative à la structure et aux taux d’accises applicables aux produits du tabac, et article 32 de la directive 2008/118/CE, relatif aux seuils de présomption de détention de tabacs et de boissons alcoolisées à des fins commerciales. 2 Proposition de loi n° 1834 visant à appliquer le protocole de l’Organisation mondiale de la santé définissant des quotas de livraison de tabac pour empêcher les cigarettiers d’alimenter le commerce parallèle (7 novembre 2023).
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Le protocole de 2012 « Pour éliminer le commerce illicite des produits du tabac » à la
 
@@ -2567,7 +2462,6 @@ Comme précédemment indiqué, contrairement à ce qui s’est produit dans la p
 Néanmoins, la prévalence du tabagisme chez les jeunes est en fort recul. Alors qu’en 2011 la prévalence du tabagisme quotidien des lycéens était de 30,8 %, soit un taux analogue à celui observé en population générale, elle était en 2022 de 6,2 %.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Usage du tabac au lycée
 
@@ -2588,7 +2482,6 @@ C’est donc à juste titre que le PNLT 2023-2027 fixe l’objectif d’une « g
 [^4]: 4 Le second « pilier » consiste à « mieux accompagner les fumeurs vers l’arrêt du tabac, en particulier les plus modestes d’entre eux ».
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 a) Assurer le respect de l’interdiction de vente aux mineurs
 
@@ -2609,7 +2502,6 @@ Actuellement, malgré un régime s’écartant sur certains points de celui des 
 [^1]: 1 Cf. texte n° 457 de la commission mixte paritaire déposé le 21 mars 2024 et, au Sénat, le rapport n° 304 (2023-2024) de M. Khalifé Khalifé, déposé le 31 janvier 2024. 2 Article L. 3513-4 du code de la santé publique. 3 Article L. 3513-5 du code de la santé. 4 Article L. 3513-6 du code de la santé publique. 5 Concrètement, il s’agirait de réduire les arômes autorisés à des arômes de plante (tabac, menthe, menthol), et d’interdire en conséquence des arômes plus attractifs pour les jeunes (sucrés ou fruités).
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 Le véritable sujet selon les rapporteures est l’encadrement de la vente de produits contenant de la nicotine. Il convient d’aller plus loin sur de point, en interdisant la vente aux mineurs non seulement des produits du vapotage1, mais aussi des autres produits contenant de la nicotine2, et en réduisant les points de vente aux seuls bureaux de tabac et commerces spécialisés, comme suggéré par une récente proposition de loi3 de la sénatrice Alexandra Borchio Fontimp4. L’instauration d’une licence pour les commerces spécialisés pourrait en outre faciliter le contrôle.
 
@@ -2628,7 +2520,6 @@ Contrairement à ce que le suggèrent les industriels du tabac, le tabac à chau
 [^1]: 1 Dont la vente aux mineurs est déjà interdite par l’article L. 3513-5 du code de la santé publique. 2 Actuellement, la vente des billes de nicotine n’est encadrée par aucune disposition spécifique ; elles peuvent notamment être vendues aux mineurs. 3 Texte n° 459 (2023-2024) de Mme Alexandra Borchio Fontimp, déposé au Sénat le 21 mars 2024. 4 Cette proposition de loi propose en outre de confier aux débits de tabac la vente de tous les produits contenant de la nicotine autres que les produits du vapotage.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 L’affirmation des industriels du tabac selon laquelle les pouvoirs publics devraient
 
@@ -2661,7 +2552,6 @@ Comme indiqué, actuellement le vin n’est quasiment pas taxé, la bière est m
 [^1]: 1 Les industriels du tabac commercialisent ainsi IQOS (Philip Morris), Pulze (Imperial Tobacco Seita), Ploom (Japan Tobacco International), Glo (British American Tobacco). 2 Małgorzata Znyk, Joanna Jurewicz, Dorota Kaleta, « Exposure to Heated Tobacco Products and Adverse Health Effects, a Systematic Review », International Journal of Environmental Research and Public Health, 2021, 18, 6651 (traduction par les rapporteures). 3 Cyrille Isaac-Sibille, Thierry Frappé, « Les mesures récentes relatives à la « fiscalité comportementale », in Rapport d’information en conclusion des travaux du Printemps social de l’évaluation, n° 1318 (XVIe législature), commission des affaires sociales de l’Assemblée nationale, 2 juin 2023.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 « printemps social de l’évaluation » de 2023 préconise d’augmenter la fiscalité du vin1.
 
@@ -2686,7 +2576,6 @@ Le rapport d’évaluation publié en 2023 par Public Health Scotland, qui juge 
 [^1]: 1 « Proposition. Augmenter les taxes et droits d’accise sur les boissons alcooliques, comme le demande la plupart des études sur ce sujet. Compte tenu des distorsions actuelles en matière de droits d’accise, il faudrait cibler en priorité le vin, très peu taxé et dont la fiscalité est inchangée depuis plusieurs décennies (…) ». 2 Source : Jean-Baptiste Richard, Raphaël Andler, Chloé Cogordan, Stanislas Spilka, Viêt Nguyen-Thanh et le groupe Baromètre de Santé publique France 2017, « La consommation d’alcool chez les adultes en France en 2017 », Bulletin épidémiologique hebdomadaire n°5-6, Santé publique France, 19 février 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Le rapport souligne toutefois la nécessité de mener des actions spécifiques à destination des personnes dépendantes à faibles revenus (la mesure n’ayant vraisemblablement pas réduit la consommation des personnes dépendantes, qui représentent une sous-catégorie des personnes ayant une consommation excessive).
 
@@ -2715,7 +2604,6 @@ Un rapport de 2022 pour l’INCa et la Mildeca réalisé sous la direction de Fa
 [^4]: 4 Fabrice Etilé (dir.), Effets économiques et épidémiologiques de politiques de prix des boissons alcoolisées, rapport de recherche avec le soutien financier de l’INCa et de la Mildeca, août 2022. 5 Sébastien Lecocq, Valérie Orozco, Christine Boizot‑Szantai, Céline Bonnet, Fabrice Etilé, « La régulation des prix des alcools en France : quels scénarios de réforme pour une politique proportionnée aux objectifs de santé publique et d’équité fiscale ? », Economie et Statistique, 541, 17–32, 2023.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Le rapport de 2022 pour l’INCa et la Mildeca réalisé sous la direction de Fabrice Étilé1
 
@@ -2740,7 +2628,6 @@ Variations des profits des producteurs par catégorie d’alcool
 [^1]: 1 Source : Fabrice Etilé (dir.), Effets économiques et épidémiologiques de politiques de prix des boissons alcoolisées, rapport de recherche avec le soutien financier de l’INCa et de la Mildeca, août 2022.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 Le rapport1 précité de la commission des affaires sociales de l’Assemblée nationale préconise d’« engager des réflexions autour du prix minimum des boissons alcooliques, comme le recommandent l’OMS, la Cour des comptes ainsi que le chercheur Fabrice Étilé dans son rapport remis à la Mildeca ».
 
@@ -2767,7 +2654,6 @@ Comme cela a été souligné notamment par le président Bruno Retailleau, un pr
 [^1]: 1 Cyrille Isaac-Sibille, Thierry Frappé, « Les mesures récentes relatives à la « fiscalité comportementale », in Rapport d’information en conclusion des travaux du Printemps social de l’évaluation, n° 1318 (XVIe législature), commission des affaires sociales de l’Assemblée nationale, 2 juin 2023. 2 Il s’agit de la dénomination habituellement retenue, ce qui présente l’avantage de distinguer la notion de celle du prix minimum de vente aux consommateurs. 3 Proposition de loi visant à lutter contre l’inflation par l’encadrement des marges des industries agroalimentaires, du raffinage et de la grande distribution et établissant un prix d’achat plancher des matières premières agricoles. 4 Proposition de loi visant à garantir un revenu digne aux agriculteurs et à accompagner la transition agricole.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Par ailleurs, la filière vinicole ne semble pas favorable à l’instauration d’un prix plancher d’achat aux producteurs.
 
@@ -2782,7 +2668,6 @@ Proposition n° 8 : Poursuivre, en associant les producteurs, la réflexion sur 
 L’usage de l’alcool au lycée est, comme celui du tabac (cf. supra), en net recul. Ainsi, l’usage régulier serait passé de 21,3 % en 2011 à 5,3 % en 2022.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 Usage de l’alcool au lycée
 
@@ -2805,7 +2690,6 @@ L’article L. 3351-7 du code de la santé publique, qui définit les pénalité
 [^1]: 1 Addictions France, Les magasins vendent de l’alcool aux mineurs en toute impunité, octobre 2021 (achats-tests effectués par des mineurs dans des supérettes, supermarchés et hypermarchés dans le Finistère et en Loire-Atlantique).
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Les sanctions des infractions aux règles de publicité pour l’alcool
 
@@ -2832,7 +2716,6 @@ Proposition n° 9 : Mieux encadrer la publicité pour l’alcool, en inscrivant 
 [^1]: 1 Les seules interdictions concernent les services destinés à la jeunesse et ceux édités par certaines entités sportives et la publicité « intrusive » ou « interstitielle » . 2 https://addictions-france.org/presse/alcool-et-reseaux-sociaux-pourquoi-il-faut-interdire-la-publicite-en-faveur-de-lalcool-par-les-influenceurs/
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 ## 4. Élaborer et publier un programme national de réduction des consommations nocives d’alcool
 
@@ -2861,7 +2744,6 @@ La taxe britannique sur les boissons sucrées présente quelques différences no
 D’une part, elle prend en compte la teneur totale en sucres de la boisson, et non les seuls sucres ajoutés.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 D’autre part, elle repose sur un dispositif ne fixant que deux tranches fiscales, alors que le dispositif fiscal français en compte quinze. Au Royaume-Uni, la première tranche fiscale concerne les boissons contenant 5 à 8 grammes de sucres pour 100 millilitres ; la deuxième concerne les boissons dont le contenu en sucres est supérieur ou égal à 8 grammes pour 100 millilitres. En-deçà d’un taux de 5 grammes de sucres pour 100 millilitres, les produits échappent donc à la taxe. Le système français, lui, ne prévoit aucune exonération, les produits étant taxés dès le premier kilogramme de sucre par hectolitre.
 
@@ -2884,7 +2766,6 @@ La mise en œuvre de la taxe britannique à compter de 2018 s’est traduite par
 [^1]: 1 P. Scarborough, V. Adhikari, R.A. Harrington, A. Elhussein, A. Briggs, et al ., « Impact of the announcementand implementation of the UK Soft Drinks Industry Levy on sugar content, price, product size and number of available soft drinks in the UK, 2015-19 : A controlled interrupted time series analysis », PLOS Medicine, 17, 2020. 2 Dickson, Alex, Markus Gehrsitz, et Jonathan Kemp. 2023. « Does a Spoonful of Sugar Levy Help the Calories Go Down? An Analysis of the UK Soft Drinks Industry Levy ». Review of Economics and Statistics, mai, 1‑29. https://doi.org/10.1162/rest_a_01345.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Par ailleurs, l’impact sur les prix a été substantiel pour les boissons dont les compositions n’ont pas été modifiées.
 
@@ -2905,7 +2786,6 @@ Pour mémoire, lors de l’examen du projet de loi de financement de la sécurit
 [^1]: 1 Amendement n° 1040 rect. de M. Iacovelli (article 10 undecies dans le texte adopté par le Sénat le 21 novembre 2023). 2 Loi n° 2023-1250 de financement de la sécurité sociale pour 2024 du 26 décembre 2023.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 L’impact limité de la taxe actuelle sur le prix des boissons à sucres ajoutés (augmentation de prix inférieure à 5 %) plaide pour une augmentation de la fourchette des tarifs applicables par kilogramme de sucres. En effet, plusieurs travaux ont démontré la nécessité d’un impact de l’ordre de 10 % à 15 % sur les prix pour agir sur le comportement des consommateurs.
 
@@ -2930,7 +2810,6 @@ Enfin, une mesure d’augmentation de la charge fiscale d’un bien présente to
 [^1]: 1 Cette recommandation est convergente avec celle formulée par l’Assemblée nationale dans son rapport d’information publié à l’été 2023 en conclusion des travaux du Printemps social de l’évaluation.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 - que les recettes générées par la taxe pourront être orientées vers des actions de prévention et de promotion de la santé, ou de soutien financier aux ménages les plus vulnérables (cf. supra, Proposition n° 1).
 
@@ -2951,7 +2830,6 @@ L’équation entre les moyens mobilisés et le résultat doit donc conduire à 
 [^1]: 1 Pour être considéré comme collectif, l’accord doit représenter une part de marché supérieure à 80 % en volume pour les produits de la filière concernée. 2 Le seul accord collectif signé depuis 2019 concerne la filière boulangerie-pâtisserie. Entre 2014 et 2019, six accords collectifs avaient été signés : avec l’entreprise Davigel, les secteurs de la charcuterie, des boissons rafraîchissantes sans alcool et de la boulangerie artisanale, la société Herta, l’association Bleu-Blanc-Cœur.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Souscrivant au constat de l’inefficience des chartes d’engagement volontaire et des accords collectifs, la Cour des comptes recommandait, dans un rapport de 20191, d’inscrire dans la réglementation des seuils maximum de sel, de sucre et de gras :
 
@@ -2978,7 +2856,6 @@ et résilience » sur les conditions de mise en œuvre d’un chèque alimentair
 [^3]: 3 Oqali, Un observatoire dédié à la qualité de l’offre alimentaire, avril 2023.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Le projet d’un dispositif de soutien à la consommation des fruits et des légumes pour lutter contre la précarité alimentaire et faire évoluer les habitudes de consommation n’est pas nouveau.
 
@@ -2993,7 +2870,6 @@ Les rapporteures, convaincues de l’intérêt de cette proposition, tiennent à
 [^1]: 1 « Nous recommandons notamment la création de chèques alimentaires qui pourront être utilisés pour acquérir des produits durables (issus de l’agro écologie, des circuits courts). Les conditions d’éligibilité restent à définir, nous nous en remettons aux administrations et assemblées compétentes » (Convention citoyenne pour le climat, Les propositions de la convention citoyenne pour le climat, rapport adopté le 21 juin 2020, version corrigée du 29 janvier 2021). 2 Article 259 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. 3 Au cours du premier trimestre 2024, le département de Seine-Saint-Denis a prévu de débuter l’expérimentation d’un chèque alimentaire dans quatre villes, en partenariat avec Action contre la faim. Ce dispositif, qui vise à améliorer l’accès à une alimentation de qualité, se double d’un accompagnement sur les questions d’alimentation durable, de santé et de nutrition auprès des publics cibles.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Proposition n° 14 : Produire et transmettre au Parlement dans les meilleurs délais le rapport sur les modalités de mise en œuvre d’un chèque alimentaire prévu par la loi « Climat et résilience » de 2021, puis expérimenter un dispositif de soutien à l’achat de fruits et légumes par les ménages disposant de ressources inférieures à un seuil à déterminer.
 
@@ -3014,7 +2890,6 @@ On ne peut raisonnablement penser que la seule référence à des codes de bonne
 [^2]: 2 Santé Publique France, Exposition des enfants et des adolescents à la publicité pour des produits gras, sucrés, salés, Études et enquêtes, juin 2020.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 (2) Un cadre législatif minimaliste
 
@@ -3039,7 +2914,6 @@ Suivant les recommandations de Santé Publique France, elle pourrait cibler les 
 [^2]: 2 Elle représente 38 % du temps de visionnage pour les 4-12 ans, 47 % pour les 13-17 ans et 41,9 % pour les plus de 18 ans.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 <!-- tableau id=p130-t100 pages=130 -->
 |  |
@@ -3066,7 +2940,6 @@ L’affichage du Nutri-Score relève d’une démarche volontaire des industriel
 [^4]: 4 Santé publique France, Exposition des enfants et des adolescents à la publicité pour des produits gras, sucrés, salés, Études et enquêtes, juin 2020.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 En dehors des mentions prévues par ce règlement, en particulier celles de la déclaration nutritionnelle et de la liste des ingrédients, les États membres ne peuvent imposer d’autres affichages que s’ils concernent « des types ou catégories spécifiques de denrées alimentaires » (article 39 du règlement). Le Nutri-Score ayant vocation à concerner indifféremment tous les produits alimentaires emballés, il ne répond donc pas à la condition fixée par le règlement européen.
 
@@ -3085,12 +2958,10 @@ En 2024, un nouveau Nutri-Score sera progressivement déployé, suite aux adapta
 [^1]: 1 B. Sarda, P. Ducrot, A-J. Serry, Nutri-Score : évolution de sa notoriété, sa perception et son impact sur les comportements d’achat déclarés entre 2018 et 2020, Santé Publique France, 2020. 2 Arrêté du 31 octobre 2017 fixant la forme de présentation complémentaire à la déclaration nutritionnelle recommandée par l’État en application des articles L. 3232-8 et R. 3232-7 du code de la santé publique.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Proposition n° 16 : Plaider pour un Nutri-Score obligatoire à l’échelle européenne grâce à une révision du règlement EU n° 1169/2011.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 # ANNEXES
 
@@ -3103,7 +2974,6 @@ _______
 Les principales estimations du coût social de l’alcool, du tabac et de l’obésité sont synthétisées par le tableau ci-après.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 <!-- tableau id=p134-t119 pages=134 -->
 - **Titre** : Principales estimations du coût social de l’alcool, du tabac et de l’obésité
@@ -3139,7 +3009,6 @@ Notes : * Calculs de la Mecss du Sénat. Dans le cas de la dernière colonne, l�
 Source : Mecss du Sénat, d’après les sources indiquées
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 A. PLUSIEURS DIZAINES DE MILLIERS DE DÉCÈS PRÉMATURÉS CHAQUE
 
@@ -3156,7 +3025,6 @@ Ainsi, dans son étude pour l’OFDT, Pierre Kopp (2023) attribue à l’alcool 
 Le nombre d’années de vie perdues par les personnes concernées est important, comme le montre le tableau ci-après. Compte tenu d’une espérance de vie à la naissance de 83 ans, elles perdraient 17 années de vie pour l’alcool (décès à 66 ans en moyenne) et 14 années de vie pour le tabac (décès à 69 ans en moyenne).
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 Synthèse des données d’impact sanitaire de l’alcool en 2019, selon l’OFDT
 
@@ -3169,7 +3037,6 @@ Source : Pierre Kopp, Le coût social des drogues : estimation en France en 2019
 Une seconde approche consiste à utiliser un modèle pour estimer le supplément de mortalité par rapport à une situation où le comportement concerné, tout en ayant existé dans le passé, disparaîtrait subitement. En effet, les personnes ayant eu autrefois ce comportement verraient tout de même en moyenne leur espérance de vie réduite.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 Ainsi, l’OCDE évalue le supplément annuel de décès prématurés à 16 400 pour le tabac (en 2023-2050) et 16 000 pour l’alcool (en 2020-2050). Dans le cas de l’obésité, l’OCDE estime à environ 27 000 le nombre de décès prématurés par an (en 2020-2050).
 
@@ -3188,7 +3055,6 @@ Il faut toutefois garder à l’esprit que ce coût social de plus de 100 millia
 [^3]: 3 Par exemple, selon l’OMS (WHO methods and data sources for global burden of disease estimates 2000-2019, décembre 2020), un cancer métastasé réduit la valeur de la vie de 75 %, une attaque laissant des séquelles cognitives graves la réduit de 92 % et une démence sévère la réduit de 94 % (alors qu’une maladie infectieuse légère la réduit de seulement 0,5 %).
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 Les coûts « externes » comprennent également les pertes de production, entre 7 milliards d’euros et 11 milliards d’euros pour chacun des trois risques. La seule exception est l’étude de l’OCDE de 2019 sur l’obésité (plus de 50 milliards d’euros) ; toutefois les données ne sont pas comparables, l’étude de l’OCDE concernant la moyenne de la période 2020-2050 (et non une année récente comme pour les autres études). Il est à noter que cette perte de production n’est pas une perte de PIB l’année concernée par l’étude, mais l’actualisation des pertes de production à venir provenant des décès prématurés. On pourrait a priori considérer que, les décès concernés concernant majoritairement des retraités, la perte de production est faible. Toutefois certaines études (comme celle de Pierre Kopp de 2015 sur le tabac et l’alcool) prennent explicitement en compte la production non marchande.
 
@@ -3209,7 +3075,6 @@ Les rapporteures estiment que, dans le contexte du présent rapport, la méthodo
 Ainsi, selon l’étude de Pierre Kopp (2023) pour l’OFDT, l’alcool et le tabac augmenteraient les dépenses de santé de respectivement 7,7 milliards d’euros et 25,9 milliards d’euros en 2019. L’article de Trésor-Eco (2016) chiffre quant à lui cet impact à 17,1 milliards d’euros en 2012 pour l’obésité.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 Comment chiffrer le coût des pathologies ?
 
@@ -3242,7 +3107,6 @@ Surtout, aucune de ces études ne prend en compte l’impact sur les finances pu
 Cela provient vraisemblablement du fait que la perte de production (bien que, comme indiqué ci-avant, il ne s’agisse pas d’une perte de PIB) est déjà prise en compte parmi le coût externe. Toutefois la perte de PIB constitue un coût majeur pour les finances publiques.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Il est possible de s’appuyer sur les trois études précitées de l’OCDE pour évaluer l’impact sur le PIB du tabac, de l’alcool et de l’obésité, et l’impact sur les finances publiques en résultant.
 
@@ -3257,7 +3121,6 @@ Ainsi, avant mesures de correction budgétaire éventuelles, pour chacun des tro
 [^1]: 1 C’est-à-dire la perte de productivité au travail liée à la pathologie. 2 L’impact de l’obésité sur l’absentéisme, le présentéisme, le taux d’emploi et la retraite anticipée aurait pour effet de réduire la production annuelle moyenne du marché du travail en 2020-2050 de respectivement 0,35 %, 0,75 %, 0,31 % et 0,04 % (rapport de 2019 sur l’obésité). La suppression de la consommation nocive d’alcool se traduirait, pour des raisons analogues, par une augmentation de plus de 400 000 travailleurs équivalent temps plein (rapport de 2021 sur l’alcool). Dans le cas du tabac, l’OCDE indique que le coût annuel pour le marché du travail correspondant par habitant serait analogue pour le tabac et pour l’alcool (respectivement 184,85 euros en 2005-2021 et 168,70 euros en 2023-2050) (rapport de 2023 sur le tabac). 3 Le PIB 2023 est de 2 803,80 milliards d’euros.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 Chiffrages indicatifs de l’impact sur le PIB du tabagisme, de la consommation
 
@@ -3276,7 +3139,6 @@ La Mecss s’est toutefois efforcée, à titre indicatif, de chiffrer cet impact
 1 Dans le cas du tabac et de l’alcool, selon Kopp (2023) le décès a lieu en moyenne à 68 ans, soit cinq ans après l’âge moyen de départ à la retraite (63 ans), pour une durée de traitement d’une dizaine d’années (sauf pour les cancers du poumon). 2 Selon Kopp (2023), le tabac et l’alcool susciteraient chacun environ un million de malades. On peut faire l’hypothèse qu’environ la moitié sont actifs, ce qui correspond dans chaque cas à 500 000 personnes. Sur ces personnes, certaines ne travaillent pas mais le feraient si elles n’étaient pas malades. Si on suppose que cela concerne 30 % d’entre elles (taux constaté en Australie pour les malades de cancer : Nicole Bates et al., « Labour force participation and the cost of lost productivity due to cancer in Australia », BMC Public Health (2018) 18:375), le nombre d’emplois est réduit dans chaque cas d’environ 150 000, soit 0,5 % du nombre d’emplois. 3 Les personnes restantes voient leur productivité réduite. Selon une méta-étude de 2023 (S. Rojanasarot et al., « Productivity loss and productivity loss costs to United States employers due to priority conditions: a systematic review », Journal of Medical Economics, volume 26, 2023, n° 1), les cancers et maladies cardio-vasculaires feraient perdre une cinquantaine d’heures de travail par an (par l’absentéisme et le présentéisme), soit environ 3 % du temps de travail, soit (en supposant 350 000 malades employés pour le tabac comme pour l’alcool) à l’échelle de l’ensemble des emplois 0,04 %. 4 En France, la croissance du PIB est schématiquement égale à la somme du progrès technique, d’un tiers de la croissance du capital et de deux tiers de la croissance du travail (selon la décomposition découlant de la fonction de production dite de « Cobb-Douglas »). 5 Elise Coudin, Arthur Souletie, « Obésité et marché du travail : les impacts de la corpulence sur l’emploi et le salaire », Economie et statistique n° 486-487, 2016. Le taux d’emploi ne serait pas réduit pour les hommes obèses. 6 Donna Gates et al., « Obesity and Presenteeism: The Impact of Body Mass Index on Workplace Productivity », Journal of Occupational and Environmental Medicine 50(1):p 39-45, janvier 2008. 7 Réduction de l’emploi : 15 %× 0,07/2 = 0,5 %. Réduction de la productivité (en % de l’emploi) : 14,5 % × 0,03 = 0,4 %. Si les 2/3 de ces effets se retrouve dans le PIB, celui-ci est réduit de 0,6 point.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 montants, délibérément arrondis, doivent être considérés comme des ordres de grandeur.
 
@@ -3291,7 +3153,6 @@ Au total, les pathologies associées à la consommation de tabac et d’alcool e
 Ce chiffrage doit être affiné. Il paraît toutefois raisonnable de considérer que le tabagisme, la consommation nocive d’alcool et l’obésité aggravent le déficit public de plusieurs dizaines de milliards d’euros.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 Chiffrage indicatif par la Mecss de l’impact de l’alcool, du tabac et de l’obésité
 
@@ -3317,7 +3178,6 @@ Sources et hypothèses Les montants sont délibérément arrondis. 1 – Kopp (2
 Source : Mecss du Sénat, d’après les études mentionnées supra et en prenant en compte l’impact de la perte de PIB sur les recettes
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 ## II. PRÉSENTATION DES TAXES ACTUELLES
 
@@ -3326,7 +3186,6 @@ A. MONTANT ET AFFECTATION DES DIFFÉRENTES TAXES
 (Cf. page suivante.)
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 <!-- tableau id=p145-t121 pages=145-146 -->
 - **Titre** : Montant et affectation des différentes taxes
@@ -3353,12 +3212,10 @@ A. MONTANT ET AFFECTATION DES DIFFÉRENTES TAXES
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 Source : DGFiP (réponse aux rapporteures)
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 B. LA FISCALITÉ DU TABAC
 
@@ -3383,7 +3240,6 @@ Les ministres concernés prennent donc chaque année un arrêté renvoyant en an
 [^1]: 1 Commission européenne, Executive summary of the evaluation of the Council Directive 2011/64/UE of 21 June 2011 on the structure and rates of excise duty applied to manufactured tobacco, 10 février 2020. 2 « Cette évaluation montre que l’impact de la directive sur la santé publique a été modéré. La directive a donné un premier élan avec l’augmentation des taux minima européens pour les cigarettes et le tabac haché fin, mais seuls quelques États membres, avec des niveaux de taxation très faibles, ont été réellement touchés. Quoi qu’il en soit, la directive ne donne plus cette impulsion » (traduction par les rapporteures). 3 L’article 570 du code général des impôts est abrogé à compter du 1er juillet 2025 par l’article 25 de l’ordonnance n°2023-1210 du 20 décembre 2023 portant création du titre V du livre IV du code des impositions sur les biens et services et portant diverses autres mesures de recodification de mesures non fiscales. L’article 30 de cette même ordonnance déplace à compter de cette même date ces dispositions au sein du code de la santé publique (article L. 3512-14-15).
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 ## 3. La rémunération du buraliste : la remise
 
@@ -3412,7 +3268,6 @@ Le tableau ci-après indique les tarifs, taux et minima applicables en 2024 en m
 [^1]: 1 L’écart entre remise brute et remise nette correspond au droit de licence et à la cotisation au régime d’allocations viagères des gérants de tabacs (RAVGDT). 2 Arrêté du 22 décembre 2023 modifiant l’arrêté du 13 décembre 2022 constatant divers tarifs et seuils de régimes d’impositions relatifs à certaines impositions sur les biens et services.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 Taux, tarif et minima de perception applicables en 2024
 
@@ -3460,7 +3315,6 @@ L’article 15 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la
 [^1]: 1 https://entreprendre.service-public.fr/vosdroits/F23604
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Le cigare demeure toutefois moins taxé (de même que le tabac à priser et le tabac à mâcher).
 
@@ -3504,7 +3358,6 @@ Le prix de vente étant par nature TTC, la taxe sur la valeur ajoutée (TVA) qui
 Dans le cas présent, avec un taux normal de TVA de 20 %, le taux de TVA applicable, dit « en dedans », est de 16,6667 %.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 ## 6. Décomposition du prix d’un paquet de cigarettes
 
@@ -3542,7 +3395,6 @@ Les droits et la cotisation sont considérés comme des éléments du prix de ve
 La directive relative à la fiscalité des boissons alcooliques est la directive 92/83/CEE « Structures harmonisées des droits d’accises sur l’alcool et les boissons alcooliques », modifiée par la directive (UE) 2020/1151 modifiant la directive 92/83/CEE.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 Comme pour le tabac, cette directive ne définit que des taux minimaux harmonisés. Les États membres peuvent donc appliquer des taux d’accise supérieurs.
 
@@ -3580,15 +3432,12 @@ Droits de consommation sur les alcools et les boissons alcooliques
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 [^1]: 1 Droits d’accise sur l’alcool et les boissons alcooliques - évaluation des taux d’accise et des structures fiscales (europa.eu) 2 Arrêté du 22 décembre 2023 modifiant l’arrêté du 13 décembre 2022 constatant divers tarifs et seuils de régimes d’impositions relatifs à certaines impositions sur les biens et services.
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 * Code sur l’imposition des biens et services
 
@@ -3607,7 +3456,6 @@ Ils sont synthétisés par le tableau ci-après.
 [^1]: 1 Comme le rappelle l’évaluation préalable de l’article 18 du projet de loi de finances pour 2024 (devenu l’article 111 du texte promulgué), les bouilleurs de cru sont des particuliers, propriétaires, fermiers, métayers ou vignerons qui fabriquent de l’alcool à partir de fruits provenant exclusivement de leur récolte, pour leur consommation personnelle. Ils ne peuvent pas vendre l’alcool obtenu. 2 D’après l’évaluation préalable du Gouvernement, ce régime concernait 60 000 bénéficiaires, pour un coût de 2,4 millions d’euros.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 <!-- tableau id=p154-t119 pages=154 -->
 - **Titre** : Cotisation de sécurité sociale sur les alcools applicable en 2024
@@ -3638,7 +3486,6 @@ Comme le montre le tableau ci-après, une unité standard d’éthanol est impos
 [^1]: 1 Les quantités habituellement servies correspondent à peu près à la même quantité d’alcool. Ainsi, selon la sécurité routière, « 25 cl de bière à 5° = 12,5 cl de vin de 10° à 12°= 3 cl d’alcool distillé à 40° (whisky, anisette, gin) = environ 10 g d’alcool pur ».
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 Taxation d’une unité standard d’alcool (10 g) pour les trois principaux
 
@@ -3672,7 +3519,6 @@ D. LA FISCALITÉ DES BOISSONS SUCRÉES ET ÉDULCORÉES
 Contrairement au tabac et à l’alcool, le droit européen ne fixe aucun cadre spécifique à la fiscalité sur les boissons non alcooliques, qui relève donc pleinement de la législation nationale. Seules les règles relatives à la TVA s’appliquent, soit la directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée, modifiée successivement par plusieurs directives.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 En revanche, le règlement 2021/847 établissant le programme « Fiscalis » aux fins de la coopération dans le domaine fiscal1 a permis d’installer à l’échelle européenne un groupe de travail portant sur les taxes sur les boissons non alcoolisées. Ce groupe constitue un espace d’échanges d’informations et de bonnes pratiques pour l’ensemble des pays ayant mis en œuvre ou projetant la mise en œuvre de ce type de taxe.
 
@@ -3687,15 +3533,12 @@ En revanche, le règlement 2021/847 établissant le programme « Fiscalis » aux
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 [^1]: 1 Règlement (UE) 2021/847 du Parlement européen et du Conseil du 20 mai 2021 établissant le programme « Fiscalis » aux fins de la coopération dans le domaine fiscal et abrogeant le règlement (UE) no 1286/2013.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 * A ces taxes, cumulables entre elles, s’ajoute la taxe sur la valeur ajoutée (TVA) au taux de 5,5 % ou de 10 % selon le conditionnement et le mode de consommation des produits.
 
@@ -3714,7 +3557,6 @@ Entrent dans le champ de cette contribution les produits relevant des codes NC 2
 - le code NC 2202 agrège les eaux additionnées de sucres, d’édulcorants ou d’arômes, les bières sans alcool et les mélanges de bières et de boissons non alcooliques dont le titre alcoométrique volumique n’excède pas 0,5 %, et toute autre boisson qui n’est pas un jus de fruits ou de légumes dont le titre alcoométrique volumique n’excède pas 0,5 %.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 Périmètre de la contribution sur les boissons non alcooliques à sucres ajoutés
 
@@ -3745,7 +3587,6 @@ Deux règlements européens fixent la liste et les caractéristiques des édulco
 [^1]: 1 Pour certaines boissons, des exceptions substituent le titre alcoométrique volumique plafond de 1,2 % à celui de 0,5 %. 2 https://bofip.impots.gouv.fr/bofip/11674-PGP.html/identifiant=BOI-TCA-BNA-10-20191230
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 Au 1er janvier 2019, la liste des édulcorants « de synthèse » caractérisant les boissons susceptibles d’être frappées par la contribution sur les boissons non alcooliques contenant des édulcorants de synthèse est fixée comme suit :
 
@@ -3765,7 +3606,6 @@ Au 1er janvier 2019, la liste des édulcorants « de synthèse » caractérisant
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 III. COMPARAISONS INTERNATIONALES ET EXPÉRIENCES ÉTRANGÈRES
 
@@ -3825,7 +3665,6 @@ l’OCDE
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 Les données absentes en 2000 ou en 2020 ont été interpolées de manière linéaire.
 
@@ -3840,7 +3679,6 @@ Prix au détail du paquet de 20 cigarettes le plus vendu (2020)
 Source : Organisation mondiale de la santé (https://apps.who.int/gho/data/view.main.TOBRETAILv)
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 ## 2. Quelques expériences étrangères emblématiques
 
@@ -3865,7 +3703,6 @@ Par ailleurs, il est structurellement difficile pour un État producteur de taxe
 [^2]: 2 Christophe Palle, Législations nationales et politiques de réduction des dommages liés à l’alcool au sein de l’Union européenne, note n° 2020-03, juillet 2020.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 Droits d’accise ajusté sur la parité des pouvoirs d’achat par unité standard
 
@@ -3882,7 +3719,6 @@ Cette situation dans le cas du cidre a toutefois depuis été compensée en Éco
 [^1]: 1 « Tous les pays de l’UE qui produisent des volumes importants de vin prélèvent des taux de droits extrêmement faibles, voire nuls, sur le vin, tandis que presque tous les pays non producteurs de vin prélèvent des taux plus élevés. Le faible taux d’imposition du cidre au Royaume-Uni a également été influencé par la production locale » (Colin Angus , John Holmes, Petra S. Meier, « Comparing alcohol taxation throughout the European Union », Addiction, mars 2019, 114, p. 1489–1494 ; traduction par les rapporteures).
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 ## 2. L’instauration d’un prix minimum par unité d’alcool : le cas de l’Écosse
 
@@ -3913,7 +3749,6 @@ Il simule l’impact des prix sur la consommation (modèle « prix vers la conso
 Le modèle est régulièrement mis à jour.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 Il a joué un rôle important dans le débat relatif à la mise en place d’un prix minimal de l’alcool en Écosse, avec une loi votée en 2012 et une mise en œuvre effective en 2018.
 
@@ -3944,7 +3779,6 @@ La Court of Session, Outer House (tribunal de droit civil de première instance 
 [^3]: 3 « Les restrictions quantitatives à l’importation ainsi que toutes mesures d’effet équivalent, sont interdites entre les États membres ».
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 Dans un arrêt du 23 décembre 20151, la CJUE a rappelé que, selon sa jurisprudence, une telle mesure ne pouvait être justifiée par des raisons de protection de la santé que si elle était proportionnée à l’objectif poursuivi2, et s’est interrogée sur la possibilité de parvenir au même résultat par une mesure fiscale visant à augmenter le prix de l’alcool, susceptible selon elle d’avoir un effet moins restrictif sur le marché. Conformément à l’usage s’agissant d’un renvoi préjudiciel, elle n’a pas tranché le litige.
 
@@ -3963,7 +3797,6 @@ L’affaire a ensuite été portée en appel devant la Cour Suprême (Supreme Co
 [^5]: 5 « Le système sera expérimental, mais c’est un facteur pris en compte par ses dispositions de révision et sa clause de « revoyure ». Il s’agit d’un facteur important en faveur du maintien du régime de prix minimum proposé ».
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 b) Un impact du prix minimum du verre d’alcool en Écosse bénéfique à la
 
@@ -3990,7 +3823,6 @@ L’impact économique aurait été mineur. Selon le rapport, « les détaillant
 [^1]: 1 Public Health Scotland, Evaluating the impact of minimum unit pricing for alcohol in Scotland: Final report –A synthesis of the evidence, 27 juin 2023. Les passages cités sont traduits par les rapporteures. 2 Par exemple, la conclusion du résumé figurant au début du rapport est ainsi rédigée (la traduction, comme celles des autres citations du rapport, est des rapporteures) : « Dans l’ensemble, les données probantes confirment que le [prix minimum unitaire] a eu un impact positif sur les résultats en matière de santé, à savoir une réduction des décès et des hospitalisations imputables à l’alcool, en particulier chez les hommes et les personnes vivant dans les zones les plus défavorisées, et qu’il contribue donc à lutter contre les inégalités de santé liées à l’alcool. Il n’existe aucune preuve claire d’impacts négatifs substantiels sur l’industrie des boissons alcoolisées, ni de préjudices sociaux au niveau de la population. »
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 Il existe en revanche des « preuves solides » que le prix unitaire minimum a réduit le nombre de décès directement imputables à l’alcool (-13,4 %) et réduit les hospitalisations entièrement imputables à l’alcool (- 4,1 %)1. Il est possible que les décès et hospitalisations dus à des causes aiguës aient augmenté, mais l’incertitude est forte à ce sujet2.
 
@@ -4009,7 +3841,6 @@ Toutefois si l’augmentation du prix de l’alcool a réduit la consommation no
 [^4]: 4 « Il convient de réfléchir à la meilleure façon de surveiller les besoins et de fournir des services aux membres de ce groupe afin de minimiser les impacts négatifs du [prix unitaire minimum]. Cela serait particulièrement important si des augmentations du niveau du [prix unitaire minimum] étaient introduites ».
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 C. BOISSONS SUCRÉES ET ALIMENTS DE FAIBLE QUALITÉ NUTRITIONNELLE
 
@@ -4032,7 +3863,6 @@ Dans un rapport de 2022, l’OMS regrettait qu’à peine un cinquième des pays
 [^2]: 2 World Bank, Taxes on sugar-sweetened beverages: International evidence and experiences. Washington, 2020.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 Une note du Conseil des prélèvements obligatoires1, datée de juillet 2023, présente sous forme de tableau synthétique les taxes en vigueur dans les dix pays d’Europe où s’applique une politique fiscale sur les boissons sucrées (Belgique, région de la Catalogne en Espagne, Estonie, Finlande, Hongrie, Irlande, Lettonie, Norvège, Portugal, Royaume-Uni).
 
@@ -4045,7 +3875,6 @@ Source : European Journal of Public Health2 b) Situation dans le monde
 [^1]: 1 CPO, La fiscalité nutritionnelle, note n° 5, juillet 2023. 2 Anne Marie Thow, Holly L. Rippin, Georgina Mulcahy, Keeva Duffey, Kremlin Wickramasinghe, « Sugar-sweetened beverage taxes in Europe : learning for the future » , Vol. 32, No. 2, avril 2022, pp. 273–280.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 La présente mission d’information n’avait ni pour but ni les moyens de réaliser un panorama des expériences de fiscalité nutritionnelle à travers le monde, d’autant que des revues diverses ont déjà pu être réalisées (projet « soda tax », revues de l’OMS). À ce jour, près d’une cinquantaine d’États dans le monde appliquent des taxes ciblant les boissons sucrées.
 
@@ -4066,7 +3895,6 @@ Une taxe progressive sur les denrées alimentaires solides peut être fixée en 
 [^1]: 1 Andreyeva T., Marple K., Marinello S., Moore T.E., Powell L.M., « Outcomes Following Taxation of Sugar-Sweetened Beverages: A Systematic Review and Meta-analysis », JAMA Network Open, juin 2022.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 a) Situation en France
 
@@ -4093,7 +3921,6 @@ L’assiette excessivement large de cette taxe, conjuguée à un montant particu
 [^1]: 1 Amendement n° 104 rect. ter de M. Bonhomme et plusieurs de ses collègues, déposé en première lecture au Sénat, projet de loi de financement de la sécurité sociale pour 2024.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 Mise en œuvre sur une période de treize mois, cette taxe aurait conduit à une diminution de la consommation des produits riches en graisses saturées de 4 % et permis, selon une modélisation de son impact sur la mortalité, de sauver 123 vies en une année1.
 
@@ -4114,7 +3941,6 @@ Si les ventes de ces produits ont diminué d’environ 7 % au cours des deux pre
 [^2]: 2 Bíró A., « Did the junk food tax make the Hungarians eat healthier? », Food Policy 2015; 54: 107– 15. 3 Taillie, L. S., J. A. Rivera, B. M. Popkin, and C. Batis, « Do High vs. Low Purchasers Respond Differently to a Nonessential Energy-Dense Food Tax? Two-Year Evaluation of Mexico’s 8% Nonessential Food Tax », Preventive Medicine, 2017, 105 (Supplement): S37–S42.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 Le cas mexicain illustre les limites de l’outil fiscal pour infléchir le comportement des consommateurs, qui doit tenir compte d’une variété de facteurs économiques et culturels et s’intégrer à un arsenal de mesures plus large pour améliorer l’état de santé d’une population. La fiscalité comportementale doit ainsi s’inscrire dans une politique transversale, pour une évolution plus durable des modes de consommation et de l’environnement nutritionnel.
 
@@ -4133,7 +3959,6 @@ Progressivement, le Chili a bâti une politique nutritionnelle globale, dont les
 [^1]: 1 Taillie L.S., Reyes M., Colchero M.A., Popkin B., Corvalán C., « An evaluation of Chile’s Law of Food Labeling and Advertising on sugar-sweetened beverage purchases from 2015 to 2017: A before-and-after study », PLoS Med, février 2020.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 ## IV. TRANSMISSION DES HAUSSES DE TAXE DANS LES PRIX ET
 
@@ -4156,7 +3981,6 @@ Tenant compte de la complexité de ces mécanismes, l’efficacité d’une poli
 2) cet impact doit être d’autant plus important que les principaux consommateurs sont aussi les moins sensibles aux variations de prix.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 S’agissant du premier point, une évaluation de la réforme de la taxe française sur les boissons sucrées1 par l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (Inrae) suggère qu’une taxe de 0,20 euro par litre sur les boissons sucrées sans alcool pourrait permettre de réduire la consommation de sucre de plus de 2 kg par an en moyenne et de plus de 5 kg pour les 5 % de la population adulte le plus en surpoids, soit des résultats substantiellement plus élevés que ceux enregistrés depuis 2018, et a fortiori depuis 2012.
 
@@ -4177,7 +4001,6 @@ Le prix minimum permettrait en effet d’agir prioritairement sur le prix d’en
 [^4]: 4 Llopis, E. J., O’Donnell, A. & Anderson, P., Impact of price promotion, price, and minimum unit price on household purchases of low and no alcohol beers and ciders: Descriptive analyses and interrupted time series, 2021.
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 À l’appui du second point, plusieurs études tendent à démontrer que la sensibilité aux variations de prix est inversement corrélée au niveau de consommation. Pour les boissons sucrées de type sodas, la réactivité à une hausse de prix peut être dix fois plus forte pour un consommateur moyen que pour un grand consommateur1.
 
@@ -4206,7 +4029,6 @@ Principales méta-études sur l’élasticité-prix de la demande de tabac dans
 [^1]: 1 Etilé F., Sharma A., « Do High Consumers of Sugar-Sweetened Beverages Respond Differently to Price Changes ? A Finite Mixture IV-Tobit Approach », Health Econ., septembre 2015 ; 24(9):1147-63. doi: 10.1002/hec.3157. Epub 2015 Feb 11. PMID : 25676493.
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 Les études propres à la France suggèrent un résultat analogue. Cette élasticité a pu fortement varier d’une année à l’autre, avec en particulier une élasticité proche de -1 lors de la forte augmentation de fiscalité de 2003-2004.
 
@@ -4227,7 +4049,6 @@ Les études propres à la France suggèrent un résultat analogue. Cette élasti
 Le tableau ci-après synthétise les principales méta-études relatives à l’élasticité-prix de la demande d’alcool, qui suggèrent, au niveau international, une élasticité-prix autour de - 0,5 (la valeur absolue étant un peu inférieure pour la bière et un peu supérieure pour le vin et, surtout, les spiritueux).
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 Principales méta-études sur l’élasticité-prix de la demande d’alcool dans
 
@@ -4252,7 +4073,6 @@ Selon le rapport d’expertise collective de l’Inserm Réduction des dommages 
 [^1]: 1 https://www.inserm.fr/expertise-collective/reduction-dommages-associes-consommation-alcool/
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 <!-- tableau id=p180-t125 pages=180 -->
 - **Titre** : Principales études sur l’élasticité-prix de la demande d’alcool en France
@@ -4285,7 +4105,6 @@ Principales méta-études et études sur l’élasticité-prix de la demande de
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 <!-- tableau id=p181-t100 pages=181 -->
 |  |
@@ -4315,7 +4134,6 @@ Les méta-études relatives à l’élasticité-prix de la demande d’aliments 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -4340,7 +4158,6 @@ Je précise que nos travaux font l’objet d’une captation télévisuelle, dif
 Madame, messieurs, merci de votre présence. Avant que les sénateurs présents ne vous interrogent, je vous invite à tenir un bref propos liminaire et je suggère que les interventions se déroulent dans l’ordre décroissant des chiffres d’affaires réalisés en France par vos sociétés respectives.
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 Mme Stéphanie Martel, directrice des affaires externes et gouvernementales, Philip Morris France. – Les chiffres que je citerai sont tous issus de données publiques. Comme vous le savez, l’objectif principal de la fiscalité comportementale est de peser sur le comportement du consommateur, en le dissuadant de consommer un produit nocif pour sa santé. À cet égard, l’objectif de collecte de recettes fiscales reste secondaire. Certes, les recettes sont utilisées pour couvrir les coûts de santé associés, mais, à terme, le but premier est bien d’éliminer la consommation d’un produit.
 
@@ -4353,7 +4170,6 @@ La fiscalité du tabac en France est donc un échec, au sens où elle n’influe
 Si le nombre de fumeurs ne baisse que très lentement, le marché légal du tabac, lui, s’effondre. Selon les douanes, les ventes légales de cigarettes ont baissé de 28 % entre 2017 et 2022. Les fumeurs sont donc allés s’approvisionner ailleurs, hors du réseau des buralistes. En réalité, plutôt que d’inciter les fumeurs à arrêter la cigarette, les taxes les poussent à contourner le prix élevé du paquet légal en achetant des cigarettes de contrefaçon ou de contrebande, qui sont très accessibles et très bon marché. De fait, le marché parallèle explose. Le rapport d’information fait en 2021 par Éric Woerth et Zivka Park pour la commission des finances de l’Assemblée nationale mettait déjà en avant ce phénomène. Le rapport KPMG de 2022 indique que les cigarettes achetées hors du réseau des buralistes représentent désormais 40 % de la consommation totale en France, dont 32 % sont des achats illicites, pour moitié de contrebande et pour moitié de contrefaçon.
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 La France est aujourd’hui le pays d’Europe le plus touché par les trafics. À cet égard, il n’est plus de mise d’occulter le phénomène galopant et national de la contrefaçon et de rester focalisé sur les achats frontaliers. Le développement du marché illicite engendre des baisses de recettes fiscales – plus d’un milliard d’euros depuis 2021 –, dues non pas à l’efficacité de la fiscalité comportementale et à une baisse de la prévalence, mais bien à la bascule progressive des achats de cigarettes vers le marché clandestin. Les achats illégaux représentent une perte annuelle de revenus colossale pour l’État – 7 milliards d’euros non perçus en 2022 selon KPMG. L’approche fiscale actuelle est donc aussi un échec pour les recettes de l’État.
 
@@ -4364,7 +4180,6 @@ La fiscalité du tabac en France n’atteint donc ni son objectif comportemental
 Le marché offre désormais au consommateur une pluralité de produits alternatifs à la cigarette : cigarette électronique, tabac chauffé ou encore sachets de nicotine. Certes, ces produits contiennent de la nicotine. Ils sont donc addictifs et non sans risques. Mais ils se caractérisent par l’absence de combustion, qui, comme cela a été démontré dans de multiples études et avis indépendants, réduit drastiquement leur nocivité.
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 Dans ce nouveau contexte, les droits de consommation ont vocation à être repensés dans un cadre fiscal incluant l’ensemble des produits du tabac et de la nicotine. Il serait pertinent d’appliquer des niveaux de taxe différenciés en fonction de la nocivité des produits. La fiscalité des produits alternatifs en France est aujourd’hui incohérente. Le tabac à chauffer, par exemple, est quatre fois plus taxé que la moyenne européenne, tandis que la cigarette électronique n’est pas soumise à des droits d’accise alors qu’elle l’est dans dix-neuf états européens. Nous préconisons donc d’adopter un niveau modéré de taxe pour la cigarette électronique, qui n’est pas sans risque, et de revenir sur le plan de convergence fiscale du tabac chauffé, en le taxant significativement moins que les produits combustibles. Ainsi seulement, la fiscalité gagnera en efficacité et jouera vraiment un rôle comportemental.
 
@@ -4377,7 +4192,6 @@ En conclusion, la fiscalité du tabac en France est un échec, parce qu’elle p
 M. Cyril Lalo, directeur des relations extérieures, Imperial Tobacco Seita. – Je représente Seita, filiale d’Imperial Brands. Nous opérons en France sur le tabac et le vapotage et sommes le dernier acteur à disposer d’une usine en France, près du Havre. Depuis une dizaine d’années, nous sommes engagés dans une transformation de grande ampleur. Cela fait des décennies, en effet, que l’industrie tente de réduire la nocivité du tabac. C’est un fait établi : dès lors qu’il y a combustion, il y a nocivité. Tous les produits évitant la combustion – vapotage, tabac à chauffer, sachets de nicotine – présentent donc un intérêt dans une approche de réduction des risques. Notre société a d’ailleurs été la première dans le secteur traditionnel, en 2018, à tenter de démocratiser le vapotage au sein du réseau des buralistes, avec la marque Blu. Notre objectif en France est simple : accompagner le fumeur qui n’arrive pas à arrêter de fumer vers le vapotage.
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 Comme l’évoquait Mme Martel, la fiscalité comportementale n’est pas efficace d’un point de vue budgétaire, avec des recettes fiscales en baisse depuis 2022, voire 2021. Pour justifier les propositions de hausse fiscale qu’elle présente aux parlementaires, la DSS promet une hausse des recettes. Force est de constater que cette dernière n’a pas eu lieu. En 2023, par exemple, alors qu’on lui promettait 270 millions d’euros de recettes supplémentaires, l’État a en réalité perdu 170 millions d’euros comparé à 2022.
 
@@ -4388,7 +4202,6 @@ D’un point de vue comportemental, la fiscalité du tabac n’est pas plus effi
 Depuis plusieurs années déjà, nous demandons que l’État publie un rapport annuel examinant le marché du tabac dans son entièreté, en tenant compte du marché illégal. Cette connaissance globale est essentielle si l’on veut prendre des décisions fiscales pertinentes. En l’état, la fiscalité du tabac nourrit le marché parallèle et finance les réseaux criminels ; elle ne réduit pas sensiblement le nombre de fumeurs.
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 Vous nous interrogez sur les effets de l’augmentation déjà actée de la fiscalité du tabac. Je dirai : mêmes causes, mêmes effets. La poursuite de l’augmentation, jointe à la montée en charge de la filière environnementale des mégots, risque d’affecter le marché dans sa globalité. Si le rythme d’évolution du marché parallèle et de son corollaire, la baisse des ventes chez les buralistes, se poursuit, il y aura d’ici à cinq ans autant de tabac acheté sur le marché parallèle que chez les buralistes.
 
@@ -4403,7 +4216,6 @@ Non seulement la fiscalité comportementale n’entraîne pas de changement maje
 Le marché parallèle regroupe deux catégories : les achats légaux transfrontaliers, touristiques ou duty free d’une part, les achats illégaux – produits de contrebande ou de contrefaçon – d’autre part. Je rappelle que la contrefaçon viole les droits de propriété intellectuelle et occasionne d’énormes pertes pour l’industrie. Surtout, elle approvisionne le marché en produits particulièrement dangereux ne bénéficiant d’aucune traçabilité. Au sein des 40 % du marché global que représente aujourd’hui le marché parallèle, 15 % sont des produits de contrefaçon et 61 % des volumes de contrefaçon saisis dans l’Union européenne le sont en France !
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 Ces chiffres issus de l’étude annuelle KPMG sont confortés par ceux de la Confédération des buralistes. Pour ces derniers, la perte de chiffre d’affaires due à cette concurrence illégale est estimée entre 30 % et 40 % et 450 à 500 bureaux de tabac par an mettent la clef sous la porte. En 2020, la période de confinement avait mis en lumière ce phénomène de marché parallèle : les ventes légales avaient alors augmenté de 25 %, notamment du fait de la fermeture des frontières. Par ailleurs, une étude du cabinet Alvarez & Marsal (A&M) démontre que chaque augmentation de 10 % ou plus du prix du tabac se traduit par une augmentation d’environ 7 % du marché parallèle. Elle souligne également que les moyens alloués aux forces de l’ordre et aux douanes sont très amoindris lorsque la fiscalité demeure très élevée.
 
@@ -4414,7 +4226,6 @@ J’en viens au risque sanitaire croissant et à l’absence de traçabilité da
 Autre effet pervers, la dernière étude de Santé publique France met en évidence le creusement des inégalités sociales, avec un écart de 12 points de prévalence tabagique entre les plus bas et les plus hauts revenus, de 14 points entre les personnes non diplômées et les personnes diplômées de l’enseignement supérieur et de 16 points entre les chômeurs et les actifs. La fiscalité comportementale s’apparente donc aujourd’hui à un impôt régressif. Elle est profondément inégalitaire, car elle pénalise les populations les plus précaires. C’est un point très important.
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 La France est dans une situation paradoxale en ce qu’elle détient un triple record européen en matière de niveau de fiscalité, de prévalence tabagique et de taille du marché parallèle. Ce constat nous amène aux réflexions suivantes. Les États connaissant une baisse forte et durable de leur prévalence tabagique sont ceux qui ont mis en place une politique de santé publique fondée sur le triptyque information-éducation-incitation, avec un usage minimal de l’outil fiscal. L’Allemagne, classée en avant-dernière position dans une étude sur les pays les plus moralisateurs fiscalement, affiche pourtant un taux de prévalence tabagique de 15 % seulement. Une étude de l’Institut économique Molinari montre par ailleurs que l’innovation est un outil plus puissant pour agir sur les comportements que la hausse des taxes ou les interdits. Elle conclut qu’il faudrait, d’une part, appliquer une fiscalité et une réglementation distinctes, plus favorables pour les produits à risque réduit que pour les produits avec combustion, et, d’autre part, renforcer l’information des consommateurs sur les produits alternatifs à la cigarette et sur leur bon usage. Un cadre réglementaire spécifique pour ces produits protégerait en outre les consommateurs, le segment étant inondé de produits chinois très bon marché échappant à tout contrôle.
 
@@ -4425,7 +4236,6 @@ M. Vincent Zappia, responsable des affaires publiques, British American Tobacco 
 La nicotine n’est pas cancérigène. Ce n’est pas moi qui le dis, mais l’Institut national du cancer (INCa) et l’Organisation mondiale de la santé (OMS). Si l’État se prive d’une réflexion autour de ces nouveaux moyens de consommation, il faillira dans sa mission de libérer les gens du tabac. Le PNLT a été très clair sur ce sujet, en demandant que l’on réfléchisse à un cadre réglementaire sur les nouveaux produits nicotiniques. Je vous y invite très vivement. La Suède a réussi, puisqu’elle affiche une prévalence tabagique de
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 5 %. Il en est de même du Royaume-Uni : alors que la prévalence y était semblable à la nôtre voilà quelques années, elle est aujourd’hui descendue à 12 %, grâce au vapotage.
 
@@ -4442,7 +4252,6 @@ J’entends bien que le marché parallèle s’est ouvert, que des produits de m
 Les statistiques sur le nombre de décès varient selon la méthodologie. Santé publique France avance par exemple 75 000 décès liés au tabagisme en France en 2015 quand l’OCDE, qui prend en compte le fait que la disparition de la mortalité liée au tabac serait partiellement compensée par l’augmentation des autres causes de mortalité, estime le nombre de décès prématurés à environ 16 000 par an entre 2023 et 2050. Quel regard portez-vous sur ces chiffres et sur quelles sources vous appuyez-vous ?
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 Pourriez-vous par ailleurs nous donner des éléments sur le chiffre d’affaires que vos sociétés respectives réalisent en France ?
 
@@ -4459,7 +4268,6 @@ Une large communauté médicale d’experts a accumulé des preuves scientifique
 Vous nous interrogez sur nos propositions. Aujourd’hui sont disponibles sur le marché des alternatives « sans combustion », moins nocives que la cigarette. Pour créer un cercle vertueux, il faudrait différencier leur traitement par rapport à la cigarette. Nous considérons que la fiscalité n’est pas comportementale aujourd’hui en France, car elle n’encourage pas les gens à arrêter de fumer. Elle peut d’autant moins fonctionner seule qu’existent toutes ces alternatives. La France affiche un niveau de prévalence très élevé, qui ne baisse que très lentement. En raison de fortes taxes, les prix sont élevés, ce qui rend le marché illicite extrêmement compétitif. À l’inverse, les alternatives ne sont pas compétitives ou ne sont pas encouragées. L’idée n’est pas de communiquer auprès des jeunes et des mineurs, mais auprès des fumeurs adultes, afin de les inciter à se tourner vers les alternatives. La fiscalité doit également jouer ce rôle. Elle doit surtout être accompagnée de mesures d’information et différencier les produits.
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 Prenons l’exemple de la Nouvelle-Zélande, dont l’ambition est d’atteindre une génération sans tabac en 2025. Faisant le constat que l’approche restrictive fondée sur des hausses de taxes était inefficace et aggravait les inégalités sociales, ce pays a complètement changé d’approche. Il a décidé d’encourager la réduction des risques, de mener des campagnes d’information et de différencier la fiscalité sur le vapotage et le tabac à chauffer. En l’espace de dix ans, la prévalence tabagique a été divisée par deux pour atteindre 8 %. À l’inverse, l’Australie, qui n’a pas suivi le même chemin, ne parvient pas à faire baisser sa prévalence.
 
@@ -4474,7 +4282,6 @@ Les différents plans mis en œuvre auraient induit des changements de comportem
 Par ailleurs, le maintien de la prévalence tabagique à un niveau élevé s’explique par les différents éléments déjà évoqués. Effectivement, la France, pays européen où les prix du tabac sont les plus élevés, n’est pas une île. Dès lors qu’il est possible, au sein de l’Union européenne, de traverser rapidement une frontière pour acheter des produits deux fois moins chers, les gens le font. Les achats transfrontaliers de tabac ont créé une sorte d’appel d’air. On a commencé avec une contrebande de fourmis, puis le marché parallèle a suscité l’intérêt des réseaux de criminalité et, en parallèle, la contrefaçon a explosé. En 2017, le marché parallèle était constitué pour moitié d’achats transfrontaliers et pour moitié de contrebande. En 2022, la contrefaçon en représente encore 50 %, avec une surface de contact entre acheteurs et vendeurs à la sauvette qui s’est développée de façon ahurissante. Hier, il fallait traverser la frontière ; aujourd’hui, il suffit d’aller en bas de chez soi !
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 Manifestement, la fiscalité comportementale sur le tabac n’est plus la solution. M. Bas le disait très justement : du point de vue des recettes fiscales, nous avons dépassé le pic de la courbe de Laffer. Les chiffres annuels de Santé publique France sont par ailleurs incontestables.
 
@@ -4487,7 +4294,6 @@ M. Benoît Bas. – Malgré les communications ambiguës laissant croire à une 
 Que faire ? Je le redis, il faut encourager les alternatives au travers d’un cadre fiscal favorable et, surtout, renforcer la communication auprès des fumeurs sur la balance bénéfices-risques entre les différents produits. Au Royaume-Uni, l’agence Public Health England a mis en place des politiques de ce type, ainsi qu’un cadre fiscal adapté. Rappelons au passage que si les prix sont plus élevés au Royaume-Uni, le niveau de taxes y est de 60 %, contre 84 % en France. De plus, le caractère insulaire du pays facilite la lutte contre le marché parallèle. Il y a bien une corrélation entre, d’une part, la hausse de la fiscalité et, d’autre part, la hausse du marché parallèle et la baisse des ventes légales. En revanche, il n’y en a pas avec le niveau de consommation réelle dans le pays et la prévalence tabagique.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 M. Vincent Zappia. – Madame la rapporteure générale, vous nous avez présentés comme des industriels du tabac, alors que nous sommes des industriels de la nicotine.
 
@@ -4506,7 +4312,6 @@ Mme Élisabeth Doineau, rapporteure générale. – Je pensais à des vapotages 
 M. Cyril Lalo. – Aucun d’entre nous ne vend de tels produits, qui n’ont rien à faire sur le marché. Nous avons tenté de faire cadrer ces phénomènes, mais le ministère de la santé nous a opposé une fin de non-recevoir.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 M. Benoît Bas. – En tant qu’entreprises responsables bénéficiant de contrôles qualité et d’une fabrication au sein de l’Union européenne, nous jugeons nécessaire de mener une réflexion sur la vente de tels produits, que l’on peut trouver n’importe où – dans les supermarchés, sur internet. Pourquoi les buralistes, qui, en tant que préposés de l’État, doivent s’assurer que les mineurs n’achètent pas ces produits, n’en sont-ils pas les vendeurs exclusifs ?
 
@@ -4523,7 +4328,6 @@ Mme Émilienne Poumirol. – Vous affirmez haut et fort – cela me gêne un peu
 Sur le plan de la santé publique, nous ne gagnerons rien à remplacer la cigarette par le vapotage. Et je ne parle pas du coût des maladies que je viens d’évoquer pour le budget de la sécurité sociale !
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 Mme Stéphanie Martel. – De notre point de vue, la nicotine est addictive et n’est pas sans risque. Mais cela renvoie à la notion de sevrage et, en conséquence, au PNLT. Ce programme est très axé sur le sevrage, avec des outils comme le remboursement des substituts nicotiniques ou le « Mois sans tabac », que l’on ne peut qu’encourager, mais qui restent assez peu efficaces. Quant au paquet neutre, il a eu son efficacité en 2017, au moment de son entrée en vigueur. Mais les fumeurs s’y sont habitués et, alors que l’on pourrait utiliser le paquet comme support d’information sur la nocivité des produits, un paquet neutre pour toutes les catégories de produits équivaut à dire au consommateur que tout se vaut.
 
@@ -4536,7 +4340,6 @@ M. Vincent Zappia. – Mme la rapporteure générale nous a demandé ce que nous
 Mme Émilienne Poumirol. – Je n’ai absolument pas dans l’idée qu’il faut rester immobile. Je me suis simplement insurgée contre des affirmations selon lesquelles la nicotine n’est pas cancérigène et serait un produit banal. Oui, il faut changer les comportements, et ce en répétant que la nicotine est addictive et emporte des effets cardiovasculaires.
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 Du reste, je vous rejoins entièrement sur la nécessité d’évaluer les produits utilisés pour fabriquer les liquides de vapotage, car on en sait encore trop peu sur ce sujet. Comme l’indiquait Alain Milon, on s’apercevra peut-être dans vingt ans que certains produits chimiques employés, y compris en l’absence de nicotine, sont toxiques. Il serait donc utile d’avoir des évaluations scientifiques régulières sur ces questions. Nous pourrions ainsi mieux informer les consommateurs.
 
@@ -4557,7 +4360,6 @@ Je souhaite vous interroger sur votre volume de ventes dans l’Union européenn
 Vous avez indiqué que la consommation de cigarettes en France ne baissait pas, car les consommateurs se fournissent dans les pays frontaliers.
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 J’ignore comment sont calculées ces statistiques, dès lors que les consommateurs ne déclarent pas leurs achats de cigarettes en franchissant la frontière à leur retour de Belgique, du Luxembourg ou d’Espagne.
 
@@ -4576,7 +4378,6 @@ M. Benoît Bas. – Japan Tobacco n’a pas relevé d’impact sur le comporteme
 La baisse de la prévalence du tabagisme résulte effectivement d’un ensemble de mesures – plus incitatives que punitives, comme on l’a vu –, non de l’instauration du paquet neutre. Cette dernière découlait d’un postulat erroné, à savoir que le fumeur fait son choix dans le rayon du buraliste en fonction de la couleur du paquet. Or le fumeur, lorsqu’il est habitué à une marque de cigarettes, achète toujours la même, indépendamment du packaging.
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 M. Vincent Zappia. – Jamais au grand jamais nous ne ciblons les jeunes ! Les industriels du tabac ont été accusés d’avoir inventé les cigarettes jetables. C’est faux ! Je n’ai pas peur de nommer le premier acteur qui est arrivé sur le marché français avec des arômes et un marketing agressif à destination des jeunes : il s’agit de la société Liquideo, avec ses cigarettes jetables WPuff. Nous n’avons pas inventé les cigarettes jetables et il n’était pas question pour nous, à l’origine, d’en vendre ; nous avons seulement dû répondre à un marché.
 
@@ -4591,7 +4392,6 @@ Pour rebondir sur les propos de Vincent Zappia concernant les jeunes, nous devon
 De ce point de vue, nos entreprises suivent une approche responsable : leurs produits ne sont pas attractifs pour les jeunes et sont distribués dans des réseaux qui, en principe, sont eux aussi responsables. Néanmoins, un arsenal de mesures et de réglementations reste à mettre en place pour éviter l’accès des jeunes aux produits – sans pour autant en priver les fumeurs. Un compromis doit être trouvé entre ces deux impératifs, conformément à l’approche suivie par le rapport « Les nouveaux produits du tabac ou à base de nicotine : lever l’écran de fumée » de 2023 de l’Opecst. Votre ancienne collègue Catherine Procaccia, qui en était l’une des auteurs, s’était intéressée aux moyens de réglementer les arômes des cigarettes électroniques et les puffs, tout en insistant sur la nécessité de faire avancer l’évaluation des nouveaux produits en France, notamment par l’Anses.
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 La France est aussi isolée sur la question de l’évaluation. Dans les pays qui nous entourent, mais pas seulement – les États-Unis, le Japon, l’Allemagne, les Pays-Bas, le Royaume-Uni ou l’Italie –, les autorités de santé émettent des avis, font des revues de littérature et réalisent leurs propres études pour montrer que le tabac chauffé, le vapotage, les sachets de nicotine et le snus sont moins nocifs que la cigarette. Les évaluations varient selon les autorités, tous les produits n’étant pas systématiquement étudiés ; mais c’est en tout cas le travail que nous attendons de notre autorité d’évaluation des risques !
 
@@ -4606,7 +4406,6 @@ M. Benoît Bas. – C’est la raison pour laquelle nous soutenons l’initiativ
 Cette audition a fait l’objet d’une captation vidéo qui est disponible en ligne sur le site du Sénat.
 
 <!-- p. 203 -->
-<!-- entete-page: - 203 - -->
 
 ## Audition de M. Philippe Coy, président de la Confédération des buralistes
 
@@ -4627,7 +4426,6 @@ Chargé de cette organisation depuis octobre 2017, j’exerce moi-même le méti
 Cette proximité n’a pas douché mon ambition de devenir buraliste et de porter cette vision d’une profession qui est avant tout une profession de commerçant engagée sur tous les territoires, désireuse d’être utile au travers d’un plan de transformation que j’ai initié lors de mon arrivée aux responsabilités. Mon constat était qu’après des années difficiles, le réseau de buralistes disposait malgré tout d’opportunités : 10 millions de Français fréquentent chaque jour nos commerces, dont 42 % ne viennent pas pour acheter du tabac.
 
 <!-- p. 204 -->
-<!-- entete-page: - 204 - -->
 
 Au-delà des sujets préoccupants et prégnants du tabac, cœur de métier des buralistes, nous devions donc saisir toutes les opportunités dans le cadre de ce plan, signé dès 2018 avec le ministère des comptes publics. J’ai porté une vision non pas de combat, mais davantage de soutien et de mutation du métier de buraliste. L’évolution n’est en aucun cas synonyme de reniement : il s’agit de savoir s’adapter aux enjeux contemporains et aux contraintes réglementaires, ledit plan ayant été renouvelé en janvier 2022 pour cinq ans supplémentaires.
 
@@ -4638,7 +4436,6 @@ D’ici à la fin de mon mandat en octobre 2025, je souhaiterais bâtir un meill
 Les entrepreneurs que je représente, engagés au service d’une population, d’un territoire et d’un métier, expriment, à l’instar de leurs concitoyens, de nombreuses inquiétudes. Témoins du quotidien, les buralistes souhaitent être utiles et faire évoluer leur métier de débitant à commerçant d’utilité locale. En remplissant le rôle de relais essentiel du lien social et du bien-vivre ensemble dans les territoires, ils sont en quelque sorte « les plus près des plus éloignés ». Dans le cadre de ces évolutions du métier, nous devons tenir compte des contraintes sociétales et servicielles : le buraliste est en effet au service des populations et des territoires, son contrat de gérance impliquant des obligations auprès de la direction générale des finances publiques (DGFiP) – avec le paiement de proximité – et du service postal.
 
 <!-- p. 205 -->
-<!-- entete-page: - 205 - -->
 
 Nous ne sommes en aucun cas des opposants à la santé publique. Comme je l’ai expliqué aux quatre ministres avec qui j’ai été amené à travailler en six années de mandat, les manifestations des buralistes organisées dès 2003 ne visaient pas la politique de santé publique à proprement parler – nous devons tous en être les acteurs – mais la méthode choisie, à savoir une augmentation exponentielle de la pression fiscale. Le premier plan Santé adopté sous la présidence de Jacques Chirac avait abouti à une augmentation du prix du tabac de 40 % en octobre 2003, d’où des années difficiles et la fermeture de 10 000 établissements en l’espace de quinze ans, phénomène que vous avez pu observer dans vos territoires respectifs. La fermeture de ces commerces de proximité a souvent été un drame, tant ils pouvaient être l’âme d’un village ou d’un quartier. Mes collègues qui ont baissé définitivement le rideau n’étaient pas fautifs, mais n’ont pas eu le temps de s’adapter à un changement brutal.
 
@@ -4651,7 +4448,6 @@ Dans le cadre de cette mission d’information, nous souhaitons examiner les eff
 S’agissant de votre Confédération, nous centrons nos interrogations sur le tabac, même si vous pouvez être amenés à vendre de l’alcool et des jeux, sujets que nous pourrions aborder en examinant l’ensemble des comportements addictifs. En résumé, nous souhaitons identifier les leviers permettant d’améliorer les comportements et d’éviter un certain nombre de décès prématurés.
 
 <!-- p. 206 -->
-<!-- entete-page: - 206 - -->
 
 Vous avez évoqué les nombreuses fermetures d’établissement, qui ne semblent pas exclusivement liées à la hausse du prix du tabac dans la mesure où la démographie et les comportements de nos concitoyens ont évolué. Nous sommes cependant conscients de la nécessité d’offrir la possibilité à une profession dont l’activité économique est affectée par une politique publique de trouver des voies d’adaptation. Pouvez-vous nous en dire davantage sur les 42 % de clients qui n’achètent pas de tabac ?
 
@@ -4666,7 +4462,6 @@ Parallèlement, des changements dans les comportements sociétaux sont intervenu
 À la fois très forte et très rapide en France, la diminution des volumes n’a pas suivi les évolutions de la société. Les buralistes n’ont pas cru à la cigarette électronique lors de son arrivée quinze ans plus tôt, d’où une inadaptation du réseau à des clients qui souhaitaient abandonner une consommation de tabac onéreuse et nocive pour s’orienter vers des produits moins nocifs.
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 Pris dans la tourmente de la fiscalité, le réseau a été lourdement affecté, enregistrant une perte de volumes et de valeur. Sur le premier aspect, je rappelle que nous sommes un commerce de flux, chaque établissement accueillant en moyenne 450 clients à 500 clients par jour. Un client qui vient acheter du tabac en profite généralement pour acheter un jeu ou un journal, ce flux de fréquentation assurant l’équilibre économique de l’établissement. Nous avons connu un nombre élevé de fermetures en raison de la diminution de ce flux, que le plan de transformation vise à enrayer.
 
@@ -4677,7 +4472,6 @@ L’enjeu de la protection des mineurs est bien évidemment essentiel. La Confé
 En 2019, nous avons lancé une campagne de communication plus positive accompagnant l’affichage des interdictions réglementaires. Inspirée du modèle anglais, celle-ci a été menée au moyen de stickers indiquant « Si tu veux en acheter et que tu as l’âge requis, prouve ton identité », afin de responsabiliser le consommateur. Il nous fallait néanmoins aller plus loin, d’où la création en 2023 d’une plateforme de certification dénommée « Bob » (buraliste officiellement bienveillant), qui repose, je le concède, sur le volontariat. Afin d’adapter notre message aux jeunes, nous avons sollicité des écoles de marketing et retenu un projet inspiré par celui qui est mené en matière de prévention routière avec le chauffeur Sam. Le buraliste doit ainsi obtenir neuf sur dix en validant plusieurs modules en ligne – tabac, vape, alcool et jeux – pour recevoir ensuite un diplôme qu’il peut afficher dans son établissement, une partie des clients étant sensibles à ce geste responsable en faveur de la protection des mineurs.
 
 <!-- p. 208 -->
-<!-- entete-page: - 208 - -->
 
 Nous sommes donc pleinement engagés dans cette démarche, afin de responsabiliser les 23 000 buralistes et leurs 80 000 collaborateurs. J’ajoute que cet objectif de protection des mineurs ne suscite plus aucune contestation dans notre réseau, à tel point que nous avons accueilli des professionnels de santé lors des deux dernières éditions de notre congrès national, dont l’addictologue Jean-Pierre Couteron, venu animer une conférence sur les dangers que représente l’accès des mineurs à des produits tels que le tabac ou le jeu, ainsi que William Lowenstein, autre expert renommé. Je tiens à souligner la difficulté à trouver des intervenants en raison de la diabolisation dont nous sommes parfois l’objet, alors que nous ne pourrons pas adopter de bonnes pratiques sans échanger avec ces professionnels de santé.
 
@@ -4688,7 +4482,6 @@ L’outil fiscal ne s’est donc pas montré aussi vertueux qu’escompté en l�
 En outre, le phénomène de la contrefaçon s’est développé depuis la pandémie. Je me souviens d’un message de la directrice générale des douanes, en 2020, m’indiquant qu’aucune usine de contrefaçon n’existait en France : elle s’était ensuite ravisée en précisant que ses services n’en avaient pas encore trouvé, avant que cinq usines soient découvertes et démantelées. L’une d’entre elles était installée dans la banlieue de Toulouse au fond d’un garage et fabriquait 1 500 cigarettes par minute.
 
 <!-- p. 209 -->
-<!-- entete-page: - 209 - -->
 
 Nous avons donc cassé le modèle de prévention et abîmé une profession, sans atteindre les objectifs fixés en matière de santé publique. Une fois encore, je ne prétendrai pas que fumer est bon pour la santé et ne réclamerai pas de retour en arrière, mais j’insiste sur le fait que la France ne peut agir seule. L’importance du phénomène de contrefaçon a encore été illustrée cette semaine, 17 tonnes de tabac contrefait ayant été saisies à Angers. Je tiens d’ailleurs à saluer le remarquable travail de l’administration des douanes, présente en permanence sur le terrain et dont les agents mettent parfois en péril leur intégrité physique.
 
@@ -4703,7 +4496,6 @@ Mme Solanges Nadille. – Comment voyez-vous l’avenir de vos commerces alors q
 M. Philippe Coy. – Avec un mélange de sérénité et d’ennui. En ce qui concerne la fiscalité, les objectifs de collecte affichés dans le cadre des projets de loi de financement de la sécurité sociale ne sont plus atteints depuis quelques années. Si la hausse du prix du tabac venait conforter les revenus des buralistes, l’inquiétude ne serait pas de mise, mais nous observons depuis deux ans la conjonction entre une baisse des volumes et des valeurs négatives chez les buralistes. L’année dernière, les volumes comme les valeurs ont reculé de 7,5 %, une symétrie qui n’avait jamais été constatée jusqu’à présent et qui signifie que le rendement de la fiscalité est lui-même largement affecté.
 
 <!-- p. 210 -->
-<!-- entete-page: - 210 - -->
 
 Il serait bien sûr irréaliste de vous demander de faire marche arrière : solliciter un moratoire semble plus raisonnable afin de pouvoir organiser des politiques de santé publique. Pour y parvenir, j’estime que nous devrions faire preuve d’une ambition en termes de prévention et d’éducation qui fait à ce stade cruellement défaut. Souvent citée, l’Allemagne pourrait être une source d’inspiration, car ce pays a obtenu de véritables résultats avec une prévalence tabagique inférieure de 10 points à celle de la France. La publicité pour le tabac y était pourtant autorisée jusqu’à récemment, tandis que les prix y sont plus bas et que des distributeurs automatiques y sont accessibles. L’écart avec la France tient à l’existence d’une véritable politique éducative et de sensibilisation, dès le plus jeune âge.
 
@@ -4716,7 +4508,6 @@ Ayant participé récemment à la célébration des dix ans du monopole hongrois
 L’horizon des buralistes se dessine également au travers du renforcement de leur rôle de commerce essentiel de proximité : ils peuvent prendre le relais de La Poste, voire celui des établissements bancaires en installant des distributeurs d’argent à leurs frais. Dans une logique similaire, le succès du paiement de proximité pour les impôts du quotidien a pleinement satisfait la DGFiP tout en facilitant la vie des usagers. Nous sommes donc utiles aux territoires, en complément et non pas en remplacement du service public.
 
 <!-- p. 211 -->
-<!-- entete-page: - 211 - -->
 
 Ces évolutions n’ont rien d’inné chez des commerçants indépendants, mais il me semble indispensable d’accomplir ce pas de côté pour assurer un avenir à notre profession, qui doit s’adapter aux nouvelles générations et aux nouveaux produits.
 
@@ -4733,12 +4524,10 @@ Selon moi, il vaudrait mieux anticiper afin de renforcer le monopole d’État e
 M. Alain Milon, président. – Je suis complètement d’accord avec vos dernières propositions. Je vous remercie.
 
 <!-- p. 212 -->
-<!-- entete-page: - 212 - -->
 
 Cette audition a fait l’objet d’une captation vidéo qui est disponible en ligne sur le site du Sénat.
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 ## Audition de MM. Thomas Gauthier, directeur général de la Fédération
 
@@ -4757,7 +4546,6 @@ Ce contrôle, qui s’inscrit dans une réflexion sur les politiques de prévent
 Nos travaux de cet après-midi font l’objet d’une captation vidéo, diffusée en direct sur le site du Sénat, puis accessible en ligne ; ils feront également l’objet d’un compte rendu public. Nous avons le plaisir d’entendre M. Jérôme Volle, vice-président de la Fédération nationale des syndicats d’exploitants agricoles (FNSEA), M. Thomas Gauthier, directeur général de la Fédération française des spiritueux, Mme Magali Filhue, déléguée générale de Brasseurs de France, M. Jérôme Perchet, président de la Fédération française des vins d’apéritif et, en visioconférence, M. Samuel Montgermont, président de Vin & Société.
 
 <!-- p. 214 -->
-<!-- entete-page: - 214 - -->
 
 M. Thomas Gauthier, directeur général de la Fédération française des spiritueux. – Composé à 95 % par des petites et moyennes entreprises (PME), notre secteur constitue la première filière de l’Union européenne (UE) en termes de valeur créée et de diversité des productions. Il dégage un chiffre d’affaires de 13 milliards d’euros, avec un PIB induit de 17 milliards d’euros et, à l’export, grâce au vin, c’est le deuxième ou troisième solde positif – à hauteur de 15 milliards d’euros – de la balance commerciale française. Selon une étude réalisée par le cabinet indépendant Utopies, le secteur compte 151 600 emplois, soit un emploi direct pour 12,7 emplois indirects ou induits.
 
@@ -4772,7 +4560,6 @@ Par ailleurs, l’explosion de nos coûts de production, combinée à de mauvais
 En termes de santé, on note une baisse de 60 % en soixante ans de la consommation moyenne de boissons alcoolisées. La consommation quotidienne s’établit à 8 %, contre 25 % dans les années 1990. Aujourd’hui, 60 % des Français consomment moins d’une fois par semaine une boisson alcoolisée. Ces tendances lourdes s’accélèrent aujourd’hui. De même, les alcoolisations ponctuelles importantes (API), notamment chez les jeunes, se sont réduites de 32 % en six ans.
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 De manière générale, on constate une évolution sociétale de la consommation des boissons alcoolisées ; cette tendance s’inscrit dans la durée. De notre côté, si nous condamnons sans ambiguïté la consommation nocive, nous défendons l’idée d’une consommation modérée et raisonnable, préservant la convivialité si importante dans notre société. Pour cela, nous développons une offre permettant de consommer moins mais mieux, que l’on appelle également « premiumisation ».
 
@@ -4787,7 +4574,6 @@ Cependant, nous subissons la diminution structurelle de la consommation d’alco
 Cette diminution de la consommation a des effets immédiats. On observe ainsi une fragilité structurelle de nos entreprises, avec, pour la première fois cette année, un nombre de fermetures supérieur au nombre d’ouvertures. Actuellement, plus d’une soixantaine d’entreprises se trouvent devant le tribunal de commerce, et nous recensons plus d’une centaine de fermetures volontaires. La fragilité du marché des micro-brasseries est due à la baisse de la consommation, mais aussi à une forte augmentation du coût des intrants ; je pense notamment au verre, dont l’augmentation du coût est liée à celle de l’énergie. Nous subissons à la fois l’augmentation du prix de nos matières premières, que celles-ci soient industrielles ou agricoles, et de nos coûts directs, comme celui de l’énergie.
 
 <!-- p. 216 -->
-<!-- entete-page: - 216 - -->
 
 Pour faire de la bière, quatre ingrédients sont nécessaires : l’eau, l’orge, le houblon et la levure. La France est, avant tout, un pays d’orge brassicole ; une bière sur cinq dans le monde est brassée avec de l’orge ou du malt français. Notre performance s’explique par un travail en filière, notamment concernant les recherches et le développement. La filière de l’orge est ainsi très structurée, « de l’épi au demi », comme on dit. En 2020, nous avons lancé une interprofession autour du houblon, afin de relancer une filière qui éprouve des difficultés depuis la crise des années 1980.
 
@@ -4800,7 +4586,6 @@ C’est le vin, en premier lieu, qui nous fédère. Tous les produits représent
 En revanche, en France, la consommation de nos produits est en baisse. Entre 2013 et 2022, la consommation des vins d’apéritif a diminué de 22 % en volume (- 11 % pour la catégorie des vermouths, - 28 % pour celle des portos, et - 23 % pour celle des vins mousseux sans IG).
 
 <!-- p. 217 -->
-<!-- entete-page: - 217 - -->
 
 La principale activité de notre fédération consiste à apporter un support réglementaire à nos adhérents. La FFVA, attachée à la promotion d’une consommation responsable de boissons alcoolisées et à la prévention contre les comportements à risque, est membre fondateur de l’association Prévention et modération.
 
@@ -4813,7 +4598,6 @@ Concernant la consommation des buveurs excessifs, comme le montre l’exemple é
 La filière viticole connaît aujourd’hui une crise profonde. De manière conjoncturelle, les marchés s’avèrent plus complexes et plus tendus à développer. À un niveau plus structurel et propre à la filière viticole, la déconsommation que nous subissons s’accélère ; cela entraîne une surproduction, avec aujourd’hui 100 000 hectares de vignoble que nous nous apprêtons à arracher. La situation économique de la viticulture est donc très fragilisée.
 
 <!-- p. 218 -->
-<!-- entete-page: - 218 - -->
 
 Nous avons pour habitude, au travers de la marque France, de porter haut et fort les valeurs de la viticulture. Il convient aujourd’hui de cultiver et de préserver ces valeurs. La fiscalité comportementale ne nous permet pas de sauvegarder notre capacité de production. Si l’on ajoutait à cette déconsommation une fiscalité comportementale, ce n’est pas 100 000 hectares que l’on devrait arracher pour recalibrer notre production, mais probablement le double ou le triple ; pour vous donner une idée, il faudrait alors supprimer l’équivalent de trois fois le vignoble de la vallée du Rhône.
 
@@ -4826,7 +4610,6 @@ M. Jérôme Volle, vice-président de la Fédération nationale des syndicats d�
 La filière vitivinicole représente aujourd’hui 440 000 emplois directs et indirects. Elle est présente sur quasiment tous les territoires ; certains, qui n’avaient pas de filières, sont en train d’investir dans des plantations de vignes, ce qui montre bien le dynamisme rural. Beaucoup d’exploitants vivent de la filière vitivinicole, notamment dans des régions où il y a peu d’autres productions. La taille moyenne d’une exploitation reste familiale ; elle s’établit autour de sept hectares de vignes, avec des systèmes coopératifs très développés. Par ailleurs, le secteur se situe en troisième position des contributeurs à l’excédent commercial, avec 59 milliards d’euros de la vigne au verre et, si l’on compte l’ensemble des intermédiaires et toutes les taxes, 92 milliards d’euros pour la filière. Je rappelle que la France est également le premier producteur d’orge brassicole de l’UE.
 
 <!-- p. 219 -->
-<!-- entete-page: - 219 - -->
 
 Dans un contexte inflationniste, le marché des vins et spiritueux a connu une hausse des prix en 2022. La tendance est à la déconsommation des produits en France. En revanche, on observe une hausse des ventes à l’exportation, à hauteur de 10,8 % en 2022. Cela s’explique par la levée des restrictions tarifaires, notamment celle des États-Unis, et par des vendanges particulièrement réussies, avec de bons millésimes. Sous l’effet de l’inflation, les coûts de production du secteur augmentent, avec un fort impact économique sur notre filière.
 
@@ -4841,7 +4624,6 @@ En matière d’alcool, la France dispose d’un cadre légal et réglementaire 
 Si l’on souhaite prévenir les conduites à risque, nous devons collectivement nous interroger sur les causes poussant un grand nombre de nos concitoyens à recourir à des substances addictives ou psychotropes, avec les conséquences dramatiques que cela entraîne. La problématique relève de la santé publique plutôt que de la taxation de l’alcool et des vins.
 
 <!-- p. 220 -->
-<!-- entete-page: - 220 - -->
 
 M. Alain Milon, président. – Notre domaine d’évaluation est la santé. Chaque année, nous regardons en détail le projet de loi de financement de la sécurité sociale (PLFSS) et nous constatons que, régulièrement, les dépenses de santé liées au sucre, à l’alcool et au tabac sont en augmentation. Or nous ne disposons plus des recettes nécessaires pour mettre en œuvre la politique de santé publique sur le territoire national.
 
@@ -4860,7 +4642,6 @@ Comment peut-on améliorer l’efficacité et la performance, avec des recettes 
 M. Jérôme Volle. – L’investissement humain du producteur de vin commence dès l’acte de vente. Dans les différents endroits où le vin est commercialisé, la question de la modération est toujours prise en considération. Cet investissement n’est pas calculable sur le plan économique, mais chaque acteur a bien conscience des enjeux.
 
 <!-- p. 221 -->
-<!-- entete-page: - 221 - -->
 
 Vous avez évoqué les 10 % des citoyens qui consomment 58 % du volume. Le sujet n’est pas de perdre des consommateurs ; nous sommes passés de plus de 60 millions à environ 39 millions d’hectolitres produits en moyenne en France, sachant qu’une part de la production vient d’Espagne ou d’autres régions d’Europe. En revanche, on observe une progression au niveau des exportations. Nous avons vocation à faire connaître notre patrimoine et notre culture, en proposant dans le monde entier des produits de qualité et reconnus.
 
@@ -4883,7 +4664,6 @@ En tant que têtes de réseau, nous pouvons diffuser dans les territoires les bo
 Certaines associations ne travaillent pas avec nous, car, en acceptant nos financements, elles perdraient du même coup leurs financements publics, alors même que notre budget nous permettrait de les aider. Certains représentants d’organisations publiques leur imposent de choisir entre des financements privés ou publics.
 
 <!-- p. 222 -->
-<!-- entete-page: - 222 - -->
 
 Mme Magali Filhue. – Sur cette question-là, nous pouvons vous fournir des exemples précis d’associations nous ayant adressé des courriers en ce sens. Cela soulève un véritable problème en matière de co-construction de la politique de prévention.
 
@@ -4904,7 +4684,6 @@ Nous ne sommes pas des acteurs de la prévention, mais nous pouvons soutenir les
 Nous pensons que la prévention ciblée est l’une des meilleures, compte tenu de l’évolution sociétale des consommations. À cet égard, selon un rapport de l’Observatoire français des drogues et des tendances addictives (OFDT), l’alcool n’est « plus systématiquement perçu comme une dimension incontournable de la fête aux yeux des nouvelles générations d’adolescents ».
 
 <!-- p. 223 -->
-<!-- entete-page: - 223 - -->
 
 Il faut accompagner cette évolution structurelle des comportements sur l’ensemble des classes d’âges ; la jeune génération est plus responsable que les précédentes.
 
@@ -4927,7 +4706,6 @@ Mme Cathy Apourceau-Poly, rapporteure. – Et ce alors même qu’il s’agit de
 M. Thomas Gauthier. – En effet, certaines associations, parce qu’elles travaillent avec nous, sont obligées de renoncer à des financements publics.
 
 <!-- p. 224 -->
-<!-- entete-page: - 224 - -->
 
 Mme Élisabeth Doineau, rapporteure générale. – Est-ce également le cas pour l’association Prévention et Modération ?
 
@@ -4956,7 +4734,6 @@ Dans les Drom, il y a un véritable problème, et je n’en connais pas la solut
 M. Alain Milon, président. – Il faut lutter contre les habitudes qui peuvent exister dans les Drom, comme elles ont pu exister dans d’autres régions de France – je pense au verre de calvados le matin ! – avant que les habitudes ne changent et que la santé de nos concitoyens ne s’améliore.
 
 <!-- p. 225 -->
-<!-- entete-page: - 225 - -->
 
 M. Jérôme Perchet. –Dans les Drom, ce n’est pas forcément le rhum qui est un facteur d’alcoolisation, même si l’on en produit. Le problème n’est pas que celui du simple accès au produit ; l’alcoolisation peut se faire avec tous les types de produits.
 
@@ -4979,7 +4756,6 @@ Un tel éclairage serait utile pour orienter la politique de santé. Ceux qui cr
 Il faut travailler sur la prévention, ce que l’on pourrait faire aisément si les chiffres étaient actualisés. Ils ne permettent pas de disposer d’une vision objective de la trajectoire, alors que la consommation est très occasionnelle aujourd’hui, même si la consommation excessive existe encore.
 
 <!-- p. 226 -->
-<!-- entete-page: - 226 - -->
 
 Si nous avons gagné la bataille de la modération, nous devons désormais gagner la bataille de la consommation excessive, qui se remportera par de la prévention ciblée. Or la fiscalité comportementale aurait un effet sur l’ensemble des consommateurs et non sur certains publics cibles.
 
@@ -5000,7 +4776,6 @@ M. Alain Milon, président. – Nous attendons vos réponses écrites. Si vous a
 Cette audition a fait l’objet d’une captation vidéo qui est disponible en ligne sur le site du Sénat.
 
 <!-- p. 227 -->
-<!-- entete-page: - 227 - -->
 
 ## Audition de MM. Jean-Philippe André, président (en visioconférence),
 
@@ -5021,7 +4796,6 @@ Nous avons donc le plaisir d’entendre M. Laurent Oger, directeur général de 
 Mme Hélène Courades, directrice générale de Boissons rafraîchissantes de France. – Il est important de revenir sur l’ambition et l’efficacité réelle de la fiscalité appliquée aux produits que nous représentons. Le secteur des boissons rafraîchissantes sans alcool, porté par Boissons rafraîchissantes de France, a été précurseur en la matière.
 
 <!-- p. 228 -->
-<!-- entete-page: - 228 - -->
 
 La fiscalité n’est pas forcément le meilleur outil pour lutter contre l’obésité. En effet, la taxe sur les boissons sucrées n’est pas corrélée avec une baisse de l’obésité dans les pays qui l’ont instaurée, que ce soit en France ou ailleurs. Sur le long terme, les habitudes de consommation perdurent. Les consommateurs continuent à consommer les mêmes produits ou les remplacent par d’autres produits « plaisir ». Le nombre de calories consommées ne diminue donc pas forcément, du fait de ce phénomène d’adaptation.
 
@@ -5036,7 +4810,6 @@ Les édulcorants à faible teneur en calories ont été soumis à la fiscalité 
 M. Jean-Philippe André, président de l’Association nationale des industries alimentaires. – Le sujet, de quelque manière qu’on le traite, touche à la première industrie de notre pays. L’industrie agroalimentaire rassemble en effet 450 000 emplois et 19 000 entreprises.
 
 <!-- p. 229 -->
-<!-- entete-page: - 229 - -->
 
 Nous ne sommes pas favorables à l’instauration d’une taxe. Il y va de la santé économique de notre secteur, d’autant que les chiffres de la compétitivité ne sont pas bons depuis plusieurs années. Ainsi, l’industrie alimentaire a diminué de moitié sa part de marché à l’export. De plus, nous essayons de convaincre plusieurs groupes étrangers de continuer à investir en France. Il est essentiel de leur donner de la visibilité en matière fiscale. Ne ravivons pas l’image d’une France qui chercherait à résoudre le moindre problème par l’instauration d’une taxe supplémentaire. En outre, l’activité des entreprises est compliquée par la période d’hyperinflation que nous traversons. Près de 20 % seulement des 75 plus grandes entreprises de l’agroalimentaire ont connu une augmentation de leur activité en volumes en 2023.
 
@@ -5051,7 +4824,6 @@ Les produits de l’industrie agroalimentaire française sont appréciés et env
 Mme Élisabeth Doineau, rapporteure générale. – Cathy Apourceau-Poly et moi-même avons conscience de l’importance des industries alimentaires sur notre territoire, mais, en tant que membres de la commission des affaires sociales, nous nous soucions particulièrement de la santé de nos concitoyens. Chacun doit pouvoir faire une activité physique et bien se nourrir.
 
 <!-- p. 230 -->
-<!-- entete-page: - 230 - -->
 
 La mission d’information qui nous a été confiée a trait à la fiscalité comportementale, appliquée à un champ très vaste couvrant tant le tabac et l’alcool que les boissons sucrées et les aliments trop gras, trop salés ou trop sucrés. Toutefois, il existe d’autres leviers pour réduire les risques associés à ces substances, pour améliorer la santé des Français et, à long terme, réduire les dépenses de santé. C’est un enjeu important, le déficit de la sécurité sociale étant dû en grande partie à celui de l’assurance maladie.
 
@@ -5068,7 +4840,6 @@ L’éducation nutritionnelle est également très présente dans nos campagnes 
 Enfin, certains projets de recherche au long cours sont suivis par l’ISA en partenariat avec des universités, dont les protocoles ont été publiés. Nous espérons que leurs résultats participeront à la discussion, en toute transparence.
 
 <!-- p. 231 -->
-<!-- entete-page: - 231 - -->
 
 M. Jean-Philippe André. – Dans nos affaires, nous cherchons l’efficacité, en toute responsabilité. Si nous ne sommes pas favorables au déploiement de nouvelles taxes, nous sommes prêts à vous soutenir et à vous présenter nos pistes de travail. La première a trait à la reformulation de gamme. L’un des principaux adhérents de Boissons rafraîchissantes de France a bien montré qu’il était possible de reformuler une gamme sans perdre en efficacité commerciale. Le brasseur que j’ai été peut ainsi témoigner que la bière sans alcool, devenue aujourd’hui un produit tendance, a eu initialement du mal à s’imposer. Or la qualité de certaines bières sans alcool concurrence désormais celle de certaines bières traditionnelles. De même, dans une gamme comme celle de l’entreprise que je représente, en confiserie, nous avons introduit progressivement des produits présentant 30 % de sucre en moins. Ce type de reformulation de gamme mériterait d’être généralisé.
 
@@ -5081,7 +4852,6 @@ Nous pouvons agir ensuite sur l’éducation. L’équilibre alimentaire n’est
 Certaines initiatives ne sont pas encore abouties, comme le Nutriscore. Nous sommes favorables, à ce propos, à un dispositif de dimension européenne, pour ne pas stigmatiser un pays par rapport à un autre.
 
 <!-- p. 232 -->
-<!-- entete-page: - 232 - -->
 
 Nous soutenons également plusieurs initiatives. La grande majorité de nos adhérents qui sont annonceurs ont adhéré à l’European Union Pledge (EU Pledge), code de conduite par lequel ils s’engagent à ne plus diffuser de publicités auprès des enfants de moins de 13 ans. Nous avons signé aussi une charte avec l’Arcom, dont l’application s’achève en 2024. Presque plus aucun annonceur n’est présent sur les écrans destinés aux enfants. Nous travaillons à présent sur les engagements que prendra l’industrie agroalimentaire pour la charte Arcom couvrant les années 2025 à 2028.
 
@@ -5098,7 +4868,6 @@ Les reformulations se font-elles régulièrement ? Comment procédez-vous pour r
 Des études sont menées, notamment à Lille par le professeur Storme, sur les 1 000 premiers jours de l’enfant. Travaillez-vous avec ces professeurs de médecine sur des produits nouveaux ? Les 1 000 premiers jours sont notamment ceux de la découverte du goût. Reformulez-vous des produits nouveaux pour qu’ils soient moins riches en gras et en sucre ?
 
 <!-- p. 233 -->
-<!-- entete-page: - 233 - -->
 
 Mme Hélène Courades. – Des engagements ont été pris par Boissons rafraîchissantes de France pour baisser de 5 % le taux de sucre de ses produits entre 2010 et 2015. Je pourrai vous transmettre des tableaux à ce sujet. En Europe, le taux de sucre a diminué de 10 % entre 2000 et 2015, puis de 10 % supplémentaires entre 2015 et 2019. Une nouvelle diminution de 10 % intervient sur la période actuelle, entre 2019 et 2025. Les boissons ont donc fortement évolué.
 
@@ -5117,7 +4886,6 @@ M. Jean-Philippe André. – La diminution du portionnage s’avère en effet an
 S’agissant des 1 000 premiers jours de l’enfant, l’Ania vient de lancer un plan de travail dont l’un des axes consiste à analyser, de manière plus fine et plus scientifique qu’à l’heure actuelle, le phénomène de l’obésité, et à se pencher sur l’éducation des enfants à l’alimentation. La réflexion devrait d’ailleurs s’élargir à l’éducation des enfants à l’utilisation des écrans au cours de ces 1 000 premiers jours.
 
 <!-- p. 234 -->
-<!-- entete-page: - 234 - -->
 
 Concernant le risque d’une catastrophe sociale, notre industrie est très résiliente, ce qui devrait dissiper vos inquiétudes, madame la sénatrice. Les entreprises ont en effet appris à répondre à toutes les demandes, même lorsque celles-ci viennent contrarier le développement des affaires. J’adopterai même un angle d’interrogation différent : comment pourrions-nous faire en sorte que les entreprises agroalimentaires, bien plus légitimes que leurs concurrentes étrangères, deviennent, dans votre circonscription et au-delà, un atout qu’il convient de développer ?
 
@@ -5134,7 +4902,6 @@ Mme Hélène Courades. – Je ne saurais vous répondre précisément sur le bud
 M. Jean-Philippe André. – Nous vous fournirons les chiffres pour nos actions d’éducation. L’action la plus claire et la plus quantifiable renvoie à la participation des annonceurs de l’Ania à des campagnes d’information, à la production et à la diffusion de messages d’éducation. Une fois encore, nous avons fait part de notre disponibilité à l’Arcom pour renouveler et renforcer cet effort : nous ne pouvons pas nous opposer à une taxe nutritionnelle sans nous mobiliser dans le même temps pour ces campagnes.
 
 <!-- p. 235 -->
-<!-- entete-page: - 235 - -->
 
 Par ailleurs, votre question sur la réduction des portions est en effet particulièrement soupçonneuse, mais c’est de bonne guerre et j’accepte volontiers ce débat. J’y répondrai en indiquant qu’un industriel peut fort bien chercher à atteindre deux objectifs concomitants, en développant ses affaires de manière harmonieuse, au bénéfice des actionnaires et des salariés d’une part ; en agissant de manière responsable, d’autre part. Ainsi, nous ne sommes plus présents sur les écrans destinés aux enfants depuis plus de dix ans et avons retiré des additifs de nos produits alors que personne ne nous y avait contraints. L’activité s’est-elle arrêtée pendant cette période ? Non, elle s’est même, au contraire, développée, et je pense que nous devrions développer cet état d’esprit dans le pays.
 
@@ -5151,7 +4918,6 @@ Mme Christine Bonfanti-Dossat. – Le consommateur pourrait ne pas revenir vers 
 Mme Hélène Courades. – La diminution de la consommation ne s’accompagne pas d’une réduction du nombre de calories consommées, ce qui signifie que le consommateur boit ou mange d’autres produits en substitution aux boissons sucrées. C’est pourquoi l’outil fiscal ne semble pas nécessairement efficace sur le long terme : je note que le Chili et le Mexique, qui ont instauré une taxe sur les sodas élevée, affichent également de forts taux d’obésité. Si une taxe peut être l’un de leviers de lutte contre l’obésité, elle ne constitue à l’évidence pas la panacée.
 
 <!-- p. 236 -->
-<!-- entete-page: - 236 - -->
 
 M. Laurent Oger. – Une partie des édulcorants sont à faible teneur en calories ou sans calories – dont les fournisseurs sont représentés au sein de l’ISA – et une autre partie se situe sur un spectre plus proche de celui du sucre en termes de pouvoir sucrant. Un certain nombre de produits de cette seconde catégorie ne sont pas taxés.
 
@@ -5170,7 +4936,6 @@ Mme Hélène Courades. – Une étude avait été réalisée en 2019 par le Cent
 M. Jean-Philippe André. – Certaines entreprises ont décidé de faire des produits à teneur en sucre réduite les premiers de leur gamme : le premier segment du plus grand brasseur mondial, Budweiser, est ainsi celui de la bière légère, la Budweiser light. De la même manière, le Coca-Cola zéro est devenu le produit vedette de la gamme.
 
 <!-- p. 237 -->
-<!-- entete-page: - 237 - -->
 
 Pour ce qui concerne la confiserie, nous avons lancé des produits contenant 30 % de sucre en moins en pensant d’abord qu’ils resteraient cantonnés à une niche, mais une gamme s’est peu à peu constituée. Il me semble essentiel, à l’avenir, de donner le choix au consommateur sur des gammes de grandes marques, représentées au sein de l’Ania. De ce point de vue, une charte permettrait de s’assurer que toutes les grandes marques offrent une alternative aux consommateurs, leur permettant, avec des conseils d’alimentation, d’éclairer leurs choix.
 
@@ -5185,7 +4950,6 @@ M. Jean-Philippe André. – Je partage tout à fait votre approche : il faut do
 M. Simon Foucault, directeur des affaires publiques de l’Association nationale des industries alimentaires. – Les industriels de l’alimentaire se sont engagés de diverses manières, avec notamment la diminution du taux de sel dans le pain que vous avez mentionnée. Dans le cadre du programme national nutrition santé (PNNS), les industriels peuvent signer des chartes d’engagement visant à améliorer la qualité nutritionnelle de leurs produits. Depuis 2007, 35 chartes de ce type ont été signées, ce qui traduit la bonne volonté des acteurs en vue d’améliorer la qualité de l’offre alimentaire.
 
 <!-- p. 238 -->
-<!-- entete-page: - 238 - -->
 
 Nous sommes prêts à aller plus loin dans ces engagements et à vous accompagner pour atteindre des objectifs chiffrés, mais il faudra également nous aider, notamment en créant des espaces de discussion : le droit de la concurrence rend parfois malaisée la réunion de l’ensemble des acteurs d’un secteur donné autour de la même table. Une fois encore, les industriels sont prêts à s’engager.
 
@@ -5200,14 +4964,12 @@ Notre objectif consiste à enrayer ce phénomène, qui entraîne un déséquilib
 Pour terminer avec une question qui détendra l’atmosphère, êtes-vous l’auteur du slogan – terriblement efficace, mais terriblement dangereux – « Haribo, c’est beau la vie » ?
 
 <!-- p. 239 -->
-<!-- entete-page: - 239 - -->
 
 M. Jean-Philippe André. – Le slogan complet est « Haribo c’est beau la vie, pour les grands et les petits », mais je n’en suis pas l’auteur. Nous avons énormément développé le chiffre d’affaires de la société, dans l’intérêt à la fois des consommateurs et des salariés, qui bénéficient d’un système d’intéressement égalitaire dans lequel chacun, du balayeur au président, perçoit la même somme. Ce choix, ajouté à nos engagements sur la nature des produits, donne une cohérence globale à nos orientations.
 
 Ce point de l’ordre du jour a fait l’objet d’une captation vidéo qui est disponible en ligne sur le site du Sénat.
 
 <!-- p. 241 -->
-<!-- entete-page: - 241 - -->
 
 ## II. EXAMEN EN COMMISSION
 
@@ -5228,7 +4990,6 @@ Pourquoi nous interroger sur ces politiques ? Parce que ces comportements et pat
 Deux informations sont essentielles. D’abord, le tabac, l’alcool et l’obésité tuent globalement en France plus de 100 000 personnes par an, soit trente fois plus que les accidents de la route. Ensuite, leur coût net pour les finances publiques est globalement supérieur à 10 milliards d’euros selon les estimations usuelles. Il est plus élevé encore, si on prend en compte le fait que les personnes concernées produisent moins, ce qui a bien entendu des conséquences sur les recettes.
 
 <!-- p. 242 -->
-<!-- entete-page: - 242 - -->
 
 Nous nous sommes efforcées d’adopter autant que possible une approche évaluative, afin d’aborder sans polémique ce sujet qui déchaîne les passions.
 
@@ -5249,7 +5010,6 @@ Dans la plupart des pays de l’OCDE, le tabagisme a baissé de manière continu
 On observe une baisse du tabagisme après l’adoption de la loi Évin en 1991 et après les deux principales hausses de fiscalité, entre 2003 et 2004 puis entre 2018 et 2020. Les hausses de taxe sont donc efficaces. Toutefois, d’autres phénomènes, peut-être indépendants des politiques publiques, qui se sont produits dans la plupart des autres pays, ne se sont manifestement pas produits chez nous.
 
 <!-- p. 243 -->
-<!-- entete-page: - 243 - -->
 
 J’en viens maintenant à l’alcool.
 
@@ -5270,7 +5030,6 @@ La loi Évin de 1991, qui interdit totalement la publicité pour le tabac, l’a
 Par ailleurs, l’alcool est relativement peu taxé. Les recettes fiscales sont de seulement 4 milliards d’euros par an, contre 14 milliards d’euros pour le tabac. Surtout, le vin n’est quasiment pas taxé, ce qui prive de fait la fiscalité de l’alcool de tout effet sur la santé.
 
 <!-- p. 244 -->
-<!-- entete-page: - 244 - -->
 
 Enfin, après le tabac et l’alcool, nous avons examiné la fiscalité comportementale dans le champ nutritionnel. Il s’agit d’un sujet relativement récent, dans lequel les politiques sont tout juste initiées.
 
@@ -5293,7 +5052,6 @@ D’ailleurs, tant que les recettes fiscales continuent d’augmenter, on peut c
 Enfin, d’autres mesures sont mobilisées pour essayer de structurer une politique nutritionnelle, avec plus ou moins de succès. Les chartes d’engagements volontaires qui permettent à l’État de contractualiser avec des filières de production pour améliorer la composition nutritionnelle des produits, sur la base du volontariat, ont eu un effet très limité. De même, la loi du 20 décembre 2016 relative à la suppression de la publicité commerciale dans les programmes jeunesse de la télévision publique, dite loi Gattolin, est aujourd’hui dépassée et très largement insuffisante.
 
 <!-- p. 245 -->
-<!-- entete-page: - 245 - -->
 
 Mme Élisabeth Doineau, rapporteure. – Je prends le relais pour vous présenter la seconde partie de notre exposé, relative aux propositions. Celles-ci se décomposent en quatre parties : des propositions transversales, puis des recommandations relatives au tabac, à l’alcool, et enfin à la nutrition.
 
@@ -5310,7 +5068,6 @@ D’abord, ce graphique montre le principal motif d’optimisme. Alors qu’il y
 Toutefois, cela ne veut pas dire qu’il ne faut rien faire. La principale proposition que nous faisons est de reprendre l’augmentation de la fiscalité du tabac. Cela peut a priori sembler paradoxal, si on considère que la France est à la fois l’un des pays où la fiscalité du tabac est la plus élevée et où le tabagisme est le plus élevé.
 
 <!-- p. 246 -->
-<!-- entete-page: - 246 - -->
 
 Toutefois, on a vu que l’étonnante stabilité du tabagisme en France, qui la distingue des autres pays, remonte aux années 1960, soit bien avant les hausses de fiscalité de ces vingt dernières années.
 
@@ -5331,7 +5088,6 @@ Le principal argument avancé par l’industrie du tabac pour s’opposer à une
 Toutefois, ses estimations du marché parallèle sont explicitement contestées par la direction générale des finances publiques (DGFiP), la direction générale des douanes et droits indirects (DGDDI) et l’Observatoire français des drogues et des tendances addictives (OFDT), dont les évaluations sont beaucoup plus faibles. Il faut avoir la modestie de reconnaître qu’on ignore l’ampleur exacte du marché parallèle. Le programme national de lutte contre le tabac 2023-2025 de la DGDDI prévoit d’ailleurs la réalisation d’une enquête plus approfondie sur celui-ci.
 
 <!-- p. 247 -->
-<!-- entete-page: - 247 - -->
 
 Par ailleurs, l’augmentation du marché parallèle indiquée par l’industrie du tabac est beaucoup moins spectaculaire si on l’exprime en nombre de cigarettes, et non en pourcentage du nombre total de cigarettes, la hausse étant alors concentrée sur 2021 et 2022. Et en supposant que cette hausse corresponde à une réalité, il resterait à prouver qu’elle vient bien de la hausse de prix de 2018-2020.
 
@@ -5354,7 +5110,6 @@ J’en viens maintenant à nos propositions relatives à l’alcool.
 Selon l’OFDT, quasiment aucun État européen producteur de vin ne taxe ce produit. Les seules exceptions sont la France et la Grèce, qui ne le taxent presque pas.
 
 <!-- p. 248 -->
-<!-- entete-page: - 248 - -->
 
 Lors du Printemps social de l’évaluation de 2023, la commission des affaires sociales de l’Assemblée nationale a adopté un rapport comprenant divers chapitres thématiques, dont l’un, rédigé par Cyrille Isaac-Sibille et Thierry Frappé, était consacré à la fiscalité comportementale applicable aux boissons. Ce rapport va assez loin dans ses propositions, préconisant notamment d’augmenter la fiscalité du vin.
 
@@ -5377,7 +5132,6 @@ La proposition n° 10 consiste à élaborer et à rendre public un programme nat
 Pour terminer, nous avons également formulé des propositions dans le champ nutritionnel, pour créer les conditions d’un environnement favorable à la santé.
 
 <!-- p. 249 -->
-<!-- entete-page: - 249 - -->
 
 Concernant le format de la « taxe soda », il nous semble nécessaire de le réformer à nouveau pour lui donner une portée réellement comportementale et renforcer son efficacité. C’est l’objet de la proposition n° 11.
 
@@ -5398,7 +5152,6 @@ En parallèle, le soutien à la consommation de fruits et de légumes, avec un d
 Parce que cette mesure nous semble importante, nous voulons, avec la proposition n° 14, rappeler le Gouvernement à ses engagements et disposer de cette étude d’impact pour que le Parlement puisse en débattre et décider de la possibilité d’expérimenter ce dispositif.
 
 <!-- p. 250 -->
-<!-- entete-page: - 250 - -->
 
 La question du marketing nutritionnel nous apparaît aussi très importante et nous l’avons largement discutée avec tous les acteurs rencontrés. Les études démontrent que l’exposition à la publicité a une influence forte sur les comportements alimentaires, et c’est particulièrement vrai pour les enfants et adolescents.
 
@@ -5415,7 +5168,6 @@ M. Bernard Jomier. – En introduction, vous menez une réflexion sur l’intér
 Plus loin, vous parlez, à plusieurs reprises, d’un « constat d’échec ». Il me semble que la situation est plus contrastée. Certes, la consommation de tabac reste trop importante, mais la tendance n’est pas si négative que cela. À ce titre, le taux minimal d’augmentation du prix que vous proposez n’est pas très important. Les études montrent pourtant qu’une hausse substantielle, en un seul coup, est nécessaire pour réduire la consommation. Les augmentations annuelles n’ont pas d’impact, et apparaissent davantage comme un moyen d’augmenter les recettes de l’État, ce qui prête le flanc à la critique. Il vaut mieux augmenter la fiscalité de 15 % d’un coup que de 5 % à trois reprises.
 
 <!-- p. 251 -->
-<!-- entete-page: - 251 - -->
 
 En outre, l’industrie du tabac est l’une des plus corruptrices au monde. Nous devrions aller vers une révision de la directive européenne sur les produits du tabac. Or, chacun s’en souvient et le film Une affaire de principe le raconte bien, la dernière révision de 2012 a été l’objet d’un scandale sans nom. Le commissaire européen John Dalli, accusé de corruption par l’industrie du tabac, a été poussé à la démission. Il était pourtant totalement innocent. Il s’agissait d’une manipulation montée par les industriels pour le compromettre. C’est dire jusqu’où va ce lobby !
 
@@ -5432,7 +5184,6 @@ Vous êtes-vous penchées sur l’effet de la fiscalité sur l’équilibre des 
 M. Alain Milon, président de la Mecss. – Je félicite Élisabeth Doineau et Cathy Apourceau-Poly pour leur travail remarquable. Leurs conclusions et propositions sont assez innovantes, en particulier l’instauration d’un prix minimum de l’alcool. Que les recettes de la fiscalité comportementale servent à la prévention est une bonne idée, mais elle n’est pas évidente à transcrire dans le projet de loi de financement de la sécurité sociale.
 
 <!-- p. 252 -->
-<!-- entete-page: - 252 - -->
 
 Je trouve que les rapporteures ne sont pas allées assez loin sur le sucre. Certaines entreprises intègrent du sucre dans les aliments pour bébé alors que ce n’est pas utile. Inscrivons l’interdiction de cette pratique dans le prochain projet de loi de financement de la sécurité sociale.
 
@@ -5449,7 +5200,6 @@ Il faudrait également adopter une politique systémique contre l’alcool. Je r
 Là où la politique contre le tabac a en effet été un échec, c’est en matière d’inégalités. Comment faire pour que les 20 % les plus pauvres ne surconsomment pas de tabac ? Certaines habitudes sont parfois difficiles à empêcher. J’ai entendu que les boissons sucrées donnaient un effet illusoire de satiété, par exemple. Pour réduire les inégalités de santé, il faut surtout s’attaquer à la pauvreté.
 
 <!-- p. 253 -->
-<!-- entete-page: - 253 - -->
 
 Bernard Jomier suggérait de parler de « fiscalité sanitaire ». Parlons plutôt de « fiscalité de santé », ce qui englobe les inégalités de santé dans la réflexion.
 
@@ -5470,7 +5220,6 @@ Les chèques alimentaires pour l’achat de fruits et légumes sont une excellen
 Je vis à cinq minutes en voiture du Luxembourg, où les produits du tabac coûtent moins cher qu’en France. Un décret publié le 29 mars dernier supprime toute limite explicite au nombre de cigarettes pouvant être achetées par un particulier dans un autre Etat de l’Union européenne. La seule limite éventuelle est qu’il est difficile, si l’on achète quinze paquets par jour, d’affirmer que c’est pour sa consommation personnelle. J’aimerais bien connaître le taux de consommation de tabac des habitants du Luxembourg et celui des habitants des zones frontalières qui s’y approvisionnent.
 
 <!-- p. 254 -->
-<!-- entete-page: - 254 - -->
 
 Je suis plus optimiste que les rapporteures sur l’évolution de la consommation de tabac. Insistons sur la réussite que traduit le moindre taux de consommation chez les jeunes. Les politiques doivent cibler les publics en amont de l’entrée dans le tabagisme, avant que les habitudes ne soient ancrées, car après, il sera difficile de s’en défaire.
 
@@ -5487,7 +5236,6 @@ Quand nous employons, dans le cas du tabac, le mot « échec », ce n’est pas 
 Dans le cas de l’alcool, s’il est vrai qu’en France la consommation par habitant a été divisée par deux depuis les années soixante, elle reste supérieure à ce qu’elle était dans la plupart des pays à cette période. Par ailleurs, aujourd’hui, dans l’OCDE, seuls trois États ont une consommation d’alcool par habitant supérieure à celle de la France. Nous ne pouvons rester inactifs.
 
 <!-- p. 255 -->
-<!-- entete-page: - 255 - -->
 
 À la page 37 du rapport, nous avons réalisé un chiffrage indicatif de l’impact de l’alcool, du tabac et de l’obésité sur les finances publiques, en prenant notamment en compte l’effet de la perte de PIB sur les recettes. Le coût net pour les finances publiques serait de plusieurs dizaines de milliards d’euros.
 
@@ -5504,7 +5252,6 @@ Mme Cathy Apourceau-Poly, rapporteure. – Certes, mais il concerne aussi le tab
 Toutefois, l’échec ne veut pas dire qu’il faut arrêter la prévention. Au contraire, il convient de continuer les démarches, de les amplifier et de réfléchir à d’autres campagnes ou à de nouveaux moyens d’action. Il est également important de s’adapter à la société d’aujourd’hui, notamment à l’influence des réseaux sociaux sur les jeunes.
 
 <!-- p. 256 -->
-<!-- entete-page: - 256 - -->
 
 Les pays frontaliers représentent un vrai souci. J’habite dans le Pas-de-Calais, dans une commune limitrophe de la Belgique ; nos habitants s’y rendent chaque semaine pour faire le plein d’essence et pour acheter des cartouches de cigarettes. Nous parlons de santé publique, alors même qu’un récent décret supprime toute limite explicite du nombre de cigarettes en provenance de l’Union européenne.
 
@@ -5521,7 +5268,6 @@ M. Xavier Iacovelli. – En tant qu’élus, nous devons veiller à ce que la re
 Mme Chantal Deseyne. – Je voudrais revenir sur le volet de la qualité nutritionnelle, car pas moins de 18 maladies sont induites par le surpoids. Généraliser le Nutri-Score est une bonne mesure, mais l’on pourrait aussi contraindre les industriels de l’alimentation ultra-transformée à modifier la composition de leurs préparations. Je ne suis pas hostile aux taxes, mais on risque de faire payer les plus précaires. Lors des auditions que nous avions organisées dans le cadre de notre mission d’information sur le surpoids et l’obésité, une sociologue nous expliquait que, pour faire plaisir à leurs enfants, les parents aux revenus modestes leur donnaient un soda ou un pain au lait industriel, soit des produits moins chers, mais de mauvaise qualité. Il faut donc développer l’éducation au bien-manger, éventuellement avec des cours de cuisine dispensés dans des associations ou bien grâce à un chèque pour acheter des fruits et légumes.
 
 <!-- p. 257 -->
-<!-- entete-page: - 257 - -->
 
 Mme Brigitte Devésa. – L’alimentation et l’obésité en France sont un drame et nous l’avions montré dans notre rapport d’information Surpoids et obésité, l’autre pandémie. Je vous félicite, mesdames les rapporteures, pour votre travail remarquable. Je suis ravie que vous cherchiez à relancer le Nutri-Score. En effet, lors de nos auditions, nous avions constaté que les industriels français n’étaient pas proactifs sur ce sujet. Si l’on instaure une taxe, il ne faudrait pas que ce soit les plus pauvres qui en pâtissent. Je suis d’accord avec Raymonde Poncet Monge, c’est sur la pauvreté qu’il faut agir.
 
@@ -5532,7 +5278,6 @@ Mme Céline Brulin. – Ce débat me semble très intéressant. En effet, on pou
 Quant à la publicité, la réglementation est moyenâgeuse. Aujourd’hui, internet et les réseaux sociaux jouent un rôle considérable pour susciter des consommations qui ne sont pas bonnes pour la santé.
 
 <!-- p. 258 -->
-<!-- entete-page: - 258 - -->
 
 M. Daniel Chasseing. – Je veux à mon tour féliciter les rapporteures pour ce travail.
 
@@ -5551,7 +5296,6 @@ Les préoccupations de Brigitte Devésa trouvent un écho dans des stratégies n
 Par ailleurs, je note que les industriels sont simplement « invités » à mettre en place des démarches volontaires, par exemple au travers de chartes ou d’engagements collectifs, et que tout cela est trop faible. Nous pensons qu’il faut travailler sur l’idée de trouver de nouvelles formules à leurs produits avec une meilleure qualité nutritive. Le mouvement est très lent ! Par exemple, un limonadier a diminué la quantité de sucre dans ses produits ; malheureusement, ce type d’initiative est très rare. Nous devons trouver un moyen pour forcer les choses.
 
 <!-- p. 259 -->
-<!-- entete-page: - 259 - -->
 
 Enfin, sur le Nutri-Score, les industriels sont trop frileux : le logo est surtout appliqué pour les produits qui ont un bon classement, pas pour les autres… Nous devons trouver, au niveau européen, les moyens d’aller plus loin.
 
@@ -5570,7 +5314,6 @@ Les recommandations sont adoptées.
 La commission adopte, à l’unanimité, le rapport d’information et en autorise la publication.
 
 <!-- p. 261 -->
-<!-- entete-page: - 261 - -->
 
 # LISTE DES PERSONNES ENTENDUES ET DES
 
@@ -5609,7 +5352,6 @@ Sarah Aubertie, chargée des relations institutionnelles
 ## Emmanuelle Béguinot, directrice
 
 <!-- p. 262 -->
-<!-- entete-page: - 262 - -->
 
 - Association Addictions France
 
@@ -5654,7 +5396,6 @@ Matthieu Deconinck, sous-directeur Fiscalité des transactions, fiscalité éner
 Vincent Mazeau, chef de bureau de la fiscalité énergétique et environnementale
 
 <!-- p. 263 -->
-<!-- entete-page: - 263 - -->
 
 Florent Robin, adjoint de Vincent Mazeau
 
@@ -5699,7 +5440,6 @@ Ivana Obradovic, directrice adjointe, coordinatrice éditoriale et scientifique
 Martin Drago, responsable plaidoyer
 
 <!-- p. 264 -->
-<!-- entete-page: - 264 - -->
 
 - Institut de recherches économiques et fiscales (IREF)
 
@@ -5732,7 +5472,6 @@ Yann Le Bodo, ingénieur de recherche à l’École des hautes études en santé
 ## Valérie Saintoyant, déléguée
 
 <!-- p. 265 -->
-<!-- entete-page: - 265 - -->
 
 - Ligue contre le cancer
 
@@ -5777,7 +5516,6 @@ En outre, les entités ci-après ont transmis de leur propre initiative une cont
 -Fédération des fabricants de cigares (FFC) ;
 
 <!-- p. 266 -->
-<!-- entete-page: - 266 - -->
 
 -Association des fournisseurs de tabacs à fumer (AFTF) ;
 
@@ -5802,7 +5540,6 @@ S’agissant des « interactions » avec l’industrie du tabac, elles ont consi
 [^1]: 1 Sur la base de l’article 1er de la loi n° 2004-806 du 9 août 2004 relative à la politique de santé publique.
 
 <!-- p. 267 -->
-<!-- entete-page: - 267 - -->
 
 # TABLEAU DE MISE EN ŒUVRE ET DE SUIVI DES PROPOSITIONS
 
@@ -5830,4 +5567,3 @@ S’agissant des « interactions » avec l’industrie du tabac, elles ont consi
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: - 269 - -->

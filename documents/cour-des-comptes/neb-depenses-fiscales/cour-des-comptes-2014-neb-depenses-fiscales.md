@@ -48,7 +48,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: LES DEPENSES FISCALES 3 -->
 
 ## Synthèse
 
@@ -63,7 +62,6 @@ Les autres dispositions de la loi de programmation ont été inégalement mises 
 Les difficultés de maîtrise des dépenses fiscales, déjà plusieurs fois pointées par la Cour, persistent en 2014. Le bilan des conférences fiscales est modeste : la discussion conjointe des crédits budgétaires et des dépenses fiscales devait permettre d’assurer une cohérence entre ces deux moyens des politiques publiques et, dans un souci de rationalisation, déboucher sur la suppression d’un certain nombre de dépenses fiscales. Même si cette démarche est positive, ses résultats sont encore limités, le nombre des dépenses fiscales ne diminue que très lentement. Par ailleurs, il demeure encore de nombreuses situations dans lesquelles l’articulation entre les dépenses fiscales et les politiques publiques n’est pas assurée, notamment lorsque le responsable d’une politique publique n’est pas le responsable des dépenses fiscales ou lorsque les objectifs des dépenses fiscales ne sont pas cohérents avec ceux des politiques publiques.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Au terme de ces constats, la Cour réitère les recommandations qu’elle avait formulées l’année dernière dans le Rapport sur le budget de l’Etat en 2013. Elle formule également une nouvelle recommandation au sujet des dépenses fiscales relatives à la taxe sur les transactions financières.
 
@@ -82,7 +80,6 @@ Ces deux recommandations n’ont pas été mises en œuvre : les évaluations r�
 Par ailleurs, la suppression dans le PLF 2015 du chiffrage des dépenses fiscales relatives à la taxe sur les transactions financières conduit la Cour à formuler une nouvelle recommandation invitant l’administration à publier de nouveau ce chiffrage.
 
 <!-- p. 5 -->
-<!-- entete-page: LES DEPENSES FISCALES 5 -->
 
 ###### Les recommandations formulées au titre de 2014
 
@@ -93,7 +90,6 @@ Recommandation n°2 : compléter les documents budgétaires (PAP et RAP) en clas
 Recommandation n°3 : veiller à ce que, pour les exercices 2015 et suivants, toutes les données nécessaires au calcul des dépenses fiscales relatives à la taxe sur les transactions financières soient rassemblées (recommandation nouvelle).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -121,7 +117,6 @@ Recommandation n°3 : veiller à ce que, pour les exercices 2015 et suivants, to
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LES DEPENSES FISCALES 7 -->
 
 ## Introduction
 
@@ -136,7 +131,6 @@ Le projet de loi de finances pour 2014 affichait un coût total des dépenses fi
 [^1]: 1 Ce document est le seul (avec la loi de règlement) à présenter une évaluation exhaustive des dépenses fiscales. 2 Ce montant représente 28,8 % des recettes fiscales nettes de l’Etat et 92,2 % du déficit de l’Etat en 2014 (et même 107,2 % du déficit 2014 en excluant les dépenses du deuxième programme d’investissements d’avenir).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Mais cette révision résulte de la réduction de 3,26 Md€ du coût du CICE, ramené de 9,76 Md€ dans le PLF 2014 à 6,50 Md€3 dans le PLF 2015. Hors CICE, le coût des dépenses fiscales est en hausse de 2,12 Md€, passant de 70,26 Md€ dans le PLF 2014 à 72,37 Md€ dans le PLF 2015.
 
@@ -162,7 +156,6 @@ Cette hausse de 2,12 Md€ provient pour plus de la moitié (1,18 Md€) de mesu
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: LES DEPENSES FISCALES 9 -->
 
 #### A - Des mesures nouvelles votées lors débat sur la loi de finances 2014
 
@@ -188,7 +181,6 @@ Les augmentations comportaient notamment le maintien dans la LFI 2014 de la réd
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### B - Un impact significatif des changements de méthode
 
@@ -201,7 +193,6 @@ Par ailleurs, en termes de nouvelles informations disponibles, la DGFIP dispose 
 Les changements de méthode incluent une opération particulière cette année, qui concerne les dépenses fiscales relatives à la taxe sur les transactions financières. Alors que ces dépenses ont fait l’objet d’une évaluation dans le PLF 2014, ce n’est plus le cas dans le PLF 2015. L’administration estime que les données permettant de chiffrer les dépenses fiscales relatives aux exonérations de taxe sur les transactions financières de l’année 2013 ne sont pas fiables, contrairement à celles de l’année précédente. L’abandon du chiffrage, traité comme un changement de méthode, diminue de 269 M€ le montant des dépenses fiscales de l’année 2014 entre les PLF 2014 et 2015.
 
 <!-- p. 11 -->
-<!-- entete-page: LES DEPENSES FISCALES 11 -->
 
 Les dépenses fiscales relatives à la taxe sur les transactions financières n’auront donc été chiffrées qu’une seule fois. En effet, alors que la taxe et ses exonérations sont applicables depuis août 2012, la Cour avait observé dans son analyse de l’exécution budgétaire de la mission Economie pour 2013 qu’aucune dépense fiscale n’avait été rattachée à la mission en 2013. Cette situation avait été justifiée, par la Direction de la législation fiscale (DLF), par le manque de données en vue d’une estimation du coût de ces dépenses fiscales. Le premier chiffrage avait été publié dans le PLF 2014 avec le rattachement des cinq dépenses fiscales au programme 305 - Stratégie économique et fiscale de la mission Economie, pour un coût total de 269 M€ (soit presque 40 % du rendement de la taxe elle-même). Ce chiffrage n’a donc été ni actualisé ni conservé à l’identique dans le PLF 2015.
 
@@ -220,7 +211,6 @@ Selon les dispositifs, des corrections à la hausse ou à la baisse peuvent êtr
 [^4]: 4 Cette recommandation rejoint une recommandation plus large formulée par la Cour dans sa note d’analyse de l’exécution budgétaire de la mission Economie.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - +350 M€ pour l’abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites dans le calcul de l’assiette de l’IR (de 3600 à 3950 M€) ;
 
@@ -239,7 +229,6 @@ La créance de crédit d’impôt recherche acquise par une entreprise au titre 
 A partir du fichier « Mouvement sur créances » de la DGFIP disponible depuis 2014 et qui retrace l’ensemble des consommations de créances de crédits d’impôt, le rythme de la consommation sur quatre ans des créances de CIR a pu être reconstitué précisément et s’est révélé assez différent des estimations qui étaient jusque-là utilisées en prévision.
 
 <!-- p. 13 -->
-<!-- entete-page: LES DEPENSES FISCALES 13 -->
 
 En particulier, les fractions consommées lors des années n+2 et n+3
 
@@ -256,7 +245,6 @@ La montée en charge du CICE a fait l’objet d’une analyse approfondie dans l
 [^5]: 5 Pour l’essentiel en année n+4 puisque la fraction de la créance qui n’a pas pu être imputée sur l’impôt peut à cette date faire l’objet d’une demande de remboursement ; certains remboursements sont néanmoins demandés au-delà de l’année n+4. 6 C’est ce coût en exécution qui est mentionné dans la note d’analyse des recettes fiscales. 7 Anciennement Commissariat général à la stratégie et à la prospective. 8 Des explications plus détaillées figurent dans la note d’analyse de l’exécution budgétaire de la mission Economie.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### La créance acquise par les entreprises est moins élevée que prévu :
 
@@ -273,7 +261,6 @@ Cette différence entre le taux prévu et celui constaté peut relever de plusie
 [^9]: 9 A la différence des autres réductions d’impôt dont les fractions non imputées sur l’impôt sont perdues pour l’entreprise, la fraction non imputée de la réduction d’impôt pour le mécénat peut être imputée sur les impôts des cinq exercices suivants. 10 Les PME peuvent obtenir le remboursement immédiat des fractions de CIR ou de CICE qu’elles n’ont pas pu imputer sur leur impôt. 11 Les créances de CIR et de CICE sont remboursées au bout de quatre ans. Les créances de crédit d'impôt en faveur des investissements en Corse sont remboursables au bout de cinq ans ou de neuf ans (dans certaines limites, dans les deux cas).
 
 <!-- p. 15 -->
-<!-- entete-page: LES DEPENSES FISCALES 15 -->
 
 #### E - Hors CICE, un montant 2014 stable par rapport à 2013
 
@@ -284,7 +271,6 @@ Les montants de dépenses fiscales présentés dans le PLF 2015 et les révision
 [^12]: 12 Ce n’est plus le cas en 2015. 13 Hors CICE en 2014, les évaluations du PLF 2014 présentaient une baisse des dépenses fiscales, dont le coût diminuaient de 72,0 Md€ en 2013 à 70,3 Md€ en 2014.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Révisions successives du montant des dépenses fiscales (Md€)
 
@@ -333,7 +319,6 @@ La loi de programmation des finances publiques (LPFP) pour la période 2012-2017
 - l’article 18 prévoyait que toutes les dépenses fiscales (par cinquième chaque année de 2013 à 2017) devaient faire l’objet d’une évaluation de leur efficience et de leur efficacité ;
 
 <!-- p. 17 -->
-<!-- entete-page: LES DEPENSES FISCALES 17 -->
 
 - l’article 20 précisait les informations que le gouvernement doit publier dans le projet de loi de règlement et dans le projet de loi de finances.
 
@@ -350,7 +335,6 @@ Compte tenu des révisions importantes qui sont apportées au montant des dépen
 [^14]: 14 Hors crédit impôt recherche. 15 Les corrections pourraient aussi être à la baisse mais en pratique on observe pratiquement toujours des révisions à la hausse des dépenses fiscales lors des évaluations successives.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t206 pages=18 -->
 - **Titre** : Evaluation du montant des dépenses fiscales à méthodes constantes (méthodes de calcul du PLF 2013) – Md€
@@ -377,7 +361,6 @@ Dans le PLF 2015, le montant des dépenses 2014 hors CICE est évalué à 72,4 M
 Pour l’année 2013, l’enchaînement des chiffres est un peu différent : dans le PLF 2015, le montant réel des dépenses 2013 est de 72,1 Md€ alors que le montant à méthode constante est de 70,9 Md€, soit une correction des changements de méthode de 1,2 Md€. Cette correction devrait être la somme des changements de méthodes en PLF 2014 (1,4 Md€) et 2015 (0,3 Md€) soit 1,7 Md€. Elle n’est que de 1,2 Md€ parce que l’impact des changements de méthodes du PLF 2014 a été revu à la baisse, 0,9 Md€ au lieu de 1,4 Md€. Si le montant de 0,9 Md€ avait été utilisé dans le PLF 2014, le coût des dépenses fiscales pour 2013 à méthodes constantes (du PLF 2013) aurait été évalué à 71,1 Md€, soit 0,3 Md€ de plus que le plafond prévu par la LPFP 2012-2017.
 
 <!-- p. 19 -->
-<!-- entete-page: LES DEPENSES FISCALES 19 -->
 
 Alors que le montant des dépenses fiscales comporte déjà une part d’incertitude liée aux changements des méthodes d’évaluation de certaines d’entre elles, la révision dans le temps de l’impact des changements de méthodes antérieurs ne fait qu’accroître l’incertitude qui entoure le montant des dépenses fiscales.
 
@@ -396,7 +379,6 @@ Par ailleurs, l’administration ne dénombre que 15 dépenses fiscales dont l�
 [^16]: 16 L’instauration d’un taux majoré de CICE a fait l’objet d’une évaluation préalable dans le PLF 2015. La mise en œuvre du CICE lui-même a été évaluée par le comité de suivi du CICE (France stratégie) dans un rapport publié en septembre 2014. 17 « La fiscalité liée au handicap : un empilement de mesures sans cohérence », « Les SAFER, les dérives d’un outil de politique d’aménagement agricole et rural », insertions au rapport public annuel, février 2014 ; « Le développement des services à la personne et le maintien à domicile des personnes âgées en perte d’autonomie »,
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’objectif d’évaluation d’un cinquième des dépenses fiscales n’a donc pas été respecté en 2014. La Cour avait fait le même constat au terme de l’année 2013, puisque parmi les 115 dispositifs que l’administration considérait comme évalués, 75 avaient été examinées dans un unique rapport de l’IGF « Pour des aides simples et efficaces au service de la compétitivité », 11 dépenses fiscales avaient été évaluées par la Cour dans des rapports publiés et 29 dispositifs étaient considérés comme évalués « par convention » en raison de leur création, de leur suppression ou de leur modification au cours de la discussion des lois de finances en fin d’année 2013.
 
@@ -409,7 +391,6 @@ Ainsi, dans son analyse de l’exécution budgétaire de la mission Solidarité,
 Les dépenses fiscales coûteuses ne sont pas assez évaluées. Dans sa note d’analyse de l’exécution budgétaire de la mission Egalité des territoires, logement et ville, la Cour observe que la dépense fiscale relative à l’exonération d’impôt sur les sociétés des organismes HLM enquête demandée par le Comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, juillet 2014 ; « Les organismes de gestion agréés, 40 ans après », communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, juillet 2014. 18 Une septième dépense dans ce cas a été supprimée (dépense fiscale n°120114 exonération des majorations de retraite ou de pension des personnes ayant eu ou élevé au moins trois enfants).
 
 <!-- p. 21 -->
-<!-- entete-page: LES DEPENSES FISCALES 21 -->
 
 progresse de 10 % en 2014 et que sa dynamique est particulièrement soutenue. Son coût a presque doublé en huit ans, passant de 650 M€ en 2006 à 1 100 M€ en 2014. Cette progression s’explique par l’amélioration de la situation financière des organismes, liée à la diminution de leurs coûts de financement (baisse du taux du livret A). L’importance de cette progression et les problématiques relatives à la régulation des fonds propres des opérateurs de logement social pourraient conduire à un réexamen approfondi de cette dépense fiscale.
 
@@ -437,7 +418,6 @@ L’article 20 de la LPFP prévoyait la publication au mois d’octobre (dans le
 L’article 20 de la LPFP 2012-2017 prévoyait également la transmission par le gouvernement au Parlement avant le 1er juin du montant des dépenses fiscales pour le dernier exercice clos. Cette obligation est remplie par le projet de loi de règlement qui comporte en annexe le « Développement des recettes du budget général et des dépenses fiscales »19. Cette annexe présente la liste et le montant de toutes les dépenses fiscales. Il convient toutefois de noter que, dans la loi de règlement de l’année n, les évaluations des dépenses fiscales qui figurent en annexe sont identiques à celles qui ont été présentées à la fin de l’année précédente dans le PLF pour l’année n+1. L’annexe au projet de loi de règlement n’a donc aucune valeur ajoutée par rapport aux informations publiées huit mois auparavant.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Il conviendrait de présenter, dès la loi de règlement, les évaluations révisées qui sont habituellement publiées dans le PLF pour l’année n+2 ou, à défaut, d’actualiser le chiffrage des principales dépenses fiscales.
 
@@ -450,7 +430,6 @@ Par lettre du 5 avril 2013, le ministre de l’économie et des finances et le m
 Les conférences fiscales ont été reproduites lors de la phase de préparation du PLF 2015 et de la nouvelle loi de programmation des finances publiques pour la période 2014-2019. Selon les termes de la circulaire du 10 mars 2014 de la direction du budget et de la direction de la législation fiscale, la préparation des deux projets de lois devait reposer 19 L’article 26 de la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques a étendu aux dépenses fiscales le contenu de cette annexe initialement consacrée uniquement aux recettes du budget général (article 54 de la LOLF).
 
 <!-- p. 23 -->
-<!-- entete-page: LES DEPENSES FISCALES 23 -->
 
 sur « un examen des politiques publiques sous l’angle conjoint des crédits budgétaires et des dépenses fiscales, ainsi que sur un effort de rationalisation des dépenses fiscales et des taxes affectées à faible rendement. »
 
@@ -478,7 +457,6 @@ Si les conférences fiscales, avec la production d’évaluation des dépenses f
 La Cour avait également souligné l’importance des mesures anciennes et de faible montant. Il existe en effet une très forte concentration des dépenses fiscales. Alors que l’annexe Voies et moyens au PLF 2014 recensait 427 dépenses fiscales ayant un impact budgétaire, il indiquait aussi que 13 dépenses fiscales (dont le CICE) concentrent plus de la moitié du coût total. A l’autre extrême, la liste des dépenses fiscales comprend 61 mesures qui ne sont pas chiffrées, leur coût étant estimé à moins de 500 000 €.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Par ailleurs, la liste des dépenses fiscales comprend des dispositions parfois très anciennes. Toujours dans le PLF 2014, sur les 460 dépenses fiscales présentées, 58 avaient été créées il y a au moins 50 ans.
 
@@ -495,7 +473,6 @@ Les conférences fiscales ont été mises en place en 2013 afin d’assurer une 
 Dans son rapport sur « Le développement des services à la personne et le maintien à domicile des personnes âgées en perte d’autonomie » publié en juillet 2014, la Cour observe un problème de rattachement des dépenses fiscales relatives aux services à la personne. Le plan de développement des services à la personne mis en place en
 
 <!-- p. 25 -->
-<!-- entete-page: LES DEPENSES FISCALES 25 -->
 
 2005 20 avait rattaché au ministère chargé de l'emploi les dépenses fiscales associées aux services à la personne. Début 2009, lors de la création de la Direction générale de la compétitivité, de l'industrie et des services (DGCIS) - devenue en 2014 la Direction générale des entreprises (DGE) - rattachée au ministère de l'industrie, cette direction s’est vu confier les évolutions législatives et réglementaires dans le domaine des services à la personne. Pour autant, les dépenses fiscales ainsi que les dépenses liées à la compensation des niches sociales portant sur le développement des services à la personne sont demeurées affectées à la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) du ministère de l'emploi, sur le programme 103 - Accompagnement des mutations économiques et développement de l'emploi. La DGE se trouve ainsi responsable d'une politique pour laquelle elle ne dispose que de quelques millions d'euros de crédits, quand la DGEFP, qui n'a plus la charge de cette politique, porte 4,2 Md€ de dépenses fiscales à ce titre.
 
@@ -512,7 +489,6 @@ La Cour estime que parmi les dépenses fiscales applicables à des impôts d’�
 A contrario, d’autres dépenses pourtant significatives sont absentes de ce programme. Ainsi, la mesure d’exonération des primes versées au 20 Loi du 26 juillet 2005 relative au développement des services à la personne. 21 Insertion au Rapport public annuel 2014. 22 Par exemple, la déduction des avantages en nature consentis à des personnes âgées de plus de 75 ans, ou encore l’exonération du pécule de départ à la retraite des commerçants ou artisans de condition modeste. 23 Par exemple, l’abattement forfaitaire en faveur des personnes âgées ou invalides de condition modeste ou encore l’abattement de 10 % sur le montant des pensions (y compris les retraites et les pensions alimentaires), dont le coût estimé atteint 3,1 Md€ et représente à lui seul un tiers des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 titre des contrats de rente-survie et des contrats d’assurance-handicap est rattachée au programme 145 – Epargne de la mission Engagements financiers de l’Etat. De même, les deux dépenses fiscales relatives aux indemnités et pensions servies aux victimes d’accidents du travail et de maladies professionnelles figurent au programme 183 - Protection maladie de la mission Santé, au motif que l’invalidité résultant d’un accident du travail ou d’une maladie professionnelle ne relève pas du même régime de protection sociale que le handicap stricto sensu.
 
@@ -529,7 +505,6 @@ Dans sa note d’analyse de l’exécution budgétaire de la mission Travail et 
 [^24]: 24 Il s’agit des remboursements ou des taux réduits de taxe intérieure de consommation sur les produits énergétiques (TICPE) pour des véhicules utilisant de l’essence ou du gazole, au profit du transport routier (405 M€), les taxis (24 M€), les véhicules du secteur du BTP et les transports en commun par voie routière (42 M€).
 
 <!-- p. 27 -->
-<!-- entete-page: LES DEPENSES FISCALES 27 -->
 
 La Cour constate d’ailleurs que la direction de la législation fiscale n’a pas convoqué les directions du ministère chargé de l’emploi et du travail en 2014 pour la préparation du PLF 2015 et du budget triennal 2015-2017. La DLF estime en effet que les conférences fiscales n'ont pas vocation à couvrir systématiquement chaque année l'ensemble des périmètres ministériels.
 
@@ -544,7 +519,6 @@ Elle considère que la démarche de simplification qu’elle a engagée s'agissa
 La Cour considère que l’organisation des conférences fiscales est de nature à améliorer la maîtrise des dépenses fiscales. Néanmoins, en l’absence de résultats tangibles jusqu’à présent, elle considère que la démarche doit être approfondie et maintient sa recommandation au titre de 2014.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### C - Les dispositions de la nouvelle loi de programmation
 
@@ -557,7 +531,6 @@ Par ailleurs, l’article 21 précise que les créations ou extensions de dépen
 Enfin, l’article 22 de la loi de programmation prévoit l’organisation d’une revue des dépenses publiques ainsi que des dépenses fiscales et des niches sociales. Une annexe au projet de loi de finances devra comporter la liste des revues de dépenses que le Gouvernement prévoit de mener avant la fin du mois de février de l’année suivant l’adoption de la loi de finances, et dont les conclusions devront être remises au Parlement au plus tard le 1er mars. L’annexe devra également comporter la liste des revues de dépenses menées au cours des douze mois précédant le dépôt du projet de loi de finances et en retracer les principaux constats et les propositions.
 
 <!-- p. 29 -->
-<!-- entete-page: LES DEPENSES FISCALES 29 -->
 
 L’inclusion, dans le champ des revues, des dépenses publiques et des dépenses fiscales poursuit la logique des conférences fiscales qui permettent une discussion simultanée des crédits budgétaires et des dépenses fiscales. La Cour ne peut que souscrire à cette démarche.
 
@@ -580,7 +553,6 @@ Les développements précédents conduisent la Cour à reprendre ces deux recomm
 Recommandation n° 1 : procéder à l’évaluation exhaustive des dépenses fiscales au cours des cinq années de la loi de programmation 2015-2019 (recommandation reconduite).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Recommandation n°2 : compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent (recommandation reconduite).
 

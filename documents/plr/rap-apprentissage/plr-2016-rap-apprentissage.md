@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l'apprentissage
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l'apprentissage Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -127,7 +124,6 @@ Désormais, compte tenu des dispositions de la loi de finances initiale pour 201
 Par ailleurs, jusqu’au 31 décembre 2016, le CAS assure les restes à payer dus au titre de dépenses engagées avant le 1er janvier 2015 et sur des postes de dépenses du CAS tels que prévus avant le 1 er janvier 2015.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 Financement national du développement et de la modernisation de ÉQUILIBRE DU COMPTE ET RECETTES l'apprentissage Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -152,7 +148,6 @@ Par ailleurs, jusqu’au 31 décembre 2016, le CAS assure les restes à payer du
 Le solde 2016 est en nette augmentation. Cette augmentation correspond à la constatation de recettes supplémentaires sur le compte à fin décembre. Elle est conjoncturelle.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l'apprentissage Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -167,7 +162,6 @@ Le solde 2016 est en nette augmentation. Cette augmentation correspond à la con
 La progression de la masse salariale, assiette de la taxe d’apprentissage, a conduit à un surplus de recettes par rapport à la loi de finances initiale.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS l'apprentissage Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -190,7 +184,6 @@ La progression de la masse salariale, assiette de la taxe d’apprentissage, a c
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement national du développement et de la modernisation de l'apprentissage Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -204,7 +197,6 @@ La progression de la masse salariale, assiette de la taxe d’apprentissage, a c
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS l'apprentissage Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -218,7 +210,6 @@ La progression de la masse salariale, assiette de la taxe d’apprentissage, a c
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Répartition régionale de la ressource consacrée au développement de l'apprentissage
 
@@ -233,7 +224,6 @@ La progression de la masse salariale, assiette de la taxe d’apprentissage, a c
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -256,7 +246,6 @@ Le programme n° 787 permet de procéder, en complément de la fraction de TICPE
 En 2016, conformément aux engagements du Gouvernement, 1 396 M€ ont été versés aux Régions avant la fin du premier semestre au titre de la part fixe, leur donnant ainsi la visibilité financière nécessaire à la mise en œuvre de leurs compétences en matière d’apprentissage.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 Répartition régionale de la ressource consacrée au développement de RAPPORT ANNUEL DE PERFORMANCES Programme n° 787 l'apprentissage 17 -->
 
 <!-- tableau id=p017-t144 pages=17 -->
 - **Titre** : La répartition des crédits de ce programme entre régions est fixée à l’article L.6241-2 du code du travail :
@@ -284,7 +273,6 @@ En 2016, conformément aux engagements du Gouvernement, 1 396 M€ ont été ver
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -319,7 +307,6 @@ En 2016, conformément aux engagements du Gouvernement, 1 396 M€ ont été ver
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 19 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -346,7 +333,6 @@ En 2016, conformément aux engagements du Gouvernement, 1 396 M€ ont été ver
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -364,7 +350,6 @@ En 2016, conformément aux engagements du Gouvernement, 1 396 M€ ont été ver
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -395,7 +380,6 @@ En 2016, conformément aux engagements du Gouvernement, 1 396 M€ ont été ver
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -431,7 +415,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -461,7 +444,6 @@ Le versement aux conseils régionaux a été complété par l’affectation d’
 Le versement auprès des conseils régionaux a fait l’objet d’un acte de gestion unique au mois de juin 2016 selon la répartition prévue au même article :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p024-t114 pages=24 -->
 | Régions | PART FIXE 2016 › Total | PART FIXE 2016 › CAS | PART FIXE 2016 › TICPE |
@@ -488,7 +470,6 @@ Le versement auprès des conseils régionaux a fait l’objet d’un acte de ges
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 790 -->
 
 # Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage
 
@@ -504,7 +485,6 @@ Le versement auprès des conseils régionaux a fait l’objet d’un acte de ges
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -525,7 +505,6 @@ centres de formation d'apprentis et les sections d'apprentissage dans la région
 Le versement aux Régions s’est élevé à 146,1 M€ au titre de l’exercice 2016 soit une augmentation de 51 M€ par rapport à la prévision, le dynamisme de la taxe d’apprentissage permet donc de soutenir l’objectif d’allouer plus de moyens à l’apprentissage.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage RAPPORT ANNUEL DE PERFORMANCES Programme n° 790 27 -->
 
 <!-- tableau id=p027-t140 pages=27 -->
 - **Titre** : La répartition des crédits de ce programme entre régions est fixée à l’article L.6241-2 du code du travail :
@@ -559,7 +538,6 @@ Le versement aux Régions s’est élevé à 146,1 M€ au titre de l’exercice
 ### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -587,7 +565,6 @@ L’ensemble des mesures annoncées par le Gouvernement depuis la rentrée 2014 
 L’impact des mécanismes d’incitations financières sur les entreprises de plus de 250 salariés (modification des taux de la contribution supplémentaire à l’apprentissage et passage du seuil d’alternants au sein des effectifs de 4 % à 5 %) et la création en juin 2015 de l’aide en faveur des très petites entreprises embauchant des jeunes apprentis ont eu en 2016 un effet levier sur les entrées en apprentissage. Le renforcement de la communication institutionnelle autour de la voie de formation en apprentissage, les engagements partagés entre l’État et les régions en matière d’apprentissage traduits dans la plate – forme État-régions du 1er mars 2016 ainsi que la généralisation de l’ouverture à l’apprentissage des titres professionnels du ministère chargé de l’emploi ont également un effet positif sur les entrées.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -622,7 +599,6 @@ L’impact des mécanismes d’incitations financières sur les entreprises de p
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -649,7 +625,6 @@ L’impact des mécanismes d’incitations financières sur les entreprises de p
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -669,7 +644,6 @@ L’impact des mécanismes d’incitations financières sur les entreprises de p
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -698,7 +672,6 @@ L’impact des mécanismes d’incitations financières sur les entreprises de p
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -733,7 +706,6 @@ L’impact des mécanismes d’incitations financières sur les entreprises de p
 Les crédits ont fait l’objet d’une majoration en cours d’année pour prendre en compte les recettes supplémentaires de la fraction régionale de la taxe d’apprentissage constatées sur le CAS par rapport aux prévisions inscrites en LFI. Un arrêté du 19 décembre 2016 est ainsi venu constater des recettes supplémentaires à hauteur de 51,32 M€ et a ouvert en contrepartie des crédits en autorisations d’engagement et en crédits de paiement pour un montant identique.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -769,14 +741,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les restes à payer correspondent à des autorisations d’engagement restant à clôturer.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -809,7 +779,6 @@ Des dépenses sont également intervenues au titre de remboursements d’indus, 
 La dépense exécutée en 2016 s’élève donc à 106,42 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 37 -->
 
 Compte tenu des critères de péréquation mentionnés à l’article L. 6241-2 du code du travail, la répartition de la part dynamique de la ressource régionale pour l’apprentissage pour 2016 est la suivante :
 

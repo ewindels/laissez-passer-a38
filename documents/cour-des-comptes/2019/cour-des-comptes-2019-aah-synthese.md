@@ -90,7 +90,6 @@ Le nombre d’allocataires de l’AAH-2 a ainsi été multiplié par deux depuis
 La Cour des comptes a déjà consacré plusieurs publications à l’AAH depuis 2005, mais elle n’avait pas encore dressé un tableau d’ensemble de cette allocation. Le rapport élargit et complète ces travaux et analyse la conception d’ensemble de l’AAH, ses modalités concrètes d’attribution et sa gestion.
 
 <!-- p. 6 -->
-<!-- entete-page: Introduction -->
 
 Croissance comparée du nombre des allocataires de l’AAH et de la population
 
@@ -259,7 +258,6 @@ Source : direction du budget leur donner d’instruction ou les contrôler
 sont importants
 
 <!-- p. 18 -->
-<!-- entete-page: L’AAH est au cœur de difficultés liées -->
 
 ## à la répartition des compétences entre l’État et les départements
 

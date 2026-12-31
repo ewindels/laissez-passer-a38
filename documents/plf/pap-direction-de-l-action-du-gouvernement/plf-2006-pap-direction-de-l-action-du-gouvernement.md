@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNDC.doc 30/09/05 08:56 -->
 
 # Projet de loi de finances
 
@@ -100,12 +99,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Direction de l’action du Gouvernement -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Direction de l’action du Gouvernement -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -118,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Direction de l’action du Gouvernement -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -143,7 +139,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Direction de l’action du Gouvernement -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -170,14 +165,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 # Programme 129 :
 
 # Coordination du travail gouvernemental
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -222,7 +215,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -265,7 +257,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -294,7 +285,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -342,7 +332,6 @@ Action n°10 (19,75%)
 Action n°11 (4,79%)
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ### Présentation du programme
 
@@ -411,7 +400,6 @@ Le programme est composé des actions suivantes.
 - Stratégie et prospective.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ### Présentation des actions
 
@@ -480,7 +468,6 @@ Le rôle du secrétariat général à la Défense nationale est orienté autour 
 - tutelle de l’Institut des hautes études de Défense nationale (IHEDN) et coordination des enseignements de Défense ;
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - transmissions gouvernementales : il organise les moyens de commandement et de liaison nécessaires au Gouvernement en matière de Défense et en fait assurer le fonctionnement ;
 
@@ -553,7 +540,6 @@ Le conseil d’analyse économique a pour mission d’éclairer, par la confront
 Les missions du conseil d’orientation des retraites sont les suivantes :
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - décrire les évolutions et perspectives financières des régimes de retraite ;
 
@@ -620,7 +606,6 @@ Elle décerne annuellement le « Prix des droits de l’homme de la République 
 La commission d’accès aux documents administratifs a pour mission :
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - de veiller au respect de la liberté d’accès aux documents administratifs ;
 
@@ -669,7 +654,6 @@ Le conseil supérieur de l’audiovisuel a pour missions :
 - de favoriser la libre concurrence ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - de veiller à la qualité et à la diversité des programmes, au développement de la production et de la création
 
@@ -740,7 +724,6 @@ Les principaux thèmes d'études et de recherche du Centre sont l'analyse et les
 Le Cerc, conformément au décret n° 2000-302 du 7 avril 2000 portant création du Conseil de l'emploi, des revenus et de la cohésion sociale, est chargé de contribuer à la connaissance des revenus, des inégalités sociales et des liens entre l’emploi, les revenus et la cohésion sociale. Il lui appartient aussi de dresser un état des lieux des inégalités sociales et des mécanismes redistributifs, et d’attirer l’attention du Gouvernement ainsi que de l’opinion publique sur les évolutions souhaitables.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 Le Cerc établit un rapport de synthèse périodique, portant sur les évolutions dans le domaine de l’emploi, des revenus et de la cohésion sociale, et des rapports particuliers relatifs à des thèmes entrant dans son domaine de compétence. Les rapports particuliers sont réalisés à l’initiative du conseil ou à la demande du Premier ministre. Le Conseil économique et social peut adresser des propositions d’études au Premier ministre afin que celui-ci en saisisse le Cerc.
 
@@ -779,7 +762,6 @@ Sources des données : enquêtes quantitatives auprès d’un échantillon natio
 - limites et biais connus : limites méthodologiques des enquêtes par sondage.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ###### Objectif n° 2 (du point de vue du contribuable) : Faciliter l’accès des usagers à l’information administrative à moindre coût.
 
@@ -826,7 +808,6 @@ A titre indicatif, les prévisions 2005 ici utilisées pour le calcul de l’ind
 Ces dépenses, dont la seule progression prévue aura lieu en 2007 (+ 200 000 €), ont été rapportées aux prévisions de consultations : 26 millions en 2005, 29 millions en 2006 et 32 millions en 2007.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p022-t097 pages=22 -->
 - **Titre** : Indicateur n° 2 : Coût unitaire du renseignement administratif sur "Allô 3939"
@@ -879,7 +860,6 @@ L’indicateur « nombre total de visites satisfaites » est calculé selon les 
 ###### - Indicateur de qualité de service du renseignement administratif par téléphone.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p023-t107 pages=23 -->
 - **Titre** : Indicateur n° 1 : Pourcentage de visiteurs satisfaits du portail "Service-public.fr" - Nombre de "visites satisfaites" sur le portail "Service-public.fr"
@@ -926,7 +906,6 @@ L’indicateur est calculé selon les modalités suivantes :
 ###### Total des exemplaires d’ouvrages et périodiques diffusés à titre payant sur l’année n
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ###### Nombre total des nouveaux titres d’ouvrages et périodiques édités par la DDF cette même année n
 
@@ -977,7 +956,6 @@ En vue d’apprécier l’efficience de la gestion assurée par la DSAF, trois i
 ###### Précisions méthodologiques :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 Cet indicateur vise à mesurer la réduction du coût des achats qui sera générée par la globalisation des achats et la professionnalisation de la fonction achat.
 
@@ -1038,7 +1016,6 @@ A cette fin, la gestion des travaux doit être articulée autour de trois object
 - la mise en œuvre de marchés d'astreinte visant à optimiser la maintenance opérationnelle des bâtiments et des équipements ;
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - le strict respect de la frontière entre les dépenses du titre 5 et celles du titre 3 ;
 
@@ -1065,7 +1042,6 @@ Sources des données : sous-direction des ressources humaines de la DSAF.
 Cet indicateur d’efficience doit être interprété avec prudence, s’agissant d’une prestation complexe et non homogène telle que la gestion administrative des personnels.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ## Projet annuel de performances :
 
@@ -1110,7 +1086,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ##### Éléments sur les effets de structure
 
@@ -1159,7 +1134,6 @@ Vingt créations d'emplois en équivalent temps plein travaillé sont présenté
 - quatre, au Secrétariat général du Gouvernement pour structurer la mission chargée de veiller à la qualité de la réglementation ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - trois et demi, à la direction générale de l'administration et de la fonction publique pour les grands projets interministériels dont elle est chargée, notamment la construction d'un système d'information interministériel sur les ressources humaines ;
 
@@ -1205,7 +1179,6 @@ Les contractuels exercent leurs fonctions en majorité dans des métiers pour le
 S'agissant de la répartition des effectifs de catégorie A, B et C et à l'exception de l'action de soutien qui compte 60 % de son effectif en catégorie C, les actions du programme ont pour caractéristique une très forte  proportion de personnel de catégorie A et A+. Cette proportion atteint par exemple 75 % au Commissariat général du Plan, 60,5 % au SIG, 58 % au CSA, près de 52 % au SGDN. L'action de soutien pour sa part, répond à une logique de mutualisation de services au nombre desquels l'accueil, l'entretien mobilier et immobilier et la gestion et le fonctionnement du parc automobile.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 S'agissant du Secrétariat général du gouvernement et des cabinets ministériels, la proportion relativement forte d'agents de catégorie C, environ 50 % de l'effectif, tient à l'importance des personnels de secrétariat et de services nécessaires au fonctionnement, au quotidien, de la coordination interministérielle et de la préparation matérielle du Conseil des ministres (convocation des réunions interministérielles, mise en forme des nombreux comptes-rendus et des textes passant en Conseil des ministres, notamment).
 
@@ -1265,10 +1238,8 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p032-t078 pages=32 -->
 | 1) (NT=non titulaire) | A+ | SOCLE 2005 en ETPT | SOCLE 2005 en ETPT › A | SOCLE 2005 en ETPT › B | SOCLE 2005 en ETPT › C | SOCLE 2005 en ETPT › NT sur emplois | SOCLE 2005 en ETPT › NT sur crédits | SOCLE 2005 en ETPT › Vacat aires | Total 2005 |
@@ -1278,7 +1249,6 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p033-t080 pages=33 -->
 | 2) (NT=non titulaire) | A+ | PLAFOND 2006 en ETPT | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › Vacat aires | Total 2006 |
@@ -1312,7 +1282,6 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p034-t078 pages=34 -->
 | 2) (NT=non titulaire) administratifs | A+ | PLAFOND 2006 en ETPT | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › Vacat aires | Total 2006 |
@@ -1339,14 +1308,12 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ##### Autres éléments
 
 Pour l’accomplissement des missions qui comportent une dimension d'expertise interministérielle forte telles que celles accomplies par le Secrétariat général du Gouvernement ou la direction générale de l'administration et de la fonction publique, l'on recourt de plus en plus à des recrutements par voie de détachement qui permettent de capitaliser savoir faire et expérience acquis au cours d'une carrière qui souvent s'est déroulée dans d'autres ministères. De ce fait, les actions sont marquées par un GVT positif de l'ordre de 1,8 %. Les agents sont plutôt recrutés à des niveaux de milieu ou de fin de carrière.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ### Ventilation des crédits par destination et titre
 
@@ -1405,7 +1372,6 @@ Programme 1 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 Le CAS Pensions, qui n'est pas compris dans le titre 2 du tableau précédent, s'élève à 32,6 M€ .
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 Programme 1 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
@@ -1462,7 +1428,6 @@ Programme 1 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 Le CAS Pensions, qui n'est pas compris dans le titre 2 du tableau précédent, s'élève à 32,6 M€ .
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ### Justification par action
 
@@ -1520,7 +1485,6 @@ La mise en place des AE est subordonnée à l’accord de la CIPI sur les propos
 De manière générale, la mise en place des CP s’effectue selon l’échéancier suivant :
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p039-t083 pages=39 -->
 | N | N-1 | N-2 |
@@ -1575,7 +1539,6 @@ Les AE pour 2006 se répartissent ainsi :
 Le personnel du Centre de transmissions gouvernemental (180 agents) ne rentre pas dans le plafond d’emploi des services du Premier ministre, mais il est intégré dans celui du ministère de la défense.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1608,7 +1571,6 @@ Pour le SGDN :
 - La subvention pour charges de services publics destinée à l’Institut des hautes études de défense nationale (IHEDN) est, en 2006, de 6 153 830 € (AE=CP). L’Institut, établissement public administratif, se consacre au développement de l’esprit de défense et à donner une information approfondie sur les grands problèmes qui intéressent la défense. En 2004, le nombre de journées-auditeurs a été de 20 021 ce qui ramène la subvention à 307 € en moyenne par journée d’auditeur.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1651,7 +1613,6 @@ Il a pour vocation à favoriser une interaction constructive entre les chercheur
 Il a aussi pour vocation à contribuer à l’expansion de l’information et de la responsabilisation de la société (conférences, séminaires, colloques). Les chercheurs de l’Ifri interviennent dans des forums internationaux faisant autorité et les travaux menés à l’institut font l’objet de publications (collections, presse, revues spécialisées). L’Ifri collabore également avec d’autres organismes publics et privés (séminaires, études, accueil de stagiaires français et étrangers).
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 Les ressources propres de l’Ifri sont constitués principalement de cotisations et de dons, plutôt stables, ainsi que de financement de travaux de recherche, en légère régression.
 
@@ -1711,7 +1672,6 @@ En 2006, l’IRIS souhaite multiplier ses actions et développer son activité a
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1755,7 +1715,6 @@ En 2006, l’IRIS souhaite multiplier ses actions et développer son activité a
 - 1 030 000 € de dépenses de fonctionnement informatique (y compris la maintenance des réseaux et applications métiers) divisés par 445 postes de travail (y compris les postes mis à disposition du public), soit 2314 € par poste NB : tous les postes sont reliés en réseau sur 2 sites et comprennent un accès haut débit à internet.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - 667 000 € de dépenses liées au développement et à l’hébergement des sites internet, dont le portail de l’administration Service-Public.fr, divisés par 32,8 millions de visiteurs par an, soit 0,02 € par visite/visiteur.
 
@@ -1799,7 +1758,6 @@ Les crédits de dépenses d’investissement s’élèvent à  1,24 M€ en AE  
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1851,7 +1809,6 @@ Application des clauses du bail en cours qui laisse à la charge du preneur les 
 Prise en compte du réseau existant (302 délégations) et de la montée en puissance de la médiation dans les prisons. (en M€)
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p046-t078 pages=46 -->
 | Fonctionnement courant | 2004 | 2005 (*) | 2006 | en €/agent |
@@ -1903,7 +1860,6 @@ Ils sont répartis entre trois autorités administratives indépendantes de la f
 - Commission nationale de déontologie de la sécurité : 0,38 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ##### Action n° 09 : Conseil supérieur de l’audiovisuel
 
@@ -1951,7 +1907,6 @@ Ces dépenses se répartissent en 3 types de dépenses :
 - les prestations confiées à des prestataires extérieurs et qui concernent le traitement des réclamations des téléspectateurs (11 000 réclamations) et le contrôle du spectre, les contrôles et analyses des programmes de télévision et des radios pour un montant de 9 974 250 € soit 53% ;
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - les dépenses immobilières et frais liés à l’entretien des locaux pour un montant de 6 004 000 € et représentant 32% des crédits de fonctionnement. Le CSA loue 8 832 m2 de bureaux dont 1 845 m2 pour les 16 comités techniques radiophoniques et 6 987 m² situés à Paris ;
 
@@ -2012,7 +1967,6 @@ Ces dépenses recouvrent le fonctionnement des services soutenus par la directio
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p049-t088 pages=49 -->
 | 4/ | Automobiles |  |  |  |
@@ -2068,7 +2022,6 @@ Conseil d’orientation pour l’emploi le rattache aux services du Commissariat
 - le transfert des crédits d’action sociale sur le titre III ;
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - le transfert des crédits pour MAD remboursables sur le titre III.
 
@@ -2105,7 +2058,6 @@ Il est demandé une reconduction du socle 2005, soit 0,649M€.
 Le Protocole d’ethnologie des organisations souscrit avec la Maison des Sciences de l’Homme (M.S.H.) pour la période 2005-2006 s’inscrit dans le cadre des thèmes de réflexion confiés au Commissaire au Plan par le Premier ministre ; cette forme de partenariat a vocation à se pérenniser au-delà d’une première phase d’expérimentation, sur la base d’une programmation de quatre tranches de travaux d’études par période de deux ans, chaque tranche étant évaluée à 0,13 M€. Le montant prévu sur la durée de chaque convention bi-annuelle s’élève donc à 0,52M€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p051-t125 pages=51 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -2121,7 +2073,6 @@ Le Protocole d’ethnologie des organisations souscrit avec la Maison des Scienc
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ## Projet annuel de performances :
 
@@ -2161,7 +2112,6 @@ Le tableau ci-dessus ne présente que les seuls emplois payés directement par l
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ### Présentation des principaux opérateurs
 
@@ -2180,7 +2130,6 @@ Apporter son concours, dans le domaine de la Défense, aux universités et organ
 Recevoir les Instituts et Collèges étrangers en vue de les informer sur la politique de Défense de la France.
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2235,7 +2184,6 @@ Stratégie et prospective
 AMENAGEMENT DU TERRITOIRE
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 <!-- tableau id=p055-t135 pages=55 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2300,7 +2248,6 @@ Pour ces actions, la DSAF assure la fonction de soutien dans les domaines suivan
 - crédits d’investissement nécessaires à l’entretien du parc immobilier.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 
 - fournies à d’autres programmes. Par ailleurs, une partie des crédits a vocation à être ventilée sur d’autres programmes au titre des moyens que le programme « Coordination du travail gouvernemental » gère à leur profit. Programme « Fonction publique ». Le périmètre des crédits à ventiler est le suivant :
 
@@ -2349,14 +2296,12 @@ En conséquence, le montant résiduel de crédits restant dans l’action « Sou
 La méthode de ventilation sur le programme « Fonction publique » peut être considérée comme une estimation. L’analyse des coûts sera fiabilisée grâce à l’amélioration du suivi de la masse salariale par service à partir du 1er janvier 2006.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 # Programme 148 :
 
 # Fonction publique
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2383,7 +2328,6 @@ La méthode de ventilation sur le programme « Fonction publique » peut être c
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2408,7 +2352,6 @@ La méthode de ventilation sur le programme « Fonction publique » peut être c
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 <!-- tableau id=p060-t131 pages=60 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2428,7 +2371,6 @@ La méthode de ventilation sur le programme « Fonction publique » peut être c
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2449,7 +2391,6 @@ Action n°01 (50,99%)
 Action n°02 (49,01%)
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ### Présentation du programme
 
@@ -2494,7 +2435,6 @@ Les prestations interministérielles d’action sociale, individuelles ou collec
 L’action sociale interministérielle consiste en des prestations facultatives et financées à partir de crédits limitatifs. Les prestations interministérielles d’action sociale sont de nature collective (logement, restauration, garde d’enfants) ou individuelle (aide et prêt à l’installation des personnels – aide ménagère à domicile – chèque-vacances).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 La DGAFP a engagé une réflexion visant à déconcentrer les prestations de nature collective au niveau des préfets de région. Cette déconcentration doit permettre d’assurer une meilleure gestion des crédits d’action sociale et de mieux répondre aux besoins qui s’expriment localement. Cette réflexion sera conduite dans le cadre du CIAS.
 
@@ -2531,7 +2471,6 @@ En ce qui concerne l'action sociale, le ministère souhaite conduire deux projet
 - d'une part, il souhaite déconcentrer aux préfets de régions certaines opérations, ce qui permettra à la fois de responsabiliser les acteurs locaux et de recentrer la DGAFP sur son rôle de "DRH groupe", en charge de la définition d'une politique statutaire et de gestion des ressources humaines commune à l'ensemble des ministères ;
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 - d'autre part, il souhaite accompagner, dans le cadre d’une convention qui vient d’être renégociée avec la Mutualité Fonction publique, la gestion des prestations d’action sociale interministérielle en s'assurant que le coût de gestion facturé par ce prestataire est bien maîtrisé.
 
@@ -2584,7 +2523,6 @@ Les données de l’année 2003 ont été établies à partir de 6 sous-indicate
 La déconcentration permet tout à la fois de responsabiliser les gestionnaires locaux et de leur donner les marges de manœuvre nécessaires à la gestion des ressources humaines. A cet égard, elle représente un levier essentiel de la réforme de l’Etat et du développement du dialogue social local.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 Dans cette perspective, une réflexion a été engagée pour simplifier la déconcentration et définir les moyens permettant de la relancer de manière effective. Ainsi, il est proposé de procéder à une déconcentration progressive des actes de gestion soumis à Commission Administrative Paritaire (CAP). Ces actes ont vocation à être davantage déconcentrés à l’avenir.
 
@@ -2627,7 +2565,6 @@ Cette expérimentation est étendue à tous les directeurs des ministères expé
 ###### Sources des données : mission « encadrement supérieur » de la DGAFP / DB
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ###### Objectif n° 4 (du point de vue du contribuable) : Optimiser la formation initiale des fonctionnaires.
 
@@ -2674,7 +2611,6 @@ La DGAFP souhaite disposer d’outils qui lui permettent d’apprécier la quali
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ###### Précisions méthodologiques :
 
@@ -2719,7 +2655,6 @@ Le nombre annuel de journées de formation organisées en 2003 était de 140 au 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 <!-- tableau id=p068-t097 pages=68 -->
 - **Titre** : Indicateur n° 2 : Actions organisées au niveau central : dépense moyenne d’un jour stagiaire.
@@ -2770,7 +2705,6 @@ Sources des données : Bureau des affaires sociales de la DGAFP (FP4) Les crédi
 La DGAFP fait appel à un prestataire extérieur, la mutualité fonction publique (MFP), pour gérer certaines prestations d’action sociale interministérielle (aide et prêt à l’installation des personnels de l’Etat, aide ménagère à domicile et chèques vacances). Il convient donc de s’assurer que le coût de gestion facturé par ce prestataire à l’administration est maîtrisé.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 <!-- tableau id=p069-t097 pages=69 -->
 - **Titre** : Indicateur n° 1 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
@@ -2791,7 +2725,6 @@ Les prestations de la MFP sont  facturées au dossier traité. La convention ent
 Le coût de gestion correspond à la rémunération de MFP Services. Le pourcentage est calculé en effectuant le rapport du coût de gestion sur le coût total pour l’Etat (aides versées aux agents + sommes versées à MFP Services + Rémunération de tiers éventuels – Agence nationale pour le chèque-vacances et structures agréées pour l’aide ménagère à domicile).
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ## Projet annuel de performances :
 
@@ -2841,7 +2774,6 @@ Dotation 2006 : 32 520 627 €
 Les IRA assureront la formation initiale des agents de catégorie A (formation de 730 élèves) et des actions de formation continue (3 000 journées de formation environ). En outre, ils mettront en œuvre sur ce budget les réformes suivantes :
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 - importante réforme de déconcentration de l’organisation des concours au niveau des cinq IRA. Cette réforme qui sera mise en œuvre à compter de 2006 s’accompagnera du transfert dans les IRA de 10 emplois de catégorie B et C du ministère en charge de l’éducation nationale dont 5 de catégorie B à compter du 1er janvier 2006 et de 5 catégorie C à compter du 1er septembre 2006, soit l’équivalent de 7 ETPT au titre de l’année 2006 pour un montant de 220 627 €. Elle sera donc réalisée à « coût nul » pour l’Etat ;
 
@@ -2886,7 +2818,6 @@ Dotation 2006 : 2 178 207 €
 Le montant des subventions aux organisations syndicales a été fixé par arrêté du 27 avril 2005 du ministre de la fonction publique et de la réforme de l’État.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ##### Action n° 02 : Action sociale interministérielle
 
@@ -2928,7 +2859,6 @@ b. Participation au fonds d’allocation personnalisée à l’autonomie (FFAPA)
 La dotation en LFI 2005 est de 1 829 388 € , en LFI 2006 de 1 899 563 €. La participation au FFAPA sera réévaluée de la valeur de l’inflation.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ###### Logement
 
@@ -2961,7 +2891,6 @@ Dotation 2006 : 2 000 000 €
 Considérant que la politique de restauration est un volet important de la politique sociale et qu’elle vient en accompagnement d’une politique de gestion des ressources humaines, il apparaît nécessaire de poursuivre la mise aux normes de ces structures. Il est donc proposé de participer à la rénovation de restaurants inter administratifs.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ### Ventilation des crédits par destination et titre
 
@@ -3016,7 +2945,6 @@ Programme 2 : FONCTION PUBLIQUE
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 <!-- tableau id=p075-t147 pages=75 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -3032,7 +2960,6 @@ Programme 2 : FONCTION PUBLIQUE
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ## Projet annuel de performances :
 
@@ -3069,7 +2996,6 @@ Programme 2 : FONCTION PUBLIQUE
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ### Présentation des principaux opérateurs
 
@@ -3113,7 +3039,6 @@ L’ENA est un service du Premier ministre, dont la DGAFP assure la tutelle. Ell
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 En 2004, l’Ecole a reçu une subvention (ouverture en LFR de 7,5 M€) correspondant au transfert de l’ENA à Strasbourg au 1er janvier 2005, intégrant des dépenses d’investissement pour 3,2 M€ et une subvention pour l’adossement du CEES pour 1,58 M€.
 
@@ -3155,7 +3080,6 @@ Une des spécificités de l’ENA, en sa qualité d’opérateur principal en ch
 Sur la base des données ci-dessus, le coût d’un élève en formation initiale ressort à 60 k€ (base 285 ETPT).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 <!-- tableau id=p079-t102 pages=79 -->
 - **Titre** : Consolidation des emplois de l’opérateur
@@ -3194,7 +3118,6 @@ Présentation synthétique des missions des  IRA : Les cinq instituts régionaux
 Nature des liens avec les IRA : La tutelle des IRA est exercée par la direction générale de l’administration et de la fonction publique (DGAFP), qui est représentée au sein de chacun des conseils d’administration des établissements. Le pilotage des opérateurs de l’État que constituent les IRA a été formalisé, en 2004, par une convention triennale d’objectifs et de gestion signée par le directeur général de l’administration et de la fonction publique et les directeurs des cinq établissements.
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 Parallèlement, les IRA ont mené une démarche conduisant à la présentation à leur conseil d’administration respectif d’un projet d’établissement.
 
@@ -3255,7 +3178,6 @@ Il convient de relever que la subvention allouée par l’État représente 95 %
 La répartition par nature des dépenses des opérateurs a été effectuée à partir de la nomenclature budgétaire et comptable des établissements.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 Les dépenses ont été ventilées par destination à partir des éléments de comptabilité analytique des IRA. Par convention, les dépenses non directement imputables de manière primaire sur les destinations « formation initiale » ou « formation continue » ont été affectées à une destination « soutien ». Tel est le cas, en particulier, pour la totalité des dépenses d’investissement.
 
@@ -3274,7 +3196,6 @@ Les charges de personnels représentent 85 % des dépenses des opérateurs. Il c
 Les IRA assurent la rémunération de l’ensemble des personnels qui y sont en fonctions (114 en 2004, 115 en 2005 et 122 en prévision 2006). Ces emplois ne sont donc pas inclus dans le plafond du ministère. Les élèves attachés en formation sont également rémunérés sur crédits par les établissements. La réforme de la déconcentration de l’organisation des concours au niveau des cinq IRA s’accompagne du transfert dans les IRA de 10 emplois du ministère chargé de l’éducation nationale dont 5 de catégorie B à compter du 1er janvier 2006 et 5 de catégorie C à compter du 1er septembre 2006, soit l’équivalent de 7 ETPT au titre de l’année 2006.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3305,7 +3226,6 @@ Action sociale interministérielle
 Action sociale interministérielle
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
 
 <!-- tableau id=p083-t146 pages=83 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique

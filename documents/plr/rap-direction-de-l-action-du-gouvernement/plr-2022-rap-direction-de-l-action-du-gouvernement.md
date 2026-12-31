@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -160,7 +159,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Direction de l'action du Gouvernement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -191,7 +189,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les moyens
 Le programme 359 « Présidence française du Conseil de l’Union européenne » a été créé par la loi de finances pour 2021 pour porter les crédits consacrés par l’ensemble des départements ministériels à la présidence française du Conseil de l’Union européenne du 1er janvier au 30 juin 2022. À l’instar de l’organisation retenue en 2008 lors de la dernière présidence française, le Gouvernement a décidé de créer un secrétariat général de la présidence française du Conseil de l’Union européenne (SGPFUE), chargé de coordonner l’ensemble des manifestations liées à cette présidence et de piloter les dépenses associées, en lien avec les différents départements ministériels. Le SGPFUE était placé sous l’autorité du Premier ministre, ce qui soulignait son caractère interministériel et son importance au sein de l’action du Gouvernement. Ce positionnement a permis d’apporter visibilité et transparence dans l’autorisation parlementaire comme dans l’exécution budgétaire, et a facilité les synergies ainsi que les mutualisations entre ministères. Ce programme, devenu sans objet, est supprimé par la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Direction de l'action du Gouvernement Mission 9 -->
 
 La stratégie de la mission « Direction de l’action du Gouvernement » s’est articulée, comme les années précédentes, autour des priorités suivantes :
 
@@ -222,7 +219,6 @@ La Commission nationale de l’informatique et des libertés (CNIL) a bénéfici
 Les moyens du Défenseur des droits ont été renforcés, ce qui lui a notamment permis de faire face aux obligations résultant de la loi n° 2022-401 du 21 mars 2022, qui, outre l’élargissement des compétences de l’institution à la « certification » des lanceurs d’alerte, étend la protection aux autres personnes couvertes dans le cadre d’une procédure d’alerte, et d’accompagner le développement du réseau territorial du Défenseur des droits, désormais composé de plus de 550 délégués.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - Coordonner la présidence française du Conseil de l’Union européenne (PFUE)
 
@@ -261,7 +257,6 @@ La Direction des services administratifs et financiers des services (DSAF) du Pr
 Au titre de ses missions, dans un objectif de pilotage et de maîtrise des coûts, de transparence vis-à-vis des services soutenus et de mesure de la performance, la DSAF reconstitue les coûts complets d’une partie de ses activités et ventile ses dépenses de soutien par centre de coût. Elle s’est également engagée dans une démarche d’analyse de ses coûts et de contrôle de gestion en s’appuyant sur les travaux interministériels coordonnés par la Direction du Budget.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Direction de l'action du Gouvernement Mission 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -305,7 +300,6 @@ Au titre de ses missions, dans un objectif de pilotage et de maîtrise des coût
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -346,7 +340,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Direction de l'action du Gouvernement Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -400,7 +393,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -460,7 +452,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Direction de l'action du Gouvernement Mission 15 -->
 
 <!-- p. 17 -->
 
@@ -469,7 +460,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 129 : Coordination du travail gouvernemental
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -500,7 +490,6 @@ Du point de vue de l’usager, le nombre d’API (applications permettant la com
 Du point de vue du contribuable, les efforts de rationalisation se sont poursuivis, avec notamment une amélioration du ratio d’efficience bureautique et des gains liés aux achats.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Coordination du travail gouvernemental Bilan stratégique Programme n° 129 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -553,7 +542,6 @@ Du point de vue du contribuable, les efforts de rationalisation se sont poursuiv
 ##### INDICATEUR 8.1 : Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -626,7 +614,6 @@ Décomposition par ministère
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 21 -->
 
 Sous-indicateurs « Délai d’application inférieur ou égal à 6 mois », « Délai d’application entre 6 mois et 12 mois » et « Délai d’application supérieur à 12 mois »
 
@@ -669,7 +656,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 -dénominateur : nombre de directives européennes applicables au marché intérieur et devant être complètement transposées en droit interne à l’échéance de transposition fixée à la date t (désormais 31 mai ou 30 novembre) soit 1 018 directives au 30 novembre 2022
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p022-t140 pages=22 -->
 - **Titre** : Directives européennes transposées en 2022 selon le ministère concerné
@@ -703,7 +689,6 @@ La circulaire du 27 décembre 2022 relative à l’application des lois a égale
 Ainsi rappelé et renforcé, le dispositif de suivi de l’application des lois a permis d’atteindre un taux d’application de 90 % pour l’ensemble des lois de la XVe législature, soit 2 761 mesures d’application des lois de plus de six mois prises sur les 3 064 attendues.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 23 -->
 
 ##### INDICATEUR 1.2. Taux de déficit de transposition des directives européennes
 
@@ -755,7 +740,6 @@ Notes de contexte liées à l’évolution du sous-indicateur
 L’évolution du cadre réglementaire lié au traitement des données personnelles en application des lignes directrices et recommandations de la CNIL publiées le 1er octobre 2020, ainsi que l’évolution de l’outil de mesure d’audience utilisé par les sites gouvernementaux (AT Internet) tout comme les pratiques de consommation du web ont conduit à réviser le sous-indicateur «  Nombre de visiteurs uniques de la Toile gouvernementale  » pour le remplacer en 2021 par le sous-indicateur « Nombre de visites cumulées et agrégées des sites de l’État ». Les données 2021 et 2022 correspondent donc au nombre de visites cumulées, agrégées et moyennées par mois, des sites de l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 Sources des données   :
 
@@ -802,7 +786,6 @@ Sous-indicateur « Nombre de visites cumulées et agrégées des sites de l’�
 En 2022, le nombre de visites cumulées et agrégées de l’ensemble des 789 sites de l’État se monte à 239 millions, résultat en légère baisse de -2,5 % comparé aux 245 millions de visites en 2021. L’indicateur a enregistré une hausse conséquente de 213 % entre 2020 et 2021, notamment due à la crise sanitaire. En revanche, en 2022, la situation semble se stabiliser à un niveau moindre mais tout de même plus haut que les chiffres constatés avant 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 25 -->
 
 ##### Indicateur 2.2 : Niveau de connaissance des citoyens sur le danger des drogues
 
@@ -847,7 +830,6 @@ Le réseau des chefs de projet est lui-même animé par la MILDECA. Une instruct
 Les résultats constatés dans le présent rapport de performance attestent de la pertinence et de l’efficacité des actions ainsi entreprises par la MILDECA et son réseau : le niveau de mobilisation des partenaires locaux dans la lutte contre les drogues est important : 71 %, soit plus de 22 millions d’euros. 34 % de ces cofinancements sont apportés par les
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 ARS et 27 % par les collectivités locales. Les agences régionales de santé poursuivant leur montée en charge en matière de prévention et le dispositif d’appel à projet à destination des communes connaissant des dynamiques territoriales contrastées, l’objectif de réalisation 2022 n’a pas été atteint comme escompté.
 
@@ -899,7 +881,6 @@ Sous-indicateur « Nombre de visites sur les sites de France stratégie et orga
 Le nombre de visites sur le site de France Stratégie et de son réseau s’est encore accru en 2022, alors même que les niveaux 2020 et 2021 étaient déjà très élevés[1], en dépit des périodes de réserves électorales qui limitent les possibilités de mises en ligne. Ainsi, la publication du rapport sur la prospective des métiers et des qualifications à l’horizon 2030, ainsi que du rapport Soutenabilités ont été des temps forts de l’année 2022. France Stratégie a également poursuivi la publication de rapports des comités d’évaluation qu’elle coordonne, ainsi que de notes visant à éclairer le débat public, à l’instar de celle de Jean Pisani-Ferry précisant les enjeux de sa mission d’évaluation de l’impact macroéconomique de la transition écologique (dont le secrétariat est assuré par France Stratégie). Par ailleurs, une vingtaine d’événements organisés par France Stratégie, dont la majorité ont été retransmis en direct sur son site internet, ont mobilisé une large audience, en particulier dans le cadre de la PFUE ou encore pour accompagner la sortie du rapport Soutenabilités. En outre, certains organismes du réseau de France Stratégie, comme le COR ou le CAE, ont également enregistré des audiences importantes sur leur site, en raison de l’actualité liée à la réforme des retraites ou de travaux en lien avec la crise sanitaire.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 27 -->
 
 En 2023, France Stratégie n’anticipe pas, actuellement, de publications à très fortes audiences, de type Métiers 2030 ou Soutenabilités !. Le site et les publications du COR seront vraisemblablement très consultés. Une estimation à 1 800 000 visites nous pouvoir être retenue.
 
@@ -938,7 +919,6 @@ Les données de base sont les niveaux de maturité effectifs (réels) des dépar
 [^1]: [1] Moyenne 2018-2019 à 1 359 469 visites.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 Modalités de calcul   :
 
@@ -1005,7 +985,6 @@ N1 représente le nombre de sites sensibles RIE (voir définition N2) ayant subi
 L’indicateur global est le ratio N1/N2 et représente le taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 29 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1032,7 +1011,6 @@ L’OSIIC a mis en place dès sa création, en juin 2020, un schéma directeur d
 Les travaux de planifications conduits par l’OSIIC et les ministères, le besoin croissant en SI classifiés (notamment en raison de la crise sanitaire et de l’arrêt du réseau RIMBAUD), et l’optimisation des processus de l’OSIIC ont permis en 2022 une accélération importante du déploiement de SI Interministériels classifiés. Le Ministère des Armées et les ministères chargés de l’économie et des finances, ainsi que la gendarmerie, ont été massivement équipés. L’OSIIC a donc largement dépassé ses objectifs initiaux prévus en 2021 pour 2022 et a réévalué en conséquence ses objectifs pour 2023 – 2025.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 Par ailleurs, ce taux tient compte du déploiement (planifié ou non) de nouveaux équipements (ISIS, OSIRIS, OSIRIS Visio et HORUS) sans prendre en compte le remplacement des équipements existants qui ont cependant été importants en 2022. Une campagne de mise à jour des postes Windows 7 par des Windows 10 a également été finalisée.
 
@@ -1084,7 +1062,6 @@ Il est calculé à partir des réponses des usagers à la question « Comment s
 Les données sont en opendata et n’ont aucun caractère personnel. Elles sont donc conservées dans la durée. (https ://www.data.gouv.fr/fr/datasets/observatoire-de-la-dematerialisation-de-qualite-tableau-de-bord-des-demarches-phares-de-letat/#_). L’outil de remontée du nombre d’utilisateurs identifie automatiquement le nombre de comptes ayant été ouverts sur le site. Il est visible dans la rubrique « tableau de bord ».
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 31 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1138,7 +1115,6 @@ Le nombre de postes physiques étant supérieur au nombre d’agents au SGDSN (s
 Le périmètre correspond aux services et organismes soutenus par la DSAF et le SGDSN.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 Sous-indicateur « Nombre de postes bureautiques »
 
@@ -1208,7 +1184,6 @@ Sous-indicateur « Ratio d’efficience de la gestion des ressources humaines 
 Cet indicateur agrège les résultats établis par le SGDSN et par la DSAF («  hors SGDSN ») pour les autres services, à l’exception des effectifs du secrétariat général des affaires européennes (SGAE), de la Grande Chancellerie de la Légion d’honneur (GCLH), de la Cour des Comptes et du Conseil d’État.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 33 -->
 
 Sources des données :
 
@@ -1261,7 +1236,6 @@ Précisions méthodologiques
 Sources des données :  pour les sous-indicateurs des systèmes d’information et de communication (SIC), la liste des projets informatiques sensibles a été élaborée par la direction interministérielle du numérique (DINUM).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les données renseignées pour l’immobilier sont extraites des documents budgétaires et agrègent l’ensemble du périmètre du P129 (incluant DSAF et SGDSN). Concernant les sous-indicateurs immobiliers, le seuil des projets suivis s’élève à 5 millions d’euros.
 
@@ -1327,7 +1301,6 @@ Cet indicateur couvre les programmes budgétaires suivants : 126, 129, 158, 164
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 35 -->
 
 Commentaires techniques
 
@@ -1370,7 +1343,6 @@ Sous-indicateur : « Ratio SUN / effectifs administratifs »
 La réalisation 2022 (14,10 m²), bien que supérieure à la cible (13,93 m²), confirme la dynamique de densification. L’augmentation des effectifs de la CNIL et du SGPI, ainsi que la création de la DIESE et du SGPE, compensent le départ d’agents du GIC et de la DILA du bâtiment Ségur-Fontenoy, améliorant ainsi légèrement le ratio de 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 Sous-indicateur : « Ratio entretien courant / SUB »
 
@@ -1411,7 +1383,6 @@ L’augmentation de cet indicateur est liée :
 - aux glissements calendaires d’une dizaine de projets dont les durées prévisionnelles se sont accrues d’un an depuis le Panorama de juin 2022 ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 37 -->
 
 ##### Indicateur 7.5 : Efficience de la fonction achat
 
@@ -1453,7 +1424,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 - numérateur : somme des délais d’instruction (différence entre la date de décision et la date de constatation du dossier complet) des dossiers sur l’année considérée ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2022 -->
 
 - dénominateur : nombre de demandes ayant fait l’objet d’une d’instruction sur l’année considérée.
 
@@ -1484,7 +1454,6 @@ Sous-indicateur : « Délai de paiement de l’indemnisation. Délai allant de
 Le délai de paiement de l’indemnisation dépend du temps que met la victime ou son ayant droit pour accepter l’offre d’indemnisation proposée par le CIVEN. Ce délai est de 2 mois en moyenne.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 39 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1547,7 +1516,6 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1577,7 +1545,6 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 41 -->
 
 <!-- tableau id=p041-t164 pages=41 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1636,7 +1603,6 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p042-t352 pages=42 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1669,7 +1635,6 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1719,7 +1684,6 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1771,7 +1735,6 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1801,7 +1764,6 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1829,7 +1791,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 47 -->
 
 ## Justification au premier euro
 
@@ -1866,7 +1827,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 49 -->
 
 <!-- tableau id=p049-t551 pages=49 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1881,7 +1841,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits du programme 129 inscrits dans le projet de loi de finances (PLF) pour 2022 s’élevaient à 708,83  M€ en AE et 739,52 M€ en CP, dont 247,83 M€ en AE et CP de crédits de titre 2. L’amendement gouvernemental n° 928 adopté en fin d’examen du PLF à l’Assemblée nationale a majoré les crédits de titre 2 de 1,98  M€ en AE et CP (au bénéfice du Haut conseil pour le climat et du secrétariat général pour l’investissement) et a minoré les crédits hors titre 2 de 1,62 M€ en AE et CP (en application du plan d’économies sur les achats de l’État). Le montant total de crédits inscrits sur le programme en loi de finances initiale (LFI) pour 2022 s’élève ainsi à 709,19  M€ en AE et 739,88 M€ en CP, dont 249,81 M€ en AE et CP de titre 2.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1938,7 +1897,6 @@ Les crédits hors titre 2 votés en LFI ont fait l’objet des mouvements suivan
 - Le rattachement d’attributions de produits pour un montant total de 0,36 M€ en AE et CP.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 51 -->
 
 - L’annulation de 0,07 M€ en AE et CP de fonds de concours devenus sans objet (décret n° 2022-1007 du 15 juillet 2022 portant annulation de crédits).
 
@@ -1971,7 +1929,6 @@ Les crédits hors titre 2 votés en LFI ont fait l’objet des mouvements suivan
 Les crédits hors titre 2 disponibles sur le programme 129 s’élevaient en fin d’exercice 2022 à 520,04  M€ en AE et 570,07 M€ en CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2022,7 +1979,6 @@ Le programme 129 comprenait quatre dispositifs d’attributions de produits :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 53 -->
 
 La mise en réserve initiale a été calculée sur la base de 0,5 % des crédits de titre 2 et de 4 % des crédits HT2, s’élevant ainsi à 1,25 M€ pour les crédits de titre 2, et de 17,44 M€ en AE et 18,66 M€ en CP pour les crédits hors titre 2.
 
@@ -2068,7 +2024,6 @@ Aucun mouvement de fongibilité asymétrique n’est intervenu sur le programme 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 Le plafond d’emplois du programme 129 s’élevait à 2 819 ETPT en LFI 2022. Suite au changement de gouvernement et à la prise en charge de deux cabinets ministériels supplémentaires, le plafond d’emplois a été relevé de +52,5  ETPT par la seconde loi de finances rectificative.
 
@@ -2113,7 +2068,6 @@ Cette sous-exécution de 65 ETP par rapport à la LFI 2022, s’explique princi
 - la sous-réalisation par le SGG de son schéma d’emplois (-6 ETP) du fait de départs intervenus en fin de gestion.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 55 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2155,7 +2109,6 @@ Cette sous-exécution de 65 ETP par rapport à la LFI 2022, s’explique princi
 L’effectif rémunéré par le programme est composé à 54 % d’agents contractuels. Ces derniers exercent majoritairement leurs fonctions dans les métiers pour lesquels il n’existe pas de filière spécifique au sein de la fonction publique, notamment pour les métiers de la communication, de la publication et de l’informatique de haut niveau.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t603 pages=56 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -2172,7 +2125,6 @@ La dépense de titre 2 pour les apprentis en 2022 est de 1,26 M€ pour le prog
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2234,7 +2186,6 @@ Le montant des allocations de retour à l’emploi versées en 2022 est de 1,84�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 L’exécution du tire 2 hors CAS « Pensions » pour l’année 2021 est de 195,2 M€.
 
@@ -2275,7 +2226,6 @@ Les coûts moyens par catégorie ventilés ci-dessus ne comprennent que les agen
 Le recrutement de profils spécialisés et plus expérimentés explique que les coûts d’entrée des contractuels soient supérieurs aux coûts de sortie.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 59 -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2316,7 +2266,6 @@ Le montant des mesures catégorielles exécuté en 2022 pour le programme 129 es
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -2354,7 +2303,6 @@ A la suite de ce premier projet « FranceConnect », un projet « FranceConne
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 61 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -2392,7 +2340,6 @@ Pour les « fournisseurs de services » (administrations proposant les service
 Ces gains sont répartis entre toutes les administrations (FranceConnect est utilisé à l’été 2021 par 990 «  fournisseurs de services »). Ils sont donc difficilement chiffrables mais, à titre d’exemple, l’intégration de FranceConnect sur le seul service en ligne de consultation du solde de points du permis de conduire a permis d’éviter des milliers de présentations au guichet, et d’envois de codes confidentiels par lettre recommandée.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p062-t164 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2426,7 +2373,6 @@ Ces gains sont répartis entre toutes les administrations (FranceConnect est uti
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 63 -->
 
 ##### Consommation sur engagements antérieurs
 
@@ -2453,7 +2399,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2022 s’él�
 - pour la Mission interministérielle de la lutte contre les drogues et les conduites addictives (MILDECA) : 29 M€. Ce montant correspond principalement à des conventions de recherche pluriannuelles ainsi qu’au décalage d’activité induit par les modalités spécifiques d’utilisation du fonds de concours qui lui est rattaché.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2490,7 +2435,6 @@ L’action 01 du programme porte les moyens de plusieurs structures rattachées 
 En cours de gestion 2021, le Service d’information du Gouvernement a reçu 10,7 M€ en AE et CP par décret de transfert depuis la mission « Plan de relance » au titre d’actions de communication relatives au plan France Relance. 10 M€ en AE et 9,95 M€ en CP ont été consommés en 2021 et le solde des crédits (0,7 M€ en AE et 0,75 M€ en CP) a été reporté. En 2022, le SIG a finalisé les engagements juridiques liés à ce plan (consommation de 0,02  M€ en AE et 0,08 M€ en CP en 2022). La dépense totale sur 2021 et 2022 s’est ainsi élevée à 10 027 921 € en AE et CP. Le solde des AE (0,67 M€) a été annulé en fin de gestion 2022, et le solde des CP sera annulé en loi relative aux résultats de la gestion et portant approbation des comptes de l’année (0,67 M€).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 65 -->
 
 <!-- tableau id=p065-t152 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2536,7 +2480,6 @@ En conséquence, pour les crédits pour lesquels il est pleinement ordonnateur, 
 - analyse de l’évolution de l’opinion publique et des contenus des médias : 4,3 M€ en AE et 4,0 M€ en CP (suivi de la compréhension de l’état de l’opinion au regard de l’actualité, de l’action et de la communication gouvernementale et des sujets de société au moyen d’études, de sondages, de veille et d’analyse des médias traditionnels ou des réseaux sociaux) ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 - service applicatifs / gouvernance numérique : 1,4 M€ en AE et 1,2 M€ en CP (digitalisation et modernisation de la communication gouvernementale : référencement, développement numériques, mesures d’audience des sites internet…) ;
 
@@ -2571,7 +2514,6 @@ Le CIVEN constate une augmentation des demandes d’indemnisation (328 demandes 
 Par ailleurs, le Conseil constitutionnel, par sa décision du 10 décembre 2021, a déclaré l’article 57 de la loi n°  2020-734 du 17 juin 2021 contraire à la constitution de 1958. Cette décision a eu un impact fort sur l’activité du comité par la reconnaissance d’une soixantaine de cas comme victime des essais nucléaires. Le CIVEN a diligenté les expertises médicales et une trentaine de dossiers de ce vivier restent à indemniser sur l’exercice 2023.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 67 -->
 
 <!-- tableau id=p067-t161 pages=67 -->
 - **Titre** : ACTION 02 – Coordination de la sécurité et de la défense
@@ -2635,7 +2577,6 @@ Le groupement interministériel de contrôle (GIC), rattaché à la Première 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2660,7 +2601,6 @@ Communication électroniques sécurisées de l’État  : 16,2 M€ en AE et 2
 - 4,6 M€ en AE et 5,8 M€ en CP ont couvert le fonctionnement des liaisons officielles. Il s’agit du financement du maintien en conditions opérationnelles et de l’achat de petits équipements pour les réseaux dédiés aux hautes autorités de l’État ou aux liaisons internationales. À cela s’ajoutent, notamment, les moyens sécurisés de communication interministérielle, les crédits destinés au financement du réseau télécom gouvernemental et au soutien et à l’exploitation de systèmes d’information ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 69 -->
 
 - 0,9 M€ en AE et 1,4 M€ en CP ont été consacrés aux contrats télécom et audiovisuels du SGDSN. Cela inclut notamment les lignes internet, les liaisons louées, les lignes téléphoniques fixes, les abonnements TV, les lignes analogiques, les lignes TEOREM et les abonnements RIE et l’accès Orange pour Osiris.
 
@@ -2697,7 +2637,6 @@ Les dépenses de fonctionnement du Groupement interministériel de contrôle se 
 - 0,7 M€ d’AE et en CP pour le support informatique et télécommunications (postes de travail, solutions d’impression et télécommunications individuelles) ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 - 10,6 M€ d’AE et 8,5 M€ de CP pour des dépenses métiers : l’acquisition ou le renouvellement de licences, l’acquisition et la maintenance d’équipements informatiques et l’accompagnement par des prestataires sur des projets informatiques complexes.
 
@@ -2738,7 +2677,6 @@ La différence entre les prévisions de la LFI et l’exécution pour le SGDSN e
 En 2022, les dépenses d’intervention du SGDSN (3,6 M€ d’AE et 3,7 M€ de CP) sont intégralement constituées de transferts aux autres collectivités, notamment des dotations à des GIP et des subventions à des associations.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 71 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -2774,7 +2712,6 @@ Cette action regroupe les crédits du secrétariat général des affaires europ�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT :
 
@@ -2812,7 +2749,6 @@ La DSAF assure le soutien, notamment administratif, de la Première ministre e
 Cette direction peut se voir confier l’animation, la coordination et le pilotage opérationnel de la mise en œuvre de politiques et de projets qui intéressent plusieurs services et autorités budgétairement rattachés à la Première  ministre. Elle identifie et met en œuvre les projets de modernisation et de mutualisation des fonctions transversales. Elle propose et met en œuvre une stratégie de développement durable des services de la Première ministre.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 73 -->
 
 <!-- tableau id=p073-t152 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2856,7 +2792,6 @@ Les autres principaux postes de dépense sont le gardiennage, l’accueil, le ne
 Loyers privés  : 0,3 M€ en AE et 0,6 M€ en CP. La baisse par rapport au PAP 2022 s’explique par le renoncement à une prise à bail pour laquelle 1,5 M€ était prévu et l’absence de souscription à une assurance pour les biens immobiliers à hauteur de 0,3 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 Dépenses immobilières et frais liés aux bâtiments : 6,1 M€ en AE et 6,6 M€ en CP. Les principales dépenses couvrent le gardiennage et l’accueil (2,1 M€ en AE et 2,2 M€ en CP), les fluides (1,7 M€ en AE et 1,1 M€ en CP), l’entretien immobilier (1,8 M€ en AE et 1,5 M€ en CP) et le nettoyage (0,9 M€ en CP).
 
@@ -2897,7 +2832,6 @@ Les dépenses associées à la gestion des ressources humaines comprennent :
 Le centre de documentation des services de la Première ministre propose des prestations documentaires à tous les organismes présents sur le site Ségur-Fontenoy et à leurs agents. Ses dépenses s’élèvent à 1,4 M€ en AE et 1,2 M€ en CP pour l’année 2022.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 75 -->
 
 ##### 8. Dépenses du Défenseur des droits (1,8 M€ en AE et 2,1 M€ en CP)
 
@@ -2942,7 +2876,6 @@ Les dépenses d’intervention s’élèvent à 12,1 M€ en AE et CP, réparti
 - 5,6 M€ de subventions accordées par la délégation interministérielle à la lutte contre le racisme, l’antisémitisme et la haine antiLGBT (DILCRAH) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 - 3,9 M€ au titre du financement des appels à projets locaux, validés par la DILCRAH, en matière de lutte contre le racisme, l’antisémitisme et la haine antiLGBT. Le versement de ces subventions a été assuré par les préfectures de départements ;
 
@@ -2978,7 +2911,6 @@ L’action 11 porte les crédits de France Stratégie, nom d’usage du Commissa
 Depuis 2019, France Stratégie assure également le soutien logistique, la gestion financière ainsi que la gestion des ressources humaines du Haut conseil pour le climat (HCC), organisme indépendant placé auprès de la Première ministre installé par le Président de la République le 27 novembre 2018 et officiellement créé par le décret n° 2019-439 du 14 mai 2019.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 77 -->
 
 <!-- tableau id=p077-t152 pages=77 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -3030,7 +2962,6 @@ Ces dépenses se répartissent de la manière suivante :
 - services bureautiques et d’infrastructures : 0,35 M€ en AE et 0,4 € en CP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 L’écart entre la prévision et la réalisation 2022 s’explique par :
 
@@ -3078,7 +3009,6 @@ La majeure partie des crédits de fonds de concours hors titre 2 a été engagé
 L’action de la Grande chancellerie de la Légion d’honneur est détaillée dans la partie « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 79 -->
 
 <!-- tableau id=p079-t152 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3129,7 +3059,6 @@ Cette action porte également les crédits du fonds de concours « Produits des
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -3152,7 +3081,6 @@ La prévision de ce poste de dépenses ne peut donc être réalisée avec exacti
 Les dépenses d’intervention (17,38 M€ en AE et 17,09 M€ en CP) recouvrent l’ensemble des subventions allouées aux préfectures (dotation annuelle de 8,6 M€ en AE et CP) ainsi que les projets financés par la MILDECA.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 81 -->
 
 Lors du PLF 2022, les crédits prévisionnels du FDC (20 M€) ont été répartis par convention dans la rubrique « transfert aux ménages », mais ces crédits concernent principalement les catégories dépenses de fonctionnement et dépenses d’investissement.
 
@@ -3186,7 +3114,6 @@ Un bilan annuel détaillé de l’utilisation de ces crédits est transmis au Pa
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 L’action 16 porte les crédits de la direction interministérielle du numérique (DINUM), direction créée par décret du 25 octobre 2019 qui a pris la suite de la direction interministérielle du numérique et du système d’information et de communication de l’État (DINSIC).
 
@@ -3231,7 +3158,6 @@ Les dépenses de fonctionnement de la DINUM, fonds de concours inclus, s’élè
 - 0,2 M€ en AE et 0,4 M€ en CP sur fonds de concours.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 83 -->
 
 L’écart à la LFI est dû aux crédits reportés depuis l’exercice 2021, ainsi qu’aux crédits transférés par les différents ministères en cours de gestion et qui ne sont pas consommés dans l’année.
 
@@ -3290,7 +3216,6 @@ La consommation 2022 pour les missions continues de la DINUM, hors TECH.GOUV, s�
 Les dépenses d’investissement s’élèvent à 2 k€ en AE et de 707 k€ en CP. Elles correspondent principalement à des restes à payer pour le réseau interministériel de l’État (chiffrement DROM COM).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 Aucune dépense d’investissement n’est intervenue sur fonds de concours.
 
@@ -3321,7 +3246,6 @@ La consommation 2022 concerne :
 - le fonds de concours du FIPHFP à hauteur de 149 k€ en AE et 232 k€ en CP pour la mise en place d’une stratégie de design numérique, le développement d’une version accessible de l’application Framadate (accessibilité numérique) et des besoins relatifs au référentiel général d’amélioration de l’accessibilité (RGAA).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 85 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3392,7 +3316,6 @@ La consommation 2022 concerne :
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2022 -->
 
 Le détail est présenté dans le lot opérateur du présent rapport annuel de performance.
 
@@ -3420,7 +3343,6 @@ Le détail est présenté dans le lot opérateur du présent rapport annuel de p
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 87 -->
 
 <!-- tableau id=p087-t164 pages=87 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3452,7 +3374,6 @@ La sous-consommation du plafond d’emplois (-67 ETPT) résulte essentiellement
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -3481,7 +3402,6 @@ Les dépenses suivantes représentant 1/3 des dépenses de fonctionnement couran
 - l’augmentation des denrées alimentaires de 12,14 % soit une hausse de 75,9 k€ en 2022 par rapport à 2019 en raison de l’inflation et de la rareté des matières premières sur les circuits commerciaux traditionnels demandant à élargir le champ et les coûts d’approvisionnement pour maintenir les pensions des maisons d’éducation ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Coordination du travail gouvernemental Opérateurs Programme n° 129 89 -->
 
 - l’augmentation des dépenses de fluides de 25,4 %, soit une hausse de 271,2 k€ en 2022 par rapport à 2019.
 
@@ -3512,7 +3432,6 @@ Le total de la dotation en fonds propres attribuée par le programme 129 à la G
 Le programme 175 (ministère de la culture) a versé à la GCLH une dotation en fonds propres de 295  k€ pour l’acquisition par le musée de la deuxième et troisième (dernière) tranche d’une partie du fonds de la collection SPADA.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3564,7 +3483,6 @@ La Grande chancellerie de la Légion d’honneur poursuit ses recherches de rece
 Pour mémoire, les principales ressources propres de la grande chancellerie sont constituées notamment des recettes suivantes : les droits de chancellerie, les frais de pensions et de trousseaux des élèves des maisons d’éducation et les locations et privatisations d’espaces. Les autres ressources correspondent à des produits de gestion courante dont notamment la participation des familles des élèves au titre des voyages scolaires, les loyers et prestations accessoires versés par les personnels logés ainsi que le remboursement des frais de nourriture des personnels prenant leurs repas dans les maisons d’éducation.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Coordination du travail gouvernemental Opérateurs Programme n° 129 91 -->
 
 Il faut noter qu’en 2022, les droits de chancellerie ont été plus importants que prévus (+43  k€). Se rajoute à cela un montant plus important de dons en fonctionnement, de recettes de location d’espaces pour des tournages et de facturation de voyages scolaires aux familles.
 
@@ -3596,7 +3514,6 @@ L’important niveau de trésorerie (18,3 M€) au 31 décembre 2022 se justifi
 Ces éléments ramènent le niveau de trésorerie immédiatement disponible à 7,8 M€, soit un montant correspondant à 92 jours de fonctionnement (dépenses de fonctionnement et charges de personnel incluses).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p092-t141 pages=92 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3657,7 +3574,6 @@ La masse salariale a augmenté de 0,86 M€ entre 2021 et 2022, soit +3,89 %, 
 - les augmentations successives du SMIC et de l’indice plancher dans la fonction publique ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Coordination du travail gouvernemental Opérateurs Programme n° 129 93 -->
 
 - la mise en œuvre du Grenelle de l’Éducation ayant engendré une augmentation de 19,8 k€ au titre de la prime d’attractivité ;
 
@@ -3686,7 +3602,6 @@ La masse salariale a augmenté de 0,86 M€ entre 2021 et 2022, soit +3,89 %, 
 L’exécution budgétaire 2022 a été consacrée à la poursuite du déploiement de la nouvelle offre de l’institut engagée à l’automne 2021 ainsi qu’aux travaux de mise en œuvre de la transformation numérique de l’établissement.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p094-t149 pages=94 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3733,7 +3648,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Coordination du travail gouvernemental Opérateurs Programme n° 129 95 -->
 
 <!-- tableau id=p095-t141 pages=95 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3782,7 +3696,6 @@ Le niveau de trésorerie au 31 décembre 2022 est de 3,88 M€.
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p096-t130 pages=96 -->
 - **Unité** : (en milliers d'euros)
@@ -3846,7 +3759,6 @@ Le niveau de trésorerie au 31 décembre 2022 est de 3,88 M€.
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Coordination du travail gouvernemental Opérateurs Programme n° 129 97 -->
 
 <!-- tableau id=p097-t127 pages=97 -->
 - **Unité** : (en milliers d'euros)
@@ -3896,7 +3808,6 @@ Pour l’année 2022, le plafond d’emplois dévolu à l’IHEDN est de 71 ETP
 12 ETPT sont mis à disposition par le MINARM (Programme 212 « Soutien de la politique de défense ») et sont remboursés sur facture.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR OFDT - Observatoire Français des Drogues et des Toxicomanies
 
@@ -3936,7 +3847,6 @@ La fin des restrictions sanitaires ont permis une bonne mise en œuvre du progra
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Coordination du travail gouvernemental Opérateurs Programme n° 129 99 -->
 
 La subvention principale provient de la MILDECA (2,53 M€ en subvention pour charges de service public). D’autres ministères contribuent au financement du GIP OFDT, comme prévu par l’arrêté du 23 novembre 2021 portant approbation de la convention constitutive modifiée le 28 juin 2021 du groupement d’intérêt public «  Observatoire français des drogues et des toxicomanies ».
 
@@ -3966,7 +3876,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p100-t141 pages=100 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4013,7 +3922,6 @@ La baisse de la trésorerie résulte des dépenses liées à des projets plurian
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Coordination du travail gouvernemental Opérateurs Programme n° 129 101 -->
 
 <!-- tableau id=p101-t130 pages=101 -->
 - **Unité** : (en milliers d'euros)
@@ -4075,7 +3983,6 @@ La baisse de la trésorerie résulte des dépenses liées à des projets plurian
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p102-t127 pages=102 -->
 - **Unité** : (en milliers d'euros)
@@ -4126,7 +4033,6 @@ Les emplois hors plafond correspondent à des financements sur projet (Agence eu
 # PROGRAMME 308 : Protection des droits et libertés
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4175,7 +4081,6 @@ L’optimisation des fonctions support demeure également une préoccupation con
 ##### INDICATEUR 2.1 : Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Protection des droits et libertés Bilan stratégique Programme n° 308 105 -->
 
 ##### OBJECTIF 3 : Optimiser la gestion des fonctions support
 
@@ -4188,7 +4093,6 @@ L’optimisation des fonctions support demeure également une préoccupation con
 ##### INDICATEUR 3.4 : Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4245,7 +4149,6 @@ dénominateur : nombre d’ ETP d’agents traitants.
 (*) Il est précisé que le nombre de saisines (alertes, réclamations, signalements et plaintes confondues) n’est pas équivalent au nombre de dossiers instruits. En effet, si toutes les saisines sont enregistrées et analysées par les services de l’Arcom, l’instruction d’un dossier peut correspondre à une saisine unique ou plusieurs lorsqu’elles sont identiques dans leur objet.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 107 -->
 
 Commission d’accès aux documents administratifs (CADA)
 
@@ -4292,7 +4195,6 @@ Sources des données : les données sont fournies par les services métiers de 
 Modalités de calcul  : le nombre de déclarations contrôlées correspond au nombre de déclarations présentées au collège de la HATVP (y compris les déclarations modificatives déposées pendant le contrôle qui n’étaient pas comptabilisées dans les réalisations antérieures)
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -4353,7 +4255,6 @@ Modalités de calcul :  les résultats, exprimés en jours calendaires, sont obt
 [^1]: [1] Un acte d’instruction est un envoi postal ou électronique adressé à l’auteur de la plainte, au mis en cause ou à un tiers par le service gestionnaire des plaintes (hors accusé de réception)
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 109 -->
 
 - dénominateur : nombre de saisines ayant fait l’objet d’une clôture sur l’année considérée.
 
@@ -4406,7 +4307,6 @@ Les données s’appuient sur l’utilisation d’un système automatisé de ges
 Ces données distinguent le délai moyen de traitement global des demandes et le délai moyen de traitement des avis rendus par voie d’ordonnance en application des articles L. 341-1 et R. 341-5-1 du code des relations entre le public et l’administration.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -4467,7 +4367,6 @@ Modalités de calcul  :
 Somme des vérifications conduites sur l’année considérée.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 111 -->
 
 #### INDICATEUR
 
@@ -4520,7 +4419,6 @@ Sources des données :  les données sont fournies par les directions d’instru
 Modalités de calcul : une requête ciblée sur AGORA permet de recenser tous les jugements rendus au cours de l’année écoulée  pour lesquels l’Institution a présenté des observations en justice (quelle que soit l’année au cours de laquelle ces observations ont été présentées et quel que soit le degré de juridiction). On décompte ensuite, parmi ces jugements, ceux qui confirment les observations de l’Institution, pour en déduire un ratio d’efficacité.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -4567,7 +4465,6 @@ S’agissant des dossiers entrants, le nombre de dossiers reçus comme celui des
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 113 -->
 
 S’agissant des dossiers sortants, le nombre d’avis et conseils rendus par la CADA a encore augmenté en 2022. Sur le plan statistique, le nombre d’avis et de conseils rendus en 2022 a ainsi augmenté de 9 % par rapport à 2021 et de 32 % par rapport au niveau moyen constaté les quatre années précédentes.
 
@@ -4608,7 +4505,6 @@ Comme en 2021, la Haute Autorité a en partie orienté son contrôle sur les él
 Enfin, les déclarations des collaborateurs du Président de la République et des membres de cabinets ministériels ont été examinées à hauteur de 235 déclarations d’intérêts et 183 déclarations de situation patrimoniale.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 1.3 : DÉLAI MOYEN D’INSTRUCTION DES DOSSIERS
 
@@ -4645,7 +4541,6 @@ Par ailleurs, ces mêmes efforts ont permis d’avoir un solde positif de traite
 Pour autant, dans ce contexte d’importantes sollicitations et d’exigence croissante de coopération avec les homologues européens de la CNIL, le délai moyen de traitement des saisines (de leur réception à leur clôture) s’établit, en 2022, à un niveau supérieur à la cible avec 212 jours calendaires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 115 -->
 
 Outre les raisons liées à la complexité des plaintes reçues, en particulier celles s’inscrivant dans un cadre de coopération européenne, ce résultat peut s’expliquer par une nette hausse des plaintes traitées et clôturées sur l’année 2022 (plus de 13 000 clôtures réalisées), l’apurement progressif de dossiers plus anciens impactant le délai moyen de traitement.
 
@@ -4670,7 +4565,6 @@ Malgré cela, la Haute Autorité a atteint la cible qu’elle s’était assign�
 Le volume de saisines devrait baisser en 2023, même si les conséquences de la dissolution des cabinets en 2022 se feront encore sentir. En outre, les services devront se concentrer en 2023 sur des sujets au long cours qui n’ont pas pu être traités en 2022, comme la diffusion de supports pédagogiques, la consolidation d’outils de recensement de la doctrine de l’institution ou, encore, le développement et la mise en place d’un nouveau système d’information. Enfin, l’instruction approfondie des dossiers, dont tous ou presque donnent lieu à des échanges avec l’intéressé ou son administration, rend difficile une diminution des délais de traitement. Pour ces raisons, la cible est maintenue à 40 jours pour 2023, ce qui constitue un délai de traitement raisonnable pour les assujettis et très en deçà du délai de deux mois prévu par la loi.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE)
 
@@ -4708,7 +4602,6 @@ Le centre pénitentiaire de Bordeaux Gradignan et la maison d’arrêt de Bois d
 - 22 établissements hospitaliers, dont le centre de santé mentale Jean-Baptiste Pussin à Lens et l’établissement public de santé mentale de Vendée à la Roche sur Yon, présentant des atteintes graves et généralisées aux droits fondamentaux des patients ainsi qu’une pratique de l’isolement et de la contention hors du cadre légal qui ont fait l’objet de recommandations en urgence. Deux structures hospitalières dédiées aux mineurs ont fait l’objet de vérifications sur place centrées sur les droits à l’éducation des mineurs en vue de la rédaction d’un avis.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 117 -->
 
 Ces contrôles dans les établissements pénitentiaires et de santé mentale correspondent à 127 unités de mission sur les 158 contrôles réalisés. Les autres unités de mission ont porté sur 4 centres de rétention administrative ainsi que le contrôle de la zone d’attente de Toulon, après le débarquement du bateau Océan Vicking, 4 centres éducatifs fermés (dont une vérification sur place pour le même objet que celles conduites en structures hospitalières pour mineurs) et quasiment à parité des commissariats et brigades de gendarmerie, parfois dans le cadre de contrôles élargis aux « parcours judiciaires » incluant les locaux de garde à vue, le tribunal judiciaire, s’il y en a un pendant le contrôle, et l’attente jusqu’à la présentation au juge.
 
@@ -4731,7 +4624,6 @@ A ce titre, elles sont difficilement prévisibles, rendant par conséquent déli
 Afin de faire face à l’augmentation importante du nombre de demandes, la CNIL a engagé diverses actions, perfectionnant notamment les outils et les procédures mises en œuvre. Depuis le 1 er décembre 2022, elle met par ailleurs un téléservice à la disposition des usagers dans la perspective d’améliorer l’accompagnement de ces derniers.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 1.5 : DÉLAI MOYEN DE PUBLICATION DES RAPPORTS DU CGLPL
 
@@ -4764,7 +4656,6 @@ Dans le cadre des procédures de mise en demeure closes durant l’année 2022, 
 Cette effectivité doit être considérée au regard, d’une part, de la qualité de l’analyse juridique conduite par le service des sanctions de la CNIL, et, d’autre part, du niveau accru de sanction encourue depuis l’entrée en application du règlement général sur la protection des données, l’absence de mise en conformité à la mise en demeure pouvant conduire à l’engagement d’une procédure de sanction, notamment financière pouvant aller jusqu’à 4 % du chiffre d’affaires mondial annuel de l’exercice précédent.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 119 -->
 
 #### OBJECTIF 2 – Éclairer la décision politique en offrant une expertise reconnue
 
@@ -4828,7 +4719,6 @@ Sources des données :
 Les données sont fournies par la direction générale de l’ARCOM
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 La contribution du CSA au débat public revêt différentes formes :
 
@@ -4871,7 +4761,6 @@ Il convient également de préciser que les délais d’instruction des demandes
 Enfin, la crise sanitaire n’a jamais autant rendu indispensable le rôle d’accompagnement de la CNIL notamment auprès des pouvoirs publics. Sur l’année 2022, la CNIL a ainsi été amenée à rendre 16 avis en lien avec la crise sanitaire et les traitements liés à la COVID 19, sans compter plusieurs avis rendus sur les traitements liés à la COVID (hors indicateur LOLF, dont 70 % ont été traités en moins d’une semaine).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 121 -->
 
 L’accompagnement de la décision publique repose également sur les nombreuses auditions de la CNIL au Parlement à l’occasion de l’examen de projets de loi. 17 auditions ont ainsi mobilisé les services de la CNIL en 2022 (hors indicateur LOLF) ainsi que 18 questionnaires écrits adressés au Parlement ou à un parlementaire en mission. Au-delà des auditions parlementaires, la CNIL a joué un rôle d’appui en répondant aux sollicitations de membres du Sénat sur les divers projets de loi en particulier en lien avec l’organisation des futurs Jeux-Olympiques.
 
@@ -4906,7 +4795,6 @@ Au plan international, l’activité de la CNCDH est restée riche. Aux Nations 
 La CNCDH a activement entamé la préparation de l’examen périodique universel (EPU) de la France devant le Conseil des droits de l’Homme des Nations unies. A ce titre elle a envoyé un rapport écrit en faisant part de ses remarques quant à la situation des droits de l’homme en France. Elle a organisé une réunion avec les associations françaises afin de leur présenter le processus de l’EPU et les conseillers afin qu’elles puissent participer le plus efficacement possible à l’exercice. Enfin la CNCHD est également intervenue en tant que conseil auprès du gouvernement en faisant part de ses recommandations pour la rédaction du rapport de l’État.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 La CNCDH a par ailleurs été sollicitée par les instances internationales - Rapporteurs spéciaux des Nations unies et Commissaire aux droits de l’homme du Conseil de l’Europe, service de l’exécution des arrêts de la Cour EDH notamment - afin de participer au contrôle des engagements internationaux de la France en matière de respect effectif des droits et libertés fondamentaux.
 
@@ -4951,7 +4839,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 - Numérateur : dépenses prises en charge sur le budget de l’institution (P308) sachant que la direction des services administratifs et financiers du Premier ministre soutient également l’institution (P129) pour ses équipements informatiques suite à la mutualisation d’une partie de ses fonctions support en 2017.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 123 -->
 
 - Dénominateur : nombre de postes de travail bureautique (prise en compte des postes de travail du siège, en région ainsi que ceux attribués de manière permanente aux stagiaires, auxquels s’ajoutent les postes de travail « virtuels » dont peuvent disposer désormais les délégués de l’institution déployés sur l’ensemble du territoire métropolitain et ultra-marin).
 
@@ -5019,7 +4906,6 @@ Modalités de calcul  :
 - dénominateur : surface utile brute (SUB) en mètres carrés.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 Sous-indicateur 2 : « ratio SUN / postes de travail »
 
@@ -5096,7 +4982,6 @@ dénominateur : effectif géré (personnes physiques) : 281 agents* en 2022.
 *Sont inclus, parmi les effectifs gérés : les effectifs compris dans le plafond d’emplois, les stagiaires et apprentis, et les membres du collège de la CNIL.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 125 -->
 
 Cet indicateur est construit conformément aux précisions méthodologiques de la direction du budget précisées dans l’annexe 3 - Guide de la performance 2021 v2 de la circulaire DF-2PERF-21-3112-RPJ3 du 16 avril 2021.
 
@@ -5166,7 +5051,6 @@ dénominateur : ETPT totaux : 262 ETPT en 2022.
 Cet indicateur est construit conformément aux précisions méthodologiques de la direction du budget précisées dans l’annexe 3 - Guide de la performance 2021 v2 de la circulaire DF-2PERF-21-3112-RPJ3 du 16 avril 2021.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5197,7 +5081,6 @@ Prévu par la loi n° 2021-1382 du 25 octobre 2021 relative à la régulation e
 L’année 2022 est donc principalement marquée par les dépenses exceptionnelles nécessaires au regroupement de l’ensemble des agents de l’Arcom (ex-CSA et ex-Hadopi) sur le site de la tour Mirabeau. Il convient de rappeler que la prévision du PAP 2022 ne tenait pas compte de ces dépenses. Par conséquent, et pour des raisons de cohérence avec le prévisionnel (PAP 2022), les données sont agrégées sans prendre en compte les dépenses exceptionnelles du déménagement (travaux, achat de mobilier, nettoyage et collecte de déchets) qui s’élèvent à hauteur d’1,6 M€.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 127 -->
 
 Indépendamment de l’opération exceptionnelle, le réalisé 2022 est en hausse par rapport au réalisé 2021. Cette augmentation, prévue (et même inférieure de 5 % par rapport au prévisionnel 2022), est liée essentiellement à la réévaluation des prix du marché de nettoyage.
 
@@ -5228,7 +5111,6 @@ En 2022, le service des ressources humaines a été renforcé par la création d
 Le ratio d’efficience de la gestion des ressources humaines s’établit ainsi, pour 2022, à 2,14 %, pour une cible prévue initialement de 2,35 %.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 3.4 : PART DES BÉNÉFICIAIRES DE L’OBLIGATION D’EMPLOI PRÉVUE PAR LA LOI N° 87-517 DU 10 JUILLET 1987
 
@@ -5261,7 +5143,6 @@ L’embauche de personnel en situation de handicap demeure un axe prioritaire po
 Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteindre un taux de 3,44 %.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 129 -->
 
 ## Présentation des crédits
 
@@ -5324,7 +5205,6 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5354,7 +5234,6 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 131 -->
 
 <!-- tableau id=p131-t136 pages=131 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -5407,7 +5286,6 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p132-t185 pages=132 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5449,7 +5327,6 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 133 -->
 
 <!-- tableau id=p133-t136 pages=133 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -5479,7 +5356,6 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -5516,7 +5392,6 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5557,7 +5432,6 @@ Les mouvements réglementaires intervenus en 2022 sont les suivants :
 - 3 245 € en AE et CP ont été transférés par le décret n° 2022-934 du 27 juin 2022 vers le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » pour contribuer au financement d’un marché interministériel de support de logiciel libre.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 137 -->
 
 Deux lois de finances rectificatives sont intervenues en 2022 :
 
@@ -5586,7 +5460,6 @@ En fin de gestion, la réserve de précaution sur les crédits HT2 a été dége
 La réserve de précaution portant sur les crédits de titre 2 a été dégelée dans son intégralité.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5634,7 +5507,6 @@ Le plafond d’emplois du programme 308 s’élevait à 671 ETPT en LFI 2022. I
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 139 -->
 
 Le schéma d’emplois initialement arbitré pour le programme 308 (+30 ETP) a été porté à +33 ETP à la suite d’un réarbitrage en gestion pour ajouter +1 ETP au Défenseur des droits (DDD), +1 ETP à la Commission nationale de contrôle des techniques de renseignement (CNCTR) et +1 ETP à la Commission d’accès aux documents administratifs (CADA).
 
@@ -5680,7 +5552,6 @@ L’effectif comporte une majorité d’agents contractuels (78,3 %). Dans les 
 Le taux de consommation est élevé à la CNIL (96,9 %) et au DDD (97,1 %). Le cas particulier de la CSDN s’explique par le fait que 3 agents sur les 4 sont des mises à disposition ne décomptant pas du plafond d’emplois.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p140-t517 pages=140 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5697,7 +5568,6 @@ La dépense de titre 2 pour les apprentis en 2022 est de 52 557 € pour le pr
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance ».
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 141 -->
 
 <!-- tableau id=p141-t150 pages=141 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5759,7 +5629,6 @@ Le montant des allocations de retour à l’emploi versées en 2022 a été de 0
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 L’exécution du tire 2 hors CAS « Pensions » pour l’année 2021 est de 44,5 M€.
 
@@ -5796,7 +5665,6 @@ Les principaux facteurs d’évolution de ce socle ont été les suivants :
 Les coûts moyens par catégorie ventilés ci-dessus ne comprennent que les agents payés sans ordonnancement préalable (PSOP).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 143 -->
 
 <!-- tableau id=p143-t161 pages=143 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5829,7 +5697,6 @@ Le montant exécuté en 2022 des mesures catégorielles s’élève à 0,32 M�
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p144-t164 pages=144 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5863,7 +5730,6 @@ Le montant exécuté en 2022 des mesures catégorielles s’élève à 0,32 M�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 145 -->
 
 En 2022, la consommation totale des CP hors titre 2 du programme 308 s’est élevée à 62,73 M€ dont :
 
@@ -5874,7 +5740,6 @@ En 2022, la consommation totale des CP hors titre 2 du programme 308 s’est él
 Les engagements non couverts par des paiements au 31 décembre 2022 s’élèvent à 3,1 M€, en diminution de 0,47 M€ par rapport au 31 décembre 2021 (notamment du fait du paiement du loyer du CGLPL).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -5917,7 +5782,6 @@ Les dépenses de fonctionnement de la CNIL se sont élevées à 3,93 M€ en AE
 - Développement d’applications métier (0,65 M€ en AE et 0,65 M€ en CP) : telles que le PIA, PRIAM, EDUNAO ou PUBLIK et audits ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 147 -->
 
 - Services bureautiques (0,39 M€ en AE et 0,38 M€ en CP) : achats de postes informatiques, de périphériques, de consommables, de licences et de matériels d’impression ;
 
@@ -5953,7 +5817,6 @@ Les dépenses d’intervention de la CNIL (7 k€ en AE et en CP) correspondent
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 Opéré par la loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l’accès aux œuvres culturelles à l’ère numérique, le rapprochement du Conseil supérieur de l’audiovisuel (CSA) et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) a donné naissance, le 1 er janvier 2022, à l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom).
 
@@ -5988,7 +5851,6 @@ Ce budget traduit la poursuite des missions historiques du CSA et de la HADOPI, 
 La masse salariale inclut notamment celle des deux membres supplémentaires du collège pour l’Arcom (0,38 M€), en miroir de la progression de la subvention votée en LFI 2022. Les dépenses de personnel prennent en compte en année pleine les 6 emplois en équivalent temps plein constitutifs de la nouvelle direction des plateformes créée en 2021. Elles intègrent aussi le glissement-vieillesse-technicité des personnels en place, la masse salariale correspondant à une utilisation maximisée du plafond d’emplois de l’Autorité, soit 355 ETPT, ainsi que l’impact du relèvement de la valeur du point fonction publique de 3,5 % intervenu au 1er juillet 2022 (environ 0,4 M€).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 149 -->
 
 Pour ses dépenses de fonctionnement , la campagne audiovisuelle de sensibilisation à la protection des jeunes publics, réalisée tous les 4 ans, a généré une dépense de 0,2 M€. L’Arcom a poursuivi sa politique de mutualisation et de rationalisation des achats tout en maintenant un haut niveau d’investissement et de maintenance informatiques, que ce soit pour les directions « métiers » ou les fonctions supports. À noter que le profil de dépenses de fonctionnement présente un caractère atypique en 2022 puisque le regroupement de l’ensemble des équipes ex-HADOPI et ex-CSA dans les locaux de la tour Mirabeau (siège historique du CSA) n’est intervenu qu’au second semestre, après la réalisation de travaux et avec le maintien jusqu’à leur mise en œuvre du bail de la rue du Texel (siège de la HADOPI).
 
@@ -6008,7 +5870,6 @@ Le Contrôleur général des lieux de privation de liberté (CGLPL) est une auto
 Le CGLPL a pour mission de s’assurer du respect des droits fondamentaux des personnes privées de liberté. Sa compétence s’étend à tous les établissements pénitentiaires (maisons d’arrêt, centres de détention, centres pénitentiaires, maisons centrales, centres de semi-liberté, établissements pour mineurs etc.), aux centres éducatifs fermés de la protection judiciaire de la jeunesse, aux zones d’attente, aux centres ou locaux de rétention administrative, aux locaux de garde à vue et de rétention douanière, aux geôles et «  dépôts » des tribunaux, aux établissements de santé habilités à recevoir des personnes hospitalisées sans leur consentement pour des soins psychiatriques, ainsi que, depuis la promulgation de la loi du 26 mai 2014, aux exécutions des mesures d’éloignement prononcées à l’encontre d’étrangers jusqu’à leur remise aux autorités de l’État de destination, à l’accès aux dossiers médicaux des personnes privées de liberté dans certaines situations et aux conduites sur place de vérifications de situations portées à sa connaissance. Le Contrôleur général peut visiter ces lieux à tout moment, y compris de manière inopinée. À l’issue de chaque visite, le Contrôleur général établit un rapport de visite, assorti de recommandations, qu’il adresse aux ministres compétents invités à lui faire connaître leurs observations. Il peut décider de rendre publiques ses recommandations au Journal officiel.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p150-t152 pages=150 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6048,7 +5909,6 @@ Les principaux postes de dépenses en crédits de paiement sont le loyer et les 
 L’action 06 porte les moyens de trois autorités indépendantes : la Commission d’accès aux documents administratifs, le Comité consultatif national d’éthique pour les sciences de la vie et de la santé et la Commission nationale consultative des droits de l’Homme.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 151 -->
 
 ##### 1. Commission d’accès aux documents administratifs
 
@@ -6088,7 +5948,6 @@ La Commission nationale consultative des droits de l’Homme (CNCDH), créée en
 Le montant des dépenses de fonctionnement de la CADA (0,2 M€ en AE et CP) est légèrement supérieur au montant ouvert en LFI (0,1 M€ en AE et CP) en raison notamment de l’augmentation du montant des charges communes du bâtiment Ségur-Fontenoy et des dépenses informatiques. Ces dépenses ont été couvertes par la réserve pour aléas de gestion constituée au niveau du programme.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 ##### 2. Comité consultatif national d’éthique (CCNE)
 
@@ -6132,7 +5991,6 @@ Comme indiqué précédemment, la Commission nationale consultative des droits d
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 153 -->
 
 L’article 71-1 de la Constitution, issu de la loi constitutionnelle n° 2008-724 du 23 juillet 2008, a institué un Défenseur des droits en vue d’apporter un fondement constitutionnel à la mission de protection des droits et des libertés.
 
@@ -6169,7 +6027,6 @@ Les dépenses de fonctionnement de l’institution (6,46 M€ en AE et en 6,36�
 - Communication et partenariats : actions de communication et publications diverses, études et participation à des événements et partenariats, campagnes de référencement dans un souci constant de faire connaître l’institution et ses missions à tous les publics, notamment ceux les plus éloignés du droit et de promouvoir les droits de chacun (1,4 M€ en AE et 1,3 M€ en CP) ;
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 - Accueil du public : dépenses de fonctionnement courant non mutualisées avec les services de la Première ministre, notamment la gestion de la plateforme téléphonique de l’institution (numéro 09.69.39.00) et du service courrier ; celles des locaux occupés par les agents de l’institution affectés en région ainsi que celles de la nouvelle plateforme anti-discriminations (numéro 39.28), pour un montant global de 0,9 M€ en AE et 1 M€ en CP ;
 
@@ -6197,7 +6054,6 @@ La HATVP peut être consultée par les responsables publics sur des questions de
 Enfin, en application de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique (article 34), la HATVP assure depuis février 2020 le contrôle, pour certains types d’emplois, des allers-retours des agents publics entre le secteur public et le secteur privé. A ce titre, la HATVP a repris une partie des missions de la Commission de déontologie de la fonction publique.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 155 -->
 
 <!-- tableau id=p155-t152 pages=155 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6245,7 +6101,6 @@ La dépense de 4 500 € en AE et CP correspond à deux prix de recherche attr
 Créée par la loi n° 2015-912 du 24 juillet 2015 relative au renseignement, la Commission nationale de contrôle des techniques de renseignement (CNCTR) a pour mission de veiller à ce que les techniques de renseignement soient mises en œuvre sur le territoire national conformément aux règles fixées par le livre VIII du code de la sécurité intérieure. À cette fin, elle rend notamment à la Première ministre un avis préalable sur toutes les demandes tendant à la mise en œuvre de techniques de renseignement et contrôle a posteriori l’exécution des mesures de surveillance.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p156-t172 pages=156 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6272,7 +6127,6 @@ La CNCTR a, en outre, financé les déplacements de ses membres et de ses agents
 La Commission a, enfin, poursuivi le remboursement aux services de la Première ministre des dépenses relatives aux travaux réalisés au sein de ses locaux lors de son emménagement en 2018. Ces travaux avaient notamment pour but de transformer les locaux pour qu’ils présentent toutes les garanties de sécurité requises pour abriter et protéger les activités de la Commission couvertes par le secret de la défense nationale.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection des droits et libertés Programme n° 308 157 -->
 
 <!-- tableau id=p157-t178 pages=157 -->
 - **Titre** : ACTION 13 – Commission du secret de la Défense nationale
@@ -6310,7 +6164,6 @@ L’essentiel des dépenses de fonctionnement correspond au remboursement aux se
 # PROGRAMME 359 : Présidence française du Conseil de l'Union européenne en 2022
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6355,7 +6208,6 @@ Pour coordonner efficacement l’ensemble de ces manifestations et les dépenses
 - de la définition des principes concernant les systèmes d’information utilisés, y compris pour les vidéo et audioconférences, et de la gestion documentaire des textes en discussion.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Bilan stratégique Programme n° 359 161 -->
 
 En reconduisant l’expérience concluante de la présidence française de 2008, il a été décidé que le SGPFUE serait placé sous l’autorité du Premier ministre, ce qui souligne son caractère interministériel et son importance au sein de l’action du Gouvernement. Ce choix donne plus de visibilité et de transparence dans l’autorisation parlementaire puis dans l’exécution budgétaire et facilite les économies d’échelle. Il est conforme à l’esprit de la LOLF, et avait fait l’objet d’une appréciation positive par la Cour des comptes à l’issue de la présidence de 2008.
 
@@ -6376,7 +6228,6 @@ La présidence tournante offre à l’État-membre la possibilité de laisser so
 ##### INDICATEUR 2.2 : Coût par participant
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6423,7 +6274,6 @@ Comme le SGPFUE s’y était engagé, ces émissions ont été par ailleurs int�
 -d’une convention signée avec l’Office national des forêts (ONF) le 13 avril 2022 pour la compensation de 27  500 téq C02 pour un montant de 1,08 M€. L’exécution financière de celle-ci ·court jusqu’en 2028 avec le versement du solde programmé à la fin 2027 ou en 2028 années de vérification des réductions d’émissions concernant les projets labellisés, soit 5 ans après la dernière plantation dans le cadre des projets labellisés.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Objectifs et indicateurs de performance Programme n° 359 163 -->
 
 - d’un appel d’offres pour la seconde tranche de la compensation portant sur des crédits carbone déjà disponibles, remporté par ÉcoAct : 13 648 téqCO2 ont ainsi été compensées dans le cadre du projet Naija Stoves (Nigeria), fondé sur la méthodologie Gold Standard et du projet Yedeni (Éthiopie), fondé sur la méthodologie VCS pour un montant respectif de 62 k€ et 88 k€.
 
@@ -6474,7 +6324,6 @@ La satisfaction globale donne une note de 4,2 sur 5, chiffre légèrement infér
 Pour les réunions sur site, le choix des lieux (4,5) et l’accueil (4,4) reçoivent les appréciations les plus positives tandis que l’hébergement (3,9) est noté moins favorablement.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 2.2 : COÛT PAR PARTICIPANT
 
@@ -6485,7 +6334,6 @@ Le coût moyen par participant n’a été calculé que pour les réunions minis
 Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la dernière présidence française de 2008.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Présentation des crédits et des dépenses fiscales Programme n° 359 165 -->
 
 ## Présentation des crédits
 
@@ -6528,7 +6376,6 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6563,7 +6410,6 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Présentation des crédits et des dépenses fiscales Programme n° 359 167 -->
 
 <!-- tableau id=p167-t222 pages=167 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6599,7 +6445,6 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6637,7 +6482,6 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Présentation des crédits et des dépenses fiscales Programme n° 359 169 -->
 
 <!-- tableau id=p169-t164 pages=169 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -6668,7 +6512,6 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -6709,7 +6552,6 @@ Par contre, aussi bien, la consommation 2022 en CP (-11,98 M€) que la dépens
 Ces économies s’expliquent par la tenue à Bruxelles et le financement par les institutions communautaires de certains événements initialement programmés en France, la tenue en visioconférence de plusieurs événements en raison du Covid-19 en début d’année puis ensuite de la crise en Ukraine, la non-utilisation de la réserve pour aléas et enfin une maîtrise des coûts d’organisation des principaux événements en présentiel (cf. indicateur 2.2.).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 171 -->
 
 <!-- tableau id=p171-t140 pages=171 -->
 - **Titre** : L’exécution par ministère se répartit comme suit :
@@ -6758,7 +6600,6 @@ Les ressources du programme fixées en LFI 2022 ont été modifiées en cours de
 - le programme a bénéficié du report de 87 M€ d’AE et 34,6 M€ de CP ouverts en 2021, qui n’avaient pas pu être engagés compte tenu de délais dans la passation de certains marchés événementiels et de l’attentisme des ministères organisateurs fin 2021 dans un contexte marqué par une résurgence de l’épidémie de Covid-19 ;
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2022 -->
 
 - ces crédits ont été réduits par deux transferts de 1,3 M€ à destination du programme 105 (« Action de la France en Europe et dans le monde ») pour financer le forum des mondes méditerranéens (événement ne faisant pas partie de la PFUE, mais à forte résonance européenne) et de 1,5 M€ à destination du programme 175 (« Patrimoines ») pour compenser certaines charges supportées par le château de Versailles dans le cadre de l’organisation du sommet des chefs d’État et de gouvernement les 10 et 11 mars 2022 ;
 
@@ -6801,7 +6642,6 @@ Les reliquats seront rattachés en 2023 au programme 129 et seront annulés dès
 35 000 € ont été rattachés en 2021 pour l’événement Forum stratégique sur les infrastructures de recherche (ESFRI) & conférence des 20 ans de l’ESFRI.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 173 -->
 
 <!-- tableau id=p173-t136 pages=173 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -6852,7 +6692,6 @@ L’effectif du secrétariat général de la présidence française du Conseil d
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2022 -->
 
 Le programme 359 a bénéficié de crédits de titre 2 non assortis de plafond d’emplois en 2022. Ces crédits ont permis la rémunération de réservistes des ministères des armées et de l’intérieur, ainsi que la prise en charge d’indemnités versées à des militaires d’active. Ces agents ont été employés comme chauffeurs d’autorités dans le cadre des principaux événements de la PFUE.
 
@@ -6875,7 +6714,6 @@ Le programme 359 a bénéficié de crédits de titre 2 non assortis de plafond 
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 175 -->
 
 <!-- tableau id=p175-t164 pages=175 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6909,7 +6747,6 @@ Le programme 359 a bénéficié de crédits de titre 2 non assortis de plafond 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2022 -->
 
 Les restes à payer du programme 359 ont presque tous été apurés, compte tenu de la clôture de la Présidence française du Conseil de l’Union européenne fin juin 2022. Le reliquat concerne :
 
@@ -6918,7 +6755,6 @@ Les restes à payer du programme 359 ont presque tous été apurés, compte tenu
 - les restes à payer relatifs à une convention avec l’ONF (0,26 M€ en CP) qui ont vocation à être réglés par le SGAE à la fin de ladite convention, en 2027 ou 2028.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 177 -->
 
 ### Justification par action
 
@@ -6956,7 +6792,6 @@ La consommation totale de l’action 01 sur 2021-2022 s’élève à 32,11 M€
 Les dépenses de fonctionnement (22,55 M€ en AE et 30,63 M€ en CP) correspondent aux frais d’organisation des événements mentionnés ci-dessus. En réintégrant les dépenses exposées en 2021, elles s’élèvent à 31,9 M€ (en AE et CP) sur la totalité de la présidence.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2022 -->
 
 Les dépenses d’intervention de 206 700 € correspondent à un versement du ministère de l’agriculture et de l’alimentation à l’agence nationale de sécurité alimentaire.
 
@@ -7002,7 +6837,6 @@ La consommation totale de l’action 02 sur 2021-2022 s’élève à 51,22 M€
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 179 -->
 
 Les dépenses de l’action (32,98 M€ en AE et 44,02 M€ en CP) correspondent aux frais d’organisation des événements mentionnés ci-dessus. En réintégrant les dépenses exposées en 2021, elles s’élèvent à 51,22  M€ en AE et 51,1 M€ en CP sur la totalité de la présidence.
 
@@ -7034,7 +6868,6 @@ Cette action porte des dépenses interministérielles correspondant à des « b
 Bien qu’il soit difficile d’en évaluer l’impact, la présidence française du Conseil de l’Union européenne a eu recours aux marchés mutualisés de la DAE (marché événementiel interministériel, notamment) et a centralisé certains achats pour l’ensemble des ministères.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2022 -->
 
 Certaines dépenses ont été internalisées à des fins d’économies (réalisation et hébergement du site internet de la présidence par le secrétariat général du Conseil, recours aux réservistes des ministères des Armées et de l’intérieur pour le transport des délégations). Enfin, le mécénat obtenu des constructeurs français en matière de mise à disposition de véhicules propres a permis de réduire les dépenses de transport.
 
@@ -7058,7 +6891,6 @@ Les dépenses de personnel recouvrent le remboursement aux ministères des Armé
 Les dépenses hors titre 2 s’élèvent à 6,85 M€ en AE et 13,77 M€ en CP en 2022 de crédits hors titre 2. En réintégrant les dépenses réalisées en 2021, les dépenses totales sur cette action s’élèvent à 15,72 M€ en AE et 15,07 M€ en CP
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 181 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

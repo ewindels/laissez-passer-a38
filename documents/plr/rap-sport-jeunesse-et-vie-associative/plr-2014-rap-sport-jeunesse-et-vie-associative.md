@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sport, jeunesse et vie associative
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -139,7 +136,6 @@ Les politiques de jeunesse ont été inscrites par le Président de la Républiq
 ### Cela suppose une mise en mouvement de l’ensemble des acteurs des politiques publiques, dans tous les secteurs, pour améliorer la situation des jeunes et les placer en situation de partenaires et d’acteurs des politiques qui les
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sport, jeunesse et vie associative Mission 9 -->
 
 concernent. Cette orientation s’est traduite en 2013, puis en 2014 par la préparation et la mise en œuvre des décisions du comité interministériel de la jeunesse (CIJ).
 
@@ -166,7 +162,6 @@ Dans le champ du sport, trois chantiers ont été poursuivis en 2014 :
 - le premier chantier concerne la politique régalienne de l’État avec des mesures de simplification administrative et de dématérialisation d’obligations réglementaires. Il convient de noter, plus particulièrement pour 2014, la suppression de l’obligation de déclaration des établissements d’activités physiques et sportives adoptée dans l’article 49-II de la loi n°2014-1545 du 20 décembre 2014 ainsi que le déploiement de la procédure d’automatisation de la consultation du fichier judiciaire automatisé des auteurs d’infractions sexuelles ou violentes lors de la déclaration des éducateurs sportifs et de la délivrance de leur carte professionnelle qui a été réalisé en mai 2014 ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport, jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 - le deuxième chantier concerne la gestion du CNDS avec la fin du soutien indifférencié aux équipements sportifs et le ciblage sur des équipements et des territoires identifiés et de la simplification de la gestion de la part territoriale. Ces mesures ont fait l’objet d’une large concertation tout au long de l’année 2014 et au premier trimestre 2015 et auront une mise en œuvre progressive en 2015 ;
 
@@ -195,7 +190,6 @@ Enfin, le programme « Projets innovants en faveur de la jeunesse » consiste à
 - développement d’initiatives en matière d’engagement. Une convention prévoyant les modalités précises de ces actions a été signée le 10 décembre 2014 entre le Premier ministre, le ministre de la ville, de la jeunesse et des sports et le directeur général de l’agence nationale pour la rénovation urbaine (ANRU).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sport, jeunesse et vie associative Mission 11 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -236,7 +230,6 @@ Enfin, le programme « Projets innovants en faveur de la jeunesse » consiste à
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport, jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -265,7 +258,6 @@ Enfin, le programme « Projets innovants en faveur de la jeunesse » consiste à
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Sport, jeunesse et vie associative Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -297,7 +289,6 @@ Enfin, le programme « Projets innovants en faveur de la jeunesse » consiste à
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport, jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -337,7 +328,6 @@ Enfin, le programme « Projets innovants en faveur de la jeunesse » consiste à
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 219 -->
 
 # Sport
 
@@ -357,7 +347,6 @@ Enfin, le programme « Projets innovants en faveur de la jeunesse » consiste à
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -390,7 +379,6 @@ Les 12 médailles obtenues lors des Jeux Paralympiques (5 en or, 3 en argent et 
 Le modèle d’organisation du sport de haut niveau français est donc resté très largement compétitif en 2014 mais doit néanmoins être constamment optimisé. Plusieurs actions ont été engagées à cet effet.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 219 Sport 17 -->
 
 En premier lieu, le ministère chargé des sports a achevé de valider, après avis de la commission du sport de haut niveau, pour la période 2014 – 2017, les 57 parcours de l’excellence sportive (PES) des fédérations ayant au moins une discipline dont le caractère de haut niveau a été reconnu.
 
@@ -423,7 +411,6 @@ S’agissant de la promotion des activités physiques et sportives comme facteur
 Au total, les subventions allouées par le CNDS au titre du sport santé sont passées de 4,5 M€ en 2012 à 7,1 M€ en 2014.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### Cinquième orientation : le développement de l’emploi dans le secteur du sport
 
@@ -460,7 +447,6 @@ Enfin, la France s’est engagée, dans le cadre d’une initiative interminist�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -495,7 +481,6 @@ Source des données : Mission des Études, de l’Observation et des Statistique
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -524,7 +509,6 @@ Concernant l’indicateur 1.1, à la date du 3 mars 2015, 55 fédérations sur 1
 Le taux de licences des jeunes de 14 à 20 ans au regard de la population totale de la même classe d’âge est estimé en 2014 à 49,4 % (2,75 millions de licences distribuées à des jeunes de 14 à 20 ans / 5,57 millions de jeunes de 14 à 20 ans).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 21 -->
 
 Le taux de licences féminines est estimé en 2014 à 19,8 % (6,75 millions de licences féminines et ATP / 34,0 millions de femmes). En comparaison, le taux de licences national est estimé à 27,4 % (18,1 millions de licences et ATP hors COM / 66,0 millions de personnes).
 
@@ -553,7 +537,6 @@ Cette baisse concerne majoritairement les clubs sportifs pour lesquels le nombre
 En conclusion, les subventions de la part territoriale sont davantage sélectives que par le passé. Cette tendance a été amplifiée en 2014 en raison du nouveau relèvement du seuil et, d’autre part, une concentration des priorités du CNDS, au premier desquelles l’aide à l’emploi (dont les subventions sont d’un montant plus élevé que les autres subventions). Il convient de rappeler que le soutien au fonctionnement quotidien des associations sportives est soutenu par les collectivités territoriales. Le CNDS intervient de manière ciblée en accordant des subventions (de plus en plus) significatives sur des projets qui répondent aux objectifs fixés par le ministre chargé des sports à l’établissement (développement du sport comme facteur de santé, réduction des inégalités d’accès la pratiques sportive et soutien à la professionnalisation du mouvement sportif).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Concernant l’indicateur 1.3, il convient de préciser que le montant global de la part territoriale en 2014 a été inférieur de -0,7% à celui de 2013. Malgré cette baisse, il est constaté en 2014 une hausse des moyens alloués au niveau territorial en faveur des personnes en situation de handicap (+3,8%) et en faveur des jeunes filles et femmes (+6,5%).
 
@@ -588,7 +571,6 @@ Mode de calcul : La rigueur financière des fédérations sportives unisport et 
 - Les données financières des fédérations agréées bénéficiant d’un soutien financier du ministère des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. Le nombre de fédérations sportives présentant une situation financière fragile ne peut baisser dans de fortes proportions sur la période. L’amélioration de l’indicateur passe avant tout par la baisse du nombre de fédérations présentant une situation dégradée. La situation financière des fédérations s’améliorant habituellement selon un processus continu, elles passent d’une situation dégradée à une situation fragile avant de se trouver dans une situation financière satisfaisante.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 23 -->
 
 ### INDICATEUR 2.2 Indépendance financière des fédérations sportives
 
@@ -624,7 +606,6 @@ S’agissant des fédérations dépendant à plus de 50% de leurs ressources des
 Enfin il convient de souligner que la baisse régulière depuis 2008 du nombre de fédérations sportives enregistrant un résultat net déficitaire marque le pas autour de 30 (29 en 2014). Cette faible tendance à l’amélioration sur les 4 dernières années est à relativiser au regard de la chute brutale du cumul des fonds propres négatifs constatée en 2014.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 3 Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
@@ -659,7 +640,6 @@ Le mode de calcul est basé sur la méthode universelle du tableau des médaille
 Le rang de la France est obtenu à partir de la moyenne des classements obtenus dans les sports du panel. Par exemple, les Etats-Unis obtiennent un classement moyen de 7 suite à la moyenne des classements par nation de chacun des 62 sports. Le renseignement de ce sous-indicateur est effectué tous les ans.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 25 -->
 
 ### INDICATEUR 3.2 Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
@@ -701,7 +681,6 @@ Sous-indicateur 3.1.1 « Rang sportif apprécié à partir des résultats des fi
 Le total de médailles (34) aux JO de Londres est au niveau de celui des JO d’Athènes (33), en 2004, mais en dessous de celui de Pékin (41), meilleur résultat des délégations françaises depuis Anvers. Il est également sous la moyenne des 4 derniers JO qui se situe à 37 et sous la moyenne des JO de 1996 à 2004 qui se situe à 36.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le nombre de médailles d’or (11) est supérieur à celui de Pékin (7), égal à celui d’Athènes mais inférieur à celui de Sydney (13), en 2000, et à celui d’Atlanta (15), en 1996. La France est classée à la 7 e place (10e place à Pékin) au classement des nations par le comité international olympique qui utilise comme critère le nombre de médailles d’or. La France est, au nombre des médailles d’or, ex-æquo avec l’Allemagne qui est classée 5e car son nombre de médailles d’argent est de 19 contre 11 pour la France. Cependant, on remarque que la France fait partie du groupe de pays qui ont un nombre de médailles d’or à deux chiffres sur les 85 pays qui obtiennent au moins une médaille. La France reste donc dans le top 10 des pays médaillés aux Jeux olympiques depuis Séoul.
 
@@ -724,7 +703,6 @@ Les résultats obtenus lors des jeux paralympiques 2014 ont été légèrement m
 L’indicateur rang de la France est établi à partir de la moyenne des classements obtenus lors des championnats du monde dans les soixante-deux disciplines reconnues de haut-niveau. Ce périmètre s’attache à la représentativité internationale de la France  au regard des moyens pour lesquels le Ministère conventionne et attribue des moyens aux fédérations sportives. Plus large que le rayonnement médiatique, périmètre utilisé par l’indicateur RAP 2012 qui plaçait la France en 5 e position, l’indicateur RAP 2013 positionnait la France à la 3 e place. En 2014 la France se place à la 5 e place. Il convient de rappeler que l’excellent résultat 2013 est pour partie lié au fait qu’il s’agissait d’une année post olympique. En 2013, de nombreux pays ont fait le choix pour des raisons soit sportives de renouvellement de collectif, soit financières de ne pas participer aux épreuves mondiales, entraînant une baisse de la densité de la concurrence internationale profitable à la France.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 27 -->
 
 <!-- tableau id=p027-t141 pages=27 -->
 - **Titre** : Classement des nations
@@ -752,7 +730,6 @@ Le taux d‘insertion professionnelle des sportifs de haut niveau (indicateur 3.
 En effet, la part du nombre de sportifs en situation de formation est en constante augmentation depuis l’année 2010. En 2014 15,3 % des sportifs sont engagés dans un dispositif de formation deux ans après leur sortie de la liste. Cette évolution peut s’expliquer, d’une part, par la qualité du dispositif « double projet » qui permet aux sportifs de haut-niveau de concilier études longues et sport de haut-niveau et, d’autre part, par l’élévation du niveau de concurrence internationale qui augmente les contraintes sportives et incitent les athlètes à étaler davantage dans le temps leur projet de formation qualifiante et/ou d’insertion professionnelle.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 4 Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
@@ -788,7 +765,6 @@ Commentaires techniques
 Indicateur supprimé au PAP 2015 Source des données : Agence française de lutte contre le dopage (AFLD) Mode de calcul : L’AFLD exerce ses responsabilités dans six domaines complémentaires : organisation des contrôles antidopage, analyses de prélèvements, suivi de procédures disciplinaires incombant, selon le cas, aux fédérations ou directement à l’AFLD (ainsi que, en corollaire, la délivrance d’autorisations d’usage à des fins thérapeutiques), recherche et prévention, présence internationale et, enfin, conseil auprès des fédérations et du Gouvernement dans la lutte contre le dopage. Le présent indicateur analyse le coût moyen global des deux premiers domaines de compétence de l’AFLD : l’organisation des contrôles antidopage d’une part, les analyses des prélèvements d’autre part. Les données chiffrées utilisées ici comptabilisent des prélèvements et non des « contrôles » au sens strict (une même opération de contrôle, générée par un ordre de mission adressé à une personne agréée, pouvant donner lieu à plusieurs prélèvements auprès d’un ou plusieurs athlètes). Par ailleurs, compte tenu de leur très faible impact en termes de volumes, par rapport au nombre global des prélèvements, ne sont pas insérés dans le  « nombre total des contrôles » (le nombre total de prélèvements) ceux relatifs au dépistage de l’alcool et aux phanères. Il n’est pas non plus tenu compte des prélèvements ou analyses pour le compte de tiers, ceux-ci n’étant pas placés sous la maîtrise d’ouvrage de l’AFLD et donnant lieu par ailleurs à facturation auprès du donneur d’ordres. En outre, la notion d’analyse doit être comprise comme ne comptabilisant pas certains examens pratiqués sur un même prélèvement (recherche EPO et détection stéroïdes), afin de ne pas multiplier artificiellement le nombre d’analyses. Enfin, comme ce fut le cas l’an passé, l’indicateur 4. 2 ne prend pas non plus en compte les contrôles et analyses sur les animaux. Pour information, 281 contrôles à des fins d’antidopage et 6 analyses de réengagement ont été réalisés en 2014 sur des animaux, pour un montant de 113 414,84 €.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 29 -->
 
 Coût moyen global des contrôles et analyses antidopage (5.2.1) : Rappel : ce n’est pas la somme pondérée des deux sous indicateurs. Ce coût moyen est obtenu en prenant en compte l’ensemble des dépenses regroupées sous les codes d’activité « contrôles en compétition », « analyses en compétition » (EC), « contrôles hors compétition » et « analyses hors compétition » (HC).
 
@@ -834,7 +810,6 @@ Coût moyen global des contrôles et des analyses antidopage hors compétition (
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -861,7 +836,6 @@ Concernant l’indicateur 4.2 « Coût moyen global des contrôles et des analys
 S’agissant des analyses, les économies opérées jouent au contraire sur le coût moyen constaté et expliquent sa baisse, dès lors que le nombre d’analyses est resté élevé, en particulier du fait de la montée en puissance des analyses spécialisées conformément aux préconisations de l’Agence mondiale antidopage.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 31 -->
 
 S’agissant de l’indicateur 4.3, plus de 43 % des contrôles antidopage ont été diligentés hors compétition en 2014. Cette hausse s’inscrit dans le droit fil des préconisations de l’Agence mondiale antidopage.
 
@@ -898,7 +872,6 @@ Indicateur supprimé au PAP 2015
 Source des données : Bureau de la coordination des certifications et du service public de formation – Direction des sports Mode de calcul : L’indicateur est calculé en divisant le volume d’activité de formation correspondant aux secteurs prioritaires par le volume total d’activité de formation. Le volume total d’activité de formation réalisé par les établissements du ministère des sports (CREPS, écoles nationales et INSEP) est exprimé en « heures stagiaires » et déterminé via une enquête qui porte sur les activités de formation professionnelle continue, de formation professionnelle initiale et d'apprentissage, soit : les formations préparant à un diplôme délivré par le ministère des sports (contrôle continu, à distance, certificative, préparation à l'examen…) ; les formations diplômantes autres que jeunesse et sports (permis mer, secourisme, BNSSA…) et les formations qualifiantes non diplômantes (recyclage, diplômes fédéraux…). Le volume total d’activité de formation est estimé à 3 538 975 heures stagiaires (hs) pour la réalisation 2013 et à 3 823 721 hs pour la réalisation 2014. En 2014, le volume d’activité correspondant aux secteurs prioritaires est comptabilisé par rapport aux formations cibles suivantes : - Les activités sportives s’exerçant dans un environnement spécifique impliquant le respect de mesures de sécurité particulières. Il s’agit de la plongée en scaphandre, en tous lieux et en apnée, en milieu naturel et en fosse de plongée ; le canoë-kayak et des disciplines associées en rivière de classe supérieure à trois (certificats de qualification complémentaire raft en eaux vives, nage en eaux vives et canoë-kayak) ; la voile au-delà de 200 milles nautiques d’un abri ; la spéléologie ; le canyonisme ; le parachutisme ; le ski nordique de fond ; le ski alpin, l’alpinisme et ses activités assimilées (accompagnateur de moyenne montagne, aspirant guide et guide de haute montagne) ; le surf de mer ; le vol libre (parapente et deltaplane) ; la glisse aérotractée (« Kite surf ») et le parachutisme ascensionnel nautique. - Les formations relatives à des secteurs en tension : soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du ministère pour des raisons réglementaires, techniques et économiques. Le critère d’appréciation retenu est que le nombre de stagiaires inscrits chaque année dans les établissements du ministère dépasse significativement le nombre de diplômes délivrés par an ; soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20. - Les autres activités prioritaires : nouveaux diplômes de niveau III et II (DE/DES JEPS) ; formations biqualifiantes ; formations préparatoires à des diplômes délivrés par d’autres ministères ayant trait aux activités physiques et sportives (permis mer, secourisme, BNSSA…) ; formations préparatoires à la délivrance des diplômes fédéraux ; formations non diplômantes telles que la préparation aux sélections et aux examens du champ jeunesse et sport et le recyclage (remises à niveau des professionnels le plus souvent en lien avec la sécurité) ; préparations aux concours de la fonction publique ; stages inscrits aux plans national et régionaux de formation des personnels (PNF/PRF) ainsi que ceux à destination des cadres techniques ; formation initiale statutaire ; journées d'accueil ; regroupement de dirigeants, de cadres de direction, de cadres sportifs ou d’animateurs ; l’accompagnement des candidats à la validation des acquis de l’expérience. Les données de l’année n de l’enquête relative à la formation professionnelle menée par l’administration centrale sont communiquées par les établissements au mois de mai de l’année n+1 et disponibles après traitement en juin n+1. Les données présentées en réalisation d’une année n correspondent aux volumes de formation de l’année n-1.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -925,7 +898,6 @@ S’agissant de la proportion de diplômés du champ animation, un peu moins de 
 L’indicateur 5.2 relatif à la part des formations assurées dans le réseau des établissements correspondant aux activités en environnement spécifique et aux secteurs en tension est estimé en 2014 à 81,3 %. Ce résultat demeure conforme aux attendus de l’instruction n°09-112 du 8 septembre 2009 relative à la mission dite « cœur de métier » des établissements (CREPS, écoles et instituts) en matière de formation.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 <!-- tableau id=p033-t140 pages=33 -->
 - **Titre** : La décomposition de l’indicateur 5.2 est la suivante :
@@ -943,7 +915,6 @@ L’indicateur 5.2 relatif à la part des formations assurées dans le réseau d
 Dans un contexte marqué par de nombreux changements réglementaires et législatifs en cours (notamment la loi 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale que doivent prendre en compte les établissements publics de formation, le regroupement des régions et la décentralisation des CREPS), l’instruction n°09-112 dite « cœur de métier » en matière de formation est en cours d’abrogation. Pour 2015, elle sera remplacée par une nouvelle circulaire répartissant les missions de formation en Part nationale de formation (PNFO) et en Part régionale de formation (PRFO) en cohérence avec la répartition des compétences issues de la décentralisation. Compte tenu de ces orientations, l’indicateur 5.2 n’a pas été maintenu dans le PAP 2015.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -990,7 +961,6 @@ Dans un contexte marqué par de nombreux changements réglementaires et législa
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 35 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1029,7 +999,6 @@ Dans un contexte marqué par de nombreux changements réglementaires et législa
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1066,7 +1035,6 @@ Dans un contexte marqué par de nombreux changements réglementaires et législa
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1116,7 +1084,6 @@ Dans un contexte marqué par de nombreux changements réglementaires et législa
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p038-t164 pages=38 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1127,7 +1094,6 @@ Dans un contexte marqué par de nombreux changements réglementaires et législa
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 39 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1151,7 +1117,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1198,7 +1163,6 @@ Le PLF pour 2014 s'établissait à 224,73 M€ en AE et 231,13 M€ en CP. Plusi
 Aux crédits inscrits en LFI (230,32 M€ d'AE et 236,72 M€ de CP) se sont ajoutés 11,38 M€ d'AE et 7,51 M€ de CP résultant d'un solde des principaux mouvements positifs et négatifs retracés ci-après.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 41 -->
 
 ### Mouvements positifs :
 
@@ -1240,7 +1204,6 @@ Les crédits non consommés correspondent :
 - en CP (2,62 M€), à la fois à des rattachements tardifs de fonds de concours (1,68 M€) et à des restes à payer (0,94 M€) constitués essentiellement de charges à payer.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1269,7 +1232,6 @@ La rénovation de 14 bâtiments situés dans la partie Nord du site de l’INSEP
 En 2007, l’État a également versé au titulaire du contrat une contribution financière de 20 M€ de CP après avoir engagé, en décembre 2006, 88 M€ d’AE (investissement et financement dont 10,8 M€ pour couvrir le dédit éventuel). En 2008, 2009 et 2010, le loyer a été fonction de l’état d'avancement de la mise en œuvre du PPP et de ses avenants et a nécessité un complément de financement de 4,9 M€ au total (prise en compte des surcoûts dus aux intempéries, installation d’un espace de balnéothérapie, création de chambres hypoxiques permettant de simuler les séjours en altitude). Depuis 2011 (phase d’exploitation), le loyer versé (investissement, financement, fonctionnement et services) est globalement conforme aux prévisions : il a été ainsi de 12,4 M€ en CP en 2013 (11,1 M€ en AE). En outre, le loyer a été complété par le coût de l’indemnisation due au titre de l’avenant n° 9 relatif aux recettes de valorisation (1,5 M€ au total en AE, 0,5 M€ en C en 2013), pour aboutir à un montant global versé en de 12,9 M€ (12,6 M€ en AE).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 43 -->
 
 En 2014, le loyer versé a été de 13,18 M€ (11,33 M€ en AE) et a donc respecté les prévisions initiales :
 
@@ -1310,7 +1272,6 @@ Dans le tableau ci-dessous, qui présente la dépense complète par nature, la c
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -1369,10 +1330,8 @@ Saumur. Cette subvention a été intégralement versée à l’établissement d�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 45 -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1408,7 +1367,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1420,7 +1378,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2014 (67,4 M€
 - pour le solde (environ 0,4 M€), des opérations pluriannuelles de fonctionnement ou d’intervention (contrats, conventions, marchés).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1475,7 +1432,6 @@ Les crédits ouverts ont permis de financer principalement les actions et le fon
 Cette dépense correspond à des subventions versées aux Ecoles et à l’INSEP pour la mise en œuvre d’actions entrant dans le champ de protocoles et d’accords intergouvernementaux.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1524,7 +1480,6 @@ Au niveau central (0,12 M€ en AE = CP), la convention avec l’AFNOR (Associat
 Ce montant négatif de consommation en autorisations d’engagement (AE) correspond à une reprise d’AE sur engagement juridique antérieur concernant le Musée national du sport.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p050-t162 pages=50 -->
 - **Titre** : ACTION N° 02 Développement du sport de haut niveau
@@ -1558,7 +1513,6 @@ Par ailleurs, 0,54 M€ en AE = CPont été versés en 2014 à la Ville de Paris
 Enfin, diverses dépenses de fonctionnement courant ont été effectuées en 2014 pour la mise en œuvre des interventions en faveur du sport de haut niveau : marchés d’assistance juridique et financière (notamment pour le suivi de la concession du Stade de France), frais d’organisation de réunions, frais de déplacement d’experts conviés à participer à des réunions organisées par la direction des sports, documentation, études diverses,… Ces dépenses se sont élevées au total à 0,30 M€ en AE et 0,65 M€ en CP. Leur montant, plus élevé que ce qui était prévu dans le PAP 2014 (0,10 M€ en AE et 0,20 M€ en CP) s’explique notamment par l’imputation en titre 3 de dépenses liées aux investissements dans les établissements et prévues initialement en titre 5 : frais administratifs de marché (publicité), études préalables, petit équipement (matériel).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 51 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1594,7 +1548,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 La rénovation de la partie Nord du site, qui comprend les locaux d’hébergement et de formation, a été confiée à la société Sport Partenariat dans le cadre d’un contrat de partenariat public-privé (PPP) signé fin 2006 et pour lequel 93,5 M€ d’AE auront été engagés au total fin 2013 (dont 10,8 M€ pour permettre, conformément aux règles de budgétisation applicables en matière de PPP, de couvrir un éventuel dédit de l’État dans l’hypothèse la plus défavorable). Selon les termes de ce contrat, le ministère doit verser à la société Sport Partenariat un loyer destiné à compenser l’investissement, son financement et la maintenance/exploitation du bâtiment (s’agissant de la prestation de maintenance/exploitation, le loyer est assimilé d’un point de vue comptable à une dépense de fonctionnement, de même que la somme due au titre des charges financières – voir supra). La réception définitive des bâtiments de la partie Nord a eu lieu le 17 mai 2010.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Pour 2014, la part des loyers d’investissement (dits L1)correspondant à l’amortissement financier de l’investissement s’est élevée à 1,42 M€ en CP(montant auquel s’ajoutent 2,88 M€ de charges financières comptabilisées en fonctionnement, soit un loyer global de 4,30 M€ en CP).
 
@@ -1629,7 +1582,6 @@ Enfin, ce poste budgétaire a bénéficié en 2014 du rattachement de fonds de c
 - 3,27 M€ de CP au titre de la même opération, dont 0,76 M€ de report de crédits de fonds de concours rattachés trop tardivement en 2013 pour être consommés alors et 1,68 M€ de crédits à reporter sur 2015, car rattachés seulement en janvier 2015 au titre de la gestion 2014.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 53 -->
 
 <!-- tableau id=p053-t148 pages=53 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1674,7 +1626,6 @@ Par ailleurs, une dotation de 2,50 M€ en AE = CP a permis d’accompagner le d
 Et, s’agissant du Stade de France, le financement par l’État (conformément au contrat de concession) de l’exploitation du dispositif de dépollution des terrains assuré par le concessionnaire a coûté 0,17 M€ en AE = CP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Au final, le léger différentiel entre AE et CP sur le montant total de cette sous-action s’explique par une reprise négative de 0,10 M€ en AE, à caractère purement technique.
 
@@ -1712,7 +1663,6 @@ Ont été imputés sur cette ligne en 2014 des investissements immobiliers pour 
 - par l’INSEP (1,10 M€ en AE et 0,90 M€ en CP, soit 0,60 M€ d’AE/CP pour les matériels d’entraînement des installations sportives, 0,30 M€ d’AE/CP pour la rénovation des logements de fonction et la réfection de galeries techniques et 0,20 M€ en AE pour le complexe Letessier ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
 - par les CREPS (1,90 M€ en AE= CP, concernant notamment les travaux de remise aux normes des CREPS de PACA (0,49 M€), de Bordeaux (0,32 M€), de Vichy (0,29 M€), d’Île-de-France (0,30 M€), de Rhône-Alpes (0,30 M€),…) ;
 
@@ -1766,7 +1716,6 @@ Les actions de recherche menées avec l’INSEP via l’Institut de recherche m�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Agence française de lutte contre le dopage (AFLD) : 7,25 M€ en AE = CP
 
@@ -1815,7 +1764,6 @@ L’administration centrale (0,04 M€) et les services déconcentrés (0,36 M�
 Au niveau déconcentré, ces dépenses ont permis d’animer les dispositifs régionaux d’observation de l’emploi et de la formation (DROEF), via le recueil des données régionales sur l’emploi et sur les pratiques socio-éducatives dans le champ de l’animation sportive.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
 ### Accompagnement de l’emploi, formation et professionnalisation de l’encadrement : 0,33 M€ en AE, 0,21 M€ en CP
 
@@ -1865,7 +1813,6 @@ Ces subventions attribuées au niveau déconcentré (dans le cadre des BOP régi
 Ces crédits déconcentrés (BOP régionaux) ont été utilisés essentiellement pour des actions d’observation de l’évolution des métiers du sport.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Transfert aux autres collectivités : 6,39 M€ en AE = CP
 
@@ -1878,7 +1825,6 @@ Au titre de l’observation des métiers du sport, 0,21 M€ ont été consommé
 Le solde, soit 0,8M€, a été consommé par les services déconcentrés et se ventile en CP de la façon suivante : 0,09 M€ au titre de la certification et 0,71 M€ en diverses actions de formation de l’encadrement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 59 -->
 
 ## OPÉRATEURS
 
@@ -1917,7 +1863,6 @@ S’agissant des dotations en fonds propres, les crédits consommés s’élève
 S’agissant des transferts, ils correspondent à des aides à la formation versées aux établissements mais destinées aux ménages. 0,31 M€, ont été versées aux CREPS, à l’ENSM et à l’INSEP dans le cadre des BOP régionaux. Par ailleurs, 0,32 M€ ont été versés à l’agence de services et de paiement pour des stagiaires relevant de la formation professionnelle continue de l’INSEP et des écoles nationales.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p060-t161 pages=60 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
@@ -1959,7 +1904,6 @@ La consommation des ETP sous plafond correspond à 97 % du plafond fixé en LFI 
 Les établissements se sont inscrits de façon volontariste dans le programme gouvernemental des emplois d’avenir en procédant à des recrutements dans ce cadre. Ainsi, les emplois aidés dans les établissements représentent, au 31/12/2014, 125 ETP. Pour mémoire, les emplois aidés représentaient 94 ETP en 2013 et 40 ETP en 2012.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 61 -->
 
 <!-- tableau id=p061-t138 pages=61 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1975,7 +1919,6 @@ Les établissements se sont inscrits de façon volontariste dans le programme go
 1 598 ETP rémunérés par les opérateurs étaient inscrits en LFI 2014. Au final, il est décompté 1 551 ETP sous plafond au 31 décembre 2014, soit 47 en-deçà de la prévision qui correspondent à des vacances de postes. La réduction des ETP constatée fin 2014 est de 17 par rapport au réalisé 2013.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 OPÉRATEURS PLR 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2009,7 +1952,6 @@ Les 17 CREPS ont bénéficié en 2014 d’un financement du programme «sport» 
 - 1,9 M€ de dotations en fonds propres pour conduire des opérations d’investissement, notamment liées à la sécurité des usagers et la mise aux normes et des bâtiments. Dans le tableau de financement, une partie (0,6 M€) de ces 1,9 M€ ont été comptabilités dans les subventions et donc dans la capacité d’autofinancement.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 63 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -2052,7 +1994,6 @@ Les dépenses de personnel (58,9 M€) représentent 59,4 % du total des dépens
 La subvention pour charges de service public relative à la rémunération des agents transférés (45 M€) couvre 76,4 % du total des dépenses de personnel constatées, contre 74,8 % en 2013 et 76,3 % en 2012. La prise en charge de l’impact « Sauvadet » contribue à augmenter mécaniquement le taux de couverture des dépenses de personnel par la subvention. Ainsi, ce taux, après une année dégradée en 2013, revient au niveau constaté l’année du transfert (2012). Les dépenses de personnel, compte tenu de leur volume et de leur taux de soutien, font l’objet d’un suivi mensuel par la direction des sports.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 OPÉRATEURS PLR 2014 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2097,7 +2038,6 @@ Les trois missions prioritaires des CREPS, à savoir le sport de haut niveau (24
 Quant aux dépenses relatives aux fonctions supports, elles s’élèvent à 21,2 M€, soit 22 % des dépenses totales.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 65 -->
 
 <!-- tableau id=p065-t138 pages=65 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2127,7 +2067,6 @@ Enfin, l’agence comptable du CNDS a poursuivi, tout au long de l’exercice 20
 Le CNDS ne perçoit habituellement pas de subvention de la part de l’État. Il perçoit des taxes qui lui sont affectées. Cependant, en 2014, 0,140 M€ de subventions d’État, issus d’un reliquat de crédits versés chaque année à l’établissement depuis 2010, sont enregistrées en recettes dans le compte de résultat de l’établissement, dans le cadre de la fin de la mise en œuvre du « plan de relance » initié par le précédent gouvernement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 OPÉRATEURS PLR 2014 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -2178,7 +2117,6 @@ Les subventions aux associations attribuées au niveau local (part territoriale)
 L’exercice 2014 aboutit à une perte de 23,76 M€ alors que le budget rectificatif prévoyait un déficit de 36 M€. L’écart provient essentiellement d’une consommation inférieure aux prévisions sur l’enveloppe relative aux dépenses d’intervention et notamment celles des subventions d’équipement (décaissements moins importants que ceux prévus statistiquement).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 67 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2238,7 +2176,6 @@ Le plafond d’emploi n’a pas été consommé en totalité en 2014 principalem
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p068-t128 pages=68 -->
 - **Titre** : Consommation 2014 (synthèse)
@@ -2261,7 +2198,6 @@ Pour mémoire, l’Institut français du cheval et de l’équitation (IFCE), é
 La direction des sports attache une attention particulière à organiser des temps de travail réguliers avec chacune des Écoles nationales portant sur le pilotage et la gestion de l’établissement ainsi que sur la conduite des politiques publiques dans leur champ de compétence. De nouveaux contrats d’objectifs et de performance seront signés en 2015 entre l’État et ces deux écoles.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 69 -->
 
 <!-- tableau id=p069-t144 pages=69 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2319,7 +2255,6 @@ Dans les tableaux de compte de résultat et tableau de financement ci-dessous, 2
 Le compte financier consolidé des deux écoles présente un résultat excédentaire de 0,453 M€. Le programme d’investissement prévu pour 2014 n’a été que très partiellement exécuté (0,55 M€ sur 1,882 M€) ce qui va entraîner un report sur l’exercice suivant. L’exécution budgétaire des dépenses en fonctionnement des deux écoles s’élève à 96 %.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 OPÉRATEURS PLR 2014 -->
 
 La part des dépenses de personnel (10,93 M€) représente 59,2 % des dépenses de fonctionnement (18,45 M€). Elles sont couvertes à hauteur de 94,1 % par la subvention « masse salariale » du ministère chargé des sports qui s’élève à 10,29 M€ au total, dont 6,58 M€ pour l’ENSM et 3,71 M€ pour l’ENVSN.
 
@@ -2363,7 +2298,6 @@ Le tableau ci-dessus est établi, après déduction des dotations aux amortissem
 Périmètre : ENSM + ENVSN Le nombre d’emplois rémunérés par les écoles représente, au 31 décembre 2014, 199,7 ETPT, dont 194 ETPT sous plafond, en-deçà du plafond de 198 ETPT prévu en loi de finances (-2 %). Par ailleurs, l’ENSM et l’ENVSN ont recruté des emplois d’avenir (hors plafond) qui représentent 6 ETP et 5,7 ETPT au 31/12/2014. Suite une erreur matérielle, le nombre des emplois sous plafond pour 2013 était indiqué à 197 ETP dans le PAP 2015, contre une bonne valeur de 195 ETP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 71 -->
 
 ### INSEP - Institut national du sport, de l'expertise et de la performance
 
@@ -2409,7 +2343,6 @@ L’INSEP a bénéficié en 2014 d’une subvention pour charges de service publ
 Les dotations en fonds propres allouées à l’INSEP à hauteur de 0,904 M€ couvrent une partie des besoins en premier équipement sportif des installations sportives livrées en 2014 (0,604 M€ - centre aquatique et pas de tir à l’arc) et des travaux sur le patrimoine immobilier de l’établissement (0,5 M€ en AE et 0,3 M€ en CP). Les 0,3 M€ en CP alloués pour le patrimoine immobilier ont été comptabilisés par l’établissement en recettes de la section fonctionnement (compte de résultat) et non en subventions d’investissement dans le tableau de financement abrégé.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 OPÉRATEURS PLR 2014 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -2470,7 +2403,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 73 -->
 
 Les dotations aux amortissements représentent 10 226 k€ au compte financier 2014, dont 7 134 k€ liés au patrimoine immobilier.
 
@@ -2510,7 +2442,6 @@ Suite une erreur matérielle, le nombre des emplois sous plafond pour 2013 étai
 L’opération de transfert du Musée national du sport (MNS) de Paris dans de nouveaux locaux au sein du stade Allianz Arena de Nice s’est poursuivie. Le MNS a ouvert ses portes au public le 27 juin 2014 en accueillant 2 725 visiteurs sur le week-end. Sa visite s’effectue selon une muséographie définie dans son programme culturel et scientifique qui met en scène un parcours s’articulant autour de quatre défis : le défi sur soi, le défi d’Homme à Homme, le défi d’un collectif à un autre et le défi au-delà des limites. Son inauguration officielle a eu lieu le 15 octobre 2014. En 2014, sur une période de 6 mois, le musée a accueilli 20 788 visiteurs.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 OPÉRATEURS PLR 2014 -->
 
 Pour augmenter la fréquentation du musée et atteindre un objectif de 60 000 visiteurs annuels d’ici 2018, le MNS a engagé un plan d’actions qui comprend trois axes principaux :
 
@@ -2560,7 +2491,6 @@ Les subventions pour charges de service publics versées au MNS se sont élevée
 (1) voté
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 219 Sport 75 -->
 
 <!-- tableau id=p075-t130 pages=75 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2617,7 +2547,6 @@ Cependant, le nombre d’agents au MNS ne correspond pas aux besoins réels de c
 Le développement de son activité nécessite un renforcement rapide de ses effectifs. Selon une estimation minimaliste, trois agents supplémentaires semblent nécessaires afin de compléter l’équipe en place constituée de seulement 19 personnes pour gérer un musée de 5 500 m², et dont un des objectifs est de rayonner largement au-delà de ses murs comme il sied à un musée labellisé Musée de France.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2665,7 +2594,6 @@ MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 P309 Entretien des bâtiments de l’Etat
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 219 Sport 77 -->
 
 <!-- tableau id=p077-t186 pages=77 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -2713,7 +2641,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p078-t155 pages=78 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -2757,7 +2684,6 @@ Remarque : une spécificité propre aux ministères sociaux doit être souligné
 Comme pour le PLF 2014 et la LFI 2014, les dépenses de fonctionnement et de personnels ont été réparties au prorata des ETPT du plafond d’emplois ministériel mobilisés par le programme 219 (cf. « Répartition du plafond d’emplois par actions », dans la partie JPE du RAP du programme 124). La quotité consacrée par les services au programme 219 est déterminée, en particulier, grâce à une enquête activités réalisée chaque année dans les services territoriaux.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 219 Sport 79 -->
 
 Enfin, des déversements internes sont opérés de manière croisée entre les actions 02 « Développement du sport de haut niveau » et 04 « Promotion des métiers du sport » du programme 219 :
 
@@ -2780,7 +2706,6 @@ La dépense complète reconstituée pour 2014 (580,4 M€) est inférieure de 37
 - une diminution des dépenses déversées (-21,4 M€). Les diminutions proviennent des programmes 333 (-1,1 M€) et 124 (-20,5 M€). S’agissant du programme 124, cette évolution s’explique, pour l’essentiel, par un moindre déversement des dépenses de titre 2 de l’action 19 du programme 124 (« Personnels mettant en œuvre les politiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative ») lié à l’application d’une différence de méthode entre le PAP et le RAP pour valoriser les dépenses de personnels du programme 124 à partir des ETPT ayant été rémunérés (cf. JPE des actions 19 et 22- Personnels transversaux et de soutien dans le RAP 2014 du programme 124). La méthode adoptée en RAP (application d’un coût moyen global par agent et non d’un coût moyen par catégorie d’agents) conduit à minorer le poids relatif du programme 219 alors même qu’aucune évolution du volume ou de la structure des personnels concourant à la mise en œuvre des politiques du sport n’est intervenue.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -2810,7 +2735,6 @@ Les informations relatives aux engagements hors bilan (EHB) figurant à l’anne
 Les autres EHB concernent les conventions pluriannuelles d’objectifs contractées entre le ministère de la ville, de la jeunesse et des sports et les fédérations sportives.
 
 <!-- p. 81 -->
-<!-- entete-page: PROGRAMME 163 -->
 
 # Jeunesse et vie associative
 
@@ -2830,7 +2754,6 @@ Les autres EHB concernent les conventions pluriannuelles d’objectifs contract�
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2857,7 +2780,6 @@ Pour conduire ces actions, le ministère s’appuie essentiellement sur des pers
 ### Dans le cadre de la modernisation de l’action publique, le ministère avait engagé une réforme structurelle de l’organisation et des missions de son administration centrale et de ces opérateurs dont l’entrée en vigueur était prévue
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Jeunesse et vie associative Programme n° 163 83 -->
 
 initialement en 2014. Finalement cette réforme sera préparée, tout au long de l’année 2015, pour une mise en place définitive le 1erjanvier 2016.
 
@@ -2888,7 +2810,6 @@ Les subventions versées aux associations de jeunesse et d’éducation populair
 Le travail des services a quant à lui été facilité par la mise en place et la consolidation d’un système d’information partagé relatif à la vie associative (via deux outils : gestion des subventions par OSIRIS et pilotage par SIVA-décisionnel), intégrant l’ensemble des données disponibles au sein du ministère et offrant une vision partagée des politiques mises en œuvre sur le territoire. L’ouverture progressive aux services déconcentrés s’est poursuivie en 2014.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Dans le champ de l’éducation populaire, les actions conduites visent à préserver le maillage du territoire par les partenaires actifs et pertinents que sont les associations de ce secteur. Les subventions d’aide à la structuration du tissu associatif versées par l’intermédiaire du FONJEP constituent à ce titre un outil majeur au service de l’emploi pérenne dans ce secteur, avec un fort effet de levier.
 
@@ -2915,7 +2836,6 @@ Il est précisé que les dépenses de personnels, y compris celles afférentes a
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 85 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2956,7 +2876,6 @@ Source des données : OFAJ, OFQJ, AFPEJA
 Mode de calcul : Nombre de jeunes bénéficiaires ayant moins d’opportunité (JAMO) / nombre total de jeunes bénéficiaires soutenus par l’Office franco-allemand pour la Jeunesse (OFAJ), l’Office franco-québécois pour la Jeunesse (OFQJ) et l’Agence française du Programme européen « Jeunesse en action » (AFPEJA). La qualification est opérée par les Offices.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 1.3 Place des jeunes dans la gouvernance des associations nationales agréées jeunesse et éducation populaire soutenues financièrement par le programme
 
@@ -2989,7 +2908,6 @@ Par ailleurs, l’impact sur cet indicateur de la mise en œuvre du nouveau prog
 Comme mentionné précédemment, s’agissant d’un nouvel indicateur, il a été soumis à une forte variation entre la cible et le résultat (de plus de 6 points). Cet écart s’explique par l’amélioration du système de recueil de l’information par les structures. Le statut JAMO d’un jeune ou d’un groupe de jeunes est précisé de manière déclarative par l’organisateur du projet. Au-delà de ce constat, les pourcentages obtenus en 2013 et 2014, en hausse, sont le signe de la prise en compte par les « opérateurs » de l’objectif demandé dans le cadre du Plan Priorité Jeunesse de diversification des publics.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 87 -->
 
 Concernant l’indicateur 1. 3 (Place des jeunes dans la gouvernance des associations nationales agréées jeunesse et éducation populaire soutenues financièrement par le programme), la réalisation 2014 est légèrement inférieure à l’objectif. Plusieurs associations de jeunesse ont plus d’un quart de moins de 30 ans dans leurs instances dirigeantes (pour certaines, tous les membres ont moins de 30 ans). Cependant cette proportion ne se vérifie que pour un nombre limité d’associations.
 
@@ -3032,7 +2950,6 @@ Source des données : DJEPVA
 Mode de calcul : Nombre d’associations non employeurs ou faiblement employeurs ayant bénéficié d’une subvention au titre du fonds pour le développement de la vie associative / Nombre total d’associations ayant bénéficié d’une subvention au titre du fonds pour le développement de la vie associative.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3079,7 +2996,6 @@ Mode de calcul : Pour les accueils avec hébergement, seuls sont pris en compte 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 89 -->
 
 Le sens de l’évolution de cet indicateur de contexte ne permet pas de conclure à une amélioration ou à une dégradation des conditions de sécurité des mineurs accueillis sur le territoire considéré. Une augmentation de ce pourcentage peut être liée soit à une plus grande exigence ou vigilance des fonctionnaires lors des contrôles, soit à un meilleur ciblage des contrôles (hiérarchisation des priorités dans l’organisation des visites), soit à une dégradation de la qualité de certaines pratiques sur le terrain. On entend par :
 
@@ -3100,7 +3016,6 @@ Après une période d’adaptation à la réorganisation de l’administration t
 La réforme des rythmes scolaire, qui a été généralisé à la rentrée 2014 a eu des incidences sur les temps de loisirs éducatifs, notamment par la mise en place des PEDT. On compte 3 000 PEDT signés à la fin de l’année 2014 impliquant environ 9 000 communes. Les accueils de loisirs périscolaires ont par conséquent connu une augmentation sensible tant par le nombre de nouveaux accueils (2 000 nouveaux accueils de loisirs périscolaires en 2014) que par l’augmentation de la fréquentation des accueils existants (le nombre d’enfants accueillis sur cette même année est passé de 975 000 à environ 1,3 millions).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3143,7 +3058,6 @@ La réforme des rythmes scolaire, qui a été généralisé à la rentrée 2014 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 91 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3178,7 +3092,6 @@ La réforme des rythmes scolaire, qui a été généralisé à la rentrée 2014 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p092-t237 pages=92 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3201,7 +3114,6 @@ La réforme des rythmes scolaire, qui a été généralisé à la rentrée 2014 
 (*) y.c. FDC et ADP
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 93 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3240,7 +3152,6 @@ La réforme des rythmes scolaire, qui a été généralisé à la rentrée 2014 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3270,20 +3181,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 95 -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 95 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p096-t147 pages=96 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -3296,7 +3203,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 97 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3335,7 +3241,6 @@ Un amendement du Gouvernement a tenu compte de la réforme du régime de protect
 Cette réduction d’autorisation de dépenses a été en partie compensée par des amendements de la Commission des finances de l’Assemblée nationale, qui ont relevé les crédits de 2 506 205 € sur l’action 1 « Développement de la vie associative », de 1 155 260 € sur l’action 2 « Actions en faveur de la jeunesse et de l’éducation populaire », et de 104 500 € sur l’action 4 « Actions particulières en direction de la jeunesse », et par des amendements de l’Assemblée nationale (179 300 € sur l’action 1 « Développement de la vie associative », 105 925 € sur l’action 2 « Actions en faveur de la jeunesse et de l’éducation populaire » et 7 000 € sur l’action 4 « Actions particulières en direction de la jeunesse ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p098-t150 pages=98 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3365,7 +3270,6 @@ Cette réduction d’autorisation de dépenses a été en partie compensée par 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 99 -->
 
 <!-- tableau id=p099-t161 pages=99 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3401,14 +3305,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les engagements non couverts par des paiements correspondent essentiellement d’une part à des crédits de réserve parlementaire ouverts en LFR de décembre 2014 (200.000 euros) et d’autre part au financement de l'avenant n°1 à la convention avec l’association Léo Lagrange (1 610 000 euros). Ces engagements seront couverts en 2015.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 101 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3450,7 +3352,6 @@ Il s’agit des crédits de fonctionnement des délégués départementaux à la
 Les crédits prévus sont de 0,40 M€ en AE et CP. Cela correspond à 4 conventions pluriannuelles à 87 500 € en moyenne et 5 conventions annuelles à 10 000 € en moyenne. Ces subventions sont allouées soit à des fédérations nationales actives en matière de développement du bénévolat et d’engagement citoyen, soit pour des initiatives fédératrices ou innovantes en matière de développement de la vie associative.  0,8 M€ en AE et CP ont été dépensés sur ce dispositif grâce à des redéploiements.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Centres de ressources et d’information des bénévoles (CRIB) :
 
@@ -3485,7 +3386,6 @@ Le soutien aux dirigeants bénévoles dans leurs tâches et démarches administr
 Le ministère chargé de la jeunesse accompagne le programme européen « Erasmus+ jeunesse ». À ce titre, il doit, en qualité d’autorité nationale du programme, faire certifier annuellement les comptes de l’agence française du
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 103 -->
 
 Programme européen « Jeunesse en action » devenue Agence « Erasmus+ France Jeunesse & Sport ». Le coût de cette opération est de 0,08 M€ en AE et CP. Il assume par ailleurs pour 0,06 M€en AE et CP le remboursement des frais d’animation régionale assurée par les services déconcentrés dans le cadre du programme « Erasmus + Jeunesse et Sport ».
 
@@ -3525,7 +3425,6 @@ Le ministère accorde en outre, sur critères sociaux, des bourses individuelles
 L’aide financière que le ministère apporte aux 28 centres d’information jeunesse (CRIJ) est fonction du nombre de jeunes de 15 à 28 ans de la région et du nombre de départements couverts. Elle est destinée à permettre l’accueil des jeunes et la coordination de l’animation du réseau régional par le financement de documentations, de formations des personnels et d’actions concertées du réseau. En lien avec le Centre de documentation et d’information pour la jeunesse et l’Union nationale pour l’information jeunesse, qui fédère les CRIJ, la DJEPVA accompagne l’évolution du réseau en cohérence avec la territorialisation des politiques de jeunesse portées par l’État et les collectivités locales.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 NB : Les bureaux information jeunesse et les points information jeunesse bénéficient de l’animation du réseau et du soutien technique des CRIJ mais ne sont pas financés par les services du ministère chargé de la jeunesse.
 
@@ -3556,7 +3455,6 @@ Le ministère assure la promotion des actions en faveur de l’éducation popula
 Le ministère a apporté également, pour un montant de 9,4 M€ en AE et 7,8 M€ en CP, une aide au secteur associatif à travers des subventions aux associations et fédérations bénéficiant d’un agrément national de jeunesse et d’éducation populaire. Les associations nationales agréées, qui ont à l’égard de leurs réseaux des fonctions d’information, d’ingénierie de formation, de coordination et d’impulsion, accompagnent les associations de leur réseau et sont à ce titre des acteurs fondamentaux et structurants du domaine. Les associations de jeunesse et d’éducation populaire ont vocation à intervenir en direction de la jeunesse et /ou à développer des actions intergénérationnelles dans des domaines qui concernent notamment les loisirs de proximité (ex : scoutisme, chantiers de jeunes, maisons des jeunes et de la culture), le développement de la citoyenneté, la prévention des pratiques addictives et les actions en direction de publics vulnérables, l’engagement au service de l’intérêt général (solidarité nationale ou internationale) et la formation des animateurs. Les subventions allouées donnent lieu à convention dès 23 000 euros ; les conventions sont annuelles ou pluriannuelles (ces dernières représentant presque 70 % de l’enveloppe allouée dans un souci de rationalisation de la gestion de ces subventions et pour donner de la visibilité aux acteurs sur le terrain).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 105 -->
 
 <!-- tableau id=p105-t175 pages=105 -->
 - **Titre** : ACTION N° 04 Actions particulières en direction de la jeunesse
@@ -3600,7 +3498,6 @@ Le montant de la subvention pour charge de service public s’est élevé en 201
 0,12 M€ en AE et CP ont été attribués au titre des réserves parlementaires au profit d’associations locales. Un transfert de 1M€ en provenance du fond d’expérimentation de la jeunesse (FEJ) a été décidé dans le cadre du Comité interministériel de la jeunesse (CIJ) vers le programme 123 « conditions de vie outre-mer » pour le dispositif du FEBECS. Ce fonds d'échanges à but éducatif, culturel ou sportif a été créé par l’article 40 de la Loi n°2000-1207 d’Orientation pour l’Outre-Mer (LOOM) du 13 décembre 2000 afin de promouvoir les échanges éducatifs, culturels et sportifs.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2014 -->
 
 ## OPÉRATEURS
 
@@ -3636,7 +3533,6 @@ S'agissant des subventions pour charges de service public, l'exécution 2014 des
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Jeunesse et vie associative Programme n° 163 107 -->
 
 <!-- tableau id=p107-t138 pages=107 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3650,7 +3546,6 @@ S'agissant des subventions pour charges de service public, l'exécution 2014 des
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3673,7 +3568,6 @@ Par ailleurs, l’Agence poursuit ses efforts pour faciliter l’accès des jeun
 L’Agence a également travaillé à la reconnaissance du statut de volontaire dans la société en poursuivant les partenariats avec les écoles, universités et entreprises. Dans ce cadre, l’Agence du service civique et ses référents locaux accompagnent une dizaine d’universités dans la mise en place de modalités de valorisation. Une reconnaissance est également prévue par certaines entreprises dans le cadre de leurs procédures de recrutement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Jeunesse et vie associative Programme n° 163 109 -->
 
 ### FINANCEMENT DE L’ÉTAT
 
@@ -3730,7 +3624,6 @@ S’agissant des produits, l’Agence a bénéficié en 2014 d’une subvention 
 - de la régularisation des services d’hébergement, d’exploitation et de maintenance de l’outil de dématérialisation Elisa, réalisées par l’ASP pour 0,138 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2014 -->
 
 L’Agence a, par ailleurs, comptabilisé 2,614 M€ au titre de la valorisation de la contribution des membres du GIP et 0,62 M€ de ressources propres et autres concernant majoritairement des produits de gestion courante (annulations de charges à payer sur exercices antérieurs).
 
@@ -3781,7 +3674,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Jeunesse et vie associative Programme n° 163 111 -->
 
 Les dépenses de fonctionnement sont de 3 434 k€, et correspondent au total de 3 448 k€ dont sont déduits les 13,6 k€ de dotation aux amortissements. La ventilation des dépenses par destination se répartit de la manière suivante :
 
@@ -3811,7 +3703,6 @@ Les dépenses relatives à l’indemnisation des volontaires et des structures d
 En 2014, le nombre d’emplois rémunérés par l’Agence représente 16 ETP : 15 ETP sous plafonds  et 1 ETP hors plafonds correspondant à un emploi d’avenir. S’y ajoutent 2 mises à dispositions contre remboursement (0,281 M€) et 2 agents mis à disposition à titre gratuit, dans le cadre de la contribution de l’Agence pour la cohésion sociale et l’égalité des chances (Acsé).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2014 -->
 
 ### INJEP - Institut national de la jeunesse et de l'éducation populaire
 
@@ -3841,7 +3732,6 @@ Enfin, l’INJEP poursuit sa politique de réduction des coûts de fonctionnemen
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Jeunesse et vie associative Programme n° 163 113 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -3892,7 +3782,6 @@ Les recettes 2014 atteignent 14,656 M€, en diminution de 20 % par rapport à l
 S’agissant des charges, les dépenses de personnel ont été consommées à hauteur de 92 % soit 3,3 M€ pour une prévision initiale de 3,6 M€. L’écart de 293 000 € est principalement dû à la vacance de 3 postes sur plusieurs mois (103 000 €) et de crédits de pensions civiles (116 000 €) non utilisés du fait d’un nombre de lauréats au concours de titularisation Sauvadet 2014, moins important que prévu. Par ailleurs, l’établissement a connu un turnover favorable lié à des recrutements moins onéreux que prévus réalisant une économie de 62 000 €. Enfin, une économie supplémentaire a été réalisée (14 000 €) au titre de l’allocation de retour à l’emploi.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2014 -->
 
 Les dépenses de fonctionnement s’élèvent à 435 492 €, en diminution de 19 % par rapport au budget rectificatif (539 381 €), soit un taux de consommation du budget de fonctionnement de 80 %. Cette diminution témoigne d’une bonne maîtrise de des dépenses de fonctionnement et de reports de prestations diverses (report de marchés, mises à disposition de salles gratuites, baisse des frais de déplacement et de réception). Enfin, une dotation supplémentaire aux provisions pour charges d’exploitation (43 000 €) n’a pas été décaissée.
 
@@ -3939,7 +3828,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Jeunesse et vie associative Programme n° 163 115 -->
 
 Fonctionnement : 436 K€ - 93 K€ (dotation aux amortissements) = 343  k€ La ventilation des dépenses par destination s’appuie sur les priorités d’actions définies dans le contrat de performance de l’INJEP ; elles se répartissent de la manière suivante :
 
@@ -3964,7 +3852,6 @@ Fonctionnement : 436 K€ - 93 K€ (dotation aux amortissements) = 343  k€ La
 La prévision de 39 ETP sous plafond et 21 ETP hors plafond a été respectée et la consommation réelle s’établit à 60 ETP (58,3 ETPT) en 2014.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4020,7 +3907,6 @@ GOUVERNEMENT
 P333 Moyens mutualisés des administrations déconcentrées
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Jeunesse et vie associative Programme n° 163 117 -->
 
 <!-- tableau id=p117-t186 pages=117 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4066,7 +3952,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p118-t155 pages=118 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -4109,7 +3994,6 @@ Remarque : une spécificité propre aux ministères sociaux doit être souligné
 Comme pour le PLF 2014 et la LFI 2014, les dépenses de fonctionnement et de personnels ont été réparties au prorata des ETPT du plafond d’emplois ministériel mobilisés par le programme 163 (cf. « Répartition du plafond d’emplois par actions », dans la partie JPE du RAP du programme 124). La quotité consacrée par les services au programme 163 est déterminée, en particulier, grâce à une enquête activités réalisée chaque année dans les services territoriaux.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Jeunesse et vie associative Programme n° 163 119 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -4147,7 +4031,6 @@ Cette différence s’explique essentiellement par la contre-passation de la cha
 L’importante variation entre les coûts directs 2013 et les coûts directs 2014 (283M€ en 2013 contre 180M€ en 2014 soit -36%) s’explique par plusieurs facteurs.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2014 -->
 
 Tout d’abord, cette différence est due au changement de périmètre avec la prise en compte en 2014 des comptes 785* pour un montant de 25M€. En effet, pour l’exercice 2013, 25 M€ de reprises sur provisions n’avaient pas été prises en compte.
 
@@ -4158,7 +4041,6 @@ De plus, la contre-passation des charges à payer de l’exercice précédent a 
 Enfin, le compte 40111 “fournisseurs achats” a lui aussi connu une forte baisse. En effet, ce compte affichait 10M€ en 2013 alors qu’il n’est plus que de 3M€ en 2014.
 
 <!-- p. 121 -->
-<!-- entete-page: PROGRAMME 411 -->
 
 # Projets innovants en faveur de la jeunesse
 
@@ -4176,7 +4058,6 @@ Enfin, le compte 40111 “fournisseurs achats” a lui aussi connu une forte bai
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projets innovants en faveur de la jeunesse Programme n° 411 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4209,7 +4090,6 @@ Les actions innovantes déployées dans ce cadre traiteront des axes suivants :
 - développement d’initiatives en matière d’engagement, c’est-à-dire d’actions socialement innovantes portées bénévolement par des individus, des associations ou des fondations, au service des défis nouveaux de notre société auxquels les modes d’intervention classiques de la puissance publique ne répondent que partiellement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Projets innovants en faveur de la jeunesse Programme n° 411 123 -->
 
 Une convention prévoyant les modalités précises de ces actions a été signée le 10 décembre 2014 entre le premier ministre, le ministre de la ville, de la jeunesse et des sports et le directeur général de l’agence nationale pour la rénovation urbaine (ANRU). Dans ce cadre, 84 M€ ont été versés à l’ANRU, à la fin de l’exercice.
 
@@ -4224,7 +4104,6 @@ Une convention prévoyant les modalités précises de ces actions a été signé
 ### INDICATEUR 1.3 Part des financements non étatiques dans les projets soutenus par le PIA
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projets innovants en faveur de la jeunesse Programme n° 411 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4272,7 +4151,6 @@ Source des données : Structures soutenues. Mode de calcul : Consolidation par l
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Projets innovants en faveur de la jeunesse Programme n° 411 125 -->
 
 Commentaires techniques
 
@@ -4289,7 +4167,6 @@ N2 = Total des financements réunis par les projets soutenus par le PIA
 Ces indicateurs ne sont pas renseignés à ce stade, l’utilisation effective de ces crédits ne s’étant pas encore concrétisée en 2014.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projets innovants en faveur de la jeunesse Programme n° 411 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4324,7 +4201,6 @@ Ces indicateurs ne sont pas renseignés à ce stade, l’utilisation effective d
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Projets innovants en faveur de la jeunesse Programme n° 411 127 -->
 
 <!-- tableau id=p127-t237 pages=127 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4343,7 +4219,6 @@ Ces indicateurs ne sont pas renseignés à ce stade, l’utilisation effective d
 (*) y.c. FDC et ADP
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projets innovants en faveur de la jeunesse Programme n° 411 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4364,7 +4239,6 @@ Ces indicateurs ne sont pas renseignés à ce stade, l’utilisation effective d
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Projets innovants en faveur de la jeunesse Programme n° 411 129 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4395,7 +4269,6 @@ Ces indicateurs ne sont pas renseignés à ce stade, l’utilisation effective d
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projets innovants en faveur de la jeunesse Programme n° 411 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p130-t161 pages=130 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4430,7 +4303,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Projets innovants en faveur de la jeunesse Programme n° 411 131 -->
 
 ### JUSTIFICATION PAR ACTION
 

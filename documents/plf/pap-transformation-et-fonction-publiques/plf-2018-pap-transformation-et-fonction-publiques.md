@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action et transformation publiques
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action et transformation publiques Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -135,7 +132,6 @@ Ce fonds, non pérenne, financera sur la base d’appels à projets, les coûts 
 L’attribution des fonds nécessitera une contractualisation avec les bénéficiaires. Des contrats de transformation seront ainsi signés entre le ministre de l’action et des comptes publics et les bénéficiaires. Un montant minimal d’investissement sera établi afin que l’action du fonds se concentre sur des projets ayant une taille critique suffisante pour avoir un impact en termes de transformation de l’action publique. Ces contrats de transformation seront conclus sur la base d’une doctrine d’emploi précise, détaillée dans le projet annuel de performance du programme.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Action et transformation publiques Mission 9 -->
 
 Le fonds interviendra en priorité pour les projets de transformation de l’État et de ses opérateurs. Des bénéficiaires hors de la sphère État/opérateurs, pourront postuler, à condition de le faire dans le cadre d’actions pilotées ou co-pilotées par l’État.
 
@@ -176,7 +172,6 @@ L’ensemble des crédits de la mission « Action et transformation publiques »
 Enfin, en cohérence avec le principe général de ré-allocation des crédits du Grand plan d’investissement, la programmation pluriannuelle présentée pourra être modifiée annuellement notamment dans le cas de ré-allocations vers ou depuis d’autres actions GPI.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action et transformation publiques Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -194,7 +189,6 @@ Enfin, en cohérence avec le principe général de ré-allocation des crédits d
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Action et transformation publiques Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -216,7 +210,6 @@ Enfin, en cohérence avec le principe général de ré-allocation des crédits d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 348 -->
 
 # Rénovation des cités administratives et autres sites domaniaux multi- occupants
 
@@ -234,7 +227,6 @@ Enfin, en cohérence avec le principe général de ré-allocation des crédits d
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -259,7 +251,6 @@ Afin d’accélérer la transition énergétique du parc immobilier de l’État
 Ce programme a vocation à financer des opérations de restructuration immobilière, des bâtiments nouveaux, que ce soit via des acquisitions ou des constructions, et des travaux lourds relevant du propriétaire, prioritairement quand ils contribuent à la rénovation thermique (cf. Plan Climat) et à combattre l’obsolescence de ces ensembles immobiliers. Il s'agit pour l'essentiel de dépenses d'investissement, les dépenses de fonctionnement relevant de ce programme étant les dépenses connexes à celles précitées, principalement les études et audits.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 Rénovation des cités administratives et autres sites domaniaux multi-PROJET ANNUEL DE PERFORMANCES Programme n° 348 occupants 15 -->
 
 <!-- tableau id=p015-t152 pages=15 -->
 - **Titre** : Au regard de la mise en œuvre du GPI, les prévisions de ce programme sur les trois prochaines années sont définies selon l'échéancier suivant (en M€) :
@@ -281,7 +272,6 @@ Toutefois, en cohérence avec le principe général de ré-allocation des crédi
 ### INDICATEUR 1.2 Investir en vue de réduire les dépenses immobilières relatives aux cités administratives et aux sites multi-occupants
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -324,7 +314,6 @@ S’agissant d’un nouveau programme dans le cadre d’une mission créée dans
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 17 -->
 
 Précisions méthodologiques
 
@@ -337,7 +326,6 @@ S’agissant d’une mission et d'un programme nouvellement créés, l'année 20
 Les études financées sur le programme 348 en 2018 permettront également de déterminer des indicateurs pour le PAP 2019 et les années suivantes, pertinents au regard de la réalisation des objectifs de ce programme.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -366,7 +354,6 @@ Les études financées sur le programme 348 en 2018 permettront également de d�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -379,7 +366,6 @@ Les études financées sur le programme 348 en 2018 permettront également de d�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -401,7 +387,6 @@ ll s'agit d'un nouveau programme dont la création est proposée dans le cadre d
 Compte tenu de la nature des dépenses éligibles à ce programme, la totalité des actions du programme 348 contribuent au grand programme d'investissement (GPI), y compris les études qui sont le préalable aux opérations d'investissement et qui permettent de retenir les options immobilières les plus à même de contribuer à l'atteinte des objectifs du GPI.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -465,7 +450,6 @@ Totaux 20 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -504,7 +488,6 @@ Les dépenses prévues pour 2018 correspondent essentiellement à la réalisatio
 L'ensemble des crédits de cette action participe au grand plan d'investissement.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 349 -->
 
 # Fonds pour la transformation de l'action publique
 
@@ -522,7 +505,6 @@ L'ensemble des crédits de cette action participe au grand plan d'investissement
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Fonds pour la transformation de l'action publique Programme n° 349 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -549,7 +531,6 @@ Le secrétariat du fonds sera assuré par la direction du budget.
 ### INDICATEUR 2.2 Retour sur investissement des projets financés
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonds pour la transformation de l'action publique Programme n° 349 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -596,7 +577,6 @@ Source des données : études qualitatives et quantitatives, Mode de calcul :ét
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -621,7 +601,6 @@ Source des données : études qualitatives et quantitatives, Mode de calcul :ét
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour la transformation de l'action publique Programme n° 349 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -643,7 +622,6 @@ Source des données : études qualitatives et quantitatives, Mode de calcul :ét
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -657,7 +635,6 @@ Source des données : études qualitatives et quantitatives, Mode de calcul :ét
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -717,7 +694,6 @@ Totaux 0 100 000 000 100 000 000
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -765,6 +741,5 @@ Le fonds fonctionnera sur la base d'appel à projets.Les projets sélectionnés 
 L’ensemble des crédits du programme « Fonds pour la transformation publique » est labellisé au titre du Grand plan d’investissement. Le suivi des crédits année après année et en gestion sera facilité par l’existence d’une action unique dédiée au Grand plan d’investissement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 31 -->
 
 Les dépenses du fonds de transformation de l’action publique s’inscrivent totalement dans la logique du Grand plan d’investissement en permettant de moderniser l’action publique, de réduire structurellement la dépense publique, d’améliorer le potentiel de croissance du pays, et d’accélérer la transition énergétique.

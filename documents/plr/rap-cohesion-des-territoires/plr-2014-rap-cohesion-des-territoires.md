@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Égalité des territoires, logement et ville
 
@@ -122,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Égalité des territoires, logement et ville Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -153,7 +150,6 @@ La mission interministérielle « Égalité des territoires, logement et ville �
 - adopter une approche intégrée des situations et des solutions existantes sur chaque territoire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Égalité des territoires, logement et ville Mission 9 -->
 
 Ainsi, en vue de répondre aux besoins tout au long de l’année et afin d’éviter les remises à la rue à la fin de l’hiver, les capacités d’hébergement d’urgence ont été renforcées et les capacités en logement adapté développées. En outre, la transformation de l’offre des centres d’hébergement et de réinsertion sociale (CHRS) a permis de renforcer la sortie de l’hébergement et l’accompagnement vers et dans le logement, ainsi que le transfert sous statut CHRS de 1 400 places d’hébergement d’urgence. De même, les alternatives à l’hébergement visant à développer l’accès au logement autonome par la mobilisation du parc ou l’accès au logement accompagné ont été accrues (pensions de familles, résidences sociales, intermédiation locative). Au-delà du développement de l’offre, les actions de pilotage et de modernisation ont été développées et renforcées par :
 
@@ -164,7 +160,6 @@ Ainsi, en vue de répondre aux besoins tout au long de l’année et afin d’é
 En outre, ce programme intervient dans la mobilisation du foncier et l’aménagement opérationnel, premiers maillons de la chaîne de construction du logement. La définition et la mise en œuvre de stratégies d’urbanisme s’avèrent de plus en plus complexes et longues, et requièrent une grande technicité pour en maîtriser les enjeux : création ou restructuration de secteurs urbains, utilisation de foncier déjà occupé pour limiter l’étalement urbain ainsi que l’impact écologique de certains transports.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Égalité des territoires, logement et ville Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 En 2014, le programme a continué à mobiliser et accompagner les collectivités, notamment dans le cadre des projets stratégiques d’aménagement durable, en vue d’atteindre les objectifs énoncés par le Président de la République de construire 500 000 logements par an. Les actions engagées pour la politique de la ville durable (démarches Ateliers, EcoQuartiers, RFSC, Club PLUi, EcoTerritoires Ruraux, etc.) s’inscrivent également dans cette perspective. Le programme 147 «Politique de la ville» vise à améliorer les conditions de vie des habitants des quartiers prioritaires. C’est en ce sens que la loi de programmation pour la ville et la cohésion urbaine du 21 février 2014 constitue le cadre de référence dans lequel s’inscrit l’engagement du président de la République de réinstaurer la justice dans tous les territoires, notamment dans les quartiers populaires. Ce texte, qui modifie la géographie prioritaire, est complété par :
 
@@ -185,7 +180,6 @@ En 2014, le programme a continué à mobiliser et accompagner les collectivités
 - mobilisation prioritaire des moyens de droit commun. D’autre part, la circulaire du Premier ministre du 30 juillet 2014 rappelle que ces contrats doivent être construits autour de trois piliers : cohésion sociale, cadre de vie et renouvellement urbain, développement économique et emploi. Par ailleurs, les douze conventions interministérielles d’objectifs signées en faveur des quartiers populaires en 2013 et 2014 ont permis aux acteurs locaux de réinterroger leurs politiques de droit commun dans les quartiers et contribuent à une meilleure territorialisation des politiques. Enfin, la mise en place du commissariat général à l’égalité des territoires (CGET) répond à l’ambition de mettre en œuvre un développement équilibré et durable des territoires, faisant appel à des réponses innovantes. Le CGET a vocation à renforcer la dynamique partenariale associant l’ensemble des ministères concernés, les collectivités territoriales et les réseaux associatifs et professionnels, notamment dans le cadre d’un conseil national des villes rénové.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Égalité des territoires, logement et ville Mission 11 -->
 
 #### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -232,7 +226,6 @@ Indicateur 109-1.1 Taux d'effort net moyen des ménages en locatif (avec charges
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Égalité des territoires, logement et ville Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 #### OBJECTIF : Optimiser l'utilisation des fonds dédiés au programme, capitaliser les expériences et diffuser l'information.
 
@@ -247,7 +240,6 @@ Indicateur 109-1.1 Taux d'effort net moyen des ménages en locatif (avec charges
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Égalité des territoires, logement et ville Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -298,7 +290,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Égalité des territoires, logement et ville Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 <!-- tableau id=p014-t231 pages=14-15 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -354,10 +345,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Égalité des territoires, logement et ville Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Égalité des territoires, logement et ville Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -410,10 +399,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Égalité des territoires, logement et ville Mission 17 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 177 -->
 
 # Prévention de l'exclusion et insertion des personnes vulnérables
 
@@ -432,7 +419,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -453,12 +439,10 @@ La responsabilité et l’engagement direct de l’État en faveur de la cohési
 - Adopter une approche globale et intégrée de l'ensemble des situations à prendre en charge - de la rue aux difficultés d’accès ou de maintien dans le logement - et des solutions existantes sur chaque territoire. Ainsi, l’année 2014 est caractérisée par le renforcement des capacités d’accueil et d’hébergement notamment dans le cadre de la fin de la gestion saisonnière de l’hébergement d’urgence, ainsi que par le développement des capacités en logement adapté et cela afin de répondre aux besoins tout au long de l’année et éviter les remises à la rue à la fin de l’hiver.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables RAPPORT ANNUEL DE PERFORMANCES Programme n° 177 21 -->
 
 Au-delà du développement de cette offre supplémentaire, la politique de prévention de l’exclusion et d’insertion des personnes vulnérables a permis de consolider et de renforcer les actions de pilotage et de modernisation suivantes : Le pilotage régional dans la déclinaison des objectifs de la politique d’hébergement et d’accès au logement et la maîtrise des dépenses d’intervention : au travers de dialogues de gestion conduits avec les services déconcentrés chargés, au niveau départemental, de la cohésion sociale (DDCS/DDCSPP), les directeurs régionaux de la jeunesse, des sports et de la cohésion sociale (DRJSCS), responsables du budget opérationnel de programme et de la tarification des centres d’hébergement et de réinsertion sociale (CHRS),  traduisent les orientations stratégiques nationales, arrêtent les principaux axes régionaux de structuration du secteur et de recomposition de l’offre et poursuivent l’effort de convergence tarifaire engagé depuis 2011. Les diagnostics territoriaux, dits à « 360 °», qui sont en cours d’élaboration sur l’ensemble du territoire, doivent permettre de mieux prendre en compte l’ensemble des situations et de comprendre les dynamiques locales afin d’apporter une réponse adaptée au besoin. Ces diagnostics ont vocation à orienter et alimenter le travail d’actualisation des documents programmatiques et plus particulièrement les PLAHLPD (plans locaux pour l’accès à l’hébergement et au logement des personnes défavorisées), issus de la fusion des PDAHI et PDALPD dans le cadre de la loi ALUR. La consolidation du principal levier de régulation  de la politique d’hébergement et d’accès au logement constitué par les services intégrés d’accueil et d’orientation (SIAO). La loi relative à l’accès au logement et un urbanisme rénové (ALUR) a permis de consacrer juridiquement l’existence des SIAO, de définir les missions et les obligations et d’identifier les partenariats nécessaires à la mise en œuvre de la politique d’hébergement et d’accès au logement sur le territoire. La reconduction des crédits du plan pauvreté a essentiellement permis de pérenniser des places, mais a également permis de poursuivre les travaux de développement des SIAO uniques dans les départements renforçant ainsi leur rôle d’évaluation, d’organisation et de mise en réseau des acteurs et des dispositifs, améliorant de ce fait concrètement la prise en charge et la réponse apportée aux besoins des personnes sur les territoires. De plus, l’objectif d’un système d’information unique et commun à tous les SIAO (le SI-SIAO) a progressé et poursuit sa mise œuvre effective. L’accompagnement vers et dans le logement (AVDL) a été poursuivi dans le cadre d’une gestion rénovée articulant en 2014 les financements du programme 177 avec ceux du Fonds national d’accompagnement vers et dans le logement (FNAVDL) afin de favoriser les sorties réussies de structures d’hébergement et de logement temporaire vers le logement, de proposer un accompagnement adapté, y compris à des ménages passant directement de la rue au logement ou de prévenir les expulsions. La promotion et la mobilisation des alternatives à l’hébergement visant à développer l’accès au logement autonome par la mobilisation du parc social et privé ou l’accès au logement accompagné ont été accrues. La création de nouvelles places de pensions de famille, qui constituent un habitat adapté et accompagné a été poursuivie conformément au plan pluriannuel et aux objectifs du triennal 2013-2015. Le développement des résidences sociales a également été soutenu ainsi que l’intermédiation locative qui se substitue à des capacités d’hébergement moins adaptées comme l’hôtel. La stratégie de transformation de l’offre de service des centres d’hébergement et de réinsertion sociale (CHRS) a permis d’adapter leurs missions afin de renforcer la sortie de l’hébergement et l’accompagnement vers et dans le logement de droit commun. Elle a permis également le transfert sous statut CHRS de 1 400 places d’hébergement d’urgence dans le cadre du déploiement de nouveaux contrats d’objectifs et de moyens (CPOM) qui constituent un outil de modernisation du dispositif d’hébergement et d’accès au logement mis à disposition des autorités de tarification et des gestionnaires pour la mise en œuvre sur le territoire des priorités nationales. Pour autant et malgré le renforcement des capacités d’accueil et de pilotage du programme, la persistance d’un contexte économique défavorable, l’afflux de populations en difficultés dont le nombre est difficilement maîtrisable et peu prévisible, et l’évolution même de ces populations ont rendu nécessaires des ouvertures de crédits supplémentaires en fin d’exercice. Il convient en effet de rappeler qu’une partie importante et croissante des dispositifs financés par ce programme assure l’hébergement d’urgence de personnes sans domicile en détresse en application des principes d’inconditionnalité et de continuité de l’accueil prévus par les articles L. 345-2-2 et L. 345-2-3 du code de l’action sociale et des familles.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Au-delà des crédits prévus en LFI, le programme 177 a ainsi bénéficié d’abondements complémentaires dans le cadre de plusieurs mouvements en gestion : le décret d’avance n°2014-1142 du 7 octobre 2014, le décret d’avance n°2014-1429 du 2 décembre 2014 et la loi de finances rectificative n°2014-1655 du 29 décembre 2014. Ces ouvertures de crédits ont permis de financer les besoins constatés sur le terrain principalement au niveau des dispositifs de veille sociale et d’hébergement d’urgence en réponse à un contexte économique particulièrement dégradé et à l’accroissement d’un public composé essentiellement de familles avec des enfants en bas âge hébergé majoritairement à l’hôtel, faute de structures adaptées à leurs besoins. Comme en 2013, la quasi-intégralité des crédits ouverts ont été consommés : les taux d’exécution du programme s’élèvent à 99,9 % en AE et 98,7 % en CP reflétant les fortes tensions qui s’exercent sur les dispositifs relevant de ce programme. Malgré ces difficultés de régulation, on constate que l'objectif de convergence des coûts reste maintenu tant au niveau national qu’au niveau territorial. S’agissant du dispositif des centres d’hébergement et de réinsertion sociale qui représente 42% des dépenses du programme, cet objectif s’est ainsi traduit à la fois en termes de réduction du coût moyen à la place et en termes de réduction de l’indice de dispersion des coûts entre régions et entre départements. On peut noter enfin que la Direction Régionale et Interdépartementale de l'Hébergement et du Logement d’Île-de-France (DRIHL) représente à elle seule 38,3 % (35,3 % en 2013) des crédits en CP exécutés sur l’ensemble du programme et 40 % (37,3 % en 2013) des crédits exécutés au niveau déconcentré.
 
@@ -473,7 +457,6 @@ Depuis 2014, le programme 177 « Prévention de l’exclusion et insertion des p
 - conduite et animation des politiques de l’hébergement et de l’inclusion sociale (action 14) ; L’accès au logement reste déterminant pour les populations vulnérables et au premier rang de leurs préoccupations. Avec 94,3% des crédits exécutés en 2014, l’action 12 « Hébergement et logement adapté » représente l’essentiel de la politique menée en faveur de l’hébergement et de l’accès au logement. Les financements exécutés dans le cadre de diverses actions de prévention (action 11) ont représenté 4,4 % des crédits consommés, 1,2 % des crédits ont permis de financer des actions relatives à la conduite et l’animation des politiques de l’hébergement et de l’inclusion sociale (action 14). Cette exécution budgétaire illustre ainsi la concentration croissante du programme sur l’hébergement, l’accès au logement adapté et à l’accompagnement des personnes concernées.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables RAPPORT ANNUEL DE PERFORMANCES Programme n° 177 23 -->
 
 #### Organisation du programme
 
@@ -494,7 +477,6 @@ Le programme 177 comprend un BOP pour la DGCS (actions 11,12 et 14) au niveau ce
 #### INDICATEUR 1.5 Écart type des coûts moyens régionaux d’une place en CHRS
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -537,7 +519,6 @@ Le public visé par ce sous-indicateur concerne les personnes de plus de 18 ans 
 Le résultat de cet indicateur dépend pour partie de facteurs externes (situation du marché de l’emploi au niveau local) et des caractéristiques du public accueilli. Toute évolution positive de la valeur de l’indicateur doit également s’analyser au regard des critères d’admission en CHRS qui doivent continuer à cibler la population la plus défavorisée et la plus éloignée de l’emploi.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 25 -->
 
 Source des données : la remontée d’informations est effectuée au moyen d’une enquête dématérialisée portant sur l’ensemble de l’exercice 2014, grâce au questionnaire CINODE (collecte d’information par l’outil décisionnel), adressé à chaque structure. Le questionnaire a été renvoyé à 861 structures ; 87 % des réponses sont utilisables, soit une participation en baisse par rapport à  l’an passé (93% de réponses).
 
@@ -583,7 +564,6 @@ Pour autant, les éléments remontés dans le cadre de l’enquête AHI élabor�
 S’agissant des résultats pouvant être apportés pour les deux sous-indicateurs, le ratio des réponses positives rapporté au total des demandes en hébergement et au total des demandes en logement permet d’estimer que 29 % des réponses positives concernent l’hébergement et que 2 % des réponses positives concernent le logement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### INDICATEUR 1.3 Proportion de places en maison relais par rapport au nombre de places d’hébergement (HI + HS + HU)
 
@@ -641,7 +621,6 @@ Un contrat peut donc concerner une ou plusieurs activités, certaines financées
 Les contrats sont de nature diverse : soit des contrats pluriannuel d’objectifs et de moyens, soit des contrats de type protocoles d’accord.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 27 -->
 
 Les contrats finalisés sont les contrats dont le contenu est définitivement validé et pour lesquels il ne reste que la signature formelle. Dès lors, le contrat est considéré comme devant être recensé au numérateur de cet indicateur.
 
@@ -704,14 +683,12 @@ Source des données : Données DCGS (restitution Chorus au 31/12/2014 pour l’e
 La stratégie de prévention de l’exclusion et d’insertion des personnes vulnérables est résolument centrée sur un double objectif en faveur des personnes concernées par cette politique publique. Être inséré professionnellement, disposer d’un logement constituent les meilleurs atouts contre la pauvreté et l’exclusion. Les personnes qui sont durablement privées d’emploi ou de logement nécessitent la mobilisation de dispositifs d’intervention spécifiques. L’efficacité de cette stratégie repose sur l’adaptation à la situation des personnes des réponses apportées, qu’elles relèvent de l’hébergement ou du logement, avec le souci constant d’investir les moyens là où ils sont le plus utiles.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Globalement, les résultats obtenus pour certains indicateurs traduisent la poursuite des efforts engagés dans la mise en œuvre de la politique d’hébergement et d’accès au logement des personnes sans abri ou mal logées conformes à la politique impulsée depuis plusieurs années et qui convergent vers un accès prioritaire au logement. Les outils visant des gains d’efficience et d’efficacité mis en œuvre dans ce cadre s’avèrent utiles et les efforts de réduction des écarts de coûts moyens à la place se poursuivent.
 
 Indicateur 1.1 Part des personnes sortant de CHRS qui accèdent à un logement ou à un emploi Sous-indicateur 1 : « Part des personnes hébergées en CHRS accédant à un logement accompagné» Ce sous-indicateur a été introduit en 2012 pour permettre d’apprécier la part des sorties de CHRS qui s’effectuent vers le logement accompagné (intermédiation locative, pension de famille…). On constate sur les trois années des résultats constants (16 % en 2012, 15 % en 2013 et 16% en 2014), inférieurs pour 2014 aux prévisions établies. Ces résultats s’expliquent d’une part par le profil du public accueilli (personnes en situation de grande exclusion, personnes ayant des addictions…) qui, malgré les mesures d’accompagnement et d’insertion mises en place, accèdent difficilement à un logement accompagné  et d’autre part par les difficultés à mettre en œuvre rapidement le programme de développement de solutions de logement accompagné prévu dans le cadre du triennal et renforcé par les mesures issues du plan pluriannuel contre la pauvreté et pour l’inclusion sociale. Ces projets sont  plus complexes à porter car ils doivent coïncider à la mobilisation des crédits d’investissement sur le programme 135. Dans ce contexte, ces solutions adaptées (notamment l’intermédiation locative et les pensions de famille) connaissent toutefois un taux de croissance en hausse : 6,6 % de hausse en un an pour les pensions de famille par exemple (données au 30 juin 2013 et au 30 juin 2014). Les efforts portés sur le développement de solutions de logement accompagné ont été confirmés lors du comité interministériel de lutte contre l’exclusion réuni le 24 janvier 2014 dont l’un des objectifs sur le volet logement est de pouvoir disposer de solutions structurelles qui dépassent la réponse à l’urgence en mettant en place des solutions alternatives à l’hébergement à l’hôtel. Sous-indicateur 2 : « Part des personnes hébergées en CHRS accédant à un logement autonome » Introduit en 2012, ce sous-indicateur  vise à évaluer la part des sorties de CHRS qui s’effectuent vers le logement autonome. La part des personnes hébergées en CHRS accédant à un logement autonome connaît une hausse en 2014 relativement satisfaisante (32% en 2014) au regard du recul observé en 2013 (29 % contre 36 % en 2012). Ces résultats traduisent les effets des actions mises en œuvre pour favoriser la fluidité vers le logement mais ces résultats positifs sont à relativiser compte tenu du public accueilli en CHRS qui connaît des difficultés multiples (et entre autres des situations administratives complexes qui ne permettent pas d’accéder au logement) et des très fortes tensions qui s’exercent sur le logement, et plus particulièrement sur le logement social. Il convient en effet de rappeler que cet indicateur dépend fortement de l’existence d’une offre de logements adapté aux ressources des personnes accueillies en CHRS tant en nombre de logements qu’en caractéristiques (taille mais aussi coût). Sous-indicateur 3 :« Part des personnes hébergées en CHRS accédant à un emploi » Les résultats en 2014 (19 %)  sont stables par rapport aux résultats des années 2012 et 2013 (18 %) mais n'atteignent pas les prévisions. Ces résultats marquent les difficultés persistantes d’insertion professionnelle pour ce public éloigné depuis longtemps du marché de l’emploi. Les valeurs-cibles tiennent compte du fait qu’une part importante du public accueilli n’est pas directement employable, ou concernée par un accès immédiat à l’emploi. En effet, environ un tiers de ce public relève d’autres structures sociales, médico-sociales ou sanitaires. En outre, les personnes hébergées, souvent peu qualifiées et ayant parfois des difficultés de santé, notamment psychologiques, présentent de graves empêchements à la reprise d’un emploi en temps de crise économique et de forte hausse du chômage.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 29 -->
 
 Indicateur 1.2 « Proportion des personnes hébergées suite à une orientation par le SIAO » L’année 2014 a poursuivi le mouvement de renforcement des SIAO dans leur rôle d’évaluation, d’organisation et de mise en réseau des acteurs et des dispositifs engagé depuis plusieurs années. La loi relative à l’accès au logement et à un urbanisme rénové (ALUR) donne un fondement juridique au service intégré d’accueil et d’orientation afin de renforcer sa légitimité et de lui donner des moyens d’action sur le terrain. La mise en place par voie de circulaire en 2010 des SIAO avait conduit à des organisations hétérogènes dans les départements. La loi ALUR prévoit la mise en place d’une convergence vers une organisation commune à l’ensemble des départements, qui prend la forme d’un SIAO unique couvrant l’urgence et l’insertion et gérant également le 115, ce qui doit permettre un pilotage unifié et l’amélioration de l’orientation et la prise en charge des personnes sans domicile en leur proposant une réponse adaptée à leur situation et à leurs besoins. Ce pilotage unifié assorti d’un système d’information unique en cours d’évolution doit permettre à terme de synthétiser et de fiabiliser les données qui sont encore à ce jour hétérogènes et peu fiables. En effet, sur les territoires coexistent ainsi plusieurs applicatifs, ce qui constitue un frein à l’homogénéisation des données et qui ne permettent pas encore de distinguer les réponses positives, après traitement de la demande adressée au SIAO, qui ont débouchées sur une affectation en hébergement ou en logement. Pour autant, les éléments remontés dans le cadre de l’enquête AHI élaborée par la DGCS permettent d’identifier le ratio des réponses positives par rapport au nombre total de demandes adressées aux SIAO. Pour l’exercice 2014, au 30 juin de l’année, on note ainsi que 31% des demandes font l’objet d’une réponse positive. S’agissant des résultats pouvant être apportés pour les deux sous-indicateurs, le ratio des réponses positives rapporté au total des demandes en hébergement et au total des demandes en logement permet d’estimer que 29 % des réponses positives concernent l’hébergement et que 2 % des réponses positives concernent le logement. Ces valeurs sont relativement proches des cibles initialement prévues dans le cadre du projet annuel de performance et témoigne du renforcement progressif des SIAO.
 
@@ -726,17 +703,14 @@ L’indicateur vise à mesurer la montée en charge de la contractualisation ent
 Conformément à l’instruction  n°DGCS/SD5/SD1A/2014/112 du 22 avril 2014, la dynamique de développement des contrats, et en particulier des CPOM pour les établissements sous statut d’établissements ou services intervenant dans le champ des politiques sociales et médico-sociales (conformément à l’article L. 312-1 du code de l’action sociale et des familles), constitue un outil de modernisation du dispositif d’hébergement et d’accès au logement mis à disposition des autorités de tarification et des gestionnaires pour la mise en œuvre sur le territoire des priorités nationales. La démarche de contractualisation représente ainsi à la fois un levier de modernisation du dispositif et  de son adaptation aux besoins des publics selon les schémas territoriaux, mais également un moyen de simplification de la gestion, de rationalisation des objectifs et de sécurisation des financements.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La réalisation 2014 marque un net progrès de la démarche : le taux de contractualisation entre les opérateurs locaux et l’État progresse de plus de 50 % par rapport à 2013, il est plus que doublé depuis 2012 - même si le taux reste inférieur aux prévisions. Ceci s'explique notamment par la difficulté à susciter l’adhésion des opérateurs à la démarche et par les contraintes de gestion des services déconcentrés, qui doivent tout à la fois se mobiliser sur la gestion annuelle des crédits, et construire une stratégie pluriannuelle au travers des contrats. Les progrès sont également notables s’agissant des crédits couverts par un CPOM, en progression de 75 % en lien notamment avec l’instruction d’accompagner par un CPOM la mise sous statut de places d’hébergement d’urgence. Comme en 2013, la cible qui consistait à couvrir la quasi-totalité des opérateurs a été écartée au profit de cibles régionales fixées en fonction des situations locales et des priorités stratégiques régionales. Au niveau national, la contractualisation devait ainsi concerner 16 % des opérateurs. Ce choix visait à tenir compte de la montée en charge progressive de ce dispositif de pilotage et des temps d’échanges nécessaires à la préparation et à l’élaboration de ces contrats. Le résultat 2014 du sous-indicateur 1.4.1 « Taux de contractualisation entre les opérateurs et l’État » s’élève à 26 %, soit quasiment 8 points de plus qu’en 2013 (en 2013 le taux était de 17 %). Dans la continuité du constat 2013 (+7 points de plus qu’en 2012), cette progression est très positive et traduit une amplification de la dynamique de contractualisation entre les opérateurs et l’État. De même et en considérant un dénominateur calculé strictement à partir des crédits exécutés sur l’ensemble du champ de l’AHI au niveau déconcentré, le ratio des crédits couverts par la contractualisation (indicateur 1.4.2) présente un résultat en nette progression par rapport aux résultats 2012 et 2013 : on passe ainsi de 9 % en 2012 à 13,14 % en 2013, contre 24% en 2014. S’agissant de la pluri-annualité des contrats, l’absence de données pour les exercices précédents du fait de la création récente des deux derniers sous-indicateurs (« Taux d’opérateurs ayant signé avec l’État un contrat pluriannuel » et « Ratio des crédits couverts par un contrat pluriannuel », créations pour le PAP 2013) ne permet pas encore d’en suivre l’évolution. Cependant, on note des résultats en progression, puisque 8,2 % (contre 7,8 % en 2013) des opérateurs ont signé un contrat pluriannuel (CPOM ou CPO) et que 14 % des crédits exécutés au niveau de l’action 12 « Hébergement et logement » sont couverts par ces contrats (contre 8 % en 2013). De plus, il convient de souligner, au regard des données remontées par les services lors de la campagne CINODE 2014-2015 (96 % de taux de réponse), une nette progression des contrats signés. En effet, on dénombre un total de 443 contrats signés au 31 décembre 2014 dont 138 contrats pluriannuels (contre 268 contrats signés en 2013 dont 123 contrats pluriannuels et 180 contrats signés en 2012 dont 48 contrats pluriannuels). En d’autres termes, on note une progression nette de 65 % en termes de contrats et une hausse de 12 % en termes de contrats pluriannuels signés par rapport aux données 2013. Ainsi, les crédits couverts par un contrat connaissent une forte progression que l’on peut pour partie expliquer par le choix des territoires de contractualiser avec des opérateurs représentant une part importante des crédits du programme 177. Ces progressions marquent aussi l’appropriation progressive de la démarche par les acteurs de terrain, services déconcentrés mais aussi opérateurs, dans une optique de meilleur pilotage et d’efficience. Enfin, dans le cadre du transfert des places d’hébergement d’urgence sous statut CHRS, les services déconcentrés qui ont souhaité s’engager dans cette démarche, ont été très fortement incités à corréler la transformation de places conventionnées en places autorisées à la conclusion de contrats pluriannuels avec les opérateurs concernés. Indicateur 1.5 « Écart type des coûts moyens régionaux d’une place en CHRS » Dans la continuité des réductions engagées depuis 2009, l’écart type est en diminution : pour 2014, il s’élève à 1 888 € (contre 1 924 € en 2013 et 1 968 € en 2012), soit une baisse annuelle de 2 %. En valeur absolue l’écart type entre les coûts moyens régionaux a été réduit de 5 % en cinq ans (depuis 2011) par la mobilisation des outils de régulation tarifaire commun à l’ensemble du secteur social et médico-social (caractère limitatif de la dotation régionale, comparaison des coûts des structures),
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 31 -->
 
 Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffusées chaque année, les services déconcentrés ont ainsi été incités à mettre en œuvre une convergence tarifaire et une harmonisation des coûts entre départements et entre établissements présentant des prestations comparables pour des publics similaires. Le coût moyen national, considéré comme un outil de pilotage, constitue en effet une référence budgétaire qui vise à orienter les échanges dans le cadre des dialogues de gestion entre l’État et les services déconcentrés d’une part, et entre ces derniers et les opérateurs associatifs d’autre part. Ainsi, on constate que l'objectif de convergence des coûts relatif aux CHRS constitue un élément fort du dispositif et que depuis plusieurs années, il s'est traduit à la fois en termes de réduction du coût moyen à la place et en termes de réduction de l’indice de dispersion des coûts entre régions et entre départements. Le coût budgétaire moyen d’une place de CHRS est ainsi estimé à 15 423 € au 31/12/2014 contre 15 583 € en 2013 et 15 658 € en 2012, soit une baisse de 1,5% par rapport à 2012. En 2014, la mise à disposition d’un outil informatique a permis de réaliser la collecte de données recueillies dans le cadre de la première étude complète de coûts à partir du classement en groupes homogènes d’activité et de missions (GHAM) réalisée auprès des opérateurs réalisant une activité d’hébergement. Les résultats de cette étude permettent aux services et aux acteurs de disposer de référentiels de coûts, qui doivent étayer les dialogues de gestion et fournissant des éléments de comparaison des coûts en fonction de missions identiques. Le niveau national dispose également de données qui permettent de mieux comprendre la disparité des coûts du secteur. L’ensemble de ces éléments doit faciliter la mise en place d’une approche convergente des coûts entre établissements d’un même GHAM.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -779,7 +753,6 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 33 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -818,7 +791,6 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -851,7 +823,6 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 35 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -893,7 +864,6 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p036-t138 pages=36 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -923,7 +893,6 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 37 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -961,17 +930,14 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 37 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1012,7 +978,6 @@ Les amendements adoptés lors du vote des crédits du programme au Parlement ont
 Reports Le programme 177 a bénéficié de reports de crédits de 2013 sur 2014 d’un montant de 1 977 317 € en AE et de 2 830 458 € en CP (arrêté du 28 mars 2014). Fonds de concours Un  fonds de concours a abondé le programme pour un montant total de 1 065 815 € en AE = CP (décret du 5 juillet 2014). Ces crédits correspondent pour la majorité (1 057 263 €) au remboursement de crédits européens au titre de la contribution au financement du LAO de Taverny. En effet, le P177 a participé en 2011 au financement du centre d’accueil LAO (Lieu d’Accueil et d’Orientation) de Taverny (Val-d’Oise), qui est géré par la Croix Rouge et qui est destiné aux enfants mineurs isolés étrangers restés bloqués sur la zone d’attente de Roissy.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Décret de transfert Un décret de transfert de 890 000 € en AE = CP est intervenu le 16 mai 2014 du programme 177 vers le programme 137. Il concernait les crédits destinés à financer des accueils de jour pour les femmes victimes de violence dans le cadre du 4e plan de lutte contre les violences faites aux femmes. Décrets d’avance Le décret d’avance n° 2014-1142 du 7 octobre 2014 a procédé à l’ouverture de 56 000 000 € en AE = CP. Le décret d’avance n°2014-1429 du 2 décembre 2014 a procédé à l’ouverture de 54 005 128 € en AE et 54 448 998 € en CP. Ces crédits étaient destinés au financement  de la couverture des besoins constatés sur le terrain principalement au niveau des dispositifs de veille sociale et d’hébergement d’urgence. Lois de finances rectificatives Le programme a également fait l’objet d’une ouverture de crédits à hauteur de 16 000 € par la loi de finances rectificative n°2014-891 du 8 août 2014 au titre de réserves parlementaires. La loi de finances rectificative n°2014-1655 du 29 décembre 2014 a par ailleurs ouvert un montant complémentaire de 43 806 957 € en AE=CP. Ces crédits ont permis le remboursement de la majeure partie des crédits gagés en cours de gestion sur les dispositifs ALT1 et ALT2 afin de financer les besoins urgents en hébergement et en veille sociale constatés au niveau local.
 
@@ -1030,7 +995,6 @@ Décret de transfert Un décret de transfert de 890 000 € en AE = CP est inter
 La réserve de précaution, minorée à 3 % compte tenu des particularités du programme 177, a été appliquée sur les crédits du programme à hauteur de 39 398 053 € et le dégel a été obtenu par tamponné du 28 avril 2014.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1066,14 +1030,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Le montant s’élevant à 1 046 208  € relatif à des engagements 2013 non couverts par des paiements au 31 décembre 2013 correspond majoritairement à des engagements obsolètes qui feront l’objet de travaux de rectification. Il convient de noter que les restes à payer au titre de l’exercice 2014 à hauteur de 2 140 640  € en CP  correspondent à des dépenses non liquidées en fin de gestion pour des raisons techniques (notamment sur des actions d’ingénierie liées à des marchés publics)
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 43 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1099,7 +1061,6 @@ Par exception à la compétence de droit commun des départements l’État disp
 - une allocation différentielle qui garantit aux personnes handicapées la conservation des droits acquis au titre de la législation antérieure à la loi d’orientation n° 75-834 du 30 juin 1975. Cette loi a placé l’allocation différentielle à la charge exclusive de l’État. Cette allocation, de maintien de droits à des prestations aujourd’hui disparues, est appelée à s’éteindre, aucune nouvelle admission n’ayant été prononcée depuis 1978. En conséquence, le nombre de bénéficiaires diminue chaque année au fur et à mesure qu’ils cessent de remplir les conditions d’accès ou qu’ils décèdent (336 en 2010 ; 259 en 2011 ; 209 en 2012 ; 143 en 2013). En 2014, le montant moyen mensuel versé s’élève à 266,84 € par bénéficiaire (117 bénéficiaires).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - des aides sociales générales à la charge exclusive de l’État (hébergement en établissement, aide compensatrice tierce personne, aide-ménagère, frais de repas) pour les personnes handicapées sans domicile fixe et attribuées selon les conditions indiquées à l’article L.111-3 du CASF. Pour 2014, les dépenses d’aide sociale en CP par dispositifs financés au titre de la ligne « Allocation et dépenses d’aide sociale » se répartissent comme suit :
 
@@ -1122,7 +1083,6 @@ Par exception à la compétence de droit commun des départements l’État disp
 Source des données : Données au 31/12/2014 - Enquête DGCS / CINODE 2014-2015 « Actions de prévention et d’accès aux droits » Plusieurs dispositifs sont financés par cette action. Les actions en faveur des gens du voyage : ALT 2 S’agissant de l’intervention en direction des gens du voyage, les crédits du programme 177 permettent principalement de cofinancer, à parité avec la CNAF, le fonctionnement des aires d'accueil des gens du voyage via l’aide au logement temporaire (« ALT2 »).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 45 -->
 
 En 2014, les crédits LFI s’élevaient à 12 375 000 € en AE = CP au titre de l’ALT 2. L’exécution s’élève à hauteur de 16 247 861 € en AE = CP (crédits exécutés au niveau central). L’écart constaté (+3,8 M€) s’explique notamment par les crédits complémentaires issus de la LFR du 29 décembre 2014 venus abonder le dispositif ALT2 et cela afin de couvrir une dépense supérieure à la programmation, compte tenu du report d’entrée en application de la réforme des modalités d’attribution de l’aide au gestionnaire d’aire d’accueil et d’une hausse des places financées (+1 987 places par rapport à fin 2012, sources DHUP) prévue initialement dans le cadre du précédent triennal. Pour autant, les évolutions législatives ont trouvé un aboutissement dans le cadre du projet de loi de finances 2014 par le biais de l’article n° 75 portant modification des modalités de calcul de l’aide aux collectivités et organismes gérant des aires d’accueil des gens du voyage visant à intégrer l’occupation effective des places. Les textes réglementaires de mise en œuvre de cette réforme (décret et arrêté) ont été publiés le 31 décembre 2014 pour un effet à compter du 01/01/2015. Les actions en faveur des gens du voyage : « Gens du voyage - action sociale » L’intervention en direction des gens du voyage se réalise également à travers la ligne « Autres actions de prévention de l’exclusion » qui permet aux services déconcentrés de soutenir des initiatives associatives de terrain et au niveau national de verser des subventions à des associations. Ces actions ont notamment pour objectif de lutter contre l'exclusion de la population des gens du voyage notamment en favorisant la préscolarisation et la scolarisation des enfants tsiganes et autres jeunes en difficultés, l'accès aux droits, la médiation, la formation des intervenants ou l'orientation de ces publics vers des formations adaptées. En 2014, 2 700 000 € étaient inscrits en LFI (AE = CP) pour les actions en faveur des gens du voyage. Les crédits consommés s’élèvent à 2 328 211 €en AE = CP (dont 522 000 € en AE = CP exécutés au niveau central, le reste des crédits étant délégués aux services déconcentrés). Figurent parmi les associations subventionnées au niveau central :
 
@@ -1133,7 +1093,6 @@ En 2014, les crédits LFI s’élevaient à 12 375 000 € en AE = CP au titre d
 En 2014, 1 001 650 € en AE et en CP ont été consommés au regard des demandes reçues par les associations concernées. Plus de 246 associations ont bénéficié de ces crédits pour des montants allant de 1 000 € à 30 000 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1171,7 +1130,6 @@ Les montants inscrits en dépenses de fonctionnement pour l’action 11 résulte
 L’action 12 « Hébergement et logement adapté » regroupe les crédits d’intervention concourant à la politique d’hébergement et d’accès au logement des personnes sans abri ou mal logées et d’accompagnement individualisé vers l’autonomie par une insertion sociale et professionnelle durable. Ils financent les dispositifs qui visent notamment l’hébergement (en structures d’hébergement essentiellement) et le développement des différentes formes de logement adapté et d’accompagnement vers le logement (résidences sociales, pensions de famille, intermédiation locative, AVDL et ALT1). Cette action se subdivise en quatre unités budgétaires : « Veille sociale », « Hébergement d’urgence », « CHRS », « Logement adapté » et se caractérise par une exécution très fortement territoriale (98%). Pour rappel, les crédits inscrits en LFI pour l’action 12 en 2014 s’élevaient à 1 242 455 421 € en AE et CP et les crédits consommés s’élèvent à 1 387 153 681 € en AE et 1 386 197 785 € en CP. L’écart par rapport à la LFI s’élève donc à 144 698 260 € en AE et 143 742 364 € en CP. Cette différence se justifie par des abondements de crédits intervenus dans le cadre des deux décrets d’avance d’octobre et de décembre 2014 (110 M€) et des redéploiements de crédits internes (33,7 M€). Au niveau de l’action 12, le programme 177 a ainsi bénéficié de crédits complémentaires permettant de faire face aux insuffisances constatées sur le terrain en matière de dispositifs de veille sociale et d’hébergement d’urgence, en vue d’améliorer la prise en charge des personnes, avec une attention particulière portée sur les outils de la veille sociale, de renforcer les capacités d’accueil sur les territoires les plus en tension, de privilégier l’hébergement de qualité  de mettre fin à la gestion dite « au thermomètre » de l’hébergement et de développer l’accompagnement des personnes accueillies, y compris à l’hôtel. Le strict respect du principe de l’inconditionnalité de l’accueil des personnes sans abri ou en détresse (article L.345-2-2 du code de l’action sociale et des familles) et du principe de continuité de prise en charge (L.345-2-3 du même code) contribue à accroître les tensions sur le parc d’hébergement dans un contexte de crise économique et d'augmentation des flux de déboutés du droit d’asile. Au total, le parc généraliste d’hébergement et de pensions de famille comportait 111 817 places au 30 juin 2014 (dont 98 973 places d’hébergement). Ce chiffre représente une augmentation de 5 524 places par rapport à fin 2013 (106 293 places au 31 décembre 2013), soit une hausse de près de 5,2 % du parc en 6 mois.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 47 -->
 
 Au 30 juin 2014, les capacités du parc d'accueil, d'hébergement et d'insertion(AHI) se décomposaient comme suit :
 
@@ -1198,7 +1156,6 @@ Sources des données : CHORUS, enquête AHI DGCS au 30 juin 2014
 Les crédits de la veille sociale sont consacrés aux missions remplies par différents dispositifs tels que les accueils de jour, les centres d’appel 115, les maraudes, les services d’accueil et d’orientation (SAO) et les services intégrés d’accueil et d’orientation (SIAO) qui constituent de nouvelles plates-formes uniques mettant en réseau les structures contribuant à l’accueil, l’hébergement et l’accès au logement des personnes sans domicile. Les SIAO ont pour but de faire évoluer les procédures d’accueil et d’orientation, de favoriser l’accès au dispositif et de garantir sa fluidité en accélérant l’accès au logement. En 2014, le montant prévu en LFI s’élevait à 88 688 000 € en AE = CP. L’exécution s’élève à 109 102 391 en AE et CP, soit un écart de 20 141 391 € par rapport à la LFI. Cet écart s’explique à la fois par les abondements complémentaires obtenus dans le cadre des décrets d’avance d’octobre et de décembre 2014 et les opérations de fongibilité auxquelles ont procédé certains responsables de BOP régionaux compte tenu des tensions rencontrées au niveau local. Les dispositifs de la veille sociale ont ainsi été très largement sollicités, à l’instar de la gestion 2013, pour faire face à la hausse des personnes prises en charge dans les dispositifs d’hébergement d’urgence, notamment pour des familles avec enfants. Les acteurs au niveau local ont dû prévoir en conséquence le renforcement des équipes pour l’accompagnement social réalisé dans le cadre des maraudes et des accueils de jour (médiation de rue, accueil spécifique pour les femmes victimes de violence) ou encore l’apport de compléments de restauration. L’année 2014 a par ailleurs poursuivi le mouvement de renforcement des SIAO dans leur rôle d’évaluation, d’organisation et de mise en réseau des acteurs et des dispositifs engagé depuis plusieurs années. La loi du 24 mars 2014 relative à l’accès au logement et à un urbanisme rénové (ALUR) donne de fait un fondement juridique au service intégré d’accueil et d’orientation afin de renforcer sa légitimité et de lui donner des moyens d’action sur le terrain. La mise en place par voie de circulaire en 2010 des SIAO avait conduit à des organisations hétérogènes dans les départements. La loi ALUR prévoit la mise en place d’une convergence vers une organisation commune à l’ensemble des départements, qui prend la forme d’un SIAO unique couvrant l’urgence et l’insertion et gérant désormais également le 115, ce qui doit permettre un pilotage unifié et l’amélioration de l’orientation et la prise en charge des personnes sans domicile en leur proposant une réponse adaptée à leur situation et à leurs besoins. Ce pilotage unifié assorti d’un système d’information unique en cours d’élaboration doit permettre à terme de synthétiser et de fiabiliser les données d’observation sociale et de suivi du dispositif d’accueil, d’hébergement et d’accompagnement vers l’insertion et le logement. Les crédits exécutés pour cette unité budgétaire se répartissent comme suit :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Les « Services d’accueil et d’orientation » (SAO) ont représenté une dépense pour l'État de 2 646 886 € en AE = CP (pour mémoire, l’exécution 2013 s’est élevée à 2 691 558 €).
 
@@ -1221,7 +1178,6 @@ AE = CP contre 20 456 472 € en 2013. Comme pour le 115 et les accueils de jour
 Ces crédits, qui représentent 34 % du total des dépenses exécutées sur le programme au niveau déconcentré, visent à offrir un parc d’hébergement pour les personnes sans domicile. Ce parc comprend des places d’hébergement d’urgence qui se caractérisent par un accès immédiat à des centres d’hébergement d’urgence, de stabilisation ou d’insertion (hors CHRS), et la mobilisation de places d’hôtel dans le respect des principes d’inconditionnalité et de continuité de l’accueil. Avec la fin de la gestion saisonnière de l’hébergement d’urgence, l’ouverture de places pour répondre à un besoin permanent peut désormais se faire tout au long de l’année et non plus seulement en fin de période hivernale par la pérennisation de places hivernales. En 2014, les crédits ouverts en LFI pour la mise en œuvre des dispositifs d’« Hébergement d’urgence » s’élevaient à 321 901 511 € en AE = CP. Au 31 décembre 2014, l’exécution des crédits fait état d’un montant de 475 634 043 € en AE et 475 221 002 € en CP, soit un écart de 153 319 491 € en CP. Ainsi, comme en 2013, l’exercice 2014 se caractérise par une demande en hébergement plus élevée que prévue, ce qui explique l’obtention d’abondements complémentaires dans le cadre des décrets d’avance d’octobre et de décembre 2014 et les opérations de fongibilité auxquelles ont procédé l’ensemble des responsables de BOP régionaux compte tenu des fortes tensions rencontrées au niveau local. Le contexte économique particulièrement dégradé, l’augmentation générale de la pauvreté ainsi que des besoins de prise en charge d’un public composé essentiellement de familles avec des enfants en bas âge, entraînent la saturation du dispositif d’hébergement généraliste et explique dans certaines régions le recours croissant aux nuitées hôtelières malgré les différentes actions de pilotage réalisées.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 49 -->
 
 Ainsi, en dépit de l’effort budgétaire réalisé dans le cadre de la LFI 2014 (+ 17 %) et malgré la hausse des capacités d'accueil, l’offre d’hébergement généraliste (hors capacités issues du dispositif hôtelier) demeure insuffisante pour faire face à la demande, ce qui explique le recours accru à l’hôtel qui majore d’autant plus les dépenses du programme. A ce titre, il convient de noter que l’exécution 2014 constatée sur la ligne « nuitées d’hôtel » est en nette progression par rapport à celle de 2013 (211 972 294 € en CP contre 159 207 176 € en 2013, soit une hausse de 33 %). Il convient de noter que la région Île-de-France concentre 85 % des dépenses sur ce poste budgétaire. L’évolution de la courbe mensuelle des nuitées d’hôtel mobilisées en Île-de-France de 2007 à 2014 (de 5 400 nuitées en août 2007 à près de 26 100 en juin 2014) et en particulier sur les deux dernières années (+49 % de fin 2012 à juin 2014) illustre cette hausse sans précédent. Cette situation est aussi liée à la reconnaissance par la juridiction administrative, dans certaines conditions, du droit à l’hébergement d’urgence comme une liberté fondamentale pouvant faire l’objet d’un référé-liberté (décision n° 356 456 du Conseil d’État du 10 février 2012). Cette décision conduit désormais le juge des référés à exiger la mise à l’abri de certains demandeurs au titre de l’inconditionnalité de l’accueil. Compte tenu de la saturation générale de l’hébergement d’urgence, ces décisions sont majoritairement mises en œuvre via un recours à l’hôtel qui s’inscrit dans le cadre d’un élargissement des publics accueillis dans les dispositifs d’hébergement d’urgence (familles essentiellement). La différence entre les crédits prévus en LFI et les crédits exécutés s’explique également par le fait que l’essentiel de ces financements porte sur des dispositifs d’accueil inconditionnel destinés à des personnes sans-abri, quel que soit leur statut, y compris des personnes à droits au séjour incomplets. Ils obéissent donc à des flux difficilement maîtrisables et très sensibles à la conjoncture qu’il est difficile d’anticiper. Comme le montre le rapport sur la réforme du droit d'asile remis au ministre de l'intérieur le 28 novembre 2013 par la sénatrice Valérie LETARD et le député Jean-Louis TOURAINE, ils sont notamment très dépendants de l’évolution du flux des demandeurs d’asile dont le nombre a augmenté de 73 % entre 2007 et 2012. Ainsi, dès lors qu’une personne voit sa demande d’asile définitivement rejetée (80 % des cas), et tant qu’elle demeure sur le territoire français, elle n’a souvent d’autre alternative que le recours aux dispositifs d’hébergement de droit commun supportés par le programme 177. À l’occasion des différents dialogues de gestion menés avec le responsable de programme, plusieurs régions ont souligné la pression exercée sur le dispositif d’hébergement généraliste par les publics relevant de l’asile. C’est le cas par exemple de l’Île-de-France, qui concentre 50 % de la demande d’asile nationale en 2014 dont 25 % sur Paris ou de la région Lorraine, qui enregistre plus de 270 nouvelles demandes d’asile par mois. Les crédits exécutés pour cette unité budgétaire se répartissent comme suit :
 
@@ -1244,7 +1200,6 @@ S’agissant plus spécifiquement du nombre de places d’hôtels, celui-ci a pr
 L’essentiel de ces places est installé en Île-de-France, région qui concentre 87 % du nombre total (26 088 places au 30 juin 2014 contre 20 737 places à fin 2013, 17 412 places en 2012 et 12 842 places en 2011). Cette progression se justifie principalement par l’augmentation de la demande exprimée auprès des 115 par des familles avec enfants (50 % des personnes hébergées à l’hôtel sont des enfants dont la moitié âgés de moins de 3 ans), des demandeurs d’asile, des déboutés du droit d’asile, ainsi que des travailleurs pauvres. Le 115 de Paris concentre quant à lui plus de la moitié des demandes d’Île-de-France, conséquence de l’attractivité de la capitale pour des personnes en détresse qui viennent y chercher les conditions de survie et de prise en charge avec une localisation géographique concentrée sur l’Est parisien : 27 % des nuitées sont localisées dans le département de Seine-Saint-Denis (données régionales à fin 2013).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 De la même manière, on note des hausses très sensibles dans d’autres régions comme Midi-Pyrénées qui voit ses capacités hôtelières s’accroître de 90 places fin 2012 à 255 places au 30 juin 2014.
 
@@ -1271,7 +1226,6 @@ Ils assurent plusieurs missions :
 - Places d’hébergement de stabilisation et d’insertion : 549 430 923 € en CP (88 %) - Places d’hébergement d’urgence : 42 253 243 € en CP (7 %) - Autres activités : 30 990 829 € en CP (5 %)
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 51 -->
 
 Le niveau d’exécution de la ligne budgétaire « CHRS-Autres activités », en hausse par rapport à l’exécution 2013 (+9,7 M€), notamment dans les régions Bretagne, Nord-Pas-de-Calais et Rhône-Alpes, caractérise des dépenses réalisées en CHRS en complément de leur mission d’hébergement et d’accompagnement, tel que la veille sociale (accueils de jour…)  ou à toutes autres formes de prestations liées à l’accueil dans les situations d’urgence, l’accompagnement social (en Haute-Normandie et en Lorraine) ou encore à l’adaptation à la vie active (en Bretagne) en conformité avec le code de l’action sociale et des familles (article L. 312.1 du CASF). La progression de cette dépense s’explique principalement par la rénovation de la maquette budgétaire réalisée en 2014 dans un souci de plus grande lisibilité et par le déploiement de la démarche de l’étude nationale des coûts qui a permis aux opérateurs associatifs d’affiner la ventilation des dépenses et des charges sur la base du classement en groupes homogènes d’activité et de missions (GHAM). Le coût budgétaire moyen d’une place de CHRS (calculé sur les montants exécutés en CP au 31 décembre 2014 sur l’unité budgétaire CHRS) est estimé à 15 394 € (contre 15 541 € en 2013) en métropole et à 17 021 € (contre 17 891 € en 2013) dans les DOM. Pour la France entière, le coût moyen d’une place en CHRS s’élève donc en 2014 à 15 423 € (contre 15 583 € en 2013 et 15 658 € en 2012), soit une baisse de 1,5 % depuis fin 2012. Cette dynamique de baisse a été renforcée en 2014 par la transformation de 1 400 places d'HU financées auparavant par voie de subvention, en places autorisées et tarifées, pour un coût moyen de 9 000 € la place. Ces transformations ont été accompagnées d'une démarche de contractualisation dont les résultats sont visibles au travers de l'augmentation du nombre de CPOM notamment. De la même manière, il convient de noter que l’indice de dispersion (cf. supra Indicateur 1.5 « Écart type des coûts moyens régionaux d’une place en CHRS), qui s’élève en 2014 à 1 888 €, est en baisse par rapport aux années précédentes (1 924 € en 2013, 1 968 € en 2012, 1 990 € en 2011 et 2 353 € en 2010). En dépit des difficultés de gestion inhérentes au programme, les services déconcentrés ont ainsi poursuivi leurs efforts de pilotage et de régulation que ce soit à travers le développement de la convergence des coûts, l’harmonisation et la rationalisation des taux d’encadrement, le rapprochement des pratiques ainsi que la poursuite du conventionnement avec les opérateurs.
 
@@ -1286,12 +1240,10 @@ En 2014, les crédits LFI s’élevaient à 208 904 800 € en AE = CP. Les cré
 La sous-exécution de 17 % constatée par rapport à la LFI s’explique notamment par la couverture partielle en fin d’année (à la suite de l’ouverture de crédits en LFR du 29 décembre 2014) des dépenses d’ALT1 (11 M€ de moins par rapport à la programmation), mais surtout par les redéploiements réalisés en cours de gestion par les services déconcentrés à la faveur des dispositifs de veille sociale et d’hébergement compte tenu des fortes tensions auxquelles ont été confrontés les responsables de BOP régionaux sur ces dispositifs. Pensions de famille Structures de taille réduite comportant une vingtaine de logements, alliant logements privatifs et espaces collectifs, elles sont destinées à l’accueil sans limitation de durée de personnes sans autonomie financière et en forte exclusion sociale.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En 2014, ce dispositif bénéficie en LFI de 80 405 000 € en AE = CP. Axe fort du plan pluriannuel de lutte contre la pauvreté et des orientations du gouvernement actuel, les crédits exécutés s’élèvent à 77 151 525 € en AE = CP (contre 70 202 192 € en CP en 2013 et 61 542 041 € en CP en 2012). Les crédits exécutés sont en hausse régulière depuis 2010, ce qui atteste de la dynamique de ce dispositif qui constitue une priorité de la stratégie nationale en termes de développement de solutions alternatives à l’hébergement. En effet, l’exécution 2014 présente une hausse de +10 % par rapport à l’exécution 2013 et de +25 % par rapport à 2012. Parallèlement, le nombre de places au 30 juin 2014 s’élève à 12 844 contre 12 702 à fin 2013 (11 527 places en 2012, 10 269 en 2011 et 8 798 en 2010), soit une hausse de 1,1% par rapport à fin 2013 et de plus de 46 % par rapport à 2010. Pour autant, la sous-consommation des crédits pour cette unité budgétaire par rapport à la programmation initiale s’explique par les délais inhérents au montage des dossiers d’investissement et à la livraison des opérations nouvelles. Il faut compter, comme pour le logement ordinaire, entre 2 et 3 ans entre la validation d’un projet et l’ouverture effective. L’aide aux organismes qui logent temporairement des personnes défavorisées : ALT1 L’Aide aux organismes logeant à titre temporaire des personnes défavorisées, ALT 1, est une aide octroyée aux organismes qui logent temporairement des personnes défavorisées qui ne peuvent être hébergées en CHRS, destinée à couvrir le loyer et les charges. Les aides ALT 1 sont des prestations contingentées (cf. article L. 851-1 du code de la sécurité sociale) et l'enveloppe nationale annuelle est fixée en fonction des contributions de l’État (programme 177) et de la sécurité sociale (branche famille). En 2014, 39 212 420 € étaient inscrits en LFI en AE = CP. La dépense du programme 177 sur ce dispositif s’élève à 28 252 139 €en AE = CP (crédits exécutés au niveau central). La LFR du 29 décembre 2014 n’a en effet pas permis la couverture totale de la programmation initiale sur ce dispositif. La dépense réelle de prestation effectuée par les caisses d’allocations familiales en 2014 s’élève à 64 802 388 € (hors charges à payer estimées par la CNAF à 9 326 198 €). L’intermédiation locative Ce dispositif finance la prise à bail de logements du parc privé, par  des associations ou des organismes de logement social, en vue de les sous-louer à un tarif social à des ménages défavorisés, notamment des ménages hébergés qui sont en capacité d’occuper un logement. Il constitue une réponse destinée à assurer la transition vers le logement ordinaire des ménages qui ne peuvent y accéder directement. En 2014, 70 145 880 € étaient inscrits en LFI en AE = CP. La consommation s’élève à 45 348 210 € en CP. La sous-exécution constatée sur cette unité budgétaire (soit -24 797 670 €) s’explique majoritairement par les opérations de fongibilité réalisées par les RBOP afin d’abonder les dispositifs de l’urgence. L’écart se justifie également, comme pour les pensions de famille, par les délais de captation de logement plus longs que prévus et la nécessité d’adapter ces logements au profil du public accueilli par la recherche de grands logements pour y accueillir des familles (exemple de l’Île-de-France). Pour autant, il convient de noter que la montée en charge de ce dispositif depuis 2010 est remarquable : 19 671 places sont dénombrées au 30 juin 2014, contre 18 378 places fin 2013, 7 935 places fin 2012 et 6 611 places fin 2011 ; soit une hausse de 6 % en six mois et de 195 % depuis fin 2011.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 53 -->
 
 ##### L’aide à la gestion locative sociale (AGLS)
 
@@ -1320,7 +1272,6 @@ En 2014, un montant de 123 500 € en AE = CP a été consommé à ce titre au n
 [^2]: [2] Enquête ENFAMS de l’Observatoire du Samu social de Paris réalisée en mars 2014.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1358,19 +1309,16 @@ Les montants inscrits en dépenses de fonctionnement pour l’action 12 sont des
 Les crédits programmés permettent entre autre le financement d’actions liées à l’ingénierie, l’animation et l’expérimentation d’outils qui visent à renforcer la coordination et l’animation des instances consultatives de la lutte contre l’exclusion et l’amélioration de la lisibilité globale des actions conduites par la mise en place d’outils de mesure des résultats et des performances. Ces crédits permettent également le soutien financier aux têtes de réseaux associatives qui interviennent dans le domaine de la lutte contre les exclusions ou dans un cadre d’intervention sociale. En 2014, les crédits inscrits en LFI s’élevaient à 17 130 966 € en AE = CP et les crédits exécutés à 17 886 613 € en CP et 17 734 727 € en AE. L’action 14 est composé en 2014 d’une seule unité budgétaire : « Conduite et animation des politiques » compte tenu de la perte du statut d’opérateur en 2013 du programme 177 de l’IFCASS (Institut de formation aux carrières administratives, sanitaires et sociales).  Cette unité regroupe plusieurs dispositifs.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 55 -->
 
 Le soutien financier au fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) Dans le cadre du dispositif interministériel du fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP), l’État finance des postes permanents destinés à conforter le projet associatif des bénéficiaires par l’emploi de professionnels qualifiés. Ceux-ci font l’objet de cofinancements décidés au niveau local, contribuant à l’animation des territoires ainsi que la prévention de l’exclusion, et  l’insertion et l’autonomie des jeunes, notamment par les centres sociaux et les foyers de jeunes travailleurs. Les crédits inscrits en LFI s’élevaient à 4 735 000 € en AE = CP et l’exécution (au niveau central) fait état d’un montant de 4 683 340 € en AE = CP. Les crédits versés au travers du fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) aident les associations à salarier des personnels permanents qui exercent principalement des fonctions d’encadrement et jouent un rôle dynamique de développement des actions de terrain menées par les associations. Les modalités du soutien financier de l’État ont été profondément rénovées en 2011 en vue de renforcer le pilotage régional du dispositif (possibilités de modulation plus grande du niveau des aides notamment). Le soutien financier aux associations nationales intervenant dans le champ social Les services de l’État conduisent diverses actions en faveur du développement du lien social et de l’engagement citoyen au travers de ses relations avec les associations nationales du champ de l’action sociale. Ils accompagnent plus particulièrement les activités d’organismes têtes de réseau qui peuvent ainsi renforcer leur maillage territorial et intervenir dans un cadre de maintien ou de restauration du lien social. L’appui aux structures favorise des activités et services d’utilité sociale créateurs d’emploi. Les actions soutenues à travers cet appui aux réseaux améliorent la socialisation des personnes et des groupes (quartiers, zones rurales) par la promotion du bénévolat et de la vie associative. Elles s’inscrivent également dans le cadre défini par le plan pluriannuel contre la pauvreté et pour l’inclusion sociale adopté par le comité interministériel de lutte contre les exclusions du 21 janvier 2013. En 2014, 6 459 500 € étaient inscrits en LFI en AE = CP et l’exécution s’élève à 6 587 510 € en AE = CP. La totalité des crédits est exécutée au niveau central. Ainsi, 48 associations ont bénéficié d’une subvention dont 19 dans le cadre d’une convention pluriannuelle d’objectifs, parmi lesquelles :
 
 - Fédération nationale des associations d’accueil et de réinsertion sociale (FNARS) : 880 000 € - Restaurants du cœur : 600 000 € - Union nationale pour l’habitat des jeunes (UNHAJ) : 494 760 € - Union nationale interfédérale des œuvres et organismes privés sanitaires et sociaux (UNIOPSS) : 455 240 € - Secours Populaire Français : 425 000 € - Fédération Entraide Protestante (FEP) : 345 800 € - ATD Quart-Monde : 310 000 € - Fonds Social Juif Unifié (FSJU) : 300 000 € Ces financements sont destinés au soutien des associations « tête de réseau » pour l’accomplissement de leurs missions. Ainsi, les actions développées visent la réduction des inégalités, la prévention des ruptures et la limitation du non recours aux droits. Par ailleurs, l’accompagnement vers l’emploi et l’insertion par le logement constituent également des axes prioritaires. Ingénierie et outils de la gouvernance Les crédits inscrits sur cette ligne permettent de financer des actions d’animation, d’évaluation d'impact des politiques publiques menées et d’élaboration d’outils de gouvernance, l’objectif étant de mesurer l’efficacité des dispositifs de lutte contre l'exclusion. Plusieurs outils sont ainsi financés dans ce cadre, notamment l’appui à la réalisation de schémas et le développement de la participation des usagers et la mise en place d’un outil informatique unique.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En 2014, 4 100 000 € étaient inscrits en LFI (en AE = CP). Les crédits exécutés s’élèvent à 4 434 028 € en AE et 4 265 722 €en CP.  Cet écart s’explique notamment par le report de crédits de 2013 vers 2014 sur la ligne budgétaire dédiée aux actions d’ingénierie et exécutés au niveau central. Au niveau central, les crédits exécutés ont été consacrés à des mesures d’accompagnement et de développement des outils de pilotage de la politique, parmi lesquels la réalisation de diagnostics territoriaux prévue dans le cadre du plan pluriannuel contre la pauvreté et pour l’inclusion sociale. Ces diagnostics territoriaux, dits à « 360 ° », qui sont en cours d’élaboration sur l’ensemble du territoire, doivent permettre de mieux prendre en compte l’ensemble des situations et de comprendre les dynamiques locales afin d’apporter une réponse adaptée au besoin. Ils ont vocation à orienter et alimenter le travail d’actualisation des documents programmatiques et plus particulièrement les PLAHLPD (plans locaux pour l’accès à l’hébergement et au logement des personnes défavorisées), issus de la fusion des PDAHI et PDALPD dans le cadre de loi ALUR. Par ailleurs, ils ont également été consacrés à la poursuite du marché pour la réalisation du système d’information dédié à l’automatisation  de l'étude nationale des coûts (ENC) du secteur de l’accueil, de l’hébergement, et de l’insertion (AHI). Ces crédits ont permis en outre de poursuivre le financement de nouvelles expérimentations initiées en 2012, notamment dans le cadre de la Conférence de lutte contre la pauvreté et pour l’inclusion sociale, en pérennisant l’animation du collège expérimental des personnes en situation de pauvreté ou de précarité au sein du CNLE (actions d’appui à l’organisation et au fonctionnement du 8 e collège du CNLE). Ils ont aussi permis de financer les dispositifs nationaux et régionaux de participation des personnes accueillies ou accompagnées. Enfin, l’assistance à la maîtrise d’ouvrage du système d’information SI-SIAO ainsi que l’organisation des actions de formation à l’outil pour les utilisateurs finaux du logiciel ont été mises en place dans ce cadre. S’agissant des crédits exécutés au niveau déconcentré, ils étaient destinés à la mise en œuvre au niveau local d’appels à projets innovants en matière d’accès au logement des personnes les plus exclues telles que des femmes victimes de violences, des personnes sortant de prison ou des jeunes en errance. Ces appels à projets font partie des mesures mises en œuvre dans le cadre du plan pluriannuel de lutte contre la pauvreté. 14 régions ont été retenues à ce titre dont 7 régions pour des projets initiés en 2013 et prolongés en 2014. A titre d’exemple, les projets à destination des femmes victimes de violence visent le suivi et l’accompagnement adapté à domicile des femmes et le relogement des auteurs des violences. Les projets à destination des jeunes en errance souvent accompagnés d’animaux, prévoient la mobilisation de logements dits « passerelles » ayant un haut seuil de tolérance avec la mise en œuvre d’un accompagnement social adapté. On peut également citer les projets visant l’accès au logement et l’accompagnement adapté et pluridisciplinaire à destination des personnes sortant d’établissements pénitentiaires, les projets visant l’accès à des logements réservés et un accompagnement multi-partenarial (médical et psychologique) pour les grands exclus présentant des troubles mentaux et enfin, plusieurs projets expérimentaux ciblent l’accès au logement (notamment dans le cadre de l’intermédiation locative) et l’insertion sociale des personnes réfugiées ou sous protection internationale. Les Fédérations locales des centres sociaux (FLCS) Les crédits relatifs aux fédérations locales des centres sociaux (FLCS) contribuent au financement des personnels permanents qui exercent des missions d’encadrement et qui contribuent au développement d’actions sociales (insertion et logement, animation culturelle) dans les quartiers menées par les centres sociaux locaux, généralement organisés en fédérations régionales ou départementales. En 2014, 385 000 € étaient inscrits en LFI en AE = CP et les crédits consommés s’élèvent à 350 691 € en AE = CP. Les autres actions de conduite et d’animation des politiques de lutte contre l’exclusion Les crédits inscrits sur cette ligne sont destinés notamment au paiement de frais de justice ou de condamnation en lien avec les actions du programme. Pour 2014, 200 000 € en AE = CP étaient inscrits en LFI et l’exécution fait état d’un montant de 713 378 € en AE et 739 797 € en CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 57 -->
 
 Au niveau central, 219 968 € en AE = CP ont été exécutés, ils ont permis de financer les frais de justice (dépens et dépenses irrépétibles au titre de l'article L. 761-1 du code de justice administrative ou l'article 37 de la loi 91-647 du 10 juillet 1991) et d’exécuter à titre exceptionnel une dépense à hauteur de 173 663 € en AE = CP pour le compte de la région Rhône-Alpes au titre d’un contentieux tarifaire perdu. Au niveau des services déconcentrés, 493 410 € en AE et 519 829 € en CP ont permis le financement d’actions d’accompagnement à la mise en œuvre des politiques nationales en matière d’hébergement et d’accès au logement, ainsi que le financement de frais de justice suite à des référés hébergement (c’est le cas notamment de la région Rhône-Alpes et Nord-Pas-de-Calais). En 2014, 1 117 666 € en AE et 1 107 666 € en CP ont été consommés au regard des demandes reçues par les associations concernées. Au total, 143 associations ont pu bénéficier de crédits au titre de la réserve parlementaire, pour des montants allant de 1 000 € à 100 000 €.
 
@@ -1399,7 +1347,6 @@ S’agissant plus spécifiquement des dépenses de l’action 14, on note que pl
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1446,7 +1393,6 @@ P124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la je
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 Prévention de l'exclusion et insertion des personnes vulnérables ANALYSE DES COÛTS Programme n° 177 59 -->
 
 #### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -1497,7 +1443,6 @@ Objets et règles structurant la ventilation Le programme reçoit des déverseme
 - actions 10 à 16 (soutien général), 23 (personnel de soutien) du programme 124 : entre les actions 11, 12 et 14 ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention de l'exclusion et insertion des personnes vulnérables Programme n° 177 ANALYSE DES COÛTS PLR 2014 -->
 
 - action 18 (personnel contribuant aux politiques d’insertion) du programme 124 : entre les actions 11 et 14 ;
 
@@ -1527,7 +1472,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 L’écart entre les coûts directs et les dépenses directes en 2014 apparaît peu significatif sur ce programme.
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME 109 -->
 
 # Aide à l'accès au logement
 
@@ -1546,7 +1490,6 @@ L’écart entre les coûts directs et les dépenses directes en 2014 apparaît 
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1569,7 +1512,6 @@ Avec la garantie des risques locatifs (GRL), le programme participe également �
 Enfin, l’État apporte son soutien au fonctionnement des associations qui, principalement au niveau local, accompagnent les ménages dans leurs démarches relatives au logement. L’accès à une information neutre et gratuite est ainsi assuré pour tous, et cette action veille à une bonne information du public dans le domaine du logement. En 2014, dans le champ de l’information du public pour l’accès au logement, l’État a continué, en liaison avec l’Agence nationale pour l’information sur le logement (ANIL), d’apporter son soutien au fonctionnement des agences départementales d’information sur le logement (ADIL). La mission essentielle des ADIL consiste à informer le public sur toute question touchant au logement et à l’habitat. 79 départements sont pourvus d'une ADIL. Elles sont présentes à travers 120 Centres d’Information sur l’Habitat, qui proposent des consultations (téléphoniques et sur rendez-vous) ouvertes au public largement appréciées avec un excellent taux de satisfaction des usagers. Il convient de noter la relative stabilité des consultations (+0,5 %). En termes de répartition on note une croissance des consultations sur l’amélioration (liées à la rénovation énergétique) et sur le conseil aux ménages en difficultés (maintien et accès au logement, insalubrité / non décence …) Parallèlement à leur activité de conseil au public, les ADIL organisent directement ou participent à des opérations de communication sur l'actualité du logement et les différents domaines relevant de leur compétence, en direction des particuliers, des professionnels ou des relais d'information, tels les travailleurs sociaux ou les associations. Une politique de solidarité pour l’accès au logement qui nécessite une mobilisation des acteurs et une cohérence d’action
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Aide à l'accès au logement Programme n° 109 63 -->
 
 Outre les concours financiers qu’il apporte, l’État s’assure de l’efficacité de ses actions via notamment la réglementation sur les aides personnelles au logement (conditions d’octroi, barèmes), et plus généralement dans le domaine de l’accès au logement. Il veille également à la cohérence de ses actions et à leur articulation avec celles des collectivités locales et des autres acteurs du secteur.
 
@@ -1586,7 +1528,6 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 - des associations, qui participent à la mise en œuvre, au plan national comme au plan local, de la politique du logement en faveur des personnes en difficulté d’insertion (renforcement de la gouvernance par la représentation des locataires, médiation, information des ménages, prévention ou règlement des conflits entre bailleurs et locataires…). En particulier, en lien avec l’agence nationale pour l’information sur le logement (ANIL), les agences départementales d’information sur le logement (ADIL) facilitent la recherche d’un logement en accession ou location, et confortent les ménages dans leurs démarches.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l'accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1603,7 +1544,6 @@ INDICATEUR 1.1 Taux d'effort net moyen des ménages en locatif (avec charges) su
 #### INDICATEUR 3.1 Taux de satisfaction des usagers ayant consulté une association départementale pour l'information sur le logement (ADIL)
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide à l'accès au logement Programme n° 109 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1661,7 +1601,6 @@ N ;
 Pour les prévisions 2014, il a été prévu un maintien au niveau de 2013 des paramètres représentatifs de la dépense de logement (disposition prévue dans le projet de loi de finances pour 2014). De plus, suite à la révision des ressources prises en compte pour le ménage salarié, la valeur de l’indicateur est modifiée. Pour le calcul de l'aide, les ressources retenues correspondent au SMIC net fiscal de l'année N-2, et pour le calcul du taux d'effort, le SMIC net du mois de juillet de l'année considérée est comparé au loyer après déduction de l'aide
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l'accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Cet indicateur est modifié au PAP 2015.
 
@@ -1696,7 +1635,6 @@ L’indicateur mesurant l’insertion par le logement des personnes en grande di
 Cet indicateur est supprimé au PAP 2015
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide à l'accès au logement Programme n° 109 67 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1733,7 +1671,6 @@ Cet indicateur est supprimé au PAP 2015
 Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous dans leurs permanences mensuelles et par téléphone. Près de 90% des questions ont trait à l’accession, l’amélioration, la copropriété ou la location. Les questions relatives à la location sont largement majoritaires dans les visites sans rendez-vous, ce qui n’est pas le cas pour les visites avec rendez-vous. En termes de qualité, la compétence des conseillers est unanimement reconnue (supérieure à 99 %). Les informations reçues sont presque toujours jugées pertinentes, les critiques sur ce point étant l’exception (moins de 2 %). Les informations données sont en général bien comprises, moins de 1 % des consultants faisait état de difficultés à cet égard.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1776,7 +1713,6 @@ Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous da
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 69 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1811,7 +1747,6 @@ Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous da
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p070-t237 pages=70 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1831,7 +1766,6 @@ Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous da
 (*) y.c. FDC et ADP
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 71 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1862,7 +1796,6 @@ Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous da
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -1888,7 +1821,6 @@ Le chiffrage initial pour 2014 a été réalisé sur la base des seules mesures 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 73 -->
 
 <!-- tableau id=p073-t147 pages=73 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1901,7 +1833,6 @@ Le chiffrage initial pour 2014 a été réalisé sur la base des seules mesures 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1946,7 +1877,6 @@ Le projet déposé par le Gouvernement a été modifié par deux amendements :
 Par arrêté du 28 mars 2014, 120 001 € en AE=CP ont fait l’objet d’un report de crédits de 2013 sur 2014 sur le programme. Afin d’abonder les crédits destinés aux aides personnelles au logement, 18 M€ et 69,8 M€ en AE et CP ont été respectivement ouverts par la loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014 et par la loi n°2014-1655 du 29 décembre 2014 de finances rectificative pour 2014.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 75 -->
 
 <!-- tableau id=p075-t150 pages=75 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1968,7 +1898,6 @@ Compte tenu des besoins de financement au titre des dépenses d’aides personne
 - 69 828 707 € ouverts en LFR du 29 décembre 2014.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p076-t161 pages=76 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2003,7 +1932,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 77 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2051,7 +1979,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Charges du FNAL La tendance à la hausse des dépenses à la charge du FNAL constatée depuis 2011 se prolonge en 2014. Cette augmentation de la dépense à la charge du FNAL est de 246 M€ par rapport à celle envisagée lors du PAP 2014. Elle s’explique notamment par les effets de la crise économique et de l’augmentation du chômage. L’augmentation a été marquée sur l’aide personnalisée au logement (APL). La hausse observée au titre de l’allocation de logement à caractère social (ALS) a, quant à elle, été plus limitée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Recettes du FNAL La contribution provisoire des régimes sociaux (FNPF) aux recettes du FNAL a légèrement augmenté (+143 M€) par rapport aux prévisions réalisées dans le cadre du PAP, du fait de l'augmentation des prestations versées ainsi que de la clé provisoire de financement de l’APL par le FNPF.
 
@@ -2089,7 +2016,6 @@ Fraction de la réserve parlementaire votée sur l’action 1 (catégorie 64 –
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 79 -->
 
 Les crédits de l’action 2 sont destinés, d’une part, à l’Agence nationale pour l’information sur le logement (ANIL) et aux agences départementales d’information sur le logement (ADIL), et d’autre part, à d’autres associations qui concourent, sur le plan national, à la mise en œuvre des politiques du logement.
 
@@ -2112,7 +2038,6 @@ Ce soutien financier a été destiné, à hauteur de 0,68 M€, à un réseau co
 En outre, ont été autorisés au titre de la réserve parlementaire, 120 001 € dans le cadre des reports, 99 500 € conformément au vote du Parlement lors du débat budgétaire, par amendement n° 513, et 6 000 € en LFR du 8 août 2014. Ainsi 105 500 € de subventions ont été octroyés à des associations œuvrant dans le secteur du logement et choisies par les parlementaires.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p080-t162 pages=80 -->
 - **Titre** : ACTION N° 03 Garantie des risques locatifs
@@ -2143,7 +2068,6 @@ En 2014, un versement a été effectué au fonds GURL pour un montant de 8 348 0
 La réévaluation à la baisse du montant des compensations par rapport aux prévisions peut s’expliquer, en partie, par une baisse du nombre de contrats GRL en cours en 2013 (139 179 contre 158 641 en 2012) liée au retrait du principal assureur (DAS) du dispositif GRL dont les contrats ont dû être transférés en partie à d’autres assureurs. Après une légère diminution, l’activité GRL est repartie à la hausse en 2014.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Aide à l'accès au logement Programme n° 109 81 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2217,7 +2141,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Aide à l'accès au logement Programme n° 109 ANALYSE DES COÛTS PLR 2014 -->
 
 #### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -2265,7 +2188,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Aide à l'accès au logement Programme n° 109 83 -->
 
 #### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -2319,12 +2241,10 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Aide à l'accès au logement Programme n° 109 ANALYSE DES COÛTS PLR 2014 -->
 
 Les coûts pour 2014 du programme 109 s’élèvent à 5.253,3 M€, soit une baisse de 15 % par rapport aux coûts constatés en 2013 de 6.170,3 M€. La différence de 917 M€ s’explique principalement par le montant particulièrement élevé des charges à payer enregistrées en 2013, soit 782,7 M€. Il est précisé que les charges à payer du programme 109 proviennent des écritures comptables relatives au fonds national d’aide au logement (FNAL) dans le cadre des opérations de réconciliation comptable entre entités publiques. Le montant des coûts 2014 se rapproche sensiblement de celui du montant des dépenses directes s’élevant à 5.192,6 M€, lesquelles augmentent de +31,5 M€ (+0,6 %) par rapport à 2013 (5.161,1 M€).
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 135 -->
 
 # Urbanisme, territoires et amélioration de l'habitat
 
@@ -2346,7 +2266,6 @@ Les coûts pour 2014 du programme 109 s’élèvent à 5.253,3 M€, soit une ba
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2355,19 +2274,16 @@ Jean-Marc MICHEL Directeur général de l’aménagement, du logement et de la n
 Le programme « Urbanisme, territoires et amélioration de l’habitat » regroupe les crédits relatifs au logement et à la construction et ceux relatifs à l’urbanisme et à l’aménagement. Il traduit la volonté de mettre en cohérence ces différentes politiques dans l’objectif d’assurer un développement équilibré des territoires, garant de la cohésion économique et sociale de notre pays. La majeure partie de ce programme est consacrée aux aides dites « à la pierre », qui financent le logement locatif social permettant aux ménages qui ne peuvent avoir accès au parc privé (en accession et en locatif) de bénéficier d’un logement abordable. Ces aides sont accordées par les services de l’État pour les aides au logement social ; elles sont accordées par des établissements publics de coopération intercommunale et des départements lorsque ceux-ci ont conclu avec l’État une convention de délégation de compétence. Ces aides du programme sont réservées aux seuls projets réalisés en métropole, hors périmètre d’intervention de l’Agence nationale pour la rénovation urbaine (ANRU). Les aides à la pierre concernant l’outre-mer sont portées par le programme 123 « Conditions de vie outre-mer », et celles relatives à la rénovation urbaine par l’ANRU, rattachée au programme 147 « Politique de la ville ». Les aides publiques en faveur du logement reposent sur une articulation du programme 109 « Aide à l’accès au logement » qui finance la part budgétaire des aides personnelles au logement avec les trois programmes portant sur les aides à la pierre (123, 135 et 147), afin d’assurer une cohérence entre les aides à la personne et les aides à la pierre. Le programme « Urbanisme, territoires et amélioration de l’habitat » intervient également dans les domaines de l’urbanisme et de l’aménagement afin d’assurer un développement équilibré, concerté et durable des territoires. La mobilisation du foncier et l’aménagement opérationnel, premiers maillons de la chaîne de construction du logement, occupent une position clé pour atteindre l’objectif de création annuelle de 500 000 logements. Par ailleurs, la définition et la mise en œuvre de stratégies d’urbanisme s’avèrent de plus en plus complexes et longues et requièrent une grande technicité pour en maîtriser les enjeux : création ou restructuration de secteurs urbains, utilisation de foncier déjà occupé pour limiter l’étalement urbain, maîtrise de l’impact écologique de certains transports, … Dans ce cadre, l’État accompagne les collectivités dans l’exercice de cette compétence en matière d’urbanisme et d’aménagement, par une pédagogie et une animation adaptées. En 2014, le programme a mobilisé plus fortement encore les collectivités en vue d’atteindre les objectifs énoncés par le Président de la République de construire 500 000 logements par an. Les actions engagées pour la politique de la ville durable (démarches Ateliers, EcoQuartiers, RFSC, Club PLUi, EcoTerritoires Ruraux, etc.) s’inscrivent dans cette perspective, en donnant aux collectivités et aux porteurs de projet les outils pour permettre un développement durable de leurs territoires, à toutes les échelles géographiques et depuis la planification jusqu’à la mise en œuvre concrète des projets.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat RAPPORT ANNUEL DE PERFORMANCES Programme n° 135 87 -->
 
 Le programme a maintenu en 2014 sa politique de ciblage des aides à la production de logements locatifs sociaux vers les zones géographiques les plus tendues, sans pour autant, dans une perspective d’égalité des territoires, délaisser les secteurs moins tendus. Dans la continuité des années précédentes, la demande de logements locatifs (sociaux ou privés) dans les zones les plus tendues s'est fortement exprimée en 2014, dans un contexte de tensions sur les marchés de l'immobilier qui se maintiennent à un niveau élevé. Toutefois, on constate une légère diminution de 9% du nombre de logements sociaux financés par rapport à 2013. Cette baisse résulte essentiellement de la diminution du nombre de prêts locatifs sociaux (PLS), probablement due à la baisse des besoins de logements en EHPAD (établissements d’hébergements pour personnes âgées dépendantes), ce marché arrivant à saturation sur certains territoires du fait du dynamisme de construction de ces dernières années (environ 15 000 places financées par an.) Ainsi, l’année 2014 a vu la mise en chantier de 297 500 logements et le financement de 106 000 logements sociaux des différentes catégories (prêt locatif aidé d’intégration – PLAI, prêt locatif à usage social – PLUS, prêt locatif social – PLS). S’agissant de la répartition des aides destinées aux logements locatifs sociaux (PLUS, PLAI, PLS) sur le territoire, la part des zones les plus tendues (la zone A) a connu une légère hausse en 2014 (29 %) par rapport à 2013 (28 %). La part des logements financés en zone B1 a connu une augmentation très significative puisqu’on atteint 36 % en 2014 contre 32 % en 2013. Ainsi, la part cumulée de financements en zones A et B1 connaît une amélioration sensible, passant de 60 % en 2013 à 65 % en 2014. Ainsi, les zones tendues (A et B1) ont représenté, en 2014, 65 % des logements financés, contre 56 % en 2009, confirmant l’effectivité progressive du recentrage des efforts de production en faveur des zones les plus tendues. Même si en 2014 les taux de mobilité dans le parc social sont restés particulièrement bas dans ces zones, reflétant la situation actuelle de forte tension sur le parc social et le caractère captif de ses occupants, la politique de recentrage progressif permettra de réintroduire de la fluidité sur tous les segments du marché de logements sur l’ensemble du territoire, ce qui devrait se traduire par une légère hausse de la mobilité dans les zones tendues à brève échéance. Cette tendance devrait se poursuivre dans les années suivantes en raison des mises en services de nouveaux logements sociaux. Dans les zones moins tendues, un volume minimum d’agréments est maintenu quand des besoins en logements conventionnés ont été identifiés. Dans ces territoires, la production de logements locatifs sociaux ne contribue pas à augmenter la vacance du parc public ou à dégrader celle du parc privé, car l’objectif est de privilégier l’achat de logements ou d’immeubles du parc privé au travers de la procédure d’acquisition-amélioration. Ces opérations sont l’occasion de reconquérir et de revitaliser les centres-bourgs, ainsi que de lutter contre l’habitat indigne tout en rénovant thermiquement les logements et en les adaptant au vieillissement de la population. Ce type d’intervention est notamment envisagé dans le cadre de l’appel à manifestation d’intérêt relatif à la revitalisation des centre-bourgs pour lequel la liste des lauréats a été communiquée le 26 novembre 2014.
 
 L’État s’est également attaché à être le garant de la mise en œuvre du droit au logement. Dans le cadre des plans locaux d’action pour le logement et l’hébergement des personnes défavorisées (PLALHPD), les services de l’État animent et coordonnent, aux côtés des conseils généraux, l’action de l’ensemble des acteurs, publics ou privés, susceptibles de faciliter l’accès à un logement autonome des ménages qui en sont exclus pour des raisons financières et/ou sociales. Les outils de la politique de prévention des expulsions locatives se trouvent renforcés en application de la loi n° 2014-366 du 24 mars 2014 pour l’accès au logement et un urbanisme rénové avec le renforcement des commissions de coordination des actions de prévention des expulsions locatives (CCAPEX), et la réaffirmation des chartes pour la prévention de l’expulsion. Ces deux instances favorisant la cohérence des actions des différents partenaires concernés. En outre, l’État a confirmé son effort de mobilisation de l’ensemble des contingents de logements sociaux des différents réservataires. Ainsi, la récupération progressive du contingent préfectoral de logements a permis d'améliorer le nombre de relogement des ménages déclarés prioritaires et devant être logés en urgence par les commissions de médiation : 17 365 ménages ont été relogés en 2014, contre 16 779 en 2013, soit une augmentation du nombre de relogements de +3,5 % (source : DGALN, Infodalo, ménages relogés sur offre, données au 7 février 2015). Le rééquilibrage de l'offre de logements sociaux à l'échelle de la ville et de l'intercommunalité se poursuit. La mobilisation en faveur de la production de logements continue, notamment sur le territoire des communes concernées par l’application de l’article 55 de la loi relative à la solidarité et au renouvellement urbains (SRU) (plus de 48 000 logements produits sur ces territoires), ce qui est d’autant plus justifié que le nombre de demandes actives de logements sociaux sur ces territoires ne faiblit pas malgré les mises en service de logements qui ont été financés les années précédentes. Il convient en effet de noter que le nombre de logements mis en chantier ou financés ne se retrouve dans les mises en service qu’avec un décalage de un à quatre ans. Comme les années précédentes, les communes de moins de 5 % de logements sociaux n’ont pas atteint leurs objectifs de production de logements sociaux (indicateur de performance 2.1 du programme). Les actions mises en œuvre, et plus particulièrement le renforcement du dispositif opéré par la loi n° 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social et plus récemment, les outils supplémentaires mis à la disposition des préfets dans les communes carencées par la loi n° 2014-366 du 24 mars 2014 pour l'accès au logement et un urbanisme rénové, devraient progressivement améliorer la mixité sociale sur le territoire national, notamment dans les communes qui jusqu’à présent ne respectaient pas leurs obligations de production de logements locatifs sociaux. Les moyens d'intervention consacrés à l'amélioration et à l'adaptation de la qualité du parc privé ont permis d’accentuer l’effort en faveur de la lutte contre la précarité énergétique. En complément du développement de l’offre de logements, la rénovation et l’amélioration du parc existant sont fortement encouragées avec l’objectif d’atteindre le rythme de 500 000 logements rénovés par an à l’horizon 2017. Concernant l'amélioration et l'adaptation de la qualité du parc privé, la montée en charge du programme Habiter Mieux pour la rénovation énergétique des logements revalorisé en 2013 et dont les modalités d’aides ont été poursuivies en 2014 a eu une place significative au sein des priorités d’action de l’Agence nationale de l’habitat (Anah). Ainsi, 74 812 logements ont bénéficié d’interventions de l’Anah, contre 65 394  en 2013. Le nombre de subventions accordées au titre de la lutte contre l'habitat indigne et très dégradé est passé de 132,1 millions d’euros en 2013 à 133,4 en 2014. L’adaptation à la perte d’autonomie des personnes âgées et des personnes handicapées de près de 13 % de logements supplémentaires en 2014 témoigne de la place croissante de cette priorité. Dans les projets de rénovation, une attention particulière est portée à l’amélioration de l’efficacité énergétique des bâtiments. En particulier, compte tenu de la charge énergétique pesant sur les ménages et de l’impératif de réduction des émissions de gaz à effet de serre, la rénovation énergétique des logements constitue un axe fort de la politique de rénovation du parc privé et du parc public.  Les ajustements du programme « Habiter mieux », opérés dans le cadre du plan de rénovation énergétique de l’habitat (PREH) en 2013, ont créé une dynamique qui est venue accélérer le démarrage des premières années de mise en œuvre du dispositif. Pour la seconde année consécutive, les objectifs annuels ont été largement dépassés en 2014  et plus de la moitié des aides accordées par l’Agence le sont désormais en faveur de la précarité énergétique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Accompagner les collectivités sur la planification stratégique, la construction de projets stratégiques d’aménagement durable à l’échelle de grands territoires ainsi que sur la construction de la transition écologique et de la territorialisation des enjeux de long terme est une priorité portée par le programme. Dans la foulée de la promulgation de la loi ALUR, plusieurs actions ont été réalisées en 2014 visant à accompagner le déploiement des documents d’urbanisme et de planification urbaine avec un objectif d’aménagement équilibré et durable des territoires en s’assurant que ces documents permettent la mise en œuvre des politiques prioritaires de l’État : développement de l’offre de logement, préservation de l’environnement et des paysages, consommation économe de l’espace et lutte contre l'étalement urbain, prise en compte des risques. Ainsi, l’État a organisé une communication adaptée pour faire connaître les apports de la loi ALUR aux collectivités territoriales et aux partenaires : campagne de formation/information, mise en ligne et/ou publication de fiches techniques et d’un guide destiné aux élus, mobilisation des services déconcentrés. La promotion du PLU à l’échelle intercommunale a été une priorité pour faire fructifier l’impulsion donnée par la loi : productions du club PLUi sur les thèmes stratégiques de la consommation d’espace, du paysage et de la trame verte et bleue, organisation de journée de sensibilisation des élus en région, poursuite de la déclinaison du club PLUI national en clubs régionaux. L’Atelier des Territoires  est une démarche portée par le ministère depuis 2006 pour aider les territoires ayant des enjeux forts (littoral, montagne, entrées de ville, risques…) à construire un projet fédérateur et intégrateur avec toutes les parties prenantes (État, élus, porteurs de projet). La méthode s’appuie sur des équipes pluridisciplinaires  de haut niveau et un processus de travail sur le terrain avec les parties prenantes. Ses résultats sont reconnus. L’Atelier des territoires en mutation exposés aux risques engagé en 2013 s’est déroulé en 2014. Parallèlement, une démarche déconcentrée a été aussi mise en place pour diffuser les résultats des précédents ateliers sur d’autres territoires soumis aux mêmes enjeux, pour diffuser la méthode et sa logique de partenariat de projet et de mise en réseau des ingénieries locales. Autre outil d’accompagnement des collectivités, les agences d’urbanisme (AU) sont des relais des politiques nationales (PLUi, trames vertes et bleues, soutien des EcoQuartiers...) et des viviers de compétence pour participer à l’expertise externe des projets de labellisation (l’expertise EcoQuartier consiste en une triple expertise interne/externe/locale). L’apport financier de l’État aux agences d’urbanisme est venu en 2014 soutenir la présence d’outils d’étude, d’observation et d’accompagnement des projets des collectivités dans ces territoires fragiles et leur pleine utilisation dans les territoires les plus stratégiques, dans une logique de partenariat renforcé État/collectivités pour le développement des principaux ensembles urbains du pays. Pour soutenir ce travail, le ministère et la FNAU (Fédération nationale des agences d’urbanisme) ont signé en novembre 2014 un protocole de coopération fixant pour les années 2014 – 2020 les 5 axes prioritaires du partenariat entre l’État et les agences d’urbanisme en réseau. Enfin, la politique nationale Ville durable repose sur un ensemble cohérent d’outils : Label EcoQuartier, EcoCités, plan nature en ville. Plus de 770 collectivités sont membres du Club EcoQuartier. Depuis le lancement du label EcoQuartier, en fin d’année 2012, plus de 170 chartes ont été signées, marquant l’engouement toujours croissant des collectivités pour cette démarche. Concomitamment, après une première campagne de labellisation menée en 2013 ayant conduit à la remise de 13 labels EcoQuartiers et une deuxième campagne menée en 2014 ayant conduit à la remise de 19 labels EcoQuartiers, une troisième campagne de labellisation a été engagée en décembre 2014 pour être menée tout au long de l’année 2015. En 2014 a également été élaborée la première partie de la méthode nationale d’évaluation des EcoQuartiers qui sera présentée lors de la COP 21. Les directions régionales (DREAL, DRIEA et DEAL d’Outre-mer) ont poursuivi en 2014 des actions de sensibilisation, d’accompagnement et d’expertise des collectivités impliquées dans la démarche de labellisation. Ces directions jouent également un rôle fondamental dans la mise en application de la méthode d’évaluation. En 2014, la version 2 du RFSC (Reference Framework for Sustainable Cities, cadre de référence de la ville durable européenne), outil destiné à aider les villes à promouvoir et à améliorer leurs actions en matière de développement urbain durable intégré, a également été livrée. La France s’est engagée auprès des pays européens à en assurer un développement et un suivi en vue d’une large diffusion auprès des collectivités européennes. Le programme et ses opérateurs ont par ailleurs poursuivi la mise en œuvre d’opérations particulièrement complexes, techniquement ou financièrement, et participant d’enjeux nationaux. Les établissements publics d’aménagement (EPA) ont poursuivi leur action sur les opérations d’intérêt national (OIN), opérations pour lesquelles un portage par les seules collectivités locales ne serait pas de nature à permettre le développement souhaité (rythme, ampleur des transformations, prise en compte des enjeux nationaux). Certaines opérations sont arrivées en phase opérationnelle : Bordeaux, Plaine du Var, Seine-Amont, Seine-Aval, Plateau de Saclay et extension d’Euroméditerranée. L’établissement public Nord-Isère a été liquidé le 31 décembre 2014. Ainsi, ces actions doivent participer à la densification des territoires desservis par les transports en commun, en particulier autour des gares des nouvelles lignes de métro du Grand Paris Express qui vont accueillir de nouveaux quartiers dotés de tous les services urbains.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 <!-- tableau id=p090-t156 pages=90 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2397,7 +2313,6 @@ Accompagner les collectivités sur la planification stratégique, la constructio
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 91 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2430,7 +2345,6 @@ Sous-indicateur « Pression de la demande sur le logement social » Source des d
 - Dénominateur : Nombre de logements locatifs loués ou proposés à la location depuis au moins un an Les premières mises en location ne sont pas comptabilisées. Les zones A (tendues), B1, B2 et C (détendues) auxquelles l’indicateur fait référence correspondent au zonage du dispositif fiscal en faveur de l’investissement locatif (arrêté du 19 décembre 2003 modifié par l’arrêté du 29 avril 2009 puis par l’arrêté du 1er août 2014) et sont fonction de la tension du marché immobilier.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### INDICATEUR 1.2 Pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone
 
@@ -2469,7 +2383,6 @@ Sous-indicateur « Part des personnes logées parmi les personnes ayant déposé
 Ce sous-indicateur est supprimé au PLF 2015.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 93 -->
 
 Sous-indicateur « Part des personnes auxquelles une offre de logement adaptée a été faite parmi les personnes reconnues prioritaires par les commissions DALO » Sources des données : Ministère de l'égalité des territoires et du logement / DGALN Les données sont issues de l’infocentre InfoDALo alimenté par les données de l’application Comdalo, logiciel d’aide à l’instruction des recours DALO utilisé par les secrétariats de commissions de médiation. Mode de calcul : Cet indicateur est obtenu en calculant le rapport entre les nombres suivants : au numérateur (N) : Nombre de bénéficiaires logés suite à une offre (dits « logés DALO directs ») + nombre de logés indépendamment de la mise en œuvre de la décision favorable + nombre de refus d’une offre adaptée + nombre de bénéficiaires n'étant plus à loger au dénominateur (D) : Nombre de décisions de logement favorables émises par la commission. Le mode de calcul retenu pour ce sous-indicateur mesure un « flux » et non une « cohorte » et ne prend pas non plus en compte la part des personnes hébergées parmi les décisions favorables rendues pour un hébergement et les recours « logement » réorientés vers un hébergement (autre volet de la loi DALO).
 
@@ -2482,7 +2395,6 @@ S’agissant de l’indicateur relatif au taux de mobilité (indicateur 1.1.2), 
 Concernant le pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone (indicateur 1.2) celui-ci montre que les orientations gouvernementales visant à prioriser la production en faveur des zones les plus tendues ont été suivies d’effet en 2014. Bien que le résultat obtenu pour la zone A soit légèrement inférieur aux prévisions, on constate en effet une amélioration sensible par rapport aux résultats de l’année 2013. Ainsi, 65 % des logements locatifs sociaux (LLS) financés en 2014 sont situés dans les zones considérées comme tendues au sens de l’investissement locatif (A et B1) contre 60 % en 2013, avec une augmentation très significative pour la zone B1 et un maintien de la production à un rythme soutenu en zone A. La part de logements financés en zone B2 est en très légère diminution et conforme aux prévisions. Quant à la part des logements sociaux financés dans la zone C, la moins tendue, celle-ci est en baisse d’autant plus significative que le nombre de logements locatifs sociaux financés, toutes zones confondues (A, B1, B2 et C), est passé de 117 065 en 2013 à 106 414 en 2014. La production en zone moins tendues devra toutefois être maintenue à un niveau suffisant pour prendre en compte des besoins spécifiques dans les villes de moyenne importance ou dans les zones semi-rurales, notamment en développant les structures pour les personnes âgées, dont l’implantation ne correspond pas à la logique de tension du marché, ou encore en finançant des opérations d’acquisition-amélioration permettant de transformer des logements du patrimoine existant, y compris communal, en logements sociaux, et en résorbant la vacance du parc privé. L’évolution des indicateurs 1.1 et 1.2 a en outre pu être affectée par la nouvelle délimitation des zones A, B1, B2 et C introduite par l’arrêté du 1er août 2014, visant notamment un élargissement des zones A et B1. Il est à noter par ailleurs que depuis 2014 l’État ne s’appuie plus sur le zonage d’investissement locatif (A/B/C) pour prioriser les zones tendues dans la fixation des montants moyens de subvention des aides à la pierre, mais sur le coût des opérations constatés dans les plans de financement prévisionnels des opérations disponibles dans l’infocentre SISAL, référence plus adaptée à la programmation LLS.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Concernant l’indicateur relatif à la mise en œuvre du DALO (indicateur 1.3), l’augmentation de la part des personnes auxquelles une offre a été faite parmi les personnes reconnues prioritaires par les commissions de médiation s’explique par, d’une part, une diminution du nombre de décisions favorables prises en 2014 (28 047 décisions favorables ont été prises en 2014 contre 32 473 en 2013, soit une diminution de 13,6 %) et, d’autre part, par une augmentation du nombre de personnes auxquelles une offre de relogement a été faite. En effet, le nombre de bénéficiaires logés suite à une offre faite dans le cadre du DALO a progressé en 2014 (17 365) par rapport à 2013 (16 779). Par ailleurs, le nombre de bénéficiaires logés indépendamment de la mise en œuvre du DALO, de refus et de bénéficiaires dont le relogement n’est plus nécessaire sont sensiblement les mêmes en 2013 et 2014. Ainsi, la part des personnes auxquelles une offre adaptée a été faite sur le total des personnes reconnues prioritaires par les commissions DALO atteint 72 %, bien au-delà de la cible fixée à 62 %.
 
@@ -2515,7 +2427,6 @@ Source des données : Ministère du logement, de l'égalité des territoires et 
 Mode de calcul : Les communes soumises à l’article 55 de la loi SRU, hors DOM, sont réparties chaque année en 5 tranches au regard de leur taux de logements sociaux de l’année précédente. L’échéancier de réalisation des logements locatifs sociaux est découpé par période triennale à partir du 1er janvier 2002. Chaque période triennale est assortie d’un objectif de réalisation actualisé en tenant compte de l’évolution du parc de résidences principales et du parc de logements sociaux existants au terme de la période triennale. Pour les 4 dernières périodes triennales : 2014-2016, 2017-2019, 2020-2022 et 2023-2025, l’objectif triennal de chaque commune soumise sera égal au minimum, à respectivement, 25%, 33%, 50% et 100 % du déficit de logements sociaux constaté l’année précédant le début de la période triennale. L’objectif annuel moyen correspond au tiers de l’objectif triennal. L’obligation portée à 25% de logements sociaux par la loi du 18 janvier 2013 n’étant effective qu’à compter de la période triennale 2014-2016, l’indicateur n’est renseigné, pour la tranche des communes dont le taux de logements sociaux est compris entre 20% et 25%, qu’à partir de l’année 2014.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 95 -->
 
 Sous-indicateur 2.1.2 : « Taux de logements locatifs sociaux des communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi SRU), selon le taux légal (20% ou 25% applicable. »
 
@@ -2530,7 +2441,6 @@ L’ indicateur 2.1 est modifié au PLF 2015
 Les niveaux moyens d’atteinte des objectifs sont en forte baisse en 2014 et ce, quelle que soit la tranche de communes examinée. Ceci est la conséquence arithmétique de l’augmentation du taux légal de 20 % à 25 % de logements sociaux  qui a eu pour effet, pour la première fois en 2014, d’augmenter très sensiblement les objectifs de rattrapage triennaux pour la majorité des 1 081 communes concernées : 732 communes soumises à une obligation de 25 % de logements sociaux sont dans ce cas (en application des décrets n° 2013-670 et 2013-671 du 24 juillet 2013). Ces niveaux moyens cachent également une hétérogénéité de cas, la situation des communes volontaires ayant produit de nombreux logements pouvant masquer celles de communes moins dynamiques ou ayant rencontré des difficultés pour assurer un haut niveau de production. On constate également que les communes dont le taux de logements sociaux est inférieur à 5 %, ou se situant dans la tranche comprise entre 5 et 10 %, sont peu productives, confirmant une tendance observée les années précédentes. Enfin, le taux moyen de logements sociaux des communes soumises à une obligation de 20 % ou de 25 % est légèrement inférieur aux prévisions. Ceci s’explique notamment par l’augmentation du nombre de communes concernées du fait de l’augmentation de leur population, ce qui leur fait franchir le seuil de 3 500 habitants (1 500 habitants en Île-de-France), ou du fait de l’évolution de la carte intercommunale qui a pour effet de faire rentrer des EPCI et donc de nouvelles communes dans le dispositif SRU. Les communes entrant dans le dispositif disposent en général d’un taux de logements sociaux inférieur à celui des communes qui sont déjà soumises aux obligations légales. De plus, les communes qui atteignent le taux légal et sortent du dispositif font aussi baisser le taux moyen de logements sociaux.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### OBJECTIF N° 3 Améliorer et adapter la qualité du parc privé
 
@@ -2552,7 +2462,6 @@ Commentaires techniques
 Sous-indicateur « Nombre total de logements aidés par l’Anah  » Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre) Mode de calcul : l’indicateur est égal au nombre total annuel de logements aidés par l’Anah (hors RHI). Sous-indicateur «Taux de logements aidés par l’Anah en faveur de la lutte contre l’habitat indigne» Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : l’indicateur est calculé par le ratio suivant : Numérateur  :  nombre de logements subventionnés par l'Anah en faveur de la lutte contre l’habitat indigne et pour la réhabilitation de logements très dégradés (hors RHI) Dénominateur :   nombre total de logements aidés par l'Anah tous travaux confondus  (hors RHI) Sous-indicateur «Taux de logements aidés par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées » Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : l’indicateur est calculé par le ratio suivant : Numérateur :        nombre de logements subventionnés par l'Anah en vue d'une adaptation aux besoins des personnes âgées ou handicapées Dénominateur :   nombre total de logements aidés par l'Anah tous travaux confondus Sous-indicateur « Taux de logements aidés par l’Anah dans le cadre de la lutte contre la précarité énergétique » Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : l’indicateur est calculé par le ratio suivant : Numérateur :        nombre de logements aidés par l'Anah dans le cadre de la lutte contre la précarité énergétique Dénominateur :   nombre total de logements aidés par l'Anah tous travaux confondus Le nombre de logements aidés par l’Anah dans le cadre de la lutte contre la précarité énergétique désigne les logements dont le programme de travaux aidés a permis d’atteindre un gain énergétique de 25% pour les propriétaires occupants et de 35% pour les propriétaires bailleurs et les syndicats de copropriétaires. Jusqu’en 2012 inclus, l’indicateur ne prenait en compte que les logements de propriétaires occupant ayant fait l’objet de travaux subventionnés dans le cadre du programme Habiter mieux. Les prestations d’ingénierie ne sont prises en compte ni pour le nombre de logements aidés par l’Anah dans le cadre de la lutte contre la précarité énergétique, ni pour le nombre total de logements aidés par l’Anah.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 97 -->
 
 #### INDICATEUR 3.2 Pourcentage des subventions accordées par l'Anah en fonction des principales priorités
 
@@ -2575,7 +2484,6 @@ Sous-indicateur « Montant total des subventions accordées par l’Anah tous tr
 Ces indicateurs sont supprimés au PLF 2015.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2600,7 +2508,6 @@ Sources des données : Ministère du logement, de l'égalité des territoires et
 Mode de calcul : Accédant à la propriété : personne qui acquiert un logement à l’aide d’un crédit immobilier. Primo-accédant : accédant à la propriété qui n’était pas propriétaire de sa résidence principale précédente.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 99 -->
 
 Cet indicateur correspond au rapport :
 
@@ -2632,7 +2539,6 @@ La répartition, par tranche de ressources, des bénéficiaires du PTZ est relat
 À compter du 1er octobre 2014, le dispositif du PTZ a fait l’objet de modifications substantielles. Si ces évolutions ne sont pas traduites à ce jour dans les statistiques disponibles (indicateur 4.2), l’effet attendu est une augmentation du nombre de bénéficiaires, notamment parmi les ménages aux ressources moyennes. Ainsi, bien que l’aide soit également renforcée au bénéfice des plus modestes, la cible 2015 de l’indicateur fait apparaître une proportion moindre de bénéficiaires aux ressources modestes.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### OBJECTIF N° 5 Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
 
@@ -2658,7 +2564,6 @@ Mode de calcul  Les données correspondant au réalisé de l’année N sont dis
 Les résultats observés pour les années 2012, 2013 et 2014 sont proches de la cible 2015 pour la consommation énergétique globale des logements. Concernant le poste chauffage, l’indicateur montre une nette tendance à la baisse. L’atteinte des cibles reste cependant liée à la variation des consommations fortement dépendantes de la conjecture économique et de la variabilité du prix des énergies. Les données des consommations 2013 et 2014 pour le secteur résidentiel confirment cette tendance à la baisse des consommations d’énergie qui s’explique notamment par plusieurs évolutions réglementaires telles l’entrée en vigueur de la réglementation thermique « RT 2012 » au 1er janvier 2013 et la mise en place en mars 2013 du plan de rénovation énergétique de l’habitat (PREH). Conjointement, des campagnes de communication et de sensibilisation aux économies d’énergie ont été menées à l’appui de plusieurs dispositifs incitatifs encourageant les ménages à enclencher les travaux de rénovation énergétique (baisse de la TVA à 5,5 %). De plus, le projet de loi pour la transition énergétique pour une croissance verte, adopté par l’Assemblée nationale le 14 octobre 2014, introduit de nombreuses mesures permettant d’accélérer et d’amplifier les travaux de rénovation énergétique des logements. Par ailleurs, dans la continuité de l’appel à projets sur les « initiatives locales pour la rénovation énergétique », lancé en mai 2013 conjointement par le ministère du logement et de l’égalité des territoires et le ministère de l’écologie, du développement durable et de l’énergie, un « Club national des initiatives locales pour la rénovation énergétique » a été lancé en juillet 2014 par la ministre du logement et de l’égalité des territoires. Après une première rencontre sur la thématique de l’accompagnement et de la sensibilisation des ménages, une seconde rencontre réalisée en octobre 2014 portait cette fois sur la mobilisation des professionnels et des acteurs locaux pour le financement de la rénovation énergétique. À ce titre, le financement des travaux de rénovation énergétique à destination du parc privé a été amélioré et simplifié en 2014 et les outils financiers pour le parc social ont été rendus plus incitatifs avec la mise en place d’une TVA à taux réduit à 5,5 % pour tous les travaux de rénovation.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 101 -->
 
 #### OBJECTIF N° 6 Promouvoir la planification, la connaissance et le développement des territoires
 
@@ -2706,7 +2611,6 @@ DOM). Pour les DOM où il n’y a pas d’aire urbaine, ce sont directement les 
 Cet indicateur est supprimé au PAP 2015.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### INDICATEUR 6.3 Capacité d’accueil salariés et habitants sur les pôles de développement urbain d'intérêt national
 
@@ -2754,14 +2658,12 @@ Le sous-indicateur vise à chiffrer le nombre de logements créés pour 1 000 ha
 S’agissant de l’indice de maîtrise spatiale du développement urbain, (indicateur 6.1), l’année 2014 a connu un ralentissement en termes d’élaboration de plan locaux de l’urbanisme ou cartes communales compte tenu des évolutions de la carte de l’intercommunalité ainsi que de l’expectative de la loi pour l’accès au logement et un urbanisme rénové. En ce qui concerne la planification dans les territoires urbains (indicateur 6.2) l’année 2014 a vu l’approbation de 47 nouveaux SCOT devenus ainsi opposables aux documents d’urbanisme locaux (PLU, PLUi, cartes communales…). Ce nombre important est dû à l’achèvement de procédures d’élaboration de SCOT engagées depuis plusieurs années, en particulier sous l’impulsion de la loi portant engagement national pour l’environnement (ENE). Sur les façades littorales, 8 nouveaux SCOT ont été approuvés en 2014, ce qui confirme la volonté des élus de maîtriser l’aménagement de leur territoire littoral.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 103 -->
 
 En 2014, le sous-indicateur relatif à la création nette d’emplois au sein des pôles d’intérêt national (indicateur 6.3.1) est stable. Si une progression était prévue et souhaitable, car ces sites se doivent d’être des pôles d’offre économique, il convient toutefois de souligner que cette stabilité recouvre un dynamisme de ses composantes. Malgré le caractère récent de certaines opérations, les GOU voient progresser globalement l’emploi sur leurs territoires : 0,41 % avec 6 600 emplois supplémentaires en contrepoint d’une évolution parallèle de 0,5 % de la population légèrement supérieure à la progression nationale.de 0,48 %.
 
 En Île-de-France, où une légère baisse d’emploi a été constatée, on peut remarquer le dynamisme des Villes nouvelles, notamment à Sénart qui a vu ses effectifs salariés progresser de 4,2 % en un an, tout en accueillant une population supplémentaire de 2,1 %. La Défense poursuit son offre d’excellence ; en revanche sa prolongation sur le périmètre Seine-Arche marque le pas, l’évolution des nouveaux emplois ne compensant vraisemblablement pas des suppressions sur l’ensemble de la commune de Nanterre.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 L’atonie des effectifs au sein du Mantois mais surtout les baisses constatées à Poissy caractérisent l’emploi dans l’opération de Mantes Seine aval dans un environnement des Yvelines globalement plus dynamique, à l’inverse de la démographie qui enregistre les efforts effectués sur l’offre immobilière engagée à travers l’opération.
 
@@ -2786,7 +2688,6 @@ En Île-de-France, la construction dans les huit GOU franciliennes est quasi-sta
 Les projections pour 2014 avaient anticipé cette évolution en proposant un résultat prévisionnel actualisé de 6.5 logements créés pour 1000 habitants. Ce chiffre est dépassé en termes de réalisations avec 6,8 logements pour 1000 habitants, qui reste, malgré une conjoncture particulièrement défavorable, un objectif minimal à atteindre en 2015.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 105 -->
 
 #### OBJECTIF N° 7 Assurer aux usagers et aux collectivités locales, un service de qualité en privilégiant l'assistance à maîtrise d'ouvrage et l'aide aux petites communes
 
@@ -2826,7 +2727,6 @@ En ce qui concerne le respect des délais d’instruction (sous-indicateur 7.1.1
 S’agissant de l’indicateur de sécurité juridique (sous-indicateur 7.1.2), l’objectif fixé de ne pas dépasser 25 % d’annulations a été respecté alors que la réalisation de l’année 2012 était supérieure à ce seuil. L’objectif cible fixé de ne pas dépasser 25 % peut donc raisonnablement être maintenu.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2858,7 +2758,6 @@ S’agissant de l’indicateur de sécurité juridique (sous-indicateur 7.1.2), 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 107 -->
 
 <!-- tableau id=p107-t256 pages=107 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -2886,7 +2785,6 @@ S’agissant de l’indicateur de sécurité juridique (sous-indicateur 7.1.2), 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2933,7 +2831,6 @@ S’agissant de l’indicateur de sécurité juridique (sous-indicateur 7.1.2), 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 109 -->
 
 <!-- tableau id=p109-t237 pages=109 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2971,7 +2868,6 @@ S’agissant de l’indicateur de sécurité juridique (sous-indicateur 7.1.2), 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3017,7 +2913,6 @@ S’agissant de l’indicateur de sécurité juridique (sous-indicateur 7.1.2), 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 111 -->
 
 <!-- tableau id=p111-t138 pages=111 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -3054,7 +2949,6 @@ S’agissant de l’indicateur de sécurité juridique (sous-indicateur 7.1.2), 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -3110,15 +3004,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 117 -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 117 -->
 
 <!-- tableau id=p117-t387 pages=117 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -3134,7 +3025,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p118-t147 pages=118 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -3150,7 +3040,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 119 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3194,7 +3083,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Le projet déposé par le Gouvernement a été modifié par l’amendement AN n°513 du 13 décembre 2013 prévoyant une minoration, de 3,8 M€ en autorisations d’engagement et 5,8 M€ en crédits de paiement, destinée à garantir le respect de la norme de la dépense en valeur de l’État et à compenser une partie des diminutions de recettes décidées dans le cadre de l’examen de la première partie du projet de loi de finances. Un montant de 25 500 € a par ailleurs été voté au titre de la réserve parlementaire.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3259,7 +3147,6 @@ Attribution de produits Un montant de 12 343 € AE et CP a été rattaché au p
 La majorité des fonds de concours rattachés en 2014proviennent du fonds de péréquation géré par la Caisse de garantie du logement locatif social (CGLLS) en vertu de l’article L. 452-1-1 du code de la construction et de l’habitation. En 2014, les ressources de ce fonds sont constituées du produit de la taxe prévue à l’article 1609 nonies G du code général des impôts (taxe sur les plus-values immobilières élevées), d’une fraction de la cotisation additionnelle versée par les bailleurs sociaux à la CGLLS (4e alinéa de l’article L. 452-4-1 du code de la construction et de l’habitation) ainsi que d’un prélèvement sur les ressources de la CGLLS effectué en application de l’article 80 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 121 -->
 
 Un montant de 334,6 millions d’euros a ainsi été rattaché par la voie de ce fonds de concours dont :
 
@@ -3299,7 +3186,6 @@ L’ensemble de la réserve de précaution initiale du programme d’un montant 
 5 773 079 € en AE et 59 888 024 € en CP ont par ailleurs été annulés au-delà de la réserve,
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p122-t161 pages=122 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3335,7 +3221,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 123 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3348,7 +3233,6 @@ Il convient de noter que les montants mentionnés dans les tableaux de la JPE, p
 Quelques erreurs d’imputation tant en AE qu’en CP ont été relevées.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3393,7 +3277,6 @@ La consommation au sein de la catégorie subventions pour charges de service pub
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 125 -->
 
 Les montants portés dans ce tableau sont des données brutes issues de Chorus. Les AE n’ont pas fait l’objet d’un retraitement pour tenir compte des retraits d’engagement et des recyclages autorisés.
 
@@ -3418,7 +3301,6 @@ Au titre de cette action, ont également été financées sur certains territoir
 Le financement des logements locatifs sociaux a été pour partie mis en œuvre par les 112 collectivités (27 départements et 85 EPCI) délégataires en 2014, qui ont signé avec l’État une convention de délégation de compétence pour l'attribution des aides à la pierre, conformément aux articles L.301-5-1 et L.301-5-2 du code de la construction et de l’habitation (article 61 de la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales). L’activité des délégataires a représenté, en 2014, 56 % des logements locatifs sociaux financés ou agréés (60 098 logements sur les 106 414 logements au total). En masse budgétaire, s’agissant strictement du développement de l’offre nouvelle, elle représente également environ 56 % des AE consacrées au financement du logement locatif social. Dans les territoires non couverts par des délégations de compétence, l’État affecte directement les subventions aux organismes de logement social : environ 176 M€ en AE ont été attribués dans ce cadre en 2014. En outre, l’engagement entre l’État et les partenaires sociaux, membres de l’Union des entreprises et des salariés pour le logement (UESL), s’est particulièrement illustré dans le financement du logement social avec un accompagnement financier sous forme de prêts, subvention ou fonds propres, par l’UESL des opérations financées par l’État. La lettre d’engagement mutuel du 12 novembre 2012 a ainsi prévu la mobilisation de 950 M€ d’équivalent subvention par an pour accompagner l’objectif de production de 150 000 logements sociaux par an. Le programme 135 prend en charge la création des places d’hébergement et, via l’Anah, l’amélioration des structures d’hébergement, tandis que le programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » prend en charge leur fonctionnement.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 18 structures d’hébergement ont ainsi été financées en 2014 sur le programme (6 M€), représentant 487 logements. Les logements en structures d’hébergement financés en PLAI sont au nombre de 351 pour un montant de 4,1 M€ en AE dans 12 structures, tandis que ceux financés par la subvention spécifique pour le financement de places d’hébergement créée par le décret n° 2009-1293 du 26 octobre 2009 relatif au financement des résidences hôtelières à vocation sociale et à la création d’établissements d’hébergement sont au nombre de 136 pour un montant de 1,9 M€ en AE dans 6 structures. Enfin, une modalité supplémentaire de financement des structures d’hébergement, particulièrement ciblée sur les zones détendues, a été mise en place en 2011. Afin de créer des structures d’hébergement sur ces territoires, la priorité a été donnée à la transformation de logements locatifs sociaux vacants avec l’aide financière de la PALULOS. Aucune structure d’hébergement n’a été financée en PALULOS en 2014. Par ailleurs, 4 opérations de résidence hôtelière à vocation sociale (RHVS) ont été financées.
 
@@ -3460,7 +3342,6 @@ Les collectivités mettent progressivement en œuvre les schémas révisés. 10 
 En outre sont également financés sur l’action 1 les maîtrises d’œuvre urbaine et sociale (MOUS) pour les campements illicites, notamment de gens du voyage, décidées dans le cadre du plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale. Les financements engagés à ce titre en 2014 pour le compte de la délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL) sont de 1 M€ .
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 127 -->
 
 <!-- tableau id=p127-t162 pages=127 -->
 - **Titre** : ACTION N° 02 Soutien à l'accession à la propriété
@@ -3497,7 +3378,6 @@ Ces crédits correspondent aux commissions de gestion des dispositifs dont est c
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3537,7 +3417,6 @@ Les dépenses d’investissement au titre de la lutte contre l’habitat indigne
 Les travaux d’office résultant de la mise en œuvre des pouvoirs de police du préfet en matière de lutte contre le saturnisme et contre l’habitat insalubre relèvent des crédits du programme 135. Une fois ces mesures prescrites, les dépenses afférentes font l’objet d’un titre de perception émis à l’encontre des propriétaires défaillants. À ce titre, la procédure de rétablissement de crédits prévue à l’article 17 de la loi organique relative aux lois de finances (LOLF) peut être mise en œuvre afin que les dépenses engagées et payées sur le programme 135 puissent être minorées du même montant si le recouvrement est effectué l’année de la dépense ou l’année suivante. Au-delà, les sommes recouvrées sont versées au budget général. Cependant, compte tenu notamment du manque de diligence des propriétaires indélicats tenus de s’acquitter de ces montants, le recouvrement des sommes au plus tard l’année suivant la dépense ne peut pas toujours être obtenu, limitant très fortement le rétablissement des crédits au programme. En 2014, 2 % des sommes engagées ont fait l’objet d’un rétablissement de crédits sur le programme 135. Il convient toutefois de rappeler que le montant total des sommes recouvrées est supérieur au montant effectivement rétabli sur le programme 135 : les sommes recouvrées au-delà de la fin de l’année suivant la dépense sont en effet reversées au budget général.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 129 -->
 
 Le montant total de la consommation, réparti sur les dépenses de fonctionnement et d’intervention, a atteint en 2014 5,77 M€ en AE (après déduction de 0,126 M€ de crédits rétablis suite au recouvrement auprès des propriétaires indélicats) et 5,13 M€ en CP. Ces crédits ont permis à l’État de soutenir :
 
@@ -3580,7 +3459,6 @@ Les litiges relatifs à l’habitat et à la construction concernent principalem
 - à l’aide personnalisée au logement, – à l’accueil des gens du voyage, – au changement d’usage des locaux d’habitation (article L. 631-7 du code de la construction et de l’habitation) avant le transfert de cette compétence à l’autorité municipale le 1er janvier 2009, – aux indemnités dues par l’État au titre des frais irrépétibles,
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - aux obligations imposées à certaines communes en matière de création de logements sociaux (article L. 302-5 du code de la construction et de l’habitation).
 
@@ -3629,7 +3507,6 @@ Quelques chiffres pour différentes thématiques :
 - 0.35 M€ pour la thématique « bâtiment santé » et à la qualité de l’air intérieur ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 131 -->
 
 - 0,16 M€ pour l’accessibilité et pour l’adaptation de l’habitat aux personnes handicapées ;
 
@@ -3664,7 +3541,6 @@ La consommation au sein de la catégorie subventions pour charges de service pub
 Les dépenses d’intervention concernent principalement les observatoires locaux des loyers ainsi que certaines dépenses concernant la qualité de la construction (subventions à des organismes divers).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Observatoires locaux des loyers
 
@@ -3702,7 +3578,6 @@ Les crédits inscrits en LFI s’élèvent à 17,03 M€ en AE=CP (+0,16 M€ de
 Au titre du fonctionnement, les crédits inscrits en LFI s’élèvent à 12,06 M€ pour une consommation réelle de 13,66 M€ en AE et 12,85 M€ en CP. Les montants inscrits en subventions pour charges de service public correspondent à des erreurs d’imputation et relèvent des dépenses de fonctionnement autres que celles de personnel.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 133 -->
 
 Ces crédits ont permis de financer les études centrales dans le domaine du logement et de l’urbanisme, les études locales dans le domaine du logement, des actions en matière d’urbanisme du PUCA, la communication, la formation, les frais de déplacements, le fonctionnement de la Miilos, le fonctionnement des commissions DALO et une partie des dépenses d’informatique.
 
@@ -3727,7 +3602,6 @@ Les crédits d’études locales ont également contribué à la réalisation de
 La dépense s’est établie à 1,26 M€ en AE (0,81 M€ pour le logement et 0,45 M€ pour l’urbanisme) et 0,87 M€ en CP (0,49 M€ pour le logement et 0,38 M€ pour l’urbanisme). La mobilisation des crédits sur cette action est indispensable pour mieux faire connaître l’ensemble des dispositifs et de la réglementation applicable aux publics, notamment les plus fragiles. En sus de la communication institutionnelle (relations presse, communication digitale, salons, reportages vidéo et photographiques, édition de brochures…) , plusieurs actions de communication fortes ont été menées en direction à la fois du grand public et des professionnels du logement. Il s’agit de la campagne de communication sur « la rénovation énergétique de l’habitat », les mesures de la loi Alur, les élections de représentants HLM, le plan de relance de la construction et la sécurité incendie. De même, dans le domaine de l’urbanisme, en plus des actions de communication institutionnelle traditionnelles, les dépenses ont notamment porté sur la communication des projets Eco-Quartier et la valorisation des professionnels de l’urbanisme avec le Grand Prix de l’Urbanisme 2014 et le palmarès des jeunes urbanistes. Le ministère a également poursuivi les publications des collections « Projets urbains » et « Grands territoires ».
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Formations nationales et inter-régionales
 
@@ -3742,7 +3616,6 @@ L’enveloppe initiale de la mission interministérielle d’inspection du logem
 Fonctionnement de la délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL) et du Haut comité pour le logement des personnes défavorisées (HCLPD) L’enveloppe initiale pour couvrir les frais de fonctionnement de la DIHAL et du HCLPD, votée en LFI 2014, s’élève à 0,05 M€ en AE=CP. La consommation de ces crédits est retracée pour moitié en dépenses de communication et pour l’autre en dépenses d’études.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 135 -->
 
 #### Fonctionnement des commissions DALO
 
@@ -3780,7 +3653,6 @@ Les dépenses d’investissement correspondent à des dépenses d’informatique
 La consommation s’établit à 2,11 M€ en AE et 1,97 M€ en CP. L’essentiel des études et des réalisations informatiques est confié au centre de prestations et d’ingénierie informatique (CPII) du ministère.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les principaux chantiers menés en 2014 sont les suivants :
 
@@ -3793,7 +3665,6 @@ Les principaux chantiers menés en 2014 sont les suivants :
 La consommation s’établit à 1,47 M€ en AE et 2,19 M€ en CP pour le programme de maintenance et de développement des applications informatiques pour le SI ADS. En 2014, la poursuite de la modernisation des outils d’instruction du droit des sols (géo numérisation et géolocalisation, démarche en ligne, interrelations entre SI, raccordement à Chorus pour la taxe d’aménagement) a été complétée par le développement de nombreux chantiers fonctionnels et une sécurisation du SI  : - adaptations suite aux évolutions législatives de modernisation et de simplification notamment en termes d’instruction du droit des sols (réingénierie de processus et nouveau calibrage des ETP), de recalibrage de l’organisation territoriale (fusion des communes, carte intercommunale …), de simplification des procédures ; - poursuite de la réforme fiscale (TA-RAP) engagée en 2012 sur des chaînes de taxations complexes et raccordement CHORUS ; - poursuite des travaux d’Infocentre: intégration aux plates-formes ministères, nouveaux lots fonctionnels pour aboutir à un système d’information fiable et des données quantitatives et qualitatives des autorisations d’urbanisme en France ; - GeoADS (incubateur du géoportail) : compléments fonctionnels ; - Poursuite des chantiers de dématérialisation des demandes en ligne (DOC) ; - Transmission automatisée depuis les collectivités territoriales ; - Progression significative du chantier Geoportail de l’urbanisme avec la livraison de la V1 et le démarrage de la V2, l’organisation du pilotage du projet, la sensibilisation des partenaires, l’engagement d’un travail de fond avec les gestionnaires de servitudes pour permettre le déploiement sur des sites pilotes à partir de janvier 2015.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 137 -->
 
 <!-- tableau id=p137-t164 pages=137 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3838,7 +3709,6 @@ Les montants inscrits en subventions pour charges de service public corresponden
 La sous-action villes et territoires durables englobe l’ensemble des dépenses de fonctionnement de l’action urbanisme et aménagement. Les crédits inscrits en LFI s’élèvent à 7 M€ AE = CP. La consommation d’un montant de 4,04 M€ en AE et 4,99 M€ en CP est répartie entre les études locales dans le domaine de l’urbanisme, les frais de mission des architectes-conseils et paysagistes-conseils de l’État, les crédits dédiés au plan ville durable, les ateliers nationaux et l’accompagnement des collectivités dans l’élaboration des documents de planification.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ##### Observatoires et connaissance des territoires – Études locales urbanisme
 
@@ -3853,7 +3723,6 @@ Les crédits inscrits en LFI sont de 2,13 M€ AE = CP. Dans le cadre du plan «
 - des EcoCités : les crédits dépensés (0,23 M€ en AE et 0,19 M€ en CP) ont permis de poursuivre l’animation du réseau EcoCité structuré autour des collectivités lauréates et de leurs partenaires, les DREAL, la Caisse des dépôts et ses directions régionales, ainsi que le Commissariat général à l’investissement. Cette animation s’est traduite en 2014 par l’organisation d’une table-ronde sur la ville intelligente dans le cadre du salon Innovative City à Nice, le développement d’un outil web permettant une exploration des projets EcoCité et la conception d’un ouvrage dont la sortie est prévue en avril 2015. Ces crédits incluent également la prise en compte de l’assistance à maîtrise d’ouvrage choisie en toute fin d’année pour l’organisation des rencontres nationales prévues sur l’année 2015.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 139 -->
 
 ##### Ateliers nationaux et territoriaux
 
@@ -3883,7 +3752,6 @@ Un séminaire réunissant DDT et DREAL a été organisé en octobre 2014 sur l�
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La consommation négative portée dans ce tableau correspond à un retrait d’engagement juridique visant à modifier la catégorie d’imputation budgétaire. Il s’agit d’une dépense d’intervention au titre de la politique d’aménagement de l’État.
 
@@ -3916,7 +3784,6 @@ Au cours de l’exercice 2014, une partie de l’enveloppe budgétaire a permis 
 L’État intervient sur un nombre restreint de territoires stratégiques, dont cinq font à ce jour l’objet d’une opération d’intérêt national (OIN) et d’un protocole financier : la ville de Saint-Étienne, le secteur Euro Méditerranée à Marseille, le secteur de Bordeaux – Euratlantique, celui de la Plaine du Var dans les Alpes-Maritimes et le secteur d’Alzette-Belval. En 2014, l’État a versé une subvention de 1,5 M€ en AE et 3,3 M€ en CP pour le soutien de l’opération d’intérêt national (OIN) de Saint-Étienne et 2,23 M€ en AE = CP pour le soutien de l’OIN de Bordeaux – Euratlantique. S’agissant d’Euro Méditerranée, l’OIN a bénéficié d’un protocole d’extension conclu au printemps 2011 et l’État a versé à ce titre une subvention de 3,33 M€ en AE et 4,17 M€ en CP pour 2014. L’engagement de l’État sur l’OIN de la Plaine du Var a été formalisé au travers de la signature d’un protocole de partenariat début 2012. L’OIN Plaine du Var a bénéficié d’une subvention en 2014 à hauteur de 1,45 M€ en AE et 2,45 M€ en CP. Enfin, l’établissement public d’aménagement (EPA) Alzette-Belval préfiguré en 2010 et créé en mars 2012 a bénéficié d’un solde de financement de préfiguration de 0,1 M€ en AE = CP. Les EPF ont pour leur part bénéficié d’1 M€ en AE pour l’EPORA et 0,07 M€ en CP pour l’EPF Languedoc-Roussillon.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 141 -->
 
 <!-- tableau id=p141-t114 pages=141 -->
 | SOUTIEN AUX EPA/EPF | Réalisation AE | Réalisation CP |
@@ -3960,14 +3827,12 @@ Dans le cadre des actions d’accompagnement des collectivités dans leur démar
 Les crédits votés en LFI sont de 8,3 M€ AE = CP. L’État finance 52 agences d’urbanisme (toutes sauf celle de Nouvelle-Calédonie) et finance en plus de ces dernières la Mission Bassin Minier (Nord-Pas-de-Calais), association pour « l’aménagement et le développement du bassin minier Nord – Pas-de-Calais », créée sur décision du CIADT en 1998.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les subventions accordées dans ce cadre sont calculées à partir d’un barème, actualisé annuellement, qui tient compte du nombre d’habitants des communes adhérentes aux agences, directement ou par le biais d’établissements publics de coopération intercommunale dans le respect de la circulaire du 26 février 2009 relative aux agences d’urbanisme. Une nouvelle circulaire de financement, introduisant un forfait pour l’observation et des ajustements relatifs à la population et au potentiel financier, entrera en vigueur à compter de 2015. Dans la continuité du protocole précédent, le MLETR et la FNAU ont rédigé un nouveau protocole de coopération pluriannuel, signé en novembre 2014, articulé autour de 5 axes : - le relais des politiques de l’État ; - la ville durable ; - l’observation urbaine et territoriale et la prospective ; - l’ingénierie partenariale au service des territoires ; - le rôle des Agences dans le cadre européen et international.
 
 Les services déconcentrés de l’État sont chargés de veiller à l’intégration de ces cinq axes lors de la définition du programme partenarial d’activités de chacune des agences du réseau. Par ce protocole, le MLETR souhaite valoriser le rôle tenu par les agences d’urbanisme sur le territoire métropolitain et Outre-mer. Porteuses des enjeux de l’égalité des territoires, les agences viennent en soutien des services déconcentrés du ministère auprès des collectivités et sont un acteur opérationnel de la mise en œuvre des politiques publiques promues par le ministère.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 143 -->
 
 ## OPÉRATEURS
 
@@ -4005,7 +3870,6 @@ Attention : depuis 2014, la SGP est rattachée au programme 203 et non plus au p
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p144-t138 pages=144 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -4019,7 +3883,6 @@ Attention : depuis 2014, la SGP est rattachée au programme 203 et non plus au p
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 145 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4052,7 +3915,6 @@ Pour mettre en œuvre ses politiques, l’agence s’appuie sur un réseau compr
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2014 -->
 
 Le conseil d’administration de l’Anah a arrêté le montant plafond des engagements pour l’année 2014 à 502 M€ hors aides propres des collectivités non délégataires. En octobre 2014, il a augmenté ce plafond de 41 M€ afin de tenir compte de l’annonce faite par le Premier ministre, dans le cadre du plan de relance du logement, du financement de 50 000 projets de travaux de rénovation énergétique, pour des propriétaires modestes aidés par l’ANAH, en 2014. Sur la capacité totale d’engagement de 543 M€, 537,5 M€ ont été consommés dans les territoires de gestion, soit un taux de réalisation de 99 %.
 
@@ -4098,7 +3960,6 @@ Les aides aux propriétaires occupants (PO) ont porté sur la lutte contre l’h
 Concernant les propriétaires occupants, les taux de réalisation des engagements pris en 2014 traduisent en particulier la dynamique du régime des aides et du programme « Habiter mieux » : 75 % ont bénéficié d’une prime pour la rénovation énergétique.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 147 -->
 
 Le programme « Habiter Mieux » a progressé de 60 % en nombre de logements aidés par rapport à 2013. Au total, 49 831 ménages ont bénéficié des aides « Habiter mieux » en 2014. Dans ce cadre, ces ménages ont pu bénéficier des aides du Fonds d’aide à la rénovation thermique (FART) pour un montant de 179,4 M€, en complément des aides propres de l’Anah.
 
@@ -4149,7 +4010,6 @@ Concernant la résorption de l'habitat insalubre (RHI) et le traitement de l’h
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2014 -->
 
 Le compte de résultat présenté ci-dessus inclut la charge qui a été inscrite pour provisionner le montant des aides engagées par l’agence auprès de ses différents bénéficiaires et qui n’ont pas encore été versées. L’Anah, sur l’exercice 2014, a augmenté cette provision des nouveaux engagements pris (400,7 M€) et l’a diminuée des paiements ou annulations réalisés (376,8 M€), imputés sur la ligne « Ressources propres et autres ». Il en a résulté une augmentation de la provision pour engagements non soldés de 23,9 M€.
 
@@ -4187,7 +4047,6 @@ Avertissement
 Le budget de l’agence a été construit en 2014 avec un plafond de 118 ETP, conformément au plafond assigné à l’Anah en LFI 2014.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 149 -->
 
 #### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -4216,7 +4075,6 @@ Compte tenu de la dynamique du programme « Habiter mieux », les crédits ont �
 Dans un contexte de renforcement du crédit d’impôt pour la transition énergétique prévu par le projet de loi de finances pour 2015 et compte tenu de la forte dynamique du programme « Habiter Mieux » observée en 2014, il a été décidé en 2014 de redéployer les fonds non consommés du FSREH vers le FART. Ainsi, l’avenant du 19 décembre 2014 à la convention du 19 août 2013 entre l’État et l’Agence de services et de paiement (ASP) relative au programme d’investissement d’avenir et l’avenant n° 2 du 13 janvier 2015 à la convention du 14 juillet 2010 entre l’État et l’Anah ont prévu ce redéploiement. L’enveloppe du FART est donc sur la période 2010-2015 de 455 M€ (332 M€ engagés entre 2010 et 2014, et 123 M€ devant être engagés en 2015 dont 90 M€ provenant du FSREH). Parallèlement, le décret n° 2013-610 du 10 juillet 2013 a été abrogé et remplacé par le décret n° 2014-740 du 31 décembre 2014 afin de modifier le montant de base de l’aide de solidarité écologique (ASE) à compter du 1 er janvier 2015, le portant à 2 000 € pour les propriétaires occupants aux ressources très modestes et 1 600 € pour les propriétaires occupants aux ressources modestes et pour les propriétaires bailleurs.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2014 -->
 
 #### CGLLS - Caisse de garantie du logement locatif social
 
@@ -4251,7 +4109,6 @@ La commission de réorganisation de la CGLLS accorde des concours financiers des
 0,825 M€ d’aides ont été engagées au titre du fonds de soutien à l’innovation créé par l’article 119 de la loi ALUR du 24 mars 2014 ; aucun paiement n’a été réalisé sur l’exercice compte tenu de la durée liée aux actions financées et du caractère récent de la mise en place du dispositif.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 151 -->
 
 #### L’octroi de garanties a représenté un montant de 254 M€
 
@@ -4287,7 +4144,6 @@ Un montant de 30 M€ a été versé à l’Agence nationale pour la rénovation
 (1) voté
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p152-t156 pages=152 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4333,7 +4189,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 153 -->
 
 Les dépenses de personnel et frais de fonctionnement de l’établissement sont inférieures à ses ressources propres (commissions sur les garanties accordées et intérêts sur prêts). Ces frais représentent 1,78 % des dépenses de l’établissement. En 2014, la CGLLS a donc maîtrisé ses dépenses de fonctionnement et de personnel, s’inscrivant dans l’objectif de soutenabilité des finances publiques.
 
@@ -4365,7 +4220,6 @@ Attention : depuis 2014, la SGP est rattachée au programme 203 et non plus au p
 En 2014, les dépenses de la Société du Grand Paris se sont élevées à 291,9 millions d’euros, soit près du double de leur niveau de 2013, qui était de 153,3 millions d’euros.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2014 -->
 
 Les recettes se sont établies à 505 millions d’euros, également en croissance importante par rapport à l’exercice précédent (352 millions d’euros) grâce à la ré-attribution à la SGP de la dynamique des taxes affectées, conformément aux décisions prises par le Gouvernement en mars 2013 quant au financement du Nouveau Grand Paris.
 
@@ -4412,7 +4266,6 @@ En effet, d’une part, le volume des acquisitions foncières a presque doublé 
 D’autre part, la deuxième opération d’investissement, relative aux tronçons « Noisy-Champs – Saint-Denis Pleyel » et « Mairie de Saint-Ouen – Saint-Denis Pleyel » (lignes 14 nord, 16 et 17 sud), a fait l’objet d’une approbation le 4 juillet 2014 par le conseil de surveillance de la SGP. Cette approbation fait suite à celle de l’opération d’investissement Tronçon Pont-de-Sèvres – Noisy-Champs, prononcée le 15 juillet 2013. Elle concerne la réalisation de deux tronçons d’un total de 29 km et 9 gares, pour une mise en service en 2023, et a notamment vocation à assurer le désenclavement de l’est de la Seine-Saint-Denis. Cet investissement s’élève à 3,49 milliards d’euros aux conditions économiques de 2012.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 155 -->
 
 Ainsi, en 2014, 71 M€ de dépenses d’étude et d’assistance à maîtrise d’ouvrage ont été immobilisées au titre de l’opération d’investissement Tronçon Noisy-Champs – Pont-de-Sèvres et 8 M€ au titre de l’opération d’investissement Tronçons Noisy-Champs – Saint-Denis Pleyel et Mairie de Saint-Ouen – Saint-Denis Pleyel.
 
@@ -4435,7 +4288,6 @@ Ce niveau est inférieur de 20,8 millions d’euros au budget initial (c’est-�
 -Les dépenses de personnel L’effectif s’est établi à 126 ETPT, dont 122 ETPT sous plafond, conformément aux autorisations budgétaires. Les dépenses de personnel ont atteint 16,6 millions d’euros. Le décalage des dépenses de personnel par rapport au budget initial 2014 (-2,3 millions d’euros) tient presque pour moitié (1,1 millions d’euros) à un niveau de rémunération inférieur aux hypothèses budgétaires, tant en ce qui concerne les personnels en place que les nouveaux recrutements. Pour le reste, outre un taux de charges inférieur à l’hypothèse initiale, c’est aussi le rythme de recrutement même si ce décalage n’est que de 2 mois en moyenne par rapport au scénario budgétaire qui explique l’écart entre la prévision et l’exécution.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2014 -->
 
 -Les dépenses d’intervention La Société du Grand Paris contribue financièrement à des projets qui ne sont pas placés sous sa maîtrise d’ouvrage, soit : - au titre de l’enveloppe de 2 milliards d’euros de contributions exceptionnelles aux projets du plan de mobilisation de la Région ouverte dans le cadre du Nouveau Grand Paris ; - au titre du financement de l’impact du Grand Paris Express sur les réseaux existants ; - au titre de son intérêt au prolongement de la ligne 14 entre Saint-Lazare et Mairie de Saint-Ouen, qui permet de réaliser certains objectifs du réseau de transport public du Grand Paris.
 
@@ -4454,7 +4306,6 @@ Les recettes fiscales affectées pour l’année 2014 comprennent :
 - 312 millions d’euros au titre de la taxe locale sur les bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement. Le plafond pour 2014 a été relevé de 168 millions d’euros à 350 millions d’euros ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 157 -->
 
 - 117 millions d’euros au titre de la taxe spéciale d’équipement : le produit de cette taxe additionnelle aux taxes locales (taxe d’habitation, taxe sur le foncier bâti et non bâti, cotisation foncière des entreprises) est fixé à 117 millions d’euros par an ;
 
@@ -4488,7 +4339,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4550,7 +4400,6 @@ P309 Entretien des bâtiments de l’Etat
 déconcentrées
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat ANALYSE DES COÛTS Programme n° 135 159 -->
 
 <!-- tableau id=p159-t186 pages=159 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4608,7 +4457,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p160-t298 pages=160 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -4651,7 +4499,6 @@ Le programme reçoit des déversements du programme 124 « Conduite et soutien d
 - programme 309 : des effectifs totaux.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2014 Urbanisme, territoires et amélioration de l'habitat ANALYSE DES COÛTS Programme n° 135 161 -->
 
 A l’inverse, le programme déverse une partie des dépenses de l’action 05 vers le programmes 109 « Aide à l’accès au logement » et le programme 147 « Politique de la ville », pour ce dernier au titre des missions exercées par les services déconcentrés dans le domaine de la rénovation urbaine. Ces déversements correspondent :
 
@@ -4693,7 +4540,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Les coûts pour 2014 du programme 135 s’élèvent 266,1 M€, soit une baisse de 56 % par rapport aux coûts constatés en 2013 de 604,2 M€. La différence de  338,1 M€ s’explique principalement par la reprise de provisions à hauteur de 233,4 M€, dont 198,5 M€ sans réutilisation. Par ailleurs, les coûts de 2013 comportaient 153 M€ de charges à payer alors qu’elles sont en forte en baisse en 2014 à 46,5 M€, soit un écart de 106,5 M€. Les dépenses budgétaires ont atteint 514 M€ en 2014 (558,8 M€ en 2013), soit un écart par rapport aux coûts de 247,9M€ en 2014 qu’expliquent principalement d’une part les reprises de provisions, d’autre part les charges à payer de 2014 de 46,5 M€.
 
 <!-- p. 163 -->
-<!-- entete-page: PROGRAMME 147 -->
 
 # Politique de la ville
 
@@ -4717,7 +4563,6 @@ Les coûts pour 2014 du programme 135 s’élèvent 266,1 M€, soit une baisse 
 <!-- /sommaire -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4752,7 +4597,6 @@ Au niveau national, une circulaire du Premier ministre relative à la mise en œ
 - développement économique et emploi.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Politique de la ville Programme n° 147 165 -->
 
 Une instruction conjointe du ministre de la ville, de la jeunesse et des sports et de la secrétaire d’État chargée de la politique de la ville du 15 octobre 2014 complète la circulaire sur le cadrage général des contrats de ville. Un kit méthodologique et un dispositif spécifique d’accompagnement et de formation sont par ailleurs mis en place.
 
@@ -4775,7 +4619,6 @@ Des outils fiscaux ont également ciblé les quartiers de la politique de la vil
 - le maintien de la TVA à taux réduit pour les ménages accédant à la propriété d’un logement situé en zone ANRU ou dans les 500 mètres autour de cette zone, afin de développer la mixité sociale.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 #### La poursuite du programme national de rénovation urbaine et la préparation de nouvelles opérations qui mobiliseront 5 milliards d’investissement au bénéfice des quartiers avec le déploiement du nouveau programme de renouvellement urbain
 
@@ -4796,7 +4639,6 @@ Sa création doit également se traduire par des effets bénéfiques en termes d
 L’ensemble des services du CGET a d’ores et déjà été regroupé sur un site unique à Saint-Denis en décembre 2014. Toutefois, afin de sécuriser les circuits financiers et d’assurer la continuité du financement des associations de terrain, il a été décidé, dans le cadre de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, de prolonger l’ACSé jusqu’au 31 décembre 2015, date à laquelle interviendra sa dissolution définitive.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Politique de la ville Programme n° 147 167 -->
 
 <!-- tableau id=p167-t156 pages=167 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -4816,7 +4658,6 @@ L’ensemble des services du CGET a d’ores et déjà été regroupé sur un si
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4856,7 +4697,6 @@ Les régimes spécifiques d’exonérations fiscales et sociales applicables dan
 L’indicateur 1.1 renseigne la densité d’établissements (pour 1 000 habitants) par type d’activité économique. En matière de densité d’établissements exerçant une activité d’industrie et de commerce l’écart entre les ZFU et les unités urbaines qui les abritent a tendance à augmenter. La réalisation pour 2014 sera disponible en juillet 2015. Les fichiers
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 169 -->
 
 SIRENE servant à la construction de l’indicateur ne sont géoréférencés qu’une fois par an, ne permettant pas de produire des prévisions à mi-année.
 
@@ -4901,7 +4741,6 @@ Commentaires techniques
 Source des données du PRE : ACSé Taux d’individualisation des parcours de réussite éducative (PRE) : Une enquête de suivi est réalisée chaque année pour le dispositif de réussite éducative. Elle comporte un nombre important de données sur le suivi de l’activité et est renseignée par les structures financées au titre de cette mesure.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Dans le tableau ci-dessus sont comptabilisés les enfants et d’adolescents inscrits dans le dispositif de réussite éducative bénéficiant d’un accompagnement individualisé auprès d’une équipe de soutien pluridisciplinaire en mesure d’intervenir sur une conception et un accompagnement sur mesure. Pour calculer le taux d’individualisation ce nombre est rapporté au nombre total d’enfants et d’adolescents inscrits dans les parcours de réussite éducative. Les données définitives de réalisation 2014 seront disponibles avec les résultats de l’enquête 2014/2015 en septembre 2015.
 
@@ -4930,7 +4769,6 @@ Ce programme repose sur un accompagnement individuel de chaque enfant ou adolesc
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 171 -->
 
 Commentaires techniques
 
@@ -4947,7 +4785,6 @@ Source des données : ACSé Explications sur la construction de l’indicateur :
 L’ACSé et l’ANRU, opérateurs du programme, ont pour mission de traiter les quartiers les plus vulnérables et de concentrer leur action sur les secteurs présentant les caractéristiques urbaines, sociales et économiques les plus préoccupantes. Pour le PNRU, il a été décidé que l’ANRU consacrerait 70 % de son budget à la rénovation des 215 quartiers prioritaires qui concentrent les plus grandes difficultés sociales et économiques, et 25 % pour les autres quartiers qui feront l’objet d’une convention pluriannuelle (soit 342 quartiers relevant du « deuxième cercle de priorité »). Enfin, 5 % de son budget sera consacré au traitement, par opérations isolées (hors convention), des autres quartiers en ZUS. Les 215 quartiers prioritaires du PNRU sont également le cadre de la mobilisation de la dynamique « espoir banlieues », afin de coordonner l’action des opérateurs de la politique de la ville et de l’ensemble des services de l’État. Les projets portent également sur l’amélioration des transports collectifs et des déplacements, sur l’aménagement des espaces extérieurs, sur la valorisation de l’environnement, ainsi que sur la lutte contre les principales sources de nuisances que sont la pollution, le bruit ou les dangers de la circulation. La finalité est d’assurer aux habitants un environnement aussi agréable dans les ZUS que dans le reste de l’agglomération. Jusqu’en 2014, on observe une certaine stabilité de la concentration des crédits de l’ACSé vers les quartiers les plus en difficulté. Ainsi, près de 83% des crédits de l’ACSé sont concentrés sur les CUCS de priorité 1 (réalisation 2014), un chiffre comparable à celui des années précédentes et supérieur à la cible de 75 % de crédits déployés sur ces territoires. Il faut y voir la volonté, renouvelée par souci d’efficacité, d’une concentration plus grande des moyens de la politique de la ville sur les quartiers les plus en difficulté.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### OBJECTIF N° 4 Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU
 
@@ -4999,14 +4836,12 @@ Mode de calcul :
 - au dénominateur : nombre de logements programmés au titre de la réhabilitation / de la résidentialisation de 2004 au 31/12 de chaque année.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 173 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Le programme national de rénovation urbaine (PNRU) s’appuie sur des actions d’amélioration du cadre de vie visant le développement de l’offre de transports et le désenclavement des quartiers, l’aménagement des espaces extérieurs, la restructuration des équipements et des services, la valorisation de l’environnement, ainsi que la lutte contre les principales sources de nuisance que sont la pollution, le bruit ou les dangers de la circulation. L’avancement du PNRU est ici appréhendé par les indicateurs 4.1 et 4.2. Depuis 2011, le taux de couverture des démolitions par les reconstructions (indicateur 4.1) reste relativement stable (à plus de 90 %) quand le respect de la programmation pour l’habitation ne cesse de progresser, progression liée à la réalisation du programme dans le temps : les taux d’engagement des réhabilitations et des résidentialisations croissent au fur et à mesure de la réalisation du programme.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5053,7 +4888,6 @@ Le programme national de rénovation urbaine (PNRU) s’appuie sur des actions d
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 175 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5092,7 +4926,6 @@ Le programme national de rénovation urbaine (PNRU) s’appuie sur des actions d
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p176-t237 pages=176 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5120,7 +4953,6 @@ Le programme national de rénovation urbaine (PNRU) s’appuie sur des actions d
 (*) y.c. FDC et ADP
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 177 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5167,7 +4999,6 @@ Le programme national de rénovation urbaine (PNRU) s’appuie sur des actions d
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -5193,7 +5024,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^8]: 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 179 -->
 
 <!-- tableau id=p179-t173 pages=179-180 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (10)
@@ -5215,10 +5045,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 181 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5261,7 +5089,6 @@ Consécutivement à la décision prise par le CIMAP du 17 juillet 2013, la missi
 [^9]: 9 Inspection générale de l’administration, Inspection générale des affaires sociales, Inspection générale des finances, Conseil général de l’environnement et du développement durable, Rapport sur le rapprochement entre le SG CIV et l’ACSé, mai 2013
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’utilisation des crédits d’intervention du programme 147 nécessite en effet un système d’information et de gestion fiable pour assurer le suivi des paiements et des bénéficiaires des subventions. Elle repose en effet sur une forte déconcentration des décisions au niveau des préfets de département : 95 % des crédits sont gérés à cette échelle et les décisions d’attributions, le contrôle de leur utilisation et l’évaluation sont placés sous leur responsabilité. La gestion des crédits s’effectue dans le cadre d’enveloppes financières limitatives, ce qui implique un suivi en temps réel des engagements et des paiements, pour les ordonnateurs secondaires ainsi que pour le niveau central. L’organisation de l’ACSé, intégrant le maximum de contrôles dans la procédure de traitement informatique, limite le risque d’erreurs, simplifie et allège les contrôles manuels effectués aux niveaux local et national. Elle permet un suivi détaillé : -par thématique (éducation, emploi et développement économique des quartiers, par exemple) ; -par territoire (région, département, périmètre des contrats urbains de cohésion sociale jusqu’au 31 décembre 2014) ; -par bénéficiaire ou type de bénéficiaire (associations et collectivités territoriales). Elle fournit aussi un historique depuis 2007 sur l’ensemble de ces dimensions. Suite à cette décision, les travaux se sont poursuivis avec une nouvelle échéance : celle d’un basculement sous CHORUS au 1er janvier 2015. Néanmoins, au 30 juin 2014, le constat a été fait qu’un certain nombre de difficultés compromettaient la tenue de l’échéance du 1er janvier 2015. C’est pourquoi le Gouvernement a décidé:
 
@@ -5282,7 +5109,6 @@ L’utilisation des crédits d’intervention du programme 147 nécessite en eff
 - mise en place d’une régulation régionale des crédits, avec des enveloppes subdéléguées par le préfet de région aux préfets de départements, ceux-ci gérant directement ensuite leurs programmes de subventions, après examen partenarial des projets dans les instances de pilotage des contrats de ville. Cette gestion régionalisée va permettre de s’appuyer sur une gestion prise en charge par les CSP régionaux et les CPCM (centres de prestations comptables mutualisés).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 183 -->
 
 Les tâches opérationnelles de raccordement de l’outil de gestion GISPRO à CHORUS ont débuté, dans un calendrier serré, compte tenu notamment du fait que les mois de juillet et août seront neutralisés par les travaux de montée de version CHORUS SAP, qui concernent l’ensemble du système et par voie de conséquence, l’ensemble des administrations. La loi de programmation pour la ville et la cohésion urbaine du 21 février 2014 constitue désormais la base juridique de cette opération. Elle indique en son article 14 que «les activités de l'Agence nationale pour la cohésion sociale et l'égalité des chances sont transférées à l’État suivant des modalités et un calendrier, prévus par décret, au plus tard le 1er janvier 2016. A cette date, l'établissement public « Agence nationale pour la cohésion sociale et l'égalité des chances » est dissous et ses biens, droits et obligations sont transférés à l’État.»
 
@@ -5307,7 +5133,6 @@ Aucune modification de maquette n’est intervenue en 2014. Les modifications li
 Par arrêté de report du 28 mars 2014, les crédits ouverts au programme ont été augmentés de 1 200 000 € en autorisations d’engagement et 2 691 114 € en crédits de paiement. Une partie de ces crédits (1 120 000 € AE=CP) correspondait à des reports croisés en provenance des programmes 304 et 157 de la mission « Solidarité insertion et égalité des chances », versé au fonds interministériel de prévention de la délinquance (FIPD) au titre de leur contribution 2013. Cette somme a été déléguée à l’agence nationale pour la cohésion sociale et l’égalité des chances qui gère le FIPD. En autorisations d’engagement, le report de 80 000 € correspondait à un blocage technique dans Chorus qui n’a pas permis l’engagement d’une subvention pluriannuelle de fin d’année. Le solde en crédits de paiement était quant à lui destiné au financement des opérations anciennes engagées sur le programme avant la création de l’ANRU et de l’ACSé, ainsi qu’au paiement des soldes des engagements juridiques pris au titre des crédits d’études et de communication.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La loi de finances rectificative n° 2014-891 du 8 août 2014 a annulé 18 200 500 € (AE=CP) sur les crédits du programme en raison de moindres besoins sur les dispositifs d’intervention. La loi de finances rectificative n° 2014-1655 du 29 décembre 2014 a annulé 33 865 958 € en autorisations d’engagement et 21 844 469 € en crédits de paiement devenus sans emploi.
 
@@ -5349,7 +5174,6 @@ Précisions méthodologiques
 La masse salariale et le plafond d’emploi dédiés aux délégués du préfet ont été rattachés au programme 147 par amendement à la LFI 2014. Jusqu’alors, le programme 124 des ministères sociaux portait ce dispositif. Dans la mesure où les ministères sociaux ne géraient plus les moyens de fonctionnement du SG-CIV et que la gestion des délégués du préfet est désormais confiée au ministère de l’intérieur, il a été décidé de regrouper les moyens d’intervention de la politique de la ville sur le programme 147. Un décret de transfert a été effectué en fin d’année afin de rembourser en ETP et crédits les différents programmes employant des délégués du préfet. En outre,31 délégués du préfet sont mis à disposition par des établissements publics tels que la Poste, des agences régionales de santé ou encore l’Assistance Publique- Hôpitaux de Paris. Ils sont remboursés par des crédits de titre 3 obtenus après fongibilité asymétrique Le remboursement est forfaitaire (60 000€ pour un agent de catégorie A et 45 000€ pour un agent de catégorie B).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 185 -->
 
 <!-- tableau id=p185-t150 pages=185 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -5408,7 +5232,6 @@ La réalisation figurant ci-dessus ne fait pas apparaître les 286 emplois trans
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Il n’y a pas d’exécution en 2013, le programme ne disposant pas de crédits de titre 2, Un transfert a été opéré en LFI 2014 en provenance du programme 124, L’exécution 2014 ne concerne que les primes spécifiques versées aux délégués du préfet. Un décret de transfert permet le remboursement des différents programmes employant des délégués du préfet.
 
@@ -5432,7 +5255,6 @@ Il n’y a pas d’exécution en 2013, le programme ne disposant pas de crédits
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 187 -->
 
 <!-- tableau id=p187-t161 pages=187 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5468,14 +5290,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Sur le périmètre du programme 147, le montant des engagements antérieurs à 2015 présente des restes à payer à hauteur de 3 614 373 €. Ce montant comprend notamment les restes à payer relatifs au programme de rénovation des collèges dégradés pour un montant de 1 756 000 €, dont le payement est prévu jusqu’en 2016, les engagements non couverts au titre de l’ex-fonds d’intervention pour la ville (FIV) et des grands projets de ville (GPV) pour un montant de 430 836 €, les engagements juridiques de la DVCU pour un montant de 1 427 536 €. Le besoin de CP postérieurs à 2015 s’élève à 2 521 854 € dont notamment 946 400 € relatif au solde du programme de rénovation des collèges dégradés et 400 000 € correspondants aux engagements pluriannuels de la DVCU.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 189 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -5509,7 +5329,6 @@ Les moyens de cette action sont principalement mis en œuvre au travers des 497 
 Tout contrat urbain de cohésion sociale (CUCS) doit être doté d’un dispositif de direction et de conduite du projet dédié, communément appelé « équipe-projet ». Les crédits ainsi versés à l’ACSé, engagés dans le cadre de la programmation locale des CUCS, sont délégués aux préfets, qui en déterminent l’affectation en accord avec les élus, dans le cadre des priorités définies par le Gouvernement.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Concernant la répartition territoriale des crédits, la consommation des principaux départements concernés par la politique de la ville est présentée dans le tableau ci-dessous (consommation 2014 hors reports et hors adultes relais). Le ministère chargé de la ville s’attache à poursuivre la concentration des crédits vers les quartiers les plus en difficulté. Ainsi, plus de 83 % des crédits sont à destination des quartiers les plus prioritaires (CUCS de catégorie 1). Il est à noter qu’en 2014, 35,7 % des crédits départementaux de l’ACSé bénéficient aux six départements les plus prioritaires.
 
@@ -5547,7 +5366,6 @@ A / Les dispositifs de réussite éducative financés à hauteur de 72 M€ en p
 L’année 2014 a permis de développer le programme en concentrant les actions vers les quartiers prioritaires de niveau 1. Le taux d’individualisation des parcours a progressé et est porté à 71,62 %, Le financement d’actions de prise en charge collective ayant diminué, le nombre global d’enfants pris en charge a diminué en 2014. L’activité des équipes pluridisciplinaires de soutien au profit des bénéficiaires témoigne toujours d’une réactivité très importante.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 191 -->
 
 Comme en 2013, un point sur la consommation des crédits attribués au titre de l’année 2013 a été opéré en 2014 par la direction financière de l’ACSé. Un bilan complet au 31 décembre 2013 des sommes dépensées au titre de ce programme par les différentes équipes de réussite éducative, en regard des subventions accordées par tous les financeurs, a été demandé aux comptables publics de ces organismes. Sur la base de ces bilans, l’agence a demandé aux porteurs de lui rembourser la part de ces excédents lui revenant. Le total des titres ainsi émis en 2014 est de 2,8 M€. Il est constaté que les partenaires s’impliquent concrètement et financièrement avec une hausse des cofinancements entre 2013 et 2014 qui représentent maintenant 37,62 % des financements (29,7 % hors valorisation en nature).
 
@@ -5592,7 +5410,6 @@ C / Un montant de 5,01 M€ a été financé pour des actions de lutte contre l�
 D / Les 16,5 M€ restants ont permis de financer des actions comme l’accompagnement scolaire, les contrats locaux d’accompagnement à la scolarité (Clas), le dispositif École ouverte ou encore la lutte contre le décrochage scolaire et l’absentéisme. Concernant le décrochage, outre les programmes de réussite éducative qui interviennent majoritairement sur cette thématique, ce sont annuellement 2 M€ de crédits qui sont affectés à des actions de prévention et de lutte contre le décrochage scolaire.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les actions financées (environ 300 sur l’ensemble du territoire national) concernent : l’accueil en ateliers et classes relais ; des ateliers de remobilisation ; des dispositifs pour élèves exclus ou décrocheurs ; la mobilisation des parents décrocheurs, etc. Un effort significatif doit être porté sur ce sujet, en lien avec le ministère de l’éducation nationale et les programmes de réussite éducative actifs dans ce domaine.
 
@@ -5627,7 +5444,6 @@ Le marché national relatif aux diagnostics de GUP (dits « diagnostics en march
 Pour 2014, les priorités se sont portées sur les « territoires entrants » de la nouvelle géographie prioritaire, ainsi que sur les sites bénéficiant des opérations conduites au titre du programme national de rénovation urbaine (PNRU). Cette priorisation s’est opérée sur l’ensemble du territoire national hors DOM, pour lesquels la géographie prioritaire n’était pas encore définie au moment de la notification de reconduction du marché.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 193 -->
 
 4) Les moyens consacrés au volet santé des CUCS  se sont élevés à 11,3 M€ - 4,65 M€ ont été mobilisés pour le financement du programme national des ateliers santé ville (ASV). Il s’agit de soutenir l’ingénierie de la démarche locale (coordination, diagnostic, suivi, évaluation…). Fin 2014, 300 ASV actifs étaient répertoriés. Un parcours de formation a été également conçu et mis en place à l’intention des coordinateurs ASV fin 2014 ;
 
@@ -5668,7 +5484,6 @@ Afin de renforcer la logique d’insertion du dispositif, tout en améliorant la
 - organiser la mobilité des adultes-relais en fin de contrat, par la réalisation d’un bilan profes - sionnel pour tous les adultes-relais en poste depuis plus de 6 ans et l’entrée dans une dé-marche de mobilité (accompagnement, validation des acquis de l’expérience, congés indivi-duel de formation, recherche directe d’emploi …).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La mise en place de ce plan a déjà produit des effets positifs, puisqu’une large partie du retard de formation des adultes-relais a été désormais rattrapée. Ainsi, 73 % des adultes-relais ont bénéficié de formations depuis 2010 (dont pour près des deux tiers de plus de 20 heures), 27 % d’un bilan de compétences, 23 % d’un ac-compagnement à la VAE et 23 % d'une formation qualifiante. Le programme des interventions de l’ACSé, a prévu la poursuite du plan de professionnalisation, 0,5 M€ de crédits ont été mobilisés dans ce cadre pour le financement de 19 plans régionaux. 0,1 M€ sont également consacrés à l’accompagnement des structures employeurs d’adultes-relais.
 
@@ -5713,7 +5528,6 @@ Ce financement identifie également le  programme des plans territoriaux de lutt
 - l’ingénierie et l’animation de la politique de la ville dont le cofinancement des équipes projets et l’appui à l’élaboration et au suivi des contrats ville pour 7,5 M€ ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 195 -->
 
 - les centres de ressources pour 1,7 M€ ;
 
@@ -5758,7 +5572,6 @@ Sur l’ensemble du programme, 79 associations ont été financées au titre de 
 L’établissement public d’insertion de la défense (EPIDe) a été créé par l’ordonnance n° 2005-883 du 2 août 2005. Il est chargé d’assurer l’insertion sociale et professionnelle de jeunes adultes volontaires, de 18 à 25 ans, sans qualification ni emploi ou en voie de marginalisation sociale, et s’adresse notamment aux populations des zones urbaines sen-sibles. Une deuxième chance est ainsi offerte à des jeunes désireux de consacrer les efforts nécessaires à leur inclu - sion dans la vie sociale et le marché du travail. Les 18 centres de l’EPIDe, implantés dans 15 régions, ont accueilli en 2013, 3 414 jeunes, dont 37 % provenaient des quartiers en politique de la ville. À l’issue de leur passage à l’EPIDe (résultats à 12 mois), 51 % ont été insérés durablement (une formation ou un contrat de travail) dont 28 % en emploi durable (durée supérieure à 6 mois).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le coût moyen d’une place de volontaire s’élève actuellement à près de 37 400 euros par an. Le taux d’encadrement (personnel/jeunes accueillis) s’élève à 40%.
 
@@ -5791,7 +5604,6 @@ En 2014, aucun versement complémentaire n’a été effectué à Pôle Emploi p
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 197 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5833,7 +5645,6 @@ Cette subvention permet de couvrir les dépenses de personnels et le fonctionnem
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 1. Formation, accompagnement des acteurs et animation régionale et évaluation : 4,8 M€ en AE=CP
 
@@ -5875,7 +5686,6 @@ Ces crédits ont permis, notamment, de financer une expérimentation de médiati
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 199 -->
 
 #### 1. Interventions de l’ANRU : 1,5 M€ en CP
 
@@ -5888,7 +5698,6 @@ L’engagement porte sur un montant global de 6 M€ entre 2012 et 2014 pour des
 #### 3- Un retrait d’AE d’un montant de 466 341 € a été effectué en 2014. Il correspond à des clôtures d’engagement d’opérations anciennes en Île-de-France du programme de l’ex FIV et GPV ORU.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2014 -->
 
 ## OPÉRATEURS
 
@@ -5933,7 +5742,6 @@ L’engagement porte sur un montant global de 6 M€ entre 2012 et 2014 pour des
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Politique de la ville Programme n° 147 201 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5979,7 +5787,6 @@ L’écart entre les crédits « réalisation 2014 » du tableau de financement 
 (1) voté
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p202-t130 pages=202 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -6011,7 +5818,6 @@ La décision modificative DM3 entérine le budget rectificatif urgent du 19 déc
 En matière d’investissements, la prolongation d’un an de l’ACSé explique l’écart entre la prévision et l’exécution, l’essentiel des coûts d’interfaçage des circuits de paiement de l’ACSé avec Chorus étant porté sur 2015.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Politique de la ville Programme n° 147 203 -->
 
 #### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -6041,7 +5847,6 @@ Les écarts entre le tableau des dépenses par destination et le compte-financie
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2014 -->
 
 #### ANRU - Agence nationale pour la rénovation urbaine
 
@@ -6078,7 +5883,6 @@ Les projets d’internats d’excellence se sont traduits par 45 conventions plu
 Les projets relatifs au développement de la culture scientifique et technique ont fait l’objet de 23 conventions pluriannuelles signées au 31/12/2014 pour un montant cumulé d’engagement de 61 M€, soit un taux d’engagement de 61 % sur les 100 M€ affectés à cette action. Plus de 9 M€ ont été payés en 2014, ce qui porte le cumul des paiements à plus de 20 M€ à fin 2014.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Politique de la ville Programme n° 147 205 -->
 
 ##### Collèges dégradés
 
@@ -6091,7 +5895,6 @@ Des acomptes ont été payés en 2014 sur 2 opérations ainsi que le solde sur l
 ##### Chiffres clés de l’ANRU à fin 2014
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p206-t157 pages=206 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6147,7 +5950,6 @@ Trois programmes de la seconde vague des investissements d’avenir (PIA 2) ont 
 (1) voté
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Politique de la ville Programme n° 147 207 -->
 
 En 2014, l’État a versé 293 M€ à l’ANRU au titre des trois programmes du PIA 2 (Programme d’investissements d’avenir 2) confiés à cet opérateur : ces crédits étant gérés en compte de tiers, ils n’apparaissent pas au compte de résultat de l’ANRU.
 
@@ -6200,7 +6002,6 @@ Les ETPT sous plafond de l’opérateur sont supérieurs au plafond prévu en LF
 (1) Sur la base des conventions d’attribution signées.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2014 -->
 
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -6227,7 +6028,6 @@ Autorisations d’engagement
 Crédits de paiement
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Politique de la ville Programme n° 147 209 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6274,7 +6074,6 @@ P333 Moyens mutualisés des administrations
 déconcentrées
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p210-t159 pages=210 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -6328,7 +6127,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Politique de la ville Programme n° 147 211 -->
 
 <!-- tableau id=p211-t181 pages=211 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -6368,7 +6166,6 @@ Les déversements du programme 124 sont répartis entre les actions 01 à 04 :
 Les déversements nets reçus par le programme 147 représentent l’équivalent de 7,8 % de ses dépenses directes pour les rémunérations et 5,7 % de ses dépenses directes pour le soutien ministériel et interministériel. L’équilibre entre les actions du programme n’est pas fondamentalement modifié par la comptabilité d’analyse des coûts. Seul le poids de l’action 04 (rénovation urbaine) passe de 0,6 % dans les dépenses directes à 9,1 % dans les dépenses complètes, cette action étant la seule à recevoir des déversements des programmes 135, 217, 309 et 333.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLR 2014 -->
 
 #### PRÉSENTATION DES COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -6392,7 +6189,6 @@ L’écart entre coûts directs et dépenses directes en 2014 apparaît peu sign
 La diminution du montant des coûts directs entre 2013 et 2014 suit en grande partie la diminution des dépenses directes entre les deux exercices.
 
 <!-- p. 213 -->
-<!-- entete-page: PROGRAMME 337 -->
 
 # Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville
 
@@ -6410,7 +6206,6 @@ La diminution du montant des coûts directs entre 2013 et 2014 suit en grande pa
 <!-- /sommaire -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6443,7 +6238,6 @@ En gestion, l’ensemble des moyens de ce programme est transféré vers le prog
 Dans ce contexte, les indicateurs de performance du programme attachés à ces moyens sont ceux du programme 217.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 337 et de la ville 215 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6478,7 +6272,6 @@ Dans ce contexte, les indicateurs de performance du programme attachés à ces m
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6505,7 +6298,6 @@ Dans ce contexte, les indicateurs de performance du programme attachés à ces m
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 337 et de la ville 217 -->
 
 <!-- tableau id=p217-t237 pages=217 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6525,7 +6317,6 @@ Dans ce contexte, les indicateurs de performance du programme attachés à ces m
 (*) y.c. FDC et ADP
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6546,7 +6337,6 @@ Dans ce contexte, les indicateurs de performance du programme attachés à ces m
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement JUSTIFICATION AU PREMIER EURO Programme n° 337 et de la ville 219 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6587,7 +6377,6 @@ Toutefois, les travaux de comptabilité analytique des coûts du programme 217 p
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ##### Crédits de titre 2
 
@@ -6625,7 +6414,6 @@ Précisions méthodologiques
 Le programme 337 a été créé en LFI 2013 à la suite de la répartition des moyens de personnel portés en 2012 par le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » entre le ministère de l’égalité des territoires et du logement et celui de l’écologie, du développement durable et de l’énergie, à la suite de la recomposition des périmètres ministériels en mai 2012. La colonne « LFI 2014 » mentionne le plafond d’autorisation d’emplois du programme 337 du MLETR. En 2014 les crédits et les emplois du programme ont fait l’objet d’un transfert en gestion vers le programme 217. La colonne « Réalisation 2014 » ne mentionne donc pas d’effectifs.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement JUSTIFICATION AU PREMIER EURO Programme n° 337 et de la ville 221 -->
 
 #### SCHÉMA D’EMPLOIS
 
@@ -6648,7 +6436,6 @@ La consommation globale du plafond d’emplois s’élève à 93,7 % du plafond 
 La sous-consommation du plafond d’emplois de l’action 1 est liée à la mise en œuvre des réformes de l’application du droit des sols et de l’assistance technique fournie par l’État pour des raisons de solidarité et d’aménagement du territoire.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p222-t161 pages=222 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6683,7 +6470,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement JUSTIFICATION AU PREMIER EURO Programme n° 337 et de la ville 223 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6706,7 +6492,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 

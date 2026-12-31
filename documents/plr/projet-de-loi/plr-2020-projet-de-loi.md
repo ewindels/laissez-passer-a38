@@ -131,12 +131,10 @@ et par M. Olivier DUSSOPT Ministre délégué chargé des comptes publics
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 8 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Synthèse : Une mobilisation sans précédent en réponse à l’urgence sanitaire, économique et sociale, qui a permis de limiter les conséquences économiques et sociales de la crise de la Covid-19
 
@@ -151,7 +149,6 @@ Le projet de loi de règlement 2020 présente en particulier l’impact budgéta
 L’exécution 2020 a été bouleversée par la crise sanitaire, qui a nécessité une réponse économique et budgétaire d’une ampleur sans précédent de la part du Gouvernement. Celle-ci s’est traduite par l’adoption de quatre lois de finances rectificatives (LFR), dont la première présentée par le Gouvernement le 18 mars 2020, quelques jours après l’annonce du confinement et adoptée par le Parlement dès le 23 mars 2020, démontrant la réactivité de l’ensemble des acteurs face à cette situation inédite. Tous les projets de lois de finances rectificatives ont été soumis à l’examen du Haut conseil des finances publiques, dans les conditions requises par la loi organique.
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les mesures prises par l’Etat en 2020 ont été massives pour faire face à la crise économique et sanitaire, en particulier :
 
@@ -172,7 +169,6 @@ L’action menée par le Gouvernement depuis le début du quinquennat a rendu l�
 La baisse des prélèvements obligatoires initiée par le Gouvernement dès 2018 s’est poursuivie en 2020, à destination des ménages comme des entreprises. La réforme de la taxe d’habitation sur les résidences principales s’est poursuivie en 2020, avec la suppression de la dernière tranche pour 80 % des contribuables les moins aisés. Les ménages ont par ailleurs bénéficié de près de 5,0 Md€ de baisses d’impôt sur le revenu, par la réforme du barème mise en place par la loi de finances pour 2020 à partir du 1er janvier 2020. Les entreprises ont quant à elles continué de bénéficier des mesures d’allègements de cotisations sociales en contrepartie de la suppression du crédit d’impôt pour la compétitivité et l’emploi (CICE) en 2019, permettant une meilleure lisibilité des dispositifs et un allègement tangible et contemporain du coût du travail. Dans le même temps, la trajectoire de baisse du taux normal de l’impôt sur les sociétés s’est poursuivie en 2020, atteignant le seuil de 28 % avant de s’établir à 26,5 % en 2021 puis finalement arriver à sa cible de 25 % en 2022. Décidées dans l’objectif de soutenir le pouvoir d’achat des ménages et rendre l’économie française plus solide et compétitive, ces baisses de prélèvements obligatoires ont contribué à atténuer l’effet de la crise économique et sanitaire pour les ménages comme pour les entreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le Gouvernement a par ailleurs massivement soutenu les entreprises face à la crise dès le mois de mars 2020, en mettant en place, au-delà des dispositifs de soutien direct, l’accélération du traitement des remboursements et dégrèvements des principales impositions, ou encore l’octroi de capacités de modulation de paiement des acomptes et de report des échéances fiscales, en plus de la mise en place à l’automne de mesures d’exonérations de charges sociales pour les entreprises fermées à cause de la crise. Le rebond de l’économie française en 2021 sera favorisé par la baisse des impôts de production prévue par le Plan de relance, qui prévoit la réduction de moitié de la cotisation sur la valeur ajoutée des entreprises (CVAE) et des taxes foncières des établissements industriels. Cette mesure, d’un coût de 20 Md€ pour l’Etat sur 2021-2022, donnera plus de marge de manœuvre aux entreprises dans le contexte de reprise, tout en étant compensée intégralement et de façon dynamique par l’Etat aux collectivités territoriales.
 
@@ -195,7 +191,6 @@ Le Gouvernement a par ailleurs massivement soutenu les entreprises face à la cr
 ###### Le déficit public rapporté au PIB publié le 26 mars 2021 par l’Insee
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 1. Grâce à la capacité de résilience de l’économie française, la dégradation du déficit public de la France est inférieure aux prévisions
 
@@ -216,7 +211,6 @@ Le recul de la consommation (− 7,0 %) a été massif en raison des restriction
 L’investissement des entreprises a reculé de − 9,6 % sur l’ensemble de l’année, un recul moins fort que ce que la baisse de l’activité aurait suggéré, obtenu grâce à l’activité partielle et au fonds de solidarité, qui ont préservé autant que possible la situation financière des entreprises. L’action du Gouvernement et de la Banque centrale européenne a également permis de garantir un accès à la liquidité pour les entreprises, ce qui a permis d’éviter une baisse trop prononcée de l’investissement.
 
 <!-- p. 12 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les échanges extérieurs ont contribué sensiblement à la baisse du PIB, de l’ordre de - 1,4 point, du fait de la forte exposition de la France à des secteurs particulièrement touchés par les conséquences de l’épidémie, notamment le secteur aéronautique. La balance touristique de la France, habituellement fortement excédentaire, a également pâti de l’effondrement du tourisme international.
 
@@ -257,7 +251,6 @@ La révision importante par rapport à la prévision de déficit sous-jacente à
 La dette des administrations publiques au sens de Maastricht s’est établie à 115,7 % du PIB fin 2020, contre 119,8 % dans la prévision de la LFR 4 2020. Cette révision à la baisse du ratio d’endettement s’explique par les révisions favorables du solde public et un PIB moins dégradé que prévu, avec une révision de la croissance en 2020 qui s’ajoute à la révision à la hausse du niveau du PIB en 2019 par l’Insee. L’institut a ainsi également révisé à la baisse le ratio d'endettement public en 2019 (97,6 % du PIB contre 98,1 % auparavant).
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 1.5. Eléments de comparaison internationale
 
@@ -266,7 +259,6 @@ Les déficits publics en zone euro se sont fortement creusés en 2020. Selon les
 La dégradation des déficits publics et la contraction des PIB en zone euro ont provoqué une hausse substantielle des ratios de dette publique. Au niveau de la zone euro, la dette publique, qui avait diminué ces dernières années pour atteindre 86 % du PIB en 2019, devrait augmenter d’environ 15 points pour atteindre 102 % du PIB selon les prévisions d’automne de la Commission. Ces hausses de dettes publiques concernent tous les États membres de la zone euro, mais dans des proportions différentes, en raison de hausses du déficit et de chutes du PIB hétérogènes. Si l’augmentation de la dette publique devrait être de l’ordre de 10 points de PIB en Allemagne, elle serait de 25 points en Italie et en Espagne (115,7% en France).
 
 <!-- p. 14 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 2. Les comptes 2020 montrent l’ampleur de la réponse apportée par l’État à la crise
 
@@ -292,7 +284,6 @@ Les dépenses sous norme pilotable se sont établies à 285,8 Md€, en augmenta
 Enfin, le solde des comptes spéciaux connait une nette dégradation par rapport à la prévision à l’équilibre de la LFI pour 2020 (- 5,4 Md€), qui s’explique essentiellement par la mise en place de dispositifs d’avances en soutien aux acteurs économiques et aux organismes publics pour faire face à la crise sanitaire, et par la dégradation du solde du compte d’avances aux collectivités territoriales.
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Evolution des résultats 2008 à 2020 (en Md€)
 
@@ -376,7 +367,6 @@ Le résultat patrimonial de l'exercice 2020 s’établit à - 165,6 Md€, en ba
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Structure du compte de résultat  2019 -2020 (en Md€)
 
@@ -425,7 +415,6 @@ Les charges d’intervention nettes de l’État augmentent de 60,4 Md€ par ra
 - le versement d’aides exceptionnelles de solidarité aux ménages modestes et aux jeunes (+ 2,0 Md€).
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 En réponse à la crise, l’Etat a déployé une large palette de dispositifs, qui se traduisent de manière différenciée dans les comptes
 
@@ -444,7 +433,6 @@ La comptabilité générale distingue ainsi clairement entre le montant maximal 
 Par exemple, pour les prêts garantis par l’Etat (PGE), l’encours maximal autorisé est de 300 Md€ et en 2020, sont comptabilisés hors bilan, les engagements donnés au titre de la part de la dette garantie par l’Etat, représentant un total (part tirée et part non tirée) de 101,0 Md€, auxquels s’ajoutent 18 M€ au titre de l’affacturage. Au bilan, les provisions pour risques d’appel en garantie représentent 6,2 Md€. Au compte de résultat, seuls 5,3 M€ d’appels en garantie sont comptabilisés en 2020 et une commission rémunérant le garant de 360 M€ est inscrite en produits.
 
 <!-- p. 18 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 3 - les opérations de renforcement des capitaux propres et les prêts et avances aux entreprises, qui augmentent en particulier la valeur nette des immobilisations financières. Ces opérations comptabilisées en dépenses en comptabilité budgétaire représentent un enrichissement de l’actif au sens de la comptabilité patrimoniale
 
@@ -465,7 +453,6 @@ Les autres charges de fonctionnement indirect diminuent de 3,1 Md€. Cette évo
 En 2020, les charges financières nettes s’établissent à 41,7 Md€. Elles subissent une forte augmentation de 19,3 Md€ par rapport à l’exercice 2019. Cette progression résulte essentiellement de la reprise de la dette de SNCF Réseau par l’État au 1er janvier 2020, pour un montant de 25 Md€. Cela entraine la hausse des autres charges financières qui s’établissent à 28,9 Md€ au 31 décembre 2020. Les intérêts financiers s’élèvent à 37,2 Md€ et sont en diminution de 0,5 Md€ par rapport à l’exercice 2019.
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.2.2. Un bilan marqué par une forte dégradation du passif
 
@@ -530,7 +517,6 @@ Actif 2019 Actif 2020 Passif 2019 Passif 2020
 [^1]: 1 079,2 1 169,0
 
 <!-- p. 20 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Au bilan, les comptes de l’Etat pour 2020 montrent un maintien de la croissance des actifs nets de l’Etat (+89,8 Md€), qui traduit en premier lieu l’effort d’investissement de l’Etat, notamment dans le cadre des actions du plan de relance, Cette progression est ainsi principalement liée au renforcement des immobilisations financières (+ 21,0 Md€).
 
@@ -567,7 +553,6 @@ L’augmentation des provisions pour risques et charges (+ 13,2 Md€) s’expli
 - de provisions pour charges de transferts (+11,2 Md€), notamment au titre des dispositifs d’intervention déployés en réponse à la crise.
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.2.3. Un solde patrimonial meilleur que le solde budgétaire en 2020, illustrant le caractère d’investissement de certaines dépenses
 
@@ -586,7 +571,6 @@ o un premier facteur est celui des opérations notamment en réponse à la crise
 - l’incidence des opérations comptables traitées en trésorerie (- 14,6 Md€), sans impact sur le solde budgétaire, en particulier la reprise par l’État de la dette de SNCF Réseau (- 25,0 Md€) et, en sens inverse, l’étalement des primes nettes de décotes sur OAT (+ 9,8 Md€).
 
 <!-- p. 22 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.2.4. Évolution de la situation nette et poids de la dette
 
@@ -632,7 +616,6 @@ Le tableau ci-dessous illustre le poids déterminant de la dette financière de 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.2.5. Les engagements hors bilan
 
@@ -651,7 +634,6 @@ Au 31 décembre 2020, les principaux engagements hors bilan connaissant des vari
 - la dette garantie par l’État au titre des engagements pris dans le cadre d’accords bien définis : elle augmente de 114,3 Md€ pour s’établir à 319,7 Md€ en 2020, principalement du fait des dispositifs de garantie mis en œuvre aux plans national et européen en réponse à la crise sanitaire, économique et sociale, en particulier le PGE (100 Md€), la garantie de la dette de l’Unédic dans le contexte de la crise sanitaire, qui augmente de 13,5 Md€ pour s’établir à 43,6 Md€ ;
 
 <!-- p. 24 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - les autres engagements hors bilan pris dans le cadre d’accords bien définis sont principalement composés des engagements au titre de la protection des épargnants (épargne réglementée) pour 487,8 Md€, en hausse de 37,4 Md€ en 2020 en raison de la hausse de l’encours de ces produits d’épargne ;
 
@@ -668,7 +650,6 @@ Cet écart de - 3,9 Md€ s’explique de la manière suivante :
 - les « corrections en droits constatés » améliorent le solde de 3,8 Md€ mais masquent plusieurs opérations de sens contraires. L’enregistrement des dépenses de crédit d’impôt pour la compétitivité et l’emploi au moment de la reconnaissance de la créance par l’administration, et non au moment de son utilisation par les entreprises, améliorent le solde de 6,5 Md€ en 2020 : les créances constatées sont en effet résiduelles alors que les dépenses fiscales restent élevées. Par ailleurs, les dépenses ou recettes de contentieux ne sont enregistrées en comptabilité nationale qu’au moment de leur jugement définitif, après épuisement des recours. Ainsi, les paiements de l’État dans le cadre du contentieux l’opposant à l’entreprise Orange ne sont pas entièrement repris : ils sont corrigés des recettes reçues à ce titre, de 2,1 Md€, qui n’avaient pas été comptabilisées en 2013. En 2020, le produit des amendes prononcées par l’autorité de la concurrence mais ayant fait l’objet d’appels (1,8 Md€) n’est pas repris en comptabilité nationale. De même, les dépenses de l’État au titre du contentieux sur le précompte ne sont pas reprises (1,5 Md€) et améliorent le solde de comptabilité nationale en comparaison avec la comptabilité budgétaire. Enfin, un ensemble de corrections de droits constatés consiste à comptabiliser les dépenses de subventions accordées par l’État à la date de leur fait générateur et non à leur date de décaissement. En 2020, les principales dépenses de crise sont par conséquent supérieures à leur coût budgétaire : c’est le cas en particulier des aides versées par le fonds de solidarité (+ 4,5 Md€ de dépenses en comptabilité nationale en comparaison avec le coût budgétaire), des compensations des exonérations de cotisations (+ 4,0 Md€) et des allocations d’activité partielle (+0,6 Md€) ;
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - Les autres opérations non budgétaires dégradent le solde de 14,9 Md€. La reprise de dette de SNCF Réseau vis-à-vis de la caisse de la dette publique est comptabilisée en dépense et grève le déficit de 25 Md€. À l’inverse, l’enregistrement des intérêts en droits constatés améliore le solde de 10,6 Md€, principalement au titre des primes et décotes, qui sont de nouveau élevées en 2020 (9,8 Md€) et ne font pas partie du calcul du solde d’exécution budgétaire.
 
@@ -700,7 +681,6 @@ Cet écart de - 3,9 Md€ s’explique de la manière suivante :
 -182,0
 
 <!-- p. 26 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### Chiffres clés (en Md€)
 
@@ -715,7 +695,6 @@ Résultat patrimonial - 182,0
 Solde en comptabilité nationale
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 3. Une chute importante des recettes de l’Etat consécutive à la contraction de l’activité en 2020
 
@@ -761,7 +740,6 @@ IR
 2014 2015 2016 2017 2018 2019 2020
 
 <!-- p. 28 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les recettes fiscales nettes ressortent à 256,0 Md€ en 2020, en baisse de 37,0 Md€ par rapport à la loi de finances initiale. Cette nette diminution s’explique à titre principal par les effets de la crise sanitaire sur l’activité et la consommation, qui ont affecté en premier lieu les recettes d’impôts sur les sociétés et de taxe sur la valeur ajoutée.
 
@@ -778,7 +756,6 @@ l’essentiel de la baisse du rendement de la TICPE totale en 2020
 En raison des dispositifs de garantie des ressources des collectivités au titre des charges transférées, l’Etat a assumé l’essentiel de la baisse de TICPE en 2020. En effet, alors que la TICPE brute a diminué spontanément de -15% en 2020 par rapport au montant prévu en LFI, la part revenant au budget général a diminué de -38%. Ce maintien des transferts de TICPE aux collectivités territoriales résulte de la garantie constitutionnelle des droits à compensation au titre des transferts de compétences. L’Etat verse ainsi aux collectivités une part supplémentaire de TICPE en cas d’insuffisance du produit fiscal de la fraction de TICPE en fin de gestion.
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les recettes de la taxe sur la valeur ajoutée sont en moins-value de -12,2 Md€ par rapport aux prévisions de la LFI du fait de la baisse d’activité liée à la crise. L’Etat a par ailleurs transféré 45,4 Md€ de TVA à la sécurité sociale.
 
@@ -815,7 +792,6 @@ Sur moyenne période, les recettes non fiscales sont globalement stables, proche
 L’année 2020 a confirmé le fait que le niveau des recettes non-fiscales est très dépendant d’une part, des dividendes, directement liés à la situation économique, et d’autre part, des recettes exceptionnelles telles que les amendes de la concurrence.
 
 <!-- p. 30 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Évolution des recettes non fiscales de 2014 à 2020 (en Md€)
 
@@ -880,14 +856,12 @@ dont solde des comptes d'opérations monétaires
 -5,4
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le solde des comptes spéciaux s’établit en 2020 à - 5,4 Md€ en 2020, en forte dégradation par rapport à l’année 2019 (+ 4,1 Md€). L’exécution 2020 se situe par ailleurs - 5,4 Md€ en dessous de la prévision de la LFI 2020. Cette dégradation par rapport à la prévision initiale s’explique, d’une part, par la mise en place de dispositifs d’urgence dans le cadre de la crise, notamment via le CCF « Avances à divers services de l'État ou organismes gérant des services publics » (- 2,5 Md€).
 
 D’autre part, le solde du CCF « Avances aux collectivités territoriales » s’établit à un niveau très en deçà de la prévision de la LFI (- 2,8 Md€), principalement en raison de la mise en place du dispositif d’avances destinées à compenser les pertes de droits de mutation à titre onéreux (DMTO) des départements et de la diminution des recouvrements d’impôts locaux du fait de la crise sanitaire, notamment de TICPE, de CVAE et de CFE. Cette baisse des recettes du compte peut en partie s’expliquer par les possibilités de modulation et de reports de paiement des échéances fiscales accordées aux entreprises au second semestre.
 
 <!-- p. 32 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 \4. Une augmentation sans précédent des dépenses en réponse à la crise sanitaire et à ses conséquences économiques
 
@@ -922,7 +896,6 @@ Exécution 2020
 L’objectif de dépenses totales de l’État (ODETE), défini au même article, y agrège les autres dépenses, comme par exemple les dépenses d’investissements d’avenir, la charge de la dette, les prélèvements sur recettes à destination de l’Union européenne et des collectivités territoriales qui, de par leur nature, sont moins pilotables par l’action de l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.1. Les principes de gestion mis en œuvre depuis 2017 ont été maintenus malgré un impact substantiel de la crise sanitaire
 
@@ -957,7 +930,6 @@ Ecart aux
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 En conduisant à des ouvertures de crédits massives par quatre LFR, la crise a bouleversé l’exécution du budget de l’Etat. Ceci s’est notamment traduit par la révision des objectifs fixés en LFI, en cours de gestion, avec le choix d’une norme actualisée comme nouveau point de référence. Les ouvertures 2020 sont majoritairement liées à l’impact social et économique de la crise sanitaire. Ainsi, hors impact de la crise sanitaire, l’exécution courante du budget de l’Etat respecte les plafonds votés en loi de finances initiale pour 2020, les dépassements non liés à la crise ayant été financés par des économies sur les budgets ministériels.
 
@@ -988,7 +960,6 @@ Sur le périmètre de la norme de dépenses :
 In fine, l’exécution du budget de l’Etat, affectée par la crise sanitaire, s’élève à 285,8 Md€, soit une sous-exécution de -2,5 Md€ sur la norme de dépense pilotable (- 2,4 Md€ sur les crédits budgétaires des ministères) par rapport aux crédits ouverts qui porte principalement sur les crédits HT2 du budget général (-1,9 Md€) ainsi que plus marginalement sur les dépenses de personnel (-0,5 Md€).
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p035-t066 pages=35 -->
 | (en M€, hors fonds de concours et attributions de produits) | Exécution 2017 (format 2020) | Exécution 2018 (format 2020) | Exécution 2019 (format 2020) | LFI 2020 | Crédits ouverts (LFI+LFR) | Exécution 2020 | Ecart aux crédits ouverts |
@@ -1035,7 +1006,6 @@ Sur les autres dépenses, les sous-exécutions constatées par rapport aux créd
 La très grande majorité de ces sous-consommations a fait l’objet de reports de crédits sur 2021, le Parlement ayant, conformément à la LOLF, autorisé à travers le vote de l’article 102 de la loi de finances initiale pour 2021 le report intégral des crédits sur un grand nombre de programmes (cf. infra).
 
 <!-- p. 36 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.3. Les dépenses du budget de l’Etat liées à la crise sanitaire sont pour une grande partie financées par la mission « Plan d’urgence face à la crise sanitaire »
 
@@ -1068,7 +1038,6 @@ Conformément à la présentation faite par le Gouvernement dès le dépôt du P
 L’exécution de la charge de la dette s’avère, en dépit de la forte hausse du déficit, inférieure de près de - 2,4 Md€ au niveau prévu en LFI 2020 (la plus large partie de cet impact ayant été constatée dès la LFR2), les besoins de financement supplémentaires ayant été principalement couverts par des émissions de titres à taux négatif.
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.4. Une évolution des dépenses du budget général expliquée par la mobilisation de moyens sans précédent pour répondre à l’urgence
 
@@ -1093,7 +1062,6 @@ Le dispositif « Renforcement exceptionnel des participations financières de l�
 [^1]: 1 Y compris opération SNCF susmentionnée et y compris consommation des fonds de concours rattachés à la mission (en l’espèce près de 0,9 Md€ rattachés au fonds de solidarité correspondant à des versements des assureurs, d’entreprises et de plusieurs collectivités territoriales, notamment les régions).
 
 <!-- p. 38 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La consommation sur le programme 358 s’élève à 8,3 Md€, soit une sous-exécution de 11,7 Md€. Les crédits non consommés en 2020 sont reportés en 2021 afin de répondre au décalage des besoins de financement des entreprises du fait de la mobilisation d’autres outils de soutien (PGE, reports d’échéances fiscales et sociales, activité partielle…).
 
@@ -1110,7 +1078,6 @@ Lors de la reprise des mesures de restriction, notamment l’instauration du cou
 La consommation 2020 s’élève à 3,9 Md€ répartie entre 2,3 Md€ versés à l’Agence centrale des organismes de sécurité sociale (ACOSS), à la Caisse centrale de la MSA (CCMSA) ainsi qu’à l’Unédic au titre du volet « exonérations » et 1,6 Md€ versés à l’ACOSS et à la CCMSA au titre du volet « aides au paiement ». L’absence de consommation intégrale des crédits ouverts en lois de finances en 2020 s’explique, d’une part, par le délai accordé aux employeurs et travailleurs indépendants pour demander à bénéficier de ce dispositif, l’ensemble des demandes au titre des périodes d’emploi de février à mai 2020, puis d’octobre à décembre 2020 n’ayant ainsi pas encore été réalisées (et la facture définitive pour l’année 2020 générée par l’ACOSS n’étant donc pas connue en fin d’année) et, d’autre part, par le fait que les dispositifs en faveur des travailleurs indépendants au titre des cotisations dues au titre de 2020 leur bénéficieront en 2021 compte tenu des règles qui leur sont applicables.
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.5. Le plan de relance a commencé à produire des effets dès 2020
 
@@ -1147,7 +1114,6 @@ Les dispositifs de soutien à la décarbonation de l’industrie ont donné lieu
 Des dispositifs d’aide à la numérisation ont également été déployés pour rendre plus résilients nos entreprises et nos commerces.
 
 <!-- p. 40 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Enfin, les premiers renforcements des dispositifs d’aides à l’export ont été initiés pour que les entreprises françaises continuent à mener leurs travaux de prospection à l’étranger.
 
@@ -1172,7 +1138,6 @@ Hors missions « Plan d’urgence face à la crise sanitaire » et « Plan de re
 Sur la mission « Plan d’urgence face à la crise sanitaire », le montant de reports (28,8 Md€) s’explique par une sous-consommation en 2020 des crédits ouverts par les LFR suite à un calibrage prudentiel des différents dispositifs et par le fait qu’une partie de ces crédits est préemptée au titre de dépenses dont le fait générateur est en 2020 mais qui ne pourront finalement être payées qu’en 2021 du fait des délais de versement des dispositifs. Les crédits reportés ont vocation à participer à la poursuite du financement des dispositifs sur 2021 ce qui traduit la volonté du Gouvernement d’assurer la continuité du soutien apportée à l’économie et aux ménages.
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.7. Des mouvements législatifs et réglementaires plus nombreux cette année en raison de la crise sanitaire
 
@@ -1192,7 +1157,6 @@ Total des dépenses des comptes spéciaux 209 886 500 6 980 -6 480 22 125 22 125
 TOTAL GÉNÉRAL DES CRÉDITS DE PAIEMENT 555 945 6 750 6 980 -230 62 106 2 000 60 106 15 096 15 096 25 508 6 667 18 841 649 758
 
 <!-- p. 42 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La crise a bouleversé l’exécution 2020 en raison principalement des ouvertures de crédits décidées dans les quatre lois de finances rectificatives successives.
 
@@ -1223,7 +1187,6 @@ S’agissant des budgets annexes, 0,04 Md€ en AE et 0,1 Md€ en CP ont été 
 Au titre des comptes d’affectation spéciale, les LFR successives ont procédé à des ouvertures de crédits supplémentaires à hauteur de 20,5 Md€ en AE et en CP sur les missions « Participations financières de l’Etat » (20 Md€ en AE et en CP) et « Transition énergétique » (0,4 Md€ en AE et en CP). Des crédits ont également été annulés à hauteur de 7,4 Md€ en AE et en CP essentiellement sur les missions « Opérations en capital intéressant les participations financières de l’État » (5,0 Md€ en AE et en CP) et « Désendettement de l’État et d’établissements publics de l’État » (2,0 Md€ en AE et en CP).
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Enfin, au titre des comptes de concours financiers, les ouvertures se sont élevées à 7,1 Md€ en AE et en CP essentiellement sur la mission « Avances à divers services de l’État ou organismes gérant des services publics ». Les annulations (2,3 Md€ en AE et 2,0 Md€ en CP) ont porté principalement sur la mission « Avances aux collectivités territoriales » (1,5 Md€ en AE et en CP) et sur la mission « Prêts à des États étrangers » (0,7 Md€ en AE et 0,4 Md€ en CP).
 
@@ -1246,7 +1209,6 @@ Le décret n° 2020-584 du 18 mai 2020 a ouvert 284,2 M€ en AE et en CP sur le
 Le décret n°2020-1258 du 14 octobre 2020 a ouvert 92 M€ en AE et en CP sur le programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles » et 13 M€ en AE et en CP sur le programme 131 « Création » de la mission « Culture », soit au total 105 M€ au profit de la culture. Cette ouverture de crédits est intervenue à la suite de la dégradation rapide de la situation sanitaire au début de l’automne, qui a nécessité la mise en œuvre de protocoles sanitaires renforcés et qui n’était pas prévisible au moment de l’élaboration de la troisième loi de finances rectificative du 30 juillet 2020. Ces crédits visent ainsi à compenser les pertes d’exploitation liées à la persistance de mesures de distanciation conditionnant l’ouverture effective des salles de spectacle et de cinéma.
 
 <!-- p. 44 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le décret n° 2020-1472 du 27 novembre 2020 a ouvert 107 M€ en AE et en CP sur le programme 219 « Sport » de la mission « Sport, jeunesse et vie associative ». Ces crédits ont été rendus nécessaires par la dégradation rapide de la situation sanitaire au début de l’automne, impliquant la mise en œuvre de protocoles sanitaires renforcés. Ces crédits visent ainsi à compenser partiellement l’impact économique des mesures prises pour faire face à l’épidémie de Covid-19 pour le secteur professionnel sportif en France.
 
@@ -1275,7 +1237,6 @@ Le projet de loi de règlement comporte uniquement des annulations de crédits. 
 Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificatives par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilés entre le titre 2 (« Dépenses de personnel ») et les autres titres (« Autres dépenses ») est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p045-t063 pages=45 -->
 | (en M€) | Prévisions des lois de finances initiale et rectificative | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
@@ -1311,7 +1272,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p046-t063 pages=46 -->
 | Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours et attributions de produits | M odifications de crédits liées à des plus-values de recettes | Recyclage d'AE | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Consommation | Projet de loi de règlement › Ajustements de crédits › Ouvertures | Projet de loi de règlement › Ajustements de crédits › Annulations |
@@ -1333,7 +1293,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.8. Des restes à payer en hausse et des charges à payer et dettes fournisseurs qui se stabilisent
 
@@ -1380,7 +1339,6 @@ Les principales hausses se concentrent sur les missions suivantes :
 « Défense » (+4,2 Md€) Concernant la Mission Défense, la baisse des restes à payer sur le programme 212 (-1,6 Md€) s’explique par la mise en œuvre d’une nouvelle architecture budgétaire concernant les programmes d’infrastructure en 2020, auparavant tous portés par le programme 212. Ont ainsi été transférés vers le programme 178 les programmes d’infrastructure en lien avec le maintien en condition opérationnelle (MCO) et vers le programme 146 les programmes d’infrastructures liés aux programmes d’armement. Ainsi, les engagements juridiques correspondants ont été basculés avec leurs restes à payer du programme 212 vers les programmes 178 et 146.
 
 <!-- p. 48 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Par ailleurs, l’augmentation des restes à payer du programme 146 « Équipement des forces » (+1,7 Md€) est la conséquence de la poursuite en 2020 du lancement de programmes d’armement pour le renouvellement et la modernisation des équipements des forces armées à horizon 2030, conformément à la loi de programmation militaire 2019-2025. Cette progression est ainsi due notamment à l’engagement de dépenses liées aux programmes suivants : acquisition de véhicules blindés (Scorpion), lancement en réalisation des opérations AVSIMAR (avions de surveillance et d'intervention maritime) et Hawkeye (avion de guet aérien avancé embarqué), travaux de rénovation d’équipements des avions Rafale, réalisation de nouvelles versions des missiles M51 ainsi qu’au titre de soutien de la filière aéronautique, une anticipation de commandes dont l’acquisition de 3 avions A330 qui seront transformés ultérieurement en avions ravitailleurs MRTT.
 
@@ -1397,7 +1355,6 @@ Cette hausse s’explique notamment par l’accélération du passage en phase o
 « Économie» (+471 M€) L’évolution à la hausse des restes à payer de la mission « Économie » se concentre sur le programme 134 « Développement des entreprises et régulations » (+699 M€) qui porte plusieurs dispositifs du plan de relance principalement financés par des ouvertures de crédits en LFR. Ainsi, 612 M€ de restes à payer sont liées aux actions de relance, notamment le soutien à la décarbonations de l’industrie (189 M€), le soutien à la filière automobile (106 M€), et le soutien à la relocalisation tant pour les investissements territoriaux (132 M€) que pour les secteurs prioritaires (91M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les principales baisses relèvent des missions : « Investissements d'avenir » (-1,8 Md€) La baisse des restes à payer identifiée au niveau de la mission porte principalement sur les programmes 422 « Valorisation de la recherche » et 423 « Accélération de la modernisation des entreprises ».
 
@@ -1422,7 +1379,6 @@ La baisse substantielle des restes à payer sur le programme 851 s’explique pa
 S’agissant du programme 853 cette baisse correspond à la consommation de CP de ressources à condition spéciale (RCS) en 2020, qui diminuent d’autant le stock de restes à payer. Ils correspondent à des décaissements sur des projets de l’AFD adossés à cette ressource concessionnelle antérieurement à 2018. Les RCS sont consommés au fur et à mesure des décaissements. Elles correspondent à des prêts de 30 ans dont 10 ans de différé de remboursement en capital, assortis d’un taux d’intérêt de 0,25 %.
 
 <!-- p. 50 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 4.8.2. L’évolution cumulée des charges à payer et des dettes fournisseurs est en hausse de 5,2 Md€ par rapport à 2019, en raison notamment de la crise sanitaire
 
@@ -1490,7 +1446,6 @@ Milliards
 0
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Ainsi, les principales hausses se concentrent sur les missions suivantes :
 
@@ -1527,7 +1482,6 @@ Mission « Écologie, développement et mobilité durables » (+74 M€)
 La hausse des charges à payer sur cette mission relève notamment du programme 345 « Service public de l'énergie » (+87 M€). Cette augmentation résulte des calculs effectués dans le cadre du dispositif de compensation des charges du service public de l'énergie (CSPE). Les CAP ont été principalement comptabilisées sur le programme 345, la suppression du compte d'affectation spéciale (CAS) "Transition énergétique" à compter du 1er janvier 2021 ayant complexifié leur répartition entre le programme 345 et l'ancien programme 764 du CAS.
 
 <!-- p. 52 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Mission « Economie » (+54 M€)
 
@@ -1580,7 +1534,6 @@ A l’inverse, les principales baisses relèvent des missions :
 Les dettes fournisseurs représentent les dépenses pour lesquelles au 31 décembre 2020, le service fait et la facture ont été obtenus, mais la dépense n’a pas pu être payée. Ainsi, la principale hausse se concentre sur la mission suivante :
 
 <!-- p. 53 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 « Plan d’urgence face à la crise sanitaire » (+33 M€)
 
@@ -1615,7 +1568,6 @@ A périmètre courant, les dépenses de personnel du budget général de l’Eta
 A l’inverse, les dépenses de titre 2 sont en diminution aux ministères des Solidarités et de la Santé (-0,13 Md€, dont -0,09 Md€ en Hors CAS, soit -17,7%), l’Action et des comptes publics (- 0,09 Md€, dont -0,05 Md€ en hors CAS, soit -0,9%), de la Culture (-0,06 Md€, dont 0,04 Md€ en hors CAS, soit -7,5%), de l’Economie et des finances (-0,03 Md€, dont -0,02 Md€ en HCAS, soit -2,6%).
 
 <!-- p. 54 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p054-t063 pages=54 -->
 | Ministère (en M€) › Action et comptes publics Agriculture et alimentation Armées Cohésion des territoires Culture Économie et finances Éducation nationale Enseignement supérieur, recherche et innovation Europe et affaires étrangères Intérieur Justice Outre-mer Services du Premier ministre Solidarités et santé Sport Transition écologique et solidaire Travail | Total T2 HCAS › RAP 2019 › 5 890,7 1 466,8 11 985,2 18,4 498,9 744,1 46 577,9 356,8 962,0 12 409,9 3 840,1 104,9 661,9 518,4 NP 1 890,3 423,4 | Total T2 HCAS › RAP 2020 › 5 839,3 1 486,5 12 123,4 1,7 461,7 725,0 47 149,1 348,5 964,8 12 596,2 3 935,7 108,5 664,9 426,8 85,0 1 877,2 427,2 | Total T2 HCAS › Écart › -51,4 19,7 138,3 -16,7 -37,2 -19,1 571,1 -8,2 2,7 186,3 95,6 3,5 3,1 -91,5 NP -13,2 3,9 | Total T2 HCAS › Écart (en % de l'exéc. 2019) › -0,9% 1,3% 1,2% NP -7,5% -2,6% 1,2% -2,3% 0,3% 1,5% 2,5% 3,4% 0,5% -17,7% NP -0,7% 0,9% | Total T2 y.c. CAS › RAP 2019 › 8 559,4 1 998,4 20 285,2 20,4 707,0 1 004,3 66 714,5 514,6 1 129,2 19 672,0 5 576,7 154,2 845,7 715,9 NP 2 786,6 600,5 | Total T2 y.c. CAS › RAP 2020 › 8 470,2 2 017,5 20 528,9 1,7 650,1 977,1 67 614,5 505,0 1 131,4 19 957,2 5 699,3 159,5 843,3 579,5 122,6 2 762,9 600,2 | Total T2 y.c. CAS › Écart › -89,2 19,1 243,7 -18,7 -57,0 -27,2 900,0 -9,6 2,2 285,2 122,6 5,3 -2,4 -136,4 NP -23,8 -0,3 | Total T2 y.c. CAS › Écart (en % de l'exéc. 2019) › -1,0% 1,0% 1,2% NP -8,1% -2,7% 1,3% -1,9% 0,2% 1,4% 2,2% 3,5% -0,3% -19,1% NP -0,9% 0,0% |
@@ -1652,7 +1604,6 @@ Dans des proportions historiquement limitées, les principaux dépassements de l
 Dans une année marquée par une très forte incertitude, la budgétisation sincère de la masse salariale en loi de finances initiale a donc permis d’absorber les aléas, tant haussier que baissier, dans leur quasi intégralité.
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p055-t063 pages=55 -->
 | Ministère (en M€) | Exécution HCAS LFI 2020 nette FDC et HCAS ADP |  | Écart | LFI 2020 | Exécution nette FDC et ADP | Écart |
@@ -1702,7 +1653,6 @@ Progression annuelle des dépenses de T2 HCAS (BG) d'exécution à exécution à
 -0,5%
 
 <!-- p. 56 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p056-t095 pages=56 -->
 - **Titre** : 4.9.3. Une évolution des emplois qui traduit le renforcement des missions régaliennes et les adaptations rendues nécessaires par la crise sanitaire
@@ -1739,7 +1689,6 @@ Le plafond des autorisations d’emplois en loi de finances initiale pour 2020 s
 La consommation d’emplois constatée au cours de l’année 2020 s’établit à 1 923 317 ETPT y compris les budgets annexes. Elle est inférieure de 19 884 ETPT au maximum autorisé par la loi de finances initiale et la loi de finances rectificative, et en diminution de 6 995 ETPT par rapport à la consommation constatée en 2019.
 
 <!-- p. 57 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p057-t063 pages=57 -->
 | Effet des mesures de périmètre, des transferts et Mesures de des Ministère transfert corrections techniques (ETPT) (vii) | Effet des mesures de périmètre, des transferts et Mesures de des Ministère transfert corrections techniques (ETPT) (vii) | Effet des mesures de périmètre, des transferts et Mesures de des Ministère transfert corrections techniques (ETPT) (vii) | Mesures de périmètre | Corrections techniques | Impact des schémas d'emplois en 2020 (ETPT) (ix)=[(iv)-(iii)]-[(i)-(viii)]-(vii) | EAP du schéma d'emplois 2019 sur 2020 (ETPT) | Impact du schéma d'emplois 2020 en 2020 (ETPT) | Schéma d'emplois réalisé en 2019 (ETP) | Schéma d'emplois prévu en LFI 2020 (ETP) | Schéma d'emplois réalisé en 2020 (ETP) |
@@ -1782,7 +1731,6 @@ L’écart entre la consommation des emplois et le plafond d’emplois autorisé
 En 2020, la vacance sous plafond - c’est-à-dire l’écart entre les plafonds d’emplois votés par le Parlement pour chaque ministère et la consommation effective des emplois - s’établit à 1 % pour l’ensemble des ministères (BG+BA), soit 19 884 ETPT. Cette vacance sera réévaluée dans l’élaboration du PLF 2022. Les dépassements apparents sont liés aux transferts en gestion
 
 <!-- p. 58 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p058-t063 pages=58 -->
 | Ministère | Plafond d'autorisation d'emplois 2020 (LFI+LFR) (ETPT) (ii) | Consommation des emplois 2020 (ETPT) (iv) | Vacance sous plafond (ETPT) | Vacance sous plafond (en %) |
@@ -1808,7 +1756,6 @@ En 2020, la vacance sous plafond - c’est-à-dire l’écart entre les plafonds
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.10. L’Etat est désormais créancier vis-à-vis de la Sécurité sociale
 
@@ -1853,7 +1800,6 @@ Il convient par ailleurs de souligner que les dispositifs d’urgence mis en œu
 [^3]: 3 166 3 528
 
 <!-- p. 60 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.11. Une hausse des transferts financiers de l’Etat aux collectivités territoriales dans le cadre de la réponse à la crise économique et sanitaire
 
@@ -1872,7 +1818,6 @@ Enfin, afin de soutenir l’investissement local, un abondement exceptionnel de 
 Par rapport à 2017 les transferts financiers de l’État ont progressé de 12,9 Md€ (+ 13 %), principalement en raison de la hausse des dégrèvements (+ 11 Md€) et du dynamisme de la fiscalité transférée.
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Focus sur la suppression de la TH et la prise en charge des dégrèvements par l’État
 
@@ -1911,7 +1856,6 @@ Quatre prélèvements sur recettes ont été mis en place pour compenser les per
 - un PSR au profit de la collectivité de Corse (qui devrait atteindre 4,4 M€, versés en 2021).
 
 <!-- p. 62 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Au total, l’État a dépensé 576 M€ pour soutenir les recettes des collectivités locales pendant la crise au titre de ces mécanismes.
 
@@ -1955,7 +1899,6 @@ Par ailleurs, la crise économique et sanitaire a affecté le montant de TVA per
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p063-t063 pages=63 -->
 |  | Exécution 2019 | Exécution 2020 | Ecart exécution 2019-2020 |
@@ -2044,7 +1987,6 @@ Le montant du PSR-UE exécuté pour 2020 s’élève à 23,7 Md€ alors que la 
 [^15]: 15 000
 
 <!-- p. 64 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Ce ressaut en cours d’exercice de notre contribution s’explique par le nombre et la taille des budgets rectificatifs (9 au total sur l’exercice) adoptés par l’UE et tient compte des effets suivants :
 
@@ -2053,7 +1995,6 @@ Ce ressaut en cours d’exercice de notre contribution s’explique par le nombr
 - + 0,6 Md€ lié à une baisse des recettes de l’UE, principalement due à la diminution des droits de douanes collectés sous l’effet de la baisse des échanges commerciaux (impact de 545 M€). Cette variation en recettes tient également compte de l’effet des variations de taux de change, des corrections sur exercices antérieurs et du produit des amendes perçues.
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.13. Une performance budgétaire résiliente bien qu’atténuée par la crise sanitaire
 
@@ -2066,7 +2007,6 @@ La réalisation pour l’exercice 2020 fait état d’un repli, contraire à la 
 Evolution des degrés de réalisation des indicateurs de performance depuis 2007 A noter, à partir de l’exercice 2016, une simplification majeure du référentiel de performance
 
 <!-- p. 66 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le taux de données non renseignées pour les projets annuels de performance 2020 est égal à 16%, un niveau équivalent à celui de l’exercice 2019 (15%). Cette stabilité montre la capacité de résilience du dispositif de performance qui, malgré la crise sanitaire, conserve une portée informative inchangée. La part des données non renseignées dans les indicateurs de performance doit toutefois baisser pour en permettre une meilleure exploitation, et l’étude spécifique des indicateurs dont les données sont manquantes continuera de faire l’objet d’une attention particulière.
 
@@ -2077,7 +2017,6 @@ Degré de réalisation 2020 des indicateurs de performance par mission
 L’année 2020 était la dernière année du triennal concernant les cibles des indicateurs : les indicateurs devaient atteindre en 2020 les prévisions fixées par la loi de finances pour 2018.
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La maquette de performance a été relativement stable depuis la loi de finances pour 2018 : deux tiers des sous-indicateurs présents dans les rapports annuels de performance pour 2020 sont identiques à ceux inscrits dans les projets annuels de performance pour 2018.
 
@@ -2096,7 +2035,6 @@ Degré de réalisation 2020 des indicateurs de performance en fonction des cible
 projets annuels de performance 2018
 
 <!-- p. 68 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 #### DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE
 
@@ -2105,12 +2043,10 @@ projets annuels de performance 2018
 La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques et la loi organique n° 2013-906 du 11 octobre 2013 relative à la transparence de la vie publique ont modifié les dispositions de la loi organique relative aux lois de finances du 1er août 2001 concernant la loi de règlement dans ses articles 37 et 54. Articles du projet de loi : Conformément à l’article 37 modifié de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement : I A. – comprend l’article liminaire mentionné à l’article 8 de la loi organique 2012-1403 du 17 décembre 2012 précitée. I – […] arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle : article 1er. II – […] arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement : article 2. III – […] approuve le compte de résultat de l’exercice, établi à partir des ressources et des charges constatées dans les conditions prévues par l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que ses annexes : article 3. IV – Le cas échéant, la loi de règlement : 1° Ratifie les modifications apportées par décret d’avance aux crédits ouverts par la dernière loi de finances afférente à cette année : sans objet cette année ; 2° Ouvre, pour chaque programme ou dotation concerné, les crédits nécessaires pour régulariser les dépassements constatés résultant de circonstances de force majeure dûment justifiées et procède à l’annulation des crédits n’ayant été ni consommés ni reportés : articles 4 (budget général), 5 (budgets annexes), 6 (comptes spéciaux - comptes à crédits) ; 3° Majore, pour chaque compte spécial concerné, le montant du découvert autorisé au niveau du découvert constaté : article 6 (comptes spéciaux non dotés de crédits – comptes à découverts) ; 4° Arrête les soldes des comptes spéciaux non reportés sur l’exercice suivant : articles 7et 8 ; 5° Apure les profits et pertes survenus sur chaque compte spécial : cf. article 6 – IV ; V – […] peut également comporter toutes dispositions relatives à l’information et au contrôle du Parlement sur la gestion des finances publiques, ainsi qu’à la comptabilité de l’État et au régime de la responsabilité pécuniaire des agents des services publics : sans objet cette année. Annexes au projet de loi : L’article 54 de la LOLF modifié établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général et le montant des dépenses fiscales ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ; 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures ; d) La présentation des emplois effectivement rémunérés par les organismes bénéficiaires d'une subvention pour charges de service public prévue au II de l'article 5 ; e) Le montant des dépenses fiscales ; 5 – Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performances ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, une évaluation des engagements hors bilan de l’État ainsi que la liste des contrats de partenariat et des baux emphytéotiques avec leurs montants et leurs dates d’échéance. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice ; 8 – L'avis du Haut Conseil des finances publiques mentionné au I de l'article 23 de la loi organique 2012-1403 du 17 décembre 2012 précitée ; 9 – La liste des subventions versées sur proposition du Parlement au moyen de crédits ouverts dans les lois de finances afférentes à l’année concernée. Conformément à l'article 11 de la loi organique 2013-906 du 11 octobre 2013 précitée relative à la transparence de la vie publique, cette liste présente, pour chaque département, collectivité d’outre-mer et pour la Nouvelle-Calédonie : a) l’ensemble des subventions pour travaux divers d’intérêt local versées à partir de programmes relevant du ministère de l’Intérieur ; b) l’ensemble des subventions versées à des associations. Elle indique, pour chaque subvention, le nom du bénéficiaire, le montant versé, la nature du projet financé, le programme concerné et le nom du membre du Parlement, du groupe politique ou de la présidence de l’assemblée qui a proposé la subvention.
 
 <!-- p. 70 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ## ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 72 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 #### PROJET DE LOI
 
@@ -2125,7 +2061,6 @@ La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation
 Le Premier ministre, Sur le rapport du ministre de l’économie, des finances et de la relance et du ministre délégué auprès du ministre de l'économie, des finances et de la relance, chargé des comptes publics, Vu l’article 39 de la Constitution ; Vu la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances ; Décrète : Le présent projet de loi de règlement du budget et d’approbation des comptes de l’année 2020, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’économie, des finances et de la relance et le ministre délégué chargé des comptes publics, qui seront chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 74 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article liminaire Solde structurel et solde effectif de l’ensemble des administrations publiques
 
@@ -2161,7 +2096,6 @@ Conformément à l’article 3 du Traité sur la stabilité, la coordination et 
 Enfin, afin de donner plus de temps à l’évaluation parlementaire, le calendrier de dépôt du projet de loi de règlement sur 2020 est avancé. En conséquence, les données du présent article s’appuient s’agissant du PIB sur les comptes trimestriels de l’Insee, les comptes nationaux étant rendus publics au mois de mai.
 
 <!-- p. 75 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Précisions méthodologiques :
 
@@ -2186,7 +2120,6 @@ Le solde structurel et le solde des mesures exceptionnelles et temporaires sont 
 La composante conjoncturelle présentée dans l’article liminaire correspond à la différence entre le déficit exprimé en points de PIB effectif, et le solde structurel et celui des mesures exceptionnelles et temporaires exprimés en points de PIB potentiel, la dernière composante est un solde. Ainsi, les écarts entre PIB effectif et potentiel jouent au sein de la composante conjoncturelle, ce qui est légitime car l’écart entre ces deux grandeurs est de nature conjoncturelle.
 
 <!-- p. 76 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 1er Résultats du budget de l’année 2020
 
@@ -2233,7 +2166,6 @@ I – Le résultat budgétaire de l’État en 2020, hors opérations avec le Fo
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le solde budgétaire de l’exercice 2020 s’établit à - 178,1 Md€, soit une dégradation de – 84,9 Md€ par rapport à la prévision de la loi de finances initiale pour 2020 (- 93,1 Md€), établie avant que la France ne soit touchée par l’épidémie de Covid-19 mais en amélioration de 45,2 Md€ par rapport au déficit prévu par la quatrième loi de finances rectificative pour 2020 (- 223,3 Md€), notamment en raison d’une résilience meilleure qu’escomptée de l’économie française lors du deuxième confinement.
 
@@ -2256,7 +2188,6 @@ La dégradation du solde, qui atteint un niveau sans précédent en 2020, s’ex
 - le solde des comptes spéciaux connaît une nette dégradation, de 5,4 Md€, par rapport à la prévision à l’équilibre de la LFI pour 2020. Elle s’explique essentiellement par la mise en place de dispositifs d’avances en soutien aux acteurs économiques et aux organismes publics pour faire face à la crise sanitaire, et par la dégradation du solde du compte d’avances aux collectivités territoriales.
 
 <!-- p. 78 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 2 Tableau de financement de l’année 2020
 
@@ -2293,7 +2224,6 @@ Le montant définitif des ressources et des charges de trésorerie ayant concour
 l'innovation et l'industrie (FII) ne remplissait pas les critères d’un passif de trésorerie, la variation des dépôts des correspondants en 2020 intègre une baisse de 1,6 Md€ correspondant à la régularisation du versement de l’Etat en 2018 jusqu’ici considéré comme un dépôt de correspondant. Cette régularisation qui diminue les ressources de financement, sans flux de trésorerie associé, est compensée par une diminution de 1,6 Md€ des besoins de financement, portée par la ligne « autres besoins de trésorerie ». Cette régularisation est effectuée dans le tableau de financement 2020, à défaut de pouvoir reprendre le tableau de financement 2018, déjà voté en loi de règlement. A noter que, dans le compte général de l’Etat, cette régularisation est rétroactivement effectuée dès 2018 et n’apparaît donc pas dans les comptes pour 2020. Un TFE cohérent avec le CGE 2020 ferait donc apparaître un besoin et des ressources de financement de 311,125 Md€, des autres besoins de trésorerie de -5,286 Md€ et une variation des dépôts des correspondants de 29,406 Md€.
 
 <!-- p. 79 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs :
 
@@ -2316,7 +2246,6 @@ Ces ressources – mobilisées pour pouvoir faire face au déficit voté en quat
 La variation nette de la dette négociable de l’État d’une durée supérieure à un an s’établit à 129,5 Md€ en valeur faciale sur l’année 2020, soit un niveau conforme au plafond fixé par la quatrième loi de finances rectificative du 30 novembre 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 3 Résultat de l’exercice 2020 Affectation au bilan et approbation du bilan et de l’annexe
 
@@ -2372,7 +2301,6 @@ I. – Le compte de résultat de l’exercice 2020 est approuvé tel que présen
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p081-t107 pages=81 -->
 - **Titre** : Tableau des produits régaliens nets
@@ -2415,7 +2343,6 @@ II. – Le résultat comptable de l’exercice 2020 est affecté au bilan à la 
 3
 
 <!-- p. 82 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -2478,7 +2405,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2020 est appr
 6
 
 <!-- p. 83 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le résultat patrimonial de l'exercice 2020 s’établit à - 165,6 Md€, en baisse de 81,0 Md€ par rapport à l’exercice 2019 (- 84,6 Md€). Cette dégradation, qui est essentiellement liée aux impacts de la crise sanitaire, ramène le résultat patrimonial en-dessous de son plus bas niveau historique constaté jusqu’alors (- 112 Md€ en 2010), illustrant par là même l’ampleur et la rapidité des mesures mises en œuvre en réponse à la crise issue de la pandémie de Covid-19. En effet, cette dégradation résulte principalement de l’effet combiné d’une augmentation très significative des charges nettes (+77,0 Md€), sans précédent dans le passé, et d’une baisse, en produits, des produits régaliens nets de 4,1 Md€.
 
@@ -2489,7 +2415,6 @@ Exposé des motifs : Le résultat patrimonial de l'exercice 2020 s’établit à
 - les provisions pour risques et charges s’accroissent de 13,2 Md€, essentiellement du fait de la constitution, d’une part, de provisions pour engagements (+7,0 Md€) principalement au titre du risque d’appel en garantie sur les nouveaux dispositifs créés pour répondre à l’impact sur les entreprises et l’emploi de la crise sanitaire, et au premier chef les prêts garantis par l’Etat (PGE) et de provisions pour charges de transferts (+11,2 Md€), notamment au titre des dispositifs d’intervention déployés en réponse à la crise. Le passif de l’Etat augmentant plus vite que l’actif, il résulte de ces évolutions une aggravation de la situation nette de l’Etat, qui s’établit à - 1 536,2 Md€, inférieure de 165,0 Md€ au niveau constaté fin 2019.
 
 <!-- p. 84 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 4 Budget général – Dispositions relatives aux autorisations d’engagement
 
@@ -2532,7 +2457,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 2
 
 <!-- p. 85 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p085-t063 pages=85-88 -->
 | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -2684,7 +2608,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2020 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -2707,7 +2630,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- p. 89 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p089-t078 pages=89-93 -->
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -2874,7 +2796,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Les dépenses brutes du budget général ont atteint en exécution 540,7 Md€. Les quatre lois de finances rectificatives ont augmenté de 75,7 Md€ les crédits initiaux pour atteindre une prévision totale hors remboursements et dégrèvements d’impôts de 419,4 Md€, dans un contexte de crise sanitaire, économique et sociale. Pour la troisième année consécutive, l’exécution 2020 ne s’est accompagnée d’aucun décret d’avance, renforçant d’autant la portée de l’autorisation parlementaire. Le projet de loi de règlement contient des données relatives aux autorisations d'engagement et aux crédits de paiement consommés durant l'année qui peuvent différer à la marge avec celles contenues dans les rapports annuels de performance. Ces derniers, en raison de leur production anticipée, se basent en effet sur des données d’exécution qui peuvent encore varier très faiblement en raison des derniers travaux techniques de bascule des engagements. L’analyse de l’exécution 2020 montre que les principales missions portant les dépenses sont, dans l’ordre décroissant, les suivantes (contributions aux pensions comprises) :
 
@@ -2893,7 +2814,6 @@ Exposé des motifs : Les dépenses brutes du budget général ont atteint en ex�
 - Sécurités : 20,6 Md€ (20,5 Md€ en 2019). Le résultat de l’exécution budgétaire 2020 par missions et programmes illustre ainsi les moyens financiers sans précédent mobilisés par le Gouvernement pour protéger les Français et l’activité en 2020, notamment au titre de la mission « Plan d’urgence face à la crise sanitaire », qui a porté les dispositifs phares mis en place par les lois de finances rectificatives successives : le fonds de solidarité pour les entreprises (11,8 Md€), la prise en charge du dispositif exceptionnel de chômage partiel (17,8 Md€ sur le champ des finances de l’Etat), la compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise (3,9 Md€) et le renforcement exceptionnel des participations financières de l’Etat, en particulier au bénéfice des secteurs industriels les plus touchés par la crise (8,3 Md€).
 
 <!-- p. 94 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement
 
@@ -2936,12 +2856,10 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2020 sont
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le solde du budget annexe « Contrôle et exploitation aériens » (BACEA) ressort à - 7,0 M€ en 2020 contre une prévision de - 23,0 M€ en loi de finances initiale, révisée à – 105 M€ en loi de finances rectificative n° 4. La crise sanitaire a eu des effets directs sur les recettes du budget annexe : la chute du trafic aérien et les mesures de soutien aux compagnies aériennes portant sur le report de paiement jusqu’à la fin de l’année des taxes de l’aviation civile et redevances perçues par l’État ont diminué ses recettes de 1,2 Md€ par rapport aux prévisions de la loi de finances initiale (2,1 Md€ hors fonds de concours), ce qui a rendu nécessaire le recours à l’emprunt pour lui permettre de financer des dépenses, qui ont par ailleurs fait l’objet d’un important effort de maîtrise (frais de déplacement, formation, action sociale, etc). Le solde du budget annexe « Publications officielles et information administrative » (BAPOIA) ressort à + 38 M€ en 2020, soit une amélioration de + 18 M€ par rapport à la prévision rectifiée inscrite en LFR 4 pour 2020, qui s’explique principalement par de moindres dépenses notamment sur les achats et services extérieurs (- 19 M€ par rapport à la loi 2020) et par une diminution des charges de personnel (- 3,5 M€ par rapport à la LFI 2020), Les recettes sont en plus-value de + 2,5 M€, principalement liée aux ventes de produits. Au total, les budgets annexes améliorent le solde budgétaire de l’État à hauteur de 31 M€.
 
 <!-- p. 96 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 6 Comptes spéciaux – Dispositions relatives aux autorisations d’engagement, aux crédits de
 
@@ -3025,10 +2943,8 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 98 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2020, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -3107,10 +3023,8 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2020, p
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 100 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p100-t063 pages=100 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Majorations du découvert |
@@ -3133,7 +3047,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2020, p
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2021 sont arrêtés, à la date du 31 décembre 2020, aux sommes ci-après :
 
@@ -3182,7 +3095,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2021 à l’excepti
 7
 
 <!-- p. 102 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : L’évolution du solde des comptes spéciaux hors FMI en 2020 reflète essentiellement les effets de la crise liée à la pandémie de Covid-19 sur les recettes et les dépenses des comptes spéciaux. En effet, par rapport à la prévision établie en loi de finances initiale pour 2020, le solde des comptes spéciaux se dégrade de 5,3 Md€ pour s’établir à - 5,4 Md€.
 
@@ -3209,7 +3121,6 @@ Ainsi, en 2020, la balance d’entrée du compte est débitrice de 20,15 Md€, 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 La loi de règlement procède au report du solde des comptes spéciaux, à l’exception des comptes mentionnés ci-dessous :
 
@@ -3228,7 +3139,6 @@ Sur le compte d’opérations monétaires « Pertes et bénéfices de change »,
 Par ailleurs, s’agissant des comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 104 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 7 Règlement des comptes spéciaux « Financement national du développement et de la modernisation de l’apprentissage » et « Aides à l’acquisition de véhicules propres » clos au
 
@@ -3257,7 +3167,6 @@ En conséquence, le compte d’affectation spéciale « Aides à l’acquisition
 En application des 9ème et 10ème alinéas de l’article 37 de la loi organique relative aux lois de finances, le présent article arrête le solde créditeur du compte d’affectation spéciale intitulé : « Aides à l’acquisition de véhicules propres » à un montant de 213 098 454,35 €, apuré par la présente loi.
 
 <!-- p. 105 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 8 Règlement des comptes spéciaux « Transition énergétique » et « Services nationaux de
 
@@ -3282,12 +3191,10 @@ Créé par l’article 65 de la loi de finances pour 2011, le compte d’affecta
 Il retraçait principalement, en recettes, le produit de la contribution de solidarité territoriale, une fraction de la taxe d’aménagement du territoire due par les sociétés concessionnaires d’autoroutes et le produit de la taxe sur le résultat des entreprises ferroviaires. En dépenses, il portait principalement les contributions liées à l’exploitation des services nationaux de transport de voyageurs conventionnés par l’État, les contributions liées au matériel roulant des services nationaux de transport de voyageurs conventionnés par l’État et celles versées par l’État aux régions au titre de sa participation aux coûts d’exploitation des services nationaux de transports de voyageurs conventionnés. Or, si le principe de la péréquation susmentionnée reste pertinent, l’ouverture à la concurrence rend le recours à un compte d’affectation spéciale (CAS) inadapté. D’une part, l’attribution en 2021 du marché pluriannuel des deux lignes Nantes-Lyon et Nantes-Bordeaux rendra nécessaire l’engagement de plusieurs années de compensations prévisionnelles ; or, la consommation d’autorisations d’engagement (AE) sur un CAS suppose de disposer des recettes les finançant dès l’acte d’engagement juridique de la dépense. Il faudrait dès lors prélever un surcroît de taxes en conséquence, ce qui n’est pas envisageable. D’autre part, l’affectation au CAS SNTCV d’une partie de la taxe d’aménagement du territoire a affaibli sa logique de péréquation intramodale.
 
 <!-- p. 106 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 En conséquence, le compte d’affectation spéciale « Services nationaux de transports conventionnés de voyageurs » est clôturé au 1er janvier 2021 aux termes du premier alinéa de l’article 88 de la loi n° 2020-1721 de finances pour 2021 et, à cette date, le solde des opérations antérieurement enregistrées sur ce compte est versé au budget général de l’Etat. Le financement de la compensation du déficit des activités correspondant aux trains d’équilibre du territoire est ainsi rebudgétisé au sein de la mission « Ecologie, développement et mobilités durables ». En application des 9ème et 10ème alinéas de l’article 37 de la loi organique relative aux lois de finances, le présent article arrête le solde créditeur du compte d’affectation spéciale « Services nationaux de transports conventionnés de voyageurs » à un montant de 41 830 458,01 € apuré par la présente loi.
 
 <!-- p. 107 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Fait à Paris, le M. Jean CASTEX Par le Premier ministre :
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -205,7 +204,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## COHÉSION DES TERRITOIRES
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -234,7 +232,6 @@ L’année 2020 aura également été marquée par la création de l’Agence na
 Le programme 109 « Aide à l’accès au logement » finance les aides accordées directement ou indirectement aux personnes rencontrant des difficultés pour accéder à un logement décent ou s’y maintenir durablement. En 2020, l’État a versé 13,9 milliards d’euros au fonds national des aides au logement (FNAL), permettant de servir 16,6 milliards d’euros de prestations d’aides au logement à plus de 6 millions de ménages.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 11 -->
 
 Les aides au logement participent de manière substantielle à l’objectif gouvernemental d’amélioration de l’efficacité de la dépense publique en faveur de la politique du logement. Ainsi, la loi de finances initiale pour 2018 a prévu la création d’une réduction de loyer de solidarité dans le parc social. Celle-ci a permis d’abaisser le montant des aides personnalisées au logement (APL), pour les bénéficiaires de la réduction de loyer de solidarité, à hauteur de 98  % de la réduction de loyer. Elle a ainsi généré une baisse sensible de la dépense publique relative aux APL (1,3 milliard d’euros en 2020), et pour les allocataires une baisse du loyer net restant à leur charge. En contrepartie de cet effort financier porté par les bailleurs sociaux, des mesures d’accompagnement par l’État, la Banque des territoires et Action logement ont été mises en place, qui ont également permis de fixer des objectifs élevés en matière de production et de rénovation de logements sociaux dans le pacte productif conclu avec l’ensemble du secteur.
 
@@ -255,7 +252,6 @@ L’État a poursuivi son action de mobilisation de l’ensemble des contingents
 L’État a également mobilisé des partenaires importants pour accroître l’offre de logements. Le pacte d’investissement 2020-2022 signé le 25 avril 2019 entre le Gouvernement, les représentants des bailleurs sociaux, la Caisse des Dépôts et Consignations et Action Logement visait à apporter de la visibilité aux acteurs et favoriser les efforts de construction et de rénovation du logement social (niveau d’agréments annuels de 110 000 logements locatifs sociaux, dont 40 000 logements très sociaux (PLAI) ; rénovation thermique de 125 000 logements sociaux par an, amplification de l’accompagnement social des ménages modestes vers et dans le logement). Il a été complété en mars 2021 par un protocole signé entre les mêmes acteurs, qui reprend leurs efforts conjoints afin de matérialiser le financement de
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 250 000 logements sociaux nouveaux en 2 ans (2021 et 2022), dont 90 000 PLAI, visant à compenser le manque d’agréments observé en 2019.
 
@@ -272,7 +268,6 @@ Dans ce contexte, l’Anah a connu en 2020 un niveau d’activité record.
 Enfin, en matière d’aménagement, l’État a instauré sur certains territoires présentant des enjeux d’importance nationale des opérations d’intérêt national (OIN). Ces opérations dont la durée dépasse la décennie sont pilotées par des établissements publics d’aménagement (EPA), sous tutelle du ministère. Elles bénéficient des financements pluriannuels inscrits dans les contrats de plan État-Région 2015-2020, et dans les projets de contrats de plan 2021-2027 en cours de négociation. Par ailleurs, les travaux se sont poursuivis pour permettre l’entrée en vigueur en 2022 de la nouvelle réglementation environnementale des bâtiments (« RE 2020 »), qui permettra de réduire les émissions carbone et d’adapter le bâti aux enjeux climatiques de demain.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 13 -->
 
 ### Politique de la ville
 
@@ -293,7 +288,6 @@ Afin de répondre aux besoins de ces territoires déjà fragilisés, plus de 104
 À ce titre, les contrats de plan État-Région (CPER) constituent un outil stratégique de l’action publique au niveau régional, de dialogue entre l’État et les collectivités territoriales et d’accompagnement de la décentralisation. En particulier, leur volet territorial accompagne les dynamiques propres à chaque région. La programmation des investissements de la génération 2015-2020 a su s’adapter aux projets portés par le bloc communal qui arrivent également à maturité, ce qui a conduit aujourd’hui à tenir les engagements pris dans le cadre de ces contrats. Cette dynamique a permis de préparer tout au long de l’année 2020 la prochaine génération de CPER 2021-2027.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Un des axes essentiels du développement des territoires réside également dans l’accessibilité et la qualité des services publics pour tous les citoyens. Trois dispositifs ont ainsi été mis en place en 2020 pour répondre à cet objectif :
 
@@ -326,7 +320,6 @@ Enfin, la mission accueille le programme des interventions territoriales de l’
 - Mise en œuvre des mesures inscrites, au titre de la participation de l’État au « fonds interministériel pour la transformation de la Guyane », dans le contrat de convergence et de transformation (CCT) signé, le 8 juillet 2019 avec le président de la collectivité, en vue de réduire les écarts de développement avec la métropole ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 15 -->
 
 - Premières contractualisations dans le cadre de l'accompagnement de la profession agricole pour la « reconquête de la qualité des cours d’eau en Pays de la Loire », via notamment la mise en place de mesures d’appui à la transition des pratiques agricoles sur le long terme.
 
@@ -363,7 +356,6 @@ En outre, la mission a, à nouveau, été abondée en fin d’année avec l’oc
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Conformément à l'objectif présidentiel de faire disparaître les "passoires thermiques" des propriétaires les plus précaires en 10 ans, une partie du grand plan d’investissement est mobilisé via l'Agence nationale de l'habitat (ANAH).
 
@@ -406,7 +398,6 @@ L’ANAH a ainsi mobilisé 320 M€ à ce titre en 2020 via :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 17 -->
 
 ### OBJECTIF 2 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues et pour les demandeurs aux ressources les plus faibles (P135)
 
@@ -455,7 +446,6 @@ L’ANAH a ainsi mobilisé 320 M€ à ce titre en 2020 via :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Commentaires techniques
 
@@ -494,7 +484,6 @@ Commentaires techniques
 Source des données :  Application «PAT» (prime à l’aménagement du territoire). Constatation et certification par les services instructeurs (préfectures de région et de département) de la création ou du maintien des emplois primés et des investissements réalisés à l’échéance de la réalisation du programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 19 -->
 
 Modalité de calcul :
 
@@ -507,7 +496,6 @@ L'indicateur 5.1 vise à mettre en évidence la pertinence des zones prioritaire
 En 2020, sur l’échantillon (85 %), l’écart s’est inversé pour atteindre 1,6 %, ce qui tend à laisser penser que la conjoncture a relativement favorisé les zones prioritaires par rapport aux autres territoires. Cela peut notamment s’expliquer par une poussée des créations dans le secteur du transport-entreposage (supérieure à 20 %) concernant les territoires moins denses et une dynamique défavorable de l’hôtellerie plutôt localisée en territoires denses. De plus, indépendamment des outils disponibles aux zones aidées, cette inversion est aussi due aux secteurs d’activité qui réagissent de manières différenciées à la conjoncture. Cet écart devra être confirmé au regard de l’exhaustivité des données Sirene qui pourrait a priori atténuer ce premier résultat.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -562,7 +550,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 21 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -638,10 +625,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 23 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -723,7 +708,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- p. 25 -->
 
@@ -734,7 +718,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -771,7 +754,6 @@ Afin de permettre une baisse durable du nombre de personnes sans-abri en France,
 - la prévention des ruptures, en particulier la prévention des expulsions et des « sorties sèches » d’institution (aide sociale à l’enfance, prisons, etc.) est un élément incontournable de la stratégie globale du plan.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes BILAN STRATÉGIQUE Programme n° 177 vulnérables 27 -->
 
 La mise en place du « Logement d’abord » nécessite dans un premier temps des investissements avec la montée en charge progressive du logement social et du logement adapté (intermédiation locative, pensions de famille, etc.) et le maintien d’un parc de places d’hébergement de qualité.
 
@@ -794,7 +776,6 @@ Le programme a également été mobilisé pour mettre en œuvre la création de 
 La politique de prévention de l’exclusion et d’insertion des personnes vulnérables a permis de consolider et de renforcer les actions de pilotage et de structuration du champ « Accueil, Hébergement et Insertion ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 BILAN STRATÉGIQUE PLR 2020 -->
 
 Afin de décliner les objectifs de la politique d’hébergement et d’accès au logement sur le territoire et d’assurer la maîtrise des dépenses d’intervention, un dialogue de gestion est conduit avec les gestionnaires de structures d’accueil, d’hébergement et d’insertion (AHI) au niveau des services déconcentrés de l’État. Dans ce cadre, les directeurs régionaux de la jeunesse, des sports et de la cohésion sociale (DRJSCS), responsables du budget opérationnel de programme mettent en œuvre les orientations stratégiques nationales dans les territoires. Ils arrêtent à ce titre les axes régionaux de structuration du secteur et de recomposition de l’offre si nécessaire.
 
@@ -815,7 +796,6 @@ L’amélioration de la coordination des services intégrés d’accueil et d’
 Malgré ces efforts, le programme a dû faire face en 2020 à une augmentation de la demande de prise en charge des publics les plus fragiles sur les plans sanitaire et social, du fait de l’épidémie de Covid. Les dépenses liées à la fois au maintien et à l’ouverture de places supplémentaires de mise à l’abri, d’aide alimentaire et à la continuité de l’activité du secteur de l’hébergement jugé indispensable à la nation ont conduit dans ce cadre à l’ouverture de crédits en loi de finances rectificative au mois de juillet et en fin d’exercice pour près de 449 M€, portant l’exécution du programme au montant historique de 2,4 Md€, soit une augmentation de 1,1 Md€ en 10 ans.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes BILAN STRATÉGIQUE Programme n° 177 vulnérables 29 -->
 
 Comme en 2020, la quasi intégralité des crédits ouverts en gestion a été consommée par les services régionaux  : les taux d’exécution du programme s’élèvent à 99,8 % en AE et à 99,6 % en CP, reflétant de fait les fortes tensions qui s’exercent sur les dispositifs qui en relèvent.
 
@@ -850,7 +830,6 @@ Le programme 177 comprend un budget opérationnel de programme (BOP) au niveau c
 ### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -894,7 +873,6 @@ Le nombre de personnes hébergées ou logées suite à une orientation par le SI
 Source des données  : les données synthétisées pour la production de l’indicateur sont des données agrégées issues de l'enquête AHI (accueil hébergement insertion) menée par la DGCS. Elle s’appuie sur l’obligation faite aux SIAO de renseigner un certain nombre d’indicateurs fixés au niveau national.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 31 -->
 
 ### INDICATEUR 1.2 – Part des personnes sortant de CHRS qui accèdent à un logement
 
@@ -954,7 +932,6 @@ Dénominateur : nombre total de places d’hébergement hors et en CHRS ouverte
 Le dénominateur intègre l’ensemble des places d’hébergement généraliste développées hors CHRS et en CHRS incluant les places d’hébergement d’urgence (HU + hôtel), les places d’hébergement de stabilisation hors CHRS, et les places en CHRS (urgence, stabilisation et insertion).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Source des données :  ces données seront fournies par l’enquête nationale de la DGCS sur les capacités au 31 décembre de l’année N-1.
 
@@ -983,7 +960,6 @@ La crise sanitaire de 2020 a restreint l’activité de l’ensemble des acteurs
 Compte tenu de l’impact de la refonte du SI-SIAO en fin d’année, l’interprÉtation du résultat 2020 de cet indicateur ne peut que se limiter à une analyse sommaire. En effet, alors que dans le cadre de la gestion de la crise sanitaire, l’année 2020 a connu une augmentation conséquente des places d’hébergement mobilisées, et donc du nombre de personnes hébergées, cet indicateur n’est pas en capacité de restituer cet effort, en s’établissant, en 2020, à 42,1 contre 45,2 en 2019.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 33 -->
 
 Sous indicateur 2 « Taux de réponse positive du SIAO aux demandes de logement adapté »
 
@@ -1010,7 +986,6 @@ Sur la base des données issues de l’enquête AHI menée par la DGCS en 2020, 
 Plus précisément, l’évolution des deux parcs est similaire en valeur absolue mais différenciée en valeur relative. Les parcs d’hébergement et de logement adapté ont chacun connu une augmentation d’environ dix mille places entre 2019 et 2020 (NB : référence à juin pour le parc d’hébergement et à décembre pour le parc de logement adapté). Cependant, ce même volume de places représente une croissance de 7,2 % pour le parc d’hébergement contre 4,6 % pour le parc de logement adapté, ce qui conduit à une diminution de l’indicateur.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -1060,7 +1035,6 @@ La cible 2020 prévue dans le cadre du PAP 2020 a été calculée en tenant comp
 Ainsi, 100 % des centres d’hébergement et de réinsertion sociale (CHRS) et 100 % des crédits dédiés à ces structures devraient être couverts par un CPOM d’ici le 1er janvier 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 35 -->
 
 ### Indicateur 2.1. « Taux de contrats pluriannuels signés entre les opérateurs locaux et l’État »
 
@@ -1077,7 +1051,6 @@ Comme indiqué précédemment, le nombre de CPOM actifs en 2020 est moindre que 
 Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de la signature des contrats.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1120,7 +1093,6 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 37 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1155,7 +1127,6 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p038-t226 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1178,7 +1149,6 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1219,7 +1189,6 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1263,10 +1232,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 41 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1309,7 +1276,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Une majoration de crédits au titre des reports 2019 sur 2020 a été autorisée par arrêté du 25 mars 2020  : 1 707 919 € en AE et 2 328 277 € en CP. L’essentiel de ces crédits est constitué du financement des engagements pris en 2019 au titre des charges et restes à payer (0,1 M€ en AE et 0,8 M€ en CP), des marchés publics (1,5 M€ en CP) et au report de la mise en œuvre de la convention de délégation de gestion pour le contrat à impact social au titre du programme d’Alternative à l’Incarcération par le logement et le Suivi Intensif (1,6 M€ en AE).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 43 -->
 
 #### Décrets de Transferts :
 
@@ -1357,7 +1323,6 @@ La réserve de précaution appliquée au programme 177 pour 2020 s'est élevée 
 La réserve de précaution a été dégelée entièrement permettant de couvrir une partie des insuffisances budgétaires constatées au niveau local sur les dispositifs d’hébergement d’urgence (63,6 M€) et le financement des 7 000 places pérennisées à compter du 1er octobre 2020 (15 M€)  et 1 M€ (en CP uniquement) pour contribuer au financement de la quatrième tranche du marché HUAS.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1394,12 +1359,10 @@ La réserve de précaution a été dégelée entièrement permettant de couvrir 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 45 -->
 
 Le montant des engagements non couverts par des paiements s’élève à 39,6 M€ au 31 décembre 2020. Il s’agit principalement du marché national d’hébergement d’urgence avec un accompagnement social des personnes (HUAS) engagé en 2017 soit un montant de 36,7 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1431,7 +1394,6 @@ Concernant les personnes âgées, l’aide sociale d’État finance :
 - Des aides sociales générales à la charge exclusive de l’État (hébergement en établissement, aide-ménagère, frais de repas, participation dépendance APA en établissement) attribuées aux personnes âgées sans domicile fixe, et selon les conditions indiquées à l’article L.111-3 du CASF.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 47 -->
 
 Concernant les personnes handicapées, l’aide sociale d’État finance :
 
@@ -1464,7 +1426,6 @@ S’agissant de l’intervention au bénéfice des gens du voyage, les crédits 
 En 2020, l’exécution, qui s’élève à 12 003 332 € (AE = CP), est inférieure à la programmation initiale des crédits pour la part État (15 161 191 € en AE = CP). Ces crédits ont contribué au financement des aires d’accueil des gens du voyage (l’intégralité de ces crédits est exécutée au niveau central).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En ce qui concerne le bilan 2020, le nombre de places ouvertes et conformes est en légère diminution par rapport à 2019, soit de 25 279 places contre 26 329. Cette diminution du nombre de places ouvertes s’explique par le contexte d’État d’urgence sanitaire lié à la crise Covid-19.
 
@@ -1509,7 +1470,6 @@ Les crédits exécutés pour la ligne « Autres actions de prévention de l’e
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 49 -->
 
 Les montants inscrits en dépenses de fonctionnement pour l’action 11 résultent principalement de la contribution au financement en 2020 de la construction d’une plateforme « Résorption des bidonvilles » dans le cadre d’une convention de délégation de gestion avec la Direction Interministérielle du Numérique (DINUM, soit 139 135 €) et le solde a des erreurs d’imputation. L’ensemble des crédits du programme 177 – action 11 gérés au niveau déconcentré sont des dépenses d’intervention et relèvent du titre 6.
 
@@ -1537,7 +1497,6 @@ Le respect du principe de l’inconditionnalité de l’accueil des personnes sa
 Au total, le parc généraliste d’hébergement comportait 162 621 places au 30 juin 2020 (y compris les résidences hôtelières à vocation sociale), soit 10 862 places supplémentaires par rapport à fin juin 2019 (151 759 places au 30 juin 2019, en hausse de 7 % en un an.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p050-t154 pages=50 -->
 - **Titre** : Au 30 juin 2020, les capacités du parc d'accueil, d'hébergement et d'insertion (AHI) se décomposaient comme suit :
@@ -1577,7 +1536,6 @@ Les crédits programmés en LFI (148,3 M€) ont fait l’objet de dotations co
 Ces crédits, qui représentent 49 % du total des dépenses exécutées sur l’action 12 au niveau déconcentré, visent à mettre en œuvre un parc d’hébergement pour les personnes sans domicile. Ce parc comprend des places d’hébergement d’urgence qui se caractérisent par un accès immédiat à des centres d’hébergement d’urgence, de stabilisation ou d’insertion (hors CHRS) ou la mobilisation de places d’hôtel. La spécificité du programme 177 repose pour l’essentiel sur les missions d’accueil et d’hébergement d’urgence de personnes sans abri ou en détresse, que le législateur a rendu inconditionnel (article L. 345-2-2 et L345-2-3 du code de l’action sociale et des familles). Par ailleurs, face aux défis posés par la crise sanitaire liée à la Covid-19, différentes mesures et actions ont été décidées par le gouvernement visant à mettre à l’abri les personnes vulnérables, à respecter les consignes sanitaires notamment en ouvrant des centres spécialisés destinés à accueillir des personnes malades ne relevant pas d’une hospitalisation. Dans ce contexte exceptionnel, compte tenu du volume de places ouvertes pour faire face à cette crise, 2020 s’est caractérisé par une demande en hébergement plus élevée que prévu, ce qui explique les abondements complémentaires intervenus dans le cadre des lois de finances rectificative de 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 51 -->
 
 Une enveloppe de 760,5 M€ en AE et 784,8 M€ en CPa été programmée en LFI et a été augmentée en gestion par des mouvements complémentaires de crédits. Les niveaux d’exécution de 1 128,9 M€ en AE et 1 151,6 M€ en CP présentent des écarts de 368,3 M€ en AE et 366,8 M€ en CP par rapport à la LFI. Cet écart se justifie notamment par le financement de la mesure nouvelle de pérennisation des 7 000 places d’hébergement d’urgence ouvertes à l’hiver 2019-2020 décidée en 2020 et le financement des dispositifs mis en œuvre dans le cadre de la gestion de crise Covid  : ouvertures supplémentaires de places pour la mise à l’abri des personnes vulnérables, prolongation de la campagne hivernale au-delà du 31 mars 2020, , ouverture de places en centres d’hébergement spécialisé (CHS) pour les personnes atteintes de la Covid mais ne nécessitant pas une hospitalisation ou personnes susceptibles de l’être.
 
@@ -1604,7 +1562,6 @@ Au 30 juin 2020 les capacités ouvertes pour l’hébergement hors CHRS se déco
 Au surplus, le nombre de places d’hôtels a progressé passant à 58 031 en juin 2020 contre 49 418 au 30 juin 2019, soit une hausse de 17,4 %. Ces données représentent le nombre moyen de places mobilisées sur les premiers semestres des années 2019 et 2020. La forte augmentation constatée est principalement due à l’instauration du premier confinement à partir de la mi-mars, qui a conduit à une conséquente augmentation des capacités mobilisées.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’instauration du confinement imposait une mise à l’abri pour des raisons sanitaires et un arrêt de l’activité touristique qui a permis de mobiliser des capacités hôtelières habituellement indisponibles.
 
@@ -1647,7 +1604,6 @@ L'objectif de convergence des coûts pratiqués dans les CHRS est un élément d
 Toutes les régions connaissent ainsi une diminution progressive de leur coût moyen régional. Selon les données de l’ENC-AHI, le coût budgétaire moyen estimé pour l’année 2018, s’élève à 15 076 €, contre 15 324 € en 2017 soit une baisse de 1,94 % en un an. Cela montre une trajectoire à la baisse qui est constante depuis 2012 où le coût moyen à la place s’élevait à 15 658 €.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 53 -->
 
 L’enquête 2020 portant sur les données 2019 n’est pas close en raison de la prolongation des délais de réalisation de l’enquête ENC liée à la crise de la Covid-19 (cf. Arrêté du 26 août 2020 dérogeant à l’article 3 de l’arrêté du 12 mars 2018) et il n’est donc pas possible à ce stade de donner de nouvelles valeurs.
 
@@ -1676,7 +1632,6 @@ Parallèlement, le nombre de places au 30 juin 2020 s’élève à 19 169 contre
 Ce dispositif finance la prise à bail de logements du parc privé, par des associations ou des organismes de logement social, en vue de les sous-louer à un tarif social à des ménages défavorisés, notamment des ménages hébergés qui sont en capacité d’occuper un logement. Il constitue une réponse destinée à assurer la transition vers le logement ordinaire des ménages qui ne peuvent y accéder directement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, 120 331 981 € en AE et 121 931 981 CP étaient inscrits en LFI. L’exécution s’élève à 112 899 957 € en AE et 112 983 957 € en CP.
 
@@ -1703,7 +1658,6 @@ Depuis 2015, les mesures d’accompagnement vers et dans le logement, ayant pour
 La LFI 2020 n’a ainsi pas prévu de crédits sur ce dispositif. Pourtant, on constate une consommation de 1  519 075 € en AE = CP correspondant à des dépenses en faveur des actions d’accompagnement vers le logement compte tenu des fortes tensions sur le dispositif en cours d’année, pour éviter des interruptions de prises en charge.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 55 -->
 
 #### Autres actions en faveur de l’hébergement et du logement adapté
 
@@ -1743,7 +1697,6 @@ Ainsi, la consommation des crédits se répartit comme suit :
 Les montants inscrits en dépenses de fonctionnement résultent essentiellement d’opérations destinées à l’hébergement d’urgence adossées à des marchés publics. Au niveau central, on note que 22 242 046  € en CP ont été exécutés au titre du marché public d’Hébergement d’urgence avec accompagnement social (conclu en  2017 pour une durée de 5 ans) et au niveau déconcentré, les dépenses concernent principalement les marchés publics de réservation de nuitées hôtelières pour les départements du Rhône (4 M€ en AE et 3,9 M€ en CP). D’autres dépenses plus marginales concernent des d’actions inhérentes aux situations exceptionnelles (départements du Bas-Rhin  : 1,1 M€, du Rhône : 1,2 M€, d’Ille-et-Vilaine : 0,2 M€, de la Somme : 0,1 M€ et du Loiret : 0,1 M€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1785,7 +1738,6 @@ La totalité des crédits est exécutée au niveau central. Ainsi, 32 associatio
 Ces financements sont destinés au soutien des associations « têtes de réseau » pour l’accomplissement de leurs missions. Ainsi, les actions développées visent la réduction des inégalités, la prévention des ruptures et la limitation du non recours. Par ailleurs, l’accompagnement vers l’emploi et l’insertion par le logement constituent également des axes prioritaires.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 57 -->
 
 #### Ingénierie et outils de la gouvernance
 
@@ -1820,12 +1772,10 @@ Les crédits inscrits initialement sur cette ligne, soit 0,26 M€ sont destin�
 Les montants inscrits en dépenses de fonctionnement résultent essentiellement de marchés publics d’ingénierie passés au niveau central (1,4 M€) ainsi qu’au paiement par la Centrale des frais de justice (0,14 M€). Le reliquat (0,16 M€) correspond à des dépenses exécutées par les services déconcentrés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses d’intervention sont en hausse par rapport à l’exécution 2019 (8,7 M€). Il s’agit principalement de dépenses réalisées au niveau central (6,6 M€) dans le cadre notamment du soutien aux associations nationales du secteur social et au financement d’actions d’animation, d’évaluation d'impact des politiques publiques. S’agissant des dépenses réalisées par les services déconcentrés (3 M€), elles résultent d’actions de conduite et animation des politiques de l’hébergement et de l‘inclusion sociale au sein des territoires (1,2 M€) ainsi que de l’appui à la démarche de contractualisation (1,8 M€).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 59 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1849,7 +1799,6 @@ Les dépenses d’intervention sont en hausse par rapport à l’exécution 2019
 ## AIDE À L'ACCÈS AU LOGEMENT
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1876,7 +1825,6 @@ Le FNAL a bénéficié en recettes de cotisations des employeurs, du produit de 
 Les aides au logement participent de manière substantielle à l’objectif gouvernemental d’amélioration de l’efficacité de la dépense publique en faveur de la politique du logement. Ainsi, la loi de finances initiale pour 2018 a prévu la création d’une réduction de loyer de solidarité dans le parc social. Celle-ci a permis d’abaisser le montant des aides personnalisées au logement, pour les bénéficiaires de la réduction de loyer de solidarité, à hauteur de 98  % de la réduction de loyer. Elle a ainsi généré une baisse sensible de la dépense publique relative aux APL (1 300 M€ en 2020), en permettant aux allocataires de bénéficier d'une baisse du loyer restant à leur charge. En contrepartie de cet effort financier porté par les bailleurs sociaux, des mesures d’accompagnement par l’État, la Banque des territoires et Action logement ont été mises en place en leur faveur, assorties, dans le pacte productif conclu avec l’ensemble du secteur, d’objectifs élevés en matière de production et de rénovation de logements sociaux.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Aide à l'accès au logement Programme n° 109 63 -->
 
 Le niveau des dépenses relatives aux APL tient également compte de différentes mesures d’ajustement de la dépense prises depuis 2017, en particulier la revalorisation forfaitaire à 0,3 % des paramètres de différentes prestations sociales votée dans la loi de finances pour 2020.
 
@@ -1901,7 +1849,6 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 - l’Association pour l’accès aux garanties locatives (APAGL), qui assure la mise en œuvre et le suivi de la GRL et de Visale. L’APAGL est gérée paritairement par les représentants des confédérations syndicales de salariés et patronales d’Action Logement ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l'accès au logement Programme n° 109 BILAN STRATÉGIQUE PLR 2020 -->
 
 - des associations, qui participent à la mise en œuvre, au plan national comme au plan local, de la politique du logement en faveur des personnes en difficulté d’insertion (renforcement de la gouvernance par la représentation des locataires, médiation, information des ménages, prévention ou règlement des conflits entre bailleurs et locataires…).
 
@@ -1912,7 +1859,6 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 ### INDICATEUR 1.1 Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide à l'accès au logement Programme n° 109 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1967,7 +1913,6 @@ Les charges retenues pour le calcul sont les charges forfaitaires utilisées dan
 L‘indicateur ci-dessus permet non seulement de refléter les effets des actualisations des différents facteurs pris en compte dans le calcul des aides personnelles au logement, mais aussi de refléter les évolutions conjuguées des loyers et des ressources des allocataires. Les aides personnelles au logement ont pour finalité de diminuer les dépenses de logement (loyers + charges locatives ou mensualités d’emprunt) des ménages disposant de revenus modestes. Il importe donc, au travers de cet indicateur, de pouvoir mesurer leur impact en calculant le taux d’effort consenti par les ménages, après versement des aides. Un taux d’effort peu élevé et stable dans le temps (voire en diminution) traduit une efficacité pérenne des aides personnelles.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l'accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1984,7 +1929,6 @@ Dans le parc locatif privé, après déduction de l’aide au logement, le reste
 Cet écart traduit essentiellement des loyers nettement plus élevés dans le secteur privé non compensés par le barème des aides au logement. En effet, au-delà d'un certain seuil de loyer, dont le barème dépend de la zone géographique (trois zones différentes sur l'ensemble du territoire) et de la configuration familiale, l'aide au logement n'est plus calculée à partir du loyer réellement acquitté mais à partir de ce seuil (loyer plafond). En moyenne, plus de trois foyers allocataires sur quatre s'acquittent d'un loyer supérieur au montant plafonné, avec une répartition inégale selon le type de parc. Dans le parc social, un peu plus d'un foyer allocataire sur deux paie un loyer supérieur au montant plafonné. Dans le parc privé, près de 9 foyers sur 10 sont dans cette situation.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 67 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2027,7 +1971,6 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2062,7 +2005,6 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 69 -->
 
 <!-- tableau id=p069-t220 pages=69 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2102,7 +2044,6 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2139,7 +2080,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 71 -->
 
 <!-- tableau id=p071-t150 pages=71 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -2152,7 +2092,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2193,7 +2132,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 La loi de finances rectificative a majoré les crédits du programme 109 de 1 854 749 413 € en AE et en CP, avec pour objectif d’assurer l’équilibre du FNAL en 2020.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 73 -->
 
 <!-- tableau id=p073-t136 pages=73 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2207,7 +2145,6 @@ La loi de finances rectificative a majoré les crédits du programme 109 de 1 8
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2244,7 +2181,6 @@ La loi de finances rectificative a majoré les crédits du programme 109 de 1 8
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2293,7 +2229,6 @@ Le tableau ci-après compare l’exécution provisoire 2020 à l’exécution 20
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Charges du FNAL :
 
@@ -2330,7 +2265,6 @@ Sur la base des données comptables disponibles en février 2021, le niveau de d
 L’action 1 porte également, en dépenses de fonctionnement, les crédits dédiés à l’assistance à maîtrise d’ouvrage nécessaire dans le cadre de la mise en œuvre de la réforme des « APL en temps réel », qui se sont élevés à 4 478 576 M€ en 2020.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 77 -->
 
 ### ACTION
 
@@ -2364,7 +2298,6 @@ Le rapport d’activité 2020 de l’ANIL, reprenant le niveau d’activité des
 Comme l’ANIL, les ADIL sont, par ailleurs, sollicitées par leurs partenaires, au premier rang desquels les collectivités territoriales, pour assurer des journées d’information ou de formation et pour donner un éclairage d’expert. Lieu d’observation privilégié de la demande et du comportement des ménages, les ADIL collectent de façon permanente toutes les informations leur permettant de réaliser des études ponctuelles sur des aspects particuliers de l’habitat, soit au plan national, soit au plan local. Parallèlement à leur activité de conseil au public, les ADIL organisent directement ou participent à des opérations d’information/formation sur l’actualité du logement et les différents domaines de leur compétence, en direction des particuliers, des professionnels ou des relais d’information, tels les travailleurs sociaux ou les associations.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Autres associations (catégorie 64 – transferts aux autres collectivités)
 
@@ -2416,7 +2349,6 @@ La convention État-Action Logement du 2 décembre 2014 prévoit en effet l’ar
 ## URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Urbanisme territoires et amélioration de l'habitat Programme n° 135 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2447,7 +2379,6 @@ En 2020, dans un contexte de crise sanitaire exceptionnelle, 87 501 logements lo
 Au niveau local, dans le cadre notamment des plans départementaux d’action pour le logement et l’hébergement des personnes défavorisées (PDALHPD), les services de l’État animent et coordonnent, aux côtés des conseils départementaux, l’action de l’ensemble des acteurs, publics ou privés, susceptibles de faciliter le maintien ou l’accès à un logement autonome des ménages qui en sont exclus pour des raisons financières et/ou sociales.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat BILAN STRATÉGIQUE Programme n° 135 81 -->
 
 L’État a poursuivi son action de mobilisation de l’ensemble des contingents de logements sociaux des différents réservataires. Ainsi, la mobilisation du contingent préfectoral de logements s’est poursuivie en 2020 dans un contexte de baisse globale des attributions de logement social : elle a permis de reloger 18 500 ménages déclarés prioritaires au titre de la loi DALO par les commissions de médiation en 2020 (après 21 500 relogements en 2019), avec un taux de bénéficiaires DALO relogés ou accueillis en 2020, rapporté au nombre total d'attributions, qui est stable en 2020 par rapport à celui de 2019 (4,8 %).
 
@@ -2472,7 +2403,6 @@ Dans le secteur locatif, quatre principaux dispositifs fiscaux soutiennent la pr
 - le dispositif de réduction d’impôt sur le revenu, dit « Denormandie », créé par la loi de finances pour 2019, destiné aux personnes qui acquièrent et rénovent un logement pour le donner en location à loyer intermédiaire dans les communes confrontées à un habitat ancien dégradé, relevant du programme Action cœur de ville ou ayant lancé une opération de revitalisation de territoire (ORT). Ce dispositif a vocation à favoriser la revitalisation des centres-villes, en remettant sur le marché des logements vacants.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Urbanisme territoires et amélioration de l'habitat Programme n° 135 BILAN STRATÉGIQUE PLR 2020 -->
 
 En accession à la propriété, le prêt à taux zéro (PTZ) est un prêt complémentaire sans intérêt destiné aux ménages primo-accédants. Il est distribué sous plafonds de ressources et peut financer une opération neuve, l’acquisition d’un logement ancien à la condition d’y réaliser des travaux d’amélioration, ou la vente d’un logement du parc social. Il fait l’objet d’un financement par l’État sous la forme d’un crédit d’impôt sur les bénéfices, accordé aux banques qui l’octroient et aux sociétés de financement assujetties à l’impôt sur les sociétés. En 2020, 61 443 PTZ ont été émis.
 
@@ -2493,7 +2423,6 @@ L’action de l’État ne se limite pas aux zones caractérisées par une forte
 Le Gouvernement a fait de la rénovation énergétique une priorité nationale avec une mobilisation générale pour réduire les consommations d’énergie des bâtiments existants, dans le cadre notamment du plan climat, présenté en 2017 et du plan de rénovation énergétique des bâtiments annoncé le 26 avril 2018.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat BILAN STRATÉGIQUE Programme n° 135 83 -->
 
 En 2020, plus de 3 milliards qui ont été mobilisés par l’État, notamment grâce à des financements issus du Grand Plan d'Investissement (GPI) : dernière année de mise en œuvre du Crédit d'Impôt Transition Energétique (CITE) (1 Md€), première année de mise en service par l'Anah de MaprimeRénov’ (570 M€), programme Habiter Mieux (597 M€), Eco-Ptz (32 M€) et enfin TVA à taux réduit (1,1 Md€). A ces dépenses publiques, s’ajoutent la valorisation de 2,4 Md€ de certificats d’économie d’énergie, notamment dans le cadre du plan chaudière, et les moyens financiers d’Action Logement.
 
@@ -2524,7 +2453,6 @@ Par ailleurs, l'élaboration de la nouvelle réglementation environnementale des
 Pour développer l'offre de logements, l’objectif central du Gouvernement est de redonner aux territoires des capacités pour mener à bien des développements urbains ambitieux, répondant aux objectifs de sobriété, de résilience, d’inclusion et de ville productive en tenant compte des besoins démographiques et des enjeux territoriaux. Cet objectif s’est concrétisé par l’adoption de la loi ELAN qui a notamment pour objectifs de faciliter les projets d’aménagement urbains, d’accompagner efficacement les acteurs publics et privés, mais aussi de simplifier et de faciliter l’acte de construire en accélérant les procédures et en réduisant les incertitudes sur les recours.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Urbanisme territoires et amélioration de l'habitat Programme n° 135 BILAN STRATÉGIQUE PLR 2020 -->
 
 En matière d’aménagement, l’État a instauré sur certains territoires présentant des enjeux d’importance nationale des opérations d’intérêt national (OIN). Ces opérations dont la durée dépasse la décennie sont pilotées par des établissements publics d’aménagement (EPA), sous tutelle du ministère. Elles bénéficient des financements pluriannuels inscrits aux contrats de plan État-Région 2015-2020, et dans les projets de contrats de plan 2021-2027 en cours de négociation.
 
@@ -2545,7 +2473,6 @@ La session nationale des Ateliers des territoires consacrée à la transition co
 Dans le cadre du lancement de la formule « Ateliers des territoires à la carte », l’année 2020 a été très dense.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat BILAN STRATÉGIQUE Programme n° 135 85 -->
 
 11 ateliers locaux ont été lancés, un seul a été terminé en 2020, les autres ayant pris du retard avec les phases successives de confinement qui n’ont pas permis de tenir le calendrier de réalisation. En septembre 2021, il conviendra de renouveler le support d’achat national pour maintenir l’accord cadre existant.
 
@@ -2588,7 +2515,6 @@ INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locati
 [^1]: [1] Source Anah.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2641,7 +2567,6 @@ Les zones A, B1, B2 et C auxquelles l’indicateur fait référence corresponden
 A noter que la mise à jour du zonage peut influer sur l’amélioration ou la dégradation des indicateurs de pression de la demande et de mobilité.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 87 -->
 
 ### INDICATEUR 1.2 – Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS, PLS) par zone
 
@@ -2701,7 +2626,6 @@ Mode de calcul : cet indicateur est obtenu en calculant le rapport entre les nom
 Le mode de calcul retenu pour ce sous-indicateur mesure un « flux » et non une « cohorte » et ne prend pas non plus en compte la part des personnes hébergées parmi les décisions favorables rendues pour un hébergement et les recours « logement » réorientés vers un hébergement (autre volet de la loi DALO).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain
 
@@ -2756,7 +2680,6 @@ Cette accentuation ne reflète donc pas pleinement la politique de stimulation d
 Les taux de mobilité reflètent la situation actuelle de forte tension sur le parc social et le caractère captif de ses occupants. Cette faible mobilité réduit mécaniquement le stock de logements disponibles pour les nouveaux demandeurs et se traduit par des difficultés d’accès. En 2020, le taux de mobilité en zone A, particulièrement bas (6,4 % en 2020), est de nouveau en recul après la progression de 2019 (6,9 %), ce qui peut notamment s’expliquer par les circonstances sanitaires. Le taux de mobilité est en revanche plus élevé dans les zones moins tendues (il est d’autant plus élevé que la zone est peu tendue) mais on y observe un léger recul : B1 (-0,24  %), B2 (-0,2 %), à l'exception de la zone C.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 89 -->
 
 ### Indicateur 1.2
 
@@ -2781,7 +2704,6 @@ La part des attributions de logements sociaux (hors QPV) à destination des dema
 Certaines réformes des attributions sont encore en cours de déploiement. La généralisation de la cotation et celle de la gestion en flux (dont les décrets d'application ne datent que de décembre 2019 et février 2020) ne produiront pleinement leurs effets que dans plusieurs années – les bailleurs et les collectivités disposant également de 2021 pour réaliser ce déploiement. Par ailleurs, l'ensemble des territoires de la réforme des attributions ne sont pas tous dotés de conférences intercommunales du logement, dont les orientations en matière de politique d'attribution doivent être déclinées en objectifs par bailleurs et réservataires dans les conventions intercommunales d'attribution.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -2819,7 +2741,6 @@ Le nombre de communes soumises à 25 et 20 % a faiblement évolué par rapport 
 Par ailleurs, les taux de logements sociaux dans les communes soumises aux obligations de mixité sociale, ont faiblement évolué entre 2019 et 2020. Ces valeurs cachent toutefois une hétérogénéité de cas, la situation des communes volontaires ayant produit de nombreux logements pouvant masquer celles de communes moins dynamiques ou ayant rencontré des difficultés pour assurer un haut niveau de production.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 91 -->
 
 Il est, en outre, à noter que certaines communes déficitaires rencontrent des difficultés pour atteindre leurs objectifs triennaux, particulièrement celles soumises au taux cible 25 %. Cette tendance va s’accentuer les prochaines années du fait d’un rythme de rattrapage de plus en plus soutenu à mesure que l’échéance 2025 approche.
 
@@ -2870,7 +2791,6 @@ Sous-indicateur 3.1.3 : « Taux de logements financés par l’Anah en copropr
 Source des données  : les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. Classeur statistique sous Infocentre
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul : l’indicateur est calculé par le ratio suivant :
 
@@ -2889,7 +2809,6 @@ En matière de copropriétés, malgré le contexte de crise sanitaire, en 2020, 
 En matière d’habitat indigne, le taux d’intervention relatif à l’ensemble des interventions de l’agence s'établit à un niveau légèrement inférieur à celui de 2019 compte tenu de l’augmentation globale de l’activité sur les autres domaines d’intervention de l’Agence. Toutefois le nombre de logements traités au titre de la lutte contre l'habitat indigne (LHI) a augmenté en volume, soit 12 623 logements rénovés en 2020, contre 10 725 logements en 2019. Le taux de financement de ces dossiers au sein d’opérations programmées est à un niveau comparable à celui de 2019.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 93 -->
 
 ### OBJECTIF
 
@@ -2937,7 +2856,6 @@ Le programme « Habiter Mieux » de l’Anah, en mobilisant des subventions en
 Dans le parc social, l’éco-prêt logement social, prêt à taux bonifié distribué par la CDC, vise à répondre aux objectifs de rénovation de 125 000 logements sociaux par an. On rappelle que le montant maximum du prêt par logement a été fortement augmenté en 2019, afin de faciliter les sorties de passoires.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Enfin, la TVA à taux réduit à 5,5 % s’applique pour tous les travaux de rénovation énergétique des logements achevés depuis plus de 2 ans. De plus, les propriétaires des logements peuvent valoriser les gains énergétiques réalisés à l’occasion des travaux d’économie d’énergie auprès des fournisseurs d’énergie (rachat des certificats d’économie d’énergie).
 
@@ -2995,7 +2913,6 @@ Mode de calcul : l’indicateur est calculé par le ratio entre les nombres sui
 A noter que suite aux évolutions territoriales, notamment depuis la loi NOTRe qui a favorisé les fusions d’EPCI, des méthodes particulières de comptabilisation des PLUi ont été mises en place, distinguant les PLUi sur tout le territoire de l’EPCI des PLUi dits «  sectoriels » couvrant partiellement le territoire de l’EPCI,
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 95 -->
 
 ### INDICATEUR 5.2 – Développement des pôles urbains d'intérêt national
 
@@ -3045,7 +2962,6 @@ En 2020, le nombre de SCOT approuvés, et donc la population concernée, a conti
 Néanmoins, la réforme territoriale mise en œuvre en 2017 a induit un ralentissement des procédures en cours dans beaucoup de territoires ruraux et périurbains, voire la remise en question de certaines d’entre elles, justifiant des objectifs moins ambitieux. L’ordonnance sur la modernisation des SCOT, qui entre en vigueur en avril 2021, va assouplir son contenu pour donner plus de place au projet politique, devrait permettre de donner un nouveau souffle à la démarche au niveau national.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Sous-indicateur 5-1-2 : « Taux global de pénétration de la planification opérationnelle à l’échelle de l’EPCI (PLU intercommunal) »
 
@@ -3064,7 +2980,6 @@ Le développement de l’offre de logements sur les communes couvertes par un EP
 Ainsi, le ratio obtenu en comparant ces deux valeurs est de 0,96, soit légèrement en-dessous de la valeur-cible fixée à 1. Le report des élections municipales qui a retardé la mise en place des nouveaux exécutifs et les prises de décisions sur les projets en cours a été plus impactant pour les territoires à forts enjeux sur lesquels interviennent les EPA. Si la baisse de la production concerne la grande majorité des territoires d’EPA, à l’inverse les territoires de l’EPA de Saint-Étienne et de l’EPA Marne voient leur production augmenter respectivement de 4 % et 30 %.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 97 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3119,7 +3034,6 @@ Ainsi, le ratio obtenu en comparant ces deux valeurs est de 0,96, soit légèrem
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3166,7 +3080,6 @@ Ainsi, le ratio obtenu en comparant ces deux valeurs est de 0,96, soit légèrem
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 99 -->
 
 <!-- tableau id=p099-t225 pages=99 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3204,7 +3117,6 @@ Ainsi, le ratio obtenu en comparant ces deux valeurs est de 0,96, soit légèrem
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3250,7 +3162,6 @@ Ainsi, le ratio obtenu en comparant ces deux valeurs est de 0,96, soit légèrem
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 101 -->
 
 <!-- tableau id=p101-t136 pages=101 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -3298,7 +3209,6 @@ Ainsi, le ratio obtenu en comparant ces deux valeurs est de 0,96, soit légèrem
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p102-t136 pages=102 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3309,7 +3219,6 @@ Ainsi, le ratio obtenu en comparant ces deux valeurs est de 0,96, soit légèrem
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 103 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3383,7 +3292,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 109 -->
 
 <!-- tableau id=p109-t468 pages=109 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -3397,7 +3305,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p110-t150 pages=110 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -3424,7 +3331,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 111 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3463,7 +3369,6 @@ En 2020, les retraits d’engagements juridiques se sont élevés à 47,3 M€ 
 La consommation retraitée du programme 135 s’élève ainsi à 635 893 892 € en AE et 512 385 767 € en CP, au titre des nouveaux engagements et des paiements réalisés en 2020.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p112-t136 pages=112 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3495,7 +3400,6 @@ Enfin, l’amendement n°1218 a majoré les crédits du programme 135 de 10 M�
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 113 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3527,7 +3431,6 @@ Avec un montant de 9 786 280 € en AE et de 9 910 280 € en CP, l’année 2
 En Île-de-France, fin 2020, il reste à verser 19 799 510 € en CP sur les AE engagées.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p114-t157 pages=114 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3566,7 +3469,6 @@ Les restes à payer au 31 décembre 2020 correspondent à 93 % à des engagemen
 Le montant des restes à payer est structurellement élevé car les paiements s’échelonnent sur la durée réalisation de ces opérations (de 4 à 8 ans en moyenne).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3611,7 +3513,6 @@ Les crédits dédiés au financement de la construction et de l’amélioration 
 Le FNAP est un établissement public national à caractère administratif, créé par le décret n°2016-901 du 1er juillet 2016, ayant pour objet principal de financer les aides à la pierre (y compris le financement de la réalisation de logements très sociaux et de la mise en œuvre de dispositifs d’intermédiation locative dans les conditions prévues à l’article L. 302-9-1 du CCH). Il peut également financer des actions annexes aux aides à la pierre (actions d’ingénierie ayant pour objectif de promouvoir l’accès au logement des personnes et familles défavorisées, actions d’accompagnement visant à moderniser le secteur du logement social).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Développement et amélioration du parc locatif social
 
@@ -3640,7 +3541,6 @@ A titre d'information, le nombre de logements sociaux (reconstitution de l’off
 Le nouveau programme national de renouvellement urbain est désormais pleinement opérationnel et a poursuivi sa montée en puissance, en 2020.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 117 -->
 
 #### Synthèse logement locatif social
 
@@ -3683,7 +3583,6 @@ En vertu de la loi n° 2000-614 du 5 juillet 2000 relative à l’accueil et à 
 En outre, ont également financées sur cette enveloppe et pour le compte de la délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL), les actions concernant la résorption des bidonville et l’évacuation des campements illicites décidées dans le cadre du plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -3722,7 +3621,6 @@ Ces crédits correspondent aux commissions de gestion des dispositifs dont est c
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 119 -->
 
 <!-- tableau id=p119-t145 pages=119 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3762,7 +3660,6 @@ Les crédits affectés aux actions de l’État contre l’habitat insalubre ou 
 Le programme 135 a par ailleurs effectué en 2020 un versement de 4,7 M€ au profit de l’Anah afin de renforcer l’action de l’Agence sur les 6 territoires d'accélération en matière de lutte contre l’habitat indigne, pour lesquels cette problématique est très prégnante (Alpes-Maritimes, Bouches-du-Rhône, Nord, Essonne, Seine-Saint-Denis et Val-de-Marne). Cette aide a permis, d'une part, de majorer le montant des subventions versées aux propriétaires occupants et bailleurs pour les aider à réaliser des travaux destinés à sortir le logement de l'indignité et, d'autre part, de majorer le montant des subventions versées aux communes et EPCI pour financer les travaux d'office. 4,4 M€ ont été dépensés à ce titre par l'Anah en 2020.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -3802,7 +3699,6 @@ La consommation de crédits liés au contentieux DALO s’est élevée en 2020 �
 Les crédits consommés au titre du contentieux de l’urbanisme se sont élevés en 2020 à 0,9 M€ en AE et 0,8 M€ en CP, en forte baisse par rapport aux années précédentes en raison de la crise sanitaire. Les dépenses de contentieux en matière d’urbanisme et d’aménagement concernent principalement les contentieux relatifs aux permis de construire, aux refus de permis de construire, aux arrêtés interruptifs de travaux et aux projets d’aménagement. Dans le cas des exécutions d’office, des dépenses peuvent par ailleurs être engagées en dehors de toute mise en cause de l’administration, en vertu notamment de décisions rendues à la suite d’occupation sans titre du domaine public, visant à prévenir les risques pour les personnes et les biens pour lesquels la responsabilité de l’État pourrait être engagée.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 121 -->
 
 ### Qualité de la construction
 
@@ -3849,7 +3745,6 @@ Dans ce cadre, une subvention de l’État a été accordée à ces observatoire
 Fin 2020, le réseau comptait 32 organismes d’observation des loyers opérationnels couvrant 52 agglomérations, soit plus d'un tiers de la population française.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Rénovation thermique des logements privés
 
@@ -3886,7 +3781,6 @@ La contribution du programme 135 au Grand plan d’investissement se décompose 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 123 -->
 
 <!-- tableau id=p123-t145 pages=123 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3930,7 +3824,6 @@ Le programme 135 est le principal financeur d’un marché passé par le commiss
 En matière d’aménagement, d’urbanisme et d’habitat, des enveloppes centrale et locales permettent de soutenir la réalisation d’études aux deux échelons. Ces études permettent de mettre au point des méthodologies pour l’accompagnement des collectivités locales et adapter aux territoires les politiques publiques portées par l’État en matière d’aménagement, d’urbanisme, de construction et de politique du logement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Plus précisément, les études centrales permettent d’améliorer la connaissance sur la mise en œuvre des politiques (projets de carte des loyers, porter à connaissance numérique, etc.). Elles ont également un volet prospectif, apportant par exemple des éléments d’éclairage en vue d’évolutions législatives ou réglementaires (banque de données de fiches opérationnelles sur les conditions d’applications du RNU, etc.).
 
@@ -3967,7 +3860,6 @@ Concernant les systèmes d’information relatifs à la politique du logement, l
 - Concernant le Système Prioritaire Logement (SYPLO), permettant la mobilisation du contingent préfectoral en matière d’attribution de logements sociaux, l'hébergement a été basculé sur une nouvelle plateforme afin d'améliorer les temps de réponse et la première version du nouveau SI référentiel REFSIL a été développée ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 125 -->
 
 - L’application relative au Système d’Enregistrement des Logements-foyer (SELFY) a poursuivi son développement ;
 
@@ -4006,7 +3898,6 @@ Par ailleurs, le Géoportail de l’urbanisme, qui permet un accès dématérial
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Villes et territoires durables
 
@@ -4037,7 +3928,6 @@ L’atelier des territoires est une démarche portée par le ministère depuis 2
 - sur les territoires exposés à des problématiques complexes : le littoral, l’exposition aux risques, le changement climatique en montagne, la dégradation des paysages périurbains, etc.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 127 -->
 
 L’intervention concomitante de l’atelier sur plusieurs sites permet également le développement d’une approche comparative, l’émergence de principes d’interventions reproductibles dans des contextes similaires et de nouveaux modes de gouvernance de projet. Ces différents enseignements alimentent des réflexions nationales (adaptations législatives ou réglementaires, évolution des méthodes…).
 
@@ -4062,7 +3952,6 @@ La région de Corse bénéficie notamment d’une aide financière sur les anné
 Pour accompagner les collectivités compétentes dans l’élaboration de PLU intercommunaux (PLUi), l’action de l’État s’appuie sur une animation d’un club national et de clubs régionaux. Depuis 2018, l’État encourage également les démarches volontaires d’EPCI à travers une nouvelle forme d’accompagnement, plus transversal et de proximité. Il s’agit de valoriser les bonnes pratiques par le biais d’un « tour de France » des PLUi, organisé dans des territoires exemplaires ou pionniers ainsi que par des journées des référents des club PLUi. L’alimentation du site internet dédié, ainsi que les publications issues de cet accompagnement viendront enrichir la réflexion et la connaissance des communautés en matière de PLUi.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 A la suite de la concertation nationale lancée en 2019 « planifions nos territoires ensemble », l’ordonnance de modernisation des Scot a été publiée en juin 2020 et entre en vigueur en avril 2021. Elle tire les conséquences de la création du schéma régional d'aménagement, de développement durable et d'égalité des territoires (SRADDET) et du transfert de la compétence en matière de plan local d'urbanisme aux établissements publics de coopération intercommunale à fiscalité propre. Le périmètre, le contenu et la structure du SCOT sont revus afin d'accroître la cohérence entre les thématiques traitées et de rendre plus lisible le projet stratégique. Le périmètre du SCOT est étendu au bassin d'emploi au lieu du bassin de vie. Un débat sur le périmètre doit avoir lieu lors du bilan à six ans du schéma, lorsque ce périmètre coïncide avec celui d'un plan local d'urbanisme intercommunal. Un renforcement du rôle du document dans la transition énergétique est proposé, par la possibilité donnée au SCOT de valoir plan climat-air-énergie territorial (PCAET).
 
@@ -4087,7 +3976,6 @@ Un exercice de programmation est en cours pour la période 2018-2022 suivant 4 a
 En matière d’aménagement et d’urbanisme, les études menées au niveau local contribuent à l’élaboration des documents de planification territoriale et à accompagner les interventions de l’État dans l’élaboration et la révision de ces documents (SCOT et PLUi). Elles visent prioritairement à promouvoir une montée en qualité des documents d’urbanisme avec une meilleure prise en compte des enjeux contemporains d’aménagement (préservation de l’environnement, mixité fonctionnelle et sociale, création de logement et densification maitrisée…). Elles visent également, en complémentarité avec les travaux conduits par les établissements publics fonciers ou d’aménagement et les agences d’urbanisme, à définir des stratégies d’intervention territorialisées et à promouvoir des démarches favorisant le développement durable et équilibré des territoires.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 129 -->
 
 #### Architectes-conseils et paysagistes-conseils de l’État
 
@@ -4120,7 +4008,6 @@ L’établissement public d’aménagement Orly-Rungis-Seine amont va bénéfici
 Le détail des financements accordés figure dans le tableau ci-dessous.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Opérations en cours dans les régions autres que l’Île-de-France
 
@@ -4135,12 +4022,10 @@ La LFI a doté le programme d’une enveloppe de 12,6 M€ pour compléter le f
 Ces financements ont permis de réaliser des expertises pré-opérationnelles et financières et de soutenir la phase d’investissement nécessaire au lancement d’une grande opération (mobilisation foncière, études opérationnelles et travaux d’aménagement) dans des territoires à enjeux pour produire davantage de logements et à moindre coût que dans le diffus.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 131 -->
 
 ### Exécution 2020 de la brique politique d’aménagement
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4174,7 +4059,6 @@ Ces financements ont permis de réaliser des expertises pré-opérationnelles et
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 133 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4231,7 +4115,6 @@ Ces financements ont permis de réaliser des expertises pré-opérationnelles et
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -4256,7 +4139,6 @@ Le montant des financements en matière de résorption de l'habitat insalubre ir
 La consommation des crédits de paiement de l’enveloppe d’intervention connaît une nette progression pour atteindre 888,0 M€ contre 611 M€ en 2019, soit (+45 %). Cette évolution est portée par la croissance continue de l’activité constatée au cours des trois derniers exercices.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 135 -->
 
 Le niveau de l’exécution budgétaire relatif aux autres enveloppes (fonctionnement, investissement et personnel), au-dessus de l’exécution constatée en 2019 au regard de l’impact des nouvelles missions de l’Agence, est légèrement inférieur à la prévision du budget rectificatif n°4.
 
@@ -4284,7 +4166,6 @@ La distribution de la capacité d’engagement disponible par l’Anah aux 183 t
 Les aides aux propriétaires occupants ont porté sur la lutte contre la précarité énergétique, la lutte contre l’habitat indigne et très dégradé et le maintien à domicile des personnes âgées ou handicapées. Elles ont représenté 88  % des logements rénovés.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 Les aides aux propriétaires bailleurs ont porté sur la lutte contre l’habitat indigne et très dégradé ainsi que sur l’habitat moyennement dégradé, mais aussi sur la précarité énergétique de leurs locataires. Elles ont représenté près de 2 % des logements rénovés.
 
@@ -4306,7 +4187,6 @@ La nouvelle prime MaPrimeRénov’ et le programme « Habiter Mieux », tous deu
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 137 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -4352,7 +4232,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p138-t144 pages=138 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4411,7 +4290,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 139 -->
 
 <!-- tableau id=p139-t142 pages=139 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4468,7 +4346,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 ### CGLLS - CAISSE DE GARANTIE DU LOGEMENT LOCATIF SOCIAL
 
@@ -4525,7 +4402,6 @@ En 2020, aucune aide nouvelle n’a été engagée et 0,323 M€ ont été pay�
 En 2020, 4,729 M€ d’aides ont été engagés au titre du fonds de soutien à l’innovation créé par l’article 119 de la loi ALUR du 24 mars 2014 et 1,066 M€ de paiements ont été réalisés sur l’exercice.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 141 -->
 
 ### L’octroi de garanties : 193 M€
 
@@ -4558,7 +4434,6 @@ En effet, la CGLLS a accordé sa garantie pour 18 M€ de prêts à 10 organism
 - la cotisation ANCOLS : depuis 2015, la CGLLS recouvre la cotisation destinée au financement de l’Agence nationale de contrôle des organismes de logement social (ANCOLS). L’assiette de cette cotisation étant la même que celle de la cotisation perçue par la CGLLS, la Caisse a été chargée d’effectuer, via sa plate-forme de télédéclaration, le recouvrement de la cotisation ANCOLS. Le produit ainsi collecté est versé à l’ANCOLS dans la limite d’un plafond fixé en loi de finances, la somme excédant ce plafond étant versée au budget général de l’État. Cette « cotisation ANCOLS », dont le montant s’est élevé à 11,484 M€, est comptabilisée en compte de tiers par la CGLLS puisqu’elle n’impacte pas le budget de l’établissement qui n’agit que comme prestataire de service à titre gratuit.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p142-t178 pages=142 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4595,7 +4470,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 143 -->
 
 <!-- tableau id=p143-t142 pages=143 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4655,7 +4529,6 @@ Les produits de la CGLLS proviennent à 85 % des cotisations des organismes de 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p144-t142 pages=144 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4719,7 +4592,6 @@ Les produits de la CGLLS proviennent à 85 % des cotisations des organismes de 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 145 -->
 
 <!-- tableau id=p145-t161 pages=145 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4759,7 +4631,6 @@ Mission d’évaluation et d’étude : 10 études/analyses ont été finalisée
 - des études thématiques relatives au secteur des OLS (« la vente à l’unité de logements par les organismes de logement social ») réalisée dans le cadre d’une prestation externe.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 Parmi ces études, à titre d’illustration, peuvent notamment être citées l’étude sur la PEEC et le financement du logement social, l'étude sur la vacance dans le parc social, l'étude sur la mobilité dans le parc social, l'étude sur les bénéficiaires des emplois de la PEEC, celle sur les attributions DALO ainsi que celle sur les charges locatives des logements locatifs sociaux.
 
@@ -4786,7 +4657,6 @@ Les autres produits concernent presque uniquement des reprises sur provisions.
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 147 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -4829,7 +4699,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p148-t144 pages=148 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4888,7 +4757,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 149 -->
 
 <!-- tableau id=p149-t142 pages=149 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4945,7 +4813,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 ### FNAP - FONDS NATIONAL DES AIDES À LA PIERRE
 
@@ -4976,7 +4843,6 @@ En 2020, le FNAP a encaissé une somme totale de 532 981 529 M€ se décompos
 - 25 159 957,24 € reçus au titre de la majoration SRU (art L.302-9-1 du CCH), en diminution par rapport à 2019 (27,6 M€).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 151 -->
 
 Le FNAP finance trois types d’opérations sur le programme 135 :
 
@@ -5019,7 +4885,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p152-t142 pages=152 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5076,7 +4941,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 153 -->
 
 <!-- tableau id=p153-t142 pages=153 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -5144,7 +5008,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 ## IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5177,7 +5040,6 @@ Aujourd’hui la politique d’aménagement est prioritairement orientée vers l
 - Le programme France Services : annoncé par le Président de la République le 25 avril 2019, le déploiement du dispositif France Services, identifié comme objet de la vie quotidienne (OVQ), a été initié le 1 er janvier 2020. 14,9 M€ ont été consommés sur le programme 112 pour le financement de 992 structures (soit 277 MSAP et 715 France Services hors postales) à hauteur de 30 K€ à parité entre le FNADT et les financements des partenaires du programme (CAF, Pôle Emploi, CNAM, CNAV, MSA, ministère de l’Intérieur et ministère de l’Économie, des finances et de la relance). Ce déploiement s’est notamment appuyé sur la montée en gamme de plus de 550 maisons de services au public (MSAP) labellisées France Services.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire BILAN STRATÉGIQUE Programme n° 112 157 -->
 
 - Le programme « Nouveaux lieux, nouveaux liens » qui vise à proposer aux citoyens, partout sur le territoire, de nouvelles activités et de nouveaux services regroupés dans des lieux entièrement équipés en numérique, en soutenant ceux qui créent, inventent et portent ces nouvelles activités, et en impliquant des partenaires publics et privés (par exemple tiers-lieux, espaces de co-working etc). L’année 2020 a vu le déploiement du dispositif des fabriques de territoire : 7,9 M€ ont été mobilisés sur le programme 112 pour un soutien à hauteur de 50 K€ à 158 fabriques labellisées.
 
@@ -5198,7 +5060,6 @@ En 2020, l'agence a mis en place les premières aides « sur mesure » aux col
 L’Agence est également intervenue dans le déploiement de grands programmes territorialisés d’intervention, aménagement numérique et mobile, revitalisation des centres-villes, accès aux services, afin de soutenir les projets portés par les collectivités (Territoires d’industrie, Action Cœur de ville, etc.). Elle intervient également en appui spécifique aux territoires en transition économique, écologique ou démographique.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### 3- Inscrire le partenariat avec l’État dans la durée grâce à de nouveaux contrats territoriaux pluriannuels et globaux
 
@@ -5213,7 +5074,6 @@ Le Gouvernement poursuit cette dynamique de renouvellement de la contractualisat
 Enfin, l’État poursuit les actions en faveur des territoires concernés par le redéploiement des implantations territoriales des armées à travers les contrats de redynamisation de site de défense (CRSD) destinés à recréer un volume d’emplois et d’activité économique comparable à celui supprimé sur le territoire en cause. 2,8  M€ ont été mobilisés en 2020 pour la réalisation des projets des CRSD de Châlons-en-Champagne, Dijon-Longvic, Varennes-sur-Allier, Luxeuil-les-Bains et Creil.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire BILAN STRATÉGIQUE Programme n° 112 159 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5228,7 +5088,6 @@ Enfin, l’État poursuit les actions en faveur des territoires concernés par l
 ### INDICATEUR 2.1 Réduction du temps d'accès des usagers à une maison de services au public (MSAP) ou à une maison « France Services »
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5270,7 +5129,6 @@ Commentaires techniques
 Source des données :  Application «PAT» (prime à l’aménagement du territoire). Constatation et certification par les services instructeurs (préfectures de région et de département) de la création ou du maintien des emplois primés et des investissements réalisés à l’échéance de la réalisation du programme.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 161 -->
 
 Modalité de calcul
 
@@ -5295,7 +5153,6 @@ S’agissant des investissements réalisés par les entreprises primées, la ré
 Les dossiers correspondant aux engagements de PAT sont hétérogènes d’une année sur l’autre et les constats en matière d’emplois et d’investissements effectués sur les dossiers ouverts au cours d’une année ne sont pas liés aux résultats des années adjacentes. Ainsi, la réalisation 2020, établie à partir des dossiers ouverts en 2013, est inférieure aux résultats constatés en 2019 sur des dossiers ouverts en 2012.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -5335,7 +5192,6 @@ Le deuxième sous-indicateur relatif aux opérateurs partenaires permet de mesur
 Pour 2021, l’objectif est de renforcer le déploiement des France Services afin d’améliorer la qualité d’accueil des usagers et leur offrir le panel de services le plus large possible.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 163 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5382,7 +5238,6 @@ Pour 2021, l’objectif est de renforcer le déploiement des France Services afi
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5421,7 +5276,6 @@ Pour 2021, l’objectif est de renforcer le déploiement des France Services afi
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 165 -->
 
 <!-- tableau id=p165-t226 pages=165 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5463,7 +5317,6 @@ Pour 2021, l’objectif est de renforcer le déploiement des France Services afi
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5506,7 +5359,6 @@ Pour 2021, l’objectif est de renforcer le déploiement des France Services afi
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 167 -->
 
 <!-- tableau id=p167-t136 pages=167 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -5527,7 +5379,6 @@ Pour 2021, l’objectif est de renforcer le déploiement des France Services afi
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5571,7 +5422,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p170-t694 pages=170-171 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -5589,7 +5439,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 171 -->
 
 <!-- tableau id=p171-t616 pages=171-172 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -5607,10 +5456,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 173 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5674,7 +5521,6 @@ Le tableau ci-dessous présente la consommation des crédits par action et dispo
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p174-t508 pages=174 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5697,7 +5543,6 @@ Le second amendement a procédé à une majoration de 2 M€ en AE et en CP de 
 Les ouvertures et annulations de crédits opérées en cours de gestion sur le programme 112, par voie législative ou réglementaire, sont explicitées ci-après.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 175 -->
 
 ### 1) Reports de crédits 2019 sur 2020
 
@@ -5734,7 +5579,6 @@ En 2020, les ouvertures de fonds de concours et par voie d’attribution de prod
 - 9 244 800 € en AE et CP au titre de la participation d’opérateurs nationaux au financement de la politique publique d’accessibilité aux services (programme France Services).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p176-t136 pages=176 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5752,7 +5596,6 @@ La réserve de précaution du programme a été calculée avec un taux de mise e
 La totalité de la réserve initiale a fait l'objet d'un dégel en cours de gestion, pour le financement du dispositif "Campagnes d'été".
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 177 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5785,7 +5628,6 @@ L’année 2020 a représenté la dernière année d’exécution des engagement
 Le montant total des CP affectés aux CPER représente plus du tiers des crédits consommés sur le programme en 2020. Sur 92,2 M€ payés au titre des CPER, 3,9 M€ ont été consacrés au financement des restes à payer de la génération 2007-2014 des CPER. Au 31 décembre 2020, les restes à payer issus de cette génération sont évalués à 4,1 M€. Il convient de rappeler que des retraits d’engagements juridiques sont intervenus sur cette période et que ces derniers diminuent mécaniquement le montant des restes à payer. S’agissant de la génération 2015-2020, les restes à payer au 31 décembre 2020 s’élèvent à 175,4 M€.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -5808,7 +5650,6 @@ Le montant total des CP affectés aux CPER représente plus du tiers des crédit
 Le montant des crédits pour chaque région a été ajusté en programmation initiale pour correspondre aux besoins remontés en dialogue de gestion. L'exécution a été conforme à la programmation initiale s'agissant des AE. Le rythme de consommation des CP, inférieur aux prévisions, est relativement dynamique compte tenu des difficultés structurelles observées dans les outre-mer concernant l’avancement des projets (du fait principalement de la fragilité financière ou d’un défaut d’expertise des porteurs de projet).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 179 -->
 
 <!-- tableau id=p179-t157 pages=179 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5843,7 +5684,6 @@ Le montant des crédits pour chaque région a été ajusté en programmation ini
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, la consommation totale des crédits de paiement hors titre 2 du programme 112 s’est élevée à un montant total de 266 602 713 €, réparti comme suit :
 
@@ -5887,7 +5727,6 @@ Les postes de dépenses concernés par des restes à payer au 31 décembre 2020 
 - FNADT hors CPER : 30,15 €. Les projets d’investissements au titre du FNADT hors CPER sont portés sur une période moyenne de 5 ans.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 181 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5927,7 +5766,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -5964,7 +5802,6 @@ La consommation 2020 en CP des CPER 2007-2014 s’est élevée à 3,9 M€. L�
 La consommation 2020 en AE et CP de la génération des CPER et CPIER 2015-2020 s’est élevée à 99,8 M€ en AE (dont plus de la moitié ont été engagées dans six régions : Nouvelle-Aquitaine, Auvergne-Rhône-Alpes, Grand Est, Hauts-de-France, Bourgogne-Franche-Comté et Bretagne) et 87,3 M€ en CP (dont plus de la moitié ont été mandatés dans six régions : Occitanie, Grand Est, Nouvelle-Aquitaine, Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté et Bretagne).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 183 -->
 
 Les financements ont été les suivants :
 
@@ -5985,7 +5822,6 @@ Les financements ont été les suivants :
 - les dotations aux établissements publics d’aménagement (EPA) : 1,2 M€ en AE et 1,8 M€ en CP. Ces établissements interviennent dans quatre domaines principaux (renouvellement des quartiers anciens, aménagement, développement économique et promotion du territoire). Les versements ont porté sur l’EPA de Saint-Étienne en Auvergne-Rhône-Alpes (0,97 M€ en AE et 1,59 M€ en CP) et sur l’EPA d’Alzette-Belval en Pays de la Loire (0,24 M€ en AE et en CP) ;
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - la politique de coopération métropolitaine et transfrontalière : 6,7 M€ en AE et 5,3 M€ en CP. À ce titre, plusieurs projets d’ingénierie territoriale à destination des collectivités locales ont été financés en Île-de-France (pour la réalisation d’une ZAC ou encore d’un plan aménagement et circulation douce). Peut également être citée l’élaboration d’une stratégie de mobilité sur le territoire des 3 EPCI du Doubs central. Concernant la coopération transfrontalière, les financements ont concerné principalement l’assistance technique des organes communs du programme Interreg – Grande Région au titre de l’année 2020 ;
 
@@ -6008,7 +5844,6 @@ Pactes de développement territorial (11,65 M€ en AE et 11,3 M€ en CP)
 - le contrat triennal de Strasbourg : 1,1 M€ en AE et 1,8 M€ en CP. Ce contrat a pour objectifs principaux d’améliorer l’accessibilité de la capitale parlementaire de l’Europe et de poursuivre le développement de projets concourant au rayonnement européen de Strasbourg. En 2020, les crédits ont surtout été utilisés pour les travaux du parc des expositions (pour 1,1 M€ en AE et 0,9 M€ en CP) ;
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 185 -->
 
 - le Pacte Lorraine : 0,6 M€ en CP. Un contrat particulier État-Lorraine a été signé pour la période 2014-2016 avec pour objet de valoriser les potentiels des territoires lorrains, qu’ils soient académiques, entrepreneuriaux ou territoriaux. En 2020, les crédits de paiement versés ont ainsi permis d’apurer une partie des restes à payer relatifs aux différents dossiers engagés entre 2014 et 2016, tels que le projet d’hôpital virtuel de Lorraine du campus santé de Brabois à Nancy ou la création d’un village vacances animalier sur le site du parc animalier de Sainte-Croix (57).
 
@@ -6046,7 +5881,6 @@ Les actions relatives au développement solidaire et durable ont représenté 2,
 Afin de retracer la consommation réelle de l’action 12, il convient de préciser que les consommations en AE indiquées dans le tableau en début de rubrique doivent faire l’objet de plusieurs retraitements.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Tout d’abord, il convient d’ajouter les clôtures d’engagement juridiques sur des années antérieures à 2020 qui n’ont pas fait l’objet d’une opération autorisée de recyclage. Ces clôtures ont conduit à un ajustement à la baisse du montant des engagements, en générant une écriture négative dans Chorus. Ainsi, un complément de 3 396 642 € en AE doit être ajouté à la consommation présentée pour déterminer la consommation effective 2020.
 
@@ -6082,7 +5916,6 @@ Au niveau des services déconcentrés, 57 K€ ont été engagés dans le cadre
 À cela s’ajoute une consommation de 43 K€ en AE et 721 K€ en CP au titre du solde d’anciens engagements juridiques relatifs aux dépenses de fonctionnement du CGET et des commissariats de massif. À compter de 2020, ces dépenses sont intégrées à la subvention pour charges de service public de l’ANCT.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 187 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -6107,7 +5940,6 @@ L’amélioration de l’accessibilité des services au public se concrétise é
 Enfin, le financement du développement des services à la population s’est poursuivi en 2020 conformément aux engagements d’ores et déjà passés pour 0,02 M€ en CP uniquement. Ces crédits ont principalement concerné la couverture des restes à payer relatifs aux 300 maisons de santé pluridisciplinaires du plan national 2010-2013.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Fabriques de territoire (7,9 M€ en AE et 7,8 M€ en CP)
 
@@ -6130,7 +5962,6 @@ De plus, 0,75 M€ en AE et 0,66 M€ en CP ont été consacrés à l’auto-d
 Les actions économiques liées à l’attractivité économique et à la compétitivité des territoires ont mobilisé 0,05  M€ en AE et 1,04 M€ en CP. Les engagements portent sur un projet mené en région Hauts-de-France en lien avec la chambre régionale d’agriculture. Les crédits de paiement ont permis de financer les engagements pris au titre du contrat d’intérêt national (CIN) « Porte sud du Grand Paris », situé dans l’Essonne (0,6 M€ en CP), et qui porte sur l’amélioration de l’offre en transport, du développement économique et de l’attractivité résidentielle. Ils ont également concerné la couverture d’engagements antérieurs relatifs à la mise en valeur touristique de l’arsenal maritime de Rochefort (0,15 M€ en CP), à la construction d’un bâtiment blanc sur la zone d’activités Actival à Bogny-sur-Meuse dans le cadre du contrat de développement économique des Ardennes (0,1 M€ en CP) ou à l’appui à l’ingénierie de projet en Nouvelle-Aquitaine dans le cadre du dispositif « territoires d’industrie » (0,04 M€ en CP).
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 189 -->
 
 Programmes d’accompagnement des territoires confrontés à la fermeture d’installations militaires (2,8  M€ en AE et 2,5 M€ en CP)
 
@@ -6162,7 +5993,6 @@ Ensuite, il convient de corriger les différentes erreurs d’imputation. En eff
 En conséquence des ajustements précisés ci-dessus, la consommation réellement imputable à l’action 13 s’élève à 78 215 376 € en AE et 78 381 256 € en CP.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p190-t168 pages=190 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6200,7 +6030,6 @@ Subvention pour charges de service public à Business France (4,72 M€ en AE e
 En 2020, la subvention pour charges de service public versée par la DGCL à Business France s’est élevée à 4,72 M€ en AE et CP. Cette subvention a été versée en une fois. Business France est l’un des deux opérateurs rattachés au programme 112. Sa tutelle est exercée à la fois par le ministère de la Cohésion des territoires et par les ministères en charge de l’Économie et des Affaires étrangères. Business France reçoit à ce titre une autre subvention versée à partir du programme 134 « Développement des entreprises et du tourisme ». Les éléments relatifs à la gestion 2020 de Business France sont précisés plus en détail dans la partie Opérateur du RAP du programme 134.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 191 -->
 
 Études et évaluations (0,61 M€ en AE et 0,4 M€ en CP)
 
@@ -6239,7 +6068,6 @@ Les partenaires nationaux œuvrant en faveur de l’aménagement du territoire (
 Une association a également bénéficié d’une subvention de 50 K€ en AE et en CP dans le cadre du dispositif « Campagne d’été » pour resserrer le maillage social autour de la mise à l’emploi des jeunes en milieu rural par le sport.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Études (0,03 M€ en AE et 0,09 M€ en CP)
 
@@ -6286,7 +6114,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 193 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6317,7 +6144,6 @@ Contrats de ruralité (21,57 M€ en CP)
 Les actions réalisées dans les contrats de ruralité ont pour objectif de soutenir l’attractivité économique et la compétitivité de ces territoires ruraux d’une part, et de soutenir le développement solidaire et équilibré des territoires d’autre part. En 2020, seuls des crédits de paiements permettant de solder une partie des engagements pris en 2017 ont été exécutés sur le programme 112. Les nouveaux engagements ont été pris sur le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements ».
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le premier objectif peut être classé autour de trois axes :
 
@@ -6352,7 +6178,6 @@ Le Pacte État-métropoles a été signé le 6 juillet 2016 et a une triple ambi
 Tout comme pour les contrats de ruralité, seuls des crédits de paiement ont été exécutés sur le programme 112 afin de solder les engagements pris en 2017. Les paiements réalisés ont permis de financer notamment les opérations suivantes : déploiement d’un réseau Wifi multiservices en mobilité sur les lignes de tramway de Nice, développement d’outils logistiques et portuaires de pointe pour le grand port maritime de Marseille, déploiement de la plateforme de données territoriales orientées big data (métropole de Lyon).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 195 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -6426,12 +6251,10 @@ Tout comme pour les contrats de ruralité, seuls des crédits de paiement ont é
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le programme 112 subventionne les opérateurs listés ci-dessus pour des prestations données, par le biais de transferts budgétaires permettant le financement d'actions précises et définies. A ce titre, aucune prévision ne peut être ainsi réalisée en loi de finances puisque ces transferts sont dépendants des programmations réalisées en cours d'année. En 2020, cela a notamment été le cas du financement du déploiement des micro-folies (EPPGHV) ou encore des études relatives à l'aménagement du territoire auprès de laboratoires d'universités. Ces dépenses ont pour caractéristique d'être ponctuelles. A l'inverse, parmi les crédits mentionnés ci-dessus, seules les dotations à l'Agence nationale de la cohésion des territoires (ANCT) et à Business France correspondent à une subvention pour charges de service public dont le programme assure un suivi spécifique des crédits.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 197 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -6480,7 +6303,6 @@ Dans le contexte de la préfiguration de l’Agence et de sa mise en place au 1e
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -6513,7 +6335,6 @@ Par ailleurs, la feuille de route affirme la volonté de l’Agence d’agir pou
 - accélérer l’accompagnement des collectivités dans l’élaboration et la conclusion des contrats de relance et de transition écologique.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 199 -->
 
 Enfin, l’Agence ambitionne de concrétiser la promesse d’un « État plateforme » en adoptant un mode de fonctionnement décloisonné en interne, comme avec l’ensemble des parties prenantes (ministères, partenaires, collectivités, etc.).
 
@@ -6550,7 +6371,6 @@ Ce premier COP est particulier. Outre les conséquences de la crise sanitaire, i
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2020 -->
 
 Le montant total de la SCSP versée en 2020 est de 50,346 M€, en baisse de 1,34 M€ par rapport au BI 2020. La baisse s’explique par l’exécution à la DGCL d’une partie des dépenses budgétées initialement à l’ANCT.
 
@@ -6598,7 +6418,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 201 -->
 
 ### Commentaires techniques relatifs à la consommation (tableau compte de résultat)
 
@@ -6631,7 +6450,6 @@ Les ressources propres : le montant des recettes propres est de 8,3 M€ soit 
 Exploitation – activités commerciales : les recettes d’exploitation sont de 1, 842 M€, en phase avec le BR3 2020. Le montant prévu au BI 2020 tenait compte à tort de 2 M€ de refacturation des dépenses d’exploitation du centre commercial de Grigny, finalement traitées en comptes de tiers.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2020 -->
 
 Les subventions d’investissement : l’ANCT, dans le cadre de ses activités d’investissements dans les centres commerciaux et artisanaux, bénéficie de subventions d’investissement provenant des collectivités territoriales. Ces subventions représentent en moyenne entre 40 et 50 % du montant de l’investissement. Le montant des dépenses d’investissement réalisées étant inférieur aux prévisions 2020, il en est de même pour les subventions d’investissement qui sont en retrait par rapport aux prévisions et s’élèvent à 2,9 M€.
 
@@ -6656,7 +6474,6 @@ L’exécution de l’enveloppe des crédits de personnel au 31 décembre 2020 s
 Le solde budgétaire constaté en 2020 est 27,9 M€ (1,9 M€ au budget initial 2020) en raison des moindres dépenses. La capacité d’autofinancement de l’établissement s’élève à 18,3 M€ et le niveau de trésorerie de fin d’année 2020 est de 28 M€.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 203 -->
 
 <!-- tableau id=p203-t144 pages=203 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6711,7 +6528,6 @@ Le solde budgétaire constaté en 2020 est 27,9 M€ (1,9 M€ au budget initi
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p204-t142 pages=204 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6770,7 +6586,6 @@ Les transferts avec le programme 112 et la DGCL sont positionnées sur la lignes
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2020 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 205 -->
 
 Pour 2020, l’agence disposait d’un plafond d’emplois de 332 ETPT réparti comme suit :
 
@@ -6795,7 +6610,6 @@ Au 31 décembre 2020, l’exécution du plafond d’autorisation d’emplois en 
 ## INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Interventions territoriales de l'État Programme n° 162 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6822,7 +6636,6 @@ Le programme a ainsi poursuivi en 2020 la mise en œuvre des mesures répondant 
 - L’action 06 « Plan d’action gouvernemental pour le Marais poitevin » entend préserver le patrimoine naturel en combinant la mise en œuvre d’un site « Natura 2000 » et d’une opération « Grand site de France », la reconquête du label de parc naturel régional (PNR) et le respect de la directive cadre sur l’eau. L’obtention du label « Grand site de France » en 2010, du label PNR en 2014, et la consolidation de l’objectif de développement d’une agriculture respectueuse de l’environnement tout en améliorant la gestion hydraulique du marais illustrent la réussite de cette action qui arrive à son terme. L’année 2020 est consacrée au solde des dernières opérations.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2020 Interventions territoriales de l'État BILAN STRATÉGIQUE Programme n° 162 209 -->
 
 - L’action 08 « Volet territorialisé du plan national d’action chlordécone en Martinique et en Guadeloupe » vise à répondre aux risques liés à la contamination des sols par ce pesticide. La seconde partie du Plan III, pour la période 2017-2020, intègre une logique à plus long terme de développement durable des territoires. L’année 2020 est consacrée, d’une part à la mise en œuvre de la feuille de route 2019-2020 pour renforcer les mesures du plan chlordécone III et, d’autre part, à l’élaboration concertée du plan IV pour la période 2021-2027.
 
@@ -6849,7 +6662,6 @@ Par ailleurs, la consolidation de la gouvernance du programme se poursuit avec l
 ### INDICATEUR 3.1 Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6902,7 +6714,6 @@ Les résultats 2020, légèrement supérieurs à la prévision, montrent néanmo
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 211 -->
 
 Commentaires techniques
 
@@ -6953,7 +6764,6 @@ A l’inverse, les plans de surveillance, pris en compte ici, concernent l’ens
 L’objectif principal de cette action consiste à réduire l’exposition des populations de Martinique et de Guadeloupe à la chlordécone. L’atteinte de cet objectif peut être évaluée grâce à l’indicateur relatif au taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées consommées ou mises sur le marché d’origine végétale, animale, et issues de la production halieutique. Bien que l’ensemble des actions du plan chlordécone concourent à réduire l’exposition des populations, les leviers mobilisés concernent plus directement les mesures de soutien, de structuration et d’encadrement des filières de production locale pour parer à la contamination des denrées produites et mises sur le marché.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 D’une manière générale, les valeurs de l’indicateur 3.1 sont caractérisées par une forte variabilité inter-annuelle, liée à un échantillon relativement restreint et à l’impact important que peuvent avoir certaines non-conformités identifiées ponctuellement. Aussi, cet indicateur doit être analysé en termes de tendance, sur plusieurs années, d'autant que l'année 2019 avait été marquée par des résultats très favorables des indicateurs 3.1 a et 3.1 b.
 
@@ -6988,7 +6798,6 @@ Depuis 2019, un renforcement de 30 % des contrôles a été appliqué (687 pré
 Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les produits issus de la pêche au large, de la pêche côtière en excluant les communes avoisinant les zones interdites de pêche, et des produits importés. Sur les 124 prélèvements analysés dans le cadre du plan de surveillance, aucune non-conformité n’a été constatée en 2020.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 213 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -7047,7 +6856,6 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7093,7 +6901,6 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 215 -->
 
 <!-- tableau id=p215-t347 pages=215 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7128,7 +6935,6 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7175,7 +6981,6 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 217 -->
 
 <!-- tableau id=p217-t164 pages=217 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -7204,7 +7009,6 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7249,7 +7053,6 @@ Les dépenses de l'action 02 s’élèvent à 6 887 811  € en AE (avant im
 L’action a par ailleurs bénéficié de 3 510 € d’AE recyclées, intégralement ré-engagées.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 219 -->
 
 ### Action 04 "Programme exceptionnel d'investissement en faveur de la Corse"
 
@@ -7284,7 +7087,6 @@ Les dépenses de l’action 09 s’élèvent à 4 610 843 € en AE et 3 064
 L’action 10 a bénéficié, en loi de finances initiale, de l’ouverture de 16 788 087 € d’AE et de 7 426 693 € de CP, diminués d'une réserve de précaution de 671 523 € en AE et 308 646 € en CP. Cette dotation a été abondée de 14 948 544 € d’AE et 8 497 500 € de CP de fonds de concours, d’un virement de 200 k€ d’AE et de CP en provenance du programme 137 pour les mesures relatives à la promotion de l’égalité entre les femmes et les hommes et d’un transfert de 238 822 € d’AE et de CP du programme 113. L’action a par ailleurs restitué 5 036 638 € d’AE et 2 512 125 € de CP au programme 103 consécutivement à la décision de réorienter les crédits du plan d’investissement dans les compétences du contrat de convergence et de transformation mis en œuvre dans le cadre de l’action 10 – fonds interministériel pour la transformation de la Guyane, vers un programme de lutte contre l’illettrisme relevant du ministère du travail, de l’emploi et de l’insertion.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de l’action 10 s’élèvent à 18 999 008 € en AE et 6 670 146 € en CP, pour un disponible de 26 668 757 € en AE et 13 642 904 € en CP.
 
@@ -7321,7 +7123,6 @@ L’action 11 « Reconquête de la qualité des cours d’eau en Pays de la Loir
 Les crédits ouverts en LFI sur le programme 162 – interventions territoriales de l’État s’élèvent à 45,38  M€ en AE et 38,55 M€ en CP. La mise en réserve de 4 % a été imputée, au prorata, sur chaque action du programme (1,8 M€ en AE et 1,5 M€ en CP) et annulée en fin de gestion.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 221 -->
 
 Le programme a bénéficié :
 
@@ -7358,7 +7159,6 @@ Les crédits du programme ont été abondés au titre de ce fonds de concours à
 - 17 607 930 € de CP, soit 5 441 921 € rattachés sur l'exercice 2020 et 12 142 796 € de reports sur 2020 de crédits 2019 non consommés.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation des crédits de ce fonds de concours s'élève à 31,13 M€ en AE et 17 607 931 € en CP.
 
@@ -7390,7 +7190,6 @@ Le montant des crédits restés disponibles à la clôture de l'exercice s'élè
 La réserve de précaution a été intégralement annulée en fin de gestion, en AE comme en CP.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 223 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7409,7 +7208,6 @@ La réserve de précaution a été intégralement annulée en fin de gestion, en
 Le montant contractualisé au titre du P162 – interventions territoriales de l’État a été revu à la baisse en 2020 suite à la décision de réorienter les crédits du plan d’investissement dans les compétences vers un programme de lutte contre l’illettrisme relevant du ministère du travail, de l’emploi et de l’insertion. Il s’élève dorénavant à 197 979 728 €.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p224-t157 pages=224 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7444,7 +7242,6 @@ Le montant contractualisé au titre du P162 – interventions territoriales de l
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 225 -->
 
 Les engagements non couverts par des crédits de paiement au 31 décembre 2020 se répartissent comme suit :
 
@@ -7465,7 +7262,6 @@ Les restes à payer relatifs au volet « transport » du PEI financé par des cr
 Par ailleurs, le montant des AE non affectées non engagées au 31 décembre 2020 s'élève à 25 615 672,29  € (dont 1 318 783,29 € hors fonds de concours) avant déduction des mouvements sur des engagements juridiques antérieurs.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7517,7 +7313,6 @@ Observation : le montant des autorisations d'engagement consommées en 2020 s'é
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 227 -->
 
 ### Axe 1 - Inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l'environnement : 1 208 067 € en AE et 971 861 € en CP
 
@@ -7566,7 +7361,6 @@ Il s'agit notamment de poursuivre le programme d’études et d’évaluation da
 Les crédits ont également financé les études engagées dans le cadre du plan de gestion des poissons migrateurs et du réseau expérimental de réhabilitation des zones humides (RERZH) dans le Finistère, la poursuite de l’étude « analyse de la répercussion des prélèvements sur la qualité des eaux superficielles, vision prospective sur les 10 prochaines années », confiée au bureau d’étude Compagnie d’aménagement des Coteaux de Gascogne (CACG), la préparation de l’évaluation du septième programme d’action régional sur les nitrates (PAR7) et une étude pour évaluer l’impact des vidanges au champ des fonds de cuves contenant encore des pesticides en fin de chantier de pulvérisation.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Axe 5 - Mettre en œuvre le plan de lutte contre les algues vertes : 4 899 028 € en AE et 4 668 220 € en CP
 
@@ -7607,7 +7401,6 @@ Observation : le montant des autorisations d'engagement consommées en 2020 s'é
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 229 -->
 
 <!-- tableau id=p229-t275 pages=229 -->
 - **Titre** : Les dépenses de l’action 04, avant déduction des retraits d'engagements juridiques bruts (REJB) sont les suivantes :
@@ -7652,7 +7445,6 @@ Les engagements pour cet axe se sont élevés à 2 199 480€, dont :
 - 19 859 348 € dédiés à la sous-mesure routes pour la dénivellation du carrefour de la Gravona ( 10 500 000€) et le calibrage et la rectification du tracé de routes départementales (9 359 348 €) ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 9 587 500 € dédiés à la sous-mesure ports de commerce pour la réparation des ouvrages maritimes et portuaires du vieux port de Bastia (quai des Martyrs, môle génois et jetée du Dragon) ;
 
@@ -7710,7 +7502,6 @@ Un paiement a été réalisé à hauteur de 64 727 €
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 231 -->
 
 <!-- tableau id=p231-t155 pages=231 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7754,7 +7545,6 @@ Les crédits ont été consacrés au règlement des dernières opérations de pr
 Observation : le montant des autorisations d'engagement consommées en 2020 s'élève à 4 315 743 € sur l'action 08, avant déduction des 2 543,85 € de retraits d'engagements juridiques bruts (REJB).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p232-t145 pages=232 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7799,7 +7589,6 @@ Les crédits mobilisés sur cet axe ont été consacrés à :
 - l’action 4 dédiée à la poursuite de la mesure de la chlordécone dans les sols agricoles. Il s’agit de répondre à une attente forte de la population en complétant la cartographie de la pollution des sols. Accessibles en ligne, les cartes à l'échelle de la parcelle permettent, selon le niveau de contamination du sol ou de son risque de contamination par la chlordécone (parcelles issues de cultures bananières), d’appliquer des recommandations, pour les agriculteurs et les éleveurs mais aussi pour les particuliers, sur les types de productions possibles sans risque. Afin d’accélérer cette cartographie, un plan d’analyses renforcé a été mis en place en 2019 dans les deux territoires. Les crédits financent un prestataire privé pour réaliser des analyses de sol en Guadeloupe, les frais d’analyse (laboratoires) des deux régions, ainsi que du matériel. 372 analyses ont été réalisées en Martinique, 900 en Guadeloupe,
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 233 -->
 
 - l’action 5 dédiée à la communication. D’importants moyens ont été mobilisés afin d’informer la population de la consultation publique mise en œuvre sur le projet de plan chlordécone IV et un sondage d’opinion a été réalisé pour apprécier la perception des problématiques liées à la chlordécone. Les crédits sont également consacrés à l’entretien des bouées de balisage de la zone totale d’interdiction de la pêche en Guadeloupe,
 
@@ -7833,7 +7622,6 @@ Les crédits consommés dans le cadre de l’amendement parlementaire de 2 M€
 Observation : le montant des autorisations d'engagement consommées en 2020 s'élève à 4 610 843 € sur l'action 09, avant déduction des 10 126,34 € de retraits d'engagements juridiques bruts (REJB).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p234-t145 pages=234 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7880,7 +7668,6 @@ Les crédits contribuent aux projets portés par l’IFREMER (Etude connect-Leuc
 - à six opérations dans le cadre des appels à projets portés par la mission littoral : fabrication innovante de récifs éco-conçus pour des applications maritimes, étude de faisabilité d’une innovation dans l’évaluation des risques sur l’émergence et la prolifération de phytoplancton toxique, système automatisé de prélèvement, concentration et extraction de l’ADN environnemental, protection contre l’érosion du littoral du Grau d’Agde et sauvetage des écosystèmes et une étude préparatoire sur la vigilance vagues submersion très haute résolution pour le littoral Occitan ;
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 235 -->
 
 - au soutien à l’équipement des clubs de voile et au plan de culture nautique porté par la Ligue Occitane d’aviron ;
 
@@ -7924,7 +7711,6 @@ Les crédits soutiennent l’opération de végétalisation de la station balné
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### AXE 1 : cohésion des territoires : 7 918 048 € en AE et 3 115 885 € en CP
 
@@ -7953,7 +7739,6 @@ La contractualisation avec les collectivités territoriales dans le cadre des CC
 Les crédits sont consacrés aux actions visant l’égalité entre les femmes et les hommes, par exemple le financement de l’association « l’arbre fromager » qui vient en aide aux femmes victimes de violence, et au soutien aux organismes de formation et d’emploi. Ils financent les opérateurs en charge de la formation professionnelle comme l’agence régionale pour l’amélioration des conditions de travail (ARACT) et les acteurs chargés de structurer le secteur notamment la Chambre régionale de l’économie sociale et solidaire (CRESS) qui sont chargés selon leur secteur d’activité de dynamiser les filières et apporter un accompagnement adapté aux associations.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 237 -->
 
 ### ACTION
 
@@ -7982,7 +7767,6 @@ Les crédits sont consacrés aux actions visant l’égalité entre les femmes e
 Ces crédits visent à accompagner la profession agricole via notamment la mise en place de mesures d’appui à la transition des pratiques agricoles sur le long terme. En 2020, ils ont permis d’élargir les territoires ouverts à la contractualisation de mesures agro-environnementales et climatiques (MAEC), en appui des crédits du FEADER inscrits au plan de développement rural régional (PDRR). 262 dossiers ont été instruits dans le cadre de cette campagne .
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -8029,7 +7813,6 @@ Ces crédits visent à accompagner la profession agricole via notamment la mise 
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 239 -->
 
 Les principaux opérateurs financés dans le cadre du programme en 2020 sont les agences de services et de paiement (ASP) pour la mise en œuvre des mesures agro-environnementales et climatiques des actions 02 – eau et agriculture en Bretagne (2,6 M€), 06 – plan gouvernemental pour le Marais poitevin (0,7 M€) et 11 – reconquête de la qualité des cours d’eau en Pays de la Loire (0,7 M€), les agences régionales de santé (ARS) au titre des mesures de l’action 02 – eau et agriculture en Bretagne (0,2 M€) et de l’action 08 – plan chlordécone en Martinique et en Guadeloupe (2 M€), l’établissement public du Marais poitevin (EPMP) pour sa participation à l’action 06 – plan gouvernemental pour le Marais poitevin (0,7 M€) et l’université de Guyane pour les investissements réalisés dans le cadre de l’action 10 – fonds interministériel pour la transformation de la Guyane (0,5 M€).
 
@@ -8042,7 +7825,6 @@ Les principaux opérateurs financés dans le cadre du programme en 2020 sont les
 ## POLITIQUE DE LA VILLE
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Politique de la ville Programme n° 147 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8067,7 +7849,6 @@ Le plan de mobilisation nationale en faveur des habitants des quartiers se décl
 Ces mesures ont permis, en s'appuyant sur les acteurs et en mobilisant des dispositifs réactifs, à répondre aux enjeux éducatifs, de santé, d'emploi et de lien social dans les quartiers au moment de la crise sanitaires en 2020.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Politique de la ville Programme n° 147 243 -->
 
 ### Une gestion 2020 fortement marquée par la crise sanitaire
 
@@ -8098,7 +7879,6 @@ Depuis la création de l’Agence nationale de cohésion des territoires (ANCT) 
 Le NPNRU doit bénéficier à 480 quartiers prioritaires de la politique de la ville qui présentent les dysfonctionnements urbains les plus importants dont 216 quartiers d’intérêt national. En 2020, compte tenu de la crise sanitaire et des élections municipales, la validation des projets de renouvellement urbain s’est ralentie : en janvier 2021, l’Agence nationale pour la rénovation urbaine (ANRU) avait validé un projet pour 400 quartiers contre 381 en janvier 2020. Ces projets validés représentent un investissement total de 33 Md€, dont 10 Md€ financés par l’ANRU.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Politique de la ville Programme n° 147 BILAN STRATÉGIQUE PLR 2020 -->
 
 Ces concours financiers mobilisés pour la transformation des quartiers prioritaires doivent ainsi notamment permettre :
 
@@ -8131,7 +7911,6 @@ INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activit�
 ### INDICATEUR 3.1 Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 245 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8169,7 +7948,6 @@ Cet indicateur consiste à mesurer l’écart entre la densité d’établisseme
 L’année 2020 présente une baisse de l’écart toutes catégories confondues entre territoires entrepreneurs et unités urbaines correspondantes (évolution de -33,7 à -29,1) et une stabilité de l’écart spécifique aux commerces (-3,3). Toutefois, ce constat en termes d’écart ne doit pas masquer une augmentation sous-jacente des densités d’établissements, que ce soit dans les territoires entrepreneurs ou dans les unités urbaines avoisinantes, traduisant une dynamique positive ; cette situation concerne plus particulièrement le secteur du transport.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -8216,7 +7994,6 @@ L’écart entre les établissements REP+, situés à moins de 1 000 m d’un qu
 A la date de rédaction de ce rapport, les données de 2020 relatives à cet indicateur ne sont pas disponibles.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 247 -->
 
 ### OBJECTIF
 
@@ -8254,7 +8031,6 @@ En 2019, le taux de chômage annuel moyen chez les 15-64 ans habitant des quarti
 A la date de rédaction de ce rapport, les données de 2020 relatives à cet indicateur ne sont pas disponibles.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8301,7 +8077,6 @@ A la date de rédaction de ce rapport, les données de 2020 relatives à cet ind
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 249 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8340,7 +8115,6 @@ A la date de rédaction de ce rapport, les données de 2020 relatives à cet ind
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p250-t226 pages=250 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8379,7 +8153,6 @@ A la date de rédaction de ce rapport, les données de 2020 relatives à cet ind
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 251 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8421,7 +8194,6 @@ A la date de rédaction de ce rapport, les données de 2020 relatives à cet ind
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p252-t136 pages=252 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8442,7 +8214,6 @@ A la date de rédaction de ce rapport, les données de 2020 relatives à cet ind
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 253 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8471,7 +8242,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p254-t150 pages=254-255 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
@@ -8495,7 +8265,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 255 -->
 
 <!-- tableau id=p255-t600 pages=255-257 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
@@ -8519,10 +8288,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 257 -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8565,7 +8332,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Les crédits du programme 147 ont été minorés de 4 000 000 € en AE et en CP pour les crédits hors titre 2 entre le dépôt du projet de loi de finances et son adoption définitive. Cette évolution fait suite à l'adoption d'un amendement visant à garantir l’assurance interministérielle suite au vote d’amendements intervenus au cours des débats parlementaires.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 259 -->
 
 <!-- tableau id=p259-t161 pages=259 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -8606,7 +8372,6 @@ Les crédits ont été concernés par une mise en réserve de 0,5 % pour les cr
 Les dépenses de personnel du programme 147 correspondent au dispositif des délégués du préfet. Ces agents représentent l’État dans les quartiers prioritaires de la politique de la ville. Placés sous l’autorité du préfet et rattachés au préfet délégué pour l’égalité des chances ou au sous-préfet ville, ces agents aux origines professionnelles très diverses sont en relation, sur le terrain, avec tous les acteurs de la politique de la ville (collectivités locales, associations, services de l’État, bailleurs, habitants, etc.).
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les délégués du préfet étant systématiquement mis à disposition par d’autres ministères ou par des structures telles que La Poste, les agences régionales de santé ou des collectivités territoriales, les dépenses de personnel du programme prennent la forme de remboursements de mise à disposition (MAD) :
 
@@ -8649,7 +8414,6 @@ Le nombre d’ETP présents au 31 décembre 2020 s’élève à 285 soit une ré
 Le schéma d’emplois fixé pour 2020 était de -8 ETP.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 261 -->
 
 <!-- tableau id=p261-t164 pages=261 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -8719,14 +8483,12 @@ L'exécution réalisée sur les crédits du titre 2 du programme 147 concerne le
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L'écart entre l'exécution 2019 et l'exécution 2020 s'explique par des problèmes techniques intervenus fin 2019 et empêchant le paiement de certaines primes pour un montant de 335K€.
 
 Le paiement de celles-ci a été reporté en 2020, créant ainsi un écart superficiel entre les exécutions 2019 et 2020.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 263 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -8763,7 +8525,6 @@ Le paiement de celles-ci a été reporté en 2020, créant ainsi un écart super
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8803,7 +8564,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 265 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -8840,7 +8600,6 @@ S’appuyant sur une géographie resserrée, les 435 contrats de villes correspo
 Ces crédits versés principalement sous forme de subventions permettent ainsi de concrétiser des actions qui résultent d’un diagnostic territorial préalable, notamment au bénéfice de l’éducation et de l’accès aux savoirs de base, de l’emploi et du développement économique, de la prévention de la délinquance, de la santé et de l’accès aux soins, de l’accès aux droits et la lutte contre les discriminations, de la culture et de l’expression artistique, du lien social, de la citoyenneté et de la participation à la vie publique, de l’accès à la pratique sportive et aux équipements sportifs, et enfin, de la réinsertion des jeunes. Ils comprennent également les crédits exécutés au niveau central afin de financer les têtes de réseaux associatives dans le cadre du Partenariat national et de l'appel à manifestation d'intérêt #TremplinAsso.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 1. Pilier Cohésion sociale : 302,9 M€
 
@@ -8871,7 +8630,6 @@ La labellisation des territoires a reposé sur l’ampleur des besoins éducatif
 100 M€ sont prévus entre 2020, 2021 et 2022 sur les crédits de la politique de la ville pour le financement de ces Cités éducatives ; 28,8 M€ ont ainsi été consommés en 2021 à ce titre.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 267 -->
 
 #### 1.2 - Santé et accès aux soins (12,7 M€)
 
@@ -8914,7 +8672,6 @@ En 2020, les dépenses les plus importantes relevant du lien social et de la par
 Ces activités comprennent une grande partie des actions financées dans le cadre des dispositifs «  Quartiers d’été » et « Quartiers solidaires » mis en place pour répondre à la crise sanitaire et à ses effets sur les habitants des quartiers.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Bilan des actions spécifiques mises en place du fait de la crise sanitaire
 
@@ -8947,7 +8704,6 @@ Ce dispositif est un axe prioritaire au sein des contrats de ville. Le premier o
 Ainsi en 2020, les dépenses du volet « emploi » ont atteint 54,3 M€. Les consommations s’imputent principalement pour permettre un accompagnement  renforcé des jeunes » (17,6 M€), l’accueil, l’information, et l’accompagnement du 1er niveau (10,3 M€), l’insertion par l’activité économique, dont les clauses d’insertion (6,5 M€) et le soutien aux rencontres avec les entreprises et les employeurs (4,5 M€).
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 269 -->
 
 Les dépenses du volet « développement économique » ont atteint 8,3 M€. Les consommations portent principalement sur la sensibilisation de la création d’une activité (3,3 M€), l’accès au financement (2,5 M€) et l’accompagnement et promotion économique (1,2 M€).
 
@@ -8976,7 +8732,6 @@ Suite à la crise sanitaire, il a été décidé dans le cadre du dispositif «�
 Le montant annuel de l'aide financière de l'État aux postes des adultes-relais a été revalorisé au 1 er juillet 2020 et se porte désormais à 19 875,06 €. En effet, l'article D5134-160 du code du travail prévoit que le montant annuel de cette aide est revalorisé au 1er juillet de chaque année, proportionnellement à l'évolution du salaire minimum interprofessionnel de croissance (SMIC).
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de fonctionnement correspondent notamment aux prestations financées dans le cadre du plan de professionnalisation des adultes-relais et aux frais de gestion (400 000 €) de l’Agence de service et de paiement (ASP) au titre du dispositif adultes-relais.
 
@@ -9016,7 +8771,6 @@ En 2020, la contribution du ministère de la Cohésion des territoires et des Re
 L'ouverture d'un vingtième centre est prévue à Alès-La Grand’Combe (Gard) fin 2021. Par ailleurs, dans le cadre du PIC, il est prévu la restructuration du centre de Lanrodec, le déménagement du centre de Combrée à Avrillé (Maine-et-
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 271 -->
 
 Loire), ainsi que l'ouverture d'un nouveau centre en Seine-Saint-Denis. 255 places supplémentaires doivent ainsi être créées.
 
@@ -9063,7 +8817,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -9092,7 +8845,6 @@ Aucune consommation n’est donc réalisée concernant les crédits d’interven
 Aucune dépense d'intervention n'est réalisée sur l'action 03.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 273 -->
 
 ### ACTION
 
@@ -9135,7 +8887,6 @@ Elle apporte ainsi son soutien aux collectivités locales, aux établissements p
 Pour assurer l’ensemble de ses missions, l’agence s’appuie sur un effectif de 132,5 ETPT (au niveau du siège) au 31 décembre 2020.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### L’exécution annuelle des recettes
 
@@ -9194,7 +8945,6 @@ Pour le NPNRU, 300 M€ de concours financiers ont été payés sur un montant 
 Les territoires visés par le PNRU sont les quartiers classés en zones urbaines sensibles (ZUS) et, à titre exceptionnel et après avis conforme du maire ou du président de l’EPCI concerné et accord du ministre chargé de la ville et du ministre chargé du logement, ceux présentant des caractéristiques économiques et sociales comparables.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 275 -->
 
 Le programme national de rénovation urbaine porte sur 399 projets concernant 490 zones urbaines sensibles (ZUS) ou zones définies au titre de l’article 6 de la loi du 1 er août 2003, soit 4 millions d’habitants et un montant estimé d’investissement de 45 Md€. Ils sont financés par une participation de l’ANRU d’environ 12 Md€. Les projets financés par l’ANRU comportent des opérations :
 
@@ -9249,7 +8999,6 @@ En cumul à fin 2020, les données du NPNRU (protocoles + conventions) sont les 
 - 302 M€ de subventions payées.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Le programme national de requalification des quartiers anciens dégradés (PNRQAD)
 
@@ -9264,7 +9013,6 @@ Ce programme, pour lequel les 25 projets ont été conventionnés entre 2010 et 
 Au 31 décembre 2020, le niveau des engagements était de 131 M€ dont 67 M€ de paiements.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 277 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -9367,6 +9115,5 @@ Au 31 décembre 2020, le niveau des engagements était de 131 M€ dont 67 M�
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 279 -->
 
 Le programme 147 subventionne les opérateurs listés ci-dessus pour des prestations données, par le biais de transferts budgétaires permettant le financement d'actions précises et définies. A ce titre, aucune prévision ne peut être ainsi réalisée en loi de finances puisque ces transferts sont dépendants des programmations réalisées en cours d'année. En 2020, cela a notamment été le cas du financement de l'ANCT afin de prendre en compte les frais liés à la formation des acteurs politique de la ville. Ces dépenses ont pour caractéristique d'être ponctuelles. A l'inverse, parmi les crédits mentionnés ci-dessus, seule la dotation versée à l'EPIDE correspond à une subvention pour charges de service public dont le programme assure un suivi spécifique des crédits.

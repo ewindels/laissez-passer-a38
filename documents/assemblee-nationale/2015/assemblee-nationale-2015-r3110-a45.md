@@ -208,7 +208,6 @@ ____
 L’article 49 de la loi organique du 1er août 2001 relative aux lois de finances (LOLF) fixe au 10 octobre la date limite pour le retour des réponses aux questionnaires budgétaires. Au 10 octobre 2015, 52 % des réponses étaient parvenues au Rapporteur spécial, à comparer à 74 % l’an dernier et 86 % il y a deux ans. Le défaut de réponse affectait particulièrement le domaine de l’allocation aux adultes handicapés qui représente à elle seule près de 47 % des dotations de la mission.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # INTRODUCTION
 
@@ -227,7 +226,6 @@ La mission Solidarité, insertion et égalité des chances regroupe en projet de
 - enfin, le programme 124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative est un programme
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 « support », qui concerne l’ensemble des structures administratives participant à la mise en œuvre des politiques sociales et sanitaires. Son champ d’action dépasse donc le simple périmètre de la mission. Avec 1 495,8 millions d’euros de crédits de paiement pour 2016 (+ 0,3 %), il représente 8,2 % des dotations de la mission.
 
@@ -248,7 +246,6 @@ En aval, il faut mener également à l’échelon local un diagnostic des besoin
 Au-delà des chiffres, les politiques de solidarité doivent donner leur plein effet par une rénovation de leur gouvernance donnant une large place aux initiatives de terrain.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # CHIFFRES-CLÉS
 
@@ -263,7 +260,6 @@ Sur le principal poste de dépenses de la mission, les dotations de la seule all
 Celles du programme Égalité entre les femmes et les hommes augmentent de 6,6 % et celles du programme de soutien sont prévues en hausse de 0,3 %.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 # CHAPITRE PREMIER : LES CRÉDITS DÉDIÉS À L’INCLUSION SOCIALE ET À LA PROTECTION DES PERSONNES VULNÉRABLES
 
@@ -292,7 +288,6 @@ Les dotations budgétaires proposées en 2016 augmentent fortement (+ 95 %) du f
 Le Rapporteur spécial réitère les observations formulées l’an dernier par son prédécesseur. Le programme 304 agrège plus de 5 milliards d’euros de dépenses de nature très différente, telles que la prime d’activité, la protection des personnes vulnérables, l’aide alimentaire et l’ARFS, qui ont peu de proximité. La seule action 11 Prime d’activité et autres dispositifs regroupe en une seule ligne la prime d’activité et les dépenses restées à la charge du FNSA (RSA jeunes, prime de Noël, frais de gestion) qu’il aurait été souhaitable d’isoler dans une ligne budgétaire distincte.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 L’évolution proposée des crédits entre 2015 et 2016 est la suivante :
 
@@ -328,7 +323,6 @@ La loi n° 2015-994 du 17 août 2015 relative au dialogue social et à l'emploi 
 - soutenir le pouvoir d’achat des travailleurs modestes, de façon simple et lisible, avec une prime mensuelle, dont le montant est stable et étroitement lié aux revenus d’activité des bénéficiaires ;
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 - ouvrir ce droit nouveau aux jeunes actifs qui s’insèrent dans l’emploi au prix, parfois, de contrats précaires et de temps partiels.
 
@@ -355,7 +349,6 @@ Le montant mensuel moyen est estimé par le PAP à 160 euros.
 (1)  Mme Valérie Rabault, Rapport général tome I n°3110, du 8 octobre 2015, pages 151 à 157.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 La prime d’activité pose, en l’état, deux problèmes majeurs : elle remplace un crédit d’impôt liquidé par l’administration fiscale, la prime pour l’emploi, pour laquelle a priori le taux de mise en œuvre est donc égal à 100 %. L’un des principaux problèmes est assurément que les perdants de la réforme sont des ménages recevant la PPE et qui ne seront pas éligibles à la prime d’activité ou qui n’effectueront pas les démarches pour en bénéficier.
 
@@ -372,7 +365,6 @@ Cette situation, qui témoigne une fois de plus de la réduction progressive et 
 (1) Y compris le RSA activité estimé des jeunes actifs.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 certaines conditions, aux étudiants et aux apprentis qui étaient jusqu’ici exclus du RSA activité, et qui n’entraient donc pas dans l’enveloppe actuelle. Nous souhaiterions que vous nous précisiez le financement de cette mesure.
 
@@ -399,7 +391,6 @@ Cette analyse n’est pas facilitée par le Gouvernement qui, une fois de plus, 
 En effet, l'article L. 262-24 du code de l'action sociale et des familles prévoit que « le Gouvernement dépose annuellement au Parlement, avant le dépôt du projet de loi de finances afférent à l'exercice suivant, un rapport faisant état de la mise en œuvre du revenu de solidarité active, du produit des prélèvements mentionnés au premier alinéa du III, du produit du plafonnement du montant cumulé de l'avantage en impôt pouvant être retiré par un contribuable de dépenses fiscales propres à l'impôt sur le revenu, et de l'équilibre du fonds national des solidarités actives pour le dernier exercice clos ainsi que de ses prévisions d'équilibre pour l'exercice en cours et l'exercice suivant ».
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 La réponse faite au Rapporteur spécial, identique depuis plusieurs années, allègue que ces informations sont retracées dans la partie « justification au premier euro » du rapport annuel de performance du programme 304 annexé à la loi de règlement et que, « conformément au principe du chaînage vertueux qui lie les discussions de la loi de règlement N-1 et du projet de loi de finances N+1, la loi de règlement est déposée avant le 1er juin, et examinée en première lecture avant le vote du projet de loi de finances initiale, lequel est déposé sur le Bureau de l'Assemblée nationale avant le premier mardi du mois d’octobre. L'articulation de ces textes permet donc au Parlement d'avoir les informations exigées par l'article L. 262-24 du CASF, avant le dépôt du projet de loi de finances initiale. »
 
@@ -412,7 +403,6 @@ La Cour des comptes considère, dans sa note d’exécution budgétaire pour 201
 Le report de charge du FNSA initialement d’un montant de 143,5 millions d’euros fin 2013 a pu être atténué et ramené à hauteur de 96 millions d’euros fin 2014, grâce à un abondement de 386 millions d’euros d’AE et de 374 millions de CP en loi de finances rectificative de décembre 2014.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Comme il se doit, le report de charges 2014 subsistant sur 2015, soit 96 millions d’euros, a été intégralement remboursé aux organismes de sécurité sociale à l’occasion du premier versement de 2015 au FNSA.
 
@@ -433,7 +423,6 @@ La prévision de dépenses globales du FNSA pour 2016 est estimée à 666 millio
 Un premier poste de dépenses est constitué par la prime de Noël. Par mesure de solidarité à l’égard des ménages les plus modestes, le versement d’une aide exceptionnelle de fin d’année, dite « prime de Noël », a été instauré en 1998. Cette aide a été depuis reconduite chaque année. Le coût de la prime de Noël pour les bénéficiaires du RSA est ainsi estimé en 2016 à 461,5 millions d’euros. Cette prévision repose sur l’hypothèse d’un maintien à l’identique du montant versé en
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 2014 (152,45 euros pour une personne seule, 320,14 euros pour une personne en couple avec deux enfants).
 
@@ -458,7 +447,6 @@ Les crédits de l’action 13 sont dédiés au soutien des pratiques innovantes 
 Les crédits dédiés aux autres expérimentations en matière sociale ont été ramenés à 927 487 euros de moyens d’intervention en LFI 2014 (dont 42 000 euros de réserve parlementaire), en conséquence du fléchage de la majeure partie des moyens sur l’économie sociale et solidaire.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Les crédits ouverts en 2015 étaient de 896 971 euros dont 61 000 de réserve parlementaire. Ils sont prévus à 811 639 euros par le PLF 2016.
 
@@ -479,7 +467,6 @@ En complément du dispositif européen, le Gouvernement a choisi de financer sur
 La consommation des crédits d’intervention de l’action 14 a atteint 45 millions d’euros d’AE et 32,8 de CP en 2014. Ces dépenses ont augmenté sensiblement compte tenu de l’augmentation en loi de finances initiale pour 2014 des moyens consacrés à l’aide alimentaire (+ 41 % par rapport à la LFI 2013) dont le financement repose sur le FEAD.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 L’ensemble des ressources disponibles (crédits FEAD et crédits du programme 304) dédiées à l’aide alimentaire en 2015 s’élèvent à 101,28 millions et se répartissent de la façon suivante :
 
@@ -512,7 +499,6 @@ MIGRANTS DANS LEUR PAYS D’ORIGINE
 L’action 18 nouvelle a pour objet d’ouvrir des crédits pour le financement de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS), qui entre en vigueur au 1er janvier 2016. Elle sera gérée par un fonds dédié relevant de la Caisse des dépôts et consignations et est estimée à un coût de 60 millions d’euros en 2016.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Pour certains immigrés âgés, un retour durable au pays d’origine au temps de la retraite paraît préférable, mais il est entravé par la faiblesse des ressources qui peuvent être perçues au pays après des décennies de présence en France.
 
@@ -527,7 +513,6 @@ Adopté en mars 2007, le dispositif est resté inappliqué. Le rapport de M. Ale
 Le décret n° 2015-1239 du 6 octobre 2015 relatif à l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine et à la création d’un fonds de gestion vient d’être publié pour l’application effective de l’article L. 117-3. Il a pour objet de permettre aux retraités étrangers, disposant de faibles ressources et qui résident seuls en résidence sociale ou foyer de travailleurs migrants, d’effectuer des séjours de longue durée dans leur pays d’origine et de réaliser ainsi un rapprochement familial. Le décret fixe les conditions d’attribution (résidence, ressources et logement) de cette aide, ainsi que ses modalités de calcul, de service et de versement. Il détermine également les modalités de contrôle des conditions requises pour en bénéficier. Il crée enfin un fonds chargé de la gestion de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 On estime à environ 35 000 le nombre de personnes ressortissantes de pays tiers âgés de plus de 65 ans résidant en foyer de travailleurs migrants ou en résidence sociale.
 
@@ -550,7 +535,6 @@ Depuis la loi du 5 mars 2007, le financement des mesures de protection juridique
 Plus précisément, le financement de la mesure de protection revient in fine à l’organisme public qui verse la prestation de montant le plus élevé.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 La répartition du financement entre financeurs publics s’établit comme suit :
 
@@ -583,7 +567,6 @@ Le coût du dispositif du financement des services mandataires s’est élevé e
 Concernant les mandataires individuels, le coût des mesures en 2014 a été de 31,3 millions d’euros pour l’État et 22,6 pour la sécurité sociale. Pour 2015, les montants prévus sont respectivement de 34,4 millions d’euros et 23,4.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Pour 2016, il a été décidé, au regard de la complexité engendrée par la multiplicité des financeurs et des payeurs aux niveaux national et local, d’inscrire au PLF 2016 une mesure de simplification du financement des mandataires judiciaires à la protection des majeurs, visant à transférer l’ensemble des financements du dispositif de la Sécurité sociale à l’État, chargé du pilotage du dispositif.
 
@@ -610,7 +593,6 @@ Elles financent à titre principal les centres de planification familiale (CPEF)
 Les autres dotations contribuent au financement du développement des démarches d’adoption internationale par le biais notamment de l’Agence française de l’adoption (AFA), pour 2,7 millions d’euros, du groupement d’intérêt public pour l’enfance en danger (GIPED), composé du service national d’accueil téléphonique pour l’enfance en danger (SNATED) et de l’Observatoire national de l’enfance en danger (ONED), pour 2,3 millions d’euros, et du soutien à des têtes de réseaux associatifs partenaires dans le domaine de la protection et de l’accompagnement de l’enfance, de l’adolescence et des familles vulnérables pour 1,2 million d’euros.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 # CHAPITRE II : LE FINANCEMENT DU HANDICAP ET DE LA DÉPENDANCE : DES DOTATIONS TRÈS INSUFFISANTES POUR 2015 ET 2016
 
@@ -646,7 +628,6 @@ Le tableau ci-après récapitule le montant agrégé des financements publics (h
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Le programme 157 connaît en 2016 une quasi-stagnation de ses dotations (+ 0,05 %), qui ne peut s’expliquer que par l’aggravation d’un désordre relevé depuis l’exécution 2013 : l’insincérité budgétaire qui caractérise le principal poste de dépenses : l’allocation aux adultes handicapés. Les dotations prévues pour la seule AAH et ses compléments en 2016, qui représentent 46,7 % des crédits de la mission et 73,4 % de ceux du programme 157, sont prévues en baisse de 0,1 %.
 
@@ -684,7 +665,6 @@ A.  L’ALLOCATION AUX ADULTES HANDICAPÉS
 L’AAH est un minimum social catégoriel, attribué aux personnes reconnues handicapées par la commission des droits et de l’autonomie des personnes handicapées (CDAPH) et atteintes d’un taux d’incapacité permanente d’au moins 50 %. Financée par l’État, la prestation est versée par les caisses d’allocations familiales ou les caisses de Mutualité sociale agricole.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Minimum social, l’AAH est subsidiaire par rapport à d’autres avantages : pension d’invalidité (dont, le cas échéant, l’allocation supplémentaire d’invalidité), rente d’accident du travail ou avantage vieillesse, qui doivent en conséquence être sollicités en priorité par rapport à cette allocation. Elle est soumise, notamment, à des conditions de ressources et peut se cumuler avec les ressources personnelles de l’intéressé et, s’il y a lieu, de son conjoint, concubin ou partenaire de pacte civil de solidarité dans la limite d’un certain plafond. Le plafond annuel de ressources de 9 691,8 euros (au 1er septembre 2015) est doublé pour un couple jusqu’au 1er janvier 2016 puis augmenté de 80 % à compter de cette date (1), et il est majoré de 50 % par enfant à charge.
 
@@ -716,7 +696,6 @@ Enfin, deux compléments d’AAH sont prévus pour les personnes les plus lourde
 (1) Selon l’indication de la page 87 du rapport annuel de performances. Le Rapporteur spécial a été avisé par le cabinet de la ministre des Affaires sociales qu’il s’agissait d’une coquille du PAP
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 \2.  Un financement insuffisant en 2014 et 2015
 
@@ -735,7 +714,6 @@ La dotation initiale en LFI 2014 de l’AAH seule (8 400,8 millions d’euros) a
 La dotation de la LFI 2014 au titre de l’AAH (8 400,8 millions d’euros) s’est avérée légèrement insuffisante par rapport aux besoins constatés (8 500 millions d’euros hors couverture du report de charges de 38,5 millions d’euros fin 2013). L’ouverture de crédits en LFR de fin d’année de 81,8 millions d’euros, dont 38,5 pour l’apurement de la dette 2013, par amendement du
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Gouvernement, a été insuffisante et le report de charges de 2014 sur 2015 s’élève à 74,4 millions d’euros sur le programme 157.
 
@@ -769,7 +747,6 @@ L’hypothèse d’une ouverture de crédits par décret d’avance ou dans le c
 (1) Dans lequel les montants consommés sont, en 2013 et 2014, supérieurs aux montants inscrits en loi de règlement
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 \3.  Une dotation certainement insuffisante pour 2016
 
@@ -790,7 +767,6 @@ Si l’on retient un effectif moyen sur 2016 de 1 070 000 allocataires pour une 
 C’est pourquoi le Rapporteur spécial a demandé, le 13 octobre, au cabinet de la ministre des Affaires sociales, des précisions sur le calibrage budgétaire ayant déterminé la prévision de dépenses de 8 515 millions en 2016 pour la seule AAH et ses compléments. Selon les explications téléphoniques qui lui ont été données le 19 octobre, l’économie attendue de la modification de la base de ressources pourrait être de l’ordre de 200 millions d’euros et celle résultant de la diminution de la revalorisation serait de 13 à 18 millions d’euros. Enfin, la dynamique de croissance de l’AHH serait inférieure au montant résultant du produit de la prestation moyenne par le nombre d’allocataires, et ce en raison d’un meilleur pilotage de la dépense.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 On ne peut qu’être circonspect devant des prévisions de dépenses aussi peu documentées.
 
@@ -813,7 +789,6 @@ Les dotations d’incitation à l’activité professionnelle des personnes en s
 Les ESAT, établissements médico-sociaux qui accueillent, sur orientation de la commission des droits et de l’autonomie des personnes handicapées, des adultes handicapés, à partir de l’âge de 20 ans, ayant une capacité de travail inférieure à un tiers de la capacité normale, et qui, de ce fait, ne peuvent momentanément ou durablement exercer une activité professionnelle en milieu ordinaire, constituent, dans cet ensemble, un outil original à double vocation d’offrir une solution durable d’activité à caractère professionnel pour des personnes dont la capacité de travail est très faible, et de constituer un tremplin vers l’emploi ordinaire pour des personnes fragilisées, dans le cadre d’un parcours d’insertion dont l’objectif final reste l’accès au milieu ordinaire de travail.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Le nombre de places en ESAT est passé de 111 161 en 2007 à 117 897 en 2012 et 118 723 en 2013 (dernière statistique disponible). Compte tenu des contraintes budgétaires et des créations de places survenues de 2007 à 2013, le Gouvernement a choisi de maintenir la stabilisation des places décidée pour 2013, le nombre de places financées ne devant pas augmenter.
 
@@ -834,7 +809,6 @@ La rémunération versée par les ESAT est en moyenne égale à 10,58 % du SMIC 
 La compensation par l’État aux 683 ESAT qui se sont affiliés à un organisme de prévoyance s’est élevée à 2,5 millions d’euros. La participation aux cotisations pour la formation des travailleurs handicapés a été portée à 5,5 millions d’euros et a concerné 825 établissements environ.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Le montant des crédits consommés correspond au montant des crédits programmés, soit 1 253,3 millions d’euros.
 
@@ -859,7 +833,6 @@ La maison départementale est un groupement d’intérêt public (GIP) réunissa
 L’essentiel des moyens est fourni par l’État et par les départements, les autres membres du GIP contribuant essentiellement sous forme de services. Les moyens apportés par l'État correspondent aux moyens mobilisés antérieurement dans le cadre du dispositif d'évaluation et d'orientation des personnes handicapées préexistant (COTOREP, CDES, Sites pour la vie autonome).
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Les crédits versés aux MDPH en 2014 et 2015 sont inscrits sur les programmes 124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative et 157 Handicap et dépendance, ainsi que sur le programme 155 Conception, gestion et évaluation des politiques de l’emploi et du travail de la mission Travail et emploi.
 
@@ -880,7 +853,6 @@ IV.  LES CRÉDITS DE COMPENSATION DES CONSÉQUENCES DU HANDICAP ET EN FAVEUR DES
 Les actions 04 Compensation des conséquences du handicap et 05 Personnes âgées financent respectivement le soutien au fonctionnement des instituts nationaux de jeunes déficients sensoriels et le développement de la politique de bientraitance envers les personnes âgées. Ces crédits sont en diminution par rapport aux dotations de la LFI 2015 mais stables au regard des dotations initiales prévues dans le PLF 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 A.  LE SOUTIEN AUX INSTITUTS NATIONAUX DE JEUNES DÉFICIENTS
 
@@ -903,7 +875,6 @@ Les crédits affectés à ces fonctions d’animation et d’organisation repré
 * *     *
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 # CHAPITRE III : LA PROMOTION DE L’ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
@@ -924,7 +895,6 @@ Les crédits votés en LFI 2014 pour le programme 137 étaient de 25,03 millions
 Cette sous-consommation des crédits concerne, selon les explications données au Rapporteur spécial, la mise en œuvre d’une mesure phare du quatrième plan de lutte contre les violences faites aux femmes : les « téléphones grand danger ». Attribués sur décisions des procureurs, ces téléphones font l’objet d’un cofinancement entre le ministère de la Justice et le ministère chargé des droits des femmes. Du fait de la date d’ouverture du marché permettant la généralisation progressive du dispositif, l’engagement des crédits mis à disposition a débuté en novembre 2014, sur la base d’un recensement partiel de l’expression des besoins des procureurs. Aussi, sur les 900 000 euros programmés (AE = CP) sur le programme 137 pour ce dispositif en 2014, les crédits n’ont été consommés, au 31 décembre 2014, qu’à hauteur de 85 402 euros en AE et CP, ce qui explique la baisse de l’exécution globale sur ce programme comparativement à l’exercice 2013.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Les crédits inscrits en LFI 2015 pour le programme 137 s’élèvent à 25,30 millions d’euros en AE et CP, dont 669 406 euros au titre des réserves parlementaires.
 
@@ -943,7 +913,6 @@ II.  LES CRÉDITS PRÉVUS EN 2016
 Globalement, les crédits du programme, qui avaient progressé de 20,3 millions d’euros en LFI pour 2012 à 25,3 en LFI pour 2015 sont prévus pour 2016 à près de 27 millions d’euros (+ 6,6 %).
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 PROGRAMME 137 : CRÉDITS DE PAIEMENT ET AUTORISATIONS D’ENGAGEMENT
 
@@ -986,7 +955,6 @@ Les dotations de l’action 12 Promotion des droits, prévention et lutte contre
 Les financements inscrits au titre de l’action 12 portent sur des actions d’information et d’orientation des femmes, sur la prévention, l’accompagnement et la prise en charge des femmes victimes de violences physiques et sexuelles (au sein du couple, mariage forcé, mutilation sexuelle, viol…) mais également sur des actions en matière de santé génésique et d’interruption volontaire de grossesse.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Ces mesures confortent les engagements pris par le Gouvernement dans le cadre du 4ème plan interministériel de prévention et de lutte contre les violences faites aux femmes (2014-2016). Il est déployé localement, dans le cadre d’une dynamique partenariale accrue avec les collectivités territoriales, et en adéquation avec la stratégie nationale de prévention de la délinquance (2013-2016).
 
@@ -1009,7 +977,6 @@ Au niveau déconcentré, l’enquête nationale sur l’utilisation des crédits
 Ainsi, les équipes territoriales des services du ministère en charge des droits des femmes ont principalement soutenu des actions de rencontre, d’accueil et d’accompagnement des personnes prostituées (77 % de l’enveloppe financière en 2013). Les crédits restants ont permis de financer des actions de sensibilisation/formation à la réalité du système prostitutionnel, de prévention en direction des jeunes en milieu scolaire sous forme d’animations dans les classes, d’organisation de débats ou de visionnage de films, des actions de sensibilisation des étudiants et des actions d’information et de sensibilisation du grand public à travers l’organisation de conférences-débat, de colloques, de campagnes d’affichage, de films et d’expositions.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 L’augmentation des crédits de l’action 15 du programme 137 en PLF 2016 fait suite à l’obtention d’un transfert de crédits en construction budgétaire de 2,8 millions d’euros provenant des ministères de l’Intérieur, de la Justice et de la Santé.
 
@@ -1022,7 +989,6 @@ La confiscation des biens et produits réalisés par l'Agence de gestion et de r
 * *     *
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 # CHAPITRE IV : LE PROGRAMME DE CONDUITE ET DE SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
@@ -1039,7 +1005,6 @@ Enfin, les crédits liés à des dépenses de personnel distinctes de la masse s
 Les crédits de rémunérations prévus en projet de loi de finances pour 2016 s’élèvent à 728,5 millions d’euros à comparer à 727,4 en LFI 2015 et à 742,5 en LFI 2014. Alors que les plafonds d’emplois sont prévus en diminution de 99 ETPT, la masse salariale hors contribution aux pensions augmente de
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 4,6 millions d’euros essentiellement du fait du glissement-vieillesse-technicité (GVT) solde.
 
@@ -1064,7 +1029,6 @@ Le taux de consommation au 30 juin 2015 s’élevait à 51 % pour les dépenses 
 De plus, 17 millions d’euros en AE et CP ont été annulés sur les crédits hors titre 2 par deux décrets d’annulation du 9 avril 2015 et du 9 juin 2015.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -1077,7 +1041,6 @@ Malgré l’avis défavorable de M. Gaby Charroux, Rapporteur spécial, la Commi
 (1) http://www.assemblee-nationale.fr/14/budget/plf2016/commissions_elargies/
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Article 63 Financement de la partie « socle » du revenu de solidarité active (RSA) en faveur des
 
@@ -1098,7 +1061,6 @@ Le dispositif proposé vise donc à rendre permanent le dispositif de financemen
 La montée en charge du dispositif a été très faible, avec, au 31 mars 2015, 7 698 jeunes bénéficiaires, dont 2 644 bénéficient du « RSA socle seul » ou « RSA socle + activité » contre 160 000 selon les prévisions initiales. Ce constat a justifié l’expérimentation d’un nouveau dispositif, moins restrictif, à destination des 18-25 ans en situation de précarité. La « garantie jeunes » propose une allocation d’un montant équivalent au RSA pendant les périodes sans emploi ni formation et a vocation à être rapidement généralisée. Cette expérimentation de la « garantie jeune » a été étendue à 26 nouveaux départements depuis le 1er avril 2015, puis à 26 autres depuis le 1er septembre 2015.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Le surcoût pour le budget de l’État, qui assure l’équilibre du fonds, est estimé à 14 millions d’euros, au lieu de 15 millions les années précédentes.
 
@@ -1109,7 +1071,6 @@ Suivant l’avis favorable de M. Gaby Charroux, Rapporteur spécial, la Commissi
 * *     *
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 # ANNEXE : AUDITION EFFECTUÉE
 

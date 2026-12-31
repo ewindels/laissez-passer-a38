@@ -145,7 +145,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan de relance
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan de relance Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -166,7 +165,6 @@ La mission est structurée autour de trois programmes, dont la direction du budg
 Le programme 362 « Écologie » retrace les crédits qui contribuent à la transition écologique de l’économie pour générer une croissance durable et juste. À ce titre, il porte un grand plan de rénovation énergétique des bâtiments, ciblant tant le bâti public que les logements privés, le logement social ou les locaux de TPE et PME. L’évolution des modes de transport constitue également un enjeu central, qui se traduit par des moyens sans précédent au sein des actions relatives aux infrastructures et mobilités vertes, ainsi qu’aux technologies vertes, avec des mesures d’investissement en infrastructures, de soutien à la transformation des filières ferroviaires, automobile et aéronautique, et à la demande en véhicules propres. Ce programme porte une ambition renouvelée pour limiter l’impact écologique de l’activité humaine, qu’il s’agisse de la mer, de la biodiversité et de l’artificialisation des sols, de la décarbonation de l’industrie, ou de l’accélération de la transition agricole.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Plan de relance Mission 9 -->
 
 Le programme 363 « Compétitivité » a pour ambition de servir la reconquête de la compétitivité et de la résilience économique et technologique de la France. Cela passe en particulier par le renforcement de la compétitivité des entreprises : au-delà des baisses d’impôt de production, sont déployées des mesures de financement des entreprises et de soutien au développement d’activités industrielles, notamment dans des secteurs stratégiques, sur l’ensemble du territoire français, avec un impact direct attendu sur l’emploi ; le soutien à l’export est par ailleurs amplifié, en particulier auprès des PME et des ETI. Cette compétitivité est également renforcée par la préservation d’emplois de recherche et développement, ainsi que par le soutien des secteurs clés tels que le spatial ou la culture. La modernisation de l’État et la mise à niveau numérique de ses services, centraux et déconcentrés, autant que des services des collectivités constitue un autre axe fort d’intervention.
 
@@ -183,7 +181,6 @@ Le PLF 2024 prévoit l’ouverture de 1,4 Md€ de crédits de paiement pour co
 Ces ouvertures portent essentiellement des projets dont la nature même, notamment d’investissement, justifie des décaissements sur plusieurs années, quand bien même l’effet d’entraînement sur l’économie est effectif dès leur engagement. Ainsi, les crédits 2024 permettront principalement de financer les décaissements associés aux dispositifs de rénovation énergétique des bâtiments publics (670 M€), à la mobilité du quotidien (246 M€), au soutien aux actions de développement local (81 M€), au plan de soutien aéronautique et automobile (67 M€), aux projets locaux financés par la dotation régionale d’investissement (65 M€), au plan très haut débit (48 M€), et aux relocalisations de projets industriels dans les territoires (27 M€). La construction de ces besoins d’ouverture repose sur l’hypothèse d’une mobilisation des crédits déjà ouverts, et qui seraient reportés, de manière prioritaire dès 2024, afin de resserrer le pilotage annuel, sur la base d’une meilleure connaissance des dispositifs et d’un resserrement progressif des objets financés par la mission.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan de relance Mission Présentation stratégique de la mission PLF 2024 -->
 
 Au-delà de 2024, les crédits de paiement ouverts en lois de finances au titre des dispositifs de la mission « Plan de relance » vont continuer de décroître en 2025 (659 M€) et 2026 (629 M€), conformément à l’objectif de mise en extinction du plan. La trajectoire prévoit des besoins d’ouverture résiduels  sur certains dispositifs ciblés en 2027 et au-delà compte tenu du temps long d’exécution de certaines mesures principalement portées par le programme 362 « Écologie » (décarbonation de l’industrie, mobilité du quotidien stratégie hydrogène-projets européens).
 
@@ -211,7 +208,6 @@ Source des données : Chorus pour les données de consommation et pour les cré
 Sur la mission « Plan de relance », il est prévu uniquement l’ouverture de 1,4 Md€ de crédits de paiement pour couvrir les décaissements associés aux engagements déjà réalisés ou qui doivent encore l’être d’ici la fin de l’année 2023. Ce niveau d’ouverture, relativement faible en comparaison des années passées, reflète la sortie progressive de l’effort de relance et repose sur l’hypothèse d’une mobilisation des crédits déjà ouverts, et qui seraient reportés, de manière prioritaire dès 2024, afin de resserrer le pilotage annuel, sur la base d’une meilleure connaissance des dispositifs et d’un resserrement progressif des objets financés par la mission.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Plan de relance Mission 11 -->
 
 ##### OBJECTIF 2 : Soutenir et transformer l'économie française
 
@@ -250,14 +246,12 @@ D’ici la fin de l’année 2023, le Comité publiera son rapport final d’év
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan de relance Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la réduction des émissions de CO2 liée à l’intégralité des mesures du plan de relance n’est pas disponible. Plusieurs études ont toutefois été réalisées. A titre illustratif, le comité d’évaluation du plan de relance a évalué l’impact environnemental de plusieurs mesures phares telles que MaPrimeRénov, la rénovation des bâtiments publics, la décarbonation de l’industrie.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Plan de relance Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -309,7 +303,6 @@ A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la r
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Plan de relance Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -362,7 +355,6 @@ A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la r
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Plan de relance Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -386,7 +378,6 @@ A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la r
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie Programme n° 362 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -407,7 +398,6 @@ Par ailleurs, pour répondre au besoin du maintien en bon état des écosystème
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients : l’importance de notre souveraineté alimentaire, qui se traduit notamment par le plan protéines, ou encore les demandes pour des produits locaux, qui se retrouvent dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT), n’ont fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agro-équipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu’à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Programme n° 362 Écologie 19 -->
 
 Le renforcement de la performance environnementale et sociale du secteur agricole s’étend aux activités de pêche et de culture marine, avec des mesures spécifiques intégrées à une action dédiée à la mer. Celle-ci vise également à soutenir le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable, par une action ciblée sur la modernisation d’infrastructures et d’équipements portuaires ainsi que la flotte de navires des affaires maritimes.
 
@@ -436,7 +426,6 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 ##### INDICATEUR 5.1 : Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie Programme n° 362 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -470,7 +459,6 @@ L’objectif présenté ci-dessous permet de suivre l’un des axes forts du Pro
 La rénovation thermique des bâtiments publics financée par le plan de relance permettra de réduire la consommation énergétique de bâtiments de l’État sur le territoire, en luttant contre leur obsolescence, le tout en adéquation avec les orientations de la politique immobilière de l’État, les schémas directeurs immobiliers régionaux et les schémas pluriannuels de stratégie immobilière (SPSI) des administrations centrales et déconcentrées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 362 Écologie 21 -->
 
 #### INDICATEUR
 
@@ -504,7 +492,6 @@ En 2024, les aides à la rénovation énergétique des logements privés seront 
 - un pilier « Efficacité » constitué d’aides forfaitaires définies par type de travaux visant à soutenir la décarbonation du chauffage des locaux et de la production d’eau chaude sanitaire dans les logements - à l’exclusion des logements classés F ou G avant travaux, qui seront réorientés vers le pilier « Performance ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie Programme n° 362 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -539,7 +526,6 @@ La part modale des transports non routiers est un indicateur qui permet de mesur
 Dans le cadre du PAP 2020 et des plans de transformation ministériels, cet indicateur s’est enrichi de la mesure de la part modale du vélo dans les trajets domicile-travail comme élément d’appréciation des avancées du Plan Vélo devenu une politique prioritaire du Gouvernement.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 362 Écologie 23 -->
 
 #### INDICATEUR
 
@@ -590,7 +576,6 @@ Les objectifs de part modale à l’horizon 2028 sont formulés dans la Programm
 Les parts modales du fret ferroviaire et du fluvial ayant diminué entre 2015 et 2018, ces objectifs impliquent une augmentation de ces parts entre 2018 et 2028.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Écologie Programme n° 362 Objectifs et indicateurs de performance PLF 2024 -->
 
 En complément, sur le fret ferroviaire, la Stratégie Nationale pour le Développement du fret ferroviaire (SNDFF), publiée le 13 septembre 2021, et approuvé par le décret n° 2022-399 du 18 mars 2022, vise désormais comme objectif d’atteindre 18 % de part modale à horizon 2030, et 25 % à horizon 2050.
 
@@ -627,7 +612,6 @@ Le nouveau plan vélo et marche 2023-2027 décidé par le gouvernement en 2023 d
 Pour 2022, l’estimation de la part modale dans les trajets domicile-travail est ainsi de 4,2 %. Les cibles prévues en 2023, 2024, 2025 et 2026 sont respectivement de 4,6 %, 5 %, 5,5 % et 6 %.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 362 Écologie 25 -->
 
 #### OBJECTIF 5 – Réduction des émissions moyennes de CO2 des véhicules neufs
 
@@ -664,7 +648,6 @@ Les chiffres portés dans le tableau correspondent aux seules voitures particuli
 L’actualisation régulière de la politique française d’aide à l’acquisition de véhicules propres a contribué à une baisse moyenne des émissions de CO2 des véhicules propres de l’ordre de 4 g/km par année entre 2008 et 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Écologie Programme n° 362 Objectifs et indicateurs de performance PLF 2024 -->
 
 Alors que la tendance était plutôt à la stagnation voire à la remontée légère des émissions moyennes de CO2 des voitures particulières en France à la fin de la décennie 2010, la dynamique s’est modifiée en 2020-2021 avec une baisse de l’ordre de 19 gCO2/km en 2020 et 8 gCO2/km en 2021. Ces baisses doivent être considérées à la lumière :
 
@@ -681,7 +664,6 @@ En 2022, les émissions moyennes de CO2 des voitures particulières ont baissé
 La valeur inchangée jusqu’à fin 2024 de l’objectif d’émission fixé au niveau européen et le contexte de crise du marché automobile observée en 2022 pourraient entraîner un ralentissement de cette dynamique d’évolution à la baisse des émissions de CO2/km des voitures particulières neuves.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 27 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -742,10 +724,8 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émission fixé au 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 29 -->
 
 <!-- tableau id=p029-t227 pages=29 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -796,10 +776,8 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émission fixé au 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 31 -->
 
 ## Justification au premier euro
 
@@ -823,7 +801,6 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émission fixé au 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -861,7 +838,6 @@ Totaux 1 169 075 442 484 361 860 562 722 062 121 230 335
 La prévision des engagements non couverts par des paiements est fondée sur une hypothèse de travail correspondant à une consommation partielle des crédits de paiement ouverts en 2023, dont le montant sera affiné dans le cadre de la fin de gestion. En tant que de besoin, les crédits de paiement non consommés pourront être reportés. Ils compléteront la chronique de CP ici présentée, qui correspond à la chronique de crédits dont l’ouverture serait sollicitée dans les PLF successifs.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 33 -->
 
 ### Justification par action
 
@@ -908,7 +884,6 @@ Pour 2024, 373,9 M€ de crédits de paiement seront ouverts pour la poursuite 
 58 % des 2,7 milliards d’euros du plan de relance ont été attribués à des établissements publics ou opérateurs de l’État, dont, au 31 août 2023, 93 % des dépenses ont été engagées et 75 % payées. Compte tenu des montants restant à payer, il est prévu que 368 M€ soient payés en 2023 et 2024.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 Pour les projets attribués à l’État, la quasi-totalité des dépenses ont été engagées et 66 % payées. Il est prévu que les 397 M€ restant à payer le soient d’ici la fin de l’exercice 2024.
 
@@ -937,7 +912,6 @@ Le dispositif MPR Copros, ouvert à l’ensemble des syndicats de copropriété,
 Dans une logique de simplification de la gestion des crédits relance délégués depuis le P362 à l’ANAH au titre de la mesure « MaPrimeRénov’ Copros / Intensification des plans nationaux », l’État versera à l’opérateur en une unique fois en 2023 la totalité du reliquat de crédits de paiement dus sur la base des engagements effectivement consommés sur le budget de l’établissement au cours de la période de la relance. Aucun besoin de CP ne sera nécessaire en 2024.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 35 -->
 
 ###### MaPrimeRénov’ Copros / Intensification des plans nationaux de l’Anah
 
@@ -980,7 +954,6 @@ Les opérations devant se solder en 2023 et 2024, les décaissements 2024 devrai
 Dans le cadre du Plan de relance, une enveloppe de 485 M€ en AE pour la période 2021-2022 a été programmée, dont 445 M€ en AE pour la rénovation thermique et la réhabilitation lourde du parc locatif social et 40 M€ en AE pour l’appel à projets pour la massification de la rénovation exemplaire du parc locatif social (MassiRéno). Une enveloppe de 15 M€ a par ailleurs été programmée dans le cadre d’un dispositif spécifique à l’Outre-mer
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 La cible de 40 000 logements locatifs sociaux à réhabiliter fixée à la France dans le cadre du Plan de relance 2021-2022 a été largement atteinte avec 50 800 logements financés hors dispositif spécifique à l’Outre-mer – données de bilan au 31/01/2023 :
 
@@ -1008,7 +981,6 @@ L’action 2 « Biodiversité, lutte contre l’artificialisation » recouvre l
 L’objectif est le maintien des écosystèmes terrestres, littoraux, maritimes et aquatiques en bon état, de manière à permettre aux territoires de s’adapter plus facilement aux effets du changement climatique et à divers risques pour ainsi être plus résilients.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 37 -->
 
 <!-- tableau id=p037-t157 pages=37 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1049,7 +1021,6 @@ L’accompagnement à l’instruction des dossiers du Cerema lors de ces 3 édit
 Les actions financées dans le cadre du fonds friches sont en cours de réalisation. La situation économique (inflation, augmentation des coûts, tension sur les délais d’approvisionnement de certaines matières) en 2022 et 2023 a pu avoir pour conséquence un réajustement des calendriers de réalisation des opérations financées. Dans ce contexte, même si des premiers projets financés sont terminés et sont maintenant soldés, certaines opérations ne seront achevées qu’en 2024, voire 2025.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 L’accompagnement du Cerema sur l’instruction des dossiers est maintenant terminé. En revanche, l’étude de capitalisation du fonds friches se poursuit encore en 2023, l’ensemble du programme n’étant pas encore complètement terminé, conformément à la convention conclue.
 
@@ -1086,7 +1057,6 @@ Les crédits ouverts sur cette mesure étaient à destination :
 - de la construction par EDF de deux passes à poissons afin d’améliorer la continuité piscicole sur le Rhin. Les barrages de Rhinau et de Marckolsheim seront ainsi dotés de passes à poissons qui permettront le développement de la biodiversité et la remontée des grands migrateurs (saumons, truites de mer et anguilles) vers l’amont du fleuve, en Suisse et en Allemagne. La signature de la convention relative au financement des travaux en 2021 s’est traduite par la consommation de 80 M€ d’autorisations d’engagements. Les crédits de paiement seront décaissés selon l’avancée des travaux.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 39 -->
 
 ###### Aires protégées :
 
@@ -1117,7 +1087,6 @@ Le recensement de l’avancement précis de chaque projet porté par les structu
 13 barrages gérés par l’État ou ses établissements publics ont été identifiés pour des travaux de renforcement de la sécurité à court terme. Une opération n’a pas pu être engagée conformément au prévisionnel et une autre n’a pas pu être menée à son terme. Si certains travaux ont débuté en 2021, la majorité des travaux a commencé en 2022 après une phase d’étude et de sélection des entreprises qui a pris plus de temps qu’initialement envisagé. L’ensemble des opérations doit être finalisé en 2023, à l’exception du projet de restauration du Grand Canal du château de Fontainebleau dont un aléa technique nécessite un décalage de planning, les décaissements ont été réalisés sur cette opération.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 Il n’est pas prévu de décaissements nouveaux en 2024, sauf si des aléas se produisent sur les chantiers en cours.
 
@@ -1156,7 +1125,6 @@ Le recensement de l’avancement précis de chaque projet porté par les agences
 Dans le cadre du plan « Eau Outre-mer », l’Office français de la biodiversité soutient la réalisation, l’extension ou la réhabilitation de réseaux d’assainissement et les services déconcentrés financent essentiellement des études.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 41 -->
 
 La totalité des projets a été engagée en 2022. L’OFB a financé des projets concernant essentiellement l’extension et la réhabilitation de réseaux d’assainissement collectifs, le renforcement de système d’alimentation en eau potable ou encore la réalisation de forages. Les directions de l’environnement de l’aménagement et du logement (DEAL) ont surtout financé des études pour trouver des ressources d’eau pour les exploitations agricoles ou encore pour diversifier la ressource en eau potable en Martinique. Elles ont aussi fourni une assistance technique auprès du syndicat mixte des eaux.
 
@@ -1186,7 +1154,6 @@ Pour encourager le développement de la part des énergies renouvelables dans la
 En 2024, aucune ouverture de CP n’est prévue. Les versements intermédiaires seront assurés par des reports de crédits 2023 sur 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p042-t161 pages=42 -->
 - **Titre** : ACTION 04 – Économie circulaire et circuits courts
@@ -1228,7 +1195,6 @@ L’intégralité des dispositifs d’aide de l’Ademe pour ce volet est déplo
 - Le dispositif « Objectif Recyclage PLASTiques » (Orplast) est dynamique, avec 357 projets engagés pour plus de 124 M€ sur 2021-2022 ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 43 -->
 
 - Enfin, sur le dispositif « traçabilité bâtiment », 1,9 M€ ont été engagés en 2021-2022, consommant ainsi la totalité de l’enveloppe.
 
@@ -1274,7 +1240,6 @@ L’action Transition agricole du plan de relance vise à accélérer la transfo
 - accompagner l’adaptation de l’agriculture et de la forêt françaises aux conséquences du changement climatique.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p044-t157 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1326,7 +1291,6 @@ Cette mesure comporte :
 - un soutien à des projets territoriaux visant une amélioration de l’autonomie protéique au niveau local ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 45 -->
 
 - la promotion des produits transformés à base de légumineuses, la formation des cuisiniers et des gestionnaires de restauration collective et un volet éducation à l’alimentation ;
 
@@ -1375,7 +1339,6 @@ Pour les trois mesures suivantes, les paiements se feront via les reports des cr
 Une prime à la conversion est destinée aux exploitants agricoles souhaitant acquérir des agro-équipements plus performants sur le plan environnemental afin de réduire leur consommation de produits phytosanitaires, mais également de développer de nouvelles pratiques agro-écologiques (cultures combinées, amélioration de la couverture des sols, par exemple).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 ###### Investissements dans des équipements de protection contre les aléas climatiques
 
@@ -1414,7 +1377,6 @@ A date, tous les guichets sont fermés. L’État via l’Agence de services et 
 Les projets alimentaires territoriaux (PAT) sont des projets collectifs ayant pour objectifs de relocaliser l’agriculture et l’alimentation et de développer une alimentation durable et de qualité accessible à tous dans les territoires en soutenant notamment les circuits courts et les productions locales et de qualité, notamment issus de l’agriculture biologique, utilisés dans les cantines. Ils jouent un rôle capital pour accélérer la transition agricole et alimentaire dans les territoires, en rapprochant les producteurs, les transformateurs, les distributeurs, les collectivités territoriales et les consommateurs. Cette mesure apporte un soutien à la création de nouveaux PAT dits « émergents » (appels à projet national du programme national pour l’alimentation) et à la mise en œuvre des plans d’actions opérationnelles des PAT labellisés ou en cours de labellisation via le soutien aux investissements (appel à projets régionaux).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 47 -->
 
 Les PAT s’inscrivant dans la pluri-annualité, la consommation de CP se poursuivra en 2024.
 
@@ -1438,7 +1400,6 @@ Tous les crédits sont ouverts et engagés, la consommation des CP se poursuivra
 Cette action du plan de relance soutient le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable en matière de pêche et de culture marine ainsi que d’infrastructures et d’équipements portuaires. Les ports, maillon clé de la logistique et de l’offre touristique des territoires où ils sont implantés, doivent en effet poursuivre et intensifier leur action résolue et ambitieuse en matière d’exemplarité environnementale. Cette action a également vocation à accompagner la modernisation de la flotte de navires des affaires maritimes. Concernant la pêche et l’aquaculture, la vocation première des crédits mobilisés sera d’apporter des financements à des projets permettant de renforcer la performance environnementale et sociale du secteur, tout en renforçant sa résilience.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p048-t157 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1481,7 +1442,6 @@ Les crédits du volet « soutien aux projets de dynamisation de la filière pê
 ###### Fonds environnemental filière pêche et aquaculture
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 49 -->
 
 Cette mesure finance un programme d’aide aux projets d’investissements pour le développement de navires et bateaux innovants pour permettre d’améliorer la performance énergétique ou environnementale des filières pêche et aquaculture. Le dispositif vise à favoriser :
 
@@ -1511,7 +1471,6 @@ Une partie des crédits de cette mesure est dédiée au financement des projets 
 L’action Infrastructures et mobilités vertes finance des solutions de mobilité plus respectueuses de l’environnement ; elle s’inscrit dans la logique des propositions portées par la Convention Citoyenne pour le Climat. En cohérence avec les objectifs définis par la loi d’orientation des mobilités (LOM), l’action concerne à la fois les transports individuels et les transports collectifs, afin d’avoir un impact positif pour le plus grand nombre d’utilisateurs. Les mesures portées par cette action permettront de diminuer l’empreinte carbone et environnementale des transports et de développer la part modale des modes de transports non routiers (ferroviaire et vélo notamment) tout en répondant aux problématiques d’accessibilité et de desserte des territoires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p050-t157 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1558,7 +1517,6 @@ Toutes les sociétés concessionnaires d’autoroute, telles que APRR, SANEF ou 
 ###### Ligne ferroviaire Lyon-Turin, voies navigables, voies réservées :
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 51 -->
 
 Ces financements sont consacrés à l’accélération des travaux d’infrastructures de transport qui concernent la mise en place de voies réservées aux modes partagés (dont covoiturage) pour éviter l’autosolisme, la régénération du réseau fluvial, avec une maximisation du potentiel d’investissement par des cofinancements, et la réalisation de la liaison ferroviaire entre Lyon et Turin. Les années 2021 et 2022 ont permis d’engager très largement la programmation prévue au titre du plan de relance. Il est prévu que l’ensemble des financements pour cette mesure au niveau du P362 soient mis en place d’ici fin 2023.
 
@@ -1589,7 +1547,6 @@ Le bilan des engagements est le suivant :
 La prévision de consommation en CP pour 2024 est de 14,0 M€, essentiellement financée par les reports de crédits de 2023 sur 2024.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p052-t161 pages=52 -->
 - **Titre** : ACTION 08 – Énergies et technologies vertes
@@ -1635,7 +1592,6 @@ La participation française au PIIEC sur l’hydrogène est une action centrale 
 Aucune ouverture de crédits n’est à prévoir pour ce dispositif en 2024, les versements seront assurés par des reports de crédits 2023 sur 2024.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 53 -->
 
 ##### Plans de soutien aéronautique et automobile - Crédits de recherche CORAC : 67,2 M€ de CP en 2024
 
@@ -1672,7 +1628,6 @@ En 2024, aucune ouverture de crédits n’est à prévoir pour la modernisation 
 L’actuelle programmation pluriannuelle de l’énergie (PPE) maintient la stratégie de traitement-recyclage du combustible jusqu’à l’horizon des années 2040. Dans ce contexte, le Gouvernement a demandé aux industriels d’engager des actions de recherche et développement (R&D) nécessaires à l’approfondissement de la faisabilité industrielle des solutions de multi-recyclage du combustible dans les réacteurs à eau sous pression de troisième génération, en tant que solution transitoire dans l’attente de la fermeture aboutie du cycle à l’aide de réacteurs de quatrième génération. Les différents acteurs de la filière nucléaire (CEA, EDF, FRAMATOME et Orano) ont engagé un projet de multi recyclage en réacteur à eau pressurisé (MRREP) à cet effet.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
 Le soutien de l’État au projet MRREP a été inscrit à l’avenant au contrat stratégique de la filière nucléaire signé en avril 2021. Initialement prévu dans le cadre du plan France Relance, il a été transféré du champ du 4 e programme d’investissements d’avenir (PIA4) vers celui du plan France 2030.
 
@@ -1708,7 +1663,6 @@ La Dotation régionale d’investissement du plan de relance aide les régions �
 Elle s’inscrit dans le cadre de l’Accord de méthode signé entre l’État et les régions le 30 juillet 2020, dans lequel l’État et les régions se sont engagés à soutenir une politique d’investissement volontariste en faveur de la transition écologique.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 55 -->
 
 <!-- tableau id=p055-t157 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1732,7 +1686,6 @@ Les ouvertures de crédits de paiement en 2024, à hauteur de 65,45 M€, perme
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Compétitivité Programme n° 363 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1753,7 +1706,6 @@ En outre, les crédits du plan de relance pour le financement de fonds d’étud
 La mise à niveau numérique de l’État, des territoires et des entreprises (action n° 4), ainsi que la modernisation des administrations régaliennes, constituent un enjeu central de modernisation au service de l’objectif de compétitivité porté par le programme. Un grand plan d’action pour moderniser les infrastructures numériques de L’État, des territoires et des entreprises est ainsi financé, notamment par le biais d’appels à projets, avec deux objectifs distincts : monter en gamme pour les TPE, PME et ETI, grâce à un accompagnement vers les technologies de l’industrie du futur ou encore les solutions d’intelligence artificielle ; améliorer le service public pour L’État et les collectivités, à la fois par la qualité de vie au travail, par l’efficacité de l’action publique et par l’amélioration de la relation entre les usagers et ces services, par le biais d’un effort sans précédent en faveur des infrastructures et des équipements sur tous les territoires pour le confort des agents et des usagers.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Programme n° 363 Compétitivité 59 -->
 
 Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et d’investissement à la hauteur de l’impact de la crise et de l’enjeu que représente le secteur pour l’économie et l’attractivité de la France. Les aides au secteur culturel comprennent des mesures de soutien aux opérateurs culturels, au secteur du cinéma, de la presse et du livre, de la musique et du patrimoine, notamment sur le chantier de restauration de Villers-Cotterêts et en faveur des cathédrales.
 
@@ -1784,7 +1736,6 @@ Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et 
 ##### INDICATEUR 5.1 : Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1818,7 +1769,6 @@ Cet objectif permet de mesurer l’efficacité des dispositifs de soutien aux en
 Ces interventions ont vocation à combler les défaillances du marché qui peuvent exister dans certains cas, notamment pour le financement des TPE, PME ou ETI, sans pour autant se substituer à l’intervention des acteurs privés. Les indicateurs de performance doivent permettre d’apprécier si les soutiens financiers apportés par Bpifrance sont ciblés sur les entreprises dont la croissance est limitée par leur capacité de financement et de mesurer l’effet des garanties sur le volume d’investissement déployé par les fonds dans les entreprises. Ils illustrent la capacité de Bpifrance à être un facteur de croissance pour les entreprises financées et un facteur d’accélération de déploiement des capitaux dans l’économie pour les fonds soutenus.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 61 -->
 
 #### INDICATEUR
 
@@ -1857,7 +1807,6 @@ Le résultat 2021 indique que le taux de survie à trois ans des entreprises cr�
 Il convient toutefois de noter que l’évolution de cet indicateur est soumise à de nombreuses inconnues indépendantes de l’action de Bpifrance. Ces aléas incluent notamment le comportement de la demande de financement émanant des entreprises sur les différents segments de marché couverts par la garantie, cette demande étant susceptible de varier en fonction de la conjoncture. D’autre part, le recours ou non à la garantie pour servir cette demande dépend du comportement des banques partenaires (politique commerciale, stratégie de gestion du risque, perception de ce niveau de risque en lien avec la conjoncture, etc…). Enfin, les performances des entreprises bénéficiaires ainsi que celles du contrefactuel dépendent également de nombreux facteurs indépendants de l’action de Bpifrance, et notamment de l’évolution de la conjoncture.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1896,7 +1845,6 @@ L’hypothèse sous-jacente d’évolution de l’indicateur est donc celle d’
 Compte tenu des incertitudes conjoncturelles, la cible est révisée à 250 M€ pour 2023 et 2024 ; elle est toutefois maintenue à 300 M€ minimum pour les années suivantes.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 63 -->
 
 #### OBJECTIF 3 – Sécuriser nos approvisionnements dans les secteurs stratégiques et soutenir l’emploi industriel
 
@@ -1930,7 +1878,6 @@ Périmètre :  Nombre d’emplois créés ou maintenus par les entreprises bén�
 Modalités de calcul :  Sondage auprès des entreprises bénéficiaires par Bpifrance.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 4 – Soutenir les entreprises à l’export
 
@@ -1983,7 +1930,6 @@ Périmètre : Le périmètre porte uniquement sur les clients de prestations de
 [^1]: [1] Incluant les CR VIE formations courtes, internationalisation des PME/ETI et QPV.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 65 -->
 
 Modalités de calcul : Nombre d’entreprises ayant bénéficié d’un CRE et déclarant avoir conclu un nouveau courant d’affaires / Nombre d’entreprises totales ayant bénéficié d’un CRE.
 
@@ -2018,7 +1964,6 @@ Mode de calcul : l’indicateur 5.1 est alimenté à partir du rapport DESI, l�
 Limites et biais :  cet indicateur concerne majoritairement les PME, et exclut les TPE. Il ne peut pas représenter de manière pertinente l’action de France Num, donc le cœur de cible se concentre sur les TPE.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Compétitivité Programme n° 363 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2063,7 +2008,6 @@ Limites et biais :  cet indicateur concerne majoritairement les PME, et exclut l
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 363 Compétitivité 67 -->
 
 <!-- tableau id=p067-t227 pages=67 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2114,10 +2058,8 @@ Limites et biais :  cet indicateur concerne majoritairement les PME, et exclut l
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Compétitivité Programme n° 363 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 363 Compétitivité 69 -->
 
 ## Justification au premier euro
 
@@ -2138,7 +2080,6 @@ Limites et biais :  cet indicateur concerne majoritairement les PME, et exclut l
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compétitivité Programme n° 363 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -2176,7 +2117,6 @@ Totaux 65 985 600 69 304 542 42 272 949 10 893 011
 La prévision des engagements non couverts par des paiements est fondée sur une hypothèse de travail correspondant à une consommation partielle des crédits de paiement ouverts en 2023, dont le montant sera affiné dans le cadre de la fin de gestion. En tant que de besoin, les crédits de paiement non consommés pourront être reportés. Ils compléteront la chronique de CP ici présentée, qui correspond à la chronique de crédits dont l’ouverture serait sollicitée dans les PLF successifs.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compétitivité Programme n° 363 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2217,7 +2157,6 @@ Afin de poursuivre la réalisation des mesures de ce volet en 2024, initiée pou
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 363 Compétitivité 73 -->
 
 ##### Relocalisation : sécurisation des approvisionnements critiques et soutien aux projets industriels dans les territoires (27,4 M€ de CP en 2024)
 
@@ -2250,7 +2189,6 @@ Le Plan de relance apporte un soutien financier aux entreprises, en particulier 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compétitivité Programme n° 363 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p074-t175 pages=74 -->
 - **Titre** : ACTION 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
@@ -2292,7 +2230,6 @@ Ce dispositif regroupe les actions contribuant au renforcement de la protection 
 L’annuité 2024 permettra de finaliser les derniers dispositifs ouverts pour l’essentiel au titre du renforcement de la sécurité du socle numérique de l’État. Il s’agit d’auditer et de cartographier les systèmes et réseaux des bénéficiaires (ministères, collectivités territoriales, services déconcentrés de l’État, établissements hospitaliers) et de réaliser les opérations de sécurisation nécessaires. L’objectif est d’augmenter le niveau de sécurité global des réseaux de l’État, de développer un tissu de prestataires et d’industriels de sécurité de confiance, offrant des prestations globales, packagées et adaptées aux besoins des administrations et établissements du secteur public. Ces dépenses seront effectuées en titre 6, à hauteur de 1,7 M€ en CP ouverts en 2024.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 363 Compétitivité 75 -->
 
 De manière plus résiduelle, 2024 sera également marquée par les derniers paiements attendus au titre des actions menées au profit des ministères et des établissements sous tutelle ministérielle visant à développer une capacité nationale mutualisée de cybersécurité (proposition de solutions avancées de cyberdéfense « automatisées », déploiement des solutions de détection des cyberattaques supervisées par l’ANSSI). Ces dépenses sont effectuées pour partie en en titre 3 (0,2 M€) et en titre 5 (0,1 M€).
 
@@ -2333,7 +2270,6 @@ Dans le cadre du plan de relance, le programme d’acquisition de 10 hélicoptè
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cohésion Programme n° 364 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2368,7 +2304,6 @@ Par ailleurs, le soutien aux personnes précaires est renforcé, par l’interm�
 Enfin, des efforts sont également consentis en faveur de la recherche (action n° 5) et de la coopération sanitaire (action n° 8) : des crédits additionnels à la trajectoire de la loi de programmation pour la recherche sont prévus dans le cadre du plan de relance au sein de ce programme pour accélérer la montée en charge des interventions de l’Agence nationale de la recherche ; des actions de soutien à des projets dans le secteur de la sécurité sanitaire et pour l’accès à un vaccin seront mises en place dans les pays en développement.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Programme n° 364 Cohésion 79 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2389,7 +2324,6 @@ Enfin, des efforts sont également consentis en faveur de la recherche (action n
 ##### INDICATEUR 3.1 : Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2433,7 +2367,6 @@ Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du T
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 364 Cohésion 81 -->
 
 Précisions méthodologiques
 
@@ -2476,7 +2409,6 @@ Source des données :  Il s’agit du nombre d’heures totales d’activité pa
 Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du Travail, du Plein emploi et de l’Insertion en 2024, les cibles deviennent sans objet.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -2533,7 +2465,6 @@ Point d’attention : à partir de l’exercice 2021, les données de « réal
 Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du Travail, du Plein emploi et de l’Insertion en 2024, les cibles deviennent sans objet.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cohésion Programme n° 364 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2566,7 +2497,6 @@ Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du T
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 364 Cohésion 85 -->
 
 <!-- tableau id=p085-t227 pages=85 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2601,7 +2531,6 @@ Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du T
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cohésion Programme n° 364 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -2624,7 +2553,6 @@ Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du T
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 364 Cohésion 87 -->
 
 ### Dépenses pluriannuelles
 
@@ -2662,7 +2590,6 @@ Totaux 178 900 000 105 182 353 24 000 000 6 931 934
 La prévision des engagements non couverts par des paiements est fondée sur une hypothèse de travail correspondant à une consommation partielle des crédits de paiement ouverts en 2023, dont le montant sera affiné dans le cadre de la fin de gestion. En tant que de besoin, les crédits de paiement non consommés pourront être reportés. Ils compléteront la chronique de CP ici présentée, qui correspond à la chronique de crédits dont l’ouverture serait sollicitée dans les PLF successifs.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cohésion Programme n° 364 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2700,7 +2627,6 @@ Ces financements a permis d’abord d’assurer un déploiement rapide des deux 
 Ils concernent également le Plan de transformation et d’investissement de la Corse (PTIC), à hauteur de 41,8 M€, qui prend la suite du Plan Exceptionnel d’Investissement (PEI) Corse à compter de 2021 pour contribuer, par une politique ciblée d’investissements structurants, tant au développement durable de l’île qu’à une réponse aux besoins de ses habitants et aux spécificités de son territoire. Enfin, ce soutien permet également de financer les fabriques des territoires pour 33 M€ et les programmes de l’Agence nationale de la cohésion des territoires pour 20 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 364 Cohésion 89 -->
 
 Par ailleurs, le soutien aux actions de développement local permet aussi de financer le plan « Avenir Montagne » dont les crédits s’élèvent, au total, à 170 M€ suite à l’annonce du Premier Ministre le 27 mai 2021, et les manufactures de proximité pour 30 M€.
 

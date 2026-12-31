@@ -97,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Culture 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -135,7 +134,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -167,7 +165,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Culture 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -202,7 +199,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Programme n° 175 Patrimoines 11 -->
 
 ## PROGRAMME 175
 
@@ -223,7 +219,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -242,7 +237,6 @@ Les enjeux du programme Patrimoines s’articulent autour des axes suivants :
 - Par ailleurs, suite à l’ordonnance du 8 septembre 2005 qui affirme le principe de la compétence du propriétaire ou de l’affectataire domanial d’un monument historique pour la maîtrise d’ouvrage des travaux de restauration, le ministère a poursuivi ses travaux d’élaboration du dispositif législatif et réglementaire. La restitution de la maîtrise d’ouvrage au propriétaire implique par exemple que celui-ci puisse choisir son maître d’œuvre. Un important travail a eu lieu avec l’ensemble des acteurs concernés et notamment les architectes en chef des monuments historiques afin de présenter des textes d'application issu d'un processus de concertation. Ces réformes positionnent les missions de l’Etat sur son rôle de contrôle scientifique et technique des travaux de restauration et d’entretien sur les immeubles et objets protégés tout en garantissant le recours possible à une assistance à maîtrise d'ouvrage. En matière de patrimoine muséal, l’étude et la connaissance des collections sont considérées comme le socle de la bonne gestion et de la diffusion. Une attention toute particulière a été portée à l’accompagnement des responsables des musées de France et de leurs équipes scientifiques dans la réalisation des inventaires et des récolements, désormais obligatoires aux termes de la loi du 4 janvier 2002 relative aux musées de France. La définition de normes publiées et l’exercice du contrôle technique permettent à l'Etat de veiller à l’application de la loi. Dans ce domaine c'est la formation, l'accompagnement intellectuel et scientifique qui constituent les leviers d'action au service de l'objectif.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 13 -->
 
 Ces trois dimensions économique, scientifique et intellectuelle sont également à l'œuvre lorsqu'il s'agit de mener à bien la construction du Centre national des Archives de Pierrefitte. Ce projet requiert en effet une expertise qui s'est traduite par la mise en œuvre d'une gestion spécifique du projet par une équipe pluridisciplinaire dédiée. L'outil que constitue la construction de ce centre est emblématique de l'ambition du programme en matière de valorisation et de préservation des archives.
 
@@ -263,7 +257,6 @@ La poursuite des réformes constitue un enjeu majeur du programme du programme P
 - INDICATEUR 2.1 : Mise à disposition d’outils de connaissance (inventaires, catalogues) - INDICATEUR 2.2 : Accessibilité physique des collections au public - INDICATEUR 2.3 : Fréquentation physique payante et gratuite des institutions patrimoniales et architecturales (grands événements compris)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 - INDICATEUR 2.4 : Part du jeune public dans la fréquentation totale des institutions patrimoniales et architecturales - INDICATEUR 2.5 : Fréquentation des sites Internet relatifs au patrimoine et à l’architecture (nombre de connexions) - INDICATEUR 2.6 : Taux de satisfaction du public des institutions et des sites patrimoniaux
 
@@ -272,7 +265,6 @@ La poursuite des réformes constitue un enjeu majeur du programme du programme P
 - INDICATEUR 3.1 : Effet de levier de la participation financière de l’Etat dans les travaux de restauration des monuments historiques et du patrimoine immobilier muséal - INDICATEUR 3.2 : Effet de levier de la participation financière de l’Etat dans les acquisitions de trésors nationaux - INDICATEUR 3.3 : Part des ressources propres des institutions patrimoniales dans le budget total
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 15 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -303,7 +295,6 @@ La poursuite des réformes constitue un enjeu majeur du programme du programme P
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p016-t254 pages=16 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -330,7 +321,6 @@ La poursuite des réformes constitue un enjeu majeur du programme du programme P
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -367,7 +357,6 @@ La poursuite des réformes constitue un enjeu majeur du programme du programme P
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -390,7 +379,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 19 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -413,7 +401,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -454,7 +441,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 21 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -502,7 +488,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p022-t137 pages=22-23 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -589,7 +574,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 23 -->
 
 <!-- tableau id=p023-t496 pages=23 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -600,7 +584,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -639,15 +622,12 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 25 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -686,7 +666,6 @@ Action n°07 (0,30%)
 Action n°08 (1,52%)
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 175 Patrimoines 27 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -715,7 +694,6 @@ La mise en œuvre de la politique patrimoniale s’appuie sur : Les services cen
 - les 100 services départementaux de l’architecture et du patrimoine (SDAP) exercent trois missions : le conseil et la promotion auprès des collectivités territoriales et des particuliers d’une architecture et d’un urbanisme de qualité ; la délivrance d’avis conformes ou simples sur les projets modifiant les espaces protégés – bâtis ou naturels ; la conservation des monuments historiques placés sous la responsabilité de la direction de l’architecture et du patrimoine. Ils assurent également la maîtrise d’œuvre des travaux d’entretien des édifices classés au titre des monuments historiques. La politique patrimoniale s’appuie en outre sur un réseau d’établissements publics sous tutelle du ministère et de services à compétence nationale sous contrôle du ministère, en particulier : la Bibliothèque nationale de France (BnF), les musées nationaux, le Centre des monuments nationaux (CMN), la Cité de l’architecture et du patrimoine (CAPA), l’Institut national de recherches archéologiques préventives (INRAP), le Domaine de Chambord, le Domaine de Versailles, le Centre national de la cinématographie (CNC), le Centre national d’art et de culture Georges Pompidou, le Service national des travaux (SNT) et l’Etablissement public de maîtrise d’ouvrage des travaux culturels (EMOC).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## 3. La coordination du programme
 
@@ -738,7 +716,6 @@ ACTION n° 07 : Patrimoine linguistique
 ACTION n° 08 : Acquisition et enrichissement des collections publiques
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 29 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -767,7 +744,6 @@ Commentaires techniques : 1ère ligne : N1/N2 en % avec : N1 = nombre de dossier
 Commentaires techniques : Indicateur non disponible en 2006 et abandonné dans le PAP 2007.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p030-t166 pages=30 -->
 - **Titre** : INDICATEUR 1.3 : Part des crédits alloués à la conservation préventive par rapport aux crédits alloués à la restauration
@@ -802,14 +778,12 @@ Commentaires techniques : 1ère et 2ème lignes : Périmètre : opérations d’
 Commentaires techniques : Les termes publiés en 2005 sont répartis sur 16 publications au JO (10 listes, 2 séries de termes selon la procédure accélérée, 4 recommandations) et ceux de 2006 sur 23 publications au JO (11 listes, 11 séries de termes selon la procédure accélérée, 1 recommandation). L’indicateur a été supprimé au PAP 2007. Sources des données : rapport de la COGETER
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 31 -->
 
 ## ANALYSE DES RÉSULTATS
 
 L’amélioration de la connaissance et de la conservation des patrimoines passe tout d’abord par l’amélioration des procédures de protection, et notamment celles du patrimoine monumental et des collections des musés de France. Concernant le patrimoine monumental, le ministère s’est engagé à améliorer sa capacité de traitement des demandes de protection d’édifices. La réalisation 2006 dépasse légèrement la prévision affichée dans le PAP 2007. Le processus d’études des demandes est maîtrisé, le nombre de tenues des commission régionales du patrimoine et des sites (CRPS) et le rôle joué par les délégations permanentes semblent conformes aux objectifs. Concernant l’effort de réalisation des plans de récolement des musées de France, les résultats 2006 sont de moitié inférieurs aux prévisions. Cet écart compromet la réalisation du récolement proprement dit. En effet, suite à la publication de l’arrêté du 25 mai 2004, l’ensemble des musées de France doit avoir réalisé d’ici 2014 le récolement décennal de ses collections (récolement : vérification de l'existence et de la localisation de tous les biens des collections d'un musée, quelle que soit cette localisation). L’élaboration des plans de récolement n’est donc qu’un pré-requis à la réalisation de cette obligation. Un effort significatif a été mené par la direction des musées de France et l’inspection générale des musées pour sensibiliser l’ensemble des acteurs sur l’urgence de définir les plans de récolement et le calendrier de l’exécution de ces récolements. Cet effort, qui se traduit notamment par des réunions d’information et des formations, doit se poursuivre courant 2007. Le développement de la conservation préventive est également un axe majeur de la politique du ministère. Conformément aux recommandations du rapport d’audit de modernisation d’avril 2006 sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques » , la valeur cible de l’indicateur a été réévaluée dans le cadre du PLF 2007 pour fixer à 15% la part des crédits alloués à la conservation préventive par rapport aux crédits alloués à la restauration. L’évolution des valeurs constatées laisse à penser que la cible fixée pour 2010 sera atteinte. Il est à noter par ailleurs, qu’en volume, les crédits consacrés aux programmes d’entretien dans les monuments historiques sont relativement stables autour de 22 millions d’euros (après une baisse de 1,6% entre 2004 et 2005, hausse de 0,9% entre 2005 et 2006) (données issues du renseignement de 20 DRAC en 2004 et 21 en 2005 et 2006). La direction des musées de France et plus particulièrement le Centre de recherche et de restauration des musées de France encouragent également la définition des plans de conservation préventive dans les musées et la restauration des œuvres en péril (un vademecum de la conservation préventive a été mis à disposition courant 2006). Concernant la qualité de la maîtrise d’ouvrage Etat, le ministère s’est engagé d’une part sur le respect des coûts et des délais des grandes opérations réalisées par l’EMOC et le SNT (dont le montant est supérieur à 500 K€) et d’autre part sur le respect de la programmation des projets de restauration des monuments historiques réalisés par les DRAC. Les résultats provenant de l’EMOC témoignent d’un dépassement en valeur et en délais par rapport aux prévisions. Cet écart est imputable à l’arrêt du chantier de l’Orangerie pendant 18 mois, du fait de fouilles archéologiques importantes. Les 14 opérations du SNT réceptionnées en 2006 totalisent un peu plus de 16 mois de retard cumulés dont 10 mois sont imputables à la seule opération de l’étanchéité des terrasses de l’aile de Paris du palais de Chaillot (Cité de l’Architecture et du Patrimoine (CAPA)), liée à la décision tardive de permettre l’accès des terrasses des pavillons. S’agissant du respect des coûts, le cumul des coûts constatés sur les opérations SNT est légèrement inférieur au cumul des coûts prévisionnels. Concernant le respect de la programmation des DRAC, le résultat 2006 dépasse les prévisions de + 6,5%.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 2 : Accroître l’accès du public au patrimoine national (du point de vue du citoyen et de l’usager)
 
@@ -843,7 +817,6 @@ Commentaires techniques : L’indicateur a été supprimé en 2007 suite à la c
 Commentaires techniques : 1ère ligne : La valeur de l’indicateur correspond à la moyenne des taux d’ouverture quotidiens pondérés par la surface (le taux d’ouverture quotidien correspond au rapport entre les surfaces ouvertes au public et les surfaces totales de présentation des collections permanentes). La direction des musées de France a constaté des interprétations différentes de la méthodologie définie qui entraîne des calculs différents d’un musée à l’autre sur les surfaces de présentation des collections permanentes et sur les pourcentages d’ouverture. Un important travail a été réalisé pour stabiliser les données 2006.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 33 -->
 
 2ème ligne : La valeur de l’indicateur correspond au coût global de la surveillance dans les musées nationaux (incluant les dépenses de personnel des corps de surveillance de jour, le coût de la sous-traitance, le coût de la maintenance des outils de surveillance des postes de contrôle, le coût des petits équipements) rapporté au nombre de m2 de salles ouvertes. Le nombre important de paramètres à prendre en compte pour le calcul de l’indicateur ayant été source d’erreur en 2005, la direction des musées de France a réalisé un travail de retraitement pour 2006. Ce travail de retraitement aboutit à un résultat 2006 en deçà de celui de 2005, la fiabilité de l’indicateur est renforcée : focalisation sur les agents de surveillance en salles d’exposition des collections permanentes (à l’exclusion donc des agents postés dans les lieux d’accueil, de ceux chargés des visites commentées et de ceux assurant l’encadrement des équipes et l’organisation des plannings), et identification plus fine des coûts de maintenance (notamment pour les établissements disposant de marchés de maintenance globalisés). Par ailleurs, dans le courant 2006, plusieurs grands musées ont été ouverts ou ré-ouverts (musée des Arts décoratifs, musée de l’Orangerie, musée du Quai Branly), les coûts de surveillance de leurs espaces ne pourront être stabilisés qu’après une année pleine d’activité. 3ème ligne : N1/N2 en % avec : N1 = métrage linéaire des fonds classés dans les services d'archives nationales ; N2 = métrage linéaire des fonds conservés dans les services d'archives nationales. Les fonds sont accessibles lorsque classés. Ils sont dits classés lorsqu'ils ont fait l'objet d'opérations de tri, d'élimination, de reclassement et d'un instrument de recherche (inventaire, répertoire…). Suite à la conférence de performance du 5/05/06, le périmètre a été restreint aux centres d’archives nationales, la valeur prévisionnelle 2006 du PAP2006 n’est donc plus pertinente. La valeur 2005 a été mise à jour suite à l’amélioration du taux de renseignement des centres d’archives nationales (par rapport PAP2007). 4ème ligne : Le dépôt légal s’applique également aux productions non commerciales. N1/N2 en % avec : N1 = nombre d’ouvrages imprimés (dépôt légal) ; N2 = total de la production éditoriale française commercialisée. 5ème ligne : Délai moyen entre la date de réception de l’ouvrage en dépôt légal et la date d’affichage de la notice dans BN OPALE Plus. L’ouvrage n’est accessible qu’une fois signalé. 6ème ligne : N1/N2 en % avec : N1 = dépôt légal de films long métrage sur support photochimique en année n ; N2 = nombre de films français et étrangers distribués à plus de six copies en année n-1. Les données sont issues du système d’information des Archives françaises du film du CNC et rapport annuel du comité scientifique du dépôt légal.
 
@@ -868,7 +841,6 @@ Commentaires techniques : L’indicateur a en partie été précisé dans le PAP
 - des salles de recherche de la BnF (système d’information de la BnF). Depuis le PAP 2006, le périmètre de l’indicateur pour les Archives de France a été restreint aux centres d’archives nationales, la valeur prévisionnelle 2006 du PAP2006 n’est donc plus pertinente. Suite à une erreur de décompte de la fréquentation des scolaires, les données 2004 et 2005 ont été mises à jour par rapport aux PAP 2007. 3ème ligne : L’indicateur regroupe la fréquentation de la Cinémathèque française, de la Cinémathèque de Toulouse et de l’Institut Lumière de Lyon (direction du patrimoine cinématographique du Centre national de la cinématographie (CNC)).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p034-t166 pages=34 -->
 - **Titre** : INDICATEUR 2.4 : Part du jeune public dans la fréquentation totale des institutions patrimoniales et architecturales
@@ -894,7 +866,6 @@ Commentaires techniques : Suite à la conférence de performance du 5/05/06, glo
 Commentaires techniques : 1ère ligne : Périmètre Vivre les villes, archi réseau, les 6 bases de l’inventaire, logiciel A7S, sites des musées nationaux, base Joconde, site Internet du CMN, Prix grand public de l’architecture. La valeur 2004 des sites architecture et patrimoine a été mise à jour suite à une donnée erronée. Ajustement du décompte de la consultation de la base Joconde à partir de 2006 pour dénombrer les accès aux œuvres (+ 3,4 millions de connexions pour 2006). Outre le nombre de connexions, diverses enquêtes sont menées pour suivre de manière qualitative la fréquentation des sites (exemples : suivi du nombre de pages html consultées pour les bases de l’Inventaire (passage de près  de 2,2 millions en 2005 à près de 5 millions en 2006), suivi du nombre de visiteurs par mois et du nombre de pages vues par mois pour le CMN (passage de 73 860 visiteurs par mois en 2005 à 104 700 en 2006, accroissement de 15,7% du nombre de pages vue entre 2005 et 2006)). 2ème ligne : Périmètre : sites Internet des Archives nationales (site de la direction des Archives de France, centre historique des archives nationales (CHAN), centre des archives contemporaines (CAC), centre des archives de l’outre-mer (CAOM), centre national du micro-film (CNMF), centre des archives du monde du travail (CAMT)), de la direction des Archives de France et de la Bibliothèque nationale de France (BnF). Les données inscrites dans le PAP 2006 n’intégraient pas encore la fréquentation des sites Internet des archives de France. Les valeurs 2004 et 2005 ont été actualisées en conséquence. La valeur prévisionnelle 2006 du PAP2006 n’est donc plus pertinente.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 35 -->
 
 <!-- tableau id=p035-t154 pages=35 -->
 - **Titre** : INDICATEUR 2.6 : Taux de satisfaction du public des institutions et des sites patrimoniaux
@@ -911,7 +882,6 @@ Commentaires techniques : 1ère ligne : Le taux de satisfaction 2006 est calcul�
 Afin de satisfaire son objectif d’accroître l’accès du public au patrimoine national, le ministère cherche à améliorer sa performance selon les trois axes suivants : rendre accessible une part croissante des patrimoines, développer la fréquentation des sites patrimoniaux et améliorer la satisfaction du public accueilli dans les sites patrimoniaux. D’une manière générale, la performance du ministère est conforme aux prévisions. En matière d’accessibilité physique des collections par le public, sur le plan muséal tout d’abord, le ministère concentre ses efforts sur l'ouverture d'un maximum de salles d’expositions permanentes de ses musées nationaux. Le résultat 2006 dépasse sensiblement la prévision (+ 8%). Cette hausse correspond à un ajustement technique lié au travail de fiabilisation des données. Cet indicateur met cependant en évidence les insuffisances des musées en moyens humains ou techniques pour assurer l’ouverture de leurs espaces d’expositions permanentes. Parallèlement, le ministère suit le coût associé à la surveillance de jour des m² de salles d’expositions permanentes ouvertes. Les modalités de calcul de l’indicateur ont été précisées en 2006 et devraient permettre une analyse pertinente de l’évolution dès 2007. Concernant le patrimoine archivistique, le ministère suit un indicateur sur la part des fonds accessibles par rapport au nombre total de fonds conservés. La réalisation 2006 est proche de la prévision actualisée pour le PLF2007. Cette performance peut être soulignée car la complexité du traitement nécessaire pour certains documents peut ralentir de manière significative le processus. Par ailleurs, l’important travail de connaissance du patrimoine conservé réalisé grâce au récolement exhaustif aux Archives nationales site de Paris (anciennement centre historique des archives nationales – CHAN) doit être noté. Concernant le secteur du livre et de la lecture, un enjeu du ministère est de s’assurer de l'exhaustivité du dépôt légal. Si la réalisation 2006 est conforme aux prévisions, il n’en reste pas moins que la collecte des documents non commercialisés s’est avérée plus faible que les années précédentes. Cette situation peut s’expliquer par la hausse du nombre de documents commercialisés (+8%) dont le dépôt et le traitement constituent une priorité pour la Bibliothèque nationale de France (BnF). Le second indicateur retenu permet de mesurer le délai entre la réception d'un livre au dépôt légal et son entrée au catalogue de la BnF (c’est-à-dire sa mise à disposition du public). Le délai moyen de catalogage des ouvrages reçus au dépôt légal a été maintenu en 2006. Ce résultat provient de la hausse régulière du nombre de documents déposés sur les 4 dernières années (+13% sur la période). Cette augmentation du nombre de documents déposés incite le ministère à revoir la cible 2010 dans le PAP 2008 et viser un maintien à 7 semaines. Concernant le patrimoine cinématographique, l’objectif est de s’assurer que le maximum de films (français et étrangers) distribués en France sont enregistrés au département du dépôt légal des Archives françaises du film au Centre national de la cinématographie afin que ce dernier puisse garantir leur conservation sur support photochimique et constituer une base de données consultable par le plus grand nombre. Environ 10% des films sortis en année n-1 ne sont pas collectées en année n mais au fur et à mesure, ultérieurement. Le résultat 2006 met notamment en évidence le travail de collecte réalisé sur les films sortis au cours des années antérieures à 2006 (indicateur supérieur à 100%). En matière de fréquentation, le ministère cherche à accroître la fréquentation physique de ses institutions patrimoniales, notamment du jeune public, tout en oeuvrant au développement des  demandes liées aux nouvelles technologies. De manière générale, en dehors des variations dues aux « effets ouverture » la fréquentation physique reste assez stable alors que la fréquentation virtuelle augmente dans des proportions importantes traduisant logiquement de nouveaux modes de consommation culturels. Concernant la fréquentation physique, si dans l’ensemble les réalisations 2006 dépassent les prévisions (+ 9%), les évolutions varient d’un secteur à l’autre. La part prépondérante des musées nationaux dans la fréquentation totale mesurée par l’indicateur (74%) explique en grande partie les résultats 2006. La forte hausse de fréquentation observée pour les musées nationaux (+13% entre 2005 et 2006) est cependant très inégalement répartie entre les musées. Les « grands » établissements « parisiens » ont vu leur fréquentation s’accroître (+ 1,3 millions en global entre 2005 et 2006 pour le musée du Louvre, Versailles, le Centre Pompidou, le musée d’Orsay et le musée Rodin. Des institutions ont bénéficié de l’« effet ouverture » : les musées du Quai Branly, de l’Orangerie et des Arts décoratifs. Ces derniers représentent 55% de la hausse de fréquentation constatée entre 2005 et 2006. La situation est plus contrastée pour les établissements de moindre envergure qui accusent un tassement, voire un repli, du nombre de visiteurs. C’est pourquoi le ministère porte une attention particulière aux opérations réalisées en vue de fidéliser le public existant et d’attirer de nouveaux publics (politique tarifaire, actions vis-à-vis des scolaires …). Les résultats des cinémathèques dépassent également les prévisions (+32%) en raison de l’« effet ouverture » de la Cinémathèque française. D’autres secteurs souffrent en revanche d’un certain essoufflement (monuments nationaux et archives nationales). La fréquentation 2005 et 2006 des sites du Centre des Monuments nationaux (CMN) (hors château de Chambord) s’est inscrite en retrait de 5,19 % et 5,23 % par rapport à 2002, année de référence (fréquentation dépassant les 8 millions). La stagnation de la fréquentation entre 2005 et 2006 s'explique par une baisse de la fréquentation pour 60 % des monuments. Pour certains il s’agit de la conséquence directe de la réduction de leur amplitude d’ouverture (Sainte Chapelle, Tours de Notre-Dame). Ce recul n’a pas pu être compensé par le dynamisme de monuments de plus grande renommée comme l'Arc de Triomphe et Carcassonne. Un objectif du contrat de performance en cours d’élaboration sera de mettre un terme à cette érosion et d’enclencher une reprise de développement. Une baisse de la fréquentation des centres d’archives nationales est également constatée. Cette diminution s’explique notamment par l’existence d’autres modes de consultation des archives, en particulier en ligne et en « libre service » (archives numérisées ou consultation en local). Ce ralentissement de la fréquentation physique des centres d’archives est confirmé sur les centres départementaux (diminution du nombre de séances de lecture). Seule la fréquentation de la bibliothèque nationale de France est restée stable. D’une manière générale, la politique en faveur du jeune public semble porter ses fruits au ministère (actions des services éducatifs notamment). Si en proportion, la part du jeune public dans la fréquentation totale des musées connaît un léger tassement (de 18,75% en 2005 à 18% en 2006), le nombre de moins de 18 ans touchés est croissant (+8%). Concernant les sites du CMN, l’objectif est atteint. Il est à noter que la fréquentation des groupes scolaires s’est stabilisée. Dans le secteur archivistique, un important accroissement de la part du jeune public dans la fréquentation des centres d’archives nationales est à noter. Cette hausse est le résultat d’un « effet ciseau » : progression d’une part du nombre de scolaires touchés et baisse relative d’autre part de la fréquentation des salles de lecture (séances de travail). La fréquentation des sites Internet a connu en 2006 un essor important, tous domaines confondus. Si la réalisation est conforme au prévision pour la BnF (+1%), les résultats ont dépassé très largement les prévisions pour le secteur patrimonial et architectural : +49% pour les bases de l’Inventaire (enrichissement des bases, développement des interfaces et des accès personnalisés), +42% pour le site du CMN (suite notamment à la mise en place ou la confirmation d’échanges de liens, au travail de la capitalisation sur l’adresse www.monum.fr et à l’achèvement du chantier de référencement du site). Il en va de même pour le secteur muséal (+28% suite au succès rencontré par les sites des musées nationaux (environ 4,9 connexions de plus) et à la meilleure prise en compte de l’interrogation de la base Joconde (3,4 millions de connexions en plus sont constatées à ce titre)) et le secteur archivistique (+ 18%). Enfin, le niveau de satisfaction du public reste élevé et est conforme aux prévisions.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 37 -->
 
 ## OBJECTIF n° 3 : Elargir les sources d’enrichissement des patrimoines publics (du point de vue du contribuable)
 
@@ -947,14 +917,12 @@ Commentaires techniques : Cet indicateur mesure l’effet de levier de la part d
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Commentaires techniques : L’indicateur tient compte des personnels Etat affectés dans le budget total. Les valeurs définitives pour 2006 ne seront disponibles que mi avril 2007 (attente de validation des comptes financiers des établissements). 1ère ligne : Comptes financiers des musées nationaux établissements publics : Louvre, Orsay, Versailles, Guimet, Moreau, Rodin, Henner, le centre Pompidou. Le musée du Quai Branly sera également intégré dans le PAP annexé au PLF 2008. ANALYSE DES RÉSULTATS
 
 Dans le cadre de sa volonté d’élargir les sources d’enrichissement des patrimoines publics, le ministère poursuit ses efforts pour mobiliser ses partenaires publics ou privés à participer aux opérations de travaux de restauration des monuments historiques et à l’acquisition des trésors nationaux et des œuvres d'intérêt national. Concernant les travaux de restauration des monuments historiques, l’indicateur connaît une légère dégradation en 2006. Même si l’enjeu est de mobiliser le plus de partenaires avec un montant constant de la part de l’Etat, on remarque que la baisse de l’indicateur en 2006 correspond à une diminution du montant des aides de l’Etat (-4,5% après une hausse de 9% en 2005). D’importantes disparités existent par ailleurs d’une DRAC à l’autre. En 2006, trois DRAC parmi les 18 ayant répondu ont un ratio supérieur à  2 et quatre un ratio inférieur à 1. Il s’agit de mieux moduler les participations de l’Etat en fonction de la capacité financière des propriétaires. Cette position, déjà mise en œuvre par un grand nombre de DRAC, doit être confortée. Elle permet par ailleurs de dégager des moyens qui permettent d’augmenter le nombre d’opérations auquel l’Etat peut participer. Concernant l’effet de levier de la part des fonds publics dans l’acquisition de trésors nationaux et œuvres d’intérêt majeur, le résultat 2006 est conforme aux prévisions et de niveau identique à celui de 2005. Cependant, en valeur, les opérations d’acquisition de trésors nationaux et œuvres d’intérêt patrimonial majeur ont diminué de 28 % et la part représentée par le mécénat d’entreprise a diminué de 37% (10 millions en 2006). En effet, des trésors nationaux dont le montant était compris entre 10 et 20 millions d’euros (comme par exemple le Baiser de Toulouse-Lautrec), n’ont pas trouvé d’entreprise mécène. En volume (nombre d’opérations), l’activité 2006 connaît une croissance : acquisition de 8 œuvres en 2006 contre 5 en 2005. Il apparaît ainsi que, si la valeur des œuvres qui ont bénéficié du dispositif fiscal propre aux trésors nationaux et œuvres d’intérêt patrimonial majeur a baissé, un plus grand nombre d’œuvres en a bénéficié en 2006. Il convient également de noter que ce sont essentiellement les musées établissements publics qui ont bénéficié de ce dispositif et en particulier le musée du Louvre (3 œuvres représentant 80% du montant en 2005 et 5 œuvres représentant 75% du montant en 2006). Toutefois, pour la première fois en 2006 un musée ayant le statut de service à compétence nationale, le musée de Cluny, en a également bénéficié. Concernant l’évolution de l’indicateur vers la cible fixée à 15%, elle est essentiellement liée à l’augmentation de financements par des sociétés d’amis ou par des particuliers. Enfin, le ministère souhaite que ses établissements publics et organismes patrimoniaux poursuivent leur recherche de ressources propres. Le ministère inscrit cet objectif pérenne comme un axe majeur des contrats de performance des opérateurs.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 39 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -987,7 +955,6 @@ Dans le cadre de sa volonté d’élargir les sources d’enrichissement des pat
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p040-t131 pages=40 -->
 - **Titre** : CONSOMMATION
@@ -1032,7 +999,6 @@ Dans le cadre de sa volonté d’élargir les sources d’enrichissement des pat
 Le programme comprend 4 082 ETPT, dont 1 376 de catégorie A, 552 de catégorie B et 2 154 de catégorie C, y compris les agents non titulaires. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière administrative a été de 41 898 €. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière technique et d’enseignement a été de 41 478 €. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière d’accueil, de surveillance et de magasinage a été de 34 078 €.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 41 -->
 
 Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière scientifique a été de 63 637 €. NB : Une erreur est survenue dans la rédaction du PAP : contrairement à ce qui était indiqué, les coûts moyens n’incluaient pas seulement la rémunération indiciaire et indemnitaire, mais également les charges sociales, y compris la contribution au CAS pensions. Par souci de cohérence, les coûts moyens ci-dessus incluent également l’ensemble des cotisations et contributions sociales, ce qui permet de les comparer avec ceux figurant dans le PAP. Note méthodologique relative aux hypothèses de flux : Les entrées-sorties s’effectuant sur l’ensemble des effectifs du ministère, les flux par filière ont été répartis au prorata des effectifs de chaque programme. Le système d’information du ministère n’est, à ce stade, pas en mesure de fournir des données plus précises. Ces éléments doivent donc être pris avec précaution en raison de la marge d’erreur inhérente à ce mode de répartition et de la relative faiblesse des effectifs de chaque programme. En outre, les flux constatés en 2006 ne concernent pas les contractuels occasionnels ou saisonniers recrutés sur la base de l’article 6 de la loi de 1984, en raison de leur forte variabilité et du caractère non permanent de leurs emplois.
 
@@ -1062,7 +1028,6 @@ L’écart important par rapport aux prévisions de flux s’explique essentiell
 28 entrées au titre des recrutements externes ont été constatées pour la filière administrative, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 30 399 €. 30 entrées au titre des recrutements externes ont été constatées pour la filière technique et d’enseignement, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 25 996 €.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 29 entrées au titre des recrutements externes ont été constatées pour la filière accueil, surveillance et magasinage, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 20 913 €. 28 entrées au titre des recrutements externes ont été constatées pour la filière scientifique, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 33 831 €. NB : Contrairement aux coûts moyens indiqués plus haut, les coûts moyens d’entrée et de sortie n’intègrent pas les charges sociales et la contribution au CAS pensions. Les coûts moyens entrants et sortants comprennent uniquement la rémunération indiciaire, les primes et indemnités, à l’instar de ceux figurant dans le PAP.
 
@@ -1095,7 +1060,6 @@ L’évolution au 1er juillet 2006 de la valeur de point fonction publique ainsi
 L’enveloppe de 0,5 M€ prévue pour les mesures catégorielles du programme a été intégralement consommée (cf. la description des mesures dans le programme 224 « Transmission des savoirs et démocratisation de la culture »). Par ailleurs, en raison de marges de manœuvre constatées pour l’ensemble du ministère en cours de gestion et grâce aux possibilités offertes par la LOLF, une mesure de prime exceptionnelle d’un montant de 300 € a été décidée en fin d’année en faveur des agents du ministère. Pour le programme, son coût est de 1,2 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 43 -->
 
 ## AUTRES EFFETS DE STRUCTURE
 
@@ -1106,7 +1070,6 @@ Le GVT positif constaté en 2006 a été de 1,9 % (le taux moyen du ministère a
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 42,7 M€, dont 42,4 M€ au titre des fonctionnaires civils (taux 49,9%) et 0,3 M€ au titre des allocations temporaires d’invalidité (taux 0,3%). En 2006, les crédits consommés au titre des prestations sociales hors famille, qui recouvrent notamment les indemnités de chômage, les congés de longue durée et les congés de fin d’activité, ont représenté 0,7 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p044-t170 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1135,7 +1098,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1186,7 +1148,6 @@ L’exécution est supérieure à la prévision de 3,91 M€ en CP pour les rais
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les montants de subventions versées aux opérateurs sont très proches de la prévision initiale. En revanche, le programme 175 Patrimoines a été conduit à financer, en fin d’année 2006, le versement d’une subvention à l’INRAP afin de permettre à cet établissement de rembourser la 1ètre tranche de l’avance de trésorerie sur les encaissements de la taxe sur l’archéologie préventive consentie par le Trésor public.
 
@@ -1236,7 +1197,6 @@ Aucun retard n’est à observer dans la restauration des façades et la mise en
 Le coût global de la restauration des façades et des couvertures a diminué en raison du changement de programmation sur la restauration des façades.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
 ## Opéra Garnier
 
@@ -1275,7 +1235,6 @@ Les crédits destinés à l’archéologie ont permis de financer des études pr
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 A titre liminaire, il y a lieu d’indiquer que la minoration de crédits destinée à gager les dépenses au titre du plan d’urgence pour les banlieues, a été imputée en totalité pour le programme 175 Patrimoines, sur les crédits d’intervention de l’action 01 « Patrimoine monumental et archéologique ». Au total, l’exécution des crédits d’intervention est inférieure à la prévision initiale de 15,07 M€ en AE et 30,11 M€ en CP en raison des mouvements de fongibilité effectués en faveur des crédits d’investissement (Cf. supra « Dépenses d’investissement »). Ces mouvements de fongibilité témoignent du choix opéré par les directions régionales des affaires culturelles de privilégier les travaux sur des monuments historiques appartenant à des tiers dont elles assurent elles même la maîtrise d'ouvrage (qui sont financés sur des crédits relevant du titre 5) au détriment des travaux sous maîtrise d’ouvrage des propriétaires (qui sont financés par voie de subvention du titre 6). Néanmoins, l'État a versé en 2006 des subventions aux collectivités locales et aux propriétaires privés de monuments historiques à hauteur de 80,43 M€ en CP dont 11,66 M€ pour leur entretien et 68,77 M€ en pour leur restauration. S’agissant des subventions versées en faveur de la valorisation du patrimoine monumental, qui ont été imputés à tort sur ces crédits, une partie des subventions consacrées à la participation de l’État aux conventions « Ville ou Pays d’art ou d’histoire » qui relèvent de l’action 02 « Architecture », expliquant ainsi le doublement non justifié de ces dépenses par rapport à leur prévision. ACTION n° 02 : Architecture
 
@@ -1300,7 +1259,6 @@ A titre liminaire, il y a lieu d’indiquer que la minoration de crédits destin
 Les dépenses de fonctionnement s’élèvent à 14,17 M€ en AE et 14,81 M€ en CP et se répartissent de la manière suivante : le fonctionnement courant consacré au financement d’études et de prestations de services sur la qualité architecturale, les abords, les secteurs sauvegardés et les espaces protégés ; la subvention pour charges de service public versée à la cité de l’architecture et du patrimoine (CAPA).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 <!-- tableau id=p049-t113 pages=49 -->
 |  | Prévision › AE | Prévision › CP | Exécution › AE | Exécution › CP |
@@ -1335,7 +1293,6 @@ Les dépenses d'investissement sont égales à 0,78 M€ en AE et 0,30 M€ en C
 Les dépenses d'intervention représentent 4,66 M€ en AE et 4,75 M€ en CP et sont réparties de la manière suivante : Les crédits d’intervention versés aux propriétaires privés et aux collectivités locales pour le financement des études préalables en cas de travaux en ZPPAUP (zones de protection du patrimoine architectural, urbain et paysager), en secteurs sauvegardés ou aux abords de monuments historiques, ainsi que pour la participation de l’État aux conventions « Ville ou Pays d’art ou d’histoire » ont été consommés en rapport avec la prévision initiale. En revanche, la dotation consacrée à la promotion de l’architecture et du cadre de vie, au soutien à la profession d’architecte, des structures de diffusion de l’architecture, d’actions éducatives, et au financement de certains dispositifs, était sur-calibrée. En 2006, ces crédits ont été transférés en cours d’année par fongibilité sur d’autres actions du programme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p050-t147 pages=50 -->
 - **Titre** : ACTION n° 03 : Patrimoine des musées de France
@@ -1374,7 +1331,6 @@ Les dépenses d'intervention représentent 4,66 M€ en AE et 4,75 M€ en CP et
 S’agissant du fonctionnement courant, les dépenses réalisées à hauteur de 10,83 M€ en AE et 17,32 M€ en CP, sont celles des services à compétence nationale rattachés à la direction des musées de France. A l’exception du Centre de recherche et de restauration des musées de France (C2RMF) et du Service des bibliothèques, des archives et de la documentation générale, les autres services à compétence nationale (au nombre de 21) sont des musées nationaux : Châteaux de Fontainebleau et de Compiègne, musée Picasso à Paris, musées Chagall à Nice, Fernand Léger à Vallauris, etc… L’événement de l’année 2006 a été celui de la réouverture du musée de l’Orangerie dans le jardin des Tuileries à Paris, après plusieurs années de fermeture pour travaux de rénovation et de réaménagement dans la continuité du projet du grand Louvre. L’exécution des crédits consacrés au fonctionnement courant est supérieure à la prévision de 10,33 M€ en AE et 7,34 M€ en CP, notamment en raison du financement non prévu en LFI de l’indemnisation due aux familles propriétaires d’œuvres d’art détenues dans les collections de l’État, dont elles ont été spoliées pendant la seconde guerre mondiale. En l’occurrence, il s’agit de la première année du financement sur 3 ans du protocole d’accord entre l’État et les ayants droit pour l’abandon de toute prétention de propriété de leur part et le maintien d’un tableau dans les collections permanentes du Centre national d’art et de culture – Georges Pompidou (CNAC-GP). Par ailleurs, a été pris en charge non prévue sur cette dotation du marché passé pour le stockage des œuvres d’art des musées concernés en cas de crue décennale de la Seine à Paris. Enfin, le montant des fonds de concours effectivement rattachés s’est révélé supérieur aux prévisions de la LFI.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
 <!-- tableau id=p051-t164 pages=51 -->
 - **Titre** : Les subventions pour charges de service public s’élèvent à 309,98 M€ en AE et 270,26 M€ en CP et se répartissent comme suit :
@@ -1418,7 +1374,6 @@ Au total, les montants de subventions versées aux opérateurs sont très proche
 Les dépenses d’investissement s’élèvent en 2006 à 11,09 M€ en AE et 6,56 M€ en CP et sont très proches en CP de la dotation fixée en LFI. Ces dépenses financent à la fois les travaux de restauration des collections muséographiques et les travaux immobiliers sur les musées nationaux. Les opérations les plus importantes ont concerné le musée franco-américain du château de Blérancourt, le musée de la renaissance du château d'Écouen, le musée du château de Compiègne, le site de Port-Royal des champs et le musée Fernand Léger de Vallauris.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p052-t163 pages=52 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1455,7 +1410,6 @@ Les crédits d’intervention versés sous forme de subventions de fonctionnemen
 Les dépenses de fonctionnement courant des centres d’archives nationales s’élèvent à 4,62 M€ en AE et 6,24 M€ en CP et se répartissent de la manière suivante :
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 53 -->
 
 <!-- tableau id=p053-t126 pages=53 -->
 | Centres des archives nationales | Prévision › AE | Prévision › CP | Exécution › AE | Exécution › CP |
@@ -1492,7 +1446,6 @@ Les dépenses d'investissement s’élèvent à 59,06 M€ en AE et 14,67 M€ e
 Les crédits d’investissement destinés au futur centre des archives de Pierrefitte financent l’opération de construction du centre ainsi que les chantiers dits connexes que sont la préparation des fonds à transférer, leur dématérialisation et la conception du système d’information archivistique. En 2006, le projet de construction est entré en phase d'avant projet sommaire (APS). Cette phase a été financée pour 4,50 M€ en CP. Le terrain sur lequel est implanté le nouveau centre à Pierrefitte, a été acquis au mois de juillet 2006. Cette acquisition a nécessité l’avance de 2,10 M€ en CP car le fonds de concours de 2,00 M€ représentant la participation des collectivités locales à l’achat du terrain n’a pu être rattaché qu’en toute fin d’exercice. Les chantiers connexes à la construction ont représenté 2,44 M€ de CP. Au total, le centre de Pierrefitte représente en 2006 une dépense de 9,04 M€ en CP pour une prévision de 18,92 M€ (y compris la prévision de fonds de concours évaluée à 1,98 M€ en AE=CP).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les crédits non utilisés (9,88 M€ en CP) ont été essentiellement mobilisés en faveur :
 
@@ -1521,7 +1474,6 @@ Les dépenses d’intervention qui représentent un montant total de 8,25 M€ e
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1562,7 +1514,6 @@ En 2006, les crédits d’investissement ont permis la poursuite des études pr�
 Abondés de 0,01 M€ en AE=CP au titre de la réserve parlementaire, les crédits d’intervention versés sous forme de subventions de fonctionnement en faveur de la politique de conservation du livre ont été intégralement consommés. En outre, par fongibilité de crédits en provenance des autres actions du programme, les directions régionales des affaires culturelles ont versé à hauteur de 1,10 M€ en CP des subventions d’investissement aux collectivités locales ou assimilées. Ces versements représentent la participation de l’État aux opérations de cofinancement engagées antérieurement à 2006 soit pour la numérisation de fonds, soit pour des travaux de construction ou de rénovation de bibliothèques et de médiathèques locales.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p056-t147 pages=56 -->
 - **Titre** : ACTION n° 06 : Patrimoine cinématographique
@@ -1599,7 +1550,6 @@ La subvention pour les dépenses de 1er équipement de la Cinémathèque frança
 Les crédits d’investissement ont couvert la poursuite des travaux de sécurité et de mise aux normes des archives du film à Saint Cyr-l’École et à Bois d’Arcy (78). Néanmoins, la programmation 2006 n’a pu être réalisée en totalité et devra être poursuivie. L’année 2006 était également l’année de la fin des travaux d’aménagement de la Cinémathèque française au 51 rue de Bercy dans le 12ème arrondissement à Paris. Les derniers crédits de paiements nécessaires à cette opération ont été versés en 2005 à l’EMOC, maître d’ouvrage délégué par convention de mandat, dans le cadre du rattachement en faveur d’opérations à caractère patrimonial, de produits de cessions de participations financières de l’État. Par ailleurs, les dotations relatives aux projets d’équipement de la Cinémathèque française et du CNC inscrites initialement en dépenses d’investissement pour 2,87 M€ en AE et 3,68 M€ en CP ont été exécutées pour des raisons de nomenclature budgétaire, en subvention pour charge de service public (Cf. supra « Dépenses de fonctionnement »).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 <!-- tableau id=p057-t150 pages=57 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1644,7 +1594,6 @@ Les crédits d’intervention ont financé essentiellement les subventions au pr
 Cf. infra « Dépenses d’intervention ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p058-t150 pages=58 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1693,7 +1642,6 @@ S’agissant des crédits exécutés en dépenses de fonctionnement alors qu’a
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
 Les dépenses de fonctionnement représentent les subventions complémentaires pour charge de service public versées à certains opérateurs pour constituer ou abonder leur dotation d’acquisition. Au motif que les acquisitions des opérateurs participent à l’enrichissement des collections de l’État, ces crédits avaient été initialement inscrits en dépenses d’investissement. Ils ont été exécutés en subventions pour charge de service public. Eu égard aux opportunités rencontrées en 2006 par les opérateurs sur le marché de l’art, les dotations ont été quasi-intégralement versées. Les subventions ont été réparties de la manière suivante :
 
@@ -1733,7 +1681,6 @@ Les crédits du fonds du patrimoine ont permis d’abonder en 2006 :
 - la dotation non prévue en LFI pour l’indemnisation due par l’État aux familles spoliées pendant la seconde guerre mondiale (cette indemnisation, qui s’est élevée en 2006 à 4,65 M€ en AE=CP, a été imputée pour des raisons de nomenclature budgétaire sur les dépenses de fonctionnement de l’action 03 « Patrimoine des musées de France ») ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 -la dotation pour acquisitions de la RMN. Celles-ci sont opérées pour le compte des musées nationaux à statut de service à compétence nationale (SCN).
 
@@ -1764,7 +1711,6 @@ Les dépenses d’intervention sont constituées des aides en faveur de l’enri
 Les crédits ont été en presque totalité reversés sous forme d’aides, excepté les crédits du fonds du patrimoine qui ont été mobilisés pour l’indemnisation due par l’État aux familles spoliées pendant la seconde guerre mondiale (Cf. supra). A titre d’illustration, voici quelques œuvres acquises grâce à ces subventions : les cahiers du journal de Stendhal à Grenoble, un tableau de Matisse pour le musée Matisse du Cateau Cambresis, une sculpture d’Anthony Caro pour le musée d’art moderne de Saint Etienne ou encore une édition pré-originale du lys dans la Vallée de Balzac pour le conseil général d’Indre et Loire.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 175 Patrimoines 61 -->
 
 # OPÉRATEURS
 
@@ -1790,7 +1736,6 @@ Les crédits ont été en presque totalité reversés sous forme d’aides, exce
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 OPÉRATEURS PLR 2006 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1809,7 +1754,6 @@ Décret n° 94-3 du 3 janvier 1994  modifié portant création de la Bibliothèq
 L'année 2006 a été marquée par deux événements majeurs pour la vie de l'établissement : le lancement des premières opérations liées à la constitution d'une bibliothèque numérique européenne (BnuE), et la signature, à l'automne 2006, de la convention de mandat relative à la rénovation du quadrilatère Richelieu. L'idée d'une bibliothèque numérique européenne, véritable plate-forme européenne de mise à disposition d'ouvrages sous format numérique, a été lancée en mars 2005 par Jacques Chirac. La BnF, pilote de la contribution française à la BnuE, a bénéficié en 2006 d'une subvention exceptionnelle de 3,375 millions d'euros pour ce chantier. L'établissement a réalisé à l'automne  un premier test de numérisation de masse. Il a aussi préparé la mise en place sur internet d'un prototype de la BnuE et poursuivi la modernisation de sa propre bibliothèque numérique, Gallica (passage d'une numérisation en mode image à celle en mode texte permet de faire des recherches plus poussées). Site historique de la Bibliothèque nationale de France (BnF), le quadrilatère Richelieu, dont les parties les plus anciennes datent du XVIIème siècle nécessite une rénovation totale.  La réalisation de la rénovation intérieure a été confiée à l'Etablissement public de maîtrise des ouvrages culturels (EMOC), placé sous la tutelle du ministère de la culture et de la communication. A ce titre, une convention de mandat EMOC a été signée à l'automne 2006 par le ministère de la culture et de la communication et par le ministère de l'enseignement supérieur et de la recherche, co-financeur. Cette signature marque le début du chantier, qui devrait s'achever à l'horizon 2013.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 175 Patrimoines 63 -->
 
 Concernant les actions de diffusion et de valorisation du patrimoine, l'année 2006 a été marquée par l'installation à compter d'octobre 2006 les globes de Coronelli financée par mécénat. L'année 2006 a été également celle de la préparation, en lien avec les ministères de tutelle, du transfert des emplois de titulaires depuis le budget de l'État vers le budget de l'établissement au 1er janvier 2007. Cette procédure, qui a fait l'objet de nombreuses réunions techniques,  a mobilisé les ressources internes de l'établissement. Enfin, l'année 2006 a été ponctuée par des discussions entre l'établissement et le ministère de la culture sur le contrat de performance devrait être signé dans le courant de l'année 2007. Le premier projet de contrat se décline en treize objectifs prioritaires regroupés autour de trois axes : approfondir les missions fondamentales de l'établissement, accroître son rayonnement, améliorer sa gestion.
 
@@ -1841,7 +1785,6 @@ La Bibliothèque nationale de France est un opérateur principal de l’action 5
 Le périmètre s'entend hors quote-part des subventions d'investissement virée aux résultats de l'exercice.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 OPÉRATEURS PLR 2006 -->
 
 ## DÉPENSES DE L’OPÉRATEUR
 
@@ -1874,7 +1817,6 @@ Analyse des écarts S'agissant du financement de l'État, la différence s'expli
 Textes institutifs - Loi n° 75-1 du 3 janvier 1975 portant création du Centre national d’art et de culture Georges-Pompidou, modifiée par la loi n° 2000-643 du 10 juillet 2000 relative à la protection des trésors nationaux ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 175 Patrimoines 65 -->
 
 - Décret n° 92-1351 du 24 décembre 1992 portant statut et organisation du Centre national d’art et de culture Georges-Pompidou, modifié par le décret n° 2000-931 du 22 septembre 2000.
 
@@ -1911,7 +1853,6 @@ L'année 2006 représentait la dernière année de travaux de sécurité incendi
 - le renforcement de la mission patrimoniale de l'établissement. (nécessité notamment, en matière d'acquisition, de s'adapter à un marché de l'art dont les prix augmentent alors que les ressources budgétaires sont contraintes; nécessité également de répondre aux attentes en matière de transparence sur la sinistralité des oeuvres), - la réaffirmation de son soutien à la création contemporaine, y compris dans le domaine du spectacle vivant,
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 OPÉRATEURS PLR 2006 -->
 
 - un développement de l'action en faveur de la recherche, qui s’est traduite en 2006 par la création d'un département de la recherche et de l'innovation - la poursuite de l'action du centre en France, avec l’antenne de Metz, et à l’étranger, autour du partenariat engagé à Shangaï à l'automne 2006. L'année 2006 a enfin été marquée par un mouvement de grève, en fin d'année, qui s'est traduit par une fermeture du Centre au public pendant 7 jours. A la suite de ce mouvement social une mission de l’inspection générale des affaires culturelles a fait des propositions dans le cadre d’un plan pluriannuel de recrutements.
 
@@ -1961,7 +1902,6 @@ L'ensemble des recettes de l'établissement doit s'entendre comme la somme des r
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 175 Patrimoines 67 -->
 
 En dépenses, celles-ci s’entendent comme les charges de fonctionnement de l’établissement hors amortissement et provisions auxquelles s’ajoutent les dépenses d’investissement qui seront immobilisées.
 
@@ -1987,7 +1927,6 @@ L’établissement a pour missions de :
 -conserver, protéger et restaurer, pour le compte de l’Etat, et présenter au public les œuvres qui font partie des collections inscrites sur les inventaires du musée national du Louvre, dont il a la garde ; - assurer l’accueil du public, développer la fréquentation du musée, favoriser la connaissance de ses collections par tout moyen approprié ; - assurer l’étude scientifique de ses collections ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 OPÉRATEURS PLR 2006 -->
 
 -concourir à l’éducation, la formation et la recherche dans le domaine de l’histoire de l’art, de l’archéologie et de la muséographie ; - gérer un auditorium et élaborer sa programmation ; - préserver, gérer et mettre en valeur les immeubles dont il est doté. Il comprend huit départements de conservation : les antiquités grecques, étrusques et romaines, les antiquités égyptiennes, les antiquités orientales, les peintures, les sculptures du Moyen Age, de la Renaissance et des temps modernes, les objets d’art du Moyen Age, de la Renaissance et des temps modernes, les arts graphiques et les arts de l’Islam. Action de rattachement
 
@@ -2002,7 +1941,6 @@ Le premier contrat d’objectifs et de moyens du musée du Louvre a été signé
 - d’adapter son format au nouveau contexte budgétaire (mise en place du système de « mise en réserve de crédits » voté par le Parlement; articulation nécessaire avec les objectifs du PAP). Ce document détermine enfin les moyens nécessaires à l’atteinte de ces objectifs, dont la mobilisation incombe à l’État comme au musée.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 175 Patrimoines 69 -->
 
 <!-- tableau id=p069-t150 pages=69 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2040,7 +1978,6 @@ L'ensemble des recettes de l'établissement doit s'entendre comme la somme des r
 Les dépenses s'entendent comme les charges de fonctionnement de l'établissement, hors amortissements et provisions, auxquelles s'ajoutent les dépenses d'investissement qui seront immobilisées. Lors de la rédaction de ce document, les comptes financiers 2006 qui présentent la réalisation effective des crédits ouverts ne sont pas encore tous disponibles. En effet, le délai réglementaire de production des comptes d’une année N et de validation par le conseil d’administration est fixé au 30 avril de l’année N+1. Par conséquent, c’est la dernière prévision budgétaire 2006 qui est présentée en lieu et place de l’exécution que ce soit  pour les ressources ou les dépenses de l’opérateur.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p070-t141 pages=70 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2056,7 +1993,6 @@ S’agissant des autres emplois en fonction dans l’opérateur, il s’agit des
 Précisions méthodologiques En recettes, l'exécution 2006 est celle de la dernière décision modificative du budget de l'établissement. A cette date, l'ensemble des mouvements de fin de gestion n'étaient pas connus de l'établissement. Ceci explique l'écart entre les 109,964 M€ du tableau « recettes »et et les 110,426M€ du tableau « financement de l'État ». Explications des écarts Sur le financement de l'État, les écarts entre la loi de finances initiale et l’exécution s’expliquent par la somme de plusieurs mouvements contraires. L'application des mesures de régulation a minoré la dotation initiale de 3,2M€.  Par ailleurs, la subvention du Louvre a été abondée au titre des dépenses de personnel en sorte de couvrir des mesures de titularisation des personnel au concours dit « Sapin » et de financer, pour partie, les mesures salariales de fin d'année. L'augmentation des recettes propres témoigne du dynamisme de l'établissement en termes de mécénat sur des projets d'acquisition d'œuvres, de fonctionnement et d'investissement, qu’il s’agisse en 2006 du financement du département de l'Art de l'Islam mais aussi des salles des 3 Antiques ou des salles mobiliers d'Objet d'art XVIIIème. Surtout, les recettes de l’établissement bénéficient d’un niveau de fréquentation qui a très largement dépassé les objectifs initiaux. Ainsi plus de 8M de visiteurs au total, dont 4,2M de visiteurs payants pour les collections permanentes, ont permis d'obtenir des droits d'entrée estimés à 33,9M€  soit une augmentation de 12% en 2 ans. En terme de dépenses, l’écart entre le budget prévisionnel et le dernier prévisionnel connu (DM de novembre 2006) s’explique pour moitié par les reports 2005 constatés au début de l’année 2006. La comparaison entre le prévisionnel et l'exécuté traduit également un mouvement d'une acquisition importante au Département des Peintures et par des augmentations de charges – décidées dans le cadre des objectifs prioritaires du contrat de performance – en parallèle d’une augmentation de recettes. La bonne santé financière de l'établissement lui permet enfin de consolider son fond de roulement, en vue du financement des projets d'investissement à venir, notamment en matière de rénovation de l'accueil.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 175 Patrimoines 71 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2127,7 +2063,6 @@ Acquisition et enrichissement des collections publiques
 ## POLITIQUES D’EQUIPEMENT
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p072-t184 pages=72 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2170,7 +2105,6 @@ Deux types de déversements sont  effectués au sein du programme « Patrimoines
 - Déversement de l’action « Acquisitions et enrichissement des collections publiques » L’ensemble des dépenses de cette action contribue aux politiques sectorielles dans les domaines des musées, de l’architecture et du patrimoine, des archives et du livre en permettant à l’Etat de poursuivre un programme d’acquisition des trésors nationaux et des oeuvres d’intérêt national. Aussi, le déversement identifié vise les dépenses d’acquisition d’œuvres d’art gérées par les directions patrimoniales du ministère de la culture et de la communication, ainsi que les dépenses de rémunérations des agents du bureau des acquisitions de la direction des musées de France.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 175 Patrimoines 73 -->
 
 Les mêmes règles de déversement ont été appliquées sur la LFI et son exécution. Ainsi les dépenses relatives à cette action ont été entièrement ventilées sur les actions « patrimoine monumental et archéologique », « patrimoine des musées de France », « patrimoine archivistique et célébrations nationales » et « patrimoine écrit et documentaire ». En outre, chaque fois que cela a été possible, certaines dépenses ont été directement ventilées sur les actions concernées. Une première étape a donc consisté à déterminer les dotations d’acquisitions directement ventilables sur les actions concernées. Les dépenses des acquisitions des musées et du fonds du patrimoine géré par la direction des musées de France ont donc été ventilés directement vers l’action « patrimoine des musées de France ». De même, les dotations relatives aux archives ont été ventilées vers l’action relative au patrimoine archivistique… - Déversement d’une partie de l’action «  patrimoine monumental et archéologique » Un nouveau déversement a été intégré suite à la construction du PLF 2007 et aux changements budgétaires décidés, il concerne une partie de la masse salariale de l’action « patrimoine monumental et archéologique ». Ainsi, 7 ETP imputés au PLF 2006 sur l’action « patrimoine monumental et archéologique », ont été ventilés, en raison de leur activité réelle et principale sur l’action « architecture ». Cette ventilation a été prise en compte tant dans les clés de répartition basées sur les effectifs que dans la ventilation de la masse salariale de l’action «  patrimoine monumental et archéologique ». Ces agents appartenant très majoritairement à la filière administrative, le montant ventilé de cette action vers l’action « architecture » se base sur le coût moyen par agent de la filière administrative. ANALYSE DES RÉSULTATS
 
@@ -2203,7 +2137,6 @@ Deux types de déversements externes ont été effectués, le premier en provena
 - Déversement depuis le programme « Transmission des savoirs et démocratisation de la culture, action fonctions de soutien du ministère » La totalité des dépenses de l’action soutien du programme « Transmission des savoirs et démocratisation de la culture » qui ont vocation à permettre la réalisation des projets et des politiques du ministère de la culture a été ventilée sur l’ensemble des actions de la mission Culture dont celles du programme « Patrimoines» hors action « acquisitions et enrichissement des collections publiques » déjà entièrement ventilée. Pour ce faire, le ministère de la culture a déterminé trois grandes clés de répartition (affinées selon les besoins et les dépenses à ventiler): soit au prorata du poids direct des actions soit au prorata des effectifs ou soit directement sur l’action concernée.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2006 -->
 
 1 - Les crédits de rémunérations :
 
@@ -2234,12 +2167,10 @@ Afin que l’analyse soit plus pertinente, les résultats étudiés ici sont à 
 - les actions relatives aux patrimoines cinématographique et linguistique représentent, à elles deux, environ 2 à 3% du programme en coûts directs comme en coûts complets.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 175 Patrimoines 75 -->
 
 Sur le programme « Patrimoines », le poids des dépenses de personnel au sein du programme passe de 18% en dépenses directes à 30% en dépenses complètes.  Ceci s’explique essentiellement par le fait que les déversements de nombreux postes de fonctions de soutien ou de services polyvalents au prorata des effectifs entraînent mécaniquement une redistribution des « coûts » vers les actions fortement consommatrices en effectifs. Ainsi, au sein du programme « Patrimoines », l’action qui, en poids relatif, bénéficie le plus fortement de ces déversements est l’action « architecture » (doublement de son poids en montant après déversements et augmentation de sa part relative dans le programme de 79% environ), compte tenu notamment de la comptabilisation des effectifs culture des SDAP (environ 750 ETPT) sur cette action et des dépenses afférentes (rémunérations, part des crédits de formation, part des crédits informatiques, crédits de fonctionnement et d’entretien des SDAP…). Toutefois, le poids de cette action demeure très modeste en dépenses complètes (environ 3,5% du programme). Le poids du personnel de chaque action par rapport au personnel du programme évolue en dépense complète de la manière suivante : l’action « patrimoine monumental et archéologique », de 10 à 19% du personnel du programme, l’action « architecture » de 0 à 6,5% (notamment du fait du transfert en gestion des crédits de rémunérations des personnels du ministère de l’équipement contribuant à la mission « culture » (SDAP et écoles d'architecture); l’action « patrimoine des musées de France » se stabilise à environ un tiers de la masse salariale du programme, l’action « patrimoine archivistique et célébrations nationales » passe de 13,5 à 11%, l’action patrimoines écrit et documentaire de 42 à 30 % et les actions relatives aux patrimoines cinématographique et linguistique ainsi que l’action relative aux acquisitions restent marginales (moins de 2% du personnel du programme).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2006 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2276,7 +2207,6 @@ Transmission des savoirs et démocratisation de la culture (Mission « Culture �
 Dans un souci de simplicité et de fiabilité des données, le ministère de la culture a choisi d’adopter les mêmes règles de déversement (modalités et clés de répartition) que celles utilisées pour la détermination des dépenses complètes. Ainsi, respectant les méthodes générales appliquées en dépenses, les sous-actions immobilier, clos et couvert, documentation, informatique, formation, fonctions logistiques et sociales et les rémunérations ont été re-ventilées au prorata des effectifs globaux par action. Les sous-actions juridique, communication, études et les coûts relatifs au fonctionnement de l’EPMOTC ont été re-ventilés au prorata des coûts directs par action.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 175 Patrimoines 77 -->
 
 Les coûts qui n’ont pas pour origine une opération budgétaire ont ainsi, au même titre que les dépenses, été imputées sur les actions en fonction de leur destination, ou re-ventilées depuis l’actions fonctions de soutien en utilisant les mêmes clés de répartition que pour les dépenses. Le périmètre des coûts directs du programme comprend les charges de fonctionnement (y compris les charges de personnel et les subventions pour charges de service public), les charges d’intervention ainsi que les opérations de fin d’exercice (dotations aux amortissements et provisions, charges à payer, charges constatées d’avance, etc.). Afin de travailler sur des bases fiables, les retraitements suivants ont été opérés :
 
@@ -2295,12 +2225,10 @@ L’analyse des écarts entre les dépenses directes et les coûts directs ne r�
 - la restauration des monuments historiques n’appartenant pas à l’Etat et qui concerne exclusivement l’action « patrimoine monumental et archéologique » pour un montant d’environ 60 MEUR explique le reste des écarts. En effet, les dépenses de maîtrise d'ouvrage correspondent généralement à des dépenses d’investissement (titre 5), puisque dans la majorité des cas, le maître d'ouvrage est également le possesseur des bâtiments concernés par les travaux. Ainsi au PLF 2006 comme en exécution 2006, la maîtrise d'ouvrage effectuée par les DRAC pour des monuments historiques (même n'appartenant pas à l'Etat) a été imputée sur le titre 5. Or, ces opérations en comptabilité générale sont comptabilisés différemment selon que le maître d’ouvrage est ou non le propriétaire des bâtiments : soit immobilisées au bilan dans le premier cas soit comptabilisées comme une charge de l’exercice dans le second cas. Aussi, dans la mesure où les monuments historiques n’appartiennent pas à l’Etat, leur restauration a été comptabilisée en charge, ce qui explique l’écart entre les dépenses directes et les coûts directs. Pour l’exercice 2007, cette situation a été clarifiée, la maitrise d’ouvrage des monuments historiques n’appartenant pas à l’Etat ayant été comptabilisée sur un compte d’attente. La majorité des déversements au sein de la mission Culture bénéficie au programme « Patrimoines ». Celui-ci passe, en effet, de 39% de la mission en coûts directs à près de la moitié de la mission en coûts complets (49%), soit une augmentation de 25%.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2006 -->
 
 En coûts complets, le poids global de l’action relative au patrimoine monumental et archéologique se maintient à environ 30% du poids global du programme, l’action relative à l’architecture passe de 2 à 3%. L’action «patrimoine des musées de France » se stabilise en coûts directs comme en coûts complets à 39% du programme environ. Cette action reçoit notamment en coûts complets environ 80% des coûts de l’action «acquisitions et enrichissement des collections publiques », (coûts de la direction des musées de France notamment dans le cadre du fonds du patrimoine). L’action « patrimoine archivistique et célébrations nationales » comme l’action relative au patrimoine écrit et documentaire maintiennent leurs poids relatifs au sein du programme, respectivement à 6% et 19% du programme en coûts directs et complets. Les actions relatives aux patrimoines cinématographique et linguistique représentent, à elles deux, environ 2% du programme en coûts directs comme en coûts complets. Enfin l’action « acquisition et enrichissement des collections publiques », qui représentait environ 2% des coûts du programme avant déversements, est entièrement vide après re-ventilation des crédits d’acquisitions vers les domaines concernés.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 Programme n° 131 Création 81 -->
 
 ## PROGRAMME 131
 
@@ -2321,7 +2249,6 @@ En coûts complets, le poids global de l’action relative au patrimoine monumen
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2346,7 +2273,6 @@ Les enjeux du programme Création sont les suivants :
 Le ministère de la culture s’est efforcé en 2006 de renforcer et d’améliorer ses dispositifs d’aides à la création. Dans le domaine du spectacle vivant, de nouvelles aides ont été créées, afin de mieux répondre aux besoins des artistes et des créateurs, en complétant le dispositif existant. Il s’agit de l’aide à la maquette (qui favorise les démarches de recherche et d’expérimentation), des contrats de compagnonnage (qui encouragent le rapprochement entre les artistes, les compagnies et les lieux) ou encore des aides pour les écritures spécifiques à l’espace public (en partenariat avec la SACD). Cet élargissement de la palette des différentes formes de soutien proposées par l'Etat a amené le ministère à préciser les critères du conventionnement des compagnies ou de son renouvellement : ainsi s’ajoutent désormais aux critères d’évaluation artistique ceux du volume d’activité, du rayonnement territorial ainsi que du dynamisme en faveur de l’emploi et du compagnonnage. Les procédures d’attribution des commandes de l’Etat, notamment dans le domaine de la musique savante, ont été revues afin de les rendre plus transparentes et plus efficaces. Pour ce qui concerne le livre, la réforme de la taxe sur les appareils de reproduction et d'impression voté par le Parlement en LFR 2006 a permis de dégager 4M€ supplémentaires en faveur des interventions du CNL, en créant notamment une aide aux collections et de nouvelles bourses en faveur des auteurs. Dans le domaine des arts plastiques, avec la publication d’une circulaire d’application du « 1% artistique », parue le 30 septembre 2006, c’est un outil simplifié, moderne et efficace, qui est désormais à la disposition de l’Etat, des collectivités territoriales et de tous les maîtres d’ouvrages publics, afin de favoriser la présence d’œuvres d’art dans l’espace public. A côté de la commande publique (qui mobilise près de 4M€ pour environ 45 projets chaque année), ce sont à terme près de 6M€  supplémentaires, variables selon les chantiers, qui pourront être mobilisés au titre du 1% au profit de la création la plus innovante (plus de 4M€ ont été mobilisés depuis février 2005). Une politique d'achats d'œuvres à la FIAC (Foire internationale d'art contemporain) par le Fonds national d'art contemporain (FNAC) a permis de développer une collaboration active avec les galeries. Pour améliorer l’accueil des créateurs dans les lieux de production, il convenait d’harmoniser les cadres d’intervention du ministère sur les résidences. Le ministère a établi des critères plus exigeants des types de résidences éligibles à l’aide de l’Etat, pour fonder les contours des droits et obligations contractuels et du rôle de l’artiste. Cette circulaire a été publiée en janvier 2006. Dans le domaine des arts de la rue, la structuration d'un réseau de Centres Nationaux pour les Arts de la Rue, dont la mission principale est la production et l'accueil en résidence des compagnies en création, devrait conforter la politique en matière de résidences (en 2006 9 CNAR ont été reconnus et soutenus).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 131 Création 83 -->
 
 ## Favoriser la diffusion
 
@@ -2357,7 +2283,6 @@ En matière de lecture publique, qui est une compétence des collectivités loca
 Le soutien à l’emploi et à la structuration des secteurs constitue un enjeu majeur, suite à la crise du régime de l’intermittence. En termes de structuration du secteur et de la gestion de l’emploi du spectacle vivant, le ministère a progressé en 2006 dans la réalisation des objectifs fixés. Au-delà de la mise en place d’un fonds de professionnalisation, il a accompagné les négociations des conventions collectives relevant de son secteur pour qu’aboutisse la mise en place d’une nouvelle  régulation des relations d’emploi (quatre conventions collectives du spectacle vivant privé, du spectacle vivant subventionné, des prestataires de services et de l’édition phonographique). La priorité donnée à la structuration du secteur a permis d’accompagner plusieurs avancées par le biais de trois circulaires en cours de concertation : la circulaire sur l’amélioration de la délivrance des licences d’entrepreneurs de spectacles, celle sur le lien entre subvention et emploi (suite aux préconisations du rapport Auclaire) et celle sur le refus de subvention en cas de procès verbal pour travail illégal.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## Soutenir les industries culturelles
 
@@ -2390,7 +2315,6 @@ Le vote de la loi relative au droit d'auteur et aux droits voisins dans la soci�
 - INDICATEUR 3.3 : Part du public scolaire (en sorties scolaires) dans la fréquentation, par secteur.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 131 Création 85 -->
 
 - INDICATEUR 3.4 : Part des m² de bibliothèques construits en zone rurale ou en périphérie urbaine par rapport au nombre total de m² construits dans l’année.
 
@@ -2415,7 +2339,6 @@ Le vote de la loi relative au droit d'auteur et aux droits voisins dans la soci�
 Multimédia (RIAM).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2462,7 +2385,6 @@ Multimédia (RIAM).
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 131 Création 87 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2491,7 +2413,6 @@ Multimédia (RIAM).
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2510,7 +2431,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 131 Création 89 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2529,7 +2449,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p090-t237 pages=90 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2570,7 +2489,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 131 Création 91 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2654,7 +2572,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p092-t580 pages=92 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2665,7 +2582,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 131 Création 93 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -2711,15 +2627,12 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Création Programme n° 131 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 131 Création 93 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 131 Création 95 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2746,7 +2659,6 @@ Action n°03 (3,26%)
 Action n°04 (5,68%)
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Création Programme n° 131 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2773,7 +2685,6 @@ La mise en œuvre de cette politique s’appuie sur :
 Le programme est structuré autour des métiers de la création (spectacle vivant, arts plastiques, édition littéraire, etc.). Participent au programme la direction de la musique, de la danse, du théâtre et des spectacles (DMDTS), la délégation aux arts plastiques (DAP), la direction du livre et de la lecture (DLL) ainsi que les directions régionales des affaires culturelles (DRAC), toutes responsables de BOP. Le responsable du programme est le directeur de la DMDTS. Chaque direction coordonne l’action du programme liée à sa spécialité ; la direction du livre et de la lecture coordonne également l’action Économie des professions et des industries culturelles. La coordination du programme est assurée par le collège des directeurs. La directive nationale d’orientation (DNO) et la charte de gestion précisent les modalités de mise en œuvre du programme à l’échelon déconcentré. La mise en œuvre de la contractualisation garantit la déclinaison opérationnelle du programme au niveau des opérateurs.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 131 Création 97 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -2786,7 +2697,6 @@ ACTION n° 03 : Soutien à la création, à la production, à la diffusion et à
 ACTION n° 04 : Économie des professions et des industries culturelles
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2816,7 +2726,6 @@ Commentaires techniques : Source des données : suivi annuel des bénéficiaires
 Commentaires techniques : Sources des données : Application OPUS DRAC. 1ère ligne : Taux d’entrée : N1/N2 où N1 = Nombre d’équipes artistiques nouvellement conventionnées au cours de l’année n  ; N2 = Nombre total d’équipes artistiques conventionnées durant l’année n-1. 2ème ligne : Taux de sortie : N3 / N2 où N3 = Nombre d’équipes artistiques sorties du conventionnement en année n. En 2006, 18 DRAC ont renseigné l’indicateur ; contre 19 en 2005. Le périmètre de cet indicateur n'est pas encore stabilisé dans la mesure où le nombre de DRAC ayant renseigné l'indicateur varie d'une année sur l'autre. La prise en compte des données relatives à l'Ile de France en 2006 et non en 2005 introduit d'importantes variations (augmentation de 87% du nombre d'équipes total d'équipes conventionnées), ce qui a des impacts en termes d’analyse de l’évolution.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 99 -->
 
 <!-- tableau id=p099-t154 pages=99 -->
 - **Titre** : INDICATEUR 1.3 : Taux de la création par rapport au nombre de fauteuils mis en vente.
@@ -2841,7 +2750,6 @@ Commentaires techniques : Source des données : Base bibliographique Electre. La
 Le soutien à la création passe par l’aide directe aux créateurs et par l’aide aux structures. Les indicateurs retenus permettent de mesurer d’une part le renouvellement des artistes et des équipes artistiques attributaires des dispositifs d’aides à la création et d’autre part le renouvellement de la création elle-même dans le domaine du spectacle vivant, des arts plastiques et de la production éditoriale. Les résultats obtenus au titre de l’année 2006 vont dans le bon sens. En ce qui concerne les bénéficiaires des aides à la création (commandes, acquisitions) dans le domaine des arts plastiques et du spectacle vivant, l’objectif visé est que la part des œuvres d’artistes acquises ou commandées pour la première fois soit supérieure à 35%. Cet objectif a été atteint au titre de l’année 2006. Dans le domaine des arts plastiques, compte tenu de la variabilité de l’offre d’œuvres disponibles une année donnée, il est en effet impossible de définir un objectif chiffré précis à atteindre ; la cible fixée correspond à un renouvellement minimal des artistes présents globalement dans l’ensemble des collections publiques. Pour les acquisitions, les résultats obtenus sont conformes aux objectifs définis. Pour la commande publique, les résultats sont plus aléatoires, comme le montre l’évolution de l’indicateur (35,5% en 2004 contre 53,6% en 2005), en raison de la plus ou moins grande qualité des projets proposés. Le taux de 57% en 2006 représente une situation intermédiaire assez satisfaisante permettant la présence conjointe de jeunes artistes et d’artistes plus connus. Pour le spectacle vivant, la proportion d'artistes bénéficiant pour la première fois de commandes et d'aides à la création en 2006 (44%) dépasse la cible prévue et reste comparable aux taux réalisés en 2004 et 2005. Ce chiffre est nourri en partie par les résultats de la procédure d’aide à la création dramatique (50% d’artistes bénéficiant pour la première fois d’aides à la création dramatique).  Par ailleurs, il faut noter l'absence de commandes chorégraphiques en 2006. Les projets reçus, après ouverture de l'appel à projets, ont été à la fois peu nombreux et globalement d'intérêt artistique limité. En effet, le premier critère utilisé pour la sélection des projets retenus est celui de la qualité artistique. Le fait que le porteur de projet en soit à sa première sollicitation des dispositifs n’est pas le premier critère de sélection des projets. En ce qui concerne le renouvellement des équipes artistiques bénéficiant d’un conventionnement, la tendance révélée par cet indicateur (rééquilibrage entre le nombre d'équipes entrées en convention et celles sorties du dispositif) montre le souhait du ministère de diversifier les bénéficiaires de ces aides. Ce souci doit cependant être concilié avec la nécessité de structuration des équipes pour préserver l'emploi et qui inscrit par conséquent ce soutien un minimum dans la durée. En termes d’offre artistique, au cours de la saison 2005/2006, l'effort des établissements subventionnés de spectacles pour proposer des spectacles nouveaux s'est globalement maintenu, marquant une légère progression en direction de la valeur cible (47,3% contre 46,1 la saison précédente). L’engagement de nouvelles directions (dans plusieurs CDN ainsi que dans des établissements publics nationaux), en faveur de la création artistique, devrait permettre une progression plus forte, à court terme, de cet indicateur. La poursuite de cet objectif devra être conciliée avec l’équilibre des budgets des structures. Les nouvelles productions d’œuvres, et plus encore les créations originales d’œuvres contemporaines, connaissent en général des fréquentations plus faibles que les reprises de spectacles déjà bien identifiés par le public. Dans le domaine du livre et de la lecture, le ministère s'efforce de créer les conditions de la diversité éditoriale, en apportant son concours à la publication d'ouvrages dans les secteurs de ventes lentes, avec l’appui du Centre National du Livre, dont l’action en faveur de l’édition spécialisée est essentielle, et des DRAC dans leur dialogue avec les structures relevant des conseils régionaux et intervenant également dans ce secteur. L’évolution du nombre de nouveaux titres publiés dans le secteur de la vente lente est favorable : l’augmentation de 2006 (+7,2%) se situe à un niveau moyen, tout à fait comparable à l’évolution générale de la production sur la même période (+8%). Le ministère a lancé en 2005 une étude sur l'économie de la « petite édition », dont les résultats seront connus au printemps 2007, tout comme les conclusions de la mission de concertation interprofessionnelle et de réflexion prospective sur l’évolution du secteur du livre engagée par le ministère et qui pourront avoir des répercussions sur les dispositifs d’intervention publique et notamment sur les mécanismes de soutien à l’édition. OBJECTIF n° 2 : Donner des bases économiques et financières solides à la création française (du point de vue du citoyen et du contribuable)
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p100-t588 pages=100 -->
 - **Titre** : INDICATEUR 2.1 : Recette moyenne par place offerte.
@@ -2854,7 +2762,6 @@ Le soutien à la création passe par l’aide directe aux créateurs et par l’
 Commentaires techniques : Le périmètre de l’indicateur a été modifié par rapport au PAP 2006 ; les valeurs historiques, prévisionnelles et cibles ont été ajustées en conséquence ; la prévision faite au titre du PAP 2006 n’est donc plus pertinente. Sources des données : tableaux de bord de l’Opéra national de Paris, des théâtres nationaux et de l’Opéra Comique. N1/N2 où : N1 = Total des produits hors subventions enregistrés par les structures sur l’année civile considérée ; N2 = Nombre total de fauteuils mis à la vente au cours de l’année civile considérée. Compte tenu de la date d’approbation des comptes financiers des établissements publics, les données 2006 sont des prévisions d’exécution. Ces valeurs seront stabilisées dans le PAP annexé au PLF 2008.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 101 -->
 
 <!-- tableau id=p101-t154 pages=101 -->
 - **Titre** : INDICATEUR 2.2 : Part des charges fixes dans les budgets des structures.
@@ -2879,7 +2786,6 @@ Commentaires techniques : Indicateur non disponible en 2006 et abandonné en 200
 Les établissements de spectacle sont confrontés au surenchérissement du coût du travail dans une économie à forte main d’œuvre. Par ailleurs les progrès technologiques entraînent souvent une augmentation des coûts de production. La garantie par l’Etat des conditions économiques de la production se traduit essentiellement par son soutien financier. Celui-ci doit être rationalisé en veillant d’une part, à éviter le « saupoudrage » des aides et d’autre part, à renforcer l’efficience de la subvention. Par la contractualisation avec les établissements, le ministère veille à ce que les établissements préservent leur marges artistique par le recours à la co-production par exemple ou par un effort d’optimisation de la gestion. Le premier indicateur mesure la capacité des établissements à mobiliser des recettes propres au regard de l’offre de spectacles proposée au public. La dégradation de la recette moyenne par place offerte (46,5€ contre 47,4€ en 2005, au regard d'une prévision à 48€) peut trouver une explication dans l’augmentation du nombre de places offertes (+ 3,7%, liés essentiellement à la réouverture de l'Odéon avec + 40 000 places offertes), alors que dans le même temps le total des produits hors subvention subissait une relative stagnation (+ 1,7%). L'évolution de l'indicateur 2006 peut également s'expliquer, en partie, par des effets circonstanciels. A titre d’exemple, la phase transitoire dans laquelle se situe l'Opéra-Comique entre la mise en place de l'établissement public au début de 2005 et les réalités d'un nouveau projet artistique qui ne produira ses effets qu'en 2007, joue négativement sur ses recettes (taux de remplissage à peine supérieur à 50%), ce qui, conjugué au maintien du nombre de places offertes, dégrade l’indicateur. Cette évolution traduit cependant une difficulté plus générale des établissements à mobiliser des recettes et produits propres (plafonnement des fréquentations et du seuil supportable des augmentations tarifaires, difficultés à mobiliser des recettes de mécénat et des coproductions extérieures du fait de la tension des budgets artistiques au sein des structures de production et de diffusion). La part des charges fixes dans les budgets des institutions subventionnées se maintient, quant à elle, au-dessus de 55%. En dépit des efforts des établissements, le poids relatif des charges de structures demeure élevé en raison d'évolutions mécaniques parfois difficiles à contraindre (alourdissement des charges de gestion des bâtiments, assurances, charges du plan « Vigipirate », augmentation des charges fixes des personnels qu’impactent défavorablement les évolutions des règles du droit social). OBJECTIF n° 3 : Augmenter la fréquentation du public dans les lieux culturels sur l’ensemble du territoire (du point de vue du citoyen et du contribuable)
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p102-t270 pages=102 -->
 - **Titre** : INDICATEUR 3.1 : Evolution de la fréquentation des lieux subventionnés par secteur.
@@ -2904,7 +2810,6 @@ Commentaires techniques : Le périmètre de l’indicateur a été modifié par 
 Commentaires techniques : Le périmètre de l’indicateur a été modifié par rapport au PAP 2006 ; les valeurs historiques, prévisionnelles et cibles ont été ajustées en conséquence ; la prévision faite au titre du PAP 2006 n’est donc plus pertinente. Les données (ex. 2004) correspondent à la saison (ex. 2003/2004). Sources des données : enquête auprès des centres dramatiques, tableaux de bord de l’Opéra national de Paris, des théâtres nationaux, de l’Opéra Comique, du CND, de la Cité de la musique et de l’EPPGHV. N1/N2 en % où : N1 = Nombre de places vendues pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées ; N2 = Nombre de places mises à la vente pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées. Les données relatives aux centres dramatiques nationaux sont provisoires ; les données stabilisées pour la saison 2005/2006 seront inscrites dans le PAP annexé au PLF 2008. Les chiffres 2005/2006 intègrent les données relatives au CDN de Vire, CDN depuis le 1er janvier 2006.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 103 -->
 
 <!-- tableau id=p103-t154 pages=103 -->
 - **Titre** : INDICATEUR 3.3 : Part du public scolaire (en sorties scolaires) dans la fréquentation, par secteur.
@@ -2930,7 +2835,6 @@ Commentaires techniques : En raison de la réforme du concours particulier bibli
 La fréquentation payante au siège des institutions de spectacle subventionnées a connu au cours de la saison 2005/2006 une croissance relativement importante ; mais cette évolution n'est pas homogène sur l'ensemble des structures composant le périmètre de l'indicateur. Ainsi le théâtre national de Chaillot enregistre une baisse de sa fréquentation. Ce résultat à la hausse s'explique en partie par la mise en place de dispositifs notamment tarifaires visant à mieux répondre aux attentes du public (adaptation des abonnements, ouverture à des systèmes nouveaux comme la place debout à 5 euros à l’Opéra national de Paris).  Par ailleurs, l'évolution de cet indicateur dépend pour beaucoup de celle des chiffres de fréquentation de l'Opéra national de Paris, qui représente à lui seul un tiers du volume des spectateurs payants. Le climat social apaisé à l'Opéra national de Paris contribue à cet égard à l'amélioration de l'indicateur (pas d'annulation de spectacles sur la saison 2005 / 2006). Le taux de places vendues par rapport au nombre de places mises en vente s'est maintenu, voire a connu une légère augmentation, alors même que le nombre de places offertes par ces établissements a connu une croissance sensible (+ 130 000 places mises en vente soit une augmentation de 3,7%), notamment en raison de la réouverture de l’Odéon.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Dans le même temps, la fréquentation en sorties scolaires marque une évolution positive mais selon un rythme qui paraît trop lent pour atteindre une cible à 17% en 2010. Mais cet indicateur, qui rapporte la fréquentation en sorties scolaires dans la fréquentation payante des établissements, ne mesure qu'une partie de leurs efforts dans le travail qu'ils conduisent en direction du jeune public : accueil de jeune public hors temps scolaire, opérations d'éducation artistique en collaboration avec l'éducation nationale, etc. L’évolution de la fréquentation des institutions dans le domaine des arts plastiques est favorable, mais contrastée selon les réseaux. Au total la progression globale de 15,7% de 2004 à 2005 paraît conjoncturelle compte tenu de l’ouverture en cours d’année 2004 du Jeu de Paume, des manifestations exceptionnelles organisées par certains centres d’art et de l’augmentation de leur nombre (de 36 à 47 en 2005). L’estimation pour 2006, +1%, correspond à une progression normale de la fréquentation globale de l’ensemble des lieux de diffusion subventionnés en arts plastiques. La fréquentation des FRAC, environ 700 000 visiteurs, a faiblement augmenté de 2% en 2005 par rapport à 2004, celle des centres d’art a augmenté de façon significative, + 24% à périmètre constant (+33% si l’on tient compte de 7 nouveaux lieux subventionnés par les DRAC). En ce qui concerne les institutions parisiennes, la fréquentation du Palais de Tokyo a peu évolué (- 1,3%). En revanche celle du Jeu de Paume augmente fortement (+62%) mais l’année de référence, 2004, ne correspond qu’à six mois d’activité, le chiffre d’environ 165 000 visiteurs en année pleine pour 2005 correspond à un étiage de croisière. La proportion de fréquentation scolaire par rapport à la fréquentation totale diminue fortement en 2005 par rapport à 2004 (17,9% contre 20%), dans la mesure où la fréquentation globale a significativement augmenté en 2005 par rapport à 2004. Pourtant le nombre total de scolaires a également augmenté sur la même période mais dans une moindre mesure. Ce chiffre est stable pour les FRAC (144 000 scolaires) et pour les centres d’art (123 000).  En revanche, il est en forte augmentation pour les deux institutions nationales parisiennes (13 700) car ces dernières ont fortement investi dans les actions en direction des publics scolaires. La modernisation des bibliothèques publiques via l’adaptation des bâtiments, le développement des collections et des accès au multimédia et le renforcement des services constituent autant d’actions favorisant l’augmentation de la fréquentation dans les bibliothèques. L'analyse des données statistiques ne pouvant être menée qu’en année N + 2, les résultats pour 2005 de l'enquête statistique ne seront disponibles qu'en 2007. Une stagnation, voire un ralentissement de l'augmentation du nombre des inscrits dans les bibliothèques publiques aidées, est constatée. Une première étude menée en 2006 en collaboration avec la Bibliothèque Publique d’Information a permis de détecter un biais dans les statistiques et de montrer que les fréquentants, notamment chez les jeunes, n'étaient pas forcément inscrits. Ces études seront poursuivies en 2007 pour mieux appréhender les pratiques culturelles (livre et bibliothèque) de cette tranche d'âge. OBJECTIF n° 4 : Diffuser davantage les oeuvres et les productions culturelles en France et à l’étranger (du point de vue du contribuable)
 
@@ -2945,7 +2849,6 @@ Dans le même temps, la fréquentation en sorties scolaires marque une évolutio
 Commentaires techniques : Le périmètre de l’indicateur et le mode de calcul ont été modifiés par rapport au PAP 2006 ; les valeurs historiques, prévisionnelles et cibles ont été ajustées en conséquence ; la prévision faite au titre du PAP 2006 n’est donc plus pertinente. Les données (ex. 2004) correspondent à la saison (ex. 2003/2004). Sources des données : Pour la DMDTS : enquêtes auprès des centres dramatiques et des centres chorégraphiques nationaux ; tableaux de bord des théâtres nationaux, de l’Opéra Comique et de l’opéra national de Paris. N1/N2 en % où :
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 105 -->
 
 N1 = Nombre de représentations des spectacles (dans ou en dehors de la région d’origine) hors ville siège (en France et à l’étranger) au cours au cours des saisons n-2, n-1 et n par les structures labellisées ; N2 = Nombre total de représentations des spectacles offertes par les mêmes structures au cours des saisons n-2, n-1 et n. Les données relatives aux centres dramatiques nationaux sont provisoires ; les données stabilisées pour la saison 2005/2006 seront inscrites dans le PAP annexé au PLF 2008. Les chiffres 2005/2006 intègrent les données relatives au CDN de Vire, CDN depuis le 1er janvier 2006.
 
@@ -2965,7 +2868,6 @@ L’objectif consiste à améliorer la circulation des œuvres et des production
 Dans le domaine des industries culturelles, et plus particulièrement celui de l’édition, l’intervention publique a pour objectif de favoriser la présence du livre français à l’étranger par un appui aux actions interprofessionnelles, à la diffusion du livre dans des zones géographiques prioritaires et à la traduction. Néanmoins, cet objectif reste tributaire de facteurs indépendants liés à l’évolution des marchés, à la situation économique et politique des pays étrangers, à l’évolution des coûts de transport ou à la place de la francophonie. Sur les exercices précédents, les réalisations sont conformes aux prévisions, même si l'évolution du chiffre d'affaires réalisé à l'exportation (y compris vers les pays francophones), a été plus significative que prévu. Il est envisagé en 2007, de renforcer le soutien du ministère aux organismes interprofessionnels intervenant dans le secteur de l’exportation et d’étudier, en concertation avec les professionnels, la mise en place d’actions spécifiques en direction des pays du Maghreb afin de renforcer la présence du livre français, exporté ou traduit, notamment dans le secteur de l’édition universitaire. L'action du ministère en faveur du soutien à l’exportation du disque s'inscrit, depuis 2002, dans un contexte économique difficile marqué par une profonde mutation du fonctionnement et de l'économie de la filière musicale, avec pour incidence une réduction importante des moyens alloués par les professionnels à l'exportation de leurs productions. En 2005, les exportations de phonogrammes produits en France ont véritablement marqué le pas, en raison notamment de l'absence d'un cadre juridique protégeant les ayants droits, de l'installation balbutiante des nouvelles pratiques de consommation de la musique dématérialisée et surtout de la faible antériorité des actions d'information ou en justice. OBJECTIF n° 5 : Soutenir l’emploi culturel et la professionnalisation des secteurs (du point de vue du citoyen)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p106-t356 pages=106 -->
 - **Titre** : INDICATEUR 5.1 : Place de la rémunération des artistes dans les structures subventionnées.
@@ -2981,7 +2883,6 @@ Commentaires techniques : Le périmètre de l’indicateur et le mode de calcul 
 Dans le domaine du spectacle vivant, la politique de soutien à l’emploi, qui suppose une implication forte des collectivités locales partenaires au côté de l’Etat, se traduit par une incitation au renforcement de l’emploi artistique sous des formes progressivement plus stables. La contractualisation avec les établissements concernés permet notamment au ministère de les inviter au développement de l’emploi artistique par un recours accru à des contrats de plus longue durée, par le renforcement des vérifications effectuées à l’égard d’un paiement intégral du temps de répétitions des spectacles, ou encore, par le développement de la présence artistique à travers des mécanismes souples et innovants, associant des institutions et des équipes indépendantes, comme l’accueil studio. L’indicateur retenu mesure la part de la masse salariale des structures consacrée aux rémunérations versées directement à des artistes. Dans le domaine du spectacle vivant, l'évolution de l'indicateur traduit une légère progression de la part de la masse salariale artistique par rapport à la masse salariale totale qui s'explique notamment par le maintien élevé du niveau de production des institutions considérées. Le périmètre de référence comprenant l'Opéra national de Paris pour une part prépondérante (près de 80% des masses salariales artistiques cumulées), l'indicateur est soutenu par les masses permanentes de ce seul établissement dont le ratio dépasse 45 %. Dans une moindre mesure, la structure de l'emploi de la Comédie Française correspond à celle de l'Opéra national de Paris, avec une prépondérance d'artistes permanents au sein du budget artistique, proportion qui devrait encore s'accroître avec le projet de Muriel Mayette d'étoffer la troupe. Au sein des autres théâtres nationaux dramatiques, la progression de l'emploi administratif concourant au fonctionnement des établissements a été limitée au maximum depuis plusieurs années. L'évolution de l'indicateur pourrait être dégradée de façon artificielle en raison de l'évolution de la relation avec les structures artistiques partenaires (développement des co-productions dans lesquels les établissements publics ne sont pas producteurs délégués, accueils). En ce qui concerne les arts plastiques, le montant de la rémunération des artistes est appréhendé en comptabilisant le montant des acquisitions des FRAC et du FNAC ainsi que les commandes publiques passées en région. Une distinction est opérée suivant que les acquisitions sont faites directement auprès des artistes ou par l’intermédiaire de galeries (50% du montant rémunérant les artistes). Le taux de rémunération ainsi évaluée par rapport au budget global des structures est d’environ 15% ; compte tenu de la faible progression des budgets des structures et de leur rigidité, ce taux n’est pas susceptible d’évolutions très marquées. Seuls des efforts particuliers réalisés, par exemple, dans certains FRAC dans une relation partenariale avec les régions peut faire progresser ce taux. OBJECTIF n° 6 : Conforter la diversité de l’offre culturelle dans le domaine des industries culturelles (du point de vue du citoyen)
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 107 -->
 
 <!-- tableau id=p107-t452 pages=107 -->
 - **Titre** : INDICATEUR 6.1 : Evolution de la part de marché des commerces culturels indépendants (librairies et disquaires).
@@ -3005,7 +2906,6 @@ Commentaires techniques : Sources des données : pour la DLL : enquête annuelle
 Commentaires techniques : Source des données : DMDTS (sous-direction de la formation professionnelle et des entreprises culturelles). N1/N2 exprimé en % : N1 = Nombre de productions soutenues hors musiques actuelles ; N2 = Nombre total de productions soutenues.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 On entend par répertoires hors musiques actuelles les répertoires suivants : musique classique, musique contemporaine, musiques traditionnelles, lyrique, jazz de création. On considère les dispositifs d'aides suivants : Fonds de Création Musicale et Musiques Françaises d'Aujourd'hui. A la suite de la conférence de performance de 2006, cet indicateur a été supprimé.
 
@@ -3022,7 +2922,6 @@ Commentaires techniques : Source des données : Direction du multimédia du CNC.
 La question de la diversité de l’offre dans le domaine des industries culturelles reste au cœur des priorités du ministère. Cet effort permanent se traduit dans les bons résultats enregistrés par les deux indicateurs portant sur des dispositifs d’aide dans la production phonographique d’une part et dans la recherche en multimédia d’autre part. Malgré la politique volontariste du ministère en faveur des industries culturelles, le marché du disque demeure inscrit dans un contexte de crise, accusant en 2006 une nette décroissance de 14,5 % en valeur. Cette baisse s'ajoute aux pertes déjà constatées depuis 2002. Ainsi, entre 2002 et 2006, le marché du support phonographique a perdu 35,9% en valeur. Le nouveau modèle économique lié à la consommation dématérialisée de musique n'est pas encore installé. Pour autant les canaux de distribution indépendants (disquaires) continuent de jouer un véritable rôle de soutien à la diffusion de la diversité. Par ailleurs, la production phonographique française n'a jamais été aussi abondante, comme en témoigne l'augmentation croissante des demandes de soutien à la production de disques, tous répertoires confondus. Il s'avère ainsi, que les dispositifs tels que le Fonds de Création Musicale, Musiques Françaises d'Aujourd'hui et récemment le crédit d'impôt en faveur de la production phonographique, remplissent véritablement leur rôle de soutien à la diversité musicale. Dans le domaine du livre et de la lecture, l’indicateur sur la part de marché des librairies indépendantes, dont les données 2006 seront connues au premier semestre 2007, ne reflète que partiellement le rôle réel joué par ces librairies. En effet, la part de marché de ces dernières est plus importante (aux alentours de 40 %) si l’on ne retient que les ventes au détail, et encore bien supérieure (entre 60 % et 75 %) si l’on s’attache aux secteurs éditoriaux prioritaires en terme de politique culturelle (littérature, poésie, art, sciences humaines…). Les aides individuelles aux libraires sont attribuées par le Centre national du livre, les directions régionales des affaires culturelles, l’Association pour le développement de la librairie de création (ADELC), à laquelle le ministère apporte son soutien financier, et le Fonds d’intervention pour les services, l’artisanat et le commerce (FISAC), qui soutient également les disquaires, dans le cadre d’une convention triennale entre le ministère de la culture et de la communication et le ministère chargé du commerce signée en 2003. Dans le domaine du multimédia, il est important de souligner que les résultats obtenus pour l’indicateur sur l’efficacité du dispositif RIAM en 2004 sont exceptionnels et s’expliquent en partie par les évolutions survenues sur les modalités d’appels à projet (durée de dépôt des appels à projets notamment). A cet égard la cible de 85% reste pertinente.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 109 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3051,7 +2950,6 @@ La question de la diversité de l’offre dans le domaine des industries culture
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p110-t131 pages=110 -->
 - **Titre** : CONSOMMATION
@@ -3092,7 +2990,6 @@ La question de la diversité de l’offre dans le domaine des industries culture
 Le programme comprend 987 ETPT, dont 440 de catégorie A, 298 de catégorie B, 249 de catégorie C, y compris les agents non titulaires. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière administrative a été de 51 265 €. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière technique et d’enseignement a été de 44 106 €. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière d’accueil, de surveillance et de magasinage a été de 34 708 €. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière scientifique a été de 65 475 €.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 111 -->
 
 NB : Une erreur est survenue dans la rédaction du PAP : contrairement à ce qui était indiqué, les coûts moyens n’incluaient pas seulement la rémunération indiciaire et indemnitaire, mais également les charges sociales, y compris la contribution au CAS pensions. Par souci de cohérence, les coûts moyens ci-dessus incluent également l’ensemble des cotisations et contributions sociales, ce qui permet de les comparer avec ceux figurant dans le PAP. Note méthodologique relative aux hypothèses de flux : Les entrées-sorties s’effectuant sur l’ensemble des effectifs du ministère, les flux par filière ont été répartis au prorata des effectifs de chaque programme. Le système d’information du ministère n’est, à ce stade, pas en mesure de fournir des données plus précises. Ces éléments doivent donc être pris avec précaution en raison de la marge d’erreur inhérente à ce mode de répartition et de la relative faiblesse des effectifs de chaque programme. En outre, les flux constatés en 2006 ne concernent pas les contractuels occasionnels ou saisonniers recrutés sur la base de l’article 6 de la loi de 1984, en raison de leur forte variabilité et du caractère non permanent de leurs emplois.
 
@@ -3122,7 +3019,6 @@ L’écart important par rapport aux prévisions d’entrées s’explique essen
 7 entrées au titre des recrutements externes ont été constatées pour la filière administrative, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 33 582 €. 7 entrées au titre des recrutements externes ont été constatées pour la filière technique et d’enseignement, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 23 339 €. 7 entrées au titre des recrutements externes ont été constatées pour la filière accueil, surveillance et magasinage, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 21 578 €.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 7 entrées au titre des recrutements externes ont été constatées pour la filière scientifique, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 35 239 €. NB : Contrairement aux coûts moyens indiqués plus haut, les coûts moyens d’entrée et de sortie n’intègrent pas les charges sociales et la contribution au CAS pensions. Les coûts moyens entrants et sortants comprennent uniquement la rémunération indiciaire, les primes et indemnités, à l’instar de ceux figurant dans le PAP.
 
@@ -3155,14 +3051,12 @@ L’enveloppe de 0,15 M€ prévue pour les mesures catégorielles du programme 
 Le GVT positif constaté en 2006 a été de 1,9 % (le taux moyen du ministère a été utilisé pour tous les programmes), ce qui représente pour le programme une progression de la masse salariale de 0,6 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 113 -->
 
 ## CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 10,8 M€, dont 10,7 M€ au titre des fonctionnaires civils (taux 49,9%) et 0,1 M€ au titre des allocations temporaires d’invalidité (taux 0,3%). En 2006, les crédits consommés au titre des prestations sociales hors famille, qui recouvrent notamment les indemnités de chômage, les congés de longue durée et les congés de fin d’activité, ont représenté 0,2 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p114-t170 pages=114 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3191,7 +3085,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 115 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -3230,7 +3123,6 @@ Les dépenses de subvention pour charge de service public ont été consommées 
 3,43M€ en CP auront été consacrés à diverses dépenses d’investissement soit moins 2,73M€ par rapport à la dotation initialement prévue. Ceci est notamment dû au décalage dans le temps de certaines opérations comme celle concernant l’immeuble de la rue des Prairies du Théâtre National de la Colline. Ces crédits rendus disponibles au niveau de l’action sont  venus abonder les crédits du titre 6.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p116-t139 pages=116 -->
 - **Titre** : Les opérations d’investissement ci-dessous ont été gérées par l’EMOC et le Service National des Travaux :
@@ -3278,7 +3170,6 @@ L’écart entre les crédits inscrits en LFI et l’exécution budgétaire s’
 La différence constatée entre les crédits inscrits en LFI et la consommation effective ne porte que sur les crédits d'acquisition. Les crédits d'acquisitions aux artistes dans le domaine de la musique et de l'écriture subissent un décalage entre l'année de la commande et la date de livraison qui peut normalement excéder un an. Les engagements complémentaires acceptés par les commissions seront payés sur les exercices ultérieurs. Par ailleurs, il a fallu procéder en gestion 2006 à un léger abondement pour faire face à ceux des années antérieures.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 117 -->
 
 ## TRANSFERTS AUX COLLECTIVITES TERRITORIALES
 
@@ -3305,7 +3196,6 @@ CRÉDITS DÉCONCENTRÉS Subventions de fonctionnement
 Pour plus de lisibilité sur la politique du spectacle vivant, les éléments qui suivent concernent l’ensemble des subventions de catégorie 63 et 64.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p118-t139 pages=118 -->
 - **Titre** : 269,76M€ en AE=CP ont été consommés en DRAC, répartis comme suit :
@@ -3352,7 +3242,6 @@ Ces crédits ont été exécutés au-delà de la prévision budgétaire qui s’
 La construction du Quai, un nouvel espace culturel  à Angers, à laquelle ont été consacrés 4,24M€ d’AE La construction d’un auditorium d’environ 1400 places à Bordeaux : 2,3M€ d’AE La construction des Zéniths de Strasbourg et de St Etienne : 4M€ d’AE L’Auditorium d’Aix en Provence : 1,5M€ d’AE Les travaux de rénovation et de mise en conformité du Théâtre National de Bretagne : 1M€ d’AE Les travaux de restructuration du Théâtre national populaire de Villeurbanne : 0,8M€ d’AE
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 119 -->
 
 ### En CP :
 
@@ -3398,7 +3287,6 @@ DEPENSES DE FONCTIONNEMENT COURANT (catégorie 31)
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 L’exécution des dépenses de fonctionnement est légèrement supérieure à la prévision budgétaire. Ceci est dû à l’ajustement entre la prévision et l’exécution des fonds de concours à destination du Mobilier National et de la Manufacture de Sèvres. SUBVENTIONS POUR CHARGE DE SERVICE PUBLIC (catégorie 32)
 
@@ -3435,7 +3323,6 @@ Principalement pour des raisons d’ajustement de nomenclature, les crédits de 
 Au cours de l’exercice 2006, les crédits destinés aux grands projets d’investissement ont été majorés de 1,58€ en AE et minorés de 1,18€ en CP par rapport à la prévision budgétaire. Ces crédits étaient destinés principalement à la gestion des projets d’investissement du Service National des Travaux. Il s’est avéré, qu’après le bilan des opérations exécutées en 2005, les travaux à la Manufacture de Sèvres n’ont pu être totalement effectués en 2005. Ainsi un décalage dans le calendrier des opérations a entraîné un « glissement » d’AE engagées mais non dépensées et également sur la provision de CP pour l’exercice 2006. Par ailleurs, concernant les crédits gérés par la DAP en central un certain nombre ont fait l’objet de mouvements de fongibilité vers le titre 3 pour la Manufacture de Sèvres et l’exposition « Force de l’art », vers le titre 6 au profit de diverses associations et vers les autres opérations du titre 5.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 121 -->
 
 <!-- tableau id=p121-t139 pages=121 -->
 - **Titre** : Le Palais de Tokyo
@@ -3470,7 +3357,6 @@ Les crédits attribués en AE ont été affectés aux opérations de travaux en 
 Pour des raisons d’ajustement de nomenclature les crédits destinés aux acquisitions et commandes publiques ont été minorés de 7,78M€ en AE=CP par rapport à la prévision budgétaire. En effet, les crédits d’acquisitions et de commande publique d’œuvres d’art initialement prévus en crédits d’investissement ont été affectés sur la dotation du CNAP, et ce conformément aux nouvelles normes comptables ministérielles (5M€). En déconcentré, les crédits des FRAC ont été versés et consommés par les Directions Régionales des Affaires Culturelles en crédits d’intervention.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p122-t150 pages=122 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3502,7 +3388,6 @@ L’écart entre les crédits inscrits en LFI et l’exécution budgétaire s’
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 123 -->
 
 <!-- tableau id=p123-t139 pages=123 -->
 - **Titre** : Crédits déconcentrés
@@ -3537,7 +3422,6 @@ Les FRAC permettent de constituer localement une collection publique d’art con
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les 1,48M€ d’AE et 0,62M€ de CP de crédits d’investissement auront principalement servi à l’initiation des travaux de la Cité du design de Saint Etienne et à la réhabilitation du bâtiment du Consortium de Dijon, centre d'art contemporain. Par ailleurs, 0,46M€ en CP auront permis de soutenir différents ateliers d’art plastique, de couvrir des travaux dans les centres de création contemporaine et de renforcer les équipements des FRAC déjà existantes. ACTION n° 03 : Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture
 
@@ -3582,7 +3466,6 @@ Les crédits du concours particulier de la dotation globale de décentralisation
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 125 -->
 
 20% des dépenses d’intervention gérées en centrale ont été fongibilisées vers l’action Industries culturelles (0,22M€). Ces crédits ont été répartis entre le Centre National du Livre (0,14M€ pour l’étude « Livre 2010 ») et les crédits en faveur de l’économie du livre (0,08M€). Les crédits consacrés en matière de livre sur cette action ont été dédiés à l’association Les Amis de la Joie par les Livres (AJPL), l’association des bibliothécaires de France (ABF), l’association des directeurs des bibliothèques des grandes villes (ADBGV), l’association des directeurs des bibliothèques départementales de prêt (ADBDP), le comité français IFLA (International Federation of Library Associations), l’Egide et la Maison des Cultures du Monde. Crédits déconcentrés
 
@@ -3609,7 +3492,6 @@ En exécution les crédits du livre ont plutôt fait l’objet de mouvements de 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3666,7 +3548,6 @@ Principalement pour des raisons de nomenclature les crédits d’intervention de
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 127 -->
 
 Sur les 27,56M€ d’AE et les 27,47M€ consommés en centrale : 18,84M€ en AE=CP auront été consacrés au soutien aux industries culturelles dans le domaine du livre et 8,72M€ d’AE et 8,63M€ de CP auront été consacrés au soutien aux industries culturelles dans le domaine du spectacle vivant Dans les Directions Régionales des Affaires culturelles, la consommation de l’intervention (8,09€ en AE=CP) se répartit comme suit :
 
@@ -3695,7 +3576,6 @@ Sur les 27,56M€ d’AE et les 27,47M€ consommés en centrale : 18,84M€ en 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Création Programme n° 131 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -3723,7 +3603,6 @@ Sur les 27,56M€ d’AE et les 27,47M€ consommés en centrale : 18,84M€ en 
 S’agissant des ETPT des opérateurs rémunérés par le programme et inclus dans le plafond d'emplois du ministère pour ce programme, chaque opérateur dispose d’un plafond d’emplois avec lequel il doit se mettre le plus rapidement possible en conformité par rapport au réel constaté. Cette mise en conformité joue aussi bien sur un plan quantitatif global que qualitativement par filière (administrative, accueil/surveillance…) et par catégorie d’emplois. Il peut donc y avoir ponctuellement des dépassements avec un lissage pluriannuel pour être en conformité avec l’objectif fixé par le ministère. Si un objectif peut ne pas être atteint pour une entité donnée, il n’en demeure pas moins que le ministère veille attentivement au respect du plafond global du programme voté en loi de finances qui ne peut être dépassé.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 131 Création 129 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3748,7 +3627,6 @@ Au titre de son activité globale, l’Opéra national de Paris s’inscrit dans
 Comme pour les années précédentes, l'activité de l'Opéra s'inscrit dans le cadre des niveaux d'activité déterminés dans le cahier des charges de son directeur. Il précise que, chaque saison, l'Opéra proposera 350 représentations dont 180 représentations lyriques et 170 représentations chorégraphiques, réparties entre les scènes de Bastille et de Garnier. Avec 340 représentations proposées sur la saison 2005-2006, l’Opéra respecte ce niveau d'activité. Par ailleurs, le taux de fréquentation, payante et gratuite, de l'Opéra national de Paris sur l'exercice 2006 s'établit à 88,3%, correspondant à 775.000 spectateurs. Ce nombre est quasiment constant sur les 3 derniers exercices. Le taux de fréquentation des  spectacles lyriques se situe à 91,6%, soit un niveau sensiblement supérieur aux spectacles chorégraphiques (88,5%). Ceux-ci connaissent néanmoins depuis les 3 dernières années des taux de fréquentation en constante augmentation (+6% entre 2004 et 2006). En lien avec les tutelles, une stratégie de redressement financier pluriannuel est menée par l’établissement suite à la dégradation de ses comptes au début des années 2000 (-10,8 M€ de déficit de fonctionnement fin 2003). Le redressement, significatif fin 2005 (-2,6 M€), s’est poursuivi en 2006 (-1M€ lors de la dernière décision modificative de l'établissement). Enfin, l'Opéra s'est engagé, en 2006, dans l’élaboration d’un contrat de performance. Ce travail sera poursuivi en 2007. Les principaux axes à l’étude sont : le maintien d'une programmation équilibrée entre œuvres inscrites au répertoire et productions nouvelles et la diffusion la plus large possible des productions (diversification des publics, activités de tournées par exemple) en optimisant la gestion de l'établissement, afin d'assurer notamment la maintenance, l'entretien et le renouvellement des équipements.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Création Programme n° 131 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p130-t150 pages=130 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3794,7 +3672,6 @@ Lors de la rédaction de ce document, les comptes financiers 2006 qui présenten
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 131 Création 131 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3819,7 +3696,6 @@ Les théâtres nationaux d’art dramatique sont au nombre de cinq : Comédie-Fr
 - rendre les œuvres accessibles au plus grand nombre, notamment par le régime de l’alternance des spectacles à la Comédie-Française, ainsi que par la diversification sociale des publics ;
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Création Programme n° 131 OPÉRATEURS PLR 2006 -->
 
 - participer à des tournées et organiser des manifestations culturelles et artistiques diverses.
 
@@ -3838,7 +3714,6 @@ Au-delà de ces missions, ces établissements ont mis en œuvre plusieurs object
 Les théâtres nationaux sont rattachés à l’action 1 « Soutien à la création, à la production et à la diffusion du spectacle vivant » du programme 131 « Création ». Par son activité de formation et d’enseignement, le Théâtre national de Strasbourg participe également aux objectifs de l’action 1 « Soutien aux établissements d’enseignement supérieure et insertion professionnelle » du programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 131 Création 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3884,7 +3759,6 @@ Lors de la rédaction de ce document, les comptes financiers 2006 qui présenten
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Création Programme n° 131 OPÉRATEURS PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3903,7 +3777,6 @@ Les missions fondamentales de la Cité de la musique s’articulent autour de tr
 - la pédagogie, la documentation et l’information : l’établissement contribue à l’information et à la formation musicale du public. Il développe également des échanges entre étudiants, professionnels et grand public, de même qu’il facilite l’insertion des jeunes musiciens dans la vie professionnelle ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 131 Création 135 -->
 
 En 2005 (dernières données disponibles) 30.130 personnes ont bénéficié des ateliers pédagogiques de la « Folie musique » auxquels s'ajoutent plus de 8.500 personnes ayant bénéficié d'évènements pédagogiques particuliers (concerts éducatifs, ateliers de création...). Cette mission de la Cité a été renforcée avec l'ouverture d'un nouvel espace médiathèque fin 2005, devant servir de référence nationale en matière de bases de données musicales, accessibles par internet. Le premier bilan annuel de fréquentation, en octobre 2006, faisait état de 15.000 visiteurs physiques auxquels s'ajoutent 276.000 visiteurs du portail internet.
 
@@ -3935,7 +3808,6 @@ La Cité de la musique est rattachée à l’action 1 « Soutien à la création
 Le périmètre s'entend hors quote-part des subventions rapportées au compte de résultat.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Création Programme n° 131 OPÉRATEURS PLR 2006 -->
 
 ## DÉPENSES DE L’OPÉRATEUR
 
@@ -3970,7 +3842,6 @@ Les écarts entre les différentes prévisions et les exécutions sont essentiel
 Décret n°93-96 du 25 janvier 1993 modifié par le décret n°202-1186 du 18 septembre 2002 portant création de l’Etablissement public du parc et de la grande halle de la Villette (EPPGHV).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 131 Création 137 -->
 
 ## Missions et activités
 
@@ -3993,7 +3864,6 @@ L’EPPGHV a pour mission d’animer, d’exploiter et de promouvoir l’ensembl
 L’Etablissement public du parc et de la grande halle de la Villette est rattaché à l’action 1 « Soutien à la création, à la production et à la diffusion du spectacle vivant » du programme 131 « Création ».
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Création Programme n° 131 OPÉRATEURS PLR 2006 -->
 
 1 L’expression « action culturelle » désigne l’ensemble des actions menées dans le domaine de la culture en dehors de la présentation d’une œuvre qu’elle soit de spectacle vivant, plastique ou autre. Il s’agit notamment des actions éducatives, des initiatives de médiation culturelle et de tout ce qui favorise la rencontre entre une œuvre et son public.
 
@@ -4041,7 +3911,6 @@ Lors de la rédaction de ce document, les comptes financiers 2006 qui présenten
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 131 Création 139 -->
 
 <!-- tableau id=p139-t141 pages=139 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4081,7 +3950,6 @@ En 2006, le Centre national de la cinématographie est rattaché :
 - ainsi qu’aux programmes 711 « industries cinématographiques » et 712 « industries audiovisuelles » de la mission Cinéma, audiovisuel et expression radiophonique locale. L’exercice 2006, le premier en mode LOLF, a révélé la complexité de gestion née du rattachement du CNC aux trois programmes de la mission « Culture », alors qu’il gère par ailleurs deux programmes de la mission « Cinéma ». Par mesure de simplification, le CNC n’est plus rattaché en 2007 qu’au seul programme 224 « Transmission des savoirs et démocratisation de la culture ». En outre, il a été décidé début 2006 que les crédits destinés à la Cinémathèque française sur le programme 175 ne transiteraient plus par le CNC mais seraient versés directement par le Ministère.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Création Programme n° 131 OPÉRATEURS PLR 2006 -->
 
 ## Faits marquants 2006
 
@@ -4116,7 +3984,6 @@ L’année 2006 a été marquée au CNC par le lancement d’une importante réf
 Au PAP 2006, le tableau ci-dessus ne prenait pas en compte les crédits destinés à la Cinémathèque française. En revanche, il intégrait par erreur les crédits d’investissements du SNT affectés aux travaux des bâtiments de Bois d’Arcy et St-Cyr ainsi que les crédits déconcentrés destinés aux cinémathèques en région. Ces crédits n’ont jamais eu vocation à être versés au CNC et ne l’ont du reste pas été. Afin de permettre la comparaison avec le PAP 2006, ce périmètre a toutefois été conservé dans la colonne « Exécution 2006 ». Par ailleurs, le montant des crédits de paiement de la mission culture (et par conséquent le montant total des crédits du CNC) au PLF 2006 était erroné dans le PAP 2006. Il est corrigé dans le RAP.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 131 Création 141 -->
 
 <!-- tableau id=p141-t230 pages=141 -->
 - **Titre** : RESSOURCES DE L’OPÉRATEUR
@@ -4158,7 +4025,6 @@ La présentation adoptée au PAP 2006 n’est plus pertinente. C’est donc cell
 Lors de la rédaction de ce document, les comptes financiers 2006 qui présentent la réalisation effective des crédits ouverts ne sont pas encore tous disponibles. En effet, le délai réglementaire de production des comptes d’une année N et de validation par le conseil d’administration est fixé au 30 avril de l’année N+1. Par conséquent, c’est la dernière prévision budgétaire 2006 qui est présentée en lieu et place de l’exécution que ce soit  pour les ressources ou les dépenses de l’opérateur.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Création Programme n° 131 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p142-t141 pages=142 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4174,7 +4040,6 @@ Lors de la rédaction de ce document, les comptes financiers 2006 qui présenten
 S’agissant des crédits budgétaires, les écarts entre la prévision et l’exécution 2006 s’expliquent principalement de la manière suivante : –265 k€ en AE et –922 k€ en CP sur les crédits du Service National des Travaux (SNT) pour les sites de Saint-Cyr et Bois d’Arcy (action 175.6). Le SNT avait compté dans les paiements 2006 la quasi-intégralité de la mise en conformité du site de Saint-Cyr. Or, l'opération est décalée et ne sera payée que sur 2007. 1M€ d’abondement consenti par le Ministère de la Culture en cours d’année pour compenser une partie des annulations de crédits opérés sur l’exercice 2005 (action 224.6). Concernant les ressources de l’opérateur, l’augmentation des ressources propres du CNC entre la prévision initiale et la dernière prévision 2006 tient principalement à des remboursements d’avances et de subvention sur projets abandonnés (+ 2 M€ environ), ainsi qu’à une révision à la hausse des recettes du registre public (+ 450  k€) et des produits financiers (+ 300 k€).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 131 Création 143 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4217,7 +4082,6 @@ Soutien à la création, à la production, à la diffusion et à la valorisation
 Économie des professions et des industries culturelles
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Création Programme n° 131 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p144-t147 pages=144 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4252,7 +4116,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Afin que l’analyse soit plus pertinente, elle a été réalisée après déversements à la fois internes et externes.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 131 Création 145 -->
 
 <!-- tableau id=p145-t143 pages=145 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -4288,7 +4151,6 @@ Les mêmes règles de déversement ont été appliquées sur la LFI et son exéc
 Le programme « Création » représente en dépenses complètes 32% de la mission « Culture », contre 30% en dépenses directes soit une augmentation de 6%. En dépenses complètes, le poids global de l’action « soutien à la création, à la production et à la diffusion du spectacle vivant » représente toujours environ 80% du programme, l’action « Soutien à la création, à la production et à la diffusion des arts plastiques » passe de 10% en dépenses directes à 11% en dépenses complètes. Les actions «soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture » et « économie des professions et des industries culturelles » se maintiennent respectivement à environ 4 et 6% du programme avant et après ventilations. Ceci s’explique essentiellement par le fait que les déversements de nombreux postes de fonctions de soutien ou de services polyvalents au prorata des effectifs entraînent mécaniquement une augmentation des dépenses sur les actions fortement consommatrices en effectifs. D’une manière générale, les principaux écarts que l’on constate avec la LFI sont moins imputables aux déversements en analyse des coûts qu’à l’exécution budgétaire elle-même. En effet, le transfert de la DGD Bibliothèques vers la mission « Relations avec les collectivités territoriales » a provoqué une diminution forte du poids de l’action « Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture » (environ 21% du programme en coûts directs LFI 2006 contre 4% en exécuté 2006, cf. détails en JPE). Sur le programme « Création », le poids des dépenses de personnel au sein du programme passe de 6% en dépenses directes à 10% en dépenses complètes. Le poids du personnel du programme « Création » se répartit donc de la manière suivante entre les actions :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Création Programme n° 131 ANALYSE DES COÛTS PLR 2006 -->
 
 - les actions « soutien à la création, à la production et à la diffusion du spectacle vivant » et « Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture » représentent à elles deux plus de 40% des crédits de personnel du programme (les dépenses de personnel de l’action spectacle vivant passant de 16% à 21% après ventilation et ceux de l’action livre et lecture passant de 27 à 25%).
 
@@ -4297,7 +4159,6 @@ Le programme « Création » représente en dépenses complètes 32% de la missi
 - les dépenses de personnel de l’action « économie des professions et des industries culturelles » restent inférieurs à 2% du programme. Ces considérations expliquent que l’action « soutien à la création, à la production et à la diffusion des arts plastiques » qui regroupe notamment, hors personnel déconcentré, les personnels de la délégation aux arts plastiques, du Centre National des Arts Plastiques (CNAP), de la manufacture de Sèvres, des Gobelins ou du Mobilier national (environ 600 ETPT), soit l’objet d’importants déversements positifs. Ainsi après déversements de l’action « fonctions soutien communes aux trois programmes », la part relative de l’action « soutien à la création, à la production et à la diffusion des arts plastiques » au sein du programme augmente de 25%. De même, l’action « soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture », qui regroupe, hors personnels déconcentrés, les personnels de la direction du livre et de la lecture et ceux de la Bibliothèque publique d’information (environ 300 ETPT), augmente au sein du programme d’environ 25%. L’action la plus lourde reste, en dépenses complètes, l’action relative au spectacle vivant, malgré une diminution d’environ 3% de son poids relatif au sein du programme, du fait notamment du poids des effectifs des actions « soutien à la création, à la production et à la diffusion des arts plastiques » et « soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture ». Il est à noter que la ventilation des effectifs payés sur BOP locaux a entraîné, en dépenses complètes, une augmentation des effectifs de l’action sur le spectacle vivant de plus de 300 ETPT contre environ 130 en dépenses directes. Les personnels payés sur BOP locaux se répartissent de manière assez équitable entre théâtre et musique-danse. Parmi ces personnels sont notamment comptabilisés les conseillers sectoriels des DRAC.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 131 Création 147 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4327,7 +4188,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Dans un souci de simplicité et de fiabilité des données, le ministère de la culture a choisi d’adopter les mêmes règles de déversement (modalités et clés de répartition) que celles utilisées pour la détermination des dépenses complètes. Ainsi, respectant les méthodes générales appliquées en dépenses, les sous-actions immobilier, clos et couvert, documentation, informatique, formation, fonctions logistiques et sociales et les rémunérations ont été ventilées au prorata des effectifs globaux par action. Les sous-actions juridiques, communication, études et les coûts relatifs au fonctionnement de l’EPMOTC ont été ventilés au prorata des coûts comptables directs par action. Les coûts qui n’ont pas pour origine une opération budgétaire ont ainsi, au même titre que les dépenses, été imputées directement sur les actions en fonction de leur destination, ou ventilées depuis l’actions de soutien en utilisant les mêmes clés de répartition que les dépenses.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 ANALYSE DES COÛTS PLR 2006 -->
 
 Le périmètre des coûts directs du programme comprend les charges de fonctionnement (y compris les charges de personnel et les subventions pour charges de service public), les charges d’intervention ainsi que les opérations de fin d’exercice (dotations aux amortissements et provisions, charges à payer, charges constatées d’avance…) Afin de travailler sur des bases fiables, les retraitements suivants ont été opérés:
 
@@ -4348,12 +4208,10 @@ L’analyse des écarts entre les dépenses directes et les coûts directs ne r�
 - les actions « soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture » et « économie des professions et des industries culturelles » se maintiennent respectivement entre environ 4% et 6% du programme.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 131 Création 149 -->
 
 Ceci s’explique essentiellement par le fait que les déversements de nombreux postes de fonctions de soutien ou de services polyvalents au prorata des effectifs entraînent mécaniquement une redistribution des coûts vers les actions fortement consommatrices en effectifs.  Ainsi, l’action «soutien à la création, à la production et à la diffusion des arts plastiques » qui regroupe notamment, hors personnel déconcentré, les personnels de la délégation aux arts plastiques, du Centre National des Arts Plastiques (CNAP), de la manufacture de Sèvres, des Gobelins ou du Mobilier national (environ 600 ETPT), et l’action « soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture » qui regroupe, hors personnels déconcentrés, les personnels de la direction du livre et de la lecture et ceux de la Bibliothèque publique d’information (environ 300 ETPT) bénéficient positivement des déversements au prorata des effectifs.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture Programme n° 224 151 -->
 
 ## PROGRAMME 224
 
@@ -4374,7 +4232,6 @@ Ceci s’explique essentiellement par le fait que les déversements de nombreux 
 <!-- /sommaire -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4393,7 +4250,6 @@ Le programme Transmission des savoirs et démocratisation de la culture s’enga
 - promouvoir les échanges culturels internationaux. Afin de maintenir la politique d’intervention à un niveau satisfaisant et en cohérence avec l’année précédente, les crédits destinés aux actions de politique ont, dans leur majorité, été légèrement abondés, en contrepartie d’une baisse de ceux prévus sur l’action « fonctions soutien » (-17M€ en CP entre la LFI 2006 et la consommation 2006). Les efforts en matière d’enseignement supérieur culture, d’enseignement spécialisé et de relance de l’éducation artistique et culturelle (+2M€), d’actions spécifiques en faveur des publics (+4M€) ou d’international (+3,5M€) ont ainsi pu être poursuivis. L’action menée en faveur de l’insertion professionnelle des diplômés s’est appuyée sur les efforts menés en faveur de l’attractivité et de la qualité des quelque 125 établissements d’enseignement supérieur Culture dont le ministère a la tutelle ou le contrôle, par une plus grande intégration dans le système d’enseignement supérieur et de recherche, tant français qu’européen. Dans un contexte international concurrentiel, cet ensemble d’établissements, qui accueille plus de 35.000 étudiants, forme désormais un réseau fondé non seulement autour de valeurs communes (le rapport à la création, la maîtrise de techniques pour l’exercice d’un métier), mais également d’intérêts communs (l’intégration dans le LMD, une professionnalisation encore accrue). L’obtention de la reconnaissance aux grades de Licence et de Master pour certains des diplômes « Culture » constitue l'un des principaux enjeux du programme. Le diplôme d'études en architecture est à ce jour reconnu au grade de licence, et le ministère travaille à ce que le soit également dans les années prochaines, le diplôme national d'arts et techniques. A ce stade, sont reconnus au grade de Master les diplômes de l’École du Louvre, d’architecte, de restaurateur du patrimoine. A court terme, le seront également les diplômes d'établissement des trois écoles parisiennes en arts plastiques et celui de l'école de la photographie d'Arles, le diplôme national supérieur d'expression plastique, le diplôme de l'institut national de l’audiovisuel ouvert à la rentrée 2007 et, plus généralement d'ici 2010, les diplômes de niveau 1 des conservatoires nationaux supérieurs de musique et de danse de Paris et Lyon, le diplôme de la fémis. Le diplôme de doctorat existe aujourd’hui en architecture. Les secteurs des arts plastiques, du spectacle vivant et du cinéma travaillent également à des certifications de ce niveau. En ce qui concerne le 1er cycle d'enseignement supérieur, pour le spectacle vivant, est proposée la création de diplômes nationaux supérieurs professionnels de musicien, de danseur, de comédien et d'artiste de cirque, délivrés par des établissements habilités. L'offre de formation conduisant à ces diplômes sera élaborée conjointement avec les universités, ce qui permettra aux étudiants d'obtenir parallèlement une licence universitaire. L’amélioration de l’insertion professionnelle des diplômés passe également par l’amélioration de l’adéquation entre formation et emploi, adéquation que sanctionne notamment l’inscription au répertoire national de la certification professionnelle (RNCP). Tous les diplômes « Culture » y sont inscrits, soit sur demande soit de droit, dès lors qu’ils sont reconnus à l’un des grades du LMD. Plusieurs dispositifs, en cours d’homogénéisation au sein du ministère, sont utilisés afin de mesurer, dans différents domaines, l’insertion des diplômés. Ainsi, des études sont menées par certains établissements et une enquête de suivi des diplômés généralisée à tous les établissements est en cours d’élaboration, sous la forme d'un questionnaire comportant un tronc commun et un volet spécifique par secteur. Grâce à ces dispositifs et aux résultats de l’étude triennale du centre d’études et de recherches sur les qualifications (CEREQ), qui, dès sa prochaine édition (2007), sera élargie aux établissements d’enseignement supérieur Culture, le ministère poursuit ses efforts pour déterminer de manière toujours plus précise le niveau d’insertion actuel des diplômés et ainsi, être en mesure d'envisager des dispositifs correctifs là où cela s'avère nécessaire. Dans le domaine de l’éducation artistique et culturelle, le plan de relance de l’éducation artistique et culturelle, engagé en 2005, s’est concrétisé et se poursuit à travers la mise en œuvre d’un texte d’orientation fixant les principes de la coopération entre le ministère de la culture et le ministère de l’éducation signé en janvier 2005, par le développement du portail interministériel sur l’éducation artistique et culturelle, inauguré en 2005, et par le début des travaux du Haut Conseil de l’éducation artistique et culturelle, lieu privilégié et nécessaire d’échanges entre le ministère de la culture, le ministère de l’Education nationale, les collectivités locales, et les professions et acteurs de la culture. Il a remis son 1er rapport annuel en mars 2007. Afin de favoriser la prise de conscience de l’importance de l’éducation artistique et culturelle, le ministère de la culture, avec le soutien du ministère de l’éducation nationale, a été à l’initiative du 1er symposium de recherche sur l’évaluation des effets de l’éducation artistique et culturelle sur le développement personnel, les résultats scolaires, l’intégration, et la cohésion sociale, le développement de la créativité et de l’esprit d’entreprise. Ce symposium a accueilli une cinquantaine de chercheurs européens et internationaux présents pour confronter leurs travaux en la matière. En matière d’action internationale et de défense de la diversité culturelle au sein des instances européennes et internationales, le ministère de la culture a été largement moteur dans un événement majeur : l’élaboration, l’adoption puis la ratification le 18 décembre de la Convention de l’UNESCO sur la protection et la promotion de la diversité des expressions culturelles (convention effective le 18 mars 2007). Cette convention légitime les politiques culturelles spécifiques des Etats, elle sert de cadre juridique à l’ensemble des pays signataires pour la défense et la mise en valeur de leurs identités culturelles. Elle permettra notamment de confirmer le rôle essentiel des artistes et des créateurs et l’étendue des politiques culturelles, de protéger et de promouvoir la politique culturelle spécifique des Etats (aide au cinéma, aide au spectacle vivant, aide à la musique…), d’être ainsi la garante de la spécificité des biens et services culturels et audiovisuels dans les négociations bilatérales et plurilatérales, de rechercher un soutien des cultures des pays en voie de développement. Par ailleurs, le ministère participe activement au projet de bibliothèque numérique européenne (BNUE) pour lequel la Commission Européenne a adopté le 24 août 2006 une recommandation axée sur la numérisation et l’accessibilité en ligne du matériel culturel et la conservation numérique. Le ministère de la culture a aussi engagé des travaux préparatoires à l’élaboration du label européen du Patrimoine, destiné à renforcer le sentiment d’adhésion des citoyens à une culture commune, lancé à l’occasion du 50ème anniversaire du traité de Rome. Le ministère met également un accent particulier, en accord avec les priorités gouvernementales, sur l’accès des personnes handicapées à la culture. A l'issue de la commission nationale "Culture-Handicap" du 1er juin 2006, plusieurs mesures nouvelles ont été prises dont les principales sont présentées ici. Dans le cadre de la mise en application de la loi du 11 février 2005, le Ministère de la culture et de la communication a établi un plan de formation de ses professionnels du cadre bâti (formation initiale et formation continue des architectes) ainsi qu'un plan d'action pour faciliter l'accès des personnes handicapées dans les monuments historiques. Il a été proposé par les deux Ministres de la culture et de la cohésion sociale une démarche de conventionnement entre les directions régionales des affaires culturelles et les maisons départementales des personnes handicapées ; La signature d'une convention entre le ministère de la culture et le ministère chargé du tourisme (le 1er juin 2006) prévoit l'amélioration de l'accueil des personnes handicapées au sein des équipements culturels grâce au développement du label Tourisme-Handicap. Cette convention Culture et Handicap prévoit l'accès aux pratiques artistiques et culturelles pour les personnes handicapées accueillies au sein des établissements médico-sociaux, grâce à la mise en place d'ateliers de pratiques artistiques dans les institutions médico-sociales et au développement de jumelages entre ces institutions et les équipements culturels. Le programme Transmission des savoirs et démocratisation de la culture est aussi celui où la recherche d’un meilleur rapport coût/efficacité des fonctions de soutien s’affiche comme un axe prioritaire de la performance du ministère.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 Dans cette optique, de nombreuses réformes ont été initiées : réforme des services déconcentrés du ministère (DRAC/SDAP), réforme de la maîtrise d’ouvrage sur les monuments historiques, réforme de plusieurs opérateurs culturels nationaux (CMN, RMN, statut des écoles d’architecture), réforme des modalités de partenariats entre l’État et les collectivités territoriales en matière culturelle). En matière de réforme budgétaire, le passage en mode LOLF a été réalisé, la détermination d’une stratégie pluriannuelle de désendettement des DRAC a été élaborée après analyse de la situation de chaque DRAC, un dossier sur les grands projets immobiliers du ministère présentant chaque opération et l’échéancier des paiements a été réalisé jusqu’en 2010. En matière de réforme comptable : la nomenclature budgétaro-comptable a été arrêtée, des nouvelles règles de gestion en mode LOLF définies et les services accompagnés dans l’utilisation des outils. Le contrôle interne comptable est en cours d’expérimentation, les travaux liés à la mise en œuvre de Chorus sont lancés. En matière de gestion des RH, les chantiers liés à la GPEEC ont été approfondis, le dialogue de gestion RH est renforcé. Le ministère a également mis en place ou poursuivi le déploiement ou l’adaptation d’applications de systèmes d’information parmi lesquelles Arpège (outil de programmation et de suivi budgétaire), OPUS (outil de collecte et d’analyse des données renseignées par les différents services du ministère, notamment données relatives aux indicateurs de performance), ou Rhapsodie (système d’information des ressources humaines). Les actions du ministère de la culture et de la communication dans les domaines évoqués lui ont permis de progresser dans l’atteinte des objectifs de performance retenus :
 
@@ -4412,7 +4268,6 @@ Dans cette optique, de nombreuses réformes ont été initiées : réforme des s
 - optimiser l’utilisation des crédits dédiés aux fonctions de soutien. Perspectives Toutes ces réalisations, qui ne résument pas l’action du ministère de la culture et de la communication dans le cadre du programme Transmission des savoirs et démocratisation de la culture, seront poursuivies et enrichies. Un événement important va également mettre en lumière les efforts du ministère de la culture dans ces domaines : la Présidence française de l’Union Européenne au 2ème semestre 2008. La présidence de l’Union Européenne se traduira par l’organisation d’actions et de manifestations, déjà en cours de préparation. L’année 2008 sera aussi l’année européenne du dialogue inter-culturel. Ce thème ne peut être envisagé hors des réflexions menées au sein du programme Transmission des savoirs et démocratisation de la culture sur la préservation et la promotion de la diversité culturelle, l’accessibilité de la culture au plus grand nombre, la coopération européenne et internationale. Cette orientation politique forte peut notamment se fonder sur la convention pour a protection et la promotion de la diversité des expressions culturelles ratifiée par l’UNESCO fin 2006 et dont la mise en œuvre début en mars 2007, pour l’élaboration et l’adoption de laquelle le ministère de la culture a joué un rôle moteur. Cette année européenne du dialogue interculturel est placée sous le signe de la valorisation du fait multiculturel en Europe avec un accent sur le caractère positif des apports de l’immigration. Les actions retenues dans le cadre de cette année devront impliquer largement les citoyens eux-mêmes et concerner les domaines de l’éducation et de l’apprentissage, de la recherche, et de toutes les formes d’art et de culture. Elles devront insister sur la dimension citoyenne à bâtir notamment auprès des plus jeunes. Par ailleurs, le ministère continue ses efforts en matière d’enseignement supérieur Culture. Il se concentre à cet effet sur la mise en place d’un meilleur suivi des diplômés, mais également sur la poursuite de l’inscription d’un nombre croissant de ses diplômes au Répertoire national de la certification professionnelle (RNCP) et dans le schéma européen Licence-Master-Doctorat.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 155 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4453,7 +4308,6 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 - INDICATEUR 7.2 : Effectifs globaux du ministère par rapport aux effectifs consacrés à la gestion des ressources humaines.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4483,7 +4337,6 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 157 -->
 
 <!-- tableau id=p157-t254 pages=157 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -4509,7 +4362,6 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4544,7 +4396,6 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 159 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4566,7 +4417,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4588,7 +4438,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 161 -->
 
 <!-- tableau id=p161-t237 pages=161 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4630,7 +4479,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4676,7 +4524,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 163 -->
 
 <!-- tableau id=p163-t137 pages=163 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -4734,7 +4581,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4770,7 +4616,6 @@ Action n°06 (2,38%)
 Action n°07 (43,34%)
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 224 Transmission des savoirs et démocratisation de la culture 165 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -4791,7 +4636,6 @@ La réalisation de ces missions nécessite une coordination transversale forte d
 Le Délégué au développement et aux affaires internationales assume la fonction de responsable du programme. La DDAI pilote les actions 1, 2, 4 et 6, la DAG, les actions 5 et 7, la Direction de la Musique, de la Danse, du Théâtre et des Spectacles (DMDTS), l’action 3. Chacune des directions dispose d’un BOP relatif au programme, de même que l’ensemble des DRAC et les directions suivantes : Direction de l’Architecture et du Patrimoine (DAPA), Direction du Livre et de la Lecture (DLL), Délégation aux Arts Plastiques (DAP), DMDTS, Direction des Musées de France (DMF) et CNC.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -4810,7 +4654,6 @@ ACTION n° 06 : Action culturelle internationale
 ACTION n° 07 : Fonctions soutien communes aux trois programmes
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 167 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4830,14 +4673,12 @@ ACTION n° 07 : Fonctions soutien communes aux trois programmes
 + Commentaires techniques : NB : entre le PLF 2006 et le PLF 2007, l’indicateur a été enrichi de la contribution de la FEMIS et des écoles d’Art Pour les écoles d’architecture, en 1998 et 2004 a été menée une enquête basée sur un questionnaire standard adressé chaque année à 4 promotions sorties au cours de la décennie écoulée. Les informations ainsi collectées par les écoles nationales supérieures d'architecture (ENSA) ont été agrégées au niveau national afin de permettre une exploitation statistique centrale. Les taux qui figurent dans le tableau correspondent à des architectes qui pratiquent la maîtrise d’œuvre, notamment de la conception architecturale. L'inscription des 20 écoles nationales supérieures d'architecture dans un nouveau régime d'études (LMD) explique que l'enquête telle qu’elle avait été faite ne sera pas menée avant 2009 : en effet, les DPLG (architectes diplômés par le gouvernement) ne seront plus délivrés après fin 2007 et les premiers diplômés à la nouvelle manière ne pourront plus être pris en compte que courant 2009 (cf. les premiers diplômes d'Etat d'architecte ont été délivrés en 2006). Cette enquête portera alors sur les diplômes d'Etat d'architecte (DEA conférant le grade de master, bac + 5) et les habilitations à exercer la maîtrise d'oeuvre en nom propre (DEA + 1 année). En ce qui concerne le champ du spectacle vivant, les établissements d’enseignement supérieur mettent en place progressivement des dispositifs permettant de suivre le parcours professionnel des étudiants à l’issue des cursus d’études. Pour les interprètes, une étude pilotée par la DMDTS en collaboration avec le DEPS, portant sur les étudiants des CNSMD de Paris et de Lyon et sur les élèves de 14 conservatoires nationaux de région répartis équitablement sur le territoire national, est en cours. Cette étude a permis en 2006 de repérer les processus d'entrée dans le secteur professionnel. Sur la base de ces travaux, une  enquête quantitative est programmée en 2007 dont les résultats seront connus fin 2007/début 2008. En ce qui concerne le taux d’insertion des titulaires du DE ou CA musique dans les postes d’enseignants dans les ENM et CNR affiché en 2005, il ne comprend pas uniquement des diplômés de l’année 2002 mais également des années antérieures ou postérieures. Pour l’école du Louvre. La précédente enquête avait été réalisée en 02/2004 sur les élèves de 4ème année (1ère année de 2ème cycle) – titulaires du diplôme d’études supérieures-, et portait sur les promotions de 1999 à 2002. En raison du faible laps du temps entre l’obtention du diplôme (2002) et la réalisation de l’enquête, ont été retenus pour l’indicateur les diplômés de 2001. Ine nouvelle enquête a été réalisée en 2006, consacrée à tous les diplômés 2003 (premier et deuxième cycle). 408 questionnaires ont été envoyés et 212 ont pu être traitées, soit 52%. 160  élèves déclaraient exercer ou avoir exercé une activité professionnelle et 145 dans le domaine culturel, soit 68,4%. Pour la FEMIS, sont comptabilisés comme insérés, parmi l’ensemble des élèves d’une promotion, la part des diplômés en n ayant travaillé sur au moins un film au cours des années n+1, n+2, n+3 ; ce taux est inscrit en valeur n+3. Pour les écoles d'art, des études scientifiques conduites par le CNRS (IREDU) sur les diplômés 2003 à 36 mois de leur sortie des études donnent des indications significatives. Le taux global d’emploi  est de 80% pour les DNSEP 2003. Sources des données : A ce stade, cet indicateur est renseigné par les directions centrales en lien avec les établissements d’enseignement supérieur relevant de la culture. Cet indicateur suppose la mise en place d'un dispositif d'observation sur l'insertion professionnelle, piloté par la DDAI, alimenté par les établissements d’enseignement et traité pour chaque secteur par la direction de tutelle concernée (DAPA,  DAP,  DMDTS,  CNC,  DMF) sur la base d’études d’insertion  coordonnées par la DDAI et les directions de tutelle. Ce projet est en cours au ministère, notamment via l'élaboration d'un questionnaire sur l'insertion dont les résultats seront mentionnés dans la future  base de données enseignement supérieur Culture. L’étude menée tous les 3 ans par le CEREQ sur l’enseignement supérieur (« Génération 2001, 2004 »...) sera, dans l’édition 2007, élargie à l’enseignement supérieur artistique et culturel.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
 L’objectif est l’amélioration de l’adéquation entre formation et emploi afin de favoriser l’insertion professionnelle des diplômés. Il s’agit de mettre en œuvre, à tous les niveaux, les dispositifs de mesure de l'insertion et de suivi des étudiants et diplômés Pendant longtemps, le diplôme a été conçu comme la sanction d’une formation ; la question de l’employabilité des diplômés de l’enseignement supérieur n'était pas considérée comme secondaire, mais ne faisait pas l'objet d'une mesure systématique. Depuis l’instauration du Répertoire National de la Certification Professionnelle (RNCP) par la loi de janvier 2002 dite de modernisation sociale et  la mise en place d’une 4ème voie d’accès à la certification ; la validation des acquis d’expérience (VAE), les référentiels de certification doivent être construits en relation avec les référentiels d’activités et de métiers auxquels ils sont censés correspondre. Ainsi, la relation formation – diplôme – emploi est désormais au cœur de la politique de l’Etat en matière d’enseignement supérieur. Sont inscrits au RNCP la totalité des diplômes Culture. On assiste parallèlement à une structuration progressive des différents secteurs professionnels et aussi de la relation entre l'État et ces secteurs, notamment à travers les commissions paritaires nationales Emploi Formation et les Commissions professionnelles consultatives (cf. la CPC du spectacle vivant, créée en 2006). Il est à noter que le niveau d’insertion des diplômés dans la vie professionnelle ne dépend pas de l’adéquation entre les certifications et les activités et métiers, mais également du contexte économique et du marché de l’emploi. Néanmoins, le ministère peut avoir une action sur les contenus de la formation, notamment au regard de leurs liens avec l'emploi et son évolution, sur la mise en place de dispositifs de suivi et d’insertion des diplômés, sur l’amélioration des conditions de vie de l’étudiant. Depuis le PLF 2006, des éléments nouveaux ont pu être ajoutés à l’indicateur portant notamment sur l’insertion des diplômés de la Fémis et des titulaires du diplôme national de créateur-concepteur d’expressions plastiques (DNSEP) des écoles d’art. Grâce aux dispositifs mis en place dans les différents établissements et aux résultats de l’étude triennale du CEREQ, qui, dès sa prochaine édition (2007) qui sera élargie aux établissements d’enseignement supérieur « Culture », le ministère disposera alors de données plus précises et homogènes sur les taux d’insertion des diplômés. Il est à noter que l’insertion des diplômés est conforme voire supérieure au niveau de prévision qui avait été fixé pour 2006. Ces résultats devraient encore s'améliorer du fait du passage au LMD qui permet une diversification des diplômes et, de ce fait, une diversification des débouchés en relation avec ces diplômes. L’insertion devra être stabilisée à ces hauts niveaux dans les années à venir. Les efforts du ministère devront se concentrer également sur le niveau d’insertion des établissements qui n’ont pas encore été en mesure de renseigner cet indicateur. En ce qui concerne le champ du spectacle vivant, les établissements d’enseignement supérieur mettent en place progressivement des dispositifs permettant de suivre le parcours professionnel des étudiants à l’issue des cursus d’études. Pour les interprètes, une étude pilotée par la DMDTS en collaboration avec le DEPS, portant sur les étudiants des CNSMD de Paris et de Lyon et sur les élèves de 14 conservatoires nationaux de région répartis équitablement sur le territoire national, est en cours. Cette étude a permis en 2006 de repérer les processus d'entrée dans le secteur professionnel. Sur la base de ces travaux, une  enquête quantitative est programmée en 2007 dont les résultats seront connus fin 2007/début 2008. Pour l'école de danse de l'opéra national de Paris et le CNSMD de Paris, la forte reconnaissance de ces deux établissements au plan national et international permet de maintenir le taux d'insertion professionnel envisagé. Par ailleurs, la mise en place pour l'ensemble des écoles supérieures du spectacle vivant, à compter de 2008, de cursus d'études validés par des diplômes nationaux, soit directement inscrits dans le schéma européen LMD, soit reliés dans le cadre des cursus à des diplômes de licence délivrés en parallèle par des universités partenaires des établissements, favorisera la mobilité des étudiants leur facilitant ainsi une  insertion professionnelle en Europe. En théâtre, une étude portant sur l'insertion professionnelle des étudiants des neuf écoles supérieures durant 10 années (1993-2004) permet d'établir un taux d'insertion professionnelle de 89% dans le secteur du spectacle vivant. Les secteurs d'exercice des emplois concernent le théâtre (91%), la télévision (22%), le cinéma, la radio, le doublage, la publicité, le cabaret, le cirque. En matière d’arts plastiques, des études scientifiques conduites par le CNRS (IREDU) sur les diplômés 2003 à 36 mois de leur sortie des études donnent des indications significatives. Le taux global d’emploi  est de 80% pour les DNSEP 2003. Parmi les métiers exercés par les diplômés des écoles d’art, on peut citer, au-delà de celui d’artiste plasticien, ceux de graphistes, publicitaires, designers, etc. Pour l’école du Louvre, une nouvelle enquête a été réalisée en 2006, consacrée à tous les diplômés 2003 (premier et deuxième cycle) 68,4% des élèves déclaraient exercer ou avoir exercé une activité professionnelle dans le domaine culturel, taux supérieur aux prévisions (mais qui doit être nuancé par le fait que certains des répondants pouvaient ne plus être en activité au moment de l’enquête). Pour les écoles d’architecture, il est à noter que les retraitements des résultats 2006 ne sont pas encore finalisés.  Les résultats obtenus correspondent à une estimation. Il s’agit des architectes qui pratiquent la maîtrise d’œuvre, notamment de la conception architecturale, ce qui constitue leur cœur de métier. Il convient toutefois de souligner que le taux est plus élevé lorsque l’on prend en compte d’autres activités telles que l’urbanisme, les études techniques, l’assistance à maîtrise d’ouvrage, etc. Sachant que l’on cherche, au-delà de la maîtrise d’œuvre, à ce que l’activité des diplômés en architecture se diversifie, la performance réside déjà dans le fait de maintenir ce taux à un niveau de 73,3 %. Il convient également de souligner que la conjoncture est aujourd’hui favorable pour les diplômés en architecture, le logement neuf, par exemple, connaît actuellement ses meilleures années depuis deux décennies. OBJECTIF n° 2 : Favoriser l’accès des enfants et des jeunes d’âge scolaire à l’éducation artistique et culturelle en augmentant l’implication des structures artistiques et culturelles subventionnées par le ministère (du point de vue du citoyen et du contribuable)
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 169 -->
 
 <!-- tableau id=p169-t404 pages=169 -->
 - **Titre** : INDICATEUR 2.1 : Part des enfants et des jeunes d’âge scolaire ayant bénéficié d’une action éducative d’une structure subventionnée par le ministère de la Culture et de la Communication (toutes disciplines confondues, élèves du primaire et du secondaire).
@@ -4860,7 +4701,6 @@ Commentaires techniques : Le périmètre des actions d’éducation artistique e
 Commentaires techniques : Ce ratio rapporte le montant des actions d’éducation artistique et culturelle au nombre d’enfants total touchés par ces actions. Ces informations sont remontées par les DRAC via l’outil OPUS de collecte et d’analyse des données. A ce stade (fin mars 2007), plus de 20 DRAC ont renseigné cet indicateur.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -4878,7 +4718,6 @@ Commentaires techniques : Cet indicateur, qui n‘était pas renseigné au PLF 2
 Cet objectif a été fusionné au PLF 2007 dans un objectif plus large destiné à favoriser un accès équitable à la culture. La pratique artistique est un élément fondamental de la vitalité culturelle d’un pays, elle concerne, en France, 10 millions de personnes de tous âges et de toutes catégories, s’est largement diversifiée et exige aujourd’hui des efforts en matière d’accompagnement des praticiens. C’est dans le cadre d’un partenariat avec les collectivités territoriales que se situera son action, notamment par l’inscription de cette responsabilité dans les conventions d’objectifs signées avec les structures de création et de diffusion, dans les critères d’agrément des établissements d’enseignement artistique et par le soutien à des pôles ressources en région sur les différents champs artistiques. Le levier d’action prioritaire du ministère dans ce domaine est le repérage, l’aide ou l’accompagnement par les DRAC de « centres de ressources pour les amateurs » au niveau régional et départemental. En 2005, 170 centres de ressources ont été recensés. On évalue le nombre de demandes de renseignements et de conseils à ces centres par des praticiens amateurs à 845.000 en 2005. L’indicateur associé qui portait au PLF 2006 sur les pôles ressources ne faisait l’objet d’aucun chiffrage au PLF 2006 et n’a pas été maintenu au PLF 2008. Cependant, en interne, un important travail de détermination des critères exacts de définition des pôles ressources a été mené. Un chantier de recensement de ces pôles ressources est actuellement en cours au niveau des DRAC et fait l’objet d’un indicateur de gestion interne permettant de déterminer le taux de couverture des départements en pôles ressources. Cet indicateur est également présent dans les BOP de chacune des DRAC. Selon les disciplines, il varie pour l’année 2006 entre 38% pour le théâtre et 61% pour les musiques actuelles (pour les 21 DRAC qui ont renseigné l’indicateur). Ce recensement est nécessairement préalable à l’évaluation de la fréquentation de ces pôles. OBJECTIF n° 4 : Favoriser les publics spécifiques (du point de vue du citoyen)
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 171 -->
 
 <!-- tableau id=p171-t391 pages=171 -->
 - **Titre** : INDICATEUR 4.1 : Part des établissements en conformité avec la charte d’accessibilité des personnes handicapées dans la fréquentation des établissements ouverts au public.
@@ -4894,7 +4733,6 @@ Commentaires techniques : Ont été pris en compte, cette année, tous les étab
 Cet objectif a été fusionné au PLF 2007 dans un objectif plus large destiné à favoriser un accès équitable à la culture. Le choix de cet objectif est issu de la volonté de veiller à maintenir l'égalité de traitement vis-à-vis des publics en corrigeant les déséquilibres. Cette volonté, traduite dans la directive nationale d’orientation et les budgets opérationnels de programme, pourra bénéficier d’une répartition volontariste des dotations des crédits déconcentrés. La loi pour « l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées », effective en 2005, intègre l'ensemble des handicaps (moteur, visuel, auditif, mental et psychique). Elle fixe pour les établissements recevant du public les exigences relatives à l'accessibilité et aux prestations que ceux-ci doivent fournir aux personnes handicapées. L’accessibilité des lieux publics aux personnes handicapées est donc non seulement une obligation légale mais relève aussi de la nécessité de rattraper le retard français dans ce domaine par rapport aux autres pays européens. Les établissements ont jusqu’en 2015  pour se mettre en conformité avec la loi du 11/02/2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. La part des établissements relevant du ministère de la culture et de la communication en conformité avec la charte d’accessibilité a donc vocation, respectant une volonté politique forte du ministère, à augmenter continuellement. On devra toutefois prendre en compte que les établissements et notamment les monuments historiques demandent, pour être mis en conformité avec cette charte d’accessibilité, des travaux importants. En outre, le fait que nombre d’entre eux soient classés rend les travaux d’accessibilité aux personnes handicapées complexes. Le label « Tourisme et handicap » créé par le ministère chargé du tourisme permet de valider une démarche de mise en accessibilité et constitue donc une garantie de la qualité du service rendu au public par les établissements relevant du ministère.  La question de la satisfaction des visiteurs, liée à celle de l’accessibilité, est notamment traitée, du point de vue de la performance, dans les programmes Patrimoines et Recherche culturelle et culture scientifique. Le ministère se propose, à terme, et dans la mesure des moyens disponibles, de mettre en place des enquêtes de satisfaction du public en matière d’accessibilité des lieux relevant de sa compétence. A ce jour, il apparaît que les efforts du ministère en la matière ont porté leur fruit : un nombre croissant d’établissements sont en effet labellisés (tes que les grottes de la Vézère) et la cible fixée reste pertinente. L’augmentation des résultats de l’indicateur est due, outre l’augmentation du nombre de sites et d’établissements labellisés à l’accroissement de leur fréquentation (par exemple, augmentation de la fréquentation de l'Arc de Triomphe de 7% et du Panthéon de 3,5%). Il doit cependant être noté que la labellisation n’est pas le seul témoin de l’accessibilité des lieux culturels. Ainsi, actuellement, aucun des établissements publics sous tutelle de la DMDTS n'a demandé ce label. Mais dix établissements sur quatorze sont de fait accessibles aux personnes handicapées motrices (moyennant  dans certains cas une aide humaine ou des parcours spécifiques dans les lieux) et six offrent des régies spécialisées pour les personnes handicapées sensorielles. De même, pour les sites du CMN, la labellisation n'est significative que d'une partie des activités visant à rendre accessibles les monuments. Cet indicateur ne tient pas compte des efforts fournis en matière d'adaptation de la visite, de création d'outils spécifiques. Plus de  40 sites du CMN sur environ 90 ont adapté leur offre culturelle aux publics handicapés et poursuivent leurs efforts dans ce domaine. OBJECTIF n° 5 : Orienter les actions menées par les structures artistiques et culturelles subventionnées par le ministère en direction de territoires où la population est, pour des raisons sociales, culturelles ou géographiques, éloignée de l’offre culturelle (du point de vue du contribuable)
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p172-t549 pages=172 -->
 - **Titre** : INDICATEUR 5.1 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires : part des crédits d’éducation artistique et culturelle dirigés vers les territoires prioritaires par rapport à la proportion d’élèves scolarisés dans ces territoires.
@@ -4907,7 +4745,6 @@ Cet objectif a été fusionné au PLF 2007 dans un objectif plus large destiné 
 Commentaires techniques : Cet indicateur compare le montant moyen par enfant des crédits affectés aux territoires prioritaires et le montant moyen par enfant des crédits affectés à l’ensemble du territoire et mesure ainsi un coefficient. La remontée de ces données suppose un fléchage précis des crédits en cours de mise en œuvre dans les services déconcentrés. Les chiffres obtenus se répartissent de part et d’autre de 1, ainsi, un résultat supérieur à 1 montre que l’effort fait en direction des zones prioritaires est plus important que l’effort général, en revanche, un résultat inférieur à 1 dénotera que l’effort en direction des zones prioritaires est moins important que l’effort moyen en la matière sur l’ensemble du territoire. Autrement dit, pour 1 EUR investi sur l’ensemble du territoire, 1,84 EUR seront investis dans les territoires prioritaires. Sources des données : 19 DRAC ont, à fin mars 2007, été en mesure de renseigner cet indicateur. La collecte se poursuit et pourra modifier le niveau de l’indicateur. L’application OPUS du ministère de la Culture et de la Communication permet le calcul de cet indicateur. La notion de territoire prioritaire à retenir est celle utilisée par l’éducation nationale : Zones d’Education Prioritaires, lycées professionnels, zones rurales isolées.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 173 -->
 
 <!-- tableau id=p173-t178 pages=173 -->
 - **Titre** : INDICATEUR 5.2 : Effort d’intervention du ministère dans les zones rurales et les zones urbaines sensibles : part des crédits d’intervention du ministère affectés aux zones rurales et aux zones urbaines sensibles par rapport à la proportion d’habitants de ces zones
@@ -4930,7 +4767,6 @@ Cet objectif a été fusionné au PLF 2007 dans un objectif plus large destiné 
 - enfin, l’effort du ministère de la culture à destination des territoires prioritaires est traité par l'indicateur « Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires : part des crédits d’éducation artistique et culturelle dirigés vers les territoires prioritaires par rapport à la proportion d’élèves scolarisés dans ces territoires ». En ce qui concerne les efforts vers les zones prioritaires en matière d’éducation artistique et culturelle, les chiffres remontés par les DRAC soulignent les efforts faits dans ce domaine. Il apparaît en effet, que les actions sont proportionnellement plus importantes en direction des zones prioritaires que vers les territoires dans leur ensemble et atteignent donc quasiment la prévision faite au PLF 2007. Ce constat doit être nuancé par le fait qu’à ce stade, la totalité des DRAC n’a pas été en mesure de renseigner l’indicateur. Le renseignement par les DRAC restantes (environ 1 quart) pourrait donc faire varier le résultat. Cependant, au vu des chiffres obtenus, la cible reste d’actualité, car il ne s’agit pas non plus de défavoriser les zones non prioritaires. Le ministère poursuit son effort et reste vigilant, dans l’ensemble des régions à ce que des actions spécifiques soient menées en directions des territoires qui en ont le plus besoin. A l’avenir le ministère souhaite également mettre progressivement en œuvre une cartographie des zones culturellement prioritaires (les critères jusqu’ici adoptés étant ceux de l’éducation nationale).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 6 : Promouvoir les échanges au sein de l’espace culturel européen dans un contexte de diversité culturelle (du point de vue du citoyen)
 
@@ -4950,7 +4786,6 @@ Commentaires techniques : Il faut entendre par «étudiants européens» les res
 La création d’un espace culturel européen est une des priorités du ministère. Elle passe par le renforcement des échanges et la coopération européenne, notamment dans le domaine des industries culturelles. Le ministère de la culture et de la communication met en œuvre une politique volontariste en matière d’harmonisation et de renforcement des politiques européennes dans le champ des productions culturelles et en faveur de la diversité culturelle dans les enceintes multilatérales et dans les négociations bilatérales. Il s’appuie sur une coordination essentielle avec le ministère des Affaires Etrangères. L’attractivité de la France a historiquement été liée à sa capacité à accueillir des artistes, en formation ou en résidence, accueil censé non seulement contribuer à faire rayonner la culture française mais aussi à l’enrichir d’autres références, à la rendre plus vivante et à créer, dans le sillage de tels échanges, de nombreux partenariats et projets de développement, en France comme à l’étranger. L’indicateur présenté mesure l’accroissement de la capacité d’accueil des étudiants européens et étrangers en France et doit permettre le pilotage de l’action dans ce domaine. Les leviers d’action sont constitués par les programmes d’accueil et de formation internationaux mis en œuvre par les directions sectorielles et par les institutions culturelles françaises. Un taux supérieur à 15% d'étudiants étrangers supposerait un élargissement significatif de l'offre de places de l'enseignement supérieur artistique et culturel afin que la réalisation de l'objectif ne se fasse pas au détriment des étudiants français. Le ministère recherche donc une augmentation modérée de la part des étudiants étrangers et une augmentation plus soutenue de la part des étudiants européens en leur sein. Le passage en LMD et en ECTS devra contribuer à renforcer les partenariats avec des universités et des établissements d’enseignement supérieur notamment européens. Il convient de rappeler que l'entrée dans ces établissements est conditionnée par la réussite à des concours dont les critères d'évaluation concernent un niveau artistique et technique ainsi qu' un corpus de connaissances et non l'origine géographique des candidats. L’augmentation de la part d’étudiants européens dans les rangs des écoles dépend donc en tout 1er lieu du niveau des postulants mais aussi du nombre de postulants européens à ces écoles, et partant du rayonnement et de l’attractivité des établissements supérieurs Culture en Europe.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 Transmission des savoirs et démocratisation de la culture 175 -->
 
 Les prévisions estimées par le ministère correspondent aux résultats obtenus. Il est cependant à noter que la part des étudiants étrangers hors Europe a dépassé le niveau de cible fixée, ce qui n’est pas le cas de la part des étudiants issus d’Europe (cible quasiment atteinte). Des efforts doivent donc être consentis afin que les études supérieures Culture françaises attirent encore davantage de postulants européens. Cette augmentation est envisageable dans la mesure où les établissements, proposent ou , vont proposer une offre de formation validée par des diplômes nationaux inscrits dans le schéma européen LMD, ce qui devrait faciliter l'accueil d'étudiants issus des universités en Europe. NB : Le nombre d’artistes et de professionnels de la culture étrangers n’était pas chiffré au PLF 2006 et a été supprimé du PLF 2007. En effet, il apparaît que la partie de l’indicateur portant sur les professionnels et les artistes, présentée en valeur absolue, ne relève pas de la performance et que l’accueil d’un nombre croissant d’artistes et de professionnels étrangers de la culture demanderait des moyens en conséquence. En revanche, l’accueil des étudiants constitue bien sûr l’une des missions prioritaires des établissements d’enseignement supérieur culture. OBJECTIF n° 7 : Maîtriser le coût des fonctions de soutien (du point de vue du contribuable)
 
@@ -4976,14 +4811,12 @@ Commentaires techniques : Conformément au PLF 2006, les calculs sont réalisés
 Commentaires techniques : Les agents du ministère consacrés à la GRH sont comptabilisés en ETP. Indicateur modifié au PLF 2007, en accord avec la direction du budget, dans le but d’une plus grande pertinence et fiabilité des résultats Des vérifications ont permis de s’apercevoir que l’enquête de l’année précédente présentait certaines approximations, aujourd’hui corrigées. En outre, afin de fiabiliser le périmètre, n’ont pas été pris en compte les personnels à la fois gérés et payés par les établissements publics pour leur compte, et en parallèle de ne pas comptabiliser les agents de ces établissements en charge de GRH. Enfin, il a été décidé par le ministère, au contraire de l’option prise l’an dernier, d’afficher dans le PAP PLF 2007 le résultat de l’indicateur non plus en ratio, mais en pourcentage, plus lisible et adoptée par les administrations comme par les entreprises. C’est ce ratio qui a été repris dans le but d’améliorer la pertinence du document dans le RAP 2006. Le périmètre des données 2004 et celui des données 2005 n’est donc pas le même et seules sont donc affichées les données à partir de 2005.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Ont été pris comptabilisés comme « en charge de la GRH » : l’ensemble des agents du Service du personnel et des affaires sociales du ministère (SPAS) ; les agents des directions centrales en charge des ressources humaines ; les agents des DRAC en charge de la GRH. Ont été comptabilisés au titre des effectifs gérés : tous les agents gérés par le SPAS, les services du personnel des directions centrales et des DRAC, soient : les agents gérés par le ministère, y.c. les agents ministère affectés dans les EP et donc, hors personnels EP payés et gérés en direct par des agents RH des EP, ainsi que les titulaires gérés par le SPAS sur budget des EP (pour partie : CNC, CNSMDL,Rodin, CNL, Louvre, agents RMN titularisés à Orsay et Guimet) Sources des données : sous-direction du personnel et des affaires sociales du ministère. ANALYSE DES RÉSULTATS
 
 Le choix de cet objectif se justifie par la volonté du ministère de consacrer une part plus importante de ses crédits aux politiques culturelles par une recherche d’un meilleur rapport coût/efficacité des fonctions de soutien. L’utilisation des outils du contrôle de gestion, la mise en œuvre de mesures de professionnalisation et de réorganisation des services (informatique, gestion des ressources humaines, documentation…), le développement de l’informatisation de certaines activités et prestations, la globalisation de la fonction achats, contribuent à une meilleure maîtrise des coûts des fonctions de soutien. L’optimisation de la gestion des fonctions de soutien nécessite, dans un premier temps, un renforcement des moyens affectés à l’informatisation et à la réingénierie des processus, au recours à l’expertise professionnelle, entraînant au mieux la stabilisation du poids des fonctions de soutien dans le budget du ministère, dans la perspective d’un retour sur investissement. C’est le cas notamment pour la fonction ressources humaines, fonction pour laquelle l’audit récemment achevé permet aujourd’hui d’identifier les actions à conduire pour optimiser les moyens  qui lui sont affectés. Le ministère poursuit ses efforts en matière d’optimisation des crédits dédiés aux fonctions de soutien : élaboration des nouvelles règles de gestion en mode LOLF, accompagnement des services dans l’utilisation des outils, un dossier sur les grands projets immobiliers du ministère présentant chaque opération et l’échéancier des paiements a été réalisé jusqu’en 2010, les travaux liés à la mise en œuvre de Chorus sont lancés. En matière de gestion des RH, les chantiers liés à la GPEEC ont été approfondis, le dialogue de gestion RH est renforcé. Le ministère a également mis en place ou poursuivi le déploiement ou l’adaptation d’applications de SI parmi lesquelles Arpège (outil de programmation et de suivi budgétaire), OPUS (outil de collecte et d’analyse des données renseignées par les différents services du ministère, notamment données relatives aux indicateurs de performance), ou Rhapsodie (système d’information des ressources humaines). Le ministère est également activement engagé dans la réforme interministérielle de la fonction achats qui devra, à terme, permettre de nombreuses économies. Tous ces chantiers ont permis de maîtriser les dépenses liées aux dépenses administratives, fonctions de soutien ou gestion des ressources humaines. Il est à noter que l’indicateur présenté au PLF 2006 et au RAP 2006, a été modifié au PLF 2007 suite à la demande de la direction du budget afin d’homogénéiser entre les différents ministères les indicateurs portant sur les fonctions de soutien. Le calcul du coût des fonctions de soutien, dans le nouvel indicateur, inclut, comme le ministère s’y était engagé, la masse salariale des personnels du ministère de la culture imputables (il s’agit donc aujourd’hui d’un coût complet).
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 177 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -5015,7 +4848,6 @@ Le choix de cet objectif se justifie par la volonté du ministère de consacrer 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p178-t131 pages=178 -->
 - **Titre** : CONSOMMATION
@@ -5059,7 +4891,6 @@ Le choix de cet objectif se justifie par la volonté du ministère de consacrer 
 Après transferts de gestion, le programme comprend 7 686 ETPT, dont 3 425 de catégorie A, 1 049 de catégorie B et 3 212 de catégorie C, y compris les agents non titulaires. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière administrative a été de 42 765 €. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière technique et d’enseignement a été de 56 481 €. Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière d’accueil, de surveillance et de magasinage a été de 35 290 €.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 179 -->
 
 Le coût moyen indiciaire et indemnitaire chargé, y compris contribution au CAS pensions, d’un agent de la filière scientifique a été de 69 982 €. NB : Une erreur est survenue dans la rédaction du PAP : contrairement à ce qui était indiqué, les coûts moyens n’incluaient pas seulement la rémunération indiciaire et indemnitaire, mais également les charges sociales, y compris la contribution au CAS pensions. Par souci de cohérence, les coûts moyens ci-dessus incluent également l’ensemble des cotisations et contributions sociales, ce qui permet de les comparer avec ceux figurant dans le PAP. Note méthodologique relative aux hypothèses de flux : Les entrées-sorties s’effectuant sur l’ensemble des effectifs du ministère, les flux par filière ont été répartis au prorata des effectifs de chaque programme. Le système d’information du ministère n’est, à ce stade, pas en mesure de fournir des données plus précises. Ces éléments doivent donc être pris avec précaution en raison de la marge d’erreur inhérente à ce mode de répartition et de la relative faiblesse des effectifs de chaque programme. En outre, les flux constatés en 2006 ne concernent pas les contractuels occasionnels ou saisonniers recrutés sur la base de l’article 6 de la loi de 1984, en raison de leur forte variabilité et du caractère non permanent de leurs emplois.
 
@@ -5089,7 +4920,6 @@ L’écart important par rapport aux prévisions de flux s’explique essentiell
 57 entrées au titre des recrutements externes ont été constatées pour la filière administrative, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 29 475 €.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 61 entrées au titre des recrutements externes ont été constatées pour la filière technique et d’enseignement, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 28 068 €. 60 entrées au titre des recrutements externes ont été constatées pour la filière accueil, surveillance et magasinage, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 22 546 €. 55 entrées au titre des recrutements externes ont été constatées pour la filière scientifique, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 32 324 €. NB : Contrairement aux coûts moyens indiqués plus haut, les coûts moyens d’entrée et de sortie n’intègrent pas les charges sociales et la contribution au CAS pensions. Les coûts moyens entrants et sortants comprennent uniquement la rémunération indiciaire, les primes et indemnités, à l’instar de ceux figurant dans le PAP.
 
@@ -5111,7 +4941,6 @@ L’écart important par rapport aux prévisions de flux s’explique essentiell
 Les 7.686 ETPT du programme recouvrent les personnels des écoles d’architecture (action 1) et les emplois implantés dans les DRAC et les SDAP (action 7). Le transfert en gestion de 383 ETPT correspond aux personnels du ministère de l’équipement en fonction au ministère de la culture. Cette opération est effective depuis le transfert des services départementaux de l’architecture et du patrimoine (SDAP) et des écoles d’architectures du périmètre Équipement vers le périmètre Culture. Les emplois et les crédits sont inscrits sur le budget du ministère de la culture, mais les agents concernés continuent à être rémunérés par le ministère de l’équipement et le ministère de la culture rétrocède en fin d’année la consommation de crédits et d’emplois correspondante. Les emplois transférés émargent pour moitié sur l’action 1 (« Soutien au établissements d’enseignement supérieur et insertion professionnelle ») s’agissant des personnels des écoles d’architecture, et pour moitié sur l’action 7 (« Fonctions soutien communes aux trois programmes ») s’agissant des personnels des SDAP. L’écart entre la prévision et la réalisation des ETPT du programme résulte du contexte particulier de la construction budgétaire 2006, caractérisée par l’absence de référence permettant de répartir les emplois au nouveau périmètre de prévision budgétaire que constituent les programmes institués par la LOLF (répartition des contractuels occasionnels ou saisonniers recrutés sur la base de l’article 6 de la loi de 1984, décomposition et ventilation des catégories statutaires d’emploi en filières, etc.). Les écarts constatés s’expliquent également par la vacance constatée au sein des services déconcentrés du ministère (DRAC mais surtout SDAP). Cette sous-consommation des ETPT sur l’action 7 notamment (« fonctions de soutien communes aux trois programmes », action sur laquelle sont décomptés l’intégralité des personnels déconcentrés) est analysée par le ministère de la culture comme un déficit d’attractivité de ces postes. En outre, l’élaboration en mode LOLF de la structure des emplois après le vote de la LFI (contrairement au mode ordonnance 1959 où la structure des emplois était inscrite dans la loi de finances), a entraîné un décalage de plusieurs mois dans toutes les opérations de recrutement de l’année 2006. Cela a eu pour conséquence de déporter sur 2007 une partie des recrutements qui étaient normalement prévus en 2006.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 181 -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -5136,7 +4965,6 @@ Le GVT positif constaté en 2006 a été de 1,9 % (le taux moyen du ministère a
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 86,4 M€, dont 85,9 M€ au titre des fonctionnaires civils (taux 49,9%) et 0,5 M€ au titre des allocations temporaires d’invalidité (taux 0,3%M). En 2006, les crédits consommés au titre des prestations sociales hors famille, qui recouvrent notamment les indemnités de chômage, les congés de longue durée et les congés de fin d’activité, ont représenté 2,1 M€. Par ailleurs, le ministère de la culture a consommé une enveloppe de 0,7 M€ dédiée à l’action sociale ministérielle et interministérielle, qui s’applique de manière transversale à l’ensemble des programmes.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p182-t170 pages=182 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -5165,7 +4993,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 183 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -5210,7 +5037,6 @@ Ces dépenses concernent les sorties d’emplois aidés pour un montant de 0,36 
 La justification au premier euro des crédits destinés aux opérateurs principaux, ainsi que l’explication des écarts constatés, figurent dans la partie opérateurs du RAP.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p184-t150 pages=184 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5249,7 +5075,6 @@ Concernant l’école d’architecture de Nantes, les crédits versés au titre 
 Transferts aux ménages : Ils s'élèvent à 24,44 M€ en AE et en CP. L’écart avec la LFI est de 11,41 M€. Il est dû à une erreur d’imputation des crédits concernant les bourses versées sur crédits déconcentrés, crédits inscrits en LFI en catégorie 64.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 185 -->
 
 <!-- tableau id=p185-t130 pages=185 -->
 - **Titre** : en millions d’euros
@@ -5299,7 +5124,6 @@ Le montant moyen est de 2.488 € et le nombre de boursiers de 9.807. Le montant
 Transferts aux autres collectivités : Les transferts aux autres collectivités s'élèvent à 31,96 M€ en AE et 27,78 M€ en CP. L'écart avec la LFI s'explique par l'exécution en catégorie 61 à hauteur de 11,50 M€ en CP des crédits des bourses des services déconcentrés et par l'exécution en catégorie 63 de crédits d’intervention à hauteur de 14,70 M€ en AE et de 14,46 M€ en CP.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p186-t139 pages=186 -->
 - **Titre** : La répartition des ces crédits est la suivante, en millions d’euros :
@@ -5350,7 +5174,6 @@ Transferts aux autres collectivités : Les transferts aux autres collectivités 
 Ces crédits, exécutés en administration centrale, l'ont été pour partie en catégorie 32 à hauteur de 0,65 M€ en AE et CP conformément aux prévisions, pour l'opération « Image de la culture » pilotée par le CNC, et à hauteur de 0,72 M€ en AE et CP, pour l'opération « Education à l'image » pilotée également par le CNC mais initialement programmée en catégorie 64. Cette question de nomenclature a été tranchée pour 2007 : ces crédits ont été inscrits en catégorie 64.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 187 -->
 
 <!-- tableau id=p187-t150 pages=187 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5401,7 +5224,6 @@ Ces crédits, exécutés en administration centrale, l'ont été pour partie en 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5439,7 +5261,6 @@ Pour mémoire, ces crédits ont vocation à être entièrement décentralisés. 
 Un montant de 32,01 M€ en AE et 34,61 M€ en CP a été réparti sur les 105 écoles nationales de musique, de théâtre et de danse (ENMDT) et les 36 conservatoires nationaux de région (CNR). En subventions de fonctionnement, le montant des crédits déconcentrés exécutés s’élève à 29,17 M€ en AE et 30,28 M€ en CP. En subventions d’investissement, le montant des crédits déconcentrés exécutés s’élève à 2,84 M€ en AE et de 4,33 M€ en CP. On peut citer les principales opérations suivantes en investissement : construction de l’ENM de Mantes-la-Jolie (0,96 M€ en CP), la cité de la musique et de la danse de Strasbourg (0,64 M€ en CP), l’école nationale de musique de Rodez (0,52 M€ en CP), l’auditorium Erik-Satie ENMD de Calais (0,150 M€), la salle de danse à l’ENM de Cachan (0,11 M€ en AE et CP) en catégorie 63 et l’ école nationale de musique de Bourges (2,48 M€ en AE et 0,99 M€ en CP) en catégorie 64.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 189 -->
 
 Les dépenses en catégorie 61 (bourses), non prévues à l’origine, pour 0,03 M€ en AE et CP ont été engagées pour le soutien à l’école de musique associative Amac de Guadeloupe. ACTION n° 04 : Actions spécifiques en faveur des publics
 
@@ -5479,7 +5300,6 @@ Non prévues sur ce type de crédits à l’origine, les dépenses de numérisat
 En LFI 2006, les crédits de la Cité nationale de l’histoire de l’immigration (CNHI) en catégorie 51 se montent à 3 M€ en AE et 0 M€ en CP. Ils ont été abondés en cours de gestion de 0,75 M€ en AE (exercice 2006) et en CP (par anticipation) au titre d’un avenant à la convention de mandat de travaux de l’EMOC et de 1,5 M€ en CP du fait d’une sous-budgétisation relevée et réglée par anticipation sur 2007. Par ailleurs, 1 M€ en CP ont été versés au titre du règlement des études. D’autre part, une opération à hauteur de 3,36 M€ a été engagée, en AE uniquement, au titre du Centre européen en musique de chambre de Fontainebleau (DRAC Île-de-France). Sur cette catégorie ont été réglées également des dépenses de numérisation.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p190-t150 pages=190 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5530,7 +5350,6 @@ Transferts aux autres collectivités  : Les crédits exécutés en catégorie 64
 Les différences qu’on remarque sur cette action entre dotation et consommation tiennent principalement au transfert de la Dotation générale de décentralisation (DGD) - pesant pour 28,57 % de la dotation initiale en AE et 25,84 % en CP -et à des mouvements de fongibilités entre actions, notamment en direction de l'action 4.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 191 -->
 
 La catégorie 31 n’était pas prévue en LFI 2006 mais des dépenses en services déconcentrés ont été effectuées à hauteur de 0,008M€ en AE et CP pour le fonctionnement d’observatoires culturels.
 
@@ -5547,7 +5366,6 @@ La catégorie 31 n’était pas prévue en LFI 2006 mais des dépenses en servic
 Transferts aux collectivités territoriales : Les crédits au titre de la DGD Corse, inscrits en LFI sur l’action 5, ont été transférés en cours de gestion sur le budget du ministère de l’intérieur pour un montant de 9, 77 M€ en AE et en CP. Pour plus de lisibilité sur la politique menée en matière territoriale, les autres dépenses imputées sur cette catégorie sont justifiées ci dessous avec les dépenses imputées sur la catégorie 64. Elles recouvrent des subventions pour l’aide aux politiques du cinéma avec les communes « Cinéville : un été au ciné », politique du livre (conventions d’aide à l’emploi livre, développement de la lecture publique, mise en réseau de bibliothèques), politique d’actions dans les quartiers. Elles financent également les conventions de développement culturel, l’aide à l’accueil en résidence de création (danse, écriture, théâtre…). Transferts aux autres collectivités : Les crédits exécutés s'élèvent à 18,98 M€ en AE et 20,84 M€ en CP et comprennent les crédits exécutés en catégorie 63 et 64. Les crédits centraux : 1,02 M€ en AE et 0,93 M€ en CP Les territoires d'outre-mer bénéficient d'un appui particulier - qui s'ajoute aux crédits déconcentrés  gérés par les Directions régionales des affaires culturelles- dans le cadre d'un fonds d'intervention spécifique pour la circulation des artistes, cofinancé par le ministère de l'outre-mer. Les crédits du fonds outre-mer ont bénéficié à 4 associations, 2 festivals, un centre de danse, 1 compagnie et le GREC, soit une subvention moyenne par organisme de 0,043 M€. Les crédits restants ont bénéficié à des acteurs nationaux des politiques territoriales. Les crédits déconcentrés : 17,96 M€ en AE et 19,91 M€ en CP
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p192-t144 pages=192 -->
 - **Titre** : Ils se répartissent de la façon suivante, en millions d’euros :
@@ -5594,7 +5412,6 @@ Subvention pour charge de service public : Les dépenses sur cette catégorie so
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 193 -->
 
 <!-- tableau id=p193-t150 pages=193 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5619,7 +5436,6 @@ Transferts aux autres collectivités : L’amendement du Gouvernement au titre d
 \1. En 2006, le ministère a consacré 4,69 M€ en AE et 4,72 M€ en CP à l’accueil et à la formation des artistes, des professionnels et d'élèves étrangers. L’année 2006 a été marquée par plusieurs manifestations d’envergure, comme le festival Francofffonies, festival francophone en France, le festival Corée au cœur, et le festival Tout à fait thaï, festival culturel thaïlandais en France. L’association Cultures France, anciennement AFAA, est chargée de mettre en œuvre pour le compte du ministère de la Culture et pour le compte du ministère des Affaires étrangères ces manifestations ; elle a reçu pour cette action une subvention de 2.75 M € D’autres opérateurs sont impliqués dans la promotion des cultures étrangères en France : l’Office National de Diffusion Artistique, la Maison des Cultures du Monde (MCM) qui organise chaque année le Festival de l’Imaginaire pour lequel le ministère a alloué une subvention de 0,92M €. Le ministère de la Culture a poursuivi les programmes destinés à accueillir des professionnels de la culture. Ainsi, le programme « Profession culture » a permis d'accueillir en 2006, près de 40 professionnels  pour une durée moyenne de trois mois, dans quatorze institutions culturelles. Le ministère a consacré 0,15 M € à ce programme. Le ministère a  également subventionné la Maison des Cultures du Monde à hauteur de 1,1 M€ pour mettre en œuvre des programmes de formation plus courts, dédiés à une problématique professionnelle particulière (séminaire européen de jeunes conservateurs) ou généralistes (programme Courants d’automne multi-thématique). L’année 2006 a été  marquée par l’organisation d’un séminaire de coopération culturelle franco-allemand organisé à Paris et à Berlin. Enfin, des voyages bilingues ont été également organisés aux Etats-Unis, en Afrique du Sud et à Taïwan. Ce sont, en 2006, 183 stagiaires venus de tous les continents qui ont été accueillis par la Maison des Cultures du Monde.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Enfin, il convient de citer les nombreuses résidences d’artistes qui sont implantées dans tous les régions de France. Le ministère de la Culture a soutenu plus particulièrement l’Association des centres culturels de rencontre, en 2006, en lui versant une subvention de 0,10 M €. La Cité internationale des arts, la cité internationale universitaire de Paris concourent également à cette mission. 2. Le ministère de la Culture a consacré 6,42 M€ en AE et 6,41 M€ en CP à la promotion de la création et des industries culturelles françaises à l'étranger. Il accompagne la promotion de la culture française à l’étranger, en liaison avec le ministère des Affaires étrangères, en subventionnant  l’opérateur Cultures France, déjà mentionné, mais aussi d’autres opérateurs tels le Bureau export de la musique française et l’Association française des architectes à l’export. 0,65 M € ont été consacrés au  développement de réseaux professionnels (ICOMOS, Union internationale de la marionnette, Union des théâtres de l’Europe…) et 0,11 M € à la participation d’instances multilatérales (Agence internationale de la francophonie, Unesco), ou à de la coopération bilatérale (accord franco-canadien sur les musées, architectes de l’urgence). Enfin, il convient de mentionner l’organisation de « Séminaires Malraux », organisés avec les postes diplomatiques, rencontres organisées sur des thèmes proposés par les autorités des pays invitants. Deux séminaires ont été organisés en 2006 : un en Roumanie (fonds structurels) et un à Taïwan. ACTION n° 07 : Fonctions soutien communes aux trois programmes
 
@@ -5645,7 +5461,6 @@ Enfin, il convient de citer les nombreuses résidences d’artistes qui sont imp
 Les dépenses de fonctionnement se sont élevées à 70,62 € en AE et 65,56 € en CP, soit une consommation inférieure de 7,59 M€ en AE et 12,65 M€ en CP aux crédits de la LFI.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 195 -->
 
 Dépenses de fonctionnement courant : En 2006, le budget de fonctionnement du ministère s’élève à 68,25 M€ en AE et 63,24 M€ en CP, soit une consommation des AE conforme au PAP 2006 et 5,26 M€ de moins en CP que dans le PAP 2006. Cet écart constaté entre la LFI et la consommation est principalement dû à la régulation budgétaire. Afin de préserver les actions de politique culturelle, le ministère a choisi de faire porter une grande part de l’annulation de LFR sur les fonctions soutien. Cependant, cette forte contrainte qui a pesé sur les crédits de fonctionnement centraux et les crédits informatiques compromet les capacités de modernisation à moyen terme du ministère sur des sujets stratégiques comme la réforme de la fonction achat ou l’amélioration des systèmes d’information qui nécessitent un fort investissement au départ.
 
@@ -5667,7 +5482,6 @@ Dépenses de fonctionnement courant : En 2006, le budget de fonctionnement du mi
 Les dépenses des services déconcentrés : Les dépenses de fonctionnement du Service national des travaux s’élèvent à 0,23 M€ en AE = CP. Les dépenses de fonctionnement courant des DRAC s’élèvent à 21,18 M€ en AE et 21,52 M€ en CP. La catégorie 31 des DRAC a été abondée en cours de gestion à hauteur de 1,3 M€ en AE et CP. Les dépenses de fonctionnement courant des SDAP s’élèvent à 5,05 M€ en AE et CP, soit une exécution conforme à la prévision indiquée dans le PAP 2006. Les dépenses en administration centrale : Les dépenses informatiques et de téléphonie se sont élevées à 10,67 M€ en AE et 8,59 M€ en CP. L’écart avec les prévisions inscrites au PAP 2006 s’explique principalement par : Une mauvaise imputation de certaines dépenses informatiques dans le PAP 2006. En effet, les dépenses informatiques du titre 5 qui se sont élevées à 4,17 M€ en AE et 2,43 M€ en CP étaient inscrites à tort dans les dépenses de fonctionnement dans le PAP 2006. Les annulations de LFR qui ont pesé à hauteur de 2,5 M€ sur les dépenses de fonctionnement informatiques. Compte tenu de ces éléments de précision, les dépenses de fonctionnement informatique peuvent être ventilées de la façon suivante : 1,47 M€ en AE et 0,95 M€ en CP au titre des applications métiers ; 2,99 M€ en AE et 2,64 M€ en CP au titre des applications de gestion ; 6,21 M€ en AE et 4,99 M€ en CP au titre des infrastructures. Les dépenses de formation se sont élevées à 2,49 M€ en AE et en CP.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les dépenses d’action sociale s’élèvent à 4,57 M€ en AE et CP. Le montant des dépenses d’action sociale est plus élevé que les prévisions inscrites dans le PAP 2006. Cette situation s’explique par : 0,4 M€ de reports de 2005 vers 2006 ; 0,35 M€ qui sont venus abonder le titre 3 pour des dépenses initialement mal imputées en titre 2 ; 0,5 M€ de dotation supplémentaire accordée par le ministère aux dépenses d’action sociale. Il s’agit là d’une volonté forte du ministère de rattraper son retard en matière de logements sociaux. Les dépenses de communication se sont élevées à 5,27 M€ en AE = CP. Ces crédits ont permis de financer la communication d’opérations récurrentes telles que les Journées du patrimoine, la Nuit des musées ou la Fête de la musique. Des crédits supplémentaires ont été redéployés vers le budget de communication afin de financer des opérations qui n’étaient pas prévues au PAP 2006 telles que l’exposition La Force de l’Art et la manifestation RUE au Grand Palais. Les dépenses liées aux crédits d’étude se sont élevées à 1,85 M€ en AE et 1,19 M€ en CP, soit une consommation de CP proche de la prévision inscrite au PAP 2006. Les dépenses de fonctionnement d’administration centrale autres que celle des services précités s’élèvent à 16,94 M€ en AE et 14,33 M€ en CP. Elles comprennent les dépenses pour frais de justice pour 0,36 M€ et les dépenses de fonctionnement en centrale à hauteur de 16,58 en AE et 13,97 M€ en CP (dépenses de matériel, fournitures, locaux, entretien, achat de véhicule et gardiennage). L’exécution en CP est proche de la prévision inscrite au PAP 2006. Subventions pour charges de service public : Le montant de la subvention pour charge de service public versée à l’EMOC s’est élevée à 2,37 € en AE et 2,32 en CP, soit 6,75 M€ en AE et 6,81 M€ en CP de moins que dans le PAP 2006. Ces crédits ont principalement fait l’objet d’un décret de virement à hauteur de 5,77 M€ : 4,86 M€ ont été transférés sur l’action 1 du programme 131 afin de permettre le financement de la troisième travée de la Grande Halle de la Villette. Ces travaux sont financés depuis le fonds de roulement de l’EPPV qui se trouvait en gestion à l’EMOC sur le programme 224. Or la maîtrise d’ouvrage des travaux sur la troisième travée a été confiée à l’EPPGHV sur le programme 131, ce qui a entraîné le transfert du fonds de roulement de l’EPPV de l’action 7 du programme 224 vers l’action 1 sur programme 131. 0,91 M€ ont été transférés sur l’action 3 du programme 175 afin de permettre aux Galeries Nationales du Grand Palais de régler les frais d’occupation d’une aile du Grand Palais prévue dans la convention d’occupation passée entre la RMN et l’EMOC. Par ailleurs, l’EMOC a subi une annulation de près de 1 M€ au titre de la régulation.
 
@@ -5683,7 +5497,6 @@ Les dépenses d’action sociale s’élèvent à 4,57 M€ en AE et CP. Le mont
 Le total des dépenses d’investissement sur l’action 7 s’élève à 16,52 M€ en AE et 18,11 M€ en CP, soit une soit une consommation supérieure de 8,64 M€ en AE et 6,91 M€ en CP aux crédits de la LFI. La dépense se ventile de la manière suivante : 1,05 M€ en AE ont été versés à l’EMOC pour la fin de l’opération sur l’immeuble des Bons Enfants ;
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 197 -->
 
 1,23 M€ en AE et 0,15 M€ en CP ont été dépensés par le SNT pour les travaux d’aménagement effectués sur le Palais Royal. Le faible niveau de CP mandatés par rapport à la prévision s’explique par des retards pris sur les travaux du fait des difficultés à planifier de tels travaux sur un site occupé ; 5,76 M€ en AE et 14,05 M€ en CP de dépense d’investissement en DRAC. Ces crédits ont permis pour l’essentiel de finir les travaux de rénovation sur plusieurs DRAC et SDAP dont les bâtiments sont en très mauvais état ou présentent des risques en matière de sécurité ; 4,1 M€ en AE et 2,43 M€ en CP de dépenses d’investissements informatiques : c’est le cas, par exemple, du développement du logiciel ministériel AGREGEE qui est l’outil de mise en réseau des services régionaux, départementaux et centraux pour la gestion des monuments historiques. Ces investissements informatiques ont été présentés par erreur en dépenses de fonctionnement courant dans le PAP 2006. 4,38 M€ en AE et 1,48 M€ en CP de travaux divers d’entretien.
 
@@ -5698,7 +5511,6 @@ Le total des dépenses d’investissement sur l’action 7 s’élève à 16,52 
 Le titre 6 de l’action 7 du programme 224 a été essentiellement fongibilisé vers d’autres titres ou actions, des crédits d’intervention ayant été imputés à tort sur l’action 7 lors du changement de nomenclature entre l’ordonnance de 1959 et la LOLF. Ces crédits ont permis notamment d’abonder le titre 5 pour financer les travaux d’investissement des écoles d’architecture (action 224.1) ou des DRAC (action 224.7). Dans une moindre mesure, ils ont abondé les crédits de fonctionnement des DRAC pour compenser la mesure de gel de 5 % imputée sur chaque DRAC en début d’année.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -5726,7 +5538,6 @@ Le titre 6 de l’action 7 du programme 224 a été essentiellement fongibilisé
 Précisions méthodologiques : La réalisation 2006 des ETPT du programme (7 686 ETPT) s’entend après transfert en gestion des 383 emplois Equipement (soit une consommation de 8 069 ETPT avant transfert pour le programme). S’agissant des emplois rémunérés par les opérateurs hors plafond d’emplois du ministère, il faut préciser qu’avant la mise en place de la LOLF, les opérateurs disposaient d’un plafond d’emplois décompté en assises budgétaires pour les seuls permanents. Les non-permanents faisaient l’objet d’un suivi uniquement en crédits. Lors de la rédaction du PAP 2006, les opérateurs n’avaient pas tous achevé le travail de conversion et de décompte en ETPT des personnels permanents et non-permanents. C’était le cas notamment pour les écoles d’architecture (voir présentation spécifique ci-après). Pour l’essentiel, c’est ce qui explique l’écart constaté entre la prévision 2006 et l’exécution 2006.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 199 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -5745,7 +5556,6 @@ Les conservatoires nationaux supérieurs de musique et de danse (CNSMD) de Paris
 - s'y ajoute, spécifiquement au Conservatoire de Lyon, la nécessité de conforter les enseignements, tout en les adaptant à l'approche de nouveaux publics et spécifiquement au Conservatoire de Paris, le développement des activités de recherche et la mise en œuvre d’une politique de communication interne et externe.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p200-t150 pages=200 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5789,7 +5599,6 @@ Lors de la rédaction de ce document, les comptes financiers 2006 qui présenten
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 201 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -5808,7 +5617,6 @@ Les Écoles d’art sont rattachées l’action 1 « Soutien aux établissements
 A l’exception de l’ENSCI, établissement public à caractère industriel et commercial, les Écoles nationales supérieures d’art sont des établissements publics à caractère administratif.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2006 -->
 
 L’École d’Arles et l’École nationale supérieure des arts décoratifs ont signé un contrat de performance triennal. Le processus de contractualisation est en cours pour les autres. Le contrat de performance d'Arles, validé en mars 2006, vise trois objectifs spécifiques en plus des objectifs du PAP: renforcer le potentiel pédagogique de l 'école (avec notamment la volonté d'étendre les locaux à d'anciens ateliers de la SNCF en lien avec les rencontres de la photographie d'Arles), développer la recherche dans le domaine photographique (cible de 10 séminaires de recherche) et développer les activités de l'école vers de nouveaux publics (cours du soir et formation continue pour étudiants/adultes et participation de jeunes publics à des ateliers de sensibilisation). Le contrat de l'ENSAD, décline largement les objectifs du PAP (améliorer l'insertion professionnelle, notamment par la généralisation des stages, adapter le cursus aux normes européennes et obtenir la reconnaissance des diplômes, avec l'obtention du grade master, optimiser les moyens). Pour les autres écoles, les lignes directrices des contrats en cours d'élaboration sont les suivantes:
 
@@ -5839,7 +5647,6 @@ La ligne « transferts ou dotations » correspond au montant des bourses sociale
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 203 -->
 
 <!-- tableau id=p203-t166 pages=203 -->
 - **Titre** : DÉPENSES DE L’OPÉRATEUR
@@ -5873,7 +5680,6 @@ S’agissant des emplois rémunérés par l’opérateur hors plafond d’emploi
 Les principaux écarts entre le prévisionnel (prévision initiale) et le réalisé (dernière prévision) s’expliquent : -les mesures de régulation - au niveau des subventions par l’attribution d’une subvention d’investissement à l’École d’art de Bourges pour des travaux urgents de mise en sécurité du bâtiment
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2006 -->
 
 - au niveau des ressources propres par une augmentation imputable à la signature de conventions de partenariat (pédagogiques et industrielles) pour l’ENSCI et par une aide à l’ENSBA pour la réimplantation de son atelier de forge et de taille directe à Saint-Ouen - au niveau des dépenses par des dépenses d’investissement liés à d’importants travaux de rénovation de l'accueil de l'ENSCI et par l'ensemble des reports de crédits 2005 intervenus entre le budget primitif et la dernière décision modificative. ECOLES D’ARCHITECTURE
 
@@ -5908,7 +5714,6 @@ Dans le cadre de l’harmonisation européenne des cursus, les études d’archi
 - un troisième cycle d’une durée de trois ans conduisant au doctorat d’architecture conférant le grade de docteur, qui, par sa création, permet aujourd’hui la pleine et entière reconnaissance de l’enseignement de l’architecture dans l’enseignement supérieur français. D’autre part, sont créés en post-diplôme d’État d’architecte au sein des écoles d’architecture qui seules les délivrent, des diplômes de spécialisation et d’approfondissement, diplômes nationaux de l’enseignement supérieur, et une habilitation de l’architecte diplômé d’État à exercer en son nom propre la maîtrise d’œuvre qui permet à l’architecte diplômé d’État d’endosser les responsabilités liées à la maîtrise d’œuvre au sens de la loi de 1977 sur l’architecture. Le premier cycle est ouvert, en formation initiale, aux candidats titulaires du baccalauréat et à ceux qui justifient soit d’une attestation de succès à un diplôme d’accès aux études universitaires, soit de la validation de leurs études, d’expériences professionnelles ou acquis personnels en vue de l’accès à ce niveau. Le deuxième cycle est ouvert, en formation initiale, aux étudiants qui justifient soit du diplôme d’études en architecture, soit de la validation de leurs études, d’expériences professionnelles ou acquis personnels en vue de l’accès à ce niveau.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 205 -->
 
 Le troisième cycle est ouvert ou titulaire du diplôme d’État d’architecte ou d’un diplôme reconnu équivalent accompagné d’un DEA ou d’un master de recherche. Tout étudiant remplissant les conditions prévues est libre de s’inscrire dans l’école d’architecture de son choix, dans la limite de la capacité d’accueil de cet établissement. Le diplôme d’études en architecture, le diplôme d’État d’architecte, le doctorat en architecture ainsi que les diplômes de spécialisations et d’approfondissement sont délivrés par les écoles d’architecture habilitées à cet effet pour une durée déterminée renouvelable par arrêté des ministres chargés de l’architecture et de l’enseignement supérieur. L’habilitation de l’architecte diplômé d’État à exercer en son nom propre la maîtrise d’œuvre est délivré par les écoles d’architecture habilitées à cet effet pour une durée déterminée renouvelable par arrêté du seul ministre chargé de l’architecture. Enfin, les écoles d’architecture peuvent être habilitées par le ministre chargé de l’enseignement supérieur, à délivrer, seules ou conjointement avec des EPCSCP (établissements publics à caractère scientifique, culturel et professionnel), des diplômes nationaux de 2ème cycle “ de type universitaire ” dans les domaines de l’architecture. A la rentrée 2006, toutes les écoles d’architecture avaient mis en place le premier cycle (licence) et le deuxième cycle (master) d’étude selon les normes européennes. La plus grande partie est engagée dans la HMO. Le troisième cycle, quant à lui, est mis en place de façon différenciée en fonction de l’historique propre à chaque école, les liens créés avec les pôles universitaires avoisinants et des logiques territoriales favorisant les synergies. En 2005-2006, les vingt écoles d’architecture ont accueilli 19 908 étudiants dont 18 670 en formation initiale (8 470 en premier cycle ; 4 144 en deuxième cycle et 6 056 en troisième cycle), 664 en formations de spécialisation et 174 stagiaires en formation continue diplômante.
 
@@ -5939,7 +5744,6 @@ Comme les autres établissements publics du ministère, les Écoles d’architec
 La ligne « transferts ou dotations » correspond au montant des bourses sociales des étudiants.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p206-t154 pages=206 -->
 - **Titre** : RESSOURCES DE L’OPÉRATEUR
@@ -5974,12 +5778,10 @@ Lors de la rédaction de ce document, les comptes financiers 2006 qui présenten
 Précision méthodologique S’agissant des emplois rémunérés par l’opérateur hors plafond d’emplois du ministère, il faut préciser qu’avant la mise en place de la LOLF les opérateurs disposaient d’un plafond d’emploi décompté en assises budgétaires pour les seuls permanents. Les non permanents faisaient l’objet d’un suivi uniquement en crédits. Depuis 2006, les vingt écoles d’architecture sont donc engagées dans le travail d’élaboration d’un plafond global décomptant en ETPT les permanents et non permanents (en particulier les vacataires enseignants). Ce travail n’était pas achevé lors de la rédaction du PAP 2007. Aussi, pour la prévision 2006, c’est une estimation en personnes physiques qui a été inscrite (1095). Pour la réalisation 2006, les données sont disponibles pour quinze des vingt écoles d’architecture. Le nombre indiqué est donc également une estimation pour les vingt écoles d’architecture (644) mais plus précise car exprimée en ETPT. Analyse des écarts
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 207 -->
 
 Au-delà du point méthodologique, la réalisation des emplois par rapport au plafond est toujours inférieure du fait de la vacance frictionnelle (délais de recrutement, turnover…). S’agissant des crédits, l’écart entre la prévision de subvention et sa réalisation s’explique essentiellement par les mesures de régulation, des mouvements de fongibilité de la catégorie 51 prévus pour l’investissement vers la catégorie 32 afin de soutenir les Écoles d’architecture dans leur budget de fonctionnement afin de leur permettre de poursuivre la mise en œuvre de la réforme européenne du cursus pédagogique (Licence-Master-Doctorat). Les projets d’investissement ont donc été ralentis ou provisoirement reportés. En dépenses, les traditionnels reports de crédits d’une année sur l’autre expliquent la variation en fonctionnement et en investissement.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6060,7 +5862,6 @@ Fonctions soutien communes aux trois programmes
 ## POLITIQUES D’EQUIPEMENT
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 209 -->
 
 <!-- tableau id=p209-t184 pages=209 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -6099,7 +5900,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Les mêmes règles de déversement ont été appliquées sur la LFI et son exécution. Ainsi, une partie de l’action  « fonctions soutien communes aux trois programmes » est déversée en interne sur les autres actions du programme « Transmission des savoirs et démocratisation de la culture ».La totalité des crédits contenus dans l’action « fonctions soutien communes aux trois programmes » a vocation à permettre la réalisation des projets et des politiques du ministère de la culture. Ces dépenses n’ont pas de fin en soi. Leur ventilation sur l’ensemble des actions de la mission culture est donc nécessaire afin de mieux appréhender la dépense complète des actions. Pour ce faire, le ministère de la culture a déterminé trois grandes clés de répartition (affinées selon les besoins et les dépenses à ventiler): au prorata du poids direct des actions  ; au prorata des effectifs ; directement sur l’action concernée.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2006 -->
 
 1 - Les dépenses de rémunérations : Les rémunérations ont été ventilées depuis l’action soutien du programme « Transmission des savoirs et démocratisation de la culture » sur l’ensemble des actions de la mission Culture, hors action acquisitions et enrichissement des collections publiques (cf. analyse des coûts du programme Patrimoines) au prorata des effectifs par action (ETPT hors Budget civil de recherche et de développement). L'ensemble des calculs réalisés au titre de la mission Culture a été fait hors crédits BCRD, en effet, la totalité de ces crédits concerne le programme 186 « Recherche culturelle et culture scientifique » de la mission « Recherche et enseignement supérieur ». Or, le ministère, à ce stade, compte tenu de la faiblesse relative des sommes en jeu et en conformité avec l’avis du CIAP sur le sujet, ne procéde à aucun déversement a posteriori entre la mission Culture et la mission Recherche culturelle et culture scientifique. Dans la perspective d’une analyse des coûts plus fine et pertinente, un travail a été mené cette année par le ministère de la culture et de la communication afin de décompter les effectifs des DRAC pour chaque action. Les ventilations a posteriori prennent donc en compte, pour le programme « Transmission des savoirs et démocratisation de la culture », à la fois les effectifs directs mais aussi les effectifs déconcentrés. Par ailleurs, suite à la construction du PLF 2007 et aux changements budgétaires décidés, 16 ETP imputés au PLF 2006 sur l’action « fonctions soutien communes aux trois programmes», ont été ventilés, en raison de leur activité réelle et principale sur l’action « action culturelle internationale ». Cette ventilation a été prise en compte tant dans les clés de répartition basées sur les effectifs que dans la ventilation de la masse salariale de l’action « fonctions soutien communes aux trois programmes». Ces agents appartenant très majoritairement à la filière administrative, le montant déversé se base sur le coût moyen par agent de la filière administrative. 2- Les dépenses de fonctionnement :
 
@@ -6129,7 +5929,6 @@ Les mêmes règles de déversement ont été appliquées sur la LFI et son exéc
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 211 -->
 
 <!-- tableau id=p211-t113 pages=211 -->
 |  |  |
@@ -6147,7 +5946,6 @@ Afin que l’analyse soit plus pertinente, les résultats étudiés ici sont à 
 -l’action « soutien aux établissements d’enseignement supérieur et insertion professionnelle » passe d’environ 39% en dépenses directes à 72% du programme en dépenses complètes, soit une augmentation en part relative de 85%, cette action pèse désormais près de 15% de la mission Culture ; - les actions « soutien  à l’éducation artistique», « soutien aux établissements d’enseignement spécialisé », « actions spécifiques en faveur des publics », « actions spécifiques en faveur de l’aménagement du territoire» et « action culturelle internationale » représentent chacune entre 2 à 4% du programme en dépenses directes et entre 4 à 7% en dépenses complètes ; - enfin, l’action « fonctions soutien communes aux trois programmes», qui représentait 44% du programme en dépenses directes, est entièrement vidée en dépenses complètes. Par ailleurs, le déversement de nombreux postes de fonctions de soutien ou de services polyvalents au prorata des effectifs entraîne mécaniquement une re-distribution des « coûts » vers les actions fortement consommatrices en effectifs. C’est le cas de l’action « Soutien aux établissements d’enseignement supérieur et insertion professionnelle », qui comprend notamment l’ensemble des personnels des écoles d’art et d’architecture (environ 1800 ETPT culture au total sur l’action). Sur le programme « Transmission des savoirs et démocratisation de la culture », le poids des dépenses de personnel au sein du programme passe de 46% en dépenses directes à 30% en dépenses complètes, en intégrant notamment transfert en gestion des crédits de rémunérations des personnels du ministère de l’équipement contribuant à la mission « culture » (écoles d'architecture).  Le poids des dépenses de personnel du programme « Transmission des savoirs et démocratisation de la culture » se répartit donc à environ 97,5% sur l’action relative à l’enseignement supérieur et insertion professionnelle (contre environ 30% avant déversements) ; les autres actions restant de facto très marginales.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2006 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6182,7 +5980,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Dans un souci de simplicité et de fiabilité des données, le ministère de la culture a choisi d’adopter les mêmes règles de déversement (modalités et clés de répartition) que celles utilisées pour la détermination des dépenses complètes. Ainsi, respectant les méthodes générales appliquées en dépenses, les sous-actions immobilier, clos et couvert, documentation, informatique, formation, fonctions logistiques et sociales et les rémunérations ont été ventilées au prorata des effectifs globaux par action. Les sous-actions juridique, communication, études et les coûts relatifs au fonctionnement de l’EPMOTC ont été ventilés au prorata des coûts comptables directs par action
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2006 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 213 -->
 
 Les coûts qui n’ont pas pour origine une opération budgétaire ont ainsi, au même titre que les dépenses, été imputées sur les actions en fonction de leur destination, ou ventilées depuis l’actions fonctions de soutien en utilisant les mêmes clés de répartition que pour les dépenses. Le périmètre des coûts directs du programme comprend les charges de fonctionnement (y compris les charges de personnel et les subventions pour charges de service public), les charges d’intervention ainsi que les opérations de fin d’exercice (dotations aux amortissements et aux provisions, charges à payer, charges constatées d’avance…). Afin de travailler sur des bases fiables, les retraitements suivants ont été opérés :
 
@@ -6203,6 +6000,5 @@ L’analyse des écarts entre les dépenses directes et les coûts directs ne r�
 - enfin, l’action « fonctions soutien communes aux trois programmes», qui représentait environ 44% du programme en coûts directs, est entièrement vidée en coûts complets.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2006 -->
 
 Par ailleurs, le déversement de nombreux postes de fonctions de soutien ou de services polyvalents au prorata des effectifs entraîne mécaniquement une re-distribution des coûts vers les actions fortement consommatrices en effectifs. C’est le cas de l’action « soutien aux établissements d’enseignement supérieur et insertion professionnelle », qui comprend notamment l’ensemble des personnels des écoles d’art et d’architecture (environ 1800 ETPT culture au total sur l’action).

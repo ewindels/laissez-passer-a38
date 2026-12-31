@@ -54,7 +54,6 @@ M. Gabriel Attal, Mme Aurore Bergé, M. Pascal Bois, Mme Anne Brugnera, Mme Cél
 Président : M. Pierre-Yves Bournazel ; Rapporteure : Mme Aurore Bergé
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages AVANT-PROPOS DU PRÉSIDENT ....................................................................... — p. 7
@@ -78,7 +77,6 @@ Président : M. Pierre-Yves Bournazel ; Rapporteure : Mme Aurore Bergé
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
         - b. La possible diminution du rendement de la contribution à l’audiovisuel public .... — p. 56
@@ -108,7 +106,6 @@ Président : M. Pierre-Yves Bournazel ; Rapporteure : Mme Aurore Bergé
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
     - 2. L’extension des quotas audiovisuels aux services de médias audiovisuels à la demande étrangers : une évolution indispensable .................................................. — p. 99
@@ -120,7 +117,6 @@ Président : M. Pierre-Yves Bournazel ; Rapporteure : Mme Aurore Bergé
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # AVANT-PROPOS DU PRÉSIDENT
 
@@ -137,7 +133,6 @@ Loin de souhaiter l’adoption d’une posture défensive qui reviendrait à nie
 Pour réduire cette asymétrie, deux voies d’action doivent être privilégiées : d’une part, assouplir la réglementation applicable aux acteurs historiques ;
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 d’autre part, imposer des règles nouvelles aux acteurs du numérique qui jouent un rôle dans l’écosystème audiovisuel.
 
@@ -154,7 +149,6 @@ Dans le domaine de la radio, les quotas de diffusion apparaissent désormais ina
 Dans le domaine publicitaire également, les règles pourraient être assouplies, notamment en ce qui concerne la coupure des œuvres cinématographiques, chaque éditeur assumant l’entière responsabilité de ses choix dans ce domaine. Ainsi, l’ouverture d’une troisième coupure publicitaire présenterait un intérêt pour éviter une uniformisation des formats de fiction et inciter à une plus large diffusion des œuvres cinématographiques de longue durée. En ce qui concerne la publicité à la radio, l’allégement significatif des mentions légales obligatoires pourrait être une mesure pragmatique. En effet, cet allégement, sous certaines conditions, permettrait de tirer la croissance des revenus publicitaires des radios privées sans pour autant porter atteinte à la protection des consommateurs.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 L’allégement normatif nécessite également de privilégier, toutes les fois que cela est possible, une forme d’autorégulation. Le partage de la valeur entre éditeurs et producteurs, qui emprunte déjà, pour partie, la voie des accords interprofessionnels, devrait faire l’objet d’une réglementation allégée au profit d’une autorégulation encadrée qui a déjà fait ses preuves.
 
@@ -165,7 +159,6 @@ L’enjeu de la réforme à venir de la loi audiovisuelle réside également dan
 De telles évolutions nécessitent, en conséquence, de repenser le rôle des autorités de régulation qui interviennent dans ce champ. Des synergies plus grandes pourraient voir le jour entre le Conseil supérieur de l’audiovisuel (CSA) et l’Autorité de régulation des communications électroniques et des postes (ARCEP), tandis qu’un rapprochement institutionnel pourrait être envisagé entre le CSA et la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI). L’action publique dans le domaine du piratage doit également être rénovée pour permettre d’endiguer un phénomène que l’essor de la vidéo à la demande n’est pas réellement parvenu à freiner. Trop longtemps, les ayants droit ont dû se battre seuls contre l’hydre du piratage anonyme. Il est également nécessaire de réaffirmer avec force que sans la protection du droit d’auteur, c’est la création elle-même qui est menacée. L’autorité de régulation des contenus audiovisuels devra être dotée de pouvoirs d’investigation plus importants à l’égard des nouveaux acteurs, pour assurer une parfaite application de la loi.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Enfin, une place particulière et forte mérite d’être faite au service public de l’audiovisuel parce qu’il est porteur d’enjeux supplémentaires. Une réflexion sur sa transformation doit être menée dans la perspective d’un double mouvement : celui de la mutation profonde de son environnement au même titre que les acteurs privés du secteur ; celui de la nécessaire réforme de l’État dans laquelle il ne peut manquer de s’inscrire. Cette double exigence implique de réinterroger notre audiovisuel public en tant que modèle. C’est-à-dire de redonner du sens à ses missions, de moderniser son organisation et de définir ensuite le mode de financement qui en découle.
 
@@ -176,7 +169,6 @@ Dans cette perspective, l’objectif de clarification de l’identité des chaî
 Par ailleurs, si l’on considère que le service public de l’audiovisuel doit se montrer plus différenciant et prescripteur, il est nécessaire d’intégrer davantage une dimension qualitative dans la mesure de l’audience, notamment à travers des indicateurs de satisfaction et la prise en compte de la consommation délinéarisée, afin d’évaluer plus finement s’il remplit ses objectifs d’intérêt général.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 L’ambition de différenciation du service public doit enfin se traduire par un contrat d’objectifs et de moyens (COM) plus exigeant en matière de diversité d’exposition des œuvres culturelles, et singulièrement de nouveautés. Cette exigence de différenciation passe par un effort d’éditorialisation du cinéma, de la création musicale et du spectacle vivant. À titre d’exemple, en matière de cinéma, l’absence d’une émission de grande écoute permettant de contextualiser un film, de faire la pédagogie de l’histoire du 7ème art et de faire découvrir des artistes constitue un manque pour France Télévisions.
 
@@ -189,7 +181,6 @@ Quel financement ? La légitimité d’un service public audiovisuel repose sur 
 La transformation numérique de France Télévisions et de Radio France, la création d’un média global et la qualité des contenus sont les conditions de l’attractivité dans un contexte d’hyper concurrence face à des acteurs mondiaux et une abondance de l’offre, ce qui implique une forte capacité d’investissement à court et moyen terme, afin de ne pas prendre un retard préjudiciable. Le cabinet Roland Berger estime ainsi, dans son étude « Pour une réforme 4.0 de l’audiovisuel public », le besoin d’investissement à 500 millions d’euros, dont 350 millions pour la création de contenus, 100 millions pour la recherche et développement et la transformation numérique.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Dans le même temps, le service public de l’audiovisuel ne peut être exempté de l’effort budgétaire et des économies de fonctionnement engagés par l’État. La trajectoire du plan d’économies de 190 millions d’euros d’ici 2022 s’avère ainsi nécessaire. À cette trajectoire d’économies s’ajoutent les baisses successives de dotations à France Télévisions et Radio France au fil des lois de finances, ainsi que la perte cumulée de 400 millions d’euros qu’a représenté la suppression de la publicité après 20 heures. L’absence de vision pluriannuelle du niveau de ressources n’apparaît pas de nature à faciliter une planification ambitieuse des programmes et une gestion financière cohérente.
 
@@ -198,7 +189,6 @@ Dans ce contexte, comment concilier nécessité d’investissements conséquents
 Le service public de l’audiovisuel se distingue par la singularité et la diversité de son offre. Des chaînes de France Télévisions à la richesse des stations de Radio France, en passant par la spécificité culturelle d’Arte et le rayonnement de France Média Monde, ce modèle, s’il doit bien entendu se réformer, demeure un vecteur puissant de notre exception culturelle. Face à l’accélération de la mutation de tout un secteur, face au risque d’hégémonie de nouveaux acteurs mondiaux, notre objectif vise à lui permettre de réussir de manière ambitieuse sa transformation à un moment clé de son histoire. Il s’avère donc indispensable de soutenir leurs actions porteuses de culture, de créativité et de la vitalité de la francophonie.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # INTRODUCTION
 
@@ -213,7 +203,6 @@ De la même façon, si les écrans hors téléviseurs – ordinateurs, tablettes
 (1) Office de radiodiffusion-télévision française. (2) Télévision, ordinateur, smartphone et tablette. (3) Audition de Médiamétrie du 14 mars 2018.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 15 minutes sont liées à une consommation en différé ou en rattrapage (1). Même sur les services délinéarisés, une forme de « relinéarisation » est à l’œuvre, grâce à l’intelligence artificielle et à l’enchaînement automatique des programmes. De la même façon que la télévision n’a pas mis fin à la radio, il est vraisemblable qu’elle sera amenée, dans un marché caractérisé par l’addition et non par la substitution, à perdurer face aux nouveaux modes de consommation de biens culturels.
 
@@ -228,7 +217,6 @@ Bien que cette loi démontre sa remarquable plasticité, elle a vécu et les év
 (1) Audition de Médiamétrie du 14 mars 2018. (2) Cabinet Roland Berger, « Pour une réforme 4.0 de l’audiovisuel public », Focus, août 2018.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 raison de leur probable accélération. Au-delà, la loi du 30 septembre 1986 ne semble aujourd’hui plus adaptée aux réalités économiques du secteur, et notamment au poids colossal des nouveaux acteurs qui ont émergé au cours de la dernière décennie. Le poids financier d’un éditeur français comme TF1 est sans commune mesure avec celui d’entreprises comme Amazon, Netflix ou Hulu, dont la capitalisation boursière totale atteint près de 1 000 milliards de dollars (1). L’écart qui les sépare, s’il s’explique par le caractère globalisé de deux de ces entreprises, n’en est pas moins révélateur de la puissance de ces dernières sur le marché français.
 
@@ -241,7 +229,6 @@ Enfin, sur le plan juridique, les acteurs hexagonaux apparaissent considérablem
 (1) Cabinet Roland Berger, id. (2) Conseil supérieur de l’audiovisuel, Refonder la régulation audiovisuelle, septembre 2018. (3) Cabinet Roland Berger, id.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 globalisée » car conçue « à l’ère pré-numérique, pour un marché fermé, de dimension nationale » (1).
 
@@ -256,7 +243,6 @@ Après des années de statu quo, il appartient au législateur de faire en sorte
 (1) Conseil supérieur de l’audiovisuel, id., p. 4. (2) Observatoire européen de l’audiovisuel, The origin of films in VOD catalogues, décembre 2017.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 l’audiovisuel français, en particulier de son cinéma, ne constituent pas, dans un environnement économique radicalement nouveau, un carcan insurmontable pour les acteurs français. Sauf à accepter leur asphyxie progressive, un changement de paradigme normatif est nécessaire.
 
@@ -271,7 +257,6 @@ Au rang des réglementations anachroniques figurent notamment plusieurs interdic
 Les obligations relatives à la production audiovisuelle, en revanche, doivent être conservées dans leur principe, car elles ont fait la preuve de leur efficacité en assurant une production audiovisuelle d’une diversité inégalée et enviée de tous. Ainsi, qu’il s’agisse des obligations de financement ou des quotas de production et de diffusion, ces règles doivent impérativement être maintenues et étendues aux nouveaux acteurs de l’audiovisuel, y compris établis à l’étranger, dès lors qu’ils visent le marché français. C’est du reste le sens de la nouvelle version de la directive sur les services de médias audiovisuels, qui permettra de leur imposer un quota minimal de 30 % d’œuvres européennes et de les faire contribuer, selon les règles posées par la loi française, à la production locale. Pour autant, une simplification apparaît nécessaire dans l’application de telles règles, notamment en ce qui concerne l’investissement dans la production indépendante et la définition même du critère d’indépendance. Il en est de même des quotas de chansons francophones à la radio, qui doivent être maintenus mais néanmoins simplifiés.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 De la même façon, la chronologie des médias, qui a contribué à forger l’exception culturelle française en assurant une exploitation équilibrée des œuvres cinématographiques, doit perdurer dans son principe. Toutefois, les évolutions récentes des usages rendent nécessaires certaines modifications, en raccourcissant, pour certains films, la durée de l’exploitation en salle, en favorisant le rapprochement temporel des fenêtres des chaînes de télévision et des services vertueux de vidéos à la demande par abonnement, et en assurant le dégel de la vidéo à la demande à l’acte sur toute sa durée. La rapporteure déplore qu’un accord n’ait pas pu être trouvé à ce sujet, qui correspondrait mieux aux équilibres économiques actuels et assurerait une meilleure accessibilité des œuvres.
 
@@ -280,14 +265,12 @@ Une plus grande égalité doit également être recherchée en matière fiscale,
 Dans d’autres domaines, la législation française et son application apparaissent en deçà des ambitions fixées par le présent rapport, et méritent donc d’évoluer dans le sens d’un renforcement. C’est en particulier le cas de la politique publique menée dans le domaine du piratage ; plusieurs années d’immobilisme ont contribué à laisser se développer des pratiques délétères pour la création et les créateurs, que seule l’action judiciaire d’ayants droit déterminés a pu limiter. Il est temps, aujourd’hui, d’aller au bout de la logique de la réponse graduée et de doter la Haute autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) de nouvelles compétences pour lutter plus efficacement contre les autres formes de consommation de biens culturels contrefaits, tels que la lecture en ligne et le téléchargement direct, évolutions que la rapporteure considère comme prioritaires et qui font l’objet de la première partie du présent rapport.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Dans une deuxième partie, le rapport explore plusieurs pistes de réforme tendant à libérer la croissance des acteurs de l’audiovisuel, tant privés que publics, dans un environnement économique mondialisé, et à réduire les asymétries, notamment fiscales, qui brident aujourd’hui leurs capacités d’investissement en comparaison des acteurs internationaux. La troisième partie du présent rapport aborde les possibles termes d’une « nouvelle alliance » entre les acteurs nationaux, afin d’assurer un juste partage de la valeur entre les créateurs, les producteurs et les éditeurs, et d’assurer une plus grande compétitivité aux acteurs nationaux dans leur ensemble. Enfin, la question de la visibilité donnée à une création française diverse fait l’objet de la quatrième et dernière partie du présent rapport.
 
 L’audiovisuel public est évidemment concerné, au même titre que ses concurrents privés, par une partie des préconisations du présent rapport. Néanmoins, il présente des enjeux spécifiques qui font l’objet d’analyses distinctes : en matière de financement, notamment, la question de l’avenir de la contribution à l’audiovisuel se pose de façon de plus en plus pressante au fur et à mesure que les usages évoluent. De la même façon, le contexte budgétaire contraint appelle une réflexion sur le périmètre de ses missions et l’efficacité des dépenses effectuées par les sociétés de l’audiovisuel public par rapport à des objectifs de politique publique qui sont à redéfinir ou à approfondir. C’est notamment le cas en matière de soutien à la création, mais aussi de représentation de la société ou encore d’innovation. Sur tous ces sujets, l’audiovisuel public porte une responsabilité majeure dont il doit être tenu compte dans le cadre des évolutions législatives qui s’annoncent.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 I.  LUTTER PLUS EFFICACEMENT CONTRE LE PIRATAGE POUR REDONNER DE LA VALEUR À LA CHAÎNE DE LA CRÉATION AUDIOVISUELLE
 
@@ -308,7 +291,6 @@ Le développement de l’offre légale au cours des dernières années n’a don
 # Au total, ce sont plus de 65 millions de vidéos illégales qui sont consultées chaque mois par les internautes français et 16 millions de
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 procès-verbaux de constat d’infraction qui ont été adressés par les ayants droit à la HADOPI en 2017. D’après les études conduites par la HADOPI, les 15-24 ans sont ceux qui déclarent le plus haut taux de pratiques illicites : ils sont ainsi 61 % à consommer des biens culturels contrefaits en 2017. Ils sont suivis de près par les 25-39 ans, dont 46 % déclarent des pratiques illicites. Les catégories socio-professionnelles supérieures sont aussi plus concernées que les autres par la piraterie, puisque 42 % des internautes interrogés en 2017 déclarant se livrer à des pratiques illicites en étaient issus.
 
@@ -323,7 +305,6 @@ Ainsi, à titre d’exemple, on estime à 564 000 le nombre de personnes ayant v
 une consommation multi-écrans, juin 2018.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Paris-Saint-Germain dans le cadre de la Ligue 1, et à 3 800 le nombre de flux pirates – dont 38 % sur Facebook – pour les cinq matchs les plus piratés de la Ligue des Champions (1) .
 
@@ -340,7 +321,6 @@ De fait, les pertes économiques liées au piratage, facilité par la forte pén
 (1) Contribution écrite de l’Association pour la protection des programmes sportifs. (2) EY, Piratage en France. Estimation du manque à gagner lié à la consommation illégale de contenus audiovisuels, février 2017. (3) INSEE, La projection cinématographique : une croissance tirée par les multiplexes, INSEE Première, n° 1677, novembre 2017. (4) EY, Communiqué de presse du 28 juin 2018. (5) Audition de M. Maxime Saada du 12 juillet 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Dans le domaine du sport, les pertes économiques sont quant à elles estimées à 500 millions d’euros (1).
 
@@ -357,7 +337,6 @@ L’article L. 331-24 du code précité permet ainsi aux ayants droit, par le bi
 (1) Contribution écrite de l’Association pour la protection des programmes sportifs. (2) Décret n° 2013-596 du 8 juillet 2013 supprimant la peine contraventionnelle complémentaire de suspension de l’accès à un service de communication au public en ligne et relatif aux modalités de transmission des informations prévue à l’article L. 331-21 du code de la propriété intellectuelle. (3) L’article L. 336-2 du code de la propriété intellectuelle dispose qu’« En présence d’une atteinte à un droit d’auteur ou à un droit voisin occasionnée par le contenu d’un service de communication au public en ligne, le tribunal de grande instance, statuant le cas échéant en la forme des référés, peut ordonner à la demande des titulaires de droits sur les œuvres et objets protégés, de leurs ayants droit, des organismes de gestion collective régis par le titre II du livre III ou des organismes de défense professionnelle visés à l’article L. 331-1, toutes mesures propres à prévenir ou à faire cesser une telle atteinte à un droit d’auteur ou un droit voisin, à l’encontre de toute personne susceptible de contribuer à y remédier ».
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # manquement à l’obligation, pour les abonnés à internet, de veiller à ce que leur accès ne soit pas utilisé à des fins de contrefaçon (1) .
 
@@ -370,7 +349,6 @@ Une première recommandation lui est alors adressée par voie électronique, en 
 (1) Article L. 336-3 du code de la propriété intellectuelle.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 SCHÉMA DE LA PROCÉDURE DE RÉPONSE GRADUÉE
 
@@ -381,7 +359,6 @@ Afin de rendre plus efficace la procédure actuelle de réponse graduée, la HAD
 S’il n’apparaît pas souhaitable aux auteurs de l’étude de faire évoluer l’infraction actuelle de négligence caractérisée en instaurant, notamment, une présomption de culpabilité, il leur semble en revanche possible de mettre en œuvre plusieurs améliorations marginales de la procédure de réponse graduée, auxquelles la rapporteure ne peut que souscrire :
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 - permettre à la HADOPI d’envoyer la première recommandation sur l’adresse électronique usuelle de l’abonné, et non pas sur l’adresse électronique mise à disposition par son fournisseur d’accès à internet, généralement peu consultée ; cela nécessiterait une transmission de l’adresse usuelle par le FAI, s’il en a connaissance ;
 
@@ -398,7 +375,6 @@ En effet, cette contravention de la cinquième classe ne saurait, de façon comp
 Les avis divergent sur la solution la plus adéquate à mettre en œuvre. En ce qui concerne la création d’une sanction administrative en lieu et place d’une sanction pénale, il est fréquemment avancé que cela ferait obstacle à la possibilité, pour les agents assermentés des ayants droit, de collecter des données personnelles. En effet, le Conseil constitutionnel, dans sa décision du 10 juin 2009 (1), a estimé que « l’autorisation donnée à des personnes privées de collecter les données permettant indirectement d’identifier les titulaires de l’accès à des services de communication au public en ligne conduit à la mise en œuvre, par ces personnes privées, d’un traitement de données à caractère personnel relatives à des infractions ; qu’une telle autorisation ne saurait, sans porter une atteinte disproportionnée au droit au respect de la vie privée, avoir d’autres finalités que de permettre aux titulaires du droit d’auteur et de droits voisins d’exercer les recours juridictionnels dont dispose toute personne physique ou morale s’agissant des infractions dont elle a été victime ». Cela laisse à penser que le juge constitutionnel censurerait une disposition permettant la constitution d’un fichier par des personnes privées dès lors qu’elle ne s’inscrirait pas dans une perspective judiciaire.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Le rapport précité considère toutefois qu’une autre lecture de la décision du Conseil constitutionnel est possible et qu’il convient de ne pas « surestimer la contrainte constitutionnelle » : les auteurs du rapport estiment ainsi que « malgré les incertitudes sur ce que jugerait le Conseil constitutionnel, il ne (…) semble pas contraire à la Constitution de permettre aux ayants droit et aux organismes les défendant ou gérant leurs droits de recueillir les adresses IP contrefaisantes en vue d’une sanction administrative, à condition que celle-ci soit encadrée par des garanties appropriées (…) La proportionnalité de l’atteinte passe d’abord par la limitation de la collecte et la conservation des données à ce qui est nécessaire. S’agissant des garanties, l’autorité administrative devra notamment avoir les moyens de contrôler la véracité des données transmises et la fiabilité des systèmes utilisés, ainsi que des pouvoirs d’instruction lui permettant de compléter les éléments du dossier » (2).
 
@@ -409,7 +385,6 @@ Même si cette option est ouverte, certains militent plutôt en faveur du mainti
 (1) Décision n° 2009-580 DC du 10 juin 2009. (2) L. Dutheillet de Lamothe et B. Gaschet, Étude juridique. La procédure de réponse graduée de la Hadopi, décembre 2017, p. 40.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 amende forfaitaire ou d’une procédure de transaction pénale. L’amende forfaitaire, sur le modèle des contraventions routières, permettrait d’éteindre l’action publique par son paiement ; si elle a l’avantage de la simplicité, l’amende forfaitaire peut toutefois apparaître plus adaptée aux infractions dont la constatation est immédiate et dont l’imputabilité est quasi certaine, ce qui n’est pas le cas de l’infraction de négligence caractérisée.
 
@@ -428,7 +403,6 @@ De la même façon, la réponse graduée se prête mal aux cas de lecture en lig
 2013, p. 35.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 Le rapport précité de Mme Mireille Imbert-Quaretta proposait ainsi, au-delà de campagnes de sensibilisation, de se limiter à la mention, dans les recommandations adressées aux utilisateurs de réseaux pair à pair, de l’existence d’autres formes de consommation portant atteinte aux droits d’auteur (1), proposition à laquelle la rapporteure ne peut qu’être favorable. Dans ce contexte, les risques associés à de telles pratiques – sécurité informatique, risque d’escroquerie ou de vol de données, exposition à des images pornographiques ou violentes, etc. – pourraient également être soulignés.
 
@@ -449,7 +423,6 @@ Pour être efficace, la HADOPI doit être dotée de certains pouvoirs à l’ég
 (1) M. Imbert-Quaretta, op.cit., p. 37. (2) Article L. 312-9 du code de l’éducation.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 la HADOPI a plaidé, devant la mission d’information, pour se voir confier un pouvoir de caractérisation des sites massivement contrefaisants : comme l’a indiqué son président, M. Denis Rapone, « l’expertise acquise par l’Autorité, notamment à travers sa mission d’observation des usages licites et illicites, et son statut d’autorité indépendante pourraient être utilement mises au service de la définition en toute impartialité et objectivité de standards et de critères permettant de donner une indication incontestable sur la légalité des sites proposant des contenus culturels et a fortiori audiovisuels. »
 
@@ -462,7 +435,6 @@ Par ailleurs, pour répondre à une revendication ancienne des ayants droit, la 
 (1) Autorité de régulation professionnelle de la publicité. (2) Charte des bonnes pratiques dans la publicité en ligne pour le respect du droit d’auteur et des droits voisins, signée le 23 mars 2015. (3) Audition de M. Denis Rapone, président de la HADOPI, du 5 avril 2018.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 Enfin, il apparaît nécessaire de consacrer, dans la loi, une évolution jurisprudentielle récente par laquelle les ayants droit ont obtenu du juge des référés qu’il ordonne, en urgence, l’actualisation des décisions émanant de juge du fond concernant les sites miroirs ou de contournement (1).
 
@@ -479,7 +451,6 @@ Bien sûr, la voie de la co-régulation et la coopération volontaire entre les 
 (1) TGI de Paris, 13 juillet 2018. (2) Article 61 de la loi n° 2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 Par ailleurs, il apparaît que l’administration de la justice pourrait être, dans ce domaine, améliorée. En effet, les audiences sont souvent fixées à des dates lointaines, délais qui entravent toute action efficace en matière de lutte contre la contrefaçon. Certains souhaitent ainsi que quelques audiences chaque mois soient dédiées à ces procédures particulières, ce à quoi la rapporteure ne peut qu’être favorable, bien que cela suppose nécessairement de renforcer les moyens dont dispose, en l’occurrence, le TGI de Paris.
 
@@ -494,7 +465,6 @@ Le dispositif envisagé devra répondre à plusieurs exigences. En premier lieu,
 (1) Loi n° 2017-261 du 1er mars 2017 visant à préserver l’éthique du sport, à renforcer la régulation et la transparence du sport professionnel et à améliorer la compétitivité des clubs. (2) Le sport professionnel finance aujourd’hui le sport amateur par le biais de la taxe sur les droits télévisés.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 que le dispositif ainsi envisagé ne serait qu’une mesure préventive destinée à éviter la survenance du dommage.
 
@@ -515,7 +485,6 @@ Si Dailymotion dispose peu ou prou de solutions analogues – accords en passe d
 (1) Article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique. (2) La technologie « Signature », développée par l’Institut national de l’audiovisuel, est utilisée depuis janvier 2008.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 l’assèchement des ressources potentielles des pirates. La rapporteure ne peut que saluer une telle initiative qui, si elle fait sens eu égard aux autres activités du groupe Vivendi, n’en conduit pas moins à minorer les recettes potentielles de la plateforme elle-même. Par ailleurs, contrairement à la plateforme YouTube, les outils développés par Dailymotion assurent une meilleure prévention du piratage, puisqu’ils permettent de bloquer les contenus illicites identifiés comme tels dès leur téléchargement vers la plateforme, avant toute mise en ligne.
 
@@ -524,7 +493,6 @@ Ces actions louables pourraient rapidement être renforcées si un cadre juridiq
 En effet, la révision de la directive sur le droit d’auteur, entamée en 2016, pourrait conduire à améliorer la coopération des acteurs d’internet et faire évoluer les compétences de la HADOPI dans ce domaine, bien que les dispositions récemment adoptées soient moins ambitieuses, à certains égards, que celles proposées par la Commission européenne. Notamment, le recours exprès à des outils de reconnaissance, qui aurait dû figurer dans les accords conclus entre ces derniers sous l’égide d’un tiers de confiance, a été supprimé du texte de la directive, au profit d’une mise en garde contre le blocage automatique des contenus. Si la rapporteure est sensible au fait que cette nouvelle rédaction prévienne toute velléité de sur-blocage de la part des hébergeurs, elle est néanmoins susceptible de mettre à mal les accords existants, dont le suivi de l’application aurait pu, par ce texte, être confié à la HADOPI, et ne pas dépendre uniquement de la bonne volonté de la plateforme.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 La proposition de la Commission européenne relative aux plateformes
 
@@ -547,7 +515,6 @@ Notamment, des actions complémentaires à celles prévues par la directive pour
 (1) HADOPI, Rapport de veille internationale. Analyse des différents modèles étrangers de lutte contre la contrefaçon en matière de droits d’auteur et de droits voisins sur internet, juillet 2017, p. 11.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 toute légalité sur la plateforme, par exemple par des chaînes officielles ou des comptes vérifiés. A contrario, lorsqu’un tel signalement n’existe pas, l’utilisateur saura que la licéité du dépôt de la vidéo en question n’est pas garantie. Ce type de labellisation, qui est déjà mise en œuvre par la HADOPI pour référencer les offres légales respectueuses du droit d’auteur, pourrait dès lors avoir un effet pédagogique majeur sur les utilisateurs de ces plateformes et sur la monétisation des contenus publiés.
 
@@ -562,7 +529,6 @@ Au-delà de la vente illégale, ces pratiques sont également généralement con
 Des actions judiciaires sont menées depuis plusieurs années déjà par les représentants des organisateurs de manifestations culturelles, qui conduisent les sites en question à retirer les billets illégalement mis à la vente. Mais ce type d’action, de courte durée, ne permet pas d’endiguer le phénomène. Aussi la coopération des moteurs de recherche comme des fournisseurs d’accès à internet apparaît-elle nécessaire pour assurer une application plus efficace de l’interdiction posée par le code pénal. Notamment, des acteurs comme Google permettent à ces sites d’accéder à leur service promotionnel, se rendant ainsi indirectement coupable, au plan éthique, de leurs pratiques illicites. En dépit de décisions judiciaires nombreuses condamnant ces sites, Google se refuse aujourd’hui, en l’absence d’une injonction judiciaire, à limiter leur visibilité.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Il apparaît donc souhaitable que le régulateur puisse se saisir de cette question et entreprendre, comme dans le domaine du piratage, de caractériser les sites se livrant de façon habituelle à la contrebande de billets d’entrées à des manifestations culturelles et sportives. Si le sujet est connexe, les mécanismes sont assez semblables, notamment à l’égard des hébergeurs et prestataires techniques, et justifient qu’une autorité indépendante puisse intervenir dans ce domaine. Plus encore que dans le domaine du piratage, une action pédagogique à l’égard des spectateurs est impérative, ceux-ci étant souvent les premières victimes de ces pratiques illicites dont ils ignorent tout.
 
@@ -581,7 +547,6 @@ La possible fusion de ces deux autorités appellera donc nécessairement une ré
 (1) Propositions de loi organique et ordinaire relatives à la manipulation de l’information.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 une autorité spécifique – le président de la République pour l’un, le vice-président du Conseil d’État pour l’autre –, puis des formations spécialisées – groupes de travail pour le CSA, commission des droits pour la HADOPI – destinées à traiter de sujets particuliers.
 
@@ -598,7 +563,6 @@ Au-delà, il a lieu de s’interroger sur le rôle que le Parlement pourrait jou
 # Proposition n° 11 : évaluer annuellement l’action du régulateur dans le cadre des pouvoirs de contrôle et d’évaluation du Parlement.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 II.  SÉCURISER LE FINANCEMENT DE LA CRÉATION FRANÇAISE EN LIBÉRANT LA CROISSANCE DES ACTEURS DE L’AUDIOVISUEL
 
@@ -623,7 +587,6 @@ De nombreuses personnes entendues par la mission ont estimé que la faiblesse re
 [^30]: 30 septembre 1986 et fixant les principes généraux définissant les obligations des éditeurs de services en matière de publicité, de parrainage et de télé-achat.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 En effet, les interdictions relatives au cinéma et à l’édition avaient pour but principal de soutenir la diversité de la production de secteurs jugés fragiles. Il s’agissait alors de protéger le cinéma français de son concurrent américain, dont les budgets publicitaires auraient nécessairement conduit à une plus grande visibilité et, donc, à un plus grand succès de ces œuvres en salles par rapport aux films français (1), et de limiter l’accès des grandes maisons d’édition à la publicité télévisée pour assurer, comparativement, une meilleure exposition aux œuvres qui, autrement, demeureraient inconnues des lecteurs. Quant au secteur de la distribution, le dispositif avait principalement pour but de protéger la radio et la presse écrite, qui dépendaient fortement des publicités commandées par la grande distribution.
 
@@ -634,7 +597,6 @@ Pour autant, les chaînes de télévision, notamment gratuites, demandent la lev
 (1) Il convient de noter que si les chaînes de cinéma ne peuvent diffuser de messages publicitaires, elles bénéficient néanmoins, en application de l’article 15-1 du décret précité, introduit en 2001, d’une dérogation en ce qui concerne le secteur du cinéma. (2) Définies comme « toute offre de produits ou de prestations de services faite aux consommateurs ou toute organisation d’événement qui présente un caractère occasionnel ou saisonnier, résultant notamment de la durée de l’offre, des prix et des conditions de vente annoncés, de l’importance du stock mis en vente, de la nature, de l’origine ou des qualités particulières des produits ou services ou des produits ou prestations accessoires offerts ». (3) IREP, France Pub et Kantar Media, « Le marché publicitaire au premier semestre 2017, un marché attentiste », mai 2017.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 RÉPARTITION DES RECETTES PUBLICITAIRES NETTES DES GRANDS MÉDIAS
 
@@ -651,7 +613,6 @@ L’année 2018 devrait voir l’écart entre la publicité digitale et les autr
 2018.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 ÉVOLUTION ANNUELLE DU MARCHÉ DE LA PUBLICITÉ EN FRANCE AU PREMIER
 
@@ -670,7 +631,6 @@ Source : France Télévisions ; IREP ; rapports financiers de TF1 et M6.
 (1) CSA – Bearing Point, Médias et publicité en ligne : transfert de valeur et nouvelles pratiques, juillet 2018.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Dans un contexte d’atonie du marché de la publicité télévisée, dont la relative stabilité ne s’explique, depuis 2017, que par un allégement de la réglementation relative au parrainage (1), la création apparaît comme une victime collatérale de la montée en puissance de la publicité digitale : comme l’indique une étude conduite par le CSA en 2016, « le dynamisme du marché publicitaire garantit également les investissements de ces groupes dans la production audiovisuelle et cinématographique puisque les obligations auxquelles les chaînes sont soumises sont calculées sur l’assiette de leur chiffre d’affaires. On relève ainsi une baisse de 2 % de la contribution de l’ensemble des chaînes soumises à des obligations de production (tous modes de diffusion confondus) entre 2011 et 2015. » (2)
 
@@ -685,7 +645,6 @@ Sur le fond, la publicité pour le cinéma étant permise à la radio, dans la p
 (1) D’après le Baromètre unifié du marché publicitaire pour 2017, les recettes publicitaires nettes de la télévision ont augmenté de 1 % par rapport à 2016 grâce à une hausse de 25 % des recettes liées au parrainage, les espaces classiques ayant accusé une perte de recettes de 0,3 %. (2)  Note de synthèse du CSA, « Les nouveaux territoires publicitaires : quels enjeux pour la télévision ? », nov. 2016, p. 7. (3) Table ronde du 12 juillet 2018 relative à la publicité.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 placement de produits, sont quant à elle autorisées. De la même façon, rien n’interdit aux journaux télévisés ou aux émissions culturelles de participer, de facto, à la promotion d’un film diffusé en salle ou sur le point de l’être, dès lors que la référence audit film revêt un caractère d’information. Les possibilités de contournement de l’interdiction, nombreuses, nuisent dès lors à sa cohérence.
 
@@ -700,7 +659,6 @@ En tout état de cause, les plus petits films ne disposeraient pas de budgets su
 La rapporteure estime toutefois que ces craintes doivent être en partie nuancées, l’argument selon lequel seuls des films à gros budgets pourraient investir dans la publicité ayant probablement perdu sa validité à la faveur de la multiplication des chaînes, qui peut permettre à des films plus modestes d’acheter de la publicité à des éditeurs plus confidentiels à un coût plus raisonnable. De la même façon, si cette réglementation pouvait se justifier lorsqu’il n’existait qu’un nombre réduit de chaînes, l’environnement a radicalement changé et, en s’appuyant sur les thématiques de ces chaînes nouvelles, il serait même possible de mieux cibler le public susceptible d’être attiré par le film.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Quant à la question de la diversité des films diffusés en salles, d’aucuns estiment qu’une telle mesure serait de nature à creuser la fracture qui existe entre les films indépendants et les grosses productions françaises et étrangères. S’il est évident que les films français comme étrangers à gros budget tireront profit de ce nouveau mode de publicité, l’impact sur le succès de films plus confidentiels en salles n’apparaît pas majeur, dans la mesure où ces films disposent aujourd’hui de moyens de publicité extrêmement limités.
 
@@ -713,7 +671,6 @@ Par ailleurs, s’il est exact que la distribution constitue le maillon le plus 
 (1) D’après le dernier bilan du CNC, 67,7 % des Français ont été au cinéma en 2017. (2)  CNC, Les coûts de distribution des films français en 2016, mars 2018.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 De fait, l’avènement de la publicité digitale n’a nullement entraîné une hausse des frais d’achats d’espaces publicitaires. Si la diminution des frais techniques a mécaniquement entraîné une hausse de la part des achats d’espaces publicitaires par rapport aux autres dépenses, les montants alloués à la publicité sur tous les supports ont, au total, diminué. En moyenne, les achats d’espaces ont coûté aux distributeurs 244 400 euros en 2016 par film, contre 292 300 euros en 2007.
 
@@ -732,7 +689,6 @@ Afin de vérifier la matérialité des craintes soulevées par certains acteurs,
 (1)  CSA Lab, Avenir de l’audiovisuel : construire le meilleur, juin 2018, p. 34 bénéfices potentiels, alors une expérimentation pourrait être conduite pour 18 mois, afin de mesurer de façon concrète les effets de la levée de l’interdiction sur la fréquentation des salles, la diversité des films projetés, les coûts de distribution, les ressources publicitaires potentiels des chaînes mais également les redéploiements possibles des ressources publicitaires depuis le digital, l’affichage, la radio ou encore la presse.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Enfin, les éditeurs ont également demandé la levée de l’interdiction qui pèse sur la promotion dans le secteur de la distribution. Sur ce point, la rapporteure estime suffisant l’assouplissement permis depuis 2007. En outre, le risque d’un report depuis la presse quotidienne régionale et la radio vers la télévision apparaît tangible. Le préjudice subi par la presse, la radio et la publicité extérieure est ainsi évalué par une récente étude à 264 millions d’euros (1), ce qui aurait un impact considérable sur le modèle économique de ces médias.
 
@@ -747,7 +703,6 @@ L’utilisation des données de géolocalisation pourrait également permettre a
 (1) France Pub, Perspectives du marché publicitaire, septembre 2018.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 perspectives aux annonceurs. De façon schématique, on ferait ainsi plutôt la publicité de boissons fraîches en région Sud, et de pneus en zone montagneuse.
 
@@ -762,7 +717,6 @@ Dans ce domaine, il apparaît souhaitable de procéder à une expérimentation �
 (1) Sur le fondement du 2°de l’article 13 du décret du 27 mars 1992 qui permet « la réalisation, sous le contrôle du Conseil supérieur de l’audiovisuel et dans des zones géographiquement limitées, d’échanges de messages entre annonceurs à des fins d’expérimentation commerciale ». (2) Ministère de la Culture, Consultation publique sur la simplification des règles relatives à la publicité télévisée, août 2017, p. 4.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Au-delà, il conviendra également d’être particulièrement attentif à la protection des données personnelles des usagers, notamment en matière d’information, de recueil du consentement, de modification et de conservation des données et de sécurité. De la même façon, une attention particulière devra être portée aux relations qui s’instaureront entre les éditeurs et les fournisseurs d’accès à internet, notamment lorsqu’ils appartiennent à un même groupe, et au partage de la valeur qui résultera de la mise en œuvre de la publicité segmentée.
 
@@ -787,7 +741,6 @@ Par ailleurs, l’article 15 du décret du 27 mars 1992 (1) prévoit, pour l’e
 [^30]: 30 septembre 1986 et fixant les principes généraux définissant les obligations des éditeurs de services en matière de publicité, de parrainage et de télé-achat.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Comme cela a été indiqué à la mission d’information, l’introduction d’une troisième interruption publicitaire pendant la diffusion des œuvres cinématographiques et audiovisuelles permettrait également de limiter certains effets pervers liés à l’interdiction actuelle, qui pousse les chaînes à commander des fictions de 45 minutes afin de pouvoir intercaler une publicité supplémentaire entre les deux parties, plutôt que de diffuser une fiction de 90 minutes n’autorisant que deux écrans publicitaires. Par ailleurs, certains estiment qu’en rendant les œuvres cinématographiques moins « monétisables » pour les diffuseurs, une telle règle encouragerait la diffusion d’œuvres non soumises à ces règles, notamment les séries télévisées.
 
@@ -800,7 +753,6 @@ Au final, la rapporteure estime qu’il appartient aux diffuseurs de décider de
 (1) Il convient de noter que la Commission européenne, dans sa proposition initiale relative à la révision de la directive SMA, prévoyait d’abaisser à vingt minutes le délai minimum entre deux interruptions publicitaires au sein des films, des téléfilms et des journaux télévisés.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 # cinématographiques, cette possibilité pourrait toutefois être ouverte seulement aux films de plus de 90 minutes.
 
@@ -817,7 +769,6 @@ En 2011, un allégement des mentions informatives et rectificatives, qui complè
 L. 121-3 du code de la consommation les mentions : des caractéristiques principales du bien ou du service ; de l’adresse et l’identité du professionnel ; du prix toutes taxes comprises et les frais de livraison à la charge du consommateur, ou leur mode de calcul, s’ils ne peuvent être établis à l'avance ; des modalités de paiement, de livraison, d’exécution et de traitement des réclamations des consommateurs, dès lors qu’elles sont différentes de celles habituellement pratiquées dans le domaine d’activité professionnelle concerné ; de l’existence d’un droit de rétractation, si ce dernier est prévu par la loi.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 amoindrissement des recettes publicitaires des radios est de nature à affecter la qualité des programmes radiophoniques, au détriment de leurs auditeurs. » (1)
 
@@ -838,7 +789,6 @@ La contribution à l’audiovisuel public fait l’objet de critiques récurrent
 (1) DGCCRF, Lignes directrices sur les mentions dans la publicité radiophonique visant à assurer une information loyale du consommateur, juillet 2011.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 # a. Un fait générateur de plus en plus déconnecté des usages
 
@@ -853,7 +803,6 @@ Au-delà des contenus télévisuels linéaires, il n’existe aucune raison vala
 (1) Décret n° 80-201 du 10 mars 1980 portant suppression de la redevance pour droit d’usage des appareils récepteurs de radiodiffusion. (2) Article 1605 du code général des impôts. (3) BOFIP n° BOI-PAT-CAP-10-20140226.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 # b. La possible diminution du rendement de la contribution à l’audiovisuel public
 
@@ -874,7 +823,6 @@ Comme le souligne un rapport remis en 2015 aux entreprises de l’audiovisuel pu
 en Europe à l’ère numérique », décembre 2014, p. 2.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Pour autant, la contribution à l’audiovisuel public payée en France figure parmi les plus faibles d’Europe : les contributions équivalentes s’élèvent, ainsi, à environ 162 euros (1) au Royaume-Uni, à 210 euros en Allemagne, à 334 euros (2) au Danemark et à 394 euros (3) en Suisse. Il convient d’ailleurs de noter que le consentement à payer des redevables suisses s’est récemment exprimé avec clarté en dépit d’un montant relativement élevé.
 
@@ -891,7 +839,6 @@ Proposition n° 14 : universaliser l’assiette de la contribution à l’audiov
 (1) 147 livres sterling. (2) 2492 couronnes danoises. (3) 451 francs suisses. (4) Un sondage IFOP pour Le Journal du Dimanche paru en janvier 2018 indique que 65 % des sondés sont favorables à l’universalisation de la contribution.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 \2.  Utiliser les recettes supplémentaires tirées de l’universalisation de la contribution à l’audiovisuel public pour limiter la publicité sur l’audiovisuel public
 
@@ -908,7 +855,6 @@ Dans ce domaine, parallèlement à la suppression de la publicité sur une ou pl
 (1) En 2016, les dépenses de France Télévisions ont été financées par les concours publics – CAP et TOCE – à hauteur de 2,51 milliards d’euros, par les recettes de publicité et de parrainage, de 345 millions d’euros, et par 16,5 millions d’autres recettes, soit un total de 2,87 milliards d’euros.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 moyens de France Télévisions pourrait dès lors être renforcé dans le sens d’une plus grande sélectivité des publicités diffusées.
 
@@ -927,7 +873,6 @@ Pour assurer tant la pérennité des ressources de l’audiovisuel public que sa
 (1) Décret n° 2016-405 du 5 avril 2016 portant modification du cahier des charges de la société nationale de programme Radio France.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 d’accès à internet, de téléphonie fixe et mobile, etc. – pour la rémunération du service qu’ils fournissent.
 
@@ -940,7 +885,6 @@ Proposition n° 16 : supprimer l’affectation d’une part de la taxe sur les o
 Par ailleurs, pour assurer à France Télévisions et aux autres entreprises de l’audiovisuel public les moyens nécessaires à leur fonctionnement, la rapporteure estime indispensable que l’État s’astreigne enfin à respecter les engagements financiers pris dans le cadre des contrats d’objectifs et de moyens (COM) qu’il passe avec ces dernières. C’est notamment à cette condition qu’une politique ambitieuse pourra effectivement être menée dans ce domaine. L’impact des diminutions budgétaires sur la création et les créateurs doit également être souligné : les modalités de calcul actuelles des droits versés dans le cadre de la gestion collective par les sociétés d’auteurs – qui repose sur un pourcentage du chiffre des chaînes – conduisent mécaniquement à amoindrir la rémunération des auteurs, alors même qu’ils sont désormais un maillon incontournable dans un environnement dominé par la concurrence par les contenus. Il convient dès lors de trouver les moyens de préserver les rémunérations versées aux créateurs en dépit des possibles restrictions budgétaires. Au-delà, une réflexion sur la gouvernance de l’audiovisuel public et en particulier sur la durée des mandats des présidents de ces entreprises, y compris pour La Chaîne Parlementaire, doit s’engager pour assurer un meilleur pilotage de ces structures.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 # Proposition n° 17 : respecter les engagements financiers pris par l’État dans le cadre des contrats d’objectifs et de moyens conclus avec les entreprises de l’audiovisuel public.
 
@@ -963,7 +907,6 @@ Le fonds de soutien du CNC, qui distribue chaque année plusieurs types d’aide
 3,5 % pour la dernière tranche, applicable aux encaissements au-delà de 750 millions d’euros.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 - la taxe de 2 % sur les ventes de vidéogrammes (TSV), assise sur le chiffre d’affaires des distributeurs de vidéo physique et de vidéo à la demande, dont les recettes s’élèvent à 18 millions d’euros en 2016.
 
@@ -989,7 +932,6 @@ PRÉVISIONS DE L’ÉVOLUTION DES TAXES AFFECTÉES AU CNC ENTRE 2016 ET 2018
 (1) La dernière tranche applicable est majorée de 3,75 points. (2) Décision n° 2010-622 DC du 28 décembre 2010, considérant n° 29.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 diminution du marché de la vidéo physique, pourrait être freinée par son extension récente aux services de vidéo à la demande situés à l’étranger.
 
@@ -1002,7 +944,6 @@ De façon générale, la fiscalité qui pèse aujourd’hui sur les éditeurs et
 (1) Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013. (2) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016. (3) Article 1609 sexdecies B du code général des impôts. (4) Décret n° 2017-1364 du 20 septembre 2017 fixant l'entrée en vigueur des dispositions du III de l'article 30 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 et des I à III de l'article 56 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 # Proposition n° 18 : faire converger la fiscalité applicable aux acteurs historiques de l’audiovisuel et aux nouveaux services numériques présents sur le marché français.
 
@@ -1017,7 +958,6 @@ Pour autant, les multiplexes ne contribuent pas au financement de la création �
 (1) P. Kopp, Le cinéma à l’épreuve des phénomènes de concentration : menace sur la filière indépendante du cinéma français, 7 juin 2016. (2) Id, p. 37. (3) INSEE, « La projection cinématographique : une croissance tirée par les multiplexes »,  INSEE Première, n° 1677, novembre 2017, p. 2. (4) Id, p. 3.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 représentent, en 2014, 24 % des recettes des grands groupes (1) et que les marges réalisées sur ces produits sont particulièrement élevées (2).
 
@@ -1030,7 +970,6 @@ En tout état de cause, comme certaines personnes entendues par la mission l’o
 (1) P. Kopp, Le cinéma à l’épreuve des phénomènes de concentration : menace sur la filière indépendante du cinéma français, 7 juin 2016, p. 39. (2) Le rapport précité de Pierre Kopp estime à 30 % la marge réalisée sur la confiserie et à 100 % celle réalisée sur la publicité. (3) P. Kopp, id., 7 juin 2016, p. 40. (4) Article L. 212-28 du code du cinéma et de l’image animée. (5) CNC, Bilan 2017, p. 255.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 Ainsi, afin de rétablir une plus grande équité fiscale entre les différentes formes d’exploitations en salle, d’endiguer les fermetures de salles indépendantes, dont le maillage territorial est indispensable pour permettre à tous d’accéder aux œuvres cinématographiques et participer à la revitalisation des centres-villes, et de faire participer les salles au financement de la création cinématographique en tant que telle, une évolution de la fiscalité applicable aux exploitants apparaît souhaitable. Certains ont ainsi avancé l’idée d’une nouvelle taxation assise sur les recettes de confiserie et, plus généralement, sur les recettes annexes des salles liées à l’exploitation cinématographique. Il serait opportun, au regard des enjeux de santé publique, de taxer les recettes issues de la consommation de produits gras ou sucrés. Cette mesure devra toutefois faire l’objet d’une étude d’impact plus poussée afin d’éviter une éventuelle répercussion sur les tarifs proposés aux spectateurs.
 
@@ -1043,7 +982,6 @@ Par ailleurs, une clarification des objectifs de politique publique qui sont ass
 La rapporteure estime que cet établissement public hybride, qui octroie des subventions, établit la réglementation, sanctionne son irrespect et tend à réguler le secteur, doit achever la mue débutée avec la création, en 2009, d’un poste de président. En effet, si le CNC s’est autonomisé du ministère de la Culture par ce biais, son contrôle n’apparaît pas avoir été renforcé, le CNC subissant de temps à autre le contrôle de la Cour des comptes ou du Parlement, mais aucun contrôle régulier. À l’instar des autres régulateurs du secteur, en particulier le CSA, il semble souhaitable de soumettre la nomination de son président au Parlement et de faire annuellement le bilan de son action par le biais, a minima, d’une audition par les commissions compétentes des deux chambres.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 # Proposition n° 20 : soumettre la nomination du président du CNC à la procédure prévue par l’article 13, alinéa 5, de la Constitution et permettre au Parlement de faire le bilan annuel de son action.
 
@@ -1058,7 +996,6 @@ Enfin, les différents contributeurs au financement du cinéma et de la créatio
 (1) CNC, La place des femmes dans l’industrie cinématographique et audiovisuelle, février 2017.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 III.  TROUVER LES TERMES D’UNE « NOUVELLE ALLIANCE » ENTRE LES ACTEURS DE L’AUDIOVISUEL
 
@@ -1077,7 +1014,6 @@ Les auteurs, qu’ils soient réalisateurs, scénaristes, compositeurs ou encore
 Si des accords interprofessionnels de cette nature permettent d’améliorer la transparence de la rémunération des auteurs, et doivent se poursuivre concernant l’intéressement après amortissement des auteurs, réalisateurs et scénaristes de fiction audiovisuelle, ils pourraient être rapidement mis à mal par certains services de vidéos à la demande par abonnement. En particulier, d’après les informations recueillies par la mission d’information, la pratique de Netflix apparaît, sur ce point, contraire au droit français : en déniant toute rémunération proportionnelle aux auteurs liée à l’exploitation de l’œuvre par une pratique de buy out, Netflix fragilise directement le droit d’auteur tel qu’il est conçu en Europe et singulièrement en France.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Dans ce domaine, il serait souhaitable que des négociations puissent être rapidement entamées par les ayants droit avec les plateformes, afin de garantir l’application de la rémunération proportionnelle aux auteurs français et d’assurer le respect du droit d’auteur et la transparence de ladite rémunération par l’accès aux données d’exploitation des œuvres détenues par les services de médias audiovisuels à la demande.
 
@@ -1094,7 +1030,6 @@ Dans le domaine de la musique, beaucoup remettent aujourd’hui en cause la faç
 (1) Article L. 214-1 du code de la propriété intellectuelle.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 Source : Adami.
 
@@ -1103,7 +1038,6 @@ Toutefois, le droit à rémunération équitable ne s’applique pas, à l’heu
 # Ainsi, dans l’univers numérique, la plupart des artistes-interprètes ne perçoivent aucune rémunération en contrepartie de la disponibilité ou de l’écoute, sur les services en ligne, des œuvres auxquelles ils ont pourtant
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 contribué. En effet, sauf à ce que l’artiste-interprète, dans le contrat par lequel il cède ses droits exclusifs au producteur de phonogramme, dispose de royalties – ce qui n’est le cas que des artistes les plus connus –, il ne peut prétendre à une rémunération complémentaire au-delà de son éventuel cachet initial. Les sociétés de gestion collective militent donc en faveur de la reconnaissance d’un droit inaliénable à la rémunération des artistes-interprètes, notamment applicable aux plateformes de streaming et de téléchargement direct.
 
@@ -1118,7 +1052,6 @@ En effet, un nouvel article avant l’article 14 prévoit que « les États memb
 (1) Le terme « proportionnelle » semble être une meilleure traduction de la version originale du texte.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 Au-delà, son article 13 est également très attendu des sociétés d’auteurs, qui y voient le moyen de remédier aux effets de l’actuel statut d’hébergeur des plateformes comme YouTube. En effet, celles-ci pourront, si la directive révisée voit le jour, opter pour la signature d’accords de licences justes et appropriés avec les ayants droit, qui couvriront alors les contenus déposés par les utilisateurs ou devront, à défaut, coopérer de bonne foi pour rendre indisponibles les contenus violant les droits d’auteur et les droits voisins, notamment par la mise en place d’un système de recours rapide et effectif.
 
@@ -1139,7 +1072,6 @@ Les articles 27 et 33 de la loi du 30 septembre 1986 posent le principe d’une 
 Ainsi, les chaînes hertziennes doivent consacrer chaque année 3,2 % de leur chiffre d’affaires net de l’année précédente à des dépenses contribuant au développement de la production d’œuvres cinématographiques européennes, dont 2,5 % consacrés aux œuvres d’expression originale française (EOF). Notamment, ces dépenses prennent la forme d’achats ou de préachats en exclusivité de droits de diffusion des œuvres cinématographiques sur leur service et d’investissements en parts de producteur dans le financement des œuvres (1).
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 Dans le domaine audiovisuel, elles ont l’obligation de consacrer au moins 15 % de leur chiffre d’affaires à la production d’œuvres européennes ou d’expression originale française, celles-ci ne faisant pas l’objet d’un sous-quota contrairement aux œuvres cinématographiques. En revanche, la production d’œuvres patrimoniales – soit les œuvres de fiction, d’animation, et les documentaires de création – doit représenter 10,5 % du chiffre d’affaires s’il est supérieur à 350 millions d’euros (2). Sont prises en compte au titre de la contribution les dépenses d’achat et de préachat de droits de diffusion, l’investissement en parts de producteur, le financement des travaux d’écriture et de développement ou encore les dépenses de formation des auteurs.
 
@@ -1154,7 +1086,6 @@ Il convient de noter que les quotas audiovisuels peuvent faire l’objet d’une
 (1) Articles 3 et 4 du décret n° 2010-747 du 2 juillet 2010 relatif à la contribution à la production d'œuvres cinématographiques et audiovisuelles des services de télévision diffusés par voie hertzienne terrestre. (2) En deçà, l’obligation est moindre : 8,5 % du chiffres d’affaires pour les éditeurs dont le chiffre d’affaires est inférieur à 100 millions d’euros ; 9,25 % et 9,5 % pour ceux dont le chiffre d’affaires est respectivement compris entre 100 et 200 millions d’euros et entre 200 et 350 millions d’euros. (3) 22 % des ressources totales de l’exercice en cours. (4) Décret n° 2010-1379 du 12 novembre 2010 relatif aux services de médias audiovisuels à la demande. (5) CSA, Rapport annuel 2017, juin 2018.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 ou de médias audiovisuels à la demande appartiennent au même éditeur, à ses filiales ou à la société qui le contrôle, ce qui n’est pas le cas, aujourd’hui, des obligations relatives aux œuvres cinématographiques. La rapporteure estimerait souhaitable que cette possibilité puisse leur être étendue.
 
@@ -1177,7 +1108,6 @@ OBLIGATIONS DES SMAD EN MATIÈRE D’INVESTISSEMENT DANS LES ŒUVRES
 Au total, en 2016, le montant global des contributions des chaînes s’établit à 1, 244 milliard d’euros, dont 410 millions d’euros pour les œuvres cinématographiques et 834 millions d’euros au titre de l’audiovisuel. France Télévisions est le premier contributeur au financement de la création, puisque le groupe représente 36,5 % des investissements en production audiovisuelle et cinématographique, contre 25,6 % pour le deuxième contributeur, le groupe Canal+. En valeur absolue, le groupe Canal+ est cependant le premier contributeur au financement du cinéma, avec 235 millions d’euros investis en 2016 (cf. infra).
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 LES CONTRIBUTIONS DES ÉDITEURS À LA PRODUCTION AUDIOVISUELLE ET
 
@@ -1192,7 +1122,6 @@ La législation a en effet connu une évolution importante en 2013, les chaînes
 (1) Décret n° 2010-416 du 27 avril 2010 relatif à la contribution cinématographique et audiovisuelle des éditeurs de services de télévision et aux éditeurs de services de radio distribués par les réseaux n'utilisant pas des fréquences assignées par le Conseil supérieur de l'audiovisuel et décret n° 2010-747 du 2 juillet 2010 relatif à la contribution à la production d’œuvres cinématographiques et audiovisuelles des services de télévision diffusés par voie hertzienne terrestre. (2) Le législateur est intervenu en 2009 afin de préciser les critères applicables aux œuvres audiovisuelles, jusqu’alors soumises au même régime que les œuvres cinématographiques, et en assouplir notablement l’application. (3) Loi n° 2013-1028 du 15 novembre 2013 relative à l’indépendance de l'audiovisuel public œuvre. Après une large consultation, un décret a été pris en 2015 (1) afin de fixer à 70 % la part de financement du devis de production de l’œuvre ouvrant cette possibilité et d’établir des critères d’indépendance complémentaires : l’investissement de la chaîne en part de coproduction ne peut représenter plus de 50 % de ses dépenses dans l’œuvre, l’obligeant ainsi à acheter ou pré-acheter des droits de diffusion ; l’encadrement de la détention des mandats de commercialisation et droits secondaires est renforcé.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 La notion de production indépendante
 
@@ -1213,7 +1142,6 @@ Une nouvelle réflexion s’est engagée en 2015 afin de rénover les relations 
 (1) Décret n° 2015-483 du 27 avril 2015 portant modification du régime de contribution à la production d'œuvres audiovisuelles des services de télévision.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 offertes aux producteurs. Elle a conduit à la signature de plusieurs accords permettant l’assouplissement de l’application des règles relatives aux investissements des éditeurs dans la production indépendante.
 
@@ -1228,7 +1156,6 @@ Toutefois, il est apparu au cours des auditions conduites par la mission d’inf
 - le niveau financier de l’obligation, soit la part du chiffre d’affaires net de l’année précédente devant être investie dans les œuvres : certains éditeurs ont ainsi proposé de donner un caractère progressif à cette obligation, afin de ne pas pénaliser les plus petits d’entre eux ; d’autres éditeurs se sont clairement prononcés en faveur de l’abandon pur et simple du système actuel de quota, estimant qu’ils avaient rempli leur rôle en ce qui concerne le tissu de la production indépendante, relativement fort, et de diversité, mais qu’ils constituaient désormais un frein pour les chaînes engagées dans une compétition internationale, la seule solution résidant dans la constitution de groupes intégrés (1) Aussi dite « part de souplesse », elle est comptabilisée en production non indépendante. (2) 4 ans au lieu de 3 ans pour les investissements réalisés au titre de la part indépendante.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 dans lesquels l’éditeur d’un service de télévision pourrait librement recourir à la filiale de production interne au groupe ;
 
@@ -1245,7 +1172,6 @@ Au final, les diffuseurs estiment se trouver dans une situation paradoxale : alo
 (1) L’accord interprofessionnel du 24 mai 2016 relatif à la négociation des mandats de commercialisation des œuvres audiovisuelles coproduites par les éditeurs et comptabilisées dans leurs obligations d’investissement en production indépendante prévoit que, dans le cas où le producteur ne dispose pas d’une capacité propre de distribution ou d’un accord cadre de distribution, ou renonce à distribuer le programme, alors un mécanisme « équitable, transparent et non discriminatoire » préside à l’octroi des mandats de commercialisation entre la filiale de l’éditeur et les distributeurs indépendants.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 tissu fort de production, ne l’est plus désormais, la situation économique des producteurs s’étant notablement renforcée face aux éditeurs. Comme le note le CSA, « la législation et réglementation française relative au recours à la production indépendante en matière d’œuvres audiovisuelles, et principalement d’œuvres patrimoniales, a permis en vingt-cinq ans l’émergence et le développement d’entreprises de production dont le chiffre d’affaires global et le catalogue sont consistants » (1). L’émergence de grands groupes de production aurait ainsi contribué à renforcer le pouvoir de négociation des producteurs face aux éditeurs.
 
@@ -1262,7 +1188,6 @@ S’agissant des mandats, les producteurs estiment qu’ils ont besoin de déten
 (1) CSA, Les chiffres clés de la production audiovisuelle 2016, janvier 2018, p. 7.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 système de financement et freiner le développement de nouveaux projets. Il n’est en effet pas inutile de rappeler que, « pour un programme commandé par un éditeur de services, il peut y avoir en amont une dizaine de développements proposés, et financés, par les producteurs mais non retenus par les diffuseurs. C’est dans un second temps, une fois la décision de production prise, que les éditeurs de service viennent financer une part très importante des coûts de fabrication de l’œuvre (…) La créativité et la diversité du secteur naissent pour une grande part de cette organisation » (1). Dès lors, la détention exclusive des mandats par le producteur apparaît pour beaucoup comme un impératif.
 
@@ -1281,7 +1206,6 @@ Comment intégrer les nouveaux acteurs numériques comme Netflix ou Amazon Prime
 (1) CSA, Les chiffres clés de la production audiovisuelle 2016, janvier 2018, p. 9.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 également permettre de donner un nouveau souffle aux négociations qui ont lieu avec les diffuseurs historiques que constituent les chaînes.
 
@@ -1294,7 +1218,6 @@ Toutefois, comme l’indique une récente étude du CSA et du CNC, si « leurs i
 (1) Libération.fr, « Netflix tout près des 3,5 millions d'abonnés en France », avril 2018. (2) OCS aurait 2,9 millions de clients d’après l’article de Libération.fr précité. (3) Basé au Luxembourg, la plateforme revendiquait 2 millions d’abonnés en juillet 2017. (4) Le chiffre de 1,4 million d’abonnés est rappelé par l’étude du CSA-CNC citée infra. (5) M. Maxime Saada a indiqué, lors de son audition devant la commission de la Culture, de l’Éducation et de la Communication du Sénat le 27 juin dernier, que le service Canalplay avait 200 000 abonnés. (6) CSA-CNC, La vidéo à la demande par abonnement en France : marché et stratégies des acteurs, mai 2018, p. 100.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 La transposition de la nouvelle version de la directive Services de médias audiovisuels devrait permettre au législateur français d’attraire ces nouveaux acteurs dans le champ de la régulation hexagonale, en passant du principe du pays d’origine à celui du pays de destination pour ce qui est de l’obligation de contribution. La principale difficulté résidera dans la définition de l’assiette de la contribution : la plupart des services de médias audiovisuels installés à l’étranger ayant une vocation mondiale, l’assiette de la contribution ne pourra être assise que sur la part de leur activité réalisée en France.
 
@@ -1309,7 +1232,6 @@ Proposition n° 28 : imposer aux services de vidéos à la demande par abonnemen
 (1) Article 13, paragraphe 2, de la proposition de la Commission européenne du 25 mai 2016.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 C.  RÉNOVER LA CHRONOLOGIE DES MÉDIAS POUR L’ADAPTER À LA
 
@@ -1332,7 +1254,6 @@ Ces accords peuvent être rendus obligatoires par un arrêté du ministère en c
 - à 10 mois, les chaînes de cinéma payantes ayant signé un accord avec les organisations du cinéma, comme Canal+, peuvent diffuser pour la première fois l’œuvre ; dans le cas contraire, elle devra attendre 12 mois pour le faire ; pour (1) L’article D. 231-2 du code du cinéma et l’image animée dispose que cette dérogation n’est possible « que si l’œuvre cinématographique a réalisé, au cours de sa quatrième semaine d’exploitation en salles de spectacles cinématographiques, un nombre d’entrées inférieur à deux cents ».
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 ces chaînes, une deuxième fenêtre de diffusion s’ouvre respectivement à 22 et 24 mois ;
 
@@ -1343,12 +1264,10 @@ ces chaînes, une deuxième fenêtre de diffusion s’ouvre respectivement à 22
 - les services de vidéos à la demande gratuits ont accès à l’œuvre à partir de 48 mois.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Source : CSA.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 –– -->
 
 Bien que l’accord de 2009 ait d’ores et déjà contribué à réduire certaines fenêtres (cf. supra), cette chronologie fait désormais l’objet de critiques nourries. En particulier, certains estiment que le délai laissé par le législateur à l’exploitation en salles serait trop long pour les consommateurs de biens culturels ne fréquentant pas assidûment les salles de cinéma et devant donc attendre 4 mois pour accéder à une œuvre en vidéo physique ou dématérialisée, ce qui favoriserait la piraterie, notamment car des copies de bonne qualité sont rendues possibles par la sortie en vidéogrammes à l’étranger.
 
@@ -1363,7 +1282,6 @@ Face à ces constats, le CNC a, dès 2012, relancé les négociations en formula
 Dans la proposition formulée par MM. Dominique d’Hinnin et François Hurard, la salle bénéficierait toujours de 4 mois d’exploitation, avec toutefois une dérogation possible à 3 mois pour les œuvres qui ont réalisé moins de 15 000 entrées au cours de leur deuxième semaine d’exploitation. L’exploitation en vidéo à la demande à l’acte serait possible dès la fin de la fenêtre de la salle et pour la durée totale de la chronologie, le dégel des droits devant permettre un accès permanent à l’œuvre. Les fenêtres de diffusion des chaînes seraient avancées à 7 mois pour les chaînes de cinéma payantes ayant signé un accord, et à 20 mois pour les chaînes gratuites vertueuses.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 –– -->
 
 Les services de vidéos à la demande par abonnement bénéficieraient également d’une potentielle avancée de leurs fenêtres, sous conditions : une fenêtre à 15 mois en cas d’accord avec les organisations du cinéma portant sur un minimum garanti par abonné, une clause de diversité des investissements et un engagement d’éditorialisation ; une fenêtre à 28 mois pour ceux qui consacreraient 21 % de leur chiffre d’affaires à des achats d’œuvres européennes et 17 % de leur chiffre d’affaires à des œuvres françaises ; 36 mois pour les services n’ayant conclu aucun accord.
 
@@ -1376,7 +1294,6 @@ Les fenêtres glissantes sont également critiquées par les chaînes payantes, 
 D’aucuns estiment également que les services de vidéo à la demande par abonnement bénéficient d’une avancée très conséquente de leurs fenêtres par rapport aux autres diffuseurs, comme les chaînes, notamment payantes, qui voient leurs fenêtres certes avancées, mais réduites dans le temps au profit de tels acteurs. À l’inverse, certains ont estimé souhaitable de rendre la chronologie neutre du point de vue technologique, en prévoyant une fenêtre identique pour les services payants qui s’engagent dans des conditions identiques dans le financement de la création, rappelant ainsi le principe même de la chronologie des médias.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 –– -->
 
 Les propositions relatives aux services à la demande par abonnement faites dans le cadre de cette médiation ne semblent par ailleurs pas séduire les principaux concernés, les représentants de Netflix ayant déclaré lors de leur audition par la mission d’information qu’ils n’avaient pas l’intention de sortir leurs films en salles dès lors qu’ils ne pouvaient pas être disponibles au même moment sur leur plateforme (1). Si cet acteur ne souhaite pas tirer profit des avancées permises par la proposition issue de la médiation, celle-ci a l’avantage de ne pas fermer la porte à l’émergence d’un tel acteur en France ou en Europe.
 
@@ -1399,7 +1316,6 @@ Enfin, pour permettre l’accès de tous aux œuvres sur l’ensemble du territo
 (1) Audition du 27 juin 2018.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 –– -->
 
 IV.  DONNER PLUS DE VISIBILITÉ À LA CRÉATION FRANÇAISE DANS TOUTE SA DIVERSITÉ
 
@@ -1420,7 +1336,6 @@ Cela souligne également la nécessité de repenser les fondements de notre rég
 La télévision numérique terrestre (TNT) fait aujourd’hui l’objet d’une controverse entre ceux qui estiment qu’il s’agit d’un réseau technologiquement dépassé – certaines déclarations, clairement hâtives, apparaissent regrettables sur ce point – et ceux qui souhaitent qu’elle soit modernisée pour remplir ses fonctions jusqu’à ce que l’ensemble des foyers aient effectivement accès à la télévision par d’autres moyens, en particulier internet.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 –– -->
 
 En effet, pour certains, la TNT serait rapidement supplantée par le déploiement du très haut débit dans les foyers français et par la couverture mobile en 5G sur l’ensemble du territoire. Lancé en 2013, le plan « Très haut débit » doit assurer, grâce à un investissement de 20 milliards d’euros en dix ans, un débit de 30 mégabits par seconde pour tous en 2022, et un débit minimal de 8 mégabits par seconde d’ici 2020. De fait, depuis la fin de l’année 2016, plus de 50 % du territoire est déjà couvert par le très haut débit, et la télévision par internet a atteint, au dernier trimestre 2017, le même taux de pénétration dans les foyers que la réception hertzienne terrestre (1).
 
@@ -1435,7 +1350,6 @@ Au-delà, la TNT est aujourd’hui le seul mode de réception à réunir certain
 4ème trimestres 2017 pour la télévision et de l’année 2017 pour la radio, 2018. (2) M. Olivier Huart, président directeur général de TDF, a ainsi estimé à dix à douze ans le nombre d’années nécessaires à la seule éligibilité de 97 % du territoire, sans évoquer l’usage effectif de la fibre, qui nécessite un raccordement à l’intérieur des logements ainsi qu’un abonnement spécifique. (3) La TNT y est respectivement reçue dans 60,9 % et 60,3 % des foyers. (4) Au total, l’étude Qualité et accès TV du 6 juillet 2018, réalisée par l’IFOP pour TDF estime que 68 % des foyers français reçoivent en réalité la télévision par la TNT. (5) 97 % en métropole.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 –– -->
 
 # réception apparaît du reste plébiscité par les Français, qui considèrent à 62 % qu’il est important d’avoir un accès à la TNT dans son logement (1).
 
@@ -1452,14 +1366,12 @@ Au-delà, il apparaît nécessaire, pour permettre l’accès effectif et perman
 (1) IFOP, Qualité et accès TV, 6 juillet 2018. (2) Une qualité de diffusion supérieure, en haute définition améliorée ou en ultra haute définition, consommera un débit plus élevé que les standards actuels de la TNT. (3) Hybrid Broadcast Broadband Television.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 –– -->
 
 MODES DE RÉCEPTION DE LA TÉLÉVISION AU DERNIER SEMESTRE 2017
 
 Source : CSA, Observatoire de l’équipement audiovisuel des foyers de France métropolitaine Résultats des 3ème et 4ème trimestres 2017 pour la télévision et de l’année 2017 pour la radio, 2018.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 –– -->
 
 \2.  Soutenir et accélérer le déploiement de la radio numérique terrestre au bénéfice des auditeurs
 
@@ -1476,7 +1388,6 @@ Il existe également, dans ce domaine, un enjeu de sécurité : les réseaux int
 (1) Digital audio broadcasting. (2) Contrairement à la TNT qui s’est substituée à la télévision analogique.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 –– -->
 
 souvent signataires de conventions avec les services départementaux d’incendie et de secours, pour alerter la population locale en cas de sinistre. La radiodiffusion a par exemple été utilisée après l’ouragan Irma, qui avait frappé Saint-Martin et Saint-Barthélemy, pour informer et protéger les populations.
 
@@ -1495,7 +1406,6 @@ En matière audiovisuelle, la diversité culturelle est assurée tant par l’ex
 (1) CSA, Feuille de route 2018-2020 pour le déploiement du DAB+, décembre 2017.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 –– -->
 
 américains, qui tendent à inonder le marché, et de favoriser l’achat de programmes nationaux alors plus onéreux que leurs concurrents étrangers, le législateur inscrit le principe de quotas de diffusion dans la loi du 30 septembre 1986.
 
@@ -1510,7 +1420,6 @@ Parallèlement, l’article 13 du décret du 2 juillet 2010 relatif à la contri
 [^30]: 30 septembre 1986 et fixant les principes généraux concernant la diffusion des œuvres cinématographiques et audiovisuelles par les éditeurs de services de télévision. (5) Décret n° 90-66 du 17 janvier 1990 précité. (6) Sans toutefois que le quota d’œuvres européennes puisse être inférieur à 50 %. (7) Article 7 du décret du 17 janvier 1990 précité.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 –– -->
 
 Des quotas sont également applicables, depuis 2010, aux services de médias audiovisuels à la demande (SMAD) dont l’offre comporte au moins vingt œuvres cinématographiques ou audiovisuelles (5). À tout moment, ils sont tenus de proposer, dans leur catalogue d’œuvres cinématographiques comme audiovisuelles, au moins 60 % d’œuvres européennes et 40 % d’œuvres EOF. Par ailleurs, ces éditeurs sont tenus, sur la page d’accueil de leur service, de réserver « à tout moment une proportion substantielle des œuvres, dont l’exposition est assurée autrement que par la seule mention du titre, à des œuvres européennes ou d’expression originale française, notamment par l’exposition de visuels et la mise à disposition de bandes annonces. »
 
@@ -1523,7 +1432,6 @@ La situation a passablement évolué, en tout cas en ce qui concerne la créatio
 [^85]: 85 créations françaises dans le top 100 des fictions en 2017 ».
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 –– -->
 
 productions françaises réalisent également des audiences télévisuelles très importantes en 2017 par rapport aux films étrangers : les films Les Bronzés font du ski, Intouchables, Lucy et La famille Bélier figurent loin devant le premier film américain dans le classement des meilleures audiences de l’année 2017, tous programmes confondus (1). Dans ce contexte, l’assouplissement des exigences liées aux heures de grande écoute pourrait être envisagé, au moins à titre expérimental.
 
@@ -1540,7 +1448,6 @@ Au-delà du quota d’œuvres présentes dans le catalogue, c’est leur degré 
 (1) Respectivement à la 13e, 14e, 15e et 20e place, contre la 52e place pour le film San Andreas. (2) Le catalogue de Netflix au Portugal ne comporte que 12 % d’œuvres européennes, contre 21 % pour les catalogues proposés en France, en Espagne et en Italie, d’après l’étude conjointe CSA/CNC sur la vidéo à la demande par abonnement en France de 2018. (3) CSA-CNC, La vidéo à la demande par abonnement en France : marché et stratégies des acteurs, mai 2018.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 –– -->
 
 Dans cette optique, les représentants de Netflix ont indiqué à la rapporteure, lors de leur audition, qu’ils réfléchissaient actuellement à une meilleure indexation des contenus par pays, afin que les utilisateurs puissent plus facilement y accéder s’ils le souhaitent. Toutefois, une telle solution ne semble pas à même de garantir, en tant que telle, la diversité culturelle des œuvres proposées par ce type de services.
 
@@ -1559,7 +1466,6 @@ Des aménagements sont toutefois prévus pour certains types de radios :
 - les radios spécialisées dans la promotion de jeunes talents peuvent ne diffuser que 35 % de titres francophones, si 25 % au moins du total des titres diffusés est le fait de nouveaux talents ; Fun Radio ou Virgin Radio en font partie ;
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 –– -->
 
 - depuis 2016 (1), les radios dites de découverte musicale, caractérisées par la diversité des titres diffusés (2), peuvent n’être soumises qu’à un quota de 15 % de nouvelles productions francophones ou de nouveaux talents francophones ; Ouï FM et Radio Nova ont notamment choisi de s’inscrire dans ce régime.
 
@@ -1568,7 +1474,6 @@ La loi du 7 juillet 2016 relative à la liberté de la création, à l’archite
 (1) Loi n° 2016-925 du 7 juillet 2016 relative à la liberté de la création, à l'architecture et au patrimoine. (2) Les radios spécialisées dans la découverte musicale sont définies comme celles « qui diffusent au moins mille titres différents sur un mois donné dont la moitié au moins sont des nouvelles productions, chacun de ces titres n’étant pas diffusé plus de cent fois sur cette même période ».
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 –– -->
 
 Communication du CSA du 25 novembre 2016 sur la méthode de vérification du respect par les radios des obligations de diffusion de chansons d’expression française
 
@@ -1603,7 +1508,6 @@ Dès lors, 30 diffusions ne sont pas prises en compte pour apprécier le respect
 Le taux de nouveaux talents s’établit par conséquent à (1 300 - 30) / 5 000 = 1 270 / 5 000 soit 25,4 %. Ce taux doit alors être comparé au taux souscrit par la radio.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 –– -->
 
 Par ailleurs, une forme de prime à la diversité a également été introduite pour l’ensemble des radios musicales, à l’exception de celles bénéficiant des régimes spécifiques « patrimoine » et « découverte » : elles peuvent bénéficier d’un quota de chansons francophones abaissé à 35 % – et 30 % pour les radios de promotion des jeunes talents – en contrepartie d’engagements substantiels en matière de diversité musicale, applicables aux heures d’écoute significative et portant sur :
 
@@ -1626,7 +1530,6 @@ Pour autant, la réforme opérée par la loi du 7 juillet 2016 ne semble pas fai
 (1) Observatoire de l’économie de la musique, Indicateurs de la diversité musicale dans le paysage radiophonique À partir d’un panel de 42 radios, rapport 2017, 2018.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 –– -->
 
 estiment que le plafonnement des rotations, s’il est plutôt favorable au modèle économique des majors, leur est nuisible : la surexposition relative de l’un de leurs artistes est nécessaire à la compensation des échecs commerciaux des autres artistes qu’ils promeuvent. Là où les grands groupes peuvent compenser la limitation des rotations par les autres artistes qu’ils portent, les labels indépendants disposent généralement d’un portefeuille plus restreint d’artistes à succès, dont ils doivent dès lors maximiser la rentabilité. Au final, certains estiment que ce dispositif a un effet adverse sur la chanson francophone, les titres internationaux pouvant, eux, être diffusés de très nombreuses fois et mieux capter, de ce fait, l’attention des auditeurs.
 
@@ -1641,7 +1544,6 @@ Radio France est également soumise, par son contrat d’objectifs et de moyens,
 # Proposition n° 33 : harmoniser les indicateurs de diversité musicale dans la programmation de Radio France avec les quotas applicables aux radios privées.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 –– -->
 
 INDICATEURS DE LA DIVERSITÉ DE LA PROGRAMMATION MUSICALE À RADIO FRANCE
 
@@ -1658,7 +1560,6 @@ C.  ASSOUPLIR LES CONDITIONS DE DIFFUSION DES ŒUVRES CINÉMATOGRAPHIQUES À LA 
 La baisse de la fréquentation des cinémas, liée à l’essor de la télévision, a conduit, dans les années 1980, à l’établissement de diverses règles visant à préserver l’exploitation des films en salles. La chronologie des médias en fait partie. Si elle a gardé toute sa pertinence en tant que telle, ce n’est pas le cas des règles entourant la diffusion des films à la télévision.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 –– -->
 
 En février 1986, la création d’une nouvelle chaîne privée et gratuite, La Cinq de Silvio Berlusconi, dont le cahier des charges lui permet de diffuser fréquemment des films sortis en salle il y a moins de deux ans, émeut les exploitants, qui craignent que la surexposition des œuvres cinématographiques à la télévision ne limite l’appétit des spectateurs pour ce format et conduise ainsi à la désertion des salles. En réaction à cette crainte, en septembre 1986, le législateur prévoit qu’un décret fixera le régime de diffusion des œuvres cinématographiques et audiovisuelles.
 
@@ -1671,7 +1572,6 @@ Les arguments qui avaient cours dans les années 1980 n’ont plus aucune validi
 (1) Décret n°90-66 du 17 janvier 1990 pris pour l'application de la loi n° 86-1067 du 30 septembre 1986 et fixant les principes généraux concernant la diffusion des œuvres cinématographiques et audiovisuelles par les éditeurs de services de télévision. (2) Une exception est toutefois ménagée pour les films d’art et d’essai diffusés le mercredi et le vendredi en deuxième partie de soirée. (3) Bilan 2017 du CNC, p. 30.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 –– -->
 
 demande, de la télévision de rattrapage ou de leurs propres enregistrements, il paraît illusoire et anachronique de tenter de contraindre les habitudes prises en matière de consommation délinéarisée.
 
@@ -1688,7 +1588,6 @@ Si cette réglementation, sur le plan des principes, semble avoir largement perd
 (1) T. Candilis, P. Levrier, J. Manigne, M. Rogard et M. Tessier, La télévision connectée. Rapport au ministre de la culture et de la communication et au ministre chargé de l’industrie, de l’énergie et de l’économie numérique, novembre 2011, p. 14.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 –– -->
 
 sur cette case sont à 85 % des œuvres européennes ou d’expression originale française.
 
@@ -1709,7 +1608,6 @@ Les territoires ultra-marins méritent en effet qu’une visibilité plus forte 
 En ce qui concerne France 4, il apparaît en effet que le choix de dédier une chaîne aux jeunes et à la famille était judicieux – c’est effectivement le modèle qui s’est imposé à l’étranger –, mais qu’il a été trop tardif pour constituer un succès.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 –– -->
 
 # En ce sens, la décision du Gouvernement anticipe sur l’avenir probable des programmes jeunesse, qui réside notamment dans la délinéarisation.
 
@@ -1724,7 +1622,6 @@ Il convient également de ne pas sous-estimer les enjeux liés à l’exposition
 La libération programmée de deux canaux de la TNT impose également d’anticiper dès à présent les alternatives qu’elle offre. Sur ce point, la rapporteure estime qu’il serait préférable, eu égard au nombre déjà important de chaînes sur la TNT, de ne pas lancer un nouvel appel d’offres pour la création de chaînes supplémentaires. Les éditeurs étant déjà placés dans une situation délicate, notamment en ce qui concerne le partage des recettes publicitaires, il n’apparaît pas réaliste de permettre la création de deux nouvelles chaînes. La libération, in fine, de deux canaux, dont l’un en haute définition, pourrait en revanche permettre de diffuser en haute définition une partie des trois dernières chaînes de la TNT qui ne le sont pas (1).
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 –– -->
 
 # Proposition n° 37 : réattribuer les canaux libérés par France 4 et France Ô aux chaînes existantes et diffuser un nombre plus élevé de chaînes de la TNT en haute définition.
 
@@ -1737,7 +1634,6 @@ Pour accroître la spécificité du service public télévisé par rapport aux c
 (1) Paris Première, LCI et Franceinfo ne sont pas diffusées en haute définition.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 –– -->
 
 spectacle vivant aux heures de grande écoute) ne garantit pas la mise en valeur d’une offre culturelle de qualité » (1).
 
@@ -1756,7 +1652,6 @@ Le service public porte également une responsabilité plus importante que les a
 (1) CSA, Rapport annuel 2017, juin 2018, p. 125. (2) Op.cit., p. 126. (3) A. Taquet, « Audiovisuel et handicap : contributions à une société inclusive », juillet 2018.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 –– -->
 
 Au-delà, il apparaît indispensable d’affirmer le rôle du service public dans la transformation du regard que porte la société sur les handicaps. Si plusieurs journaux télévisés, documentaires ou fictions sont consacrés chaque année à ce sujet, ce dont la rapporteure ne peut que se féliciter, il faudrait également assurer la présence à l’écran d’un plus grand nombre de personnes en situation de handicap, sans que ce handicap ne constitue un élément déterminant de leur présence. Le journal télévisé se prête particulièrement à cette exigence : les personnes en situation de handicap y sont aujourd’hui généralement représentées lors de sujets consacrés au handicap, mais plus rarement dans le cadre des micros-trottoirs, par exemple. Dans le domaine de la fiction également, plus de programmes mettant en scène des personnes en situation de handicap sans traiter du sujet en tant que tel sont nécessaires. C’est du reste ce que France Télévisions a amorcé avec la série Caïn, qui met en scène un policier atteint d’un handicap moteur.
 
@@ -1769,7 +1664,6 @@ En parallèle des mesures prises en matière de parité au CNC (cf. supra) et de
 # Proposition n° 40 : renforcer les obligations de France Télévisions en matière de parité, notamment en ce qui concerne les réalisateurs auxquels le groupe fait appel.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 –– -->
 
 # ANNEXE I RÉCAPITULATIF DES PROPOSITIONS
 
@@ -1818,7 +1712,6 @@ des contenus audiovisuels.
 cadre des pouvoirs de contrôle et d’évaluation du Parlement.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 –– -->
 
  Proposition n° 12 : autoriser la publicité segmentée et géolocalisée à la
 
@@ -1867,7 +1760,6 @@ culturelles à une nouvelle commission dédiée à la prospective au sein du CNC
 d’exploitation de leurs œuvres disponibles sur les services de médias audiovisuels à la demande, établis en France comme à l’étranger.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 –– -->
 
  Proposition n° 24 : favoriser l’actualisation des accords assurant la
 
@@ -1918,7 +1810,6 @@ francophones et de jeunes talents sur les pages d’accueil des sites et applica
 diffusion des œuvres cinématographiques à la télévision, sans préjudice des obligations de financement des chaînes.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 –– -->
 
  Proposition n° 36 : sanctuariser les crédits dédiés à l’animation afin de
 
@@ -1941,7 +1832,6 @@ obligations applicables aux chaînes privées en matière d’accessibilité des
 matière de parité, notamment en ce qui concerne les réalisateurs auxquels le groupe fait appel.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 –– -->
 
 # ANNEXE II AUDITIONS CONDUITES PAR LA MISSION D’INFORMATION
 
@@ -1984,7 +1874,6 @@ directrice générale, et M. Frédéric Bereyziat, directeur général adjoint
 (ARCEP) – M. Sébastien Soriano, président,
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 –– -->
 
 Mme Clémentine Beaumont, directrice communication et partenariats, et M. Jean Cattan, conseiller du président
 
@@ -2027,7 +1916,6 @@ directeur général, M. Anthony Colombani, directeur des affaires publiques, M. 
  Molotov TV – M. Jean-Marc Denoual, directeur général, et M. Jean-Pierre Paoli, consultant
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 –– -->
 
  TF1 (*) – M. Jean-Michel Counillon, secrétaire général, M. Ara Aprikian, directeur général adjoint contenus, M. Régis Ravanas, directeur général adjoint publicité, et Mme Nathalie Lasnon, directrice des affaires réglementaires et concurrence
 
@@ -2068,7 +1956,6 @@ Mme Ombeline Bartin, responsable des relations institutionnelles
 Masseran, président, Mme Pauline Grimaldi, vice-présidente, M. Yves Elalouf, vice-président, M. Pierre Olivier, vice-président, et M. Jérôme Soulet, trésorier
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 –– -->
 
  Groupe Orange (*) – M. Nicolas Guérin, secrétaire général du Groupe
 
@@ -2113,7 +2000,6 @@ président, M. Jean-Éric Valli, président des Indés Radios, M. Kevin Moignoux
 - Syndicat national de l’édition phonographique (SNEP) (*) – M. Guillaume Leblanc, directeur général
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 –– -->
 
 # Syndicat national des radios libres (SNRL) – M. Emmanuel Boutterin,
 
@@ -2152,7 +2038,6 @@ interprètes (Spedidam) (*) – M. François Nowak, président, M. Xavier Blanc,
 # - Syndicat des entreprises de distribution de programmes audiovisuels (SEDPA) – Mme Emmanuelle Bouilhaguet, présidente, Mmes Daniela Elstner et Raphaëlle Mathieu, membres du bureau
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 –– -->
 
 # Syndicat des producteurs de films d’Animation (SPFA) – M. Marc
 
@@ -2193,7 +2078,6 @@ président, Mme Isabelle Madelaine, vice-présidente, M. Frédéric Goldsmith, d
 Renauld, président, M. Fabrice Schlosser, président du syndicat des télévisions locales de France et directeur de Canal 32, et Mme Caroline Richard, cabinet Domaines Publics
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 –– -->
 
 # Administration des droits des artistes et musiciens interprète (Adami) –
 
@@ -2240,7 +2124,6 @@ Mme Frédérique Bredin, présidente, M. Christophe Tardieu, directeur général
 Mme Caroline Guenneteau, directrice juridique de beIN Sports,
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 –– -->
 
 Mme Muriel Guidoni-Deregnaucourt, déléguée générale de l’Association des chaînes conventionnées éditrices de services (ACCeS), M. François Lhospitalier, directeur juridique & conformité de la Fédération Française de Tennis (FFT), et M. Didier Quillot, directeur général exécutif de la Ligue de Football Professionnel (LFP)
 
@@ -2277,7 +2160,6 @@ Demguilhem et M. Didier Givodan, délégués syndicaux centraux
 # - Association française des cinémas d’art et d’essai (AFCAE) – M. Renaud Laville, délégué général
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 –– -->
 
 # Syndicat national des artistes et des professionnels de l’animation, du sport et de la culture (SNAPAC-CFDT) – M. Jean Garcia, secrétaire général, et M. Alain Bergé, négociateur
 

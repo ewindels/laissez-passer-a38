@@ -59,12 +59,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 PRÉSENTATION DES CRÉDITS Mission Pouvoirs publics 7 -->
 
 ## PRÉSENTATION DES CRÉDITS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission PRÉSENTATION DES CRÉDITS PLR 2006 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET ACTION
 
@@ -91,12 +89,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 11 -->
 
 ## RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLR 2006 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -109,7 +105,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 13 -->
 
 # SÉNAT
 
@@ -125,7 +120,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLR 2006 -->
 
 # LA CHAÎNE PARLEMENTAIRE
 
@@ -140,12 +134,10 @@ L'utilisation de la dotation de la chaîne parlementaire et les résultats des s
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 17 -->
 
 ## RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLR 2006 -->
 
 # PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -168,7 +160,6 @@ Le paragraphe II de l'article 115 de la loi de finances pour 2002 (n°2001-1275 
 Les charges des services (secrétariat général, cabinet, état-major particulier, commandement militaire, services administratifs), qui représentent plus de la moitié des dépenses totales, regroupent les achats de fournitures courantes (4,227 M€), les prestations de services (10,631 M€) et les dépenses d'équipement et de travaux (1,966 M€). Les dépenses de fonctionnement constituent la part la plus importante des charges des services (88,31 %). Elles se caractérisent par leur grande stabilité (14,858 M€ en 2006/14,800 M€ en 2005). Toutefois, si la structure des achats reste la même d'une année sur l'autre (alimentation, fluides, fournitures administratives, petit équipement…), la part des achats dans les dépenses de fonctionnement tend à diminuer, conformément aux prévisions, par rapport au poste de dépenses "services extérieurs" (+ 0,250 M€ par rapport à 2005), en raison du recours accru à l'externalisation qu'il s'agisse de prestations informatiques ou d'opérations de maintenance d'équipements techniques. Les autres charges concernent le fonctionnement des différents services (frais d'assurance, documentation, abonnements, accès à des banques de données, site internet, frais postaux …) - qui représentent près de 10 % des services extérieurs - sont restées stables. Sur le plan qualitatif, l'exécution du budget 2006 traduit principalement deux démarches volontaristes : d'une part, privilégier les comportements éco-responsables, d'autre part, améliorer l'efficacité des services. La Présidence de la République a ainsi poursuivi une politique résolument soucieuse de protection de l'environnement, qu'il s'agisse de réduire les consommations d'énergie (la consommation d'électricité a ainsi diminué de 5 % de 2004 à 2006), de privilégier le choix du papier recyclé, de trier de façon sélective les déchets ou encore, au service automobile, d'adopter un plan de protection de l'environnement avec notamment l'utilisation de produits répondant aux normes de respect de l'environnement et l'utilisation de biocarburants (50 % des véhicules fonctionnent au gazole biocarburant dont notamment les deux véhicules du Chef de l'État). Quant à la volonté d'améliorer l'efficacité des services, elle s'est traduite par des opérations d'aménagement visant à améliorer les conditions de travail des personnels mais aussi par d'autres démarches comme la recherche de synergies au service des télécommunications et de l'informatique ou l'enrichissement du service rendu pour le site internet de la Présidence de la République. Diverses opérations d'aménagement ont parallèlement été conduites avec notamment l'installation de nouveaux équipements dans certains services techniques, avec la mise en place d'un système renforcé de protection incendie au restaurant des personnels et dans les offices du Palais de l'Élysée, et la remise aux normes et le contrôle des appareils de levage au service automobile. Dans le domaine des télécommunications et de l'informatique, la mise en commun des moyens et le regroupement des compétences ont facilité la prise en compte des exigences de fiabilité et de sécurité des utilisateurs. La mise en place d'un dispositif de stockage centralisé des données informatiques, la rénovation de la messagerie ou encore l'amélioration des installations téléphoniques des résidences présidentielles comptent parmi les réalisations 2006. Enfin, la rénovation du site internet de la Présidence de la République s'est poursuivie en 2006 avec la refonte éditoriale du site junior, la mise en conformité de l'ensemble des contenus avec les normes internationales relatives à l'accessibilité et la création de fichiers au format vidéo et audio. Les crédits d'équipement et de travaux (1,966 M€) représentent 11,69 % des charges de services. Outre le renouvellement du parc automobile, ils ont permis de poursuivre le remplacement du parc de micro-ordinateurs des services ainsi que la mise en conformité des réseaux de transport d'informations. Un système de sécurisation des autocommutateurs du Palais de l'Élysée a aussi été mis en place dans le cadre du plan de lutte contre les inondations.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 19 -->
 
 ## DOTATION DU PRÉSIDENT DE LA RÉPUBLIQUE
 
@@ -183,7 +174,6 @@ Les dépenses de personnel (14 634 956 €) représentent 45,19% du budget de la
 Les charges relatives aux impôts et taxes ont été réduites de près de 37 % en raison de l'exonération de taxe sur les salaires dont a bénéficié la Présidence de la République en cours d'année 2006. Elles représentent 1,56 % du montant total des dépenses.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLR 2006 -->
 
 ## CHARGES EXCEPTIONNELLES
 
@@ -212,7 +202,6 @@ Les ressources s'élèvent à 330 617 € et correspondent essentiellement aux p
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 21 -->
 
 # CONSEIL CONSTITUTIONNEL
 
@@ -245,7 +234,6 @@ L’exercice 2006 présente un excédent de 285.110,93 € (tableau des dotation
 Action 1 : Contrôle des normes Le budget initial était de  1.785.900,00 € Les dépenses se sont élevées à  1.764.993,71 € La prévision budgétaire affectée au contrôle des normes a été respectée. Action 2 : Élections Le budget initial était de  1.400.050,00 € Les dépenses se sont élevées à  1.232.118,75 € Un excédent de 167.931,25 € est dégagé ; il résulte de report d’achats en 2007 notamment de matériels informatiques réservés à l’élection présidentielle. Action 3 : Relations extérieures – formation Le budget initial était de  1.009.850,00 € Les dépenses se sont élevées à 1.018.010,78 €
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLR 2006 -->
 
 Le dépassement est de 8.160,78 € : il résulte du coût d’organisation du congrès de l’ACCPUF (Association des Cours Constitutionnelles ayant en Partage l’Usage du Français) non prévu et non budgété lors de l’établissement des prévisions budgétaires.
 
@@ -262,7 +250,6 @@ Le budget réservé à la formation et aux missions des personnels (hors membres
 -Peinture et nettoyage de fond dans plusieurs bureaux, - Nettoyage de tapis du Mobilier national, - Augmentation des installations électriques, ligne informatique spécifique, - Pose de parquet en remplacement des moquettes dans plusieurs bureaux, - Restauration d’un plafond du 1er étage (partie historique), - Travaux d’ébénisterie sur un canapé du Mobilier national. Action 5 : Frais généraux Le budget initial était de  1.270.000,00 € Les dépenses se sont élevées à 1.183.745,50 € Un excédent de 86.254 € est constaté. Il résulte d’achats non réalisés en mobilier de bureau et du report sur l’exercice 2007 du remplacement de matériel informatique pour 37.000 € : sur ce point, il est constaté que le Conseil constitutionnel n’a pas strictement respecté le délai de renouvellement du matériel tel que prévu par le constructeur. Enfin, 2.991 € sont constatés en excédent sur le budget affecté au parc automobile du fait de moindres frais d’entretien.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 23 -->
 
 ## CONCLUSION
 
@@ -281,7 +268,6 @@ Un excédent d’exercice est constaté à 285.110,93 € du fait pour l’essen
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLR 2006 -->
 
 # COUR DE JUSTICE DE LA RÉPUBLIQUE
 

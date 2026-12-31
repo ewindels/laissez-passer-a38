@@ -69,7 +69,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - D - Une dynamique salariale portée principalement par les mesures issues des protocoles pour la modernisation des ressources humaines de 2022 — p. 57
@@ -108,7 +107,6 @@ Pour la première fois depuis 1980, une loi spéciale a été votée le 23 déce
 A l’échelle de la mission, les services votés ont été respectés, le niveau de dépenses réalisées au 14 février 2025 étant inférieur aux crédits ouverts.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Des mouvements modestes en cours de gestion et ce malgré les évènements conjoncturels intervenus en 2025 qui permettent d’atteindre un niveau d’exécution conforme à la programmation
 
@@ -157,7 +155,6 @@ Au sein du programme 176, police nationale, les personnels administratifs, techn
 [^2]: 2 Les JOP ont également eu un impact sur la part indiciaire à travers la quantité importante d’heures supplémentaires à indemniser en 2024. 3 Cette catégorie regroupe à la fois les personnels titulaires et les personnels contractuels.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Si ce phénomène résulte de l’évolution progressive de la sociologie des agents de la police et de la gendarmerie nationales - « civilianisation » des personnels et recours accru aux personnels contractuels – il constitue surtout un point de vigilance. En effet, les personnels administratifs comme civils ou les contractuels sont sur-représentées dans les sorties par rapport à leur poids dans les effectifs de la police et la gendarmerie nationales. Or ils occupent souvent des postes administratifs (fonctions supports) sur lesquels les employeurs peinent à attirer des actifs, ou des postes techniques (numérique) à haute valeur ajoutée. En conséquence, sans politique des ressources humaines spécifique, tant sur le plan contractuel qu’en termes de parcours professionnel, un triple risque existe : en premier lieu, fragiliser les fonctions supports ; en deuxième lieu réduire le nombre d’agents dédiés aux missions opérationnelles, ceux-ci étant réaffectés sur des missions administratives ; en dernier lieu, perdre des compétences techniques en particulier dans le champ du numérique.
 
@@ -200,7 +197,6 @@ Sur le plan des ressources humaines, la question de la professionnalisation des 
 [^5]: 5 Principaux projets : La Tontouta (988) – Remise à niveau du cantonnement de la gendarmerie mobile (8,4 M€) ; Melun (77) construction des locaux de services et techniques pour l’escadron de gendarmerie mobile (8 M€) et stand de tir (5,8 M€), réhabilitation de l'emprise de Chauny (02) (16 M€), rénovation énergétique d’un bâtiment à Saint-Astier (24) (6 M€).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Pour l’ensemble de ces raisons, la Cour recommande que la gendarmerie comme la police nationale conçoivent, chacune pour ce qui la concerne, une doctrine de suivi budgétaire des projets informatiques et numériques qui permettent un meilleur pilotage de ceux-ci.
 
@@ -299,7 +295,6 @@ Dans cette troisième année de mise en œuvre de la loi d’orientation et de p
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t136 pages=16 -->
 - **Titre** : Tableau n° 2 : mesures nouvelles en loi de finances initiale pour 2025 (en CP, en M€)
@@ -337,7 +332,6 @@ L’ouverture de gestion 2025 s’inscrit dans un contexte d’application de la
 [^6]: 6 Les mesures nouvelles excluent les mesures salariales prévues par le protocole de modernisation RH de 2022 et les extensions en années pleines de mesures mises en œuvre en 2024.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Hors-titre 2, les crédits relatifs aux services votés pour 2025 de la mission Sécurités sont de 5 062,45 M€ en AE et 3 971,89 M€ en CP. En prenant en compte le blocage à 75 % de la ressource ouverte en AE et CP, des reports de crédits limités aux AENE et fonds de concours, du niveau des fonds de concours et des attributions, les crédits disponibles et ressources attendues de la mission ont été évalués à 1 867,15 M€ en AE et 1 248,71 M€ en CP. Au regard de la prévision des dépenses se rapportant aux services votés sur le premier trimestre, la programmation présente un solde de crédits à hauteur de 922,02 M€ en AE et 144,34 M€ en CP. Pour le titre 2, les crédits disponibles pour la période des services votés s’élèvent à 5 294,71 M€ dont 3 299,74 M€ hors CAS.
 
@@ -356,7 +350,6 @@ Hors titre 2, la prévision de ressources en CP disponibles au 1er trimestre soi
 [^7]: 7 Le relèvement du taux de contribution civil au CAS Pensions a concerné l’ensemble des dépenses de l’État et n’est donc pas spécifique à la gendarmerie nationale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Comme pour le programme 176, l’exécution en services votés n’appelle pas de remarques particulières, le niveau de dépenses réalisées au 14 février 2025 étant inférieur aux crédits ouverts.
 
@@ -377,7 +370,6 @@ Les cas de sous-budgétisation relevés par la CBCM sont moins nombreux qu’en 
 [^8]: 8 Documents de programmation unique (DPU) et documents prévisionnels de gestion des emplois et crédits de personnel (DPGECP) des quatre programmes. 9 Les mesures dites « Kasbarian » prévoyait le passage de 1 à 3 jours de carence en cas d’arrêt maladie et la réduction de l’indemnisation de 100 % à 90 % dès le 4ème jour de congés. Seule cette mesure est entrée en vigueur au 1er mars 2025.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 En 2023, la Cour a recommandé de « modifier le cadre règlementaire de la contribution de la police nationale au FIPHFP pour en réduire la contribution ou, à défaut, adapter les crédits de la mission Sécurités pour qu’elle puisse prendre en charge le montant de ladite contribution ». Conformément à cette recommandation, le projet annuel de performance pour 2024 fait apparaître sur l’action 6 – Commandement, ressources humaines et logistiques une ligne mentionnant la contribution au FIPHFP en dépenses de fonctionnement. Cette recommandation avait donc été considérée comme mise en œuvre par la NEB 2023. Or, le CBCM a relevé que le programme 176 – Police nationale n’avait toujours pas inscrit cette dépense comme obligatoire, alors qu’elle l’est de toute évidence.
 
@@ -388,7 +380,6 @@ A l’exception du plus petit programme (207 – Sécurité routière), dont le 
 [^10]: 10 Jusqu'en 2018, seuls les PATS étaient pris en compte dans le calcul du taux d'emploi des travailleurs handicapés, tandis que les personnels actifs en étaient exclus, en raison des prérequis physiques et psychologiques stricts de leurs missions. Il conviendrait de revenir à cette situation, afin de se conformer aux règles régissant d'autres professions soumises à des exigences physiques similaires, comme les militaires de la Gendarmerie nationale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -407,7 +398,6 @@ Ainsi, en 2025, la réserve initiale de la mission Sécurités s’est élevée 
 [^11]: 11 Les données relatives au programme 161 - Sécurité civile – n’ont pas été communiquées à l’équipe de contrôle. 12 Mise en réserve effectuée par la Direction du budget et le CBCM en application de la circulaire de la DB du 21 novembre 2023 prévoyant un taux de mise en réserve de 0,5 % en AE et CP pour les crédits T2.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 <!-- tableau id=p021-t150 pages=21 -->
 - **Titre** : Tableau n° 3 : réserve de précaution de la mission Sécurités en 2025 (T2 dont CAS Pensions et HT2, en M€ de CP)
@@ -442,7 +432,6 @@ Le programme 161 - Sécurité civile a été fortement impacté en 2025 par les 
 [^13]: 13 Décret d’annulation du 28 avril 2025. 14 Plus de 30 jours ont été classés en risque « sévère » à « très sévère » dans le quart sud-ouest de la France, et « très sévère » à « extrême » dans le quart sud-est.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les levées de réserve ont permis de limiter les reports. Surtout, les réserves et les gels de crédits ont été nettement moindres que pour l’exercice 2024, qui avait été marqué par une pressurisation de la gestion qui s’était avérée peu pertinente compte tenu du caractère peu pilotable des crédits de cette mission.
 
@@ -457,7 +446,6 @@ L’année 2024 avait été marquée par d’importants mouvements de crédits, 
 [^15]: 15 Les dépenses de personnel ne passent par le T2 mais par le HT2.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t136 pages=23 -->
 - **Titre** : Tableau n° 4 : mouvements des crédits de la mission sur 2025
@@ -492,7 +480,6 @@ L’année 2024 avait été marquée par d’importants mouvements de crédits, 
 Le taux de consommation des crédits disponibles poursuit sa légère progression en AE (95,9 %, après 95,5 % en 2024 et 95 % en 2023), mais marque le pas en CP (99,4 %, après 99,9 % en 2024) tout en restant à un niveau très élevé et supérieur à celui constaté en 2023 (98,8 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### III - L’analyse de l’évolution de la dépense et de ses composantes par rapport à l’année précédente
 
@@ -552,7 +539,6 @@ Source : Cour des comptes
 Malgré une hausse des crédits de paiement ouverts en LFI de 3,9 %, l’exécution est presque stable (+ 1,2 %).
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Parmi les composantes de la dépense, le personnel reste très largement majoritaire (82 % en CP exécutés), même si son poids est identique à 2024, qui marquait un léger retrait par rapport aux années précédentes. Surtout, les dépenses du T2 se stabilisent à + 1,3 % (après deux années marquées par des hausses de 5,1 et 7,2 %). Mais l’effort principal est supporté par les dépenses de fonctionnement (- 1,9 %, soit – 70 M€) alors que l’investissement progresse de 18,6% (+ 130 M€). La stabilisation relative des dépenses de personnel représente tout de même une hausse de 268 M€.
 
@@ -597,7 +583,6 @@ Après deux années de forte hausse dans le cadre de la LOPMI, l’année 2025 m
 Après des années marquées par d’importants recrutements, matérialisés par des schémas d’emploi systématiquement positifs, et une accélération dans le cadre de la LOPMI en 2023 (+ 2 874 ETPT) et 2024 (+ 2 430 ETPT), la mission participe à l’effort d’économies budgétaires se voyant fixer un schéma d’emploi nul en 2025. C’est un coup d’arrêt pour l’application de la LOPMI16.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Au-delà de la seule période des services votés, pendant laquelle les recrutements étaient limités à la stricte continuité du service public, autorisant uniquement les remplacements (avec un impact financier similaire), l’année 2025 a été une année blanche dans les recrutements de la mission17.
 
@@ -647,7 +632,6 @@ Au-delà du schéma d’emploi, le plafond d’emplois18, qui est lui limitatif,
 [^16]: 16 A titre d’exemple, la police nationale aurait dû bénéficier d’un schéma d’emploi + 356 ETP si la trajectoire initialement validée en LOPMI avait été suivie. 17 La police nationale avait demandé le report en 2025 des recrutements non réalisés en 2024 (45 ETP), mais cela a été rejeté par la CBCM. 18 Article 9 de la loi organique n° 2001-692 du 1 août 2001 relative aux lois de finances.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 <!-- tableau id=p027-t136 pages=27 -->
 - **Titre** : Tableau n° 6 : évolution du plafond d’emplois (2020-2025 – en ETPT)
@@ -682,7 +666,6 @@ Pour ce qui concerne le programme 176, la situation est différente. En effet, i
 Enfin, le programme 161 présente une légère sous-exécution de 9,9 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t141 pages=28 -->
 - **Titre** : Tableau n° 7 : exécution des dépenses de titre 2 en 2025 (en CP, en M€)
@@ -717,7 +700,6 @@ Enfin, le programme 161 présente une légère sous-exécution de 9,9 M€.
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### 2 - Des mises à disposition à titre grâcieux de personnel qui restent importantes dans la police nationale
 
@@ -747,7 +729,6 @@ La politique d’indemnisation s’est poursuivie en 2025 avec 4 millions d’he
 En 2024, le nombre total d’heures indemnisées avait été très important (7,4 millions) en raison de l’effort considérable réalisé pour le paiement des heures supplémentaires réalisées pendant les Jeux olympiques (5,1 millions d’heures dédommagées). Ainsi, le nombre d’heures supplémentaires hors JOP indemnisées avait baissé de 41 %, limitant la diminution du stock à seulement – 0,4 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Depuis 2022, le stock s’est stabilisé à 15,5 millions d’heures supplémentaires, ce qui reste trop important. Comme l’an passé, la police nationale n’a pas été en capacité de fournir le stock d’heures supplémentaires au 31 décembre 2025. La Cour ne dispose donc pas d’une information complète sur la trajectoire des heures supplémentaires. En effet, les données au 31 décembre doivent être consolidées pour chaque système informatique de comptabilisation des heures supplémentaires, tandis que ces systèmes sont mobilisés, au cours du mois de janvier et février, dans le cadre des campagnes d’alimentation des comptes-épargne temps, dont le résultat influence le stock final d’heures. Ces éléments expliquent le décalage dans la production de la donnée. Cette information ne sera donc disponible qu’à la fin du 1er semestre 2026.
 
@@ -771,7 +752,6 @@ Les crédits de fonctionnement programmés représentent 12 % des crédits de la
 En exécution, les crédits de paiement consommés représentent 14 % des crédits de la mission et s’élèvent à 3 579,54 M€, soit 442 M€ de plus que le montant des crédits initiaux. Ils sont toutefois en baisse de -1,84 % % par rapport à 2024.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : Tableau n° 11 : exécution des crédits de fonctionnement de la mission Sécurités
@@ -802,7 +782,6 @@ En dehors des évènements exogènes, les principales charges concernent les dé
 [^19]: 19 Infrastructure nationale partagée des transmissions : réseau radio numérique sécurisé utilisé en France par les services de sécurité et de secours pour leurs communications opérationnelles.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le programme 176- Police nationale connaît une sur-exécution des crédits de 141 M€ par rapport à la programmation initiale (exécution de 1 380, 96 M€ CP contre 1 239,93 M€ CP en LFI) mais qui ne peut être expliquée par la gestion de la crise à Mayotte et en Nouvelle-Calédonie (voir infra point d’attention par programme).
 
@@ -821,7 +800,6 @@ En dehors de la gestion des crises, les principales charges de fonctionnement co
 Concernant le projet d’ouverture de 239 brigades nouvelles de gendarmerie agréé en 2023 par le ministre de l’Intérieur, seules 80 brigades sont créées en 2024, et mises en œuvre pour un coût annuel de loyers associé s’élevant à 7 M€. L’année 2025 est marqué par la création et la mise en œuvre de 10 brigades à compter du 1er décembre 2025 pour un coût annuel estimé à 1,2 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Concernant le programme 207 – Sécurité et éducation routière, les crédits exécutés (46,72 M€) sont en baisse de – 11 % par rapport à 2024, cette tendance est inversée par rapport à la hausse constatée en 2024 (+ 26 % par rapport à 2023). Les dépenses d’équipement concernent l’achat de 30 postes informatiques sécurisés dits NOEMI en 2025.
 
@@ -855,7 +833,6 @@ Concernant le programme 207 – Sécurité et éducation routière, les crédits
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Une avancée très significative du contentieux du marché d’entretien
 
@@ -880,7 +857,6 @@ Toutefois, en comparaison du niveau de dépenses constaté en 2024, tant les AE 
 [^20]: 20 En 2024, 1211,35 M€ d’autorisations d’engagement. 21 En 2024, 852,14 M€ de crédit de paiement.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : Tableau n° 13 : exécution des crédits d’investissement
@@ -909,7 +885,6 @@ En revanche, l’acquisition de véhicules connait une forte augmentation, repr�
 [^22]: 22 Il est en 2023 de 44 % des crédits ouverts en LFI.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En effet, alors que les crédits d’investissement demeuraient inutilisés, la police nationale a pu réaliser des commandes de véhicules en décembre 2025 (68,6 M€ en AE et 54,2 M€ en CP) portant sur 1 380 véhicules 4 roues, 220 véhicules deux roues et 317 véhicules lourds.
 
@@ -942,7 +917,6 @@ En outre, les investissements ont également porté sur les acquisitions de véh
 [^23]: 23 Il est en 2025 de 114 % des crédits ouverts en LFI, pour un taux de 80 % en 2024. 24 Pour des montants supérieurs à 1 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 Enfin, aucun investissement numérique n’était prévu en programmation. Un ajustement en gestion a permis d’exécuter 8 M€ pour des projets numériques, montant au demeurant marginal sur l’ensemble des dépenses d’investissement (voir infra).
 
@@ -973,7 +947,6 @@ Toutefois, il doit être souligné qu’aucun projet immobilier majeur n’a ét
 [^25]: 25 En 2024, un fort niveau d’exécution des crédits par rapport à la programmation initiale avec des taux respectivement de 85 % et de 95 %. 26 En raison de l’engagement des nouveaux marchés d’équipements lourds sur 2023 pour 412 M€ en AE (renouvellement de la flotte des hélicoptères) et sur 2024 pour 132,5 M€ en AE (acquisition de Canadairs)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les autres investissements ont porté sur les véhicules des unités d’instruction et d’intervention de la sécurité civile (UIISC), les véhicules de déminage et les équipements y afférents s’élevant à 8,49 M€ en baisse par rapport à 2024 (14 M€), l’essentiel de leur renouvellement étant réalisé sur 2024.
 
@@ -1001,7 +974,6 @@ Par ailleurs, les investissements dans la construction des centres d’examen du
 Enfin, à la suite du passage du cyclone Chido, il a été nécessaire de reconstruire la clôture de la piste poids lourds/moto du CEPC de Mamoudzou dont les crédits accordés de 117 805 € en AE et en CP ont été intégralement exécutés.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 #### D - Des dépenses d’intervention qui poursuivent une évolution à la hausse
 
@@ -1032,7 +1004,6 @@ Par ailleurs, elles intègrent la subvention au budget spécial de la Ville de P
 [^27]: 27 En 2024 les crédits étaient de 257,18 M€ (CP) en LFI et en hausse de 7,74 % par rapport à 2023. 28 Contre 6,52 % en 2024, soit un montant de 304,12 M€ de crédits de paiement en 2024 29 En 2024, des crédits de paiements de 224 ,03M€. 30 En application de l’article L. 2512-19 du code général des collectivités territoriales, l’État participe aux dépenses de fonctionnement de la BSPP. Cette participation est égale à 25 % des dépenses inscrites au budget spécial de la préfecture de police relatives à la rémunération des militaires (y compris alimentation, frais d’habillement, de transport et de missions), au service d’instruction et de santé, à l’entretien, la réparation et l’installation du matériel de lutte contre l’incendie, du matériel de transport, ainsi que du matériel de transmission.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En hausse de 40 % depuis 2015, ce financement représente aujourd’hui près de 15 % des dépenses hors titre 2 du programme 161 – Sécurité civile.
 
@@ -1083,7 +1054,6 @@ Les dépenses d’intervention du programme 152 – Gendarmerie nationale sont e
 [^31]: 31 112,83 M€ en 2024.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 (6,22 M€ en 2025 contre 10,3 M€ en 2024)32 pour participer au financement des opérations immobilières de construction de casernements de gendarmerie33.
 
@@ -1118,7 +1088,6 @@ Pour le programme 176 – Police nationale, l’augmentation des restes à payer
 [^32]: 32 7,1M€ en 2023 33 En application du décret n° 93-130 du 28 janvier 1993.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Pour le programme 152 – Gendarmerie nationale, l’augmentation est davantage marquée (11,5%) et porte le montant total des RAP à plus de 3,8 Md€. Ceux-ci résultent à titre principal des dépenses de maintien en condition opérationnelle (MCO) aéronautique (313 M€), de l’évolution des engagements des baux (2 142 M€), des dépenses de fonctionnement liées aux moyens de communications et SIC (104 M€) et d’habillement (100 M€).
 
@@ -1149,7 +1118,6 @@ Pour la gendarmerie nationale, elles s’élèvent à 87,5 M€ (-17,5 %) et con
 Pour la sécurité civile, le montant des AENE s’élève à 132,1 M€ (+3,4 %). Elles portent principalement sur les opérations d’investissement immobilier (34 M€), l’acquisition d’avions et d’hélicoptères (respectivement 50 M€ et 29 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : Tableau n° 20 : montant des AENE en fin d’exercice 2025 (en M€)
@@ -1178,7 +1146,6 @@ En 2023, des revues de dépenses ont été initiées dans le but de réaliser de
 [^34]: 34 Rapport sur l’impact environnemental du budget de l’État (PLF 2025), octobre 2024. 35 Rapport sur l’impact environnemental du budget de l’État (PLF 2026), octobre 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La mission Sécurités représente environ 13 % des emplois de l’État et constitue la 6ème mission budgétaire la plus coûteuse (hors charge de la dette). Ses crédits budgétaires progressent de 2,3 % dans le projet de loi de finances pour 2026, soit plus que l’ensemble des crédits de l’État (+ 1,5 %).
 
@@ -1209,7 +1176,6 @@ S’agissant du programme 152, Gendarmerie nationale, le schéma d’emploi « b
 S’agissant du programme 176, Police nationale, le schéma d’emploi présente un solde positif de +37 ETP. Cette sur-exécution résulte d’une sous-évaluation des flux de départs vers les CEA qui révèle une imperfection dans la méthode de prévisions des flux d’arrivées et de sorties (voir infra). Il conviendra donc que le ministère rattrape cette sur-exécution sur la gestion 2026.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : Tableau n° 21 : réalisation du schéma d’emploi par programme de la mission Sécurités
@@ -1269,7 +1235,6 @@ Hors promotions internes, le nombre de sorties est porté essentiellement par le
 Hors retraite et mouvement interne, les sorties représentent 7 626 ETP, niveau équivalent à celui constaté en 2024 (7 636 ETP, soit – 0,1 %).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : Tableau n° 23 : ventilation des sorties au sein de la gendarmerie nationale
@@ -1379,7 +1344,6 @@ Cette situation nécessite de disposer d’un appareil de formation efficace pou
 [^36]: 36 Source : DGAFP. 37 La police nationale étant pourvue d’un schéma d’emploi de + 1000 ETP en 2026, elle aura dépassé sa cible à la fin de l’exercice 2026.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t149 pages=50 -->
 - **Titre** : Tableau n° 24 :  trajectoire d’exécution annuelle des schémas d’emploi la police et de la gendarmerie nationale et projections conformément à la LOPMI
@@ -1450,7 +1414,6 @@ de la police et la gendarmerie nationales. Or ils occupent souvent des postes ad
 [^41]: 41 Pour le programme 152, il s’agit par convention des personnels civils et pour le programme 176, des personnels administratifs, techniques et spécialisés (PATS).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### C - Une croissance de la réserve opérationnelle, mais une mobilisation en retrait
 
@@ -1511,7 +1474,6 @@ La gendarmerie présente un niveau d’exécution de 100 % à 107,4 M€ (contre
 Enfin, et comme la Cour l’a déjà relevé, l’emploi de la réserve opérationnelle n’est pas intégré dans le calcul du plafond d’emplois exécuté du programme. Eu égard à l’importance prise par ces deux réserves, il pourrait être intéressant de mentionner, dans les projets annuels de performance, le volume d’équivalents temps plein travaillés de réservistes prévus pour l’année suivante, ainsi que le niveau de réalisation dans le rapport annuel de performance.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### II - Des coûts salariaux en augmentation structurelle au sein de la police et de la gendarmerie nationales
 
@@ -1583,7 +1545,6 @@ En 2025, plusieurs mesures générales expliquent la baisse de la dynamique haus
 - pour ce qui concerne la composante indemnitaire : l’interdiction de mesures catégorielles nouvelles conformément aux orientations de la direction du budget dans un objectif de maîtrise du déficit public ainsi que la fin des primes exceptionnelles liées à l’organisation des JOP 2024.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### C - Une structure de rémunération marquée par une composante indemnitaire particulièrement élevée
 
@@ -1660,7 +1621,6 @@ Source : Cour des comptes d’après responsable de programme
 S’agissant du programme 152, Gendarmerie nationale, et à l’instar du programme 176, la hausse annuelle des dépenses de personnels s’explique pour l’exercice 2025 uniquement par celle des mesures catégorielles. Alors qu’elle s’élevait en 2024 à 125 M€, l’augmentation s’établit à 64,4 M€ en 2025, en légère sur-exécution (62,2 M€ en LFI). En conséquence, si la dynamique d’augmentation demeure, elle est nettement moins prononcée que pour l’exercice précédent.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 A l’instar de ce qui est constaté pour le programme 176, l’augmentation des dépenses catégorielles porte principalement sur des mesures issues du protocole de modernisation RH de 2022. Celles-ci représentent 64 % de l’ensemble des mesures pour un montant de 41 M€, en sous-exécution par rapport à la LFI qui prévoyait 55,1 M€.
 
@@ -1733,7 +1693,6 @@ Toutefois, les dépenses de fonctionnement demeurent largement prépondérantes 
 Enfin, les prévisions présentées dans le PAP 2026 indiquent que cette trajectoire ne sera pas tenue pour les deux dernières années de la LOPMI, avec un point de bascule en 2026. Cette trajectoire constituera un point d’attention particulier dans le cadre de l’examen de la gestion 2026.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : évolution des crédits hors-titre 2 de la mission Sécurités (en M€, en CP)
 
@@ -1820,7 +1779,6 @@ Enfin, pour le programme 176, Police nationale, l’impact des évènements conj
 En conséquence, les évènements conjoncturels ne peuvent expliquer ni l’ampleur de la sur-exécution des dépenses de fonctionnement ni l’effet d’éviction sur les dépenses d’investissements en 2025 contrairement à ce qui avait été constaté en 2024.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t149 pages=62 -->
 - **Titre** : Tableau n° 30 : impact des évènements conjoncturels sur le niveau de sur-exécution des dépenses de fonctionnements en M€ (en CP)
@@ -1878,7 +1836,6 @@ Alors que la police nationale dispose d’une programmation pluriannuelle d’in
 [^47]: 47 Principaux projets : La Tontouta (988) – Remise à niveau du cantonnement de la gendarmerie mobile (8,4 M€) ; Melun (77) construction des locaux de services et techniques pour l’escadron de gendarmerie mobile (8 M€) et stand de tir (5,8 M€), réhabilitation de l'emprise de Chauny (02) (16 M€), rénovation énergétique d’un bâtiment à Saint-Astier (24) (6 M€).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Pour l’ensemble de ces raisons, la gendarmerie comme la police nationale doivent mettre en adéquation leur programmation des dépenses d’investissements avec leurs capacités réelles en se fondant sur un plan pluriannuel actualisé. En effet, la persistance, depuis plusieurs années maintenant, d’une programmation bien supérieure aux engagements constatés pose la question de la sincérité des prévisions des responsables de programme.
 
@@ -1927,7 +1884,6 @@ La gendarmerie nationale présente une sous-exécution de 43 % en AE et 45 % en 
 Pour ce qui concerne les dépenses d’investissements, le programme n’avait prévu aucun crédit mais un ajustement en DPU a permis de consommer 7 M€ en AE et 8 M€ en CP. Cette absence de crédits dédiés au numérique est plus que surprenante compte tenu des objectifs fixés par la LOPMI mais également dans le PAP 2025, plusieurs développements étant consacrés à l’ambition de la gendarmerie dans les champs du cyber, de l’intelligence artificielle ou encore de la modernisation de ses sections de recherche sur le plan numérique. Au total, les dépenses dédiées au numérique représentent 1 % des crédits exécutés.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Enfin, s’agissant de la police nationale, la situation est contrastée. En effet, les crédits de fonctionnement sont en très légère sous-consommation tant en AE qu’en CP, respectivement – 5% et -2%. En revanche, les investissements sont massivement sous-exécutés : - 67 % en AE et – 55% en CP. A l’instar des autres programmes, les dépenses dédiées au numérique représentent une part très marginale des crédits exécutés (2,3%). Au rang des reports en 2026 figure notamment le projet XPN programmé à hauteur de 7 M€ et censé prendre la suite du projet SCRIBE.
 
@@ -2004,7 +1960,6 @@ S’agissant du programme 152- Gendarmerie nationale – la maquette de performa
 La maquette des programmes 161 – Sécurité civile et 207- Sécurité routière n’a pas connu d’évolution.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ### II - Des résultats contrastés
 
@@ -2066,14 +2021,12 @@ Le projet annuel de performance pour 2026 recense sept dépenses fiscales pour u
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- p. 73 -->
 
 [^50]: 50 Sont considérées comme subsidiaires les dépenses fiscales pesant sur le programme mais rattachées à titre principal à une autre mission. 51 Le programme 176 bénéficie de la dépense fiscale sans qu’elle soit inscrite au PAP 2024 ni au PAP 2025.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après responsables de programme
 
@@ -2108,7 +2061,6 @@ Créée en octobre 2018, l’ANSC est chargée d’assurer la conception, le dé
 L’ENSP, soumis à un schéma d’emploi nul en 2025, a réduit ses dépenses de personnel.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 L’ANSC est soumis à un plafond d’emplois, qui est respecté. L’agence du numérique de la sécurité civile (ANSC) créée en novembre 2018 n’a pas connu en 2025 d’évolution significative dans sa mission et son organisation.
 
@@ -2175,7 +2127,6 @@ Annexe n° 1 : suivi des recommandations formulées par la Cour
 au titre de l’exécution budgétaire 2024 ............................................................. 80
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t161 pages=80 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations formulées par la Cour au titre de l’exécution budgétaire 2024
@@ -2262,7 +2213,6 @@ ANNEXE
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- p. 83 -->
 

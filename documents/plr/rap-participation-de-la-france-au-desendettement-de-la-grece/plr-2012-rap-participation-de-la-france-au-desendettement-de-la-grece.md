@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -112,7 +109,6 @@ La deuxième section : « Rétrocessions de trop-perçus à la Banque de France 
 Ce compte, créé par l’article 21 de la loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012, est ouvert à compter du 1er septembre 2012,  jusqu’au 31 décembre 2020.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 Participation de la France au désendettement de la Grèce ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -132,7 +128,6 @@ Ce compte, créé par l’article 21 de la loi n° 2012-958 du 16 août 2012 de 
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -146,7 +141,6 @@ Ce compte, créé par l’article 21 de la loi n° 2012-958 du 16 août 2012 de 
 Justification de l’écart entre le montant des recettes constatées et le montant des recettes prévues en loi de finances : L’opération de rétrocession à la Grèce des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre a été décidée par les partenaires européens lors de la réunion de l’Eurogroupe du 20 février 2012. Cette opération a donc dû être mise en œuvre par la loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012. Il n’y a aucun écart constaté. Le montant effectivement perçu de 198,7 M€, versé par la Banque de France le 28 septembre 2012, est bien conforme au montant prévisionnel inscrit en loi de finances rectificative pour 2012 du 16 août 2012 et figurant dans la convention signée le 3 mai 2012 entre la Banque de France et le ministre de l’économie et des finances.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -168,7 +162,6 @@ Justification de l’écart entre le montant des recettes constatées et le mont
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -184,7 +177,6 @@ Justification de l’écart entre le montant des recettes constatées et le mont
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -198,7 +190,6 @@ Justification de l’écart entre le montant des recettes constatées et le mont
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre
 
@@ -215,7 +206,6 @@ Justification de l’écart entre le montant des recettes constatées et le mont
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -228,7 +218,6 @@ Justification de l’écart entre le montant des recettes constatées et le mont
 Ce programme retrace le versement de la France à la Grèce, au titre de la restitution à cet État, des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre. En effet, afin d’alléger la charge de la dette grecque, un nouveau plan d’aide à la Grèce a été annoncé par les partenaires européens le 21 juillet 2011. Les modalités de ce plan ont été précisées lors de la réunion de l’Eurogroupe du 20 février 2012. L’une des mesures adoptées pour améliorer la soutenabilité de la dette grecque consiste à restituer à la Grèce les revenus perçus par les banques centrales de la zone euro sur les titres grecs détenus pour compte propre au titre de la période 2012-2020. Du fait de l'article 123 du TFUE, article qui interdit des remontées de flux financiers entre la BCE et les banques centrales d'une part, et les États d'autre part (sauf prélèvement sur les bénéfices tels que fiscalité ou dividendes), ces versements n’ont pu être effectués directement par la Banque de France, qui a dû passer par le budget de l’État. La mise en place d’un compte d’affectation spéciale a découlé de ces caractéristiques. La quote-part de la France a été fixée à un montant total de 754,3 M€. Elle est tracée dans le présent compte d’affectation spéciale, alimenté par un versement de la Banque de France. En 2012, la Banque de France a versé à l’État un montant de 198,7 M€, que ce dernier a lui-même reversé à la Grèce.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titres grecs détenus en compte propre Programme n° 795 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -269,7 +258,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p018-t236 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -287,7 +275,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titres grecs détenus en compte propre Programme n° 795 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -308,7 +295,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -328,7 +314,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les JUSTIFICATION AU PREMIER EURO titres grecs détenus en compte propre Programme n° 795 21 -->
 
 <!-- tableau id=p021-t170 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -364,7 +349,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -390,7 +374,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Cette action retrace le versement de la France à la Grèce, au titre de la restitution à cet État, des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre. La Banque de France et le ministre de l’économie et des finances ont convenu dans une convention signée le 3 mai 2012 des modalités de cette rétrocession. Le total de 754,3 M€ sera versé à l’État en deux tranches : une première de 198,7 M€ en 2012, puis le solde de 555,6 M€ en 2013. Les décaissements du compte d’affectation spéciale au profit de la Grèce s’étaleront jusqu’en 2020, conformément au calendrier arrêté par l’Eurogroupe. Celui-ci consiste en un premier versement de 198,7 M€ en 2012, puis en versements annuels jusqu’en 2020 pour atteindre à cette date, en cumulé, le montant de 754,3 M€. En 2012, la Banque de France a versé comme prévu la somme de 198,7 M€ à l’État, qui l’a ensuite reversée à la Grèce.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -403,7 +386,6 @@ Cette action retrace le versement de la France à la Grèce, au titre de la rest
 Bilan stratégique du rapport annuel de performances 24
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 

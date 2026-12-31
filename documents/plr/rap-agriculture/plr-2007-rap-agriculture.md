@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -116,7 +115,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Agriculture, pêche, forêt et affaires rurales 7 -->
 
 ##### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -159,7 +157,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Agriculture, pêche, forêt et affaires rurales Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 <!-- tableau id=p008-t214 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -215,7 +212,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Agriculture, pêche, forêt et affaires rurales 9 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -278,14 +274,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Agriculture, pêche, forêt et affaires rurales Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 <!-- p. 12 -->
 
 # PROGRAMME 154
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 13 -->
 
 ##### PROGRAMME 154
 
@@ -304,7 +298,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -317,12 +310,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Le programme « gestion durable de l’agriculture, de la pêche et développement rural » vise à concilier la performance économique des entreprises agricoles et de la pêche, l’équilibre écologique et l’attractivité des territoires ruraux. Il s’articule très étroitement avec le cadre communautaire que constitue la politique de développement rural, qui poursuit les mêmes objectifs et participe à parité au financement pour la plupart des actions du programme. La performance économique des entreprises agricoles est servie par la mise en œuvre de politiques comme celle en faveur de l’installation et de la restructuration des exploitations agricoles ou encore celle en faveur de la modernisation des exploitations. Les actions en faveur des équipements hydrauliques contribuent aussi à régulariser le revenu agricole. L’accompagnement des agriculteurs vers des pratiques plus respectueuses de l’environnement est assuré par la mise en œuvre notamment des mesures de l’action 5 au travers des mesures agro-environnementales. L’attractivité des territoires est soutenue au travers de l’indemnité compensatoire de handicaps naturels (ICHN) qui marque l’effort de solidarité au bénéfice des territoires fragiles pour ce qui concerne l’agriculture. La politique du cheval et les actions d’animation à destination des acteurs du monde rural complètent les politiques à destination des agriculteurs pour promouvoir des territoires ruraux vivants. La politique de la pêche vise à une exploitation durable des ressources halieutiques. Enfin, les moyens des directions départementales de l’agriculture mettent en œuvre ces politiques. La politique de l'installation a permis de maintenir un taux de renouvellement des exploitations stable. Le nombre d'installations aidées s'est élevé à 5 800 en 2007, pour un coût moyen par hectare en baisse par rapport à 2006. L'année 2007 a pourtant été marquée par un renchérissement du coût des prêts bonifiés à l'installation compte-tenu de la hausse des taux d'intérêt, mais celle-ci a été compensée par un coût par hectare maîtrisé de la DJA (après avoir contribué à la restructuration des exploitations, la politique de l’installation se concentre à présent sur la transmission d'exploitations viables, déjà restructurées et donc plus grandes). S'agissant des aides à l'investissement, 2007 a été marquée par la régulation du plan de modernisation des bâtiments d'élevage. En effet, pour faire face au nombre important de dossiers déposés en 2006 et 2007, il a été décidé de réduire les taux et plafonds d'aide et d'accentuer la sélection des dossiers au travers d’appels à projet. Ainsi 10 000 dossiers ont pu être engagés en 2007, contre un peu plus de 5 000 en 2005 et autant en 2006. Avec le FEADER et les collectivités, près de 200 M€ ont été engagés (dont 82 M€ pour la part Etat), pour un total des investissements projetés qui se situe à 1,2 milliard d'euros. En ce qui concerne les zones fragiles, l'ICHN a rempli son objectif de maintien des exploitations en zone difficile. Enfin, s'agissant de la politique agro-environnementale, l'année 2007 a permis d'initier la nouvelle politique 2007-2013, pour laquelle le niveau régional est responsable de la définition des enjeux prioritaires et de la répartition des crédits. L'enveloppe, qui était encore assez limitée en 2007, première année de mise en oeuvre, a été ciblée sur les enjeux Natura 2000, Eau, agriculture biologique, dans des conditions très satisfaisantes de concertation régionale malgré les délais courts imposés par le calendrier communautaire. Plus de 3 600 contrats ont été souscrits. S'y ajoutent les contrats liés au renouvellement des mesures PHAE (7 800 contrats) et rotationnelle (1 300 contrats) arrivant à échéance. La programmation française de développement rural pour la période 2007-2013 est articulée autour de six programmes : le Programme de Développement Rural Hexagonal (PDRH) qui couvre la France Métropolitaine hors Corse, et cinq programmes régionaux pour la Corse et chacun des départements d'Outre-Mer.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural RAPPORT ANNUEL DE PERFORMANCES Programme n° 154 15 -->
 
 Le PDRH a été approuvé le 19 juillet 2007 par la Commission Européenne ; il est doté de 5,7 milliards € de crédits du Fonds Européen pour le Développement Rural (FEADER). Les programmes régionaux de développement rural ont été approuvés au cours du 2ème semestre 2007 pour la Réunion et la Martinique (décision du 28 novembre 2007) et en février 2008 pour la Corse (décision du 15 février), la Guyane et la Guadeloupe (décision du 18 février). Le programme corse, décentralisé, est doté de 83,2 M€ de crédits du FEADER ; les programmes des DOM, déconcentrés, sont respectivement dotés de 319,1M€ de crédits du FEADER pour la Réunion, de 138,1 M€ pour la Guadeloupe, de 100,1 M€ pour la Martinique et de 74,4 M€ pour la Guyane. Tous les programmes déclinant de façon opérationnelle la stratégie française de développement rural pour la période 2007-2013 sont donc désormais approuvés et sont entrés dans leur phase de mise en œuvre. C'est ainsi que s'agissant du PDRH, près de 600 M€ de crédits du FEADER ont été engagés en 2007, dont plus de 45% (soit 272 M€) au profit des zones défavorisées. Plus de 100 M€ de crédits communautaires ont été alloués aux Mesures Agro Environnementales, tandis que le soutien à l’installation et aux investissements de modernisation a représenté respectivement 94 M€ et près de 93 M€ d’engagements FEADER. Les paiements 2007 se sont élevés à 767 M€ de crédits FEADER, dont près de 62% ont été consacrés à honorer des engagements liés à la programmation 2000-2006 du développement rural. Les paiements au titre de la programmation actuelle sont allés pour l’essentiel à l’Indemnité Compensatoire de Handicap Naturel (ICHN), soit au total près de 270 M€, ce qui correspond à environ 35% du total des paiements. Le taux de consommation de l’enveloppe communautaire allouée en 2007 pour le PDRH se situe à plus de 85%, soit une performance nettement supérieure à celle des autres grands pays agricoles de l’Union européenne. En ce qui concerne les programmes régionaux de la Corse et des DOM, la plupart des actions menées en 2007 ont été financées à partir des reliquats des fonds du Feoga-Orientation de la période 2000-2006. Les crédits du FEADER vont être mobilisés à partir de 2008, sauf pour quelques mesures comme l'ICHN en Corse, à la Réunion et en Guyane où ils ont déjà été utilisés dès 2007. En ce qui concerne la politique du cheval, les crédits de l'action 2 permettent d'accompagner et de stimuler le dynamisme d'un secteur doté d'un fort potentiel d'expansion. S’agissant de l’action 6 «gestion durable de la pêche  et de l’aquaculture», les crédits prévus ont permis la poursuite de la mise en oeuvre du système d’information pour la pêche en particulier par le développement et l’installation du logiciel de contrôle SATI. Ce système permet, pour l’ensemble des administrations concernées, une saisie informatisée des contrôles qu’ils soient effectués en mer, à terre ou au débarquement ainsi que la poursuite du plan de sauvetage et de restructuration. Toutefois, les crises sur les pêcheries d’anchois et de thonaille ont nécessité des reprogrammations internes afin de permettre des indemnisations d’arrêt temporaire. Un décret de virement de 5 M€ est venu abonder les crédits affectés au plan de sortie de flotte. Enfin, l’année 2007 a vu l’approbation du Programme Opérationnel (PO) du Fonds Européen pour la pêche (FEP).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -355,7 +346,6 @@ Le PDRH a été approuvé le 19 juillet 2007 par la Commission Européenne ; il 
 - INDICATEUR 4.1 : Efficience de la masse salariale en Direction départementale de l’agriculture et de la forêt (DDAF)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -388,7 +378,6 @@ Le PDRH a été approuvé le 19 juillet 2007 par la Commission Européenne ; il 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural CRÉDITS DU PROGRAMME Programme n° 154 19 -->
 
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -417,7 +406,6 @@ Le PDRH a été approuvé le 19 juillet 2007 par la Commission Européenne ; il 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -445,7 +433,6 @@ Le PDRH a été approuvé le 19 juillet 2007 par la Commission Européenne ; il 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural CRÉDITS DU PROGRAMME Programme n° 154 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -471,7 +458,6 @@ Le PDRH a été approuvé le 19 juillet 2007 par la Commission Européenne ; il 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -493,7 +479,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural CRÉDITS DU PROGRAMME Programme n° 154 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -527,7 +512,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -540,7 +524,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural CRÉDITS DU PROGRAMME Programme n° 154 25 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -585,7 +568,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p026-t137 pages=26 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -643,7 +625,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural CRÉDITS DU PROGRAMME Programme n° 154 27 -->
 
 <!-- tableau id=p027-t137 pages=27 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -662,7 +643,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -778,15 +758,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural CRÉDITS DU PROGRAMME Programme n° 154 31 -->
 
 <!-- tableau id=p031-t131 pages=31 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (6)
@@ -824,7 +801,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -860,7 +836,6 @@ Action n°06 (3,32%)
 Action n°07 (31,12%)
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 33 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -881,7 +856,6 @@ ACTION n° 06 : Gestion durable des pêches maritimes et de l’aquaculture
 ACTION n° 07 : Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -912,7 +886,6 @@ Sources des données : CNASEA, ONIC, MEDD. Commentaires techniques : La prévisi
 Sources des données : DDAF, CNASEA, DGFAR/SDEA. Précisions méthodologiques : L’indicateur permet de mesurer, en zone vulnérable, la part d’azote pouvant être résorbée par la valorisation agronomique des effluents. Il correspond au rapport du poids de l’azote maîtrisée sur l'azote maîtrisable. Pour déterminer l'azote maîtrisable, on ne retient pas l’impact des animaux en pâture. Les quantités d'azote maîtrisée sont comptabilisées au fur et à mesure de l'avancement du PMPOA. Ce plan aide à financer des investissements (fosses, fumières) concourant à la maîtrise de l'azote. C'est au moment du 1er paiement de chaque dossier PMPOA que le tonnage d'azote maîtrisé est comptabilisé. L'indicateur se rapproche donc de la cible au fur et à mesure des paiements qui s'échelonneront jusqu'en 2010 (engagements arrêtés fin 2007). Commentaires techniques : La prévision 2007 avait été surestimée. En effet, la quantité d’azote maîtrisée par exploitation aidée avait été surestimée car elle avait été basée sur les données des premières exploitations engagées dans le programme, qui se trouvaient être des exploitations largement plus grandes que la moyenne des exploitations finalement entrées dans le programme. Toutefois, l'évolution de l'indicateur est très positive (+43%) et traduit le réel succès de ce programme.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 35 -->
 
 ##### INDICATEUR 1.3 : Rapport entre le nombre d’inspections en mer de navires de pêche ciblés et le nombre d’inspections en mer de navires de pêche
 
@@ -945,7 +918,6 @@ Commentaires techniques : Seul l’indicateur relatif au nombre d’inspection a
 L’enjeu consiste à encourager les bonnes pratiques afin de faire en sorte que les activités économiques soient compatibles avec les exigences de la protection de l’environnement et la gestion durable des ressources halieutiques. Pour la partie agricole, deux indicateurs permettent de mesurer la prise en compte des préoccupations environnementales. L'indicateur 1.1 se rapporte aux mesures agroenvironnementales souscrites par les agriculteurs désireux de mettre en oeuvre des pratiques respectueuses de l'environnement. L'aide vise à compenser les surcoûts et manques à gagner pour l'exploitant. Plus précisément, l'indicateur se concentre sur les MAE souscrites dans les zones Natura 2000, qui sont identifiées comme étant particulièrement sensibles et que la Commission européenne demande de maintenir en bon état. En dépit des difficultés de calcul de l'indicateur, on constate une légère progression des MAE contractualisées précisément dans les zones Natura 2000 (8,5 % en 2005, 8,7 % en 2006 et 8,8 % en 2007), ce qui montre que les zones Natura 2000 restent bien un enjeu prioritaire. Au total en 2007, 12 500 MAE ont été engagées pour 5 ans, s'ajoutant aux MAE en cours (près de 80 000). L'indicateur 1.2 se rapporte au traitement de la pollution azotée générée par les élevages, qui constitue une autre préoccupation environnementale majeure. Les deux plans successifs (PMPOA 1 et 2) destinés à améliorer la situation touchent à leur fin (les derniers engagements ont eu lieu en 2007, les derniers paiements sont attendus en 2010). Il est important de pouvoir constater que l'objectif sera atteint. Après un démarrage lent, cet indicateur progresse à présent régulièrement. Il est passé de 21,5 % en 2005 à 34,9 % en 2006 pour atteindre 50 % en 2007.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 L'indicateur 1.3  Le nombre d’inspection en mer a fortement diminué entre 2006 et 2007. En effet, en raison du contentieux « poisson sous taille » le nombre de contrôle 2006 avait fortement augmenté. Le ratio des inspections de navires ciblés sur inspections au débarquement est de 60 %. L'indicateur 1.4  On constate une  baisse des inspections au débarquement en 2007 par comparaison au nombre d’inspection en 2006 en raison du contentieux « poisson sous taille » . Les données 2006 relatives au navires ciblés n’ont pas été réalisées sur l’année complète ; elles n’ont donc pas été stabilisées.
 
@@ -976,7 +948,6 @@ Sources des données : CNASEA, MSA. Précisions méthodologiques : l’indicateu
 Sources des données : SCEES, recensement agricole et enquête structure. Précision méthodologique : cet indicateur mesure en réalité le rapport entre l’évolution du nombre d’exploitations en zones défavorisées et l’évolution du nombre d’exploitations dans les autres zones. C’est donc un indice et non une proportion. Inférieur à 1, il signifie qu’en zones défavorisées le nombre d’exploitations diminue moins vite qu’ailleurs. Commentaires techniques : cet indicateur est mis à jour tous les deux ans sur la base des résultats des enquêtes nationales dans les structures. Les deux dernières enquêtes datent de 2003 et 2005. La mise à jour doit donc se faire sur la base de l'enquête structure 2007 : celle-ci n'a été réalisée qu'entre septembre et décembre 2007. Les données ne sont pas encore valorisées et l'indicateur ne peut être mis à jour. .
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 37 -->
 
 ##### INDICATEUR 2.3 : Coût moyen de l’installation par ha installé.
 
@@ -1018,7 +989,6 @@ Sources des données : DPMA.  Indicateur abandonné dans le PAP 2008 Commentaire
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Sources des données : il n'y a pas de source unique recensant les emplois de la filière qui relèvent de divers domaines (agriculture, artisanat, tourisme, sport). Cependant les haras Nationaux (direction des connaissances, observatoire économique et social) collectent les sources statistiques générales (MSA, INSEE) ainsi que celles provenant d'organismes producteurs de données acteurs de la filière. Ils procèdent à des enquêtes par courrier sur les différents secteurs et extrapolent les résultats issus des enquêtes. Commentaires techniques : la progression du nombre d’emplois recensés traduit le développement des activités à plusieurs niveaux, principalement les centres équestres et l’entraînement des chevaux de courses. De plus, une relative concentration de l’élevage conduit à réévaluer le nombre d’emplois générés par cette activité. ANALYSE DES RÉSULTATS
 
@@ -1037,7 +1007,6 @@ L'attractivité des territoires ruraux dépend d'un faisceau de facteurs très d
 Sources des données : CNASEA, ONIC, OFIVAL, MAP. Commentaires techniques : le ratio concerne essentiellement en crédits d’aides les aides nationales et communautaires versées par le CNASEA et en coût de gestion les dépenses de fonctionnement du CNASEA pour le secteur agricole et les crédits de mise en œuvre des DDAF et des DRAF.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 39 -->
 
 ##### INDICATEUR 3.2 : Pénalités financières (refus d’apurement) au titre de l’année N
 
@@ -1067,7 +1036,6 @@ Concernant l’indicateur 3.1, la cible 2009 porte sur une maîtrise des coûts 
 Commentaires techniques :  l' indicateur d' évolution de l'efficience des services départementaux des DDAF appréhende de manière synthétique la dynamique d' efficience mise en œuvre depuis quelques années dans les services du MAP, qu'il s'agisse d'effets liés aux réorganisations en cours (création des premières DDEA, création d’une agence unique de paiement , fusion des offices agricoles , regroupement de la fonction statistique au niveau régional …), du développement de nouvelles technologies ( téléprocédures et portail unique d'usagers …) et plus spécifiquement de la généralisation par domaine d'activité homogène d'un modèle d'allocation des moyens fondé sur une efficience comparée des services. L'indicateur ne permet pas de mesurer l'impact isolé de chacun de ces facteurs d'efficience. Toutefois, un effort très significatif a été mené en 2007 par chaque service départemental, pour décliner cet effort d’efficience au niveau de chacun des services. Précautions méthodologiques : s’agissant plus particulièrement des domaines d’activité liés à l’économie agricole et au développement rural, les importantes réformes de la PAC mises en œuvre depuis 2003 ne permettent pas de mesurer l’évolution d’efficience sur des standards d’activité comparables et homogènes. Par ailleurs le champ restreint de l’indicateur qui ne couvre pas l’ensemble des missions menées par les services départementaux, notamment les missions relevant du domaine de l’eau, de la gestion des milieux et de la prévention des risques naturels, ne permet pas de rendre compte de l’efficience globale d’un service départemental.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1108,7 +1076,6 @@ Les dépenses hors personnel du programme 154 se sont élevées en 2007 à 1 203
 - le rattachement de crédits par la voie de fonds de concours pour un montant de 3 308 879 € en AE = CP (dont 232 828 € rattachés tardivement), montant proche des 3 280 000 € prévus en LFI.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - l’ouverture de 103 460 000 € en AE et 17 150 000 € en CP dans le cadre de la LFR pour les actions suivantes : 1 000 000 € en AE pour les prêts bonifiés à l'installation, 75 900 000 € en AE pour le BOP hippocampe (ouverture technique), 26 560 000 € en AE et 17 150 000 € en CP pour payer le refus d'apurement communautaire pour lequel aucun crédit n’avait été inscrit en LFI.
 
@@ -1135,7 +1102,6 @@ Les dépenses hors personnel du programme 154 se sont élevées en 2007 à 1 203
 - 1 917 716 d’AE de titre V affectées mais non engagées qui ont été automatiquement reportées en 2008, - 232 828 € en AE=CP de fonds de concours tardifs qui n’ont pu être consommés compte tenu de la date de leur rattachement, et qui ont été reportés sur 2008), - 8 913 982 € en AE de crédits "non consommés". Toutefois, il faut soustraire à ce chiffre environ 7 M€ de retraits d'engagement sur années antérieures à 2007, effectués au niveau local au titre du transfert au CNASEA du paiement des dispositifs de l'ancien BOP hypocampe, et qui viennent artificiellement diminuer la consommation du programme en AE ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 43 -->
 
 - 867 592 € en CP de crédits non consommés. DÉPENSES DE PERSONNEL
 
@@ -1201,7 +1167,6 @@ Les dépenses hors personnel du programme 154 se sont élevées en 2007 à 1 203
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p044-t232 pages=44 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -1245,7 +1210,6 @@ Sur le plan budgétaire, la sous-exécution constatée en 2007 a plusieurs cause
 - Plan nitrate et établissement public : utilisation des marges disponibles de titre 2.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 45 -->
 
 - Etablissement public (Guyane) : participation à la recapitalisation de l’établissement public pour l’aménagement foncier en Guyane (EPAG) - Fonds d’insertion des personnes handicapées (FIPHFP) : il s’agit de la participation du MAP, correspondant à la sous-représentation des personnes handicapées dans ses effectifs. Les coûts moyens constatés en 2007 sont les suivants :
 
@@ -1266,7 +1230,6 @@ Mesures générales La hausse de la valeur du point fonction publique au 1er fé
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 80,02 M€ intégralement au titre des fonctionnaires civils (taux de 50,74%). En outre, le montant de la contribution employeur au titre des allocations temporaires d’invalidité des personnels civils a été de 0,49 M€ (taux de 0,31%) En 2007, les crédits consommés au titre des prestations sociales et allocations diverses ont représenté 2,83 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p046-t170 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1295,7 +1258,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 47 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -1340,7 +1302,6 @@ DÉPENSES D’INVESTISSEMENT AE = 164 549 € CP = 340 233 €
 Les dépenses d’investissement de l’action 1 concernent l’entretien d’ouvrages hydrauliques domaniaux comme le canal de la Hardt et le barrage des Charrutos.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p048-t150 pages=48 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1372,7 +1333,6 @@ Financement de conventions annuelles et pluriannuelles avec des associations au 
 Il s’agit pour le ministère de l’agriculture de compenser les moindres recettes perçues par les organismes de sécurité sociale (la mutualité sociale agricole essentiellement) à l’occasion de la mise en œuvre de mesures d’exonération de charges sociales destinées à soutenir l’emploi en milieu rural. Avec la montée en charge des dispositifs, 8 280 000 € sont venus compenser des exonérations mises en place dans le cadre de la dernière loi d’orientation agricole (exonération de la part salariale des salariés occasionnels de moins de 26 ans, extension à 119 jours des exonérations s’appliquant aux travailleurs occasionnels et extension aux entreprises de travaux agricoles, ruraux et forestiers des exonérations s’appliquant aux travailleurs occasionnels), 12 729 131 € ont compensé les exonérations de charges consenties pour les contrats conclus dans le cadre des activités de vendanges et 16 500 000€ au titre des exonérations de charges consenties dans les zones de revitalisation rurale.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 49 -->
 
 ##### Pastoralisme et amélioration des terres (CP = 408 384€)
 
@@ -1402,7 +1362,6 @@ L’écart de + 65 434 796 € en AE et – 2 400 276 € en CP entre la LFI et 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1450,7 +1409,6 @@ DÉPENSES D’INTERVENTION AE = 13 693 987 € CP = 13 739 474 €
 Les dépenses d’intervention de l’action 2 concernent le soutien à la filière cheval et le soutien aux structures interprofessionnelles. A l’occasion de l’abondement en Loi de finances rectificative de crédits afin de permettre le transfert de dossiers du circuit financier TPG au circuit administration centrale, des dossiers anciens ont été clôturés, entraînant un ajustement à la baisse des engagements. Ceci se traduit par des montants de consommation négatifs.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 51 -->
 
 BILAN DES DEPENSES DE L’ACTION 2
 
@@ -1492,7 +1450,6 @@ Le montant de 105,9 M€ de consommation d’AE qui figure dans le tableau ci-de
 Ce dispositif ne compte plus de nouveaux entrants depuis 1990. On constate que les dépenses liées à l’IVD baissent tendanciellement de 6 % par an. La dotation initiale en LFI était de 130 215 704 € en AE et de 60 156 862 € en CP. L'application de la mise en réserve, la participation au financement de plusieurs actions interministérielles prioritaires
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 (PITE Bretagne, Pôles d'Excellence Rurale …) et divers redéploiements internes l'ont réduite à 123 677 499 € en AE et 53 890 987 € en CP, dont 4 700 000 € en AE = CP pour le financement des aides à la cessation d'activité des rapatriés.
 
@@ -1517,7 +1474,6 @@ Le FICIA a été créé et agréé par la Commission européenne en 2003. Il per
 La DJA est une dotation en capital versée aux jeunes agriculteurs qui répondent à un certain nombre de conditions relatives à l’âge, au niveau d’études et à la viabilité du projet d’installation. La dotation en LFI était de 52 204 000 € en AE et 62 160 600 € en CP. Elle s'est avérée insuffisante au vu de la dynamique d'installation générant des besoins en AE légèrement supérieurs aux prévisions initiales. Ce dispositif a donc bénéficié d’un abondement en exécution. Aide en faveur du redressement des exploitations en difficulté (AGRIDIFF) (AE = 3 887 983 € CP = 2 620 000 €) L’AGRIDIFF structure est destinée à des exploitations endettées, disposant d’un outil insuffisamment adapté à l’évolution des marchés. Une analyse technique et économique permet de déterminer la capacité de redressement de l’exploitation. Si cette analyse est positive, une aide est accordée à l’exploitation sous forme de prise en charge de frais bancaires. L’objectif est de rétablir, dans un délai de 5 ans, les conditions durables d’un meilleur fonctionnement technique et économique de l’exploitation. L’année 2007 a été relativement épargnée par les crises. Cette situation a permis un transfert de crédits en exécution vers d’autres dispositifs, notamment les prêts bonifiés et la DJA, ce qui explique l’écart important par rapport à la LFI laquelle prévoyait 10M€ en AE et 9,9M€ en CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 53 -->
 
 ##### Aides à la cessation d’activité (AE = 8 642 933 € CP = 14 011 459 €)
 
@@ -1554,7 +1510,6 @@ Les montants de crédits consommés ont été supérieurs à ceux initialement p
 Ces charges de bonification concernent : les prêts spéciaux de modernisation (PSM), dispositif en cours d'extinction, les prêts à moyen terme spéciaux aux coopératives pour l'utilisation de matériels agricoles (MTS-CUMA) ainsi que les prêts fonciers dans les départements d'outre-mer.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 En LFI 2007, 14 207 836 € en AE et 37 354 059 € en CP ont été budgétés sur ce dispositif. L'écart sur les AE entre l'exécution et la LFI provient du redéploiement de la mise en réserve initialement appliquée à ce dispositif vers le PMBE et les CAD, ainsi que des transferts et annulations ayant touché le programme 154.
 
@@ -1574,7 +1529,6 @@ Mis en œuvre dès 1994, le PMPOA doit répondre au besoin de l’amélioration 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 55 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1608,7 +1562,6 @@ Les CAD ont vocation à orienter l’agriculture vers des pratiques plus respect
 La PHAE vise à soutenir la gestion extensive des prairies ainsi que le maintien de l’ouverture des milieux en dynamique de déprise. Ce soutien est attribué à des surfaces particulièrement importantes pour le maintien de la biodiversité. Il s’agit de contrats prévoyant une prime annuelle pendant 5 ans. Les crédits inscrits en LFI 2007 (121 000 000 € en AE et 117 940 000 € en CP) correspondaient à la décision initiale de décofinancer , à compter de 2008, la PHAE dans le cadre de la nouvelle programmation communautaire de développement rural. L’annuité 2007 devait être cofinancée, mais pas les suivantes. Finalement, les négociations sur le budget 2008 ont montré qu’il convenait de recofinancer la PHAE en 2008. Par souci de cohérence, il a aussi été décidé de recofinancer les annuités 2008 à 2011 de la PHAE 2007. Au départ, 121 M€ d’AE étaient programmés pour 2007. La part Etat a ensuite été ramenée à 91 782 044 € du fait du recofinancement des cinq annuités. Les AE dégagées par le recofinancement ont été utilisées essentiellement pour abonder le PMPOA.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### Mesure rotationnelle (AE = 11 718 045 € CP = 7 130 353 €)
 
@@ -1644,7 +1597,6 @@ DEPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL AE = 4 523 697 € CP 
 Ces crédits ont été plus spécialement destinés à la mise en oeuvre réglementaire du contrôle des pêches. Les dépenses prises en charge sur ce poste sont notamment des actions relevant de la préservation de la ressource : observateurs embraqués et activation opérationnelle du système d’information des pêches initié en 2006 avec le logiciel SATI (Système Automatisé des traitements informatiques) en particulier. Ce système a permis à la DPMA d’assurer la centralisation et la consolidation des contrôles des pêches maritimes effectués en France par l’ensemble des acteurs impliqués dans les contrôles en mer, à terre ou au débarquement. La différence constatée entre la dotation prévue en LFI (2 732 261 € en AE = CP) s’explique notamment par des prévisions d’évolutions réglementaires qui finalement n’ont pas abouties en 2007, telles que l’anticipation de la mise en oeuvre de certaines mesures techniques, la non réalisation d’études (coefficients de conversion) ou de campagnes relatives aux captures accidentelles d’espèces protégées dans les engins de pêche (captures de tortues).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 57 -->
 
 ##### Suivi statistique et scientifique (AE = 3 241 126 € CP = 2 671 549 € et AE = 366 000 € CP = 106 579 € de dépenses d’intervention)
 
@@ -1671,7 +1623,6 @@ SUBVENTION POUR CHARGES DE SERVICE PUBLIC AE = 10 563 528 € CP = 10 513 528 �
 Au-delà de la part des crédits correspondant aux dépenses de personnel et au fonctionnement courant de l’opérateur (3,7 M€ en AE = CP), ont été également été imputés dans cette catégorie les crédits d’intervention notifiés à l’office ainsi qu’un montant supplémentaire de 5 000 000 € devant lui permettre de réaliser les indemnisation pour l’arrêt temporaire «anchois». L’écart avec la prévision de la LFI s’explique donc par une imputation trop large sous cette catégorie de dépenses du montant correspondant à la subvention stricto sens. Les crédits restants soit 100 000 € en AE et 50 000 € en CP seront justifiés en dépenses de fonctionnement courant.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p058-t150 pages=58 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1707,7 +1658,6 @@ Une partie de ces dépenses correspond à la dotation que l’Etat verse au Comi
 Pour l’essentiel le montant (1 969 298 €) inscrit sur ce poste représente la subvention pour charges de services publics à l’IFREMER. En effet, dans le cadre de la réglementation communautaire, la Direction des pêches maritimes et de l’aquaculture a pour mission d’assurer le suivi des toxines phytoplanctoniques (1 718 298 €) ainsi que la participation au fonctionnement du Laboratoire National de Référence (LNR) (251 000 €). La différence a été affectée à des paiements locaux. Les crédits prévus en LFI ont été utilisés à près de 97%. Suivi de la qualité des eaux (AE = 1 508 653 € CP = 404 445 €)
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 59 -->
 
 Il s’agit ici de dépenses prévues dans le cadre des CPER. Les AE consommées se rapportent pour l’essentiel à une opération de restructuration conchylicole de la baie du Mont Saint-Michel (1,2 M€) le solde en AE/CP correspondant  à des opérations de nettoyage des parcs dans le cadre du suivi de la qualité des eaux.
 
@@ -1740,7 +1690,6 @@ L'écart de – 10 539 296 M€ en AE et – 8 551 719 € en AE entre la prévi
 - un rattachement moindre de crédits par voie de fonds de concours (par rapport à la prévision de LFI), soit – 0,88 M€ en AE = CP ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - le redéploiement de 3,4 M€ en AE vers l'action 3 (prêts à l'installation) ;
 
@@ -1789,7 +1738,6 @@ Les dépenses de fonctionnement courant de cette action couvrent l’ensemble de
 Ces crédits ont servi à financer le fonctionnement courant (véhicules, frais de déplacement, ainsi que toutes les dépenses courantes) et les indemnités de changement de résidence des agents des Directions Départementales de l’Agriculture et de la Forêt (DDAF) et des Directions de l’Agriculture et de la Forêt (DAF). La différence entre l’exécution et la LFI s’explique pour l’essentiel par les rattachements de fonds de concours, par le report de crédits de 2006 sur 2007 et par la fongibilité asymétrique correspondant à la compensation financière de la collectivité locale de Mayotte pour la mise à disposition d’agents au sein de la DAF. Il en résulte un coût moyen par agent (titulaires, vacataires, mis à disposition) de 2 930 € qu’il convient de distinguer du coût par agent « moyen » de 2 725 €, pour lequel sont exclues du numérateur certaines dépenses particulières et spécifiques liées par exemple au fonctionnement des agents interrégionaux et pour le dénominateur des agents assurant des fonctions interrégionales ou "atypiques" (experts santé forêt etc). Le coût moyen par agent se ventile selon les postes suivants : Déplacements-véhicules : 31% - 9.3 M€; Mobilier : 12.4% - 3.63 M€ ; Informatique : 13% - 3.89 M€ ; Télécommunication : 8% - 2.33 M€ ; Reprographie : 5% - 1.63 M€ ; Affranchissement : 12% - 3.53 M€ ; Frais changement de résidence : 3% - 0.95M€ ; Autres : 13% - 3.9 M€. Gestion immobilière des directions départementales de l’agriculture (AE = 11 814 252 € CP = 11 734 960 €) Ces crédits concernent le paiement des loyers, charges, les fluides et autres dépenses des sites occupés par les DDAF sur l’ensemble du territoire. L’écart entre la programmation initiale et l’exécution s’explique notamment par les choix locaux de réaliser des petits travaux d'entretien ou d'aménagements des bâtiments en gestion prélevés sur les crédits programmés forfaitairement par agent sur le fonctionnement courant des services.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 61 -->
 
 ##### Action sanitaire et sociale (AE = 1 476 884 € CP =1 473 767 €)
 
@@ -1800,7 +1748,6 @@ La sous-consommation des crédits sur ce dispositif porte principalement sur la 
 Cette action couvre les moyens budgétaires destinés à financer les programmes locaux de formation. Au-delà des charges incompressibles exécutées sur la gestion immobilière et le fonctionnement courant des services, qui ont nécessité un redéploiement à partir de l'action sanitaire et sociale et de la formation continue, la sous consommation peut s’expliquer en partie par deux séries de facteurs: 1/ Les périodes de faible visibilité politique ne favorisent pas le déploiement dans les meilleures conditions de la formation continue. L'incertitude sur la pérennité des stratégies ministérielle incite en effet à la prudence. 2/ L'évènement budgétaire principal de l'année 2007 concernant la formation continue est cependant, la mise à disposition massive de crédits de l'administration centrale aux services déconcentrés. Ces transferts NAPA/DCP, qui représentent 643 000€ en AE/CP, ont été opérés en deux vagues (avril et septembre = 2/3 puis 1/3). Il est manifeste qu'ils ont joué un rôle d'éviction dans l'exécution des budgets locaux. Les services déconcentrés semblent avoir utilisé les crédits mis à disposition par l'administration centrale pour préserver leurs budgets globaux et les concentrer leurs moyens sur d'autres postes de dépenses de fonctionnement. L'effet d'aubaine semble d'autant plus évident que le niveau d'exécution des NAPA se situe au-dessus de 90% et que la première vague de NAPA correspond à peu de choses près à l'écart d'exécution constaté. A partir de 2008, la quasi-totalité des crédits mobilisés pour les DDAF à des fins de formation est basculée sur le BOP régional de moyens des DDAF et DRAF et programmée dès le dialogue de gestion afin de permettre aux services de construire un programme cohérent avec leurs besoins. Apurement des comptes avec l’Union européenne (AE = 31 560 000 € CP = 22 150 000 €)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Il s'agit des dépenses correspondent au refus d'apurement touchant le 2ème pilier au titre de 2006 (9,56 M€ en AE = CP), auxquelles s’ajoutent 22 M€ en AE=CP correspondant à des notes de débit qui avaient été payées début 2007 de manière dérogatoire par compensation de la Commission Européenne sur un versement de FEAGA, soit 31,56 M€ au total. Les crédits n’ayant pas été obtenus en LFI, 5 M€ en AE=CP ont été payés à partir des 5 M€ d'AE obtenus par décret de virement depuis le programme 149 vers le 154 et des 5 M€ de CP restés bloqués sur l'action pêche. 26,56 M€ en AE et 17,15 M€ en CP ont été ensuite obtenus en LFR permettant ainsi de régler le montant dû à hauteur de 31,56 M€ en AE et 22,15 M€ en CP.
 
@@ -1846,7 +1793,6 @@ L'écart de + 30 371 153 M€ en AE et + 22 080 284 € en AE entre la LFI et l�
 - l’abondement de + 31.56 M€ en AE et 22.15 M€ en CP pour l’apurement communautaire (26,56 M€ en AE et 17,15 M€ et en CP en LFR, 5 M€ en CP par abondement depuis l'action 6 et 5 M€ en AE par décret de virement depuis le programme 149) ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural JUSTIFICATION AU PREMIER EURO Programme n° 154 63 -->
 
 - l’abondement de 1,1 M€ en AE = CP par fongibilité asymétrique ;
 
@@ -1857,7 +1803,6 @@ L'écart de + 30 371 153 M€ en AE et + 22 080 284 € en AE entre la LFI et l�
 - le maintien du gel pour 1,6 M€ de CP ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -1897,7 +1842,6 @@ L'écart de + 30 371 153 M€ en AE et + 22 080 284 € en AE entre la LFI et l�
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OPÉRATEURS Programme n° 154 65 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1938,7 +1882,6 @@ Dans le montant des dépenses indiquées  au titre de la subvention de l’Etat 
 Le montant indiqué dans « autres subventions »  soit 7,78 M€  est composé des crédits du  FEAGA (6 ;8 M€) et des remboursements IFOP (0,98 M€)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OPÉRATEURS PLR 2007 -->
 
 ##### DÉPENSES DE L’OPÉRATEUR
 
@@ -1982,7 +1925,6 @@ L’exercice 2007 a été marqué par la poursuite de l’indemnisation pour les
 Créé par la loi de finances pour 1965, le CNASEA a vu ses missions précisées par la loi sur le développement des territoires ruraux du 25 février 2005. La mission principale du CNASEA est l’ordonnancement et le paiement d’aides publiques à leurs bénéficiaires. En outre, dans le prolongement de la mission d’« organisme payeur », au sens communautaire du terme, le CNASEA peut être amené à développer des missions complémentaires d’information de bénéficiaires, de restitutions financières et statistiques, et de conseil et d’appui lors de la mise en œuvre de dispositifs d’intervention publique. Son activité est organisée autour de quatre métiers : paiement, contrôle, conseil et études.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OPÉRATEURS Programme n° 154 67 -->
 
 Dans le cadre de sa mission principale de mise en œuvre d’aides publiques et d’actions d’accompagnement, laquelle peut être confiée par décret ou convention, les domaines d’intervention du CNASEA sont : l’aménagement et la modernisation des structures des exploitations agricoles ; le développement et l’aménagement rural, ainsi que la protection de la nature ; les politiques structurelles dans le domaine de la pêche maritime ; la formation professionnelle, l’emploi, l’insertion sociale et professionnelle ; l’aménagement du territoire et le développement local ; la conduite et le soutien des politiques sanitaires et sociales avec la Validation des Acquis de l’Expérience ; les politiques en matière de handicap et de dépendance avec la Garantie de Ressources des Travailleurs Handicapés. La tutelle de l’établissement est assurée par le ministère chargé de l’agriculture et par le ministère chargé de l’emploi et de la formation professionnelle. Le CNASEA intervient principalement, comme opérateur, pour le Ministère de l’économie, des finances et de l’emploi, le Ministère de l’agriculture et de la pêche, le Ministère de l’intérieur, de l’Outre-mer et des collectivités territoriales, le Ministère de la santé, de la jeunesse et des sports, les collectivités territoriales et l’Union européenne au titre de la mise en œuvre du règlement de développement rural. Depuis le 1er janvier 2007, il est agréé organisme payeur unique de l’ensemble des mesures du deuxième pilier de la politique agricole commune pour la programmation 2007-2013, hormis en Corse. Un contrat d’objectifs pour la période 2006-2010 a été signé entre le CNASEA et ses ministères de tutelle. Ce contrat a pour but de consolider le positionnement du CNASEA en tant qu’opérateur majeur dans la mise en œuvre des politiques publiques actuelles et futures.
 
@@ -2051,12 +1993,10 @@ Dans le cadre de sa mission principale de mise en œuvre d’aides publiques et 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OPÉRATEURS PLR 2007 -->
 
 Commentaires du tableau de financement : Les « subventions pour charges de service public » sont les crédits destinés à couvrir les dépenses de fonctionnement de l’opérateur (personnel, fonctionnement et, le cas échéant, investissement).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OPÉRATEURS Programme n° 154 69 -->
 
 Les « Transferts » regroupent les subventions versées à des tiers par l’intermédiaire de l’opérateur ; les « Dotations » représentent les dotations en capital faites par l’Etat à l’opérateur. Les « Participations financières » couvrent les crédits alloués par l’Etat puis distribués sous forme de prêts par les établissements ou inscrits au bilan de l’opérateur comme dotations en fonds propres. Les lignes « Autres programmes » sont réservées au financement issu des programmes ne représentant qu’une part des recettes de l’opérateur inférieure à 10 % de ses recettes globales. Pour assurer l’intégralité de ses missions nationales, le CNASEA a reçu 5 721 334 milliers d’euros de financement en provenance de l’Etat en 2007. Sur ce montant, 99% des subventions de l’Etat sont des « transferts » de crédits versés à des tiers par le CNASEA et 1% correspond à des « subventions pour charges de service public » destinées au financement des dépenses de fonctionnement de l’établissement. La mission « agriculture » a représenté 18% du financement de l’Etat avec 1 040 144 milliers d’euros financés en 2007. Le poids financier des autres missions s’élevait à 58% pour la mission « travail et emploi », 2% pour la mission « emploi Outre-mer », 19% pour la mission « solidarité et intégration » et 3% pour la mission « enseignement scolaire ». Le programme porteur de la mission « agriculture » du CNASEA est le programme 154 « Gestion durable de l’agriculture, de la pêche et du développement durable » avec 877 955 milliers d’euros de crédits d’Etat 2007. Sur ce montant, la subvention pour charges de service public versée au CNASEA pour financer sa participation à la gestion de la mission « agriculture » est inscrite dans le programme 154 pour 31 700 milliers d’euros en 2007. L’analyse comparée entre les exercices 2006 et 2007, fait ressortir une augmentation de 11% du financement de l’Etat dans le cadre de la mission agriculture. Cette augmentation s’explique d’une part, par le développement de l’action « soutien aux territoires et aux acteurs ruraux » et de l’action « gestion durable des pêches maritimes et de l’aquaculture » du programme 154. La gestion nouvelle en 2007 du pôle d’excellence rurale (programme 112) et de la préservation du savoir faire de la boucherie artisanale participe à cette amélioration d’autre part.
 
@@ -2073,12 +2013,10 @@ Les « Transferts » regroupent les subventions versées à des tiers par l’in
 Commentaires techniques : Les « subventions de l’Etat » comportent tous les crédits de paiement en provenance de l’Etat à l’exception des recettes liées à des ventes de prestations qui doivent être inscrites dans la rubrique « ressources propres et autres ». Les « autres subventions et dotations » retracent les subventions reçues d’autres financeurs que l’Etat (collectivités locales, Union européenne, autres organismes), ainsi que les éventuelles dotations en capital (ou subventions analogues). Les « ressources fiscales » retracent les recettes liées à des taxes affectées ou des produits de nature équivalente. Les « autres ressources » regroupent les autres recettes (recettes commerciales, droits d’entrée, produits financiers, prestations de services…). Précisions techniques (en milliers d’euros) : PREVISIONS 2007 Les subventions de l’Etat (6 000 507) sont destinées, pour 5 920 783 aux crédits de transferts (ressources déléguées) et pour 79 725 au fonctionnement du CNASEA (ressources propres). Les autres subventions ou dotations (3 037 192) sont intégralement destinées aux crédits de transferts (ressources déléguées). Les autres ressources (102 387) sont destinées, pour 12 581 aux crédits de transferts (ressources déléguées) et pour 89 806 au fonctionnement du CNASEA (ressources propres). Ces autres ressources proviennent des produits financiers (25 000), de titres émis sur le remboursement de charges d’intérêt sur le FPAP (834), de titres émis sur le remboursement de charges d’intérêt sur la ligne de trésorerie CTE/CAD et POA (42) et sur les recettes de fonctionnement et d'investissement autres que les produits financiers et les subventions Etat déjà prises en compte (diverses conventions de gestion, notamment avec les collectivités, assistance technique…) (76 511). EXECUTION 2007
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OPÉRATEURS PLR 2007 -->
 
 Les subventions de l’Etat (5 721 334) sont destinées, pour 5 640 774 aux crédits de transferts (ressources déléguées) et pour 80 560 au fonctionnement du CNASEA (ressources propres). Les 5 640 774 de crédits de transferts proviennent  pour 5 616 269 de crédits de programmes LOLF de l’Etat et pour 24 505 de crédits hors programmes LOLF dont 22 897 de crédits de transfert émis au titre du FPAP (22 000 de remboursement de capital, 488 de remboursement d’intérêts 2006 à reverser directement à l’AFT et 409 de remboursement d’intérêts du 1er semestre 2007 vers le CNASEA pour versement à l’AFT) et 1 608 de crédits de transferts émis au titre des pôles d’excellence rurale, transfert de droit à prime, opération foncière Mayotte et LEADER+. Les autres subventions ou dotations (2 283 106) sont intégralement destinées aux crédits de transferts (ressources déléguées). Elles proviennent de fonds reçus par l’Union européenne, collectivités locales et autres organismes (2 226 573) et de produits à recevoir auprès du ministère de l’économie des finances et de l’emploi (56 397) et du ministère de la santé, de la jeunesse et des sports (136). Les autres ressources (103 789) sont destinées, pour 11 581 aux crédits de transferts (ressources déléguées) et pour 92 208 au fonctionnement du CNASEA (ressources propres). Ces autres ressources proviennent des produits financiers (28 240), de titres émis sur le remboursement de charges d’intérêt sur le FPAP (834), de titres émis sur le remboursement de charges d’intérêt sur la ligne de trésorerie CTE/CAD et POA (42) et sur les recettes de fonctionnement et d'investissement autres que les produits financiers et les subventions Etat déjà prises en compte (diverses conventions de gestion, notamment avec les collectivités, assistance technique…) (74 672). En 2007, le total des ressources exécutées de l’opérateur s’est élevé à 8 108 229 milliers d’euros et correspond à 89% des ressources prévisionnelles. Sur ces ressources exécutées, les ressources déléguées ont représenté 7 935 460 milliers d’euros (98%) et les ressources propres du CNASEA ont représenté 172 769 milliers d’euros (2%). Ressources déléguées en 2007 (transferts) = 7 935 460 milliers d’euros Les ressources déléguées regroupent toutes les recettes reçues par le CNASEA qui en assure le reversement intégral pour le compte de ses donneurs d’ordre dans le cadre des missions qui lui sont confiées en qualité d’établissement gestionnaire. Il s’agit de crédits de transfert. La répartition des ressources déléguées a été de 5 640 774 milliers d’euros sur les subventions de l’Etat (cf partie précédente relative au financement de l’Etat), 2 283 106 milliers d’euros d’autres subventions et dotations et 11 581 milliers d’euros d’autres ressources. Concernant les autres subventions et dotations, le CNASEA a versé des prestations pour le compte d’autres partenaires (Union-Européenne, conseils régionaux, conseils généraux, agences de l’eau, associations) pour un montant total de 2 283 106 milliers d’euros. Les autres ressources sont principalement liées au remboursement des dépenses de fonctionnement de la DIACT pour la mise en œuvre des programmes d’assistance technique (10 460 milliers d’euros), aux remboursements des charges d’intérêts sur mobilisation des lignes de trésorerie FPAP et POA-CTE-CAD (877 milliers d’euros), au remboursement de la rémunération de la MSA dans la gestion de l’indemnité viagère de départ (244 milliers d’euros). Ressources propres du CNASEA en 2007 (fonctionnement) = 172 769 milliers d’euros Les ressources propres du CNASEA regroupent toutes les recettes reçues par l’établissement qui concourent au financement des dépenses induites par son activité. Ces fonds participent à l’élaboration de l’équilibre financier de l’établissement. Les ressources propres exécutées sont composées de 80 560 milliers d’euros de subventions pour charges de service public, 74 665 milliers d’euros d’autres ressources (frais de gestion, produits financiers, remboursement de personnel mis à disposition, produits exceptionnels) et enfin de 17 544 milliers d’euros de ressources d’investissement. La rémunération du CNASEA pour charges de service public provient majoritairement des missions « agriculture » (41%) et « travail et emploi » (50%) avec respectivement 32 670 milliers d’euros et 39 995 milliers d’euros. La mission « emploi Outre-mer » représente 1 360 milliers d’euros (1%), la mission « solidarité et intégration » représente 4 851 milliers d’euros (6%) et la mission « enseignement scolaire » représente 1 684 milliers d’euros (2%). Les autres ressources concernent la rémunération pour prestations de services pour 26 075 milliers d’euros issus principalement des conventions avec des collectivités territoriales, agences de l’eau et autres partenaires locaux. Le CNASEA perçoit également des recettes sur conventions passées avec le ministère de l’écologie du développement et de l’aménagement durables, et les directions régionales et départementales du travail, de l’emploi et de la formation professionnelle. Le remboursement des dépenses de personnel du CNASEA mis à disposition auprès d’autres organismes, ainsi que la participation financière de l’Etat aux contrats aidés, génèrent 10 146 milliers d’euros d’autres ressources. De même, le placement des crédits d’intervention gérés par le CNASEA a permis de constater 28 241 milliers d’euros de produits financiers auxquels s’ajoutent 18 milliers d’euros d’intérêts sur dividendes et revenus de prêts aux agents. Enfin, le remboursement de la masse salariale des effectifs affectés aux missions de la DIACT, les produits exceptionnels et la reprise sur provision ont alimenté de 10 185 milliers d’euros les autres ressources. Les 17 544 milliers d’euros de ressources d’investissement sont majoritairement composés de 17 467 milliers d’euros de fonds tirés sur l’emprunt budgétaire pour assuré le financement de la construction du siège du CNASEA autour de l’opération de délocalisation achevée en 2003.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OPÉRATEURS Programme n° 154 71 -->
 
 ##### DÉPENSES DE L’OPÉRATEUR
 
@@ -2142,7 +2080,6 @@ Les dépenses sont réparties entre « personnel », « fonctionnement », « in
 [^3]: 3 - Hors domaine d'intervention
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p072-t131 pages=72 -->
 - **Titre** : PREVISION 2007 - Dépenses de fonctionnement par destination
@@ -2227,7 +2164,6 @@ Délocalisation 205,50 12 471 54 19 133 31 659
 [^4]: 4 - Total général
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OPÉRATEURS Programme n° 154 73 -->
 
 <!-- tableau id=p073-t140 pages=73 -->
 - **Titre** : EXECUTION 2007 - Dépenses de fonctionnement par destination
@@ -2281,7 +2217,6 @@ L’analyse des coûts de fonctionnement propres à l’établissement et de la 
 - les crédits de paiement mobilisés au titre du financement du réseau des ODASEA, et la rémunération de la MSA au titre de la gestion de l’IVD pour un montant total de 20 551 milliers d’euros, - les charges financières relatives au FPAP (828 milliers d’euros) et à la mobilisation des lignes de trésorerie CAD/CTE/POA pour un montant de 42 milliers d’euros, - les dépenses relatives aux programmes d’assistance technique DIACT pour un montant de 6 632 milliers d’euros. Le montant ainsi corrigé, est de 51 175 milliers d’euros pour 717,47 ETP soit un coût par ETP de 71 milliers d’euros. L’intégration des charges calculées relatives aux dotations aux amortissements et aux provisions porte le coût par ETP du secteur agricole à 75 milliers d’euros en 2007 contre un coût de 71 milliers d’euros en 2006. L’augmentation du coût de fonctionnement par ETP du domaine agricole de 5,8% entre 2006 et 2007 s’explique d’une part par la croissance de 8,9% de la masse salariale (55 milliers d’euros en 2007 contre 50 milliers d’euros en 2006) et d’autre part, par la baisse de 1,6% du coût environné (20 milliers d’euros en 2007 contre 21 milliers d’euros en 2006). La hausse de la masse salariale moyenne par agent du secteur agricole résulte principalement de la mise en œuvre d’OSIRIS. La conduite du projet a nécessité une sollicitation exceptionnelle des équipes de la direction des systèmes d’information et de la direction du développement rural pour une mise en production dans les délais prévus (primes de fonction, astreintes, heures supplémentaires). Par ailleurs, l’accompagnement du changement occasionné par OSIRIS, ainsi que la mise en place du RDR2 se sont traduits par un renfort des effectifs support et structure (CEIV et CEV) alors qu’en parallèle les effectifs gestionnaires en délégations régionales se sont réduits. En conséquence, on constate un effet ciseau dans le pyramidage par cadre d’emploi du domaine (plus de CEIV et CEV moins de CEI et CEIII). Domaine formation professionnelle et emploi Pour le domaine d’intervention de la direction des actions de formation professionnelle et emploi, le montant des dépenses décaissables s’élève à 65 972 milliers d’euros. Rapporté au nombre d’équivalents temps plein (996,97 ETP), le coût est de 66 milliers d’euros en 2007 contre 65 milliers d’euros en 2006. L’intégration des charges calculées relatives aux dotations aux amortissements et aux provisions porte le coût par ETP du secteur formation professionnelle et emploi à 70 milliers d’euros en 2007 identique à celui de 2006. L’activité de paiement s’accompagne de plus en plus d’études statistiques, de contrôles et de vérification de services faits qui nécessitent des cadres d’emplois plus élevés. Certaines prestations sont externalisées (centre d’appels Validation des Acquis et de l’Expérience) et d’autres sont renforcées (routage des avis de paiement). Les coûts de fonctionnement par Equivalents Temps Plein sont en conséquence augmentés.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p074-t290 pages=74 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2295,7 +2230,6 @@ L’analyse des coûts de fonctionnement propres à l’établissement et de la 
 Précisions techniques : Les « emplois rémunérés par l’opérateur » : cette rubrique retrace tous les emplois dont le CNASEA assure la rémunération (émission de la fiche de paye par le CNASEA), quelle que soit leur situation statutaire (corps de fonctionnaires propres des établissements publics, contractuels, agents détachés dans l’établissement, agents de droit privé…) et quelles que soient les missions du CNASEA auxquelles ils concourent. Les emplois sont décomptés en équivalents temps-plein travaillés (ETPT) selon les mêmes modalités que celles retenues pour l’Etat. Les « autres emplois en fonction dans l’opérateur » : cette rubrique retrace les emplois rémunérés par l’Etat qui sont en poste au sein du CNASEA, quelle que soit la position statutaire de ceux-ci (affectation, mise à disposition ou autre). Ces effectifs se répartissent de la façon suivante : Formation professionnelle et emploi : Exécution 2006 : 917 Prévision 2007 : 959 Réalisation 2007 : 997 Agriculture : Exécution 2006 : 749 Prévision 2007 : 809 Réalisation 2007 : 717 Personnel mis à disposition : Exécution 2006 : 206 Prévision 2007 : 206 Réalisation 2007 : 204 Contrats aidés (CES, CEC… : Exécution 2006 : 28 Prévision 2007 : 33 Réalisation 2007 : 30
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural OPÉRATEURS Programme n° 154 75 -->
 
 Commentaires techniques : En 2007, le CNASEA a employé 1 918 ETPT contre 1 872 ETPT en 2006. La progression des emplois est de 2,5% par rapport à 2006. L’évolution correspond essentiellement à la gestion de nouveaux dispositifs relevant de la mission travail et emploi puisque les effectifs relatifs à la mission agriculture sont en diminution sur la période 2006-2007. ETABLISSEMENT PUBLIC DES HARAS NATIONAUX
 
@@ -2348,7 +2282,6 @@ Total
 [^80]: 80 000
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p076-t127 pages=76 -->
 - **Titre** : Exécution 2007 (En milliers d’euros)
@@ -2393,7 +2326,6 @@ Commentaires techniques : Les 6 ETPT qui apparaissent comme « Autres emplois en
 Recettes plus importantes que prévu et dépenses très contenues : l’opérateur dégage un résultat de 844 k€ en dépit d’un effort de provisionnement important. Les recettes propres de l’opérateur ont été supérieures aux prévisions sur l’ensemble des segments, à l’exception de l’identification de terrain. Il est à noter que ces recettes ont augmenté de 8,7 % tandis que les ETPT ont diminué de 2 %, traduisant un accroissement sensible de la productivité. Enfin, l’installation d’une comptabilité analytique au sein de l’établissement en 2007 a pu attester que les prestations accomplies par celui-ci dans le domaine concurrentiel se font à coûts complets.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural ANALYSE DES COÛTS Programme n° 154 77 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2548,7 +2480,6 @@ REGULATION ET SECURISATION DES ECHANGES DE BIENS ET DE SERVICES
 REGULATION ET SECURISATION DES ECHANGES DE BIENS ET DE SERVICES
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p078-t147 pages=78 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2587,7 +2518,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Les déversements internes au programme correspondent à la part des moyens en personnel et en fonctionnement des directions départementales de l’agriculture et de la forêt (DDAF)et du CNASEA mobilisés sur la réalisation du programme.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural ANALYSE DES COÛTS Programme n° 154 79 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2607,7 +2537,6 @@ Les dépenses complètes exécutées sont globalement en recul par rapport aux p
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p080-t113 pages=80 -->
 |  |  |
@@ -2630,7 +2559,6 @@ Les déversements externes vers le programme correspondent à la part des moyens
 Les dépenses complètes sont inférieures de 17,8 M€ à la prévision (- 1,3 %). Les baisses concernent l’appui au renouvellement des exploitations agricoles, la gestion durable des pêches maritimes et de l’aquaculture, la modernisation et maîtrise des pollutions ainsi que la politique du cheval. L’exécution 2007 est également inférieure à celle de l’année précédente (- 32,7 M€), malgré une forte hausse des dépenses de soutien aux territoires et aux acteurs ruraux. Les déversements externes en faveur de la politique du cheval et des mesures agro-environnementales et territoriales sont en baisse par rapport à 2006. Les activités liées à l’écologie progressent comme en témoignent les déversements en hausse vers le programme de gestion des milieux et biodiversité.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 Gestion durable de l’agriculture, de la pêche et développement rural ANALYSE DES COÛTS Programme n° 154 81 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2668,7 +2596,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### ANALYSE DES COÛTS COMPLETS
 
@@ -2679,7 +2606,6 @@ L’analyse en coûts complets a intégré, outre les charges ayant donné lieu 
 # PROGRAMME 227
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés Programme n° 227 85 -->
 
 ##### PROGRAMME 227
 
@@ -2698,7 +2624,6 @@ L’analyse en coûts complets a intégré, outre les charges ayant donné lieu 
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Valorisation des produits, orientation et régulation des marchés Programme n° 227 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2721,7 +2646,6 @@ La finalité du programme « Valorisation des produits, orientation et régulati
 - dans le domaine de la promotion de la présence française à l’international, la réforme du dispositif d’appui aux entreprises s’est poursuivie avec notamment la finalisation et la validation en 2006 du Plan stratégique export agroalimentaire (PSEAA) par les ministres chargés de l’agriculture et du commerce extérieur ; Enfin, après les efforts considérables déployés pour mettre en œuvre avec succès les dispositions de la réforme de la PAC de 2003, applicables pour la première fois en France en 2006, 2007 a été essentiellement une année de consolidation de ce dispositif de gestion. Dans ce contexte, au regard des objectifs assignés à ce programme, les actions menées et les résultats obtenus en 2007 peuvent s’analyser comme suit : Le développement de la production agricole sous signes officiels de qualité, et plus particulièrement de l’agriculture biologique, demeure une priorité et fait l’objet d’une politique volontariste. Ainsi un plan d’action « Agriculture biologique - horizon 2012 » a été présenté par le Ministre en septembre 2007 et repris dans le cadre du « Grenelle de l’environnement ». Articulé selon cinq axes (la recherche, le développement et la formation ; la structuration des filières ; la consommation des produits bio ; la réglementation adapté ; la conversion et la pérennité des exploitations biologiques), il est mis en place à partir de 2008 et produira ses effets progressivement au cours des années suivantes. Le renforcement de l’organisation économique et de la compétitivité des acteurs des filières agricoles et agroalimentaires, démarche de longue haleine, se poursuit avec un effort particulier pour ce qui concerne les organisations de producteurs de fruits et légumes. La promotion de la présence française à l’international a vu sa performance accrue par la redéfinition de l’offre de services aux entreprises et est désormais encadrée par le Plan sectoriel export agroalimentaire présenté par les ministres en mars 2006.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés RAPPORT ANNUEL DE PERFORMANCES Programme n° 227 87 -->
 
 La mise en œuvre et le paiement des aides nationales et communautaires ont principalement été marqués en 2007 par la consolidation du dispositif de gestion, dans un objectif d’amélioration, à terme, de l’efficience et de la qualité de service : achèvement du transfert à l’AUP de la gestion de l’ensemble des aides directes du premier pilier, mise en œuvre d’un nouveau système informatique de gestion et de paiement des aides, … . L’explication de l’exécution budgétaire 2007 par action du  programme 227 figure dans la note de synthèse de la JPE. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2752,7 +2676,6 @@ La mise en œuvre et le paiement des aides nationales et communautaires ont prin
 - INDICATEUR 4.4 : Montant des pénalités financières (refus d’apurement) relatives aux aides versées au cours de la campagne communautaire N / Montant des aides versées au cours de la campagne communautaire N (Pour 2005, N = campagne 2001).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Valorisation des produits, orientation et régulation des marchés Programme n° 227 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2799,7 +2722,6 @@ La mise en œuvre et le paiement des aides nationales et communautaires ont prin
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés CRÉDITS DU PROGRAMME Programme n° 227 89 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2838,7 +2760,6 @@ La mise en œuvre et le paiement des aides nationales et communautaires ont prin
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Valorisation des produits, orientation et régulation des marchés Programme n° 227 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2857,7 +2778,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés CRÉDITS DU PROGRAMME Programme n° 227 91 -->
 
 <!-- tableau id=p091-t237 pages=91 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2880,7 +2800,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Valorisation des produits, orientation et régulation des marchés Programme n° 227 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2929,7 +2848,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés CRÉDITS DU PROGRAMME Programme n° 227 93 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -3012,15 +2930,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés CRÉDITS DU PROGRAMME Programme n° 227 95 -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés CRÉDITS DU PROGRAMME Programme n° 227 93 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés CRÉDITS DU PROGRAMME Programme n° 227 95 -->
 
 <!-- tableau id=p095-t309 pages=95 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
@@ -3059,7 +2974,6 @@ L’exonération partielle de taxe intérieure de consommation vise à compenser
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Valorisation des produits, orientation et régulation des marchés Programme n° 227 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p096-t198 pages=96 -->
 - **Titre** : 2 ) Evolution croisée du coût de la mesure pour les finances publiques et du nombre de bénéficiaires
@@ -3085,7 +2999,6 @@ L’estimation de l’efficience du dispositif actuel doit se faire au regard de
 - sur un plan général, la plupart des autres énergies renouvelables présentent des coûts comparables, voire nettement supérieurs (à l’exception de la chaleur renouvelable à partir de biomasse) ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés CRÉDITS DU PROGRAMME Programme n° 227 97 -->
 
 - l’obtention d’un niveau équivalent d’économies d’émission de gaz à effet de serre (GES) et de TEP dans des délais similaires en faisant appel à la biomasse pour la production de chaleur serait incompatible avec les équipements actuels et les investissements programmés, et source de conflits d’usage importants.
 
@@ -3098,7 +3011,6 @@ L’estimation de l’efficience du dispositif actuel doit se faire au regard de
 c) Comparaison coût avantages entre recours à la dépense fiscale et dépense budgétaire. La dépense fiscale permet une aide au fonctionnement qui assure progressivement l’amélioration de la compétitivité et la montée en puissance de filières industrielles européennes. Ce dispositif a été et est actuellement pratiqué par de nombreux pays (Argentine, Brésil, USA, Allemagne). Le principal risque identifié, concernant l’efficience économique, est le risque de surcompensation, qui peut provenir, soit d’une erreur dans les données prises en compte (surestimation du coût de production ou sous-estimation du coût de l’énergie fossile), soit de l’absence de concurrence suffisante entre acteurs du marché, susceptibles de créer des rentes via une augmentation du prix de vente par les producteurs ou les distributeurs. S’agissant des données collectées, la mise en place d’un observatoire sur les marchés des biocarburants en Europe et en France permettra d’améliorer le suivi économique des filières. Par ailleurs, s’agissant de la concurrence sur le marché des biocarburants, les filières françaises sont aujourd’hui concurrencées par les importations, fortement subventionnées et qui peuvent également contribuer au respect des objectifs (biodiesel de soja et éthanol de canne à sucre).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Valorisation des produits, orientation et régulation des marchés Programme n° 227 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3125,7 +3037,6 @@ Action n°03 (4,55%)
 Action n°04 (35,02%)
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Valorisation des produits, orientation et régulation des marchés Programme n° 227 99 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -3140,7 +3051,6 @@ ACTION n° 03 : Promotion à l’international des produits et du modèle agroal
 ACTION n° 04 : Gestion des aides nationales et communautaires
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Valorisation des produits, orientation et régulation des marchés Programme n° 227 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3177,7 +3087,6 @@ Commentaires techniques : Sources des données : INAO – MAP SCEES Explications
 Le développement des productions sous signes officiels de qualité est une démarche de long terme. Pour ce qui concerne la production en agriculture biologique en particulier, le rythme de développement des surfaces cultivées demeure faible dans la mesure où les mesures prévues dans le cadre de la loi d’orientation agricole de 2006, du plan de développement rural hexagonal 2007-2013 et, a fortiori du plan d’action « Agriculture biologique - horizon 2012 » présenté en septembre 2007, n’ont pu encore produire leurs effets. Il convient également de noter que ne peuvent être prises en compte dans le calcul de cet indicateur que des données provisoires.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 227 101 -->
 
 L’évolution de la part des volumes commercialisés bénéficiant d’une IGP connaît des résultats contrastés selon les types de production, dans un contexte conjoncturel marqué par une hausse généralisée des cours des produits agricoles qui a eu un impact négatif sur le différentiel de valorisations entre les produits sous signes de qualité et les produits standards. Pour ce qui concerne la volaille, l’évolution par rapport à l’année précédente traduit en outre un retour à la normal après une année 2006 marquée par la grippe aviaire, au cours de laquelle les IGP ont été privilégiées par le consommateur par rapport aux volailles ne bénéficiant pas d'un signe de qualité. OBJECTIF n° 2 : Renforcer l’organisation économique et la compétitivité des acteurs des filières agricoles et agroalimentaires
 
@@ -3208,7 +3117,6 @@ Commentaires techniques : Sources des données : DGPEI. Explications sur la cons
 Commentaires techniques : Sources des données : MAP / SCEES - ONILAIT. Commentaires techniques : Les produits à forte valorisation sont définis comme les produits commercialisés sur les marchés de grande consommation (lait de consommation, produits laitiers frais…), par opposition aux produits à destination industrielle (lait et lactosérum en poudre, beurre et butter oil, caséine et caséinates…). Les prévisions de valeurs de l’indicateur pour les années à venir sont déterminées à partir d’un gain moyen annuel, estimé à partir des valeurs de l’indicateur des années passées ; il importe toutefois de corriger ces valeurs brutes de l’effet de la collecte, dans la mesure où une collecte faible conduit à une amélioration conjoncturelle de l’indicateur. Un indicateur corrigé est donc calculé en divisant pour chaque année la production réelle de produits de grande consommation (PGC) par un niveau de collecte moyen. Le gain moyen annuel est corrigé à partir des valeurs de l’indicateur corrigé des années passées. Les valeurs cibles sont enfin calculées sur la base de ce gain moyen annuel, pour un niveau moyen de collecte.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Valorisation des produits, orientation et régulation des marchés Programme n° 227 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3230,7 +3138,6 @@ Commentaires techniques : Sources des données : Données issues des relevés an
 La présence des entreprises agricoles et agroalimentaires sur les salons et manifestations à l’international est l’un des vecteur principaux pour favoriser la promotion à l’international des produits et du modèle agroalimentaire national. L’action engagée dans ce domaine s’est poursuivie au cours de l’année 2007 et la participation des entreprises françaises aux missions et salons internationaux s’est de nouveau accrue . En effet, à la demande du MAP, la SOPEXA, principal acteur de cet accompagnement, a réorienté et renforcé ses offres auprès des entreprises. Dès 2008 la mise en place d’une délégation de service publique de promotion à l'international confiée à SOPEXA devrait permettre de poursuivre et d'amplifier ses résultats.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 227 103 -->
 
 ##### OBJECTIF n° 4 : Mettre en oeuvre les politiques communautaires (premier pilier) dans des conditions optimales de coût et de qualité de service
 
@@ -3261,7 +3168,6 @@ Commentaires techniques : Sources des données : MAP (Secrétariat général et 
 Commentaires techniques : Sources des données : Organismes payeurs des aides et DGPEI. Explications sur la construction de l’indicateur : Cet indicateur a pour objet de mesurer le respect du calendrier de versement des primes annoncé aux agriculteurs. Il est calculé globalement pour l’ensemble des aides directes aux exploitations financées dans le cadre de la PAC. Le calcul consiste à rapporter le nombre de dossiers payés dans le délai fixé au nombre de dossiers éligibles déposés en DDAF. La valeur de l’indicateur est la moyenne, pondérée par le nombre de dossiers, du taux obtenu pour chaque type d’aide. La date prévue pour le paiement est définie en fonction du type d’aide. Pour les aides faisant l’objet d’une période de dépôt des demandes uniques (aides aux productions végétales, PB), il s’agit de la date de début de paiement arrêtée au niveau national, en application de la réglementation communautaire. Pour la PMTVA, compte tenu des dispositions spécifiques régissant le délai entre le dépôt du dossier et le versement de la prime, cette date est déterminée en fonction de la date de dépôt du dossier de demande. Compte tenu de la procédure simplifiée applicable à la Prime à l’abattage (dématérialisation du dossier demande), celle-ci n’est pas intégrée dans le calcul de l’indicateur. En revanche, celui-ci prend en compte depuis 2006, le versement du « paiement unique », aide découplée prévue par la réforme de la PAC de 2003.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Valorisation des produits, orientation et régulation des marchés Programme n° 227 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 4.3 : Délai moyen de mobilisation des aides d’urgence dans le cas des calamités agricoles.
 
@@ -3290,14 +3196,12 @@ Commentaires techniques : Sources des données : DGPEI. Explications sur la cons
 Les actions menées par le ministère et l'agence unique de paiement (AUP), organisme payeur des aides directes du 1er pilier, ont visé en 2007 à consolider les conditions de mise en oeuvre des politiques communautaires. Elles se sont traduite notamment par d’importants chantiers techniques (mise en œuvre d’un nouveau système informatique de traitement des aides, notamment) qui ont pu ponctuellement affecter certains résultats.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 227 105 -->
 
 Ainsi pour le respect du calendrier de versement des aides PAC, le pourcentage de dossiers payés dans un délai inférieur à 8 jours, les résultats sont inférieurs aux résultats obtenus en 2006 et aux prévisions, bien que la réalisation demeure toutefois satisfaisante. Cette situation est le fait de retards ponctuels dans les premiers paiements compte tenu des difficultés techniques rencontrées dans la mises en oeuvre du nouvel outil informatique de gestion. Par ailleurs, la réforme des offices et la création de l'Agence Unique de Paiement, trop récentes, n'ont pas encore produit les effets escomptés sur le coût de gestion des aides communautaires du 1er pilier. D'autant que l'année 2007 a été marqué par deux évènements majeurs :
 
 - le déménagement de l'Agence Unique de paiement et des offices sur Montreuil - les difficultés intervenues dans la mise en oeuvre des outils informatiques de gestion des aides directes (Telepac et ISIS) . Les réformes annoncées pour le Ministère de l'Agriculture et de la Pêche au cours du premier Conseil de la modernisation à savoir la réorganisation de l'administration centrale, la mise en place d'une nouvelle organisation régionale du Ministère et des offices, et la création de l'office unique et de l'organisme de paiement unique qui devraient intervenir début 2009, contribueront aussi d'ici 2010 à la réduction significatives de ces coûts. Le délai moyen de mobilisation des aides d’urgence dans le cas des calamités agricoles en 2007 est en revanche en nette amélioration par rapport à ceux de 2006 et a presque atteint la prévision. Outre la gestion proprement dite, un facteur a notamment contribué à réduire les délais d'indemnisation. Il s'agit d’une amélioration du cadre réglementaire (décret du 24 avril 2007) qui prévoit désormais que le Ministre peut prendre en même temps que l'arrêté de reconnaissance, un arrêté autorisant le versement d'acomptes sur les indemnisations dues aux sinistrés (article R361-21 du Code rural). De même, le taux de pénalité financière s'est nettement amélioré par rapport aux résultats 2006 et aux prévisions 2007. Ces écarts peuvent être attribués à l'achèvement et à la stabilisation du système intégré de gestion et de contrôle (SIGC) français. Ce dernier reposant sur un mécanisme de contrôles croisés de différentes bases de données (surfaces, animaux et identification animale), permet de réduire les risques. Par ailleurs, l'entrée progressive de l'ensemble des aides directes dans le dispositif SIGC a également permis de limiter les risques d'anomalies et par voie de conséquence des risques de refus d'apurement.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Valorisation des produits, orientation et régulation des marchés Programme n° 227 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3340,7 +3244,6 @@ La loi de finances initiale a alloué 707 257 969 € de crédits de paiements p
 - paiement des dossiers relatifs à l’apurement communautaire pour 162 630 000 € (LFR 2007),
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés JUSTIFICATION AU PREMIER EURO Programme n° 227 107 -->
 
 - paiement du solde de la campagne 2006 et acompte de la campagne 2007 relative à la prime nationale supplémentaire à la vache allaitante pour un montant de 103,23 M€.
 
@@ -3373,7 +3276,6 @@ La LFI 2007 a alloué 685 016 130 € d’autorisations d’engagements pour le 
 - engagements des indemnités liées aux calamités agricoles via le FNGCA pour 82 000 000 €.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Valorisation des produits, orientation et régulation des marchés Programme n° 227 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Au total, l’exécution 2007 s’est élevée en autorisations d’engagements à 905 495 481 €, soit un différentiel de 30 943 469 € avec le montant des autorisations d’engagements ouvertes. Il ne s’agit pas pour autant de reliquat net. En effet, sur l’action 1 notamment, l’exécution en AE indiquée est erronée. De fait, l’exécution constatée sur les interventions des offices agricoles en AE est de 162 291 930 € et non comme mentionné de 135 827 852 €. L’écart résulte de retraits d’engagements réalisés en gestion 2007 pour un montant de 26 463 878 € opérés sur des engagements antérieurs à 2007. Ainsi, de facto, le système comptable a retranché l’intégralité de cette somme sur l’exécution annuelle alors que ces retraits portent sur des engagements bien antérieurs. La sous-exécution réelle en AE est donc de 4 479 591 €. Sur ce montant, 153 138 € résultent d’AE affectées sur opérations antérieures non engagées (opérations clôturées). Le solde de 4 326 453 € provient essentiellement de l'action 2 sur les prêts bonifiés. Ces AE ont fait l'objet d'un report croisé vers le programme 154 en 2008. Le taux d'exécution en AE par rapport à la LFI 2007 est donc de 136 %. L’écart entre la loi de finances initiale et l’exécution, par action, s’explique de la manière suivante :
 
@@ -3384,7 +3286,6 @@ Au total, l’exécution 2007 s’est élevée en autorisations d’engagements 
 - action 3 : la sous-exécution correspond à la mise en réserve annulée sur l’action et redéployée vers l’action 1, - action 4 : la sur-exécution est consécutive à l’abondement via la LFR pour le refus d’apurement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés JUSTIFICATION AU PREMIER EURO Programme n° 227 109 -->
 
 <!-- tableau id=p109-t174 pages=109 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3435,7 +3336,6 @@ Récapitulatif des CP consommés en 2007 sur engagements 2007 :  761 619 761 €
 - action 4 – titre 3 : 317 086 696 €.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Valorisation des produits, orientation et régulation des marchés Programme n° 227 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -3468,7 +3368,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : AE : 17 659 771 € CP : 17 674 771
 Il s’agit de la subvention pour charges de service public allouée à l’Institut national de l’origine et de la qualité (INAO) pour un montant de 14 715 771 € en AE et CP. A cette subvention annuelle, un abondement en gestion au sein de l'action 1 de 1 750 000 € en AE et CP a été mis en place afin de prendre en charge le dossier contentieux « château d’Arsac ». Enfin, une subvention de fonctionnement allouée au groupement d’intérêt public « Agence Bio » pour un montant de 1 194 000 € en AE et CP. Les missions de ce groupement sont ciblées sur la promotion et communication sur l’agriculture biologique et sur la gestion des autorisations de la marque « AB » pour le compte du ministère de l’agriculture et de la pêche conformément aux nouvelles règles d’usage du logo. Des éléments de justification complémentaires figurent sous la rubrique opérateurs.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés JUSTIFICATION AU PREMIER EURO Programme n° 227 111 -->
 
 <!-- tableau id=p111-t150 pages=111 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3494,7 +3393,6 @@ La réglementation communautaire prévoit la possibilité de versement par les E
 L’objectif du dispositif de bonification consistait, pour les PSE, à encourager les investissements nécessaires à l’élevage et pour le PPVS à encourager les investissements nécessaires à certaines productions végétales. Ces investissements sur l’exploitation devaient permettre d’améliorer les conditions de production dans les filières concernés. Compte tenu de la faible attractivité des PSE et PPVS, ces prêts ne font plus l’objet d’attribution d’AE depuis le 31 décembre 2005. Cependant, le coût de bonification à la charge de l’Etat vis à vis des établissements de crédit ayant distribués ces prêts existe toujours pour les prêts encours. Le montant des CP utilisés correspond au paiement de ces prêts. L’exécution est conforme à la LFI diminuée du montant de la mise en réserve, qui a été redéployée vers les autres dispositifs de l'action 1 suite au dégel du 5 octobre 2007. Aides versées dans le cadre des dispositifs de promotion des produits et d’orientation des filières mis en œuvre par les offices agricoles : AE : 135 827 852 € CP : 173 720 495 € L’exécution réelle en AE est de 162 291 730 € et non 135 827 852 € comme indiqué. En effet, la différence correspond au montant total des retraits d’engagements effectués (26 463 878 €) en 2007 mais au titre des années antérieures à 2007. Le montant de la consommation a été diminué artificiellement du montant des retraits d’engagement dans les outils comptables. En LFI 2007, 156 403 648 €  en AE et 168 345 520 € en CP avaient été prévus sur ce dispositif.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Valorisation des produits, orientation et régulation des marchés Programme n° 227 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Il apparaît ainsi que la consommation réelle est supérieure de 5,9 M€ en AE et 5,4 M€ en CP à la LFI. Il convient d’analyser cette exécution au regard de certains mouvements ayant eu lieu en cours de gestion, notamment :
 
@@ -3525,7 +3423,6 @@ Il apparaît ainsi que la consommation réelle est supérieure de 5,9 M€ en AE
 - 22 165 000 € en AE et en CP pour la Guadeloupe, - 35 711 361 € en AE et en CP pour la Réunion, - 1 123 639 € en AE et en CP pour la Martinique.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés JUSTIFICATION AU PREMIER EURO Programme n° 227 113 -->
 
 L’exécution en AE et en CP est conforme à la LFI diminuée du montant de la mise en réserve redéployée au sein de l’action 1. L’imputation de la dépense présente une erreur à hauteur de  2 943 528 € en AE (catégorie 61 au lieu de 62). Fonds pour les investissements stratégiques des industries agro-alimentaires  (FISIAA) :
 
@@ -3550,7 +3447,6 @@ Il s’agit des dépenses relatives aux actions menées traditionnellement dans 
 Dans le domaine de la sélection végétale,  il s’agit de conventions pluriannuelles d’études et de recherche passées avec des organismes professionnelles ou publics. Ces actions sont engagées tous les trois ans et s’agissant de l’année 2007, seules des opérations de paiements sont intervenues pour un montant de 1 344 319 €. L’exécution est supérieure de 159 663 € en CP par rapport à la LFI (1 184 656 €) suite à un redéploiement interne au sein de l’action 1.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Valorisation des produits, orientation et régulation des marchés Programme n° 227 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La génétique animale présente une sur-exécution de 110 965 € en AE par rapport à la LFI (13 398 941 €) liée à un redéploiement en gestion afin de permettre le respect des engagements pris d’une part auprès de l’office de l’élevage qui s’est vu confier la gestion des actions relatives à la génétique animale pour un montant de 13 110 850 € et d’autre part pour la convention avec le Syndicat des Sélectionneurs Avicoles et Aquacoles Français (Sysaaf) pour un montant de 399 056 €. S’agissant des crédits de paiements de la génétique, il a été procédé au paiement de 12 687 512 M€ pour les conventions (dont 10M € pour la seule convention génétique animale) sur un montant en LFI de 13 650 030 €. L’écart se justifie par le transfert de 1 M€ en CP opéré au profit de la dotation de subvention de service public pour l’INAO pour le contentieux Château d'Arsac (action 1).
 
@@ -3581,7 +3477,6 @@ L’exécution réellement constatée en AE et en CP est de 7 900 000 € et non
 - désendettement pour la Corse : 642 698 € - éleveurs de veaux de boucherie : 2,2 M€
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés JUSTIFICATION AU PREMIER EURO Programme n° 227 115 -->
 
 - fièvre catarrhale ovine (FCO) : 2 M€ - Réunion (cyclone Gamède) : 0,32 M€ - caves viticoles dans les Pyrénées-Orientales : 0,033M € - éleveurs des ovins allaitants : 1 304 302 € - agriculteurs du Nord (orages) : 0,2M € - agriculteurs du Tarn et Garonne (orages) : 0,2M € - éleveurs ayant réduit leur activité veaux : 1M € L'écart entre l'exécution et la LFI (4 966 981 € en AE et 4 967 294 € en CP) est de 2,9 M€. Il s'explique principalement par :
 
@@ -3606,7 +3501,6 @@ L'Etat appuie le développement de contrats d'assurances récolte innovants couv
 La ligne, non dotée en LFI a été abondée, en cours de gestion, de 82 M€ en AE et en CP en provenance de la ligne PNSVA (action 1) afin de faire face à l'indemnisation des exploitations sinistrées par la sécheresse 2006. Sur cette dotation, 400 000 € (en AE=CP) ont été redéployés pour financer deux mesures FAC en faveur des exploitants sinistrés suite à de violents orages dans le département du Nord et celui du Tarn et Garonne (cf. ci-dessus). L’intégralité des AE et des CP a été consommée.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Valorisation des produits, orientation et régulation des marchés Programme n° 227 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p116-t147 pages=116 -->
 - **Titre** : ACTION n° 03 : Promotion à l’international des produits et du modèle agroalimentaire français
@@ -3633,7 +3527,6 @@ Les dépenses essentielles portent sur des conventions passées avec des organis
 - l’Agence française pour le développement international des entreprises (UBIFRANCE) pour un montant en AE et CP de 2 000 000 €, - l’association pour le développement des échanges internationaux de produits, techniques agricoles et agroalimentaires (ADEPTA) qui œuvre pour la promotion à l’étranger des technologies et du savoir-faire français dans le domaine agroalimentaire pour un montant en AE et CP de 1 644 183 €, - le Centre national des expositions et concours agricoles (Salon international de l’agriculture et le concours général agricole) et autres actions d’intérêt général (kit export, mesures relatives aux entreprises exportatrices) pour un montant de 850 000 € en AE et CP, - l’Agence pour le développement de la coopération internationale dans les domaines de l’agriculture, de l’alimentation et des espaces ruraux (ADECIA) chargée du développement et de la promotion de l’offre de produits agricoles et alimentaires par la valorisation de l’expertise française pour un montant de 820 000 € en AE et CP. Le solde de 169 500 € en AE et 165 534 € en CP correspond à la prise en charge de manifestations à caractère international (séminaires, salons et colloques) ainsi qu’aux prestations rendues nécessaires par l’accueil de délégations étrangères (frais de traduction et d’interprétariat de documents officiels utiles au cabinet du ministre et aux directions concernées lors des rencontres bilatérales ou multilatérales). La sur-exécution apparente de 5,16 M€ en AE et en CP avec la LFI (317 855 € en AE et 317 907 € CP) s’explique par une erreur de ventilation des crédits par titre et catégorie en LFI : les crédits étaient, pour l’essentiel, initialement prévus sur le titre 6 mais l’exécution en titre 3 correspond à la dépense réellement effectuée.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés JUSTIFICATION AU PREMIER EURO Programme n° 227 117 -->
 
 <!-- tableau id=p117-t150 pages=117 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3669,7 +3562,6 @@ Les dépenses principales portent sur des actions de promotion notamment :
 - l’annulation et le redéploiement de la mise en réserve vers l’action 1 en cours de gestion.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Valorisation des produits, orientation et régulation des marchés Programme n° 227 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p118-t147 pages=118 -->
 - **Titre** : ACTION n° 04 : Gestion des aides nationales et communautaires
@@ -3704,7 +3596,6 @@ Les dépenses  de 154 432 121 € en AE et CP correspondent aux subventions pour
 - office national interprofessionnel des grandes cultures (ONIGC), - office national interprofessionnel de l’élevage et de ses productions (ONIEP), - office national interprofessionnel des fruits, des légumes, des vins et de l’horticulture (VINIFLHOR), - office national interprofessionnel des plantes à parfum, aromatiques et médicinales (ONIPPAM), - office de développement de l’économie agricole des départements d’outre-mer (ODEADOM). et de l’Agence unique de paiement (AUP). L’exécution est conforme à la LFI (154 684 325 € en AE et 154 709 640 € en CP), diminuée de la mise en réserve (4,8 M€ en AE et CP – redéployés vers l'action 1 au moment du dégel) et à laquelle il convient de rajouter deux abondements en cours de gestion en provenance des actions 1 et 3 pour financer notamment les aides au départ (4,76 M€ en AE et 4,56 M€ en CP). L’écart de 24 575 € entre les AE et les CP provient d’un paiement local relatif à l’action 1 imputé par erreur ce dispositif. Des éléments de justification complémentaires figurent sous la rubrique opérateurs.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés OPÉRATEURS Programme n° 227 119 -->
 
 ## OPÉRATEURS
 
@@ -3746,7 +3637,6 @@ Les dépenses  de 154 432 121 € en AE et CP correspondent aux subventions pour
 En 2007, le montant de la subvention pour charges de service public réellement versé aux opérateurs est supérieur à celui prévu en LFI. L'écart provient d’abondements en cours de gestion en provenance de redéploiements internes au programme et notamment de dégels destinés au financement des mesures d’accompagnement social des restructurations au sein des offices agricoles. Le montant de la subvention pour charges de service public figurant dans le tableau « Récapitulation des crédits alloués aux opérateurs de l’Etat » s’établit à 172 131 467 €. Suite à une erreur matérielle d’imputation d'une dépense au niveau local, ce montant est supérieur de 24 575 € au montant réellement exécuté en 2007 qui s’élève à 172 106 892 € . La subvention pour charges de services publics allouée en 2007 aux opérateurs du programme 227 se répartit de la manière suivante : 154 432 121 € pour les offices et l’agence unique de paiement 16 480 771 € pour l’Institut national de l’origine et de la qualité 1 194 000 € pour le Gip Agence Bio S’agissant des dépenses de transfert, elles ne retracent que les actions menées par les seuls offices d’intervention agricoles. Au titre des actions nationales, l’exécution 2007 s’établit comme suit : Action « Adaptation des filières au marché » AE : 162 291 730 € CP : 173 720 495 € dont 98 193 493 € au titre de la couverture des engagements antérieurs En ce qui concerne les AE, il convient de souligner que plusieurs désengagements sont intervenus en cours de gestion 2007 sur des AE relatives à des années antérieures pour un montant global de 26 463 878 €. Les outils de restitution ont imputé ces désengagements sur les AE relatives à  l'année 2007 ramenant leur montant à 135 827 852 €. PMTVA – part nationale supplémentaire AE : 165 384 535 € CP : 103 230 721 € Pour les actions de promotion à l’international, l’exécution 2007 est de : AE : 20 384 820 € CP : 18 986 352 €
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés OPÉRATEURS Programme n° 227 121 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3773,7 +3663,6 @@ Trois grandes catégories de mission leur sont assignées :
 - la gestion des organisations communes de marché, ce qui implique le paiement et le contrôle des aides communautaires qui relèvent de leur compétence, notamment les aides dites « de marché » dans le cadre du 1er pilier de la PAC, - la définition, la gestion, le paiement et le contrôle des aides nationales d’orientation économique dans leur secteur d’activité (exemples : aides « montagne » dans le secteur de l’élevage, aides aux investissements dans les serres, pour le secteur des fruits et légumes…), - l’amélioration de la connaissance et du fonctionnement des marchés, afin de faciliter la concertation au niveau national avec les organisations de producteurs et les différents intervenants des secteurs de production dont ils ont la charge. En outre, avec la multiplication des incidents climatiques ou des difficultés économiques sectorielles, les offices sont également amenés à participer à la mise en œuvre des dispositifs de crise (influenza aviaire, difficultés du secteur viticole par exemple). L’Agence Unique de Paiement Textes de référence : article R. 622-1 à R.622-29 du code rural Créée par la loi d’orientation agricole du 5 janvier 2006, l’agence unique de paiement (AUP) est un établissement public à caractère industriel et commercial ayant pour mission la gestion et le paiement aux exploitations, d’aides communautaires ou nationales dans le secteur agricole et en particulier les aides de la politique agricole commune. L’organisation et le fonctionnement de l’agence sont définies aux articles R.622-2 à R 622-9 du code rural. L’agence est dotée d’un conseil d’administration dont la composition est encadrée par la loi. La liste des aides dont la gestion et le paiement relèvent de la compétence de l’agence unique de paiement est codifiée à l’article D.622-1-1 du code rural. A ce titre, l’agence est chargée du paiement unique, de la gestion et du paiement des aides directes « de masse » relevant du 1er pilier de la politique agricole commune réformée à Luxembourg en juin 2003. Enfin dans le cadre de la recherche des synergies qui a motivé le regroupement des offices sur un site unique, l’AUP a pris en charge certaines fonctions transversales au profit de l’ensemble des offices :
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Valorisation des produits, orientation et régulation des marchés Programme n° 227 OPÉRATEURS PLR 2007 -->
 
 - la coordination des opérations communautaires suite à la suppression de l'ACOFA au 1er janvier 2007, du personnel (à l’exception des aspects statutaires pris en charge par le ministère de l’agriculture et de la pêche et de la gestion des personnels fonctionnaires assurée par l'ONIGC) et du service informatique, - les services communs aux offices.
 
@@ -3803,7 +3692,6 @@ Précisions méthodologiques :
 En 2007, l'action n° 1 adaptation des filières à l'évolution des marchés a enregistré des mouvements de crédits en provenance soit de décrets d'avance mis en place pour faire face à des mesures exceptionnelles (crises ovines et veaux de boucherie), soit de la levée de la mise en réserve de crédits sur le programme 227 (mesures de distillation de crises), soit de redéploiement interne au ministère ou au sein des opérateurs (FCO, plan Pineau). Ainsi, après déduction des crédits nécessaires à la couverture des engagements antérieurs à 2007 (98 193 493 €) et de la PMTVA - part nationale supplémentaire - (soit 165 384 535 € en AE et 103 230 721 € en CP), les crédits de 2007 se sont établis, hors désengagements, à 162 291 730 € en AE et à 75 527 002 € en CP. Sur ces montants, les crédits alloués dans le cadre de dispositifs de crise (aides crises ovines, veaux de boucherie, vins de liqueur) et dont la mise en œuvre a été assurée par les Offices, s'élèvent à 23,8 M€ ; ce qui représente 14,7 % en AE et 27,5 % en CP. S'agissant en 2007 de l'action n° 3 : « Promotion à l'international », la majeure partie des crédits disponibles en AE et CP a servi au financement des plans de promotion des secteurs viticoles. A noter que 76 % des AE 2007 et 75 % des CP 2007 ont été engagés puis versés à VINIFLHOR. L'exécution 2007 de la subvention pour charges de service public dans le cadre de l'action n° 4 "gestion des aides nationales et communautaires" destiné à assurer le fonctionnement des offices d'intervention agricoles et de l'Agence unique de paiement, se répartit de la façon suivante : Office national interprofessionnel de l'élevage et de ses productions : 45 913 855 € Office national interprofessionnel des fruits, des légumes, des vins et de l'horticulture : 33 782 678 € Office national interprofessionnel des plantes à parfum, aromatiques et médicinales : 1 063 330 € Agence unique de paiement : 64 486 166 € Office national interprofessionnel des grandes cultures : 5 664 118 € Office de développement de l'économie agricole des départements d'outre mer : 3 521 974 €
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés OPÉRATEURS Programme n° 227 123 -->
 
 Au total, tous programmes confondus, la subvention de l'Etat versée aux offices d'intervention agricoles s'établit  en CP à 596 615 689 € en exécution contre 659 878 000 € en LFI soit une diminution de  63 274 311 €.
 
@@ -3857,7 +3745,6 @@ Commentaires techniques :
 Les dépenses de fonctionnement comprennent à la fois  les dépenses nationales de fonctionnement des offices et leurs dépenses nationales et communautaires d'intervention ce qui explique leur niveau élevé.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Valorisation des produits, orientation et régulation des marchés Programme n° 227 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p124-t149 pages=124 -->
 - **Titre** : Exécution 2007
@@ -3910,7 +3797,6 @@ Pour les emplois rémunérés par les opérateurs, ce recensement fait apparaît
 - Les plafonds d'emplois sont comptabilisés en effectifs physique alors que les ETPT sont calculés à partir des fiches de paye et sont égaux, pour un établissement, à la somme annuelle des heures payées par cet établissement divisée par le nombre d'heures annuel moyen d'un agent à temps complet. Ce décompte est proportionnel à l'activité des agents, mesurée par leur quantité de travail et leur période d'activité sur l'année, à la différence d'un décompte en ETP qui ne prend en compte que la quantité de travail mais pas la période d'emploi.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés OPÉRATEURS Programme n° 227 125 -->
 
 - Les plafonds d'emplois ne comprennent pas certaines catégories de personnels. Sont essentiellement concernés les contractuels à durée déterminée recrutés notamment par l'agence unique de paiement, VINIFLHOR et l'Office de l'Elevage, pour assurer la mise en œuvre de mesures de crise ou la liquidation de dossiers dans des délais très contraints. La répartition entre établissement est la suivante :
 
@@ -3934,7 +3820,6 @@ L’Institut national de l’origine et de la qualité a été créé le 1er jan
 - label rouge (LR) - appellation d’origine (AO) - indication géographique protégée (IGP) - spécialité traditionnelle garantie (STG) - agriculture biologique (AB) Le nouvel Institut a repris les attributions de l’Institut national des appellations d’origine, qui gérait les appellations d’origine et les indications géographiques protégées et celles de la Commission nationale des labels et des certifications (CNLC), qui avait en charge le label rouge, la spécialité traditionnelle garantie et l’agriculture biologique. L’effectif de l’INAO est de 263 agents (ETPT) répartis entre les services nationaux et les 25 centres régionaux. L’INAO intervient directement dans la mise en œuvre de l’action « 01. Adaptation des filières à l’évolution du marché » du programme. Il participe également à l’action « 03. Promotion à l’international des produits et du modèle agroalimentaire français » dans le cadre de ses activités de promotion et de défense des appellations d’origine. La tutelle de l’établissement est exercée par le Ministère de l’agriculture et de la pêche (Direction Générale des politiques économique, européenne et internationale) et par le Ministère du budget, des comptes publics et de la fonction publique (Direction du budget). Les ressources propres sont constituées pour l’essentiel de redevances pour le traitement des dossiers de demandes de plantations de vignes en AOC, de remboursements de dépenses engagées pour les examens analytiques et organoleptiques des produits AOC et de dommages et intérêts dans le cadre des contentieux pour la protection des signes ; Les ressources fiscales correspondent aux droits sur les vins, les produits laitiers et les produits agroalimentaires sous AOC, ainsi que sur les produits sous IGP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Valorisation des produits, orientation et régulation des marchés Programme n° 227 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p126-t160 pages=126 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3984,7 +3869,6 @@ L’Institut national de l’origine et de la qualité a été créé le 1er jan
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés OPÉRATEURS Programme n° 227 127 -->
 
 <!-- tableau id=p127-t137 pages=127 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4004,7 +3888,6 @@ L’Institut national de l’origine et de la qualité a été créé le 1er jan
 La subvention perçue par l’INAO en 2007 inclut un redéploiement effectué par le ministère en faveur de la politique de la qualité et de l’origine au sein du programme 227 ainsi que l’attribution d’une dotation exceptionnelle destinée à permettre à l’INAO de faire face aux conséquences financières d’un contentieux pendant depuis plusieurs années. Les dépenses de personnel sont maîtrisées, avec une exécution légèrement inférieure aux prévisions et des ETPT en réduction par rapport à 2006 malgré l’extension du champ de compétence. Les dépenses de fonctionnement, hors contentieux, ont également été réduites.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Valorisation des produits, orientation et régulation des marchés Programme n° 227 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4071,7 +3954,6 @@ DE L’ALIMENTATION
 DE L’ALIMENTATION
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés ANALYSE DES COÛTS Programme n° 227 129 -->
 
 <!-- tableau id=p129-t168 pages=129 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4110,7 +3992,6 @@ Les déversements internes au sein du programme ont pour origine :
 Les dépenses exécutées sont très supérieures aux prévisions (+ 191,3 M€, soit + 27 % pour les dépenses directes) en raison essentiellement du surcroît des crédits liés à la gestion des aides nationales et communautaires. A l’inverse, l’exécution 2007 est largement inférieure à la réalisation 2006 (- 231 M€ ). Les crédits directs d’adaptation des filières à l’évolution des marchés sont en recul, après une année 2006 marquée par le financement de mesures exceptionnelles liées notamment aux crises arboricoles, viticoles et avicoles et par le paiement sur 2006 du reliquat des aides (PMTVA) dues au titre de 2005 et celles dues au titre de 2006. Le déversement interne vers cette action est néanmoins supérieur à celui enregistré en 2006 avec une hausse de la part des crédits des offices agricoles affectée à cette action. Le déversement interne en provenance de l’action « gestion des aides nationales et communautaires » progresse également. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Valorisation des produits, orientation et régulation des marchés Programme n° 227 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p130-t217 pages=130 -->
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
@@ -4136,7 +4017,6 @@ Les déversements externes vers le programme correspondent à la part des moyens
 Les dépenses complètes sont supérieures de 182,9 M€ à la prévision (+ 21,7 %). C’est notamment le cas pour la gestion des aléas de production et des aides nationales et internationales. Les montants déversés vers ces deux programmes dépassent les prévisions. La réalisation 2007 est inférieure à la réalisation 2006 de 250,9 M€. Les déversements vers l’action « adaptation des filières à l’évolution des marchés » diminuent avec le recul de la part des moyens mobilisés en DRAF et en DDAF sur les activités relevant de cette action. La baisse des déversements vers l’action « gestion des aides nationales et communautaires » reflète notamment celle des moyens affectés par les DDAF à la gestion des aides. Les déversements en faveur du service public de l’équarrissage du programme « Sécurité et qualité sanitaires de l’alimentation » progressent par rapport à 2006. A l’inverse, les moyens mobilisés sur le programme « Conduite et pilotage des politiques de l’agriculture » sont moins importants qu’en 2006.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2007 Valorisation des produits, orientation et régulation des marchés ANALYSE DES COÛTS Programme n° 227 131 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4172,7 +4052,6 @@ L’analyse en coûts complets a intégré, outre les charges ayant donné lieu 
 # PROGRAMME 149
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2007 Programme n° 149 Forêt 133 -->
 
 ##### PROGRAMME 149
 
@@ -4191,7 +4070,6 @@ L’analyse en coûts complets a intégré, outre les charges ayant donné lieu 
 <!-- /sommaire -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Forêt Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4204,7 +4082,6 @@ L’analyse en coûts complets a intégré, outre les charges ayant donné lieu 
 Le Gouvernement entend privilégier un développement équilibré et durable des forêts. Les perspectives de la politique forestière reposent sur quatre axes prioritaires : 1) valoriser la forêt source de croissance et d'emplois, 2) conforter la gestion durable des forêts, 3) développer la valorisation de la biomasse forestière, 4) se mobiliser dans les démarches internationales et communautaires concernant la forêt. Chacun de ses axes est décliné pour contribuer notamment à la mobilisation de la ressource et la valorisation du bois matériau, énergie et d'industrie, tout en garantissant la gestion durable des forêts. Ils contribuent significativement aux politiques publiques relatives au climat, à l'énergie et à la biodiversité. En 2007, à l’occasion du Grenelle de l'environnement, de grands axes de travail ont concerné très largement la forêt et le bois : bâtiment, énergies renouvelables, biodiversité, territoire, plaçant ainsi la filière forêt-bois au centre des enjeux qui permettront de relever le défi du changement climatique. Ils ont révélé un fort consensus politique de toutes les parties prenantes à cette filière, sur le thème « produire plus tout en préservant mieux la biodiversité : une démarche territoriale concertée dans le respect de la gestion multifonctionnelle des forêts ». Les Assises de la forêt, placées sous l’égide du ministre de l’Agriculture et de la pêche, puis les travaux du Comité opérationnel « Forêt » du Grenelle début 2008, ont mobilisé tous les acteurs de la filière forêt-bois. Le plan issu des Assises a défini les actions à mener pour atteindre, entre 2009 et 2020, les objectifs que la France s'est donnés en matière de réduction des émissions de gaz à effet de serre, le développement des énergies et matériaux écologiques, au premier rang desquels figure le bois. L’activité 2007 a ainsi été marquée par une contribution active de la filière forêt et bois pour quantifier sa contribution future aux différents objectifs de politiques publiques, qui lui sont par nature très liés (industrielle, environnementale, énergétique, logement, etc.). L'ampleur de l'effort à fournir pour atteindre les objectifs chiffrés en 2020 appellera pour l'avenir un véritable changement d'échelle. Par ailleurs, tous les objectifs développés dans le PAP 2007 ont été atteints et les écarts observés, généralement minimes, sont généralement dus à des changements de méthode ou des variations plus ponctuelles détaillées ci-après. Les réalisations ont été conformes dans l’ensemble aux prévisions qu’il s’agisse de la récolte de bois, de l’aménagement durable des forêts publiques et privées et de la protection ou de la prévention des risques. Par exemple, le programme « Forêt » a continué en 2007 à porter des efforts importants en matière de prévention des risques et de protection de la forêt, notamment pour l’ensemble des opérations de restauration des terrains en montagne ou de défense contre les incendies. Le total des surfaces de forêts incendiées en 2007 a été particulièrement limité avec près de 4 700 hectares alors que la moyenne décennale est proche de 25 000 hectares. Une part est certes due à des facteurs externes aux actions du programme (facteur météorologique, coordination des actions de lutte contre les incendies, actions pénales vis à vis des incendiaires), toutefois le maintien dans la durée des actions de prévention et de surveillance menées y a joué un rôle certainement important. Enfin, un effort particulier a été entrepris pour mettre en place tous les outils pour les actions cofinancées dans le cadre de la nouvelle programmation communautaire de développement rural. Ces actions portent sur la mobilisation des bois (desserte, exploitation forestière), l’investissement en forêt (dans le cadre post tempête ou non), la prévention des risques ainsi que les stratégies locales de développement, dans un souci de gestion durable des forêts.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 149 Forêt 135 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4229,7 +4106,6 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 - INDICATEUR 4.1 : Taux d’extinction des feux de forêt « naissants ».
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4276,7 +4152,6 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 137 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4315,7 +4190,6 @@ Le Gouvernement entend privilégier un développement équilibré et durable des
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4334,7 +4208,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 139 -->
 
 <!-- tableau id=p139-t237 pages=139 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4370,7 +4243,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4421,7 +4293,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 141 -->
 
 <!-- tableau id=p141-t162 pages=141 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4432,7 +4303,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4487,15 +4357,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 143 -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 143 -->
 
 <!-- tableau id=p143-t548 pages=143 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -4511,7 +4378,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Forêt Programme n° 149 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4538,7 +4404,6 @@ Action n°03 (16,58%)
 Action n°04 (17,64%)
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 149 Forêt 145 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -4547,7 +4412,6 @@ Ancrés dans notre imaginaire collectif, la forêt et le bois sont familiers pou
 en 2003, contre 27 millions dans les années 1970. Les forêts de l’Etat et des autres collectivités publiques représentent plus du quart de la surface totale métropolitaine et près de la moitié du volume de bois mis en marché. Ces forêts, qui relèvent d’un régime spécial de gestion - le régime forestier- concernent plus de 4,6 millions d’hectares et sont gérées par l’Office national des forêts (ONF), établissement public à caractère industriel et commercial. La forêt privée s’étend sur une dizaine de millions d’hectares, soit les trois quarts de la forêt française. Elle reste handicapée par son grand morcellement (plus de 3,5 millions de propriétaires), qui rend difficile l’organisation du développement forestier et freine une mobilisation compétitive de la récolte. Cependant, plus de 2,5 millions d’hectares, appartenant à 21.000 des 32.000 propriétaires de plus de 25 ha de forêt, font l’objet d’un plan simple de gestion agréé, document qui constitue une garantie de gestion durable et donne accès prioritairement aux aides de l’Etat. Par ailleurs, la LOF a institué d’autres possibilités de garantie de gestion durable, adaptées à un plus grand nombre de propriétaires. Leur déploiement se traduira par une amélioration de la gestion et devrait conduire, à terme, à une amélioration quantitative et qualitative de la production et de la gestion forestière. Publique ou privée, la forêt remplit un rôle essentiel de protection de la biodiversité (flore et faune sauvage) et des sols (contrôle de l’érosion mécanique et des crues torrentielles) ; elle contribue également à l’amélioration du cadre de vie ainsi qu’à la qualité des paysages. Si la gestion courante intègre ces fonctions environnementales, des actions spécifiques sont conduites et soutenues par le MAP dans les domaines suivants :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Forêt Programme n° 149 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 - la protection des forêts contre les incendies, essentiellement dans la zone méditerranéenne et dans le Sud-Ouest, avec une politique active en matière de débroussaillement obligatoire, de réalisation d’équipements de prévention, de surveillance des massifs et d’intervention rapide sur le départ de feu ;
 
@@ -4564,7 +4428,6 @@ ACTION n° 03 : Amélioration de la gestion et de l’organisation de la forêt
 ACTION n° 04 : Prévention des risques et protection de la forêt
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 149 Forêt 147 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4601,7 +4464,6 @@ L'atteinte de cet objectif d'accroissement de la récolte de bois et d'améliora
 - conjoncturelles : la remontée des cours du bois, après la forte baisse due aux tempêtes de 1999, pèse favorablement sur la valeur ajoutée de la filière, mais assez peu sur la mobilisation, celle-ci réagissant de manière très peu élastique au prix. Ces raisons tiennent à plusieurs actions gouvernementales, notamment :
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Forêt Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 - les mesures d'aide en faveur de la mobilisation, de l'exploitation et de la première transformation : plan scieries 2007-2009, montée en puissance des dispositifs d’encouragement fiscal à l’investissement, poursuite des subventions aux investissements forestiers, à la desserte forestière, à la mécanisation des entreprises d'exploitation forestière ;
 
@@ -4638,7 +4500,6 @@ Précisions méthodologiques : cet indicateur rapporte le coût de la mise en œ
 La réalisation des aménagements en 2007 est supérieure aux prévisions mais reste cohérente avec le rythme de révision annuel de 5,4% des 4,8 Mha de forêts publiques compte tenu de leur durée de vie limitée entre 15 et 20 ans. Par ailleurs, les données définitives 2006 et les prévisions actualisées 2007 pour l'indicateur 2-2 montrent une stabilité du coût de gestion des forêts publiques.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 149 Forêt 149 -->
 
 ##### OBJECTIF n° 3 : Dynamiser la gestion des forêts privées
 
@@ -4673,7 +4534,6 @@ Précisions méthodologiques : L’indicateur représente le nombre de départs 
 L’une des composantes de l’objectif relève de la politique nationale de prévention des incendies de forêt afin de contenir les départs de feux, de limiter la propagation des feux déclarés, de réduire les risques d’atteinte aux biens et aux personnes. Elle recouvre l’aménagement judicieux de l’espace rural, l’entretien des forêts, le respect des obligations de débroussaillement, la mise en place et l’entretien des infrastructures permettant la lutte active, la mise en place de patrouilles de surveillance en période à risque. Le traitement des feux « naissants » est un bon indicateur de réactivité de cette politique. Le taux d’extinction des feux de forêt naissants était de 79% en 2004, de 77% en 2005, année climatique difficile, de 84% en 2006 et il devrait être de 81% en 2007 (chiffre provisoire). Pour la seconde année, il s’agit donc d’un résultat remarquable, notamment parce que la zone méditerranéenne, la plus exposée, a connu un très bon taux de 82% ; la région Aquitaine a connu un taux régional de 87 % pour 2007. Cet indicateur illustre bien que, même en année de risque moyen, la prévention est particulièrement efficace pour le succès global de la défense contre l’incendie. Les résultats de ces deux dernières années sont les meilleurs depuis dix ans. Dans le cadre de ses engagements internationaux (conférence de Rio en 1992, conférences sur la protection des forêts en Europe de Strasbourg en 1990 et d’Helsinki en 1993 sur le thème « maintien et amélioration appropriée des fonctions de protection de la gestion des forêts », et Lisbonne en 1998), la France suit, parmi les indicateurs de gestion durable, la fonction de protection des forêts. Les actions de Restauration des terrains en montagne (RTM) et de prévention des incendies inscrites au programme « Forêt », y concourent. L’action développée en 2007 a permis de poursuivre ces missions, en coordination avec celles de lutte contre l’incendie confiées aux services de la sécurité civile.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 151 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4712,7 +4572,6 @@ Les dépenses hors personnel du programme 149 se sont élevées en 2007 à 284 8
 - le transfert de 4 730 000 € en AE et 1 630 000 € en CP au titre du financement des pôles d’excellence rurale (PER) ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - le virement de 5 000 000 € en AE vers le programme 154 pour le financement du refus d'apurement des dépenses agricoles du second pilier de la PAC ; Suite à ces mouvements la dotation finale du programme 149 s’est élevée à 291 842 672 € en AE et de 304 835 276 € en CP. Le taux de consommation de cette dotation est de 97,6 % en AE et de 99,6 % en CP. La mise en réserve initiale sur la LFI 2007 du programme s’élevait à 13 016 329 € en AE et 13 461 008 € en CP. Elle a été progressivement levée par les actes suivants :
 
@@ -4729,7 +4588,6 @@ Les dépenses hors personnel du programme 149 se sont élevées en 2007 à 284 8
 - 2 796 696 € d’AE du titre V affectées non engagées faisant l’objet d’un report automatique sur les crédits de 2008 et 4 284 204 € en AE de sous-engagements liés aux difficultés techniques rencontrées dans la mise en oeuvre des mesures forestières de l’enveloppe FEADER 2007-2013 ; -1554 € en CP de crédits maintenus en réserve et 1 299 931 € en CP de crédits non consommés.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 153 -->
 
 <!-- tableau id=p153-t174 pages=153 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4756,7 +4614,6 @@ Les dépenses hors personnel du programme 149 se sont élevées en 2007 à 284 8
 Le montant des CP consommés en 2007 sur des AE de 2007 a été calculé de manière théorique par application, au niveau de chaque sous-action du programme, d’un ratio de paiement aux AE consommées en 2007. Ce ratio a été défini à partir des échéanciers théoriques de paiement des engagements au sein de chacune des sous-actions concernées. Les CP de certaines mesures ne faisant plus l’objet d’engagements nouveaux ont été écartés de ce calcul. Il s’agit en particulier de l’acquisition de forêts par les collectivités, de la gestion des forêts domaniales – HPDRN et des charges de bonification forêt. La différence entre le total des CP consommés en 2007 et le montant global des CP consommés en 2007 sur AE de 2007 calculé suivant la méthode ci-dessus permet d’obtenir le montant total des CP consommés en 2007 sur AE antérieures.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -4804,7 +4661,6 @@ Subvention de fonctionnement de l’inventaire forestier national (IFN) (12 439 
 Certaines dépenses (études, appuis techniques, CFT) étant exécutées en fonctionnement comme en intervention, le montant indiqué en fonctionnement a été ajouté à celui indiqué en intervention. Le montant total des dépenses d’intervention s’élève donc à 24 117 051 € en AE et 23 501 776 € en CP et se décompose de la manière suivante :
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 155 -->
 
 Le plan d’aide à la modernisation des scieries (AE = 9 292 459 € CP = 7 221 202 €) permet aux entreprises de moderniser leur outil de production. Pour faire face à la demande des entreprises et compte tenu du caractère prioritaire de ce plan, ce dispositif a bénéficié d’un abondement de 3,6 M€ en AE et 1,8 M€ en CP en exécution à partir de l’action 3 et par fongibilité entre les dispositifs gérés au niveau local. L’aide à la mécanisation de l’exploitation forestière (AE = 3 626 597 € CP = 4 332 536 €) permet de subventionner l’achat par les PME forestières de matériel d’exploitation moderne. Subvention de fonctionnement du CTBA (6 187 830 € AE = CP) : le CTBA est un centre technique placé sous la double tutelle des ministères chargés de l’agriculture et de l’industrie. Il conjugue des actions de recherche, d’assistance technique, d’essai, de formation et de conseil. Subvention de fonctionnement de l’ACOFEL (1 170 737 € AE = CP) : l’ACOFEL est une association créée en 1962 par l’industrie papetière. Sa mission est d’améliorer la compétitivité des approvisionnements de l’industrie et de la filière forêt-bois-papier à travers des projets d’études et de recherches. Subvention de fonctionnement du CNDB (AE = 1 800 000 € CP = 1 440 000 €) : le CNDB est une association créée en 1989 pour assurer la promotion et la valorisation du matériau bois. Chartes forestières de territoire (CFT) (AE = 237 567 € CP = 122 701 €) : elles permettent d’encourager les initiatives locales en vue d’une contractualisation d ans les domaines de la forêt et de la filière-bois. Etudes et appuis techniques (AE = 1 801 861 € CP = 3 026 770 € en CP) menées par le Ministère chargé de la forêt afin d’améliorer la compétitivité de la filière forêt-bois. Il s’agit principalement de subventions versées à différents établissements publics de recherche (CEMAGREF, INRA, CNRS…) ou autres (ADEME, AFOCEL, CTBA, ENGREF, IFN, ONF …).
 
@@ -4828,7 +4684,6 @@ L’écart de – 663 477 € en AE et + 1 708 330 € en CP entre les prévisio
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4865,7 +4720,6 @@ Aux dépenses d’investissement doivent être ajoutées 7 642 113 € de CP imp
 La consommation réelle en dépense d’intervention est nulle. Les 7 622 964 € d’AE en catégorie 62 correspondent à la compensation de l’augmentation du taux de cotisation des pensions civiles des personnels fonctionnaires justifiée ci-dessus dans la partie dépenses de fonctionnement.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 157 -->
 
 Les 12 910 917 € en CP correspondent :
 
@@ -4900,7 +4754,6 @@ L’écart de – 2 412 935 € en AE et – 3 115 591 € en CP entre les prév
 Subventions pour charges de service public du Centre national professionnel de la propriété forestière (CNPPF) et des 18 Centres régionaux de la propriété forestière (CRPF) (18 605 778 € en AE = CP) : le CNPPF est un établissement public national à caractère administratif dont la mission est de coordonner l’action des 18 CRPF et de les représenter auprès du ministre chargé des forêts. Il intervient dans le cadre général du développement et de l’orientation de la gestion forestière des forêts privées. Le CNPPF et les CRPF sont placés sous la tutelle du ministre chargé de l’agriculture. Ils sont alimentés par 50 % de la taxe additionnelle à la taxe sur le foncier non bâti versée par le fonds national de péréquation de l’association permanente des chambres d’agriculture (FNPAPCA) et par une subvention de l’État. Le CNPPF et les CRPF étant un opérateur de l’Etat, une description plus détaillée de ses missions figure dans la partie « opérateurs ». Les 448 038 € en AE et 9 600 en CP restants correspondent à des dépenses d’intervention et sont donc justifiés dans cette partie.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p158-t150 pages=158 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4924,7 +4777,6 @@ Subventions pour charges de service public du Centre national professionnel de l
 Aux 28 188 844 € en AE et 41 821 042 € en CP de dépenses d’intervention doivent être ajoutés les 448 038 € en AE et 9 600 € en CP de fonctionnement précités qui auraient dû être imputés en intervention. Le total des dépenses d’intervention est donc de 28 636 882 € en AE et 41 830 642 € en CP. Ces dépenses se répartissent de la manière suivante : Les charges de bonification (CP = 459 120 €) sont versées aux établissements de crédit au titre des prêts bonifiés à 1,5 % mis en place en 2000 et 2001 suite aux tempêtes de décembre 1999. Ils ne font plus l'objet d'attribution AE depuis 2002. L'écart par rapport à la prévision est dû à un gel de 27 675 €. Le plan chablis et l’aide à la création de dessertes forestières (AE = 25 148 204 € ; CP = 37 898 818 €) : le plan chablis a pour objet d’aider financièrement les propriétaires forestiers autre que l’Etat à reconstituer leurs forêts comme suite à la tempête de 1999. Il est estimé qu’en 2006 les deux tiers du nettoyage ont été réalisés et un tiers du boisement effectué. S‘agissant de travaux lourds sur les peuplement forestiers, ceux-ci s’étalent généralement sur plusieurs années, générant des demandes de paiements réparties sur plusieurs exercices. L’aide à la création de dessertes forestières a pour objet d’aider financièrement les propriétaires forestiers à améliorer la desserte de leurs parcelles. En exécution, en AE, 2 M€ ont été redéployés en interne au programme pour abonder le plan scierie et 5 M€ transférés sur le programme 154 pour financer les refus d’apurement communautaire. En CP, la différence avec la LFI est liée à la mise en réserve. Actions locales (AE = 3 200 231 € ; CP = 3 172 686 €) : elles visent à maintenir le potentiel d’évolution et d’adaptation de la production forestière face aux demandes du marché en matière de connaissance de la ressource (quantité et qualité) et d’amélioration des essences, de formation et d’information des acteurs locaux et d’études préalables à la reconstitution et à l’animation foncière. Elles font également l’objet d’aides directes. Financement de l’achat de forêts par les collectivités territoriales (AE = 7 470 € ; CP = 15 018 €) : les subventions s’adressent principalement aux acquisitions permettant une amélioration des rôles sociaux et écologiques de la forêt (par exemple, par l’achat de terrains Natura 2000). Financement des actions d’animation menées par l’Union de la coopération forestière française (UCFF) (AE = 280 977 € ; CP = 285 000 €) à l’attention du réseau pour la mobilisation du bois en forêt privée.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 159 -->
 
 BILAN GLOBAL DE L’ÉVOLUTION DE LA DOTATION DE L’ACTION 3
 
@@ -4967,7 +4819,6 @@ Missions d’Intérêt Général de restauration des terrains en montagne (RTM) 
 Financement local des forestiers sapeurs (FORSAP) : ces crédits sont destinés au financement des actions des FORSAP. L’Etat, par le biais de conventions signées entre les préfets de départements et les présidents de Conseil régional, subventionne le fonctionnement de ces unités sur la base d'un effectif de référence et d'un programme défini au niveau local, ainsi que les investissements en matériel de chantier et véhicules de liaison.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p160-t150 pages=160 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4995,7 +4846,6 @@ Actions locales (AE = 5 232 285 € ; CP = 3 718 253 €) : elles correspondent 
 La consommation totale des crédits d’intervention se monte à 31 032 913 € en AE et 29 607 574 € en CP répartis comme suit : Missions d’intérêt général autres que la restauration de terrain de montagne ou RTM (AE = 9 420 986 € ; CP = 7 536 788 €) : en dehors de la RTM, les Missions d'intérêt général (MIG), confiées à l'ONF par l'État en conformité avec le code forestier et selon les termes du contrat d'objectifs signé avec l’établissement pour la période 2007-2011, portent sur des actions de DFCI, de gestion des dunes littorales, et d'appui des DAF et des DOM pour l'exercice de leurs missions régaliennes. Les montants des conventions annuelles sont prévus en application de ce contrat d'objectifs. Programme FOREST FOCUS (AE = 3 780 666 € CP = 3 056 052 €) : ce programme européen est consacré au suivi des forêts (réseau européen systématique de suivi des dommages forestiers, réseau intensif de suivi des écosystèmes forestiers - en France : Rénécofor), au dispositif de suivi des incendies de forêts, aux études en vue de faire progresser le suivi des forêts et au projet de démonstration Biosoil (caractérisation fine des sols, des peuplements et de la biodiversité sur les placettes de suivi systématique et une partie des placettes de suivi intensif). Il a bénéficié en 2007 d’un retour communautaire de 1,54M€ (AE=CP) par voie de fonds de concours. Aides cofinancées (cartographie, RTM, DFCI) (AE = 4 076 044 € CP = 3 269 118 €) dans le cadre de la RTM - travaux de gestion des forêts à rôle de protection afin de garantir leur fonction de protection et aide à la cartographie des massifs à rôle de protection – et dans le cadre de la DFCI - travaux préventifs (construction de tour de surveillance, de pare feux, de pistes…). Actions locales pour la protection de la forêt (DFCI, RTM, classement en forêt de protection) (AE = 13 755 217 € CP = 15 745 616 €) dans le cadre de la DFCI - opérations financées par le Conservatoire de la Forêt Méditerranéenne (CFM), dans le cadre de la RTM - travaux faisant l’objet d’une convention locale avec l’ONF – et dans le cadre des actions de santé des forêts et de lutte phytosanitaire. Cette partie des crédits permet notamment le fonctionnement du réseau de correspondants-observateurs du département de la santé des forêts. En forêt privée, ce réseau fournit une assistance pour la mise en œuvre de traitements phytosanitaires ou de luttes sylvicoles, notamment contre les scolytes ou les chenilles défoliatrices.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 161 -->
 
 BILAN GLOBAL DE L’ÉVOLUTION DE LA DOTATION DE L’ACTION 4
 
@@ -5006,7 +4856,6 @@ L’écart de + 233 361 € en AE et - 1 781 585 € en CP entre les prévisions
 - des redéploiements et des ajustements de fin de gestion. Il faut noter par ailleurs un moindre rattachement de fonds de concours de 0,46 M€ en AE = CP, par rapport à la prévision inscrite en LFI.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Forêt Programme n° 149 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -5049,7 +4898,6 @@ L’écart de + 233 361 € en AE et - 1 781 585 € en CP entre les prévisions
 L’analyse des résultats 2007 est réalisée au niveau de chaque opérateur principal dans la suite du document.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 149 Forêt 163 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -5062,7 +4910,6 @@ L'ONF est un établissement public à caractère industriel et commercial (EPIC)
 - gestion des forêts domaniales, - gestion des forêts communales dans le cadre du régime forestier fixé par la Loi. L'Etat y apportera sa contribution dans le cadre du versement compensateur, confirmé pour cinq ans, - développement des projets valorisant la fonction de puits de carbone de la forêt et participation active au développement des usages énergétiques du bois, - missions d'intérêt général en matière de prévention des risques naturels, - contribution à la modernisation de la filière bois. L'ONF en sa qualité d'EPIC, poursuivra sa recherche de gains de productivité. Ses effectifs seront arrêtés annuellement en fonction de sa capacité à générer de la valeur ajoutée. Pendant la durée du contrat d’objectifs et de moyens (COM) 2007-2011, la performance économique et financière de l'ONF est mesurée par trois indicateurs arrêtés par les autorités de tutelle :
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Forêt Programme n° 149 OPÉRATEURS PLR 2007 -->
 
 1-Performance financière nette : Ce ratio prend en compte :
 
@@ -5093,7 +4940,6 @@ L'ONF doit rattraper le retard accumulé en matière de travaux d'investissement
 L’Inventaire Forestier National est un établissement public de l’État qui a pour mission l’inventaire de la ressource forestière sur l’ensemble du territoire métropolitain, la mesure de l’accroissement de cette ressource et sa répartition, quel que soit le statut de la propriété (publique ou privée). Cette mission principale se décline naturellement en cartographie, et peut être complétée par des commandes particulières comme les études de disponibilité de la ressource, les études environnementales basées sur la prospection et l’analyse du milieu forestier, le renseignement des indicateurs de gestion durable en forêt sur commande publique ou privée.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 149 Forêt 165 -->
 
 <!-- tableau id=p165-t160 pages=165 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5154,7 +5000,6 @@ Prévision 2007 (En milliers
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Forêt Programme n° 149 OPÉRATEURS PLR 2007 -->
 
 Par rapport aux prévisions 2007, l'exécution montre une augmentation importante des ressources totales (+ 48,4 M€ par rapport au budget prévisionnel). Le versement compensateur HT est inférieur de 2,525 M€, au budget prévisionnel, compte tenu de la régulation budgétaire appliquée.  Pour la même raison, la contribution versée pour couvrir la hausse du taux de cotisations des retraites des fonctionnaires est inférieure de 12 k€ au budget prévisionnel. Le financement des missions d'intérêt général a été effectué conformément aux prévisions. S’agissant des « autres subventions et dotations », l'exécution est légèrement supérieure à la prévision. Le montant des travaux de reconstitution post-tempêtes engagés avant 2007, notamment, est légèrement supérieur aux prévisions (+2 M€) traduisant un rattrapage des réalisations facturées au CNASEA. Les frais de garderie, payés par les collectivités locales pour la mise en oeuvre du régime forestier sont en augmentation de 1,6 M€ par rapport aux prévisions. Cette augmentation résulte mécaniquement de l'augmentation des cours du bois, dans la mesure où les frais de garderie sont calculés en fonction des ventes de l'année précédente. La forte variation des ressources propres s'explique pour l'essentiel par l'augmentation du chiffre d'affaires sur les ventes de bois, soit + 42,5 M€, par rapport aux prévisions. IFN
 
@@ -5192,7 +5037,6 @@ L'augmentation des ressources propres de l'IFN en 2007 est principalement due à
 Commentaires techniques : Les dépenses de l'IFN sont très majoritairement constituées de dépenses du personnel et de dépenses de fonctionnement en raison de la nature de la mission de relevé de données de terrain qui impliquent des déplacement quotidiens d'une part importante des agents (frais de déplacement, carburant, parc de véhicules important).
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 149 Forêt 167 -->
 
 <!-- tableau id=p167-t127 pages=167 -->
 - **Titre** : Exécution 2007
@@ -5231,7 +5075,6 @@ Commentaires techniques : Les emplois sont en diminution de 208 ETPT (-2%) par r
 - Contractuels : -135 ETPT (-3,3%) par rapport à la réalisation 2006 et -133 ETPT, soit -3,3% par rapport au plafond d'emploi inscrit dans le budget 2007.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Forêt Programme n° 149 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p168-t113 pages=168 -->
 | IFN | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
@@ -5267,7 +5110,6 @@ Le CNPPF est un établissement public national à caractère administratif, pré
 - donner un avis au ministre chargé des forêts sur toutes les questions concernant les CRPF et lui présenter toute étude ou projet dans ce domaine ;
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 149 Forêt 169 -->
 
 - prêter son concours aux CRPF, notamment pour la création et gestion de services communs, leur apporter un appui technique et coordonner leurs actions au niveau national ;
 
@@ -5307,7 +5149,6 @@ COMMENTAIRES
 Le montant de la subvention inscrit au PLF 2007 était de 18 904 000 €, ce montant tenait compte de la création de 3 nouveaux emplois statutaires, conformément aux dispositions du contrat d'objectifs CRPF-CNPPF 2007-2011 qui prévoit la création de 10 emplois supplémentaires sur la durée du contrat; après gel, le montant en LFI a été fixé à 18 605 778€ correspondant à l’exécution 2007.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Forêt Programme n° 149 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p170-t154 pages=170 -->
 - **Titre** : RESSOURCES DE L’OPÉRATEUR
@@ -5362,7 +5203,6 @@ Commentaires techniques : dans la colonne « intervention » sont additionnés l
 Commentaires techniques : dans la colonne «réalisation 2006» les chiffres correspondent à des ETP et non à des ETPT (le calcul des emplois n'avait alors pas pu être réalisé en ETPT); à partir de la colonne « réalisation 2007 » les emplois sont calculés en ETPT. Le budget prévisionnel 2007 : le nombre d'emplois statutaires de droit public du CNPPF et des 18 CRPF est de 309 ETPT après le recrutement de 3 agents statutaires supplémentaires et de 35 agents de droit privé pour le service d'utilité forestière IDF du CNPPF. Il faut y ajouter 120 CDD dont 30 supplémentaires recrutés en 2007 sur ressources affectées (après augmentation du plafond de CDD autorisé de 90 à 120). En « réalisation 2007 » le CNPPF-Suf IDF et les 18 CRPF comptent 298,5 ETPT rémunérés par l'opérateur et 95,85 ETPT « rémunérés par d'autres collectivités ou organismes ».
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 149 Forêt 171 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5417,7 +5257,6 @@ Prévention des risques et protection de la forêt
 Prévention des risques et protection de la forêt
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Forêt Programme n° 149 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p172-t171 pages=172 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5460,7 +5299,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 149 Forêt 173 -->
 
 <!-- tableau id=p173-t138 pages=173 -->
 |  |  |
@@ -5475,7 +5313,6 @@ Les déversements externes vers le programme correspondent à la part des moyens
 L’exécution 2007 est inférieure à la prévision : de 8,9 M€ (- 2,8 %) en dépenses directes, de 15,5 M€ (- 4,2 %) après déversements externes. La sous-exécution plus prononcée sur les dépenses complètes que sur les dépenses directes traduit des déversements moins importants en exécution qu’en prévision. Les dépenses complètes sont supérieures en 2007 à ce qu’elles étaient l’année précédente, de 3,5 M€. Les déversements externes sont en baisse, à l’exception de ceux vers les actions de prévention des risques et de protection de la forêt.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Forêt Programme n° 149 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5510,7 +5347,6 @@ L’analyse en coûts complets a intégré, outre les charges ayant donné lieu 
 # PROGRAMME 215
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture Programme n° 215 177 -->
 
 ##### PROGRAMME 215
 
@@ -5529,7 +5365,6 @@ L’analyse en coûts complets a intégré, outre les charges ayant donné lieu 
 <!-- /sommaire -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques de l’agriculture Programme n° 215 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5554,7 +5389,6 @@ L'utilisation d'un identifiant unique dans les dossiers d'aides se développe en
 ##### Une rigueur accrue dans la gestion par la comparaison attentive des services et des prix des différents prestataires de l'Etat, ainsi que par un examen plus approfondi de la complétude du service fait a permis, d'une part, de tenir les coûts
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 215 Conduite et pilotage des politiques de l’agriculture 179 -->
 
 dans le domaine de la formation continue (environ 370.000 € économisés), et d'autre part, de faire jouer la concurrence au bénéfice de l'administration entre les opérateurs de téléphonie mobile (aboutissant à un changement d'opérateur).
 
@@ -5579,7 +5413,6 @@ En matière de gestion des ressources humaines, la décentralisation de la gesti
 - INDICATEUR 4.1 : Efficience de la masse salariale en Direction régionale de l’agriculture et de la forêt - DRAF (hors services statistiques).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques de l’agriculture Programme n° 215 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5626,7 +5459,6 @@ En matière de gestion des ressources humaines, la décentralisation de la gesti
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture CRÉDITS DU PROGRAMME Programme n° 215 181 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5665,7 +5497,6 @@ En matière de gestion des ressources humaines, la décentralisation de la gesti
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques de l’agriculture Programme n° 215 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5684,7 +5515,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture CRÉDITS DU PROGRAMME Programme n° 215 183 -->
 
 <!-- tableau id=p183-t237 pages=183 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5725,7 +5555,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques de l’agriculture Programme n° 215 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5823,10 +5652,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture CRÉDITS DU PROGRAMME Programme n° 215 185 -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques de l’agriculture Programme n° 215 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p186-t137 pages=186 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -5845,7 +5672,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 215 Conduite et pilotage des politiques de l’agriculture 187 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5872,7 +5698,6 @@ Action n°03 (26,82%)
 Action n°04 (28,39%)
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques de l’agriculture Programme n° 215 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -5887,7 +5712,6 @@ ACTION n° 03 : Moyens des directions régionales de l’agriculture et de la fo
 ACTION n° 04 : Moyens communs
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 215 Conduite et pilotage des politiques de l’agriculture 189 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5920,7 +5744,6 @@ Commentaires techniques : Cet indicateur mesure l'utilisation effective de l'ide
 - elle simplifie la vie des usagers et des gestionnaires de dossiers en évitant la ressaisie d'informations;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 - elle sécurise les relations entre les usagers et l'administration en supprimant les problèmes d'identification;
 
@@ -5945,7 +5768,6 @@ Les programmes informatiques constituant une contribution directe à la politiqu
 Commentaires techniques : Cet indicateur rapporte le nombre de journées-stagiaires (agrégation du nombre de journées de formation suivies par chaque stagiaire) aux crédits budgétaires dédiés à la formation continue (hors enseignement). Les données sont extraites du logiciel de gestion de ressources humaines EPICEA et du logiciel budgétaire et comptable ACCORD. Le coût de la journée-stagiaire est passé de 76,03 € en 2005 à 76,82 € en 2006 et 81,89 € en 2007, en euros courants ; en euros constants, par rapport à une base 100 en 2005, l'indice s'est établi à 99,5 en 2006 et 103,5 en 2007. Cette année encore, le résultat est meilleur que la prévision. Deux raisons principales l'expliquent : le recours accru aux formateurs internes, revenant nettement moins chers que les prestataires extérieurs, d'une part, et l'amélioration significative de la passation des marchés (négociation plus efficace) et du contrôle interne de la dépense (appréciation rigoureuse du service fait), d'autre part.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 215 Conduite et pilotage des politiques de l’agriculture 191 -->
 
 ##### INDICATEUR 2.2 : Nombre d’équivalents temps plein (ETP) affectés à la gestion du personnel rapporté au nombre d’agents gérés.
 
@@ -5978,7 +5800,6 @@ Les bons résultats obtenus pour les deux indicateurs relatifs à l'optimisation
 Commentaires techniques : L'indicateur rapporte les dépenses d'exploitation des immeubles au 31 décembre de l'année N au nombre de postes de travail opérationnels à la même date. Le numérateur inclut les loyers budgétaires prélevés depuis 2007 : ils ont été réintégrés dans le périmètre des dépenses 2005 et 2006 pour permettre des comparaisons à structure constante. Les données sont fournies par le bureau du patrimoine immobilier.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Par construction, le résultat se dégrade mécaniquement en dehors de toute réforme puisque les charges d'exploitation du numérateur augmentent alors que le nombre d'agents diminue. L'indicateur ne peut afficher un meilleur résultat qu'à l'occasion d'une refonte importante de la localisation des agents. Il fait donc clairement apparaître la nécessité et les avantages des opérations de rationalisation immobilière.
 
@@ -6004,7 +5825,6 @@ Commentaires techniques : L'indicateur mesure la dépense moyenne de fonctionnem
 Les résultats des deux indicateurs liés à cet objectif illustrent la nécessité et l'efficacité des réformes de structures et des nouvelles méthodes de la gestion publique. En matière immobilière, l'évolution de l'indicateur démontre l'impérieuse nécessité de rationaliser la localisation des services et des agents, ce qui sera fait dans les cinq ans à venir après l'adoption récente d'un ambitieux schéma directeur du patrimoine immobilier pour le ministère de l'agriculture et de la pêche. S'agissant des dépenses de fonctionnement courant, les bons résultats découlent de la mise en œuvre de la dématérialisation des documents, de la mutualisation des moyens et de la systématisation d'une mise en concurrence approfondie entre les différents prestataires de l'administration.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 215 Conduite et pilotage des politiques de l’agriculture 193 -->
 
 ##### OBJECTIF n° 4 : Mettre en oeuvre les actions des directions régionales de l’agriculture et de la forêt dans des conditions optimales de coût et de qualité de service
 
@@ -6023,7 +5843,6 @@ Commentaires techniques : Cet indicateur composite rend compte de l'efficience g
 L'amélioration du ratio en 2007, au-delà même de la cible retenue, résulte de la conjonction de deux facteurs : le changement de périmètre des DRAF et la mutualisation accrue de la fonction support au niveau régional. L'analyse de l'efficience a servi de fondement au dialogue de gestion avec les services pour l'allocation des moyens. Toutefois, les résultats de cet indicateur doivent être interprétés avec prudence en raison de l'ancienneté de l'année de référence, d'une part,  et de la volatilité des chiffres dans le secteur de l'économie agricole et du développement rural, d'autre part. C'est pourquoi cet indicateur doit être repensé dans sa conception et son mode de calcul. Cette obligation est d'autant plus impérative avec l'évolution de l'échelon régional induite par la révision générale des politiques publiques.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6065,7 +5884,6 @@ Hors titre 2, les crédits ouverts en loi de finances initiale se sont élevés 
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 195 -->
 
 Déduction faite des reports d’AE investissement affectées sur des opérations immobilières et informatiques, il en résulte une dotation nette pour le programme hors titre 2 de 139 397 876 € en autorisations d’engagement et de 113 369 050 € en crédits de paiement. Cette dotation, rapprochée d’une exécution de 137 614 809 € en autorisations d’engagement et de 112 025 233 € en crédits de paiement, engendre un différentiel en AE de 1 783 067 €  et en CP de 1 343 817 €. Ce différentiel se ramène à 976 707 € en AE et 537 457 € en CP si l’on déduit les fonds de concours tardifs qui représentent un montant de 806 360 € en AE et en CP. Ainsi, le taux de consommation des crédits ouverts hors titre 2 est de quasi-100 % en CP et en AE. Le taux de consommation par rapport à la LFI 2007 est de 102 % en CP et de 97 % en AE. La gestion du programme a été marquée par le souci permanent d’optimiser l’utilisation des crédits disponibles, ce qui s’est traduit par la réalisation, en cours d’exercice, d’une série de redéploiements au sein différentes actions du programme ou entre actions. En première approche, les crédits non consommés correspondent :
 
@@ -6096,7 +5914,6 @@ Déduction faite des reports d’AE investissement affectées sur des opération
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉVOLUTION DES EMPLOIS
 
@@ -6153,7 +5970,6 @@ Sur le plan budgétaire, la sous-exécution constatée en 2007 a plusieurs cause
 - Une marge de précaution a été programmée initialement. Cette marge est indispensable pour que le ministère garantisse la paye des agents sur chacun de ses programmes.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 197 -->
 
 - En 2007, le personnel géré par le ministère pour le compte du MEDD puis du MEDAD, était payé directement par le
 
@@ -6192,7 +6008,6 @@ Mesures générales La hausse de la valeur du point fonction publique au 1er fé
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 74,87 M€ au titre du programme 215 intégralement au titre des fonctionnaires civils (taux de 50,74%). En outre le montant de la contribution employeur au titre des allocations temporaires d’invalidité des personnels civils a été de 0,46 M€ (taux de 0,31%). En 2007, les crédits consommés au titre des prestations sociales et allocations diverses ont représenté 4,13 M€.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p198-t170 pages=198 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6231,7 +6046,6 @@ Les CP consommés sur les engagements antérieurs à 2007 correspondent au paiem
 - de diverses conventions et divers autres marchés publics.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 199 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -6263,7 +6077,6 @@ L’action « moyens de l’administration centrale » regroupe les postes de d�
 Les dépenses engagées s’élèvent à 7 206 431 € en AE et à  6 676 779 € en CP. En LFI 2007, 8 558 892 € d'AE et 7 433 319 € de CP étaient prévus sur ce poste. Les annulations de crédits ont impacté ce poste à hauteur de 503 391 € en AE. Dès lors, les dépenses exécutées sont inférieures au montant total des crédits ouverts de 849 070 € en AE et de 756 540 € en CP. Ces crédits ont été redéployés au sein de l’action 1 notamment vers le poste gestion immobilière de l’administration centrale. La sous-consommation enregistrée sur ce poste de dépense a une origine principale. Dans la programmation initiale, il avait été prévu de verser des subventions aux mutuelles pour un montant de 876 129 € en AE et CP. Or, depuis l'abrogation de l'arrêté dit "Chazelle", le ministère était dans l'attente des nouvelles dispositions législatives et réglementaires l'autorisant à participer au financement de la protection sociale complémentaire de ses personnels. Celles-ci ont été publiées au Journal officiel le 6 février 2007 (loi n°2007-148 du 2/02/2007 de modernisation de la fonction publique, article 39), le 21  septembre 2007 (décret du 19/09/2007) et le 28 décembre 2007 (arrêtés d'application). Ce calendrier n'a pas permis de procéder au cours de l'exercice 2007 à la désignation des organismes de référence et au versement des subventions budgétées .
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 2 – POSTE « FORMATION CONTINUE »
 
@@ -6291,7 +6104,6 @@ Les dépenses engagées s’élèvent à 28 286 191 € en AE et à  19 970 555 
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 201 -->
 
 redéploiements ont eu pour but de rationaliser les dépenses en permettant le paiement d’un 5ème trimestre du loyer de l’immeuble de Vaugirard (1,25 M€ en CP), paiement qui n’avait pas été prévu initialement.
 
@@ -6325,7 +6137,6 @@ Les dépenses d’investissement ont représentées un montant de 1 207 865 € 
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les dépenses d’intervention enregistrées correspondent principalement aux versements des subventions à l’académie d’agriculture et  à l’académie vétérinaire. Ces crédits n’avaient pas été identifiés au titre des dépenses d’intervention lors de l’élaboration du projet annuel de performance. ACTION n° 02 : Évaluation de l’impact des politiques publiques et information économique
 
@@ -6365,7 +6176,6 @@ Compte tenu d’erreurs d’imputations constatées sur différents postes de d�
 Les dépenses engagées s’élèvent à 4 322 247  € en AE et à  4 414 251 € en CP. En LFI 2007 étaient prévus 5 057 584 € en AE et 4 081 529 € en CP pour ce poste de dépenses. Les crédits consommés sont donc inférieurs aux crédits inscrits en LFI de 735 337  € en AE et supérieures de 332 722 € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 715 867  € en AE et 281 285  € en CP, annulations compensées par des fonds de concours rattachés pour un montant de 2 295 801  € en AE et CP , dont 547 268 € de fonds de concours tardifs. Enfin, des crédits de 2006 pour un montant de 63 177 € en AE et en CP ont été reportés. Le montant total des crédits ouverts en gestion est donc de 6 153 427 € en AE et de 5 611 954 € en CP et les dépenses exécutées inférieures à ceux-ci de 1 831 180 € en AE et de 1 197 703 € en CP.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 203 -->
 
 A signaler que des crédits ont été exécutés sur ce poste dans la catégorie "dépenses d’investissement" (titre 5) à hauteur de 133 662 € en AE et de 143 104 € en CP et dans la catégorie "dépenses d’intervention" (titre 6) à hauteur de 220 801 € en AE uniquement. Ce rattachement de fonds de concours a permis de réaliser l’intégralité du programme d’enquêtes prévu dans le projet annuel de performance  et découlant des obligations communautaires. Par contre, leur montant plus important que prévu et des dates de rattachement trop tardives expliquent pour une grande partie la sous-exécution en AE et CP de ce poste de dépenses. Ces crédits ont fait l’objet de redéploiements vers les actions 1 et 4. Par ailleurs, il convient de noter que les dépenses d’impression de questionnaires, de diffusion des résultats, d’élaboration de méthodes et d’applications informatiques ont été transférées à hauteur de 665 000 € en AE et CP vers l’action 1, poste « autres moyens de fonctionnement », dans le cadre des marchés globalisés du Ministère de l'Agriculture. Les dépenses du poste « statistiques et RICA » sont exécutées en services déconcentrés à hauteur de 97 % de l’enveloppe allouée à ce poste de dépenses. 88% de ces crédits (3,87 M€) concernent l'opération RICA (réseau d’information comptable agricole), enquête relevant d’une obligation européenne.
 
@@ -6378,7 +6188,6 @@ Les dépenses engagées s’élèvent à 825 872  € en AE et à  682 352 € e
 Les dépenses engagées s’élèvent à 208 826  € en AE et à  78 444  € en CP. En LFI 2007 étaient prévus 298 484 € en AE et 198 692 € en CP pour ce poste de dépenses. Les crédits consommés sont donc inférieurs aux crédits inscrits en LFI de 89 658  € en AE et de 120 248  € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 44 946  € en AE et 8 692  € en CP. Le montant total des crédits ouverts est donc de 253 538 € en AE et de 190 000 € en CP et les dépenses exécutées inférieures à ceux-ci de 44 712 € en AE et de 111 556 € en CP. Ces crédits ont été redéployés au sein des actions 1, 2 ou 4.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La programmation arrêtée pour 2007 a prévu la réalisation de six évaluations et de deux études d'appui méthodologique aux évaluations. Les deux études méthodologiques ont bien été engagées ; elles concernent des travaux d'appui pour l'évaluation du plan de développement rural national.  Sur les six évaluations, seulement quatre ont été engagées concernant les thèmes suivants :
 
@@ -6405,7 +6214,6 @@ Les dépenses engagées s’élèvent à 353 091  € en AE et à  281 708 € e
 Les dépenses engagées s’élèvent à 10 000  € en AE et à  5 000  € en CP. En LFI 2007 étaient prévus 50 000 € en AE et 50 000 € en CP pour ce poste de dépenses. Les crédits consommés sont donc inférieurs aux crédits ouverts de 40 000  € en AE et de 45 000  € en CP. Ces crédits ont été redéployés au sein de l’action 2. Au titre de l'exécution budgétaire de l'année 2007, les études demandées par l'observatoire ont porté sur : « autorisation de mise en marché des produits phytopharmaceutiques et distorsions de concurrence » (octobre 2007) ; « l'emploi dans le secteur des fruits et légumes : situation française et comparaison européenne » (décembre 2007). La première étude a été conduite par le Conseil général de l'agriculture, de l'alimentation et des espaces ruraux (CGAAER). Ce travail réalisé par un service du Ministère de l'agriculture n'a donc pas induit de dépenses.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 205 -->
 
 Le second travail a été réalisé par l'INRA-UMR MOISA pour un coût de 10 000 € . Il constitue, de ce fait, la seule dépense engagée (dont 5000€ de crédit de paiement consommés) en 2007 au titre des études réalisées à la demande de l'observatoire des distorsions. Pour 2008, la diversité des sujets déjà proposés laisse à penser que les demandes d'études devraient connaître un développement certain et générer une utilisation maximale des crédits alloués au titre de cet exercice budgétaire.
 
@@ -6452,7 +6260,6 @@ Les dépenses d’intervention ont représentées un montant de 220 801 € en A
 Compte tenu d’erreurs d’imputations constatées sur différents postes de dépenses, la justification détaillée ci-dessous porte sur les 3 types de dépenses (fonctionnement, investissement et intervention) soit un montant total de 16 555 069 € en AE et 16 220 528 € en CP.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’action « moyens des directions régionales de l’agriculture et de la forêt »  regroupe les postes de dépenses relatifs aux actions sanitaires et sociales, à la formation continue, aux loyers et charges et aux autres moyens de fonctionnement. De manière schématique, 0,30 M€ en CP ont été redéployés des lignes d’action sanitaire et sociale et de formation continue par les services déconcentrés et se sont ajoutés aux reports 2006 de 0,3 M€ en pour faire face à l’augmentation des dépenses immobilières (loyers et charges) et aux dépenses incompressibles de fonctionnement. Les 1,6 M€ rattachés au titre des fonds de concours avertissement agricole ont permis de couvrir les charges liées à leur production. Ils confortent également le fonctionnement du Laboratoire National de Protection des Végétaux restructuré sur 9 sites en 2007-2008. L’exécution 2007 présente une fiabilité plus grande sur les dépenses réelles des services que l’exercice 2006 du fait du positionnement en LFI 2007 des loyers et charges des locaux spécifiques et des actions sociales communes aux DDAF, DRAF et DDSV sur chacun des trois programmes support. Il convient néanmoins de noter que la coexistence de deux BOP, l’un pour les services départementaux, l’autres pour les services régionaux de l’agriculture et de la forêt, ne permet pas de disposer d’un bilan d’exécution qui puisse être parfaitement adossé à la programmation, les dépenses étant mutualisées à des degrés divers dans les chefs lieux de région. La régionalisation des BOP en 2008 permettra de lever cette difficulté. Le taux de consommation des crédits mis à disposition des DRAF est de 99,4%. Les 0,6% non consommés tiennent à la mise à disposition trop tardive des derniers fonds de concours. On constate par ailleurs une mobilisation directe des directeurs sur cette question qui reflète une tension grandissante sur les moyens de fonctionnement liée à une diminution des enveloppes programmées et à une augmentation des charges (immobilier/déplacement). Les dépenses d’investissements représentent 7% du total de l’exécution, dans la continuité du ratio constaté en exécution 2006 et en cohérence avec la répartition entre  dépenses de fonctionnement (titre 3) et dépenses d’investissement (titre 5) (T5/T3=10%) présentée en JPE des crédits budgétaires pour l’exercice 2008 (le rattachement en gestion des fonds de concours avertissement agricole tendant à diminuer le poids du titre 5).
 
@@ -6465,7 +6272,6 @@ Les dépenses engagées s’élèvent à 1 141 336 € en AE et à 1 119 070 €
 Les dépenses engagées s’élèvent à 1 206 766 € en AE et à 1 203 704 € en CP. En LFI 2007, 1 366 471 € en AE et 1 364 429 € en CP avaient été prévus sur ce poste de dépenses. Les crédits consommés sont donc inférieurs aux crédits ouverts de 159 705 € en AE et de 160 725 € en CP. Ces crédits ont été redéployés au sein de l’action pour faire face à l’augmentation des dépenses immobilières (loyers et charges) et aux dépenses incompressibles de fonctionnement.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 207 -->
 
 Cette sous-consommation s’explique par le motif suivant : L'année 2007 a été marquée par une mise à disposition importante de crédits formation de l'administration centrale aux services déconcentrés. Ces transferts, qui représentent 643 000€ en AE et CP, ont été opérés en deux vagues (avril et septembre). Il est manifeste qu'ils ont joué un rôle d'éviction dans l'exécution des budgets locaux de formation. Les services déconcentrés semblent avoir utilisé les crédits mis à disposition par l'administration centrale pour préserver leurs budgets globaux et concentrer leurs moyens sur d'autres postes de dépenses de fonctionnement. A partir de 2008, la quasi-totalité des crédits mobilisés pour les DDAF et DRAF à des fins de formation est basculée sur l’action 3 et programmée dès le dialogue de gestion afin de permettre aux services de construire un programme cohérent.
 
@@ -6478,7 +6284,6 @@ Les dépenses engagées s’élèvent à 5 397 474 € en AE et à 5 273 716 €
 Les dépenses engagées s’élèvent à 8 809 493 € en AE et à  8 624 038 € en CP. En LFI 2007, 7 171 951 € en AE et 6 664 504 € en CP avaient été prévus sur ce poste de dépenses. Les crédits consommés sont donc supérieurs aux crédits inscrits en LFI de 1 637 542 € en AE et de 1 959 534 € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 515 993 € en AE et  406 021 € en CP. Ces annulations ont été compensées par des fonds de concours rattachés pour un montant de 1 754 177 € en AE et en CP (dont 190 290 € de fonds de concours tardifs) et des crédits issus du titre 2 par fongibilité asymétrique pour un montant de 80 141 en AE et en CP. Enfin, des crédits 2006 pour un montant de 47 188 € en AE et 349 765 € en CP ont été reportés. Le montant total des crédits ouverts en gestion est donc de 8 347 174 € en AE et de 8 252 276  € en CP et les dépenses exécutées supérieures à ceux-ci de 462 319 € en AE et de 371 762 € en CP. A signaler qu’ont été exécutées des dépenses sur du titre 5 à hauteur de 1 086 455 € en AE et de 1 123 038 € en CP et sur du titre 6 à hauteur de 29 300 € en AE. Les crédits de ce poste de dépense servent à financer le fonctionnement courant (véhicules, frais de déplacement, ainsi que toutes les dépenses courantes) et les indemnités de changement de résidence des agents des Directions Régionales de l’Agriculture et de la Forêt (DRAF) et de l’enseignement agricole.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La différence entre l’exécution et la LFI s’explique pour l’essentiel par les fonds de concours correspondant à l’activité de production des avertissements agricoles par les services régionaux de protection des végétaux (de l’ordre de 1,6 M€ en AE et CP). Ils ont été utilisés pour couvrir les charges propres à la publication des avertissements agricoles ainsi qu’au surcoût de fonctionnement du laboratoire national de la protection des végétaux. Les 0.37 M€ additionnels de CP exécutés correspondent aux reports de 2006 et ont, à la différence du point précédent, bénéficiés directement au fonctionnement courant des services.
 
@@ -6526,7 +6331,6 @@ Les dépenses d’intervention (titre 6) ont représentées un montant de 55 072
 Compte tenu des erreurs d’imputation constatées sur différents postes de dépenses, la justification des dépenses de fonctionnement a portée sur un montant de 54 722 753 € en AE et de 42 080 881 € en CP.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 209 -->
 
 L’action 4 comporte 10 postes de dépenses qui correspondent, chacun dans leur secteur, à des moyens mis au service de l’ensemble de la communauté de travail du Ministère de l'Agriculture et de la Pêche.
 
@@ -6551,7 +6355,6 @@ Les dépenses engagées s’élèvent à 7 325 347 € en AE et à  7 326 574 �
 Les dépenses engagées s’élèvent à 442 797 € en AE et à  412 432 € en CP.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 A signaler qu'au sein de ce montant, 5980 € en AE ont été exécutées en tant que dépenses d’intervention (titre 6). Elles visent à accompagner les réformes de l’organisation départementale des services de l’Etat (telle la fusion DDAF-DDE), à améliorer les modes d’organisation du travail (démarches qualité, de contrôle de gestion…) ou le pilotage des services. En  LFI 2007 avaient été prévus 791 738 € en AE et 790 555 € en CP pour ce poste de dépenses. Les annulations de crédits ont impacté ce poste à hauteur de 157 993 € en AE et  152 766 € en CP. Dès lors, les dépenses exécutées sont inférieures au montant total des crédits ouverts de 190 948 € en AE et de 225 357 € en CP. Ces crédits ont fait l’objet de redéploiements. La sous-exécution constatée s’explique, d’une part par le décalage du calendrier des réformes de l’organisation départementale des services de l’Etat par rapport au pas de temps initialement envisagé et d’autre part par la conduite en interne de chantiers qui n’ont pas nécessité de maîtrise d’œuvre extérieure au Ministère.
 
@@ -6580,7 +6383,6 @@ Le montant des crédits non consommés résulte de différents mouvements :
 - le projet CONTINUUM engagé en 2006 a été retardé de quelques mois pour des raisons juridiques ;
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 211 -->
 
 - le projet de généralisation des fusions DDE-DDAF a provoqué la suspension du déploiement des équipements de visioconférence en services déconcentrés (projet VISIOMAP) ;
 
@@ -6607,7 +6409,6 @@ Les dépenses engagées s’élèvent à 1 712 736 € en AE et à 1 712 736 €
 Les dépenses engagées s’élèvent à 88 296 € en AE et CP. En  LFI 2007 avaient été prévus 179 090 € en AE et 178 823 € en CP pour ce poste de dépenses. Les crédits consommés sont donc inférieurs aux crédits inscrits en LFI de 90 794 € en AE et de 90 527 € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 22 473 € en AE et  21 729 € en CP. Le montant total des crédits ouverts est donc de 156 617 € en AE et de 157 094 € en CP et les dépenses exécutées inférieures à ceux-ci de 68 321 € en AE et de 68 798 € en CP. Ces crédits ont été redéployés au sein de l’action. Les dépenses engagées concourent au financement des formations d’adaptation aux nouvelles réglementations du droit du travail des agents de l’ITEPSA pour l’ensemble des services du Ministère. Pour 2007, ces dépenses correspondent aux demandes de formation effectuées par les agents de l’ITEPSA. Les autres dépenses liées aux fonctionnement des ITEPSA (déplacements, abonnements et publications) ont été exécutées sur l’action 1 en raison de l’existence de marchés publics pour ce type de dépenses.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 9 – POSTE « REMBOURSEMENT DE PERSONNEL MAD DU MAP »
 
@@ -6635,7 +6436,6 @@ Sur le poste « politique informatique », des dépenses ont été exécutées s
 Sur ce poste, le suivi de la dépense a été opéré titres 3, 5 et 6 confondus.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 213 -->
 
 Les dépenses ainsi réalisées s’élèvent à 9 301 677 € en AE et à  6 086 415 € en CP. A signaler qu’au sein de ce montant, 2 938 659 € en AE et 1 453 138 € en CP ont été exécutés sur du titre 3 (fonctionnement), 6 240 495 € en AE et 4 633 282 € en CP sur du titre 5 (investissement), et 122 019 € en AE de manière erronée sur du titre 6 (intervention). En LFI 2007, 9 514 626 € en AE et 8 569 591 € en CP avaient été prévus sur ce poste de dépenses. Les crédits consommés sont donc inférieurs aux crédits aux crédits inscrits en LFI de 212 949 € en AE et de 2 483 176 € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 562 733  € en AE et  857 118 € en CP. De plus, un transfert de 2 400 000 € en AE et de 575 000 € en CP pour la réhabilitation de la DDEA du Cher a été opéré vers le programme 217 « soutien et pilotage des politiques de l'équipement ». Le montant total des crédits ouverts est donc de 6 551 893 € en AE et de 7 137 473 € en CP et les dépenses exécutées supérieures à ceux-ci de 2 749 784  € en AE et inférieures de 1 051 058 € en CP. Ces crédits concourent à l’achat, la construction et la rénovation des bâtiments tant de l’administration centrale que des services déconcentrés. Il se répartissent de la façon suivante :
 
@@ -6667,7 +6467,6 @@ DDAF du Vaucluse ont été reportées (733 560 €) ;
 - la restructuration du site de la DAF de la Réunion pour laquelle l’enveloppe envisagée n’a été consommée que très partiellement (170 000 € de reliquat). Concernant l’administration centrale : 5 532 224 € en AE et 2 408 904 € en CP ont été exécutés pour une prévision inscrite dans le projet annuel de performande de 3 251 406 € en AE et 2 932 845 € en CP, soit une sur consommation en AE de 2 280 818 € et une sous exécution en CP de 523 941 €.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Ce poste de dépense concentre toutes les dépenses relatives aux travaux immobiliers. Ainsi, les crédits relatifs à la construction de la plate forme informatique à Toulouse, initialement positionnés sur le poste de dépense « informatique », ont été transférés pour une exécution sur ce poste. Le montant du transfert s’est élevé à 2,3 millions d’euros en AE. Une sous consommation en CP de 523 941 € a été constatée. Les crédits ont été remis à la disposition du programme. Les opérations de rénovation non réalisées ou retardées en 2007 seront reportées sur l’exécution 2008. Elles concernent notamment le remplacement d’huisseries, la mise en conformité incendie et le contrôle d’accès du site de Barbet de Jouy ainsi que le remplacement des ascenseurs.
 
@@ -6685,7 +6484,6 @@ Ce poste de dépense concentre toutes les dépenses relatives aux travaux immobi
 Les dépenses engagées s’élèvent à 839 624 € en AE et 710 108 € en CP. Un différentiel de 539 025 € en AE et 668 481 € en CP est constaté par rapport à la LFI . Outre des erreurs d’imputation, l’écart résulte principalement de la subvention au gouvernement de Polynésie française au titre du personnel du CEAPF non remplacé, qui a été arrêtée pour 2007 à 650 108 € en AE et CP en lieu et place de 1,38 millions d’euros prévus en loi de finances initiale.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture OPÉRATEURS Programme n° 215 215 -->
 
 ## OPÉRATEURS
 
@@ -6726,7 +6524,6 @@ Les dépenses engagées s’élèvent à 839 624 € en AE et 710 108 € en CP.
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OPÉRATEURS PLR 2007 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -6779,7 +6576,6 @@ Les missions de l’Institut national de formation des personnels du ministère 
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture OPÉRATEURS Programme n° 215 217 -->
 
 <!-- tableau id=p217-t137 pages=217 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6808,7 +6604,6 @@ L’INFOMA est rattaché à l’action 4 « moyens communs » du programme 215 �
 L’agence française d’information et de communication agricole et rurale (AFICAR), placée sous la tutelle du ministre chargé de l’agriculture, a pour objet d’élaborer et de mettre en œuvre un dispositif de communication visant à améliorer la connaissance, par le public, du monde agricole et rural, à promouvoir l’image de l’agriculture auprès des consommateurs et à valoriser les métiers et les produits issus des territoires ruraux. Elle est chargée de promouvoir une image positive, dynamique et innovante de l’agriculture, de rassurer les citoyens sur la qualité des produits agricoles et de valoriser le territoire, les paysages, les ressources naturelles et l‘activité économique du pays.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p218-t160 pages=218 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6881,7 +6676,6 @@ En 2006 : Ont été rémunérés par l'opérateur 1,2 ETPT :
 l'agent comptable(titulaire) à 25 % de son temps à compter du 1er février = 0,25 * 11/12 = 0,2292 ETPT 4 stagiaires pendant 3 mois  soit  1 ETPTen tant que contractuels
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture OPÉRATEURS Programme n° 215 219 -->
 
 Ont été rémunérés par le Ministère de l'Agriculture 2,75 ETPT :
 
@@ -6896,7 +6690,6 @@ En 2007, l’AFICAR a perçu de la part du Ministère de l'Agriculture une subve
 - partenaires du « Train de la terre » engagé en 2006 et qui a circulé en 2007 : 362.590 € - autres partenaires et recettes diverses : 28.576,56 €. Les dépenses se sont élevées à 1 797 154 € dont 1 134 423,29 € ont concerné les opérations « Trains de la terre » .
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage des politiques de l’agriculture Programme n° 215 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7019,7 +6812,6 @@ CONTRE LES POLLUTIONS
 CONTRE LES POLLUTIONS
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture ANALYSE DES COÛTS Programme n° 215 221 -->
 
 <!-- tableau id=p221-t171 pages=221 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -7054,7 +6846,6 @@ Les déversements internes vers le programme correspondent à la part des moyens
 Les dépenses exécutées en 2007 sont supérieures à la prévision de 30,1 M€ (+ 6,8 %). Par rapport à l’exécution 2006, la progression est de 3,7 M€. Le déversement interne vers l’action « évaluation de l’impact des politiques publiques et information économique » s’est fortement accru, du fait essentiellement de l’augmentation des moyens des DRAF.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage des politiques de l’agriculture Programme n° 215 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p222-t143 pages=222 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -7087,7 +6878,6 @@ Ce programme contient trois actions de soutien qui se déversent complètement d
 Les dépenses complètes sont supérieures aux prévisions, de 31,9 M€, soit de 29 %. Par rapport à l’exécution 2006, les dépenses augmentent globalement de 88 M€ : les moyens de l’administration centrale et les coûts liés à l’évaluation de l’impact des politiques publiques sont en hausse. Les déversements externes de ce programme de soutien à destination des autres programmes de politiques publiques sont moins élevés qu’en 2006. Toutefois, les moyens à destination du ministère de l’écologie au titre de la gestion des milieux et biodiversité progressent.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques de l’agriculture ANALYSE DES COÛTS Programme n° 215 223 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

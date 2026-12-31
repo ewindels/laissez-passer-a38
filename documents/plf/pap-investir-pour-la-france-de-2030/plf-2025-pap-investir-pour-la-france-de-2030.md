@@ -164,7 +164,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Investir pour la France de 2030
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -205,7 +204,6 @@ L’innovation est un axe majeur des politiques publiques d’investissement. Po
 - Investir le champ des fonds marins. Ces dix objectifs s’accompagnent de conditions indispensables à leur réalisation :
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 - Sécuriser, autant que possible, l’accès aux matériaux (métaux, plastiques, bois,…) ainsi qu’aux composants stratégiques, notamment électronique, robotique et machines intelligentes ;
 
@@ -234,7 +232,6 @@ Les 10 Md€ du PIA 3 répondent à trois priorités : soutenir les progrès de 
 Pour mémoire, à la différence des premiers PIA, dont les objectifs et les enveloppes étaient définis ab initio, France 2030 fait le choix de la souplesse, pour permettre à l’État de déployer ses outils financiers au service de stratégies d’investissement et d’objectifs de long terme, à travers une gouvernance interministérielle simplifiée. De même, son architecture juridique repose dorénavant sur un nombre restreint de conventions État-Opérateurs prises en application de l’article 8 de la loi précitée et publiées au Journal officiel de la République française. Là où les 3 précédents programmes étaient régis par plus de 110 conventions et presque autant de comités de pilotage, France 2030 repose sur une dizaine de textes juridiques. A cette date, l’ensemble du cadre juridique permettant la mise en œuvre des projets de France 2030 a été adopté pour la partie subventionnelle. Les conventions plus spécifiques encadrant les fonds propres sont élaborées au fur et à mesure de la définition des instruments d’intervention. Enfin, les conventions financières par opérateur permettant de les rémunérer pour leurs activités ont été finalisées. Ce cadre plus souple et plus simple a permis de rendre le PIA 4 opérationnel dès le printemps 2021 et de faire toutes les adaptations nécessaires début 2022 pour France 2030.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p010-t165 pages=10 -->
 - **Titre** : S’agissant du déploiement opérationnel du plan, ce sont plus de 200 appels à projets ou appels à manifestations d’intérêt lancés depuis le lancement de France 2030. Au 30 juin 2024, plus de 32,7 Md€ ont fait l’objet d’un engagement formel auprès de plus de 4300 projets.
@@ -284,14 +281,12 @@ Mode de calcul  : Montant des cofinancements privés sur le périmètre des proj
 Le périmètre s’applique à toute la mission (PIA 3 + France 2030).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 En 2021, le montant de l’ensemble des cofinancements privés des bénéficiaires des PIA 3, 4 et France 2030 hors fonds s’élève à environ 3,4 Md€. Sur la même période, l’enquête R&D fait état de 6,1 Md€ de cofinancements privés, soit un ratio de 56 %. France 2030 a pour objectif de contribuer de manière croissante à la R&D privée nationale, d’où les cibles proposées.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -354,10 +349,8 @@ En 2021, le montant de l’ensemble des cofinancements privés des bénéficiair
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -429,10 +422,8 @@ En 2021, le montant de l’ensemble des cofinancements privés des bénéficiair
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -458,7 +449,6 @@ En 2021, le montant de l’ensemble des cofinancements privés des bénéficiair
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -479,7 +469,6 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 Les crédits de paiement (CP) proposés en 2025 à hauteur de 219 M€ ont pour objectif de couvrir la poursuite des paiements aux bénéficiaires des projets gérés par l’Agence nationale de la recherche (ANR) et la Caisse des dépôts et consignations (CDC). En 2024, la mise en œuvre des actions engagées depuis 2018 s’est poursuivie : à la fin de l’exercice, 93,5 % de l’enveloppe disponible avait fait l’objet d’un engagement du Premier ministre et la moitié avait été décaissée auprès de bénéficiaires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -492,7 +481,6 @@ Les crédits de paiement (CP) proposés en 2025 à hauteur de 219 M€ ont pour 
 ##### INDICATEUR 2.1 : Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -534,7 +522,6 @@ Les données relatives à ces actions sont rapportées au nombre total d’élè
 Cet indicateur vise avant à témoigner du fait que les actions du PIA 3 orientées vers l’innovation pédagogique et la transformation de l’enseignement supérieur accompagnent un nombre substantiel d’élèves, d’étudiants et de personnel enseignant. Les cibles fixées sont rapportées au nombre d’élèves du second degré et d’étudiants (8,6 millions) et de personnel enseignant dans ces structures (582 800). Pour le premier indicateur, pour les années 2024 à 2027, deux facteurs se conjuguent pour expliquer le niveau proposé des cibles. Au numérateur de l’indicateur on postule une stabilité des effectifs de population étudiante impliqués dans les projets NCU, Campus des métiers et des qualifications » (CMQ) et « Campus connectés » pour l’action « Territoires d’innovation pédagogique », la plupart des projets étant désormais en phase déploiement. Au dénominateur la population étudiante est projetée à +1,8 % d’ici 2026 selon les dernières prévisions du SIES, soit une évolution annuelle d’environ 0,5 %. En résulte une stabilité de l’indicateur sur les cibles 2025, 2026 et 2027.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 S’agissant du second indicateur, il est fait l’hypothèse d’une réplication progressive des projets à l’échelle des établissements concernés par les projets financés par les PIA à partir de la dernière année disponible (2023 : 15 %). La révision à la baisse des niveaux des cibles (d’environ 5 %) traduit l’impact d’un décalage des montée en puissance de certains projets à la suite du COVID durant la période 2020 et 2021, encore non totalement résorbé.
 
@@ -563,7 +550,6 @@ Mode de calcul : montant des cofinancements (publics et privés) rapporté au mo
 Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA rapporté à leur financement total (montant contractualisé en dotations consommables au titre des équipements + cofinancements). Ils se stabilisent à 33 % (516 M€ de cofinancements pour 1,05 Md€ contractualisés). L’ensemble des projets étant à présent contractualisés, la cible devrait se maintenir sur la durée du PIA 3.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -612,7 +598,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t128 pages=23 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : Présentation des crédits par titre pour 2024, 2025, 2026 et 2027
@@ -643,7 +628,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -665,7 +649,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ### Dépenses pluriannuelles
 
@@ -703,7 +686,6 @@ Totaux 219 000 000 235 000 000 225 000 000 127 000 000
 Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont été ouvertes en 2017, soit 10 Md€ (10,5 Md€ après redéploiements depuis les PIA 1 et 2 et/ou transferts). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Depuis 2018, une enveloppe totale de 2,4 Md€ d’AE a été consommée et, à fin 2024, il resterait un montant de 806 M€ à couvrir sur l’enveloppe des actions du P421. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -728,7 +710,6 @@ L’appel à projets intitulé « Hybridation des formations de l’enseignement
 Au total, au 30 juin 2024, 269,9 M€ avaient été engagés sur l’action et 152,8 M€ décaissés aux bénéficiaires. Afin de couvrir les besoins de paiement aux bénéficiaires, 25 M€ sont proposés en 2025 conformément à la trajectoire de dotations décennales.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t161 pages=27 -->
 - **Titre** : ACTION 02 – Programmes prioritaires de recherche
@@ -767,7 +748,6 @@ Dans le cadre du programme national pour l’intelligence artificielle (IA) anno
 - Paris – « PRAIRIE » avec pour applications privilégiées la santé, les transports et l’environnement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 - Toulouse – « ANITI » avec pour applications privilégiées le transport, l’environnement et la santé.
 
@@ -800,7 +780,6 @@ Les 4 instituts 3IA sont labellisés pour une période initiale de quatre ans : 
 Total 0 31 000 000 0 0
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 L’utilisation d’équipements scientifiques de qualité, régulièrement renouvelés, conformes aux plus hauts standards internationaux en termes de performance, est une condition de compétitivité de la recherche française. Leur impact sur la production scientifique et la génération de propriété intellectuelle est majeur. Elles en constituent également un important facteur de structuration : ces équipements favorisent les synergies entres les équipes, entre les disciplines, mais également entre recherche publique et privée, et sont autant d’atouts dans un contexte de concurrence internationale accrue. L’action « Équipements structurants pour la recherche », encadrée par la convention du 22 décembre 2017 entre l’État et l’ANR, est dotée de 434 M€ après redéploiements 2021 (266 M€ en subventions et 168 M€ en dotations décennales). Un effort important est donc consenti par le PIA 3, pour les équipements d’envergure nationale, dont la vocation principale est la recherche scientifique, et qui soutiennent un leadership scientifique français. La dimension numérique, utile à tous les champs de la connaissance, et à même de permettre des approches scientifiques et conceptuelles nouvelles, est particulièrement importante. Le financement d’équipements structurants pour la recherche répond aux défis transversaux tels que le stockage et le traitement de données de masse à l’échelle nationale, et permet le soutien d’équipements en lien direct avec la transition numérique et pour lesquels les enjeux de recherche dépendent directement de la mise à disposition d’équipements de pointe. Un appel à manifestation d’intérêt, doté de 224 M€, avait été publié en décembre 2019.
 
@@ -813,7 +792,6 @@ Enfin, il finance également le projet de coacquisition avec EuroHPC d’un supe
 Au 30 juin 2024, sur un total de 433,8 M€ engagés soit la quasi-totalité de l’enveloppé disponible, 291,7 M€ avaient été versés aux bénéficiaires. Afin de couvrir les besoins de paiement aux bénéficiaires, 31 M€ de CP sont proposés en 2025.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t167 pages=30 -->
 - **Titre** : ACTION 04 – Soutien des grandes universités de recherche
@@ -840,7 +818,6 @@ En complément, comme indiqué supra, l’action « Soutien aux grandes universi
 Dans le cadre du PIA 3, la France a décidé d’appuyer cette initiative européenne en consacrant un budget de 100 M€ sur dix ans, en soutien aux établissements d’enseignement supérieur français engagés dans les alliances européennes sélectionnées, ainsi que dans des projets d’universités européennes non retenus mais évalués très positivement par la Commission. Au total, au 30 juin 2024, pour 57 projets, 90 M€ sont engagés. 80 M€ sont demandés pour 2025 en CP pour couvrir les besoins de paiement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t167 pages=31 -->
 - **Titre** : ACTION 05 – Constitution d'écoles universitaires de recherche
@@ -871,7 +848,6 @@ Pour 296 M€ engagés sur 53 projets, 149 M€ avaient été versés aux béné
 L’action « Sociétés universitaires et de recherche », encadrée par la convention du 29 décembre 2017 entre l’État et la Caisse des dépôts et consignations, avait été dotée initialement de 400 M€ ouverts en crédits de fonctionnement qui ont transité par le compte d’affectation spéciale « Participations financières de l’État ». Cette action avait notamment vocation à soutenir un nombre limité de projets de grande ampleur, pour explorer de nouveaux modes d’intervention et de gestion, et diversifier de façon significative les ressources des établissements pour contribuer ainsi à financer leur développement dans la durée. L’appel à manifestations d’intérêt (AMI) ouvert depuis 2018 a été clôturé fin 2021 en l’absence de nouvelles candidatures enregistrées. L’enveloppe totale représente 10 M€ pour 2 projets actifs engagés en 2021 (« Villa Créative » porté par le CNRS et « Idylle »).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t167 pages=32 -->
 - **Titre** : ACTION 07 – Territoires d'innovation pédagogique
@@ -900,7 +876,6 @@ Après redéploiements et transferts, elle est à ce jour dotée de 295 M€ (19
 \4. L’appel à projets « Campus connectés » avait pour ambition de rapprocher l’enseignement supérieur dans tous les territoires et vise à soutenir financièrement des tiers-lieux dont les modalités d’enseignement à distance et de tutorat permettront aux étudiants de dépasser les difficultés de mobilité auxquels ils peuvent être confrontés, de réussir des études qu’ils n’auraient pas forcément entreprises et/ou de leur servir de tremplin pour la poursuite d’études sur un site universitaire. L’objectif est de réduire l’impact négatif des barrières géographiques ou urbaines sur l’égalité des chances en matière d’accès à l’enseignement supérieur, et ce, grâce aux opportunités offertes par les nouvelles technologies de l’information et les possibilités qu’elles apportent d’apprendre et d’enseigner à distance. Après 3 vagues, ce sont 89 campus financés à hauteur de 25 M€. Ils pourront accueillir jusqu’à 5 000 étudiants par an, sur les 5 prochaines années, répartis sur l’ensemble du territoire. Les subventions individuelles sont en très grande majorité comprises entre 250 000 et 300 000 €. L’appel à projets a suscité un vif intérêt de la part des collectivités territoriales et bénéficié d’un large soutien des établissements de l’enseignement supérieur. L’objectif initial d’ouvrir au moins 30 % des campus en zone rurale est largement atteint. 5. Les « Territoires numériques éducatifs ».  L’ambition des « Territoires numériques éducatifs » (TNE) consiste à actionner de manière concertée et immédiate, dans une approche intégrée, l’ensemble des leviers de l’éducation au et par le numérique, avec la mise à disposition d’équipements, d’un accompagnement, de formations adaptées et de ressources pédagogiques. Ils se sont traduits par une expérimentation visant à créer un démonstrateur numérique de proximité sur le numérique éducatif.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Dans deux départements, l’Aisne et le Val-d’Oise, un dispositif d’équipement et de formation adapté aux besoins et aux contextes locaux est ainsi déployé, afin d’en mesurer les effets sur les pratiques pédagogiques et sur la capacité de résilience de l’École en cas de crise, et au-delà sur les améliorations possibles pour le système éducatif (26,8 M€ engagés) y sont consacrés par l’intermédiaire de deux porteurs de projets : le « Réseau Canopé » et le GIP « la Trousse à projets ».
 
@@ -913,7 +888,6 @@ Tous les appels à projets et procédures prévus pour cette action sont à pré
 Les CP demandés pour 2025 s’élèvent à 13 M€, dont 10 M€ de dotations décennales
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -955,7 +929,6 @@ Cette section fait uniquement apparaître les subventions et les dotations déce
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -982,7 +955,6 @@ Les crédits de paiement (CP) proposés pour 2025 s’élèvent à 243,2 M€ po
 ##### INDICATEUR 2.1 : Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1019,7 +991,6 @@ Cet indicateur vise à établir un lien entre la participation du PIA au finance
 L’année 2023 a enregistré une évolution plus forte 5,8 % mais cela traduit le rattrapage de certains essais cliniques ralentis durant la période 2021-2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1053,7 +1024,6 @@ Les dépenses totales sont les charges facturées dans l’année au sens compta
 Le premier sous-indicateur a pour objectif de déterminer la capacité des SATT à parvenir à l’équilibre de leurs comptes, voire à dégager des bénéfices à partir des diverses sources de financement dont elles bénéficient, notamment les revenus tirés de la propriété intellectuelle. Ce taux de couverture permet donc de mesurer l’évolution de l’atteinte de cet objectif et de suivre les efforts d’optimisation de l’activité de ces structures, en termes d’efficacité opérationnelle et commerciale. D’après les dernières données disponibles, le taux de couverture des charges atteint presque 50 % pour les 13 SATT. L’objectif est maintenu jusqu’en 2027. Le deuxième sous-indicateur vise à fournir une mesure de l’impact des SATT dans l’accompagnement des start-ups sur le long terme, objectif recherché par le volet « Accélération » de l’action prévue dans le PIA 3. Les cibles sont fondées sur une augmentation de +400 M€ par an à terme (1 433 M€ réalisés en 2023).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 #### OBJECTIF 2 – Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
@@ -1082,7 +1052,6 @@ Formule de calcul = Cumul avances remboursables remboursées au 31-12-N / Cumul 
 Un retour cumulé de 225 M€ a été déclaré au 30 juin 2024 pour les actions « Démonstrateurs » pour les 3 PIA ainsi que « Véhicules du futur » des PIA 1 et 2 et « Transports et mobilité durable » du PIA 3 pour un montant d’avances versées cumulées de 740 €. Cette tendance devrait se confirmer avec un ralentissement du versement d’avances (projets à terme et/ou soldés) et augmentation des retours, ce qui explique les cibles proposées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1119,7 +1088,6 @@ Un retour cumulé de 225 M€ a été déclaré au 30 juin 2024 pour les actions
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t141 pages=41 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : Présentation des crédits par titre pour 2024, 2025, 2026 et 2027
@@ -1161,7 +1129,6 @@ Un retour cumulé de 225 M€ a été déclaré au 30 juin 2024 pour les actions
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1181,7 +1148,6 @@ Un retour cumulé de 225 M€ a été déclaré au 30 juin 2024 pour les actions
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1221,7 +1187,6 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 Pour couvrir les autorisations d’engagement consommées dans le cadre du programme 422, au 31/12/2024, 297,5 M€ resteraient à payer pour couvrir l’enveloppe des actions du P422. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ### Justification par action
 
@@ -1242,7 +1207,6 @@ L’action « Intégration des SATT, incubateurs et accélérateurs », encadré
 Aucun CP n’est proposé pour cette action en 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t172 pages=46 -->
 - **Titre** : ACTION 02 – Fonds national post-maturation "Frontier venture"
@@ -1264,7 +1228,6 @@ En outre, en réponse à la crise sanitaire et ses conséquences, des mesures ex
 Au 30 juin 2024, sur une enveloppe totale de 500 M€, 305 M€ avaient été engagés et 276 M€ décaissés. Il est proposé d’ouvrir la dernière tranche de 100 M€ en CP en 2025 sur cette action.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t172 pages=47 -->
 - **Titre** : ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
@@ -1292,7 +1255,6 @@ La mise en œuvre du volet « Territoires d’innovation de grande ambition » s
 En matière de projets d’investissement, les actions de sourcing initiées ont porté leurs fruits avec une vingtaine de nouveaux projets (hors projets initiaux figurant dans les candidatures) inclus dans le vivier et présentés en comités d’investissement. Au 30 juin 2024, 256 M€ étaient engagés, dont 85 M€ avaient été décaissés au profit des territoires bénéficiaires. Les CP proposés en 2025 pour cette action s’élèvent à 50 M€ en fonds propres uniquement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 - Volet « Démonstrateurs »
 
@@ -1315,7 +1277,6 @@ Tous les dispositifs lancés depuis 2019 sont désormais clôturés, les nouveau
 Ce volet de l’action vise à terminer la construction du réacteur Jules Horowitz et des maquettes critiques et équipements structurants dans le domaine du nucléaire, soit en appui au parc existant, soit pour le développement des réacteurs innovants (petits réacteurs modulaires pour des phases ou des infrastructures de test très en amont). Il s’inscrit dans la continuité de l’action « Nucléaire de demain » du premier PIA, mais doit également permettre d’amplifier les travaux en la matière. L’action recherchera des cofinancements extérieurs en inscrivant la réalisation de ces opérations dans une logique économique recherchant, tant dans les phases d’investissements que de fonctionnement, à maximiser les recettes externes, à rechercher les valorisations hors du domaine nucléaire et à inscrire ces équipements et infrastructures dans une logique de coopérations internationales. A la suite des redéploiements opérés depuis 2019, ce volet a été porté à 619 M€. La convention attributive de l’aide a été signée avec le CEA mi-décembre 2019 pour un montant de 599 M€ (1 M€ étant consacré aux frais de gestion et d’évaluation de l’action). Le dernier versement à l’ANR dans le cadre de cette action s’est élevé à 84 M€ en 2022 conformément à la trajectoire définie pour la mise en œuvre du projet. Le projet est à ce jour décaissé à hauteur de 572,4 M€ au 30 juin 2024.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t257 pages=49 -->
 - **Titre** : ACTION 04 – Nouveaux écosystèmes d'innovation
@@ -1344,7 +1305,6 @@ S’agissant du volet relatif aux SATT, l’avenant n° 5 du 27 décembre 2017 �
 - Normandie Valorisation propose les objectifs annuels suivants dans plan stratégique 2020-2022 : 10 licences signées, 5 pré-deals, 5 nouveaux produits et/ou produits améliorés ou créés, 5 nouveaux usages, 50 professeurs/chercheurs et étudiants, 5 entreprises créées, 3 prises de participation en numéraire et 2 prises de participation en action. Sur la période 2020-2022, le financement autorisé s’élève à 6 M€, soit 2 M€/an.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 - PSL Valorisation fixe les objectifs annuels suivants pour la période 20-22 avec notamment : 24 brevets prioritaires, 14 projets de pré-maturation et 3 projets de maturation, 10 créations de start-up. Le financement autorisé est également de 6 M€ sur trois ans.
 
@@ -1372,7 +1332,6 @@ Il est proposé d’ouvrir 15 M€ de CP en 2025 pour couvrir les besoins de fin
 L’appel à candidatures de la vague 5 s’est clôturée en juillet 2021 et a donné lieu au financement de 17 projets pour un montant d’aide de 142 M€ dont 84 M€ ont été versés à date aux bénéficiaires. Une partie est financée sur les dotations prévues dans le cadre de France 2030 (via les intérêts de dotations non consommables). L’évaluation à mi-parcours par un jury international est prévue fin 2024 avec audition en 2025, le cas échéant. Une vague 6 a été lancée fin 2022 dans le cadre de France 2030.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Un montant de 8,2 M€ en dotations décennales est prévu en 2025 pour les RHU.
 
@@ -1387,7 +1346,6 @@ Conformément au rythme prévisionnel de décaissement actualisé dans les conve
 \4. Le volet « Transports et mobilité durables », régi par la convention du 15 décembre 2017 entre l’État et l’ADEME, pour lequel 125 M€ (83 M€ en subventions et 42 M€ en avances remboursables après redéploiements) sont destinés au financement de projets ambitieux et présentant un fort potentiel de retombées socio-économiques issus des travaux conduits par les structures de recherche et de valorisation de la recherche soutenue financièrement par l’État, dans le domaine des transports et de la mobilité, tous segments confondus. Un avenant n° 1 du 27 juillet 2020 à la convention permet (i) d’élargir les possibilités d’intervention de l’action notamment pour soutenir des projets de R&D portés par des entreprises, petites, moyennes ou grandes, seules ou associées au sein d’un consortium et soutenir des projets pouvant comporter des phases de recherche industrielle et aller jusqu’à la démonstration plus aval et (ii) de pleinement contribuer au financement du volet relatif à l’innovation et au développement industriel du plan de soutien à l’automobile lancé par le gouvernement en mai 2020. Au 30 juin 2024, l’action était engagée à hauteur de 124 M€ et décaissée à hauteur de 86 M€. Un montant de 5 M€ est demandé sur 2025 en crédits de paiement pour poursuivre le versement des subventions.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1431,7 +1389,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1462,7 +1419,6 @@ Mi-2024, la majorité des dispositifs au sein des actions est programmée et tou
 ##### INDICATEUR 2.1 : Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC et I-DEMO)
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1513,7 +1469,6 @@ France 2030 a pour ambition de sélectionner les meilleurs projets innovants, l�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -1552,7 +1507,6 @@ Les décisions du Premier ministre mentionnent tous les partenaires qui sont li�
 L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des activités commerciales dans les projets collaboratifs afin d’accentuer les potentialités de mise sur le marché des innovations financées. La cible est fixée chaque année à un taux de croissance supérieur à 10 % (en intégrant désormais le périmètre France 2030).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1593,7 +1547,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t223 pages=58 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1632,7 +1585,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1656,7 +1608,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ### Dépenses pluriannuelles
 
@@ -1694,7 +1645,6 @@ Totaux 185 760 000 136 660 000 19 320 000 0
 Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont été ouvertes en 2017, soit 10,5 Md€ après redéploiements depuis les PIA 1 et 2 et/ou transferts). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Sur les 4,5 Md€ engagés depuis 2018 sur l’enveloppe des actions du P423, il restera à la fin 2024 un montant de 341,74 M€ à couvrir en crédits de paiement. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ### Justification par action
 
@@ -1720,7 +1670,6 @@ Tous les appels à projets sont à présent clôturés et les projets sélection
 Au 30 juin 2024, la totalité de cette enveloppe a été engagée auprès de lauréats et de bénéficiaires, 65 % a été décaissé. 71,5 M€ sont demandés pour 2025 pour assurer la poursuite des paiements aux bénéficiaires finaux.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t167 pages=64 -->
 - **Titre** : ACTION 02 – Accompagnement et transformation des filières
@@ -1749,7 +1698,6 @@ Au 30 juin 2024, tous les dispositifs était clos et les engagements s’élevai
 Enfin, cette action comprend également une partie en fonds propres à hauteur de 715,527 M€ après redéploiements. Ces fonds propres initialement rattachés au fonds SPI (Société de projets industriels) créé par la convention du 27 novembre 2014 entre l’État et Bpifrance relative à l’action « Projets industriels d’avenir » (PIAVE) seront mobilisés dans le cadre du SPI 2, faisant l’objet d’une nouvelle convention en date du 31 mars 2022 entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »). Le Fonds est également abondé par France 2030 pour atteindre un volume total d’1 Md€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Au 30 juin 2024, le Fonds avait permis d’effectuer 17 transactions pour un montant total de 270 M€ et décaissé 143 M€.
 
@@ -1778,7 +1726,6 @@ Total 0 4 600 000 0 0
 Elle est encadrée par la convention du 29 décembre 2017 modifiée entre l’État et la Caisse des dépôts et consignations, s’agissant de son volet « Ingénierie de formations professionnelles d’offres d’accompagnement innovantes [IFPAI] » doté de 166,7 M€ après redéploiements. Le volet « French Tech ticket et diversité », doté de 26,16 M€ après redéploiements, est encadré par la convention du 2 juillet 2018 modifiée entre l’État et Bpifrance. Le volet « Ingénierie de formations professionnelles d’offres d’accompagnement innovantes [IFPAI] » vise à accompagner les entreprises et leurs dirigeants dans l’anticipation des mutations économiques et organisationnelles, en encourageant le développement de solutions innovantes s’appuyant sur un engagement conjoint et durable des entreprises et des acteurs de la formation et de l’accompagnement, soutenus par les organisations professionnelles et les collectivités territoriales. Il s’agit donc de financer des projets de conception et d’ingénierie de nouvelles formations afin de diffuser les innovations auprès des employés actuels ou futurs (par exemple des modules de formation à l’usage d’une imprimante 3D, d’un procédé de bioproduction de principe actif ou encore de montage d’un moteur électrique au sein d’une voiture). Les porteurs sont des consortiums qui rassemblent acteurs de la formation (lycée professionnel, organisme de formation, etc.) et employeurs (entreprises, fédérations professionnelles, etc.) afin que les nouvelles formations réalisées soient au plus proche des besoins des entreprises.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 La mise en œuvre de l’action se réalise à trois niveaux :
 
@@ -1809,7 +1756,6 @@ L’action « Concours d’innovation » est dotée de 403 M€ à la suite des 
 Le Concours d’innovation vise à favoriser l’émergence accélérée d’entreprises leaders sur leur domaine et pouvant prétendre à une envergure mondiale. L’expérience du Concours mondial d’innovation (complété par l’appel à projets Initiative PME, le Concours d’innovation numérique et les Initiatives innovantes dans l’agriculture et l’agroalimentaire) a montré tout l’intérêt d’un accompagnement dans la durée des start-ups et PME. Cette approche est ici pérennisée et étendue à d’autres secteurs.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 L’action a vocation à accompagner des startups et PME dans leurs projets d’innovation en élargissant les champs proposés par les actions des précédents PIA. Par ailleurs, la part de l’action « Concours d’innovation » opérée par Bpifrance est ouverte à la territorialisation sous la dénomination de « Projets d’innovation ». Dans ce cadre, l’octroi des financements est co-décidé : 124,8 M€ (après redéploiements) sont dédiés à la création de guichets, à parité avec les Conseils régionaux, pour financer les projets demandant moins de 500 k€ d’aide et s’inscrivant dans les priorités des SRDEII (schémas régionaux de développement économique, d’innovation et d’internationalisation).
 
@@ -1834,7 +1780,6 @@ Le FNA 2 a vocation à renforcer les fonds d’investissement intervenant à l�
 Une troisième génération du Fonds national d’amorçage est désormais lancée via les des crédits du programme 424.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t167 pages=68 -->
 - **Titre** : ACTION 07 – Fonds à l'internationalisation des PME
@@ -1863,7 +1808,6 @@ Le fonds MC3 a vocation à investir dans des fonds d’investissement intervenan
 Il poursuit la stratégie initiée par le premier fonds Multicap Croissance, qui a permis à des fonds d’augmenter significativement leur taille et l’émergence de fonds thématiques et d’équipes nouvelles. La poursuite de l’action du PIA en fonds de fonds via l’action du MC3 ne vise pas seulement à apporter des fonds propres supplémentaires aux entreprises mais doit aussi permettre de consolider les sociétés de gestion privées de capital innovation. Le soutien aux investisseurs privés permet l’émergence d’équipes de gestion couvrant de façon intégrée l’ensemble des segments de financement. Ajouté au volume des tickets, l’action permet de suivre une entreprise sur plusieurs tours de table. Cette stratégie doit permettre à moyen terme un passage de relais aux acteurs privés. A l’instar de son prédécesseur, MC3 a rencontré un fort succès dès son lancement ce qui a conduit à accélérer son rythme de financement pour atteindre en 2021 la capacité d’investissement totale de 600 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 Au 30 juin 2024, le MC3 a souscrit 586 M€ dans 22 fonds. Il est totalement engagé (l’enveloppe comprend les frais de gestion) et a décaissé à 66 %. Il a mis fin à sa période d’investissement avec la création du MC4, dont la convention a été publiée le 14 septembre 2022 (cf. programme 425). Tous les CP ont été versés.
 
@@ -1891,7 +1835,6 @@ L’action « Grands défis » est à présent dotée de deux volets :
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1912,7 +1855,6 @@ Depuis 2022, France 2030 vient compléter la démarche initiée par le PIA 4, fa
 - Sur le plan budgétaire : au total, plus de 38 Md€ des 40,5 Md€ des AE ouvertes en lois de finances (PIA 4 et France 2030) ont été consommées et confiées aux opérateurs de France 2030 au 30 juin 2024. En 2024, 3,2 Md€ en CP ont été soit versés aux opérateurs de France 2030, soit payés directement aux bénéficiaires dans le cadre de délégations de gestion entre le SGPI et des administrations d’État. Un montant de 4 273 M€ de CP sont proposés pour 2025 afin d’assurer les paiements aux bénéficiaires finaux des projets engagés.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 - Sur le plan opérationnel : plus de 200 procédures de sélection ont été lancés depuis le printemps 2021, au titre du présent programme. Au 30 juin 2024 (vision cumulée depuis le printemps 2021), 23 Md€ ont été formellement engagés auprès de plus de 3400 porteurs de projets et de lauréats.
 
@@ -1937,7 +1879,6 @@ Depuis 2022, France 2030 vient compléter la démarche initiée par le PIA 4, fa
 ##### INDICATEUR 4.1 : Emplois industriels
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1988,7 +1929,6 @@ La cible est calculée sur un objectif de convergence en 3 ans sur la moyenne de
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 Précisions méthodologiques
 
@@ -2025,7 +1965,6 @@ Source  : Next-sise (brique évaluation)
 Après redéfinition du périmètre de cet indicateur (actions 1 et 2), le réalisé 2023 atteint 0,25. Une montée en charge de la contribution France 2030 est attendu si bien que la chronique proposée est plutôt dynamique pour les années ultérieures.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Accélérer les démonstrateurs et le déploiement des innovations technologiques
 
@@ -2067,7 +2006,6 @@ En ce début de programmation, les versements d’avances remboursables vont enc
 Concernant le % de projets ayant atteint leurs TRL cibles, l’estimation d’une cible au delà de 2025 est prématuré en l’absence de retours sur les premiers projets finalisés à ce stade. Les premières données de réalisation seront disponibles l’an prochain.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 #### OBJECTIF 4 – Soutenir l'industrialisation dans les filières d'avenir
 
@@ -2094,7 +2032,6 @@ Mode de calcul : Variation d’emplois des lauréats sur un périmètre « indus
 Nous observons que la variation 2021-2022 des emplois des bénéficiaires des secteurs industriels visés par France 2030 est de +39,4 % contre +22,6 % pour l’ensemble des emplois en France des entreprises industrielles. La performance en termes de création d’emplois du plan dans l’industrie représente 174 % du bilan de l’industrie au niveau national. France 2030 a pour objectif de soutenir l’industrialisation dans les filières d’avenir, c’est-à-dire une croissance des emplois industriels plus importante parmi les lauréats (critère d’excellence) qu’en France en général. L’objectif est une montée en charge jusqu’à un facteur 3 de l’indicateur susmentionné.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2143,7 +2080,6 @@ Nous observons que la variation 2021-2022 des emplois des bénéficiaires des se
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t152 pages=79 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -2185,7 +2121,6 @@ Nous observons que la variation 2021-2022 des emplois des bénéficiaires des se
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2206,7 +2141,6 @@ Nous observons que la variation 2021-2022 des emplois des bénéficiaires des se
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ### Dépenses pluriannuelles
 
@@ -2244,7 +2178,6 @@ Totaux 4 373 405 899 5 690 436 609 6 230 341 522 9 669 894 169
 A la suite du lancement de France 2030, les AE du programme 424 ont été abondées de 28 Md€ et se sont ajoutées au 12,5 Md€ du volet « innovation dirigée » du PIA 4 pour atteindre au total 40,4 Md€ d’AE disponibles (après transferts). Les CP destinés à couvrir les AE sont ouverts depuis la LFI 2021 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 4 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR).A la fin 2024, 25,8 Md€ d’AE consommées resteraient à couvrir en CP pour les années suivantes.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2289,7 +2222,6 @@ Les PEPR sont mis en œuvre à 2 niveaux :
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 \2. Il existe un deuxième type de PEPR : les PEPR exploratoires qui seront proposés à l’État par les ONR. Le PEPR exploratoire doit permettre la conduite d’une politique scientifique sur les domaines exploratoires correspondants d’intérêt national et européen ; en fonction de ses résultats et de l’avancée concrète de la transformation, une stratégie pourra être lancée par l’État et complétée par d’autres actions. L’État présélectionne les projets proposés en fonction de ses intérêts stratégiques puis un jury international sélectionne au regard des critères d’excellence scientifique. Une fois sélectionné, le pilotes lancent les actions proposées dans le cadre de projet retenu par le jury. Un AAP spécifique relatif à 17 PEPR « exploratoires » a été lancé en juin 2021. Au terme de 3 vagues, 191 projets ont été sélectionnés pour un montant d’aide octroyé de 1 Md€. Au 30 juin 2024, près de 2 Md€ ont donc été engagés. Afin de couvrir la suite des versements aux bénéficiaires, 11 M€ sont proposés en CP en 2025.
 
@@ -2314,7 +2246,6 @@ Cette action, dotée initialement dotée d’1,5 Md€, a été portée à 3 Md�
 - un effort particulier de transfert technologique dans les domaines stratégiques prioritaires ciblés, à travers des programmes d’accompagnement portés par les organismes et structures de valorisation
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 Avec France 2030, l’action contribue également aux enjeux de maturation des technologies de plusieurs stratégies, notamment les stratégies « nucléaire », « puces électroniques », « dispositifs médicaux numériques et innovants » « grands fonds marins » et « robots industriels ».
 
@@ -2357,7 +2288,6 @@ Ils se répartissent comme suit par opérateur sachant que l’enveloppe prévue
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 En CP pour 2025, 114 M€ sont proposés pour couvrir les besoins de décaissements aux bénéficiaires.
 
@@ -2412,7 +2342,6 @@ Avec France 2030, en plus des stratégies nationales déjà lancées, l’action
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 Par opérateur, les engagements se répartissent comme suit avec l’enveloppe d’AE affectée à chacun des opérateurs à ce jour. Pour 2025, les CP proposés à hauteur de 500 M€ seront répartis par opérateur selon le rythme de déploiement et de décaissement prévu pour les bénéficiaires.
 
@@ -2444,7 +2373,6 @@ La dotation de l’action « Soutien au déploiement », initialement fixée à 
 Elle a vocation à garantir l’effectivité des conditions de diffusion et d’adoption des innovations, permettant leur déploiement à grande échelle et l’atteinte des impacts socio-économiques attendus, ainsi qu’à renforcer la souveraineté et la résilience de nos modèles sur certaines chaînes de valeur stratégiques. A ce titre, elle permettra notamment de soutenir l’implantation de sites industriels, en priorité par des PME et ETI, et des projets nécessitant un passage à l’échelle afin de sécuriser l’industrialisation des technologies et ainsi décupler les retombées sur le territoire national. Elle accompagnera les entreprises françaises au sein des chaînes de valeur stratégiques définies au niveau européen, qui pourront le cas échéant faire l’objet de « projets importants d’intérêt européen commun » (PIIEC ou IPCEI), permettant de garantir l’industrialisation en France d’innovations développées grâce à des soutiens publics.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 Avec France 2030, en plus des stratégies nationales déjà lancées, elle contribuera à financer le soutien au déploiement et à l’industrialisation en France des projets innovants concernant les énergies renouvelables, l’agriculture et l’alimentation, la santé, les matériaux (métaux, plastique, bois…) et les composants. A titre d’exemple, le plan France 2030 porte l’objectif de mise sur le marché d’au moins 20 biomédicaments, en parallèle du développement de dispositifs médicaux innovants. La priorité donnée à la formation des jeunes aux métiers de demain est également renforcée par France 2030, avec la volonté d’attirer les meilleurs talents français et étrangers vers les filières soutenues par le plan. Un appel à projets « Compétences et métiers d’avenir » a ainsi été lancé. Doté d’une enveloppe de 2 Md€, il est ouvert jusqu’en 2025 avec des relèves au fil de l’eau.
 
@@ -2485,7 +2413,6 @@ Par opérateur, les engagements se répartissent comme suit avec l’enveloppe d
 Enfin, deux délégations de gestion, avec l’ANSSI et la DGA, sont en vigueur dans le cadre de cette action, pour la mise en œuvre respective des stratégies de cybersécurité d’une part et grands fonds marins, espace et quantique d’autre part. 18 M€ ont été engagés pet décaissés par la DGA pour l’espace et 2,5 M€ pour la cybersécurité par l’ANSSI.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p088-t236 pages=88 -->
 - **Titre** : ACTION 05 – Accélération de la croissance (fonds propres)
@@ -2513,7 +2440,6 @@ Des investissements en fonds propres à hauteur de 2,5 Md€ viennent compléter
 - Le fonds national d’amorçage 3 a été doté de 400 M€ en AE et de 250 M€ en CP en 2023 : il finance via des fonds d’amorçage de jeunes entreprises innovantes dès leurs premières levées de fonds. Les deux précédents fonds nationaux d’amorçage ont permis de combler une défaillance de marché de cette classe d’actifs et ont eu des impacts positifs sur la structure du marché du capital-amorçage, tant du côté de l’offre que du côté de la demande. Les précédents fonds ont notamment permis l’émergence d’équipes de gestion spécialisées et crédibles dans l’investissement précoce lors de la création d’entreprises. Ce faisant, ils ont accompagné l’évolution de la culture entrepreneuriale en soutenant des entrepreneurs qui ont acquis une véritable expérience de la création d’entreprises. Dans ce cadre, le troisième Fonds National d’Amorçage a pour objet de soutenir cette dynamique, en structurant davantage ce marché et en consolidant l’effet de levier exercé à l’égard des fonds privés. Il doit permettre le changement d’échelle du capital-amorçage en France et donc la pérennité des entreprises innovantes grâce à des tours de table plus importants et donc des tickets d’investissement plus importants. Au 30 juin 2024, 45 M€ ont déjà été engagés dans 3 fonds. D’autres instruments en fonds propres destinés à être imputés sur le programme 424 sont en cours d’élaboration, notamment pour prendre la suite du fonds Tibi 1. 300 M€ en CP sont demandés en 2025 pour couvrir les premières tranches de souscription.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 Enfin, cette action sert de support à l’engagement et le paiement de dépenses fonctionnement indispensables à la mise en œuvre de France 2030 en matière de communication, de système d’information et d’évaluation. Ces dépenses, qui n’avaient pas été prévues dans l’architecture de la maquette initiale de France 2030, représentent moins de 50 M€ sur toute la durée du plan et seront de l’ordre de 10 M€ en crédits de paiements en 2025.
 
@@ -2538,7 +2464,6 @@ Initialement dotée de 13 Md€ en loi de finances 2022, son volume s’élève,
 Cette action vise en particulier à soutenir la décarbonation de l’industrie, le développement de véhicules connectés zéro émission, les puces électroniques, les robots industriels, les contenus culturels et le renouvellement forestier. Les crédits de cette action permettront notamment de renforcer l’enveloppe des PIIEC existants sur l’hydrogène décarboné et sur l’électronique, et de financer le programme de soutien à l’innovation dans les industries de santé qui devrait se matérialiser par un PIIEC dédié à la filière avant la fin de l’année.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 Au 30 juin 2024, 865 projets sont soutenus pour un montant total d’engagements s’élevant à près de 8 Md€ sous la forme de subventions et d’avances remboursables. Ils se répartissent comme suit par objectif et leviers. Près d’1 Md€ a déjà été décaissé.
 
@@ -2566,7 +2491,6 @@ L’action « Industrialisation et déploiement » porte le financement des proj
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2610,7 +2534,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2631,7 +2554,6 @@ D’une façon comparable, les intérêts du fonds pour l’innovation et l’in
 S’agissant du volet subventionnel, toutes les conventions entre l’État et les opérateurs chargés de la mise en œuvre des 2 actions et de ses différents volets ont été publiées au Journal officiel de la République française et ont été ajustées en fonction des besoins avec la mise en place des mesures pour France 2030. Les dotations correspondantes ont été consommées en 2021 lors de la mise en place du cadre juridique. En sus, les 262,5 M€ ouverts en AE en 2023 pour compenser la mise en extinction du FII ont été intégralement consommés au profit des aides structurelles à l’innovation déployées par le réseau de la BPI.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 Au total, après les transferts, annulations et les reports, le programme 425 est doté d’une enveloppe de 9 982,5 Md€ en AE intégralement consommée à ce jour. En 2024, 395 M€ ont été alloués au fonds « Entrepreneurs du vivant » dédié à la transformation du secteur agricole. Un montant de 728,6 M€ est demandé en CP en 2025 pour couvrir les paiements auprès des bénéficiaires finaux. Au 30 juin 2024, ce sont près de 7,7 Md€ engagés auprès de porteurs de projets (hors IDNC).
 
@@ -2648,7 +2570,6 @@ Au total, après les transferts, annulations et les reports, le programme 425 es
 ##### INDICATEUR 2.2 : Performance des start-ups lauréates de France 2030
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2683,7 +2604,6 @@ Mode de calcul : Moyenne des classements des 10 premiers établissements d’ens
 Le classement de Leiden se démarque des classements alternatifs en ce sens qu’il ne mesure pas l’enseignement mais la recherche. Il offre ainsi une approche complémentaire des autres palmarès internationaux en valorisant, en plus de l’investissement des acteurs universitaires en matière de publications scientifiques, la contribution des établissements dans le domaine de la science ouverte, les collaborations entre institutions, ou encore le pourcentage de femmes parmi les auteurs. Le classement 2024 distingue 32 établissements français dont 3 dans le top 200 : l’Université Paris Cité, Sorbonne Université, et Paris Saclay. L’objectif est d’assurer un rang moyen parmi le top 200 d’au moins 10 universités d’ici 2026.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 #### OBJECTIF 2 – Soutenir l'émergence et le développement des start-ups et nouveaux sites industriels
 
@@ -2740,7 +2660,6 @@ Mode de calcul : variation du CA des bénéficiaires France 2030 dont le secteur
 Nous observons que le variation 2020-2021 est 3 fois supérieure pour les lauréats du programme 425.2 que pour les start-ups françaises des secteurs visés par France 2030 (ratio de 8,9/2,9). France 2030 a pour ambition de sélectionner les meilleurs projets innovants, l’objectif est donc une montée en charge progressive jusqu’à un facteur 5.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2794,7 +2713,6 @@ Nous observons que le variation 2020-2021 est 3 fois supérieure pour les lauré
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t389 pages=100 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -2816,7 +2734,6 @@ Nous observons que le variation 2020-2021 est 3 fois supérieure pour les lauré
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ## Justification au premier euro
 
@@ -2834,7 +2751,6 @@ Nous observons que le variation 2020-2021 est 3 fois supérieure pour les lauré
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2874,7 +2790,6 @@ A la suite du lancement de France 2030, les AE du programme 425 ont été abond�
 Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2021 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 4 et de France 2030 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Fin 2024, il restera 4,3 Md€ d’AE à couvrir en CP pour les années suivantes.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2905,7 +2820,6 @@ L’action « Financements de l’écosystème ESRI et valorisation » est encad
 Au titre de la présente mission, les dispositifs en cours de mise en œuvre sont les suivants :
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 - L’AAP « ExcellencES » a pour objectif de soutenir les projets ambitieux de transformation des établissements d’enseignement supérieur, pour les aider à atteindre, à l’échelle de leur site et à travers la mise en œuvre de la stratégie qu’ils ont choisie, les meilleurs standards internationaux. L’objectif est de conforter et renforcer les communautés académiques françaises dans toute leurs diversités et quelle que soit la forme d’ambition qu’elles se donnent. La moitié de cette enveloppe environ sera consacrée aux projets portés par des établissements qui ne sont pas parties prenantes d’une initiative d’excellence labellisée IdEx ou ISITE. L’AAP dispose d’une enveloppe de 800 M€ sur 5 ans et a été presque totalement engagée (798 M€) pour soutenir 46 projets pour lesquels 164,5 M€ ont déjà été versés au 30 juin 2024.
 
@@ -2926,7 +2840,6 @@ Au 30 juin 2024, sur l’ensemble de l’action, 2,3 Md€ ont été engagés et
 Les CP proposés pour 2025 s’élèvent à 120 M€ répartis comme suit : 100 M€ pour l’ANR et 20 M€ pour la CDC en fonction du rythme de décaissements des projets.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t167 pages=106 -->
 - **Titre** : ACTION 02 – Aides à l'innovation « bottom-up » (subventions et prêts)
@@ -2953,7 +2866,6 @@ La présente action permet de simplifier le paysage des aides à l’innovation 
 - le soutien aux projets structurants de R&D dans tous les secteurs, pour accompagner des projets collaboratifs associant des grandes entreprises avec des PME et ETI, avec une incitation forte aux travaux avec les laboratoires de recherche et aux projets issus des Comités stratégiques de filière. Ces projets sont conduits par un consortium qui rassemble des partenaires industriels ou de services et des partenaires de recherche, en vue de créer des synergies et de favoriser le transfert de connaissances. Ils permettent ainsi de renforcer la profondeur et l’intensité technologique de nouveaux produits ou services innovants, dans une perspective de création de valeur sur notre territoire. Depuis 2021, l’appel à projets générique « i-démo » a permis d’engager 570 M€ au 30 juin 2024, dont 100 M€ décaissés auprès de 150 projets. Dans le cadre du plan de relance, ce volet avait également permis de contribuer au soutien à l’investissement et la modernisation de l’industrie ainsi qu’à des projets issus de filières de transport ferroviaire et d’automobile (CORAM, CORIFER). A ce titre, 307 M€ d’aide ont été octroyés à 183 projets.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 - un appel à projet « Première usine », opéré par BPI France, a également été lancé en 2022 : il vise à encourager l’émergence de premières réussites d’industrialisation par des start-ups industrielles, ou PME /ETI innovantes : les projets attendus consistent en des implantations de sites pilotes et/ou de production industrielle, destinées à commercialiser des produits innovants et en de la mutualisation de capacités préindustrielles au profit des start-ups. Il a permis de sélectionner 57 projets et d’engager un montant total de 260 M€. 3. Les aides régionales régies par la Convention du 13 août 2021 entre l’État, l’EPIC Bpifrance, la société anonyme Bpifrance et la Caisse des dépôts et consignations relative au programme d’investissements d’avenir (action « Aides à l’innovation « Bottom-up » », volet « PIA régionalisé »). Ce volet vise à renouveler les principes qui ont fait le succès du PIA régionalisé initié dans le PIA 3 dans un seul et même dispositif (contre une répartition au sein des 4 actions du programme 423 dans le PIA 3) : chaque région choisit, dans un pilotage commun avec l’État, une déclinaison régionale spécifique autour de quatre axes d’intervention (les projets de filières, les projets d’innovation, les projets collaboratifs de R&D et les projets de formation professionnelle). Le soutien de l’État est par ailleurs amplifié à hauteur de 500 M€, toujours à parité avec les régions. 425 M€ seront gérés par Bpifrance et 75 M€ par la Caisse des dépôts et consignations. Le cadre juridique général se décline sous forme de conventions tripartites entre l’État, l’opérateur en charge de la mise en œuvre et chacune des Régions. Au 30 juin 2023, avec 399,5 M€ déjà engagés au travers de 17 conventions régionales actives, soit 800 M€ en incluant l’engagement des conseils régionaux, le nouveau volet du PIA régionalisé est pleinement déployé.
 
@@ -2975,7 +2887,6 @@ Au total, les CP demandés au titre de l’action « Aides à l’innovation « 
 L’action 03 « Aides à l’innovation « bottom-up » (fonds propres) a été créée en 2022 : elle permettra de soutenir la croissance de start-ups à tous les stades de leur développement et d’apporter un financement en fonds propres aux projets d’accélération des implantations de start-ups. Elle est dotée de 3 Md€.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 Les fonds propres de France 2030 sont souscrits par tranche et les CP transitent par le compte d’affectation spéciale « participations financières de l’État ».
 
@@ -2990,7 +2901,6 @@ Les instruments sont les suivants :
 - Un fonds « Entrepreneurs du vivant », doté de 395 M€ et encadré par la convention du 12 avril 2024 avec la Caisse des dépôts et consignations. Il a pour objectif d’avoir un effet levier pour accélérer la transition vers l’agroécologie des exploitations agricoles et des filières agricoles, dans un contexte de renouvellement des générations.La première tranche de souscription sera libérée à l’automne 2024. 195 M€ de CP sont demandés au titre de l’exercice 2025 pour couvrir la seconde tranche.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

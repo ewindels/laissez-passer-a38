@@ -151,7 +151,6 @@ Comme prévu par la loi organique en son article 27, l’État tient deux compta
 Ces deux comptabilités sont étroitement articulées entre elles afin d’assurer la cohérence de l’ensemble des comptes de l’État. Pour autant, seule la comptabilité générale fait actuellement l’objet d’un cadre normatif formalisé et complet.
 
 <!-- p. 8 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 Le compte général de l’Etat et les documents qui l’accompagnent
 
@@ -182,7 +181,6 @@ Le producteur des comptes l’a établi en prenant en considération, selon ses 
 [^1]: 1 Pour celles de leurs dispositions applicables au 31 décembre 2011.
 
 <!-- p. 10 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 L’objet de la certification
 
@@ -229,7 +227,6 @@ donnent pas lieu à un mouvement de caisse, tels que les dotations aux amortisse
 permettent d’apprécier l’étendue de ses droits vis-à-vis des tiers et les avantages futurs qu’il peut attendre des ressources qu’il contrôle. Le recensement de ses passifs éclaire sur l’étendue de ses obligations, de ses risques ; − l’annexe permet au lecteur des comptes de recenser les
 
 <!-- p. 12 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 engagements hors bilan de toute nature que l’Etat contracte, notamment dans sa fonction de régulateur économique et financier, ce qui permet de compléter l’analyse de la soutenabilité de sa dette financière. Ces informations sont indispensables au dépassement de l’horizon annuel dans lequel se situe l’autorisation budgétaire délivrée par le Parlement. La comptabilité générale permet d’appréhender les charges futures et peut donc être utile au processus de budgétisation. L’évaluation des charges à payer ou des produits à recevoir, à la clôture de l’exercice, concourt à l’appréciation de la régularité et de la sincérité de l’exécution budgétaire et donne un éclairage direct sur la qualité et les contraintes de la gestion. Certaines provisions actualisent la connaissance d’engagements pluriannuels potentiellement mal évalués lors de leur souscription.
 
@@ -284,7 +281,6 @@ immobilisations financières, la détermination de la valeur d’inventaire des 
 les contrats d’Etat à Etat et les matériels livrés aux armées en 2010 mais restés en en-cours dans la comptabilité de l’Etat ;
 
 <!-- p. 15 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 − au titre de la réserve sur les charges et les passifs
 
@@ -337,7 +333,6 @@ ont été corrigées ;
 − que le troisième document ne comporte aucune anomalie.
 
 <!-- p. 17 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 13 -->
 
 ## II - Motivations détaillées de la position
 
@@ -358,7 +353,6 @@ L’inadaptation des systèmes d’information et leur insuffisante intégration
 \12. Ces points sont levés au 31 décembre 2011.
 
 <!-- p. 18 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les faiblesses de l’élaboration de l’annexe (partie de la réserve n° 1 sur les comptes de 2010)
 
@@ -381,7 +375,6 @@ La valeur d’inventaire des prêts bonifiés accordés par l’Etat (partie de 
 \20. Ce point est levé au 31 décembre 2011.
 
 <!-- p. 19 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 15 -->
 
 Les contrats d’Etat à Etat du ministère de la défense et des anciens combattants (partie de la réserve n° 5 sur les comptes de 2010)
 
@@ -400,7 +393,6 @@ Les matériels livrés aux armées en 2010 mais restés en en-cours dans la comp
 \26. Dans la réserve n° 5 sur les comptes de l’Etat de 2010 (§ 296), la Cour avait constaté qu’en l’absence des pièces justificatives nécessaires à leur enregistrement, la mise en service de matériels – représentant un montant de 393 M€ et livrés par la Structure intégrée du maintien en condition opérationnelle des matériels terrestres (SIMMT) pendant l’année 2010 – n’avait pu être prise en compte dans la comptabilité de l’Etat.
 
 <!-- p. 20 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 \27. Les écritures correctives correspondant à la mise en service de ces biens ont été correctement enregistrées dans le bilan d’ouverture de l’exercice 2011, ce qui justifie la levée de ce point.
 
@@ -419,7 +411,6 @@ L’insuffisante qualité des données de l’inventaire physique du parc immobi
 \32. Cette situation faisait peser une incertitude sur la valorisation du patrimoine immobilier de l’Etat, dans la mesure où la correcte actualisation de la valeur d’inventaire des biens évalués en valeur de marché dépend de ces données.
 
 <!-- p. 21 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 17 -->
 
 \33. Suite aux travaux menés par France Domaine en 2011, ces données ont été fiabilisées de manière satisfaisante.
 
@@ -430,7 +421,6 @@ Les dépenses ultérieures sur le parc monumental (partie de la réserve n° 7 s
 \35. En 2011, la réception des éléments probants permettant de justifier le caractère non significatif de ces dépenses a permis à la Cour de lever cette incertitude, en dépit de son désaccord sur le traitement comptable appliqué à ces dépenses.
 
 <!-- p. 22 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 19 -->
 
 ### B - Réserves substantielles sur les comptes de l’Etat de 2011
 
@@ -451,7 +441,6 @@ Les dépenses ultérieures sur le parc monumental (partie de la réserve n° 7 s
 − des paragraphes non grisés explicitant ces constats.
 
 <!-- p. 23 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 21 -->
 
 #### 1 - Les systèmes d’information financière et comptable
 
@@ -474,7 +463,6 @@ Une information comptable dont la vérification est rendue difficile par les sys
 \47. Au 31 décembre 2011, le fichier de la balance générale contient plus de 36 millions d’enregistrements comptables. Près de 70 % de ces écritures transitent par des comptes de liaison et n’ont, de fait, pas d’impact sur la présentation des comptes. Ne pouvant être distinguées des autres, ces écritures complexifient l’analyse des comptes non soldés.
 
 <!-- p. 24 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 \48. Outre le grand nombre d’écritures manuelles (1,9 million) enregistrées dans l’application de comptabilité générale (CGL) au cours du seul exercice 2011 (en diminution de 16 % par rapport à 2010), les écritures négatives ne peuvent pas être automatiquement rapprochées des écritures d’origine qu’elles annulent. Cette situation conduit le certificateur à devoir effectuer un travail manuel incompatible avec les délais impartis pour ses vérifications.
 
@@ -493,7 +481,6 @@ Une information comptable dont la vérification est rendue difficile par les sys
 \55. A partir des informations disponibles dans le progiciel Hélios, les comptables enregistrent quotidiennement, au niveau déconcentré, les situations de trésorerie des collectivités territoriales et des établissements publics locaux. La comptabilisation de ces flux dans les comptes de l’Etat nécessite la ressaisie manuelle de ces informations, entraînant des risques d’erreurs.
 
 <!-- p. 25 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 23 -->
 
 \56. Au sein même du nouveau progiciel Chorus, la continuité du chemin de révision n’est pas toujours garantie. La comptabilisation manuelle de charges à payer, qui représentent un enjeu de 2 Md€, illustre cette situation : une rupture du chemin de révision comptable intervient entre les restitutions qui permettent d’évaluer les charges à payer non automatiques et les pièces enregistrées dans Chorus. Il n’est alors pas possible de remonter aux pièces justifiant les charges à payer comptabilisées, sauf à examiner un par un les dossiers de clôture gérés localement, ce qui n’est pas faisable dans des délais raisonnables et compatibles avec ceux de la mission de certification.
 
@@ -508,7 +495,6 @@ Une information comptable dont la vérification est rendue difficile par les sys
 \61. De plus, les états actuels ne sont pas tous justes, exhaustifs et performants. Aussi, n’ont-ils pas permis de répondre à tous les besoins du producteur des comptes et de la Cour. Par ailleurs, l’impossibilité de croiser certaines données dans l’infocentre de Chorus a entrainé la création de bases de données périphériques peu contrôlables.
 
 <!-- p. 26 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’inadaptation des applications informatiques à la tenue de la comptabilité générale
 
@@ -525,7 +511,6 @@ L’inadaptation des applications informatiques à la tenue de la comptabilité 
 \67. Les limites fonctionnelles du système d’information actuel nécessitent la mise en œuvre de nombreux retraitements manuels, sources de risques et d’erreurs et dont le caractère exhaustif ne peut être apprécié avec une assurance raisonnable, compte tenu notamment de la faiblesse ou de l’absence de traçabilité des contrôles opérés.
 
 <!-- p. 27 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 25 -->
 
 \68. Les données de gestion des différentes bases qui alimentent la comptabilité ne sont pas systématiquement centralisées et ne peuvent pas être utilisées comme des comptabilités auxiliaires ad hoc.
 
@@ -538,7 +523,6 @@ L’inadaptation des applications informatiques à la tenue de la comptabilité 
 \72. Les contrôles automatiques prévus dans Chorus, qui avaient été désactivés lors de la bascule complète du parc immobilier de l'Etat dans l’outil en 2009, n’ont pas été réactivés depuis. De plus, tant que le processus sous-jacent n’aura pas été refondu, la Cour sera limitée dans sa capacité à apprécier l’exhaustivité du recensement, la correcte valorisation et le caractère contrôlé ou non par l’Etat des biens du parc immobilier.
 
 <!-- p. 28 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 27 -->
 
 ##### 2 - Les dispositifs ministériels de contrôle interne et d’audit interne
 
@@ -557,7 +541,6 @@ L’inadaptation des applications informatiques à la tenue de la comptabilité 
 [^2]: 2 Décret n° 2011-775 du 28 juin 2011 relatif à l’audit interne dans l’administration.
 
 <!-- p. 29 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 \79. La levée de cette réserve formulée de manière constante par la Cour depuis 2006 suppose, notamment, que les secrétaires généraux des ministères soient en mesure de s’engager sur l’effectivité et l’efficacité des dispositifs de maîtrise des risques comptables au sein de leurs périmètres de responsabilité respectifs.
 
@@ -582,7 +565,6 @@ Le contrôle interne ministériel
 \88.  L’articulation entre la cartographie des risques et le plan d’action est satisfaisante dans la majorité des ministères.
 
 <!-- p. 30 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 29 -->
 
 \89. Cette première étape de déploiement ne s’est pas encore traduite par des avancées suffisantes au plan opérationnel.
 
@@ -599,7 +581,6 @@ Le contrôle interne ministériel
 \95. Les raisons invoquées depuis 2010 (le déploiement de Chorus et la refonte des circuits de gestion) pour expliquer ce retard sont fondées, mais ne doivent cependant pas conduire à la mise en sommeil de la dynamique de déploiement du contrôle interne, que Chorus était justement supposé renforcer.
 
 <!-- p. 31 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 \96. L’adaptation du contrôle interne au nouvel environnement qu’entraînent la réforme de l’Etat et le déploiement de Chorus, est loin d’être achevé.
 
@@ -618,7 +599,6 @@ Le contrôle interne ministériel
 [^3]: 3 Un centre de services partagés n’est pas un centre de responsabilité budgétaire mais un centre d’expertise métiers pour la traduction financière des décisions dans Chorus. Il intervient pour la mise à disposition des crédits, l’enregistrement des dépenses de titre 2 (hors rémunérations) et des dépenses afférentes aux achats et aux immobilisations, la tenue des écritures budgétaires et comptables (en dépense et en recette) et la production de restitutions à la demande.
 
 <!-- p. 32 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 31 -->
 
 \103. Il ressort de ces tests les constats suivants :
 
@@ -633,7 +613,6 @@ Le contrôle interne ministériel
 \108. L’échelle de maturité de la gestion des risques comptables développée par la DGFiP constitue un outil standardisé de diagnostic de l’efficacité du contrôle interne, reposant sur une méthodologie normée. A ce stade, son déploiement n’est intervenu qu’à titre expérimental, sur un périmètre limité. Sa généralisation doit être encouragée afin de permettre à l’ensemble des administrations de diagnostiquer les faiblesses du contrôle interne et d’y porter remède.
 
 <!-- p. 33 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 \109. L’application de gestion interne des risques (AGIR), destinée à formaliser et restituer les constats établis par les services comptables de l’Etat, est déployée depuis 2010 dans les services de l’ensemble des comptables principaux. Cependant, l’absence d’outil unique de suivi des plans de contrôle interne ne permet pas d’optimiser l’exploitation des résultats des contrôles dans le cadre d’une démarche élargie au-delà de la stricte sphère comptable. Les bénéfices qui en ont été retirés devraient conduire à l’expérimenter, pour la première fois en 2012, dans un service gestionnaire du ministère de la défense et des anciens combattants.
 
@@ -654,7 +633,6 @@ L’audit interne ministériel
 \116. De même, les relations avec le comité ministériel d’audit comptable et financier du ministère de la défense sont régies par un échange de lettres signé le 20 mai 2009 qui permet à la Cour d’exploiter un ensemble de rapports très précis, afin de fonder ses propres constats.
 
 <!-- p. 34 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 33 -->
 
 \117. A la fin de l’année 2010, des relations ont été formalisées par un échange de lettres avec la mission d’inspection générale et d’audit, structurée au sein du conseil général de l’agriculture, de l’alimentation et des espaces ruraux.
 
@@ -669,7 +647,6 @@ L’audit interne ministériel
 \122. Cet engagement n’est cependant pas suffisant à lui seul pour que la Cour puisse formaliser ses relations avec les structures d’audit concernées, au 31 décembre 2011.
 
 <!-- p. 35 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 35 -->
 
 #### 3 - Les produits régaliens
 
@@ -684,7 +661,6 @@ L’audit interne ministériel
 − un système d’information en capacité de gérer sans rupture l’information utile, et de manière conforme aux principes définis dans les normes comptables. 126. Ces conditions ne sont pas systématiquement réunies pour l’ensemble des dispositifs fiscaux en vigueur au 31 décembre 2011.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Un environnement comptable inchangé en 2011
 
@@ -705,7 +681,6 @@ Un environnement comptable inchangé en 2011
 [^4]: 4 C’est-à-dire l’impôt sur les sociétés, la taxe sur la valeur ajoutée et la taxe intérieure sur les produits pétroliers.
 
 <!-- p. 37 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 37 -->
 
 \134. Le périmètre des travaux réalisés en matière de contrôle interne exclut cependant l’ensemble des traitements automatiques gérés par les outils informatiques ainsi que les procédures d’évaluation des écritures d’inventaire, qui représentent pourtant une part significative des opérations comptables en matière de produits régaliens.
 
@@ -722,7 +697,6 @@ Un environnement comptable inchangé en 2011
 \140. De la même manière, les différences inexpliquées constatées entre le montant des créances comptabilisées et les restes à recouvrer valorisés dans les états métier, ne permettent pas de conclure à la correcte valorisation de ces créances, à l’actif du bilan de l’Etat.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 \141. Le processus de justification des comptes reste insuffisamment exhaustif, formalisé et documenté, pour permettre d’apprécier la qualité des enregistrements comptables en matière de produits régaliens.
 
@@ -743,7 +717,6 @@ Une présentation de l’incidence des dispositions fiscales dans les comptes de
 \148. Les garanties présentées par les redevables, leur permettant de surseoir au paiement de l’impôt, ne sont pas non plus évaluées de manière exhaustive. Seules celles relatives aux impositions sur rôle des particuliers sont indiquées en annexe, pour un montant de 0,4 Md€.
 
 <!-- p. 39 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 39 -->
 
 \149. Le producteur des comptes devrait analyser les dispositions fiscales en vigueur et déterminer, pour les plus significatives d’entre elles, les informations manquantes dans les comptes de l’Etat et, dans certains cas, les aménagements à réaliser dans leur conception ou leurs modalités d’application, afin d’être en capacité d’en retranscrire plus fidèlement les incidences financières.
 
@@ -760,7 +733,6 @@ Une présentation de l’incidence des dispositions fiscales dans les comptes de
 \155. Cette situation ne permet pas d’apprécier la situation des encaissements reçus des redevables et des reversements effectués au profit des attributaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 \156. L’information présentée en annexe dans le tableau des impôts et taxes affectés est insuffisante pour rendre compte de l’affectation des recettes brutes entre le budget de l’Etat et le financement des tiers attributaires.
 
@@ -773,7 +745,6 @@ Une présentation de l’incidence des dispositions fiscales dans les comptes de
 \160. Les frais d’assiette et de recouvrement n’y figurent pas en regard des taxes affectées sur lesquelles ils sont assis.
 
 <!-- p. 41 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 41 -->
 
 #### 4 - Les passifs d’intervention et autres passifs non financiers
 
@@ -796,7 +767,6 @@ Une présentation de l’incidence des dispositions fiscales dans les comptes de
 \169. Il est également amené à contracter des engagements de toute nature, dont il est nécessaire de rendre compte, pour ceux d’entre eux qui sont significatifs, dans ses comptes, en provisions pour risques ou pour charges, ou en engagements hors bilan.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 \170. En particulier, la dette garantie – qui représente un sous-ensemble des engagements hors bilan pris dans le cadre d’accords bien définis5 et dont le montant s’élève à 124 Md€ au 31 décembre 2011 – regroupe l’ensemble des engagements par lesquels l’Etat accepte de rembourser une dette contractée ou émise par un tiers, si ce dernier venait à faire défaut.
 
@@ -813,7 +783,6 @@ Une incertitude sur l’exhaustivité du recensement des passifs d’interventio
 [^5]: 5 Les engagements pris par l’Etat dans le cadre d’accords bien définis regroupent les garanties qu’il octroie conformément à l’article 34 de la LOLF, les garanties liées à des missions d’intérêt général, les garanties de passif et ses engagements dans le cadre de dispositifs de financement.
 
 <!-- p. 43 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 43 -->
 
 \175. Ce travail d’analyse, commencé depuis plusieurs exercices, a été poursuivi en 2011. Ainsi, l’administration a amélioré sa cartographie des dispositifs d’intervention et a continué de les examiner. De ce fait, le nombre de ceux ayant fait l’objet d’une analyse de sa part, le plus souvent documentée, s’élève à 332 fin 2011, contre 287 fin 2010.
 
@@ -830,7 +799,6 @@ Une incertitude sur l’exhaustivité du recensement des passifs d’interventio
 \181. En 2011, l’administration a conçu des procédures de contrôle plus ciblées sur les dispositifs à risques élevés. Néanmoins, les travaux menés par la Cour révèlent que ces procédures n’ont pas été mises en place sur l’ensemble des dispositifs qu’ils auraient dû cibler et que le taux de réponse des comptables a été très limité.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 \182. En outre, en dépit du renforcement de ces procédures, les vérifications réalisées par la Cour auprès de certains comptables sur des dispositifs risqués ont révélé, cette année encore, un taux d’erreur sur le recensement des passifs d’intervention relatifs aux dispositifs gérés par les services déconcentrés qui demeure significatif, confirmant le niveau élevé du risque de sous-évaluation.
 
@@ -849,7 +817,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 \188. L’allocation aux adultes handicapés (AAH) a été créée par la loi n° 75-534 du 30 juin 1975 afin d’assurer à ses bénéficiaires un minimum de ressources. Elle est financée par l'État et versée mensuellement par les caisses d'allocations familiales ou par la mutualité sociale agricole.
 
 <!-- p. 45 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 45 -->
 
 \189. Les charges relatives à l’AAH se sont élevées à 7,2 Md€ en 2011. Seule une provision au titre des rappels a été comptabilisée à la clôture de l’exercice 2011, pour un montant de 0,3 Md€. Une information au titre des engagements pluriannuels de l’Etat figure toutefois en annexe du compte général de l’Etat.
 
@@ -864,7 +831,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 \194. Par ailleurs, la législation en vigueur à la date d’arrêté des comptes confère une très forte probabilité à la sortie de ressources nécessaire à l’extinction de l’obligation de l’Etat. L’objectif de l’allocation étant la garantie d’un minimum de ressources aux bénéficiaires, l’Etat n’en attend pas de contrepartie au moins équivalente au sens de la norme comptable n° 12.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 \195. Enfin, l’AAH est un dispositif peu complexe, extrêmement stable dans le temps et présentant un horizon temporel permettant une évaluation fiable de la sortie de ressources.
 
@@ -883,7 +849,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 \202. Les COM apprentissage signés par l’Etat ne présentent pas de spécificité qui soit susceptible de justifier un traitement comptable différent de celui des autres conventions ou contrats pluriannuels d’objectifs et de moyens signés dans le cadre d’autres dispositifs d’intervention analogues (par exemple, l’allocation spécifique de solidarité, l’allocation équivalent retraite, les aides à la pierre, etc.),  pour lesquels des provisions pour charges sont comptabilisées dans les comptes de l’Etat au titre des restes à verser à la clôture sur leur durée restant à courir.
 
 <!-- p. 47 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 47 -->
 
 \203. Par ailleurs, la législation en vigueur à la date d’arrêté des comptes confère une forte probabilité à la sortie de ressources nécessaire à l’extinction de l’obligation de l’Etat. L’objectif du financement de ces COM apprentissage étant de favoriser la bonne insertion des jeunes sur le marché du travail, l’Etat n’en attend pas de contrepartie au moins équivalente.
 
@@ -898,7 +863,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 \208. Selon l’analyse de la Cour, l’obligation de l’Etat naît à l’égard des entreprises adaptées dès la signature des contrats d’objectifs et de moyens, en application de l’article L. 5213-19 du code du travail. Cette obligation porte sur la durée triennale des contrats. L’objectif de ce dispositif étant de favoriser l’insertion des personnes handicapées sur le marché du travail, l’Etat n’en attend pas de contrepartie au moins équivalente. La sortie de ressources peut être évaluée avec une fiabilité suffisante sur la durée pluriannuelle de l’engagement de l’Etat, à partir des données individuelles saisies par les entreprises adaptées dans l’extranet de l’ASP, auquel la DGEFP a accès.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 \209. Au 31 décembre 2011, le défaut de provisionnement des obligations de l’Etat à l’égard des entreprises adaptées au titre de l’aide forfaitaire au poste, est évalué par la Cour à 0,5 Md€.
 
@@ -911,7 +875,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 \213. Enfin, la loi de finances rectificative du 9 mars 2010 a ouvert 34,6 Md€ de crédits sur le budget de l’Etat destinés à financer sur une durée pluriannuelle des projets d’investissement relatifs à la recherche et l’innovation, appelés « investissements d’avenir ». Les fonds mobilisés dans le cadre de ce dispositif, pour une part consommable (19,6 Md€) et pour une part non consommable (15,0 Md€), sont affectés à des organismes gestionnaires, qui peuvent les reverser aux bénéficiaires finaux sous forme de subventions. Dans l’intervalle, ils alimentent le compte des dépôts des correspondants du Trésor.
 
 <!-- p. 49 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 49 -->
 
 \214. L’obligation de l’Etat naît à l’égard des bénéficiaires finaux dès lors que les conventions sont signées, celles-ci ne comportant aucune condition pouvant remettre en cause l’existence d’une obligation de l’Etat envers ceux-ci à la date de clôture.
 
@@ -928,7 +891,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 \220. Le producteur des comptes s’est engagé à déterminer, lors de la prochaine clôture, le montant de la provision sur la base de ces nouvelles hypothèses.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Une sous-évaluation des autres provisions pour risques et charges
 
@@ -947,7 +909,6 @@ Une sous-évaluation des autres provisions pour risques et charges
 \227. Les aides communautaires versées dans le cadre de la politique agricole commune (PAC) sont préfinancées par les Etats membres puis remboursées par le budget communautaire.
 
 <!-- p. 51 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 51 -->
 
 Lorsqu’elle constate des irrégularités dans leurs modalités de distribution, la Commission européenne peut procéder à une réfaction sur le remboursement qu’elle opère.
 
@@ -970,7 +931,6 @@ Lorsqu’elle constate des irrégularités dans leurs modalités de distribution
 − ainsi, la provision pour charges au titre de la récupération sur TVA sur les péages supportés entre 1996 et 2000 a été comptabilisée dans la balance d’ouverture des comptes de l’Etat de 2006, puisqu’il était très probable que la plus grande partie des entreprises concernées demanderaient à faire jouer en leur faveur le mécanisme de déduction, prévu au Code général des impôts ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 − de même, la provision pour contentieux de série liée à la demande d’une nouvelle liquidation de la pension au titre de la bonification pour enfant, avait été comptabilisée dans les comptes de l’Etat de 2008, pour l’ensemble de la population potentiellement concernée et pas uniquement pour les seules demandes déclarées de révision de pension.
 
@@ -989,7 +949,6 @@ Lorsqu’elle constate des irrégularités dans leurs modalités de distribution
 \242. Au 31 décembre 2011, les incidences financières de ce projet de destruction d’armes chimiques, datant de 2002, n’avaient toujours pas été retranscrites dans les comptes de l’Etat.
 
 <!-- p. 53 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 53 -->
 
 Les insuffisances du recensement et de l’évaluation des engagements hors- bilan
 
@@ -1010,7 +969,6 @@ Les insuffisances du recensement et de l’évaluation des engagements hors- bil
 \250. A chaque clôture, l’administration interroge les tiers ayant contracté une dette au titre de laquelle l’Etat s’est engagé à assurer le règlement du principal et/ou des intérêts en cas de défaillance de leur part.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 \251. La Cour constate que la procédure de confirmation ne garantit pas, dans sa forme actuelle, une fiabilisation suffisante du recensement opéré.
 
@@ -1031,7 +989,6 @@ Les insuffisances du recensement et de l’évaluation des engagements hors- bil
 \259. Ce tableau ne fournit, en revanche, aucune d’information précise sur la durée des engagements pris par l’Etat, l’existence ou non d’une rémunération ou le montant de l’encours de ces garanties à la date de clôture, et son évolution par rapport à la clôture précédente.
 
 <!-- p. 55 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 55 -->
 
 \260. La présentation, en annexe des comptes, du « tableau des engagements budgétaires relatifs à des opérations pour lesquelles le service fait n'est pas intervenu » ne recense pas les charges à payer pour lesquelles il n’y a pas eu d’ouverture préalable d’autorisations d’engagement.
 
@@ -1054,7 +1011,6 @@ Les insuffisances du recensement et de l’évaluation des engagements hors- bil
 \266. La Cour considère que la présentation des charges à payer dans ce tableau n’est pas exhaustive. Il en résulte un désaccord sur le montant des charges à payer à ventiler par mission et par programme.
 
 <!-- p. 56 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 57 -->
 
 #### 5 - Les actifs et passifs du ministère de la défense
 
@@ -1073,7 +1029,6 @@ Les insuffisances du recensement et de l’évaluation des engagements hors- bil
 − l’inventaire physique des aéronefs. 271. Ces avancées sont intervenues dans le contexte difficile de la réorganisation du ministère et du déploiement de Chorus. Les actions du ministère n’ont pas eu pour objet de traiter prioritairement les observations qui avaient été formulées précédemment par la Cour, qui a, en outre, rencontré des limitations importantes dans la mise en œuvre de ses vérifications. A la clôture de l’exercice 2011, des difficultés significatives demeurent.
 
 <!-- p. 57 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Un recensement des actifs et des passifs encore insuffisant
 
@@ -1092,7 +1047,6 @@ Un recensement des actifs et des passifs encore insuffisant
 [^6]: 6 Le niveau 1 correspond au déchargement du combustible nucléaire et à la vidange des circuits, le niveau 2 à la décontamination et à la destruction de tous les éléments extérieurs au réacteur nucléaire.
 
 <!-- p. 58 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 59 -->
 
 \278. Les composants « gros entretiens » (GE) et « grandes visites » (GV), comptabilisés par le ministère, représentent l’obligation de l’Etat de procéder à des dépenses ultérieures indispensables au bon fonctionnement de certains équipements de la marine et de l’armée de l’air. Or, les GE/GV n’ont toujours pas été étendus à l’ensemble des navires de la marine ayant subi une grande visite en 2011, au motif de contrats de prestations d’entretien ne permettant pas de détailler les montants des GE/GV par bien. La rédaction de procédures comptables ad hoc et un retraitement des opérations d’entretien figurant dans ces contrats devraient permettre de progresser sur ce sujet.
 
@@ -1109,7 +1063,6 @@ Un recensement des actifs et des passifs encore insuffisant
 \284. L’application hétérogène des différents taux de dépréciation par certains systèmes d’information logistiques (SIL), entraîne une incertitude sur le montant des dépréciations comptabilisées au 31 décembre 2011.
 
 <!-- p. 59 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Des anomalies significatives continuent d’affecter la valorisation des stocks et des immobilisations de la défense
 
@@ -1130,7 +1083,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 \292. Les opérations de fiabilisation opérées sur la valeur des stocks de rechanges détenus par la SIMMT n’ont fait l’objet d’aucun contrôle de supervision, au titre du contrôle interne comptable, préalablement à la clôture de l’exercice.
 
 <!-- p. 60 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 61 -->
 
 \293. La réconciliation des flux d’entrée dans les fichiers informatisés d’inventaire (FII) avec le montant des achats stockés figurant dans Chorus n’est pas assurée.
 
@@ -1153,7 +1105,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 \302. Une partie significative du montant des stocks de rechanges déclaré par les services gestionnaires n’est pas auditable.
 
 <!-- p. 61 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 \303. La valorisation d’une partie significative des biens mis à la disposition d’industriels par le ministère de la défense et des anciens combattants n’est pas non plus conforme à la norme n° 8 au 31 décembre 2011.
 
@@ -1174,7 +1125,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 \311. Cependant, des immobilisations mises en service à des dates choisies arbitrairement, figuraient au bilan de l’Etat de 2010 pour 2,8 Md€ en valeur brute et 1 Md€ en valeur nette. Après des corrections effectuées sur 2011, il demeure une incertitude à hauteur de 200 M€, qui devrait être résolue en 2012.
 
 <!-- p. 62 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 63 -->
 
 \312. Une part des immobilisations en cours et de certains matériels militaires en service, reste valorisée sur le fondement d’une méthode incompatible avec les normes comptables.
 
@@ -1189,7 +1139,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 \317. Le traitement des coûts internes lors des opérations de dépenses ultérieures immobilisables demeure hétérogène entre les services du ministère. Le Service industriel de l’aéronautique (SIAé) et le Service de la maintenance industrielle terrestre (SMITER) en tiennent compte dans la détermination des valeurs immobilisables, alors que ce n’est pas le cas de la DGA.
 
 <!-- p. 63 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 65 -->
 
 #### 6 - Les participations et les autres immobilisations financières
 
@@ -1208,7 +1157,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 \324. Il subsiste cependant des désaccords significatifs au 31 décembre 2011, concernant le périmètre et la valorisation de certaines de ses autres immobilisations financières.
 
 <!-- p. 64 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Les participations contrôlées par l’Etat
 
@@ -1227,7 +1175,6 @@ Les participations contrôlées par l’Etat
 \331. A défaut de pouvoir disposer des comptes du dernier exercice clos, certaines entités contrôlées sont valorisées dans les comptes de l’Etat sur la base de leurs comptes de l’exercice précédent. Ainsi, au 31 décembre 2011, 143 entités contrôlées, évaluées pour un montant de 11 Md€, soit 9 % de la valeur totale des entités contrôlées à cette date, ont été valorisées sur la base des comptes clos au 31 décembre 2010.
 
 <!-- p. 65 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 67 -->
 
 \332. De même, un nombre important d’entités contrôlées sont également valorisées sur la base de comptes provisoires et, le plus souvent, non encore audités par leurs commissaires aux comptes.
 
@@ -1246,7 +1193,6 @@ Les participations contrôlées par l’Etat
 \339. Les comptes de nombreuses universités scientifiques font l’objet de réserves de la part des commissaires aux comptes, en raison du traitement comptable retenu concernant les contrats de recherche pluriannuels qu’elles concluent avec des tiers, et qui consistent, le plus souvent, dans le financement et la réalisation de travaux à caractère scientifique et technique, en partenariat avec un ou plusieurs industriels.
 
 <!-- p. 66 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 \340. Les établissements de recherche hors universités sont également concernés : les commissaires aux comptes d’établissements comme le Centre national de la recherche scientifique (CNRS) et l’Institut national de la santé et de la recherche médicale (INSERM) relèvent des anomalies significatives dans leurs comptes clos au 31 décembre 2011, au titre des contrats de recherche qu’ils ont conclus.
 
@@ -1263,7 +1209,6 @@ Les participations contrôlées par l’Etat
 − une incertitude pèse sur l’exhaustivité et la réalité du recensement effectué par certains établissements ;
 
 <!-- p. 67 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 69 -->
 
 − la qualité des évaluations effectuées n’est pas toujours satisfaisante ;
 
@@ -1280,7 +1225,6 @@ Les participations contrôlées par l’Etat
 [^7]: 7 Un composant est un élément d’une immobilisation qui a une utilisation différente ou procure des avantages économiques selon un rythme différent de celui de l’immobilisation dans son ensemble. Il doit donc être identifié et comptabilisé de manière séparée dès l’acquisition de l’actif.
 
 <!-- p. 68 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 \350. Les instructions relatives aux passifs sont, également, toujours insuffisamment respectées dans les comptes d’une part significative des opérateurs au 31 décembre 2011.
 
@@ -1303,7 +1247,6 @@ Les participations contrôlées par l’Etat
 \359. Enfin, cette procédure n’a toujours pas été étendue aux participations contrôlées hors opérateurs, pour lesquelles il n’est pas possible de se prononcer au 31 décembre 2011.
 
 <!-- p. 69 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 71 -->
 
 Les participations non contrôlées par l’Etat et les autres immobilisations financières
 
@@ -1320,7 +1263,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 \365. Le choix fait par l’administration conduit à sous-évaluer de manière significative la valeur des EPS dans les comptes de l’Etat au 31 décembre 2011 – puisque leur classement en entités contrôlées aurait conduit à les valoriser à partir de leurs derniers comptes annuels disponibles, pour un montant d’environ 24 Md€ à cette date (selon une estimation du producteur des comptes).
 
 <!-- p. 70 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 \366. Bien que les comptes clos au 31 décembre 2005 de la section générale de la Caisse des dépôts et consignations – qui avaient servi à sa valorisation initiale dans les comptes de l’Etat de 2006 – aient été retraités depuis en normes IAS-IFRS, conduisant à une revalorisation de 7,6 Md€, aucune modification de sa valeur historique n’est intervenue dans les comptes de l’Etat au 31 décembre 2011.
 
@@ -1339,7 +1281,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 \373. Conformément aux normes en vigueur, il appartient au producteur des comptes de vérifier, à chaque clôture, si le critère de restriction au contrôle est toujours applicable. Cette vérification aurait été d’autant plus justifiée à la clôture des comptes de 2011 que la Caisse des dépôts a été mobilisée tout au long de l’année dans d’importantes opérations à caractère économique et bancaire.
 
 <!-- p. 71 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 73 -->
 
 \374. Par ailleurs, depuis 2008, la section du Fonds d’épargne est intégrée dans les comptes de l’Etat indistinctement avec la section générale de la Caisse des dépôts et consignations, formant une unique participation d’une valeur totale de 24,5 Md€.
 
@@ -1360,7 +1301,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 \382. Enfin, au-delà d’une comptabilisation « sur une seule ligne » de certains fonds lorsqu’ils répondent à la définition d’une entité ad hoc, d’autres fonds devraient être intégrés « ligne à ligne » dans les comptes de l’Etat. Tel est le cas du Fonds pour la modernisation des établissements de santé publics et privés
 
 <!-- p. 72 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 (FMESPP), qui ne détient pas de personnalité morale et dont l’ensemble des décisions de gestion sont prises par l’Etat.
 
@@ -1383,7 +1323,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 \391. Les interventions additionnelles de l’Etat en faveur des pays pauvres très endettés s’effectuent dans le cadre de contrats dits « de désendettement et de développement » (C2D). Au titre de ce mécanisme, le pays bénéficiaire continue d’honorer sa dette à l’égard de l’Etat, mais ce dernier s’engage en contrepartie à lui reverser un don d’un montant équivalent pour financer des programmes de lutte contre la pauvreté.
 
 <!-- p. 73 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 75 -->
 
 \392. Les C2D ne sont toujours pas comptabilisés conformément à leur nature dans les comptes de l'Etat. Le traitement retenu par le producteur des comptes consiste à déprécier la créance que l’Etat détient sur le pays tiers, dont il considère que la dette est annulée.
 
@@ -1402,7 +1341,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 \399. A défaut, aucune information n’est donnée en annexe pour permettre d’apprécier correctement la situation financière réelle de ces organismes et leur besoin de financement au 31 décembre 2011.
 
 <!-- p. 74 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 77 -->
 
 #### 7 - Le patrimoine immobilier
 
@@ -1421,7 +1359,6 @@ Le recensement du patrimoine immobilier
 \405. Ces applications ministérielles sont utilisées de manière privilégiée par les gestionnaires car ils les jugent plus adaptées à la gestion courante de leur parc.
 
 <!-- p. 75 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 \406. Il est indispensable de les mettre en cohérence complète, à chaque clôture, avec l’inventaire comptable tenu dans Chorus RE-FX, pour assurer l’exhaustivité du recensement du parc immobilier dans les comptes de l’Etat.
 
@@ -1436,7 +1373,6 @@ Le recensement du patrimoine immobilier
 \411. Au 31 décembre 2011, ces informations essentielles ne sont pas disponibles pour 10,4 % de la valeur totale du parc immobilier enregistré dans Chorus RE-FX. Pour les autres biens, en raison de l’insuffisante qualité des données disponibles, des analyses complexes demeurent nécessaires pour établir l’existence d’un contrôle de l’Etat. Par ailleurs, la fiabilisation inachevée du parc immobilier des participations contrôlées par l’Etat est également source d’incertitude pour son propre parc, puisque certains biens immobiliers qu’ils inscrivent à l’actif de leur bilan devraient, en réalité, figurer à celui de l’Etat et inversement.
 
 <!-- p. 76 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 79 -->
 
 La valorisation du parc immobilier
 
@@ -1455,7 +1391,6 @@ La valorisation du parc immobilier
 \418. Compte tenu du fait qu’une part significative des évaluations sur place intervient à une date très éloignée au cours de l’exercice de celle de l’arrêté des comptes de l’Etat, le producteur des comptes devrait, au moins pour les biens immobiliers les plus significatifs parmi ceux concernés, rassembler les éléments probants nécessaires pour justifier de ne pas réaliser une nouvelle évaluation sur place (par exemple, l’absence d’évolution du marché immobilier ou de changement significatif dans la structure du bien). Cela n’a pas été le cas pour l’arrêté des comptes de l’Etat de 2011.
 
 <!-- p. 77 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 \419. La méthode de l’actualisation, qui concerne des biens représentant 68 % de la valeur totale du parc au 31 décembre 2011, s’appuie sur des coefficients trop peu nombreux pour tenir compte des évolutions locales du marché immobilier et de la diversité du patrimoine immobilier de l’Etat.
 
@@ -1474,7 +1409,6 @@ La valorisation du parc immobilier
 \426. Le coefficient d’évolution des prix n’a, en outre, pas varié depuis 2006 pour ces biens.
 
 <!-- p. 78 -->
-<!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 81 -->
 
 \427. Le parc immobilier spécifique, qui représente 25 % de la valeur totale du parc immobilier au 31 décembre 2011, est, dans certains cas, évalué en valeur de marché, alors même que celle-ci n’est pas directement observable, ou, dans d’autres cas, à l’euro symbolique alors même que les biens concernés ont un potentiel de service et une valeur mesurables.
 
@@ -1507,7 +1441,6 @@ La valorisation du parc immobilier
 \438. La Cour a disposé le 29 février 2012 au soir d’une première balance stabilisée exploitable, lui laissant 30 jours francs (contre 31 jours francs pour 2010) pour mener ses vérifications finales sur les comptes et demander leur modification le cas échéant, alors qu’elles exigent pourtant la mise en œuvre de procédures lourdes de réception et de traitement des données comptables et de pièces justificatives produites dans l’ensemble des services de l’Etat.
 
 <!-- p. 80 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 \439. Plusieurs sujets, nouveaux ou déjà suivis, ont donné lieu, cette année, à vérification, parmi lesquels la réforme de la taxe professionnelle, le prêt à la Grèce et la mise en place du Fonds européen de stabilité financière, le plan relatif aux investissements d’avenir, la comptabilisation des hôpitaux dans les comptes de l’Etat, le classement dans ses comptes de la Caisse des dépôts et consignations, le traitement comptable de dispositifs de pension ou d’indemnisation spécifiques à la charge de l’Etat, etc.
 
@@ -1538,7 +1471,6 @@ COMPTE RENDU DES VERIFICATIONS 85
 \447. Des tests ont ainsi été conduits sur certains processus clés – relatifs aux interventions de l’Etat, à la solde des militaires, à la commande publique, aux infrastructures routières non concédées, aux acquisitions de véhicules neufs, aux immobilisations et stocks à caractère militaire, au parc immobilier, aux refus d’apurement communautaire en matière de dépenses agricoles communes, aux provisions pour litiges – pour évaluer le degré de maturité des contrôles internes ministériels.
 
 <!-- p. 82 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 \448. Le ministère de l’économie, des finances et de l’industrie et celui du budget, des comptes publics et de la réforme de l’Etat ont, en outre, fait l’objet de vérifications appropriées pour les procédures qui sont de leur seul ressort (dette financière et instruments financiers à terme, trésorerie, participations non contrôlées et autres immobilisations financières, garanties données par l’Etat).
 
@@ -1591,7 +1523,6 @@ COMPTE RENDU DES VERIFICATIONS 89
 \460. Des analyses informatisées de données ont porté sur le recensement et la valorisation du parc immobilier dans le module RE-FX de Chorus, ainsi que sur les réconciliations entre les données budgétaires, de paye (applications PAY et ETR), des pensions (PEZ) et de dépense (Chorus) avec celles de comptabilité générale (application CGL). Celles réalisées sur les données de Chorus ont eu pour objectif de valider le correct déversement des écritures comptables dans la comptabilité générale (CGL), de tester la valorisation des charges à payer, d’identifier les écritures saisies postérieurement à la clôture des comptes.
 
 <!-- p. 85 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 \461. Les données issues de la comptabilité générale ont également fait l’objet d’analyse informatisées, conduites en collaboration avec la Mission doctrine comptable et contrôle interne comptable (MDCCIC) de la DGFiP, sur la totalité des comptes de gestion des postes comptables centralisateurs. L’objectif de ces travaux a consisté à collecter des éléments probants permettant d'obtenir une assurance raisonnable quant à la qualité et à l'intégrité de l'information issue de l'application CGL.
 
@@ -1626,7 +1557,6 @@ qu’il supporte au titre de l’allocation aux adultes handicapés (AAH) et des
 \472. L’incidence des 50 observations qui ont entraîné une modification satisfaisante des comptes est la suivante :
 
 <!-- p. 87 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p087-t191 pages=87 -->
 | En Md€ | Incidence des corrections comptabilisées › Amélioration | Incidence des corrections comptabilisées › Dégradation | Incidence des corrections comptabilisées › Net |
@@ -1655,7 +1585,6 @@ Seuls le bilan, le compte de résultat et le tableau des flux de trésorerie son
 Le compte général de l’Etat, arrêté par le ministre du budget, des comptes publics et de la réforme de l’Etat le 10 mai 2012, est joint au projet de loi portant règlement définitif du budget de 2011, avec le présent acte de certification.
 
 <!-- p. 89 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- tableau id=p089-t267 pages=89 -->
 - **Titre** : Le bilan au 31 décembre 2011
@@ -1762,7 +1691,6 @@ ANNEXE – ÉTATS FINANCIERS DE L’ETAT DE 2011 95
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 <!-- tableau id=p091-t282 pages=91 -->
 - **Titre** : Le compte de résultat de 2011 : tableau des produits régaliens nets et tableau de détermination du solde des opérations de l’exercice

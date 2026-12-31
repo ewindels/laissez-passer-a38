@@ -73,7 +73,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 S’agissant de l’acte de certification, les vérifications sont confiées à une
 
@@ -98,7 +97,6 @@ Le rapport a été arrêté au vu du projet communiqué au préalable au ministr
 Ont participé au délibéré : M. Moscovici, Premier président, MM. Morin, Andréani, Terrien, Mme Podeur, MM. Charpy, Gautier, Mme Camby, présidents de chambre, M. Briet, Mme Moati, présidents de chambre maintenus en activité, MM. Perrot,  Barbé, Bertucci, Tournier, Mme Darragon, MM. Courtois, Lefebvre, Martin, Ténier, Lair, Mme Trupin,    MM. Guibert,  Guaino,   Mme Carrère-Gée,  MM. Urgin, Ory-Lavollée, Antoine, Mousson, Guéroult, Mme Bouygard, MM. Feller, Frentz, Clément, Le Mer, Rousselot, Laboureix, Geoffroy, Glimet, Mmes Latare, Dardayrol, MM. Perrin, Rabaté, de la Guéronnière, Albertini, Guillot, Berthomier, Potton, Mme de Coincy, Périn, MM. Miller, Saudubray, Rolland, Cabourdin, Chatelain, Mmes Bouzanne des Mazery, Soussia, MM. Basset, Fulachier, Soubeyran, Mmes Coudurier, Faugère, M. Appia, Mmes Fontaine, Gravière-Troadec, MM. Homé, Drouet, de Combles de Nayves, Samaran, Dubois, Chailland, Mmes Toraille, Latournarie-Willems, MM. Kruger, Giannesini, Mmes Hamayon, Mondoloni, M. Bouvard, Mme Riou-Canals, MM. Levionnois, Lejeune, Vught, Mme Pailot-Bonnetat, MM. Feltesse, Sciacaluga, Mme de Mazières, MM. Sitbon, Montarnal, Boullanger, Seiller,  Mme Mercereau, MM. Courson, Michelet, Duguépéroux, Colin de Verdière, Mme Deletang, M. Savy, Mme Lignot-Leloup, MM. Thomas, Le Goff, Tricaud, Lion, Berger, Burckel, Fourrier, Delmas, Turenne, conseillers maîtres, MM. Collin, Guégano, Guéné, Bouvier, Mmes Prost, Reynier, MM. Baert, Pelé, conseillers maître en service extraordinaire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Ont été entendus :
 
@@ -161,7 +159,6 @@ Le 5° de son article 58 a confié à la Cour des comptes la mission de certifie
 La loi constitutionnelle du 23 juillet 2008 a introduit ce principe de sincérité des comptes dans l’article 47-2 de la Constitution et l’a étendu à l’ensemble des administrations publiques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### L’objet de la certification
 
@@ -198,7 +195,6 @@ Le compte général de l’État est accompagné d’un rapport de présentation
 L’audit des comptes de l’État de l’exercice 2020 s’inscrit dans un contexte fortement marqué par la crise sanitaire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’état d’urgence sanitaire, entré en vigueur le 24 mars 2020, la succession des deux périodes de confinement au printemps et à l’automne, puis l’instauration du couvre-feu ont profondément affecté la situation économique et sociale du pays. Ces événements ont eu une incidence forte et immédiate sur le résultat de l’exercice comptable et, de manière certaine ou potentielle, sur la situation patrimoniale de l’État.
 
@@ -241,7 +237,6 @@ Malgré ce contexte, la date de l’arrêté des comptes de l’État a été de
 À l’issue de l’audit des comptes de 2020, un nombre limité de constats significatifs portés sur les comptes de l’État peut être levé. Cette situation s’explique notamment par le fait que l’administration a, logiquement, mobilisé l’essentiel de ses moyens sur d’autres priorités en lien avec la gestion de la crise sanitaire ou avec le nouvel avancement du calendrier.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La crise sanitaire a par ailleurs eu pour effet de ralentir d’importants travaux normatifs engagés en 2019, au sein du Conseil de normalisation des comptes publics (CNoCP). Le bon aboutissement de ces travaux, notamment sur les immobilisations corporelles de l’État (norme n° 6), est de nature à permettre de remédier à plusieurs anomalies qui affectent la fiabilité des comptes.
 
@@ -284,7 +279,6 @@ Il est, dès lors, plus que jamais indispensable, dans le contexte actuel, que l
 [^2]: 2 Chaque paragraphe grisé correspond à un constat d’audit, c’est-à-dire à une anomalie ou une incertitude relevée dans les comptes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 \6. Sans relever d’anomalie dans les comptes ni au regard de la norme, la Cour attire par ailleurs l’attention sur un point particulier relatif à la compréhension des états financiers : les primes et décotes sur les obligations assimilables du Trésor émises par l’État, présentées parmi les créances et les dettes non financières conformément aux dispositions des normes comptables en vigueur, revêtent en réalité le caractère de créances et de dettes financières (soit 7 Md€ et 105 Md€ respectivement au 31 décembre 2020), comme le précise d’ailleurs l’annexe aux comptes de l’État.
 
@@ -311,7 +305,6 @@ Il est, dès lors, plus que jamais indispensable, dans le contexte actuel, que l
 - à la Gendarmerie nationale, où la maturité du contrôle interne a permis de fiabiliser les éléments de paie saisis, grâce notamment à l’utilisation de l'application Agorha Solde ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - au ministère de la justice, où plusieurs actions, parmi lesquelles la mise en œuvre d’un référentiel de contrôle interne comptable, ont conduit à améliorer le contrôle des rémunérations et, dès lors, la fiabilité des données de paie enregistrées (§ 104).
 
@@ -352,7 +345,6 @@ LA POSITION SUR LES COMPTES DE L’EXERCICE
 [^3]: 3 Les vérifications menées sur les comptes de l’exercice 2020 ont abouti à plusieurs demandes de correction. L’incidence globale de celles qui n’ont pas été prises en compte figure au § 16 ci-après. D’autres demandes de modification ont, en revanche, été prises en compte (évoquées notamment aux § 142 et 151).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 1 - Réserve n° 1 - Les limites générales dans l’étendue des vérifications
 
@@ -385,7 +377,6 @@ sources d’erreurs potentielles. Pour prévenir leur survenance, des contrôles
 \27. Par ailleurs, des informations essentielles pour assurer la traçabilité de certains flux et leur correcte présentation dans les comptes ne sont toujours pas renseignées dans Chorus de manière automatisée. C'est le cas, par exemple, des données nécessaires pour connaître la nature des impositions et taxes affectées à des tiers, ainsi que l'identité de ces derniers.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 \28. La complexité des modalités de transfert dans Chorus des écritures comptables produites en amont par d’autres applications ne permet pas à la Cour de se prononcer avec une assurance raisonnable sur la fiabilité des enregistrements comptables en fin d’exercice.
 
@@ -424,7 +415,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 \35. Le nouveau cadre de référence interministériel du contrôle interne financier, défini par l’arrêté du 18 décembre 2018, rend possible une meilleure intégration des outils, méthodes et processus qui concourent à la fiabilisation des comptabilités générale et budgétaire. De nouveau en 2020, plusieurs ministères ont réalisé ou engagé, en dépit du contexte sanitaire, l’adaptation de leurs dispositifs de maîtrise des risques dans le sens d'une plus grande cohérence.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 \36. De fait, la démarche de maîtrise des risques, qui fait généralement l’objet d’une plus forte implication de la hiérarchie, notamment pour la validation des cartes des processus et des risques, a connu certaines avancées notables :
 
@@ -457,7 +447,6 @@ Si certains ministères (éducation nationale, intérieur, justice) sont dans l�
 [^5]: 5 Il s’agit de l’application de gestion interne des risques (Agir).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 \39. En dépit des enjeux, aucun bilan d'ensemble n'est encore disponible sur les risques induits par les mesures dérogatoires liées à la crise, ni sur ceux qui s'attachent à la mise en œuvre des dispositifs de soutien ou de relance. Il convient que la priorité soit donnée à la connaissance des niveaux de risques affectant les principaux processus et à la mesure de l'effectivité et de l'efficacité des contrôles mis en œuvre.
 
@@ -518,7 +507,6 @@ Or, les systèmes d’information logistique de ce service gestionnaire de biens
 \55. Par ailleurs, dans l’attente de la mise en service d’un système d’information logistique unique et complet (Brasidas), dont l’échéance est encore éloignée s’agissant de son module de comptabilité, la DMAé est contrainte de maintenir un grand nombre d’applications informatiques anciennes et hétérogènes. L’absence d’interfaçage de ces applications avec Chorus oblige, pour comptabiliser les stocks, à extraire de nombreux fichiers d’inventaire et à consolider, à l’aide d’un simple tableur, un volume de données très important. Ces opérations manuelles présentent des risques élevés d’erreurs, de nature à affecter l’exhaustivité et l’évaluation des stocks comptabilisés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Or, les contrôles effectués par le niveau central de la DMAé, complétés par ceux de la direction des affaires financières et du contrôleur budgétaire et comptable ministériel (CBCM), offrent une assurance encore insuffisante sur la fiabilité des données des fichiers d’inventaire. En outre, aucun rapprochement de bout en bout, c’est-à-dire depuis les systèmes d’information logistique locaux et centraux jusqu’à l’enregistrement du montant des achats stockés dans Chorus, n’est réalisé sur la chaîne de production de cette information comptable. La réconciliation de ces deux séries d’informations est d’autant moins assurée qu’il n’est toujours pas possible d’identifier, parmi les flux d’entrée et de sortie de biens de l’exercice, les transferts internes au ministère afin de corriger en conséquence le montant des mouvements de stocks enregistrés.
 
@@ -553,7 +541,6 @@ Leur comptabilisation est effectuée à partir des appels de fonds réalisés su
 \65. En outre, le ministère doit procéder, à intervalles programmés, à des « gros entretiens » et à des « grandes visites » pour assurer le bon fonctionnement des équipements les plus importants des armées, comme les bâtiments de la marine ou les flottes d’aéronefs. Les charges significatives liées à ces opérations ne sont aujourd’hui comptabilisées qu’au moment où ces travaux sont facturés, alors que la norme comptable relative aux passifs non financiers (n° 12) prévoit leur étalement sur toute la durée d’utilisation des biens concernés avec l’inscription d’une provision pour charges.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### Les infrastructures civiles et militaires
 
@@ -596,7 +583,6 @@ l’administration retient une règle, raisonnable compte tenu de l’importance
 \74. Par ailleurs, pour ce qui les concerne, les sites militaires sont pour la plupart composés de bâtiments aux caractéristiques atypiques en raison même des missions de défense auxquelles ils contribuent, et dont la nature et l'état peuvent présenter d'importantes disparités. Or, dès lors qu’il n’existe pas de transaction comparable pour un même usage du bien sur le marché immobilier propre à servir de référence, il en résulte une incertitude sur la fiabilité de la valeur comptabilisée.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 \75. En outre, la présentation du parc immobilier dans l'annexe des comptes de l’État ne permet pas d'identifier la part des biens qui, le cas échéant, ne pourraient pas être cédés à des conditions normales de marché en raison de la situation particulière dans laquelle ils se trouvent. C'est par exemple le cas :
 
@@ -635,7 +621,6 @@ De surcroît, un correct provisionnement des charges de dépollution du ministè
 \81. Par ailleurs, les bâtiments contrôlés par l’État et exposés au risque d’amiante ne sont pas correctement recensés, faute pour les administrations de retenir des périmètres homogènes. La Cour n’est, dès lors, toujours pas en mesure de se prononcer sur le caractère exhaustif des provisions constituées fin 2020 au titre des coûts de désamiantage (33 M€). Les travaux récemment engagés pour mettre en place un outil destiné à améliorer le recensement par les ministères des sites concernés devront permettre de fiabiliser le calcul de la provision.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 3 - Réserve n° 3 - Les anomalies relatives aux immobilisations financières
 
@@ -676,7 +661,6 @@ En l’absence, selon le cas, de retraitement des comptes des principales entit�
 [^6]: 6 Parmi lesquelles la société l’EPIC BPI (24,7 Md€), la société de gestion de participation aéronautiques (3,5 Md€) et la caisse centrale de réassurance (2,4 Md€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - dans le cas de 382 entités d’une valeur totale de 24,5 Md€, dont les comptes ne sont pas soumis à une certification et qui n’ont pas fait l’objet d’un audit interne récent, aucune information probante n’est disponible.
 
@@ -719,7 +703,6 @@ La fusion par voie d'absorption de la société anonyme Bpifrance par sa filiale
 Or, les comptes de l’État ne font toujours pas mention de cet engagement hors bilan explicite, ni de l’encours de la garantie sur laquelle il porte et qui s’établit, fin 2020, à 42,3 Md€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### Les autres immobilisations financières
 
@@ -760,7 +743,6 @@ II - LES MOTIVATIONS DETAILLEES DE LA POSITION 43
 [^8]: 8 En équivalents temps plein.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 (SIRH) modernes et plus performants, reliés au calculateur Pay9, lui-même raccordé à Chorus. Les ministères de l’éducation nationale et des armées utilisent encore, quant à eux, leurs anciens SIRH. Le premier a interrompu le développement du projet Sirhen10 en juillet 2018, et le second a privilégié le déploiement de son application de calcul de paie Source Solde en remplacement de Louvois.
 
@@ -801,7 +783,6 @@ mise à jour de la documentation, en particulier du guide de contrôle de la pai
 En ce qui concerne ces derniers, une dette de 2,9 Md€ aurait dû être comptabilisée fin 2020 au titre de la dotation de compensation de la réforme de la taxe professionnelle, le caractère annuel du versement et son montant étant fixés par la loi.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 \115.  L’insuffisance des moyens de maîtrise des risques de certains dispositifs d’intervention gérés par le régime général de sécurité sociale crée un risque important d’erreurs dans les comptes de l’État.
 
@@ -844,7 +825,6 @@ n’ont fait l’objet d’aucun plan de contrôle.
 [^12]: 12 Notamment pour la part correspondant au prélèvement à la source.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 \123. Cette situation fait courir un risque élevé d’erreurs dans les comptes et nécessite un contrôle interne renforcé tant à l’égard des traitements mis en œuvre que des données qui en sont l’objet. Elle rend aussi indispensables l’analyse et la justification des enregistrements comptables qui en résultent. Or, en dépit des efforts engagés depuis plusieurs exercices pour décrire les processus de la gestion fiscale et les référentiels de contrôle associés (organigrammes fonctionnels, guides de procédure, référentiels), le contrôle interne n’intègre toujours pas l’ensemble des traitements automatisés et des procédures d’évaluation des écritures de fin d’exercice.
 
@@ -891,7 +871,6 @@ Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 
 \136. Les vérifications intermédiaires se sont déroulées de juin à novembre 2020, principalement au sein des dix-sept ministères (au sens de la loi de finances initiale pour 2020). Elles ont eu pour objet d’évaluer le risque d’erreurs significatives dans les comptes, notamment en appréciant l’efficacité des dispositifs de contrôle interne et la correcte application des procédures comptables. Cette évaluation a permis par la suite d’adapter l’intensité des vérifications finales sur les comptes.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 \137. Les vérifications relatives à la démarche de maîtrise des risques des ministères ont notamment porté sur le pilotage du contrôle interne et les moyens mis en œuvre pour en évaluer l’efficacité, parmi lesquels en particulier la fonction d’audit interne.
 
@@ -966,7 +945,6 @@ D’autres, en lien avec la crise sanitaire, ont fait l’objet de contrôles ap
 - l’évaluation de certains passifs d’intervention ainsi que de plusieurs autres provisions pour risques et charges et engagements hors bilan.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 \141. Afin d’apprécier l'organisation du système comptable et financier et la fiabilité des comptes des entités contrôlées par l'État, la Cour s'est appuyée sur les rapports des commissaires aux comptes de ces entités lorsqu’ils étaient disponibles, ainsi que sur les rapports des audits réalisés par la mission risques et audits (MRA) de la DGFiP et par le contrôle général économique et financier (CGefi).
 
@@ -1009,7 +987,6 @@ III - LE COMPTE-RENDU DES VERIFICATIONS
 [^13]: 13 Ministère de l’agriculture et de l’alimentation (MAA) ; ministère de l’économie et des finances (MEF), devenu en cours d’exercice ministère de l’économie, des finances et de la relance (MEFR) ; ministère de l’éducation nationale, de la jeunesse et des sports (MENJS)– ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) ; ministère de la transition écologique, de la cohésion des territoires et des relations avec les collectivités territoriales, ministère de la mer (MTE) et ministère de la justice (MJ).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 \146. Les vérifications réalisées ont été définies par référence aux assertions d’audit14 relatives aux flux d'opérations, aux soldes des comptes en fin de période 15 ainsi qu'à leur présentation et aux informations fournies dans les états financiers16. Elles ont notamment consisté en des tests portant sur le détail des opérations et des soldes, et des revues analytiques visant à comparer l’évolution des données comptables par rapport au précédent exercice. Elles ont aussi eu pour objet de vérifier la correcte réconciliation des enregistrements en comptabilité avec les données de certaines applications dont sont issues les opérations comptabilisées, notamment celles relatives à la paie et à la gestion des impôts.
 
@@ -1054,7 +1031,6 @@ D’autres sujets à enjeux directement liés aux incidences de la crise sanitai
 - l’estimation du risque d’appel au titre du prêt garanti par l’État (PGE) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 - la présentation des incidences de la crise sanitaire dans la note de l’annexe consacrée aux faits caractéristiques de l’exercice.
 
@@ -1095,7 +1071,6 @@ Annexe n° 1 : les comptes de l’exercice 2020 (hors notes annexes) ...........
 2006 à 2020 ..........................................................................67 Annexe n° 3 : normes d’audit qui n’ont pas trouvé à s’appliquer ................69
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ### Annexe n° 1 : les comptes de l’exercice 2020 (hors notes annexes)
 
@@ -1182,7 +1157,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t187 pages=64 -->
 - **Titre** : Note 2020 2019 retraité* Variation
@@ -1263,7 +1237,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t176 pages=66 -->
 | ENGAGEMENTS RECUS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * |  | ENGAGEMENTS RECUS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * | ENGAGEMENTS RECUS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * |
@@ -1381,7 +1354,6 @@ civils
 publics n° Réserves sur les comptes
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Réserves sur les comptes
 

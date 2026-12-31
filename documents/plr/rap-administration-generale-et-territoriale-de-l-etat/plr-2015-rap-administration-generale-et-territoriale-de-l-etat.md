@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Administration générale et territoriale de l'État
 
@@ -112,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -145,7 +142,6 @@ En 2015, les échéances électorales ont été nombreuses, avec les élections 
 - le maintien de la qualité des prestations réalisées au profit des directions et services du ministère en améliorant l’efficience de la gestion des moyens dont ils disposent et la maîtrise du coût des fonctions support.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Administration générale et territoriale de l'État Mission 9 -->
 
 Cela s’est traduit par :
 
@@ -178,7 +174,6 @@ Cela s’est traduit par :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -218,7 +213,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -268,7 +262,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -330,10 +323,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ## ANALYSE DES COÛTS
 
@@ -354,7 +345,6 @@ Les programmes de la mission « Administration générale et territoriale de l�
 Pour mener à bien les politiques publiques qui lui incombent en matière d’organisation des élections ainsi que les missions qu’exerce le ministère de l’intérieur dans le cadre de la vie associative et cultuelle, le programme 232 « Vie politique, cultuelle et associative » nécessite la participation active des fonctions support des programmes 307 « Administration territoriale » et 216 « Conduite et pilotage des politiques de l’intérieur ». Il bénéficie à ce titre d’un déversement de crédits en provenance de ces programmes.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 Administration générale et territoriale de l'État ANALYSE DES COÛTS Mission 15 -->
 
 Le programme 307 procède à un déversement sur le programme 232 concernant les crédits dépensés dans le cadre de l’organisation des élections (masse salariale et fonctionnement des bureaux des élections au sein des préfectures).
 
@@ -371,7 +361,6 @@ Le montant total des dépenses complètes de la mission « Administration géné
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration générale et territoriale de l'État Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -416,7 +405,6 @@ Le programme 216 est à l’origine de déversements de crédits ventilés, sauf
 - la mission « Outre-mer » : programmes 123 et 138 ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Administration générale et territoriale de l'État ANALYSE DES COÛTS Mission 17 -->
 
 \5. un déversement de crédits relatifs au pôle de renseignements portés par l’action 05 précitée et affectés à 100 % sur l’action 01 « Ordre public et protection de la souveraineté » du programme 176 « Police nationale » ; 6. un déversement de crédits relatifs au siège de la direction générale de la gendarmerie nationale à Issy-les-Moulineaux provenant de l’action 05 précitée vers le programme 152 « Gendarmerie nationale » ; 7. un déversement de crédits relatifs aux volets « Contentieux » et « Protection fonctionnelle » de l’action 06 « Affaires juridiques et contentieuses » répartis sur la base d’un pourcentage du total des crédits, vers l'ensemble des missions du ministère de l'intérieur ainsi que la mission  « Outre-mer » ; 8. un déversement des crédits de titre 2 inscrits à l’action 08 « Immigration, asile et intégration » (agents de la direction générale des étrangers en France) vers les programmes 303 « Immigration et asile » et 104 « Intégration et accès à la nationalité française » relevant de la mission « Immigration, asile et intégration » répartis en fonction des ETPT directs par action ; 9. un déversement des crédits de titre 2 de l’action 09 « Sécurité et éducation routières » (agents de la délégation de la sécurité et de circulation routières) vers le programme 207 « Sécurité et éducation routières » relevant de la mission « Sécurités » répartis en fonction des ETPT « cibles », sur la base du dernier bilan annuel d’activités issus du système d’agrégation en ligne du suivi d’activité. Par ailleurs, le programme 216 est à l’origine de deux déversements correspondant aux affectations directes de crédits de titre 2 inscrits à l’action 01 « État-major et services centraux » :
 
@@ -443,7 +431,6 @@ De manière générale sur l’ensemble de la mission, les écarts observés ent
 Sur le programme 307 « Administration territoriale de l’État », la surconsommation s’explique par des ressources supplémentaires obtenues au titre de fonds de concours et d’attribution de produits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration générale et territoriale de l'État Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p018-t163 pages=18 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -491,7 +478,6 @@ Sur le programme 307 « Administration territoriale de l’État », la surconso
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Administration générale et territoriale de l'État ANALYSE DES COÛTS Mission 19 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -540,7 +526,6 @@ Le programme 216 comprend :
 - des acquisitions d’immobilisation comptabilisées pour 10,6 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 307 -->
 
 # Administration territoriale
 
@@ -559,7 +544,6 @@ Le programme 216 comprend :
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -596,7 +580,6 @@ Objet d’importantes réformes depuis plusieurs années, le programme « Admini
 Dans le contexte de maîtrise des dépenses publiques et de poursuite des réformes structurantes, la performance des préfectures et des sous-préfectures est satisfaisante. Ainsi, 7 des 11 indicateurs retraçant les 5 objectifs majeurs du programme révèlent une cible atteinte ou quasiment atteinte.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Administration territoriale Programme n° 307 23 -->
 
 En matière de sécurité nationale, les objectifs sont globalement atteints :
 
@@ -621,7 +604,6 @@ En matière de coordination interministérielle (délai d’instruction des doss
 - La forte implication de l’ensemble des préfectures dans la démarche de modernisation de l’action publique et de l’amélioration du service rendu à l’usager produit des résultats concrets : après quatre années consécutives en tête du baromètre de l’accueil dans les services de l’État, la qualité de l’accueil dans le réseau préfectoral en 2015 est une nouvelle fois consacré avec une deuxième place et une note de 7,8/10, en progression par rapport à 2014. Les sites labellisés « Marianne » ou « Qualipref 2 » obtiennent même des résultats encore meilleurs avec, en moyenne, 1 point de plus.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -654,7 +636,6 @@ En matière de coordination interministérielle (délai d’instruction des doss
 ### INDICATEUR 5.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -701,7 +682,6 @@ Sont comptabilisés au numérateur les ERP soumis à obligation de contrôle aya
 Seules les visites périodiques de la commission de sécurité définies à l’article GE 4 de l’arrêté du 25 juin 1980 modifié relatif au règlement de sécurité contre les risques d’incendie et de panique dans les ERP sont prises en compte. Cet indicateur est renseigné annuellement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 1.3 mission Niveau de préparation aux crises
 
@@ -743,7 +723,6 @@ Le PCS constitue un élément de planification communale indispensable à la pr�
 En matière de prévention des risques et de panique dans les ERP, 93,5 % des établissements soumis à l’obligation de contrôle ont été visités par la commission de sécurité en 2015. Ce taux n’est pas significativement inférieur à l’objectif de 96 % et pourra être amélioré en concentrant les contrôles sur les ERP à enjeux : la diminution de la périodicité des visites résultant de la modification en 2014 de l’article GE 4 de l’arrêté du 25 juin 1980 (suppression des visites périodiques de 2 ans) devrait à terme alléger et faciliter la tâche des commissions de sécurité, leur permettant de consacrer leurs efforts aux ERP sous avis défavorable.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 27 -->
 
 ### Indicateur 1.3 : Niveau de préparation aux crises
 
@@ -795,7 +774,6 @@ Le premier sous-indicateur mesure le pourcentage de passeports biométriques dé
 Le deuxième sous-indicateur mesure le pourcentage de permis de conduire délivrés dans un délai de 20 jours par les préfectures.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -836,7 +814,6 @@ Seuls les actes contrôlés sur le fond et sur la forme sont pris en compte. Cet
 Le résultat national de cet indicateur est la moyenne pondérée des résultats départementaux.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 29 -->
 
 ### INDICATEUR 3.2 Taux d'actes télétransmis par l'application ACTES
 
@@ -873,7 +850,6 @@ La dématérialisation des procédures de contrôle de légalité constitue un f
 Le résultat obtenu en 2015 pour cet indicateur (46 %) est supérieur à l’objectif fixé (38 %). Il continue de s’améliorer malgré l’augmentation plutôt faible (+4 %) en données brutes du nombre d’actes transmis par voie électronique par rapport à 2014 du fait de la baisse de 10 % du nombre total d’actes reçus au titre du contrôle de légalité. La dématérialisation des procédures s’accélère et est désormais bien ancrée dans les relations entre les préfectures et les collectivités locales, y compris dans certains départements très ruraux.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 4
 
@@ -922,7 +898,6 @@ Cet indicateur peu représentatif de la mission « administration générale et 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 31 -->
 
 Commentaires techniques
 
@@ -941,7 +916,6 @@ Les préfectures précédemment sous le label « Qualipref 2 » ont dû, tout au
 La maturité des démarches qualité se révèle dans l’autonomisation croissante du réseau. En effet, pour se préparer à l’audit de l’organisme certificateur, la majorité des sites a opté pour un audit interne. Ces audits sont effectués par un réseau de 37 auditeurs formés au cours du premier semestre 2015, pour la plupart exerçant des fonctions de référent qualité en préfecture, répartis sur l’ensemble du territoire, aussi bien en métropole qu’en outre-mer. Précédemment, ces audits étaient effectués par le prestataire, contre rémunération.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -992,7 +966,6 @@ La maturité des démarches qualité se révèle dans l’autonomisation croissa
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 33 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1039,7 +1012,6 @@ Consommations sur le titre 4 : 25
 Consommations sur le titre 4 : 25
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1074,7 +1046,6 @@ Consommations sur le titre 4 : 25
 (*) y.c. FDC et ADP
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1087,7 +1058,6 @@ Consommations sur le titre 4 : 25
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1132,7 +1102,6 @@ Consommations sur le titre 4 : 25
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 37 -->
 
 <!-- tableau id=p037-t138 pages=37 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1192,7 +1161,6 @@ Consommations sur le titre 4 : 25
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p038-t221 pages=38 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1211,7 +1179,6 @@ Consommations sur le titre 4 : 25
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1262,7 +1229,6 @@ La loi de finances intègre également l’amendement n° 247 qui prend en compt
 - majoration de 1 129 € en AE et CP destinée à ajuster la compensation du transfert de la compétence et du service de la sécurité civile à la Nouvelle-Calédonie. Cette majoration est imputée sur l’action 5 ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - minoration de 387 554 € en AE et CP pour gager les mesures adoptées en cours de débat. Cette minoration est imputée sur les actions 2 et 5.
 
@@ -1313,7 +1279,6 @@ Les ressources du programme ont été diminuées des montants suivants :
 - 0,1 M€ par la loi de finances rectificative du 29 décembre 2015 correspondant à la première vague de transfert de la gestion du FEDER aux conseils régionaux.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 41 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1370,7 +1335,6 @@ Sont restés sans emplois :
 - 6 M€ en AE et en CP d’attribution de produits de la redevance de l’acheminement des certificats d’immatriculation des véhicules (SIV) ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - 3 000 € en AE et 0,4 M€ en CP de fonds de concours au titre de la participation au financement des actions interministérielles de l’État ;
 
@@ -1415,7 +1379,6 @@ La réserve de précaution s’élevait à 15,1 M€ en AE et 15 M€ en CP. Ell
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 43 -->
 
 <!-- tableau id=p043-t114 pages=43 -->
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2015 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2014 sur 2015 (9) | dont impact des schémas d’emplois 2015 sur 2015 (10) |
@@ -1458,7 +1421,6 @@ La consommation du programme pour 2015 est de 26 562 ETPT (soit une diminution d
 Le taux de vacance constaté en 2015 s'élève à 2,5 % (685 ETPT) contre 0,2 % (55 ETPT) en 2014.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1503,7 +1465,6 @@ Au sein des préfectures de région, 741 ETPT du programme 307 ont été affect�
 Pour rappel, sont actuellement décomptés dans les effectifs départementaux, les agents exerçant des missions régionales (suivi budgétaire, contrôle de gestion et RH) relevant des secrétariats généraux des préfectures ainsi que les agents affectés dans les plateformes (Chorus, naturalisations, passeports...).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1554,7 +1515,6 @@ En 2015, le programme a effectué des versements :
 - au titre des cotisations d'allocations familiales, à hauteur de 32,09 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p046-t142 pages=46 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1623,7 +1583,6 @@ La ligne « autres » de la catégorie « Autres variations des dépenses de per
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 47 -->
 
 Le tableau ci-dessus récapitule les écarts constatés entre les coûts moyens d'entrée et de sortie prévisionnels (c'est-à-dire, l'estimation à partir des données exécutées pour 2013 et des données partielles connues pour 2014) et les coûts moyens d'entrée et de sortie réellement constatés en 2015 (soit, les coûts moyens calculés à partir des entrées et des sorties effectivement réalisées sur le programme en 2015).
 
@@ -1660,7 +1619,6 @@ L’écart entre la prévision de la mise en place du corps interministériel à
 Une indemnité différentielle temporaire a été versée en 2015 aux agents portés par le programme 307 exerçant des missions au sein des directions départementales interministérielles (DDI) conformément au décret n° 2014-1527 du 16 décembre 2014. Cette nouvelle dépense imputée au programme 307 sous plafond n’avait pas pu être budgétée en LFI 2015 compte-tenu de la date de publication du décret précité. En 2016, le montant de l’indemnité différentielle temporaire est intégré en base dans la dotation de crédits de titre 2 du programme.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La mise en œuvre de la nouvelle cartographie des emplois fonctionnels des adjoints principaux des services techniques, prévue par l’arrêté du 7 octobre 2014 fixant la liste et la localisation des emplois d’agent principal des services techniques du ministère de l’intérieur et du ministère de l’outre-mer n’a pas non plusétéprise en compte dans le PAP 2015 du fait de la publication tardive de l’arrêté.
 
@@ -1710,7 +1668,6 @@ Les crédits exécutés au titre de subventions pour charge de service public co
 Les crédits transférés à l’ANTS au titre du SIV sont supérieurs à la prévision car ils comprennent les reports 2014.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 49 -->
 
 <!-- tableau id=p049-t161 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1746,7 +1703,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1781,7 +1737,6 @@ Le montant des CP 2015 nécessaires aux engagements restant à couvrir au 31 dé
 - 1 M€ de dépenses au titre des mesures d’externalisation des fonctions logistiques, immobilières et résidentielles (EFLIR) et de suppression des gardes statiques (SGS).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 51 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1826,7 +1781,6 @@ Les crédits disponibles, hors fonds de concours et attributions de produits, s�
 Après retraitement des fonds de concours et attributions de produits, l’analyse de l’exécution souligne le redéploiement de crédits vers d’autres dépenses contraintes, notamment sur l’action 4.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1876,7 +1830,6 @@ Aucun crédit n’est inscrit en titre 5 de l’action 2 en LFI. L’exécution 
 Cette dépense de 31,5 M€ en AE et CP concerne exclusivement le reversement à l’ANTS de l’attribution de produit pour services rendus au titre de l'acheminement des certificats d'immatriculation des véhicules. L’écart à la LFI s’explique par le montant des reports 2014 qui se sont élevés à 11,28 M€. 5,98 M€ font l’objet d’un report sur 2016 en raison du rattachement tardif de l’attribution de produit.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 53 -->
 
 <!-- tableau id=p053-t175 pages=53 -->
 - **Titre** : ACTION N° 03 Contrôle de légalité et conseil aux collectivités territoriales
@@ -1926,7 +1879,6 @@ L’action 3 ne porte aucun crédit hors-titre 2. Les dépenses effectuées sur 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En titre 3 de l’action 4, les crédits votés en loi de finances initiale s’élevaient à 10,6 M€ en AE et en CP pour une exécution de 19,6 M€ en AE et 20,6 M€ en CP.
 
@@ -1974,7 +1926,6 @@ Ces dépenses correspondent au renouvellement du parc automobile des préfecture
 Les dépenses d’intervention portées sur l’action 4, après retraitement des erreurs d’imputation, s’élèvent à 2 M€ en AE et CP. Elles correspondent au versement effectué auprès du groupement d’intérêt public constitué pour assurer le fonctionnement de la mission de préfiguration de la métropole du Grand Paris. Cette dépense avait été prévue initialement sur l’action 5.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 55 -->
 
 <!-- tableau id=p055-t175 pages=55 -->
 - **Titre** : ACTION N° 05 Animation et soutien du réseau
@@ -2022,7 +1973,6 @@ La sur-exécution s’explique par les reports et rattachement de fonds de conco
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En titre 3 de l’action 5, la loi de finances initiale prévoyait 120,3 M€ en AE et 119,7 M€ en CP pour une exécution de 134 M€ en AE et 128,6 M€ en CP.
 
@@ -2071,7 +2021,6 @@ Les mouvements apparaissant en charges de la dette de l’État relèvent d’er
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 57 -->
 
 En titre 5 de l’action 5, la loi de finances initiale prévoyait 44 M€ en AE et 43,8 M€ en CP pour une exécution de 32,3 M€ en AE et 32,5 M€ en CP.
 
@@ -2108,7 +2057,6 @@ Les crédits consommés sur le titre 6 relèvent d’erreurs d’imputation lors
 Les mouvements apparaissant en dépenses d’opérations financières relèvent d’erreurs d’imputation.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2015 -->
 
 ## OPÉRATEURS
 
@@ -2152,7 +2100,6 @@ Le programme 307 ne verse pas de subvention pour charges de service public. Les 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Administration territoriale Programme n° 307 59 -->
 
 <!-- tableau id=p059-t162 pages=59 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
@@ -2183,7 +2130,6 @@ Le programme 307 ne verse pas de subvention pour charges de service public. Les 
 Rappel du schéma d’emplois 2015 en ETP -2
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2218,7 +2164,6 @@ L'ANTS dispose d'un contrat d’objectifs et de performance (COP) pour la pério
 \4. Reconstituer la capacité d'autofinancement de l'Agence afin qu'elle puisse poursuivre les investissements nécessaires à la mutualisation des systèmes et composants
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Administration territoriale Programme n° 307 61 -->
 
 Ces objectifs ont été adaptés à l’évolution de l’activité de l’agence depuis la mise en œuvre du précédent COP. Celle-ci est caractérisée par une stabilité en matière de production des titres ce qui permet à l’établissement de se consacrer à l’amélioration de sa contribution à l’objectif du programme s’agissant de la délivrance de ces documents. Dans le même temps, la situation financière nécessite une attention particulière qui a été traduite dans le dernier des quatre objectifs fixés à l’ANTS.
 
@@ -2267,7 +2212,6 @@ Enfin, en matière de gestion domaniale, le schéma pluriannuel de stratégie im
 (1) voté
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p062-t130 pages=62 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2306,7 +2250,6 @@ Par rapport au budget initial 2015, les ressources de l’Agence ont enregistré
 Les charges de fonctionnement se sont élevées à 221 M€, hors dotations aux amortissements. La différence entre le budget initial 2015 et le compte financier 2015 résulte principalement des décisions relatives au retrait de la puce électronique du modèle du permis de conduire, au report de la reprise des permis de conduire délivrés en 2013 au modèle transitoire dit F9, à la fin du marché pour la réalisation du projet FAETON et à l’impact de la baisse des tarifs pour la production et l’acheminement des titres obtenus dans le cadre respectivement du renouvellement de la convention avec l’Imprimerie nationale et du nouveau marché public conclu avec La Poste.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Administration territoriale Programme n° 307 63 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2364,7 +2307,6 @@ Avertissement
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015.
 
 <!-- p. 65 -->
-<!-- entete-page: PROGRAMME 232 -->
 
 # Vie politique, cultuelle et associative
 
@@ -2382,7 +2324,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2401,7 +2342,6 @@ Dans ce droit fil, la commission nationale des comptes de campagne et des financ
 Enfin, les missions qu’exerce le ministère de l’intérieur dans le cadre de la vie associative et cultuelle consistent principalement à s’assurer que les dispositions des lois du 1 er juillet 1901 relative au contrat d’association et du 9 décembre 1905 relative à la séparation des Églises et de l’État sont appliquées et respectées sur l’ensemble du territoire national. En Alsace et en Moselle, le ministère de l’intérieur est également en charge de l’application du régime concordataire notamment par la nomination des ministres des cultes ou encore l’entretien des bâtiments cultuels.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Vie politique, cultuelle et associative Programme n° 232 67 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2414,7 +2354,6 @@ Enfin, les missions qu’exerce le ministère de l’intérieur dans le cadre de
 ### INDICATEUR 2.1 Délai de traitement des comptes
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2457,7 +2396,6 @@ Commentaires :
 Précautions d’interprétation : La réalisation des indicateurs relatifs au coût des élections organisées en 2014 (municipales, européennes et sénatoriales) et 2015 (départementales, régionales) prend en compte les dépenses réalisées en 2014 et 2015 ainsi que le reliquat des dépenses prévu en 2016 pour solder ces élections.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Vie politique, cultuelle et associative Programme n° 232 69 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2500,7 +2438,6 @@ Les élections sénatoriales ont coûté 3,7 M€, conformément à la prévisio
 Avec un coût moyen de 0,16 € par électeur, les élections sénatoriales de 2014 ont été plus onéreuses que celles de 2011 (0,13 € par électeur).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### S’agissant des élections départementales de 2015
 
@@ -2535,7 +2472,6 @@ Commentaires techniques
 Source des données : Commission nationale des comptes de campagne et des financements politiques
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Vie politique, cultuelle et associative Programme n° 232 71 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2548,7 +2484,6 @@ Dans ce contexte, et avec des moyens constants, la CNCCFP, tout en conservant la
 Comme l’année précédente, les comptes des partis politiques ont été publiés dans l’édition des documents administratifs du Journal officiel. Cette année, le document comprend 796 pages, contre 800 pages pour l’exercice précédent. Seul l’avis relatif à la publication des comptes a fait l’objet d’une publication au Journal officiel « Lois et Décrets ». De plus, les données comptables utilisées pour cette publication sont disponibles sur la plate-forme ouverte des données publiques françaises (data.gouv.fr).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2599,7 +2534,6 @@ Comme l’année précédente, les comptes des partis politiques ont été publi
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique, cultuelle et associative Programme n° 232 73 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2642,7 +2576,6 @@ Comme l’année précédente, les comptes des partis politiques ont été publi
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p074-t237 pages=74 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2673,7 +2606,6 @@ Comme l’année précédente, les comptes des partis politiques ont été publi
 (*) y.c. FDC et ADP
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique, cultuelle et associative Programme n° 232 75 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2722,7 +2654,6 @@ Comme l’année précédente, les comptes des partis politiques ont été publi
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2775,7 +2706,6 @@ L’article 46 du projet de loi de finances relatif à la dématérialisation de
 La diminution de 15 % des crédits alloués au financement des partis politiques prévue à l’article 32 du projet de loi de finances pour 2015 a été supprimée par les amendements n° II-322 et n° II-334. Ces amendements ont majoré les crédits du programme de 10,3 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 77 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2828,7 +2758,6 @@ Par arrêté en date du 27 mars 2015, 29 M€ en AE et 30 M€ en CP ont été r
 Le décret n° 2015-1800 du 29 décembre 2015 portant répartition des crédits ouverts et annulés par la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative a ouvert 0,02 M€ en AE et en CP de crédits de hors titre 2 au titre de la réserve parlementaire.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2859,7 +2788,6 @@ Un premier mouvement de fongibilité asymétrique technique de 4 M€ de crédit
 Le second mouvement de fongibilité a consisté en une fongibilité asymétrique du solde des crédits de titre 2 du programme non-consommés en fin d’année budgétaire et reportés sur l’exercice 2016, afin de financer les élections régionales et territoriales de décembre 2015 pour lesquelles aucun crédit hors titre 2 n’a été ouvert au projet de loi de finances pour 2016 sur l’action 02 « Organisation des élections ».
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 79 -->
 
 <!-- tableau id=p079-t148 pages=79 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -2893,7 +2821,6 @@ L’écart avec la consommation constatée sur l’action 03 à hauteur de 4 146
 Le programme ne portait pas de schéma d’emploi en 2015. Les +4 ETPT figurant au titre des corrections techniques résultent d’une fluctuation de la consommation des ETPT entre 2014 et 2015. Cette variation ne correspond pas à de véritables créations d'emplois mais au recrutement de contractuels ponctuels pour faire fasse à la charge de travail.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2947,7 +2874,6 @@ Elle a, par ailleurs, procédé à l’examen des comptes des candidats dans le 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 81 -->
 
 <!-- tableau id=p081-t138 pages=81 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2982,7 +2908,6 @@ En diminution par rapport à 2014, le niveau de consommation des crédits de tit
 - le rebasage sur la ligne « Autres » de 7,4 M€ consommés en 2015 sous forme d’indemnités pour travaux supplémentaires et d’indemnités de mise sous pli de la propagande électorale dans le cadre de l’organisation des élections départementales et des élections partielles en 2015 (6,1 M€), d’indemnités versées aux rapporteurs contractuels de la Commission nationale des comptes de campagne et des financements politiques chargés du contrôle des comptes de campagne des candidats (1 M€) et à la masse salariale des 4 ETPT supplémentaires de la CNCCFP en 2015 (0,3 M€). La consommation de ces crédits de titre 2 est inférieure de près de 70 % par rapport aux crédits obtenus en LFI 2015 compte tenu d’une part, de l’externalisation de la mise sous pli des documents de propagande par les préfectures pour les élections départementales et d’autres part, par le report en décembre 2015 des élections régionales. Ce calendrier électoral a pour conséquence de reporter sur l’exercice 2016 les dépenses liées à ces élections.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -3025,7 +2950,6 @@ La réalisation au titre des ARE constatée en 2015 est supérieure à celle de 
 Les dépenses d’action sociale ne concerne que l’action 03 « Commission nationale des comptes de campagne et des financements politiques » (CNCCFP). 58 353 € ont ainsi été consommés au profit de l’ensemble des agents permanents de la CNCCFP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 83 -->
 
 <!-- tableau id=p083-t161 pages=83 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3061,7 +2985,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3108,7 +3031,6 @@ Au 31 décembre 2015, les restes à payer s'élèvent à 51,1 M€. Ils correspo
 - pour 0,1 M€ aux dépenses de l'administration centrale réalisées dans le cadre des élections régionales.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 85 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3151,7 +3073,6 @@ Le montant effectivement versé aux partis et groupements politiques n’a toute
 Cette action ne compte pas d’effectifs, la masse salariale des agents concourant à l’organisation des élections en administration centrale et en préfecture étant regroupée sur le programme 216 « Conduite et pilotage des politiques de l’intérieur » et sur le programme 307 « Administration territoriale ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En 2015, 5,9 M€ de crédits de personnel ont été consommés sur cette action auxquels s’ajoutent 0,2 M€ imputés à tort sur l’action 03 du programme, soit 32,3 M€ de moins que ce qui avait été prévu dans le cadre de la loi de finances initiale. Cet écart résulte de la conjonction de plusieurs facteurs. Tout d’abord, les modalités de mise sous pli de la propagande électorale pour les élections départementales de mars 2015 ont induit une sous-consommation de titre 2. En effet, 47 des 100 préfectures concernées par ce scrutin ont eu recours à un marché public privilégiant la réalisation de la mise sous pli par un prestataire extérieur à une mise sous pli en régie. Il n’est pas possible lors de la préparation du projet de loi de finances de déterminer avec davantage de précision les crédits qui seront nécessaires en titre 2 et hors titre 2 pour cette prestation : l’organisation de la mise sous pli est propre à chaque département et dépend de l’offre présente localement en matière de routage pour pouvoir externaliser cette prestation.
 
@@ -3180,7 +3101,6 @@ En préambule, il convient de noter que le montant des crédits consommés en 20
 Autre point saillant de la gestion qui explique les écarts constatés entre les crédits LFI et la consommation, les élections municipales ont été plus coûteuses que la prévision initiale pour l’année 2015. La dépense prévue était de 3 M€ alors que la dépense exécutée s’est établie à 18,9 M€ en AE et 20,6 M€ en CP. La sur-consommation résulte du volume des remboursements forfaitaires de dépenses de campagne. En effet, alors que la budgétisation globale de cette dépense était de 54 M€ dont 3 M€ devaient être réglés en reliquat sur l’année 2015, le reliquat s’est finalement élevé à 18,7 M€ sous l’action conjuguée d’un double phénomène : le nombre de candidats pouvant bénéficier du remboursement a été plus important que lors des élections municipales de 2008 et les dépenses de campagne des candidats ont augmentées de 4 000 € en moyenne.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 87 -->
 
 A contrario, certaines dépenses de l’action 02 ont été moins coûteuses (pour des motifs variant de la baisse des dépenses au report sur l‘exercice suivant) sur l’année 2015 que la prévision élaborée en LFI :
 
@@ -3216,7 +3136,6 @@ Pour chaque type de dépense, l’écart à la prévision résulte de l’applic
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les crédits d’intervention consommés au titre de l’action 02 correspondent aux subventions versées à chaque commune pour l’organisation des assemblées électorales, prévues à l’article L.70 du code électoral.
 
@@ -3258,7 +3177,6 @@ La gestion des crédits s’est effectuée dans le respect de l’enveloppe allo
 - les charges de fonctionnement courant pour 0,2 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 89 -->
 
 <!-- tableau id=p089-t162 pages=89 -->
 - **Titre** : ACTION N° 04 Cultes
@@ -3305,7 +3223,6 @@ Les dépenses de fonctionnement effectuées en 2015 correspondent à des dépens
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les crédits d’investissement imputés sur cette action sont destinés à financer les travaux relevant de la responsabilité de l’État propriétaire des quatre implantations cultuelles des départements concordataires d’Alsace et de Moselle. Il s’agit des grands séminaires et palais épiscopaux de Metz et de Strasbourg.
 
@@ -3344,7 +3261,6 @@ Concernant le plan de lutte contre le terrorisme, les dépenses ont été consac
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 91 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3385,7 +3301,6 @@ Ces dépenses d’intervention correspondent aux subventions versées dans le ca
 L’écart entre la consommation et les crédits inscrits en loi de finances initiale pour 2015 résulte, d’une part, d’une erreur d’imputation et, d’autre part, de deux dossiers qui n’ont pu être traités au titre de l’année 2015 en raison de leur état incomplet.
 
 <!-- p. 93 -->
-<!-- entete-page: PROGRAMME 216 -->
 
 # Conduite et pilotage des politiques de l'intérieur
 
@@ -3404,7 +3319,6 @@ L’écart entre la consommation et les crédits inscrits en loi de finances ini
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques de l'intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3429,7 +3343,6 @@ En outre, au titre des actions stratégiques qui contribueront à maîtriser l�
 Par ailleurs, le Plan « préfectures nouvelle génération » (PPNG), lancé le 9 juin 2015 par le ministre de l’intérieur, prévoit la création de pôles d’appui juridique spécialisés aux préfectures dès 2016. Ces pôles, pilotés et animés par la DLPAJ, apporteront, sur demande des préfets, un concours (expertise, conseil, contentieux, formation) à tout le réseau national.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur RAPPORT ANNUEL DE PERFORMANCES Programme n° 216 95 -->
 
 ### L’amélioration de la qualité et de l’efficience des fonctions support
 
@@ -3456,7 +3369,6 @@ Par ailleurs, le nouveau régime indemnitaire tenant compte des fonctions, des s
 Les politiques sociales menées (restauration collective ou espaces sociaux de restauration, aides aux séjours, secours, logement, petite enfance) et les dispositifs d’accompagnement du personnel se traduisent notamment par les missions de médecine préventive, du service social, de santé et de sécurité au travail, de prévention des risques psychosociaux, ainsi que par le renforcement des instances de concertation et du dialogue social. Elles accompagnent la mise en œuvre de la modernisation du ministère de l’intérieur dans un contexte de priorité donnée à l’amélioration de la qualité de vie au travail de l’ensemble des agents.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l'intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 En 2015, la répartition du financement des budgets d’initiative locale permettant aux préfectures de financer des actions sociales de proximité a évolué afin de renforcer l’équité territoriale et le dialogue social. L’effort financier a été maintenu pour couvrir, en particulier, les besoins en médecins de prévention sur l’ensemble du territoire. En outre, un nouveau restaurant administratif a été installé au sein de l’immeuble Garance au bénéfice des agents de l’administration centrale. Enfin, la politique d’insertion des personnes en situation de handicap s’est poursuivie permettant de maintenir le taux d’emploi des personnes en situation de handicap au-dessus de l’objectif fixé.
 
@@ -3477,7 +3389,6 @@ Ainsi, en 2015, l’immeuble Garance (Paris 20e) a été livré et a permis d’
 Au-delà de cette opération majeure, le ministère poursuit sa politique de rationalisation de ses implantations en redistribuant les surfaces occupées sur l’îlot Beauvau, dans la perspective notamment de la cession au premier semestre 2016 de deux immeubles sur ce site.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur RAPPORT ANNUEL DE PERFORMANCES Programme n° 216 97 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3496,7 +3407,6 @@ Au-delà de cette opération majeure, le ministère poursuit sa politique de rat
 ### INDICATEUR 2.4 Efficience de la fonction achat
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3527,7 +3437,6 @@ Plusieurs actions concrètes en découlent, parmi celles-ci : le renforcement de
 Les données permettant d’établir cet indicateur sont issues de recensements statistiques, effectués chaque trimestre en 2015, auprès des préfectures de département et de la préfecture de police, sur leur activité contentieuse en matière de droit des étrangers. Ces recensements ont notamment permis à la DLPAJ d’obtenir le nombre de décisions notifiées ainsi que le nombre de décisions gagnées par acteur intervenant dans le traitement de ces contentieux (agents de préfecture, avocats et réservistes).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 99 -->
 
 ### OBJECTIF N° 2
 
@@ -3577,7 +3486,6 @@ Mode de calcul : le mode de calcul est fixé par la loi n° 2005-102 du 11 févr
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaires techniques
 
@@ -3634,7 +3542,6 @@ La surface hors œuvre nette (SHON) est égale à la SHOB (surface hors œuvre b
 La surface utile brute (SUB) est égale à la SHON, moins les surfaces qui ne sont pas utilisables, pour des raisons tenant à la structure de l'immeuble (poteaux, murs extérieurs, circulations verticales, locaux techniques...).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 101 -->
 
 La surface utile nette (SUN) correspond à la SUB effectivement réservée aux espaces de travail (bureaux, ateliers, laboratoires, salles de réunion, etc.). Elle ne comprend donc pas les parties communes, couloirs, locaux sociaux, sanitaires. C’est elle qui est utilisée pour l’application de la norme interministérielle de 12 m² par agent.
 
@@ -3701,7 +3608,6 @@ Source des données : MI / DEPAFI / SDAI, DGGN / MPP
 Mode de calcul : somme des coûts des travaux structurants hors constructions neuves et acquisitions (programmes 216, 307, 176, 152 et 161)
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 2.4 transversal Efficience de la fonction achat
 
@@ -3738,7 +3644,6 @@ L’objectif cible pour 2015, actualisé lors du PAP 2016 de 6,12 % est atteint,
 Les évolutions constatées lors de la déclaration 2015 au FIPHFP mettent en évidence la nécessité de poursuivre l’effort de recrutement, afin d’augmenter le taux d’emploi direct avant intégration des dépenses converties en équivalent emploi, d’autant que le montant des dépenses prises en compte ne sera peut-être pas aussi important dans les prochaines années. En effet, les dépenses d’accessibilité des locaux aux agents en situation de handicap visuel pourraient diminuer, compte tenu de l’effort fait, dans ce domaine, depuis de nombreuses années. Par ailleurs, le projet de décret modifiant le décret n° 2006-501 du 3 mai 2006 relatif au FIPHFP, qui doit paraître au Journal officiel en mars 2016, prévoit des modifications au niveau des dépenses faites par les employeurs publics auprès du secteur protégé à prendre en compte dans le calcul de la déclaration annuelle au FIPHFP. Ces dispositions vont conduire à une diminution du montant de dépenses à prendre en compte, à ce titre, dans la déclaration au FIPHFP.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 103 -->
 
 ### 2.2 Efficience informatique et bureautique
 
@@ -3769,7 +3674,6 @@ Le niveau atteint en 2015 (664 € par poste fonctionnel) dépasse de 3,75 % cet
 Le ratio d’efficience bureautique quoique non comparable à la réalisation de 2014 (cf. supra) est qualifié en « absence d’amélioration » car son résultat pour 2015 demeure moins favorable que la dernière prévision faite lors du PAP 2016.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ##### 2.2.4 Nombre de postes bureautiques
 
@@ -3800,7 +3704,6 @@ Ce ratio demeure stable. Il ne connaît que de faibles fluctuations annuelles, c
 L’effectif ETPT réalisé en 2015 demeure dans la lignée des exercices antérieurs mais est en retrait par rapport à la prévision initiale. Cette dernière comportait un biais méthodologique : prise en compte indue des effectifs de la délégation à la sécurité et la circulation routières (alors que ces effectifs n’étaient pas hébergés dans des locaux du ministère – ce sera le cas à Garance à compter de 2016).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 105 -->
 
 ##### 2.3.6 Ratio m² SUN par ETPT
 
@@ -3827,7 +3730,6 @@ En effet, ces bons résultats sont le fruit de la réorganisation et de la moder
 L’année 2016 marquera une étape supplémentaire dans la maturité achat et la modernisation de la fonction du fait de la création de la future direction des achats de l’État et de ses impacts sur les organisations. De nouveaux exercices seront également mis en place s’agissant de la programmation pluriannuelle sur la période 2016-2019. Les nouvelles cibles de gains seront définies en fonction des opportunités de mutualisation. C’est pourquoi la cible 2017 prévue est, à ce stade, celle qui a été fixée lors du triennal en cours. Toutefois, elle devrait être revue à la hausse compte-tenu des objectifs fixés par la direction des achats de l’État (2,1 Md€ sur 3 ans).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3860,7 +3762,6 @@ L’année 2016 marquera une étape supplémentaire dans la maturité achat et l
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 107 -->
 
 <!-- tableau id=p107-t256 pages=107 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -3889,7 +3790,6 @@ L’année 2016 marquera une étape supplémentaire dans la maturité achat et l
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3940,7 +3840,6 @@ L’année 2016 marquera une étape supplémentaire dans la maturité achat et l
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 109 -->
 
 <!-- tableau id=p109-t237 pages=109 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3983,7 +3882,6 @@ L’année 2016 marquera une étape supplémentaire dans la maturité achat et l
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4027,7 +3925,6 @@ L’année 2016 marquera une étape supplémentaire dans la maturité achat et l
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 111 -->
 
 <!-- tableau id=p111-t138 pages=111 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -4081,7 +3978,6 @@ L’année 2016 marquera une étape supplémentaire dans la maturité achat et l
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p112-t138 pages=112 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4100,7 +3996,6 @@ L’année 2016 marquera une étape supplémentaire dans la maturité achat et l
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 113 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4149,7 +4044,6 @@ Les crédits hors titre 2 ont été majorés de 7,9 M€ en AE et minorés de 14
 En 2015, dans le cadre du rapprochement entre la délégation à la sécurité et à la circulation routières et le secrétariat général du ministère, l’action 09 « Sécurité et éducation routières » a été créée permettant le regroupement des emplois et crédits de titre 2 transférés du programme 207 « Sécurité et éducation routières » de la mission « Sécurités » vers le programme 216.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4188,7 +4082,6 @@ Décret n° 2015-639 du 9 juin 2015 portant annulation de crédits à hauteur de
 - Arrêté du 27 mars 2015 portant report de crédits hors fonds de concours : ouverture de 6,1 M€ en AE et CP de crédits hors titre 2.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 115 -->
 
 #### 6) Loi de finances rectificative :
 
@@ -4237,7 +4130,6 @@ S’agissant des crédits hors titre 2, les mesures de dégel ont abouti à la m
 Aucun mouvement de fongibilité asymétrique n’a été réalisé par le programme 216.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p116-t145 pages=116 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -4281,7 +4173,6 @@ Depuis 2010, la contribution versée au titre de la subvention d’équilibre au
 Les mesures de transfert prévues en LFI 2015 comptabilisent -653 ETPT. L’impact en ETPT des dates d’entrée et de sortie effectives sur le programme est pris en compte en correction technique.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 117 -->
 
 Cette rubrique intègre également des retraitements effectués sur les catégories d’emploi au regard des modifications intervenues en gestion 2015, notamment pour les inspecteurs et délégués du permis de conduire (« personnels techniques » dans le RAP 2014 du programme 207 « Sécurité et éducation routières », catégorie d’emploi spécifique à compter de 2015 sur le programme 216).
 
@@ -4328,7 +4219,6 @@ Le schéma d’emplois fixé en LFI était de 85 suppressions d’emploi. Il a �
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les effectifs mentionnés dans la rubrique « Services régionaux » correspondent aux agents affectés au sein des directions de l’environnement, de l’aménagement et du logement pour les DOM (DEAL), de la direction régionale et interdépartementale de l’équipement et de l’aménagement pour Paris et la petite couronne (DRIEA et UT) ainsi que les effectifs de la filière sociale affectés en préfecture.
 
@@ -4376,7 +4266,6 @@ CNAF : Le montant de la cotisation employeur à la caisse nationale des allocati
 CAS pensions : Le montant de la contribution employeur au compte d’affectation spéciale (CAS) Pensions est de 124,9 M€ (taux de 74,6 % pour les personnels civils et de 126,07 % pour les militaires). Les pensions des ministres des cultes sont traitées dans un dispositif spécifique. Elles s’établissent à 15,35 M€ en 2015. Enfin, la contribution versée au titre de la subvention d’équilibre au fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) s’élève en 2015 à 15,7 M€.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 119 -->
 
 <!-- tableau id=p119-t138 pages=119 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4439,7 +4328,6 @@ La ligne « Autres variations des dépenses de personnel » comptabilise l’év
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 (*) y compris charges sociales hors CAS Pensions.
 
@@ -4477,7 +4365,6 @@ Les mesures catégorielles 2015 se sont élevées à 642 760 € (coût chargé 
 En 2015, le GVT positif (2 %, en hausse de +0,18% par rapprot au GVT 2014 « CPPI+SER » : 1,82 % dont 1,65 % pour le périmètre CPPI)a représenté une progression de la masse salariale de 3,5 M€. Le GVT négatif s’établit à 0,5 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 121 -->
 
 <!-- tableau id=p121-t150 pages=121 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -4522,7 +4409,6 @@ La rubrique « Autres » reprend les crédits consacrés à l’insertion des pe
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances et restaurants administratifs).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### PARTENARIATS PUBLIC-PRIVÉ ET CONTRATS DE CRÉDIT-BAIL
 
@@ -4559,7 +4445,6 @@ La direction générale de la sécurité intérieure est installée dans un imme
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 123 -->
 
 <!-- tableau id=p123-t160 pages=123 -->
 - **Titre** : CONTRAT DE PARTENARIAT / CREDIT-BAIL IMMOBILIER GARANCE
@@ -4588,7 +4473,6 @@ L’acquisition de l’immeuble « Le Garance » (Paris 20e), livré en 2015 et 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p124-t161 pages=124 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4624,7 +4508,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 125 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4653,7 +4536,6 @@ Les CP 2016 qui permettront de couvrir les engagements non couverts au 31 décem
 - renouvellement de baux : 7 M€.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4723,7 +4605,6 @@ L’action 1 porte notamment les emplois des services suivants :
 - 5 volontaires de la gendarmerie nationale.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 127 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4774,7 +4655,6 @@ Les dépenses d’intervention (0,12 M€) correspondent à des subventions (ass
 Les dépenses sont inférieures aux crédits prévus en LFI 2015 en raison notamment de redéploiements de crédits en gestion au profit de l’action 5 pour le financement des dépenses d’immobilier.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p128-t162 pages=128 -->
 - **Titre** : ACTION N° 03 Système d'information et de communication
@@ -4825,7 +4705,6 @@ Ces crédits ont été orientés vers le renforcement de la sécurité des infra
 Le maintien en condition opérationnelle (MCO) des infrastructures, des applications et des réseaux existants (réseau général de transport, infrastructures, réseau de téléphonie et centres d’hébergement) représente en 2015 le plus gros poste de dépenses avec une consommation de 41,88 M€ en AE et 39,17 M€ en CP, ce qui représente près de trois quarts des crédits exécutés par la DSIC sur le programme 216-CPPI.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 129 -->
 
 Les crédits mis à disposition ont également permis :
 
@@ -4875,7 +4754,6 @@ Les crédits mis à disposition ont également permis :
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les dépenses de l’action 4 « Action sociale et formation » (35,98 M€ en AE et 36,26 M€ en CP, tous titres confondus après correction des erreurs d’imputation) couvrent les postes suivants :
 
@@ -4908,7 +4786,6 @@ Le coût unitaire des stagiaires au centre national de formation (CNF) a diminu�
 Hors FIPHFP, le montant des dépenses d’action sociale hors titre 2 pour l’année 2015 apparaît en augmentation par rapport à 2014 (+0,27 M€). Ainsi 30,71 M€ en CP ont été consacrés aux politiques d’action sociale, détaillées dans le tableau ci-dessous. S’ajoutent à ces dépenses 1,37 M€ de crédits FIPHFP destinés à financer les actions en faveur de l’insertion des personnes en situation de handicap, soit une consommation totale de 32,08 M€ en CP pour la politique d’action sociale portée par le programme 216.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 131 -->
 
 <!-- tableau id=p131-t114 pages=131 -->
 | Politiques menées | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Montant (CP en M€) (3) = (1) x (2) |
@@ -4949,7 +4826,6 @@ La politique d’insertion des personnes en situation de handicap au sein du min
 10,82 M€ ont été consommés dans le cadre du partenariat social, conformément aux prévisions et compte tenu des minorations de consommation liées aux rétablissements de crédits obtenus.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 #### Les missions transversales (0,13 M€ en CP)
 
@@ -5002,7 +4878,6 @@ Les dépenses imputées sur l’action 5 « Affaires immobilières » s’élèv
 - du remboursement du capital de 3 opérations immobilières : 10,32 M€ dont 5,67 M€ pour le pôle de renseignements, 2,73 M€ pour le pôle DGGN et 1,93 M€ pour le CBI de Garance.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 133 -->
 
 <!-- tableau id=p133-t175 pages=133 -->
 - **Titre** : ACTION N° 06 Affaires juridiques et contentieuses
@@ -5041,7 +4916,6 @@ En 2015, comme en 2014, des mesures budgétaires ont été présentées en cours
 - les secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI), pour les dépenses liées aux contentieux de personnels, aux accidents de la circulation et à la protection fonctionnelle des agents de la police ou de la gendarmerie nationales.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p134-t131 pages=134 -->
 - **Titre** : 1. Dépenses de contentieux (81,21 M€ en CP)
@@ -5081,7 +4955,6 @@ Le niveau des dépenses de l’année 2015 s’explique par le règlement des d�
 - 7,7 M€ au titre de l’exécution financière de l’arrêt du Conseil d’État du 18 juin 2014 ayant condamné l’État à verser une provision de 10 M€ pour les réquisitions préfectorales subies par EDF en Martinique. Ce montant est composé de la contribution du ministère de l’intérieur à hauteur de 3,6 M€ et de celle du ministère des outre-mer à hauteur de 4,1 M€, le solde ayant été pris en charge par le ministère de l’économie, de l’industrie et du numérique ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 135 -->
 
 - 1,1 M€ au titre de la contribution du ministère de l’intérieur, à hauteur de 15 %, à l’exécution financière de l’arrêt de la cour administrative d’appel de Nantes du 23 décembre 2014 ayant condamné l’État à verser une indemnisation au département des Côtes d’Armor en réparation du préjudice subi par cette collectivité du fait d’une faute commise par l’État à l’origine de la pollution des plages du littoral breton par les algues vertes (montant total de la condamnation : 7,2 M€) ;
 
@@ -5110,7 +4983,6 @@ Ces dépenses sont en augmentation de 1,8 M€ par rapport à 2014. Les évoluti
 Enfin, les dépenses d’intervention correspondent à des dépenses de contentieux ayant fait l’objet d’erreur d’imputation.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p136-t162 pages=136 -->
 - **Titre** : ACTION N° 08 Immigration, asile et intégration
@@ -5153,7 +5025,6 @@ L’action 9 « Sécurité et éducation routières », qui regroupe les effecti
 - 1 303 inspecteurs et délégués du permis de conduire.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 137 -->
 
 ## OPÉRATEURS
 
@@ -5187,7 +5058,6 @@ La subvention versée au CNAPS en 2015 est de 16 841 526 €. Des subventions d�
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p138-t138 pages=138 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5207,7 +5077,6 @@ La subvention versée au CNAPS en 2015 est de 16 841 526 €. Des subventions d�
 Rappel du schéma d’emplois 2015 en ETP 0
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 139 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5242,7 +5111,6 @@ Par ailleurs, 5 campagnes de contrôles dans les départements d’outre-mer ont
 La mission disciplinaire confiée au CNAPS repose sur les contrôles des activités privées de sécurité réalisés sur l’ensemble du territoire, et sur les sanctions prononcées par les commissions interrégionales d'agrément et de contrôle, en application du Code de la sécurité intérieure.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2015 -->
 
 En 2015, les CIAC ont prononcé 1 114 sanctions. Ce nombre s’est accru pendant toute la période : de 12 en 2012, à 345 en 2013 et 667 en 2014.
 
@@ -5280,7 +5148,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) du CNAPS, prévu par un
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2015 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 141 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -5335,7 +5202,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p142-t138 pages=142 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

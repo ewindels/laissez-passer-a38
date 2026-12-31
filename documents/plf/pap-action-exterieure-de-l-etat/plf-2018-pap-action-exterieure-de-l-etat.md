@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -101,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action extérieure de l'État
 
@@ -116,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -153,7 +150,6 @@ Les moyens dévolus au programme 105 permettent la mise en œuvre de ces objecti
 - en assurant le fonctionnement du réseau diplomatique et consulaire, indispensable pour relayer les décisions prises par les plus hautes autorités de l’État en matière de politique extérieure. Ce réseau évolue constamment pour s’adapter à un monde en pleine transformation et répondre à des défis toujours plus nombreux.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 9 -->
 
 Ils comprennent les dépenses de personnel et de fonctionnement des services d’état-major du ministère et des directions dédiées à la conduite d’ensemble de notre diplomatie (directions politiques et direction de l’Union européenne), ainsi que les crédits des services qui ont vocation à soutenir l’action diplomatique.
 
@@ -186,7 +182,6 @@ Cette politique se décline selon les axes stratégiques suivants :
 - L'aide à la mise en place de partenariats universitaires et scientifiques de haut niveau, objectif essentiel dans le contexte de mondialisation des savoirs.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 - La promotion de l'influence culturelle et intellectuelle de la France, principalement en soutenant les industries culturelles et créatives (ICC) françaises, en renforçant notre action audiovisuelle extérieure, en assurant la diffusion la plus large possible de la création française, en organisant des débats d'idées et en valorisant notre expertise.
 
@@ -231,7 +226,6 @@ Ce programme spécifique est établi à titre temporaire, pour les exercices bud
 (1) La LFI 2017 est présentée au format de la maquette budgétaire retenue pour la programmation 2018-2020 ; elle est également retraitée des modifications de périmètre et de transferts impactant la mission en PLF 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -264,7 +258,6 @@ Ce programme spécifique est établi à titre temporaire, pour les exercices bud
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -299,7 +292,6 @@ Ce programme spécifique est établi à titre temporaire, pour les exercices bud
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Action extérieure de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -333,7 +325,6 @@ Ce programme spécifique est établi à titre temporaire, pour les exercices bud
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -347,7 +338,6 @@ Ce programme spécifique est établi à titre temporaire, pour les exercices bud
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Action extérieure de l'État Mission 15 -->
 
 ## ANALYSE DES COÛTS
 
@@ -366,7 +356,6 @@ Les crédits complets de la mission « Action extérieure de l’État » sont i
 Le programme 105, qui comporte l’ensemble des crédits des fonctions de support du ministère (gestion RH, gestion financière, immobilier, informatique, logistique, communication, etc.), enregistre la plus grande différence entre crédits directs et crédits complets (-13,5 %). Cette différence est due d’une part au déversement de 47,7 % des crédits de soutien de l’administration centrale (action 06) vers les programmes 151 et 185 de la mission « Action extérieure de l’État » et vers le programme 209 de la mission « Aide publique au Développement », au prorata des ETP (ou des m² pour les dépenses immobilières).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission ANALYSE DES COÛTS PLF 2018 -->
 
 D’autre part, 20,8 % des crédits de l’action 07 (réseau diplomatique), correspondant aux fonctions de support exercées par les services communs de gestion à l’étranger (gestion RH, gestion financière, immobilier, informatique, logistique, communication), sont également imputés sur les programmes 151 et 185 de la mission « Action extérieure de l’État » et sur le programme 209 de la mission « Aide publique au développement », au prorata des ETP et de leur poids budgétaire. Malgré cette réaffectation, le programme 105 rassemble toujours plus de 55 % des crédits de la mission.
 
@@ -412,7 +401,6 @@ Le déversement des crédits de soutien vers le programme 185 conduit également
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Action extérieure de l'État Mission 17 -->
 
 <!-- tableau id=p017-t275 pages=17 -->
 - **Unité** : (en milliers d’euros)
@@ -434,7 +422,6 @@ Pour mémoire, afin d’affiner la ventilation entre programmes et de calculer d
 Il est à noter que les crédits de T2 sur le programme 185 sont regroupés sur l'action 06 (dépenses de personnel). Ces crédits sont ventilés par une clé de déversement qui est définie au prorata de la répartition des ETP sur les actions de politique publique du programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 105 -->
 
 # Action de la France en Europe et dans le monde
 
@@ -452,7 +439,6 @@ Il est à noter que les crédits de T2 sur le programme 185 sont regroupés sur 
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -473,7 +459,6 @@ I. L’action extérieure de la France est guidée par la défense de ses intér
 Elle restera mobilisée en faveur d’une mise en œuvre pleine et entière de l’accord sur le nucléaire iranien (JCPoA). Face à la poursuite probable du programme iranien de missiles balistiques, elle déterminera, en lien avec ses partenaires européens et américains, une stratégie efficace de réduction de la menace pesant sur la sécurité du Moyen-Orient et de l’Europe. Par ailleurs, la France veillera à adapter sa stratégie diplomatique au nouveau contexte créé par l’accession possible de la Corée du Nord à un arsenal nucléaire opérationnel et vectorisé en 2018.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde PROJET ANNUEL DE PERFORMANCES Programme n° 105 21 -->
 
 En Afrique, la France intensifiera son engagement au Sahel (appui au processus de paix malien, soutien à la force du G5 Sahel, appui au lancement de « l’Alliance pour le Sahel ») et poursuivra, de manière générale, ses efforts pour renforcer les capacités africaines de gestion de crise. Elle suivra les processus électoraux (ex : élections présidentielles au Mali en 2018) et les situations politiques et/ou sécuritaires qui restent fragiles (ex : République démocratique du Congo, Burundi, Côte d’Ivoire, Guinée, Somalie avec la mise en place d’une armée nationale et le retrait progressif de l’AMISOM en 2018, etc.).
 
@@ -500,7 +485,6 @@ Ils comprennent les dépenses de personnel et de fonctionnement des services d�
 Les indicateurs de performance associés à ces objectifs, complétés par des axes qualitatifs pour tenir compte de la spécificité de l’action diplomatique, sont autant de repères pour mesurer l’efficacité de l’action de la France sur la scène internationale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -527,7 +511,6 @@ Les indicateurs de performance associés à ces objectifs, complétés par des a
 ### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -580,7 +563,6 @@ Le MEAE poursuivra en 2018 son action relative au traitement des crises, notamme
 - Mise en place du dialogue entre les sociétés civiles française et russe, ou "dialogue de Trianon", à travers un mécanisme de participation innovant et inclusif ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - Promotion des initiatives et projets de coopération régionale dans les Balkans occidentaux, notamment pour renforcer la lutte contre le terrorisme et la criminalité organisée, mais aussi pour soutenir la jeunesse et la réconciliation, suite aux propositions faites par le président de la République au sommet de Trieste dans le cadre du processus de Berlin ;
 
@@ -615,7 +597,6 @@ L'engagement du MEAE dans les questions stratégiques et de sécurité, notammen
 - Armes conventionnelles / Armes légères et de petit calibre : La France présidera, en juin 2018, la 3e Conférence d’examen quinquennale du Programme d’action des Nations Unies (PoA) visant à prévenir et éradiquer le commerce illicite des armes légères et de petit calibre, seul instrument universel et consensuel portant sur la lutte contre les trafics d’armes légères, en faveur de laquelle notre pays est pleinement engagé dans le cadre de sa stratégie en matière de contre-terrorisme et de désarmement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 - Cybersécurité :
 
@@ -665,7 +646,6 @@ Sont considérés comme « hauts responsables étrangers » les présidents, min
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -701,7 +681,6 @@ Sous-indicateur 2.2.2 « Nombre de consultations de la rubrique ‘Conseils aux 
 Suite à l’audit de l’association française de normalisation (AFNOR) de juin 2017, l’objectif de vérification régulière des fiches "Conseils aux voyageurs" par le centre de crise et de soutien (CDCS) devrait être rehaussé de cinq points en 2018 pour atteindre la cible de 95 %. En dépit d’une réalisation de 100 % en 2016 et des résultats de cet indicateur pour les deux premiers bimestres de 2017 (99,5 % et 100 %), une cible de ce niveau ne peut être retenue afin de tenir compte de l’aléa de disponibilité des personnels pour réaliser ces contrôles, auquel le CDCS est exposé en cas de concentration sur une même période d’un trop grand nombre de situations de crise. La prévision actualisée 2017 reste de 90 % car le pourcentage de relectures de fiches pour les deux derniers mois de l'année n'est pas encore connu. La cible est maintenue pour les années suivantes, un taux élevé de vérification demeurant essentiel au système de management de la qualité des conseils aux voyageurs et à sa certification par l'AFNOR.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 ### 1.2.2 « Nombre de consultations de la rubrique "Conseils aux voyageurs" »
 
@@ -742,7 +721,6 @@ L’Union européenne (UE) constitue notre premier cercle d’influence et une p
 - Poursuite des négociations avec le Royaume-Uni : l’accord de sortie doit permettre un retrait ordonné du Royaume-Uni de l’Union avec pour objectifs d’offrir autant de clarté et de sécurité juridique que possible et de fixer les modalités selon lesquelles le Royaume-Uni se sépare de l'Union et s'affranchit de tous les droits et obligations qui découlent des engagements qu'il a pris en tant qu'État membre. Une fois que des progrès suffisants auront été constatés par le Conseil européen dans cette étape des négociations, un accord séparé pourra commencer à être négocié pour fixer le cadre des relations futures entre le Royaume-Uni et l’Union ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - Négociations sur le cadre financier pluriannuel post-2020 à la suite de la proposition que la Commission présentera début 2018. Le volet « ressources » du budget de l’Union sera également abordé. Les enjeux de ces négociations sont structurants et comportent notamment le règlement financier lié à la décision britannique de quitter l’Union européenne, la définition et le financement des principales politiques européennes pour la prochaine décennie et l’instauration d’un système simplifié, transparent et pérenne pour le financement du budget européen ;
 
@@ -775,7 +753,6 @@ Source des données : Direction des Nations-Unies, des organisations internation
 L’arrivée de la nouvelle administration américaine a fait peser cette année de fortes tensions sur les budgets et sur les effectifs des OMP. En parallèle, l’ONU poursuit ses efforts pour optimiser le fonctionnement de ces opérations à travers notamment une rationalisation des effectifs. Ainsi, des évolutions majeures sont à relever pour les prévisions actualisées en 2017 : fermeture de l’ONUCI (Côte d’Ivoire), transformation de la MINUSTAH (Haïti) qui perd sa composante militaire, décroissance de la MINUL (Libéria), décroissance de la MINUAD (Darfour). L’ensemble représente une évolution de la prévision 2017 de 20 à 25 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 S’agissant des prévisions 2018, la baisse de 620 millions de dollars du budget 2017-2018 adoptée cet été aura des conséquences sur le fonctionnement global du maintien de la paix. Seules certitudes : la fermeture de la MINUL en avril et une poursuite de la baisse des effectifs de la MONUSCO. Nous pouvons également supposer que les effectifs d’une troisième mission (FISNUA) seront revus à la baisse.
 
@@ -808,7 +785,6 @@ Source des données : Direction des ressources humaines (DRH). Mode de calcul : 
 Prévision actualisée 2017 Au 1er janvier 2017, on dénombre 328 BOE, soit un taux d’emploi direct de 4,37 %. La prévision actualisée 2017 est inférieure à la prévision initiale en raison, d’une part, d’un nombre de départs (retraite, décès, détachement sortant) plus important que prévu en 2016 d’agents bénéficiaires de l’obligation d’emploi et, d’autre part, de la perte de reconnaissance de la qualité de travailleurs handicapées (RQTH) pour certains agents précédemment inclus dans le périmètre de calcul. Ces deux constats ont eu pour conséquence une baisse du ratio en dépit des embauches par la voie du recrutement spécifique (11 agents en 2016).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Il convient de souligner que l’administration travaille depuis deux ans à la fiabilisation des données afin de mieux anticiper l’évolution des effectifs de BOE. Ce travail a notamment permis d’identifier les agents dont la RQTH arrivait à terme et de les accompagner dans leurs démarches de renouvellement. Le retrait d’agents du périmètre des BOE pour les y réintégrer une fois le renouvellement effectué explique également la différence entre prévision initiale et prévision actualisée.
 
@@ -850,7 +826,6 @@ Le sous indicateur 3.2.2. « Ratio d’efficience bureautique » représente le 
 La prévision actualisée 2017 affiche un ratio d’efficience de la gestion des ressources humaines inférieur à la prévision du PAP 2017, car l’exercice de programmation des effectifs 2017 en administration centrale a permis d’identifier des suppressions de postes parmi les effectifs gérants. Ces mesures auront pour conséquence d’améliorer le ratio d’efficience, et ce en dépit de l’importante diminution prévisionnelle des effectifs gérés, liée d’une part au schéma d’emplois 2017 et d’autre part au transfert de près de 140 experts techniques internationaux vers les opérateurs Agence française de développement et Expertise France. Ce transfert progressif des missions d’expertise vers les opérateurs, qui devrait s’achever en 2018, et la mise en œuvre d’un schéma d’emplois de -100 ETP, expliquent la baisse prévisionnelle des effectifs gérés en 2018. Pour 2020, la cible s’appuie sur l’hypothèse d’un schéma d’emplois de -100 ETP par an sur la période.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 ### 3.2.2 Ratio d’efficience bureautique
 
@@ -889,7 +864,6 @@ La prévision actualisée 2017 se base sur une SUN en légère hausse par rappor
 Les dépenses pour l’entretien courant sont prévues en hausse à la fois en administration centrale et à l’étranger sur la période 2018-2020. La surface utile brute (SUB) globale devrait rester stable à 1,5 millions de m² et ne devrait pas connaître de changements significatifs au cours des prochaines années.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 La hausse de l’indicateur pour l’actualisation 2017, la prévision 2018 et la cible 2020 s’explique par une allocation plus importante de crédits budgétaires au sein du programme permettant de mieux entretenir les bâtiments, notamment à l’étranger.
 
@@ -935,7 +909,6 @@ En 2017, le MEAE participe à 3 grands projets informatiques parmi les 50 projet
 Le projet Diplomatie V2 doit s’achever en 2017 et sort du périmètre des grands projets suivis en 2018. Deux projets seront donc encore en cours en 2018 (SAPHIR ET CROCUS). Le projet SAPHIR (Système d’Archivage Pour l’Histoire, l’Information et la Recherche) a pour but de mettre en œuvre un système d’archivage électronique et permet de répondre aux besoins de conservation au format électronique et sur le long terme de la totalité de la production dématérialisée du MEAE. Le projet CROCUS, successeur de « Corège » concerne le déploiement d’un nouveau logiciel de gestion budgétaire et comptable à l’étranger. Il n’est, en l’état actuel d’avancement de ces projets, pas prévu de dépassement ni en termes de coût ni de durée.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 ### 3.4.2 Projets immobiliers
 
@@ -954,7 +927,6 @@ Les dépassements en coût et en délai des opérations en phase « travaux » s
 - A Port-au-Prince (Haïti), une faillite de l’entreprise générale en 2015 a obligé le MAEDI à résilier le marché du titulaire et à relancer un appel d’offres pour permettre l’achèvement des travaux, décalant la livraison des travaux de début 2016 à mi 2018. Le gros œuvre est achevé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Pour le reste les projets concernent : Doha (Qatar)
 
@@ -979,7 +951,6 @@ L’unique grand projet d’investissement envisagé en France concerne le site 
 - projet « Aile des gardes et accueil du public », qui consiste en la rénovation de l’Aile des gardes et en la mise aux normes de sûreté de l’entrée du 1 rue Esnault Pelterie / 5,2 M€. Au total, le projet QO21 est donc estimé à 73 M€ (coût révisé du projet). La baisse du coût global est due au report de l’opération de remise aux normes du restaurant administratif. La durée révisée du projet est due au report du second jury du concours européen d’architecture à la fin d’année 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 ### INDICATEUR 3.5 transversal Efficience de la fonction achat
 
@@ -1010,7 +981,6 @@ En ce qui concerne les moyens d’actions mis en œuvre, le MEAE s’inscrit ple
 Par ailleurs, au-delà de la recherche de l’efficacité économique, le ministère veille dans la mesure du possible à ce que ses marchés publics se conforment effectivement aux politiques transversales développées par la DAE (clauses en faveur des personnes éloignées de l’emploi, clauses environnementales, accès des PME à la commande publique, recours à des solutions innovantes). Un référent « achats responsables », chargé de favoriser l’insertion de clauses sociales et environnementales dans les marchés, a été désigné au début de l’année 2017. Enfin, toujours dans le cadre d’une démarche interministérielle, les appels d’offre émis par le MEAE incluent désormais une clause invitant les titulaires de ses marchés à indiquer les dispositions volontaristes qu’ils mettent en place en matière d’égalité entre les hommes et les femmes et de non-discrimination.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1045,7 +1015,6 @@ Par ailleurs, au-delà de la recherche de l’efficacité économique, le minist
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1078,7 +1047,6 @@ Par ailleurs, au-delà de la recherche de l’efficacité économique, le minist
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1103,7 +1071,6 @@ Par ailleurs, au-delà de la recherche de l’efficacité économique, le minist
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1138,7 +1105,6 @@ Le budget du programme 105 « Action de la France en Europe et dans le monde » 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les crédits du programme sont modifiés par la prise en compte des transferts suivants :
 
@@ -1184,7 +1150,6 @@ La correction technique correspond à un abattement de la vacance sous plafond p
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 41 -->
 
 REMARQUES LIMINAIRES CONCERNANT L’ENSEMBLE DES PROGRAMMES DE LA MISSION « ACTION EXTERIEURE DE L’ETAT » ET LE PROGRAMME « SOLIDARITE A L’EGARD DES PAYS EN DEVELOPPEMENT »
 
@@ -1227,7 +1192,6 @@ REMARQUES LIMINAIRES CONCERNANT L’ENSEMBLE DES PROGRAMMES DE LA MISSION « ACT
 - la loi sur le « Justice du XXIe siècle » a prévu le transfert des compétences du tribunal de grande instance de Paris au titre des pactes civils de solidarité souscrits par des français à l’étranger vers le service central de l'État civil du MEAE, ce qui se traduit par le transfert de 2 ETPT d'agents titulaires et CDI en administration centrale.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Au total, en 2018, le plafond d’autorisation d’emplois ministériel baisse de 304 ETPT. Par catégorie d’emplois, cette diminution est répartie comme suit :
 
@@ -1277,7 +1241,6 @@ EVOLUTION DES EMPLOIS
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 43 -->
 
 <!-- tableau id=p043-t113 pages=43 -->
 - **Titre** : Total schéma d’emploi 2018
@@ -1325,7 +1288,6 @@ HYPOTHESES D’ENTREES
 Au niveau ministériel, le remplacement des partants est assuré dans la limite des évolutions du plafond d’emplois présentées ci-dessus. Par catégorie, les entrées d’agents titulaires se font presque exclusivement sur des postes d’administration centrale (première affectation des lauréats de concours avant un départ à l’étranger).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1377,7 +1339,6 @@ Les 7 793 ETPT du programme 105 rassemblent les personnels servant dans les dire
 - Direction de la coopération de sécurité et de défense (DCSD), y compris son réseau à l’étranger (expatriés et personnels de droit local).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 45 -->
 
 ### Action 6 : SOUTIEN
 
@@ -1413,7 +1374,6 @@ JUSTIFICATION DES PREVISIONS ET DE LA CIBLE
 La prévision actualisée 2017 affiche un ratio d’efficience de la gestion des ressources humaines inférieur à la prévision réalisée dans le cadre du PAP 2017 car l’exercice de programmation des effectifs 2017 en administration centrale a permis d’identifier des suppressions de postes parmi les effectifs gérants. Ces mesures auront pour conséquence d’améliorer le ratio d’efficience, et ce en dépit de l’importante diminution prévisionnelle des effectifs gérés, liée d’une part au schéma d’emplois 2017 et d’autre part au transfert de près de 140 experts techniques internationaux vers des opérateurs. Ce transfert progressif des missions d’expertise vers les opérateurs (Expertise France, AFD), qui devrait s’achever en 2018, ainsi que le schéma d’emplois de -100 ETP demandé au Ministère de l’Europe et des Affaires étrangères pour 2018 expliquent la baisse prévisionnelle des effectifs gérés entre 2017 et 2018. Pour 2020, la cible s’appuie sur les schémas d’emplois de - 100 ETP inscrits en lettre plafond pour les années 2018 à 2020.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p046-t138 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1475,7 +1435,6 @@ Le montant prévu au titre du versement de l'allocation d'aide au retour à l'em
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 47 -->
 
 Il est prévu de verser au titre de l'indemnité dite de garantie individuelle de pouvoir d'achat (décret n° 2008-539 du 6 juin 2008) un montant de 49 507€ sur le programme 105, au profit de 92 bénéficiaires.
 
@@ -1510,7 +1469,6 @@ La comparaison entre prévision et réalisation doit tenir compte du profil de r
 Pour les agents expatriés relevant des trois catégories d’emplois G2, G3 et G4, ces coûts intègrent les indemnités de résidence à l’étranger qui sont revues chaque trimestre, selon les évolutions monétaires de change et de prix de chaque pays, afin de maintenir constant le pouvoir d’achat des agents expatriés (en cas d’appréciation de l’euro, les indemnités sont diminuées pour neutraliser les effets d’aubaine, en cas de dépréciation, les indemnités sont augmentées pour compenser la perte de pouvoir d’achat). Par conséquent, les coûts sont susceptibles de varier d’une année sur l’autre de manière significative. Ainsi, en 2016, la hausse des coûts d'entrée et de sortie des G2 s'explique, d'une part, par les effets défavorables de change et de prix, d'autre part, dans le cadre de la politique de MAEDI XXI, au redéploiement progressif des agents dans les pays émergents du G20 où les indemnités de résidence à l'étranger sont plus élevées. Pour les contractuels G3, cette hausse s'explique à la fois par les effets de change et de prix et par le recrutement d'agents contractuels aux profils de rémunérations plus élevés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Pour la catégorie d'emploi G4 des militaires, outre les effets de change et de prix, l'augmentation des coûts se justifie également par un changement dans la méthodologie de calcul. La fiabilisation et l'harmonisation des fichiers de paie militaires, entreprises depuis deux ans, ont en effet permis de se baser sur les flux entrants et sortants réels des quatre armes. Les coûts entrants et sortants ainsi obtenus sont davantage cohérents avec la masse salariale que représente cette catégorie et au redéploiement des militaires des postes diplomatiques et consulaires de la zone Europe vers les zones sensibles de l'arc de crise où les indemnités de résidence à l'étranger sont fortes.
 
@@ -1539,7 +1497,6 @@ En 2018, en plus du protocole PPCR pour les agents titulaires, les principaux ch
 Enfin, l’enveloppe attribuée permet de couvrir l’effet report sur 2018 des mesures mises en œuvre dans le courant de l’année 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 49 -->
 
 <!-- tableau id=p049-t137 pages=49 -->
 - **Titre** : Le détail des mesures catégorielles sur le périmètre ministériel est consultable dans le tableau ci-dessous :
@@ -1586,7 +1543,6 @@ La contribution financière à la Mutuelle des affaires étrangères et europée
 D’autres associations bénéficient également de subventions (AFCA – Association française des conjoints d’agents, AACS – Association artistique culturelle et sportive à Paris, ASCAEN – Association sportive et culturelle des affaires étrangères à Nantes, AAEMAE – Association amicale d’entraide des affaires étrangères, ARAMAEN – Association des retraités et anciens du MEAE à Nantes, AREMAE - Association des retraités du MEAE à Paris et l’adhésion du ministère à CINDEX et à l’ICDN, organismes permettant aux conjoints d’agents de bénéficier de certains avantages lorsqu’ils suivent leur conjoint en poste). Ces associations proposent des activités artistiques, culturelles et sportives ou mènent des actions sociales au bénéfice du personnel, des retraités et de leur famille.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La dotation « prévention » concerne principalement les frais médicaux (analyses, consultations) liés aux visites de départs en poste, mais également le fonctionnement du service de la médecine de prévention, dont l’activité ordinaire se traduit par environ 2 972 consultations par an. Cette dotation inclut, par ailleurs, la prise en charge d’éventuels frais d’hospitalisation en France d’agents de droit local (ADL).
 
@@ -1629,7 +1585,6 @@ Le projet SAPHIR (système d’archivage pour l’histoire, l’information et l
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 51 -->
 
 ### DIPLOMATIE V2
 
@@ -1690,7 +1645,6 @@ L’outil de comptabilité à l’étranger « Crocus », successeur de « Corè
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p052-t126 pages=52 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1710,7 +1664,6 @@ En outre, le transport des pièces papier entre les postes diplomatiques et la D
 Côté systèmes d’information, le projet permettra de supprimer les serveurs Windows des petits postes diplomatiques et consulaires.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 53 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1754,7 +1707,6 @@ Les engagements non couverts au 31 décembre 2017 sont estimés à 146,26 M€ e
 - des restes à payer sur divers engagements non soldés en fin de gestion à l'administration centrale ou à l'étranger. Les CP demandés en 2018, 2019 et 2020 sur AE antérieures à 2018 s’élèvent à 22,46 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1802,7 +1754,6 @@ Hors dépenses de personnel, les dépenses de l'action n°1 « Coordination de l
 Les visites en France de chefs d’État et de gouvernement (visites d’État, visites officielles et de travail, sommets bilatéraux et séminaires intergouvernementaux) ont augmenté depuis 2016, de même que les tarifs pratiqués dans le cadre des marchés publics concernés. Les visites d’État, d’un format de prise en charge plus important, se caractérisent par un pavoisement spécifique de certains édifices publics et d’artères de la ville de Paris et peuvent s’accompagner de déplacements en régions. Le coût global d’une visite d’État est en moyenne de 0,14 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 55 -->
 
 La dotation relative à l'accueil des personnalités s’élève à 0,55 M€ en AE et en CP. Elle concerne les frais occasionnés par l'ouverture des pavillons ou des salons d'honneur dans les aéroports de Paris et de Strasbourg et la délivrance de badges d’accès aux personnels des ambassades étrangères en France.
 
@@ -1838,7 +1789,6 @@ Les frais de déplacements ministériels couvrent les frais de transport et d’
 Les crédits de fonctionnement de l'Hôtel du ministre sont révisés à hauteur de 1,9 M€ en AE et CP. Ils sont nécessaires à la mise en œuvre d’événements organisés dans les salons de l’Hôtel du ministre ou du château de la Celle-Saint-Cloud : restauration, achat de cadeaux diplomatiques ou de communication et autres dépenses courantes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les dépenses à l'extérieur de l'Hôtel du ministre, d'un montant de 75 000€, regroupent les frais de restaurant ou de traiteur des cabinets, ainsi que les dépenses annexes effectuées hors Hôtel du ministre (location de salle ou de bus lors de séminaires, etc.).
 
@@ -1872,7 +1822,6 @@ Le Programme d'invitations de journalistes étrangers (0,54 M€) permet à des 
 Les subventions aux associations de presse diplomatique s'élèvent à 28 000 €. Le MEAE maintient son appui à l’Association de la presse étrangère (APE) et à l’Association de la presse diplomatique française (APDF) et augmente son effort vers la Maison des journalistes (MDJ) afin de marquer son soutien à l’accueil en France de journalistes étrangers dans l’impossibilité d’exercer leur profession dans leur pays d’origine.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 57 -->
 
 <!-- tableau id=p057-t138 pages=57 -->
 - **Titre** : 4) Centre de crise
@@ -1934,7 +1883,6 @@ Les dépenses hors titre 2 de l'action n° 2 « Action européenne » s'élèven
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Ces crédits participent à l'information sur l'Europe. Les subventions sont notamment versées au profit d’associations, de centres de recherche et d’instituts qui favorisent les échanges sur l’Europe, développent des actions d’information et de formation et organisent des conférences et des universités d’été sur les questions européennes. Le ministère de l'Europe et des affaires étrangères soutient par ailleurs, à hauteur de 0,1 M€, le Centre d’information sur les institutions européennes (CIIE) qui participe au développement du statut européen de la ville de Strasbourg.
 
@@ -1977,7 +1925,6 @@ Les dépenses de l’action 04 « contributions internationales » s’élèvent
 Le ministère de l’Europe et des affaires étrangères a une compétence générale en matière de suivi des enjeux diplomatiques et de pilotage stratégique des organisations internationales. 83 organisations, conventions et programmes internationaux sont rattachés au programme 105 pour le versement des contributions obligatoires qui servent à financer leur budget ordinaire, pour un total de 119 contributions internationales. Cette action couvre la part de la France dans le financement de 14 opérations de maintien de la paix (OMP) de l’ONU. D’autres ministères versent cependant certaines contributions obligatoires dont les enjeux sont circonscrits à leur domaine de compétence sectoriel et sans impact plus large sur le système international et les relations internationales.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 59 -->
 
 Plusieurs directions, thématiques ou géographiques, du ministère de l’Europe et des affaires étrangères sont chargées de suivre l’action des organisations internationales rattachées au programme, d’y définir les positions françaises et d’effectuer, en liaison avec la direction des affaires financières, le suivi des contributions internationales correspondantes. Le ministère s’appuie, par ailleurs, sur le réseau des représentations permanentes de la France. Il entretient des relations étroites avec le Parlement et avec la société civile, en vue de prendre en compte leurs préoccupations et propositions, d’expliquer et de valoriser les positions de la France dans les négociations internationales.
 
@@ -2007,7 +1954,6 @@ Le montant des versements à opérer au titre des contributions internationales 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Un mécanisme de couverture du risque de change pour 2018 est mis en place par le ministère avec l’Agence France Trésor à hauteur de 491,4 millions de dollars américains et de 34,6 millions de francs suisses, soit un taux de couverture de 80 % des contributions en devises.
 
@@ -2054,7 +2000,6 @@ Toutes les contributions payables en devises ont été valorisées en euros aux 
 Les crédits alloués au paiement des contributions aux OMP en 2018 apparaissent stables par rapport à la LFI 2017. La dotation est calibrée selon une hypothèse de stabilisation du budget global des OMP voté à l’ONU en juin 2017, et prend en compte la fermeture de la mission en Côte d’Ivoire (ONUCI), la transformation de la MINUSTAH (Haïti) suite à la perte de sa composante militaire, ainsi que la décroissance de la MINUAD (Darfour) et de la MINUL (Libéria).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 61 -->
 
 À titre d’information, le budget de la MINUSTAH, mission qui s’arrête en décembre, sera poursuivi au titre de la mission des Nations Unies pour l’appui à la justice en Haïti(MINUJUSTH) à partir de janvier 2018 avec un mandat recentré sur le renforcement des institutions et de l’état de droit, l’appui à la police nationale et le suivi de la situation en matière de droits de l’Homme.
 
@@ -2112,7 +2057,6 @@ Les crédits alloués pour le paiement des contributions internationales en euro
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p062-t118 pages=62 -->
 |  |  |
@@ -2158,7 +2102,6 @@ La mise en œuvre du Plan d'action gouvernemental contre la radicalisation et le
 - renforcement de la sûreté et de la sécurisation des approches aérienne et maritime ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 63 -->
 
 - soutien au développement des architectures de sécurité maritime ;
 
@@ -2198,7 +2141,6 @@ La mise en œuvre du Plan d'action gouvernemental contre la radicalisation et le
 Il s'agit d'apporter un soutien au renforcement des capacités des partenaires dans les domaines de la défense, de la sécurité et de la protection civile, par l'intermédiaire de la mise en place à l’étranger d'un réseau de coopérants en qualité de conseillers de haut niveau auprès des autorités civiles et militaires des États ainsi que des organisations régionales partenaires, de formations en France ou à l’étranger des cadres civils et militaires aux domaines de défense et de sécurité, de missions d’expertise et d'aide logistique directe. L'action se caractérise par des projets bilatéraux ou l’apport d'expertise aux projets portés par des financements internationaux. Chaque projet est évalué individuellement ou à l’échelle de chaque pays partenaire dans le cadre de la réforme des systèmes de sécurité (RSS).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### * Les actions consacrées à la formation des élites et des cadres (défense et sécurité) sont évaluées à 21,48 M€ :
 
@@ -2219,7 +2161,6 @@ L'expertise conceptuelle, technique et logistique met les savoir-faire français
 La DCSD intervient de la même façon dans les domaines de la protection civile : coordination des moyens dans le cadre de la gestion de crise, déminage, lutte contre les pollutions, secours aux personnes et soutien aux capacités de secours post-attentats ou post-catastrophes naturelles, lutte contre les feux de forêts, participation à la mise sur pied d'unités locales de protection civile. Certains projets (Tunisie, Afrique de l'Ouest) sont mis en œuvre par l'opérateur Expertise France.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 65 -->
 
 * Les actions consacrées à l’aide logistique directe aux partenaires sont évaluées à 7,15 M€.
 
@@ -2251,7 +2192,6 @@ Ces crédits se caractérisent par une certaine rigidité en raison du poids des
 Des fonds de concours et attributions de produits sont attendus à hauteur de 0,72 M€, au titre de la rémunération de certains services rendus par le MEAE au bénéfice des archives diplomatiques, du produit des cessions de biens mobiliers reçus de tiers situés en métropole, en outre-mer et à l’étranger, de la participation du FIPHFP à l'insertion des personnes en situation de handicap, ainsi que des recettes perçues au titre de la location d'immeubles à l'étranger.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p066-t156 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2295,7 +2235,6 @@ La dotation de la valise diplomatique a été déterminée en fonction d'un cont
 Les dotations consacrées au fonctionnement des services parisiens et des services nantais couvrent principalement la convention de réponse au standard téléphonique portée par l’UGAP, le nettoyage des locaux, le carburant, l’entretien et les assurances des véhicules, ainsi que l’approvisionnement courant des services en mobilier, fournitures de bureau, papier et habillement professionnel. Les travaux d’édition, les achats de publications officielles et les coûts de publication des appels d’offres du MEAE y sont également financés.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 67 -->
 
 Le budget dédié au centre de conférences ministériel (CCM) finance principalement les marchés qui participent au fonctionnement du centre : aménagements des espaces événementiels, prestations de ménage et de maintenance, personnels intérimaires pour les réceptions, traiteur et restauration, décoration florale, blanchisserie, maintenance des équipements audiovisuels.
 
@@ -2328,7 +2267,6 @@ Le MEAE a fait du développement de la formation professionnelle en ligne un obj
 Enfin, pour tenir compte du contexte budgétaire contraint, l’effort de rationalisation des coûts de l’ensemble de ces actions sera poursuivi, à qualité constante, en privilégiant notamment les modalités suivantes : le recours à l’expertise interne et aux offres interministérielles ; la professionnalisation des formateurs occasionnels internes dans la mesure où elle permet de fournir des formations de meilleure qualité, plus adaptées aux besoins du ministère et à un coût moindre que celui engendré par le recours à un prestataire extérieur ; l’utilisation des locaux du ministère pour organiser les concours et examens professionnels dont le nombre de candidats n’excède pas une centaine.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le budget dédié à l'action sociale est détaillé en fin de justification au premier euro des dépenses de personnel du présent programme.
 
@@ -2367,7 +2305,6 @@ La DSI conçoit et met en œuvre, pour et en concertation avec les directions de
 Le budget alloué pour les dépenses d’informatique et de télécommunication s’élèvent à 38,67 M€. Elles sont détaillées au travers de quatre opérations budgétaires et regroupent des activités de titre 3 et de titre 5.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 69 -->
 
 ### Services bureautiques
 
@@ -2400,7 +2337,6 @@ Les crédits prévus pour le domaine finances (3 M€) seront principalement des
 Le domaine action diplomatique (1,5 M€) regroupe les actions relatives aux évolutions de l’application Diplomatie V2 et sa montée en charge interministérielle. Elle reste l’un des principaux vecteurs de la transformation numérique du ministère, et répond à ses besoins spécifiques de mobilité, de rayonnement et de sécurité. Avec une proportion de plus en plus importante de ses utilisateurs en dehors du ministère, des travaux de consolidation sont nécessaires. Par ailleurs, il constituera peu à peu le socle de la communication unifiée du MEAE.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les crédits du domaine des moyens généraux (0,5 M€) sont consacrés à la maintenance évolutive des applications dédiées à la sécurité des diplomates et des Français à l’étranger, à celles relatives à la gestion des inventaires patrimoniaux et aux logiciels de gestion des déplacements et de la valise diplomatique.
 
@@ -2438,7 +2374,6 @@ L’enveloppe consacrée aux dépenses d’énergie et fluides s’élève à 4,
 Le budget dédié à la décoration et au patrimoine est principalement utilisé pour l’aménagement du site du Quai d’Orsay et la rénovation des espaces de réception des résidences de France et de quelques bureaux de chefs de poste dans les chancelleries à l’étranger. Le MEAE poursuit, par ailleurs, son effort d’enrichissement de ses propres collections, d’entretien du patrimoine et d’apurement des stocks à restaurer, ainsi que le rapatriement depuis l’étranger d’œuvres et de mobiliers appartenant à des institutions déposantes.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 71 -->
 
 Le loyer et les charges locatives associés au bâtiment des archives diplomatiques de La Courneuve sont versés dans le cadre d’une opération de partenariat public / privé. L’engagement global de cette dépense (141,7 M€), réalisé fin 2008 pour une durée de 30 ans et aux termes duquel la propriété sera transférée à l’État, fait l’objet d’une liquidation annuelle.
 
@@ -2478,7 +2413,6 @@ ACTION N° 07 34,1 %
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Hors dépenses de personnel, l'action n°7 «Réseau diplomatique» regroupe les moyens des postes diplomatiques et consulaires et se décompose en crédits de fonctionnement (218,27 M€ en AE et 217,81 M€ en CP) et en dépenses d'investissement (65,44 M€ en AE et CP). Il s'agit des dépenses de fonctionnement et d'investissement réalisées par les ambassades (fonctionnement courant, frais de représentation, véhicules, etc.) ainsi que les dépenses liées à l'immobilier à l'étranger, telles que l'entretien et la maintenance, les locations et les loyers budgétaires, ou encore l'entretien lourd ou la sécurisation des emprises. Cette action comprend également les indemnités de changement de résidence qui sont liées aux voyages réalisés par les agents en application de leur statut (mutations, congés, indemnisation).
 
@@ -2525,7 +2459,6 @@ Des ressources supplémentaires sont attendues en 2018 au titre des fonds de con
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 73 -->
 
 Le budget total de fonctionnement des ambassades s'élève à 83,66 M€. Le montant des crédits demandés intègre un transfert en base de 0,07 M€ en provenance du programme 151. Cette ligne inclut en outre les dépenses de l’ensemble des administrations partageant les locaux diplomatiques.
 
@@ -2548,7 +2481,6 @@ S'agissant des véhicules et gros matériels, la rationalisation de la gestion d
 Une provision est établie pour les contentieux et transactions sur contrats ADL, compte tenu de la charge croissante liée aux contentieux et aux transactions diverses intervenant dans le réseau à l'occasion du départ anticipé de personnels de droit local.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p074-t140 pages=74 -->
 - **Titre** : 2) Immobilier à l'étranger
@@ -2583,7 +2515,6 @@ Les loyers budgétaires à l’étranger concernent 138 biens (1 de moins qu’e
 Cette activité est dotée en 2018 de 19,0 M€, soit 604 777 € de moins qu’en LFI 2017 suite au transfert de la gestion des experts techniques internationaux (ETI) à l’Agence française de développement et Expertise France.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 75 -->
 
 Le montant est fonction des mouvements de personnels. Les autres déterminants de la dépense sont le lieu d’affectation, la composition familiale et les fonctions exercées en poste.
 
@@ -2654,7 +2585,6 @@ L'effort consacré à la sécurisation des emprises du réseau français à l'é
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les installations utilisant des technologies mécaniques et/ou électroniques nécessitent une maintenance permanente, de nombreuses opérations pour des montants variant de 10 000 à 100 000 euros (remplacement de matériels, dépannage, travaux de sécurisation partiels) sont également opérées chaque année pour 5 M€.
 
@@ -2669,7 +2599,6 @@ L'enveloppe consacrée aux frais de déménagement des gendarmes(2,40 M€) est 
 Le budget prévu pour les véhicules blindés s'élève à 5,03 M€. Il doit permettre de poursuivre l'harmonisation, l'extension et le rajeunissement de ce parc automobile. La direction de la sécurité diplomatique s'appuie sur une convention pluriannuelle signée avec l'UGAP pour ces acquisitions. Les frais d'acheminement sont inclus dans ce budget, ainsi que les dépenses d'entretien.
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME 185 -->
 
 # Diplomatie culturelle et d'influence
 
@@ -2688,7 +2617,6 @@ Le budget prévu pour les véhicules blindés s'élève à 5,03 M€. Il doit pe
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Diplomatie culturelle et d'influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2711,7 +2639,6 @@ Ces orientations se déclinent selon les axes stratégiques suivants :
 Ce dispositif  est actuellement en cours de révision, avec notamment pour objectif d’aider un nombre plus important de PME et d’entreprises de taille intermédiaire (ETI) à se projeter à l’export. Une réforme du dispositif de soutien à l’export est en cours, qui vise à le rapprocher du tissu économique en créant des « guichets uniques » de soutien à l’export, en liaison avec les régions, de manière à amener et accompagner de nouvelles entreprises vers l’exportation. Business France devrait jouer un rôle important dans ce dispositif, qui visera à assurer la continuité du suivi de l’entreprise, de son territoire jusqu’à son accompagnement sur les nouveaux marchés sur lesquels elle cherchera à s’implanter. Ces guichets uniques devront pouvoir s’appuyer sur une offre de financement export renforcée et également rendue plus lisible, dans le cadre d’un travail mené conjointement avec le Ministère de l’économie.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 79 -->
 
 Le travail sur les filières, qui vise à favoriser la constitution d’une offre française intégrée dans certains secteurs d’excellence, fait également l’objet d’une réflexion - périmètre de certains secteurs, évaluation de l’action des fédérateurs (personnalités bénévoles issues de ces secteurs qui travaillent à la constitution de cette offre française intégrée), adossement aux comités stratégiques de filières pilotés par le ministère de l’économie L’accompagnement des grands contrats à l’export fera également l’objet d’un suivi renforcé, à partir de la veille réalisée par nos ambassades et en liaison avec les entreprises concernées. Le dispositif des « représentants spéciaux », personnalités bénévoles désignées par le ministre et qui sont chargés de soutenir nos relations avec certains pays clés pour notre balance commerciale, est également en cours d’évaluation, afin d’en assurer la plus grande valeur ajoutée et le meilleur ciblage possible.
 
@@ -2736,7 +2663,6 @@ La forte attractivité des établissements d’enseignement français à l’ét
 Au-delà de notre réseau, le soutien au développement d’une offre éducative francophone de qualité est un enjeu stratégique essentiel. Dans un cadre concurrentiel croissant, il faut en particulier répondre aux besoins éducatifs de masse en Afrique. La prise en compte de ce défi a donné naissance, à l’issue d’un processus interministériel, au label FrancEducation, dont l'essor a été très substantiel ces dernières années. A la rentrée 2017, il distinguera 210 établissements dans 44 pays, soit près de 100 000 élèves scolarisés. Ceci témoigne d’un intérêt des systèmes éducatifs nationaux pour une éducation bilingue francophone de qualité que nous continuerons de stimuler et de soutenir. En complément et en soutien, dans le cadre de la modernisation de notre offre, le projet d’une École française numérique à l’étranger (EFNe), mesure phare du projet de réforme du Ministère MAEDI 21, a été annoncée à la fin 2015, en lui fixant pour objectif d'être accessible partout et à tous les publics et de rassembler un million d'inscrits d'ici 2025. Située à la croisée de la diplomatie d’influence, du développement de la francophonie et de l’économie, celle-ci visera à démultiplier les capacités de notre réseau éducatif et culturel pour répondre à la demande d’éducation bilingue francophone et de français dans le monde. Après une année 2017 consacrée à la définition concrète du projet et de son financement, son lancement devrait intervenir en 2018.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Diplomatie culturelle et d'influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 - Dans son intervention devant les ambassadeurs le 29 août 2017, le Président de la République a annoncé qu’il présentera dès le premier semestre 2018 un plan d’ensemble pour la promotion de la langue française et du plurilinguisme dans le monde et qu’il réunira en début d’année des personnalités de la société civile engagées pour le renforcement de la place de notre langue dans le monde. Enjeu majeur pour notre diplomatie d’influence, le renforcement de la présence et de l'attractivité de la langue française dans le monde est porté par l’accès aux médias français, l’enseignement du français et en français (notamment en Afrique) et la place du français sur internet et sur tous les supports numériques.
 
@@ -2751,7 +2677,6 @@ Le développement de ressources numériques pour apprendre et enseigner le fran�
 - L’intensification de notre politique d’attractivité à l’attention des élites et des talents étrangers est également un axe majeur tracé par le Président de la République pour notre diplomatie. Elle doit viser à la fois à attirer les étudiants des pays à fort développement économique et à offrir des mobilités d’études aux étudiants des pays du Sud, dans une optique de solidarité et de partenariat, sans négliger d’autres publics plus nouveaux, comme l’ont montré le succès de l’initiative « Make our planet great again » et les contacts établis avec plusieurs centaines d’étudiants et chercheurs américains souhaitant venir en France.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 81 -->
 
 Les bourses constituent l’un des principaux vecteurs de l’influence française à l’étranger. Afin de garantir la qualité de ces mobilités, il est nécessaire de capitaliser sur les apprenants étrangers issus des lycées français de l’étranger et d’encourager la mobilité «encadrée» des étudiants vers nos établissements d’enseignement supérieur, notamment par le renforcement des accords de partenariats inter-établissements à finalité diplômante et professionnalisante . Essentiels dans le contexte de mondialisation des savoirs, les partenariats soutenus par le MEAE permettent à nos établissements et à nos laboratoires de s’insérer dans les réseaux mondiaux pour attirer les meilleurs étudiants et chercheurs. Ils bénéficient des conseils et de l’accompagnement des ambassades de France, qui identifient les meilleurs partenaires en fonction des priorités thématiques locales et régionales et des retombées économiques potentielles. Le rôle des entreprises françaises est primordial pour mettre en place ces partenariats et les pérenniser en utilisant le capital humain formé en France ou « à la française ».
 
@@ -2766,7 +2691,6 @@ Cette action est portée par notre réseau de coopération et d’action culture
 L’Institut français organise pour cela des événements à l’étranger comme en France, en lien avec notre réseau culturel. Il œuvre à créer un environnement favorable à l’exportation des industries culturelles et créatives (ICC), en étroite complémentarité et concertation avec notamment les organismes et opérateurs placés sous la tutelle du ministère de la culture. Il est encouragé à développer des initiatives dans le cadre du réseau des établissements culturels européens EUNIC, en synergie avec les opérateurs culturels français et les collectivités territoriales.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Diplomatie culturelle et d'influence Programme n° 185 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 Afin de permettre à notre réseau de coopération et d’action culturelle à l’étranger de répondre aux enjeux et aux nouveaux défis de la diffusion culturelle, l’Institut français a inscrit le numérique au cœur de ses moyens d’intervention. Il développe actuellement le projet IF 360 qui élargira et facilitera l'accès à ses nombreuses plates-formes thématiques (IFcinéma, Culturethèque, IFverso, Ifmobile, etc.) qui constituent des ressources essentielles pour la promotion à l’international de l’offre culturelle française. L'Institut met également en œuvre des manifestations emblématiques pour nourrir le débat d’idées à l’échelle internationale, avec par exemple la Nuit des Idées initiée en 2016 au Quai d’Orsay, élargie à quarante pays en 2017 et reconduite en 2018.
 
@@ -2785,7 +2709,6 @@ Ces deux volets de notre action sont relayés à l’étranger par un réseau de
 - La promotion de l’expertise française dans le domaine de la protection et de la valorisation du patrimoine culturel et naturel, savoir-faire pour lequel la France est internationalement reconnue. La France est particulièrement engagée sur la question du patrimoine culturel menacé. En témoigne son engagement depuis 25 ans pour la préservation et la mise en valeur du site d'Angkor et plus récemment, l'organisation à son initiative de la Conférence internationale d'Abou Dhabi sur la protection du patrimoine culturel en péril et la création de l'Alliance internationale pour la protection du patrimoine dans les zones en conflit (ALIPH), qui a permis de collecter plus de 76 millions de dollars de promesses de dons. En 2018, le ministère continuera de promouvoir la valorisation à l'international de l'expertise française, que ce soit dans le cadre de l'ALIPH ou en accompagnant certains États dans la mise en œuvre de projets intégrés sur des sites classés, incluant la formation de professionnels locaux ou le développement du tourisme durable en veillant à la préservation de l'environnement.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 83 -->
 
 - La promotion de la préservation et de la mise en valeur des biens publics mondiaux (environnement, santé, éducation, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance, égalité hommes/femmes). La présentation de l’approche française lors des débats sur ces sujets dans les enceintes internationales et auprès des pays partenaires (participation à des forums, campagnes de mobilisation sur les problématiques environnementales, formations, etc.), relève du programme 185. Les projets et les programmes opérationnels qui couvrent ce champ sont eux portés par le programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement ». Ces actions respectent les cibles et les indicateurs des Objectifs du Développement Durable (ODD) adoptés en 2015 par l'Assemblée Générale des Nations Unies.
 
@@ -2810,7 +2733,6 @@ Les efforts de rationalisation du réseau culturel à l’étranger se sont pour
 ### INDICATEUR 3.1 Dynamisation des ressources externes
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2851,7 +2773,6 @@ Sous-indicateur 1.1.1 « Nombre d’élèves inscrits dans un cursus bilingue au
 Sources des données: MEAE/Direction générale de la mondialisation, de la culture, de l'enseignement et du développement international (DGM)
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 85 -->
 
 Le sous-indicateur fait référence au nombre d’élèves inscrits dans un cursus bilingue au sein d’un établissement ayant reçu le « Label FrancÉducation ». Ce label est accordé aux établissements privés ou publics travaillant sur programme national et présentant des sections bilingues francophones de haut niveau. La liste des établissements labellisés fait l’objet après chaque nouvelle campagne d’un arrêté ministériel.
 
@@ -2900,7 +2821,6 @@ L’indicateur recense le nombre d’utilisateurs actifs sur une année, c’est
 Pour renforcer la présence de la France dans le domaine de l’enseignement bilingue, le LabelFrancÉducation a été créé en janvier 2012. Ce label de qualité est attribué aux établissements d’enseignement scolaire étrangers qui offrent une formation d’excellence en français dans le cadre de leurs programmes nationaux. Il vise à créer un effet d’entraînement auprès des établissements bilingues de qualité. La dernière réunion interministérielle d’attribution du LabelFrancÉducation s'est tenue le 22 juin 2017 et a examiné 103 dossiers dont 71 nouvelles demandes et 32 demandes de reconduction. Un avis favorable a été émis pour 84 établissements, ce qui porte à 210 le nombre d’établissements labellisés, soit une augmentation de 34 % des établissements, après une augmentation de 70 % en 2016. La prévision 2017 a été revue à la hausse afin de tenir compte de cette forte croissance. Après cinq années d’existence, le label s’affirme comme un véritable réseau complémentaire de notre offre d’enseignement homologué et un dispositif reconnu que les postes continuent de s’approprier. Il est devenu un outil de communication et de positionnement pour les établissements bilingues d'excellence.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 La zone Afrique du Nord et Moyen-Orient présente le plus grand contingent d’établissements à la labellisation (26 demandes) grâce à l’intense travail mené avec les postes diplomatiques en 2016. Les États-Unis confirment par ailleurs la tendance à l’essor  de l’enseignement bilingue avec 12 dossiers. La campagne 2017 se caractérise enfin par des demandes de labellisation dans des pays émergents comme le Mexique, la Chine et l’Inde, portant à 45 le nombre de pays disposant d’établissements labellisés. Le premier forum régional du réseau des établissements « LabelFrancÉducation » a été organisé en avril 2017 pour la zone « Afrique du Nord et Moyen-Orient ». Cet événement a réuni au Caire, les représentants de 25 établissements labellisés d’Algérie, d’Égypte, du Liban, du Qatar et de Tunisie. En partenariat avec l’Institut français (IF), le Centre international d’études pédagogiques (CIEP) et TV5MONDE, et avec le soutien de l’ambassade de France en Égypte et l’Institut français d’Égypte, le forum a permis  de mutualiser les bonnes pratiques et de découvrir des outils et ressources au service de l’enseignement bilingue francophone.
 
@@ -2919,7 +2839,6 @@ Développée par Campus France, en partenariat avec Atout France et TV5MONDE, l�
 Application gratuitement téléchargeable sur mobiles (Apple et Android) et tablettes, Immersion France est destinée aux étudiants et adultes étrangers désireux de venir étudier le français en France, que ce soit en préparation d’un cursus universitaire ou dans le cadre d’un séjour touristique et linguistique. Plus de 400 offres de formation de qualité sont disponibles sur Immersion France, une application qui permet également de découvrir les régions françaises via une carte interactive, animée par un ensemble de vidéos et de photos. 130 000 étrangers viennent chaque année étudier le français en France.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 87 -->
 
 ### OBJECTIF N° 2
 
@@ -2957,7 +2876,6 @@ Ce sous-indicateur fait référence au nombre de contrats conclus dans les pays 
 L'implication du poste aura été significative lorsque l'intervention du chef de poste ,du chef du service économique et/ou du chef du bureau Business France aura aidé à la signature du contrat grâce à la mise à disposition d'informations sur le marché et/ou sur les décideurs et processus de décisions locaux, ou encore grâce à une intervention auprès des décideurs pour valoriser l'offre, notamment via un appui financier obtenu dans le cadre de l'aide-projets instruite par le poste.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2998,7 +2916,6 @@ Sources des données: MEAEI/Admission Postbac.
 Les élèves de terminale des lycées français de l’étranger suivent les procédures de préinscription dans l’enseignement supérieur français sur le portail national « Admission-Postbac » (APB). Celui-ci repose sur un traitement informatisé des candidatures et permet une analyse fine de l'information et un suivi des candidatures durant toute la campagne (de janvier à septembre). Le portail APB intègre cette année plus de 11 000 formations accessibles après le baccalauréat. Toutefois, certaines formations très attractives pour les élèves de notre réseau à l’étranger ne sont pas intégrées au portail et conservent un recrutement particulier. Il s’agit notamment de Sciences Po Paris, des Instituts d’études politiques en régions, de l’université de Paris Dauphine et de la plupart des écoles de commerce après bac. Les admissions dans ces établissements se situent hors du périmètre Admission-Postbac et ne sont donc pas comptabilisées dans cet indicateur. Pour mémoire, la réponse des candidats (acceptation définitive) sur APB est déclarative, les candidats procèdent ensuite à leur inscription auprès de l’établissement choisi.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 89 -->
 
 Sous-indicateur 2.2.3 « Nombre d’étudiants étrangers inscrits en Master et Doctorat de l’enseignement supérieur français »
 
@@ -3031,7 +2948,6 @@ Depuis la modification du code de l’éducation (art.612-3) en janvier 2017, le
 Afin de sécuriser leur accès à l’enseignement supérieur, les candidats du réseau au baccalauréat général ont tous eu l’obligation de sélectionner un vœu de « licence à pastille verte » (licence libre, c'est à dire formation pour laquelle il y a, habituellement, suffisamment de places pour accueillir les candidats). Ces formations répertoriées par la direction générale de l'enseignement supérieur et de l'insertion professionnelle pouvaient habituellement accueillir tous les candidats les années précédentes.Or cette année près de 200 de ces licences à pastille verte ont été saturées lors de la première phase d’admission. Cela est dû à deux facteurs structurels : d’une part le pic démographique des générations 1998 et 1999, d’autre part le fait que les néo-bacheliers perdent leur priorité sur les candidats bacheliers des années antérieures en réorientation soit 143 000 candidats sur 809 000 au total sur APB. En effet, les années précédentes, les réorientés étaient  placés en second ordre de priorité. Au niveau national 117 000 élèves sont actuellement sans proposition, soit 12,5 % du contingent. Les élèves du réseau subissent ainsi les effets de saturation rencontrés sur le territoire. A ce jour, ce sont 400 élèves qui sont sans proposition d’admission, soir 5 % du contingent EFE.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 L’importance de la politique d’orientation et d’accompagnement vers l’enseignement supérieur a été confortée dans le plan d’orientation stratégique 2014-2017 de l’Agence pour l’enseignement français à l’étranger (AEFE), notamment avec la recommandation d’inclure un volet spécifique de politique d’orientation dans chaque projet d’établissement. Cette priorité est également inclue dans le contrat d'objectifs et de moyens signé le 29 juin 2016 entre le MEAE et l'AEFE pour la période 2016-2018. Pour mémoire, l'année 2016 a été marquée par une forte baisse du taux d’attractivité. La progression des prévisions pour la période 2017-2020 se fonde sur deux leviers : d’une part, la mise en œuvre de la politique d’orientation et d’accompagnement vers l’enseignement supérieur en lien avec l’AEFE et, d’autre part, la hausse du nombre de bacheliers étrangers dans le réseau des établissements d’enseignement français à l’étranger.
 
@@ -3050,7 +2966,6 @@ Après les événements qui ont marqué la fin d’année 2015 et l'année 2016,
 Les données 2016 sont encore prévisionnelles (données disponibles en décembre 2017). Pour parvenir à une prévision de 43 milliards d’euros en 2017, le ministère a retenu une hypothèse de l’ordre de + 5 %, correspondant à la prévision d’augmentation du nombre de touristes. Pour 2018, cette hausse devrait se confirmer, avec une croissance de près de 5 % par an, pour atteindre 45 milliards d'euros de recettes. Pour 100 millions de visiteurs étrangers, les recettes prévisionnelles s'élèveraient à 50 milliards d'euros, en prenant pour hypothèse que la recette par touriste reste constante.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 91 -->
 
 ### OBJECTIF N° 3
 
@@ -3096,7 +3011,6 @@ NB :
 - L’année où le projet est totalement pris en charge par les partenaires c'est-à-dire lorsque le poste ne joue plus un rôle déterminant, le projet n’est plus compté en projet cofinancé. L’indicateur ne mesure donc que les résultats à court terme de l’action du réseau sur d'une valorisation recensée auprès des postes culturels de manière annuelle au moyen d'une enquête.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Sous-indicateur 3.1.2 « Part des ressources propres dans les ressources des établissements français à l’étranger (AEFE) »
 
@@ -3147,7 +3061,6 @@ La prévision 2018 a été réévaluée à la baisse pour tenir compte des résu
 Il convient de noter la forte concentration de l'indicateur (six pays représentent près de la moitié des cofinancements recensés en 2016). Par ailleurs, on note une stagnation voire un léger retrait de l'effet de levier constaté à nouveau en 2016. Dans un contexte de forte contrainte budgétaire, le maintien d'une prévision égale au volume de cofinancements levé en 2016 traduit la forte mobilisation des postes autour de cet enjeu.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 93 -->
 
 ### Sous-indicateur 3.1.2 « Part des ressources propres dans les ressources des établissements d'enseignement français à l'étranger »
 
@@ -3170,7 +3083,6 @@ Par ailleurs, la création, fin 2016, d'un fonds d'urgence tourisme est égaleme
 Cette mobilisation sans précédent du ministère, avec une réalisation des projets essentiellement sur l'année 2017, explique les prévisions exceptionnelles de la part du partenariat dans le budget de l'opérateur pour ce même exercice. A périmètre constant, les prévisions reflètent une part stable du partenariat dans le budget, soit 51 %. Le GIE reste donc pleinement engagé dans la recherche de partenariats pour maintenir un financement paritaire.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3207,7 +3119,6 @@ Cette mobilisation sans précédent du ministère, avec une réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 95 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3242,7 +3153,6 @@ Cette mobilisation sans précédent du ministère, avec une réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p096-t237 pages=96 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3265,7 +3175,6 @@ Cette mobilisation sans précédent du ministère, avec une réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 97 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3291,7 +3200,6 @@ Cette mobilisation sans précédent du ministère, avec une réalisation des pro
 Le programme 185 porte l’ensemble des crédits destinés à l’animation du réseau des services de coopération et d’action culturelle (SCAC), des instituts français à l’étranger (établissements à autonomie financière pluridisciplinaires) et des instituts français de recherche à l'étranger (établissements à autonomie financière scientifiques), ainsi qu’au soutien du réseau associatif des alliances françaises. Le réseau de coopération et d’action culturelle se compose de 154 services de coopération et d’action culturelle (SCAC), 124 établissements à autonomie financière (EAF) dont 98 EAF pluridisciplinaires (dotés de 137 antennes), la majorité sous la marque « Institut français » auxquels s’ajoutent 26 Instituts français de recherche à l’étranger – IFRE (dotés de 17 antennes). En 2016 , les Alliances françaises conventionnées étaient au nombre de 383. Le réseau abrite également 9 services scientifiques et 252 espaces et antennes Campus France dans 120 pays. Les établissements à autonomie financière (EAF) pluridisciplinaires ont vu leurs missions élargies sur le fondement d’une stratégie d’influence et de soutien à la mise en œuvre d’une diplomatie globale. Outre les missions traditionnelles de programmation culturelle et d’enseignement du français, ces établissements s’emploient à développer le débat d’idées, la promotion des industries culturelles et la création contemporaine, l’apprentissage du français de spécialité, la promotion des études en France, l’accompagnement des partenariats universitaires et de recherche et des échanges d’expertise, ainsi que la diffusion du savoir scientifique et technologique. Ils sont également amenés à prendre en charge de nouvelles missions liées à l’attractivité du territoire : diplomatie économique et promotion du tourisme notamment. Les alliances françaises, structures de droit local dont le statut est associatif, constituent de longue date des partenaires privilégiés de la politique d'influence française. Les alliances françaises concentrent souvent leur action sur les cours de français, mais mettent également en œuvre dans certains cas des activités dans le domaine culturel : elles jouent alors le rôle d’opérateur culturel et linguistique pour l’ambassade.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Adaptation du réseau culturel et de coopération
 
@@ -3306,7 +3214,6 @@ Les subventions aux quatre opérateurs relevant du programme 185 (AEFE, Institut
 Les dotations aux établissements à autonomie financière en 2018 (sur le programme 185 : dotations de fonctionnement: 40 374 348 € ; dotations pour opérations : 15 906 310 €).Les établissements à autonomie financière pluridisciplinaires ont vu leurs missions élargies depuis 2010 (voir supra). Leur périmètre couvre désormais de façon intégrée les trois champs : culture, langue française, attractivité. D’une part, les dotations de fonctionnement aux EAF et IFRE correspondent aux frais de fonctionnement et de structure des établissements et concernent l’ensemble des EAF et des Instituts français de recherche à l’étranger (IFRE). D’autre part, les dotations pour opérations aux EAF sont ventilées par action et par sous-action pour orienter une programmation sectorielle par grande thématique (français, culture, enjeux globaux, attractivité et recherche). Ces dotations sont par ailleurs complétées par la mobilisation de ressources propres et des cofinancements importants, dont la croissance est permise grâce à la pleine implication du réseau des établissements à autonomie financière. Dans le cadre d’une meilleure maîtrise et d’un pilotage plus précis de l’emploi public sur un périmètre élargi, un plafond des autorisations d’emplois des établissements à autonomie financière pluridisciplinaires et de recherche a été mis en œuvre à compter de 2010. Ce plafond couvre l’ensemble des emplois – subventionnés en partie par l’État – des agents de droit local correspondant à un contrat de travail à durée indéterminée (CDI) ou assimilé à un CDI compte tenu des particularités des règles locales du marchés du travail. Pour 2018, ce plafond est fixé à 3 449 ETP. Le plafond d’emplois des EAF concerne les agents de droit local recrutés sur contrat à durée indéterminée. Les autres types de contrats auxquels peuvent recourir les EAF leur permettent d’assurer le recrutement d’emplois techniques et qualifiés afin de répondre à l’évolution constante des besoins (dans les domaines de la communication, du marketing notamment). Ils permettent également d’adapter la gestion des ressources humaines aux dispositions juridiques et réglementaires relatives au droit du travail de certains pays.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 99 -->
 
 Bourses (64 572 657 €) Les bourses constituent un instrument important du MEAE pour promouvoir l'accueil et la formation en France des futures élites étrangères. Elles sont étroitement liées à la stratégie visant à renforcer l’attractivité de notre territoire dans une logique de diplomatie économique et d’influence. Les bourses sont attribuées, selon les cas, par les postes diplomatiques ou par l’administration centrale. Leur mise en œuvre est assurée principalement par l’établissement public à caractère industriel et commercial (EPIC) Campus France, opérateur unique créé par le décret du 30 décembre 2011 en application de la loi du 27 juillet 2010 sur l’action extérieure de l’État.
 
@@ -3331,7 +3238,6 @@ Les missions d'experts dans un pays étranger sont un moyen de coopération soup
 Les missions d’experts français chargés d'identifier, de mettre en place, d’évaluer des programmes de coopération et d'assistance technique, d’assurer un rôle de conseil et de formation ou de rencontrer des partenaires locaux, interviennent le plus souvent en complément des autres outils de coopération. L’organisation de ces missions de courte ou de moyenne durée (au minimum un jour et au maximum deux ans) est confiée à Campus France.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les invitations consistent à prendre en charge l'accueil et le séjour de personnalités étrangères qui se rendent en France pour des visites d'information de courte durée, la participation à des conférences ou à des séminaires. Ce séjour leur permet de rencontrer leurs homologues français dans le cadre d'échanges culturels, scientifiques ou économiques de haut niveau. Dans ce cadre, Campus France prend en charge les divers aspects du séjour en France : organisation des contacts et rendez-vous, réservation des chambres d'hôtels, voyages, accueil à l'aéroport, versement des per diem, interprétariat, etc. L'exigence en matière d'efficacité logistique est d'autant plus grande que ces séjours sont généralement de très courte durée, le plus souvent inférieurs à une semaine.
 
@@ -3348,7 +3254,6 @@ Cette dotation permet aux services d’administration centrale d’assurer l’a
 Les crédits d'appui logistique correspondent à des crédits liés à des interventions sectorielles qui ne peuvent pas être imputés sur des crédits d’intervention car ils ne répondent pas à l’un au moins des critères suivants, spécifiés par la LOLF pour les dépenses d’intervention (titre 6) : le bien ou la prestation est remis au destinataire final ; le bénéficiaire final est nominativement identifié ; le bénéficiaire final est distinct de l’État français. Ces crédits sont ainsi destinés, par exemple, au support logistique d’un assistant technique ou à l’achat d’ouvrages pour lesquels il n’est pas possible d’identifier nominativement le bénéficiaire. Le nom de cet instrument, auparavant « soutien », a été modifié afin de refléter au mieux et de préciser la destination des crédits qui y sont imputés.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 101 -->
 
 ### LA FONDATION ALLIANCE FRANÇAISE ET LE RÉSEAU MONDIAL DES ALLIANCES FRANÇAISES
 
@@ -3371,7 +3276,6 @@ En 2016, 813 alliances françaises locales sont présentes sur les cinq continen
 La Fondation Alliance Française estime le taux d’autofinancement moyen des AF à 96 % en 2016 (hors personnel expatrié). Ce taux d’autofinancement résulte de la démarche de professionnalisation (marketing, communication) entreprise par les Alliances et pilotée par la Fondation, à laquelle le ministère conditionne une partie de son soutien.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3421,7 +3325,6 @@ La correction technique (-10 ETPT) correspond à un abattement de la vacance con
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 103 -->
 
 Les commentaires sur l’évolution des emplois et les hypothèses d’entrées et de sorties ainsi que l’évolution de la rémunération pour l’ensemble des programmes du périmètre ministériel sont détaillés dans la justification au premier euro du programme 105.
 
@@ -3467,7 +3370,6 @@ Cette direction générale étant à la fois responsable du programme « Solidar
 Ils sont chargés de la mise en œuvre de la coopération bilatérale avec les pays et institutions partenaires. Les personnels expatriés de ces services sont très majoritairement des agents de catégorie A détachés d’autres administrations ou non titulaires dans les secteurs de l’éducation, de l’enseignement supérieur et de la recherche. Les SCAC emploient par ailleurs des agents recrutés localement, généralement affectés à des tâches administratives.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 -des établissements culturels pluridisciplinaires, établissements dotés de l’autonomie financière :
 
@@ -3510,7 +3412,6 @@ Ces établissements se différencient des précédents par leur secteur d’inte
 Le montant de l’allocation d’aide au retour à l’emploi (ARE) du programme 185 est de 0,58 M€ pour 55 bénéficiaires.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 <!-- tableau id=p105-t140 pages=105 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3556,7 +3457,6 @@ Le GVT positif (ou effet de carrière) du programme 105 est évalué à +0,45 M�
 Au niveau ministériel, les montants estimés sont les suivants : 7,59 M€ de GVT positif (+0,82 % de la masse salariale HCAS), -1,73 M€ de GVT négatif (soit -0,19 % de la masse salariale HCAS), soit un solde de +5,86 M€ (soit +0,63 % de la masse salariale HCAS).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p106-t136 pages=106 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3584,7 +3484,6 @@ Pour la catégorie d'emploi G4 des militaires, outre les effets de change et de 
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales hors CAS évoluent sensiblement selon les législations et organismes locaux. Par ailleurs, les écarts constatés entre les coûts de sortie et d'entrée s'expliquent notamment par le versement d'indemnités de fin de fonctions. Les coûts d'entrée sont en augmentation par rapport à 2015 en raison du recrutement d'agents de droit local sur des postes davantage qualifiés et à la transformation de postes de G2 en postes G5.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 <!-- tableau id=p107-t136 pages=107 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3625,7 +3524,6 @@ Les éléments détaillés figurent dans la justification au premier euro du pro
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3653,7 +3551,6 @@ Les éléments détaillés figurent dans la justification au premier euro du pro
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3675,7 +3572,6 @@ Les services de l’administration centrale assurent l’animation et la coordin
 Dans un environnement en pleine mutation, caractérisé par la numérisation, la montée en puissance de nouveaux opérateurs et une contrainte budgétaire forte, notre diplomatie culturelle se trouve confrontée à la nécessité de s’adapter et de se réinventer. Elle se réorganise sur des zones (pays émergents, Sahel, pays en crise) et des thématiques prioritaires (attractivité culturelle, promotion des industries culturelles et créatives, promotion de la diversité culturelle, mobilité étudiante, diplomatie scientifique). Un grand nombre d’initiatives et de coopérations se tissent sans que nous ayons à les initier. D’autres acteurs que l’État, comme les collectivités territoriales, les communautés d'universités et d'établissements (COMUE), les fondations et les entreprises privées, jouent également un rôle dans des projets culturels, de mobilité internationale, d’attractivité et de développement. Il paraît donc aujourd’hui nécessaire de repenser la manière de fonctionner de nos dispositifs, dont certains ont désormais davantage un rôle de coordinateur et de facilitateur que d'initiateur de projets. Le réseau culturel poursuit son évolution et se réorganise à la faveur de la mise en place de formats plus resserrés. Une coopération « hors les murs » est de plus en plus souvent promue par les Instituts français, en favorisant les projets entre institutions locales et françaises. En outre, le processus de révision de la carte de nos implantations se poursuit (suppression de l’institut français d’Indonésie à Medan, de l’antenne de l’Institut de Recherche sur l'Asie du Sud-Est Contemporaine de Thaïlande à Kuala Lumpur en Malaisie et de l’antenne de l’Institut français d'études sur l'Asie centrale du Kirghizstan à Tachkent en Ouzbékistan). Ces réorganisations tendent à rationaliser notre action, renforcent la visibilité de la marque « France » et facilitent les synergies entre les différents acteurs relevant de la diplomatie d’influence, du développement, des enjeux globaux et de la diplomatie économique. L’autonomie budgétaire y joue un rôle central en donnant au réseau la souplesse nécessaire à la génération de ressources propres (128,5 M€ en 2016), qui autorise des redéploiements budgétaires pour développer des activités moins génératrices de recettes. Dans les postes à présence diplomatique (25 postes en 2017), l’action de coopération et d’action culturelle reste portée, là où il s’avérait solide, par un opérateur unique : l’intervention de l’administration centrale se matérialise désormais  par un soutien  auprès d’un partenaire local (Alliances françaises, centres binationaux, ONG ou institutions de référence locale). Seuls 4 postes sur les 25 conservent un EAF (Turkménistan, Kirghizstan, Soudan du Sud et Monténégro).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Dans le cadre des objectifs fixés pour le budget quinquennal 2018-2022, le MEAE poursuivra les nécessaires adaptations de son réseau de coopération et d’action culturelle, en lien avec celles des réseaux diplomatique et consulaire (exemple du regroupement du Consulat Général de Haïfa et de l’antenne de l’Institut Français d’Israël au sein des locaux de l’antenne).
 
@@ -3713,7 +3609,6 @@ DÉPENSES DE FONCTIONNEMENT
 Ces dotations concernent l’ensemble des établissements à autonomie financière pluridisciplinaires. Les dotations de fonctionnement des Instituts français de recherche à l’étranger (IFRE) sont intégrées à l’action 4 « Attractivité et recherche ». Ces dotations complètent la part d’autofinancement de ces établissements. Les recettes propres des 98 EAF pluridisciplinaires (128,5 M€ en 2016) représentent plus du double des dotations reçues de l’État. Si le taux d’autofinancement de ces établissements est en moyenne de 68 % en 2016 (hors dépenses de personnels expatriés du MEAE), ce ratio est variable en fonction du contexte local. Les recettes perçues sur les cours de langue par certains EAF peuvent être minorées en raison du principe de non-concurrence avec les alliances françaises (pays d’Amérique latine, Corée du Sud, Croatie, Portugal). De plus, le niveau des recettes est également lié au potentiel de ressources, plus faible dans les pays en développement, ou encore en raison d’une réduction des activités liée à des contextes politiques (Libye, Irak, Yémen, Syrie) ou économiques particulièrement difficiles. En revanche, il est plus élevé dans les pays où la demande est forte (Allemagne, Japon, Maroc), notamment pour les cours de français, et où le contexte socio-économique est favorable. En règle générale, les ressources propres des EAF issues des cours de langue, des certifications ou des procédures CEF équilibrent les dépenses concourant à ces activités et contribuent également au financement du fonctionnement de ces établissements. Les dotations de fonctionnement versées aux EAF dépendent des prévisions de recettes et du niveau de dépenses courantes, dont une grande partie est constituée par la masse salariale des agents de droit local ou les frais de location, quand l’État n’est pas propriétaire des locaux.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 Communication(360 763 €) Ces crédits sont utilisés pour des publications et des manifestations nouvelles ou exceptionnelles, dans le champ de la diplomatie culturelle et d'influence et sont mis en œuvre par la DGM Évaluation(434 701 €) Ces crédits sont dédiés aux évaluations inscrites dans le programme d’évaluations stratégiques pour la période 2017-2018. La loi du 7 juillet 2014 d'orientation et de programmation relative à la politique de développement et de solidarité internationale prévoit dans son annexe l’approbation de ce programme par l’observatoire de la politique de développement et de solidarité, composé de parlementaires et de représentants du CNDSI (Conseil national de développement et de solidarité internationale). Le montant moyen d’une évaluation se situe entre 80 000 € et 100 000 €. Informatique(664 215 €) Ces crédits sont destinés à la mise en œuvre et la maintenance d’applications informatiques internes à la DGM. Ainsi, le logiciel de programmation et de gestion PRISME nécessite des opérations de maintenance. De même ces crédits seront utilisés pour financer la consolidation de passerelles entre le logiciel Prisme et CHORUS, mais également avec le logiciel de suivi comptable des EAF (AGE) et le système d’information et de gestion des bourses, missions, invitations de Campus France. Formation (136 464 €) Les crédits sont dévolus à l’organisation de formations destinées aux agents des services de coopération et d’action culturelle (SCAC) et des établissements à autonomie financière (EAF) pour améliorer leurs capacités de gestion, notamment dans le cadre de la fusion SCAC/EAF, ainsi qu’à des formations pour l’instruction, le suivi et l’évaluation de projets.
 
@@ -3732,7 +3627,6 @@ Frais de mission, de tournée et de représentation dans les postes (1 984 297 �
 Appui logistique aux projets de coopérations (2 190 338 €) Ces crédits permettent d'appuyer des actions menées dans les domaines de la coopération culturelle et de la promotion du français, des biens publics mondiaux et de l'attractivité et de la recherche. Ils servent notamment à la prise en charge de la logistique nécessaire à l'organisation de colloques, rencontres etc. Une description de leur utilisation est présentée dans la partie « éléments transversaux au programme ».
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 02 8,7 %
 
@@ -3766,7 +3660,6 @@ Ces priorités sont déclinées en autant de programmes et d’activités mis en
 La promotion de la culture et de la pensée françaises dans le monde se traduit principalement par le soutien aux industries culturelles et créatives (ICC), le renforcement de l’action audiovisuelle extérieure, la diffusion de la création contemporaine et de l'innovation culturelle françaises, l'organisation de débats d’idées et la valorisation de l’expertise française. Dans la continuité des orientations mises en œuvre en 2017, ces actions seront développées, en 2018, dans le cadre d’une stratégie globale visant à inscrire l’action culturelle extérieure, aux côtés de la diplomatie économique, au cœur de notre politique étrangère. Sa mise en œuvre mobilise tous les acteurs de notre diplomatie afin de faire converger les objectifs d’expansion économique, d'influence et de rayonnement culturel. Cette stratégie culturelle et d’influence s’appuie sur l’ensemble du réseau de coopération et d’action culturelle à l’étranger (instituts et alliances), sur des partenariats renforcés et un opérateur pivot, l’Institut français, qui a vu ses compétences s’étendre, au-delà des échanges artistiques, au débat d’idées, à la promotion de la langue française et à la diffusion des savoirs. Afin de permettre à notre réseau de coopération et d’action culturelle à l’étranger de répondre aux enjeux et aux nouveaux défis de la diffusion culturelle, l’Institut français a inscrit le numérique au cœur de ses moyens d’intervention et a développé de nombreuses plates-formes thématiques (IFcinéma, Culturethèque, IFProfs, IF 360°, etc...) qui sont autant de ressources essentielles pour la promotion à l’international de l’offre culturelle française.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 Les Instituts français et les Alliances françaises à l’étranger contribuent de manière déterminante à l’influence de la France. Ils participent à la modernisation de l’image de sa culture, de son économie et de sa société en partenariat avec des acteurs locaux. Cette action est développée en particulier dans les pays émergents et prescripteurs afin d’y faire mieux connaître la culture française dans ses expressions contemporaines. Dans ce cadre, les établissements du réseau culturel, en lien avec l’Institut français, développent une politique de suivi des talents et de meilleure connaissance des publics de l’action culturelle à l’étranger avec pour objectif de les diversifier, en privilégiant notamment les jeunes.
 
@@ -3806,7 +3699,6 @@ Dotations pour opérations aux EAF (français) (3 817 486 €)
 Les missions de ces établissements sont recentrées, dans le cadre d‘une stratégie d’influence, en particulier vers l’apprentissage du français langue étrangère et du français dit de spécialité. Les EAF, en tant qu’instruments de coopération dans les domaines culturel, linguistique, universitaire et scientifique, s’appuient systématiquement sur des partenariats pour mettre en œuvre leurs actions. Ces partenariats conclus en priorité avec les interlocuteurs locaux (institutions publiques, fondations privées, réseaux professionnels, associations)
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 peuvent être complétés par des soutiens apportés par des entreprises privées françaises ou locales (mécénat, sponsoring), voire par des collectivités territoriales françaises dans le cadre de leur coopération internationale. La visibilité de ces projets est souvent renforcée par des partenariats avec les médias. Enfin, dans certains cas et pour des projets de coopération, les EAF peuvent recevoir l’appui de programmes européens (culturels ou scientifiques). Subventions aux alliances françaises locales (français) (6 506 078 €)
 
@@ -3833,7 +3725,6 @@ Subvention à l’Institut français (28 791 961 €)
 Cette dotation est destinée à couvrir les charges de service public de l’Institut français. L’Institut français promeut les artistes et les contenus culturels français à l’étranger (arts de la scène, arts visuels, littérature, cinéma, etc.), contribue à la promotion des industries culturelles et créatives françaises, favorise l’accueil en France des cultures étrangères, notamment à travers l’organisation de « saisons » ou encore l'accueil d'artistes en résidence à la Cité Internationale des Arts. L’Institut français favorise également la mobilité des artistes français à l'étranger notamment à travers le programme Hors-les-Murs ou encore la villa Kujoyama, seule résidence française de création en Asie. Enfin, l'Institut français soutient le développement culturel des pays du Sud, notamment par le programme « Afrique et Caraïbes en création ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 De plus, l’Institut français conçoit et met en œuvre des programmes destinés à renforcer la place de la langue française dans le monde. Il soutient l’activité d’enseignement du réseau culturel français et œuvre pour le renforcement de la place de la France dans les débats d’idées à l’étranger.
 
@@ -3866,7 +3757,6 @@ Dans le cadre de la priorité donnée au soutien aux industries culturelles et c
 D’autres subventions ou commandes correspondent à des opérations ponctuelles mises en œuvre par les services centraux ou par les SCAC. Elles visent à renforcer la présence et la visibilité des artistes français à l’étranger et se traduisent par l’organisation de salons, d’expositions, de festivals, etc. Enfin, le développement de partenariats avec les acteurs locaux constitue une autre composante de la politique culturelle extérieure.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 03 0,8 %
 
@@ -3909,7 +3799,6 @@ Bourses (ODD) (1 779 238 €) Il s’agit de bourses d’études et de stages da
 Échanges d’expertise (ODD) (1 313 963 €) Les échanges comprennent à la fois des missions d’experts intervenant dans des pays étrangers et des invitations dans le cadre de l’organisation de conférences et de séminaires. Pour plus de détails sur les missions/invitations, voir la partie « éléments transversaux au programme».
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 ### Transferts aux autres collectivités
 
@@ -3947,7 +3836,6 @@ Cette stratégie se concrétise par des actions relatives à :
 - l’appui à la création, au fonctionnement et au développement de « pôles d’excellence » dans les pays partenaires. Ces établissements de droit local bénéficient d’une ingénierie pédagogique « à la française » et d’une forte participation de la France aux enseignements et à la recherche conjointe, fournies le plus souvent par des établissements et organismes de recherche français constitués en consortium (ex. : l’Université des Sciences et des Technologies d’Hanoï).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 L’action de l’EPIC Campus France, placé sous la tutelle conjointe du MEAE et du MESRI, traduit la volonté du législateur d'instituer en France une chaîne de gestion de la mobilité des étudiants et des chercheurs étrangers allant de la promotion de l’enseignement supérieur français jusqu'au maintien des liens avec les anciens étudiants (France Alumni) en passant par l'accueil et la gestion des boursiers en France.
 
@@ -3990,7 +3878,6 @@ Ces crédits servent à financer l’intégralité des dépenses de fonctionneme
 27 UMIFRE et centres de recherche, soit une dotation moyenne de près de 180 000 € par institut.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 ### Subventions pour charges de service public
 
@@ -4035,7 +3922,6 @@ Les programmes de bourses phares destinés à un public d’excellence (Eiffel, 
 Il s’agit principalement des missions d’experts français (dans une discipline particulière) qui se rendent dans un pays étranger afin d’appuyer la modernisation ou la création d’une filière universitaire, ou à l’inverse, d’un enseignant étranger invité dans une université française. Ces crédits permettent également de mettre en place des échanges entre chercheurs étrangers et français. Des chercheurs étrangers peuvent ainsi être invités au CNRS ou à des colloques en France et des chercheurs français invités à l’étranger (pour plus d’éléments relatifs aux échanges d’expertise, se référer à la partie «éléments transversaux au programme»).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Transferts aux autres collectivités
 
@@ -4058,7 +3944,6 @@ L'Université Franco-Allemande concourt à la structuration de cursus intégrés
 Enfin, ces crédits incluent une partie de la contribution française à l'Alliance internationale pour la protection du patrimoine dans les zones en conflits (ALIPH). Cette fondation, créée par la France et les Emirats Arabes Unis, est dotée de 100 M$ dont la part de la France est de 30 M$, versés en 2017 & 2018. Le MEAE contribue à la constitution de ce fonds à hauteur de 6,575 M$ en 2018. Programmes d’échanges scientifiques (PHC et assimilés) (5 530 654 €) Une soixantaine de programmes conjoints de recherche, les « partenariats Hubert Curien » (PHC) et les programmes assimilés, facilitent la mobilité des jeunes chercheurs et, ce faisant, l'amorçage de coopérations de recherche. Ces programmes sont mis en œuvre par le MEAE en partenariat avec le MESRI, et la gestion des bourses est confiée à Campus France. Les PHC et programmes assimilés favorisent la formation à la recherche (et par la recherche) tout en développant l’attractivité de la France auprès des jeunes chercheurs étrangers. La participation des doctorants et des post-doctorants à des équipes de recherche constitue un critère déterminant dans la sélection des projets. Ces partenariats ont un impact positif sur l’insertion des chercheurs français dans la compétition internationale et se traduisent par des participations communes dans des programmes de recherche structurants au niveau national, multinational et européen. Chaque année, plusieurs centaines de projets sont co-déposés, dont environ 25 % sont retenus pour un financement.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 ACTION N° 05 55,6 %
 
@@ -4098,7 +3983,6 @@ Le MEAE se mobilise afin d’assurer le financement des dépenses de sécurisati
 Le budget de l’AEFE est présenté en détail dans la partie « Opérateurs ».
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 06 10,2 %
 
@@ -4151,7 +4035,6 @@ Atout France est présent à l’étranger avec 33 bureaux dans 30 pays. Pour le
 La présentation et le budget d’Atout France sont présentés en détail dans la partie «Opérateurs».
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 123 -->
 
 <!-- tableau id=p123-t127 pages=123 -->
 - **Titre** : OPÉRATEURS
@@ -4191,7 +4074,6 @@ La présentation et le budget d’Atout France sont présentés en détail dans 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p124-t138 pages=124 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
@@ -4225,7 +4107,6 @@ La présentation et le budget d’Atout France sont présentés en détail dans 
 Rappel du schéma d’emplois 2018 en ETP
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 125 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4244,7 +4125,6 @@ Créée par la loi n° 90-588 du 6 juillet 1990, l’Agence pour l’enseignemen
 - d’accorder des bourses aux enfants de nationalité française scolarisés dans les établissements d’enseignement français à l’étranger dont la liste est fixée par arrêté conjoint du ministre chargé de l’Éducation nationale, du ministre de l'Europe et des affaires étrangères. L’AEFE est l’opérateur pivot dans le dispositif d’enseignement à programme français à l’étranger. A la rentrée 2017, ce dispositif, présent dans 137 pays, compte 492 établissements scolaires français homologués. Sur ces 492 établissements, l’AEFE gère directement 74 d’entre eux dits « établissements en gestion directe » (EGD) et a passé des conventions avec 156 autres établissements dits « conventionnés ». Les premiers sont des services déconcentrés de l’Agence, les seconds sont des entités juridiquement distinctes de l’Agence avec lesquelles celle-ci entretient des liens contractuels. Ces 230 établissements (en gestion directe et conventionnés) constituent le réseau proprement dit de l’AEFE. La Mission laïque française, principal partenaire associatif, gère 88 établissements homologués. A la demande de l’État, l’AEFE a renforcé son rôle en matière d’animation du réseau homologué en signant des accords de partenariat avec des établissements autofinancés qui ne sont pas en gestion directe ou sous convention, soit 265 établissements dits partenaires à la rentrée 2017. Au total, les 492 établissements homologués par le ministère de l’Éducation nationale comptabilisent 342 000 élèves scolarisés. En 2017, l’AEFE rémunère 10 903 équivalents temps plein travaillés dans son réseau (dont 1,7 % au siège, 10 % d’expatriés, 48,6 % de résidents et 39,7 % de recrutés locaux des établissements en gestion directe). L’Agence organise la formation continue de ces personnels. L’AEFE affecte aux établissements des personnels enseignants et de direction et, selon les cas, peut attribuer aux établissements des subventions de fonctionnement, d’équipement et d’investissement sur le modèle de ce que sont amenés à faire en France les collectivités territoriales ou les services du ministère de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche en fonction de la nature des établissements. Elle intervient auprès des établissements homologués pour des actions de formation pédagogique, des inspections, la participation aux événements fédérateurs du réseau, etc. Ces actions permettent le maintien d’un fonctionnement pédagogique reconnu conforme aux programmes et standards du ministère français de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche par le processus de l’homologation. Des subventions sont par ailleurs accordées ponctuellement à certains établissements homologués au titre du fonctionnement général, d’actions pédagogiques pilotes ou d’actions de formation continue.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2018 -->
 
 Les familles françaises dont les enfants sont inscrits dans les établissements homologués peuvent bénéficier d’une aide à la scolarité, grâce à une dotation du MEAE sur le programme 151. En 2016-2017 (rythme nord) et 2017 (rythme sud), 25 582 élèves français bénéficient d’une bourse scolaire. Prenant en compte l’existence d’un vivier de près de 2 millions d’élèves qui poursuivent, partout dans le monde, leurs études dans des sections bilingues francophones, le MEAE a créé en 2012 un label d’excellence, le LabelFrancEducation, dont la gestion administrative est effectuée par l’AEFE. Ce label distingue les établissements étrangers qui satisfont aux critères d’un cahier des charges ambitieux concernant : le nombre d’heures en français dispensées, la composition de l’équipe enseignante, la qualité des équipements et l’existence d’un environnement favorisant la francophonie.
 
@@ -4261,7 +4141,6 @@ Ce plan d’action propose de développer le réseau homologué d’une façon �
 Le plan d’orientation stratégique 2014-2017 de l’AEFE, succédant au plan d’orientation stratégique 2010-2013, a été adopté lors du conseil d’administration de l’Agence le 12 juin 2014. Résultat d’une large concertation menée auprès de l’ensemble des acteurs et partenaires de l’enseignement français à l’étranger, le plan d’orientation stratégique est un texte de cadrage reprenant les principales priorités d’action de l’Agence . A la suite de ce texte, un contrat d’objectifs et de moyens (COM) pour la période 2016–2018 a été signé le 29 juin 2016 entre le ministère de l'Europe et des Affaires étrangères et l’AEFE. Il fixe les objectifs stratégiques de l'AEFE pour la période et les indicateurs de performance. Il doit être l’occasion d’une approche innovante en termes d’adaptation du réseau des établissements scolaires français à l’étranger à un environnement international en constante évolution. Le directeur de l’AEFE dispose d’une lettre de mission signée du ministre de l'Europe et des Affaires étrangères ainsi que d’une lettre d’objectifs, qui lui est remise chaque année par le directeur général de la mondialisation, de la culture, de l’enseignement et du développement international. Cette lettre définit les critères d’évaluation du directeur selon quatre axes : pédagogique, budgétaire, gouvernance et pilotage du réseau, plan d’orientation stratégique.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 127 -->
 
 L’AEFE assure le financement de sa programmation immobilière depuis 2005, à la fois sur ses fonds propres ou sur ceux des établissements en gestion directe, dans le cadre d’un schéma pluriannuel de stratégie immobilière (SPSI). Un nouveau SPSI pour la période 2016-2020 a été validé par le conseil d’administration le 27 juin 2016. Ce SPSI s’inscrit dans la continuité du schéma précédent, notamment en raison de la poursuite de projets déjà entamés ou du report d’autres opérations, et en constitue une actualisation. Il comprend de nouvelles priorités, dont l'amélioration de la sécurité des établissements. L’AEFE n’est plus autorisée à contracter des emprunts bancaires d’une durée supérieure à un an en vertu de l’article 12 de la loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014. L'Agence  peut recourir à des avances de l’Agence France Trésor sur le programme 823 « Avances à des organismes distincts de l’État et gérant des services publics » de la mission « Avances à divers services de l’État ou organismes gérant des services publics ». L’AEFE est également engagée, depuis mars 2012, dans la mise en place d’un dispositif de contrôle interne comptable. Conformément au délai fixé par le décret n° 2012-1246 du 7 novembre 2012, l’Agence met en œuvre la réforme de la gestion budgétaire et comptable publique (GBCP) depuis le 1er janvier 2016. Par ailleurs, afin d’accroître son autofinancement et de pérenniser le réseau suivant le principe de mutualisation, l’Agence est amenée à solliciter davantage la capacité contributive des établissements à travers la mise en place, depuis le 1er septembre 2009, d’une contribution de 6 % assise sur les droits de scolarité perçus par les établissements en gestion directe et conventionnés.
 
@@ -4294,7 +4173,6 @@ La différence entre le montant total des subventions de l’État en LFI 2017 (
 - la subvention destinée au lycée franco-australien de Canberra (0,8 M€) ; la comptabilisation des crédits relatifs aux bourses d'aide à la scolarité et aux bourses excellence major au titre des « autres subventions » dans le BI 2017 voté par le conseil d'administration de l'AEFE (104,7 M€).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2018 -->
 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
@@ -4345,7 +4223,6 @@ Ce budget initial adopté lors du conseil d’administration du 22 novembre 2016
 A titre transitoire pour l'année 2017, afin d'accompagner la mise en œuvre de la budgétisation et de l'exécution hors doubles flux, le tableau par destination est présenté avec une destination unique (EGD et services centraux).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 129 -->
 
 <!-- tableau id=p129-t148 pages=129 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4388,7 +4265,6 @@ En 2014-2015, les Assises du tourisme et le Conseil de promotion du tourisme sou
 Suite à la dissolution du Conseil de promotion du tourisme, Atout France réunit régulièrement ses membres au sein de sa commission stratégie. Présidée par le Président du Conseil d’administration de Atout France, celle-ci réunit 25 acteurs du secteur (destinations, hôteliers, compagnies aériennes, grands magasins, CDC, écoles, etc.) mais également des représentants de l’État (ministère des Affaires étrangères, ministère de l’Économie). Sa mission est de permettre la bonne réalisation de la stratégie nationale afin d’atteindre les objectifs fixés par le Gouvernement.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2018 -->
 
 Pour l’ensemble de ses actions, Atout France associe les acteurs publics et privés du tourisme. A ce titre, l’agence participe au pilotage d’une politique publique coordonnée et efficace au sein et au service des territoires. Elle exerce deux missions centrales principales :
 
@@ -4417,7 +4293,6 @@ Atout France est pleinement inscrit dans la démarche de maîtrise des risques f
 En matière immobilière, Atout France est en cours d’élaboration d’un schéma pluriannuel de stratégie immobilière (SPSI),  qui sera prochainement adressé à la Direction de l’Immobilier de l’État.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 131 -->
 
 <!-- tableau id=p131-t158 pages=131 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4460,7 +4335,6 @@ La différence entre le montant total des subventions de l’État en LFI 2017 (
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p132-t130 pages=132 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4515,7 +4389,6 @@ Avertissement : les dépenses 2017 présentées par destination n’incluent pas
 L’établissement public à caractère industriel et commercial (EPIC) Campus France a été institué par le décret n° 2011-2048 du 30 décembre 2011, en application de la loi n° 2010-873 du 27 juillet 2010. Il est placé sous la tutelle conjointe des ministères de l’Europe et des affaires étrangères (MEAE) et de l’ enseignement supérieur, de la recherche et de l’innovation (MESRI). Il est issu de la fusion, en 2012, du groupement d’intérêt public (GIP) Campus France et de l’association Egide et a repris les activités internationales du Centre national des œuvres universitaires et scolaires (CNOUS). La France s’est ainsi dotée d’un opérateur unique chargé d’assurer la promotion des formations supérieures françaises à l’étranger, mais aussi de fournir des prestations aux bénéficiaires de programmes de mobilité internationale développés par la France, notamment les boursiers du gouvernement français, ou par les États partenaires.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 133 -->
 
 Il exerce ses missions selon les orientations définies conjointement par ses ministères de tutelle. Il a pour missions la promotion à l’international du système français d’enseignement supérieur et de formation professionnelle, la valorisation du réseau des anciens étudiants et chercheurs étrangers ayant poursuivi des études en France, l’accueil des étudiants et chercheurs étrangers et la gestion de programmes de mobilité internationale développés par la France, notamment les boursiers du gouvernement français (BGF), ou par les États partenaires.
 
@@ -4534,7 +4407,6 @@ En outre, au titre de l’action 02 « Coopération bilatérale » du programme 
 Enfin, le programme 150 « Formations supérieures et recherche universitaire » du  ministère de l'enseignement supérieur, de la recherche et de l’innovation, contribue également au budget de l’opérateur pour un total de 1 897 000 €.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p134-t158 pages=134 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4585,7 +4457,6 @@ Les financements qui apparaissent en transferts (titre 6) dans les programmes 18
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 135 -->
 
 Les ressources propres correspondent en majorité à des frais de gestion prélevés par Campus France sur les enveloppes de bourses gérées pour le compte du MEAE, et d’autres acteurs publics et privés, français ou étrangers.
 
@@ -4642,7 +4513,6 @@ Campus France assure la gestion des bourses du gouvernement français et des bou
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2018 -->
 
 ### Institut Français
 
@@ -4661,7 +4531,6 @@ Opérateur placé sous la tutelle conjointe du ministère de l’Europe et des a
 L’Institut français est, depuis la loi relative à la liberté de création, de l’architecture et du patrimoine (LCAP) du 6 juillet 2016, placé sous double tutelle du MEAE et du MC. Par décret du 9 août 2017, M. Pierre Buhler a été nommé président du conseil d’administration de l’Institut Français, en remplacement de M. Bruno Foucher. Le pilotage stratégique de l’opérateur s’appuie sur plusieurs instruments dont le principal est le contrat d’objectifs et de moyens (COM) qui précise les orientations stratégiques et les objectifs opérationnels fixés par l’État à l’établissement, ainsi que les modalités de suivi et d’évaluation des actions menées. Le nouveau contrat d’objectifs et de moyens 2017-2019, adopté le 9 mai 2017, se structure autour de quatre objectifs : (i) développer l’influence et l’attractivité de la France par sa culture et sa langue ; (ii) animer le dialogue et favoriser les échanges avec les cultures étrangères en France, en Europe et dans le monde ; (iii) renforcer la mission d’appui au réseau à l’étranger ; (iv) consolider les capacités de pilotage de l’Institut français. Afin de renforcer ce pilotage, une lettre de mission est adressée par le MEAE et le MC au président exécutif de l’EPIC. Elle est déclinée chaque année par une lettre d’objectifs et des indicateurs annuels de performance.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 137 -->
 
 En matière immobilière, l’Institut français a emménagé dans des nouveaux locaux à Paris fin 2011 pour une durée de 9 ans (associée à une période ferme de 7 ans). La tranche ferme du bail actuel arrivant à échéance début 2018, une nouvelle stratégie immobilière est à l’étude. Dans son avis du 2 août 2017, la direction immobilière de l’État (DIE) recommande notamment à l’Institut Français de rechercher un autre site moins coûteux que le bail actuel. Enfin, l’Institut français est inscrit dans la démarche du contrôle interne comptable (CIC), ainsi que dans la réforme de la gestion budgétaire et comptable publique, dite GBCP, qui est entrée en application le 1 er janvier 2016. L’année 2017 est une année de stabilisation de la réforme. L’Institut français est rattaché :
 
@@ -4691,7 +4560,6 @@ En matière immobilière, l’Institut français a emménagé dans des nouveaux 
 En PLF 2018, le financement total du programme 185 pour l'Institut français s’élève à 28,8 M€ en augmentation de 100 k€ par rapport à la LFI 2017 en raison du transfert lié au financement d'un commissaire pour les saisons croisées.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2018 -->
 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
@@ -4746,7 +4614,6 @@ Un changement de périmètre de l’enveloppe « fonctionnement » a été opér
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2018 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 139 -->
 
 <!-- tableau id=p139-t148 pages=139 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4767,7 +4634,6 @@ Un changement de périmètre de l’enveloppe « fonctionnement » a été opér
 Le plafond d'emploi dans le cadre du PLF 2018 est en augmentation d'1 ETPT par rapport à la LFI 2017, suite au transfert opéré depuis le ministère de la culture pour le recrutement d'un commissaire dans le cadre des saisons croisées.
 
 <!-- p. 141 -->
-<!-- entete-page: PROGRAMME 151 -->
 
 # Français à l'étranger et affaires consulaires
 
@@ -4785,7 +4651,6 @@ Le plafond d'emploi dans le cadre du PLF 2018 est en augmentation d'1 ETPT par r
 <!-- /sommaire -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Français à l'étranger et affaires consulaires Programme n° 151 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4808,7 +4673,6 @@ Piloté par la direction des Français à l’étranger et de l’administration
 Parallèlement à ces actions, les postes consulaires restent en première ligne en matière de sécurité des Français de l’étranger dans un contexte marqué par l’accroissement de situations de crise dans de nombreux pays et par l’impact de catastrophes naturelles majeures. Aux côtés du centre de crise et de soutien, la DFAE participe en particulier à l’information de nos compatriotes sur les risques de toutes natures auxquels ils peuvent être exposés à l’étranger, tandis que les postes consulaires, en charge de l’élaboration des plans de sécurité, sont pleinement associés à la préparation et à la mise en œuvre de la gestion des crises.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Français à l'étranger et affaires consulaires Programme n° 151 143 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4819,7 +4683,6 @@ Parallèlement à ces actions, les postes consulaires restent en première ligne
 ### INDICATEUR 1.2 Nombre de documents délivrés par ETPT
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4856,7 +4719,6 @@ Mode de calcul : * : les indicateurs mesurés sur le réseau sont calculés en j
 Passeports et CNIS (cartes nationales d’identité sécurisées) : Les délais de délivrance des passeports et des CNIS sont calculés entre la date de dépôt de la demande auprès du poste consulaire et la date de mise à disposition des documents au demandeur.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 145 -->
 
 État civil : Le délai de transcription des actes dans le réseau est une moyenne, pondérée par les quantités traitées, des délais de transcription constatés dans les postes pilotes du contrôle de gestion. Les délais en poste sont calculés entre la date de dépôt de la demande auprès du consulat ou de la section consulaire et la date de mise à disposition des documents au demandeur. Depuis novembre 2010, les transcriptions d’actes d’état civil relevant des postes du Maghreb sont assurées par le Service Central d’État Civil de Nantes (ainsi le SCEC traite plus d’un quart des transcriptions d’état civil qui relèvent du MEAE). Ces délais restent néanmoins calculés sur la même base que les années précédentes (postes du Maghreb exclus). Le délai d’exploitation (délivrance de copies et d’extraits d’actes) est mesuré entre la réception de la demande et l’envoi des documents, soit directement au demandeur, soit au poste consulaire compétent. Il est calculé en administration centrale dans la mesure où la majeure partie de l’exploitation des actes d’état civil destinée aux Français de l’étranger y est effectuée, et que les utilisateurs n’ont pas obligation de faire transiter leur demande par les postes consulaires : ils peuvent s’adresser directement au SCEC. Les demandes dématérialisées constituent plus de 85 % des demandes d’exploitation transmises au SCEC, c’est pourquoi le périmètre de l’indicateur a été centré sur ces seules demandes.
 
@@ -4881,7 +4743,6 @@ Le délai d’exploitation (délivrance de copies et d’extraits d’actes) en 
 Le délai de délivrance des visas de court séjour s’établit à 4,2 jours en 2016, contre 3,8 jours en 2015. Ce résultat s’observe dans un contexte de très forte augmentation de la demande de visas de court séjour. A partir de 2018, une réduction du délai de délivrance des visas de court séjour est envisagé. Ce délai pourrait atteindre 3 jours en moyenne, à travers la poursuite de l’externalisation des services des visas et l’extension du délai « 48 heures » à d'autres postes consulaires. D'autre part, « France visas », application informatique de gestion des demandes de visas en cours de développement, dont le déploiement est prévu pour fin 2017, devrait également contribuer à abaisser le délai moyen de délivrance.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.2 Nombre de documents délivrés par ETPT
 
@@ -4919,7 +4780,6 @@ Concernant le sous-indicateur 1.2.1 « Administration des Français », la cible
 En ce qui concerne les sous-indicateurs 1.2.2 « Actes d'état civil : établissement et transcription (SCEC) », 1.2.3 « Actes d'état-civil : exploitation (SCEC) » et 1.2.4 « Visas (réseau) », les cibles ont globalement été maintenues à un niveau légèrement supérieur à ceux de 2016. L’essentiel des gains de productivité ont été réalisés au cours des cinq dernières années, notamment pour l’exploitation d’actes grâce à l’effort d’informatisation des dispositifs de demandes et de délivrance des copies et extraits. L'amélioration des données s'explique avant tout par l’augmentation des demandes à traiter, de 9 %, par exemple, entre 2015 et 2016. Cette augmentation a engrangé une amélioration des gains de productivité.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 147 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4948,7 +4808,6 @@ En ce qui concerne les sous-indicateurs 1.2.2 « Actes d'état civil : établiss
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4975,7 +4834,6 @@ En ce qui concerne les sous-indicateurs 1.2.2 « Actes d'état civil : établiss
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 149 -->
 
 <!-- tableau id=p149-t237 pages=149 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4998,7 +4856,6 @@ En ce qui concerne les sous-indicateurs 1.2.2 « Actes d'état civil : établiss
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5036,7 +4893,6 @@ Les crédits du programme 151 sont modifiés par la prise en compte des transfer
 - un transfert sortant de 70 000 € de crédits hors titre 2 vers le programme 105 correspondant au transfert des frais de tournée et de représentation du Consulat Général à Jérusalem (consulat dont la mission est principalement diplomatique ou économique).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 151 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5088,7 +4944,6 @@ Les commentaires sur l’évolution des emplois et les hypothèses d’entrées 
 Les personnels relevant de la catégorie d’emploi « CDD et volontaires internationaux » et « militaires » pouvant être affectés soit en administration centrale soit à l’étranger, il n’est pas possible de les ventiler, en prévision, selon cet axe. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p152-t136 pages=152 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -5111,7 +4966,6 @@ Les principales fonctions d'état-major de la DFAE sont les suivantes : orientat
 3) L’activité d’instruction et de délivrance des visas concerne plus de 3,6 millions de demandes de visas  : instruction des dossiers pour les postes consulaires, activité de directive et de conseil aux postes, de gestion des recours, et de participation à l’élaboration des normes.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 153 -->
 
 <!-- tableau id=p153-t138 pages=153 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5175,7 +5029,6 @@ Les montants présentés seront susceptibles d’évoluer au regard des décisio
 Il est prévu de verser au titre de la GIPA (décret n° 2008-539 du 6 juin 2008) un montant de 163 € sur le programme 151 pour un seul bénéficiaire prévisionnel.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La ligne « Autres variations des dépenses de personnel » (-0,4 M€) regroupe les autres facteurs explicatifs de l’évolution de la masse salariale hors CAS du programme 151, parmi lesquelles l'économie générée en 2017 par la suppression progressive de l'indemnité exceptionnelle CSG en application du décret n°2015-492 du 29 avril 2015 (-0,37 M€) et l'économie attendue pour la mise en place d'un jour de carence dans la fonction publique (-0,03 M€).
 
@@ -5209,7 +5062,6 @@ Pour la catégorie d'emploi G4 des militaires, outre les effets de change et de 
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales hors CAS évoluent sensiblement selon les législations et organismes locaux. Par ailleurs, les écarts constatés entre les coûts de sortie et d'entrée s'expliquent notamment par le versement d'indemnités de fin de fonctions. Les coûts d'entrée sont en augmentation par rapport à 2015 en raison du recrutement d'agents de droit local sur des postes davantage qualifiés et à la transformation de postes de G2 en postes G5.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 155 -->
 
 <!-- tableau id=p155-t136 pages=155 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5242,7 +5094,6 @@ Les éléments détaillés figurent dans la justification au premier euro du pro
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5288,7 +5139,6 @@ Ce montant correspond principalement aux dépenses suivantes :
 NB : les dépenses élections correspondent à des engagements pluriannuels liés à l'organisation des élections sur le marché du vote électronique (paramétrages , développements spécifiques et hébergement)
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 157 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5358,7 +5208,6 @@ Les crédits inscrits au PLF 2018 diminuent  par rapport à la LFI 2017 puisqu�
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Pôle Assemblée des Français de l’étranger (AFE) - Indemnités des conseillers et fonctionnement : 2 600 000 €
 
@@ -5383,7 +5232,6 @@ Les crédits inscrits au PLF 2018 diminuent  par rapport à la LFI 2017 puisqu�
 \3. Indemnités des conseillers consulaires : les instances représentatives des Français établis hors de France sont composées de 442 conseillers consulaires qui siègent dans 160 conseils consulaires. Ces conseillers consulaires reçoivent deux indemnités semestrielles fixées par le décret n°2014-144 du 18 février 2014 relatif aux conseils consulaires. Les textes prévoient également un remboursement en cas de dépassement des frais de déplacement dans l’exercice du mandat de conseiller consulaire.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 159 -->
 
 ### Pôle fonctionnement des services : 7 177 873 €
 
@@ -5400,7 +5248,6 @@ La généralisation des échanges dématérialisés entre le SCEC d’une part e
 - Adoption internationale : 45 000 € (Fonctionnement) La mission de l’adoption internationale (MAI) est l’autorité centrale française de l’adoption internationale. Elle assure à ce titre le pilotage, la régulation, le contrôle, la veille, l’expertise juridique, l’habilitation des organismes autorisés pour l’adoption (OAA), la tutelle stratégique de l’Agence française de l’adoption (AFA), opérateur public, l’organisation de colloques annuels réunissant les représentants compétents des conseils départementaux, l’information au moyen de publications de documents, et enfin l’accueil des délégations compétentes en matière d’adoption internationale des pays d’origine. C’est pour répondre à toutes ces missions que la MAI évalue ses besoins de crédits de fonctionnement pour l’année 2018 à 45 000 €.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Communication et Information sur l’expatriation : 100 000 €
 
@@ -5419,7 +5266,6 @@ Le programme 151 prend en charge l’entretien courant et la réhabilitation des
 Dans le cadre du projet « MAEDI 21 », le réseau consulaire ne cesse de se moderniser et de dématérialiser ses procédures pour répondre aux attentes des usagers. Le « consulat numérique » continuera de se développer en 2018 : pré-demande en ligne des passeports et paiement en ligne des droits de chancellerie. Des évolutions bénéfiques pour l’usager et l’administration seront également développées dans le cadre du dispositif d’inscription en ligne au Registre des Français établis hors de France. En prévision de la réforme électorale, les travaux concernant la mise en place du répertoire électoral unique sont en cours et se poursuivront en 2018. Les actions de modernisation de l'administration se poursuivront avec pour objectif  d'offrir de nouveaux télé-services aux usagers et d'en simplifier l’accès tout en réduisant les coûts de fonctionnement.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 161 -->
 
 Les dépenses envisagées en 2018 se répartiront de la manière suivante :
 
@@ -5444,7 +5290,6 @@ L’activité 2018 du bureau des élections portera en grande partie sur la mise
 Le vote électronique pour les élections législatives et consulaires étant une obligation légale, la DFAE a passé un marché après appel d’offres afin d’acquérir une solution de vote électronique ainsi qu’un module de gestion des candidats et des résultats. Ce marché a démarré en avril 2016, pour une durée de 4 ans. Des tests grandeur nature ont été organisés par la DFAE afin de vérifier le bon fonctionnement de logiciel. Au vu des résultats insatisfaisants des tests, notamment en raison des menaces cybernétiques, l’Agence nationale de sécurité des systèmes d’information (ANSSI) a émis un avis défavorable sur l’utilisation du vote électronique pour les élections de 2017. Cette décision a été validée par le bureau de vote électronique et annoncée par le secrétaire d’État le 6 mars 2017. Le vote électronique a donc été suspendu pour les élections législatives de 2017. En revanche, il devra être opérationnel pour les élections consulaires de 2020. Par conséquent le marché se poursuit afin d’aboutir au développement d’une solution homologuée et utilisable en 2020. Le processus d’homologation de la solution nécessite que le prestataire termine les développements nécessaires et que les différents audits de sécurité puissent être menés à bien.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p162-t140 pages=162 -->
 - **Titre** : Dépenses d’intervention
@@ -5490,7 +5335,6 @@ Ces crédits sont destinés à dispenser des aides sociales à nos compatriotes 
 - Organismes locaux d’entraide et de solidarité (OLES - ex-sociétés françaises de bienfaisance) :408 000 € Les associations locales de bienfaisance sont des relais et des partenaires indispensables de l'action de l’État en faveur de nos compatriotes les plus démunis à l'étranger. Le plus souvent dirigées par des bénévoles, elles jouent un rôle complémentaire par rapport à l'action de nos consulats en répondant à des situations qui, par leur urgence ou leur nature, ne peuvent trouver de solution dans le cadre des conseils consulaires pour la protection et l’action sociale (CCPAS).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 163 -->
 
 La dotation de 408 000 €, en hausse de 10 000 € par rapport à 2017, permet d’assurer le versement de subventions, tout en adaptant ce soutien financier à la nature des activités des organismes qui les sollicitent.
 
@@ -5521,7 +5365,6 @@ L’enveloppe inscrite au PLF 2018 permet au ministère de faire face à l’aug
 - maintien sur place préférable compte tenu de la situation sociale ou familiale du patient (fin de vie notamment). La prise en charge porte uniquement sur la partie résiduelle de la dette hospitalière après participation des assurances et mutuelles, ainsi que des familles.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les efforts entrepris en 2015, pour une amélioration du recouvrement des dépenses de rapatriement par l’État, seront poursuivis en 2018.
 
@@ -5559,7 +5402,6 @@ L’action 2 « Accès des élèves français au réseau de l’AEFE » est cons
 L'enveloppe retenue pour 2018 a été calculée sur la base d'une hypothèse de hausse d’au moins 5 % par an pour le rythme Sud et 3,5 % pour le rythme Nord de la dépense de bourses. Cette évaluation repose sur la constatation d'une augmentation continue du nombre de Français à l'étranger (estimation de 2 % par an en moyenne) et des inscriptions dans le réseau de l'AEFE, ainsi que sur une évolution à la hausse des frais de scolarité constatée sur la campagne 2016/2017. Le financement du solde (60 %) de la campagne 2017/2018 du rythme nord, de la totalité de la campagne 2018 du rythme sud et de la première partie (40 %) de la campagne 2018/2019 du rythme nord, est assuré par la dotation en PLF 2018 de 110 M€ ainsi que par un nouveau prélèvement sur la « soulte » issue du résultat d'exploitation excédentaire constaté fin 2014 dans les comptes de l’AEFE (suite au changement de méthode comptable lié à la mise en œuvre du décret GBCP). Cette soulte n'a en effet pas été totalement épuisée en raison de taux de change plus favorables que prévu constatés sur la précédente campagne.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 165 -->
 
 ACTION N° 03 14,0 %
 
@@ -5581,7 +5423,6 @@ L’action 3 « Instruction des demandes de visas » porte les crédits de titre
 - mais également hors titre 2 dans le cadre de la réhabilitation des locaux des services des visas, ainsi que pour la formation d’agents (accueil, fraude documentaire, etc.) ; la condition de la représentation Schengen devant être également remplie. Montant prévu pour 2018 : 275 000 €.
 
 <!-- p. 167 -->
-<!-- entete-page: PROGRAMME 347 -->
 
 # Présidence française du G7
 
@@ -5598,7 +5439,6 @@ L’action 3 « Instruction des demandes de visas » porte les crédits de titre
 <!-- /sommaire -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Présidence française du G7 Programme n° 347 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5625,7 +5465,6 @@ Le caractère interministériel de l’équipe en cours de constitution, avec à
 Enfin, le site du sommet sera choisi en tenant compte des critères essentiels pour la tenue de cet événement, tels que les possibilités de sécurisation et d'hébergement, l'existence d'un centre de conférences spacieux et l'accessibilité du lieu.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Présidence française du G7 Programme n° 347 169 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5654,7 +5493,6 @@ Enfin, le site du sommet sera choisi en tenant compte des critères essentiels p
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Présidence française du G7 Programme n° 347 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p170-t237 pages=170 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5667,7 +5505,6 @@ Enfin, le site du sommet sera choisi en tenant compte des critères essentiels p
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Présidence française du G7 Programme n° 347 171 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5687,7 +5524,6 @@ Enfin, le site du sommet sera choisi en tenant compte des critères essentiels p
 Le programme 347 comporte des dépenses de titre 3. Il ne comprend pas de crédits de titre 2, les collaborateurs du secrétariat général de la présidence française du G7 étant mis à disposition par les administrations concernées.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Présidence française du G7 Programme n° 347 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5722,7 +5558,6 @@ Le programme 347 comporte des dépenses de titre 3. Il ne comprend pas de crédi
 La présidence française du G7 est dotée d'une enveloppe globale de 36,41 M€ pour la période 2018-2019. Le schéma présenté ci-dessus ne retrace que les crédits ouverts dans le cadre du PLF 2018 au sein du nouveau programme. Une partie des dépenses, estimée à 14,4 M€ d'AE et 12,0 M€ de CP, devrait être réalisée dès 2018 afin de pouvoir initier les premiers marchés.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Présidence française du G7 Programme n° 347 173 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5763,7 +5598,6 @@ ACTION N° 02 33,0 %
 L'action 2 « Organisation des réunions ministérielles » (33 % des autorisations d'engagement du programme en 2018) regroupe d'une part, les réunions organisées par le ministère de l'Europe et des affaires étrangères dans le cadre de la réunion ministérielle « Affaires étrangères », et d'autre part, les réunions organisées par le ministère de l'économie et des finances, dans le cadre de la réunion ministérielle « Finances », au titre des sujets relevant de leurs compétences respectives.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Présidence française du G7 Programme n° 347 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p174-t156 pages=174 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

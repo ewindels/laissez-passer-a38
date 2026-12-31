@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Engagements financiers de l’État
 
@@ -64,7 +63,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 3 -->
 
 ## Synthèse
 
@@ -81,14 +79,12 @@ Le programme 145 – Épargne a été, comme les années précédentes, sous-ex�
 Le programme 336 – Dotation au mécanisme européen de stabilité a été abondé en loi de finances rectificative, à hauteur de 2,5 M€ afin de permettre le versement du solde des intérêts négatifs perçus en 2018 sur la fraction du capital du Mécanisme européen de stabilité (MES) placée à la Banque de France.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Le programme 338 – Augmentation en capital de la Banque Européenne d’investissement n’a fait l’objet d’aucun abondement en loi de finances 2019, ni de dépenses en gestion 2019.
 
 Le programme 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque n’a pas donné lieu à l’engagement budgétaire de nouvelles aides au cours de l’année 2019, l’instruction des demandes d’aides étant terminée depuis 2016. 177,5 M€ de CP ont été versés par le budget de l’État à l’Agence des services de paiement, en charge de la gestion matérielle des aides. Le solde du programme (17 M€ en crédits de paiement) a été annulé en loi de finances rectificative.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 5 -->
 
 # RECOMMANDATIONS
 
@@ -97,7 +93,6 @@ Recommandation n°1 (DGT et DB) : Inscrire en loi de finances initiale, tant que
 Recommandation n°2 (DGFIP) : Procéder au désengagement des AE devenues inutiles sur le programme n°344 « Fonds de soutien relatif aux prêts et contrats financiers structurés à risque » et prévoir leur annulation dans la prochaine loi de finances.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -116,7 +111,6 @@ Introduction ...................................................................
 [^3]: 3 MOYENS CONSACRÉS PAR L’ÉTAT AU TITRE DE CETTE MISSION ..................................................................... 41
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 7 -->
 
 ## Introduction
 
@@ -143,7 +137,6 @@ Il convient toutefois de noter que la sortie du Royaume-Uni de l’Union europé
 Cette diminution du capital réduirait mécaniquement la capacité de prêt de la BEI. Le conseil d’administration et le conseil des gouverneurs de la BEI ont donc approuvé en juillet 2018 une opération de remplacement du capital britannique. Le Conseil de l’Union européenne a approuvé la modification des statuts de la BEI en découlant le 15 avril 2019.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 L’opération consiste à incorporer une partie des réserves de la BEI (3,5 Md€) au capital appelé, et à augmenter le capital appelable des 27 États membres à hauteur de 42,6 Md€, dont 6,9 Md€ pour la France.
 
@@ -152,7 +145,6 @@ Ce capital appelable n’entraîne cependant pas de versement immédiat, par dé
 La présente note examine (1) l’analyse de l’exécution budgétaire, (2) les points d’attention par programme et (3) l’évaluation budgétaire d’ensemble.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 9 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -167,7 +159,6 @@ Le programme 145 – Épargne a été budgétisé à hauteur de 102 M€ en LFI 
 À l’inverse, le programme 336 – Dotation du mécanisme européen de stabilité, n’a pas été doté en LFI pour 2019, contrairement à la recommandation formulée par la Cour au titre de 2018.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -182,7 +173,6 @@ Tous les programmes de la mission ont fait l’objet de mouvements de crédits, 
 -le programme 336 – Dotation du mécanisme européen de stabilité, non doté en LFI, a fait l’objet d’un abondement de 2,5 M€ en AE et CP en LFR pour 2019 pour financer le solde de la compensation intégrale des rétrocessions dues au titre de l’exercice 2018 ;
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 11 -->
 
 -le programme 344 – Fonds de soutien a fait l’objet d’un rattachement de fonds de concours de 11,5 M€ au titre de la contribution annuelle de Dexia et de la SFIL au dispositif, d’un report de 0,6 M€ d’AE et d’une annulation de 17,3 M€ de CP, non nécessaires au paiement des aides en 2019.
 
@@ -211,7 +201,6 @@ L’exécution de la mission est inférieure de plus de 4 % aux crédits ouverts
 La mission a fait l’objet d’une importante annulation de crédits de 1,66 Md€ en loi de finances rectificative pour 2019, portant essentiellement sur la charge de la dette, contrairement aux deux années précédentes (où des ouvertures de crédits, de respectivement +0,45 Md€ en 2018 et +0,27 Md€ en 2017 avaient dû être effectuées). L’exécution a toutefois été inférieure aux crédits votés en LFR. Hors charge de la dette, les annulations représentent 40,3 M€ en CP, soit 12 % par rapport à la LFI, mais toutefois à un niveau moindre qu’en 2018 (-47 M€ de CP) et très inférieur aux années antérieures (-122 M€ de CP en 2017 et -225 M€ en 2016).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Une ouverture de crédits de 2,5 M€ a eu lieu en LFR pour 2019 afin de compléter le versement de 100 M€ fait en 20181 pour assurer la compensation intégrale des rétrocessions dues au titre de l’exercice 2018, en faveur du Mécanisme européen de stabilité (MES), soit 102,5 M€ (voir infra).
 
@@ -235,7 +224,6 @@ Les autres dépenses sont constituées de dépenses d’intervention (0,7 %) et,
 [^1]: 1 Une ouverture de crédit de 100 M€ a eu lieu par décret, le 26 décembre 2018, en provenance du programme - Dépenses accidentelles et imprévisibles de la mission - Crédits non répartis. 2 Le montant des dépenses de fonctionnement, en forte hausse en 2018 et 2019 par rapport à 2017 (+9,8 M€), s’explique par les versements effectués par le programme 114 – Appels en garantie de l’État pour abonder le compte de commerce – Soutien financier au commerce extérieur. Aucun versement n’avait eu lieu en 2017. En effet, s’agissant de versement du budget général vers un compte spécial, les dépenses sont enregistrées en exécution en titre 3 « dépenses de fonctionnement ». Toutefois, les dépenses finales, effectuées sur le compte de commerce, sont à destination des entreprises assurées, ce qui explique que les crédits prévus en loi de finances le soient en titre 6 « dépenses d’intervention ».
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 13 -->
 
 ##### Graphique n° 2 : Exécution 2015-2019 (Mds €)
 
@@ -250,7 +238,6 @@ Il y a eu un très faible montant de reports de crédits 2018 sur 2019 pour la m
 Tous les programmes de la mission sont en sous-consommation en 2019, sauf le programme 336 - Mécanisme européen de stabilité, non doté en LFI et pour lequel l’ouverture de LFR de 2,5 M€ en AE=CP a été consommée en totalité.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 1.4.2 Restes à payer : un stock important lié au Fonds de soutien aux emprunts à risques
 
@@ -280,7 +267,6 @@ Le versement par le programme 336 – Dotation au mécanisme européen de stabil
 La loi de programmation des finances publiques (LPFP) pour la période 2018-2022 a fixé une trajectoire de diminution progressive des crédits hors charge de la dette affectés à la mission.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 15 -->
 
 Le montant de l’enveloppe hors charge de la dette devrait ainsi passer de 0,58 Md€ en 2018 à 0,43 Md€ en 2019 et 2020. L’exécution de la mission (0,41 Md€) respecte l’objectif fixé pour l’année 2019 (0,43 Md€), après l’avoir respecté pour l’année 2018 (0,42 Md€ en exécution contre 0,58 Md€ en loi de programmation des finances publiques).
 
@@ -293,7 +279,6 @@ La couverture en 2020 des montants dus au MES au titre de 2019, voire de 2020, p
 ##### Graphique n° 4 : LFI et exécution 2015-2019 (CP, Mds €)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -321,7 +306,6 @@ Les conditions d’octroi de la garantie de l’État sont fixées par l’artic
 [^3]: 3 En contrepartie des garanties et des assurances qu’il accorde l’État perçoit par ailleurs des recettes qui se sont élevées à 1,48 Md€ (lignes 2602 à 2604 du budget général évaluées à 1,24 Md€ en LFI 2019 complétés par 239,8 M€ en LFR 2019). 4 Source : CGE 2019 (périmètre dette garantie + garanties liées à des missions d’intérêt général + garanties de passif). Au-delà des engagements hors bilan retracés ci-dessus, une partie des encours fait désormais l’objet de provisions inscrites au bilan (1,9 Md€ en 2019, 3,5 Md€ en 2018, 3,2 Md€ en 2017). De même, les promesses de garantie sont retracées dans un autre agrégat (7,7 Md€ en 2019, 6,6 Md€ en 2018, 5,2 Md€ en 2017). 5 La dette garantie englobe, à hauteur de 21,9 Md€ au 31/12/2019, les engagements de sociétés françaises, entreprises nationales, collectivités, établissements publics, organismes bancaires qui bénéficient de la garantie de l’État c’est-à-dire ceux pour lesquels l’État s’est engagé, dans l’hypothèse d’une éventuelle défaillance du débiteur véritable, à effectuer lui-même le règlement
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 17 -->
 
 En tant que responsable du programme 114 – Appels en garantie de l’État, le directeur général du Trésor assure le recensement des garanties octroyées par l’État6, avec le tableau d’inventaire des garanties recensées par l’État (Tigre), en recueillant les contributions des autres ministères.
 
@@ -342,7 +326,6 @@ Processus budgétaire et comptable de suivi des risques liés aux garanties
 des intérêts ou le remboursement des échéances d’amortissements périodiques prévues au contrat. La garantie peut porter sur des emprunts ou autres engagements souscrits tant en France qu’à l’étranger. 6 L’article 11 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique dispose que « les ordonnateurs constatent les droits et les obligations, (…). Ils établissent les documents nécessaires à la tenue, par les comptables publics, des comptabilités dont la charge incombe à ces derniers ». La Direction générale du Trésor n’assure toutefois pas nécessairement la gestion quotidienne de toutes les garanties. Les garanties en faveur de l’équipement, des transports, de l’aménagement du territoire, du tourisme, de la culture, de l’agriculture ou la pêche sont ainsi gérées directement les ministères compétents.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 de l’année à venir. Une première conférence (réunion technique), entre mi-février et mi-mars, permet une première évaluation des dispositifs en cours et un recensement des risques identifiés. Ces estimations sont affinées en avril/mai lors de la conférence de budgétisation.
 
@@ -357,7 +340,6 @@ Le processus de fiabilisation de l’évaluation de ces engagements, bien avanc�
 Du point de vue budgétaire, les dépenses du programme 114 concernent principalement, d’une part, le financement des appels en garantie concernant les secteurs de l’action sociale, du logement et de la santé et, d’autre part, les encours des procédures de garanties publiques à l’exportation gérées jusqu’au 31 décembre 2016 par la Coface et depuis le 1er janvier 2017 par Bpifrance Assurance Export.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 19 -->
 
 <!-- tableau id=p019-t206 pages=19 -->
 - **Titre** : Encours des procédures publiques de soutien au commerce extérieur
@@ -381,7 +363,6 @@ Du point de vue budgétaire, les dépenses du programme 114 concernent principal
 L’activité de gestion des garanties publiques pour le commerce extérieur a été transférée de la Coface à Bpifrance Assurance Export en 2017. Les différences de chiffrages entre 2018 et 2017 et entre 2018 et 2019 pour les encours concernant l’assurance-crédit, la garantie des investissement, l’assurance-prospection et le risque-exportateur résultent des ajustements effectués conjointement par le producteur des comptes et Bpifrance AE respectivement dans le cadre des travaux d’évaluation réalisés en 2019 (préparation du CGE 2018) et en 2020 (préparation CGE 2019). Ces travaux ont permis d’améliorer la fiabilité du montant des engagements hors bilan de l’État au 31/12/2018, même si des incertitudes sur leur montant exact subsistent.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 2.1.1.2 Les garanties accordées en 2019
 
@@ -398,7 +379,6 @@ D’autres garanties ont par ailleurs été accordées en 2019, sur la base de t
 [^7]: 7 Arrêtés des 1er février et 19 avril 2019 accordent la garantie de l’État aux émissions obligataires de l’UNEDIC pour 2019 pour l’encours maximum fixé à 2,5 Md€ par l’article 213 de la LFI pour 2019 n° 2018-1317 du 28 décembre 2018. 8 Première prolongation pour l’année 2018 (art. 85 de la LFR pour 2017 dans la limite de 0,5 Md€) puis deuxième prolongation pour l’année 2019 (art. 214 de la LFI pour 2019 dans la limite de 0,55 Md€). 9 Art. 29 de la LFR du 3 aout 1981. 10 Arrêté du 28 février 2019 : 75 M€. 11 Arrêté du 23 juillet 2019 : 30 M€. 12 Arrêté du 10/09/2019 : prêt de soutien budgétaire de 45 M€. 13 Arrêté du 11 avril 2019 : prêt de financement de son plan de développement économique et financier de 100 M€. 14 Arrêté du 21 août 2019 : 20 M€. 15 Arrêté du 18 mars 2019 modifié par l’arrêté du 18 avril 2019. 16 Arrêté du 29 janvier 2019.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 21 -->
 
 -à un prêt de 500 M€ de la Banque européenne d’investissement (BEI) en faveur de la Société du Grand Paris (SGP)17 ;
 
@@ -421,7 +401,6 @@ Depuis 2013, l’exécution du programme s’est établie dans les conditions su
 [^17]: 17 Arrêté du 1er mars 2019. 18 Arrêté du 6 au août 2019. 19 Arrêté du 16 août 2019. 20 Arrêté du 27 septembre 2019 modifié par arrêté du 18 octobre 2019. 21 Arrêtés du 2 juillet 2019.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t194 pages=22 -->
 - **Titre** : Exécution du programme 114 par action
@@ -458,7 +437,6 @@ En 2019, la dépense de 47 M€ est inférieure à la dotation prévue en LFI (5
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 23 -->
 
 La dépense de l’action 03 - Financement des entreprises et industrie est liée, comme en 2018, à la garantie apportée à la Société nationale des poudres et explosifs (SNPE)22. Le niveau de dépense à 1,37 M€ correspond aux crédits prévus en LFI.
 
@@ -485,7 +463,6 @@ Ceux-ci ont cependant été très inférieurs à ce qui était prévu en LFI (69
 [^22]: 22 Conformément à l’article 98 de la loi de finances rectificative n° 2010-1658 du 29 décembre 2010, l’État a accordé une garantie à la SNPE dans le cadre de la cession de SME à Safran. Cette garantie couvre dans la limite d’un plafond de 216 M€ les risques environnementaux attachés aux sites transférés par SNPE, en parallèle d’une garantie similaire accordée par SNPE à Safran. 23 La procédure d’assurance-crédit est quant à elle généralement bénéficiaire et donne lieu à un reversement au budget général au travers d’une recette non fiscale. Cette recette est étudiée dans la note d’exécution budgétaire consacrée au compte de commerce de « Soutien financier au commerce extérieur ». 24 En 2019, le budget général a prélevé 678 M€ sur les excédents globaux du compte de commerce.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les dépenses budgétaires concernant l’assurance-prospection sont en hausse par rapport à 2018. Une réforme de l’assurance-prospection25, effective depuis mai 2018 sur l’ensemble du territoire, a en effet permis de relancer ce produit en recul constant depuis 2014, tant en nombre de dossiers que de budget accordé. L’impact budgétaire de ce succès est visible dès 2019. Pour l’avenir, il existe un réel risque de hausse de cette dépense budgétaire puisque le nouveau dispositif génère une dépense immédiate et certaine et que la simplification de cette offre va très probablement conduire à une hausse de l’effet volume.
 
@@ -512,7 +489,6 @@ En matière d’assurance-crédit, l’indicateur 1.1 présentant l’indice moy
 [^25]: 25 En 2018, l’assurance–prospection a été simplifiée afin d’être plus attractive : alors que les versements étaient auparavant effectués a posteriori et sur présentation des factures, il est maintenant procédé à un versement d’une avance couvrant 50 % des dépenses dès le dépôt du dossier. 26 Appels en garantie pouvant être émis par l’AFD, la BEI, le FESF ou l’ANEFE principalement.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 25 -->
 
 S’agissant de la garantie exportateur, les résultats 2019 montrent une année très atypique pour les bons risques (l’encours en caution étant passé de 107 M€ à 19 M€) et une atteinte du niveau de la cible 2020 dès 2019 concernant l’encours de cautions pour les moins bons risques. Concernant les préfinancements, on constate une dégradation des résultats concernant les moins bons risques. Globalement, la répartition entre bons et moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur apparaît dégradée par rapport à 2018.
 
@@ -525,7 +501,6 @@ Le responsable de programme n’envisage pas de compléter les objectifs et les 
 [^27]: 27 Un spread de crédit prend en compte une estimation de l’espérance mathématique du risque de défaut de l’emprunteur pendant la durée du prêt.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### 2.2 Programme n° 117 « Charge de la dette et trésorerie de l’État » : une sous-exécution par rapport à la LFI
 
@@ -551,7 +526,6 @@ La charge de la dette a fait l’objet d’une annulation de 1,64 Md€ (en AE e
 Les opérations de gestion de la dette et de la trésorerie sont examinées dans la note d’analyse de l’exécution budgétaire du compte de commerce 903 - Gestion de la dette et de la trésorerie de l’État.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 27 -->
 
 ### 2.3 Programme n° 145 « Épargne » : une sous-exécution qui persiste, mais se réduit, du fait de l’ajustement de la dotation initiale
 
@@ -580,7 +554,6 @@ La dépense budgétaire est en baisse depuis 201028. L’exécution s’établit
 [^28]: 28 En 2010, la dépense budgétaire s’élevait à 1,3 Md€ sur le programme. Elle a constamment diminué depuis.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### 2.3.1 L’épargne-logement
 
@@ -605,7 +578,6 @@ La dépense au titre de l’action 02 – Instruments de financement du logement
 [^29]: 29 La prime d’État est comprise entre 1000 et 1525 € selon la date d’ouverture du PEL. Elle est de 1144 € maximum pour les CEL ouverts avant 2018. 30 Par exemple, le taux de prêts d’épargne-logement pour les PEL ouverts entre août 2003 et le 31 janvier 2015 est de 4,2 % ; celui des PEL ouverts entre le 1er février 2015 et le 31 janvier 2016 est de 3,2 %. Il est de 2,70 % pour les PEL ouverts entre le 1er février 2016 et le 31 juillet 2016 et de 2,20 % pour les plans ouverts à compter du 1er août 2016.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 29 -->
 
 Elle se répartit entre les dépenses de fonctionnement couvrant les frais de gestion et de contrôle (0,24 M€) et les dépenses d’intervention qui financent les bonifications de prêts spéciaux du Crédit foncier de France (0,33 M€).
 
@@ -632,7 +604,6 @@ L’objectif de « favoriser l’investissement dans le logement en préservant 
 - le montant de l’exonération d’impôt sur le revenu et de prélèvements sociaux du livret A et du livret de développement durable et solidaire fait globalement apparaître une baisse du coût fiscal de l’existence des livrets réglementés depuis 2013 en lien avec la baisse des taux de rémunération des livrets. Le montant a diminué de manière accélérée à partir de 2018 en raison de la mise en place du taux de prélèvement forfaitaire qui a réduit le taux de prélèvement global ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - le montant de l’avantage de taux consenti au secteur du logement social et de la politique de la ville par le fonds d’épargne reflète essentiellement l’écart entre le taux des prêts du fonds d’épargne (livret A + une marge) et les taux de prêts à long terme servis par les banques. Cet avantage est nul depuis 2012. Selon le ministère, cet indicateur, pris isolément et sur une période de temps courte, n’est pas pertinent pour évaluer l’efficience de l’orientation de l’épargne réglementée vers le financement du logement social en raison du caractère particulier de la période actuelle de taux exceptionnellement bas.
 
@@ -647,7 +618,6 @@ Le mécanisme européen de stabilité (MES), instauré en 2012, repose sur un ca
 [^31]: 31 6,5 Md€ en 2012, 6,5 Md€ en 2013 et 3,3 Md€ en 2014.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 31 -->
 
 Le MES a effectué trois dépôts de fonds auprès de la Banque de France en avril 2017 (26 Md€), en juin 2017 (4 Md€) et en septembre 2017 (1 Md€), soit un montant total de 31 Md€.
 
@@ -674,7 +644,6 @@ En revanche, aucun versement sur le compte du MES à la Banque de France n’a e
 [^32]: 32 La BCE a adopté pour la première fois en juin 2014 un taux de dépôt négatif. Elle l’a encore abaissé en mars 2016, le taux passant de - 0,3 % à - 0,4 %. Il est passé de -0,4 % à -0,5 % sur décision de la BCE du 12 septembre 2019, entrée en vigueur à partir du 18 septembre 2019.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### 2.4.3 Les intérêts dus au titre de 2019 devront être versés en 2020, malgré une dotation nulle en LFI
 
@@ -691,7 +660,6 @@ L’Allemagne a inscrit en loi de finances initiale pour 202033 une dépense de 
 [^33]: 33 « Gesetz über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2020 (haushaltsgesetz 2020) » du 21 décembre 2019 - page 2958 34 D’après les informations fournies par le MES à la DGT début janvier 2019, les intérêts payés par le MES au titre de 2019 et que la France devrait rétrocéder sont de 98 M€. Ce montant inclut l’allègement issu de l’ouverture du compte auprès de la Banque centrale italienne.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 33 -->
 
 #### Recommandation n° 1 (DGT et DB) (recommandation reformulée) : Inscrire en loi de finances initiale, tant que les taux d’intérêt de la facilité de dépôt restent négatifs, une dotation au titre de la rétrocession au mécanisme européen de stabilité des intérêts perçus par la Banque de France pour l’année antérieure.
 
@@ -706,7 +674,6 @@ L’existence de ce programme budgétaire permet de rappeler que cette crise a t
 [^35]: 35 Initialement doté de 50 M€ d’AE en LFI 2014 puis de 1,4 Md€ d’AE supplémentaires en LFI 2015, le fonds a été porté à 3 Md€ d’AE par la loi de finances rectificative pour 2015. 36 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », rapport public annuel, février 2018 p.93 et suivantes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 2.5.1 Les dépenses budgétaires du programme 344
 
@@ -765,7 +732,6 @@ Les dépenses du programme sont principalement des dépenses d’intervention et
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 35 -->
 
 ###### 2.5.1.1 La consommation des autorisations d’engagement
 
@@ -794,7 +760,6 @@ Des autorisations d’engagement ont ainsi été annulées à hauteur respective
 [^37]: 37 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », rapport public annuel, février 2018 p.110 : « Lors de l’examen des lois de finances rectificative pour 2016 et initiale pour 2017, le législateur n’a pas opté pour la réouverture du fonds. »
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 2018, les AE engagées étaient proches du niveau des restes à payer par rapport aux conventions signées.
 
@@ -831,7 +796,6 @@ L’Agence des services de paiement disposait d’un reliquat de trésorerie de 
 Les montants et l’échéancier des versements à l’ASP ont permis à l’Agence de disposer de la trésorerie nécessaire aux versements prévus dans les conventions signées avec les collectivités locales.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 37 -->
 
 Les montants versés aux collectivités correspondent essentiellement aux aides au titre du remboursement anticipé des prêts, des sorties du dispositif dérogatoire et de la bonification des intérêts dégradés. Au début de l’année 2019, ont aussi été soldés 78 prêts pour un total de 4,5 M€, reliquat de la campagne conduite en 2018 en application des dispositions de l’arrêté du 2 juin 2017 modifiant l’arrêté du 22 juillet 2015, qui autorise le fonds à déroger au paiement de l’aide par fraction égale annuelle38.
 
@@ -850,7 +814,6 @@ De manière dérogatoire, il peut prendre en charge une partie des intérêts du
 [^38]: 38 Dans son rapport au Parlement sur l’activité 2018, le Comité national d’orientation et de suivi (CNOS) rappelait, et qu’elle permettait de réduire les frais de gestion des dossiers versés à l’ASP. 39 Il ne reste que 89 collectivités relevant du dispositif dérogatoire pour un montant d’aide plafond de 151,7 M€ fin 2019. 40 L'article 6 du décret n° 2014-444 du 29 avril 2014 modifié, prévoit que le dispositif dérogatoire permet à tout moment aux collectivités de refinancer leurs prêts et de bénéficier ainsi de l'aide définitive évoquée ci-dessus dès réception d'un avenant signé à la convention.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Le solde de trésorerie de l’ASP au 31/12/2019 a fortement baissé pour atteindre 7 M€. Les versements du programme 344 à l’ASP devront être spécifiquement ajustés aux besoins de trésorerie en 2020.
 
@@ -881,7 +844,6 @@ Lors de la mise en place du fonds de soutien aux collectivités territoriales ay
 [^41]: 41 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », rapport public annuel, février 2018 p.93 et suivantes.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 39 -->
 
 <!-- tableau id=p039-t317 pages=39 -->
 - **Titre** : Rendement de la taxe destinée au financement du fonds de soutien sur la période 2011-2020 (en M€)
@@ -902,12 +864,10 @@ Le responsable de programme en charge de la gestion du fonds n’est ni informé
 L’objectif du programme « Assurer un versement efficient des aides aux collectivités territoriales, groupements, établissement publics locaux et services départementaux d’incendie et de secours dans le cadre de la sortie des emprunt s à risque » se concrétise par un indicateur de gestion appliqué à l’Agence des services et de paiement (ASP) visant à s’assurer qu’aucun rejet de virement ne se produit lors de la mise en paiement. Il est systématiquement atteint. Toutefois, cet indicateur ne permet pas d’évaluer l’efficience de l’instruction des dossiers par la DGFIP, plus complexe et plus déterminante pour la réalisation de l’objectif du programme, que la simple mise en paiement assurée par l’ASP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’objectif du programme pourrait aussi être amélioré par la mise en place chaque année, en cas de reliquat de crédits sur le programme, d’une procédure de remboursement anticipé des prêts en application des dispositions de l’arrêté du 2 juin 2017 modifiant l’arrêté du 22 juillet 2015, qui autorise le fonds à déroger au paiement de l’aide par fraction égale annuelle, lorsque cette procédure est plus avantageuse. Cette anticipation permettrait d’alléger le volume des dossiers gérés.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 41 -->
 
 # 3 MOYENS CONSACRÉS PAR L’ÉTAT AU TITRE DE CETTE MISSION
 
@@ -920,7 +880,6 @@ En complément des dépenses budgétaires, elle totalise 5 225 M€ de dépenses
 Cette partie analysera successivement les dépenses fiscales de la mission (3.1), et l’évolution de la dépense totale sur moyenne période (3.2).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### 3.1 Les dépenses fiscales, dont le montant équivaut à 12 % des moyens mobilisés pour la mission, sont prévues en baisse sur l’épargne logement et les livrets d’épargne
 
@@ -931,7 +890,6 @@ Vingt-neuf dépenses fiscales sont rattachées à titre principal au programme 1
 ##### Graphique n° 7 : Dépenses budgétaires et fiscales par programme (M€)
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 43 -->
 
 Elles sont évaluées en 2019 à 5,225 Md€42, en baisse de 14,5 % par rapport à l’exécution 2018 à 6,116 Md€43 et à un niveau plus proche des années précédentes. L’évolution de ces chiffrages ne fait toutefois l’objet d’aucune explication dans le projet annuel de performances de la part de la Direction de la législation fiscale (DLF) qui en est en charge.
 
@@ -942,7 +900,6 @@ La répartition par grandes finalités de ces dépenses fiscales montre la prior
 [^42]: 42 Chiffrages 2019 Cour des comptes sur la base des prévisions 2019 inscrites dans le PLF 2020 et complétées pour les dépenses fiscales non chiffrées (« nc ») par les derniers chiffrages connus (2018). 43 Chiffres réalisation 2018 inscrits dans le PLF 2020 (tome II du Voies et Moyens et PAP 2020 du programme 145 – Épargne). 44 1,8 Md€ peuvent aussi être ajoutés au titre de trois autres dispositifs fiscaux consacrés à l’épargne (évaluation en PLF 2020) : la « déduction des sommes issues d'un CET et affectés dans la limite de 10 jours par an à un régime de retraite supplémentaire » (120308) ; la « déduction du revenu imposable des cotisations de retraite ou de prévoyance complémentaire versées à titre facultatif par les non-salariés et leurs conjoints collaborateurs » (190101) et la « déduction des cotisations versées au titre de l'épargne individuelle et facultative : PERP et produits assimilés (PREFON, COREM et CGOS) » (100112), cette dernière étant répertoriée depuis le PLF2011 parmi les modalités de calcul de l’impôt.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t206 pages=44 -->
 - **Titre** : Dépenses fiscales rattachées au programme – Épargne présentée par regroupements thématiques (au périmètre 2019)
@@ -969,7 +926,6 @@ Les dépenses fiscales sur les livrets (livrets A, LDD, etc.) sont aussi en dimi
 Les exonérations à l’impôt sur les sociétés des sociétés de placement à prépondérance immobilière à capital variable (SPPICAV) représentent désormais environ 0,65 Md€, soit plus de 12 % des dépenses fiscales totales. Cette forte augmentation, due principalement à un changement de périmètre45 entre 2016 et 2017, est confortée.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 45 -->
 
 Dix dépenses représentent 5,127 Md€ en 2019, soit 98 % du total. Dix-neuf dépenses ont en 2019 un coût unitaire inconnu ou inférieur à 16 M€. La dernière suppression de dépense fiscale remonte à 2017 et concernait l’exonération des placements financiers des personnes physiques qui n'ont pas en France de domicile fiscal (dépense fiscale n° 400107). Cette dépense fiscale a été supprimée par l’article 31 de la loi de finances pour 2018.
 
@@ -982,7 +938,6 @@ Seule la dépense fiscale concernant l’exonération des sommes versées au tit
 [^45]: 45 La dépense fiscale n° 300210 a été chiffrée en PLF pour 2016 sur la base de la dernière liste de sociétés agréées en 2010, transmise par l'AMF en 2012. L’actualisation de cette liste en PLF pour 2017 a permis de fiabiliser le chiffrage. La réévaluation de 321 M€ de son coût se décompose ainsi en 65 M€ dus à l'actualisation de la liste des sociétés agréées et 256 M€ auparavant comptabilisés sur la dépense n° 300206 relative aux société d'investissement immobilier cotée (SIIC) alors qu’elles sont agréées SPPICAV. L’impact global sur les dépenses fiscales de l’État est donc nul dès lors qu’il s’agit d’un transfert entre deux dépenses fiscales (source : Cour des comptes NEB dépenses fiscales 2016). 46 La modification effectuée en 2015 a consisté à ajouter à l’intitulé de la dépense fiscale les mots « volontaire ou par défaut » afin de tenir compte de l’adoption de l’article 150 de la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances. Cet article a prévu l’affectation par défaut de l’intéressement sur le plan d’épargne entreprise (PEE) lorsque le salarié n’en demande pas le versement. Les sommes ainsi versées sur un PEE bénéficient également de l’exonération d’impôt sur le revenu prévue pour les versements volontaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### 3.2 L’évolution sur moyenne période des dépenses budgétaires de la mission et des dépenses fiscales qui y sont rattachées
 
@@ -995,14 +950,12 @@ L’évolution de la charge de la dette constitue le socle de la mission et expl
 Des dotations en capital, ponctuelles et étroitement liées au contexte économique et financier post crise financière ont, durant les années 2012 à 2014 fortement augmenté les dépenses de la mission. Elles ont trait à des engagements européens (mécanisme européen de stabilité, recapitalisation de la banque européenne d'’investissement dans le cadre du pacte européen pour la croissance et l’emploi de 2012) ou bilatéraux (recapitalisation de Dexia conjointement avec la Belgique).
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 47 -->
 
 Les autres dépenses budgétaires de la mission (épargne, garantie, majorations de rentes jusqu’en 2018, emprunts à risques à partir de 2015) sont relativement marginales dans l’évolution globale de la dépense. Ces charges ont toutefois diminué d’environ 1,3 Md€ depuis 2010, principalement sous l’effet de la réduction des dépenses du programme 145 « épargne », résultante du désintérêt pour les PEL en tant qu’outil de financement de l’acquisition d’un logement (cf. supra).
 
 Les dépenses fiscales, dont le périmètre a très peu évolué, ont fortement progressé jusqu’en 2014 puis se sont stabilisées à près de 6 Md€ jusqu’en 2018 pour atteindre 5 Md€ en 2019.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t233 pages=48 -->
 - **Titre** : Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
@@ -1042,7 +995,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49
 ** recommandations faisant partie du référé n° 2017-2207 du 19 juillet 2017
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 51 -->
 
 #### Annexe n° 3 : Principaux indicateurs liés à la garantie des taux d’intérêt
 
@@ -1071,7 +1023,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t216 pages=52 -->
 - **Titre** : Annexe n° 4 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
@@ -1100,7 +1051,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49
 (*) : Pour le R/I, changement de méthodologie à partir du 01/01/2017 (somme totale des reversements brutes sur somme totale des indemnités brutes des dossiers AP terminés pendant l’année). (**) L’encours sur les bons risques en caution est passé de 107 M€ fin 2018 à 19 M€ fin 2019.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 53 -->
 
 <!-- tableau id=p053-t232 pages=53 -->
 - **Titre** : Annexe n° 5 : Indicateurs de performance du programme 145 -Épargne
@@ -1117,7 +1067,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### Annexe n° 6 : Principales données liées au programme 344
 
@@ -1158,7 +1107,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 55 -->
 
 <!-- tableau id=p055-t194 pages=55 -->
 - **Titre** : Type d’aides obtenus et versement au 31/12/2019

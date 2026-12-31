@@ -91,7 +91,6 @@ Contrairement aux années précédentes, la contrôleuse budgétaire et comptabl
 L’exécution budgétaire a été marquée par de nombreux mouvements de crédits imposés par des sous-budgétisations, par l’impératif de sécuriser les Jeux olympiques et paralympiques (JOP) sous plafond, ainsi que par le décret d’annulation du 21 février 2024 d’une ampleur exceptionnelle, affectant la mission à hauteur de 232 M€. Les responsables de programme ont dû faire face aux aléas de gestion, grâce à des redéploiements internes et le dégel de la quasi-totalité de leurs crédits mis en réserve, mais n’auraient pu finir l’année sans l’importante loi de finances de fin de gestion (LFG), venue rétablir tous les crédits gelés et en ajouter de nouveaux (824 M€ au total). Sans cela, la gendarmerie aurait été dans l’impossibilité de payer la moitié de ses loyers, et la police la paye de décembre.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le gel ou l’annulation de crédits dans des proportions significatives, sur une mission encadrée par une loi de programmation et portant en partie sur des dépenses inéluctables, pose des problèmes. En effet, tout portait à penser dès le mois de février que ces crédits seraient dégelés en cours d’année. Cette pratique revient à un simple affichage qui minore les gels et annulations sur les autres missions de l’État, et ne contribue pas à l’effort de réduction des déficits.
 
@@ -130,7 +129,6 @@ Alors que le plan de relance (2021 et 2022) avait permis une hausse des investis
 [^2]: 2 Exonération portant sur les indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Ensuite, en plus de cet élément structurel, les trois programmes, régulièrement confrontés à des aléas nécessitant de mobiliser des crédits, ont dû gérer en 2024 la sécurisation des JOP et les événements de Nouvelle-Calédonie sous plafond (même si d’importants crédits ont été ouverts en fin de gestion). Ils ont dû renoncer à des investissements, seules dépenses pilotables.
 
@@ -226,14 +224,12 @@ Dans cette deuxième année de mise en œuvre de la loi d’orientation et de pr
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- p. 15 -->
 
 [^4]: 4 Décret n° 2023-519 du 28 juin 2023 portant majoration de la rémunération des personnels civils et militaires de l'Etat, des personnels des collectivités territoriales et des établissements publics d'hospitalisation.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Source : LFI pour 2024
 
@@ -267,7 +263,6 @@ Les mesures de périmètre ont été très faibles pour la police et la gendarme
 Un transfert de 157 ETP (soit 12,5 M€) s’est opéré de la gendarmerie nationale vers la police nationale pour la création de l’Agence du numérique des forces de sécurité intérieure (ANFSI). Au niveau de la mission, ce changement de périmètre est neutre.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 17 -->
 
 #### C - Une prévision budgétaire dépassant les crédits disponibles
 
@@ -288,7 +283,6 @@ Le montant des reports de charges de 2023 vers 2024 est généralement en hausse
 [^5]: 5 Documents de programmation unique (DPU) et documents prévisionnels de gestion des emplois et crédits de personnel (DPGECP) des quatre programmes. 6 De par l’importance de sa masse salariale, la contribution de la police nationale représente entre un tiers et un quart des contributions de la fonction publique d’État au FIPHFP, et a largement contribué à l’amélioration de la situation financière du fonds. Contrairement à l’an passé, cette dépense n’a pas été réglée grâce au dégel d’une partie de la réserve de précaution, et devait être reportée sur 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Seule la sécurité civile a constitué des provisions pour charges en 2024, d’un montant de 16,5 M€, principalement pour faire face à d’éventuels travaux de désamiantage et de charges de dépollution.
 
@@ -307,7 +301,6 @@ Ainsi, en 2024, tous les programmes de la mission « Sécurités » ont dû gele
 [^7]: 7 Mise en réserve effectuée par la Direction du budget et le CBCM en application de la circulaire de la DB du 21 novembre 2023 prévoyant un taux de mise en réserve de 0,5 % en AE et CP pour les crédits T2.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 19 -->
 
 <!-- tableau id=p019-t148 pages=19 -->
 - **Titre** : Tableau n° 3 :  réserve de précaution de la mission Sécurités en 2024 (T2 dont CAS Pensions et HT2) (en M€ de CP)
@@ -339,7 +332,6 @@ Pour la gendarmerie nationale, l’intégralité de la réserve sur le T2 (44,5 
 De la même façon, l’intégralité des crédits bloqués de la police nationale ont été dégelés, en cours de gestion pour les crédits de fonctionnement (hébergement pour les JOP) et d’investissement, et en fin de gestion pour le T2 pour assurer le versement de la paie de décembre, y compris le paiement des heures supplémentaires effectuées pendant l’été 2024 et de la « prime JOP ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour la sécurité civile, l’objectif de la réserve visait à maintenir à un niveau élevé les ressources relatives aux capacités opérationnelles au regard des risques (feux de forêts, inondations dans le Nord) et de la mobilisation attendue pour les JOP 2024, et de préserver les dispositifs obligatoires bénéficiant aux sapeurs-pompiers volontaires (RISP et NPFR), ainsi que la dotation à la BSPP. De ce fait et compte-tenu de l’incertitude sur les délais de réalisation du programme d’acquisition d’aéronefs, le choix a été fait de faire porter la réserve de précaution sur la brique de dépenses intégrant les achats d’avions. La réserve de précaution sur le hors-titre 2 (31,4 M€) a été intégralement levée en février pour être annulée dans le cadre du décret du 21 février 2024 portant annulation de crédits.
 
@@ -364,7 +356,6 @@ Dès le début de l’année, le décret n° 2024-124 du 21 février 2024 annule
 [^9]: 9 Article 14 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 21 -->
 
 Au bout d’une année complexe pour les responsables de programmation, la loi de finances de fin de gestion pour 2024 vient finalement rétablir les crédits : 181,9 M€ en AE et 824,4 M€ en CP. Au total, si la mission est amputée de 50,6 M€ en AE, elle gagne 591,9 M€ en CP, au bénéfice de la Gendarmerie (+ 343,5 M€) et de la Police (+ 310 M€). Dès lors, la méthode consistant à restreindre drastiquement les crédits en début d’année n’apparaît pas convaincante si elle aboutit à un tel abondement de crédits en fin d’année.
 
@@ -402,7 +393,6 @@ Le programme 161 – Sécurité civile a quant à lui reçu 25 M€ de fonds de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Source : Chorus et responsables de programme / (*) (a)+(b)+(c)+(d)+(e) (hors reports)
 
@@ -425,7 +415,6 @@ La deuxième année de mise en œuvre de la loi d’orientation et de programmat
 Les crédits de la mission Sécurités ont fortement augmenté au cours des cinq dernières années (de près d’un quart), et tout particulièrement en 2024.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 23 -->
 
 ###### Graphique n° 3 : LFI et exécution 2019-2024 (CP, Md€)
 
@@ -489,7 +478,6 @@ Le schéma d’emplois de la mission était fixé à + 2 430 ETP en loi de finan
 En 2024, le schéma d’emplois s’établit à + 2 399 ETP (soit un taux de réalisation de 99 %). La sécurité civile atteint son objectif (+ 246 ETP, soit 100%). Ce programme avait vu son schéma nettement augmenté, afin de tenir compte du dépassement constaté en 2023 (83
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ETP au lieu de 17 prévus). Si la police nationale réalise presque l’objectif fixé (1 094 ETP, soit 96 %), la gendarmerie nationale l’a légèrement dépassé (1 059 ETP, soit 101 %)10.
 
@@ -521,7 +509,6 @@ Au total, le schéma d’emplois, qui n’a qu’une portée indicative et non l
 [^10]: 10 Dans le détail, cela correspond à 862 ETP de plus pour le P152, et 197 ETP transférés vers d’autres programmes (dont 157 ETP du P152 vers le P176 pour l'ANFSI et 29 ETP vers le P216 pour l'ACMOSS). 11 Article 9 de la loi organique n° 2001-692 du 1 août 2001 relative aux lois de finances.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 25 -->
 
 ###### Graphique n° 5 : plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -576,7 +563,6 @@ Contrairement à 2023, la sécurité civile n’atteint pas son plafond avec un 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 1 - Une sur-exécution des dépenses de masse salariale contrairement aux années antérieures
 
@@ -619,7 +605,6 @@ Dans la gendarmerie nationale, les mises à disposition sont payantes (pour 99 %
 Conformément aux recommandations réitérées de la Cour des comptes, la gendarmerie nationale a mis fin en 2024 à la mise à disposition auprès de l’Assemblée des départements de France qui ne respectait pas les conditions fixées à l’article L. 512-11 du code général de la fonction publique12. La gendarmerie nationale souhaite cependant maintenir celle auprès de l’association des maires de France (AMF) afin de permettre la réalisation de plusieurs projets en lien avec les élus communaux (application Gend’Elus, opération #présentpourlesélus, partenariat e-enfance). En revanche, la police nationale mettait à disposition de l’AMF un commandant et y a mis fin en 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 27 -->
 
 Les deux tiers des mises à disposition à titre gratuit de la police se font au profit d’organisations internationales (Interpol, Frontex, Europol, SEAE). Cependant, la mise à disposition irrégulière d’un adjoint administratif auprès de l’Orphelinat mutualiste de la police nationale13, relevée l’an dernier par la Cour, a été maintenue en 2024, contrairement à l’engagement pris par la police nationale dans sa réponse.
 
@@ -636,7 +621,6 @@ Comme l’année dernière, la police nationale n’a pas été en capacité de 
 [^12]: 12 Anciennement prévues au II- de l’article 42 de la loi n°84-16 du 11 janvier 1984. 13 Mutuelle régie par les livres I et III du code de la mutualité. 14 Cour des comptes, L’organisation du temps de travail et des heures supplémentaires dans la police nationale, référé, octobre 2020
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t147 pages=28 -->
 - **Titre** : Tableau n° 10 :  stock d’heures supplémentaires (HS) en fin d’année, en millions d’heures
@@ -680,7 +664,6 @@ S’agissant du programme 161 - Sécurité civile, l’année 2024 a été marqu
 [^15]: 15 Variation de l’exécution 2022/2023 de 9 %.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 29 -->
 
 Le programme 161- Sécurité civile a été mobilisé pour les JOP 2024 notamment par des dépenses d’hébergement et de restauration (2 M€) des forces de sécurité civile mobilisés en région parisienne.
 
@@ -697,7 +680,6 @@ Concernant la gendarmerie nationale, en cours d’année, le programme a dû ré
 Par ailleurs, la suspension de paiement des loyers du dernier quadrimestre de la gendarmerie nationale, afin de garantir le financement des dépenses opérationnelles, s’est conclue en fin de gestion 2024 par le paiement intégral des loyers suspendus pour un total de 600 M€ contre 590,4 M€ en 2023. Par ailleurs, les dépenses relatives à l’immobilier de la gendarmerie nationale se sont maintenues à un niveau élevé (805 M€ en 2024 contre 792 M€ en 2023, +2 % par rapport à 2023), ce qui rigidifie le hors T2.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Concernant le projet d’ouverture de 239 brigades nouvelles de gendarmerie décidé en 2023 par le ministre de l’Intérieur, 80 brigades ont été créées en 2024, et mises en œuvre pour un coût annuel de loyers associé s’élevant à 7 M€.
 
@@ -738,7 +720,6 @@ Concernant le contentieux qui oppose actuellement l’État au groupement I., ch
 En avril 2023, le ministère de l’intérieur a donné mandat au ministère des armées pour mener une expertise du montant de l’indemnisation sollicitée par le prestataire.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 31 -->
 
 La direction de la maintenance aéronautique (DMAé) a été chargée d’analyser les surcoûts
 
@@ -759,7 +740,6 @@ L’inflation a également eu une incidence sur certaines dépenses d’investis
 [^16]: 16 En 2023, 1758,51 M€ d’autorisations d’engagement
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t133 pages=32 -->
 - **Titre** : Tableau n° 13 :  exécution des crédits d’investissement
@@ -788,7 +768,6 @@ Cependant, certains projets engagés en tout début d’année, avant le décret
 [^17]: 17 Il est en 2023 de 44 % des crédits ouverts en LFI, pour un taux de 98,6 % en 2022. 18 Évolution à la hausse de 2% entre 316,45 M€ CP en 2023 et 324,54 M€ CP en 2024
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 33 -->
 
 L’acquisition de véhicules représente toujours le deuxième poste d’investissement avec 19 % des dépenses, malgré une baisse par rapport à 2023 (ce poste représentait 27 % des crédits d’investissement). En montant, ces dépenses diminuent (- 28 %) en crédit de paiement par rapport à 2023. Le plan de renouvellement annuel automobile de la police nationale a été interrompu en cours de gestion, entraînant le renoncement à la commande de 1 989 véhicules19. La taille du parc opérationnel est passée de 31 460 véhicules en 2023 à 29 609 en 2024 et l’âge moyen du parc automobile s’établit à 6,8 années contre 6,25 fin 2023.
 
@@ -811,7 +790,6 @@ MCL-V6 et à la nouvelle main courante informatisée du fait de leur obsolescenc
 [^19]: 19 Toutefois, les ouvertures de crédits en toute fin de gestion ont permis de compenser partiellement par une commande de 650 véhicules en décembre (20 M€ en AE et 14 M€ de CP exécutés). Au total, 1 305 véhicules ont pu être commandés en 2024.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t148 pages=34 -->
 - **Titre** : Tableau n° 14 :  principaux investissements du programme 176 – Police nationale (en M€, en CP)
@@ -844,7 +822,6 @@ La-Pape (69).
 [^20]: 20 Il est en 2024 de 80% des crédits ouverts en LFI, pour un taux de 83,26 % en 2023. 21 Le cas de l’agglomération toulousaine est abordé dans le récent rapport public thématique de la Cour La répartition des zones de compétence entre la police et la gendarmerie nationales (janvier 2025)
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 35 -->
 
 En 2024, les acquisitions de véhicules ne représentent plus que 22 % des crédits exécutés, et sont en baisse de 7 % par rapport à 2023 en montant. Cette tendance se poursuit après une forte baisse en 2022 de 64 %. Le parc opérationnel passe de 29 962 véhicules en 2023, à 30 510 véhicules en 2024 avec un léger rajeunissement (7 ans et 4 mois en 2024, 7 ans et 6 mois en 2023).
 
@@ -871,7 +848,6 @@ Le renouvellement de la flotte de Canadair annoncé par le Président de la Rép
 [^22]: 22 Ces taux étaient respectivement de 56,29 % et de 55,30 % en 2023. 23 En raison de l’engagement des nouveaux marchés d’équipements lourds sur 2023 pour 445,2 M€. 24 Les 19,6 M€ de CP inscrits en LFI 2023 ont été reportés sur 2024 compte tenu de la notification tardive du marché. 25 240 M€ en AE et 24 M€ en CP, obtenus par amendements au projet de loi de finances 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les coûts d’acquisition des deux appareils seuls, soit 98,8 M€ sont couverts par la Commission - DG ECHO. En revanche, demeurent à la charge du programme budgétaire la TVA à l'importation (23 M€) et les frais de douanes (3 M€) ainsi qu’un lot initial de matériels de rechange et les provisions (montant estimé entre 13 M€ et 35 M€). Le coût d'acquisition d'un appareil est ainsi évalué à 62 M€ TTC, soit des crédits engagés à hauteur de 132,65 M€ en 2024 et 28,63 M€ de crédits de paiement. En 2025, il ne devrait pas y avoir de dépense, seules des provisions sont prévues pour un montant de 3 M€ en AE et 1 M€ en CP, avec une faible probabilité de les mobiliser à ce stade du marché. Le renouvellement des Canadair est décompté « hors LOPMI »27.
 
@@ -882,7 +858,6 @@ Les autres investissements importants ont porté sur les véhicules des unités 
 [^26]: 26 S'agissant de l'acquisition d'avions optionnels, une option d’achat portant sur 14 avions supplémentaires, qui peuvent être commandés à l’unité, a été intégrée au contrat. L'échéance contractuelle est fixée au 30 juin 2030 pour affermir tout ou partie de ces appareils optionnels. 27 L’achat de Canadair ayant été annoncé après le dépôt de la LOPMI, ces dépenses ne sont pas comptabilisées dans le périmètre des crédits prévus par la LOPMI pour le programme 161 – Sécurité civile.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 37 -->
 
 <!-- tableau id=p037-t134 pages=37 -->
 - **Titre** : Tableau n° 16 :  principaux investissements de la sécurité civile (en CP)
@@ -908,7 +883,6 @@ En loi de finances initiale, les crédits d’intervention ouverts au profit de 
 [^28]: 28 Il est en 2023 de 72,15 % des autorisations d’engagement ouverts en LFI et 54,05 % des crédits de paiement ouverts en LFI 29 En raison de l’engagement des nouveaux marchés d’équipements lourds sur 2023 pour 445,2 M€ 30 En 2023 les crédits étaient de 238,7 M€ en LFI et en hausse de 37,8 % par rapport à 2022. 31 Contre 5 % en 2023, soit un montant de 238,9 M€ de crédits de paiement en 2023
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t134 pages=38 -->
 - **Titre** : Tableau n° 17 :  exécution des crédits d’intervention de la mission
@@ -933,7 +907,6 @@ Par ailleurs, la subvention au budget spécial de la Ville de Paris au titre du 
 [^32]: 32 En 2023, des crédits de paiements de 181,4 M€ en 2023. 33 En application de l’article L. 2512-19 du code général des collectivités territoriales, l’État participe aux dépenses de fonctionnement de la BSPP. Cette participation est égale à 25 % des dépenses inscrites au budget spécial de la préfecture de police relatives à la rémunération des militaires (y compris alimentation, frais d’habillement, de transport et de missions), au service d’instruction et de santé, à l’entretien, la réparation et l’installation du matériel de lutte contre l’incendie, du matériel de transport, ainsi que du matériel de transmission. 34 103,8 M€ en 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 39 -->
 
 ###### Graphique n° 6 : évolution de la participation de l’État au financement de la brigade des sapeurs-pompiers de Paris (en M€)
 
@@ -980,7 +953,6 @@ Les dépenses d’intervention du programme 152 – Gendarmerie nationale sont e
 [^35]: 35 7,1M€ en 2023 36 En application du décret n° 93-130 du 28 janvier 1993.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les dépenses de titre 6 du programme 207 – Sécurité et éducation routières, s’élèvent à 13,06 M€ contre 11,65 M€ programmés en 2023. Les dépenses d’intervention consommées en 2024 concernent le dispositif du permis à 1 € par jour (4,64 M€). L’administration n’a pas fourni d’explication sur la poursuite de cette hausse en 2024.
 
@@ -1021,7 +993,6 @@ Pour la DGPN, l’augmentation des restes à payer est essentiellement due à la
 Pour la DGGN, les restes à payer évoluent principalement du fait du renouvellement des marchés de gaz et d'électricité (164,56 M€ d’AE), aux frais de fonctionnement des AOT (287,31 M€), aux dépenses de maintien en condition opérationnelle (MCO) aéronautique (342,17 M€), à l’évolution des engagements des baux (1 973,05 M€) liée à l’entrée en gestion pluriannuelle du renouvellement des casernes, à l’entretien du casernement (35,74 M€), au transport et déplacement de la gendarmerie mobile notamment en Nouvelle-Calédonie (24,95 M€), aux dépenses de fonctionnement liées aux systèmes d’information et de communication (12,75 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 41 -->
 
 Pour la sécurité civile, le renouvellement de la flotte d’hélicoptères (314,78 M€) et la commande de deux avions bombardiers d’eau Canadair engagé en 2024 (103,86 M€) ainsi que les dépenses de maintien en condition opérationnelle (MCO) des avions (149,67 M€) et des hélicoptères (109,77 M€).
 
@@ -1052,7 +1023,6 @@ En l’état, la méthode de cotation des dépenses ne permet pas un degré de g
 [^37]: 37 Actions « Préparation et interventions spécialisées des moyens nationaux » et « Prévention et gestion de crises ». Le reste des actions sont classées comme neutres.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le programme 152- Gendarmerie nationale a élaboré une cotation des dépenses dites « du propriétaire » dont 20 % sont défavorables (quote-part théorique de l’artificialisation des sols) et les 80 % restantes sont neutres. Les dépenses liées au numérique sont actuellement non cotées et les dépenses liées aux carburants sont cotées défavorablement pour la gendarmerie nationale. La gendarmerie nationale étant dans l’attente de la méthodologie pour la prise en compte des dépenses favorables relevant de l’immobilier (travaux de rénovation énergétique) et du verdissement du parc automobile.
 
@@ -1077,7 +1047,6 @@ contribution à la revue de dépenses sur la mission Sécurités
 En juillet 2023, la Cour des comptes a publié une note thématique intitulée Les forces de sécurité intérieure : des moyens accrus, une efficience à renforcer. Elle y fait le constat que les hausses importantes de crédits au profit du ministère de l’intérieur n’ont pas été adossées à des réformes structurelles, pourtant nécessaires. En effet, la qualité du service rendu et l’efficience de la dépense publique peuvent être améliorées.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 43 -->
 
 Pour cela, la Cour des comptes identifiait trois leviers de réforme :
 
@@ -1118,7 +1087,6 @@ Aux termes du recueil des règles de comptabilité budgétaire de l’État38, l
 [^38]: 38 Direction du budget, Recueil des règles de comptabilité budgétaire de l’État, janvier 2023
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t134 pages=46 -->
 - **Titre** : Tableau n° 21 :  réalisation du schéma d’emplois de la mission Sécurités en 2024
@@ -1192,7 +1160,6 @@ Du côté de la gendarmerie nationale, la tendance haussière des sorties se tas
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Source : Gendarmerie nationale
 
@@ -1265,7 +1232,6 @@ Pour atteindre son objectif de 50 000 réservistes en 2027, la gendarmerie natio
 [^40]: 40 Cour des comptes, Analyse de l’exécution budgétaire 2022 de la mission Sécurités, note d’exécution budgétaire, avril 2023.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t147 pages=50 -->
 - **Titre** : Tableau n° 25 :  effectifs réservistes dans la police et la gendarmerie nationales (en effectifs physiques)
@@ -1340,7 +1306,6 @@ P152 P176
 Source : Cour des comptes, d’après les responsables de programme
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### 2 - Une augmentation portée massivement par les primes
 
@@ -1397,7 +1362,6 @@ La situation s’est à nouveau inversée en 2024 compte tenu de la très forte 
 [^42]: 42 Revalorisation du point d’indice de 3,5 % en 2022 et de +1,5 % en 2023, combinée cette année-là à des mesures spécifiques au profit des faibles rémunérations (jusqu’à +9 points d’indice attribués). 43 À noter également la mise en œuvre de la « prime pouvoir d’achat » par le ministère de la fonction publique, représentant par exemple pour la gendarmerie nationale un coût de 20 M€ et 25 M€ pour la police nationale, également pris sous plafond. 44 Hors mesures exceptionnelles JOP. 45 Hausse générale de 5 points d’indice.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : hausse annuelle des dépenses de personnel dans la police nationale et la gendarmerie nationale (en M€, en CP exécutés)
 
@@ -1477,7 +1441,6 @@ D’une part, la rémunération n’est pas la première motivation pour rester 
 [^46]: 46 Soit 202,3 M€ de prime JOP, 18,8 M€ d’IAM JO, 11,8 M€ d’indemnités CRS, 5 M€ d’astreintes (et nuit), et 3,6 M€ d’IRP. 47 Soit 112,2 M€ de prime JO, 8,5 M€ d’IAM JO, et 9 M€ d’IJAT JO. 48 Auxquelles il faut ajouter 54 155 heures générées pendant la journée du 14 septembre (non prévue initialement) pour les personnels actifs de la préfecture de police de Paris. 49 En début de carrière, un gardien de la paix comme un sous-officier de gendarmerie gagne a minima 2 000 € nets par mois, soit un niveau proche du salaire net médian de la fonction publique (2 180 € nets par mois en 2021) 50 https://www.insee.fr/fr/statistiques/7457170#figure1_radio2
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 D’autre part, la superposition des primes et les processus d’élargissement voire de généralisation des mesures catégorielles finissent par neutraliser les effets recherchés. Le dialogue social dynamique au sein de la police aboutit à l’attribution d’un grand nombre de mesures catégorielles (pas moins de 47 ont pu être décomptées), qui sont ensuite largement octroyées aux personnels de la gendarmerie en application du principe de parité.
 
@@ -1512,7 +1475,6 @@ La quasi-totalité des dépenses hors T2 (92 %) sont constituées par les titres
 Source : Cour des comptes, d’après les responsables de programme et la LOPMI
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 À première vue, et malgré l’ampleur de cette divergence entre programmation et réalisation, cette exécution peut paraître bénéfique à la mission Sécurités, marquée par d’importants besoins en fonctionnement et investissement. Pourtant, il faut noter que ce dérapage des dépenses ne profite que très peu aux dépenses d’investissement, et concerne essentiellement les dépense de fonctionnement, liées à la sécurisation des JOP53 et aux opérations de rétablissement de l’ordre en Nouvelle-Calédonie.
 
@@ -1574,7 +1536,6 @@ Dès 2023, première année de la LOPMI, alors que d’importants crédits d’i
 La même logique s’est retrouvée en 2024 dans les reports et les mises en réserve.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : évolution des dépenses d’investissement (titre 5) de la police nationale, de la gendarmerie nationale et de la sécurité civile (en M€, en AE)
 
@@ -1649,7 +1610,6 @@ Source : Cour des comptes, d’après responsables de programme
 Un effort d’entretien et de maintenance a été engagé dans les services de la gendarmerie et de la police nationales en 2020 à travers les plans « poignées de porte », qui avaient permis la réalisation de près de 4 000 opérations d’entretien et de petits travaux. Sur trois ans, 17,5 M€ ont ainsi été dépensés par la police, et sensiblement autant par la gendarmerie.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les économies réalisées en 2024 par la police nationale ont engendré un renoncement au plan « poignées de portes » pour financer sous plafond les dépenses conjoncturelles. Ces économies se traduisent en 2024, par une baisse des dépenses de petit entretien de l’immobilier de 55,32 M€ en 2023 à 54,31 M€ en 2024 pour la police nationale.
 
@@ -1692,7 +1652,6 @@ Même s’il faut reconnaître que les contraintes budgétaires et la variation 
 [^55]: 55 Dans sa réponse aux recommandations, la gendarmerie indique avoir établi d’ici 2027 une trajectoire immobilière LOPMI annuelle de 100 M€ pour l’entretien courant et de 300 M€ pour l’investissement (actualisée à ce jour à 400 M€). Le responsable de programme précise toutefois que, comme en 2023, le budget du P152 a été fortement contraint en 2024 puisqu’il s’agissait d’une année blanche en termes d’investissement. Aussi il a été impossible pour le programme de pérenniser les programmations antérieurement établies. 56 Cour des comptes, La flotte aérienne de la sécurité civile, juillet 2022, référé
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 La programmation insuffisante des projets immobiliers renforce le caractère de variables d’ajustement des crédits d’investissement face aux aléas de gestion57. La direction du budget renouvelle sa crainte que la publication d’une telle programmation immobilière contribue à rigidifier davantage la dépense. La Cour considère toutefois qu’un tel travail permettrait au contraire de mieux anticiper les travaux, de les prioriser et ainsi d’optimiser la dépense.
 
@@ -1735,7 +1694,6 @@ Une réflexion en profondeur a été conduite par la gendarmerie à l’occasion
 [^59]: 59 Voir notamment Cour des comptes, Les partenariats publics-privés pénitentiaires, communication à l’Assemblée nationale, octobre 2011
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 De la même manière, la maquette de performance a été modifiée pour 2024 afin d’intégrer la réserve opérationnelle dans la mobilisation et les moyens humains de la police nationale. Ainsi, l’indicateur « réserve opérationnelle », intégré dans l’objectif (évaluer la dépense fiscale) permet d’assurer le suivi de l’engagement des réservistes (via les sous-indicateurs, « nombre moyen de réservistes employés par jour » et « nombre de vacations effectuées »).
 
@@ -1772,7 +1730,6 @@ Enfin, concernant le programme 207 – Sécurité routière, tous les indicateur
 [^62]: 62 Nombre d’heures de patrouille de voie publique rapporté à l’activité totale. 63 Nombre de victimes de violences physiques crapuleuses, pour 1 000 habitants.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1823,7 +1780,6 @@ Le projet annuel de performance pour 2025 recense neuf dépenses fiscales pour u
 [^64]: 64 Sont considérées comme subsidiaires les dépenses fiscales pesant sur le programme mais rattachées à titre principal à une autre mission. 65 Le programme 176 bénéficie de la dépense fiscale sans qu’elle soit inscrite au PAP 2024 ni au PAP 2025.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t114 pages=70 -->
 |  |  |  | Nature |  | N° |  | Fondement | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
@@ -1865,7 +1821,6 @@ L’ENSP et l’ANSC sont soumis à un plafond d’emplois, qui est respecté. P
 [^66]: 66 Bien que n’étant pas principalement financé par l’État, il est traité comme un opérateur. 67 L’institut national de la police scientifique ayant été intégré le 1er janvier 2021 au service national de police scientifique, il sort ainsi du champ des opérateurs. 68 Décret n° 2018-856 du 8 octobre 2018 portant création de l'Agence du numérique de la sécurité civile. 69 Les premiers financements des SDIS sont intervenus en 2020 (9,3 M€), mais la subvention ne devrait pas diminuer avant 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 L’École nationale supérieure des officiers de sapeurs-pompiers (ENSOSP) est un établissement public national sous tutelle du ministère de l’intérieur mais le financement minoritaire de l’État ne lui confère pas le statut d’opérateur. Son organisation et ses missions n’ont pas connu d’évolution en 2024.
 
@@ -1930,7 +1885,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p076-t161 pages=76 -->
 - **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
@@ -1983,7 +1937,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t114 pages=78 -->
 | N ° | Recommandation formulée au titre de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
@@ -2024,7 +1977,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t114 pages=80 -->
 | N ° | Recommandation formulée au titre de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |

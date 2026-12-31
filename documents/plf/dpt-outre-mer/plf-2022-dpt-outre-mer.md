@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -121,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Outre-mer
 
@@ -130,7 +128,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### OUTRE-MER
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -285,10 +282,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 LA POLITIQUE TRANSVERSALE Outre-mer DPT 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -321,14 +316,12 @@ En 2022, la politique transversale de l’État dans les territoires ultramarins
 ### Le document de politique transversale comprend, en annexe, une territorialisation de l’effort budgétaire de l’État.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 15 -->
 
 Pour l’appréciation des comparaisons territoriales qui peuvent être réalisées sur cette base, il convient de prendre en compte les différences de nature entre les données budgétaires fournies pour chaque exercice mais aussi le fait que certaines dépenses ne peuvent pas être déclinées par territoire. En effet certaines dépenses de guichet ou d’intervention ne peuvent faire l’objet, à ce stade, d’une répartition territoriale dans la mesure où il est impossible de préjuger des demandes qui seront présentées ou des décisions restant à intervenir.
 
 Le montant total des contributions budgétaires communiquées par les responsables de programme s’élève à 19,5 Md€ en AE et 21,2 Md€ en CP en PLF 2022 (contre 19,9 Md€ en AE et 20,9 Md€ en CP en LFI/LFR 2021 et 19,2 Md€ en AE et 20,5 Md€ en CP en exécution 2020). Les dépenses fiscales étant estimées à 6,4 Md€ au PLF 2022, l'effort global de l’État devrait donc s'élever à 25,9 Md€ en AE et 27,6 Md€ en CP.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Ce récapitulatif présente de manière détaillée l’effort financier consacré par l’État aux territoires ultramarins. Il valorise la participation de l’État dans le développement des territoires ultramarins. Le DPT outremer détaille également l’effort de l’État par titres de crédits (personnel T2, fonctionnement T3, investissement T5, Intervention T6). En complément des dépenses budgétaires, l’effort financier de l’État comprend des dépenses fiscales qui sont présentées en annexe et, pour les plus significatives, dans la première partie du document de politique transversale :
 
@@ -355,7 +348,6 @@ Ce récapitulatif présente de manière détaillée l’effort financier consacr
 La politique de soutien à l’emploi constitue la priorité de l’action publique en outre-mer. Elle est mise en œuvre au travers d’actions de formation professionnelle, d’adaptation et de préparation au retour dans l’emploi, et par des dispositifs de compensation des exonérations de cotisations patronales en faveur des entreprises. Le développement
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 17 -->
 
 ### des économies ultramarines passe également par la valorisation du tourisme, la spécialisation des entreprises sur des secteurs à forte valeur ajoutée ou encore par la modernisation des filières agricoles, agroalimentaires et de la pêche.
 
@@ -406,7 +398,6 @@ De par leurs positions géographiques, les outre-mer français bénéficient d�
 ### Cet axe regroupe les programmes soutien des missions concourant à l'effort financier au bénéfice des territoires d'outre-mer. Il intègre treize programmes relevant de douze missions.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Axe n°9 « Dotations aux collectivités territoriales et aux institutions »
 
@@ -443,7 +434,6 @@ OBJECTIF DPT-231 : Mobiliser au mieux les outils d'insertion professionnelle au 
 OBJECTIF DPT-232 : Faciliter l'insertion dans l'emploi par le développement de l'alternance
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 19 -->
 
 ### OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER
 
@@ -520,7 +510,6 @@ OBJECTIF DPT-958 : Améliorer la connaissance et la conservation des patrimoines
 ### DOTATIONS AUX COLLECTIVITÉS TERRITORIALES ET AUX INSTITUTIONS
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Outre-mer DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET PAR PRÉLÈVEMENT SUR RECETTE PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET PAR PRÉLÈVEMENT SUR RECETTE
 
@@ -716,7 +705,6 @@ OBJECTIF DPT-958 : Améliorer la connaissance et la conservation des patrimoines
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Outre-mer DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET PAR PRÉLÈVEMENT SUR RECETTE PLF 2022 -->
 
 ### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -749,7 +737,6 @@ Axe : Dotations aux collectivités territoriales et aux institutions
 3108 Dotation élu local
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 27 -->
 
 ## AXE 1 : DÉVELOPPER L’EMPLOI, LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER
 
@@ -794,7 +781,6 @@ L’amélioration de la compétitivité des entreprises et le renforcement de la
 Le renforcement de la compétitivité des entreprises passe, en premier lieu, par des dispositifs adaptés de réduction des cotisations sociales afférentes aux salaires et aux revenus tirés d’activités indépendantes. Profondément reformées par la loi pour le développement des outre-mer de 2009, concentrées par réformes successives (2014, 2016 et 2017) sur des secteurs prioritaires, les très petites entreprises (TPE) qui forment 96 % des entreprises des DOM et les bas salaires, et elles ont connu une importante modification de périmètre en LFI 2019 avec la disparition du crédit d’impôt pour la compétitivité et l’emploi (CICE) et sa transformation en allègement de charges sociales.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 La politique de soutien à l’emploi se traduit également par plusieurs actions visant à corriger les déséquilibres du marché du travail.
 
@@ -829,7 +815,6 @@ Ainsi, vingt programmes relevant de huit missions contribuent à ce premier axe 
 \8. Travail et Emploi. 1 INSEE : PIB régional par habitant, comptes régionaux (données semi-définitives)
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 29 -->
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -871,7 +856,6 @@ En 2020, le chômage chute de 3 à 4 points dans les DROM, tandis qu’il se re
 L'État répond à cette situation en poursuivant son effort en faveur d’une politique équilibrée de développement économique et social des collectivités d’outre-mer dans une perspective de réduction des écarts constatés avec l’Hexagone.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Les actions mises en œuvre par le programme 138 s’inscrivent dans cette priorité en visant :
 
@@ -914,7 +898,6 @@ L’action 4 porte à la fois des mesures transférées depuis l’action 1 du p
 Ces mesures spécifiques de soutien aux entreprises et associations ultra-marines ont pour objectif d’accompagner le développement économique et l’attractivité des territoires ultramarins.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 31 -->
 
 Les nouveaux dispositifs sont constitués de :
 
@@ -963,7 +946,6 @@ Trois ans après la publication du Livre bleu outre-mer, qui traduit l’ensembl
 - aux ministères qui n’y étaient jusqu’à présent pas associés, conformément aux dispositions de la loi EROM. Restent toutefois exclus, dans le champ solidarités-santé, la totalité des crédits relevant de la sécurité sociale (assurance-maladie et minima sociaux) et les crédits État (programmes 157, 177 et 304) correspondant à des dépenses obligatoires découlant de la réglementation nationale ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 - aux partenariats infrarégionaux, en incluant le niveau départemental et surtout les établissements publics de coopération intercommunale (EPCI) ;
 
@@ -1006,7 +988,6 @@ Le ministère des outre-mer s’appuie sur l’opérateur Atout France, chargé�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 33 -->
 
 Le programme 102 a pour objectif de favoriser l’accès ou le retour à l’emploi des demandeurs d’emploi, en particulier ceux d’entre eux qui en sont les plus éloignés, chômeurs de longue durée, jeunes sans qualification, travailleurs handicapés, et tous ceux qui rencontrent des difficultés spécifiques d’accès ou de maintien sur le marché du travail.
 
@@ -1027,7 +1008,6 @@ La mise en place du plan #1jeune1solution annoncé en juillet 2020 a permis de d
 - poursuivre le déploiement du Service public de l’insertion et de l’emploi (SPIE) associant État, service public de l’emploi, collectivités territoriales, CAF/MSA, associations et entreprises et par lequel l’ensemble des professionnels de l’insertion coopèrent pour construire, avec les personnes en difficulté, des parcours les plus denses et efficaces possibles. Leur capacité renforcée à travailler ensemble prendra appui sur des solutions numériques et un accompagnement au développement de ces coopérations interprofessionnelles, pour déployer l’accompagnement « sans couture » ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Le renouvellement du cadre conventionnel de l’intervention de la plupart des acteurs du SPE, en particulier Pôle emploi, les missions locales et le réseau des Cap emploi, a permis d’inscrire cette impulsion nouvelle dans les objectifs pluriannuels de chacun de ces réseaux pour la période 2019-2022 et de leur fixer les orientations majeures en termes de politiques publiques pour cette période. Le nouveau cadre de performance 2019-2022 des missions locales a ainsi pour objectif de faciliter le dialogue entre les acteurs, en tenant compte des particularités socioéconomiques territoriales.
 
@@ -1044,7 +1024,6 @@ Il est également prévu en 2022 de soutenir la mobilisation du réseau des miss
 Le programme 102 continuera également, comme les années précédentes, à porter les allocations de solidarité versées par Pôle emploi. En lien avec son action en faveur des demandeurs d’emploi via le soutien dans leur recherche d’emploi, la construction de leurs projets professionnels ou encore l’acquisition de nouvelles compétences de manière à favoriser leur retour durable à l’emploi, le financement des allocations de solidarité permet d’accompagner les demandeurs d’emplois dans ces différentes démarches. Ces allocations sont notamment l’allocation de solidarité spécifique (ASS), versée aux allocataires de l'allocation d'aide au retour à l'emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d'activité salariée, ressources, etc.), ainsi que le dispositif d’indemnisation des intermittents du spectacle qui comprend, en 2022, l’allocation de professionnalisation et de solidarité (APS) et l’allocation de fin de droits (AFD). L’APS est attribuée dans les mêmes conditions que l’allocation d’assurance chômage, mais avec la possibilité d’assimilation supplémentaire d’heures de formation ou de maladie dans le décompte des heures d’activité ouvrant droit à l’allocation. En 2022, une dépense exceptionnellement importante est attendue sur le dispositif de l’APS, en lien avec la fin de l’année blanche pour les intermittents. Environ 9 000 bénéficiaires sont attendus en 2022, parmi les intermittents qui ne parviendront pas à réunir les conditions d’activité pour bénéficier de l’allocation d’aide au retour à l’emploi.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 35 -->
 
 #### Amélioration et territorialisation des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -1065,7 +1044,6 @@ Insertion par l’activité économique
 En contribuant à l’accès à l’emploi des personnes les plus vulnérables, les structures de l’insertion par l’activité économique (IAE) constituent un maillon essentiel de la politique de lutte contre le chômage et la pauvreté tout en contribuant au développement économique des territoires. La stratégie nationale de prévention et de lutte contre la pauvreté et le pacte d’ambition pour l’insertion par l’activité économique portent une stratégie de croissance exceptionnelle pour le secteur, avec pour ambition la création de 100 000 places supplémentaires en IAE à horizon 2022 par rapport à 2018, et développer ainsi les solutions d’inclusion par le travail.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Si cette stratégie de croissance a été ralentie par les périodes de confinement liées à l’épidémie de Covid-19 et les effets économiques de la crise sanitaire, des mesures ont été prises pour permettre de conserver la trajectoire de création de 100 000 parcours en insertion d’ici 2022. Il s’agit en particulier du Plan de relance pour l’inclusion, soutenu par les crédits du Fonds de développement de l’inclusion (FDI) et stimulant les investissements et le développement du secteur malgré la crise, au service du maintien et de la création d’emplois.
 
@@ -1088,7 +1066,6 @@ En complément, l’entreprise adaptée en milieu pénitentiaire vient enrichir 
 Ces innovations peuvent favoriser des évolutions majeures d’une réponse accompagnée de proximité au bénéfice des personnes en situation de handicap et des employeurs privés et publics en facilitant les transitions professionnelles.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 37 -->
 
 Elles permettent, tout en confortant la vocation économique et sociale des entreprises adaptées, de faire évoluer le modèle des EA vers un modèle plus inclusif.
 
@@ -1117,7 +1094,6 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 - dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, une obligation de formation pour les jeunes de 16 à 18 ans a été instaurée en septembre 2020. Cette mesure prévoit que tous les jeunes de cette tranche d’âge puissent se trouver soit dans un parcours de formation (scolaire ou en apprentissage), soit en emploi, en service civique, en parcours d’accompagnement ou d’insertion sociale et professionnelle. Les missions locales participent à la mise en œuvre de cette obligation de formation et assurent le contrôle de son respect par les mineurs. Un montant de 20 M€ est prévu à ce titre au sein de la dotation globalisée des missions locales. Il est également prévu en 2022, dans la continuité des exercices précédents, une augmentation de l’allocation PACEA, destinée à soutenir l’amplification des solutions d’accompagnement de tous les jeunes notamment par la levée de certains freins périphériques (mobilité, santé, etc…), en cohérence avec la stratégie nationale de prévention et de lutte contre la pauvreté. L’allocation peut en effet être versée aux jeunes s’engageant dans un PACEA, en fonction de l’appréciation au cas par cas de leurs besoins et objectifs, dans une logique d’individualisation maximale des parcours en Missions locales.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p038-t175 pages=38 -->
 - **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
@@ -1158,7 +1134,6 @@ Les dispositifs d‘appui aux mutations économiques inscrits dans le programme 
 Le nombre d’EDEC conclus au niveau national est en augmentation, avec une couverture des branches étendue à l’ensemble des secteurs de l’économie (filières du Conseil national de l’industrie, secteur médico-sociale, commerce et services, filière culturelle, transports, projets en lien avec le Plan France Relance ou encore thématiques transversales autour de la transition numérique, intelligence artificielles, etc.). A ce jour, on comptabilise plus de 40 EDEC menés au niveau national, dont plus de 30 financés par le PIC, et de nombreux EDEC territoriaux, avec un objectif de répondre prioritairement aux enjeux de soutien liés à l’emploi nés de la crise sanitaire.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 39 -->
 
 En juin 2020 a été lancé un accompagnement des branches professionnelles en termes de diagnostic RH pour évaluer l’impact à court terme de la crise sur les emplois et les compétences. L’objectif de ces diagnostics est de permettre aux branches d’établir rapidement un état des lieux de la situation de leurs entreprises en termes d’emploi et de formation, afin que des actions répondant aux enjeux identifiés puissent être mises en œuvre à brève échéance. En 2021, ces diagnostics ont couvert des secteurs très variés (ensemble des filières industrielles, branches de la filière culturelle, des transports, des services à l’automobile, du commerce de détails et de gros, de la sécurité, des métiers de la restauration, etc.). Leurs premiers résultats et plans d’actions ont été rendus au second trimestre 2021. Ces diagnostics constituent souvent la première action d’un EDEC, permettant ainsi le déploiement de plans d’actions dans un contexte partenarial optimisé et au périmètre d’une filière (par ex, EDEC transport aérien, filière bois, etc.). Ces actions seront poursuivies en 2022 pour appuyer les transformations sectorielles à mener dans cette période de sortie de crise.
 
@@ -1183,7 +1158,6 @@ Les objectifs pour 2022 sont en cours de finalisation avec l’ensemble des Rég
 Les exonérations de cotisations sociales visent à réduire le niveau des prélèvements sociaux pour favoriser la baisse du coût du travail en faveur de l’emploi. Ces dispositifs font l’objet d’une compensation par l’État, notamment sur le programme 103. Les principaux dispositifs portés par ce programme sont liés à l’apprentissage, les aides à la création et à la reprise d’entreprises et les services à la personne.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Les dispositifs d’exonération ont été fortement mobilisés pendant la crise sanitaire liée au Covid-19 portant la dépense à 4,35 milliards d’euros en 2020 et 4,5 milliards estimés en 2021. Cette mobilisation reflète le maintien du dynamisme économique, notamment en matière de créations d’entreprises (dispositif ACRE), d’entrées en apprentissage ou de recours aux services d’aide à domicile exercés par des personnes employées par une association ou une entreprise auprès d’un particulier « fragile », avec une hausse en 2021.
 
@@ -1212,7 +1186,6 @@ Afin de ne pas grever les résultats obtenus en matière d’alternance, et de m
 - la création de deux aides exceptionnelles aux employeurs d’apprentis et de salariés en contrat de professionnalisation. Fixées à 5 000 euros pour un alternant mineur, et à 8 000 euros pour un majeur, quel que soit le niveau de diplôme, ces aides ont permis de maintenir un haut niveau d’attractivité en compensant substantiellement (dans certains cas, la totalité) les coûts de rémunération de l’apprenant. Cette mesure a permis à l’alternance, et en particulier à l’apprentissage, de soutenir l’emploi des jeunes, de se maintenir en tant qu’outil pertinent de recrutement pour les employeurs, en évitant de fragiliser des trésoreries mises à mal par les conditions économiques.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 41 -->
 
 L’année 2020 s’est donc caractérisée par une augmentation sans précédent du nombre de contrats d’apprentissage (plus de 525 000 contrats ayant été conclus). Cette dynamique s’est accompagnée de la poursuite de l’augmentation du nombre d’organismes de formation déclarant délivrer des formations par apprentissage. Ainsi, fin 2020, ils étaient plus de 2000. Cette forte dynamique s’est maintenue en 2021.
 
@@ -1245,7 +1218,6 @@ Il a été exécuté au titre de l’année 2020 :
 Le programme 110 contribue à l’axe 1 « Développer l’économie et l’emploi outre-mer ». L’intervention de l’agence française de développement (AFD) en outre-mer se fait essentiellement par le biais de prêts à taux d’intérêt bonifié par l’État, en faveur des collectivités publiques et des PME.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -1284,7 +1256,6 @@ S'appuyant sur les effets d'un travail en réseau, au centre duquel se trouvent 
 Ces quatre axes constituent en Outre-mer, comme en métropole, des priorités.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 43 -->
 
 Les crédits d'intervention du programme 111 délégués dans les territoires d’outremer permettent de financer :
 
@@ -1321,7 +1292,6 @@ Parmi les entités du programme 134, deux directions contribuent à la politique
 1) S’agissant des prix et du pouvoir d’achat, la DGCCRF est particulièrement mobilisée pour vérifier l’application du dispositif de modération des prix en outre-mer, le Bouclier-Qualité-Prix (BQP), issu de la loi du 20 novembre 2012 relative à la régulation économique outre-mer. En effet, afin de lutter contre la vie chère, cette loi prévoit la négociation annuelle, entre l’État et les professionnels de la distribution, d’une liste de produits de consommation courante à prix modérés. La DGCCRF, au sein des pôles C des DEETS, est chargée d’en vérifier les conditions d’application dans les départements concernés (Guyane, Martinique, Guadeloupe, La Réunion et Mayotte), ainsi qu’à St-Pierre-et-Miquelon et St-Martin. Pour 2021, la création de trois sous-paniers thématiques (produits alimentaires de première nécessité, produits infantiles, produits d’hygiène et santé) mobilise les DEETS. L’accent est également mis en 2021 sur l’intégration de produits locaux, encore insuffisante en-dehors de La Réunion, ainsi que sur le respect par les distributeurs de l’obligation de transmission mensuelle des listes de produits aux autorités.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 2) En ce qui concerne le secteur de la construction, l’objectif de la DGCCRF est d’identifier les risques de renchérissement du coût des projets de construction dans les DOM.
 
@@ -1354,7 +1324,6 @@ L’activité de garantie de Bpifrance dans les DOM représente environ 3% de la
 Ainsi, la contribution au titre du financement des entreprises devrait s’élever à 11,7 M€ en AE et 8,7 M€ CP pour 2021 (assis sur l’action financement de la garantie de Bpifrance dans le programme 363, AE de 409 M€ et CP de 305 M€ en LFI 2021). Pour 2020, les dépenses s’établissent à 3,75 M€, sur un total de dotation budgétaire national de 100 M€ pour la même activité (logée dans le P134, action abondée lors de la troisième loi de finances rectificative pour 2020).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 45 -->
 
 Compte tenu de la nature de ces dispositifs, ces prévisions de dépenses ne peuvent pas être détaillées par collectivité ou territoire.
 
@@ -1375,7 +1344,6 @@ Le programme 134 contribue à la politique transversale en faveur des Outre-Mer 
 - Business France Le programme 134 contribue, par ailleurs, à la politique outre-mer via la subvention pour charge de service public versée à Business France, l’opérateur de l’État pour l’internationalisation de l’économie française. En métropole comme en outre-mer, Business France contribue à la mise en œuvre des politiques publiques en matière d’accompagnement des entreprises à l’export, de développement des investissements étrangers sur le territoire, et de communication sur l’image économique de la France à l’international. Les démarches entreprises par Business France sont répertoriées dans les priorités fixées annuellement dans la convention signée avec le ministère des outre-mer (accompagner à l’international des entreprises des régions et collectivités concernées avec notamment une approche par filière, sensibiliser des acteurs ultramarins à l’internationalisation des entreprises et valoriser l'image externe des territoires ultramarins). L’action de Business France en soutien des outre-mer se déploie dans le cadre d’une convention avec le ministère des outre-mer, signée sur une base annuelle. Au titre de cette convention, le ministère des outre-mer confie à Business France la gestion opérationnelle d’un programme de développement à l’international des entreprises de Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Mayotte, La Réunion, Saint-Martin et Saint-Pierre-et-Miquelon. La Polynésie française, la Nouvelle-Calédonie et Wallis et Futuna ne sont pas couvertes par cette convention. Une convention dédiée lie la CCISM de Polynésie française à Business France et une convention reste à l’étude avec la Nouvelle Calédonie. Depuis 2019, une nouvelle dimension est donnée aux questions d’attractivité via la signature de partenariats avec les agences locales de développement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p046-t257 pages=46 -->
 - **Titre** : P145 ÉPARGNE
@@ -1410,7 +1378,6 @@ Ces dépenses évoluent à la baisse, en lien avec le dispositif dorénavant fer
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 47 -->
 
 ### PROGRAMME 149 « COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE »
 
@@ -1445,7 +1412,6 @@ Une convention est notamment passée annuellement entre le MAA/DGPE et l’ONF p
 Les crédits du programme 149 n'ont pas été contractualisés dans les CCT. En revanche, ils sont valorisés au titre des interventions du MAA dans la déclinaison de ses ambitions pour les Outre-mer.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 ### LE LIVRE BLEU OUTRE MER / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -1488,7 +1454,6 @@ L'ODEADOM met en œuvre des aides nationales financées sur deux enveloppes dist
 - les crédits relevant de l'aide annuelle de 38 M€ pour adapter la filière "Canne-sucre" à la fin du régime des quotas sucriers (cf. infra).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 49 -->
 
 L'ODEADOM intervient également par le biais de régimes d’aides d’État exemptés de notification.
 
@@ -1537,7 +1502,6 @@ Les principales actions réalisées par l'ONF dans les DOM :
 Un raison d’un transfert de compétence, une partie des fonds auparavant versés au titre du programme 155 « conception, gestion et évaluation des politiques de l’emploi », a été affecté cette année aux programmes 124 (social) et 354 (administration territoriale de l’État).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Le programme 155 porte les moyens de soutien des politiques publiques mises en œuvre au titre de la mission « Travail et Emploi » placée sous l’autorité de la ministre du travail. Pour ce faire, le programme porte l’intégralité de la masse salariale et une partie des moyens de fonctionnement, pour les directions d’administration centrale relevant de la ministre chargée du travail, pour ses services déconcentrés - les directions (régionales) de l’économie, de l’emploi, du travail et des solidarités (D(R)EETS) nées de la fusion des services cohésion sociale des ex-D(R)(D)JSCS et des ex-DI(R)ECCTE- et pour l’Institut National du Travail de l’Emploi et de la Formation Professionnelle (INTEFP).
 
@@ -1575,7 +1539,6 @@ Les services déconcentrés de l’État participant à la mise en œuvre du pro
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 51 -->
 
 ### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL (N°156)
 
@@ -1614,7 +1577,6 @@ Dans ce cadre, la DGFiP procède, au titre du PLF 2021, au transfert à destinat
 Par ailleurs, une réflexion est toujours en cours s'agissant d'un projet immobilier à Saint-Laurent du Maroni en vue de la réhabilitation de la sous- préfecture et la construction d’un nouveau site en multi occupation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 ### LE LIVRE BLEU OUTRE MER / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -1651,7 +1613,6 @@ La DGFiP procédera également en juillet 2020 au versement d’une prime except
 Par ailleurs, la DGFiP a mené des travaux d'analyse de risques pour identifier les collectivités les plus fragilisées par la crise (risque de rupture dans la continuité de l'activité et risque de rupture de trésorerie) pour mieux les accompagner.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 53 -->
 
 Dans ce cadre, la DGFiP a apporté un conseil juridique, financier et comptable aux services de l’État chargés d’accompagner la Nouvelle-Calédonie et la Polynésie Française dans l’obtention d’un prêt auprès de l’agence française de développement afin de financer les mesures de sauvegarde économique et sociale mises en place pour faire face aux effets de la pandémie du Covid-19.
 
@@ -1684,7 +1645,6 @@ Il convient de rappeler que la loi du 28 février 2017 relative à l'égalité r
 [^1]: [1] Conformément aux dispositions du décret n° 2020-570 du 14 mai 2020 relatif au versement d'une prime exceptionnelle à certains agents civils et militaires de la fonction publique de l’État et de la fonction publique territoriale soumis à des sujétions exceptionnelles pour assurer la continuité des services publics dans le cadre de l'état d'urgence sanitaire déclaré pour faire face à l'épidémie de covid-19.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p054-t152 pages=54 -->
 - **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
@@ -1732,7 +1692,6 @@ Afin de faciliter la livraison des produits destinés à la gestion de la crise 
 Des initiatives locales soutenues par les services douaniers ont permis également de faire face au manque de matériel et d'équipements sanitaires. En Guadeloupe et à La Réunion par exemple, des autorisations de fabrication de gels désinfectants par les pharmaciens ont ainsi été délivrées, en associant les alcooliers.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 55 -->
 
 En outre, pour soulager la trésorerie des opérateurs, les recettes régionales ont accordé des mesures d'assouplissement de recouvrement soit par un report de paiement, soit par une suspension de paiement échelonné.
 
@@ -1763,7 +1722,6 @@ A/ La contribution du programme 305 « Stratégies économiques » à la polit
 Ainsi, les contrats de performance signés le 12 décembre 2012 avec ces instituts prévoient que les prestations fournies par l'IEDOM (Institut d’émission des départements d’Outre-mer) et l’IEOM (Institut d’émission d’Outre-mer) à l'État dans le cadre des articles L.711-3, L 712-4-1, L712-5 et L 712-5-2 du Code monétaire et financier sont remboursées par l'État à leur coût complet. Ce dispositif s’inscrit dans une démarche coordonnée visant à mettre en œuvre un service de qualité avec des coûts maîtrisés. Il prévoit, par ailleurs, les conditions de pilotage de la relation entre l’État et les instituts au titre des prestations réalisées. Ces prestations sont détaillées dans des conventions techniques qui fixent également des objectifs qualitatifs et quantitatifs, assortis le cas échéant d’indicateurs de mesures relatifs à l’efficience de la gestion, à la maîtrise des coûts, à la qualité du service rendu et à l’efficacité des actions menées dont l’analyse est assurée lors d’une réunion annuelle.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Compte tenu du changement de périmètre intervenu dans l’exercice des missions réalisées par les Instituts (notamment transfert de la gestion des comptes domiens du Trésor de l’IEDOM vers la Banque de France) et de l’évolution juridique du statut de l’IEDOM intervenue dans le cadre de la loi n°2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique, les contrats de performance sont actualisés par le biais d’avenants. Un nouveau contrat d’objectifs et de performance est prévu pour fin 2021.
 
@@ -1818,7 +1776,6 @@ Elles assurent au bénéfice de ces entreprises :
 - l'information des entreprises sur la dimension européenne de l'ESS et l'appui à l'établissement de liens avec les entreprises du secteur établies dans les autres États membres de l'Union européenne.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 57 -->
 
 Acteur clé dans les relations que noue l’État avec les acteurs de l’ESS au niveau régional, les CRESS sont reconnues par l’État et les conseils régionaux dans le cadre d’une convention d’agrément régional. Leur financement est assuré conjointement par les conseils régionaux ainsi que par l’État (en administration déconcentrée) via des conventions annuelles de subvention. C’est à ce titre que la contribution budgétaire sur l’action 4 du programme 305 en 2021 s’élève à en 262 k€ en AE et en CP pour le financement des CRESS au sein des 5 DROM.
 
@@ -1845,7 +1802,6 @@ Les cinq programmes de la mission « Investissements d’avenir » sont synth�
 Les cinq programmes de la mission « Investissements d’avenir » sont synthétisés sous le programme 423.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 ### P423 ACCÉLÉRATION DE LA MODERNISATION DES ENTREPRISES
 
@@ -1870,7 +1826,6 @@ Comme pour le PIA 3, le PIA 4, lancé début 2021, n’est pas structuré par se
 Le PIA 4 comporte également une dimension territoriale encore plus affirmée, par la recherche de partenariats renforcés avec les grands acteurs des territoires et par la démonstration territoriale en conditions réelles.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 59 -->
 
 <!-- tableau id=p059-t127 pages=59 -->
 - **Titre** : P424 FINANCEMENT DES INVESTISSEMENTS STRATÉGIQUES
@@ -1910,14 +1865,12 @@ De manière générale, ce programme vise à conduire des actions de conseil tec
 Le montant global des crédits CASDAR consacrés aux chambres d'agriculture des DOM s'élèvera en 2022 à 1 421 286 € répartis entre la Martinique, Mayotte, la Guadeloupe, la Guyane et la Réunion.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 ### OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
 Les crédits du programme 775 sont délégués à l'ASP pour les programmes mis en œuvre par les chambres d'agriculture et pour les appels à projets en faveur de l'animation des GIEE.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 61 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -1958,7 +1911,6 @@ Période de référence : les données prises en compte pour le calcul de cet i
 Depuis fin 2013, la segmentation des cotisants selon qu’ils sont ou non éligibles à la LODEOM est déterminée à partir de la nomenclature d’activité des communautés européennes (NACE 2008).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Si l’indicateur est > 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est supérieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
@@ -2001,7 +1953,6 @@ L’indicateur 2.1 (qui est également indicateur de la mission) mesure l’inse
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 63 -->
 
 Précisions méthodologiques
 
@@ -2059,7 +2010,6 @@ Enfin, le sous-indicateur 2.1.2 « Taux d'insertion des volontaires féminines 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -2104,7 +2054,6 @@ Pour l’année 2019, les taux d’insertion concernent les personnes en PEC et 
 Source des données  : ASP/DARES (enquête effectuée par voie postale auprès de tous les salariés sortant de contrats aidés au cours de l’année, 6 mois après leur sortie). Pour tenir compte du taux de non-réponse à l’enquête de l’ASP, la DARES procède à un traitement statistique de la non-réponse.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 65 -->
 
 Mode de calcul :
 
@@ -2160,7 +2109,6 @@ En 2021, un objectif de 120 000 contrats supplémentaires à destination des je
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -2191,7 +2139,6 @@ Toutefois, la crise sanitaire et économique que traverse le pays risque de port
 La mise en place de l’aide unique aux employeurs d’apprentis a bien eu un effet positif sur le nombre des apprentis de niveau IV et V pour autant sa part est restée à 59,9%. Compte tenu de cette période de tension économique due à la crise sanitaire, une prévision à 61% est envisageable.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 67 -->
 
 ### INDICATEUR DPT-232-87
 
@@ -2242,14 +2189,12 @@ L’indicateur relatif à l’année n concerne les sortants de l’année n.
 La loi « pour la liberté de choisir son avenir professionnel » prévoit la mise en place d’une expérimentation relative aux contrats de professionnalisation qui doit permettre aux entreprises et aux opérateurs de compétences (les financeurs du contrat) de définir ensemble et en lien avec le salarié les compétences à acquérir dans le cadre du contrat de professionnalisation. Cette expérimentation doit permettre de créer des parcours en alternance plus individualisés et au plus près des besoins réels et propres de l’entreprise. Dans cette optique, il peut être envisagé que les entreprises recrutant des personnes en contrat de professionnalisation expérimental embauchent davantage les personnes au sein de l’entreprise une fois le contrat de professionnalisation terminé.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2022 -->
 
 Par ailleurs, la loi a permis de porter à trois ans, au lieu de 24 mois, la possibilité d’allongement du contrat de professionnalisation pour certains publics éloignés de l’emploi tels que les jeunes qui sortent de l’enseignement secondaire sans qualifications, les demandeurs d’emploi longue durée, ou les bénéficiaires du RSA. Cet allongement devrait permettre d’ouvrir le contrat de professionnalisation à des qualifications supérieures à 24 mois qui jusqu’alors ne pouvaient pas être réalisées en contrat de professionnalisation. Cette mesure pourrait avoir un effet positif sur l’insertion dans l’emploi.
 
 Ainsi, les prévisions relatives aux taux d’insertion dans l’emploi en contrat de professionnalisation sont à la hausse sur l’année 2020.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 69 -->
 
 ## AXE 2 : OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER
 
@@ -2306,7 +2251,6 @@ Mayotte dispose d’un centre universitaire de formation et de recherche.
 Ces universités pluridisciplinaires proposent une offre de formation générale jusqu’au niveau de la licence, qui se réduit ensuite, au niveau master et doctorat, sur des formations spécialisées, ciblées au regard des besoins et de l’environnement spécifique des collectivités.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 Une mobilité pour les étudiants souhaitant poursuivre leurs études supérieures dans d’autres filières est mise en œuvre par le passeport-mobilité études (PME) financé par le ministère des outre-mer. Cette politique est poursuivie et son efficience améliorée dans le cadre du fonds de continuité territoriale instauré par la loi du 27 mai 2009 pour le développement économique des Outre-mer (LODEOM).
 
@@ -2345,7 +2289,6 @@ Aussi, contribuent à ce deuxième axe douze programmes relevant de cinq mission
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 71 -->
 
 Les territoires d’outre-mer sont caractérisés par la jeunesse de leur population, en particulier la Guyane et Mayotte, avec respectivement plus de 50 % et de 60 % de la population âgée de moins de 25 ans.
 
@@ -2395,7 +2338,6 @@ Ces dispositifs visent à accroître les compétences afin de faciliter l’incl
 Conformément aux dispositions de la loi pour le développement économique des outre-mer du 27 mai 2009 (LODEOM), le passeport pour la mobilité de la formation professionnelle (PMFP) - volet formation - prend en charge les dépenses de formation (frais pédagogiques), une aide à l’installation, un complément éventuel de rémunération ainsi qu’un accompagnement à l’emploi et un suivi individualisé effectué par les agents de LADOM. Cette action est un vecteur important du développement économique et social des collectivités et départements d’outre-mer, dans la mesure où la proportion des jeunes actifs de 15-29 ans sans diplôme est 2 fois plus élevée outre-mer qu’en hexagone. Pour 2019, le nombre de prescriptions financées par LADOM s’est élevé à 2 962 mesures. Le montant des crédits consommés en 2019 dans le cadre de ce dispositif s’est élevé à 22,1 M€ en AE et 18,3 M€ en CP. 23,5 M€ en AE et 24,2 M€ en CP ont été ouverts en LFI 2020.Le PLF 2021 prévoit 23,7 M€ en AE et 18,5 M€ en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 Afin de mener à bien les missions qui lui sont confiées, l’agence bénéficie d’une subvention pour charge de service public (7,3 M€ en AE et 8 M€ en CP en 2020), afin de couvrir une partie des charges de personnel et des frais de structure.
 
@@ -2420,7 +2362,6 @@ Le SMA est un dispositif militaire d’insertion socioprofessionnelle au profit 
 Cette formation globale, d’une durée moyenne de 10 mois, repose sur les règles de vie et de discipline militaires, renforcées par un accompagnement socio-éducatif permanent et un suivi individualisé de chaque volontaire. Dans ce domaine, la lutte pour sortir les jeunes de l’illettrisme (44% d’illettrés en 2019) est une absolue priorité.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 73 -->
 
 En 2020, 5191 volontaires de 18 à 25 ans ont été accueillis par le SMA.
 
@@ -2461,7 +2402,6 @@ Cinq des huit actions du programme 123 contribuent à l'axe 2 « offrir une vé
 - le passeport mobilité formation professionnelle (PMFP) - volet transport ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 - le passeport pour la mobilité en stage professionnel (PMSP) est destiné aux élèves et étudiants inscrits en terminale professionnelle, en institut universitaire de technologie, en licence professionnelle ou en master qui, dans le cadre de leurs études, doivent effectuer un stage pour lequel le référentiel de formation impose une mobilité hors du territoire de la collectivité ou l’intéressé réside ou que le tissu économique local n’offre pas le stage recherche dans le champ d’activité et le niveau de responsabilité correspondant à la formation. Elle n’est pas cumulable avec le PME ni avec le PMFP.
 
@@ -2496,7 +2436,6 @@ En 2020, les crédits consommés se sont élevés à 19,9 M€ en AE et 3,4 M€
 a) de financer les établissements scolaires du primaire à Mayotte, en complément de la dotation spéciale de construction d’équipement des établissements scolairesà hauteur de 15,6 M€ en AE et 0,6 M€ en CP ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 75 -->
 
 b) de réaliser un établissement d'accueil de jeunes enfants au 14ème km au Tampon, à la Réunion (1,5 M€ d'AE engagées) ;
 
@@ -2539,7 +2478,6 @@ Les établissements d’enseignement privés peuvent souscrire avec l’État, s
 Il en résulte que les finalités générales de l’enseignement primaire et secondaire public s’appliquent à l’enseignement privé sous contrat.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 Le programme 139 contribue ainsi à l’axe 2 « offrir une véritable égalité des chances à la jeunesse d’outre-mer ».
 
@@ -2578,7 +2516,6 @@ Le programme 140 regroupe l’ensemble des moyens affectés aux actions mises en
 Placée sous la responsabilité du directeur général de l’enseignement scolaire, la mise en œuvre du programme 140 est très largement déconcentrée et confiée aux recteurs dans les cinq académies d’outre-mer (Guadeloupe, Guyane, Martinique, Mayotte, La Réunion), ces représentants locaux du ministre étant directement en charge de l’enseignement du premier degré.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 77 -->
 
 Cette organisation déconcentrée se retrouve dans chacune des collectivités d’outre-mer (de Wallis et Futuna, Saint-Pierre et Miquelon, Saint-Barthélemy et Saint-Martin) dans laquelle chaque vice-recteur ou chef du service de l’éducation met en œuvre sur le territoire considéré les responsabilités que son statut particulier réserve à l’État. En Polynésie française et en Nouvelle-Calédonie, au regard de leur statut d’autonomie, l’enseignement scolaire a été transféré à la collectivité dans le cadre d’une répartition des compétences entre les autorités locales et le vice-recteur.
 
@@ -2599,7 +2536,6 @@ L’abaissement de l’instruction obligatoire à l’âge de 3 ans sur tout le 
 Ainsi, le Plan d’avenir pour Mayotte, qui mobilise sur le quinquennat, une enveloppe de 500 M€ en faveur de l’investissement dans les premier et second degrés, a d’ores et déjà permis de réaliser et d’entretenir de nombreux établissements (dont 334 ̅M€ portés par le MENJS pour le second degré). Pour le premier degré, plus de 500 créations de salles, 500 rénovations et près de 90 nouveaux réfectoires sont prévus ce qui correspond à un effort sans précédent et sans équivalent. Ce plan de construction volontariste permettra de scolariser l’ensemble des enfants mahorais âgés de 3 à 6 ans et de mettre fin au système des rotations des classes. En outre, l'État a créé en quatre ans 535 emplois supplémentaires d'enseignants dans le 1er degré (rentrées scolaires 2018 à 2021), dont 155 au titre de la rentrée scolaire 2021. Cela a permis une amélioration sensible des taux d'encadrement (+16 % de 2016 à 2019), qui sont supérieurs à la moyenne nationale (+ 5 %). Le nombre de postes d’enseignants pour 100 élèves (P/E) est ainsi de 6,19 à la rentrée scolaire 2020 contre 5,7 au national (France métropolitaine + DROM).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 S’agissant de la Guyane, un plan d’urgence prévoit de porter la dotation aux communes à 150 millions d’euros sur 10 ans, afin de développer la capacité d’accueil des écoles. 135 emplois supplémentaires d’enseignants du premier degré sont créés à la rentrée scolaire 2021.
 
@@ -2620,7 +2556,6 @@ De plus, un mouvement sur profil est organisé à Mayotte : pour encourager les 
 Des mesures de revalorisation de la carrière des professeurs des écoles recrutés à Mayotte ont en outre été prises : les enseignants du premier degré comptabilisant au moins cinq ans d’exercice continu et effectif sur le territoire de Mayotte se verront attribuer, lors du mouvement de 2024, une bonification de 800 points de barème sur tous les vœux exprimés. De plus, le cadre réglementaire de l’indemnité de sujétion géographique à Mayotte et en Guyane évoluera prochainement, afin de permettre aux professeurs néo-titulaires d’en bénéficier.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 79 -->
 
 ### LE PLAN D'URGENCE EN FAVEUR DE LA GUYANE ET LE PLAN D’ACTION EN FAVEUR DE MAYOTTE
 
@@ -2651,7 +2586,6 @@ En 2021, le plafond d’emplois du programme 140 outre-mer s’élève à 21 04
 [^1]: [1] Accord de Guyane du 21 avril 2017 - Protocole Pou Lagwiyann dekole publié au journal officiel de la République française du 2 mai 2017. ≪ ≫
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p080-t152 pages=80 -->
 - **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
@@ -2688,7 +2622,6 @@ Des adaptations prévues par les textes et conçues à l’appui de l’expertis
 Les adaptations entrées en application à la rentrée scolaire 2017 concernent les cycles 3 (CM1-CM2-6e) et 4 (5e-4e-3e) en histoire géographie et uniquement le cycle 4 en sciences de la vie et de la terre dans les départements et régions d’outre-mer (Guadeloupe, Guyane, Martinique, Mayotte, Réunion). Pour le cycle 4, l’apprentissage des langues s’appuie notamment sur la mise en relation des langues enseignées.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 81 -->
 
 Par ailleurs, l’arrêté du 10 juillet 2020 entérine de nouvelles adaptations des programmes d'enseignement d'histoire-géographie dans les départements et régions d'outre-mer pour les classes de seconde et de première des lycées généraux et technologiques, les classes préparant au certificat d'aptitude professionnelle et les classes de seconde professionnelle.
 
@@ -2713,7 +2646,6 @@ Des plans spécifiques accompagnent les territoires connaissant des difficultés
 Ainsi, l’État accompagne la collectivité territoriale de Guyane pour la construction des collèges et des lycées à hauteur de 50 millions d’euros par an pendant 5 ans, soit un total de 250 millions d’euros.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 ### LE PLAN D'ACTION EN FAVEUR DE MAYOTTE
 
@@ -2740,7 +2672,6 @@ Par ailleurs, la bonification spécifique de 100 points de barème au mouvement 
 De plus, un mouvement sur profil est organisé à Mayotte : pour encourager les candidatures sur ces postes, les enseignants qui seront affectés bénéficieront d’un droit de retour dans leur département/académie d’origine dès lors qu’ils en feront la demande ou d’une priorité absolue pour le département qu’ils souhaitent rejoindre, sous réserve d’avoir exercé à Mayotte pendant quatre années.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 83 -->
 
 En outre, des mesures de revalorisation de la carrière des professeurs des écoles recrutés à Mayotte ont été prises, et les enseignants du second degré comptabilisant au moins cinq ans d’exercice continu et effectif sur le territoire de Mayotte, se verront attribuer, lors du mouvement de 2024, 1 000 points de barème sur tous les vœux exprimés au mouvement. Enfin, le cadre réglementaire de l’indemnité de sujétion géographique à Mayotte et en Guyane évoluera prochainement, afin de permettre aux professeurs néo-titulaires d’en bénéficier.
 
@@ -2771,7 +2702,6 @@ Ils assurent la formation de plus de plus de 18 000 étudiants dont 15 396 ét
 Les crédits du programme 142 correspondent à ceux mobilisés pour la formation des étudiants ultramarins accueillis dans les établissements publics d’enseignement supérieur agricole à partir du coût unitaire de formation (part État) calculé pour l’année 2020 pour les formations de référence (ingénieurs, vétérinaires et paysagistes).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 Les 17 écoles supérieures publiques et privées de l’Hexagone accueillent chaque année des étudiants originaires des départements et collectivités d’outre-mer. Les établissements publics d'enseignement supérieur agricole ont ainsi accueilli, en 2019-2020, 113 étudiants ultramarins (dont 2 futurs paysagistes, 36 futurs vétérinaires et 75 futurs ingénieurs), ce qui représente 1% des effectifs des écoles. Ces étudiants sont originaires de l'océan Indien (69 étudiants), de l'arc Antilles-Guyane (29 étudiants), de Nouvelle-Calédonie (9 étudiants) et de Polynésie (6 étudiants). Compte tenu des coûts unitaires de formation calculés pour la part État de chaque formation, la contribution globale 2020 du programme 142 s’est élevée à 1 549 073 €.
 
@@ -2806,7 +2736,6 @@ L’enseignement et la formation agricoles font partie intégrante du service pu
 L'enseignement agricole a plus particulièrement pour mission, dans les départements et collectivités d'outre-mer, de former les élèves et les apprentis aux particularités de l'agriculture en régions chaudes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 85 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’OUTRE-MER
 
@@ -2845,7 +2774,6 @@ Une mission du CGAAER sur le territoire guyanais en 2019 a permis à l’autorit
 - réhabilitation de 130 chambres d’internat et construction d’une douzaine de chambres dans le cadre du programme d’investissement d’avenir (PIA) ; l’ANRU a budgété 4,7 M€ dans le cadre des internats de la réussite. La notification des marchés devrait se faire fin d’année 2021 pour une livraison de l’internat rénové et agrandi courant 2023. A cela, s’ajoute le projet porté par la collectivité territoriale guyanaise de mise aux normes de la restauration.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 Pour Mayotte, les efforts depuis 2019 portent sur la mise en sécurité du site et le développement de l’offre de formation pour répondre aux besoins du territoire et des professionnels. Cela se traduira par l’ouverture de sept classes entre 2020 et 2022. La rentrée scolaire 2021 verra l’ouverture d’un baccalauréat technologique STAV. Le site de l'établissement public national (EPN) de Coconi va connaître une profonde mutation dans le cadre d’un plan triennal d’investissement en lien avec le plan pour l’avenir de Mayotte et le contrat de convergence et de transformation signés le 8 juillet 2019 par le Président de la République : réhabilitation de locaux d’enseignement, construction de bâtiments pour l’internat, l’administration et d’une cuisine centrale (en partenariat avec l’Éducation nationale), d’un hall de biotechnologie, modernisation de la halle agro-alimentaire, modernisation de l’exploitation agricole.
 
@@ -2906,7 +2834,6 @@ La crise sanitaire sans précédent du fait de la Covid-19 a des répercussions 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 87 -->
 
 La Nouvelle-Calédonie et Wallis et Futuna ont un système de bourses distinct et les élèves peuvent bénéficier de bourses de la collectivité territoriale. Leurs élèves n’apparaissent donc pas dans les statistiques des boursiers au ministère de l'agriculture et de l'alimentation.
 
@@ -2948,7 +2875,6 @@ La chance de réussite supplémentaire aux examens des filles ou des garçons pa
 La session d’examen 2021 de l’enseignement technique agricole a connu une moyenne de résultat de 90,9  %, en baisse par rapport à 2020 (-2,8%) mais en très forte hausse par rapport à 2019 (+  5,2 %). Des écarts semblables, bien qu’amplifiés, sont constatés entre ces sessions pour les résultats moyens des élèves et étudiants dans les DOM/COM sur la période.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 Contrairement à la session d’examen 2020 où le diplôme a été délivré uniquement sur la base du contrôle continu, les épreuves terminales écrites et orales ont pu être tenues à l’occasion de la session d’examen 2021. Ce contexte explique un taux de réussite aux examens inférieur à celui tout à fait exceptionnel de 2020. Néanmoins, les candidats de la session d’examen 2021 ont bénéficié d’un certain nombre d’aménagements par rapport aux sessions qui se sont déroulées avant la crise sanitaire :
 
@@ -2983,7 +2909,6 @@ La réforme engagée dans le cadre de la loi relative à l’orientation et la r
 Par le financement de la recherche universitaire et en imbrication étroite avec les organismes de recherche, elle vise également à la constitution d’une recherche scientifique française de niveau international et à l’amélioration du transfert et de la valorisation de ses résultats.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 89 -->
 
 Au service de ces objectifs nationaux, les opérateurs du programme sont amenés à consolider leur positionnement européen et international et, par ailleurs, à améliorer l’efficience de leur gestion.
 
@@ -3006,7 +2931,6 @@ L’université de La Réunion (UR) qui est la plus importante université d’o
 Le développement de la politique partenariale de l’UR ainsi que la définition d’un positionnement pertinent de l’université dans l’espace de « l’india-océanie » constituent deux enjeux importants du contrat pluriannuel. Pour répondre au défi de l’attractivité régionale et internationale, l’université de La Réunion adoptera une stratégie s’appuyant sur sa recherche de niche centrée autour des enjeux de la biodiversité et travaillera sur la rationalisation d’une offre de formation mieux adossée à la recherche. Dans la mesure où l’UR rencontre des difficultés à faire réussir des étudiants au profil sociologique souvent fragile et issus jusqu’à 40 % de baccalauréats professionnels et technologiques, l’université concentrera ses efforts sur le premier cycle universitaire en renforçant les dispositifs d’accompagnement à la réussite. Enfin, le déploiement d’outils de pilotage et d’une démarche qualité mis au service de la stratégie de l'établissement seront au centre de la dynamique de développement de l’université de La Réunion pour les cinq prochaines années.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 2) PREMIERE CONTRACTUALISATION DU CUFR DE MAYOTTE (VAGUE E : 2020-2025)
 
@@ -3041,7 +2965,6 @@ Un appel à manifestation d’intérêt a été ouvert le 13 mars 2020 au sein d
 Concernant les investissements, les contrats de convergence et de transformation (CCT), comme les CPER précédemment, comprennent un volet immobilier universitaire financé pour la part État sur le programme 150 contribuant ainsi à l’investissement en Outre-mer.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 91 -->
 
 <!-- tableau id=p091-t150 pages=91 -->
 - **Titre** : CCT 2019-2022
@@ -3099,7 +3022,6 @@ Les opérations non réalisées dans le cadre du CPER 2015-2020 ont été repris
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 Les opérations immobilières notables pour des universités implantées en zone Pacifique sont les suivantes :
 
@@ -3136,7 +3058,6 @@ Enfin, d’autres actions sont menées par le ministère et sont mentionnées ci
 Favoriser l’autonomie des jeunes implique d’agir sur les leviers leur permettant d’assumer leur propre existence et de réaliser leur plein potentiel (améliorer l’information des jeunes, simplifier les démarches nécessaires pour qu’ils accèdent aux droits sociaux, rendre plus lisibles les politiques qui les concernent).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 93 -->
 
 - L’Information des jeunes L'information des jeunes, destinée prioritairement aux 13 – 29 ans, s'inscrit dans les attributions relevant du ministère de l’éducation nationale, de la jeunesse et des sports (MENJS).
 
@@ -3167,7 +3088,6 @@ En 2020, après instruction des demandes par les services de l’État et consul
 Le même montant de crédits a été délégué en 2021.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 ### Le programme investissements d’avenir (PIA)
 
@@ -3206,7 +3126,6 @@ Au total, ces mesures auront permis d’aider en outre-Mer 113 organisateurs de 
 En 2020, un abondement supplémentaire du fonds de développement de la vie associative (FDVA), à destination des associations particulièrement impactée par la crise, intervient dans le cadre de la loi de finance rectificative n° 2020-1473 du 30 novembre 2020. L’ouverture tardive de ces crédits complémentaires d’un montant de 211  626 € en AE et en CP pour les territoires d’Outre-Mer, n’a pas permis leur exécution sur l’année 2020. Ils ont été obtenus en reports en 2021.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 95 -->
 
 ### OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
@@ -3238,7 +3157,6 @@ Les Maisons Sport-Santé réunissent des professionnels de la santé et du sport
 [^1]: [1] Données issue d’Elisa au 14/06/2021. Sont comptabilisés ici l’ensemble des volontaires ayant débuté une mission de service civique dans les territoires d’Outre-mer entre le 1er janvier et le 31 décembre 2020.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 Par ailleurs, depuis 2019, la direction des Sports s’associe à la direction générale des outre-mer pour financer des projets associatifs mêlant pratique d’une activité physique et sportive et promotion de la santé. En 2020, 35 projets sport-santé ont été accompagnés, dans l’ensemble des territoires ultramarins. En 2021, compte-tenu de l’impact de la crise sanitaire sur l’état de santé des populations, et la prise de conscience des enjeux environnementaux et de protection des milieux naturels, le renouvellement d’un appel à projets, ciblé sur des problématiques d'éducation et de développement durable, conjoint a été décidé.
 
@@ -3272,7 +3190,6 @@ Celui-ci permet de répondre aux termes des contrats de convergence et de transf
 Dans le cadre des CCT, l’ANS finance des projets de construction ou de rénovation structurants d’équipements sportifs ainsi que l’acquisition de matériels lourds destinés à la pratique sportive. L’ambition est de permettre une mise à niveau quantitative et qualitative des équipements sportifs ultramarins en tenant compte des diagnostics territoriaux approfondis (DTA) ou des schémas régionaux de développement du sport, réalisés ou en cours de finalisation afin de favoriser et de généraliser la pratique sportive notamment en club.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 97 -->
 
 Les projets éligibles répondent aux critères d’éligibilité du règlement d’intervention relatif aux équipements sportifs de l’ANS ainsi qu’à ses procédures propres notamment en matière d’instruction et d’examen pour avis par le Comité de programmation de l’Agence nationale du sport.
 
@@ -3309,7 +3226,6 @@ Suite aux Accords de Cayenne de 2017, l’ANS a soutenu 11 projets guyanais en 2
 De même, l’application des mesures 18 et 19 du Plan en faveur de Mayotte du mois de mai 2018, consacrées à la construction d’équipements à hauteur de 4 M€ et de l’accompagnement à la réalisation d’un schéma territorial de développement du sport ont d’ores-et-déjà été mises en œuvre.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 S’agissant de la reconstruction de Saint-Martin et Saint-Barthélemy suite au passage d’Irma, celle-ci a consisté en un investissement particulier pour reconstruire, en tenant compte des risques climatiques et de la potentialité anticyclonique des équipements sportifs.
 
@@ -3336,7 +3252,6 @@ En 2020, l’ANS a attribué à des territoires ultramarins, au titre de la part
 En 2020, un appel à projets national a permis d’accompagner les innovations sociales dans le sport. Le sport démontre au quotidien son impact dans la société, en faveur de l’excellence environnementale, de l’emploi, de la lutte contre les discriminations ou encore dans le champ de l’éducation. S’agissant de l’outre-mer, l’ANS a reçu 65 projets. Après jury, 5 dossiers ont été soutenus pour un montant total de 135 000 €.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 99 -->
 
 <!-- tableau id=p099-t114 pages=99 -->
 | Région | Structure | Intitulé du projet | Thématique | Subvention |
@@ -3371,7 +3286,6 @@ A ces moyens s’ajoutent les crédits HT2 (0,374 M€ en 2020 et 0,363 M€ en 
 Les conditions d’apprentissage s’améliorent notamment par l’ouverture d’internats d’excellence dans chaque département à la rentrée scolaire 2021. La vocation de l’internat scolaire est d’accueillir tout élève motivé, quels que soient ses résultats scolaires. Une priorité est toutefois donnée aux jeunes de familles socialement défavorisées, issus notamment des territoires prioritaires de la politique de la ville et de l’éducation prioritaire ainsi qu’à ceux dont la famille réside loin du lieu d’études, notamment en outre-mer. La mobilisation des équipes autour du projet pédagogique et éducatif de l’internat, l’organisation des activités ainsi que la qualité des relations entre les acteurs concernés apparaissent ainsi essentielles pour favoriser la réussite scolaire et la socialisation des élèves.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 A Mayotte, afin de prendre en compte les besoins particulièrement importants du territoire, les cinq projets de Dembeni, Kawéni, Longoni, Ouangani et Chirongui sont financés à hauteur de 100 %, au lieu des 50 % habituels, grâce à une réserve de 33,5 M€, pour un total de 610 places : l’internat de Dembéni (110 places) accueille d’ores et déjà des élèves, et 4 autres projets verront le jour prochainement à Kawéni (200 places), à Longoni (100 places), à Ouangani (100 places) ainsi qu’à Chirongui (100 places).
 
@@ -3392,7 +3306,6 @@ L’outre-mer a été défini comme priorité territoriale en termes de contrats
 La prise en compte du plurilinguisme dans les apprentissages constitue également un des axes majeurs de la mise en œuvre du Livre bleu outre-mer, afin de favoriser la réussite de chaque élève. Chacune des académies d’outre-mer a mis en place des formations et outils pédagogiques spécifiques, visant à aider les enseignants à adapter leur enseignement au contexte linguistique local. En décembre 2020, une mission de l’IGESR a évalué le dispositif académique des intervenants en langue maternelle (ILM) en Guyane, les dispositifs « plurilinguisme » et « éveil aux langues » à Mayotte, les classes bilingues, ainsi que les actions prévues pour former les enseignants.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 101 DPT -->
 
 Par ailleurs, la formation "MAGUY" (Mayotte/Guyane), inscrite au Plan National de Formation 2020/2021, s'est déroulée début juin 2021 avec des formateurs de l’éducation prioritaire des deux académies. S'ajoutant aux formations des formateurs REP+ pour tout le territoire national, elle vise à accompagner ces personnels sur des thématiques de travail spécifiques, notamment le plurilinguisme.
 
@@ -3415,7 +3328,6 @@ Dans la poursuite de l’objectif de 100 % de réussite à l’école primaire, 
 Par ailleurs, le ministère de l’éducation nationale, de la jeunesse et des sports accueillera 29 000 jeunes volontaires du service civique durant l’année scolaire 2021-2022, soit 9 550 de plus que lors de l'année scolaire 2020-2021. Les académies ultramarines ainsi que Wallis-et-Futuna bénéficient de 3 077 volontaires, soit plus de 10 % du contingent, qui exercent leurs missions prioritairement dans les écoles ainsi que dans les collèges et les lycées.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 ### LE PLAN D'URGENCE EN FAVEUR DE LA GUYANE ET LE PLAN D’ACTION EN FAVEUR DE MAYOTTE
 
@@ -3452,7 +3364,6 @@ Les étudiants ultramarins bénéficient de l’ensemble des aides accordées au
 - LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER Le développement du logement est une priorité en matière de vie étudiante. Le logement constitue un facteur essentiel pour la réussite des étudiants et leur orientation. L’objectif de la politique du logement étudiant menée par le ministère de l’enseignement supérieur, de la recherche et de l’innovation, avec le ministère de la transition écologique chargé du logement, est de permettre au plus grand nombre d’étudiants qui en font la demande d’accéder à un hébergement de qualité et à un moindre coût.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 103 DPT -->
 
 La production de logements étudiants en Outre-Mer est soutenue via le Plan 60 000, porté conjointement par ces deux ministères. Une vingtaine de logements étudiants a été livrée en 2018 pour la Guadeloupe (Maison Universitaire de la Caraïbe sur le site de Fouillole). En Martinique, un nouvel internat de la réussite pour tous au lycée Victor Anicet à Saint-Pierre est prévu pour 2022 par la collectivité territoriale de Martinique. L’académie de La Réunion contribue davantage au Plan 60 000 avec 485 logements livrés ou prévus de 2018 à 2022 inclus : 300 nouveaux logements du CROUS en 2019 sur les sites universitaires Le Tampon, Saint-Pierre de La Réunion et Saint-Denis, 12 en 2020, 112 logements en 2021 avec les opérations Chrysalides et Papaye des bailleurs sociaux Sodiac et Citya. Au premier trimestre 2022, il est attendu 61 logements de l’opération Aigues Marine de la SHLMR.
 
@@ -3490,7 +3401,6 @@ Par ailleurs, en 2020, 12 340 étudiants ultra-marins ont bénéficié du compl
 L’attention particulière portée aux étudiants ultramarins primo-arrivants en métropole est renforcée en matière de logement : à niveau de bourse équivalent, la priorité est accordée à l’étudiant ultramarin qui est pénalisé par un éloignement familial important.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 ### SUIVI DES CREDITS LIES AU PLAN DE RELANCE
 
@@ -3517,7 +3427,6 @@ En outre, lors du confinement, les étudiants ultramarins, comme l’ensemble de
 Le rôle central des services, placés au cœur de la stratégie de la protection de la santé des étudiants est réaffirmé en période de crise sanitaire. Ces derniers mènent ainsi des actions de prévention, conformément aux priorités fixées par la conférence de prévention : la santé mentale, la lutte contre les addictions, la prévention de l’alcoolisation massive, les risques festifs et la santé sexuelle. Enfin, l’accent est mis sur la prévention par les pairs, vecteur de transmission des messages de prévention à favoriser, les dispositifs de médiation par les pairs ayant montré leur efficacité.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 105 DPT -->
 
 De nouvelles missions ont été conférées aux services de santé universitaires par le décret n° 2020-273 du 18 mars 2020. Les SSU ont ainsi mobilisé leurs ressources pour accompagner les étudiants en danger et mis en place des partenariats et de outils (téléconsultation, ERS à distance, portage de médicaments, permanences téléphoniques et des lignes d’écoute dédiées pour les difficultés d’ordre psychologique, cours de sophrologie, séance d’apprentissage à la gestion du stress, du sommeil...). Il a été constaté une augmentation de l’activité des services de santé universitaires au niveau national en métropole et en outre-mer.  Les consultations proposées en outre-mer sont des consultations médicales, médecine générale, gynécologie, psychologie, diététique, ou entretiens infirmiers. Le service de santé universitaire des Antilles témoigne d’une augmentation de la demande en santé sexuelle et le service Polynésien a renforcé l’accompagnement social et psychologique.
 
@@ -3545,7 +3454,6 @@ Seule l’académie de la Réunion est concernée par le programme 231 dans le c
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -3593,7 +3501,6 @@ L’application du décret n° 2014-1377 du 18 novembre 2014 relatif au suivi 
 Par ailleurs, le développement des stages de réussite (en particulier pour les élèves de CM2), la redéfinition des cycles, notamment le cycle 3 « CM1-CM2-sixième », et le renforcement du conseil école-collège constituent de puissants leviers pour favoriser la continuité des apprentissages et renforcer la cohérence éducative entre l’école et le collège, leviers qui produisent progressivement leurs effets.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 107 DPT -->
 
 Les réalisations pour l’année 2019 font état d’une nouvelle baisse de la proportion d’élèves en retard à l’entrée en sixième quel que soit le sous-indicateur considéré, notamment en éducation prioritaire (-2,2 points à 12,6  % « en REP+ » et -2 points à 9,4 % « en REP »). Cette tendance continue justifie, d’une part, d’actualiser à la baisse les prévisions pour 2020 et, d’autre part, de fixer des cibles volontaristes pour 2023, à savoir : 3,5 % au « total », 8 % « en REP+ », 5 % « en REP » et 3 % « hors REP+/REP ».
 
@@ -3636,7 +3543,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 ### OBJECTIF DPT-968
 
@@ -3693,7 +3599,6 @@ Les remontées des effectifs d’étudiants dans l'enseignement supérieur sont 
 À partir de 2018, le taux de poursuite global est calculé hors doubles inscriptions licence-CPGE. La prévision 2020 n'est pas modifiée par l'actualisation au PAP 2021. Il n'en reste pas moins que les prévisions 2020 et 2021 restent ambitieuses au regard de la réalisation 2019. Elles reflètent en effet, la volonté du ministère de fournir aux élèves les pré-requis nécessaires à la réussite de leurs études et à leur insertion professionnelle, grâce à une orientation choisie et réussie et à une modernisation de l'offre de formation.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 109 DPT -->
 
 Cette politique d’orientation des lycéens vers l'enseignement supérieur est mise en œuvre dans le cadre d’un continuum de formation qui articule les trois années qui précèdent et les trois années qui suivent le baccalauréat (Bac-3/ Bac+3). Elle est déployée sur le territoire académique et régional dans une perspective de renforcement du niveau de la qualification des jeunes. Les « parcours Avenir » et les heures dédiées dès le collège, le stage professionnel de cinq jours en 3ème, mais surtout l'accompagnement de l'orientation au lycée, notamment dans le cadre du dispositif Parcoursup et le « droit au retour en formation » sont des leviers, qui permettent de donner à chaque jeune la possibilité de construire son avenir professionnel, conformément à son potentiel et ses goûts, y compris pour les jeunes qui ont interrompu leur parcours de formation en cours de cursus. Ce sont des défis majeurs auquel répond également le plan de lutte contre le « décrochage » scolaire.
 
@@ -3738,7 +3643,6 @@ Cet indicateur est établi en rapportant le nombre d’élèves ayant bénéfici
 L’indicateur est issu d’une enquête spécifique auprès des académies. L’année 2019 correspond à l’année scolaire 2018-2019.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 *Les taux de réalisation de 2018 et de 2019 sont établis sur la base de données non exhaustives, qui peuvent ne pas correspondre à la réalité globale de l'ensemble des académies. Le nouveau système d'information à disposition des médecins de l'éducation nationale, en cours de déploiement, vise, à moyen terme, l'amélioration du recueil des données.
 
@@ -3780,7 +3684,6 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 111 DPT -->
 
 Précisions méthodologiques
 
@@ -3807,7 +3710,6 @@ Contrairement à la session d’examen 2020 où le diplôme a été délivré un
 Ainsi, dans une optique d’amélioration du contexte sanitaire en 2023, la cible correspond à un objectif d’une légère augmentation du taux de succès aux examens, comparativement au taux de succès de 2019. En effet, une légère augmentation du taux de réussite peut être envisagée au regard de l’accompagnement renforcé mis en place dans les diplômes rénovés qui sont par ailleurs plus encore centrés sur l’approche par capacités professionnelles (et non pas disciplinaires), source de progrès et d’ancrochage pour les jeunes.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2022 -->
 
 ### OBJECTIF DPT-978
 
@@ -3867,7 +3769,6 @@ Institut National de la Jeunesse et de l'Éducation Populaire (INJEP).
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 113 DPT -->
 
 Précisions méthodologiques
 
@@ -3890,7 +3791,6 @@ S’agissant de la réalisation 2020, les données doivent être relativisées e
 [^1]: [1] Hors crédits attribués dans le cadre de transferts indirects à la Corse, Polynésie Française et Wallis et Futuna.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ## AXE 3 : GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER
 
@@ -3921,7 +3821,6 @@ Face à ces phénomènes d’ampleur, une mise à niveau en termes d’équipeme
 Le volet assurantiel constitue une réponse importante et attendue des populations. Le régime d’assurance des risques de catastrophes naturelles prévu aux articles L. 125-1 à L. 125-6 du code des assurances est applicable aux outre-mer. Ces territoires bénéficient en plus de l’aléa cyclonique. Tous les assurés ayant un contrat d’assurance dommages aux biens ou aux véhicules terrestres à moteur bénéficient de plein droit d’une garantie couvrant les dommages matériels directs causés notamment par des catastrophes naturelles. En complément, le fonds de secours pour l’outre-mer (FSOM) est un dispositif permettant d’indemniser les sinistrés ultramarins suite à un événement climatique d’intensité exceptionnelle. Néanmoins, contrairement au régime de catastrophe naturelle, il ne s’applique qu’aux biens non-assurés ou non assurables. Depuis 2014, il est doté en loi de finances initiale de 10 M€ et inscrit à l’action 6 du programme ministériel 123.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 115 DPT -->
 
 Une amélioration de ces deux régimes constitue un axe de progrès et de travail majeur. Concernant le FSOM, la direction générale des outre-mer (DGOM) s’est engagée avec les ministères concernés dans un processus de révision. Il vise à permettre aux sinistrés d’émarger aux dispositifs indemnitaires de droit commun qui présentent un taux d’indemnisation plus avantageux. Il s’agit de limiter les effets adverses du dispositif actuel en délimitant strictement ses modalités d’intervention aux situations non couvertes par un autre dispositif indemnitaire, afin de ne pas dissuader les bénéficiaires de recourir à l’assurance privée. Il s’agit également de le rendre plus rapide, plus transparent et mieux articulé avec les autres garanties. La réforme doit ainsi permettre de simplifier le système de franchises pour le rendre plus incitatif et plus adapté aux différentes catégories d’assurés.
 
@@ -3946,7 +3845,6 @@ La coordination entre les forces de police et de gendarmerie sur un même territ
 Les flux migratoires clandestins importants sont de nature à déstabiliser fortement le fonctionnement des services publics et menacent le pacte social, avec notamment des risques forts d’affrontements inter-communautaires. À ce titre, la lutte contre l’immigration clandestine à terre et en mer est une priorité pour l’ensemble des services de sécurité intérieure. A Mayotte où ce problème est particulièrement sensible, un plan civilo-militaire a été mis en place à l’été 2019 afin de renforcer l’action de lutte contre les migrants clandestins (opération Shikandra) arrivant par bateau en provenance des Comores ou de Madagascar mais aussi depuis peu, de la région des Grands Lacs. La police aux frontières et la gendarmerie nationale ont, dans ce cadre, reçus des renforts significatifs en hommes et en moyens nautiques. L’action des forces de sécurité intérieure s’accompagne d’une collaboration interservices et bénéficie des échanges diplomatiques de coopération.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Les trafics de stupéfiants prospèrent dans les trois océans : au large des Antilles à destination de l’Europe occidentale et de l’Amérique, dans l’océan indien qui est une route pour l’héroïne d’Afghanistan vers l’Afrique de l’Est et l’île Maurice et enfin, dans l’océan pacifique où les îles sont devenues des lieux de passage du trafic de cocaïne entre le continent américain et l’Australie ou la Nouvelle-Zélande. Par ailleurs, la Guyane et la Polynésie française subissent un trafic in corpore, par le biais de mules. En plus d’une stratégie de coopération internationale et régionale, une coopération opérationnelle a été articulée autour de l’office central pour la répression du trafic illicite de stupéfiants (OCRTIS) implanté dans l’arc caribéen et en Guyane, sans oublier les acteurs de l’action d’État en mer (AEM). La filière guyanaise fait par ailleurs l’objet d’un traitement spécifique avec la signature d’un protocole interministériel pour intensifier la lutte contre le phénomène des mules.
 
@@ -3969,7 +3867,6 @@ Depuis le 9 janvier 2018, les outre-mer ont été intégrés dans les chiffres n
 En effet, la situation en matière de sécurité routière est particulièrement préoccupante. Le nombre annuel de personnes tuées par million d’habitants sur 2016-2018 est globalement plus élevé en outre-mer qu’en métropole. Alors qu’il est de 52 en métropole, il est de 56 à La Réunion et de 71 en Martinique. Ce taux est de 107 en Polynésie française, 113 en Guadeloupe et 115 en Guyane, soit à un niveau supérieur au taux le plus élevé des pays de l’Union européenne (source : bilan de l'accidentalité de l'année 2018 de l'Observatoire national interministériel de la sécurité routière).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 117 DPT -->
 
 Ce constat nécessite une action forte et ciblée des pouvoirs publics.
 
@@ -4012,7 +3909,6 @@ Aussi, contribuent à ce troisième axe  :
 - Contrôle de la circulation et du stationnement routier.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -4045,7 +3941,6 @@ Le ministère des outre-mer participe également aux coûts d’utilisation et d
 Enfin, l’action n°6 recouvre les dépenses du fonds de secours et du fonds de solidarité de l’Union Européenne. Ce sont des instruments de soutien aux sinistrés des catastrophes naturelles. Ils permettent à l’État de mobiliser une aide d’urgence de première nécessité, de prendre en charge l’indemnisation partielle des biens des particuliers non assurés, de remettre en état les infrastructures et de nettoyer les zones sinistrées.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 119 DPT -->
 
 10 M€ en AE = CP ont été ouverts en LFI 2021 au titre du fonds de secours. Le même montant est prévu en 2022. Les crédits du fonds de solidarité de l’Union de l’Européenne sont rattachés en cours d’exercice.
 
@@ -4080,7 +3975,6 @@ Elle est l'une des cinq directions du ministère de la Justice. En 2021, le budg
 Outre l'administration centrale, 187 établissements pénitentiaires et une centaine de services pénitentiaires d'insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte également deux services à compétence nationale (service national du renseignement pénitentiaire (SNRP) et l’agence du travail d’intérêt général et de l’insertion professionnelle (ATIGIP), ainsi qu’une école de formation (ENAP). Au 1er janvier 2021, l’administration pénitentiaire a en charge 237 183 personnes, dont 162 162 en milieu ouvert et 75  021 sous écrou (62 673 personnes détenues et 12 348 sous placement ou surveillance électronique).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
 
@@ -4139,7 +4033,6 @@ Dans le cadre du plan de relance, la mission des services pénitentiaires de l�
 - CD Le Port
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 121 DPT -->
 
 - CP Saint Denis
 
@@ -4184,7 +4077,6 @@ En 2021 l’effort s’est poursuivi à une échelle plus réduite sur les même
 Responsable de l’emploi opérationnel des unités de gendarmerie d’outre-mer, le commandement de la gendarmerie d’outre-mer (CGOM) incarne la cohérence de la politique nationale de sécurité à travers plus de 4 057 personnels militaires et civils affectés en son sein. Le dispositif est complété par le renfort permanent de 20 EGM (1 467 militaires), un peloton d’intervention de la garde républicaine (à Saint Martin) et des renforts ponctuels en provenance de métropole (officiers de police judiciaire, militaires du corps de soutien techniques et administratifs, etc) pour faire face aux mouvements sociaux, identitaires et indépendantistes survenant dans les DOM-TOM. Près de 1 450 réservistes complètent aussi le dispositif. De plus, la gendarmerie outre-mer agit dans cinq zones de sécurité prioritaires (trois en Guyane, une en Guadeloupe et une à Mayotte, également identifiée comme Quartier de Reconquête Républicaine depuis 2019).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### Une délinquance toujours aussi violente outre-mer avec des taux de criminalité élevés.
 
@@ -4221,7 +4113,6 @@ Les investissements en reconstruction/grosses réhabilitations de casernes en 20
 De plus, la collectivité de la Province Sud de Nouvelle Calédonie a financé la caserne du peloton de surveillance et d’intervention à cheval de Bourail créé en 2021. Pour le début d’année 2022, en Nouvelle Calédonie, deux livraisons de casernes sont programmées et financées respectivement par les communes de Dumbéa sur Mer et Mont Dore.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 123 DPT -->
 
 En Guyane française, la poursuite de l’opération HARPIE a permis la prise en compte, au titre de 2021, d’acquisition de matériels divers au profit des gendarmes mobiles engagés (110 k€) mais aussi de moyens nautiques (moteurs bateaux, quads, pirogues) à hauteur de 400 k€.
 
@@ -4256,7 +4147,6 @@ Le Plan de relance englobe 19 opérations de rénovation énergétique à hauteu
 Sur le plan immobilier, les opérations consistent en de la maintenance du parc domanial, de la sécurisation et de la remise en état à al suite de demandes de travaux imprévisibles et urgents consécutivement à des dommages causés à l’occasion de tempêtes. Un effort plus poussé porte sur la sécurisation des casernes (1,2 M€ sur une enveloppe globale de 3,2 M€). A ces crédits s’ajoutent 550 k€ issus de crédits centraux de la DGGN afin d’achever l’opération de reconstruction de la caserne de Grand Santi en Guyane. En 2021, les efforts du CGOM en matière de sécurisation des casernes portent sur les COMGEND des Antilles et de la Nouvelle Calédonie. Au total, ce sont 82 opérations  : 38 en opérations « socle », 38 en opérations de sécurisation, et enfin six en opérations de travaux imprévisibles et urgents en particulier suite aux dégâts causés par la tempête Lucas en Nouvelle Calédonie.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### SUIVI DES CREDITS LIES A LA LUTTE CONTRE L’EPIDEMIE DE COVID-19
 
@@ -4295,7 +4185,6 @@ Dans le cadre de l’action 11 « Prévention et gestion de crises », la SDPA
 En ce qui concerne la préparation à la gestion de crises, cette action intègre le Système d’Alerte et d’Information de la Population (SAIP). La SDPAGC participe au financement des exercices de gestion des crises dans les départements et les collectivités d’outre-mer. Ponctuellement, lors de crises importantes, ce service peut piloter l’intervention de colonnes de renfort issues des SDIS (service départemental d’incendie et de secours), outre-mer ou territoriaux, ou bien encore participer au soutien aux populations (IRMA).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 125 DPT -->
 
 L’action 12 : « Préparation et interventions spécialisées des moyens nationaux » regroupe les moyens nationaux que l’État met à la disposition de la population, au quotidien ou lors de catastrophes majeures tant naturelles que technologiques. La sous-direction des moyens nationaux terrestres (SDMN) comporte trois domaines d’intervention qui sont répartis en groupement : le Groupement des Moyens Aériens (GMA), le Groupement des Moyens Nationaux Terrestres (GMNT) et le Groupement d’Intervention du Déminage (GID). Cette action regroupe l’essentiel des moyens portés par le programme sécurité civile au bénéfice de l’Outre-Mer :
 
@@ -4314,7 +4203,6 @@ La SDMN dispose de moyens répartis en outre-mer (base d’hélicoptères en Gua
 - la sous-action n°3 présente l’activité des hélicoptères de la sécurité civile. La spécificité de ces derniers réside notamment dans leur capacité à intervenir en milieux difficiles (littoral, montagne, etc.). La DGSCGC compte une base d’hélicoptère en Guadeloupe, une en Martinique et une en Guyane. Toutes les trois sont équipées d’un appareil EC 145 servi par un effectif de sept à neuf agents (trois ou quatre pilotes, quatre mécaniciens opérateurs de bord et éventuellement un technicien de maintenance). Il est à noter en 2020, le renforcement des moyens héliportés mobilisés dans le cadre de la gestion de la pandémie due au COVID-19 avec la mise à disposition en Martinique d’un hélicoptère supplémentaire prélevé sur le dispositif métropolitain. Au titre de la pandémie, les machines présentes Outre-mer en 2020 ont réalisé 120 missions, représentant 173 heures de vol au profit de 90 patients ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 - la sous-action n°4 vise à retracer les missions du groupement d’intervention du déminage de la sécurité civile. En Guadeloupe, le centre de déminage de Pointe-à-Pitre (quatre agents) est installé sur le site de la ZAM du Raizet. En Guyane, le centre de déminage (six agents) est installé à Kourou. Les démineurs qui y sont affectés travaillent essentiellement pour sécuriser l’activité de lancement du Centre national d’études spatiales (CNES). Cette sous-action porte les acquisitions de matériel du déminage;
 
@@ -4355,7 +4243,6 @@ Les travaux préparatoires à ce déploiement ont été lancés fin 2018 et se s
 La découverte, à proximité de l’île de Mayotte, d’un volcan sous-marin engendrant des séismes ainsi que le risque associé de tsunami à cinétique très rapide, ont nécessité la prise en compte des différentes problématiques d’alerte. L’envoi d’une mission d’appui à la préfecture de Mayotte sur l’alerte des populations a confirmé, en juin 2019, la faisabilité technique de l’installation d’un réseau de sirènes du SAIP sur le territoire. Le principe du déploiement de 20 sirènes a été décidé en réunion interministérielle le 11 octobre 2019.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 127 DPT -->
 
 La finalisation de ce déploiement était envisagée pour l’automne 2020. Ce calendrier ambitieux nécessitait de pouvoir organiser en mars 2020 les visites des sites pré-identifiés par la préfecture de Mayotte. Ces visites ont pour objet de confirmer la faisabilité technique de chaque installation.
 
@@ -4394,7 +4281,6 @@ En 2020, des renforts ont été envoyés dans quasiment tous les départements d
 Les services judiciaires ont pour mission de rendre la justice, en matière civile, pénale, commerciale et sociale. À cet effet, les juridictions tranchent les litiges après avoir tenté de concilier les parties. En matière pénale, le parquet impulse une politique générale de lutte contre la délinquance en liaison avec les préfets et les administrations concernées ; il dirige, contrôle les enquêtes et décide des suites qui peuvent leur être réservées : les juridictions de jugement se prononcent ensuite sur la culpabilité des personnes poursuivies et sur les peines qui leur seront, le cas échéant, appliquées. Elles statuent également sur le dédommagement des victimes.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 En ce que les juridictions font partie intégrante de la conduite des politiques de prévention et de dissuasion de la délinquance tout en favorisant la réinsertion, le programme 166 s’inscrit dans le premier axe stratégique du Livre Bleu « territoires à vivre ».
 
@@ -4429,7 +4315,6 @@ Par ailleurs, les opérations d’investissement immobilier judiciaire de moindr
 - pour celles situées dans les ressorts des cours d’appel de Saint-Denis de la Réunion, de Papeete et de Nouméa, aux services administratifs régionaux des cours d’appel. Les services cours d’appel en Polynésie française et en Nouvelle-Calédonie bénéficient, sous forme de mission de conduite d’opération, de l’appui des services de l’État disposant de compétence immobilière sur place. S’agissant de la Réunion, les services de la cour d’appel bénéficient désormais du conseil et de l’expertise du département immobilier de la délégation interrégionale Grand ouest du secrétariat général.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 129 DPT -->
 
 ### PRINCIPALES REALISATIONS DE L’ANNEE 2021 ET DE L’ANNEE 2022 EN MATIERE D’INVESTISSEMENT
 
@@ -4468,7 +4353,6 @@ Dans le ressort de cette cour d’appel, 53,88 M€ en AE ont été engagées e
 - deux chantiers concernent le palais de justice de Fort-de-France : la migration du système téléphonique analogique vers la technologie numérique (CFE : 435 k€) et le diagnostic et la modernisation des ascenseurs (CFE : 235 k€) ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 - dans le ressort de cette cour d’appel, 300 k€ en AE ont été engagées et 254 k€ en CP délégués à l’opérateur en 2020. En 2021, il est prévu d’affecter 2,26 M€ et d’engager 20,04 M€ en AE et de déléguer 1,72 M€ en CP. En 2022, il est prévu de déléguer 1,08 M€ en CP.
 
@@ -4501,7 +4385,6 @@ Dans le ressort de cette cour d’appel, 585 k€ en AE ont été engagées et 
 - six opérations concernent le palais de justice de Papeete : la réfection des toilettes publiques accessibles PMR (CFE : 59 k€) dont la livraison est intervenue en 2020 ; la création d’un SAUJ (CFE : 320 k€) dont la livraison est intervenue en 2021 ; la création d’une attente gardée (CFE : 124 k€) dont la livraison est intervenue en 2021 ; le raccordement au réseau d’assainissement (CFE : 126 k€) dont la livraison est prévue en 2021 ; le désamiantage de la cour d’appel (CFE : 376 k€) et la rénovation du tribunal de première instance (CFE : 790 k€) au stade des études préalables ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 131 DPT -->
 
 - le passage en phase opérationnelle de la rénovation et le réaménagement de la section détachée d’Uturoa sur l’île de Raiatea (CFE : 900 k€) ;
 
@@ -4540,7 +4423,6 @@ La variation de crédits pour la Guyane correspond aux différentes phases de la
 L’ensemble des actions du programme 176 contribue à la politique transversale « Outre-mer », avec pour objectif de garantir la sécurité des citoyens Outre-mer.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Cette mission est d'autant plus essentielle que les enjeux de lutte contre la délinquance sont particulièrement prononcés en outre-mer. Les crimes et délits violents, les trafics de stupéfiants, l'immigration illégale et la délinquance des mineurs y sont des sujets particulièrement préoccupants.
 
@@ -4559,7 +4441,6 @@ Source : DRCPN/SDFP/MPE
 Aux Antilles et en Guyane, la délinquance générale violente est globalement supérieure au niveau enregistré en France. Les intensités de délinquance sont ainsi plus élevées concernant les vols avec arme, les coups et blessures volontaires et les homicides. Ainsi, en 2020, on constate une nouvelle augmentation du nombre des homicides par arme à feu notamment pour des règlements de comptes.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 133 DPT -->
 
 La zone antillaise fait face principalement au trafic de cannabis et de cocaïne en provenance des pays producteurs d’Amériques latine (Pérou, Colombie, Equateur). A titre d’exemple, la cocaïne, en provenance de Colombie, pénètre en Guyane via le Surinam principalement par la ville de Saint-Laurent du Maroni. Les passeurs empruntent ensuite la route jusqu’à l’aéroport Félix Éboué de Cayenne.
 
@@ -4582,7 +4463,6 @@ L’antenne OFAST Caraïbes de la DZPJ Antilles est chargée de la mise en œuvr
 La création en avril 2020 du service d'information, de renseignement et d'analyse stratégique sur la criminalité organisée (SIRASCO Caraïbe) répond à une triple attente : améliorer la connaissance des tendances et des phénomènes criminels, tout autant que celle des organisations criminelles, permettre une approche globale de la lutte contre la criminalité organisée en fusionnant les renseignements issus de domaines différents et enfin rechercher des convergences avec les centrales de renseignement criminel étrangères.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Pour faire face aux phénomènes de délinquance, les directions départementales de sécurité publique disposent de zones des sécurité prioritaires (ZSP). C’est le cas de la Guadeloupe avec Pointe-à-Pitre et les Abymes, de la Martinique avec Fort-de-France, de la Guyane avec Cayenne et de Mayotte avec Mamoudzou. Par ailleurs, Nouméa et Mayotte bénéficient du dispositif QRR (quartier de reconquête républicaine). Le partenariat avec les collectivités s’est également développé dans le cadre des conseils locaux de sécurité et de prévention et de la délinquance (CLSPD). Des délégués à la cohésion police-population conseillent les acteurs de la vie du quartier et font intervenir les unités pour une présence préventive. Ils s’inscrivent pleinement dans l’esprit de la police de sécurité du quotidien et du renforcement des partenariats entre la police et la population (associations de quartiers, bailleurs sociaux, élus). Au 31 décembre 2020, la DCSP compte dix DCPP ultramarins.
 
@@ -4609,7 +4489,6 @@ La sécurisation de l’hôtel de police du Morne Vergain est envisagée pour un
 80 K€ ont été délégués en 2021 au titre du PZMI au SATPN de Guyane.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 135 DPT -->
 
 - A La Réunion, les travaux destinés au relogement du commissariat de Saint André ont débuté en juillet 2018 pour un coût global estimé à 6,5 M€. La livraison est effective depuis début octobre 2020. La livraison du mobilier et le déménagement ont été réalisés courant novembre 2020.
 
@@ -4652,7 +4531,6 @@ La masse salariale a été impactée par la création de la prime exceptionnelle
 Pour l'outre-mer, les dépenses COVID-19 ne concernaient que les dépenses de moyens de protection : masques, gel, lingettes, gants, lunettes et visières, écrans plexiglas.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p136-t152 pages=136 -->
 - **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
@@ -4681,7 +4559,6 @@ En Polynésie, le Régiment d’infanterie de marine du Pacifique – Polynésie
 Depuis la Nouvelle-Calédonie, avec 1 330 soldats, le régiment d’infanterie de marine du Pacifique – Nouvelle-Calédonie (RIMaP-NC) assure les missions de souveraineté et mène près de 50 tournées en Province par an. Par l’aide concrète aux habitants, la matérialisation de la présence de l’État dans tout le territoire et par le développement de son interopérabilité, il constitue le fer de lance de notre action IndoPac lancée par le PR.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 137 DPT -->
 
 A La Réunion, le 2e régiment parachutiste d’infanterie de marine (2e RPIMa – environ 450 hommes) participe aux missions de service public et aux missions de sécurité intérieure ou de défense civile sur demande ou concours. Il constitue aussi l’échelon principal pour appuyer l’action de l’État lorsque ses moyens sont «  indisponibles », « insuffisants », « inadaptés » voire « inexistants » en particulier en cas d’évènements graves (cyclones, épidémies…).
 
@@ -4716,7 +4593,6 @@ Par ailleurs, une expérimentation de surveillance aérienne par avion léger de
 Dans le cadre de l’opération « Résilience », les moyens en mer au large de Mayotte ont également fait respecter les arrêtés du préfet de Mayotte réglementant la circulation et les activités en mer.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 En Guyane, la gendarmerie maritime renouvellera, en 2022, ses deux vedettes côtières de surveillance maritime. Par ailleurs, la marine déploie des renforts de métropole pour conduire des opérations de police des pêches renforcées. L’embarcation remonte filets (ERF), embarcation spécialement conçue pour la lutte contre la pêche illicite en Guyane permet de porter un coup majeur à cette activité.
 
@@ -4741,7 +4617,6 @@ Enfin la base aérienne 367 – Cayenne-Rochambeau assure principalement la déf
 Les directions interarmées du service de santé des armées (DIASS) dont relèvent les antennes médicales des armées apportent le soutien santé aux forces de souveraineté, à la gendarmerie et aux familles des militaires. Elles opèrent également une tutelle technique sur les personnels détachés au profit des régiments du service militaire adaptés (RSMA) et sur les personnels embarqués de la Force d’Action Navale (FAN). En cas de catastrophe naturelle, elles viennent en soutien des renforts déployés et des populations sinistrées en complément et en coordination avec les structures civiles.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 139 DPT -->
 
 Les moyens des DIASS sont composés de centres médicaux interarmées (CMIA) dont dépendent les antennes médicales et postes médicaux. L’approvisionnement en produits de santé est assuré à partir d’unités de distribution de produits de santé (UDPS).
 
@@ -4772,7 +4647,6 @@ Le programme Prévention des risques élabore et met en œuvre les politiques re
 [^2]: 2 Evacuation médicale d’urgence
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 A l’interface d’enjeux divers, la particularité du programme réside dans son caractère transversal qui se traduit par l’intervention de partenaires variés afin de répondre à l’attente des citoyens en matière de prévention des risques, notamment dans les territoires outre-mer compte tenu de leur vulnérabilité spécifique.
 
@@ -4795,7 +4669,6 @@ A compter de 2021, les crédits du fonds de prévention des risques naturels maj
 Pour 2022, le montant des crédits qui devraient être inscrits sur l’action 10 du P181, devrait s’élever à 2M euros en AE et CP. Le montant des crédits qui devraient être prévus pour les actions relevant du plan séisme Antilles serait de 39,8M euros en AE et 46,4M euros en CP, auquel il convient d’ajouter un montant de 5M euros en AE et CP pour les actions de prévention des risques, notamment d’inondations et de mouvements de terrain, hors plan séisme Antilles.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 141 DPT -->
 
 Les crédits 2022 du P181 et les projets engagés par l’ADEME seront définis à l’issue respectivement du dialogue de gestion avec les responsables des BOP déconcentrés outre-mer et des échanges entre l’ADEME et les porteurs de projets.
 
@@ -4824,7 +4697,6 @@ L’ADEME est principalement concernée par le plan d’actions en faveur de May
 A noter que l’ADEME n’est pas partie prenante du CTT de Saint Martin mais qu’une enveloppe de 0,9 M€ est indiquée en crédits valorisés.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### CONTRIBUTION DE L‘ADEME À LA POLITIQUE TRANSVERSALE OUTRE-MER AU TITRE DU P181
 
@@ -4849,7 +4721,6 @@ Cette stratégie s’inscrit dans une démarche plus globale de transformation d
 Sur les territoires, l’ADEME structure son activité autour de partenariats élaborés avec des acteurs locaux, en particulier avec les Régions et Collectivités Territoriales Uniques en application des contrats de convergence et de transformation et avec les Pays et Gouvernement de Nouvelle-Calédonie et Polynésie Française au titre des contrats de développement. Ses programmes d’actions se mettent en œuvre grâce à l’appui de réseaux et relais qu’elle mobilise et dans une communauté de travail avec la Région, les services de l’État et les partenaires influents nationaux et territoriaux.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 143 DPT -->
 
 <!-- tableau id=p143-t209 pages=143 -->
 - **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
@@ -4884,7 +4755,6 @@ En 2020, la DPJJ a pris en charge en outre-mer 5 399 jeunes : 4 333 dans le serv
 - 3 % de mesures de placement soit 220 jeunes placés.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### LES CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -4921,7 +4791,6 @@ La DPJJ a conclu une convention pluriannuelle d’objectifs pour les années 202
 La DPJJ, par une représentation de l’échelon central et territorial, participe aux comités de pilotage du ROMEJF, afin de favoriser les échanges avec les représentants des départements.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 145 DPT -->
 
 ### LE PLAN D'URGENCE EN FAVEUR DE LA GUYANE, LE PLAN D’ACTION EN FAVEUR DE MAYOTTE ET LES ACTIONS « POST IRMA » EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN
 
@@ -4964,7 +4833,6 @@ Outre les dépenses induites par l’épidémie en termes de nettoyage des locau
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 La direction des affaires maritimes (DAM) remplit plusieurs missions cœur de métier au travers du programme 205 que sont :
 
@@ -5005,7 +4873,6 @@ Les actions territorialisées du programme sont les actions 1, 2 et 4.
 L’action n°1 « Sécurité et sûreté maritimes » recouvre le cœur régalien du programme, c’est-à-dire les missions relatives à la sécurité et la sûreté. Il s’agit de la prévention des accidents et de la coordination des opérations de sauvetage des personnes et des biens mer. Ces missions sont assurées par les CROSS de la Réunion et Antilles-Guyane et par un JRCC et un MRCC en Polynésie française et Nouvelle-Calédonie. Dans le domaine de la sécurité des navires, les services CSN contrôlent les navires sous pavillon français ainsi que les navires de commerce étrangers en escale dans les ports. Enfin, les services en charge de la signalisation maritime œuvrent pour l’installation, l’entretien et la disponibilité des aides à la navigation.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 147 DPT -->
 
 L’action n°2 « Gens de mer et enseignement maritime » est dédié à la formation des gens de mer et au volet social. Il est assuré outre-mer par des centres agréés de formation maritime. Le volet sanitaire et social de cette action est exercé, comme sur le territoire métropolitain, par les services locaux des affaires maritimes avec pour objectifs la protection des marins par l’amélioration de leurs conditions de travail, la préservation de la santé et la lutte contre le dumping social.
 
@@ -5054,7 +4921,6 @@ Le programme a mené une série d’actions dans le cadre de ces dispositifs ent
 - création de l’ULAM de Mayotte, avec un moyen nautique à destination des contrôles environnement marin et lutte contre l’immigration illégale.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### SUIVI DES CREDITS LIES AU PLAN DE RELANCE
 
@@ -5101,7 +4967,6 @@ Le bilan des cinq DROM, qui regroupent 3 % de la population française, est le s
 - 2 703 personnes blessées, soit 5 % des blessés en France.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 149 DPT -->
 
 La baisse de 7 % de l’accidentalité dans les DROM entre 2019 et 2020 masque une stagnation de la mortalité (de 162 tués en 2019 à 165 en 2020) et des disparités entre départements, avec une baisse sensible du nombre d’accidents à Mayotte (-22 %) et en Martinique (-12 %) mais une hausse en Guadeloupe à la fois pour le nombre d’accidents (+5 %) et de tués (+4 %).
 
@@ -5148,7 +5013,6 @@ Entre 2018 et 2020, on observe notamment :
 - une proportion élevée de cyclomotoristes tués en Guyane et en Polynésie française (respectivement 26 % et 22 %);
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 - une proportion importante de motocyclistes tués en Martinique et en Guadeloupe (respectivement 36 % et 27 %).
 
@@ -5179,7 +5043,6 @@ Pour terminer, 24 % des usagers de deux-roues motorisés (2RM) tués en Outre-me
 Parallèlement aux actions nationales menées sur l’ensemble du territoire (France métropolitaine et outre-mer), le programme « Sécurité et éducation routières » délègue des crédits dans les DROM au travers des budgets opérationnels de programme afin que les actions puissent être adaptées aux particularités de l’accidentologie locale dans le cadre des plans départementaux d’actions de sécurité routière (PDASR).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 151 DPT -->
 
 Dans ce cadre, en 2021, des crédits ont pu être accordés pour financer des actions spécifiques de communication :
 
@@ -5216,7 +5079,6 @@ Des crédits sont également délégués en outre-mer lorsque des opérations d�
 - L’action 3 « éducation routière » du programme 207 met en œuvre une formation continue à la sécurité routière pour l’ensemble des concitoyens. Elle développe notamment, localement, des actions de sensibilisation scolaires. Elle finance par ailleurs les cellules locales d’éducation routière en charge d’assurer le passage des examens du permis de conduire.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p152-t172 pages=152 -->
 - **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
@@ -5261,7 +5123,6 @@ En outre-mer, la politique immobilière du ministère des Armées se traduit par
 - la réhabilitation du site de Hao (Polynésie française).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 153 DPT -->
 
 Le logement et l’hébergement des personnels
 
@@ -5314,7 +5175,6 @@ Les principales opérations d’investissement prévues en 2021 (3,6 M€) conce
 - la construction d’un bâtiment cadres célibataires à Fort-de-France en Martinique (0,4 M€).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Les dépenses de réhabilitation sur le site de Hao
 
@@ -5349,7 +5209,6 @@ Les prévisions de la LFI 2021 s’élèvent à 0,78 M€ pour le financement d
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 155 DPT -->
 
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
@@ -5392,7 +5251,6 @@ La DGDDI contribue à l’action de l’État outre-mer selon deux axes :
 - Axe 3 « garantir la sécurité des citoyens outre-mer ». Cet axe regroupe la majorité des financements apportés par le programme aux territoires d'outre-mer
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
 
@@ -5415,7 +5273,6 @@ Enfin, la DGDDI maintiendra également un haut niveau de vigilance en matière d
 A Mayotte, afin de renforcer la lutte contre l’immigration clandestine et à la suite de la décision interministérielle de renforcer les moyens dédiés à cette lutte reposant sur la gendarmerie nationale et la police aux frontières (PAF), le moyen nautique de la DGDDI a été transféré en décembre 2019 à cette dernière.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 157 DPT -->
 
 <!-- tableau id=p157-t152 pages=157 -->
 - **Titre** : P303 IMMIGRATION ET ASILE
@@ -5456,7 +5313,6 @@ En ce qui concerne le droit d’asile, les dispositions du code de l'entrée et 
 En 2018, une expérimentation a été mise en œuvre dans ce département dans le cadre du décret n° 2018-385 du 23 mai 2018 portant expérimentation de certaines modalités de traitement des demandes d’asile en Guyane. Ce décret visait à réduire les délais de traitement de la demande d’asile à toutes les étapes de la demande d’asile. Les modalités nouvelles d’introduction des demandes, de convocation aux entretiens et de notification des décisions ont permis une réduction globale des délais de traitement des demandes d’asile déposées sur ce territoire. En particulier, l’obligation faite aux demandeurs d’asile de se présenter, en personne, à l’antenne de l’OFPRA pour introduire leur demande, retirer leur convocation à l’entretien puis la décision les concernant a entraîné, mécaniquement, la suppression des délais inhérents aux transmissions et notifications par voie postale. Surtout, ces nouvelles procédures ont eu pour conséquence une fiabilisation des échanges entre l’établissement et les demandeurs d’asile. D’une part, ce dispositif remédie aux incertitudes découlant des envois postaux dans un territoire où l’habitat informel est important, ne garantissant pas la réception des courriers adressés. D’autre part, le fait que les demandeurs se présentent à l’antenne à tous les stades de la procédure facilite leur information, par les agents de l’Office, des modalités de la procédure, de leurs dates de rendez-vous et de leurs obligations.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Le décret n°2018-385 du 23 mai 2018 a été abrogé à la date du 4 mars 2020 par le décret n°2019-1329 du 9 décembre 2019 portant adaptation de certaines dispositions relatives aux modalités de traitement des demandes d’asile dans les Antilles et en Guyane et modifiant les règles de recours contre les décisions de l’OFPRA dans les collectivités mentionnées à l’article 72-3 de la Constitution. Le nouveau texte reprend, pour l’essentiel, le dispositif précédemment mis en place, mais allonge le délai d’examen des demandes d’asile à 21 jours à compter de l’introduction de la demande (contre 15 antérieurement).
 
@@ -5475,7 +5331,6 @@ Les territoires d’outre-mer sont en effet confrontés à une double problémat
 En matière de lutte contre l’immigration irrégulière , l’évolution statutaire, nationale et européenne résultant de l’intégration de Mayotte dans le champ d’application du CESEDA, suite à sa départementalisation au 1er avril 2011, a été réalisée par l’ordonnance n° 2014-464 du 7 mai 2014 et le décret n° 2014-527 du 23 mai 2014. Ces textes sont entrés en vigueur de manière concomitante le 26 mai 2014. Ils rapprochent du droit commun les dispositions applicables à Mayotte en matière d’entrée et de séjour, comme en matière de lutte contre l’immigration irrégulière.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 159 DPT -->
 
 Certaines adaptations nécessaires sont réalisées, soit en alignant Mayotte sur le régime appliqué à d’autres collectivités d’outre-mer, soit en instituant des adaptations spécifiques. Par exemple, le dispositif des aides au retour de droit commun n’est pas applicable à Mayotte (article L.761-8), tandis que les procédures de recours contre l’obligation de quitter le territoire français sont adaptées du droit commun issu du CESEDA.
 
@@ -5506,7 +5361,6 @@ Le déclenchement de la crise a eu impact négatif sur la mise en œuvre de la r
 Dans le même temps, la mise en œuvre de mesures articulées dans le cadre d’un plan global ainsi que l’adaptation des stratégies opérationnelles a permis dès 2020 une réelle amélioration de la protection des frontières.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Deux nouveaux intercepteurs ont été livrés au 1er semestre 2020, portant la flotte à 8 navires (7 opérationnels). Les deux brigades nautiques ont également été renforcées, portant leur effectif à 70. Cette augmentation des moyens matériels et humains a permis de renforcer la présence en mer en intégrant un intercepteur d’alerte. Il permet de maintenir une présence en mer en cas d’interception de kwassa par un autre intercepteur ou d’apporter un soutien opérationnel immédiat en cas de raids de plusieurs embarcations.
 
@@ -5543,7 +5397,6 @@ Le programme 354 porte, en outre-mer, les moyens suivants:
 - En hors-titre 2 : les crédits de fonctionnement et d’investissement du réseau des préfectures et des sous-préfectures, des hauts commissariats et des services des administrations supérieures d’outre-mer, des SGAR, et des DAAF, DAC, DEAL, DIECCTE et DJSCS[1] dans les départements et régions d’outre-mer (DROM) (Guadeloupe - y compris Saint-Barthélemy et Saint-Martin - , la Réunion, Guyane, Martinique et Mayotte).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 161 DPT -->
 
 Le réseau préfectoral assure les missions du ministère de l’intérieur relatives à la sécurité, aux libertés publiques ainsi qu’au bon fonctionnement des institutions locales et de la vie démocratique ; les préfectures assurent également une mission interministérielle de coordination.
 
@@ -5570,7 +5423,6 @@ Les actions 1 et 2 du P354 concourent au premier pilier « Territoires à vivre
 - L’action 2 « Réglementation générale et la garantie de l’identité et de la nationalité, délivrance des titres » contribue à garantir la sécurité juridique des citoyens d’outre-mer dans le cadre du traitement des demandes de cartes nationales d’identité, de passeports, de certificats d’immatriculation des véhicules, de la délivrance des permis de conduire ainsi qu’en matière de droit des étrangers (demandes d’asile, de séjour, reconduites à la frontière et naturalisations).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 L’action 3 du P354 participe au second pilier « Des territoires accompagnés » du Livre bleu, et plus spécifiquement à son action 14 « une pleine association des collectivités territoriales ».
 
@@ -5607,7 +5459,6 @@ La transformation de l’administration de l’État est rendue nécessaire par 
 Cette nouvelle organisation repose sur le transfert de 106 ETP au service de ce territoire issus de six ministères différents et 8 programmes budgétaires.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 163 DPT -->
 
 ### LE PLAN D’ACTION EN FAVEUR DE MAYOTTE
 
@@ -5638,7 +5489,6 @@ En raison du confinement lié à la pandémie Covid-19 qui en Outre-mer a connu 
 Pour autant, la crise sanitaire a également entraîné d’importants surcoûts en matière de fonctionnement courant : nettoyage, moyens informatiques et de téléphonie mobile déployés pour permettre aux agents de continuer leur activité en télétravail, afin de garantir le bon fonctionnement des services, achats d’équipements de protection individuelle. Ainsi, les crédits consacrés à l’équipement des agents (masques, visières, gel hydro-alcoolique, plexiglas pour les salles recevant du public) par l’administration centrale ont significativement augmenté et ont bénéficié à l’ensemble des territoires ultra-marins, grâce à la mise en place d’un circuit logistique dédié par le SAILMI.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 En 2020, le programme 354 a supporté le versement de la prime COVID destinée à 286 agents mobilisés durant la crise sanitaire à hauteur de 190 240€, en plus d’une forte mobilisation des agents en astreinte.
 
@@ -5671,7 +5521,6 @@ Les services de navigation aérienne outre-mer sont financés par deux redevance
 - la redevance pour services terminaux de la circulation aérienne outre-mer (RSTCA-OM) pour les services terminaux.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 165 DPT -->
 
 Les investissements consentis du programme permettent de soutenir le développement des liaisons avec la métropole mais aussi la création de nouvelles lignes régionales ou locales qui accroît l’accessibilité de ces territoires et permettent le développement du tourisme.
 
@@ -5702,7 +5551,6 @@ Le programme d’investissement de la DSNA, pour les modernisations techniques e
 \4. La mise en place de nouvelles procédures d’arrivée/départ et d’approches basées sur la navigation par satellite ;
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 \5. Des partenariats avec les autres services de l’État pour le service « recherche et sauvetage  » dans un contexte de vastes zones maritimes et inhospitalières.
 
@@ -5745,7 +5593,6 @@ Le programme « Transports aériens, surveillance et certification » a pour obj
 En son sein, le BOP « Développement durable et régulation » (action 1) comprend en particulier les missions ayant trait au développement durable, à la sûreté et à la régulation des acteurs du monde aérien.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 167 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -5780,7 +5627,6 @@ En revanche, les montants prévisionnels inscrits en dépenses de fonctionnement
 Les dépenses réalisées en Outre-mer sont de même nature que celles exécutées par l’ensemble des directions interrégionales de la DSAC : il s’agit principalement de maintenir un niveau de compétence indispensable et nécessaire aux métiers et aux missions de la surveillance. C’est la raison pour laquelle la formation et les déplacements constituent les deux postes de dépenses prioritaires malgré un contexte économique encore difficile dû à la pandémie.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 En termes d’investissement, il s’agit essentiellement :
 
@@ -5834,7 +5680,6 @@ Les crédits consacrés à la réalisation des contrôles réglementaires (actio
 Ces contrôles sont en effet des vérifications à périodicité définie, imposées par la loi ou des normes réglementaires, pour assurer la sécurité des biens et des personnes par des contrôles sur la qualité des installations et de la maintenance réalisée.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 169 DPT -->
 
 Les domaines concernés par les contrôles réglementaires du propriétaire sont notamment l’électricité, la protection incendie, les installations de froid, les appareils de levage et élévateurs, les portes et portails, la qualité de l’air, de l’eau et le bruit.
 
@@ -5869,7 +5714,6 @@ Les dispositifs de contrôle déplaçables sont composés d’une cabine tourell
 L’action 01 « Dispositifs de contrôle » porte sur les moyens nécessaires au déploiement des dispositifs de contrôle, à leur maintien en condition opérationnelle et à leur pilotage
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -5923,7 +5767,6 @@ Pour 2020, les moyens budgétaires mobilisés pour le parc de radars fixes et mo
 - consécutive aux dégradations (vandalisme, évènements extérieurs…)
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 171 DPT -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -5970,7 +5813,6 @@ Des visites de la commission de sécurité sont périodiquement organisées dans
 La prévention des risques est évaluée par le suivi du « taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des ERP et des IGH ».
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 173 DPT -->
 
 ### INDICATEUR DPT-371-6311
 
@@ -6035,7 +5877,6 @@ DPT-Taux de respect de la périodicité des visites de contrôle obligatoires pa
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -6072,7 +5913,6 @@ La valeur prévisionnelle pour 2021 est revue à la hausse (91%) tout comme cell
 La politique de prévention des risques naturels repose sur les composantes suivantes : la connaissance des risques, la surveillance, l’information du public, la prise en compte du risque dans l’aménagement, les travaux de réduction de la vulnérabilité, le contrôle des ouvrages, la préparation à la gestion de crise et le retour d’expérience. Tous ces axes de travail concourent à un même et seul objectif : la réduction de la vulnérabilité.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 175 DPT -->
 
 Dans les DOM la prévention des risques naturels constitue une des priorités du ministère de la transition écologique et solidaire. Les territoires d’Outre-Mer sont très fortement exposés à de multiples aléas naturels et vulnérables compte tenu de l’intensité des aléas (séisme notamment), de la qualité du bâti, de la préparation des populations à réagir face aux aléas.
 
@@ -6125,7 +5965,6 @@ Source des données
 Source des données : Les préfectures saisissent les dates d’approbation des PPRN grâce au logiciel GASPAR, consultable depuis l’administration centrale. Une base de données mise à jour en permanence est accessible à tous en temps réel sur le site www. Georisques.gouv.fr
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### OBJECTIF DPT-1571
 
@@ -6167,7 +6006,6 @@ Mode de calcul
 Les données (nature d'infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d'une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 177 DPT -->
 
 STIC-FCE 4001. Le ministère de la justice ne participe pas à l’alimentation du STIC-FCE mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué).
 
@@ -6221,7 +6059,6 @@ Les données (nature d'infraction et indexation 4001) sont renseignées directem
 Source des données
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Direction centrale de la police judiciaire (DCPJ), service statistique ministériel de la sécurité intérieure (SSMSI) – système de traitement de l'information criminelle : faits constatés-élucidés (STIC-FCE) 4001
 
@@ -6275,7 +6112,6 @@ Direction générale de la gendarmerie nationale (DGGN)
 Les prévisions et la cible ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats consolidés obtenus en 2020 et des réalités opérationnelles.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 179 DPT -->
 
 Afin d’orienter à la baisse les faits constatés en matière de violences physiques crapuleuses en outre-mer, la gendarmerie nationale, forte de plus de 4000 gendarmes départementaux appuyés au quotidien par 20 escadrons de gendarmerie mobile :
 
@@ -6327,7 +6163,6 @@ Mode de calcul
 Sous-indicateur 1.21 = nombre annuel de faits constatés par la gendarmerie en outre mer pour les index de l’état 4001 relatifs aux atteintes aux biens (index 15 à 43 et 62 à 68).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Sous-indicateur 1.22 = nombre annuel de faits constatés par la gendarmerie en outre-mer pour les cambriolages de résidences en outre-mer (index  27 et 28)
 
@@ -6380,7 +6215,6 @@ Ce deuxième objectif vise à renforcer la qualité de l’action opérationnell
 - de dégager des marges de manœuvre pour recentrer l'action des unités sur les missions prioritaires ;
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 181 DPT -->
 
 - de maintenir une présence forte sur le terrain, en cultivant la proximité avec la population ;
 
@@ -6426,7 +6260,6 @@ Mode de calcul : Nombre d'heures fonctionnaires sur la voie publique.
 Afin de faire progresser taux de présence en dehors des locaux, gage de qualité du service rendu à la population, la police nationale poursuit ses efforts visant à réduire ses charges de soutien et d’administration, grâce notamment à la dématérialisation de procédures et à l'utilisation de logiciels spécifiques.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### INDICATEUR DPT-2792-7448
 
@@ -6471,7 +6304,6 @@ Les tentatives d’homicide suivent la même tendance sauf pour la Guyane qui co
 La circulation des armes à feu renforce ce phénomène et constitue un sujet majeur dans les territoires d’outre-mer. Les armes sont, en effet, fortement présentes dans la délinquance locale et sont fréquemment utilisées. Pour répondre à ces enjeux, la DDSP de Guadeloupe a développé une stratégie consistant à concentrer des patrouilles dans les secteurs sensibles, former des chiens spécialisés dans la recherche des armes lors des perquisitions et contrôler des squats.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 183 DPT -->
 
 Grâce à ces actions, ce sont 45 armes à feu qui ont été saisies en 2020 lors d’opérations judiciaires ou dans le cadre d’opérations de contrôles d’identité sur réquisitions du procureur de la République sur le ressort de la DDSP de Guadeloupe. La Réunion, quant à elle, connaît un niveau de délinquance plus modéré, avec beaucoup des violences volontaires, souvent liées à des consommations excessives d’alcool. Les atteintes aux biens sont corrélées au développement des inégalités, ressenties par une partie de la population. Sur un plan global, l’ensemble des DDSP d’outre-mer ont réalisé 1 774 opérations de police (dans le cadre de contrôles administratifs, routiers, portuaires, aéroportuaires, aux frontières et dans les quartiers sensibles). 106 armes ont été saisies dans le cadre de procédures administratives et judiciaires.
 
@@ -6519,7 +6351,6 @@ Afin d’atteindre l’objectif fixé et d’améliorer l’empreinte au sol en 
 - adapte ses dispositifs et l’organisation des unités aux enjeux des territoires d’outre-mer.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### INDICATEUR DPT-2792-9135
 
@@ -6582,7 +6413,6 @@ Afin de renforcer la lutte contre l'économie souterraine et les profits illicit
 - s'appuie sur une chaîne fonctionnelle « avoirs criminels » chargée de l’animation et de la coordination dans leur captation. Elle procure aux enquêteurs un appui technique et de proximité permettant ainsi de maintenir à un haut niveau la valeur et le volume des avoirs criminels identifiés en vue de leurs saisie et confiscation.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 185 DPT -->
 
 - face à la montée de la cyber-criminalité, consolide sa réponse à travers son dispositif Cybergend, piloté par le pôle national de lutte contre les cybermenaces, via un réseau d’enquêteurs en nouvelles technologies (NTECH), de correspondants en nouvelles technologies (CNTECH) et des unités spécialisées.
 
@@ -6643,7 +6473,6 @@ Direction générale de la gendarmerie nationale (DGGN)
 Les prévisions et la cible ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats consolidés obtenus en 2020 et des réalités opérationnelles.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Afin d’orienter à la hausse les taux d’élucidation en outre-mer, la gendarmerie nationale, forte de plus de 4000 gendarmes départementaux appuyés au quotidien par 20 escadrons de gendarmerie mobile  :
 
@@ -6700,7 +6529,6 @@ Afin d’orienter à la hausse le nombre de personnes mises en cause, notamment 
 Pour maintenir à la hausse le nombre de procédures réalisées à l’encontre des trafiquants de migrants, permettant le démantèlement des filières d’immigration clandestine, la police nationale peut s’appuyer sur le travail de collecte et d’enquête de services territorialement compétents et sur les brigades mobiles de la police aux frontières. Elle dispose également de l'office anti-stupéfiants (OFAST).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 187 DPT -->
 
 Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus efficacement contre la criminalité organisée et l'économie souterraine, la police nationale renforce la dimension patrimoniale dans les procédures qu’elle conduit et ce quel qu’en soit le montant. Elle s'appuie également sur une coopération interministérielle et noue des partenariats avec des forces de sécurité de pays étrangers.
 
@@ -6735,7 +6563,6 @@ Si l’exécution de la mission de police sur la route repose en premier lieu su
 L’indicateur 4.1 « Nombre des tués » permet de mesurer l’efficacité de l'action menée par tous les acteurs de la sécurité routière en outre-mer, dont la gendarmerie nationale, pour rendre plus sûre l'utilisation des axes routiers et autoroutiers.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### INDICATEUR DPT-210-7587
 
@@ -6798,7 +6625,6 @@ En Nouvelle-Calédonie, l’alcoolisation demeure un véritable problème de san
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 189 DPT -->
 
 Précisions méthodologiques
 
@@ -6850,7 +6676,6 @@ Afin d’orienter à la baisse les accidents de la circulation routière en outr
 Pour prévenir la récidive, il est fondamental de rendre le parcours de détention dynamique et orienté vers la préparation de la sortie. Le développement des aménagements de peine et des libérations sous contrainte est un objectif majeur de l’administration pénitentiaire pour favoriser la réinsertion des personnes condamnées. La poursuite de cet objectif prend différentes formes.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Les services pénitentiaires d’insertion et de probation (SPIP) entretiennent et élargissent un réseau partenarial sur l’ensemble du territoire national pour augmenter et diversifier les structures d’accueil de placements à l’extérieur. Des moyens importants sont également mis en œuvre pour développer la détention à domicile sous surveillance électronique (ex-PSE) et augmenter le nombre de places de semi-liberté. Il s’agit à la fois d’éviter l’incarcération par le prononcé d’un aménagement d’une peine d’emprisonnement ferme avant la mise à exécution de celle-ci et de lutter contre les « sorties sèches » grâce à un dispositif de transition dans une optique de prévention de la récidive et de réinsertion sociale.
 
@@ -6886,7 +6711,6 @@ La mesure du deuxième indicateur de contexte (pourcentage de PE sous écrou dan
 La mesure du troisième indicateur de contexte (pourcentage de SL sous écrou dans le nombre total de personnes écrouées bénéficiant d’une DDSE ou PSE (selon la date considérée : mise en place du DDSE en avril 2020), d’un PE ou d’une SL) comprend au numérateur la moyenne des 12 relevés mensuels du nombre de personnes sous SL en aménagement de peine ou LSC et au dénominateur la moyenne des 12 relevés du nombre de personnes condamnées sous écrou bénéficiant d’un aménagement de peine.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 191 DPT -->
 
 La mesure du quatrième indicateur de contexte (pourcentage de personnes bénéficiant d’une sortie encadrée) comprend au numérateur le cumul du nombre de personnes bénéficiant d’une sortie encadrée sur l’année N-1, hors aménagement de peine ab initio. Les ASDOM ne sont pas incluses dans les sorties encadrées. Le dénominateur comprend le cumul du nombre de personnes libérées sur l’année N-1.
 
@@ -6921,7 +6745,6 @@ Outre l’augmentation du nombre de personnes bénéficiant d’un aménagement 
 L’augmentation de ces cibles est à mettre en corrélation avec la poursuite de la mise en œuvre de la LPJ sur les territoires qui doit permettre de poursuivre une politique volontariste et diversifiée de développement des aménagements de peine.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ## AXE 4 : AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER
 
@@ -6990,7 +6813,6 @@ En matière sanitaire et sociale, des déséquilibres persistent encore avec l�
 - un rattrapage en termes d’équipements ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 193 DPT -->
 
 - la modernisation des infrastructures ;
 
@@ -7051,7 +6873,6 @@ La finalité du programme 123 est d’améliorer les conditions de vie des popul
 L’amélioration des conditions de vie se traduit aussi par la définition d'un environnement sanitaire et social adapté.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -7078,7 +6899,6 @@ Au titre du parc privé, la LBU intervient également pour les travaux d’amél
 Ainsi, deux ans après la publication du Livre bleu outre-mer, qui traduit l’ensemble des travaux réalisés au cours des Assises des outre-mer, les CPER et la plupart des contrats de développement et de projets (hormis celui de la Nouvelle-Calédonie et de la Polynésie française dont les travaux ont été différés du fait notamment du calendrier électoral) sont remplacés par les contrats de convergence et de transformation (CCT) pour une durée de quatre ans. Ces CCT voient leur périmètre de contractualisation élargi.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 195 DPT -->
 
 En raison de l'évolution des axes du DPT, les crédits consommés sur l'axe 4 se sont élevés à 46,4 M€ en AE et 25,6 M€ en CP en 2020 dédiés uniquement aux contrats. Pour 2021, la dotation théorique annuelle s’élève à 52,7 M€ en AE et 28,4 M€ en CP, la même dotation est reconduite en 2022.
 
@@ -7105,7 +6925,6 @@ Les appels à projets conduits durant les exercices 2013 à 2020 ont confirmé l
 6,9 M€ en AE et 10,9 M€ en CP ont été consommés en 2020. 37,5 M€ en AE et 6 M€ en CP ont été ouverts en 2021. La nature des investissements ne pouvant être distinguée pour le PLF 2022, les mêmes ordres de grandeur sont reconduits au titre du PLF 2022.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### LES CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -7150,7 +6969,6 @@ Le programme a bénéficié de décrets de transferts à hauteur de 70 M€ en A
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 197 DPT -->
 
 La croissance sensible et continue entre les crédits consommés en 2020, les crédits ouverts par la loi de finances initiale pour 2021 et les crédits inscrits au projet de loi de finances 2022 a deux facteurs  : d’une'une part, l'effort financier significatif consenti en faveur du programme « accès au droit et à la justice » dans chacune des ses composantes (aide juridictionnelle, accès au droit, aide aux victimes, médiation familiale et espaces de rencontre) et d’'autre part, le remplacement de taxes affectées par des crédits budgétaires.
 
@@ -7185,7 +7003,6 @@ Guyane : onze PJ généralistes (tribunal judiciaire de Cayenne – Kourou –
 Mayotte : cinq PJ généralistes (TJ Mamoudzou – Bandrélé – PJ Pamandzi – PJ Hamiago – PJ Chirongui) et un PJ spécialisé (en centre pénitentiaire)
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 La Réunion : 25 PJ généralistes (Chaudron – Sainte-Marie – Sainte-Suzanne – La Possession – Le Port – Saint-André –Saint-Benoît –  Entre-Deux – Saint-Joseph – Saint-Leu – Saint Louis – St-Pierre Bois d’Olive – Le Tampon – Trois-Bassins – Camélias – Bras-Panon – Plaine des Palmistes –  Sainte-Rose – Salazie – la Saline – Étang-Salé –Saint-Pierre centre-ville – Grandbois – Plateau Caillou – Saint-Paul) et trois PJ spécialisés (en centre pénitentiaire).
 
@@ -7220,7 +7037,6 @@ Comme dix autres tribunaux judiciaires répartis sur le territoire national, cel
 Parmi ces victimes, on recense environ 8 400 femmes victimes de violences et des dispositifs particuliers ont été mise en place à leur bénéfice durant les confinements (permanences mobiles dont celle en Nouvelle-Calédonie, astreinte d’écoute téléphonique en Guadeloupe et à la Martinique, points d’accueil dans des centres commerciaux à la Martinique, en Guyane et à La Réunion, etc.). Le marché national relatif à la téléassistance grave danger (TGD) est mis en œuvre en Guadeloupe, à la Martinique, en Guyane et à La Réunion avec 109 terminaux déployés au 15 juin 2021 (soit une augmentation de 10 % en un an). Le programme 101 soutient des dispositifs équivalents en Polynésie française et en Nouvelle-Calédonie dans le cadre de marchés locaux. L’application App’elles est utilisée à Mayotte. Les associations d’aide aux victimes suivent aussi les victimes dont le conjoint qui s’est vu imposer un bracelet anti-rapprochement (BAR), la direction de l’administration pénitentiaire exerçant le pilotage de ce dispositif.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 199 DPT -->
 
 ### ACTIONS EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN APRÈS LE PASSAGE DE L'OURAGAN IRMA
 
@@ -7253,7 +7069,6 @@ Le dispositif d’intégration a été renforcé par les mesures arrêtées lors
 - allongement de l’entretien de début de CIR et instauration d’un entretien en fin de contrat qui permet une orientation plus fine en sortie du parcours et renforce leur individualisation.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 - Amplification dès 2019 des moyens délégués aux territoires en vue du développement d’actions visant l’insertion professionnelle : formation linguistique à visée professionnelle et actions d’accompagnement vers le service public de l’emploi. Cette priorité à l’insertion professionnelle a été réaffirmée dans le cadre des « 20 décisions pour améliorer notre politique d’immigration, d’asile et d’intégration » du 6 novembre 2019 dont la mesure 14 identifie deux axes : la reconnaissance des diplômes et des acquis de l’expérience professionnelle des étrangers et la promotion de l’activité des femmes migrantes.
 
@@ -7284,7 +7099,6 @@ L’enjeu sur les territoires est d’organiser la complémentarité des actions
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 201 DPT -->
 
 Traditionnellement les aides au logement se divisent en deux grandes catégories : les aides à la personne, d’une part, et les aides à la pierre, d’autre part. Le programme « Aide à l’accès au logement » finance les aides accordées directement ou indirectement aux personnes qui, pour de multiples raisons, rencontrent des difficultés pour accéder à un logement décent ou s’y maintenir durablement.
 
@@ -7309,7 +7123,6 @@ Les données de 2020 renseignées dans le tableau ci-dessus correspondent à l'e
 Pour 2021 et 2022, il s’agit du résultat de l’exécuté ou du prévisionnel de l’année n-1 auquel est appliquée une quote-part des mesures prises sur les aides au logement, applicable dans les DOM telles que la création du dispositif d’aide à l'accession sociale, la prise en compte contemporaine des ressources permettant le calcul des aides au logement, la mesure d’abattement sur les contrats de professionnalisation, l’instauration d’un barème foyer majoré, et enfin, en application de la loi ELAN, la mise en place sur le territoire de Saint Pierre et Miquelon des allocations de logement à compter du 1er janvier 2022.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p202-t152 pages=202 -->
 - **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
@@ -7350,7 +7163,6 @@ Pour le hors titre 2, les données budgétaires sont exprimées en euros et tous
 La ventilation des crédits (T2 et HT2) des DEETS et des ARS pour 2022 ne sera disponible qu’en début d’année 2022, après les dialogues de gestion menés avec l’ensemble des services territoriaux.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 203 DPT -->
 
 ### Les Agences régionales de santé (ARS) :
 
@@ -7391,7 +7203,6 @@ En 2021, toutes les ARS ont mis en œuvre les orientations de la loi de modernis
 Les moyens consacrés aux services déconcentrés sur le périmètre hors ARS et situés en outre-mer dans le budget 2021 (0,4 M€ en AE et en CP) sont nettement inférieurs à ceux constatés dans l’exécution 2020 (0,8 M€ en AE et en CP).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Cette diminution des crédits HT2 Hors ARS entre 2020 et 2021 s’explique :
 
@@ -7444,7 +7255,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 Le programme 129 « Coordination du travail gouvernemental » fédère les fonctions d’état-major, de stratégie et de prospective, de coordination et de soutien exercées par les services du Premier ministre, au sein d’un ensemble budgétaire rationalisé. Il intègre également le Comité d’indemnisation des victimes des essais nucléaires (CIVEN).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 205 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -7485,7 +7295,6 @@ Le Ministère des outre-mer dispose du budget des aides directes à la pierre au
 En application des dispositions de l’article R.321-22 du code de la construction et de l’habitat, l’Agence Nationale de l’Habitat (ANAH) intervient auprès des propriétaires bailleurs dans les DROM, afin de développer une offre locative privée décente et accessible aux ménages modestes. L’ANAH peut également intervenir pour des actions de traitement des copropriétés dégradées à travers les aides aux syndics de copropriétés et de prévention de la dégradation des copropriétés fragiles. Pour mener à bien des actions coordonnées sur l’amélioration du parc privé, l’ANAH subventionne également des collectivités par des aides à l’ingénierie des programmes. Par ailleurs, l’Anah intervient également dans le cadre de la distribution de MaPrimeRenov à destination des propriétaires occupants et à compter du 01 juillet 2021 pour les propriétaires bailleurs. Le programme 123 de la mission outre-mer intervient de son côté auprès des propriétaires occupants pour procéder à l’amélioration de leur propre habitation.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Les actions « Réglementation, politique technique et qualité de la construction » et « Soutien » du programme 135 contribuent à la réussite de la politique du logement outre-mer.  En particulier, des études sont financées afin de permettre une bonne prise en compte des spécificités ultramarines dans les réglementations applicables au champ de la construction. Ces crédits permettront de faire évoluer la règlementation afin d’avoir une correcte prise en compte des enjeux et des risques spécifiques auxquels sont soumis les territoires ultramarins en matière de construction.
 
@@ -7518,7 +7327,6 @@ L’EPFAM finalise son plan stratégique de développement (PSD), qui lui servir
 L’État a par ailleurs veillé à ce que le travail en cours sur le SAR intègre un travail de prospective territoriale tel que le prévoit le plan d’action pour Mayotte.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 207 DPT -->
 
 ### Plan d’urgence en faveur de la Guyane :
 
@@ -7567,7 +7375,6 @@ Par ailleurs, les 5 DROM ont été éligibles au premier appel à projets fonds 
 Les crédits indiqués en PLF 2022 correspondent, à titre provisoire, aux crédits mentionnés en PLF 2021 l’année dernière, sans possibilité de répartition par action à ce stade.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Le programme 137 « Égalité entre les femmes et les hommes » vise à impulser et coordonner les actions relatives à l’égalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale, à la promotion des droits et à la prévention et la lutte contre les violences sexistes et sexuelles. La politique de l’égalité entre les femmes et les hommes s’inscrit ainsi dans une démarche interministérielle et partenariale qui permet, sur l’ensemble des champs d’intervention du programme, de mobiliser des financements des acteurs concernés (nationaux, territoriaux et communautaires). Le programme 137 se rattache à l’axe « améliorer les conditions de vie des citoyens outre-mer » du DPT Outre-mer.
 
@@ -7604,7 +7411,6 @@ Du fait des spécificités culturelles et linguistiques de ces territoires, une 
 Le renforcement du maillage territorial des dispositifs locaux d’accès aux droits et de prise en charge des femmes victimes de violences (notamment accueils de jours, lieux d’accueil, d’écoute et d’orientation/LAEO) avec l’objectif d’une meilleure réponse aux nombreux besoins, mis en exergue par l’enquête VIRAGE.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 209 DPT -->
 
 Au titre de la prise en charge des femmes victimes de violences, le dispositif « accueil de jour » constitue un primo accueil inconditionnel, en individuel et collectif, qui permet, notamment, de préparer, d’éviter ou d’anticiper le départ du domicile pour les femmes, ou jeunes filles, victimes de violences et, le cas échéant, leurs enfants. Il intervient en complémentarité des lieux d’accueil, d’écoute et d’orientation. Leur financement a été poursuivi en 2021, pour un montant de plus de 300 000 € (donnée en cours de consolidation) dans les territoires ultramarins (soit 8 sites d’accueils de jour et 10 LAEO recensés dans 6 territoires, hors Guadeloupe où la donnée est manquante). Cette contribution sera renforcée en 2022, avec un soutien complémentaire spécifique de 500 000 €.   De même, un appui aux dispositifs de mobilité (par exemple, bons taxis) sera apporté en 2022, notamment sur les territoires d’Outre-mer où les déplacements sont un frein important à la prise en charge des victimes de violences.
 
@@ -7631,7 +7437,6 @@ Comme en 2020, l’ARCAT s’est particulièrement investi en 2021 sur les terri
 Suite à l’Appel à projets en faveur de l’égalité économique entre les femmes et les hommes lancé en 2021, 16 lauréats ont été désignés en juillet 2021 afin de valoriser des actions innovantes en matière d’autonomie et d’insertion économiques des femmes. Pour rappel, cet appel à projets prenait en compte trois dimensions fondamentales de l’émancipation économique des femmes : l’autonomie économique des femmes, l’insertion professionnelle des femmes et la promotion de la mixité. Le projet « Marraine et moi ! » fait partie des projets sélectionnés, et est porté par l’association OUDJEREBOU - la couveuse d’entreprise de Mayotte. Ce dernier déploiera des actions en 2021 et 2022 sur le territoire mahorais, en vue d’accompagner des femmes en création ou en reprise d’activité économique.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### LA CULTURE DE L’EGALITE PILIER DE LA LUTTE CONTRE LES INEGALITES FEMMES HOMMES
 
@@ -7672,7 +7477,6 @@ Le programme 137 ne dispose pas de crédits d’investissement.
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 211 DPT -->
 
 Les différences de crédits remarquées entre la LFI et l’exécution 2020, notamment en Guyane, Mayotte, Polynésie française et La Réunion dépendent des programmations annuelles qui peuvent varier sensiblement. En effet, la part des opérations d'investissement, qui ne sont pas récurrentes chaque année, dans les infrastructures, qu'elles soient faites sous maîtrise d'ouvrage de l’État ou en subventionnant d'autres maîtres d’ouvrage, est prépondérante. En l’occurrence sur SPMI et GUAD il y a une programmation forte en 2021 de ce type d’opérations pour les infrastructures portuaires.
 
@@ -7707,7 +7511,6 @@ un développement économique qui ne suffit pas à résorber un chômage endémi
 - une croissance démographique importante sur certains territoires (Guyane, Mayotte, La Réunion) qui peut provoquer un développement rapide et souvent difficilement contrôlable de l'urbanisation (Guyane, Mayotte essentiellement). Les logements insalubres représentent une part non négligeable de l'habitat dans un cadre marqué par l'existence de risques naturels (météorologiques, sismologiques, infectieux). Cette situation implique de mettre en œuvre, avec un soin tout particulier, des actions de renouvellement urbain volontaristes, bien articulées avec les actions de rénovation de l'habitat insalubre telles que prévues par la loi n° 2011-725 du 23 juin 2011, et capables de produire une offre adaptée aux particularités de la demande sociale et de la géographie, tant dans le parc existant que dans les nouveaux quartiers ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 - l’étroitesse et les clivages morphologiques des territoires insulaires, d'une part et, d'autre part, l’immensité du territoire guyanais qui posent de manière appuyée la question de la bonne articulation entre les actions de la politique de la ville et les actions d'aménagement.
 
@@ -7746,7 +7549,6 @@ Conformément aux dispositions de la loi du 21 février 2014, les décrets n° 2
 Les contrats de ville signés en 2015 pour une période de cinq ans ont été prorogés jusqu’en 2022 lors du vote par la loi de finances pour 2019.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 213 DPT -->
 
 Ces contrats de ville bénéficient de subventions de la politique de la ville, complétées par le financement de dispositifs de médiation sociale que sont les adultes relais (815 conventions depuis 2020) et les postes dits FONJEP (fonds de coopération de la jeunesse et de l’éducation populaire) pour participer au financement de postes dans des structures associatives (49 postes Outre-mer). Des crédits sont versés respectivement à l’ASP (agence de services et de paiement) et au FONJEP pour gérer les postes dédiés à ces dispositifs.
 
@@ -7779,7 +7581,6 @@ En 2022, les moyens financiers qui sont affectés au programme 147 en faveur des
 - financement des « bataillons de la prévention », dispositif qui regroupe la création de 300 nouveaux postes d’éducateurs de prévention spécialisée et le recrutement de 300 postes d’adultes-relais formés à la médiation sociale, dont 36 en outre-mer.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
@@ -7825,7 +7626,6 @@ Ainsi le P157 finance :
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 215 DPT -->
 
 - l’allocation aux adultes handicapés (AAH) des bénéficiaires résidant en outre-mer - action 12. Pour l’exécution 2020 et les crédits inscrits en LFI 2021, la répartition territoriale des crédits est la suivante :
 
@@ -7878,7 +7678,6 @@ A Mayotte, après l’extension du complément de ressources à l’AAH qui est 
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 - Le 3977, numéro national d’écoute dédié aux victimes et témoins de maltraitance envers des personnes âgées et adultes en situation de handicap, est un dispositif phare de la politique de prévention et de lutte contre la maltraitance des personnes en situation de vulnérabilité. Géré par la Fédération 3977, ce dispositif se compose d’une plateforme nationale d’écoute et un réseau territorial de centres départementaux et interdépartementaux d’écoute et d’accompagnement. La DGCS subventionne la Fédération au niveau national (nouvelle CPO 2021-2023) et alloue des crédits au fonctionnement du réseau territorial par le biais des crédits délégués aux services déconcentrés. Le montant des subventions allouées au titre de l’année 2021 pour le réseau territorial du dispositif 3977 est le suivant :
 
@@ -7913,7 +7712,6 @@ Ces crédits sont retracés au programme 743 « Pensions militaires d’invalid
 Les dépenses du programme 169 retracées dans le tableau ci-dessus au niveau de l’action 3 « Solidarités » correspondent à la politique d’action sociale conduite par l’ONAC-VG, (établissement public sous tutelle du ministère des Armées), en faveur des anciens combattants les plus démunis dans les collectivités d’outre-mer. Elles comprennent également les moyens de fonctionnement et la masse salariale des services rattachés à l’ONAC-VG.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 217 DPT -->
 
 ### Action 8 « Liens armée-jeunesse :
 
@@ -7944,7 +7742,6 @@ Le montant indiqué est la somme des crédits prévus pour des manifestations m
 - Enfin, en Nouvelle-Calédonie, le 80ème anniversaire et l’année de Gaulle ont également été des temps mémoriels forts avec la réalisation d’une exposition sur le ralliement de la Nouvelle-Calédonie à la France Libre. À noter qu’au mois d’octobre, la Nouvelle-Calédonie a expérimenté pour quelques milliers de jeunes le séjour de cohésion du SNU, avec une mobilisation forte des ressources pédagogiques et humaines du service de l’ONAC-VG (à budget constant).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### LFI 2021
 
@@ -7977,7 +7774,6 @@ La politique d’hébergement et d’accès au logement des personnes sans abri 
 [^1]: [1] Descendant d’esclaves ayant fui les plantations du Suriname.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 219 DPT -->
 
 Fondée sur les principes d’égalité de traitement, d’inconditionnalité de l’accueil et de continuité de la prise en charge, cette politique vise à :
 
@@ -8014,7 +7810,6 @@ Dans le cadre du Service public de la rue au logement, le Gouvernement a lancé 
 Plus précisément, ces orientations et actions se mettent en œuvre dans les territoires ultra-marins en s’adaptant aux spécificités territoriales, dont : une population jeune précaire, un parc de logements sociaux faible ou très faible, un taux d’équipement en hébergement en dessous de la moyenne nationale.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 La situation sur chacun des territoires est la suivante :
 
@@ -8027,7 +7822,6 @@ Mayotte : au 1er juin 2021, le département compte 200 places d’hébergement f
 Guadeloupe : au 1erjuin 2021, le département compte 219 places d’hébergement financées sur le programme 177. La demande en logements sociaux reste très forte malgré un taux de 80 logements sociaux pour mille habitants supérieur à la moyenne en métropole (71). Le département va bénéficier d’un renfort d’un ETP pour sa CCAPEX dans le cadre de la prévention des expulsions locatives.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 221 DPT -->
 
 d’ACT « Un chez-soi d’abord » qui permet l’accès direct au logement avec accompagnement de personnes sans abri souffrant d’un trouble psychique sévère, soutien au Conseil départemental de la Réunion comme « Territoire de mise en œuvre accélérée du Logement d’abord » depuis 2021, renfort d’un ETP pour la CCAPEX et création d’une équipe mobile de prévention des expulsions locatives, sélection d’un projet dans le cadre de l’AMI « Projets d’accompagnement de personnes en situation de grande marginalité ». Enfin, dans le cadre du plan France Relance, plusieurs projets d’investissement sont financés sur le champ d’intervention du programme 177 : réhabilitation de cinq CHRS et de 4 accueils de jour à la Réunion.
 
@@ -8058,7 +7852,6 @@ L’action du programme contribuant à la politique transversale outre-mer est l
 - Les « soins urgents » : Les soins « dont l’absence mettrait en jeu le pronostic vital ou pourrait conduire à une altération grave et durable de l’état de santé », dispensés aux patients étrangers qui résident en France en situation irrégulière sans pouvoir bénéficier de l’AME et aux demandeurs d'asile majeurs pendant le délai de carence de 3 mois avant leur affiliation au régime général d’assurance maladie, sont pris en charge au titre des « soins urgents » (art. L 254-1 du code de l’action sociale et des familles). Le financement de ce dispositif est assuré par l’assurance maladie et fait l’objet d’une prise en charge forfaitaire par l’État ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 - Les autres dispositifs : sont également pris en charge par l’État (4ème et 5ème alinéas de l’article L. 2511 du code de l’action sociale et des familles) :
 
@@ -8090,7 +7883,6 @@ Par département, l’exécution des crédits budgétaires 2020 se décline de l
 Le nombre de bénéficiaires de l’AME en Outre-mer a augmenté de 13 % par rapport à 2019 et s’élève à 43 154 au 31 décembre 2020, soit 11 % des bénéficiaires totaux. La Guyane concentre sur son territoire 91 % des bénéficiaires d’Outre-mer.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 223 DPT -->
 
 La dépense d’AME de droit commun dans les quatre départements d’Outre-mer où elle est applicable représente également 11 % de la dépense France entière en 2020. Le montant des dépenses exécutées sur le premier trimestre de l’année 2021 s’élève à 22,4 M€ en OM dont 67 % relèvent des prestations hospitalières (56% France entière).
 
@@ -8125,7 +7917,6 @@ Ces contrôles sont renforcés dans le cadre du projet de centralisation du trai
 En outre, le dispositif des « soins urgents » a été ajusté afin de faciliter la prise en charge sanitaire de toutes les personnes ne disposant pas de droits ouverts ni à l’AME ni à la protection universelle maladie. Les établissements de santé ont pu facturer des soins urgents sans avoir à obtenir au préalable un justificatif de refus d’AME. Par ailleurs, la prise en charge des soins urgents a été étendue aux frais de transport des personnes concernées, notamment les trajets à destination ou en provenance des centres d’hébergement COVID.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 L’évaluation de l’impact de ces mesures exceptionnelles, ainsi que l’impact de la crise sur le recours aux soins (AME et soins urgents) est un exercice particulièrement délicat et ne fait pas l’objet d’une analyse spécifique ciblée sur les départements d’outre-mer.
 
@@ -8170,7 +7961,6 @@ Il poursuit notamment les finalités générales suivantes :
 De même, les crédits inscrits dans le programme 204 ne sont mobilisés ni dans les contrats de convergence et de transformation, ni pour financer les actions prévues dans le « Livre bleu des outre-mer », ni en matière d’investissement, quel que soit le territoire ultramarin considéré.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 225 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -8195,7 +7985,6 @@ Les dispositifs d’intervention en outre-mer ont été, en 2021 comme en 2020, 
 Les principaux enjeux de santé publique communs aux territoires ultramarins par comparaison avec ceux de la métropole relèvent d’une surmortalité infantile et périnatale, de problèmes subtropicaux tels que ceux engendrés par les maladies transmissibles, des pathologies génétiques spécifiques (drépanocytose), de la montée récente des pathologies chroniques et des risques dus aux facteurs environnementaux (pollution par le mercure en Guyane, par les pesticides aux Antilles…). Leur ampleur est presque constamment majorée par les conditions de vie, la précarité et les difficultés d’accès aux soins qui caractérisent une part importante de la population.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 La stratégie nationale de santé de 2018 comporte en sus des mesures communes, un volet spécifique outre-mer, la stratégie de santé sexuelle de 2017 et plusieurs plans nationaux de santé publique prennent également en compte de manière spécifique ces collectivités et sont en partie financés sur le programme 204 :
 
@@ -8230,7 +8019,6 @@ Sur le premier triennal 2014-2017 du plan chlordécone 3,3 M€ étaient prévus
 Le ministère chargé de la santé participe directement ou indirectement au financement de plusieurs actions du plan chlordécone (budget propre, agences sous tutelle et programme des interventions territoriales de l'État - PITE). En 2020, le MSS a financé les actions sur la chlordécone à hauteur de 1,05 M€ (PITE et hors PITE/programme 204
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 227 DPT -->
 
 - 820 000 € en 2019). Les financements propres du MSS pour les années 2019 et 2020 ainsi que les prévisions pour 2021 sont les suivants :
 
@@ -8270,7 +8058,6 @@ Le montant de 45 M€ correspond aux crédits d’investissement qui ont été i
 Une subvention complémentaire de 1 322 449 € a été attribuée en 2020 à l’agence de santé de Wallis et Futuna afin de faire face aux dépenses supplémentaires liées à la crise sanitaire du COVID. Des crédits d’un montant de 1,3 M€, issus du fonds de concours du programme 204 dédié aux dépenses liées à la crise sanitaire (« Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins »), ont été versés en 2020 à l’Agence de Santé de Wallis-et-Futuna pour lui permettre de faire face aux dépenses supplémentaires liées à la gestion sanitaire du COVID-19. Ces crédits ont permis notamment l’achat d’équipements, matériels médicaux et produits de santé liés à la gestion de crise mais aussi de financer le rapatriement et la mise en quarantaine des ressortissants des îles de Wallis et Futuna de retour sur le territoire.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
@@ -8301,7 +8088,6 @@ Ces actions sont conduites sur la base d’une évaluation scientifique des risq
 Les actions du programme 206 qui contribuent à la politique transversale de l’outre-mer relèvent de l’axe 4 qui vise à améliorer les conditions de vie des citoyens outre-mer, à savoir la prévention et la gestion des risques inhérents à la production végétale (action n°01), la lutte contre les maladies animales et la protection des animaux (action n°02), la prévention et la gestion des risques sanitaires liés aux denrées alimentaires (action n°03), la mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation (action n°06) et enfin la qualité de l’alimentation et l’offre alimentaire (action n°08).
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 229 DPT -->
 
 L’agriculture des régions d’outre-mer est assujettie à des contraintes spécifiques pour assurer la qualité sanitaire des productions agricoles. Par exemple, la contamination d’une partie des terres agricoles en Guadeloupe et à la Martinique par la chlordécone, produit pesticide interdit depuis 1993, a nécessité la mise en place de mesures particulières, concernant notamment la reconversion de ces terres, la fixation de limites maximales de résidus dans les aliments dans un souci de protection de la santé publique, ou encore, la mise en place de programmes de recherches spécifiques.
 
@@ -8326,7 +8112,6 @@ Par ailleurs, les dispositifs liés à la qualité de l’alimentation sont nota
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Les crédits indiqués en PLF 2022 correspondent, à titre provisoire, aux crédits mentionnés en LFI 2021, sans possibilité de répartition par action à ce stade.
 
@@ -8359,7 +8144,6 @@ Le dispositif a été étendu et adapté à Mayotte au 1er juillet 2016 par l’
 La revalorisation exceptionnelle du bonus individuel de la prime d’activité est intervenue par le décret n°2019-71 du 4 février 2019 relatif à la revalorisation exceptionnelle de la prime d’activité à Mayotte.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 231 DPT -->
 
 Le montant maximal du bonus est ainsi revalorisé de 90 euros, comme en métropole (ce montant correspond exceptionnellement à l’intégralité de la revalorisation appliquée en métropole et non à 50% de celle-ci comme appliqué habituellement). Il passe de 35,25 euros à 125,25 euros en 2019. En application de la revalorisation annuelle du montant forfaitaire de la prime, effective à compter du 1er avril 2020, son montant est de 125,62 euros.
 
@@ -8392,7 +8176,6 @@ Le FEAD, complété des crédits REACT-EU, intervient pour 2021 en Guadeloupe (3
 En Guyane, seuls les crédits État sont mobilisés pour financer l’aide alimentaire car les conditions locales ne permettant pas de garantir pleinement le respect des lignes directrices du FEAD. De ce fait les risques de non remboursement des dépenses par l’Union européenne sont élevés.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 En complément de ces dispositifs européens qui reposent sur un principe de gratuité de distribution des denrées achetées par le FEAD, le gouvernement poursuit les financements sur les crédits nationaux en faveur des épiceries sociales (CNES) et le soutien aux associations locales et aux têtes de réseau au plan national.
 
@@ -8419,7 +8202,6 @@ Le dispositif de protection juridique des majeurs vise à garantir aux adultes v
 En 2020, les crédits de paiement pour les dispositifs de protection des majeurs délégués aux territoires ultramarins (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, Saint-Pierre et Miquelon et la Polynésie Française) s’élèvent à 15,26 M€. Les crédits inscrits en LFI 2021 délégués au 20/6/21 s’élèvent à 14,03 M€.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 233 DPT -->
 
 #### Action 17 Protection et accompagnement des enfants, des jeunes et des familles vulnérables : ≪ ≫
 
@@ -8454,7 +8236,6 @@ L’aide exceptionnelle de mai a représenté un coût de près de 70 M€ en ou
 En remarque préalable, le programme 345 n'a pas d'action spécifique outre-mer mais une action relative à la péréquation tarifaire dans les zones non interconnectées au réseau métropolitain, qui intègrent également d’autres territoires comme la Corse et les îles bretonnes. Les montants repris ici ne recouvrent ainsi pas exactement ceux présentés dans le projet annuel de performances du programme 345. Les crédits inscrits en loi de finances initiale sont établis à partir des délibérations de la Commission de régulation de l’énergie, publiée en juillet de l’année précédente.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 Le programme 345 " service public de l'énergie " est rattaché à la mission Écologie, développement et mobilité durables., Depuis 2021, suite à la suppression du CAS Transition énergétique, le périmètre du programme 345 est recentré sur les charges de service public de l’énergie évaluées par la CRE.
 
@@ -8501,7 +8282,6 @@ Les dépenses portées par le programme sont des dépenses d’intervention (tit
 La péréquation tarifaire permet aux consommateurs des zones non interconnectées (ZNI) de bénéficier de prix de l’électricité comparables à ceux applicables en métropole continentale alors même que les coûts de production de l’électricité dans ces zones sont sensiblement supérieurs à ceux de la métropole. Il en résulte pour les opérateurs historiques, EDF Systèmes énergétiques insulaires (EDF SEI), Électricité de Mayotte (EDM) et Électricité et Eau de Wallis-et-Futuna (EEWF), des surcoûts qui doivent faire l’objet d’une compensation par l’État.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 235 DPT -->
 
 Plus précisément, les charges liées à la production d’électricité dans les ZNI et compensées par cette action sont constituées :
 
@@ -8522,7 +8302,6 @@ Il n’y a pas d’opérateurs de l’État rattachés au programme au sens de l
 [^1]: [1] https://www.cre.fr/Documents/Deliberations/Decision/evaluation-cspe-2021
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -8564,7 +8343,6 @@ N1 = Nombre de demandeurs de logement social à la fin de l’année n (hors de
 N2 = Nombre de relogements de demandeurs au cours de l’année n (hors mutations internes et dont la demande est active, non radiée).
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 237 DPT -->
 
 Sous-indicateur 1.1.2 « Taux de mobilité dans le parc social » : l’indicateur est calculé pour les départements d’outre-mer (Guadeloupe, Martinique, Guyane, Réunion) hors Mayotte. Il mesure le taux de mobilité dans le parc social.
 
@@ -8617,7 +8395,6 @@ Source des données :    Les données sont fournies à la DGALN par l’Anah à 
 Mode de calcul : N1/N2
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 N1 : nombre de logements subventionnés par l'Anah en faveur de la lutte contre l’habitat indigne
 
@@ -8658,7 +8435,6 @@ Il serait possible d’arriver à un engagement de 43 dossiers PB aidés dans le
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 239 DPT -->
 
 Précisions méthodologiques
 
@@ -8689,7 +8465,6 @@ La stratégie décennale de lutte contre le cancer a également inscrit une moda
 Le contexte sanitaire actuel incite à la prudence pour les prévisions 2021 ; une amélioration du taux de participation au dépistage organisé du cancer colorectale (DOCCR) pourrait être envisagée sur 2022 (proposition d’une prévision à 46%) grâce à la mise en place de la commande en ligne.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### INDICATEUR DPT-1797-8574
 
@@ -8729,7 +8504,6 @@ Afin de renforcer le réflexe de vaccination, il convient également d’amélio
 - simplifier le parcours vaccinal : généralisation de la vaccination par les pharmaciens volontaires.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 241 DPT -->
 
 ### OBJECTIF DPT-1572
 
@@ -8772,7 +8546,6 @@ Un deuxième sous indicateur mesure le taux de conformité des prestations lingu
 S’agissant du second indicateur, la loi pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie du 10 septembre 2018 renforce ce parcours, notamment par la mise en place d’un conseil en orientation professionnelle et un accompagnement destiné à favoriser l’insertion professionnelle de l’étranger, en association avec le service public de l’emploi. Pour 2020, l’objectif est que les signataires du CIR ayant souhaité bénéficier d’une orientation professionnelle et d’un accompagnement vers l’emploi aient pu être effectivement pris en charge par le service public de l’emploi, sans rupture de parcours.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2022 -->
 
 ### INDICATEUR DPT-1572-3549
 
@@ -8831,7 +8604,6 @@ Mode de calcul : Cumul des valeurs de chacun des sous-indicateurs depuis 2020, 
 Les mesures mises en œuvre dans le cadre de l’action 10 – fonds interministériel pour la transformation de la Guyane visent à résorber les écarts de développement en matière économique, sociale, sanitaire, de protection et de valorisation environnementale constatés avec l’Hexagone. L’amélioration des équipements pour répondre aux besoins des guyanais est appréciée sur 2 thématiques – éducation et culture – à l’aide de sous indicateurs qui permettront de mesurer l’impact de l’action sur la population en terme de nombre de bénéficiaires.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 243 DPT -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8842,7 +8614,6 @@ En 2021, 2113 élèves devraient bénéficier de nouveaux équipements.
 Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs ont déjà ouvert leurs portes au public : Totem la canopée des sciences (08/11/2020, objectif 2200 visites/an), la régie de quartier des Ames claires (22/12/2020, objectif 3000 visites/an), Guyane Art Factory (16/03/2021, objectif 2500 visites/an) et CIAP Saint Laurent du Maroni (08/06/2021, objectif 4000 visites/an). 3 autres projets sont en cours : Contain’Art au lycée de Mana (objectif 2500 visites/an), inter’actions CAF- Trois Sauts (objectif 3000 visites/an) et inter’actions CAF-Cayodé (objectif 1500 visites/an).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 ## AXE 5 : PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS
 
@@ -8897,7 +8668,6 @@ Aussi, treize programmes relevant de six missions contribuent à ce cinquième a
 \6. Financement des aides aux collectivités pour l'électrification rurale (FACE).
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 245 DPT -->
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -8938,7 +8708,6 @@ Cette action vise à contribuer au développement économique et social des terr
 La LFI 2021 prévoit 33,7 M€ en AE et  20,9 M€ en CP. Au titre du PLF 2022, les montants prévus s'élèvent à 39,7 M€ en AE et 27,1 M€ en CP.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 L'action n°8 « Fonds exceptionnel d’investissement » (FEI) : l'objectif de ce dispositif du est d’apporter une aide financière de l’État aux personnes publiques qui réalisent dans les départements et collectivités d’outre-mer des investissements portant sur des équipements publics collectifs, lorsque ces investissements participent de manière déterminante au développement économique, social, environnemental et énergétique local en complément des opérations arrêtées dans le cadre des contrats de projets et de développement. 18,6 M€ en AE et 20,9 M€ en CP ont été consacrés à la transition écologique en 2020. 22,6 M€ en AE et 8,3 M€ sont programmés pour 2021.
 
@@ -8973,7 +8742,6 @@ Celles-ci, dotées d’une enveloppe pluriannuelle de 159,5 M€ sur la durée d
 - les opérations sur tous les territoires au profit des réseaux d'assainissement et d'eau potable.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 247 DPT -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -9014,7 +8782,6 @@ La contractualisation a permis la réalisation de projets structurants pour les 
 En matière de politique d’aménagement numérique, d’interventions économiques et de renforcement des petites et moyennes villes : À titre d’exemple peuvent être cités pour l’année 2020 le projet aux Trois-Ilets en Martinique de création de deux espaces à vocation économique ou encore l’aménagement paysager sur la zone d’activité commerciale Sans Souci à La Réunion.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 Les crédits des CCT et CPER concernent les actions relatives aux territoires ruraux et au développement des services au public. À titre d’exemple peuvent être cités pour l’année 2020 le soutien en investissement d’une structure France Services dans la commune de Saint-Pierre à La Réunion et le soutien au fonctionnement des tiers-lieux de Guadeloupe ou encore la valorisation de l’éco-tourisme à La Réunion.
 
@@ -9053,7 +8820,6 @@ Les crédits du programme 112 contractualisés dans le cadre des CCT s’élève
 L’exécution en 2020 sur l’ensemble des CCT est de 3,7 millions d’euros en AE et 1,9 millions d’euros en CP.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 249 DPT -->
 
 À noter que dans le cadre de la loi de finances pour 2020, les crédits relatifs au CCT de la Guyane ont été transférés vers l’action 10 « fonds interministériel pour la transformation de la Guyane » du programme 162 « Intervention territoriales de l’État » Ainsi, le programme 112 n’engage plus sur le CCT de la Guyane.
 
@@ -9086,7 +8852,6 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 ### PROGRAMME 113 « PAYSAGES, EAU ET BIODIVERSITÉ »
 
@@ -9126,7 +8891,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T3,
 ### L’action 1 « Sites, paysages, publicité » comporte plusieurs volets :
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 251 DPT -->
 
 - Un volet protection, qui vise, d’une part, à engager de façon effective le processus de classement des sites majeurs restant à classer et, d’autre part, à mettre en cohérence le réseau des sites inscrits. Au 31/12/2018, on compte 16 sites classés ultra-marins, pour un total de 28 000 hectares, et 30 sites inscrits, pour un total de 59 000 hectares ;
 
@@ -9159,7 +8923,6 @@ Enfin, conformément aux dispositions de la loi n°2017-256 du 28 février 2017 
 Ces derniers ont vocation à regrouper l'ensemble des engagements partagés entre l’État et les collectivités territoriales en outre-mer (COM incluses) au projet d'une stratégie partagée de développement de ces territoires.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 La première période de programmation de ces contrats (qui se substituent aux CPER en outre-mer) doit débuter en 2019 et s'achever à la fin du quinquennat en 2022.
 
@@ -9200,7 +8963,6 @@ Le livre bleu des Outre-mer, issu des travaux des assises de l’outre-mer et pr
 Les mesures emblématiques du livre bleu sont :
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 253 DPT -->
 
 - Création de réserves naturelles : décret de création de la RNN des forêts de Mayotte signé le 3 mai 2021, extension de la RNN de la Caravelle en Martinique en fin de consultation, décret de la RNN des Glorieuses dans les TAAF signé le 8 juin 2021 ;
 
@@ -9241,7 +9003,6 @@ Le Conservatoire du littoral est associé à certaines opérations de renouvelle
 Par ailleurs, le Conservatoire a engagé depuis 2017 un programme de conservation et de valorisation écotouristique de l’îlot M’Tsamboro et mis en place un gestionnaire pour ce site. Ces actions contribuent à assurer une présence dissuasive plus importante sur cet ilot qui se trouve être un lieu important de débarquement de migrants en provenance des Comores.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 ### SUIVI DES CREDITS LIES AU PLAN DE RELANCE
 
@@ -9292,7 +9053,6 @@ Sur une enveloppe de 19M€, 5,2 M€ ont été alloués aux 3 parcs nationaux u
 ### Réunion :
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 255 DPT -->
 
 - Plaine des Palmistes - Projet de restauration et d'aménagement pour un accès au public de 5 ha de terrains naturels jouxtant la Maison du Parc, parcours de connaissance, réhabilitation de parcelles arborées, mise en découverte de l'écosystème "bois de couleurs des Hauts" - Création d'une nouvelle centralité en reliant le centre bourg de la Plaine des Palmistes, la maison du Parc et le Domaine des Tourelles
 
@@ -9323,7 +9083,6 @@ Le parc national de la Guadeloupe a voté un plan d’aide à la reprise économ
 - accompagnement d’associations de paysans dans la transition agroécologique et la transition des systèmes alimentaires, 28 000 €. Cela concerne « l’amélioration des capacités de production dans le respect de la biodiversité – 28.000,00 € ».
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 ### OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -9362,7 +9121,6 @@ Ces actions seront poursuivies en 2021/2022, le cas échéant dans le cadre du p
 - Aménagement de tronçons du sentier littoral à Saint-Martin, Mayotte, La Réunion et en Guadeloupe.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 257 DPT -->
 
 - Parcs nationaux ultramarins
 
@@ -9385,7 +9143,6 @@ Parc amazonien de Guyane (PAG) : sensibilisation de porteurs de projets aux mét
 Parc national de la Réunion (PNRun) : mise en œuvre du projet « portes et chemins de découverte du parc national » (création d’itinéraires pédestres sur la ville de St Joseph), lancement de chantiers participatifs sur l’ensemble du territoire pour impliquer la population (chantier participatif des Makes dans les hauteurs de Saint-Louis), lancement de la nouvelle stratégie éducative du parc national (développement d’outils éducatifs destinés à être diffusés auprès des publics cibles et déploiement d’un réseau de partenaires-relais), programmes d’animations du grand public (expositions temporaires d’artistes, ateliers ludiques, circuits de découverte patrimoniale de la plaine des Palmistes, journées européennes du patrimoine).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 ### 5.Piloter la politique du parc national : 798 562 € en CP en 2020 (1 123 874 € en 2019 soit - 325K€).
 
@@ -9420,7 +9177,6 @@ Les crédits du programme 162 - interventions territoriales de l’État - relev
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 259 DPT -->
 
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
@@ -9477,7 +9233,6 @@ Pour l’axe 5 : cohésion sociale et employabilité (0,7 M€ d’AE et 0,5 
 L’action 12 – service d’incendie et de secours de Wallis-et-Futuna porte le financement de l’établissement public consacré à la sécurité civile, en l’attente de la révision du statut qui attribuera cette compétence à l’assemblée territoriale.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 LE LIVRE BLEU OUTRE MER / INVESTISSEMENT ET INTERVENTIONS EN OUTRE-MER
 
@@ -9522,7 +9277,6 @@ Au titre du volet développement du réseau routier national du CCT, il s’agit
 Au titre du volet infrastructures portuaires du grand port maritime du CCT, il s’agit de 6M€ pour la création d’un poste de contrôle frontalier afin de favoriser les circuits courts en transport maritime, pour structurer l’axe Est-Ouest et viabiliser le domaine portuaire afin de favoriser l’implantation d’installations de recyclage et de valorisation des déchets sur le port, et pour l’éclairage LED du port.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 261 DPT -->
 
 OPERATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
@@ -9557,7 +9311,6 @@ En 2019 et 2020, pour améliorer encore le suivi du financement accordé à l’
 Les crédits indiqués ci-dessous ont un caractère indicatif.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 <!-- tableau id=p262-t126 pages=262 -->
 | Numéro et intitulé du programme ou de l’action | Exécution 2020 › Autorisations d’engagement | Exécution 2020 › Crédits de paiement | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
@@ -9607,7 +9360,6 @@ Pour l’AFITF, la principale opération concernée en 2020 et 2021 est la « N
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 263 DPT -->
 
 Le premier poste de dépense du P203 à destination de l’outre-mer est celui de l’entretien et du développement des routes (actions 01 et 04). Il est prévu à ce stade en 2021 37,6 M€ de CP en 2021, soit 47 % de ces dépenses, avec notamment 21,3 M€ pour la Guyane et 14,2 M€ pour Mayotte.
 
@@ -9644,7 +9396,6 @@ Ces financements, mis en œuvre par le P203 (abondé pour l’occasion par le P1
 - 1,1 M€ pour l’exploitation d’un vol tous les 10 jours entre Paris et Papeete, dans le cadre d’une DSP provisoire mise en place du 6 avril au 28 juin 2020 ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 - 2,2 M€ pour la mise en place d’un pont aérien entre La Réunion et Mayotte, à raison de deux ou trois vols par semaine dans le cadre d’un contrat d’affrètement du 3 avril au 26 juillet 2020 puis dans celui d’une DSP provisoire du 27 juillet au 30 août 2020 ;
 
@@ -9682,7 +9433,6 @@ Les variations pluriannuelles des crédits entre la LFI 2020 et la LFI 2021 s'ex
 Le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » a pour vocation d’être au service des politiques publiques mises en œuvre par le pôle ministériel regroupant le ministère de la transition écologique, le ministère de la mer et le ministère de la cohésion du territoire et des relations avec les collectivités territoriales.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 265 DPT -->
 
 A ce titre, le programme 217 s’inscrit dans les axes stratégiques suivants :
 
@@ -9735,7 +9485,6 @@ Avec le transfert des moyens de fonctionnement courant sur le programme 354, le 
 Les seuls opérateurs rattachés au programme 217 (ENPC et ENTPE) ne développent pas de dispositifs particuliers pour les services d’outre-mer.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 <!-- tableau id=p266-t152 pages=266 -->
 - **Titre** : P343 PLAN FRANCE TRÈS HAUT DÉBIT
@@ -9764,7 +9513,6 @@ Le soutien de l’État au Plan France THD s’appuie sur trois leviers financie
 Il est à noter que le programme 343 « Plan France THD » ne finance que les Réseaux d’initiative publique (RIP). Par conséquent, tous les autres dispositifs gouvernementaux (les appels à projets « Continuité territoriale numérique » qui concerne l’Outre-mer, « Cohésion Numérique des territoires », ceux liés à la couverture mobile, etc.) sont financés par l’action 01 du FSN. Par souci d’exhaustivité, les autres dispositifs font néanmoins l’objet d’une présentation ci-après.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 267 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -9787,7 +9535,6 @@ Dans le cadre de l’objectif du bon haut débit pour tous, l’État a mis en p
 Les territoires de Saint-Barthélemy et Saint-Pierre-et-Miquelon font partie du dispositif, en mai 2021 aucun opérateur n’a soumis de demande de labélisation.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 Ce dispositif a fait l’objet d’une prolongation jusqu’au 31 décembre 2021.
 
@@ -9810,7 +9557,6 @@ Sur Saint-Martin, la présence de réseaux de très haut débit et les nombreuse
 Les opérateurs s’étant déclarés prêts à déployer sur ressources propres leurs réseaux de fibre optique jusqu’à l’abonné partout où du génie civil souterrain serait accessible, un accompagnement financier de l’État pour la reconstruction du génie civil, qui permettra un déploiement de fibre souterrain par les opérateurs privés, a été annoncé dans le cadre du Livre Bleu Outre-mer en juin 2018 pour un montant maximum de 5 millions d’euros. Les crédits ont été transférés à la DGOM en vue du financement du projet consolidé.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 269 DPT -->
 
 - Les actions « post Irma » en faveur de Saint-Barthélemy dans le cadre de l’appel à projets « France très haut débit - réseaux d’initiative publique »
 
@@ -9843,7 +9589,6 @@ L’Agence Nationale de la Cohésion du Territoire (ANCT), au travers de la Dire
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 ### COMPTE D'AFFECTATION SPECIAL FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L’ELECTRIFICATION RURALE
 
@@ -9878,7 +9623,6 @@ Le CAS Facé – Programme spécial 794, se décline en sous-programmes. Le prog
 Le CAS Facé est géré par la Mission pour le Financement de l’Electrification Rurale (MFER) de la DGEC du Ministère de la Transition Ecologique.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 271 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -9920,7 +9664,6 @@ b) Actions « post IRMA »
 Le programme principal 793 est seul à intervenir sur ces opérations.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 ### SUIVI DES CREDITS LIES AU PLAN DE RELANCE
 
@@ -9937,7 +9680,6 @@ Les collectivités peuvent sur certains sous-programmes modifier la teneur des o
 Elles peuvent prétendre avant toute dépense à disposer d’une avance de 20% du montant de la subvention allouée.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 273 DPT -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -9989,7 +9731,6 @@ N1 = nombre de projets ayant été initié (un projet est initié dès lors qu'u
 N2 = nombre de projets initialement prévu sur les CCT
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Outre-mer DPT PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -10038,7 +9779,6 @@ L’augmentation du taux de non-conformité dans le cadre des plans de contrôle
 A l’inverse, les plans de surveillance, pris en compte ici, concernent l’ensemble des denrées alimentaires produites ou mises sur le marché. Ils peuvent cependant être orientés sur une région susceptible de produire des aliments contaminés, les plans de surveillance ayant aussi pour objectif d’identifier les facteurs de risque de contamination et les mesures de prévention adaptées. Une baisse du taux de non-conformité traduira donc a priori une diminution du risque de mise sur le marché d’aliments fortement contributeurs de l’exposition des populations, ce qui correspond à l’objectif de l’action.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR UN AMÉNAGEMENT DURABLE ET LA TRANSITION ÉCOLOGIQUE DES TERRITOIRES ULTRAMARINS Outre-mer 275 DPT -->
 
 Les valeurs cibles diffèrent selon le type d’aliment considéré, compte tenu de sensibilités différentes des denrées à la contamination des sols et des eaux par la chlordécone, et au vu de l’évolution des connaissances sur la migration de la molécule de chlordécone dans les organismes vivants. Les plans de surveillance ont notamment été recentrés, depuis 2017, sur les denrées les plus susceptibles d’être contaminées (légumes racines et cives ; espèces côtières pour la production halieutique) afin d’exclure les produits et espèces que l’on sait ne pas accumuler la molécule de chlordécone (agrumes, tomates, bananes, etc.; grands pélagiques).
 
@@ -10055,7 +9795,6 @@ La prévision de non-conformité pour les denrées d’origine animale est revue
 Les résultats observés pour la production halieutique sont plus fluctuants et doivent être interprétés avec prudence, compte tenu du grand nombre et de la forte hétérogénéité des espèces et des zones de pêche. Les résultats de cet indicateur ne peuvent donc être analysés que sur le long terme. Le renforcement des contrôles et la structuration du secteur de la pêche, avec l’entrée en vigueur prochainement de macarons permettant une meilleure identification des professionnels et la traçabilité de leurs produits, devraient permettre une amélioration progressive.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 ## AXE 6 : VALORISER LES ATOUTS DES OUTRE-MER
 
@@ -10112,7 +9851,6 @@ Face à ces risques, l’État et les collectivités mettent à disposition leur
 Ces investissements en matière de transition énergétique symbolisent la prise de conscience collective de ces enjeux. Ces atouts naturels et historiques prédisposent les outre-mer à devenir des territoires d’excellence en matière d’innovation et de recherche énergétique.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 277 DPT -->
 
 Dans le domaine de la culture, le ministère de la culture a pour mission fondamentale de favoriser l’accès des citoyens à la culture, en s’attachant notamment à développer l’éducation artistique et culturelle, à encourager les pratiques et à mener des politiques ciblées tant à l’égard de catégories de publics spécifiques que dans les zones défavorisées, dont les habitants sont éloignés de l'offre culturelle pour des raisons géographiques, économiques ou sociales.
 
@@ -10143,7 +9881,6 @@ Aussi, quinze programmes relevant de dix missions contribuent à ce sixième axe
 \8. Action extérieure de l'État.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -10192,7 +9929,6 @@ L'action n°7 « Insertion économique et coopération régionale » vise à f
 - à développer les échanges avec leurs voisins.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 279 DPT -->
 
 Les montants engagés sur cette action sont de 0,5 M€ en AE et 0,4 M€ en CP. la LFI pour 2021 prévoit 1 M€ en AE=CP. Le montant programmé en 2022 est identique.
 
@@ -10225,7 +9961,6 @@ Les montants territorialisés pour le titre 2 sont calculés en multipliant le n
 Les crédits non répartis correspondent pour le T6 à diverses contributions régionales (océan indien / caraïbes et pacifique) difficiles à territorialiser de façon précise.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Le programme 105 « Action de la France en Europe et dans le monde » rassemble l’ensemble des moyens dévolus au ministère de l’Europe et des Affaires étrangères (MEAE) pour conduire la politique étrangère de la France, à l’exception des crédits consacrés spécifiquement à la Direction des Français à l’étranger (DFAE) et la Direction générale de la mondialisation, du développement et des partenariats (DGM).
 
@@ -10250,7 +9985,6 @@ Par ailleurs, la France est engagée dans la lutte contre les menaces transfront
 Enfin, la France dispose en Nouvelle-Calédonie d’une représentation permanente auprès de la Communauté du Pacifique dont le rôle est d’assurer la mise en place d’une relation renforcée entre la France et cette organisation, ainsi qu’avec les États insulaires du Pacifique qui en sont membres.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 281 DPT -->
 
 - ACTIONS ET DEPENSES CONTRIBUANT A LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -10283,7 +10017,6 @@ Les crédits du programme 131 concourant à la politique transversale de l’Ét
 En fonctionnement, ces crédits permettent notamment de soutenir financièrement les lieux labellisés lorsqu’ils existent, ou bien les autres lieux non labellisés (ex : les scènes conventionnées d’intérêt national ou les tiers-lieux), ainsi que les équipes artistiques du spectacle vivant ou les artistes plasticiens, ou bien encore les festivals ou les résidences d’artistes.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Les crédits d’investissement permettent de participer à la rénovation ou à la qualification de lieux destinés à la création et à la diffusion des œuvres, ou de soutenir des initiatives favorisant l’itinérance dans des territoires qui souvent ne disposent pas de lieux fixes, et aller ainsi à la rencontre des populations les plus éloignées de l’offre.
 
@@ -10318,7 +10051,6 @@ En 2021, les principales opérations d’investissement envisagées au titre du 
 - En Guadeloupe, actions envisagées pour déployer l’attractivité du Macte (401 000 € en AE en CP).
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 283 DPT -->
 
 ### LE LIVRE BLEU OUTRE MER / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -10361,7 +10093,6 @@ Bien que n’étant pas des opérateurs, il faut toutefois noter l’action de l
 Les commentaires sont les mêmes que ceux rédigés sous l'axe 2.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p284-t152 pages=284 -->
 - **Titre** : P159 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
@@ -10396,7 +10127,6 @@ Le financement de différents projets territoriaux pilotés par le CGDD, s’ins
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 285 DPT -->
 
 ### Météo- France
 
@@ -10435,7 +10165,6 @@ L’activité de l’IGN en outre-mer est la collecte d’informations et la mis
 Un délégué régional outre-mer (affecté à Saint-Mandé) est l’interlocuteur privilégié des acteurs de l’outre-mer. Il organise les comités régionaux de programmation en place depuis 2013 et toutes les actions nécessaires permettant de remplir les missions de description du territoire et les missions d’appui aux politiques publiques (ateliers techniques, formations, partenariats de productions, matériel de protection, perceuses...), avec la contribution d’experts et notamment l’appui technique facilitant les opérations liées à la future Géoplateforme. Les travaux à La Réunion et en Guadeloupe sont réalisés par des agents basés à Saint-Mandé qui interviennent en mission de terrain.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 En 2020, les dépenses de fonctionnement sont à un niveau bas. Ce niveau correspond aux fins des prises de vues aériennes sur la Guyane et Saint-Martin et à la fin de mise à jour de la base de données vectorielle pour la description de l’occupation du sol (OCS GE) sur la Martinique sur Mayotte en 2020. La période de confinement a aussi contribué à accentuer le ralentissement dans l’exécution de ces dépenses.
 
@@ -10470,7 +10199,6 @@ Météo-France s'est positionné sur l'appel à projets lancé dans le cadre du 
 Les opérations réalisées à La Réunion et en Polynésie française seront normalement terminées d'ici fin 2021. Celle concernant la Martinique devrait se poursuivre en 2022.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 287 DPT -->
 
 ### SUIVI DES CREDITS LIEES A LA LUTTE CONTRE L’EPIDEMIE DE COVID-19
 
@@ -10505,7 +10233,6 @@ L’IGN n’est pas concerné.
 Chaque année, les crédits délégués par le MTES sont valorisés au titre du CCT 2019-2022, par le biais d’appels à projets locaux, pour soutenir des associations qui ont pour objet de promouvoir des actions de sensibilisation, d’éducation à l’environnement et au développement durable et d’animation à destination notamment de jeunes publics notamment en milieu scolaire.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p288-t152 pages=288 -->
 - **Titre** : P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
@@ -10546,7 +10273,6 @@ Quelques exemples de recherche spécifiques à des problématiques de l’outre-
 - sur les ressources marines, animales, biologiques ou minérales.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 289 DPT -->
 
 <!-- tableau id=p289-t114 pages=289 -->
 | Numéro et intitulé du programme ou de l’action | Exécution 2020 › Autorisations d’engagement | Exécution 2020 › Crédits de paiement | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
@@ -10582,7 +10308,6 @@ Deux types d’opérations contribuent à structurer le territoire et à dévelo
 - le financement du transfert et de la diffusion des technologies vers les petites et moyennes entreprises (PME) par le biais de subventions que les délégations régionales à la recherche et à la technologie accordent aux structures en région. Le ministère souhaite privilégier dans le cadre des financements du P 172, les centres de ressources technologiques (CRT). Les centres sont des acteurs du transfert de technologies opérant principalement au bénéfice des très petites entreprises (TPE) et PME. Les plates-formes technologiques sont également prioritaires dans la mesure où elles assurent des prestations pour la même catégorie d’entreprises et peuvent jouer un rôle dans l’écosystème en intégrant une dimension formation. D’autre part ce sont de réels outils de valorisation des activités de recherche vers le développement économique des outre-mer. L’objectif est d’accroître la compétitivité des entreprises à partir d’actions de recherche valorisées sur les structures de transfert technologique en tenant du contexte de ces régions ultramarines.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 ### LE LIVRE BLEU OUTRE MER / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -10613,7 +10338,6 @@ Une conférence internationale avait été organisée en Guadeloupe en octobre 2
 Des réunions se sont tenues en 2021 avec toutes les parties prenantes afin d’initier, comme annoncé par le Premier ministre, le lancement d’un deuxième appel d’offres et de trouver des solutions aux différents blocages financiers qui ont impacté l’avancée des projets du 1er appel.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 291 DPT -->
 
 ### LE PLAN D’ACTION EN FAVEUR DE MAYOTTE
 
@@ -10646,7 +10370,6 @@ De plus, dans le cadre de la lutte contre l’épidémie de Covid-19 et devant l
 Au-delà de la recherche dite « bottom-up » pour laquelle les équipes basées dans les outre-mer ont pu lancer ou participer à des projets de recherche, l’ANRS | MIE propose une approche intégrée dans laquelle les outre-mer ont eu toute leur place, voire une place particulière compte-tenu des spécificités qui leur sont propres, notamment par rapport aux variants SARS-CoV-2 auxquels leurs populations sont confrontées.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Ainsi, des centres cliniques et équipes des départements et régions d'outre-mer (DROM) ont été intégrés dans les groupes de travail mis en place et suivis par l’ANRS MIE, dans des études cliniques promues par l’ANRS et l’Inserm (l’essai clinique DISCOVERY, la cohorte de patients hospitalisés FRENCH COVID, la cohorte COCOPREV de patients traités par anticorps monoclonaux dans le cadre d’ATU, l’étude SEVASAR sur la sévérité clinique du variant alpha), ou encore dans des projets structurants comme EMERGEN (Consortium pour la surveillance et la recherche sur les infections à pathogènes EMERgents via la GENomique microbienne) à travers le réseau des laboratoires de virologie coordonné par l’ANRS | MIE.
 
@@ -10697,7 +10420,6 @@ La politique de l’État en matière de patrimoine culturel s'articule autour d
 Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir et mettre en valeur le patrimoine muséal, monumental, archéologique, archivistique et immatériel ainsi que l’architecture et à assurer la diffusion de ces patrimoines auprès du public le plus large.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 293 DPT -->
 
 L’enjeu est non seulement de développer, au bénéfice des générations actuelles, une gestion dynamique des biens culturels matériels et immatériels constitutifs de la mémoire collective mais aussi d’en assurer la transmission aux générations futures. La mise en valeur du patrimoine contribue également à l’attractivité des territoires. Elle participe à l’amélioration du cadre de vie et au soutien de l’activité économique et de l’emploi dans des secteurs comme le bâtiment, l’artisanat ou le tourisme.
 
@@ -10716,7 +10438,6 @@ En matière de qualité architecturale et du cadre de vie, l’attribution du la
 Par ailleurs, en matière d’espaces protégés, le ministère soutient la création de sites patrimoniaux remarquables (SPR) créés par la loi du 7 juillet 2016 relative à la liberté de création, à l’architecture et au patrimoine (LCAP). Ce dispositif remplace et intègre les anciens secteurs sauvegardés, zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) et aires de mise en valeur de l’architecture et du patrimoine (AVAP). En Outre-Mer, une AVAP a été mise en place en 2013 à Saint Denis de la Réunion et plusieurs dossiers d’AVAP sont en cours (communes de Mana et Cayenne en Guyane, communes des Trois Ilets, Fort-de-France et Saint-Pierre en Martinique). Cette dynamique de protection et de mise en valeur des espaces protégés se poursuivra dans le nouveau cadre des SPR. Par ailleurs, 14 villes dans les territoires ultra-marins ont été retenues au plan « Action cœur de ville » lancé en avril 2018. Elles bénéficient d’un accompagnement dans leurs projets de revitalisation pour redynamiser leur centre-ville.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Sur le plan muséal, s’il n’existe pas de musée national en Outre-mer, le ministère de la culture soutient le développement de plusieurs musées territoriaux : en 2021, 22 d’entre eux bénéficient de l’appellation « Musée de France », dont 5 en Guadeloupe, 7 en Martinique, 3 en Guyane, 5 à la Réunion, 1 à Saint-Pierre-et-Miquelon,  et le musée de Mayotte (MuMa). Dans ce domaine, les priorités sont de valoriser les collections, mutualiser les moyens, participer au décloisonnement tout en encourageant les réseaux, aider à la collecte des éléments immatériels et compléter les inventaires et récolements, favoriser les rapprochements avec les acteurs éducatifs, de la recherche et touristiques et participer à la formation.
 
@@ -10737,7 +10458,6 @@ La découverte et l’appropriation de l’extraordinaire richesse des cultures 
 À Mayotte, le site littoral de l’usine sucrière de Soulou possède un fort potentiel aussi bien en matière de valorisation des milieux naturels de Mayotte, dont la mangrove est une des composantes, que de conservation du patrimoine historique et architectural. En 2018, l’ancien entrepôt de l’usine a été sélectionné par la Mission Bern et le projet devrait être soutenu par la Fondation du patrimoine à hauteur de 600 000 €.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 295 DPT -->
 
 Les 0,1 M€ prévus sur le CCT pour les programmes 175, 131 et 224 de la mission « Culture » sont destinés à restaurer et aménager l’entrepôt de l’usine sucrière et ses annexes (piste et embarcadère) à des fins de création d’un centre d’interprétation du patrimoine et de la nature, valorisant à la fois le patrimoine naturel local et l’histoire du site.
 
@@ -10764,7 +10484,6 @@ Plusieurs monuments historiques ont été touchés par les ouragans IRMA et MARI
 La Direction des affaires culturelles de Guadeloupe a réagi rapidement pour évaluer les dégâts suite aux deux ouragans. Des crédits exceptionnels ont été mobilisés pour la mise en sécurisation des sites qui le nécessitait.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Des restaurations ont pu être menées sans recours aux crédits du ministère de la Culture comme celle du Clocher de l’Église Catholique de Gustavia à Saint-Barthélemy.
 
@@ -10789,7 +10508,6 @@ La découverte et l’appropriation de l’extraordinaire richesse des cultures 
 Les 0,1 M€ prévus sur le CCT pour les programmes 175, 131 et 224 de la mission « Culture » sont destinés à restaurer et aménager l’entrepôt de l’usine sucrière et ses annexes (piste et embarcadère) à des fins de création d’un centre d’interprétation du patrimoine et de la nature, valorisant à la fois le patrimoine naturel
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 297 DPT -->
 
 ### OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
@@ -10816,7 +10534,6 @@ Le CSG contribue très largement à l’économie de la Guyane. Ainsi, au 31/12/
 Le CNES contribue au contrat de projets État-Région et aux Programmes opérationnels de l’Union européenne. Dans le cadre du plan PHEDRE II mis en place après les mouvements sociaux de 2017, le CNES a renforcé son soutien dans les domaines de l’éducation et de la recherche et a signé trois nouvelles conventions de partenariat avec l’Université, le rectorat de Guyane et le CNRS (station de recherche à Yalimapo). Des conventions bilatérales de partenariats entre le CNES et chacune des communes de Guyane font l’objet de financements du CNES.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Le CNES contribue également à la diffusion de la culture scientifique et technique et à l’attrait des carrières scientifiques et techniques, en partenariat avec le rectorat de Guyane, au travers des visites scolaires (tous les élèves de CM1 visitent le CSG, soit 7000 élèves par an), du soutien aux enseignants dans leurs projets pédagogiques, de déplacements dans les écoles et collèges éloignés, du soutien aux étudiants guyanais qui poursuivent des études supérieures (bourses CSG, Institut universitaire de technologie - IUT de Kourou), de l’ouverture au grand public du site (deux visites gratuites par jour) et des points d’observation lors des lancements. De plus, le CNES siège au conseil académique et au conseil d’administration de l’Université de Guyane et assure la présidence du CA de l’IUT de Kourou.
 
@@ -10843,7 +10560,6 @@ Le CNES souhaite pleinement s’intégrer dans la démarche initiée par l’Ét
 Sur la thématique spatiale, le CSG propose de remettre à niveau le Musée de l’espace pour améliorer son attractivité et renforcer, en lien avec le comité du tourisme guyanais, la communication auprès de la population locale sur les évènements organisés au sein du CSG (randonnées botaniques, nuit des étoiles, etc.). Au-delà, il s’engage à valoriser les sites extérieurs du CSG par l’aménagement de sentiers de randonnée et de découverte du milieu naturel.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 299 DPT -->
 
 ### LE PLAN D'URGENCE EN FAVEUR DE LA GUYANE
 
@@ -10878,7 +10594,6 @@ Le programme 209 participe à la mise en œuvre de la politique d’aide publiqu
 Le concours du programme 209 à la politique transversale outre-mer repose principalement sur le Fonds de coopération économique, sociale et culturelle pour le Pacifique, dit « Fonds Pacifique », dispositif mis en place depuis 1985, qui subventionne des programmes à caractère régional favorisant l’insertion des collectivités françaises dans leur environnement régional.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Alimenté par le budget du Ministère de l’Europe et des Affaires étrangères, le Fonds Pacifique est régi par un comité directeur de dix membres composé pour moitié de représentants des trois collectivités françaises du Pacifique et pour moitié de représentants des ministères chargés des Affaires étrangères, de l’Outre-mer et de l’Economie (décret du 24 mars 2004 régissant son fonctionnement). Le comité est présidé alternativement, par périodes de deux ans, par le président du gouvernement de la Nouvelle-Calédonie et par le président de la Polynésie française.   Le Secrétariat permanent pour le Pacifique (SPP) est chargé du secrétariat du Fonds Pacifique, en particulier de la préparation des réunions du comité directeur et du suivi de l’attribution des crédits.
 
@@ -10901,7 +10616,6 @@ Les crédits du Fonds Pacifique bénéficient sous forme de subventions à des p
 En ce qui concerne la répartition géographique des projets subventionnés par ce premier comité directeur (ou plus précisément de l’implantation géographique des dépositaires des projets , ceux-ci concernant nécessairement d’autres pays et parfois plusieurs collectivités françaises, dans des proportions qu’il est cependant difficile de quantifier avec précision), la Nouvelle-Calédonie a été la principale bénéficiaire (avec 17 projets pour un montant total de subventions de 424 000 €), suivie par la Polynésie française (avec 14 projets pour un total de 316 000 €) et par Wallis et Futuna ( avec 3 projets pour un total de 81 000 €). Les deux organisations internationales de la région, ont reçu respectivement 238 000 € pour la Communauté du Pacifique (CPS), pour 2 projets subventionnés) et 50  000 € pour le Programme océanien de l’environnement (PROE) pour un 1 projet. Les autres projets cofinancés ont été présentés par les ambassades de France dans la région (Australie, Nouvelle-Zélande, Fidji et Vanuatu).
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 301 DPT -->
 
 ### Le programme 209 contribue à la politique transversale Outre-Mer au titre d’une partie de l’action 02 « coopération bilatérale ».
 
@@ -10932,7 +10646,6 @@ Le programme est piloté par la direction générale de la mondialisation, de la
 L’opérateur pivot en charge de la mise en œuvre de la politique française de coopération et de développement, l'Agence française de développement (AFD), participe à la politique interministérielle Outre-mer, la gestion administrative et financière lui étant déléguée. En ce qui concerne le Fonds Pacifique, toutefois, seule une part des crédits est gérée sur le plan comptable par l’AFD, plusieurs ambassades de France dans la région et les deux hauts commissariats de la République (Polynésie française et Nouvelle-Calédonie) assurant la gestion directe de la plus grande part de ces crédits.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 <!-- tableau id=p302-t152 pages=302 -->
 - **Titre** : P219 SPORT
@@ -10968,7 +10681,6 @@ La politique en faveur de l’Outre-mer portée par le programme 334 s’effectu
 Le programme 334 contribue à l’axe 6 de la politique transversale outre-mer « Valoriser les atouts des outre-mer ». Cette contribution intègre les problématiques spécifiques des territoires concernés, qu’il s’agisse de l’accès des publics aux bibliothèques, du développement de la lecture ou encore du soutien à la création dans les différents domaines du livre et des industries culturelles.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 303 DPT -->
 
 <!-- tableau id=p303-t154 pages=303 -->
 - **Titre** : En 2020, la répartition territoriale des crédits exécutés sur le programme 334 est la suivante :
@@ -11010,7 +10722,6 @@ Au 1er juin 2021, en fonction des demandes portées dans les territoires, deux v
 Au 1er juin 2021, pour le dispositif Jeunes en librairies, 100 000 € ont été alloués à La Réunion et 8 900 € à Mayotte, représentant 11% des crédits délégués dans les territoires. La Martinique bénéficiera de 56 583 € en septembre et prévoit une demande de 163 917 € pour 2022.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Pour le dispositif de soutien à la modernisation des librairies, les dossiers de demandes d’aides sont répartis entre le CNL (dossiers dont le coût éligible excède 20 K€ portés par des librairies de taille moyenne ou grande) et les DRAC (autres dossiers). Au 1er juin 2021, 200 000 € ont été délégués à la DAC Réunion, soit 12% des crédits délégués aux services déconcentrés. La Martinique bénéficiera pour ce dispositif de 40 000 € en septembre
 
@@ -11045,7 +10756,6 @@ La stratégie du programme 361 s’articule autour de cinq grandes priorités :
 [^1]: [1] Au 1er semestre 2021, seuls 3 territoires ultra-marins (Martinique, La Réunion et Mayotte) ont fait état de demandes de crédits au titre des
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 305 DPT -->
 
 - améliorer l’attractivité de l’enseignement supérieur Culture, son inscription dans le paysage de l’enseignement supérieur français et international et assurer l’insertion professionnelle des diplômés ;
 
@@ -11087,7 +10797,6 @@ En 2021, le ministère apporte une subvention annuelle de 100 K€ à la Classe 
 L’éducation artistique et culturelle tout au long de la vie et pour toute la population, notamment les plus jeunes sur l’ensemble du territoire reste la priorité des DAC/MAC/DCJS. Plusieurs actions sont ainsi menées en temps scolaire et hors temps scolaire : pratique collective de la musique, du chant, actions autour du livre et de la lecture, accueil des artistes en résidence, formation des artistes et des amateurs par le soutien aux pratiques amateurs, poursuite des conventionnements avec les collectivités territoriales, signatures de conventions interministérielles telles que les conventions « culture/justice », « culture handicap » pour toucher les publics spécifiques et empêchés, « culture/université », « culture politique de la ville », soutien à la mise en place de Micro-folies (Micro-folie « Cinéwoulé » en Guadeloupe ; 4 projets de Micro-folies à La Réunion), actions d’éducation à l’image et aux médias pour accompagner la jeunesse dans le bon usage des médias et le décryptage de l’information diffusée massivement sur internet et les réseaux sociaux (lutte contre l’infox). Déclinaison des actions cinématographiques nationales au niveau local (école et cinéma, Prix Jean Renoir des lycéens…).
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 Le ministère de la Culture finance à hauteur de 0,5 M€, à parts égales avec le ministère chargé des Outre-mer, le fonds d’aide aux échanges artistiques et culturels pour les outre-mer (FEAC), ayant pour objet de favoriser la circulation des œuvres et des artistes et de développer les échanges artistiques et culturels entre l’Outre-Mer et l’hexagone, l’Europe et l’international.
 
@@ -11112,7 +10821,6 @@ En matière d’intervention, le ministère de la Culture dispose d’une envelo
 En Martinique, ces crédits ont permis de financer un programme de formations mis en place avec le CNFPT dans des domaines aussi variés que l’archéologie, la médiation culturelle ou l’urbanisme (modernisation d’un PLU). Des formations sur mesure ont pu être mises en place pour deux outils dont les agents dépendent du CNFPT  : la Scène Nationale et l’Ecole supérieure d’art.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 307 DPT -->
 
 A Mayotte, afin de prévenir la disparition des métiers techniques très touchés par la crise, un état des lieux du parc du matériel technique des opérateurs soutenus par la DAC a pu être établi. Cet état des lieux a été accompagné d’une formation à la maintenance du matériel.
 
@@ -11147,7 +10855,6 @@ En Martinique, la poursuite des initiatives de formation, notamment suite à la 
 En Guadeloupe, la dynamique est de faire émerger des acteurs structurants. Le volet EAC dans les conventionnements tend à se généraliser avec la fixation d’objectifs de rayonnement territorial. La DAC incite au volet éducatif pour toute aide à la création et à la diffusion, avec obligation d’afficher des actions EAC autour des programmes d’exposition.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 En Guyane, territoire d’expérimentation du pass Culture, l’enjeu principal est la démocratisation culturelle massive pour toute la population, notamment pour les plus jeunes, sur l’ensemble du territoire, avec comme objectif l’accès des artistes et des structures professionnelles aux zones les plus reculées. La DAC s’emploie, en collaboration avec les collectivités territoriales, à développer les partenariats et les conventions interministérielles pour une généralisation effective de l’EAC.
 
@@ -11172,7 +10879,6 @@ Des financements exceptionnels ont également été sollicités suite à la cris
 En 2021, le dispositif a été reconduit pour le même montant.  Dans les régions de France ultra-marines, une enveloppe globale de 0,7 M€ a été arbitrée : une première délégation est intervenue en début de gestion 2021 à hauteur de 0,2 M€, une dotation complémentaire sera accordée à l’été 2021 à hauteur de 0,5 M€.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 309 DPT -->
 
 <!-- tableau id=p309-t152 pages=309 -->
 - **Titre** : P776 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
@@ -11211,7 +10917,6 @@ Sept projets sont en cours :
 Ces programmes de recherche appliquée participent à l’adaptation du monde agricole et rural vers une agriculture plus durable et mieux adaptée au changement climatique et aux attentes de la société (mesure 20 du livre bleu).
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2022 -->
 
 ### OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME EN OUTRE-MER
 
@@ -11238,7 +10943,6 @@ Les montants attribués sont encadrés par un double plafonnement : d’une par
 Le décret n°2021-1067 instituant l’aide au pluralisme des titres ultramarins a été publié le 10 août 2021. L’aide devrait être liquidée fin 2021 et bénéficier à une vingtaine de titres
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 311 DPT -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -11280,7 +10984,6 @@ N2 = Somme des CP exécutés en DRAC et en DAC sur les titres 5 et 6 (investisse
 Conformément aux recommandations du rapport de la mission d’audit de modernisation sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques » (avril 2006), le ministère s’engage à continuer à maintenir a minima à 15 % la part des crédits des monuments historiques allouée à la conservation en amont par rapport aux crédits alloués à la restauration. Le maintien de cet objectif dans le temps est la garantie d’une utilisation optimale des crédits ouverts en loi de finances. Les prévisions et la cible ont donc été fixées en conséquence.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ## AXE 7 : PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE
 
@@ -11316,7 +11019,6 @@ Les mesures de relances, pour leur part, ont fait l’objet de programme spécif
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 313 DPT -->
 
 Le programme 357 « Fonds de solidarité pour les entreprises à la suite de la crise sanitaire » porte les aides d'urgence destinées à prévenir la cessation d’activité des très petites entreprises (TPE), des micro-entrepreneurs, des indépendants et des professions libérales. Cofinancé par l’État, les régions, les collectivités d’outre-mer et des entreprises privées (assureurs notamment), ce fonds était à l’origine composé de deux volets :
 
@@ -11355,7 +11057,6 @@ Ce programme a pour objectif d’accompagner les ménages, les acteurs publics a
 [^3]: [3] Dispositif précisé dans le décret n° 2021-594 du 14 mai 2021
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -11376,7 +11077,6 @@ Outre les DEAL, les opérateurs OFB, Ademe et Anah sont les acteurs structurants
 - Enfin, en outre-mer, l’Ademe porte les dispositifs suivants : Recyclage et réemploi (7 dossiers ont été engagés au 1er semestre 2021), Modernisation des centres de tri/recyclage et valorisation des déchets (3 dossiers ont été engagés au 1er semestre 2021), Aides forfaitaires aux actions d'écoconception des PME (2 dossiers ont été engagés au 1er semestre 2021), dispositif TREMPLIN (31 dossiers ont été engagés au 1e semestre 2021), Friches industrielles polluées à responsables défaillants (2 dossiers ont été engagés au 1er semestre 2021).
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 315 DPT -->
 
 ### B/ Ministère de l’éducation nationale et de la jeunesse
 
@@ -11412,7 +11112,6 @@ La mesure « Renforcer les filières de la pêche et de l'aquaculture » du plan
 - Le troisième volet porte sur la promotion des métiers de la pêche et de l’aquaculture et est doté d'une enveloppe de 5 M€ dont 3,5 M€ pour des actions de promotion des métiers à destination d’un public ciblé et 1,5 M€ pour une campagne de communication nationale grand public commune avec le MAA, pilotée par celui-ci. Une partie de l’enveloppe dédiée à un public ciblé a été répartie entre les directions maritimes en fonction des projets locaux identifiés, dont 80 k€ pour la Guyane, 80 k€ pour la Martinique et 110 k€ pour LLa Réunion et Mayotte.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Par ailleurs, la Direction générale de l’enseignement et de la recherche (DGER) du Ministère de l’agriculture et de l’alimentation, unité opérationnelle du programme 362, participe à la mise en œuvre de deux mesures :
 
@@ -11466,7 +11165,6 @@ Le BOP 362-CDIE concerne la rénovation énergétique des bâtiments de l'État 
 Les projets les plus importants concernent des constructions neuves pour le relogement des services de l’État et de plusieurs opérateurs à Saint Martin, la construction et la réhabilitation de locaux tertiaires pour les futurs sièges de la DEAL à Saint Denis (La Réunion), la construction d’un espace opérationnel multi-occupant pour les services opérant en mer et sur le fleuve à Remire-Montjoly (Guyane) et l’isolation des bâtiments de l’Institut de recherche et de développement de Nouméa (Nouvelle-Calédonie). A Wallis-et-Futuna sont prévues notamment la construction d’un bâtiment abritant l’assemblée de Futuna, la délégation de Futuna et une école, en zone hors risque tsunami. Le site de la direction régionale des finances publiques à Schoelcher (Martinique) sera rénové, ainsi que le centre universitaire situé à Dembeni (Mayotte), ou encore les locaux du régiment d’infanterie de Marine du Pacifique-Polynésie à Papeete (Polynésie française), ou une aérogare à Saint-Pierre-et-Miquelon. Des projets de bâtiments pour les régiments de service militaire adapté en Guyane, à Mayotte, en Polynésie française ont également été retenus.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 317 DPT -->
 
 Les projets de construction neuve représentent en valeur plus de la moitié des crédits mobilisés dans le cadre du plan de relance pour l’Outre-mer. Par ailleurs, 60 % des projets retenus correspondent à des actions de réhabilitation, rénovation ou d’isolation.
 
@@ -11491,7 +11189,6 @@ Les principaux investissements structurants engagés en immobilier sur le progra
 - à La Réunion : relogement du commissariat de Saint André pour un coût global de 6,5 M€. Les travaux ont débuté en juillet 2018 et ont été achevés au dernier trimestre 2020. Le P363 a financé la livraison du mobilier et le déménagement à hauteur de 447 347 €. Le commissariat est à présent opérationnel ;
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Par ailleurs, le P363 participe à l’effort particulier engagé par la police nationale pour l’entretien régulier de son parc afin de prévenir sa dégradation et améliorer l’environnement professionnel des agents et l’accueil du public. À ce titre, le P363 finance les enveloppes de maintenance infra :
 
@@ -11542,7 +11239,6 @@ Au 30/07/2021, sur l’ensemble de ces mesures, 2 787 074€ ont été délégu
 - 1 471 059€ dédiés au développement du télétravail en outre-mer, dont 1 367 576€ d’achat de PC NOEMI et 103 483€ d’externalisation de prestations SIDSIC.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 319 DPT -->
 
 #### Parmi les projets financés, figurent les opérations significatives suivants :
 
@@ -11599,7 +11295,6 @@ Au titre de l’enveloppe Monuments historiques n’appartenant pas à l’État
 Au titre du fonds de transition écologique, le tiers-lieu La Station culturelle (Fort-de-France) et la salle de spectacle de la ville de Sainte-Luce bénéficieront chacun d’une enveloppe de soutien de 60 000 €.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 #### 1. Guyane
 
@@ -11630,7 +11325,6 @@ Par ailleurs, le plan de relance a mis en place un volet destiné spécifiquemen
 - Chèque numérique de 500€ : lancé le 28/01/2021 dans son format initial pour les TPE ayant été contraintes à des fermetures administratives lors du 2nd confinement, le guichet a été rallongé jusqu’au 31/07 et est élargi depuis le 10/05/2021 à l’ensemble des TPE de moins de 11 salariés. Le chèque est accordé sur les justificatifs de dépenses de 450 euros en achat de solutions numériques ou en accompagnement. La fin de ce dispositif est prévue le 31/07/2021 pour une enveloppe totale de 60M€ ;
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 321 DPT -->
 
 - Formations-actions : le dispositif est piloté en lien avec Bpifrance pour accompagner des entreprises sur des besoins concrets dans la digitalisation. Le montant de financement varie de 100 à 300 euros selon le type de l’accompagnement. La fin de ce dispositif est prévue le 31/12/2023 pour une enveloppe totale de 33M€ ;
 
@@ -11666,7 +11360,6 @@ Les parcours de cybersécurité se présentent sous la forme d’un accompagneme
 A ce jour, 14 établissements ou collectivités ultra-marins sont d’ores et déjà retenus pour bénéficier d’un tel parcours, dont 5 établissements hospitaliers, 8 collectivités territoriales et 1 établissement public (SDIS), répartis en Martinique, Guadeloupe, Guyane, La Réunion, Polynésie française, Mayotte et Nouvelle Calédonie. Le soutien apporté se traduit financièrement par des subventions versées aux bénéficiaires, à hauteur de 90k€ maximum, et méthodologiquement par un prestataire d’accompagnement qui cadre le parcours complet. Les bénéficiaires ont ensuite la responsabilité de la contractualisation avec les prestataires chargés des actions concrètes de sécurisation.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 En 2021, il est planifié 2M€ d’AE et 1M€ de CP au profit des actions en outre-mer.
 
@@ -11695,7 +11388,6 @@ Ouvert le 24 novembre 2020 et clôturé le 15 janvier 2021, l’Appel à projets
 Conformément aux engagements du ministre des solidarités et de la santé, 10% de l’enveloppe allouée aux régions (soit 6,6 millions d’€) ont été fléchés vers les départements et régions d’outre-mer pour tenir compte des spécificités sociales de ces territoires. Cette enveloppe a été consommée à 100% dans la totalité des les territoires concernés, témoignant du succès de l’opération. Elle permet ainsi de financer 69 projets lauréats en Outre-mer (soit 9% des projets admis dans la France entière). Ces projets ont été sélectionnés parmi 201 projets déposés dans les Départements et territoires d’outre-mer
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 323 DPT -->
 
 Le montant moyen des projets financés est d’environ 96 000 euros, légèrement supérieur à la moyenne des projets de niveau régional sur l’ensemble du territoire (93 000 euros). Ce montant est cependant très hétérogène entre les différents Départements et territoires d’outre-mer, et varie d’environ 58 000 € pour la Guadeloupe à environ 136 000 € pour Mayotte, qui enregistre la moyenne la plus élevée à l’échelle de la France entière.
 
@@ -11744,7 +11436,6 @@ L’analyse thématique des projets retenus en région DOM montre que la majorit
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ### F/ Ministère de l’éducation nationale, de la jeunesse et des sports
 
@@ -11759,7 +11450,6 @@ Les crédits issus du plan de relance seront exclusivement mobilisés pour inté
 Quant au service civique, grâce aux crédits issus du plan de relance, le MENJS est en capacité de recruter plus de 245 000 volontaires sur l’ensemble du territoire. Pour 2021, les crédits destinés aux outre-mer au titre du service civique s’élèvent à 34,85 M€ et pour 2022, ces crédits seront de 19,3 M€.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 325 DPT -->
 
 ## AXE 8 : FONCTIONNEMENT DES ADMINISTRATIONS PUBLIQUES
 
@@ -11808,7 +11498,6 @@ Les crédits inscrits à l’action 3 sont destinés au financement des dépense
 Ces crédits permettent de couvrir les dépenses de type fournitures et matériels de bureau, documentation, déplacements frais de communication et de représentation, et plus généralement toutes les dépenses individualisables.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Dans une logique de mutualisation et de rationalisation, les dépenses d’infrastructures, de réseaux de communication et informatiques ainsi que des dépenses immobilières continuent toutefois à être financées par les crédits du ministère de l’intérieur.
 
@@ -11843,7 +11532,6 @@ Enfin, c’est par ailleurs sur le programme 124 qu’est inscrite la subvention
 Ce programme contribue aux axes 4 et 8.Le programme 150 contribue aux axes 2, 6 et 8 du DPT outre-mer. La présentation principale des éléments figure à l’axe 4.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 327 DPT -->
 
 <!-- tableau id=p327-t152 pages=327 -->
 - **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
@@ -11885,7 +11573,6 @@ Le programme 156 est structuré autour de 9 actions de politique publique dont 8
 Enfin, l’action n° 9 « Soutien », qui comprend notamment les crédits des fonctions transverses et des dépenses indivises, a supporté plus de 25 % des crédits et contribue à l’axe 8 « fonctionnement des administrations publiques ».
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ### LE LIVRE BLEU OUTRE MER / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -11930,7 +11617,6 @@ Le programme 212 contribue aux axes 3 et 8 du DPT outre-mer. La présentation pr
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 329 DPT -->
 
 Depuis le 1er janvier 2021, en application de la circulaire du Premier ministre relative à la mise en œuvre de la réforme de l'organisation territoriale de l'État (OTE) en date du 12 juin 2019, les compétences jeunesse et sports et les moyens qui y concourent ont été transférés au MENJS. Les montants LFI 2021 et PLF 2022 intègrent ce changement de périmètre.
 
@@ -11967,7 +11653,6 @@ Au titre des CCT la prévision d’exécution 2021 du P 214 s’élève à 102,1
 Le programme 214 « Soutien de la politique de l’Education nationale, de la jeunesse et des sports » participe aux constructions scolaires en Outre-mer, soit à titre principal lorsqu’il est compétent, comme c’est le cas à Mayotte pour le second degré, soit à titre de soutien par le biais de subventions, comme c’est le cas en Polynésie française par exemple.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Il contribue également à la mise en œuvre de la politique immobilière de l’État en finançant des opérations concernant les bâtiments administratifs. Ces opérations, telles celles citées ci-dessous pour Mayotte et La Martinique, visent à améliorer les conditions d’accueil des publics du ministère et les conditions de travail des personnels, tout en ciblant les objectifs généraux de rationalisation, d’accessibilité et de respect des préconisations en matière de développement durable.
 
@@ -12000,7 +11685,6 @@ Un montant annuel de 2,5 M€ en AE et CP est prévu en LFI depuis 2017.
 En 2019, l’État a apporté des subventions pour la restructuration du collège de Nuku Hiva, la construction du lycée de Moorea, des aménagements, travaux divers et équipements sur les lycées et collèges.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 331 DPT -->
 
 En 2020, l’État a apporté des subventions pour la restructuration du collège de Mataura à Tubuai, des aménagements, travaux divers et équipements sur les lycées et collèges.
 
@@ -12039,7 +11723,6 @@ Le coût des travaux de remise en état et de réaménagement prévus en 2022 es
 Suite au passage de l’ouragan IRMA fin 2017, des travaux d’aménagement de locaux dans le bâtiment locatif «  le West Indies » destinés aux services de l’Education Nationale de Saint-Martin et de Saint- Barthélémy ont été prévus. Un montant de 322 000 € a été délégué afin d’effectuer les travaux qui se sont achevés en 2020. Depuis, le 1er juillet 2020, les services sont installés dans les locaux « le West Indies ».
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Les services rejoindront à terme la cité administrative dont la construction est prévue.
 
@@ -12062,7 +11745,6 @@ France Education international (FEi, ex CIEP) a implanté un centre local à la 
 Enfin, le Centre national d’enseignement à distance (CNED) a rémunéré moins d’un ETPT à la Réunion en 2020, et ne disposera plus d’antenne en Outre-Mer à partir de 2021.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 333 DPT -->
 
 <!-- tableau id=p333-t152 pages=333 -->
 - **Titre** : P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
@@ -12099,7 +11781,6 @@ Un projet d'extension de locaux tertiaire a été mené et quasiment exécuté �
 Par ailleurs, le MAA prévoit chaque année des crédits permettant de faire face aux besoins urgents que rencontrent régulièrement les DAAF.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 <!-- tableau id=p334-t152 pages=334 -->
 - **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
@@ -12136,7 +11817,6 @@ La contribution du programme couvre les domaines suivants :
 - en matière d’action sociale (action 4), les crédits ont vocation à contribuer à l’amélioration des conditions de vie des agents et de leurs familles et à accompagner les agents au plus près de leur lieu d’exercice.Celle-ci se traduit notamment par des offres de services collectifs (titre 3) tels que la restauration et les loisirs, par le pilotage des réseaux de professionnels de soutien (médecins de prévention, assistants de service social et inspecteurs santé et sécurité au travail), mais également par la mise en œuvre d’une politique d’insertion des personnes en situation de handicap.L’action sociale se traduit également par des prestations sociales individuelles (allocations aux parents d’enfant en situation de handicap, séjours, secours (titre 2) qui sont attribuées aux agents et/ou à leurs familles (action 1).
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 335 DPT -->
 
 - en matière de formation, la sous-direction du recrutement et de la formation participe à la politique transversale en mettant des crédits de titre 2 et de titre 3 à disposition des animateurs de formation situés en outre-mer. Les crédits mis à disposition pour les dépenses du titre 2 (action 1) servent à rémunérer les formateurs internes occasionnels locaux qui interviennent à titre accessoire pour des activités de formation et de préparations aux concours et examens professionnels ayant lieu sur leur territoire.Les crédits du titre 3 (action 4) sont destinés à l’organisation de formations et de préparations aux concours et examens professionnels, au plus près du terrain conformément aux orientations du plan ministériel de formation (PMF). Ils servent à financer les prestataires, notamment en l’absence de formateurs internes occasionnels locaux. De plus, ces crédits sont également utilisés pour l’organisation logistique des formations à savoir pour payer les frais de déplacement des stagiaires ultramarins vers la métropole ainsi que ceux afférents aux formateurs internes occasionnels, notamment ceux qui se rendent en outre-mer afin de dispenser des formations. Enfin, la location de salles liée aux examens professionnels dits de C en B et de B en A créés dans le cadre du PPNG, et les demandes validées de CPF, sont également prises en charge par les crédits de titre 3 mis à disposition des AF d’outre-mer par la SDRF.
 
@@ -12161,7 +11841,6 @@ En matière d’intervention, l’outre-mer bénéficiera de l’ensemble des cr
 S’agissant des territoires ultramarins, le P216-CPPI a participé en 2020 au financement des coûts de transport aérien des matériels d’équipement et de protection contre le COVID 19. Ce montant s’élève à 1,7 M€.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ### OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
@@ -12201,7 +11880,6 @@ Ce changement de périmètre introduit de facto une variation de crédits par ra
 Le programme 224 « Soutien aux politiques du ministère de la culture » regroupe désormais au sein du ministère les politiques de soutien au développement de la coopération européenne et internationale en matière culturelle, le financement études et statistiques, le numérique et les dépenses de fonctionnement.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 337 DPT -->
 
 Le programme 224 contribue à la politique transversale Outre-Mer à travers son axe 8 « Fonctionnement des administrations publiques ».
 
@@ -12242,7 +11920,6 @@ L’activité du/de la coordonnateur/trice territorial/e pour l’océan indien 
 Le document couvre tous les domaines fonctionnels du secrétariat général (finances et achats, ressources humaines, immobilier, numérique, gestion de crise, accès au droit et aide aux victimes).
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Sous l'autorité du délégué aux outre-mer, chef de la mission outre-mer placée auprès de la secrétaire générale, le/la coordonnateur/trice territorial/e est responsable de la coordination du plan d’actions pour les outre-mer, s’agissant des mesures applicables dans les deux départements (La Réunion et Mayotte) composant la zone de l’océan indien.
 
@@ -12275,7 +11952,6 @@ Le programme 354 porte, en outre-mer, les moyens suivants :
 - En titre 2 : les crédits de masse salariale et les emplois du réseau des préfectures et des sous-préfectures, des hauts commissariats et des services des administrations supérieures d’outre-mer, des membres du corps préfectoral et des emplois de directeurs de l'administration territoriale de l'État dont les secrétaires généraux pour les affaires régionales ; dans les départements de Guadeloupe, Martinique, La Réunion et Mayotte, les emplois des secrétariats généraux communs départementaux (SGCD) et en Guyane, les emplois de la direction générale de l'administration, qui assure le support des cinq directions générales placées sous l'autorité du préfet ainsi que des services de l'Education nationale et des finances publiques ;
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 339 DPT -->
 
 - En hors-titre 2 : les crédits de fonctionnement du réseau des préfectures et des sous-préfectures, des hauts commissariats et des services des administrations supérieures d’outre-mer, des SGAR, et des DAAF, DAC, DEAL, et DEETS[1] dans les départements et régions d’outre-mer (DROM) (Guadeloupe - y compris Saint-Barthélemy et Saint-Martin -, la Réunion, Guyane, Martinique et Mayotte). Egalement, les crédits d’investissement dans les préfectures, sous-préfectures et hauts commissariats.
 
@@ -12298,7 +11974,6 @@ Les prévisions de dépenses en 2022 connaissent également une augmentation de 
 Le programme 354 comporte six actions. L’ensemble de ces actions contribue directement aux actions de convergence et de transformation des outre-mer définies par le Livre bleu.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Les actions 1 et 2 du P354 concourent au premier pilier « Territoires à vivre » du Livre bleu, et plus spécifiquement à l’action n°2 « une sécurité au cœur des priorités », visant à garantir la sécurité des citoyens outre-mer :
 
@@ -12325,7 +12000,6 @@ Les actions 5 et 6 du P354 concourent enfin également à l’ensemble des pilie
 Dans le cadre de la réforme de l’organisation des services de l’État (OSE) en Guyane, le décret du 28 août 2019 relatif à l’organisation et aux missions des services de l’État en Guyane, entré en vigueur le 1 er janvier 2020, a considérablement modifié l’organisation des services de l’État sur ce territoire.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 341 DPT -->
 
 La transformation de l’administration de l’État est rendue nécessaire par des enjeux spécifiques en Guyane (développement économique et social, sécurité, lutte contre les fraudes, lutte contre l’immigration clandestine…) et par le besoin de renforcer la cohérence de l’action de l’État dans la conduite des politiques publiques et d’améliorer la lisibilité de ses priorités. La réforme vise ainsi à renforcer l'inter ministérialité au sein des services territoriaux de l'État en Guyane et à développer des capacités nouvelles d’accompagnement des territoires et des projets sous l'autorité du représentant de l'État. Elle a conduit à la mise en place de cinq directions :
 
@@ -12364,7 +12038,6 @@ Le relogement définitif prendra la forme d’une cité administrative, projet p
 Afin de permettre le télétravail dans les DROM, 1 524 PC portables ont été achetés pour les services soutenus par le programme 354, à savoir les préfectures, les secrétariats généraux communs et les directions ultramarines (directions de l'économie, de l'emploi, du travail et des solidarités ; directions de l'environnement, de l'aménagement et du logement ; directions de l’alimentation, de l'agriculture et de la forêt ; direction des affaires culturelles ; directions de la mer).
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ### SUIVI DES CREDITS LIES A LA LUTTE CONTRE L’EPIDEMIE DE COVID-19
 
@@ -12393,7 +12066,6 @@ Le programme « Soutien aux prestations de l’aviation civile » a pour objecti
 [^1]: [1] Direction de l’alimentation, de l’agriculture et de la forêt, Directions des affaires culturelles, Directions de l’environnement, de
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 343 DPT -->
 
 La réduction des coûts et des délais en rendant un service de qualité optimal est devenu le socle de la politique de modernisation de la DGAC impulsée par le Secrétariat Général. Lancé dès 2007, le plan de modernisation des fonctions support se poursuit. Il vise à améliorer la qualité des prestations internes et externes de la DGAC sous le triple angle des ressources humaines, des finances et des systèmes d’information.
 
@@ -12433,7 +12105,6 @@ L’objectif des activités délivrées par l’ENAC, passée sous statut d’Et
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Les explications des variations constatées sont les suivantes :
 
@@ -12474,7 +12145,6 @@ Les crédits du programme 723 contribuent aux axes suivants de la politique tran
 Une part des crédits consacrés à la réalisation de travaux de mise en conformité et de remise en état (action n° 14) visent à améliorer le fonctionnement des administrations publiques.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 345 DPT -->
 
 Ces travaux consistent en effet :
 
@@ -12487,7 +12157,6 @@ Ces travaux consistent en effet :
 Le programme 723 portant en priorité sur des biens dont la propriété appartient à l’État et occupés par des services de l’État, aucun opérateur, sauf cas exceptionnel, ne bénéficie de crédits de ce programme en outre-mer.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ## AXE 9 : DOTATIONS AUX COLLECTIVITÉS TERRITORIALES ET AUX INSTITUTIONS
 
@@ -12552,7 +12221,6 @@ Les huit programmes et le prélèvement sur recettes qui contribuent aux ressour
 - Conseil et contrôle de l’État,
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 347 DPT -->
 
 - Administration générale et territoriale de l’État,
 
@@ -12591,7 +12259,6 @@ Cette action a pour objectif de maintenir la capacité financière des collectiv
 - la collectivité territoriale de Guyane.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 <!-- tableau id=p348-t152 pages=348 -->
 - **Titre** : P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
@@ -12624,7 +12291,6 @@ Il s’agit notamment des dotations suivantes :
 Elle a pour vocation de financer prioritairement des équipements et actions dans les domaines économique, social, éducatif ou culturel, contribuant à réduire les inégalités dans l’accès aux services collectifs. Pour prendre en compte les difficultés spécifiques des communes urbaines des départements d’outre-mer, le législateur a décidé en 2010 de créer au sein de la DDU une quote-part qui leur est destinée, dont le montant en 2021 s’élève à 6,4 M€. Cette quote- part témoigne de la solidarité nationale à l’égard de l’outre-mer, puisqu’elle est calculée selon des conditions plus favorables que celles résultant de leur strict poids démographique. C’est en effet le rapport entre la population des DOM et la population nationale, majoré de 33%, qui est utilisé pour la calculer. Depuis 2017, cette quote-part est établie sur la base du montant total de la dotation et non plus seulement de sa part principale.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 349 DPT -->
 
 La quote-part de la DPV destinée aux départements d’outre-mer est ensuite répartie entre les communes de ces départements dont la population est supérieure à 5 000 habitants et sur le territoire desquelles a été signée une convention pluriannuelle avec l’agence nationale de rénovation urbaine ou figurant dans le tableau annexé à l’arrêté du 29 avril 2015 relatif à la liste des quartiers prioritaires de la politique de la ville présentant les dysfonctionnements urbains les plus importants et visés en priorité par le nouveau programme national de renouvellement urbain.
 
@@ -12649,7 +12315,6 @@ La première fraction de la dotation – part « projets » qui représente 70
 Le montant ouvert en 2021 au titre de ces deux enveloppes restera de 212 M€ comme depuis 2019. Il sera reconduit au même niveau en 2022.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 En 2020, les départements de Guadeloupe, Martinique, La Réunion et Guyane ont bénéficié de 39,1 M€ au titre du fonds de stabilisation, dispositif institué par l’article 261 de la LFI pour 2019 et visant à accompagner les départements connaissant des difficultés particulières en raison de la dynamique de leurs dépenses en matière d’allocations individuelles de solidarité (RSA, APA, et PCH).
 
@@ -12678,7 +12343,6 @@ Enfin, la loi du 30 juillet 2020 de finances rectificative pour 2020 a doté d�
 - L’action n°5 « Dotation générale de décentralisation des régions » retrace une partie de la participation de l’État à la compensation des charges globales de fonctionnement des régions, en particulier celles résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 351 DPT -->
 
 - L’action n°6 « Dotation générale de décentralisation concours particuliers » regroupe une partie de la participation de l’État à la compensation des charges globales de fonctionnement de plusieurs niveaux de collectivités, en particulier celles résultant d’un transfert, d’une création ou d’une extension de compétences.
 
@@ -12713,7 +12377,6 @@ L’action n°1 «Aides exceptionnelles aux collectivités territoriales» regro
 L’action n°4 « Dotations outre-mer » est composée des dotations initialement inscrites sur le programme 123 « conditions de vie outre-mer » et transférées à compter de 2009 vers le programme 122 « concours spécifiques et administration » dans le cadre de la mise en œuvre de la revue générale des politiques publiques (RGPP). Ces dotations font l’objet d’indexations prévues par la loi ou la loi organique.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 En 2021, le total des dotations outre-mer de l’action 04 du programme 122 inscrites en LFI s’élève à 144 517 179 M€ en AE au titre des dotations suivantes :
 
@@ -12744,7 +12407,6 @@ Le montant consacré à la péréquation communale en outre-mer représente dés
 La DGF des départements bénéficie aux cinq DOM ainsi qu’à Saint-Pierre-et-Miquelon et Saint-Martin. Au total, en 2021, ces collectivités ont bénéficié d’une enveloppe globale de DGF (dotation forfaitaire, dotation de compensation, dotation de péréquation urbaine et dotation de fonctionnement minimale) de 550,9 M€, en baisse de 8,8% par rapport à 2020 (604,0 M€). Cette évolution est principalement liée à une mesure de périmètre liée à la recentralisation de compétences en matière sanitaire et de gestion du RSA à la Réunion.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 353 DPT -->
 
 Enfin, depuis 2018, les régions et collectivités territoriales uniques d’outre-mer et Mayotte bénéficient d’une fraction de TVA en remplacement de la DGF régionale. Les dotations financées par prélèvement sur recettes avaient permis de verser en 2017 au titre de la DGF des régions aux quatre régions et collectivités territoriales uniques d’outre-mer (La Réunion, Guyane, Martinique, Guadeloupe) et à Mayotte une enveloppe de 42,2 M€.
 
@@ -12775,7 +12437,6 @@ Le Conseil compte en son sein des conseillers issus des DOM-COM, constitués en 
 [^1]: [1] Permettant à l’ensemble des communes des DOM et des COM de bénéficier de la péréquation, ce qui n’est pas le cas pour les communes de
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -12814,7 +12475,6 @@ mandature précédente.
 [^1]: [1] Ils seront 8 dans la prochaine mandature en raison de la diminution du nombre de membres dans le cadre de la réforme contre 13 dans la
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 355 DPT -->
 
 Le programme 164 « Cour des comptes et autres juridictions financières » regroupe les moyens affectés à la Cour des comptes et aux chambres régionales et territoriales des comptes. Les finalités des juridictions financières résultent en premier lieu de la Constitution et de la loi. Ainsi selon les articles 14 et 15 de la Déclaration des Droits de l’Homme et du Citoyen : « les citoyens ont le droit de constater, par eux-mêmes ou par leurs représentants, la nécessité de la contribution publique, de la consentir librement, d’en suivre l’emploi, et d’en déterminer la quotité, l’assiette, le recouvrement et la durée » et « la société a le droit de demander compte à tout agent public de son administration ».
 
@@ -12853,7 +12513,6 @@ Les dépenses de titre 5 réalisées en 2020 dans la CTC de Polynésie français
 Il n’y a pas eu de dépense de titre 6.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 <!-- tableau id=p356-t152 pages=356 -->
 - **Titre** : P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
@@ -12884,7 +12543,6 @@ Il existe 11 tribunaux administratifs d’Outre-mer : la Guyane, la Martinique,
 Le programme 165 « Conseil d’État et autres juridictions administratives » contribue à l’axe 4 au titre des dépenses de personnel, de fonctionnement et d’investissement destinées au bon fonctionnement de la justice administrative outre-mer. Aucun indicateur de performance n’est rattaché à ce programme.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 357 DPT -->
 
 Les effectifs des juridictions administratives d’outre-mer sont relativement constants d’un exercice à l’autre. Au 31 décembre 2020, 92 ETPT y étaient affectés, dont 39 magistrats et 53 agents de greffe. Le plafond d’emplois 2022 est fixé à 94 ETP (40 magistrats et 54 agents de greffe), pour une prévision de dépense en titre 2 à 10,5 M€.
 
@@ -12921,7 +12579,6 @@ La juridiction pourrait déménager dans le courant de l’année 2026. Après l
 La juridiction est installée dans un immeuble en location et parfaitement adapté à son fonctionnement. Le projet de sécurisation du tribunal administratif de la Réunion se poursuit en 2021 par la finalisation de l’installation des équipements électroniques (vidéoprotection, contrôle d’accès et nouveau système d’anti-intrusion) et les barrières de séparation des flux.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ### - Tribunal administratif de la Polynésie française
 
@@ -12962,7 +12619,6 @@ Le programme 232 est composé de cinq actions :
 - l’action n°03 « Commission nationale des comptes de campagne et des financements politiques » retrace les activités de ladite commission, autorité administrative indépendante qui, conformément à la loi du 15 janvier 1990 précitée, est chargée de contrôler les comptes de campagne des candidats aux élections et de vérifier le respect des obligations comptables légales des partis et groupements politiques et des associations de financement de ceux-ci. Cette action porte des crédits de titre 2 et de titre 3 ;
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 359 DPT -->
 
 - l’action n°04 « Cultes » recouvre le suivi des affaires relatives aux différents cultes : tutelle administrative sur les congrégations et collectivités religieuses, application du Concordat dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle. Les crédits de cette action relèvent du titre 3 et du titre 5 (pour les opérations immobilières sur les bâtiments cultuels dont l’État est propriétaire en Alsace-Lorraine) .
 
@@ -12999,7 +12655,6 @@ A ce stade, le RPROG a chiffré à 1,2 M€ le montant des crédits nécessaires
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Le programme 754 est placé sous la responsabilité du directeur général des collectivités locales.
 
@@ -13032,7 +12687,6 @@ d’outre-mer) et 2022 (pour la répartition aux communes, groupements et dépar
 [^1]: [1] Dans la mesure où les montants qui seront attribués au titre des répartitions 2021 (pour les amendes radars attribuées aux départements
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 361 DPT -->
 
 <!-- tableau id=p361-t164 pages=361 -->
 - **Titre** : 3101 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU TITRE DE LA DOTATION GLOBALE DE FONCTIONNEMENT
@@ -13059,7 +12713,6 @@ La DGF des départements bénéficie aux cinq DOM ainsi qu’à Saint-Pierre-et-
 Enfin, depuis 2018, les régions et collectivités territoriales uniques d’outre-mer et Mayotte bénéficient d’une fraction de TVA en remplacement de la DGF régionale. Les dotations financées par prélèvement sur recettes avaient permis de verser en 2017 au titre de la DGF des régions aux quatre régions et collectivités territoriales uniques d’outre-mer (La Réunion, Guyane, Martinique, Guadeloupe) et à Mayotte une enveloppe de 42,2 M€.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 Les EPCI ultra-marins bénéficient également d’attributions au titre de la DGF – dotation de compensation et dotation d’intercommunalité – pour un montant de 126,8 M€ en 2021, en hausse par rapport à celui de 2020 (123,8 M€) dans le cadre de la réforme de sa répartition adoptée en LFI 2019.
 
@@ -13092,7 +12745,6 @@ métropole.
 [^1]: [1] Permettant à l’ensemble des communes des DOM et des COM de bénéficier de la péréquation, ce qui n’est pas le cas pour les communes de
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 363 DPT -->
 
 <!-- tableau id=p363-t152 pages=363 -->
 - **Titre** : 3113 DOTATION RÉGIONALE D'ÉQUIPEMENT SCOLAIRE
@@ -13127,7 +12779,6 @@ métropole.
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Outre-mer DPT PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE PLF 2022 -->
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
@@ -13172,10 +12823,8 @@ métropole.
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2022 PLAN D'URGENCE FACE À LA CRISE SANITAIRE / PLAN DE RELANCE Outre-mer 367 DPT -->
 
 <!-- p. 369 -->
-<!-- entete-page: ANNEXES -->
 
 # Outre-mer
 
@@ -13184,7 +12833,6 @@ métropole.
 ### OUTRE-MER
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### DÉPENSES SOCIALES
 
@@ -13213,7 +12861,6 @@ Rupture de série : en 2016, la Caisse nationale des allocations familiales (C
 Les bénéficiaires de l’allocation compensatrice pour tierce personne (ACTP) et de la prestation de compensation du handicap (PCH) qui sont âgés de 60 ans ou plus sont comptabilisés dans les bénéficiaires de l'aide aux personnes handicapées.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 371 DPT -->
 
 Les chiffres sont arrondis à la dizaine. Les sommes des données détaillées peuvent donc différer légèrement des totaux.
 
@@ -13250,7 +12897,6 @@ Source : Direction de la recherche, des études, de l’évaluation et des stat
 L’aide sociale aux allocataires du RSA et du RSO est le principal poste des dépenses nettes [2] d’aide sociale des DROM, hors Mayotte, représentant 60 % du total des quatre grandes catégories de dépenses. L’aide sociale aux personnes âgées (18 %) occupe le deuxième poste des dépenses nettes des départements, suivie par l’aide sociale à l’enfance (13 %). Les dépenses nettes relatives aux personnes handicapées représentent, quant à elles, 9 % de ce total.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Outre-mer DPT ANNEXES PLF 2022 -->
 
 Dans les départements et régions ultramarins, les dépenses nettes des collectivités liées au RSA et au RSO s’élèvent à 1 220 millions d’euros en 2019. Elles connaissent une baisse de 3,1 % en euros constants[3] en un an, après -0,8 % en 2018 et -4,7 % en 2017. Cependant, à compter de 2019, le RSA a été recentralisé en Guyane[4]. Ainsi, hors Guyane, les dépenses nettes d’insertion et d’allocation liées au RSA et RSO ainsi que d’allocation du RSA augmentent respectivement de 4,4 % et 5,5 % entre 2018 et 2019.
 
@@ -13291,7 +12937,6 @@ au sein de chaque grand secteur est présentée en dépenses brutes.
 [^6]: [6] Hors allocation personnalisée d'autonomie (APA).
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 373 DPT -->
 
 ### CONTINUITÉ TERRITORIALE
 
@@ -13318,7 +12963,6 @@ Le passeport pour la mobilité des études (PME) finance une partie du déplacem
 Le passeport pour la mobilité de la formation professionnelle (PMFP) est attribué aux personnes poursuivant une formation professionnelle, prescrite dans le cadre de la politique de l’emploi, en dehors de leur collectivité de résidence, faute de disposer dans celle-ci de la filière de formation correspondant à leur projet professionnel.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Outre-mer DPT ANNEXES PLF 2022 -->
 
 Sur ce premier volet, l’aide couvre cinq actions :
 
@@ -13361,7 +13005,6 @@ En application de l’arrêté du 4 avril 2017 pris en application des articles 
 - En Nouvelle-Calédonie: le haut-commissariat de la République en Nouvelle-Calédonie.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 375 DPT -->
 
 Dans ces collectivités, il est prévu que l’intervention de LADOM, sur les mesures pédagogiques, se réalise au travers de conventions tripartites impliquant la collectivité et les services locaux de l’État.
 
@@ -13386,14 +13029,12 @@ Les objectifs d’équilibre recherchés pour l’année 2020 dans le contexte d
 b) Dans le secteur maritime , l’État contribue au financement de la liaison maritime entre Saint-Pierre-et-Miquelon et le Canada (Halifax), indispensable à l’approvisionnement de l’archipel et de ses habitants. Une dotation de 6 163 901 € en AE et 6 463 901 € en CP a été ouverte en LFI 2021, ces sommes sont reconduites en PLF 2022.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Outre-mer DPT ANNEXES PLF 2022 -->
 
 Une DSP relative au transport international (lot 1) et inter-iles (lot 2) de fret a été conclue le 7 novembre 2016, pour une période courant de 2017 à 2020 et couvrant les liaisons Halifax/Saint-Pierre et Saint-Pierre/Miquelon. Elle intègre l’ensemble des opérations portuaires en amont et en aval du segment maritime, ainsi que les opérations de manutention pour le groupage/dégroupage et l’empotage/dépotage des marchandises et les mouvements de marchandises « conteneurisees » sur les terminaux portuaires.
 
 1 La loi du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique a créé le programme « Cadres de Mayotte », défini par les articles L.1803-17 et L.1803-18 du code des transports, et qui vise à soutenir la formation de cadres moyens et supérieurs exerçant dans le département de Mayotte. Il a pour objectif d’assurer une meilleure adéquation entre les formations supérieures suivies par les étudiants mahorais et les besoins prioritaires de Mayotte en matière d’emplois dans les secteurs déficitaires ou porteurs en termes de développement économique.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 377 DPT -->
 
 ### LADOM
 
@@ -13418,7 +13059,6 @@ Dans ce cadre, LADOM peut également attribuer une aide financière au déplacem
 - Le Passeport pour la Mobilité des Études (PME) finance tout ou partie du coût des titres de transport des étudiants (ou élèves dans les collectivités de Saint-Pierre-et-Miquelon et Saint-Barthélemy) devant se rendre en métropole ou dans l'Espace économique européen pour y suivre une formation initiale dont l'offre sur place est inexistante ou saturée. Ce dispositif est mis en œuvre par l'Agence depuis le 1er juin 2010 dans les départements et collectivités uniques d'outre-mer, à Saint-Barthélemy et à Saint-Martin ;
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Outre-mer DPT ANNEXES PLF 2022 -->
 
 - I ‘Aide à la Continuité Territoriale (ACT) finance une partie du coût des titres de transport des résidents des départements d'outre-mer, entre leur collectivité de résidence et le territoire métropolitain, à travers l'octroi d'une aide simple ou majorée suivant le niveau de ressources du bénéficiaire. Ce dispositif est mis en œuvre depuis le 19 novembre 2010 dans les départements et collectivités uniques d'outre-mer, à Saint-Barthélemy et à Saint-Martin. La loi n°2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique a complété le dispositif ACT qui finance désormais une partie des titres de transport des résidents habituels régulièrement établis en France hexagonale lorsque la demande d'aide est justifiée par un déplacement pour se rendre aux obsèques d'un parent au premier degré, de leur conjoint ou de leur partenaire lié par un pacte civil de solidarité dans un territoire ultramarin.
 
@@ -13447,12 +13087,10 @@ Enfin, s’agissant de son activité, dans le contexte de la mise en place depui
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 379 DPT -->
 
 Pour 2022, les transferts en provenance du P138 sont stables, la seule évolution correspond à l'adhésion de l'opérateur à l'action sociale interministérielle. Au contraire, les transferts en provenance du P123 évoluent tant en AE qu'en CP. Ces évolutions permettent d'ajuster les dotations aux besoins réels de l'opérateur au titre du fonds de continuité territoriale. En raison de la crise sanitaire, les voyages entre les outre-mer et l'hexagone ont connu une forte baisse en 2020 et en 2021 qui explique ces ajustements. Pour 2022, le niveau des CP progresse permettant de financer le retour à un niveau normal des liaisons aériennes.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### DISPOSITIFS D’EXONÉRATIONS EN VIGUEUR EN OUTRE-MER
 
@@ -13493,7 +13131,6 @@ Les modalités de versements des crédits dus aux différents organismes au titr
 Au cours de ces dernières années, ce dispositif a connu différentes réformes significatives destinées à rationaliser l’action de l’État au regard d’une dépense dynamique, sans toutefois remettre en cause le principe d’une intervention renforcée, spécifique aux outre-mer.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 381 DPT -->
 
 ### 1- Les exonérations de charges patronales applicables aux entreprises implantées en outre-mer
 
@@ -13522,7 +13159,6 @@ De ce fait c’est un niveau de zéro charges patronales qui est atteint au nive
 - Régime de compétitivité renforcée : exonération totale jusqu’à 2 SMIC suivie d’une dégressivité avec un point de sortie fixé à 2,7 SMIC pour les employeurs occupant moins de 250 salariés, ayant réalisé un chiffre d’affaires annuel inférieur à 50 M€ et qui :
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Outre-mer DPT ANNEXES PLF 2022 -->
 
 - soit relèvent des secteurs de l’environnement, de l’industrie, de l’agronutrition, des énergies renouvelables, des nouvelles technologies de l’information et de la communication, des centres d’appel, de la pêche et des cultures marines, de l’aquaculture, de l’agriculture, du tourisme (y compris les activités de loisirs s’y rapportant, du nautisme, de l’hôtellerie, de la recherche et du développement), de la presse (depuis le 1er janvier 2020) et de la production audiovisuelle (depuis le 1er janvier 2021) ;
 
@@ -13551,7 +13187,6 @@ Ce plafonnement a été accompagné de l’introduction d’un mécanisme de lis
 Dans un souci de regroupement au sein de la mission « outre-mer » de l’ensemble des dispositifs d’exonérations spécifiques aux outre-mer, les crédits dédiés au financement de la compensation des exonérations forfaitaires accordées aux employeurs de personnel de maison en Guadeloupe, Guyane, Martinique, et à la Réunion ont été transférés du programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail et emploi » sur le programme 138.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 383 DPT -->
 
 Ces exonérations forfaitaires, fixées par l’article L.241-10 du code de la sécurité sociale, ont pour objectif de favoriser la régularisation du travail non déclaré en diminuant le coût des services à la personne en outre-mer.
 
@@ -13596,14 +13231,12 @@ En 2020, sur la base des prévisions arrêtées par les organismes de sécurité
 La LFI 2021 a ouvert une enveloppe de 1 556 M€ en AE=CP pour assurer le financement de ces dispositifs spécifiques d’exonération de charges sociales.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### 6 - L’exercice 2022
 
 Ces différents dispositifs sont reconduits à l’identique pour l’exercice 2022. Cependant, compte tenu du recours à l'activité partielle par les entreprises ultramarines directement touchées par la crise sanitaire, l'enveloppe prévue en PLF 2022 s’élève à 1 478 M€ en AE et en CP, en diminution de 78 M€.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 385 DPT -->
 
 ### DÉTAIL ET COÛT DES COMPLÉMENTS DE RÉMUNÉRATIONS, DE PENSIONS, ET D’INDEMNITÉS TEMPORAIRES DES FONCTIONNAIRES EN POSTE OUTRE-MER
 
@@ -13639,7 +13272,6 @@ Les fonctionnaires civils et les militaires de l'État en poste dans les départ
 (c) 1,4 mais le traitement net majoré est également affecté d'une indemnité spéciale compensatrice actuellement fixée à 30,67%, ce qui porte la majoration totale jusqu’à 1,75.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Outre-mer DPT ANNEXES PLF 2022 -->
 
 (d) selon les subdivisions d'affectation.
 
@@ -13679,7 +13311,6 @@ Les agents du siège qui accomplissent une « mission » ou une « tournée 
 Le décret n° 2001-1225 du 20 décembre 2001 a créé une prime spécifique d'installation (PSI)  afin de favoriser la mobilité vers la métropole des fonctionnaires de l'État en fonction dans les départements d'outre-mer, correspondant à 12 mois du traitement indiciaire brut de l'agent, pour les fonctionnaires de l'État et les magistrats des départements d'outre-mer affectés pour la première fois en métropole à la suite d'une mutation ou d'une promotion ainsi qu'à ceux qui y sont affectés à la suite de leur entrée dans l'administration. Ces dispositions ont été étendues à Saint-Pierre-et-Miquelon par le décret n° 2001-1224 du 20 décembre 2001.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 387 DPT -->
 
 ### 3 - Les congés bonifiés et les congés administratifs
 
@@ -13712,7 +13343,6 @@ Il faut noter que les dispositions du décret de 1996 ne s’appliquent pas aux 
 Selon les situations (article 41 du décret n°98-844 du 22 septembre 1998), notamment s’il s’accompagne d’un changement de résidence administrative, le déplacement résultant du congé administratif ouvre droit à la prise en charge par l’État des frais de transport des agents et de leur famille.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p388-t140 pages=388-389 -->
 - **Titre** : Tableau A – Compléments de rémunération 2020 dans les DOM par missions et programmes
@@ -13765,7 +13395,6 @@ Selon les situations (article 41 du décret n°98-844 du 22 septembre 1998), not
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 389 DPT -->
 
 <!-- tableau id=p389-t526 pages=389-390 -->
 - **Titre** : Tableau B – Compléments de rémunération 2020 dans les COM par missions et programmes
@@ -13806,7 +13435,6 @@ Selon les situations (article 41 du décret n°98-844 du 22 septembre 1998), not
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p390-t635 pages=390-391 -->
 - **Titre** : Tableau C – Compléments de rémunération 2020 dans les DOM/COM par nature
@@ -13829,7 +13457,6 @@ Selon les situations (article 41 du décret n°98-844 du 22 septembre 1998), not
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 391 DPT -->
 
 <!-- tableau id=p391-t214 pages=391 -->
 - **Titre** : Tableau D – Evolution des compléments de rémunération versés entre 2014 et 2020 par nature :
@@ -13880,7 +13507,6 @@ Bases juridiques : décret n°49-55 du 11 janvier 1949 modifié, arrêté interm
 [^1]: [1] Les personnels de la police nationale bénéficiaient d’un régime d’affectation particulier à Mayotte d’une durée maximale de 2 années. Afin qu’ils puissent bénéficier de l’ISG dans les mêmes conditions que les autres fonctionnaires, l’arrêté du 20 octobre 1995 pris pour l'application de l'article 28 du décret n° 95-654 du 9 mai 1995 fixant les dispositions communes applicables aux fonctionnaires actifs des services de la police nationale a été modifié à compter du 1er septembre 2015 (arrêté du 1er juillet 2015) afin de permettre une durée de séjour de 4 ans. A compter de la même date, le régime indemnitaire perçu jusqu’alors par les policiers (indemnité spéciale d’éloignement régie par l’article 6 du décret n°78-1159 du 12 décembre 1978) a été abrogé.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Outre-mer DPT ANNEXES PLF 2022 -->
 
 A La Réunion, le montant de l’indemnité d’installation est indexé.
 
@@ -13942,7 +13568,6 @@ Bases juridiques : décret n° 51-1185 du 11 octobre 1951, Décret n° 52-1122 d
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 393 DPT -->
 
 ### LES PENSIONS ET L’INDEMNITE TEMPORAIRE MAJORANT LES PENSIONS DES RETRAITES DANS CERTAINES COLLECTIVITES D’OUTRE-MER
 
@@ -13963,7 +13588,6 @@ Le programme 743 regroupe les pensions dues au titre du code des pensions milita
 Du point de vue des recettes, le programme 743 n’obéit pas à une logique contributive; il est financé par des subventions d’équilibre inscrites en dépenses dans divers programmes ministériels du budget général. En particulier, les dépenses de PMIVG et de retraites du combattant sont alimentées en recette par le programme 169 "Mémoire, reconnaissance et réparation en faveur du monde combattant".
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### La majoration des retraites des fonctionnaires civils et militaires
 
@@ -14014,7 +13638,6 @@ Le dispositif a été modifié, en vue de sa mise en extinction, par l’article
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 395 DPT -->
 
 Source : DGFIP, service des retraites de l’État
 
@@ -14070,7 +13693,6 @@ Source : DGFIP, service des retraites de l’État
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p396-t133 pages=396 -->
 - **Titre** : Pensions civiles et militaires (Programmes 741 et 743)
@@ -14128,12 +13750,10 @@ Source : DGFIP, service des retraites de l’État
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 397 DPT -->
 
 ### ANNEXE 1 - tableau récapitulatif des bases juridiques des sur rémunérations des fonctionnaires de l’État outre-mer :
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### PÉRÉQUATION HORIZONTALE
 
@@ -14168,7 +13788,6 @@ Les collectivités territoriales d’outre-mer participent à la péréquation h
 L’article 144 de la loi de finances pour 2012 (articles L.2336-1 et suivants du CGCT) a créé un nouvel outil de péréquation horizontale : le fonds national de péréquation des ressources intercommunales et communales (FPIC). Il s’agit d’un mécanisme de péréquation horizontale pour le secteur communal (communes et établissement public de coopération intercommunal à fiscalité propre - EPCI). Il consiste à prélever une fraction des ressources fiscales de certaines collectivités pour la reverser à des collectivités moins favorisées. Le montant des ressources du FPIC est fixé ex ante dans la loi de finances (un milliard d’euros depuis 2016). Pour la répartition du FPIC, les ensembles intercommunaux (EPCI et communes membres) sont considérés comme l’échelon de référence. La mesure de la richesse se fait de façon consolidée à l’échelon intercommunal, par le biais du Potentiel financier agrégé (PFIA).
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 399 DPT -->
 
 Le fonds est alimenté par un prélèvement sur les ressources des ensembles intercommunaux et des communes isolées dont le potentiel financier agrégé (PFIA) par habitant est supérieur à 90% du PFIA par habitant moyen au niveau national.
 
@@ -14218,7 +13837,6 @@ L’enveloppe revenant aux communes et EPCI des DOM est répartie dans les condi
 Les ensembles intercommunaux et communes isolées des COM et de Mayotte sont exemptées de prélèvement mais peuvent bénéficier d’un reversement.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Outre-mer DPT ANNEXES PLF 2022 -->
 
 La quote-part destinée aux COM est répartie entre la Nouvelle-Calédonie, la Polynésie française, Saint-Pierre-et-Miquelon, Wallis-et-Futuna et Mayotte proportionnellement à leurs populations INSEE.
 
@@ -14257,7 +13875,6 @@ Il fait l’objet de deux prélèvements, calculés en fonction des DMTO :
 - Un second prélèvement, d’un montant fixe de 750M€, auxquels sont éligibles les départements dont l’assiette des DMTO perçus l’année précédant la répartition est supérieure à 0,75 fois la moyenne nationale (le prélèvement est effectué par tranche, en fonction du montant de l’assiette). Ce second prélèvement est, pour chaque département, plafonné à 12% du montant des DMTO perçus l’année précédente.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 401 DPT -->
 
 Le reversement est effectué au sein de trois enveloppes, qui reprennent les modalités de répartition des trois fonds préexistants :
 
@@ -14278,7 +13895,6 @@ Le CFL procédé à la libération intégrale de la réserve de 120 M€ lors de
 Les départements d’outre-mer sont prélevés à hauteur de 9 017 685 €. Dans le même temps, ils bénéficient de reversements à hauteur de 246 968 672 €. Leur solde s’élève ainsi à 237 950 987 €.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Outre-mer DPT ANNEXES PLF 2022 -->
 
 En 2021, comme en 2020, les DOM ont perçu plus de 15% des sommes disponibles pour le reversement au titre du FNP DMTO.
 
@@ -14305,12 +13921,10 @@ Le FPRR 2021 a ainsi un volume « spontané » de 225 M€, contre 184,5 M€ 
 Les quatre régions d’outre-mer ne sont pas prélevées au titre de ce fonds mais bénéficient d’un reversement. A cet effet, une quote-part est calculée en appliquant au montant des ressources du fonds le triple du rapport entre la population des départements d'outre-mer et la population de l'ensemble des régions et de la collectivité territoriale de Corse. Le coefficient majorant cette quote-part a été relevé en loi de finances pour 2021, passant de 3 à 3,5. La quote-part est répartie entre les régions d'outre-mer en fonction de leur population.
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 403 DPT -->
 
 Les régions d’outre-mer bénéficient en 2021 d’un reversement « spontané » de 22,3 M€, contre 15,7 M€ en 2020, grâce, notamment, au relèvement de leur quote-part. Le reversement effectif s’élève à 6,6 M€ :
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### DISPOSITIFS ET MESURES D'AIDES FISCALES SPÉCIFIQUES AUX DOM
 
@@ -14331,7 +13945,6 @@ Afin de répondre aux besoins des économies ultramarines, ces divers dispositif
 A titre d’exemple, le dispositif de défiscalisation en matière de logement prévu à l’article 199 undecies A du code général des impôts a été recentré. Actuellement, les opérations de réhabilitation et de confortation contre les risques sismiques et cycloniques des logements achevés depuis plus de vingt ans sont éligibles au régime, la loi n°2020-1721 du 29 décembre 2020 de finances pour 2021 ayant prorogé ce régime jusqu’au 31 décembre 2023.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 405 DPT -->
 
 Par ailleurs, les opérations de soutien au logement social dans les départements d’outre-mer ont été davantage assouplies au cours des dernières années. A titre d’exemple, les trois dernières lois de finances ont étendu les possibilités de construction de logements bénéficiant des prêts locatifs sociaux, le mode de calcul du quota de logements ainsi éligibles au crédit d’impôt ayant été assoupli et le quota de 25 % applicable en principe a été porté à 35 % pour les programmes menés sur l’île de La Réunion afin de répondre à une forte demande de logements étudiants sur l’île.
 
@@ -14358,7 +13971,6 @@ La loi n°2014-1654 du 29 décembre 2014 de finances pour 2015 a instauré un no
 - L’éco-conditionnalité des logements n’est pas applicable à Mayotte. Dans les autres territoires, les logements doivent répondre au niveau de performance énergétique globale.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Outre-mer DPT ANNEXES PLF 2022 -->
 
 - Les plafonds de loyer mensuel et les plafonds annuels de ressources des locataires sont spécifiques aux outre-mer.
 
@@ -14389,7 +14001,6 @@ Jusqu’au 31 décembre 2018, le dispositif des ZFA coexistait avec d’autres d
 La loi n°2018-1317 du 28 décembre 2018 de finances pour 2019 a réformé en profondeur ces dispositifs fiscaux en créant à la place une zone franche d’activité de nouvelle génération (ZFANG) applicable aux entreprises situées dans les départements d’outre-mer. Corrélativement, pour ces entreprises, les autres dispositifs de zonage (ZRR ou ZFU-TE) ne sont plus applicables.
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 407 DPT -->
 
 Les secteurs de la comptabilité, du conseil aux entreprises, l’ingénierie et les études à destination des entreprises, qui ne sont pas considérés comme des secteurs exposés à la concurrence, ont été exclus du dispositif des ZFANG.
 
@@ -14431,7 +14042,6 @@ De même, les entreprises agricoles peuvent bénéficier dans certains cas d’u
 - Suppression de la contrepartie financière en faveur de la formation professionnelle. La perte occasionnée aux organismes de formation professionnelle est compensée par le plan d’investissement dans les compétences en outre-mer
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### Mise en œuvre du dispositif
 
@@ -14466,7 +14076,6 @@ Pour les dépenses de recherche exposées à compter du 1er janvier 2015 dans de
 L’instauration d’un taux majoré pour le CIR doit permettre de dynamiser la recherche en outre-mer et renforcer l’attractivité des projets de recherche susceptibles d’être menés dans les départements ultramarins.
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 409 DPT -->
 
 ### FONDS EXCEPTIONNEL D'INVESTISSEMENT
 
@@ -14511,7 +14120,6 @@ Sur la base des travaux d’instruction menés par les services déconcentrés e
 Pour 2020 le coût total des projets s’élève à 220,2 M€, dont 85,2 M€ financés par le FEI soit un cofinancement moyen de 40 %.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Outre-mer DPT ANNEXES PLF 2022 -->
 
 A titre d’exemple, en 2021 le FEI a permis la programmation des opérations suivantes :
 
@@ -14568,7 +14176,6 @@ A titre d’exemple, en 2021 le FEI a permis la programmation des opérations su
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 411 DPT -->
 
 ### SUIVI DES CRÉDITS LIES AUX CONTRATS DE CONVERGENCE ET DE TRANSFORMATION
 
@@ -14600,7 +14207,6 @@ A titre d’exemple, en 2021 le FEI a permis la programmation des opérations su
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### SUIVI DES CRÉDITS ALLOUÉS DANS LE CADRE DES MESURES DE LUTTE CONTRE LA CRISE SANITAIRE LIÉE À L’ÉPIDÉMIE DE COVID-19 (HORS PLAN D’URGENCE FACE À LA CRISE SANITAIRE)
 
@@ -14655,7 +14261,6 @@ EXECUTION
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 413 DPT -->
 
 ### SUIVI DES CRÉDITS ALLOUÉS POUR LA RECONSTRUCTION DE SAINT-MARTIN DEPUIS 2017
 
@@ -14736,7 +14341,6 @@ Cohésion des territoires
 [^135]: 135 - Urbanisme, territoires et amélioration de l'habitat
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p414-t121 pages=414 -->
 | Mission / Programme | Exécution 2017 AE | Exécution 2017 CP | Exécution 2018 AE | Exécution 2018 CP | Exécution 2019 AE | Exécution 2019 CP | Exécution 2020 AE | Exécution 2020 CP | LFI 2021 CP | PLF 2022 CP |
@@ -14751,17 +14355,14 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 415 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DES EFFECTIFS DE LA FONCTION PUBLIQUE DE L'ÉTAT INTERVENANT EN OUTRE-MER AU 31 DÉCEMBRE 2020
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### ÉTAT RÉCAPITULATIF DES EFFECTIFS DES OPÉRATEURS INTERVENANT EN OUTRE-MER AU 31 DÉCEMBRE 2020
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 417 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER DANS LES OUTRE-MER
 
@@ -14899,7 +14500,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p420-t365 pages=420-423 -->
 - **Titre** : GUADELOUPE
@@ -15035,7 +14635,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 423 DPT -->
 
 <!-- tableau id=p423-t462 pages=423-426 -->
 - **Titre** : GUYANE
@@ -15172,7 +14771,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p426-t589 pages=426-429 -->
 - **Titre** : MARTINIQUE
@@ -15309,7 +14907,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 429 DPT -->
 
 <!-- tableau id=p429-t711 pages=429-432 -->
 - **Titre** : MAYOTTE
@@ -15445,10 +15042,8 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 433 DPT -->
 
 <!-- tableau id=p433-t144 pages=433-436 -->
 - **Titre** : LA REUNION
@@ -15584,7 +15179,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p436-t236 pages=436-439 -->
 - **Titre** : SAINT-MARTIN
@@ -15720,7 +15314,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 439 DPT -->
 
 <!-- tableau id=p439-t341 pages=439-442 -->
 - **Titre** : SAINT-BARTHELEMY
@@ -15856,7 +15449,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p442-t440 pages=442-445 -->
 - **Titre** : SAINT-PIERRE ET MIQUELON
@@ -15992,7 +15584,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 445 DPT -->
 
 <!-- tableau id=p445-t531 pages=445-448 -->
 - **Titre** : POLYNESIE FRANCAISE
@@ -16128,7 +15719,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p448-t660 pages=448-451 -->
 - **Titre** : NOUVELLE CALEDONIE
@@ -16264,10 +15854,8 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 451 DPT -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p452-t144 pages=452-455 -->
 - **Titre** : WALLIS ET FUTUNA
@@ -16403,7 +15991,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 455 DPT -->
 
 <!-- tableau id=p455-t250 pages=455-458 -->
 - **Titre** : TAAF
@@ -16539,7 +16126,6 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Outre-mer DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p458-t405 pages=458-461 -->
 - **Titre** : CREDITS NON REPARTIS
@@ -16675,10 +16261,8 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 461 DPT -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – HORS TITRE 2
 
@@ -16815,10 +16399,8 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 465 DPT -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 2 – PERSONNEL
 
@@ -16962,10 +16544,8 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 469 DPT -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 5 – INVESTISSEMENT
 
@@ -17109,10 +16689,8 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 473 DPT -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 6 – INTERVENTION
 
@@ -17249,10 +16827,8 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 477 DPT -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Outre-mer DPT ANNEXES PLF 2022 -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 7 – DOTATIONS EN FONDS PROPRES
 
@@ -17438,4 +17014,3 @@ Cohésion des territoires
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2022 ANNEXES Outre-mer 481 DPT -->

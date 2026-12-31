@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -95,7 +94,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -106,7 +104,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -139,7 +136,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -160,7 +156,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 Ce montant était sous-évalué, le montant collecté en 2007 étant supérieur de 4 millions € aux prévisions de la LFI.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -184,7 +179,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -200,7 +194,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -221,7 +214,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 775
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Développement agricole et rural pluriannuel Programme n° 775 15 -->
 
 ### PROGRAMME 775
 
@@ -238,7 +230,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement agricole et rural pluriannuel Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -265,7 +256,6 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 - pour les chambres d’agriculture : la diffusion, auprès des agriculteurs, des connaissances élaborées notamment par les ICT, afin de permettre, sur le terrain, la mise en œuvre du progrès technique et des innovations ; ceci passe en particulier par des liens avec les ICT et par la formation et la qualification des conseillers. Les deux indicateurs retenus pour mesurer l'impact du programme permettent, pour le premier (nombre d'exploitations engagées explicitement dans une démarche d'agriculture durable), d'appréhender globalement l'évolution de l'agriculture française vers la prise en compte des problématiques de développement durable, pour le second (pourcentage d'agent de développement qualifiés), de s'assurer de la qualification adéquate pour les organismes d'appui. Le premier indicateur avait pour objet de suivre une démarche de moyen terme initiée en 2002, dont la réalisation est achevée en 2007. Le suivi de ce point sera donc abandonné par la suite. Le deuxième indicateur marque l'évolution significative du développement durable au sein de l'agriculture française.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 775 Développement agricole et rural pluriannuel 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -274,7 +264,6 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 - INDICATEUR 1.1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable - INDICATEUR 1.2 : Nombre d’agents de développement qualifiés rapporté au nombre total d’agents de développement des chambres d’agriculture et des instituts techniques
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement agricole et rural pluriannuel Programme n° 775 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -317,7 +306,6 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Développement agricole et rural pluriannuel CRÉDITS DU PROGRAMME Programme n° 775 19 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -350,7 +338,6 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement agricole et rural pluriannuel Programme n° 775 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -370,7 +357,6 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 Développement agricole et rural pluriannuel CRÉDITS DU PROGRAMME Programme n° 775 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -399,7 +385,6 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement agricole et rural pluriannuel Programme n° 775 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -420,7 +405,6 @@ Action n°01 (99,78%)
 Action n°02 (0,22%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 775 Développement agricole et rural pluriannuel 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -449,7 +433,6 @@ ACTION n° 01 : Développement agricole et rural pluriannuel
 ACTION n° 02 : Fonction support
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement agricole et rural pluriannuel Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -490,7 +473,6 @@ Observation : indicateur abandonné en PLF 2008. Source des données : organisme
 L’indicateur 1.1 mesure le résultat de l’activité des organismes de conseil dans leur rôle d’orientation de l’agriculture en faveur de la prise en compte des problématiques de développement durable. L’indicateur reflète l’évolution du nombre d’exploitations agricoles engagées dans des démarches formelles ou contractualisées d’agriculture durable. Il ne signifie pas pour autant que les autres exploitations, celles qui ne sont pas comptabilisées au titre de l’indicateur, ne prennent pas du tout en compte ces problématiques. Mais il permet une comptabilisation objective d’une tendance de fond, dont l’évolution peut ainsi être quantifiée chaque année. Cette évolution se fait dans un sens favorable, et l’objectif qui avait été fixé pour cet indicateur est atteint. L’augmentation importante entre 2005 et 2006 s’explique par le développement des Contrats d’agriculture durable (CAD), mesure pour laquelle les premiers contrats ont été signés en 2003. L’indicateur 1.2 visait à mesurer la prise en compte de l’obligation réglementaire faite depuis 2002 aux organismes de développement d’évoluer vers un dispositif de qualification des agents. La qualification repose sur le fait que l’agent dispose au minimum d’un diplôme de niveau bac + 2, ou de 5 ans d’expérience professionnelle. Depuis la mise en œuvre de cette disposition, tous les agents recrutés le sont avec le niveau minimum prescrit. De surcroît, une enquête auprès des organismes de développement a permis d’établir que la part des agents de niveau bac + 4 est passée sur les 5 dernières années de 49,5 % à 53,4 %. Enfin, pour les agents recrutés préalablement à 2002, l’expérience professionnelle de 5 ans minimum est acquise en 2007 au plus tard. L’indicateur ayant atteint la valeur 100 % en 2007, il est abandonné dans le PLF 2008.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement agricole et rural pluriannuel Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -515,7 +497,6 @@ L’indicateur 1.1 mesure le résultat de l’activité des organismes de consei
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement agricole et rural pluriannuel 27 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -580,7 +561,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement agricole et rural pluriannuel Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -614,7 +594,6 @@ Les crédits exécutés en 2007 au titre de la sous-action n° 01 : « Développ
 - Autres projets et actions de développement agricole : 9 165 732 € en AE et 7 682 054 € CP : 22 projets ont été mis en œuvre en accompagnement des programmes de développement agricole et rural des chambres d’agriculture et de l’APCA, des instituts et centres techniques agricoles et de l’ACTA, des organismes nationaux à vocation agricole. Ils ont permis notamment le renforcement des actions dans le domaine de l’agriculture biologique, le développement d’actions transversales inter instituts et inter ONVA et la mise en place de réseaux mixtes technologiques (associant 3 instituts ou chambres d’agriculture, au minimum un établissement d’enseignement technique agricole et un établissement d’enseignement supérieur, ou un organisme de recherche publique) en vue de la réalisation de travaux collaboratifs sur un thème prioritaire.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement agricole et rural pluriannuel 29 -->
 
 - Programmes régionaux de développement agricole (chambres d’agriculture), régularisation d’un dossier de fin 2006, non payé au cours de cet exercice : 33 817 € (AE=CP) ;
 
@@ -646,7 +625,6 @@ Ils ont également permis la poursuite du développement d’une base de donnée
 # PROGRAMME 776
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Innovation et partenariat Programme n° 776 31 -->
 
 ### PROGRAMME 776
 
@@ -663,7 +641,6 @@ Ils ont également permis la poursuite du développement d’une base de donnée
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Innovation et partenariat Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -684,7 +661,6 @@ L’orientation stratégique retenue pour le programme 776 est de soutenir le d�
 En terme de calendrier, les premiers UMT et RMT ont été labellisés en 2006 et 2007. Les indicateurs du programme 776 mesurent la part du financement du programme dont bénéficient des projets dans lesquels sont engagés des UMT ou des RMT. Les taux cumulés des deux sous-indicateurs s’établissent à 37 %. Ils traduisent ainsi dès la première année un développement significatif du travail collaboratif, tout en confirmant  l’intérêt que présentent les UMT et RMT pour concevoir des projets prioritaires largement diffusés et communiqués à tout public intéressé.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 Innovation et partenariat 33 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -693,7 +669,6 @@ En terme de calendrier, les premiers UMT et RMT ont été labellisés en 2006 et
 - INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT), rapportés aux financements du programme « Innovation et prospective » - INDICATEUR 1.2 : Financements impliquant un réseau mixte thématique (RMT), rapportés aux financements du programme « Innovation et prospective »
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Innovation et partenariat Programme n° 776 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -732,7 +707,6 @@ En terme de calendrier, les premiers UMT et RMT ont été labellisés en 2006 et
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 776 Innovation et partenariat 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -754,7 +728,6 @@ En terme de calendrier, les premiers UMT et RMT ont été labellisés en 2006 et
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Innovation et partenariat Programme n° 776 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -783,7 +756,6 @@ En terme de calendrier, les premiers UMT et RMT ont été labellisés en 2006 et
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 776 Innovation et partenariat 37 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -804,7 +776,6 @@ Action n°01 (98,91%)
 Action n°02 (1,09%)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Innovation et partenariat Programme n° 776 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -829,7 +800,6 @@ ACTION n° 01 : Innovation et partenariat
 ACTION n° 02 : Fonction support
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 776 Innovation et partenariat 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -864,14 +834,12 @@ Dans le calcul des indicateurs interviennent les volumes financiers de projets d
 Ainsi, pour cette première année où coexistent les deux formes de partenariat, UMT et RMT, l'objectif est considéré comme atteint.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Innovation et partenariat Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 L'activité du responsable de programme sera donc poursuivie en intervenant au niveau des leviers d'action. Ces derniers sont constitués par les différentes instances au sein desquelles peut être promu le travail en réseau via les UMT et RMT : comité technique du conseil supérieur d'orientation, conseils d'administration des organismes de développement, comités de pilotage des RMT.
 
 A partir du PLF 2008, les deux sous-indicateurs sont remplacés par un seul, qui cumule les deux valeurs.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 776 Innovation et partenariat 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -894,7 +862,6 @@ A partir du PLF 2008, les deux sous-indicateurs sont remplacés par un seul, qui
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Innovation et partenariat Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p042-t170 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -924,7 +891,6 @@ A partir du PLF 2008, les deux sous-indicateurs sont remplacés par un seul, qui
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 776 Innovation et partenariat 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -951,7 +917,6 @@ A partir du PLF 2008, les deux sous-indicateurs sont remplacés par un seul, qui
 Les dépenses ont été réalisées sur le programme d'innovation et de partenariat. Le programme d’innovation et de partenariat donne lieu chaque année à un appel à projets privilégiant à la fois le caractère innovant des propositions et la capacité à nouer des partenariats, facteurs de dynamisme. Celui réalisé pour l’année 2007 a été lancé le 4 janvier 2007 sur la base d’un cahier des charges définissant les thèmes éligibles. Les projets ont été sélectionnés après examen des dossiers par un jury d’experts qui a été constitué à cet effet. La procédure de sélection  s’est exercée en deux temps : validation des candidatures, d’abord sous forme d’un avis indicatif donné par le jury sur la base d’une « manifestation d’intérêt », ensuite sous forme d’une expertise des dossiers finalisés et d’un classement des lauréats proposés au ministre. Un bilan de l’appel à projets 2007 fait apparaître que sur 188 manifestations d’intérêt et  82 dossiers finalisés présentés, 32 ont été retenus (arrêté du 12 octobre 2007). La différence avec la LFI s’explique par les reports de crédits 2006, soit 9,550 M€ en AE = CP. Sur ces montants, l’intégralité n’ayant pas été consommée en 2007, sont reportées en 2008 les sommes de : 8,41 M€ en AE et de 13,14 M€ en CP. Par ailleurs, l’observation de l’exécution 2007 fait apparaître des anomalies quant aux bonnes imputation et exécution des dépenses par catégorie. Les dépenses imputées en CP sur la catégorie « Transferts aux entreprises » auraient dues l’être sur la catégorie « Transferts aux autres collectivités ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Innovation et partenariat Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p044-t147 pages=44 -->
 - **Titre** : ACTION n° 02 : Fonction support

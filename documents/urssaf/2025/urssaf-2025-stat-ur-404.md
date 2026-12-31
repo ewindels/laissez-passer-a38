@@ -61,7 +61,6 @@ masse salariale et effectifs salariés du secteur privé au deuxième trimestre 
 (b) y compris prime de partage de la valeur instaurée par la loi du 16 août 2022 portant sur les mesures d’urgence pour la protection du pouvoir d’achat, prime exceptionnelle de pouvoir d’achat et prime Covid (encadré 4). Le détail des évolutions des séries par secteurs de la masse salariale y compris prime est disponible sur le site urssaf.org.
 
 <!-- p. 2 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 # GRAPHIQUES 1 glissement annuel (GA) et glissement trimestriel (GT) de la masse salariale et des effectifs salariés du secteur privé
 
@@ -103,7 +102,6 @@ La progression des effectifs salariés observée au deuxième trimestre 2025 est
 La hausse des effectifs salariés concerne autant les hommes (+ 0,2 %, soit + 25 600 postes) que les femmes (+ 0,3 % soit + 22 300 postes). Sur un an, les effectifs masculins diminuent légèrement de 0,1 % (- 18 500 postes) tandis que les effectifs féminins sont quasiment stables (- 0,0 % soit - 2 700 postes).
 
 <!-- p. 3 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 # ENCADRÉ 1
 
@@ -153,7 +151,6 @@ Dans le secteur tertiaire, les effectifs progressent pour toutes les tranches d�
 Source : Urssaf, Dares (effectifs intérimaires), Insee (CVS) * Le détail des évolutions est disponible sur urssaf.org.
 
 <!-- p. 4 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 # Le SMPT progresse de 0,5 % au deuxième trimestre 2025
 
@@ -186,7 +183,6 @@ Au deuxième trimestre 2025, les effectifs progressent dans un peu plus d’un t
 ### Source : Urssaf
 
 <!-- p. 5 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 Ils se contractent modérément dans les autres industries manufacturières (- 0,1 %, soit - 200 postes) et dans l’industrie chimique (- 0,2 %, soit - 300 postes).
 
@@ -221,7 +217,6 @@ Les effectifs intérimaires se redressent de 0,2 % (+ 1 300 postes), après neuf
 ### Source : Urssaf, Dares (effectifs intérimaires)
 
 <!-- p. 6 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 # GRAPHIQUES 7 glissement annuel (GA) et glissement trimestriel (GT) de la masse salariale et des effectifs salariés dans des secteurs du tertiaire
 
@@ -258,7 +253,6 @@ Les effectifs salariés du secteur du commerce (3,3 millions de salariés, soit 
 # Le secteur des télécommunications continue de perdre des effectifs à un rythme soutenu au deuxième trimestre 2025 :
 
 <!-- p. 7 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 <!-- tableau id=p007-t109 pages=7 -->
 - **Titre** : TABLEAU 3 évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés
@@ -319,7 +313,6 @@ SMPT = salaire moyen par tête, GT = glissement trimestriel, GA=glissement annue
 * Les séries de masse salariale et d’effectifs salariés au niveau NACE 38 sont labellisées par l’ASP.
 
 <!-- p. 8 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 - 1,2 % après - 1,1 %. Sur un an, la baisse atteint 4,3 %, soit - 5 200 postes.
 
@@ -358,7 +351,6 @@ Sur le trimestre, la masse salariale croît dans toutes les régions métropolit
 Note : les chiffres en gras portent sur le périmètre des régions administratives en vigueur Source : Urssaf, Dares (effectifs intérimaires) depuis le 1er janvier 2016.
 
 <!-- p. 9 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 # ENCADRÉ 2
 
@@ -425,7 +417,6 @@ Note : les chiffres en gras portent sur le périmètre des régions administrati
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 # ENCADRÉ 3
 
@@ -469,7 +460,6 @@ La prime Covid-19 s’adressait aux salariés particulièrement impliqués dans 
 * SMPT = salaire moyen par tête, GT = glissement trimestriel, GA = glissement annuel Source : Urssaf, Dares (effectifs intérimaires)
 
 <!-- p. 11 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 <!-- tableau id=p011-t095 pages=11 -->
 - **Titre** : TABLEAU 3b - évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés (y compris prime de partage de la valeur, prime exceptionnelle de pouvoir d’achat et prime covid-19)
@@ -531,7 +521,6 @@ SMPT = salaire moyen par tête, GT = glissement trimestriel, GA=glissement annue
 * La série d’effectifs salariés au niveau NACE 38 est labellisée par l’ASP.
 
 <!-- p. 12 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 # CARTES 1b – Glissement trimestriel en % (glissement annuel entre parenthèses) de la masse salariale et des effectifs salariés du secteur privé (y compris la prime exceptionnelle de pouvoir d’achat) au deuxième trimestre 2025
 
@@ -566,7 +555,6 @@ La chaîne de production Urssaf qui alimente cette publication est également mo
 # Le niveau d’emploi total élaboré par l’Insee est alors obtenu en appliquant à son estimation du socle annuel d’emploi (après
 
 <!-- p. 13 -->
-<!-- entete-page: Stat’ur N°404 – août 2025 -->
 
 correction de la multi-activité) les évolutions trimestrielles fournies par chacun des partenaires sur son champ respectif. Les séries d’emploi au sens du Bureau international du travail ainsi produites en trimestriel font ensuite l’objet de recalages annuels par l’Insee.
 

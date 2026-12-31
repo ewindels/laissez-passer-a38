@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -185,7 +184,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Travail et emploi
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -218,7 +216,6 @@ En outre, dans la continuité des actions mises en place en 2020 afin de faire f
 Habituellement porté par le programme 103, il est à noter que le dispositif d’activité partielle a été financé sur l’année 2021 par le programme 356 « Prise en charge du dispositif exceptionnel d’activité partielle » créé par la loi n°  2020-298 du 23 mars 2020 de finances rectificative pour 2020, pour répondre notamment aux besoins exceptionnels liés à l’impact dans le domaine économique des différentes mesures sanitaires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Travail et emploi Mission 9 -->
 
 Le programme 111 « Amélioration de la qualité de l’emploi et des relations du travail » a pour objectif l’amélioration des conditions d’emploi et de travail des salariés du secteur concurrentiel, au moyen de plusieurs leviers : la qualité du droit, sa diffusion et le contrôle de sa mise en œuvre, le conseil et l’appui au dialogue social.
 
@@ -253,7 +250,6 @@ En matière de démocratie sociale, l’année a été consacrée à la mesure d
 Le programme 155 a été particulièrement impacté par la réforme de l’organisation territoriale de l’État mise en application à partir d’avril 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Pour les ministères sociaux, cette réforme a principalement consisté dans le rapprochement des deux réseaux territoriaux préexistants, les directions (régionales) (et départementales) de la jeunesse, des sports et de la cohésion sociale – D(R)(D)JSCS et les directions (régionales) des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (DI(R)ECCTE) pour créer un nouveau réseau régional et départemental : les directions (régionales) de l'économie, de l'emploi, du travail et des solidarités (D(R)EETS) et les directions départementales de l'emploi, du travail et des solidarités (DDETS).
 
@@ -294,7 +290,6 @@ L’exécution budgétaire en 2021 s’élève à ce titre à 9,7 milliards d’
 Pour mémoire, la majeure partie du Plan de relance, et du Plan #1 Jeune1Solution, a été exécutée sur le Programme 364.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Travail et emploi Mission 11 -->
 
 ##### Programme 103
 
@@ -335,7 +330,6 @@ Les responsables de programme de la mission seront associés à ces travaux, afi
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIF 2 : Dynamiser la négociation collective et améliorer les conditions du dialogue social (P111)
 
@@ -373,7 +367,6 @@ Les ordonnances Travail de 2017 sont venues renforcer la place de la négociatio
 Comme le montre l’enquête dialogue social réalisée en 2021, la progression du nombre d’accords conclus et de négociations engagées au sein des entreprises, notamment celles qui comptent moins de 50 salariés, s’est stabilisée en 2020. On constate une légère baisse de la majorité des indicateurs, qui reste toutefois contenue. Elle traduit la volonté des partenaires sociaux de maintenir un dialogue social dynamique, notamment dans les plus petites entreprises, où l’indicateur sur la négociation est en légère hausse. Le niveau de négociation en entreprise reste donc relativement stable, concourant à maintenir un dialogue social actif au sein des entreprises malgré l’impact de la crise sanitaire, y compris les plus petites d’entre elles.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Travail et emploi Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -418,7 +411,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -482,10 +474,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Travail et emploi Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -545,7 +535,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Travail et emploi Mission 17 -->
 
 <!-- p. 19 -->
 
@@ -554,7 +543,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 102 : Accès et retour à l'emploi
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès et retour à l'emploi Programme n° 102 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -581,7 +569,6 @@ L’année 2021 était la seconde année de suivi des indicateurs stratégiques 
 Les travaux de préparation et de mise en œuvre du rapprochement entre Pôle emploi et le réseau des Cap emploi se sont poursuivis en 2021. Ils permettent de proposer aux demandeurs d’emploi en situation de handicap un lieu d’accueil unique et une offre de services intégrée.  L’année 2021 a ainsi été marquée par le déploiement de deux phases : 1) une phase d’extension du rapprochement, dans la continuité de la phase pilote initiale ; 2) à compter d’octobre 2021 une phase de généralisation progressive du rapprochement. Ainsi le rapprochement entre les deux opérateurs Pôle emploi et Cap emploi s’est concrétisée à travers la mise en œuvre du Lieu unique d’accompagnement (LUA) dans les agences Pôle emploi. Son déploiement généralisé à l’ensemble des territoires devrait s’achever au premier semestre 2022. Enfin, les collaborations entre les acteurs du SPE se sont poursuivies notamment à travers le déploiement du plan #1jeune1solution puis du contrat d’engagement jeune (CEJ).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Accès et retour à l'emploi Programme n° 102 21 -->
 
 ##### Déploiement du service public de l’insertion et de l’emploi (SPIE)
 
@@ -612,7 +599,6 @@ Dans le contexte de la crise sanitaire, des mesures spécifiques ont été mises
 - des prescripteurs de PEC, tout au long du parcours. Un entretien tripartite lors de l’entrée en PEC a été systématisé, permettant d’assurer les engagements des parties pendant le contrat, du suivi en cours de PEC au moyen d’un livret dématérialisé adressé par Pôle emploi aux bénéficiaires et aux employeurs. La systématisation des entretiens de sortie visant à éviter les ruptures sèches de parcours s’est en parallèle maintenue ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l'emploi Programme n° 102 Bilan stratégique PLR 2021 -->
 
 - des engagements des employeurs concernant la mise en place de formations qualifiantes (9 % des formations programmées selon Pôle Emploi),ainsi que des modalités d’accompagnement relatives aux compétences (« l’évaluation des compétences » représente 15 % des engagements à la signature du contrat selon PE).
 
@@ -645,7 +631,6 @@ En 2021, on comptabilise également 18 organismes autorisés à créer une entre
 Trois consortiums ont été initiés dans le cadre du Fonds d’accompagnement à la transformation des entreprises adaptées (FATEA) 2020. Ils relèvent d’une démarche de filières visant à inciter les entreprises adaptées à se rassembler autour de projets d’envergure nationale afin de répondre de manière coordonnée aux divers besoins de l’économie française (production de biens ou services, sous-traitance, co-traitance, etc.).. Ils couvrent trois secteurs  : industrie automobile, numérique et textile.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Accès et retour à l'emploi Programme n° 102 23 -->
 
 Les partenariats se structurent et commencent à déployer leur activité. Près de 4  468 créations d’emplois sont attendues sur la période 2022-2023 au titre des consortiums. Ainsi, l’enjeu durant sur la période 2022-2023 sera de relever le défi de la création effective des emplois dont une majorité en CDD tremplin.
 
@@ -682,7 +667,6 @@ Pour améliorer le repérage des plus éloignés de l’emploi, l’appel à pro
 ##### Cet appel à projets s’est décliné également en 2021 avec le lancement en juillet 2021 d’un volet national consacré aux maraudes dans l’espace numérique (réseaux sociaux, plateformes de jeux en ligne, net.) avec l’objectif de renouveler
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 Bilan stratégique PLR 2021 -->
 
 les approches de repérage et de (re) mobilisation dans un contexte de recours accru aux outils et plateformes numériques.
 
@@ -725,7 +709,6 @@ On compte en 2021 2400 entrées en formation dans ce dispositif, et au total pr�
 ##### INDICATEUR 3.5 : Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -784,7 +767,6 @@ E, sortie pour reprise d’emploi déclarée, etc.). Inversement, l’indicateur
 DPAE ne se concrétisent pas par une embauche effective : le taux de transformation en embauche effective est estimé à 90 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -835,7 +817,6 @@ Les travailleurs handicapés désignent les bénéficiaires d’une reconnaissan
 L’emploi durable correspond aux reprises d’emploi en CDI, en contrat temporaire (CDD, emplois saisonniers, vacations, intérim et contrats aidés) de 6 mois ou plus et aux créations d’entreprise.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 27 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -878,7 +859,6 @@ Source:
 Fichier issu de l’appariement du fichier des sortants de formation de Pôle emploi et  du Fichier  National des Allocataires (FNA) pour le repérage des sortants de formation et du Fichier Historique (FH) et des DPAE pour l’identification des reprises d’emploi.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLR 2021 -->
 
 Champ :
 
@@ -942,7 +922,6 @@ Un redressement est opéré pour garantir un niveau de représentativité nation
 Depuis 2020, l’indicateur mesure la satisfaction des entreprises vis-à-vis des services délivrés par Pôle emploi et plus seulement la satisfaction des employeurs concernant la dernière opération de recrutement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 29 -->
 
 Enquête locale de satisfaction – questionnaire entreprise – réalisée par courriel avec une fréquence hebdomadaire (restitution mensuelle) auprès des entreprises ayant vécu un des événements suivants :
 
@@ -993,7 +972,6 @@ A noter : aucune enquête n’a été réalisée sur les mois d’avril et de ma
 Le taux de satisfaction des demandeurs d’emploi est en progression continue depuis 2016 (de 64,1 % en 2016 à 75,4 % en 2019 puis 78,4 % en 2020) pour atteindre un niveau élevé avec 82,4 % en 2021 pour une cible de 79 % (hausse de 4 points sur un an). Ce bon résultat 2021 est conforté par le résultat sur la satisfaction des demandeurs d’emploi quant à la facilité à obtenir une réponse de Pôle emploi (nouvel indicateur de la convention tripartite 2019-2022) qui atteint 81,5 % en 2021. Le résultat de cet indicateur n’a pas connu pas de dégradation pendant et malgré la crise.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLR 2021 -->
 
 Concernant les entreprises, leur satisfaction avait fortement progressé entre 2019 et 2020 pour atteindre un taux très élevé de 84,8 % en 2020, dans un double contexte de baisse importante du volume des offres et des recrutements et de déploiement de l’offre de services de Pôle emploi.
 
@@ -1026,7 +1004,6 @@ Malgré le contexte, Pôle emploi enregistre un haut niveau de satisfaction à l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 31 -->
 
 Commentaires techniques
 
@@ -1086,7 +1063,6 @@ Définition des sortants :
 - Dans les AI et ETTI, une personne est considérée « sortie » si son contrat avec la structure a pris fin au cours de l’année ou du semestre de l’année considérée.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLR 2021 -->
 
 Précision sur les sources d’information de la situation du salarié :
 
@@ -1144,7 +1120,6 @@ Les travailleurs handicapés désignent les bénéficiaires d’une reconnaissan
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 33 -->
 
 Commentaires techniques
 
@@ -1193,7 +1168,6 @@ Définition des sortants: une personne est considérée "sortie" si sa date de f
 L’objectif de cet indicateur est de mettre en avant le « turn over » et la mobilité des travailleurs en situation de handicap éligibles aux aides en EA vers d’autres employeurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1228,7 +1202,6 @@ L’année 2021 a été marquée par l’extension du rapprochement entre les de
 En 2021, le nombre de retours à l’emploi des demandeurs d’emploi bénéficiaires de l’obligation d’emploi des travailleurs handicapés dépasse de 9,5 % celui de l’année précédente, soit 197 813 retours à l’emploi. Il s’agit d’une progression plus favorable que pour l'ensemble des demandeurs d'emploi (+7 %). Cette progression est à relier avec les effets de la reprise économique de l’année 2021, qui a également bénéficié aux personnes en situation de handicap en recherche d’emploi, ainsi qu'aux effets de l'aide exceptionnelle créée pour tout employeur recrutant un travailleur handicapé dans le cadre du plan de relance (AMEETH).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 35 -->
 
 ##### Indicateur 3.4 : Taux de sorties positives vers l'emploi et l'autonomie des jeunes ayant bénéficié de la Garantie jeunes
 
@@ -1247,7 +1220,6 @@ Cette augmentation plus faible qu’attendue peut s’expliquer par la poursuite
 De plus, d’un point de vue méthodologique, l’année 2021 a été marquée par le déploiement d’un nouveau système d’information que les EA continuent aujourd’hui de s’approprier et de mettre à jour concernant notamment les données relatives à la situation des salariés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1309,7 +1281,6 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Accès et retour à l'emploi Programme n° 102 37 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1339,7 +1310,6 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p038-t136 pages=38 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1389,7 +1359,6 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Accès et retour à l'emploi Programme n° 102 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1434,7 +1403,6 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1464,7 +1432,6 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Accès et retour à l'emploi Programme n° 102 41 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1491,7 +1458,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1539,7 +1505,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 43 -->
 
 En première lecture à l’Assemblée nationale, les trois amendements suivants ont été adoptés, abondant le programme à hauteur de 9 M€ en autorisations d'engagement et en crédits de paiement :
 
@@ -1582,7 +1547,6 @@ Divers mouvements règlementaires ont également été effectués par voie de d�
 - Virement du programme 102 vers le programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" : 4,06 M€ autorisations d'engagement et en crédits de paiement destinés au financement de dépenses SI et de communication dans le cadre de la mise en œuvre de l’obligation de formation et des politiques d’inclusion.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 Enfin les deux lois de finances rectificatives, adoptées en 2021, ont procédé aux annulations de crédits suivantes sur le programme :
 
@@ -1612,7 +1576,6 @@ Le programme 102 a bénéficié de 93,09 M€ de crédits fonds de concours en 
 Une mise en réserve de 4 % sur les dépenses d’intervention et de 0,5 % sur les dépenses de fonctionnement a été appliquée sur le programme 102. En moyenne, le taux de mise réserve s’est ainsi élevé à 3,6 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1646,14 +1609,12 @@ Une mise en réserve de 4 % sur les dépenses d’intervention et de 0,5 % sur
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 Il est à noter que le niveau d'engagements indiqué ci-dessus sur le programme 102 en 2021 ne tient pas compte de la neutralisation des retraits d'engagements juridiques basculés (REJB). Afin de fiabiliser la comptabilité budgétaire du programme, 641,4 M€ ont fait l'objet d'un retrait d'engagements en 2021. Ces retraits ont pour effet de minorer artificiellement le niveau de l'exécution réelle 2021 en autorisations d'engagement. Après neutralisation de ces REJB, le niveau de l'exécution réelle s'établit à 7 608,6 M€ en autorisations d'engagement.
 
 Ces retraits d'engagement ont été effectués sur les lignes suivantes :
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 47 -->
 
 ### Justification par action
 
@@ -1695,7 +1656,6 @@ Les dépenses de fonctionnement réalisées dans le cadre de l’action 1 du Pro
 Les crédits inscrits en LFI 2021 pour les dépenses d’intervention étaient de 2 312,08 M€ en autorisations d’engagement et en crédits de paiement. L’exécution s’établit à 2 298,87 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 Ces crédits couvrent la participation de l’État :
 
@@ -1752,7 +1712,6 @@ Ces crédits couvrent la participation de l’État :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 49 -->
 
 Les données d’exécution sur la durée (2) ainsi que le coût unitaire moyen (3) sont fournies par Pôle emploi. Les effectifs moyens (1) ont été recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Les chiffres ainsi calculés peuvent donc différer des flux réellement constatés.
 
@@ -1785,7 +1744,6 @@ Cette dépense constitue un transfert aux ménages.
 Aucun crédit n’était prévu en la LFI 2021 car cette contribution a été supprimée par la loi de finances initiale pour 2018 (à la suite de la suppression du fonds de solidarité). Une dépense d’un montant de 0,06 M€ en autorisations d’engagement et 0,05 M€ en crédits de paiement a toutefois été exécutée en 2021. Elle correspond à des remboursements par l’État de contributions exceptionnelles de solidarité versées par les employeurs entre 2016 et 2017.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -1827,7 +1785,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 51 -->
 
 <!-- tableau id=p051-t152 pages=51 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1886,7 +1843,6 @@ La contribution au plan de relance de l'action 02 du programme 102 est par aill
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1911,7 +1867,6 @@ En 2021, l’ASP a en effet été fortement mobilisée afin d’assurer un dépl
 es crédits d’intervention de cette sous-action couvrent les aides à l’embauche associées aux contrats aidés du secteur marchand et non marchand mobilisés au profit des publics cibles de la politique de l’emploi.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 53 -->
 
 Les contrats aidés dans le Fonds d’inclusion dans l’emploi
 
@@ -1940,7 +1895,6 @@ Le financement apporté par l’État à chaque contrat est déterminé par :
 - la durée hebdomadaire du contrat : la programmation en 2021 reposait sur l’hypothèse d’une durée hebdomadaire moyenne de 20 heures. Toutefois, cette durée moyenne hebdomadaire a été rehaussée à 26 heures au cours de l’année 2021, eu égard aux durées réelles des contrats constatées ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 - le taux de cofinancement des conseils départementaux : ce taux devait être d’environ 15 %, ce qui correspond peu ou prou au financement de 15 000 contrats en faveur des bénéficiaires du RSA. Les conseils départementaux doivent en effet cofinancer le dispositif à hauteur de 88 % du RSA pour les bénéficiaires d’un contrat allocataires du RSA. Ce cofinancement est formalisé dans des conventions annuelles d’objectifs et de moyens signées par l’État et les Départements ;
 
@@ -1975,7 +1929,6 @@ Après retraitement des erreurs d’imputation et neutralisation des retraits d�
 - 572,46 M€ en autorisations d’engagement et 379,93 M€ en crédits de paiement pour les PEC dont 136,63 M€ en autorisations d’engagement et 48,78 M€ en crédits de paiement au titre du plan de relance.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 55 -->
 
 L’exécution 2021 pour les emplois d’avenir est quant à elle nulle. Il est à noter que 388,12 M€ en AE ont fait l’objet d’un retrait d’engagements juridiques basculés.
 
@@ -2008,7 +1961,6 @@ La crise sanitaire a eu plusieurs impacts sur les entrées PEC et CIE pendant l�
 - le rythme de prescriptions inférieur aux attendus du secteur non-marchand (associations, collectivités locales) pourrait s’expliquer à l’inverse par des périodes d’arrêt dans certains secteurs recruteurs (culture, loisirs notamment).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 En ce qui concerne les personnes en situation de handicap, un certain nombre d’actions en leur faveur sont à relever en 2021 :
 
@@ -2053,7 +2005,6 @@ L’exécution s’élève à 3,03 M€ en autorisations d’engagement et en c
 Des éléments d’informations complémentaires sur l’ASP figurent dans la partie « opérateurs » du rapport annuel de performances du programme 154 « économie et développement durable de l’agriculture, de la pêche et des territoires » de la mission « agriculture, pêche, alimentation, forêt et affaires rurales ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 57 -->
 
 #### SOUS-ACTION
 
@@ -2113,7 +2064,6 @@ La dépense 2021 totale s’élève à 1 054,12 M€ en autorisations d’engag
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 ##### 1.1-Aide au poste dans les structures de l’insertion par l’activité économique
 
@@ -2138,7 +2088,6 @@ Les subventions aux SIAE sont versées par l’Agence de services et de paiement
 L'exécution 2021 correspond ainsi au paiement des factures émises par l’ASP selon les modalités établies conventionnellement avec l’État. Elle s’élève à 1 051,13 M€ en autorisations d’engagement et à 1 055,97 M€ en crédits de paiement pour les aides au poste socle et le FDI, soit 56,49 M€ en autorisations d’engagement et 51,66 M€ en crédits de paiement de moins  que les crédits inscrits en LFI 2021.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 59 -->
 
 Ces crédits ont permis une programmation de près de 94 500 ETP sur l’année 2021 (incluant CDI inclusion et contrats de professionnalisation) pour une exécution constatée en mars 2022 de 89 092 ETP (les chiffres définitifs ne seront connus qu’à la fin du mois d’avril).
 
@@ -2189,7 +2138,6 @@ La dépense sur l’exercice 2021 s’élève à 1,27 M€ en autorisations d�
 En nomenclature, cette dépense représente un transfert aux entreprises.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 ##### 1.1.6- Fonds de développement de l’inclusion (FDI)
 
@@ -2222,7 +2170,6 @@ Au total, la consommation des crédits du FDI s’établit à 83,09 M€ en aut
 En nomenclature, cette dépense représente un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 61 -->
 
 ##### 1.1.7- Contrats de professionnalisation inclusion, CDI inclusion pour les publics seniors et aide à la création d'entreprise
 
@@ -2257,7 +2204,6 @@ Cette aide financière est destinée à l’accompagnement des créateurs d’en
 L’exécution constatée sur le programme 364 au titre de ce même dispositif s’établit à 15  M€ en autorisations d’engagement et à 6,75 M€ en crédits de paiement et correspond également au versement d’une avance à Bpifrance.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 Le montant total des crédits versés pour ce dispositif s’établit ainsi à 40 M€ en autorisations d’engagement 18,43 M€ en crédits de paiement.
 
@@ -2298,7 +2244,6 @@ Les initiatives territoriales permettent de soutenir des projets créateurs d’
 - le développement des clauses sociales.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 63 -->
 
 ##### 3. Mesures en faveur de l’emploi des personnes handicapées
 
@@ -2341,7 +2286,6 @@ Les crédits finançant l’aide au poste s’élevaient en LFI 2021 à 425,43 
 Du fait de la crise sanitaire, la mise en œuvre de l’expérimentation « EA Pro inclusive » n’a pas pu aboutir et seules les expérimentations en cours (CDD tremplin et EATT) ont continué à être mises en œuvre.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 Les aides aux postes sont versées aux entreprises selon les modalités suivantes :
 
@@ -2389,7 +2333,6 @@ Cette dépense constitue un transfert aux entreprises.
 Cette ligne est consacrée au financement de la coordination des plans régionaux d’insertion professionnelle des travailleurs handicapés (PRITH) dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 65 -->
 
 Les PRITH définissent les plans d’actions du service public de l’emploi et de ses partenaires en matière d’emploi et de formation professionnelle des personnes handicapées. Ce dispositif doit permettre d’assurer un pilotage plus efficace de cette politique et d’améliorer la coordination et la lisibilité des actions des différents acteurs en faveur des travailleurs handicapés et des entreprises.
 
@@ -2422,7 +2365,6 @@ L’exécution 2021 a été de 502,71 M€ en autorisations d’engagement et 3
 La sur-exécution des crédits relance est principalement liée à des erreurs d’imputations survenues sur les versements effectués en fin d’année 2021. Après retraitement de ces erreurs d’imputation, l’exécution réelle est de 102,4 M€ en AE et en CP. La sur-exécution résiduelle s’explique par la fongibilité entre les crédits relance destinés aux dispositifs jeunes permise au niveau régional.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 La forte sur-exécution en AE hors relance par rapport aux crédits ouverts en LFI s’explique par l’engagement anticipé en 2021 des avances aux missions locales au titre de 2022. Ces avances sont inscrites dans les conventions pluriannuelles d’objectifs des missions locales et correspondent à la moitié de la dotation de l’année antérieure. Afin d’accélérer au maximum le paiement de ces crédits en début d’année 2022 et permettre aux missions locales de disposer de suffisamment de crédits pour couvrir leur activité, les engagements relatifs à cette avance ont été effectués dès 2021.
 
@@ -2447,7 +2389,6 @@ L’exécution 2021 a été de 29,12 M€ en autorisations d’engagement et en
 Une aide à destination des jeunes diplômés ex-boursiers a également été créée par le décret n° 2020-1789 du 30 décembre 2020 précité instituant une aide financière à titre exceptionnel à destination des jeunes diplômés en recherche d'emploi anciennement boursiers de l'enseignement supérieur. Cette aide financière avait pour objectif de soutenir les jeunes diplômés qui avaient achevé leurs études supérieures et avaient des difficultés à trouver un emploi du fait de la crise sanitaire. Elle concernait les jeunes diplômés en 2020 ou 2021 d’un bac +2 minimum, inscrits à Pôle emploi et ayant bénéficié d’une bourse sur critères sociaux au cours de leur dernière année d’étude. Le montant de l’aide était équivalant à 70 % du montant net de la bourse, versée pendant quatre mois consécutifs. Une aide forfaitaire complémentaire de 100 euros était versée lorsque le jeune habitait dans son propre logement.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 67 -->
 
 Le montant prévu en LFI 2021 était de 50 M€ en autorisations d’engagement et en crédits de paiement en LFI 2021, pour permettre le versement d’une aide à 50 000 jeunes, à raison de 1 000 € par jeune en moyenne.
 
@@ -2482,7 +2423,6 @@ Par ailleurs, le plan d’investissement par les compétences (PIC) a financé v
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 - Expérimentations pour un service public de l’insertion et de l’emploi (SPIE)
 
@@ -2519,7 +2459,6 @@ Les crédits inscrits en LFI 2021 étaient de 28,61 M€ en autorisations d’e
 La participation de l’État au financement de la contribution au développement de l’emploi a été fixée à 95 % du SMIC par ETP au 1er semestre 2021 et à 102 % au second semestre. Depuis le 1er juillet 2021, les départements contribuent, pour chaque équivalent temps plein, au financement de la contribution au développement de l’emploi à hauteur de 15 % du montant de la participation de l’État.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 69 -->
 
 Après neutralisation des retraits d’engagements juridiques basculés (5,35 M€ en autorisations d’engagement), la dépense s’élève à 16,62 M€ en autorisations d’engagement et à 12,91 M€ en crédits de paiement.
 
@@ -2558,7 +2497,6 @@ L’écart entre la LFI et la consommation découle de l’actualisation des pr�
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 L'exécution constatée au titre du plan de relance sur l'action 03 du programme 103, 102,7 M€ en autorisation est conforme à la prévision et concerne :
 
@@ -2596,7 +2534,6 @@ Au total, l’enveloppe des crédits du PIC sur le programme est donc de 784,37�
 Le plan d'investissement dans les compétences (PIC) lancé en 2018 vise notamment à permettre d’accompagner et de former 1 million de jeunes supplémentaires en cinq ans. Parmi les dispositifs mobilisés pour atteindre cet objectif, se trouve le Parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA) qui a pour objet de conduire vers l’autonomie les jeunes de 18 à 25 ans révolus en situation de grande précarité.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 71 -->
 
 ##### 1. 1. Allocation PACEA
 
@@ -2631,7 +2568,6 @@ Les crédits ouverts en LFI 2021 au titre de la Garantie jeunes s’élevaient �
 - 221,42 M€ en autorisations d’engagement et 150,35 M€ en crédits de paiement au titre de l’accompagnement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 Il est à noter qu’en 2021, une partie des dépenses d’allocations ont en réalité été imputées sur l’action 02-02 et non sur l’action 03 - PIC. Cela correspond aux entrées supplémentaires non prévues au titre du Plan de relance et représente un montant de 14,56 M€ en autorisations d’engagement et en crédits de paiement. L’exécution totale au titre de la Garantie jeunes sur l’action 03 - PIC est donc 726 M€ en autorisations d’engagement et 654,93 M€ en crédits de paiement.
 
@@ -2658,7 +2594,6 @@ Concernant les autorisations d’engagement, l’exécution 2021 a été de 221,
 - L’axe 3 du PIC « Financer des parcours de formation et l’accompagnement vers l’emploi » a financé l’extension du réseau des écoles de la deuxième chance (E2C) et de ses capacités d’accueil (2000 places supplémentaires) pour 3,59 M€ en AE et 4,02 M€ en CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 73 -->
 
 <!-- tableau id=p073-t161 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Aide exceptionnelle contrat pro
@@ -2674,7 +2609,6 @@ La loi de finance initiale pour 2021 ne prévoyait pas de crédit en autorisatio
 L'intégralité des crédits ouverts sur ce dispositif le sont sur le programme  364 "plan de relance".
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2721,7 +2655,6 @@ En dehors des montants de subventions pour charges de service publics dont les m
 Pour les autres transferts de moindre montant, ils résultent principalement de financements affectes dans le cadre de la mise en œuvre du PIC, dont les opérateurs ont bénéficié.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 75 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2770,7 +2703,6 @@ Pour les autres transferts de moindre montant, ils résultent principalement de 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -2811,7 +2743,6 @@ Enfin, les travaux relatifs au Contrat d’Objectifs et de Performances (COP) de
 - accompagner l’EPIDE dans son développement et sa démarche de performance.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Opérateurs Accès et retour à l'emploi Programme n° 102 77 -->
 
 <!-- tableau id=p077-t149 pages=77 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2850,7 +2781,6 @@ Les subventions pour charges de service public (SCSP) versées en 2021 depuis le
 Il est à noter qu’une dotation en fonds propres en provenance du programme 362 « Écologie » de la mission « Plan de relance » a été perçue à hauteur de 2,562 M€ en autorisations d’engagement et 1,025 M€ en crédits de paiement afin de financer des travaux dans le centre de Montry. Cette dotation s’inscrit dans le cadre du programme de rénovation énergétique des bâtiments publics du plan de relance.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l'emploi Programme n° 102 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -2907,7 +2837,6 @@ Le compte de résultat affiche un bénéfice de 8 562 K€, il est en très nett
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Opérateurs Accès et retour à l'emploi Programme n° 102 79 -->
 
 Le niveau de trésorerie au 31 décembre 2021 s’établit comme suit à 35 223 K€ dont :
 
@@ -2978,7 +2907,6 @@ Le niveau de trésorerie non fléchée représente, fin 2021, 134 jours de fonct
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l'emploi Programme n° 102 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p080-t295 pages=80 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3020,7 +2948,6 @@ Le niveau de trésorerie non fléchée représente, fin 2021, 134 jours de fonct
 Le solde budgétaire au 31 décembre 2021 est positif à +2,97 M€, en diminution sur celui du Compte Financier 2020 (+8,75 M€ au 31 décembre 2020).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Opérateurs Accès et retour à l'emploi Programme n° 102 81 -->
 
 <!-- tableau id=p081-t136 pages=81 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3068,7 +2995,6 @@ Pôle emploi est chargé des principales missions suivantes (art. L.5312-1 du co
 En application de l’article L.5312-3 du code du travail, une convention pluriannuelle tripartite est conclue entre l’État, l’organisme gestionnaire du régime d’assurance chômage (Unédic) et Pôle emploi, afin de définir les objectifs assignés à l’opérateur au regard de la situation de l’emploi et au vu des moyens prévisionnels qui lui sont alloués.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accès et retour à l'emploi Programme n° 102 Opérateurs PLR 2021 -->
 
 L’action de Pôle emploi en 2021 s’est inscrite dans le cadre des priorités définies par la convention tripartite 2019-2022 signée en décembre 2019, mais a également été marquée par la crise sanitaire et le déploiement du plan de relance.
 
@@ -3141,14 +3067,12 @@ Au total, le financement des formations supplémentaires dans le cadre du PIC pa
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Opérateurs Accès et retour à l'emploi Programme n° 102 83 -->
 
 En LFI 2021, la subvention pour charges de service public de Pôle emploi au titre du programme 102 s’élevait à 1 149,87 M€ en autorisations d’engagement et en crédits de paiement. La dépense s’élève en 2021 à 1 129,16 M€ en autorisations d’engagement et crédits de paiement. L’écart de 20,71 M€ par rapport à la LFI s’explique par l’application d’une réserve de précaution sur la subvention pour charges de service public de Pôle emploi. Il est à noter qu’en 2021 une dotation complémentaire de 250 M€ a été accordée au titre du plan de relance et budgétée sur le programme 364 « Cohésion » de la mission « Plan de relance ». Cette dotation n’a pas fait l’objet d’une mise en réserve.
 
 Les transferts depuis le programme 102, qui s’élèvent à 2 313,65 M€ en autorisations d’engagement et en crédits de paiement, correspondent essentiellement aux allocations pour les demandeurs d’emplois, et notamment l’Allocation de solidarité spécifique (ASS), versées par Pôle emploi qui gère ces prestations pour compte de tiers. Il est également à noter qu’un montant de 250 M€ en autorisations d’engagement et en crédits de paiement a été versé en fin d’année à Pôle emploi afin de prendre en charge le versement de la prime inflation d’un montant de 100 € par bénéficiaire en janvier 2022.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accès et retour à l'emploi Programme n° 102 Opérateurs PLR 2021 -->
 
 Des transferts ont également été réalisés depuis les programmes 356 et 364. Le transfert depuis le programme 356 correspond au financement de la prime exceptionnelle à destination de certains demandeurs d’emploi, ou «  primes permittents », à hauteur de 1,3 Md€ en autorisations d’engagement et en crédits de paiement. Ce financement n’était pas prévu en LFI 2021 mais a été effectué par report sur le programme 356. Le transfert effectué sur le programme 364 correspond au financement des formations et certifications aux compétences numériques socles pour 35  M€ en autorisations d’engagement et 14 M€ en crédits de paiement au titre du plan de relance.
 
@@ -3161,7 +3085,6 @@ Par ailleurs, Pôle emploi est un des principaux acteurs qui réalise les dépen
 Ces deux éléments expliquent donc l’écart entre le total des financements de l’État du tableau ci-dessus et la subvention de l’État présentée dans le tableau ci-dessous, qui reprend exactement les éléments du compte financier pour 2021 approuvé par le conseil d’administration de l’opérateur.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Opérateurs Accès et retour à l'emploi Programme n° 102 85 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3219,7 +3142,6 @@ Pôle emploi a également inscrit dans ses produits 2021 4,25 Md € au titre d
 L’écart entre les ressources indiquées dans le budget initial et l’exécution finale relève principalement de la non prise en compte en budget initial de certains financements au titre du plan d’investissement dans les compétences (essentiellement les PRIC) et du plan React-EU, ces financements restant encore incertains à la date de la présentation du budget initial 2021. A noter que cela n’a pas d’incidence sur le résultat net, étant donné que ces ressources viennent directement compenser les charges associées à ces plans.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accès et retour à l'emploi Programme n° 102 Opérateurs PLR 2021 -->
 
 Concernant les charges, la sur-exécution s’explique de fait également principalement par la non prise en compte des dépenses correspondantes dont le financement restait incertain à la date de la présentation du budget 2021, sans impact sur le résultat.
 
@@ -3259,7 +3181,6 @@ Il est à noter que la trésorerie de l’opérateur a été exceptionnellement 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Opérateurs Accès et retour à l'emploi Programme n° 102 87 -->
 
 Concernant le plafond d’emploi de Pôle emploi en LFI 2021, celui-ci a été rehaussé à hauteur de 49 428 ETPT. Une autorisation de recrutement a en effet été accordée dès septembre 2020 à Pôle emploi à hauteur de 2 150 ETP. Cette hausse d’effectifs répondait à deux besoin principaux :
 
@@ -3280,7 +3201,6 @@ En 2021, le nombre d’emplois sous plafond rémunérés par l’opérateur s’
 # PROGRAMME 103 : Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3309,7 +3229,6 @@ Au cours de l’année 2021, le Gouvernement a fait évoluer le dispositif d’a
 D’autre part, dans le cadre du plan de relance, le Gouvernement a accompagné les branches professionnelles et entreprises vers le dispositif d’activité partielle de longue durée (APLD), financé par le programme 364, dans les secteurs d’activité confrontés à une réduction durable d’activité. Au 31 décembre 2021, 70 branches professionnelles sont couvertes par un accord étendu relatif à l’activité partielle de longue durée.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Bilan stratégique Programme n° 103 l'emploi 91 -->
 
 Au-delà des dispositifs de maintien dans l’emploi, l’État a contribué à renforcer l’accompagnement, l’animation et le pilotage du dispositif des fonds de revitalisation des territoires, au travers de la diffusion d’outils, de l’alimentation d’un système d’information dédié au suivi des conventions (SI Revitalisation) et de mesures d’appui au pilotage régional. L’année 2021 a été marquée par la forte volonté du Gouvernement de maintenir l’obligation de revitalisation tout en faisant usage si nécessaire des souplesses permises par le dispositif. L’instruction diffusée le 11 janvier 2021 aux services déconcentrés a ainsi rappelé la nécessaire prise en compte de la fragilité de l’entreprise, l’éventuelle modulation du taux d’assujettissement, la valorisation des actions anticipées lorsqu’elles existent, la possibilité d’inclure des actions de maintien dans l’emploi afin de soutenir la sortie de la crise et enfin, la possibilité de flécher, en accord avec les entreprises, une partie des fonds vers des actions de reconversion et de reclassement.
 
@@ -3330,7 +3249,6 @@ Depuis le 1er janvier 2019, chaque actif (hors agents publics) dispose d’un co
 Depuis le 21 novembre 2019, l’application MonCompteFormation et une nouvelle version du site moncompteformation.gouv.fr ont été mis en place afin de faciliter l’accès au CPF, permettant à chaque actif salarié de choisir, réserver ou acheter en ligne ses formations sans intermédiaire. Ce nouveau site permet également à tout financeur (Pôle emploi, Régions, branches professionnelles et entreprises notamment) de venir abonder les comptes des titulaires concernés en fonction des priorités qu’il définit. Les organismes de formation doivent satisfaire plusieurs critères de conformité afin de pouvoir être référencés par l’application, notamment détenir le label Qualiopi et être habilités à former depuis le 1er janvier 2022. De plus, seules sont éligibles au financement par le CPF les formations enregistrées au répertoire national des certifications professionnelles (RNCP) ou au répertoire spécifique, garantissant au salarié la détention d’une certification ou d’un titre professionnel. A noter que le contenu du répertoire spécifique a fait l’objet d’une revue complète au 31 décembre 2021 afin de s’assurer de la bonne adéquation des certifications avec les besoins du marché du travail et l’économie.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Bilan stratégique PLR 2021 -->
 
 Au 31 décembre 2021, plus de 3,5 millions de titulaires ont accepté une formation depuis l’ouverture de ce service, et pour l’exercice 2021, près de 2 millions de salariés sont entrés en formation, soit un doublement par rapport à 2020, et plus de 600 000 demandeurs d’emploi, soit un doublement également.  On compte près de 4 millions de téléchargements de l’application mobile. Enfin, en décembre 2021, ce sont 21 265 organismes de formation qui sont actifs proposant plus de 400 000 actions de formation dans le moteur de recherche de MonCompteFormation.
 
@@ -3357,7 +3275,6 @@ L’année 2021 a par ailleurs été marquée par le dynamisme du nombre d’ent
 La sécurisation de l’entrée en apprentissage constitue un enjeu essentiel de la politique publique de formation et d’emploi. L’appel à projets Prépa apprentissage, lancé dans le cadre du plan d’investissement dans les compétences (PIC), a pour but d’offrir aux jeunes qui rencontrent des difficultés d’accès à cette voie de formation un accompagnement spécifique les préparant à intégrer une formation en alternance exigeante, à acquérir les compétences de bases nécessaires à toute formation et à intégrer le monde de l’entreprise en en maîtrisant les principaux codes. L’appel à projets vise également à prévenir les ruptures de contrat en agissant directement sur les conditions essentielles de réussite du parcours d’apprentissage. En effet, de nombreux rapports montrent que les ruptures sont souvent liées à des difficultés d’orientation, de conseil et de suivi des jeunes au sein des entreprises ou des centres de formation d’apprentis (CFA). Dès l’année 2019, 115 porteurs de projet ont pu mettre en place des accompagnements allant de quelques jours à plusieurs mois selon les profils des jeunes. En 2021, 18 porteurs de projets supplémentaires ont participé à ce projet, dans le cadre de deux nouvelles vagues organisées en mars et septembre.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Bilan stratégique Programme n° 103 l'emploi 93 -->
 
 Au total depuis 2019, plus de 40 000 jeunes ont bénéficié de la Prépa apprentissage (dont 19.000 en 2021). La Prépa apprentissage répond de manière satisfaisante aux objectifs du PIC, en ce qu’elle s’adresse aux publics prioritaires que sont les plus jeunes, peu ou pas qualifiés. Le dispositif compte 59 % de sorties positives, dont 39 % en alternance.
 
@@ -3380,7 +3297,6 @@ L’année 2021 s’est à nouveau traduite par une intensification de l’actio
 L’élan observé fin 2020 s’est maintenu en 2021 pour atteindre un total de 27 088 demandes acceptées sur l’année portant ainsi à plus de 72 200 le nombre cumulé de contrats conclus depuis avril 2018, dont 80 % l’ont été sous forme de CDI. Dans la continuité des mesures du plan #1jeune1solution, les « Emplois francs + », entrés en vigueur le 15 octobre 2020 et dont l’aide consiste en une revalorisation du montant de l’aide versée pour le recrutement d’un jeune de moins de 26 ans, ont été maintenus jusqu’au 31 mai 2021. Ainsi, 4 292 demandes ont fait l’objet d’une acceptation, portant à plus de 5 000 le total de jeunes embauchés en « Emplois francs + »
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Bilan stratégique PLR 2021 -->
 
 ##### Réformer les opérateurs de la formation professionnelle
 
@@ -3419,7 +3335,6 @@ Cette refonte visait à :
 - permettre une plus grande cohérence et efficience dans la gestion des dispositifs ainsi que dans la prospective des métiers et des formations ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Bilan stratégique Programme n° 103 l'emploi 95 -->
 
 - faire baisser les frais de fonctionnement des organismes via la réalisation d’économies d’échelle et une gestion des coûts plus transparente.
 
@@ -3440,7 +3355,6 @@ Le programme 103 permet le financement des missions de service public de l’age
 - le développement d’une expertise prospective pour anticiper les besoins en compétences sur les territoires. Au titre de cette mission, l’Afpa a réalisé des études sectorielles emploi/compétence/formation pour tirer les enseignements sur les besoins nouveaux de l’économie et des territoires, produit des études prospectives. L’agence a accompagné les DREETS-DDETS dans le développement de l’activité économique des territoires par l’appui aux besoins des TPE-PME, l’emploi et l’insertion professionnelle. Une offre de service a été proposée en 2021 par l’Afpa en accompagnement du déploiement du nouveau dispositif « Transition collective ». Celui-ci a vocation à permettre aux employeurs d’anticiper les mutations économiques de leur secteur et d’accompagner les salariés à la reconversion ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Bilan stratégique PLR 2021 -->
 
 - l’appui aux opérateurs chargés du conseil en évolution professionnelle (CEP) et la contribution à l’égal accès sur l’ensemble du territoire aux services publics de l’emploi et de la formation professionnelle et à la promotion de la mixité des métiers. L’Afpa a continué de porter des dispositifs nationaux à destination des publics fragilisés face à l’emploi. Le programme Déclic pour l’action a accueilli, en 2021, 16 700 jeunes de 16 à 25 ans engagés dans un parcours d’insertion sociale et professionnelle. L’Agence a participé également à l’accompagnement et à l’insertion des réfugiés avec deux promotions « Hope » et le programme préparatoire « Start Hope ».
 
@@ -3479,7 +3393,6 @@ La signature du nouveau contrat d’objectifs et de moyens de Centre Inffo 2022-
 ##### INDICATEUR 4.3 : Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Bilan stratégique Programme n° 103 l'emploi 97 -->
 
 ##### OBJECTIF 5 : Edifier une société de compétences : contribution du Programme d'investissements dans les compétences (PIC)
 
@@ -3490,7 +3403,6 @@ La signature du nouveau contrat d’objectifs et de moyens de Centre Inffo 2022-
 ##### INDICATEUR 5.3 : Taux de formation certifiantes
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3535,7 +3447,6 @@ Les priorités pour 2021 ont été fixées par une instruction du 7 février 20
 L’objectif cible initial pour 2021 était de 1,9 % et il semblait atteignable mais il a été revu au regard de la crise sanitaire qui a touché la France et aux différentes phases de confinement et d'activité à distance qui se sont succédées en 2020 et 2021. En effet, les établissements de type R, dont font partie les organismes de formation, ont été interdits d’accueil du public de mars à juin 2020 ; l'activité de contrôle des organismes sur place a été de fait interrompue tandis que les délais des contrôles sur pièces dématérialisées ont été suspendus. Par la suite, et depuis l'été 2020, l'activité a été ralentie par les mesures de protection sanitaire et les mesures de confinement individuel des personnes atteintes par la Covid-19.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 99 -->
 
 Dans le même temps en 2021, l'activité administrative des services de contrôle s'est fortement accrue (information et enregistrement des déclarations d'activité des organismes de formation). Ainsi les DREETS ont procédé à l'enregistrement de 22 282 nouveaux organismes contre 14 966 en 2020. Cette forte activité a obéré la capacité des services à réaliser des contrôles administratifs et financiers a posteriori. Les résultats pour 2021 correspondent à 971 contrôles.
 
@@ -3576,7 +3487,6 @@ Source des données : SI-EDEC (MISI).
 Mode de calcul: comptabilisation des accords nationaux en cours au 31 décembre.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -3631,7 +3541,6 @@ Ces démarches associent les partenaires sociaux et sont un outil d’approfondi
 En 2021, de nouveaux EDEC nationaux ont ainsi été signés avec les cinq branches professionnelles intervenant dans le champ des métiers du grand âge et de l’autonomie, avec la filière des infrastructures du numérique pour accompagner la fin du déploiement de la fibre optique et la mise en œuvre de la 5G, avec la filière nucléaire ou la filière gaz. D’autres EDEC ont été clôturés tels que le contrat d’étude prospective de la filière électrique, l’EDEC des éco-activités ou l’EDEC des structures de l’économie sociale et solidaire.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 101 -->
 
 Par ailleurs, les EDEC continuent d’accompagner les secteurs fortement touchés par la crise ou qui connaissent des tensions de recrutement dans le cadre de la reprise. Ainsi l’EDEC tourisme a poursuivi le développement d’actions en étroite articulation avec le plan de relance de la filière, Destination France, avec 11 branches professionnelles du secteur. Les organisations professionnelles de la culture et du sport font aussi l’objet d’un accompagnement spécifique, en partenariat avec l’OPCO AFDAS.
 
@@ -3680,7 +3589,6 @@ Numérateur: volume cumulé des créations d'emploi effectives dans les conventi
 Dénominateur: volume cumulé des objectifs de création d'emplois des conventions de revitalisation terminées dans l'année.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLR 2021 -->
 
 Pour le 2e sous-indicateur:
 
@@ -3731,7 +3639,6 @@ Point d'attention: le changement de fournisseur de données a entrainé l'évolu
 Lorsque la restructuration d’une entreprise mentionnée à l'article L. 1233-71 affecte par son ampleur, l'équilibre du ou des bassins d'emplois sur lesquels elle est implantée, l’autorité administrative peut l’assujettir à l’obligation de revitalisation du territoire. Cette obligation est mise en œuvre par des conventions qui prévoient les objectifs d’emplois à recréer et les actions financées par l’entreprise assujettie pour y parvenir (actions pour la reconversion de site, appui/conseil aux TPE et PME, soutien à l’insertion par l’activité économique et à l’économie sociale et solidaire du territoire ; octroi de prêts, etc.). Le taux de recréation d’emploi des conventions échues en 2021 atteint les 99,7  % soit près de 100 % de l’objectif, confirmant ainsi que les actions sélectionnées conjointement par les services de l’État et les entreprises assujetties sont nécessaires et pertinentes au regard des besoins des territoires.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 103 -->
 
 ###### Taux de recouvrement par le Trésor Public des titres de perception relatifs à la revitalisation :
 
@@ -3773,7 +3680,6 @@ Pour le flux de nouveaux contrats d’apprentissage enregistrés en 2021 :
 Source des données : les données sont issues du tableau de bord des Politiques de l’Emploi PoEm, qui combine des éléments chiffres remontés par les organismes d’enregistrement des contrats d’apprentissage et des données issues du système de gestion informatisée des contrats d’apprentissage DECA.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLR 2021 -->
 
 Pour la part des contrats, parmi les nouveaux contrats 2021, qui permettent de préparer un diplôme de niveau 3 ou  4 :
 
@@ -3832,7 +3738,6 @@ L’indicateur relatif à l’année n est relatif à la situation en février n
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 105 -->
 
 Commentaires techniques
 
@@ -3873,7 +3778,6 @@ Néanmoins, ce résultat reste satisfaisant compte tenu du contexte, et le maint
 Les résultats de l'année 2021 confirment le caractère attractif de cette voie de formation pour les employeurs. Si les chiffres s’établissent en deçà des prévisions, sans toutefois en être considérablement éloignés, ils doivent être lus à l’aune du ralentissement économique important lié à la crise, et à la contraction significative du marché du travail, qui a réduit les opportunités d’embauche des bénéficiaires de contrat de professionnalisation à l’issue de leur contrat, tout comme pour les jeunes sortant de leur formation à l’issue de leur contrat d’apprentissage, notamment dans des secteurs d’activité particulièrement touchés par les restrictions sanitaires (hôtellerie-restauration, tourisme). En outre, le nombre de contrats de professionnalisation a connu une légère hausse en 2021, qui a pu influer sur ce taux d’insertion, le nombre de personnes entrant sur le marché du travail après en contrat de professionnalisation étant plus important que l’année précédente alors que le marché du travail était toujours impacté par la crise sanitaire.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le contrat de professionnalisation a une visée professionnalisante très marquée. Il s’adresse à un public plus âgé que le public apprenti, se traduisant par un taux d’insertion dans l’emploi plus important pour les plus de 26 ans.
 
@@ -3919,7 +3823,6 @@ Numérateur : Nombre de formations au bénéfice de personnes en recherche d’e
 Dénominateur : Nombre de formations au bénéfice des personnes en recherche d’emploi inscrites à Pole Emploi
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 107 -->
 
 #### INDICATEUR
 
@@ -3971,7 +3874,6 @@ Dénominateur : Nombre de personnes en recherche d’emploi de 45 ans ou plus 
 Note : Depuis 2018, la base BREST comporte des données identifiantes permettant d’établir des statistiques sur les personnes formées, et plus seulement sur les formations.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -4037,7 +3939,6 @@ Commentaire identique à celui de l'indicateur 5.1.
 Commentaire identique à celui de l'indicateur 5.1.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 109 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4080,7 +3981,6 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p110-t164 pages=110 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -4119,7 +4019,6 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 111 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4171,7 +4070,6 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p112-t521 pages=112 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4196,7 +4094,6 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 113 -->
 
 <!-- tableau id=p113-t185 pages=113 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4238,7 +4135,6 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p114-t136 pages=114 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4288,7 +4184,6 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4299,7 +4194,6 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4338,10 +4232,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 117 -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -4388,7 +4280,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 119 -->
 
 <!-- tableau id=p119-t136 pages=119 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -4441,7 +4332,6 @@ Divers mouvements règlementaires ont également été effectués par voie de d�
 - virement du P103 vers le P155 : 8,63 M€ en AE et 3 M€ en CP au titre du financement d’actions de communication du plan de relance ainsi que d’actions PIC.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 Enfin les deux lois de finances rectificatives, adoptées en 2021, ont procédé aux annulations et ouvertures de crédits de suivantes sur le programme :
 
@@ -4467,7 +4357,6 @@ Un rattachement à hauteur de 1 632,1 M€ an autorisations d’engagement et e
 Une mise en réserve de 4 % sur les dépenses d’intervention et de 0,5 % sur les dépenses de fonctionnement a été appliquée sur le programme 103. En moyenne, le taux de mise réserve s’est ainsi élevé à 3,96 %.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 121 -->
 
 ### Dépenses pluriannuelles
 
@@ -4498,7 +4387,6 @@ La répartition de la consommation 2021 entre les différentes génération de C
 Les CPER n'ayant pas été signés dans la totalité des régions métropolitaines, il n'est pas encore possible de connaître avec précision la ventilation des crédits par action. La répartition retenue pour le RAP 2021 se base sur le prorata des crédits votés en LFI 2021 pour le financement d'actions portées par les CPER.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -4525,7 +4413,6 @@ Les CPER n'ayant pas été signés dans la totalité des régions métropolitain
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 123 -->
 
 <!-- tableau id=p123-t164 pages=123 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4561,14 +4448,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Il est à noter qu’un travail de retraits d’engagements d’années antérieures a été réalisé en 2021.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 Il est à noter que le niveau d'engagements indiqué ci-dessus sur le programme 103 en 2021 ne tient pas compte de la neutralisation des retraits d'engagements juridiques basculés (REJB). Afin de fiabiliser la comptabilité budgétaire du programme, 438,7 M€ ont fait l'objet d'un retrait d'engagements en 2021. Ces retraits ont pour effet de minorer le niveau de l'exécution réelle 2021 en autorisations d'engagement. Après neutralisation de ces REJB, le niveau de l'exécution réelle s'établit à 12 849,4 M€ en autorisations d'engagement.
 
 Ces retraits d'engagement ont été effectués sur les lignes suivantes :
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 125 -->
 
 ### Justification par action
 
@@ -4611,7 +4496,6 @@ En dehors des crédits versés au titre de la prestation de conseil en ressource
 L'exécution de ces crédits est détaillée supra.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p126-t152 pages=126 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4656,7 +4540,6 @@ En conséquence, aucun crédit n’a été consommé en 2021.
 Cependant, en 2021 la dépense réelle de l’ASP vers les employeurs est de 32 823€, l’écart avec la dépense de l’État s’expliquant par les modalités de facturation de l’État vers l’ASP (par avance mensuelle ; les versements effectués par l’État en 2019 ont donc couvert des décaissements de l’ASP prévus en 2021) et par l’existence d’une ligne de trésorerie à l’ASP sur ce dispositif (21,7 M€ de trésorerie au 1er janvier 2022).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 127 -->
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
@@ -4689,7 +4572,6 @@ En 2017, l’enquête menée auprès des bénéficiaires a permis d’interroger
 Plus largement, le dispositif EDEC permet de développer des diagnostics partagés sur les mutations à venir, dans le cadre d’un dialogue social, de créer les outils d’accompagnement (évolution de l’offre de formation et des certifications professionnelles, accompagnement des entreprises sur des enjeux ciblés : numérique, IA, prise en compte de la transition écologique…) mais également de développer des leviers pour répondre aux besoins des entreprises à court terme portant sur les difficultés de recrutement (développement de la qualité de vie au travail,  marque employeur, expérimentation sur des passerelles intersectorielles dans l’industrie, accompagnement des enjeux de l’IA, recherche de nouveaux canaux de recrutement…).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 En 2021, le ministère du Travail, de l’Emploi et de l’Insertion a poursuivi son soutien appuyé à l’anticipation et l’accompagnement des besoins en emplois et en compétences des branches professionnelles, des entreprises et des territoires. L’approche peut être sectorielle (exemple : secteur du gaz), transversale (grand âge et autonomie) ou interbranches au sein du périmètre d’un OPCO. Ces actions permettent de sécuriser le parcours professionnel des salariés et répondre aux problématiques des entreprises de besoins en compétences. Fin 2021 , 40 EDEC sont actifs au niveau national et près de 150 branches sont concernées par ces actions. Une trentaine de ces EDEC sont menés dans le cadre de la mise en œuvre d’un appel à projets du plan d’investissement dans les compétences  : ils permettent de répondre aux impacts de la transition numérique et de la transition écologique sur les métiers et les compétences par la réalisation avec les branches professionnelles et leurs opérateurs de compétence de diagnostics et d’actions opérationnelles innovantes. Ces accords ont ainsi permis de développer des expérimentations permettant de décloisonner les approches (par exemple construction de passerelles entre métiers de différentes industries par une expérimentation déployée en en Hauts-de-France, Auvergne Rhône Alpes, Bretagne et Grand Est).
 
@@ -4716,7 +4598,6 @@ A la suite du retour à une gestion différenciée par dispositif, la consommati
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 129 -->
 
 ##### 5. Le FNE-Formation
 
@@ -4751,7 +4632,6 @@ Une partie des crédits des contrats de plan État-région (CPER) permettent de 
 Les crédits prévus en LFI pour 2021 s’élevaient à 14,00 M€ en autorisations d’engagements et en crédits de paiement.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 La dépense au titre de l’exercice 2021 s’élève à 14,3 M€ en autorisations d’engagements et à 13,3 M€ en crédits de paiement.
 
@@ -4780,7 +4660,6 @@ Ainsi, une entreprise ou une association, quel que soit l’endroit où elle est
 Dans le cadre du plan de relance et de la création des « emplois francs + », l’aide a été majorée pour les jeunes à hauteur de 7 000 € la première année de contrat (pour un montant maximal de 17 000 euros sur trois ans) pour un CDI et 5 500 € la première année de contrat (pour un montant maximal de 8 000 euros sur deux ans) pour un CDD de plus de six mois à compter du 1er octobre 2020 et jusqu’au 31 mai 2021. Initialement prévue jusqu’au 31 janvier, la bonification a été successivement prolongée jusqu’au 31 mars puis jusqu’au 31 mai.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 131 -->
 
 Initialement conçu comme une expérimentation courant du 1er avril 2018 au 31 décembre 2019, le dispositif des emplois francs a vu son périmètre géographique progressivement étendu. A l’issue de cette phase d’expérimentation, le décret n° 2019-1471 du 26 décembre 2019 a étendu le dispositif à l’ensemble du territoire national au 1er janvier 2020. Celui-ci a par la suite été prolongé en 2021 par le décret n° 2020-1278 du 21 octobre 2020, puis en 2022 par le décret n° 2021-1848 du 27 décembre 2021.
 
@@ -4817,7 +4696,6 @@ Les crédits à destination des mesures d’âge permettent le financement des q
 Les allocations spéciales du fonds national de l’emploi (ASFNE) étaient des préretraites octroyées essentiellement dans le cadre des plans sociaux et qui permettent à leurs bénéficiaires de percevoir environ 65 % de leur salaire brut antérieur jusqu’à leur retraite. Elles étaient ouvertes aux salariés de plus de 57 ans. Leur financement est assuré par une participation de l’Unédic, de l’État, du salarié et de son employeur. Depuis 2012, il n’y a plus d’entrée dans ce dispositif en application de la loi de finances pour 2012.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 La contribution de l’employeur
 
@@ -4852,7 +4730,6 @@ Une dotation de 3,60 M€ en autorisations d’engagement et en crédits de pai
 La consommation 2021 s’élève à 4,08 M€ en autorisations d’engagement et 2,75 M€ en crédits de paiement. La différence entre l’exécution en autorisations d’engagement et en crédits de paiement s’explique par le retard pris dans la mise en paiement de la dernière facture reçue et engagée en fin de gestion 2021, le montant correspondant ayant de fait été décaissé en 2022 (charge à payer 2021 sur 2022). L’exécution réelle au titre de 2021 est cependant bien de 4,08 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 133 -->
 
 Cette exécution correspond aux versements effectués par Pôle emploi pour environ 1 935 entrées dans le dispositif. L’écart aux crédits inscrits en LFI s’explique par un nombre d’entrées légèrement supérieur à la prévision initiale (1  873 entrées).
 
@@ -4895,7 +4772,6 @@ L’écart entre la prévision et la réalisation s’explique par la mise en pl
 La consommation hors fonds exceptionnel est donc de 2,71 M€ en AE et 2,18 M€ en CP. Cette sous-exécution s’explique par une reprise économique plus rapide que prévue et par l’effet positif sur l’emploi des mesures d’urgences et de relance prises face à la crise sanitaire et ayant limité les plans de licenciement.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p134-t146 pages=134 -->
 - **Titre** : Dépenses CASP hors fonds exceptionnel :
@@ -4940,7 +4816,6 @@ Selon l’ACOSS, en 2020 ce dispositif s’appliquait à 426 personnes.
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 135 -->
 
 ##### 2.5- Le Fonds européen d’ajustement à la mondialisation (FEM)
 
@@ -4993,7 +4868,6 @@ Aucun crédit n’a été inscrit en LFI 2021 et aucune dépense n’a été con
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -5014,7 +4888,6 @@ L'écart par rapport à la LFI s’explique par la fongibilité opérée par les
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 137 -->
 
 #### SOUS-ACTION
 
@@ -5057,7 +4930,6 @@ L’AFPA a également contribué aux objectifs fixés par le Plan d’investisse
 Le Centre pour le développement de l’information permanente (Centre INFFO) est une association loi 1901 à but non lucratif créée par le décret n°76-203 du 1er mars 1976, qui constitue l’échelon national de l’information et de la documentation dans le domaine de la formation professionnelle. Une présentation de cette association est disponible dans le volet « Opérateurs ».
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 La subvention pour charge de service public prévue en LFI pour 2021 pour Centre Inffo s’élevait à 3,90  M€ en autorisations d’engagements et en crédits de paiement.
 
@@ -5096,7 +4968,6 @@ L’écart à la LFI s’explique par la prolongation de l’aide exceptionnelle
 De ce fait, pour les nouveaux contrats éligibles à l’aide unique aux employeurs d’apprentis (AUEA) signés entre le 1er juillet 2020 et le 30 juin 2022, la première année de versements au titre de l’AUEA est remplacée par les versements depuis le programme 364 de la mission Relance effectués au titre de l’aide exceptionnelle à l’apprentissage. Les montants engagés couvrent donc pour les nouveaux contrats d’apprentissage conclus durant cette période la deuxième et troisième année. Les montants engagés en 2021 au titre de l’AUEA concernent ainsi 252  922 contrats ayant bénéficié de l’aide exceptionnelle au titre de la première année et éligibles à l’AUEA au titre de la deuxième et troisième année du contrat d’apprentissage. Les crédits de paiement servent à financer le stock de contrats conclus avant la mise en place de l’aide exceptionnelle et le paiement des deuxième et troisième années d’AUEA. Les crédits dédiés à l’aide exceptionnelle sont quant à eux financés sur le programme 364 «  Cohésion » de la mission « Plan de relance ».
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 139 -->
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
@@ -5137,7 +5008,6 @@ La crise sanitaire et ses conséquences économiques ont conduit à un déséqui
 En plus des crédits du plan de relance, 2 Md€ en autorisations d’engagement et en crédits de paiement ont ainsi été ouverts par la loi n° 2021-1549 de finances rectificative pour 2021 afin de verser une subvention exceptionnelle à l’opérateur.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 L’intégralité des crédits disponibles a été versée à l’opérateur soit 2 Md€ en autorisations d’engagement et en crédits de paiement.
 
@@ -5184,7 +5054,6 @@ Ces écoles de production font l’objet d’une reconnaissance par l’État pr
 Deux nouvelles écoles ont été reconnues en 2021 par les ministères chargés de l'éducation nationale et de la formation professionnelle (arrêté du 3 novembre 2021), portant ainsi le total à 33 écoles.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 141 -->
 
 En 2021, l’exécution des crédits s’est élevée à 4,38 M€ en autorisation d’engagement et à 4,45 M€ en crédit de paiement pour un total de crédits ouverts en LFI 2021 de 4.84 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -5241,7 +5110,6 @@ L'exécution 2021 au titre du plan de relance constatée sur l'action 03 du prog
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -5272,7 +5140,6 @@ L’écart entre la LFI et la consommation découle de l’actualisation des pr�
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 143 -->
 
 ##### 3. Les exonérations pour les organismes d’intérêt général et associations en zone de revitalisation rurale (ZRR-OIG)
 
@@ -5321,7 +5188,6 @@ Cette exonération a fait l’objet d’une compensation par l’État pour la p
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 - En ce qui concerne la seconde exonération (prestataire), les crédits prévus en LFI pour 2021, pour compenser à la sécurité sociale le coût de l’exonération, s’élevaient à 1 227,81 M€ en autorisations d’engagements et en crédits de paiement. La dépense au titre de l’exercice 2021 s’élève à 1 155,81 M€ en autorisations d’engagements et 1 129,88 en crédits de paiement.
 
@@ -5362,7 +5228,6 @@ Les données d’activité ci-après constituent un premier bilan provisoire de 
 Il convient de noter que la prise en main par les différents acteurs (banques, acteurs associatifs de l’accompagnement et du financement de la création d’entreprise) et le décalage entre l’instruction des dossiers et la mise en place effective des garanties, ont contribué à reporter une partie de l’activité 2019 sur l’exercice 2020. De plus, les garanties sur les interventions financières (participations en capital, comptes courants d’associés, titres associatifs, etc.) au bénéfice des structures de l’ESS, dites garanties extra-bancaires, sont depuis 2018 en majorité prises en charge non plus par le FCS mais conjointement par le Fonds européen d’investissement (FEI) et Bpifrance.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 145 -->
 
 \2. Microcrédit personnel
 
@@ -5407,7 +5272,6 @@ Ce dispositif constitue une exonération de cotisations de sécurité sociale ac
 Elle porte sur la fraction de son revenu inférieure à un plafond annuel de la sécurité sociale au titre de sa nouvelle activité. Cette exonération concerne les cotisations d’assurance maladie et maternité, d’assurance invalidité et décès, d’allocations familiales et d’assurance vieillesse, à l’exception de la retraite complémentaire. Ces cotisations sont exonérées lorsque le revenu ou la rémunération est inférieur ou égal à 75 % du PASS. Au-delà de ce seuil de revenu ou de rémunération, le montant de l'exonération décroît linéairement et devient nul lorsque le revenu ou la rémunération est égal à 1 PASS.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 Si l’entrepreneur relève du régime général au titre de sa nouvelle activité, la même exonération porte sur les cotisations patronales et salariales de sécurité sociale dues au titre de son activité, à l’exclusion des cotisations AT-MP et des cotisations de retraite complémentaire.
 
@@ -5448,7 +5312,6 @@ Les actions suivantes ont ainsi été financées :
 - 5030 aides à l’accompagnement sur un financement crédits du PIC ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 147 -->
 
 - 896 425 € d’autorisations d’engagement et 730 780 € en crédits de paiement de crédits du PIC pour financer des études de faisabilité des aides au démarrage, des actions d’information et de sensibilisation ainsi que de soutien aux comités régionaux GEIQ. Ces dépenses ont permis de créer 11 GEIQ en 2021;
 
@@ -5489,7 +5352,6 @@ Dans le cadre du Plan de relance, 4,5 M€ en autorisations d’engagement et e
 La dépense totale au titre de l’exercice 2021 s’élève à 0,54 M€ en autorisations d’engagements et à 0,46 M€ en crédits de paiement. Après retraitement des erreurs d’imputation, la consommation au titre du plan de relance s’établit à 0,06 M€ en autorisations d’engagement uniquement.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 La sous-consommation des crédits PIJ s’explique par une trésorerie importante à disposition de l’ASP pour ce dispositif. En 2021, l’Agence des services et des paiement (ASP) a décaissé un montant total de 2,3  M€ pour le versement des primes.
 
@@ -5532,7 +5394,6 @@ Le Volontariat Territorial en Entreprise (VTE) est un dispositif créé par le G
 Il a vocation à favoriser l’orientation des étudiants et jeunes diplômés des établissements d’enseignement supérieur (notamment les écoles d’ingénieurs, écoles de management, écoles de design, universités…) vers des PME et ETI prioritairement localisées dans les régions de France qui ont besoin de ces compétences afin de contribuer à leur développement économique. Il ne s’agit pas d’un contrat de travail spécifique mais d’un label donné à un contrat.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 149 -->
 
 En 2020, dans le cadre de France Relance et du Plan 1Jeune1Solution, l’État a choisi de décliner ce dispositif et de l’adapter aux missions visant à accompagner les entreprises dans la transition énergétique et écologique.
 
@@ -5571,7 +5432,6 @@ La contribution au plan de relance de l'action 04 du programme 103 s'établit à
 - les formations ouvertes à distance (FOAD) : 151,96 M€ en autorisations d'engagement et 36,7 M€ en crédits de paiement. Il est à noter que ces crédits ont été budgétés sur le programme 103 et valorisés dans le cadre du plan de relance.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p150-t172 pages=150 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5602,7 +5462,6 @@ Le PIC poursuit deux objectifs majeurs :
 Le plan d’investissement dans les compétences traduit la volonté d’assurer la gestion prévisionnelle des emplois et des compétences, sectorielle et territoriale de la France et de favoriser la transformation du système de formation, en complément de la réforme structurelle portée par la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Il doit notamment permettre une meilleure articulation de l’offre de formation aux besoins des entreprises, territoire par territoire, et développer une logique de parcours certifiants au bénéfice prioritairement des personnes les moins qualifiées.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 151 -->
 
 ##### RESSOURCES
 
@@ -5617,7 +5476,6 @@ La dotation prévue en LFI 2021 au titre du Plan d’Investissement dans les Com
 A cela, il faut ajouter un montant total de reports de crédits 2020 sur 2021 de 268,41  M€ en AE et 693,80 M€ en CP, dont 266,43 M€ en AE et 683,22 M€ en CP pour le programme 103, et 1,98 M€ en AE et 10,58 M€ en CP pour le programme 155. Ces reports portent la dotation au titre du PIC à 3 637,06 M€ en AE et 3 830,97 M€ en CP avant mouvements.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 Après prise en compte des mouvements de crédits relatifs aux décrets de virement, décrets de transferts, aux recyclages d’AE, à la LFR et à la gestion de la réserve, l’ensemble des ressources attribuées aux activités PIC en 2021 s’élevait finalement à 5 332,41 M€ en AE et 4 458,86 M€ en CP dont :
 
@@ -5668,7 +5526,6 @@ Dans le détail, après correction des erreurs d’imputation, la consommation s
 Sur le PIC - périmètre initial l’écart en CP s’explique par l’effet négatif de la crise sanitaire sur les entrées en formation en 2020, dont l’impact budgétaire s’est observé en 2021, mais également par le fonctionnement en AE égales aux CP du fonds de concours France Compétences qui ne correspond pas au rythme réel de décaissement des conventions financières du PIC, celles-ci faisant généralement l’objet de versement de CP sur plusieurs années. L’exécution en CP a également été marquée par une moindre consommation sur les conventions les Pactes régionaux d’investissement dans les compétences (PACTEs) 2020.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 153 -->
 
 Les principales actions financées se décomposent selon les orientations suivantes :
 
@@ -5691,7 +5548,6 @@ Financer des parcours de formation et l’accompagnement vers l’emploi (2 664
 - Les formations du numérique via le lancement d’un grand marché sur les formations labellisées « Grande Ecole du Numérique » à hauteur de 45 M€ en AE et 22,50 M€ en CP en 2021.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 - Les formations ouvertes et à distance (FOAD) qui ont fait l’objet d’un focus particulier en 2021 afin de répondre au besoin grandissant de ces formations dans le contexte de la crise sanitaire et de l’évolution des pratiques éducatives. Les montants financiers du marché national FOAD s’élèvent ainsi à 150,96 M€ en AE et 36,69 M€ de CP en 2021. Il est à noter que ces crédits ont été valorisés dans le cadre du plan de relance.
 
@@ -5720,7 +5576,6 @@ Pour faire face à la hausse attendue de la demande d’emploi des jeunes dans u
 Cette action se déclinera en 2021 et 2022 à travers les Pactes régionaux d’investissement dans les compétences, contractualisés avec les régions en 2021.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 155 -->
 
 En LFI 2021, 700 M€ d’autorisations d’engagement et 175 M€ de crédits de paiement étaient inscrits au titre de cette mesure sur le programme 364.
 
@@ -5755,7 +5610,6 @@ L’exécution 2021 du Plan DELD s’élève donc à 380,05 M€ en AE et 152,0
 Il est à noter que 20 M€ en AE et 8 M€ en CP ont été imputés par erreur sur un code activité du Plan DELD, alors qu’ils concernaient un dispositif financé par le PIC – périmètre initial (« Challenge Innovation »).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 L’ensemble des entrées en formation/accompagnement à travers ces différents dispositifs en 2021 est réparti de la manière suivante : (ces données demeurent provisoires et estimatives)
 
@@ -5776,7 +5630,6 @@ Le détail de l’exécution 2021 est précisé dans la partie « Justification
 Sur le programme 155, l’exécution est de 15,18 M€ en AE et de 15,66 M€ en CP. Ce financement a permis de déployer plusieurs opérations de communication (Dicom), la conduite de développements SI afférents aux actions PIC (Dnum) ou encore de poursuivre les études d’impact du PIC (Dares). Le détail de l’exécution 2021 est précisé dans la partie « Justification au premier euro » du programme 155.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 157 -->
 
 <!-- tableau id=p157-t201 pages=157 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Aide exceptionnelle apprentissage
@@ -5792,7 +5645,6 @@ La loi de finance initiale pour 2021 ne prévoyait pas de crédit en autorisatio
 L'intégralité des crédits ouverts sur ce dispositif le sont sur le programme  364 "plan de relance".
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5833,7 +5685,6 @@ L'intégralité des crédits ouverts sur ce dispositif le sont sur le programme�
 La plupart des crédits versés aux opérateurs depuis le programme 103 correspond à des subventions pour charges de service public (SCSP). Il est à noter qu'une subvention exceptionnelle de 2 Md€ en autorisations d'engagement et en crédits de paiement a été versée à France compétence en 2021 afin de combler les pertes de recettes liée à la crise sanitaire.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 159 -->
 
 En dehors des subventions pour charges de services publics versés à Pôle emploi, à l'Afpa et à Centre Inffo, dont les montants ont été justifiés supra, les principaux éléments retracés dans le tableau relèvent :
 
@@ -5887,7 +5738,6 @@ Le nombre d’emplois rémunérés par France Compétences en 2021 respecte le p
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
 Le nombre d’emplois rémunérés par France Compétences en 2021 respecte le schéma d'emplois (SE) en ETP prévu par la loi de finance initiale (7 ETP supplémentaires).
 
@@ -5903,7 +5753,6 @@ Le nombre d’emplois rémunérés par France Compétences en 2021 respecte le s
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 161 -->
 
 ## Opérateurs
 
@@ -5940,7 +5789,6 @@ L’AFPA a également contribué aux objectifs fixés par le Plan d’investisse
 En outre, dans le cadre du Plan de relance, l’AFPA est chargé de la mise en œuvre du programme «  La Promotion 16-18 » initié en octobre 2020.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p162-t188 pages=162 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5981,7 +5829,6 @@ Les dotations en fonds propres versées par le programme 362 correspondent aux f
 Les financements portés par le programme 364, correspondent quant à eux au programme La Promo 16-18, qui est un programme de remobilisation des jeunes décrocheurs mineurs, non scolarisés, ni en formation, ni en emploi, ni en apprentissage et qui constitue un outil répondant à l’obligation de formation des 16-18 ans - déclinaison de la stratégie nationale de lutte contre la pauvreté - mis en place dans le cadre du Plan de relance pour la jeunesse.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 163 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -6033,7 +5880,6 @@ Cet écart a toutefois été en partie compensé par une activité plus importan
 Enfin, le compte financier intègre des versements complémentaires de l’État, réalisés pour un montant total de 106,5 M€, au titre de l'accompagnement de l'opérateur dans son projet de restructuration, et notamment la mise en œuvre de son plan de sauvegarde de l’emploi.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLR 2021 -->
 
 S’agissant des charges, la crise énergétique ayant frappé l’Europe courant 2021, s’est également traduite par une augmentation historique des tarifs de gaz et d’électricité, ayant engendré un surcoût de 11  M€ par rapport au budget initial.
 
@@ -6070,7 +5916,6 @@ L’écart entre le budget initial et le compte financier 2021 résulte principa
 L’écart entre la prévision des emplois rémunérés par l’AFPA et la réalisation s’explique d’un part par la hausse du plafond d’emploi dans le cadre de la loi n° 2021-1549 du 1er décembre 2021 afin de tenir compte des retards dans la mise en œuvre du plan de transformation de l’opérateur, et d’autre part par l’autorisation de recruter des CDD hors plafond pour le déploiement de la nouvelle stratégie commerciale de l’AFPA et du dispositif Promo 16.18
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 165 -->
 
 #### OPÉRATEUR Centre info - Centre pour le développement de l'information sur la formation permanente
 
@@ -6097,7 +5942,6 @@ Dans le contexte d’une réflexion sur un éventuel rapprochement avec France C
 La subvention de l’État pour charges de service public a permis à Centre Inffo, conformément à ses objectifs, de participer activement à l’information, au soutien et à la professionnalisation des acteurs et des bénéficiaires de la formation continue. Elle s’élève à 3,83 M€ en 2021 en autorisations d’engagement et en crédits de paiement après neutralisation des retraits d’engagements juridiques basculés (REJB) pour un montant inscrit en LFI 2021 de 3,90 M€. L’écart à la LFI 2021 s’explique par l’application d’une mise en réserve.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -6149,7 +5993,6 @@ Comme en 2020, la pandémie de Covid-19 a eu un impact fort sur les modalités d
 Le déficit s’explique également en partie par une baisse du chiffre d’affaire de 1,19  M€ lié à l’absence de tenue d’Université d'hiver de la formation professionnelle (UHFP) en 2021.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 167 -->
 
 <!-- tableau id=p167-t141 pages=167 -->
 - **Titre** : TRÉSORERIE
@@ -6190,7 +6033,6 @@ L’opérateur France compétences intervenant dans le champ de la formation pro
 Établissement public sui generis à gouvernance quadripartite, France compétences a repris l’ensemble des missions opérationnelles auparavant exercées par le Conseil national de l'emploi, de la formation et de l'orientation professionnelles (CNEFOP), le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et le Comité interprofessionnel pour l'emploi et la formation (COPANEF). Il est notamment en charge :
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLR 2021 -->
 
 - de répartir les fonds de l’alternance et de la formation professionnelle auprès des opérateurs de compétence (OPCO) et des régions, y compris les fonds dédiés au compte personnel de formation (CPF) gérés par la Caisse des dépôts et consignations, ainsi que la formation des demandeurs d’emploi par le biais d’un fond de concours ;
 
@@ -6221,7 +6063,6 @@ En 2021, l’institution a poursuivi son activité et a pleinement investi ses m
 Dans un contexte financier difficile, France compétences s’est mis en situation d’assurer son rôle de financeur et de rassurer les acteurs, contribuant ainsi à la poursuite du très fort développement de l’apprentissage et du compte personnel de formation (CPF) : en donnant de la visibilité aux acteurs tout au long de l’année ; en alimentant les décideurs en prévisions financières et en propositions ; en recourant à l’emprunt pour gérer les difficultés de trésorerie. L’État est intervenu en soutien à l’établissement, en dotant le budget de 2,850 Mds€, dont 100 M€ pour le financement des projets de transition professionnelle (PTP) et 2,750 Mds€ en soutien financier exceptionnel à France compétences, détaillé infra
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 169 -->
 
 <!-- tableau id=p169-t149 pages=169 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6248,7 +6089,6 @@ Les dépenses de l’État en 2021 se composent de la façon suivante :
 - 2 Md€ de subvention exceptionnelle en provenance du programme 103 « accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail emploi », afin de combler les pertes de recettes liée à la crise sanitaire. Les conséquences économiques de cette crise ont en effet conduit à un déséquilibre des finances de l’opérateur par effet de ciseau : les recettes de l’opérateur se sont rétractées sous l’effet de la diminution de la masse salariale (la baisse de recettes de l’opérateur liée à la crise COVID est provisoirement estimée à environ 2 Md€), tandis que les dépenses ont continué d’augmenter dans un contexte de succès exceptionnel de l’apprentissage (plus de 700 000 entrées attendues en 2021) et de la mobilisation en forte augmentation par les actifs de leurs droits CPF. Ces crédits ont été ouverts dans le cadre de la loi n°2021-1549 de finances rectificative du 1er décembre 2021.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -6298,7 +6138,6 @@ Les principales raisons expliquant l’atterrissage 2021 et le passage d’une p
 - la forte hausse de l’apprentissage en 2021 (+ 37 %) avec plus de 700 000 contrats signés dans le secteur privé. Pour rappel, le budget initial était construit sur la base d’un volume d’apprentis identique à 2020. Cette hausse a fortement pesé sur la ligne péréquation inter-branches de France compétences (refinancement des OPCO qui n’ont pas les ressources financières suffisantes pour faire face à leurs engagements en contrats de professionnalisation, contrats d’apprentissage et Pro A) ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 171 -->
 
 - le dynamisme du compte personnel de formation (CPF) : une très forte montée en puissance du CPF avec 2,2 millions d’actions de formation engagées pour 2,7 Md€ contre une budgétisation initiale à hauteur d’1,4 milliard d’€.
 
@@ -6334,7 +6173,6 @@ A noter également que le versement de la dotation de 2 Md€ le 15 décembre 2
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p172-t161 pages=172 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6362,7 +6200,6 @@ Le nombre d’emplois rémunérés par France Compétences en 2021 respecte le p
 # PROGRAMME 111 : Amélioration de la qualité de l'emploi et des relations du travail
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6395,7 +6232,6 @@ En 2021, la DGT est restée mobilisée dans la gestion de la crise sanitaire. En
 L’Agence nationale pour l’amélioration des conditions de travail (Anact) a également poursuivi l’accompagnement des entreprises dans le contexte de crise, notamment à travers son dispositif « Objectif Reprise » (favoriser la poursuite ou la reprise durable de l’activité en combinant santé au travail et performance de l’entreprise) dédié aux entreprises de moins de 250 salariés.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Bilan stratégique Programme n° 111 175 -->
 
 Parallèlement, l’intégration des associations régionales pour l'amélioration des conditions de travail (Aract) à l’Anact, qui vise à consolider le réseau et améliorer son offre de services, a été actée par la loi du 2 août 2021. Les travaux de concertation se sont poursuivis sur ce sujet structurant, ainsi que sur la préparation du troisième contrat d’objectifs et de performance (COP 2022-2025) de l’opérateur.
 
@@ -6422,7 +6258,6 @@ Par ailleurs, les organisations professionnelles d’employeurs ont candidaté e
 Toujours en matière de démocratie sociale et de mesure de la représentativité, l’année 2021 a été marquée par la publication de l’ordonnance du 21 avril 2021 relative aux modalités de représentation des travailleurs indépendants recourant pour leur activité aux plateformes pour le secteur des activités de conduite d'une voiture de transport avec chauffeur (VTC), et celui des activités de livraison de marchandises à vélo, scooter ou tricycle, qui représentent près de 100 000 travailleurs indépendants.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Bilan stratégique PLR 2021 -->
 
 Pour chacun de ces secteurs d’activité, une élection de représentativité nationale sera organisée avant le 31 décembre 2022, afin de permettre aux travailleurs indépendants de désigner les organisations qui les représenteront. Cette mission d’organisation revient à l’Autorité des relations sociales des plateformes d’emploi (ARPE), établissement public placé sous la tutelle du ministère chargé de l’emploi et du ministère chargé des transports, dédié à la régulation des relations sociales entre plateformes et travailleurs indépendants qui recourent aux plateformes, à la diffusion d’informations et à la concertation. Le financement de l’ARPE est assuré par la « taxe sur les exploitants de plateformes de mise en relation par voie électronique en vue de fournir certaines prestations de transport », instaurée par l’article 116 de la loi de finances pour 2022.
 
@@ -6449,7 +6284,6 @@ En matière de lutte contre le travail illégal, l'objectif prioritaire de contr
 En matière de lutte contre la fraude au détachement, la mobilisation du SIT a permis d’obtenir des résultats significatifs en 2021. Avec 16 023 interventions menées en 2021, les services ont soutenu leur niveau de mobilisation, malgré les effets de la crise sanitaire et la baisse du nombre de salariés détachés de 22 % entre 2020 et 2021.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Bilan stratégique Programme n° 111 177 -->
 
 L’évolution du cadre juridique a permis de compléter l’arsenal de textes visant à garantir les droits des salariés détachés et à renforcer les pouvoirs de contrôle et de sanction :
 
@@ -6492,7 +6326,6 @@ Dans le cadre de la lutte contre le recours aux faux statuts (faux travailleurs 
 ##### INDICATEUR 4.2 : Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6534,7 +6367,6 @@ Ainsi, 50 % des contrôles opérés par l’inspection du travail ont vocation 
 Le reste de l’activité de contrôle prend en compte des priorités d’action identifiées au niveau régional ou des unités de contrôle, afin de répondre aux demandes locales d’interventions en cas d’accident du travail, de conflits collectifs et plus globalement sur tous les sujets sur lesquels la vie économique de l’entreprise va rendre nécessaire l’intervention des services de l’inspection du travail sans que cela soit prévisible.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 179 -->
 
 S’agissant du premier sous-indicateur, relatif à la part des interventions des services de l’inspection du travail portant sur les priorités de la politique du travail, sur l'ensemble des interventions, l’objectif pour 2021 de 50 %, fixé au PAP 2021, a été relevé à 67 % au PAP 2022 : après la suspension du plan national d’actions (PNA) en 2020, du fait de la crise sanitaire, sa reprise en 2021 s’est accompagnée d’un rattrapage des interventions du SIT sur les priorités nationales.  En 2021, les interventions prioritaires sur les mesures de sorties de crise, et notamment le contrôle l’activité partielle se sont maintenues à un niveau important. Cependant, le taux de réalisation du sous-indicateur à 66 %, témoigne de la bonne prise en compte par les services de ces priorités dans leurs plans de charge général.
 
@@ -6569,7 +6401,6 @@ Mode de calcul de l’indicateur : Il s’agit de la proportion de temps opérat
 Les données sont extraites de l’outil de gestion analytique du temps Saraweb commun à l’ANACT et aux ARACT.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -6608,7 +6439,6 @@ En 2021, les actions du réseau Anact-Aract relevant de cet indicateur ont plus 
 S'agissant du second indicateur, l’objectif consistant à fixer la part des interventions «  amiante » sur l’ensemble des interventions à 6,5 % visait une mobilisation accrue des services au regard de la réalisation des années passées. Le résultat final atteint 5,5 %, supérieur de 1,4 point à celui de 2020. C’est le meilleur résultat obtenu depuis 5 ans (pour mémoire, il était de 3,1 % en 2016). Bien qu’il soit nécessaire de noter qu'en 2020 et 2021, l’activité du bâtiment a connu un ralentissement lié à la crise sanitaire (confinement, chômage partiel, baisse du nombre de mise en chantier…).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 181 -->
 
 Le taux de réalisation de l’objectif initial (16 000interventions ramenées à 15 000 afin de tenir compte de la mobilisation du service de l'inspection du travail sur le PNE) a, en réalité été dépassé à fin 2021 à hauteur de 107  % pour 16 050 interventions, ce qui relativise le fait que le taux réalisé (5,5 %) du nombre d’interventions sur l’amiante rapporté au nombre total d’interventions, soit en deçà du taux attendu (6,5 %).
 
@@ -6658,7 +6488,6 @@ Source des données  : DGT
 Mode de calcul : L’indicateur porte sur l’ensemble des accords examinés par les partenaires sociaux, tant en procédure dite « normale » qu’en procédure dite « accélérée », dans le cadre de la sous-commission des conventions et accords de la Commission nationale de la négociation collective et de la formation professionnelle.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLR 2021 -->
 
 Cet indicateur est calculé sur la période comprise entre la demande d’extension, matérialisée par l’envoi d’un récépissé, et la date de signature de l’arrêté d’extension. Les accords donnant lieu à un refus d’extension sont exclus du périmètre de calcul.
 
@@ -6677,7 +6506,6 @@ Comme le montre l’enquête dialogue social réalisée en 2021, la progression 
 S'agissant de l'indicateur 3.2 « Délai d’extension par l’administration du travail des accords de branche », l’effort de réduction des délais d’instruction et du stock d’accords à étendre, qui avait connu une augmentation importante en 2018, en lien avec le délai d'appropriation des nouvelles règles induites par les ordonnances relatives au renforcement de la négociation collective n° 2017-1385 et 2017-1388, s’est poursuivi en 2021, après des résultats encourageants en 2020, malgré l’impact de la crise sanitaire. Les actions menées en coordination avec l’ensemble des bureaux instructeurs des directions du ministère du travail et, plus largement, des services des ministères sociaux, qui contribuent à la procédure d’extension ont ainsi permis d’atteindre les objectifs fixés dans le cadre du PAP s’agissant de la part des accords de branche étendus en moins de six mois.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 183 -->
 
 #### OBJECTIF 4 – Lutter efficacement contre le travail illégal et la fraude au détachement
 
@@ -6722,7 +6550,6 @@ Source des données  : DGT (base WIKI’T)
 Mode de calcul : sous-indicateur 1 : Nombre d’interventions en matière de prestations de service internationales/nombre total d’interventions sous-indicateur 2 : Nombre d’interventions en matière de PSI ayant donné lieu à sanctions administratives et/ou à procès-verbaux en matière de prestations de service internationales/nombre d’interventions sur les PSI
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -6747,14 +6574,12 @@ En matière de lutte contre les fraudes au détachement, il importe de pouvoir a
 L’objectif du premier sous indicateur, relatif à la part des interventions des services de l’inspection du travail en matière de prestations de service internationales, sur l’ensemble des interventions, est quasiment atteint à 6,4  % pour une prévision à 6,5 %. La lutte contre la fraude au détachement constitue une priorité gouvernementale. Les services sont mieux outillés et accèdent à une base d’informations (SIPSI) toujours enrichie. Le dispositif juridique a été renforcé (obligations incombant aux entreprises, pouvoir de contrôle des agents, sanctions aggravées). Par ailleurs, la ministre du travail a publié une instruction fin septembre 2021, visant à renforcer les contrôles. Tous ces éléments favorisent les interventions en ce domaine.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 185 -->
 
 En 2021 dans le cadre de l’action d’information et de sensibilisation des travailleurs mobiles en agriculture, à l’initiative de l’Autorité européenne du travail à laquelle la DGT a pris part, plusieurs inspections conjointes ont été réalisées dans le secteur agricole (maraîchage et viticulture), afin de vérifier le respect du noyau dur de la réglementation. Pour la réalisation de ces inspections conjointes, 3 pays ont été associés : l’Espagne,la Bulgarie et l’Italie.
 
 S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à sanctions), l’objectif est dépassé  : la réalisation s’établit à 4 % (cible 3 %). L’évolution du cadre réglementaire, l’évolution d’un système d’information plus complet, un meilleur ciblage des contrôles, l’outillage mis à disposition (guide d’intervention) expliquent ce résultat.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6801,7 +6626,6 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Présentation des crédits et des dépenses fiscales Programme n° 111 187 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6834,7 +6658,6 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p188-t222 pages=188 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6878,7 +6701,6 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Présentation des crédits et des dépenses fiscales Programme n° 111 189 -->
 
 <!-- tableau id=p189-t164 pages=189 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -6898,7 +6720,6 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6930,10 +6751,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Présentation des crédits et des dépenses fiscales Programme n° 111 191 -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -6974,7 +6793,6 @@ La consommation renseignée pour les autorisations d'engagement (AE) à hauteur 
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 193 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7002,7 +6820,6 @@ Au titre de la Loi de finances rectificative n°2021-1549 du 1er décembre 2021,
 Les crédits de mise en réserve initiale de 5 604 884 € en AE et 3 187 193 € en CP ont été annulés à hauteur de 4 604 884 € en AE et 2 187 193 € en CP par la loi de finances rectificative n°2021-1549 du 1er décembre. 1 000 000  € en AE et CP ont été conservés pour être reportés en 2022.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -7042,7 +6859,6 @@ La mesure d’audience patronale a été réalisée à l’été 2021 et a été
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 195 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -7094,7 +6910,6 @@ Du fait du décalage de la date du scrutin, certaines dépenses budgétées init
 - une partie importante des dépenses d’éditique.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLR 2021 -->
 
 La mesure de la représentativité patronale, issue de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et au dialogue social, est le pendant de la réforme de la représentativité syndicale. La représentativité des organisations patronales est elle aussi fondée sur des critères objectifs, démocratiques et vérifiables.
 
@@ -7105,7 +6920,6 @@ Le montant total du projet s’élève à 34,85 M€, pour un coût du projet a
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 197 -->
 
 <!-- tableau id=p197-t164 pages=197 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7139,7 +6953,6 @@ Ces projets génèrent des gains métiers importants. Ils permettent d’optimis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLR 2021 -->
 
 Le montant des restes à payer du programme 111 à fin 2021 s’élève à 88,11 M€. Il porte essentiellement sur :
 
@@ -7160,7 +6973,6 @@ Pour 68 M€, les restes à payer correspondent aux tranches CP 2022 et 2023 de
 Le restes à payer avec des paiements prévus en 2022 s'élèvent à 41,58 M€.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 199 -->
 
 ### Justification par action
 
@@ -7203,7 +7015,6 @@ Les montants versés sur le programme 111 s’élèvent à 0,13 M€ en AE et e
 S’agissant des autres dépenses de fonctionnement, pour un total de 1 M€ en AE et 0,78 M€ en CP, elles concernent également le domaine de la recherche et de l’exploitation des études, en administration centrale pour 0,73  M€ en AE et 0,60 M€ en CP et dans les services territoriaux pour 0,27 M€ en AE et 0,18 M€ en CP.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -7244,7 +7055,6 @@ Les autres dépenses concernent la recherche et l’exploitation des études :
 En application du décret n° 2018- 813 du 26.09.2018, modifiant la répartition des compétences en matière de désignation des conseillers prud’hommes, il revient désormais à la Direction des Services Judiciaires de procéder aux désignations complémentaires, au contrôle de la recevabilité des candidatures et du respect des conditions attachées à ces candidatures. Cette modification réglementaire a permis au ministère du travail d’économiser, en 2021, les moyens en assistance à maîtrise d’ouvrage, maîtrise d’œuvre et utilisation du centre de traitement des candidatures prévus pour la campagne de désignation complémentaire annuelle.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 201 -->
 
 Par ailleurs, en application des règles communes, les subventions versées à des organismes dès lors que ceux-ci figurent dans la liste des opérateurs de l’État, quels que soient leur statut et leur tutelle, sont imputées comme subventions pour charges de service public, dans la mesure où l’opérateur ne redistribue pas la subvention à un bénéficiaire final.
 
@@ -7272,7 +7082,6 @@ Enfin, la faible consommation du dispositif de prise en charge des frais du déf
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p202-t152 pages=202 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7316,7 +7125,6 @@ Ils correspondent à des dépenses :
 - dans le cadre la formation économique, sociale et syndicale pour les formations dispensées par les instituts régionaux du travail (3,89 M€ en AE et 1,29 M€ en CP)
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 203 -->
 
 - aux actions relatives à l’élaboration d’un socle de formation au dialogue social commun aux salariés et aux employeurs, réalisé par l’institut national du travail, de l’emploi et de la formation professionnelle (INTEFP) (0,70 € en AE et 0,59 M€ en CP) ;
 
@@ -7348,7 +7156,6 @@ Enfin, s’agissant du soutien aux acteurs du dialogue social au niveau territor
 L'action 04 "Lutte contre le travail illégal" ne porte pas de crédits. C'est cette action qui sous-tend l'action de l'inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" de la mission "travail et emploi".
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7394,7 +7201,6 @@ Ont également été imputées comme subventions pour charges de service public,
 - l’opérateur ne redistribue pas la subvention à un bénéficiaire final.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 205 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -7432,7 +7238,6 @@ Ont également été imputées comme subventions pour charges de service public,
 En 2021, l'Anact a respecté les objectifs fixés en LFI tant pour le plafond d'emplois (67 ETPT consommés au 31 décembre pour un plafond 2021 fixé à 68 ETPT) que pour le schéma d'emplois (-4 ETP au 31 décembre 2021, pour un objectif à -2 ETP).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -7469,7 +7274,6 @@ Dans la version finalisée du PST 4, ces documents ont permis de développer le 
 - l’action 2-3 « Mieux évaluer et prévenir les risques psychosociaux ».
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Opérateurs Programme n° 111 207 -->
 
 L’Anact a également contribué aux travaux de rédaction des autres fiches actions concernant :
 
@@ -7498,7 +7302,6 @@ Enfin, en 2021, l’Agence a engagé la production d’un rapport d’analyse de
 - Optimisation des processus internes et respect des orientations budgétaires : dans le prolongement des travaux conduits chaque année pour améliorer son fonctionnement interne, l’Anact s’est concentrée en 2021 sur l’optimisation des opérations de paie. Les opérations menées ont permis de sécuriser les calculs associés aux opérations de paye. Les travaux d’ores et déjà engagés concernant le choix d’un futur SIRH permettront de simplifier davantage le processus.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p208-t175 pages=208 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7523,7 +7326,6 @@ La subvention pour charge de service public (SCSP, catégorie 32) de l'ANACT a �
 Par ailleurs, le montant affiché des subventions pour charges de service public figurant au tableau de financement de l’État pour le P111 (9,97 M€) diffère de celui de la subvention pour charges de service public du compte de résultat de l’opérateur (9,77 M€). Le montant du conventionnement spécifique de 0,2 M€ réalisé avec l’ANACT pour le financement du dispositif d’appui aux relations sociales (AreSo) a été comptabilisé dans la subvention pour charges de service public versée à l’opérateur, mais a été intégré dans les autres produits du compte de résultat. Il en est de même pour le montant de la convention conclue par l'ANACT avec le ministère de l'éducation nationale, de la jeunesse et des sports (0,15 M€), intégrée aux autres produits du compte de résultat et comptabilisée en SCSP versée à l'opérateur.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Opérateurs Programme n° 111 209 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -7572,7 +7374,6 @@ Pour les mêmes motifs que dans le tableau de financement de l’État, le monta
 La baisse des revenus d'activité a été compensée presque entièrement par une baisse des charges de l'opérateur, en fonctionnement et en intervention, générant un compte de résultat 2021 déficitaire au niveau prévu initialement, et une diminution du fond de roulement.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p210-t141 pages=210 -->
 - **Titre** : TRÉSORERIE
@@ -7622,7 +7423,6 @@ La baisse des revenus d'activité a été compensée presque entièrement par un
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Opérateurs Programme n° 111 211 -->
 
 <!-- tableau id=p211-t162 pages=211 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -7684,7 +7484,6 @@ La baisse des revenus d'activité a été compensée presque entièrement par un
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p212-t161 pages=212 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7712,7 +7511,6 @@ La consommation des emplois sous plafond s’élève à 67 ETPT en 2021, contre 
 # PROGRAMME 155 : Conception, gestion et évaluation des politiques de l'emploi et du travail
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7749,7 +7547,6 @@ C’est pourquoi, des arbitrages interministériels ont été sollicités et ont
 En second lieu, le programme 155 a été également fortement affecté par le prolongement de la crise sanitaire tout au long de l’année 2021. Comme en 2020, des recrutements supplémentaires ont été exceptionnellement autorisés au regard du surcroit d’activité très important pesant sur les services déconcentrés au titre de la gestion de la crise. Ces renforts, à hauteur de 237 ETPT, ont été chargés plus particulièrement d’instruire  les demandes d’activité partielle et de réaliser les contrôles en la matière.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Bilan stratégique Programme n° 155 215 -->
 
 Au total, le plafond d’emplois du programme 155 a été porté à 8 201 ETPT (+ 397 ETPT) par la loi de finances rectificative du 1er décembre 2021.
 
@@ -7784,7 +7581,6 @@ Ils ont également continué en 2021 à porter la subvention pour charges de ser
 ##### INDICATEUR 3.1 : Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7834,7 +7630,6 @@ A noter que la méthodologie interministérielle d’élaboration du ratio d’e
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 217 -->
 
 Commentaires techniques
 
@@ -7869,7 +7664,6 @@ La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°8
 Les ministères sociaux poursuivent leur politique volontariste en matière d’insertion et de maintien dans l’emploi des personnes en situation de handicap énoncées dans les différents plans pluriannuels depuis 2005. Cette politique s’inscrit pleinement dans le cadre du « label diversité », obtenu en 2012 et renouvelé en 2020 et du « label Égalité », obtenu en 2018 et renouvelé en 2020.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLR 2021 -->
 
 La cible légale fixée à 6 % reste la cible prévisionnelle à atteindre a minima pour la DRH.
 
@@ -7915,7 +7709,6 @@ Conformément à la méthodologie interministérielle, le dénominateur est éta
 Il est précisé que les chiffres ci-dessus tiennent compte de la mise à jour opérée par la Direction du numérique sur sa base de données des boîtes à lettres électroniques qui comportait des doublons suite à diverses réorganisations de services.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 219 -->
 
 #### INDICATEUR
 
@@ -7977,7 +7770,6 @@ Taux d’écart budgétaire ( %) = moyenne des écarts entre budgets réactuali
 Taux d’écart calendaire ( %) = moyenne des écarts entre durées réactualisées et durées prévues initialement = Σ (Durée réactualisée – Durée initiale) / Σ Durée initiale
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -8010,7 +7802,6 @@ L’attente des conclusions du PAE et le besoin de sécuriser l’appropriation 
 S’agissant des systèmes d’information, le périmètre est défini par la liste actualisée annuellement par la direction interministérielle du numérique (DINUM) des 50 projets informatiques sensibles pour le gouvernement. En 2021, aucun projet retenu dans cette liste pour le ministère du travail, de l’emploi et de l’insertion, n’est financé sur le programme 155.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 221 -->
 
 #### OBJECTIF 3 – Améliorer la qualité du service rendu dans les autres fonctions transversales
 
@@ -8051,7 +7842,6 @@ La visibilité mesurée en « occasions de voir » reste très supérieure à 
 Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre plus de 80 000 visiteurs par mois, soit plus d’un million de personnes sur l’année.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -8094,7 +7884,6 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 223 -->
 
 <!-- tableau id=p223-t164 pages=223 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -8133,7 +7922,6 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8187,7 +7975,6 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 225 -->
 
 <!-- tableau id=p225-t443 pages=225 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8217,7 +8004,6 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p226-t172 pages=226 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8258,7 +8044,6 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 227 -->
 
 <!-- tableau id=p227-t136 pages=227 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -8307,7 +8092,6 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p228-t136 pages=228 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -8336,7 +8120,6 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 229 -->
 
 ## Justification au premier euro
 
@@ -8381,7 +8164,6 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p230-t136 pages=230 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -8426,7 +8208,6 @@ Deux modifications de maquette sont intervenues en 2021 :
 - un transfert sortant (décret n° 2021-1509 du 19 novembre 2021) à destination du programme 354 « Administration territoriale de l’État » de la mission « Administration générale et territoriale de l’État », destiné au financement de l’extension du périmètre du secrétariat général aux moyens mutualisés (SGAMM) d’Île-de-
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 231 -->
 
 France à la direction régionale de l’économie, de l’emploi, du travail et des solidarités (DREETS): pour un montant de 253.111 € en AE et CP (5 ETPT)
 
@@ -8461,7 +8242,6 @@ France à la direction régionale de l’économie, de l’emploi, du travail et
 - un virement entrant (décret n°2021-831 du 28 juin 2021) depuis le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » d’un montant de 5 629 605€ en AE au titre du financement des actions d’évaluation, de communication et de développement informatique dans le cadre du support du plan d’investissement dans les compétences (PIC) ;
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 - un virement entrant (décret n°2021-831 du 28 juin 2021) depuis le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » d’un montant de 3 000 000€ en AE et CP au titre du financement d’actions de communication sur des dispositifs du Plan de relance relatifs au champ Travail-emploi ;
 
@@ -8505,7 +8285,6 @@ Enfin, un total de 2 894 518 € d’AE affectées non engagées (AENE) a ét�
 Ont été rattachés par voie de fonds de concours des crédits à hauteur de 1,93 M€ en AE et CP au titre de l'assistance technique du fonds social européen (AT-FSE).
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 233 -->
 
 Le détail est précisé dans la partie « origine et emploi des fonds de concours et attributions de produits ».
 
@@ -8550,7 +8329,6 @@ En 2021, les quatre fonds de concours suivants ont été abondés en crédits HT
 1-1-00573 - Participation de l'UE au financement d'enquêtes et d'études sur les politiques publiques du travail et de l'emploi : ce fonds porte les crédits en provenance de l’Union européenne et permettant de cofinancer des travaux menés par la Direction de l'Animation de la recherche, des Études et des Statistiques du ministère chargé du travail.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 1-2-00457 - Investissement d'avenir : Transition numérique de l'État et modernisation de l'action publique et participation à des opérations de communication dans les domaines du travail et de l'emploi : ce fonds porte les crédits hors titre 2 destinés au soutien du Programme d’investissement d’avenir (PIA), en matière notamment de communication et de systèmes d’information.
 
@@ -8600,7 +8378,6 @@ La réserve de précaution, constituée en début d'exercice, s'élevait à 2 7
 Titre 2 ouverts en loi de finance initiale. Elle a été rendue disponible en fin de gestion pour être consommée.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 235 -->
 
 ###### Hors titre 2
 
@@ -8642,7 +8419,6 @@ En fin de gestion 2021, elle a été pour partie annulée (2 287 079€ en AE e
 Le plafond d’emplois pour 2021, fixé à 7 804 ETPT en LFI, a été porté à 8 201 ETPT (+ 397 ETPT) par la loi de finances rectificative du 1er décembre 2021. Cette révision a été rendue nécessaire, d’une part, en raison des inadéquations constatées entre les transferts inscrits en LFI 2021 au titre de la réforme de l’organisation territoriale de l’État (OTE) et la réalité de départs (+ 160 ETPT) et, d’autre part, en raison de la poursuite de la crise sanitaire et du recrutement d’agents contractuels dans les services déconcentrés, chargés d’instruire les demandes d’activité partielle et de réaliser les contrôles en la matière (+ 237 ETPT). Ces derniers recrutements ont fait l’objet d’une autorisation exceptionnelle compte tenu du surcroît d’activité très important pesant sur les services déconcentres au titre de la gestion de la crise. Pour mémoire, ces recrutements d’agents sur contrats non pérennes n’impactent que le plafond d'emplois, et sont sans impact sur le schéma d'emplois.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 La répartition par catégorie d’emplois du plafond 2021 (LFI+LFR 2021) prend en compte deux éléments :
 
@@ -8688,7 +8464,6 @@ RÉPARTITION DES EFFECTIFS
 Le schéma d’emploi exécuté en 2021 sur le programme 155 est de -319 ETP, alors qu’il avait été fixé à -221 ETP en LFI 2021.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 237 -->
 
 Cette situation résulte principalement des difficultés à procéder aux recrutements en période de crise sanitaire et de la nécessaire prudence prévalant dans la gestion, compte tenu de la réforme OTE et de l'obtention d'arbitrages interministériels intervenus au second semestre pour compenser les inadéquations entre la programmation des transferts de postes et la situation réelle des agents.
 
@@ -8739,7 +8514,6 @@ Les postes vacants dans la filière administrative à la rentrée 2021 n’ont p
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p238-t140 pages=238 -->
 - **Unité** : (en ETP)
@@ -8792,7 +8566,6 @@ La comparaison de la réalisation 2021 avec la prévision initiale doit être a
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 239 -->
 
 Pour mémoire, les 237 ETPT prévus dans le cadre de la loi de finances rectificative du 1 er décembre 2021 au titre du recrutement d’agents contractuels dans les services déconcentrés, chargés d’instruire les demandes d’activité partielle et de réaliser les contrôles en la matière concernent l’action 15 « personnels mettant en œuvre les politiques d’accompagnement économique et développement de l’emploi ».
 
@@ -8833,7 +8606,6 @@ La consommation des emplois d’apprentis sur le programme 155 s’est élevée 
 Les prestations sociales et allocations diverses versées en 2021 s'élèvent à 4,3  M€ dont 1,62 M€ au titre de l'allocation de retour à l'emploi.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p240-t149 pages=240 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8891,7 +8663,6 @@ Les 2,54 M€ « autres rebasages » correspondent principalement à la rémun
 Les 25,29 M€ inscrits sur la ligne "autre" de ce poste couvrent notamment la rémunération des agents en activité dans les services déconcentrés en sureffectifs temporaires supportés par le ministère dans le cadre de la mise en œuvre de l'organisation territoriale de l'État (10,6 M€), les dépenses relatives aux renforts au sein des services régionaux et départementaux (6,5 M€) ainsi que l'effet des décalages de paie au profit du ministère de l'intérieur (2,4  M€), qui ont été couverts par des transferts en gestion.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 241 -->
 
 <!-- tableau id=p241-t202 pages=241 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -8939,7 +8710,6 @@ Les dépenses catégorielles exécutées en 2021 se sont déclinées en deux me
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 Il convient de noter qu’outre les dépenses de titre 3 décrites ci-dessous, suite à des erreurs d’imputation, 42 480 € ont été consommés en titre 2 et 91 054 €  en AE et CP en titre 6 pour des dépenses d’action sociale.
 
@@ -8960,7 +8730,6 @@ Elles se décomposent, en CP, autour de cinq postes :
 - 1 254 654€ pour le poste Autres qui correspond en partie à l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés et à d’autres dépenses d’action sociale.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 243 -->
 
 <!-- tableau id=p243-t164 pages=243 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8994,7 +8763,6 @@ Elles se décomposent, en CP, autour de cinq postes :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -9037,7 +8805,6 @@ Le nombre d'agents recrutés pour la mise en œuvre de la partie du Grand Plan d
 Le coût 2021 de leur masse salariale s’élève à 1,21 M€ en AE et CP.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 245 -->
 
 ##### HORS TITRE 2
 
@@ -9086,7 +8853,6 @@ En CP, la consommation correspond principalement aux restes à payer de 2020 re
 Le montant de -0,66 M€ en AE inscrit sur le titre 7, correspond à un retrait d’engagement juridique basculé (REJB) et fait suite à la demande de clôture de l’engagement juridique relatif à la subvention OUIFORM. Une demande de recyclage des autorisations d’engagement a ensuite été réalisée.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 En LFI 2021, une enveloppe de 3,52 M€ en AE et 3,44 M€ en CP était prévue pour le soutien aux applicatifs informatiques du PIC.
 
@@ -9130,7 +8896,6 @@ Une campagne de valorisation de l’apprentissage a été conduite, visant à le
 Diverses actions de communication institutionnelles sur le PIC ont également été réalisées, tels que des évènements sur le bilan des actions ou la participation au salon de la nouvelle vie professionnelle (reconversion).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 247 -->
 
 <!-- tableau id=p247-t140 pages=247 -->
 - **Titre** : 4. Dépenses d’évaluation et statistiques
@@ -9179,7 +8944,6 @@ Les actions d’évaluation du PIC s’effectuent par le biais d’enquêtes et 
 L’action n°07 permet de porter les crédits européens au titre de l’assistance technique relative au Fonds social européen (FSE) et d’en assurer la traçabilité.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p248-t152 pages=248 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9220,7 +8984,6 @@ Les dépenses de fonctionnement exécutées sur cette action en administrations 
 Le premier poste des dépenses d’assistance technique correspond en 2021 aux dépenses liées à l’hébergement et à la poursuite du déploiement du système d’information et de gestion « Ma-démarche-FSE », ainsi que du nouveau système d’information et de gestion « Ma-démarche-FSE+ » pour la gestion des opérations de la nouvelle programmation 2021-2027. Viennent ensuite principalement les dépenses relatives à l’externalisation des contrôles de services faits et d’audits d’opérations ainsi que celles relatives aux opérations de communication (digitalisation).
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 249 -->
 
 <!-- tableau id=p249-t161 pages=249 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Fonctionnement des services
@@ -9264,7 +9027,6 @@ Pour mémoire, l’action 01 « Soutien au Plan d’investissement dans les comp
 Les dépenses de titre 2 constatées sur l’action n°08 pour un montant de 43 805€ en AE et CP résultent d’une erreur d’imputation.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 ##### En LFI 2021, l’action 08 est dotée de 2,59 M€ en AE et 2,81 M€ en CP. En gestion 2021, les dépenses exécutées sur l’action 08 s’élèvent à 2,58 M€ en AE et 2,67 M€ en CP. Elles concernent principalement :
 
@@ -9299,7 +9061,6 @@ En LFI 2021, une somme de 193 306€ en AE et 193 280€ en CP avait été pro
 En gestion 2021, aucun nouveau projet n’a finalement été présenté par Expertise France et validé par les services du ministère. Expertise France a intégralement financé les projets existants sur ses reliquats financiers présents dans les comptes de l’opérateur au 31 décembre 2020 et non consommés au titre des contributions des années précédentes.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 251 -->
 
 <!-- tableau id=p251-t161 pages=251 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 09 – Systèmes d'information
@@ -9348,7 +9109,6 @@ En LFI 2021, l’action 09 était dotée de 20,36 M€ en AE et 15,86 M€ en 
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 Les principaux projets applicatifs portés par la DNUM en 2021 portent pour l’essentiel sur les deux domaines suivants :
 
@@ -9379,7 +9139,6 @@ Il est à noter que la DARES, en partenariat avec la Direction de l’évaluatio
 Enfin, en 2021, la DARES a poursuivi la refonte de son site internet et de sa charte graphique afin d’accroître sa lisibilité et affirmer son rôle de déchiffrage du monde du travail et d’éclairage du débat public.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 253 -->
 
 S’agissant des dépenses effectuées par les services déconcentrés, les crédits relatifs aux achats bureautiques, aux postes de travail et solutions d’impression des D(R)(I)EETS ont été transférés au programme 354 «  Administration territoriale de l’État » en LFI 2018 pour la métropole et en LFI 2020 pour les Outre-mer, en même temps que leurs moyens de fonctionnement courant. Les dépenses effectuées en 2021 par les services déconcentrés sur l’action n°9 résultent d’erreurs d’imputation (7 082 € en AE et 18 845 € en CP).
 
@@ -9421,7 +9180,6 @@ Les dépenses de fonctionnement effectuées sur l’action n°11 en 2021 s’él
 Elles ont permis de financer des opérations menées, d’une part, par la Délégation à l’information et à la communication (DICOM) en administration centrale et, d’autre part, par les services en charge de la communication dans les D(R)(I)EETS.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p254-t152 pages=254 -->
 - **Titre** : Les dépenses de communication effectuées en administration centrale par la DICOM se sont élevées en 2021 à 6,43 M€ et 5,12 M€ en CP, décomposées de la manière suivante
@@ -9453,7 +9211,6 @@ Enfin, 1,36 M€ en AE et 1,37 M€ en CP ont permis de financer des dépenses
 Les dépenses effectuées par les services déconcentrés en 2021 se sont élevées à 431 449€ en AE et 444 777€ en CP, et ont concerné des actions locales de communication liées au secteur travail.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 255 -->
 
 ##### Dépenses d’intervention : 30 000€ en AE et CP
 
@@ -9490,7 +9247,6 @@ L’écart constaté entre la prévision et l’exécution s’explique principa
 Les dépenses de fonctionnement effectuées sur l’action n°12 s’élèvent à 3,50 M€ en AE et 3,88 M€ en CP et sont composées comme suit :
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 ##### Les dépenses de fonctionnement hors SCSP : 2,24 M€ en AE 2,52 M€ en CP
 
@@ -9527,7 +9283,6 @@ L’écart entre la LFI et l’exécuté s’explique par plusieurs raisons :
 Les dépenses de fonctionnement exécutées en 2021 par les DR(I)EETS se sont élevées à 0,05 M€ en AE et 0,11 M€ en CP. Au sein des DR(I)EETS, les SESE apportent leurs compétences d’expertise statistique, d’analyse socio-économique et d’évaluation et assurent la qualité des remontées statistiques administratives en appui à l’action des directions régionales.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 257 -->
 
 <!-- tableau id=p257-t146 pages=257 -->
 - **Titre** : Les subventions pour charges de service public : 1,25 M€ en AE et 1,36 M€ en CP
@@ -9569,7 +9324,6 @@ L’action n° 13 regroupe les dépenses de personnel hors masse salariale suiva
 - les frais liés à la médecine de prévention et aux actions liées aux conditions de travail ;
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 - les dépenses de remboursement des personnels mis à disposition des services centraux du ministère et de gratification des stagiaires ;
 
@@ -9615,7 +9369,6 @@ Les écarts entre la prévision et la réalisation des dépenses de fonctionneme
 Les dépenses relatives à l’action sociale (titre 3) s’élèvent à 6 M€ en AE et 5,5 M€ en CP, réparties entre administration centrale (0,8 M€ en CP) et services déconcentrés (4,7 M€ en CP). Elles sont détaillées dans la partie « action sociale-hors titre 2 » des dépenses de personnel.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 259 -->
 
 Les dépenses relatives à la formation s’élèvent à 1,2 M€ en AE et 1,1 M€ en CP (0,8 M€ en CP sur le budget de l’administration centrale et 0,3 M€ en CP sur le budget des services déconcentrés).
 
@@ -9651,7 +9404,6 @@ Opérateur de l’État, l’INTEFP est en charge de la formation initiale des i
 Constitués d’une partie des effectifs de la délégation générale à l’emploi et à la formation professionnelle (DGEFP) et d’une partie des effectifs des services déconcentrés, les effectifs de l’action 14 contribuent aux politiques de lutte contre le chômage et l’exclusion durable du marché du travail. Leur nombre s’élève à 1052 ETPT annuels, soit 12,8 % des emplois consommés en 2021.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p260-t175 pages=260 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9691,7 +9443,6 @@ Constitués d’une partie des effectifs de la DGEFP et d’une partie des effec
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 261 -->
 
 #### ACTION
 
@@ -9730,7 +9481,6 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 Les effectifs de l’action 17 participent, en administration centrale (direction de l’animation de la recherche, des études et des statistiques – DARES) et dans les services en charge des études, des évaluations et des statistiques des services déconcentrés, aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement des travaux de recherche et d’études. Leur nombre s’élève à 240 ETPT annuels, soit 2,9 % des emplois consommés en 2021.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p262-t172 pages=262 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9768,7 +9518,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 263 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9815,7 +9564,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p264-t168 pages=264 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -9832,7 +9580,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Opérateurs Programme n° 155 265 -->
 
 ## Opérateurs
 
@@ -9865,7 +9612,6 @@ Poursuivant la démarche de « virage numérique » qu’il avait déjà initi
 D’ailleurs, le projet d’établissement de l’INTEFP pour les années 2021 à 2024 se fonde sur quatre axes : « accélérer le virage numérique », en développant son offre de formation à distance pour les personnels du ministère ; « renouveler la fonction Ecole » ; « consolider la fonction Institut » et « optimiser les fonctions d’appui en garantissant des ressources soutenables ».
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p266-t149 pages=266 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9892,7 +9638,6 @@ La SCSP en provenance du P111 de 0,7 M€ en AE et 0,59 M€ en CP, concerne l
 Enfin, la recette de 78 000 € issue du programme 148 « Fonction publique » correspond à une subvention fléchée relative aux « classes préparatoires talents du service public » (classes PREPA TALENTS). Pour mémoire, 6  500 € ont été ensuite reversés à la DGAFP pour excédent, le montant définitif est donc de 71 500 €.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Opérateurs Programme n° 155 267 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -9949,7 +9694,6 @@ L'écart des dépenses entre le BI 2021 et le compte financier s'explique notamm
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Opérateurs PLR 2021 -->
 
 Le niveau élevé de trésorerie en fin d'exercice 2021 s'explique par la baisse des dépenses de l'établissement, en raison notamment du développement des formations à distance. Cette situation temporairement favorable  permettra à l’INTEFP d’absorber sur les exercices à venir au moins une partie des surcoûts qui seront engendrés par l’augmentation des promotions d’élèves en formation statutaire (entre 2022 et 2024 augmentation de +194 % des promotions d’inspecteurs élèves du travail et de +117 % des promotions d’inspecteurs du travail stagiaires) et d’une façon plus globale aux promotions accueillies pour des formations «longues» à l’INTEFP (+130  % entre 2022 et 2024 pour les “prépa talents” par exemple). Par ailleurs, l’établissement doit poursuivre sa politique d’investissement pour parachever la transformation numérique de son offre de formation.
 
@@ -10006,7 +9750,6 @@ Le niveau élevé de trésorerie en fin d'exercice 2021 s'explique par la baisse
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Opérateurs Programme n° 155 269 -->
 
 <!-- tableau id=p269-t164 pages=269 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10068,7 +9811,6 @@ Le compte financier fait apparaître un excédent budgétaire  important, lié 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Opérateurs PLR 2021 -->
 
 La réalisation du schéma d’emplois est conforme à la prévision initiale.
 

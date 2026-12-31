@@ -103,7 +103,6 @@ Le début de gestion 2025 s’est inscrit dans le cadre des services votés jusq
 La mission a bénéficié de rétablissements de crédits (26,8 M€ en AE et CP), de reports (67,7 M€ en AE et 46,8 M€ en CP), en hausse par rapport à l’exercice précédent (+37%) et du rattachement de fonds de concours (31,2 M€ en AE et CP). Elle a fait l’objet de mesures de régulation dès le début de la gestion. La mise en réserve de 0,5% des crédits de personnel sur le programme 105 a été absorbée par des mesures de gestion et une évolution favorable des taux de change qui s’est traduite par une baisse de 2,9M€ sur la masse salariale. Hors dépenses de personnel, les effets de la régulation ont été plus sensibles en particulier sur le programme 105. Les contributions aux organisations internationales et européennes ainsi que les crédits immobiliers et logistiques ont été les plus impactés, les contributions internationales aux opérations de maintien de la paix et les crédits du centre de crise et de soutien ayant été épargnés.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’amélioration du taux de consommation des crédits, notable par rapport à 2024, permet de limiter l’impact de la baisse des dotations initiales et des mesures de régulation sur les dépenses effectives. Ainsi, les dépenses de la mission AEE progressent en 2025 (pour un total de 3 378 M€) par rapport à 2024 ce qui traduit la sous-exécution antérieure des crédits et la pression des charges de personnel.
 
@@ -120,7 +119,6 @@ Dans le même temps, les dépenses de fonctionnement se maintiennent à un nivea
 La tension sur les dépenses de personnel et de fonctionnement conduit à arbitrer prioritairement en faveur des missions de sécurité et de continuité de service, au détriment d’investissements de modernisation plus structurants. Les dépenses d’investissements sont en conséquence en recul : en LFI 2025 la baisse est de 36,3% en AE et 31% en CP par rapport à la LFI 2024. À l’étranger, de nombreuses opérations immobilières sont reportées pour préserver l’équilibre budgétaire. Les projets numériques connaissent eux aussi un ralentissement.
 
 <!-- p. 7 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 7 -->
 
 Certains chantiers structurants, comme la refonte des systèmes d’information RH, ont été décalés, même si des modernisations ciblées (visioconférence, connectivité, archivage numérique) ont été poursuivies. Les retards observés dans ces chantiers informatiques et immobiliers témoignent de cette tension entre impératif de court terme et transformation de long terme.
 
@@ -137,7 +135,6 @@ Le programme 151 Français de l’étranger et affaires consulaires demeure fort
 Le programme 185 Diplomatie culturelle et d’influence, quant à lui, subit une baisse plus marquée de ses crédits, affectant directement les subventions aux opérateurs, notamment l’Agence pour l’enseignement français à l’étranger, Campus France et l’Institut français. Si ces structures ont engagé des efforts de diversification de leurs ressources et de rationalisation de leur organisation, leur dépendance persistante à la subvention publique et au contexte géopolitique rend leur modèle économique plus vulnérable, même si la recherche accrue de financements propres renforce leur résilience.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Une trajectoire budgétaire qui traduit un décalage entre ambitions stratégiques et moyens réels
 
@@ -189,7 +186,6 @@ Le budget de la mission connaît une baisse à périmètre courant de -1,6 % en 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 À périmètre constant de la LFI 2025 (retraitée des mesures de transfert et de périmètre des dépenses de personnel du MEAE), les programmes 105 (AE -5,6% et CP -5,4%), 151 (AE : -9,13 % et CP : -8,66 %) et 185 (AE et CP : -9,63 %) sont tous trois en baisse.
 
@@ -288,7 +284,6 @@ Cette évolution globale masque des tendances contrastées entre programmes et p
 En 2025, le programme 105, regroupant les moyens de l’action diplomatique française et une grande partie des contributions internationales, représente 2 649,9 M€ en CP. Il augmente nominalement du fait du rattachement de la masse salariale de l’ensemble des personnels du ministère. En revanche, les crédits hors charges de personnel (HT2) diminuent de 1 474,5 M€ en 2024 à 1 310,5 M€ en CP (soit - 11,1 %). Dans cette enveloppe, les crédits destinés aux contributions internationales et aux opérations de maintien de la paix ont atteint 819,6 M€, en diminution marquée de 124,3 M€ (- 13,2 %) par rapport à la LFI 2024.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les ajustements à la baisse des crédits hors personnel touchent également les autres programmes de la mission : sur le programme 151, la ressource a été réduite de 9,9 M€ (- 6 %) en AE=CP en LFI 20251, ce qui représente un total de 155,3 M€ HT2 ; sur le programme 185, le montant total en LFI 2025 s’établit à 651,7 M€ HT2, soit une baisse de 69,4 M€ (- 9,6 %).
 
@@ -319,7 +314,6 @@ Le tableau ci-dessus conforte le constat d’une LFI 2025 qui préserve les cré
 [^2]: 2 La direction du budget et le ministère de l’Europe et des Affaires étrangères ne définissent pas les économies de « structurelles » selon les mêmes critères. La direction du budget a une vision plus restrictive et estime que les principales mesures d’économies sous-jacentes à la LFI 2025 sont davantage tendancielles, comme la baisse de la quote-part de la France dans la participation au budget des opérations de maintien de la paix, ou encore conjoncturelles, comme les dépenses de bourses scolaires, ou l’arrêt temporaire des dépenses ALIPH.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 En revanche, les autres crédits font l’objet d’une programmation à la baisse, avec des économies tendancielles attendues.
 
@@ -338,7 +332,6 @@ Le tableau ci-après fait état de l’écart entre exécution 2024 et LFI 2025,
 [^3]: 3 Mission de maintien de la paix des Nations unies au Mali. 4 Mission de l'Organisation des Nations unies pour la stabilisation en République démocratique du Congo.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t136 pages=18 -->
 - **Titre** : Tableau n° 4 :  écart entre exécution 2024 et LFI 2025 hors charges de personnel en M€
@@ -370,7 +363,6 @@ De manière plus anecdotique, au 1er janvier 2025, un transfert de crédits de 1
 Les charges de la mission présentent une forte rigidité, au-delà des seules dépenses de personnel.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 S’agissant de relations extérieures de la France, un grand nombre de dépenses sont assez peu pilotables car elles relèvent de décisions ou d’évolutions du contexte géopolitique qui s’imposent au ministère. C’est le cas, par exemple, des dépenses liées à la sécurité des ressortissants français ou des postes à l’étranger. Par ailleurs, une proportion importante des dépenses de la mission correspond à des engagements internationaux qui rendent les dépenses obligatoires et contraignent les marges de manœuvre des responsables de programmes.
 
@@ -391,7 +383,6 @@ En 2025, le ministère estime que les variations de change ont eu pour conséque
 Un autre dispositif permet de circonscrire le risque de change concernant la masse salariale : le principe d’une provision des effets prix sur les IRE et la rémunération des agents de droit local a été institué dans le cadre de la LFI 2020, précisé par la lettre-plafond du Premier ministre du 26 juillet 2019 et reconduit depuis. Dans le cadre du PLF 2025, deux provisions ont été budgétées : la première à hauteur de 20,5 M€ liée à l’effet de l’inflation sur les IRE, la seconde de 4,2 M€ pour les agents de droit local.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le pilotage des dépenses de fonctionnement des postes permet enfin de réguler les impacts des effets de change, par un mécanisme de remontée des marges et de redéploiement des crédits afférents dans les postes impactés défavorablement, en cours de gestion.
 
@@ -402,7 +393,6 @@ En 2025, l’évolution des différents change-prix n’a pas induit d’ouvertu
 Le montant total des crédits ouverts sur la mission en 2025 s’est élevé à 3 431 M€ en CP (contre 3 374,8 M€ en 2024 soit une augmentation de 1,67 %), après mesures de régulation dont un report entrant de 46,78 M€ et l’annulation de crédits, soit par le décret du 25 avril 2025 (73,24M€), soit par la loi de fin de gestion (68,94 M€). L’exécution a atteint 3 377 M en CP.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Graphique n° 3 :  de la LFI 2025 à l’exécution, en CP, en Md€
 
@@ -445,7 +435,6 @@ Pour couvrir cette période, les crédits des différents programmes ont été c
 L’impact des services votés a pu ainsi être maintenu à un niveau faible sur la gestion des crédits de la mission. Aucune mesure nouvelle ni recrutement n’ont été effectués durant cette période. Les services votés n’ont engendré ni économies ni coûts additionnels au niveau global de la mission. Du fait de la durée d’application limitée des services votés, cette période n’a eu comme incidence que le délai apporté à l’engagement de certains projets au plan local notamment (cf. infra).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Les mouvements de crédits en début de gestion
 
@@ -477,7 +466,6 @@ Hors dépenses de personnel, la réserve de précaution de 5,5% a été appliqu�
 Sur le programme 105, la réserve de précaution sur les dépenses de personnel n’a pas fait l’objet d’une demande de dégel, des mesures de gestion prises à l’été 2025 (cf. infra) et les effets globalement favorables des taux de change ont, en effet, contenu la dépense à hauteur des crédits disponibles.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Hors dépenses de personnel, l’ensemble des programmes de la mission a été impacté par le surgel intervenu le 5 septembre 2025 et les annulations de crédits, par décret du 25 avril 2025 et la loi de finances de fin de gestion pour 2025.
 
@@ -498,7 +486,6 @@ Sur le programme 105 hors dépenses de personnel, la baisse initiale des crédit
 Sur les programmes 151 et 185, l’annulation intervenue dans le cadre de la fin de gestion a porté sur la réserve de précaution reconstituée après le surgel du 5 septembre 2025 et a été absorbée au cours de la gestion. Par ailleurs, la trésorerie de l’ensemble des opérateurs de la mission a diminué en 2025 (cf. 3.2).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Le taux de consommation des crédits ouverts sur la mission en 2025 est de 97,5 % en AE et 98,5 % en CP, mais ce taux masque des disparités importantes.
 
@@ -515,7 +502,6 @@ Les reports sont donc en amélioration par rapport à l’exercice précédent. 
 Les avis du CBCM, associés à l’analyse de l’exécution des crédits, témoignent d’une amélioration de la budgétisation initiale. Il reste cependant des progrès à réaliser, notamment sur la déclinaison pluriannuelle et opérationnelle de l’Agenda de la transformation en termes de ventilation de l’augmentation pluriannuelle des moyens budgétaires et humains supplémentaires obtenus, comme de suivi financier des propositions engagées. L’insuffisante programmation stratégique continue à obérer en partie la capacité du ministère à consommer ses ressources, dans le cadre de l’exercice annuel.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ### IV - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -564,7 +550,6 @@ Source : données AEBE, présentation Cour des comptes
 Ainsi qu’il a été vu supra, les missions budgétaires Action extérieure de l’État et Aide publique au développement placées sous la responsabilité du Ministre de l’Europe et des Affaires étrangères ont fait l’objet de la première évolution majeure de la maquette budgétaire du ministère depuis la promulgation de la LOLF. Un important transfert d’ETPT a été réalisé au bénéfice du programme 105, en provenance du programme 209 Aide publique au développement notamment.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : Tableau n° 6 :  provenance par action des ETPT rattachés en 2025 au programme 105
@@ -599,7 +584,6 @@ Les dépenses de personnel, regroupées au sein du programme 105, se distinguent
 Le programme 105 intègre donc désormais les effectifs autrefois rattachés au programme 209 (1490 ETPT supplémentaires). La forte hausse des emplois sur le programme est également due à l’augmentation du plafond d’emplois de la mission par rapport à 2024, soit un passage du plafond de 12 289 à 12 402 ETPT.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 ###### 1 - Des dépenses de personnel en hausse
 
@@ -629,7 +613,6 @@ La mission AEE a bénéficié en LFI 2025 d’une enveloppe catégorielle de 2,9
 Les principaux mouvements qui ont modifié les crédits de titre 2 ouverts en cours d’exercice 2025 sont un rattachement de crédits d’un montant de 1,95 M€ correspondant aux recettes additionnelles de droits de visas, un transfert entrant de +80 K€ en provenance du programme 212 du ministère des armées au titre des dépenses de personnel en poste à l’étranger, un transfert entrant de +12 K€ en provenance du programme 232 du ministère de l’intérieur au titre de l’organisation de l’élection législative partielle dans la 5ème circonscription des
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Français de l’étranger, et un mouvement réglementaire de 534 K€ en provenance du ministère de l’intérieur au titre des agents des services de visas effectuant une partie de leurs missions pour le compte d’autres pays de l’espace Schengen .
 
@@ -665,7 +648,6 @@ Parmi les déterminants importants des dépenses de personnel de la mission en 2
 [^5]: 5 1,74 M€ au titre de l’indemnisation des jours non pris du compte épargne temps, 1,56 M€ d’attribution de produit au titre des visas, 0,25 M€ au titre de la mesure « garantie individuelle du pouvoir d’achat » (GIPA). 6 Résultant, d’une part, de la réforme de la haute fonction publique (la création des emplois supérieurs d’adjoint au chef de mission diplomatique et le reclassement des consuls généraux) et, d’autre part, des engagements pris dans le cadre des États généraux de la diplomatie (poursuite de la convergence indemnitaire des agents contractuels avec les titulaires). 7 Dont 1,95 M€ au titre de l’attribution de produits visas, 0,08 M€ de transfert au titre de la contribution aux dépenses de personnel de la part du ministère des armées, 0,01 M€ de transfert au titre des élections législatives de la 5ème circonscription des français à l’étranger de la part du ministère de l’intérieur.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### 2 - Un plafond d’emplois non exécuté, un schéma d’emploi respecté
 
@@ -686,7 +668,6 @@ L’année 2025 s’inscrit dans le prolongement de la hausse du plafond d’emp
 Après une baisse marquée en 2020, plus accentuée en exécution qu’en prévision, le plafond d’emplois est inscrit à la hausse mais un écart se creuse à nouveau entre prévisions et réalisations.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : évolution des plafonds d’emplois et de leur exécution
 
@@ -727,7 +708,6 @@ Les dépenses de fonctionnement apparaissent globalement stables mais contrasté
 Les crédits inscrits en LFI 2025 au titre des dépenses de fonctionnement – hors fonds de concours et attributions de produits - (914 M€ en CP) sont en baisse (- 4%) par rapport à ceux figurant en LFI 2024 (952 M€ en CP). En exécution, les crédits de paiement sont stables par rapport à l’an dernier et s’établissent à 948,4 M€ (-0,01 %), en raison du redéploiement des crédits d’investissement vers le fonctionnement pour garantir la soutenabilité budgétaire. Selon le ministère, ce redéploiement a été rendu nécessaire compte tenu également de la forte exposition des dépenses de fonctionnement à l’inflation mondiale, plus importante en 2025 que l’inflation française.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : Tableau n° 11 :  exécution des crédits du titre 3
@@ -758,7 +738,6 @@ Le ministère fait pourtant valoir des mesures d’économies entre 2024 et 2025
 Malgré ces mesures, plusieurs facteurs expliquent la hausse de ces dépenses par rapport au prévisionnel, notamment l’augmentation des dépenses de gardiennage en France et à l’étranger , la hausse régulière des prix de l’énergie et des fluides, le recours important à des prestataires extérieurs, particulièrement pour le gardiennage des emprises diplomatiques, afin de limiter le recours aux personnels expatriés ou encore l’impossibilité pour les postes de se rattacher à des marchés interministériels pour les dépenses récurrentes. Toutefois, aucun de ces facteurs n'était totalement imprévisible ou chiffrable au moment de la budgétisation initiale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 2 - Un programme 151 marqué par une très forte sous-exécution
 
@@ -781,7 +760,6 @@ Les dépenses d’intervention connaissent une nette contraction. Sur le program
 En LFI 2025, le titre 6 de la mission représente 1 127,2 M€ en AE=CP, soit une baisse de 13 % par rapport à la LFI 2024 (1 295,6 M€), à périmètre constant. Sur l’ensemble de la mission, les dépenses d’intervention ont été exécutées à hauteur de 1 022,9 M€, soit une baisse de 10,4 % par rapport à l’exécution 2024 (1 141,2 M€). Cette baisse concerne l’ensemble des programmes de la mission.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 ###### 1 - Au sein du programme 105, des contributions aux organisations internationales en baisse
 
@@ -798,7 +776,6 @@ S’agissant des contributions volontaires libres, en exécution 2025, celles-ci
 [^8]: 8 Les crédits remboursés à la France dans le cadre de l'aide non létale de la Facilité européenne pour la paix (FEP) visent à compenser l'assistance opérationnelle du pays, en l'occurrence du matériel fourni par le ministère des armées. Le MEAE considère que la participation du programme 105 se limitant au versement de contributions est non opérationnelle, l'ensemble des crédits remboursés (létal et non létal) bénéficient ainsi exclusivement aux programmes du ministère des Armées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 En loi de finances initiale 2025, au sein du programme 105, le centre de crise et de soutien (CDCS) s’est vu attribuer une dotation sur le programme 105 de 5,2 M€ (4,96 M€ après réserve légale), en légère hausse par rapport à la LFI 2024 (+0,1M€). Au 31 décembre 2025, ces crédits ont été dépensés, en intervention, à hauteur de 3,63 M€, en relation avec la crise du Proche-Orient : 0,6 M€ de dépenses liées aux sorties de Gaza et 2,6 M€ lors de la crise entre Iran et Israël.
 
@@ -813,7 +790,6 @@ S’agissant des aides sociales directes, ces dépenses sont bien discrétionnai
 [^9]: 9 « Les actions menées à l'égard des Français établis hors de France en difficulté, en particulier les personnes âgées ou handicapées, relèvent de la compétence de l'État. / Ces personnes peuvent bénéficier, sous conditions, de secours et aides prélevés sur les crédits d'assistance aux Français établis hors de France du ministère des affaires étrangères, et d'autres mesures appropriées tenant compte de la situation économique et sociale du pays de résidence. / L'Assemblée des Français de l'étranger, la commission permanente pour la protection sociale des Français de l'étranger et, dans chaque pays considéré, le conseil consulaire compétent sont consultés sur la politique d'aide sociale aux Français établis hors de France. ». Cf. Cour des comptes, 10 octobre 2024, Les services consulaires rendus aux Français à l’étranger.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 2023, l’enveloppe budgétaire 2025 est en baisse de 1 M€. Sur les 15,2 M€ inscrits en LFI pour 2025, 14,36 M€ ont été délégués aux postes consulaires pour le versement d’aides au bénéfice de 4 205 allocataires (en légère baisse par rapport à 2024, avec 4 246 bénéficiaires). L’enveloppe de crédits 2025 destinée au soutien aux organismes locaux d’entraide et de solidarité (OLES) a été ajustée à 1,2 M€ en 2025, en baisse de 0,2 M€ par rapport à 2024, afin d’être en ligne avec l’exécution 2024, qui s’était élevée à 1,18 M€. En 2025, ces crédits ont permis d’octroyer des subventions à 86 associations pour un total de 1,1 M€.
 
@@ -832,7 +808,6 @@ Les postes principaux de baisse sont les autres crédits d’intervention (-21,1
 Toutefois, le poste principal de dépenses d’intervention sur le programme à savoir l’enveloppe des bourses, a été reconduit à son niveau identique (70 M€), préservant le nombre de bourses octroyées en 2025. Les dépenses d’intervention gérées par les services de coopération et d’action culturelle (SCAC) se répartissent entre les programmes 185 et 209 : pour le programme 185, les crédits d’intervention hors bourses des postes à l’étranger ont représenté en 2025, 45,8 M€ (contre 60,2 M€ en 2024).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### D - Une rupture avec une sous-exécution chronique des dépenses d’investissement liée à une dotation initiale en baisse, mais un dérapage des crédits de paiement qui témoigne d’une insuffisante anticipation
 
@@ -864,7 +839,6 @@ b) Les dépenses immobilières à l’étranger
 L’entretien lourd à l’étranger représente un montant en LFI de 44,5 M€ en AE et 37,3 M€ en CP, et un montant consommé de 41 M€ en AE et 48,55 M€ en CP pour 2025 au titre du programme 105.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 Les arbitrages rendus pour la mise en œuvre des annulations de crédits et des surgels ont conduit à une diminution de crédits de la direction de l’immobilier et de la logistique (DIL) à hauteur de 12,3 M€ en AE et 13 M€ en CP,  qui ont pesé essentiellement sur l'entretien lourd à l'étranger, pour lequel les mesures de régulation intervenues en cours de gestion ont conduit au retardement d’environ 80 opérations annuelles de réparation (pour environ 2,5 M€) et de 83 opérations structurantes, pour un montant d’environ 8,4 M€ de crédits de paiement.
 
@@ -881,7 +855,6 @@ Ainsi, la refonte du SIRH, un des projets majeurs en 2025, n’a débuté qu’a
 [^10]: 10 Cour des comptes, mai 2025, La gestion par le ministère de l’Europe et des affaires étrangères de son immobilier à l’étranger
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 S’agissant du programme 151, il faut souligner les difficultés de mise en œuvre du registre d’état civil électronique : doté de 3,3 M€ en LFI sur le programme 151, il a pour finalité de dématérialiser intégralement l’état civil dont est dépositaire le MEAE et d’en moderniser sa gestion. Si l’année 2025 a vu l’aboutissement du chantier de mise à jour des actes, la réalisation de la première transcription dématérialisée et l’avancée substantielle des travaux d’archivage pérenne et sécurisé des données d’état civil, les travaux de reprise de données engagés n’ont pas pu aboutir avant la fin d’année comme prévu initialement, reportant la certification du service à début 2026. En raison de ce décalage, les CP associés à cette prestation de reprise de données n’ont pas été consommés en 2025. Selon le ministère, en 2026, le RECE devrait intégrer les modules essentiels nécessaires à la transcription de tout type d’acte d’état civil, permettant ainsi son déploiement en poste à compter du mois de septembre.
 
@@ -892,7 +865,6 @@ Des actions de modernisation du matériel ont aussi été déployées en 2025, c
 En termes de services rendus aux Français de l’étranger, le vote par internet (VPI), proposé aux Français de l’étranger depuis 2012, pour les élections législatives et les élections des conseillers des Français de l’étranger a été utilisé en 2025 par les Français de la cinquième circonscription des Français établis hors de France tenue en septembre et octobre 2025 : 84,9 % des votants ont choisi cette modalité de vote au premier tour et 88,5% au second tour. Enfin, le développement du centre d’appels Service France consulaire a atteint son objectif de couverture mondiale le 9 décembre 2025 et couvre désormais 198 pays et 223 postes diplomatiques et consulaires (100% des Français inscrits au Registre). Le renouvellement du marché, au mois de mai 2025, a été l’occasion de modifier le modèle de tarification pour une facturation à l’acte.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 ###### 3 - Une sous-exécution des dépenses de sécurité, liée à la période des services votés et à des vacances de postes
 
@@ -913,7 +885,6 @@ Les perspectives budgétaires font apparaître des enjeux de rigidité et de ma�
 Sur le périmètre de la mission, le tendanciel des dépenses du titre 2 est constitué des éléments habituels : extensions en année pleine des mesures à impact financier mises en œuvre en cours d’année N-1 (y compris le schéma d’emplois) ; glissement vieillesse technicité (GVT positif et négatif) ; mesures faisant l’objet de débasage et rebasage dans les éléments salariaux (notamment CET et GIPA) ; rythme de consommation des ETPT dans l’année (incluant le cas échéant les effets de vacance frictionnelle) ; mesures catégorielles notamment celles constituant des « coups partis » ou liées à des dispositions légales ou réglementaires (y compris à l’étranger).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Hors titre 2, les déterminants des principales dépenses de la mission sont les suivants :
 
@@ -945,15 +916,12 @@ Les engagements non couverts par des paiements (engagements hors bilan, charges 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 [^11]: 11 Le chiffre diffère du montant inscrit dans le rapport annuel de performance (154 798 651 €), celui-ci étant prévisionnel à la date de la remise du rapport.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 Source : MEAE
 
@@ -980,7 +948,6 @@ Cela peut aussi refléter une baisse réelle de l’activité ou des engagements
 Le ministère de l’Europe et des affaires étrangères indique que le montant en fin d'exercice 2024 comprenait 10 M€ de factures non déposées par le prestataire ou de prestations finalisées après la fin de gestion au titre de la campagne Marque France. Ce montant déduit, les charges à payer sont de 8,3 M€, soit une valeur très proche des montants de l’année précédente et de l’année en cours.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t136 pages=42 -->
 - **Titre** : Tableau n° 15 :  charges à payer en 2024 et 2025
@@ -1029,7 +996,6 @@ A périmètre constant, l’évolution tendancielle est de -1,48 % en AE et -1,2
 Au sein du rapport sur l’impact environnemental des dépenses de l’État d’octobre 2024, annexé au PLF 2025, qui classe les missions selon leur impact environnemental, la mission est considérée comme majoritairement neutre. Les dépenses vertes de la mission correspondent notamment à des contributions françaises dans les domaines bilatéral et multilatéral. Le ministère indique également agir en faveur de la transition écologique dans le cadre de sa politique immobilière.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 A l’image de l’exercice précédent, l’essentiel des crédits, soit 3,3 Md€ sur 3,3 Md€, sont classés dans la catégorie « sans impact » et 21,5 M€ en « crédits favorables ». Seuls les crédits finançant des actions de politique étrangère en matière de développement durable et de lutte contre le changement climatique, ainsi que les contributions internationales liées à des objectifs environnementaux, sont cotés comme favorables sur tous les axes environnementaux : 20,3 M€ en PLF 2025, dont 18,5 M€ pour le programme 105, en baisse par rapport à 2024 (19,1 M€) et 1,8 M€ pour le programme 185 (également en baisse par rapport aux 2,4 M€ du PLF 2024).
 
@@ -1042,7 +1008,6 @@ De façon plus générale, la gestion du parc immobilier du ministère participe
 En France, l’année 2025 a vu le lancement de la phase travaux du projet d’extension et de rénovation de l’aile des archives (ERA) du Quai d’Orsay ainsi que la rénovation de la représentation permanente à l’OCDE. Plus globalement, le dispositif « services publics écoresponsables » (SPE) est décliné au sein du ministère par un plan ministériel de sobriété énergétique de novembre 2022. Dans ce cadre, le commissariat général au développement durable (CGDD) a mis en place un tableau d’indicateurs de suivi (consommations d’énergie, nombre de bornes de recharge pour véhicules électriques, nombre de stationnements pour vélos…) et le ministère a présenté son plan de transition écologique en juin 2025 sur le modèle communiqué par le CGDD.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 À l’étranger, cette politique se concrétise via le projet « Ambassade verte », qui bénéficie d’un fonds d’1 M€ renouvelé chaque année, et l’intégration des performances environnementales dans les projets immobiliers. Pour ce qui concerne les implantations de l’État à l’étranger, l’introduction d’un indicateur budgétaire sur la consommation globale en énergie des postes est possible, même si le ministère indique que les ratios obtenus (ex : dépense d’énergie / m² de surface utile brute) ne seront pas comparables avec ceux calculés en France, compte tenu notamment de la grande diversité des contextes climatiques et des conditions d’accès à l’énergie auxquelles sont soumis les bâtiments à l’étranger et de leurs incidences sur les consommations (fonctionnement sur groupe électrogène, climat nécessitant d’utiliser en permanence la climatisation…).
 
@@ -1051,7 +1016,6 @@ S’agissant de la recommandation de la Cour des comptes figurant dans la préc�
 Pour autant, le MEAE met d’ores et déjà en œuvre plusieurs actions à impact positif sur l’environnement auxquelles pourrait s’appliquer la cotation. Ainsi, une nouvelle politique de voyages et missions privilégiant systématiquement des modes de transport durable pourrait donner lieu à des échanges avec le groupe de travail chargé de définir les cotations du budget vert, en distinguant missions classiques et voyages d’affectation incompressibles. De même, la vision agrégée et consolidée de la direction de l’immobilier et de la logistique sur les crédits relatifs à la rénovation thermique des bâtiments du parc immobilier ministériel en administration centrale et à l’étranger peut favoriser l’extension de l’assiette de la cotation environnementale à ce type de dépenses.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 <!-- tableau id=p045-t069 pages=45 -->
 |  |
@@ -1078,7 +1042,6 @@ Près des deux-tiers (64%) de ces crédits sont consacrés aux contributions int
 [^12]: 12 Qui se décompose comme suit dans le rapport annuel de performance : 644,26 M€ sous l’action 4 – Contribution à la sécurité internationale et 159,2 M€ pour les contributions européennes sous l’action 2 – Action européenne.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Certaines directions ont vu leurs crédits augmenter : la direction du protocole bénéficie d’une hausse de 10,8 M€ de crédits par rapport à la LFI 2024 et voit sa dotation portée à 28,9 M€ (+ 59,7%) pour tenir compte de la tenue de plusieurs sommets d’ampleur (Sommet pour l’action sur l’intelligence artificielle, Sommet UNOC). Les moyens alloués à la direction des ressources humaines ont augmenté (+1 M€ par rapport à la LFI 2024, soit une hausse de 5,9%), notamment pour assurer la montée en puissance de l’Académie diplomatique et consulaire (ADC), mise en place en 2024. Le reste des moyens alloués aux autres missions de la DRH est maintenu.
 
@@ -1117,7 +1080,6 @@ Le programme représente 19% des crédits de la mission et regroupe les moyens d
 69% des crédits LFI hors dépenses de personnel prennent la forme de subventions aux opérateurs (Agence pour l’enseignement français à l’étranger, Institut français, Campus France) et Alliances françaises. Ces subventions ont été réduites par rapport à la LFI 2024 : -8% pour l’AEFE (-38,2 M€), -6% pour l’Institut français (-1,7 M€) et -3% pour Campus France (-0,1 M€). La subvention aux alliances françaises a été réduite de 0,8 M€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 11% des crédits initiaux du programme sont consacrés aux bourses de mobilité pour les étudiants étrangers et 7% pour les dotations des établissements à autonomie financière (EAF) qui permettent le fonctionnement du réseau culturel à l’étranger. Dans un contexte de compétition internationale accrue, la politique d’attractivité étudiante, entreprise au cours des dernières années, a été poursuivie en 2025. Ainsi, les crédits alloués aux bourses de mobilité étudiante ont été maintenus à 70,1 M€, afin de poursuivre les dynamiques engagées en matière d’attractivité universitaire et scientifique étrangers. Les crédits alloués aux échanges d’expertise et échanges scientifiques ont connu, quant à eux, une baisse de -3,1 M€.
 
@@ -1160,7 +1122,6 @@ L’absence de revue de dépenses à l’échelle de la mission apparaît dès l
 Dans cette optique, la Cour avait invité le ministère dans sa NEB 2024, à compléter la déclinaison annuelle des emplois créés dans le cadre de l’Agenda de transformation du ministère par une programmation stratégique pluriannuelle. Elle renouvelle cette recommandation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ___________________________ RECOMMANDATION ___________________________
 
@@ -1189,7 +1150,6 @@ Depuis une décision ministérielle du 12 octobre 2006, cette indemnité n’est
 [^14]: 14 L'État fait appel à un cabinet de conseil privé, Mercer, pour l'aider à produire des indices sur le niveau de vie de chaque pays.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Un amendement présenté dans le cadre de l’examen du projet de loi de finances pour 2025 prévoyait de supprimer progressivement l’exonération d’impôt sur le revenu pour l’indemnité de résidence allouée aux fonctionnaires civils et militaires en service à l'étranger. Cet amendement a finalement été rejeté.
 
@@ -1253,7 +1213,6 @@ L’année 2025 et la baisse de la SCSP de l’Agence a toutefois révélé un m
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Source : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
 
@@ -1296,7 +1255,6 @@ L’élaboration du nouveau contrat d’objectifs et de moyens de l’AEFE, pré
 Les indicateurs du volet performance du PAP 2026 sont au nombre de 5 et reprennent certains des indicateurs du COM 2021-2023. Les cibles fixées pour 2025 ont été réévaluées à la hausse par rapport au niveau fixé en 2024, lui-même en croissance par rapport à 2023. En effet, à la rentrée 2025, 400 704 élèves ont été accueillis dans 612 établissements homologués de l’enseignement français, contre 398 000 élèves dans 600 établissements en 2024 et 392 000 élèves dans 580 établissements en 2023. Cette hausse est, selon le ministère, essentiellement liée à des premières homologations d’établissements partenaires et des extensions d’homologation.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### 5 - Le SPSI
 
@@ -1352,7 +1310,6 @@ La forte augmentation des dépenses hors T2 observée en exécution 2025 résult
 En 2025, le plafond d’emplois de Campus France était de 258 ETPT : 233 ETPT sous plafond et 25 ETPT hors plafond. Une hausse de 5 ETPT a été réalisée en 2025, comprenant 3 ETPT dans le cadre du transfert progressif de la gestion de la plateforme Études en France et 2
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ETPT afin de renforcer la capacité de réponse de l’opérateur aux appels à projets européens ou internationaux. En tant qu’EPIC, Campus France emploie un nombre peu important de personnels rémunérés directement par l’État. Cependant, une partie des personnels est rémunérée via la SCSP versée depuis le P185.
 
@@ -1405,7 +1362,6 @@ La SCSP nette de réserve notifiée à l’Institut français s’inscrit en lé
 Ces baisses successives ont rendu nécessaire la mise en place d’une revue des programmes en 2024 pour 2025 et d’échanges préliminaires en 2025 en prévision du PLF 2026. Ce travail important de priorisation des projets portés par l’IF, a notamment occasionné une baisse des crédits d’intervention de 4,3 % en 2025 qui ont permis à l’opérateur d’amortir ces diminutions. A terme, il doit permettre à l’IF d’opérer une priorisation de ses activités sur le cœur de ses missions, tout en poursuivant ses efforts de rationalisation.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Sur la période 2023-2025, les crédits de paiement de fonctionnement de l’opérateur – qui intègrent ses dépenses d’activité et de structure – connaissent une évolution relativement stable autour de 30 M€. Sur la période, les dépenses de CP de la structure et de l’activité suivent des chemins opposés : les dépenses d’activités augmentent en 2023 (+20%), en 2024 (+7%) avant de baisser (-4%) pour atteindre 26,6 M€ en 2025. Les dépenses de structure marquent au contraire une baisse sensible en 2024 (-58%) avant d’augmenter (+82%) pour atteindre 3,4 M€ en 2025, en raison de l’obtention par l’établissement d’une franchise de loyer partielle en 2024 mais le paiement en loyer plein en 2025 à la suite de la prise à bail de nouveaux locaux.
 
@@ -1452,7 +1408,6 @@ Si, au cours de la dernière décennie, la mission Action extérieure de l’Ét
 Cette tendance ne reflète pas le maintien d’une priorité budgétaire consentie à la mission Action extérieure de l’État dont les crédits ouverts par la LFI ont diminué. La hausse des dépenses constatée en 2025 traduit en réalité une amélioration de la consommation des crédits ouverts. Elle reflète ainsi une progression des dépenses sous l’influence principalement des charges de personnel mais aussi des frais de fonctionnement en lien avec l’inflation mondiale et la nécessité d’assurer une sécurisation accrue des postes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : montants des crédits exécutés
 
@@ -1475,7 +1430,6 @@ Source : rapports annuels de performance, LFEXE
 Annexe n° 1 : exécution 2025 de la mission Action extérieure de l’État .................................... 66 Annexe n° 2 : répartition des crédits bloqués et disponibles en services votés ........................... 67 Annexe n° 3 : suivi des recommandations formulées en 2024 .................................................... 68 Annexe n° 4 : liste des publications récentes de la Cour des comptes  ....................................... 71
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t145 pages=66 -->
 - **Titre** : Annexe n° 1 : exécution 2025 de la mission Action extérieure de l’État
@@ -1548,7 +1502,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t145 pages=68 -->
 - **Titre** : Annexe n° 3 : suivi des recommandations formulées en 2024
@@ -1572,7 +1525,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 prenant appui sur le groupe de travail constitué à cette fin.
 

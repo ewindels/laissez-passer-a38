@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique en faveur de la jeunesse
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### POLITIQUE EN FAVEUR DE LA JEUNESSE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique en faveur de la jeunesse DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -129,7 +126,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 hommes Directeur général de la cohésion sociale
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Politique en faveur de la jeunesse LA POLITIQUE TRANSVERSALE DPT 9 -->
 
 <!-- sommaire -->
 - Numéro et intitulé du programme Responsable Mission (cf. page) 177 – Hébergement, parcours vers le Jean-Philippe VINQUANT Cohésion des territoires — p. 134
@@ -161,7 +157,6 @@ hommes Directeur général de la cohésion sociale
 routière Délégué à la sécurité routière stationnement routiers
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -182,7 +177,6 @@ En quelques dizaines d’années, les conditions de passage de l’enfance à l�
 À partir de 2008, les conséquences de la crise économique et financière ont rendu plus aiguës les difficultés que rencontrent les jeunes dans la société française, aggravant leurs conditions d’accès à l’emploi, déjà dégradées. Les jeunes âgés de 18 à 29 ans connaissent ainsi une précarisation caractérisée par un taux de pauvreté de 20,1 % en 2015 (contre 14,2 % pour la population générale. Pour mémoire, le seuil de pauvreté correspond à 60 % du niveau de vie médian de la population soit 1 015 € mensuels en 2015). Il est encore trop tôt pour voir si la nette reprise de la croissance observée en 2016-2017 a inversé cette tendance.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 11 -->
 
 Dans ce cadre, les aspirations et les revendications des jeunes concernent en priorité l’accès à un emploi stable, une information accessible sur leurs droits, des conditions de vie au moins aussi favorables que celles des générations précédentes, ainsi qu’une reconnaissance de leur valeur, de leurs capacités et de leur place de citoyens, une sorte de « droit à la confiance ».
 
@@ -207,7 +201,6 @@ Au niveau national, le conseil d’orientation des politiques de jeunesse (COJ) 
 [^2]: 2 INJEP-CREDOC, Baromètres DJEPVA sur la jeunesse, 2017 et 2016 ; enquête Conditions de vie et aspirations, 2015
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Au niveau territorial, la loi « Égalité et Citoyenneté » du 27 janvier 2017 (article 54) prévoit la mise en place d’un processus annuel de « dialogue structuré » entre les jeunes, les représentants de la société civile et les pouvoirs publics (État et collectivités locales). Le dialogue porte sur les orientations stratégiques des politiques publiques en faveur de la jeunesse ainsi que sur la coordination de ces stratégies entre les différents niveaux de collectivités territoriales. Ceci vient s’articuler avec le « chef de filât » sur les politiques de jeunesse décentralisées accordé aux régions par cette même loi.
 
@@ -232,7 +225,6 @@ Les politiques de jeunesse relèvent principalement de la responsabilité des É
 Dans ce contexte, le 27 novembre 2009, le Conseil des ministres Jeunesse de l’UE a renouvelé le cadre européen de coopération en matière de jeunesse pour la période 2010-2018. Le domaine de la jeunesse étant exclu du champ de l’harmonisation des législations des États membres, les textes du Conseil sont pour la plupart des résolutions. En revanche, le programme communautaire de soutien aux politiques de jeunesse et à la mobilité des jeunes (Erasmus +), repose, lui, sur une base juridique plus contraignante.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 13 -->
 
 Le cadre 2010-2018 fixe deux grands objectifs généraux : créer davantage d’opportunités pour les jeunes et veiller à l’égalité dans l’éducation ainsi que sur le marché de l’emploi, d’une part, et promouvoir la citoyenneté active, l’insertion sociale et la solidarité pour tous les jeunes, d’autre part.
 
@@ -257,7 +249,6 @@ Le présent document de politique transversale « Politique en faveur de la jeun
 - présenter les actions et les moyens qui s’inscrivent dans ces lignes directrices, afin de permettre à la représentation nationale de mieux apprécier les choix soumis à son examen.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### Les axes stratégiques retenus constituent les lignes de conduite de l’action gouvernementale en matière de politique en faveur de la jeunesse :
 
@@ -296,7 +287,6 @@ Contribuer à promouvoir l'égalité des chances pour l'accès aux formations de
 Promouvoir la santé et la qualité de vie au cours du parcours scolaire Protéger les jeunes dans toutes leurs activités quotidiennes
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 15 -->
 
 ### PARTICIPER AU DÉVELOPPEMENT PERSONNEL DES JEUNES, FAVORISER LEUR ENGAGEMENT ET LEUR MOBILITÉ
 
@@ -315,7 +305,6 @@ En dépit des idées reçues, les jeunes ont une vie culturelle plus intense que
 [^3]: 3 Ifop pour l’Agence du Service Civique Baromètre Connaissance, représentations et potentiel d’attractivité du Service Civique Novembre 2017.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -350,7 +339,6 @@ Le service civique a pour ambition d’offrir à tous les jeunes l'opportunité 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 17 -->
 
 Précisions méthodologiques
 
@@ -386,7 +374,6 @@ Une rubrique « engagement de l’élève » peut être ajoutée au bulletin tri
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -429,7 +416,6 @@ Source des données : les données sont issues de la base de données « Elisa �
 Mode de calcul : nombre de missions démarrant en année n, réalisées par des volontaires ne détenant aucun diplôme (niveau VI et V hors CAP BEP)/nombre de missions démarrant en année n.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 19 -->
 
 Sous-indicateur 1.1.2
 
@@ -468,7 +454,6 @@ L’indicateur 2.1 vise à déterminer la part de jeunes ayant moins d’opportu
 L’agence Erasmus+ France Jeunesse & Sport - AEFJS, l’Office franco-allemand pour la Jeunesse – OFAJ et l’Office franco-québécois pour la Jeunesse - OFQJ soutiennent les projets de mobilité de jeunes. Cette mobilité prend diverses formes : individuelle ou collective, dans le cadre d’un projet professionnel, d’un volontariat de courte ou longue durée ou d’un échange entre établissements scolaires ou associations de jeunesse, d’éducation populaire ou sportives.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Par JAMO on entend des jeunes peu ou pas diplômés, des jeunes issus des quartiers prioritaires ou de zones rurales enclavées ou encore des jeunes scolarisés en réseaux d’éducation prioritaire. La notion de jeunes ayant moins d’opportunités est tirée du droit communautaire, elle est appréciée par rapport à leurs pairs dans une situation réputée comparable. La définition en est donnée dans le guide du programme européen Erasmus + Jeunesse : « les jeunes ayant moins d’opportunités sont ceux qui se trouvent dans une situation défavorisée par rapport à leurs pairs, parce qu’ils sont confrontés à une ou plusieurs situations ou obstacles ne leur permettant pas d’accéder de façon satisfaisante à l’éducation formelle et non formelle, à la mobilité transnationale et à la participation, la citoyenneté active, l’épanouissement personnel et l’intégration dans la société dans son ensemble ».
 
@@ -497,7 +482,6 @@ La politique de mobilité européenne et internationale des jeunes a notamment p
 La hausse observée entre la réalisation 2016 (24,5 %) et la réalisation 2017 (26,6 %) conduit à actualiser la prévision pour 2018 à hauteur de 26,5 %, et à fixer la prévision pour 2019 à hauteur de 27 %. En effet, une proportion comprise entre 26,5 % et 27 % est analysée comme un palier, autour duquel la trajectoire devrait se stabiliser.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 21 -->
 
 ### OBJECTIF N° 3
 
@@ -524,7 +508,6 @@ Il attache une attention toute particulière à la diversification des publics. 
 Le choix de favoriser un accès équitable à la culture est issu de la volonté de veiller à maintenir l'égalité de traitement vis-à-vis de tous les publics en corrigeant les déséquilibres. La politique du ministère de la Culture en faveur de l'éducation artistique et culturelle (EAC) vise à renforcer la capacité d’intervention des structures artistiques et culturelles qu'il subventionne en matière d’action éducative et culturelle. Elle s'exerce dans le cadre d'un partenariat renforcé avec les collectivités territoriales. Il ne s’agit pas uniquement de la formation de futurs spectateurs ou amateurs d’art mais de la formation des enfants et des jeunes dans son acception la plus large, pendant comme en dehors du temps scolaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les actions d’éducation artistique et culturelle soutenues par le ministère bénéficient à un nombre croissant de jeunes, dépassant ainsi l’objectif déterminé et la cible fixée. Ces résultats satisfaisants sont notamment dus à l’émergence de pratiques et d’actions nouvelles telles que les projets fédérateurs. Cela permet de compenser, du moins en partie, la relative perte de vitesse de certains dispositifs traditionnels tels que, par exemple, les classes à projet artistique et culturel (classes à PAC) ou les classes culturelles. Ces projets fédérateurs peuvent prendre la forme de résidences d’artistes assortis de projets communs avec les étudiants, de jumelages, de conventions locales d’éducation artistique (CLEA), de contrats éducatifs locaux, etc. L’indicateur relatif à la part des jeunes bénéficiant d’actions d’EAC a donc été modifié en conséquence, pour se concentrer désormais sur les projets fédérateurs (résidences, conventions avec les collectivités territoriales, jumelages, etc.), les actions d’éducation à l’image et les dispositifs partenariaux tels que les classes à options. L’ensemble de ces actions a vocation à s’inscrire dans le « parcours d’éducation artistique et culturelle » formalisé par une circulaire signée conjointement par les ministères chargés de l’Éducation Nationale et de la Culture le 3 mai 2013 . Les résultats obtenus en termes d’éducation artistique et culturelle (EAC) ont pu être atteints et ne pourront être maintenus à l'avenir que grâce à un important travail de proximité (introduction d'un volet EAC dans les conventions avec les structures culturelles, travail de sensibilisation de ces structures) qui associe également les collectivités territoriales. L'indicateur relatif à la part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle prend en effet en compte une grande part des actions menées avec et par les structures sous tutelle du ministère ou soutenues par celui-ci. Une grande majorité des actions menées en faveur de l’EAC sont réalisées en partenariat avec une ou plusieurs structures culturelles, qu'il s'agisse des musées (ateliers, visites scolaires, etc.), de théâtres, de scènes nationales, etc. L'enseignement de l'histoire des arts, notamment, désormais obligatoire à l'école primaire, au collège et au lycée, renforce le développement du partenariat entre établissements scolaires et structures culturelles.
 
@@ -547,7 +530,6 @@ Précisions méthodologiques
 Sources des données : Pour le spectacle vivant : enquêtes DGCA pour les centres dramatiques nationaux, les scènes nationales et les théâtres lyriques nationaux en région. Base OPUS pour l’Opéra national de Paris, les théâtres nationaux, l’Établissement public du parc et de la grande halle de la Villette, la Cité de la musique-  Philharmonie de Paris et le Centre national de la danse. Pour les arts visuels : rapports d’activités et enquêtes DGCA pour les fonds régionaux d’art contemporain (FRAC), les centres d’art, le Palais de Tokyo, le Jeu de Paume, la Cité de la céramique Sèvres-Limoges. Mode de calcul : 1ère ligne : N1 = Nombre de places vendues au siège pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées. 2e ligne : N1/N2 en % où : N1 = Nombre de places vendues au siège dans le cadre de sorties scolaires (classes accompagnées) pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées (hors CND et théâtres lyriques nationaux en région) ; N2 = Nombre de places vendues au siège pour l’ensemble d’une saison dans les structures subventionnées du spectacle vivant considérées (hors CND et théâtres lyriques nationaux en région).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 23 -->
 
 3e ligne : N1/N2 en % où : N1 = Nombre de places vendues dans le cadre du tarif "public jeune" pour la saison n-1 / n. Dans ce stade de mise en place de l’indicateur, les données intégrées à ce titre ne correspondent pas à un seuil unique d’âge, les pratiques des salles dans ce domaine étant encore diversifiées (moins de 26 ans, moins de 28 ans, etc.). N2 = Nombre total de places vendues au siège des lieux de spectacles subventionnés de la saison n-1 / n. 4e ligne : N1 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts visuels subventionnés de l’année civile n. Les chiffres de fréquentation des structures subventionnées en région sont le fruit d’estimations. 5e ligne : N1/N2 en % où : N1 = Nombre cumulé de visiteurs en sortie scolaire (classes accompagnées) dans les murs et hors les murs. N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts visuels subventionnés de l’année civile n.
 
@@ -556,7 +538,6 @@ Sources des données : Pour le spectacle vivant : enquêtes DGCA pour les centre
 Dans le domaine du spectacle vivant, le niveau de fréquentation fournit un premier élément d’évaluation de l’attractivité des établissements, résultant à la fois de leur ambition artistique, de leur rayonnement local et de leur politique tarifaire. La progression de cet indicateur doit être recherchée par la mise en place de dispositifs, notamment tarifaires, visant à mieux répondre aux attentes du public, sans limiter toutefois la capacité des établissements à prendre des risques artistiques en matière de création contemporaine. Les évolutions parfois irrégulières de cet indicateur traduisent le fait que les établissements qui concourent au résultat sont tributaires, d’une saison à l’autre, de variations éventuelles dans le succès des spectacles auprès du public, et d’événements exogènes, comme la réalisation de travaux dans leurs salles de spectacles. La prévision actualisée 2018 et la prévision 2019 intègrent désormais les données de fréquentation en année pleine de l’Opéra Comique. Elles ont ainsi respectivement été fixées à 5 850 000 spectateurs et 6 000 000 à partir de 2019. Enfin, le ministère a décidé de maintenir la cible 2020 à 6 000 000 spectateurs, pour maintenir sa politique volontariste. Grâce aux très bons résultats de fréquentation des arts visuels en 2017, le ministère de la Culture souhaite, via la contractualisation prévue dans le cadre de la labellisation des FRAC et centres d'arts, maintenir une politique ambitieuse et conserver le seuil des 3 200 000 visiteurs. L’accueil du public scolaire constitue une part importante de l’effort des établissements de spectacle vivant et des arts visuels pour renouveler le public et sensibiliser les jeunes spectateurs et visiteurs. Le développement des politiques d’éducation artistique conduites en lien avec le ministère de l’Éducation nationale doit permettre d’élever progressivement le nombre de bénéficiaires. La part du public en sorties scolaires ne mesure cependant qu’une partie du travail conduit par les établissements en direction du public scolaire, qui inclut également l’accueil du jeune public hors temps scolaire et les opérations d’éducation artistique conduites en collaboration avec les établissements d’enseignement scolaire. Un sous-indicateur spectacle vivant a donc été créé : « part des jeunes dans la fréquentation totale des opérateurs ». Il regroupe les données des opérateurs, en ayant vocation à terme à être élargi aux labels. Pour les établissements du spectacle vivant, les prévisions relatives à la part du public scolaire dans la fréquentation totale est fixée à 16,5 % pour 2019, et ce malgré le contexte induit par le maintien du niveau d’alerte Vigipirate (et notamment son impact sur l’organisation de sorties scolaires). La cible 2020 s’établit à 18 %, dans la continuité des politiques mises en place en direction de ce public. Dans le secteur des arts visuels, la prévision actualisée 2018 ainsi que la prévision 2019 sont maintenues à 15 % au regard des résultats 2017. Malgré les conséquences du contexte sécuritaire sur la fréquentation, la cible à horizon 2020 est fixée à 16 %. Concernant la part des jeunes dans la fréquentation des opérateurs, s’agissant d’un nouveau sous-indicateur, les prévisions 2018 et 2019 ont été établies à respectivement 10 et 12 % en adéquation avec les résultats 2016 et 2017. Le ministère souhaite mener une politique volontariste et fixe à horizon 2020, une cible à 15 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 3.2 Fréquentation des institutions patrimoniales et architecturales [Programme 175]
 
@@ -579,7 +560,6 @@ Source des données : 1ère et 2ᵉ lignes : Centre des monuments nationaux (CMN
 Le ministère entend consolider le niveau de fréquentation de ses institutions patrimoniales et architecturales observé au cours des dernières années (plus de 40 millions de visites et près de 43 millions en 2017) en améliorant constamment les conditions d’accueil et la qualité de la visite. Il attache également une attention toute particulière à la diversification des publics. Ainsi, il vise, d’une part, à renforcer la part de fréquentation des moins de 18 ans dans la fréquentation totale des lieux culturels avec une cible de réalisation supérieure ou égale à 16 % en 2019, et, d’autre part, à maintenir à plus de 10 % la fréquentation des 18-25 ans, résidents de l’Union européenne, dans les collections permanentes des institutions patrimoniales et architecturales grâce aux mesures de gratuité en faveur de ce public et grâce aux actions de communication et de programmation ciblées des établissements à destination des jeunes publics, dans le cadre de la politique globale du ministère en faveur de l’éducation artistique et culturelle.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 25 -->
 
 ### INDICATEUR 3.3 Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle [Programme 224]
 
@@ -612,7 +592,6 @@ Au vu des moyens consacrés à cette politique, la prévision est ainsi portée 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -651,7 +630,6 @@ La stratégie volontariste suivie depuis plusieurs années se traduit par un app
 L'indicateur 4.1 mesure ainsi le taux de licence des jeunes de 14 à 20 ans.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 27 -->
 
 ### INDICATEUR 4.1 Pratique sportive des publics prioritaires [Programme 219]
 
@@ -679,12 +657,10 @@ Le décompte du nombre de clubs sportifs garantissant l’accueil de personnes e
 A la date du 3 septembre 2018, les données de 110 fédérations sur 113 ont pu être traitées. Sur cette base, le nombre de licences est estimé à 16,4 millions en 2017. Le taux de licences des jeunes de 14 à 20 ans au regard de la population totale de la même classe d’âge est estimé en 2017 à 56,1% (3,25 millions de licences distribuées à des jeunes de 14 à 20 ans hors ATP pour 5,79 millions de jeunes de 14 à 20 ans). Le taux de licences féminines est estimé en 2017 à 18,2 % (6,29 millions de licences féminines hors ATP pour 34,65 millions de femmes). En comparaison, le taux de licences national est estimé à 24,5 % en 2017 (16,44 millions de licences hors ATP et hors COM pour 67,19 millions de personnes). Le taux de licences dans les nouveaux quartiers prioritaires de la politique de la ville (QPV) est estimé en 2017 à 13,2 % de la population résidant en QPV (0,717 millions de licences dans les QPV pour 5,44 millions d’habitants dans les QPV).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les prévisions actualisées pour 2018 et 2019 se basent sur une progression des taux de licences féminines, dans les quartiers prioritaires de la politique de la ville et des jeunes de 14 à 20 ans plus forte que le taux de licences au plan national. Le ministère s’appuiera principalement sur les conventions d’objectifs passées avec les fédérations sportives et sur ses 1 600 agents exerçant les missions de CTS pour la réalisation de ces prévisions. Pour ce qui concerne l’accueil des personnes en situation de handicap, le nombre de clubs garantissant l’accueil de personnes en situation de handicap est estimé à 5 238 en 2017 contre 4 522 en 2016 soit + 15,8 %. Une campagne de sensibilisation continue auprès des fédérations sportives devrait permettre de faire progresser sensiblement et régulièrement l’indicateur de 2018 à 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 29 -->
 
 ### DONNER LA PRIORITÉ À L'ÉDUCATION, À L'ORIENTATION ET À LA FORMATION
 
@@ -707,7 +683,6 @@ De multiples acteurs et opérateurs produisent et diffusent de l’information, 
 À ce titre également, les jeunes peuvent désormais bénéficier du droit au retour en formation jusqu’à 25 ans dans les établissements de l’éducation nationale, les EPIDE, les écoles de la deuxième chance, le dispositif AFPA deuxième chance ou les sept centres de service militaire volontaire.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Enfin, depuis la rentrée scolaire 2015, le Parcours avenir permet à chaque élève de la sixième à la terminale de construire son parcours individuel d’information, d’orientation et de découverte du monde économique et professionnel.
 
@@ -734,7 +709,6 @@ Les évaluations nationales des acquis des élèves sont organisées selon un cy
 L’objectif de réduire le retard à l’entrée au collège (indicateur 5.1) s'appuie sur les mesures précitées, qui améliorent l’accompagnement pédagogique des élèves et leur suivi par des évaluations régulières. Ce retard touche beaucoup plus fréquemment les enfants de milieux modestes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 31 -->
 
 L’amélioration de l’inclusion scolaire des élèves en situation de handicap (indicateur 5.3) est notamment mesurée par la capacité de l’éducation nationale à répondre aux besoins spécifiques de scolarisation notifiés par les Commissions des droits et de l’autonomie des personnes handicapées (CDAPH), au sein des Maisons départementales des personnes handicapées (MDPH), en particulier pour les affectations dans un dispositif de scolarisation qui assure une prise en compte plus personnalisée des besoins de chacun de ces élèves (ULIS école - unité localisée pour l’inclusion scolaire). Un tiers des élèves en situation de handicap scolarisés bénéficient d'un dispositif « ULIS école ». La scolarisation au sein de l’école, en classe ou dans un dispositif à temps plein ou partiel, permet aussi aux autres élèves d’acquérir un regard positif sur la différence. La rénovation en profondeur du dispositif d'accompagnement des élèves en situation de handicap est prévue à partir de la rentrée 2019.
 
@@ -770,7 +744,6 @@ Par ailleurs, le développement des stages de réussite (en particulier pour les
 Les réalisations pour l’année 2017 font état d’une diminution générale et significative de la proportion d’élèves en retard à l’entrée en sixième, notamment en éducation prioritaire, ce qui justifie d’actualiser à la baisse les prévisions 2018 en REP+ et en REP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 5.2 Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard [Programme 139]
 
@@ -822,7 +795,6 @@ Source des données : MEN – DEPP – DGESCO. Champ : enseignement public, Fran
 - Taux de couverture des notifications d’affectation en ULIS écoles : Le taux de couverture des notifications d’affectation en unité localisée pour l’inclusion scolaire (ULIS écoles) des commissions des droits et de l’autonomie des personnes handicapées (CDAPH) rapporte le nombre d’élèves scolarisés en ULIS écoles au nombre total de notifications d’affectation dans ce dispositif. Il est exprimé en pourcentage (100 x nombre d’élèves en situation de handicap scolarisés en ULIS écoles / nombre de notifications d’affectation en ULIS écoles).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 33 -->
 
 Le nombre de notifications d’affectation en ULIS écoles est communiqué pour information, de manière à pouvoir interpréter l’évolution du taux de couverture : il est disponible en janvier n+1 pour l’année scolaire n/n+1. Cet indicateur est renseigné à partir de l’enquête DEPP-DGESCO auprès des enseignants référents. La proportion d’élèves en situation de handicap parmi les élèves des écoles du 1 er degré, qu’ils soient scolarisés à temps plein ou à temps partiel, reste communiquée pour information. Cet indicateur est construit comme suit : 100 x nombre d’élèves en situation de handicap scolarisés / nombre total d’élèves.
 
@@ -841,7 +813,6 @@ Les données relatives à cet indicateur, qui n’avaient pu être renseignées 
 Concernant le « pourcentage de postes spécialisés en ULIS écoles occupés par des enseignants spécialisés ou en cours de spécialisation », la baisse du taux observée entre 2016 et 2017, celui-ci passant de 71 à 69,7 %, illustre les difficultés à pourvoir l’intégralité des postes proposés dans ce domaine, en très forte augmentation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive et à la formation professionnelle spécialisée (CAPPEI), certification commune aux enseignants titulaires et contractuels du premier degré et du second degrés, est entré en application à la rentrée 2017. Outre le renforcement de l'homogénéisation des pratiques et la revalorisation des carrières, ces nouvelles modalités de formation et de certification permettent de choisir des compléments de formation, ce qui est favorable à une gestion mieux adaptée du vivier des enseignants spécialisés pour améliorer la couverture de besoins parfois difficiles à prévoir. Elles n’ont pas encore produit tous leurs effets, mais devraient, dans la durée, renforcer l’attractivité de cette certification et permettre de mieux pourvoir les postes proposés.
 
@@ -866,7 +837,6 @@ En fin de cycle 4, le diplôme national du brevet (DNB) atteste de la maîtrise 
 Le déploiement du programme « devoirs faits » au collège, initié à l’automne 2017, est poursuivi. Ce temps d’étude accompagné après la classe, proposé aux élèves volontaires, est gratuit pour les familles.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 35 -->
 
 L’évolution des taux d’accès au diplôme préparé, par les élèves ou apprentis inscrits en première année d’un cycle de formation (indicateur 6.6), permet notamment de mesurer la réduction des sorties précoces de formation initiale, importantes dans la voie professionnelle, sous statut d’élève et plus encore en apprentissage. L’amélioration de ces taux d’accès dépend en partie de la préparation des choix d’orientation de fin de 3e et de 2nde. Le renforcement de l'accompagnement personnalisé à l'orientation, à tous les niveaux du collège et du lycée, permet à l'élève d'élaborer de façon progressive son projet d'orientation et de développer la compétence à faire des choix éclairés. Le lycéen, toutes filières confondues, peut bénéficier du droit à l’erreur et se réorienter avant les congés d’automne. À partir de 2018, en tout début de 2nde, un test de positionnement en français et en mathématiques permettra à chaque lycéen de faire le point sur ses acquis et ses besoins, et de bénéficier le cas échéant d'une consolidation de ses connaissances fondamentales.
 
@@ -877,7 +847,6 @@ Enfin l’amélioration de l’inclusion scolaire des élèves en situation de h
 L’indicateur 6.9 permet de mesurer l’évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV). Par ailleurs, les internats de la réussite visent à favoriser la réussite des élèves et des étudiants d’origine modeste, notamment ceux qui sont issus des quartiers de la politique de la ville, tout en conservant une mixité sociale au sein de ces établissements. Le ministère de la ville apporte une contribution permettant l’inscription dans ce dispositif d’élèves issus des quartiers prioritaires de la politique de la ville. Les cordées de la réussite consistent en une mise en réseau d’établissements d’enseignement supérieur, grandes écoles, universités, IUT avec des lycées et des collèges intégrés dans une ou plusieurs cordées. Les cordées de la réussite ont pour objectif principal de favoriser l’expression du potentiel ou de l’ambition des élèves. Le financement de la politique de la ville permet de prendre en charge les actions (tutorat, manifestations, autres) menées en faveur des élèves issus des quartiers prioritaires de la politique de la ville. Instauré dans le cadre du plan de cohésion sociale et de la loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale (articles 128-132), le programme « réussite éducative » (PRE) vise en priorité à améliorer la réussite scolaire des enfants de 2 à 16 ans les plus fragilisés, résidant  dans les quartiers prioritaires de la politique de la ville ou scolarisés dans des établissements d’éducation prioritaire. Porté par la Politique de la ville (programme 147) en lien étroit avec l’Éducation nationale, le PRE permet de réaliser, grâce à des interventions inscrites dans la durée et donnant une place prépondérante aux parcours individuels, un accompagnement des jeunes, notamment en matière de santé, d’éducation, de culture et de sport.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 6.1 Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun [Programme 141]
 
@@ -901,7 +870,6 @@ Précisions méthodologiques
 Source des données : MEN – DEPP. Champ : enseignement public, France métropolitaine + DROM hors Mayotte. Mode de calcul : Afin de mettre en cohérence les évaluations triennales avec la mise en œuvre du nouveau socle et la mise en place des nouveaux cycles, l’indicateur, « Proportion d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2) » a été supprimé au PAP 2017 et remplacé par un nouvel indicateur « Proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 « les langages pour penser et communiquer » du nouveau socle commun ». A cette occasion, l’évaluation standardisée en fin de CE1, CM2, et 3 e, réalisée tous les trois ans (comme pour PISA), a été remplacée par une évaluation standardisée à la fin de chaque cycle, et donc en fin de CE2 (pour le cycle des apprentissages fondamentaux), de 6 e (pour le cycle de consolidation), et de 3e (pour le cycle des approfondissements), sur un rythme toujours triennal. Ainsi, cette évaluation rend compte non seulement de la mise en œuvre du nouveau socle commun mais aussi de la mise en place des nouveaux cycles, notamment du cycle 3 (CM1, CM2, 6 e) qui concourt à la continuité école-collège. Cette évaluation est limitée au domaine 1 et porte sur deux composantes du domaine : « comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit » et « comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques ». Cette modification entraîne une rupture de série consécutive au changement du niveau de l’évaluation (6 e au lieu de CM2) et du contenu de l’évaluation. Comme précédemment, chaque évaluation au niveau national se décline sur quatre secteurs* : total public, REP+ / REP, et hors EP (la refondation de l’éducation prioritaire est pleinement déployée depuis la rentrée 2015 ; la liste des réseaux est arrêtée par le ministre en charge de l’éducation nationale). Les quatre premiers sous-indicateurs indiquent le pourcentage d’élèves maîtrisant la composante « comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » total (public), REP+ / REP, et hors EP. Les quatre sous-indicateurs suivants indiquent le pourcentage d’élèves maîtrisant la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » total (public), REP+ / REP, et hors EP. La taille de l’échantillon permet de rendre les intervalles de confiance négligeables. L'évaluation conduite en 2018 porte sur les acquis des élèves en fin de 6e. Les résultats de cet indicateur seront donc restitués au RAP 2018. Les réalisations 2015 concernant les anciennes évaluations de fin de CM2 renseignées au RAP 2015 sont rappelées ci-dessous : Compétence 1 (maîtrise de la langue française). Total : 80,4 ; REP+/*ECLAIR : 59,8 ; RRS : 71,8 ; hors EP : 83,2 ; Compétence 3 (principaux éléments de mathématiques et culture scientifique et technologique). Total : 69,3 ; REP+/ ECLAIR : 44 ; *RRS : 56,2 ; hors EP : 73,1. *REP+ / ÉCLAIR : réseaux de l’éducation prioritaire renforcés / Écoles, collèges, et lycées, pour l’ambition, l’innovation et la réussite. *REP : réseaux de l’éducation prioritaire. *EP : éducation prioritaire. *RRS : réseaux de réussite scolaire.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 37 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -929,7 +897,6 @@ La deuxième réalisation de l'évaluation de fin de 6ème aura lieu en 2021. La
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -979,7 +946,6 @@ La deuxième réalisation de l’évaluation de fin de sixième aura lieu en 202
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 39 -->
 
 Précisions méthodologiques
 
@@ -994,7 +960,6 @@ Dans le cadre du cycle triennal 2014-2016 des évaluations standardisées, les d
 Sur toute la durée de leur cycle 4, les élèves évalués en fin de 3 ème en 2019 auront travaillé sur les nouveaux programmes de cycles mis en place à la rentrée 2016 et clarifiés à la rentrée 2018 pour qu’ils puissent approfondir leur compréhension de la langue par des cours de grammaire, d’orthographe et de conjugaison, et maîtriser les enjeux de la démonstration mathématique. En 2019, les enseignants auront pu s’appuyer sur ces programmes clarifiés, sur le livret scolaire unique, sur les repères de progression annuels pour chaque cycle et sur les attendus de fin d'année, pour suivre les progrès de leurs élèves et choisir les outils les plus adaptés à leur accompagnement individuel. Les collèges, dans le cadre de la répartition des heures d’enseignements complémentaires obligatoires, peuvent, depuis la rentrée 2017, mettre l’accent sur l’accompagnement personnalisé lorsque les besoins de leurs élèves le justifient. L’utilisation de cette marge de manœuvre ainsi que la mise en place de la mesure « devoirs faits » dès l’automne 2017 pour que les élèves volontaires puissent faire leurs devoirs au collège après la classe, devraient contribuer à la résorption progressive des difficultés scolaires sur tout le territoire, quel que soit le secteur, grâce à la mobilisation d'enseignants, d’assistants d’éducation et de bénévoles. Les prévisions pour 2019 anticipent ainsi une nette progression des acquis en fin de 3ème, quel que soit le secteur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Dans les secteurs de l’éducation prioritaire, les mesures pédagogiques (référentiel de l'éducation prioritaire) et structurelles (modification de la carte de l'éducation prioritaire, formation des enseignants, renforcement de la mixité sociale, allègement des effectifs des classes) sont complétées, depuis la rentrée 2017, par des mesures en faveur de la stabilité des enseignants et de la formation d’enseignants formateurs en REP+. Ces mesures devraient entraîner une amélioration des résultats des élèves de l'éducation prioritaire et contribuer à accentuer la réduction des écarts entre EP et hors EP dès les évaluations de 2019.
 
@@ -1034,7 +999,6 @@ Bien qu’il n’y ait pas de correspondance stricte entre les sous indicateurs 
 La première réalisation de l’évaluation niveau troisième aura lieu en 2019 et sera renseignée au RAP 2019, la cible pour 2019 figurant dans la colonne 2019.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 41 -->
 
 Les nouveaux programmes mis en place à la rentrée 2016 auront bénéficié aux élèves évalués en fin de troisième en 2019 sur toute la durée de leur cycle 4. Dès l’automne 2017, la mesure « devoirs faits », visant à ce que tous les élèves volontaires puissent faire leurs devoirs dans leur établissement avant de rentrer chez eux, devrait contribuer à réduire les difficultés scolaires grâce à la mobilisation, notamment, d’enseignants et de bénévoles. L’accompagnement personnalisé pour les classes du collège et la mise en place de stages de réussite pour les collégiens en difficultés devraient par ailleurs contribuer au renforcement des acquis sur les fondamentaux. Enfin, le livret scolaire unique, qui contient les bilans périodiques, les bilans de fin de cycle ainsi que les attestations officielles, devrait fournir aux enseignants une base utile pour suivre les progrès de chaque élève, et leur permettre de choisir les meilleurs outils pour mieux accompagner les élèves individuellement selon leurs besoins. Les prévisions 2019 anticipent ainsi une nette progression des acquis en fin de troisième en 2019.
 
@@ -1062,7 +1026,6 @@ Source des données : MEN – DEPP. Champ : enseignement public, France métropo
 Le diplôme national du brevet (DNB) atteste les connaissances, les compétences et la culture acquises à la fin du collège. Depuis la session 2013, le diplôme national du brevet comporte deux séries : la série générale, concernant 90 % des inscrits, et la série professionnelle. De nouvelles modalités d’évaluation des élèves en vue de l’obtention du DNB, 1er examen sanctionnant les acquis de l’élève, sont entrées en vigueur à la session 2017 (arrêté du 31 décembre 2015), avec un contrôle continu basé sur le niveau d’acquisition des compétences du socle (insuffisante, fragile, satisfaisante, très bonne) en lieu et place de la moyenne des notes sur 20 obtenues tout au long de l’année ; le contrôle continu était noté sur un total de 400 points en 2017, supérieur à la base de notation des trois épreuves finales (300 points). La rénovation de cet examen a été finalisée pour la session 2018 : pour moitié des points (400 points), quatre épreuves écrites disciplinaires (français, mathématiques, histoire-géographie – enseignement moral et civique, sciences) et une épreuve orale sur un sujet étudié en histoire des arts ou autre soutenance de projet ; et, pour l’autre moitié (400 points), le contrôle continu sur le niveau de maîtrise des huit composantes du socle commun.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Bien qu’il reste des différences de méthode avec les évaluations standardisées sur échantillon de fin de cycle, les nouvelles modalités d’évaluation du DNB, en prise directe avec les objectifs du socle commun de connaissances, de compétences et de culture, se rapprochent des contenus enseignés et devraient mieux permettre d’apprécier l’efficacité des mesures mises en place pour réduire les écarts de réussite.
 
@@ -1094,7 +1057,6 @@ Précisions méthodologiques
 Source des données : MEN – DEPP. Champ : établissements du second degré public et privé dépendant du MEN, France métropolitaine + DROM. Mode de calcul : Taux d’accès à un baccalauréat général ou technologique des élèves de seconde générale ou technologique (GT) Cet indicateur mesure la capacité des lycées d’enseignement général et technologique à conduire leurs élèves de seconde jusqu’à l’obtention du baccalauréat, même au prix d’un éventuel redoublement. Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’élèves de seconde, mais d’un taux d’accès transversal, produit des taux d’accès de seconde en première, de première en terminale et de terminale au baccalauréat, l’année scolaire considérée. Par exemple, un élève de seconde générale et technologique en 2016-2017 a plus de 90,8 % de chances d’obtenir le baccalauréat général ou technologique, en appliquant à sa scolarité au lycée les mêmes taux de passage en classe supérieure et de redoublement que ceux constatés en 2016 et 2017, ainsi que les mêmes taux de réussite au baccalauréat que ceux de la session 2017. Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de première année des cycles de formation correspondants
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 43 -->
 
 Les sous-indicateurs (CAP, baccalauréat professionnel et BTS) sont calculés selon le même principe. Ils mesurent la capacité des lycées et des centres de formation d’apprentis (CFA) à conduire leurs élèves et apprentis tout au long d’un cycle de formation au CAP, au baccalauréat professionnel ou au BTS, jusqu’à l’obtention du diplôme. Il ne s’agit pas du taux d’accès au diplôme d’une cohorte réelle d’élèves mais d’un taux fictif, obtenu en effectuant le produit de taux d’accès intermédiaires observés la même année, pour des élèves de niveaux différents. Ainsi, pour le CAP, l’indicateur se fonde sur les taux d’accès de 1ère année en 2ème année, et de 2ème année au diplôme du CAP l’année scolaire considérée : dire que le taux d’accès au CAP des élèves de 1ère année de CAP par la voie scolaire est de 72,7 % en 2017 signifie qu’un élève de 1ère année de CAP sous statut scolaire en 2016-2017 a 72,7 % de chances d’obtenir le CAP, s’il rencontre dans sa scolarité au lycée professionnel les mêmes taux de passage en classe supérieure et de réussite à l’examen que ceux constatés en 2017. En ce qui concerne l’apprentissage, les réalisations de l’année N ne sont connues qu’au 4ème trimestre de l’année N+1 (4ème trimestre 2018 pour les taux d’accès 2017).
 
@@ -1117,7 +1079,6 @@ La politique de valorisation de l’enseignement professionnel constitue une pri
 - depuis la rentrée 2017, avec la coordination des actions avec les collectivités territoriales tant sur l’amélioration de la qualité de l’offre de formation que sur sa mise en adéquation avec les besoins des élèves et des territoires, et la mise en place de 500 nouvelles formations ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - depuis la rentrée 2018, avec la création ou la rénovation de diplômes illustrant le savoir-faire à la française, la transition énergétique et l'évolution des techniques et des technologies numériques, et la mise en place d'une nouvelle génération de campus des métiers et des qualifications incarnés dans un lieu de vie et d'échanges ; les élèves bénéficient depuis la rentrée 2018 d'un temps de consolidation des acquis, de renforcement en français et en mathématiques en fonction des résultats des tests de positionnement à l'entrée en seconde ;
 
@@ -1147,7 +1108,6 @@ L’amélioration de l’offre par apprentissage, tant en qualité qu’en nombr
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 45 -->
 
 Précisions méthodologiques
 
@@ -1179,7 +1139,6 @@ L'accueil des élèves en situation de handicap est en constante augmentation. 1
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -1208,7 +1167,6 @@ La construction d’une école inclusive, ouverte à tous, permettra de voir év
 L’amélioration de l’accueil et de l’accompagnement des élèves en situation de handicap passera par l’instauration d’un dialogue plus efficace entre les maisons départementales des personnes handicapées (MDPH) et les départements, afin d’améliorer l’équité territoriale en la matière. En effet, les inspections générales constatent que « les MDPH fonctionnent correctement pour orienter les enfants. En revanche, elles peinent à jouer leur rôle de construction d’un parcours scolaire ». Les inspections générales insistent sur la difficulté à articuler deux procédures différentes, celle de la Commission des droits et de l’autonomie des personnes handicapées (CDAPH) et celle, académique, de l’orientation.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 47 -->
 
 Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive et à la formation professionnelle spécialisée (CAPPEI), certification commune aux enseignants titulaires et contractuels du premier degré et du second degré, est entré en application à la rentrée 2017. Outre le renforcement de l’homogénéisation des pratiques et la revalorisation des carrières, ces nouvelles modalités de formation et de certification permettent de choisir des compléments de formation, ce qui est favorable à une gestion mieux adaptée du vivier des enseignants spécialisés pour améliorer la couverture de besoins parfois difficiles à prévoir. Elles devraient, de par leur plus grande modularité, renforcer l’attractivité de cette certification, ce qui justifie de fixer à la hausse la prévision 2019 et la cible 2020, tout en restant réaliste eu égard aux difficultés à pourvoir l’intégralité des postes proposés dans ce domaine.
 
@@ -1245,7 +1203,6 @@ Un des objectifs de la loi n° 2013-595 du 8 juillet 2013 d'orientation et de pr
 La réalisation pour l'année scolaire 2016-2017 relative au taux de réussite au diplôme national du brevet évolue favorablement. De 2014 à 2017, la différence de taux de réussite au brevet des collèges des élèves scolarisés en collège REP + dans un QPV, par rapport aux élèves scolarisés hors QPV, est passée de 13,9 % à 9,6 % soit une baisse significative de 4,3 points. La cible 2018 est donc actualisée et vise une diminution de l'écart entre les taux de réussite au brevet en QPV et hors QPV à 9,5 points.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 A l'horizon 2020, la cible fixée est ambitieuse puisqu'elle vise une réduction de 2 points de l'écart entre les taux de réussite au brevet en QPV et hors QPV (écart de -9,1). La cible intermédiaire pour 2019 est fixée à 9,3.
 
@@ -1264,7 +1221,6 @@ Les principales mesures devant contribuer à la réalisation de cet objectif s�
 L'enseignement scolaire et l'enseignement supérieur portent conjointement l'objectif de conduire 60 % d'une classe d'âge à un diplôme de l'enseignement supérieur. Afin de mettre en place des dispositifs pédagogiques mieux adaptés à la poursuite d’études des bacheliers, le renforcement du continuum de formation articulant les trois années qui précèdent et les trois années qui suivent le baccalauréat doit être poursuivi. La réforme du baccalauréat nouveau à l'horizon 2021 (en 2020 : épreuves finales anticipées et épreuves communes du contrôle continu en classe de 1ère générale) se traduira par une nouvelle organisation des enseignements, dès la rentrée 2019 pour les élèves de première de la voie générale des lycées d'enseignement général et technologique (LEGT).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 49 -->
 
 Le troisième alinéa de l'article L.612-3 du Code de l’éducation prévoit, dans une proportion définie au niveau académique, l'accueil des bacheliers technologiques en IUT et celui des bacheliers professionnels dans les sections de techniciens supérieurs (STS). La poursuite d’études des bacheliers professionnels en STS par la voie de l’apprentissage est prise en compte dans le calcul de l’indicateur 7.1 (« Poursuite d'études des nouveaux bacheliers »). L'ouverture de places supplémentaires en STS et l'accompagnement renforcé des élèves de la voie professionnelle ont pu contribuer à l'évolution favorable observée.
 
@@ -1303,7 +1259,6 @@ Précisions méthodologiques
 - Dénominateur : bacheliers session N. Biais possibles : Il s’agit des bacheliers inscrits dans un établissement d’enseignement supérieur l'année suivant l’obtention du baccalauréat. Un même étudiant pouvant s’inscrire dans plusieurs filières, les taux d’accès élémentaires par filière ne sont pas additifs. Les « doubles inscriptions CPGE – université » concernent les bacheliers généraux et constituent la majorité des doubles inscriptions. La mise en place progressive de conventions entre les lycées avec CPGE et les universités augmente significativement le nombre d’inscriptions en licence à partir de 2014-2015, même si les doubles inscriptions étaient déjà possibles et effectives auparavant. Ce conventionnement désormais obligatoire explique en partie l’augmentation importante du taux de poursuite global, ce qui, en l’état, constitue une rupture de série. Du fait des différentes sources exploitées, il existe donc des risques de double-comptes. Les remontées des effectifs d’étudiants dans l'enseignement supérieur sont réalisées à partir d’une dizaine d’enquêtes qui se déroulent en avril N+1. La synthèse de toutes les données recueillies concernant l’année scolaire N/N+1 (pour les élèves qui ont obtenu leur bac l’année N) est effectuée en juin N+1. C’est à partir de cette synthèse que l’on calcule le taux de poursuite des bacheliers dans l’enseignement supérieur, disponible en juin N+1. La distinction des taux de poursuite des filles et des garçons est indiquée pour information.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Taux de poursuite dans les 4 principales filières de l'enseignement supérieur des nouveaux bacheliers issus de familles appartenant à des PCS défavorisées Source des données : MEN – DEPP, SIES. Champ : bacheliers des établissements publics et privés de France métropolitaine + DROM (hors ceux qui relèvent du ministère en charge de l'agriculture). Mode de calcul : Il s’agit des bacheliers inscrits dans un établissement d’enseignement supérieur l'année suivant l’obtention du baccalauréat dans une des quatre filières principales : université, IUT, STS ou CPGE et ayant un parent appartenant à une profession et catégorie socio-professionnelle (PCS) défavorisée. La PCS est celle du candidat au moment de l’inscription au baccalauréat. La PCS défavorisée appartient aux modalités Ouvriers, retraités (ouvriers et employés), chômeurs et autres personnes sans activité professionnelle.
 
@@ -1330,7 +1285,6 @@ Le taux global de poursuite d'études est relativement stable depuis 2015. Les p
 Les « parcours Avenir » dès le collège, le stage professionnel de cinq jours en 3ème, mais surtout l'accompagnement de l'orientation au lycée dans le cadre du dispositif Parcoursup et le « droit au retour en formation » sont des leviers, déjà précisés, qui permettent de donner à chaque jeune la possibilité de construire son avenir professionnel, conformément à son potentiel et ses goûts, y compris pour les jeunes qui ont interrompu leur parcours de formation en cours de cursus. Ce sont des défis majeurs auquel répond également le plan de lutte contre le « décrochage » scolaire. Compte tenu de la très faible évolution de l'indicateur au cours des dernières années, la prévision 2018 est revue à la baisse mais les dispositifs mis en place pour accompagner l'orientation doivent soutenir une croissance progressive du taux de poursuite d'études d'ici 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 51 -->
 
 En 2017, un très léger progrès est observé concernant le taux de poursuite dans les 4 filières de l'enseignement supérieur des nouveaux bacheliers issus de familles appartenant à des PCS défavorisées. Pour lutter contre les déterminismes sociaux et l’autocensure, les cordées de la réussite et les parcours d'excellence, qui permettent d'informer les élèves des milieux modestes sur des univers dont ils n'avaient pas connaissance et de mettre en place des systèmes de tutorat par des étudiants, encouragent les élèves des milieux défavorisés à faire des choix de poursuite d'études en fonction de leurs appétences et de leur potentiel. Par ailleurs, le « dispositif pour les meilleurs bacheliers » mis en œuvre depuis 2014 permet aux meilleurs bacheliers de disposer d’opportunités de poursuite d’études dans une filière de formation sélective de l’enseignement supérieur (article 3 de la loi n° 2018-166 du 8 mars 2018 relative à l'orientation et à la réussite des étudiants). À cet égard, le décret n° 2018-563 du 29 juin 2018 relatif aux modalités d'accès prioritaire dans les formations initiales de l'enseignement supérieur public des meilleurs bacheliers dans chaque série et spécialité de l'examen dispose que les élèves titulaires d'une mention très bien, bien ou assez-bien qui ont obtenu les meilleurs résultats dans chaque série ou spécialité du baccalauréat bénéficient de ce dispositif dans la limite de 10 % des élèves admis au premier groupe d'épreuves. Ces élèves bénéficient d'un droit d'accès dans les formations de l'enseignement supérieur public où une sélection peut être opérée.
 
@@ -1363,7 +1317,6 @@ L’indicateur 1.1 «Pourcentage d’une classe d’âge obtenant un diplôme de
 Les diplômes retenus sont les premiers diplômes de l'université (DUT, DEUST, licence), les BTS et les diplômes suivants : diplômes des formations paramédicales et sociales, des écoles supérieures d’enseignement artistique et culturel, écoles d’ingénieurs, diplômes des établissements couverts par l’enquête 26 sur les écoles d’enseignement supérieur non rattachées aux universités (commerce, administratives, de journalisme, juridiques, vétérinaires…), ces derniers diplômes au prorata des entrants issus des CPGE ou titulaires du baccalauréat seul, pour ne pas compter deux fois  dans les diplômés les étudiants entrant sur titre.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Limites et biais connus :
 
@@ -1406,7 +1359,6 @@ Afin de favoriser l’obtention d’un diplôme de l’enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 53 -->
 
 Précisions méthodologiques
 
@@ -1452,7 +1404,6 @@ La cible 2020 anticipe les effets positifs de l’accompagnement et de l’orien
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -1494,7 +1445,6 @@ Limites et biais connus :
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 55 -->
 
 Les diplômes à Bac+2 professionnalisés ont un poids important dans le nombre total de diplômés en France. Le taux de réussite dans ces filières doit donc augmenter afin de participer pleinement à la réalisation de l'objectif de 60% d'une classe d'âge diplômée de l'enseignement supérieur, ainsi que le fixe la Stratégie nationale pour l’enseignement supérieur (STRANES). Si les taux de réussite sont variables selon le type de baccalauréat obtenu, les STS sont, par la pédagogie mise en œuvre, les plus à même de faire réussir les bacheliers des filières professionnelles pour lesquelles une politique volontariste est mise en œuvre depuis la loi sur l’enseignement supérieur et la recherche du 22 juillet 2013 : des quotas d’accueil préférentiel des bacheliers professionnels dans les filières de techniciens supérieurs sont arrêtés par les recteurs, de façon à permettre la réussite des bacheliers professionnels qui souhaitent poursuivre des études supérieures.
 
@@ -1532,7 +1482,6 @@ Le calcul de l’indicateur a été automatisé afin d’assurer une homogénéi
 La réussite en Master en 2 ans a progressé régulièrement entre les années 2010 et 2013 mais enregistre une baisse en 2014 et 2015. Une légère hausse est à nouveau observée en 2016. Hommes et femmes ont des taux de réussite très proches en Master. La réussite dans les disciplines relevant des Lettres, Langues, Arts et des Sciences humaines et sociales est nettement inférieure à celle des autres disciplines et notamment des sciences (43 % contre 63 %). La réussite reste fortement corrélée au parcours scolaire antérieur mais les différences liées au type de baccalauréat obtenu sont nettement moindres que pour la Licence : la réussite des bacheliers professionnels, qui représentent 1% des inscrits en Master, est de 45 % et celle des bacheliers technologiques (9% des effectifs) de 50 % contre 55 % pour les bacheliers généraux.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p056-t130 pages=56 -->
 - **Titre** : Durées des thèses soutenues
@@ -1567,7 +1516,6 @@ Les cibles 2020 de l’indicateur « Mesures de la réussite étudiante » sont 
 - pour traduire l’ambition d’une amélioration des délais de soutenance des étudiants en doctorat et au regard de la tendance calculée sur les années précédentes. Le plan étudiants permettra également l'amélioration de la réussite des étudiants notamment en licence.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 57 -->
 
 ### FAVORISER L'EMPLOI ET L'INSERTION PROFESSIONNELLE
 
@@ -1590,7 +1538,6 @@ La politique de l’emploi reste très soutenue à l’égard des publics les pl
 Enfin, une politique de l’emploi efficace doit également s’appuyer sur le renforcement des politiques de formation. Elle est mise en œuvre via un Plan d’investissement compétences (PIC) qui sera porté sur le quinquennat par les services de l'État en coopération avec les Régions. L'objectif est de proposer d'améliorer la qualification des jeunes et des demandeurs d'emploi.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1639,7 +1586,6 @@ L’indicateur mesure l’écart entre le taux d’emploi des sortants de lycée
 1) Taux d’emploi des sortants de lycée : Champ : France métropolitaine + DOM. Sont interrogés, en février de l’année suivant leur sortie, tous les élèves sortants de formation professionnelle (BTS inclus) dans un établissement du 2nd degré public ou privé (enquête IVA).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 59 -->
 
 Mode de collecte des données de base : les établissements scolaires interrogent par voie postale les élèves n’étant plus scolarisés dans un établissement du second degré de l’académie. Les élèves ont également accès au questionnaire sur internet. Des relances sont effectuées par courrier ou téléphone (enquête IVA). Mode de calcul : nombre de sortants de lycée en emploi (aidé ou non) rapporté à l'ensemble des sortants de lycée (hors poursuite d’étude et apprentissage), selon le plus haut diplôme obtenu (quelle que soit la dernière classe fréquentée), 7 mois après leur sortie du lycée. Ce taux d’emploi est redressé pour tenir compte des non-réponses.
 
@@ -1662,7 +1608,6 @@ La politique du ministère est ainsi confortée : prévenir plus efficacement le
 Une poursuite de la diminution des écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée, selon le diplôme, et les 25-49 ans en situation d'emploi est attendue au cours des prochaines années, notamment sous l'effet de la réforme de la voie professionnelle (rénovation de l'offre de formation pour répondre aux attentes du monde économique, personnalisation des parcours en fonction du projet d'insertion professionnel de l'élève).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 8.2 Taux d’insertion professionnelle [Programme 143]
 
@@ -1709,7 +1654,6 @@ Cette modification a conduit à une baisse de la valeur de l’indicateur publi�
 - d’un élargissement du champ qui inclurait désormais les non-diplômés et pour lesquels le taux d’insertion professionnelle est plus faible que pour les diplômés.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 61 -->
 
 Ainsi les indicateurs d'insertion à 7 mois ont été impactés très significativement. Les indicateurs des Bac Pro et CAPa ont perdu 10 points  et celui du BTSA 8 points. Les niveaux atteints et leurs écarts avec les cibles 2020 fixées selon l'ancienne méthodologie doivent être réévalués en conséquence.
 
@@ -1732,7 +1676,6 @@ La mission d’insertion professionnelle est au cœur des enjeux de l’enseigne
 La formation diplômante correspond au savoir-faire traditionnel des établissements d’enseignement supérieur et constitue l’un de leurs avantages comparatifs sur le marché de la formation. Cette activité de diplomation en formation continue, classique pour ces derniers, a été enrichie par le législateur qui, en 2002, leur a confié la compétence de validation des acquis de l’expérience (VAE). La formation diplômante est un sous-ensemble de ce qu’on peut définir de manière plus générique comme formation qualifiante. La demande des entreprises pour leurs salariés ou du service public de l’emploi pour les demandeurs d’emploi est plus orientée vers des formations courtes, d’adaptation au poste de formation ou à l’évolution des métiers. Le nombre total d'heures dispensées aux stagiaires mesure donc l’intensité de la réponse des établissements d’enseignement à une demande du marché qui évolue de plus en plus vers des formations de courte durée non sanctionnées par la délivrance d’un diplôme. L’indicateur sur le taux d'insertion des diplômés présenté dans l’indicateur 9.2 ne concerne que le périmètre ciblé de l'enseignement supérieur agricole. L’efficacité socio-économique de l’enseignement supérieur agricole et vétérinaire est appréciée notamment par le taux d’insertion professionnelle, enquêté en début de chaque année auprès des étudiants des deux dernières promotions.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Dans un environnement international fortement concurrentiel, la qualité des formations dispensées, notamment, par l’enseignement supérieur, se doit de devenir de plus en plus compétitive, tant en termes de qualité des enseignements dispensés que de leur efficacité et de leur adaptation aux besoins du monde du travail et aux impératifs d’insertion des diplômés qui les ont suivies. À cet effet, il importe que le dispositif d’enseignement supérieur français s’attache à offrir des formations de haut niveau suffisamment attractives et efficientes pour permettre de conserver en France les meilleurs étudiants, en favorisant leur insertion post-études et d’attirer les meilleurs enseignants-chercheurs et étudiants étrangers, ces deux dimensions étant étroitement liées. L’indicateur 9.3, qui concerne le Groupe Mines-Télécom, CentraleSupélec, les écoles du Groupe des écoles nationales d’économie et de statistique (GENES) et l’École nationale supérieure de création industrielle (ENSCI – Les Ateliers), permet d’évaluer cette dimension en mesurant le taux d’insertion des diplômés des écoles spécialisées dans le domaine de la recherche et de l’enseignement supérieur en matière industrielle et économique. La qualité de la réponse aux besoins des entreprises peut, en effet, s’apprécier par le taux d’insertion des élèves diplômés, ainsi que par la part des doctorants employés dans des entreprises, qui sont révélateurs de la qualité des relations avec les acteurs économiques locaux, nationaux ou internationaux et du niveau de confiance que ces acteurs accordent aux formations mises en place. L’évolution de ce taux d’insertion contribue naturellement à la mesure de la réalisation de l’objectif n° 9 du DPT en matière d’amélioration de l'insertion professionnelle des diplômés de l'enseignement supérieur. L’insertion professionnelle des diplômés de l’enseignement supérieur Culture s’est appuyée sur l’intégration dans le schéma LMD, l’attractivité et la qualité des quelques 100 établissements d’enseignement supérieur relevant du ministère. Cette intégration dans le LMD a connu une évolution significative ces deux dernières années : tous les diplômes à Bac + 5 sont dorénavant reconnus au grade de master et la recherche a connu elle aussi un développement important avec l'émergence de plusieurs doctorats et la consolidation des troisièmes cycles. L'entrée des établissements du réseau Culture dans les pôles de recherche et d'enseignement supérieur (PRES) et leur participation aux programmes d'investissements d'avenir (LABEX, IDEX) avaient permis de consolider les partenariats scientifiques et pédagogiques nécessaires des établissements concernés avec leurs interlocuteurs universitaires. La transformation des PRES en Communautés d'universités et établissements (ComUE) est en cours. Les établissements Culture y contribuent pour un grand nombre d'entre eux, soit comme membres à part entière mais le plus souvent comme associés. L'insertion professionnelle, déjà satisfaisante en raison de la forte dimension professionnelle des enseignements et du large spectre des disciplines proposées, ne peut que s'en trouver consolidée à l'avenir. Mais le ministère entend rester vigilant et incite les établissements à développer tous les moyens de préparer les étudiants à l'emploi ainsi que les jeunes diplômés : mise en place d'observatoires de l'insertion dans les établissements, présentation de travaux d'étudiants et de diplômés, participation à des concours, associations d'anciens élèves, etc.
 
@@ -1759,7 +1702,6 @@ Source des données :
 - Source diplômés de DUT, licence professionnelle et master : enquête sur l’insertion professionnelle des diplômés 2014 de l’université (universités de France métropolitaine et des DOM) – MESRI – Sous direction des systèmes d'information et des études statistiques (SD-SIES).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 63 -->
 
 - Source docteurs : l’enquête IPDOC 2017 du SIES/MESRI interroge tous les docteurs diplômés d’une école doctorale française en 2014 (établissements d’enseignement supérieur de France métropolitaine + DOM + TOM).
 
@@ -1806,7 +1748,6 @@ Commentaires :
 Tous ces sous-indicateurs sont sensibles à la conjoncture économique. Les jeunes diplômés de l’enseignement supérieur sont certes moins exposés que les autres aux aléas de la conjoncture, mais l’état du marché du travail reste cependant un facteur déterminant de l’insertion professionnelle.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p064-t132 pages=64 -->
 - **Titre** : Historique des valeurs de l'indicateur :
@@ -1834,7 +1775,6 @@ Abréviations :
 Les prévisions sont fixées en cohérence avec l’ambition d’améliorer les résultats d’insertion professionnelle des jeunes diplômés, mais avec prudence néanmoins s’agissant d’un indicateur très sensible aux aléas de la conjoncture économique. L’adoption du nouveau cadre national des nomenclatures des formations donne une lisibilité renforcée aux diplômes universitaires de licence, licence professionnelle et master. Cela doit favoriser une meilleure adéquation entre l’offre de travail pour les jeunes diplômés de ces formations et les compétences pour lesquelles ils ont été formés. En s’appuyant sur le supplément au diplôme dont le rôle est réaffirmé et sur la mise en place progressive de la description en blocs de compétences, les employeurs disposeront des informations nécessaires pour analyser les compétences d’un candidat. A cet égard, la description des acquis des formations en compétences se généralise et permet de mieux informer les employeurs. En raison de la loi sur la formation professionnelle du 5 mars 2014, les établissements sont incités à établir les fiches en vue d’une inscription au répertoire ou à l’inventaire national des certifications professionnelles tenues par la Commission nationale de la certification professionnelle (CNCP) sur les formations. Par ailleurs, le ministère a piloté un groupe de travail conduisant à établir un référentiel de compétences par mention de licence en 2015-2016, puis, depuis  2016, de licence professionnelle et de master ; il a permis de publier les fiches RNCP nationales pour les licences et licences professionnelles ; la publication est en cours pour le doctorat et le travail se poursuit pour les masters. S’ajoutent à cela le développement de l’alternance dans l’enseignement supérieur et la mise en place d’un comité national éducation économie pour associer le monde professionnel aux stratégies de formations.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 65 -->
 
 ### INDICATEUR 9.2 Taux d’insertion des diplômés [Programme 142]
 
@@ -1880,7 +1820,6 @@ Précisions méthodologiques
 Ces indicateurs sont calculés sur la base de réponses obtenues aux enquêtes « premier emploi » des écoles en année n, qui sont menées par les écoles auprès des diplômés des années n-1 et n-2.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Mode de calcul :
 
@@ -1918,14 +1857,12 @@ Sont donc laissés hors du dénominateur les diplômés (n-3) n’étant pas en 
 Source des données : enquête ESC menée par le ministère en décembre 2016-février 2017.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 67 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 La 10e  édition de l’enquête d’insertion des diplômés de l’enseignement supérieur Culture (DESC10), conduite 3 ans après l’obtention du diplôme, concerne les diplômés de l’année 2014, soit 6 804 diplômés recensés par les 92 établissements participant à l’enquête. Le taux de réponse s’élève à 43 %, soit un taux de réponse inférieur à ceux des années précédentes et cela malgré l’investissement de certains établissements dans les relances des non répondants ayant permis d’augmenter leur taux de réponse : l’Ecole du Louvre a par exemple atteint un taux de 76 % et l’Ecole nationale supérieure d’architecture et de paysage (ENSAP) de Lille un taux de 60 %. Au global, le taux d’insertion dans le champ du diplôme est en hausse passant de 80,30 % en 2016 à 82,34 % en 2017. Le taux global d’activité professionnelle (étudiants en activité à l’issue de leurs études, indifféremment dans le champ ou en dehors du champ du diplôme) progresse pour se situer à 87,66 % contre 86,80 % en 2016. Pour les diplômés (hors poursuite d’une formation ou autre situation), la situation se répartit comme suit : après 3 ans, 82,34 % occupent un emploi en rapport avec la formation reçue, 10,04 % occupent un emploi sans rapport avec la formation reçue et 7,62 % sont en recherche d’emploi. Le taux d’insertion dans le champ de l’architecture est en augmentation passant de 83,90 % en 2016 à 86,6 % en 2017. Ce taux d’insertion professionnelle demeure élevé compte tenu de la dégradation du marché de l’emploi dans le secteur de la construction constatée depuis 2011. Le secteur de la construction constitue le principal recruteur des diplômés en architecture et ces résultats confirment l’amélioration en tendance dans ce champ d’activité culturelle. Par ailleurs, le taux de recherche d’emploi continue de baisser de façon significative (5,02 % en 2017 contre 8,50 % en 2016). Ces résultats confirment l’amélioration globale amorcée dans ce champ culturel depuis 2015. Concernant les arts plastiques, le taux d’insertion des diplômés dans le secteur continue de baisser, passant de 61,81 % en 2016 à 57,62 % en 2017, à l’inverse du taux de diplômés employés hors champ, qui passe de 18,90 % en 2016 à 22,13 % en 2017. Dans le domaine du spectacle vivant, l’indicateur d’insertion professionnelle repart à la hausse, passant de 90,19 % en 2016 à 93,06 % en 2017. Le taux d’actifs en emploi en dehors du champ de la formation se stabilise à 2 %. En parallèle, le taux des diplômés placés dans une autre situation (formation, création d’entreprise, au foyer, etc.) retrouve son niveau d’avant 2016, presque nul (0,8 %). Dans le secteur du cinéma, le calcul de l’indicateur se base uniquement sur l’insertion des diplômés de l’Ecole nationale supérieure des métiers de l’image et du son (ENSMIS) et se maintient à 69,6 %. La participation à l’enquête dans ce secteur s’est améliorée passant à 26 réponses comme en 2014. Dans le domaine du patrimoine, le niveau d’insertion repart à la hausse (65,31 %) après la chute observée en 2016 (59,9 %). Cette hausse s’accompagne d’une légère baisse du taux d’insertion hors champ qui passe de 18,80% en 2016 à 17,35 % en 2017. Ces résultats s’expliquent par le poids représenté par les élèves de l’École du Louvre dans l’enquête, école qui dispense une formation mobilisable au-delà du secteur du patrimoine. Il est à noter que la comparaison entre 2016 et 2017 doit être relativisée compte tenu du faible taux de réponse de l’enquête DESC 10, tenant compte de l’évolution dans la méthode de collecte des données. Les prochaines enquêtes DESC permettront de déterminer le caractère pérenne ou conjoncturel des tendances observées en 2017. Compte tenu de ces éléments, la prévision 2018 est actualisée à 82,50%. La prévision 2019 est fixée à 84 % et la cible 2020 actualisée au même niveau.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 10
 
@@ -1963,7 +1900,6 @@ Précisions méthodologiques
 Source des données : enquête sur l’insertion professionnelle des apprentis (IPA), réalisée par le Ministère de l’éducation nationale – Direction de l’évaluation, de la prospective et de la performance (DEPP) visant à rendre compte de la première insertion professionnelle des sortants de formations professionnelles d’apprentissage, sept mois après la fin de leur formation. Cette enquête est effectuée auprès de tous les apprentis sortants d’un centre de formation d’apprentis (CFA), ou d’une section d’apprentissage quel que soit le ministère de tutelle (y compris sortants de niveau I et II). Le questionnaire a évolué en 2017 : il distingue dorénavant une nouvelle situation pour le service civique, non comptabilisée dans l’emploi ni dans le chômage. Cette situation de service civique rassemble 0,8 % des sortants d’apprentissage.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 69 -->
 
 Mode de calcul :
 
@@ -2007,7 +1943,6 @@ Source DARES sur la base des données de l’application Ari@ne.
 Source DARES sur la base des données de l’application Ari@ne.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Mode de calcul :
 
@@ -2044,7 +1979,6 @@ Au 31 juillet 2018, depuis le lancement de l’expérimentation, 229 436 jeunes 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 71 -->
 
 Précisions méthodologiques
 
@@ -2071,7 +2005,6 @@ Le taux de sorties positives de la Garantie jeunes n’a cessé de progresser, p
 Le PLF 2019 intègre un soutien important à destination de la Garantie jeunes dans le cadre du plan d’investissement dans les compétences et de la stratégie nationale de lutte contre de prévention et de lutte contre la pauvreté, justifiant ainsi la progression de la cible 2020.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LUTTER CONTRE LES INÉGALITÉS DANS LE PARCOURS VERS L'AUTONOMIE
 
@@ -2090,7 +2023,6 @@ Par ailleurs, l’Office franco-allemand pour la Jeunesse met en œuvre une stra
 À l’origine des difficultés d’orientation à toute phase du parcours d’insertion, il y a notamment un déficit d’accompagnement personnalisé sur l’éventail des possibilités de formations, les contenus, exigences et débouchés des différents filières et métiers. Il existe également des mécanismes d’autocensure, certains jeunes s’interdisant des filières sous l’influence de facteurs liés notamment à leur condition sociale et aux stéréotypes de genre.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 73 -->
 
 Le décrochage scolaire concerne moins de 100 000 jeunes chaque année. Les moyens d’identification des décrocheurs existent via des plateformes de suivi et d’appui qui sont actives dans la plupart des bassins de formation et d’emploi.
 
@@ -2111,7 +2043,6 @@ L’origine sociale des étudiants évolue très peu d’une année sur l’autr
 Une concertation sociale a été engagée en 2017 par les ministres en charge de l’éducation nationale et de l’enseignement supérieur pour redonner au système d’enseignement supérieur les moyens de remplir sa mission d’orientation, d’accueil et de formation des jeunes. Les avis et recommandations des différents partenaires et professionnels de l’orientation et de l’enseignement ont été recueillis afin de faire évoluer les processus d’orientation et l’accès à l’enseignement supérieur des bacheliers pour redonner au système d’enseignement les moyens de remplir sa mission, d’orientation d’accueil et de formation des jeunes. De ces consultations ont résulté un Plan Étudiants en octobre 2017 et la loi relative à l’Orientation et à la Réussite des étudiants en date du 8 mars 2018 pour une mise en œuvre dès la rentrée 2018.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Ce Plan Étudiants et cette loi visent à mieux accompagner les jeunes dans la construction de leur projet d’orientation, en amont et en aval de leur entrée dans l’enseignement supérieur. Il s’agit également d’améliorer leur réussite en luttant contre un taux d’échec élevé dans le premier cycle universitaire, de mettre fin au recours au tirage au sort comme modalité d’accès à une partie de l’enseignement supérieur et enfin d’accueillir davantage d’étudiants en raison de l’évolution démographique croissante. L’État mobilise des moyens humains et financiers et de nouvelles ressources (outils numériques, formations) pour accompagner les acteurs dans la mise en œuvre de cette réforme. Les capacités d’accueil sont considérablement augmentées, grâce aux 500 millions d'euros supplémentaires engagés budgétairement par le gouvernement et aux 450 M€ dans le cadre des investissements d’avenir sur 5 ans pour créer des places dans les filières en tension et les filières courtes professionnalisantes.
 
@@ -2142,7 +2073,6 @@ Les valeurs définitives ne sont disponibles pour une année n qu’à partir du
 Mode de calcul : pourcentage de jeunes suivant ou ayant suivi des études supérieures, parmi l’ensemble des jeunes âgés de 20-21 ans à l a date de l’enquête dont le père relève de telle ou telle catégorie socioprofessionnelle (nomenclature INSEE). Si le père est inactif ou au chômage, c’est la catégorie socioprofessionnelle de la mère qui est prise en compte, si celle-ci est en emploi.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 75 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2169,7 +2099,6 @@ A la rentrée 2018, 17 000 places sont créées dans les universités, 4 000 pla
 - La loi a rendu obligatoire l’intégration d’un pourcentage minimal de bacheliers bénéficiant d’une bourse nationale de lycée dans les formations d’enseignement supérieur publics sélectionnant les candidats à l’entrée ou recrutant sans sélection lorsque le nombre de candidatures excède les capacités d’accueil ainsi que, pour ces dernières, un pourcentage maximal de bacheliers hors académie retenus candidatant à une formation de l’académie, l’objectif étant de faciliter l’accès à l’enseignement supérieur aux candidats de l’académie.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - De plus, afin d’accompagner les candidats qui n’ont pas reçu de réponse favorable à leur candidature dans le cadre de la procédure nationale, il est instituée autour des recteurs une commission académique d’accès à l’enseignement supérieur chargée de proposer une formation aux bacheliers sans affectation.
 
@@ -2204,7 +2133,6 @@ Ainsi, le dispositif des cordées de la réussite met en place un partenariat en
 Pour l’année 2017- 2018, on recense 423 cordées de la réussite contre 378 l’année précédente.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 77 -->
 
 Dans le prolongement des cordées de la réussite et en complément, les parcours d’excellence, visent à mettre en place un accompagnement des collégiens de Réseau d’éducation prioritaire + (REP +) vers l’enseignement supérieur afin d’assurer l’égalité des opportunités de réussite. Le dispositif est élargi à la rentrée universitaire 2018-2019. En effet, ces parcours vont concerner non seulement les 365 collèges REP + mais également les 732 collèges classés REP. Ils apporteront un complément aux actions menées dans les lycées dans le cadre des cordées de la réussite, pour mieux prendre en compte les jeunes issus des milieux les plus modestes.
 
@@ -2233,7 +2161,6 @@ L’efficacité finale de l’intervention éducative au pénal consiste à resp
 [^5]: 5 La note d’orientation du 30 septembre 2014 indique que la continuité du parcours des jeunes confiés est au cœur de l’action de la DPJJ.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L’indicateur 13.1 permet de mesurer l’atteinte de l’objectif par le taux d’inscription dans un dispositif, qu’il soit de droit commun (relevant de l’Éducation nationale ou de la formation professionnelle) ou plus spécialisé pour les mineurs qui ne pourraient pas encore y accéder.
 
@@ -2266,7 +2193,6 @@ Dans le prolongement de sa note d’orientation du 30 septembre 2014, la DPJJ fa
 Il convient de noter que les données de parcours sont très peu renseignées par les personnels éducatifs dans le logiciel GAME aujourd’hui (scolarité, formation professionnelle, emploi) et quand elles sont renseignées, elles sont peu mises à jour. Le projet de refonte du système d’information de la PJJ, avec l’application PARCOURS devrait permettre une plus grande incitation des personnels éducatifs à s’emparer de l’outil pour le suivi des mineurs dont ils ont la charge grâce notamment à un module d’évaluation de la prise en charge ainsi qu’à un module de rédaction/validation des écrits professionnels.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 79 -->
 
 ### INDICATEUR 13.2 Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi [Programme 182]
 
@@ -2301,7 +2227,6 @@ La prévention de la récidive et de la réitération est un des objectifs majeu
 L’article 17 de la loi n° 2016-297 du 14 mars 2016 relative à la protection de l’enfant prévoit qu’un protocole est conclu entre le président du conseil départemental, le préfet et l’ensemble des institutions et organismes concernés afin de mieux préparer et mieux accompagner l’accès à l’autonomie des jeunes sortant des dispositifs de l’aide sociale à l’enfance (ASE) ou de la PJJ. Ce protocole organise le partenariat entre les acteurs afin d’offrir aux jeunes de 16 à 21 ans une réponse globale en matière éducative, culturelle, sociale, de santé, de logement, de formation, d’emploi et de ressources. L’objectif est de favoriser au sein de ces territoires et au-delà des dispositifs spécifiques de prises en charge, l’émergence d’une approche globale de l’accompagnement, ainsi que de nouveaux modes de gouvernance et de coopération entre les acteurs locaux afin de favoriser l’accès des jeunes les plus vulnérables aux dispositifs de droit commun pour prévenir les risques de précarisation et de ruptures.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Enfin, un effort particulier sera fait en matière de gouvernance institutionnelle : parachèvement de la clarification des cadres hiérarchiques et fonctionnels, poursuite d’un management porteur de sens et centré sur la mise en œuvre de la continuité des parcours des jeunes.
 
@@ -2328,7 +2253,6 @@ L’indicateur 14.1 mesure le taux d'insertion dans l'emploi des salariés ayant
 L’insertion professionnelle des jeunes représente un enjeu essentiel des politiques publiques menées par l’État dans les départements et collectivités d’outre-mer. Deux acteurs principaux du programme sont mobilisés pour assurer l’insertion durable des jeunes dans le marché du travail : le service militaire adapté (SMA) et l’Agence de l’outre-mer pour la mobilité (LADOM). L'action du SMA se caractérise par deux démarches complémentaires concourant à un même objectif, celui de la lutte contre l’exclusion du marché du travail des publics les plus éloignés de l’emploi. La première vise l'association d'une formation à caractère éducatif et citoyen, nécessaire à l'acquisition d'un référentiel de comportement favorable à l’inclusion sociale. La seconde démarche du SMA se caractérise par une insertion dans l’emploi en proposant chaque année un volume défini de contrats d’embauche d’un an à trois ans de volontaires techniciens au titre d’une première expérience professionnelle.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 81 -->
 
 L’indicateur 14.2 mesure l’insertion des volontaires du SMA dans chacune des collectivités d’outre-mer où ce dispositif est présent. Cet indicateur, qui se décline en deux sous indicateurs, a été amélioré en 2013 afin d’offrir une information plus adéquate et plus complète. Il est à souligner que l’un de ces sous-indicateurs, à savoir celui mesurant le « taux d’insertion des volontaires du SMA en fin de contrat » connaît à compter de 2018, une légère évolution de son périmètre puisque les amérindiens originaires des communes de l’intérieur de la Guyane, qui suivent avec succès leur formation avant de revenir dans leur village, sont désormais comptabilisés comme insérés. L’indicateur 14.3 mesure le caractère « durable » de l’insertion professionnelle des jeunes ayant bénéficié du dispositif « passeport-mobilité formation professionnelle » mis en œuvre par LADOM.
 
@@ -2361,7 +2285,6 @@ L’indicateur relatif a l’année n concerne les sortants de l’année n.
 La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel prévoit la mise en place d’une expérimentation relative aux contrats de professionnalisation qui doit permettre aux entreprises et aux opérateurs de compétences (les financeurs du contrat) de définir ensemble et en lien avec le salarié, les compétences à acquérir dans le cadre du contrat de professionnalisation. Cette expérimentation doit permettre de créer des parcours en alternance plus individualisés et au plus près des besoins réels et propres de l’entreprise. Dans cette optique, il peut être envisagé que les entreprises recrutant des personnes en contrat de professionnalisation expérimental embauchent davantage les personnes une fois le contrat de professionnalisation terminé. Par ailleurs, le projet de loi prévoit de porter à trois ans, eu lieu de 24 mois, la possibilité d’allongement du contrat de professionnalisation pour certains publics éloignés de l’emploi tels que les jeunes qui sortent de l’enseignement secondaire sans qualification, les demandeurs d’emploi longue durée, ou les bénéficiaires du RSA. Cet allongement devrait permettre d’ouvrir le contrat de professionnalisation à des qualifications supérieures à 24 mois qui jusqu’alors ne pouvaient pas être réalisées en contrat de professionnalisation. Cette mesure devrait avoir un effet positif sur l’insertion dans l’emploi. Cependant, les effets de la réforme devraient se ressentir au cours de l’année 2020. C’est pour cette raison que la prévision du taux d’insertion, déjà élevé, reste stable sur l’année 2019.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 14.2 Taux d'insertion des volontaires du SMA en fin de contrat [Programme 138]
 
@@ -2393,7 +2316,6 @@ Considérant les résultats des dernières années, la prévision du taux d'inse
 Concernant le taux de sorties anticipées (sous-indicateur 2.1.2), il atteint pour la première fois en 2017 un niveau inférieur à 12% avec un résultat de 11,3% qui s'avère très satisfaisant. L'attrition négative reste contenue mais sous forte tension, dans un contexte de concurrence des dispositifs proposés aux jeunes dans les départements d'outre-mer, mais également en raison d'un taux d'encadrement qui s'est affaibli en 2017. L'indicateur atteint ainsi un palier etla cible vise désormais la stabilité, que l’augmentation programmée du taux d’encadrement permettra d’atteindre . Elle est maintenue à 12 %.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 83 -->
 
 ### INDICATEUR 14.3 Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure [Programme 138]
 
@@ -2426,7 +2348,6 @@ LADOM doit dès lors poursuivre sa stratégie, développée autourdes quatre axe
 - un suivi accru des situations au terme du parcours en mobilité.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### AMÉLIORER LES CONDITIONS DE VIE
 
@@ -2451,7 +2372,6 @@ Enfin, la réforme de la protection universelle maladie (PUMA) a permis la simpl
 [^6]: 6 Enquête nationale conditions de vie des étudiants, 2016, OVE.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 85 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2476,7 +2396,6 @@ L’indicateur 15.1 mesure la « proportion d’élèves des écoles en éducati
 Concernant la santé au sortir de la scolarité secondaire, l’objectif est d’assurer un meilleur suivi sanitaire de la population étudiante, de garantir l’accès aux soins pour tous les étudiants en renforçant le partenariat avec les mutuelles étudiantes, les différents acteurs de la santé et les associations étudiantes et de répondre aux urgences médicales. L’accroissement démographique de la population étudiante et sa diversification sociale ont fait émerger des difficultés sociales, financières, matérielles mais aussi psychologiques et sanitaires plus prégnantes qu’autrefois. Les services universitaires de médecine préventive et de promotion de la santé (SUMPPS) mettent en œuvre la politique poursuivie qui vise à améliorer le suivi sanitaire des étudiants et à développer les actions de prévention et d’éducation à la santé. Les programmes prioritaires de prévention et d’éducation à la santé dans les domaines des conduites addictives, de la nutrition, de la contraception et les infections sexuellement transmissibles (IST), du mal être et de l’accompagnement des associations étudiantes organisatrices d’événements festifs, mis en place dans les établissements, aident les étudiants à devenir des acteurs à part entière de leur santé.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Pour accroître l’impact des actions de prévention, responsabiliser les étudiants et leur transférer des compétences dans la gestion de leur santé, les universités développent le dispositif d’Étudiants Relais Santé (ERS). Ces étudiants sont formés et coordonnés par les services. Il s’agit donc de faire appel aux compétences des jeunes eux-mêmes, pour informer ou aider d’autres jeunes, « leurs pairs ». 22 universités disposent d’Étudiants Relais Santé. Ils interviennent principalement sur trois thématiques :
 
@@ -2518,7 +2437,6 @@ La première mission de la politique éducative de santé est de participer à l
 La gouvernance de la politique éducative sociale et de santé, à tous les échelons du système éducatif, les missions et les moyens des personnels de santé alloués aux académies, le travail partagé à construire avec les personnels de la protection maternelle et infantile et les professionnels de santé libéraux, dans le cadre de la mise en place du parcours « santé-accueil-éducation » s'inscrivent dans l'objectif gouvernemental de 100 % de visites médicales dans la 6e année de l’enfant.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 87 -->
 
 ### INDICATEUR 15.2 Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel [Programme 231]
 
@@ -2563,7 +2481,6 @@ Programme 304 : Inclusion sociale et protection des personnes
 La collectivité nationale a le devoir de protéger les jeunes dans toutes les circonstances de leur vie : au sein des différentes structures que ceux-ci sont amenés à fréquenter, dans leur vie quotidienne, et dans l’espace public. Les actions mises en œuvre par les différents ministères relèvent de la protection en tant que telle et de l’éducation à la responsabilité pour permettre la prise de conscience chez les jeunes des risques qu’ils encourent. L’école doit accomplir dans un climat de sérénité et de confiance sa mission de faire réussir tous les élèves. À cette fin, elle doit veiller à assurer et faire respecter le caractère obligatoire de l’instruction, garantir la sécurité dans les établissements, lutter contre toute violence - dont celle du harcèlement entre élèves - et promouvoir les démarches multidimensionnelles d’amélioration du climat scolaire. Ces responsabilités engagent l’ensemble de la communauté éducative, c’est-à-dire autant les usagers de l’école, les élèves et leur famille, ses partenaires, que l’institution scolaire elle-même et ses acteurs. L'interdiction de l'utilisation du téléphone portable dans les écoles et les collèges de l'enseignement public, depuis la rentrée scolaire 2018, excepté dans le cadre d'un usage pédagogique encadré par les enseignants, doit contribuer à offrir un cadre protecteur propice aux apprentissages des élèves, et à favoriser la vie sociale et les échanges entre élèves. Les indicateurs retenus permettent d’examiner l’évolution de signaux d’alerte particulièrement significatifs : l’absentéisme et les actes de violence graves signalés par les chefs d’établissement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les accueils collectifs de mineurs (ACM) doivent offrir à leurs participants des vacances et des temps de loisirs éducatifs de qualité dans un environnement sécurisé. Les contrôles opérés par les différents services de l’État selon leurs domaines d’intervention contribuent à cet objectif conjointement avec les actions d’accompagnement, d’information et de conseil conduites auprès des organisateurs et des équipes pédagogiques. Le ministère chargé de la jeunesse oriente particulièrement ses contrôles et évaluations sur la qualité des activités éducatives, sur l’honorabilité et la qualification de l’encadrement, ce dernier étant sujet à une forte rotation. Il est donc nécessaire de maintenir un nombre suffisant de contrôles tout en conservant l'objectif de qualité. Plusieurs leviers d’action peuvent être utilisés à cette fin :la définition et la mise en œuvre d’un plan départemental de protection des mineurs en accueils collectifs et la mobilisation de l’ensemble des fonctionnaires des services déconcentrés chargés de la jeunesse pour accomplir cette action prioritaire. Si le nombre d’accidents ou d’infractions constatés en séjours de vacances (aussi appelées colonies de vacances) reste limité, la vigilance des services de l’État doit être sans faille. Pour les services déconcentrés en charge de la mission de protection des mineurs, il est important de contrôler notamment les organisateurs de séjours et les locaux ayant posé problème en année n-1 dans la mesure où les difficultés sont souvent récurrentes. Les organisateurs qui ont fait l’objet d’injonctions ou pour lesquels des difficultés ont été identifiées par les services doivent être prioritairement suivis l’année suivante.
 
@@ -2596,7 +2513,6 @@ Les deux autres sous-indicateurs sont calculés de façon analogue pour les lyc�
 Il s’agit de moyennes dont le niveau et l’évolution doivent être interprétés en tenant compte du fait que les établissements sont très inégalement touchés par l’absentéisme.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 89 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2635,7 +2551,6 @@ LEGT : lycées d’enseignement général et technologique.
 LP : lycées professionnels.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2664,7 +2579,6 @@ Source des données : concernant le nombre de contrôles effectués : informatio
 Mode de calcul : nombre de contrôles effectués par les fonctionnaires des services déconcentrés de l’État chargés de la mise en œuvre des politiques de jeunesse/ nombre d’accueils déclarés. On entend par contrôle les évaluations et contrôles sur place des accueils collectifs de mineurs. Les contrôles sur place s’effectuent sur la sécurité et la qualité. Les accueils avec hébergement (sous-indicateur 3.1.1.) prennent en compte les séjours de vacances et les accueils de scoutisme tels que définis par l’article R.227-1 du code de l’action sociale et des familles.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 91 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2692,7 +2606,6 @@ Source des données : DGCS - Groupement d’intérêt public enfance en danger (
 Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100 appels décrochés par le pré-accueil) dépend de la nature des appels décrochés. Certains appels décrochés ne sont en effet pas en lien direct avec l’objet du service et ne sont donc pas traités par les écoutants. Les résultats atteints ne dépendent donc pas uniquement de la performance du personnel du SNATED. Il est prévu que cet indicateur atteigne 15% pour 2019. Il se maintiendrait à ce niveau jusqu’en 2020. Le second sous-indicateur permet de mesurer la proportion d’appels reçus par le SNATED qui peuvent donner lieu à une action des conseils départementaux au titre de leur compétence en matière de protection de l’enfance. Les prévisions ont été ajustées pour le premier à 49 % pour 2018 et 49,5 % pour 2019. La cible 2020 confirme la stabilisation du niveau de ces indicateurs.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2890,10 +2803,8 @@ Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse DPT 97 -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2910,7 +2821,6 @@ Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse DPT 99 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2943,7 +2853,6 @@ L’accès des jeunes à l’information, dans tous les domaines, est une condit
 La mobilité internationale est également un facteur important d’intégration sociale et professionnelle des jeunes. Les bénéfices pour ceux-ci sont à la fois personnels et professionnels : la découverte d’une autre culture et la compréhension mutuelle, l’acquisition de compétences socio-professionnelles grâce à la mobilité et l’engagement, constituent de puissants atouts pour leur avenir. Le ministère dispose d’importants leviers d’intervention dans ce domaine : le service civique bien sûr mais aussi les programmes portés par deux offices internationaux – l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ) – ainsi que par l’agence Erasmus + Jeunesse  & Sports. Les jeunes les plus éloignés de la mobilité, et de manière générale les jeunes issus de milieux défavorisés, constituent des publics prioritaires pour l’ensemble des opérateurs impliqués dans cette politique. Cela suppose de développer des mesures spécifiques pour mettre tous les jeunes en situation de bénéficier d’une telle expérience et d’en tirer tous les bénéfices. À titre d’exemple, depuis 1963, l'OFAJ a permis à 8,8 millions de jeunes Français et Allemands de participer à environ 320 000 programmes d’échanges. Il organise environ 9 000 échanges chaque année auxquels participent environ 190 000 jeunes, dont 15,7 % sont des jeunes ayant moins d’opportunités (JAMO). En 2019, les crédits alloués par le programme 163 aux deux offices internationaux seront en hausse (+ 2M€) pour atteindre 15,6 M€.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les accueils collectifs de mineurs permettent à 1,6 million de mineurs d’être pris en charge dans 64 000 séjours avec hébergement ; 3 millions de places sont ouvertes dans 41 000 accueils de loisirs sans hébergement. Développer la qualité des accueils collectifs de mineurs (avec ou sans hébergement) dans un environnement sécurisé et faciliter l’accès du plus grand nombre à des loisirs éducatifs sont également des actions prioritaires du programme. Ainsi, le développement des « colos » doit permettre aux enfants et adolescents de faire l’expérience de la mixité sociale. Celles-ci doivent répondre aux critères suivants : l’accessibilité à des activités de loisirs de qualité sans considération de revenus, la proximité et la simplicité, l’éducation à la citoyenneté, le respect et la découverte de l’environnement, le développement durable, un projet pédagogique fort et lisible pour les parents. Les accueils collectifs de mineurs doivent, en outre, se dérouler dans des conditions permettant d’assurer la sécurité et la santé physique et morale des mineurs. Ceci implique que les services de l’État opèrent de nombreux contrôles et conduisent des actions d’information et de conseil auprès des organisateurs et des équipes pédagogiques. Le décret n° 2017-1108 du 27 juin 2017 relatif aux dérogations à l’organisation de la semaine scolaire dans les écoles maternelles et élémentaires publiques a rendu possible, pour les communes qui le souhaitent, la mise en place d’une semaine scolaire de quatre jours dès la rentrée 2017. 80 % des élèves devraient passer à une organisation du temps scolaire sur 4 jours à la rentrée 2018. Les communes concernées doivent être accompagnées pour que les enfants du territoire bénéficient d’une offre éducative de qualité dans le cadre des accueils organisés hors temps scolaire. Dans ce cadre, le ministère met en place le « plan mercredi » qui consiste à proposer aux collectivités volontaires un soutien des services de l’État, des CAF et des fédérations d’éducation populaire dans l’élaboration d’une offre éducative de qualité le mercredi en s’appuyant sur l’existant et en tenant compte de l’état d’avancement des territoires en matière de politiques éducatives. Afin d’adapter ses modalités d’application aux besoins des collectivités, ce dispositif est préfiguré en région Normandie, de janvier à juillet 2018, avant d’être généralisé à la rentrée 2018 pour une montée en charge en 2019 et 2020.
 
@@ -2956,7 +2865,6 @@ L’éducation populaire est une démarche qui vise à assurer à chacun une for
 Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse innovantes en favorisant notamment l’insertion des jeunes dans la cité à travers leur engagement, tout en leur permettant de développer leur compétence dans un continuum éducatif. Il a vocation à faire émerger une génération de citoyens engagés souhaitant consacrer du temps au service de la collectivité à travers une expérience reconnue et valorisée dans leur parcours. Perçu très positivement par les Français dans leur ensemble, le dispositif est un succès auprès des jeunes engagés et des bénéficiaires. En 2017, le taux de jeunes satisfaits de leur mission est à un niveau élevé (87 %), dans un contexte de montée en charge importante et donc d’habilitation de nouveaux organismes d’accueil (source : enquête IFOP novembre 2017).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 101 DPT -->
 
 Avec un objectif à terme de 150 000 jeunes, le service civique continuera de se développer en s’appuyant sur ses principes fondateurs que sont l’accessibilité, la mixité sociale et la non substitution à l’emploi. La qualité de l’accompagnement et de la formation dispensée aux jeunes volontaires sera renforcée. L’articulation du service civique avec le Service national universel sera un sujet de réflexion. En effet, bien que de nature différente (l’un est volontaire, l’autre obligatoire) ils doivent pouvoir être menés en complémentarité dans un parcours civique et citoyen.
 
@@ -2973,7 +2881,6 @@ En matière de jeunesse et d’éducation populaire, l’État se mobilise, nota
 L’action de l’État en faveur de la jeunesse et de l’éducation populaire se traduit également par un soutien aux projets portés par des acteurs de proximité, collectivités territoriales et associations. Cette action vise à permettre aux associations agréées de disposer de structures pérennes leur permettant d’inscrire leurs actions dans une durée suffisante pour produire des résultats. Cela suppose souvent l’intervention d’un salarié qui fédère le concours des bénévoles réguliers ou occasionnels. Le soutien du ministère à cette structuration de l’action associative prend la forme de subventions dédiées à la rémunération d’un salarié associatif versées par l’intermédiaire du FONJEP agissant pour le compte de l’État. L’attribution de ces subventions pluriannuelles s’inscrit dans une démarche de maillage territorial local (plus de 2 800 implantations associatives) en privilégiant les associations faiblement dotées en personnel salarié.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le ministère attribue également via ses directions régionales des subventions à des associations locales. Les crédits nécessaires à la réalisation de ces actions en faveur de la jeunesse et de l’éducation populaire sont inscrits à l’action 2.
 
@@ -2996,7 +2903,6 @@ Agence du service civique
 100 % des crédits des actions 2 et 4 du programme 163 « Jeunesse et vie associative » contribuent au DPT.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 103 DPT -->
 
 <!-- tableau id=p103-t176 pages=103 -->
 - **Titre** : CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
@@ -3029,7 +2935,6 @@ Exécution 2017 : La contribution du programme 124 s’élève à 86 742 199 €
 LFI 2018 : La contribution du programme 124 s’élève à 86 401 598 €. Ce montant relève de la comptabilité d’analyse des coûts produite pour le PLF 2018.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 PLF 2019 : Dans le cadre des mesures de simplification engagées au titre de la transformation de l’action publique, le volet spécifique relatif à la mise en œuvre de la comptabilité d’analyse des coûts (comptabilité budgétaire) est supprimé à compter de la loi de finances pour 2018 et du projet de loi de finances pour 2019 (article 17 du décret n°2018-803 du 24 septembre 2018 qui a modifié l’article 153 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique et autorisant diverses expérimentations en supprimant la comptabilité d’analyse des coûts). Par conséquent, les montants indiqués pour 2019 résultent de l’application des taux d’évolution des crédits du programme entre la LFI 2018 et le PLF 2019 à périmètre constant.
 
@@ -3059,7 +2964,6 @@ L’âge de l’instruction obligatoire est avancé à trois ans, à la rentrée
 Un enseignement explicite, structuré et progressif aide les élèves à surmonter leurs difficultés. Pour favoriser sa mise en œuvre, les programmes de français, de mathématiques et d’éducation morale et civique ont été ajustés et des repères de progressivité annuels, ainsi que des recommandations pédagogiques, ont été mis à disposition des enseignants. Les évaluations en français et en mathématiques que les élèves de CP et de CE1 passent en début d'année scolaire, dans le cadre d'un protocole national, et le bilan intermédiaire à mi-parcours du CP, permettent aux enseignants de mettre en place les dispositifs et méthodes pédagogiques les plus efficaces pour amener chacun de leurs élèves, selon leurs besoins, à progresser.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 105 DPT -->
 
 Des « stages de réussite » organisés pendant les congés scolaires (printemps et été) sont proposés aux élèves de CM, notamment de CM2, qui éprouvent des difficultés d’apprentissage en français et/ou en mathématiques, pour une remise à niveau avant leur entrée au collège, dans le cadre du cycle de consolidation des apprentissages (cycle 3, CM1-CM2-6e). Pour renforcer le goût et la pratique de la lecture, l’opération « Un livre pour les vacances » a été généralisée en 2018 : 800 000 élèves de CM2 ont quitté l’école avec un recueil des Fables de La Fontaine illustrées par Joann Sfar.
 
@@ -3094,7 +2998,6 @@ Le tableau reprend l’intégralité des crédits (T2 et HT2) de chaque action.
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Dans le second degré, l'enjeu prioritaire est de conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants. En effet, malgré la progression importante de la proportion de bacheliers dans une génération (de 65 % en 2010 à 79,9 % en 2018), et de leur niveau de poursuite d’études (80 % en 2017), les études internationales et nationales montrent qu’en France les écarts de performance entre élèves se creusent et que la corrélation entre le milieu socio-économique des élèves et leurs résultats scolaires y est plus marquée que dans la plupart des autres pays de l’OCDE.
 
@@ -3121,7 +3024,6 @@ La prévention des sorties précoces de formation initiale, encore importantes d
 - le droit au retour en formation initiale, pour les jeunes sortis sans au moins un diplôme de niveau V, ou avec un diplôme de la voie générale, afin qu’ils puissent reprendre une formation sous statut scolaire, d’apprenti ou de stagiaire de la formation professionnelle, en vue d’acquérir une qualification sanctionnée par un diplôme, un titre ou un certificat inscrit au Répertoire national des certifications professionnelles.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 107 DPT -->
 
 En 2017-2018, l’’enseignement scolaire public du second degré a scolarisé 4 436 900 élèves, dans 7 815 établissements publics locaux d’enseignement (EPLE). Les parcours scolaires des élèves en situation de handicap s’allongent : avec 116 965 élèves scolarisés en 2017-2018, la progression annuelle atteint 9,5 %.
 
@@ -3156,7 +3058,6 @@ En effet, sous certaines conditions, les établissements d’enseignement privé
 Il en résulte que les finalités générales de l’enseignement primaire et secondaire public s’appliquent à l’enseignement privé sous contrat. La structuration en cycles d’enseignement est identique. Aussi, l’enseignement privé du premier et du second degrés vise-t-il, comme les programmes correspondant de l’enseignement public, à offrir à chaque élève, en outre-mer comme en métropole, la possibilité de développer au maximum ses potentialités tout au long de son parcours de formation et à l’issue de sa scolarité obligatoire, d’acquérir et de maîtriser les connaissances et compétences du socle commun, préalables à la construction d’une vie professionnelle et de citoyen réussie. La réforme du collège, assouplie à la rentrée 2017 donnant ainsi davantage de souplesse aux équipes éducatives pour s’adapter notamment aux besoins des élèves, s’inscrit dans cette logique.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Au-delà, l’enseignement privé sous contrat a également pour objectif, au même titre que le secteur public, de permettre à chaque élève, à l’issue du second cycle du second degré, d’acquérir les compétences, les méthodes de travail et l’autonomie nécessaires pour obtenir une qualification immédiate et réussir dans un cursus de l’enseignement supérieur. Les réformes des voies générale, technologique et professionnelle à partir de la rentrée 2019 vont y concourir en laissant davantage de liberté aux élèves pour adapter leurs parcours à leurs potentialités.
 
@@ -3191,7 +3092,6 @@ La mise en œuvre du programme, placé sous la responsabilité du directeur des 
 Le tableau reprend l’intégralité des crédits (T2 et HT2) de chaque action.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 109 DPT -->
 
 <!-- tableau id=p109-t164 pages=109 -->
 - **Titre** : VIE DE L'ÉLÈVE (230)
@@ -3218,7 +3118,6 @@ Le programme 230 « Vie de l’élève » rend compte des actions et moyens qui 
 L’amélioration du climat scolaire dans les écoles et les établissements reste une priorité pour favoriser le bien-être des élèves et des adultes, améliorer les résultats scolaires, diminuer les problèmes de violence, de harcèlement, de discipline et de « décrochage » scolaire. La prévention de l’absentéisme et des actes de violences graves constitue un enjeu de premier ordre dans les établissements les plus concernés par ces phénomènes. L’exigence de respect des personnes, des lois, du règlement intérieur de l’établissement et de la Charte de la laïcité à l’école est renforcée par la prévention des discriminations, qui sous-tend l’ensemble de la politique éducative de promotion de l’égalité des droits.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le parcours citoyen de l’élève, mis en œuvre de l’école élémentaire à la classe de terminale, s’appuie sur les programmes d’enseignement moral et civique (EMC). Inscrit dans le projet global de formation de l’élève défini par le socle commun de connaissances, de compétences et de culture, et par les programmes, ce parcours s’attache à la construction du lien social. Il vise la participation concrète des élèves à la vie sociale et démocratique de la classe et de l’établissement (conseils d’élèves, de la vie collégienne, des délégués pour la vie lycéenne et maisons des lycéens).
 
@@ -3253,7 +3152,6 @@ Le programme 214 « soutien de la politique de l’éducation nationale » regro
 En 2018, 2,43 Mds€  en AE et 2,36 Mds€ en CP sont consacrés à ce programme, dont 1,61 Mds€ pour le titre 2.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 111 DPT -->
 
 Si les réalisations du programme 214 relèvent du « productif indirect », toutes ont pour finalité d’améliorer les résultats de notre système éducatif, garantissant la réussite de tous et l’excellence de chacun des élèves. La priorité doit être accordée à l’acquisition des fondamentaux en maternelle et en élémentaire, puis à l’accompagnement personnalisé et à l’orientation au collège. Le lycée doit préparer aussi bien à une insertion professionnelle rapide et réussie qu’à la poursuite d’études supérieures.
 
@@ -3292,7 +3190,6 @@ Les autres acteurs du programme sont les inspections générales (inspection gé
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme 150 « Formations supérieures et recherche universitaire » rassemble les moyens (crédits et emplois) consacrés par l’État aux missions de formation et de recherche dévolues aux établissements d’enseignement supérieur opérateurs du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI). Les objectifs visés par la loi du 22 juillet 2013, relative à l’enseignement supérieur et à la recherche, s’inscrivent dans ce programme :
 
@@ -3325,7 +3222,6 @@ Action 03 : Formation initiale et continue de niveau doctorat Le cursus doctoral
 Action 04 : Établissements d’enseignement privés L’État soutient financièrement les établissements d’enseignement supérieur privés bénéficiant de la qualification d’établissement d’enseignement supérieur privé d’intérêt général (EESPIG), instaurée par la loi n° 2013-660 du 22 juillet 2013 (article L732 du code de l’éducation). 57 établissements ont obtenu cette qualification qui garantit qu’ils répondent aux missions de service public de l’enseignement supérieur et obéissent aux règles de non lucrativité et d’indépendance de gestion.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 113 DPT -->
 
 Les contrats avec ces établissements sont signés selon le rythme des vagues contractuelles prévues pour les établissements publics et assortis d’objectifs et d’indicateurs de performance. Ils feront l’objet d’une évaluation par le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCÉRES). Parmi ces établissements, 4 d’entre eux font l’objet d’un contrat et d’un soutien financier par le ministère de l’agriculture et de l’alimentation. Par ailleurs, 4 associations chargées de la formation des enseignants sont également financées sur le programme.
 
@@ -3366,7 +3262,6 @@ Le programme est doté de crédits destinés principalement à allouer des bours
 - l’aide à la recherche du premier emploi (ARPE) prévue pour accompagner financièrement pendant un maximum de quatre mois les jeunes diplômés de l’enseignement supérieur qui entrent sur le marché du travail ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - l’aide en faveur des apprenants de la Grande école du numérique (GEN) qui a pour objectif de répondre aux besoins d’emplois dans le secteur du numérique et de favoriser l’insertion sociale et professionnelle des jeunes, en particulier de ceux qui ne suivent pas de formation et n’occupent pas d’emploi. Elle est attribuée sous conditions de ressources aux jeunes qui ont suivi une formation labellisée par la GEN et qui ne sont pas financés par ailleurs.
 
@@ -3389,7 +3284,6 @@ Permettre la réussite de tous les étudiants, quelle que soit la situation éco
 Le CNOUS et les CROUS sont les principaux opérateurs de ce programme intervenant tant sur le champ des aides sociales, du logement, de la restauration que de l’action culturelle et du soutien à l’engagement étudiant.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 115 DPT -->
 
 <!-- tableau id=p115-t151 pages=115 -->
 - **Titre** : ENSEIGNEMENT TECHNIQUE AGRICOLE (143)
@@ -3427,7 +3321,6 @@ Pour faciliter la réussite scolaire, l’enseignement agricole s’appuie sur d
 - avec près de 60 % d’élèves internes (hors BTSA), l’accompagnement éducatif est un facteur important d’insertion et de réussite scolaires ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - de nombreuses actions sont mises en place dans les établissements pour lutter contre les conduites addictives ou les discriminations.
 
@@ -3469,7 +3362,6 @@ Des réformes structurantes des formations ont été conduites par le ministère
 - la modernisation de la formation vétérinaire, adaptée aux nouveaux métiers et aux enjeux de sécurité sanitaire, de développement rural et de compétitivité européenne ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 117 DPT -->
 
 - la rénovation des concours d'accès aux écoles d'ingénieurs et vétérinaires qui privilégie une sélection sur des « compétences » plutôt que sur des connaissances, ainsi que la promotion de l’ouverture sociale des grandes écoles, la diversité des profils recrutés et les passerelles entre l’enseignement technique et l’enseignement supérieur. Depuis 2011, les concours sont gratuits pour les candidats boursiers.
 
@@ -3494,7 +3386,6 @@ Les crédits mis en œuvre pour la politique en faveur de la jeunesse sont imput
 Autres établissements d’enseignement supérieur, organismes de recherche, Conseils régionaux, entreprises privées, etc.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p118-t164 pages=118 -->
 - **Titre** : RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE (186)
@@ -3528,7 +3419,6 @@ Cet établissement assure les missions suivantes :
 - concourir à la recherche scientifique et en diffuser les résultats dans les domaines de l’histoire des sciences et des techniques, de la muséologie, des rapports entre science et société et entre science et art.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 119 DPT -->
 
 Les choix de programmation de l’établissement sont élaborés en concertation avec des équipes d’experts et éclairés par un conseil scientifique de haut niveau. La diversité des sujets abordés et des approches proposées permettra de toucher un public varié et renouvelé, dont la satisfaction et les attentes seront suivies et étudiées par un observatoire des publics.
 
@@ -3566,7 +3456,6 @@ Le programme 192 est placé sous la responsabilité du directeur général des e
 L’effectif total d’élèves, toutes formations confondues, est de 14 389 élèves. Toutes les écoles de ce programme ont en commun la diversité de leurs activités, tant de formation que de recherche, au service du développement des entreprises, dans le cadre d’une ouverture et de partenariats internationaux sans cesse renforcés.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Elles contribuent également fortement :
 
@@ -3609,7 +3498,6 @@ Les écoles participent au développement des entreprises et à l’essor des te
 - en mettant en place des « incubateurs » et des « pépinières » d’entreprises en liaison avec les collectivités locales, les universités et d’autres grandes écoles.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 121 DPT -->
 
 Les écoles d’ingénieurs jouent un rôle particulièrement actif dans la mise en place et le développement des « pôles de compétitivité » dans les grands domaines technologiques et pluridisciplinaires qui concernent les activités des entreprises industrielles et de service : technologies de l’information et de la communication, télécommunications, logiciels et systèmes complexes, microélectronique, énergie, matériaux avancés, transport, optique physique, technologies du vivant, etc. Le management de l’innovation et du risque technologique, questions clés pour le développement des entreprises, sont également au cœur de leurs compétences. Les écoles sont en outre très impliquées dans la structuration de l’enseignement supérieur et de la recherche dans les régions ou elles interviennent.
 
@@ -3630,7 +3518,6 @@ Dans un contexte économique plus favorable, la politique de l’emploi doit amp
 La politique de l’emploi, dans sa dimension inclusive, vise à dépasser résolument la segmentation induite par l’approche par dispositif et se structure autour de parcours dans et vers l’emploi mobilisant le triptyque accompagnement-formation-expérience professionnelle. En 2018, la création du Fonds d’inclusion dans l’emploi (FIE), permettant une mobilisation territoriale renforcée des outils d’insertion que sont les contrats aidés (désormais intitulés parcours emploi compétences) et l’insertion par l’activité économique (IAE), a constitué une première étape structurante de mise en œuvre des recommandations du rapport « Donnons-nous les moyens de l’inclusion » remis par Jean-Marc BORELLO à la Ministre du travail le 16 janvier 2018. Cette ambition est aujourd’hui prolongée par le déploiement de la stratégie nationale de prévention et de lutte contre la pauvreté et par la transformation de la politique d’emploi des travailleurs en situation de handicap. La transformation profonde ainsi amorcée se poursuit également à travers le déploiement du Plan d’investissement dans les compétences (PIC) mobilisant près de 14 milliards d’euros entre 2018 et 2022. Cet investissement constitue un levier majeur pour le développement des compétences des jeunes et des demandeurs d’emploi peu ou pas qualifiés et vise à accroître leurs chances d’accéder au marché du travail, par une transformation et une modernisation de leur accompagnement, en agissant tant par un effort additionnel en termes d’action de formations que par une stratégie de transformation et de modernisation du système et notamment de l’accompagnement qui leur est dédié. Enfin, l’action du service public de l’emploi est durablement rénovée par un investissement majeur dans l’approche par les compétences et la mobilisation autour de l’accompagnement global pour les publics les plus éloignés. Une plus grande coordination entre acteurs est par ailleurs recherchée dans le cadre du programme Action Publique 2022.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### Animation du service public de l’emploi
 
@@ -3659,7 +3546,6 @@ Insertion par l’activité économique
 En contribuant à l’accès à l’emploi des personnes les plus vulnérables, les structures de l’insertion par l’activité économique (IAE) constituent un maillon essentiel de la politique de lutte contre le chômage et la pauvreté tout en contribuant au développement économique des territoires A ce titre, les moyens déployés par l’Etat seront significativement augmentés pour permettre à près de 100 000 personnes supplémentaires de bénéficier du dispositif à l’horizon 2022. Aussi, le plan d’investissement dans les compétences constituera, avec un budget dédié, un nouveau levier pour enrichir le contenu en formation des parcours en IAE. Actuellement, seul un tiers des personnes bénéficient d’une formation pendant leur parcours. La signature en mai 2018 d’un accord-cadre entre le secteur et les organismes paritaires collecteurs agréés (OPCA) a engagé une mobilisation à plus grande échelle de la dynamique de formation pour ces salariés.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 123 DPT -->
 
 Initiatives territoriales
 
@@ -3678,7 +3564,6 @@ La réforme des entreprises adaptées, qui entrera en vigueur au 1 er janvier 20
 Expérimentation territoriale visant à résorber le chômage de longue durée Le projet de loi de finances soutient la poursuite de l’expérimentation territoriale visant à résorber le chômage de longue durée (ETCLD). Mise en œuvre en 2017 pour une durée de cinq ans sur dix territoires, elle vise à favoriser la création d’emplois sous forme de contrats à durée indéterminée en faveur des chômeurs de longue durée, dans des entreprises à but d’emploi de l’économie sociale et solidaire. L’objectif est de redéployer les dépenses sociales existantes (« activation » des dépenses « passives ») pour ne pas générer de dépenses supplémentaires pour la collectivité. A mi-2018, 11 entreprises à but d’emploi ont été créées ; elles comptent 565 salariés. Le budget 2019 doit permettre un doublement du nombre de personnes ainsi accompagnées. Cette expérimentation fera l’objet d’une évaluation 12 mois avant son terme  – soit début 2020 – par un comité scientifique.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p124-t164 pages=124 -->
 - **Titre** : ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI (103)
@@ -3709,7 +3594,6 @@ Annoncé en 2017 et lancé au cours de l’année 2018, le plan d’investisseme
 L’année 2019 sera marquée par la mise en œuvre des Pactes régionaux conclus entre l’État et les conseils régionaux. Ils doivent traduire, dans les territoires, l’ambition du PIC, en tenant compte des spécificités de chaque région (nature du marché du travail local et des réalisations déjà conduites notamment). Ces pactes régionaux visent un saut quantitatif et qualitatif des initiatives locales au bénéfice des publics visés par le PIC. En parallèle, l’État a engagé, dès 2018, des actions nouvelles et des expérimentations visant à construire des parcours de formation plus complets, adaptés et personnalisés. Les acteurs de terrain ont été nombreux à exprimer le souhait de s’engager également dans ces initiatives, grâce à l’investissement exceptionnel de l’État.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 125 DPT -->
 
 - Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
 
@@ -3736,7 +3620,6 @@ En outre, la loi pour la liberté de choisir son avenir professionnel simplifie 
 L’expérimentation des emplois francs a été lancée le 1 er avril 2018 dans 200 quartiers métropolitains et se poursuivra en 2019 pour apporter une réponse aux barrières à l’emploi que peuvent rencontrer de nombreux habitants des quartiers populaires. Les travaux académiques montrent en effet qu’à diplôme, âge et parcours équivalents, il est plus difficile d’accéder à un emploi lorsque l’on habite certains quartiers difficiles. Ainsi, ce dispositif permet à une entreprise ou une association, quel que soit l’endroit où elle est située sur le territoire national, de bénéficier d’une prime pour l’embauche en contrat à durée indéterminée (à hauteur de 5 000 euros par an sur 3 ans maximum) ou en contrat à durée déterminée de plus de six mois (à hauteur de 2 500 euros par an sur 2 ans maximum) d’un demandeur d’emploi résidant dans un quartier prioritaire de la politique de la ville ciblé dans le champ de l’expérimentation, afin de répondre aux discriminations territoriales.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### Réformer les opérateurs de la formation professionnelle
 
@@ -3769,7 +3652,6 @@ A ce titre, les modalités de financement de l’apprentissage seront profondém
 Elles restent toutefois inchangées pour l’année 2019 et demeurent sous le régime fixé par la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, qui a notamment identifié une source de financement dédiée pour les régions. La ressource régionale pour l’apprentissage est définie à l’article L. 6241-2 du code du travail.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 127 DPT -->
 
 Elle est constituée de :
 
@@ -3815,7 +3697,6 @@ Ce programme a pour objet de procéder à la répartition du solde dynamique de 
 Ce solde a fait l’objet d’une péréquation selon des critères prenant en compte les disparités régionales dans les versements de la taxe d’apprentissage mais également l’évolution des effectifs régionaux d’apprentis inscrits dans les centres de formations d’apprentis et les sections d’apprentissage et leur répartition dans les formations conduisant aux premiers niveaux de qualification (niveaux IV et V) et celles de niveau supérieur (post-baccalauréat).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L’article L.6241-2 du code du travail fixe les modalités de mise en œuvre et pondération de ces critères :
 
@@ -3850,7 +3731,6 @@ L’essentiel des effectifs du programme 155 en charge des politiques de l’emp
 [^7]: 7 Enquête affectations opérationnelles 2017 – item « Insertion des jeunes », hors « Alternance » (ETPT au 31/12/2016)
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 129 DPT -->
 
 En exécution 2017, le montant a été calculé à partir des crédits de titre 2 consommés en 2017 8 sur l’action 14 rapportés aux effectifs, administration centrale et services déconcentrés, en charge de la politique d’insertion professionnelle des jeunes.
 
@@ -3893,7 +3773,6 @@ AE = CP : (21 752 975 € / 279 ETPT) * 14,0 ETPT = 1 091 547 €
 [^11]: 11 Les ETPT ne concernent que l’administration centrale. Les effectifs des services déconcentrés en charge des études sur l’emploi des jeunes ne sont pas connus
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En 2018, le programme 304 demeure le support de présentation et d’exécution des dépenses de l’État permettant la mise en œuvre de la prime d’activité ainsi que d’autres dispositifs concourant à l’inclusion sociale et la protection des personnes.
 
@@ -3924,7 +3803,6 @@ Le montant des subventions attribuées en 2018 a été de 4,82 M€.
 Le soutien financier de l’État au réseau des PAEJ fait l’objet d’un renforcement important (+ 4 M€ en PLF 2019), dans le cadre de la stratégie de lutte contre la pauvreté des enfants et des jeunes, présentée par le Président de la République, le 13 septembre dernier. Toujours, dans le cadre toujours de cette stratégie, un soutien aux associations de prévention spécialisée accompagnant les 16-25 ans en grande difficulté sociale et d’insertion est en outre prévu.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 131 DPT -->
 
 ### Les établissements d'information, de consultation ou de conseil familial (EICCF) ont été créés par la loi du 28 décembre 1967, dite loi Neuwirth
 
@@ -3953,7 +3831,6 @@ Prime d’activité et « RSA jeunes » :
 - Par ailleurs, les Conseils départementaux sont responsables de l’insertion des bénéficiaires du RSA, et travaillent notamment avec les Missions locales pour accompagner les moins de 25 ans.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Action 17 :
 
@@ -3997,7 +3874,6 @@ Le programme 137 « Égalité entre les femmes et les hommes » vise à impulser
 Le programme finance des actions visant à favoriser l’accès des filles et des jeunes femmes à une information sur leurs droits et leur exercice effectif, notamment en matière d’éducation à la vie affective, relationnelle et sexuelle. Les crédits sont ainsi mobilisés principalement en faveur des deux têtes de réseaux associatifs impliqués en la matière que sont la Fédération nationale des CIDFF et la Confédération nationale du planning familial qui fédèrent des associations intervenant au local auprès des femmes et des jeunes notamment en milieu scolaire.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 133 DPT -->
 
 Ainsi les actions se déclinent au travers l’information aux droits de manière individuelle ou collective réalisée par les 106 CIDFF notamment dans les 393 permanences situées dans les quartiers de la politique de la ville d’une part, et celle portant sur la santé sexuelle et l’éducation à la vie relationnelle, affective et sexuelle sous l’égide des établissements d’information, de consultation ou de conseil familial d’autre part. En complémentarité, le numéro vert national 0 800 08 11 11 « Sexualités, Contraception, IVG », géré par le Planning familial, assure une écoute, une information et une orientation, gratuite et anonyme permettant aux jeunes filles d’avoir accès à une information fiable et objective sur ces sujets.
 
@@ -4024,7 +3900,6 @@ Ces actions sont mises en œuvre sur tout le territoire national.
 L’action du Gouvernement en matière d’égalité professionnelle vise à favoriser l’égalité professionnelle sur l’ensemble du territoire ainsi que des actions spécifiques en faveur des quartiers prioritaires de la politique de la ville et des populations qui y résident dans le cadre de l’accompagnement des femmes vers l’emploi et du plan pour entrepreneuriat des femmes, notamment.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le plan national Mixité a pour objectif d’accroître le nombre de métiers mixtes de 12 % actuellement à un tiers, d’ici 2025. Des actions sont menées en matière de sensibilisation publique, de mobilisation de l’offre de formation et des filières d’apprentissage, ainsi que sur les processus de recrutement.
 
@@ -4058,7 +3933,6 @@ Ce pilotage permet de renforcer les partenariats engagés avec tous les acteurs 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 135 DPT -->
 
 La politique d’hébergement et d’accès au logement des personnes sans abri ou mal logés soutenue par le programme 177 « hébergement, parcours vers le logement et l’insertion des personnes vulnérables » a pour finalité de permettre l’accès au logement tout en garantissant une réponse aux situations d’urgence qui soit la plus adaptée aux besoins, dans un contexte économique particulièrement dégradé et au regard des flux migratoires.
 
@@ -4090,7 +3964,6 @@ Les crédits 2019 du programme 177 pérennisent les capacités d’accueil dans 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L’objectif global du programme « Handicap et dépendance », piloté par la direction générale de la cohésion sociale, est de permettre aux personnes handicapées et aux personnes âgées en perte d’autonomie de choisir librement leur mode de vie en leur facilitant l’accès au droit commun et en leur offrant des dispositifs adaptés à leurs besoins évalués de façon individualisée. Cette politique répond aux principes affirmés par la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées et repose sur deux piliers répondant aux deux facteurs caractérisant le handicap :
 
@@ -4113,7 +3986,6 @@ L’action 13 assure aussi l’accompagnement de l’ensemble des actions du pro
 - d’un dispositif national d’information sur la surdité ouvert en décembre 2013 et qui a remplacé les Centres d’information sur la surdité (CIS) locaux. Doté d’un site web, d’une plateforme d’appels et de conversation en visuel, il a pour objectif principal de permettre à chaque personne confrontée à la surdité et à sa famille d’accéder à une information homogène, fiable et neutre où qu’elle se trouve sur le territoire (mode de communication, appareillage, interlocuteurs de proximité, etc.).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 137 DPT -->
 
 ### PARTENAIRES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -4151,7 +4023,6 @@ Le programme 109, dont le pilotage est assuré par le directeur général de l�
 En 2017, plus de 6,5 millions de ménages, dont plus de 1,2 millions de ménages dont la personne de référence a moins de 25 ans, ont bénéficié d’une aide personnelle au logement, leur permettant ainsi de réduire leurs dépenses de logement. Ces aides, qui sont très sensibles aux ressources des bénéficiaires, figurent ainsi parmi les aides sociales les plus redistributives. Leur barème dégressif conduit à une diminution de l’aide quand les revenus augmentent, sans pour autant induire un effet de seuil. Par ailleurs, leur ciblage social est très marqué ; en effet, 77 % des ménages locataires bénéficiaires ont des revenus inférieurs au SMIC, et 99 % des revenus inférieurs à 2 fois le SMIC.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les aides personnelles au logement présentent un caractère universel. Les jeunes bénéficient donc de ces aides dans les conditions de droit commun, dès lors qu'ils ont une dépense de logement et qu'ils ne sont pas comptés à la charge de leurs parents pour les prestations familiales. Une reconstitution des ressources est opérée pour les étudiants car ils déclarent souvent des revenus imposables nuls. Un plancher de ressources correspondant aux transferts familiaux moyens leur est appliqué. Ce plancher est plus bas pour les étudiants qui bénéficient d’une bourse pour intégrer le fait qu'ils ne bénéficient pas en moyenne d’autant de transferts familiaux que les étudiants non boursiers.
 
@@ -4180,7 +4051,6 @@ Ces actions s’appuient sur la réhabilitation de logements vacants ou des proj
 Bien que les actions relevant du programme 109 concourent à aider la jeunesse à l'accès au logement, elles n'ont pas pour cible spécifique la jeunesse. C'est la raison pour laquelle aucun crédit n'est identifié en LFI et en PLF. Ainsi, s'agissant de l'action 1, l'estimation des moyens consacrés en faveur de la jeunesse s’effectue par croisement avec les données de la caisse nationale d’allocations familiales (CNAF) et de la caisse centrale de la mutualité sociale agricole (CCMSA) issues des balances comptables de décembre, extrapolées sur l'année.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 139 DPT -->
 
 Les crédits inscrits au titre de l'action 2 recouvrent les subventions aux associations ciblant directement les jeunes, à savoir l'Union nationale pour l'habitat des jeunes (UNHAJ) et l'Union nationale des comités locaux pour le logement autonome des jeunes (UNCLLAJ). La répartition pour 2019 n’est pas encore effectuée.
 
@@ -4212,7 +4082,6 @@ Concernant le programme 147 « Politique de la ville », les dispositifs suivant
 Le programme « ville vie vacances » (VVV) développe des actions destinées prioritairement aux jeunes sans activité âgés de 11 à 18 ans, vivant dans les quartiers sensibles, permettant à ceux-ci de bénéficier d’un accès à des activités culturelles, sportives et de loisirs mais aussi d’une prise en charge éducative adaptée à leur situation durant leur temps de vacances.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En 2017, 6 938 268 € ont été consacrés au soutien de 2471 actions locales. En 2019 comme en 2018, 8 M€ sont prévus en LFI pour ce programme.
 
@@ -4249,7 +4118,6 @@ Chaque contrat de ville inclut un volet dédié à l’éducation, établissant 
 Le PRE s’adresse aux enfants du premier et second degré (dès la maternelle) résidant prioritairement dans les QPV et nécessitant dans leur parcours éducatif un accompagnement renforcé. L’équipe pluridisciplinaire de soutien propose, dans le cadre d’un parcours personnalisé, un ensemble d’actions d’accompagnement pour l’enfant et sa famille (soutien scolaire, santé, culture et loisirs, soutien à la parentalité, etc.).
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 141 DPT -->
 
 550 PRE sont actifs sur l’ensemble du territoire, 91 % des PRE à l’échelle communale, 9 % à l’échelle intercommunale.
 
@@ -4276,7 +4144,6 @@ Créées en 1996, les écoles de la deuxième chance (E2C) sont des structures p
 - la mise en œuvre d’une démarche partenariale, en amont, avec les entreprises et les organismes de formation qualifiante.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En 2017, les écoles ont accueilli 14 664 jeunes de 16 à 25 ans. Le réseau compte 51 E2C (124 sites), réparties sur 12 régions métropolitaines et 4 régions ultrapériphériques. La part des bénéficiaires qui habitent les quartiers de la politique de la ville métropolitains s’élève à 30 %, pour un objectif fixé par le comité interministériel à l’égalité et à la citoyenneté (CIEC) du 6 mars 2015 à 40 %. 8 nouveaux sites E2C ont ouvert en 2017, dont 4 dans le département du Var. Sur 6891 jeunes sortis du dispositif en 2017, 52 % connaissent une sortie positive après une durée moyenne de parcours de 6 mois.
 
@@ -4299,7 +4166,6 @@ Actuellement, 29 % des volontaires qui intègrent l’EPIDE résident dans les q
 Le CGET, et plus particulièrement, la direction de la ville et de la cohésion urbaine, est en charge du pilotage et de l’animation de la politique de la ville. Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets charges de la politique de la ville, les services de l’État concernés et les délégués du préfet.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 143 DPT -->
 
 <!-- tableau id=p143-t164 pages=143 -->
 - **Titre** : CONDITIONS DE VIE OUTRE-MER (123)
@@ -4358,7 +4224,6 @@ Le Fonds de continuité territoriale est composé de trois dispositifs :
 [^12]: 12 Établissement public administratif depuis le 1er janvier 2016, LADOM est l'unique opérateur du ministère des Outre-mer
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p144-t152 pages=144 -->
 - **Titre** : Les montants consommés dans le cadre de ces dispositifs, pour les périmètres DOM et COM, se sont élevés à 29 562 540 € en AE et 29 560 804 € en CP en 2017 :
@@ -4404,7 +4269,6 @@ Dans le secteur de la jeunesse et l’éducation populaire, le ministère des Ou
 - des actions de prévention et de lutte contre l’illettrisme portées par l’AFEV (Association de la fondation étudiante pour la ville).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 145 DPT -->
 
 En 2018, le Ministère des Outre-mer poursuit son effort dans ces domaines. Enfin, les crédits de l’action n°06 permettent, par le biais de plusieurs dotations, de contribuer à l’amélioration des conditions de vie scolaires des jeunes ultra-marins.
 
@@ -4437,7 +4301,6 @@ En 2018, ces dotations sont reconduites en LFI et s’y ajoute une dotation spé
 L'évolution des crédits entre l’exécuté 2017 et la LFI 2018 s’explique, s'agissant de l'action 6, par la création d’une nouvelle dotation sur le programme 123, à la suite du Plan d’'Urgence Guyane : 50 M€ d’AE par an pendant cinq ans (12,6 M€ de CP en 2018), affecté à la construction de collèges et lycées. Par ailleurs, à compter de 2018, la subvention versée à l'institut de formation aux carrières administratives, sanitaires et sociales est imputée sur le P 138 « Emploi outre-mer ».
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p146-t164 pages=146 -->
 - **Titre** : EMPLOI OUTRE-MER (138)
@@ -4469,7 +4332,6 @@ L'action n°02 « Aide à l'insertion et à la qualification professionnelle » 
 Ces dispositifs visent à accroître les compétences afin de faciliter l’inclusion dans l’emploi. L’accès à l’emploi des jeunes est ainsi facilité par des actions de formation qualifiantes et certifiantes non disponibles pour la plupart d’entre elles, ou saturées, dans les collectivités d’origine. Les jeunes ultramarins qui souhaitent y accéder pour améliorer leur « employabilité » doivent séjourner en métropole, dans l’Union européenne ou à l’étranger. Conformément aux dispositions de la loi pour le développement économique des outre-mer du 27 mai 2009 (LODEOM), les dispositifs de formation professionnelle en mobilité (PMFP) - volet formation - prennent en charge les dépenses de formation (frais pédagogiques), une aide à l’installation, un complément éventuel de rémunération ainsi qu’un accompagnement à l’emploi et un suivi individualisé effectué par les agents de LADOM. Cette action qui est un vecteur important du développement économique et social des collectivités et départements d’outre-mer, porte sur une politique stratégique dans la mesure où la proportion des jeunes actifs de 15-29 ans sans diplôme est 2 fois plus élevée dans les 5 DOM qu'en Métropole. Les montants consommés en 2017 dans le cadre de ce dispositif au titre du P138 se sont élevés à 24,7 M€ en AE et 23,3 M€ en CP. Ils ont permis le financement de près de 4 315 mesures de formation professionnelle. Pour 2018, les crédits inscrits en LFI s'élèvent à 25,4 M€ en AE et 26,1 M€ en CP, dont 100 K€ pour la formation professionnelle à Wallis-et-Futuna gérée par le service de l'inspection du travail et des affaires sociales (SITAS).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 147 DPT -->
 
 Des programmes spécifiques en Nouvelle-Calédonie et Wallis-et-Futuna existent, parmi lesquels :
 
@@ -4490,7 +4352,6 @@ Par ailleurs, les « chantiers de développement local » (CDL) s'adressent à l
 Le dispositif « Jeunes stagiaires du développement » (JSD) a pour objectif la résorption du chômage des jeunes âgés de 18 à 26 ans. Il limite le temps de travail à 22h30 par semaine afin de permettre aux jeunes de participer à des actions de formation complémentaires. Il s’agit d’un instrument essentiel placé sous la main du Haut-commissaire pour créer une offre de travail des jeunes dans des zones qui restent à l’écart du développement économique (province nord, îles Loyauté). En 2017, 175 stagiaires ont bénéficié de ce programme, pour une enveloppe budgétaire de 233 945 € en AE/CP. En LFI 2018, les crédits sont de 422 193 € en AE/CP.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Financé depuis 2018 sur le programme 138 de la mission outre-mer (1,2 M€ en AE/CP), l’Institut de formation aux carrières administratives, sanitaires et sociales (IFCASS), constitué en groupe d’intérêt public, prépare les jeunes ultramarins à la présentation de divers concours, essentiellement orientés vers les métiers de la santé et de l’accompagnement social. Dans ce cadre, il a pour objet d’assurer en priorité la formation de jeunes originaires d’outre-mer résidant dans leur département outerritoire d’origine. Son financement est assuré en partie par une subvention du ministère des outre-mer, le solde provient principalement des recettes pédagogiques et de la contribution des stagiaires.
 
@@ -4521,7 +4382,6 @@ Par ailleurs, afin de maintenir son taux d’insertion (indicateur stratégique)
 L’écart entre la LFI 2018 et l’exécuté 2017 s’explique essentiellement par le rattachement sur les crédits 2017 des fonds de concours dont une partie (14 M€) l’a été en toute fin de gestion, au titre d’actions à conduire en 2018, ainsi qu'à l'imputation sur le présent programme de la subvention destinée à l'institut de formation aux carrières administratives, sanitaires et sociales.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 149 DPT -->
 
 <!-- tableau id=p149-t164 pages=149 -->
 - **Titre** : PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
@@ -4547,7 +4407,6 @@ La plupart des programmes thématiques intègrent des objectifs et des orientati
 L’état de santé des enfants et des jeunes est globalement satisfaisant mais il existe des inégalités sociales et/ou territoriales d’accès à la prévention et aux soins persistantes. Dans ce contexte, le ministère chargé de la santé soutient des actions d’associations nationales et autres structures ressources pour la santé de jeunes particulièrement vulnérables : jeunes migrants en situation de précarité, de prostitution, de traite des êtres humains, jeunes retenus et placés sous main de justice, jeunes en insertion. Ces actions s’inscrivent notamment dans le cadre des conventions cadre signées en 2016 avec les ministères chargés de l’Éducation nationale et de l’Enseignement supérieur, et en 2017 avec les ministères chargés de l’Agriculture et de la Justice. Des actions soutenues visent à améliorer la prévention des grossesses non désirées notamment auprès des personnes les plus vulnérables. Des actions s’inscrivent également dans le cadre du plan interministériel de prévention et de lutte contre les violences faites aux femmes  (2017-2019), et de la stratégie nationale de santé sexuelle lancée en 2017.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### Action 14 - Prévention des maladies chroniques et qualité de vie des malades
 
@@ -4564,7 +4423,6 @@ Tabac : Le tabac génère 73 000 décès chaque année et constitue la première
 De nombreuses mesures ont été déployées dans le cadre du Programme national de réduction du tabagisme 2014-2019 afin de prévenir et lutter contre le tabagisme des jeunes. Ainsi, depuis le 1er juillet 2015, il est interdit de fumer dans les aires collectives de jeux. De plus, plusieurs mesures votées dans le cadre de la loi de modernisation de notre système de santé ont visé à éviter l’entrée des jeunes dans le tabac : l’interdiction des arômes dans les produits du tabac, dont les cigarettes à capsules mentholées ; l’obligation pour le vendeur d’exiger une preuve de la majorité de l’acheteur de produit du tabac ; la possibilité pour les polices municipales de contrôler le respect de l’interdiction de vente aux mineurs ; l’interdiction en 2016 de la publicité sur les lieux de vente ; l’interdiction de fumer dans un véhicule en présence d’un mineur ; rendre obligatoire la détermination de zones autour des établissements accueillant des mineurs dans lesquelles aucun nouveau débit de tabac ne puisse s’installer.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 151 DPT -->
 
 Plusieurs mesures emblématiques se sont concrétisées depuis l’automne 2016 et en 2017 : le paquet neutre avec des avertissements sanitaires agrandis ; la campagne nationale Moi(s) sans tabac, pilotée par l’ANSP et mobilisant les professionnels de santé et de nombreuses associations ; l’extension du droit de prescription des traitements de substitution nicotinique pour de nouvelles catégories de professionnels de santé (médecins du travail, masseurs-kinésithérapeutes, chirurgiens-dentistes, infirmiers) ; l’élargissement du forfait sevrage à 150 euros à l’ensemble de la population, une fois par an, sur prescription de traitement de substitution nicotinique ; la déclinaison du PNRT par les agences régionales de santé (ARS) en programmes régionaux (P2RT) afin de disposer d’une programmation au plus près des usagers ; la déclinaison du PNRT par la commission nationale de la naissance et de la santé de l’enfant pour réduire le tabagisme actif et passif durant la grossesse et l’enfance ainsi que la création d’un fonds de lutte contre le tabac.
 
@@ -4587,7 +4445,6 @@ Dans ce contexte, le nouveau Programme national de lutte contre le tabac (PNLT) 
 Autres pratiques à risques : Le cannabis est la troisième substance psychoactive la plus consommée par les jeunes après le tabac et l’alcool. Chez les jeunes de 17 ans, l’expérimentation (usage au moins une fois dans la vie) comme l’usage régulier (10 usages et plus dans le mois) sont en hausse entre 2011 et 2014 après une période de baisse ce qui ramène finalement à des niveaux proches du début des années 2000. En 2014, un peu moins de la moitié (47.8 %) des jeunes âgés de 17 ans a expérimenté le cannabis, 9.2 % en fait un usage régulier (plusieurs fois par mois) et 4 % est consommateur quotidien (enquête ESCAPAD 2014). Dans cette tranche d’âge, la consommation d’autres produits psychoactifs illicites reste marginale. Il s’agit le plus souvent d’expérimentations sans lendemain.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les consultations jeunes consommateurs (CJC) : Le réseau des consultations « jeunes consommateurs » (CJC) permet d’informer et d’orienter les jeunes consommateurs de drogues licites et illicites ainsi que leurs parents ou leurs proches. Les CJC sont rattachées aux centres de soins, d’accompagnement et de prévention en addictologie - CSAPA - et sont financées sur des crédits de l’assurance-maladie. 260 structures médico-sociales du champ addictologique gèrent une activité de CJC (financement Ondam médico-social spécifique). L’objectif de ces consultations est d’accueillir des jeunes consommateurs et/ou leur entourage. Le principe est de faire le point, d’informer et éventuellement de proposer une aide, avant que la consommation ne devienne problématique. Les CJC assurent dans le cadre de leurs missions un ensemble d’activités :
 
@@ -4614,7 +4471,6 @@ Le ministère en charge de la Santé s’est engagé dans l’élaboration d’u
 Des enquêtes et projets de recherche sont planifiés pour améliorer le niveau de connaissances sur la santé mentale des jeunes, notamment l’enquête de la DREES à destination des collégiens de troisième, des enfants confiés à l’aide sociale à l’enfance et des enfants placés en centre éducatif fermé.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 153 DPT -->
 
 2/ Le plan d’action en faveur du bien-être et de la santé des jeunes : Le plan d’action lancé en novembre 2016 se poursuit. Il a pour objet de mieux discerner, mieux comprendre et mieux accompagner les jeunes en situation de mal-être. Il préconise neuf mesures allant de la promotion de l’information en santé mentale, à l’accès aux soins, en passant par le renforcement de la pédopsychiatrie, l’organisation de formations spécifiques, la création d’un nouveau corps de psychologues de l’éducation nationale et l’actualisation du cahier des charges des maisons des adolescents (circulaire DGOS du 28 novembre 2016). Le plan doit faire en sorte que le bien-être et la santé des adolescents et des jeunes adultes deviennent partie intégrante des politiques éducatives, des politiques d’accès aux soins, des politiques de soutien aux familles, des politiques de la jeunesse.
 
@@ -4637,7 +4493,6 @@ La stratégie nationale de santé sexuelle 2017-2030 s’inscrit dans la mise en
 - les 15-29 ans représentent près d’un quart des découvertes de séropositivité VIH.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Une feuille de route 2018-2020 « santé sexuelle » pour conduire 26 actions d’amélioration de l’offre en santé sexuelle définit les premières actions prioritaires pour concourir aux objectifs de la stratégie.
 
@@ -4672,7 +4527,6 @@ L’expérimentation « Accompagnement à l’autonomie en santé », prévue po
 Un troisième plan national maladies rares 2018-2022, annoncé le 4 juillet 2018, contient des actions qui visent à soutenir l’information sur les maladies rares qui touchent près de 3 millions de personnes en France et qui commencent deux fois sur trois pendant la petite enfance. En 2017, 630 000 euros ont été consacrés aux maladies rares (banque de données ORPHANET, ligne téléphonique et mail pour l’information du grand public, coordination des actions en faveur des patients et leur famille, etc.). Le nouveau Plan prévoit également d’étendre les maladies dépistées à la naissance avec un financement (FIR) de 1,9 M€ en 2019.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 155 DPT -->
 
 ### Action 15 - Prévention des risques liés à l’environnement, au travail et à l’alimentation
 
@@ -4691,7 +4545,6 @@ Le plan chlordécone III (2014-2020) a notamment pour objet de prévenir l’exp
 D’après le Baromètre Santé 2014, l’écoute de musique amplifiée via un casque ou des écouteurs a fortement augmenté au cours des dernières années chez les 18-35 ans : elle est passée de 47 % en 2007 à 69,7 % des personnes interrogées en 2014, avec un triplement de la proportion de jeunes ayant une utilisation jugée fréquente et intensive. Cette exposition croissante des jeunes à des niveaux sonores élevés est une préoccupation de santé publique compte tenu de son impact potentiel sur l’audition (surdité, acouphènes, etc.) avec des conséquences parfois graves sur le bien-être et le développement intellectuel (retard à l’apprentissage, etc.), ainsi que d’autres impacts sur la santé (effets cardio-vasculaires, etc.).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ainsi, la prévention des risques auditifs chez les jeunes est un des objectifs de la Stratégie nationale de santé. Cet objectif a été décliné à la fois dans le Plan national de santé publique (PNSP), avec plusieurs mesures relatives à cet enjeu, et dans un nouveau corpus législatif et réglementaire, présentés ci-après.
 
@@ -4718,7 +4571,6 @@ Le saturnisme désigne l’intoxication par le plomb. Les effets du plomb sont p
 Établissement public administratif de l’État, placé sous la tutelle du ministère chargé de la santé, l’Agence nationale de Santé Publique (ANSP) est une agence sanitaire créée au 1er mai 2016 par décret n°2016-523 du 27 avril 2016 qui a pour missions la surveillance et l'observation permanentes de l'état de santé de la population, la veille et la vigilance sanitaire, l'alerte sanitaire, mais également la prévention de la santé, ainsi que la gestion des situations de crise sanitaire et des interventions d’urgence.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 157 DPT -->
 
 #### INCA
 
@@ -4754,7 +4606,6 @@ Le programme national pour l’alimentation (PNA) est mis en œuvre par la DGAL.
 En outre, 742 000 euros d’AE et 741 000 euros de CP financent le programme européen « Un fruit pour la récré », la distribution de lait et de céréales dans les écoles, des dispositifs pédagogiques et de formation, des programmes d’éducation au goût. La DGAL développe également des kits "antigaspillage" en direction des jeunes.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les États généraux de l'alimentation (EGA) qui se sont tenus au cours du second semestre 2017 ont confirmé ce recentrage en mettant en exergue la nécessité de renforcer l'éducation et l’information du consommateur. Plusieurs mesures ont été annoncées à cet égard, en particulier l’élaboration d'un vade-mecum sur l'éducation à l'alimentation pour les enseignants ou encore l’actualisation des repères nutritionnels afin d'assurer une meilleure information des consommateurs. Ces actions traduisent la volonté de disposer d’une politique interministérielle de l’alimentation cohérente qui réponde aux principaux enjeux sanitaires, de durabilité, de justice sociale et d'ancrage territorial.
 
@@ -4785,7 +4636,6 @@ Sur l'action 8 - sous-action 80, trois principales actions sont menées dans le 
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 159 DPT -->
 
 Les activités physiques et sportives constituent un élément important de l'éducation, de la culture, de l'intégration et de la vie sociale. Elles contribuent à la lutte contre l'échec scolaire et à la réduction des inégalités sociales et culturelles, ainsi qu'à la santé.
 
@@ -4798,7 +4648,6 @@ Le programme Sport contribue à la politique en faveur de la jeunesse essentiell
 - l’adaptation de l’offre de formation aux évolutions des métiers de l’encadrement sportif qui contribue à l’insertion des jeunes : le ministère chargé des sports finance et anime un réseau de dispositifs régionaux d’observation de l’emploi et de la formation pilotés par les directions régionales de la jeunesse, des sports et de la cohésion sociale. Par une meilleure adaptation de l’offre de formation aux besoins des secteurs professionnels mais aussi l’accueil des jeunes peu qualifiés dans des cursus de formation, le programme sport contribue à offrir aux jeunes des perspectives d’insertion professionnelle. Créé lors du comité interministériel égalité et citoyenneté, le dispositif SESAME (Sésame vers l’Emploi dans le Sport et l’Animation pour les Métiers de l’Encadrement) a eu pour objectif d’accompagner vers un emploi d’éducateur sportif ou d’animateur, 2 500 jeunes de 16 à 25 ans rencontrant des difficultés d’insertion sociale et/ou professionnelle, résidant au sein d’un quartier politique de la ville (QPV) ou d’une zone de revitalisation rurale (ZRR). Ce parcours permet à un jeune de suivre une formation qualifiante et en alternance, débouchant sur une qualification et, si possible sur un emploi. Au total, sur trois ans, 8,8 M€ ont été mobilisés sur les budgets sport (6,2 M€) et animation (2,6 M€) pour l’accompagnement de ces parcours vers la qualification et l’emploi dans les métiers de l’animation et du sport. Le déploiement initial de SESAME sur 3 ans (2015-2017) a permis à environ 4 500 jeunes d’entrer dans le dispositif. Dans le même temps, environ 1 200 en sont sortis dont 730 (soit 63 %) titulaires d’un diplôme complet. Au 31 décembre 2017, six mois après leur sortie du dispositif, au moins 1 jeune sur 2 est en activité professionnelle, la majorité occupant un emploi dans le secteur du sport ou de l’animation, 14 % sont demandeurs d’emploi. Le partenariat avec les différentes administrations compétentes, la mobilisation des réseaux associatifs, l’implication des services de l’État chargés des politiques relatives à la jeunesse et aux sports, des CREPS, École et institut sous tutelle du ministère chargé des sports, et des conseillers techniques sportifs permettront le déploiement de ce dispositif qui mobilise 3,8 M€ en 2018 (dont 2,8 M€ sur le programme 219 et 1 M€ sur le programme 163). En 2018, parce que le sport est un vecteur d’intégration et de cohésion sociale, SESAME a été intégré aux mesures Héritage Paris 2024 avec l’objectif de former 5 000 jeunes supplémentaires via le dispositif SESAME pour faire émerger une nouvelle génération d’éducateurs et de professionnels du sport.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - l’apprentissage dans les métiers du sport et de l’animation : le ministère des sports a participé en tant que ministère certificateur à la politique gouvernementale du plan de relance de l’apprentissage sur le triennal 2015 – 2017. Les directions régionales, dans leur mission académique, doivent promouvoir cette voie de formation initiale au sein des diplômes professionnels adaptés puisque basés sur l’alternance dans le secteur du sport et de l’animation. Ce plan a permis de dépasser l’objectif visé de doublement avec 6 740 apprentis enregistrés en 2017 alors que le chiffre n’était que de 3 300 en 2014.
 
@@ -4815,7 +4664,6 @@ La directrice des sports, responsable du programme sous l’autorité de la mini
 Les crédits mis en œuvre sur l’action 1 recouvrent les subventions aux fédérations sportives pour la part liée aux plans d’action ciblés sur les jeunes scolarisés et les subventions aux fédérations scolaires et universitaires (pour 2019, il s'agit d'une estimation basée sur le réalisé 2018 et sur le montant global des subventions aux fédérations prévu en PLF pour 2019) et les subventions au pôle ressource national « Sport, éducation, mixités, citoyenneté » implanté au CREPS de PACA. Les crédits mis en œuvre sur les actions 2 et 3 recouvrent les subventions aux fédérations sportives pour la part liée aux plans d'action ciblés sur les jeunes scolarisés et les subventions aux fédérations scolaires et universitaires (pour 2019 il s'agit d'une estimation basée sur le réalisé 2018 et sur le montant global des subventions aux fédérations prévu en PLF pour 2019).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 161 DPT -->
 
 Les crédits imputés sur l'action 4 concernent les dispositifs suivants : observation des métiers et les crédits destinés à la formation initiale conduisant aux qualifications sportives (pris en charge par les Écoles nationales et l'INSEP). Enfin, le comité interministériel à l'égalité et à la citoyenneté du 6 mars 2015 a décidé la mise en place du dispositif SESAME, financé par dégel en gestion 2017et 2018 et inscrit en PLF 2019 (pour 2,8 M€ chaque année). Outre ces dépenses budgétaires, le Centre national pour le développement du sport (CNDS), opérateur sous tutelle de la direction des sports qui bénéficie de taxes affectées, consacre des moyens destinés à des actions en faveur des jeunes. Les crédits mobilisés en 2017 à travers le financement des PEDT pour un montant de 547 640 € et des actions péri et extra scolaires pour un montant de près de 2,2 M€. L'action du CNDS en direction des jeunes scolarisés ne se résume pas à ces actions : près de 27,9 M€ de ses crédits (dont 3 356 275 € pour les seules fédérations scolaires et universitaires), soit 21 % de ses crédits d'intervention déconcentrés, sont consacrés à des actions visant les jeunes scolarisés (actions dont les bénéficiaires sont les mineurs, les collégiens et les élèves du primaire).
 
@@ -4842,7 +4690,6 @@ Le programme 224 concourt aux actions en faveur de la jeunesse :
 Les liens avec le ministère en charge de la Jeunesse ont été réaffirmés dans le cadre de la circulaire interministérielle du 10 mai 2017 relative au développement d’une politique ambitieuse en matière d’éducation artistique et culturelle, dans tous les temps de vie des enfants et des adolescents. Les deux ministères s’attachent à renforcer et à valoriser les liens entre leurs services déconcentrés.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Au titre de l’action 1, l’enseignement supérieur culture rassemble plus de 36 000 étudiants et une centaine d’établissements parmi lesquels, les conservatoires nationaux supérieurs de musique et de danse de Paris et de Lyon (CNSMDP et CNSMDL), l’École du Louvre, l’Institut national du patrimoine (INP), les 20 écoles d’architecture, 45 écoles d’art, l’école nationale supérieure des métiers de l’image et du son (ENSMIS/Fémis), etc. L’insertion professionnelle, mesurée trois ans après l’obtention du diplôme, est satisfaisante : 78 % des étudiants ont un emploi en lien avec leur diplôme et ce taux passe à près de 88 % en considérant tous ceux qui sont insérés professionnellement. Par ailleurs, l’action 1 finance les Conservatoires à rayonnement régional (CRR) et Conservatoires à rayonnement départemental (CRD) intégrés à un pôle d’enseignement supérieur du spectacle vivant.
 
@@ -4857,7 +4704,6 @@ Par ailleurs, le Haut Conseil de l'éducation artistique et culturelle, présid�
 Les activités d'éveil culturel et artistique constituent un facteur déterminant dans le développement de l'enfant. Elles facilitent son adaptation et son intégration aux lieux de vie extérieurs au milieu familial, lieu central de la transmission. Conscient de ces enjeux, le gouvernement a réaffirmé l'importance d'une éducation artistique et culturelle dès le plus jeune âge. Facteur d’épanouissement, cet éveil artistique et culturel favorise le développement de la créativité et des sens du jeune enfant.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 163 DPT -->
 
 Ainsi, un protocole pour l’éveil artistique et culturel des jeunes enfants a été signé le 20 mars 2017 par la ministre de la Culture et la ministre des Familles, de l'Enfance et des Droits des femmes. Celui-ci fait suite au plan d’action pour la petite enfance présenté le 15 novembre 2016, et s’articule avec le texte-cadre national pour l’accueil du jeune enfant. Il en découle également des avancées importantes en matière d’éducation artistique et culturelle et des lois qui ont récemment inscrit cette politique interministérielle dans les missions des structures culturelles labellisées.
 
@@ -4884,7 +4730,6 @@ Il existe également des dispositifs sectoriels à destination des jeunes parmi 
 - les opérations « Premières pages » ou « Partir en livre » permettent aux enfants et aux jeunes de découvrir le plaisir de la lecture.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le ministère de la Culture pilote un chantier « Génération Belle Saison » sur le jeune et le très jeune public visant à soutenir la création pour l’enfance et la jeunesse et accompagne les conservatoires, notamment dans un souci de diversifier leurs publics.
 
@@ -4923,7 +4768,6 @@ Le plan « Génération Belle Saison » initié en 2016 a permis de structurer e
 La politique en faveur de la jeunesse et notamment du public d’âge scolaire a été consacrée par la loi du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP) et constitue un axe fort de l’action publique culturelle.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 165 DPT -->
 
 La politique volontariste de conventionnement avec les structures labellisées met l’accent sur des objectifs de démocratisation culturelle et d’augmentation de la fréquentation du jeune public. Cet objectif est inscrit à l’article 2-4° du décret n° 2017 du 28 mars 2017 relatifs aux labels et au conventionnement dans les domaines du spectacle vivant et des arts visuels qui prévoit l’obligation pour toute structure souhaitant obtenir le label de « Favoriser par tout moyen, y compris tarifaire, l'accès du public le plus large et le plus diversifié aux productions et aux œuvres, en portant une attention particulière à ceux qui, pour des raisons géographiques, sociales, économiques ou physiques, sont éloignés de l'offre artistique ; mettre en œuvre un programme d'actions et de médiation culturelles notamment vis-à-vis des jeunes et dans le champ de l'action sociale ».
 
@@ -4944,7 +4788,6 @@ De façon générale, il convient également de souligner l'importance des actio
 Les missions en direction des publics jeunes sont articulées à la mission principale de création et de diffusion artistiques adressée à tous les publics et le Plan « Génération Belle Saison » (cf supra) permettent de réaffirmer et d’amplifier cette mission. Ainsi, depuis 2016 plus d’une quarantaine de projets de co-production, de mise en réseau et de diffusion ont été labellisés « Génération Belle Saison » et soutenus financièrement, contribuant ainsi à la structuration durable du secteur et à la visibilité des initiatives les plus innovantes en la matière.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Dans le domaine du théâtre par exemple, les CDN doivent assurer de manière régulière une aide à la création et à la diffusion de spectacles destinés au jeune public. Dans ce secteur, les créations d'une centaine de compagnies subventionnées s’adressent principalement à l’enfance ou à la jeunesse.
 
@@ -4967,7 +4810,6 @@ Mis en œuvre avec le concours des structures culturelles ou de compagnies conve
 Hors temps scolaire, plus de 1,5 million d’enfants et de jeunes de moins de 15 ans sont inscrits dans les conservatoires et écoles de musique, de danse, de théâtre ou d’arts plastiques.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 167 DPT -->
 
 ### Pratiques artistique et culturelle des jeunes
 
@@ -5004,7 +4846,6 @@ Elle repose essentiellement sur une politique partenariale avec les collectivit�
 - les structures de création et de diffusion réparties sur l’ensemble du territoire, financées en partenariat avec les collectivités territoriales.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D’ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -5036,7 +4877,6 @@ Pour permettre à tous d’accéder aux lieux patrimoniaux, le ministère de la 
 Concernant les jeunes publics, la socialisation passe tout d’abord par la famille, et concomitamment par l’école. Pour autant, leurs modes opératoires peuvent diverger et ne pas toujours procéder des mêmes contenus : l’éducation artistique et culturelle se situe dans cette zone de recouvrement.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 169 DPT -->
 
 Outre le renforcement des dispositifs d’accueil de toutes les catégories de scolaires, les établissements patrimoniaux s’intéressent de plus en plus aux familles pour lesquelles ils ont conçu une offre spécifique propre à générer de la co-éducation. La réflexion actuelle vise à la fois à renforcer et démultiplier les dispositifs, et à penser le continuum des temps de l’enfance via des dispositifs-passerelles. Le ministère de la Culture poursuit ainsi une politique active en faveur des jeunes, qui, outre la mesure de gratuité à l’égard des moins de 26 ans, s’appuie notamment sur 7 axes majeurs :
 
@@ -5053,7 +4893,6 @@ Outre le renforcement des dispositifs d’accueil de toutes les catégories de s
 - un encouragement au développement d’actions éducatives et culturelles, en collaboration avec l’Éducation nationale. À ce titre, les établissements publics relevant de la direction générale des patrimoines (DGP) ont apporté leur contribution en termes d’accueil des publics scolaires, de programmes de sensibilisation des élèves aux patrimoines permettant une approche pluridisciplinaire, de création de ressources pédagogiques en ligne à forte portée nationale et de formation des enseignants.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Entre autres exemples, dans le domaine des musées, l’opération d’éducation artistique et culturelle adossée à La Nuit Européenne des musées, « La classe, l’œuvre ! » (projet pédagogique construit autour de l’étude d’œuvres d’art) a favorisé la posture du « passeur de culture » de l’élève en direction de son entourage adulte (515 établissements touchés en 2017). Conscients des effets bénéfiques de ce type de posture, les ministères en charge de la culture et de l’éducation ont décidé d’investir dans la mise en place d’un outil en ligne (co-construit avec Canopé, opérateur du MEN) qui facilite désormais le développement de l’opération et le partage des bonnes pratiques entre pairs ;
 
@@ -5078,7 +4917,6 @@ Les services participant à la mise en œuvre du programme sont :
 Pour obtenir l’évaluation des crédits consacrés à la politique transversale en faveur de la jeunesse, Le ratio de 33,69 % est appliqué aux dépenses totales constatées sur le titre 6 : il correspond à la part de la population jeune, basé sur les dernières estimations INSEE de la population au 1 er janvier 2018 (22 633 418 jeunes âgés de 3 à 30 ans sur un total de 67 186 638 habitants – France). À noter : l’action 7 – patrimoine linguistique est transférée en PLF 2019 sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 171 DPT -->
 
 <!-- tableau id=p171-t164 pages=171 -->
 - **Titre** : LIVRE ET INDUSTRIES CULTURELLES (334)
@@ -5108,7 +4946,6 @@ Les crédits d’intervention destinés à favoriser la lecture des publics jeun
 Les crédits d’intervention destinés à favoriser la lecture des publics jeunes, inscrits jusqu’en 2017 à l’action 1 du programme 334 « Livre et lecture » ont été transférés au PLF 2018 sur le programme 224 en lien avec la structuration du plan ministériel en faveur de l’éducation artistique et culturelle (dit « plan EAC »). Pour le PLF 2019, le programme 334 contribue à la politique en faveur de la jeunesse à hauteur de 40 000 €, correspondant aux prévisions de dépenses liées à la participation au Salon du livre de la presse jeunesse de Seine-Saint-Denis.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p172-t151 pages=172 -->
 - **Titre** : PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
@@ -5146,7 +4983,6 @@ La DPJJ, membre de droit du conseil d’orientation jeunesse, participe aux form
 [^16]: 16 Note du 22 septembre 2016 dite note « organisation territoriale ».
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 173 DPT -->
 
 En déclinaison des préconisations et chantiers interministériels en faveur des jeunes, plusieurs textes signés en 2014 par les ministres de l’éducation nationale et de la justice témoignent d’une volonté de rapprochement interinstitutionnel :
 
@@ -5171,7 +5007,6 @@ Au titre de la déclinaison du plan national de lutte contre la radicalisation v
 - conduire une politique de citoyenneté, de réaffirmation des valeurs de la République, notamment la laïcité, la lutte contre le racisme, l’antisémitisme et toute forme de manifestation de l’intolérance et de la haine à travers l’organisation d’actions de prévention et d’éducation à la laïcité et la citoyenneté. Cette mission est composée d’un réseau de 70 référents laïcité et citoyenneté (RLC) présents sur l’ensemble du territoire. Chaque RLC a un rôle de coordination et d’information en matière de prévention et de lutte contre la radicalisation en vue de soutenir et d’enrichir les pratiques des professionnels. La note du 10 février 2017 définit l’ensemble des principes de prise en charge de ce public. Par ailleurs, en mars 2017, un plan d’action gouvernemental a été annoncé, organisant la prise en charge des mineurs de retour de zone irako-syrienne dans des conditions respectueuses du droit et compatibles avec les impératifs de sécurité nationale. Le 23 février 2018, une nouvelle instruction du premier ministre est parue concernant la prise en charge de ces mineurs. Ces textes s’articulent notamment autour de la déclinaison de la loi du 28 février 2017 relative à la sécurité publique, qui prévoit une expérimentation de 3 ans autorisant des prises en charge conjointes par les services de l’Aide sociale à l’enfance (ASE) et de la PJJ.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Depuis 2013, la DPJJ développe la démarche « PJJ promotrice de santé ». La santé y est abordée d’une manière globale comme un moyen de tracer un cheminement personnel et original vers le bien-être physique, psychologique et social. Les 5 axes de la promotion de la santé définis par l’organisation mondiale de la santé (OMS) dans la charte d’Ottawa de 1986 et posés comme les fondements de l’amélioration de la santé d’une population structurent cette démarche. Le développement des capacités individuelles des jeunes et leur participation active, ressources indispensables pour mener leur projet de vie, sont ainsi visés par une politique institutionnelle favorable à la santé. Celle-ci cherche également à développer un environnement positif pour la santé et le bien-être durant la mesure judiciaire et à renforcer l’accès aux droits, aux soins et à la prévention. La promotion de la santé est un outil pouvant contribuer efficacement à la réussite des projets éducatifs et d’insertion déployés pour des jeunes souvent fragilisés par leur parcours de vie. Elle contribue à éviter de nouvelles ruptures notamment en s’appuyant sur les ressources des familles et en tissant les liens nécessaires avec les structures de droit commun de santé (soins somatiques et psychiques, en addictologie, dispositifs de prévention, maisons des adolescents, etc.). Depuis le 25 avril 2017, la DPJJ est liée à la direction générale de la santé (DGS) par une convention cadre de partenariat en santé publique qui permet de renforcer et mieux structurer son engagement en santé publique. Cette convention encourage tout particulièrement dans les territoires les collaborations actives avec les agences régionales de santé (ARS) et l’inscription de la promotion de la santé des jeunes pris en charge dans les politiques régionales de santé. À ce titre, une première réunion inter institutionnelle ARS/PJJ, en décembre 2017, a permis de partager et valoriser les options prises dans les différents territoires, enrichir et diffuser les pratiques efficaces entre ARS et directions interrégionales (DIR) de la PJJ.
 
@@ -5196,7 +5031,6 @@ La totalité des crédits du programme 182 « Protection judiciaire de la jeunes
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 175 DPT -->
 
 Le programme 207 « Sécurité et éducation routières » vise à lutter contre l’insécurité routière afin de réduire le nombre de personnes tuées et blessées sur les routes de France. Il retrace les actions et les moyens mis en œuvre par le ministère de l’intérieur en matière de sécurité routière (observation et analyse des causes de l’insécurité routière, communication, actions locales et éducation routière). Le programme 207 est un outil privilégié à la disposition des pouvoirs publics pour mener à bien une politique de pédagogie à destination de tous les usagers de la route.
 
@@ -5219,7 +5053,6 @@ En 2018, outre les campagnes Sam récurrentes sur le thème de l’alcool au vol
 Par ailleurs, ce programme met en œuvre la formation à la sécurité routière dans le cadre d’un continuum éducatif à tous les âges de la vie, dès la maternelle. Des actions éducatives sont menées dans les établissements scolaires préalablement à la délivrance des attestations de première éducation à la route (APER) et des attestations scolaires de sécurité routière (ASSR). Le programme finance en outre directement l’organisation des attestations de sécurité routière (ASR) destinées aux jeunes qui n’ont pu passer les ASSR dans le cadre scolaire.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACCOMPAGNER LES JEUNES VERS L’AUTONOMIE (ACTION 03)
 
@@ -5252,7 +5085,6 @@ Pour l’exercice 2018, le montant des crédits du programme 207 inscrit en LFI 
 - Action n°03 : 4,93 M€, dont 0,21 M€ pour l’ASR et 4,72 M€ pour le permis à un euro par jour.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 177 DPT -->
 
 <!-- tableau id=p177-t164 pages=177 -->
 - **Titre** : COORDINATION DU TRAVAIL GOUVERNEMENTAL (129)
@@ -5286,7 +5118,6 @@ Le plan national de mobilisation contre les addictions, couvrant la période 201
 1- Protéger dès le plus jeune âge ; 2- Mieux répondre aux conséquences des addictions pour les citoyens et la société ; 3- Améliorer l’efficacité de la lutte contre le trafic ; 4- Renforcer les connaissances et favoriser leur diffusion ; 5- Renforcer la coopération internationale ; 6- Créer les conditions de l’efficacité de l’action publique sur l’ensemble du territoire.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -5323,7 +5154,6 @@ Aussi, la projection des moyens consacrés par la MILDECA aux objectifs  de la p
 Pour 2018, au-delà des 4,7 millions d'euros de crédits alloués par le réseau des chefs de projet à des actions de prévention en faveur de la Jeunesse, la MILDECA a financé des actions nationales de prévention à hauteur de 570k€ : actions de recherche MAAD et MAAD Digital, le dispositif Étudiants Relais dans de nouvelles universités, une action de prévention partenariale avec l'EPIDE ainsi qu'un soutien financier à la mise en œuvre du dispositif GBG pour le renforcement des compétences psychosociales dans l'académie de Nice-Sofia.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 179 DPT -->
 
 <!-- tableau id=p179-t164 pages=179 -->
 - **Titre** : LIENS ENTRE LA NATION ET SON ARMÉE (167)
@@ -5350,7 +5180,6 @@ La JDC concourt également à la montée en puissance des différentes formes d�
 Au-delà du concours régulier et permanent des armées, directions et services à la réalisation de la JDC, la DSNJ interagit avec une trentaine de partenaires interministériels liés à l’insertion des jeunes, aux questions de santé et de citoyenneté. Ces partenaires extérieurs contribuent à la JDC en fournissant des animateurs et des supports pédagogiques (films, documentation, questionnaires). La JDC leur offre la possibilité de s’adresser à l’ensemble d’une classe d’âge tous les ans pour informer, recruter ou détecter ceux qui sont en difficulté. Le partenariat avec l’Éducation nationale permet la mise en œuvre d’un suivi spécifique de ces derniers au sein des établissements scolaires dont ils relèvent.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Lors du Conseil des ministres du 27 juin 2018, le Premier ministre a rappelé que le service national universel (SNU), annoncé lors de la campagne présidentielle, est un projet de société qui a pour finalité de favoriser la participation et l’engagement de chaque jeune dans la vie de la Nation, de valoriser la citoyenneté et le sentiment d’appartenance à une communauté rassemblée autour de ses valeurs, de renforcer la cohésion sociale et de dynamiser le creuset républicain. Un groupe de travail dirigé par le général de division Daniel Ménaouine a rendu au Président de la République le 26 avril 2018 un rapport faisant état de certaines orientations. Le groupe de travail formulera, dans le courant du second semestre 2018 et sur la base d’une consultation approfondie de la jeunesse, des préconisations complémentaires en vue des arbitrages présidentiels, prévus pour la fin de l’année. Les modalités de participation des ministères concernés, dont le ministère des armées, au SNU ne sont pas encore arrêtées.
 
@@ -5380,7 +5209,6 @@ Le programme 212 contribue :
 - à la mise en œuvre du « PACTE » : Le PACTE est un mode de recrutement, par contrat (d'une durée de 1 à 2 ans), avec possibilité de se voir proposer un emploi de fonctionnaire titulaire à l'issue du contrat. Il s'adresse aux jeunes de 16 à 28 ans sortis du système éducatif sans diplôme ou sans qualification professionnelle, ou avec un niveau de qualification inférieur au baccalauréat, et aux personnes âgées de 45 ans et plus en chômage de longue durée et bénéficiaires de minima sociaux. Dans le cadre de ce contrat, les personnes bénéficient d'une formation qualifiante en alternance pendant au moins 20 % de la durée du contrat dans un centre de formation (centre de l'AFPA, GRETA, CFA par exemple) et d'un suivi par un agent du ministère servant de tuteur. À l'issue du contrat, ces recrutés ont vocation à devenir fonctionnaires titulaires dans l'emploi occupé sous réserve de la vérification de leur aptitude par une commission nommée à cet effet.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 181 DPT -->
 
 - à l’offre d’apprentissage : L’apprentissage est une formation en alternance combinant une formation pratique en entreprise et une formation théorique en centre de formation destinée aux jeunes de 16 à 26 ans (et jusqu’à 30 ans sous certaines conditions). Le contrat d’apprentissage est un contrat de travail à durée déterminée de type particulier. Il a pour objectif de permettre à un jeune d’acquérir une qualification professionnelle sanctionnée par un diplôme de l’enseignement professionnel ou technologique, de l’enseignement du second degré ou de l’enseignement supérieur, par un titre d’ingénieur ou un titre homologué. Le ministère des armées participe pleinement à l’objectif gouvernemental de « développement de l’apprentissage dans la fonction publique », annoncé lors de la grande conférence sociale des 7 et 8 juillet 2014 et confirmé par le Président de la République lors de la journée de mobilisation de l’apprentissage du 19 septembre 2014. Au 31 décembre 2017, 1309 apprentis étaient présents au sein du ministère et un objectif de 1200 contrats a été fixé pour l’année 2018. Les contrats en cours couvrent un large panel de métiers : les ressources humaines, la communication, la prévention, l’aéronautique, la logistique, l’informatique, le génie civil, la restauration, etc. Les formations suivies sont également très diversifiées et vont du CAP au master 2. En 2019, la dotation budgétaire est en lien avec la poursuite de la politique gouvernementale au profit de l’apprentissage.
 
@@ -5395,7 +5223,6 @@ Lors du Conseil des ministres du 27 juin 2018, le Premier ministre a rappelé qu
 Un groupe de travail dirigé par le général de division Daniel Ménaouine a rendu au Président de la République le 26 avril 2018 un rapport faisant état de certaines orientations. Le groupe de travail doit formuler dans le courant du second semestre 2018 et sur la base d’une consultation approfondie de la jeunesse, des préconisations complémentaires en vue des arbitrages présidentiels, prévus pour la fin de l’année. Les modalités de participation des ministères concernés, dont le ministère des armées, au SNU ne sont pas encore arrêtées.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p182-t164 pages=182 -->
 - **Titre** : GENDARMERIE NATIONALE (152)
@@ -5423,7 +5250,6 @@ La gendarmerie nationale a pour mission principale d’assurer la paix et la sé
 La gendarmerie recrute par voie de concours et de sélection. Les inscriptions aux concours et les actes de candidature sont accessibles en ligne depuis le site www.lagendarmerierecrute.fr. Sa politique de formation, de recrutement et de reconversion favorise l’emploi et l’insertion professionnelle des jeunes.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 183 DPT -->
 
 S’agissant de la formation, la gendarmerie a instauré les dispositifs suivants :
 
@@ -5452,7 +5278,6 @@ Au 30 juin 2017, 37 % des 27 260 réservistes qui renforcent la capacité opéra
 La valorisation financière est réalisée sur la base de coûts moyens complets appliqués aux effectifs (ETPT) agissant en faveur de la politique transversale. Ils sont obtenus à partir des dépenses de personnels (y compris pensions), auxquelles sont ajoutés sur une base forfaitaire par ETPT des coûts de fonctionnement et des crédits d’investissement tels que définis par l’exécution 2017, LFI 2018 et le PLF 2019.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les ETPT correspondent principalement :
 
@@ -5489,7 +5314,6 @@ Des stages pour personnes placées sous main de justice ou à destination de pri
 Cette mesure vise à accueillir pendant deux jours un primo délinquant auteur d’actes violents. En 2017, deux stages « primo-délinquants » ont été organisés au profit de 50 jeunes.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 185 DPT -->
 
 Par ailleurs, des cellules d’échanges d’informations nominatives sur les mineurs en difficultés(CENOMED) existent dans dix arrondissements de la capitale pour évoquer la situation des jeunes identifiés par les services. En sus des services de la police nationale, le parquet, les élus et la protection judiciaire de la jeunesse y sont représentés.
 
@@ -5518,7 +5342,6 @@ La police nationale propose aux jeunes adultes des expériences professionnelles
 Le service civique Destiné à renforcer la cohésion nationale et la mixité sociale, le service civique, créé par la loi du 10 mars 2010, offre à tout volontaire de 16 à 25 ans (18 à 25 ans pour la police nationale) l’opportunité de servir les valeurs de la République en effectuant une mission d’intérêt général. Sur une période de 8 mois non renouvelable, les jeunes peuvent effectuer des missions d’appui et de soutien à des actions de prévention de la délinquance, de prévention routière, de prévention des risques élémentaires en montagne, d’information et d’accompagnement du public, au sein des services de la DCSP, de la DCCRS, de la Préfecture de police et de l’école nationale supérieure de police (ENSP).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Depuis 2017, les jeunes engagés peuvent également participer à l’identification des attentes de la population en matière de sécurité ainsi qu’à des enquêtes sur la confiance entre la population et la police, afin de contribuer à l’amélioration de l’accueil et du service rendu au public.
 
@@ -5545,7 +5368,6 @@ Depuis le début du dispositif, 10 621 cadets ont été incorporés et 8 605 son
 Les classes préparatoires intégrées (CPI) La police nationale favorise à tous les niveaux la promotion de l’égalité des chances, notamment par le biais de l’école nationale supérieure de police (ENSP) qui fut le premier établissement public et la première grande école du service public à disposer d’une CPI au sein de son institution. Les CPI de l’ENSP sont aujourd’hui réparties sur les sites de Saint-Cyr-au-Mont-d’Or pour les commissaires et à Cannes-écluse pour les officiers de police. Depuis leur création, les CPI commissaires et officiers avaient accueilli au 31 décembre 2017 381 élèves (dont 24 élèves pour la promotion 2017/2018). Sur l’ensemble de ces promotions, 278 élèves soit 72 %, ont intégré la fonction publique d’État. Le cycle 2017 aura été particulièrement performant pour les deux CPI de l’ENSP, avec 3 élèves admis au concours de commissaire de police, 5 élèves admis au concours d’officiers de police, 7 élèves admis au concours de gardien de la paix, 2 élèves admis au concours d’inspecteur des douanes et 1 élève admis au concours d’officier de gendarmerie.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 187 DPT -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -5587,7 +5409,6 @@ L’octroi de ces bourses repose sur un dispositif d’aide à la scolarité ent
 - l’introduction d’une logique d’enveloppe permet de faire croître la dépense de bourses de manière raisonnée et ainsi d’envisager le financement pérenne de l’aide à la scolarité.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTÉS
 
@@ -5623,7 +5444,6 @@ L’appui au volontariat constitue pour le Ministère de l’Europe et des Affai
 La totalité des crédits consacrés au volontariat est regroupée sur l’action 2 « coopération bilatérale » du programme 209 « Solidarité avec les pays en développement ». En 2018, les montants consacrés à la jeunesse sont estimés à 13,2 M€. Pour 2019, les crédits seront de 14,4 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique en faveur de la jeunesse 189 DPT -->
 
 ### PARTENAIRES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -5652,7 +5472,6 @@ La politique de coopération conduite par le ministère de l’Europe et des Aff
 Le MEAE contribue d’autre part à la politique transversale de la jeunesse dans le cadre de l’enseignement français des jeunes Français résidant à l’étranger. Le réseau des établissements homologués, géré par l’Agence pour l’enseignement français à l’étranger (AEFE), opérateur exclusif du MEAE, se compose en 2017-2018 de 492 établissements homologués dans 137 pays qui accueillent 350 000 élèves (dont 126 000 ressortissants français, soit 37 % du total). Les crédits mis en œuvre à ce titre dans le cadre de la politique en faveur de la jeunesse s’élèvent à 201 M€ en 2014, 200 M€ en 2015, 193.26 M€ en 2016, 191.72 M€ en 2017 et 192,18 M€ en 2018, ce qui correspond à la part d’élèves français (48,2 %) pour l’année scolaire 2017-2018 au sein des établissements en gestion directe de l‘AEFE et conventionnés.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -5688,7 +5507,6 @@ Le programme 751 concourt à un objectif de la politique transversale « jeuness
 Le montant des crédits ainsi consacrés à la protection et à la sécurité des jeunes s’élèvera en 2018 à 0,42 M€ pour les actions de communication.
 
 <!-- p. 191 -->
-<!-- entete-page: ANNEXES -->
 
 # Politique en faveur de la jeunesse
 
@@ -5697,7 +5515,6 @@ Le montant des crédits ainsi consacrés à la protection et à la sécurité de
 ### POLITIQUE EN FAVEUR DE LA JEUNESSE
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique en faveur de la jeunesse DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 
@@ -5748,10 +5565,8 @@ Le montant des crédits ainsi consacrés à la protection et à la sécurité de
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2019 Politique en faveur de la jeunesse ANNEXES 193 DPT -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique en faveur de la jeunesse DPT ANNEXES PLF 2019 -->
 
 ### POLITIQUE EN FAVEUR DE LA JEUNESSE - ESTIMATIONS DES CRÉDITS HORS ÉTAT
 
@@ -5776,7 +5591,6 @@ Dans l’équation complexe pour atteindre l’autonomie, le rôle du logement e
 La branche Famille dispose également de moyens pour accompagner l’autonomie des jeunes et des adolescents sur les projets ponctuels développés par eux et pour eux. Ces projets répondent aux objectifs d’autonomisation et d’engagement citoyen, d’une part, en associant les jeunes à l’élaboration d’actions les concernant et d’identification, d’autre part, d’un public ne se déplaçant pas forcément vers les structures d’aides.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2019 Politique en faveur de la jeunesse ANNEXES 195 DPT -->
 
 Parallèlement, la CNAF agrée et finance le réseau des centres sociaux et espaces de vie sociale, qui offre une diversité d’activités et une animation globale qui touche tous les habitants d’un quartier, souvent défavorisé. Ainsi les jeunes participants s’inscrivent dans une démarche d’intégration collective et citoyenne. Dans le cadre de la COG 2013-2017, la Branche famille s’attache notamment à poursuivre et adapter les actions de promotion de la vie sociale sur les territoires péri-urbains et ruraux, caractérisés par une faiblesse de l’offre en direction de la jeunesse. Un chantier de structuration territoriale de l’animation de la vie sociale a par ailleurs été lancé par la branche famille, avec l’élaboration de schémas permettant de développer une offre équilibrée sur les territoires et adaptée aux besoins des populations, notamment des jeunes. Également, la branche souhaite développer l’accompagnement éducatif en ligne avec le lancement du dispositif « Promeneurs du net » pour permettre aux intervenants de contacter les jeunes dans la « rue numérique ».
 
@@ -5807,7 +5621,6 @@ La Branche famille est un acteur essentiel des différents dispositifs de soutie
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique en faveur de la jeunesse DPT ANNEXES PLF 2019 -->
 
 ### POLITIQUES ET ACTIONS DES COLLECTIVITÉS TERRITORIALES EN FAVEUR DE LA JEUNESSE
 
@@ -5832,7 +5645,6 @@ Les communes bénéficient d'une expérience très ancienne dans le domaine de l
 Depuis les premières lois de décentralisation, le département a la charge des collèges et la région a la charge des lycées. À ce titre, chacun en ce qui le concerne en assure la construction, la reconstruction, l’extension, les grosses réparations, l’équipement et le fonctionnement, à l’exception des dépenses pédagogiques et de personnels à la charge de l’État (personnels enseignants pour l’essentiel). Depuis la loi LRL du 13 août 2004, le département assure, pour les collèges, et la région, pour les lycées, l’accueil, la restauration, l’hébergement ainsi que l’entretien général et technique, à l’exception des missions d’encadrement et de surveillance des élèves. Ils assurent le recrutement et la gestion des personnels techniciens, ouvriers et de service (TOS) exerçant leurs missions dans les établissements.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2019 Politique en faveur de la jeunesse ANNEXES 197 DPT -->
 
 La responsabilité de l’organisation et du fonctionnement des transports scolaires est définie à l’article L. 213-11 du code de l’éducation. Hors périmètre urbain, le département est responsable de l’organisation et du fonctionnement des transports scolaires, quel que soit le niveau d’enseignement concerné. À l’intérieur des périmètres de transports urbains existant à la date d’entrée en vigueur du transfert de compétences en la matière (1er septembre 1984), cette responsabilité est exercée par la commune ou le groupement de communes compétent pour l’organisation des transports urbains. Cette répartition ne s’applique pas à la région Île-de-France, pour laquelle l’organisation et le fonctionnement des transports scolaires relèvent de la responsabilité du Syndicat des transports d’Île-de-France. En 2017, dans le cadre des transferts de compétence prévus par la loi NOTRe, les régions se sont vues attribuer des responsabilités plus importantes concernant le transport interurbain des voyageurs, y compris le transport scolaire. En effet, la région devient l’autorité organisatrice de l’intégralité de la mobilité interurbaine ; les compétences des départements en matière de transport sont transférées à la région depuis le 1 er septembre 2017 pour les transports scolaires. Il leur sera néanmoins possible de déléguer leur compétence en matière de transport scolaire aux départements (art. L3111-7 du code des transports).
 
@@ -5857,7 +5669,6 @@ Par ailleurs, la loi prévoit de remplacer deux aides versées par les régions,
 - la prime à l’apprentissage pour les entreprises de moins de onze salariés (l’article L. 6243-1 qui régit cette prime est réécrit afin de créer cette nouvelle aide unique et il est prévu à titre transitoire que cette prime continue d’être versée par les régions jusqu’au terme des contrats d’apprentissage conclus avant le 1 er janvier 2019) ;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique en faveur de la jeunesse DPT ANNEXES PLF 2019 -->
 
 - l’aide régionale au recrutement d’un apprenti pour les entreprises de moins de deux cent cinquante salariés sachant que ces dernières pourront recevoir une aide de l’État à condition que l’apprenti prépare un diplôme ou un titre de niveau inférieur ou égal au baccalauréat.
 
@@ -5878,7 +5689,6 @@ La France a bénéficié d’une dotation spéciale de 310,2 millions d’euros 
 Déjà en charge de la gestion de l’ensemble des prestations d’aide sociale depuis la première décentralisation, le département est depuis 2004 le chef de file dans le domaine de l’action sociale et médico-sociale. Il est responsable de l’aide sociale à l’enfance et du fonds d’aide aux jeunes en difficulté (FAJ), ainsi que de la prévention médico-sociale pour l’enfant et la famille.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2019 Politique en faveur de la jeunesse ANNEXES 199 DPT -->
 
 Dans le domaine de la protection de l’enfance, les compétences sont partagées entre le département via les services de l’aide sociale à l’enfance et l’autorité judiciaire dont dépendent les services de la protection judiciaire de la jeunesse. Le service de l’aide sociale à l’enfance (ASE) est placé sous l’autorité du président du Conseil général. Ses missions sont définies par l’article L 221-1 du code de l’action sociale et des familles :
 
@@ -5909,7 +5719,6 @@ Le maire est compétent pour permettre l'utilisation des locaux scolaires lorsqu
 Dans le domaine des enseignements artistiques du spectacle vivant, la loi relative aux responsabilités locales (LRL) clarifie les responsabilités exercées par les collectivités territoriales. Les communes et leurs groupements conservent les compétences qu’elles exercent en matière d’enseignement initial en vue d’une pratique amateur. Un enseignement de base est dispensé par des établissements d’enseignement de la musique, de la danse et de l’art dramatique (notamment par les écoles municipales de musique), en partenariat avec les établissements scolaires et les structures d’accueil des enfants en dehors du temps scolaire. Les départements définissent l’organisation du réseau des enseignements artistiques et les modalités de leur participation financière à l’enseignement initial à travers la mise en place de schémas départementaux de développement des enseignements artistiques. Les régions organisent et financent dans le cadre du plan régional des formations professionnelles les cycles d’enseignement professionnel initial.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique en faveur de la jeunesse DPT ANNEXES PLF 2019 -->
 
 Il est choisi de présenter ici les postes budgétaires principaux en faveur de la jeunesse apparaissant dans les comptes administratifs pour les communes et les groupements de communes, et la présentation des comptes pour les départements et les régions.
 
@@ -5964,7 +5773,6 @@ En conclusion, il apparaît que les politiques de la jeunesse mises en œuvre pa
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2019 Politique en faveur de la jeunesse ANNEXES 201 DPT -->
 
 #### Présentation fonctionnelle des dépenses des départements et des régions en 2017 (extrait)
 

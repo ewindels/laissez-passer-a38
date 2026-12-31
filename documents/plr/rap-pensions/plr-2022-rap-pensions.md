@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -132,7 +131,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Pensions
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -173,7 +171,6 @@ Le programme 742 retrace :
 Le programme 743 retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Pensions Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -194,7 +191,6 @@ Le programme 742, « Ouvriers des établissements industriels de l’État »,
 Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2022, la dépense du programme représentait 2,37 % de la dépense totale du CAS « Pensions ». Ce taux est décroissant : en 2016, il était de 3,5 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### Graphique : Répartition entre programmes des dépenses du CAS « Pensions » en 2022 (M€)
 
@@ -209,7 +205,6 @@ La loi du 16 août 2022 de finances rectificative (LFR) pour 2022 a ouvert +1 2
 ##### Graphique : Répartition entre programmes des recettes du CAS « Pensions » en 2022 (M€)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Pensions Mission 11 -->
 
 Les recettes du CAS Pensions se sont élevées à 61 729 M€ en 2022, soit un montant supérieur à la prévision inscrite en LFI 2022 (+474 M€, soit +0,77 %). Cet écart résulte, pour +458,5 M€ (+0,79 %) du programme 741, et s’explique notamment par la revalorisation de +3,5 % du point d’indice de la fonction publique résultant du décret n° 2022-994 du 7 juillet 2022. Les recettes du programme 742 sont supérieures de 17,4 M€ aux prévisions (+0,9 %), avec pour explication principale, là encore, la revalorisation du point d’indice de la fonction publique, sur lequel sont indexés les salaires des ouvriers de l’État. Les recettes du programme 743 sont inférieures de -2,3 M€ (-0,2 %) à la LFI, par réajustement sur l’évolution des dépenses.
 
@@ -250,7 +245,6 @@ Le programme 741 comporte, en dépenses :
 - depuis 2011, une dépense de remboursement à la CNRACL des dépenses de pensions et de compensations démographiques relatives aux agents de l’État transférés aux collectivités locales et ayant opté pour le statut de fonctionnaire territorial, prévue par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, dans le cadre d’un dispositif de neutralisation financière de l’acte II de la décentralisation ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - les dépenses d’affiliations rétroactives prévues par l’article L. 65 du code des pensions civiles et militaires de retraite pour les agents ne remplissant pas la clause de stage (nombre minimal d’années de service ouvrant droit à une retraite de la fonction publique d’État, qui a été réduit de quinze à deux ans, par la loi du 9 novembre 2010 portant réforme des retraites pour les fonctionnaires civils rayés des cadres à compter du 1 er janvier 2011 et par la loi du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites pour les militaires engagés à partir du 1er janvier 2014).
 
@@ -277,7 +271,6 @@ Le programme 742 comporte, en dépenses, en vertu du décret n° 2004-1056 du 5
 En 2022, les recettes de cotisations salariales et de contributions des employeurs couvrent 16,8 % de la dépense du programme contre 17,8 % en 2021. S’y ajoutent une contribution du ministère des Armées pour le financement des RATOCEM, des recettes de compensation démographique (prévues par la loi n° 74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoire) ainsi que des produits financiers, techniques et exceptionnels.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Pensions Mission 13 -->
 
 Au-delà, l’équilibre du FSPŒIE est assuré par une subvention du budget général (BG) supportée par les ministères employeurs d’ouvriers d’État et par une subvention du budget annexe « Contrôle et exploitation aériens ». En 2022, ces subventions représentent 75,5 % des recettes, ce qui s’explique principalement par un ratio démographique brut très dégradé (0,20 cotisant pour un pensionné en moyenne annuelle).
 
@@ -296,7 +289,6 @@ La progression tendancielle des dépenses du CAS « Pensions » a nécessité 
 ##### Aux termes de la LOLF, un CAS doit être équilibré à tout instant : l’article 21 dispose qu’ « en cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 recettes constatées ». La dépense est également limitée par les autorisations parlementaires. Au total, la dépense autorisée à partir d’un CAS est à la fois limitée :
 
@@ -319,7 +311,6 @@ Concernant le programme 741, les dépenses de pensions des fonctionnaires civils
 Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d’augmentation des dépenses, les taux de contributions ont nettement progressé depuis la création du CAS « Pensions ». Les taux civils ont progressé en effet de 3,05 points de pourcentage par an en moyenne entre 2006 et 2014 et les taux militaires de 3,26  points. Ils n’ont plus évolué depuis 2014.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Pensions Mission 15 -->
 
 ##### Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2022
 
@@ -340,7 +331,6 @@ La subvention de l’État au Fonds spécial des pensions des ouvriers des étab
 Outre la subvention, la participation de l’État au financement des dépenses du FSPŒIE prend la forme d’une contribution patronale lorsqu’il est juridiquement l’employeur. Le taux de cette contribution est fixé à 35,01 % depuis le 1er janvier 2019. Malgré l’augmentation tendancielle des taux de la contribution employeur et de la cotisation salariale, la diminution massive des effectifs de cotisants (18 435 au 31 décembre 2022 contre 93 147 au 31 décembre 1990, soit -5 % par an) engendre une baisse des recettes de cotisations, ce qui explique une partie de la progression de la subvention d’équilibre.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 <!-- tableau id=p016-t186 pages=16 -->
 - **Titre** : Tableau : Taux de la contribution employeur au FSPŒIE (en %)
@@ -357,7 +347,6 @@ Depuis 2015, ces taux tiennent compte de la combinaison des augmentations prévu
 Concernant le programme 743, la spécificité de ses dépenses (pensions et allocations non soumises à cotisation) entraîne mécaniquement un ajustement des recettes provenant du budget général.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Pensions Mission 17 -->
 
 ## Équilibre du compte et recettes
 
@@ -396,7 +385,6 @@ Le montant correspondant au niveau du solde cumulé ne traduit par une immobilis
 ##### Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission Équilibre du compte et recettes PLR 2022 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -481,7 +469,6 @@ Le montant correspondant au niveau du solde cumulé ne traduit par une immobilis
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission Équilibre du compte et recettes PLR 2022 -->
 
 ##### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1
 
@@ -494,7 +481,6 @@ L’exécution des recettes, à 58 315 M€, a été supérieure de 459 M€ 
 Ces lignes correspondent à la cotisation salariale (ou retenue pour pension) versée par l’ensemble des fonctionnaires civils, hors ceux employés par Orange SA et La Poste, calculée sur le traitement indiciaire brut et les primes ouvrant droit à pension. Le taux de cotisation était de 11,10 % depuis 2020, après 10,83 % en 2019 et 10,56 % en 2018. Ce taux demeure plus faible que celui du secteur privé (11,31 %), les accords Agirc-Arrco de 2013 et 2015 n’ayant pas été répercutés sur la trajectoire de convergence du taux de cotisation salarial des fonctionnaires sur celui des salariés du secteur privé.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Pensions Mission 21 -->
 
 Conformément à l’article 3 du décret n° 2019-133 du 25 février 2019 portant application aux agents publics de la réduction de cotisations salariales et de l’exonération d’impôt sur le revenu au titre des rémunérations des heures supplémentaires ou du temps de travail additionnel effectif, l’exonération de cotisations salariales sur les heures supplémentaires, cotisées au régime additionnel de la fonction publique (RAFP) est imputée sur les cotisations salariales versées au CAS Pensions. En 2022, le coût de cette exonération est de 84 M€.
 
@@ -533,7 +519,6 @@ Les sources d’écarts entre les assiettes soumises à cotisations et contribut
 Les recettes encaissées sont supérieures de 1 M€ aux montants inscrits en LFI (+0,2 %), la baisse des contributions employeurs et des cotisations salariales des agents (-5,8 M€) étant compensée par la hausse des surcotisations salariales au titre du temps partiels et des cessations progressives d’activité (+6,8 M€).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission Équilibre du compte et recettes PLR 2022 -->
 
 ###### Cotisations salariales et contributions employeur de La Poste (lignes 12 + 32)
 
@@ -578,7 +563,6 @@ Ces lignes correspondent depuis 2011 aux versements du Fonds de solidarité viei
 En 2022, le FSV a versé 1,2 M€ au programme 741, en ligne avec la prévision LFI. Il s’agit d’un acompte dont le solde est régularisé en année N+1.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Pensions Mission 23 -->
 
 ###### Transferts de compensation inter-régimes (ligne 65)
 
@@ -617,7 +601,6 @@ Cette contribution au programme « Ouvriers des établissements industriels de 
 - le versement au titre des rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) (53,7 M€, contre 53,2 M€ en 2021) : le ministère des Armées verse les provisions nécessaires au paiement de ses allocataires, dont il assure l’ordonnancement des arrérages à payer. Ces versements permettent d’effectuer le paiement des rentes RATOCEM, ainsi que les frais de gestion administrative facturés à ce fonds par la Caisse des dépôts et consignations, qui en assure la gestion ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission Équilibre du compte et recettes PLR 2022 -->
 
 - la subvention d’équilibre au FSPŒIE (1 462,3 M€, contre 1 449,3 M€ en 2021) : les ressources de cotisations ne permettent pas d’équilibrer le régime de retraite des ouvriers d’État, qui est affecté par un fort déséquilibre démographique (0,20 actif cotisant pour un pensionné). En conséquence, conformément aux dispositions de l’article 2 du décret n° 2004-1056 du 5 octobre 2004, l’État assure l’équilibre du régime par le versement d’une subvention provenant du budget général et du budget annexe « Contrôle et exploitation aériens ». La répartition de cette subvention est réalisée au prorata des effectifs des pensionnés de chaque programme considéré.
 
@@ -656,7 +639,6 @@ La sous-exécution globale s’élève donc à -1,0 M€ sur l’ensemble de ce
 Les lignes 83 à 86 correspondent aux sous-actions 2 et 3 (Légion d’honneur et médaille militaire) de l’action 1 du programme 743.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Pensions Mission 25 -->
 
 Le programme du budget général qui finance ces sous-actions est le programme n° 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement ». Les versements de ce programme sont comptabilisés sur les lignes 83 et 85. Les recettes inscrites sur les lignes 84 et 86 proviennent d’indus de pensions.
 
@@ -697,7 +679,6 @@ Les versements de ce programme et les opérations de recettes constatées par l�
 En exécution, le montant des recettes est en phase avec la prévision LFI.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -736,7 +717,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Pensions Mission 27 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -780,7 +760,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -834,7 +813,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 741 : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -871,7 +849,6 @@ Depuis fin 2020, le SRE est l’interlocuteur direct et unique du futur pensionn
 En parallèle, le SRE réalise annuellement une analyse de la qualité des données contenues dans les CIR. Des pénalités peuvent être adressées aux employeurs en cas de qualité insuffisante. Cette campagne annuelle adopte une approche pédagogique et incitative et conduit à la mise en qualité des CIR par les employeurs de leur propre initiative ou en adoptant des plans d’actions de résolution d’anomalies. Les pénalités sont ainsi en forte diminution depuis 2019, première année d’application des pénalités, passant de 728 k€ à 32 k€ en 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Pensions civiles et militaires de retraite et allocations temporaires Bilan stratégique Programme n° 741 d'invalidité 31 -->
 
 Le réseau des centres de gestion des retraites (CGR) assure mensuellement le paiement des 2,5 millions de pensions de droit direct et de droit dérivé. Différentes réorganisations sont en cours et s’inscrivent dans la trajectoire ministérielle de relocalisation des services de l’État et concourent à l’objectif de revitalisation des territoires. Composé depuis 2011 de 17 CGR (12 métropolitains, 4 outre mer, 1 chargé du paiement des pensionnés résidant à l’étranger), le réseau a connu un premier resserrement au 1er janvier 2022 autour de 11 CGR. À compter du 1er janvier 2023, le réseau de paiement s’organise autour de cinq CGR et de trois antennes. Par ailleurs, les centres de services retraites (CSR) de Rennes et Bordeaux ont été regroupés à Laval. Depuis le 1er janvier 2022, ce CSR est ainsi devenu l’unique acteur compétent pour conduire la mission nationale d’accueil à distance, téléphonique et électronique, de la population des pensionnés de l’État.
 
@@ -902,7 +879,6 @@ INDICATEUR 2.1 : Dépenses de pensions civiles et militaires de retraites et all
 ##### écart entre la prévision et l'exécution
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -936,7 +912,6 @@ Ces coûts moyens sont issus des documents prévisionnels de gestion des emplois
 Source des données : Direction du budget / DGFiP - Service des retraites de l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Pensions civiles et militaires de retraite et allocations temporaires Objectifs et indicateurs de performance Programme n° 741 d'invalidité 33 -->
 
 #### INDICATEUR
 
@@ -971,7 +946,6 @@ Les résultats 2022 des indicateurs 1.1 et 1.2 ne sont pas disponibles à la dat
 La réalisation de l’année 2022 sera communiquée au sein du projet annuel de performance pour 2024.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Optimiser la prévision de dépenses et recettes des pensions
 
@@ -1002,7 +976,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 La prévision de dépense d’ATI a été correctement anticipée, à 136 M€ contre 135 M€ en prévision.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Pensions civiles et militaires de retraite et allocations temporaires Présentation des crédits et des dépenses fiscales Programme n° 741 d'invalidité 35 -->
 
 ## Présentation des crédits
 
@@ -1045,7 +1018,6 @@ La prévision de dépense d’ATI a été correctement anticipée, à 136 M€ 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1080,7 +1052,6 @@ La prévision de dépense d’ATI a été correctement anticipée, à 136 M€ 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Pensions civiles et militaires de retraite et allocations temporaires Présentation des crédits et des dépenses fiscales Programme n° 741 d'invalidité 37 -->
 
 <!-- tableau id=p037-t222 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1104,7 +1075,6 @@ La prévision de dépense d’ATI a été correctement anticipée, à 136 M€ 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1135,7 +1105,6 @@ La prévision de dépense d’ATI a été correctement anticipée, à 136 M€ 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 39 -->
 
 ## Justification au premier euro
 
@@ -1178,7 +1147,6 @@ L’amendement AN n° II-2351 a ouvert 102,80 M€ supplémentaires en T2 du p
 Par arrêté en date du 17 mars 2022 (NOR : CCPB2208448A), le programme 741 a bénéficié du report des crédits disponibles en fin d’année 2021 conformément aux dispositions du II de l’article 21 de la LOLF, applicables aux comptes d’affectation spéciale : « Les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante dans les conditions prévues aux II et IV de l’article 15, pour un montant qui ne peut excéder le solde du compte ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLR 2022 -->
 
 Contrairement aux programmes du budget général de l’État et aux budgets annexes, les reports de crédits de paiement disponibles du CAS Pensions ne sont pas soumis à la limitation des 3 % de la loi de finances initiale.
 
@@ -1187,7 +1155,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 a ouvert 1 233,53 M€ de crédits supplémentaires en T2 du programme 741 pour couvrir la revalorisation anticipée des pensions de +4 % au 1er juillet 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 41 -->
 
 <!-- tableau id=p041-t164 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1221,7 +1188,6 @@ La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 a ouv
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1281,7 +1247,6 @@ Les tableaux suivants détaillent les écarts entre prévision et réalisation r
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 43 -->
 
 Concernant la compensation démographique, le régime de la fonction publique de l’État est désormais bénéficiaire net pour le personnel civil, conformément à la prévision LFI. Les acomptes versés en 2022, fixés par l’arrêté du 16 décembre 2021 (NOR : SSAS2136492A) ainsi que l’établissement du montant du solde définitif 2021 (NOR : ECOS2237092A) ont donné lieu à une recette de 529,19 M€ sur 2022 au titre des personnels civils.
 
@@ -1308,7 +1273,6 @@ Les autres dépenses s’élèvent à 63,78 M€ et correspondent à des rembou
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p044-t188 pages=44 -->
 - **Titre** : ACTION 02 – Militaires relevant du code des pensions civiles et militaires de retraite
@@ -1366,7 +1330,6 @@ Les tableaux suivants détaillent les écarts entre prévision et réalisation r
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 45 -->
 
 Les dépenses de compensation démographique pour le personnel militaire (100 M€) sont inférieures de 6 M€ au montant inscrit en LFI. Comme pour les civils, le montant de la compensation démographique est connu en deux temps et toujours postérieurement à la préparation de la LFI. Le montant des acomptes 2022 a été fixé par l’arrêté du 16 décembre 2021 (NOR : SSAS2136492A) pour un montant de 100 M€ et celui du solde définitif pour 2021 a été fixé par l’arrêté du 22 décembre 2022 (NOR : ECOS2237092A) . La régularisation au titre de l’exercice 2021 a donné lieu à une recette pour le régime de 12 M€ au titre des personnels militaires, versée en fin d’année 2022.
 
@@ -1390,7 +1353,6 @@ Les autres dépenses de l’action 2 s’élèvent à 9 k€ et correspondent �
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p046-t161 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Allocations temporaires d'invalidité
@@ -1425,7 +1387,6 @@ Les autres dépenses correspondent aux intérêts moratoires et frais de justice
 # PROGRAMME 742 : Ouvriers des établissements industriels de l'État
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l'État Programme n° 742 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1458,7 +1419,6 @@ Les dépenses de pensions sur le FSPŒIE sont inférieures à la prévision (-13
 Ces écarts de prévision expliquent un montant total de prestations de droit direct supérieur de 29,6  M€ et de prestations de droit dérivé supérieur de 6 M€ au montant initialement prévu en PLF 2022 (1 869,5 M€) .
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Ouvriers des établissements industriels de l'État Bilan stratégique Programme n° 742 49 -->
 
 Sur le fonds Rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM), la dépense est inférieure de 0,5 M€ à la prévision indiquée par le service gestionnaire (53,2 M€ en exécuté contre 53,6 M€ en LFI). Cet écart s’explique par les moindres effectifs de bénéficiaires faisant diminuer les dépenses de rentes d’accidents du travail ainsi que les frais de gestion du fonds RATOCEM.
 
@@ -1487,7 +1447,6 @@ Le reste de l’écart s’explique par une augmentation de 0,4 M€ des recett
 ##### INDICATEUR 3.1 : Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1540,7 +1499,6 @@ Mode de calcul  : La rémunération de la CDC au titre de sa gestion correspond
 La maîtrise de cette dépense, sur la durée, est recherchée. Cette dépense est pour partie corrélée aux volumétries à traiter mais recouvre également les dépenses d’investissements, notamment informatiques. Elle intègre aussi des paramètres exogènes (taux d’inflation, taux de cotisation du personnel, revalorisation du point fonction publique et impact sur les cotisations employeur de l’accord relatif à la modernisation des parcours professionnels, des carrières et des rémunérations).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 51 -->
 
 L’indicateur est établi en droit constaté et n’inclut pas les charges financières du régime.
 
@@ -1567,14 +1525,12 @@ Les investissements informatiques sont facturés au régime dans le respect de l
 Le flux de demandes de contrôle de liquidations atteint 3279 à fin décembre 2022, soit une baisse de 18  % par rapport à 2021 (4010 demandes), cette dernière ayant été particulièrement marquée par un effet de report des demandes de 2020 (année exceptionnellement faible du fait du décalage des départs à la retraite compte tenu de la crise sanitaire).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les nouveaux retraités sont d’abord payés sous forme d’avances : en effet, le contrôle de la liquidation et la liquidation définitive de la pension par CDC étant impossible avant la transmission des dossiers par les ministères employeurs. Fin 2022, le stock de pensions versées sous avance est de 1355 dossiers, soit une hausse de 8  % par rapport à 2021 (1248 dossiers).
 
 La mise en œuvre du contrôle de liquidation dépend structurellement des dossiers communiqués par les ministères. La production du nombre de contrôles de liquidation pour 2022 ressort à 3 378 dossiers, en baisse de 8 % par rapport à 2021 (3652 dossiers).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 53 -->
 
 #### OBJECTIF 2 – Optimiser le taux de recouvrement
 
@@ -1603,7 +1559,6 @@ Les applications informatiques ne permettent pas d’isoler les montants recouvr
 La prévision retient généralement un taux de 90 % en raison de l’existence de certaines créances dont le recouvrement est incertain voire compromis en raison de l’insolvabilité de certains pensionnés ou de jugements défavorables au Fonds.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLR 2022 -->
 
 En 2022, les montants recouvrés s’élèvent à 437,6 k€ et sont en hausse par rapport à l’exercice précédent. La hausse est aussi notable en nombre de dossiers mis en recouvrement : 140 en 2022 contre 86 en 2021.
 
@@ -1647,14 +1602,12 @@ L’indicateur est établi en droit constaté.
 Les résultats de cet indicateur ne sont pas disponibles au moment de la production du rapport annuel de performances. Les montants définitifs de l’année 2022 sont en cours de calcul et seront disponibles courant mai. La réalisation de l’année 2022 sera communiquée lors de la production du PAP 2024.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 55 -->
 
 À date, toutefois, la prévision actualisée de l’écart entre la prévision de dépenses de pensions des ouvriers des établissements industriels de l’État du PAP et la prévision d’atterrissage, estimée à 1  904,8 M€, est légèrement supérieur à la prévision inscrite dans le PAP 2022 (1,9 %).
 
 Cet écart s’explique notamment par des montants moyens de pensions plus élevés qu’au moment de l’élaboration du PLF 2022 du fait principalement de la revalorisation anticipée de 4 % des pensions au 1er juillet 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1701,7 +1654,6 @@ Cet écart s’explique notamment par des montants moyens de pensions plus élev
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Ouvriers des établissements industriels de l'État Programme n° 742 57 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1740,7 +1692,6 @@ Cet écart s’explique notamment par des montants moyens de pensions plus élev
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p058-t152 pages=58 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1789,7 +1740,6 @@ Cet écart s’explique notamment par des montants moyens de pensions plus élev
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 59 -->
 
 ## Justification au premier euro
 
@@ -1832,14 +1782,12 @@ Cet écart s’explique notamment par des montants moyens de pensions plus élev
 Par arrêté en date du 17 mars 2022 (NOR CCPB2208448A), le programme 742 a bénéficié du report des crédits disponibles en fin d’année 2022 conformément aux dispositions du II de l’article 21 de la LOLF, applicables aux comptes d’affectation spéciale : « Les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante dans les conditions prévues aux II et IV de l’article 15, pour un montant qui ne peut excéder le solde du compte ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLR 2022 -->
 
 Contrairement aux programmes du budget général de l’État et aux budgets annexes, les reports de crédits de paiement disponibles du CAS Pensions ne sont pas soumis à la limitation des 3 % de la loi de finances initiale. Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 82,7  M€ dont 81,5 M€ pour le titre 2.
 
 La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 a ouvert 44,2 M€ de crédits supplémentaires en T2 du programme 742 pour couvrir la revalorisation anticipée des pensions de +4 % au 1er juillet 2022.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 61 -->
 
 <!-- tableau id=p061-t164 pages=61 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1873,7 +1821,6 @@ La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 a ouv
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1912,7 +1859,6 @@ La revalorisation anticipée de 4 % des pensions au 1er juillet 2022 explique e
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 63 -->
 
 <!-- tableau id=p063-t175 pages=63 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1951,7 +1897,6 @@ Les dépenses de fonctionnement de cette action regroupent en 2022 les frais d�
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLR 2022 -->
 
 Les crédits consommés au titre de cette action correspondent notamment aux dépenses dévolues à la gestion administrative du FSPŒIE et engagées par la Caisse des dépôts et consignations. Ces dépenses sont pour partie corrélées aux volumétries à traiter mais recouvrent également des dépenses d’investissements notamment informatiques. Les frais de gestion du régime en 2022 s’élèvent à 6,3 M€ (contre 6,5 M€ prévus en LFI).
 
@@ -1991,7 +1936,6 @@ Les dépenses de titre 3 visent les coûts de gestion du fonds RATOCEM par la Ca
 # PROGRAMME 743 : Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2028,7 +1972,6 @@ Ce programme fait intervenir plusieurs gestionnaires et comptables :
 - l’Association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations surcomplémentaires de retraite versées à certains anciens agents de l’ORTF non-journalistes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Bilan stratégique Programme n° 743 67 -->
 
 ##### Structuration en actions
 
@@ -2041,7 +1984,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 La dépense du programme est en diminution tendancielle en raison de la baisse des effectifs des populations bénéficiaires. En 2022, elle baisse de 4 % par rapport à 2021, soit -63,2 M€. La dépense s’est établie à -6,3 M€ en dessous de la prévision faite en LFI. Cet écart provient d’une difficulté récurrente à prévoir la mortalité des bénéficiaires des dépenses de pensions militaires d’invalidité et de retraite du combattant qui représentent 98 % des dépenses du programme.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -2074,7 +2016,6 @@ La dépense du programme est en diminution tendancielle en raison de la baisse d
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Présentation des crédits et des dépenses fiscales Programme n° 743 69 -->
 
 <!-- tableau id=p069-t164 pages=69 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -2128,7 +2069,6 @@ La dépense du programme est en diminution tendancielle en raison de la baisse d
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p070-t164 pages=70 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -2173,7 +2113,6 @@ La dépense du programme est en diminution tendancielle en raison de la baisse d
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Présentation des crédits et des dépenses fiscales Programme n° 743 71 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2195,7 +2134,6 @@ La dépense du programme est en diminution tendancielle en raison de la baisse d
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -2244,7 +2182,6 @@ Les seules dépenses du programme 743 imputées en titre 2 concernent les pensio
 L’écart de +20,67 M€ entre le projet de loi de finances et la loi de finances initiale correspond aux amendements n° II-2437, pour +2,17 M€, et n° 922, pour +18,50 M€, présentés par le Gouvernement lors de la discussion à l’Assemblée nationale. Ces amendements ont doublé l’allocation de reconnaissance des anciens membres des formations supplétives en Algérie ainsi que l’allocation viagère au profit de leurs conjoints ou ex-conjoints survivants.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 73 -->
 
 Les crédits supplémentaires ont été ouverts au titre de l’action 4 Allocations de reconnaissance des anciens supplétifs du programme.
 
@@ -2255,7 +2192,6 @@ Par arrêté en date du 17 mars 2022 (NOR : CCPB2208448A), le programme 743 a b
 Contrairement aux programmes du budget général de l’État et aux budgets annexes, les reports de crédits de paiement disponibles du CAS Pensions ne sont pas soumis à la limitation des 3 % de la loi de finances initiale. Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 81,22 M€ dont 3,55 M€ pour le titre 2.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p074-t164 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2289,7 +2225,6 @@ Contrairement aux programmes du budget général de l’État et aux budgets ann
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 75 -->
 
 ### Justification par action
 
@@ -2325,7 +2260,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 - pour les traitements de la Légion d’honneur et de la médaille militaire : au programme n° 129 du budget général « Coordination du travail gouvernemental », relevant de la mission « Direction de l’action du Gouvernement ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p076-t161 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Réparation
@@ -2368,7 +2302,6 @@ Des données statistiques détaillées sur les effectifs et les pensions versée
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 77 -->
 
 <!-- tableau id=p077-t175 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2408,7 +2341,6 @@ Des données statistiques détaillées sur les effectifs et les pensions versée
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2022 -->
 
 Les dépenses au titre des allocations de reconnaissance des anciens supplétifs, versées aux anciens harkis et membres des formations supplétives d’Algérie, sont consommées tant en AE qu’en CP sur le titre 6 (dépenses d’intervention).
 
@@ -2446,7 +2378,6 @@ Les dépenses d’intervention correspondent strictement aux pensions des ancien
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 198 « Régimes sociaux et de retraite des transports terrestres » relevant de la mission interministérielle « Régimes sociaux et de retraite ».
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 79 -->
 
 <!-- tableau id=p079-t161 pages=79 -->
 - **Titre** : ACTION 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
@@ -2485,7 +2416,6 @@ La justification des crédits consommés relatifs à la présente action est dé
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p080-t152 pages=80 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

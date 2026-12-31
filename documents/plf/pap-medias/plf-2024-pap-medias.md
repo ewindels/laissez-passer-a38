@@ -125,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Médias, livre et industries culturelles
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -144,7 +143,6 @@ Les aides au pluralisme visent à garantir la diversité des médias, essentiell
 Par ailleurs, l’accès de nos concitoyens à une presse pluraliste sur l’ensemble du territoire et dans de bonnes conditions constitue un enjeu démocratique de premier plan. Aussi, les aides au transport et à la diffusion permettent de réduire le prix de vente final des publications et favorisent la plus large diffusion des titres. Elles assurent le maintien d’un réseau efficace de distribution notamment via l’aide à la distribution (27,9 M€), l’aide à la modernisation des diffuseurs de presse (6 M€) et la nouvelle aide à l’exemplaire posté et porté : issue d’une vaste concertation avec l’ensemble des acteurs de la filière, cette dernière sera dotée en 2024 de 35,1 M€ pour l’aide aux titres de presse portés (stable par rapport à 2023) et 68,2 M€ pour l’aide aux titres de presse postés (-4 M€ par rapport à 2023 du fait de la dynamique propre de cette aide).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Médias, livre et industries culturelles Mission 9 -->
 
 Le soutien de l’État vise également à renforcer la modernisation et l’investissement au sein de la filière afin de répondre aux nouveaux défis de la transition numérique et écologique. Ainsi, le fonds stratégique pour le développement de la presse (17,3 M€ en AE et 16,3 M€ en CP) voit son budget augmenter de +0,8 M€ afin de renforcer sa capacité d’intervention pour accompagner ces transitions.
 
@@ -161,7 +159,6 @@ Le ministère de la culture est en outre pleinement engagé en faveur de la lect
 Dans le secteur de la musique enregistrée, la politique de l’État a été renforcée à partir de 2020 avec la création du Centre national de la musique (CNM) et la montée en puissance de son financement public (+20 M€ de crédits budgétaires sur trois ans). A cette rationalisation et amplification du soutien public à l’industrie musicale s’ajoute le renforcement du crédit d’impôt en faveur de la production phonographique en 2021, et la création d’un nouveau crédit d’impôt en faveur de l’édition musicale en 2022, dont l’instruction est confiée à l’établissement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission Présentation stratégique de la mission PLF 2024 -->
 
 Toutefois, les mutations profondes qui affectent le secteur depuis les années 2000, et que la crise sanitaire a contribué à accélérer, conduisent à questionner le niveau et les perspectives du soutien public qui lui est accordé.
 
@@ -191,7 +188,6 @@ Le Fonds de soutien à l’expression radiophonique (FSER) a par ailleurs été 
 Lancée fin 2023, la stratégie pour la lecture dans les territoires doit permettre : de renforcer l’offre de services des médiathèques des territoires ruraux et des petites villes, en s’appuyant sur les bibliothèques départementales ; d’amplifier la dynamique des extensions d’ouverture des bibliothèques (objectif de 1 000 projets à l’horizon 2027), le soir et le dimanche, pendant les congés scolaires, dans les quartiers prioritaires notamment ; d’aider les collectivités des Outre-mer à recruter et à former des cadres des bibliothèques, pour y développer d’ambitieuses politiques de lecture publique. Au-delà de ces actions directement adressées au réseau des bibliothèques, la priorité sera également donnée aux dispositifs de soutien à la lecture des jeunes publics dans les territoires. Le succès rencontré par les offres liées au livre au sein du pass Culture est un encouragement à cet égard. Le PLF 2024 augmentera enfin les moyens mobilisés en région pour l’éducation artistique et culturelle (+2,9 M€), qu’il s’agisse de faire découvrir le livre aux tout petits (dispositif « Premières pages » : +350 k€), de réunir autour de la lecture enfants et parents de milieux défavorisés (dispositif « Des livres à soi », porté par le Centre de promotion du livre jeunesse : +350 k€), de renforcer la place de la lecture dans les activités des centres de loisirs (création d’une nouvelle aide, pour un total de 1,2 M€), en soutenant les projets des collectivités qui feront travailler ensemble bibliothèques et accueils de loisirs, ou de faire découvrir les métiers du livre, en librairie, aux collégiens et lycéens (dispositif « Jeunes en librairie » renforcé, passant d’environ 0,5 M€ à 1,5 M€). L’action du Centre national du livre sera également amplifiée (+0,7 M€) pour développer la lecture en prison, à l’hôpital et dans les EHPAD, multiplier les résidences d’auteurs auprès des jeunes dans les écoles et renforcer les manifestations nationales dédiées à la lecture.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Médias, livre et industries culturelles Mission 11 -->
 
 Le ministère de la culture lance par ailleurs un ambitieux plan national de numérisation de la presse ancienne. L’objectif est de porter, en cinq ans (2024-2028), de 40 à 60 millions le nombre de pages de presse numérisées par la Bibliothèque nationale de France (BnF) et par les collectivités territoriales (bibliothèques municipales, services d’archives). Ce projet s’inscrit dans le cadre de la préparation du Conservatoire national de la presse que construit la BnF dans son futur centre d’Amiens. Le plan national de numérisation concernera au premier chef l’achèvement de la numérisation de la collection de référence de 2 800 titres de presse ancienne constituée par la BnF, mais aussi, de manière coordonnée, la numérisation de la presse locale conservée en région. La consultation de ces titres numérisés sera gratuite sur la bibliothèque numérique Gallica de la BnF et sur les sites Internet des établissements partenaires. Le PLF 2024 affecte un premier financement de 4,7 M€ à cette ambition patrimoniale majeure.
 
@@ -210,7 +206,6 @@ Le volet Culture du plan France 2030, dédié à la production des contenus cult
 - Une stratégie d’accélération des industries culturelles et créatives, dotée de 400 M€ qui, via des appels à candidatures publics, sélectionne et soutient des projets d’innovation : solutions de billetteries, numérisation du patrimoine et de l’architecture, technologies immersives et de diffusion audiovisuelles dédiées au spectacle vivant, solutions d’accélération de la transition écologique, formation des talents de demain, accompagnement des entreprises innovantes à l’international, etc.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission Présentation stratégique de la mission PLF 2024 -->
 
 - Une stratégie de développement des studios de tournage et de production numérique pour les filières de l’image (animation, VFX, jeu vidéo), dotée de 350 M€, qui, via l’appel à projets « la grande fabrique de l’image », piloté par le CNC, a permis de sélectionner 68 lauréats. Les projets soutenus permettront d’assurer le développement de grands studios de tournage, la montée en puissance de studios de production numérique et d’organismes de formation, afin de développer les compétences nécessaires aux métiers de l’image.
 
@@ -248,7 +243,6 @@ Deux ans après le lancement des premiers dispositifs, plus de 25 appels à cand
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Médias, livre et industries culturelles Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -280,7 +274,6 @@ Deux ans après le lancement des premiers dispositifs, plus de 25 appels à cand
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -322,7 +315,6 @@ Deux ans après le lancement des premiers dispositifs, plus de 25 appels à cand
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Médias, livre et industries culturelles Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -358,7 +350,6 @@ Deux ans après le lancement des premiers dispositifs, plus de 25 appels à cand
 ##### MINISTRE CONCERNÉE : RIMA ABDUL-MALAK, MINISTRE DE LA CULTURE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse et médias Programme n° 180 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -383,7 +374,6 @@ Ces efforts seront poursuivis en 2024, dans le cadre des dispositifs pérennes i
 Les aides au pluralisme visent à garantir la diversité des médias, essentielle à un paysage médiatique libre et indépendant, constitué d’opinions et d’idées diverses ; elles ont pour but de compléter les ressources des titres de presse qui ne disposent pas de recettes publicitaires suffisantes.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Presse et médias Programme n° 180 19 -->
 
 Par ailleurs, l’accès de nos concitoyens à une presse pluraliste sur l’ensemble du territoire et dans de bonnes conditions constitue un enjeu démocratique de premier plan. Aussi, les aides au transport et à la diffusion permettent de réduire le prix de vente final des publications et favorisent la plus large diffusion des titres. Elles assurent le maintien d’un réseau efficace de distribution notamment via l’aide à la distribution (27,9 M€), l’aide à la modernisation des diffuseurs de presse (6 M€) et la nouvelle aide à l’exemplaire posté et porté : issue d’une vaste concertation avec l’ensemble des acteurs de la filière, cette dernière sera dotée en 2024 de 35,1 M€ pour l’aide aux titres de presse portés (stable par rapport à 2023) et 68,2 M€ pour l’aide aux titres de presse postés (-4 M€ par rapport à 2023 du fait de la dynamique propre de cette aide).
 
@@ -400,7 +390,6 @@ Outre l’existence de tarifs postaux spécifiques et bonifiés, les aides indir
 D’autres dépenses fiscales et sociales concourent par ailleurs au soutien du secteur de la presse, telles que l’exonération de contribution économique territoriale, l’exonération d’impôt sur le revenu de l’allocation pour frais d’emploi des journalistes, ou diverses exonérations de charges sociales.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 Présentation stratégique PLF 2024 -->
 
 Complémentaires de la presse écrite et des autres médias professionnels, les médias de proximité (publications, sites de presse en ligne, webtélés, webradios, etc.) non professionnels, citoyens et participatifs, contribuent de manière croissante à la vitalité du débat démocratique, en donnant la parole aux habitants des territoires, urbains et ruraux, et en favorisant son partage dans l’espace public. Le ministère de la Culture a décidé d’engager une politique volontariste et durable en leur faveur. La dotation du fonds de soutien aux médias d’information sociale de proximité inscrite au PLF 2024 est stable par rapport à la LFI 2023 (1,8 M€).
 
@@ -435,7 +424,6 @@ Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’interm�
 ##### INDICATEUR 4.1 : Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Presse et médias Programme n° 180 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -477,7 +465,6 @@ Sources des données : AFP
 Concernant le sous-indicateur « Croissance du chiffre d’affaires vidéo », retraité des effets de change, la croissance de la vidéo estimée en 2023 par rapport à 2022 devrait être de +0,1 % et atteindre 26,1 M€. L’année 2022 a bénéficié d’une écriture comptable de reprise de provision qui a généré une surperformance. Celle-ci n’est pas reconductible en 2023 ce qui explique la croissance modérée. Cependant, la vidéo reste au cœur de la stratégie de développement de l’Agence. Elle a bénéficié de la mise en place fin 2017 de nouvelles régies de vidéo live à Hong Kong et Washington afin de couvrir tous les fuseaux horaires, de l’augmentation des effectifs de la régie de Paris et de la diffusion de la vidéo live par Internet. Elle devrait continuer à progresser dans le futur, en raison notamment de l’accroissement des moyens et des investissements de l’Agence dans ce domaine.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLF 2024 -->
 
 À taux de change similaires, le chiffre d’affaires du groupe hors France et hors Europe devrait être en déclin de -3,3 % par rapport à 2022, passant de 69,8 M€ en 2022 à 67,5 M€ en 2023 (aux taux de change moyens à fin juin 2023). Cette décroissance est concentrée exclusivement sur la filiale Factstory (-26,7 %) qui avait conquis, en 2022, et pour une année seulement, un très gros client digital (plus de 2 M€). Les régions Amérique Latine, Moyen-Orient et Asie sont en croissance de respectivement +6,1 %, +2,3 % et +0,6 % grâce au développement de la vérification digitale et aux bons résultats de la vidéo. Les régions Afrique et Amérique du nord finiraient l’année en recul de respectivement -3,5 % et -0,2 %.
 
@@ -512,7 +499,6 @@ Les cibles pour les années 2024 et suivantes ne sont à ce jour pas définies, 
 Cet objectif est décliné à travers un indicateur qui vise, d’une part à mesurer l’impact des aides sur les titres de presse d’information politique et générale à travers l’évolution de leur diffusion et, d’autre part, à comparer cette évolution avec le développement de la consultation des sites d’actualité et d’information généraliste.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Presse et médias Programme n° 180 23 -->
 
 #### INDICATEUR mission
 
@@ -544,7 +530,6 @@ Le sous-indicateur 2.1.2 quantifie l’évolution du nombre de visites des sites
 Ces dernières années, une progression croissante de la fréquentation des services de presse en ligne était observée avec une très forte hausse en 2020, liée au contexte sanitaire. Après une baisse en 2021, la fréquentation des sites d’actualité et d’information généraliste a augmenté de +5,2 % entre 2021 et 2022 (ne retrouvant pas son niveau de fréquentation de 2020 - 3,4 %). Cette hausse s’explique par une très forte actualité en 2022 (guerre en Ukraine, élection présidentielle, …).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 3 – Améliorer le ciblage et l'efficacité des dispositifs d'aide
 
@@ -591,7 +576,6 @@ L’évolution des cibles répond à trois facteurs : une correction du champ d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Presse et médias Programme n° 180 25 -->
 
 Précisions méthodologiques
 
@@ -630,7 +614,6 @@ L’indicateur mesure la part que représentent les aides attribuées aux titres
 En 2022, 98 % des aides directes ont ainsi profité aux titres d’information politique et générale, ce qui correspond entièrement à l’objectif fixé pour 2022. La prévision est sensiblement la même pour 2023 et les années suivantes. Cette proportion s’explique par le fait que la plupart des aides du programme 180 sont exclusivement destinées aux titres IPG, à l’exception d’un faible volet du FSDP et du FSEIP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 4 – Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
@@ -659,7 +642,6 @@ La subvention sélective est conçue comme un outil incitatif, spécialement dé
 Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l’aide (plus de 700) à développer leurs ressources propres pour les rendre moins dépendantes des subventions publiques attribuées par le FSER. L’indicateur retenu rend compte des efforts effectués par les radios pour diversifier leurs ressources propres, entendues ici comme l’ensemble des ressources autres que celles provenant du FSER. Symétriquement, il permet de prendre la mesure de l’importance de l’aide versée aux radios associatives.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Presse et médias Programme n° 180 27 -->
 
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
@@ -688,7 +670,6 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 Le renforcement de la dotation du FSER en 2023 et en PLF 2024 (35,7 M€) devrait permettre de maintenir cette cible malgré l’augmentation constante du nombre de radios bénéficiaires et la mise en place, depuis 2023, d’un accompagnement supplémentaire pour les radios diffusant à la fois en FM et en DAB+.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -733,7 +714,6 @@ Le renforcement de la dotation du FSER en 2023 et en PLF 2024 (35,7 M€) devra
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 29 -->
 
 <!-- tableau id=p029-t227 pages=29 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -775,7 +755,6 @@ Le renforcement de la dotation du FSER en 2023 et en PLF 2024 (35,7 M€) devra
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -807,7 +786,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 31 -->
 
 <!-- tableau id=p031-t298 pages=31 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -831,7 +809,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p032-t179 pages=32 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -845,7 +822,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 33 -->
 
 ## Justification au premier euro
 
@@ -865,7 +841,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -905,7 +880,6 @@ S’agissant des aides à la presse, l’écart entre la consommation d’AE et 
 En effet, dans le cadre du FSDP, les subventions accordées et engagées au titre de ces aides ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes attestant de la réalisation des investissements aidés. Les opérations de paiement s’étendent donc sur plusieurs mois, voire plusieurs années, en fonction du rythme d’investissement des entreprises.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 35 -->
 
 Concernant le FSEIP, les versements sont effectués en deux fois (bourses d’émergence, programmes d’incubation) ou trois fois (programmes de recherche et développement), après remise d’un rapport d’étape par les bénéficiaires, ce qui peut aboutir à des paiements sur plusieurs années.
 
@@ -922,7 +896,6 @@ Le montant des CP 2024 demandés sur AE antérieures à 2024 (13 M€) corresp
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -967,7 +940,6 @@ Le montant total présenté dans le projet de loi de finances initiale pour 2024
 Cette action regroupe les crédits du programme consacrés aux aides directes à la presse écrite. Elle vise à favoriser l’information du citoyen et à conforter les conditions du pluralisme du débat démocratique, auquel la presse écrite apporte une contribution essentielle. Par ailleurs, l’action soutient la modernisation du secteur et la distribution de la presse. Compte tenu des évolutions de périmètre intervenues ces dernières années, les aides à la presse sont désormais quasi intégralement ciblées sur la presse d’information politique et générale (IPG).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 37 -->
 
 Les « aides à la diffusion » regroupent : d’une part, la nouvelle aide à l’exemplaire pour les titres de presse postés ou portés dont bénéficient les exemplaires postés depuis le 1er janvier 2023 et portés depuis le 1er janvier 2022 et, d’autre part, la compensation à la Sécurité sociale de l’exonération de charges patronales pour les vendeurs-colporteurs et porteurs de presse.
 
@@ -990,7 +962,6 @@ Le dispositif vise à encourager le transfert d’exemplaires actuellement post�
 L’aide à l’exemplaire pour les titres de presse postés est la contrepartie de la suppression du « ciblage postal » qui garantissait aux titres relevant des catégories IPG d’une périodicité au maximum hebdomadaire et QFRP/QFRA[1] une tarification favorable, correspondant en moyenne à la moitié du tarif de service public applicable à la généralité de la presse pour la même gamme d’urgence (« tarif CPPAP urgent »).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 ##### Les critères d’éligibilité et le barème
 
@@ -1021,7 +992,6 @@ L’aide à l’exemplaire pour les titres de presse portés est gérée dans de
 Le coût de l’aide en 2024 est estimé à 32,7 M€ au titre des exemplaires portés en 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 39 -->
 
 ##### L’aide temporaire aux réseaux de portage (2,4 M€)
 
@@ -1052,7 +1022,6 @@ L’exonération de cotisations patronales représente pour 2024 un taux de 20,9
 L’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires vise à soutenir, d’une part, les titres qui bénéficient structurellement de recettes publicitaires faibles compte tenu de leur positionnement éditorial et, d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 L’aide est attribuée sous enveloppe. Les règles régissant le fonds sont fixées par le décret n° 86-616 du 12 mars 1986. Ce décret a été modifié en particulier par le décret n° 2015-1440 du 6 novembre 2015 qui a étendu l’aide, jusque-là réservée aux quotidiens, à toutes les publications sans distinction de périodicité (hebdomadaires, bimensuels, mensuels, bimestriels et trimestriels).
 
@@ -1086,7 +1055,6 @@ Le dispositif est divisé en 2 sections. La répartition des crédits entre les 
 L’aide attribuée au titre de la 1re section bénéficie aux publications répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et, enfin, au pourcentage de recettes de publicité dans leurs recettes totales (moins de 25 %). Une règle de plafond a été introduite à la demande de la Commission européenne : le montant de l’aide attribuée à une entreprise éditrice ne peut dépasser 30 % des charges d’exploitation de l’exercice correspondant à l’année de l’attribution de l’aide.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 41 -->
 
 L’aide attribuée au titre de la 2e section bénéficie à des publications qui ont perçu une aide au titre de la première section pendant au moins trois années, mais ne peuvent plus en bénéficier du fait de leurs recettes publicitaires et dont les recettes de publicité représentent moins de 35 % des recettes totales de l’entreprise. Aucun titre n’en bénéficie actuellement.
 
@@ -1125,7 +1093,6 @@ Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,40 M€ e
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 ##### Sous-action 4 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
 
@@ -1159,7 +1126,6 @@ Le décret n° 2014-659 du 23 juin 2014 portant réforme des aides à la presse
 L’aide au pluralisme des titres ultramarins est un dispositif créé en LFI 2021 et régit par le décret 2021-1067 du 10 août 2021. Elle est reconduite depuis, avec une dotation annuelle de 2 M€. Elle permet de répondre à la situation particulière de la presse ultramarine et concerne les entreprises de presse écrite imprimée ou bi-médias des collectivités de l’article 73 de la Constitution, de Saint-Martin, de Nouvelle-Calédonie et de la Polynésie française. Elle vise exclusivement les publications papier et bi-médias payantes d’information politique et générale (IPG) de toute périodicité.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 43 -->
 
 L’aide est divisée en deux sections :
 
@@ -1192,7 +1158,6 @@ Enfin, les entreprises de presse tout en ligne dont la création remonte à moin
 En 2022, l’aide a bénéficié à 52 titres, dont 26 payants ou mixtes et 26 gratuits. 22 titres ont bénéficié de la bonification et 10 ont perçu un complément financier.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p044-t118 pages=44 -->
 |  | Nombre de bénéficiaires en 2022 | Aide versée en 2022 | Montant moyen de l’aide en 2022 |
@@ -1222,7 +1187,6 @@ Par ailleurs, le ministre de l’économie, des finances et de la souveraineté 
 La 2e section de l’aide à la distribution de la presse, qui sera dotée de 0,85 M€ en 2024 comme en 2023, correspond à l’aide à la distribution de la presse d’information politique et générale d’une périodicité au maximum hebdomadaire française à l’étranger. Elle a pour objet d’encourager la réduction du coût de transport à l’étranger des titres diffusés par vente au numéro. Afin de renforcer son impact, cette section est prioritairement ciblée sur des zones géographiques déterminées par le directeur général des médias et des industries culturelles (Afrique sub-saharienne, Europe hors UE et Maghreb) et ne concerne désormais que la seule presse d’information politique et générale.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 45 -->
 
 ##### Sous-action 11 : Aide à la modernisation des diffuseurs de presse (6 M€)
 
@@ -1249,7 +1213,6 @@ Le fonds se compose de trois dispositifs d’intervention :
 - l’attribution de bourses pour les entreprises de presse émergente d’un montant pouvant atteindre 50 000 € dans le but de soutenir le lancement d’entreprises de presse, notamment en direction de jeunes médias qui ne disposent pas encore d’un agrément accordé par la Commission paritaire des publications et agences de presse (CPPAP), afin de bénéficier d’un accompagnement financier et d’un suivi administratif leur offrant les moyens de faire face à leurs premières dépenses et de développer leur concept éditorial et leur plan d’affaires. Ce dispositif est également ouvert aux médias émergents disposant d’un numéro de CPPAP ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 - le lancement d’appels à projets pour des programmes d’incubation, dédiés aux incubateurs, visant à renforcer le dynamisme et l’attractivité de l’entrepreneuriat de presse. Ces programmes d’incubation sont très attentifs aux moyens d’hébergement, mais aussi de conseil et de formation aux entrepreneurs dans les médias, entendus au sens le plus large (titres de presse papier, sites de presse en ligne, mais aussi radios, télévisions, webradios, webtélés, solutions pour les médias…) ;
 
@@ -1285,7 +1248,6 @@ Les médias d’information sociale de proximité, citoyens et participatifs, co
 [^1]: [1] Au sens du décret n° 86-616 du 12 mars 1986 pour les premiers et du décret n° 89-528 du 28 juillet 1989 pour les seconds.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 47 -->
 
 Pour toutes ces raisons, le ministère de la Culture a décidé d’engager une politique volontariste et durable en faveur des médias de proximité qui œuvrent sur les territoires et ne sont pas couverts par les dispositifs de soutien existants, à destination de la presse en particulier (ces derniers étant conçus pour des titres édités à titre professionnel).
 
@@ -1320,7 +1282,6 @@ L’action « Soutien à l’expression radiophonique locale » couvre le fina
 Ces radios occupent une place particulière dans le paysage médiatique français : présentes sur l’ensemble du territoire, dans l’hexagone comme en outre-mer et en particulier dans les quartiers de la politique de la ville et dans les zones rurales, elles contribuent, souvent de façon décisive, à la vitalité des territoires et au renforcement du lien social. Elles interviennent en effet comme un élément unificateur, animant la vie locale et réservant une large part de leur programmation à des cultures minoritaires, aux nouveaux talents artistiques ou encore à des campagnes d’intérêt général. Elles remplissent également des missions d’intégration et de formation et emploient près de 2 000 personnes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 Depuis le 28 février 2007, l’aide publique aux radios locales associatives est régie par le décret n° 2006-1067 du 25 août 2006 pris en application de l’article 80 de la loi du 30 septembre 1986 modifiée, relative à la liberté de communication. Ce décret a été modifié par le décret n° 2014-1235 du 22 octobre 2014 afin de renforcer la sélectivité des aides selon des critères objectifs. Dans le but de soutenir le secteur radiophonique local associatif, quatre types de subventions sont attribués, trois subventions à caractère automatique (subvention d’installation, subvention d’équipement et subvention d’exploitation) et une subvention à caractère sélectif (subvention sélective à l’action radiophonique) :
 
@@ -1343,7 +1304,6 @@ Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’étu
 Enfin, la réforme du décret régissant le FSER, effective depuis le début de l’année 2015, ouvre la possibilité d’organiser, aux frais de l’administration, des contrôles sur pièces ou sur place destinés à vérifier le respect par les radios demandeuses des dispositions régissant le FSER. Les frais afférents à ces contrôles sont également pris en charge sur les crédits de fonctionnement du FSER.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Presse et médias Programme n° 180 49 -->
 
 ##### DÉPENSES D’INTERVENTION (35 561 645 EN AE ET EN CP)
 
@@ -1375,7 +1335,6 @@ Pour 2024, le montant des crédits alloués à l’action « Soutien à l’exp
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse et médias Programme n° 180 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,4 %)
 
@@ -1409,7 +1368,6 @@ Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Int
 ##### MINISTRE CONCERNÉE : RIMA ABDUL-MALAK, MINISTRE DE LA CULTURE
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Livre et industries culturelles Programme n° 334 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1430,7 +1388,6 @@ Si la lecture publique est d’abord une compétence décentralisée, elle bén�
 L’État joue en outre un rôle moteur en matière d’expérimentation et d’innovation dans les pratiques de lecture. Cette politique passe soit par des opérations nationales sur les objectifs prioritaires que constituent l’éducation artistique et culturelle ou l’éducation aux médias et à l’information, soit par un soutien aux associations qui développent des actions en direction de certains publics, en particulier les plus éloignés de la lecture (publics empêchés notamment). En la matière, la Bibliothèque publique d’information (Bpi), établissement public de référence, joue un rôle de laboratoire au service de toutes les bibliothèques, en expérimentant certaines pratiques pour élargir et diversifier les publics qui la fréquentent.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Livre et industries culturelles Programme n° 334 53 -->
 
 L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France (BnF) ou bien dans des bibliothèques relevant de collectivités territoriales. L’État soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF, dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques. Le lancement d’un plan national de numérisation de la presse ancienne conservée à la BnF et en régions marquera une étape importante en 2024.
 
@@ -1461,7 +1418,6 @@ Dans ce contexte, l’année 2024 sera principalement marquée dans le domaine d
 - la pleine effectivité de la loi n° 2021-1901 visant à conforter l’économie du livre et à favoriser l’équité et la confiance entre ses acteurs, à travers l’entrée en vigueur de ses derniers textes d’application, dont un certain nombre de dispositions auront un caractère structurant pour le secteur (relations entre auteurs et éditeurs, modernisation du dépôt légal...).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Livre et industries culturelles Programme n° 334 Présentation stratégique PLF 2024 -->
 
 Dans le secteur de la musique enregistrée, le Centre national de la musique (CNM) a mis en œuvre dès ses premières semaines d’existence des mesures de soutien d’urgence à la filière musicale, très fortement impactée par la crise sanitaire. Il a ainsi démontré son rôle stratégique pour l’ensemble du secteur. Il a pour cela bénéficié de moyens exceptionnels de 2020 à 2022 (crédits de soutien d’urgence ou sur le plan de relance).
 
@@ -1486,7 +1442,6 @@ Ces actions en direction des industries culturelles seront par ailleurs complét
 ##### INDICATEUR 2.2 : Part de marché des librairies indépendantes
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 55 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1529,7 +1484,6 @@ Sources de données :
 -2e ligne : compteur d’entrées et de sorties du Centre national d’art et de culture Georges Pompidou.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLF 2024 -->
 
 -3e ligne : rapports annuels des bibliothèques municipales traités dans la base de données du service du livre et de la lecture du ministère de la culture.
 
@@ -1562,7 +1516,6 @@ Précisions méthodologiques
 L’indicateur comptabilise le nombre de monographies présentes à 100 % dans la bibliothèque numérique Gallica et dans Gallica intramuros au 31 décembre de chaque année. S’il exclut les monographies simplement référencées dans Gallica sans accès direct et complet au texte (documents des éditeurs et documents moissonnés des bibliothèques partenaires), il tient compte de la diversification des modes d’enrichissement de l’offre documentaire accessible à 100 % (marchés de numérisation de la BnF financés par le CNL, production interne de la BnF sur fonds propres, programme de numérisation des indisponibles, programmes partenariaux conduits par la filiale BnF-Partenariats). L’indicateur ne tient pas compte des nombreuses autres catégories de documents présents sur Gallica : la presse, les manuscrits, les vidéos, les objets, les partitions.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 57 -->
 
 Sources des données : Système d’information de la BnF
 
@@ -1594,7 +1547,6 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -1635,7 +1587,6 @@ Sources des données :
 - Baromètre « Achats de livres Kantar Sofres », enquête sur panel représentatif de 3 000 individus de 15 ans et plus, interrogé trimestriellement par voie postale sur le cumul de leurs achats de livres. La ventilation par circuits porte sur les achats de livres imprimés neufs.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 59 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1648,7 +1599,6 @@ En 2024, la part de marché des librairies indépendantes pourrait connaître un
 - La régulation des frais de livraison doit entrer en vigueur en octobre 2023 ; parmi les effets anticipés, elle pourrait inciter les clients en ligne à préférer désormais l’achat en magasin, notamment en librairie, plutôt que l’achat en ligne livré à domicile.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1681,7 +1631,6 @@ En 2024, la part de marché des librairies indépendantes pourrait connaître un
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Livre et industries culturelles Programme n° 334 61 -->
 
 <!-- tableau id=p061-t227 pages=61 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1707,7 +1656,6 @@ En 2024, la part de marché des librairies indépendantes pourrait connaître un
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p062-t225 pages=62 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1737,7 +1685,6 @@ En 2024, la part de marché des librairies indépendantes pourrait connaître un
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Livre et industries culturelles Programme n° 334 63 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1770,10 +1717,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 65 -->
 
 ## Justification au premier euro
 
@@ -1804,7 +1749,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1832,7 +1776,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 67 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1878,7 +1821,6 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2023, so
 Ce montant sera couvert en CP 2024 à hauteur de 8,2 M€, en CP 2025 à hauteur de 11,5 M€, en CP 2026 à hauteur de 10,5 M€ et en CP au-delà de 2026 à hauteur de 22,9 M€. Les CP 2024 demandés sur AE nouvelles s’établissent ainsi à 351,1 M€ sur un montant total de CP de 359,3 M€.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p068-t154 pages=68 -->
 - **Titre** : L’estimation des CP pour 2024, 2025, 2026 et au-delà de 2026 sur AE antérieures en 2024 se décompose comme suit :
@@ -1903,7 +1845,6 @@ Ce montant sera couvert en CP 2024 à hauteur de 8,2 M€, en CP 2025 à hauteu
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 69 -->
 
 ### Justification par action
 
@@ -1945,7 +1886,6 @@ Par ailleurs, la BnF a conclu depuis janvier 2013, via sa filiale BnF-Partenaria
 En ce qui concerne les collections d’État conservées dans les bibliothèques territoriales (plus de 30 millions de documents), l’action du ministère de la Culture se concentre sur le soutien à l’enrichissement et à la valorisation des collections, le développement des plans d’urgence pour les collections patrimoniales et l’achèvement d’ici
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 2025 du signalement des manuscrits et des livres anciens. Cet effort mobilise environ 5 M€ par an (crédits de coopération BnF compris), ainsi que le réseau d’une centaine de conservateurs d’État des bibliothèques affectés à titre gratuit dans les 54 bibliothèques municipales ou intercommunales classées.
 
@@ -1966,7 +1906,6 @@ Le ministère de la Culture poursuivra l’élan donné par le plan Bibliothèqu
 Parmi les dispositifs ainsi mis en œuvre, il convient de citer les « contrats territoire-lecture » (CTL) qui constitue un outil de soutien majeur au développement de la lecture, en particulier dans les quartiers prioritaires, et les contrats départementaux lecture (CDL), créées en 2018 pour soutenir le développement des bibliothèques départementales, au service de la ruralité et des petites villes. Portés au niveau déconcentré par les directions régionales des affaires culturelles (DRAC), ces contrats se sont imposés comme un outil efficace pour ancrer le livre et la lecture dans les territoires et, parfois, accentuer le rôle déterminant des bibliothèques dans l’aménagement culturel et économique du territoire.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 71 -->
 
 L’action spécifique en faveur de l’économie du livre vise, quant à elle, à promouvoir et à préserver la diversité de la création éditoriale. Elle s’attache, pour cela, à la défense des grands équilibres économiques du secteur et à l’amélioration de la situation de l’édition et de la distribution indépendantes.
 
@@ -1991,7 +1930,6 @@ Les interventions économiques directes en faveur du secteur du livre sont essen
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p072-t127 pages=72 -->
 | CP | Fonctionnement courant (catégorie 31) | Subvention pour charges de service public et dotations en fonds propres (catégorie 32 et 53 | Investissement (titre 5) | Intervention (titre 6) | TOTAL |
@@ -2035,7 +1973,6 @@ Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et de
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 73 -->
 
 Les crédits de fonctionnement et d’investissement de la BnF sont intégrés à la sous-action 1 « Bibliothèque nationale de France ». En 2024, les crédits de fonctionnement après transferts et les crédits pour charges d’investissements sont augmentés respectivement à hauteur de 15,5 M€ et 15,3 M€, notamment au titre du soutien apporté par l’État dans le contexte de hausse des prix et en particulier des tensions sur ceux de l’énergie ainsi qu’au titre de la compensation du coût relatif à la hausse du point d’indice intervenue au 1er juillet 2022.
 
@@ -2061,7 +1998,6 @@ Au terme du programme architectural et fonctionnel, hors études préalables, le
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 ##### Dépenses d’intervention (26,5 M€ en AE et 27,3 M€ en CP)
 
@@ -2104,7 +2040,6 @@ Ces crédits sont consacrés à la mise en œuvre de programmes ministériels et
 ·- l’accueil de professionnels étrangers et notamment de bibliothécaires, grâce à l’action du comité français IFLA (International Federation of Library Associations) ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 75 -->
 
 ·- le partenariat avec l’École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB).
 
@@ -2134,7 +2069,6 @@ Le PLF 2024 affecte un premier financement de 4,65 M€ à cette ambition patri
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 ##### Crédits déconcentrés (5,7 M€ AE=CP soit +0,3 M€)
 
@@ -2165,7 +2099,6 @@ Ces crédits ont vocation à être mobilisés pour soutenir le secteur de l’é
 ·- le Syndicat de la librairie française, qui regroupe aujourd’hui près de 700 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l’activité principale. Au cœur de ses missions figure l’amélioration de la connaissance par les acteurs du secteur des principes inscrits dans la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d’un large public sur l’ensemble du territoire.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 77 -->
 
 ·- le Bureau international de l’édition française (BIEF) qui est chargé de faciliter et d’encourager les exportations et les échanges de droits pour les 280 maisons et groupes d’édition française qui en sont membres (environ 300), par des actions de promotion de la production éditoriale française sur les salons et foires du livre à l’international, par une activité de veille et d’analyse des marchés étrangers et par une mise en réseau des éditeurs français avec leurs homologues étrangers dans le cadre de rencontres professionnelles.
 
@@ -2200,7 +2133,6 @@ Ces crédits ont principalement vocation à :
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 #### ACTION (8,9 %)
 
@@ -2226,7 +2158,6 @@ Enfin, le soutien à la diversité et au renouvellement des acteurs de ce secteu
 Les interventions en faveur du cinéma, intégralement prises en charge par le Centre national du cinéma et de l’image animée (CNC), ne font pas l’objet de crédits budgétaires inscrits au programme 334, à l’exception des crédits destinés à financer la protection sociale complémentaire à destination de l’établissement (0,1 M€).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 79 -->
 
 ##### DÉPENSES D’INTERVENTIONS (4 M€)
 
@@ -2259,7 +2190,6 @@ Enfin, la contribution française au financement de l’observatoire européen d
 L’établissement a achevé sa structuration en 2021, en accueillant les personnels et les missions des associations d’intérêt général de la filière pressenties pour le rejoindre ; en 2022, il atteint le niveau cible de sa subvention pour charge de service public, qui correspond à la somme des crédits historiquement dévolus au soutien des organismes intégrés au CNM (FCM, Calif, Bureau Export, IRMA) et des dispositifs dont il a repris la gestion (aide à l’innovation et à la transition numérique, observatoire de l’économie de la filière musicale), soit 6,8 M€, auxquels sont venus s’ajouter 20 M€ de montée en puissance triennale du financement de l’État en faveur de l’établissement, conformément aux engagements pris par le Gouvernement lors de sa création (7,5 M€ de mesures nouvelles en 2020, puis 7,5 M€ en 2021 et 5 M€ en 2022). En 2023, un complément de 0,97 M€ a été intégré en base, correspondant, d’une part, au soutien apporté par l’État dans le contexte de hausse des prix et en particulier des tensions sur ceux de l’énergie et destiné, d’autre part, à financer un dispositif d’accompagnement de la transition écologique du secteur.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 Cette dotation reste stable en 2024 et est abondée d’un montant de 0,51 M€ correspondant, d’une part, au soutien apporté par l’État dans le contexte de hausse des prix et en particulier des tensions sur ceux de l’énergie et destiné, d’autre part, à compenser le coût relatif à la hausse du point d’indice.
 
@@ -2285,7 +2215,6 @@ Le Centre national du cinéma et de l’image animée (CNC) perçoit une dotatio
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Livre et industries culturelles Programme n° 334 81 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2331,7 +2260,6 @@ Le Centre national du cinéma et de l’image animée (CNC) perçoit une dotatio
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p082-t140 pages=82 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2351,7 +2279,6 @@ Le Centre national du cinéma et de l’image animée (CNC) perçoit une dotatio
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Livre et industries culturelles Opérateurs Programme n° 334 83 -->
 
 ## Opérateurs
 
@@ -2388,7 +2315,6 @@ En 2024, la BnF se mobilisera pour accueillir davantage de lecteurs et de visite
 En particulier, l’année 2024 verra la participation très active de la BnF à deux projets pluriannuels d’ampleur nationale : d’une part, la création d’un portail national de l’édition accessible et adaptée, qui permettra aux personnes handicapées de trouver facilement des livres, physiques ou numériques, à un format adapté à leur handicap ; d’autre part, le lancement d’un programme national de numérisation de la presse ancienne, conservée à la BnF et en région.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2024 -->
 
 S’agissant du nouveau centre de conservation et du conservatoire de la presse, implantés à Amiens, le jury de maîtrise d’œuvre désignera le lauréat du concours en novembre 2023 et la BnF prévoit de notifier le marché de maîtrise d’œuvre en janvier 2024. Les études d’avant-projet sommaire (APS) et d’avant-projet définitif (APD) débuteront début 2024.
 
@@ -2425,7 +2351,6 @@ La subvention pour charges d’investissement s’élève à 31,34 M€ en AE e
 Enfin, pour la construction du nouveau site de conservation d’Amiens, 30 M€ d’autorisation d’engagement (AE) ont été ouvertes en LFI 2021. Le PLF 2024 prévoit, en reconduction de l’enveloppe prévue en LFI 2023, 4 M€ de crédits de paiement (CP).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Livre et industries culturelles Opérateurs Programme n° 334 85 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2459,7 +2384,6 @@ Le COP 2016/2018 de la Bpi, signé en mars 2016, était structuré autour des tr
 L’élaboration d’un nouveau COP dépend désormais du projet scientifique et culturel de la Bpi et des impératifs liés au relogement provisoire de l’établissement (infra). Le mandat de l’actuelle directrice arrivant à échéance en octobre 2024, la rédaction du COP de la Bpi pourrait être différée afin que sa durée coïncide avec celle du mandat du prochain dirigeant. La directrice, Christine Carrier, a été renouvelée pour la troisième et dernière fois à compter du 24 octobre 2021. Une lettre de mission a été signée par la ministre de la Culture le 31 mars 2022.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2024 -->
 
 ##### Perspectives 2024
 
@@ -2492,7 +2416,6 @@ L’enveloppe de CP dédiée en 2024 au financement du relogement temporaire fai
 La Bpi bénéficie d’un rebasage de sa subvention pour charge d’investissement (+400 k€) afin de lui permettre de mener à bien ses projets d’investissements (notamment migration intranet, refonte du cœur réseau, acquisition de firewall en 2024).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Livre et industries culturelles Opérateurs Programme n° 334 87 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2527,7 +2450,6 @@ Il est à noter que la collection patrimoniale de la Cinémathèque française c
 La diffusion au public de ce patrimoine est réalisée au travers plusieurs activités : des projections dans les salles de la Cinémathèque française, le musée Méliès qui présente de façon permanente des objets liés à l’histoire du cinéma, des expositions temporaires thématiques sur le Cinéma, des activités culturelles et pédagogiques, et une bibliothèque ouverte à tous qui est le principal centre de ressources documentaires sur le cinéma en France. Ce patrimoine est également diffusé hors des murs de la Cinémathèque française au travers de prêts pour des projections ou festivals, de ses expositions itinérantes ainsi que de la nouvelle plateforme HENRI proposant une collection de film en ligne.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2024 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2573,7 +2495,6 @@ Les travaux prévus à la bibliothèque prendront fin au premier trimestre 2024,
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Livre et industries culturelles Opérateurs Programme n° 334 89 -->
 
 La Cinémathèque française ne perçoit pas de subvention pour charges de service public ni de dotation en fonds propres versées directement par l’État. Ses subventions de fonctionnement et d’investissement sont versées par le Centre national du cinéma et de l’image animée (CNC).
 
@@ -2611,7 +2532,6 @@ Pour remplir sa mission culturelle et économique, le CNC attribue des aides don
 La gouvernance du CNC répond directement au dualisme de son statut, décidé par le législateur : en effet, le CNC est à la fois l’administration centrale de l’État en charge de la politique du cinéma, et un établissement public placé sous la tutelle des ministres chargés de la culture et du budget. Son président exerce donc à la fois les fonctions d’un directeur d’administration centrale, placé à ce titre sous l’autorité directe du ministre, et de président de l’établissement. Ce double statut confère au CNC une agilité particulière, tout en le dotant des prérogatives de la puissance publique. Tout au long de la crise sanitaire, cette agilité a été au cœur de la réponse du CNC, pour prendre connaissance très rapidement de la situation du secteur et y répondre par un pilotage fin.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2024 -->
 
 Le président du CNC, nommé par décret du président de la République, dirige l’établissement et préside son conseil d’administration. L’actuel président du Centre a été nommé le 20 juillet 2022 par décret en Conseil des ministres pour un mandat de trois ans renouvelable.
 
@@ -2642,7 +2562,6 @@ Au-delà de ces trois chantiers d’ampleur, le CNC entend poursuivre les fils r
 - Mieux aider les auteurs, pour protéger la création en son cœur. Dans le prolongement de la transposition de la directive « droits d’auteurs » par l’ordonnance du 12 mai 2021, et grâce au rôle de médiateur du CNC, la France est le premier pays au monde à avoir signé, en 2023, pour tous les genres audiovisuels, trois accords interprofessionnels qui garantissent aux auteurs non seulement leurs droits, mais aussi une rémunération minimale. Dans les mois à venir, le Centre va continuer ses efforts pour tenter de dupliquer cette démarche inédite dans le secteur cinématographique.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Livre et industries culturelles Opérateurs Programme n° 334 91 -->
 
 <!-- tableau id=p091-t206 pages=91 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2681,7 +2600,6 @@ En PLF 2024, le plafond d’emploi du CNC est stabilisé à 460 ETPT.
 Le Centre national du livre (CNL) est un établissement public administratif qui a pour missions de favoriser la création, l’édition, la diffusion et la promotion des œuvres littéraires ou scientifiques les plus qualitatives, à travers des actions de soutien aux professionnels de la chaîne du livre, qu’il s’agisse d’auteurs, de traducteurs, d’éditeurs, de libraires, de bibliothécaires, d’organisateurs de manifestations littéraires ou de structures d’accompagnement ou de valorisation du secteur du livre. Il attribue des subventions et des prêts après avis de commissions spécialisées. Les interventions du CNL répondent à un double objectif culturel et économique, par un soutien à la création littéraire et à la diffusion des œuvres auprès du public ainsi que par un soutien à la prise de risque intrinsèque aux choix des acteurs de la chaîne du livre, notamment en matière de création et de diffusion culturelle la plus large. Par ailleurs, le CNL est aussi un lieu d’échanges entre professionnels du livre, lui conférant une place particulière au cœur du secteur.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2024 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2718,7 +2636,6 @@ Le CNL engagera avec les directions régionales des affaires culturelles et les 
 Le CNL continuera de mettre en œuvre les dispositifs d’aides relevant de sa commission consacrée à l’économie numérique avec d’une part, le dispositif d’aide à la création et au développement du livre audio et d’autre part, le dispositif d’aides aux services numériques. Celui-ci pourrait être amené à prendre en compte l’entrée en vigueur en juin 2025 de la directive 2019/882 du 17 avril 2019 relative aux exigences en matière d’accessibilité applicables aux produits et services, dont les livres numériques et logiciels spécialisés. L’impact financier de la directive pour le secteur du livre numérique a en effet été évalué entre 2,4 et 5,6 M€ pour le flux annuel de nouveaux livres produits et entre 49 et 98 M€ pour le fonds de livres numériques publiés avant 2025 mais toujours disponibles à cette date. Ces estimations se fondent sur l’état actuel de la production de livres numériques, appelé à changer avec l’évolution des outils et des pratiques. Pour pouvoir identifier les efforts budgétaires du CNL qui pourraient être dégagés pour accompagner cette transition, les éditeurs doivent préciser leurs besoins et identifier les moyens qu’ils sont prêts à mobiliser en faveur de cette transition vers le livre numérique nativement accessible.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Livre et industries culturelles Opérateurs Programme n° 334 93 -->
 
 <!-- tableau id=p093-t151 pages=93 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2762,7 +2679,6 @@ Le CNL bénéficiera par ailleurs d’un apport de 0,7 M€ sur les crédits du
 En PLF 2024, le niveau global du plafond d’emplois est stable par rapport à la LFI 2023.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2024 -->
 
 #### OPÉRATEUR CNM - Centre national de la musique
 
@@ -2805,7 +2721,6 @@ Le décret n° 2019-1445 du 24 décembre 2019 relatif au Centre national de la 
 Le CA comprend, outre son président, 25 membres : sept représentants de l’État, cinq dirigeants d’établissements publics nationaux, six personnalités qualifiées désignées par le ministre chargé de la culture, cinq représentants d’organismes de gestion collective des droits d’auteur et des droits voisins et deux représentants élus par le personnel permanent de l’établissement. Il règle par ses délibérations les affaires de l’établissement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Livre et industries culturelles Opérateurs Programme n° 334 95 -->
 
 Le CP comporte 40 membres représentants des organisations directement concernées par l’action de l’établissement. Il émet un avis consultatif préalable à l’examen par le CA de certains projets de délibération, et peut également examiner toute question intéressant l’évolution du secteur ou l’activité de l’établissement, organiser des groupes de travail aux fins d’éclairer le CA au titre de son expertise sectorielle et professionnelle, ou formuler toutes recommandations utiles au CA.
 
@@ -2832,7 +2747,6 @@ L’année 2023 a constitué pour le Centre national de la musique une année de
 Le montant de la SCSP du CNM augmente de 510 k€ entre les LFI 2023 et 2024, en raison des crédits obtenus pour compenser d’une part l’impact de l’inflation sur les charges de fonctionnement de l’établissement (366 k€), et d’autre part l’augmentation du point d’indice intervenue en 2022 (144 k€).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

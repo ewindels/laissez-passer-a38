@@ -58,7 +58,6 @@ Ces différentes catégories ont été renseignées avec pour but d’éclairer 
 [^1]: 1 L’article 51 (8°) de la LOLF dispose qu’est jointe au projet de loi de finances de l’année, « pour les dispositions relevant du 2° du I et du 7° du II de l’article 34, une évaluation préalable comportant les documents visés aux dix derniers alinéas de l’article 8 de la loi organique n° 2009-403 du 15 avril 2009 relative à l’application des articles 34-1, 39 et 44 de la Constitution. »
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 5 -->
 
 # Table des matières
 
@@ -106,7 +105,6 @@ Ces différentes catégories ont été renseignées avec pour but d’éclairer 
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- sommaire -->
 - Article 55 : Suppression du dispositif de prise en charge par l’État d’une part des majorations de rentes viagères . — p. 308
@@ -121,7 +119,6 @@ Ces différentes catégories ont été renseignées avec pour but d’éclairer 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 7 -->
 
 ### Article 2 : Indexation du barème de l'impôt sur le revenu (IR) sur l'inflation
 
@@ -172,7 +169,6 @@ Depuis l'imposition des revenus de l'année 2015, l'impôt dû est diminué, dan
 [^2]: 2 Un enfant marié ou chargé de famille rattaché ouvre droit, pour le foyer fiscal auquel il se rattache, à un abattement sur le revenu global au lieu d'une demi-part supplémentaire de quotient familial (article 196 B du CGI). 3 Voir la liste infra au 3.2.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 En outre, à compter de l’imposition des revenus de l’année 2016, une réduction d’impôt s’applique pour les contribuables dont le revenu fiscal de référence (RFR) n’excède pas 20 500 € pour les célibataires et 41 000 € pour les couples. Pour les familles, ce plafond est majoré de 3 700 € par demi-part supplémentaire. Le montant de la réduction d'impôt est fixé à 20 % de l'impôt calculé après décote pour les contribuables célibataires, veufs ou divorcés dont le RFR est inférieur à 18 500 €, et à 37 000 € pour les contribuables soumis à une imposition commune, ces plafonds étant majorés de 3 700 € par demi-part de quotient familial. Le taux de la réduction d’impôt est réduit linéairement au-delà de ces plafonds.
 
@@ -205,7 +201,6 @@ L'article 196 B du même code prévoit l'application d'un abattement sur le reve
 L'article 2 de la loi de finances pour 2017 a modifié l'article 197 du CGI en revalorisant les limites des tranches du barème de l'IR ainsi que les seuils et limites qui lui sont associés de 0,1 % et en créant la réduction d'impôt en faveur des foyers modestes et moyens. Cet article a également indexé le montant de l'abattement prévu à l’article 196 B du CGI de 0,1 %.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 9 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -258,7 +253,6 @@ Par ailleurs, plusieurs dispositifs fiscaux ou non comportent des dispositions q
 - seuils de chiffre d’affaires du régime micro-entreprise (1 de l'article 50-0 du CGI) ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 - limite d’exonération des titres-restaurant (19° de l' article 81 du CGI) ;
 
@@ -325,7 +319,6 @@ Les plafonds de revenus, limites et abattements retenus pour l'application de ce
 L’indexation en fonction de l’évolution du barème de l’IR des seuils et limites en matière de fiscalité directe locale prévus aux articles 1414 A et 1417 du CGI précités entraîne la revalorisation automatique de dispositifs non fiscaux qui y font référence, notamment les seuils de revenus retenus pour l'ouverture ou la prolongation d’un compte sur livret d’épargne populaire (article L. 221-15 du code monétaire et financier).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 11 -->
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’Etat)
 
@@ -392,7 +385,6 @@ Cette mesure n'a pas d'incidence environnementale.
 Cette mesure n'a pas d'impact direct sur la jeunesse.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -447,7 +439,6 @@ Il s’agit d’une mesure pérenne.
 [^4]: 4 Minimum et plafond de déduction forfaitaire de 10 % sur les salaires, minimum et plafond d’abattement de 10 % sur les pensions, montant maximum déductible au titre des frais d’accueil des personnes âgées de plus de 75 ans vivant sous le toit du contribuable, limites d’application et abattement forfaitaire en faveur des personnes âgées ou invalides de condition modeste, limites de RFR pour l’application de la réduction d’impôt en faveur des ménages modestes et moyens.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 13 -->
 
 ### Article 3 : Dégrèvement de la taxe d'habitation sur la résidence principale
 
@@ -506,7 +497,6 @@ Il s’agit d’une mesure pérenne.
 (27) « 1° Les revenus mentionnés au I s'apprécient dans les conditions prévues au IV de l'article 1391 B ter ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (28) « 2° Le taux global de taxe d'habitation comprend le taux des taxes spéciales d'équipement additionnelles à la taxe d'habitation ainsi que celui de la taxe pour la gestion des milieux aquatiques et la prévention des inondations.
 
@@ -565,7 +555,6 @@ Il s’agit d’une mesure pérenne.
 (55) 3° Le b du 2°, le 3°, le 4°, le b du 5°, le b du 7°, le a du 8°, le a du 9°, les a et c du 10° du I et le 3° du II s'appliquent à compter des impositions établies au titre de 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 15 -->
 
 ## Évaluation préalable de l’article
 
@@ -608,7 +597,6 @@ En outre, en application du même article, trois abattements peuvent être insti
 - un abattement en faveur des personnes dont les revenus de l'année précédente n'excèdent pas le seuil prévu au I de l'article 1417 du CGI et dont l'habitation principale a une valeur locative inférieure à 130 % de la moyenne communale. Son pourcentage ne peut excéder 15 % de la valeur locative moyenne des habitations de la commune ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 - un abattement en faveur des redevables qui satisfont à au moins une des conditions suivantes : être titulaire de l’allocation supplémentaire d'invalidité (ASI) ou de l’allocation aux adultes handicapés (AAH), être atteint d’une infirmité ou d’une invalidité l’empêchant de subvenir par son travail aux nécessités de l’existence, être titulaire de la carte de mobilité inclusion portant la mention invalidité ou occuper l'habitation principale avec des personnes qui remplissent une des quatre conditions citées ci-dessus. Son pourcentage est compris entre 10 % et 20 % de la VLM des habitations de la commune. L'article 1411 du CGI a été modifié en dernier lieu par l'article 107 de la loi n° 2016-1321 du 7 octobre 2016 pour tenir compte du remplacement de la carte d'invalidité par la carte de « mobilité inclusion ».
 
@@ -635,7 +623,6 @@ Les exonérations comme le plafonnement en fonction du revenu s'appliquent sous 
 En outre, l'exonération de la taxe d'habitation en faveur des personnes de condition modeste âgées ou veuves (2° du I de l'article 1414 du CGI), le dispositif de lissage en sortie d'exonération (I bis de l'article 1414 du CGI) ainsi que le plafonnement de la TH en fonction du revenu (article 1414 A du CGI) ne sont pas applicables aux contribuables passibles de l'impôt de solidarité sur la fortune (ISF) au titre de l'année précédant celle de l'imposition à la TH (article 1413 du CGI).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 17 -->
 
 Enfin, aux termes de l'article 1414 B du CGI, les contribuables qui conservent la jouissance exclusive de leur ancienne résidence principale et qui sont installés durablement dans une maison de retraite ou un établissement spécialisé bénéficient, d'une exonération ou d'un abattement de la TH afférente à leur ancien domicile, s’ils remplissent les conditions de l’une des exonérations prévues au I de l’article 1414 du CGI, ou du plafonnement de la TH afférent à cette ancienne résidence s’ils remplissent les conditions mentionnées à l'article 1414 A du CGI.
 
@@ -668,7 +655,6 @@ Les modalités de détermination de ces plafonds sont prévues à l'article 1636
 Les communes et les EPCI à fiscalité propre peuvent soit faire varier dans une même proportion les taux des quatre taxes locales (variation proportionnelle), soit faire varier entre eux les taux de ces taxes (variation différenciée des taux).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Dans ce dernier cas, l'évolution du taux de TH conditionne directement celle du taux de CFE ou de taxe foncière sur les propriétés non-bâties déterminée par la collectivité (« règle de lien »).
 
@@ -699,7 +685,6 @@ C'est pourquoi il est proposé d'instaurer à compter des impositions de 2018, u
 Le taux de ce dégrèvement augmentera progressivement entre 2018 et 2020. Les deux premières années, son taux sera respectivement de 30 % puis 65 % et il s'appliquera sur la cotisation à charge (taxes additionnelles comprises), après application éventuelle du plafonnement existant pour les ménages qui y ouvrent droit. A compter des impositions de 2020, ce dernier sera supprimé et la cotisation de TH sera entièrement dégrevée pour environ 80 % des foyers.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 19 -->
 
 Pour les foyers dont les ressources, appréciées en faisant masse de l'ensemble des revenus des personnes présentes dans le logement, n'excèdent pas 27 000 € de RFR pour une part, majorées de 8 000 € pour les deux demi-parts suivantes, soit 43 000 € pour un couple, puis 6 000 € par demi-part supplémentaire, le droit à dégrèvement sera intégral en 2020.
 
@@ -752,7 +737,6 @@ Cette solution a en principe l'avantage de la simplicité et de la lisibilité.
 Elle présente cependant de nombreux inconvénients, dont certains sont dirimants :
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 - les foyers exonérés ne sont plus considérés comme contribuables de la collectivité. Il s'ensuit que les bases afférentes à ces derniers sont déduites des bases communiquées aux collectivités pour déterminer leur produit de TH annuel et voter leurs taux. Si cette population devait atteindre 80 % du nombre de foyers fiscaux (ce taux pouvant varier entre collectivités selon le degré de richesse de ses habitants), le produit de TH en serait réduit d'autant ;
 
@@ -803,7 +787,6 @@ Toutefois, cette mesure diffère l'attribution d'un gain significatif en matièr
 Dans cette option, le taux du dégrèvement augmenterait progressivement entre 2018 et 2020, soit 30 %, puis 65 % et enfin 100 %. Les deux premières années, il s'appliquerait sur la cotisation à charge, après application éventuelle du plafonnement existant pour les ménages qui y ouvrent droit.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 21 -->
 
 Cette option permettrait  que, pour 80 %des foyers, la charge que représente la TH sur leur résidence principale soit allégée de façon significative à compter de 2018. Cette mesure s'insèrerait ainsi dans les objectifs du Gouvernement, qui découlent des engagements présidentiels, et s'articulerait avec l'ensemble des autres mesures prévues en 2018 pour les ménages.
 
@@ -848,7 +831,6 @@ Pour ce qui concerne les modalités de mise en œuvre progressive, qui résulten
 Enfin, pour ce qui concerne les modalités relatives à la période transitoire, le choix d'un gel provisoire des taux et des abattements contraindrait les collectivités, notamment les collectivités les plus en difficulté sur le plan financier, soit parce qu'elles doivent faire face à des dépenses particulières, soit parce qu'elles disposent de moindres leviers sur les autres sources de financement. Pour ce motif, l'option n° 1 a été retenue.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 3. Dispositif juridique
 
@@ -911,7 +893,6 @@ La mesure participe au soutien du pouvoir d'achat des classes moyennes et modest
 Le dégrèvement de la TH entraîne une diminution des charges fixes des ménages concernés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 23 -->
 
 ###### 4.1.3 Impact en matière d’égalité entre les hommes et les femmes
 
@@ -966,7 +947,6 @@ Le rapprochement avec les données d’IR a permis d’actualiser les RFR et le 
 [^5]: 5 Pour rappel, un foyer TH n’est pas nécessairement un foyer au sens de l’impôt sur le revenu (ex : cohabitation, personne rattachée au foyer au sens de l’impôt sur le revenu de ses parents mais n’habitant pas avec eux). 6 Ce seuil de cohabitants a été fixé de manière à faciliter le rapprochement avec le fichier des déclarations de revenus.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Sur les 29,1 millions de résidences principales, les données relatives à l’IR sont disponibles pour 28,2 millions de foyers TH, ce qui correspond à un taux de couverture de 97 %. En effet, près de 3 % des foyers TH ne disposent d’aucun RFR ni de nombre de parts. Ils ne sont pas identifiés à l’IR. Ces situations correspondent notamment aux cas d’étudiants rattachés au foyer fiscal de leurs parents.
 
@@ -1011,7 +991,6 @@ Enfin, si les résultats sont présentés de façon pluriannuelle, ils s’appui
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 25 -->
 
 <!-- tableau id=p025-t130 pages=25 -->
 - **Titre** : Part des foyers TH qui n’ont plus de TH à acquitter :
@@ -1056,7 +1035,6 @@ Le dispositif proposé ne requiert pas de moyen particulier pour sa mise en œuv
 La mesure proposée est pérenne.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 4 : Aménagement de l'assiette de taux réduit de TVA applicable aux services de presse en ligne
 
@@ -1093,7 +1071,6 @@ La mise en œuvre des règles de ventilation s’effectue sous le contrôle de l
 Le développement de nouvelles offres comprenant des services de presse en ligne donne lieu à de nombreuses interrogations des opérateurs quant aux règles applicables.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 27 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -1142,7 +1119,6 @@ Aucune disposition n'est créée ou abrogée. L'article 298 septies est modifié
 S’agissant des règles d’assiette, objet de l’article, la mesure permet la prise en compte de la jurisprudence de la Cour de justice de l’Union européenne (CJUE) relative, d’une part, au régime des prestations complexes qui prohibe le découpage artificiel d’une prestation lorsqu’un élément n’en constitue que l’accessoire pour le preneur du service pris du point de vue d’un consommateur moyen et, d’autre part, aux principes applicables à une opération réellement composite qui prévoient une ventilation de la base d’imposition selon un double critère de réalisme économique et de simplicité de mise en œuvre pour les opérateurs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Concernant le taux, qui n’est pas impacté par la mesure, à la suite de l'adoption en février 2014 du taux réduit de 2,10 % pour la presse en ligne, la France a fait l'objet d'une mise en demeure par la Commission européenne en date du 10 juillet 2014. Les autorités françaises y ont répondu le 12 septembre 2014 et n'ont pas reçu de nouvelle demande de la Commission.
 
@@ -1191,7 +1167,6 @@ L’impact financier de la mesure n'est pas chiffrable.
 La mesure n’a pas d’impact en matière d’égalité entre les femmes et les hommes.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 29 -->
 
 ###### 4.1.4 Impact sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -1250,7 +1225,6 @@ Aucune consultation facultative n'a été menée.
 Mise à jour de la doctrine fiscale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -1261,7 +1235,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La mesure proposée est pérenne.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 31 -->
 
 ### Article 5 : Exonération de TVA et d'IS : services à la personne
 
@@ -1308,7 +1281,6 @@ Celui-ci distingue :
 2° Accompagnement des enfants en dessous d’un âge fixé par arrêté conjoint du ministre chargé des services et du ministre chargé de la famille dans leurs déplacements en dehors de leur domicile (promenades, transport, actes de la vie courante) ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 3° Assistance dans les actes quotidiens de la vie ou aide à l’insertion sociale aux personnes âgées et aux personnes handicapées ou atteintes de pathologies chroniques qui ont besoin de telles prestations à domicile, quand ces prestations sont réalisées dans les conditions prévues aux 1° et 2° de l’article L. 7232-6 du code du travail, à l’exclusion d’actes de soins relevant d’actes médicaux à moins qu’ils ne soient exécutés dans les conditions prévues par l’article L. 1111-6-1 du code de la santé publique et le décret n° 99-426 du 27 mai 1999 habilitant certaines catégories de personnes à effectuer des aspirations endo-trachéales ;
 
@@ -1367,7 +1339,6 @@ Le 1° ter du 7 de l’article 261 du CGI prévoit une exonération de TVA pour 
 En matière de TVA, conformément à la faculté offerte par les dispositions de l’article 133 de la directive TVA, la France a décidé de subordonner l’exonération de TVA applicable aux prestations liées à l’aide sociale et à la protection de l’enfance réalisé par des organismes autres que ceux de droit public, à l’absence de recherche systématique de profit et à la gestion désintéressée.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 33 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -1410,7 +1381,6 @@ Option n° 2 :  elle ne tire pas les conséquences de la loi ASV et prive des ex
 L’option n° 1 permet de tirer les conséquences de la modification des régimes juridiques opérée par la loi ASV en conservant le périmètre actuel des exonérations de TVA et d’IS.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 3. Dispositif juridique
 
@@ -1475,7 +1445,6 @@ Cette mesure permet le maintien du périmètre des exonérations d’IS et de TV
 Voir point 4.1.1.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 35 -->
 
 ###### 4.1.3 Impact en matière d’égalité entre les hommes et les femmes
 
@@ -1536,7 +1505,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 Le dispositif proposé est pérenne.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 6 : Extension de l'exonération de TVA applicable aux psychothérapeutes et psychologues
 
@@ -1571,7 +1539,6 @@ Ces dispositions confèrent aux Etats membres un libre pouvoir d’appréciation
 Cela étant, en application du principe de neutralité de la TVA selon lequel des opérations identiques ne peuvent faire l’objet d’un traitement différent, le bénéfice de cette exonération a été octroyé à certains professionnels qui, bien que ne relevant pas de telles professions au sens du code de la santé publique, ont néanmoins été ajoutés à la liste de ceux dont les opérations de soins sont susceptibles de bénéficier de cette exonération. Tel a été le cas des psychologues, psychanalystes et psychothérapeutes, répondant à certaines conditions de diplômes à compter de 1993.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 37 -->
 
 Au regard de l’évolution de la réglementation sur l’usage des titres de psychologues et de psychothérapeutes, ce critère tenant à la détention de certains diplômes n’apparaît plus pertinent.
 
@@ -1606,7 +1573,6 @@ Option n° 2 : elle met en cohérence le principe de neutralité fiscale avec l�
 Ainsi, le Conseil d’État, dans son arrêt  n° 360809 du 30 décembre 2014, a jugé, en application du principe de neutralité fiscale, que le bénéfice de l'exonération de TVA doit également être accordé aux personnes exerçant l'activité de psychothérapeute sans être titulaires de l’un des diplômes désignés au 1° du 4 de l’article 261 du CGI, si celles-ci peuvent justifier, pour la fourniture de telles prestations de soins, de qualifications professionnelles propres à assurer à ces prestations un niveau de qualité équivalent à celui des prestations fournies par des personnes bénéficiant de l’exonération.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -1647,7 +1613,6 @@ Les mesures sont applicables dès le 1er janvier 2018 et dans les départements 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 39 -->
 
 <!-- tableau id=p039-t127 pages=39 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -1696,7 +1661,6 @@ La mesure n’a pas d’incidence sur l’environnement.
 La mesure n’a pas d’impact sur la jeunesse.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -1750,7 +1714,6 @@ Le chiffrage a été réalisé à partir des déclarations de TVA et des liasses
 Aucune consultation obligatoire n’est requise.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 41 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -1771,7 +1734,6 @@ Le dispositif ne nécessite pas de mesure particulière.
 La réforme proposée est pérenne.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 7 : Aménagement des modalités de calcul et de répartition de la CVAE
 
@@ -1816,7 +1778,6 @@ Les sociétés membres d’une intégration fiscale en matière d’impôt sur l
 [^7]: 7 Quel que soit le taux effectif d’imposition, les collectivités locales perçoivent un produit de CVAE correspondant au taux de 1,5 %. En effet, la différence entre la CVAE calculée à ce taux et celle calculée au taux effectif est prise en charge par l’Etat à travers l’application automatique d’un dégrèvement dit « barémique ». 8 Régime prévu par les articles 223 A et 223 A bis du code général des impôts (CGI). 9 Toutefois, les groupes fiscaux de petite taille – réalisant globalement moins de 7,63 M€ de chiffre d’affaires – n’entrent pas dans le champ d’application de cette consolidation.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 43 -->
 
 ###### 1.1.2 S’agissant du coefficient de pondération des valeurs locatives des établissements industriels pour la répartition de la CVAE
 
@@ -1851,7 +1812,6 @@ Cet article a été modifié en dernier lieu par l'article 79 de la loi n° 2013
 La révision des valeurs locatives des locaux professionnels est prévue par l'article 34 de la loi n° 2010-1658 de finances rectificative pour 2010. Il a été modifié en dernier lieu par l'article 48 de la loi n° 2015-1786 de finances rectificative pour 2015.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 1.2.3 S'agissant de la répartition, entre collectivités bénéficiaires, du produit de la CVAE
 
@@ -1888,7 +1848,6 @@ L’application, à compter de 2018, des nouvelles modalités de répartition de
 [^10]: 10 En effet, la baisse du taux effectif d’imposition des entreprises membres d’un groupe fiscal induite par la décision du Conseil constitutionnel modifiera à la hausse (+ 300 M€) le dégrèvement barémique.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 45 -->
 
 - renforcer les obligations déclaratives de près de 50 000 entreprises : les sociétés mono-établissement membres d'un groupe fiscal ne pourront plus bénéficier de la dispense de déclaration annuelle de leurs effectifs salariés.
 
@@ -1933,7 +1892,6 @@ Option n° 2 : maintenir ce coefficient à 5 pour les valeurs locatives et les e
 [^11]: 11 Rapport d'information du 28 juin 2017 fait au nom de la commission des finances du Sénat sur les modalités de répartition de la CVAE par Messieurs Charles Guené et Claude Raynal.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 2.1.3 S'agissant de la répartition, entre collectivités bénéficiaires, du produit de la CVAE
 
@@ -1974,7 +1932,6 @@ L’option n° 2, qui répond de façon plus complète à l'objectif poursuivi q
 L'option n° 1 permet de maintenir l'impact du coefficient de pondération des valeurs locatives des établissements industriels et ainsi de maintenir le poids des territoires industriels dans la répartition de la CVAE. Elle garantit l'effectivité des dispositions adoptées par le législateur.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 47 -->
 
 ###### 2.3.3 S'agissant de la répartition, entre collectivités bénéficiaires, du produit de la CVAE
 
@@ -2023,7 +1980,6 @@ Il est, en outre, compatible avec le droit européen en vigueur ou en cours d’
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p048-t127 pages=48 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -2070,7 +2026,6 @@ A la suite de l'évolution des modalités de calcul du taux effectif de CVAE, l'
 Pour les collectivités, il n’y aura pas de hausse de ressources en régime de croisière correspondant à ces 40 M€, car ces derniers étaient déjà pris en charge par l’Etat et reversés aux collectivités via  le dégrèvement barémique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 49 -->
 
 ###### 4.1.2.2 S'agissant du coefficient de pondération des valeurs locatives des établissements industriels pour la répartition de la CVAE
 
@@ -2125,7 +2080,6 @@ L'Etat reversera 340 M€ aux collectivités au titre des acomptes de CVAE vers�
 L’Etat supportera une augmentation de 300 M€ du dégrèvement barémique versé en 2019, calculé à partir des déclarations de solde au titre de l'année 2017 déposées en mai 2018. Toutefois, dans la situation qui aurait été celle à législation constante post QPC sans mesure correctrice, l’Etat aurait également supporté ce dégrèvement barémique. Dès lors, par rapport à cette situation l'impact est nul.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 A législation constante post QPC sans mesure correctrice, les collectivités percevraient + 300 M€ de dégrèvement barémique mais - 300 M€ d'acompte. Avec l'évolution proposée, les collectivités perçoivent en 2019 un dégrèvement barémique (+ 300 M€) ainsi que 40 M€ correspondant aux acomptes supplémentaires versés en 2018 par les redevables. Au final, l'impact est de + 340 M€ pour les collectivités par rapport à la situation qui aurait été celle à législation constante post QPC sans mesure correctrice.
 
@@ -2162,7 +2116,6 @@ Les simulations ont consisté à simuler la CVAE avec ou sans application de la 
 L'impact de la mesure est estimé à 340 M€ par an.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 51 -->
 
 #### 5. Consultations menées
 
@@ -2189,7 +2142,6 @@ Les mesures proposées ne requièrent pas de moyens particuliers pour leur mise 
 Les mesures proposées, pérennes, ne nécessitent pas de modalités de suivi particulières.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 8 : Prorogation et aménagement du crédit d'impôt pour la transition énergétique (CITE)
 
@@ -2232,7 +2184,6 @@ Il s'applique aux dépenses payées jusqu'au 31 décembre 2017 au titre de l'acq
 La base du crédit d’impôt est constituée du prix d’achat des équipements, matériaux ou appareils ou du montant des dépenses de diagnostic de performance énergétique. A l'exception de certaines dépenses, la main-d'œuvre correspondant à la pose des équipements, matériaux ou appareils est, par principe, exclue de la base du crédit d’impôt.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 53 -->
 
 Le montant des dépenses prises en compte pour le bénéfice du crédit d’impôt ne peut dépasser un plafond global pluriannuel de 8 000 € pour une personne seule ou 16 000 € pour un couple soumis à imposition commune. Ces plafonds sont majorés de 400 € par personne à charge.
 
@@ -2269,7 +2220,6 @@ Ainsi, pour les dépenses payées depuis le 1er janvier 2016 :
 De plus, pour les dépenses payées depuis le 30 septembre 2015 au titre de l'acquisition d'équipements hybrides constitués d'un équipement de production d'électricité utilisant l'énergie radiative du soleil et d'un équipement de chauffage ou de production d'eau chaude sanitaire utilisant l'énergie solaire thermique et sous réserve de dispositions transitoires pour celles engagées avant cette même date, la base du crédit d'impôt est retenue dans la limite d'une surface de capteurs solaires et après application à la surface ainsi déterminée d'un plafond de dépenses par mètre carré de capteurs solaires.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 L'article 23 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, d'une part, a prorogé pour une année, soit jusqu'au 31 décembre 2017, la période d'application du CITE et, d'autre part, en a modifié les modalités d'application en autorisant, pour les offres d'avance remboursable émises à compter du 1 er mars 2016, le cumul du bénéfice de l'éco-PTZ prévu à l'article 244 quater U du CGI et du CITE, et ce, quelles que soient les ressources du contribuable.
 
@@ -2300,7 +2250,6 @@ A cet égard, le rapport, inscrit à l'article 23 de la loi de finances pour 201
 C’est pourquoi, il est proposé, dans un premier temps, soit à compter du 27 septembre 2017, de réduire à 15 % le taux du crédit d'impôt applicable aux parois vitrées, aux portes d’entrée donnant sur l’extérieur et aux volets isolants, puis d'exclure ces équipements et matériaux du bénéfice du CITE à compter du 28 mars 2018.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 55 -->
 
 De même, il convient d'adapter le champ d'application du CITE pour tenir compte du Plan climat présenté par le ministre de la transition écologique et solidaire à la demande du Président de la République et du Premier ministre, afin d'exclure les énergies fioul du dispositif, conformément aux orientations préconisant la fin des énergies fossiles.
 
@@ -2341,7 +2290,6 @@ Option n° 3 : proroger le CITE d'une année, soit jusqu'au 31 décembre 2018, e
 Pour cette dernière option, se pose la question de l’articulation avec le taux réduit de TVA : maintenir ou restreindre l’application du taux réduit pour les travaux portant sur des matériaux et équipements qui ne seront plus éligibles au CITE.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -2384,7 +2332,6 @@ La mesure proposée affecte l'équilibre budgétaire de l’année 2018 et se ra
 Modification des articles 200 quater, 278-0 bis A du CGI et 18 bis de l'annexe IV au CGI.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 57 -->
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’Etat)
 
@@ -2441,7 +2388,6 @@ La réforme proposée n'a pas d'impact sur la stratégie d'ensemble relative aux
 La prorogation du CITE aura un impact positif sur l’emploi dans le secteur du bâtiment et tout particulièrement dans les filières liées à la rénovation des logements. Par ailleurs, elle permet le développement d’une expertise importante en matière de rénovation énergétique au sein des entreprises réalisant les travaux.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.6 Incidences environnementales
 
@@ -2488,7 +2434,6 @@ Compte tenu de l’entrée en vigueur de la mesure, le coût est estimé à :
 - 1 675 M€ de reconduction - (3/12e * 450 M€ + 9/12e * 900 M€ + 13 M€) lié au refroidissement du CITE, soit un coût net de 875 M€ au titre des revenus 2018.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 59 -->
 
 #### 5. Consultations menées
 
@@ -2515,7 +2460,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Le CITE est prorogé pour une année, soit jusqu'au 31 décembre 2018.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 9 : Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation
 
@@ -2593,10 +2537,8 @@ Le CITE est prorogé pour une année, soit jusqu'au 31 décembre 2018.
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 61 -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p062-t114 pages=62 -->
 | Gaz naturel à l'état gazeux : |  |  |  |  |  |  |  |
@@ -2637,7 +2579,6 @@ Le CITE est prorogé pour une année, soit jusqu'au 31 décembre 2018.
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 63 -->
 
 lubrification, destiné à l’alimentation des moteurs
 
@@ -2694,7 +2635,6 @@ La commercialisation de produits énergétiques sur le marché français fait l�
 Au plan national, les taxes intérieures sur la consommation (TIC), prévues aux articles 265, 266 quinquies, 266 quinquies B et 266 quinquies C du code des douanes transposent en droit national la réglementation européenne des accises sur les produits énergétiques et l’électricité, pour chaque catégorie de produit énergétique concerné. Ainsi, la taxe intérieure sur la consommation de produits énergétiques (TICPE) s’applique essentiellement aux carburants et combustibles pétroliers et assimilés, la taxe intérieure sur la consommation de gaz naturel (TICGN) au gaz naturel à usage combustible, la taxe intérieure sur la consommation de charbon (TICC) aux houilles, lignites et cokes et enfin, la taxe intérieure sur la consommation finale d'électricité (TICFE), dénommée contribution au service public de l’électricité (CSPE), à l’électricité.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Les TIC, qui constituent la quatrième ressource du budget général, consistent à appliquer un tarif aux quantités de produits énergétiques mises à la consommation en France. Les TIC concernent notamment les produits d’origine fossile qui émettent du dioxyde de carbone (CO2)  lors de leur utilisation, mais uniquement pour leur usage en tant que carburants ou combustibles, ainsi que l’électricité.
 
@@ -2723,7 +2663,6 @@ Les dispositions relatives au fait générateur et à l’exigibilité de l’ac
 Le tarif de la TICGN est fixé pour 2017 à 5,88 € par mégawattheure (€/MWh) exprimé en pouvoir calorifique supérieur par les dispositions de l’article 266 quinquies du code des douanes. Le tableau des tarifs annexé au 8 de l’article 266 quinquies du code des douanes a été modifié, pour la dernière fois, par l’article 14 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015 qui introduisait le tarif 2017.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 65 -->
 
 L’article 266 quinquies a été modifié en dernier lieu par l’article 7 de la loi n° 2017-227 ratifiant les ordonnances n° 2016-1019 du 27 juillet 2016 relative à l’autoconsommation d’électricité et n° 2016-1059 relative à la production d’électricité à partir d’énergies renouvelables et visant à adapter certaines dispositions relatives aux réseaux d’électricité et de gaz et aux énergies renouvelables qui assure la coordination de la définition des petits producteurs d’électricité en matière de TIC.
 
@@ -2752,7 +2691,6 @@ Dans un objectif de rendement budgétaire, le Gouvernement a souhaité, fin 2013
 L'article 32 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a ainsi introduit la trajectoire suivante de la valeur de la tonne de carbone : 7 € en 2014, 14,50 € en 2015 et 22 € en 2016. L'électricité, dont la consommation n'est pas émettrice de carbone, n'était pas concernée. La programmation des tarifs de TIC telle qu’elle résulte de l’article 14 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015 s’arrête en 2017.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 1.2.6 La convergence gazole/essence
 
@@ -2819,7 +2757,6 @@ Contenu carbone : 0,2651 t/hL
 Tarif 2018 = 47,58 €/hL + 0,2651 t/hL x 44,6 €/t = 59,40346 €/hL arrondi à 59,40 €/hL
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 67 -->
 
 Tarif 2022 = 55,38 €/hL + 0,2651 t/hL x 86,2 €/t = 78,23162 €/hL arrondi à 78,23 €/hL
 
@@ -2868,7 +2805,6 @@ En outre, le paragraphe 2° du I de l'article 34 de la loi organique n° 2001-69
 La mesure proposée affecte l'équilibre budgétaire de l’année 2018 et se rattache donc à la première partie de la loi de finances.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -2919,7 +2855,6 @@ Enfin, depuis le 1er janvier 2017, la CSPE est perçue selon des modalités spé
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 69 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -2966,7 +2901,6 @@ Les dispositions proposées n'ont pas d'incidence directes sur l’emploi et le 
 La hausse de TICPE renchérit le prix des énergies, ce qui, toutes autres choses égales par ailleurs, est susceptible de faire évoluer les choix des consommateurs (ménages et entreprises) vers des dispositifs moins consommateurs en énergie.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.7 Impact sur la jeunesse
 
@@ -3024,7 +2958,6 @@ Sur cette base, l'impact des nouveaux tarifs de TICPE, de TICGN et de TIC charbo
 Aucune consultation obligatoire.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 71 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -3045,7 +2978,6 @@ Aucun autre moyen n’est nécessaire à la mise en place du dispositif.
 Le dispositif proposé est pérenne.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 10 : Augmentation des seuils des régimes d'imposition des micro-entreprises
 
@@ -3106,7 +3038,6 @@ Le dispositif proposé est pérenne.
 (28) b) Le 3 est abrogé ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 73 -->
 
 (29) c) A la deuxième phrase du second alinéa du 5, après les mots : « chaque année », est inséré le mot : « civile » ;
 
@@ -3153,7 +3084,6 @@ L'article 293 B du CGI dispose que pour les livraisons de biens et les prestatio
 L'année du dépassement du seuil (N), les contribuables conservent le bénéfice du régime micro-BIC ou BNC si le CA réalisé au titre de l'année civile précédente n'excède pas 82 800 € ou 33 200 €, ainsi que l'année suivante (N+1), si le CA réalisé l'année du dépassement (N) n'excède pas 91 000 € ou 35 200 €. En revanche, si le CA réalisé l'année du dépassement (N) est supérieur, les entreprises relèveront d'un régime réel d'imposition de plein droit l'année suivante (N+1).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p074-t114 pages=74 -->
 | Nature de l'activité | Seuils de chiffre d'affaires | Seuils de chiffre d'affaires | Modalités d’imposition |
@@ -3182,7 +3112,6 @@ Les régimes micro-BIC et micro-BNC permettent à une entreprise de bénéficier
 Compte tenu des avantages en matière de simplicité que ces régimes procurent et de leur contribution au développement de l’ensemble des secteurs et activités économiques de notre pays, le Président de la République s’est engagé à en augmenter les plafonds d’application, afin que davantage d’entrepreneurs puissent bénéficier de ces dispositifs pour faciliter le développement de leur activité professionnelle.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 75 -->
 
 Ainsi, le plafond des recettes pour les activités de prestations de services serait fixé à 70 000 € et le plafond pour les activités de ventes à 170 000 €.
 
@@ -3223,7 +3152,6 @@ En outre, le paragraphe 2° du I de l'article 34 de la loi organique n° 2001-69
 La mesure proposée affecte l'équilibre budgétaire de l’année 2018 et se rattache donc à la première partie de la loi de finances.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -3288,7 +3216,6 @@ La mesure proposée, en favorisant le développement des entreprises, devrait av
 Les dispositions prévues n’ont pas d’incidence environnementale.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 77 -->
 
 ###### 4.1.7 Impact sur la jeunesse
 
@@ -3345,7 +3272,6 @@ Le coût par régime d'imposition est fourni dans le tableau suivant :
 (Montants arrondis en M€)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p078-t114 pages=78 -->
 | Catégorie de revenus | Nombre de gagnants | Coût en CS (M€) | Coût en IR (M€) | Coût IR+CS (M€) |
@@ -3386,7 +3312,6 @@ Le dispositif ne requiert pas de moyen particulier pour sa mise en œuvre.
 Le dispositif prévu par cet article entrera en vigueur pour une durée indéterminée.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 79 -->
 
 ### Article 11 : Mise en oeuvre du prélèvement forfaitaire unique
 
@@ -3441,7 +3366,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 (25) « 2. Les I et V de l’article 125 A sont applicables aux produits mentionnés au I attachés à des primes versées à compter du 27 septembre 2017 » ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (26) « Le taux du prélèvement appliqué à ces produits est fixé à :
 
@@ -3508,7 +3432,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 (57) 1° Au I, les mots : « sont assujetties au prélèvement prévu audit I, aux taux fixés au III bis de ce même article » sont remplacés par les mots : « ou de produits et gains mentionnés au II du présent article attachés à des primes versées à compter du 27 septembre 2017 sont assujetties au prélèvement prévu au I de l’article 125 A, aux taux fixés selon les cas au III bis de ce même article ou au 2 du II de l’article 125-0 A » ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 81 -->
 
 (58) 2° Au premier alinéa du II :
 
@@ -3561,7 +3484,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 (82) a) Au troisième alinéa, les mots : « et appliqué lors de cette cession » sont remplacés par les mots : « , quelle que soit la date à laquelle est intervenue la cession à laquelle il se rapporte, lorsque les conditions prévues, selon le cas, au 1 ter ou au 1 quater du présent article sont remplies » ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (83) b) Au quatriéme alinéa, après les mots : « de l’article 163 bis G » sont  insérés les mots : « , ni au reliquat du gain net imposable après application de l’abattement fixe prévu au 1 du I de l’article 150-0 D ter » ;
 
@@ -3618,7 +3540,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 (109) « 1° Aux gains nets de cession ou de rachat de parts ou d'actions d'organismes de placement collectif en valeurs mobilières ou de placements collectifs, relevant des articles L. 214-24-24 à L. 214-32-1, L. 214-139 à L. 214-147 et L. 214-152 à L. 214-166 du code monétaire et financier, ou d'entités de même nature constituées sur le fondement d'un droit étranger, ou de dissolution de tels organismes, placements ou entités ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 83 -->
 
 (110) « 2° Aux distributions mentionnées aux 7 et 7 bis, aux deux derniers alinéas du 8 du II de l'article 150-0 A, à l'article 150-0 F et au 1 du II de l'article 163 quinquies C, y compris lorsqu'elles sont effectuées par des entités de même nature constituées sur le fondement d'un droit étranger ;
 
@@ -3667,7 +3588,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 (132) « b) Avoir détenu directement ou par l’intermédiaire d’une société qui relève des articles 8 à 8 ter ou par l'intermédiaire de son conjoint ou partenaire lié par un pacte civil de solidarité ou de leurs ascendants ou descendants ou de leurs frères et sœurs, de manière continue pendant les cinq années précédant la cession, au moins 25 % des droits de vote ou des droits dans les bénéfices sociaux de la société dont les titres ou droits sont cédés ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (133) « c) Cesser toute fonction dans la société dont les titres ou droits sont cédés et faire valoir ses droits à la retraite dans les deux années suivant ou précédant la cession ;
 
@@ -3726,7 +3646,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 (157) « 3. 1° Les revenus de capitaux mobiliers pris en compte dans l'assiette du revenu net global comprennent les revenus mentionnés au 1 du II de l’article 125-0 A et au II de l’article 125 D n’ayant pas supporté le prélèvement libératoire prévu par ces mêmes dispositions ainsi que tous les autres revenus mentionnés au premier alinéa du a du 1° du 1 de l'article 200 A pour lesquels l'option globale prévue au 2 du même article est exercée. » ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 85 -->
 
 (158) b) Au 2° :
 
@@ -3777,7 +3696,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 (181) 2° La seconde phrase du premier alinéa est supprimée ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (182) 3° Au deuxième alinéa, les mots : « au 2 de l’article 200 A » sont remplacés par les mots : « au 1 ou au 2 de l’article 200 A ».
 
@@ -3842,7 +3760,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 (212) « 2° 12,8 % pour les bénéficiaires personnes physiques. »
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 87 -->
 
 (213) Y. – Au b du 4 du I de l’article 197 :
 
@@ -3891,7 +3808,6 @@ L'impôt retenu à la source est imputé sur l'imposition à taux forfaitaire da
 (233) « – au taux mentionné au a, lorsque le montant des primes versées par l’assuré sur l'ensemble des bons ou contrats de capitalisation ou placements de même nature qu’il a souscrits et qui, au 31 décembre de l’année qui précède le fait générateur d’imposition des produits concernés, n’ont pas déjà fait l'objet d'un remboursement en capital, excède le seuil de 150 000 € ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (234) « – au taux de 35 % pour les contrats d’une durée inférieure à quatre ans et de 15 % pour ceux d’une durée égale ou supérieure à quatre ans, lorsque le montant des primes tel que défini à l’alinéa précédent n’excède pas le seuil prévu à ce même alinéa. » ;
 
@@ -3936,7 +3852,6 @@ L'impôt retenu à la source est imputé sur l'imposition à taux forfaitaire da
 « au premier alinéa de l’article 124 B ».
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 89 -->
 
 (252) Z ter. – Au premier alinéa du 1 du I de l’article 223 sexies, les mots : « au 1 de l’article 150-0 D » sont remplacés par les mots : « au 1 ter ou au 1 quater de l’article 150-0 D ».
 
@@ -3999,7 +3914,6 @@ sont remplacés par les mots : « au 1 du II et au II bis de l’article 125-0 A
 (279) B. – A l’article L. 765-13, dans sa rédaction issue du V de l’article 17 de l’ordonnance n° 2016-1635 du 1er décembre 2016 renforçant le dispositif français de lutte contre le blanchiment et le financement du terrorisme :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (280) 1° Au deuxième alinéa, la référence : « L. 561-14-1 » est remplacée par la référence : « L. 561-15 » ;
 
@@ -4048,7 +3962,6 @@ sont remplacés par les mots : « au 1 du II et au II bis de l’article 125-0 A
 (302) 2° Aux bons de souscription de parts de créateur d’entreprise mentionnés à l’article 163 bis G du code général des impôts attribués à compter du 1er janvier 2018.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 91 -->
 
 ## Évaluation préalable de l’article
 
@@ -4075,7 +3988,6 @@ Toutefois, les contribuables personnes physiques peuvent demander, sur leur déc
 Lorsque les distributions et gains susmentionnés sont perçus ou réalisés par des personnes physiques ou morales domiciliées ou établies dans un ETNC au sens de l’article 238-0 A du CGI, ces produits sont soumis au prélèvement au taux de 75 %, quel que soit le pourcentage de détention dans la société cible.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 1.1.2 S’agissant des revenus de capitaux mobiliers (RCM)
 
@@ -4108,7 +4020,6 @@ De même, le gain de retrait ou de rachat effectué sur un PEA ou PEA-PME béné
 En revanche, lorsque cet événement intervient avant ce délai, le gain est imposable à l’IR, au taux forfaitaire de 22,5 % (clôture avant 2 ans) ou 19 % (clôture avant 5 ans), auquel s’ajoutent les prélèvements sociaux. Cette imposition intervient en N+ 1 au regard des éléments déclarés par le contribuable sur sa déclaration de revenus.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 93 -->
 
 ###### 1.1.2.2 Produits des bons et contrats de capitalisation et placements de même nature
 
@@ -4163,7 +4074,6 @@ Les produits sont exonérés de l’IR dans les cas suivants :
 - décès.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -4204,7 +4114,6 @@ Dernière modification : article 17 de la loi n° 2013-1278 du 29 décembre 2013
 Dernière modification : article 36 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 95 -->
 
 - l’article 150-0 B ter du CGI substitue au mécanisme du sursis d’imposition prévu à l’article 150-0 B du CGI celui d’un report d’imposition automatique des plus-values d’apport de titres à une société contrôlée par l’apporteur à l’issue de cette opération, toutes conditions étant remplies.
 
@@ -4249,7 +4158,6 @@ Dernière modification : article 91 de la loi n° 2016-1918 du 29 décembre 2016
 - l’article 200 A du CGI prévoit notamment les modalités d’imposition des gains de cession mentionnés à l’article 150-0 A du CGI au barème progressif de l’IR.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 - l'article 223 sexies du CGI régit la CEHR.
 
@@ -4298,7 +4206,6 @@ La « barémisation » des revenus du capital telle qu’elle résulte des artic
 Par ailleurs, la « barémisation » constitue une exception au regard de la tendance observée dans l’Union Européenne : l’imposition proportionnelle des revenus du capital est actuellement le régime de droit commun d’imposition des intérêts et des dividendes dans 80 % des Etats membres de l’Union Européenne, et dans 60 % des Etats membres pour les plus-values mobilières.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 97 -->
 
 La mise en place d’une taxation forfaitaire sur les revenus du capital, assise sur une même assiette brute sous réserve de quelques mécanismes de correction, présenterait donc de nombreux avantages. Cette taxation forfaitaire permettrait de simplifier le système fiscal en le rendant plus homogène et en affichant un taux unique d’imposition.
 
@@ -4329,7 +4236,6 @@ L’abattement d’assiette sur les produits des contrats de plus de 6 ans (cont
 Enfin, les produits des contrats d’assurance vie seront intégrés au calendrier général de recouvrement de l’impôt dû sur les RCM (prélèvement contemporain non libératoire sauf cas de dispense, puis imposition définitive en N+ 1 au taux de 12,8 % avec possibilité d’opter, pour l’ensemble de ses revenus du capital dans le champ de la réforme, pour le barème de l’IR).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 1.4.1.2 Sur les PEL et les CEL
 
@@ -4366,7 +4272,6 @@ Le régime dit de l’anonymat fiscal découlait de la portabilité de certains 
 Depuis la loi n° 90-614 du 12 juillet 1990 relative à la participation des organismes financiers à la lutte contre le blanchiment des capitaux provenant du trafic des stupéfiants, les établissements financiers ont l’obligation de connaître l’identité de leurs clients. Toutefois, l’article 13 de ladite loi a précisé que le régime de l’anonymat fiscal était maintenu, en ne revenant pas sur l’impossibilité de l’administration fiscale d’accéder aux informations sur les titulaires de ces bons et contrats.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 99 -->
 
 De plus, l’inscription au nominatif des bons des établissements de crédits, par l’ordonnance n° 2016-520 du 28 avril 2016 relative aux bons de caisse, a réduit le champ de la portabilité des titres et l’intérêt de l’anonymat fiscal. Or, l’impossibilité de l’administration fiscale d’accéder aux informations sur les titulaires de ces bons est contraire au droit de l'Union européenne ainsi qu’aux standards internationaux de l'échange de renseignements.
 
@@ -4399,7 +4304,6 @@ Option n° 1 : cette option présente l’inconvénient de désavantager les con
 Option n° 2 : cette option permet de répondre à l’objectif de simplification de la fiscalité de l’épargne des particuliers tout en tenant compte de la situation des contribuables dont l’imposition résultant de l’application du barème de l’IR serait plus favorable.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -4436,7 +4340,6 @@ En outre, le paragraphe 2° du I de l'article 34 de la loi organique n° 2001-69
 La mesure proposée affecte l'équilibre budgétaire de l’année 2018 et se rattache donc à la première partie de la loi de finances.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 101 -->
 
 ##### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -4501,7 +4404,6 @@ La mise en place de l’imposition forfaitaire unique permettra d’améliorer l
 La fiscalité française applicable aux revenus du capital des ménages présente plusieurs caractéristiques distinctives.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Premièrement, la fiscalité française des revenus du capital a largement recours au barème progressif de l’IR, ce qui constitue une originalité en Europe où la grande majorité des pays applique une imposition proportionnelle des revenus du capital. C’est notamment le cas de l’Allemagne, de la Belgique, de l’Italie, du Portugal, des Pays -Bas et des pays scandinaves.
 
@@ -4536,7 +4438,6 @@ Cette mesure n'a pas d'impact sur la stratégie d'ensemble relative aux personne
 La réforme aura, par effet induit, un impact positif sur l’activité et donc, à terme, sur l’emploi (cf point 4.1.1).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 103 -->
 
 ###### 4.1.6 Incidences environnementales
 
@@ -4591,7 +4492,6 @@ Le coût de l'imposition forfaitaire à l'impôt sur le revenu est  estimé à 1
 Aucune consultation obligatoire n’est requise.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -4612,7 +4512,6 @@ Aménagement des imprimés déclaratifs n° 2042, 2777, 2778 et 2561.
 La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 105 -->
 
 ### Article 12 : Création de l'impôt sur la fortune immobilière et suppression de l'ISF
 
@@ -4659,7 +4558,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (21) « 3° Aucun rehaussement n'est effectué si le redevable, de bonne foi, démontre qu’il n'était pas en mesure de disposer des informations nécessaires à l’estimation de la fraction de la valeur des parts ou actions mentionnées au premier alinéa du 2° du présent article représentative des biens ou droits immobiliers qu’il détient indirectement.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (22) Cette disposition ne s’applique pas si le redevable contrôle, au sens du 2° du III de l'article 150-0 B ter, les sociétés ou organismes composant la chaîne de participations au travers de laquelle il détient les biens ou droits immobiliers considérés ; ou si l'une des personnes mentionnée au 1° se réserve, en fait ou en droit, la jouissance des biens ou droits immobiliers que le redevable détient indirectement.
 
@@ -4696,7 +4594,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (38) « Art. 972. – La valeur de rachat des contrats d'assurance rachetables exprimés en unités de compte visées au deuxième alinéa de l'article L. 131-1 du code des assurances est incluse dans le patrimoine du souscripteur, à hauteur de la fraction de leur valeur représentative des actifs mentionnés à l'article 965 appréciée dans les conditions prévues à ce même article.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 107 -->
 
 (39) « Section III Règles de l’évaluation des biens
 
@@ -4739,7 +4636,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (58) « Art. 975. – I. Sont exonérés les biens ou droits immobiliers mentionnés au 1° de l'article 965 et les parts ou actions mentionnées au 2° du même article représentatives de ces mêmes biens ou droits, lorsque ces biens ou droits immobiliers sont affectés à l’activité principale industrielle, commerciale, artisanale, agricole ou libérale des personnes mentionnées au 1° de l'article précité.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (59) « Les biens ou droits mentionnés au premier alinéa affectés à différentes activités pour lesquelles le redevable remplit les conditions prévues à l'alinéa précédent sont également exonérés lorsque les différentes activités professionnelles exercées sont soit similaires, soit connexes et complémentaires. Toutefois, pour l'application du présent alinéa, la condition d'activité principale s'apprécie au regard de l'ensemble des activités précitées.
 
@@ -4772,7 +4668,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (73) « 2. Sont également exonérés les biens ou droits immobiliers mentionnés au 1 affectés à l’activité industrielle, commerciale, artisanale, agricole ou libérale d’une société soumise, de droit ou sur option, à l’impôt sur les sociétés détenue directement par le gérant nommé conformément aux statuts d'une société à responsabilité limitée ou en commandite par actions, le président, le directeur général, le président du conseil de surveillance ou le membre du directoire d'une société par actions, qui remplit les conditions prévues au 1° du 1, lorsque la valeur des titres qu’il détient dans cette société excède 50 % de la valeur brute du patrimoine total du redevable, y compris les biens ou droits immobiliers précités.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 109 -->
 
 (74) « IV. – 1. Sont également exonérés les biens ou droits immobiliers mentionnés au 1° de l'article 965 et les parts ou actions mentionnées au 2° du même article représentatives de ces mêmes biens ou droits, lorsque ces biens et droits immobiliers sont affectés à l’activité industrielle, commerciale, artisanale, agricole ou libérale de plusieurs sociétés soumises, de droit ou sur option, à l’impôt sur les sociétés lorsque chaque participation, prise isolément, satisfait aux conditions prévues au III. Toutefois, la condition de rémunération prévue à la seconde phrase du second alinéa du 1° du 1 du III est respectée si la somme des rémunérations perçues au titre des fonctions énumérées au premier alinéa du même 1° dans les sociétés dont le redevable possède des parts ou actions représente plus de la moitié des revenus mentionnés à la même phrase.
 
@@ -4801,7 +4696,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (86) « Les biens ruraux et les parts de groupements fonciers agricoles et de groupements agricoles fonciers représentatives de ces mêmes biens, donnés à bail dans les conditions prévues au premier alinéa du III lorsqu'ils sont mis à la disposition d'une société mentionnée à l’alinéa précédent ou lorsque le droit au bail y afférent est apporté à une société de même nature, dans les conditions prévues respectivement aux articles L. 411-37 et L. 411-38 du code rural et de la pêche maritime, sont exonérés dans les mêmes proportions et sous les mêmes conditions que celles définies au premier alinéa.»
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (87) « Section VI Calcul de l’impôt
 
@@ -4849,7 +4743,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (103) « Lorsque les dons et versements ont été effectués au profit d'un organisme non agréé dont le siège est situé dans un Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales, la réduction d'impôt obtenue fait l'objet d'une reprise, sauf lorsque le contribuable a produit dans le délai de dépôt de déclaration les pièces justificatives attestant que cet organisme poursuit des objectifs et présente des caractéristiques similaires aux organismes dont le siège est situé en France répondant aux conditions fixées par le présent article.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 111 -->
 
 (104) « Un décret fixe les conditions d'application des douzième et treizième alinéas et notamment la durée de validité ainsi que les modalités de délivrance, de publicité et de retrait de l'agrément.
 
@@ -4890,7 +4783,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (122) « II. – Un décret détermine les modalités d'application du I, notamment les obligations déclaratives incombant aux redevables et aux sociétés ou organismes mentionnés à l'article 965.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (123) « Art. 983. – Les personnes possédant des actifs mentionnés à l'article 965 situés en France sans y avoir leur domicile fiscal ainsi que les personnes mentionnées au 2 de l'article 4 B peuvent être invitées par le service des impôts à désigner un représentant en France dans les conditions prévues à l'article 164 D.
 
@@ -4941,7 +4833,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (146) – au premier alinéa du 2°, les mots : « biens et droits autres que les placements financiers mentionnés à l'article 885 L situés en France et des produits capitalisés » sont remplacés par les mots : « actifs mentionnés au 2° de l’article 964 » ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 113 -->
 
 (147) – au quatrième alinéa, les mots : « bien, droits et produits capitalisés » sont remplacés par les mots : « actifs mentionnés  aux 1° et 2° » ;
 
@@ -5004,7 +4895,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (176) 30° L'article 1723 ter-00 A est abrogé.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (177) II. – Le livre des procédures fiscales est ainsi modifié :
 
@@ -5061,7 +4951,6 @@ La mesure envisagée a vocation à s’appliquer pour une durée indéterminée.
 (203) 2° Au dernier alinéa de l’article L. 214-121, la référence : « 885 H » est remplacée par la référence : « 976 ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 115 -->
 
 (204) V. – L'article L. 122-10 du code du patrimoine est abrogé.
 
@@ -5104,7 +4993,6 @@ Outre les biens détenus directement en pleine propriété, le redevable est ég
 Le bien professionnel, qui constitue l’outil de travail du redevable, est exonéré d'ISF. Lorsque l'activité est exercée dans une société soumise à l'impôt sur les sociétés, le redevable doit y exercer une fonction de direction donnant lieu à une rémunération normale représentant la majorité de ses revenus d’activité et en détenir au moins 25 % des droits de vote, seul ou avec son groupe familial (sauf exceptions), pour pouvoir bénéficier de l'exonération des titres de la société qu'il détient.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Le patrimoine est, sauf exception, évalué à sa valeur vénale au 1er janvier de l’année d’imposition.
 
@@ -5154,7 +5042,6 @@ Il est acquitté chaque année par environ 350 000 redevables pour un rendement 
 [^16]: 16 Décision du Conseil Constitutionnel n° 2012-662 du 29 décembre 2012 portant sur l'article 13 de la loi de finances pour 2013.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 117 -->
 
 La réduction ISF-PME représente un coût fiscal annuel d'environ 550 millions d'euros17 (M€), et la réduction ISF-dons un coût fiscal annuel d'environ 150 M€18.
 
@@ -5199,7 +5086,6 @@ En cas de détention directe, comme en cas de détention indirecte, les immeuble
 [^18]: 18 Coût de la dépense fiscale pour 2017 : 152 millions d'euros (source : Tome II voies et moyens, PLF 2017).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Par ailleurs, afin de tenir compte de la spécificité de la détention indirecte d’immobilier, certaines règles particulières s’appliqueront pour la prise en compte, dans l’assiette de l'impôt, de la fraction de la valeur des parts de société représentative d’immeubles non affectés à l’activité opérationnelle de celle-ci.
 
@@ -5224,7 +5110,6 @@ Règles d’évaluation des biens et passif déductible :
 L'assiette sera constituée de la valeur vénale totale de l'ensemble des biens et droits immobiliers détenus directement ou indirectement par le redevable. Les immeubles non affectés à l’activité professionnelle du redevable seront retenus pour leur valeur vénale et les titres de sociétés pour la fraction de leur valeur représentative d’immeubles non affectés à leur activité opérationnelle. Afin d'assurer une imposition des biens détenus directement proportionnée aux capacités contributives réelles des redevables, l'imposition sera assise sur la valeur nette des biens appréciée au 1 er janvier de l'année d'imposition, c'est-à-dire sur leur valeur de marché à cette date diminuée du passif qui leur est rattachable. Par ailleurs, pour éviter tout abus, la valorisation des parts ou actions détenues par le redevable se fera sans tenir compte des dettes contractées, par la société émettrice de ces parts ou actions, à l’occasion du rachat d’un bien ou droit immobilier du redevable.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 119 -->
 
 C'est donc la véritable valeur du patrimoine du contribuable qui sera dans tous les cas utilisée pour asseoir l'impôt. Conformément à ces principes, seront déductibles de la valeur brute des biens les dépenses d'acquisition, de réparation, d'entretien, d'amélioration, de construction ou de reconstruction et d'agrandissement engagées au titre de ces biens et effectivement supportées par le redevable, ainsi que les dépenses d’acquisitions des titres entrant dans l’assiette de l’impôt. Certaines dettes, correspondant à des flux intra-foyer fiscal (dettes contractées entre les membres du foyer et/ou leurs entreprises), seront cependant neutralisées afin d'obtenir une image fidèle du patrimoine du foyer fiscal. De même, afin d’éviter la création de dettes dans le seul but de contourner le paiement de l’impôt, certaines dettes ne seront pas admises en déduction (prêt dont le remboursement du capital se fait au terme du contrat, prêt auprès de sociétés que le redevable contrôle). Enfin, lorsque les biens soumis à l’impôt auront une valeur supérieure à 5 M€ et que la dette y afférente représentera plus de 60 % de leur valeur, la fraction des dettes dépassant cette limite ne sera déductible qu'à hauteur de 50 % de sa valeur.
 
@@ -5255,7 +5140,6 @@ La déclaration de l'impôt par l'intermédiaire de cases spécifiques prévues 
 Afin de garantir le contrôle effectif de la contribution, tous les redevables seront tenus au dépôt avec leur déclaration d’annexes détaillant la composition précise et la valeur des actifs imposables.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 1.4.7 Entrée en vigueur
 
@@ -5306,7 +5190,6 @@ Modification des articles :
 - Articles 83, 150 duodecies, 150-0 B bis, 150-0 C, 150 U, 151 septies A, 151 nonies, 167 bis, 199 terdecies-0 A, 199 terdecies-0 AA, 208 D, 757 C, 787 B , 990 I, 990 J, 1391 B ter, 1413 bis, 1605 bis, 1649 AB, 1653 B, 1681 sexies, 1691 bis, 1716 bis, 1723 ter-00 B, 1727, 1728, 1729-0 A, 1730, 1731 bis, 1840 C du CGI;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 121 -->
 
 - Articles L. 11 A, L. 18, L. 23 A , L. 59 B, L. 66, L. 72 A , L. 102 E, L. 107 B, L. 139 B, L. 180, L. 181-0 A, L. 183 A, L. 199 et L. 253 du livre des procédures fiscales ;
 
@@ -5369,7 +5252,6 @@ La réforme proposée n’a pas d’incidence sur l’égalité entre les hommes
 La réforme proposée n’a pas d’incidence sur la stratégie d’ensemble relative aux personnes en situation de handicap.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.5 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -5432,7 +5314,6 @@ Au final, le rendement de l’IFI sur la détention immobilière directe est est
 ##### Patrimoines > 2,57 M€
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 123 -->
 
 La seule source de données disponibles pour estimer individuellement la détention indirecte d’immeubles est la déclaration de revenus fonciers 2044 qui distingue les revenus fonciers procurés par les immeubles détenus via des sociétés civiles des revenus fonciers détenus directement. Ces déclarations sont uniquement disponibles si le redevable a choisi de télédéclarer ses revenus fonciers. L’information est donc parcellaire mais représente néanmoins 29 000 redevables ISF 2016 sur les 99 000 étudiés. Aucune information n’est en revanche disponible sur les détentions d’immeubles via des sociétés à l’IS.
 
@@ -5473,7 +5354,6 @@ Le dispositif proposé requiert la mise en place d'un nouveau circuit déclarati
 La réforme est pérenne.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 13 : Suppression de la contribution de 3% sur les revenus distribués
 
@@ -5512,7 +5392,6 @@ En outre, certains montants distribués sont exclus de l’assiette de la contri
 L’article 235 ter ZCA du CGI a été modifié en dernier lieu par l’article 95 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016, qui a étendu, à compter du 1er janvier 2017 et pour se mettre en conformité avec le droit constitutionnel (décision n° 2016-571 QPC du 30 septembre 2016), l’exonération de contribution de 3 %, prévue pour les distributions effectuées entre sociétés d’un même groupe fiscal français. Cette extension concerne les montants distribués entre sociétés de l’EEE (hors Liechtenstein) qui remplissent les conditions pour être membres d’un groupe fiscal au sens des articles 223 A ou 223 A bis du CGI, sans pour autant s’être effectivement constituées sous la forme d’un tel groupe.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 125 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -5551,7 +5430,6 @@ Option n° 2 : modifier l’assiette de la contribution de 3 % afin de se confor
 Les deux options permettent de se mettre en conformité avec le droit de l’Union européenne :
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Option n° 1 : elle permet de façon simple d’écarter tout risque juridique futur, tout en s’inscrivant dans le cadre de la politique du Gouvernement en faveur de l’attractivité du territoire et de la compétitivité des entreprises. Elle est cohérente avec la politique de baisse de l’IS ;
 
@@ -5608,7 +5486,6 @@ Comme exposé ci-avant, l’abrogation de la contribution de 3 % permet de mettr
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 127 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -5663,7 +5540,6 @@ La mesure ne présente pas d'impact sur la jeunesse.
 Cette mesure est sans incidence sur l’emploi public et la charge administrative.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -5696,7 +5572,6 @@ La mesure ne requiert pas de moyen particulier pour sa mise en œuvre.
 Les dispositions proposées sont pérennes.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 129 -->
 
 ### Article 14 : Suppression du dispositif d'encadrement de la déductibilité des charges financières afférentes à l'acquisition de certains titres de participation
 
@@ -5733,7 +5608,6 @@ Le dispositif n'est toutefois pas applicable lorsque la valeur totale des titres
 Le mécanisme d'encadrement de la déductibilité des charges financières afférentes à l'acquisition de certains titres de participation a été créé par l'article 40 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011. Ce mécanisme a été conçu pour lutter contre certains abus consistant à localiser en France les charges financières liées à l'acquisition de titres de participation dans des sociétés qui ne sont pas contrôlées par une société française, conduisant ainsi à réduire le résultat imposable de l'entreprise localisée en France supportant de telles charges. En effet, à l'époque, le régime de la déductibilité des intérêts d’emprunt applicable en France était l’un des plus favorables de l’Union européenne, puisqu’il permettait aux entreprises de déduire de leur résultat fiscal l’intégralité des charges financières qu’elles supportaient.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Par la suite, l'article 23 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 a créé un mécanisme général de limitation de la déductibilité des charges financières (dit mécanisme du « rabot ») à l'article 212 bis du CGI (et à l'article 223 B bis du CGI pour les groupes fiscaux). En outre cet article a précisé l'articulation entre les différents dispositifs relatifs aux charges financières des entreprises. Ainsi, les fractions d'intérêts non déductibles au cours d'un exercice en application de l'article 212 du CGI, ou des six derniers alinéas de l'article 223 B du même code19, ne doivent pas être prises en compte pour le calcul des charges financières rapportées au bénéfice de l'exercice en application du IX de l'article 209 du CGI. Les fractions des charges financières non admises en déduction en application du IX de l'article 209 et de l'article 212 (ou des six derniers alinéas de l'article 223 B) du CGI ne sont pas prises en compte pour le calcul du « rabot ».
 
@@ -5768,7 +5642,6 @@ L'option n° 2 permet d’atteindre l'objectif poursuivi tout en simplifiant la 
 [^19]: 19 Ces dispositifs sont ceux relatifs au taux d'intérêt limite rémunérant les sommes laissées ou mises à disposition par une entreprise liée (a du I de l'article 212), à la non déductibilité des charges financières en cas de faible imposition ou d'exonération des produits correspondants (b du I de l'article 212) et à la lutte contre la sous-capitalisation (II de l'article 212 et article 223 B pour les sociétés membres d'un groupe fiscal).
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 131 -->
 
 #### 3. Dispositif juridique
 
@@ -5827,7 +5700,6 @@ La suppression du dispositif ne devrait pas avoir d’impact notable sur le comp
 Le gain pour les sociétés n'est pas chiffré faute de données disponibles.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.3 Impact en matière d’égalité entre les hommes et les femmes
 
@@ -5880,7 +5752,6 @@ Les liasses fiscales déposées par les entreprises et les données disponibles 
 Aucune consultation obligatoire n'est nécessaire.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 133 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -5901,7 +5772,6 @@ Aucune autre formalité n’est nécessaire à la mise en place du dispositif.
 La disposition proposée est pérenne.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 15 : Modification de l'assiette de la taxe sur les transactions financières
 
@@ -5940,7 +5810,6 @@ L’extension de l’assiette de la TTF aux transactions infrajournalières, tel
 Il résulterait de cette disposition d’importantes difficultés techniques d’adaptation des systèmes informatiques de traitement des négociations des intermédiaires financiers et un affaiblissement de l’attractivité de la place de Paris.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 135 -->
 
 L’abrogation de l’article 62 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 tire les conséquences de ce constat.
 
@@ -5985,7 +5854,6 @@ Il est proposé d’abroger l’article 62 de la loi n° 2016-1917 du 29 décemb
 Ces mesures ne visent pas à transposer en droit français des normes juridiques européennes. Elles sont par ailleurs compatibles avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -6048,7 +5916,6 @@ Cette mesure favorise l'implantation en France de nouvelles activités et donc l
 La réforme proposée n'a pas d'incidences environnementales.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 137 -->
 
 ###### 4.1.7 Impact sur la jeunesse
 
@@ -6103,7 +5970,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La réforme proposée est pérenne.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 16 : Fixation pour 2018 de la dotation globale de fonctionnement (DGF) et des allocations compensatrices d’exonérations d’impôts directs locaux (IDL)
 
@@ -6160,7 +6026,6 @@ La réforme proposée est pérenne.
 (26) « À compter de 2018, les taux d'évolution fixés depuis 2009 et jusqu'à 2017 sont appliqués aux mêmes compensations. »
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 139 -->
 
 (27) I. - Le B du II de l'article 49 de la loi n° 2014-1655 du 29 décembre 2014 précitée est complété par un alinéa ainsi rédigé :
 
@@ -6207,7 +6072,6 @@ La réforme proposée est pérenne.
 (48) 2° Au deuxième alinéa du III du 2.1 du 2, après la deuxième occurrence de la référence : « 1.1 », sont insérés les mots : « avant application de la minoration prévue au 1.6 du présent article ».
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (49) IV. - Le taux d'évolution en 2018 de la dotation de compensation mentionnée dans les dispositions modifiées au K du III du présent article est celui qui, appliqué au montant total à verser au titre de l'année 2017 pour cette dotation, aboutit à un montant total pour 2018 de 41 775 096 €.
 
@@ -6240,7 +6104,6 @@ Les exonérations concernent l’ensemble des impositions directes locales (IDL)
 Chaque année et afin de respecter la trajectoire des concours financiers de l’État aux collectivités locales, une partie des compensations d’exonérations est minorée en loi de finances. En LFI pour 2017, lors de sa promulgation, l’assiette des variables soumises à minoration s’est ainsi élevée à 2 958 M€.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 141 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -6281,7 +6144,6 @@ Il doit également prendre en compte les conséquences d’une augmentation de l
 Les variables d’ajustement doivent être adaptées au regard de l’évolution des concours financiers de l’État aux collectivités. Ainsi, pour 2018, le Gouvernement propose un élargissement de l’assiette des variables actuellement applicable en y incluant désormais la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) des communes et établissements publics de coopération intercommunale à fiscalité propre.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -6320,7 +6182,6 @@ Option 2 : minorer les allocations compensatrices de fiscalité directe locale s
 Sans élargissement à la DCRTP du bloc communal, le taux de minoration des autres variables qui restent soumises à minoration serait plus élevé.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 143 -->
 
 ##### Option 2 :
 
@@ -6377,7 +6238,6 @@ En ce qui concerne les variables d’ajustement, sont modifiés :
 - l’article 149 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2016.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -6434,7 +6294,6 @@ La suppression de la DGF des régions n’a pas d’incidence sur l’équilibre
 La progression de 190 M€ des dotations de péréquation, dont la moitié est financée par minoration de diverses compensations d’exonération extérieures à la DGF et l’autre moitié au sein de la DGF, permettra de renforcer la vocation péréquatrice du principal concours financier de l’État. Bénéficieront notamment de cette mesure les deux premiers tiers des communes de plus de 10 000 habitants éligibles à la dotation de solidarité urbaine, la plupart des communes rurales éligibles à une des fractions de la dotation de solidarité rurale ainsi que les communes ultramarines.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 145 -->
 
 La réfaction de DGF au titre de la recentralisation sanitaire est sans impact pour les départements concernés puisque cette baisse de leurs ressources s’accompagne parallèlement d’une baisse de leurs charges, les compétences étant recentralisées.
 
@@ -6491,7 +6350,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Cette disposition ne nécessite pas de dispositif particulier de suivi.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 17 : Compensation des transferts de compétences aux régions et aux départements par attribution d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
 
@@ -6566,7 +6424,6 @@ Cette disposition ne nécessite pas de dispositif particulier de suivi.
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 147 -->
 
 ».
 
@@ -6595,7 +6452,6 @@ Afin de compenser les charges résultant, pour le département, de cette créati
 Les régions bénéficient, pour le développement de l’apprentissage, d’une ressource régionale pour l’apprentissage financée par une fraction de la taxe d’apprentissage et complétée d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE), dont l’évolution est indexée sur la progression de la masse salariale au cours de l’année n-2. En 2017, le montant de cette part s’est élevé à 150 543 000 €.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### Pour ce qui concerne la compensation du transfert des actions prévues à l’article L. 5522-21 du code du travail à plusieurs collectivités d’outre-mer (III)
 
@@ -6640,7 +6496,6 @@ Ces deux articles ont été modifiés par l’article 1er de la loi n° 2016-191
 L’accompagnement à la création et à la reprise d’entreprise est prévu par les articles L. 5 141-5 et L. 5 522-21 du code du travail. Les modalités de mise en œuvre des actions d’accompagnement à la création et à la reprise d’entreprises ont été précisées par le décret n° 2010-1642 du 23 décembre 2010 relatif à l’organisation et à la labellisation d’actions de conseil et d’accompagnement au bénéfice des créateurs et repreneurs d’entreprise (articles R. 5141-1 et R. 5141-29 à R. 5141-33 du code du travail).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 149 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -6681,7 +6536,6 @@ L’objectif visé est d’actualiser la fraction de TICPE versée pour la compe
 L’objectif visé est d’assurer que le montant de TICPE qui vient compléter la fraction régionale pour l’apprentissage soit conforme aux dispositions de l’article 29 de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015 permettant ainsi aux régions de disposer d’une ressource dynamique pour le développement de l’apprentissage.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### Pour ce qui concerne la compensation du transfert des actions prévues à l’article L. 5522-21 du code du travail à plusieurs collectivités d’outre-mer (III)
 
@@ -6734,7 +6588,6 @@ Option 1   : Une modification de la DGF présenterait l’avantage de simplifier
 Option 2   : L’attribution d’impositions de toute nature présente l’avantage de contribuer à l’autonomie financière des collectivités concernées.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 151 -->
 
 ##### Pour ce qui concerne la ressource régionale pour l’apprentissage (II)
 
@@ -6781,7 +6634,6 @@ Il est nécessaire de modifier l’article 38 de la loi n° 2015-1785 du 29 déc
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p152-t148 pages=152 -->
 - **Titre** : 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
@@ -6840,7 +6692,6 @@ Les mesures proposées ont un impact financier sur l’État et la collectivité
 Les mesures proposées n’ont pas d’incidence directe en matière d’égalité entre les femmes et les hommes.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 153 -->
 
 ###### 4.1.4 Impact sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -6906,7 +6757,6 @@ La mesure n’a pas d’incidence directe sur l’emploi public et la charge adm
 Le montant de la compensation a été déterminé conformément au droit commun et en cohérence avec les modalités retenues pour la métropole (article 27 de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale et décret n° 2015-672 du 15 juin 2015 pris pour son application), soit sur la base d’une moyenne des dépenses actualisées constatées durant les trois années précédant le transfert. À titre provisionnel et dans l’attente de connaître les dépenses de l’État pour 2017, la compensation est basée sur les années 2014, 2015 et 2016.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Le montant de la compensation s’élève à 917 431 €.
 
@@ -6945,7 +6795,6 @@ La consultation des organes délibérants des collectivités d’outre-mer conce
 De plus, s’agissant d’un transfert de compétences aux collectivités territoriales ayant pour conséquence d’accroître les charges de celles-ci, il sera nécessaire de consulter la Commission consultative d’évaluation des charges (CCEC) ainsi que le comité local d’évaluation des charges de Mayotte prévu à l’article L. 1711-3 du CGCT.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 155 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -6976,7 +6825,6 @@ Les mesures proposées ne requièrent pas de moyens particuliers pour leur mise 
 Il sera rendu compte des effets de ces dispositions dans le cadre du document annexé au projet de loi de finances intitulé « Transferts financiers de l’État aux collectivités territoriales. »
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 19 : Mesures relatives à l’ajustement des ressources affectées à des organismes chargés de missions de service public
 
@@ -7062,7 +6910,6 @@ Chambres des métiers et de l’artisanat 39 869 »
 (32) 29° A la soixante-dix-neuvième ligne, colonne C, le montant : « 559 » est remplacé par le montant : « 709 » ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 157 -->
 
 (33) 30° A la quatre-vingt-quatrième ligne, colonne C, le montant : « 385 000 » est remplacé par le montant : « 395 000 » ;
 
@@ -7113,7 +6960,6 @@ Chambres des métiers et de l’artisanat 39 869 »
 En application de l’article 2 de la loi organique relative aux lois de finances, des impositions de toute nature peuvent être directement affectées à des tiers « à raison des missions de service public » qui leur sont confiées. L’article 36 prévoit, en outre, que cette affectation ne peut résulter que d’une disposition en loi de finances lorsqu’il s’agit d’une ressource établie au profit de l’État.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 L’affectation à un tiers d’une imposition de toute nature relève du domaine de la loi au même titre que la fixation de l’assiette, du taux et des modalités de recouvrement en vertu de l’article 34 de la LOLF. Une fois le principe de l’affectation inscrit dans la loi, l’affectation est reconduite chaque année au sein de l’article autorisant la perception des impôts et l’accroissement du produit de celle-ci revient à l’organisme affectataire.
 
@@ -7142,7 +6988,6 @@ Dans le prolongement de l’article 16 de la loi n° 2014-1653 du 29 décembre 2
 - Le Centre technique des industries de la fonderie est un centre de recherche et développement français, établissement d’utilité publique, spécialisé en fonderie et en matériaux et produits métalliques. Ce centre de recherche bénéficie du produit de la taxe sur les produits de fonderie prévue au H de l’article 71 de la loi n° 2003-1312 du 30 décembre 2003 de finances rectificative pour 2003. Le produit de cette taxe concourt au financement des missions de recherche, de développement, d'innovation et de transfert de technologies qui sont dévolues à ce centre de recherche en application de l'article L. 521-2 du code de la recherche ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 159 -->
 
 - L’institut des corps gras est un centre technique industriel qui bénéficie d’une taxe sur les corps gras définie au G de l'article 71 de la loi de finances rectificative pour 2003. Le produit de cette taxe couvre le financement des missions de recherche, de développement, d'innovation et de transfert de technologie qui lui sont dévolues en application de l'article L. 521-2 du code de la recherche.
 
@@ -7171,7 +7016,6 @@ Le Fonds national de promotion et de communication de l’artisanat (FNPCA) est 
 Pour ce qui est de la fraction des cotisations mentionnées aux articles L. 452-4 et L. 452-4-1 du code de la construction et de l’habitation (CCH) affectée au Fonds national des aides à la pierre (FNAP), en l’état du droit, son niveau est fixée à 270 M€ pour 2017.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -7220,7 +7064,6 @@ L’article 1601 A du code général des impôts a été modifié par la loi n°
 S’agissant de la pérennisation d’une taxe affectée : Le niveau de la fraction des cotisations mentionnées aux articles L. 452-4 et L. 452-4-1 du CCH affectée au FNAP est fixé pour 2016 par l’article L. 435-1 du même code.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 161 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -7257,7 +7100,6 @@ Cette affectation à l’AFD plutôt qu’au FSD, lequel est abondé exclusiveme
 Pour ces différentes raisons, plusieurs rapports d’évaluation ont appelé à mettre fin à cette affectation directe à l’AFD : assemblées parlementaires (rapport des commissions des finances et des affaires étrangères du Sénat sur l’exécution du budget 2016, rapports d’évaluation des corps d’inspection ministériels, rapport sur l’optimisation de la gestion des dépenses déléguées par l’État à des tiers). Elle répond également à l’engagement du Président de la République de limiter le morcellement du financement de l’aide au développement entre une diversité de canaux extra-budgétaires.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### S’agissant de la réaffectation au sein du budget général de deux taxes affectées :
 
@@ -7300,7 +7142,6 @@ Il est proposé d’intégrer dans le champ du plafonnement prévu par l’artic
 Le présent article vise à rationaliser l’architecture budgétaire de l’aide au développement française, en réduisant le nombre de ses canaux de financement, et à revenir à l’objectif d’origine du FSD, qui est de recueillir l’ensemble des financements innovants du développement et de permettre leur affectation dans le cadre global d’un comité de pilotage, réuni plusieurs fois par an et rassemblant les différentes administrations parties prenantes : ministère chargé des affaires étrangères, ministère chargé de l’économie et ministère chargé du budget.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 163 -->
 
 Ce fonds a fait l’objet d’une réforme fin 2016 (décret du 6 décembre), qui a : 1°) élargi son champ d’intervention, en particulier à l’aide bilatérale, ce qui lui permet désormais d’intervenir sur l’ensemble du champ de l’aide française, selon les besoins et les outils les plus efficaces dans chaque secteur, et 2°) renforcé la transparence et la prévisibilité de la programmation et des dépenses qu’il porte. Une publication de la programmation de ses dépenses est prévue dans les documents annexés aux projets de lois de finances pour conforter ces dispositions (document de politique transversale et rapport annuel de performance).
 
@@ -7345,7 +7186,6 @@ Elle est aussi un gage de l’information du Parlement sur le niveau des ressour
 La loi de finances dispose d’une compétence générale en matière fiscale. Ainsi, la fixation de règles d’encadrement du régime d’affectation d’impositions de toute nature à des tiers (notamment le plafonnement et le taux de la taxe) relève du domaine de la loi de finances en application du a du 7° du II de l’article 34 de la loi organique du 1er août 2001 relative aux lois de finances (LOLF).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 De plus, une fois que le principe du plafonnement est posé, le produit des taxes visées qui excède le plafond revient à l’État. Il en résulte que cette disposition, qui affecte directement les recettes 2017 du budget de l’État, relève de la première partie de la loi de finances en application du 2° du I de l’article 34 de cette même loi organique. En outre, le relèvement de ce plafonnement relève du domaine exclusif des lois de finances en application de l’article 36 de la LOLF puisque seule une loi de finances peut modifier l’affectation (totale ou partielle) d’une ressource établie au profit de l’État (en l’espèce, l’écrêtement est une recette de l’État).
 
@@ -7390,7 +7230,6 @@ Le niveau de ces plafonds a été fixé suivant des critères spécifiques à ch
 De par son mode de fixation, le plafond fixé en loi de finances n’est pas de nature à porter atteinte aux missions de service public confiées aux organismes dont certaines recettes sont plafonnées et partant, il est neutre sur les bénéficiaires de l’intervention publique (particuliers, entreprises, etc.).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 165 -->
 
 ###### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -7441,7 +7280,6 @@ Prises dans leur ensemble les dispositions du présent projet de loi de finances
 La présente disposition est dépourvue d’incidences sur l’emploi et la charge administrative.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -7474,7 +7312,6 @@ Des instructions pourront s’avérer nécessaires pour la régulation des affec
 L’annexe « Voies et moyens » du PLF 2018 développe les données relatives à la prévision d’encaissement des ressources affectées soumises à plafonnement conformément au IV de l’article 46 de la LFI pour 2012.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 167 -->
 
 ### Article 21 : Relèvement du plafond de recettes de la section « Contrôle automatisé » du compte d'affectation spéciale « Contrôle de la circulation et du stationnement routiers »
 
@@ -7513,7 +7350,6 @@ Par ailleurs, les nouveaux radars s’accompagneront de dépenses d’entretien.
 Cela correspond à un besoin de financement supplémentaire estimé à 58,85 M€ pour 2018. Or, le développement et l’entretien des systèmes de radars sont financés à partir de la section 1 du CAS « Contrôle de la circulation et du stationnement routiers ». Il est par conséquent nécessaire de relever le plafond actuel des recettes de cette section de 249 M€ à 307,85 M€.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -7558,7 +7394,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 169 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -7605,7 +7440,6 @@ Les jeunes de moins de 25 ans représentent 23 % des personnes décédées sur l
 La mesure modifie les règles de répartition des recettes des amendes. Elle est donc globalement neutre sur le solde de ces dernières. Le solde budgétaire n’est pas affecté par la présente mesure car aux 58,85 M€ de recettes supplémentaires d’amendes affectées au budget de l’État, correspondent 58,85 M€ de dépenses supplémentaires. Si, à recettes et droit constant, la fraction des amendes revenant à l’AFITF est diminuée, cette mesure ne conduit pas à réduire les moyens de cette agence compte tenu de la dynamique intrinsèque des recettes d’amendes. Sur la base d’une prévision de recettes de 1 006,9 M€, ce sont de l’ordre de 450 M€ qui devraient être affectés à l’AFIT en 2018.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -7640,7 +7474,6 @@ Ce dispositif ne nécessitera pas de mesures d’accompagnement particulières.
 L’utilisation des crédits supplémentaires fera l’objet d’une justification et d’un compte rendu dans le cadre du rapport annuel de performances du CAS « Contrôle de la circulation et du stationnement routiers » remis au Parlement en annexe au projet de loi de règlement annuelle.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 171 -->
 
 ### Article 22 : Modification du financement des trains d’équilibre du territoire via le compte d’affectation spéciale « Services nationaux de transport conventionnés de voyageurs »
 
@@ -7679,7 +7512,6 @@ Ultérieurement, les lois de finances pour 2012, 2013 et 2014 ont successivement
 Enfin, l’article 5 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 et l’article 46 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 ont fait évoluer le montant de la part de TAT affectée au CAS SNCTV (84 M€ en 2016 à titre dérogatoire, et 42 M€ en 2017). L’article 5 précité a également porté le plafond de la TREF à 226 M€ afin de rééquilibrer les produits de la CST et de la TREF pour alléger la fiscalité pesant sur l’activité TGV de la SNCF et mieux la répartir entre les différentes activités de l’entreprise.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -7728,7 +7560,6 @@ Option 2b : le CAS SNTCV bénéficiant d’ores et déjà d’un versement de la
 Option 2c : cette option, qui s’apparente à une logique de subventionnement, réduit la part des recettes qui sont par nature en relation avec les dépenses du compte, notamment la contribution de la route, ce qui va à l’encontre de l’objectif de rééquilibrage du trafic au profit du rail.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 173 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -7775,7 +7606,6 @@ Le présent article permet d’assurer le financement des TET en 2018 et de mett
 Elle n’a pas d’incidences sur les sociétés concessionnaires d’autoroutes, redevables de la TAT. L’enveloppe globale de TAT prélevée reste, en effet, inchangée, seule la répartition de cette ressource entre le CAS SNTCV et le budget général de l’État étant modifiée.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -7826,7 +7656,6 @@ Les dispositions présentées ne requièrent pas de consultation obligatoire.
 Les dispositions présentées n’ont pas fait l’objet de consultations facultatives.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 175 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -7843,7 +7672,6 @@ Sans objet.
 Le suivi du dispositif interviendra notamment dans le cadre des documents budgétaires (PAP et RAP) annexés au projet de loi de finances et au projet de loi de règlement qui sont associés au CAS SNTCV.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 23 : Fixation des recettes et élargissement des dépenses du compte d’affectation spéciale « Transition énergétique »
 
@@ -7892,7 +7720,6 @@ o    la compensation aux opérateurs du service public de l'électricité, en ap
 o    le remboursement de la dette constituée auprès des opérateurs en raison des déficits de compensation des charges de service public par la contribution au service public de l’électricité (CSPE) accumulés avant le 31 décembre 2015 ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 177 -->
 
 o    la compensation, en application de l'article L. 121-36 du même code, des charges imputables aux obligations de service public assignées aux fournisseurs de gaz naturel au titre de l'obligation d'achat de biogaz ;
 
@@ -7925,7 +7752,6 @@ En ce qui concerne les dépenses relatives aux études préalables aux appels d�
 En ce qui concerne les versements aux gestionnaires de réseaux pour des projets d’interconnexion, il s’agit de traduire un engagement de la France auprès de la Commission européenne, qui a permis la validation des dispositifs de soutien par la Commission européenne.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -7964,7 +7790,6 @@ Les dépenses du CAS sont des engagements de compensation, dont le montant est e
 Compte-tenu du fait que le CAS prévoit déjà le financement de telles études, il paraît préférable de retenir l’option 2a et d’élargir le périmètre des études couvertes par le CAS.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 179 -->
 
 #### 3. Dispositif juridique
 
@@ -8021,7 +7846,6 @@ Cette disposition ne nécessite pas de mesure transitoire ou de modalités d’a
 Cette mesure n’a pas d’incidence de nature micro- ou macro-économique.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -8072,7 +7896,6 @@ Sans objet.
 La mesure ne requiert pas de consultation obligatoire.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 181 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -8093,7 +7916,6 @@ Sans objet.
 L’évolution des recettes et des dépenses du compte d’affectation spéciale « Transition énergétique » est retracée dans les documents budgétaires dédiés annexés aux projets de lois de finances et de règlement.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 24 : Modification du barème du malus automobile (compte d'affection spéciale « Aides à l'acquisition de véhicules propres »)
 
@@ -8158,7 +7980,6 @@ L’évolution des recettes et des dépenses du compte d’affectation spéciale
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 183 -->
 
 168 5810 169 6053 170 6300 171 6553 172 6810 173 7073 174 7340 175 7613 176 7890 177 8173 178 8460 179 8753 180 9050 181 9353 182 9660 183 9973 184 10290 185 ≤ taux 10500 » ;
 
@@ -8198,7 +8019,6 @@ L’article 45 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 201
 Les articles D. 251-1 et suivants du titre V du livre II du code de l’énergie prévoient les conditions d’attribution ainsi que le montant et les modalités de versement des aides à l'acquisition et à la location des véhicules peu polluants (dit « bonus »).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Ces dispositions ont été modifiées dernièrement par le décret n° 2016-1980 du 30 décembre 2016 relatif aux aides à l'achat ou à la location des véhicules peu polluants.
 
@@ -8247,7 +8067,6 @@ L’effet incitatif du malus doit être préservé. Les différentes options d�
 Du fait des prévisions d’immatriculations pour 2018 et des perspectives financières du CAS, une augmentation du barème du malus et un abaissement du seuil de déclenchement par rapport à 2017 est nécessaire, afin de maintenir un financement équilibré de l’encouragement à l’achat de voitures peu polluantes.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 185 -->
 
 L’élargissement de l’assiette du mécanisme du bonus-malus renforce le caractère incitatif du dispositif en minimisant les effets de seuil : à partir de 120 g CO2/km, chaque gramme de CO2 supplémentaire émis conduit à une hausse du taux du malus jusqu’au plafond de 10 500 € déclenché à partir de 185 g CO2/km.
 
@@ -8292,7 +8111,6 @@ Le barème proposé s’applique tant en métropole que dans les départements e
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p186-t130 pages=186 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -8343,7 +8161,6 @@ Le dispositif proposé tend à orienter les choix des acheteurs automobilistes v
 La mesure est sans impact sur la jeunesse.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 187 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -8399,7 +8216,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Le dispositif de bonus-malus sera évalué dans le cadre des projets et rapports annuels de performance du compte d’affectation spéciale « Aide à l’acquisition de véhicules propres ».
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 25 : Reconduction et actualisation du dispositif de garantie des ressources de l’audiovisuel public (compte de concours financiers « Avances à l'audiovisuel public »)
 
@@ -8436,7 +8252,6 @@ o   depuis 2016, la part de la taxe sur les opérateurs de communications élect
 Le mécanisme de garantie de ressources pour les organismes de l’audiovisuel public fonctionne de la façon suivante : si les encaissements nets de CAP sont inférieurs à la prévision effectuée chaque année en loi de finances, l’État prend en charge une part plus importante des dégrèvements afin que les recettes du CCF correspondent aux ressources pour les organismes votées en loi de finances initiale. Ce mécanisme de garantie des ressources a été activé en 2010, pour 2,3 M€, et plus récemment en 2016, pour 103,3 M€. L’année 2016 revêt un caractère particulier avec les dégrèvements supplémentaires décidés pour les personnes âgées. En effet, la suppression de la demi-part fiscale supplémentaire dite des « vieux parents » ou des « veufs et veuves » avait rendu certains foyers redevables de la CAP en 2015, ce dont le gouvernement a tenu compte par une exonération exceptionnelle, régularisée en 2016. Cela a donné lieu à une baisse des encaissements nets en 2016, entraînant une activation du mécanisme de garantie. Ce mécanisme peut se traduire par une compensation des dégrèvements par l’État supérieure aux dégrèvements effectivement constatés, comme en 2016.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 189 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -8477,7 +8292,6 @@ L’article proposé comprend ainsi deux dispositions modifiant le VI de l’art
 - l’autre relative au mécanisme de garantie de ressources aux organismes inscrit au 3 du VI de l’article 46 : ce mécanisme prévoit qu’en cas d’encaissements nets de CAP inférieurs à leur niveau prévisionnel, le plafond des dégrèvements décrit précédemment est majoré à due concurrence. Le 2° de l’article proposé actualise le montant prévisionnel d’encaissements nets de CAP.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 3. Dispositif juridique
 
@@ -8530,7 +8344,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La disposition proposée n'a pas d’incidence de nature micro- ou macro-économique.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 191 -->
 
 ###### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -8583,7 +8396,6 @@ La prévision de ressources issues de la CAP (encaissements nets et dégrèvemen
 - une progression de 0,6 % des montants perçus en provenance de professionnels (123,4 M€).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 5. Consultations menées
 
@@ -8616,7 +8428,6 @@ La mise en œuvre de cette disposition sera retracée dans les:
 - les documents budgétaires annexés au projet de loi de finances et au projet de loi de règlement : projets et rapports annuels de performances de la mission « Avances à l’audiovisuel public » ; projets et rapports annuels de performances de la mission « Remboursements et dégrèvements ».
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 193 -->
 
 ### Article 26 : Relations financières entre l’État et la sécurité sociale
 
@@ -8663,7 +8474,6 @@ La mise en œuvre de cette disposition sera retracée dans les:
 (21) V. - Le présent article entre en vigueur le 1er janvier 2018.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ## Évaluation préalable de l’article
 
@@ -8710,7 +8520,6 @@ L’article L. 225-1-1 du code de la sécurité sociale liste les missions de l�
 Les articles L. 381-30 à L. 381-30-3 et L. 381-30-5 du code de la sécurité sociale prévoient la prise en charge, par l’État, du ticket modérateur et du forfait journalier, ainsi que le paiement d’une cotisation pour le financement des frais de santé des personnes écrouées.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 195 -->
 
 L’article 4 de la loi n° 94-43 du 18 janvier 1994 relative à la santé publique et à la protection sociale prévoyait, à titre transitoire, la minoration de la cotisation versée par l’État lorsque les détenus ne bénéficient pas d’une prise en charge par le service public hospitalier au sein de l’établissement pénitentiaire.
 
@@ -8759,7 +8568,6 @@ L’option retenue présente plusieurs avantages :
 Le présent article modifie l’affectation de recettes de l’État – en l’espèce, de taxe sur la valeur ajoutée – à la sécurité sociale. Il relève donc du domaine des lois de finances en ce qui concerne les ressources de l’État qui affectent l’équilibre budgétaire, aux termes du 2° du I de l’article 34 de la loi organique du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Le présent article a plusieurs conséquences sur les dépenses budgétaires de l’année 2018, qui se matérialiseront par :
 
@@ -8804,7 +8612,6 @@ Cet article ne nécessite pas de mesure transitoire de mise en œuvre.
 Par ailleurs, s’agissant de mesures relatives aux relations financières entre l’État et la sécurité sociale, il n’y a pas lieu de prévoir d’adaptation dans les collectivités d’outre-mer – la mesure n’est pas applicable à la Polynésie française et à la Nouvelle-Calédonie.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 197 -->
 
 <!-- tableau id=p197-t137 pages=197 -->
 - **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
@@ -8865,7 +8672,6 @@ Les présentes dispositions n’ont pas d’incidences environnementales.
 Les présentes dispositions n’ont pas d’impact sur la jeunesse.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -8916,7 +8722,6 @@ Les articles D. 366 et D. 367 du code de procédure pénale devront être modifi
 Les articles R. 381-100 et D. 381-23 du code de la sécurité sociale devront être abrogés.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 199 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -8935,7 +8740,6 @@ La mise en œuvre des présentes dispositions sera retracée :
 - et dans l’annexe 6 au PLFSS : « Évolution des périmètres d’intervention entre la sécurité sociale et les autres administrations publiques ».
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 38 : Déductibilité à l'IR du supplément de contribution sociale généralisée (CSG) résultant de l'augmentation de son taux
 
@@ -8978,7 +8782,6 @@ Ce taux de 5,1 % correspond au niveau de relèvement du taux de CSG, mis en plac
 [^20]: 20 156 912 € pour l’année 2017. 21 Fixé à 2,4 % par la loi de finances rectificative pour 1993, ce taux a été porté à 3,4 % puis à 7,5 % par les lois de financement de la sécurité sociale pour 1997 et 1998 respectivement - soit une hausse globale de 5,1 points - en contrepartie de la diminution du taux de la cotisation d’assurance maladie à la charge des assurés sociaux.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 201 -->
 
 ###### 1.1.2 CSG sur les revenus de remplacement
 
@@ -9015,7 +8818,6 @@ Cette disposition permet d’éviter que la plus-value imposée au titre d’une
 [^22]: 22 A l’exception des IJSS. 23 En dessous du montant de RFR plancher, fixé à 10 996 € pour la première part de quotient familial, majorée de 2 936 € pour chaque demi-part supplémentaire, le revenu est exonéré de CSG. Le montant plafond de RFR est, quant à lui, fixé à 14 375 € pour la première part de quotient familial, majoré de 3 838 € pour chaque demi-part supplémentaire. Ces montants s'appliquent aux contributions dues au titre des revenus versés à compter du 1er janvier 2017 (III de l'article L.136-8 du code de la sécurité sociale). Des montants de RFR spécifiques sont prévus dans les départements et régions d’outre-mer. 24 Abattement prévu visé au deuxième et au dernier alinéa du a du 5 de l'article 158 du CGI.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p202-t132 pages=202 -->
 - **Titre** : 1.1.4   Tableau récapitulatif
@@ -9059,7 +8861,6 @@ Par ailleurs, la mise en place du prélèvement forfaitaire unique (PFU) sur les
 [^25]: 25 L’assiette de la CSG porte sur 98,25 % du revenu brut.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 203 -->
 
 ###### 1.3.3 Limitation de la déductibilité de la CSG afférente aux revenus du patrimoine ouvrant droit à abattement
 
@@ -9106,7 +8907,6 @@ Option n° 1 : étendre le plafonnement de la déductibilité de la CSG applicab
 Option n° 2 : améliorer le dispositif de plafonnement du droit à déduction pour certains revenus du capital ouvrant droit à abattement en le proportionnant à la part de ces revenus effectivement imposés à l’IR.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -9155,7 +8955,6 @@ Modification de l'article 154 quinquies du CGI.
 Cet article ne vise pas à transposer en droit français des normes juridiques et européennes. Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 205 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -9220,7 +9019,6 @@ La réforme proposée n'a pas d'incidence environnementale.
 La réforme proposée n'a pas d'impact sur la jeunesse.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -9266,7 +9064,6 @@ Le retour IR lié à cette hausse de CSG déductible est calculé, sur chacune d
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 207 -->
 
 Cas particulier des revenus du capital. Le principe général est celui d’une déductibilité de la CSG supplémentaire pour les revenus qui passent au barème (et pas pour les revenus taxés à taux forfaitaire). Le PFU étant mis en place dès 2018, on peut considérer que le retour IR sera nul dans la mesure où les seuls contribuables qui opteront pour le barème seront les foyers non imposés (et dans ce cas, il n’y a pas de retour IR). En première approximation, on peut donc considérer le retour IR nul sur le champ des revenus dans le périmètre du PFU. Toutefois, au sein de l’assiette capital, les revenus fonciers resteront quant à eux systématiquement imposés au barème (car hors champ du PFU). Sur la base des assiettes prévisionnelles pour 2018 et du taux marginal moyen des contribuables qui déclarent des revenus fonciers, on peut évaluer le retour IR lié aux revenus fonciers (et donc en première approximation le retour IR lié à l’assiette capital) à environ 0,2 Md€ en 2019.
 
@@ -9297,7 +9094,6 @@ Adaptation des applications informatiques de liquidation de l’IR, mise à jour
 Il s'agit d'une disposition pérenne.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 39 : Prorogation et recentrage de la réduction d'IR en faveur de l'investissement locatif intermédiaire (dispositif "Pinel")
 
@@ -9340,7 +9136,6 @@ La réduction d’impôt s’applique également aux investissements réalisés 
 Les investissements afférents à des logements situés dans les départements d'outre-mer et les collectivités d'outre-mer ouvrent également droit au bénéfice de l'avantage fiscal.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 209 -->
 
 Pour les investissements réalisés depuis le 1 er septembre 2014, le propriétaire doit s’engager à donner le logement en location pendant une durée minimale, sur option, de six ou neuf ans.
 
@@ -9391,7 +9186,6 @@ Cette reprise du marché témoigne de la réussite du dispositif « Pinel », qu
 Or, ce dispositif arrive à échéance au 31 décembre 2017 et son arrêt serait susceptible d'entraîner une diminution des mises en chantier de logements neufs.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Par ailleurs, la réduction d'impôt « Pinel » s'applique de plein droit dans les communes du territoire situées dans les zones présentant un déséquilibre important entre l'offre et la demande de logements (A, A bis et B1), mais également, sous conditions d'agrément, dans les communes, situées dans des zones présentant une moindre tension mais caractérisées par des besoins particuliers en logement locatif (B2 et C).
 
@@ -9428,7 +9222,6 @@ Option n° 1 : prorogation d'une année du dispositif « Pinel » à paramètres
 Option n° 2 : prorogation de quatre ans du dispositif « Pinel » à paramètres constants, soit jusqu'au 31 décembre 2021 ;
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 211 -->
 
 Option n° 3 : prorogation de quatre ans du dispositif « Pinel », soit jusqu'au 31 décembre 2021, avec un recentrage géographique sur les seules zones les plus tendues entre l'offre et la demande de logements (zones A, A bis et B1).
 
@@ -9479,7 +9272,6 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p212-t127 pages=212 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer 26:
@@ -9532,7 +9324,6 @@ La réforme proposée n'a pas d'impact particulier sur la jeunesse.
 [^26]: 26 La réduction d'impôt s'applique aux acquisitions et constructions de logements situés sur le territoire des collectivités d'outre -mer, mais ne bénéficie qu'aux contribuables domiciliés fiscalement en France au sens de l'article 4 B du CGI (métropole et DOM) et non aux résidents fiscaux des collectivités d'outre-mer.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 213 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -9587,7 +9378,6 @@ Aucune consultation facultative n’a été menée.
 Publication d’une instruction administrative au Bulletin officiel des finances publiques - Impôts.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -9598,7 +9388,6 @@ Le dispositif ne nécessite pas de mesure particulière.
 Le dispositif, recentré sur les zones A, A bis et B1, est prorogé pour quatre années. Le dispositif sera évalué à mi-parcours, soit en 2019.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 215 -->
 
 ### Article 40 : Prorogation et réforme du prêt à taux zéro (PTZ)
 
@@ -9643,7 +9432,6 @@ Le dispositif, recentré sur les zones A, A bis et B1, est prorogé pour quatre 
 (20) B. – Le 2° du A du I s'applique aux offres de prêt émises à compter du 1er janvier 2019.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ## Évaluation préalable de l’article
 
@@ -9680,7 +9468,6 @@ Afin de bénéficier d’un PTZ pour le financement de l'acquisition d’un loge
 La loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 a procédé à un renforcement conséquent du PTZ. Le PTZ a été étendu à l’acquisition de logements anciens sous condition de travaux à toutes les zones. L’objectif était de permettre à davantage de ménages d’accéder à la propriété et de rénover des logements anciens. Ensuite, étant donné que la quotité est le facteur principal d’efficacité pour relancer l’accession, les quotités (précédemment respectivement 26 % en zone A, 26 % en zone B1, 21 % en zone B2, 18 % en zone C) ont été augmentées pour les amener à une quotité de 40 % dans toutes les zones. D’autre part, les plafonds de revenus de la tranche 5 ont été augmentés afin de les porter à des niveaux équivalents à ceux du logement intermédiaire dans les zones A (37 000 €), B1 (30 000 €), B2 (27 000 €) et C (24 000 €) contre précédemment A (36 000 €), B1 (26 000 €), B2 (24 000 €), C (22 000 €), ce qui permettait également de réduire l'écart entre les zones A et B1. Les conditions de remboursement ont été améliorées pour l’ensemble des tranches, avec notamment des introductions ou des allongements de la période de différé. Le nouveau barème n’a plus reposé que sur trois tranches de ressources. Enfin, afin de ne pas constituer un frein à la mobilité dans l’emploi des personnes propriétaires, la condition de résidence principale a été assouplie : l’emprunteur n’est plus tenu d’occuper le logement durant toute la durée du PTZ (soit potentiellement 25 ans) mais uniquement durant les 6 premières années de remboursement. Cette mesure est à coût nul pour l’Etat et permet de faciliter la mobilité géographique des ménages. La condition de résidence principale, assouplie, est désormais la même pour les prêts conventionnés.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 217 -->
 
 Afin de mettre en œuvre ces mesures, le plafond de dépense générationnelle a été augmenté de 1 milliard à 2,1 milliards d’euros. L’intégralité de ces mesures est entré en vigueur au 1er janvier 2016 jusqu’au 31 décembre 2017. La production des PTZ en 2016 a permis de répondre aux objectifs fixés initialement : distribution de 116 745 PTZ, dont 23 % dans l’ancien. La production de PTZ en 2016 représente un coût générationnel brut d’1,17 milliard d’euros.
 
@@ -9713,7 +9500,6 @@ Ainsi, la mesure de recentrage du neuf sur les zones les plus tendues a pour obj
 Enfin, en raison de complexité et de décalages dans l’application des législations existantes, et de la création d’une nouvelle carte mobilité inclusion au 1er janvier 2017, l’application des critères de dérogation à la condition de primo-accession conduit potentiellement à écarter certaines personnes invalides du bénéfice de cette dérogation. Par conséquent, le présent article précise l’éligibilité du PTZ des invalides non primo-accédants et actualise les justificatifs permettant de déroger à la condition de primo-accession pour les personnes invalides.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -9764,7 +9550,6 @@ Certaines dispositions réglementaires relatives au PTZ, codifiées à l’artic
 Enfin, un arrêté devra être pris afin de définir les zones les plus tendues et les moins tendues (A, B1, B2 et C) sur le modèle de ce qui est fait pour le dispositif Pinel à l’article 18-0 bis C de l’annexe 4 au CGI.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 219 -->
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’Etat)
 
@@ -9821,7 +9606,6 @@ Les ménages modestes souhaitant accéder à la propriété dans les zones les m
 La réforme proposée n'a aucun impact sur l'égalité entre les hommes et les femmes.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.4 Impact sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -9870,7 +9654,6 @@ La courbe de taux prise en compte dans cette estimation est celle qui a été ap
 Enfin, le coût indiqué s'entend du montant brut des crédits d'impôt accordés, diminué de l'impôt sur les bénéfices correspondant. En effet, ce crédit d'impôt entrant dans la base imposable des établissements de crédit, il convient de diminuer le coût brut des recettes correspondantes d'impôt sur les bénéfices. Ainsi, le coût net de la mesure correspond au coût brut diminué de 2,5 %.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 221 -->
 
 #### 5. Consultations menées
 
@@ -9903,7 +9686,6 @@ L’article 244 quater V du CGI prévoit que, chaque année, un décret précise
 Une évaluation de cette prorogation sera menée à mi-parcours, soit en 2019.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 41 : Diminution du taux normal de l'IS
 
@@ -9966,7 +9748,6 @@ Une évaluation de cette prorogation sera menée à mi-parcours, soit en 2019.
 (29) D. – Le 2° du F du I s'applique aux exercices ouverts à compter du 1er janvier 2022.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 223 -->
 
 ## Évaluation préalable de l’article
 
@@ -10001,7 +9782,6 @@ Par ailleurs, sous réserve des conventions internationales, l'article 182 B du 
 De la même manière, l'article 244 bis du CGI prévoit que les profits réalisés en France par des personnes physiques ou des sociétés qui n’ont pas d’établissement en France donnent lieu à la perception d'un prélèvement de 33 1/3 %.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 En outre, en application du 2 de l'article 119 bis, les revenus distribués par une société française passible de l'impôt sur les sociétés à des personnes physiques ou morales non-résidentes font en principe l'objet d'une retenue à la source dont le taux est fixé à 30 % par l'article 187.
 
@@ -10040,7 +9820,6 @@ La retenue à la source prévue à l'article 182 B du CGI et le prélèvement pr
 Le conditionnement de la déduction des intérêts servis entre entreprises liées à une imposition minimale de ces intérêts chez l'entreprise créancière, prévu au b du I de l'article 212 du CGI, a été introduit par l'article 22 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. Ce dispositif n'a pas été modifié par la suite.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 225 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -10081,7 +9860,6 @@ Dans son rapport « Adapter l'impôt sur les sociétés à une économie ouverte
 Au-delà des mesures de coordination nécessaires en matière d'IS dans le prolongement des développements supra, une coordination doit également être effectuée en matière de CVAE. En effet, l’abrogation du b du 1° du I de l'article 11 de la loi de finances pour 2017 rend inutile la mesure de coordination rédigée à ce même article 11 au 2° du I, qu’il convient donc d’abroger. L'article 1586 quater fait par ailleurs l’objet d'une modification dans le cadre du présent projet de loi de finances (PLF) rendant également inutile la coordination prévue au 2° du I de l'article 11 de la loi de finances pour 2017.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -10134,7 +9912,6 @@ Les options n° 2 permettent :
 [^27]: 27 Entreprises dont le CA est inférieur à 50 millions d'euros. 28 Entreprises dont le CA est compris entre 50 millions et 1,5 milliard d'euros. 29 Entreprises dont le CA est supérieur à 1,5 milliard d'euros.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 227 -->
 
 #### 3. Dispositif juridique
 
@@ -10183,7 +9960,6 @@ Cet article ne vise pas transposer en droit français des normes juridiques euro
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -10206,7 +9982,6 @@ ETI 12 % 29 %
 GE 1 % 40 %
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 229 -->
 
 <!-- tableau id=p229-t114 pages=229 -->
 | Secteur d'activité | 2022 |
@@ -10260,7 +10035,6 @@ La mesure n'a pas d’incidence directe sur la jeunesse.
 La mesure proposée est sans incidence sur l’emploi public et la charge administrative.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -10295,7 +10069,6 @@ Le dispositif ne requiert pas de moyen particulier pour sa mise en œuvre.
 La mesure envisagée a vocation à s'appliquer pour une durée indéterminée.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 231 -->
 
 ### Article 42 : Baisse du taux du CICE en 2018 et suppression du crédit d'impôt à compter du 1er janvier 2019
 
@@ -10344,7 +10117,6 @@ Par ailleurs, le comité d'entreprise doit être informé et consulté sur l'uti
 Lorsque le comité d'entreprise (CE) constate que tout ou partie du CICE n'a pas été utilisé conformément à l'article 244 quater C du code général des impôts (CGI), il peut demander à l'employeur de lui fournir des explications. Si le CE n'a pu obtenir d'explications suffisantes de l'employeur ou si celles-ci confirment l'utilisation non conforme, il établit un rapport. Ce rapport est transmis à l'employeur et au comité de suivi régional, créé par le IV de l'article 66 de la loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, qui adresse une synthèse annuelle au comité national de suivi (cf. articles L. 2323-56 et L. 2323-57 du code du travail modifiés par la loi du 17 août 2015).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -10381,7 +10153,6 @@ Les effets du CICE sont décalés dans le temps. Le CICE est annuel et n’inter
 Par ailleurs, les modalités de remboursement du crédit d’impôt renforcent ce décalage temporel. En effet, si le CICE excède l’IS ou l’impôt sur le revenu (IR), il est reporté sur les années suivantes (excepté pour les entreprises pouvant faire une demande de restitution immédiate, telles que les petites et moyennes entreprises (PME) ou les jeunes entreprises innovantes).
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 233 -->
 
 Bien que le dispositif de préfinancement prévu dans le cadre du CICE permette d'atténuer ce double décalage temporel, les allègements généraux présentent l'avantage de produire leur effet financier au moment du paiement des cotisations sociales, donc mensuellement ou trimestriellement.
 
@@ -10434,7 +10205,6 @@ L'option n° 1 permet de contenir la dépense fiscale en 2019, année de cumul d
 L'option n° 2 augmenterait sensiblement le coût du travail.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -10491,7 +10261,6 @@ Lorsque l'assiette du CICE prévu à l'article 244 quater C est constituée par 
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 235 -->
 
 <!-- tableau id=p235-t142 pages=235 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -10536,7 +10305,6 @@ Le gain qui en résulte pour les finances publiques sera cependant sans incidenc
 Surtout, cette réforme s’inscrit dans un ensemble de mesures en faveur de la compétitivité des entreprises portées par le présent projet de loi de finances (PLF) : la baisse du taux d'IS à 25 % à échéance de l'année 2022 et la suppression de la contribution au titre des montants distribués dès 2018. Compte tenu de la bascule du CICE et de l’ensemble de ces autres mesures, tous les secteurs économiques sont gagnants (2 Mds€ de gain net pour l’industrie, même gain pour le commerce, d’ici à 2022).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.3 Impact en matière d’égalité entre les hommes et les femmes
 
@@ -10591,7 +10359,6 @@ L’analyse de l’impact de l’application d’un taux de 6 % de CICE pour les
 La consommation de ces créances (imputation sur l’IS puis restitution au bout de 4 ans des créances non consommées), qui correspond à la dépense fiscale, s’étalera au fur et à mesure de leur paiement effectif. Une hypothèse de rythme de consommation calquée sur celle observée ces dernières années et tenant compte de la baisse progressive du taux d’impôt sur les sociétés a été retenue.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 237 -->
 
 #### 5. Consultations menées
 
@@ -10618,7 +10385,6 @@ La disposition ne requiert pas de moyen particulier pour sa mise en œuvre.
 La présente disposition est pérenne.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 43 : Suppression du crédit d'impôt de taxe sur les salaires
 
@@ -10665,7 +10431,6 @@ Option n° 1 : transformation de l’avantage issu du CITS par le remplacement d
 Option n° 2 : maintien du CITS.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 239 -->
 
 ##### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -10722,7 +10487,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -10757,7 +10521,6 @@ La réforme proposée n'a pas d'incidences environnementales.
 La réforme proposée est sans effet sur la jeunesse.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 241 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -10812,7 +10575,6 @@ Le dispositif proposé ne requiert pas de moyen particulier pour sa mise en œuv
 La réforme proposée est pérenne.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 44 : Suppression du taux supérieur de la taxe sur les salaires
 
@@ -10861,7 +10623,6 @@ Option n° 1 : suppression de la TS.
 Cette mesure globale de suppression de la TS aurait un coût important pour les administrations de sécurité sociale auxquelles elle est affectée (13 milliards d'euros (Md€)).
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 243 -->
 
 Elle reviendrait également à favoriser certains secteurs non soumis à la concurrence internationale, au-delà de l'objectif d'attractivité recherché.
 
@@ -10912,7 +10673,6 @@ Elles sont par ailleurs compatibles avec le droit européen en vigueur ou en cou
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 <!-- tableau id=p244-t127 pages=244 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -10963,7 +10723,6 @@ La réforme proposée n'a pas d'incidence environnementale.
 La réforme proposée est sans effet sur la jeunesse.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 245 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -11020,7 +10779,6 @@ Aucune consultation facultative n'a été menée.
 Le dispositif proposé requiert des adaptations réglementaires et notamment la modification des articles 142 et 143 de l’annexe II au CGI.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -11031,7 +10789,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La réforme proposée est pérenne.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 247 -->
 
 ### Article 45 : Exonération de la cotisation minimum de CFE des redevables réalisant un très faible chiffre d'affaires
 
@@ -11062,7 +10819,6 @@ La réforme proposée est pérenne.
 (13) III. – Les I et II s'appliquent à compter des impositions établies au titre de 2019.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ## Évaluation préalable de l’article
 
@@ -11113,7 +10869,6 @@ La taxe pour frais de chambres de commerce et d’industrie est prévue à l'art
 [^30]: 30 Cette estimation comprend les chiffres d'affaires non renseignés dans les applicatifs et comptabilisés à tort comme étant à 0.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 249 -->
 
 L'article 67 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 a actualisé les montants du fonds de modernisation, de rationalisation et de solidarité financière au sein du réseau des chambres de commerce et d'industrie.
 
@@ -11162,7 +10917,6 @@ Dans les deux options :
 [^31]: 31 Médiane calculée sur toutes les impositions de CFE non acquittées en 2016 à la fin de la phase amiable.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 - l'exonération n'entrera en vigueur qu'à compter de 2019 afin de fiabiliser le processus de récupération automatique de la donnée relative au chiffre d'affaires. En effet, ce processus a été mis en œuvre en 2017 et nécessite d'être consolidé, notamment s'agissant de la reprise automatique du chiffre d'affaires à partir de la déclaration de revenu (le taux de rapprochement actuel est de 55 %). Compte tenu de ces travaux de fiabilisation, la mise en œuvre ne pourrait être envisagée qu’à compter de la CFE 2019.
 
@@ -11209,7 +10963,6 @@ Le projet d'article ne vise pas à transposer en droit français des normes juri
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 251 -->
 
 <!-- tableau id=p251-t127 pages=251 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -11258,7 +11011,6 @@ Cette mesure n’a pas d’impact direct sur l’environnement.
 Cette mesure n'a pas d’impact direct sur la jeunesse.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -11317,7 +11069,6 @@ L’élaboration de cette mesure n’a nécessité aucune consultation facultati
 Aucun texte d’application n’est nécessaire.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 253 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -11328,7 +11079,6 @@ La mesure proposée ne requiert pas de moyen particulier pour sa mise en œuvre.
 La mesure proposée, pérenne, ne nécessite pas de modalité de suivi particulière.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 46 : Modification du champ de l’obligation de certification des logiciels de comptabilité et de gestion et des systèmes de caisse
 
@@ -11377,7 +11127,6 @@ Afin de renforcer la lutte contre la fraude consistant à effacer une partie des
 L'article 88 de la loi de finances pour 2016 prévoit également une nouvelle procédure, codifiée à l'article L. 80 O du livre des procédures fiscales, pour contrôler le respect de cette obligation. Elle permet à l'administration de vérifier que l'assujetti à la TVA détient le justificatif requis par la loi (copie du certificat établi par un organisme certificateur ou attestation individuelle établie par l'éditeur du logiciel ou système) attestant que le logiciel ou système de caisse, de gestion ou de comptabilité qu'il utilise est sécurisé. À défaut de produire ce justificatif, l'assujetti à la TVA est passible d'une amende égale à 7 500 €, renouvelable tous les deux mois pour défaut de mise en conformité.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 255 -->
 
 Une entrée en vigueur différée au 1er janvier 2018 a été prévue afin de permettre au marché de s'assainir.
 
@@ -11414,7 +11163,6 @@ Ce recentrage résoudra les difficultés de mise en œuvre de l'obligation de s�
 Cette modification de périmètre permet de garantir la bonne mise en œuvre de la loi tout en préservant l'équilibre entre les obligations mises à la charge des entreprises et la lutte contre la fraude à la TVA.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 3. Dispositif juridique
 
@@ -11469,7 +11217,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 257 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -11528,7 +11275,6 @@ La mise en place de ce dispositif ne requiert aucune consultation obligatoire.
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -11545,7 +11291,6 @@ Le dispositif ne nécessite pas de mesure particulière.
 Les mesures proposées sont pérennes.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 259 -->
 
 ### Article 47 : Suppression de la contribution exceptionnelle de solidarité
 
@@ -11584,7 +11329,6 @@ L’article 143 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectifi
 Les agents publics et les salariés d’employeurs publics et parapublics qui ne supportent pas de cotisation maladie et ne versent pas de cotisation chômage ne pourront bénéficier des suppressions de cotisations prévues pour les salariés du secteur privé afin de compenser l’augmentation de la CSG de 1,7 point le 1er janvier 2018.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Par ailleurs, tous les agents publics ne sont pas assujettis à la CES, du fait de son seuil d’assujettissement qui correspond, depuis le 1er mars 2017, au traitement afférent à l’indice majoré 313, soit 1 467 € mensuels. Les agents publics dont la rémunération nette de cotisations salariales est inférieure à ce seuil en sont exonérés. Les primes des fonctionnaires ne rentrent généralement pas en compte dans la rémunération prise en compte pour l’application de ce seuil, les interprétations pouvant toutefois varier selon les employeurs concernés.
 
@@ -11633,7 +11377,6 @@ Sont abrogées les dispositions législatives suivantes :
 - article L. 5423-32 du code du travail ;
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 261 -->
 
 - article L. 5524-6 du code du travail ;
 
@@ -11696,7 +11439,6 @@ Cette mesure s’applique indistinctement aux femmes et aux hommes. Elle est san
 Cette mesure est sans impact sur la stratégie d’ensemble relative aux personnes en situation de handicap.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.5 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -11749,7 +11491,6 @@ Sans objet.
 Cette mesure sera évaluée dans le cadre du Jaune « Rapport sur l’état de la fonction publique et les rémunérations » annexé au projet de loi de finances.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 263 -->
 
 ### Article 48 : Introduction d’un jour de carence pour la prise en charge des congés de maladie des personnels du secteur public
 
@@ -11790,7 +11531,6 @@ Au-delà, les salariés du secteur privé bénéficient, d’un système de couv
 Par ailleurs, des conventions de branche ou d’entreprise peuvent toutefois prévoir le maintien total ou partiel de la rémunération au cours de cette période de trois jours.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -11831,7 +11571,6 @@ En second lieu, il s’agit de faire converger les règles applicables aux secte
 La poursuite de l’expérimentation par les CPAM aurait pu constituer une voie envisageable.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 265 -->
 
 Toutefois, compte tenu du mauvais périmètre initial de l’expérimentation, cette solution ne pourrait être mise en œuvre à court terme sans perpétuer les biais du dispositif actuel. En effet, une réflexion globale avec l’assurance maladie, seule capable de mettre en place un contrôle efficace, s’avèrerait nécessaire.
 
@@ -11864,7 +11603,6 @@ Un délai de carence de trois jours existe pour les salariés de droit privé, m
 L’option retenue a fait preuve de son efficacité et contribue à améliorer le fonctionnement des services publics.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 3. Dispositif juridique
 
@@ -11921,7 +11659,6 @@ Il est attendu une réduction des absences pour raison de santé de courte duré
 Les études déjà réalisées, notamment sur la fonction publique territoriale ont montré que les arrêts de courte durée avaient baissé fortement après l’instauration d’un jour de carence en 2011.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 267 -->
 
 ###### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -11990,7 +11727,6 @@ En ce qui concerne la fonction publique, l’évaluation des économies pour les
 Pour l’État, ces estimations sont convergentes avec les montants effectivement constatés d’après les données de paye des années 2012 et 2013.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 5. Consultations menées
 
@@ -12023,7 +11759,6 @@ L’évaluation de la mesure sera réalisée à partir de l’exécution budgét
 [1] Cour des comptes, Les finances publiques locales. Rapport sur la situation financière et la gestion des collectivités territoriales et de leurs établissements publics, octobre 2016 : « L’instauration d’un délai de carence d’un jour avait eu pour effet de faire baisser les arrêts maladie de courte durée. Son abrogation, à compter du 1er janvier 2014, semble avoir eu l’effet inverse ». [2] Inspection générale de l’administration (IGA), Inspection générale des affaires sociales (IGAS) et Inspection générale des finances (IGF), Évaluation du dispositif expérimental confiant à six caisses primaires d’assurance maladie le contrôle des arrêts maladie des fonctionnaires, décembre 2015. [3] Conseil constitutionnel, décision n° 87-232 DC du 7 janvier 1988, cons. 10. [4] Conseil constitutionnel, décision n° 2011-134 QPC du 17 juin 2011, cons. 21. [5] Commentaire sous la décision n° 2013-365 QPC du 6 février 2014, p. 9.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 269 -->
 
 ### Article 49 : Suppression du fonds d’accompagnement de la réforme du micro-bénéfice agricole
 
@@ -12064,7 +11799,6 @@ Par ailleurs, dans le contexte des mesures en faveur des indépendants figurant 
 Il est donc proposé de le supprimer à compter de 2018 tout en maintenant ses effets pour les cotisations sociales dues au titre de 2017, les compensations devant, en tout état de cause, être versées aux exploitants agricoles concernés en 2018. En effet, si les appels à cotisation pour abonder le fonds sont réalisés en octobre de l’année en cours, les compensations ne sont effectivement octroyées par la CCMSA aux bénéficiaires que lors de l’année suivante.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -12111,7 +11845,6 @@ La présente disposition affecte directement les dépenses budgétaires de l’a
 Il s’agit de la suppression d’une aide de minimis au sens du règlement (UE) N° 1408/2013 de la Commission européenne du 18 décembre 2013 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides deminimis dans le secteur de l’agriculture.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 271 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -12181,7 +11914,6 @@ ou économie pérenne (-)
 La présente mesure porte sur un dispositif transitoire et borné dans le temps (2017-2021). Aussi ne dégage-t-elle pas d’économie pérenne au-delà de 2021.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -12212,7 +11944,6 @@ La mise en œuvre de la mesure proposée ne nécessite pas de moyens spécifique
 La présente mesure n’appelle pas de suivi spécifique.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 273 -->
 
 ### Article 50 : Revalorisation de l’allocation de reconnaissance et de l’allocation viagère des conjoints et ex-conjoints survivants d’anciens membres des formations supplétives
 
@@ -12249,7 +11980,6 @@ Leurs montants sont indexés sur l’évolution annuelle des prix à la consomma
 Ces  allocations ont fait l’objet d’une revalorisation de 100 € en 2017 en application de l’article 120 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 En dernier lieu, leurs montants respectifs ont été réévalués par deux arrêtés du 27 juillet 2017 (arrêté du 27 juillet 2017 fixant le montant de l'allocation de reconnaissance après indexation sur l'évolution annuelle des prix à la consommation des ménages [hors tabac] et arrêté du 27 juillet 2017 fixant le montant de l'allocation viagère après indexation sur l'évolution annuelle des prix à la consommation des ménages [hors tabac]).
 
@@ -12288,7 +12018,6 @@ Cette option est écartée pour des raisons de simplicité et de lisibilité.
 Le choix de l’option n° 1  répond à un souci d’effectivité et d’efficacité.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 275 -->
 
 #### 3. Dispositif juridique
 
@@ -12341,7 +12070,6 @@ Eu égard à l’objet des dispositions relatives aux anciens combattants, la cr
 Les allocations instituées par l’article 6 de la loi n° 2005-158 du 23 février 2005 portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés et par l’article 133 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 sont donc applicables sans mention particulière (voir, notamment, décision du Conseil constitutionnel n° 2004-490 DC relative à la loi organique portant statut d’autonomie de la Polynésie française, cons. 18).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -12398,7 +12126,6 @@ Cet effectif se répartit selon les catégories suivantes :
 - Environ 473 personnes bénéficient de l’allocation de 3 563 € par personne prévue à l’article 133 de la loi du 29 décembre 2015 de finances pour 2016 et revalorisée par arrêté du 27 juillet 2017.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 277 -->
 
 La charge supplémentaire associée à l’ augmentation de 100 € par bénéficiaire est donc calculée comme suit : nombre de bénéficiaires [(434 + 4 600 + 473) = 5 507] multiplié par le montant de la revalorisation des allocations concernées [5 507 x 100 = 550 700 €], soit 0, 55 M€.
 
@@ -12427,7 +12154,6 @@ La présente disposition ne nécessite pas de moyens particuliers pour sa mise e
 L’impact financier de la mesure pourra, notamment, être présenté dans le cadre des documents budgétaires annuels associés au programme 169 : « Reconnaissance et réparation en faveur du monde combattant ».
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 51 : Alignement des pensions militaires d’invalidité au taux du grade
 
@@ -12470,7 +12196,6 @@ Article L. 34 du code des pensions civiles et militaires de retraite modifié pa
 Article L. 48 du code des pensions civiles et militaires de retraite modifié par la loi n° 2003-775 du 21 août 2003 portant réforme des retraites.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 279 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -12515,7 +12240,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -12578,7 +12302,6 @@ La présente disposition n’a pas d’incidences environnementales.
 Cette disposition n’a pas d’incidences sur la jeunesse.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 281 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -12619,7 +12342,6 @@ La présente disposition ne nécessite pas de moyens particuliers pour sa mise e
 Le dispositif sera présenté et évalué dans le cadre des documents budgétaires annuels du programme 169 : « Reconnaissance et réparation en faveur du monde combattant ».
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 52 : Réforme des aides au logement et de la politique des loyers dans le parc social
 
@@ -12669,7 +12391,6 @@ Le dispositif sera présenté et évalué dans le cadre des documents budgétair
 (17) « Les plafonds de ressources mensuelles ouvrant droit à la réduction de loyer de solidarité sont fixés par arrêté conjoint des ministres chargés du logement et du budget dans la limite des montants fixés de la manière suivante pour l’année 2018 :
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 283 -->
 
 <!-- tableau id=p283-t126 pages=283 -->
 - **Titre** : (18) «
@@ -12724,7 +12445,6 @@ Le dispositif sera présenté et évalué dans le cadre des documents budgétair
 (35) IV. - 1° La réduction de loyer de solidarité prévue au 4° du I créant l’article L. 442-2-1 du code de la construction et de l’habitation est applicable aux contrats en cours ;
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (36) 2° L’indexation au 1er octobre des paramètres du barème de l’aide personnalisée au logement, de l’allocation de logement familiale et de l’allocation de logement sociale, prévue respectivement au troisième alinéa du 3° de l’article L. 351-3 du code de la construction et de l’habitation, au deuxième alinéa de l’article L. 542-5 et au troisième alinéa de l’article L. 831-4 du code de la sécurité sociale, n’est pas appliquée en 2018 ;
 
@@ -12757,7 +12477,6 @@ La Cour des comptes[1] estimait ainsi début 2017 que le secteur du logement soc
 - L’avantage de taux procuré par l’accès à l’épargne réglementée auprès de la Caisse des dépôts et consignations, ou aux prêts d’Action Logement, pour 2,1 Md€.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 285 -->
 
 Ce régime leur permet de dégager des marges importantes. En 2014, dernière année pour laquelle des données financières sont disponibles[3], les organismes de logements sociaux bénéficiaient d’une situation financière confortable, que démontrent quelques ratios significatifs :
 
@@ -12786,7 +12505,6 @@ Du fait de cette capacité d’autofinancement élevée et de fonds propres impo
 Ce supplément peut être réclamé au locataire dès lors que ses revenus excèdent d’au moins 20 % les plafonds de ressources exigés pour l'attribution d'un logement social. Un organisme d'habitations à loyer modéré qui n'a pas exigé le paiement du supplément de loyer ou qui n'a pas procédé aux diligences lui incombant pour son recouvrement, à l'exclusion de celles relevant de la responsabilité propre d'un comptable public, est passible d'une pénalité dont le montant est égal à 50 % des sommes exigibles et non mises en recouvrement.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 - S’agissant de la mutualisation / péréquation au sein du secteur HLM, les principaux mécanismes existant aujourd’hui sont :
 
@@ -12821,7 +12539,6 @@ L’aide personnalisée au logement, qui bénéficie aux ménages les plus modes
 Les organismes de logement social bénéficient, en conformité avec la décision 2012/21/UE de la Commission, du 20 décembre 2011, relative à l'application de l'article 106, paragraphe 2, du traité sur le fonctionnement de l'Union européenne aux aides d'État sous forme de compensations de service public octroyées à certaines entreprises chargées de la gestion de services d'intérêt économique général, d'exonérations fiscales et d'aides spécifiques de l'État au titre du service d'intérêt général.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 287 -->
 
 S’agissant du supplément de loyer de solidarité, le mécanisme et son seuil de déclenchement sont prévus à l’article L. 441-3 du code de la construction. Le niveau des pénalités financières à l’encontre des organismes qui ne le mettent pas en œuvre est prévu au L. 441-11 du même code. Le barème de calcul du supplément relève quant à lui d’un décret en conseil d’État, il est prévu à l’article R*441-21 du même code. Un premier renforcement du SLS a été effectué dans le cadre de la loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté, avec la suppression de la possibilité pour certains logements de bénéficier d’une exemption ou d’une modulation dans le cadre des conventions d’utilité sociale (CUS).
 
@@ -12854,7 +12571,6 @@ Les modalités de revalorisation des loyers du parc locatif social sont définie
 - Pour les logements HLM, l’article L. 442-1 prévoit que les loyers pratiqués dans ces logements sont revalorisés chaque année au 1er janvier en fonction de l’IRL (du 2e trimestre de l’année N-1).
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -12887,7 +12603,6 @@ Le taux de rotation au sein du parc social est actuellement de l’ordre de 10 %
 Dans ce contexte, le supplément de loyer de solidarité, censé diminuer la rente d’occupation dont bénéficient les ménages les plus aisés du parc, semble aujourd’hui inégalement appliqué. Son seuil de déclenchement est élevé, à 120 % du niveau des plafonds de ressources des logements. En outre, avec son paramétrage actuel, le taux d’effort des ménages du parc social soumis au SLS reste très peu élevé comparativement à ce qu’il serait dans le parc privé. Les locataires du parc social, lorsqu’ils sont soumis au SLS, n’atteignent le taux d’effort des ménages équivalents dans le parc privé qu’à partir de revenus correspondant à 1,9 à 2 fois les plafonds de ressources auxquels ils sont soumis. En l’état actuel, le SLS apparaît insuffisant pour réduire sensiblement la rente d’occupation dont bénéficient les ménages aisés du parc social et améliorer son taux de rotation.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 289 -->
 
 Il paraît donc nécessaire de réduire son seuil de déclenchement et d’augmenter les pénalités à l’encontre des bailleurs qui ne l’exigent pas auprès de leurs locataires dont les revenus excèdent les plafonds de ressources.
 
@@ -12922,7 +12637,6 @@ Les mesures envisagées dans cet article (mise en place d’une réduction du lo
 Dès lors que les mécanismes de fixation des loyers tiennent davantage compte de la réalité des ressources du locataire, l’aide personnalisée au logement, qui joue un rôle d’adaptation des loyers aux ressources du ménage, doit également être ajustée. Cet ajustement de l’APL est néanmoins calibré de façon à ce que la baisse de l’aide soit nécessairement inférieure à la réduction de loyer de solidarité, conduisant in fine à une diminution effective de loyers pour la totalité des locataires concernés du parc social (a minima entre 2 et 10 % du montant de la réduction de loyer)
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### S’agissant des mesures relatives à la soutenabilité globale et individuelle du modèle économique des organismes de logement social :
 
@@ -12963,7 +12677,6 @@ Outre la soutenabilité de l’équilibre financier des bailleurs, les mesures d
 - Inciter les organismes de logement social à héberger des ménages modestes, via notamment la modulation des cotisations prélevées par la CGLLS et le renforcement de la réduction liée au nombre de ménages bénéficiaires de l’APL dans le parc des OLS
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 291 -->
 
 #### S’agissant des autres mesures :
 
@@ -13008,7 +12721,6 @@ Deuxième option : Recentrer l’APL accession tout en la maintenant.
 Première option : L’inscription au niveau législatif de cette mesure permettra de garantir l’effectivité des réductions de loyers dans le parc social, de façon homogène sur tous les ménages modestes dont les ressources sont inférieures à des plafonds qui seront déterminés par arrêté. Dans le cadre de la réforme globale des aides au logement et du logement locatif social, cette mesure vise également à neutraliser toute perte financière pour les allocataires de l’aide personnalisée au logement ;
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Deuxième option : Cette option présente l’avantage d’une solution négociée avec le secteur HLM mais n’offre pas de certitudes quant à (i) l’effectivité des baisses (ii) leur application homogène.
 
@@ -13047,7 +12759,6 @@ S’agissant de la péréquation au sein du secteur HLM, la seconde option a ét
 - suppression de l’APL accession : cette mesure a été choisie afin de privilégier le dispositif du PTZ, plus efficace en matière d’aide à l’accès à la propriété.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 293 -->
 
 #### 3. Dispositif juridique
 
@@ -13086,7 +12797,6 @@ Diverses mesures réglementaires et conventionnelles sont par ailleurs prévues 
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -13134,7 +12844,6 @@ Une première analyse de la mise en œuvre de la réduction de loyer de solidari
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 295 -->
 
 Afin de s’assurer de la soutenabilité de la mesure  de réduction des loyers pour les bailleurs sociaux, au niveau individuel, des simulations de l’impact d’une réduction de loyers ont été réalisées sur un panel de 415 opérateurs, qui représentent la très grande majorité du parc (près de 4 millions de logements et 18 Md€ de loyers). Deux approches ont été retenues pour apprécier la soutenabilité de la mesure :
 
@@ -13183,7 +12892,6 @@ L’ensemble des mesures présentées dans cet article permettront de réaliser 
 - 0,05 Md€ lié à la lutte contre la fraude.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -13224,7 +12932,6 @@ Une révision de la règle de non versement des aides personnalisées au logemen
 Les systèmes d’information de la CNAF et de la CCMSA couplés à leur réseau, ainsi que ceux des bailleurs sociaux. devront être mis à jour afin d’intégrer les impacts de la mesure de réduction  de loyers.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 297 -->
 
 ##### 6.3 Modalités de suivi de la disposition (durée d’application, évaluation)
 
@@ -13249,7 +12956,6 @@ La mise en œuvre effective des réductions de loyers de solidarité par les bai
 [8] Enquête sur les aides personnelles au logement, Commission des finances du Sénat, juillet 2015.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 53 : Réforme du dispositif d’exonérations de cotisations sociales pour les entreprises d’armement maritime
 
@@ -13284,7 +12990,6 @@ L’article L. 5553-11 du code des transports, tel que modifié par l’article 
 Le présent projet d’article vise à mettre fin à l’incertitude juridique qui pèse sur le dispositif d’exonération institué par la loi n° 2016-816 du 20 juin 2016 pour l’économie bleue, lequel n’a pas été validé par la Commission européenne à ce jour, en raison de la restriction au marché intérieur européen (en avantageant les navires battant pavillon français) auquel celui-ci pourrait aboutir. Introduit par voie d’amendement, le dispositif n’a pas pu faire l’objet d’une pré-notification à la Commission européenne.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 299 -->
 
 Son efficience n’est par ailleurs pas connue avec précision. En effet, la revue de dépense relative aux exonérations et exemptions de charges sociales spécifiques réalisée par les inspections des finances et des affaires sociales en 2015, qui proposait une grille de lecture permettant de définir des « indicateurs d’alerte permettant de signaler les dispositifs susceptibles d’être considérés comme insuffisamment suivis et évalués par les pouvoirs publics, voire peu pertinents, et sur lesquels l’attention des décideurs devrait être attirée tout particulièrement », a associé un niveau d’alerte élevé à ce dispositif d’exonération sectoriel, au motif que celui-ci ne bénéficiait pas d’une définition claire quant à son objectif, était cumulable avec la réduction générale de cotisations sociales, tout en étant peu lisible et complexe.
 
@@ -13317,7 +13022,6 @@ L’option 3 présente l’avantage de la simplicité, mais ne permet pas un vé
 Compte tenu du caractère récent de la loi sur l’économie bleue et de la concentration des effets sur les secteurs où le niveau d’emploi est le plus sensible à son coût l’option 1 est celle retenue.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 3. Dispositif juridique
 
@@ -13368,7 +13072,6 @@ Si la disposition a pour objet de rétablir le régime d’aides préexistant ju
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 301 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -13417,7 +13120,6 @@ La présente mesure est dépourvue d’incidence sur l’emploi public et la cha
 L’évaluation a été réalisée à partir des données relatives aux bénéficiaires des exonérations. Elle repose sur une évaluation de la masse salariale des marins employés à bord de navires de fret et de services assujettis aux cotisations employeurs famille et chômage, multiplié par les taux de cotisations famille et chômage. Ceci permet d’évaluer l’impact de la mesure à hauteur de 10 M€ pour les cotisations famille et 9 M€ sur celles d’assurance chômage.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 5. Consultations menées
 
@@ -13444,7 +13146,6 @@ Le présent article ne nécessite pas de moyens autre que budgétaires et juridi
 L’évaluation du dispositif sera retracée dans les documents budgétaires associés au programme 205 : « Sécurité et affaires maritimes ».
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 303 -->
 
 ### Article 54 : Création d’une contribution des agences de l’eau au bénéfice d’opérateurs de l’environnement
 
@@ -13487,7 +13188,6 @@ En plus de financer des actions en faveur de la ressource en eau et des milieux 
 L’AFB reçoit, en plus de ces contributions, une subvention pour charges de service public du programme 113 « Paysages, eau et biodiversité » à hauteur de 34,5 M€ (LFI pour 2017). Ce programme verse également une subvention annuelle aux parcs nationaux et à l’ONCFS, d’un montant respectif de 64 M€ et de 37,7 M€ (LFI pour 2017).
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Enfin, des prélèvements sur les ressources accumulées des agences de l’eau au profit du budget de l’État ont été opérés, pour des montants de 210 M€ en 2014 et de 175 M€ chaque année entre 2015 et 2017.
 
@@ -13520,7 +13220,6 @@ Cette réforme permettra de réorienter les ressources des agences de l’eau ve
 Enfin, elle ouvre la voie à une rationalisation du paysage des opérateurs de l’environnement ainsi qu’à une homogénéisation des modes de financement des politiques en faveur de la biodiversité.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 305 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -13559,7 +13258,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -13620,7 +13318,6 @@ La présente mesure n’a pas d’impact sur l’emploi et le marché du travail
 Cette mesure devrait inciter les agences de l’eau à prioriser leurs dépenses, à travers la rationalisation de dispositifs d’intervention dont l’efficience et l’efficacité n’ont pas été démontrés. Elle ne devrait donc pas entraîner d’incidences défavorables à la préservation de l’environnement.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 307 -->
 
 Par ailleurs, le dispositif proposé pourrait inciter les agences de l’eau à modifier les taux de leurs redevances perçues auprès des personnes publiques et privées en application du principe « pollueur-payeur » et, par suite, le comportement de ces dernières en matière environnementale.
 
@@ -13659,7 +13356,6 @@ Un dialogue de gestion devra être mis en place entre les agences de l’eau et 
 Le jaune budgétaire annexé au projet de loi de finances retraçant l’exécution du programme pluriannuel d’intervention des agences de l’eau, faisant état des recettes et dépenses réalisées dans le cadre du programme, permettra d’assurer le suivi de l’application de la disposition.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 55 : Suppression du dispositif de prise en charge par l’État d’une part des majorations de rentes viagères
 
@@ -13698,7 +13394,6 @@ Les majorations concernées sont en outre régies par la loi n° 48-777 du 4 mai
 Le remboursement par l’État de la dépense relative aux majorations légales de rentes n’est plus justifié : l’avantage exorbitant au droit commun accordé par l’État après la Seconde Guerre mondiale aux organismes débirentiers, dans un contexte de forte inflation, par le remboursement d’une partie des majorations de rentes, est aujourd’hui sans fondement compte tenu de l’évolution des prix à la consommation depuis la fin des années 1980 (voir graphique ci-après). Outre le fait que la progression des prix à la consommation depuis l’entrée de la France dans la zone euro est restée contenue, n’excédant jamais 2,1 %, il apparaît que la politique monétaire menée par la Banque centrale européenne, dont le mandat est de maintenir l’évolution des prix à un niveau proche mais inférieur à 2 %, rend peu probable un fort rebond de l’inflation à moyen et long termes.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 309 -->
 
 Par ailleurs, le dispositif actuel est insatisfaisant en termes d’équité, dans la mesure où il existe des différences de traitement, d’une part, entre les organismes débirentiers redevables des majorations et, d’autre part, entre les taux de remboursement appliqués en fonction de la date de souscription des contrats d’assurance concernés.
 
@@ -13727,7 +13422,6 @@ Option 1 : la suppression progressive du mécanisme de remboursement d’une par
 Option 2 : la suppression immédiate du mécanisme de remboursement permettrait d’assurer une économie plus importante pour l’État. Toutefois, afin d’éviter un effet rétroactif du dispositif proposé, il convient de prévoir, à titre transitoire, un remboursement au titre des majorations versées en 2017, et ce avant la fin du premier semestre 2018. Si une telle mesure aurait pour conséquence de laisser à la charge des organismes débirentiers l’intégralité du coût inhérent au versement de majorations de rentes prévues par la loi, elle ne serait pas à l’origine d’une rupture d’égalité devant les charges publiques. En l’espèce, le Conseil d’État a considéré, dans une décision de 1994[1], que « le principe d'égalité devant les charges publiques ne saurait imposer à l'État de prendre en charge l'essentiel du financement des majorations légales des rentes » alors qu’était contesté, notamment, l’abaissement à 10 % du taux de remboursement des majorations versées pour les contrats souscrits à compter du 1er janvier 1977 par un décret du 31 décembre 1987[2]. Par ailleurs, si la mesure a un impact variable sur les organismes débirentiers, ce n’est qu’en tant qu’elle supprime un traitement différencié préexistant : une fois la mesure mise en œuvre, les organismes débirentiers concernés se trouveront dans une situation analogue.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Option 3 : si la suppression des dispositions législatives instituant des majorations de rentes permettrait d’assurer la neutralité financière de la mesure pour les organismes débirentiers concernés, elle aurait pour conséquence de porter une atteinte disproportionnée aux situations contractuelles en cours – en contrariété avec la jurisprudence du Conseil constitutionnel[3] –, et ce au détriment des bénéficiaires des contrats d’assurance.
 
@@ -13778,7 +13472,6 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 311 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -13829,7 +13522,6 @@ Le présent article n’a pas d’incidences sur l’emploi public et ne réduir
 L’incidence budgétaire de la mesure proposée est évaluée sur la base de l’évolution tendancielle des dépenses liées au remboursement partiel, par l’État, des majorations de rentes versées qui seraient intervenues en l’absence de réforme. Cette évolution est estimée grâce aux tables de mortalité appliquées aux données relatives à la population des crédirentiers.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 5. Consultations menées
 
@@ -13864,7 +13556,6 @@ __________________________
 [3] Voir, par exemple, la décision du Conseil constitutionnel n° 2009-592 DC du 19 novembre 2009, cons. 9 (« le législateur ne saurait porter aux contrats légalement conclus une atteinte qui ne soit justifiée par un motif d'intérêt général suffisant sans méconnaître les exigences résultant des articles 4 et 16 de la Déclaration de 1789 »).
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 313 -->
 
 ### Article 56 : Mise en oeuvre progressive de l’application du contrat d’intégration républicaine à Mayotte
 
@@ -13905,7 +13596,6 @@ Les conditions d’une mise en œuvre opérationnelle n’étant pas réunies au
 Une seule  option est envisagée par le gouvernement :  maintenir la disposition adoptée dans le cadre de la loi du 7 mars 2016 qui obligerait, dès lors, à concevoir une « mise en œuvre progressive » du dispositif d’intégration des étrangers primo-arrivants à Mayotte en la reportant au 1er janvier 2020.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -13958,7 +13648,6 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 315 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -14027,7 +13716,6 @@ Cette consultation est en cours.
 Il n’a été procédé à aucune consultation facultative.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 6. Mise en œuvre de la disposition au 1er janvier 2020
 
@@ -14044,7 +13732,6 @@ Cette mesure ne nécessite pas la mise en œuvre de formalités administratives 
 Sans objet.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 317 -->
 
 ### Article 57 : Réduction de la durée de versement de l’allocation pour demandeur d’asile (ADA) des personnes n’étant plus demandeur d’asile
 
@@ -14081,7 +13768,6 @@ L’article L. 744-9 du CESEDA prévoit actuellement que le versement de l’all
 Cette disposition n’a pas été modifiée depuis son adoption dans le cadre de la loi n° 2015-925 du 29 juillet 2015 portant réforme de l’asile.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -14124,7 +13810,6 @@ Cette mesure sera également de nature à inciter les personnes déboutées de l
 Une considération pratique doit être anticipée et prise en compte s’agissant des demandeurs d’asile qui peuvent être maintenus dans le lieu d’hébergement pendant une période complémentaire après la prise d’une décision sur leur demande. Le 3e alinéa de l’article L. 744-5 du CESEDA dispose qu’un décret en Conseil d’État détermine les conditions dans lesquelles les personnes s’étant vu reconnaître la qualité de réfugié ou accorder le bénéfice de la protection subsidiaire et les personnes ayant fait l’objet d’une décision de rejet définitive peuvent être maintenues dans un lieu d’hébergement mentionné à l’article L. 744-3 à titre exceptionnel et temporaire. L’article R. 744-12 a ainsi prévu que si elle en fait la demande, la personne ayant eu notification d’une décision définitive favorable est maintenue dans le centre jusqu’à ce qu’une solution d’hébergement ou de logement soit trouvée, dans une limite de trois mois à compter de la date de la notification (à titre exceptionnel, cette période peut être prolongée pour une durée maximale de trois mois supplémentaires avec l'accord de l’OFII) et en cas de décision définitive défavorable pendant une période maximale d’un mois à compter de la notification. Pendant la durée de ce maintien autorisé dans le lieu d’hébergement, si l’ADA n’est pas versée pendant un mois supplémentaire, les établissements d’hébergement devraient en tout état de cause attribuer un pécule aux personnes prises en charge, à l’aide du fonds de secours imputé sur le budget des établissements d’hébergement et financé par le budget de l’État. L’économie budgétaire serait ainsi diminuée par le versement de ce fond de secours.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 319 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -14173,7 +13858,6 @@ La mesure est conforme à la directive accueil qui ne prévoit pas l’obligatio
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -14236,7 +13920,6 @@ La présente mesure n’a pas d’impact.
 L’estimation du montant des économies associées à la mesure résulte d’une modélisation du coût de la politique de l’asile au regard de plusieurs variables croisant le flux de la demande d’asile, le délai d’instruction de la demande d’asile, les capacités d’hébergement.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 321 -->
 
 Ces économies sont calculées par rapport à l’évolution naturelle de la dépense en l’absence de mesures nouvelles.
 
@@ -14267,7 +13950,6 @@ Adaptation de l’organisation de l’OFII afin de réduire effectivement le dé
 La présente mesure sera présentée et évaluée dans le cadre des documents budgétaires associées au programme 303 : « Immigration et asile ».
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 58 : Automatisation du Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA)
 
@@ -14300,7 +13982,6 @@ La rationalisation des modalités procédurales actuelles des attributions du FC
 Compte tenu des délais liés à la mise en œuvre de cette réforme, s’agissant notamment de l’adaptation des applications informatiques de l’État afférentes à ce dispositif (gérées par le ministère de l’intérieur et le ministère de l’action et des comptes publics) et de l’objectif d’offrir une visibilité aux acteurs de l’État et des collectivités locales, concernés par ce dispositif, il est nécessaire de fixer l’échéance de son entrée en vigueur à 2019.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 323 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -14343,7 +14024,6 @@ Il s’agit de maintenir l’éligibilité des natures de dépenses définies pa
 En revanche, certaines dispositions dérogatoires, qui sont maintenues, ne pourront pas faire l’objet d’une automatisation en raison même de leur caractère spécifique et de leur imputation comptable sur des comptes qui ne sont pas identifiés comme éligibles au FCTVA. Ainsi en est-il de l’éligibilité impliquant, par exemple, une justification par des pièces complémentaires, notamment des conventions. Dans de tels cas, les conditions d’éligibilité seront vérifiées selon une procédure spécifique et non-automatisée. Sont concernées des opérations réalisées sur des biens dont les collectivités n’ont pas la propriété, dès lors qu’elles portent sur des travaux présentant un caractère d’intérêt général ou d’urgence (ainsi en matière de lutte contre les avalanches, les glissements de terrains, les inondations et les incendies, ainsi que les travaux de défense contre la mer, des travaux pour la prévention des incendies de forêt) ou pour les travaux sur le domaine public fluvial de l’État ou sur les immeubles du Conservatoire de l’espace littoral et des rivages lacustres ainsi que les subventions au profit de la société du Canal Seine-Nord-Europe.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 L’adaptation des dispositions législatives sera donc articulée avec des modalités d’application déterminées par décret en Conseil d’État.
 
@@ -14390,7 +14070,6 @@ La mesure proposée n’a pas d’incidences sur la stratégie d’ensemble rela
 Le nombre d’agents affecté à la gestion du FCTVA, répartis dans les  préfectures de métropole et d’outre-mer,  est évalué à environ 140 ETP. Toutefois, les agents chargés du FCTVA exercent en général d’autres missions comme le contrôle budgétaire, par exemple.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 325 -->
 
 Des agents resteront nécessaires pour assurer la gestion du système et faire le lien avec les collectivités (notification, gestion des contestations éventuelles, avances, etc.) ainsi que pour l'instruction résiduelle des dépenses qui ne sont pas automatisables (concernant, par exemple, des travaux décidés dans l'urgence).
 
@@ -14435,7 +14114,6 @@ La charge actuelle en ETP que représente le FCTVA a été évaluée par la revu
 Ce projet d’article n’est soumis à aucune consultation obligatoire.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -14462,7 +14140,6 @@ Néant.
 Cette disposition s’appliquera de manière pérenne.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 327 -->
 
 ### Article 59 : Dotation de soutien à l’investissement local
 
@@ -14505,7 +14182,6 @@ Cette disposition s’appliquera de manière pérenne.
 (19) « E. - Le refus d’attribution de subventions au titre de cette dotation ne peut être fondé sur le cumul, le cas échéant, de cette dotation avec d’autres dotations ou subventions, dans le respect des règles d’attribution de ces dernières et de l’article L. 1111-10 du code général des collectivités territoriales, sur le faible nombre d’habitants des collectivités territoriales et de leurs groupements mentionnés au premier alinéa du présent article ou sur le faible montant de l’opération envisagée. »
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ## Évaluation préalable de l’article
 
@@ -14544,7 +14220,6 @@ Le présent article vise à apporter un soutien à l’investissement du bloc co
 - la création d’un « fonds de modernisation » doté de 50 M€ d’AE en 2018. Il aura pour but l’attribution de subventions aux communes et aux établissements publics de coopération intercommunale qui s’engagent dans une démarche de maîtrise de leurs dépenses de fonctionnement.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 329 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -14587,7 +14262,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cour d’élaboration.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -14644,7 +14318,6 @@ Les subventions accordées contribueront à soutenir l’activité, notamment da
 Les subventions au titre de la deuxième part de la dotation de soutien à l’investissement local sont accordées notamment pour financer des projets en faveur de la transition énergétique, de la rénovation thermique des bâtiments publics et du développement durable.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 331 -->
 
 ###### 4.1.7 Impact sur la jeunesse
 
@@ -14694,7 +14367,6 @@ Pour les départements et les régions d’outre-mer (article 73 de la Constitut
 Le projet d’article ne contient pas de dispositions particulières concernant les collectivités relevant de l’article 74 de la Constitution et les collectivités à statut particulier,. La consultation n’est donc pas nécessaire.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -14715,7 +14387,6 @@ Aucune évolution des formalités administratives ou de l’organisation adminis
 Les modalités prévues dans cet article entreront en vigueur à compter du 1er janvier 2018.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 333 -->
 
 ### Article 60 : Répartition de la dotation globale de fonctionnement (DGF)
 
@@ -14764,7 +14435,6 @@ Les modalités prévues dans cet article entreront en vigueur à compter du 1er 
 (22) 7° Au dernier alinéa de l’article L. 3334-4, l'année : « 2017 » est remplacée par l'année : « 2018 » et les montants : « 20 millions d’euros » et : « 10 millions d’euros » sont remplacés, respectivement, par les montants : « 10 millions d’euros » et : « 5 millions d’euros » ;
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 (23) 8° À l’article L. 3663-9 :
 
@@ -14811,7 +14481,6 @@ Actuellement, la notification relève principalement des préfectures selon une 
 L’ordonnance financière du 6 novembre 2014 relative à la métropole de Lyon a prévu diverses clefs permettant de déterminer ce qui, sur le territoire de la métropole, relève du niveau départemental ou du niveau intercommunal pour le calcul des potentiels fiscaux et financiers.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 335 -->
 
 ##### 6° Reconduction du prélèvement sur la fiscalité à compter de 2018
 
@@ -14862,7 +14531,6 @@ L’augmentation du montant des dotations de péréquation au sein de la DGF per
 A droit constant, les communes nouvelles qui se sont créées après le 2 janvier 2017 et qui se créeront jusqu’au 1er janvier 2019 ne bénéficieront pas des mêmes incitations financières que celles créées entre 2014 et le 1er janvier 2017, alors même que la rationalisation du paysage communal sur une base volontaire constitue un succès notable pour l’ensemble des acteurs.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3° Ajustements des modalités de calcul pour tenir compte de la fusion de départements de Haute-Corse et de Corse du Sud
 
@@ -14903,7 +14571,6 @@ Il convient donc de prolonger cette dynamique en maintenant le « pacte de stabi
 - Le régime de garantie des dotations de péréquation est clarifié pour tenir compte du fait que la rédaction initiale adoptée en 2011 pour la seule DSR, et écrasée depuis par des dispositions communes aux trois dotations de péréquation des communes, n’est plus opérant puisqu’il ne prévoit aucune limitation dans le temps et aucun seuil démographique pour bénéficier des garanties, en contradiction avec les principes qui animent le « pacte de stabilité » ;
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 337 -->
 
 - L’article comprend enfin une précision sur l’application des plafonnements prévus sur la DSR bourg-centre, la DSR péréquation et la DNP. Si les articles L. 2113-22 prévoient un plancher en-deçà duquel les dotations des communes nouvelles ne peuvent diminuer, l’existence de cette dérogation n’implique pas que les autres règles de droit commun cessent de s’appliquer, et notamment le plafonnement à 120 % de l’évolution par rapport à l’année précédente. Autrement dit, l’existence d’une dérogation sur un aspect du droit n’a pas pour effet d’exempter la collectivité de l’application des autres règles de droit. La disposition proposée permet de rendre encore plus clair ce point pour les répartitions futures et d’éclairer en retour les répartitions passées.
 
@@ -14948,7 +14615,6 @@ Option 1 : ne pas reconduire le pacte de stabilité sur la DGF pour les communes
 Option 2 : prolonger le pacte de stabilité pour ces communes.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### Réforme de la notification des dotations
 
@@ -14997,7 +14663,6 @@ Option 1 : solution favorable aux collectivités concernées par un prélèvemen
 Option 2 : la mesure proposée maintient l’égalité des collectivités contributrices devant la CRFP à compter de 2018.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 339 -->
 
 ##### Abondement du fonds d’aide pour le relogement d’urgence (FARU)
 
@@ -15052,7 +14717,6 @@ En effet, la notification n’est que la traduction juridique, par la voie d’u
 Des dispositions règlementaires devront être prises afin de modifier les articles du CGCT précisant les modalités de répartition de la dotation forfaitaire des communes, des EPCI, des départements et des régions.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -15115,7 +14779,6 @@ L’évolution retenue au sein de la DGF permet de soutenir la péréquation, au
 La réforme n’a pas d’incidences environnementales.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 341 -->
 
 ###### 4.1.7 Impact sur la jeunesse
 
@@ -15164,7 +14827,6 @@ Les outils internes à l’administration de répartition de la DGF seront adapt
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances. Ces mesures feront l’objet d’une évaluation ex post par le Gouvernement, en lien avec le CFL.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ### Article 61 : Modification des règles de répartition des dispositifs de péréquation horizontale
 
@@ -15213,7 +14875,6 @@ Les dispositions prévues dans le présent article ont vocation à s’appliquer
 À ce jour, différents mécanismes de péréquation horizontale existent afin de réduire les inégalités de ressources entre collectivités territoriales, parmi lesquels peuvent être cités, car concernés par le dispositif proposé, le fonds de péréquation des ressources intercommunales et communales (FPIC), le fonds départemental de péréquation de la cotisation sur la valeur ajoutée des entreprises (CVAE) et le fonds régional de péréquation des ressources des régions, ou encore le fonds de solidarité en faveur des départements (FSD).
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 343 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -15252,7 +14913,6 @@ L’article L. 3335-3 du CGCT a institué, à compter de 2014, un fonds de solid
 Les ordonnances du 21 novembre 2016, prises en application de la loi du 7 août 2015 portant nouvelle organisation territoriale de la République (NOTRe), ont réuni au sein d’une collectivité unique (la collectivité de Corse), les départements de Haute-Corse et de Corse du Sud ainsi que la collectivité territoriale de Corse.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -15293,7 +14953,6 @@ Pour ce qui est du mécanisme de garantie, la loi de finances pour 2017 a introd
 Une première méthode consisterait à appliquer, pour 2018, une garantie correspondant à 75 % des montants 2017 à l’ensemble des territoires qui perdent leur éligibilité au reversement en 2018 ou qui ont bénéficié d’une garantie en 2017, sous réserve qu’ils ne redeviennent pas éligibles en 2018. Cette méthode permettrait d’unifier les systèmes de garantie pour 2018. Cependant, les territoires qui appartiendraient au premier système de garantie seraient perdants. Par exemple, si un territoire a perçu 100 € en 2016 et n’est plus éligible en 2017, 2018 et 2019, il doit percevoir au titre de la première garantie
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 345 -->
 
 90 € en 2017, 75 € en 2018 et 50 € en 2019. Or, si au final, en 2018, il lui est appliqué une garantie égale à 75 % du montant 2017, il percevra 67,50 € au lieu des 75 €.
 
@@ -15342,7 +15001,6 @@ Option n° 1 : maintenir l’objectif du prélèvement sur stock à 60 M€ en c
 Option n° 2 : abaisser à 30 M€ l’objectif du prélèvement sur stock tout en modifiant par ailleurs les règles de plafonnement pour le prélèvement sur flux et le niveau de la contribution minimale de manière à conserver un montant important à reverser.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### II bis. Ajustements des fonds de péréquation liés au transfert de 25 points de CVAE (régions)
 
@@ -15401,7 +15059,6 @@ L’option d’une neutralisation des effets du transfert (option n° 2) a été
 La présente disposition concerne des mesures de péréquation de recettes fiscales affectées par la loi aux collectivités territoriales. Elle constitue ainsi un prélèvement obligatoire sur les ressources des collectivités territoriales sans impact sur les ressources de l’État. La disposition proposée se rattache ainsi au domaine de la loi de finances, aux termes du a du 7° du
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 347 -->
 
 II de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF). Elle figure à ce titre en seconde partie de la loi de finances.
 
@@ -15462,7 +15119,6 @@ La présente disposition n’a pas d’impact en matière d’égalité entre le
 La présente disposition n’a pas d’impact sur la stratégie d’ensemble relative aux personnes en situation de handicap.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ###### 4.1.5 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -15515,7 +15171,6 @@ Le dispositif proposé ne requiert pas de moyens supplémentaires pour sa mise e
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances. Ces mesures feront l’objet d’une évaluation ex post par le Gouvernement, en lien avec le CFL.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 349 -->
 
 ### Article 62 : Revalorisation de la dotation pour les titres sécurisés
 
@@ -15558,7 +15213,6 @@ Ainsi, 278 stations d’enregistrement nouvelles ont été installées en 2016 e
 Le présent projet d’article majore le montant forfaitaire alloué aux communes disposant d’une ou plusieurs stations d’enregistrement des demandes de titres sécurisés afin de tenir compte des charges supportées par ces dernières.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 Il prévoit également l’attribution d’un montant complémentaire en faveur des communes dont les stations ont une activité intense et fonctionnent à plus de la moitié de leur capacité nominale, soit 1 875 demandes.
 
@@ -15603,7 +15257,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 351 -->
 
 <!-- tableau id=p351-t140 pages=351 -->
 - **Titre** : 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
@@ -15662,7 +15315,6 @@ La présente disposition n’a pas d’impact sur l’environnement.
 Les dispositions de cet article n’ont pas d’impact spécifique sur la jeunesse.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -15713,7 +15365,6 @@ Les modalités de répartition de la DTS seront précisées dans une circulaire 
 Les dispositions prévues dans le présent article seront présentées et évaluées dans le cadre des documents budgétaires annuels afférents au programme 119 : « Concours financier aux collectivités territoriales et à leurs groupements ».
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 353 -->
 
 ### Article 63 : Évolution de la prime d’activité
 
@@ -15754,7 +15405,6 @@ Le dispositif de la prime d’activité est prévu aux articles L. 842-1 et suiv
 L’article L. 842-3 du même code fixe le champ des allocations perçues entrant dans le champ des ressources prises en compte pour le calcul de la prime d’activité.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 L’article L. 842-8 du code précité assimile, pour le calcul de la prime d’activité, à des revenus professionnels certaines prestations, dont l’allocation aux adultes handicapées (AAH), les pensions et rentes d’invalidité et les rentes accident du travail et maladie professionnelle (AT-MP).
 
@@ -15787,7 +15437,6 @@ La suppression de la prise en compte du montant des pensions d’invalidité et 
 La suppression de la prise en compte du montant des pensions d’invalidité et des rentes AT-MP dans les revenus professionnels pour le calcul de la prime d’activité (option 2) permet de simplifier les modalités de calcul de cette prestation. Elle vise en outre à redonner sa cohérence et sa lisibilité à la prime d’activité, laquelle est un dispositif incitant les travailleurs aux ressources modestes à la reprise d’une activité. Le maintien de l’allocation aux adultes handicapés (AAH) dans les ressources du foyer se justifie ainsi par la méthode de calcul du montant de l’AAH qui intègre les ressources professionnelles du bénéficiaire, à la différence des autres prestations mentionnées. Le maintien de l’AAH dans les revenus pris en compte pour le calcul de la prime d’activité permet, par conséquent, d’éviter toute perte de ressources liée à la reprise d’activité par ces allocataires.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 355 -->
 
 #### 3. Dispositif juridique
 
@@ -15832,7 +15481,6 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2018 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -15887,7 +15535,6 @@ En application du LO. 6114-1 du CGCT, « les dispositions législatives et régl
 Il n’a été procédé à aucune consultation facultative.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2018 ÉVALUATIONS PRÉALABLES Projet de loi de finances 357 -->
 
 #### 6. Mise en œuvre de la disposition
 

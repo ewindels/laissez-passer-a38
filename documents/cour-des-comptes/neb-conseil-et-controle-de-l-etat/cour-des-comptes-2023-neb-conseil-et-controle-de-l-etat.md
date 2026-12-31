@@ -83,7 +83,6 @@ Le périmètre du programme 164 – Cour des comptes et juridictions financière
 Enfin, la réforme du CESE, dont les missions ont évolué et dont le nombre de membres a été réduit de 25 %, continue à produire ses effets. L’activité de l’institution a été marquée par l’organisation de la convention citoyenne sur la fin de vie, dont le coût global est estimé à 5,3M€. Le programme 126 – Conseil économique, social et environnemental dispose d’un nouveau régime financier et comptable depuis 2017, proche du mode de gestion des deux assemblées parlementaires. Il bénéficie de ressources propres tirées de la location du palais d’Iéna. La consommation des crédits dans CHORUS ne correspond pas à la consommation réelle effectuée par le Conseil économique, social et environnemental. Les comptes 2022 ont pour la première fois fait l’objet d’un audit financier, supervisé par un magistrat de la Cour des comptes.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les prévisions budgétaires apparaissent adaptées, sans sous-budgétisation lors de la programmation initiale. Les programmes de la mission ne présentent pas de risques en termes de soutenabilité budgétaire. Les opérations de fin de gestion n’ont pas suscité de difficulté.
 
@@ -125,7 +124,6 @@ La mission ne comporte ni dépenses fiscales, ni financement d’opérateurs, ni
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Mission gestion des finances publiques
 
@@ -212,7 +210,6 @@ Le CESE bénéficie d’une large autonomie dans l’utilisation de ses crédits
 Chaque année, les crédits du programme sont intégralement consommés, au sens de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, dès lors qu’ils ont été virés en intégralité sur le compte au Trésor détenu par le CESE dès le début de l’exercice, puis sur un autre compte bancaire, de manière dérogatoire au regard de l’obligation de dépôt de fonds au Trésor. L’existence d’un compte bancaire séparé de la comptabilité de l’État résulte de l’article 8 du décret du 10 mai 2017, entré en vigueur le 1er janvier 2018.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Ainsi, le CESE consomme budgétairement l’intégralité de sa dotation votée par le Parlement. Il
 
@@ -231,7 +228,6 @@ Source : Cour des comptes
 [^1]: 1 L’article 12 du décret du 10 mai 2017 relatif au régime administratif et financier du CESE prévoit l’établissement d’un compte annuel et sa transmission à la Cour des comptes. Il dispose par ailleurs que « les comptes du Conseil économique, social et environnemental sont soumis à une certification annuelle », sans désigner l’instance chargée de cette mission. Par un échange de lettres du 27 mai et du 20 juillet 2021, le Premier Président de la Cour des comptes a accepté la demande du président du CESE qu’un magistrat de la Cour se charge de superviser cette certification annuelle.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L'EXÉCUTION BUDGÉTAIRE 13 -->
 
 ##### 1 - Programme 126 - CESE
 
@@ -266,7 +262,6 @@ Les mesures nouvelles (0,6 M€ en HT2) correspondent au montant obtenu lors de 
 La LFI de 2023 ouvrait ainsi 247,4 M€ de CP, contre 226,6 M€ en 2022 (+ 9,2 %) et 221,1 M€ en 2021.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### 3 - Programme 165 – Conseil d’État et juridictions administratives.
 
@@ -289,7 +284,6 @@ Le programme 164 – Cour des comptes et juridictions financières a bénéfici�
 Les attributions de produits ont poursuivi leur forte progression, atteignant 5 M€ (contre 2,5 M€ en 2022 et 1 M€ en 2021). Les produits correspondent essentiellement à la rémunération de prestations de commissariat aux comptes réalisées par la Cour au profit d’organisations internationales, notamment au profit de l’ONU et du Conseil de l’Europe.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L'EXÉCUTION BUDGÉTAIRE 15 -->
 
 Le mode d’utilisation des produits issus des mandats internationaux a été négocié avec la direction du budget. Si les attributions de produit permettent de financer les frais de fonctionnement hors T2 liés directement à la mission (frais de mission, loyers correspondant), tel n’est pas le cas de la masse salariale correspondante, ce qui permet une meilleure maîtrise. Le solde apparaissant en fin d’année, constaté en sous-exécution de crédits, est reporté l’année suivante afin de financer le schéma immobilier du programme. Ce système semble équilibré puisqu’il n’a pas entrainé, en 2023, de progression des demandes de reports.
 
@@ -308,7 +302,6 @@ Au titre d’un mécanisme interne de mise en réserve, le programme réserve pa
 [^2]: 2 Ce principe d’indépendance, posé par les déclarations de Lima (1977) et de Mexico (2007) de l’organisation internationale des ISC des finances publiques (INTOSAI), a été réaffirmé par la résolution de l’assemblée générale des Nations Unies A/66/209 du 22 décembre 2011 relative à la promotion d’une administration publique efficace, transparente et sujette à la reddition des comptes. Ce principe implique notamment que les ISC disposent des ressources humaines et financières nécessaires à l’exercice de leurs missions, sans que l’accès à ces ressources puisse être contrôlé ou encadré par le pouvoir exécutif.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Une mise en réserve de 0,6 M€ a été constituée sur le programme 126 – CESE. Par ailleurs, le surgel de 1 % a atteint 0,09 M€.
 
@@ -338,7 +331,6 @@ Le taux d’exécution des crédits en 2023 (90 % des AE et 96,5% des CP) est en
 Source : Cour des comptes
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L'EXÉCUTION BUDGÉTAIRE 17 -->
 
 Le taux d’exécution des crédits disponibles du programme 165 – Conseil d’État et autres juridictions administratives atteint ainsi 87,6 % des AE et 96,2 % des CP. 72,8 M€ d’AE disponibles n’ont pas été exécutées, contre 34,8 M€ en 2022 mais 146,1 M€ en 2021 en raison d’opérations d’investissement. En 2023, cette différence d’exécution s’explique essentiellement par des AE affectées non engagées sur des opérations d’investissements (52,1 M€), par une évolution des conditions de durée du renouvellement du bail du site Richelieu (14,8 M€) et de crédits de masse salariale (5,9 M€, dont 4 M€ de sous-consommation à la dotation au CAS Pensions). En revanche, le taux d’exécution des crédits de paiement s’est amélioré. 19,9 M€ de CP n’ont pas été consommés, contre 20,9 M€ en 2022 mais 15,1 M€ en 2021. Cette sous-exécution affecte plus particulièrement les crédits de fonctionnement, en particulier concernant les dépenses bâtimentaires (-10,1 M€). Les frais de justice ont été moins importants que prévus (-4,2 M€ par rapport à la programmation), ainsi que les dépenses courantes (- 2 M€). En investissement, des acquisitions informatiques (- 3,7M€) et des travaux – 3,9 M€) ont été décalés.
 
@@ -349,7 +341,6 @@ Le programme 164 – Cour des comptes et autres juridictions financières affich
 [^3]: 3 Le CESE ne dispose pas de Chorus et mobilise les services de la Première ministre pour effectuer ses opérations dans Chorus, qui sont très peu nombreuses : en début d’année, le versement en deux opérations (T2 et HT2) de la dotation annuelle du CESE sur un compte ouvert à la DGFiP ; en cours d’année, une ou deux demandes de reversement des attributions de produits résultant de la mise à disposition du Palais d’Iéna.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : LFI et exécution 2019-2023 (AE, périmètre courant, en Md€)
 
@@ -405,7 +396,6 @@ LFI (CP) Exécution (CP)
 Source : Cour des comptes
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L'EXÉCUTION BUDGÉTAIRE 19 -->
 
 ###### Graphique n° 7 : les dépenses 2019-2023 de la mission par titre (CP en Md€)
 
@@ -445,7 +435,6 @@ Les dépenses de personnel du programme 126 – CESE passent de 31,6 M€ à 32,
 Les contributions au profit de la caisse de retraite passent de 9,5 M€ (y compris une régularisation au titre de 2021) à 7,7 M€. Pour autant, la contribution complémentaire au titre du CAS Pension au titre de 2023 n’a pas été versée et devrait être régularisée en 2024.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### 2 - Évolution du plafond d’emplois de la mission
 
@@ -503,7 +492,6 @@ S’agissant du programme 165 – Conseil d’État et autres juridictions admin
 Le plafond d’emplois du programme 164 - Cour des comptes et autres juridictions financières a été augmenté, passant de 1798 à 1826 ETPT. Pour mémoire, le plafond d’emplois du programme 340 était de 6 ETPT en 2022 et intégralement exécuté. Le taux d’exécution a régressé en passant de 98,2 % en 2021 à 96,9 % en 2022. L’écart entre le plafond et son exécution a presque doublé (56 ETPT non réalisés).
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L'EXÉCUTION BUDGÉTAIRE 21 -->
 
 Le plafond d’emplois du programme 126 – CESE a été augmenté d’1 ETPT en 2023 (153 ETPT), conformément à l’engagement de la Première ministre, par lettre du 8 août 2022, de créer un ETP supplémentaire par an afin de rendre possible la réforme et les ambitions du CESE. En outre, le CESE a davantage consommé son plafond d’emplois (149 ETPT, contre 143 ETPT en 2022), comme il l’avait annoncé.
 
@@ -520,7 +508,6 @@ Le Conseil d’État poursuit une stratégie de maîtrise de ses coûts de fonct
 Les dépenses de fonctionnement du programme 126 – CESE se sont accrues de 67%, passant de 7,2 M€ à 12,1 M€. L’écart serait principalement lié aux dépenses relatives à l’organisation de la convention citoyenne sur la fin de vie (2,3 M€), dont 7 des 9 sessions se sont déroulées en 2023. Ces sessions ont engendré des dépenses logistiques, d’organisation du tirage au sort et de son contrôle, d’évaluation du dispositif, d’animation, de déplacements, de restauration et d’hébergement des citoyens. En outre, la part des travaux du CESE en présentiel a augmenté et les actions événementielles de communication autour de la publication des avis ont repris.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les frais de déplacements ont plus que doublé par rapport à 2022 (1,9 M€ contre 0,9 M€), dépassant leur niveau de 2020 (1,6 M€). Une grande partie de cette augmentation, mais pas la totalité, est liée à la convention citoyenne sur la fin de vie (0,8 M€).
 
@@ -543,7 +530,6 @@ S’agissant du programme 164 – Cour des comptes et autres juridictions financ
 Les dépenses d’investissement du programme 126 – CESE qui, en raison des conditions d’exécution du programme ne sont pas incluses dans les montants apparaissant dans le système d’information de l’État, ont atteint 4,5 M€ en AE et 1,8 M€ en CP, contre 1,7 M€ et 1,2 M€ en
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L'EXÉCUTION BUDGÉTAIRE 23 -->
 
 \2022. Ces dépenses concernent notamment le démarrage des travaux d’aménagement de la terrasse (0,3M€), la rénovation du mobilier Paulin et des tapisseries (0,3M€), la modernisation de l’hémicycle (0,3 M€) et de l’espace « village » (0,2M€) ainsi que le remplacement des serveurs informatiques (0,2 M€).
 
@@ -586,7 +572,6 @@ Au 31 décembre, le montant des autorisations d’engagement non engagées (AENE
 Les autorisations de dépenses pour 2023-2027 telles que fixées par la Première Ministre dans une lettre du 3 août 2023 prévoient un schéma d’emplois nul sur la période, la prise en comptes des effets de la revalorisation indiciaire des magistrats financiers (1,7 M€ HCAS) ainsi qu’une enveloppe catégorielle de 0,25M€, mais également une économie de 1,1 M€ par an sur les crédits hors T2.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les charges à payer du programme 165 – Conseil d’État et autres juridictions administratives ont atteint 3,4 M€, contre 2,9 M€ en 2022.
 
@@ -635,7 +620,6 @@ Afin d’accompagner le changement de ses missions, le CESE a modifié sa maquet
 La budgétisation des crédits et des emplois du programme est liée aux objectifs de délais de jugement, de qualité des décisions de justice, de productivité des agents ainsi que de l’efficacité du travail consultatif. De nouvelles créations de postes ont ainsi été attribuées depuis
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 2015 pour répondre à l’accroissement de l’activité juridictionnelle, en particulier de la CNDA. Huit indicateurs ont été mis en place en déclinaison de ces objectifs.
 

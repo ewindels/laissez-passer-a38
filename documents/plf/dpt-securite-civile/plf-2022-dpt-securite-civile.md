@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -74,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Sécurité civile
 
@@ -83,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SÉCURITÉ CIVILE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité civile PLF 2022 -->
 
 DPT LA POLITIQUE TRANSVERSALE
 
@@ -106,7 +103,6 @@ DPT LA POLITIQUE TRANSVERSALE
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Sécurité civile 9 -->
 
 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT
 
@@ -133,7 +129,6 @@ Un opérateur de l’État (Météo-France) et plusieurs autres ministères appo
 L’établissement public Météo-France (programme 159 « Expertise, information géographique et météorologie ») assure les attributions de l’État en matière de sécurité météorologique des personnes et des biens, il est ainsi au centre du dispositif d’alerte en matière de risques d’origine météorologique. Les services du ministère compétents en matière d’écologie (programme 181 « Prévention des risques », programme 205 « Sécurité et affaires maritimes ») tiennent un rôle central dans la prévention des risques naturels et technologiques. Il en est de même du ministère chargé de la santé – pour les urgences sanitaires (programme 204 « Prévention, sécurité sanitaire et offre de soins ») et du minis-tère chargé de l’agriculture (programme 149 « Forêt ») pour la lutte précoce contre les feux de forêts.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité civile PLF 2022 -->
 
 DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -154,7 +149,6 @@ Dans ce schéma, désormais, la direction des sapeurs-pompiers intègre mieux l�
 Enfin, il incombe à la DGSCGC d’armer le centre interministériel de crise (CIC) de Beauvau, lorsque son activation est décidée par le Premier ministre. Il en est de même depuis le 1er septembre 2020 pour la cellule interministérielle d’in-formation du public et d’aide aux victimes (C2IPAV Infopublic) également localisée sur le site de Beauvau.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Sécurité civile 11 -->
 
 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT
 
@@ -185,7 +179,6 @@ OBJECTIF DPT-1169 : Améliorer la sécurité maritime
 OBJECTIF DPT-102 : Optimiser la neutralisation des engins explosifs
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité civile PLF 2022 -->
 
 DPT LA PRÉVENTION DES RISQUES
 
@@ -210,7 +203,6 @@ En 2007, grâce à un partenariat avec les services du ministère en charge de l
 Depuis septembre 2015, l'ensemble des acteurs de la sécurité civile ont accès à un extranet unique développé par Météo-France, accessible 24h/24 et 7j/7 en permanence. Cet outil facilite le partage de l'information météo - rologique. Il renforce encore l'accompagnement apporté par Météo-France aux décideurs au sein des cellules de crise. Autre innovation, Météo-France met à disposition des services nationaux de la Sécurité Civile et désor-mais du public, une prévision des phénomènes dangereux à sept jours.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Sécurité civile 13 -->
 
 LA PRÉVENTION DES RISQUES DPT
 
@@ -260,7 +252,6 @@ Pour être utile, le dispositif de la vigilance doit favoriser l'anticipation de
 En 2020, lors de la succession à un rythme inhabituellement élevé des tempêtes en février et mars, la maîtrise du taux de fausses alarmes, inchangé par rapport à 2019, s’est faite au prix d’une détérioration du taux d’antici - pation. Des pratiques de déclenchement de la vigilance élargissant un peu les zones à risque avec suffisamment d’anticipation quitte à augmenter légèrement le taux de fausses alarmes sont en cours d’expérimentation et les premiers résultats sur 2021 semblent encourageants. Rendue possible par la mise en service du nouveau super - calculateur, l’amélioration de la prévision d’ensemble AROME doit faciliter ces pratiques à partir de 2022.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité civile PLF 2022 -->
 
 DPT LA PRÉVENTION DES RISQUES
 
@@ -301,7 +292,6 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 La notion de « sécurité industrielle » est directement corrélée aux risques technologiques dus aux matériels et installa-tions réglementés. À travers les réglementations afférentes, le MTE dispose des moyens d’action pour prévenir et limi-
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Sécurité civile 15 -->
 
 LA PRÉVENTION DES RISQUES DPT
 
@@ -346,7 +336,6 @@ Cet indicateur permet de suivre l’intensité des contrôles en matière d’in
 Dans le cadre des orientations stratégiques de l’inspection des installations classées, une augmentation du nombre de visites est prévue via plusieurs leviers : poursuite des simplifications, transformation numérique, adaptation des pos-tures et des organisations. L’objectif fixé est d’aboutir d’ici 2022 à 50 % d’augmentation par rapport à la réalisation 2018, soit 21 contrôles par ETPT, contre 14,1 réalisés en 2018. La prévision 2021 actualisée reste à 19, mais la pé - riode de confinement COVID 19 complique l'atteinte de l'objectif, en raison des mesures de gel partiel des procédures et de la non disponibilité de certains agents.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurité civile PLF 2022 -->
 
 DPT LA PRÉVENTION DES RISQUES
 
@@ -387,7 +376,6 @@ Depuis 2006, le service central d’hydrométéorologie et d’appui à la prév
 La pertinence d’un passage en vigilance orange ou rouge est évaluée en considérant les informations notamment météorologiques disponibles au mo - ment du passage en vigilance, les incertitudes et les enjeux. L’analyse est réalisée par épisode et non plus pour chaque tronçon.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Sécurité civile 17 -->
 
 LA PRÉVENTION DES RISQUES DPT
 
@@ -434,7 +422,6 @@ L'indicateur 231-3610 met en lumière l'action et le positionnement de l'Autorit
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurité civile PLF 2022 -->
 
 DPT LA PRÉVENTION DES RISQUES
 
@@ -478,7 +465,6 @@ En conséquence, au cours des deux prochaines années, les décisions de l'ASN v
 Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui resteront de taille dans le domaine des installations nucléaires de base:
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Sécurité civile 19 -->
 
 LA PRÉVENTION DES RISQUES DPT
 
@@ -497,7 +483,6 @@ LA PRÉVENTION DES RISQUES DPT
 - Les opérations de reprise et de conditionnement de déchets anciens sur les sites de La Hague, Cadarache et de Saclay demeurent des instructions complexes requérant une mobilisation sur la durée des services de l’ASN.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurité civile PLF 2022 -->
 
 DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE
 
@@ -542,7 +527,6 @@ Les préfectures mettent en œuvre la réglementation liée aux plans particulie
 Dans le cadre des PPI, les préfectures organisent des exercices réguliers de sécurité civile. L’anticipation des risques et la préparation aux crises sont donc évaluées par le suivi du « taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI ». Cet indicateur permet de mesurer le respect de la périodicité des exercices de mise en œuvre des PPI. Ces exercices sont obligatoires tous les trois ou cinq ans, selon le type d’installa - tion (SEVESO II seuil haut, stockage souterrain, autre).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Sécurité civile 21 -->
 
 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE DPT
 
@@ -577,7 +561,6 @@ La préparation aux crises des acteurs du secours et de la population exposée n
 La DNUM octroie également des crédits au Pôle Transverse d'Information Géographique et de Géomatique (TI2G) de la DGSCGC, notamment pour l’acquisition de licences et les prestations associées de maintien en condition opération - nelle, de développement et de formation, au profit de la plateforme du système d’information géographique (SIG) SY - NAPSE (Système Numérique d’Aide à la décision pour les situations de crise) mis à disposition des préfectures per-mettant de réaliser facilement une vue d’ensemble d’une situation de crise. Ces dépenses qui sont récurrentes tous les ans.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sécurité civile PLF 2022 -->
 
 DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE
 
@@ -624,7 +607,6 @@ Sont comptabilisés au numérateur : le nombre de PPI existants qui ont fait l�
 Sont comptabilisés au dénominateur : tous les PPI (les PPI comportant une ou des installations SEVESO II seuil haut, les PPI comportant un ou des stockages souterrains et les PPI ne comportant ni SEVESO II seuil haut ni stockage souterrain).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Sécurité civile 23 -->
 
 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE DPT
 
@@ -677,7 +659,6 @@ Dans le contexte de crise sanitaire en 2020, une grande partie des visites péri
 Dès lors, une partie des visites programmées en 2020 a été reportée, report qui sera lissé sur plusieurs années (possi - bilité ouverte par l’arrêté du 24 juillet 2020 portant possibilité de report des visites périodiques d'établissement recevant
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sécurité civile PLF 2022 -->
 
 DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE
 
@@ -716,7 +697,6 @@ Les abonnements et les achats de licence pour le Groupement des Moyens Aériens 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Sécurité civile 25 -->
 
 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE DPT
 
@@ -771,7 +751,6 @@ La part de personnes saines et sauves suite à une opération de sauvetage coord
 Il est donc impératif de maintenir les campagnes de prévention auprès des usagers de la mer et de doter les CROSS d’équipements sophistiqués permettant d’optimiser le traitement des alertes. À ce titre, la direction des affaires mari-times a engagé un programme d’équipements des CROSS pour améliorer la conduite et la planification de la recherche et du sauvetage en mer (système Seamis).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sécurité civile PLF 2022 -->
 
 DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE
 
@@ -822,7 +801,6 @@ Les dépenses du P161 relatives à cet objectif sont portées par l’action 12
 L’intensité de la menace terroriste et le niveau d’expertise acquis par le service le conduisent à être de plus en plus sollicité au niveau international.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Sécurité civile 27 -->
 
 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE DPT
 
@@ -876,7 +854,6 @@ Pour cause de crise sanitaire, les opérations de destruction ont été limitée
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sécurité civile PLF 2022 -->
 
 DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE
 
@@ -915,7 +892,6 @@ Sur le premier semestre, les résultats sont globalement conformes aux objectifs
 S'agissant de 2021, un retour aux prévisions initiales 2020 est anticipé hors prolongation possible de la crise sanitaire actuelle.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 29 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -960,10 +936,8 @@ S'agissant de 2021, un retour aux prévisions initiales 2020 est anticipé hors 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 31 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -997,7 +971,6 @@ Depuis 2020, les moyens de fonctionnement courant (à l’exception des dépense
 - des états-majors interministériels de zone de défense et de sécurité (EMIZ) dans les préfectures de zones.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Cette mission comprend deux grands aspects :
 
@@ -1030,7 +1003,6 @@ Les SIDPC et SIRACEDPC : ces structures, généralement placées au sein des ca
 En amont de la crise, SIDPC et SIRACEDPC travaillent sur l’étude des risques (prévention des risques naturels, tech - nologiques ou liés à la vie quotidienne, la sensibilisation et l’information des populations et des élus), l’élaboration et le suivi des plans de secours (plan ORSEC, plans d’urgence, plans de secours spécialisés et plans particuliers d’inter - vention), l’organisation des exercices, les travaux des commissions de sécurité, l’alerte des populations, le suivi de la formation des secouristes et la structuration du réseau des partenaires associatifs de la sécurité civile.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 33 -->
 
 En situation de crise, un COD est activé sur décision du préfet ; il s’agit d’une structure interministérielle rassemblant autour du préfet, selon la nature de la crise, l’ensemble des services déconcentrés, agences de l’État, opérateurs et collectivités territoriales.
 
@@ -1060,7 +1032,6 @@ Ces missions sont programmées, réalisées et évaluées suivant deux axes :
 - un axe de gestion spécialisée des territoires forestiers, partie intégrante de la gestion forestière durable, visant à équiper les terrains forestiers en dispositifs de réduction des aléas (exemples : pistes de défense des forêts contre l'incendie (DFCI), citernes, tours de guet, tous les ouvrages facilitant les interventions des services dé - partementaux d’incendie et de secours (SDIS), installation de dispositifs d'ouvrages de correction torrentielle avec des seuils de restauration des terrains en montagne (RTM), protection et plantation de plantes aréneuses sur les dunes, etc.) ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - un axe d’intervention sur site en cas de gestion de crise en appui aux préfets – SDIS et en partenariat avec les services de Météo-France, de l’ONF et de l’INRAE permettant de suivre notamment l’évolution de l’état du couvert végétal ou de l’état d’ouvrages domaniaux de protection contre des risques naturels, organisation des patrouilles de surveillance et d’alerte, voire de première intervention sur les feux en zone méditerranéenne (lors du signalement d’un départ de feu).
 
@@ -1091,7 +1062,6 @@ Les services du ministère de l'agriculture et de l'alimentation participant à 
 Une partie de ces actions est également mise en œuvre par l'ONF, notamment dans le cadre des MIG.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 35 -->
 
 <!-- tableau id=p035-t152 pages=35 -->
 - **Titre** : P205 AFFAIRES MARITIMES
@@ -1114,7 +1084,6 @@ Deux composantes du programme des affaires maritimes concourent à cette politiq
 - L’action 04 « Action interministérielle de la mer » finance la préparation à la lutte et la lutte contre les pollu - tions marines majeures au travers du dispositif ORSEC/ POLMAR-TERRE. Le dispositif ORSEC permet l’or-ganisation de la réponse de sécurité civile. Il s’agit d’un programme d’organisation des secours à l’échelle dé - partementale, en cas de catastrophe, qui permet une mise en œuvre rapide et efficace de tous les moyens né-cessaires sous l’autorité du préfet de département, ou du préfet de zone en cas d’incident dépassant le cadre départemental. Le dispositif ORSEC/POLMAR-TERRE est une disposition spécifique au dispositif ORSEC pour faire face précisément aux pollutions par hydrocarbure au niveau du littoral. Ainsi, les centres de sto - ckage POLMAR sont à la disposition des préfets de zone de défense, en cas de pollution menaçant ou attei-gnant le littoral. La direction des affaires maritimes (DAM) anime le réseau national POLMAR terre. Par ailleurs, elle gère et programme l’acquisition d’un stock de linéaire de barrages flottants et d’autres matériels spécialisés (pompes, récupérateurs…), qu’elle répartit dans ses centres de stockage POLMAR. Elle s’appuie pour se faire sur le Pôle national d’Expertise POLMAR-Terre, qu’elle a créé en août 2020, suite notamment au désengagement unilatéral du CEREMA sur ces questions. Concernant la préparation des personnels, la direc-tion des affaires maritimes veille à l’organisation d’exercices et de formations par les directions départemen - tales des territoires et de la mer (DDTM) dans les communes littorales, et en assure le financement. Les centres de stockage sont placés sous l’autorité des directions interrégionales de la mer (DIRM) et, outre-mer, des directions de la mer (DM). Le dispositif POLMAR-TERRE est mis en œuvre au sein des DDTM et des DM (directions de la mer, pour les outremers) par les correspondants départementaux au sein des services char-gés de POLMAR-TERRE, appuyés par ceux chargés de la gestion de crises, principalement. Le dispositif as - socie également l’expertise technique du Centre de documentation, de recherche et d’expérimentation sur les pollutions accidentelles des eaux (CEDRE).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p036-t152 pages=36 -->
 - **Titre** : P181 PRÉVENTION DES RISQUES
@@ -1154,7 +1123,6 @@ Le programme porte le financement de l’Agence de la transition écologique (AD
 - le développement de l’économie circulaire par l’intermédiaire du fonds économie circulaire, le renforcement du suivi de l'atteinte des objectifs des éco-organismes des filières à responsabilité élargie des producteurs, tel que prévu par la loi relative à la lutte contre le gaspillage et à l'économie circulaire ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 37 -->
 
 - le soutien à la recherche et l'innovation dans ces domaines ;
 
@@ -1185,7 +1153,6 @@ La DGPR assure par ailleurs l’instruction des « transferts transfontaliers d
 Dans le domaine santé-environnement, les actions relevant du Plan National Santé Environnement (PNSE) lancé en mai 2021 permettront, en s'appuyant sur les opérateurs du ministère (ANSES, INERIS, CEREMA, BRGM, ADEME...), d'améliorer les connaissances sur les risques et de réduire les expositions (air intérieur, nanomatériaux, lumière artifi - cielle, ondes et champs électromagnétiques, bruit, sols pollués, etc.) et de mobiliser l’ensemble des parties prenantes, pour un environnement plus favorable à la santé au sens d’une seuls santé (santé des milieux, santé humaine et santé animale).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Pour ce qui concerne la gestion des risques liés aux biotechnologies, l'année 2022 sera marquée par la mise en œuvre des nouvelles modalités pour produire les avis et recommandations relatifs aux biotechnologies à la suite de l'arrêt du fonctionnement du Haut Conseil en Biotechnologie et à l'ouverture à des nouvelles compétences, notamment celles du Conseil Consultatif National d’Éthique et du Conseil Économique Social et Environnemental.
 
@@ -1220,7 +1187,6 @@ Dans le domaine du risque inondations, les événements de ces dernières année
 Par ailleurs, l’accompagnement des collectivités par les services de l’État dans la mise en œuvre de la compétence gestion des milieux aquatiques et la prévention des inondations (GEMAPI) reste une priorité forte, notamment pour la déclaration des systèmes d’endiguement.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 39 -->
 
 Concernant l’Outre-mer, territoires particulièrement exposés au risque sismique, l’efficacité du Plan Séisme Antilles (PSA) a été renforcée, notamment via un accroissement des aides du fonds de prévention les risques naturels majeurs depuis 2019. Une troisième phase du PSA, est entrée en vigueur en 2021.
 
@@ -1252,7 +1218,6 @@ La réponse à la gestion de l’épidémie de Covid-19 s’est inscrite dans un
 ## Mise en œuvre de mesures de gestion des alertes et des crises
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La mise en œuvre de mesures de gestion des alertes et des crises nécessite une évaluation du signal. Cette évalua - tion mobilise l’ensemble des informations et des connaissances pertinentes pour analyser le signal, le qualifier en alerte et prendre les décisions nécessaires. Elle a pour objet la prise de décision en réponse aux situations d’urgence, d’exception ou de crise. Elle peut prendre place dans le cadre de l’activation d’un plan particulier.
 
@@ -1281,7 +1246,6 @@ La mise en œuvre de la politique de sécurité sanitaire est assurée, sous l�
 Le directeur général de la santé agit en étroite concertation avec d’autres départements ministériels (direction générale de l’alimentation, direction générale du travail, direction générale de la prévention des risques, direction de l’eau, direc - tion générale de la concurrence, de la consommation et de la répression des fraudes, direction des études écono - miques et de l’évaluation environnementale, etc.) et la caisse nationale d’assurance maladie (CNAM). Il s’appuie en outre sur l’expertise du haut conseil de la santé publique (HCSP), du réseau des centres nationaux de référence, des agences régionales de santé (ARS) ainsi que celle d’agences nationales de sécurité sanitaire telles que l’agence natio - nale de sécurité du médicament et des produits de santé (ANSM), l’agence nationale de sécurité de l’alimentation, de l’environnement et du travail (ANSES) et l’agence nationale de santé publique (ANSP).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 41 -->
 
 <!-- tableau id=p041-t184 pages=41 -->
 - **Titre** : P190 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DU-RABLES
@@ -1313,7 +1277,6 @@ Le document de référence définissant les missions du CENALT a été signé le
 ## Services et opérateurs participant à la mise en œuvre du programme
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La création et l’exploitation du centre national d’alerte aux tsunamis (CENALT) a été confiée au Commissariat à l’Éner - gie Atomique et aux énergies alternatives (CEA) dès 2009. Le CENALT est chargé de recueillir et d’analyser les don - nées sismiques et marégraphiques acquises par le centre national de recherche scientifique (CNRS) et le service hy-drographique et océanographique de la marine (SHOM).
 
@@ -1341,7 +1304,6 @@ Ce produit, rendu public en 2020, renseigne sur la probabilité de survenue de s
 En 2021, le dispositif évolue en étendant la période couverte par la vigilance météorologique avec deux cartes dis - tinctes, l’une pour la journée en cours et l’autre pour la totalité du lendemain et en introduisant une cartographie plus précise des zones potentiellement touchées. De plus, les avertissements de pluie intense à l’échelle des communes
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 43 -->
 
 (APIC) s’étendent désormais à 100 % du territoire métropolitain (93 % précédemment) et la visualisation des cartes d’APIC est accessible au public.
 
@@ -1388,7 +1350,6 @@ La préparation à la gestion des crises, dévolue à la sous-direction de la pl
 - la coordination et la mise en œuvre de la procédure de reconnaissance de l'état de catastrophe naturelle.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enfin, pour permettre une continuité dans l’adéquation des réponses apportées face aux risques, la DGSCGC poursuit le déploiement sur deux axes d’investissement :
 
@@ -1409,7 +1370,6 @@ La sous-action 2 « Préparation et intervention des moyens nationaux terrestre
 En 2021, dans le cadre de la lutte contre la Covid-19, les FORMISC participent à l’appui aux centres de dépistage et aux centres de vaccination. L’ESCRIM a, à ce titre, été engagé pendant un mois à Mayotte pour faire face à la crise sanitaire liée à la COVID-19 et armer une structure d’accueil, de tri et de prise en charge médicale initiale des patients au sein des locaux de l’hôpital de la commune de Pamandzi. Les FORMISC ont également participé à la lutte anti-vec-torielle contre la Dengue pendant 2 mois à La Réunion. À l’étranger, les FORMISC sont aussi intervenues en Belgique suite aux inondations du mois de juillet. Elles ont également projeté 105 sapeurs-sauveteurs en Grèce et en Macé- doine pour lutter contre les incendies qui ont touché la région au mois d’août. Enfin, à la suite du tremblement de terre en Haïti, un détachement de traitement de l’eau de 40 personnes vient d’être engagé.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 45 -->
 
 Les FORMISC interviennent dans le cadre de la campagne nationale de lutte contre les feux de forêt pour participer à des missions de prévention et des interventions contre les sinistres, en déployant 520 militaires.
 
@@ -1442,7 +1402,6 @@ La coordination des autres acteurs de la sécurité civile comprend :
 - l’animation de la politique nationale en faveur du volontariat des sapeurs-pompiers ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - l’agrément des associations qui concourent à la sécurité civile et des divers dispositifs d’engagement citoyen au service de la sécurité civile (service civique, réserve nationale,...) ;
 
@@ -1494,7 +1453,6 @@ Les dépenses numériques liées aux missions de la Sécurité civile sont répa
 ## Programmation 2021 des crédits SIC du programme 216 consacrée aux missions de la Sécurité civile
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 47 -->
 
 Pour l’année 2021, la programmation s’élève à 22 117 209 € en AE et 33 228 111€ en CP. À la mi-juin, la consomma-tion représente 64% des crédits programmés en AE et 35% en CP, soit respectivement 14  226 580€ en AE et 11 485 247€ en CP.
 
@@ -1527,7 +1485,6 @@ Pour la DGSCGC, 39 projets ont été retenus :
 La relance de l’investissement dans les infrastructures et mobilités vertes constitue un autre axe central de la relance de l’économie et de sa transformation vers une économie moins carbonée. Les infrastructures moins polluantes sont ainsi encouragées. L’effort de renouvellement du parc automobile de l’État engagé dès 2020 est également amplifié et poursuivi sur ce programme dont la sécurité civile bénéficie en partie : 650 000 € AE et CP en 2021 et 650 000 € en AE et en CP sont prévus sur le programme 362, pour accélérer le verdissement du parc automobile de la DGSCGC.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ces moyens permettront le renouvellement de 23 véhicules - majoritairement diesel - pour les remplacer par des véhi - cules à motorisation électrique. L'ensemble des services - opérationnels délocalisés et d'administration centrale - sont concernés par cette mesure
 
@@ -1562,7 +1519,6 @@ Dans ce cadre, plusieurs projets contribuent à la politique de Sécurité civil
 - la DNUM porte les projets FR-Alert relatif avant tout à l’alerte via les opérateurs de téléphonie mobile (Diffusion cellulaire ou Cell Broadcast et SMS géolocalisés) et Marcus (Modernisation de l’Accessibili-té et de la Réception des Communications d’Urgence pour la Sécurité, la Santé et les Secours) pour un montant de 40,5 M€ en AE et 40,7 M€ en CP en 2021.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 49 -->
 
 - concernant la sécurisation des bases d’hélicoptères de la sécurité civile, 2 M€ en AE et en CP sont prévus en 2022 pour l’arrivée des nouveaux hélicoptère EC145 D3, mais aussi la location d’hélicoptères multi-rôles, qui nécessitent divers travaux de rénovation et de sécurisation ;
 

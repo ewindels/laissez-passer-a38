@@ -61,12 +61,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS PROVISIONS 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PROVISIONS RÉCAPITULATION DES CRÉDITS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR DOTATION
 
@@ -80,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PROVISIONS RÉCAPITULATION DES CRÉDITS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR DOTATION ET ACTION
 
@@ -94,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS PROVISIONS 11 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -112,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 ## PROGRAMME 551
 
@@ -127,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -152,7 +146,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 Provision relative aux rémunérations publiques CRÉDITS DU PROGRAMME Programme n° 551 15 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -175,7 +168,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p016-t237 pages=16 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -190,7 +182,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 551 Provision relative aux rémunérations publiques 17 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -204,7 +195,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -213,7 +203,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 ACTION n° 01 : Provision relative aux rémunérations publiques
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 551 Provision relative aux rémunérations publiques 19 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -246,7 +235,6 @@ Autres titres Total
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## PROGRAMME 552
 
@@ -255,7 +243,6 @@ Autres titres Total
 MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE Présentation des crédits du programme et des dépenses fiscales associées 22 Présentation du programme et des actions 25 Justification au premier euro 27
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -280,7 +267,6 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 23 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -303,7 +289,6 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -316,7 +301,6 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 552 Dépenses accidentelles et imprévisibles 25 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -330,7 +314,6 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -339,7 +322,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 ACTION n° 01 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 552 Dépenses accidentelles et imprévisibles 27 -->
 
 # JUSTIFICATION AU PREMIER EURO
 

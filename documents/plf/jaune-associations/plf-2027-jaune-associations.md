@@ -72,7 +72,6 @@ Le présent document présente les orientations stratégiques de la politique na
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 7 -->
 
 ## Orientations stratégiques
 
@@ -101,7 +100,6 @@ L’appui du secteur associatif se traduit aussi par un cadre juridique et fisca
 - La sécurisation juridique du mécénat de compétence des petites et moyennes entreprises (avec la suppression du seuil de 5 000 salariés) et l’allongement à trois ans de la durée limite de mise à disposition du personnel concerné ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 - L’encadrement des dispositifs de prêts et d’avances de trésorerie au sein des réseaux associatifs.
 
@@ -130,7 +128,6 @@ Favoriser l’engagement passe par ailleurs par le fait de faciliter le quotidie
 Enfin, des mesures de valorisation de l’engagement prises par l’État ont visé tous les âges. Ainsi, la valorisation financière du temps passé dans le cadre du compte d’engagement citoyen (CEC) pour permettre aux bénéficiaires d’accéder à des formations certifiantes ou non dans le cadre du compte personnel d’activité, a été mise en place. Il faut dorénavant développer le passeport de compétences qui valorisera des compétences acquises tout au long de la vie, qu’elles soient issues de la pratique d’une activité professionnelle ou associative, d’une formation ou d’un diplôme et, d’autre part, d’open badge que les ministères sont susceptibles d’endosser.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 9 -->
 
 ### Analyse statistique de l’effort financier de l’État en faveur des associations
 
@@ -173,7 +170,6 @@ En 2025, 132 660 versements ont été opérés par l’État à destination des 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Source : versements de l’État alloués aux associations sur l’année 2025 ; direction du Budget
 
@@ -184,7 +180,6 @@ Source : versements de l’État alloués aux associations sur l’année 2025 ;
 ##### Répartition du montant des versements :
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 11 -->
 
 <!-- tableau id=p011-t366 pages=11-12 -->
 - **Titre** : Répartition des montants versés par politique publique
@@ -227,12 +222,10 @@ Source : versements de l’État alloués aux associations sur l’année 2025 ;
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Source : versements de l’État alloués aux associations sur l’année 2025 ; direction du Budget
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 13 -->
 
 ##### Précisions méthodologiques
 
@@ -270,7 +263,6 @@ La localisation géographique est celle du code officiel géographique. Cette lo
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Source : versements de l’État alloués aux associations sur l’année 2025 ; direction du Budget L’Île-de-France est le territoire qui perçoit le plus, aussi bien en ce qui concerne le nombre de versements aux associations ou à leurs établissements au niveau des programmes (23 805 sur 132 660, soit 17,9 % de l’ensemble) que le montant de ces versements (4 282 M€ sur 10 504 M€, soit 40,8 % du montant total). Les départements et régions d’outre-mer (DROM) perçoivent 2,5 % du montant total versé aux associations ou à leur établissements et 4,6 % des versements.
 
@@ -287,28 +279,24 @@ L’article 264 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 20
 - depuis 2018, au plan local, le FDVA apporte des financements au fonctionnement général d’une association ou à la mise en œuvre de projets ou d’activités qu’elle a créés dans le cadre du développement de nouveaux services à la population (volet « fonctionnement – nouveaux projets » du FDVA).
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 15 -->
 
 Au titre du soutien à la formation des bénévoles 2414 associations ont été soutenues en 2025 sur tout le territoire pour la formation de 150 000 bénévoles dont 600 avec un soutien pluriannuel, qui pourront ensuite relayer eux-mêmes leurs savoirs auprès d’autres bénévoles. Dans le détail :
 
 La répartition régionale des associations bénéficiaires (dont le siège social est dans la région) est la suivante :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 S’agissant du fonctionnement général d’une association ou de la mise en œuvre de projets ou d’activités qu’une association a créés dans le cadre du développement de nouveaux services à la population, plus de 22 063 associations ont été soutenues pour une subvention moyenne de 2 230 euros.
 
 Tous les secteurs bénéficient de cette augmentation mais elle est plus marquée pour les domaines de la culture et des loisirs (+387) et des sports (+300). Le FDVA2 cible toujours efficacement les petites associations avec un taux de 83 %, qui ne sont pas affiliées à un réseau dans la moitié des cas.
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 17 -->
 
 La répartition régionale des associations bénéficiaires (dont le siège social est dans la région) est la suivante :
 
 Enfin, 18 associations sont soutenues au titre de la Recherche et du Développement au niveau national pour un total de 2,5 millions d’euros répartis sur deux à quatre années d’études et d’expérimentations depuis 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ### Liste des dépenses fiscales relatives aux associations
 
@@ -345,10 +333,8 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ## Politiques ministérielles de subventionnement
 
@@ -385,7 +371,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 23 -->
 
 <!-- tableau id=p023-t120 pages=23 -->
 |  |  |  |
@@ -434,7 +419,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p024-t120 pages=24 -->
 | Dépenses d’intervention : Objet des financements (1§ de la JPE) |  |
@@ -480,7 +464,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 25 -->
 
 <!-- tableau id=p025-t120 pages=25 -->
 | Dépenses de fonctionnement : Objet des financements (1§ de la JPE) | Le programme 164 « Cour des comptes et autres juridictions financières » accorde, dans le cadre de sa politique de soutien et d’accompagnement des agents, des aides à des associations de restauration collective ainsi qu’à des associations promouvant les activités culturelles, sociales et sportives au profit des personnels des |
@@ -554,7 +537,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p026-t114 pages=26 -->
 |  |
@@ -600,7 +582,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 27 -->
 
 <!-- tableau id=p027-t180 pages=27 -->
 - **Titre** : Justice
@@ -637,7 +618,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p028-t120 pages=28 -->
 | Total commandes publiques versées (CP données Chorus) | 734 972, 81 € | 734 972, 81 € | 734 972, 81 € | 734 972, 81 € |
@@ -676,7 +656,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 29 -->
 
 <!-- tableau id=p029-t120 pages=29 -->
 | Option : 1 ou 2 exemples |  |
@@ -719,7 +698,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Nbre bénéficiaires commandes publiques
 
@@ -769,7 +747,6 @@ Nbre bénéficiaires commandes publiques
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 31 -->
 
 <!-- tableau id=p031-t114 pages=31 -->
 | Total subventions et autres aides directes versées (CP données Chorus) › Nbre bénéficiaires subventions et autres aides directes › Option : 1 ou 2 exemples › Dépenses de fonctionnement : Objet des financements (1§ de la JPE) | / › Prestations de service (formation) |
@@ -817,7 +794,6 @@ Nbre bénéficiaires commandes publiques
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 N° Programme 751
 
@@ -842,7 +818,6 @@ Nbre bénéficiaires commandes publiques
 Option : 1 ou 2 exemples
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 33 -->
 
 <!-- tableau id=p033-t188 pages=33 -->
 - **Titre** : Éducation nationale
@@ -891,7 +866,6 @@ Option : 1 ou 2 exemples
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p034-t457 pages=34 -->
 |  |  |
@@ -920,7 +894,6 @@ Option : 1 ou 2 exemples
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 35 -->
 
 <!-- tableau id=p035-t114 pages=35 -->
 |  |
@@ -959,7 +932,6 @@ Les subventions versées concernent essentiellement les actions en faveur de la 
 Dépenses d’intervention : Objet des financements (1§ de la JPE)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p036-t120 pages=36-37 -->
 |  |  |
@@ -1007,7 +979,6 @@ Dépenses d’intervention : Objet des financements (1§ de la JPE)
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 37 -->
 
 <!-- tableau id=p037-t369 pages=37 -->
 - **Titre** : Culture
@@ -1039,7 +1010,6 @@ Dépenses d’intervention : Objet des financements (1§ de la JPE)
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p038-t133 pages=38 -->
 |  |  |  |
@@ -1075,7 +1045,6 @@ Dépenses d’intervention : Objet des financements (1§ de la JPE)
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 39 -->
 
 Nbre bénéficiaires commandes publiques NA
 
@@ -1107,7 +1076,6 @@ Nbre bénéficiaires commandes publiques NA
 N° Programme 334 - livre et industries culturelles
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p040-t114 pages=40 -->
 | N° Action › Dépenses d’intervention : Objet des financements (1§ de la JPE) | 01 - Livre et lecture › Les crédits d’intervention inscrits au programme 334 contribuent au développement de la lecture et des collections (conservation du patrimoine écrit, soutien au développement et à la diffusion de l’offre et des pratiques de lecture par les bibliothèques) d’une part, et du secteur du livre et de l’édition (libraries indépendantes, éditeurs, associations et syndicats professionels, festivals et manifestations littéraires) d’autre part |
@@ -1145,7 +1113,6 @@ N° Programme 334 - livre et industries culturelles
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 41 -->
 
 <!-- tableau id=p041-t114 pages=41 -->
 | Total subventions et autres aides directes versées (CP données Chorus) |  |
@@ -1196,7 +1163,6 @@ N° Programme 334 - livre et industries culturelles
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p042-t120 pages=42 -->
 | Dépenses d’intervention : Objet des financements (1§ de la JPE) |  |
@@ -1276,10 +1242,8 @@ N° Programme 334 - livre et industries culturelles
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 43 -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 | Dépenses d’intervention : Objet des financements › Total subventions et autres aides directes versées (CP données Chorus) › **Nbre bénéficiaires subventions et autres aides directes › Option : 1 ou 2 exemples › Dépenses de fonctionnement : Objet des financements | Sans objet › Prestations de service, Partage de bonnes pratiques et d’accompagnement |
@@ -1324,7 +1288,6 @@ N° Programme 169
 N° Action 3 et 9
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 45 -->
 
 <!-- tableau id=p045-t114 pages=45 -->
 | Dépenses d’intervention (T6) : Objet des financements | Soutien aux actions de mémoire, aux commémorations et à la participation des anciens combattants aux événements civils et militaires. L’année 2025 a été marquée par la fin des célébrations du 80e anniversaire des débarquements, de la Libération et de la Victoire, par la valorisation des sites de la Grande Guerre inscrits au patrimoine mondial de l’UNESCO et par le soutien exceptionnel apporté aux institutions œuvrant en faveur de la mémoire de la Shoah. |
@@ -1366,7 +1329,6 @@ N° Action 3 et 9
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Option : 1 ou 2 exemples Action dans le cadre du Plan Régional Santé Environnement (PRSE) avec le Réseau d’éducation à l’environnement en Bretagne
 
@@ -1408,7 +1370,6 @@ Option : 1 ou 2 exemples
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 47 -->
 
 <!-- tableau id=p047-t120 pages=47 -->
 | Dépenses de fonctionnement : Objet des financements (1§ de la JPE) | Les dépenses regroupent des dépenses de fonctionnement autres que de personnel (sécurisation des barrages, frais de débats public, contentieux et études liées aux projets éoliens en mer) et une subvention pour charges de service public (ANDRA). |
@@ -1441,7 +1402,6 @@ Option : 1 ou 2 exemples
 N° Programme P305 stratégies économiques
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p048-t114 pages=48 -->
 | N° Action › Dépenses d’intervention : Objet des financements (1§ de la JPE) | Action 01 Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen Action 04 Économie sociale solidaire et responsable › Principal dispositif d’accompagnement de l’ESSR, le Dispositif local d’accompagnement DLA accompagne les structures d’utilité sociale dans la consolidation et le développement de leurs emplois et de leurs projets. (action 04) |
@@ -1483,7 +1443,6 @@ N° Programme P305 stratégies économiques
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 49 -->
 
 <!-- tableau id=p049-t120 pages=49 -->
 | Total commandes publiques versées (CP données Chorus) 11 546,20 € | Total commandes publiques versées (CP données Chorus) 11 546,20 € |
@@ -1516,7 +1475,6 @@ N° Programme P305 stratégies économiques
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p050-t120 pages=50-52 -->
 | Dépenses de fonctionnement : Objet des financements (1§ de la JPE) | L’action 11 vise à structurer, rationaliser et mieux piloter les actions de santé publique. Elle mobilise des usagers et des professionnels du système de santé en les associant à la conception et à la mise en œuvre de ces actions. |
@@ -1603,10 +1561,8 @@ N° Programme P305 stratégies économiques
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 53 -->
 
 <!-- tableau id=p053-t144 pages=53 -->
 - **Titre** : Ville et logement
@@ -1642,7 +1598,6 @@ Les subventions attribuées par le ministère couvrent l’ensemble de ses missi
 - les organisations syndicales, l’association des membres du mérite agricole, le Réseau d’Information Comptable Agricole.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ### Travail et solidarités
 
@@ -1682,7 +1637,6 @@ Le programme 304 subventionne des associations et fédérations impliquées dans
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 55 -->
 
 <!-- tableau id=p055-t120 pages=55 -->
 | N° Programme 219 | N° Programme 219 |
@@ -1713,7 +1667,6 @@ Le programme 304 subventionne des associations et fédérations impliquées dans
 Si la majeure partie du soutien au secteur associatif concerne les établissements privés, des associations de natures différentes sont aussi concernées. Le Ministère chargé de l’enseignement supérieur et de la recherche soutient les établissements avec lesquels il a signé un contrat (établissements d’enseignement supérieur libre et établissements d’enseignement supérieur technique privés reconnus par l’État) réunis en fédérations ou en unions : l’Union des établissements d’enseignement supérieur catholique (UDESCA), la Fédération d’écoles supérieures d’ingénieurs et de cadres (FESIC), l’Union des grandes écoles indépendantes (UGEI) représentant l’enseignement privé laïc dispensé au sein d’écoles d’ingénieurs et de commerce-gestion et l’Union des nouvelles facultés libres qui regroupe les facultés libres de Paris affiliées à l’APPESL. Il soutient aussi des associations au service de la coopération internationale en matière d’ESR, des associations dans le domaine de la gouvernance, du pilotage et de la gestion.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Le développement de la vie associative constitue aussi un axe central des politiques de vie étudiante des établissements : les associations représentatives et les associations diverses (culturelles, sportives, ...). Aux termes de l’article L811-3 du code de l’éducation, les premières siègent au Conseil national de l’enseignement supérieur et de la recherche (CNESER) ou au conseil d’administration du Centre national des œuvres universitaires et scolaires (CNOUS). Les autres relèvent de la qualification d’association étudiante car leurs responsables et gestionnaires sont étudiants, leurs objectifs visent à animer la vie étudiante, leur action est destinée aux étudiants (réalisation de projets civiques, culturels ou de solidarité).
 
@@ -1747,7 +1700,6 @@ Les relations partenariales entre le Ministère chargé de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 57 -->
 
 <!-- tableau id=p057-t120 pages=57 -->
 | Option : 1 ou 2 exemples › Dépenses de fonctionnement : Objet des financements de la JPE) | (1§ | L’Association Internationale des Services du Trésor (AIST) › Ces charges comprennent le financement de l’action sociale, qui inclut des travaux urgents de mise en conformité des restaurants administratifs, le respect de la loi Égalim, mais également la poursuite du plan directionnel en faveur de l’inclusion des agents en situation de handicap, et plus généralement des dépenses en faveur de l’amélioration des conditions de vie au travail de |
@@ -1777,7 +1729,6 @@ Les relations partenariales entre le Ministère chargé de l’enseignement sup�
 Le programme 349 « Transformation publique » a porté en 2025 des crédits permettant de subventionner, via les administrations centrales et les services déconcentrés, des associations en lien avec la dématérialisation et l’innovation publique et sur des sphères d’actions variées telles que l’enseignement supérieur, l’action publique, la protection de l’environnement, le handicap.Ces financements sont intervenus notamment au travers du FTAP et du Plan de transformation écologique de l’État pour des services publics écoresponsables (Fonds vert de l’État).Par ailleurs, le secteur associatif a réalisé des prestations de services en particulier dans le cadre du Fonds vert de l’État, avec des actions de formation des cadres supérieurs de l’État à la transition écologique et de labellisation d’espaces verts par la LPO.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ## Description de la liste des crédits attribués
 
@@ -1794,7 +1745,6 @@ Le document est authentifié par une signature numérique. Sa présence garantit
 La liste des crédits attribués est fondée à partir des paiements effectués, quel que soit leur objet, par les ministères au cours de l'année précédente. Elle contient des subventions, des prestations de services et des paiements d’autres natures, l’association pouvant dans certains cas, ne pas être le bénéficiaire final. La liste ne contient pas les paiements couverts par un secret protégé par la loi. La liste comprend des versements effectués par l’État et, pour le programme 163, par un organisme qui verse des subventions pour le compte de l’État. L’administration utilise le service public des données de référence prévu par l’article R321-5 du code des relations entre le public et l'administration pour identifier les associations. Il s’agit du numéro SIRET (Système d'identification du répertoire des établissements), pour des associations qui disposent d’une immatriculation au répertoire des entreprises et de leurs établissements, mentionné à l'article R.123-220 du code de commerce, produit par l'Institut national de la statistique et des études économiques. Les établissements situés dans les collectivités d'outre-mer et à l’étranger ne sont pas immatriculés avec un SIRET. Il peut toutefois exister des exceptions.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 59 -->
 
 <!-- tableau id=p059-t140 pages=59 -->
 - **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite

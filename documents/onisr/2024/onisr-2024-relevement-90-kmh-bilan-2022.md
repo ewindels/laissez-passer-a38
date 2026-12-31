@@ -64,7 +64,6 @@ Les départements très urbains, tous restés à 80 km/h, présentent une dégra
 La surmortalité estimée pour les départements du Groupe 90 est de 83 décès. Elle s’élève notamment à 71 décès supplémentaires pour les occupants de véhicule de tourisme.
 
 <!-- p. 5 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 Ces constats révèlent une réelle évolution de la structure de l’accidentalité par mode de déplacement impactée non seulement par le relèvement partiel des routes à 90 km/h, mais aussi vraisemblablement par une évolution différenciée des mobilités post-pandémie (développement des modes doux, développement du télétravail et nouveaux déplacements) selon les caractéristiques socio-économiques et topologiques propres à chaque territoire.
 
@@ -102,7 +101,6 @@ Ces constats révèlent une réelle évolution de la structure de l’accidental
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 # Liste des figures
 
@@ -149,7 +147,6 @@ Ces constats révèlent une réelle évolution de la structure de l’accidental
 Glossaire et sigles BAAC : Bulletin d’Analyse des Accidents Corporel de la Circulation CD : Conseil Départemental Cerema : Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement 2RM : Deux-roues motorisé (cyclomoteur ou motocyclette à 2 roues ou 3 roues). EDPm : Engin de déplacement personnel motorisé Groupe 80 : Départements n’ayant pas pris d’arrêté de relèvement de la VMA à 90 km/h (et pour la période avant décision pour les départements ayant pris la décision en 2022) Groupe 90 : Départements ayant pris au moins un arrêté de relèvement de la VMA à 90 km/h (et pour la période après décision pour les départements ayant pris la décision en 2022) ILSR : Indicateurs Locaux de Sécurité Routière IGN : Institut national de l’information géographique et forestière PL : Poids Lourd RD : Route Départementale RM : Route principale de Métropole urbaine RN : Route Nationale VC : Voie communale et voie secondaire de métropole urbaine Vélo : bicyclette et vélo à assistance électrique VMA : Vitesse Maximale Autorisée VT : Véhicule de Tourisme VU : Véhicule Utilitaire
 
 <!-- p. 9 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 # Introduction
 
@@ -176,7 +173,6 @@ Le nombre de conseils départementaux ayant relevé la VMA à 90 km/h sur leur r
 Figure 1 : Carte des départements selon les années de première décision de relèvement de la VMA
 
 <!-- p. 11 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 Les départements restés avec une VMA de 80 km/h sur l’ensemble de leur réseau sont en majorité urbains :
 
@@ -203,7 +199,6 @@ Figure 5 : Évolution du nombre de conseils départementaux ayant relevé une pa
 hors agglomération à 90 km/h et estimation du linéaire de routes concernées
 
 <!-- p. 13 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 En analysant la mise en œuvre du relèvement à 90 km/h selon la typologie détaillée établie par le Cerema1, les routes limitées à 90km/h représentent désormais :
 
@@ -234,7 +229,6 @@ Les routes limitées à 90 km/h représentent désormais :
 Figure 8 : Évolution de la proportion du linéaire de RD relevé à 90 km/h par groupe de départements
 
 <!-- p. 15 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 ## I.3 Les routes avec une VMA à 90km/h dans les départements ayant opté pour le relèvement
 
@@ -265,7 +259,6 @@ Seuls les départements montagneux présentent globalement plus de la moitié de
 Même si le relèvement concerne près de la moitié des départements de France métropolitaine, peu de départements ont relevé la VMA sur plus de la moitié de leur réseau routier.
 
 <!-- p. 17 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 ## I.4 Périmètre d’étude de l’accidentalité – les routes hors agglomération
 
@@ -306,7 +299,6 @@ La méthode retenue pour comparer l’accidentalité entre 2019 et 2022 entre d�
 [^3]: 3 Cette méthode comporte certains biais relatifs à la saisonnalité de l’accidentalité. La prise en considération de périodes d’observations plus longues permet habituellement de s’en affranchir mais dans le cas présent cela n’est pas possible. Pour la période « avant », l’année 2019 est la seule année complète avec une VMA 80 km/h. Pour la période « après », l’échelonnement des décisions sur les années 2020, 2021 et 2022, qui plus est sur des années à l’accidentalité atypique du fait des restrictions de circulations liées à la gestion de la pandémie de COVID-19 (2020 et 2021), conduit aussi à ne retenir que l’année 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 # II Description de l’accidentalité 2019 et 2022 sur les réseaux routiers et selon les départements
 
@@ -337,7 +329,6 @@ département selon leur groupe
 NB : les barres bordées de noir indiquent les départements appartenant à la fois au Groupe 80 et au Groupe 90.
 
 <!-- p. 21 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 ## II.3 Évolution de la mortalité en fonction de la part de réseau RD relevé à 90 km/h
 
@@ -394,7 +385,6 @@ Les occupants de VT apparaissent comme les uniques bénéficiaires de cette amé
 - La mortalité des occupants de PL a plus que doublé (+16 tués) entre ces deux périodes mais l’enjeu en termes d’accidentalité est plus modeste.
 
 <!-- p. 23 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 La mortalité globale connaît des évolutions contrastées selon le degré d’urbanité des départements (cf. Figure 17 et Tableau 2) :
 
@@ -442,7 +432,6 @@ Figure 18 : Évolution relative de la mortalité routière sur les routes hors a
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 <!-- tableau id=p025-t072 pages=25 -->
 - **Titre** : Tableau 4 : Évolution de la mortalité sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon le mode de déplacement pour le Groupe 90
@@ -487,7 +476,6 @@ Les départements avec pôles urbains (Figure 20) présentent une légère amél
 Figure 20 : Évolution de la mortalité entre 2019 et 2022 pour les départements avec pôles urbains
 
 <!-- p. 27 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 Si la mortalité selon le mode de déplacement avait évolué dans les départements du Groupe 90 selon les mêmes tendances que celles observées pour chaque mode dans le Groupe 80, le résultat global aurait été équivalent, l’augmentation estimée du nombre de décès chez les cyclistes étant compensée par les gains de vie chez les occupants de VT (Tableau 6). Il semble que le télétravail4 s’est plus souvent développé dans les départements urbains que dans ceux à ruralité dominante, introduisant plus de déplacements5 de proximité et de loisirs (facilitant les modes doux) et moins de déplacements domicile-travail (souvent réalisés en voiture).
 
@@ -572,7 +560,6 @@ En cumulant ces résultats avec ceux des départements à ruralité dominante, l
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 # Conclusion
 
@@ -625,7 +612,6 @@ Figure 22 : Typologie ONISR pour les départements de France métropolitaine
 [^7]: 7 Bilan de la sécurité routière en France 2021 (p.162-163)
 
 <!-- p. 31 -->
-<!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 ## Annexe 2 – Tableau d’indicateurs par département
 

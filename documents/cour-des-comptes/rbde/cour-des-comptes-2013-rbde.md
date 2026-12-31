@@ -52,7 +52,6 @@ LE BUDGET BUDGET BUDGET BUDGET DE L’ÉTAT DE L’ÉTAT DE L’ÉTAT DE L’ÉT
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### CHAPITRE 2 - L’IMPACT DES DÉPENSES FISCALES SUR LES
 
@@ -128,7 +127,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 L’indépendance institutionnelle des juridictions financières et statutaire de leurs membres garantit que les contrôles effectués et les conclusions tirées le sont en toute liberté d’appréciation.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La contradiction implique que toutes les constatations et
 
@@ -167,7 +165,6 @@ Ont été entendus :
 - en son rapport, M. Paul, rapporteur du projet devant la chambre du conseil, assisté de Mme Périn, conseillère maître, rapporteur général, de MM. Malcor et Pelé, rapporteurs à temps complet, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Charpy, conseiller maître, contre-rapporteur devant cette même formation ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - en ses conclusions, sans avoir pris part au délibéré, M. Johanet, Procureur général, accompagné de M. Lefort, avocat général.
 
@@ -224,7 +221,6 @@ Le déficit de 2013 est supérieur de 12,56 Md€ à celui fixé en loi de finan
 Ce dérapage par rapport à la LFI est plus important que celui constaté lors des deux gestions précédentes : comme le montre le graphique ci-après, le déficit constaté en 2012 était supérieur de 8,4 Md€ au déficit voté tandis que l’exécution était conforme à la LFI en 2011.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t144 pages=16 -->
 |  |
@@ -288,7 +284,6 @@ La première partie de ce rapport présente le solde budgétaire 2013 ainsi que 
 La deuxième partie analyse les recettes, fiscales et non fiscales, ainsi que l’impact des dépenses fiscales sur les recettes. Les moins-values fiscales sont plus particulièrement examinées car la Cour avait souligné, dans son RRGB pour 2012, les aléas que l’incertitude sur les prévisions de recettes fait peser sur l’exécution budgétaire.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La troisième partie décrit l’évolution des dépenses de l’État en 2013 : la tenue des normes de dépenses comme la régulation budgétaire sont examinées, ainsi que les grandes composantes de la dépense de l’État, en particulier la masse salariale, les dépenses d’intervention et le financement des opérateurs de l’État, sous l’angle de leur contribution à la maîtrise de la dépense.
 
@@ -325,7 +320,6 @@ L’exécution de 2013 est en amélioration par rapport à celle de 2012 mais ma
 Le déficit du budget de l’État s’établit à 74,87 Md€, soit une réduction de 12,28 Md€ par rapport à 2012. Les recettes nettes ont augmenté de 11,84 Md€ tandis que les dépenses nettes du budget général ont diminué de 0,89 Md€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Comparaison des variations du solde du budget de l’État des
 
@@ -384,7 +378,6 @@ Lors du débat d’orientation budgétaire, les risques supplémentaires de moin
 [^2]: 2 Depuis 1999, le programme de stabilité, accompagné du programme national de réforme, est transmis chaque année par les États de l’Union européenne à la Commission. Il présente la trajectoire à moyen terme des finances publiques tandis que le programme national de réforme expose les réformes structurelles qui doivent permettre de respecter cette trajectoire. En vertu de l’article 14 de la loi de programmation des finances publiques pour les années 2011-2014 du 28 décembre 2010, le programme de stabilité est présenté au Parlement, pour y être soumis à un débat et à un vote, deux semaines avant sa transmission à la Commission européenne. 3 La principale correction (-5,2 Md€) concernait leur évolution spontanée, en lien avec la révision à la baisse de la croissance et de l’élasticité. La prévision du programme de stabilité a également intégré la moins-value sur l’exécution 2012 (-1,9 Md€) et une révision à la baisse du rendement des mesures nouvelles (-1 Md€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Enfin, le projet de loi de finances pour 2014, déposé à l’Assemblée nationale le 25 septembre 2013, a ajusté les prévisions de recettes fiscales nettes, pour lesquelles une baisse de 10,7 Md€ était attendue (soit une dégradation de 2,7 Md€ par rapport aux prévisions du programme de stabilité), le déficit budgétaire prévisionnel en découlant étant de 71,9 Md€.
 
@@ -432,7 +425,6 @@ Le solde des comptes spéciaux (561 M€) est supérieur à ce qui avait été p
 les dépenses d’une mission doivent être gérés dans la limite du plafond de ses crédits, par redéploiement de dépenses ou par la réalisation d’économies. 6 En 2012, en raison de l’annulation de la dotation prévue au titre des prêts bilatéraux à la Grèce, initialement portée par le compte de concours financiers Prêts à des États étrangers, au profit d’une dépense inscrite sur le budget général en faveur du mécanisme européen de stabilité (MES), le solde des comptes spéciaux avait été amélioré, en exécution, de 5,37 Md€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Formation du solde budgétaire de la loi de finances initiale à
 
@@ -504,7 +496,6 @@ La décomposition de l’écart entre le solde budgétaire prévu en LFI et le s
 [^7]: 7 La LFR de fin 2013 a ouvert 2,1 Md€ sur le programme 731 Opérations en capital et annulé 4 Md€ sur le programme 732 Désendettement de l’État. 8 La reprise de la dette de l’EPFR de 4,48 Md€ sans transiter par le budget de l’État y a aidé. 9 Le CAS Pensions aurait pu dégager un solde supérieur si le taux de contribution de l’État n’avait fait l’objet d’un abaissement de 30 points pour le dernier mois de l’année, par décret du 25 novembre 2013. Le solde excédentaire du compte a donc été réduit de -0,9 Md€, sans impact sur le solde budgétaire de l’État car les dépenses du budget général ont été réduites à due concurrence (infra).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les moindres recettes nettes du budget général, au premier rang desquelles les moindres recettes fiscales pour 14,6 Md€, ont creusé l’écart d’exécution du solde, écart qui a néanmoins été réduit par la sous-exécution à hauteur de 3,99 Md€ des dépenses nettes du budget général.
 
@@ -566,7 +557,6 @@ Le résultat en comptabilité générale pour l’exercice 2013, établi en droi
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 De nombreux mouvements affectent de manière diffuse les variations du résultat net en comptabilité générale et donc les éléments expliquant les écarts avec le solde budgétaire. Les plus significatifs sur l’exercice sont les suivants :
 
@@ -605,7 +595,6 @@ Le versement complémentaire au titre du prélèvement sur ressources au profit 
 La loi organique du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques prévoit que les lois de règlement, à l’instar des autres lois de finances, comportent un article liminaire présentant le solde structurel et le solde effectif « de l’ensemble des administrations publiques » exprimés en comptabilité nationale, (article 8)10.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Préparée avant l’entrée en vigueur de la loi organique, la LFI pour 2013 ne contenait pas d’article liminaire. En revanche, la loi de règlement de 2012 du 5 août 2013 comportait cet article liminaire, tout comme le projet de loi de finances initiale pour 2014 et le projet de loi de finances rectificative de 2013.
 
@@ -648,7 +637,6 @@ Les recettes nettes, fiscales et non fiscales, accusent un déficit d’exécuti
 -malgré un produit en hausse de 15,6 Md€, les recettes fiscales nettes ont été inférieures de 14,6 Md€ aux prévisions de la LFI, en dépit de moindres dépenses de 3,8 Md€ au titre des contentieux communautaires11. Des moins-values importantes ont été constatées sur le produit des trois principales recettes fiscales de l’État : impôt sur les sociétés (-6,3 Md€), impôt sur le revenu (-4,9 Md€) et TVA (-4,9 Md€) :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t234 pages=34 -->
 | En Md€ | LFI 2013 | Révision programm e de stabilité | LFR 2013 | Exéc. 2013 | Écart / LFI 2013 | Rappel exéc.2012 |
@@ -695,7 +683,6 @@ Dans son référé du 16 décembre 2013, la Cour avait souligné les difficulté
 [^12]: 12 La révision à la baisse de l’élasticité (rapport de la croissance des recettes à la croissance du PIB) est en partie liée à la révision de la croissance économique : en période de basse conjoncture, différents facteurs contribuent à ralentir la croissance des impôts (voir la partie sur les recettes fiscales).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### B - Des dépenses contenues
 
@@ -751,7 +738,6 @@ Comme les années précédentes, la réserve de précaution a été le principal
 [^13]: 13 Deux autres paramètres ont principalement joué dans la réduction de ce besoin de financement : des départs en retraite moins importants que prévu et le choix de maintenir le fonds de roulement du CAS Pensions à environ 1 Md€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Au total, les annulations effectuées au sein de la réserve se sont élevées à 3,15 Md€. Ce chiffre paraît important si on le compare aux annulations des exercices précédents qui s’étaient élevées à 1,21 Md€ en 2011 et à 2,74 Md€ en 2012. Des annulations d’une telle ampleur posent la question de la soutenabilité à terme de telles mesures et, de manière corrélative, celle de la mise en œuvre de mesures structurelles d’économies14.
 
@@ -776,7 +762,6 @@ Le besoin de financement de l’État n’a que légèrement diminué en 2013, e
 La lisibilité du tableau de financement s’en trouve renforcée.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t192 pages=40 -->
 - **Titre** : Tableau de financement en exécution pour 2013 (en Md€)
@@ -832,7 +817,6 @@ La LFI pour 2013 prévoyait que le besoin de financement, estimé à 171,8 Md€
 En 2013, l’encaissement de primes à l’émission de titres à moyen et long terme, la réduction du solde du compte du Trésor en fin d’année ainsi que l’augmentation de l’encours des BTF ont permis d’absorber le 15 Le programme indicatif de financement de l’État pour 2014, publié par l’AFT le 20 décembre 2013, prévoit 173 Md€ d’émissions à moyen et long terme en 2014 après 169 Md€ en 2013. 16 Bons du Trésor à taux fixe et à intérêt précompté.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 recul inattendu des dépôts de certains correspondants du Trésor et de couvrir le besoin supplémentaire de trésorerie, né en cours d’exercice, sans avoir à relever le programme d’émissions à moyen long terme.
 
@@ -869,7 +853,6 @@ En conséquence, la part de la dette de court terme dans l’ensemble de la dett
 [^17]: 17 Au total, 7,8 Md€ ont été remboursés par avance dont 2,7 Md€ en 2012 et 5,1 Md€ en 2013, l’essentiel postérieurement à la présentation du PLF pour 2013. 18 Le phénomène inverse s’était produit en fin d’année 2012. L’augmentation inattendue des dépôts des collectivités territoriales sur le compte du Trésor et l’encaissement d’importantes primes à l’émission n’avaient pas été totalement compensés par de moindres émissions de BTF en fin d’année et avaient ainsi conduit à un léger sur-financement de l’État.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ## II - Une croissance de la dette qui ne ralentit pas
 
@@ -926,7 +909,6 @@ Les rachats de titres avant échéance se sont intensifiés à compter de 2010 e
 Les opérations conduites en 2013 présentent toutefois une particularité : le montant des rachats de titres venant à échéance deux ans après a doublé par rapport aux exercices précédents puisque 10 Md€ d’emprunts de maturité 2015 ont déjà été refinancés, contre environ 5 Md€ habituellement. Il s’agit pour l’AFT d’alléger autant que possible les montants à émettre cette année-là. En effet, les amortissements risquent d’atteindre un niveau record lors des années 2015 à 2017 : ainsi, fin 2013, l’encours des emprunts échéance 2015 s’élève à 144,5 Md€ contre 103,8 Md€ en 2014.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### C - Une charge budgétaire provisoirement contenue
 
@@ -991,7 +973,6 @@ La baisse des taux a permis, à ce jour, de contenir la progression de la charge
 Des programmes intitulés « Désendettement » figurent dans quatre comptes d’affectation spéciale (CAS) : Contrôle de la circulation et du stationnement routiers, Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État, Gestion du patrimoine immobilier et Participations financière de l’État.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les crédits inscrits sur ces programmes budgétaires ne peuvent avoir d’impact sur la dette de l’État que dans la mesure où, toutes choses égales par ailleurs, ils contribuent à réduire le déficit budgétaire, grâce à un solde d’exécution du CAS excédentaire.
 
@@ -1034,7 +1015,6 @@ L’écart entre le solde primaire stabilisant de l’État et le solde primaire
 Si l’impact de la crise sur la dynamique spontanée de la dette de l’État par rapport au PIB a été sensiblement atténué en 2010 et 2011, l’amélioration est marginale depuis. En effet, la réduction ralentie du 22 Le solde primaire stabilisant se calcule donc de la façon suivante : dette de l’État * (taux d’intérêt à 10 ans - taux de croissance du PIB en valeur). 23 Le déficit budgétaire primaire (hors impact PIA) a été réduit de 3,1 points de PIB entre 2009 et 2011. Il ne le serait que de 1,1 point entre 2011 et 2014 selon les prévisions de la LFI pour 2014.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 déficit budgétaire n’a fait que compenser l’impact de l’affaiblissement de la croissance du PIB sur le ratio dette sur PIB.
 
@@ -1063,7 +1043,6 @@ Si les transferts financiers entre le budget de l’État et la sécurité socia
 L’État concourt au financement de la sécurité sociale par des dotations budgétaires et par l’affectation d’impôt et de taxes.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### 1 - Les versements du budget de l’État à la sécurité sociale restent stables
 
@@ -1133,7 +1112,6 @@ Si le montant de la dette nette de l’État demeure peu significatif au regard 
 [^26]: 26 En vertu de l’article LO.111-10-1 du code de la sécurité sociale, le Gouvernement communique au Parlement deux fois par an « un état semestriel des sommes restant dues par l’État aux régimes de base de sécurité sociale ». 27 Dont 13,4 M€ pour le régime général et 235,6 M€ pour les autres régimes (dont une dette de l’État de 169,6 M€ à l’égard du RSI).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### La situation nette des relations financières entre l’État et
 
@@ -1170,7 +1148,6 @@ En dehors de ces « avances » de TVA nette, l’État est exposé à un risque 
 [^29]: 29 Notamment la taxe sur les salaires (13,1 Md€ en 2013), le droit de consommation sur les tabacs (10,9 Md€ en 2013) et les contributions sociales sur les produits de placement (7,6 Md€ en 2013) et sur les revenus du patrimoine (5,6 Md€ en 2013). 30 Ce compte retrace en recettes (encaissements de TVA affectés à la sécurité sociale) et en dépenses (avances versées mensuellement aux organismes de sécurité sociale sur la base des prévisions de recettes de TVA) les versements effectués à l'ACOSS. En l’absence de remboursement par les organismes de sécurité sociale de ces « avances », la création de ce compte n’est pas conforme aux dispositions de l’article 24 de la loi organique n° 2001-692 du 1er août 2011 relative aux lois de finances (LOLF). 31 D’abord affectée au financement des exonérations sur les heures supplémentaires, elle avait été réaffectée à l'État à hauteur de 57,84 % par la LFR d'août 2012. 32 Conformément à l’article L 136-6 du code de la sécurité sociale, ces prélèvements sociaux doivent être versés aux organismes de sécurité sociale dès leur émission qu’ils aient été recouvrés ou non.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ### B - Des transferts financiers aux collectivités
 
@@ -1232,7 +1209,6 @@ En ne prenant en compte que la fiscalité transférée au titre de la compensati
 La diminution du produit de la fiscalité transférée au titre des transferts de compétences n’a pas d’impact sur le solde budgétaire de l’État. Ces moindres recettes pour les collectivités territoriales, imputables notamment à une forte baisse des droits de mutation à titre onéreux (-9 % par rapport à 2012), ne correspondent pas à des ressources supplémentaires pour l’État. Le solde budgétaire de l’État n’est affecté une année donnée que par le transfert de nouvelles ressources fiscales aux collectivités.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Aux opérations budgétaires de l’exercice, il convient d’ajouter le financement extrabudgétaire de dépenses au bénéfice de certains départements pour un montant de 169,9 M€35.
 
@@ -1284,7 +1260,6 @@ La mission Relations avec les collectivités territoriales comporte 2,4 M€ de 
 [^36]: 36 Compensation relais (+67 M€), dotation de garantie des reversements des fonds départementaux de taxe professionnelle (+44 M€) et dotation de compensation des pertes de base de taxe professionnelle et de redevance des mines (+18 M€). 37 Article L. 132-2 du code des juridictions financières.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Si ces informations sont utiles en termes de transparence financière,
 
@@ -1325,7 +1300,6 @@ Intégrée au « pacte de confiance et de responsabilité » de juillet 2013, ce
 [^39]: 39 L’écart AE-CP provient de la mission Relations avec les collectivités territoriales, l’ensemble des prélèvements sur recettes étant budgétés en AE = CP. 40 La dotation de compensation d’exonération de la fiscalité directe locale, la dotation pour transfert de compensations d’exonération de fiscalité directe locale, la dotation unique des compensations spécifiques de la taxe professionnelle.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ## II - Un impact de l’Union européenne sur le
 
@@ -1392,7 +1366,6 @@ L’essentiel des dépenses au titre de 2013 est toutefois lié à la dotation e
 Comme en 2012, aucune dépense n’est enregistrée sur le CCF Prêts à des États étrangers au titre du prêt bilatéral à la Grèce, et aucun appel en garantie n’a été enregistré sur la mission Engagements financiers de l’État au titre du FESF.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### 2 - Des recettes réduites par le reversement à la Grèce des revenus obtenus par la Banque de France sur les titres grecs
 
@@ -1447,7 +1420,6 @@ Dans le cas de la France, les RPT ont représenté 7,8 % des ressources mises à
 L’exécution du budget communautaire 2013 a continué à se faire en application, s’agissant des dépenses, des décisions prises pour le financement du budget de l’UE pour 2007-2013, dont elle aura été la dernière année d’application, et, s’agissant des ressources à collecter, de la décision relative aux ressources propres (DRP) du 7 juin 2007.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### 1 - Un dépassement du PSRUE de plus de 2 Md€ en 2013
 
@@ -1492,7 +1464,6 @@ La cause principale des écarts constatés tient à la variation du volume des d
 [^42]: 42 Pour 2012, c’est l’évaluation du PLF et de la LFI. Pour 2013, c’est celle du PLF (19 598 M€) augmentée de 22 M€ (écart entre les 837 M€ du projet de hausse de l’amendement n° 270 et les 815 M€ découlant des BR n°5 et 6 de 2012 ; cet écart traduit l’incidence de la fin des négociations du budget communautaire 2013). 43 Les vingt-huit États membres de l’UE mais aussi divers autres (préadhésion, etc.). 44 Ce facteur n’est toutefois pas le seul, les ressources propres traditionnelles (RPT) ayant baissé au niveau de l’Union européenne.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Une augmentation du montant des crédits de paiement nécessaires à l’Union européenne était prévisible, en effet, à cause, d’une part, des modifications intervenues, en 2008 et 2010, pour définir les règles relatives aux dégagements d’office et, d’autre part, de l’accélération des paiements nécessaires, après un démarrage relativement lent (sous-exécution budgétaire des premières années de la période 2007-2013), à la mise en œuvre des fonds structurels engagés au titre de cette période. Ce dernier phénomène avait déjà eu lieu, pour les mêmes raisons, dans les dernières années de la précédente programmation financière (2000-2006). Or, le montant de PSRUE inscrit en loi de finances ne comportait pas les marges de précaution permettant d’absorber les ressources propres supplémentaires qui ont dû être appelées, ni au titre des fonds structurels ni à d’autres titres.
 
@@ -1523,7 +1494,6 @@ Avec le maintien d’un déficit budgétaire élevé, la progression de la dette
 La loi de règlement de 2012 du 5 août 2013 comportait pour la première fois un article liminaire : il était constitué d’un tableau présentant les soldes structurel et conjoncturel de l’année écoulée, en comptabilité nationale, ainsi que l’écart avec les soldes prévus par la loi de programmation des finances publiques du 31 décembre 2012. Cependant, faute de décomposition des données par sous-secteur d’administrations publiques, le rapprochement avec le solde budgétaire de l’État, constaté en loi de règlement, n’est pas possible, pas plus qu’avec les données figurant dans le rapport annexé à la loi de programmation des finances publiques.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 La Cour formule deux recommandations :
 
@@ -1577,7 +1547,6 @@ Cette décroissance spontanée, qui n’avait pas été anticipée dans la loi d
 En 2013, les recettes fiscales nettes (284,0 Md€) ont augmenté de 15,6 Md€ par rapport à 2012 (268,4 Md€), année au cours de laquelle l’augmentation avait été de 13,4 Md€. C’est la quatrième année consécutive de hausse des recettes fiscales nettes, qui ont désormais dépassé leur niveau d’avant la crise de 2008.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Montant des recettes fiscales brutes et nettes de 2003 à 2013 (Md€)
 
@@ -1652,7 +1621,6 @@ Au-delà de leur montant total, la composition des mesures s’est sensiblement 
 45 Les mesures sont les dispositions fiscales votées dans les lois de finances et qui sont, au stade du projet de loi de finances, détaillées dans le tome 1 de l’annexe Voies et moyens. Les mesures nouvelles et de périmètre sont celles qui ont été adoptées dans la loi de finances de l’année. Les mesures antérieures relèvent de lois de finances précédentes ayant encore un impact financier l’année considérée. Le périmètre des mesures nouvelles est en partie conventionnel, certaines dispositions de la loi de finances pouvant être classées dans les mesures nouvelles ou intégrées dans la croissance spontanée (à législation constante) des recettes. En témoigne le tome 1 de l’annexe Voies et moyens au PLF 2014 qui présente deux montants différents pour la croissance spontanée des recettes, certaines dispositions (notamment l’indexation du barème de l’IR) étant, selon le cas, classées en mesures nouvelles ou incluses dans l’évolution spontanée. Le périmètre des mesures nouvelles a également une influence sur l’évaluation de « l’effort structurel ». Dans le cadre des engagements européens en matière de finances publiques, l’effort structurel mesure l’impact des décisions prises par les gouvernements : il se définit comme la somme des économies sur les dépenses publiques (en écart à la croissance potentielle) et des mesures nouvelles en recettes. Le choix de classer une disposition fiscale en mesure nouvelle ou de l’inclure dans l’évolution spontanée n’est donc pas neutre sur le montant de l’effort structurel. 46 Après déduction de 16,6 Md€ d’impôts locaux affectés transitoirement à l’État en 2010. 47 Les mesures nouvelles de l’année avaient un impact négatif, compensé par des mesures de périmètre dont l’effet est positif. 48 L’entreprise concernée a fait appel du jugement la condamnant à payer ce redressement. En comptabilité nationale, cette somme n’est donc pas comptabilisée dans les recettes de l’État en 2013.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ### C - Une évolution spontanée fortement négative et
 
@@ -1691,7 +1659,6 @@ Le décrochage de la croissance spontanée des recettes fiscales en 2013 (-1,7 %
 - des effets de structure auraient altéré le rendement des impôts, à croissance donnée : la croissance des revenus a été plus forte dans le bas de la distribution que dans le haut, ce qui a contribué à ralentir la croissance de l’impôt sur le revenu, compte tenu de sa progressivité. De même, au sein de la consommation, l’augmentation de la part des produits soumis à un taux réduit de TVA a diminué, toutes choses égales par ailleurs, le rendement de la TVA. Un tel effet de structure avait déjà été constaté en 2012.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Par ailleurs, dans un contexte prolongé de faible croissance économique, la forte augmentation des prélèvements a pu induire des changements de comportement des agents économiques, influençant à la baisse la croissance spontanée des recettes fiscales.
 
@@ -1739,7 +1706,6 @@ La LFI pour 2013 prévoyait une progression importante des recettes en 2013 - 28
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### Décomposition du taux de croissance des recettes fiscales en 2013
 
@@ -1803,7 +1769,6 @@ La loi de finances rectificative du 16 août 2012, qui avait augmenté de 4,3 Md
 [^51]: 51 Cette LFR a par ailleurs un impact positif de 3,5 Md€ en mesures de transfert en raison du retour à l’État des taxes précédemment affectées à la sécurité sociale en compensation des exonérations sur les heures supplémentaires.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 - à hauteur de -4,48 Md€, les contrecoups de mesures dont l’effet se limitait à l’exercice 2012 (contribution exceptionnelle du secteur pétrolier pour 0,55 Md€, contribution exceptionnelle sur la fortune pour 2,33 Md€, majoration exceptionnelle d’IS pour les entreprises dont le chiffres d’affaires est supérieur à 250 M€ pour 1,6 Md€) ;
 
@@ -1846,7 +1811,6 @@ Les mesures de périmètre, pour un gain net de 0,6 Md€, étaient essentiellem
 [^52]: 52 Le rendement prévu en PLF 2013 était de 4 Md€ mais il a été réduit de 0,3 Md€ par un amendement en cours de débat. 53 En particulier, les contribuables qui n’avaient pas opté pour le prélèvement forfaitaire libératoire en 2012 devaient en 2013 payer l’impôt sur les revenus 2012 et l’acompte sur les revenus 2013. 54 Dont 0,5 Md€ en compensation des exonérations sur les heures supplémentaires dont les entreprises de moins de 20 salariés continuent à bénéficier. 55 Ces taxes comportementales sont désormais intégralement affectées à la sécurité sociale. La TVA est la seule recette partagée entre l’État et la sécurité sociale.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Les mesures de périmètre incluaient également une mesure de reclassement des recettes d’IS sur avis de mise en recouvrement désormais regroupées avec les recettes d’IS, alors qu’elles étaient auparavant classées dans les autres recettes fiscales (voir annexe 8).
 
@@ -1915,7 +1879,6 @@ Toutefois, ce rendement des mesures intègre une recette exceptionnelle de 2,2 M
 Un écart significatif est également apparu entre le montant des recettes fiscales en exécution et le montant prévu dans la loi de finances rectificative de fin d’année, avec notamment de moindres recettes de 1,8 Md€ pour l’impôt sur le revenu et de 2,5 Md€ pour l’impôt sur les sociétés, compensées en partie par une plus-value de 0,6 Md€ sur la TVA.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Si l’écart concernant l’IS peut s’expliquer par l’incertitude du montant du 5ème acompte, la moins-value sur l’IR est plus surprenante, dans la mesure où le rendement de cet impôt est pour l’essentiel connu au mois de septembre, à partir des deux premières émissions.
 
@@ -1964,7 +1927,6 @@ En sens inverse, plusieurs mesures ont un rendement inférieur à ce qui était 
 [^56]: 56 Le gain global sur les contentieux, de 3,8 Md€, est analysé en annexe 4.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Les moins-values sur les mesures nouvelles (-2,8 Md€) résultent de plusieurs facteurs : le principal concerne le nouvel acompte d’IR sur les dividendes et revenus de placement à taux fixe (-1,4 Md€), mais est en partie compensée par un gain (une moindre perte) sur le prélèvement forfaitaire libératoire (0,5 Md€)57. Les mesures nouvelles de lutte contre la fraude ont eu un rendement nul alors qu’elles devaient augmenter les recettes d’un milliard d’euros. La réforme du cinquième acompte de l’IS a également eu un rendement inférieur de 0,5 Md€ à la prévision, et la suppression de la taxe sur les achats de viande s’est traduite par une perte de 0,3 Md€.
 
@@ -2012,7 +1974,6 @@ Dans son référé du 16 décembre 2013 sur les prévisions de recettes fiscales
 [^59]: 59 La perte liée au PIB est calculée en évaluant ce qu’auraient été les recettes fiscales avec la croissance du PIB constatée en exécution mais en conservant l’hypothèse d’élasticité de la LFI (élasticité égale à 1). La perte de croissance spontanée résultant de l’écart sur l’élasticité est le complément de la perte liée au PIB.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 -établir et rendre public un document de référence précisant les méthodes et le processus de prévision des recettes pour les principaux impôts ;
 
@@ -2035,7 +1996,6 @@ La Cour a mis en évidence, depuis 2012, les difficultés d’appréciation de l
 Les dernières estimations, publiées en annexe au PLF 2014, montrent que le nombre et le coût des dépenses fiscales diminueraient faiblement en 2013. Cette stabilité résulterait des dispositions législatives prises en 2011 et 2012 visant à réduire le coût des dépenses fiscales, compensées par une réévaluation spontanée de leur coût.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ### A - Le nombre et le montant des dépenses fiscales
 
@@ -2076,7 +2036,6 @@ La baisse du coût des dépenses fiscales provisoirement observée entre 2012 et
 [^60]: 60 La fin de leur fait générateur peut être intervenue en 2012 ou auparavant, puisque certaines dépenses fiscales ont une incidence budgétaire sur plusieurs années.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### Mesures concourant à la baisse du montant des dépenses fiscales de
 
@@ -2132,7 +2091,6 @@ L’article 14 de la LPFP a fixé, à compter de 2013, un objectif de stabilisat
 En leur assignant un plafond en valeur, la loi de programmation postule que les dépenses fiscales constitueraient un coût budgétaire identifié, qui pourrait être régulé en valeur ou gelé en cours d'exécution à l'instar de crédits budgétaires. Or, la dépense fiscale présente des caractéristiques différentes : tandis que les crédits sont généralement limitatifs, votés chaque année et soumis en cours d'année à la constitution d'une réserve annulable, la moindre recette résultant d’une dépense fiscale n'est constatée qu'au cours de l'exercice suivant son utilisation par le contribuable, donc au minimum deux années après son adoption. Son coût ne peut donc qu’être constaté et non régulé : il s’agit d’une moindre recette, constatée ex post, qui ne peut pas même être pilotée d'une année sur l’autre, compte tenu des chiffrages disponibles, pour tenter d'atteindre un objectif fixé en valeur.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Dès lors, la portée réelle d’un objectif pluriannuel, tel que celui fixé par l’article 14 de la LPFP, est des plus incertaines. En effet, un dépassement éventuel du plafond risque de n’être constaté au mieux qu'une année après la clôture de l'exercice concerné. Les stratégies pluriannuelles reposant, en matière de dépenses fiscales, sur des objectifs de coût global (plafond, stabilité, réduction, etc.) ne sont donc pas réellement opérantes, puisque ce coût ne peut être estimé de façon fiable dans un délai utile à une éventuelle correction de trajectoire.
 
@@ -2213,7 +2171,6 @@ Les évaluations recensées ne relèvent pas d’une démarche homogène et prog
 [^62]: 62 Rapport n° 2013-M-016-02 de MM. Demaël, Jurgensen et Queyranne, juin 2013. 63 Dans ces cas, l’évaluation préalable de l’article concerné du PLF ou du PLFR ou encore l’exposé des motifs de l’amendement ayant modifié la dépense fiscale tient lieu de document évaluatif du dispositif.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 L’objectif d’évaluation prévu par la LPFP est un préalable à la rationalisation des dépenses fiscales. Compte tenu de leur incidence sur le niveau des recettes de l’État, la Cour recommande que la revue générale des dépenses fiscales prévue par la LPFP soit mise en œuvre sans délai.
 
@@ -2248,7 +2205,6 @@ Enfin, les rattachements des dépenses fiscales aux politiques publiques sont so
 [^64]: 64 Imposition au taux réduit de 19 % des plus-values de cession d'immeubles à usage professionnel (bureaux et locaux commerciaux) sous réserve que le cessionnaire s'engage à transformer ces immeubles en local d'habitation dans un délai de 3 ans. 65 Exonérations des droits d'enregistrement pour les actes portant changement de régime matrimonial (n°5 50103) et des intérêts des prêts familiaux (n° 140125). 66 « La fiscalité liée au handicap : un empilement de mesures sans cohérence », pages 291 et suivantes. 67 Vingt-huit dépenses fiscales rattachées à ce programme ne concernent pas les personnes handicapées ou dépendantes (par exemple, la déduction des avantages en nature consentis à des personnes âgées de plus de 75 ans) ou concernent un public plus large que les personnes handicapées, comme l’abattement de 10 % sur les pensions, dont le coût estimé à 3,1 Md€, représente un tiers des dépenses fiscales du programme.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Certaines dépenses fiscales poursuivent même des objectifs contraires à ceux des programmes auxquels elles sont rattachées. C’est en particulier le cas de plusieurs dépenses fiscales rattachées à la mission Écologie, développement et aménagement durables. Ainsi, les avantages fiscaux en faveur du transport routier et des taxis68 sont en contradiction avec l’objectif n° 4 du programme 203 - Infrastructures et services de transports « développer la part des modes alternatifs à la route dans les déplacements des personnes et le transport de marchandises », tout en représentant le quart des dépenses fiscales du programme.
 
@@ -2279,7 +2235,6 @@ Cette meilleure association des responsables de programme, amorcée dans le cadr
 [^69]: 69 Référé au Premier ministre n° 68319, du 27 décembre 2013 sur la défiscalisation dans le secteur du logement social en outre-mer. 70 Référé n° 68128 du 22 novembre 2013 sur la gestion de l'Agence nationale de l'habitat, pour les exercices 2006 à 2012.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ##### a) Mieux justifier le rattachement des dépenses fiscales aux programmes du budget général
 
@@ -2332,7 +2287,6 @@ Les recettes non fiscales sont essentiellement composées des dividendes des ent
 Par rapport à la LFI, les moindres recettes se concentrent pour l’essentiel sur les Dividendes et recettes assimilées, pour -0,7 Md€ (I).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Les autres recettes non fiscales et fonds de concours sont globalement stables (II).
 
@@ -2404,7 +2358,6 @@ Le taux de distribution des résultats72 a cru d’une manière quasi continue d
 [^72]: 72 Le taux de distribution des résultats (dividendes reçus par l’Etat / résultats combinés de l’ensemble des participations de l’Etat de l’année précédente) présenté par l’APE permet en principe d’apprécier globalement la part des résultats cumulés de l’ensemble des entités prélevée par l’État. Ce taux augmente mécaniquement par la prise en compte de résultats négatifs de certaines entités de l’État et sa signification doit donc être examinée avec précaution.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 CAC 40 (45 % sur la période 2006-2012). En 2013, ce taux de distribution a atteint un niveau de près de 80 %.
 
@@ -2443,7 +2396,6 @@ Les résultats de la Banque de France ont été en forte hausse (+3,3 Md€ en 2
 Le mécanisme de reversement des revenus obtenus par la Banque de France sur les titres grecs acquis pour compte propre et dans le cadre du programme pour les marchés de titres (PMT) se traduit par une minoration à due concurrence du dividende versé par la Banque de France à l’État, ces reversements étant prélevés sur le résultat net avant affectation de la Banque. En 2013, cette rétrocession à la Grèce – résultant de la décision des ministres des finances de la zone euro, prise le 27 novembre 2012 dans le cadre des nouvelles mesures de soutien au désendettement de la Grèce – a eu pour conséquence de diminuer de 1 006 M€ le dividende versé à l’État. En définitive, c’est donc l’État qui a supporté le coût des rétrocessions à la Grèce.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Cependant, comme l’indique le tableau ci-dessous, l’État ne rétrocède à la Grèce que progressivement certains versements de la Banque de France. L’État a donc bénéficié en 2013 de la différence entre les versements anticipés de la part de la Banque de France (555,6 M€) et des rétrocessions que l’État a effectué à la Grèce au seul titre de l’année 2013 (149,0 M€). Ce gain budgétaire de 406,6 M€, qui n’est que transitoire, a conduit à compenser en partie pour 2013 le moindre dividende de la Banque de France, toutes choses égales par ailleurs.
 
@@ -2497,7 +2449,6 @@ Enfin, aucun prélèvement sur le résultat du Fonds d’épargne n’a été op
 [^74]: 74 En comptabilité nationale, un dividende ne peut être enregistré sur l’année N que s’il est inférieur au résultat de l’année N-1. Le résultat négatif de la CDC en 2012 ne permet donc pas d’enregistrer de dividende en 2013, mais n’empêche pas d’enregistrer un dividende en 2012, dès lors qu’il est inférieur au résultat constaté en 2011. Au total, le manque d’intérêt de recevoir un dividende qui ne pouvait pas améliorer le déficit public en 2013 explique l’absence de dividende de la part de la CDC en 2013. 75 Impacts de -1,9 Md€ de France Télécom / Orange et de -0,45 Md€ de DEXIA sur le compte de résultat « part du groupe » (Rapport d’activité de la CDC pour 2012).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ## II - La stabilité, hors effets exceptionnels, des autres recettes non fiscales et fonds de concours
 
@@ -2538,7 +2489,6 @@ S’agissant des dépenses fiscales, selon les dernières évaluations disponibl
 [^76]: 76 Voir le chapitre « Régularité », sur la traçabilité insuffisante des fonds de concours et leurs conditions de rattachement parfois irrégulières.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Compte tenu de la croissance spontanée des dépenses fiscales, le respect de l’objectif de stabilité en valeur impose une rationalisation des dispositifs. La LPFP fixe un cadre évaluatif devant faciliter et justifier cette rationalisation mais ce dispositif n’a pas encore été pleinement mis en œuvre en dépit de l’ampleur de l’incidence des dépenses fiscales sur les recettes de l’État. La Cour recommande que la revue générale prévue par la loi de programmation soit mise en œuvre sans délai.
 
@@ -2595,7 +2545,6 @@ Le présent chapitre analyse l’évolution des dépenses sur le champ du budget
 Les dépenses nettes du budget général sont stabilisées, tout comme sur un agrégat élargi à des dépenses exécutées sur certains comptes spéciaux, essentiellement au titre du soutien à la zone euro.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ### A - Une stabilisation des dépenses sur le budget général
 
@@ -2642,7 +2591,6 @@ Cette mesure, conforme à la LOLF78, a conduit à augmenter la dette de l’Éta
 [^78]: 78 Ce type d’opération a été validé par le Conseil constitutionnel (décision 2006-538 DC du 13 juillet 2006). 79 Les autres hypothèses envisagées étaient le refinancement auprès des banques du prêt de l’EPFR, la création d’un prélèvement spécifique affecté à cet établissement, la cession de participations de l’État pour le financer au moins partiellement.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 efforts symétriques sur le périmètre de la norme de dépense, qui devraient en outre reposer sur des économies pérennes pour couvrir une dépense exceptionnelle »80. Le choix retenu a donc abouti à ne pas budgéter cette opération et à la traiter en simple opération de trésorerie.
 
@@ -2685,7 +2633,6 @@ En revanche, les dépenses des comptes de concours financiers (CCF) ont nettemen
 La Cour constate que les normes de dépenses ont été respectées à l’aune de la méthodologie utilisée par le ministère du budget (A). Toutefois, comme chaque année, elle relève aussi que, si l’effort de maîtrise des dépenses est incontestable, le respect des normes a été facilité par diverses mesures parfois discutables (B).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ### A - Des objectifs atteints
 
@@ -2743,7 +2690,6 @@ La Cour avait déjà eu l’occasion de critiquer cette notion de dépenses « e
 [^83]: 83 Les « dépenses exceptionnelles » s’élevaient en 2012 à 9,1 Md€.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Plus contestable encore est la décision d’exclure en 2013 une partie du PSR en faveur de l’UE au motif que ce prélèvement solderait des opérations antérieures à l’exercice 2013 : quelle que soit l’origine de ce PSR, son impact se fait sentir en 2013 et il aurait été logique, dès lors, de le comptabiliser dans la norme. Au-delà des arguments présentés par le ministère du budget, c’est bien en réalité l’incapacité à absorber des dépenses aussi significatives dans la norme qui motive leur classement en « dépenses exceptionnelles ».
 
@@ -2778,7 +2724,6 @@ Sur le périmètre « 0 valeur », l’exécution s’est élevée à 279,25 Md�
 Par ailleurs, les prélèvements effectués au profit des collectivités territoriales ont été en ligne avec la prévision.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 b) Sur le périmètre « 0 volume », un besoin de financement moindre pour
 
@@ -2826,7 +2771,6 @@ Une modification de périmètre est intervenue entre la mission du budget géné
 Un constat identique doit être fait concernant les crédits versés par l’État au fonds national des aides au logement (FNAL) depuis la mission Égalité des territoires, logement et ville. La subvention d’équilibre a été diminuée de 594 M€ par rapport à la LFI pour 2012 en raison de l’affectation de nouvelles recettes au fonds : 400 M€ sous la forme d’un prélèvement exceptionnel sur les versements des employeurs au titre de la participation à l’effort de construction (PEEC), et une fraction du produit des prélèvements de solidarité sur les revenus du patrimoine et les revenus de placement, pour un montant estimé à 619 M€. La recette tirée de la part de la taxe sur les tabacs a de son côté été supprimée (165 M€ en 2012). Cette « économie » budgétaire est donc purement faciale car elle s’accompagne d’une ponction supplémentaire sur les finances publiques, via l’affectation de nouvelles recettes au FNAL. Elle est, de plus, peu 87 L’autre partie de la compensation (1 452 M€) est toujours versée depuis le budget général.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 cohérente avec l’effort engagé pour comptabiliser dans la norme les recettes et taxes affectés. Le montant de cette affectation de recettes (854 M€) aurait donc dû être prise en compte dans la norme de dépense.
 
@@ -2875,7 +2819,6 @@ Comme l’an passé, la réserve de précaution a été le principal outil de pi
 [^88]: 88 Voir les analyses relatives à ces missions et aux recettes non fiscales.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 La réserve de précaution s’élevait au début 2013 à 6,73 Md€ en AE et 6,53 Md€ en CP, chiffres un peu inférieurs à ceux du début de l’exercice 2012 (7,30 Md€ en AE et 6,82 Md€ en CP). Les taux « durcis » déjà mis en œuvre en 2012 ont été reconduits en 2013 (titre 2 gelé à hauteur de 0,5 %, crédits de hors titre 2 gelés à 6 %, contre 5 % avant 2012)89. Des ajustements ont conduit à minorer la réserve théorique, principalement pour les opérateurs de la mission Recherche et enseignement supérieur (MIRES), la mission Enseignement scolaire sur des « quasi-dépenses de titre 2 » (assistants d’éducation, auxiliaires de vie scolaire, contrats aidés, emplois d’avenir professeur, etc.). Le programme 177 – Prévention de l’exclusion et insertion des personnes vulnérables (mission Égalité des territoires, logement et ville) a été exonéré du gel.
 
@@ -2921,7 +2864,6 @@ Si l’on exclut l’économie de constatation sur la charge de la dette, les an
 Les annulations sur la réserve sont supérieures à celles qui s’étaient produites en 2012 (2,74 Md€) où elles avaient atteint un niveau déjà élevé par rapport à 2011 (1,21 Md€). Une partie de l’écart s’explique par l’importance, tout à fait exceptionnelle, des annulations sur les crédits de titre 2 (près de 270 M€ annulés sur les crédits de la réserve) permises par le moindre besoin de financement du CAS Pensions. Présentées comme très significatives par la direction du budget, les annulations réalisées au niveau de la réserve de précaution en 2013 ne représentent néanmoins qu’une petite fraction des crédits initiaux : 1,05 % de la LFI pour 2013.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ##### 2 - Une amélioration de la gestion de la réserve de précaution
 
@@ -2970,7 +2912,6 @@ Certaines missions sont « débitrices nettes », c’est-à-dire que les montan
 [^91]: 91 Le tableau ne retrace cependant que les mouvements se compensant entre mission et non à l’intérieur de chaque mission. Le principe d’auto-assurance joue aussi à ce niveau.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 D’autres sont en revanche « créditrices nettes ». Dans cette catégorie figurent traditionnellement les missions Écologie, développement et aménagement durables, et Aide publique au développement. En 2013, d’autres missions ont contribué au financement du schéma de fin de gestion, ce qu’elles ne faisaient pas les années précédentes ou du moins pas avec la même ampleur : Enseignement scolaire, Gestion des finances publiques et des ressources humaines, Justice, Recherche et enseignement supérieur. Les annulations ont, surtout pour la mission Enseignement scolaire, porté en grande partie sur des crédits de titre 2 destinés au CAS Pensions. Ceci explique en outre que, contrairement aux années précédentes, il n’a pas été nécessaire d’ouvrir des crédits supplémentaires en dépit de la sous-budgétisation du GVT solde.
 
@@ -3001,7 +2942,6 @@ Sur ce total, une proportion significative correspond à des moindres dépenses 
 D’autres économies de constatation ont bénéficié au ministère des affaires étrangères, en raison d’appels à contribution réduits au titre des organisations internationales, des opérations de maintien de la paix, du financement de divers fonds internationaux de développement, ou de la consommation des crédits de bonification de prêts aux États étrangers du fait des conditions de marché (Action extérieure de l’État et Aide publique au développement). Il en va de même pour les missions Anciens combattants, mémoire et liens avec la nation (sous-consommation des dotations consacrées aux dispositifs de dette viagère), Relations avec les collectivités territoriales (sur-budgétisations traditionnelles), Régimes sociaux et de retraite (moindres revalorisations des pensions en raison d’une moindre inflation) et Engagements financiers de l’État (outre les dépenses relatives à la charge de la dette déjà évoquées, une diminution des remboursements accordés par l’État au Crédit foncier de France au titre des primes versées aux épargnants clôturant leurs primes d’épargne logement). Au total, ces moindres dépenses peuvent être estimées à au moins 0,5 Md€.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 b) Les dépenses d’investissement : comme à l’accoutumée, une variable
 
@@ -3044,7 +2984,6 @@ Une partie des moindres dépenses sur la mission Écologie, développement et am
 [^95]: 95 En comptabilité générale, une charge à payer est une charge connue avec certitude à la clôture de l’exercice N mais la pièce comptable correspondante n’est reçue qu’en N+1. 96 Hors service public de l’électricité et EPFR pour lesquels il y a eu des mouvements très particuliers (reprises de dettes notamment).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 En ce qui concerne la mission Recherche et enseignement supérieur, les principaux reports sur 2014 concernent 40 M€ de CP non versés en fin de gestion à l’ANR (18,4 M€) et à ITER (21,6 M€).
 
@@ -3097,7 +3036,6 @@ Les développements ci-dessous sont consacrés à l’examen de la structure de 
 Le graphique ci-dessous présente les dépenses nettes du budget général de l’État classées par titre. Les dotations au MES et à la BEI (classées de manière conventionnelle en dépenses de fonctionnement, catégorie 31 pour 8,14 Md€) ont été retirées de cette présentation, ce qui réduit les montants à 290,51 Md€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Dépenses nettes du BG par titre (hors MES et BEI) en M€
 
@@ -3141,7 +3079,6 @@ La structure des dépenses a connu des infléchissements notables depuis 2006, p
 Cette présentation ne tient cependant pas compte des mesures de décentralisation intervenues en 2007 et 2008, ou des transferts effectués du titre 2 sur le titre 3, en particulier lors du passage des universités à l’autonomie qui s’est accompagné du transfert de la masse salariale de l’État aux établissements d’enseignement supérieur. Si l’on neutralise ces effets de périmètre (cf. colonne « 2013 périmètre 2006 »), les dépenses de personnel au sens large (titre 2 et une partie du titre 3 transféré servant à financer les personnels des opérateurs) représentent 45,1 % de la dépense totale en 2013, contre 44,3 % en 2006, et progressent en valeur absolue à périmètre constant de + 14,5 Md€, principalement sous l’effet de la progression des dépenses de pension. La charge de la dette passe de 14,4 % à 15,3 % de la dépense totale (+ 6 Md€).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 De leur côté, toujours à périmètre constant, les dépenses de fonctionnement progressent en valeur absolue (+ 3,1 Md€) et restent stables en valeur relative (près de 13 % de la dépense). Les dépenses d’intervention ne progressent que faiblement en valeur absolue (+ 1,1 %) et leur part relative diminue.
 
@@ -3188,7 +3125,6 @@ Enfin, il convient d’inclure les dépenses des investissements d’avenir, dé
 Ces crédits font traditionnellement l’objet de mesures de régulation en gestion. Le ministère de la Défense « gage » ainsi pour partie ses 100 Les dépenses d’investissement se sont élevées à 649,20 M€ en AE et à 861,94 M€ en CP sur les comptes spéciaux et à 137,3 M€ en AE et  147,1 M€ en CP sur les budgets annexes. 101 En 2012, la consommation avait été de 10,84 Md€ en AE et de 12,04 Md€ en CP.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 dépassements de dépenses de personnel par des annulations sur les dépenses de titre 5. Pas plus que les années précédentes, l’exercice 2013 n’a échappé à cette pratique puisque 650 M€ de crédits d’investissement ont été annulés. S’il est moins sensible que sur la mission Défense, un effet d’éviction est également à relever sur les missions Justice et Sécurité, qui ont redéployé des crédits destinés initialement à financer des investissements vers d’autres dépenses.
 
@@ -3225,7 +3161,6 @@ compétences élargies. Comme en 2012, ces établissements ont été plus nombre
 [^102]: 102 Le 2ème mouvement de fongibilité a néanmoins reçu un avis défavorable du CBCM, au motif qu’il permettait de convertir une surbudgétisation initiale du titre 2 en dépenses d’autre nature. 103 Lettre du Président de la Première chambre au directeur du budget et au directeur général de l’administration et de la fonction publique en date du 31 octobre 2012.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ###### 3. La fongibilité entre le CAS Pensions et le titre 2 hors CAS
 
@@ -3310,7 +3245,6 @@ Source : Données direction du budget, calculs Cour des Comptes. Titre 2 hors CA
 * En 2013, le fonds de concours de la mission Écologie au titre des ouvriers des parcs et ateliers mis à disposition des collectivités locales a été décontracté entre « débasage » et « rebasage », et donc inclus dans la somme des mesures diverses, traitement différent de celui qui avait été retenu les années précédentes. Hors cet effet, le montant des mesures « diverses » est de 229 M€ et la variation de la masse salariale de 332 M€.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 La décomposition des facteurs concourant à la hausse de la masse salariale permet d’identifier les éléments expliquant sa bonne tenue en 2013 :
 
@@ -3351,7 +3285,6 @@ La LFI pour 2013 prévoyait une baisse de 21 093 ETPT106 des plafonds d’emploi
 [^105]: 105 Il pourrait être plus important pour la fonction publique territoriale, où 75 % des 43 000 agents éligibles devraient être intégrés d’ici 2016, et pour la fonction publique hospitalière, où l’effet de la titularisation ou de la « CDIsation » de 25 000 agents est estimé à 150 M€ d’ici 2016. 106 L’ETPT (équivalent temps plein travaillé) est l’unité de décompte des plafonds d’emplois. Il permet d’agréger les agents dont les régimes de travail dans l’année sont différents à la fois pour la quotité de travail et la période d’activité. L’ETP (équivalent temps plein), unité de décompte des schémas d’emplois, ne tient en revanche pas compte de la période d’activité.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 Alors que la Cour a recommandé à plusieurs reprises de les inclure dans le plafond d’emplois du ministère de l’Éducation nationale, les assistants d’éducation (55 388 ETPT), qui correspondent pourtant à des emplois permanents, en sont toujours exclus.
 
@@ -3398,7 +3331,6 @@ Selon les missions, les écarts jouent dans les deux sens : ainsi, il y a eu 2 8
 [^111]: 111 Le schéma d’emplois est fixé en nombre d’ETP. Par conséquent, si le nombre de départs en retraite est supérieur à la prévision, les ministères peuvent augmenter leurs recrutements tant qu’ils respectent le schéma d’emplois, en allant éventuellement au-delà des besoins prévus. Le taux de non-remplacement des départs est alors plus faible que prévu.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Il reste donc nécessaire d’améliorer la qualité et d’homogénéiser les méthodes de prévisions des flux entrées/sorties, même si les changements de comportement induits par les réformes des retraites sont difficiles à modéliser, et de retenir des hypothèses prudentes pour la budgétisation112.
 
@@ -3441,7 +3373,6 @@ Les dépenses d’intervention de l’État (crédits de titre 6) s’élèvent 
 [^114]: 114 L’inflation ayant été in fine de 0,9 % en 2013 contre 1,2 % prévu en avril 2013, la revalorisation des retraites en 2014 sera limitée pour tenir compte de cet écart.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 <!-- tableau id=p158-t198 pages=158 -->
 - **Titre** : Les dépenses de titre 6 de plus de 1 Md€ (en Md€ de CP)
@@ -3509,7 +3440,6 @@ Cette légère baisse est cependant à relativiser dans la mesure où plusieurs 
 [^115]: 115 On relève ainsi une diminution faciale de 0,59 Md€ des dépenses d’intervention de la mission Égalité des territoires, logement et ville, liée à une baisse de la subvention au Fonds national d’aide au logement, mais qui est plus que compensée par l’affectation de recettes supplémentaires à ce fonds.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Cette stabilité globale résulte de mouvements de sens contraires qui soulignent la grande hétérogénéité des dispositifs d’intervention. Ainsi, certaines missions budgétaires, toutes dépenses d’intervention confondues, ont été marquées par une baisse significative de leurs crédits :
 
@@ -3565,7 +3495,6 @@ Les autres dépassements sont moins significatifs, mais certains présentent un 
 [^117]: 117 Si la signature de 20 000 contrats était prévue d’ici au 31 décembre 2013, seuls 18 660 avaient été enregistrés par Pôle Emploi mi-janvier 2014.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 -pour les opérateurs de la mission Écologie, développement et aménagement durables (AFITF, RFF118), une partie des « économies » correspond à des opérations décalées ou au versement différé de la subvention d’équilibre ;
 
@@ -3621,7 +3550,6 @@ Les dépenses discrétionnaires s’élèvent à 18,30 Md€ en 2013. En théori
 La sensibilité sociale ou politique s’attachant à ces dépenses peut faire obstacle à leur réduction. C’est par exemple le cas des dotations de la mission Outre-mer (financement du logement social et CPER notamment) pour un montant d’environ 0,5 Md€ ou de celles consacrées à l’hébergement d’urgence (mission Égalité des territoires, logement et ville), pour 1,37 Md€ en 2013.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ##### 2 - Les dépenses de guichet : des dépenses dynamiques mais pour partie pilotables
 
@@ -3652,7 +3580,6 @@ Cet effort de rationalisation pourrait s’appliquer au dispositif de soutien de
 De même, une réflexion mérite d’être engagée sur la rationalisation ou la suppression de certains dispositifs du programme 134 - Développement des entreprises et du tourisme (mission Économie), à la suite du rapport sur les aides aux entreprises rédigé dans le cadre de la MAP. Ce rapport préconise en particulier un recentrage du fonds d’intervention pour les services, l’artisanat et le commerce (FISAC) sur le soutien aux TPE en cas de catastrophes naturelles, sanitaires ou accidentelles.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 La Cour avait de plus insisté sur la nécessité d’éviter les dispositifs concurrents. Certaines subventions de l’État ont été maintenues alors que la compétence a été décentralisée de longue date, comme pour la formation professionnelle. Dans le secteur culturel, la plupart des institutions du spectacle vivant bénéficient de co-financements entre l’État et les collectivités territoriales. De même, dans le secteur de la communication et des industries culturelles, les aides à la lecture publique et aux bibliothèques interviennent parallèlement aux aides issues des collectivités territoriales. C’est également le cas pour le soutien aux 627 radios associatives locales, à hauteur de 29 M€ via le Fonds de soutien à l’expression radiophonique locale (FSER) qui se fait concurremment à l’appui apporté localement par les collectivités territoriales.
 
@@ -3712,7 +3639,6 @@ Dans la limite des informations disponibles, les développements suivants s'effo
 Le ministère chargé du budget n’effectue pas de retraitement de ces données pour présenter des données à périmètre constant sur moyenne période122. Comme les informations contenues dans les documents budgétaires qui permettraient de reconstituer ces changements de périmètre sont dispersées et incomplètes, il est difficile de reconstituer 122 Le « Jaune » consacré aux opérateurs présente à périmètre constant les crédits versés aux opérateurs en comparant le PLF de n+1 à la LFI de n. Il ne s’agit donc pas des données d’exécution.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 l’évolution des crédits versés par l’État à périmètre constant, sans risque d’erreur.
 
@@ -3757,7 +3683,6 @@ Enfin, depuis la LFI pour 2012, une partie des ITAF a été plafonnée. Le produ
 À périmètre courant, tous emplois confondus, c'est-à-dire hors plafond et sous plafond, la progression des effectifs des opérateurs est très forte entre 2009 et 2013 (123 856 ETP, soit + 41,5 %). Elle résulte, en grande partie, du transfert aux universités d’agents, et de la masse salariale correspondante, dans le cadre du passage aux responsabilités et compétences élargies (RCE).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 <!-- tableau id=p170-t191 pages=170 -->
 - **Titre** : Emplois des opérateurs (2009-2013)
@@ -3819,7 +3744,6 @@ Même s’il est difficile d'apprécier l'évolution de la masse salariale, faut
 [^126]: 126 Commission interministérielle d’audit des salaires dans le secteur public. 127 Rapport de la Cour sur l’évolution de la masse salariale de la fonction publique, lettre du président du 31 octobre 2012.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 ###### La mise en réserve des dotations budgétaires aux opérateurs
 
@@ -3858,7 +3782,6 @@ Cette démarche de suppression de taxes affectées devait être poursuivie tout 
 [^130]: 130 Une taxe affectée est même sortie du dispositif : la taxe sur les distributeurs affectée au Centre national du cinéma et de l'image animée (CNC), pour un montant estimé de 229 M€, en contrepartie d’un prélèvement sur le fonds de roulement du CNC à hauteur de 150 M€ (article 28 de la LFI pour 2013). 131 Les reversements s’étaient élevés en 2012 à 136 M€. La prévision pour 2013 s’établit à 206 M€ d’après le tome I des Voies et moyens annexé au PLF 2014. 132 Conseil des prélèvements obligatoires, La fiscalité affectée : constats, enjeux et réformes. La Documentation française, juillet 2013, disponible sur www.ccomptes.fr/CPO.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 La démarche de « rebudgétisation » de la fiscalité affectée devrait s’accompagner d’une revue de l’organisation de l’État et de ses opérateurs, sur les bases établies par la circulaire du 9 avril 2013 relative aux modalités d’organisation des services de l’État. En effet, un nombre significatif d’opérateurs ne disposent pas d’une taille critique suffisante pour mener à bien leurs missions de façon efficiente133 tandis que des doublons entre l’État et les opérateurs, ou entre opérateurs (ou d'autres entités) sont nombreux et contribuent à une déperdition de moyens et à une gestion inefficiente.
 
@@ -3887,7 +3810,6 @@ Les dépenses d’intervention ont été contenues (65,7 Md€) mais leur pilota
 Les dotations budgétaires aux opérateurs de l’État ont faiblement progressé entre 2012 et 2013, mais les données d’exécution demeurent encore provisoires à ce stade de l’année et le montant des recettes fiscales affectées à ces établissements n’est toujours pas connu. En outre, l’encadrement des dépenses des opérateurs demeure insuffisant : les dépenses de fonctionnement ont continué leur progression et, analysés sur plusieurs années (2009-2013), leurs effectifs n’ont globalement pas diminué.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 La Cour formule les recommandations suivantes :
 
@@ -3932,7 +3854,6 @@ Selon l’article 32 de la LOLF, « les lois de finances présentent de façon s
 [^134]: 134 Il s’agit en particulier du constat récurrent de l’inadaptation du budget annexe Contrôle et exploitation aériens à l’article 18 de la LOLF, aussi bien en ce qui concerne son périmètre que de la comptabilisation de ses opérations, enregistrées tantôt en droits constatés tantôt en comptabilité de caisse. De même, certaines « avances » contreviennent toujours à la doctrine administrative de la notion d’avance (missions Avances à divers services de l’État ou organismes gérant des services publics et Prêts et avances à des particuliers ou à des organismes privés). Enfin, deux comptes de commerce ne correspondent toujours pas à la définition qu’en donne la LOLF (Liquidation d’établissements publics de l’État et liquidations diverses, et Renouvellement des concessions hydroélectriques).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 Pas plus en 2013 que les années précédentes, il n’a été constaté d’insincérité de nature à fausser les grandes lignes du budget, et l’on constate même une amélioration sensible de la qualité de la budgétisation dans certains cas (bourses étudiantes, qui n’ont fait l’objet d’aucune ouverture supplémentaire de crédits en gestion, ou dans une moindre mesure allocation aux adultes handicapés). Les sous-budgétisations présentent un caractère ponctuel et sont circonscrites à certaines missions (Défense) ou certains dispositifs (hébergement d’urgence, contribution au FNAL, aide médicale d’État, refus d’apurement communautaire...).
 
@@ -3959,7 +3880,6 @@ La subvention versée au Fonds national des solidarités actives (FNSA) représe
 [^136]: 136 L’article L. 361-2 du code rural et de la pêche maritime fait pourtant obligation à l’État de doter le FNGRA.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 ### B - Les fonds de concours : une traçabilité insuffisante
 
@@ -4008,7 +3928,6 @@ Les irrégularités relevées en 2013 concernent principalement un nouveau compt
 [^138]: 138 « Les fonds de concours sont constitués d’une part, par des fonds à caractère non fiscal versés par des personnes morales ou physiques pour concourir à des dépenses d’intérêt public et, d’autre part, par les produits de legs et donations attribués à l’État ».
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 ### A - Des comptes de concours financiers ne répondant
 
@@ -4045,7 +3964,6 @@ La même observation peut être faite au sujet de deux opérations engagées dan
 [^139]: 139 Les dispositions de l’article 21-I de la LOLF, qui limitent les versements du budget général vers un CAS à 10 % des crédits initiaux de celui-ci, ont été contournées comme en 2012 car l’agence de services et de paiement qui assure le paiement des bonus a bénéficié directement d’un versement du budget général en LFI (50 M€) puis à la fin 2013 (30 M€). Un versement au CAS aurait été limité selon l’article précité à 40 M€. Ces abondements répétés, sans témoigner d’une irrégularité formelle, montrent une nouvelle fois que l’équilibre budgétaire du dispositif n’est toujours pas assuré malgré la création du CAS.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ## III - Les rétablissements de crédits : le recours
 
@@ -4096,7 +4014,6 @@ Depuis la mise en place des indicateurs en 2006, en dépit d’une amélioration
 [^141]: 141 L’article 27 al. 1 et 2 de la LOLF dispose : « L’État tient une comptabilité des recettes et des dépenses budgétaires et une comptabilité générale de l’ensemble de ses opérations. En outre, il met en œuvre une comptabilité destinée à analyser les coûts des différentes actions engagées dans le cadre des programmes ».
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ## I - Pertinence et limites de la démarche de
 
@@ -4137,7 +4054,6 @@ Dans son rapport de 2011 sur la mise en œuvre de la LOLF dix ans après sa prom
 Pour remédier à cette lacune, la direction du budget doit prochainement publier une cartographie des politiques publiques qui décrira les flux entre les différents acteurs impliqués et tous les canaux d’intervention en faveur d’une politique publique, y compris les dépenses fiscales qui, pour la plupart, sont actuellement mal prises en compte.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ##### 2 - L’insuffisante justification des rectifications d’indicateurs et d’objectifs
 
@@ -4190,7 +4106,6 @@ L’essor de la contractualisation concerne toutes les administrations publiques
 Pour les missions Justice (pénitentiaire), Recherche et enseignement supérieur (établissements d’enseignement supérieur et de recherche), Travail et Emploi (Pôle Emploi) et Santé (ARS), tous les opérateurs font l’objet de COP comprenant des indicateurs d’activité et de fonctionnement déclinés des indicateurs du PAP. Pour la mission Économie, la démarche de contractualisation s’étendra prochainement aux réseaux consulaires.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 La contractualisation qui se développe rejoint ainsi celle avec les organismes de sécurité sociale, sous la forme des « conventions d’objectifs et de gestion (COG) », instituées par l’ordonnance du 24 avril 1996.
 
@@ -4231,7 +4146,6 @@ Le décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable pub
 Cette comptabilité, tenue par les ordonnateurs, consiste à retraiter les coûts des fonctions de soutien ou des services polyvalents pour les imputer sur les programmes opérationnels. Ainsi conçu, ce modèle schématique n’est ni un outil au service du pilotage et de la maîtrise des dépenses, pour les gestionnaires ni un outil de transparence des coûts pour le citoyen. Il éclaire néanmoins sur la répartition des crédits entre programmes ainsi qu’entre équipes ministérielles. Cette démarche sera approfondie pour l’élaboration des PAP du projet de loi de finances pour 2015 (ventilation des coûts indirects), en utilisant mieux les possibilités offertes par Chorus.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ##### 2 - La comptabilité analytique reste à construire
 
@@ -4272,7 +4186,6 @@ Les indicateurs d’efficience transverses à une mission et rattachés au progr
 [^143]: 143 Référé du 11 juillet 2012 sur l’égalité des chances et la répartition des moyens dans l’enseignement scolaire, adressé au ministre de l’éducation nationale.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 L’organisation interministérielle et la méthodologie du contrôle de gestion de l’État reposent actuellement sur deux textes : l’arrêté du 27 mars 2007 portant organisation de la direction du budget, qui confie le contrôle de gestion de l’État à cette direction, et une circulaire de février 2003, intitulée « Le contrôle de gestion dans les administrations de l'État - Éléments de méthodologie ». Ces deux textes, placés bas dans la hiérarchie des normes, sont trop anciens pour être correctement adaptés aux potentialités techniques actuelles de Chorus et à la création des centres de services partagés.
 
@@ -4299,7 +4212,6 @@ En 2013, les recettes fiscales nettes ont été inférieures de 14,6 Md€ au mo
 D’une part, le rendement des recettes fiscales en 2013 a été inférieur de 3,8 Md€ à la prévision qui avait été retenue dans la LFI 2014, et cette moins-value devrait se traduire au moins partiellement par une révision à la baisse des recettes en 2014. D’autre part, comme la Cour l’a souligné dans son rapport public annuel de février 2014, les hypothèses de croissance retenues dans la LFI 2014 paraissent optimistes au regard des prévisions macro-économiques. La croissance des recettes fiscales nettes en 2014 risque fort d’être moins dynamique que prévu.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 Par ailleurs, des enjeux particuliers s’attachent en 2014 aux dépenses fiscales.
 
@@ -4348,7 +4260,6 @@ Un an après son vote, le bilan des objectifs affichés dans le budget triennal 
 D’une part, la sélection des investissements publics (dont le décret d’application n’a été signé que le 23 décembre 2013) ou la modernisation de l’action publique ne peuvent produire leurs effets qu’à moyen terme.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 D’autre part, le respect des autres objectifs n’apparaît pas assuré au vu de l’exercice 2013.
 
@@ -4413,7 +4324,6 @@ Les hausses se concentrent principalement sur deux missions :
 -Aide publique au développement : la réduction de 0,73 Md€ provient de l’échelonnement dans le temps des paiements relatifs aux programmes d’aide au développement (dont 0,4 Md€ de crédits pour l’Association internationale de développement engagés en 2011).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 Le montant des restes à payer est relativement stable depuis 2009 et se justifie par la nature pluriannuelle de certaines opérations (la mission Défense porte à elle-seule plus de la moitié des restes à payer). Il fait néanmoins peser un risque sur les dépenses des prochains exercices, notamment si les paiements au titre des engagements passés devaient s’accélérer.
 
@@ -4452,7 +4362,6 @@ Une telle solution ne peut qu’être provisoire, d’autant plus qu’elle pès
 Le ministère de l’agriculture continue, de façon récurrente, à ne pas budgétiser les refus d’apurement communautaire et à ne pas doter le fonds national de gestion des risques en agriculture (FNGRA) en dépit de l’obligation faite à cet égard par l’article L. 361-2 du code rural et de la pêche maritime.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ###### Les refus d’apurement notifiés par la Commission européenne
 
@@ -4497,7 +4406,6 @@ En ce qui concerne les garanties apportées par l’État, l’analyse comparée
 L’analyse des encours de l’assurance-crédit octroyée par la Coface avec la garantie de l’État fait apparaître une concentration de risques sur certaines contreparties ou sur certains secteurs. Ainsi, par exemple, le secteur aéronautique représente, à lui seul, 19,5 Md€ d’encours à échoir, soit un tiers de l’encours total.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 Du fait de la progression de l’encours des dettes qu’il garantit au bénéfice du secteur financier, le budget de l’État est plus directement exposé qu’autrefois à une déstabilisation du fonctionnement des marchés financiers ou à des difficultés de refinancement des bénéficiaires de sa garantie.
 
@@ -4538,7 +4446,6 @@ Les projets ont été engagés en supposant que l’agence disposerait d’une r
 En 2013, les prélèvements sur recettes au profit de l’Union européenne ont été sensiblement accrus (+17,9  % en un an) par l’adoption de budgets rectificatifs, avec notamment un versement de
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 1,8 Md€ devant solder les dépenses du cadre financier pluriannuel 2007-2013.
 
@@ -4579,7 +4486,6 @@ Ces risques concernent tout d’abord les recettes fiscales, dont l’exécution
 Sur les dépenses, des risques peuvent être identifiés sur certaines missions, notamment Défense (sous-budgétisation initiale, difficultés de maîtrise en cours d’exercice…) et Écologie, développement et aménagement durables (incertitude concernant l’entrée en vigueur de l’écotaxe poids lourds). Plus généralement, les dépenses de pensions constituent un risque, le ralentissement des départs à la retraite au cours des dernières années ayant accru le nombre des agents susceptibles de prendre leur retraite prochainement. De même, l’augmentation de l’encours des garanties accordées par l’État fait planer un risque financier en cas d’appel de ces garanties.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Enfin l’analyse de la gestion 2013 témoigne des risques d’une mise en œuvre imparfaite des orientations de la loi de programmation des finances publiques. Si la masse salariale s’est stabilisée en 2013, ce résultat a été permis par l’effet en année pleine de la réduction des effectifs en 2012. Cet effet disparaîtra en 2014, ce qui rendra difficile la poursuite de cette stabilisation et le respect d’un objectif de hausse de 1 % sur la période 2012-2015. Des tensions sont déjà apparues en 2013 sur les dépenses de personnel de la mission Enseignement scolaire. Par ailleurs, les plafonds de dépenses sous normes ont été respectés en 2013 grâce à des réductions des crédits au fil de l’eau, mais sans mise en œuvre de mesures structurelles d’économies produisant des effets pérennes.
 
@@ -4612,7 +4518,6 @@ Malgré un produit en hausse de 15,6 Md€ par rapport à 2012, les recettes fis
 Les mesures nouvelles ont eu, selon le ministère des finances, un impact presque conforme (-1,1 Md€) à la prévision mais la Cour conteste le choix du gouvernement de présenter comme le produit d’une mesure nouvelle la recette exceptionnelle de 2,2 Md€ perçue au titre d’un redressement à l’impôt sur les sociétés. Le calcul de l’évolution spontanée, c’est-à-dire à législation constante, des recettes fiscales, a manqué de prudence, puisqu’elle a été négative de 4,6 Md€ alors qu’elle était attendue en progression de 7 Md€. Au total, l’élasticité effective pour 2013 est fortement négative (-1,3) et soulève la question de la qualité et de la sincérité des prévisions de recettes fiscales.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Un moindre rendement de 3,5 Md€ a été également constaté entre les recettes fiscales exécutées et le montant révisé prévu par la loi de finances rectificative de fin d’année. La moins-value de 1,8 Md€ sur l’impôt sur le revenu est surprenante puisque le produit de cet impôt est connu en septembre.
 
@@ -4651,7 +4556,6 @@ La qualité et la transparence des prévisions de recettes fiscales doivent êtr
 Même si les prévisions de recettes fiscales sont frappées d’aléas importants, notamment en période de faible croissance, les écarts constatés en 2013 entre prévisions et réalisations sont particulièrement élevés et ont compromis le respect des engagements de réduction du déficit budgétaire.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 Cela ne rend que plus nécessaire, comme la Cour l’indiquait dans son référé du 16 décembre 2013, un effort de transparence accru du ministère des finances en matière de prévision de recettes fiscales (publication d’un document de référence sur les méthodes, réalisation et publication annuelles d’analyses approfondies des écarts).
 
@@ -4690,7 +4594,6 @@ Recommandation n° 6 : procéder à l’évaluation des dépenses fiscales prév
 Recommandation n° 7 : compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent (recommandation nouvelle).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 Recommandation n° 8 : élargir le périmètre des normes de
 
@@ -4729,7 +4632,6 @@ La Cour a constaté une meilleure mise en œuvre des recommandations du RRGB pou
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 Quant aux recommandations formulées dans le RRGB pour 2012, moins d’un an après sa publication, 50 % d’entre elles sont déjà partiellement ou totalement mises en œuvre (contre 41 % des recommandations du RRGB pour 2011).
 
@@ -4827,7 +4729,6 @@ Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et
 De plus, en 2013, toutes les subventions ont été versées aux universités nettes de la mise en réserve, conformément à la recommandation de la Cour.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ###### Une nouvelle présentation du tableau de financement
 
@@ -4864,7 +4765,6 @@ La direction du budget précise que la circulaire du 10 mai 2011 relative aux do
 [^150]: 150 Les fonds de concours représentent 0,9 % du total des dépenses du budget de l'État en 2013 (3,5 Md€ sur 384,9 Md€).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 En 2013, la Cour n’a pas été en mesure de vérifier que tous les opérateurs ont produit un DPG.
 
@@ -4949,7 +4849,6 @@ ANNEXES 233
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Source : Cour des comptes – Données au 2 mai 2014
 
@@ -5027,7 +4926,6 @@ Le solde budgétaire et le résultat en comptabilité générale peuvent varier 
 La lecture du tableau présenté ci-dessus montre cependant une moindre variabilité du solde en comptabilité générale, par rapport au solde budgétaire.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 ###### Le solde des opérations de l’exercice de l’État en comptabilité générale
 
@@ -5086,7 +4984,6 @@ La lecture du tableau présenté ci-dessus montre cependant une moindre variabil
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 ## V - Annexe 5 : Les subventions exceptionnelles
 
@@ -5115,7 +5012,6 @@ En Guyane, Saint-Laurent-du-Maroni a vu son budget réglé par le préfet avec u
 La Commune de Roura connaît des difficultés financières structurelles. Le budget primitif 2013 a été voté en déficit, comme celui de 2012 et le compte administratif 2012. Le préfet a réglé le budget avec un déficit de 7,3 M€. Les efforts de la commune ont permis une amélioration relative de sa situation financière. Afin d’accompagner la résorption du déficit, une aide exceptionnelle à hauteur de 150 000 € a été accordée à la commune à qui il appartient de mieux maîtriser ses dépenses de personnel.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 ## VI - Annexe 6 : Les relations financières entre
 
@@ -5201,7 +5097,6 @@ ANNEXES                                                                         
 [^155]: 155 RPT : ressources propres traditionnelles. 156 Ressources douanières (RD) nettes du forfait Monaco (1,5 M€ en 2009 et 2008). 157 RD nettes du forfait Monaco (1,7 M€ en 2013 et 2011 ; 1,8 en 2012 ; 1,4 en 2010). 158 Dont un versement de 7,4 M€, le 27 décembre, qui n’a donné lieu, s’agissant du recouvrement des droits de perception de 25 %, qu’à une opération du 1er mars 2012. 159 C’est ce total qui apparaît sur la ligne XV du tableau des produits régaliens nets dans les comptes de l’État. 160 Les « autres prélèvements » recouvrent essentiellement les ajustements à opérer, à la suite de contrôles de la Commission ou de décisions de la CJCE, au titre des ressources douanières communautaires (droits de douane et prélèvements), mais il y a eu, historiquement, certains ajustements liés à la ressource TVA (cf. RRGB pour 2006, note 225, page 310). N’y figurent, toutefois, que des ajustements liés aux ressources propres. Les ajustements liés aux RPT donnent lieu aux frais de perception. Ce n’est pas sur cette ligne que s’imputent les pénalités dues par l’État pour non-respect d’autres aspects du droit communautaire. De tels paiements, en droit, constituent, en effet, pour l’UE, des « autres recettes » et, pour l’État, des charges.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 En application des dispositions du § I de l’article L. 621-12-1 révisé du code rural, FranceAgriMer est compétent, depuis le 1er avril 2009, pour recouvrer les ressources propres liées au fonctionnement de l’OCM sucre. Ces sommes sont reversées à l’UE par l’État. Cet office a également reçu compétence, en application du § II de l’article précité, pour recouvrer les prélèvements créés par le règlement n°320/2006 du Conseil du 20 février 2006 instituant un régime temporaire de restructuration de l’industrie sucrière. Il n’y a pas eu, en 2013, de recouvrements à effectuer au titre de ce règlement pour l’application duquel, 1 354 M€ ont été recouvrés entre 2007 et 2009. Ces recettes n’étaient pas, juridiquement, des « ressources propres » de l’UE mais des « recettes affectées du FEAGA ». Il en a été tenu compte dans le calcul des avances à demander au titre de la PAC.
 
@@ -5248,7 +5143,6 @@ ANNEXES 245
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ## VII - Annexe 7 : Principales mesures fiscales
 
@@ -5321,7 +5215,6 @@ L’évolution spontanée de l’impôt sur le revenu en 2013 a été négative,
 -le non-report de la plus-value constatée sur l’exercice 2012, réduisant ainsi de 0,5 Md€ la croissance spontanée en 2013. La plus-value de 2012 provient principalement de l’amélioration du taux de recouvrement sur exercice courant. Son retour en 2013 à un niveau plus conforme à la tendance observée sur le long terme 163 Pour moitié en raison d’un effet de structure, les hauts revenus ayant progressé moins rapidement que les autres revenus.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 a eu un double effet en 2013 : d’une part, les recouvrements sur 2013 ont été légèrement plus faibles qu’en 2012, à émissions données ; d’autre part, les recouvrements sur exercice précédent ont été légèrement moins élevés en 2013 ;
 
@@ -5378,7 +5271,6 @@ Le rendement de l’impôt sur les sociétés a été de 47,2 Md€ en 2013, soi
 Cette perte de rendement par rapport à la prévision initiale s’explique par une évolution spontanée de l’IS fortement négative, alors que l’exécution 2012 et le rendement total des mesures ont été légèrement plus élevés que prévu, en incluant la recette exceptionnelle de 2,2 Md€. 164 Un sursis de paiement est accordé lorsque le contribuable transfère son domicile fiscal dans un État membre de l’Union européenne ou dans un autre État partie à l'accord sur l'Espace économique européen ayant conclu une convention avec la France. Lorsque le contribuable transfère son domicile fiscal dans un autre État que ceux cités précédemment, sur demande de l'intéressé et sous réserve de prise de garanties adéquates, un sursis de paiement peut être accordé.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 <!-- tableau id=p250-t191 pages=250 -->
 - **Titre** : Décomposition de l’évolution de l’impôt sur les sociétés (Md€)
@@ -5437,7 +5329,6 @@ Le rendement de la TVA en 2013, de 136,3 Md€, a été inférieur de 5,0 Md€ 
 [^167]: 167 Orange a fait appel de cette décision.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 <!-- tableau id=p252-t191 pages=252 -->
 - **Titre** : Décomposition de l’évolution de la TVA en 2013 (Md€)
@@ -5498,7 +5389,6 @@ Les autres recettes fiscales rassemblent un grand nombre de recettes de nature d
 Ces dépenses au titre des contentieux communautaires ont sensiblement amélioré l’exécution par rapport à la prévision initiale, puisqu’une dépense totale de 3,95 Md€ était intégrée dans la programmation initiale, alors qu’en exécution la dépense (nette d’un encaissement de
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 0,2 Md€ sur le contentieux précompte) s’est limitée à 0,13 Md€. Le gain total par rapport à la prévision initiale a donc été de 3,82 Md€169.
 
@@ -5551,7 +5441,6 @@ ANNEXES                                                                         
 - remboursements et dégrèvements d’impôts locaux : l’écart à la LFI s’explique par un surcoût de 0,9 Md€ des R et D relatifs à la Contribution économique territoriale (dont 450 M€ pour les dégrèvements et 440 M€ pour les restitutions de CVAE) mais gain de 0,2 Md€ sur les dégrèvements de taxe d’habitation.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 ## IX - Annexe 9 : La construction d’un agrégat de la
 
@@ -5603,7 +5492,6 @@ CAS Participations financières de l’État : ses dépenses (10,01 Md€ en 201
 Budget annexe Contrôle et exploitation aériens : ses dépenses ont été retraitées de l’avance que lui a accordée le compte de concours financiers Avances à divers services de l'État ou organismes gérant des services publics (0,15 Md€ en 2013).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ## X - Annexe 10 : Les points faibles des indicateurs
 
@@ -5656,7 +5544,6 @@ Aide publique au développement (programme 110), Gestion des finances publiques 
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ###### Missions dont les indicateurs manquent de fiabilité
 
@@ -5697,7 +5584,6 @@ Cette remarque mérite d’être nuancée par les points suivants :
 Le scénario macroéconomique a été sensiblement révisé depuis la LFI, ce qui a eu un impact sur les recettes de l’État qui ne doit pas être minimisé. La croissance du PIB en valeur, prévue à 2,6 % lors de la LFI pour 2013, a été revue à la baisse de 1,2 point en exécution selon l’estimation du programme de stabilité. Au-delà de l’impact mécanique qu’a cette révision du PIB sur la prévision des recettes, l’évolution de la composition de la croissance a accentué cet effet défavorable.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 Ainsi, s’agissant de la taxe sur la valeur ajoutée (TVA), la croissance des emplois taxables a été révisée à la baisse d’environ 2 points, contre 1,2 point pour la croissance du PIB. Concernant l’impôt sur le revenu, la croissance spontanée liée aux revenus catégoriels a été révisée d’environ 3 points. Enfin, en matière d’impôt sur les sociétés, alors que le bénéfice fiscal 2012 aurait été stable, hors mesures nouvelles, la croissance de l’excédent brut d’exploitation des sociétés non financières a été revue de 2,6 points à la baisse en 2013, ce qui a contribué à la moins-value observée sur le 5ème acompte d’impôt sur les sociétés. L’impact du contexte macroéconomique est donc plus important que ce que laisse penser la simple révision de croissance du PIB.
 
@@ -5726,6 +5612,5 @@ La Cour des comptes relève des sous-budgétisations persistantes, principalemen
 Par ailleurs, la Cour pointe ce qu’elle qualifie d’irrégularités, notamment en ce qui concerne des rattachements de fonds de concours, au motif que la partie versante tire majoritairement ses ressources de taxes affectées. Nous estimons que la nature des ressources initiales de ces entités n’entre pas en ligne de compte dans l’appréciation de la régularité du fonds de concours. Les deux cas cités, dans lesquels une entité disposant de la personnalité morale contribue librement au financement de politiques publiques, ne contreviennent donc pas, à notre sens, à l’article 17 de la LOLF qui interdit l’alimentation d’un fonds de concours par un prélèvement obligatoire.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Concernant le suivi des opérateurs au plan budgétaire, la Cour salue l’intégration des taxes affectées plafonnées au sein de la norme de dépense, qui constitue en effet une étape importante dans l’appréhension et le pilotage global des ressources allouées aux opérateurs. Le budget triennal 2015-2017 sera l’occasion, comme le recommande la Cour, d’étendre le plafonnement, de renforcer le suivi pluriannuel des moyens alloués à ces entités, et d’engager une démarche ambitieuse de simplification du paysage des opérateurs et de rebudgétisation des taxes qui leur sont affectées.

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -69,7 +68,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -80,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLF 2017 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -113,7 +110,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Pouvoirs publics 9 -->
 
 Mission
 
@@ -152,7 +148,6 @@ Mission
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 Les dispositions de l'article 115 de la loi n °2001-1275 du 28 décembre 2001 de finances pour 2002 prévoient que la présidence de la République produit un document budgétaire destiné à l'information du Parlement.
 
@@ -199,7 +194,6 @@ Les économies résultent en premier lieu de la maîtrise de la masse salariale 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 |  | Budget 2012 | Budget 2013 | Budget 2014 (1) | Budget 2015 | Budget 2016 | Budget 2017 |
@@ -250,7 +244,6 @@ Ces personnels sont pour leur grande majorité (82 %) mis à disposition par les
 À fin 2015, l’effectif global de la présidence de la République était de 806 équivalents temps plein (ETP) : 660 agents mis à disposition et 146 contractuels.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 Après une diminution de près de 9 % des ETP enregistrée depuis 2011 (882 ETP), les suppressions d’emploi ne peuvent désormais intervenir qu’à la marge. Les effectifs de la présidence de la République sont désormais stabilisés à un niveau préservant au plus juste le bon fonctionnement des services.
 
@@ -287,7 +280,6 @@ Les quelques variantes par rapport à l’exécution prévisionnelle 2016 concer
 En incluant les dépenses d’amortissement (4,3 M€), les charges de fonctionnement courant atteindront 18,75 M€ en PLF 2017 contre 18,65 M€ en LFI 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### DÉPLACEMENTS PRÉSIDENTIELS (14 300 000 €)
 
@@ -314,7 +306,6 @@ Ce poste de dépenses regroupe le renouvellement habituel des différents équip
 - dans le domaine des télécommunications et de l’informatique (1,1 M€ au total), les projets concernant les infrastructures (data centre 0,5 M€ ; prévention du risque inondation 0,5 M€) et l’amélioration des applications métier (gestion des interventions, des invitations et des accréditations 0,1 M€) ; le projet d’automatisation de la gestion des accréditations et des invitations pourra générer des gains financiers (impression et frais d’affranchissement postal) et de productivité tout en améliorant la sécurisation des événements organisés par la présidence. Aucune charge exceptionnelle n’est prévue au PLF 2017.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ### PRODUITS
 
@@ -343,7 +334,6 @@ Sans méconnaître les nombreux aléas qui caractérisent une année électorale
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 Les questeurs de l’Assemblée nationale et du Sénat, réunis le 6 juillet 2016 en commission commune, sous la présidence de M. Christian Babusiaux, président de chambre honoraire à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2017, respectivement à :
 
@@ -376,7 +366,6 @@ S’agissant des dotations destinées aux deux chaînes télévisuelles La Chaî
 Dans les faits, les crédits destinés aux deux chaînes font aujourd’hui l’objet, en loi de finances, d’une dotation distincte des dotations affectées à chaque assemblée. Les dotations au titre des chaînes sont cependant bien versées par l’État à chacune des assemblées. Leur reversement aux chaînes est ensuite inscrit en charges dans les comptes des assemblées.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 L’année 2017 est marquée notamment par trois éléments :
 
@@ -389,7 +378,6 @@ L’année 2017 est marquée notamment par trois éléments :
 [^1]: 1 Sur la base de l’inflation constatée par l’INSEE pour les années 2012 à 2015 et des prévisions du Gouvernement figurant dans le programme de stabilité pour 2016 (+ 0,1 %) et 2017 (+ 1,0 %).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -416,7 +404,6 @@ De manière plus précise, les tendances suivantes se dégagent :
 - le prélèvement sur les disponibilités s’élèverait à 62 785 148 €, ce qui constituerait un montant exceptionnellement élevé, comme il est traditionnellement observé lors des années de renouvellement (il avait atteint 17 664 142 € en 2012). Il l’est particulièrement en 2017 compte tenu du niveau important des investissements projetés, des effets cumulés du relèvement du point d’indice de la fonction publique et du taux de renouvellement conventionnel présenté à l’appui des prévisions budgétaires.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 Le tableau suivant détaille l’évolution des prévisions de charges et de ressources d’une année sur l’autre :
 
@@ -470,7 +457,6 @@ Les charges de fonctionnement représentent 94 % du total des dépenses de l’A
 Toutefois, après déduction du surcoût lié au renouvellement des députés en 2017, estimé à 35 344 002 € pour l’ensemble de la section de fonctionnement, le montant des charges de fonctionnement serait de 514 304 096 €, en diminution de 0,6 % par rapport au budget de 2016, et de 0,8 % par rapport au budget de 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ### CHARGES PARLEMENTAIRES ET CHARGES DE PERSONNEL
 
@@ -505,7 +491,6 @@ La contribution aux frais de secrétariat des députés, progresse nettement, po
 Dans cet ensemble, les charges de sécurité sociale et la taxe sur les salaires ont été évaluées respectivement à 34 875 496 € et 8 789 858 €, en très nette hausse de 4 615 946 € (+15,3 %) et 1 468 478 € (+20,1 %) par rapport au budget de 2016. Ces dépenses intègrent, en effet, les charges dues par l’Assemblée au titre des indemnités versées aux collaborateurs licenciés du fait du seul renouvellement (5 895 000 € sont prévus au total).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 Le nombre de collaborateurs (1 482 à fin 2015) de députés bénéficiant de la prime d’ancienneté pourrait diminuer à l’issue du renouvellement de l’Assemblée en 2017 ; les crédits alloués ont ainsi été ramenés à 6 200 000 €, en légère baisse (-100 000 €, soit -1,6 %) par rapport au budget de 2016 (6 300 000 €).
 
@@ -542,7 +527,6 @@ Les frais de mission des délégations de l’Assemblée nationale auprès des o
 [^2]: 2 Assemblées parlementaires du Conseil de l’Europe, de l’OSCE, de l’Organisation du Traité de l’Atlantique Nord (OTAN), de la Francophonie, etc.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 Les frais de mission et de réception à caractère national du Président de l’Assemblée (cabinet compris) et du Bureau, prévus pour 1 080 000 €, diminuent de 40 000 € (-3,6 %) par rapport au budget de 2016 et de 90 000 € (-7,7 %) par rapport au budget de 2015.
 
@@ -577,7 +561,6 @@ Les rémunérations versées aux contractuels s’affichent à 11 459 750 €, e
 [^3]: 3 Il s’agit de l’équipement informatique des groupes politiques, celui des députés en circonscription, les frais d’hébergement et de communication des députés (téléphonie mobile), les formations diverses (cours de langues étrangères, formations aux techniques de communication).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 Les charges sociales et diverses auxquelles se rattachent les participations financières de l’Assemblée au Fonds de sécurité sociale des personnels et à la Caisse de retraites, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que d’autres charges de personnel (recrutement, formation professionnelle, etc.) représentent, avec 51 601 400 €, 28,8 % des charges de personnel. Elles sont en augmentation de 133 000 € (+0,26 %) par rapport aux prévisions pour 2016, et de 1 716 582 € (+3,4 %) par rapport au montant constaté en 2015.
 
@@ -610,7 +593,6 @@ L’ensemble des crédits au titre des services extérieurs est évalué à 32 0
 Les impôts, taxes et versements assimilés , évalués à 4 380 000 € pour 2017, augmentent de 667 146 € (+18,0 %) par rapport au budget pour 2016, et de 191 127 € (+4,6 %) par rapport au montant constaté en 2015, notamment du fait de l’augmentation de 649 146 € (+22,4 %), par rapport au budget de 2016, du versement « transport », assis sur la rémunération des personnels statutaires, compte tenu de l’accroissement de l’assiette de calcul et de la modification du taux.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 Enfin, le budget de fonctionnement comprend, comme les années précédentes, une dotation destinée à faire face à des dépenses imprévues, qui pourraient survenir si l’activité parlementaire était plus élevée que prévu. Son montant est ramené à 2 000 000 €, contre 2 293 000 € dans le budget de 2016.
 
@@ -645,7 +627,6 @@ Le montant des crédits d’études et ingénierie en cours a été évalué en 
 [^4]: 4 Ce total inclut le coût des trois principales opérations immobilières (12 785 000 €), ainsi que les dépenses d’investissement liées au renouvellement (2 449 500 €).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 Enfin, le budget d’investissement comprend une dotation, d’un montant de 1 500 000 €, destinée à financer des travaux immobiliers supplémentaires qui pourraient être éventuellement réalisés dans le cadre des grandes opérations de rénovation prévues sur l’exercice 2017.
 
@@ -676,7 +657,6 @@ Une incertitude s’attache par nature au niveau de ce prélèvement qui, foncti
 En conclusion la dotation de l’État pour 2017 est stable par rapport à 2016, à 517 890 000 €.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ## SÉNAT
 
@@ -709,7 +689,6 @@ Le budget réparti 2016 est de 332 524 910 € (hors report d’opérations plur
 [^5]: 5 Cf. le rapport d’information fait au nom de la commission spéciale chargée du contrôle des comptes et de l’évaluation interne sur les comptes du Sénat de l’exercice 2015 par M. B. Lalande, Sénateur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 ### Le projet de budget pour 2017
 
@@ -744,7 +723,6 @@ Dans ce contexte, la dotation de l’État pour 2017, maintenue au niveau des an
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ### Les évolutions des trois actions
 
@@ -768,7 +746,6 @@ Dans ce contexte, la dotation de l’État pour 2017, maintenue au niveau des an
 L’action n° 1 représente 96,6 % des dépenses et recettes de la mission, très légèrement plus que pour le précédent exercice (96,1 %).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 31 -->
 
 ### ACTION n° 01 : Sénat
 
@@ -813,7 +790,6 @@ Les crédits de fonctionnement, à 316 920 164 €, incluent les dépenses liée
 Les deux principaux postes de la section de fonctionnement sont les dépenses en faveur des Sénateurs et les dépenses de personnel.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ### Les dépenses liées au mandat parlementaire
 
@@ -852,7 +828,6 @@ Elles sont groupées pour leur plus grande partie sous deux rubriques « travaux
 Le total des comptes 61 et 62 continue sa progression. De 30 722 130 € dans le budget réparti 2016, elles passent à 31 625 280 € dans le budget prévisionnel 2017, soit une hausse de 2,94 % par rapport au budget 2016.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 33 -->
 
 Certains facteurs de cette augmentation sont exogènes (charges locatives, montant des primes d’assurance), certains frais supplémentaires sont liés au renouvellement du Sénat, d’autres aux travaux immobiliers. Les dépenses de maintenance (y compris du parc automobile, vieillissant, des moyens audiovisuels et informatiques) et d’entretien s’accroissent. Surtout les rémunérations d’intermédiaires et honoraires continuent leur ascension : +42,12 % par rapport au réparti 2016, après une hausse de 31,3 % lors de l’exercice antérieur. Cette évolution concerne principalement les crédits de cette nature liés aux restructurations et rénovations de locaux, qui forment l’essentiel de cette rubrique, et dont l’évolution est logiquement corrélée à celle des opérations d’investissement. L’autre composante significative est constituée par la rédaction multimédia gérée par la direction de la communication. De façon marginale, on trouve enfin divers honoraires (rémunération des membres externes de jurys de concours, compte rendu de réunions).
 
@@ -881,7 +856,6 @@ Il est à noter que ces opérations ont été rendues possibles par la suppressi
 La réserve de précaution qui figure traditionnellement au titre du fonctionnement dans le compte 678 a été nettement révisée à la baisse (500 000 € en budget prévisionnel 2016, 836 700 € en budget réparti 2016, 272 000 € dans le présent projet de budget). En revanche, la seconde réserve de précaution, au titre de l’investissement, créée par le budget prévisionnel pour 2016 dans le compte 218 est doublée dans le présent budget, passant de 700 000 € en réparti 2016 à 1 432 000 €. Ces mises en réserve sont motivées par plusieurs facteurs : aléas de l’activité parlementaire, coût d’éventuelles mesures de renforcement de la sécurité. Ces crédits non affectés doivent permettre de faire face à des urgences imprévues, faute de pouvoir les financer par des redéploiements de crédits, les moyens accordés aux services  ayant été arrêtés à des montants sensiblement inférieurs à leurs demandes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ### LES PRODUITS
 
@@ -904,7 +878,6 @@ Pour 2017, le projet de budget, malgré la recette exceptionnelle de plus de 5 M
 [^6]: 6 Par exemple 444 540 € en 2014 dont 417 000 € provenant de la récupération de la trésorerie des groupes interparlementaires d’amitié ; la même année, les caisses de sécurité sociale avait reversé leur excédent, d’un montant de 1 323 923 €.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 35 -->
 
 ### ACTION n° 02 : Jardin du Luxembourg
 
@@ -949,7 +922,6 @@ S’agissant des autres dépenses de fonctionnement, si les achats et les opéra
 Les produits attendus sont de 232 000 € ; une partie (200 000 €) est quasiment fixe : les redevances versées par les concessionnaires ; le reste est plus aléatoire (prises de vue).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ### ACTION n° 03 : Musée du Luxembourg
 
@@ -983,7 +955,6 @@ Pour le Sénat, le budget du musée du Luxembourg est structurellement excédent
 [^7]: 7 Ce caractère excédentaire ne serait remis en cause qu’en cas de grosses réparations incombant au propriétaire.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 37 -->
 
 ### Les perspectives
 
@@ -1023,7 +994,6 @@ Dans ce cadre, les projections sont les suivantes :
 Le Sénat ne pourra donc en tout état de cause financer les investissements prévus sans mobiliser fortement ses disponibilités.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -1044,7 +1014,6 @@ Les coûts liés à la TNT diminueraient fortement à 3 276 000 € (-23,8 %), t
 Au total, le maintien, conformément au COM, de la dotation de l’État à hauteur de 16 641 162 €, pour des dépenses à financer de 15 310 506 € et des ressources propres de 380 000 €, permettra de compenser en partie le déficit prévisionnel (estimé à 2 186 924 €), engendré sur l’exercice 2016 par le renouvellement des installations techniques rendu nécessaire par le passage à la haute définition (HD).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 39 -->
 
 ### ACTION n° 02 : Public Sénat
 
@@ -1082,7 +1051,6 @@ Comme en 2016, la réalisation des prévisions budgétaires repose en partie sur
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 La dotation budgétaire à prévoir dans le projet de loi de finances initiale pour 2017 s’élève à 13,697 M€.
 
@@ -1124,7 +1092,6 @@ Un budget annexe prévoit les dépenses pour l’élection présidentielle. Ce b
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
 <!-- tableau id=p044-t148 pages=44 -->
 - **Titre** : Prévisions budgétaires pour l’année 2017 : frais de fonctionnement et frais de justice
@@ -1174,7 +1141,6 @@ La somme de 135 000 € demandée représente les prévisions permettant de couv
 La somme demandée est identique à celle allouée pour l’exercice 2016.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 45 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 

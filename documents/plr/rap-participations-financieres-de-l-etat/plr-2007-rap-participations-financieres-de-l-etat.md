@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -95,7 +94,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -110,7 +108,6 @@ a) tout produit des cessions par l’État de titres, parts ou droits de sociét
 a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; c) les achats et souscriptions de titres, parts ou droits de sociétés ; d) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux b) et au c) du 2° (dépenses).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -143,7 +140,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -183,7 +179,6 @@ Le reversement de produits non prévus en LFI, correspondant au reversement par 
 L'estimation des reprises de dotations et réduction de capital a été sous-évaluée, l'écart entre réalisation et prévision s’expliquant principalement par les réductions de capital de la SGGP (société de défaisance du GAN) opérées en 2007 (au profit de l’État, actionnaire unique de cette société) pour un montant total de 86 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 #### Ligne n° 04 :
 
@@ -194,7 +189,6 @@ La cession, dans le cadre de l’opération d’ouverture minoritaire du capital
 L'écart entre la prévision et la réalisation s'explique par les retours sur investissements au profit de l'État émanant de fonds de capital risque tels que le Fonds commun pour les jeunes entreprises (FCJE) ou encore le Fonds de promotion pour le capital risque (FPCR et FPCR 2000).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -217,7 +211,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -235,7 +228,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -254,7 +246,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 731
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État Programme n° 731 15 -->
 
 ### PROGRAMME 731
 
@@ -271,7 +262,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -306,7 +296,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 - INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées - INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -333,7 +322,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -356,7 +344,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 19 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -379,7 +366,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -400,7 +386,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -422,7 +407,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -443,7 +427,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 731 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -470,7 +453,6 @@ Action n°04 (1,46%)
 Action n°05 (18,38%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -497,7 +479,6 @@ Le responsable du programme est le Directeur général de l’APE. Ce service à
 Au-delà de la définition donnée plus haut des opérations qui sont à sa charge, l’APE veille à la bonne gouvernance des entreprises, à la solidité de leur structure financière et à la maîtrise des risques pris.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 731 25 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -510,7 +491,6 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -559,7 +539,6 @@ Explication sur la construction de l’indicateur : les charges et produits d’
 Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 27 -->
 
 ### INDICATEUR 1.4 : Soutenabilité de l’endettement
 
@@ -589,7 +568,6 @@ Quatre indicateurs permettent de mesurer la performance globale des participatio
 - la rentabilité financière des capitaux propres rapporte le résultat net (résultat opérationnel + résultat financier) aux capitaux propres, qui sont notamment ceux investis par l’État actionnaire ; ce ratio a sensiblement diminué (24 % en sur l’exercice comptable 2006 contre 26,2 % en 2005 sur base comparable) lié à un effet mécanique d’accroissement du résultat net inférieur à celui des capitaux propres. En réalité, cet indicateur s’accroitrait (en passant à 26,6 %) si l’augmentation des capitaux propres était corrigée des dotations qui ont permis de réduire le passif de certaines entités (notamment CDF et réalisées à partir du programme 732) ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 - la marge opérationnelle mesure le rapport entre les charges et les produits d’exploitation de ces participations ; l’ensemble améliore sa marge opérationnelle qui passe de 11,4 % à 11,6 % sur base comparable.
 
@@ -631,7 +609,6 @@ Explications sur la construction de l’indicateur : Les deux premières lignes 
 Source des données : avis publiés par la CPT ; cours de bourse.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 29 -->
 
 ### INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
@@ -667,7 +644,6 @@ La recherche du meilleur coût repose en premier lieu sur une sélection, après
 Le succès des opérations de cessions résulte en second lieu de l’intérêt qu’elles suscitent parmi les investisseurs et notamment chez les particuliers. Les opérations de cessions des participations de l’État constituent un vecteur très important d’animation et d’attractivité du marché des actions ; elles sont par ailleurs susceptibles d’influencer l’orientation de l’épargne des ménages sur ce marché.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Pour les deux opérations sur le marché réalisées en 2007 (cession secondaire de titres France Télécom en juin et EDF en décembre), réalisées dans le cadre d’un placement direct accéléré auprès d’investisseurs (opération dite d’accelerated book building [ABB]), l’écart cumulé entre la valeur de la réalisation et la valeur intrinsèque des participations fixée par la CPT est significatif (+ 274,5 M€).
 
@@ -682,7 +658,6 @@ S’agissant de l’opération de cession de titres EDF, on peut constater que l
 S’agissant des commissions de placement payées aux banques sur ces deux opérations, il doit être souligné qu’elles ont été réduites dans des proportions importantes depuis 2002 et que les taux obtenus par l’État sur ses opérations sont aujourd’hui bien inférieurs à ceux appliqués à des cédants privés. L’APE travaille notamment lors de chaque opération à mettre en place les mécanismes de commissionnement les plus incitatifs possibles, en prévoyant par exemple des commissions discrétionnaires versées en fonction du succès du placement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -707,7 +682,6 @@ S’agissant des commissions de placement payées aux banques sur ces deux opér
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p032-t170 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -739,7 +713,6 @@ S’agissant des commissions de placement payées aux banques sur ces deux opér
 (1) Ce montant correspond à des honoraires liés à une opération initiée en 2006 et qui ont été réglés en 2008. (2) Ce montant correspond à 512 405 168 € d'autorisations d'engagement effectivement consommées en 2007, desquelles sont déduits 268 780 569 € de retrait d'engagement suite à une régularisation technique sur une opération antérieure à 2007. (7) Ce montant correspond au retrait d’engagements réalisé en 2007. En pratique, le solde des engagements non couverts par des paiements au 31/12/2007 est donc de 0.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -780,7 +753,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 - GIAT Industries : compte tenu de la situation de trésorerie de GIAT Industries, la cinquième tranche de la souscription de l’État à l’augmentation du capital de la société, décidée en décembre 2004, pour un montant total de 1 Md€ n'a pas été opérée, ce qui explique l'écart entre la consommation d'AE/CP et la prévision.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p034-t147 pages=34 -->
 - **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
@@ -831,7 +803,6 @@ Deux opérations ont été réalisées :
 - versement de 2,5 M€ au Fonds de fonds technologique 3 (FFT3) constitué sous forme d'un fonds commun de placement à risques géré par une société de gestion de la Caisse des dépôts et consignations. Le FFT3 a vocation à investir dans des fonds de capital risque qui participent au financement de la création et du développement de PME innovantes ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
 - versement d'une avance remboursable de 1,1 M€ à une société de valorisation, filiale de six universités de la région Provence-Alpes Côte d'Azur. Cette avance remboursable a été investie en capital dans le fonds d'amorçage Primaveris dans le cadre de l'appel à projet « incubateur et fonds d'amorçage » lancé communément par le ministère de l'éducation nationale, de la recherche et de la technologie et le ministère de l'économie, des finances et de l'industrie en mars 1999.
 
@@ -871,7 +842,6 @@ En prévision, les dépenses ont été inscrites par erreur en titre 7 (dépense
 # PROGRAMME 732
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 37 -->
 
 ### PROGRAMME 732
 
@@ -888,7 +858,6 @@ En prévision, les dépenses ont été inscrites par erreur en titre 7 (dépense
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -913,7 +882,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 - INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État - INDICATEUR 1.2 : Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -946,7 +914,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -965,7 +932,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 (*) y.c. FDC et ADP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Désendettement de l’État et d’établissements publics de l’État Programme n° 732 41 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -979,7 +945,6 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -994,7 +959,6 @@ Pilotage et acteurs : Le responsable du programme est le Directeur général de 
 ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1062,7 +1026,6 @@ Evolution de la charge d'intérêt
 [^5]: 5 000
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 1.2 : Réduction de la dette et des charges d’intérêts de l’État
 
@@ -1096,12 +1059,10 @@ La réalisation de l’indicateur 1.1 (réduction de la dette et des charges d�
 La réalisation de l’indicateur 1.2 (réduction de la dette et des charges d’intérêts de l’État) s’écarte significativement de la prévision indiquée dans le projet annuel de performance 2007 mais est conforme à celle révisée du projet annuel de performance 2008. La CDP a bénéficié d’une dotation de 100 M€ en 2007 qui a été utilisée (en complément de 5 Md€ versés en 2006) par la CDP pour acheter des billets de trésorerie de l’ACOSS en vue de leur annulation et de diminuer à due concurrence la dette de l’État vis-à-vis de l’ACOSS. Si la dette de l’État vis-à-vis de l’ACOSS ne porte pas intérêt, le besoin de financement de l’ACOSS se traduit par un recours aux marchés financiers qui pèse sur la dette des administrations publiques. L’impact pour l’ACOSS de la dotation de 100 M€ est une économie de charge d’intérêt qui peut être évaluée à 4 M€ par an. Eu égard à l’écart entre les conditions de financement de l’État et de l’ACOSS (environ 10 bp), un désendettement de l’ACOSS à hauteur de 5,1 Md€ présente un intérêt financier par rapport à un désendettement de l’État à même hauteur de l’ordre de 5 M€ par an.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 45 -->
 
 Au total et hors reports, 83,6 % des recettes du compte d’affectation spéciale ont été affectés au désendettement de l’État et des APU.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1122,7 +1083,6 @@ Au total et hors reports, 83,6 % des recettes du compte d’affectation spécial
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 47 -->
 
 <!-- tableau id=p047-t174 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1146,7 +1106,6 @@ Au total et hors reports, 83,6 % des recettes du compte d’affectation spécial
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 

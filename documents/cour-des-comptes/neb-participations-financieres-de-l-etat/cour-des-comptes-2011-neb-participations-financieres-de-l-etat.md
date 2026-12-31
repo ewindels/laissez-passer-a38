@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 ##### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 3 -->
 
 # Compte d’affectation spéciale
 
@@ -48,7 +46,6 @@ errata: []
 ## Programme 732 – Désendettement de l’Etat et d’établissements publics de l’Etat
 
 <!-- p. 5 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 5 -->
 
 ## Sommaire
 
@@ -70,7 +67,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 7 -->
 
 # Synthèse
 
@@ -99,7 +95,6 @@ L’exécution 2011 s’est caractérisée, pour ce qui concerne les recettes, p
 1A noter : s’ajoute à ces recettes un report de crédits de 2010 sur 2011 d’un montant de 2 143M€
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Comme en 2009 et 2010, aucune dépense n’a été réalisée en 2011 sur le programme 732 retraçant les opérations de désendettement. S’agissant de l’établissement public de financement et de restructuration (EPFR), la non exécution répétée de ce qui est prévu en loi de finances au titre de l’amortissement de la dette contractée vis-à-vis du Crédit Lyonnais porte atteinte à la sincérité budgétaire. L’absence de transfert à l’EPFR des dotations inscrites chaque année en loi de finances conduit à ce que s’opère finalement le remboursement de la dette au Crédit lyonnais non plus par une dotation budgétaire au CAS PFE mais via une reprise de dette par l’Etat en 2014 et qui n’aurait pas de traduction budgétaire. L’absence d’inscription d’un montant à ce titre dans le PAP 2012 renforce cette crainte.
 
@@ -116,7 +111,6 @@ La contribution française aux banques multilatérales de développement, désor
 [^2]: 2 Les principales interrogations portent sur les modalités de financement de l’augmentation en capital de la Poste et la participation au financement du démantèlement d’installations nucléaires par le CEA
 
 <!-- p. 9 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 9 -->
 
 ##### 4 - Des recommandations 2010 qui n’ont pas été mises en œuvre
 
@@ -153,7 +147,6 @@ Si la politique de l’Etat actionnaire s’est exercée en 2011 dans un cadre n
 [^3]: 3 Le décret n° 2004-963 du 9 septembre 2004, portant création de l’APE, modifié par décret du 31 janvier 2011 comporte une annexe définissant le périmètre de l’APE. 4 Selon les termes du rapport relatif à l’Etat actionnaire, « L’Etat actionnaire s’attache à promouvoir une véritable stratégie industrielle globale : il anticipe les enjeux stratégiques des entreprises et mène une réflexion sectorielle au sein des filières. Il peut favoriser les partenariats stratégiques ou les rapprochements d’entreprises à participation publique, quand ceux-ci sont opportuns, afin de leur permettre de rivaliser avec leurs concurrents mondiaux. »
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## I - UNE PROGRAMMATION BUDGETAIRE PUREMENT FORMELLE ET DES CREDITS A
 
@@ -172,7 +165,6 @@ La mission constituée par le volet « dépenses » du compte est composée depu
 Cet encadrement organique conduit à circonscrire l’utilisation de ce compte aux seules opérations intéressant des participations financières. Le financement par le CAS doit également avoir une nature patrimoniale, c'est-à-dire une contrepartie directe par des titres ou créances détenues par l’Etat, qui soit pérenne et se traduise directement et positivement sur son bilan.
 
 <!-- p. 13 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 13 -->
 
 Sont pleinement éligibles, sous réserve de disponibilité des ressources du compte, les opérations augmentant les actifs de l’Etat (augmentation de capital ou avances d’actionnaires) ou réduisant son passif (opérations de désendettement de l’Etat ou d’établissements publics).
 
@@ -195,7 +187,6 @@ Cette méthode rigoureuse de budgétisation permettrait d’éviter de consommer
 En dépenses, cette année encore (2011), l’essentiel des crédits votés en LFI était dédié au programme 732, c'est-à-dire au désendettement de l’Etat et de ses établissements publics. 4 Md€ étaient inscrits à ce titre, soit 80 % des dépenses, ce qui était déjà le cas pour les exercices budgétaires précédents. Cette inscription apparaît comme théorique compte tenu de la mise en sommeil de la politique de désendettement depuis le début de la crise. L’exemple de l’EPFR illustre encore cette année ce constat (cf. partie II – B).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t221 pages=14 -->
 - **Titre** : Prévisions de recettes et de crédits en 2011 (en €)
@@ -218,7 +209,6 @@ L’Etat a décidé en 2009 de souscrire à une augmentation de capital de la so
 La non exécution de cette dotation budgétée a eu pour effet d’améliorer les soldes budgétaires des années considérées (2010 et 2011) d’un montant de 1,78 Md€ par rapport aux lois de finances. L’engagement juridique à l’égard du FSI doit se traduire en 2012 par la consommation d’une autorisation d’engagement dans la perspective d’une consommation effective de ce report.
 
 <!-- p. 15 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 15 -->
 
 ## II - UNE EXECUTION MARQUEE PAR LA TENSION ENTRE DES RECETTES FAIBLES ET
 
@@ -245,7 +235,6 @@ En 2011, le compte a enregistré un montant de recettes de 634 M€ pour 716 M�
 [^5]: 5 Recettes =Dépenses 6 dont : vente d’actions EDF : 3,7 Md€ 7 dont Plan Campus : 3,7 Md€ 8 Il est ici rappelé que la Cour a recommandé dans son insertion au rapport public annuel 2011 relative à la SOVAFIM, de mettre fin à l’existence de cette société inutile
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t191 pages=16 -->
 - **Titre** : Dépenses et recettes du compte en 2011 (en €)
@@ -282,7 +271,6 @@ garanties et de participations (SGGP) par voie de diminution de la valeur nomina
 l’Etat à l’entreprise minière et chimique (EMC) : 70 M€. Pour le reste,les principales opérations ont été les suivantes :
 
 <!-- p. 17 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 17 -->
 
 − des retours de CDC entreprise au titre de fonds de capital-
 
@@ -321,7 +309,6 @@ Les dépenses se sont élevées à 716,2 M€ sur le programme 731 pour une pré
 l’augmentation de capital de La Poste. Pour rappel, il est prévu d’augmenter le capital de la Poste de 2,7 Md€, dont 1,2 Md€ sont apportés par l’Etat et 1,5 Md€ par la CDC. La libération des fonds s’effectue de manière progressive sur trois ans à compter de l’année 2011 (au total 1 050 M€ on été versés en 2011) ; un versement de même montant est prévu en 2012 (soit à nouveau 466,7 M€ pour l’Etat), le solde (600 M€) étant versé en 2013.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 − 165 M€ pour souscrire aux cinquième et sixième tranches de
 
@@ -346,7 +333,6 @@ l’augmentation de capital de 2007 pour la Compagnie Générale Maritime et sou
 européen de stabilité financière (FESF)9. La quote-part de la 9 Le Fonds européen de stabilité financière est une société anonyme de droit luxembourgeois détenue par les Etats de la zone euro à concurrence de leur quote-part dans le capital libéré de la Banque centrale européenne. Approuvé par les 27 Etats membres de l'Union européenne le 9 mai 2010, il vise à préserver la stabilité financière en Europe en fournissant une assistance financière aux Etats de la zone euro en difficulté économique. La capacité de prêt du fonds d’élève à 440 Md€. Les Etats ont apporté leur garantie aux financements levés par le fonds et sont exposés à
 
 <!-- p. 19 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 19 -->
 
 France atteint 21,83 % contre 20,38 % à la création du fonds. En 2010, la contribution française s’était élevé à 3,757 M€. Ce mécanisme, intergouvernemental et non pérenne, bénéficie de garanties apportées par l’ensemble des Etats membres de la zone euro. Ainsi, en théorie, la sortie du dispositif devrait se traduire par une opération neutre d’un point de vue bilanciel pour l’Etat ;
 
@@ -369,7 +355,6 @@ française aux augmentations de capital des banques multilatérales de développ
 concurrence de leur quote-part dans son capital, à laquelle s’ajoute une sur-garantie de 20 % destinée à couvrir les financements levés par le fonds si un ou plusieurs Etats n’étaient plus capables de faire face à leurs engagements. Le Fonds a son siège à Luxembourg. C'est la Banque européenne d'investissement qui fournit les services de gestion de trésorerie et la gestion administrative dans le cadre d'un contrat de service.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ces crédits, qui étaient auparavant inscrits sur le programme 110-Aide économique et financière au développement, sont désormais localisés sur le CAS Participations financières de l’Etat, alors même que ces banques échappent au contrôle de l’APE.
 
@@ -390,7 +375,6 @@ Dans sa réponse à la Cour l’an dernier, le Commissaire aux participations in
 [^10]: 10 Il faut rappeler que le dernier versement réalisé au profit de cet établissement public date de 2006, pour un montant de 512,5 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 21 -->
 
 Or dans le PAP 2012, aucun remboursement à l’EPFR n’est plus prévu contrairement aux années précédentes (1,5 Md€ en 2009 et 2010, 1,1 Md€ prévu en 2011).
 
@@ -411,7 +395,6 @@ Pour la mesure de la performance, le périmètre retenu est celui des comptes co
 En tout état de cause, les cinq indicateurs associés à l’objectif 1 du programme 731, qui portent sur la santé financière et les résultats des entreprises incluses dans le champ des comptes combinés, se veulent davantage comme un outil d’évaluation de la performance des entreprises entrant dans le périmètre de l’APE et ne sont liés que marginalement aux mouvements effectués sur le CAS.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t234 pages=22 -->
 - **Titre** : Indicateurs de performance de l’objectif 1 du programme 731
@@ -426,7 +409,6 @@ Les données définitives relatives aux comptes combinés 2011 ne seront disponi
 Compte tenu de l’absence de cessions d’actifs et de dépenses tendant au désendettement de l’État, l’analyse des résultats obtenus sur les indicateurs qui sont associés, respectivement à l’objectif 2 du programme 731 et à l’objectif unique du programme 732, est sans objet.
 
 <!-- p. 23 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 23 -->
 
 ## IV - APERÇU SUR LES PREVISIONS 2012
 
@@ -453,7 +435,6 @@ l’énergie atomique est programmé, afin de participer au financement du déma
 [^11]: 11 Capitalisation de 7 606 M€
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Deux mesures ont en outre été inscrites dans la loi de finances rectificative pour 2012  adoptée en février 2012 :
 
@@ -474,7 +455,6 @@ La Cour avait formulé deux recommandations en 2010. Ces deux recommandations, q
 [^12]: 12 La structure de l'actionnariat d'Areva est aujourd'hui la suivante : Commissariat à l'Energie Atomique 73,03 %, Etat Français 10,17 %, Kuwait Investment Authority 4,82 %, Autres actionnaires 4,01 %, Caisse des Dépôts et Consignations (CDC) 3,32 %, Electricité de France 2,24 %, Total 0,95 %, Calyon 0,89 %, Framépargne 0,35 %, Autocontrôle 0,22 %. 13 Le CEA, devenu Commissariat à l’énergie atomique et aux énergies alternatives le 10 mars 2010 (loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010), est un établissement de recherche à caractère scientifique, technique et industriel ; il constitue à lui seul une catégorie distincte d’établissement public de l’État, relevant de la classification des EPIC (établissements publics à caractère industriel et commercial). Son statut et ses missions sont désormais définis par les articles L. 332-1 à L. 332-7 du Code de la recherche.
 
 <!-- p. 25 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 25 -->
 
 ### B - RECAPITULATION DES RECOMMANDATIONS
 

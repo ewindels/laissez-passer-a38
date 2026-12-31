@@ -21,14 +21,12 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
 # RAPPORT ÉVALUANT L’EFFICACITÉ DES DÉPENSES FISCALES EN FAVEUR DU DÉVELOPPEMENT ET DE L’AMÉLIORATION DE L’OFFRE DE LOGEMENTS
 
 <!-- p. 3 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 3 -->
 
 ## PRÉAMBULE
 
@@ -47,7 +45,6 @@ Les dépenses fiscales relevant de ce premier axe visent à encourager les propr
 Les dépenses fiscales relevant de ce deuxième axe visent à répondre à la demande de logement, notamment en zone tendue. Celle-ci étant croissante et supérieure à l’offre de logement, le marché s’en trouve déséquilibré. L’État cherche donc à rééquilibrer le rapport offre/demande afin de rétablir un prix accessible du logement.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 Cet objectif est porté par trois grands dispositifs : le prêt à taux zéro (PTZ, PTZ+) conçu pour faciliter l’accession à la propriété des ménages, la réduction d’impôt sur le revenu en faveur de l’investissement locatif intermédiaire, plus communément dénommé « dispositif Pinel » et la réduction d’impôt sur le revenu en faveur de l’investissement locatif dans l’ancien porté depuis le 1er janvier 2019 par le dispositif « Denormandie ». Ce nouveau dispositif accorde un avantage fiscal aux particuliers achetant, à des fins locatives, un logement à rénover dans un quartier ancien dégradé ou présentant un besoin de revitalisation. Le dispositif est ouvert aux villes bénéficiaires du programme national « Action cœur de ville » et aux communes ayant signé une convention d’opération de revitalisation du territoire (ORT). Comme la mesure est récente, il ne sera pas présenté cette année de fiche détaillée du dispositif dans ce document. L’estimation du coût pour 2020 est de l’ordre de 2 M€. 244 communes étaient initialement éligibles au dispositif (cf. arrêté du 26 mars 2019 relatif à la liste des communes ouvrant droit à la réduction d'impôt prévue au 5° du B du I de l'article 199 novovicies du code général des impôts) mais ce nombre a vocation à augmenter avec la signature de conventions d’ORT. Le projet de loi de finances pour 2020 prévoit 3,6 milliards d’euros en faveur du développement de l’offre de logement, dont 1,3 milliard d’euros pour le PTZ et 2,3 milliards d’euros pour l’investissement locatif, dont 1 milliard pour le seul dispositif « Pinel », les autres dépenses fiscales étant essentiellement liées à des dispositifs aujourd’hui éteints générant encore un coût budgétaire (cf. infra).
 
@@ -58,7 +55,6 @@ Le troisième axe d’intervention de l’État concerne le logement social qui 
 L’évaluation détaillée de cette dépense fiscale ainsi que celles relatives au dispositif « Robien » et au crédit d’impôt sur le revenu au titre des intérêts d’emprunt supportés à raison de l’acquisition ou de la construction de l’habitation principale, dans la mesure où ces dispositifs sont désormais éteints, sont disponibles dans les rapports des années précédentes .
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 5 -->
 
 ## SOMMAIRE
 
@@ -80,7 +76,6 @@ L’évaluation détaillée de cette dépense fiscale ainsi que celles relatives
 1 Le dispositif d’aide à l’investissement locatif intermédiaire dans l’ancien, dit « Denormandie » est entré en vigueur au 1er janvier 2019. Faute d’éléments pour l’évaluer à ce stade, le présent document ne comporte pas de fiche sur ce dispositif.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 7 -->
 
 # I - AMÉLIORATION DE L’HABITAT
 
@@ -92,7 +87,6 @@ L’évaluation détaillée de cette dépense fiscale ainsi que celles relatives
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 MESURE N° 730213 - Taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que les travaux de rénovation énergétique soumis au taux de 5,5 % en application de l’article 278-0 bis A, portant sur les logements achevés depuis plus de deux ans (taxe sur la valeur ajoutée)
 
@@ -118,14 +112,12 @@ L’objectif de cette mesure est de favoriser la rénovation et la réparation d
 Cette mesure a significativement contribué à la création d'emplois et d’entreprises dans ce secteur en stimulant la demande de travaux dans les logements. En 2002, le rapport de la France à la Commission européenne estimait la création d’emplois induits directs et indirects imputables à la baisse de TVA entre 40 000 et 46 000 au minimum, en fonction de la méthode retenue (évaluation du surcroît de chiffre d’affaires par la méthode économétrique ou par les déclarations fiscales). Le coût brut par emploi créé était ainsi estimé entre 110 000 € et 125 000 €. Le rapport du comité d’évaluation des dépenses fiscales et des niches sociales de 2011 évalue quant à lui le gain à 32 000 emplois, dont 14 000 dans le bâtiment, soit un quart de moins environ que les 40 000 à 46 000 emplois indiqués dans le rapport de la France à la Commission de 2002. Selon cette étude, le coût brut pour les finances publiques par emploi créé ou maintenu s’élèverait à 160 000 €, soit nettement plus que pour une baisse de cotisations sociales. Selon ce rapport, le surcroît d’activité du secteur serait de l’ordre de 1,3 Md€ à 1,5 Md€ en 2002 et de 1,7 Md€ à 2,0 Md€ en 2007.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 9 -->
 
 Les résultats des déclarations fiscales, mentionnés dans le rapport de la France, permettent par comparaison avec les résultats de l’enquête « baromètre de l'entretien - amélioration du logement », de mettre en évidence que de 3 à 5 milliards d'euros de travaux supplémentaires par an ont été déclarés à l’administration fiscale grâce à l'introduction de la mesure, alors qu'ils auraient été pour partie effectués par les entreprises de manière informelle dans un scénario sans baisse de TVA. En prenant en compte les emplois directs et indirects, la suppression des réductions et crédits d’impôt et la diminution de travail non déclaré, le coût moyen par emploi créé se situerait entre 40 000 et 170 000 euros/an en fonction des évaluations, voire 20 000 à 30 000 euros/an en prenant en compte les gains fiscaux et sociaux indirects. Il est à comparer aux coûts des dispositifs de soutien à la création d’emplois via des baisses ou des exonérations de cotisations sociales. Estimation de l'efficience
 
 La mesure a permis de cumuler des retombées sur le secteur d’activité et des retombées indirectes, permettant ainsi de soutenir la croissance. Elle a également permis des créations d’emplois et d’entreprises, ainsi que la résorption, dans une proportion significative, du travail non déclaré. Du point de vue du bénéficiaire final, c’est-à-dire la personne physique réalisant les travaux, l’aide sous forme de TVA à taux réduit permet une diminution immédiate de la charge à payer. Cette diminution immédiate est de nature à renforcer l’effet de la mesure sur la demande de travaux. Du point de vue du contribuable, l’efficience de ce dispositif est plus discutable. Le Conseil des prélèvements obligatoires, dans son rapport de décembre 2015 sur la taxe sur la valeur ajoutée, conclut ainsi que : « dans les limites des évaluations disponibles, le bilan économique des effets économiques de la mesure paraît faible : une augmentation certes positive du nombre d’emplois (32 000 emplois, dont 14 000 dans le bâtiment), mais pour un coût élevé (5 Md€ par an en moyenne) et une concentration du bénéfice du dispositif sur les ménages les plus aisés ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 ## MESURE N° 130201 - Déduction des dépenses de grosses réparations et d’amélioration (impôt sur le revenu)
 
@@ -162,7 +154,6 @@ La réduction du parc de logements inconfortables, notamment dans le parc locati
 2 Source : Insee, enquête Logement 2013.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 11 -->
 
 ## MESURE n° 210321 – Eco prêt à taux zéro - crédit d’impôt au titre d’une avance remboursable ne portant pas intérêt destinée au financement de travaux de rénovation afin d’améliorer la performance énergétique des logements anciens (impôt sur les sociétés)
 
@@ -197,7 +188,6 @@ La loi de finances pour 2016 proroge le dispositif, jusqu’au 31 décembre 2018
 A également été introduite la possibilité pour les ménages bénéficiaires des aides du programme « Habiter Mieux » (piloté par l’ANAH) de souscrire un éco-PTZ spécifique, appelé éco-prêt Habiter Mieux. Cet éco-prêt permet de faciliter le recours au dispositif par les ménages propriétaires occupants ou les bailleurs bénéficiant par ailleurs des aides de l’ANAH pour la réalisation de travaux de performance énergétique. L’objectif principal est de financer le reste à charge de ces ménages, lorsqu’ils réalisent des travaux de performance énergétique dans le cadre du programme « Habiter Mieux ». Le second objectif est à nouveau de fluidifier la production d’éco-PTZ. Quant à la performance de ces nouveaux travaux finançables, elle est garantie par les conditions d’octroi des aides de l’ANAH. En parallèle, afin d’aider les ménages accédant à la propriété et qui engagent des travaux, la loi de finances pour 2016 a permis à un ménage de souscrire un éco-prêt, pour un logement en cours d’acquisition.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 De plus, a été créée, par dérogation au principe d’unicité de l’éco-prêt à taux zéro, la possibilité d’obtenir pour le même logement un éco-PTZ complémentaire. Ce second éco-prêt permet de financer d’autres travaux, dans la limite du plafond de 30 000€, pour les ménages qui n’auraient pas mobilisé la totalité du montant maximum finançable en éco -PTZ.
 
@@ -218,7 +208,6 @@ Au contraire, la diminution du nombre d’éco-PTZ s’est poursuivie et s’est
 En ce qui concerne la nature des travaux financés par éco-prêt, ce dispositif contribue à l’atteinte de l’objectif de rénovations complètes de logements fixé par la loi dite Grenelle I, dans la mesure où il finance en particulier les rénovations d’ampleur (il était nécessaire, jusqu’au 1er mars 2019, de réaliser un ensemble de travaux pour en bénéficier). Parmi les opérations financées, les plus lourdes, c’est-à-dire celles qui mettent en œuvre des bouquets d’au moins trois travaux ou qui permettent d’atteindre une performance énergétique minimale du logement, représentent près d’un tiers des éco-prêts distribués.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 13 -->
 
 L’application des mesures prises en loi de finances pour 2019 devrait permettre de relancer sa distribution. Parmi les simplifications apportées, l‘ouverture à la réalisation d’une seule action, devrait permettre de favoriser les rénovations « BBC par étape » particulièrement encouragées en regard des objectifs de réduction de la consommation énergétique : la Stratégie Nationale Bas Carbone fixe une baisse de 15 % de la consommation énergétique finale d’ici 2023 et la loi relative à la transition énergétique fixe une baisse de 20 % d’ici 2030.
 
@@ -237,7 +226,6 @@ S’agissant d’une dépense versée à un faible nombre d’acteurs profession
 3 Aides à la rénovation énergétique des logements privés, rapport IGF-CGEDD, avril 2017
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 ## MESURE n° 730223 - Taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés (taxe sur la valeur ajoutée)
 
@@ -269,7 +257,6 @@ Les locaux doivent être achevés depuis plus de 2 ans au début des travaux. Il
 Les prestations d’architecte peuvent relever du taux réduit de 5,5 % dès lors que les travaux de rénovation sont éligibles au taux de TVA de 5,5 % et que l’architecte est titulaire d’une mission complète ou d’une mission d’études préalables suivie d’une mission de maîtrise d’œuvre facturées par le même prestataire. Lorsque la prestation de l’architecte concerne des travaux assujettis aux deux taux réduits de TVA : 5,5 % et 10 %, le taux applicable à ses honoraires varie suivant la nature de la prestation. Pour les prestations de conception, les deux taux sont applicables. Pour les prestations d’exécution, le seul taux applicable est celui de 10 %.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 15 -->
 
 ## Pertinence et degré d'atteinte de l'objectif
 
@@ -296,7 +283,6 @@ Ce mécanisme est en outre d’une plus simple application qu’un dispositif de
 4 Enquête TREMI réalisée par l’Ademe au printemps 2017
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 17 -->
 
 # II - DÉVELOPPEMENT DE L'OFFRE DE LOGEMENTS
 
@@ -308,7 +294,6 @@ Ce mécanisme est en outre d’une plus simple application qu’un dispositif de
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 ## MESURE N° 110261 - Réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel)
 
@@ -339,7 +324,6 @@ L’article 5 de la loi de finances pour 2015 a remanié le dispositif, dorénav
 - la base de la réduction d’impôt pour les investisseurs par voie de souscriptions au capital de sociétés civiles de placement immobilier (SCPI) a été portée de 95 % à 100 % du montant de la souscription réalisée.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 19 -->
 
 Toutes ces évolutions sont applicables pour les investissements réalisés à compter du 1er septembre 2014, à l’exception des locations au profit des ascendants-descendants, qui ne sont autorisées que pour les investissements réalisés à compter du 1er janvier 2015.
 
@@ -369,7 +353,6 @@ Au titre de l’année 2016, environ 45 700 contribuables ont déclaré pour la 
 Les investissements réalisés outre-mer au titre de cette même année représentent environ 2,5 % du nombre de déclarations et du montant d’investissement.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 EFFICIENCE DE LA DÉPENSE
 
@@ -394,7 +377,6 @@ Afin d’approfondir la connaissance des mécanismes en place, l’article 68 de
 En parallèle, la loi de finances pour 2019 a prévu la remise d’un second rapport au Parlement relatif à l’évaluation proprement dite du dispositif. Ce document est actuellement en cours de finalisation.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 21 -->
 
 ## MESURE n°130218 – Déduction spécifique sur les revenus fonciers des logements donnés en location dans le cadre d'une convention ANAH : dispositif « Louer abordable »
 
@@ -435,7 +417,6 @@ En zone intermédiaire B2, les taux sont de :
 -50 % des revenus fonciers bruts pour les logements mis en location dans le cadre d’une convention (avec ou sans travaux) à loyer social ou très social.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 En zone C, les taux sont de :
 
@@ -472,7 +453,6 @@ Ainsi, la baisse des conventionnements en zone C s’est accompagnée d’une au
 Dans le cadre de la stratégie gouvernementale de lutte contre le « sans-abrisme », le développement de l’intermédiation locative par le biais du dispositif « Louer abordable » a été identifié comme un levier d’action majeur.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 23 -->
 
 La concentration des moyens publics en premier lieu en faveur de l’intermédiation locative a pour ambition de toucher l’ensemble du territoire, y compris les zones détendues. Cependant, dans les zones détendues, l’absence d’opérateurs agréés constitue un handicap au développement de l’intermédiation locative alors que le dispositif est en constante augmentation dans les zones tendues (+ 145% en 2018).
 
@@ -505,7 +485,6 @@ S’agissant d’une aide annuelle allouée à des  particuliers bailleurs, il s
 Le dispositif « Louer abordable » fait partie des outils qui répondent à l’enjeu de la baisse de la consommation énergétique des logements : en 2018, plus de 3 600 logements de propriétaires bailleurs ont bénéficié de subventions pour des travaux de rénovation énergétique, dans le cadre du programme « Habiter Mieux » de l’Anah.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 MESURE n° 210313 - Crédit d'impôt au titre d'une avance remboursable ne portant pas intérêt (prêt à 0 %) et crédit d'impôt sur les bénéfices au titre de prêts ne portant pas intérêts destinés à financer l'acquisition d'une résidence principale en première accession à la propriété (prêt à taux zéro plus) (impôt sur les sociétés)
 
@@ -535,7 +514,6 @@ Le PTZ+, distribué à compter du 1er janvier 2011, est issu de la fusion des di
 Dans le cadre du plan pour la relance de la construction de logements du 29 août 2014, le PTZ a été renforcé avec effet au 1er octobre 2014 dans les zones assez ou peu tendues, où son effet de levier est le plus grand pour les classes moyennes et modestes. Le plafond d’opération a été rehaussé en zones B1, B2 et C et diminué en zone A. Les seuils des tranches de ressources, et notamment la condition de ressources, ont été rehaussés en zones B2 et C et diminués en zone A. Les profils de remboursement ont également été modifiés, en particulier en allongeant la période de différé.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 25 -->
 
 La loi de finances pour 2015 a ouvert le PTZ à l’achat de logements anciens à réhabiliter sur des communes situées en milieu rural afin de favoriser la revitalisation des communes des territoires ruraux offrant un minimum de services à leur population. L’éligibilité au PTZ y était conditionnée à des travaux de rénovation, afin de favoriser la réhabilitation des logements anciens par les primo-accédants et non pas uniquement la construction neuve.
 
@@ -568,7 +546,6 @@ Le plan pour la relance de la construction de logements du 29 août 2014 a indui
 Selon les dernières données disponibles (données au 31 juillet 2019 sur les 4 premiers mois de l’année), on constate en 2019 une hausse de 17 % du nombre de PTZ.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 Concernant le zonage, 56 % des PTZ 2018 ont été émis en zones B2 et C (contre 63 % en 2017). Dans le neuf, 34 % des PTZ ont été émis en zones B2 et C (contre 57 % en 2017).
 
@@ -599,7 +576,6 @@ S’agissant d’une dépense versée à un faible nombre d’acteurs profession
 [^5]: 5 Rapport d’information déposé en application de l’article 145 du règlement par la commission des finances, de l’économie génér ale et du contrôle budgétaire sur l’application des mesures fiscales et présenté par M. Giraud rapporteur général et Mme Motin députée, juillet 2018.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 27 -->
 
 ## MESURE n° 110250 - Réduction d'impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle– Dispositif « Censi-Bouvard »
 
@@ -628,7 +604,6 @@ C’est pourquoi la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017
 Par ailleurs, l’article 78 de la loi n°2017-1837 du 30 décembre 2017 de finances pour 2018 a prorogé d’une année supplémentaire, soit jusqu’au 31 décembre 2018 (date de réalisation de l'investissement), le bénéfice de la réduction d’impôt « Censi-Bouvard » dans ses deux volets résidences avec services pour personnes âgées ou handicapées et pour étudiants.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 Enfin, l’article 186 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 a prorogé la réduction d’impôt Censi-Bouvard jusqu’au 31 décembre 2021 dans ses deux volets résidences avec services pour personnes âgées ou handicapées et pour étudiants.
 
@@ -666,7 +641,6 @@ Ce dispositif a donné lieu à peu d’études approfondies. D’après les prof
 En effet, l’équilibre économique des opérations peut être assuré sans la réduction d’impôt, via le mécanisme de l’amortissement de droit commun. La réduction d’impôt permet certes d’obtenir un gain plus rapide, mais celui -ci est plafonné et cesse au bout de neuf ans. Elle peut donc inciter les personnes cherchant un gain à moyen terme à investir mais, à l’inverse, n’incite pas à une détention longue.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 29 -->
 
 La réduction d’impôt est essentiellement intéressante pour les personnes relevant du régime du micro-BIC ou pour celles dont le taux marginal d’imposition est peu élevé.
 
@@ -681,14 +655,12 @@ L’article 78 de la loi de finances pour 2018 susmentionnée a également prév
 S’agissant d’une réduction d’impôt à destination des particuliers investisseurs pour des investissements dans des résidences privées, il semble difficile de remplacer ce dispositif par un mécanisme de subvention.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 31 -->
 
 # III - SECTEUR DU LOGEMENT SOCIAL
 
 \1. Le taux réduit de TVA : logements neufs - DF 730210 32 2. L’exonération d’impôt sur les sociétés - DF 300102 34
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 MESURE N° 730210 - Taux de 5,5% pour certaines opérations (livraisons à soi-même d’opérations de construction, livraisons à soi-même de travaux de rénovation , ventes, apports, etc.) et taux de 10 % pour les livraisons à soi-même de travaux d’amélioration, de transformation, d’aménagement et d’entretien lorsqu’ils ne bénéficient pas du taux réduit de 5,5%, portant sur les logements sociaux et locaux assimilés suivants : - logements sociaux à usage locatif ; - logements destinés à la location-accession - logements relevant des structures d’hébergement temporaire ou d’urgence ; - logements relevant de certains établissements d’hébergement de personnes âgées ou handicapées ; - partie des locaux dédiés à l’hébergement dans les établissements d’accueil pour enfants handicapés;- logements destinés à l'accession dans le cadre d'un bail réel solidaire (taxe sur la valeur ajoutée)
 
@@ -725,7 +697,6 @@ L’article 12 de la loi de finances pour 2018 porte le taux de TVA applicable a
 Par ailleurs, pour les opérations soumises au taux de 10%, le délai de liquidation des livraisons à soi-même est réduit à 3 mois. Afin de maintenir l’activité des bailleurs sociaux et d’adapter les dispositifs de financement, le pacte d’investissement 2020-2022 pour le logement social, signé le 25 avril 2019 entre le Gouvernement, l’USH, la Caisse des Dépôts et Action Logement, prévoit le retour à une TVA au taux de 5,5 % pour les logements PLAI, les acquisitions-améliorations PLUS et les opérations ANRU dans le cadre du NPNRU. Ces nouvelles mesures seront proposées dans le cadre du PLF 2020.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 33 -->
 
 ## EFFICIENCE DE LA DÉPENSE
 
@@ -738,7 +709,6 @@ L’avantage perçu par les organismes constructeurs est proportionnel au prix d
 En termes de pertinence économique, l’aide de TVA a l’avantage d’être plus élevée dans les zones tendues où les besoins sont les plus importants, dans la mesure où elle est proportionnelle au prix de revient. En revanche, elle ne prend pas en compte les conditions spécifiques des opérations (niveaux des loyers, existence ou non de subventions) et ne fait pas de distinction parmi les facteurs de coût de l’opération (effet de localisation ou de qualité des bâtiments). En termes de finances publiques, le taux réduit de TVA conduit à une diffusion rapide et large de l’aide fiscale qu’il représente. Pour autant, les logements sociaux étant soumis à un agrément de l’État ou du délégataire des aides à la pierre, la programmation annuelle du volume de logements assure une maîtrise de la dépense.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements PLF 2020 -->
 
 ## MESURE N° 300102 - Exonération des organismes d’HLM (impôt sur les sociétés)
 
@@ -765,7 +735,6 @@ Le résultat exonéré d’impôt sur les sociétés permet d’alimenter les ca
 6 Les organismes HLM restent assujettis à l'IS pour leurs activités hors service d’intérêt économique général (SIEG)
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements 35 -->
 
 Investissement locatif en Mds€ mesuré par le montant des immobilisations par acquisition,
 

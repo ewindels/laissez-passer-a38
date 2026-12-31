@@ -105,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Défense 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -147,7 +146,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -185,7 +183,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Défense 9 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -226,7 +223,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense Programme n° 144 11 -->
 
 ### PROGRAMME 144
 
@@ -245,7 +241,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -258,7 +253,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Grâce aux moyens humains et aux crédits alloués au programme 144 « Environnement et prospective de la politique de défense » en 2006, les organismes qui le composent ont pu atteindre les objectifs relatifs à la recherche du renseignement de défense à l'extérieur et à l'intérieur du territoire, à la prospective des systèmes de forces et à leurs besoins futurs en équipement ainsi qu’en études associées, à la politique en matière d'industrie et de technologie de défense et d'exportation d'armement, et, enfin, à la conduite de la diplomatie de défense. C’est ainsi que les différentes activités qui concourent au programme ont contribué en 2006 à l’atteinte des résultats : Les travaux destinés à éclairer le ministre de la défense sur l'évolution du contexte stratégique en général et dans sa dimension internationale en particulier ont été régulièrement menés par la délégation aux affaires stratégiques (DAS), l’état-major des armées (EMA) et la délégation générale pour l'armement (DGA). Les études menées dans le domaine du pilotage prospectif des systèmes de forces au cours de l'exercice ont permis d'améliorer la définition de l'outil de défense futur, tout en contribuant à la construction européenne. Les résultats relatifs au renforcement d'une démarche prospective, notamment en matière de sécurité et de défense, sont conformes aux prévisions. Les opérations en réseaux, l'aéromobilité et la protection ont été les principales thématiques qui ont contribué à cet objectif. Les capacités de collecte et de traitement du renseignement de la direction générale de la sécurité extérieure (DGSE) et les procédures d’action préventive en vue d’augmenter le niveau de sécurité et la direction de la protection et de la sécurité de la défense (DPSD) ont été optimisées. L’objectif fixé pour l’exercice 2006 en vue de l’acquisition des capacités technologiques nécessaires au modèle d’armées 2015 a été respecté et la protection du tissu industriel des PME détenant des savoir-faire stratégiques bien assurée. En ce qui concerne le soutien aux exportations françaises d'armement, l'objectif fixé à la direction du développement international (DDI) pour 2006 de 4,50 milliards d'euros a été très largement dépassé puisque le montant effectivement réalisé a atteint 5,53 milliards d'euros. Cette bonne performance a été obtenue à moyens financiers et humains constants et en respectant strictement l'enveloppe budgétaire allouée. Dans le domaine de la diplomatie de défense, les évolutions intervenues en ce qui concerne les postes permanents à l’étranger ont été conformes aux orientations fixées par le ministre : poursuite du renforcement dans les organisations internationales et en particulier à l’Union européenne et à l’OTAN, rationalisation du réseau de représentation française dans le respect des grands équilibres politico-militaires et géographiques établis, soutien à l’industrie de défense et recherche d’une interopérabilité militaire accrue avec les alliés. Les actions menées en 2006 à l’égard du réseau des postes permanents à l’étranger ont surtout visé à lui donner davantage d’efficacité. Aucune évolution des orientations stratégiques du programme n'est envisagée pour 2008. Au terme d'une année de gestion du programme, il apparaît clairement que la cohérence d'ensemble des différentes prospectives au ministère de la défense se trouve renforcée. Leur dimension européenne constitue à cet égard l'axe d'effort à poursuivre. Pour l'objectif visant à renforcer une démarche prospective commune au niveau européen, l'expérience a montré la nécessité de repenser l'indicateur. La définition de la notion « en coopération » avec une acceptation trop restrictive ne permettait pas d'intégrer l'ensemble des actions pouvant conduire à la démarche prospective commune. L'année 2007 sera l'occasion de valider cette appréciation en conjuguant cette notion de coopération avec une démarche proactive d'échanges avec nos partenaires dans diverses instances. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense RAPPORT ANNUEL DE PERFORMANCES Programme n° 144 13 -->
 
 ### OBJECTIF 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
 
@@ -285,7 +279,6 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 - INDICATEUR 6.1 : Délais de traitement des dossiers d’exportation de matériels de guerre rapportés au nombre de dossiers à traiter
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -320,7 +313,6 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense CRÉDITS DU PROGRAMME Programme n° 144 15 -->
 
 <!-- tableau id=p015-t254 pages=15 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -351,7 +343,6 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -396,7 +387,6 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense CRÉDITS DU PROGRAMME Programme n° 144 17 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -417,7 +407,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -456,7 +445,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense CRÉDITS DU PROGRAMME Programme n° 144 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -501,7 +489,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p020-t137 pages=20 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -529,7 +516,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 144 Environnement et prospective de la politique de défense 21 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -562,7 +548,6 @@ Action n°05 (0,74%)
 Action n°06 (4,91%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Environnement et prospective de la politique de défense Programme n° 144 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -591,7 +576,6 @@ Placé sous la responsabilité du directeur, chargé des affaires stratégiques,
 - la DPSD pour les activités de « renseignements de sécurité de défense » incluses dans la sous-action 32 dédiée au renseignement de sécurité de défense dans le cadre de l'action 3.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 144 Environnement et prospective de la politique de défense 23 -->
 
 Pilotage du programme. Le responsable de programme dispose, pour l'assister dans ses responsabilités, d'une cellule dédiée composée d'un directeur de projet, d'un adjoint au directeur de projet, d'un chargé du contrôle de gestion et de deux chargés de mission. Il préside un comité de pilotage et d'orientation politique composé des responsables de budgets opérationnels de programme (BOP) du programme 144 « Environnement et prospective de la politique de défense ». Les arbitrages sont soumis aux responsables de BOP dans un esprit de collégialité par le responsable de programme, qui arrête sa position en dernier ressort. La charte de gestion du programme 144 « Environnement et prospective de la politique de défense » définit les modalités du dialogue de gestion retenues tant pour ce qui concerne la préparation et le suivi des lois de finances que la préparation et le suivi de la gestion. Elle précise notamment les relations entre les responsables de BOP et les organismes pourvoyeurs en personnels civils et militaires. Fondée sur le respect des responsabilités respectives des partenaires, cette charte vise tout particulièrement à régler collectivement et efficacement les difficultés multiples qui peuvent affecter le programme compte tenu de ses particularités.
 
@@ -622,7 +606,6 @@ ACTION n° 05 : Soutien aux exportations
 ACTION n° 06 : Diplomatie de défense
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -655,7 +638,6 @@ Objectif rattaché à l’action n° 03 : Recherche et exploitation du renseigne
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 L'indicateur se compose des résultats de 4 niveaux de contrôle : le contrôle élémentaire (CE), confidentiel défense (CD), secret défense (SD) et très secret défense (TSD). Les niveaux nécessitant le moins de délais sont les deux premiers (CE et CD). Ils représentent près de 80% du volume des avis émis. Avec le calcul qui prenait un délai global de 3 mois pour tous les niveaux, les résultats frôlaient en permanence les 100% d'avis émis dans les délais prescrits. La DPSD a donc décidé, pour mieux mesurer la tendance, de réduire à 2 mois les délais pris en compte pour les habilitations CE et CD, les habilitations SD et TSD conservant le délai de 3 mois. Le volume des enquêtes dont le délai maximal est de 2 mois étant très largement  supérieur à celui des enquêtes dont le délai maximal est de 3 mois, son poids s’en ressent davantage dans le ratio, ce qui a conduit à revoir le niveau de prévision pour l’indicateur dès le PAP 2007.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 25 -->
 
 <!-- tableau id=p025-t176 pages=25 -->
 - **Titre** : INDICATEUR 2.2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
@@ -684,7 +666,6 @@ Objectif rattaché à l’action n° 04 : Maintien des capacités technologiques
 Le taux de progression des capacités technologiques permet de mesurer l'impact des efforts financiers effectués auprès de l'industrie et des organismes sous tutelle de l'Etat. Indicateur 3.1 : Taux de progression des capacités technologiques.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 La valeur globale en fin d’année 2006 (47%) est conforme à la prévision initiale qui prévoit des taux d’acquisition progressant de 30% (fin 2003) à 100% (fin 2015). En 2007, il est fixé à 52%. OBJECTIF n° 4 : Veiller au maintien des capacités industrielles nécessaires à la défense (du point de vue du citoyen)
 
@@ -715,7 +696,6 @@ Objectif rattaché à l’action n° 05 : Soutien aux exportations.
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Après une année d’application de cet indicateur, la DDI considère que les données retenues pour son calcul ne sont pas satisfaisantes. En effet, l’indicateur actuel établit un rapport entre une donnée prévisionnelle au numérateur et des données réelles constatées au dénominateur. Par ailleurs, il prend en compte des périodes de temps différentes. Cela ne lui permet donc pas d’avoir toute la cohérence et l’homogénéité souhaitables. Elle se propose donc, à partir de 2007, de remplacer les données actuelles par un nouveau rapport comprenant au numérateur le coût de la DDI de l’année N et au dénominateur le montant des prises de commandes enregistrées cette même année N. Avec ce nouveau mode de calcul, le taux de l'indicateur pour 2006 s'élève à 0.34.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -736,7 +716,6 @@ Commentaires techniques : indicateur PLF 2006 conservé en 2007 ANALYSE DES RÉS
 Dans le but de maintenir et développer une capacité d’influence sur l’environnement international pour permettre aux forces de se déployer dans de bonnes conditions, la France entretient un vaste réseau de diplomatie militaire et assure un contrôle rigoureux des transferts de biens et technologies sensibles. L’objectif retenu pour souligner la politique publique suivie ici concerne un domaine particulier de l’action : la participation au contrôle des transferts de biens et technologies sensibles. Indicateur 6.1 : Délais de traitement des dossiers d'exportation de matériels de guerre rapportés au nombre de dossiers à traiter L'indicateur a été fixé dans le PAP 2007 pour 2006 à 30 jours, en prévoyant une amélioration rapide des difficultés de mise au point du nouveau système d'information du contrôle SIEX. Contrairement à cette prévision, les difficultés se sont poursuivies sur les trois premiers trimestres de l’année. Sur le dernier trimestre, le délai de 30 jours a été respecté ce qui permet de prévoir le respect de la prévision 2007 telle qu'elle figure dans le PAP 2007 à 30 jours.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -773,7 +752,6 @@ Dans le but de maintenir et développer une capacité d’influence sur l’envi
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 29 -->
 
 <!-- tableau id=p029-t131 pages=29 -->
 - **Titre** : CONSOMMATION
@@ -822,7 +800,6 @@ Dans le but de maintenir et développer une capacité d’influence sur l’envi
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -858,7 +835,6 @@ L'écart entre les données du SIRH et INDIA-ODE pour les personnels civils, soi
 -des erreurs de construction budgétaire dans la ventilation initiale en format LOLF du coût des effectifs du programme (surévaluation) ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 31 -->
 
 -l’imputation en gestion 2006 sur le programme 146 « Équipement des forces » des rémunérations de certains effectifs affectés au programme 144 « Environnement et prospective de la politique de défense » (personnels militaires de la DGA). Ainsi, par rapport à la LFI, la ressource du titre 2 hors loi de programmation militaire (HLPM) du programme 144 « Environnement et prospective de la politique de défense » a été réduite en cours de gestion par des annulations de crédits :
 
@@ -889,7 +865,6 @@ Pour ce programme, les flux d'entrées civils et militaires ont été évalués 
 Par rapport à ces prévisions, les sorties civiles et militaires du programme 144 « Environnement et prospective de la politique de défense » sont évaluées pour l'année 2006 à 766 (en physique), correspondant à 326 ETPT qui se répartissent (en physique) entre 524 militaires (soit 191 ETPT) et 242 civils (soit 135 ETPT). Dans le cadre des sorties, la variation entre la prévision et la réalisation est de 22% pour les personnels militaires et de 74% pour les personnels civils. Plusieurs raisons expliquent cette différence entre les deux statuts : Pour les personnels militaires, la prévision des sorties est relativement aisée pour d'importantes composantes militaires du programme, notamment lorsqu'il s'agit de planifier l'achèvement de la scolarité des élèves de l'École polytechnique. En effet, les différentes promotions ne sont affectées d'aucune variation d'effectifs et l'attrition d'une année sur l'autre de la population est un phénomène quasi automatique et parfaitement anticipé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Il en est de même pour de plus petites populations du programme comme les personnels militaires affectés en postes permanents à l'étranger (attachés de défense et attachés d'armement) dont les plans de relève et les lieux d'affectation suivent les orientations pluriannuelles du schéma directeur des postes permanents à l'étranger du ministère de la défense. Pour les personnels civils, le décalage sensible entre prévision et réalisation touche principalement le plus gros « employeur » du programme qu'est la DGSE, confrontée à la difficulté de maîtriser les sorties définitives de ses cadres civils les plus qualifiés. Ce phénomène découle de la concurrence économique exercée par le secteur industriel privé à l'origine du départ de la DGSE d'experts dans les métiers à haute qualification, mouvement dont il est difficile d'anticiper l'ampleur d'une année sur l'autre. Il résulte également des difficultés rencontrées par la DGSE pour réduire les écarts dans le temps entre la population remplissant les conditions de départ à la retraite et le nombre d'agents qui réalisent effectivement le choix de partir.
 
@@ -914,7 +889,6 @@ Par rapport à ces prévisions, les entrées civiles et militaires du programme 
 * La prévision du PAP 2006 était globale, sans ventilation par catégorie d'emploi
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 33 -->
 
 <!-- tableau id=p033-t150 pages=33 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -961,7 +935,6 @@ La valeur moyenne du point fonction publique a augmenté de 1,21 % en 2006 par r
 Les outils de restitution des dépenses salariales ne permettent pas d'identifier l'impact financier par programme des mesures catégorielles intervenues en 2006. Le bilan présenté est en conséquence global pour l'ensemble du ministère.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Pour le personnel civil, les mesures catégorielles mises en œuvre au plan ministériel en 2006 ont été de deux types :
 
@@ -990,7 +963,6 @@ En 2006, la contribution employeur au compte d'affectation spécial « Pensions 
 En 2006, pour le programme 144 « Environnement et prospective de la politique de défense », les crédits relatifs à la subvention au fonds spécial de pension des ouvriers des établissements industriels de l'Etat (FSPOEIE) se sont élevés à 4 169 513 €.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 35 -->
 
 #### 2 - Les prestations sociales
 
@@ -1009,7 +981,6 @@ Pour le programme 144 « Environnement et prospective de la politique de défens
 -le personnel de réserve (0,8M€), - le chômage (0,2 M€).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p036-t170 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1038,7 +1009,6 @@ Pour le programme 144 « Environnement et prospective de la politique de défens
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1080,7 +1050,6 @@ En complément de la LFI, le titre 3 HLPM comprend également:
 -un report de crédits de 2005 vers 2006 à hauteur de 132 144 €, - un fonds de concours à hauteur de 1 004 024 €. La ressource totale s'est donc élevée à 5 696 547 €.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Dépenses liées à l’homme et à l'activité : Ces dépenses ont été prises en charge au cours de la gestion 2006, avec l'intégralité des dépenses de fonctionnement courant de la DAS, par le programme 212 « Soutien de la politique de défense ». Dépenses spécifiques :
 
@@ -1119,7 +1088,6 @@ Dépenses liées à l’homme et à l'activité : Ces dépenses ont été prises
 La prospective des systèmes de forces regroupe les activités destinées à identifier les besoins opérationnels, à orienter et exploiter les études de défense pour proposer les choix ultérieurs en vue de disposer des capacités opérationnelles voulues. Elle constitue un instrument essentiel de la préparation du futur et fait partie du processus conduisant à la planification et à la programmation. Elle est assurée par la direction des systèmes de forces et des stratégies technologique, industrielle et de coopération (D4S) de la délégation générale pour l'armement (DGA), chargée du pilotage des systèmes de force (service d’architecture des systèmes de forces – SASF –) et du centre d’analyse de la défense (CAD). La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 39 -->
 
 ### DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PERIMÈTRE DE LA LPM (TITRE 3 HLPM) (EN CP)
 
@@ -1150,7 +1118,6 @@ Dépenses liées à l’homme et à l’activité : Les dépenses liées à l'ho
 Suite à des erreurs d'imputation, ces crédits prévus en titre 6 ont été exécutés en catégorie 32 en gestion 2006. Ils sont explicités dans la rubrique « Dépenses d'intervention » ci-après.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p040-t156 pages=40 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL RELEVANT DU PERIMÈTRE DE LA LPM (CATÉGORIE 31 LPM)
@@ -1211,7 +1178,6 @@ La justification des crédits ci-après développée est construite sur la base 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
 Suite à des erreurs d'imputation (1 611 538 € ont été exécutés en titre 3 catégorie 32 de la présente action, cf. supra), la dépense réelle exécutée au titre de la contribution au profit de l'agence européenne de la défense est de 2 772 090 €. L'écart entre la LFI et la dépense réelle est par conséquent de 1 477 410 € et non de 3 088 948 €.
 
@@ -1251,7 +1217,6 @@ Les crédits d'intervention destinés à la fondation pour la recherche stratég
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p042-t135 pages=42 -->
 - **Titre** : SYNTHÈSE LPM ET HLPM
@@ -1297,7 +1262,6 @@ Les crédits d'intervention destinés à la fondation pour la recherche stratég
 Les crédits suivants correspondent aux dépenses de fonctionnement (titre 3) couvrant les besoins de la direction générale de la sécurité extérieure (DGSE). La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
 ### DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM) (EN CP)
 
@@ -1328,7 +1292,6 @@ En complément de la LFI, la ressource du titre 3 HLPM comprend :
 -des dépenses afférentes aux systèmes de télécommunications et de transmission qui revêtent un caractère essentiel pour un service qui a pour mission le renseignement à l’étranger ; - les frais de déplacements et transports, les personnels de la DGSE assurant de fréquents déplacements internationaux ; - des charges d’énergie, notamment pour la climatisation et le fonctionnement des centres informatiques et opérationnels (importants consommateurs d'énergie) ; - des achats d’entretien et de transports des matériels ; - des dépenses d’entretien et de nettoyage des locaux ; - des loyers (prise à bail de logements, dépenses de location de parkings) ; - des dépenses de carburants utilisés dans le cadre de toutes les missions opérationnelles du service ; - des frais de documentation liés aux « sources ouvertes », utilisées pour le renseignement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -1374,7 +1337,6 @@ L'écart entre exécution et LFI résulte de l'utilisation des reports d'AE de 2
 La direction de la protection de la sécurité et de la défense (DPSD) est le service dont dispose le ministre de la défense pour assumer ses responsabilités en matière de sécurité du personnel, des informations, des matériels et des installations sensibles. Elle est présente et active sur l'ensemble du territoire national, en outre-mer et dans les pays étrangers où les forces françaises sont engagées ou pré-positionnées. La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 45 -->
 
 ### DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM) (EN CP)
 
@@ -1402,7 +1364,6 @@ En complément de  la LFI, la ressource du titre 3 HLPM comprend :
 Les dépenses liées à l'homme représentent 65 % des dépenses de fonctionnement de la DPSD. La télématique, l’informatique et la bureautique représentent 52 % du budget global de fonctionnement et les déplacements et transports 10 %. L'importance de ces postes de dépenses est caractéristique de l’activité d’un service de renseignement :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p046-t113 pages=46 -->
 | Catégories de coûts | Sous-catégories de coûts | Prévision LFI | Consommation | Écart consommation/LFI |
@@ -1437,7 +1398,6 @@ Les dépenses liées à la structure représentent 21 % des dépenses de fonctio
 - Coûts liés aux infrastructures (FOD ; énergie ; entretien, maintenance et travaux immobiliers) : Les montants des remboursements des quotes-parts demandés par le programme 212 « Soutien de la politique de la défense », qui assure le soutien, ont été inférieurs aux prévisions de la DPSD. En effet, le solde des provisions des années antérieures a été affecté au profit de la DPSD et, de ce fait, le montant des provisions émises en 2006 a diminué.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
 <!-- tableau id=p047-t142 pages=47 -->
 - **Titre** : Dépenses liées à l’activité :
@@ -1479,7 +1439,6 @@ Les dépenses présentées dans ce tableau ont été associées par erreur à de
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les crédits d’investissement de cette sous-action ont permis à la DPSD de réaliser 94 % des projets identifiés au titre du PAP 2006 en autorisation d’engagement. 0,122 M€ ont été transférés vers le fonctionnement pour financer un transfert externe au profit des services du Premier Ministre. Les engagements représentent 98,86 % de la LFI. Le montant de 4,35 M€ comprend 3,66 M€ d’AE engagées en 2006 et 0,69 M€ d’AE affectées en 2005 et engagées en 2005. Le surplus de paiements par rapport à la LFI s’explique par le montant important des reports de crédits de paiement qui s’élevait à 1,453 M€. COÛTS SYNTHÉTIQUES
 
@@ -1527,7 +1486,6 @@ Les crédits d’investissement de cette sous-action ont permis à la DPSD de r�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 49 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1551,7 +1509,6 @@ Les crédits de l’action 4 « Maintien des capacités technologiques et indust
 -par la contribution du ministère à hauteur de 15 M€ (en AE et en CP) par transfert vers le programme 192 « Recherche industrielle » qui relève de la direction générale des entreprises du ministère des finances pour le financement des pôles de compétitivité ; - par des annulations au titre du financement interministériel par décret d’avance des mesures contre la grippe aviaire et le chikungunya (1,2 M€) ; - par la participation du programme 144 « Environnement et prospective de la politique de défense » à la contribution du ministère de la défense au paiement de l'astreinte « Poisson sous taille » infligée à la France par la Cour de justice des communautés européennes (254 627 €) ; - par des aménagements de crédits au sein du programme et au sein du BOP « Études » relevant de la DGA ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 -par la contribution du programme à hauteur de 31,27 M€ au financement par décret d’avance du surcoût des opérations extérieures avec remboursement partiel de 23 M€ en LFR. Le détail de ces aménagements figure par sous-action dans les paragraphes suivants. En ce qui concerne le soutien et autres études (sous-action 44) : l’exécution de la gestion 2006 s’est déroulée conformément aux contrats d’objectifs et de moyens pour les cinq opérateurs de l’État ; quelques aménagements ont été faits sur les autres lignes budgétaires relevant de cette sous action pour tenir compte des priorités et urgences de gestion (cf. paragraphe sous-action 44 ci-après).
 
@@ -1594,7 +1551,6 @@ En ce qui concerne les AE : L’engagement de 79 M€ est conforme à la directi
 - la défense anti-missile balistique. Le niveau d’engagement est en deçà des prévisions faites en construction du PLF 2006 sur les études « Espace » mais avec une gestion ayant permis de réaliser le plan d’engagement selon les attendus prévus. Cela a permis de dégager des AE au profit des besoins urgents par ailleurs : il a été procédé à un redéploiement de 14,4 M€ vers la sous-action 42 « Études amont nucléaire ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 51 -->
 
 En ce qui concerne les CP : La bonne progression d’exécution de la feuille de route des capacités technologiques en spatial, notamment dans le domaine de l’hyperspectral, se traduit par une avance dans la consommation des CP par rapport à ce qui avait été prévu en construction du PLF 2006. L’écart constaté entre la consommation et la LFI résulte des éléments suivants :
 
@@ -1632,7 +1588,6 @@ En ce qui concerne les AE : L’engagement de 61,96 M€  est conforme à la dir
 - annulation au titre du financement interministériel par décret d’avance des mesures contre la grippe aviaire et le chikungunya (- 0,1 M€),
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - contribution de la sous-action à hauteur de 16,8 M€ au financement par décret d’avance du surcoût des opérations extérieures avec remboursement en LFR (AE affectées mais non engagées en période complémentaire), - redéploiement en cours de gestion (+ 31,35 M€) provenant de la sous-action 41 « Études Amont Espace » (+14,4 M€) et de la sous-action 43 (+ 16,95 M€). En ce qui concerne les CP : La consommation de CP s’est avérée en deçà de la prévision de construction PLF 2006, ce qui a permis d’effectuer des redéploiements entre les sous-actions, notamment vers la sous-action 41 « Espace ». L’écart constaté entre l’exécution et la LFI résulte des éléments suivants :
 
@@ -1674,7 +1629,6 @@ En ce qui concerne les AE : L’engagement de 562,96 M€ est conforme à la dir
 - l’amélioration de la mise en réseaux des différents systèmes d’armes ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 53 -->
 
 - la conception des systèmes aériens de combat futur ;
 
@@ -1693,7 +1647,6 @@ Les crédits ouverts à la direction des systèmes de forces et des stratégies 
 - le soutien général de ses postes permanents à l’étranger (PPE). Ce budget couvre notamment les déplacements et transports ainsi que les autres dépenses de fonctionnement des PPE, les coûts résultant des charges communes d’ambassade, des prises à bail des loyers du personnel affecté à l’étranger et des fournitures en énergie ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - la coopération franco-américaine et les coopérations bilatérale et multilatérale au sein des instances de défense européennes ;
 
@@ -1727,7 +1680,6 @@ Les dépenses de fonctionnement de la D4S ont été inscrites, en 2006, dans le 
 - vers l’action 5, pour un montant de 760 000 € pour couvrir l’insuffisance de dotation en crédits de fonctionnement des services d’attachés d’armement. En fin 2006, il restait un reliquat de crédits non employés de 118 041 €. Ce reliquat a été annulé à l’ouverture de gestion 2007. SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (CATÉGORIE 32 HLPM)
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 55 -->
 
 <!-- tableau id=p055-t113 pages=55 -->
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
@@ -1773,7 +1725,6 @@ Les crédits versés en 2006 (au total 92 182 902 €) ont été conformes aux m
 (1) Office national d'études et de recherches aérospatiales (2) Écoles DGA, École Polytechnique, Institut Saint-Louis, subventions en faveur PME/PMI et autres Concernant les AE : L’exécution est conforme à la ressource LFI ; des aménagements ont cependant été faits au sein de cette sous-action pour tenir compte des urgences et priorités notamment pour les organismes d’études. La DGA a lancé par ailleurs des actions de soutien PME-PMI en particulier via le comité Richelieu et le Groupement des Industries Concernées par les matériels d’Armement Terrestre (GICAT). L’exécution relative aux opérateurs de l’État (ONERA et les 5 écoles sous tutelle du ministère) est conforme aux attendus des contrats d’objectifs et de moyens. Quant à la subvention « Institut de Saint Louis », elle répond à l’engagement de la France vis-à-vis de l’Allemagne pour financer l’Institut en gestion 2006. Concernant les CP :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 L’écart de - 1 M€ constaté entre l’exécution et la LFI résulte des éléments suivants :
 
@@ -1827,7 +1778,6 @@ L’écart de - 1 M€ constaté entre l’exécution et la LFI résulte des él
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 57 -->
 
 Les crédits de fonctionnement de cette action, gérés par la DGA, couvrent à la fois les besoins de la direction du développement international en administration centrale (DDI/AC) et de ses services d’attachés d’armement (SAA) à l’étranger des pays hors OTAN. Ces crédits prennent en compte :
 
@@ -1867,7 +1817,6 @@ La DDI a été conduite à prendre des mesures d’économie, notamment pour ce 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1902,7 +1851,6 @@ Les dépenses de fonctionnement des postes permanents à l'étranger s'élèvent
 Elles représentent 2,47 M€, soit 52 % des dépenses de fonctionnement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 59 -->
 
 - Entretien du personnel et alimentation (formation et instruction ; habillement ; autres dépenses liées à l'entretien du personnel) : 0,02 M€.
 
@@ -1948,7 +1896,6 @@ Elles représentent 0,92 M€, soit 20 % des dépenses de fonctionnement.
 Les dépenses d'intervention de l'action 6 ont financé, d'une part, la part hors LPM de l'aide accordée au gouvernement de Djibouti en contrepartie de l'implantation des forces françaises sur son territoire (16,5 M€) et, d'autre part, la contribution française à l'organisation pour l'armement de l'Europe occidentale (OAEO), à hauteur de 0,2 M€. L'écart entre l'exécution et la LFI (0,6 M€) s'explique par un litige entre la France et Djibouti portant sur le règlement de taxes portuaires. Ce point n’ayant pas encore été tranché à ce stade, ce montant a été reporté à titre conservatoire en vue de permettre, le cas échéant, un paiement en 2007. En 2007, la subvention à l'OAEO, dédiée au fonctionnement de l'UEO, ne sera pas reconduite, l'entité ayant été dissoute en juin 2006 suite à la création de l'agence européenne de défense (AED). COÛTS SYNTHÉTIQUES
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p060-t263 pages=60 -->
 - **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
@@ -1960,7 +1907,6 @@ Les dépenses d'intervention de l'action 6 ont financé, d'une part, la part hor
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 61 -->
 
 # OPÉRATEURS
 
@@ -2004,14 +1950,12 @@ Les dépenses d'intervention de l'action 6 ont financé, d'une part, la part hor
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP. L'écart entre les prévisions et la réalisation des effectifs provient pour l'essentiel des 5 écoles qui n'ont pas pu recruter à hauteur de leurs besoins, essentiellement en enseignants-chercheurs.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2006 -->
 
 ### ANALYSE DES RÉSULTATS
 
 En construction budgétaire, plusieurs organismes (FPRS, …) ne relevant pas de la catégorie des opérateurs de l'État ont été intégrés par erreur comme tels au sein du programme 144 « Environnement et prospective de la politique de défense » celui-ci. Cette situation a été régularisée au PLF 2007. Pour mémoire, les crédits versés à ces organismes s'établissaient en 2006 à 25,2 M€. Les subventions pour charges de service public versées aux écoles de la DGA et à l'ONERA, seuls opérateurs du programme d’État, l'ont été conformément aux contrats d'objectifs et de moyens.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 63 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2090,7 +2034,6 @@ RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p064-t147 pages=64 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2129,7 +2072,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 L’écart avec la prévision 2006 est de - 86,5 M€. 85% de cet écart s’expliquent par une diminution nette des ressources du programme de 73 M€ intervenue dans le courant de la gestion 2006.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 65 -->
 
 <!-- tableau id=p065-t143 pages=65 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -2160,7 +2102,6 @@ Le programme « Environnement et prospective de la politique de défense » reç
 L'écart avec la prévision 2006 après ventilation externe est de - 73,3 M€ par rapport à un niveau d'exécution constaté de 1,7 Mds€. Cet écart, peu significatif, s’explique essentiellement par une diminution nette des ressources du programme de 73 M€ intervenue dans le courant de la gestion 2006. Globalement, le programme « Environnement et prospective de la politique de défense » reçoit des déversements représentant 8,6 % du total de ses dépenses après ventilation des fonctions de soutien du ministère.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2186,7 +2127,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Pour cette première échéance des rapports annuels de performance, l’exercice de calcul des coûts complets des actions de politique publique n’a pu être mené à bien.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 Préparation et emploi des forces Programme n° 178 69 -->
 
 ### PROGRAMME 178
 
@@ -2205,7 +2145,6 @@ Pour cette première échéance des rapports annuels de performance, l’exercic
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2222,7 +2161,6 @@ Pour cette première échéance des rapports annuels de performance, l’exercic
 La posture de dissuasion a été maintenue tout au long de l’année. Opérations extérieures : maîtrise des surcoûts. En dépit d’une politique volontariste de réduction des déploiements partout où les conditions le permettent, l’année 2006 a été marquée par la persistance d’un haut niveau d’engagement opérationnel sur certains théâtres, notamment la Côte d’Ivoire et l’Afghanistan, et le lancement de deux opérations majeures, en République démocratique du Congo et au Liban. Les effectifs engagés ont crû d’environ 7%, avec une moyenne de 12 385 hommes/jour en 2006 contre 11 233 en 2005. Le partage de l’effort avec d’autres nations partout où cela était possible, a permis d’alléger cette charge. C’est ainsi que, sur un total de 30 opérations, 11 sont réalisées dans le cadre de l’ONU, 7 dans le cadre de l’UE, 2 dans le cadre de l’OTAN et 3 en coalition, pour 7 dans un cadre purement national. En dépit de la forte augmentation de certains coûts, transport stratégique par exemple, le coût des opérations extérieures (OPEX) a été maîtrisé. La prise en compte de ces surcoûts OPEX dans la loi de finances initiale, bien qu’encore incomplète, est un facteur clef de la gestion. Ce mouvement doit se poursuivre, à la fois dans un esprit de meilleure compréhension du budget et pour garantir l’efficacité de notre outil militaire.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 178 Préparation et emploi des forces 71 -->
 
 Missions intérieures : intensification de l’effort, dans un cadre de plus en plus interministériel. En parallèle des missions permanentes qui concourent directement à la sécurité de nos concitoyens, surveillance des approches maritimes et aériennes par exemple, la vigilance en matière de sécurité intérieure a été maintenue à un niveau élevé tout au long de l’année 2006, se traduisant par un déploiement moyen de 1 110 militaires par jour, supérieur de 20 % à celui de 2005. Si les missions, liées à un événement politique ou commémoratif ont baissé, celles relatives au service public en coopération interministérielle se sont renforcées, qu’elles aient été conjoncturelles – traitement du Chikungunya à la Réunion –  où qu’elles soient plus durables, comme la lutte contre les trafics ou l’immigration clandestine en Guyane et à Mayotte. Ces missions ont représenté un déploiement moyen de 429 hommes/jour.
 
@@ -2241,7 +2179,6 @@ Tensions sur les effectifs : Le programme termine l’année avec un effectif in
 -une gestion prudente pour cette première année en régime LOLF ; - l’absence de système de remontée d’informations fiable, qui a nui à la construction et au suivi des effectifs tout au long de l’année ; - le financement sous enveloppe de masse salariale des mesures décidées postérieurement au projet de loi de finances par le ministère de la fonction publique. Un problème émergent de fidélisation des militaires du rang : Cette difficulté, encore marginale mais qui pourrait s’accroître à l’image des phénomènes observés dans les armées professionnalisées anglo-saxonnes, concerne surtout les engagés volontaires de l’armée de terre. Redéploiements nécessaires vers le poste « carburants opérationnels » : Le budget carburant de 2006 a été construit sur la base d’un m3 de carburéacteur à 400 €, correspondant à 72% du prix moyen finalement constaté. Ce surcoût a fortement contraint l’activité de préparation opérationnelle au cours du deuxième semestre, celle-ci ne pouvant être programmée qu’au fur et à mesure de la disponibilité des crédits supplémentaires dégagés sous enveloppe du programme. Une disponibilité technique des matériels stagnante ; des coûts difficiles à maîtriser sous la pression de facteurs exogènes.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 Le rétablissement d’une disponibilité technique opérationnelle (DTO) en adéquation avec le niveau d’activité des forces était pour 2006 une priorité ministérielle. Cet objectif n’est pas totalement atteint, notamment dans le domaine aéronautique où il se traduit par un impact négatif sur l’entraînement. Le rétablissement de l’équilibre financier du MCO a été poursuivi par des économies à hauteur de 73 M€, notamment du fait des mesures suivantes :
 
@@ -2262,7 +2199,6 @@ Le rétablissement d’une disponibilité technique opérationnelle (DTO) en ad�
 - INDICATEUR 4.1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection - INDICATEUR 4.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer - INDICATEUR 4.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 178 Préparation et emploi des forces 73 -->
 
 ### OBJECTIF 5 : Pourvoir aux besoins des forces en personnel qualifié et motivé au moindre coût
 
@@ -2283,7 +2219,6 @@ OPINT)
 - INDICATEUR 8.1 : Taux de satisfaction global du soutien pétrolier - INDICATEUR 8.2 : Taux de disponibilité des réseaux et systèmes d’information (non-interruption de service)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2351,7 +2286,6 @@ OPINT)
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 75 -->
 
 <!-- tableau id=p075-t579 pages=75 -->
 |  | Titre 2 | Autres titres | Total |
@@ -2362,7 +2296,6 @@ OPINT)
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p076-t254 pages=76-77 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -2426,7 +2359,6 @@ OPINT)
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 77 -->
 
 <!-- tableau id=p077-t579 pages=77 -->
 |  | Titre 2 | Autres titres | Total |
@@ -2437,7 +2369,6 @@ OPINT)
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2503,10 +2434,8 @@ OPINT)
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 79 -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p080-t254 pages=80-81 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -2570,10 +2499,8 @@ OPINT)
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 81 -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2595,7 +2522,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 83 -->
 
 <!-- tableau id=p083-t237 pages=83 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2633,7 +2559,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2686,7 +2611,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 85 -->
 
 <!-- tableau id=p085-t209 pages=85-86 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -2745,7 +2669,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p086-t233 pages=86 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2756,7 +2679,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 87 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2778,7 +2700,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Préparation et emploi des forces Programme n° 178 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2814,7 +2735,6 @@ Action n°06 (1,59%)
 Action n°07 (0,00%)
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 178 Préparation et emploi des forces 89 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2837,7 +2757,6 @@ Ce programme recouvre l'ensemble des ressources nécessaires à la préparation,
 Le chef d'état-major des armées (CEMA) est garant de l'emploi opérationnel des armées. En tant que responsable du programme, il l’est aussi de la cohérence dans le choix et la constitution des capacités opérationnelles. L'organisation choisie en entité armée (armée de terre, marine, armée de l'air) et en direction centrale (service de santé des armées, service des essences des armées, direction interarmées des réseaux d'infrastructure et des systèmes d'information de la défense, direction du renseignement militaire) s'appuie sur des processus d'ores et déjà opérants, et donne au CEMA la garantie que les chaînes de commandement de chaque armée et direction, sous la responsabilité des chefs d'état-major ou des directeurs, agiront de façon homogène et cohérente afin de satisfaire les contrats opérationnels qui leur sont fixés. Le programme comporte sept actions. Trois d'entre elles (action 2 « Préparation des forces terrestres », action 3 « Préparation des forces navales » et action 4 « Préparation des forces aériennes ») correspondent aux forces terrestres, navales et aériennes qu'elles dimensionnent par leurs effectifs et par leurs crédits. Deux autres actions concernent plus particulièrement l'emploi des forces (action 1 « Planification  des moyens et conduite des opérations »), ainsi que la logistique interarmées (action 5 « Logistique interarmées »). Enfin, les deux dernières actions, dépourvues d'effectifs, ont vocation à isoler les surcoûts des opérations extérieures (action 6 « Surcoûts liés aux opérations extérieures ») ou intérieures (action 7 « Surcoûts liés aux opérations intérieures sept »).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Préparation et emploi des forces Programme n° 178 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 La finalité de l’action 1 « Planification des moyens et conduite des opérations » est de planifier les moyens concourant à l’emploi des forces et de conduire les opérations militaires. Pour conserver son autonomie de décision et d’action, la France doit disposer de capacités propres d’appréciation de situation, de commandement et de conduite d’opérations. La conduite des opérations militaires, tant à l’extérieur de nos frontières que sur le territoire national, requiert des structures permanentes de commandement interarmées pouvant être utilisées dans un cadre interalliés. La finalité de l’action 2 « Préparation des forces terrestres » est de maintenir et de renforcer l’aptitude de la composante terrestre à assurer dans un cadre interarmées les missions qui lui sont confiées :
 
@@ -2848,7 +2767,6 @@ La finalité de l’action 1 « Planification des moyens et conduite des opérat
 -à la tenue de la posture de dissuasion nucléaire ; - à la sécurité et à la défense de l'espace national, européen et méditerranéen ; - aux actions en faveur de la paix et du respect du droit international ; - aux missions de service public. La finalité de l’action 5 « Logistique interarmées » est d’assurer le soutien opérationnel interarmées que requiert l’emploi des forces en opérations. Pour cela, en plus des soutiens majeurs relatifs aux domaines de la santé et pétrolier assurés au sein de deux services interarmées, cette action regroupe des organismes de moindre ampleur subordonnés au chef d’état-major des armées (poste interarmées, base de transit interarmées, bureau géographique interarmées…). La finalité de l’action 6 « Surcoûts liés aux opérations extérieures » est d’identifier les surcoûts générés par les opérations extérieures et ainsi d’assurer leur budgétisation. Les forces françaises participent à de nombreuses opérations extérieures (Bosnie, Kosovo, Afghanistan, Côte d’Ivoire, Liban,…), celles-ci découlant d’une décision prise par le pouvoir politique d’envoyer des troupes, sans notion de durée prévisible, hors du territoire national. La finalité de l’action « Surcoûts liés aux opérations intérieures » est d’identifier et de budgéter les surcoûts générés par ces opérations qui consistent à déployer un dispositif de circonstance dans le cadre de missions de sécurité générale, de sécurité civile et d’aide au service public. Les forces armées participent naturellement à certaines missions de sécurité intérieure et de service public.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 178 Préparation et emploi des forces 91 -->
 
 ### Pilotage du programme
 
@@ -2871,7 +2789,6 @@ ACTION n° 06 : Surcoûts liés aux opérations extérieures
 ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2904,7 +2821,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des donn
 Il s'agit de satisfaire, dans une dimension politique et stratégique, aux obligations prises par la France dans le cadre de l'Union européenne et de l'OTAN. Cet objectif et les indicateurs associés sont amenés à évoluer compte tenu de leur atteinte envisagée en 2008.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 93 -->
 
 Indicateur 1.1: Niveau de certification selon les critères de l'Union Européenne d'un poste de commandement interalliés et interarmées, et capacités de ce dernier Sous-indicateur « Personnel de l’OHQ identifié » : la montée en puissance est quasi-conforme aux prévisions (un officier non identifié). Sous-indicateur « Personnel formé selon les critères de l’UE » : une conjoncture favorable a permis d’envoyer plus de personnel que prévu dans les stages qualifiant, ce qui explique l’atteinte de la cible 2008 dès 2006. Sou-indicateur « Personnel formé – critères satisfaits » : les critères de certification définis par l’Union Européenne s’appuient sur les résultats d’un groupe de travail dans lequel la France a pu faire accepter une bonne correspondance entre les critères recherchés et la mise à niveau de ses équipements. Par définition, ce sous-indicateur n’est pas renseigné cette année (norme non définie au moment de l’élaboration du PAP). Indicateur 1.2: Niveau de certification par l'OTAN des postes de commandements projetables (terre, air, mer) et capacités de ces derniers Les objectifs des armées pour 2006 sont atteints. Les certifications OTAN de la marine et de l’armée de l’air sont acquises. En ce qui concerne l’armée de terre, l’exercice OTAN de 2006 a permis d’atteindre, conformément aux prévisions, la certification initiale (IEC). L’exercice programmé en mars 2007 donnera la possibilité à l’armée de terre d’obtenir sa pleine certification (FOC). Le maintien de la qualification devra être assuré dans la durée. Il est à noter que cette qualification OTAN vaut dans un cadre d’emploi UE ou ONU. OBJECTIF n° 2 : Tenir la posture de dissuasion nucléaire
 
@@ -2925,7 +2841,6 @@ La mission de dissuasion nucléaire est défensive et a pour vocation de protég
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Sources des données : État-major de l'armée de terre Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur précis et fiable L'indicateur est relatif à la capacité de réaction à temps basé sur les scénarios du livre blanc et les contrats opérationnels associés qui prévoient des engagements sur un maximum de 4  théâtres alors que les projections extérieures actuelles de l'armée de Terre se font sur une dizaine de « petits » théâtres, dans des conditions de constitution des unités et d'emploi assez éloignées des références précitées.
 
@@ -2955,7 +2870,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des donn
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des données : État-major de l'armée de l'air Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur précis et fiable dans le cadre de la disponibilité des moyens aériens et des équipages nécessaires à leur mise en œuvre. La valeur cible pour le transport sera définie à 40% pour 2007. Celle-ci sera relevée à l'arrivée des A400M.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 95 -->
 
 <!-- tableau id=p095-t166 pages=95 -->
 - **Titre** : INDICATEUR 3.4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
@@ -2975,7 +2889,6 @@ La projection des forces et l'action extérieure ont structuré la conception du
 - le contrat guerre des mines (inclus dans le libellé « Autres capacités d’intervention extérieure » avec les Atlantique 2 et les commandos) n'a pas été tenu pendant un mois de l’année, les deux bâtiments pouvant accueillir un état-major de guerre des mines (Loire et Thétis) ayant été placés en entretien simultanément.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 L’indisponibilité périodique pour entretien et réparation (IPER) programmée du porte-avion CDG et sa remise en condition, suspendent le contrat du GAN partiellement en 2007 et 2009 et complètement en 2008. Les contraintes conjoncturelles de MCO des SNA (changements de cœur) sont susceptibles d’impacter les contrats opérationnels en 2008. Indicateur 3.3 : Niveau de réalisation par l'armée de l'air de son contrat opérationnel en matière d'intervention extérieure Les objectifs sont atteints, à l’exception de celui concernant le transport, en léger retrait sur les prévisions. Il faut cependant noter que suite à la mise en service du premier airbus A340 et à la mise en œuvre d'une gestion de fin de vie optimisée de la flotte des C160 Transall, la progression des résultats a été significative par rapport à 2005. Cette tendance se confirmera en 2007 avec la mise en service d’un second airbus A340. Au-delà, l’atteinte de la cible ne peut se concevoir que dans la double perspective de la mise en service de l’A400M et du MRTT (multi-rôle transport tanker). Indicateur 3.4 : Niveau de réalisation par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels Les objectifs fixés pour l’année 2006 sont atteints. Le résultat de cet indicateur évolue de fait avec le contrat opérationnel fixé par l'état-major des armées. L’évolution vers la cible 2008 devrait se poursuivre sans difficulté. OBJECTIF n° 4 : Assurer la protection sur le territoire et dans les approches aéro-maritimes (du point de vue du citoyen)
 
@@ -3002,7 +2915,6 @@ Commentaires techniques : Indicateur PLF2006 modifié en 2007 Le sous-indicateur
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 97 -->
 
 Sources des données : État-major de la marine. Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur précis et fiable. L’indicateur de couverture des ZEE reste difficile à gérer du fait de son périmètre tant géographique (sommation de toutes les zones, ZEE « fictive » en Méditerranée) que physique (pas de prise en compte de la surveillance maritime aérienne, missions duales des bâtiments non spécifiquement dédiés à l’action de l’État en mer).
 
@@ -3019,7 +2931,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des donn
 La protection sur le territoire et dans les approches aéro-maritimes recouvre la participation des armées aux deux fonctions stratégiques de prévention et de protection. Elle intègre également la participation, permanente ou occasionnelle, des armées à des missions de sécurité intérieure et de service public. Indicateur 4.1 : Niveau de réalisation par l'armée de terre de son contrat opérationnel en matière de protection En 2006, l’armée de terre a satisfait toutes les demandes relatives à la protection du territoire et donc réalisé 100% de son contrat opérationnel dans ce domaine. La posture « Vigipirate » de niveau rouge explique la progression de 20% de ces effectifs entre 2005 et 2006. Indicateur 4.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d'action de l'État en mer Le niveau d’alerte des moyens aéro-maritimes a très légèrement diminué entre 2005 et 2006. Les quelques cas de rupture d'alerte ont concerné les moyens dont la reconfiguration est rendue difficile du fait des petits nombres et de l’isolement géographique (Hélicoptères Dauphin SP en Manche et à la Rochelle, avion Gardian dans le Pacifique). La baisse relative du contrat opérationnel (due aux hélicoptères) provient de la mauvaise disponibilité technique du site de Cherbourg - Maupertuis (74%) et de l'absence actuelle de redondance pour la flotte Dauphin SP (cycle de visites techniques chez l'industriel). La couverture des zones économiques exclusives (ZEE) françaises par les moyens navals a été largement supérieure à l’objectif fixé initialement; ce taux d’occupation est démonstratif de l’effort fait par les armées et la marine en particulier en matière de coopération interministérielle en matière de sûreté et de prévention des trafics. La progression entre 2005 et 2006 (toutes zones métropolitaines ou outre-mer confondues) est sensible. Cette tendance est observée dans toutes les composantes (moyens, zone de déploiement) en raison de la meilleure disponibilité des plates-formes, passée de 71 à 74%. L’arrivée des vedettes côtières de surveillance maritime (VCSM) en remplacement des anciennes vedettes de gendarmerie maritime vieillissantes en constitue ainsi une des raisons majeures en Atlantique et en Méditerranée. Indicateur 4.3 : Niveau de réalisation par l'armée de l'air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 L’objectif est atteint, le taux de 2,32% reste très faible. Néanmoins, une légère dégradation est perceptible au regard des résultats 2005. Elle s’explique par des problèmes de disponibilité des moyens de plateforme (pannes intermittentes radio ou radar) ainsi que par des difficultés d’obtention des autorisations de décollage d'urgence de l’avion militaire au regard des procédures d’intégration dans le trafic civil environnant. OBJECTIF n° 5 : Pourvoir aux besoins des forces en personnel qualifié et motivé au moindre coût (du point de vue du citoyen et du contribuable)
 
@@ -3045,7 +2956,6 @@ L’objectif est atteint, le taux de 2,32% reste très faible. Néanmoins, une l
 Commentaires techniques : Indicateur PLF 2006 modifié en 2007 Seuls les trois premiers sous-indicateurs relatifs au coût annuel de la reconversion par militaire ayant bénéficié d'une aide pour l'armée de terre, la marine et l'armée de l'air sont conservés en 2007. Les autres sous-indicateurs relatifs à la part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux y ayant droit sont abandonnés en 2007 car, à l’usage, ils ne mesuraient pas l’efficacité de la chaîne de reconversion mais faisaient le constat du nombre d’aides accordées. Sources des données : Armée de terre, marine et armée de l'air Précision et fiabilité de l'évaluation de la réalisation de 2006 : Le calcul du coût prend en compte les prestations et les rémunérations et charges sociales (RCS) des militaires en congés de reconversion. Pour l'armée de l'air, cet indicateur présente un biais en construction sur la notion de reclassement et de reconversion. Lors de l'élaboration du PAP 2006, aucune prévision n'avait pu être établie sur le sous-indicateur « Coût annuel de reconversion par militaire ayant bénéficié d'une aide : armée de l'air". A l'occasion du PAP 2007, la donnée « Réalisation 2005 » de ce sous-indicateur a été calculée avec des données établies sur un périmètre plus large que les autres armées. Les données chiffrées « Réalisation 2006 » présentées dans le RAP 2006 ont été calculées sur un périmètre cohérent avec celui utilisé par les autres armées.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 99 -->
 
 <!-- tableau id=p099-t183 pages=99 -->
 - **Titre** : INDICATEUR 5.2 : Coût annuel de recrutement par personnel ayant été recruté
@@ -3081,7 +2991,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007. Sources des don
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des données : Armées et services Précision et fiabilité de l'évaluation de la réalisation de 2006 : Cet indicateur est fiable et précis mais les facteurs exogènes qui influent sur la fidélisation du personnel militaire (croissance économique notamment) doivent être pris en compte dans l’appréciation des variations de cet indicateur. La marine et l'armée de l'air estiment que ce ratio ne traduit qu'imparfaitement la fidélisation des personnels ciblés car il est construit à partir du taux de renouvellement du premier contrat et ne permet pas de mesurer l’efficacité des dispositifs destinés à fidéliser certaines catégories de personnels. En conséquence, la marine expérimente un nouvel indicateur qui permette de mesurer le taux de fidélisation des populations sensibles incluant les marins titulaires d'un certificat ou d'une mention éligible aux primes du fonds de consolidation de la professionnalisation (FCP). ANALYSE DES RÉSULTATS
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Près de 70 % des effectifs du ministère sont au sein du programme « Préparation et emploi des forces » et les composantes recrutement, formation, gestion et reconversion de la fonction ressources humaines du personnel militaire y sont assurées. L’objectif est d’améliorer la performance des chaînes ressources humaines du programme et de vérifier que les efforts entrepris pour cela n'altèrent pas la capacité opérationnelle. Il s’agit en particulier d’améliorer l’efficience du processus de recrutement et de reconversion, de les adapter aux besoins, mais aussi de développer les opportunités de mutualisation de la formation, de rationalisation des structures des ressources humaines, etc. Indicateur 5.1 : Effort de reconversion Le coût annuel de la reconversion par militaire aidé en 2006 est inférieur de 11% ( - 29% pour l'armée de terre, - 14% pour la marine, + 9% pour l'armée de l'air) par rapport à la prévision 2006 et en hausse de 8% par rapport à 2005. Ce résultat s'explique :
 
@@ -3092,7 +3001,6 @@ Près de 70 % des effectifs du ministère sont au sein du programme « Préparat
 - pour l'armée de l'air, le volume des personnels aidés représente 67% de la population ayant quitté l'armée de l'air en 2006. Le coût devrait encore diminuer dans les années à venir grâce aux mesures prises dans le cadre de la prévention du chômage (mesures spécifiques d'orientation et d'aide à la recherche d'emploi pour les militaires de moins de 4 ans de service) et grâce à une prise en charge personnalisée des officiers supérieurs. La part des officiers, sous-officiers, militaires du rang ayant bénéficié d’une aide à la reconversion en 2006 parmi ceux y ayant droit a subi une hausse de 15% par rapport à 2005 (armée de terre et marine). Cette tendance à la hausse s’explique par les actions de sensibilisation de la chaîne, l’augmentation du volume des aides accordées, notamment pour les militaires du rang (variation 2006 par rapport à 2005 : 46% pour terre et marine). Indicateur 5. 2 : Coût annuel de recrutement par personnel ayant été recruté Pour les trois armées, on enregistre une baisse du coût annuel de recrutement par rapport au coût prévisionnel. Dans l'armée de terre, le coût du recrutement réalisé en 2006 est inférieur aux prévisions en raison du coût moindre des RCS des personnels de la chaîne « recrutement », d'une baisse substantielle des coûts de fonctionnement et de l’infrastructure (centres de sélection et d’orientation dont des bâtiments ont été repris par le service d’infrastructure de la défense) et d'un nombre de primes de premier engagement et de primes d’attractivité moins important que prévu du fait du taux de dénonciation élevé durant la période probatoire. Dans la marine, le coût total du recrutement ainsi que le coût par recruté diminuent sous l'effet de l’effort de sélection initiale des dossiers et de la diminution du nombre de primes d’engagement versées. Dans l'armée de l'air, la baisse du coût de recrutement en 2006 s'explique pour l'essentiel, par un nombre supérieur de personnel recruté par rapport à l'objectif initial. L'armée de l'air ne rencontre globalement pas de difficultés pour recruter les effectifs dont elle a besoin, excepté pour certaines spécialités de sous-officiers à dominante scientifique. Dans le SSA, l'année 2006 se caractérise par un coût de recrutement supérieur aux prévisions qui s’explique par la mise à jour des coûts standards et un recrutement légèrement inférieur aux objectifs.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 101 -->
 
 Indicateur 5.3 : Taux de fidélisation du personnel militaire Les résultats sont globalement conformes aux objectifs; le service des essences des armées (SEA) et, dans une moindre mesure, l’armée de terre, ont rencontrés quelques difficultés, qu’ils prévoient de pallier. Dans l'armée de terre, le taux de fidélisation est légèrement inférieur à l'objectif retenu dans le PAP (93,8%) sous l'effet de l'accroissement du taux d'attrition en début de parcours professionnel pour les engagés volontaires de l'armée de terre (EVAT). Un groupe de travail a été créé en décembre 2006 afin de dégager les mesures qui permettront de remédier à cette situation et dont les premiers effets sont attendus dès 2007. Dans la marine, la fidélisation des brevetés supérieurs et de maîtrise demeure la priorité. OBJECTIF n° 6 : Atteindre les objectifs de préparation et d’activité opérationnelles (du point de vue du citoyen et du contribuable)
 
@@ -3168,7 +3076,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des donn
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Sources des données : État-major des trois armées, armées et services. Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur moyennement précis et fiable (complexité des clés de répartition). ANALYSE DES RÉSULTATS
 
@@ -3181,7 +3088,6 @@ Les objectifs de préparation opérationnelle ont étés fixés par la loi de pr
 - l'annulation de deux exercices et la reconfiguration d'un troisième suite au déclenchement de l'opération en République Démocratique du Congo. Terre : l’armée de terre a réalisé 96 jours d’activités, conformément aux prévisions. L’activité avec matériels organiques (40 jours par homme) est légèrement en retrait. L'augmentation du nombre d’heures de vol par pilote de l'aviation légère de l’armée de terre (ALAT) correspond à une réduction des effectifs des pilotes qui s'explique par la difficulté à fidéliser cette population sur des parcs vieillissants à disponibilité technique opérationnelle dégradée. Marine : En ce qui concerne la flotte : le résultat atteint en 2006 est légèrement supérieur aux prévisions. Les besoins en OPEX (OEF, Baliste, Corymbe) se traduisent cependant par un déséquilibre de l’activité entre les composantes frégate et amphibie, très sollicitées, et les bâtiments de soutien et auxiliaires qui ne parviennent pas à effectuer un nombre de jours de mer satisfaisant. En ce qui concerne l’aéronautique navale : l’insuffisante disponibilité technique a obéré l’entraînement de la chasse (différentiel de 7 %) et dans une moindre mesure des pilotes d’hélicoptère (différentiel de 1 %). Air : L’armée de l'air a réalisé en 2006 un total de 235 800 heures de vol, chiffre en augmentation de 5,7% par rapport à l'année 2005. La part de l’activité en OPEX a augmenté de 29,7% par rapport à 2005. Cette évolution est jugée positive et permet de se rapprocher des valeurs cibles. Toutes les marges d'action identifiées ont été utilisées, pour générer des heures de vol, notamment au travers des budgets de MCO et de carburant. Malgré le caractère positif de cette évolution, les objectifs individuels d'activité n'ont pas tous été atteints. Les heures de vol des pilotes de transport, notamment, restent en deçà du niveau souhaitable. La même démarche sera reconduite en 2007 et 2008. Indicateur 6.2 : Part des crédits de fonctionnement contribuant à la préparation opérationnelle (hors OPEX et OPINT) La cible de 50% des crédits de fonctionnement contribuant directement aux activités opérationnelles n’a pas été atteinte, cette année seuls 46,43% des crédits de fonctionnement ont pu être consacrés aux activités opérationnelles des unités. Les restructurations et mutualisations à l'étude devraient permettre d'améliorer les résultats dans ce domaine.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 103 -->
 
 ### OBJECTIF n° 7 : Améliorer le taux de disponibilité technique (du point de vue du citoyen et du contribuable)
 
@@ -3212,7 +3118,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des donn
 La restauration du niveau de disponibilité des équipements constitue l’un des enjeux prioritaires du ministère, traduit dans la loi de programmation militaire 2003 – 2008. Les deux indicateurs la mesurant sont atteints et complémentaires. Le premier donne le niveau de disponibilité atteint tandis que le second apporte un éclairage sur le coût de la fonction maintien en condition opérationnelle. Indicateur 7.1 : Taux global de disponibilité technique par armée Le taux global de disponibilité technique montre une stagnation par rapport à 2005 et des résultats en deçà des prévisions. Les problématiques très différentes d’entretien des matériels conduisent à procéder à une analyse sectorielle. L'augmentation régulière depuis 5 ans des crédits dédiés à l'entretien programmé des matériels  (EPM) a permis de conserver une disponibilité technique opérationnelle (DTO) en OPEX optimale, mais pas de contrer la hausse sensible du coût MCO global due à la fois au vieillissement des matériels, à l'augmentation des prestations industrielles et à la mise en place de nouveaux matériels dont la maintenance s'avère plus chère que celle des précédents. Matériels terrestres : Les résultats obtenus sont légèrement en deçà des objectifs fixés et en très légère régression par rapport à 2005. Cette situation s’explique notamment par les facteurs ci-après :
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 - la forte contrainte que fait peser sur la maintenance en métropole, l'effort consenti au profit des matériels déployés en OPEX en légère augmentation suite à notre engagement plus marqué au Liban ;
 
@@ -3237,7 +3142,6 @@ La restauration du niveau de disponibilité des équipements constitue l’un de
 - meilleur respect des délais (retards divisés par 2,5 depuis 2004).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 105 -->
 
 L’objectif de 75% en 2008 sera recherché, en même temps que la réduction des coûts du MCO, en explorant les voies suivantes :
 
@@ -3267,14 +3171,12 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des donn
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des données : Direction interarmées des réseaux d'infrastructure et des systèmes d'information de la défense Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur précis mais peu fiable (critère de données traitées manuellement) La direction interarmées des réseaux d’infrastructure et des systèmes d’information (DIRISI) déploiera en 2007 l’outil APSI/GI qui permettra le traitement automatique des données et donnera une plus grande fiabilité de l’indicateur. Les interruptions de liaison dues à des maintenances programmées ne sont pas prises en compte dans le calcul de l’indicateur ainsi que le fonctionnement des stations de théâtre des liaisons satellites SYRACUSE et de la composante sol ARISTOTE, hors périmètre de responsabilité de la DIRISI.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### ANALYSE DES RÉSULTATS
 
 De la qualité du soutien des forces dépend en grande partie l’efficacité opérationnelle. Cet objectif de qualité de service englobe l’ensemble des services et organismes chargés de la logistique interarmées mais les indicateurs retenus se réfèrent à deux des principaux services : le service des essences des armées (SEA) et la direction interarmées des réseaux e d’infrastructures et systèmes d’nformations (DIRISI). Indicateur 8.1: Taux de satisfaction global du soutien pétrolier Les résultats sont supérieurs aux objectifs fixés et en progression par rapport à 2005. Ils sont le fruit de l’organisation modulaire du SEA et de la polyvalence de son personnel, qui permet de répondre avec souplesse aux besoins spécifiques de chaque opération à partir de détachements de circonstance, créés à la demande en fonction des réalités du terrain. Les résultats des enquêtes complémentaires traduisent également l’adaptation globale des prestations à l’attente des clients, la qualité des relations entretenues entre les forces et le SEA et la fiabilité des données internes SEA. Indicateur 8.2 : Taux de disponibilité des réseaux et systèmes d'information (non- interruption de service) Le taux de disponibilité des réseaux et systèmes d’information présente un écart de -5,71% par rapport à l’objectif cible. Il est essentiellement dû au faible taux de disponibilité du système d’information SICA dont l’origine est un retard administratif dans le paiement de factures sur les liens internationaux.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 107 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3342,7 +3244,6 @@ De la qualité du soutien des forces dépend en grande partie l’efficacité op
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p108-t692 pages=108 -->
 - **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
@@ -3355,7 +3256,6 @@ De la qualité du soutien des forces dépend en grande partie l’efficacité op
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 109 -->
 
 <!-- tableau id=p109-t157 pages=109-110 -->
 - **Titre** : CONSOMMATION
@@ -3420,7 +3320,6 @@ De la qualité du soutien des forces dépend en grande partie l’efficacité op
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p110-t608 pages=110 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -3439,7 +3338,6 @@ De la qualité du soutien des forces dépend en grande partie l’efficacité op
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 111 -->
 
 <!-- tableau id=p111-t124 pages=111 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -3482,7 +3380,6 @@ L'écart entre les données du SIRH et INDIA-ODE pour les personnels militaires,
 L'écart entre les données du SIRH et INDIA-ODE pour les personnels civils, soit 1 833 ETPT, résulte des modalités techniques de décompte différenciées entre les deux systèmes, notamment en ce qui concerne les populations non indicées (agents publics Berkani, personnels recrutés locaux) et contractuelles.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les données sur les flux d’entrées-sorties et sur les coûts moyens par catégorie d'emplois présentées ci-après ont été élaborées sur la base des données su SIRH du ministère de la défense. Pour le programme 178 « Préparation et emploi des forces », la dépense constatée est supérieure de 434,4 M€ à la prévision de dépense de la LFI. Cet écart s'explique par :
 
@@ -3526,7 +3423,6 @@ Les données sur les flux d’entrées-sorties et sur les coûts moyens par cat�
 (1) Les effectifs exprimés en EMR annuel (valeur au 31/12/06) comprennent l'ensemble des effectifs du ministère de la défense y compris les effectifs qui ne sont pas financés sur le titre 2 (SMA, Berkani…), soit 4 037 personnels. Le programme 178 « Préparation et emploi des forces » représente plus des deux-tiers des ressources humaines du ministère. Il est majoritairement composé de personnels militaires : 238 951 ETPT soit 82 % des effectifs du programme.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 113 -->
 
 S'agissant du personnel militaire, la répartition par catégorie fait apparaître des ratios d’encadrement plus élevés dans les actions 1 et 5 liés à la nature des missions confiées à ces deux actions. Elles font notamment appel, pour l’action 1, à des compétences permettant l’appréciation de situation, le commandement et la conduite des opérations, et pour l’action 5 à des compétences professionnelles de haute expertise au sein du service de santé des armées et du service des essences des armées. S'agissant du personnel civil (51 480 ETPT), soit 18 % des effectifs, il est présent dans l‘ensemble des actions, et tout particulièrement dans les actions 5 et 1. Dans cette dernière action, leur participation aux actions de préparation des forces terrestres et navales est d’un niveau comparable en volume, mais d’un niveau moindre pour la préparation des forces aériennes. Les catégories d’emploi des personnels militaires et des personnels civils du programme correspondent aux fonctions génériques du référentiel ministériel des emplois. Les 31 195 officiers  – 13% des militaires du P 178 – et 2 456 personnels civils de catégorie A – 5 % des civils du P 178 – sont employés sur trois niveaux de fonctions : encadrement intermédiaire et expertise ; conception, direction et expertise de haut niveau ; haute direction et haut conseil. Les 111 217 sous-officiers – 46 % des militaires du P 178 – et 6 587 personnels civils de catégorie B – 13 % des civils du P 178 – remplissent les fonctions d’encadrement de proximité et de mise en œuvre. Les 92 302 militaires du rang – 39 % des militaires du P 178 – et les 19 145 personnels de catégorie C – 37 % des civils du P 178 – ainsi que les 23 292 ouvriers d’état – 45 % des effectifs civils du 178 –  sont chargés des fonctions d’exécution et d’encadrement élémentaire.
 
@@ -3545,7 +3441,6 @@ Par rapport à ces prévisions, les sorties civiles et militaires du programme 1
 Par rapport à ces prévisions, les entrées civiles et militaires du programme 178 « Préparation et emploi des forces » sont évaluées pour l'année 2006 à 24 764 (en physique), correspondant à 12 577 ETPT. Ils se répartissent en physique entre 22 741 militaires (soit 11 682 ETPT) et 2 023 civils (soit 895 ETPT). Le solde des entrées s'élève à – 353 pour les civils et – 211 pour les militaires.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Pour le personnel militaire, le déficit constaté est inégalement réparti entre actions. On constate un taux d'attrition anormalement élevé pour les militaires du rang du service des essences des armées et un statut militaire pour l'instant peu attractif pour les aumôniers (service de santé des armées). Le recrutement des militaires techniciens Air (catégorie des militaires du rang) n'a pas été réalisé à hauteur des prévisions, notamment en raison d'un nombre de candidatures limité au cours du premier semestre, reportant les recrutements au second semestre, et induisant ainsi une baisse des ETPT dans cette catégorie de grade. De manière générale, les fonctions de recrutement de personnel militaire ont été fortement sollicitées, dans un contexte de concurrence accrue entre employeurs sur le marché de l’emploi. Les ratios de sélection des officiers et des sous-officiers ont été maintenus mais sont en baisse pour les militaires du rang. La tension sur le recrutement et la fidélisation du personnel militaire s’est donc confirmée en 2006. Pour le personnel civil, le solde en retrait par rapport aux prévisions du programme 178 «  Préparation et emploi des forces » s'explique notamment par le report en 2007 de recrutements prévus en 2006. Certaines actions sont excédentaires, notamment l’action 3 (préparation des forces navales), qui bénéficie en raison de l'attractivité de ses implantations, d'un fort taux de mobilité entrante. Les écarts constatés par rapport aux prévisions s'expliquent enfin par une gestion prudente face aux incertitudes liées à la première année de fonctionnement en régime LOLF. Le solde des entrées-sorties s’établit donc comme suit en 2006 :
 
@@ -3583,7 +3478,6 @@ Pour le personnel militaire, le déficit constaté est inégalement réparti ent
 Les effectifs réalisés dans le tableau ci-dessus sont exprimés en EMR annuel sur la base des données de la consommation 2006 du programme (valeur au 31/12/06) reprenant les données du SIRH du ministère de la défense pour les civils et les données INDIA-ODE pour les militaires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 115 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -3612,7 +3506,6 @@ Les outils de restitution des dépenses salariales ne permettent pas d'identifie
 -le plan d'amélioration de la condition militaire (PACM) pour un montant total de 25,958 M€ (revalorisation de l'indemnité pour charges militaires) - le fonds de consolidation de la professionnalisation (FCP) pour un montant total de 13,629 M€, - la loi d'orientation et de programmation pour la sécurité intérieure (LOPSI) pour un montant de 18,407 M€, soit un montant global de 57,995 M€. Les crédits inscrits en LFI relatifs au PACM et à la LOPSI ont été consommés en totalité en gestion. En ce qui concerne le FCP, 13,629 M€ ont été consommés en gestion (sur 22,570 M€ inscrits en LFI).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les mesures Défense associées au PAGRE (revalorisations indiciaires) et l'indemnité forfaitaire de congé (IFC) (qui concerne l'étranger) inscrites en LFI n'ont pas eu d'effet en 2006 : le décret relatif au PAGRE a été pris le 1er mars 2007 et celui concernant l'IFC a été pris le 20 décembre 2006.
 
@@ -3649,7 +3542,6 @@ Pour le programme 178 « Préparation et emploi des forces », ces dépenses con
 -les rémunérations liées aux opérations extérieures (312,5 M€) ; au delà de la provision inscrite en LFI 2006 (150M€), 187,8 M€ ont été ouverts à ce titre par décret d'avance, - le chômage (71,2 M€), - le personnel de réserve (64 M€ – croissance de l'activité de l'ordre de 10% par rapport à 2005 principalement au SSA, à l'armée de l'air et au SEA), - la non activité (54,2 M€).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 117 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -3714,7 +3606,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3759,7 +3650,6 @@ sur 2007
 Cette sous-action regroupe l’ensemble des unités dont la finalité est d’élaborer des concepts et des doctrines d'emploi des forces, ainsi que de coordonner et de piloter les actions amont concourant à l'emploi des forces dans un cadre interarmées ou international (interopérabilité, cohérence financière, etc.). On y retrouve également les organismes d'enseignement militaire supérieur (collège interarmées de défense, centre des hautes études militaires, etc.) et des unités dédiées au contrôle telles que l'IFODT (inspection des forces en opérations et de la défense du territoire). La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 119 -->
 
 ### DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM)
 
@@ -3799,7 +3689,6 @@ La dépense de 6,44 M€ correspond aux dépenses relatives à l’enseignement 
 - Frais de communication, documentation et relations publiques : 1,36 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - Achat, location et entretien des matériels : 0,5 M€. Dépenses spécifiques : 0,15 M€ sont consacrés aux études réalisées par les organismes dépendant de cette sous-action. Divers : 0,36 M€. SOUS-ACTION n° 11 : Renseignement d’intérêt militaire
 
@@ -3824,7 +3713,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 Si les dépenses initialement destinées au fonctionnement de la DRM ont été exécutées en quasi-totalité sur le titre 3 (7,55 M€, cf. tableau ci-dessus), 0,08 M€ de dépenses ont néanmoins été exécutées en titre 5 alors que les crédits correspondant étaient initialement prévus en titre 3 (cf. § « dépenses d'investissement » ci-après). Le montant total des dépenses HLPM de cette sous-action s’élève donc à 7,62 M€, soit un écart de 1,33 M€ avec la LFI (6,29 M€). L’écart entre la LFI 2006 et les dépenses exécutées a été rendu possible par un report de crédits d’un montant de 1 180 416 € accordé à la DRM, ainsi que par divers rétablissements de crédits (atténuations de dépenses), provenant notamment du comité interministériel du renseignement et de la marine nationale (centre d'écoute de Giens). Par ailleurs, le report de crédits 2006 sur 2007 est arrêté à 0,23 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 121 -->
 
 Dépenses liées à l’homme : Les frais de télécommunications et de transmissions ont augmenté en 2006 suite à l’admission au service actif du DUPUY DE LOME (bâtiment de la marine nationale dévolu à la recherche du renseignement d’origine électromagnétique (ROEM)). Cette dépense supplémentaire de 0,3 M€ n'était pas prévue : lors de sa première campagne dans le courant du dernier trimestre 2006, le bâtiment en question a dû utiliser les liaisons du système INMARSAT pour l'accomplissement de ses missions. En raison de l’augmentation de la capacité de traitement des images numériques, le poste « consommables informatiques » représente également une part importante des dépenses (0,37 M€). Dépenses liées à la structure : Les coûts liés à l’énergie (chauffage, eau, électricité) ont augmenté en raison de la hausse des tarifications imposée par le secteur privé, notamment à l’étranger (Djibouti) et de l'ouverture d'un nouveau centre en Nouvelle-Calédonie engendrant d'importantes dépenses de climatisation. Les dépenses liées à la structure s’élèvent au total à 0,153 M€. Dépenses liées à l’activité : En 2006, la DRM a procédé à l’acquisition de nombreux matériels afin notamment de remplacer les appareils photographiques argentiques par des appareils numériques, et également à l’achat de matériels spécifiques et techniques dédiés au recueil du renseignement sur les théâtres d’opération. Le montant consacré à ces acquisitions s'élève à plus de 0,43 M€ et correspond aux achats suivants : récepteurs HF et SHF avec démodulateurs, chaîne d'interception et de traitement d'images, ainsi que des équipements photographiques, vidéo, audio et accessoires associés (filtres, téléobjectifs, zooms, appareils numériques, batteries, etc.).
 
@@ -3855,7 +3743,6 @@ Les dépenses figurant dans le tableau ci-dessus, initialement prévues au titre
 AE : Les écarts entre la LFI et l'exécution se justifient par des redéploiements de crédits entre sous-actions du programme (Un redéploiement de 1,60 M€  pour l'affrètement d'un hélicoptère à Papeete et  un redéploiement de 3,370 M€ vers la direction interarmées des réseaux d'infrastructure et des systèmes d'infrastructure de la défense (DIRISI) afin de couvrir les marchés passés au profit de la direction du renseignement militaire (DRM) et ainsi pallier la procédure des marchés partagés). Par ailleurs, l’engagement d’un marché de 1,02 M€ de la DRM a été reporté au premier trimestre 2007.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 CP : L'écart de 10,629 M€  s'explique principalement par un report de CP de 2005 vers 2006 de 9,9 M€. SOUS-ACTION n° 12 : Posture de dissuasion nucléaire
 
@@ -3881,7 +3768,6 @@ Directement liée à la conduite des opérations militaires, cette sous-action r
 Compte tenu des erreurs d’imputation rencontrées au cours de la gestion 2006, les dépenses exécutées sur le titre 3 de l’action 1 sous-action 13 (11,85 M€) ne correspondent pas à l’intégralité des dépenses de fonctionnement relatives au commandement interarmées, 0,49 M€ ayant été imputés à tort sur cette sous-action. Les dépenses de fonctionnement (imputées au titre 3) relatives au commandement interarmées s’élèvent à 11,35 M€ et sont analysées dans le tableau suivant.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 123 -->
 
 <!-- tableau id=p123-t113 pages=123 -->
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
@@ -3920,7 +3806,6 @@ Les dépenses de fonctionnement (imputées au titre 3) correspondant aux crédit
 - Carburants (carburéacteur ; autres carburants opérationnels) : 1,04 M€.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les crédits de carburants opérationnels se rapportent aux exercices interarmées sous la responsabilité du CEMA, auxquels participent les forces armées.
 
@@ -3962,7 +3847,6 @@ L’imputation de dépenses au titre 5 résulte d'erreurs d'imputation, l’ense
 L'écart négatif entre la LFI et l'exécution provient essentiellement de l'opération RECAMP (restauration des capacités africaines de maintien de la paix) destinée à financer des actions de coopération franco-africaine, qui comprennent notamment l'achat de matériels au profit de bataillons de l'Union Africaine. Une commande concernant certains véhicules et des effets d'habillement n'a pas pu être engagée en 2006. Par ailleurs, la non-exécution en CP s'explique par le retard pris dans la passation d'un marché d'acquisition de véhicules « tout terrain », qui a été réalisée en clôture de gestion 2006.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 125 -->
 
 Enfin, dans la catégorie « Achat de gros matériel », l'écart en CP est principalement lié à un abondement en gestion des crédits de "Moyens interarmées du CEMA", domaine non doté en CP en LFI 2006, mais abondé en gestion pour couvrir des dépenses de 3,7 M€ (systèmes d’information et de communication – SIC – opérationnels).
 
@@ -4005,7 +3889,6 @@ Si les dépenses relatives aux contributions OTAN et UE ont été exécutées en
 L'écart entre la LFI et l'exécution résulte principalement d’une réduction des appels de fonds de l’OTAN au budget NSIP l'OTAN (nato security investment program). Celui-ci est lié, d’une part, au retard de certains programmes de l’Alliance et, d’autre part, à la décision du Conseil de l’Atlantique Nord de réduire les dépenses NSIP de 2006 compte tenu de l’augmentation substantielle du budget des CRO (crisis response operations).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 14 : Systèmes d’information et de communication
 
@@ -4033,7 +3916,6 @@ Le montant de 25,40 M€ correspond aux dépenses relatives au fonctionnement de
 - des mouvements internes au programme (+ 5,30 M€). La ressource totale de l’action 1 sous-action 14 s’élève par conséquent à 28,06 M€, soit une augmentation de 3,24 M€ par rapport à la LFI. La majeure partie des dépenses (75 % environ) concerne le fonctionnement propre de la DIRISI, le solde (25 % environ) étant consacré au paiement par la DIRISI de prestations de service au profit des organismes du ministère (marchés des diverses conventions ASTEL pour l’EMA, l’EMAA, etc.).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 127 -->
 
 Dépenses liées à l’homme :
 
@@ -4060,7 +3942,6 @@ Dépenses liées à l’homme :
 - Achat, location et entretien des matériels : Ces dépenses, conformes aux prévisions, sont affectées à l’acquisition d’outillages et de pièces détachées nécessaires au fonctionnement technique de la chaîne DIRISI, dont les coûts sont très hétérogènes, pour 7,3 M€.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -4106,7 +3987,6 @@ En autorisations d’engagement (AE), l’écart est dû au financement du proje
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 129 -->
 
 <!-- tableau id=p129-t135 pages=129 -->
 - **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
@@ -4169,7 +4049,6 @@ En autorisations d’engagement (AE), l’écart est dû au financement du proje
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 La finalité de l’action 2 « Préparation des forces terrestres » est de maintenir et de renforcer l’aptitude de la composante terrestre à assurer dans un cadre interarmées les missions qui lui sont confiées :
 
@@ -4204,7 +4083,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 (1) Les dépenses OPEX identifiées pour un montant de 11,45 M€ au sein de cette action ne correspondent qu’à une partie des surcoûts OPEX supportés par l’armée de terre (72,17 M€ ont été exécutés sur l’action 6 et 0,7 M€ sur l’action 7 (par erreur d’imputation pour cette dernière), soit une dépense OPEX totale de 84,32 M€, cf. bilan OPEX réalisé au niveau de l’action 6).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 131 -->
 
 <!-- tableau id=p131-t139 pages=131 -->
 - **Titre** : La dépense de 578,57 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
@@ -4256,7 +4134,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - des annulations de crédits (-0,64 M€) ayant permis l'ouverture par décret d'avance de crédits sur le programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale » ;
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - l’ouverture de crédits par le décret d’avance OPEX (101,79 M€). La ressource totale de l’action 2 s’élève par conséquent à 943,83 M€, soit une augmentation de 131,41 M€ par rapport à la LFI. Par ailleurs, le report de crédits 2006 sur 2007 est de 34,39 M€. Plus particulièrement, les crédits LFI liés à l'indemnité compensatrice SNCF ont été abondés de 20,72 M€, et ceux destinés à l’alimentation des personnels militaires ayants droit réduits de 9,84 M€. Les crédits LFI des autres prestations ont été globalement réduits de 15,98 M€, essentiellement au profit des carburants. Dépenses liées à l’homme :
 
@@ -4271,7 +4148,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - une avance de 15 M€ sur la partie exigible en 2007 de la facture SNCF 2006 (soldée une fois les consommations réelles connues), effectuée au profit de plusieurs services du ministère. « Changements de résidence » : 56,94 M€. Ne présentant pas d'écart significatif avec la JPE du PAP, cette dépense correspond à environ 18 200 changements de résidence. « Transports et déplacements du personnel » : 75,67 M€. Cette ligne regroupe les crédits liés aux frais de déplacement du personnel au titre de la préparation opérationnelle et de la formation, ainsi que ceux liés aux déplacements d'ordre général (réunions, liaisons de commandement administrative et technique). Ils incluent les frais de déplacement couvrant les frais d’hébergement et de nourriture, les transports et les frais de stages.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 133 -->
 
 - Télématique, bureautique, informatique : « Télécommunications et transmissions » : 5,69 M€. « Achat et location de matériels informatiques, de consommables et de fournitures générales » : 24,80 M€. Les principales dépenses recouvrent les fournitures de bureau, la papeterie, les fournitures informatiques ainsi que la location de matériels et de mobiliers de bureau. « Entretien, maintenance, formation et prestations de services » : 4,44 M€. Dépenses liées à la structure :
 
@@ -4290,7 +4166,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - Frais de contentieux et de réparation : 2,09 M€.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p134-t136 pages=134 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
@@ -4325,7 +4200,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 135 -->
 
 <!-- tableau id=p135-t140 pages=135 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
@@ -4369,7 +4243,6 @@ Ces dépenses correspondent à des paiements effectués sur le titre 5 du fait d
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p136-t135 pages=136 -->
 - **Titre** : DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
@@ -4418,7 +4291,6 @@ En complément de la LFI, la ressource du titre 6 HLPM a été impactée par :
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 137 -->
 
 <!-- tableau id=p137-t147 pages=137 -->
 - **Titre** : ACTION n° 03 : Préparation des forces navales
@@ -4448,7 +4320,6 @@ L’action 3 « Préparation des forces navales » regroupe l’ensemble des moy
 Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, les dépenses exécutées sur le titre 3 de l’action 3 (463,62 M€) ne correspondent pas à l’intégralité des dépenses de fonctionnement relatives à la préparation des forces navales, 20,27 M€ ayant été imputés sur d’autres actions du programme 178. Les dépenses de fonctionnement (imputées au titre 3) relatives à la marine s’élèvent à 483,89 M€ et sont analysées dans les tableaux suivants.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p138-t135 pages=138 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
@@ -4475,7 +4346,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 (1) Cette dépense correspond, dans le PAP 2006, à l’assistance Pas de Calais – Manche – Brest – Méditerranée, la lutte anti-pollution Atlantique-Méditerranée, et la surveillance satellitaire (sous-action 40). (2) Il s’agit de l’état-major de la marine, des commandements et préfectures maritimes, de la chaîne sémaphorique (sous-action 40), des états-majors de la force d’action navale (sous-action 41), des états-majors d’escadrilles SNLE et SNA (sous-action 42), de l’état-major et des bases d’aéronautique navale (sous-action 43), des écoles (sous-action 46), de la chaîne RH (sous-action 47), des bases navales métropole et outre-mer (sous-action 48), des bases SNLE et SNA (sous-action 49), des structures de soutien aéronautique (sous-action 50), de la base des fusiliers marins et commandos (sous-action 51), du service de soutien de la flotte (SSF), du service du commissariat de la marine, du service des systèmes d’information de la marine (SERSIM) et du service hydrographique et océanographique de la marine (SHOM) (sous-action 54). (3) Sont concernés l’activité (tous bâtiments) de la sous-action 40, l’entraînement au tir missiles (sous-action 43), la projection de marins commandos et la protection terrestre par les fusiliers-marins (sous-action 44). (4) Cette ligne agrège les déplacements de la sous-action 43, ainsi que les indemnités de déplacement et de stage de la sous-action 46. (5) Les crédits de formation correspondent à la formation spécifique à l’appontage sur porte-avions (Etats-unis), l’instruction des réservistes et la formation continue du personnel (sous-action 46).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 139 -->
 
 <!-- tableau id=p139-t139 pages=139 -->
 - **Titre** : La dépense de fonctionnement de 210,50 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
@@ -4524,7 +4394,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - des différentes armées (remboursement du personnel Terre et Air qui prennent place à bord des bâtiments de la marine nationale) ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - de la ville de Marseille pour le personnel placé en position de « hors budget » au bataillon des marins-pompiers (BMP). Ainsi, le montant net des dépenses d’alimentation de la marine pour la gestion 2006 est de 59,09 M€. Au total (OPEX incluses à hauteur de 1,695 M€), plus de 16,5 millions de repas ont été servis, pour un coût moyen par repas de 3,6 € environ. « Formation et instruction » : 10,5 M€. « Habillement » : 0,4 M€. « Autres dépenses liées à l’entretien du personnel » : 8,7 M€.
 
@@ -4543,7 +4412,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - la réhabilitation des locaux industriels des arsenaux auparavant en gestion DCN et désormais confiés dans les arsenaux à des directions ou services de la marine pour leurs missions ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 141 -->
 
 - le transfert à l’été 2006 de l'entretien du domaine de l’Ile Longue et de ses adjacents auparavant assuré par la DGA ;
 
@@ -4579,7 +4447,6 @@ Dépenses spécifiques :
 - Subventions : La dépense de 16 000 € correspond au versement de la subvention pour charges de service public à l’académie de marine. L’exécution budgétaire de ce poste de dépenses a été conforme aux prévisions de la JPE. Une dépense de 51 432 € exécutée à tort en catégorie 32 au profit du service hydrographique et océanographique de la marine (SHOM) (qui n’avait pas, en 2006, la qualité d’établissement public) n’a pas été reprise dans le tableau ci-dessus dans un souci de cohérence, mais intégrée dans les dépenses de catégorie 31. Au total, s’agissant des dépenses relatives au fonctionnement de la marine, si elles ont été exécutées en quasi-totalité sur le titre 3 (483,89 M€), 3,58 M€ de dépenses ont néanmoins été inscrites en titre 5 (cf. § dépenses d'investissement ci-après). Le montant total de ces dépenses s’élève donc à 487,47 M€, soit un écart total avec la LFI de -49,71 M€.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p142-t136 pages=142 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
@@ -4625,7 +4492,6 @@ Dépenses spécifiques :
 - régularisation au titre du DA OPEX (14,738 M€). * Ces écarts sont nets de la consommation liée au MCO des matériels aériens imputée sur l’action 4.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 143 -->
 
 <!-- tableau id=p143-t150 pages=143 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4677,7 +4543,6 @@ En autorisations d’engagement (AE), l’écart entre la consommation et la LFI
 - la consommation des crédits nécessaires à l’acquisition des rechanges de grande prévoyance (RGP).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -4733,7 +4598,6 @@ En autorisations d’engagement (AE), l’écart entre la consommation et la LFI
 La finalité de l’action 4 « Préparation des forces aériennes » est de maintenir et renforcer l’aptitude de l’armée de l’air à assurer dans un cadre interarmées les missions qui lui sont confiées. Celles-ci s’inscrivent dans les missions générales des forces armées et se déclinent, pour l’armée de l’air, en sa contribution :
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 145 -->
 
 - à la tenue de la posture de dissuasion nucléaire ;
 
@@ -4766,7 +4630,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p146-t139 pages=146 -->
 - **Titre** : La dépense de 307,88 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
@@ -4805,7 +4668,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - l’ouverture de crédits par le décret d’avance OPEX (58,07 M€). La ressource totale de l’action 4 s’élève par conséquent à 692,16 M€, soit une augmentation de 135,28 M€ par rapport à la LFI. Par ailleurs, le report de crédits 2006 sur 2007 est de 14,94 M€. Plus particulièrement, l’équilibre sur le poste des carburants opérationnels a été atteint par l’ouverture de crédits en cours de gestion, une annulation de dépenses de 30 M€ au titre de l’exonération de TIPP accordée au ministère de la défense et par des redéploiements de crédits au sein du programme (dont 18 M€ par fongibilité avec le titre 2). Les ressources supplémentaires en gestion (fonds de concours et attributions de produits comptabilisés pour 16,4 M€ contre une prévision initiale à 14,4 M€) et un financement de l’annuité 2006 du marché d’externalisation de la maintenance des Epsilon sur l’agrégat LPM (3,4 M€) contribuent pour leur part à l’explication de l’écart entre LFI et dépenses constatées hors carburants opérationnels.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 147 -->
 
 - Concernant les dépenses, la principale variation en exécution porte sur les crédits relatifs au carburéacteur, au sein de l’attribut « activité » (+ 101 M€, soit 5/6ème de l’écart entre dépenses exécutées et crédits initiaux répartis, cf. partie « dépenses liées à l’activité » ci-dessous pour plus de précisions). Par ailleurs, une meilleure responsabilisation des prescripteurs de frais de déplacement (44,7 M€ pour les « déplacements temporaires » des personnels civils et militaires, cf. tableau « dépenses liées à l’homme » ci-après) sur la base d’un nouveau principe de « qui ordonne paye » au lieu d’un pilotage par l’autorité de gestion (principe « qui gère paye ») a permis une moindre dépense, en dépit de la revalorisation des taux de défraiements intervenue en gestion. La déconcentration en 2006 de certains achats au sein des budgets de fonctionnement confiés aux commandants de bases aériennes a en outre permis un effort très significatif en matière de renouvellement du parc informatique (le renouvellement de ce parc s’est élevé à 14 M€, soit + 7 M€ par rapport à la ressource prévue) ainsi qu’une réduction de dépenses d’entretien du domaine portant sur 3,7 M€.
 
@@ -4840,7 +4702,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - Entretien du personnel et alimentation : 68,19 M€. « Alimentation » : 51,18 M€. Les crédits d’alimentation permettent de doter les bases aériennes, support des unités aériennes, des ressources nécessaires au financement des repas de service pris par le personnel.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 La dépense pour 2006 s’élève à 51,18 M€ (dont 4,465 M€ au titre des OPEX). Hors OPEX, près de 12 millions de repas ont été servis, pour un coût moyen par repas s’échelonnant entre 4,24 € (en métropole) et 7,33 € (hors métropole. En OPEX, près de 1 million de repas ont été servis, pour un coût moyen par repas de 5,05 € environ. « Formation » : 11,77 M€. Les crédits de formation et d’instruction correspondent aux dépenses engagées pour assurer la formation militaire et professionnelle du personnel, soit que cette dernière corresponde à une formation sur de nouveaux matériels, soit qu’il s’agisse de formation préalable aux examens d’accession à un brevet de l’enseignement militaire qualifiant. « Habillement » : 5,23 M€.
 
@@ -4869,7 +4730,6 @@ La dépense pour 2006 s’élève à 51,18 M€ (dont 4,465 M€ au titre des OP
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 149 -->
 
 - Coûts liés aux infrastructures : 92,43 M€. Les crédits liés à l’infrastructure permettent de couvrir les dépenses de chauffage et d’électricité des locaux et les dépenses dites d’entretien courant ou locatif de ces mêmes locaux. « Loyers » : 2,48 M€. Les loyers représentent la location des locaux abritant les antennes « air » de recrutement et d’information et pour l’essentiel les locations liées aux sites OPEX que le programme 212 « Soutien de la politique de défense » ne supporte pas. « Energie » : 39,88 M€. Concernant la rubrique « eau et autres dépenses » (consommation à hauteur de 7,15 M€), 3,078 M€ correspondent à des dépenses d’eau proprement dites et sont à comparer aux 2,076 M€ inscrites dans le PAP 2006, les 4,07 M€ restant représentant des charges diverses. « Entretien, maintenance et travaux immobiliers » : 42,15 M€. Dépenses liées à l’activité :
 
@@ -4895,7 +4755,6 @@ La dépense pour 2006 s’élève à 51,18 M€ (dont 4,465 M€ au titre des OP
 - Frais de communication, documentation et relations publiques : 10,55 M€.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Cette catégorie de coûts couvre notamment les dépenses liées au recrutement.
 
@@ -4931,7 +4790,6 @@ Cette catégorie de coûts couvre notamment les dépenses liées au recrutement.
 - aux acquisitions de leurres, munitions d’exercice et artifices destinés aux différents aéronefs de l’armée de l’air pour 11 M€ d’AE ;
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 151 -->
 
 - à l’acquisition de l’ensemble des armements et munitions sol de l’armée de l’air (forces spéciales, commandos, unités NEDEX, etc.) pour 6 M€ d’AE. L’écart entre la consommation et la LFI s’élève à +144,06 M€*. Il s’explique par : 1/ des abondements de la ressource LFI, dont :
 
@@ -4962,7 +4820,6 @@ Cette catégorie de coûts couvre notamment les dépenses liées au recrutement.
 - des FALCON pour 10 M€. * Ces écarts sont nets de la consommation liée au MCO des matériels aériens de l’armée de terre et de la marine imputée sur l’action 4. En crédits de paiement (CP), l’écart entre la consommation et la LFI s’élève à +64,90 M€* , il s’explique principalement par : 1/ les abondements suivants de la ressource : - des reports de crédits 2005 de 30 M€ ; - un transfert de 16 M€ (« part civile ») en provenance du programme 161 « Interventions des services opérationnels du ministère de l’intérieur, versés au titre du financement au sein de l’action 4 du MCO des aéronefs de la sécurité civile ; - un mouvement de 12,6 M€ du titre 5 vers le titre 3 ; - le rattachement de 6 M€ au titre du décret d’avance (remboursement OPEX) ; - des redéploiements à hauteur de 35 M€ sont intervenus fin 2006 vers le titre 3 LPM (en provenance de l’agrégat HLPM du BOP Air : +6 M€ et en provenance d’autres BOP : +29M€). 2/ les déductions suivantes : - un redéploiement de 3,9M€ au profit de l’ « Externalisation Cognac » du périmètre HLPM du BOP Air ; - la consommation de 12,8 M€ par la Marine sur le BOP Air sans mouvement de CP (remboursement sur avances effectuées en 2005). * Ces écarts sont nets de la consommation liée au MCO des matériels aériens de l’armée de terre et de la marine imputée sur l’action 4.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p152-t150 pages=152 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5010,7 +4867,6 @@ En autorisations d’engagement (AE), le montant des engagements nets réalisés
 - fournitures de matériels et d’équipements nécessaires au travail en ambiance NRBC pour 8,1 M€ d’AE. L’écart entre la consommation et la LFI s’élève à –21,138 M€. Il s’explique principalement par : 1- une consommation des reports de crédits 2005 à hauteur de 18M€. 2- les déductions suivantes : - un mouvement de 29,2 M€ vers le titre 3 de l’action 4 (-19 M€ DCCA vers SIMMAD et -9 M€ en interne SIMMAD) ; - une désaffectation de 4,5 M€ au titre de la prise en compte par le SEA du marché « citernes et acquisition de systèmes d’avitaillement hélicoptères » anciennement passé en 2003 par l’armée de l’air et dont les paiements interviennent à la livraison à compter de 2006 ; - un mouvement de 2,3 M€ hors de l'action 4 (0,8 M€ vers la marine au titre du contrat interarmées « Amasys » et 1,5 M€ vers la DIRISI) ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 153 -->
 
 -une annulation de 0,4 M€ au titre du décret 954 du 01/08/06 portant ouverture et annulation de crédits à titre d’avance. En crédits de paiement (CP), pour l'Entretien Programmé du Matériel, les derniers paiements sont intervenus sur les engagements antérieurs à 2006. L’écart entre la consommation et la LFI s’élève à –14,912 M€. Il s’explique principalement par : 1- des reports de crédits 2005 de 3 M€. 2- les déductions suivantes : - un transfert de 2,35 M€  au profit du BOP SEA au titre des paiements du marché « citernes et acquisition de systèmes d’avitaillement hélicoptères » ; - un mouvement de gestion de 12,6 M€ du titre 5 vers le titre 3. COÛTS SYNTHÉTIQUES
 
@@ -5053,7 +4909,6 @@ En autorisations d’engagement (AE), le montant des engagements nets réalisés
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p154-t150 pages=154 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -5102,7 +4957,6 @@ Cette sous-action comprend les ressources de fonctionnement et d’investissemen
 Compte tenu des difficultés d’imputation rencontrées au cours de la gestion 2006, les dépenses exécutées sur le titre 3 de l’action 5 sous-action 80 (220,55 M€) ne correspondent pas à l’intégralité des dépenses de fonctionnement relatives à la fonction santé, 0,2 M€ ayant été imputés sur d’autres actions du programme 178.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 155 -->
 
 <!-- tableau id=p155-t151 pages=155 -->
 - **Titre** : Les dépenses de fonctionnement (imputées au titre 3) relatives au SSA s’élèvent à 220,75 M€ et sont analysées dans les tableaux suivants.
@@ -5152,7 +5006,6 @@ Compte tenu des difficultés d’imputation rencontrées au cours de la gestion 
 - recettes rétablies au compte du service de santé, principalement des activités de soins remboursées selon la procédure des attributions de produits par la sécurité sociale, les mutuelles et d’autres débiteurs ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - reports de ressources de cessions provenant de l'exercice antérieur. La colonne « Prévision LFI » du premier tableau reprend donc les premiers types de ressources, et la colonne « Consommation » correspond aux dépenses financées par les trois types de ressources. L’écart entre ces deux colonnes correspond donc, par définition, aux dépenses financées par des crédits de cessions ou par les reports en provenance de l’exercice antérieur. Elles correspondent aux besoins liés aux activités du service de santé des armées. Plus précisément, en complément de la LFI (37,32 M€), la ressource du titre 3 HLPM a été impactée par :
 
@@ -5189,7 +5042,6 @@ Compte tenu des difficultés d’imputation rencontrées au cours de la gestion 
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 157 -->
 
 La sous-catégorie de coûts « alimentation » comprend les dépenses d’alimentation des malades, en plus de celles du personnel militaire ayant droit (5,92 M€ ayant permis de servir près d’1,5 millions de repas (OPEX incluses), soit un coût par repas de 4,3 € environ). L’habillement intègre les dépenses de vêtements professionnels de santé ainsi que leur entretien. La sous-catégorie de coûts « autres dépenses liées à l’entretien du personnel » correspond notamment à toutes les dépenses de médicaments et consommables liées aux activités de soins du SSA. Dépenses liées à la structure :
 
@@ -5236,7 +5088,6 @@ La somme négative obtenue est due à une atténuation de dépenses de 30,37 M�
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p158-t135 pages=158 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
@@ -5279,7 +5130,6 @@ Les dépenses du service de santé sont la résultante de :
 - disponible en fin d’année (0,04 M€ en AE et de 2,87 M€ en CP). Les ressources « LFI » correspondent aux seuls crédits budgétaires prévus, qui n’ont cependant pas été attribuées dans leur intégralité au SSA (-1,49 M€ en AE et -1,77 M€ en CP). La colonne « Consommation » correspond aux dépenses financées par les quatre premiers types de ressources, moins le disponible en fin d’année.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 159 -->
 
 L’écart entre ces deux colonnes correspond donc aux dépenses financées par les crédits de la LFR, aux crédits de cessions, aux reports en provenance de l’exercice antérieur et aux transferts en cours d’année. Il convient enfin de retirer le disponible en fin d’exercice, ainsi que les crédits LFI non dotés.
 
@@ -5296,7 +5146,6 @@ Le Service de Santé des Armées, composante du système de défense nationale, 
 - dans le domaine du soutien sanitaire des unités, le service poursuit la réalisation d’équipements de mise à niveau technique exigée par la bonne pratique médicale et la prise en compte des unités de la gendarmerie dans son système de ravitaillement sanitaire centralisé.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 81 : Fonction pétrolière
 
@@ -5309,7 +5158,6 @@ Cette sous-action regroupe l'ensemble des organismes du SEA dont la finalité op
 - le conseil technique en matière pétrolière : à ce titre, le SEA joue le rôle d'expert pour le ministère de la défense. Le SEA a donc pour mission de satisfaire les besoins en produits pétroliers (carburants, combustibles, lubrifiants et produits divers) de toutes les formations et établissements du ministère de la défense, à l’exception des produits de soute embarqués à bord des bâtiments de la marine nationale, cette partie incombant au commissariat de la marine. Le SEA assure en outre directement le soutien particulier lié à l'avitaillement des aéronefs sur les bases aéronautiques (armée de l’air, aviation navale et ALAT). Il participe aux exercices et intervient hors métropole partout où des forces sont stationnées ou engagées. Il assure par ailleurs le soutien pétrolier de forces internationales déployées dans le cadre de missions de maintien de la paix ou d'assistance aux populations. En tant que conseiller technique du commandement pour ce qui concerne la technique pétrolière, le SEA définit les spécifications et homologations des produits pétroliers, recherche et développe les produits et les matériels les mieux adaptés aux besoins des forces. L'activité du SEA se traduit concrètement par la distribution de produits pétroliers aux clients du ministère de la défense et hors ministère de la défense. Par ailleurs, le SEA entretient des stocks de sécurité pour le ministère de la défense. Ainsi, en 2006, le SEA a distribué et stocké des produits pétroliers à hauteur de 710 400 m³ pour le secteur « défense », de 105 000 m³ pour le secteur « hors défense » et de 350 000 m³ pour le stockage réservé imposé par l’EMA. Par ailleurs, en application de la LFR 2005, le ministère expérimente depuis octobre 2005 un dispositif de couverture contre les variations des cours des marchés pétroliers. Par le biais d’une stratégie à base d’options d’achats, il s’agit de fournir aux armées un volume de carburant (carburéacteur) minimum à budget donné, en couvrant tout ou partie du volume nécessaire aux armées, dans une optique d’assurance contre les fluctuations excessives à la hausse. En 2006, 205 500 m³ de carburéacteur ont été couverts par l’achat d’options d’achat pour une dépense nette de 4,17 M€ (coût de 6,25 M€ ; reversement de 2,08 M€). En complément de cette politique, le ministère par le biais du SEA cherche à adapter sa politique d’achat liée aux consommations des armées aux variations des prix au cours des différentes périodes de l’année (utilisation des stocks et achats d’opportunité hors pics de consommation). La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 161 -->
 
 ### DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM)
 
@@ -5342,7 +5190,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - Entretien du personnel et alimentation : « Alimentation » : Le SEA assure l’alimentation gratuite de son personnel militaire. La dépense afférente en 2006 s’élève à 1,02 M€ (OPEX incluses). Près de 300 000 repas ont été servis, soit un coût par repas d’environ 3,85 €. « Formation et instruction » : La technicité des métiers du milieu pétrolier nécessite des formation longues et parfois coûteuses. « Habillement » : Les risques liés à la toxicité des produits et à leur inflammabilité nécessitent de doter les personnels de tenues spécifiques (tenue de lutte contre les incendies, équipements résistants aux hydrocarbures et antistatiques, etc.).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - Déplacements et transports : « Compensatrice SNCF » : Le ministère de la défense verse à la SNCF une indemnité compensatrice en contrepartie de la réduction de 75 % dont bénéficient les militaires (système dit du « quart de place »). Cette indemnité compensatrice, calculée par la SNCF sur la base du trafic réel global des militaires, est répartie entre les programmes budgétaires au prorata des effectifs militaires. Le paiement de l'indemnité compensatrice donne lieu à des avances forfaitaires mensuelles et à un versement annuel d'ajustement du solde de la facture l'année suivante. En 2006, la dépense « compensatrice SNCF » du SEA (0,69 M€) a ainsi intégré :
 
@@ -5363,7 +5210,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - Etudes :
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 163 -->
 
 Ces dépenses ont permis de mener environ 200 études de 3 types différents sur les nombreux établissements pétroliers du SEA pour un montant de 0,165 M€ :
 
@@ -5397,7 +5243,6 @@ Cette sous-action regroupe des unités de soutien interarmées dans divers domai
 Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, les dépenses exécutées sur le titre 3 de l’action 5 sous-action 83 (27,92 M€) ne correspondent pas à l’intégralité des dépenses de fonctionnement relatives aux soutiens complémentaires, 0,13 M€ ayant été imputés sur d’autres actions du programme 178.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p164-t151 pages=164 -->
 - **Titre** : Les dépenses de fonctionnement (imputées au titre 3) relatives aux soutiens complémentaires s’élèvent à 28,04 M€ et sont analysées dans le tableau suivant.
@@ -5433,7 +5278,6 @@ Les commentaires suivants portent sur une dépense totale de 28,05 M€ (28,04 M
 - des avances forfaitaires pour 2006, en hausse de 9% par rapport à 2005 liées à l'augmentation constatée de la consommation globale pour le ministère de la défense et à la hausse des tarifs SNCF.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 165 -->
 
 - Télématique, bureautique, informatique (télécommunications et transmissions ; achat et location de matériels informatiques, de consommables et de fournitures générales ; entretien, maintenance, formation et prestations de services) : 0,58 M€. Dépenses liées à la structure (loyers ; FOD ; énergie ; entretien, maintenance et travaux immobiliers) : 1,4 M€. Dépenses liées à l’activité : 20,7 M€. Les dépenses liées à l'activité recouvrent notamment les coûts de transport stratégique (11 M€) regroupant les affrètements interarmées aériens pour les passagers et le fret. Par ailleurs, 97 % des frais de communication sont des frais postaux, liés à l'acheminement du courrier assuré par le SPIA au profit des entités du ministère (6,8 M€).
 
@@ -5476,7 +5320,6 @@ La justification des crédits ci-après développée est construite sur la base 
 Les dépenses de la sous-action 83 imputées au titre 5 HLPM résultent d'erreurs d'imputation, les 0,008 M€ concernant des dépenses de fonctionnement (cf. § « Dépenses de fonctionnement » ci-dessus).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p166-t135 pages=166 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
@@ -5529,7 +5372,6 @@ Ces dépenses correspondent à la réalisation d'ameublement et de véhicules au
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 167 -->
 
 <!-- tableau id=p167-t147 pages=167 -->
 - **Titre** : ACTION n° 06 : Surcoûts liés aux opérations extérieures
@@ -5575,7 +5417,6 @@ La justification des crédits ci-après développée est construite sur la base 
 - action 1 sous-action 13 – commandement interarmées : 16,5 M€ (titre 6) ;
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - action 2 – armée de terre : 101,79 M€ (titre 3) ;
 
@@ -5636,7 +5477,6 @@ Ainsi, en complément des crédits ouverts par le décret d’avance, 26,59 M€
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 169 -->
 
 - Surcoûts OPEX – Marine :
 
@@ -5704,7 +5544,6 @@ Ainsi, en complément des crédits ouverts par le décret d’avance, 26,59 M€
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Dans le cadre des OPEX, les armées ont consacré 25,445 M€ de crédits destinés au maintien en condition opérationnelle des matériels. Ces dépenses correspondent au complément d'entretien généré par l’utilisation maximale des matériels sur les théâtres d’opérations dans des conditions difficiles, en comparaison des dépenses qui seraient engagées en métropole, dans des conditions normales d’utilisation. Ces surcoûts concernent :
 
@@ -5742,7 +5581,6 @@ Dans le cadre des OPEX, les armées ont consacré 25,445 M€ de crédits destin
 - l’Afghanistan : 1,794 M€ - la Côte d’Ivoire : 0, 689 M€ - le Kosovo : 0, 507 M€
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 171 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -5795,7 +5633,6 @@ Dans le cadre des OPEX, les armées ont consacré 25,445 M€ de crédits destin
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p172-t139 pages=172 -->
 - **Titre** : Dépenses de fonctionnement ne relevant pas du périmètre financier de la LPM (titre 3 HLPM)
@@ -5809,7 +5646,6 @@ Dans le cadre des OPEX, les armées ont consacré 25,445 M€ de crédits destin
 Ces dépenses correspondent à des surcoûts OPEX en matière d’alimentation supportés par l’armée de terre et imputés à tort sur l’action 7 (cf. § « dépenses de fonctionnement » de l’action 6).
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2006 Préparation et emploi des forces OPÉRATEURS Programme n° 178 173 -->
 
 # OPÉRATEURS
 
@@ -5850,7 +5686,6 @@ Ces dépenses correspondent à des surcoûts OPEX en matière d’alimentation s
 Les 16 K€ destinés à l'académie de marine, seul opérateur du programme, ont été versés conformément aux prévisions. Les autres crédits affichés ne correspondent pas à des dépenses relevant de la catégorie subvention pour charges de service public. Le repositionnement des crédits a été effectué pour l'année 2007.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5925,7 +5760,6 @@ RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 178 Préparation et emploi des forces 175 -->
 
 <!-- tableau id=p175-t147 pages=175 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5968,7 +5802,6 @@ Le programme « Préparation et emploi des forces » comprend cinq actions de po
 -20 % sur l’action « Planification des moyens et conduite des opérations » ; - 48 % sur l’action « Préparation des forces terrestres » ; - 16 % sur l’action « Préparation des forces navales » ; - 16 % sur l’action « Préparation des forces aériennes ». Les sous-actions « Fonction pétrolière » et « Fonction santé » sont en revanche de politique publique. Le service des essences des armées (SEA) met en œuvre un contrat opérationnel au profit des armées ou d’autres entités. C’est ainsi que la France assure un rôle de nation leader pour le ravitaillement en produits pétroliers des nations étrangères en OPEX.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLR 2006 -->
 
 Le service de santé des armées (SSA), lui aussi rattaché à l'EMA, est quant à lui chargé d'une mission générale de santé publique et de recherche s'étendant bien au delà du seul support aux personnels militaires dans l'exercice de leurs fonctions, et ses ressources sont majoritairement le fait de fonds de concours exogènes aux programmes du ministère de la défense. ANALYSE DES RÉSULTATS
 
@@ -6003,7 +5836,6 @@ Toutes les actions de politique publique bénéficient des services du programme
 L’écart à la prévision 2006 est, après ventilation interne, de + 593,55 M€. Cet écart, relativement peu significatif puisqu’il représente 2,5 %, est la conséquence d’une augmentation des ressources disponibles à la suite d’ajustements intervenus en cours de gestion, notamment pour financer des opérations extérieures.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 178 Préparation et emploi des forces 177 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6030,7 +5862,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Pour cette première échéance des rapports annuels de performance, l’exercice de calcul des coûts complets des actions de politique publique n’a pu être mené à bien.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2006 Soutien de la politique de la défense Programme n° 212 179 -->
 
 ### PROGRAMME 212
 
@@ -6049,7 +5880,6 @@ Pour cette première échéance des rapports annuels de performance, l’exercic
 <!-- /sommaire -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6062,7 +5892,6 @@ Pour cette première échéance des rapports annuels de performance, l’exercic
 Le programme « Soutien de la politique de la défense » regroupe les fonctions de direction, de contrôle et de soutien à compétence ministérielle. Dans le souci d'adapter en permanence ces fonctions aux besoins du ministère et d'en diminuer le coût global, la stratégie ministérielle de réforme (SMR) a engagé des mesures importantes. Deux des actions du programme (politique immobilière et systèmes d'information d'administration et de gestion) résultent directement des opérations de mutualisation et d' « interarmisation » décidées en SMR : constitution d'un service d'infrastructure de la défense et d'une mission sur les systèmes d'information d'administration et de gestion (SIAG) ainsi que le transfert du pilotage des crédits d'infrastructure et des SIAG au secrétaire général pour l'administration. A la suite de l'audit de modernisation sur l'optimisation du soutien de l'administration centrale, effectué en 2006, des actions de simplification et de rationalisation du soutien seront mises en œuvre. Les objectifs fixés au programme sont des objectifs d'efficacité, de qualité (délais notamment) et d'efficience, qu'il s'agisse de mise en œuvre des lois, d'action sociale, de systèmes d'information ou d'infrastructure. Une grande partie des indicateurs n'est suivie que depuis l'année 2006. C'est le cas notamment des indicateurs permettant d'apprécier la mise à disposition des infrastructures aux forces armées, en maîtrisant les coûts et les délais (objectif n° 3) et la rationalisation du développement des projets informatiques (objectif n° 4). Globalement les résultats atteints dans le domaine de l'efficacité sont en cohérence avec les prévisions et les cibles fixées. Les résultats de l'indicateur mesurant la mutualisation des SIAG au sein du ministère en sont un exemple concret. Pour ce qui concerne le respect des délais, des marges de progression ont été mises en lumière. L'étude des processus fait apparaître le poids des facteurs extérieurs pour la publication des décrets d'application, activité pour laquelle le ministère n'a pas la complète maîtrise de la procédure. En effet, il subit les contraintes de priorités du Secrétariat Général du Gouvernement (SGG), du calendrier du Conseil d'État (CE) ainsi que les délais pris par les autres ministères. Ainsi en 2006, aucun des décrets d'application de la loi n'a été pris dans le délai imposé de six mois. Dans le domaine de l'efficience, il convient de distinguer les coûts des projets pour lesquels les résultats sont encourageants des coûts d'invention (du service d'infrastructure, de l'action sociale). Pour cette dernière catégorie, l'analyse sera approfondie par la constitution de séries historiques, absentes actuellement compte tenu de la jeunesse des indicateurs. Des comparaisons avec des structures similaires seront également effectuées. L'année 2006 a été l'occasion pour le programme de stabiliser les indicateurs, l'année 2007 permettra leur consolidation et leur fiabilisation. Les indicateurs jugés non fiables ou non pertinents en 2006 n'ont pas été reconduits. Tous les indicateurs retenus sont disponibles.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 212 Soutien de la politique de la défense 181 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6093,7 +5922,6 @@ Le programme « Soutien de la politique de la défense » regroupe les fonctions
 - INDICATEUR 6.1 : Coût d’intervention de l’action sociale
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6124,7 +5952,6 @@ Le programme « Soutien de la politique de la défense » regroupe les fonctions
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 183 -->
 
 <!-- tableau id=p183-t254 pages=183 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -6159,7 +5986,6 @@ Total
 [^2]: 2 388 539 569
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -6200,7 +6026,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 185 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -6221,7 +6046,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p186-t237 pages=186 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6262,7 +6086,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 187 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6308,7 +6131,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p188-t137 pages=188 -->
 - **Titre** : ARRÊTÉS DE REPORT
@@ -6357,7 +6179,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 189 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -6390,7 +6211,6 @@ Action n°05 (3,85%)
 Action n°06 (5,61%)
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Soutien de la politique de la défense Programme n° 212 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -6429,7 +6249,6 @@ ACTION n° 05 : Systèmes d’information, d’administration et de gestion
 ACTION n° 06 : Action sociale
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 191 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6463,7 +6282,6 @@ Commentaires techniques : Indicateur PLF 2006  conservé en 2007 Le taux d'exéc
 Cet objectif s'attache à mesurer la qualité des services rendus par l'administration à travers le respect  des échéances portant  sur  la fonction juridique. Indicateur 2.1 : Proportion des décrets d'application des lois dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois L'indicateur correspond au nombre de décrets pris dans un délai de six mois par rapport au nombre total de décrets à prendre pour la mise en application des lois votées par le parlement. Il est complété par un sous-indicateur qui mesure la durée moyenne d'élaboration des décrets pris ou modifiés. Il s'agit d'un indicateur suivi avec le secrétariat général pour le gouvernement. En 2006, aucun décret d'application des lois n'a été pris sous les six mois. Ce délai (cf. circulaire du Premier ministre d'août 2003) comprend la totalité du processus d'élaboration d'un décret et intègre les acteurs externes au ministère : autres ministères, Secrétariat Général du Gouvernement (SGG) et Conseil d'État (CE). Le ministre n'a pas la complète maîtrise de la procédure.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Le calendrier des consultations relatives à l'élaboration des décrets peut subir les contraintes de priorités du SGG et du calendrier du CE. Les délais pris par les autres ministères ont également pour effet de retarder significativement les validations et arbitrages sur les textes d'application de loi. En 2006, il y avait 26 textes à prendre : 21 pour le statut général des militaires (SGM) et 5 pour d'autres lois (3 décrets de la loi réserve du 18 avril 2006 ainsi que 2 décrets d'autres lois en 2005 pour lesquels les six mois sont échus depuis octobre 2006). Seuls 10 décrets du SGM ont été publiés en 2006. Dès 2004, lors de l'élaboration de la loi portant statut général des militaires, les travaux et consultations concernant les principaux décrets avaient été commencés, ce qui à permis à 10 d'entre eux d'être pris moins de 5 mois après la promulgation de la loi. Les premiers décrets ont bénéficié de leur caractère prioritaire. Les textes suivants ont été préparés après promulgation de la loi. En 2007, il restera 11 décrets à prendre pour le SGM, ils seront pris de facto au-delà de 6 mois. Actuellement, sur ces 11 textes, neuf subissent les retards dus à des organismes externes au ministère (5 sont en consultation ou en attente de signature dans d'autres ministères, 2 sont en cours d'examen au Conseil d'État). Le taux de 0% n'est donc pas le reflet exact de la performance du ministère. Les pistes d'amélioration résident principalement dans l'anticipation du début des travaux et une meilleure maîtrise des calendriers de validation. Dans le PAP 2007, l'indicateur a été complété par un second sous-indicateur qui correspond à un taux d'exécution global. Ce taux calcule le nombre de décrets pris par rapport au nombre de décrets à prendre. OBJECTIF n° 3 : Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais. (du point de vue du citoyen et du contribuable)
 
@@ -6490,7 +6308,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Le périmètre d
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Le périmètre de l'indicateur recouvre l'ensemble des opérations de plus d'un million d'euros terminés dans l'année considérée. L'indicateur mesure la moyenne, pour l'ensemble de ces opérations, du rapport entre le coût final constaté lors de la livraison de l'ouvrage et le coût objectif qui était prévu au stade de conception de l'opération. Il ne porte donc pas sur le suivi du marché.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 193 -->
 
 Le respect du coût objectif accepté en amont par le maître d'ouvrage est une condition essentielle de stabilité et de fiabilité de la programmation pluriannuelle, de la pertinence du processus de choix des investissements, et de la capacité de la fonction immobilière à répondre aux besoins sous contrainte budgétaire. Cet indicateur a été créé en 2006, ce qui explique l'absence de cible pour 2006. Il apparaît au PAP 2007 sous le libellé « Taux d'évolution du coût initial des opérations d'infrastructure ». La cible a été fixée à 20% en cohérence avec les objectifs imposés aux prestataires en maîtrise d'œuvre privée et calculés par rapport à l'avant projet définitif. Pour le ministère, la référence se situe au stade de la conception, donc bien en amont de l'avant projet définitif. La cible fixée au ministère (service d’infrastructure de la défense et attributaires) intègre cette part de risque supplémentaire.
 
@@ -6535,7 +6352,6 @@ Commentaires techniques : Indicateur PLF 2006 abandonné en 2007 et remplacé pa
 Commentaires techniques : Indicateur PLF 2006 non disponible et abandonné en 2007
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p194-t154 pages=194 -->
 - **Titre** : INDICATEUR 3.7 : Coût total (maintenance/exploitation/location) du mètre carré loué
@@ -6564,7 +6380,6 @@ Le résultat reste perfectible. Les causes de dérive de délais principalement 
 Nonobstant le résultat obtenu, l'analyse détaillée conduite par le service d'infrastructure montre que des dépassements relativement importants existent sur certaines opérations. Les causes principalement rencontrées sont des sous évaluations au stade de la conception du programme, des modifications d'expressions de besoins tardives de la part des attributaires et des difficultés de mise en concurrence. Ces constatations permettent l'identification de marges élémentaires de progrès qui seront exploitées en 2007. L'absence d'historique sur cet indicateur créé en 2006 ne permet pas, à ce stade, une analyse de l'évolution des résultats au cours du temps ainsi que la détermination d'une valeur cible fiable. En revanche cette analyse pourra être conduite à l'issue de la gestion 2007.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 195 -->
 
 ### Indicateur 3.3 : Coût d'intervention du service d'infrastructure
 
@@ -6595,7 +6410,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur r
 Cet objectif vise à rationaliser le développement des projets informatiques. Le respect de cet objectif est assuré au moyen de deux indicateurs, l'un portant sur la mutualisation des projets informatiques, l'autre sur la maîtrise des coûts.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Indicateur 4.1 : Part du budget annuel des projets de système d'information d'administration et de gestion allouée à des projets concernant au moins trois grands organismes subordonnés au ministre
 
@@ -6622,7 +6436,6 @@ Indicateur 5.1 : Proportion des aides accordées dans un délai inférieur à 14
 En 2006, 39,4% des secours et prêts sociaux ont été délivrés en moins de 14 jours,  soit un résultat inférieur à la cible.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 197 -->
 
 Le résultat est stable par rapport à 2005. Il est nécessaire de rappeler que la mesure s'effectue entre la demande de secours ou de prêts et le paiement. Le résultat global ne fait pas apparaître les disparités entre les quatre différents types de prestations :
 
@@ -6641,7 +6454,6 @@ Objectif rattaché à l’action n° 06 : Action sociale.
 Commentaires techniques :  Indicateur PLF 2006 conservé en 2007 La cible est établie à l'origine hors pensions. Une cible intégrant les pensions devra être redéfinie. Le numérateur prend en compte la totalité des charges (rémunérations et charges sociales avec pensions et dépenses de fonctionnement) de l'ensemble du réseau social y compris de l'institution de gestion sociale des armée (IGeSA). Le dénominateur est constitué de l'ensemble des crédits de l'action 6, action sociale (titre 2, 3 et 6). Il prend également en compte les remboursements de prêts recouvrés par l'IGeSA (de l'ordre de 35 M€ en 2006). Cet indicateur met en évidence les coûts de fonctionnement de l'ensemble des prestations à caractère social (crèches, centres médico-sociaux, secours, aides et prêts financiers, centres de vacances, …). Un libellé plus précis de l'indicateur pourrait être « Coût de fonctionnement de l'action sociale ». Source des données : Collecte manuelle de données budgétaires gérées par le bureau des affaires financières de la sous-direction des actions sociales de la DRH-MD, de données prévisionnelles relatives à la valorisation de la masse salariale et au soutien du réseau social ainsi que de données issues des comptes de l'IGeSA et du logiciel de comptabilité ACCORD LOLF.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6650,7 +6462,6 @@ Indicateur 6.1 : Coût d'intervention de l'action sociale
 En 2006, l'indicateur est stable par rapport à 2005 si l'on raisonne en périmètre constant (i.e. à l'intégration des pensions près). Compte-tenu du caractère très global de l'indicateur (sur l'ensemble du réseau social) l'interprétation du résultat s'avère délicate, tout comme la détermination d'une cible fiable. Cet indicateur prend en compte à la fois l'efficience de l'activité de distribution des aides financières mais également la satisfaction du bien-être social par le biais des crèches, des centres médico-sociaux, des prestations de loisirs… Afin de juger réellement de la performance des résultats atteints, il sera nécessaire de modifier cet indicateur afin d'identifier le coût d'intervention de la chaîne d'action sociale hors opérateur.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 199 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -6704,7 +6515,6 @@ En 2006, l'indicateur est stable par rapport à 2005 si l'on raisonne en périm�
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p200-t332 pages=200 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -6738,7 +6548,6 @@ Le tableau ci-dessus présente la consommation en emplois du programme 212 « So
 -les chiffres pour les personnels civils sont issus du système d’information relatif aux ressources humaines (SIRH) du ministère de la défense, - les chiffres pour les personnels militaires sont issus de l'outil interministériel de décompte des emplois, INDIA-ODE.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 201 -->
 
 <!-- tableau id=p201-t151 pages=201 -->
 - **Titre** : Le tableau équivalent pour les personnels militaires issu du système d’information relatif aux ressources humaines (SIRH) du ministère de la défense est le suivant :
@@ -6772,7 +6581,6 @@ L'écart entre les données du SIRH et INDIA-ODE pour les personnels civils, soi
 -des annulations de crédits ayant permis l'ouverture par décret d'avance de crédits pour le programme 178 « Préparation et emploi des forces » (- 107 M€) ; - des ouvertures de crédits par décret de virement (+ 10 M€), l’annulation par le décret d'avance s’étant révélée trop importante. En fin de gestion, les crédits de paiement consommés ont été inférieurs de 3,32 M€ aux crédits de paiement ouverts.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### LA REPARTITION DES EFFECTIFS DU PROGRAMME
 
@@ -6807,7 +6615,6 @@ Par rapport à ces prévisions, les sorties civiles et militaires du programme 2
 Par rapport à ces prévisions, les entrées civiles et militaires du programme 212 « Soutien de la politique de la défense » sont évaluées pour l'année 2006 à 343 (en physique), correspondant à 162 ETPT. Ils se répartissent en physique entre 41 militaires (soit 22 ETPT) et 302 civils (soit 140 ETPT). Le solde des entrées s'élève à - 87 pour les civils et - 82 pour les militaires.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 203 -->
 
 Ce solde négatif s'explique :
 
@@ -6856,7 +6663,6 @@ Les effectifs réalisés dans le tableau ci-dessus sont exprimés en EMR annuel 
 Sur la base des effectifs constatés financés, les coûts moyens pour le programme 212 « Soutien de la politique de la défense » ne prenant pas en compte les autres dépenses relevant du titre é (cf. infra) se sont établis en 2006 aux valeurs suivantes (coûts moyens indiciaire et indemnitaire hors compte d'affectation spéciale « Pensions » et hors prestations sociales et allocations diverses) :
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p204-t151 pages=204 -->
 | Officiers | Sous-officiers | Militaires du rang | Volontaires | Catégorie A | Catégorie B | Catégorie C | Ouvriers d'État |
@@ -6879,7 +6685,6 @@ Les outils de restitution des dépenses salariales ne permettent pas d'identifie
 -le plan d'amélioration de la condition militaire (PACM) pour un montant total de 25,958 M€ (revalorisation de l'indemnité pour charges militaires), - le fonds de consolidation de la professionnalisation (FCP) pour un montant total de 13,629 M€, - la loi d'orientation et de programmation pour la sécurité intérieure (LOPSI) pour un montant de 18,407 M€, soit un montant global de 57,995 M€. Les crédits inscrits en LFI relatifs au PACM et à la LOPSI ont été consommés en totalité en gestion. En ce qui concerne le FCP, 13,629 M€ ont été consommés en gestion (sur 22,570 M€ inscrits en LFI). Les mesures défense associées au PAGRE (revalorisations indiciaires) et l'indemnité forfaitaire de congé (IFC) (qui concerne l'étranger) inscrites en LFI n'ont pas eu d'effet en 2006 : le décret relatif au PAGRE a été pris le 1er mars 2007 et celui concernant l'IFC a été pris le 20 décembre 2006.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 205 -->
 
 ### GLISSEMENT-VIEILLESSE-TECHNICITE
 
@@ -6924,7 +6729,6 @@ Afin de permettre la nécessaire adaptation du ministère aux nouvelles missions
 -84,8 M€ au titre des restructurations de DCN : * 69,5 M€ au titre des mesures antérieures à la transformation de DCN en société nationale (au 1er janvier 2003) dans le cadre du fonds d'adaptation industrielle – FAI (dégagements des cadres jusqu'au 31 décembre 2002) ; * 15,3 M€ au titre du volet social de la société nationale DCN (indemnités de départ volontaire, indemnités de conversion, indemnités de chômage…).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 -76,9 M€ au titre des restructurations hors DCN, notamment : * 33,6 M€ au titre du dégagement des cadres ; * 34,6 M€ au titre des indemnités de départ volontaire, indemnités de conversion et compléments exceptionnels de restructurations et de mutation. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -6935,7 +6739,6 @@ L'administration centrale a mené une gestion rigoureuse et attentive, mais cont
 -des reports de crédits à hauteur de 1,86 M€ ; - des fonds de concours pour 0,68 M€ ; - des redéploiements de crédits à hauteur de 6,35 M€ issus du périmètre financier de la LPM ; - des annulations de crédits au titre de la contribution à l’ouverture de crédits par le décret d’avance couvrant les surcoûts des opérations extérieures (OPEX) (- 12,95 M€), - des annulations de crédits dans le cadre de la loi de finances rectificative (- 15,81 M€) : la majorité des ces crédits (15,3 M€) auraient dû servir au paiement de l'avance forfaitaire du marché d'externalisation des véhicules de la gamme commerciale – VGC –, mais cette avance n'ayant pas été demandée par le titulaire du marché, les crédits étaient dès lors disponibles ; - un décret de transfert au profit du programme 188 « Recherche dans le domaine de l’énergie  » relevant du ministère de l'économie, des finances et de l'industrie pour assurer le soutien du délégué à la sûreté nucléaire de défense. La ressource totale de l’administration centrale s’élève ainsi à 64,58 M€, soit une diminution de 24,14 M€ par rapport à la dotation budgétaire initiale. Les reports de CP fin 2006, correspondant à des crédits sans emploi, ont été arrêtés à 0,75 M€. La ressource n’est pas répartie de façon homogène sur les actions 1, 2 et 3. L’action 3 représente en effet 93,89 % des crédits dévolus à l’administration centrale en LFI 2006. Les mouvements évoqués supra ont été répercutés sur cette action pour ne pas léser les petites structures incluses dans les actions 1 et 2. L'écart entre la LFI et le réalisé augmente si l'on considère les dépenses nettes. En effet, on doit ajouter 3,3 M€ de crédits disponibles générés par des remboursements tardifs pour des dépenses avancées par l'administration centrale (au titre du soutien de la délégation générale pour l’armement – DGA –, de l'école nationale supérieure de techniques avancées – ENSTA – , de la direction de la protection et de la sécurité de la défense – DPSD –, etc.). On note, par ailleurs, un report de charges structurel de 3 M€.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 207 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -7000,7 +6803,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7032,7 +6834,6 @@ La justification des crédits ci-après développée est construite sur la base 
 Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, les dépenses exécutées sur le titre 3 de l’action 1 (3,57 M€) comprennent des dépenses de fonctionnement (à hauteur de 0,03 M€) qui ne relèvent pas des fonctions de direction et de pilotage mais d’autres actions du programme 212 « Soutien de la politique de défense ». Les dépenses de fonctionnement (imputées au titre 3) relatives aux fonctions de direction et de pilotage s’élèvent à 3,53 M€ (uniquement sur la catégorie 31) et sont analysées dans les tableaux suivants.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 209 -->
 
 <!-- tableau id=p209-t138 pages=209 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31 HLPM)
@@ -7062,7 +6863,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 (1) Le montant des crédits de la JPE présentés dans le PAP (page 165) a été ajusté en retranchant la part des crédits relevant du périmètre financier de la LPM.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Prévus en subvention de charges pour service public en construction budgétaire, les crédits destinés au CEA pour assurer le soutien du délégué à la sûreté nucléaire de défense (DSND) ont été transférés au programme 188 « Recherche dans le domaine de l’énergie » relevant du ministère de l’industrie.  Le montant de 4 270 991 € prévu en PLF à ce titre était regroupé dans le PAP 2006 avec les crédits de subvention à l'Institut de radioprotection et de sûreté nucléaire (IRSN) qui relèvent du périmètre financier de la LPM (cf. ci-dessous) pour un montant total de 7,209 M€ en AE et 6,848 M€ en CP.
 
@@ -7105,7 +6905,6 @@ Le délégué à la sûreté nucléaire de défense (DSND) commande chaque anné
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 211 -->
 
 <!-- tableau id=p211-t174 pages=211 -->
 - **Titre** : DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
@@ -7157,7 +6956,6 @@ L'utilisation de toute la ressource disponible (y compris les reports de CP et l
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7195,7 +6993,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 (1) Dans le PAP 2006 (page 166), la JPE a porté sur un montant de crédits légèrement supérieur (1,316 M€) à celui fixé dans la répartition par programme et action des crédits du PLF (1,315 M€). La ressource de l'action 2 n'a pas subi de variation notable par rapport à la dotation ouverte en LFI. La mise en réserve de crédits a été levée en octobre 2006. Les crédits des organismes relevant de l’action 2 représentent 1,48 % de l’ensemble des crédits d’administration centrale de la LFI 2006 et sont destinés à couvrir en gestion des marchés à imputation multi-actions. En effet, les marchés de fonctionnement de type télématique, informatique, bureautique ou ceux qui se rapportent au fonctionnement courant sont communs aux actions 1, 2 et 3. Par conséquent, pour des raisons techniques, une partie des dépenses effectuées au titre de cette action a été exécutée sur l'action 3. Des différences apparaissent entre la dotation budgétaire 2006 et la dépense exécutée, dues à des difficultés à imputer la dépense exacte à l'action correspondante. Un travail de retraitement a été effectué de façon à retranscrire les dépenses réelles de cette action. En effet, la restitution des dépenses de l'action 2 présente un montant de
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 213 -->
 
 631 965 € qui ne tient pas compte de deux éléments conduisant à augmenter la dépense réelle de l’action 2 de 649 832 € : - d’une part, des dépenses ont été imputées à tort sur l'action 3 alors qu’elles concernaient en réalité les crédits destinés au fonctionnement du CGA (à hauteur de 754 896 €). Il s’agit notamment de dépenses de fonctionnement courant et d'entretien des immeubles effectuées par le service des moyens généraux ; - d’autre part, l'intégralité du montant dû au titre de la compensatrice SNCF pour le programme 212 (160 633 €) a été imputée sur l'action 2 alors que cette dépense concernait également l’action 3. Il a donc été procédé à une reventilation de ce montant ex post. La part de l'action 2 s’élève ainsi à 55 569 € (celle de l'action 3 est de 105 064 €). S’agissant plus particulièrement les dépenses de fonctionnement courant, elles concernent un effectif moyen réalisé de 211, soit un volume d’unité d’œuvre différent de celui indiqué dans le PAP (239) et correspondant au plafond ministériel d’emploi autorisé (PMEA). Par ailleurs, pour les prestations relatives aux déplacements et transports et à la formation des contrôleurs, les dépenses ont permis de financer les déplacements et la formation de 77 contrôleurs des armées (EMR 2006, soit un volume d’unité d’œuvre différent de celui affiché dans le PAP : 133). Cette différence permet d’expliquer l’écart entre la prévision et la consommation pour les dépenses de formation notamment. Le travail de contrôle du CGA implique que la part de la prestation portant sur les frais de déplacement soit importante dans sa dotation globale. Cette catégorie de coûts comprend notamment les dépenses liées à l’indemnité compensatrice SNCF à hauteur de 0,056 M€. En effet, le ministère de la défense verse à la SNCF une indemnité compensatrice en contrepartie de la réduction de 75 % dont bénéficient les militaires (système dit du « quart de place »). Cette indemnité compensatrice, calculée par la SNCF sur la base du trafic réel global des militaires, est répartie entre les programmes budgétaires au prorata des effectifs militaires. Le paiement de l'indemnité compensatrice donne lieu à des avances forfaitaires mensuelles et à un versement annuel d'ajustement du solde de la facture l'année suivante. Les avances forfaitaires pour 2006, en hausse de 9 % par rapport à 2005, sont liées à l'augmentation constatée de la consommation globale pour le ministère de la défense et à la hausse des tarifs SNCF. COÛTS SYNTHÉTIQUES
 
@@ -7218,7 +7015,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7261,7 +7057,6 @@ Compte tenu des difficultés d’imputation rencontrées au cours de la gestion 
 L’action 3, qui représente 93,89 % des crédits dévolus à l’administration centrale en LFI 2006, a été la plus impactée par la levée de la mise en réserve à titre de précaution en octobre 2006 et l'instauration d'une norme de dépense interne au ministère. Ces mesures ont entraîné des décalages dans l'exécution de certains marchés. De plus, 12,95 M€ ont été annulés sur cette action dans le cadre du décret d'avance permettant de financer les surcoûts OPEX.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 215 -->
 
 Par ailleurs, la date de clôture comptable au 19 décembre n'a pas permis de payer l'intégralité des factures. En conséquence, une part des crédits alloués en LFI 2006 n’a pu être utilisée pendant l’année 2006. Les mouvements de ressources (notamment négatifs) ont principalement impacté l'action 3 afin de ne pas pénaliser les autres actions sensibles en terme de missions et fragiles en terme de ressources financières. Les données d’exécution budgétaire relatives aux dépenses de titre 3 de l’action 3 présente un montant de 60,14 M€ qui ne tient pas compte de la ventilation opérée ex post entre les dépenses des actions 2 et 3 : +0,105 M€ de compensatrice SNCF et -0,755 M€ concernant les dépenses de fonctionnement du CGA mais imputés à tort sur l’action 3. Les dépenses relevant de l’action 3 imputées au titre 3 s’élèvent donc à 59,49 M€ (cf. tableau ci-dessus). Si la majorité des dépenses liées au soutien de l’administration centrale de l’action 3 a été imputée au titre 3, 0,084 M€ ont été exécutées sur d’autres titres, suite à des erreurs d’imputation (0,083 M€ sur le titre 5 et 0,001 M€ sur le titre 6). Dès lors, la dépense réelle de l’action 3 relative au fonctionnement de l’administration centrale s’élève à 59,57 M€, soit un écart de 19,19 M€ par rapport à la LFI (78,76 M€). Si l’on ajoute les opérations de régularisation (3,3 M€) conduisant à une dépense nette de 56,27 M€, on obtient un écart de 22,49 M€. En outre, dans le cadre du marché d'externalisation des véhicules légers de la gamme commerciale, 389,86 M€ d’AE ont été engagés en 2006 (le décret d’avance du 23 octobre 2006 avait ouvert à cet effet 307,86 M€, les crédits restant ayant été mobilisés en cours de gestion au sein du programme 212 « Soutien de la politique de la défense »). Ce marché devait générer 15,3 M€ de paiements (en CP) au titre de l'avance forfaitaire. Cependant, le titulaire a renoncé à son versement. La date de notification tardive de ce marché n'a pas permis de redéployer ces crédits qui ont été, au final, annulés dans le cadre de la loi de finances rectificative. En ce qui concerne les activités du centre automobile de la défense (CAD), la perspective de la notification de deux marchés d'externalisation des véhicules légers de la gamme commerciale et des véhicules de fonction en 2008 a entraîné un gel des commandes de ce type de véhicules et des dépenses supplémentaires de maintenance liées au vieillissement du parc. Enfin, les dépenses de fonctionnement courant permettent d'assurer le soutien des entités relevant de cette action mais également des diverses structures du ministère composant l'administration centrale et relevant d'autres programmes, voire d'autres missions. Cette rubrique comprend notamment les dépenses liées à l’indemnité compensatrice SNCF à hauteur de 0,105 M€. En effet, le ministère de la défense verse à la SNCF une indemnité compensatrice en contrepartie de la réduction de 75% dont bénéficient les militaires (système dit du « quart de place »). Cette indemnité compensatrice, calculée par la SNCF sur la base du trafic réel global des militaires, est répartie entre les programmes budgétaires au prorata des effectifs militaires. Le paiement de l'indemnité compensatrice donne lieu à des avances forfaitaires mensuelles et à un versement annuel d'ajustement du solde de la facture l'année suivante. Les avances forfaitaires pour 2006, en hausse de 9% par rapport à 2005, sont liées à l'augmentation constatée de la consommation globale pour le ministère de la défense et à la hausse des tarifs SNCF. Accompagnement de la politique de ressources humaines :
 
@@ -7270,7 +7065,6 @@ En complément de la LFI (91,12 M€), la ressource du titre 3 HLPM destinée à
 -des reports de crédits à hauteur de 14,75 M€ ; - des redéploiements internes au programme (+ 0,87 M€) issus de crédits initialement prévus pour l’action sociale ; - des annulations de crédits dans le cadre de la LFR (- 9,5 M€), par le décret d’avance permettant de couvrir les surcoûts OPEX (- 5,42 M€) et au titre de la contribution à la lutte contre la grippe aviaire et le chikungunya (-0,09 M€). La ressource totale des crédits relatifs à l’accompagnement de la politique de ressources humaines s’élève par conséquent à 91,73 M€, soit une augmentation de 0,61 M€ par rapport à la LFI. Par ailleurs, le report de crédits de 2006 sur 2007 est de 1 M€. Si la quasi-totalité des dépenses de l’action 3 relatives à l’accompagnement de la politique de ressources humaines a été imputée au titre 3 (91,171 M€), 0,001 M€ de dépenses concernant les actions de reconversion ont été exécutées sur le titre 6, suite à une erreur d’imputation.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les dépenses d'indemnisation des accidents du travail et maladies professionnelles, en augmentation importante depuis 2003, se sont élevées à 66,1 M€ en 2006. Elles sont caractérisées par les dispositions prises par le ministère en matière d'indemnisation des victimes de l'amiante (reconnaissance de la faute inexcusable de l'employeur), qui se traduisent par des majorations de rentes et la compensation de préjudices extra-patrimoniaux. Par ailleurs, depuis 2004, le ministère a décidé de faire droit aux demandes de remboursement présentées par le fonds d’indemnisation des victimes de l’amiante (FIVA), au titre de son action subrogatoire. Les dépenses de formation initiale et continue se sont élevées à 12,2 M€ en 2006. Ces crédits ont notamment permis de financer, pour le personnel civil du ministère de la défense, les formations d'adaptation à l'emploi et la formation continue, les formations liées au handicap et aux restructurations, les parcours de valorisation des acquis de l'expérience, les formations des élus HSCT, ainsi que les préparations aux concours et examens professionnels. Les dépenses relatives aux actions de reconversion se sont élevées à 12,9 M€ en 2006, soit la quasi totalité de la dotation budgétaire. Ces crédits ont notamment permis de financer, pour le personnel militaire du ministère de la défense, les actions suivantes :
 
@@ -7292,7 +7086,6 @@ Les dépenses d'indemnisation des accidents du travail et maladies professionnel
 Les études à caractère politique, militaire, économique et sociale (EPMES) sont désormais commandées exclusivement sur le programme 144 « Environnement et prospective de la politique de défense ». Seules les factures relatives à des études anciennes donnent encore lieu à paiement sur le programme 212 « Soutien de la politique de la défense ». A partir de décembre 2006, toutes les études de ce type sont considérées comme soldées sur le programme 212. Au niveau des études de faisabilité, l'écart entre le niveau de consommation et la LFI 2006 (+ 0,265 M€) s'explique par la couverture d'un marché (non prévu lors de la construction budgétaire 2006) relatif à l'organisation et aux missions du Secrétariat général pour l'administration. Le niveau de paiement des études de faisabilité s'explique par la passation fin  2005 de marchés non prévus et qui ont donné lieu à paiement en 2006 (étude sur la mise en œuvre de la LOLF au ministère de la défense). Ce financement a été rendu possible grâce aux reports de crédits de 2005 sur 2006.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 217 -->
 
 <!-- tableau id=p217-t163 pages=217 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7339,7 +7132,6 @@ Les crédits d'investissement ont pour objet de financer l'acquisition des véhi
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p218-t135 pages=218 -->
 - **Titre** : DÉPENSES D’INTERVENTION NE RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
@@ -7390,7 +7182,6 @@ Les crédits d'intervention du FRED (fonds pour les restructurations de la défe
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 219 -->
 
 <!-- tableau id=p219-t135 pages=219 -->
 - **Titre** : SYNTHÈSE LPM ET HLPM
@@ -7443,7 +7234,6 @@ Les crédits d'intervention du FRED (fonds pour les restructurations de la défe
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 41 : Logement familial
 
@@ -7489,7 +7279,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 221 -->
 
 La priorité donnée par le ministre à la politique de logement familial a conduit à redéployer des ressources disponibles à l’affectation sur la sous-action 42 « Infrastructure », la fongibilité a été utilisée au profit de la sous-action 41 « Logement familial ». Les opérations ainsi affectées non engagées feront l'objet d'un engagement puis d'un paiement en 2007. SOUS-ACTION n° 42 : Infrastructure
 
@@ -7525,7 +7314,6 @@ Compte tenu des erreurs d’imputation rencontrées au cours de la gestion 2006,
 - des annulations de crédits dans le cadre de la loi de finances rectificative (-6,91 M€). La ressource totale s’élève par conséquent à 143,75 M€, soit une augmentation de 23,51 M€ par rapport à la LFI. Par ailleurs, le report de crédits de 2006 sur 2007 est de 13,96 M€.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Loyers : Il a été nécessaire de transférer des crédits du titre 5 relevant du périmètre financier de la LPM vers le « hors LPM » afin de faire face aux besoins, compte tenu, notamment, de la hausse des loyers. Entretien immobilier : Suite à de nombreuses erreurs d'imputation, 18,66 M€ de dépenses d’entretien ont été imputées au titre 5 (cf. § « Dépenses d’investissement » ci-dessous), alors qu'il s'agit bien de dépenses de fonctionnement destinées à assurer l'entretien des bâtiments. Le montant réel des dépenses d'entretien s'élève donc à près de 80 M€, soit un écart de 11,75 M€ par rapport à la LFI (68,09 M€). Pour faire face à ces besoins, il a été nécessaire de transférer des crédits du titre 5 relevant du périmètre financier de la LPM vers le « hors LPM ». Fonctionnement SID : En complément de la LFI (16,60 M€), la ressource titre 3 HLPM destinée au fonctionnement du SID a été impactée par :
 
@@ -7568,7 +7356,6 @@ Non dotée en LFI, la ressource titre 5 HLPM destinée au service d’infrastruc
 - des annulations de crédits dans le cadre de la LFR (-0,50 M€). La ressource totale titre 5 s’élève par conséquent à 1,70 M€. Le report de crédits de 2006 sur 2007 est de 0,07 M€ pour le SID, et de 29,68 M€ pour la DMPA.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 223 -->
 
 L’exécution de dépenses en investissement s'explique de la façon suivante :
 
@@ -7609,7 +7396,6 @@ L’écart entre le PLF et la prévision LFI s’explique par un changement de p
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 #### ASPECTS FINANCIERS
 
@@ -7661,7 +7447,6 @@ Le programme a subi des retards techniques et le chantier du transfert de l'éta
 Le programme subit des retards qui décalent les paiements prévus en 2005-2006 à 2007-2008. Les retards sont essentiellement dus à la mise au point des expressions de besoins pour le PSP et en ce qui concerne le transfert de l'EMAT, au retard du maître d'œuvre privé dans la fourniture de son projet et du dossier de permis de construire.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 225 -->
 
 <!-- tableau id=p225-t165 pages=225 -->
 - **Titre** : HOPITAL SAINTE-ANNE DE TOULON CALENDRIER – DATES CLES
@@ -7712,7 +7497,6 @@ Le chantier de construction du nouvel hôpital a accusé un ralentissement, dû 
 Le retard des paiements s'explique par les difficultés rencontrées dans l'acceptation des travaux.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p226-t165 pages=226 -->
 - **Titre** : INFRASTRUCTURE OPERATIONNELLE TIGRE CALENDRIER – DATES CLES
@@ -7760,7 +7544,6 @@ En AE, l’écart important entre le besoin affiché au PLF et la consommation s
 Le niveau de paiements de 2006 a permis de rattraper le retard des paiements sur engagements antérieurs à 2006. Le niveau d'engagement finalement nécessaire en 2006 après recadrage du besoin ne laisse que peu de crédits à couvrir à partir de 2007.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 227 -->
 
 <!-- tableau id=p227-t165 pages=227 -->
 - **Titre** : ECOLE HELICOPTERES FRANCO-ALLEMANDE CALENDRIER – DATES CLES
@@ -7812,7 +7595,6 @@ Les paiements doivent être ajustés régulièrement en fonction des capacités 
 Le programme est terminé, hormis une réouverture prévue en 2007 pour prendre en compte la révision de prix liée au coût de la construction (0,52 M€).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 #### ASPECTS FINANCIERS
 
@@ -7853,7 +7635,6 @@ L’écart entre le PLF et la prévision LFI s’explique par un changement de p
 - 13,012 M€) vers le périmètre financier de la LPM du programme 152 (AE : + 20,645 M€ et CP : + 13,012 M€). Les dépenses portent sur l’entretien des chemins vicinaux. Le ministère de la défense possède un certain nombre d'emprises situées sur le territoire de communes rurales. Auparavant, le ministère versait des subventions aux communes pour qu'elles assurent l'entretien des chemins vicinaux des terrains militaires en continuité avec les chemins communaux. Une difficulté juridique non encore résolue ne permet plus d'utiliser ce mode de financement, mais le ministère prévoit toujours les crédits nécessaires, ce qui explique la sous-consommation de ces crédits.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 229 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -7914,7 +7695,6 @@ En ce qui concerne les crédits de paiement, l'exécution budgétaire est supér
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p230-t150 pages=230 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7956,7 +7736,6 @@ L’écart entre le PLF et la prévision LFI s’explique par un changement de p
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 231 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8001,7 +7780,6 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 - des annulations de crédits ayant permis l'ouverture par décret d'avance de crédits sur le programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale » (- 0,23 M€) et au titre de la contribution à la lutte contre la grippe aviaire et le chikungunya (- 0,16 M€).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 La ressource totale de l’action 6 s’élève par conséquent à 87,18 M€, soit une augmentation de 1,43 M€ par rapport à la LFI. Si la quasi-totalité des dépenses relatives à l’action sociale a été imputée au titre 3 (85,69 M€, cf. tableau ci-dessus), 0,018 M€ ont été imputés au titre 5 suite à des erreurs d’imputation. La dépense totale de l’action 6 s’élève donc à 85,71 M€, soit un écart de 0,05 M€ par rapport à la LFI (85,76 M€). Les dépenses d'action sociale recouvrent essentiellement des dépenses de prestations sociales au bénéfice direct des ressortissants de la défense. Elles comprennent également les dépenses liées au versement de la prestation restauration interministérielle dite « prime ASA », dont le montant individualisé vient en déduction du prix du repas payé par chaque ressortissant concerné au sein des restaurants administratifs du ministère (12,489 M€ en LFI 2006, recensés dans le tableau au titre des actions sociales collectives, soit 12 008 654 repas servis pour une prime par repas de 1,04 €). Les prestations sociales dont peuvent bénéficier les ressortissants sont soit d'ordre individuel (secours, aide ménagère à domicile), soit d'ordre collectif (réservation de berceaux en crèches, actions de prévention, action sociale culturelle). Certaines dépenses sont également assurées : suivi professionnel des agents de l'action sociale (formations, habillement pour certains agents), dépenses d'équipement en matériel informatique et bureautique, fournitures et matériels particuliers adaptés aux handicapés dans le domaine professionnel (aménagement de postes de travail). Enfin, des subventions sont versées à l'institution de gestion sociale des armées (IGeSA), ainsi qu'à des organismes associatifs à but social, sportif, culturel et artistique. A noter aussi que 2,5 M€ ont été redéployés en fin de gestion à partir des actions sociales collectives du fait des retards de consommation enregistrés pour les crédits déconcentrés (difficultés liées au passage en régime LOLF) comme pour les crédits centraux (allongement des délais de passation et d’exécution des marchés pluriannuels de crèches, en raison notamment du transfert en mars 2006 de la fonction de pouvoir adjudicateur au service des moyens généraux).
 
@@ -8027,7 +7805,6 @@ La ressource totale de l’action 6 s’élève par conséquent à 87,18 M€, s
 En construction budgétaire 2006, la subvention accordée à l’institution de gestion sociale des armées (IGeSA) a été budgétée en titre 6 du programme 212 « Soutien de la politique de la défense ». Cette dépense au profit des secours et des actions sociales collectives ne correspondant pas, au sens comptable, à une dépense d'intervention, les crédits afférents ont été recatégorisés et exécutés en gestion 2006 en titre 3. La subvention concernée a été versée à l'institut de gestion sociale des armées (IGeSA) (cf. aussi § « Dépenses de fonctionnement).
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 233 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -8059,7 +7836,6 @@ En construction budgétaire 2006, la subvention accordée à l’institution de 
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -8083,7 +7859,6 @@ Les crédits affichés en LFI 2006 ne correspondent pas tous à des dépenses re
 L'IRSN exerce pour le compte des pouvoirs publics des missions d'expertise et de recherche dans les domaines de la sûreté nucléaire, la sûreté des transports de matières radioactives et fissiles, la protection de l'homme et de l'environnement contre les rayonnements ionisants, la protection et le contrôle des matières nucléaires et produits susceptibles de concourir à la fabrication d'armes, la protection des installations et des transports contre les actes de malveillance. Exerçant des missions dans les domaines relevant de la défense, l'IRSN est opérateur du programme de la défense intitulé « Soutien de la politique de la défense » et a perçu en 2006 une subvention de 3,001 M€ en AE et 2,561 M€ en CP. Cet opérateur est présenté de manière détaillée dans le programme « Recherche dans le domaine des risques et des pollutions » de la mission  « Recherche et enseignement supérieur ».
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 212 Soutien de la politique de la défense 235 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -8190,7 +7965,6 @@ RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p236-t147 pages=236 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -8239,7 +8013,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 212 Soutien de la politique de la défense 237 -->
 
 <!-- tableau id=p237-t113 pages=237 -->
 |  |  |
@@ -8265,7 +8038,6 @@ Le programme « Soutien de la politique de la défense » est le programme de so
 L’écart à la prévision 2006, après ventilation externe, est de - 12,6 M€. Il correspond principalement à la différence entre la prévision de dépense sur le fonds d’adaptation industriel (96,4 M€) et la dépense effective réalisée sur ce poste (77,2 M€).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -8291,7 +8063,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Pour cette première échéance des rapports annuels de performance, l’exercice de calcul des coûts complets des actions de politique publique n’a pu être mené à bien.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2006 Équipement des forces Programme n° 146 241 -->
 
 ### PROGRAMME 146
 
@@ -8309,7 +8080,6 @@ Pour cette première échéance des rapports annuels de performance, l’exercic
 <!-- /sommaire -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8328,7 +8098,6 @@ Le programme 146 « Équipement des forces » regroupe les programmes et opérat
 [^2]: 2 Hors fonds de concours. 3 Les AE et les CP ouverts, qui intégraient des AP et des CP reportés de 2005 sur 2006, ont permis une consommation de crédits excédant les crédits inscrits en LFI.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 146 Équipement des forces 243 -->
 
 Dans le domaine « Projection mobilité soutien », le programme des bâtiments de projection et de commandement (BPC) est en voie d’achèvement. Le premier livré, le MISTRAL, a constitué l’ossature des moyens déployés lors de l’opération BALISTE qui a permis notamment, au cours de l’été 2006, l’évacuation de plusieurs milliers de ressortissants français et étrangers. Un premier avion de transport long rayon d'action (TLRA) a été livré. Enfin, pour ce qui concerne la « Protection sauvegarde », le dernier tir de qualification du programme « Famille de Systèmes Sol-Air Futurs » (FSAF) a été réalisé.
 
@@ -8349,7 +8118,6 @@ Dans le prolongement des actions portées par d'autres programmes et en particul
 La loi de finances pour 2008 correspondra à la dernière annuité de l’actuelle loi de programmation militaire et devra en consolider les acquis. Pour tenir compte du retour d’expérience de la première année d’application complète de la LOLF et afin d’éclairer plus avant la représentation nationale, la nomenclature par destination sera aménagée pour présenter les crédits par systèmes de forces et capacités maîtresses tout en conservant le niveau de détail d’informations nécessaire sur les opérations d’armement principales. Cette modification, qui vise à rendre cohérente la nomenclature du programme avec les structures d’arbitrage capacitaire du ministère de la défense, permettra un éclairage plus pertinent du Parlement sur les grands enjeux d’avenir du programme 146 « Équipement des forces ». RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ### OBJECTIF 1 : Mettre à disposition les équipements des armées en maîtrisant les coûts et les délais
 
@@ -8360,7 +8128,6 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 - INDICATEUR 2.1 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la composante interarmées - INDICATEUR 2.2 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de terre - INDICATEUR 2.3 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine - INDICATEUR 2.4 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de l’air
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 245 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8460,7 +8227,6 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 247 -->
 
 <!-- tableau id=p247-t426 pages=247 -->
 |  | Titre 2 | Autres titres | Total |
@@ -8471,7 +8237,6 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p248-t254 pages=248-250 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -8567,7 +8332,6 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p250-t426 pages=250 -->
 |  | Titre 2 | Autres titres | Total |
@@ -8578,7 +8342,6 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 251 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -8676,10 +8439,8 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 253 -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p254-t254 pages=254-256 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -8775,10 +8536,8 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 257 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -8798,7 +8557,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p258-t237 pages=258 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8836,7 +8594,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 259 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8881,7 +8638,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p260-t137 pages=260 -->
 - **Titre** : ARRÊTÉS DE REPORT
@@ -8945,7 +8701,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 261 -->
 
 <!-- tableau id=p261-t221 pages=261 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -8956,7 +8711,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Équipement des forces Programme n° 146 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8986,7 +8740,6 @@ Action n°04 (28,08%)
 Action n°05 (6,99%)
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 146 Équipement des forces 263 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -9013,7 +8766,6 @@ Le programme est actuellement structuré en quatre actions de composantes (inter
 [^4]: 4 Ces capacités opérationnelles seront mises en œuvre dans le programme 178 « Préparation et emploi des forces ».
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Équipement des forces Programme n° 146 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -9028,7 +8780,6 @@ ACTION n° 04 : Équipement des   forces aériennes
 ACTION n° 05 : Préparation et  conduite des opérations d’armement
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 265 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9061,7 +8812,6 @@ Commentaires techniques : Indicateur PLF2006 conservé en 2007 Cet indicateur es
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 « Équipement des forces ». L'évolution des devis concerne les programmes au stade de réalisation.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p266-t154 pages=266 -->
 - **Titre** : INDICATEUR 1.3 : Taux de réalisation des équipements principaux de la marine
@@ -9101,7 +8851,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur e
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 267 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9118,7 +8867,6 @@ Les trois quarts des jalons prévus en 2006 ont été franchis, dont les princip
 5 L’indicateur 3 prend en compte uniquement la part Marine de l’augmentation de devis du programme Rafale. 6 L’évolution des délais à terminaison du programme AASM est comptée intégralement à la fois sur l’indicateur 3 et l’indicateur 4.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 quatrième système de détection et de contrôle aéroporté amélioré et d’un appareil de transport à long rayon d’action TLRA ainsi que la commande de missiles d’interception, de combat et d’autodéfense MICA. Seuls les programmes AASM (armement air-sol modulaire) et SCCOA (Système de Commandement et de Conduite des Opérations Aériennes) ont connu certaines difficultés industrielles nécessitant le report de certains jalons en 2007. L’évolution des devis a été maîtrisée. Une augmentation de devis concernant le programme Rafale (Air) prend en compte l’entretien des moyens de production et une provision pour le traitement des obsolescences de la tranche suivante7. La cible du programme FSAF (SAMP/T) pour l’armée de l’air a été réduite grâce à l’optimisation de l’organisation de la défense sol-air et le devis du programme SCCOA 3 a été diminué du fait d’une réorganisation permettant de valoriser les synergies de ce programme avec le programme Martha étape 2. L’évolution des délais à terminaison est très nettement inférieure à celle constatée en 2005 et est restée inférieure au plafond 2006. L’augmentation constatée est due pour l’essentiel au décalage de commandes de la version métrique de l’AASM8 consécutif à un ajustement des priorités. Indicateur 1.5: Qualité de la dépense pour l'équipement des forces
 
@@ -9147,7 +8895,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur e
 [^7]: 7 L’indicateur 4 prend en compte uniquement la part Air de l’augmentation de devis du programme Rafale. 8 L’évolution des délais à terminaison du programme AASM est comptée intégralement à la fois sur l’indicateur 3 et l’indicateur 4.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 269 -->
 
 <!-- tableau id=p269-t176 pages=269 -->
 - **Titre** : INDICATEUR 2.3 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine
@@ -9172,7 +8919,6 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur e
 Indicateur 2.1: « Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la composante interarmées » L’écart constaté résulte principalement de la prise en compte de l’engagement d’une tranche conditionnelle du programme M51 sur des reports d’autorisations d’engagement 2005. Indicateur 2.2: « Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l'armée de terre » Cet indicateur montre que l’objectif a été largement dépassé, à savoir la préservation, en exécution, des autres opérations participant à la cohérence opérationnelle de l’armée de terre par rapport aux opérations principales. Indicateur 2.3: « Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine » L'écart constaté résulte principalement de l'engagement réalisé pour le programme Barracuda, engagement supérieur aux crédits inscrits en LFI. Indicateur 2.4:" « Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l'armée de l'air » L'écart constaté résulte principalement d'engagements supérieurs aux crédits inscrits en LFI pour les programmes Rafale, Air, SCOOA 3 et MICA.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -9272,7 +9018,6 @@ Indicateur 2.1: « Indice de réalisation des besoins en autres équipements par
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p272-t606 pages=272 -->
 - **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
@@ -9285,7 +9030,6 @@ Indicateur 2.1: « Indice de réalisation des besoins en autres équipements par
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 273 -->
 
 <!-- tableau id=p273-t131 pages=273-275 -->
 - **Titre** : CONSOMMATION
@@ -9382,7 +9126,6 @@ Indicateur 2.1: « Indice de réalisation des besoins en autres équipements par
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 275 -->
 
 <!-- tableau id=p275-t488 pages=275 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -9410,7 +9153,6 @@ Indicateur 2.1: « Indice de réalisation des besoins en autres équipements par
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -9444,7 +9186,6 @@ L'écart entre les données du SIRH et INDIA-ODE pour les personnels militaires,
 L'écart entre les données du SIRH et INDIA-ODE pour les personnels civils, soit 79 ETPT, résulte des modalités techniques de décompte différenciées entre les deux systèmes, notamment en ce qui concerne les populations non indicées (agents publics Berkani, personnels recrutés locaux) et contractuelles. Les données sur les flux d’entrées-sorties et sur les coûts moyens par catégorie d'emplois présentées ci-après ont été élaborées sur la base des données du SIRH du ministère de la défense. Pour le programme 146 « Équipement des forces », la dépense constatée est supérieure de 8,5 M€ à la prévision de dépense de la LFI. Cet écart s'explique essentiellement par l’imputation en gestion 2006 sur le programme 146 « Équipement des forces » des rémunérations de certains effectifs (personnels militaires de la DGA), qui auraient dû être comptabilisés sur le programme 144 « Environnement et prospective de la politique de défense », leur nouvel employeur.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 277 -->
 
 Ainsi, par rapport à la LFI, la ressource du titre 2 HLPM du programme 146 « Équipement des forces » a été augmentée par des ouvertures de crédits par décret de virement (+ 11,7 M€). En fin de gestion, les crédits de paiement consommés ont été inférieurs de 3,16 M€ aux crédits de paiement ouverts.
 
@@ -9474,7 +9215,6 @@ Pour ce programme, les flux d'entrées civils et militaires ont été évalués 
 Par rapport à ces prévisions, les sorties civiles et militaires du programme 146 « Équipement des forces » sont évaluées pour l'année 2006 à 597 (en physique), correspondant à 313 ETPT. Ils se répartissent en physique entre 161 militaires (soit 77 ETPT) et 436 civils (soit 236 ETPT). Le solde des sorties entre prévision et réalisation s'élève à – 125 pour le personnel civil et – 73 pour les militaires. Pour les personnels militaires, l'essentiel de l'explication du décalage entre prévision et réalisation réside dans les retards de départs en retraite liés à l’évolution des limites d’âge. Pour les personnels civils, les sorties d’ouvriers ont été plus nombreuses que prévues mais partiellement compensées par le ralentissement des sorties d’agents non ouvriers.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### ENTREES REALISEES EN 2006
 
@@ -9590,7 +9330,6 @@ Par rapport à ces prévisions, les entrées civiles et militaires du programme 
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les effectifs réalisés dans le tableau ci-dessus sont exprimés en EMR annuel sur la base des données de la consommation 2006 du programme (valeur au 31/12/06) reprenant les données du SIRH du ministère de la défense pour les civils et les données INDIA-ODE pour les militaires. Les ETPT réalisés par sous-action n'étant pas disponibles, c’est le prorata des ETPT réalisés à l’action par rapport aux ETPT prévus à la sous-action qui est présentés.
 
@@ -9613,7 +9352,6 @@ A noter que ces évaluations sont effectuées sur la base d'hypothèses simplifi
 La valeur moyenne du point fonction publique a augmenté de 1,21 % en 2006 par rapport à 2005. En conséquence, la masse salariale du programme s'est accrue de 3,52 M€ hors CAS Pensions. En outre, l'attribution d'un point uniforme au 1er novembre 2006 a représenté 0,64 M€ sur les deux derniers mois de l'année 2006, hors CAS Pensions.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 281 -->
 
 ### MESURES CATEGORIELLES
 
@@ -9638,7 +9376,6 @@ En 2006, la contribution employeur au compte d'affectation spécial "Pensions" s
 -57,3 M€ au titre des agents titulaires civils (taux de 50,2 %) y compris allocation temporaire d’invalidité ; - 32,9 M€ au titre des ouvriers de l'Etat (taux de 24%) ; - 107,9 M€ au titre des personnels militaires (taux de 100 %).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### AUTRES DEPENSES RELEVANT DU TITRE 2
 
@@ -9659,7 +9396,6 @@ Pour le programme 146, ces autres dépenses concernent notamment :
 -le personnel de réserve (0,13 M€) ; - le chômage (0,6 M€) ; - la cessation anticipée d'activité des travailleurs amiante (0,09 M€).
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 283 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -9730,7 +9466,6 @@ Le montant d’engagement 2006 est à considérer avec le biais suivant :
 -en tant qu'AE affectées non engagées issues de la gestion 2005, ce montant a fait l'objet d'une demande d'ouverture en LFR 2006 ; - ainsi rouvertes, ces AE ont été engagées sur la gestion 2006 au titre de la part incombant à la France dans les engagements pris par l'OCCAR et la NAHEMA vis-à-vis des industriels. Il ne s’agit pas d’engagements nouveaux mais d’une simple régularisation.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9773,7 +9508,6 @@ Le montant d’engagement 2006 est à considérer avec le biais suivant :
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 285 -->
 
 <!-- tableau id=p285-t126 pages=285 -->
 - **Titre** : 4.1 – Calendrier
@@ -9829,7 +9563,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 La commande du premier lot de missiles a été décomposée en deux tranches dont la première a été affermie dès fin 2005. La diminution du montant des engagements de 2006 est une conséquence directe de la commande fin 2005 de 20% du premier lot de missiles ASMPA, la commande 2006 n’a porté que sur les 80% restants du premier lot.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p286-t113 pages=286 -->
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
@@ -9876,7 +9609,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 287 -->
 
 <!-- tableau id=p287-t175 pages=287 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -9925,7 +9657,6 @@ L’écart d’engagement résulte du report à début janvier 2006 d’un engag
 Commentaires : Cf. § 5.1.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 13 : Dissuasion
 
@@ -9971,7 +9702,6 @@ RAP 1 réseau
 La mise en service opérationnelle du réseau SYDEREC a été prononcée en 2006.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 289 -->
 
 <!-- tableau id=p289-t165 pages=289 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -10013,7 +9743,6 @@ L’augmentation des engagements par rapport à la prévision correspond notamme
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p290-t152 pages=290 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -10069,7 +9798,6 @@ L’écart en AE sur Hélios s’explique par des gains liés à la coopération
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 291 -->
 
 <!-- tableau id=p291-t113 pages=291 -->
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
@@ -10114,7 +9842,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p292-t165 pages=292 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -10170,7 +9897,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 293 -->
 
 <!-- tableau id=p293-t156 pages=293 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -10229,7 +9955,6 @@ L’écart en CP s’explique par les mesures prises en gestion pour respecter l
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p294-t113 pages=294 -->
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
@@ -10282,7 +10007,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 (*) Le lot 2 est budgété (**) : L'échéancier de livraison du lot 2 dépend de la commande
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 295 -->
 
 La commande de 2005 a été fractionnée (3ème lot en cours de création) et les livraisons ont été ré-échelonnées. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
@@ -10329,7 +10053,6 @@ La commande de 2005 a été fractionnée (3ème lot en cours de création) et le
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p296-t234 pages=296 -->
 - **Titre** : Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -10379,7 +10102,6 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 1) Autres : SSO, SICA, multiples opérations SIC (aucune opération n'est d'un montant significatif). Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006 L’écart en CP résulte d’ajustements de priorités.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 297 -->
 
 <!-- tableau id=p297-t139 pages=297 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -10432,7 +10154,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 HUS : retards industriels.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p298-t152 pages=298 -->
 - **Titre** : 4.2 - Echéancier commandes-Livraisons
@@ -10501,7 +10222,6 @@ Le décalage des engagements DNG3D s’explique par le glissement de « Kheper �
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 299 -->
 
 ### SOUS-ACTION n° 20 : Soutien interarmées
 
@@ -10546,7 +10266,6 @@ Les crédits LFI de cette sous-action (31 132 €), non identifiés dans la part
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p300-t147 pages=300 -->
 - **Titre** : ACTION n° 02 : Équipement des forces  terrestres
@@ -10592,7 +10311,6 @@ Les crédits LFI de cette sous-action (31 132 €), non identifiés dans la part
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 301 -->
 
 <!-- tableau id=p301-t165 pages=301 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -10652,7 +10370,6 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 I - BESOINS OPERATIONNELS
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -10694,7 +10411,6 @@ Les difficultés industrielles rencontrées en production de série des Tigre HA
 L’écart sur les CP est dû à des retards industriels ainsi qu’aux mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2006.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 303 -->
 
 <!-- tableau id=p303-t139 pages=303 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -10749,7 +10465,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p304-t152 pages=304 -->
 - **Titre** : 4.2 - Echéancier commandes-Livraisons
@@ -10799,7 +10514,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 305 -->
 
 #### III - DESCRIPTION TECHNIQUE
 
@@ -10844,7 +10558,6 @@ Années Avant 2003 2003 2004 2005 2006 Après 2006 Cible totale PAP 406 406 Comm
 Commentaires : Une partie des chars Leclerc livrés en 2006 l'a été en toute fin d'année ; compte tenu des délais de facturation et de paiement, les paiements correspondants sont effectués en 2007.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p306-t139 pages=306 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -10893,7 +10606,6 @@ Commentaires : cf. § 5.1. SOUS-ACTION n° 25 : Combat embarqué
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 307 -->
 
 <!-- tableau id=p307-t156 pages=307 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -10957,7 +10669,6 @@ Commentaires : VBL : livraison de 22 VBL par anticipation fin 2005, de 36 en 200
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p308-t160 pages=308 -->
 - **Titre** : L’écart sur les engagements résulte d’ajustements réalisés sur diverses affaires.
@@ -11001,7 +10712,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Décalage suite à la revue de conception détaillée de mars 2006.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 309 -->
 
 <!-- tableau id=p309-t139 pages=309 -->
 - **Titre** : 4.2 - Echéancier commandes-Livraisons
@@ -11060,7 +10770,6 @@ Commentaires : cf. § 4.2. SOUS-ACTION n° 27 : Combat débarqué - VBCI
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -11120,7 +10829,6 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant
 L’écart en engagements 2006 est dû à un ajustement des priorités (report de 2006 à 2007 d’une commande de logistique série).
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 311 -->
 
 <!-- tableau id=p311-t113 pages=311 -->
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
@@ -11169,7 +10877,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Correction d’une erreur matérielle concernant ERYX (la commande relève du programme 178 en 2006). Les commandes - livraisons du tableau ci-dessus concernent les VAB valorisés.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p312-t191 pages=312 -->
 - **Titre** : 162 VAB fiabilisés ont par ailleurs été livrés en 2006. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -11229,7 +10936,6 @@ Correction d’une erreur matérielle concernant ERYX (la commande relève du pr
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 313 -->
 
 ### SOUS-ACTION n° 29 : Défense sol-air - FSAF
 
@@ -11269,7 +10975,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Suite à la réorganisation de la composante sol-air des armées, l’intégralité des systèmes SAMP/T sont transférés à l’armée de l’air et les livraisons correspondantes sont reprises par la sous-action 4-79.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p314-t165 pages=314 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -11311,7 +11016,6 @@ Commentaires : cf. § 5.1. SOUS-ACTION n° 30 : Défense sol-air
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 315 -->
 
 <!-- tableau id=p315-t156 pages=315 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -11371,7 +11075,6 @@ RMV Mistral : les reports d’AP 2005 ont permis d’effectuer les engagements 2
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p316-t113 pages=316 -->
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
@@ -11419,7 +11122,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 317 -->
 
 <!-- tableau id=p317-t165 pages=317 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -11453,7 +11155,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p318-t152 pages=318 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -11512,7 +11213,6 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 L’écart sur LRM est dû à un dégagement comptable.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 319 -->
 
 <!-- tableau id=p319-t143 pages=319 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -11550,7 +11250,6 @@ L’écart sur LRM est dû à un dégagement comptable.
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p320-t113 pages=320 -->
 |  | PAP | RAP |
@@ -11601,7 +11300,6 @@ Le lancement de SGEA V1+ a été reprogrammé en 2007, compte tenu de la priorit
 L’augmentation du besoin d’AE s’explique par la commande de matériels de lutte contre les objets explosifs improvisés. Cette commande est intervenue en urgence afin de satisfaire un nouveau besoin opérationnel dans le cadre des opérations extérieures.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 321 -->
 
 <!-- tableau id=p321-t139 pages=321 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -11642,7 +11340,6 @@ Pour les écarts sur les paiements après 2006, cf. commentaire § 5.1. SOUS-ACT
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier Il n'y a pas de commandes ou de livraisons majeures dans cette fonction opérationnelle 4.2 - Echéancier commandes-Livraisons
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p322-t191 pages=322 -->
 - **Titre** : Commentaires : cf §4.1 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -11690,7 +11387,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 323 -->
 
 <!-- tableau id=p323-t178 pages=323 -->
 - **Titre** : La date de fin des livraisons série est celle qui correspond à la cible révisée ci-dessous. 4.2 - Echéancier commandes-Livraisons
@@ -11752,7 +11448,6 @@ La cible totale fait l’objet d’une analyse approfondie dans le cadre global 
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 36 : Systèmes d’information et de communication des forces terrestres
 
@@ -11794,7 +11489,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 SIR étape 1 : Une erreur s’était glissée dans le PAP sur les livraisons 2004 (valeur correcte 46). Livraisons de 78 VPC SIR en 2006 : 74 compte tenu de la remarque § 4.1 ci-dessus et 4 du fait de l’acceptation en 2006 de 4 matériels prévus en 2005. ATLAS : Le décalage de livraison du dernier système ATLAS à début 2006 au lieu du dernier trimestre 2005 fait suite à un réajustement de priorités.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 325 -->
 
 <!-- tableau id=p325-t167 pages=325 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -11860,7 +11554,6 @@ L’écart sur les AE résulte des mesures prises en gestion pour respecter les 
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 37 : Renseignement forces terrestres
 
@@ -11902,7 +11595,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 RAPSODIE : réexamen du besoin militaire (réduction de cible).
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 327 -->
 
 <!-- tableau id=p327-t165 pages=327 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -11959,7 +11651,6 @@ RAPSODIE : réexamen du besoin militaire (réduction de cible).
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 38 : Mobilité logistique
 
@@ -12004,7 +11695,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 329 -->
 
 <!-- tableau id=p329-t152 pages=329 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -12055,7 +11745,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p330-t139 pages=330 -->
 - **Titre** : 4.2 - Echéancier commandes-Livraisons
@@ -12120,7 +11809,6 @@ La commande SPRAT a été réalisée fin 2005. En ce qui concerne les autres op�
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 331 -->
 
 Commentaires : cf. 5.1. SOUS-ACTION n° 40 : Autres opérations d’armement des forces terrestres
 
@@ -12171,7 +11859,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p332-t146 pages=332 -->
 - **Titre** : L’écart sur les engagements est dû à des décalages résultant d’un ajustement des priorités.
@@ -12211,7 +11898,6 @@ La STAT est principalement implantée à Satory où l’on trouve 6 groupements 
 (1) Dans le PAP 2006 (page 276), la JPE a porté sur un montant de crédits supérieur (4,6 M€) à celui fixé dans la répartition par programme, action et sous-action des crédits PLF (4,52 M€, cf. tableau ci-dessus), la prestation « type d’activité » ayant été surestimée (678 867 €). En complément de la LFI, la ressource titre 3 HLPM de cette sous-action a été augmentée de reports de crédits à hauteur de 0,46 M€. La ressource totale s’élève donc à 4,97 M€. Le tableau ci-dessus fait apparaître une différence de 897 427 € entre la LFI et les dépenses exécutées. Cette non-consommation des crédits s’explique principalement par une contrainte technique d’imputation des dépenses de carburant par le service des essences des armées (SEA). Cette imputation n’a pu se faire qu’au programme 178, action 2 « préparation des forces terrestres ». La dépense s’est élevée à 830 799 €. Une procédure de remboursement sera initiée en 2007 par l’armée de terre. Par ailleurs, la contrainte technique incriminée a été levée pour l’exécution 2007.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 333 -->
 
 Pour le reste du budget, la différence n’amène pas de commentaires particuliers, la différence entre LFI et exécution s’établissant à 3 % du budget. Hors carburants opérationnels, l’exécution est ainsi globalement conforme à la prévision. Les tableaux ci-dessous présentent la répartition des dépenses, par type, catégories et sous-catégories de coûts. En ce qui concerne les dépenses liées à l’homme et à l’activité, les montants de la dépense par catégories et sous-catégories de coûts reflètent la multiplicité des déplacements de personnel et de matériel entre Satory, où sont basés la majorité des groupements, et les différents camps d’entraînement, dans lesquels sont menés les programmes et opérations d’évaluation des divers matériels, tant en France, qu’en outre-mer ou à l’étranger.
 
@@ -12261,7 +11947,6 @@ Pour le reste du budget, la différence n’amène pas de commentaires particuli
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -12320,7 +12005,6 @@ Pour le reste du budget, la différence n’amène pas de commentaires particuli
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 335 -->
 
 <!-- tableau id=p335-t150 pages=335 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -12363,7 +12047,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 La commande de la première adaptation au M51 des SNLE et le lancement de la production font l’objet de plusieurs marchés dont certains ont été reportés début 2007. Ce report n’a pas d’incidence sur le calendrier global de l’opération. 4.2 - Echéancier commandes-Livraisons
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p336-t139 pages=336 -->
 - **Titre** : SNLE NG :
@@ -12426,7 +12109,6 @@ En AE, les écarts résultent d’un réajustement du besoin d’AE des programm
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 337 -->
 
 Les engagements 2006 ont été réajustés au besoin des programmes compte tenu en particulier du niveau des engagements 2005. Pour l’adaptation M 51, l’écart provient également des AE reportées de 2006 à 2007 pour l’engagement du marché couvrant la commande de la première adaptation au M 51 des SNLE et le lancement de la production.
 
@@ -12469,7 +12151,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Commentaires : Le marché de démantèlement de niveau 2 du « Foudroyant » a été notifié le 22 septembre 2006. 4.2 - Echéancier commandes-Livraisons
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p338-t201 pages=338 -->
 - **Titre** : Sans objet. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -12510,7 +12191,6 @@ SAUVEGARDE
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 339 -->
 
 <!-- tableau id=p339-t204 pages=339 -->
 - **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -12559,7 +12239,6 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p340-t144 pages=340 -->
 - **Titre** : Commentaires : L’écart sur les engagements est lié au recalage de diverses affaires relatives aux bâtiments de servitude et de service public.
@@ -12607,7 +12286,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Commentaires : Le contrat de réalisation du porte avions n°2 (PA2) a été décalé d'un an en coordination avec l'évolution du  calendrier britannique. La livraison du PA2 reste visée en cohérence avec le calendrier de la seconde IPER du Charles de Gaulle, grâce à l’optimisation du calendrier industriel.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 341 -->
 
 <!-- tableau id=p341-t165 pages=341 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -12654,7 +12332,6 @@ Evolution par rapport au PAP : La cible du programme Rafale couvre la fourniture
 Evolution par rapport au PAP : Le périmètre du programme Rafale comprend la fourniture de 58 avions marine, avec leurs optionnels et leurs volants de rechanges divers initiaux selon le contour défini dans le dossier de lancement de la production (DLP). Il comprend également les moyens de maintenance (NTI1, NTI2 et NTI3 s'ils sont communs avec ceux du NTI1 ou du NTI2), un centre de simulation marine et un entraîneur. Un certain nombre d'opérations ne font pas partie du périmètre du programme (par exemple : les moyens de préparation de mission, les armements de l'avion, etc.). Deux avions commandés en 2004 font désormais l’objet d’une tranche conditionnelle suite à l’intégration de la fonction AGL (Armement Guidé Laser) et le développement et l’intégration d’équipements de nouvelle génération III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p342-t262 pages=342 -->
 |  | PAP | RAP |
@@ -12696,7 +12373,6 @@ Evolution par rapport au PAP : Le périmètre du programme Rafale comprend la fo
 Commentaires : L’augmentation de 21 M€ en AE pour le programme Rafale ACM et M88 est liée au besoin supplémentaire nécessaire à l’intégration de la fonction AGL (Armement Guidé Laser) et au développement et à l’intégration d’équipements de nouvelle génération L’augmentation des paiements est principalement liée au report de paiements de 2005 sur 2006 résultant des mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2005. L’avancement du programme est conforme (qualification intervenue dans les délais prévus et livraisons conformes au calendrier).
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 343 -->
 
 <!-- tableau id=p343-t137 pages=343 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -12739,7 +12415,6 @@ SIGLE OU ACRONYME : SCALP-EG NOM DU PRG : SYSTÈME DE CROISIÈRE À LONGUE PORT�
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p344-t165 pages=344 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -12805,7 +12480,6 @@ SIGLE OU ACRONYME : AASM NOM DU PRG : ARMEMENT AIR-SOL MODULAIRE
 I - BESOINS OPERATIONNELS
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 345 -->
 
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -12851,7 +12525,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p346-t113 pages=346 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
@@ -12903,7 +12576,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 347 -->
 
 Post Modernisation SEM : Equipement 1 : le décalage de la première livraison est lié à  une difficulté technique rencontrée lors de la mise au point de l’interface homme-système. Equipement 2 : les décalages sont liés aux délais de la procédure contractuelle (mise en concurrence) et au résultat de la négociation (calendrier de développement, de production et de livraison). Equipements 3 et 4 : l’abandon de l’équipement 3 ayant été décidé postérieurement à la publication du PAP, la date de la première capacité opérationnelle figurant dans le RAP est liée à l’équipement 4. En 2006, le SLPRM et le SP2M EG attendus ont été livrés. Des difficultés de négociation avec l’industriel ont conduit à reporter la commande de 11 SLPRM en 2007. Ce report n’a pas de conséquence opérationnelle. 4.2 - Echéancier commandes-Livraisons
 
@@ -12948,7 +12620,6 @@ Post Modernisation SEM : Equipement 1 : le décalage de la première livraison e
 Commentaires : Cf. § 4.1.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Le nombre de livraisons d’avions Super Étendard Modernisé SEM STD 5 a été réduit en raison d’une évolution de la politique de maintenance et de difficultés liées à l’industrialisation de la modification. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
@@ -12998,7 +12669,6 @@ Le nombre de livraisons d’avions Super Étendard Modernisé SEM STD 5 a été 
 Commentaires : Cf. § 5.1.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 349 -->
 
 <!-- tableau id=p349-t113 pages=349 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
@@ -13044,7 +12714,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p350-t139 pages=350 -->
 - **Titre** : 4.2 - Echéancier commandes-Livraisons
@@ -13104,7 +12773,6 @@ SIGLE OU ACRONYME : MU 90 NOM DU PRG MU 90
 I - BESOINS OPERATIONNELS
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 351 -->
 
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -13150,7 +12818,6 @@ Commentaires : Des retards et aléas techniques ont donné lieu à un plan d’a
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p352-t113 pages=352 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Paiements restants › Total |
@@ -13188,7 +12855,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Commentaires : 60 missiles à autodirecteur électromagnétique et 6 missiles d’entraînement ont été réceptionnés en novembre 2006. A la suite d’une difficulté technique, la réception des missiles à autodirecteur infra rouge a été suspendue ; le problème ayant été identifié et résolu, les livraisons reprendront au cours du premier semestre 2007.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 353 -->
 
 <!-- tableau id=p353-t139 pages=353 -->
 - **Titre** : 4.2 - Echéancier commandes-Livraisons
@@ -13246,7 +12912,6 @@ Commentaires : 60 missiles à autodirecteur électromagnétique et 6 missiles d�
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 53 : Lutte sur mer contre menaces aériennes, maritimes et sous-marines - BARRACUDA
 
@@ -13292,7 +12957,6 @@ Commentaires : L’aboutissement des négociations avec l’industrie et un ajus
 Commentaires :
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 355 -->
 
 Sont comptabilisés dans la consommation, les transferts au CEA. AE : Il était prévu d’affecter en 2006 la dotation LFI et 1100 M€ de report d’AE non affectées en 2005. Ces AE n’ayant pas été reportées en cours de gestion, les AE affectées proviennent de mouvements internes au programme 146 (principalement PA2, voir la sous-action 45).. CP : Il n’y a eu aucun paiement sur 2006 du marché de réalisation, la notification étant intervenue fin décembre 2006. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
@@ -13318,7 +12982,6 @@ LUTTE SUR MER CONTRE MENACES AÉRIENNES, MARITIMES ET SOUS-MARINES – FRÉGATES
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p356-t165 pages=356 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -13376,7 +13039,6 @@ LUTTE SUR MER CONTRE MENACES AÉRIENNES, MARITIMES ET SOUS-MARINES – PAAMS
 I - BESOINS OPERATIONNELS
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 357 -->
 
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -13422,7 +13084,6 @@ Commentaires : La qualification du système est désormais prévue en juillet 20
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p358-t113 pages=358 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
@@ -13471,7 +13132,6 @@ Commentaires : Les réceptions des 2 frégates ont été reportées en raison de
 Commentaires : Voir 4.1
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 359 -->
 
 <!-- tableau id=p359-t191 pages=359 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -13512,7 +13172,6 @@ SIGLE OU ACRONYME : (FSAF) / SAAM NOM DU PRG : FAMILLE SOL AIR FUTUR / SYSTÈME 
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p360-t126 pages=360 -->
 - **Titre** : 4.1 – Calendrier
@@ -13567,7 +13226,6 @@ Commentaires : La livraison de la documentation technique utilisateur a été re
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 361 -->
 
 ### SOUS-ACTION n° 58 : Lutte sur mer contre menaces aériennes, maritimes et sous-marines
 
@@ -13606,7 +13264,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Commentaires : Les travaux de préparation de la réalisation du programme FTL ont été étendus à 2007 dans un contexte de consolidation industrielle.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Le décalage des premières livraisons séries RMV Mistral ainsi que le report de la commande des missiles MM40 B3 résultent d’ajustements des priorités. Des livraisons kits MU90 pour LYNX ont été décalées en raison de difficultés industrielles. 4.2 - Echéancier commandes-Livraisons
 
@@ -13661,7 +13318,6 @@ Le décalage des premières livraisons séries RMV Mistral ainsi que le report d
 Commentaires : L’écart en paiements résulte pour partie de la baisse des engagements et pour partie des mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat en 2006.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 363 -->
 
 <!-- tableau id=p363-t137 pages=363 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -13721,7 +13377,6 @@ SIGLE OU ACRONYME : LUTTE CONTRE LES MINES
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p364-t204 pages=364 -->
 - **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -13782,7 +13437,6 @@ SIGLE OU ACRONYME: BPC NOM DU PRG : BÂTIMENT DE PROJECTION ET DE COMMANDEMENT
 I - BESOINS OPERATIONNELS
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 365 -->
 
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -13825,7 +13479,6 @@ Commentaires : Les réceptions des BPC 1 et 2 ont été reportées en raison de 
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p366-t137 pages=366 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -13861,7 +13514,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Néant.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 367 -->
 
 <!-- tableau id=p367-t165 pages=367 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -13900,7 +13552,6 @@ SIGLE OU ACRONYME:  C4ISR DES FORCES NAVALES
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : II - CONTENU PHYSIQUE Evolution par rapport au PAP : III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP :
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p368-t165 pages=368 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -13952,7 +13603,6 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : II - CONTENU PHYSIQUE E
 * : dont deux centres de télégestion. ** : dont un centre de gestion et une passerelle embarquables. *** 2 configurations OMAR HF NG sous-marins livrées par le programme seront installées après 2007 par SSF. Commentaires : SIC21 : La réduction de cible 101 à 95 correspond d’une part au retrait de la cible des 13 Chasseurs de Mines Tripartites que la marine a choisi de ne pas équiper et d’autre part à l’ajout de 3 états-majors déployables et 4 sites à terre. Cette réduction s’est accompagnée d’une augmentation du nombre de postes utilisateurs. L’étalement des livraisons pour SIC 21 est la conséquence d’une part d’un léger glissement du développement et d’autre part du glissement du calendrier de disponibilité pour entretien des bâtiments. RIFAN : La réduction de cible 65 à 52 correspond aux 13 Chasseurs de Mines Tripartites. L’étalement des livraisons est la conséquence du glissement du calendrier de disponibilité pour entretien des bâtiments.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 369 -->
 
 OMAR : L’étalement des livraisons est la conséquence du glissement du calendrier de disponibilité pour entretien des bâtiments. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (M€ courants)
 
@@ -14001,7 +13651,6 @@ Commentaires : En ce qui concerne les CP, l’écart est dû aux mesures prises 
 Commentaires : L’écart en engagement s’explique essentiellement par le décalage des affaires Telecomarsat et Rifan2 sur la ligne « autres », par le rééchelonnement des commandes SIC 21 et par un moindre engagement sur le programme AGE en raison, d’une part de difficultés rencontrées lors de la contractualisation de la rénovation des bancs de maintenance et d’autre part d’annulation d’évolutions initialement envisagées (ajustement de priorités).
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p370-t113 pages=370 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
@@ -14042,7 +13691,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Mise à niveau et ad
 Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'ensemble des systèmes et équipements
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 371 -->
 
 <!-- tableau id=p371-t165 pages=371 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -14093,7 +13741,6 @@ Le soutien à l’équipement des forces aéronavales est assuré par le centre 
 (1) Dans le PAP 2006 (page 320), la JPE a porté sur un montant de crédits supérieurs (0,140 M€) à celui fixé dans la répartition par programme, action et sous-action des crédits PLF (0,137 M€, cf. tableau ci-dessus). En complément de la LFI, le titre 3 HLPM a bénéficié d'un report de crédits de 2005 sur 2006 de 65 000 € et d'un transfert interne au programme de +3 997 459 € pour la prise en charge d’une dépense non prévue dans le PAP. La ressource totale en 2006 s'élève par conséquent à 4 199 574 €.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Dépenses liées à l’homme : 64 333 €. Ces dépenses correspondent majoritairement aux charges des déplacements liés aux études dans le cadre des programmes d’armement en cours, pour la validation des nouveaux matériels (RAFALE Marine et bâtiments de projection et de commandement). Les autres dépenses liées à l’homme correspondent aux frais de fonctionnement courant nécessaires à ces unités regroupant un effectif global d’environ 256 personnes. Dépenses liées à la structure : Les dépenses liées à la structure sont supportées par le programme 178 « Préparation et emploi des forces ». Dépenses liées à l’activité : 4 073 809 €.
 
@@ -14129,7 +13776,6 @@ Dépenses liées à l’homme : 64 333 €. Ces dépenses correspondent majorita
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 373 -->
 
 <!-- tableau id=p373-t147 pages=373 -->
 - **Titre** : ACTION n° 04 : Équipement des   forces aériennes
@@ -14181,7 +13827,6 @@ Evolution par rapport au PAP : néant.
 Outre le programme Mirage 2000N K3 et l’adaptation à l’ASMPA du Rafale, la sous-action finance la rénovation de l’avionique des ravitailleurs C135 ainsi que la réalisation de véhicules de transport d’armes nucléaires. III - DESCRIPTION TECHNIQUE
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p374-t191 pages=374 -->
 - **Titre** : Evolution par rapport au PAP : néant. IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -14215,7 +13860,6 @@ Commentaires : La rénovation des ravitailleurs C135 a été scindée en deux ph
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 375 -->
 
 <!-- tableau id=p375-t165 pages=375 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -14269,7 +13913,6 @@ Commentaires : Le report à 2007 de la rénovation avionique des ravitailleurs C
 Commentaires : Le report à 2007 de la rénovation avionique des ravitailleurs C135 a eu pour conséquence de limiter les engagements sur la ligne correspondante. Des travaux d’infrastructures pour lesquels les crédits ont été affectés ont vu leur notification différée à début 2007. La réduction du niveau des engagements sur le M 2000 N-K3 est consécutive à un aménagement du calendrier ASMPA (se reporter à la sous action 11).
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p376-t113 pages=376 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur engagements à fin 2006s › 2006 | Paiements sur engagements à fin 2006s › Après 2006 | Paiements sur engagements à fin 2006s › Total |
@@ -14312,7 +13955,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Le TLRA est un quadr
 Evolution par rapport au PAP :
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 377 -->
 
 <!-- tableau id=p377-t165 pages=377 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -14369,7 +14011,6 @@ SIGLE OU ACRONYME : ATF NOM DU PRG : AVION DE TRANSPORT FUTUR (A400M)
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : II - CONTENU PHYSIQUE
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 L'A400M sera un avion de transport quadri moteurs à aile haute. Il disposera d'une forte vitesse de croisière haute altitude et d'une capacité à utiliser des terrains sommaires. Il est également destiné à ravitailler en vol des avions de combat et d'autres A400M.
 
@@ -14423,7 +14064,6 @@ Commentaires : L’industriel AMSL a annoncé en mars 2007 un report de trois mo
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 379 -->
 
 <!-- tableau id=p379-t113 pages=379 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur engagements à fin 2006s › 2006 | Paiements sur engagements à fin 2006s › Après 2006 | Paiements sur engagements à fin 2006s › Total |
@@ -14461,7 +14101,6 @@ Les C130  assurent notamment les missions de projection inter-théâtres, de man
 Commentaires : La notification de la rénovation C130 a été décalée de 2006 vers 2007 en raison des délais de montage de l’opération (besoin militaire et contractualisation). 4.2 - Echéancier commandes-Livraisons 9 Evacuation sanitaire. 10 SAR : Search And Rescue.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p380-t152 pages=380 -->
 - **Titre** : CASA 235
@@ -14515,7 +14154,6 @@ Commentaires : Compte tenu du décalage de l’opération de rénovation des C13
 Commentaires : Cf. § 4.1.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 381 -->
 
 <!-- tableau id=p381-t113 pages=381 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Paiements restants › Total |
@@ -14561,7 +14199,6 @@ Le périmètre du programme Rafale comprend la fourniture de 228 avions air, ave
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p382-t177 pages=382 -->
 - **Titre** : Commentaire : la mise en service opérationnel du premier escadron air est intervenue avec 3 mois d’avance sur le calendrier initial. 4.2 - Echéancier commandes-Livraisons
@@ -14606,7 +14243,6 @@ Commentaires : L’augmentation en AE pour le programme Rafale ACT et M88 est li
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 383 -->
 
 <!-- tableau id=p383-t113 pages=383 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Paiements restants › Total |
@@ -14650,7 +14286,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Biplace dérivé du 
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p384-t139 pages=384 -->
 - **Titre** : 4.2 - Echéancier commandes-Livraisons
@@ -14715,7 +14350,6 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP :
 Evolution par rapport au PAP : Néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : Néant
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 385 -->
 
 <!-- tableau id=p385-t165 pages=385 -->
 - **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -14771,7 +14405,6 @@ Evolution par rapport au PAP : Néant III - DESCRIPTION TECHNIQUE Evolution par 
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 72 : Frappe dans la profondeur - APACHE
 
@@ -14823,7 +14456,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 387 -->
 
 <!-- tableau id=p387-t124 pages=387 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
@@ -14871,7 +14503,6 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 Commentaires : La réception de 10 missiles, initialement prévue en 2006 est intervenue en 2005 et la réception de 20 autres prévue après 2006 a pour sa part été avancée en 2006. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p388-t113 pages=388 -->
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
@@ -14920,7 +14551,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 4.2 - Echéancier commandes-Livraisons
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 389 -->
 
 <!-- tableau id=p389-t126 pages=389 -->
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
@@ -14988,7 +14618,6 @@ SIGLE OU ACRONYME : RESCO NOM DU PRG : RECHERCHE ET SAUVETAGE AU COMBAT
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier 4.2 - Echéancier commandes-Livraisons
 
@@ -15033,7 +14662,6 @@ Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par 
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 391 -->
 
 ### SOUS-ACTION n° 76 : Sûreté du domaine aérien et spatial - MIRAGE 2000-5
 
@@ -15088,7 +14716,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p392-t133 pages=392 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Paiements restants › Total |
@@ -15129,7 +14756,6 @@ Evénements Dates Commentaires : Radars PAR : retard lié aux travaux de décont
 Néant. V – ASPECTS FINANCIERS
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 393 -->
 
 <!-- tableau id=p393-t139 pages=393 -->
 - **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -15195,7 +14821,6 @@ Commentaires : Les écarts sur les engagements 2006 s’expliquent par l'engagem
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Commentaires : L’écart sur la consommation des CP au titre du programme SCCOA3 s’explique essentiellement par des retards industriels et par des ajournements des prestations relatives à la livraison des radars d’approche PAR NG et de certains centres fixes et mobiles. SOUS-ACTION n° 78 : Sûreté du domaine aérien et spatial - MICA
 
@@ -15234,7 +14859,6 @@ Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engage
 Programmes PLF Prévision LFI Consommation Ecart consommation/LFI
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 395 -->
 
 <!-- tableau id=p395-t134 pages=395 -->
 |  |  |  |  |  |  |
@@ -15282,7 +14906,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p396-t126 pages=396 -->
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
@@ -15332,7 +14955,6 @@ Commentaires : La réduction de cible des systèmes SAMP/T destinés à l’arm�
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 397 -->
 
 SDCA : Avions de type AWACS dont les améliorations (radar, communications…) visent à garder une interopérabilité avec les alliés ainsi qu’avec les avions de combat français. MIDE : Missile air-air longue distance. Ce missile sera mis en œuvre à partir de l'avion de combat Rafale dans sa version post F3.
 
@@ -15387,7 +15009,6 @@ Evénements Dates Programmes Jalons 2006 PAP RAP SDCA Livraison du 4
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p398-t113 pages=398 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Paiements restants › Total |
@@ -15438,7 +15059,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE 1. Système de tél�
 4.2 - Echéancier commandes-Livraisons
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 399 -->
 
 <!-- tableau id=p399-t113 pages=399 -->
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
@@ -15487,7 +15107,6 @@ SYSTÈMES D'INFORMATION ET DE COMMUNICATION DES FORCES AÉRIENNES
 I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p400-t217 pages=400 -->
 - **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -15528,7 +15147,6 @@ Commentaires : L’écart en AE s’explique par :
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 401 -->
 
 ### SOUS-ACTION n° 83 : Renseignement des forces aériennes
 
@@ -15575,7 +15193,6 @@ Des ajustements de priorités ont conduit à réduire de 15 à 12 le nombre de n
 . Commentaires : Des ajustements de priorités ont conduit à réduire de 15 à 12 le nombre de nacelles RECO-NG pour l’armée de l’air. La cible du PAP de 6 systèmes incluait 2 systèmes UAV MALE destinés aux Pays-Bas. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p402-t113 pages=402 -->
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
@@ -15639,7 +15256,6 @@ AUTRES : comprend le système de drone intérimaire MALE SIDM Commentaires : Les
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 403 -->
 
 ### SOUS-ACTION n° 84 : Autres opérations d’armement des forces aériennes
 
@@ -15656,7 +15272,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Avions et matériels
 Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'ensemble des systèmes et équipements.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p404-t152 pages=404 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -15717,7 +15332,6 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 405 -->
 
 <!-- tableau id=p405-t139 pages=405 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -15756,7 +15370,6 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 Commentaires : Les écarts sur les engagements 2006 résultent pour l’essentiel d’ajustements de priorités. La réduction des engagements sur les M2000D est liée au résultat de la négociation du marché d’intégration du MIDS (liaison de données tactiques).
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p406-t113 pages=406 -->
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
@@ -15812,7 +15425,6 @@ Le soutien des forces aériennes est assuré par le centre d’expérimentation 
 - d’assurer la formation opérationnelle et technique initiale des unités aériennes appelées à utiliser ces nouveaux matériels ainsi que l’instruction dans certains domaines spécifiques. Son objectif est de permettre la satisfaction au mieux et au plus vite du juste besoin des forces aériennes. Le CEAM comprend les unités suivantes : 1 escadron d’expérimentation de drones, 1 escadron de survie opérationnelle et des parachutistes d’essai, 1 escadron d’expérimentation et de soutien technique, 1 escadron électronique, 1 escadron de chasse, 1 escadron de programmation et d’instruction de la guerre électronique, des équipes de marque. Ces dernières sont attachées aux activités de développement et à l’animation des expérimentations alors que les escadrons sont plus particulièrement chargés de l’exécution des expérimentations. Le CEAM est composé de 902 militaires et ses emprises immobilières représentent 27 300 m2. 2. Dépenses de fonctionnement ne relevant pas du périmètre financier de la LPM (titre 3 HLPM)
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 407 -->
 
 <!-- tableau id=p407-t212 pages=407 -->
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
@@ -15854,7 +15466,6 @@ La formation et l’instruction recouvrent des dépenses de documentation, de lo
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -15914,7 +15525,6 @@ La formation et l’instruction recouvrent des dépenses de documentation, de lo
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 409 -->
 
 <!-- tableau id=p409-t150 pages=409 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -15952,7 +15562,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 Cette sous-action supporte notamment les marchés réalisés par le programme 146 pour le compte d'autres ministères ou d'Etats étrangers (PE/PC).
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p410-t139 pages=410 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -16004,7 +15613,6 @@ Cette sous-action supporte notamment les marchés réalisés par le programme 14
 Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS Néant.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 411 -->
 
 <!-- tableau id=p411-t165 pages=411 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
@@ -16056,7 +15664,6 @@ L’écart entre l’exécution 2006 et le PAP 2006 en CP résulte de divers mou
 Au cours de l’exécution 2005, l’application de la norme de paiements et des ressources extrabudgétaires inférieures à celles prévues en juillet 2005 ont eu pour effet d’augmenter sensiblement les paiements inéluctables en 2006.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### SOUS-ACTION n° 89 : Soutien direction générale de l’armement
 
@@ -16076,7 +15683,6 @@ Au cours de l’exécution 2005, l’application de la norme de paiements et des
 (1) Dans le PAP 2006 (pages 358 et 359), la JPE, exprimée en M€, a porté sur un montant de crédits supérieurs (128,319 M€) à celui fixé dans la répartition par programme, action et sous-action des crédits PLF (128,245 M€, cf. tableau ci-dessus). (2) Les crédits de cette sous-action ont été augmentés, en début de gestion par transfert, des crédits LFI de la sous-action 20 (31 132 €). Si les dépenses relatives au fonctionnement de la DGA ont été exécutées en quasi-totalité sur le titre 3, (155,43 M€), 1,04 M€ de dépenses ont néanmoins été exécutées en titre 5 (achats d’équipement, cf. § dépenses d'investissement ci-après). En outre, s’agissant de la participation au fonctionnement de l’OCCAR, l’essentiel de la dépense (0,94 M€) a été exécuté en titre 6 (cf. § dépenses d'intervention ci-après), soit une dépense totale de 1,13 M€ et une différence de 0,88 M€ par rapport à la dotation LFI de 2,004 M€. Par ailleurs, compte tenu d’une erreur d’imputation, les dépenses SNCF de la DGA (923 278 €) ont été imputées à l’action 1, sous-action 20. Dans un souci de cohérence, cette dépense est toutefois inscrite au sein de la sous-action 89 (cf. tableau ci-dessus). Au total, les dépenses relatives au soutien DGA s’élèvent à 157,41 M€, soit un écart de 29,16 M€ par rapport à la LFI (128,45 M€).
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 413 -->
 
 Commentaire général : En complément de la LFI, la ressource du titre 3 HLPM a été impactée par :
 
@@ -16101,7 +15707,6 @@ Commentaire général : En complément de la LFI, la ressource du titre 3 HLPM a
 - Télématique, bureautique, informatique : 27,56 M€. « Télécommunications et transmissions » : 4,87 M€. « Achat et location de matériels informatiques » : 7,89 M€. « Entretien, maintenance, formation et prestations de services » : 14,80 M€. La DGA exploite beaucoup d’informatique scientifique de part son activité.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Dépenses liées à la structure :
 
@@ -16138,7 +15743,6 @@ Des dépenses d’investissement ont été réalisées alors que les crédits é
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 415 -->
 
 Dépenses spécifiques :
 
@@ -16166,7 +15770,6 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 L’écart entre la LFI et les dépenses effectivement constatées recouvre notamment les crédits transférés au profit du CEA.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p416-t143 pages=416 -->
 - **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
@@ -16220,7 +15823,6 @@ L’écart entre la LFI et les dépenses effectivement constatées recouvre nota
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 146 Équipement des forces 417 -->
 
 # OPÉRATEURS
 
@@ -16236,7 +15838,6 @@ L’écart entre la LFI et les dépenses effectivement constatées recouvre nota
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 OPÉRATEURS PLR 2006 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -16253,7 +15854,6 @@ Créé en 1945, le CEA est un organisme public à caractère industriel et comme
 Les missions du CEA sont décrites dans le programme "recherches scientifiques et technologiques pluridisciplinaires" de la mission "recherche et enseignement supérieur". Les crédits militaires du CEA proviennent de quatre programmes du ministère de la défense : "préparation et emplois des forces", "équipement des forces", "soutien de la politique de défense" et "recherche duale".
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 146 Équipement des forces 419 -->
 
 ### Nature des liens avec l’opérateur
 
@@ -16264,7 +15864,6 @@ La tutelle du CEA est assurée par le ministère de la recherche et de l'enseign
 Dans le cadre de la stratégie de performance du programme, le CEA/DAM a pour objectif de fournir ses prestations dans le respect des délais convenus et avec la meilleure efficacité possible. L'atteinte de ces objectifs est mesurée au moyen d'indicateurs qui portent sur les activités de base de la division d'application militaire du CEA, et notamment le respect des jalons techniques de réalisation des catégories de programmes (têtes nucléaires, simulation, matières et assainissement, surveillance et non-prolifération, propulsion), ainsi que sur la maîtrise des coûts et l'efficacité des dépenses. Les contraintes de confidentialité ne permettent pas de développer les jalons et les objectifs de manière plus précise. Les budgets et emplois du CEA sont présentés de manière détaillée dans le programme 194 « recherches scientifiques et technologiques pluridisciplinaires. En 2006, les versements au CEA se sont poursuivis par la méthode des transferts de crédits. Aucune subvention pour charge de service public n'a été versé pour ce programme.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -16351,7 +15950,6 @@ L’ENERGIE
 L’ENERGIE
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 421 -->
 
 <!-- tableau id=p421-t147 pages=421 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -16396,7 +15994,6 @@ Le programme « Équipement des forces » comprend quatre actions de politique p
 -des rémunérations des personnels de la DGA, à l'exclusion de ceux intervenant au profit du programme « Environnement et prospective de la politique de défense »,
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLR 2006 -->
 
 -des dépenses de fonctionnement et d'investissements propres de la DGA, hors investissements techniques et essais (cf. sous-action « Investissements techniques et essais ») et hors investissements d'informatique générale (sous-action « Conduite des opérations d'armement »). Elle est ventilée, au prorata de leurs crédits respectifs, sur toutes les actions utilisant des moyens de la DGA, qui relèvent du programme « Équipement des forces ». Cette sous-action fournit également un soutien au programme « Environnement et prospective de la politique de défense ».
 
@@ -16429,12 +16026,10 @@ L’écart à la prévision 2006 après ventilation interne est de 1221,3 millio
 Toutes les actions de politique publique du programme bénéficient du soutien du programme « Soutien de la politique de la défense », qui regroupe les fonctions transverses du ministère : fonctions de direction et de pilotage, de contrôle, de gestion centrale, de politique immobilière, de systèmes d'information d’administration et de gestion et d’action sociale. La contribution du programme « Soutien de la politique de défense » s’élève à 116,97 M€, soit 1,2 % du total du programme. Cette contribution se décompose en 36,27 M€ en provenance de l’action « Direction et pilotage », 4,9 M€ en provenance de l’action « Fonction de contrôle », 14,51 M€ en provenance de l’action « Gestion centrale », 37,9 M€ en provenance de l’action « Politique immobilière », 17,74 M€ en provenance de l’action « Systèmes d’information d’administration et de gestion » et 5,65 M€ en provenance de l’action « Action sociale ». Les modalités de répartition de cette contribution sont précisées dans la partie de l’analyse des coûts de ce programme. La sous-action « Soutien aux autres programmes » de l’action « Préparation et conduite des opérations d’armement » du programme « Équipement des forces » retrace la rémunération du personnel (25 ETP) mis à la disposition de la délégation aux affaires stratégiques pour permettre à cette dernière d’assurer, au sein du programme « Environnement et prospective de la politique de défense », la conduite de l’action « Analyse stratégique » et son intervention dans l’action « Diplomatie de défense ». La sous-action « Soutien DGA » de l’action « Préparation et conduite des opérations d’armement » du programme  « Équipement des forces » fournit un soutien aux trois actions du programme « Environnement et prospective de la politique de la défense » qui utilisent les moyens de la DGA, à savoir l’action « Prospective des systèmes des forces », l’action « Maintien des capacités technologiques industrielles » et l’action « Soutien aux exportations d’armement ». Ce soutien, calculé au prorata des crédits respectifs de ces trois actions, s’élève globalement à 107,9 M€. ANALYSE DES RÉSULTATS
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 423 -->
 
 L’écart à la prévision 2006 après ventilation externe est de 22,4 M€ par rapport à un niveau d'exécution constaté de 10,7 Mds€. Cet écart, non significatif, n'appelle aucun commentaire particulier.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -158,7 +157,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Conseil et contrôle de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -191,7 +189,6 @@ Les juridictions financières soutenues par le programme comportent plusieurs en
 La stratégie de contrôle 2022 des juridictions financières (Cour et CRTC) s’est inscrite dans le plan triennal 2022-2024 dont la détermination a été effectuée en conférences de programmation réunies par le Premier président de la Cour des comptes. Les thématiques principales de ce plan portent sur la qualité de l’action publique, l’efficacité, l’efficience et la soutenabilité des politiques publiques et la maîtrise des risques d’atteinte à la régularité et à la probité.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Conseil et contrôle de l'État Mission 9 -->
 
 L’année 2022 se caractérise par un retour progressif à une situation « nominale » par rapport aux années 2020 et 2021, particulièrement impactées par la crise sanitaire. Cette sortie de crise s’est notamment illustrée par une reprise des missions et déplacements temporaires, des séminaires et des formations en présentiel, lesquels avaient été grandement ralentis avec les normes sanitaires.
 
@@ -226,7 +223,6 @@ Les principaux axes de la réforme en sont les suivants :
 - Le resserrement de 233 à 175 membres, notamment par la suppression des personnalités qualifiées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Un collège de déontologie a été installé le 24 mars 2022 et a déjà proposé un code de déontologie. Par ailleurs, pour tenir compte de cette réforme au niveau organisationnel, de nouvelles directions ont été créées :
 
@@ -257,7 +253,6 @@ La CNDA reste cependant confrontée à un double défi. En effet, elle doit atte
 Enfin, le Conseil d’État veille au maintien de la qualité de son activité consultative. Face à un volume de normes qui a doublé en 15 ans, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ces mesures ont permis aux sections administratives d’atteindre les objectifs cibles pour 2022 (99 % des lois et ordonnances et 97 % des décrets examinés en moins de deux mois), alors même que la complexité et le volume des textes soumis à l’examen du Conseil d’État se sont accrus.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Conseil et contrôle de l'État Mission 11 -->
 
 ##### PROGRAMME 164 « COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES »
 
@@ -313,7 +308,6 @@ Parmi ceux-ci, 4 avis ont été rendus sur saisine du Premier ministre :
 - Les métiers de la cohésion sociale (juillet 2022) ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Le Conseil a également adopté une résolution par l’assemblée plénière (SFEC : quelle gouvernance pour la transition écologique ? en juin 2022) et a réalisé une étude (Quelle place pour le nucléaire dans le mix énergétique français ? Expérimentation de la méthode de clarification des controverses ; juin 2022) .
 
@@ -348,7 +342,6 @@ Il ressort que 76 % des recommandations suivies par les juridictions financièr
 Les juridictions financières maintiennent un objectif de 75 % dans la mise en œuvre, partielle ou totale, de leurs recommandations. Cette cible, conforme au résultat moyen observé au cours des cinq dernières campagnes, tient compte des caractéristiques parfois très diverses des recommandations. Certaines, qui portent sur la gestion des administrations et organismes contrôlés, peuvent être mises en œuvre rapidement, alors que celles qui touchent à leur stratégie appellent parfois des changements de fond des politiques publiques concernées. Par conséquent, les processus décisionnels qui les concernent sont plus longs et leur mise en œuvre plus difficile.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Conseil et contrôle de l'État Mission 13 -->
 
 ##### OBJECTIF 3 : Réduire les délais de jugement (P165)
 
@@ -391,12 +384,10 @@ Avec 61 552 nouveaux recours enregistrés en 2022, les entrées ont baissé de 
 Le nombre de décisions rendues reste élevé avec 67 142 décisions. Cela représente une baisse de 2 % par rapport à 2021 mais constitue toujours un niveau de sorties supérieur à celui de 2019, dernière année d’activité normale (+1 %). Ce résultat montre un engagement important de la Cour alors que l’activité juridictionnelle a été perturbée par un mouvement de protestation des avocats au début de l’année 2022 qui a entraîné le renvoi de 5 000 dossiers à une audience ultérieure.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Le stock a été réduit et s’établit à 27 763 affaires en 2022 contre 33 353 dossiers en 2021. Le délai moyen de jugement global, qui s’était dégradé en 2020 sous l’effet de la crise sanitaire, s’est à nouveau amélioré en 2022 et s’établit à 6 mois et 16 jours contre 7 mois et 8 jours en 2021, soit un gain de 22 jours. Pour les procédures ordinaires, il s’établit à 7 mois et 5 jours contre 8 mois et 16 jours fin 2021 soit un gain de 41 jours. En revanche pour les procédures accélérées, le délai a été affecté par le mouvement de protestation des avocats de cinq mois en début d’année et passe à 5 mois et 8 jours contre 4 mois en 2021. Quant au délai prévisible moyen de jugement, qui traduit la capacité de la juridiction à juger la totalité des affaires en stock, il baisse significativement. Il s’établit à 4 mois et 29 jours contre 5 mois et 25 jours à la fin de l’année 2021, soit une baisse de près de 1 mois. Une activité normale devrait permettre de se rapprocher en 2023 des objectifs de délai, tels qu’ils ont été fixés par la loi, si aucun événement ne vient perturber la productivité de la Cour.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Conseil et contrôle de l'État Mission 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -441,7 +432,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -495,7 +485,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Conseil et contrôle de l'État Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -559,7 +548,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil et contrôle de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 19 -->
 
@@ -568,7 +556,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 165 : Conseil d'État et autres juridictions administratives
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -599,7 +586,6 @@ Le dispositif de question prioritaire de constitutionnalité (QPC), entré en vi
 En 2022 les tribunaux administratifs et les cours administratives d’appel ont enregistré 427 QPC. Les deux niveaux de juridiction ont transmis 21 QPC au Conseil d’État, soit un taux de transmission de 5 %. Le Conseil d’État en a examiné 148 et en a transmis 33 au Conseil constitutionnel, soit un taux de transmission de 22,5 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Bilan stratégique Programme n° 165 21 -->
 
 Pour ce qui concerne l’activité consultative du Conseil d’État, l’objectif fixé était d’examiner 95  % des projets de lois et ordonnances et 80 % des projets de décrets en moins de 2 mois. Cet objectif est largement atteint.
 
@@ -630,7 +616,6 @@ Par ailleurs, la généralisation à la totalité des juridictions d’une déma
 ##### INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -676,7 +661,6 @@ Mode de calcul: somme des délais de jugement des dossiers de l’année (y comp
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 23 -->
 
 Commentaires techniques
 
@@ -717,7 +701,6 @@ Le nombre de décisions rendues reste élevé avec 67 142 décisions. Cela repr
 Le stock a été réduit et s’établit à 27 763 affaires en 2022 contre 33 353 dossiers en 2021. Le délai moyen de jugement global, qui s’était dégradé en 2020 sous l’effet de la crise sanitaire, s’est à nouveau amélioré en 2022 et s’établit à 6 mois et 16 jours contre 7 mois et 8 jours en 2021, soit un gain de 22 jours. Pour les procédures ordinaires, il s’établit à 7 mois et 5 jours contre 8 mois et 16 jours fin 2021 soit un gain de 41 jours. En revanche pour les procédures accélérées, le délai a été affecté par le mouvement de protestation des avocats de cinq mois en début d’année et passe à 5 mois et 8 jours contre 4 mois en 2021. Quant au délai prévisible moyen de jugement, qui traduit la capacité de la juridiction à juger la totalité des affaires en stock, il baisse significativement. Il s’établit à 4 mois et 29 jours contre 5 mois et 25 jours à la fin de l’année 2021, soit une baisse de près de 1 mois. Une activité normale devrait permettre de se rapprocher en 2023 des objectifs de délai, tels qu’ils ont été fixés par la loi, si aucun événement ne vient perturber la productivité de la Cour.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLR 2022 -->
 
 1.2. La CNDA a priorisé en 2022 le jugement des dossiers les plus anciens. Toutefois, la proportion des affaires de plus d’un an en attente de jugement s’est dégradée sous l’effet du mouvement de protestation des avocats ayant entraîné le renvoi de 5 000 affaires et passe à 16,7 % contre 12,1 % fin 2021. La juridiction poursuit ses efforts pour assainir son stock.
 
@@ -757,7 +740,6 @@ Mode de calcul :
 - le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les décisions de la Cour nationale du droit d’asile, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 25 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -807,7 +789,6 @@ Nombre d’affaires réglées devant la Cour nationale du droit d’asile au cou
 Les données brutes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les données nettes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période hormis celles référencées comme appartenant aux séries (affaires relatives à une question ayant déjà fait l’objet d’une décision juridictionnelle et n’appelant pas de nouvelle appréciation ou qualification de faits).
 
@@ -863,7 +844,6 @@ Dans les tribunaux, le nombre de dossiers traités par magistrat a augmenté et 
 Dans les CAA, le nombre de dossiers traités par magistrat, en légère baisse, est inférieur aux prévisions. Ce résultat s’explique essentiellement par la priorité mise sur le traitement de dossiers anciens souvent complexes.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 27 -->
 
 Le nombre de dossiers traités par agents de greffe est directement corrélé à l’activité des juridictions. En 2022, cet indicateur progresse pour les TA pour lesquels il est supérieur aux prévisions. Dans les CAA, il suit la même tendance que celle observée pour les magistrats.
 
@@ -907,12 +887,10 @@ Les sections administratives ont connu une activité soutenue en 2022 : elles o
 Les formations administratives ont adapté leur rythme d’activité à l’augmentation de leur charge afin de maîtriser les délais d’examen des textes qui leur étaient soumis : elles ont ainsi rendu plus de 98 % de leurs avis dans un délai inférieur à deux mois.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’aridité des chiffres ne doit pas dissimuler la complexité croissante du travail des sections, saisies de textes techniques et sensibles qui traduisent la nature des problématiques auxquelles notre pays fait actuellement face. D’importants projets de texte proposant des évolutions institutionnelles et de politiques publiques majeures ont ainsi été soumis à l’examen du Conseil d’État. Tel est notamment le cas du projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, du projet d’ordonnance relatif au régime de responsabilité financière des gestionnaires publics, ainsi que des textes intervenus dans les domaines de la consommation et du numérique. La tendance, qui semble s’ancrer, de l’élargissement du périmètre et de la complexification des dispositions juridiques envisagées, conduit le Conseil d’État à adapter son travail.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 ## Présentation des crédits
 
@@ -971,7 +949,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1022,7 +999,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 <!-- tableau id=p031-t354 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1057,7 +1033,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1097,7 +1072,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil d'État et autres juridictions administratives Programme n° 165 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1146,7 +1120,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1195,7 +1168,6 @@ L’amendement de -0,1 M€ en AE et CP résulte d’un mouvement relatif au Pl
 En LFI 2022, le budget du programme 165 « Conseil d’État et autres juridictions administratives » a été fixé, hors fonds de concours et attributions de produits, à 441,80 M€ en AE et 481,13 M€ en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 35 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -1230,7 +1202,6 @@ La loi de finances rectificative du 1er décembre 2022 a annulé 2 557 882 �
 Le décret de transfert n° 2022-15-12 du 2 décembre 2022 a annulé 30 000 € en AE et CP au bénéfice du programme 148 dans le cadre de la plate-forme interministérielle de formation MENTOR et a ouvert 20 000 € en AE et CP en provenance du programme 147 au titre de la compensation des délégués du préfet pour la mise en œuvre de la politique de la ville.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1273,7 +1244,6 @@ Au titre de l’exercice 2022, aucune opération de fongibilité asymétrique n�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 37 -->
 
 <!-- tableau id=p037-t152 pages=37 -->
 - **Unité** : (en ETPT)
@@ -1311,7 +1281,6 @@ L’écart entre le plafond autorisé (4 286 ETPT) et la consommation (4 219�
 Le schéma d’emplois de +41 ETP, initialement prévu pour 2022, a été majoré en gestion de 31 ETP au titre du rattrapage de la sous-exécution du schéma d’emplois 2021. La réalisation 2022 s’est établie à +72  ETP, soit la totalité de l’autorisation. Les recrutements ont concerné les agents de greffe et les magistrats administratifs.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1359,7 +1328,6 @@ L’écart entre la prévision et la réalisation est dû à des recrutements in
 Les écarts par action entre prévision et réalisation sont liés à un rythme différent de recrutement dans l’année qui peut générer un impact en ETPT à la hausse ou à la baisse. Par ailleurs, une part plus importante d’ ETPT a été affectée à l’action soutien en exécution.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1417,7 +1385,6 @@ Les agents de greffe (hors assistants de justice) sont gérés conjointement par
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 L’allocation d’aide au retour à l’emploi a concerné 200 personnes en 2022 pour un montant de 0,8 M€.
 
@@ -1463,7 +1430,6 @@ L’écart à la baisse entre prévision et exécution de la contribution au CAS
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » comprend le remboursement 2021 des personnels mis à disposition.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 41 -->
 
 La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique » comprend le remboursement 2022 des personnels mis à disposition (-1,2 M€) et le montant des primes d’installation 2022 (0,01 M€).
 
@@ -1510,7 +1476,6 @@ Les coûts moyens d’entrée et de sortie sont susceptibles de faire apparaîtr
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 Les mesures catégorielles ont représenté un montant de 9 709 075 € en 2022. L’écart par rapport à la prévision du PAP (1 042 020 €) est dû aux mesures intégrées en gestion, notamment la revalorisation indemnitaire des magistrats et la revaloriation de l’IFSE des agents de greffe.
 
@@ -1535,7 +1500,6 @@ Le programme « Conseil d’État et autres juridictions administratives » ne
 La ligne « Autres » correspond aux dépenses d’action médicale et sociale (frais de gestion pôle emploi, produits pharmaceutiques et vaccins, prothèses et matériels pour agents handicapés, honoraires médecin, chèques cadeaux de Noël, enquête climat social, aides aux études, frais de fonctionnement de la Fondation d’Aguesseau).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 43 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -1570,7 +1534,6 @@ Les marchés de travaux pour la restructuration des espaces recevant le public d
 Les études de programmation pour le relogement de la cour administrative d’appel de Versailles se sont poursuivies en concertation avec le rectorat, afin notamment de prendre en compte les nouveaux usages de travail dans la définition des surfaces.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p044-t140 pages=44 -->
 - **Titre** : RATIO D'EFFICIENCE BUREAUTIQUE
@@ -1584,7 +1547,6 @@ Les études de programmation pour le relogement de la cour administrative d’ap
 Le changement de modèle d’écran et l’augmentation des matériels (830 PC ont été achetés en 2022) justifient cette augmentation.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1618,7 +1580,6 @@ Le changement de modèle d’écran et l’augmentation des matériels (830 PC o
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 Le montant des engagements non soldés au 31/12/2022 s’élève à 204,5 M€. Il correspond :
 
@@ -1633,7 +1594,6 @@ Le montant des engagements non soldés au 31/12/2022 s’élève à 204,5 M€.
 - pour les frais de justice, au report des engagements non soldés relatifs aux prestations d’interprétariat, soit 4,2 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 47 -->
 
 ### Justification par action
 
@@ -1661,7 +1621,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1703,7 +1662,6 @@ Il existe actuellement neuf cours administratives d’appel (Bordeaux, Douai, Ly
 Les cours administratives d’appel sont organisées et se prononcent conformément aux dispositions du code de justice administrative.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 49 -->
 
 Elles sont présidées par un conseiller d’État et sont composées de présidents de chambre, d’assesseurs, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public.
 
@@ -1741,7 +1699,6 @@ Les tribunaux administratifs ont été créés en 1953. Ils sont depuis cette da
 Il existe 42 tribunaux, dont 31 en France métropolitaine (Amiens, Bastia, Besançon, Bordeaux, Caen, Cergy-Pontoise, Châlons-en-Champagne, Clermont-Ferrand, Dijon, Grenoble, Lille, Limoges, Lyon, Marseille, Melun, Montpellier, Montreuil, Nancy, Nantes, Nice, Nîmes, Orléans, Paris, Pau, Poitiers, Rennes, Rouen, Strasbourg, Toulon, Toulouse, Versailles), auxquels s’ajoutent 11 tribunaux administratifs d’outre-mer (Guyane, Martinique, La Réunion, Nouvelle-Calédonie, Guadeloupe, Saint-Pierre-et-Miquelon, Polynésie française, Mayotte, Wallis et Futuna, Saint-Barthélemy et Saint-Martin). Ils ont succédé, avec de profonds changements, aux conseils de préfecture qui avaient été créés dans chaque département par la loi du 28 pluviôse an VIII.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 Les tribunaux administratifs sont organisés et se prononcent conformément aux dispositions du code de justice administrative.
 
@@ -1779,7 +1736,6 @@ Les dépenses de fonctionnement constatées sur cette action résultent d’une 
 L’action 4 recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 51 -->
 
 Le Conseil d’État est conseiller du Gouvernement. Il examine les projets de loi et d’ordonnance, avant que ceux-ci ne soient soumis au Conseil des ministres, ainsi que les projets de décrets en Conseil d’État. Il émet un avis sur la régularité juridique des textes, sur leur forme et sur leur opportunité administrative. Sauf exceptions, le Gouvernement n’est pas tenu de suivre l’avis du Conseil d’État, mais il ne peut retenir que le texte adopté par le Conseil d’État ou le projet qui lui a été soumis. Le Conseil d’État peut, par ailleurs, être consulté par le Gouvernement sur toute question ou difficulté d’ordre juridique ou administratif.
 
@@ -1808,7 +1764,6 @@ En 2022, 94 ETPT ont été affectés à cette action, soit 27 agents, 65 membre
 La consommation des crédits est inférieure à la prévision, en raison d’une légère sous consommation d’ ETPT des membres.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p052-t161 pages=52 -->
 - **Titre** : ACTION 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités
@@ -1848,7 +1803,6 @@ Elle intègre enfin les magistrats administratifs affectés à la commission du 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 53 -->
 
 En 2022, 101 ETPT ont été affectés à cette action, soit 16 membres du Conseil d’État, ainsi que 43 magistrats, 28 agents de greffe et 14 agents du Conseil d’État et de la CNDA
 
@@ -1889,7 +1843,6 @@ En 2022, 668 ETPT ont été affectés à l’action soutien, soit 13 membres du
 Le vice-président, le secrétaire général, les secrétaires généraux adjoints, le chef de la mission d’inspection des juridictions administratives et les responsables du centre de documentation du Conseil d’État, ainsi que la présidente de la CNDA pour la moitié de son temps, soit 8 ETPT de membres du Conseil d’État.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 Les agents des services administratifs et des services gestionnaires du Conseil d’État (les services du secrétariat général, le cabinet, la direction de la prospective et des finances, la direction des ressources humaines, la direction de l’équipement, la direction des systèmes d’information, la direction de la bibliothèque et des archives, la direction de la communication et le centre de formation de la juridiction administrative), soit 293 ETPT d’agents du Conseil d’État.
 
@@ -1930,7 +1883,6 @@ Les dépenses de fonctionnement courant (hors frais de justice) sont imputées s
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 55 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -1960,7 +1912,6 @@ L’action 7 retrace l’activité de la Cour nationale du droit d’asile (CNDA
 La CNDA est une juridiction administrative unique, à caractère national, qui juge en premier et dernier ressort les décisions d’une seule autorité administrative : l’Office français de protection des réfugiés et apatrides (OFPRA). La CNDA a compétence exclusive – c’est aussi son activité exclusive – pour juger les actes de cette administration, sous le contrôle de cassation du Conseil d’État.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2022 -->
 
 La CNDA concentre la totalité du contentieux provoqué par les décisions de refus opposées par l’OFPRA aux demandeurs d’asile. Le taux de refus, ainsi que le taux très élevé de recours contre ces décisions de refus placent la juridiction directement dans le sillage des fluctuations d’activité de l’OFPRA et, d’une façon plus générale, du nombre d’étrangers demandeurs d’asile. Le niveau de l’activité juridictionnelle est donc essentiellement la conséquence, d’une part, du nombre de demandeurs d’asile qui se présentent en France (ce nombre est fluctuant, puisqu’il est fonction des événements géopolitiques qui se produisent dans le monde), et d’autre part, du rythme de l’activité de l’OFPRA.
 
@@ -1995,7 +1946,6 @@ La réalisation est inférieure à la prévision et s’explique par l’impact 
 # PROGRAMME 126 : Conseil économique, social et environnemental
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2026,7 +1976,6 @@ Une volonté de montée en puissance des relations croisées avec les CESER (o
 Enfin, cette année a été l’occasion d’initier une modernisation des systèmes d’information au moyen d’un audit sur la sécurité informatique et de la définition d’une stratégie numérique pour le CESE.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Conseil économique, social et environnemental Bilan stratégique Programme n° 126 59 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2047,7 +1996,6 @@ Enfin, cette année a été l’occasion d’initier une modernisation des syst�
 ##### INDICATEUR 2.3 : Gestion environnementale de l'institution
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2094,7 +2042,6 @@ Pour le premier indicateur, le CESE dispose de son propre suivi. En ce qui conce
 Source des données :  CESE
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conseil économique, social et environnemental Programme n° 126 61 -->
 
 #### INDICATEUR
 
@@ -2140,7 +2087,6 @@ Pour rappel, le Fonds de dotation Co-Construire créé fin 2020 a pour objet la 
 - L’accessibilité et l’aménagement de la terrasse Albert de Mun (2 M€)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 Objectifs et indicateurs de performance PLR 2022 -->
 
 - L’étanchéité de la terrasse, de la Rotonde et de l’aile Iéna (110 k€), financé sur des crédits obtenus en 2021
 
@@ -2178,7 +2124,6 @@ Pour la seconde année, ces taux tiennent compte de la présence physique des me
 Source des données :  CESE
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conseil économique, social et environnemental Programme n° 126 63 -->
 
 #### INDICATEUR
 
@@ -2231,7 +2176,6 @@ Toutefois, et afin notamment de créer du lien entre les membres et permettre un
 Le taux de présence en section se situe à 65 %, en deçà de l’objectif fixé. La gouvernance a rappelé l’importance d’un retour en présentiel afin d’améliorer significativement la comptabilisation des présences.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Indicateur 2.2
 
@@ -2242,7 +2186,6 @@ Les dépenses de fonctionnement par membre en 2022 restent maîtrisées. Le pou
 La hausse de consommation d’eau en 2022 est justifiée par le fait qu’une fuite a générée une perte de 600  m³. La consommation de gaz est, en revanche, en baisse par rapport aux années ultérieures. La consommation d’électricité est en baisse pour partie en raison de la panne du système de refroidissement d’air d’une aile du bâtiment durant la période estivale.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil économique, social et environnemental Programme n° 126 65 -->
 
 ## Présentation des crédits
 
@@ -2285,7 +2228,6 @@ La hausse de consommation d’eau en 2022 est justifiée par le fait qu’une fu
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2320,7 +2262,6 @@ La hausse de consommation d’eau en 2022 est justifiée par le fait qu’une fu
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil économique, social et environnemental Programme n° 126 67 -->
 
 <!-- tableau id=p067-t222 pages=67 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2363,7 +2304,6 @@ La hausse de consommation d’eau en 2022 est justifiée par le fait qu’une fu
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p068-t164 pages=68 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -2402,7 +2342,6 @@ La hausse de consommation d’eau en 2022 est justifiée par le fait qu’une fu
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 69 -->
 
 ## Justification au premier euro
 
@@ -2445,7 +2384,6 @@ Les attributions de produits correspondent à l’organisation au CESE de colloq
 Elles se composent à 71 % de recettes de location, à 17 % du mécénat, en particulier grâce à la mise en place d’un fonds de dotation depuis 2020, et à 12 % du remboursement des frais techniques engagés dans l’organisation des évènements.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p070-t136 pages=70 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2491,7 +2429,6 @@ Il est à noter qu’un mouvement spécifique prévu dans le cadre de la crise 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 71 -->
 
 La sous consommation du plafond d’emplois (-8,74) correspond à la stratégie d’emploi du CESE. En effet, avant l’arrivée d’un nouveau secrétaire général, les recrutements ont été gelés. En revanche, dès son arrivée en mai 2022, un desserrement de la stratégie emploi s’est réalisé progressivement.
 
@@ -2533,7 +2470,6 @@ S’agissant des corrections techniques, elles correspondent à des entrées et 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p072-t136 pages=72 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2583,7 +2519,6 @@ Il convient de préciser que le Conseil économique, social et environnemental a
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 73 -->
 
 <!-- tableau id=p073-t136 pages=73 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2645,7 +2580,6 @@ Au titre de l’exécution 2022 (35 709 432 €), l’exécution du CAS (2 6
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2022 -->
 
 Le décalage entre le total « Éléments salariaux », à hauteur de 35,71 M€ en 2022, et la consommation de crédits de titre 2 indiquée dans les éléments de synthèse du programme, à hauteur de 35,52  M€, correspond à la consommation de 0,2 M€ d’attributions de produit, qui constituent des crédits de titre 5 non budgétés en LFI 2022.
 
@@ -2684,7 +2618,6 @@ La modification de l’échelonnement indiciaire des agents de catégorie B (cor
 La rubrique « Autre » comprend des dépenses d’action sociale spécifiques au CESE, notamment dans le cadre de l’accompagnement des personnels et de leurs enfants pour leur scolarité.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 75 -->
 
 <!-- tableau id=p075-t164 pages=75 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2720,7 +2653,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 NB : le CESE utilise un logiciel alternatif à Chorus, le caractère pluriannuel des dépenses est ainsi apprécié par un autre échéancier que celui ci-dessus.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2756,7 +2688,6 @@ Enfin, le niveau des recettes issues des activités de valorisation du Palais d�
 La consommation s’établit à 11 772 244 € en T2 et 1 045 686 € AE et 1 044 155 € CP pour les autres titres.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 77 -->
 
 <!-- tableau id=p077-t152 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2790,7 +2721,6 @@ En son sein, les dépenses de personnel (titre 2) se situent en retrait par rapp
 Les dépenses de cette action sont également financées par des crédits de titre 5 qui ne sont pas budgétisés en LFI car ils constituent des ressources propres au Conseil que celui-ci déploie pour le financement de la totalité des investissements, y compris ceux concernant le Palais d’Iéna. Leur consommation s’est élevée à 3,1  M€ en AE et à 1,5 M€ en CP en fin de gestion 2022. Les dépenses d’investissement du Conseil ont en effet augmenté pour prendre en compte à la fois des investissements informatiques et logistiques mais également pour finaliser les travaux d’accessibilité et de mise en conformité du bâtiment. Le CESE poursuit son engagement dans un plan de modernisation de son système d’information favorisant l’amélioration des conditions de travail des membres et des agents, notamment grâce au développement de la dématérialisation et du nomadisme, tout en contribuant également à la sécurisation des données et des outils. Si cette démarche doit progressivement permettre de générer des économies indirectes liées à une efficience accrue du fonctionnement interne, elle a d’ores et déjà engendré une diminution des dépenses dans certains domaines tels que les frais de déplacement.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2022 -->
 
 Les dépenses de fonctionnement (titre 3) incluent notamment l’anticipation des bonnes conditions d’accueil des 150 citoyens de la convention citoyenne de la fin d’année. D’ores et déjà a été créée au 1er semestre 2022 une Direction de la participation citoyenne afin de coordonner et animer cette nouvelle mission centrale du Conseil  ; cette direction crée avec 2 ETP a vocation dans le futur a se développer pour, notamment, internaliser certaines prestations qui pour le moment sont réalisées par des cabinets de conseil.
 
@@ -2823,7 +2753,6 @@ S’agissant de la création de la direction des relations européennes et inter
 L’exécution 2022 de l’action 2 « Fonctionnement de l’institution » s’élève à 17 780 586 € en AE et 15 940 538 € en CP, soit un montant plus élevé que les prévisions de la LFI. L’exécution 2022 de l’action 2 « Fonctionnement de l’institution » s’élève à 31 800 322 € en AE et 29 960 675 € en CP, soit un montant plus élevé que les prévisions de la LFI. De plus ne sont pas mentionnées dans le tableau les dépenses de T5 d’un montant de 1  661 673 en AE et 1 214 801 en CP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 79 -->
 
 <!-- tableau id=p079-t178 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Communication et international
@@ -2863,7 +2792,6 @@ La LFI prévoyait 2 073 533 € en AE et en CP. La consommation s’élève �
 # PROGRAMME 164 : Cour des comptes et autres juridictions financières
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2894,7 +2822,6 @@ Cette année a également été marquée par le lancement du mandat de la Cour 
 Dans ce contexte, l’exécution budgétaire de l’année 2022 s’est soldée par une consommation totale de 232,4 M€ en AE et 232,2 M€ en CP, dont 202,9 M€ (en AE et CP) en dépenses de personnel et 29,5 M€ en AE et 29,3 M€ en CP sur les autres titres. Cette consommation est conforme aux ressources des juridictions financières puisqu’elle représente en CP 98 % de la totalité des crédits disponibles, à savoir les crédits prévus en loi de finances initiale, les mouvements de l’année obtenus en LFR pour une mesure indemnitaire catégorielle, les fonds de concours et attributions de produits perçus et les reports de crédits issus de l’exercice 2021.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Bilan stratégique Programme n° 164 83 -->
 
 La mobilisation des moyens affectés au programme 164 en 2022 a notamment permis :
 
@@ -2939,7 +2866,6 @@ Ces résultats démontrent l’engagement des juridictions financières sur des 
 ##### INDICATEUR 5.1 : Délais de jugement
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2993,7 +2919,6 @@ La cible 2023 indiquée dans ce RAP 2022 correspond à l’ancienne cible des co
 À compter de l’exercice 2020, la Cour des comptes a certifié pour la première fois, en application de l’article 25 de la loi de financement de la sécurité sociale pour 2020, les comptes annuels du conseil de la protection sociale des travailleurs indépendants (CPSTI) et les comptes de chacun des deux régimes qui relèvent de ce conseil (retraite complémentaire et invalidité-décès).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 85 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3034,7 +2959,6 @@ S’agissant de la certification des comptes de l’État, la réalisation 2022�
 S’agissant de l’évolution de l’indicateur relatif aux comptes du régime général de sécurité sociale en 2022 au titre de l’exercice 2021, deux éléments doivent être signalés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLR 2022 -->
 
 En premier lieu, le périmètre de la mission de certification des comptes du régime général de sécurité sociale est étendu à compter de l’exercice 2021 à la branche autonomie, cinquième branche de la sécurité sociale créée au 1 er janvier 2021 par la loi du 7 juillet 2020 relative à la dette sociale et à l’autonomie. La Cour a formulé 19  constats d’audit sur les comptes de la branche autonomie de l’exercice 2021.
 
@@ -3051,7 +2975,6 @@ S’agissant du régime général de sécurité sociale et du CPSTI, les cibles 
 La réunion d’éléments suffisamment probants dépend en particulier d’une fiabilisation accrue des enregistrements comptables issus d’estimations et d’une efficacité accrue du contrôle interne, attestée par des mesures fiables des risques financiers résiduels (après contrôle interne), dans la maîtrise des risques d’erreur qui affectent la correcte représentation des droits et obligations des entités de sécurité sociale à l’égard des principaux tiers à ces dernières (cotisants, assurés et allocataires, professionnels et établissements de santé en tiers payant). Les évolutions apportées aux dispositifs de contrôle interne, le renforcement des contrôles automatisés et le développement des échanges de données numérisées pour le recouvrement des prélèvements sociaux et le paiement des prestations pourraient y contribuer.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 87 -->
 
 #### OBJECTIF 2 – Contribuer à l'amélioration de la gestion publique et des politiques publiques
 
@@ -3107,7 +3030,6 @@ Il ressort que 76 % des recommandations suivies par les juridictions financièr
 Les juridictions financières maintiennent un objectif de 75 % dans la mise en œuvre, partielle ou totale, de leurs recommandations. Cette cible, conforme au résultat moyen observé au cours des cinq dernières campagnes, tient compte des caractéristiques parfois très diverses des recommandations. Certaines, qui portent sur la gestion des administrations et organismes contrôlés, peuvent être mises en œuvre rapidement, alors que celles qui touchent à leur stratégie appellent parfois des changements de fond des politiques publiques concernées. Par conséquent, les processus décisionnels qui les concernent sont plus longs et leur mise en œuvre plus difficile.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### Concernant l’indicateur 2.2
 
@@ -3140,7 +3062,6 @@ Source des données  : Cour des comptes (Service du rapport public et des progr
 Mode de calcul  : Dans le cas des « rapports obligatoires » prévus par la LOLF et la LOLFSS, le délai pris comme référence est celui résultant de ces textes. Dans le cas des travaux réalisés en application de l’article L. 132-7 du code des juridictions financières, ce délai est celui convenu entre la Cour et le Premier ministre. Pour les travaux réalisés au titre des articles LO. 132-3-1, L. 132-5 et L. 132-6 du code des juridictions financières, il s’agit du délai convenu entre la Cour et le Parlement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 89 -->
 
 #### INDICATEUR
 
@@ -3194,7 +3115,6 @@ Source des données  : Revue de presse des juridictions financières, Cour des 
 Mode de calcul : Pour la Cour, est recensé le nombre annuel total des retombées presse, toutes citations de la Cour et de son Premier président, sans limitation de délai post-publication. Pour les chambres régionales et territoriales, est recensé le nombre annuel total des retombées presse, toutes citations des juridictions concernées.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -3243,7 +3163,6 @@ Malgré cette réserve les chiffres 2022 marquent une stabilisation de la fréqu
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 91 -->
 
 Commentaires techniques
 
@@ -3262,7 +3181,6 @@ En ce qui concerne la CDBF, le délai moyen constaté pour les 8 affaires nouvel
 La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à compter du 1 er janvier 2023, un seul délai moyen de jugement sera désormais calculé qui correspondra aux affaires jugées par la Cour des comptes en application des dispositions de l’ordonnance précitée qui institue un régime unique de responsabilité financière des gestionnaires publics (RFGP).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -3321,7 +3239,6 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Cour des comptes et autres juridictions financières Programme n° 164 93 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3372,7 +3289,6 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p094-t405 pages=94 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3400,7 +3316,6 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Cour des comptes et autres juridictions financières Programme n° 164 95 -->
 
 <!-- tableau id=p095-t172 pages=95 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3443,7 +3358,6 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p096-t136 pages=96 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -3492,7 +3406,6 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Cour des comptes et autres juridictions financières Programme n° 164 97 -->
 
 <!-- tableau id=p097-t136 pages=97 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3503,7 +3416,6 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3550,7 +3462,6 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 L’évolution des crédits inscrits au PLF 2022 et ceux ouverts en LFI 2022 s’explique par le vote de l’amendement II-905 par l’assemblée nationale. Cet amendement a minoré de 0,1 M€ les crédits hors titre 2 afin de contribuer aux économies engendrées par le plan sur les achats de l’État.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 99 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -3593,7 +3504,6 @@ Les recettes encaissées en 2022 par voie de fonds de concours s’élèvent à
 - la convention relative au fonds pour l’insertion des personnes handicapées dans la fonction publique (arrêté du 16 août 2022) pour 59 028 € en titre 2.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 Les recettes encaissées en 2022 par voie d’attribution de produits, dont le montant s’élève à 2 244 078 € en hors titre 2, correspondent :
 
@@ -3642,7 +3552,6 @@ Conformément aux modalités particulières de gestion des crédits du programme
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 101 -->
 
 La consommation 2022 du plafond d’emplois, qui s’élève à 1 766 ETPT, a fait l’objet d’un retraitement de 6 ETPT par rapport à la consommation dans Chorus (1 760 ETPT) pour tenir compte des acomptes versés à certains agents pour leur premier mois d’activité qui ne donnent pas lieu à décompte d’emplois dans Chorus (3 ETPT) et des agents en demi-traitement maladie qui sont décomptés pour 0,5 ETPT quelle que soit leur quotité de travail (3 ETPT).
 
@@ -3678,7 +3587,6 @@ ENTRÉES RÉALISÉES EN 2022
 Le nombre total des entrées s’établit à 301,4 ETP pour 246 ETP initialement prévus. Le solde des entrées et des sorties s’établit à +18,1 ETP.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 Pour ce qui concerne la catégorie A+, les entrées réalisées (141,3 ETP) sont légèrement en retrait aux prévisions initiales (143 ETP). Le détail des entrées est le suivant :
 
@@ -3728,7 +3636,6 @@ En l’absence de concours direct organisé pour les catégories A, B et C, les 
 Les effectifs de la Cour des comptes sont positionnés sur la ligne « Administration centrale » et les effectifs des chambres régionales et territoriales des comptes (CRTC) sont positionnés sur la ligne « Services régionaux ».
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 103 -->
 
 <!-- tableau id=p103-t136 pages=103 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -3779,7 +3686,6 @@ Au 31 décembre 2022, les apprentis sont au nombre de 9.
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 ###### Commentaires et mode de calcul
 
@@ -3852,7 +3758,6 @@ Les taux de contributions employeurs au compte d’affectation spéciale « Pen
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 105 -->
 
 La ligne « débasage des dépenses au profil atypique » correspond, au titre de l’exercice 2021, aux dépenses d’indemnisation des jours de congés non pris via les comptes « épargne-temps » (CET), aux dépenses liées à la garantie individuelle du pouvoir d’achat (GIPA), aux mesures d’accompagnements des restructurations assurées en 2012 et 2013 (décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des CRTC) et de 2015 (loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral). Les autres dépenses de masse salariales débasées correspondent aux remboursements, au profit du programme 164, des rémunérations des agents mis à disposition à l’extérieur des juridictions financières.
 
@@ -3863,7 +3768,6 @@ Le « glissement vieillesse technicité » (GVT) solde s’est établi en 2022
 Les « autres variations des dépenses de personnel » inscrites pour 0,85 M€ comprennent la variation des dépenses de prestations sociales et allocations diverses (+0,19 M€) dont 0,01 M€ au titre du versement de l’aide exceptionnelle prévue par le décret 2021-1623 du 11 décembre 2021 (prime inflation), 0,23 M€ au titre du remboursement d’une partie des cotisations de protection sociale complémentaire prévu par le décret n°  2021-1164 du 8 septembre 2021 et -0,05 M€ de baisse des autres prestations sociales. Les autres variations des dépenses de personnels constatées en 2022 pour un montant global de 0,66 M€ intègrent le versement de l’allocation forfaitaire de télétravail prévue par le décret n° 2021-1123 du 26 août 2021 (0,13 M€) l’augmentation des indemnités spécifiques de rupture conventionnelle prévues par le décret 2019-1593 du 31 décembre 2019 et des indemnités d’éloignement prévues par le décret n° 96-
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 1028 du 27 novembre 1996 (0,11 M€), ainsi que le paiement des indemnités spécifiques des agents résidents à l’étranger (0,42 M€).
 
@@ -3903,7 +3807,6 @@ La revalorisation indemnitaire des magistrats des juridictions financières mise
 Cette revalorisation résulte d’un arbitrage rendu par le premier ministre en février 2022, dans le cadre de la création du corps des administrateurs de l’État pour lesquels des revalorisations sont intervenues. Les magistrats des juridictions financières ne bénéficiant pas de ces nouvelles grilles indemnitaires, une construction particulière a été assurée en lien avec la direction générale de l’administration et de la fonction publique et la direction du Budget pour éviter tout phénomène de décrochage indemnitaire.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 107 -->
 
 <!-- tableau id=p107-t136 pages=107 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -3946,7 +3849,6 @@ Les autres dépenses concernent notamment les prestations de sténographie pour
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p108-t114 pages=108 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -3992,7 +3894,6 @@ Le coût de l’entretien lourd (ligne 10) correspond aux crédits consommés en
 Sur le programme 164, la consommation résulte principalement, pour la Cour des comptes, des opérations de rénovation thermique et d’aménagement lourd des locaux. S’agissant des CRC, l’exécution est liée aux travaux d’accessibilité pour la CRC Provence-Alpes-Côte D’azur ainsi qu’aux divers travaux de sécurisation des accès effectués sur cinq CRC.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 109 -->
 
 Sur le programme 723, la consommation résulte principalement des opérations de raccordement au chauffage urbain pour la CRC Bretagne et le remplacement de deux chaudières à condensation pour la Cour des comptes.
 
@@ -4026,7 +3927,6 @@ Ce ratio, de valeur 684, est justifié par l’exécution de travaux planifiés 
 La prévision de ratio 2023 est en hausse modérée. Les infrastructures de stockage, de sauvegarde et les réseaux nécessiteront des mises à jour. Des travaux de mise à jour de la téléphonie vont être engagés en début d’année 2023
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p110-t164 pages=110 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4060,7 +3960,6 @@ La prévision de ratio 2023 est en hausse modérée. Les infrastructures de stoc
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 111 -->
 
 Les restes à payer au 31 décembre 2022 s’élèvent à 25,5 M€ et sont stables par rapport à l’exercice précédent (25,3 M€) et en diminution par rapport à 2020 (28,1 M€). La seule brique immobilière comprend 84 % des restes à payer du fait des engagements pluriannuels des baux immobiliers pour plusieurs sièges de Chambres régionales et territoriales des comptes. Les autres briques connaissent des décaissements réalisés majoritairement l’année suivant la constitution du reste à payer.
 
@@ -4079,7 +3978,6 @@ Le volume des restes à payer du programme (25 487 490 €) intègre des enga
 La couverture des engagements des années 2022 et antérieures nécessitera en 2023 un volume de 11,8 M€ en CP, soit un taux de couverture de 49 % du reste à payer constitué sur cet exercice. Ce taux est conforme à la typologie des dépenses exécutées sur le programme.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -4125,7 +4023,6 @@ Les crédits de fonctionnement exécutés sur cette action (soit 2,21 M€ en C
 Les 1,49 M€ restant de consommation sur cette action concernent les dépenses réalisées dans le cadre des activités à caractère international de la Cour des comptes (commissariat aux comptes d’organisations internationales, expertise apportée à des États étrangers pour renforcer leurs institutions supérieures de contrôle, revues par les Pairs, participation aux événements organisés par l’INTOSAI et l’EURORAI). L’augmentation de cette dépense par rapport à 2021 (0,4 M€) s’explique par le début en juillet 2022 des missions internationales relatives au mandat de commissaire aux comptes de l’ONU.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 113 -->
 
 Il convient de noter que les autres dépenses de fonctionnement du programme sont intégralement imputées sur l’action n° 27.
 
@@ -4165,7 +4062,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p114-t161 pages=114 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 23 – Contrôle des gestions publiques
@@ -4214,7 +4110,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 L’action n° 24 « Évaluation des politiques publiques » a mobilisé 307 ETPT en 2022.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 115 -->
 
 La répartition des emplois en charge de la réalisation de cette action est la suivante :
 
@@ -4264,7 +4159,6 @@ La répartition des emplois en charge de la réalisation de cette action est la 
 -3 agents de catégorie C.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 Cette action a impliqué la consommation de crédits de masse salariale uniquement (dont la présentation est effectuée dans la partie spécifique aux éléments transversaux au programme). Les autres dépenses hors-titre 2 sont intégralement imputées sur l’action n° 27.
 
@@ -4300,7 +4194,6 @@ L’action n° 26 « Mise en jeu de la responsabilité des comptables publics 
 Cette action a impliqué la consommation de crédits de masse salariale uniquement (dont la présentation est effectuée dans la partie spécifique aux éléments transversaux au programme). Les autres dépenses hors-titre 2 sont intégralement imputées sur l’action n° 27.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 117 -->
 
 <!-- tableau id=p117-t152 pages=117 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4342,7 +4235,6 @@ La dépense réalisée est supérieure à la prévision effectuée en loi de fin
 - des mouvements réglementaires de reports de 2021 à 2022 (2,09 M€ en CP). Ce report a été assuré au titre du schéma stratégique immobilier des juridictions financières dont la gestion est assurée sur plusieurs exercices.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p118-t152 pages=118 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4399,7 +4291,6 @@ Les dépenses se déclinent en trois postes :
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 119 -->
 
 L’exécution des crédits de l’immobilier se répartit entre les crédits centraux de la Cour (qui prend à sa charge des dépenses immobilières mutualisées) et les crédits déconcentrés au sein des chambres régionales et territoriales des comptes de la manière suivante :
 
@@ -4444,7 +4335,6 @@ Frais de réception et d’organisation d’événements : 0,49 M€ en CP
 Ces crédits correspondent notamment aux dépenses réalisées pour l’organisation des colloques et séminaires destinés à la restitution des travaux des juridictions financières. Ils ont été également employés au titre des frais de participations à des colloques.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 Frais de documentation : 0,66 M€ en CP
 
@@ -4485,7 +4375,6 @@ Les dépenses informatiques s’inscrivent dans un contexte de développement de
 - l’achat, le développement de logiciels et d’applications « métiers » : 0,92 M€ en CP. Ces actions ont porté notamment sur le développement du logiciel Plume, une plateforme de recherche, d’analyse et de visualisation du corpus documentaire des juridictions financières (0,49 M€), sur l’urbanisation des systèmes d’information de gestion des procédures (0,18 M€), sur la mise en place d’un système d’information décisionnel (SID) transversal (0,12 M€), sur les développements d’une plateforme citoyenne de proposition de contrôle et d’une plateforme de lanceur d’alertes (0,05 M€), sur une solution de gestion électronique de document (0,04 M€) et sur divers autres projets (0,04 M€) ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 121 -->
 
 - les dépenses nécessaires à l’exploitation informatique et téléphonique (détaillées dans le tableau ci-après) : 4,02 M€ en CP.
 
@@ -4538,7 +4427,6 @@ L’exécution des crédits de ressources humaines se répartit entre les crédi
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2022 -->
 
 Il convient de noter que cette répartition ne préjuge pas du coût analytique de chaque juridiction financière. En effet, la Cour des comptes procède à la centralisation de certaines dépenses au bénéfice de l’ensemble des juridictions, soit du fait du gain de mutualisation obtenu dans les commandes et d’une nécessité de gestion de parcs maîtrisée, soit du fait de la technicité nécessaire à la passation des commandes.
 
@@ -4581,7 +4469,6 @@ Ces consommations correspondent aux cotisations d’adhésion versées aux organ
 # PROGRAMME 340 : Haut Conseil des finances publiques
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Haut Conseil des finances publiques Programme n° 340 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4612,7 +4499,6 @@ L’article 30 de la loi organique du 28 décembre 2021 relative à la modernisa
 ##### INDICATEUR 1.1 : Avis rendus dans les délais
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Haut Conseil des finances publiques Programme n° 340 125 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4655,7 +4541,6 @@ Au cours de l’année 2022, le Haut Conseil des finances publiques a rendu six 
 Ces avis ont été transmis au secrétariat général du Gouvernement et au Conseil d’État dans les délais prévus par la loi organique du 17 décembre 2012. L’objectif est donc atteint.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Haut Conseil des finances publiques Programme n° 340 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -4690,7 +4575,6 @@ Ces avis ont été transmis au secrétariat général du Gouvernement et au Cons
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Haut Conseil des finances publiques Programme n° 340 127 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4737,7 +4621,6 @@ Ces avis ont été transmis au secrétariat général du Gouvernement et au Cons
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Haut Conseil des finances publiques Programme n° 340 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4769,7 +4652,6 @@ Ces avis ont été transmis au secrétariat général du Gouvernement et au Cons
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Haut Conseil des finances publiques Programme n° 340 129 -->
 
 ## Justification au premier euro
 
@@ -4812,7 +4694,6 @@ Dans le cadre de la LFR (loi n° 2022-1157 du 16 août 2022), le programme 340 
 Par ailleurs, le programme 340 a fait l’objet d’une annulation de crédits de 19 959 € en AE et de 826 € en CP, ces crédits étant devenus sans objet dans le cadre de la fin de gestion.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Haut Conseil des finances publiques Programme n° 340 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p130-t161 pages=130 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4854,7 +4735,6 @@ Les emplois rattachés au programme 340 sont occupés par des magistrats de la C
 La masse salariale de ces emplois est exécutée selon la procédure de facturation interne (rétablissement des crédits par atténuation des dépenses) entre le programme 164 et le programme 340.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Haut Conseil des finances publiques Programme n° 340 131 -->
 
 <!-- tableau id=p131-t149 pages=131 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4904,7 +4784,6 @@ Les entrées correspondent à l’arrivée d’une nouvelle rapporteure généra
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Haut Conseil des finances publiques Programme n° 340 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p132-t136 pages=132 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4954,7 +4833,6 @@ La sous-consommation du titre 2 s’explique par des recrutements moins importan
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Haut Conseil des finances publiques Programme n° 340 133 -->
 
 <!-- tableau id=p133-t164 pages=133 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4969,7 +4847,6 @@ La sous-consommation du titre 2 s’explique par des recrutements moins importan
 L’action sociale du programme 340 est financée par le programme 164 « Cour des comptes et autres juridictions financières ».
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Haut Conseil des finances publiques Programme n° 340 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p134-t164 pages=134 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5003,7 +4880,6 @@ L’action sociale du programme 340 est financée par le programme 164 « Cour 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Haut Conseil des finances publiques Programme n° 340 135 -->
 
 ### Justification par action
 

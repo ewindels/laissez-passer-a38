@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 ## PROJET DE LOI DE FINANCES POUR 2027
 
@@ -45,7 +44,6 @@ FINANCES
 ## Mme Marie-Claire CARRÈRE-GÉE
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -70,7 +68,6 @@ FINANCES
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - DEUXIÈME PARTIE LES PRINCIPALES OBSERVATIONS DE LA RAPPORTEURE SPÉCIALE I. LES STRUCTURES D’ACCOMPAGNEMENT VERS L’EMPLOI SERAIENT À NOUVEAU MISES À CONTRIBUTION EN 2027 — p. 26
@@ -100,7 +97,6 @@ FINANCES
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 L’article 49 de la loi organique relative aux lois de finances (LOLF) fixe au 10 octobre la date limite pour le retour des réponses aux questionnaires budgétaires.
 
@@ -109,7 +105,6 @@ L’article 49 de la loi organique relative aux lois de finances (LOLF) fixe au 
 À la date d’examen en commission de la mission le 5 novembre, ils ont obtenu 53 % des réponses.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # PREMIÈRE PARTIE LA MISSION « TRAVAIL, EMPLOI ET ADMINISTRATION
 
@@ -130,7 +125,6 @@ Avec 18,9 milliards d’euros en CP prévus par le projet de loi de finances pou
 Source : commission des finances du Sénat, d’après les documents budgétaires
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 La mission se décompose en quatre programmes :
 
@@ -145,7 +139,6 @@ La mission se décompose en quatre programmes :
 Le poids budgétaire des deux principaux programmes de la mission – « Accès et retour à l’emploi » (programme 102) d’une part, et « Accompagnement des mutations économiques et développement de l’emploi » (programme 103) d’autre part – demeure prépondérant en 2027, puisqu’ils représentent 88,7 % des crédits de la mission.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Évolution par programmes des crédits de la mission « Travail et emploi »
 
@@ -182,7 +175,6 @@ Cette baisse des crédits ne reflète pas seulement des efforts nouveaux. Elle r
 Ainsi, les crédits dédiés au soutien à l’apprentissage connaissent un tendanciel baissier d’environ 600 millions d’euros, notamment en raison de la baisse de l’aide exceptionnelle aux employeurs d’apprentis intervenue début 2025.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Les diverses mesures de régulation du compte personnel de formation intervenues depuis 2024 contribuent à réduire de 500 millions d’euros le soutien de l’État à France compétences ; enfin, l’arrivée à son terme du plan d’investissement dans les compétences (PIC) induit une baisse des dépenses prévues à ce titre d’environ 400 millions d’euros.
 
@@ -205,7 +197,6 @@ Si ces compensations nouvelles ont naturellement des conséquences sur les créd
 [^1]: 1 Article 21 de la LFSS pour 2026. 2 Article 23 de la LFSS pour 2026.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Évolution des crédits (CP) de la mission entre 2025 et le PLF 2027 avec et sans prise en compte de la compensation décidée en LFSS 2026
 
@@ -226,7 +217,6 @@ L’évolution des crédits de la mission a connu une augmentation importante en
 Toutefois, l’ampleur de la baisse des crédits constatée depuis 2024 est rendue difficilement lisible par deux évolutions importantes de périmètre intervenue en 2025, puis en 2026 : d’abord, l’inscription sur la mission de l’ensemble des crédits des fonctions supports des ministères sociaux– et notamment de leur masse salariale a constitué un transfert entrant d’environ 1,2 milliard d’euros. Ensuite, l’élargissement des compensations d’exonérations sociales compensées par la mission a conduit à augmenter ses crédits de 2,7 milliards d’euros à politique publique inchangée.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 À périmètre constant, les crédits de la mission en 2027 (14,8 milliards d’euros) sont proches de leur niveau de 2019 (14,2 milliards d’euros).
 
@@ -241,7 +231,6 @@ Source : commission des finances du Sénat
 En conséquence, les crédits de la mission atteindraient, en 2027, un plancher en-deçà duquel il leur sera difficile de descendre sans affecter gravement la pérennité et l’efficacité de la politique de l’emploi et de la formation professionnelle. C’est pourquoi la trajectoire triennale prévisionnelle des crédits de la mission fait état d’une stabilité des crédits à compter de 2027.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Trajectoire prévisionnelle des dépenses de la mission jusqu’en 2029
 
@@ -250,7 +239,6 @@ Trajectoire prévisionnelle des dépenses de la mission jusqu’en 2029
 Source : commission des finances du Sénat, d’après le projet annuel de performances annexé au PLF 2027
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## II. LA DIMINUTION DES DÉPENSES DE LA MISSION INTERVIENT
 
@@ -273,7 +261,6 @@ Tous les prévisionnistes s’accordent sur le constat : l’évolution du taux 
 Source : commission des finances du Sénat, d’après l’OFCE
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Pourtant, les dépenses d’indemnisation des demandeurs d’emploi, principalement au titre de l’allocation de solidarité spécifique (ASS), s’établiraient t à 2 043 millions d’euros en AE et en CP en 2027, soit un niveau légèrement inférieur (- 0,9 %) à celui de 2026 (2 062 millions d’euros).
 
@@ -296,7 +283,6 @@ S’agissant des exonérations « ciblées », les principaux dispositifs compen
 [^1]: 1 Article 43 de la loi n° 2025-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 - l’aide aux créateurs ou repreneurs d’entreprise – ACRE (91 millions d’euros en 2027) ;
 
@@ -315,7 +301,6 @@ Si le coût des exonérations des stagiaires de la formation professionnelle (2,
 Les compensations d’exonérations ciblées représentent ainsi, hors exonération des cotisations salariales des apprentis (cf. infra), environ 6 milliards d’euros, soit 57 % des crédits du programme 103. Ce taux s’élève à 69,6 % en tant compte de l’exonération dont bénéficient les apprentis.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ## 3. Une baisse des dépenses liées à l’activité partielle intégralement due à l’extinction des dispositifs exceptionnels
 
@@ -334,7 +319,6 @@ Si une baisse est également attendue sur l’activité partielle de droit commu
 [^1]: 1 Instauré par l’article 6 de la loi n° 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire, à d’autres mesures urgentes ainsi qu’au retrait du Royaume-Uni de l’Union européenne. 2 Article 193 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 B. L’INCAPACITÉ DE L’ÉTAT À MOBILISER SUFFISAMMENT D’INSTRUMENTS DE LUTTE CONTRE LE CHÔMAGE RISQUE D’AGGRAVER LES CONSEQUENCES SUR L’EMPLOI DE LA DEGRADATION DE LA CONJONCTURE
 
@@ -368,7 +352,6 @@ Les dépenses de l’État soutenant l’alternance – et en premier lieu l’a
 [^1]: 1 Décret n° 2026-776 du 14 août 2026.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 La diminution constatée des dépenses de la mission relative à l’apprentissage ne résulte pas, comme cela a été dit supra, d’un effort budgétaire prévu en 2027, mais de l’effet en année pleine des mesures d’économies intervenues les années précédentes.
 
@@ -397,7 +380,6 @@ Le recul de l’emploi, amorcée en 2026, se poursuivra en 2027. L’OFCE5 antic
 [^4]: 4 Ibid. 5 OFCE, « Poursuite du retournement du marché du travail : le chômage à 8,8 % fin 2027 », Perspectives 2026-2027 pour l’économie française, octobre 2026.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 La dégradation est particulièrement marquée chez les 15-24 ans. Leur taux d’activité est stable, mais « leur taux d’emploi recule d’un point en un an tandis que leur chômage augmente de 2,5 points » au second semestre 2026.
 
@@ -420,7 +402,6 @@ L’année 2027 verra donc à la fois une dégradation du taux de chômage et un
 [^4]: 4 Blog OFCE, « Réforme et suspension de la réforme des retraites : quels impacts sur les projections de population active à court et moyen terme », 30 janvier 2026.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 C. LE MAINTIEN INCOMPRÉHENSIBLE D’UN PRÉLEVEMENT SUR LA
 
@@ -453,7 +434,6 @@ Après une année 2026 déficitaire (à hauteur de 1,3 milliard d’euros) en ra
 [^1]: 1 Document de cadrage relatif à la négociation de la convention de l’assurance chômage, juillet 2023. 2 Loi de finances de fin de gestion pour 2023 – article 2 ; loi de finances pour 2024 – article 163 ; loi de finances pour 2025 – article 131 ; loi de finances pour 2026 – article 139.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Dans ces circonstances, les moindres compensations versées par l’État, qui s’apparentent à un prélèvement sur les recettes de l’Unédic, visaient à permettre l’équilibre financier du régime sans lui faire dégager d’excédent.
 
@@ -472,7 +452,6 @@ Source : Unédic, prévisions financières de l’Unédic – octobre 2026
 Ce retour en territoire déficitaire provoque en conséquence une inversion de la courbe de désendettement de l’Unédic. Ainsi, alors que la dette de l’Assurance chômage était d’environ 60,5 milliards d’euros à fin 2026, elle s’établirait à 60,7 milliards d’euros en 2027 après prélèvement de l’État, alors qu’elle aurait été de 60,1 milliards d’euros en l’absence de prélèvement.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 La rapporteure spéciale considère que le prélèvement sur les recettes de l’Unédic ne se justifie pas : non seulement pour des raisons de principe mais aussi compte tenu du niveau d’endettement important de l’assurance chômage et de l’équilibre précaire des comptes de l’Assurance chômage alors que se dégrade la conjoncture. Elle relève qu’une partie de cette dette – environ un tiers – résulte de mesures décidées par l’État durant la crise sanitaire, et observe que, si l’État procède à une ponction de recettes lorsque la situation s’améliore, il n’a pas procédé à une reprise de cette dette lorsque la situation était critique.
 
@@ -491,7 +470,6 @@ Source : Unédic, prévisions financières de l’Unédic – octobre 2026
 La rapporteure spéciale relève en outre que, depuis 2023, le remboursement des emprunts de moyen et long terme n’a pas pu être effectué. En effet, la variation de trésorerie de l’Unédic est depuis lors inférieure au montant des remboursements obligataires de l’année, du fait des prélèvements opérés par l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 En 2027, cette situation devrait se reproduire puisque 5,25 milliards d’euros d’emprunts de moyen et long terme seront remboursés. Alors que les prélèvements de l’État limitent la capacité de désendettement de l’Unédic, elle recourt de manière accrue aux marchés financiers dans un contexte cette fois de taux d’intérêt élevés, engendrant ainsi une hausse des dépenses nettes d’intérêts.
 
@@ -500,7 +478,6 @@ La rapporteure spéciale s’interroge également sur la portée de la « contri
 Elle rappelle, enfin, que l’Unédic participe doublement au financement des politiques menées par l’État : outre une reprise de ses excédents, elle contribue à hauteur de 11 % de ses recettes au financement de France Travail.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 # DEUXIÈME PARTIE LES PRINCIPALES OBSERVATIONS
 
@@ -553,7 +530,6 @@ La quasi-totalité des dispositifs financés par la mission fait face à une dim
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 I. LES STRUCTURES D’ACCOMPAGNEMENT VERS L’EMPLOI SERAIENT À NOUVEAU MISES À CONTRIBUTION EN 2027
 
@@ -576,7 +552,6 @@ L’administration souligne en revanche que France Travail est le premier opéra
 [^1]: 1 Loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 La rapporteure spéciale considère quant à elle que l’augmentation de la contribution de l’Unédic alors que celle de l’État diminue est une preuve supplémentaire du désengagement de l’État, qui reporte ses charges sur les assurances sociales tout en leur reprenant leurs recettes.
 
@@ -591,7 +566,6 @@ Selon la DGEFP, ces crédits devraient permettre de financer la stabilité des e
 La rapporteure spéciale relève toutefois que le nombre de jeunes accompagnés en CEJ par les missions locales a diminué ces dernières années, passant de 200 591 en 2025 à 188 000 en 2026. Compte-tenu du contexte actuel de remontée du chômage, en particulier chez les jeunes – particulièrement touchés par l’épuisement de la dynamique de l’alternance notamment – il semble pertinent de garantir la capacité d’action des missions locales à un niveau supérieur à celui de 2026.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 La rapporteure spéciale souligne toutefois que cela ne doit pas exonérer les missions locales de la recherche d’une plus grande efficience. Cette dernière doit se traduire par une amélioration de la qualité de l’accompagnement, notamment par l’inscription de manière la plus systématique possible d’expériences professionnelles (immersions et contrats courts) durant les parcours, ainsi qu’une orientation plus volontariste vers l’apprentissage et la multiplication des contacts avec les entreprises, en vue d’améliorer l’insertion durable sur le marché du travail.
 
@@ -610,7 +584,6 @@ Les emplois francs sont quant à eux un dispositif réglementaire3 consistant en
 [^1]: 1 « Quels effet emploi et effets d’aubaine des contrats aidés ? Une évaluation à l’aune de la baisse de leur financement en 2017 », DARES Analyses, n° 45, juillet 2023. 2 Euzenat, D., « Estimation de l’effet d’aubaine des contrats aidés. Enseignements d’une expérience quasi naturelle en France », Dares, Documents d’études, n° 269, juillet 2023. 3 Décret n° 2019-1471 du 26 décembre 2019 portant généralisation des emplois francs et création d'une expérimentation à La Réunion.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 La réduction des crédits dédiés aux emplois francs dans le PLF 2027 (nuls en AE et de 20,2 millions d’euros en CP pour solder les contrats déjà signés) traduit la décision du Gouvernement d’abandonner entièrement ce dispositif compte tenu des effets d’aubaine importants (77 %) qu’il génère2.
 
@@ -627,7 +600,6 @@ L’exception à cette règle concerne les entreprises d’insertion par le trav
 [^1]: 1 Igas-IGF, « Revue de dépenses : dispositifs de soutien à l’emploi et à l’accompagnement des demandeurs d’emploi », avril 2024. 2 « Les emplois francs incitent-ils à embaucher des personnes résidant dans un quartier prioritaire de la politique de la ville ? », DARES Analyses, n° 52, septembre 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Évolution des crédits alloués aux structures d’insertion par l’activité économique
 
@@ -655,7 +627,6 @@ Ainsi, en 2025 sur les 1 389,1 millions d’euros en CP ouverts pour l’ensembl
 En comparant les prévisions pour 2027 au réalisé en 2025, les moyens apparaissent plutôt stables : les crédits de paiement ne diminueraient pas de 96,7 millions d’euros mais augmenteraient de 68,8 millions d’euros. Il n’en reste pas moins que les sous-exécutions sont souvent le fait même de l’État qui applique une mise en réserve à ses crédits, et qu’avec un niveau de crédits prévus inférieur, le niveau de l’exécution 2027 ne pourra qu’être lui aussi inférieur à celui des années précédentes.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Évolution des crédits et des effectifs de l’IAE entre le PLF 2027
 
@@ -695,7 +666,6 @@ Les efforts demandés à l’ensemble des dispositifs de soutien à l’emploi, 
 Le PLF pour 2027 prévoit en effet de maintenir 63 millions d’euros en AE et en CP au titre de l’expérimentation, en légère baisse par rapport à 2026 (69 millions d’euros en AE et CP, soit - 8,4 %).
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 L’expérimentation devrait en toute rigueur arriver à son terme le 31 décembre 20261, en l’absence de prolongation supplémentaire par le Parlement. Une proposition de loi est à l’examen devant les chambres, mais elle n’a pour l’instant pas été adoptée dans les mêmes termes par l’Assemblée nationale et le Sénat2.
 
@@ -716,7 +686,6 @@ Pour une efficacité non réellement démontrée relativement à d’autres type
 [^1]: 1 Article 204 de la loi de finances pour 2026. 2 Proposition de loi n° 1326 de M. Stéphane Viry, député.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## II. UNE POLITIQUE DE L’APPRENTISSAGE ET DE LA FORMATION
 
@@ -743,7 +712,6 @@ France compétences bénéficie de ressources affectées, principalement la cont
 [^1]: 1 Cour des comptes, La formation professionnelle des salariés. Après la réforme de 2018, une stratégie nationale à définir et un financement à stabiliser, juin 2023. 2 Conseil national de l’emploi, de la formation et de l’orientation professionnelles (Cnefop), deux instances paritaires, le Comité paritaire interprofessionnel national pour l’emploi et la formation (Copanef) et le Fonds paritaire de sécurisation des parcours professionnels (FPSPP), et la Commission nationale de la certification professionnelle (CNCP).
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Le produit de ces ressources est de l’ordre de 12,7 milliards d’euros en 2026. Elles permettent à France Compétences de financer l’alternance pour environ deux tiers, et divers dispositifs de formation professionnelle pour le tiers restant. Plus de la moitié des fonds de formation professionnelle alimentent le compte personnel de formation (CPF).
 
@@ -778,7 +746,6 @@ Entre 2020 et 2025, comme l’a souligné la Cour des comptes1, la très forte d
 [^1]: 1 Cour des comptes, référé S2022-072, France Compétences, une situation financière préoccupante, 9 juin 2023. 2 Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 ## 2. En 2027, l’État ne verserait pas de dotation à France compétences pour la première fois depuis 2022
 
@@ -805,7 +772,6 @@ Au contraire, France compétences étant de nouveau à l’équilibre, depuis 20
 Ce serait ainsi 1,1 milliard d’euros qui ferait l’objet d’un écrêtement en 2027. Dans le texte initial du projet de loi, cet écrêtement à visiblement été calibré pour permettre à France compétences de rester à l’équilibre, tout en captant ses excédents au profit de l’État. Si la rapporteure spéciale comprend que l’État cherche une compensation pour le soutien qu’il a apporté à l’opérateur ces dernières années afin de contribuer à financer les conséquences de ses politiques, elle souligne l’importance que France compétences ne soit pas conduit au déficit par ce prélèvement.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 En tout état de cause, même si tel n’était pas le cas, France compétences sera, en 2027, conduit à emprunter pour financer son besoin de trésorerie compte tenu de la suppression de la dotation de l’État et du plafonnement de la Cufpa.
 
@@ -824,7 +790,6 @@ Pour maîtriser les dépenses liées au CPF et juguler la fraude, diverses mesur
 [^1]: 1 Référé précité du 5 avril 2022. 2 Cour des comptes, France compétences, une situation financière préoccupante, 5 avril 2022.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Les mesures de régulation du CPF depuis 2024
 
@@ -860,7 +825,6 @@ Le projet de loi de finances pour 2027 s’inscrit dans la même démarche, puis
 [^1]: 1 Rapport n° 887 (2025-2026) fait par M. Emmanuel Capus au nom de la commission des finances du Sénat sur la régulation du compte personnel de formation (CPF), juillet 2026.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Conformément aux recommandations du rapport d’Emmanuel Capus, il est prévu que lorsque la formation suivie fait l’objet d’un co-financement ou lorsqu’elle correspond à des priorités de politiques publiques (secteurs en tension ou compétences stratégiques), le titulaire soit exonéré du ticket modérateur.
 
@@ -879,7 +843,6 @@ En raison de la contrainte budgétaire, il est mis fin à l’effort d’investi
 L’attention de la rapporteure spéciale a notamment été attirée sur le sort des crédits du « PIC-IAE », c’est-à-dire des crédits du PIC destinés à la formation des bénéficiaires de l’insertion par l’activité économique, dont le statut hybride les rend éligibles à ce dispositif de formation des demandeurs d’emploi. La rapporteure spéciale constate avec satisfaction que les crédits seraient maintenus à leur niveau de 2026, c’est-à-dire 71 millions d’euros en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 C. LE SOUTIEN PUBLIC À L’APPRENTISSAGE, DÉSORMAIS SOUS
 
@@ -902,7 +865,6 @@ L’aide unique demeure réservée aux entreprises de moins de 250 salariés, un
 [^1]: 1 Décret n° 2022-1714 du 29 décembre 2022 relatif à l’aide unique aux employeurs d’apprentis et à l’aide exceptionnelle aux employeurs d’apprentis et de salariés en contrat de professionnalisation. 2 Il s’agit des entreprises de plus de 250 salariés atteignant le seuil de 5 % de contrats favorisant l’insertion professionnelle ou de 3 % d’alternants avec une progression de 10 % sur un an.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Contrairement à l’aide unique, l’aide exceptionnelle instaurée dans le cadre de la crise sanitaire, et depuis reconduite, est accessible à la quasi-totalité des apprentis, et seuls les étudiants préparant un diplôme d’un niveau supérieur à bac + 5 (Master) et les entreprises de plus de 250 salariés dont les effectifs n’incluent pas assez d’alternants sont exclus.
 
@@ -927,7 +889,6 @@ Cette mesure a conduit à diminuer sensiblement le niveau des crédits dédiés 
 [^1]: 1 Coquet B., « Apprentissage : un bilan des années folles », OFCE Policy Brief n° 117, juin 2023. 2 Décret n° 2025-174 du 22 février 2025 relatif à l’aide unique aux employeurs d’apprentis et à l’aide exceptionnelle aux employeurs d’apprentis.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 En 2026 en revanche, la baisse des crédits dédiés à l’aide à l’embauche a été significative en AE (- 969 millions d’euros) et en CP (- 1 063 millions d’euros), puisqu’ils reculeraient de 31 %. Cela est dû à l’effet en année pleine de la réforme du barème de 2025, mais également à la prise d’un nouveau décret1 diminuant une nouvelle fois le niveau de l’aide :
 
@@ -940,7 +901,6 @@ Le PLF pour 2027 prévoit quant à lui une légère augmentation des AE (+ 6,2 %
 [^1]: 1 Décret n° 2026-168 du 6 mars 2026 relatif à l'aide exceptionnelle aux employeurs d'apprentis.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 <!-- tableau id=p042-t133 pages=42 -->
 - **Titre** : Régime des aides à l’embauche des apprentis
@@ -968,7 +928,6 @@ Le PLF pour 2027 prévoit quant à lui une légère augmentation des AE (+ 6,2 %
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## 2. Les mesures de régulation des coûts pédagogiques ayant fragilisé de nombreux CFA, un soutien public est aujourd’hui nécessaire
 
@@ -987,7 +946,6 @@ En outre, l’article 192 de la loi de finances pour 2025 a introduit un mécani
 [^2]: 2 Ibid. 3 Afin d’éviter un choc trop brutal pour certains CFA, aucune baisse de NPEC de plus de 10 % n’a été recommandée par France Compétences.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 La conséquence de ces coups successifs et indiscriminés de rabot est que de nombreux CFA sont aujourd’hui en difficulté, les NPEC retenus au terme des baisses intervenues depuis 2023 étant parfois insuffisants pour permettre aux CFA de faire face à leurs charges.
 
@@ -1000,7 +958,6 @@ En outre, il est également prévu la création d’une enveloppe à la main de 
 [^1]: 1 Coquet B., OFCE Policy Brief, « L’apprentissage sous pression » n° 157, 5 mai 2026.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 ## III. LES MOYENS DES MINISTÈRES SOCIAUX ET DES OPÉRATEURS
 
@@ -1025,7 +982,6 @@ Cette situation est normale : à l’approche des élections dans les très peti
 Outre le cycle électoral, l’autre principal facteur de hausse des dépenses est l’engagement en 2027 de la contribution de l’État au dispositif de financement des organisations syndicales et patronales (34,7 millions d’euros en AE et en CP), qui repose sur un fonds paritaire géré par l’Association de gestion du fonds paritaire nationale (AGFPN). La contribution de l’État est traditionnellement engagée une fois pour trois ans, d’où l’absence de crédits dédiés les années précédentes. À compter de 2027, l’engagement sera annualisé, afin d’éviter les ressauts de dépenses d’une année sur l’autre.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 ## 2. Les moyens dédiés aux fonctions supports des ministères sociaux resteraient très stables par rapport à 2026
 
@@ -1040,7 +996,6 @@ Les dépenses de fonctionnement, qui constitue la majorité de l’autre moitié
 Malgré les masses financières significatives inscrites sur le programme 155, leur progression est contenue (+ 2 millions d’euros en CP, soit + 0,12 %), ce qui constitue la contribution de ce programme au redressement des comptes publics.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 B. LES OPÉRATEURS DE LA MISSION SONT À NOUVEAU MIS À
 
@@ -1080,7 +1035,6 @@ Cette diminution résulte essentiellement d’évolutions contrastées des princ
 En parallèle, la subvention pour charge de service public versée aux agences régionales de santé augmenterait légèrement (+ 2,3 %), et le soutien financier à l’Agence de formation professionnelle des adultes (AFPA) connaîtrait une hausse importante (+ 57 millions d’euros, soit + 46,1 %).
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Les évolutions qui affectent ces « gros » opérateurs sont déterminantes dans l’équilibre d’ensemble du financement des opérateurs de la mission. Au contraire, la suppression à compter de 2027 de la subvention versée GIP « Plateforme de l’inclusion », qui ne figurera plus parmi les opérateurs de l’État, ou les variations parfois importantes des subventions de l’ANACT, de l’Épide ou du GIP « Les entreprises s’engagent », n’ont qu’une influence relative sur l’évolution de l’ensemble.
 
@@ -1115,7 +1069,6 @@ Il en va de même pour les effectifs des opérateurs de la mission, France Trava
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1152,7 +1105,6 @@ Il en va de même pour les effectifs des opérateurs de la mission, France Trava
 - Mme Emmanuelle OESTERLÉ, adjointe au chef de bureau de l’emploi et la formation professionnelle.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 ## France Travail
 

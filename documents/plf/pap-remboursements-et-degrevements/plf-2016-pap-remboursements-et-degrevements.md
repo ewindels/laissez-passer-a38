@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -77,7 +76,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Remboursements et dégrèvements
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -114,7 +111,6 @@ Cette mission n’a pas fait l’objet d’une programmation pluriannuelle.
 La performance de la mission est mesurée par quatre indicateurs, trois relatifs au programme 200, un afférent au programme 201. De manière générale, les autres pays membres de l’OCDE apprécient l’efficacité de leurs politiques publiques par l’intermédiaire d’indicateurs similaires à ceux retenus par la France. Toutefois, s’ils poursuivent le même objectif, leurs modalités de calcul diffèrent selon les pays. La taxe d’habitation étant un impôt pour lequel le seul équivalent étranger est la council tax (Royaume-Uni), l’indicateur du programme 201 ne peut pas faire l’objet de comparaisons internationales. En tout état de cause, ces indicateurs font souvent partie de batteries de critères visant à apprécier la performance des politiques publiques, un faisceau d’indicateurs quantitatifs et/ou qualitatifs permettant de mesurer l’atteinte des objectifs assignés en fonction des orientations stratégiques souhaitées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Remboursements et dégrèvements Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -135,7 +131,6 @@ La performance de la mission est mesurée par quatre indicateurs, trois relatifs
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -153,7 +148,6 @@ La performance de la mission est mesurée par quatre indicateurs, trois relatifs
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 200 -->
 
 # Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -171,7 +165,6 @@ La performance de la mission est mesurée par quatre indicateurs, trois relatifs
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -202,7 +195,6 @@ Les dépenses énumérées ci-dessus peuvent dans un certain nombre de cas être
 L’objectif du programme est de permettre aux usagers de bénéficier de leurs droits en matière de remboursements et dégrèvements d’impôts d’État le plus rapidement possible, tout en garantissant le bien fondé des dépenses au regard de la législation. Cette amélioration de la qualité du service public se traduit notamment pour les usagers et les professionnels, par une gestion plus souple de leur trésorerie qui améliore leur compétitivité. Les trois indicateurs du programme ont été définis en cohérence avec ce double objectif de qualité et de rapidité. Au sein du programme, les dépenses sont distinguées selon qu’elles relèvent de la mécanique du recouvrement de l’impôt, de certaines politiques publiques ou de la gestion de l’impôt.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PROJET ANNUEL DE PERFORMANCES Programme n° 200 13 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -215,7 +207,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ### INDICATEUR 1.3 Taux net de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -252,7 +243,6 @@ La réalisation de la composante relative à la taxe sur la valeur ajoutée (TVA
 Au cours de l’année 2014, l’indicateur a connu une évolution en deux temps. En effet, après avoir dépassé le seuil de 90 % sur la quasi-totalité de la période allant des mois de janvier à mai 2014, le niveau de l’indicateur a légèrement baissé à partir du mois de juin (89,64 %) et des troisième et quatrième trimestres 2014 pour atteindre respectivement 89,07 % puis 89,05 %.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 15 -->
 
 Par ailleurs, la réalisation de la composante relative à l’impôt sur les sociétés (IS) de l’indicateur s’est élevée à 85,04 % en 2014 contre 93,53 % en 2013. Cet infléchissement peut s'expliquer par les effets du crédit d'impôt compétitivité et emploi (CICE) dont le traitement est partie intégrante des opérations de liquidation de l'IS par les services et, par voie de conséquence, des remboursements d'excédents d'IS qui s'ensuivent. Ce nouveau crédit d'impôt a conduit au dépôt de plus de 560 000 nouvelles déclarations dans les services de la DGFiP. Cet afflux, associé à des ajustements nécessaires auprès d'entreprises jusqu'ici peu familières des dispositifs de crédits d'impôts, a eu mécaniquement un impact sur le délai de traitement des remboursements des excédents d'IS. Sur cette année 2014, le taux reste néanmoins de cinq points au-dessus de l'objectif fixé, témoignant de la réactivité des services de la DGFiP pour maintenir un haut niveau de services auprès des entreprises et participer ainsi au maintien de leur trésorerie et de leur compétitivité
 
@@ -281,7 +271,6 @@ L’ancienneté des demandes de remboursement de crédit de TVA non imputable qu
 Le niveau de l’indicateur 1.2. pour les trois années à venir devrait être sensiblement similaire à celui de l’année 2014, ce qui explique le maintien des prévisions et de la cible à 60 %. La recherche constante d’une action concertée des services de contrôle et de gestion permettant un traitement plus rapide des demandes déposées devrait confirmer les tendances constatées en 2013 et 2014.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 1.3 Taux net de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
@@ -308,7 +297,6 @@ En 2014, sa réalisation (97,6 %) est demeurée élevée, quasiment au même niv
 Les prévisions et la cible proposée permettent, comme pour les précédents indicateurs, d’allier réalisme et ambition.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -345,7 +333,6 @@ Les prévisions et la cible proposée permettent, comme pour les précédents in
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -380,7 +367,6 @@ Les prévisions et la cible proposée permettent, comme pour les précédents in
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -396,7 +382,6 @@ Les prévisions et la cible proposée permettent, comme pour les précédents in
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -430,7 +415,6 @@ Les prévisions et la cible proposée permettent, comme pour les précédents in
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -489,7 +473,6 @@ Totaux 88 194 187 000
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -523,7 +506,6 @@ Ce type d’opérations, bien que ne constituant pas un remboursement relatif à
 Cette sous-action concerne les remboursements et dégrèvements de contribution sociale sur les bénéfices.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 23 -->
 
 <!-- tableau id=p023-t151 pages=23 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -559,7 +541,6 @@ Les remboursements de taxe sur la valeur ajoutée correspondent à des transfert
 L’évolution des demandes de remboursements de taxe déposées par les entreprises au sein des services de la DGFiP est liée à celle de certains agrégats macroéconomiques. Par exemple, l’accroissement de leurs investissements et/ou de leurs exportations conduit les entreprises à être davantage en situation de crédit. Des facteurs d’ordre comportemental viennent en outre influer sur le niveau des demandes déposées. La propension des contribuables à demander en remboursement le crédit dont ils disposent au titre d’une année d’affaires peut en effet varier au cours du temps (arbitrage entre report du crédit ou demande de remboursement).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Les remboursements sont prévus à hauteur d’un montant de 49,0 Md€ pour 2015, en augmentation d’environ 3,0 % par rapport à 2014 (exécution de 47,6 Md€ en 2014). Cette prévision légèrement à la hausse, est consécutive à la légère augmentation des remboursements ordonnancés entre le premier semestre 2014 et le premier semestre 2015 (+ 4,7 %).
 
@@ -592,7 +573,6 @@ La sous-action est prévue à 0,18 Md€ pour 2015 et à 0,16 Md€ pour 2016.
 Comme pour les remboursements d’excédents d’impôt sur les sociétés, la diminution présumée de la dépense entre 2015 et 2016 provient essentiellement de l’augmentation attendue de l’évolution du bénéfice fiscal (augmentation anticipée de près de 10% entre 2014 et 2015).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 25 -->
 
 ACTION N° 12 13,4 %
 
@@ -622,7 +602,6 @@ La quatrième sous-action regroupe les restitutions effectuées au titre de la t
 Les sous-actions 5 et 6 correspondent respectivement aux remboursements de droits d’enregistrement, timbres et autres contributions et aux dégrèvements de contribution à l’audiovisuel public en faveur des particuliers.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p026-t151 pages=26 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -662,7 +641,6 @@ Dans ces conditions, les restitutions de crédits d’impôt devraient atteindre
 Sont présentées dans cette sous-action les restitutions des créances au titre des crédits d'impôts dont bénéficient les entreprises soumises à l’impôt sur les sociétés, notamment les créances du crédit d’impôt en faveur de la recherche (CIR) et du crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE) et qui n'ont pas pu être imputées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 Les remboursements et dégrèvements en matière d’impôt sur les sociétés correspondent à des transferts aux entreprises.
 
@@ -703,7 +681,6 @@ Le coût de la sous-action est prévu en légère hausse entre 2015 et 2016 (0,7
 Cette sous-action comprend les remboursements de la taxe intérieure sur la consommation de gaz naturel (TICGN) aux exploitants agricoles dont le montant n’est pas significatif. Le montant attendu des remboursements est de 3 M€ pour 2015 et 2016.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Sous action 12-06 : Contribution à l’audiovisuel public
 
@@ -745,7 +722,6 @@ Sont enfin retracés les versements au titre de l’accord frontalier avec la co
 - en sous-action 5, la part dégrevée ou restituée des opérations d’enregistrement, de timbre et de contributions indirectes. Il s’agit de dégrèvements, de remboursements et de rectifications suite à erreur d’imputation remettant en cause le produit initialement constaté. Ces opérations concernent la DGFiP et la DGDDI et s’adressent aux particuliers comme aux entreprises.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 - en sous-action 6, les opérations de gestion diverse, telles que les dégrèvements prononcés au titre de la taxe sur les logements vacants, les restitutions relatives à l’écotaxe, tous les remboursements et rectifications de produits d’État encaissés les années antérieures au titre des administrations financières, certaines opérations d’ordre (remises, annulations).
 
@@ -783,7 +759,6 @@ Au 30 juin 2015, les dégrèvements et restitutions prononcés dans le cadre de 
 La dépense 2015 estimée à 1,18 Md€ est attendue quasiment au même niveau que celle constatée en 2014 (1,19 Md€).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La dépense est attendue en augmentation sensible entre 2015 et 2016 (prévision 2016 de 1,32 Md€), compte tenu des remboursements attendus au titre du contentieux portant sur la taxation de la quote-part de frais et charges des dividendes versées par des sociétés filles situées dans un autre État de l’Union européenne à une mère sise en France.
 
@@ -828,7 +803,6 @@ Y figurent également des remboursements effectués par la Direction Générale 
 La cible est prévue à 0,40 Md€ pour 2015 et pour 2016, c’est à dire au niveau de l’exécution 2014.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 Au 30 juin 2015, l’exécution de la sous-action s’élevait à 0,23 Md€ dont, notamment, 88 M€ au titre de remboursements de droits d’enregistrement et autres contributions et taxes indirectes, 25 M€ au titre des droits de succession, 7 M€ au titre des droits de donation, 3 M€ au titre des remboursements de taxe sur les immeubles détenus par les personnes morales domiciliées en France et 4 M€ remboursés par la DGDDI.
 
@@ -873,7 +847,6 @@ Le coût de cette sous-action est prévu à 0,60 Md€ pour 2015 et à 0,64 Md�
 Ces prévisions incluent les intérêts moratoires relatifs aux contentieux OPCVM (0,27 Md€ pour 2015 et 0,33 Md€ pour 2016) et au contentieux « précompte mobilier » (0,02 Md€ pour 2016).
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 201 -->
 
 # Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
@@ -891,7 +864,6 @@ Ces prévisions incluent les intérêts moratoires relatifs aux contentieux OPCV
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -920,7 +892,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ### INDICATEUR 1.1 Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -951,7 +922,6 @@ En 2014, la réalisation de l’indicateur (97,7 %) est demeurée élevée, en l
 Les prévisions et la cible pour 2015 à 2017 s’inscrivent en très léger retrait par rapport au niveau très élevé des taux réalisés précédemment, la DGFiP privilégiant l’amélioration de la qualité des réponses apportées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -970,7 +940,6 @@ Les prévisions et la cible pour 2015 à 2017 s’inscrivent en très léger ret
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 37 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -987,7 +956,6 @@ Les prévisions et la cible pour 2015 à 2017 s’inscrivent en très léger ret
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1001,7 +969,6 @@ Les prévisions et la cible pour 2015 à 2017 s’inscrivent en très léger ret
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1018,7 +985,6 @@ Les prévisions et la cible pour 2015 à 2017 s’inscrivent en très léger ret
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1051,7 +1017,6 @@ Les prévisions et la cible pour 2015 à 2017 s’inscrivent en très léger ret
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1077,7 +1042,6 @@ L’action retrace les dégrèvements et crédits d’impôts effectués sur la 
 - Le dégrèvement de CET accordé aux entreprises à titre transitoire (article 1647 C quinquies B du CGI), Jusqu’en 2013, les redevables ont pu demander un dégrèvement de la somme de la CET, des taxes pour frais de chambres de commerce et d’industrie (TCCI), des taxes pour frais de chambres de métiers et de l’artisanat (TCMA) et de l’imposition forfaitaire sur les entreprises de réseaux (IFER) due au titre des années 2010 à 2013 si la sommes de ces taxes (CET, TCCI, TCMA, IFER), due au titre de l’année 2010 est supérieure de 500 € et de 10 % à la somme des cotisations de taxe professionnelle et des taxes des chambres consulaires qui auraient été dus au titre de 2010 en l’absence de réforme.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le dégrèvement est imputé en priorité sur la CFE puis sur la cotisation sur la valeur ajoutée des entreprises (CVAE). Ce dégrèvement continuera de produire marginalement des effets en 2015.
 
@@ -1114,7 +1078,6 @@ La prévision pour 2016 (6,45 Md€) s’inscrit en très légère augmentation 
 Pour mémoire, l’exécution de la sous-action était de 1,52 Md€ au 30 juin 2015.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 43 -->
 
 ACTION N° 02 8,9 %
 
@@ -1150,7 +1113,6 @@ Cette action retrace les dégrèvements de taxes foncières. Pour le foncier bâ
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Les dégrèvements en matière de taxe foncière correspondent à des transferts aux collectivités locales.
 
@@ -1188,7 +1150,6 @@ Les contribuables autres que ceux exonérés ou dégrevés totalement en applica
 Figurent également dans cette action les dégrèvements en matière de taxe d’habitation destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à un des dispositifs énumérés ci-dessus.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 45 -->
 
 <!-- tableau id=p045-t151 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1232,7 +1193,6 @@ L’action retrace les dépenses consécutives aux constats d’irrecouvrabilit�
 - l’absence de gage du Trésor réalisable
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le patrimoine constitue le gage que le Trésor public peut réaliser de manière forcée lorsque le redevable ne paie pas l’impôt. Ce patrimoine du redevable peut être constitué de biens immobiliers ou mobiliers et d’avoirs (comptes courants bancaires, valeurs mobilières). L’action de recouvrement forcé comporte donc une procédure d’identification des éléments patrimoniaux que le comptable saisit et fait vendre. Toutefois, le comptable peut être conduit à constater l’absence de biens réalisables (biens insaisissables par le fait de la loi, bien dont le produit de la vente ne couvrira pas, ou faiblement, le montant de l’impôt). Dans les deux cas, les comptables du Trésor enregistrent une opération dite « d’ordre » par laquelle ils constatent un apurement sans recouvrement de la créance fiscale et, en contrepartie, une dépense réelle du budget général venant compenser la recette fiscale préalablement comptabilisée.
 

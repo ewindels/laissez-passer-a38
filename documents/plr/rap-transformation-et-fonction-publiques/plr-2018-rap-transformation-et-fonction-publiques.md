@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action et transformation publiques
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action et transformation publiques Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -136,7 +133,6 @@ La gouvernance pluriannuelle de ce programme s’inscrit dans les objectifs du G
 À cet effet, la direction de l’immobilier de l’État, responsable du programme 348, a mis en place une procédure d’appel à projets immobiliers. L’année 2018 a permis de définir les modalités de sélection des opérations qui seront financées sur ce programme. Elles reposent pour chaque cité sur un état des lieux complet et sur la définition de critères de performances énergétique, économique et immobilière et de retour sur investissement connus de l’ensemble des porteurs d’opération. Les travaux de rénovation des cités administratives dont le financement est retenu sur le programme 348 seront lancés à partir de l’automne 2019 et en 2020, une fois les études de conception (maîtrise d’œuvre) réalisées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action et transformation publiques Mission 9 -->
 
 ### LE PROGRAMME 349 « FONDS POUR LA TRANSFORMATION DE L'ACTION PUBLIQUE »
 
@@ -177,7 +173,6 @@ Les dépenses de rénovation des cités administratives prévues au programme 34
 Les dépenses de l’année 2018 ont concerné principalement le financement des audits énergétiques et techniques dont la méthodologie a été définie au niveau national, ainsi que des marchés de programmation afin de permettre la définition des projets les plus performants en termes de rénovation énergétique, de densification et de remise à niveau des bâtiments. Elles ont intégralement porté sur l’initiative 2 « Réduire l’empreinte énergétique des bâtiments publics ». Le choix de la méthode d’appel à projets nécessite la poursuite des études et des diagnostics complémentaires pour accompagner et compléter la définition des programmes de travaux dans chaque cité ; les crédits non consommés sur le programme 348 en 2018 sont reportés en 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action et transformation publiques Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 L'année 2018 a permis de définir les modalités de sélection des projets, ainsi que les indicateurs de performance et les indicateurs d'avancement propres à l'action 2.1 de l'initiative 2 du GPI, validés par le comité de pilotage « Rénovation énergétique des bâtiments » présidé par le Ministre de la Transition Écologique et Solidaire.
 
@@ -190,7 +185,6 @@ Les dépenses du fonds de transformation de l’action publique (FTAP) s’inscr
 L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer deux premiers appels à projets pour un total de 33 lauréats retenus. Les financements attribués par le FTAP ont atteint la quasi-totalité de l’enveloppe allouée en loi de finances, soit près de 200 M€. La mise en œuvre annuelle des engagements combinée aux modalités de contractualisation rigoureuses et au caractère totalement inédit du fonds expliquent la consommation des AE en 2018 (20 M€ environ).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS Action et transformation publiques Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -229,7 +223,6 @@ L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action et transformation publiques Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -258,7 +251,6 @@ L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 348 -->
 
 # Rénovation des cités administratives et autres sites domaniaux multi- occupants
 
@@ -274,7 +266,6 @@ L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -291,7 +282,6 @@ La mise en œuvre en 2018 de ce programme budgétaire s’appuie sur une articul
 L’année 2018 a permis de définir les modalités de sélection des opérations qui seront financées sur ce programme. Elles reposent pour chaque cité sur un état des lieux complet et sur le choix en particulier de critères de performance énergétique et de retour sur investissement connus de l’ensemble des porteurs d’opération. Les marchés de travaux dont le financement est retenu sur le programme 348 sont lancés à partir de 2019 et en 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 Rénovation des cités administratives et autres sites domaniaux multi-RAPPORT ANNUEL DE PERFORMANCES Programme n° 348 occupants 15 -->
 
 Ainsi, en 2018, dans un premier temps, afin d’allouer les crédits de la façon la plus pertinente possible, la DIE a lancé un marché national d’audits énergétiques et techniques pour disposer d’états des lieux et de propositions de travaux qui puissent être comparables entre les différentes cités et intégrés dans différents scénarios de « bouquets de travaux » pour chaque cité. Ce marché national, publié dès février 2018, a été notifié aux prestataires retenus début mai. Les équipes régionales interministérielles se sont appuyées sur ces audits pour élaborer les projets sous l'égide des préfets de région.
 
@@ -308,7 +298,6 @@ Dans un second temps, ces travaux de préparation ont débouché sur un dossier 
 ### INDICATEUR 1.2 Investir en vue de réduire les dépenses immobilières relatives aux cités administratives et aux sites multi-occupants
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -359,7 +348,6 @@ Deux indicateurs de performance avaient été prévus pour ce nouveau programme 
 - un indicateur d’avancement des projets mesurant le pourcentage des études engagées.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 17 -->
 
 Ces indicateurs sont susceptibles de faire l'objet d'adaptation dans le cadre de la préparation du PLF 2020, afin d'être plus en adéquation avec les indicateurs de performance de l'initiative 2 du GPI qui ont été définis au cours de l'année 2018 (à titre d'exemple, les mesures de performance énergétiques sont exprimées en kWh d'énergie primaire et non d'énergie finale, afin de mieux prendre en compte l'impact sur l'environnement).
 
@@ -380,7 +368,6 @@ Les crédits engagés concernent, au terme des deux premiers quadrimestres de l'
 Ainsi, au 31 août 2018, le niveau d’engagement des crédits s’établissait à 1 779 473 € ; sur cette base, le taux d’avancement des projets s’élevait à près de 9 %. Au 31 décembre 2018, ce taux était de plus de 28 %. Il ne reflète que partiellement l'état réel d’avancement des prestations intellectuelles d’accompagnement préalables et nécessaires à l’élaboration des scénarios de travaux de rénovation des cités administratives. En effet, si les études indispensables aux choix des modalités techniques et juridiques et des titulaires des marchés de prestations intellectuelles ont été engagées dès la première partie de l'année 2018, des compléments indispensables à cette première phase, dans le prolongement de ces études, sont apparus nécessaires. Ce n’est qu’à l’issue complète de cette étape que les projets vont pouvoir se concrétiser.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -417,7 +404,6 @@ Ainsi, au 31 août 2018, le niveau d’engagement des crédits s’établissait 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -437,7 +423,6 @@ Ainsi, au 31 août 2018, le niveau d’engagement des crédits s’établissait 
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -470,7 +455,6 @@ Ainsi, au 31 août 2018, le niveau d’engagement des crédits s’établissait 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 21 -->
 
 <!-- tableau id=p021-t161 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -505,7 +489,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -535,7 +518,6 @@ Ces restes à payer correspondent pour l'essentiel aux marchés régionaux d’a
 La totalité des restes à payer fin 2018, relevant de prestations à clés de paiement courtes, devraient faire l’objet de paiements au cours de l'année 2019, qu’il s'agisse des dépenses de l’action 11 ou de l’action 13.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -582,7 +564,6 @@ Ces dépenses concernent diverses prestations juridiques et des marchés d’ass
 L'ensemble des dépenses de cette action contribue au Grand plan d'investissement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p024-t175 pages=24 -->
 - **Titre** : ACTION N° 13 Acquisitions, construction
@@ -627,7 +608,6 @@ Ces dépenses concernent des prestations accessoires aux travaux de construction
 L'ensemble des dépenses de cette action contribue au Grand plan d'investissement.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 349 -->
 
 # Fonds pour la transformation de l'action publique
 
@@ -643,7 +623,6 @@ L'ensemble des dépenses de cette action contribue au Grand plan d'investissemen
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Fonds pour la transformation de l'action publique Programme n° 349 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -662,7 +641,6 @@ En 2018, les financements attribués par le FTAP ont atteint la quasi-totalité 
 La loi de finances pour 2019 a poursuivi la dynamique de transformation en ouvrant une nouvelle enveloppe de 245 M€ en AE pour permettre le lancement de nouveaux appels à projets à enveloppe constante de 700 M€ sur le quinquennat. De plus, 160 M€ de crédits en CP ont été ouverts pour permettre la couverture des engagements pris et à prendre envers les ministères et les opérateurs de l’État lauréats.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Fonds pour la transformation de l'action publique RAPPORT ANNUEL DE PERFORMANCES Programme n° 349 27 -->
 
 <!-- tableau id=p027-t182 pages=27 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -677,7 +655,6 @@ La loi de finances pour 2019 a poursuivi la dynamique de transformation en ouvra
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -703,7 +680,6 @@ Le délai entre la fin de l’appel à projets et l’annonce officielle des ré
 En tout état de cause, 2018 a constitué une phase de lancement d’un dispositif totalement inédit. Le secrétariat du FTAP a pour objectif de réduire ce délai pour les prochains appels à projets, une durée incompressible étant néanmoins nécessaire à l’instruction des projets.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonds pour la transformation de l'action publique Programme n° 349 29 -->
 
 ### OBJECTIF N° 2
 
@@ -741,7 +717,6 @@ Compte tenu de l’état d’avancement des projets lauréats du Fonds pour la t
 Compte tenu de l’état d’avancement des projets lauréats du Fonds pour la transformation de l’action publique en 2018, il n’est pas possible de déterminer la valeur actualisée nette moyenne des projets selon la méthode dite MAREVA. Dans les projets annuels de performance annexés au projet de loi de finances pour 2019, cet indicateur a été remplacé par un indicateur plus adapté portant sur le retour sur investissement attendu des projets financés, calculé par le ratio économies annuelles pérennes / investissement total du FTAP. Sur la base des contrats signés avec les porteurs de projets sur le périmètre de l’État et de ses opérateurs, environ 1,7 euro d’économies pérennes seraient permises pour chaque euro investi par le FTAP. Ce retour sur investissement est très positif et permet d’atteindre, a priori, la cible fixée par le rapport sur le Grand plan d’investissement publié en septembre 2017. Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’un engagement des porteurs de projets sur la base d’une prévision qui demandera à être confirmée à l’issue de la réalisation du projet. Par ailleurs, plus de la moitié du quantum d’économies repose sur deux projets, ce qui renforce la volatilité de la prévision.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -776,7 +751,6 @@ Compte tenu de l’état d’avancement des projets lauréats du Fonds pour la t
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour la transformation de l'action publique Programme n° 349 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -803,7 +777,6 @@ Compte tenu de l’état d’avancement des projets lauréats du Fonds pour la t
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -834,7 +807,6 @@ Compte tenu de l’état d’avancement des projets lauréats du Fonds pour la t
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 33 -->
 
 <!-- tableau id=p033-t161 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -869,7 +841,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -897,7 +868,6 @@ Les projets éligibles sont ensuite sélectionnés sur la base des cinq critère
 Une fois sélectionnés, les projets donnent lieu à un contrat de transformation conclu entre les porteurs de projet, d’une part, et la direction du budget et la direction interministérielle pour la transformation de l’action publique, d’autre part. Ces contrats de transformation, conclus à la suite d’échanges approfondis entre les parties, ont notamment pour objet de préciser l’objet et le calendrier de réalisation du projet, sa gouvernance, ses conditions de financement, les économies attendues ainsi que les indicateurs d’avancement et de résultat. Une fois ces contrats signés, les autorisations d’engagement et les crédits de paiement concernés sont consommés selon les besoins et l’avancement de chaque projet, tels que mesurés par les indicateurs prévus par les contrats.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 35 -->
 
 ### Consommation des AE ouvertes par la loi de finances pour 2018
 
@@ -939,7 +909,6 @@ Les AE qui n’ont pu être consommées en 2018 ont été reportées sur 2019 (a
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p036-t164 pages=36 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES

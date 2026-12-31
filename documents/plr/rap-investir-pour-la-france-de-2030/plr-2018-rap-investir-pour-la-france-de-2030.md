@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Investissements d'avenir
 
@@ -116,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Investissements d'avenir Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -143,7 +140,6 @@ Pour atteindre son objectif, les principes suivants s’imposent dans la mise en
 \1. Une stratégie interministérielle et transparente. La stratégie du PIA est proposée par le Gouvernement et validée par le Parlement. Elle est déclinée de façon concertée avec les ministères concernés, sous l’autorité du Premier ministre, et sous le contrôle du Comité de surveillance qui réunit notamment des représentants des deux assemblées. Le Secrétariat général pour l’investissement rend compte régulièrement au Parlement et aux citoyens de la mise en œuvre du PIA.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Investissements d'avenir Mission 9 -->
 
 \2. Une sélection des projets professionnelle et objective. La gouvernance de chaque action, décrite dans les conventions entre l’État et l’opérateur, est soumise préalablement pour avis au Parlement, et les critères de sélection des projets sont publiés. Sauf en cas d’impossibilité, les projets sont soumis à concurrence. Ils sont systématiquement évalués, dans leur potentiel comme dans leurs risques, par des jurys ou experts indépendants. Les décisions individuelles sont motivées sur le fondement de cette évaluation.
 
@@ -178,7 +174,6 @@ Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont ét
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Investissements d'avenir Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
@@ -211,7 +206,6 @@ Un suivi transversal sera effectué afin d’évaluer l’atteinte des objectifs
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS Investissements d'avenir Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -240,7 +234,6 @@ Un suivi transversal sera effectué afin d’évaluer l’atteinte des objectifs
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Investissements d'avenir Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 <!-- tableau id=p012-t203 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -297,7 +290,6 @@ Un suivi transversal sera effectué afin d’évaluer l’atteinte des objectifs
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS Investissements d'avenir Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -338,7 +330,6 @@ Un suivi transversal sera effectué afin d’évaluer l’atteinte des objectifs
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 421 -->
 
 # Soutien des progrès de l'enseignement et de la recherche
 
@@ -354,7 +345,6 @@ Un suivi transversal sera effectué afin d’évaluer l’atteinte des objectifs
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -375,7 +365,6 @@ L'année 2018 a constitué la première année de mise en œuvre effective de ce
 Le montant de 142,5 M€ de crédits de paiement (CP) prévu en loi de finances pour 2018 a été consommé conformément à la prévision initiale et intégralement versé à l'Agence nationale de la recherche (ANR) et à la Caisse des dépôts et consignations (CDC).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche RAPPORT ANNUEL DE PERFORMANCES Programme n° 421 17 -->
 
 <!-- tableau id=p017-t202 pages=17 -->
 - **Titre** : TABLEAU PRÉVISIONNEL ACTUALISÉ DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS.
@@ -393,7 +382,6 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 - le rôle des opérateurs, en charge notamment du suivi administratif et financier des ressources et des conventions de subvention conclues avec les porteurs de projets ainsi que du versement des subventions à leur profit.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -414,7 +402,6 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 ### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 421 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -454,7 +441,6 @@ Ces indicateurs ont été supprimés et remplacés à compter du PAP annexé au 
 S’agissant de l’indicateur 1.1., il n’a pas été possible de calculer la réalisation 2018 pour des raisons méthodologiques. L’évolution annuelle constatée en 2018 en lien avec le PIA 3 ne peut être représentative s’agissant de la première année de mise en œuvre.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 S’agissant de l’indicateur 1.2 (chiffres de la rentrée 2018), la méthodologie a évolué par rapport aux précédents documents budgétaires. 3 069 collèges soit 43 % des collèges et 51 % des collèges publics ont été sélectionnés dans le cadre des Appels à projets de l’action INEE. A ce titre à la rentrée 2018 :
 
@@ -500,7 +486,6 @@ Nombre de publications soutenues par le PIA rapporté au nombre de publications 
 Source des données : Observatoire des sciences et des techniques (OST) et ANR
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 421 21 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -539,7 +524,6 @@ L’action 3 « Équipements structurants de recherche » du PIA 3 n’a pas enc
 Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté à leur financement total (montant contractualisé en dotations consommables au titre des équipements + cofinancements). Le montant des cofinancements à fin 2018 s’élevait à 322 M€ pour un montant total de 919 M€, soit 35 % environ.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -572,7 +556,6 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 23 -->
 
 <!-- tableau id=p023-t256 pages=23 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -600,7 +583,6 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -647,7 +629,6 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -669,7 +650,6 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 (*) y.c. FDC et ADP
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -692,7 +672,6 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -735,7 +714,6 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p028-t165 pages=28 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -751,7 +729,6 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 En raison d’une erreur d’imputation intervenue en 2017, les dépenses de dotations décennales (850 M€) des actions « Équipements structurants de recherche » et « Soutien des grandes universités de recherche » avaient été retracées en  dépenses d’opérations financières (T7), alors qu’elles auraient dû l’être en tant que dépenses d’intervention (T6). Cette erreur est donc corrigée en 2018.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 29 -->
 
 <!-- tableau id=p029-t161 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -787,7 +764,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -821,7 +797,6 @@ Deux vagues d’appels à projets ont été lancés en 2017 et 2018 (clôturées
 Cette action a consommé 12,5 M€ de dotations décennales conformément à la prévision initiale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 31 -->
 
 <!-- tableau id=p031-t162 pages=31 -->
 - **Titre** : ACTION N° 02 Programmes prioritaires de recherche
@@ -853,7 +828,6 @@ Dans le cadre du programme national pour l’intelligence artificielle (IA) anno
 - être reconnu à l’international à travers des partenariats étroits déjà établis avec d’autres instituts leaders en intelligence artificielle à l’étranger ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - s’engager à participer au réseau national en intelligence artificielle ;
 
@@ -893,7 +867,6 @@ L'action « Équipements structurants pour la recherche », encadrée par la con
 Un effort important sera donc consenti par le PIA 3, pour les équipements d’envergure nationale, dont la vocation principale est la recherche scientifique, et qui soutiennent un leadership scientifique français. La dimension numérique, utile à tous les champs de la connaissance, et à même de permettre des approches scientifiques et conceptuelles nouvelles, sera particulièrement importante.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 33 -->
 
 Le financement d’équipements structurants pour la recherche répond aux défis transversaux tels que le stockage et le traitement de données de masse à l’échelle nationale, et permet le soutien d’équipements en lien direct avec la transition numérique et pour lesquels les enjeux de recherche dépendent directement de la mise à disposition d’équipements de pointe.
 
@@ -933,7 +906,6 @@ L'action « Grandes universités de recherche », encadrée par la convention du
 Le PIA a permis de faire émerger 9 IDEX et 9 ISITE, universités de recherche pluridisciplinaires ou concentrées sur un nombre plus limité de thématiques. Elles  ont été sélectionnées par un jury international qui a retenu les projets les plus dynamiques pour doter la France d’universités de rang mondial, tant sur le plan de leur niveau académique que sur celui de leur organisation. L’effort de sélection et de structuration des sites conduit depuis plusieurs années doit maintenant être consolidé. Dans ce contexte, le Grand plan d’investissement, à travers le PIA 3, n’a pas vocation à lancer de nouvelles vagues d’Initiatives d’excellence (IDEX et ISITE). L’objectif de cette action est de consolider le développement de ce qu’on appelle communément au niveau international des « universités de recherche », par le biais de démarches incitatives plus ciblées. Il est nécessaire de conforter ces sites, d’encourager et d’accélérer leur transformation, de leur donner les moyens d’accroître leur visibilité internationale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Dans ce contexte, elle vise à encourager et renforcer les projets les plus innovants portés par ces institutions. Il s’agit principalement d’améliorer dans la compétition mondiale la position de ces grandes universités de recherche, qui associent écoles, universités et organismes de recherche.
 
@@ -973,7 +945,6 @@ Cette action, encadrée par la convention du 14 février 2017 entre l’État et
 Il s’agit de financer en France le modèle reconnu internationalement des Graduate Schools, en veillant à ce que les projets associent pleinement les organismes de recherche, comportent une forte dimension internationale et entretiennent dans la mesure du possible des liens étroits avec les acteurs économiques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 35 -->
 
 La vague 1 de l’appel à projets a permis de sélectionner 29 projets sur recommandation du jury international, pour un montant de 216 M€ à partir de 192 dossiers déposés. En décembre 2018, la vague 2 de cette action a été lancée, sur un appel à projets doté de 100 M€ et réservés aux établissements qui ne sont pas porteurs d’une IDEX pérennisée et ne sont pas partie prenante de l’université cible d’une IDEX ou d’une ISITE en période probatoire.
 
@@ -1013,7 +984,6 @@ Cette action a notamment vocation à soutenir un nombre limité de projets de gr
 L’appel à manifestations d’intérêt est ouvert du 23 mars 2018 au 23 mars 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p036-t151 pages=36 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -1051,7 +1021,6 @@ développer à l’échelle nationale des outils et des ressources numériques d
 - le soutien des campus des métiers et des qualifications les plus innovants pour leur donner les moyens de conforter leur rôle d'accélérateur des initiatives engagées pour répondre aux besoins de compétences des territoires et des entreprises, en articulant étroitement formation initiale et continue, emploi, innovation et recherche. L’AAP dédié, doté de 50 M€, est ouvert jusqu’au 31 décembre 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 37 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1067,7 +1036,6 @@ développer à l’échelle nationale des outils et des ressources numériques d
 En 2018, 20 M€ ont été consommés en subventions et 10 M€ en dotations décennales. L’intégralité des crédits a été versée sur le compte de la CDC.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 422 -->
 
 # Valorisation de la recherche
 
@@ -1083,7 +1051,6 @@ En 2018, 20 M€ ont été consommés en subventions et 10 M€ en dotations dé
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Valorisation de la recherche Programme n° 422 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1109,7 +1076,6 @@ Les autorisations d’engagement (AE) correspondant au PIA 3 ouvertes en 2017, e
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Valorisation de la recherche Programme n° 422 41 -->
 
 Outre les objectifs stratégiques du programme, les conventions qui lient l’État à Bpifrance, la CDC, à l’ADEME et à l’ANR précisent :
 
@@ -1132,7 +1098,6 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 ### INDICATEUR 2.1 Progression de l'investissement privé dans les investissements "verts" des entreprises soutenues
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Valorisation de la recherche Programme n° 422 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1174,7 +1139,6 @@ Commentaires techniques
 Source des données : DGE
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Valorisation de la recherche Programme n° 422 43 -->
 
 ### INDICATEUR 1.3 Progression de la valeur ajoutée des sociétés d'accélération du transfert de technologies (SATT)
 
@@ -1217,7 +1181,6 @@ De même, s’agissant de l’indicateur 1.3. (évolution de la valeur ajoutée 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Valorisation de la recherche Programme n° 422 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1226,7 +1189,6 @@ Cet indicateur est supprimé à compter de 2019 pour être remplacé par le taux
 A titre d’information, le total du cofinancement des entreprises soutenues par les actions développement durable de l’ensemble des PIA s’élevait à 2,6 Md€ fin 2018.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1277,7 +1239,6 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Valorisation de la recherche Programme n° 422 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1316,7 +1277,6 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1340,7 +1300,6 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 (*) y.c. FDC et ADP
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Valorisation de la recherche Programme n° 422 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1371,7 +1330,6 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 49 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1410,7 +1368,6 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p050-t165 pages=50 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1430,7 +1387,6 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 51 -->
 
 <!-- tableau id=p051-t161 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1466,7 +1422,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1506,7 +1461,6 @@ La mise en œuvre de l’action débutera à compter de 2019.
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 53 -->
 
 <!-- tableau id=p053-t193 pages=53 -->
 - **Titre** : ACTION N° 02 Fonds national post-maturation "Frontier venture"
@@ -1545,7 +1499,6 @@ Cette action, dotée de 1 500 M€ en autorisations d'engagement ouvertes en loi
 Elle est encadrée respectivement par la convention du 10 mai 2017 entre l’État et la Caisse des dépôts et consignations relative au volet « Territoires d'innovation de grande ambition », la convention du 29 décembre 2017 entre l’État et l'Agence de l'environnement et de la maîtrise de l'énergie relative au volet « Démonstrateurs » et la convention du 29 décembre 2017 entre l’État et l'Agence nationale de la recherche relative au volet « Nucléaire de demain ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les AE correspondant au volet confié à la CDC ont été consommées en 2017, soit 500 M€ (200 M€ en subventions et 300 M€ en fonds propres). Pour les volets « Démonstrateurs » et « Nucléaires de demain » dotés respectivement de 700 M€ (400 M€ en fonds propres, 200 M€ en avances remboursables et 100 M€ en subventions) et 300 M€ de subventions, les AE ont été reportées, compte tenu de la publication tardive des conventions, et ont été consommées début 2018. Les CP ont été intégralement consommées et versés à l’ADEME (en fonds propres pour le volet « démonstrateurs ») et à la CDC en subventions.
 
@@ -1584,7 +1537,6 @@ L’année 2018 a été une année de transition : clôture du dispositif des AA
 - énergies renouvelables ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 55 -->
 
 - industrie éco-efficiente ;
 
@@ -1622,7 +1574,6 @@ En 2018 le programme Astrid portant sur la réalisation d’un prototype de réa
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La distinction entre les opérateurs s’agissant de l’attribution des subventions n’apparaît pas supra. En l’espèce, 20 M€ ont été versés en subventions sur le compte de la CDC au titre du volet « territoires d’innovation de grande ambition », et imputées au titre de transferts aux autres collectivités plutôt que de transferts aux entreprises contrairement à la prévision de la LFI compte tenu de la nature des dépenses effectuées en l’espèce.
 
@@ -1654,7 +1605,6 @@ S’agissant du volet « IHU », la convention du 21 mars 2017 entre l’État e
 S’agissant du volet relatif aux SATT, l'avenant n°5 du 27 décembre 2017 à la convention du 29 juillet 2010 entre l’État et l'ANR relative au « Fonds national de valorisation » doit permettre d'assurer une couverture plus large du territoire national, notamment les territoires d’outre-mer, par un nombre limité d’expérimentations complémentaires des SATT. 30 M€ au titre du PIA 3 y seront consacrés. Les expérimentations ont aussi vocation à valoriser les technologies développées sur le territoire national à destination des pays du sud, dans la continuité de l’action du CVT Valorisation Sud.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 57 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1692,7 +1642,6 @@ Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage 
 - le volet « Technologies numériques », régi par la convention du 29 décembre 2017 entre l’État et la CDC, est doté de 51,683 M€ pour soutenir des projets ambitieux portés par les équipes de recherche privée et publique. Les projets de R&D dans les domaines technologiques du numérique, tels que la nanoélectronique, les supercalculateurs ou l’intelligence artificielle, présentent de tels enjeux. Dans ce cadre, 22 M€ sont consacrés au projet « calculateurs » dans le prolongement de l’action « calcul intensif du PIA 2 ». Par ailleurs, un montant de 250 M€ en AE au titre du volet « Technologies numériques » pour le financement du plan « Nano 2022 » a été ouvert dans le cadre de la LFR. Ces crédits ont été redéployés depuis le programme 423. La mise en œuvre en sera lancée à compter de 2019.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Le volet « Transports et mobilité durable », régi par convention du 15 décembre 2017 entre l’État et l'ADEME, pour lequel 150 M€ sont destinés au financement de projets ambitieux et présentant un fort potentiel de retombées socio-économiques issus des travaux conduits par les structures de recherche et de valorisation de la recherche soutenue financièrement par l’État, dans le domaine des transports et de la mobilité, tous segments confondus, où les efforts en matière de recherche et d'innovation doivent significativement être accrus. Les dossiers relatifs à l’appel à projets, lancé début 2018, sont en cours d’instruction. 2 projets ont d’ores et déjà été sélectionnés et bénéficieront d’une aide à hauteur de 7,8 M€. Cet AAP a été prolongé pour couvrir toute l’année 2019. En raison de la parution tardive des conventions entre l’Etat et respectivement, l’ANR (200 M€) et la Caisse des dépôts (150 M€), les AE ouvertes en loi de finances 2017 ont été reportées et consommées en 2018 pour cette action. Les mouvements en cours de gestion ont affecté la programmation à hauteur de 475 M€ comme expliqué supra. Au total, un montant de 825 M€ en AE a été consommé en 2018. Les CP prévus ont été intégralement consommés en subventions : 4 M€ au profit de l’ANR pour l’accélération des SATT, 5 M€ au profit de l’ADEME pour le volet « transports et mobilité durable » et 32 M€ pour la CDC au titre du plan « Nano 2017 ».
 
@@ -1714,7 +1663,6 @@ Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PROGRAMME 423 -->
 
 # Accélération de la modernisation des entreprises
 
@@ -1730,7 +1678,6 @@ Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage 
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accélération de la modernisation des entreprises Programme n° 423 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1739,7 +1686,6 @@ Guillaume BOUDY Secrétaire général à l’investissement Responsable du progr
 La nécessité de conduire une montée en gamme de l’offre de l’industrie française pour gagner en compétitivité n’est plus à démontrer. Elle suppose un effort considérable et continu de productivité, d’innovation, de qualité et de service. Cet effort, engagé dans le cadre des PIA 1 et 2, doit être poursuivi et amplifié dans le cadre du grand plan d'investissement, au travers du PIA 3. La triple nécessité (i) de poursuivre l’adaptation des entreprises françaises aux mutations de l’environnement économique global – en particulier la montée en puissance de l’économie numérique ; (ii) de renforcer la compétitivité de l’industrie nationale par rapport à ses principaux concurrents ; (iii) de maintenir une base industrielle ancrée sur le territoire national, qui est une condition nécessaire du maintien et de la croissance de l’emploi, impose la poursuite, le renforcement et l’adaptation, dans le cadre du PIA 3, des actions engagées en faveur des entreprises dans les PIA 1 et 2. Si la compétitivité de l’industrie demeure un facteur déterminant de croissance économique, elle dépend des autres secteurs de l’économie, des services et de l’énergie en particulier, mais aussi des infrastructures sous-jacentes, qui, par leurs innovations, contribuent au renforcement de la compétitivité de l’économie nationale. Au sein du PIA 3, les actions en faveur des entreprises doivent désormais être plus nettement élargies au domaine des services, qui représente une part croissante de la valeur ajoutée nationale. Les priorités stratégiques poursuivies par les PIA 1 et 2 ne sont pas remises en cause dans le cadre du PIA 3 : la transition énergétique et écologique restera un défi pour le pays, les technologies numériques un vecteur de transformation de l’économie et de la société, la santé une aspiration profonde de nos concitoyens et un gisement économique important pour notre pays, les transports un secteur stratégique largement affecté par la numérisation de l’économie, la ville intelligente une nécessité en France comme ailleurs du fait de l’accroissement de la population urbaine. A côté de ces domaines issus du PIA 1 et 2, les secteurs des industries culturelles, du tourisme, de l’agro-alimentaire ou de la construction sont des secteurs majeurs de l’économie nationale qui ont peu ou partiellement bénéficié du PIA 1 et 2 mais qui ont vocation à faire l’objet d’une attention particulière dans le cadre du PIA 3. Le PIA 3 dans le domaine de l’industrie et des services se propose d’accompagner les entreprises dans leurs réponses aux grands défis économiques auxquels elles sont confrontées : innovation, investissement, évolution des modèles d’affaires, structuration des filières, internationalisation, renforcement de la qualification des salariés. Chacun de ces défis économiques est le vecteur d’une action du PIA 3. La globalité de ces actions ne signifie pas uniformité d’approche, puisque, au sein de chacune de ces actions, les spécificités de chaque secteur seront pleinement reconnues, notamment dans le cadre d’appels à projets dédiés. Les autorisations d’engagement (AE) reportées à hauteur de 1,9 Md€ en 2018, ont été consommées à hauteur de 950 M€, soit par l’adoption de nouvelles conventions restantes (« French Tech ticket et diversité »), soit par les mouvements opérés en fin de gestion 2018. A ce titre, 200 M€, initialement prévus pour l’action « Industrie du Futur » et 50 M€ de l’action « Accompagnement et transformation des filières » ont été redéployés vers le programme 422 pour le financement du plan « Nano 2022 ». 700 M€ resteront donc à consommer en 2019, soit par rattachement à des actions préexistantes, soit via la publication de nouvelles conventions. La convention « grands défis » devrait notamment être publiée en 2019.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 Accélération de la modernisation des entreprises RAPPORT ANNUEL DE PERFORMANCES Programme n° 423 61 -->
 
 Les crédits de paiement prévus en loi de finances initiale, soit 710 M€, ont été intégralement versés aux opérateurs du PIA 3.
 
@@ -1762,7 +1708,6 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 - le rôle de la Caisse des dépôts et consignations, de Bpifrance et de l’ADEME, en charge notamment du suivi administratif et financier des ressources et des conventions de subvention conclues avec les porteurs de projets ainsi que du versement des subventions à leur profit. Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnement décisionnel ad hoc qui repose sur un avis consultatif du comité de pilotage et sur une décision du gestionnaire.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accélération de la modernisation des entreprises Programme n° 423 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 <!-- tableau id=p062-t182 pages=62 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1780,7 +1725,6 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accélération de la modernisation des entreprises Programme n° 423 63 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1817,7 +1761,6 @@ Afin d’harmoniser les règles de calcul de la survie des entreprises soutenues
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accélération de la modernisation des entreprises Programme n° 423 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 1.3 Pour information : investissements en capital innovation en proportion du PIB
 
@@ -1862,7 +1805,6 @@ Indicateur 1.3 : le montant des investissements en capital-risque innovation rep
 Indicateur 1.4 : selon la publication « l’innovation dans les entreprises en 2016 » de l’Insee (donnée la plus récente disponible), 51 % des entreprises ont innové entre 2014 et 2016.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accélération de la modernisation des entreprises Programme n° 423 65 -->
 
 ### OBJECTIF N° 2
 
@@ -1905,7 +1847,6 @@ Pour information, s’agissant de l’indicateur 2.1., 100 % des entreprises ont
 S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de croissance était de 19 % entre 2017 et 2018 (43 partenaires en 2017 et 53 en 2018).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1940,7 +1881,6 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 67 -->
 
 <!-- tableau id=p067-t256 pages=67 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1971,7 +1911,6 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1999,7 +1938,6 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 69 -->
 
 <!-- tableau id=p069-t256 pages=69 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -2025,7 +1963,6 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p070-t237 pages=70 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2048,7 +1985,6 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 (*) y.c. FDC et ADP
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 71 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2079,7 +2015,6 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2124,7 +2059,6 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 73 -->
 
 <!-- tableau id=p073-t165 pages=73 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2137,7 +2071,6 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p074-t161 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2173,7 +2106,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2207,7 +2139,6 @@ Dans le cadre de la LFR 2018, 50 M€ supplémentaires (25 M€ en subventions e
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p076-t151 pages=76 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -2237,7 +2168,6 @@ Le soutien public aux filières a pour objectif de garantir la pérennité du ti
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 77 -->
 
 <!-- tableau id=p077-t164 pages=77 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -2269,7 +2199,6 @@ L'action « Industrie du futur » est encadrée par la convention du 29 décembr
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p078-t193 pages=78 -->
 - **Titre** : ACTION N° 04 Adaptation et qualification de la main d'oeuvre
@@ -2301,7 +2230,6 @@ L'action « Adaptation et qualification de la main d’œuvre » est encadrée p
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 79 -->
 
 L'action est encadrée par la convention du 7 avril 2017 entre l’État et Bpifrance et par la convention du 4 mai  2017 entre l’État et l'ADEME. Les opérateurs de cette action sont Bpifrance, à hauteur de 100 M€ en subventions et 50 M€ d’avances remboursables, et l’ADEME pour 100 M€ de subventions et 50 M€ d’avances remboursables (AE ouvertes en LFI pour 2017).
 
@@ -2332,7 +2260,6 @@ S’y ajoutent 33,5 M€ ouverts en AE=CP (28,3 M€ en subventions et 5,2 € e
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p080-t162 pages=80 -->
 - **Titre** : ACTION N° 06 Fonds national d'amorçage n° 2
@@ -2369,7 +2296,6 @@ En 2018, le FNA2 a réalisé son premier investissement dans PSL Innovation Fund
 L’adaptation de l’offre française aux marchés étrangers et à leurs évolutions est un facteur clé de développement économique. Même pour des PME et ETI, il n’est plus suffisant de raisonner par référence à un modèle commercial strictement hexagonal, la plupart du temps très mature, alors que les opportunités de croissance sont mondiales. L’accompagnement de prises de positions stratégiques à l’international, notamment en termes de croissance externe des PME et ETI, peut être dynamisé et pourrait représenter un axe de développement nouveau, qui s’appuierait sur une densification de l’offre en fonds propres ou quasi fonds propres.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 81 -->
 
 L’action « Internationalisation des PME » est un outil d’accélération permettant d’effectuer des interventions ponctuelles en capital développement voire en capital risque, jusqu’à une hauteur de plusieurs dizaines de millions d’euros, et ayant un effet de levier significatif sur la croissance de quelques projets dotés, dans l’idéal, d’une ambition mondiale. Ces prises de position stratégiques peuvent passer par des acquisitions ciblées qui visent une technologie particulière ou bien par des opérations de pénétration d’un marché à l’international (déploiement de forces commerciales et techniques).
 
@@ -2409,7 +2335,6 @@ En raison d’une erreur d’imputation intervenue en 2017, les dépenses de dot
 L'action « Fonds de fonds « Multicap Croissance » n°2 » (dit fonds « MC3 ») est encadrée par la convention du 28 décembre 2017 entre l’État et Bpifrance. Les AE correspondantes, soit 400 M€ en crédits de fonctionnement destinés au CAS PFE, ont été reportées sur 2018 du fait de la parution tardive de la convention, et consommées en 2018. Ce fonds a été souscrit à hauteur de 200 M€ en 2018.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Il a vocation à investir dans des fonds d’investissement intervenant sur les segments du capital innovation ; notamment ceux visant à investir dans des entreprises des secteurs de la santé et les biotechnologies ; les dispositifs médicaux, les objets connectés, l’intelligence artificielle, la robotique, la transition énergétique, le big data, la chimie verte, les agro-ressources et l’agroalimentaire, en vue d’améliorer le financement en fonds propres des petites et moyennes entreprises innovantes dans le cadre des dernières phases préindustrielles, de l’industrialisation de leurs produits ou de leur développement commercial en France et à l’étranger et les aider à devenir des entreprises de taille moyenne puis des entreprises de taille intermédiaire.
 

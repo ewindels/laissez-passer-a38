@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 3 -->
 
 ## Mission Conseil et contrôle de l’État
 
@@ -73,7 +72,6 @@ L’exécution a été marquée par la crise sanitaire, qui a surtout eu pour ef
 [^1]: 1 Décret n° 2017-934 du 10 mai 2017 relatif au régime administratif et financier du Conseil économique, social et environnemental.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 5 -->
 
 En revanche, l’activité courante a quasiment retrouvé son niveau d’avant-crise.
 
@@ -106,7 +104,6 @@ Les objectifs et les indicateurs des divers programmes de la mission n’ont pas
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 7 -->
 
 # Introduction
 
@@ -125,7 +122,6 @@ Les crédits exécutés de la mission s’établissent à 709,4 M€ en AE et à
 [^2]: 2 Loi organique n° 2021-27 du 15 janvier 2021 relative au Conseil économique, social et environnemental.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -144,7 +140,6 @@ Pour le programme 126 – Conseil économique, social et environnemental (CESE),
 [^3]: 3 Loi organique n°2021-27 du 15 janvier 2021 relative au Conseil économique social et environnemental
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 9 -->
 
 Pour le programme 164 – Cour des comptes et autres juridictions financières, le principal poste budgétaire est également la masse salariale, le titre 2 représentant 88 % des CP consommés en 2021. L’évolution de la structure du personnel (entrées de personnels de catégorie A+ et A et départs de personnels de catégorie B et C) résulte de l’élargissement des missions, de la technicité accrue des métiers des juridictions financières et de la rationalisation des fonctions support. Hors titre 2, le budget présente un caractère contraint en raison du poids des dépenses récurrentes et de leur caractère dynamique (loyers et charges, entretien des bâtiments, frais de mission, formation, action sociale etc.).
 
@@ -161,7 +156,6 @@ La commission du contentieux du stationnement payant (CCSP) a été mise en serv
 Le choix d’une juridiction administrative spécialisée est lié au risque d’encombrement des juridictions administratives de droit commun, eu égard notamment au nombre de constats de défaut de paiement (de 10 à 12 4 Article 63 de la loi n°2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 millions par an). La CCSP est installée à Limoges et compte 140 agents du greffe, comptabilisés sur le programme 216 – Conduite et pilotage des politiques de l’intérieur5. Les quinze magistrats qui y siègent relèvent du programme 165 – Conseil d’État et autres juridictions administratives.
 
@@ -180,7 +174,6 @@ En 2021, les crédits du programme sont en hausse de 2,7 % par rapport à la LFI
 [^5]: 5 Mission Administration générale et territoriale de l’État relevant du ministère de l’intérieur.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 11 -->
 
 Ainsi le budget en LFI s’élevait à 451,7 M€ de CP en 2021, contre 439,7 M€ en 2020 (soit une hausse de 2,7 %) et 420,2 M€ en 2019.
 
@@ -207,7 +200,6 @@ Dans ce cadre, la LFI prévoyait 221,1 M€ de CP en 2021, 220,4 M€ en 2020 et
 Pour le programme 340, la dépense prévisionnelle du titre 2 a été évaluée à partir des coûts constatés l’année précédente et une évolution tendancielle. 2 ETP nouveaux ont été prévus au schéma d’emploi en PLF, objectif revu à la baisse en cours de discussion par amendement parlementaire. Les crédits HT2 sont stables par rapport à l’année 2019. La prévision en LFI 2021 est donc en hausse, à 1,1 M€ en AE et CP, contre 0,5 M€ en LFI 2020 en AE et CP et 0,4 M€ en 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En conclusion, la programmation des crédits de la mission n’appelle pas de remarques particulières. Elle correspond à l’état des prévisions qui pouvaient être faites avant le début de la crise sanitaire.
 
@@ -235,7 +227,6 @@ La CBCM des services du Premier ministre a donné un avis favorable sur la progr
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 13 -->
 
 ### A - Les mouvements de crédits
 
@@ -252,7 +243,6 @@ Pour le programme 164 – Cour des comptes et autres juridictions financières, 
 Un transfert de crédits sortant à hauteur de 0,03 M€ en AE et CP vers le programme 302 - Facilitation et sécurisation des échanges est intervenu au titre au titre des différentes refacturations informatiques du réseau interministériel de l'État.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Pour le programme 340 - HCFP, il n’y a eu aucun mouvement de crédits.
 
@@ -273,7 +263,6 @@ Cette réserve a été quasiment supprimée en LFR.
 Le programme 165 – Conseil d’État et juridictions administratives ne met pas en œuvre de réserve interne. Dans le cadre du programme 164 – Cour des comptes et juridictions financières, une réserve interne est mise en œuvre à l’initiative du responsable de programme non soumises à régulation, à hauteur de 0,5 M€ en titre 2, afin de couvrir les éventuels 6 Cette position se fonde sur les déclarations de Lima (1977) et de Mexico (2007) de l’INTOSAI et la résolution de l’assemblée générale des Nations Unies A/66/209 du 22 décembre 2011 relative à la promotion d’une administration publique efficace, transparente et sujette à la reddition des comptes, en renforçant les institutions supérieures de contrôle. Le principe de l’indépendance des ISC implique notamment qu’elles disposent des ressources humaines et financières nécessaires à l’exercice de leurs missions, sans que l’accès à ces ressources puisse être contrôlé ou encadré par le pouvoir exécutif.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 15 -->
 
 retours inopinés de personnels affectés en dehors des juridictions financières. Ce volume représente 0,3 % des crédits de titre 2. S’agissant du hors titre 2, aucune réserve n’est constituée.
 
@@ -290,7 +279,6 @@ En CP, l’écart entre les crédits disponibles et la consommation s’élève 
 Sur le programme 126 – CESE, l’écart entre les crédits disponibles (45,4 M€ en AE et CP) et l’exécution 2021 (36,3 M€ en AE et 36 M€ en CP) est historiquement élevé. Il trouve son origine dans l’entrée en vigueur de la loi organique portant réforme du Conseil, qui a notamment réduit le nombre de membres et supprimé les personnalités associées et leurs charges associées. De même, la période de transition entre les mandatures a entrainé des économies de rémunération, ainsi que de frais de déplacement, d’hébergement et de restauration. Enfin, les dispositifs de parole citoyenne en 2021 ont eu un coût sensiblement inférieur à la Convention Citoyenne pour le Climat en 2020. Par ailleurs, comme en 2020, la crise sanitaire a entrainé la diminution de certaines dépenses.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t283 pages=16 -->
 - **Titre** : Tableau n° 3 : LFI et exécution (AE et CP, en Md€)
@@ -310,7 +298,6 @@ L’impact de la crise sur l’activité, pour ce qui concerne les programmes de
 Sur l’ensemble de la mission, en effet, les dépenses supplémentaires s’élèvent à 0,3 M€, tandis que les diminutions de dépenses s’élèvent à 5,4 M€, essentiellement les frais de mission, déplacement et hébergement, ainsi que des décalages d’investissements immobiliers.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 17 -->
 
 ## III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -345,7 +332,6 @@ En 2020, le plafond d’emplois en LFI de la mission augmente de 31 ETPT, essent
 Le programme 165 a connu un accroissement du plafond d’autorisation d’emplois (PAE), passant de 4 224 ETPT en 2020 à 4 253
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ETPT en 2021. Les créations d’emplois ont été essentiellement destinées, d'une part, au renforcement des tribunaux administratifs et, d'autre part, à la nouvelle cour administrative d'appel de Toulouse. La CNDA et la CCSP depuis 2019, ont également bénéficié de nouveaux emplois pour faire face à la hausse de leur activité.
 
@@ -364,7 +350,6 @@ L’exécution du schéma d’emplois (42 ETP pour 73 ETP autorisés en LFI) res
 Fixé à 1840 ETPT en 2009, le plafond d'emplois du programme 164 a été redimensionné à 1796 par un amendement au PLF 2019 (amendement n°II-2629 du 16 novembre 2018), à la suite des directives introduites par l'article 11 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques. Il a été revalorisé en LFI 2020 à 1802 ETPT pour prendre en compte les schémas d’emplois réalisés en 2019 et 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 19 -->
 
 Le plafond d'autorisations d’emplois (PAE) pour 2021 a été fixé à 1808 ETP en PLF, et ramené à 1802 ETP après amendement parlementaire en LFI, en application de l’article 11 de la loi de programmation des finances publiques pour 2018-2022. Il s’établit en exécution à 1 758 ETPT. Il y a eu 246 sorties pour 252 entrées, soit un solde positif de 6 ETP, ne permettant pas la réalisation du schéma d’emplois fixé à 10 ETP en LFI (dont 5 pour l’équipe ONU), du fait de difficultés de recrutement, malgré la publication des postes.
 
@@ -396,7 +381,6 @@ Le plafond d’emplois était maintenu à 3 ETPT en 2020, avec une exécution de
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour le programme 165 - Conseil d’État et autres juridictions administratives, les crédits ouverts en LFI étaient de 367,3 M€ pour une consommation de 353,4 M€. Les mesures catégorielles (0,15 M€) correspondent pour l’essentiel à l’application du protocole « Parcours professionnels, carrière et rémunérations » (PPCR), pour 0,12 M€. Le schéma d’emploi contribue également à la hausse à hauteur de 4,3 M€ tandis que le GVT solde s’établit à + 1,2 M€.
 
@@ -423,7 +407,6 @@ Pour le programme 340 - HCFP, les crédits initiaux étaient de 1,05 M€ pour u
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 21 -->
 
 En 2021, les crédits de fonctionnement s’élèvent à 99,12 M€, soit 13,5 % des crédits de la mission, et représentent une exécution des crédits programmés supérieure à 95,5 %.
 
@@ -440,7 +423,6 @@ De même, le décret n° 2018-251 du 6 avril 2018 relatif à l’utilisation d�
 Par ailleurs, le Conseil d'État poursuit une politique de rattachement aux marchés interministériels qui portent notamment sur les marchés de téléphonie fixe, de photocopieurs, d’assurance des véhicules et de gestion de flotte automobile, de fournitures, dans le domaine des réseaux de télécommunication.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Enfin, la direction de l’équipement du Conseil d’État poursuit, en lien étroit avec la direction de l’immobilier de l’État, la renégociation des baux conclus par les juridictions avec des bailleurs privés. Ces renégociations permettent en général d’obtenir soit des prix plus avantageux, soit des prestations supplémentaires (entretien, travaux) réalisées par le bailleur sans augmentation du montant du loyer versé.
 
@@ -455,7 +437,6 @@ Dans le domaine des achats, la récente mise en place d’une Commission interne
 Les dépenses de fonctionnement du CESE sont financées en partie par les recettes de valorisation du palais d’Iéna. En effet, en 2018, le Conseil n’a plus bénéficié de crédits de titre 5, ses recettes de valorisation devant à elles seules financer ses besoins en investissement. En conséquence, il avait été acté que les crédits de fonctionnement du CESE seraient abondés en contrepartie pour un montant total de 1,7 M€. Si une part de cette somme a bien été versée en 2018 (500 000 € de crédits de fonctionnement), le rehaussement complémentaire n’a jamais eu lieu, la DB estimant ne pas disposer de visibilité suffisante sur les sous-jacents de la budgétisation.  Aussi, les attributions de produits servent aujourd’hui essentiellement à financer les dépenses de fonctionnement du Conseil, le reliquat étant utilisé pour financer les dépenses d’investissement.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 23 -->
 
 Pour le programme 164 – Cour des comptes et autres juridictions financières, les dépenses de fonctionnement sont en augmentation de 5,7 % en 2021, par rapport à 2020, du fait de la reprise de l’activité.
 
@@ -470,7 +451,6 @@ La direction des achats de l’État a lancé en 2021 un plan d’économies d�
 Pour le programme 340 - HCFP, la mutualisation de la fonction support du Haut conseil des finances publiques avec celle de la Cour des comptes s’inscrit dans le cadre de la réduction des coûts de fonctionnement. La consommation des crédits de fonctionnement en 2021 reste faible, à 22 830 €.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### C - Les dépenses d’intervention
 
@@ -498,7 +478,6 @@ Pour ce programme, en 2021, les dépenses d’investissement ont représenté 25
 Des retards ont toutefois été enregistrés dans la réalisation de certaines opérations immobilières. Ainsi, l’opération de restructuration du tribunal administratif de Paris, la mise à niveau technique du Palais des juridictions administratives de Lyon et celle du TA de Montpellier ont connu en 2021 des retards qui ont pour effet de repousser à début 2022 le paiement d’une partie des travaux. D’autre part, l’opération d’acquisition en état de futur achèvement du bâtiment destiné au relogement du tribunal administratif de Marseille, dont la totalité de la dotation (15,4 M€) a été rattachée au programme 165 en LFR 2017, a subi un retard dans le planning des travaux, également dû en grande partie à la crise sanitaire ; un reste à payer important s’ajoute aux autres décalages de paiements.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 25 -->
 
 Enfin, les investissements informatiques se sont poursuivis notamment le projet de déploiement de portails applicatifs dans le domaine du contentieux administratif.
 
@@ -507,7 +486,6 @@ Le programme 126 - CESE n'a pas enregistré d’investissement en 2021 selon le 
 Pour le programme 164 – Cour des comptes et autres juridictions financières, plus de 84 % des dépenses de titre 5 (en AE comme en CP) concernent la réalisation et l’achèvement d’importants travaux immobiliers.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -538,7 +516,6 @@ Il n’y a pas eu de sous-budgétisation.
 Les programmes de la mission ne présentent pas véritablement de risques en termes de soutenabilité budgétaire. Les opérations de fin de gestion n’ont pas posé de difficulté pour les programmes de la mission.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 27 -->
 
 Dans ces conditions, la trajectoire triennale pour la mission présentée en loi n° 2018-32 de programmation des finances publiques pour les années 2018 à 2022 du 22 janvier 2018 apparaît soutenable.
 
@@ -553,7 +530,6 @@ Pour ce qui est de la soutenabilité des investissements, le montant des AE affe
 Les autres opérations qui connaissent un report AENE significatif sont les travaux de restructuration du TA de Nice (1,9 M€), l’extension du TA de Dijon (1,4M€), la rénovation du TA d’Amiens (1,3 M€) et la mise à niveau technique et fonctionnelle du PJA de Lyon (1,17 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La relocalisation de la CNDA et du TA de Montreuil
 
@@ -570,7 +546,6 @@ Le budget de l’opération a été finalement arrêté à 121,38 M€, dont 1,7
 Au sein du programme 126 - CESE, tous les crédits ont été consommés, au sens de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, dès lors qu’ils ont été virés en intégralité sur le compte au Trésor détenu par le CESE dès le début de l’exercice. Le CESE bénéficie d’une large autonomie dans l’utilisation de ses crédits, notamment en raison de l’absence de comptable public. Ce sont le trésorier et les questeurs qui remplissent ce rôle. Ainsi, le CESE consomme budgétairement l’intégralité de sa dotation votée par le Parlement. Il tient en parallèle une comptabilité de dépenses afin de suivre les opérations quotidiennes. L’existence d’un compte bancaire séparé de la comptabilité de l’État résulte de l’article 8 du décret du 10 mai 2017, entré en vigueur le 1er janvier 2018.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 29 -->
 
 La mandature s’est achevée à la fin du mois de mars 2021 et la loi organique portant réforme du CESE promulguée le 15 janvier 20217 est entrée en application. Dans l’attente du décret d’application portant sur la pétition dématérialisée, il est à ce jour difficile de chiffrer précisément l’ensemble des impacts budgétaires attendus de la réforme du CESE. Cependant, un certain nombre de conséquences financières ont été constatées dès 2021.
 
@@ -585,7 +560,6 @@ De plus, il est difficile à ce stade de préciser les moyens humains qui devron
 [^7]: 7 Loi organique n°2021-27 du 15 janvier 2021 relative au Conseil économique social et environnemental. 8 L’économie qui peut néanmoins provenir tant de la diminution du nombre de membres que de la crise sanitaire, dont les effets ont été différents entre 2020 et 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 0,1 M€ par an le fonctionnement de la plate-forme de prise en charge des pétitions.
 
@@ -604,7 +578,6 @@ Les reports de crédits sur l’année 2022 s’élèvent à 6,7 M€ en AE (4,1
 Les restes à payer au 31 décembre 2021 (25,3 M€) sont en diminution par rapport aux deux exercices précédents (27,1 M€ en 2020,
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 31 -->
 
 25,8 M€ en 2019, 15,7 M€ en 2018). Ils affectent essentiellement les opérations immobilières et les renouvellements de baux (notamment en 2020 le bail du siège de la CRC Centre-Val de Loire renouvelé pour 9 ans, pour un montant de 4,9 M€).
 
@@ -625,7 +598,6 @@ Le programme 165 – Conseil d’État et autres juridictions administratives co
 Le délai moyen de traitement des affaires de l’enregistrement à la notification permet en particulier de suivre les délais de jugement instaurés par la loi n° 2015-925 du 29 juillet 2015 portant réforme du droit d’asile, qui fixe des objectifs en termes de délai constaté (cinq mois pour les procédures ordinaires et cinq semaines pour les nouvelles procédures accélérées). Elle s’applique également au Conseil d’État, aux cours administratives d’appel et aux tribunaux administratifs, afin que soit conservé un indicateur de suivi des délais de jugement identique pour chaque niveau de juridiction. Cet indicateur est considéré comme étant le plus représentatif du délai de jugement ressenti par le citoyen.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Par ailleurs, tous les objectifs et indicateurs ont un impact direct sur l’élaboration du budget. En effet, les objectifs fixés à la juridiction administrative, notamment en termes de délai de jugement, sont déterminants pour définir les moyens qu’il est nécessaire d’accorder au programme, tant en ETPT qu’en crédits. Enfin, au-delà des indicateurs publiés dans les documents budgétaires, la juridiction administrative dispose d’un nombre important d’indicateurs internes qui permettent d’ajuster la capacité de jugement de chaque juridiction et, le cas échéant, de réorganiser son mode de fonctionnement.
 
@@ -636,7 +608,6 @@ Pour le programme 164 – Cour des comptes et autres juridictions financières, 
 [^9]: 9 Cet indicateur mesure le rapport entre, d’une part, la somme des recommandations ayant conduit à une réforme (totale, partielle ou en cours), parmi à la fois les recommandations publiées par la Cour et les recommandations des CRTC suivies dans le cadre de l’application de l’article L. 243-9 du code des juridictions financières et, d’autre part, la somme des recommandations suivies par les juridictions financières, correspondant à la fois aux recommandations publiées par la Cour au cours des trois années précédentes et ayant pu faire l’objet d’un suivi et aux recommandations des CRTC suivies dans le cadre de l’application de l’article L. 2 43-9 du code des juridictions financières.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 33 -->
 
 Le programme 340 - HCFP comporte un objectif, « Contribuer à la qualité de l’élaboration des projets de textes financiers », et un indicateur mesurant le pourcentage d’avis rendus dans les délais.
 
@@ -655,7 +626,6 @@ Pour la CNDA, après le recul de la demande d’asile en 2020 lié à la pandém
 Le nombre de décisions rendues, également en recul en 2020 du fait de la pandémie (-37%) a augmenté en 2021 de 68% s’établissant à 68 403. Ce nombre de décisions rendues n’avait encore jamais été atteint depuis la création de la juridiction de l’asile.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Cette progression a été permise par les renforcements des effectifs réguliers depuis 2017 (40 en 2017, 102 en 2018, 122 en 2019, 59 en 2020. La Cour n’a obtenu aucune création d’emplois en 2021. 6 148 audiences ont été tenues contre 5 298 en 2019, dernière année d’activité normale et 4 137 audiences en 2020, année fortement affectée par une période de deux mois de suspension des audiences en raison du confinement dû à la crise sanitaire de la Covid 19.
 
@@ -668,7 +638,6 @@ Pour le programme 126 - CESE, 23 travaux ont été produits par le Conseil en 20
 La crise sanitaire et un nouveau confinement au cours de l’année 2021 ont entraîné un arrêt quasi-total de l’activité événementielle du Palais d’Iéna. Pendant cette période, la gestion du planning a été rendue difficile par les reports successifs des événements. Par ailleurs, des travaux d’accessibilité destinés à mettre le bâtiment aux normes ont commencé en décembre 2021. Ils ont diminué temporairement les marges de manœuvre de l’activité événementielle. Les objectifs fixés pour 2021 de 300 000 € de revenu ont été toutefois atteints.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ÉTAT 35 -->
 
 Le nombre de visites du site internet du Conseil a augmenté de 2 % par rapport à l’année 2020. La saisine sur la vaccination, l’élection du président et les premiers travaux de la mandature renouvelée ont suscité une forte curiosité des internautes, d’autant plus vive que le site a été rénové. Les retombées presse sont en forte hausse également (+200%). Après une année 2020 difficile, le nombre des retombées retrouve les niveaux d’avant la crise Covid.
 

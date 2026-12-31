@@ -30,7 +30,8 @@ errata: []
 Les positions sont celles des auteures et ne reflètent pas nécessairement celles de l’ACPR ou de la Banque de France.
 
 <!-- p. 2 -->
-<!-- entete-page: Motivation -->
+
+## Motivation
 
 ### Faciliter l’accès au crédit favorise l’accession à la propriété. Mais
 
@@ -44,14 +45,16 @@ restreindre le crédit immobilier aux ménages les plus sûrs assure la stabilit
 - Creusement de l’écart de revenu entre emprunteurs et ménage moyen ❑Quels sont les effets des conditions de crédit sur l’accession à la propriété et les prix de l’immobilier ?
 
 <!-- p. 3 -->
-<!-- entete-page: Notre démarche -->
+
+## Notre démarche
 
 ### Analyser l’effet des conditions de crédit immobilier sur l’accession à la propriété et les prix immobiliers ❑En utilisant les réformes du Prêt à Taux Zéro entre 2009 et 2011, dont l’objectif est de favoriser l’accession à la propriété en subventionnant le crédit immobilier
 
 ### Et une base de données de prêts immobiliers renseignant la localisation du logement, au niveau du code postal ❑Nous identifions des mouvements d’offre de credit exogènes grâce aux variations de la politique du Prêt à Taux Zéro
 
 <!-- p. 4 -->
-<!-- entete-page: Nos résultats -->
+
+## Nos résultats
 
 ### Nous documentons une hausse importante de l’écart de revenu entre les emprunteurs immobiliers et le ménage moyen ❑Le Prêt à Taux Zéro constitue un choc positif d’offre de crédit: il augmente le volume total du crédit, la taille du crédit moyen et le nombre de prêts observés ❑Il facilite l’entrée sur le marché du crédit, au sens où il réduit la différence entre le revenu des emprunteurs et celui du ménage moyen et augmente le rapport entre taille du prêt et revenu ❑Cette subvention a des effets secondaires. A court terme, elle contribue à
 
@@ -62,7 +65,8 @@ l’augmentation des prix immobiliers. L’élasticité des prix immobiliers au 
 \1. Prêt à Taux Zéro 2. Données 3. Stratégie d’estimation 4. Offre de crédit et accession 5. Offre de crédit et prix de l’immobilier
 
 <!-- p. 6 -->
-<!-- entete-page: Prêt à Taux Zéro -->
+
+## Prêt à Taux Zéro
 
 ❑Outil d’accession à la propriété ❑Subventionner le crédit pour solvabiliser la demande ❑Cible : achats de résidences principales des primo-accédants ❑L’éligibilité, les montants disponibles et l’amortissement du prêt
 
@@ -76,7 +80,8 @@ l’augmentation des prix immobiliers. L’élasticité des prix immobiliers au 
 # crédit et sont compensées de l’absence d’intérêts par des déductions fiscales.
 
 <!-- p. 7 -->
-<!-- entete-page: Période étudiée -->
+
+## Période étudiée
 
 ### 2005
 
@@ -97,7 +102,8 @@ Réforme générale, sur le neuf et l’ancien Aucune condition d’éligibilit�
 ### 2011
 
 <!-- p. 8 -->
-<!-- entete-page: Montant de PTZ disponible -->
+
+## Montant de PTZ disponible
 
 35 000
 
@@ -124,7 +130,8 @@ Figure 1 – Montants de PTZ disponible en euros, entre 2009 et 2011, zone C
 \1. Prêt à Taux Zéro 2. Données 3. Stratégie d’estimation 4. Offre de crédit et accession 5. Offre de crédit et prix de l’immobilier
 
 <!-- p. 10 -->
-<!-- entete-page: Données de prêts -->
+
+## Données de prêts
 
 # Collecte
 
@@ -137,7 +144,8 @@ Figure 1 – Montants de PTZ disponible en euros, entre 2009 et 2011, zone C
 - Sur la période 2009-2011 qui a connu trois contextes de PTZ différentes
 
 <!-- p. 11 -->
-<!-- entete-page: Données -->
+
+## Données
 
 # Données de crédits
 
@@ -156,7 +164,8 @@ Figure 1 – Montants de PTZ disponible en euros, entre 2009 et 2011, zone C
 \1. Prêt à Taux Zéro 2. Données 3. Stratégie d’estimation 4. Offre de crédit et accession 5. Offre de crédit et prix de l’immobilier
 
 <!-- p. 13 -->
-<!-- entete-page: Identification grâce au PTZ -->
+
+## Identification grâce au PTZ
 
 ### Marché immobilier
 
@@ -173,12 +182,14 @@ Figure 1 – Montants de PTZ disponible en euros, entre 2009 et 2011, zone C
 ### personnes (ancien ou neuf)
 
 <!-- p. 14 -->
-<!-- entete-page: Le zonage de la politique du logement -->
+
+## Le zonage de la politique du logement
 
 Figure 2 – Zones des politiques du logement, 2009
 
 <!-- p. 15 -->
-<!-- entete-page: Conséquence du zonage -->
+
+## Conséquence du zonage
 
 ## Le zonage de la politique du logement crée une dépendance entre le montant de PTZ disponible et les prix immobiliers
 
@@ -191,7 +202,8 @@ Figure 2 – Zones des politiques du logement, 2009
 ## Pour que notre instrument soit pertinent, nous échantillonnons les codes postaux pour lesquels cette dépendance est limitée
 
 <!-- p. 16 -->
-<!-- entete-page: Sélection de l’échantillon -->
+
+## Sélection de l’échantillon
 
 Faible pertinence de la classification autour des frontières de zones : Cour des Comptes (2012)
 
@@ -200,7 +212,6 @@ Figure 3 – Sélection des codes postaux adjacents à une frontière
 Note: Chaque hexagone représente une commune. Nous considérons deux zones ABC, une verte et une blanche. La frontière entre les deux est matérialisée par la ligne rouge. Nous restreignons l’analyse aux communes frontalières lorsque nous n’échantillonnons que les communes avec des pointillés. Nous pouvons faire référence aux communes vertes pointillées en tant que frontalières internes et aux communes blanches pointillées en tant
 
 <!-- p. 17 -->
-<!-- entete-page: Sélection de l’échantillon -->
 
 ## Des communes comparables autour des frontières :
 
@@ -217,7 +228,8 @@ Note: Chaque hexagone représente une commune. Nous considérons deux zones ABC,
 \1. Prêt à Taux Zéro 2. Données 3. Stratégie d’estimation 4. Offre de crédit et accession 5. Offre de crédit et prix de l’immobilier
 
 <!-- p. 19 -->
-<!-- entete-page: Mesurer la sélection sur le marché du crédit -->
+
+## Mesurer la sélection sur le marché du crédit
 
 ## Nous observons les ménages sur le marché du credit ❑Nous comparons leur revenu au revenu moyen dans la population
 
@@ -242,7 +254,8 @@ Source: DGFIP, données des banques, calculs des auteurs
 Figure 4 – Différence entre le revenu des emprunteurs pour l’achat immobilier et le revenu disponible du ménage moyen (en % du revenu disponible moyen)
 
 <!-- p. 20 -->
-<!-- entete-page: Effet sur la sélection -->
+
+## Effet sur la sélection
 
 \1. Relation directe entre Prêt à Taux  Zéro et la politique d’octroi de crédit :
 
@@ -259,7 +272,6 @@ Figure 4 – Différence entre le revenu des emprunteurs pour l’achat immobili
 ❑LTV : Loan-to-Value, ratio du prêt à la valeur du bien (1 – taux d’apport personnel)
 
 <!-- p. 21 -->
-<!-- entete-page: Effet sur la sélection -->
 
 <!-- tableau id=p021-t060 pages=21 -->
 | PTZ › LTV | (1) › Income diff. › -0.128*** (0.008) | (2) › Income diff. › 0.025*** (0.015) | (3) › LTI › 0.111*** (0.018) | (4) › LTI › -0.027*** (0.035) | (5) › LTV › 0.686*** (0.002) |
@@ -280,7 +292,8 @@ Figure 4 – Différence entre le revenu des emprunteurs pour l’achat immobili
 21
 
 <!-- p. 22 -->
-<!-- entete-page: Conditions de crédit et accession -->
+
+## Conditions de crédit et accession
 
 \3. Relâchement des conditions d’octroi et sélection sur le marché :  LTV instrumentée par le PTZ
 
@@ -308,7 +321,8 @@ Figure 4 – Différence entre le revenu des emprunteurs pour l’achat immobili
 \1. Prêt à Taux Zéro 2. Données 3. Stratégie d’estimation 4. Offre de crédit et accession 5. Offre de crédit et prix de l’immobilier
 
 <!-- p. 24 -->
-<!-- entete-page: Effet sur les prix immobiliers -->
+
+## Effet sur les prix immobiliers
 
 Niveau du code postal pour calculer des taux de croissance 1. Du PTZ à l’activité sur le marché du crédit :
 
@@ -323,7 +337,8 @@ Niveau du code postal pour calculer des taux de croissance 1. Du PTZ à l’acti
 𝑃𝑧,𝑡= 𝛽(3)𝐿𝑧,𝑡 + 𝛾(3)𝑋𝑧,𝑡+ 𝜈𝑧+ 𝜄𝐸𝐴,𝑡 + 𝜉𝑧,𝑡                               (6)
 
 <!-- p. 25 -->
-<!-- entete-page: Prêt à taux Zéro et activité sur le marché du crédit -->
+
+## Prêt à taux Zéro et activité sur le marché du crédit
 
 <!-- tableau id=p025-t081 pages=25 -->
 | PTZ | (1) › Credit volume › 0.131*** (0.042) | (2) › Number of loans › 0.068* (0.038) | (3) › Average credit size › 0.052*** (0.020) |
@@ -339,7 +354,8 @@ Niveau du code postal pour calculer des taux de croissance 1. Du PTZ à l’acti
 Le PTZ permet un choc de crédit positif : - Augmentation du volume de crédit - Augmentation de la taille du crédit moyen - Indications sur l’augmentation du nombre de prêts Une augmentation la croissance du PTZ de 1 point de pourcentage augmente la croissance du crédit moyen de 0,6 point de pourcentage.
 
 <!-- p. 26 -->
-<!-- entete-page: Prix et crédit: liens directs -->
+
+## Prix et crédit: liens directs
 
 <!-- tableau id=p026-t087 pages=26 -->
 |  | (1) (2) (3) (4) |
@@ -364,7 +380,8 @@ Le PTZ permet un choc de crédit positif : - Augmentation du volume de crédit -
 ## ‘Spontanément’, une hausse du taux de croissance du crédit moyen de 1 point de pourcentage conduit à une hausse du taux de croissance des prix immo de 0,7 point de pourcentage. ❑Un PTZ plus généreux est associé à des prix plus élevés
 
 <!-- p. 27 -->
-<!-- entete-page: Crédit et prix de l’immobilier -->
+
+## Crédit et prix de l’immobilier
 
 <!-- tableau id=p027-t075 pages=27 -->
 | Average credit size › Credit volume | (1) › House prices › 0.754*** (0.205) | (2) › House prices › 0.299** (0.134) | (3) › House prices |
@@ -383,7 +400,8 @@ Le PTZ permet un choc de crédit positif : - Augmentation du volume de crédit -
 ## Utilisation du PTZ comme instrument pour le crédit ❑Confirme forte relation entre crédit et prix pour volume de crédit et montant moyen du crédit ❑Élasticité des prix au montant du crédit : 0,7
 
 <!-- p. 28 -->
-<!-- entete-page: Élasticité des prix au crédit immobilier -->
+
+## Élasticité des prix au crédit immobilier
 
 ## L’élasticité des prix de l’immobilier au crédit est élevée ❑Notamment en comparaison internationale : Favara, Imbs (2015) -
 
@@ -394,14 +412,16 @@ Le PTZ permet un choc de crédit positif : - Augmentation du volume de crédit -
 Ménages éligible et non-éligibles : peu probable vues les conditions d’éligibilité en termes de revenu Choix de localisation de l’achat : résultats robustes dans un échantillon de villes frontalières ‘externes’ donc non sujettes à la hausse de la demande du fait de la relocalisation
 
 <!-- p. 29 -->
-<!-- entete-page: Un effet transitoire -->
+
+## Un effet transitoire
 
 ### Calcul de la fonction de réponse par projections locales (Jordà, 2005) : valeur à la date t+i des prix régressée sur valeur à la date t de la subvention
 
 29 Figure 5 – Prix de l’immobilier et Prêt à Taux Zéro: dynamique de l’effet
 
 <!-- p. 30 -->
-<!-- entete-page: Conclusion -->
+
+## Conclusion
 
 ### Nous documentons une hausse importante de l’écart de revenu entre les emprunteurs immobiliers et le ménage moyen ❑Le Prêt à Taux Zéro constitue un choc positif d’offre de crédit ❑Il permet de relâcher la contrainte de LTV (loan-to-value, 1 – le taux d’apport) ❑Cela facilite l’entrée sur le marché du crédit, au sens où cela réduit la différence entre le revenu des emprunteurs et celui du ménage moyen ❑Cette subvention a des effets secondaires. Elle contribue à l’augmentation
 
@@ -412,7 +432,8 @@ des prix immobiliers à court terme. L’élasticité des prix immobiliers au cr
 # Annexes
 
 <!-- p. 32 -->
-<!-- entete-page: Commentaires sur l’élasticité -->
+
+## Commentaires sur l’élasticité
 
 ## Elle est forte en comparaison internationale (0,2 aux Etats-Unis). Mais l’élasticité de l’offre de logement en France est particulièrement faible d’après les estimations de l’OCDE.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -104,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à divers services de l’État ou organismes gérant des services publics
 
@@ -113,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l’État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -128,7 +125,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 Avances à divers services de l’État ou organismes gérant des services publics ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -151,7 +147,6 @@ Il est débité du montant des avances accordées et crédité des remboursement
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l’État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -178,7 +173,6 @@ L’estimation du montant des recettes se fonde sur l’échéancier de rembours
 En cas de tirage de l’avance octroyée à l’ONIAM en 2013, le remboursement des avances aurait lieu conformément à l’exécution des premières décisions de justice, si elles sont effectivement favorables à l’ONIAM.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 Avances à divers services de l’État ou organismes gérant des services publics RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -209,7 +203,6 @@ En cas de tirage de l’avance octroyée à l’ONIAM en 2013, le remboursement 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l’État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -229,7 +222,6 @@ En cas de tirage de l’avance octroyée à l’ONIAM en 2013, le remboursement 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 Avances à divers services de l’État ou organismes gérant des services publics RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -247,7 +239,6 @@ En cas de tirage de l’avance octroyée à l’ONIAM en 2013, le remboursement 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 821 -->
 
 # Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
@@ -265,7 +256,6 @@ En cas de tirage de l’avance octroyée à l’ONIAM en 2013, le remboursement 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -286,7 +276,6 @@ Conformément aux règles financières applicables en matière d'avances, fixée
 ### INDICATEUR 1.1 Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique OBJECTIFS ET INDICATEURS DE PERFORMANCE agricole commune Programme n° 821 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -319,7 +308,6 @@ L'objectif retenu est celui du respect des règles d'emploi des avances au Trés
 -du calendrier complet de l’opération, étant donné l’incidence en trésorerie de l’État du déboursement et du retour des fonds. Le respect des conditions de financement des avances du Trésor constitue ainsi l’élément essentiel de l’amélioration de la performance de ce programme. La mise en œuvre de l'objectif s’apprécie au moyen d'un indicateur portant sur la neutralité financière des opérations pour l'État.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR 2013 -->
 
 <!-- tableau id=p018-t053 pages=18 -->
 | Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique | Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique |
@@ -331,7 +319,6 @@ L'objectif retenu est celui du respect des règles d'emploi des avances au Trés
 Afin de satisfaire le principe de neutralité budgétaire il convient d’appliquer à l’avance un taux d'intérêt, au moins égal au coût de la dette d'État de maturité équivalente. Par exemple, une avance de six mois devra faire l'objet d'un taux d'intérêt calculé sur la base du Bon du Trésor à taux fixe et intérêt prépayé (BTF) à échéance de vingt-sept semaines. Un tel principe est conforme au bon usage des deniers publics. Il évite que les avances ne constituent un mécanisme de subvention à travers un financement à coût nul ou très faible et génèrent un coût financier supplémentaire pour l'État. Pour autant, l'application d'un tel taux implique, pour l’organisme bénéficiaire, un coût presque systématiquement inférieur à celui qu'aurait représenté le recours à un financement autre, bancaire par exemple. Le mécanisme des avances permet donc de préfinancer les aides agricoles de la politique agricole commune avant leur remboursement par l’Union européenne. En 2013 comme pour les années précédentes, l’avance du Trésor accordée à l’Agence de services et de paiement a fait l’objet d’un taux équivalent aux titres d’État de maturité correspondante : l’opération a donc été neutre financièrement pour l’État.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agricole commune Programme n° 821 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -364,7 +351,6 @@ Afin de satisfaire le principe de neutralité budgétaire il convient d’appliq
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -391,7 +377,6 @@ Afin de satisfaire le principe de neutralité budgétaire il convient d’appliq
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agricole commune Programme n° 821 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -409,7 +394,6 @@ Afin de satisfaire le principe de neutralité budgétaire il convient d’appliq
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -424,7 +408,6 @@ Afin de satisfaire le principe de neutralité budgétaire il convient d’appliq
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique JUSTIFICATION AU PREMIER EURO agricole commune Programme n° 821 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -445,7 +428,6 @@ Afin de satisfaire le principe de neutralité budgétaire il convient d’appliq
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -562,7 +544,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^6]: 6 579 417 588 6 579 417 588 0
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique JUSTIFICATION AU PREMIER EURO agricole commune Programme n° 821 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -588,7 +569,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 Le montant des avances nécessaires à l’Agence de services et de paiement (ASP) pour préfinancer les avances agricoles est particulièrement difficile à estimer compte tenu de nombreuses incertitudes portant sur le montant des aides agricoles communautaires, le calendrier de versement des aides, le volume et les échéances de remboursements effectués par la Commission et la trésorerie mobilisable de l’Agence de services et de paiement (ASP). Ainsi, sur les 7,2 milliards d’euros de plafond d’avance inscrit dans la LFI 2013, l’avance du Trésor a été mobilisée à hauteur de 6,6 milliards d’euros pour permettre à l’ASP de préfinancer les aides agricoles communautaires au titre de l’exercice 2013. L’avance a fait l’objet de huit tirages qui ont eu lieu entre le 16 octobre et le 5 décembre 2013 inclus. Les aides agricoles communautaires sont en effet payées aux agriculteurs à partir du 1er décembre conformément au règlement (CE) n°73/2009 du Conseil du 17 janvier 2009 établissant des règles communes pour les régimes de soutien direct en faveur des agriculteurs dans le cadre de la politique agricole commune. Toutefois, comme en 2012, la France a obtenu l’autorisation de la Commission européenne de verser de façon anticipée une partie des aides agricoles dès le 16 octobre afin de répondre aux difficultés financières des exploitants agricoles. Le remboursement de l’avance est intervenu majoritairement le 7 janvier 2014 suite au remboursement d’une partie des aides agricoles communautaires par la Commission européenne. Le reliquat a été remboursé le 9 janvier 2014 par l’Agence de services et de paiement (ASP) grâce à un emprunt bancaire contracté auprès de différentes banques. Le schéma de préfinancement des aides agricoles communautaires combine ainsi avance du Trésor et emprunt bancaire. Le but est de concilier le besoin de financement de l’Agence de services et de paiement (ASP), en minimisant ses frais financiers, avec les contraintes de trésorerie de l’État, en particulier l’amortissement de titres d’État intervenant début janvier.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 823 -->
 
 # Avances à des organismes distincts de l’État et gérant des services publics
 
@@ -606,7 +586,6 @@ Le montant des avances nécessaires à l’Agence de services et de paiement (AS
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -631,7 +610,6 @@ Sur l’exercice 2013, une seule avance du Trésor a été enregistrée sur le p
 ### INDICATEUR 1.2 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 Avances à des organismes distincts de l’État et gérant des services publics OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 823 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -675,7 +653,6 @@ Précision méthodologique : L'article 24 de la LOLF prévoit que toute échéan
 Source des données : Direction générale du Trésor
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -718,7 +695,6 @@ L'indicateur donne le nombre d’avances ayant donné lieu à :
 L'objectif reste celui du strict respect des règles de durée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -753,7 +729,6 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -780,7 +755,6 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 33 -->
 
 <!-- tableau id=p033-t236 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -798,7 +772,6 @@ L'objectif reste celui du strict respect des règles de durée.
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -819,7 +792,6 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -840,7 +812,6 @@ L'objectif reste celui du strict respect des règles de durée.
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -957,14 +928,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 0
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les crédits de 2013 apparaissent négatifs en raison d’une annulation de crédits, opérée dans le cadre de la loi n° 2013-1279 de finances rectificative pour 2013, ayant fait l’objet d’un rétablissement en application de l’article 17 de la loi organique relative aux lois de finances (LOLF).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -990,7 +959,6 @@ Les crédits de 2013 apparaissent négatifs en raison d’une annulation de cré
 Répondant soit à des situations d'urgence - qu'il s'agisse d'assurer la continuité de l'action publique ou de mettre en œuvre de façon accélérée telle ou telle mesure -, soit à un besoin de trésorerie imprévu et provisoire, les avances de court terme à divers organismes gérant des services publics sont, par définition, imprévisibles. Sur l’exercice 2013, le montant total des crédits mobilisés pour les avances à divers organismes distincts de l’État et gérant des services publics s’est élevé à – 193,6 M€. Ainsi, la LFI 2013 a octroyé des avances de moyen ou long terme plafonnées à 12,5 M€ à l’Agence pour l’enseignement français à l’étranger (AEFE) afin de financer des projets d’investissements votés par le conseil d’administration dans des établissements scolaires français à l’étranger. Cette avance a été mobilisée à hauteur de 6,4 M€ par un unique tirage le 27 décembre 2013. Cette avance fera l’objet de remboursements entre 2014 et 2025, financés par les cinq établissements bénéficiaires. Cette avance répond à l’interdiction faite à l’Agence pour l’enseignement français à l’étranger (AEFE) depuis le 1er janvier 2011 de recourir à un emprunt bancaire supérieur à 12 mois (article 12 de la loi n°2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014). Afin de répondre aux priorités du Pacte pour la compétitivité, la croissance et l’emploi, la loi n°2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 a annulé 200 M€ de crédit correspondant à une partie de l’avance qui avait été accordée en 2010 au Fonds de société numérique (FSN-CDC). Cette annulation se traduit en une consommation négative de crédits.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 824 -->
 
 # Avances à des services de l’État
 
@@ -1008,7 +976,6 @@ Répondant soit à des situations d'urgence - qu'il s'agisse d'assurer la contin
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l’État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1033,7 +1000,6 @@ En 2013, l’avance accordée au budget annexe “contrôle et exploitation aér
 ### INDICATEUR 1.2 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 824 Avances à des services de l’État 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1076,7 +1042,6 @@ Précision méthodologique : L'article 24 de la LOLF prévoit que toute échéan
 Source des données : Direction générale du Trésor
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l’État Programme n° 824 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1121,7 +1086,6 @@ L'objectif reste celui du strict respect des règles de durée.
 En 2013, le BACEA a respecté les échéances de remboursement des avances accordées les années précédentes. Il convient toutefois de préciser qu’une partie des avances nouvellement accordées chaque année permet de rembourser le capital et les intérêts des avances précédemment accordées. L’avance octroyée annuellement par le Trésor est calculée de manière à atteindre l’équilibre financier de l’organisme public.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 824 Avances à des services de l’État 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1154,7 +1118,6 @@ En 2013, le BACEA a respecté les échéances de remboursement des avances accor
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l’État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1181,7 +1144,6 @@ En 2013, le BACEA a respecté les échéances de remboursement des avances accor
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 824 Avances à des services de l’État 45 -->
 
 <!-- tableau id=p045-t236 pages=45 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1199,7 +1161,6 @@ En 2013, le BACEA a respecté les échéances de remboursement des avances accor
 (*) y.c. FDC et ADP
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l’État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1214,7 +1175,6 @@ En 2013, le BACEA a respecté les échéances de remboursement des avances accor
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1235,7 +1195,6 @@ En 2013, le BACEA a respecté les échéances de remboursement des avances accor
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à des services de l’État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1352,7 +1311,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^247]: 247 949 304 247 949 304 0
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1378,7 +1336,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploitation aériens » bénéficie d’avances du Trésor. Jusqu’en 2004 inclus, le recours à l’emprunt par le BACEA s’effectuait auprès d’établissements bancaires. A partir de décembre 2005, l’emprunt auprès du secteur bancaire a été remplacé par le recours à des avances du Trésor transformé en 2006 en compte de concours financiers. En substituant ainsi à un financement bancaire à taux élevés une ressource levée au taux moyen de la dette négociable de l’État de même maturité, l’État réduit sa charge d’intérêt et limite la fragmentation de la dette publique. Les crédits ouverts en loi de finances pour 2013 à hauteur de 247,949 M€ ont été intégralement consommés au titre des avances du Trésor au BACEA dans un contexte de hausse des dépenses de fonctionnement et en capital.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 825 -->
 
 # Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex
 
@@ -1394,7 +1351,6 @@ AVANCES À L’OFFICE NATIONAL D’INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AF
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1415,7 +1371,6 @@ En 2013, aucun tirage de l’avance accordée à l’ONIAM n’a été effectué
 ### INDICATEUR 1.1 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections OBJECTIFS ET INDICATEURS DE PERFORMANCE nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1455,7 +1410,6 @@ Les conditions de recours à une avance du Trésor tiennent :
 -à l'information préalable de l’Agence France Trésor (AFT) concernant tous les mouvements afférents à l’opération, afin de neutraliser l’impact de ces opérations sur la gestion de la trésorerie de l’État.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Satisfaire les conditions de financement et de durée des avances du Trésor est fondamental pour la bonne gestion du compte de concours financiers et constitue également l’élément essentiel de l’amélioration de la performance du présent programme.
 
@@ -1478,7 +1432,6 @@ L'objectif reste celui du strict respect des règles de durée.
 En 2013, cette avance n’a pas fait l’objet de tirage de la part de l’ONIAM. Comme le permet l’article 24 de la LOLF ces avances ne feront pas l’objet d’intérêts, conformément au décret en Conseil d’Etat n°2013-909 du 10 octobre 2013 exonérant d’intérêts les avances de l’Etat à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales au titre de l’indemnisation des victimes du benfluorex.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 55 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1511,7 +1464,6 @@ En 2013, cette avance n’a pas fait l’objet de tirage de la part de l’ONIAM
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p056-t236 pages=56 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1529,7 +1481,6 @@ En 2013, cette avance n’a pas fait l’objet de tirage de la part de l’ONIAM
 (*) y.c. FDC et ADP
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 57 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1544,7 +1495,6 @@ En 2013, cette avance n’a pas fait l’objet de tirage de la part de l’ONIAM
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1564,7 +1514,6 @@ En 2013, cette avance n’a pas fait l’objet de tirage de la part de l’ONIAM
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex JUSTIFICATION AU PREMIER EURO Programme n° 825 59 -->
 
 <!-- tableau id=p059-t170 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1600,7 +1549,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -120,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts à des États étrangers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission Présentation du compte PLF 2024 -->
 
 ## Présentation du compte
 
@@ -169,7 +168,6 @@ La quatrième section est débitée du montant des prêts consentis aux États m
 Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Prêts à des États étrangers Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -182,7 +180,6 @@ Ces prêts s’inscrivent dans les orientations de la politique française d’a
 Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi des prêts bilatéraux qui ont été accordés à la Grèce en 2010 afin d’assurer la stabilité financière de la zone euro, avant la mise en place du Fonds européen de stabilité financière (FESF) dès 2010, auquel a succédé le Mécanisme européen de stabilité (MES) en 2012. Ces deux dispositifs se sont substitués aux prêts bilatéraux du programme 854. Si aucun nouveau décaissement de prêt n’est plus mis en œuvre depuis 2012, la mission retrace désormais et jusqu’en 2041, les recettes en remboursement du capital des prêts antérieurement accordés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -223,7 +220,6 @@ Par ailleurs, la mission « Prêts à des États étrangers » retrace le suiv
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Prêts à des États étrangers Mission 11 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -258,7 +254,6 @@ Les recettes prévues pour 2024 correspondent au remboursement en capital pour u
 Le montant des recettes attendu est conforme à l’échéancier complet de remboursement en capital fourni par la Commission européenne. Le montant attendu en 2024 est de 570,2 M€. Le montant total de recettes restant à recouvrer fin 2024 sera donc de 9,1 Md€. La dernière échéance de remboursement est prévue en septembre 2041.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -284,7 +279,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Prêts à des États étrangers Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -322,7 +316,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts à des États étrangers Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -352,7 +345,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -385,7 +377,6 @@ Le programme, doté de crédits évaluatifs, maintient en 2024 ses capacités d
 ##### INDICATEUR 2.1 : Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Objectifs et indicateurs de performance Programme n° 851 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -426,7 +417,6 @@ La période de deux ans a été choisie en référence au délai de validité de
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -467,14 +457,12 @@ Au dénominateur : nombre d’engagements totaux sur l’année n-1
 Les prêts du Trésor engagés sur le programme 851 visent à financer des projets d’infrastructures dans des États étrangers relevant de secteurs variés (transport, énergie, eau et assainissement, etc.). Dans le cadre des engagements environnementaux pris par la France, l’accent est mis désormais sur le financement de projets ayant des objectifs climatiques, au sens de l’atténuation et/ou de l’adaptation au changement climatique (selon la méthodologie des marqueurs de Rio). Cet indicateur vise à identifier la part des engagements octroyés pour de tels projets.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Objectifs et indicateurs de performance Programme n° 851 19 -->
 
 L’indicateur rend compte de la mobilisation effective des fonds correspondant aux engagements de financement signés.
 
 La prévision actualisée pour 2023 est de 55 %. La prévision 2024 est également fixée à 55 %.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -503,7 +491,6 @@ La prévision actualisée pour 2023 est de 55 %. La prévision 2024 est égal
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Présentation des crédits et des dépenses fiscales Programme n° 851 21 -->
 
 <!-- tableau id=p021-t227 pages=21 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -534,7 +521,6 @@ La prévision actualisée pour 2023 est de 55 %. La prévision 2024 est égal
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -550,7 +536,6 @@ La prévision actualisée pour 2023 est de 55 %. La prévision 2024 est égal
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Justification au premier euro Programme n° 851 23 -->
 
 ### Dépenses pluriannuelles
 
@@ -586,14 +571,12 @@ La clé prévisionnelle de décaissement des CP est de : 0,5 % la première an
 Le montant des autorisations d’engagement sur années antérieures non couvertes par des crédits de paiement au 31 décembre 2022 correspond au montant des prêts à décaisser sur la totalité des protocoles engagés ; il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement ne se concrétiseront pas, soit, dans le cadre d’un appel d’offres avec financement lié, parce que le contrat commercial aura été remporté par des industriels non français, soit, de manière générale, parce que l’État receveur aura choisi d’autres formes de financement (y compris par des banques de développement). De plus, après mise en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLF 2024 -->
 
 Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volume d’autorisations d’engagement non couvertes la première année par des crédits de paiement.
 
 Enfin, un travail d’apurement des autorisations d’engagement est effectué annuellement afin de ne conserver que des protocoles « vivants », l’objectif étant, ainsi, de fiabiliser le montant des restes à payer.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Justification au premier euro Programme n° 851 25 -->
 
 ### Justification par action
 
@@ -631,7 +614,6 @@ Sur le plan sectoriel, la prédominance des transports et de l’énergie s’ex
 L’engagement juridique de l’État intervient lors de la signature de l’accord intergouvernemental de financement. L’impact budgétaire pour l’État est pluriannuel puisque les besoins de financement se matérialisent par des versements qui interviendront tout au long de la réalisation du projet financé. La concrétisation de décisions de financement liées à des interventions dans des États étrangers dépend fortement de facteurs exogènes (forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation et de réalisation des marchés, recours in fine à des crédits de marché, etc.) faisant peser un aléa important sur les délais d’engagement et de versement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLF 2024 -->
 
 ##### Autorisations d’engagement (AE)
 
@@ -656,7 +638,6 @@ En 2024, les principaux décaissements prévus concernent les secteurs des trans
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -677,7 +658,6 @@ Depuis plus de 20 ans, la majorité des restructurations de dette octroyées par
 Depuis 2003, les pays dont la dette n’est pas viable mais qui ne sont pas éligibles à l’initiative PPTE, sont traités conformément à l’approche dite d’Évian. Cette dernière consiste à accorder un traitement au cas par cas, en fonction du besoin du pays, sur la base de l’analyse de la viabilité de la dette du FMI et de la Banque mondiale. Ce traitement peut comporter une partie d’annulation si nécessaire. Il peut consister soit en un traitement de flux (traitement du service de la dette sur une période donnée pour les pays rencontrant des problèmes de liquidité), soit en un traitement de stock (traitement du stock de dette pré-date butoir pour les pays rencontrant des problèmes de solvabilité), éventuellement précédé par un traitement de flux. Le dernier traitement de dette accordé par le Club de Paris selon les termes d’Évian a été en faveur du Suriname, au titre d’un accord conclu en juin 2022. La France a signé l’accord bilatéral formalisant cette restructuration en octobre 2022. Elle consiste en un rééchelonnement des arriérés et de toutes les échéances arrivant à maturité pendant la période du programme
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Prêts à des États étrangers pour consolidation de dettes envers la France Présentation stratégique Programme n° 852 29 -->
 
 FMI. Les créances d’APD seront remboursées sur une période de 20 ans (dont 7 ans de grâce) et les créances non APD sur 15 ans (dont 8 ans de grâce). Les arriérés doivent être remboursés en deux versements en 2022 et 2024. Si le Suriname respecte tous les engagements pris au titre de l’accord de restructuration, en particulier la comparabilité de traitement et la poursuite de politiques macroéconomiques compatibles avec la viabilité de la dette du pays à long terme, les créanciers du Club de Paris se sont engagés à rééchelonner toutes les échéances en capital arrivant à maturité à partir de janvier 2025. Si cette clause venait à être activée, la nouvelle maturité proposée serait de 17 ans (y compris un délai de grâce de 4 ans) pour les créances APD et de 12 ans (y compris un délai de grâce de 5 ans) pour les créances non APD.
 
@@ -690,7 +670,6 @@ Dans le contexte de la crise de la Covid-19, les membres du G20 et du Club de Pa
 ##### INDICATEUR 1.1 : Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -727,7 +706,6 @@ Pourcentage de pays qui présentent un risque faible ou modéré de surendetteme
 Les DSA classent les PFR en trois catégories de risque de surendettement : élevé, moyen ou faible. Dans une vision prospective, on considère que le critère de soutenabilité est rempli pour les pays classés dans les catégories à risque faible de surendettement (aucun dépassement des plafonds d’endettement sur les 20 ans à venir) ou à risque moyen (dépassement des plafonds uniquement en cas de chocs exogènes). En revanche, un pays présentant aujourd’hui des ratios satisfaisants mais étant considéré comme à fort risque de surendettement (dépassement des seuils plafonds dans tous les scénarios étudiés) est considéré comme ne remplissant pas le critère de soutenabilité.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Prêts à des États étrangers pour consolidation de dettes envers la France Objectifs et indicateurs de performance Programme n° 852 31 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -736,7 +714,6 @@ Fin 2022 (analyses de soutenabilité de la dette mises à jour au 30 novembre), 
 D’un point de vue général, parmi la trentaine de pays ayant bénéficié de l’initiative PPTE, environ la moitié sont retombés en risque élevé ou en situation de surendettement. À plus long terme, cette dégradation est due à des facteurs conjoncturels, tels que les suites de la crise de la Covid-19, l’environnement de taux postérieur à la crise financière de 2007-2008, à des événements climatiques et sécuritaires, ou encore à des dérapages budgétaires internes. La vague d’endettement post-PPTE est principalement le fait de créanciers privés (vague de sorties des pays en développement sur les marchés financiers internationaux dans un contexte de taux très faible sur les quinze dernières années) et des créanciers bilatéraux émergents non membres du Club de Paris (Chine en tête), qui n’ont pas participé à l’initiative PPTE. Dans le même temps, depuis la mise en œuvre de l’initiative PPTE, les pays du G7 (et au-delà les créanciers du Club de Paris) et les institutions financières internationales ont pris des mesures pour éviter un réendettement démesuré des pays ayant bénéficié de l’initiative PPTE — à l’image par exemple de la règle implicite dite « doctrine Lagarde ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -765,7 +742,6 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Prêts à des États étrangers pour consolidation de dettes envers la France Présentation des crédits et des dépenses fiscales Programme n° 852 33 -->
 
 <!-- tableau id=p033-t227 pages=33 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -794,7 +770,6 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -818,7 +793,6 @@ Les recettes associées au programme sont constituées des remboursements en cap
 Lorsque le traitement conduit à des annulations de créances, (i) soit des crédits budgétaires sont inscrits au programme 110 pour indemniser l’AFD de ses créances, (ii) soit la créance est apurée en loi de règlement, pour les prêts du Trésor (programme 851) ou les créances déjà refinancées sur le programme 852.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Prêts à des États étrangers pour consolidation de dettes envers la France Justification au premier euro Programme n° 852 35 -->
 
 ### Dépenses pluriannuelles
 
@@ -854,7 +828,6 @@ Totaux 287 122 390 0 0 0
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -898,7 +871,6 @@ Cette prévision pour 2024 prend en compte la poursuite de l’opération de ref
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -923,7 +895,6 @@ D’autres programmes du compte de concours financiers (programmes 851 et 852), 
 Dans la mesure où les crédits du présent programme complètent les crédits de bonification versés via le programme 110 pour le financement de l’activité de prêts bonifiés de l’AFD, les objectifs structurants et les indicateurs de performance correspondants sont communs aux programmes 110 et 853. Ils sont intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Présentation des crédits et des dépenses fiscales Programme n° 853 39 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -952,7 +923,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p040-t227 pages=40 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -983,7 +953,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Justification au premier euro Programme n° 853 41 -->
 
 ## Justification au premier euro
 
@@ -999,7 +968,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1037,7 +1005,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 À la suite du reclassement par l’INSEE des dépenses de RCS en dépense publique maastrichtienne, effectué dans le cadre de son examen du compte provisoire 2017, il a été décidé de ne pas apporter d’autorisations d’engagement supplémentaires à l’exception des opérations de soutien exceptionnel à l’Ukraine et à la Moldavie réalisées en 2022 sur le programme. Les crédits de paiement viennent couvrir des autorisations d’engagement des années antérieures.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Justification au premier euro Programme n° 853 43 -->
 
 ### Justification par action
 
@@ -1075,7 +1042,6 @@ Aucune autorisation d’engagement n’est inscrite dans le projet de loi de fin
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1096,7 +1062,6 @@ Le programme de prêts bilatéraux a par conséquent été interrompu en décemb
 Conformément à l’accord instituant le « Greek Loan Facility » signé le 8 mai 2010, à son troisième avenant signé le 19 décembre 2012, et à l’échéancier modifié de la Commission européenne, aucun mouvement en recettes n’est attendu pour 2023 sur ce compte au titre des remboursements en capital effectués par la Grèce, le pays ayant remboursé par anticipation en décembre 2022 la totalité des échéances initialement prévue pour 2023 (570,2 M€). Pour les années 2024, 2025 et 2026, le mouvement en recettes attendu est de 570,2 M€ chaque année.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Présentation des crédits et des dépenses fiscales Programme n° 854 47 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1130,7 +1095,6 @@ Conformément à l’accord instituant le « Greek Loan Facility » signé le 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1146,7 +1110,6 @@ Conformément à l’accord instituant le « Greek Loan Facility » signé le 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Justification au premier euro Programme n° 854 49 -->
 
 ### Dépenses pluriannuelles
 
@@ -1182,7 +1145,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 

@@ -26,7 +26,6 @@ Décision n° 2026-903 DC du 21 mai 2026
 LE CONSEIL CONSTITUTIONNEL A ÉTÉ SAISI, dans les conditions prévues au deuxième alinéa de l’article 61 de la Constitution, de la loi de simplification de la vie économique, sous le n° 2026-903 DC, le 21 avril 2026, par M. Boris VALLAUD, Mme Marie-José ALLEMAND, M. Joël AVIRAGNET, MM. Christian BAPTISTE, Fabrice BARUSSEAU, Mme Marie-Noëlle BATTISTEL, MM. Laurent BAUMEL, Belkhir BELHADDAD, Mme Béatrice BELLAY, MM. Karim BENBRAHIM, Mickaël BOULOUX, Mme Dorine BREGMAN, MM. Philippe BRUN,  Elie CALIFER, Mme Colette CAPDEVIELLE, MM. Paul CHRISTOPHLE, Pierrick COURBON, Alain DAVID, Arthur DELAPORTE, Stéphane DELAUTRETTE, Mmes Dieynaba DIOP, Fanny DOMBRE COSTE, MM. Peio DUFAU, Inaki ECHANIZ, Romain ESKENAZI, Olivier FAURE, Denis FÉGNÉ, Mme Martine FROGER, M. Guillaume GAROT, Mmes Océane GODARD, Pascale GOT, MM. Jérôme GUEDJ, Stéphane HABLOT, Mmes Ayda HADIZADEH, Florence HEROUIN-LÉAUTEY, Céline HERVIEU, MM. François HOLLANDE, Sacha HOULIÉ, Mmes Chantal JOURDAN, Marietta KARAMANLI, Fatiha KELOUA HACHI, MM. Gérard LESEUL, Laurent LHARDIT, Mme Estelle MERCIER, MM. Philippe NAILLET, Jacques OBERTI, Mme Sophie PANTEL, M. Marc PENA, Mmes Anna PIC, Christine PIRÈS BEAUNE, MM. Dominique POTIER, Pierre PRIBETICH, Christophe PROENÇA, Mmes Marie RÉCALDE, Valérie ROSSI, Claudia ROUAUX, MM. Aurélien ROUSSEAU, Fabrice ROUSSEL, Mme Sandrine RUNEL, M. Sébastien SAINT-PASTEUR, Mme Isabelle SANTIAGO, MM. Hervé SAULIGNAC, Arnaud SIMION, Thierry SOTHER, Mmes Céline THIÉBAULT-MARTINEZ, Mélanie THOMIN, MM. Roger VICOT, Jiovanny WILLIAM et par Mme Cyrielle CHATELAIN, M. Pouria AMIRSHAHI, Mmes Christine ARRIGHI, Clémentine AUTAIN, Léa BALAGE EL MARIKY, Delphine BATHO, Lisa BELLUCO, MM. Karim BEN CHEIKH, Benoît BITEAU, Arnaud BONNET, Nicolas BONNET, Alexis CORBIÈRE, Hendrik DAVI, Emmanuel DUPLESSY, Charles FOURNIER, Mme Marie-Charlotte GARIN, MM. Damien GIRARD, Steevy GUSTAVE, Mme Catherine HERVIEU, M. Jérémie IORDANOFF, Mme Julie LAERNOES, MM. Tristan LAHAIS, Benjamin
 
 <!-- p. 2 -->
-<!-- entete-page: 2 -->
 
 LUCAS-LUNDY, Mme Julie OZENNE, M. Sébastien PEYTAVIE, Mme Marie POCHON, M. Jean-Claude RAUX, Mme Sandra REGOL, M. Jean-Louis ROUMÉGAS, Mme Sandrine ROUSSEAU, M. François RUFFIN, Mmes Eva SAS, Sabrina SEBAIHI, Danielle SIMONNET, Sophie TAILLÉ-POLIAN, MM. Boris TAVERNIER, Nicolas THIERRY et Mme Dominique VOYNET, députés.
 
@@ -45,7 +44,6 @@ Il a également été saisi, le 28 avril 2026, par MM. Marc FESNEAU, Erwan BALAN
 - le code de l’expropriation pour cause d’utilité publique ;
 
 <!-- p. 3 -->
-<!-- entete-page: 3 -->
 
 - le code minier ;
 
@@ -74,7 +72,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \1. Les députés requérants défèrent au Conseil constitutionnel la loi de simplification de la vie économique. Ils contestent la place dans cette loi de son article 37 et de certaines dispositions de ses articles 1er et 35. Les députés auteurs de la première saisine contestent en outre la conformité à la Constitution de ses articles 37 et 43 ainsi que de certaines dispositions de ses articles 35, 36 et 42.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 -->
 
 - Sur la place de certaines dispositions de l’article 1er dans la loi déférée :
 
@@ -87,7 +84,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \4. Aux termes de la dernière phrase du premier alinéa de l’article 45 de la Constitution : « Sans préjudice de l’application des articles 40 et 41, tout amendement est recevable en première lecture dès lors qu’il présente un lien, même indirect, avec le texte déposé ou transmis ». Il appartient au Conseil constitutionnel de déclarer contraires à la Constitution les dispositions qui sont introduites en méconnaissance de cette règle de procédure. Selon une jurisprudence constante, il s’assure dans ce cadre de l’existence d’un lien entre l’objet de l’amendement et celui de l’une au moins des dispositions du texte déposé sur le bureau de la première assemblée saisie. Il ne déclare des dispositions contraires à l’article 45 de la Constitution que si un tel lien, même indirect, ne peut être identifié. Il apprécie l’existence de ce lien après avoir décrit le texte initial puis, pour chacune des dispositions déclarées inconstitutionnelles, les raisons pour lesquelles elle doit être regardée comme dépourvue de lien même indirect avec celui-ci. Dans ce cas, le Conseil constitutionnel ne préjuge pas de la conformité du contenu de ces dispositions aux autres exigences constitutionnelles.
 
 <!-- p. 5 -->
-<!-- entete-page: 5 -->
 
 \5. La loi déférée, qui comporte quatre-vingt-quatre articles répartis en douze titres, a pour origine le projet de loi déposé le 24 avril 2024 sur le bureau du Sénat, première assemblée saisie. Ce projet comportait vingt-huit articles répartis en douze titres.
 
@@ -102,7 +98,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \10. Son titre V prévoyait la mise en place d’un médiateur dans l’ensemble des administrations publiques pour prévenir les litiges, modifiait des sanctions pénales applicables aux chefs d’entreprise en cas de manquement à certaines obligations, comprenait une habilitation du Gouvernement à prendre par ordonnance les mesures visant à modifier le droit des contrats spéciaux, élargissait les missions que peuvent exercer les magistrats honoraires et supprimait la condition de grade à l’exercice des fonctions de juge des référés.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 -->
 
 \11. Son titre VI précisait le régime de gratuité de la clôture de comptes bancaires détenus par des professionnels et imposait la transmission d’un relevé de frais de gestion annuel aux très petites entreprises, modifiait le régime applicable en cas de résiliation de certains contrats d’assurance et encadrait les délais d’indemnisation des assurés dans le cadre des dommages aux biens.
 
@@ -115,7 +110,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \15. Son titre X comportait plusieurs dispositions qui modifiaient le régime des baux commerciaux en matière de paiement du loyer et de dépôt de garantie, adaptaient le champ des projets soumis à l’autorisation d’exploitation commerciale et encadraient les recours relatifs aux décisions des commissions départementales, et modifiaient le régime d’autorisation applicable à la réalisation de travaux dans certains établissements recevant du public.
 
 <!-- p. 7 -->
-<!-- entete-page: 7 -->
 
 \16. Son titre XI instituait une évaluation par l’administration des conséquences prévisibles pour les petites et moyennes entreprises des projets de loi qui les concernent.
 
@@ -132,7 +126,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \21. Les députés auteurs des deux saisines soutiennent que ces dispositions n’auraient pas leur place dans la loi au motif qu’elles auraient été introduites en première lecture selon une procédure contraire à l’article 45 de la Constitution.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 -->
 
 \22. Introduites en première lecture, ces dispositions prévoient que la mise en place d’un conseil économique, social et environnemental régional, qui est une assemblée concourant, par ses avis, à l’administration de la région, doit désormais être instituée par une délibération du conseil régional. Elles ne présentent ainsi pas de lien, même indirect, avec celles, précitées, de l’article 1er du projet de loi initial, qui se bornaient à supprimer cinq commissions administratives consultatives. Elles ne présentent pas non plus de lien, même indirect, avec aucune autre des dispositions qui figuraient dans le projet de loi déposé sur le bureau de la première assemblée saisie.
 
@@ -149,7 +142,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \26. Ils soutiennent par ailleurs qu’en dispensant l’autorité administrative d’un examen au cas par cas et en réduisant le contrôle des risques environnementaux que présentent les centres de données de très grande envergure, ces dispositions méconnaîtraient le principe de précaution énoncé à l’article 5 de la Charte de l’environnement.
 
 <!-- p. 9 -->
-<!-- entete-page: 9 -->
 
 \27. Aux termes de l’article 1er de la Charte de l’environnement, « Chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé ».
 
@@ -166,7 +158,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \33. Par conséquent, le premier alinéa du paragraphe I bis de l’article L. 300-6-2 du code de l’urbanisme, qui ne méconnaît pas non plus, en tout état de cause, le principe de précaution, ni aucune autre exigence constitutionnelle, est conforme à la Constitution.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 -->
 
 . En ce qui concerne le paragraphe IV de l’article 35 de la loi déférée :
 
@@ -185,7 +176,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \39. L’article 36 étend la possibilité pour l’autorité de l’État, dans les cas où la réalisation d’un projet nécessite ou est susceptible de nécessiter une dérogation à la réglementation relative aux espèces protégées, de lui reconnaître, dès la déclaration de projet ou d’utilité publique, le caractère de projet répondant à une raison impérative d’intérêt public majeur.
 
 <!-- p. 11 -->
-<!-- entete-page: 11 -->
 
 \40. Les députés auteurs de la première saisine soutiennent que ces dispositions institueraient une présomption de raison impérative d’intérêt public majeur dispensant l’autorité administrative compétente d’examiner concrètement les risques environnementaux du projet concerné. Ce faisant, elles priveraient de garanties légales le droit de vivre dans un environnement équilibré et respectueux de la santé.
 
@@ -200,7 +190,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \44. L’article L. 411-1 du code de l’environnement interdit toute atteinte aux espèces animales non domestiques ou végétales non cultivées ainsi que la destruction, l’altération ou la dégradation d’habitats naturels ou des habitats de ces espèces, lorsqu’un intérêt scientifique particulier, le rôle essentiel dans l’écosystème ou les nécessités de la préservation du patrimoine naturel justifient leur conservation. En application du c du 4° du paragraphe I de l’article L. 411-2 du même code, des dérogations à ces interdictions peuvent être délivrées, sous certaines conditions, dans l’intérêt de la santé et de la sécurité publiques ou pour d’autres raisons impérieuses d’intérêt public majeur, y compris de nature sociale ou économique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 -->
 
 \45. En application des articles L. 122-1-1 du code de l’expropriation pour cause d’utilité publique et L. 300-6 du code de l’urbanisme, la déclaration d’utilité publique ou de projet peut reconnaître à certains projets le caractère d’opération, de travaux ou de projet répondant à une raison impérative d’intérêt public majeur.
 
@@ -215,7 +204,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \50. D’autre part, la reconnaissance de la raison impérative d’intérêt public majeur peut être contestée à l’occasion d’un recours dirigé contre la déclaration de projet ou d’utilité publique, dont elle est divisible, ou contre l’acte reconnaissant ce caractère lorsqu’il est postérieur à cette déclaration.
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 \51. Enfin, les dispositions contestées n’ont ni pour objet ni pour effet de faire obstacle à la possibilité ouverte à toute personne ayant un intérêt à agir de demander, dans les conditions du droit commun, l’abrogation des actes prévus par ces dispositions devenus illégaux en raison de circonstances de droit ou de fait postérieures à leur édiction et de former des recours pour excès de pouvoir contre d’éventuelles décisions de refus explicites ou implicites.
 
@@ -234,7 +222,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \57. Il résulte de tout ce qui précède que le troisième alinéa de l’article L. 126-1 du code de l’environnement, le a du 1° du paragraphe II de l’article 36 de la loi déférée, la seconde phrase du premier alinéa de l’article L. 122-1-1 du code de l’expropriation pour cause d’utilité publique, le 1° du paragraphe III de l’article 36 de la loi déférée et la deuxième phrase de l’avant-dernier alinéa de l’article L. 300-6 du code de l’urbanisme, qui ne méconnaissent pas non plus, en tout état de cause, l’article 88-1 de la Constitution et l’article 10 de la Charte de l’environnement, ni aucune autre exigence constitutionnelle, sont conformes à la Constitution.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 -->
 
 - Sur l’article 37 :
 
@@ -249,7 +236,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \62. Introduites en première lecture, ces dispositions suppriment la mise en place obligatoire ou facultative de mesures de restriction de la circulation applicables à certaines catégories de véhicules dans le cadre de la lutte contre la pollution atmosphérique.
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 \63. Ainsi, elles ne présentent pas de lien, même indirect, avec celles de l’article 13 du projet de loi initial, qui précisaient le régime de gratuité de la clôture de comptes bancaires détenus par des professionnels et imposaient la transmission d’un relevé de frais de gestion annuel aux très petites entreprises, ni avec celles de son article 14, qui modifiaient le régime applicable en cas de résiliation de certains contrats d’assurance et encadraient les délais d’indemnisation des assurés dans le cadre des dommages aux biens. Elles ne présentent pas non plus de lien, même indirect, avec aucune autre des dispositions qui figuraient dans le projet de loi déposé sur le bureau de la première assemblée saisie.
 
@@ -264,7 +250,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \67. Selon l’article 3 de la Charte de l’environnement : « Toute personne doit, dans les conditions définies par la loi, prévenir les atteintes qu’elle est susceptible de porter à l’environnement ou, à défaut, en limiter les conséquences ». Aux termes de son article 4 : « Toute personne doit contribuer à la réparation des dommages qu’elle cause à l’environnement, dans les conditions définies par la loi ». Il incombe au législateur et, dans le cadre défini par la loi, aux autorités administratives de déterminer, dans le respect des principes ainsi énoncés par ces articles, les modalités de la mise en œuvre de ces dispositions.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 -->
 
 \68. En application du 2° du paragraphe II de l’article L. 110-1 du code de l’environnement, le principe d’action préventive et de correction des atteintes à l’environnement implique d’éviter les atteintes à la biodiversité, à défaut, d’en réduire la portée, enfin, en dernier lieu, de compenser les atteintes qui n’ont pu être évitées ni réduites. Ce principe doit viser un objectif d’absence de perte nette de biodiversité, voire tendre vers un gain de biodiversité.
 
@@ -281,7 +266,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \74. Les dispositions contestées n’ont ainsi ni pour objet ni pour effet de remettre en cause l’existence d’une obligation de compensation pesant sur le maître d’ouvrage afin de garantir l’absence de perte nette de biodiversité.
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 \75. Le grief tiré de la méconnaissance des articles 3 et 4 de la Charte de l’environnement doit donc être écarté.
 
@@ -302,7 +286,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \81. Le grief tiré de ce que le législateur aurait méconnu une telle exigence constitutionnelle ne peut être utilement présenté devant le Conseil constitutionnel, selon la procédure prévue par l’article 61 de la Constitution, qu’à l’encontre de dispositions déterminées et à la condition de contester le dispositif qu’elles instaurent.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 -->
 
 \82. Alors que l’article 43 de la loi déférée modifie un très grand nombre d’articles du code minier et du code de l’environnement, les députés auteurs de la première saisine se limitent à développer une critique générale des « dispositions favorisant l’activité minière » de cet article, sans contester aucune disposition précise pour en demander la censure sur le fondement de l’article 1er de la Charte de l’environnement. Ce grief ne peut dès lors qu’être écarté.
 
@@ -317,7 +300,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \85. Toutefois, en vertu de l’article L. 123-5 du même code, la recherche de telles substances est en principe soumise au régime applicable à la recherche des substances de mine. À cet égard, le deuxième alinéa du paragraphe III de l’article L. 114-2, dans sa rédaction résultant de l’article 43 de la loi déférée, prévoit que la demande d’octroi, de prolongation ou d’extension d’un permis exclusif de recherches fait l’objet d’une participation du public réalisée selon les modalités prévues à l’article L. 123-19-2 du code de l’environnement. En outre, lorsqu’une telle demande est soumise à une analyse environnementale, économique et sociale, le mémoire environnemental, économique et social élaboré par le demandeur du titre est joint au dossier soumis à la participation du public.
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 \86. Dès lors, le législateur a suffisamment défini les conditions et limites qui assurent la mise en œuvre du droit à l’information et à la participation du public à l’élaboration des décisions publiques en cause.
 
@@ -336,7 +318,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \92. Le 20° du même paragraphe modifie l’article L. 163-9 du même code afin, d’une part, de modifier la dénomination du document par lequel l’explorateur ou l’exploitant justifie de l’accomplissement des mesures envisagées par lui ou prescrites par l’autorité administrative dans le cadre de l’arrêt des travaux miniers, et, d’autre part, de corriger une erreur matérielle relative à la période de trente ans pendant laquelle cet explorateur ou cet exploitant, son ayant droit ou la personne qui s’y est substituée demeure tenu par les obligations de prévention, de remédiation et de surveillance découlant de l’arrêt de ces travaux.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 -->
 
 \93. Le 22° du même paragraphe insère un nouvel article L. 164-1-3 au sein du même code, qui prévoit notamment que les activités géothermiques de minime importance ne sont pas soumises à autorisation ou à déclaration, par coordination avec certaines dispositions du code de l’environnement déjà en vigueur.
 
@@ -351,7 +332,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \98. Par conséquent, le a du 2° du paragraphe I de l’article 43 de la loi déférée, les mots « le mémoire environnemental, économique et social prévu » figurant au dernier alinéa du paragraphe III de l’article L. 114-3 du code minier, le 8° du paragraphe I de l’article 43 de la loi déférée, les mots « L’article L. 122-3 s’applique » figurant au second alinéa de l’article L. 124-2-3 du code minier, les mots « mémoire descriptif » figurant à la deuxième phrase du premier alinéa de l’article L. 163-9 du même code, le b du 20° de l’article 43 de la loi déférée, l’article L. 164-1-3 du code minier, les mots « l’accord » figurant à la première phrase de l’article L. 252-1 du même code et le b du 30° du paragraphe I de l’article 43 de la loi déférée, qui ne méconnaissent aucune autre exigence constitutionnelle, sont conformes à la Constitution.
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 . En ce qui concerne les autres griefs :
 
@@ -368,7 +348,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \103. Or, d’une part, si la décision de prolongation d’une concession minière, qui détermine notamment le cadre général et le périmètre des travaux miniers, est, au regard de son objet et de ses effets, susceptible de porter atteinte à l’environnement, le paragraphe II de l’article L. 114-3 du code minier prévoit notamment que la demande de prolongation d’une concession est refusée si l’administration émet un doute sérieux sur la possibilité de procéder à l’exploitation du gisement sans porter une atteinte grave aux intérêts environnementaux mentionnés à l’article L. 161-1 du même code. Le paragraphe III de l’article L. 114-3 précise en outre que l’administration peut imposer à l’exploitant de respecter un cahier des charges, annexé à l’acte octroyant le titre minier, pouvant notamment prévoir l’interdiction de certaines techniques de recherche ou d’exploitation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 -->
 
 \104. D’autre part, selon l’article L. 142-3 du même code, la possibilité d’obtenir un renouvellement et sa durée sont subordonnées à une évaluation des ressources telles qu’elles ressortent des révisions périodiques de l’exploitant et des performances de l’exploitation du gisement au cours de la période précédente, ainsi qu’à un examen de l’adéquation de la demande avec les objectifs de la politique nationale des ressources et des usages du sous-sol.
 
@@ -387,7 +366,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \110. Ces dispositions, qui se bornent à opérer soit des coordinations avec d’autres dispositions législatives, soit des modifications d’ordre terminologique ou rédactionnel, n’entrent pas dans le champ d’application de la Charte de l’environnement.
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 \111. Dès lors, les griefs tirés de la méconnaissance des articles 1er, 3 et 5 de la Charte de l’environnement ne peuvent qu’être écartés.
 
@@ -410,7 +388,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \119. L’article 21 de la loi déférée institue une expérimentation dans certaines collectivités d’outre-mer permettant de réserver certains marchés publics à des très petites entreprises, à des petites et moyennes entreprises ou à des artisans locaux.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 -->
 
 \120. Introduites en première lecture, ces dispositions ne présentent pas de lien, même indirect, avec celles des articles 4 et 5 du projet de loi initial, visant respectivement à prévoir l’utilisation d’un profil d’acheteur unique mis à la disposition de certaines personnes publiques par l’État et à unifier le contentieux de la commande publique au profit de la compétence du juge administratif.
 
@@ -431,7 +408,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \128. Introduites en première lecture, ces dispositions ne présentent pas de lien, même indirect, avec celles de l’article 15 du projet de loi initial étendant le bénéfice de la qualification de projet d’intérêt national majeur à certains centres de données, ni avec celles de son article 17 supprimant la possibilité de retirer une décision d’urbanisme favorable à l’installation d’une antenne-relais et révisant le dispositif de lutte contre la spéculation foncière sur les emplacements accueillant des infrastructures de téléphonie mobile, ni avec celles de son article 20 permettant à l’autorité compétente de déroger aux règles du plan local d’urbanisme pour l’installation d’équipements de production d’énergies renouvelables.
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 \129. L’article 50 de la loi déférée modifie les pouvoirs de contrôle, d’enquête et de sanction de la Commission de régulation de l’énergie ou de son comité de règlement des différends.
 
@@ -450,7 +426,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \136. Introduites en première lecture, ces dispositions ne présentent pas de lien, même indirect, avec celles de l’article 22 du projet de loi initial visant à assouplir le régime de contrôle des opérations d’import-export des promoteurs de recherches impliquant la personne humaine et à assouplir le régime d’autorisation des traitements de données de santé.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 -->
 
 \137. L’article 67 de la loi déférée modifie les dérogations applicables à l’implantation d’ombrières sur certains parcs de stationnement.
 
@@ -469,7 +444,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \144. L’article 77 de la loi déférée modifie le régime d’exploitation des débits de boissons temporaires en facilitant l’obtention de licences pour l’établissement de cafés ou débits de boissons à l’occasion d’une foire, d’une vente ou d’une fête publique.
 
 <!-- p. 27 -->
-<!-- entete-page: 27 -->
 
 \145. Introduites en première lecture, ces dispositions ne présentent pas de lien, même indirect, avec celles précitées de l’article 22 du projet de loi initial visant à assouplir le régime de contrôle des opérations d’import-export des promoteurs de recherches impliquant la personne humaine et à assouplir le régime d’autorisation des traitements de données de santé.
 
@@ -488,7 +462,6 @@ LE CONSEIL CONSTITUTIONNEL S’EST FONDÉ SUR CE QUI SUIT :
 \152. L’article 84 de la loi modifie les règles encadrant la publication d’informations par les opérateurs de communications électroniques pour réduire leur empreinte environnementale.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 -->
 
 \153. Introduites en première lecture, ces dispositions ne présentent pas de lien, même indirect, avec celles, précitées, de l’article 2 du projet de loi initial.
 
@@ -523,7 +496,6 @@ Article 1er. – Sont contraires à la Constitution les dispositions suivantes d
 - la seconde phrase du premier alinéa de l’article L. 122-1-1 du code de l’expropriation pour cause d’utilité publique, dans sa rédaction résultant de l’article 36 de la loi déférée ;
 
 <!-- p. 29 -->
-<!-- entete-page: 29 -->
 
 - la deuxième phrase de l’avant-dernier alinéa de l’article L. 300-6 du code de l’urbanisme, dans sa rédaction résultant de l’article 36 de la loi déférée ;
 

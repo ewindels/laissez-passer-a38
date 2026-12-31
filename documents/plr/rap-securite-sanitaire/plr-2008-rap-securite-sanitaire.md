@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -80,7 +79,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Sécurité sanitaire 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -112,7 +110,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité sanitaire Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -148,7 +145,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Sécurité sanitaire 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -194,7 +190,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 228
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 Veille et sécurité sanitaires Programme n° 228 11 -->
 
 ### PROGRAMME 228
 
@@ -215,7 +210,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Veille et sécurité sanitaires Programme n° 228 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -228,7 +222,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 L’année 2008 confirme l’importance des efforts entrepris dans le cadre de la préparation et de l’amélioration de la gestion des alertes sanitaires. Le plan de préparation à une pandémie grippale a été élaboré, diffusé puis décliné dans chaque région. Il est régulièrement mis à jour. Cette préparation prévoit des exercices à tous les niveaux : chacune des étapes doit être testée, les agents concernés doivent être préparés et les professionnels de santé formés et informés. Le développement des menaces pesant sur la sécurité publique (pandémie grippale, maladies infectieuses émergentes, risques bio-terroristes, risques en milieu de soins), les attentes de la population à l’égard des autorités publiques et l’expérience tirée des récentes crises sanitaires ont mis en exergue la nécessité d’ajuster en permanence le dispositif juridique et administratif sur lequel repose l’action des pouvoirs publics. Deux mesures prioritaires ont été mises en œuvre en 2008 en application de la loi du 5 mars 2007 : la montée en charge de l’établissement de préparation et de réaction aux urgences sanitaires (EPRUS) ainsi que le lancement de la constitution d’un corps de réserve sanitaire devant permettre, en cas de crise, le renforcement des équipes soignantes. L’année 2008 a été également marquée par la finalisation de l’état des lieux global de mise en œuvre du Règlement sanitaire international (RSI) (2005) en France et du plan d’actions pour l’atteinte en 2012 des capacités nationales requises par l’OMS. Ce plan d’actions pourra servir de base au rapport que la France devra présenter à l’Assemblée Mondiale de la Santé en juin 2009. Ce plan d’actions touche tant l’organisation de la veille et sécurité sanitaires, que les modalités de désignation et de surveillance des points d’entrée. Une réorganisation et un renforcement du contrôle sanitaire aux frontières seront nécessaires pour la mise en œuvre complète du RSI. En 2008, la lutte contre les maladies à transmission vectorielle (chikungunya, dengue, West Nile…), qui concerne essentiellement aujourd'hui les maladies transmises par certains moustiques, s'est poursuivie aussi bien Outre Mer que dans le sud de la France. Dans chaque cas, il s'agit de traiter les lieux de reproduction des moustiques vecteurs de ces maladies (lutte contre l'insalubrité) et les insectes eux mêmes (démoustication) et de promouvoir des actions d'éducation des populations locales. La prévention a été menée en partenariat avec les collectivités territoriales: un plan antidissémination contre la dengue et le chikungunya a été mis en place en régions Provence-Alpes-Côte d’Azur, Languedoc-Roussillon et en Corse. Les initiatives en matière de prévention des risques liés aux soins ont été nombreuses. Le deuxième plan pour préserver l'efficacité des antibiotiques a été mis en place en 2008. La DGS a organisé dans le cadre de la Présidence française de l’union européenne (PFUE) un atelier européen consacré à la lutte contre la résistance aux antibiotiques et a coordonné la participation de la France à la première journée européenne de sensibilisation sur le bon usage des antibiotiques, mise en place à l’initiative du Centre européen de contrôle des maladies (ECDC), qui a eu lieu le 18 novembre 2008 dans 28 pays européens. L'expérimentation de déclaration des événements indésirables graves (EIG) liés aux soins a débuté en 2008 dans trois régions : Franche-Comté, Aquitaine et Rhône Alpes. Elle est conduite par l'InVS. Cette expérimentation doit durer 18 mois et s'étendra en 2009 à l'Ile de France. Elle précède la mise en place d'un système de déclaration définitif de ces événements sur laquelle la réflexion est entamée. En ce qui concerne les mesures nationales pour la radiothérapie, la DGS a animé un groupe de travail  dans le cadre de la feuille de route radiothérapie, pour aboutir à une clarification et une amélioration des systèmes de vigilance existant en ce domaine.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 228 Veille et sécurité sanitaires 13 -->
 
 Les travaux dans le cadre du premier plan national santé environnement (PNSE) se sont poursuivis, notamment en ce qui concerne la qualité des eaux, la prévention des intoxications par le monoxyde de carbone, la qualité de l’air intérieur, les pesticides aux Antilles et l’organisation de la toxicovigilance. De plus, les travaux de structuration du deuxième plan national santé-environnement suite au Grenelle de l'environnement ont été lancés. Ils prennent en compte les conclusions de l’évaluation du premier PNSE et s’articulent avec les réflexions menées au niveau de l’OMS Europe pour la préparation du futur plan pour la santé et l’environnement des enfants (CEHAPE). L’année 2008 a aussi vu la prise en compte renforcée des risques émergents, notamment par la réalisation d'un rapport sur le changement climatique et la santé, l’animation du groupe interministériel sur les nanomatériaux, ou la définition d’un plan d’action sur les perturbateurs endocriniens Par ailleurs, dans le cadre de la PFUE, plusieurs colloques internationaux, ayant pour objet d'harmoniser les pratiques ou de faire évoluer la réglementation en santé environnement, ont été organisés. Ils ont porté sur les nanotechnologies, la lutte contre l'ambroisie, les déchets d'activités de soins, la biosurveillance, la fertilité masculine et l'exposition à certains produits chimiques. Dans le cadre du plan PCB (PolyChloroBiphényles), l’AFSSA et l’InVS ont débuté l’étude d’imprégnation des consommateurs de poissons en PCB. Le plan d’échantillonnage national des poissons réalisé par l’Office national de l’eau et des milieux aquatiques (ONEMA), cofinancé par le ministère de la santé, a également débuté. Les crédits affectés par le ministère chargé de la santé au domaine de la santé environnementale ont contribué à financer les actions prioritaires, notamment des plans régionaux santé environnement (PRSE), et en particulier :
 
@@ -247,7 +240,6 @@ Les travaux dans le cadre du premier plan national santé environnement (PNSE) s
 l’application ERSEI (Évaluation des Risques Sanitaires dans les Études d’Impact) réunissant les informations obtenues dans le cadre des études d’impacts des risques sanitaires  autour des sites industriels, le déploiement du module Internet sur la qualité de l’eau potable dans 3 nouvelles régions, ainsi que la mise en ligne de l’application « baignades » permettant d’informer en temps réel les usagers sur la qualité de ces eaux. Enfin, le pilotage et la coordination du dispositif des opérateurs ont été renforcés par la mise en place de deux instances de travail auprès de la direction générale de la santé : l’une au niveau des directeurs généraux des établissements, le comité d’animation du système d’agences (CASA), pour traiter des sujets de politique de santé d’intérêt commun, l’autre au niveau des secrétaires généraux des établissements, pour traiter des sujets de gestion d’intérêt commun.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Veille et sécurité sanitaires Programme n° 228 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -282,7 +274,6 @@ l’application ERSEI (Évaluation des Risques Sanitaires dans les Études d’I
 ### INDICATEUR 6.2 Evolution du pourcentage de captages d’eau destinée à la consommation humaine protégés par un périmètre de protection
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 228 Veille et sécurité sanitaires 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -329,7 +320,6 @@ l’application ERSEI (Évaluation des Risques Sanitaires dans les Études d’I
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Veille et sécurité sanitaires Programme n° 228 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -368,7 +358,6 @@ l’application ERSEI (Évaluation des Risques Sanitaires dans les Études d’I
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 228 Veille et sécurité sanitaires 17 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -387,7 +376,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Veille et sécurité sanitaires Programme n° 228 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p018-t236 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -423,7 +411,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 228 Veille et sécurité sanitaires 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -535,7 +522,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 228 Veille et sécurité sanitaires 21 -->
 
 <!-- tableau id=p021-t290 pages=21 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -554,7 +540,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Veille et sécurité sanitaires Programme n° 228 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -581,7 +566,6 @@ Action n°03 (17,51%)
 Action n°04 (0,88%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 228 Veille et sécurité sanitaires 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -618,7 +602,6 @@ Des risques sanitaires collectifs d’une forme et d’une ampleur nouvelles ont
 Le responsable du programme est le Directeur Général de la Santé (DGS), en lien étroit avec les autres partenaires : directions du ministère (direction de l’hospitalisation et de l’organisation des soins (DHOS), direction générale de l’action sociale (DGAS), haut fonctionnaire de défense et de sécurité (HFD)…) ou d’autres départements ministériels (direction générale de l’alimentation (DGAL), la direction générale du travail (DGT), la direction de la prévention des pollutions et des risques (DPPR), la direction de l’eau (DGE), la direction générale de la concurrence de la consommation et de la répression des fraudes (DGCCRF), la direction des études économiques et de l’évaluation environnementale (DEEEE),…),  le réseau des centres nationaux de référence et le Haut conseil de la santé publique, les cellules interrégionales d’épidémiologie, ou les Centres de coordination de lutte contre les infections nosocomiales
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Veille et sécurité sanitaires Programme n° 228 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 (CCLIN) au niveau local ainsi qu’au travers des réunions hebdomadaires de sécurité sanitaire, regroupant autour du Directeur Général de la Santé, le Directeur général de l'alimentation (DGAL), les directeurs des agences sanitaires et des représentants de la DHOS et de la DGAS. La délégation interministérielle à la lutte contre la grippe aviaire (décret n°2005-1057 du 30 août 2005) constitue également au travers de sa mission un acteur essentiel du programme. Modalités de gestion du programme
 
@@ -637,7 +620,6 @@ ACTION n° 03 : Production et mise en oeuvre de règles, de recommandations, de 
 ACTION n° 04 : Information et formation
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 228 Veille et sécurité sanitaires 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -675,7 +657,6 @@ Le département des urgences sanitaires (DUS) est en charge du suivi de la forma
 - une formation en communication de crise - une formation relative à la valise d’astreinte
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Veille et sécurité sanitaires Programme n° 228 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -704,7 +685,6 @@ Une culture de l’exercice et du retour d’expérience est désormais acquise 
 - s’assurer que tout agent assurant des astreintes opérationnelles ait reçu une formation.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 228 Veille et sécurité sanitaires 27 -->
 
 ### OBJECTIF n° 2 : Améliorer le niveau d’information des professionnels de santé et du public sur la gestion des risques
 
@@ -746,7 +726,6 @@ Un communiqué de presse pour être comptabilisé doit être repris au minimum p
 Malgré parfois le caractère aléatoire des réactions de la presse et des médias, la communication de la DGS fait l’objet d’une reprise satisfaisante par la presse (51,6% des communiqués sont repris). En effet, dans la réalisation 2008, sur les 42 communiqués de presse émis exclusivement par la cellule communication de la DGS, 25 ont été repris par une ou deux agences de presse et/ou un, deux, trois ou quatre quotidiens nationaux (dossier complet disponible). Plus de 80% des communiqués ont été repris par au moins une agence et un quotidien national. La communication est encore à développer en direction des professionnels de santé. Dans ce but, une action est notamment menée tous les ans au salon du MEDEC. Des insertions dans la presse médicale sont également prévues ainsi que des actions vis à vis des organisations professionnelles (Ordres, Unions, syndicats…) et des services déconcentrés. La messagerie « DGS-Urgent », en cours de remise à jour, permet aux professionnels de santé de recevoir automatiquement des messages les avertissant de problèmes sanitaires urgents comme par exemple la résurgence de foyers épidémiques de rougeole en octobre 2008 ou la mise en garde sur le produit « best life » revendiquant des propriétés amaigrissantes en novembre 2008. En 2008, 18 messages ont été émis sur « DGS-Urgent ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Veille et sécurité sanitaires Programme n° 228 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 3 : Améliorer les fonctions de contrôle et de police sanitaire
 
@@ -776,7 +755,6 @@ Cela peut occasionner à partir de 2008 une diminution apparente des pourcentage
 Cet indicateur est à interpréter avec prudence, dans la mesure où le nombre d’anomalies ne peut être un objectif en soi c’est pourquoi il n’a pas été repris en PAP 2009. Il contribue à apprécier le degré de pertinence des pré-analyses qui ont conduit à cibler les contrôles programmés et les contrôles d’urgence. Les médicaments et produits cosmétiques sont les plus sujets à détection d’anomalies, ce qui conforte l’aspect prioritaire de la surveillance de ces deux catégories de produits. La modification à partir de cette année, du mode de calcul, plus pertinent puisque prenant en compte la globalité des gammes de produits contrôlés, occasionne sur 2008 par rapport à 2007 une diminution apparente plus prononcée du pourcentage de détection d’anomalies lors des contrôles programmés. En effet, le nombre de produits contrôlés pris en compte, naturellement plus important, n’est pas accompagné d’une croissance comparable du nombre d’anomalies. Néanmoins la diminution constatée entre 2007 et 2008 s’observe également sur les seuls médicaments, puisque, pour ces derniers, ce taux est de 4,4% (contrôles programmés) en 2008 à comparer aux 7% observés en 2007. Bien que les anomalies détectées au cours du contrôle qualité des PSL soient faibles (0,1%), elles mettent régulièrement en évidence une anomalie majeure. Les détections d’anomalies sont, sur les différentes catégories de produits, globalement plus importantes dans un contexte d’urgence que dans un contexte programmé. Le terme urgence englobe tout ce qui n’est pas prévu par les programmes annuels. Ces urgences représentent des situations très variables et ne sont pas comparables d’année en année. Le fait de détecter des anomalies à un taux non négligeable, comme c’est systématiquement le cas, montre qu’il est pertinent d’effectuer des contrôles de qualité des produits dès lors que l’hypothèse d’un doute sur la qualité peut être soulevée dans des situations diverses (ex : notification de vigilance ; anomalie d’aspect du produit ; signalement d’inefficacité thérapeutique, etc.). En revanche, il reste non pertinent, pour le moins sur le court terme, de fixer un objectif ou une prévision.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 228 Veille et sécurité sanitaires 29 -->
 
 Pour les produits biologiques, les non conformités détectées lors des contrôles en urgence (16%) concernent exclusivement les héparines d’origine chinoise, contrôlées dans le contexte de l’alerte internationale héparines de 2008. OBJECTIF n° 4 : Améliorer le traitement de la délivrance des autorisations (AMM,...)
 
@@ -806,7 +784,6 @@ Toujours largement en dessous des 180 jours et ce pour la 3ème année consécut
 En 2008, le nombre d’autorisations de mise sur le marché concerné par cet indicateur a considérablement augmenté: 88 demandes en 2006, 112 en 2007 et 368 en 2008. L’ AFSSAPS a fait face cette augmentation de près de 300 % entre 2007 et 2008 sans que le délai moyen sur l’année n’augmente de manière significative. Si l’augmentation du nombre de dossier a été notable dès les premiers mois de l’année (137 dossiers au 1er semestre) et a permis à l’ AFSSAPS de réagir dès cette période, le nombre de dossiers a encore crû au 2ème semestre (231 dossiers). Néanmoins, les mesures prises ont été efficaces puisque dans le même temps, le délai moyen est passé de 147 jours dans la première moitié de l’année à 129 jours dans la seconde moitié.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Veille et sécurité sanitaires Programme n° 228 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Le plan d’action mis en place au 1er semestre a intégré une révision du mode de calcul de cet indicateur qui prenait auparavant en compte le délai éventuel des firmes à parfaire leur demande, suite aux observations que l’AFSSAPS formulait dès la réception du dossier ; ce délai, mineur quand le nombre de dossiers était relativement faible, s’est avéré être en moyenne de 16 jours sur le 1er semestre. Ce nouveau mode de calcul, plus représentatif de la performance effective de l’ AFSSAPS, sera généralisé dès le début 2009. OBJECTIF n° 5 : Accroître le nombre de greffes
 
@@ -839,7 +816,6 @@ On observe en 2008 une légère décélération du nombre de greffes d’organes
 2008 contre 4 372 en 2007), malgré une légère augmentation du recensement et du prélèvement. La progression continue de l’activité de greffe (+53% sur 10 ans) est le fruit des efforts conjugués de l’Agence de la biomédecine, des pouvoirs publics et des équipes hospitalières. L’ensemble des actions menées par l’Agence, notamment dans l’implication des professionnels concernés, l’adaptation des règles de répartition, la formation, la promotion du don d’organes constituent des leviers qu’il faut continuer à renforcer. L’effort doit également être maintenu sur les moyens des équipes de greffe, et plus particulièrement en matière de tarification de leurs interventions.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 228 Veille et sécurité sanitaires 31 -->
 
 ### OBJECTIF n° 6 : Améliorer la qualité de l’eau distribuée par les réseaux de service public
 
@@ -875,7 +851,6 @@ L’indicateur retenu est élaboré à partir des données du contrôle sanitair
 Cet objectif permet d’apprécier le niveau d’application de la réglementation européenne et nationale relative à la protection des ressources en eau destinée à la consommation humaine et à la distribution publique vis-à-vis de la qualité microbiologiques et des teneurs en pesticides des eaux. Concernant l’évolution de la proportion de la population desservie par de l'eau ayant été non-conforme, le suivi des indicateurs microbiologiques montre une évolution favorable constante, mais lente (4,3% en 2006, 4,2% en 2007, 3,8% en 2008). La prévision doit être adaptée pour tenir compte du nombre très élevé de réseaux de distribution d’eau à rendre conformes en permanence aux exigences de qualité réglementaire. Il s'agit notamment des petits réseaux de production et de distribution des eaux, situés en zone rurale, qui ne possèdent pas encore de périmètres de protection des captages. C’est pourquoi, à ce stade, la prévision 2009 serait plutôt de 2,6% au lieu des 2,5% affichés comme cible dans le PAP 2008, 2,5% étant la nouvelle cible prévue en PAP 2009 pour 2011. S'agissant des pesticides, l'augmentation entre 2006 et 2007 (plus 3,3%, données consolidées 2008 non disponibles) est due à la présence très momentanée de pesticides dans 4 unités de distribution d'eau d'Ile de France à forte population. La prévision 2009 peut être ajustée et serait de 4,5% au lieu des 4% prévus comme cible en PAP 2008, 4% étant la nouvelle cible retenue en PAP 2009 pour 2011. Les leviers d’action suivants sont utilisés :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Veille et sécurité sanitaires Programme n° 228 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 - élaboration d’un référentiel national d’inspection pour les DDASS (périmètres de protection des captages d'eau - diffusé, traitement distribution - en cours) ;
 
@@ -894,7 +869,6 @@ Cet objectif permet d’apprécier le niveau d’application de la réglementati
 - renforcement des contrôles et des mises en demeure, comme suite à la mise à disposition d'outils d'inspection des périmètres de protection des captages d'eau destinée à la consommation humaine.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -929,14 +903,12 @@ Les crédits alloués au programme « Veille et sécurité sanitaires » en proj
 - le poids des crédits ouverts et consommés hors LFI (fonds de concours et transfert des crédits pour le Plan chlordécone) ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - le choix d’imputer sur une seule action la totalité de la subvention pour charge de service public de chaque opérateur au lieu de la ventiler entre chaque action ;
 
 - l’imputation variable selon les régions des dépenses ayant la même destination qui s’explique par des difficultés d’application au niveau régional de la nomenclature budgétaire par action et sous action et par des organisations des dispositifs de veille et de sécurité sanitaires différentes d’une région à l’autre. En fin d’exercice, le solde des crédits disponibles représente 4,5% des crédits ouverts en CP et correspondent pour partie à des charges à payer et des opérations, telles que des marchés, qui n’ont pu être lancées avant la fin de la gestion. Par ailleurs, 1 489 114 € de crédits non consommés correspondent à des fonds de concours et attributions de produits qui n’ont pu être délégués du fait de leur rattachement tardif au programme et qui seront reportés sur 2009. 4 000 000 €, financés par redéploiement au sein du BOP d’administration centrale, étaient destinés à l’EPRUS à titre d’avance sur 2009 mais n’ont pu être versés avant la date limite de fin de gestion.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 35 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1001,7 +973,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1048,7 +1019,6 @@ FFP2, d’une expertise sur la qualité de l’air et du dispositif d’alerte d
 - 0,14M€ en CP ont été consacrés à la poursuite d’études sur l’évaluation des facteurs associés à la présence de légionella au point de puisage d’eau, sur la méthodologie d’évaluation de thérapeutiques non conventionnelles appliquées à la mésothérapie et sur le cancer et les hormones de croissance; Pour les services déconcentrés, 4,44M€ en AE et 4,09M€ en CP ont été consommés pour 1,11M€ prévus en PAP. Cet écart correspond à un transfert de dépenses prévues sur la catégorie « transferts aux autres collectivités » (lutte contre les arboviroses, surveillance des milieux de vie et des activités et réalisation d’études de terrain évaluant les risques sanitaires pour les populations). SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 37 -->
 
 En gestion 2008, le choix a été fait d’imputer sur une seule action la subvention pour charges de service public allouée à chaque opérateur au lieu de la répartir entre les différentes actions comme cela avait été présenté dans le PAP, ce qui explique en grande partie les écarts entre prévision LFI et consommation. Ainsi, les subventions destinées à l’InVS, à l’AFSSA et l’AFSSET ont été imputées intégralement sur l’action 1 et se répartissent comme suit :
 
@@ -1078,7 +1048,6 @@ Ces dépenses d’investissement relèvent des services déconcentrés et concer
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
@@ -1109,7 +1078,6 @@ En administration centrale, 3,61M€ en AE et 3,45M€ en CP ont été destinés
 - sur les actions 2 et 4 (lutte contre les arboviroses), à hauteur de 3M€. De manière générale, les dépenses réalisées en 2008 sur la lutte contre les arboviroses dans les collectivités concernées (Réunion, Mayotte, Martinique, Guadeloupe, Guyane et Corse) s’élèvent à 6,3 M€ en CP, en hausse par rapport au montant prévu dans la JPE du PAP 2008 (5,9 M€). La différence correspond notamment à une somme de 0,4 M€ allouée par la DSDS de Guyane au Conseil Général de Guyane et qui lui était précédemment versée au titre de la DGD pour la prise en charge des frais de personnel LAV. Toutefois, l’organisation du dispositif de lutte anti-vectorielle diffère d’une région à l’autre. Par conséquent, l’imputation des dépenses ayant une même destination varie également selon les régions. C’est pourquoi les crédits consacrés à la LAV se répartissent sur les différentes actions et sous-actions en fonction des régions.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 39 -->
 
 Cette situation est résolue en 2009 dans la mesure où une sous-action dédiée uniquement à la lutte anti-vectorielle a été créée dans la nomenclature du programme « Prévention et sécurité sanitaire » issu de la fusion des programmes 204 « Santé publique et prévention » et 228 « Veille et sécurité sanitaires ». ACTION n° 02 : Gestion des urgences, des situations exceptionnelles et des crises
 
@@ -1146,7 +1114,6 @@ L’écart constaté entre la consommation d’autorisations d’engagement affi
 61,9M€ en AE et 13,4M€ en CP correspondent à la subvention pour charges de service public versée à l’EPRUS. La différence importante entre AE et CP s’explique par le fait que l’établissement avait déjà reçu 47,037M€ en CP en décembre 2007 à titre d’avance sur la subvention 2008. En PAP 2008, il était également prévu d’imputer une fraction des subventions destinées à l’InVS, à l’AFSSA et l’AFSSET sur l’action 2, or, en gestion cette imputation a été effectuée sur l’action 1.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p040-t163 pages=40 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1177,7 +1144,6 @@ Cette dépense concerne des remboursements de vaccins effectués par la DRASSIF.
 En administration centrale, 0,018M€ en AE et CP ont été destinés à des subventions pour l’association «Protection civile du Cantal», au titre d’une réserve parlementaire, et pour l’association «Fédération nationale de protection civile». Pour les services déconcentrés, 2,41M€ en AE et 3,1M€ en CP concernent pour l’essentiel des mesures mises en œuvre dans le cadre de la lutte anti-vectorielle (Mayotte, Réunion, Guyane et Guadeloupe), à hauteur de 1,8 M€ et dans le cadre de la lutte contre les infections invasives à méningocoques en Haute Normandie (1,1 M€). Des dépenses relatives à la prophylaxie de la méningite et à la préparation des plans de réponses aux urgences et situations exceptionnelles sont également imputées dans cette catégorie (0,2 M€). Dans la JPE du PAP 2008, les dépenses relatives à la lutte anti-vectorielle étaient prévues dans la catégorie « transferts aux autres collectivités » de l’action 1. L’organisation du dispositif de lutte anti-vectorielle diffère d’une région à l’autre. Par conséquent, l’imputation des dépenses ayant une même destination varie également selon les régions. C’est pourquoi les crédits consacrés à la LAV se répartissent sur les différentes actions et sous-actions en fonction des régions. Cette situation est résolue en 2009 dans la mesure où une sous-action dédiée uniquement à la lutte anti-vectorielle a été créée dans la nomenclature du programme « Prévention et sécurité sanitaire » issu de la fusion des programmes 204 « Santé publique et prévention » et 228 « Veille et sécurité sanitaires ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 41 -->
 
 <!-- tableau id=p041-t159 pages=41 -->
 - **Titre** : ACTION n° 03 : Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs
@@ -1215,7 +1181,6 @@ En administration centrale, 0,24M€ en AE et 0,51M€ en CP ont été destinés
 11,28M€ correspondent à la subvention attribuée à l’ABM conformément au montant initialement prévu. 8,46M€ ont été versés à l’AFSSAPS dont 0,47M€ au titre des manifestations organisées dans le cadre de la Présidence française de l’Union européenne et 0,09M€ au titre d’une étude supplémentaire des pharmaciens d'officine sur la réduction des risques parmi les usagers de drogue. La subvention initiale prévue pour l’AFSSAPS, après application de la réserve de précaution (0,19M€), était de 7,9M€. Pour les services déconcentrés, 47 929€ en AE et 31 000€ en CP consommés correspondent à deux subventions accordées en Languedoc Roussillon, l’une à la Fédération départementale pour le logement social des Pyrénées Orientales et l’autre à l’Association des déchets de soins des Pyrénées Orientales.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### FDC ET ADP PRÉVUS
 
@@ -1262,7 +1227,6 @@ Ces dépenses d’investissement réalisées par les DRASS d’Auvergne et de Fr
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 43 -->
 
 ### TRANSFERTS AUX MÉNAGES
 
@@ -1290,7 +1254,6 @@ En administration centrale, 0,82M€ en AE et 0,85M€ en CP ont été consommé
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1325,7 +1288,6 @@ Les crédits initialement prévus et destinés à l’AFSSAPS, l’AFSSA, l’AF
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 45 -->
 
 ### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
@@ -1334,7 +1296,6 @@ Ces dépenses réalisées par la DRASS des Pays de Loire correspondent une actio
 En administration centrale, 0,09M€ en AE et 0,21M€ en CP ont été destinés à l’édition de guides sur les périmètres de protection des eaux et à l’organisation de colloques, forum et conférences sur l’eau, la gestion des déchets à risques infectieux, la normalisation en agroalimentaire et la biosurveillance. Pour les services déconcentrés, 0,44M€ en AE et 1,16M€ en CP ont été consommés et concernent pour l’essentiel la mise en œuvre d’actions de communication dans le cadre du PRSE, via notamment le groupement régional de santé publique (GRSP), ou de la lutte anti-vectorielle. Dans la JPE du PAP 2008, ces dépenses étaient prévues sur les actions 1 et 3. Enfin, ont été financés des frais de participation aux colloques, séminaires et stage de formation dans le domaine de la santé environnement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLR 2008 -->
 
 ## OPÉRATEURS
 
@@ -1385,7 +1346,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 47 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
@@ -1414,7 +1374,6 @@ NOTA : Le montant des crédits indiqués en crédits de paiement en exécution (
 détaillées dans la partie analyse des résultats de chacun des opérateurs. En ce qui concerne les emplois, rapporté au niveau du programme, le taux de vacance d’emplois exprimé en ETP rémunérés par les opérateurs sous plafond d’emplois opérateurs est de 4,42 % en 2008.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLR 2008 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1463,7 +1422,6 @@ détaillées dans la partie analyse des résultats de chacun des opérateurs. En
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 49 -->
 
 <!-- tableau id=p049-t131 pages=49 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1505,7 +1463,6 @@ détaillées dans la partie analyse des résultats de chacun des opérateurs. En
 2008 constitue la deuxième année de mise en œuvre du contrat de performance 2007-2010, qui accompagne l’évolution de l’ensemble des activités de l’Agence. Il faut noter que l’Agence a modifié, au cours de l’année 2008, l’ensemble de ses outils informatique « support ». Ce changement s’est traduit par quelques difficultés techniques : à ce jour, la clôture comptable n’est pas totalement terminée et les données présentées ci-dessous doivent être considérées comme provisoires. Niveau de consommation budgétaire : Le budget dédié au plan greffe de moelle prévoyait des crédits affectés au recrutement de 16 000 nouveaux donneurs (3.2 M€). 13 274 nouveaux donneurs ont été inscrits en 2008. L’activité du registre France Greffe de Moelle a tenu ses objectifs en matière de cessions de greffons, avec une diminution des demandes d’examens complémentaires qui se traduit par une diminution des charges réelles du registre au regard des montants budgétés.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLR 2008 -->
 
 Les recettes de l’Agence : Les ressources de l’Agence sont constituées de subventions versées par l’Etat (11.3 M€) et par la CNAMTS (22.6 M€), de recettes liées à l’activité du registre France Greffe de Moelle (22.7 M€) et de ressources propres complémentaires (formation, produits financiers..). Le montant de la subvention versée à l’ABM à partir du programme 228 correspond au montant inscrit en loi de finances initiale (11 280 K€). Le montant versé est conforme aux prévisions. Résultat financier : Les données provisoires présentées dans les tableaux ci-dessus présentent un résultat positif de 544 K€ alors que le BP prévoyait une perte de 3 628 K€. L’écart est essentiellement dû :
 
@@ -1520,7 +1477,6 @@ L’Agence disposait en début d’exercice d’un plafond d’emplois de 250.4 
 L’activité de gestion du registre France Greffe de Moelle représente près de 40% des dépenses de l’Agence. Le registre joue le rôle d’intermédiaire en matière de recherche de donneur compatible et de cession de greffons de moelle entre des laboratoires ou des hôpitaux français et des laboratoires ou des hôpitaux étrangers. Durant cette année 2008, l’Agence a pu consacrer près d’1 M€ à des actions de recherche sur l’ensemble de ses activités (prélèvement et greffe d’organes et assistance médicale à la procréation), 3 M€ à la recherche de nouveaux donneurs de moelle et à l’incitation à l’ouverture de nouvelles banques de sang placentaire, mission qui s’inscrit dans le plan greffe de moelle confié à l’Agence. En ce qui concerne les autres activités de l’Agence, les dépenses de régulation d’organes représentent environ 20% des dépenses de l’exercice. L’Agence dispose de près de 80 personnes réparties en région qui assurent cette activité sur l’ensemble du territoire. Les actions de communication menées par l’Agence représentent 6.4 M€. Il s’agit, pour l’essentiel de campagnes de communication en faveur du don d’organes, de moelle et de gamètes. L’Agence dispose d’applications informatiques « métiers » dont la disponibilité doit être assurée pour certaines d’entre-elles 24 heures sur 24. Les dépenses consacrées aux systèmes d’information représentent 4.2 M€ en 2008 dont 1.3 M€ pour la réalisation de nouvelles applications. Le « programme REIN » (réseau épidémiologie et information en néphrologie) initiée par l’Agence en 2002 et dont l’objectif est de disposer d’un véritable registre de données de patients en insuffisance rénale terminale couvre fin 2008, la quasi-totalité du territoire national via la mise en place progressive de relais régionaux. Ces dépenses représentent 2 M€ en 2008.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 51 -->
 
 Parmi les principales actions de l’année 2008, on peut également noter les différentes contributions de l’Agence de la biomédecine au bilan de l’application de loi de bioéthique : bilan de sa mise en œuvre pratique et contribution du conseil d’orientation au terme de son mandat de 3 ans (Leçons d’expérience et questionnements 2005-2008), qui alimenteront la préparation des états généraux de la bioéthique. AGENCE FRANÇAISE DE SÉCURITÉ SANITAIRE DES ALIMENTS
 
@@ -1543,7 +1499,6 @@ a) Analyse des résultats en terme de dépenses et de recettes (et/ou écarts) p
 Le montant de la subvention versée à l’AFSSA à partir du programme 228 correspond au montant inscrit en loi de finances initiales (6 968 K€) après déduction d’une mise en réserve de 174 K€ auquel sont venus s’ajouter une subvention complémentaire de 50 K€ pour mettre en place une vigilance expérimentale sur les compléments alimentaires et un versement exceptionnel de 348 K€ destinée à couvrir des dépenses liées aux actions engagées par l’agence dans le cadre de la présidence française de l’Union européenne. En recettes, le taux de réalisation de 101 % résulte du niveau élevé des taxes perçues sur les produits phytopharmaceutiques et d’une bonne tenue des recettes issues de partenariats et de prestations pour services rendus, conformément aux orientations du contrat d’objectifs et de moyens visant au renforcement des recettes propres de l’agence, au-delà des engagements relatifs à l’évolution des subventions pour charges de service public. Le taux d’exécution des dépenses de l’AFSSA s’établit à 94 % en fonctionnement, dont 98,9 % pour les dépenses de personnel, en rapport avec le niveau de consommation des ETPT, et 85,4 % pour les dépenses de fonctionnement courant, dont les engagements juridiques sont toutefois proches de 100 % Le taux de consommation des dépenses d’investissements (53 %) est structurellement réduit en raison du mode de budgétisation des investissements en vigueur jusqu’en 2008, qui conduisait à inscrire les crédits correspondants au coût de l’ensemble d’une opération d’investissement, même si elle donnait lieu à paiement sur plusieurs exercices. La présentation de la section d’investissement du budget 2009 en autorisations d’engagement et crédits de paiement permettra de mieux rendre compte du niveau de consommation effectif des crédits. Les dépenses réalisées en gestion 2008 prennent notamment en compte le fonctionnement en année pleine de l’activité d’évaluation des produits phytopharmaceutiques transférés à l’AFSSA fin 2006, ainsi que le transfert de l’activité du laboratoire de Rungis sur le site de Maisons-Alfort. Les dépenses d’investissement, plutôt en retrait par rapport aux années précédentes dans l’attente de la formalisation du plan pluriannuel d’investissement prévu au COM et intervenue en 2008 pour prise en compte au budget 2009, intègrent les opérations d’entretien et de rénovation des installations et équipements scientifiques de l’Agence, et notamment la dernière phase de construction du laboratoire de Boulogne-sur-mer dédié aux produits de la pêche.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLR 2008 -->
 
 b) Analyse des résultats sur les emplois
 
@@ -1578,7 +1533,6 @@ Le budget 2008 de l’AFSSA a été construit dans le cadre du contrat d’objec
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 53 -->
 
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -1633,7 +1587,6 @@ Le budget 2008 de l’AFSSA a été construit dans le cadre du contrat d’objec
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1646,7 +1599,6 @@ La saturation du plafond d'emploi est quasiment atteinte, bien qu'un différenti
 Deux indicateurs relatifs aux délais de traitement des AMM et au nombre de détections d'anomalies par rapport au nombre de contrôles qui figurent dans les objectifs du programme annuel de performance concernent directement l’AFSSAPS. L’AFSSAPS a signé le 16 octobre 2007 un contrat de performance avec l'État. Ce contrat, qui porte sur la période 2007-2010, précise les orientations stratégiques fixées à l’agence, les engagements de chacun des signataires ainsi que les modalités de suivi et d’évaluation de sa mise en œuvre. Il fixe un cap ambitieux pour l’agence, dans le prolongement des efforts d’adaptation qu’elle a engagés depuis plusieurs années sur la base de son projet d’établissement. Son 2eme projet d’établissement « ambition 2010 » s'inscrit en cohérence avec les termes de ce contrat. Un premier bilan de ce dernier a été dressé en avril 2008, le prochain devant avoir lieu au printemps 2009. D'ores et déjà l'activité 2008, en cohérence avec les dispositions du contrat, apparaît marquée par une activité opérationnelle très soutenue et la poursuite de l’effort de consolidation et d’adaptation des fonctions de gestion et d’appui dans un esprit de prestation de service, tandis que la Présidence Française de l'Union Européenne concourrait à un rayonnement et un développement notable et reconnu.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 55 -->
 
 ### AGENCE FRANÇAISE DE SÉCURITÉ SANITAIRE DE L’ENVIRONNEMENT ET DU TRAVAIL
 
@@ -1693,7 +1645,6 @@ L’extrait des résultats complets de la synthèse du bilan 2008 du contrat d�
 649 390 en 2007) et 901 citations dans les médias contre 543 en 2007. Enfin, l’AFSSET s’est engagée à améliorer en 2009 ses délais de production en mettant en place des procédures de validation internes et en lançant le travail pour mise sous assurance qualité –ISO 9000– de son organisation et en continuant de développer l’assurance qualité pour l’expertise –NF X 50-110.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLR 2008 -->
 
 ### ETABLISSEMENT DE PRÉPARATION ET DE RÉPONSE AUX URGENCES SANITAIRES
 
@@ -1741,7 +1692,6 @@ L’extrait des résultats complets de la synthèse du bilan 2008 du contrat d�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 57 -->
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1773,7 +1723,6 @@ Aucune dépense d’investissement n’avaient été inscrites au budget primiti
 L’établissement compte 23 ETP au 31 décembre 2008. Cependant, il faut noter la montée en charge progressive des effectifs durant l’année 2008 (à titre d’exemple, au 1er février 2008, l’EPRUS comptait 10 salariés contre 29 au 31 décembre 2008).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLR 2008 -->
 
 ### INSTITUT DE VEILLE SANITAIRE
 
@@ -1831,7 +1780,6 @@ L’établissement compte 23 ETP au 31 décembre 2008. Cependant, il faut noter 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 59 -->
 
 <!-- tableau id=p059-t137 pages=59 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1867,7 +1815,6 @@ Le montant de la subvention versée à l’InVS à partir du programme 228 corre
 L'écart important entre le nombre d'ETP autorisés (428) et le nombre d'ETP effectifs en fin d'année 2008 (373) s'explique en grande partie par le passage d'un décompte des emplois en équivalent temps plein travaillés (ETPT) à un décompte en équivalent temps plein (ETP). L'activité de l'InVS nécessite de pouvoir disposer d'une marge de manoeuvre pour recruter des contrats à durée déterminée, afin de pouvoir faire face à une urgence sanitaire ou pour les besoins d'une enquête épidémiologique ponctuelle qu'il n'est pas possible d'externaliser. En 2008, l'effectif maximum a été atteint en avril avec 393 ETP, les enquêtes réalisées ayant pu être en grande partie externalisées auprès de prestataires de service. A contrario, comme cela n'avait pas pu être le cas en 2006-2007 lors de la réalisation de l'enquête nationale nutrition santé, l'InVS a compté jusqu'à 449 ETP en février 2007 et 440 ETP en juillet 2006. De plus, 2008 a été une année de forte restructuration à l'InVS, avec la création d'une direction scientifique, la réorganisation de services, le transfert à l'ECDC de systèmes de surveillance qui a induit une légère augmentation du turn-over et surtout des créations de postes à fort niveau de technicité pour lesquels les délais de recrutement sont longs (directeur scientifique, qualiticien, responsable informatique, notamment dans les DOM). c) analyse de l’activité 2008
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLR 2008 -->
 
 L’InVS s’est comme chaque année fortement mobilisé sur la détection, l’analyse des alertes sanitaires (80 alertes suivies en 2008) ainsi que la réponse aux saisines. Il a détecté, suivi et évalué en particulier les menaces suivantes: méningites en Seine maritime, dengue aux Antilles, rougeole, effets indésirables liés à la consommation de boissons énergisantes, lithiases urinaires en lien avec la contamination par de la mélamine de produits importés de Chine, surveillance sanitaire pendant les jeux olympiques, impact sanitaire de l’exposition au dimethylfumarate, accroissement des signalements d’infections liées aux soins dans les établissements de santé et en médecine de ville… Par ailleurs, l’InVS a poursuivi son activité de surveillance avec en particulier :
 
@@ -1878,7 +1825,6 @@ L’InVS s’est comme chaque année fortement mobilisé sur la détection, l’
 Sursaud regroupant le recours aux urgences hospitalières, libérales et suivi de la mortalité, rapprochement des deux réseaux de suivi de l’épidémie saisonnière de grippe, création de nouveaux centres nationaux de référence (CNR) en particulier le CNR sur le papilloma virus, renforcement important des registres du cancer, développement de la surveillance des arboviroses (notamment chikungunya et dengue) tant outre-mer autant qu’en métropole, dans les zones de présence du vecteur. Il a engagé la modernisation de ses systèmes de surveillance, en particulier ceux des maladies à déclaration obligatoire et des infections nosocomiales.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 228 Veille et sécurité sanitaires 61 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1947,7 +1893,6 @@ Information et formation
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Veille et sécurité sanitaires Programme n° 228 ANALYSE DES COÛTS PLR 2008 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1995,7 +1940,6 @@ Le présent programme bénéficie de la ventilation des crédits du programme �
 - des crédits de personnel et de fonctionnement courant indivis des services centraux et déconcentrés destinés aux actions de modernisation de l’administration sanitaire et sociale, frais de gestion et d’organisation des concours liés à l’activité du programme, frais de contentieux, loyers, exploitation et entretien du patrimoine immobilier, formation, action sociale ainsi que les remboursement de mises à disposition en provenance de l’action « Soutien de l’administration sanitaire et sociale ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 228 Veille et sécurité sanitaires 63 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2024,7 +1968,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Veille et sécurité sanitaires Programme n° 228 ANALYSE DES COÛTS PLR 2008 -->
 
 Ventilation des coûts de pilotage, de soutien et/ou de polyvalence
 
@@ -2069,7 +2012,6 @@ Le programme « Conduite et soutien des politiques sanitaires et sociales » dé
 # PROGRAMME 206
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 67 -->
 
 ### PROGRAMME 206
 
@@ -2088,7 +2030,6 @@ Le programme « Conduite et soutien des politiques sanitaires et sociales » dé
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2101,7 +2042,6 @@ Le programme « Conduite et soutien des politiques sanitaires et sociales » dé
 L’action des services programmée en 2007 et mise œuvre en 2008 a été marquée par deux grands types de perturbations. Il s’agit, en premier lieu, de la fièvre catarrhale ovine (FCO) dont la propagation d’une part à l’autre du territoire métropolitain a mobilisé fortement les services tant sur le terrain qu’en administration centrale. Il s’agit, en second lieu, du travail d’intégration, en cours d’année 2008, des orientations de politique générale telle que la revue générale des politiques publiques ou la mise en œuvre des décisions du Grenelle de l’environnement. La direction générale de l’alimentation s’est réorganisée et a intégré à mi-année des missions nouvelles relatives à la qualité de l’alimentation, à la santé des coquillages, à la sélection végétale, à la santé des forêts et au service public de l’équarrissage. De même, les services se sont mobilisés pour concevoir et mettre en place la nouvelle architecture régionale des services déconcentrés. Pour autant, dans ce contexte difficile, les objectifs ont globalement été tenus même si les résultats de certains indicateurs ont souffert de ces facteurs déstructurants. Nul doute que l’implication forte des agents du programme 206, très attachés à la bonne exécution de leurs missions, est pour une part substantielle dans ces résultats. Mais ces derniers doivent également à la clarté de la définition des objectifs. Le plan stratégique de la DGAL (2007-2009), dont la mise en œuvre s’est poursuivie, et les dialogues de gestion menés avec les futurs responsables des budgets opérationnels de programme (BOP), permettent aux agents qui concourent à la sécurité et à la qualité sanitaires de l’alimentation d’identifier les objectifs prioritaires. La nouvelle organisation de la DGAL, intégrant une mission des urgences sanitaires, constitue une adaptation particulière à la gestion des crises sanitaires telle qu’un audit interne l’avait suggérée en 2007. De même, les audits internes menés en 2008 sur les contrôles à destination et la délivrance du passeport phytosanitaire européen (PPE) permettront, par leurs conclusions, d’améliorer l’analyse du fonctionnement des services et d’envisager des pistes de progrès. La mise en place d’un outil de gestion des ordres de service s’est poursuivie. Cet outil sera opérationnel en 2009. Il permettra à l’administration centrale d’évaluer l’impact en termes d’effectifs des instructions données aux services déconcentrés, qui pourront ainsi mieux suivre leur programmation et mieux gérer les priorités en situation de crise. La réalisation des actions du programme 206 mobilise, en effet, dans les services déconcentrés près de cinq mille personnes (4 536 ETP) qui assurent le contrôle de plus de 400 000 établissements où sont manipulées des denrées alimentaires et de plus de 500 000 exploitation agricoles.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 69 -->
 
 <!-- tableau id=p069-t154 pages=69 -->
 | RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
@@ -2126,7 +2066,6 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2157,7 +2096,6 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 71 -->
 
 <!-- tableau id=p071-t254 pages=71 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -2184,7 +2122,6 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2211,7 +2148,6 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 73 -->
 
 <!-- tableau id=p073-t254 pages=73 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -2236,7 +2172,6 @@ L’action des services programmée en 2007 et mise œuvre en 2008 a été marqu
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2257,7 +2192,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 75 -->
 
 <!-- tableau id=p075-t236 pages=75 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2298,7 +2232,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2384,7 +2317,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 77 -->
 
 <!-- tableau id=p077-t625 pages=77 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2403,7 +2335,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2436,7 +2367,6 @@ Action n°05 (4,48%)
 Action n°06 (43,54%)
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 79 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2455,7 +2385,6 @@ ACTION n° 05 : Elimination des farines et des coproduits animaux
 ACTION n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2478,7 +2407,6 @@ Les non conformités recensées sont très diverses : conformité du local de st
 Le taux de non-conformité des contrôles à l'utilisation des produits phytosanitaires permet de mesurer le respect de la réglementation fixant les critères d'utilisation de ces produits qui sont déterminantes pour s'assurer que les conditions de production des végétaux respectent tant la santé publique que la protection de l'environnement. Les effets dissuasifs du contrôle initié en 2004 ont commencé à avoir une conséquence sur la baisse des non-conformités à partir de 2006. Les efforts de pédagogie déployés par les services de contrôle associés à une forte prise de conscience par les agriculteurs des enjeux du respect des modes d’utilisation ont permis la réduction progressive des non conformités. Cependant l’analyse de risque mise en place a eu un plein effet à partir de 2008, année qui fait état d’une augmentation des non-conformités et non de la régression anticipée. L’interdiction de certaines substances actives, actée dans le cadre du plan ECOPHYTO 2018, pourra conduire temporairement à une nouvelle augmentation des non-conformités en 2009 liée au temps nécessaire d’adaptation des utilisateurs à ces retraits. La cible 2010 sera difficile à atteindre dans ce contexte.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 81 -->
 
 ### OBJECTIF n° 2 : Améliorer et préserver l’état sanitaire du cheptel dans l’intérêt de la santé publique tout en maîtrisant les dépenses publiques dans les filières animales
 
@@ -2526,7 +2454,6 @@ Commentaires techniques
 Les régions d’outre-mer ne sont pas comptabilisées dans cet indicateur en raison de leur petite taille et de leur spécificité sanitaire.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2545,7 +2472,6 @@ La réduction de l’incidence de l’ESB se confirme depuis 2005 mais reste d�
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 83 -->
 
 Commentaires techniques
 
@@ -2570,7 +2496,6 @@ La réduction des facteurs de risques des maladies transmises par les aliments i
 [^62]: 62 foyers ont été détectés en 2008 sur 3079 troupeaux de poules pondeuses répertoriées contre 80 détections en 2007 sur 2960 troupeaux de poules pondeuses répertoriées. ANALYSE DES RÉSULTATS
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 5.1 : Taux de services déconcentrés de la Direction générale de l’alimentation (DGAL) ayant été soumis à une évaluation favorable (EN17020)
 
@@ -2589,7 +2514,6 @@ Cet indicateur concerne 126 services déconcentrés (96 directions départementa
 La démarche qualité s’appuie sur une norme centrée sur le métier de l’inspection et sur la compétence de ses acteurs (ISO/CEI 17020). Elle s’organise au travers du projet d’accréditation simultanée de tous les sites qui participent au processus d’inspection, dont le démarrage est programmé en fin d’année 2009. 92,8% des sites ont été audités à blanc au 31 décembre 2008 (117 sites sur 126). 100 % des sites seront audités fin 2009. La consolidation en 2006 du réseau assurant l’appui à la mise en place de la démarche dans les services déconcentrés  a permis d’obtenir des résultats encourageants en 2007, distingués par le second prix des « Trophées de la qualité » et par un diplôme du concours européen d’excellence dans le secteur public (EPSA) qui ont récompensé les efforts collectifs entrepris pour rationaliser l’acte d’inspection. En 2008, l’effort a porté sur la normalisation des instructions adressées aux services déconcentrés et l’évaluation des moyens à consacrer à leur exécution, la mise en place de méthodes nationales d’inspection, le dispositif de gestion des dysfonctionnements et la gestion des compétences techniques des inspecteurs. La normalisation de l’inspection a permis la mise en place d’un indicateur d’efficience de l’inspection dans le PAP 2009.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 85 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2634,7 +2558,6 @@ La démarche qualité s’appuie sur une norme centrée sur le métier de l’in
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p086-t113 pages=86 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -2684,7 +2607,6 @@ En 2008, les recrutements du programme 206 concernent essentiellement les agents
 Aux ETP-T présents dans les services et rémunérés en titre 2 en 2008, ont été ajoutés les 13,8 ETP-T d’agents mis à disposition par la collectivité départementale de Mayotte car ils ne peuvent pour l'instant intégrer la fonction publique d'Etat (problèmes statutaires). Ce processus d'intégration est lié à la départementalisation de Mayotte. Pour des raisons techniques le remboursement de ces personnels en MAD est fait à partir du programme support du MAP (programme 215). Ces 13,8 ETP-T ont vocation dans les années à venir à intégrer la consommation standard du titre 2. Ils étaient déjà présents dans les services en 2007 et auraient dû être présentés dans le RAP de 2007. Pour pouvoir comparer la consommation 2007 et 2008, il est donc nécessaire de rajouter ces 14 ETP-T à l'exécution 2007, soit 4 988 + 14 = 5 002 ETP-T.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 87 -->
 
 L'évolution des effectifs entre 2007 et 2008 à périmètre constant 2008 est donc : 4 818 – 5 002 = – 184
 
@@ -2727,7 +2649,6 @@ L'écart à la LFI 2008 correspond à une sous –consommation des personnels pe
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### MESURES GÉNÉRALES
 
@@ -2772,7 +2693,6 @@ Les crédits consommés au titre des prestations sociales ont représenté 2,05 
 Le programme est doté en LFI 2008 de 243 113 475 € d’AE et de 299 393 475 € de CP. Depuis 2006, il voit ses crédits votés en LFI légèrement augmenter en CP et se réduire en AE. Le fonctionnement représente 57 % des autorisations d’engagement, l’intervention 40 % et l’investissement 3 %. Le programme sert principalement à financer l’activité des directions départementales des services vétérinaires (DDSV). L’action 2 « Lutte contre les maladies animales et protection des animaux » concentre plus de la moitié des crédits.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 89 -->
 
 Les dépenses hors personnel du programme 206 constatées en 2008 s’élèvent à 356 169 318 € en AE et 392 743 535 € en CP. Ces dépenses incluent – 2 887 402 € en AE de retraits d’engagements sur AE antérieures à 2008 qui diminuent la consommation réelle des AE de 2008. La consommation des AE et des CP 2008 réalisée s’élève donc réellement à 359 056 720 € en AE et 392 743 535 € en CP. Ce montant est supérieur aux prévisions de la LFI 2008 hors prévision de fonds de concours, soit 243 113 475 € en AE et 299 393 475 € en CP. Cet écart de + 115 943 245 € en AE et + 4 643 692 € en CP est d’abord lié à des évolutions de la dotation du programme en cours de gestion (+ 161 413 582 € en AE et + 145 370 610 € en CP) à la suite des mouvements suivants :
 
@@ -2789,7 +2709,6 @@ Les dépenses hors personnel du programme 206 constatées en 2008 s’élèvent 
 [^1]: 1 Le programme 206 est le plus concerné par les fonds de concours parmi ceux du ministère de l’agriculture et de la pêche. Avec 52,7 M€ d’AE et 48,4 M€ de CP, il représente 81,7 % des AE 80,3 % des CP reçus par le ministère par voie de fonds de concours en 2008. La plus grande partie est constituée de fonds de concours tardifs d’origine communautaire, automatiquement reportés sur l’exercice suivant.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p090-t170 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2820,7 +2739,6 @@ Les dépenses hors personnel du programme 206 constatées en 2008 s’élèvent 
 Précision technique : Le solde des restes à payer fin 2007 (case (1)) a été mis à jour sur la base des données figurant dans les applications informatiques. Le calcul des CP consommés en 2008 sur engagements antérieurs à 2008 a été effectué comme suit : Action 1, 2 et 3 du programme : 25,79 M€ Ce différentiel correspond tant au déficit structurel relatif aux retards de paiement des analyses effectuées auprès des laboratoires (notamment dans le cadre de la réalisation des tests concernant les ESST) qu’à l’indemnisation des foyers au titre des maladies animales et de la production des végétaux. Action 5 du programme : 54,65 M€ Les charges à payer comptabilisées au 31 décembre 2008 pour 54 653 799 € représentent le montant des factures à payer reçues ou non à l’office de l’élevage mais dont le fait générateur est rattachable à l’exercice 2008. La totalité des charges à payer de l’action 5 concerne le service public de l’équarrissage.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 91 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2855,7 +2773,6 @@ Aux termes de la Convention Internationale pour la Protection des végétaux (CI
 - au financement du plan chlordécone visant à surveiller et contrôler la conformité aux nouvelles normes des denrées mises sur le marché et consommées en Martinique et en Guadeloupe pour garantir que les consommateurs ne sont pas exposés à des produits contaminés tout en s'assurant de l'efficacité des mesures de gestion adoptées (147 000 € au titre des analyses phytosanitaires et 35 000 € pour les équipements).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Au niveau central, les actions menées par la DGAL (1 480 928 € en AE et 961 351 € en CP) recouvrent principalement :
 
@@ -2874,7 +2791,6 @@ En autorisation d’engagement, l’exécution 2008 apparaît en phase avec la L
 - l’analyse de résidus de produits phytopharmaceutiques dans le cadre du plan de surveillance CRUISER de la DGAL. Ces analyses font suite à l’autorisation en 2008 par le Gouvernement, dans le cadre de la procédure de la reconnaissance mutuelle, de la mise sur le marché d'une préparation phytopharmaceutique à base de thiametoxam, dénommée Cruiser, pour le traitement de semences de maïs. Le thiametoxam est une substance active inscrite à l'annexe I de la directive 91/414/CE au terme d'une procédure rigoureuse d'évaluation communautaire de sa dangerosité et des risques qu'elle est susceptible de présenter. Cette décision, qui a été prise à la suite d'une consultation interministérielle, repose sur les conclusions de l'évaluation des risques par l'Agence française de sécurité sanitaire des aliments (AFSSA). L'AFSSA a donné un avis favorable pour le Cruiser sur la base des résultats des études scientifiques des risques présentés par cette préparation et, en particulier, ses effets potentiels sur les abeilles.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 93 -->
 
 Elle a, toutefois, préconisé la mise en œuvre de mesures particulières de gestion des risques, qui ont été reprises dans la décision d'autorisation du Gouvernement. Ainsi, la décision d'autorisation, qui n'est valable que pour la seule campagne de culture 2008, impose l'obligation d'opérer les semis avant le 15 mai 2008 et restreint l'autorisation aux cultures de maïs pour l'ensilage et la production de grains et de semences de maïs (370 013 € en AE, 55 502 € en CP) - l’analyse de résidus de produits phytopharmaceutiques dans le cadre des plans de contrôle de la DGAL : Le programme de contrôle des intrants s’inscrit dans le cadre des priorités définies par le MAP et contribue à la mise en oeuvre des objectifs posés par la réforme de la politique agricole commune tendant à conditionner le maintien des aides agricoles au respect de la réglementation relative à l’utilisation des produits phytopharmaceutiques (233 583 € en AE et 167 429 € en CP correspondants environ à 980 analyses monorésidu ou multirésidus) - l’anayse de résidus de produits phytopharmaceutiques dans le cadre du plan de surveillance « résidus carottes » (86 160 € en AE, 12 924 € en CP) - la réalisation d’analyses par les laboratoires de la DGCCRF visant à la détection et à la quantification des résidus de pesticides dans le cadre des contrôles officiels de la DGAL. (129 858 € en AE=CP) - la coordination d’un travail national préliminaire nécessaire à l’identification des modalités d’harmonisation des procédures de mises sur le marché des intrants fertilisants au niveau européen (70 000 € en AE, 95 000 € en CP) - des études préliminaires de recherche et développement pour l’identification de tests capables d’estimer les risques génotoxiques représentés par l’utilisation de matières fertilisantes (30 000 € en AE=CP), - des analyses de mycotoxines (18 780 € en CP) Les autres dépenses couvrent :
 
@@ -2893,7 +2809,6 @@ Elle a, toutefois, préconisé la mise en œuvre de mesures particulières de ge
 L’écart entre l’exécution et la prévision en dépenses de fonctionnement sur la ligne relative à la promotion des modes respectueux de l’environnement s’explique principalement par des dépenses non budgétées liées aux analyses de mycotoxines dans des échantillons de céréales et aux études menées sur traitements aériens contre la cercosporiose de la banane.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 L’expérimentation de bonnes pratiques agricoles et d’itinéraires techniques induisant des modes de production plus respectueux de la santé et de l’environnement est réalisée chez des agriculteurs volontaires. Celle-ci consiste en la mise en place d’essais de mise au point de méthodes de lutte ayant pour objectifs :
 
@@ -2913,7 +2828,6 @@ L’expérimentation de bonnes pratiques agricoles et d’itinéraires technique
 La sur-exécution en dépenses d’investissement est concentrée sur la construction du laboratoire national de la protection des végétaux (LNPV). Elle s’explique, en autorisation d’engagement, par l’exécution des marchés liés à la réhabilitation des stations du laboratoire national de la protection des végétaux et correspond au rattachement en AE préalable de la participation du FEDER et des collectivités territoriales.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 95 -->
 
 La réforme du laboratoire national de la protection des végétaux a suivi son cours en 2008 selon les prévisions. L’organisation interne du laboratoire a été revue en fonction des axes prioritaires définis par le ministère de l’agriculture et de la pêche ; elle s’appuie désormais sur 4 pôles structurants qui couvrent les thématiques suivantes :
 
@@ -2942,7 +2856,6 @@ Le montant en AE (395 000 €) inscrit en tant que transfert aux autres collecti
 En 2008, des moyens importants ont été mobilisés sur la gestion de foyers en raison de l’apparition et de la dissémination du virus de la sharka (affectant principalement les arbres fruitiers de type prunus) et de la chrysomèle des racines du maïs.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Le tableau ci-dessous indique les montants délégués de façon spécifique à la demande des services de la protection des végétaux, en sus du montant programmé de leur budget opérationnel de programme. En effet, au moment où est construit la programmation budgétaire initiale, il est impossible de prévoir où peuvent apparaître les foyers de maladie réglementée. Une réserve nationale est donc constituée afin de faire face à ces dépenses.
 
@@ -2962,7 +2875,6 @@ Le tableau ci-dessous indique les montants délégués de façon spécifique à 
 Le montant des préjudices indemnisés par la DGAl au titre de la sharka au cours de l’exercice est de 3 244 336 € en AE=CP. Il témoigne de l’effort particulier de l’Etat, initié en 2007 et devant se poursuivre jusqu’en 2009, afin d’encourager très fortement la prospection systématique, gage d’une détection précoce, et des arrachages immédiats, ainsi que d’un engagement supplémentaire sur le département de la Drôme afin de permettre d’enrayer le développement de la maladie. La sharka est une grave maladie virale qui affecte principalement les vergers de pêchers, abricotiers, et pruniers des régions Languedoc-Roussillon, Rhône-Alpes et Provence-Alpes-Côte d’Azur. En raison de l’importance des risques encourus par les cultures (la maladie est inguérissable et induit des défauts d’aspect qui empêchent toute commercialisation), tout arbre isolé contaminé doit être détruit et toute parcelle infestée à plus de 10 % doit être arrachée Il est à noter que le dispositif s’inscrit dans le cadre du « plan Devos » initié en 2007 et qui a vocation à se clôturer en 2009. Le montant des dépenses réalisées en 2008 est lié d’une part au financement de la prospection via les FREDON (cf. supra) et d’autre part à l’indemnisation des arboriculteurs touchés par cette maladie. Concernant la chrysomèle des racines du maïs, l’exécution enregistrée pour ce poste de dépense est de 346 210 € en AE=CP. Le budget dévolu à la chrysomèle résulte de la nécessité de mener, en accord avec la réglementation communautaire, une politique de lutte rapide et collective pour une filière majeure de l’agriculture. L’année 2008 a également été marquée par la confirmation de la contamination de plants de tomates par la bactérie Ralstonia solanacearum (196 212 € en AE=CP) et par la propagation du virus de la mosaïque du pépino en Île-de-France (100 000 € en AE=CP). Enfin, les indemnisations ont porté sur des foyers ponctuels d’organismes très dangereux et encore absents du territoire ou sur des situations de contamination inhabituelles. Les dossiers sont relatifs au chancre coloré du platane en compostage (20 000 € en AE=CP), au Fusarium circinatum en pépinière de Pinus et Douglas (20 430 € en AE=CP), à la Meloïdogyne fallax et chitwoodi notamment sur scorsonères et pommes de terre (230 000 € en AE=CP). A noter également que le coût lié à l’apparition de la mouche du brou dans les vergers de noix dans le couloir rhodanien fin 2008 a été reporté sur l’exercice 2009. Pour mémoire, l’arrêté du 31 juillet 2008 fixant les modalités d’agrément des organismes gestionnaires des mécanismes de solidarité, d’indemnisation de la destruction ordonnée par l’Etat des végétaux, produits végétaux et autres objets et de participation de l’Etat aux frais de lutte contre les organismes nuisibles conformément à l’article L.251-9 du code rural, prévoit les modalités d'agrément des organismes gestionnaires des mécanismes de solidarité, les modalités d'indemnisation dans le cadre de la destruction de végétaux ou de produits végétaux et les modalités de participation de l'Etat aux frais nécessairement occasionnés par la lutte contre les organismes nuisibles. Les niveaux d’indemnisation et de participation de l’Etat pour une filière et un organisme donnés seront définis dans le cadre des arrêtés « filières », dont les projets ont été élaborés par les services de l’Etat dans la perspective d’une mise en œuvre en 2009 et d’une application dès le début de l’exercice 2010. Des discussions visant à accélérer la mise en place des mécanismes ont été menées à l’initiative de l’Etat, notamment dans les filières des plants de pommes de terre, des légumes, de l’arboriculture fruitière et des grandes cultures (maïs principalement). S’agissant des autres dépenses, elles correspondent à des conventions passées, soit au niveau central, soit au niveau local, pour la réalisation de prestations d’études et d’essais, notamment au titre de l’homologation et de la mise sur le marché des intrants. Détection et surveillance des risques sanitaires et phytosanitaires : AE : 4 579 989 € - CP : 4 386 911 €
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 97 -->
 
 Les dépenses correspondent à des transferts, principalement aux FREDON. Les principaux postes de dépenses sont liés à la surveillance des organismes nuisibles, la biovigilance (dont OGM/réseau flore et pesticide), la réalisation de plans de surveillance des pesticides et autres contaminants, la lutte collective, le contrôle import/export et les frais de fonctionnement des laboratoires. En outre un plan de relance de l’agriculture corse (279 300 € en AE=CP) a été financé afin de structurer la Fédération Régionale des Groupements de Défense Sanitaire et de redynamiser l’agriculture corse. Ces résultats positifs sont fragiles et c’est pourquoi le Ministre de l’agriculture a annoncé le 25 août 2008 la poursuite du plan de relance par un plan de consolidation (2008-2010). Ces aides exceptionnelles sont indispensables au renforcement des structures sanitaires végétales et animales (voir infra), elles-mêmes nécessaires aux projets de développement de toutes les filières de l’île. Compte tenu des spécificités de l'agriculture et des conditions phytosanitaires dans les départements d'outre-mer (organismes nuisibles de quarantaine spécifiques), un montant de 100 000 € a été alloué aux FREDON de la Martinique et de la Guadeloupe ainsi qu’à l’association des riziculteurs de la Guyane à la suite à l’approbation du programme d’actions phytosanitaires soumis par les autorités française à la Commission européenne. Promotion des modes respectueux de l’environnement : AE : 674 588 € - CP : 692 530 €
 
@@ -2988,7 +2900,6 @@ Ces transferts aux autres collectivités correspondent à des prestations réali
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Le montant des dépenses porté en subvention pour charges de service public sera analysé dans la partie fonctionnement, le seul opérateur du programme 206, bénéficiaire à ce titre d’une subvention pour charges de service public, étant l’AFSSA. Par ailleurs, le montant en AE des dépenses liées au contrôle de l’alimentation animale et du médicament vétérinaire assimilé à de l’intervention (388 141 €) correspond à une erreur locale d’imputation et sera analysé dans la partie relative au fonctionnement courant. DEPENSES DE FONCTIONNEMENT COURANT : AE : 114 359 437 € - CP : 105 295 739 €
 
@@ -2999,7 +2910,6 @@ Les mesures de lutte contre les encéphalopathies spongiformes transmissibles (E
 Les mesures visent la surveillance et l’élimination des grandes maladies contagieuses (tuberculose et brucellose bovines, brucellose ovine et caprine, maladie d’Aujeszky des porcins, peste porcine classique chez les sangliers sauvages). L’éradication de ces maladies permet d’accéder au statut d’État officiellement indemne. Mais des programmes de surveillance d’autres maladies très contagieuses sont plus que jamais nécessaires pour prévenir leur apparition et leur propagation sur le territoire national. La lutte contre la fièvre catarrhale du mouton (FCO) La France est confrontée depuis 2006 à l’apparition de la FCO, maladie émergente entraînant une crise sanitaire d’envergure qui atteint les cheptels de ruminants (bovins, ovins, caprins). Le sérotype 8 est apparu au nord-est du territoire en 2006 en provenance des Pays-Bas, il touche aujourd’hui l’ensemble de la France métropolitaine. Le sérotype 1 est apparu dans les Pyrénées-Atlantiques en novembre 2007, en provenance de l’Espagne. Il touche aujourd’hui une vingtaine de départements. Pour 2008, 27 413 cas de sérotype 8 (BTV8) et 4 838 cas de sérotype 1 (BTV1) ont été recensés, dont 97 cas de BTV 1 et BTV 8 dans le même cheptel.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 99 -->
 
 Les premiers appels d'offre de lots vaccinaux passés dès octobre 2007 ont permis de mettre à disposition sur l’ensemble du territoire 50 millions de doses en 2008. Ces vaccins étant pour la plupart en cours de développement au moment de la commande, les livraisons ont été échelonnées entre le printemps et l’été 2008. Malgré les difficultés liées à ce « flux tendu », le plan massif de vaccination a permis la protection d’une forte proportion du cheptel français. La synthèse de la première campagne de vaccination est la suivante :
 
@@ -3020,7 +2930,6 @@ Une somme de 32,2 M€ a été payée en 2008 aux éleveurs propriétaires d’a
 1- L’Etat a participé à hauteur de 39,6 M€ à l’achat de vaccins et aux coûts de vaccination pour l’année 2008. 2- Par ailleurs, un plan Corse spécifique a fait l’objet d’un financement à hauteur de 0,7 M€ en AE=CP, la Corse étant touchée historiquement par plusieurs sérotypes de la fièvre catarrhale ovine et nécessitant la mise en œuvre d’un plan de prévention et de lutte spécifique.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 En gestion, le financement de la FCO a été assuré principalement par :
 
@@ -3060,7 +2969,6 @@ Les autres postes de dépenses par filières Les dépenses relatives au coût de
 - filière aquacole : Les dépenses concernent la réalisation de visites et d’analyses. Pour mémoire, 281 piscicultures bénéficient d’une qualification sanitaire communautaire au regard de deux maladies : septicémie hémorragique virale et nécrose hématopoïétique infectieuse en 2007. Le coût des actions sanitaires menées dans l’ensemble des fermes aquacoles (qualifiées ou non) est de l’ordre de 25 000 € (visites, frais d’analyses y compris indemnisation pour abattage) en 2007 et stable en 2008.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 101 -->
 
 - faune sauvage : La lutte concerne différentes maladies comme la tuberculose pour le gibier, la fièvre West-Nile pour les oiseaux sauvages et l’echinococcose et la rage pour les renards. Les cofinancements européens L’Union Européenne a participé en 2008 à l’éradication et la surveillance des maladies animales (hors ESST) à hauteur de 17 601 539 € dont :
 
@@ -3075,7 +2983,6 @@ Les autres postes de dépenses par filières Les dépenses relatives au coût de
 La maîtrise d’une épizootie se déclarant sur le territoire national nécessite une très grande réactivité, non seulement des directions départementales des services vétérinaires, mais également des éleveurs, des vétérinaires sanitaires au travers de la mise en œuvre d’un plan d’actions préétabli dénommé « plan d’urgence ». Pour garantir le maintien permanent de plans d’urgence opérationnels, il est indispensable d’assurer le renouvellement de certains matériels d’intervention et la sensibilisation des acteurs avec notamment des sessions de formation de vétérinaires relais. Les dépenses de maintien opérationnel transversal correspondent principalement au renouvellement et à la maintenance des équipements techniques d’intervention et à la formation à leur utilisation, aux opérations-tests de mise en œuvre de plans d’urgence et aux contrôles des pinces électriques et à des frais de stockage (camions électrocution). Afin de disposer de moyens d'éradication opérationnels en cas de découverte d’épizootie, un marché public a été conclu avec une société afin d’assurer en cas d’épizootie, l’euthanasie des oiseaux atteints ou contaminés. Ce marché comporte une veille 24h/24, 7j/7, 365j/an, des exercices et le cas échéant une intervention réelle. L’émergence de certaines épizooties (influenza aviaire ou fièvre aphteuse) suppose également la mise en place de visites obligatoires dans les élevages Au plan national, un réseau de laboratoires de diagnostic est capable d’analyser rapidement un grand nombre de prélèvements. Des conventions relatives à la mise en place d'une astreinte (24h/24h et 7j/7j) en cas d'épizootie liée à l'influenza aviaire sont conclues avec des laboratoires départementaux. Le réseau comprend 12 laboratoires départementaux agréés pour les analyses virologiques par méthode rapide (contre 6 en 2006), 2 d’entre eux peuvent réaliser des recherches d’isolement du virus influenza et 8 laboratoires répartis sur le territoire sont susceptibles de réaliser des recherches sérologiques. L’ensemble de ce réseau est supervisé par le laboratoire national de référence de l’AFSSA situé à Ploufragan (Côtes d’Armor). La sensibilisation des acteurs concourt également au maintien opérationnel des plans d’urgence avec notamment des sessions de formation de vétérinaires référents. Cette formation, rendue obligatoire et rémunérée par l’Etat, doit permettre aux vétérinaires sanitaires de maintenir et de développer leurs compétences pour les interventions menées dans le cadre de certaines missions du mandat sanitaire, et en particulier des missions relatives aux plans d’urgence. A noter qu’en 2008, un DVD relatif à la "réalisation d'un rotoluve" a été financé et distribué dans les services vétérinaires. Les produits constatés sur cette ligne correspondent à des fonds de concours (180 139 € en AE=CP) au titre de la décision C(2008) 6568 du 6/11/2008 pour le financement d’un programme d’étude relative à l’influenza aviaire chez les volailles et les oiseaux sauvages. Identification des animaux : AE = 1 076 140 €  CP = 191 710 €
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Le dispositif d’identification des bovins est harmonisé au plan européen depuis 1997. De nouveaux dispositifs d’identification sont en cours de mise en place pour les espèces porcine, ovine, caprine et avicole. Ces travaux sont menés dans le cadre d’une étroite coopération avec  les organisations professionnelles et les instituts techniques, soit pour la mise en œuvre de mesures de terrain, soit pour l’évaluation des mesures de gestion. Le différentiel entre AE et CP correspond à l’engagement d’une convention avec l’Institut de l’Élevage sur ce titre de dépense, le paiement étant considéré comme un transfert. Par ailleurs, la relative sous-exécution sur ce poste de dépense par rapport à la LFI s’explique par le report de la mise en œuvre de la base de données ovine et caprine et de la base de données relative aux volailles à 2009. Protection des animaux de rente et des animaux de compagnie : AE = 188 564 € et CP = 190 914€
 
@@ -3084,7 +2991,6 @@ Les conditions d’élevage des animaux font de plus en plus l’objet de règle
 - des enquêtes sur l'évolution du nombre d'accidents et les abandons impliquant des chiens sur la voie publique, - des travaux sur la réduction de la douleur due à la castration des porcs par un traitement antalgique, - des études (bien-être animal et caractéristiques des viandes ; méthodes d'étourdissement avant l'abattage des canards et oies gavés ; mise en œuvre du système d'évaluation des connaissances pour l'évaluation du certificat de capacité…),
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 103 -->
 
 <!-- tableau id=p103-t117 pages=103 -->
 |  | Prévision CP 2008 | Réalisation CP 2008 |
@@ -3136,7 +3042,6 @@ Ces dépenses intègrent notamment l’achat de matériel pour l’équipement e
 S’agissant de la lutte contre les ESST, il était prévu en LFI 7 368 191 € en AE et 6 754 175 € en CP pour le paiement des indemnisations aux éleveurs réalisé en compensation des abattages des bovins à risque (notamment ceux de la cohorte) lorsqu’un cas d’ESB est découvert ou lors d’abattages d’animaux à risque (génétiquement sensibles pour les ovins et tout le troupeau pour les caprins) lorsqu’un cas de tremblante est découvert.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 L’exécution 2008 apparaît globalement en phase avec ces prévisions avec, s'agissant du nombre d'animaux : 8 cas d’ESB confirmés dont :
 
@@ -3165,7 +3070,6 @@ Les postes de dépenses correspondent à l’indemnisation des éleveurs dans le
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 105 -->
 
 <!-- tableau id=p105-t130 pages=105 -->
 - **Titre** : Pour mémoire, le nombre de foyers enregistré pour les principales maladies animales est le suivant pour 2008 :
@@ -3203,7 +3107,6 @@ Le transfert aux collectivités concerne principalement le versement de subventi
 Cette dépense correspond à des erreurs d’imputation des dossiers. De manière globale, l’exécution de l’action 2 du programme 206 a été fortement perturbée par la crise de la fièvre catarrhale ovine. Le programme a tenté d’y répondre dans un premier temps par tous les moyens d’action interne : une reprogrammation de 22,4 M€ AE et 3,4 M€ CP réalisée en février puis le dégel de la réserve de précaution pour 14,15 M€ en AE et 21,93 M€ en CP en juillet. Une partie de la subvention de l’Agence française de sécurité sanitaire de l’alimentation (AFSSA) a également été utilisée au cours du dernier trimestre, avec un prélèvement temporaire de 8,6 M€ d’AE et de CP sur le dernier quart à verser de la subvention de l’AFSSA afin d’approvisionner en continu les DDSV. Le décret d’avance d’octobre 2008 ouvrant des crédits pour la lutte contre la FCO a permis de reconstituer la subvention de l’établissement. Cette opération n’a pas eu de conséquence négative sur le fonctionnement de l’AFSSA.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p106-t160 pages=106 -->
 - **Titre** : ACTION n° 03 : Prévention et gestion des risques sanitaires liés aux denrées alimentaires
@@ -3246,7 +3149,6 @@ Ces établissements, en amont des chaînes alimentaires, bénéficient d’une i
 - trichines : analyses parasitologiques en abattoir (trichines) et enquête prévalence trichine : 2 562 795 € ; Cette augmentation par rapport aux années précédentes résulte de la mise en œuvre du règlement (CE) n° 2075/2005 qui demande une recherche de larves sur un plus grand nombre d’animaux en particulier les porcs reproducteurs et tous les porcs plain air ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 107 -->
 
 - autres frais d'analyses : analyses microbiologiques en abattoir destinés à contrôler la salubrité des carcasses + analyses salmonelles spécifiques lors d’abattages sanitaires de troupeaux de volailles (24 000 analyses) : 436 705 € ;
 
@@ -3279,7 +3181,6 @@ Les animaux vivants et les produits d'origine animale importés doivent être ob
 D’après l’Institut national de veille sanitaire, les salmonelles sont à l’origine de plus de 40 000 cas annuels de toxi-infections alimentaires en France, les œufs contaminés étant à l’origine de 60 % d’entre elles. Dès lors, la prophylaxie sanitaire des salmonelles dans les élevages avicoles par dépistage et élimination des troupeaux infectés constitue une priorité s’inscrivant parfaitement dans les objectifs du règlement communautaire « zoonoses » qui prévoit une généralisation et une extension progressive de ces mesures. Les dépenses de fonctionnement couvrent des frais d’analyses de dépistage et de confirmation des foyers de salmonelles ainsi que des conventions de partenariat avec des organismes assurant un appui pour la définition et le suivi des programmes de lutte. Les programmes de lutte contre les salmonelloses aviaires dans les filières de production de poulet et d’œufs de consommation mis en place en France ont montré leur efficacité pour la protection du consommateur. Le statut du cheptel français de poules pondeuses est désormais satisfaisant vis-à-vis de Salmonella Enteritidis, première cause de toxi-infection alimentaire identifiée. Toutefois, des efforts doivent encore être accomplis pour assainir la filière. La réglementation européenne poursuit en 2008 le renforcement de la surveillance initié en 2007 afin de couvrir de nouveaux sérotypes d’importance pour la santé publique. Un dispositif d’accompagnement financier existe depuis 1991 ; il est réservé aux exploitants s’engageant à respecter les bonnes pratiques d’hygiène définies dans une charte sanitaire.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p108-t285 pages=108 -->
 | Prévision 2008 | AE | CP |
@@ -3300,7 +3201,6 @@ Les dépenses de fonctionnement réalisées en 2008 (en CP) couvrent :
 Outre l’inspection sanitaire, les denrées alimentaires font l’objet de plans annuels de surveillance et de contrôle de la présence éventuelle de contaminants biologiques, chimiques et physiques (phycotoxines marines, dioxines, radionucléides …). Ces plans correspondent, pour la plupart, à des obligations communautaires portant sur les denrées telles que les produits de la pêche ou les coquillages et sur les agents zoonotiques susceptibles d’être transmis par voie alimentaire. Cette surveillance est par ailleurs exigée pour garantir la qualité des produits français exportés vers les pays tiers ou échangés au sein de l’Union européenne. En outre, les autorités françaises mettent en œuvre des programmes d’investigation spécifiques pour des pathogènes sensibles et/ou émergents. La prévention des contaminations des aliments passe essentiellement par l’application de règles d’hygiène strictes dans les entreprises agroalimentaires, la lutte contre les agents pathogènes en amont des entreprises et la surveillance des contaminants de l’environnement. L’actualité récente a été marquée par plusieurs alertes liées à la présence de phycotoxines ou de virus dans les coquillages (Bassin d’Arcachon), à la détection de chlordécone aux Antilles ou à celle de dioxines ou polychlorobiphényles (PCB) dans différentes catégories d’aliments (poissons du Rhône, de la Somme ou de la Seine, lait en Loire-Atlantique). Ce type d’alerte implique la mise en œuvre d’analyses de laboratoire particulièrement coûteuses (800 €/échantillon pour la recherche de dioxines et PCB, par exemple). La contamination des poissons par les PCB a été mise en évidence depuis 2005 par les plans de surveillance mis en place par la DGAL. Vu l'ampleur constatée de la pollution en eau douce notamment sur le Rhône, des actions coordonnées entre les ministères concernés ont vu le jour en 2007 et se sont poursuivies par le plan national d'action sur les PCB lancé en 2008 sous le pilotage du MEEDDAT. En 2008, 530 alertes relatives à des denrées animales ou d’origine animale entraînant des mesures sur les produits ou sur l’établissement de production ont été traitées. 1 095 foyers de toxi-infections alimentaires ont été recensés.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 109 -->
 
 Malgré les efforts de prévention, des non conformités se traduisant par des alertes sanitaires nécessitent parfois la mise en œuvre d’analyses en complément de celles réalisées par les opérateurs. Il est possible de répartir les dépenses prévisibles selon que les alertes sont de faible ampleur (cas isolés ou groupés de toxi-infections alimentaires) ou de grande ampleur (alertes communautaires de contamination terrestre ou maritime par des dioxines ou par des phycotoxines par exemple).
 
@@ -3324,7 +3224,6 @@ La répartition des dépenses pour 2008 (CP) se décompose comme suit :
 - une étude de l'impact sur les cultures irriguées de la contamination par les PCB. Afin de pouvoir statuer sur la conformité ou la non-conformité des différentes espèces de poissons pêchées et adapter les mesures de gestion, des plans d’échantillonnage complémentaire dans les milieux aquatiques ont été conduits en 2008 sur le linéaire du Rhône (depuis le barrage de Sault-Brénaz jusqu’à son embouchure) et sur le lac du Bourget. Le coût 2008 des actions qui entrent directement dans le périmètre de compétences du MAP est de 0,65 M€ (0,62 M€ pour les plans de surveillance et de contrôle DGAL et 0,03 pour l’étude végétaux). A cela, il convient d'ajouter 0,381 M€ au titre d'actions qui ne relèvent pas directement des champs de compétence du MAP (0,308 M€ pour le plan national d’échantillonnage en milieux aquatiques et 0,073 M€ pour les plans d’échantillonnage complémentaire). En effet, la mise en œuvre du plan national d'échantillonnage en milieux aquatiques est financée à hauteur de 35 % par le MAP (50 % MEEDDAT et 15 % MSJSVA), les deux plans d'échantillonnage complémentaire validés en 2008 l'étant à parts égales par les trois ministères.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p110-t150 pages=110 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3359,7 +3258,6 @@ En 2007, 4 M€ ont été ainsi versés aux éleveurs pour l’indemnisation de 
 - les barèmes d’indemnisation ont été revus afin de prendre en compte l’augmentation du coût des matières premières.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 111 -->
 
 Entre la prévision 2008 et l'exécution 2008, l'action relative à la prévention des risques sanitaires liées aux denrées alimentaires est marquée par une forte sous-exécution de - 8,8 M€ et de - 10 M€ en CP. La variation s'explique par :
 
@@ -3394,7 +3292,6 @@ L’évaluation des risques liés aux organismes génétiquement modifiés (OGM)
 Aux niveaux communautaire et national, les OGM sont encadrés par un dispositif réglementaire qui subordonne toute dissémination dans l’environnement à une autorisation préalable. La commission du génie bio-moléculaire chargée d’évaluer les risques pour la santé et l’environnement liés à cette dissémination doit être systématiquement consultée avant toute décision d’autorisation d’essai ou de mise sur le marché. Son secrétariat est assuré par le MAP, assisté par le ministère en charge de l’environnement. A ce titre, le MAP a signé une convention avec la société française de génétique humaine (SFGH) : 30 000 € en AE, 11 760 € en CP.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Réseau national de contamination des poissons dan le cadre du plan national sur les PCB :
 
@@ -3411,7 +3308,6 @@ Cet appui prend la forme d’actions diverses :
 - INRA/AFSSA : création d’un observatoire de la qualité de l’alimentation (450 000 € en AE, 225 000 € en CP) - INRA : coordination des programmes de recherche sur l’influenza aviaire chez les palmipèdes (2 M€ en AE = CP) - AFSSA : coordination des programmes d'études et recherche sur la FCO (1 M€ en AE, 0,7 M€ CP) - ENVL : convention concernant les activités du laboratoire national de référence pour les Escherichia Coli et notamment les E coli producteurs de Shigatoxines dans l'aliment et l'environnement en France (110 000 € en AE, 33 000 € en CP) - Autres conventions (755 364 € en AE, 28 225 € en CP)
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 113 -->
 
 - Agence française de sécurité sanitaire de l’environnement et du travail (Évaluation des produits biocides accompagnant les autorisations de mise sur le marché) : L’AFSSET a la mission de coordonner au niveau national, l'évaluation des dangers, des risques et de l'efficacité des substances actives et des produits biocides dont les dossiers ont été soumis en France. Dans le cadre de cette coordination, l'AFSSET est amenée à formuler des avis sur la recevabilité des dossiers, sur les conditions d'utilisation définies dans l'autorisation de mise sur le marché : 200 000 € en AE = CP - Transfert du laboratoire de Rungis à l’AFSSA : Le laboratoire national vétérinaire de Rungis a été transféré en 2008 à l’AFSSA. A ce titre 0,5 M€ en AE et CP ont été versés à l’agence correspondant aux moyens de fonctionnement et la prise en charge des personnels (13 ETP en prévisionnel et 10,5 ETP à la clôture de l’exercice).
 
@@ -3424,7 +3320,6 @@ L’AFSSA évalue les risques sanitaires et nutritionnels que peuvent présenter
 L’AFSSA fournit l’expertise et l’appui scientifique et technique nécessaires à l’établissement des décisions de gestion. Elle exerce également une mission d’évaluation et de gestion des risques dans le domaine du médicament vétérinaire : délivrance et suspension des autorisations de mise sur le marché, inspection, contrôle et pharmacovigilance vétérinaire. Ces compétences sont exercées par l’ANMV placée en son sein. Elle mène enfin des programmes de recherche dans le domaine du génie vétérinaire et de la sécurité sanitaire des aliments. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Une avance de trésorerie a été faite en décembre 2007 à hauteur de 3 290 429€ en AE (Cf. infra) ; le montant de l’avance a été versé en 2007 ; elle a permis de couvrir une quote-part de la dotation en AE pour l’appui scientifique et technique. A noter que cette action a bénéficié d’un abondement de 1 869 000 € au titre de la compensation pour l'AFSSA de la hausse du taux de cotisation au CAS pensions entre 2007 et 2008 (passage de 39,5 % à 50 %).
 
@@ -3456,7 +3351,6 @@ Elles recouvrent des dépenses, principalement des conventions avec des organism
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 115 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3475,7 +3369,6 @@ Le périmètre du service public de l’équarrissage se limite depuis le 1er ja
 A la suite de la suspension de l’utilisation des farines animales dans l’alimentation des animaux à partir du 14 novembre 2000, il a fallu constituer des stocks dans l’attente de pouvoir les détruire. Ces stocks ont été constitués entre novembre 2000 et le 31 décembre 2003. 780 000 tonnes de farines animales ont ainsi été entreposées sur des sites répartis pour l’essentiel dans l’ouest de la France. Au 31 décembre 2008, dix sept sites ont été vidangés et les farines détruites. Il ne subsiste plus que cinq sites (524 000 tonnes de farines animales dites de « catégorie 1 », c'est à dire susceptibles de contenir l'agent prion) dont le déstockage a commencé en décembre 2007 (sauf pour le site SMEG à Rogerville dont le déstockage n’a pu débuter qu’en juin 2008) : Somsois (51), deux sites à Rogerville (76), Châtillon sur Thouet (79) et Coulombiers (86). L'Etat a versé à l’Office de l'élevage, gestionnaire des opérations relatives aux farines animales, 26 790 000€ en AE et 33 390 200 € en CP. Les opérations de déstockage ont consommé près de 45 % des crédits de paiement (contre 35 % en 2007), traduisant l'accélération des opérations (près de 300 000 tonnes ont été détruites en 2008). La libération des sites entraîne également une diminution du coût des loyers. L'écart entre les prévisions de dépenses et l'exécution, en AE comme en CP, est le seul fait de la mise en réserve d’une partie des crédits inscrits en loi de finances initiale. En outre, la négociation favorable des derniers marchés de déstockage a permis de dégager une ressource de 3 M€ en AE=CP redéployés en cours de gestion vers le service public de l'équarrissage au sein budget de l’office de l’élevage.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p116-t147 pages=116 -->
 - **Titre** : ACTION n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation
@@ -3521,7 +3414,6 @@ Il convient de noter que le montant de consommation des AE imputées en subventi
 En 2008, les dépenses de fonctionnement courant des DDSV représentent 10 797 303 € d’AE et 10 068 039 € de CP. Ces dépenses concourent à la bonne réalisation de l’ensemble des missions dévolues aux directions des services vétérinaires. L’importance du poste de dépense « achat de carburant, péages, frais de stationnement » (1 407 372 € de crédits de paiements en 2008) atteste de la grande mobilité des agents. Afin de financer l’expérimentation « Organisation des services de l’Etat -OSE- » dans le département du Lot, 58 877 € ont été transférés sur le programme « Administration territoriale de l’Etat » de la mission « Administration générale et territoriale de l’Etat » (ministère de l’intérieur). Les crédits consacrés à la gestion immobilière des DDSV (AE = 4 611 536 € et CP = 4 450 414 €) concernent le paiement de loyers, de charges, de fluides et de tout autre dépense liée à l’occupation des sites sur le territoire. En outre, cette action a bénéficié d’un transfert d’un montant de 85 146 € en AE=CP au titre de l'intégration de certains bâtiments occupés par les DDSV dans le périmètre des loyers budgétaires. La ventilation des crédits est la suivante :
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 117 -->
 
 <!-- tableau id=p117-t195 pages=117 -->
 | Gestion immobilière | Exécution 2008 (CP) |
@@ -3557,7 +3449,6 @@ La différence entre autorisations d’engagement et crédits de paiement résul
 Les crédits de formation continue (807 367 € en AE et 770 990 € en CP) servent à financer les plans locaux de formation des DDSV. Ils contribuent au remboursement des frais de stage des agents (stages nationaux ou régionaux) et participent au financement d’actions organisées localement. Certaines actions « transversales » peuvent être organisées au bénéfice des agents de la DDAF et de la DDSV du même département. L’exécution 2008 s’inscrit à un niveau identique à celui de l’année 2007 à périmètre constant : l’augmentation est due aux transferts de dépenses auparavant exécutées au bénéfice des DDSV sur le programme 215.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p118-t113 pages=118 -->
 | Formation continue | CP 2008 |
@@ -3597,7 +3488,6 @@ Ces dépenses concernent plusieurs types de dépense :
 Des anomalies d’imputation expliquent les montants figurant dans le tableau ci-dessus. Les dépenses correspondantes auraient du être exécutées en titre 3. Leur justification a donc été analysée dans la partie « dépenses de fonctionnement », à l’exception des transferts aux autres collectivités correspondant à des actions nationales de communication (250ème anniversaire de l’Ecole nationale vétérinaire de Lyon et réalisation d’un livret sur le développement durable par une organisation professionnelle vétérinaire).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 119 -->
 
 ## OPÉRATEURS
 
@@ -3634,7 +3524,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLR 2008 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -3651,7 +3540,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 121 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3693,7 +3581,6 @@ En exécution 2008, le montant de la SCSP versée à partir du programme 206 cor
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p122-t131 pages=122 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3750,7 +3637,6 @@ L’Afssa a mis en place un dispositif de budgétisation par activité qui perme
 Les ETP inscrits pour 2008 en PLF 2009 au titre de l’opérateur AFSSA s’élèvent à 1.134 dont : 1.100 ETP sous plafond, correspondant aux agents rémunérés par l’Afssa sur subventions pour charge de service public et taxes affectées, ainsi qu’aux emplois sur conventions avec l’Etat ; 34 ETP hors plafond, correspondant à des emplois sur conventions avec l’Union européenne, les collectivités locales et des partenaires privés (interprofessions…) ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 123 -->
 
 auxquels s’ajoutent 38 autres emplois en fonction dans l’opérateur, correspondant pour l’essentiel à des mises à disposition des collectivités locales (conseil général des côtes d’Armor). ANALYSE DES RÉSULTATS
 
@@ -3761,7 +3647,6 @@ Compte financier 2008 : Le budget 2008 de l’Afssa a été construit dans le ca
 - 56,4 ETP hors plafond soit une sur-réalisation de 22,4 ETP, qui résulte du dynamisme de la politique conventionnelle de l’Afssa en 2008. La sous-consommation de 49 ETP sous plafond s’explique pour l’essentiel par un rythme de consommation plus équilibré au cours de l’année que celui qui était anticipé lors de la construction du plafond à l’été 2008. La consommation d’ETPT (inscrits au budget 2008 de l’Afssa) s’élève en effet à 1 071, pour un plafond d’ETPT inscrit au budget primitif pour 2008 de l’Afssa de 1 082, soit un taux de réalisation de 99% qui témoigne de l’adéquation des effectifs de l’Afssa à ses missions telles que définies dans le contrat d’objectif et de moyens 2007-2011.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2008 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3816,7 +3701,6 @@ PROTECTION DE L’ENVIRONNEMENT
 ET PREVENTION DES RISQUES
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 125 -->
 
 <!-- tableau id=p125-t168 pages=125 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3855,7 +3739,6 @@ Modalités de déversement
 L’action « Mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation » regroupe les crédits de personnel et de fonctionnement des directions départementales des services vétérinaires (DDSV), ainsi que les crédits de la direction générale de l'alimentation relatifs aux actions de communication. Ces moyens sont entièrement répartis entre les actions du programme et celles du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire (MEEDDAT). Le système d’information (SIGAL) permet de suivre la répartition de l’activité des personnels des DDSV.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3883,7 +3766,6 @@ Modalités de déversement
 Les déversements externes à destination du programme correspondent à la part des moyens des directions régionales et départementales de l’agriculture et de la forêt ainsi que de l’administration centrale et des moyens communs du ministère de l’agriculture et de la pêche (MAP) (programme « Conduite et pilotage des politiques de l’agriculture »), mobilisés pour la réalisation du programme « Sécurité et qualité sanitaires de l'alimentation ». Pour les services déconcentrés et l’administration centrale du MAP, 49 % des ETPT proviennent des DRAF, 14 % des DDAF et 37 % de l’administration centrale. Ces évaluations sont issues d’enquêtes d’activités menées dans les structures concernées. Pour les services déconcentrés, le champ couvert est l’ensemble de la communauté de travail, y compris les mises à disposition en provenance d’autres administrations. Les opérateurs ne sont pas inclus. Répartition des moyens (ETPT) des services déconcentrés et de l'administration centrale (programme "Conduite et pilotage des politiques de l'agriculture") entre les actions du programme "Sécurité et qualité sanitaires de l'alimentation" en 2008
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 127 -->
 
 <!-- tableau id=p127-t170 pages=127 -->
 |  |  |
@@ -3903,7 +3785,6 @@ Le déversement depuis le programme « Valorisation des produits, orientation et
 En 2008, les dépenses complètes s'élèvent à 713,7 M€. Les actions de politique publique du programme bénéficient des moyens en provenance du programme soutien « Conduite et pilotage des politiques de l'agriculture » pour un montant de 95,7 M€, soit 12 % des déversements de ce programme. Avec 45 % de ces déversements vers le programme "Sécurité et qualité sanitaires de l'alimentation", l’action "Prévention et gestion des risques inhérents à la production végétale" en est la première attributaire, alors que l'action "Elimination des farines et des coproduits animaux" n'en reçoit que 1 %. Cette action bénéficie en revanche des moyens de fonctionnement de l’office national interprofessionnel de l’élevage et de ses productions (ONIEP) consacrés à la mise en œuvre du service public de l’équarrissage inscrits dans le programme "Valorisation des produits, orientation et régulation des marchés" à hauteur de 2,7 M€. Par ailleurs, la participation du programme "Sécurité et qualité sanitaires de l'alimentation" à la mise en œuvre des politiques pour le compte du MEEDDAT (programme "Protection de l'environnement et prévention des risques") s'élève à 18,8 M€. Ecarts à la prévision 2008 : Les dépenses complètes du programme sont supérieures de 55,5 M€ (+ 8,4 %) à la prévision. C’est à peine moins que l’écart sur les dépenses directes (+ 58 M€, soit + 10,1 %) en raison d’un solde de déversements vers le programme légèrement inférieur à la prévision, le déversement vers le programme du MEEDDAT étant en particulier un peu plus élevé que prévu. Par action, les écarts à la prévision des dépenses complètes sont variables et reflètent essentiellement les variations observées après ventilation interne seulement. On peut noter néanmoins que pour la prévention et la gestion des risques inhérents à la production végétale, l'écart négatif sur les dépenses complètes (-4,8 M€) un peu plus prononcé que la baisse des dépenses directes (-1,1 M€) résulte de la part plus faible que prévue de cette action dans les déversements du programme soutien vers le programme "Sécurité et qualité sanitaire de l'alimentation". A l'inverse, les parts, dans le programme, des déversements du programme soutien vers les actions "Lutte contre les maladies animales et protection des animaux" ainsi que "Prévention et gestion des risques sanitaires liés aux denrées alimentaires" progressent un peu par rapport à la prévision. Enfin, les moyens de l'ONIEP au titre du service public de l'équarrissage sont plus importants que prévus.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2008 -->
 
 Ecarts à l'exécution 2007 : Les dépenses complètes sont supérieures de 67 M€ (+ 10,4 %) aux dépenses complètes de 2007. A l’écart sur les dépenses directes (+ 64,3 M€) s’ajoutent des déversements en provenance des programmes soutien et "Valorisation des produits, orientation et régulation des marchés" plus importants qu'en 2007. Toutefois, les déversements vers le ministère de l'écologie progressent aussi. A l'exception de l'action « Elimination des farines et des coproduits animaux », les dépenses complètes de chaque action de politique publique sont supérieures à ce qu’elles étaient en 2007. Les écarts traduisent surtout les variations observées sur les dépenses après ventilation interne. Les parts du déversement du programme soutien consacrées au sein du programme « Sécurité et qualité sanitaires de l'alimentation » respectivement aux actions "Prévention et gestion des risques sanitaires liés aux denrées alimentaires" et "Lutte contre les maladies animales et protection des animaux" sont légèrement supérieures à celles de 2007. C’est l’inverse, en revanche, pour l’action "Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires". COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3924,7 +3805,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2008 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 129 -->
 
 <!-- tableau id=p129-t113 pages=129 -->
 |  |  |

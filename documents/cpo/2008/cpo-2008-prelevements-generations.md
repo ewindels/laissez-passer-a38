@@ -52,7 +52,6 @@ Il comprend : M. Bertrand FRAGONARD, président de chambre à la Cour des compte
 M. Robert BACONNIER, président et délégué général de l’association nationale des sociétés par actions, Mme Anne BOLLIET, inspectrice générale des finances, M. Michel BOUVIER, professeur agrégé des universités, M. François CALVARIN, Président directeur général de SOURIAU, M. Jean-François CHADELAT, directeur du fonds de financement de la protection complémentaire de la couverture universelle du risque maladie, M. Jean-Pierre COSSIN, conseiller maître à la Cour des comptes, M. Philippe DOMERGUE, inspecteur général de l’INSEE, M. Michel DURAFFOURG, inspecteur général des affaires sociales, M. Etienne DOUAT, professeur agrégé des universités, M. Gérard GILMANT, directeur de l’URSSAF de Rouen, M. Olivier GRUNBERG, directeur général délégué chargé des finances et secrétaire général de Véolia Eau, M. Alain GUBIAN, directeur statistique et directeur financier de l’agence centrale des organismes de sécurité sociale, M. Michel PINAULT, président de section au Conseil d'Etat, M. Jean-Claude ROGNON, conseiller à la Cour de cassation, M. Augustin de ROMANET, directeur général de la Caisse des dépôts et consignations, M. Philippe TRAINAR, économiste en chef pour le groupe SCOR.
 
 <!-- p. 4 -->
-<!-- entete-page: 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le secrétariat du Conseil des prélèvements obligatoires est assuré par : Mme Catherine DÉMIER, conseillère référendaire à la Cour des comptes, secrétaire générale du Conseil des prélèvements obligatoires,
 
@@ -103,7 +102,6 @@ Nicolas COLIN, inspecteur des finances (Les effets intergénérationnels de la d
 Chapitre II La constitution de la dette sociale et son mode de remboursement produisent des transferts instantanés en faveur des plus de 65 ans
 
 <!-- p. 6 -->
-<!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### PARTIE III
 
@@ -130,7 +128,6 @@ Chapitre II La constitution de la dette sociale et son mode de remboursement pro
 Chapitre III Toutefois, ces transferts intrafamiliaux ne peuvent constituer une correction significative des transferts opérés par les prélèvements obligatoires
 
 <!-- p. 7 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 9 -->
 
 ###### PARTIE V
 
@@ -179,7 +176,6 @@ L’analyse de la structure des prélèvements obligatoires met quant à elle en
 Aussi, même si les prélèvements obligatoires prennent en compte les transferts intra familiaux et la solidarité intergénérationnelle qui s’exerce ainsi, cette dernière ne corrige pas et n’a pas vocation à corriger les transferts observés.
 
 <!-- p. 9 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, il apparaît donc que l’analyse des retraites, de la dette sociale et des prélèvements obligatoires met en évidence des transferts multiples qui dans l’ensemble s’exercent en faveur des classes d’âge de plus de 60 ans.
 
@@ -210,7 +206,6 @@ Cette analyse, même si elle ne permet pas d’établir un bilan actualisé comp
 1« Croissance, transferts et inégalités entre générations », D. Blanchet et J.A. Montfort, Economie et prévision, n°154, 2002.
 
 <!-- p. 11 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le « malaise » intergénérationnel qui peut parfois être exprimé tout comme les interrogations sur la viabilité à long terme de certaines politiques sociales imposent d’appréhender notre système fiscalo-social à l’aune de cet objectif d’équité entre générations (et non en considérant qu’il existe de simples transferts objectifs).
 
@@ -241,7 +236,6 @@ Ainsi l’équité intergénérationnelle ne saurait être un objectif en soi ma
 La crise du progrès et de la croissance continue, l’émergence de risques-catastrophes sur le long terme (environnementaux, climatiques, terroristes, etc.) et la mise en place de mécanismes de solidarité financière intergénérationnelle fragilisés par le vieillissement de la population, sont autant de facteurs qui ont conduit à donner une signification nouvelle à l’approche intergénérationnelle.
 
 <!-- p. 14 -->
-<!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Aussi, pour conduire une politique budgétaire et fiscale équitable, il ne suffit plus aujourd’hui de s’interroger sur les inégalités sociales mais aussi sur les inégalités entre générations et apprécier les caractéristiques de notre modèle à cet égard.
 
@@ -258,7 +252,6 @@ La dette publique au sens maastrichtien était ainsi de 1209,5 milliards d’eur
 2 En particulier le groupe de travail des hauts responsables du budget de l’OCDE. 3 Premier rapport du conseil d’orientation des finances publiques, février 2007.
 
 <!-- p. 15 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 19 -->
 
 environ 85 milliards d’euros. La dette sociale qui sera abordée un peu plus loin dans le cadre du présent rapport ne représente donc qu’une part, certes non négligeable, mais relativement réduite, de l’endettement des administrations publiques françaises.
 
@@ -291,7 +284,6 @@ autres investissement fonctionnement prestations sociales charges d'intérêt
 En effet, depuis 1978, le montant de la dette n’a cessé de s’accroître pour dépasser les 60% du PIB à partir de 2003. Comme le montre le rapport Pébereau4, lorsque l’on corrige l’effet de l’inflation, il apparaît que la dette publique financière a été multipliée par cinq depuis 1980, soit une augmentation de 6 % par an. 4 "Rompre avec la facilité de la dette publique : pour des finances publiques au service de notre croissance économique et de notre cohésion sociale", rapport de la commission présidée par M. Pébereau, La Documentation Française, 2005.
 
 <!-- p. 16 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le solde structurel français est constamment négatif depuis près de vingt ans, mettant en évidence le fait que cette augmentation de la dette n’est pas imputable à une croissance trop faible mais bien à des dépenses publiques durablement supérieures à ses recettes.
 
@@ -304,7 +296,6 @@ En effet, cette augmentation de la part de la dette dans le PIB signifie qu’il
 La soutenabilité des finances publiques consiste par ailleurs à évaluer la capacité de ces mêmes administrations publiques à financer l’endettement par des surplus futurs. La Commission Européenne a ainsi construit deux indicateurs de soutenabilité afin de mesurer le tax gap de chacun des Etats membres à horizon 2050 (S1) et sur un horizon infini (S2). Au regard de ces indicateurs, la France se caractérise par un risque moyen.
 
 <!-- p. 17 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 21 -->
 
 #### B - Politiques de transfert (maladie, dépendance, retraite, etc.) au regard de la répartition intergénérationnelle
 
@@ -317,7 +308,6 @@ Le vieillissement devrait ainsi exercer une pression croissante sur les retraite
 5 "Rompre avec la facilité de la dette publique : pour des finances publiques au service de notre croissance économique et de notre cohésion sociale", rapport de la commission présidée par M. Pébereau, op.cit. 6, "Évaluer les engagements implicites des systèmes de retraite" D. Blanchet et J.F. Ouvrard, l’Économie Française, Comptes et Dossiers, Coll. INSEE Référence, 2006. Voir aussi "Indicateurs d’engagements implicites des régimes de retraite : que mesurent-ils exactement ?", Revue Française d’Économie, vol XXII, n°1, 2007.
 
 <!-- p. 18 -->
-<!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p018-t204 pages=18 -->
 - **Titre** : Tableau 1 : Projection d’accroissement des dépenses liées au vieillissement
@@ -341,7 +331,6 @@ Au total, la soutenabilité des finances publiques et des politiques de transfer
 7 Generational Accounting, Kotlikoff L.J., 1992, The Free Press, Macmillan, New York. 8 Pour une telle analyse, voir, "Economie des transferts entre générations", A. Masson Delta/CNRS, novembre 2001 et la contribution de ce dernier au rapport du Conseil d'analyse économique, Démographie et économie, 2002, La Documentation Française.
 
 <!-- p. 19 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 23 -->
 
 ### II - Une approche théorique de l'équité intergénérationnelle : comment la caractériser et en quoi cette notion peut être pertinente
 
@@ -362,7 +351,6 @@ entre les générations. En effet, les générations futures ne peuvent rien pou
 9 Sur ce point sont reprises la terminologie et l’analyse de A. Masson, « Méthodes et usages des comptes générationnels : un regard décalé », Economie et prévision, n°154, avril-juin 2002.
 
 <!-- p. 20 -->
-<!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 aux générations les plus récentes. A l’inverse, les générations futures ne peuvent pas réclamer leur dû et participer aux décisions actuelles qui les concernent. Dès lors, l’égalité parfaite des conditions de vie entre générations successives n’a que peu de sens. La question est plutôt de savoir le niveau de croissance que l’on souhaite garantir aux générations à venir10. De plus, l’équité intergénérationnelle s’avère particulièrement difficile à mettre en évidence dans la mesure où une définition stricte implique de prendre en compte les différences de ressources primaires. En effet, un système équitable peut se montrer plus généreux pour certaines générations que pour d’autres. La vraie question est plutôt celle de savoir si ces différentiels de générosité profitent bien à des générations moins bien dotées à la base, ou viennent au contraire profiter à des générations mieux dotées. Les redistributions sont justes dès lors qu’elles compensent des inégalités de ressources primaires et se font bien au profit des moins avantagés, que ce soit entre les générations ou au sein des générations11.
 
@@ -385,7 +373,6 @@ En effet, il importe de ne pas éluder trop vite le sentiment d’un traitement 
 Aussi convient-il pour ce faire de veiller à éviter des transferts intergénérationnels indus et de limiter le creusement des inégalités intergénérationnelles transversales. C’est dans cette perspective que l’approche retenue dans le présent rapport a pour ambition de créer plus de transparence dans les transferts entre générations afin de prévenir ou de corriger les situations d’inéquité manifeste entre celles-ci.
 
 <!-- p. 22 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### I - Définitions de l'équité intergénérationnelle retenues pour la présente étude
 
@@ -400,7 +387,6 @@ Aucune de ces deux approches n’est pleinement satisfaisante ni complète mais 
 L’ambition de l'étude ne sera donc pas de chercher à établir un bilan complet et synthétique des contributions/ avantages de chaque génération mais d’apporter à l’analyse de certaines politiques et du système des prélèvements obligatoires un éclairage en termes intergénérationnels offrant une grille de lecture au regard de ces acceptions multiples de l’équité et cherchant le cas échéant à caractériser les situations qui seraient le plus clairement inéquitables.
 
 <!-- p. 23 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 27 -->
 
 ### II - Axes d'études retenus
 
@@ -415,7 +401,6 @@ Compte tenu de la définition de l’équité intergénérationnelle pré-citée
 Une telle approche conduit donc à stratifier par classes d’âge les prélèvements obligatoires versés mais aussi les prestations reçues et, au-delà l’ensemble des dépenses publiques. De plus, pour être pleinement exhaustive, l’analyse de ces transferts devrait être menée non seulement de manière statique (ce que chaque classe d’âge paye et reçoit à un moment donné) mais aussi en actualisant sur l’ensemble du cycle de vie (ce que chaque classe d’âge a payé et reçu depuis le début et continuera à payer et recevoir jusqu’à sa mort).
 
 <!-- p. 24 -->
-<!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il ne s'agit donc pas de traiter de manière exhaustive le champ de « l’équité intergénérationnelle » compte tenu de la compétence-même du Conseil des prélèvements obligatoires. L’intégralité des prestations et des prélèvements ainsi que la répartition du revenu primaire par génération ne peuvent être ici abordés.
 
@@ -428,7 +413,6 @@ La première de ces limites tient aux nombreuses conventions sur lesquelles elle
 Au-delà de ces problèmes de mise en œuvre pratique, la méthode s’appuie sur une vision assez extrême du déséquilibre intergénérationnel : elle fait l’hypothèse que, face aux déséquilibres inter-temporels des dépenses publiques, la réponse consiste à maintenir intégralement le statu quo vis-à-vis des générations actuellement en vie, comme si aucun ajustement du contrat intergénérationnel n’était possible vis-à-vis de ces 13Op.cit. 14 « Méthode et usages des comptes générationnels : un regard décalé », A. Masson, Economie et Prévision, n° 154, 2003. 15 « Une étude de comparaison générationnelle pour la France en 1996 », J. Accardo, et « Comptabilité générationnelle appliquée à la France : quelques facteurs d’instabilité des résultats », C. Bonnet, tous deux publiés dans Economie et Prévision, n° 154, 2003.
 
 <!-- p. 25 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 29 -->
 
 générations déjà entrées par la naissance dans le système, et elle suppose en revanche un ajustement immédiat dès la génération suivante. On comprend que cette méthode puisse donner une vision très extrême du déséquilibre intergénérationnel.
 
@@ -439,7 +423,6 @@ En outre, cette méthode reste non pertinente pour juger de « l’équité ou d
 Ces raisons expliquent que la méthode des bilans actuariels ne soit utilisée dans cette étude que pour le système de retraite en comparant les prestations reçues et les prélèvements subis par plusieurs générations. Pour les dépenses sociales, seront mis en évidence les seuls transferts instantanés opérés par la constitution d’une dette sociale et de son amortissement en appréciant la répartition par âge des dépenses et des prélèvements.
 
 <!-- p. 26 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour ce qui concerne enfin le budget général, il a été décidé de ne pas chercher à adopter une approche exhaustive, mais d’appréhender les transferts générationnels pris en compte et induits par les prélèvements obligatoires eux mêmes.
 
@@ -464,7 +447,6 @@ Au sein de ce périmètre des prélèvements obligatoires sur les ménages, n’
 ## TANDIS QUE LA SOUTENABILITÉ SUPPOSE DES MESURES D'AJUSTEMENT
 
 <!-- p. 28 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le système de retraite comme le système de sécurité sociale français se caractérisent par une forte socialisation des dépenses. Or, compte tenu du vieillissement démographique et de la dynamique de ces dépenses précédemment évoqués la question de la soutenabilité de ces politiques sociales est souvent mise en doute.
 
@@ -487,7 +469,6 @@ La comparaison des positions économiques selon l’âge plutôt que la généra
 ###### Le bilan des cotisations et prestations reçues par chaque génération sur son cycle de vie repose sur une méthode consistant à calculer des taux de retour sur cotisation (taux de rendement interne).
 
 <!-- p. 30 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce second indicateur est tout aussi utile que le premier mais sa portée doit-être bien comprise. C’est un indicateur de la redistribution entre générations : il indique si certaines générations profitent ou ont profité plus que d’autres du système. Mais il est impossible d’identifier systématiquement l’équité à égalisation de cet indicateur entre générations successives. Des redistributions entre générations sont en effet admissibles et même souhaitables dès lors qu’elles profitent à des générations moins favorisées par l’histoire. C’est notamment en ces termes qu’on peut justifier le fort rendement dont bénéficient les premières générations entrant dans un système par répartition, lesquelles profitent de ce qui est communément appelé un « repas gratuit ».
 
@@ -554,7 +535,6 @@ retraite
 0
 
 <!-- p. 32 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En prenant ces quatre scénarios  différents d’ajustement du système, l’analyse18 met en évidence que la chute du rendement est plus significative dans les scénarios où l’équilibre est assuré par le décalage de l’âge de la retraite ou par la baisse du niveau de vie relatif des retraités même si ces options permettent de maintenir un rendement supérieur pour les classes d’âge nées entre 1930 et 1970.
 
@@ -573,7 +553,6 @@ De plus, pour juger si la redistribution intergénérationnelle est équilibrée
 18 "Equité et redistribution intergénérationnelle dans le domaine des transferts sociaux : le cas de la retraite", rapport particulier, voir supra.
 
 <!-- p. 33 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 37 -->
 
 Toutefois, la croissance du pouvoir d’achat et la croissance du bien-être ne sont pas assimilables. Les progrès de productivité s’accompagnent notamment d’un déplacement des normes de consommation. En prenant en compte cet effet de déplacement, il semble que le niveau de vie perçu des générations les plus jeunes ait d’ores et déjà commencé à décrocher par rapport aux générations précédentes. Il faut aussi prendre en compte la concurrence avec la montée en charge d’autres besoins collectifs. Ces éléments convergent pour considérer qu’une dérive des charges au détriment des générations futures peut effectivement poser un problème d’équité intergénérationnelle.
 
@@ -598,7 +577,6 @@ Les effets intergénérationnels de la dette sociale et de son remboursement son
 19 Agence centrale des organismes de Sécurité sociale.
 
 <!-- p. 35 -->
-<!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### mettre en évidence les transferts intergénérationnels induits par la dette sociale et son amortissement.
 
@@ -657,7 +635,6 @@ La répartition des prestations versées par l’assurance maladie comme par l�
 Or, le remboursement de cette dette sociale est assuré par la CRDS dont il est possible de ventiler les ressources par classe d’âge. Il est ainsi permis d’apprécier la contribution de chaque génération à la dette sociale comme le met en évidence la figure 5.
 
 <!-- p. 36 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 41 -->
 
 ###### Figure 5 : Répartition par génération des prestations financées par endettement de 1993 à 2006 et de la CRDS permettant d’amortir les dettes consécutives (millions d’euros 2006 – taux d’actualisation de 2%)
 
@@ -724,7 +701,6 @@ Toutefois à ce stade, la soutenabilité de la dette sociale apparaît comme ét
 Les dernières reprises de dette par la CADES sont intervenues aux termes de la loi du 13 août 2004 relative à l'assurance maladie. Si celle-ci a supprimé toute référence à la durée de vie de la CADES dans les textes applicables à l’époque, les projections réalisées par la CADES montrent que la durée de vie résultant des dernières reprises de dette est, au 1er janvier 2008, d’environ 15 ans. En conséquence, il n’est plus possible, sauf à adopter des dispositions organiques contraires, d’amortir la dette sociale au-delà des années 2022 à 2024, période d’extinction de la dette sociale actuelle. Dans l’intervalle, toute nouvelle reprise de dette par la CADES doit s’accompagner d’une augmentation des recettes qui lui sont affectées – et donc, en pratique, d’une augmentation du taux de la CRDS.
 
 <!-- p. 37 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cela étant, les modalités de remboursement de la dette sociale et les choix qui peuvent être faits dans les prochaines années sont susceptibles d’avoir un impact intergénérationnel. En effet, l’allongement de la durée d’amortissement (en non conformité avec le texte organique) provoquerait un transfert des prélèvements vers les générations les plus jeunes et les générations à venir.
 
@@ -795,7 +771,6 @@ Revenu disponible (échelle de droite)
 [^80]: 80 - 89
 
 <!-- p. 40 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Au total, compte tenu de ces écarts de capacités contributives, les prélèvements obligatoires opèrent un transfert instantané en faveur des plus de 60 ans.
 
@@ -840,7 +815,6 @@ entre 80 et 89 ans
 ###### Source : Données INSEE, enquête Budget des familles 2006, traitement CPO.
 
 <!-- p. 41 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 47 -->
 
 ###### Ce résultat s’explique par la structure de la consommation et par le régime d’imposition de la consommation.
 
@@ -893,7 +867,6 @@ Taxes sur les alcools Taxes sur les tabacs
 L’analyse des prélèvements sur le revenu (contribution sociale généralisée, contribution sur le remboursement de la dette sociale, cotisations sociales effectives salariales et patronales, prélèvement social de 2%, impôt sur le revenu, taxe d’habitation) met en évidence un niveau d’imposition directe qui atteint son maximum entre 50 et 55 ans comme le montre le graphique ci-dessous :
 
 <!-- p. 42 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 9 : Les prélèvements sur les revenus, en euros
 
@@ -974,7 +947,6 @@ Quant aux dépenses fiscales, elles bénéficient en premier lieu aux foyers don
 ###### Ces écarts en termes de prélèvements se retrouvent lorsque les taux moyens d’imposition sur les revenus sont considérés.
 
 <!-- p. 43 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 49 -->
 
 ###### Figure 10 : Les taux moyen d’imposition sur les revenus
 
@@ -1053,7 +1025,6 @@ Source : INSEE, SRCV-SILC 2005, revenus perçus et  prélèvements payés en 200
 Le taux moyen est le plus important entre 20 et 54 ans, principalement en raison de l’importance des cotisations sociales. Toutefois, même en ne considérant pas ces dernières, la progressivité de l’impôt sur le revenu et l’existence de taux de CSG différenciés (en particulier des taux moins élevés sur les pensions de retraite et les revenus de remplacement dont bénéficient surtout les plus jeunes), conduisent à accroître le taux moyen d’imposition sur le revenu entre 20 et 54 ans avant de le voir diminuer.
 
 <!-- p. 44 -->
-<!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, l’imposition directe sur les revenus conduit à un transfert instantané des classes d’âge d’actifs en fin de carrière (entre 50 et 60 ans) vers les plus jeunes et surtout les plus de 65 ans. Ces chiffres s’expliquent principalement par la répartition par classes d’âge des ressources totales.
 
@@ -1096,7 +1067,6 @@ L’analyse des prélèvements obligatoires sur le stock de patrimoine (taxes fo
 Si la taxe foncière croît jusqu’à 60 ans, elle diminue ensuite tandis que l’impôt de solidarité sur la fortune, qui repose sur le patrimoine net, continue de croître, en particulier pour les plus de 65 ans (ménages pour lesquels il représente plus du tiers de la fiscalité sur le patrimoine).
 
 <!-- p. 45 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 51 -->
 
 ### IV - Au total, les prélèvements obligatoires opèrent un transfert en faveur des plus de 65 ans
 
@@ -1145,7 +1115,6 @@ PO Consommation
 Ce résultat est confirmé si l’on rapporte le prélèvement total de chaque classe d’âge au prélèvement moyen, même en le corrigeant des cotisations sociales qui concentrent les prélèvements sur les classes d’âge d’actifs.
 
 <!-- p. 46 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 13: Écart à la moyenne (en pourcentage) du niveau de prélèvement total20 (hors cotisations sociales)
 
@@ -1202,7 +1171,6 @@ En effet, la fiscalité personnelle des quinze dernières années (indépendamme
 Pour ce qui est de la substitution progressive de la CSG aux cotisations sociales, elle a contribué à mieux répartir les prélèvements entre classes d’âge dans la mesure où la CSG est moins concentrée sur les classes d’âges d’actifs que les cotisations sociales.
 
 <!-- p. 48 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En ce qui concerne les réformes de l’impôt sur le revenu entre intervenues entre 2000 et 2007, elles ont conduit à une baisse de 21 milliards d’euros soit 30% de l’impôt payé en moyenne. La baisse d’impôt payé entre 2000 et 2007 a été de 53% pour les moins de 29 ans et de 35% pour les 30-39 ans par rapport à l’impôt payé en 2000. Les taux d’imposition apparents sur le revenu ont donc diminué sur la période pour l’ensemble des classes d’âge sans modifier la hiérarchie des taux d’imposition entre elles.
 
@@ -1217,7 +1185,6 @@ En ce qui concerne les réformes de l’impôt sur le revenu entre intervenues e
 ## LES TRANSFERTS OPÉRÉS PAR LES PRÉLÈVEMENTS OBLIGATOIRES NE SONT PAS CORRIGÉS PAR LES TRANSFERTS INTRAFAMILIAUX QU'ENCOURAGE LE SYSTÈME FISCALO-SOCIAL
 
 <!-- p. 50 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans l’ensemble, les transferts familiaux ont un impact significatif sur le niveau de vie de leurs bénéficiaires, en particulier sur l’accession à la propriété de leur logement. Ils permettent de lisser les inégalités entre les différentes générations au sein d’une même famille. Ils ont en revanche tendance à perpétuer voire à accentuer les inégalités sociales au sein d’une même génération. Ces transferts privés permettent également de contrebalancer pour partie les transferts publics en faveur des retraités, dont le niveau de vie est désormais comparable à celui des actifs.
 
@@ -1248,7 +1215,6 @@ Il s’agit d’aides de diverses natures que s’apportent entre eux les membre
 Les principaux bénéficiaires de cette aide sont les 18-24 ans, tandis que les plus de 75 ans reçoivent approximativement autant qu’ils versent, la mise en œuvre de l’aide personnalisée à l’autonomie n’ayant pas réduit l’intensité de l’intervention des membres de la famille des personnes âgées dépendantes dans huit cas sur dix.
 
 <!-- p. 52 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 14 : Montant moyen de l’aide financière et des cadeaux reçus et donnés au cours d’une année en fonction de l’âge
 
@@ -1307,7 +1273,6 @@ Un demi-million de donations sont enregistrées chaque année par les services d
 Les quelque 500 000 donations, donations-partage et dons manuels enregistrés en 2006 portaient sur un patrimoine de 39,38 milliards d’euros pour un montant moyen de plus de 78 000 euros. C’est principalement le nombre de donations simples qui a très sensiblement progressé depuis 1994 et dont le montant a presque triplé depuis 1984, surtout depuis les années 1990 au cours desquelles des incitations fiscales fortes ont été mises en œuvre.
 
 <!-- p. 54 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les donations sont très concentrées, ainsi en 2006 le dernier décile représentait plus de la moitié du patrimoine total transmis par donation (soit un montant moyen de 417 000 euros pour les 50 420 donations les plus importantes représentant 21 milliards d’euros).
 
@@ -1362,7 +1327,6 @@ tra n s m is s io n to ta le n e tte
 [^5]: 5 0 0 0
 
 <!-- p. 56 -->
-<!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Aussi le gain net de la somme des transmissions par donations et successions est-il le plus important entre 35 et 49 ans, puisque c’est au cours de cette période que l’on bénéficie le plus de donations et que l’on commence à hériter de ses parents, sans pour autant faire des donations d’une valeur significative. Les transmissions de patrimoine par donation puis par succession semblent ainsi prendre le relais de l’entraide familiale pour compléter les revenus (du moins ceux de la frange la plus aisée de la population) au cours de cette tranche d’âge, qui correspond au cœur de la vie active.
 
@@ -1397,7 +1361,6 @@ De plus, ces transferts intrafamiliaux conduisent à accentuer les inégalités 
 ## IMPLIQUE LA DÉFINITION D'INDICATEURS SYNTHÉTIQUES MAIS NON D'UNE NORME D'ÉQUITÉ
 
 <!-- p. 59 -->
-<!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Au total, l’analyse des systèmes de retraite, de sécurité sociale comme des transferts opérés par les prélèvements obligatoires mettent en évidence un transfert public en faveur des plus de 65 ans.
 
@@ -1428,7 +1391,6 @@ A défaut de réaliser et même de rechercher « l’équité intergénérationn
 Ces agrégats ainsi suivis (que les pages qui précèdent permettent en partie de compléter pour les classes d’âge cohabitant aujourd’hui) permettraient la constitution d’indicateurs synthétiques pour chaque classe d’âge sur le modèle de ce qui a été établi dans le présent rapport pour les retraites (bilan actualisé). Ceux-ci pourraient utilement être complétés par des indicateurs moins quantitatifs comme les indicateurs de bien-être non monétaire. Ils devraient également être complétés par des éléments précisant la dispersion au sein de chaque génération entre les différents niveaux de revenus et de patrimoine.
 
 <!-- p. 61 -->
-<!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 A partir d’un tel tableau de bord un suivi des situations manifestement anormales pourrait être effectué. Les déséquilibres constatés doivent pouvoir être corrigés ou compensés par d’autres en sens inverse. A cet égard, il semblerait que les premiers éléments d’analyse montrent l’existence de transferts pour l’essentiel favorables aux plus de 65 ans.
 
@@ -1447,7 +1409,6 @@ Avant tout, il apparaît pertinent pour toute réforme fiscale envisagée de pre
 Ainsi, les scénarios de hausse uniforme de TVA, de CSG-CRDS et de cotisations sociales sont dans l’ensemble plus défavorables aux ménages les plus jeunes qu’aux ménages plus âgés, alors que la mise en place d’une taxe carbone pèserait a contrario relativement plus sur les ménages les plus âgés, tout comme une hausse uniforme des impôts sur le patrimoine. Des scénarios de diversification du financement de la sécurité sociale ont aussi été analysés, qui induiraient une redistribution de la part des ménages de plus de 60 ans vers les ménages de moins de 60 ans, à l’exception du transfert des cotisations sociales vers les droits d’accises qui pénaliserait également les ménages de 20-29 ans.
 
 <!-- p. 63 -->
-<!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p063-t203 pages=63 -->
 - **Titre** : Tableau 2: Synthèse de l’impact sur les différentes générations des scénarios d’évolution des prélèvements
@@ -1478,7 +1439,6 @@ Par ailleurs, pourrait être retenu un principe d’imputation des ruptures « d
 l’aligner sur le taux de la CSG sur les revenus d’activité (7,50%) en affectant à la réduction de l’endettement social cet accroissement de ressource ; une telle mesure ne peut cependant être prise indépendamment du reste de la réforme du système de retraite dans la mesure où elle réduirait d’autant le pouvoir d’achat des retraités ;
 
 <!-- p. 64 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 71 -->
 
 ###### - amortir plus rapidement la dette sociale afin de limiter les effets de transferts et concentrer son remboursement sur les générations qui l’ont produite et sur les générations qui les suivent immédiatement.
 
@@ -1493,7 +1453,6 @@ D’une part, sans tomber dans les difficultés de la comptabilité intergénér
 En effet, l’idée d’une contrainte portée sur l’endettement public à travers par exemple une « règle d’or » qui ne permettrait le déficit que pour les dépenses d’investissement n’apparaît pas adaptée. Elle imposerait en effet de définir des dépenses pour lesquelles le déficit est autorisé et des dépenses soumises à la norme pour lesquelles le déficit est interdit. Or, une telle distinction n’a pas forcément de sens en termes intergénérationnels, les dépenses de d’investissement n’étant pas nécessairement toutes des dépenses « pour l’avenir » et ne recouvrant pas l’ensemble des dépenses à destination des générations futures; ainsi les dépenses de fonctionnement de l’éducation nationale ou de la santé par exemple ne sont pas forcément des dépenses imputables à une seule génération mais peuvent être réalisées à destination des générations à venir. De plus, une telle norme pourrait aussi avoir des effets pervers démobilisateurs pour ce qui relève des dépenses d’investissement non soumises à une interdiction de déficit. Dès lors, la mise en place d’indicateurs, non normatifs mais instillant plus de transparence, permettrait de donner une place et assurer un suivi effectif de l’équité intergénérationnelle dans le débat budgétaire.
 
 <!-- p. 65 -->
-<!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 D’autre part, l’équité intergénérationnelle plaide pour ne pas retarder l’ajustement budgétaire dans la mesure où le fait de différer l’assainissement des finances publiques conduit à en accroître les frais financiers mais aussi à reporter ce coût sur des générations futures plus lointaines encore du fait générateur de l’endettement.
 
@@ -1572,7 +1531,6 @@ instantané au bénéfice des ménages et individus âgés de plus de 65 ans et 
 Pour les prélèvements sur la consommation, il apparaît que le régime d’imposition de la consommation opère un transfert instantané essentiellement au bénéfice des ménages et individus âgés de plus de 65 ans. Ce transfert repose largement sur une contribution des classes d’âges intermédiaires, entre 40 et 59 ans. La redistribution s’opère via les différences de comportements de consommation entre les différentes tranches d’âges : la part dans la consommation des produits faiblement imposés croît avec l’âge ; a contrario, la part dans la consommation des produits fortement imposés croît jusqu’à 50-54 ans puis décroît fortement avec l’âge. 23 En corrigeant le revenu disponible de l’effet patrimoine (voir à ce titre Les seniors : des revenus plus faibles pour les plus âgés compensés par un patrimoine plus élevé, Les revenus et le patrimoine des ménages INSEE, édition 2006).
 
 <!-- p. 70 -->
-<!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour les prélèvements sur les revenus, l’analyse a porté sur deux niveaux. Un premier niveau qui intègre les cotisations sociales et un second qui, ne les intégrant pas, met en évidence les spécificités du système fiscal français en termes de redistribution intergénérationnelle. Les deux analyses concluent à un transfert instantané des classes d’âges les plus jeunes vers les plus âgées.
 
@@ -1587,7 +1545,6 @@ Pour les prélèvements sur le patrimoine, et sous réserve de limites méthodol
 24 Il n’existe pas de données fiables sur la mesure de la base taxable en termes de patrimoine. Seul le patrimoine brut est effectivement évalué par les enquêtes de l’INSEE alors que l’impôt (l’impôt de solidarité sur la fortune notamment) porte sur le patrimoine net. Or les jeunes ménages constituent leur patrimoine immobilier en s’endettant et une partie importante du patrimoine détenu par ces ménages n’est pas encore remboursée et n’est donc pas constitutive de la base taxable. En rapportant les prélèvements sur le patrimoine au patrimoine brut, le taux moyen d’imposition des classes d’âges les plus jeunes a donc tendance à être sous-estimé. En revanche, pour les classes d’âges plus élevées, le patrimoine net tend à approcher le patrimoine brut et le taux d’imposition présenté est proche du taux moyen d’imposition sur le patrimoine.
 
 <!-- p. 71 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 83 -->
 
 ###### Enfin, les conséquences intergénérationnelles d’une évolution des prélèvements obligatoires (Partie II du présent rapport) ont été examinées sous deux angles :
 
@@ -1622,7 +1579,6 @@ historique suffisant. Les enquêtes de l’institut national de la statistique e
 En deuxième lieu, le périmètre du rapport couvre l’ensemble des prélèvements obligatoires, c’est-à-dire à la fois les cotisations sociales et les impositions de toutes natures, qui ont un sens dans le cadre d’une analyse intergénérationnelle. Autrement dit, les prélèvements obligatoires considérés ici sont les prélèvements supportés directement ou indirectement par les ménages. L’analyse peut être considérée comme statique, au sens où elle ne tient pas compte des phénomènes d’incidence fiscale : il est bien connu que la répartition comptable des impôts ne reflète pas la véritable charge fiscale que subissent les agents économiques qui, elle, est fonction de paramètres divers (élasticité de la demande, de l’offre, capacités de substitution,…). L’hypothèse microéconomique d’une transmission du poids des impôts des entreprises sur les ménages par le canal des prix, c’est-à-dire de la consommation, n’a pas été retenue, de même que l’hypothèse d’une transmission par le canal des salaires. Les catégories ainsi retenues découlent essentiellement de considérations statistiques et fiscales. À ce titre, les prélèvements sur la consommation des ménages retenus sont la taxe sur la valeur ajoutée (TVA), la taxe intérieure sur les produits pétroliers (TIPP) et les accises sur les tabacs et alcools.
 
 <!-- p. 73 -->
-<!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En troisième et dernier lieu, l’analyse générale à laquelle se livre ce rapport concerne les prélèvements obligatoires et les bases imposables correspondantes sans procéder à une mise en regard avec les prestations reçues en retour. Ce choix correspond naturellement à la nature même de la majorité des prélèvements obligatoires que sont les impôts, à savoir des versements obligatoires sans contrepartie. Il répond, par ailleurs, au choix méthodologique de cibler la mise en regard des prestations reçues et des prélèvements correspondants sur des problématiques circonscrites (retraites, dette sociale…). Il est donc difficile, dans ces conditions, de tirer des conclusions absolues sur la contribution nette de telle ou telle génération au système fiscalo-social. De même, une extrapolation dans le temps les résultats présentés dans ce rapport ne peut être conduite qu’avec circonspection, du fait que les résultats sont le reflet de niveaux de vie relatifs entre les générations qui sont amenés à évoluer et que tout exercice de projection à 10 ou 20 ans est délicat à mener et repose nécessairement sur des hypothèses.
 
@@ -1637,7 +1593,6 @@ Les analyses portées par le présent rapport ont supposé des choix méthodolog
 L’objet du présent rapport est d’analyser les conséquences induites par le système français de prélèvements obligatoires en termes intergénérationnels. Plus précisément, il s’agit ici de mettre en lumière la contribution à un instant donné de chaque classe d’âges au financement
 
 <!-- p. 74 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 87 -->
 
 ###### des administrations publiques et de la rapporter à leur capacité contributive.
 
@@ -1690,7 +1645,6 @@ non recouvrables
 25 Au sens de la Comptabilité nationale. 26 Ensemble des versements que les individus et leurs employeurs effectuent aux administrations publiques de sécurité sociale et aux régimes privés. En Comptabilité nationale, elles se décomposent en cotisations à la charge des employeurs, cotisations à la charge des salariés et cotisations à la charge des travailleurs indépendants et des personnes n’occupant pas d’emploi. Les cotisations sociales effectives représentent 294,9 milliards d'euros en 2006 (données de la Comptabilité nationale – INSEE). Elles ne comptent pas les cotisations sociales imputées à la charge des employeurs, à savoir la contrepartie des prestations sociales fournies directement par les employeurs à leurs salariés, d’un montant de 33,1 milliards d'euros en 2006 (données de la Comptabilité nationale – INSEE). 27 D’un montant de 3,1 milliards d'euros en 2006 (données de la Comptabilité nationale – INSEE). 28 Données de la Comptabilité nationale – INSEE.
 
 <!-- p. 75 -->
-<!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### La Comptabilité nationale retient une typologie des prélèvements obligatoires selon la nature de la base imposable :
 
@@ -1711,7 +1665,6 @@ En revanche, il a été retenu l’ensemble des cotisations sociales effectives,
 29 Taxes sur les salaires, versements transports, taxes au profit du fonds national d'aide au logement et de la caisse nationale de solidarité pour l’autonomie. 30 Taxe professionnelle, cotisation minimale de taxe professionnelle, taxe foncière payée par les entreprises, TVA sur subventions et sous/compensations agricultures, contribution sociale de solidarité des sociétés. 31 Données de la Comptabilité nationale – INSEE ; il n’a pas été tenu compte des montants non recouvrables.
 
 <!-- p. 76 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 89 -->
 
 ###### Figure 2 : Périmètre des prélèvements étudiés (en milliards d'euros)
 
@@ -1790,7 +1743,6 @@ Au sein de ce périmètre des prélèvements obligatoires sur les ménages, n’
 32 Données de la Comptabilité nationale – INSEE ; il n’a pas été tenu compte des montants non recouvrables.
 
 <!-- p. 77 -->
-<!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le présent rapport s’articule autour de la typologie des prélèvements obligatoires selon la nature de la base imposable. Les prélèvements sont donc répartis entre prélèvements sur la consommation, sur les revenus et sur le patrimoine33 (voir le Tableau 1. Il est procédé ainsi dans la Partie I du rapport à un examen successif des prélèvements sur la consommation, sur les revenus et sur le patrimoine.
 
@@ -1813,7 +1765,6 @@ Le travail sur l’impact intergénérationnel du système de prélèvements obl
 33 La taxe foncière sera traitée dans la partie prélèvements sur le patrimoine.
 
 <!-- p. 78 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 91 -->
 
 ###### 2.2.1 Les entités envisageables
 
@@ -1828,7 +1779,6 @@ Le choix canonique réalisé dans les études statistiques pour l’affectation 
 34 Au-delà de cette définition générale, l’INSEE donne plusieurs autres définitions du ménage. Au sens des enquêtes auprès des ménages réalisées par l’INSEE, un ménage se définit depuis 2005 comme « l'ensemble des personnes (apparentées ou non) qui partagent de manière habituelle un même logement (que celui-ci soit ou non leur résidence principale) et qui ont un budget en commun ». Voir les définitions de l’annexe. 35 Voir la définition en annexe au présent rapport particulier. 36 Une personne par ménage soit 25,689 millions d’individus sur un total de 60,702 millions, soit 42% de la population (Source : INSEE, chiffres 2005, France métropolitaine). 37 Voir la définition en annexe. Le niveau de vie est une notion individuelle qui prend la même valeur pour tous les membres d’un ménage selon l’hypothèse classique d’équirépartition des ressources.
 
 <!-- p. 79 -->
-<!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### 2.2.1.2. L'unité de consommation (UC)
 
@@ -1849,7 +1799,6 @@ Les « unités de compte » qui viennent d'être décrites présentent des avant
 38 Voir annexe au présent rapport particulier. 39 Pour un ménage comportant un couple, la participation du conjoint aux revenus, à la consommation,... du ménage serait ainsi deux fois moindre que celle de la personne de référence.
 
 <!-- p. 80 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 93 -->
 
 Le premier niveau d’analyse consiste à faire reposer l’ensemble de l’étude sur un référentiel commun consistant à ventiler les prélèvements et les bases imposables selon l’âge de la personne de référence du ménage. Il s’agit donc d’utiliser l’approche habituelle de l’INSEE.
 
@@ -1868,7 +1817,6 @@ s’accompagnant d’un profond changement dans la structure et le niveau des re
 40 Âge moyen global des départs à la retraite du régime général, y compris départs anticipés (Analyse de l’âge de départ à la retraite, document de travail du Conseil d’orientation des retraites, CNAV, octobre 2006).
 
 <!-- p. 81 -->
-<!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, ont été retenues les neuf tranches d’âges suivantes, tant dans l’analyse par âge de la personne de référence du ménage que pour l’étude du niveau de vie des individus : entre 20 et 29 ans ; entre 30 et 39 ans ; entre 40 et 49 ans ; entre 50 et 54 ans ; entre 55 et 59 ans ; entre 60 et 64 ans ; entre 65 et 69 ans ; entre 70 et 79 ans ; entre 80 et 89 ans.
 
@@ -1900,7 +1848,6 @@ Au total, ont été retenues les neuf tranches d’âges suivantes, tant dans l�
 41 Ménages ordinaires dont la personne de référence n’est pas étudiante.
 
 <!-- p. 82 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 95 -->
 
 ###### Figure 3 : Arbre de choix méthodologique
 
@@ -1959,7 +1906,6 @@ Ménage Individu Unité de consommation
 Source : CPO
 
 <!-- p. 83 -->
-<!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### 2.3 LA PRISE EN COMPTE DE LA CAPACITÉ CONTRIBUTIVE
 
@@ -2044,7 +1990,6 @@ Cette enquête a pour double objectif l’étude des dépenses et celle des ress
 42 Le budget des familles en 2001, INSEE résultats n°29, INSEE, avril 2004. 43 Classification of Individual Comsumption of Purpose – Hold Budget Survey – Voir en annexe au présent rapport particulier.
 
 <!-- p. 86 -->
-<!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La population étudiée est l’ensemble des ménages ordinaires résidant en France. L’échantillon sélectionné comprend 25 000 logements. La collecte des données est organisée par vague pour tenir compte du caractère saisonnier marqué de certaines dépenses.
 
@@ -2067,7 +2012,6 @@ La TVA est calculée à partir du chiffre d’affaires. La détermination de son
 Le taux de TVA est un paramètre propre à chaque transaction taxable. Deux principaux taux de TVA sont actuellement applicables en France depuis le 1er avril 2000 : le taux normal de 19,6% et le taux réduit de 5,5% (sans compter les taux spécifiques à la Corse et aux départements d’outre-mer). Un taux spécifique (dit super-réduit) de 2,1% s’applique aux publications de la presse et aux médicaments remboursables par la Sécurité sociale (voir le Tableau 3).
 
 <!-- p. 87 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 101 -->
 
 <!-- tableau id=p087-t192 pages=87 -->
 - **Titre** : Tableau 3 : Taux de TVA applicables pour divers biens et services
@@ -2100,7 +2044,6 @@ Ce sont des droits indirects de consommation qui frappent certaines catégories 
 Le droit de consommation perçu sur les produits intermédiaires diffère selon qu’il s’agit des vins doux naturels ou des autres produits. Les vins sont aussi soumis à un droit de circulation et les bières sont, quant à elles, soumises à des droits spécifiques.
 
 <!-- p. 88 -->
-<!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Outre le droit de consommation, les alcools supportent une taxe appelée cotisation CNAM (caisse nationale d’assurance maladie) et une taxe sur les mélanges de boissons alcooliques et non alcooliques appelée taxe « Premix ».
 
@@ -2127,7 +2070,6 @@ Trois approches de la consommation des ménages coexistent dans les études comp
 En Comptabilité nationale, la « dépense de consommation finale des ménages » est la dépense consacrée directement par les ménages résidents à l’acquisition de biens et services utilisés pour la satisfaction directe des besoins humains « individuels » alors que la « consommation finale effective des ménages » correspond à l’ensemble des biens et services que les ménages utilisent effectivement quelle que soit la 44 La consommation des ménages, Sources et méthodes, INSEE 2007.
 
 <!-- p. 89 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 103 -->
 
 manière dont ils sont financés. L’écart entre les deux notions, les « transferts sociaux en nature des administrations », correspond aux remboursements de sécurité sociale, aux aides aux logements, aux dépenses de la collectivité en éducation, en santé, etc.
 
@@ -2184,7 +2126,6 @@ Source : CPO
 ###### Consommation
 
 <!-- p. 91 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 105 -->
 
 ### III - Résultats
 
@@ -2199,7 +2140,6 @@ L’examen de l’évolution avec l’âge du rapport entre consommation et reve
 Cette analyse est d’ailleurs concordante suivant les deux approches retenues (par ménage et par niveau de vie individuel). Elle montre une décroissance très importante jusqu’à 60 ans, une remontée sur la tranche 60-69 ans et une décroissance après 70 ans. La phase de remontée pour les sexagénaires peut s’interpréter comme une baisse du revenu disponible au moment de l’entrée en retraite avec un maintien des habitudes de consommation voire un développement de certaines dépenses, notamment dans les loisirs.
 
 <!-- p. 92 -->
-<!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 6 : Rapport entre consommation et revenus disponibles (base 100 = rapport entre la consommation moyenne et les revenus moyens)
 
@@ -2252,7 +2192,6 @@ l’âge, pour passer de plus de 18% du revenu pour les 20-29 ans à 10% du reve
 ###### - le principal prélèvement sur la consommation est la TVA, à tous les âges. À l’opposé, les taxes sur les alcools représentent des montants résiduels par rapport aux autres prélèvements.
 
 <!-- p. 93 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 107 -->
 
 ###### Figure 7 : Rapport entre prélèvements et revenus disponibles (approche par niveau de vie individuel)
 
@@ -2301,7 +2240,6 @@ d’approches méthodologiques. Que l’on raisonne en termes de ménages ou en 
 46 Taux moyen calculé sur l’ensemble de la population, y compris les tranches d’âges exclues de l’analyse (moins de 20 ans et plus de 90 ans).
 
 <!-- p. 94 -->
-<!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - second constat, le taux de prélèvement sur la consommation
 
@@ -2344,7 +2282,6 @@ En termes de redistribution intergénérationnelle, il apparaît donc que le ré
 47 Approche individuelle en niveau de vie. 48 Approche par ménage.
 
 <!-- p. 95 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 109 -->
 
 #### D - Ce résultat s'explique par le régime d'imposition et la structure de consommation des différents âges
 
@@ -2357,7 +2294,6 @@ En termes de prélèvements obligatoires, les impôts sur la consommation partic
 La décomposition précise du taux implicite de prélèvement sur la consommation sur les quatre impôts analysés fait apparaître la nette prépondérance de la TVA, prépondérance qui croît avec l’âge. Le taux implicite de TVA représente ainsi entre 10,1 et 11,8% de la consommation totale pour un taux moyen de 11,3% (voir la Figure 9).
 
 <!-- p. 96 -->
-<!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 9 : Décomposition du taux implicite de prélèvement par type d’impôt (par âge de la personne de référence du ménage)
 
@@ -2444,7 +2380,6 @@ La TIPP représente entre 0,9% et 2,3% de la consommation totale pour un taux mo
 prélèvement entre les âges de 20 à 50 ans. Le taux implicite de TVA croît effectivement de l’ordre d’un point de consommation sur l’intervalle. Dans le même temps, les taxes sur le tabac diminuent de l’ordre d’un demi-point, compensées par une hausse légère de la TIPP ;
 
 <!-- p. 97 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 111 -->
 
 ###### - la décroissance du taux de prélèvement à partir de 55 ans, encore
 
@@ -2497,7 +2432,6 @@ jeunes, atteint son maximum entre 50 et 60 ans (pour l’approche en niveau de v
 [^80]: 80 - 89
 
 <!-- p. 98 -->
-<!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### TIPP
 
@@ -2588,7 +2522,6 @@ jeunes, atteint son maximum entre 50 et 60 ans (pour l’approche en niveau de v
 [^80]: 80 - 89
 
 <!-- p. 99 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 113 -->
 
 ###### 2 - L'évolution du panier de consommation avec l'âge explique pour une large part les différences d'imposition
 
@@ -2609,7 +2542,6 @@ Les consommations faiblement taxées représentent un poids quasiment identique 
 50 Les effets d’âge et de génération sur le niveau et la structure de la consommation, Économie et statistiques n°324-325, INSEE, 1999.
 
 <!-- p. 100 -->
-<!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 11: Poids dans la consommation de chaque classe d’âges des consommations faiblement imposées
 
@@ -2664,7 +2596,6 @@ secondaires), qui ne donnent pas lieu à imposition, représentent une part déc
 51 Approche en niveau de vie individuel. En approche par âge de la personne de référence du ménage, le poids est de 11%. 52 Approche en niveau de vie individuel. En approche par âge de la personne de référence du ménage, le facteur de multiplication est de 3,0.
 
 <!-- p. 101 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 115 -->
 
 ###### Figures 12 : Poids dans la consommation de chaque classe d’âges des différents types de consommations faiblement imposées
 
@@ -2765,7 +2696,6 @@ secondaires), qui ne donnent pas lieu à imposition, représentent une part déc
 [^80]: 80 - 89
 
 <!-- p. 102 -->
-<!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### b) A contrario, la part dans la consommation des produits fortement imposés croît jusqu'à 50-54 ans puis décroît fortement avec l'âge
 
@@ -2816,7 +2746,6 @@ Il apparaît que la part de ces consommations dans les dépenses totales s’ins
 [^80]: 80 - 89
 
 <!-- p. 103 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 117 -->
 
 ###### - cette évolution s’oppose à celle de la part de consommation de
 
@@ -2859,7 +2788,6 @@ boissons alcoolisées qui suit une tendance globalement croissante avec l’âge
 [^80]: 80 - 89
 
 <!-- p. 104 -->
-<!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Boissons alcoolisées
 
@@ -2972,7 +2900,6 @@ La France a fait le choix de retenir pour ce dispositif une collecte annuelle au
 Afin d’assurer la cohérence du document dans la présentation des résultats, cette partie s’appuie sur des sources non fiscales. Les sources fiscales (échantillon des 500 000 déclarants par exemple) auraient en effet présenté l’inconvénient de ne pas permettre de mener les approches ménage et en niveau de vie retenues, mais uniquement une approche par foyer fiscal.
 
 <!-- p. 106 -->
-<!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### II - Prélèvements et bases imposables considérés
 
@@ -2991,7 +2918,6 @@ Calculées sur les rémunérations perçues, les cotisations du régime généra
 Les cotisations d’assurances sociales comportent une part employeurs et une part salariale. Les cotisations d’allocations familiales et celles d’accidents du travail sont à la charge exclusive de l’employeur. Au total, le taux de cotisation employeur sur la rémunération atteint plus de 45% et pour les salariés, le taux de cotisation sociale est de l’ordre de 14% (voir les Tableaux 4 et 5).
 
 <!-- p. 107 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 121 -->
 
 ###### Tableau 4 : Taux de cotisations sociales pour les non-cadres
 
@@ -3027,7 +2953,6 @@ Les cotisations d’assurances sociales comportent une part employeurs et une pa
 de 20 salariés. (2) Plafond P au 1er janvier 2007 : 2 682 € / mois. (3) Plafonné à 3P. (4) (4)  Plafonné à 4P. Source : barème social périodique (avril 2007), Direction générale du Trésor et de la politique économique.
 
 <!-- p. 108 -->
-<!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Tableau 5 : Autres cotisations des employeurs
 
@@ -3059,7 +2984,6 @@ La question des cotisations sociales, par exemple celles qui ouvrent droit à pr
 53 Selon la taille de l’entreprise.
 
 <!-- p. 109 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 123 -->
 
 ###### b) Les impôts directs : la CSG, la CRDS et le 2% de prélèvement social
 
@@ -3084,7 +3008,6 @@ Elle est en partie déductible de l’impôt sur le revenu, à hauteur de 5,1% p
 54 Pour prendre en compte les frais liés à la recherche d'emploi, l’assiette des allocations chômage est fixée à 97%. 55 Le taux de CSG est réduit à 3,8% pour les bénéficiaires d'allocations de chômage, de pensions de retraite ou de pensions d'invalidité lorsque le montant net de leur impôt 2006 est inférieur à 61 euros et leur revenu fiscal de référence est égal ou supérieur à un seuil (7 417 euros pour les revenus de 2005, majoré de 1981 euros par demie part supplémentaire ou 991 euros par quart de part supplémentaire). Si le revenu fiscal de référence des bénéficiaires de ces mêmes prestations est inférieur à 7 417 euros (majoré de 1981 euros par demi-part supplémentaire ou 991 euros par quart de part supplémentaire), elles sont totalement exonérées de CSG.
 
 <!-- p. 110 -->
-<!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La réforme du financement de la protection sociale mise en œuvre en 1998 a conduit à une divergence entre le taux de CSG sur les revenus d’activité et le taux plein de CSG sur les pensions. Un écart entre les taux de CSG activité et pensions est donc maintenu depuis 1998, écart égal à 1,3 point entre 1998 et 2005 et à 0,9 point depuis 2005 (voir le Tableau 6 et la Figure 15).
 
@@ -3115,7 +3038,6 @@ CSG pensions (taux plein) CSG activité Source : CPO
 La CSG vise à diversifier le mode de financement de la protection sociale qui reposait essentiellement sur les cotisations sociales. Ce système exerçait une pression accrue sur le coût du travail et pénalisait in fine l’emploi. Il posait également un problème d’équité dans le sens où seuls les revenus du travail étaient imposés alors que la Sécurité sociale s’est généralisée à tous les résidents en France.
 
 <!-- p. 111 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 125 -->
 
 La CSG a donc permis d’alléger le poids des cotisations sociales sur les salaires, de promouvoir un mode de financement plus cohérent avec l’universalisation croissante des prestations de sécurité sociale et enfin de faire contribuer l’ensemble des revenus des ménages (ex : revenus d’activités mais aussi du patrimoine et des jeux), contrairement aux cotisations sociales.
 
@@ -3132,7 +3054,6 @@ La CSG a donc permis d’alléger le poids des cotisations sociales sur les sala
 L’analyse des prélèvements effectuée ci-après n’intègre cependant ni le prélèvement social, ni la contribution additionnelle, en raison de l’indisponibilité des données correspondantes. Le niveau de prélèvements sur les ménages dont le revenu est composé en partie importante par les revenus du patrimoine sera ainsi légèrement sous-estimé.
 
 <!-- p. 112 -->
-<!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### c) L'impôt sur le revenu des personnes physiques
 
@@ -3151,7 +3072,6 @@ Enfin, les plus-values immobilières et sur valeurs mobilières, qui ne font pas
 56 S'agissant des dividendes d'actions perçus à compter du 01.01.2008, susceptibles d'avoir droit à l'abattement de 40%, l’option pour le prélèvement libératoire d'IR au taux global de 29% (18% au titre du prélèvement forfaitaire libératoire + 11% de prélèvements sociaux) est désormais possible. 57 Obligations et autres titres d’emprunt négociables, titres de créances négociables, bons de caisse,… 58 Le taux forfaitaire du prélèvement est désormais fixé à 18% pour les revenus perçus à compter du 01.01.2008 + 11% de prélèvements sociaux, soit un taux global de 29% (27% auparavant).
 
 <!-- p. 113 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 127 -->
 
 ###### d) La taxe d'habitation
 
@@ -3168,7 +3088,6 @@ Entre les revenus initialement perçus par les individus – revenus d’activit
 La Comptabilité nationale présente au niveau macroéconomique la séquence des comptes des ménages. Cette présentation permet de suivre les différentes étapes de la constitution du revenu disponible brut défini comme le revenu dont disposent les ménages français pour la consommation et l’épargne. C’est un concept usuel qui permet notamment d’évaluer l’évolution du pouvoir d’achat. Les soldes des comptes des ménages constituent autant de concepts de revenus qui peuvent s’avérer intéressants dans l’analyse qui est menée ici. Pour autant, il a été jugé nécessaire, compte tenu de l’approche particulière de ce rapport, de retenir d’autres concepts de revenus que ceux usuellement utilisés en macroéconomie.
 
 <!-- p. 114 -->
-<!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Un premier niveau de revenu – le revenu superbrut – représente les revenus perçus au titre de l’utilisation des facteurs de production, travail ou capital, auxquels s’ajoutent les revenus de remplacement (pensions de retraite et indemnités de chômage)59. Les cotisations sociales salariales et employeurs sont prélevées sur ce revenu.
 
@@ -3179,7 +3098,6 @@ Un troisième niveau de revenu – le revenu disponible (entendu cette fois dans
 59 Pour les revenus de remplacement, le revenu superbrut est égal au revenu brut. 60 Voir le rapport particulier "Equité et redistribution intergénérationnelle dans le domaine des transferts sociaux : le cas de la retraite".
 
 <!-- p. 115 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 129 -->
 
 Un dernier niveau de revenu, correspondant à l’ensemble des ressources dont disposent les ménages, constituera pour la suite de cette partie l’indicateur de revenu utilisé. Il s’agit du revenu superbrut défini plus haut – avant tout prélèvement donc – auquel on ajoute les prestations sociales non contributives. Cet agrégat a été retenu puisqu’il est celui qui résume le mieux la capacité contributive d’un ménage (voir la Figure 16).
 
@@ -3206,7 +3124,6 @@ Revenu disponible, approche pouvoir d’achat
 L’analyse de la redistribution intergénérationnelle induite par le système de prélèvements obligatoires sur les revenus nécessite le passage par une étape intermédiaire consistant à comparer les niveaux de revenus instantanés de chaque classe d’âges. En effet, le taux de prélèvement par classe d’âges ne saurait constituer un indicateur suffisant s’il n’était pas tenu compte de la distribution des revenus entre les différents âges de la population. Cette remarque fait écho à la notion d’équité verticale qui suppose que les contribuables ayant les revenus les plus élevés contribuent proportionnellement plus que les autres. Ainsi rien, de ce point de vue, ne doit s’opposer au fait que les classes d’âge disposant des plus hauts revenus aient un taux moyen d’imposition plus élevé que les classes d’âges aux revenus plus modestes. L’impôt sur le revenu, de par son caractère progressif, relève de cette logique d’équité verticale. Une autre notion complémentaire d’équité, l’équité horizontale, suppose pour sa part que les contribuables ayant des revenus égaux – quelle qu’en soit la source – ont un traitement fiscal identique. Selon ce principe, deux ménages d’âges différents ayant le même niveau de revenu devraient subir le même niveau de prélèvements sur les revenus.
 
 <!-- p. 116 -->
-<!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 A titre de remarque liminaire, il est rappelé que, dans les analyses menées ci-après, l’écart entre les approches ménage et niveau de vie résulte de la prise en compte, dans l’approche en niveau de vie, de la composition du ménage. Ainsi, au sein des classes d’âge où le nombre moyen d’unités de consommation par ménage est élevé, on observe un écart plus important entre les deux approches. Cet écart se réduit au sein des classes d’âge les plus jeunes et des plus âgés.
 
@@ -3223,7 +3140,6 @@ ménages âgés de 20 à 60 ans, le pic étant atteint entre 50 et 54 ans. Aprè
 - les prestations sociales non contributives constituent une source de revenu importante pour les ménages âgés de 30 à 50 ans. Ceci résulte essentiellement des aides apportées au moment des naissances et ultérieurement pour assurer l’entretien, l’éducation ou la garde de enfants. Les ménages de moins de 50 ans représentent en effet près de 90% des bénéficiaires de prestations familiales. Il existe également des minima sociaux spécifiques à chaque tranche d’âges : l’allocation de parent isolé plutôt destinée aux jeunes ménages, le revenu minimum d’insertion concerne surtout les jeunes et les individus de 50-59 ans, enfin le minimum vieillesse s’adresse en majorité aux personnes de plus de 65 ans. Toutes ces prestations sociales sont totalement exonérées de prélèvements ;
 
 <!-- p. 117 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 131 -->
 
 - les revenus du patrimoine progressent continûment jusqu’à 64 ans
 
@@ -3310,7 +3226,6 @@ Age de l'individu - approche en niveau de vie
 61 Voir le rapport particulier " Les transferts intergénérationnels familiaux ".
 
 <!-- p. 118 -->
-<!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Revenus du patrimoine Prestations non contributives
 
@@ -3431,7 +3346,6 @@ En agrégeant ces différentes sources de revenus et en y imputant les prélève
 62 Dans la suite, on utilisera indifféremment ressources et revenus pour désigner l’ensemble des ressources à disposition du ménage, c'est à dire avant tout prélèvement.
 
 <!-- p. 119 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 133 -->
 
 ###### passage à la retraite. Ainsi les classes d’âge correspondant à la fin de la vie active (entre 50 et 60 ans) sont celles qui disposent du niveau de ressources le plus élevé63 (voir la Figure 18).
 
@@ -3482,7 +3396,6 @@ Age de l'individu - approche en niveau de vie Sources : INSEE, SRCV-SILC 2005, p
 prépondérante de l’ensemble des prélèvements pesant sur les ressources des ménages. Elles ont, par nature, un profil semblable à celui des revenus d’activité qui en constituent la base ; 63 Les deux approches retenues font apparaître des niveaux absolus différents du fait de la prise en compte, dans l’approche en niveau de vie des effets d’échelle. Néanmoins, les profils généraux aboutissent globalement aux mêmes conclusions.
 
 <!-- p. 120 -->
-<!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - de la même façon, le profil par âge des cotisations sociales salariales est à rapprocher de celui des revenus d’activité ; - l’impôt sur le revenu et la CSG constituent la majeure partie des
 
@@ -3567,7 +3480,6 @@ Age de l'individu - approche en niveau de vie
 [^1]: 1 000
 
 <!-- p. 121 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 135 -->
 
 ###### Impôt sur le revenu (y.c la prime pour
 
@@ -3728,7 +3640,6 @@ La Figure 20 présente l’ensemble des prélèvements obligatoires sur les reve
 Lorsque l’on retire les cotisations sociales de l’analyse sur les prélèvements, les ménages et individus âgés entre 50 et 60 ans sont toujours les plus imposés mais l’écart relatif par rapport aux autres classes d’âges est moins marqué.
 
 <!-- p. 122 -->
-<!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 20 : Les prélèvements sur les revenus, en euros
 
@@ -3813,7 +3724,6 @@ Seules les dépenses fiscales en réduction d’impôt représentant plus de 100
 64 Les montants présentés dans ce paragraphe sur les dépenses fiscales ont été élaborés à partir d’une source fiscale. Par conséquent, l’entité étudiée est la personne de référence du foyer (et non du ménage).
 
 <!-- p. 123 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 137 -->
 
 <!-- tableau id=p123-t203 pages=123 -->
 - **Titre** : Tableau 7 : Les dépenses fiscales par âge de la personne de référence du foyer, en euros
@@ -3843,7 +3753,6 @@ Le profil par âge du taux moyen d’imposition présente deux paliers (voir les
 65 Crédit garde d’enfant, crédit d’impôt apprentissage, réduction prêt à la consommation, réduction frais de scolarisation, réduction investissement DOM-TOM, réduction cotisations syndicales, réduction Fonds commun de placement dans l’innovation.
 
 <!-- p. 124 -->
-<!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce profil par âge du taux moyen d’imposition présente de profondes similitudes avec les observations que l’on peut faire des comportements individuels sur le marché du travail. Jusqu’à 55 ans, les individus sont présents sur le marché du travail et ont un profil de ressources globalement croissant. Puis, à partir de 55 ans, certains individus se retirent du marché du travail, souvent dans le cadre de préretraites négociées ; entre 60 ans et 64 ans, une part importante d’individus peut justifier de la durée d’assurance requise pour partir en retraite à taux plein et se retire donc du marché du travail ; après 65 ans enfin, la retraite à taux plein est accordée sans condition66 et correspond donc à un âge de départ massif à la retraite.
 
@@ -3854,7 +3763,6 @@ Il existe une troisième spécificité du système fiscal français, qui n’est
 66 Dès 65 ans, un individu peut prétendre à une retraite à taux plein (50 %), même si le nombre de trimestres d'assurance requis n’est pas réuni. En revanche, si la durée validée dans le régime général est inférieure à la durée de référence exigée suivant l’année de naissance, la pension de retraite sera minorée. Il est alors possible de continuer à travailler au-delà de 65 ans pour rallonger la durée validée.
 
 <!-- p. 125 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 139 -->
 
 Au total, il apparaît que l’imposition directe sur les revenus opère une redistribution intergénérationnelle instantanée des classes d’âge d’actifs en fin de carrière (entre 50 et 60 ans) vers les classes d’âge plus jeunes et plus âgés. La redistribution s’opère via le caractère progressif de l’impôt sur le revenu, les revenus ayant globalement tendance à augmenter durant la vie active puis à baisser par la suite. Le poids des prestations exonérées de prélèvements, notamment les allocations familiales pour les classes d’âge intermédiaires, joue également un rôle en terme de redistribution intergénérationnelle. Enfin, parce qu’ils sont moins présents sur le marché du travail, les plus jeunes et les plus âgés, aux revenus par conséquent plus modestes, tirent une part appréciable de leurs ressources initiales des revenus de remplacement, qui bénéficient de taux de CSG inférieurs, voire d’exonérations, partielles ou complètes.
 
@@ -3943,7 +3851,6 @@ L’analyse de la répartition par âge des prélèvements obligatoires sur le p
 Réalisée par l’INSEE auprès d’environ 15 000 ménages tous les six ans environ depuis 1986, l’enquête Patrimoine observe en évolution la distribution des patrimoines (immobilier, financier et professionnel) des ménages et les taux de détention des différents actifs patrimoniaux. Elle comporte aussi une information très complète sur les facteurs explicatifs des comportements patrimoniaux : biographie familiale et professionnelle, héritages et donations, revenus et situation financière, motifs pour lesquels le ménage détient ou ne détient pas un certain type d’actif. Afin de favoriser l'étude du patrimoine des ménages aisés et celle du patrimoine professionnel, le plan de sondage de l’enquête sur-représente les indépendants, les cadres, les retraités et les ménages habitant dans les quartiers riches.
 
 <!-- p. 127 -->
-<!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### II - Prélèvements et bases imposables considérés
 
@@ -3960,7 +3867,6 @@ Tout propriétaire d’une propriété bâtie ou non bâtie est soumis en princi
 67 Titulaires de l’allocation supplémentaire versée par le fonds de solidarité vieillesse ou le  fonds spécial d’invalidité, les redevables de plus de 75 ans dont les revenus n’excèdent pas un certain seuil, les titulaires de l’allocation aux adultes handicapés dont les revenus n’excèdent pas un certain seuil.
 
 <!-- p. 128 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 143 -->
 
 ###### Encadré n°10 : L'impôt de solidarité sur la fortune (ISF)
 
@@ -3979,7 +3885,6 @@ Le patrimoine68 déclaré est très inégalement réparti dans la population fra
 Le revenu est un déterminant direct des capacités d’épargne des ménages et donc de la possibilité de constituer un patrimoine. Ainsi, plus les revenus sont élevés, plus le niveau de patrimoine augmente. 68 Il s’agit du patrimoine brut.
 
 <!-- p. 129 -->
-<!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’âge est également un déterminant majeur du niveau de détention du patrimoine. Ainsi, la littérature contemporaine alloue un rôle particulier à l’âge dans les comportements patrimoniaux (hypothèse du cycle de vie). L’hypothèse du cycle de vie repose sur l’idée que les jeunes ménages sont incités à accumuler un patrimoine qui sera consommé après le départ à la retraite (et la baisse de revenu correspondante). Après une phase d’endettement et d’épargne, donc de constitution du patrimoine aux âges les plus jeunes, suit une phase de désépargne aux âges avancés. Ainsi, le profil des montants de patrimoine est croissant jusque 60-64 ans puis a tendance à décroître par la suite.
 
@@ -3990,7 +3895,6 @@ Il existe enfin une troisième hypothèse qui reposerait sur le fait que, passé
 69 Sur les effets de générations et leur lien avec le niveau de patrimoine, on pourra se reporter au dossier Epargne et patrimoine des ménages dans l’Economie Française (INSEE), édition 2006. 70 Arrondel L., Guillaumat-Tailliet F., Verget D., « Montants du patrimoine des actifs : qualité et représentativité des déclarations des ménages », Economie et Statistiques n°296-297, pp.154-164, INSEE, 1996.
 
 <!-- p. 130 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 145 -->
 
 Le niveau de patrimoine croît jusqu’à 65 ans, atteignant alors un peu plus de 300 000 € par ménage et décroît par la suite. Les ménages initient donc le mouvement de désépargne entre 65 et 70. Jusqu’à 55 ans, les biens immobiliers constituent la majeure partie du patrimoine des ménages. Après 55 ans, les besoins en logement des ménages étant moindres (la part de ces ménages ayant encore leurs enfants à domicile est faible), le patrimoine financier est légèrement majoritaire.
 
@@ -4089,7 +3993,6 @@ Moins de 30 ans 84,7 4,4 42,7 13,8 25,5 16,4 13,7 4,4 De 30 à 39 ans 82,6 9 47,
 ###### Livrets
 
 <!-- p. 132 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 147 -->
 
 ### IV - Le taux d'imposition du patrimoine croît avec l’âge
 
@@ -4114,7 +4017,6 @@ Le profil par âge des niveaux de prélèvements sur le patrimoine est proche de
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 On peut à nouveau, comme cela a été fait pour la consommation et le revenu, mettre le niveau de prélèvements en regard de la base taxable. Ici, le calcul n’a pas la pertinence empirique des taux implicites sur la consommation et le revenu dans la mesure où l’impôt de solidarité sur la fortune porte sur le patrimoine net et non sur le patrimoine brut.
 
@@ -4161,7 +4063,6 @@ Sources : direction générale des finances publiques et enquête Revenus fiscau
 # ÉVOLUTION DES PRÉLÈVEMENTS OBLIGATOIRES
 
 <!-- p. 135 -->
-<!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Après avoir mis à plat la répartition actuelle des prélèvements obligatoires par tranche d’âges, il est intéressant d’examiner les conséquences en termes intergénérationnels d’une évolution des prélèvements fiscaux et sociaux. Pour ce faire, il est procédé à une analyse de différents scénarios de changements du système fiscal français, en s’appuyant, le cas échéant, sur une approche historique des principales mesures fiscales mises en œuvre depuis une dizaine d’années et de leur résultat sur la répartition de la charge fiscale par tranche d’âges.
 
@@ -4186,7 +4087,6 @@ Les résultats présentés ci-dessous peuvent indifféremment être interprété
 Enfin, ces résultats sont généralement présentés selon des variantes, incluant et excluant les cotisations sociales. Si l’on considère pour chaque classe d’âges le poids relatif de chaque prélèvement dans le montant total (voir la Figure 25), il apparaît effectivement que les cotisations sociales déforment fortement le « profil » des prélèvements pour les classes d’âges actives (jusqu’à 65 ans), en « écrasant » la charge des contributions de nature fiscale. Si la TVA représente ainsi plus de 40% des prélèvements hors cotisations des 20-29 ans et moins de 40% pour les ménages les plus âgés, elle ne compte que pour moins de 20% de la totalité des prélèvements des 20-29 ans, contre plus de 30% pour les ménages les plus âgés.
 
 <!-- p. 137 -->
-<!-- entete-page: 152 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figures 25 : Répartition des différents prélèvements par classe d’âges hors cotisations sociales (à gauche)
 
@@ -4279,7 +4179,6 @@ La TVA représente le principal prélèvement fiscal sur les ménages, avec des 
 71 Au taux super-réduit de 2,1% et au taux réduit de 5,5%. 72 Au taux normal à 19,6%.
 
 <!-- p. 138 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 153 -->
 
 ###### - une augmentation très forte après 60 ans en raison d’une diminution forte des biens et services taxés au taux normal et de la prépondérance croissante avec l’âge de l’alimentation dans le panier de consommation.
 
@@ -4330,7 +4229,6 @@ Une évolution de la TVA aura donc des conséquences intergénérationnelles dis
 Par ailleurs, la TVA supportée directement par les ménages, d’un montant supérieur à 80 milliards d'euros en 2006, ne compte pas pour la totalité de la TVA perçue par l’État, soit environ 130 milliards d'euros. Même s’il s’agit d’un prélèvement sur la consommation finale grâce au dispositif de déduction de la TVA pour les entreprises, un quart environ du prélèvement est malgré tout opéré sur le secteur productif et marginalement sur les administrations publiques. Cette contribution des entreprises est, par ailleurs, différenciée selon le type de taux de TVA : le secteur productif représente ainsi près de 40% des recettes de TVA au taux normal mais moins de 25% des recettes de TVA au taux réduit (voir la Figure 27). L’impact intergénérationnel d’une évolution globale de la TVA est donc également conditionné par la structure des dépenses de consommation des entreprises.
 
 <!-- p. 139 -->
-<!-- entete-page: 154 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 27 : Poids de chaque redevable dans la TVA perçue selon le taux
 
@@ -4361,7 +4259,6 @@ prélèvements obligatoires supporté par chaque classe d’âges (colonne 3), r
 ###### consommation varie selon l’âge avec une décroissance pour les ménages les plus âgés (colonne 4).
 
 <!-- p. 140 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 155 -->
 
 <!-- tableau id=p140-t203 pages=140 -->
 - **Titre** : Tableau 9 : Conséquences intergénérationnelles d’une hausse homothétique de la TVA de l’équivalent de 0,1 point de PIB
@@ -4449,7 +4346,6 @@ Montant de la hausse / revenu disponible
 [^80]: 80 - 89
 
 <!-- p. 141 -->
-<!-- entete-page: 156 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### La simulation d’une hausse uniforme de la TVA de 0,1 point de PIB emporte les commentaires suivants :
 
@@ -4470,7 +4366,6 @@ Au total, si une évolution uniforme de la TVA à la hausse modifierait le poids
 Un deuxième scénario consiste à ne modifier que le taux réduit de TVA, pour un montant équivalent à 0,1 point de PIB (soit 1,8 milliard d'euros). Sur un montant total de 13,4 milliards d'euros, une telle évolution, à la hausse par exemple, reviendrait à faire passer le taux réduit de 5,50% à 6,24%. Ce nouveau taux réduit peut alors être appliqué aux dépenses de consommation concernées pour chacune des classes d’âges étudiées. Il en ressort une hausse de TVA pour les ménages supérieure à 1,3 milliard d'euros, le solde étant à la charge des entreprises et des administrations publiques.
 
 <!-- p. 142 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 157 -->
 
 ###### Figures 29 : Conséquences intergénérationnelles d’une hausse du taux réduit de la TVA
 
@@ -4543,7 +4438,6 @@ Montant de la hausse / revenu disponible
 du taux réduit de TVA de 5,50 à 6,24% pèserait proportionnellement plus lourdement sur les ménages les plus jeunes et, surtout, sur les ménages les plus âgés. Les ménages de 30-39 ans verraient ainsi le montant de leurs impôts augmenter globalement de plus de 0,6% contre entre 0,4 et 0,5% pour les ménages de 50 à 64 ans et plus de 0,6% pour les plus de 65 ans ;
 
 <!-- p. 143 -->
-<!-- entete-page: 158 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - sur l’ensemble des prélèvements obligatoires, une hausse du taux
 
@@ -4558,7 +4452,6 @@ Comme dans le scénario précédent, il apparaît au total qu’une évolution �
 Un troisième scénario consiste à ne modifier que le taux normal de TVA, pour un montant équivalent à 0,1 point de PIB (soit 1,8 milliard d'euros). Sur un montant total de 117,6 milliards d'euros, une telle évolution, à la hausse par exemple, reviendrait à faire passer le taux normal de 19,60% à 19,90%. Ce nouveau taux normal peut alors être appliqué aux dépenses de consommation concernées pour chacune des classes d’âges étudiées. Il en ressort une hausse de TVA pour les ménages supérieure à 1,1 milliard d'euros le solde étant à la charge des entreprises et des administrations publiques.
 
 <!-- p. 144 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 159 -->
 
 ###### Figures 30 : Conséquences intergénérationnelles d’une hausse du taux normal de la TVA
 
@@ -4627,7 +4520,6 @@ Les conclusions qui peuvent être tirées de ce scénario sont globalement sembl
 [^80]: 80 - 89
 
 <!-- p. 145 -->
-<!-- entete-page: 160 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### 4 - Scénario d'une évolution de la TVA ciblée sur les produits alimentaires gras et sucrés et les services de restauration rapide
 
@@ -4636,7 +4528,6 @@ Un dernier scénario permet d’envisager un alignement ciblé de la TVA sur les
 Pour dégager les conséquences en termes intergénérationnels d’une telle évolution de la fiscalité, le travail conduit ici a consisté à simuler le passage du taux de TVA sur l’ensemble des produits alimentaires gras et sucrés et des services de restauration rapide du taux réduit de 5,5% au taux normal de 19,6%. Ont été retenues, à ce titre, les catégories de dépenses 01114 (pâtisseries telles que gâteaux, tartes, tourtes, quiches, pizzas), 0115 (huiles et graisses), 0118 (sucre, confiture, miel, sirop, chocolat et confiserie) et 1111 (restaurants et cafés), dans la nomenclature internationale des dépenses COICOP. Cette approche est naturellement grossière et ne préjuge pas de l’inopportunité politique de son application concernant des produits alimentaires de base et des secteurs économiques à forte intensité de main d’œuvre mais vise à dégager quelques résultats simples, qui peuvent éclairer un choix de politique fiscale plus ciblé à l’aune de la démarche intergénérationnelle.
 
 <!-- p. 146 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 161 -->
 
 ###### Figures 31 : Conséquences intergénérationnelles d’une hausse ciblée de la TVA sur les produits alimentaires gras et sucrés et sur les services de restauration rapide
 
@@ -4709,7 +4600,6 @@ Montant de la hausse / revenu disponible
 [^80]: 80 - 89
 
 <!-- p. 147 -->
-<!-- entete-page: 162 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - sur l’ensemble des prélèvements obligatoires, cette hausse ciblée
 
@@ -4724,7 +4614,6 @@ La variante analytique présentée consiste à simuler une hausse homothétique 
 73 La hausse de la CSG aurait un impact sur l’impôt sur le revenu du fait de la déductibilité partielle de la CSG sur le revenu imposable (à hauteur de 5,1% pour les revenus d’activité, de 4,2% sur les pensions de retraite et d’invalidité et de 3,8% pour les autres revenus de remplacement). Cet effet n’est pas pris en compte dans cette simulation mais, s’il l’était, il ne modifierait que très marginalement les résultats présentés ici.
 
 <!-- p. 148 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 163 -->
 
 ###### 1 - Scénario de hausse homothétique de la CSG totale et de la CRDS
 
@@ -4754,7 +4643,6 @@ Le profil des conséquences intergénérationnelles en termes d’évolution des
 ###### Lecture : dans ce tableau, les prélèvements obligatoires s’entendent hors cotisations sociales.
 
 <!-- p. 149 -->
-<!-- entete-page: 164 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figures 32 : Conséquences intergénérationnelles d’une hausse homothétique de la CSG-CRDS de l’équivalent de 0,1 point de PIB
 
@@ -4825,7 +4713,6 @@ Montant de la hausse / revenu disponible
 [^80]: 80 - 89
 
 <!-- p. 150 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 165 -->
 
 - compte tenu de la structure relative des prélèvements obligatoires des jeunes et des plus âgés, une hausse de la CSG-CRDS induirait une augmentation plus importante des prélèvements hors cotisations sociales pour les classes d’âges les plus jeunes (inférieures à 60 ans) que pour les classes d’âge les plus âgées. La part de la CSG-CRDS dans les prélèvements obligatoires se situe en effet autour de 24% pour les ménages dont la personne de référence a moins de 60 ans ; cette part est inférieure à 20% pour les ménages de plus de 60 ans. Ainsi, en moyenne, pour les ménages âgés de moins de 60 ans, une hausse uniforme de 1,8 milliard d'euros de CSG-CRDS induirait une accentuation de la pression fiscale (hors cotisations sociales) de l’ordre de 0,8% contre en moyenne 0,6% pour les ménages de plus de 60 ans ;
 
@@ -4838,7 +4725,6 @@ Montant de la hausse / revenu disponible
 L'alignement du taux de CSG pensions (6,6 %) sur le taux de CSG activité (7,5 %) concernerait exclusivement les titulaires d’une pension de retraite, soit pour l’essentiel, les plus de 60 ans. Il correspondrait à une ressource supplémentaire de 5,3 milliards d'euros par an pour la Sécurité sociale.
 
 <!-- p. 151 -->
-<!-- entete-page: 166 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figures 33 : Conséquences intergénérationnelles d’un alignement du taux de la CSG pensions sur le taux de la CSG activité
 
@@ -4915,7 +4801,6 @@ Montant de la hausse / revenu disponible
 Les conséquences intergénérationnelles d’un tel alignement sont univoques. Elles correspondent à une hausse sensible des prélèvements obligatoires sur les plus de 60 ans (de l’ordre de 6% pour les ménages dont la personne de référence a entre 60 et 64 ans et d’environ 9% pour les ménages de plus de 65 ans). En termes de revenu disponible, la hausse de prélèvements est comprise entre 2 et 2,7% pour les plus de 60 ans, avec un maximum atteint pour la tranche d’âges 65-69 ans.
 
 <!-- p. 152 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 167 -->
 
 ### III - Evolution des cotisations sociales
 
@@ -4940,7 +4825,6 @@ Les allègements de cotisations sociales patronales sur les bas salaires ont con
 - la forme de l’exonération a elle aussi été modifiée, les mesures en marche d’escalier ayant laissé la place aux mesures linéairement dégressives.
 
 <!-- p. 153 -->
-<!-- entete-page: 168 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p153-t204 pages=153 -->
 - **Titre** : Tableau 11 : Évolution des cotisations sociales patronales de sécurité sociale au niveau du SMIC
@@ -4963,7 +4847,6 @@ Les allègements de cotisations sociales patronales sur les bas salaires ont con
 74Maladie 12,8 % ; famille 5,4 % ; vieillesse 9,8 % ; accidents du travail 2,2 %.
 
 <!-- p. 154 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 169 -->
 
 Au 1er juillet 2007, l’allègement maximal pour les entreprises de plus de 20 salariés est de 26 points de cotisations sociales patronales pour un salaire horaire égal au SMIC. Le montant de l’allégement en euros décroît ensuite linéairement lorsque le salaire horaire augmente, et devient nul au-delà de 1,6 SMIC. À partir du 1er juillet 2007, les entreprises de moins de 20 salariés bénéficient d’un régime plus favorable : la forme du barème et le seuil de sortie sont les mêmes que pour les entreprises de plus de 20 salariés, en revanche le taux maximal de l’allègement (au niveau du SMIC horaire) est plus élevé : 28,1 points. Ce chiffre de 28,1 points correspond au total des cotisations patronales de sécurité sociale, à l’exception des cotisations accidents du travail et maladies professionnelles (ATMP) dont les taux sont modulés selon les caractéristiques des entreprises.
 
@@ -5016,7 +4899,6 @@ Tous ces allègements ont pu avoir un impact différencié sur les différentes 
 75 Taux applicables à une entreprise du secteur privé située en Ile-de-France et employant plus de 20 salariés.
 
 <!-- p. 155 -->
-<!-- entete-page: 170 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Entre 60 et 65 ans, ce même taux de cotisation est également inférieur au taux « normal ». Cette situation peut s’expliquer d’une part par le fait que la trajectoire salariale des plus âgés, même si elle est croissante (effet d’âge), est initiée à un point plus bas que pour les générations les plus jeunes et aboutit donc in fine à un niveau de salaire non nécessairement supérieur à celui des classes d’âge plus jeunes (effet de génération), d’autre part par le fait que les plus âgés ont pu avoir à consentir des efforts sur leur salaire en vue de conserver leur emploi.
 
@@ -5081,7 +4963,6 @@ Montant de la hausse / ressources totales Source : CPO
 [^80]: 80 - 89
 
 <!-- p. 156 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 171 -->
 
 Par rapport à la variante précédente sur la CSG-CRDS, le profil de l’augmentation de prélèvements obligatoires induite par la hausse des cotisations sociales distingue encore plus nettement les ménages de moins de 60 ans de ceux de plus de 60 ans. Comme le nombre d’individus actifs au sein de ménages où la personne de référence a plus de 65 ans est très faible, une hausse des cotisations sociales de 0,1 point de PIB aurait très peu d’effet sur ces ménages (moins de 0,1% de pression fiscale supplémentaire). La hausse des cotisations reposerait donc quasi exclusivement sur les ménages de moins de 60 ans, avec une progression moyenne de la pression fiscale de l’ordre de 0,9%. Les ménages de 60-64 ans sont dans une situation intermédiaire : pas encore complètement sortis du marché du travail mais en proportion moins présents que les classes d’âge plus jeunes, ils verraient leur niveau de prélèvements augmenter de 0,2%.
 
@@ -5092,7 +4973,6 @@ Depuis 2000, l’État a engagé de profondes réformes de l’impôt sur le rev
 76 Pour limiter les effets d'une double imposition économique des bénéfices des sociétés soumises à l'impôt sur les sociétés, lorsque ceux-ci étaient distribués sous forme de dividendes, le législateur avait mis en place un régime de crédit d'impôt appelé « avoir fiscal ». Le mécanisme de l'avoir fiscal consiste à attribuer un crédit d'impôt au bénéficiaire du dividende. L'avoir fiscal constituant lui-même un revenu, celui-ci était donc intégré au revenu imposable du contribuable qui l'imputait sur l'impôt sur le revenu, et en cas d'excédent l'avoir fiscal excédentaire était remboursable. 77 De 50% lors de sa mise en place, le taux de l’abattement a été revu à la baisse et s’établit à 40% depuis 2007.
 
 <!-- p. 157 -->
-<!-- entete-page: 172 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Encadré n°12 : Évolution de l’impôt sur le revenu depuis 2001
 
@@ -5111,7 +4991,6 @@ La loi de finances initiale pour 2007 reprend l’allègement engagé depuis 200
 78 Les impôts concernés par ce plafonnement sont : l’impôt sur le revenu (imposition au barème progressif ou à un taux forfaitaire), les contributions et prélèvements sociaux sur les revenus du patrimoine, d’activité et de remplacement ou sur les produits de placements (contribution sociale généralisée -CSG-, contribution pour le remboursement de la dette sociale -CRDS-, prélèvement social de 2% et contribution additionnelle de 0,3% à ce prélèvement), l’impôt de solidarité sur la fortune (ISF), la taxe d’habitation et la taxe foncière sur les propriétés bâties et non bâties concernant la résidence principale et certaines taxes additionnelles à celles-ci.
 
 <!-- p. 158 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 173 -->
 
 ###### Figure 37 : Taux marginal supérieur de l’impôt sur le revenu (en%)
 
@@ -5142,7 +5021,6 @@ Une autre manière d’illustrer les baisses d’impôt sur le revenu depuis 200
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: 174 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, la baisse d’impôt sur le revenu entre 2000 et 2007 s’est élevée à près de 21 milliards d'euros. Autrement dit, toutes choses égales par ailleurs et à barème inchangé depuis 2000, l’impôt sur le revenu serait aujourd’hui 21 milliards d'euros plus élevé. Plus du tiers de cette baisse a été réalisée dès 2001 avec 7,3 milliards d'euros d’économie d’impôt liée.
 
@@ -5170,7 +5048,6 @@ La baisse de l’impôt sur le revenu a bénéficié à tous les contribuables m
 Du fait de la progressivité de l’impôt sur le revenu et comme la baisse n’a pas toujours été uniforme au sein des tranches d’imposition, la baisse d’impôt entre 2000 et 2007 sur le revenu n’a pas profité de manière homogène aux différentes classes d’âge. Ainsi, les baisses d’impôt sur le revenu décidées en 2001 et 2002 ont majoritairement profité aux foyers imposés aux taux marginaux inférieurs, c’est-à-dire les foyers les plus jeunes et les plus âgés. Les foyers de 20 à 29 ans ont ainsi vu leur impôt sur le revenu diminuer de près de moitié et ceux de 30 à 39 ans de 35%. Au-delà de 70 ans, les baisses d’impôt sur  le revenu ont atteint près de 30% tandis qu’entre 50 et 70 ans, ces baisses de revenu, bien que substantielles ont été légèrement inférieures.
 
 <!-- p. 160 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 175 -->
 
 ###### Figure 38 : Taux d’imposition apparents sur le revenu
 
@@ -5253,7 +5130,6 @@ Seul l’effet des changements successifs du barème a été discuté jusqu’ic
 ###### Source : CPO; données de l’INSEE
 
 <!-- p. 161 -->
-<!-- entete-page: 176 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La prime pour l’emploi est restée concentrée sur les plus jeunes (les moins de 30 ans bénéficient du tiers de la prime pour l’emploi) mais a provoqué des transferts entre générations. Elle a en particulier moins bénéficié aux classes d’âge intermédiaires (entre 30 et 49 ans) qu’aux autres classes d’âge.
 
@@ -5268,7 +5144,6 @@ Les calculs qui suivent sont fondés sur une valeur du CO2 fixée, pour 2012, au
 80 Par exemple, pour les carburants : la congestion, l’insécurité routière, les nuisances sonores et l’impact sur la santé. 81 Ce qui est le cas pour toutes les taxes existantes à l’exception de la TIPP sur le super en zone interurbaine et de la TIPP diesel professionnel (étant entendu que le Grenelle de l’environnement a prévu la mise en place d’une éco-redevance kilométrique pour les poids lourds, exclusive d’une taxation additionnelle du CO2 sur le gazole utilisé par les transporteurs routiers). A cet égard, le différentiel actuel de taxation entre l’essence et le gazole pour les particuliers n’est pas justifié au vu  des coûts pour la collectivité liés à leurs externalités respectives. 82 Commissariat général du Plan (2001), Transports : choix des investissements et coûts des nuisances. Rapport du groupe de travail présidé par Marcel Boiteux, Rapporteur général Luc Baumstark. La Documentation française, Paris.
 
 <!-- p. 162 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 177 -->
 
 Le Tableau 14 retrace les différentes étapes du calcul présenté en annexe pour chaque classe d’âges. Ici, à la différence des variantes précédentes, la hausse de prélèvements sur les produits énergétiques concernés n’est pas uniforme entre les classes d’âge. Cette hausse dépend du niveau de consommation initiale en ces mêmes produits (voir la Figure 40). Ainsi, pour les ménages de 80 à 89 ans, la création de la taxe carbone induirait une hausse des prélèvements en TIPP, TICGN et TICC de plus de 40% contre 10% pour les ménages de 20-29 ans.
 
@@ -5294,7 +5169,6 @@ Le Tableau 14 retrace les différentes étapes du calcul présenté en annexe po
 L’examen des consommations de produits pétroliers montre notamment que la dépense de carburants suit une courbe croissante avec l’âge jusqu’à 54 ans puis décroît substantiellement. En revanche, les dépenses de consommations en combustibles liquides croissent continûment avec l’âge pour atteindre leur maximum après 70 ans.
 
 <!-- p. 163 -->
-<!-- entete-page: 178 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 40: Dépense de consommation en combustibles liquides et en carburants par ménage (en €)
 
@@ -5373,7 +5247,6 @@ liquides et carburants sont assez marqués du point de vue intergénérationnel 
 [^80]: 80 - 89
 
 <!-- p. 164 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 179 -->
 
 ###### - ces deux effets se neutralisent pour les ménages âgés de 20 à
 
@@ -5422,7 +5295,6 @@ Evolution des PO par ménage
 [^80]: 80 - 89
 
 <!-- p. 165 -->
-<!-- entete-page: 180 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 0,60%
 
@@ -5475,7 +5347,6 @@ Jusqu’au début des années 1990, le développement de la protection sociale a
 Cependant, les cotisations sociales demeurent en France à un niveau élevé par rapport à la situation de pays comparables pour des niveaux de salaire moyens. D’après l’OCDE, la part des cotisations sociales employeurs et salariés dans la masse salariale était en France la plus élevée de l’OCDE en 2006, avec 55% contre 42% en Allemagne, 20% au Royaume-Uni et 15% aux États-Unis (voir la Figure 43). Rappelons que l’impact sur le coût du travail de ce niveau élevé de cotisations de sécurité sociale a été résolu, pour ce qui est des travailleurs non qualifiés, par les allègements ciblés de cotisations (voir la Figure 44).
 
 <!-- p. 167 -->
-<!-- entete-page: 182 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 43 : Taux apparents de cotisations sociales dans les pays de l’OCDE en 2006
 
@@ -5508,7 +5379,6 @@ Rep. Slovaque
 ###### Source : OCDE
 
 <!-- p. 168 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 183 -->
 
 Plusieurs pistes de réflexion sont communément avancées pour réformer le financement de la protection sociale française, avec pour objectif l’amélioration de la compétitivité économique et pour point commun la réduction du poids des cotisations sociales.
 
@@ -5529,7 +5399,6 @@ Seront rappelés dans les développements qui suivent les principaux enjeux éco
 L’une des limites des simulations réalisées ci-après tient aussi à leur caractère statique et purement comptable. Il est ainsi fort probable que des effets liés aux mécanismes institutionnels ou au fonctionnement du marché du travail viendraient se mêler aux effets de premier tour présentés ici.
 
 <!-- p. 169 -->
-<!-- entete-page: 184 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Par exemple, les tensions inflationnistes84 liées à la TVA sociale ne seraient pas subies de manière homogène par chaque classe d’âges, certaines étant davantage protégées que d’autres, notamment par des mécanismes institutionnels. Ainsi les ménages les plus âgés, dont l’essentiel du revenu est composé des pensions de retraite, sont prémunis contre les effets inflationnistes de la TVA sociale par le biais de l’indexation automatique des pensions sur l’inflation. Ce même facteur institutionnel s’appliquerait aux individus rémunérés au salaire minimum. En revanche, pour les salariés rémunérés au-delà du salaire minimum, le pouvoir de négociation jouerait un rôle important et de celui-ci dépendrait la variation ex-post du taux apparent de prélèvement. Par suite, cette indexation éventuelle (partielle ou complète) des salaires augmenterait les coûts de production des entreprises, qui serait à nouveau incitées à augmenter leurs prix pour compenser l'effet sur leurs résultats. Dès lors, la conjonction du relèvement de la TVA et d'une indexation uniforme des revenus sur l'inflation globale est susceptible d'avoir des effets redistributifs supplémentaires à terme.
 
@@ -5546,7 +5415,6 @@ Historiquement, ce mouvement a accompagné un transfert progressif de cotisation
 84 D’après les simulations macroéconomiques réalisées par la direction générale du Trésor et des politiques économiques dans le cadre du groupe de travail sur l’élargissement de l’assiette des cotisations employeurs de sécurité sociale, un an après la mise en place de la TVA sociale, les prix à la consommation seraient supérieurs de 0,14% à leur valeur de compte central.
 
 <!-- p. 170 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 185 -->
 
 ###### - la part des cotisations sociales à la charge des employeurs est en
 
@@ -5570,7 +5438,6 @@ décroissance continue depuis 1975 (58% en 1975 contre 44% en 2006). Ce mouvemen
 85 Les comptes d’emplois de distribution secondaire du revenu des ménages sont, au sens de la Comptabilité nationale, les impôts sur le revenu (D51), les autres impôts courants (D59), les cotisations sociales effectives à la charge des employeurs (D6111), les cotisations sociales salariées (D6112), les cotisations des non salariés (D6113), les cotisations sociales imputées (D612), les primes nettes d'assurance dommage (D71) et les transferts courants divers versés (D75). Ne sont retenus ici que quatre prélèvements : les impôts sur le revenu et les trois types de cotisations sociales effectives. Le montant de chacun est rapporté à la somme des quatre prélèvements. La somme pour chacune des années est égale à 100% aux arrondis près.
 
 <!-- p. 171 -->
-<!-- entete-page: 186 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 45 : Évolution relative des principaux comptes d’emplois de distribution secondaire du revenu des ménages entre 1959 et 2006
 
@@ -5615,7 +5482,6 @@ Source : Comptabilité nationale
 Un tel transfert peut à nouveau être envisagé pour poursuivre la baisse du coût du travail, en procédant à la simulation d’une substitution de cotisations sociales (employeurs et salariales) par une hausse de la CSG à hauteur de 0,1 point de PIB soit 1,8 milliard d'euros. Sur un montant total de cotisations de 339,1 milliards d'euros et de CSG de 52,6 milliards d'euros, ce transfert représente respectivement une baisse de 0,5% des cotisations et une hausse de 3,4% de la CSG. Ces évolutions sont appliquées de manière homothétique sur chacune des classes d’âges.
 
 <!-- p. 172 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 187 -->
 
 ###### Figure 46 : Conséquences intergénérationnelles d’un transfert de cotisations sociales vers la CSG de l’équivalent de 0,1 point de PIB
 
@@ -5664,7 +5530,6 @@ La TVA sociale consiste à substituer de la TVA aux cotisations sociales employe
 Comme la TVA taxe les différents biens et services à un taux non uniforme, du fait des différences de structure de consommation des ménages, toute modification de TVA engendre des effets redistributifs apparents.
 
 <!-- p. 173 -->
-<!-- entete-page: 188 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Ici comme dans la variante analytique sur la TVA, la variation de la charge fiscale est appréhendée de façon purement mécanique sous les hypothèses suivantes :
 
@@ -5711,7 +5576,6 @@ Montant de l'évolution / revenu net des cotisations
 En moyenne sur l’ensemble de la population française et sans tenir compte de l’indexation des différents types de revenus, la TVA sociale telle qu’elle est calibrée ici laisse le niveau des prélèvements obligatoires inchangé. Néanmoins, elle opère des transferts de charge fiscale entre les différentes classes d’âge. Ainsi, la TVA sociale bénéficierait aux classes d’âge les plus jeunes (jusqu’à 60 ans) qui verraient la pression fiscale se réduire d’environ 0,1% tandis que les ménages de plus de 60 ans connaîtraient une augmentation de leur niveau de prélèvements obligatoires (de plus de 0,6% pour les plus de 65 ans). Rapporté au revenu net moyen des ménages de chaque classe d’âges, le montant de baisse de prélèvements représenterait une évolution comprise entre -0,1% et 0,2% du revenu net.
 
 <!-- p. 174 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 189 -->
 
 ### III - Transfert de cotisations sociales vers les taxes sur les produits polluants
 
@@ -5764,7 +5628,6 @@ Montant de l'évolution / revenu net des cotisations
 Ce scénario cumule les effets observés d’allègements de cotisations et de création de la taxe carbone et met en évidence, à l’instar de la TVA sociale, de purs effets de recomposition des prélèvements obligatoires. Pour les classes d’âge les plus jeunes, l’effet d’allègement de cotisations l’emporterait sur la hausse induite par la création de la taxe carbone. Au contraire, à partir de 60 ans, les allègements de charge sont minoritaires et la hausse des taxes sur les produits polluants entraînerait une élévation globale des prélèvements obligatoires.
 
 <!-- p. 175 -->
-<!-- entete-page: 190 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### IV - Transfert de cotisations sociales vers les taxes sur les tabacs et les alcools
 
@@ -5809,7 +5672,6 @@ Source : CPO ; données de l’INSEE
 [^80]: 80 - 89
 
 <!-- p. 176 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 191 -->
 
 ###### - les prélèvements obligatoires des plus de 60 ans subiraient
 
@@ -5868,7 +5730,6 @@ Le présent rapport a pour ambition une analyse de la contribution de chaque gé
 [^80]: 80 - 89
 
 <!-- p. 178 -->
-<!-- entete-page: 194 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Comme cela a été indiqué, le taux de prélèvements sur les ménages les plus âgés est moins élevé que sur les ménages actifs. Plus précisément, l’examen du niveau total de prélèvements sur chaque classe d’âges montre que les classes d’âges de 30 à 64 ans ont un niveau de prélèvements supérieur à la moyenne, jusqu’à près de 40% pour les 50-59 ans, alors qu’à partir de 65 ans, le niveau des prélèvements est décroissant et inférieur à la moyenne, jusqu’à plus de 40% (voir la Figure 50)87.
 
@@ -5879,7 +5740,6 @@ Cette moindre imposition relative des plus âgés se cumule, par ailleurs, avec 
 87 La synthèse présentée ici doit être prise avec précaution. Il s’agit effectivement d’un exercice artificiel de sommation des différents types de prélèvements pour chacune des classes d’âges étudiée. Or les enquêtes mobilisées pour l’analyse sont nombreuses et la mise en parallèle des résultats issus de sources différentes est délicate. On peut citer plusieurs raisons à cela : les années concernées ne sont pas systématiquement les mêmes ; il peut se poser des problèmes de sous- voire de sur-déclaration et ceci de façon différente d’une enquête à l’autre ; chaque enquête répondant à une problématique propre et n’examine pas tous les items abordés avec la même précision. 88 En corrigeant le revenu disponible de l’effet patrimoine (voir à ce titre Les seniors : des revenus plus faibles pour les plus âgés compensés par un patrimoine plus élevé, Les revenus et le patrimoine des ménages INSEE, édition 2006).
 
 <!-- p. 179 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 195 -->
 
 Les effets intergénérationnels des différents scénarios d’évolution du système de prélèvements obligatoires aussi simulés sont rappelés dans le Tableau 16. Les scénarios de hausse uniforme de TVA, de CSG-CRDS et de cotisations sociales sont dans l’ensemble plus défavorables aux ménages les plus jeunes qu’aux ménages plus âgés. La mise en place de la taxe carbone pèserait a contrario relativement plus sur les ménages les plus âgés, tout comme une hausse uniforme des impôts sur le patrimoine. Enfin, les trois scénarios de diversification du financement de la sécurité sociale induiraient une redistribution des ménages de plus de 60 ans vers les ménages de moins de 60 ans, à l’exception du transfert des cotisations sociales vers les droits d’accises qui pénaliserait également les ménages de 20-29 ans.
 
@@ -5914,7 +5774,6 @@ Ménage (au sens de la comptabilité nationale). Le secteur des ménages est con
 Ménage (au sens des enquêtes auprès des ménages). Depuis 2005, la définition d'un ménage, au sens des enquêtes auprès des ménages réalisées par l'INSEE, a été sensiblement modifiée. Est considéré comme un ménage l'ensemble des personnes (apparentées ou non) qui partagent de manière habituelle un même logement (que celui-ci soit ou non leur résidence principale) et qui ont un budget en commun. La résidence habituelle est le logement dans lequel on a l'habitude de vivre. Font donc partie du même ménage des personnes qui ont un budget commun, c'est-à-dire qui apportent des ressources servant à des dépenses faites pour la vie du ménage et/ou qui bénéficient simplement de ces dépenses.
 
 <!-- p. 181 -->
-<!-- entete-page: 198 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Niveau de vie. Revenu disponible net du ménage rapporté à sa taille en unités de consommation. Le niveau de vie est donc le même pour tous les individus d’un même ménage. Le niveau de vie est généralement utilisé dans l’analyse des effets redistributifs comme une mesure du revenu corrigé de la structure démographique du ménage.
 
@@ -5927,7 +5786,6 @@ Prestation sociale non contributive. Les prestations sociales non contributives 
 Revenus de remplacement. Les revenus de remplacement correspondent à l’ensemble des revenus qui visent à pallier la cessation temporaire (maladie, chômage, maternité) ou définitive (retraite) du travail.
 
 <!-- p. 182 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 199 -->
 
 ###### Revenu disponible. - Revenu disponible brut : somme des revenus d’activité, des
 
@@ -5946,7 +5804,6 @@ Unité de consommation. Système de pondération attribuant un coefficient à ch
 La plupart des variantes analytiques présentées à la Partie II de ce rapport consistent en une hausse uniforme, à hauteur de 1,8 Md€, des prélèvements pris séparément. Cette annexe vise à préciser les conditions de réalisation de ces simulations et à fournir les éléments d’arithmétique comptable sous-jacents pour permettre une bonne compréhension des conclusions que l’on peut tirer de ces simulations.
 
 <!-- p. 183 -->
-<!-- entete-page: 200 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Schématiquement, chacun des prélèvements considérés peut se décomposer en éléments d’assiette clairement différenciés auxquels s’appliquent des taux eux-mêmes différenciés. Par exemple, s’agissant de la TVA, on peut distinguer la base taxable au taux super-réduit de 2,1%, la base taxable au taux réduit de 5,5% et enfin la base taxable au taux normal de 19,6%. De même, la CSG-CRDS est distinctement assise sur les revenus d’activité, les revenus de remplacement, les revenus du patrimoine, les revenus des jeux, chacune de ces assiettes étant taxée à un taux différent.
 
@@ -6053,7 +5910,6 @@ PO 1
 ###### prélèvements obligatoires totaux, PO de structure intragénérationnelle.
 
 <!-- p. 184 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 201 -->
 
 ###### - par ailleurs, l’évolution du taux apparent d’imposition dépend en plus du taux de prélèvement ex-ante, selon la formule suivante.
 
@@ -6109,7 +5965,6 @@ PO de taux + + ∆ = ∆ .
 <!-- /sommaire -->
 
 <!-- p. 187 -->
-<!-- entete-page: 208 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Chapitre III
 
@@ -6149,7 +6004,6 @@ Ces trois types de transferts interviennent, pour ceux qui en bénéficient, à 
 Ce cycle continu de transferts dont profite la frange la plus aisée de la population prend fin vers 60 ans, âge auquel les héritiers retraités transmettent à leur tour davantage de patrimoine qu’ils n’en reçoivent. Si une faible proportion de personnes très âgées modestes reçoit des flux financiers en provenance de leurs enfants, l’aide reçue par les personnes âgées de la part des membres de leur famille est essentiellement
 
 <!-- p. 189 -->
-<!-- entete-page: 210 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### informelle (soins, courses, prise en charge de la rémunération d’une aide à domicile, etc.).
 
@@ -6174,7 +6028,6 @@ La transmission de richesse entre générations concerne avant tout la frange la
 89 Dans un article de la revue American Anthropologist en 1943, réédité en 1949 dans les Essays in Sociological Theory, partiellement traduits en français en 1955 sous le titre Éléments pour une sociologie de l’action, Plon. 90 Source : enquête patrimoine INSEE 2004.
 
 <!-- p. 191 -->
-<!-- entete-page: 212 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour autant, les interrogations sur la fonction des transferts intergénérationnels dans la création de richesse et sur l’intervention publique à privilégier sont renforcées par l’ampleur des sommes en jeu : selon le magazine économique Intelligent Life de l’automne 200791, plus de 40 000 milliards d’euros devraient être transférés d’une génération à une autre dans les pays développés d’ici 2050.
 
@@ -6193,7 +6046,6 @@ Dans une optique comparative, ce rapport contient également en annexe, outre la
 ## LA SOLIDARITÉ FAMILIALE ET DE SA PRISE EN COMPTE PAR LE SYSTÈME DE PRÉLÈVEMENTS OBLIGATOIRES
 
 <!-- p. 193 -->
-<!-- entete-page: 214 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Cette partie est consacrée à la description des solidarités au sein des familles et à leur prise en compte par le système de prélèvements obligatoires.
 
@@ -6216,7 +6068,6 @@ dans lequel les parents sont supposés bienveillants à l’égard de leurs enfa
 92 Pour expliquer ce modèle, Anne Laferrère, dans un document de travail du centre de recherche en économie et statistique de l’INSEE (« Les modèles de transmission intergénérationnelle », août 1997), propose une citation éclairante des Essais de Montaigne (livre II, chapitre VIII) : « S’il y a quelque loi vraiment naturelle […], je puis dire à mon avis qu’après le soin que chaque animal a de sa conservation et de fuir ce qui nuit, l’affection que l’engendrant porte à son engeance tient le second lieu en ce rang ».
 
 <!-- p. 195 -->
-<!-- entete-page: 216 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - un modèle « mutualiste », dans lequel les transferts sont
 
@@ -6231,7 +6082,6 @@ Les confirmations empiriques de ces différents modèles, difficiles à concevoi
 93 En particulier, le fait de ne pas observer d’altruisme entre deux générations peut n’être que la conséquence du fait que les parents sont trop pauvres pour aider leurs enfants ou à l’inverse que les deux générations sont suffisamment riches pour ne pas avoir besoin de l’aide l’une de l’autre.
 
 <!-- p. 196 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 217
 
@@ -6258,7 +6108,6 @@ Le premier type de transferts intrafamiliaux concerne les aides de diverses natu
 97 Direction de la recherche, des études, de l'évaluation et des statistiques.
 
 <!-- p. 198 -->
-<!-- entete-page: 220 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Certaines de ces aides non financières pourraient trouver un équivalent marchand : c’est en particulier le cas de l’hébergement des enfants étudiants ou de ceux qui débutent dans leur vie professionnelle voire, plus rarement, de ses parents âgés. Pour autant, la plupart de ces transferts non financiers ne pourraient pas faire l’objet d’un marché : des grands-parents acceptent d’assurer la garde de leurs petits-enfants mais ils ne garderaient pas d’autres enfants par exemple, y compris en échange d’une rémunération.
 
@@ -6280,7 +6129,6 @@ De façon analogue, les trois-quarts des bénéficiaires de l’aide personnalis
 98 « La famille, espace de solidarité entre générations », rapport rédigé par Alain Cordier et Annie Fouquet au nom d’un groupe de travail préparatoire à la conférence de la famille 2006.
 
 <!-- p. 199 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 221
 
@@ -6295,7 +6143,6 @@ L’enquête patrimoine 2004 de l’INSEE confirme que la moitié des parents ay
 99 Enquête Ipsos pour le compte de la délégation interministérielle à la famille, avril 2006, citée dans le rapport « La famille, espace de solidarité entre générations », op. cit. 100 Enquête Trois Générations de la Caisse nationale d'assurance-vieillesse, voir annexe 1 au présent rapport particulier.
 
 <!-- p. 200 -->
-<!-- entete-page: 222 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### II - Les donations
 
@@ -6318,7 +6165,6 @@ Le traitement fiscal de ces trois types de transmission est analogue. Pour le ca
 101 Dans la suite du rapport, sauf indication contraire, le terme « donation » sera utilisé pour plus de commodité pour désigner les donations au sens large.
 
 <!-- p. 201 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 223
 
@@ -6335,7 +6181,6 @@ Le montant moyen d’une donation déclarée s’élève ainsi à plus de 78 000
 102 Ces données sont issues de l’application MOOREA (Micro-informatique pour l’enregistrement des actes), utilisée pour le calcul des droits sur les donations. Cette application, déployée dans les services de la direction générale des impôts au dernier trimestre 2002, permet depuis 2006 de disposer d’une vision exhaustive des donations enregistrées pour l’année, grâce aux premières remontées centralisées pour exploitation statistique. Pour les années antérieures, seuls étaient connus les droits recouvrés, la connaissance des bases taxées nécessitant la saisie a posteriori d’un échantillon de dossiers papier (enquêtes mutations à titre gratuit1984, 1994 et 2001). 103 Ce chiffre de 40% est légèrement inférieur à celui de 47% de donations supérieures à 50 000 euros fourni par l’enquête patrimoine de l’INSEE de 2004 (qui ne porte pas sur des données exhaustives et peut donc être supposée moins précise).
 
 <!-- p. 202 -->
-<!-- entete-page: 224 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 1 : Répartition des donations en fonction de leur montant
 
@@ -6360,7 +6205,6 @@ La réintégration d’une estimation du nombre de dons manuels de moins de 20 0
 104 Ce n’est qu’à partir de 1992 qu’il a été possible pour les donataires de déclarer un don manuel après l’avoir reçu, selon une procédure administrative notablement simplifiée par rapport aux donations notariées, ce qui a fortement accru l’incitation à en révéler l’existence. 105 Estimation réalisée en transposant la structure de la distribution complète 2006 à la distribution tronquée 2001.
 
 <!-- p. 203 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 225
 
@@ -6390,7 +6234,6 @@ Les données relatives aux donations-partage et aux donations simples peuvent po
 106 Le facteur d’actualisation utilisé est le pouvoir d’achat de l’euro, ou du franc jusqu’en 2001 (source : INSEE).
 
 <!-- p. 204 -->
-<!-- entete-page: 226 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Près de la moitié des montants transmis en 2006 correspondent à des donations en pleine propriété, soit à peine davantage que les quelque 45 % que représentent les donations en nue propriété, tandis que les transmissions par donation du seul usufruit ne constituent que 5 % du total.
 
@@ -6425,7 +6268,6 @@ Les successions sont perçues à la suite d’un décès, à la différence des 
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 227
 
@@ -6461,14 +6303,12 @@ des patrimoines individuels, calculées à partir de l’enquête patrimoine 200
 107 Direction générale des impôts, enquête mutations à titre gratuit 2006.
 
 <!-- p. 206 -->
-<!-- entete-page: 228 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les deux approches sont toutefois rendues difficiles par les faiblesses des données disponibles. D’une part, les délais de déclaration décrits ne permettent pas de rapprocher un nombre de déclarations d’un nombre total de décès précis. D’autre part, la sous-estimation du patrimoine des ménages par les enquêtes tend à fausser les distributions de patrimoine.
 
 Une approche mixte permet néanmoins de dégager un ordre de grandeur de près de 62 milliards d'euros transmis par succession en 2006, comme l’indique le tableau ci-dessous. Ainsi, les quelque 513 000 successions annuelles portent sur un actif net moyen de succession de l’ordre de 121 000 euros. Compte tenu du nombre important de « petites » successions, l’actif net médian de succession se situe à un niveau bien inférieur, autour de 75 000 euros.
 
 <!-- p. 207 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 229
 
@@ -6493,7 +6333,6 @@ Si l’on ne tient compte que des successions déclarées (seules données compa
 108 Institut national d'études démographiques, 527 5333 décès en 2005 et 520 300 décès en 2006, d’où l’ordre de grandeur de 525 000 (l’année de référence est celle du dépôt de la déclaration).
 
 <!-- p. 208 -->
-<!-- entete-page: 230 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### l’actif net de succession dépend en revanche peu du sexe du défunt, ainsi que le montre le tableau ci-dessous.
 
@@ -6518,7 +6357,6 @@ La réintégration des donations antérieures au décès permet de disposer d’
 Parmi les déclarations de successions traitées en 2006, 8,5 % montraient l’existence d’une ou plusieurs donations antérieures, pour un montant moyen de plus de 143 000 euros. Ces dernières sont le plus souvent récentes : lorsqu’une donation a eu lieu pour une succession déclarée en 2006, elle remonte à moins de trois ans dans environ 40 % des cas et à plus de six ans (donc n’a pas à être rapportée au montant de la succession) dans un tiers des cas seulement. Ce caractère tardif des donations est cohérent avec la conception de ces transferts entre vifs comme outil d’anticipation à court ou moyen terme de la succession.
 
 <!-- p. 209 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 231
 
@@ -6541,7 +6379,6 @@ Le tableau ci-dessus montre que les donations antérieures tendent à être plus
 Par ailleurs, les donations antérieures au décès sont plus fréquentes et d’un montant plus élevé pour les successions importantes. Ainsi, l’actif net moyen des successions ayant fait l’objet d’une donation antérieure est 70 % supérieur à celui des successions sans donation antérieure (voir tableau ci-dessous). Quand les donations sont utilisées comme outil de préparation de la succession, elles représentent en moyenne plus du tiers de la transmission totale, et plus de la moitié dans un cas sur quatre. Ce montant élevé des donations antérieures à une succession se traduit par le fait que plus des trois-quarts de ces donations ont été taxées.
 
 <!-- p. 210 -->
-<!-- entete-page: 232 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p210-t204 pages=210 -->
 - **Titre** : Tableau n° 9 : Valeur de l’actif net de succession en fonction des donations antérieures au décès
@@ -6575,7 +6412,6 @@ Elle ne fait pas davantage l’objet d’une incitation fiscale, y compris dans 
 110 L'article 852 du code civil est ainsi rédigé, depuis la loi nº 2006-728 du 23 juin 2006 : « les frais de nourriture, d’entretien, d’éducation, d’apprentissage, les frais ordinaires d’équipement, ceux de noces et les présents d’usage ne doivent pas être rapportés, sauf volonté contraire du disposant. Le caractère de présent d’usage s’apprécie à la date où il est consenti et compte tenu de la fortune du disposant ». L’objectif principal du code civil est ainsi d’éviter de devoir rapporter les présents d’usage antérieurs à un décès lors de la reconstitution de la masse successorale. La norme fiscale tire la conséquence de cette règle : si le bien n’a pas à être rapporté, c’est qu’il ne s’agit pas d’une donation, donc il n’a pas à supporter de droits d’enregistrement.
 
 <!-- p. 212 -->
-<!-- entete-page: 234 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les principaux prélèvements obligatoires sur les transferts intra-familiaux sont donc les droits de mutation à titre gratuit qui frappent les transmissions de patrimoine, que ce soit au moment d’un décès (article 750 ter et suivants du code général des impôts) ou entre vifs (article 757 et suivants du code général des impôts), même s’il existe diverses autres dispositions fiscales relatives aux transmissions de patrimoine.
 
@@ -6594,7 +6430,6 @@ Ainsi, lors de la liquidation des droits de succession, la part de chaque hérit
 111 Voir notamment les prises de position récentes de Thomas Piketty, pour lequel l’imposition du patrimoine a constitué un élément essentiel de réduction des inégalités au cours du XXe siècle. 112 Si l’on nomme A et B les parents et 1 et 2 les enfants, il y a taxation pour les donations de A vers 1, de A vers 2, de B vers 1 et de B vers 2.
 
 <!-- p. 213 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 235
 
@@ -6605,7 +6440,6 @@ Les barèmes des droits de mutation à titre gratuit, aux arrondis liés à l’
 113 Les droits de mutation sont en principe supportés par le bénéficiaire. Cependant, le donateur peut se substituer au donataire pour le règlement de ces droits sans que cette prise en charge soit considérée comme un complément de donation et donc sans qu’elle soit taxée.
 
 <!-- p. 214 -->
-<!-- entete-page: 236 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Encadré sur les modalités pratiques de calcul des droits de mutation à titre gratuit
 
@@ -6626,7 +6460,6 @@ Le montant restant après abattement est taxé suivant le barème progressif app
 Les droits ainsi calculés peuvent ensuite faire l’objet d’une réduction pour charges de famille ou en faveur des mutilés de guerre (articles 780 à 782). Ces réductions sont plafonnées à quelques centaines d’euros (305 euros pour les mutilés de guerre, 305 euros ou 610 euros par enfant au-delà du deuxième pour la réduction pour charges de famille).
 
 <!-- p. 215 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 237
 
@@ -6637,7 +6470,6 @@ La fiscalité des donations effectuées avant l’âge de 80 ans est de fait plu
 Pour 2006, les droits de mutation à titre gratuit entre vifs (donations) ont représenté 1,4 milliard d'euros de recettes, tandis que les droits de mutation à titre gratuit par décès (successions) ont représenté près de 7,3 milliards d'euros de recettes. Au total, ces droits d’enregistrement ont donc rapporté près de 8,7 milliards d'euros au budget de l’État en 2006, soit 3,25 % des recettes fiscales nettes de l’État (qui se sont élevées à 267,9 milliards d'euros).
 
 <!-- p. 216 -->
-<!-- entete-page: 238 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p216-t203 pages=216 -->
 - **Titre** : Tableau n° 10 : Évolution du taux de la réduction appliquée sur les droits d’enregistrement sur les donations
@@ -6658,7 +6490,6 @@ Pour 2006, les droits de mutation à titre gratuit entre vifs (donations) ont re
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 239
 
@@ -6690,7 +6521,6 @@ Le tableau ci-dessus indique l’évolution de ces droits depuis 1995. Les varia
 Si les évolutions des droits sur les donations sont elles aussi affectées par les évolutions du prix des actifs sous-jacents (pour les donations hors sommes d’argent), elles sont principalement liées à des déterminants comportementaux, et notamment à la réaction des donateurs 114 Les recettes effectivement recouvrées en 2007 ont été supérieures aux prévisions : respectivement 1 087 millions d'euros pour les droits sur les donations et 7 882 millions d'euros pour les droits de succession, ce qui conduira probablement à une révision à la hausse des prévisions de recettes de droits de mutation à titre gratuit pour 2008 dans la prochaine loi de finances.
 
 <!-- p. 218 -->
-<!-- entete-page: 240 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### aux mesures incitatives en vigueur. Or celles-ci ont été nombreuses au cours des dernières années, comme cela est indiqué dans le tableau n°11.
 
@@ -6707,7 +6537,6 @@ L’annexe 2 détaille les nombreuses mesures législatives adoptées au cours d
 115 Loi n° 2003-1311 du 30 décembre 2003. 116 Loi n° 2004-1484 du 30 décembre 2004. 117 Loi n° 2005-1719 du 30 décembre 2005.
 
 <!-- p. 219 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 241
 
@@ -6724,7 +6553,6 @@ Le patrimoine total transmis dans le cadre de ce dispositif s’est élevé à 2
 118 Loi n° 2004-804 du 9 août 2004 pour le soutien à la consommation et à l’investissement. 119 Loi n° 2005-842 du 26 juillet 2005 pour la confiance et la modernisation de l’économie. 120 Dans le détail, le nombre de dons dans le cadre de ce dispositif s’est élevé à 320 440 de juin à décembre 2004, pour un montant total transmis de 5,37 milliards d'euros; à 1 100 790 au cours de l’année 2005, pour un montant total de 17,84 milliards d'euros ; et à 163 670 en janvier 2006 (dernier mois de déclaration) pour un montant total de 2,63 milliards d'euros.
 
 <!-- p. 220 -->
-<!-- entete-page: 242 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au vu de l’ampleur des montants transmis, ce troisième effet, même s’il est difficilement chiffrable, semble l’avoir emporté. Cette hypothèse serait en effet de nature à justifier la baisse significative des dons manuels (au moins ceux de faible montant) enregistrée durant les années qui ont suivi la fin du dispositif (2006 et 2007).
 
@@ -6735,7 +6563,6 @@ En outre, les droits de succession et de donation en faveur des ascendants et de
 De plus, les mesures transitoires concernant les dons de sommes d’argent en vigueur jusqu’au 31 décembre 2005 sont réintroduites, avec cependant deux variantes par rapport au dispositif précédent : l’absence de limitation de durée et l’introduction d’une condition sur l’âge du donateur visant à favoriser les transmissions précoces (article 790 G). Ainsi, les dons d’argent consentis en pleine propriété au profit d’un enfant, petit-enfant, arrière-petit-enfant (ou à défaut d’un neveu ou d’une nièce) sont exonérés dans la limite de 30 000 euros (même plafond qu’à partir de juin 2005), dès lors que le donateur est âgé de moins de 65 ans au moment de la transmission et que le bénéficiaire est majeur. Comme dans le dispositif de 2004-2005, les sommes données dans ce cadre ne sont pas rapportables à la succession.
 
 <!-- p. 221 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 243
 
@@ -6748,7 +6575,6 @@ Ces mesures auront un coût non négligeable, estimé à environ 2,3 milliards d
 121 Seuil applicable à compter du 1er janvier 2007, comme pour les donations, qui évolue lui aussi désormais chaque année comme la première tranche de l’impôt sur le revenu. 122 Chiffres 2006, patrimoine net (du passif déductible) hors patrimoine professionnel et autres biens exonérés, après abattement de 20% sur la valeur de la résidence principale.
 
 <!-- p. 222 -->
-<!-- entete-page: 244 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p222-t215 pages=222 -->
 - **Titre** : Tableau n° 12 : Coût total estimé des mesures adoptées dans le cadre de la loi "TEPA" du 21 août 2007 en matière de droits de mutation à titre gratuit
@@ -6767,7 +6593,6 @@ Si ce montant moyen est légèrement supérieur au montant moyen de 16 300 euros
 L’impact limité de la loi "TEPA" dans ce domaine, en comparaison du dispositif antérieur, pourrait résulter du caractère encore récent des mesures transitoires de 2004-2005, qui ont pu partiellement « assécher » le potentiel de donations, ainsi que du relèvement à 150 000 euros de l’abattement global sur les donations. L’absence de limite temporelle au nouveau dispositif ne permettra en tout état de cause pas de constater le même afflux massif de dons qu’en décembre 2005 (plus de 314 000 dons de ce type ce mois-là).
 
 <!-- p. 223 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 245
 
@@ -6784,7 +6609,6 @@ Les différentes réductions de droits diminuent de plus d’un tiers le montant
 123 Hors donations de sommes d’argent exonérées dans la limite de 30 000 euros prévues par l’article 790 G du CGI.
 
 <!-- p. 224 -->
-<!-- entete-page: 246 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Le taux moyen de taxation effective des donations depuis l’entrée en vigueur de la loi "TEPA" s’élève à 2,2 %, contre 3,5 % dans le cadre législatif antérieur124.
 
@@ -6809,7 +6633,6 @@ Avant comme après la loi "TEPA", les taux de taxation moyens des héritiers col
 124 Les chiffres relatifs à la taxation des mutations à titre gratuit prennent comme référence les droits pour 2007 hors effets de la loi "TEPA", tels qu’anticipés au moment de la discussion de cette loi, c’est-à-dire 7 343 millions d'euros pour les droits de succession et 1 401 millions d'euros pour les droits sur les donations. Les chiffres dits « en environnement "TEPA "» constituent un chiffrage statique toutes choses égales par ailleurs, correspondant à une situation fictive dans laquelle l’ensemble des successions et donations auraient, en 2007, été taxées suivant les nouvelles règles. Ils ne constituent donc ni une prévision des recettes 2007 (les nouvelles règles de taxation n’ont porté que sur la fin de l’année) ni une prévision des recettes 2008 (une telle prévision devrait prendre en compte l’évolution spontanée des bases taxables entre 2007 et 2008, l’actualisation au 1er janvier du niveau des abattements et tranches de barème et la montée en charge progressive de l’impact de la loi "TEPA" sur les droits de succession, qui s’étale sur toute l’année 2008). 125 Ce graphique a été construit à partir d’une simulation de la taxation des donations 2006 selon les modalités prévues par la loi "TEPA", avec les abattements et tranches de barèmes applicables jusqu’au 31 décembre 2007.
 
 <!-- p. 225 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 247
 
@@ -6834,7 +6657,6 @@ Les donations effectuées par les individus âgés de 40 à 49 ans sont peu nomb
 ###### Le tableau après présente ce qu’aurait été la taxation des donations en 2007, en fonction de l’âge du donateur, en appliquant rétroactivement les règles de la loi "TEPA".
 
 <!-- p. 226 -->
-<!-- entete-page: 248 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p226-t215 pages=226 -->
 - **Titre** : Tableau n° 14 : Caractéristiques et taux de taxation effectif des donations en fonction de l’âge du donateur (avec application des règles issues de la loi "TEPA")
@@ -6857,7 +6679,6 @@ Les donations effectuées par les individus âgés de 40 à 49 ans sont peu nomb
 Les écarts de taux de taxation effectif moyen sont plus marqués encore si l’on compare les classes d’âge des donataires. Les donataires de plus de 70 ans, peu nombreux, sont bien plus rarement des conjoints ou parents en ligne directe du donateur. Ils sont donc taxés trois à quatre fois plus que la moyenne, malgré un montant moyen reçu inférieur à celui des autres classes d’âge. Les moins de 30 ans sont également taxés davantage que la moyenne sur les donations qu’ils reçoivent, du fait de la part comparativement élevée de transactions élevées dont ils bénéficient (celles de plus de 760 000 euros représentent près de 20 % du montant total reçu par cette classe d’âge).
 
 <!-- p. 227 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 249
 
@@ -6882,7 +6703,6 @@ Les classes d’âge les moins taxées – les donataires âgés de 30 à 49 ans
 (1) par transaction, on entend la transmission d’un donateur à un donataire, qui constitue l’unité de base taxée. Une donation peut comporter plusieurs transactions en cas de donateurs ou donataires multiples. Source : Direction générale des impôts, calculs CPO en appliquant le cadre législatif de la loi "TEPA" aux données MOOREA de 2006.
 
 <!-- p. 228 -->
-<!-- entete-page: 250 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### 2 - Les successions
 
@@ -6907,7 +6727,6 @@ Avant comme après la loi "TEPA", les taux de taxation moyens des héritiers col
 Comme pour les donations, ce taux de taxation varie en fonction de l’âge. Ainsi, les héritages de défunts âgés de 50 à 69 ans sont d’un montant proche de la moyenne mais plus souvent en ligne directe que les autres, donc sont sensiblement moins taxés que la moyenne. À l’inverse, les héritages de personnes âgées de plus de 90 ans sont à la fois d’un montant moyen plus élevé que la moyenne et sont destinés environ une fois sur quatre à des héritiers en ligne indirecte (frères et sœurs, collatéraux, non parents). Ils sont par conséquent soumis à un niveau de taxation effective plus élevé, autour de 15 %.
 
 <!-- p. 229 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 251
 
@@ -6931,7 +6750,6 @@ Le taux de taxation effectif est clairement corrélé à la part des transmissio
 (1) par transaction, on entend la transmission d’un défunt à un héritier, qui constitue l’unité de base taxée. Un héritage peut comporter plusieurs transactions en cas d’héritiers multiples. Source : direction générale des impôts, calculs CPO en appliquant le cadre législatif de la loi "TEPA" aux données de l’enquête mutations à titre gratuit 2006.
 
 <!-- p. 230 -->
-<!-- entete-page: 252 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 À l’inverse de ce qui a été montré pour les donations, les différences de taux moyen de taxation effective sont moins marquées en fonction de l’âge de l’héritier. Deux tranches d’âge d’héritiers (60-69 ans et plus de 80 ans) sont plus taxées que les autres, en raison de la part relativement importante (respectivement 25 % et plus de 30 %) des héritiers en ligne indirecte au sein de ces classes d’âge.
 
@@ -6951,7 +6769,6 @@ Les héritiers des classes d’âge intermédiaires, âgés de 60 à 69 ans, peu
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 <!-- tableau id=p231-t173 pages=231 -->
 - **Titre** : ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 253
@@ -6973,7 +6790,6 @@ Malgré les réformes récentes, la France continue à faire partie des pays eur
 La tendance en Europe est plutôt à la diminution de cette taxation, à la fois du fait de débats nationaux sur son caractère potentiellement confiscatoire et de l’enjeu de potentielle concurrence fiscale entre les États européens (les droits de mutation à titre gratuit peuvent en effet avoir un impact sur les choix de résidence des particuliers les plus fortunés). Ainsi, le Portugal, l’Estonie, la Slovaquie (à partir du 1er janvier 2004) et la Suède (à partir du 1er janvier 2005) ont supprimé intégralement leurs droits de donation et de succession au cours des dernières années. La Pologne les a supprimés à compter du 1er janvier 2007 pour les biens dévolus au conjoint, descendants et ascendants en ligne directe.
 
 <!-- p. 232 -->
-<!-- entete-page: 254 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’Italie avait précédé ce mouvement, en abrogeant quasi-intégralement ces droits par une loi du 25 octobre 2001126. La nouvelle majorité est toutefois revenue sur cette situation en rétablissant des droits de donation et de succession à partir du 1er janvier 2007, mais à un niveau très faible127.
 
@@ -6986,7 +6802,6 @@ Une tendance analogue à la diminution des droits de succession se retrouve aux 
 126 Cette loi prévoyait une exonération des transmissions à titre gratuit au profit de tout bénéficiaire, à l’exception des donations effectuées au-delà du 4e degré. Elle s’accompagnait d’un dispositif d’amnistie fiscale, afin de favoriser le retour des capitaux dans le pays. 127 La loi de finances pour 2007 rétablit cette taxation mais prévoit un abattement de 1 million d'euros pour chacun des donataires en ligne directe, ce qui exonère la vaste majorité des transmissions, et un taux d’imposition faible (4 % en ligne directe, 6 % pour les parents jusqu’au 4e degré sans abattement).
 
 <!-- p. 233 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 255
 
@@ -7003,7 +6818,6 @@ Par ailleurs, l’article 205 du code civil oblige tout enfant à aider matérie
 128 La création du congé de soutien familial à partir du 1er janvier 2007, évoquée supra, s’inscrit également dans cette logique. 129 Estimation pour 2006. Ce montant ne tient pas compte des recettes liées au caractère imposable de ces revenus pour les bénéficiaires, qui réduisent partiellement le coût réel net du mécanisme.
 
 <!-- p. 234 -->
-<!-- entete-page: 256 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 19 : Principales mesures fiscales favorables à la solidarité intergénérationnelle au titre de l’impôt sur le revenu
 
@@ -7036,7 +6850,6 @@ Source : Direction de la législation fiscale.
 130 Lorsque l’on accueille à son domicile un ascendant de plus de 75 ans éligible à l’allocation de solidarité aux personnes âgées (c’est-à-dire ayant des revenus annuels inférieurs à 7 500,53 euros pour une personne seule ou 13 137,69 euros pour un couple au 1er janvier 2006 selon l’article D. 815-2 du code de la sécurité sociale), un montant forfaitaire (de 3 162 euros en 2007) est déductible du revenu imposable au titre des frais de logement et de nourriture, sans avoir de justification à apporter. 131 Introduit de façon transitoire par l’article 69 de la loi de finances rectificative pour 2005, ce dispositif permet d’exonérer de l’impôt sur le revenu et de prélèvements sociaux les intérêts de prêts familiaux au profit d’un descendant direct (le plus souvent des parents à leurs enfants) d’un montant plafonné à 50 000 euros, accordés pour une durée maximale de dix ans entre le 1er janvier 2006 et le 31 décembre 2007 dans le but de faciliter l’acquisition de sa résidence principale par le bénéficiaire.
 
 <!-- p. 235 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 257
 
@@ -7051,7 +6864,6 @@ Enfin, il convient de souligner que les mutations à titre gratuit (donations et
 ## LES CARACTÉRISTIQUES DES DONATEURS ET DES BÉNÉFICIAIRES DE TRANSFERTS ENTRE MEMBRES D'UNE MÊME FAMILLE
 
 <!-- p. 237 -->
-<!-- entete-page: 260 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les flux de solidarité intrafamiliale sont principalement descendants : les sommes transférées des parents vers leurs enfants seraient ainsi dix fois plus importantes que l’inverse. Selon les données de l’enquête INSEE Patrimoine de 2004, parmi les ménages dont les enfants ont quitté le domicile familial, plus d’un sur huit leur a fait une donation (contre 10 % seulement en 1992) et un sur deux leur a apporté une aide financière.
 
@@ -7072,7 +6884,6 @@ Selon les résultats de cette dernière étude, le montant annuel moyen de l’e
 ###### - les dons en argent (qui représentent entre 150 euros et 300 euros environ) : - les cadeaux (autour de 300 euros) ; - le règlement des loyers et des factures liées au logement effectué par un ménage pour un autre (entre 100 euros et 250 euros).
 
 <!-- p. 239 -->
-<!-- entete-page: 262 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette somme totale d’entraide familiale représente environ 3 % de la consommation annuelle des ménages132 (23 000 euros environ en 2001). Cette proportion est identique à celle mesurée lors de la précédente enquête budget des familles, en 1994-1995133.
 
@@ -7089,7 +6900,6 @@ Ainsi, les 18-24 ans recevaient en moyenne en 2001 plus de 2 300 euros d’aide 
 132 Entraide familiale, indépendance économique et sociabilité », article de Nicolas Herpin et Jean-Hugues Déchaux, Économie et statistique n° 373, 2004. 133« Les aides financières entre ménages » Chantal de Barry, Denise Eneau et Jean-Michel Hourriez, INSEE Première, 1996, n° 441. 134« Les étudiants, les autres jeunes, leur famille et la pauvreté », Nicolas Herpin et Daniel Verger, Économie et statistique, 1997, n° 308-310. 135 Enquête patrimoine de l’INSEE. Ce sont plus particulièrement les ménages dont la personne de référence a entre 60 et 79 ans qui aident leurs parents, le plus souvent en leur versant régulièrement une somme d’argent ou en finançant leur place en maison de retraite. Leurs parents sont en effet très âgés et sont donc statistiquement plus fréquemment dépendants, ce qui entraîne des dépenses parfois importantes (soins à domicile, hébergement dans des structures médicalisées, etc.).
 
 <!-- p. 240 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 263
 
@@ -7138,7 +6948,6 @@ Source : enquête budget des familles de l’INSEE.
 136 « Perspectives financières de la dépendance des personnes âgées à l’horizon 2025 : prévision et marges de choix », rapport d’Hélène Gisserot, mars 2007.
 
 <!-- p. 241 -->
-<!-- entete-page: 264 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ces données sont confirmées par celles de l’enquête patrimoine. Celle-ci indique clairement que la génération « pivot » (selon l’expression employée par Claudine Attias-Donfut dans l’enquête Trois Générations de la Caisse nationale d'assurance-vieillesse – voir annexe 1) des parents dont les enfants sont en âge de quitter le domicile familial est celle qui donne le plus à ses enfants.
 
@@ -7173,7 +6982,6 @@ Source : enquête patrimoine de l’INSEE.
 Les aides financières sont de nature différente selon la période de la vie à laquelle elles sont apportées. Lorsqu’elles interviennent pendant les études, la majorité des aides se fait sous forme de versements réguliers d’argent, alors qu’une fois les enfants installés les aides sont plutôt ponctuelles, à l’occasion d’un achat ou d’un événement important.
 
 <!-- p. 242 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 265
 
@@ -7200,7 +7008,6 @@ Les enfants sont les destinataires quasi-exclusifs des donations, avec 91 % du m
 138 INSEE, enquête patrimoine 2004.
 
 <!-- p. 244 -->
-<!-- entete-page: 268 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 6 : Répartition des donations 2006 selon le lien de parenté du donataire avec le donateur
 
@@ -7301,7 +7108,6 @@ Source : direction générale des impôts, données MOOREA 2006.
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 269
 
@@ -7353,7 +7159,6 @@ Lecture : « 55 » correspond aux héritiers ayant entre 55 et 59 ans au moment 
 L’âge des donateurs fait quant à lui apparaître un pic entre 55 et 84 ans. Cette population de « seniors », qui regroupe les personnes en fin d’activité professionnelle et les retraités avant leur entrée dans la dépendance, concentre plus de 80% des donations.
 
 <!-- p. 246 -->
-<!-- entete-page: 270 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 8 : Répartition par classe d’âge des donateurs (tous bénéficiaires)
 
@@ -7397,7 +7202,6 @@ Age au moment d'effectuer le don
 Si l’on se concentre exclusivement sur les dons des parents vers leurs enfants, la répartition des donateurs par âge est légèrement décalée vers la gauche. En effet, les donations à destination des autres bénéficiaires (conjoints ou ligne indirecte) sont plus fréquemment pratiquées après 80 ans. L’âge auquel des parents donnent à leurs enfants est ainsi le plus souvent compris entre 55 et 74 ans (près de 60 % des parents donateurs se trouvent dans cette tranche d’âge).
 
 <!-- p. 247 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 271
 
@@ -7447,7 +7251,6 @@ Au total, le patrimoine transmis par donation l’est le plus souvent par des pa
 Ce graphique indique également une concentration des donations autour d’un axe sur lequel la différence d’âge entre donateur et donataire est d’entre 25 et 30 ans, ce qui correspond bien à l’écart entre deux générations. Les donations des grands-parents à leurs petits-enfants sont d’un montant global trop faible pour être graphiquement représentées.
 
 <!-- p. 248 -->
-<!-- entete-page: 272 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 10 : Patrimoine transmis par donation en 2006 ventilé en fonction de l’année de naissance du donateur et du donataire (en millions d'euros)
 
@@ -7460,7 +7263,6 @@ Les donations sont très concentrées. En 2006, les donations d’un montant inf
 ###### Le graphique ci-dessous illustre cette importante concentration et permet de constater par exemple que les 80 % des donations les moins élevées ne couvrent que 30 % du patrimoine total transmis en 2006.
 
 <!-- p. 249 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 273
 
@@ -7519,7 +7321,6 @@ Le nombre moyen de donataires par donation est de 1,4, avec des différences imp
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 274 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce nombre moyen de donataires peut paraître faible en première analyse. En effet, le nombre moyen d’enfants (donc de donataires potentiels) pour les personnes âgées de 70 ans en 2006 est de l’ordre de 2,5, soit un niveau sensiblement supérieur au chiffre de 1,4 donataire par donation en moyenne. Ce décalage peut être lié à l’existence de donations sélectives, ne visant qu’une partie des enfants (en particulier pour les dons manuels), mais aussi à l’établissement d’actes ou de déclarations séparées pour les différents donataires lors d’une même transmission de patrimoine.
 
@@ -7528,7 +7329,6 @@ Près de la moitié des donations (47 %) comporte des logements, dont plus du ti
 Plus du tiers des donations (55 % chez les cadres mais 20 % chez les agriculteurs) comportent de l’argent et moins de 30 % (autour de 10 % chez les cadres, chefs d’entreprise ou professionnels libéraux mais 61 % chez les agriculteurs) du terrain. Le poids des valeurs mobilières, transmises pour près de moitié dans le cadre d’un don manuel, croît avec le montant des donations mais reste limité pour les donations notariées (moins de 10 % en moyenne). Les dons manuels de faible montant (moins de 25 000 euros) sont constitués presque exclusivement de liquidités, tandis que les autres biens mobiliers (en premier lieu les valeurs mobilières) constituent près de 40 % des dons manuels de plus de 75 000 euros.
 
 <!-- p. 251 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 275
 
@@ -7569,7 +7369,6 @@ Les seconds bénéficiaires sont les membres de la famille de la même générat
 139 INSEE, enquête patrimoine 2004.
 
 <!-- p. 253 -->
-<!-- entete-page: 278 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Les générations suivantes – les petits-enfants, par héritage direct ou en tant qu’enfants représentés, et les autres descendants – ne reçoivent quant à elles qu’une faible part des montants transmis (3,5 % environ).
 
@@ -7664,7 +7463,6 @@ Sur les quelque 338 000 successions déclarées en 2006, 119 000 (soit un peu pl
 140 Ce chiffre est à mettre en rapport avec les données suivantes : 23 % des femmes nées en 1900 n’ont pas eu d’enfant et 24 % en ont eu un seul, ces pourcentages passant respectivement à 13 % et 18 % pour les femmes nées en 1930. Source : Institut national d'études démographiques « Combien d'enfants, combien de frères et sœurs depuis cent ans ? » Laurent Toulemon, Population et sociétés, n° 374, décembre 2001.
 
 <!-- p. 254 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 279
 
@@ -7690,7 +7488,6 @@ L’allongement de l’espérance de vie a pour conséquence que l’héritage a
 L’analyse de la répartition par âge des héritiers fait apparaître un pic entre 40 et 64 ans, c’est-à-dire des individus dans la seconde moitié de leur vie professionnelle ou qui viennent de prendre leur retraite. Cette population concentre en effet 57 % du nombre total d’héritiers.
 
 <!-- p. 255 -->
-<!-- entete-page: 280 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 13 : Répartition par classe d’âge des héritiers (tous bénéficiaires)
 
@@ -7737,7 +7534,6 @@ L’âge moyen au moment de l’héritage des enfants qui héritent de leurs par
 Au total, le patrimoine transmis par héritage bénéficie le plus souvent aux enfants des défunts au cours de la seconde moitié de leur vie active. Le graphique ci-dessous synthétise, à l’aide de courbes de niveaux, la répartition de l’ensemble des successions enregistrées au cours de l’année 2006 en fonction de l’âge des défunts et des héritiers. Il en ressort que les héritages les plus importants en masse sont le fait de personnes nées entre 1921 et 1925 (donc décédées entre 81 et 85 ans) au bénéfice de leurs enfants nés autour de 1950-1955 (donc âgés de 51 à 56 ans). Les principaux bénéficiaires d’héritages sont donc âgés de 10 à 15 ans de plus que les principaux donataires.
 
 <!-- p. 256 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 281
 
@@ -7748,7 +7544,6 @@ Ce graphique fait également ressortir, de même que pour les donations, une con
 En revanche, les conjoints survivants ou les membres de la fratrie du défunt héritent de montants suffisamment importants pour figurer sur ces courbes de niveaux : les veufs, veuves, frères ou sœurs d’une personne décédée en 2006 et née entre 1926 et 1930 qui appartiennent à la même classe d’âge que le défunt ont par exemple hérité d’un montant global compris entre 750 millions d'euros et 1 milliard d'euros.
 
 <!-- p. 257 -->
-<!-- entete-page: 282 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### III - Le montant moyen et la composition des héritages
 
@@ -7789,7 +7584,6 @@ Source : direction générale des impôts, enquête MTG 2006.
 La concentration est plus importante encore si l’on s’intéresse aux héritages individuels et non plus à l’actif successoral : les 5 % des héritiers les mieux lotis se répartissent environ 40 % de l’ensemble des biens transmis, les héritiers du 1er centile s’en partagent même près d’un cinquième.
 
 <!-- p. 258 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 283
 
@@ -7817,7 +7611,6 @@ Le nombre moyen d’héritiers par succession est passé de 2,9 en 1984 à 3,1 e
 141 L’estimation de 2,6 héritiers par succession en moyenne pour l’enquête mutations à titre gratuit 1994 paraît à cet égard anormalement basse, les évolutions démographiques orientant plutôt vers un chiffre de l’ordre de 3 héritiers en moyenne.
 
 <!-- p. 259 -->
-<!-- entete-page: 284 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 16 : Descendance finale, selon l’année de naissance de la mère
 
@@ -7830,7 +7623,6 @@ Le nombre d’enfants est par ailleurs légèrement plus important lorsque le d�
 142 Sous l’hypothèse que le modèle dominant est celui d’un couple où la différence d’âge est faible.
 
 <!-- p. 260 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 285
 
@@ -7857,7 +7649,6 @@ La composition moyenne de l’actif de succession est proche de la structure du 
 143 INSEE, comptes de patrimoine à fin 2006. 144 Ces données corroborent celles d’autres études sur le patrimoine des Français, par exemple Insee Synthèses n° 28 « Revenus et patrimoine des ménages – édition 1999 », septembre 1999, G. Talon ou encore France portrait social 2007 « La composition du patrimoine des ménages entre 1997 et 2003 », P. Girardot et D. Marionnet.
 
 <!-- p. 261 -->
-<!-- entete-page: 286 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Pour mémoire, le graphique ci-dessous détaille la structure du patrimoine privé des ménages par décile en 2003. Celle-ci est similaire à la composition de l’actif de succession décrite supra.
 
@@ -7892,14 +7683,12 @@ En revanche, l’entraide familiale joue un rôle majeur chez les jeunes adultes
 146 Enquête budget des familles 2000-2001, INSEE.
 
 <!-- p. 264 -->
-<!-- entete-page: 290 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans ces conditions, la famille constitue un soutien indispensable au cours des premières années dans la vie active : près de 20 % des ménages dont la personne de référence a moins de 25 ans (soit quelque 180 000 ménages) reçoivent de leur famille (et/ou éventuellement de la famille de leur conjoint) plus de 40 % de leur budget annuel de consommation, ce qui traduit une forte dépendance à l’égard de l’aide financière familiale. C’est notamment le cas de nombreux étudiants ou jeunes travailleurs entre deux contrats précaires, dont les parents financent le logement indépendant tant qu’ils n’ont pas acquis leur indépendance financière.
 
 L’entraide familiale permet ainsi de rapprocher le niveau de vie des ménages les plus jeunes de la moyenne. Son impact redistributif chez les moins de 25 ans est supérieur à celui opéré par les impôts locaux et sur le revenu et comparable à celui lié aux prestations sociales (voir tableau ci-dessous). Une fois passée cette période d’installation des jeunes dans la vie active, le dispositif assurantiel public de la protection sociale prend le relais de l’entraide familiale, qui ne joue plus qu’un rôle marginal au-delà de 35 ans.
 
 <!-- p. 265 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 291
 
@@ -7925,7 +7714,6 @@ L’entraide familiale permet ainsi de rapprocher le niveau de vie des ménages 
 ###### Le graphique ci-dessous synthétise l’impact macro-économique des transferts de patrimoine par donations et successions en fonction de l’âge.
 
 <!-- p. 266 -->
-<!-- entete-page: 292 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 18 : Transmissions de patrimoine en 2006 par tranche d’âge de l’origine (défunt ou donateur) et du bénéficiaire (héritier ou donataire) et flux nets par tranche d’âge, en millions d'euros
 
@@ -7958,7 +7746,6 @@ Lecture : « 50 » sur l’axe des abscisses correspond aux personnes ayant entr
 Le gain net de la somme des transmissions par donations et successions est le plus important entre 35 et 49 ans, puisque c’est au cours de cette période que l’on reçoit le plus de donations et que l’on commence à hériter de ses parents, sans pour autant procéder à des donations en quantité significative. Les transmissions de patrimoine par donation puis par succession semblent ainsi prendre le relais de l’entraide familiale pour compléter les revenus (du moins ceux de la frange la plus aisée de la population) au cours de cette tranche d’âge, qui correspond au cœur de la vie active.
 
 <!-- p. 267 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 293
 
@@ -7975,7 +7762,6 @@ Au moment de leur réception, les héritages et donations se traduisent par une 
 147 Les donations et héritages anciens étant manifestement sous-déclarés et sous-estimés dans les réponses à l’enquête, seul est chiffrable l’impact instantané d’une transmission patrimoniale. Le poids de la succession des héritages et donations reçus dans la constitution du patrimoine au long du cycle de vie, logiquement plus élevé, ne peut être quantifié avec rigueur. Le chiffre fourni par l’enquête constitue un intermédiaire entre les deux mesures, plus proche cependant de la première que de la seconde, et donc d’une fiabilité assez forte.
 
 <!-- p. 268 -->
-<!-- entete-page: 294 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p268-t203 pages=268 -->
 - **Titre** : Tableau n° 27 : Poids des héritages et donations dans le patrimoine total
@@ -8003,7 +7789,6 @@ Des études montrent que les donations et les héritages reçus des parents perm
 148 Anne Laferrère donne cette fourchette pour l’année 1984, ce qui rejoint les estimations de Kessler et Masson (1989). Gale et Scholtz évaluent en 1994 la part héritée (y compris les transferts entre vifs) à la moitié de la fortune pour les États-Unis.
 
 <!-- p. 269 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 295
 
@@ -8028,7 +7813,6 @@ Cette même enquête permet de quantifier les effets des transferts intra-famili
 149« L’impact des transferts intergénérationnels reçus sur le logement », François-Charles Wolff et Claudine Attias-Donfut, Revue française des affaires sociales, vol. 59, n° 4, pp. 135-159, septembre 2005. Les auteurs ont estimé des modèles Probit bivariés, en retenant à la fois la probabilité de posséder un logement principal et une résidence secondaire. Les coefficients de corrélation obtenus sont significatifs au seuil de 1%.
 
 <!-- p. 270 -->
-<!-- entete-page: 296 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### étant cumulatifs, les personnes interrogées dans cette enquête qui ont reçu à la fois une donation et un héritage ont une probabilité de détenir leur logement principal plus de 20 points supérieure à la moyenne.
 
@@ -8045,7 +7829,6 @@ Le développement des prestations sociales en faveur des personnes âgées, nota
 150 Menés par Luc Arrondel et André Masson sur un échantillon d’individus non agriculteurs âgés de 20 à 50 ans (les plus aptes à devenir entrepreneurs) et explicités dans « Solidarités publiques et familiales », in « Une jeunesse difficile – portrait économique et social de la jeunesse française », études coordonnées par Daniel Cohen pour le centre pour la recherche économique et ses applications (CEPREMAP), 2007.
 
 <!-- p. 271 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 297
 
@@ -8058,7 +7841,6 @@ Les flux annuels totaux de transmission privée de patrimoine, par le biais des 
 151 Notamment « Solidarités publiques et familiales » de Luc Arrondel et André Masson, op. cit. 152 L’inclusion de ces dépenses de retraite dans la balance est contestable, dans la mesure où les pensions de retraite peuvent, dans une logique assurantielle, être considérées comme un retour sur le placement à long terme que constituent les cotisations versées tout au long de la vie active. 153 Environ 700 euros par ménage, à multiplier par 26 millions de ménages. 154 INSEE, l’économie française 2006 et Banque de France, comptes financiers (données hors actions non cotées et autres participations). 155 Le montant annuel des successions (plus de 60 milliards d'euros, soit un peu moins de 8 ‰ du patrimoine total), est à comparer au taux de mortalité (8,7‰ en France métropolitaine en 2006). Le léger écart entre taux de mortalité et ratio de transmission du patrimoine s’explique par la répartition hétérogène du patrimoine total entre les différentes classes d’âge. Il est sans doute appelé à s’inverser et à se creuser, du fait du vieillissement et du décès à venir de générations qui auront bénéficié de conditions d’accumulation du patrimoine plus favorables que leurs aînées (et probablement que leurs successeurs).
 
 <!-- p. 272 -->
-<!-- entete-page: 298 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### dépense (de loyer ou d’emprunt immobilier). Ces chiffres indiquent ainsi l’impact significatif qu’ont les transferts intrafamiliaux sur le niveau de vie de ceux qui en bénéficient.
 
@@ -8091,7 +7873,6 @@ approche de celui de la retraite, ce qui affaiblit l’utilité économique de l
 Plus les revenus sont élevés, plus un ménage a la possibilité de soutenir financièrement ses enfants. Les ménages percevant les plus hauts revenus sont ainsi deux fois plus nombreux à avoir versé une aide financière occasionnelle ou régulière à leurs enfants que les ménages aux revenus les plus modestes.
 
 <!-- p. 274 -->
-<!-- entete-page: 300 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 19 : Proportion de ménages ayant versé une aide financière à leurs enfants selon les revenus d’activité ou de remplacement annuels du ménage
 
@@ -8124,7 +7905,6 @@ De façon corollaire, les différences entre catégories sociales en matière d�
 156 Alors même qu’ils sont plus nombreux que les autres catégories sociales à avoir effectué des donations, ce qui montre que le type de transfert retenu est lié à la catégorie sociale et à la composition du patrimoine des ménages.
 
 <!-- p. 275 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 301
 
@@ -8159,7 +7939,6 @@ La conséquence en est que le montant moyen perçu par le biais de l’entraide 
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 302 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### II - Les donations et successions aggravent les inégalités sociales au sein d'une même génération
 
@@ -8182,7 +7961,6 @@ La taille de la fratrie a aussi un impact sur le montant des donations et succes
 Outre leur nombre ou leur montant, la nature des transferts diffère suivant le nombre d’enfants dans la famille : pour les enfants issus de petites fratries, les donations ou les héritages se font plus souvent sous forme de logement, tandis que dans les familles plus nombreuses, il est souvent nécessaire de vendre les biens immobiliers pour en assurer le partage équitable.
 
 <!-- p. 277 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 303
 
@@ -8243,7 +8021,6 @@ Profession
 0%
 
 <!-- p. 279 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 305 -->
 
 #### B - Des inégalités en termes de montants transmis
 
@@ -8300,7 +8077,6 @@ interméd.
 Source : enquête patrimoine 2004 de l'INSEE.
 
 <!-- p. 280 -->
-<!-- entete-page: 306 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Des inégalités analogues ressortent de l’enquête Patrimoine en matière de successions. Les disparités de montant sont même plus marquées encore que pour les donations : un héritage sur quatre provenant de membres de professions libérales et de chefs d’entreprise a une valeur supérieure à 100 000 euros, contre un sur dix seulement chez les enfants d’artisans et de cadres. À l’inverse, les enfants de cadre qui déclarent avoir reçu un héritage de plus de 60 000 euros sont quatre fois plus nombreux que les enfants d’ouvriers.
 
@@ -8324,7 +8100,6 @@ De façon complémentaire, le montant reçu par donation ou par succession est d
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 307
 
@@ -8341,7 +8116,6 @@ Du fait de sa progressivité, la taxation des donations et successions a tendanc
 En matière de donations, l’indice de Gini157 (calculé avec l’aide de la direction générale des impôts pour la présente étude sur le montant des actifs donnés en 2006) était de 0,6748. Le même indice158 calculé sur les montants transmis après déduction des droits de mutation n’était que de 157 Cet indice, développé par le statisticien italien Corrado Gini, constitue une mesure du degré d’inégalité de la distribution (en principe des revenus, mais dans le cas présent du patrimoine). Il varie de 0 à 1, 0 correspondant à l’égalité parfaite et 1 à l’inégalité totale (une personne cumule la totalité du patrimoine, les autres ne possèdent rien). 158 En reprenant les valeurs économiques retenues pour établir la loi de finances pour 2007.
 
 <!-- p. 282 -->
-<!-- entete-page: 308 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 0,6634, ce qui dénote une concentration légèrement moins forte du patrimoine. Le même calcul159 donne un indice de Gini de 0,6691. L’allègement des droits de mutation sur les donations introduit par la loi TEPA a donc pour effet de réduire environ de moitié leur effet correcteur, certes limité, sur les inégalités de patrimoine.
 
@@ -8358,7 +8132,6 @@ L’enquête Share menée dans dix pays européens en 2004 permet notamment de m
 159 En prenant cette fois en compte les réformes introduites par la loi "TEPA". 160 En reprenant les valeurs économiques retenues pour établir la loi de finances pour 2007. 161 En prenant en compte les réformes introduites par la loi "TEPA". 162 « Les comportements de transferts intergénérationnels en Europe », François-Charles Wolff et Claudine Attias-Donfut, Économie et statistique n° 403-404, 2007.
 
 <!-- p. 283 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 309
 
@@ -8399,7 +8172,6 @@ Ce cycle standard concerne toutefois surtout les classes les plus aisées, du fa
 165 Voir notamment les travaux de Raymond Boudon portant sur « l’inégalité des chances » (1973) ou encore ceux de Pierre Bourdieu et Jean-Claude Passeron portant sur « la reproduction » (1970), pour ne citer que les plus emblématiques.
 
 <!-- p. 285 -->
-<!-- entete-page: 312 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - de favoriser l’attractivité fiscale du territoire pour les ménages les
 
@@ -8416,7 +8188,6 @@ donations en faveur des petits-enfants, pour le porter par exemple à la moitié
 166 Une volonté de favoriser davantage les donations en pleine propriété au détriment des donations en nue-propriété pourrait même être affichée et se traduire par une différenciation plus grande des niveaux de taxation. Aucune simulation n’a toutefois été réalisée en ce sens dans le cadre du présent rapport particulier.
 
 <!-- p. 286 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 313
 
@@ -8461,7 +8232,6 @@ Après un travail théorique de clarification de la notion de génération, une 
 Selon la Caisse, « un des résultats majeurs est la mise en évidence d’un cycle de transferts entre générations selon les deux circuits, public (à travers la protection sociale) et privé (dans les échanges intra-familiaux) : les flux privés importants (en espèces et en nature) des grands-parents en direction de la génération intermédiaire et des jeunes opèrent en sens inverse de la redistribution publique nationale, qui, avec le poids grandissant des retraites, profite désormais aux plus âgés ». Cette conclusion de l’enquête est reprise dans le présent rapport au chapitre I de la partie III.
 
 <!-- p. 289 -->
-<!-- entete-page: 318 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### 2 – L'ENQUÊTE BUDGET DES FAMILLES DE L'INSEE
 
@@ -8478,7 +8248,6 @@ L’étude des ressources n’était pas, jusqu’en 1989, affichée comme un ob
 L’INSEE réalise tous les six ans environ depuis 1986, en collaboration avec divers organismes financiers, des enquêtes Patrimoine. Celles-ci observent l’évolution de la distribution des patrimoines des ménages et les taux de détention des différents actifs patrimoniaux. Elles comportent également des informations sur les facteurs explicatifs des comportements patrimoniaux : biographie familiale et professionnelle, héritages et donations, revenus et situation financière.
 
 <!-- p. 290 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 319
 
@@ -8499,7 +8268,6 @@ Les données relatives aux années 2006 et suivantes font l’objet d’une remo
 La direction générale des impôts réalise depuis 1984, tous les six à sept ans en moyenne, une enquête sur les mutations à titre gratuit (donations et successions). Cette enquête consiste en la saisie intégrale d’un échantillon de déclarations, celles-ci étant habituellement traitées sur support papier. De telles enquêtes ont été menées en 1984, en 1994 (3 361 successions et 3 808 donations traitées), en 2001 (5 236 successions et 5 154 donations traitées) et en 2007 (7 127 successions traitées). Pour la première fois lors de l’enquête de 2007, le volet donations de l’enquête a été remplacé par des extractions
 
 <!-- p. 291 -->
-<!-- entete-page: 320 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### de l’application MOOREA, dont les remontées portent sur près de 340 000 donations.
 
@@ -8522,7 +8290,6 @@ La constitution de l’échantillon utilisé par l’enquête mutations à titre
 L’application MOOREA fournit des données relatives au montant d’actifs et de droits concernant chaque succession, ainsi qu’au nombre de successions traitées par service. Ces variables auxiliaires sont utilisées pour constituer le plan de sondage. Des raisons opérationnelles de répartition de la charge entre les services conduisent par ailleurs à procéder à un sondage « par grappes », en sélectionnant 32 directions des
 
 <!-- p. 292 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 321
 
@@ -8674,7 +8441,6 @@ choisies et pour chacune des 11 strates (les sélectionnées d’office plus dix
 -50 % lorsque le donateur a moins de 70 ans (au lieu de 65 ans auparavant) ; - 30 % lorsque le donateur a 70 ans révolus (65 ans auparavant) et moins de 80 ans (75 ans auparavant).
 
 <!-- p. 297 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 327
 
@@ -8791,7 +8557,6 @@ chaque année et fixé pour l’année fiscale 2006-2007 à 285 000 livres (envi
 170 Soit l’équivalent approximatif d’un abattement individuel de 150 000 euros pour un nombre moyen de 2,6 héritiers par succession.
 
 <!-- p. 301 -->
-<!-- entete-page: 332 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - un abattement de 50 % voire de 100 % sur les transmissions d’actifs professionnels lorsque certaines conditions sont réunies ; - une exonération des dons à hauteur de 3 000 livres (autour de 4 000 euros) par année fiscale. La fraction de cet abattement non utilisée une année peut être reportée sur l’année suivante.
 
@@ -8806,7 +8571,6 @@ Ces modalités de taxation ayant généré un engouement logique pour les dons m
 171 Sur la base d’un barème progressif dont les taux variaient de 3 % à 30 % pour les donations en ligne directe et au profit du conjoint ou partenaire survivant. 172 Afin de donner date certaine aux donations et de faire courir le délai de trois ans, les donations sont enregistrées à l'étranger et, en pratique plus particulièrement aux Pays-Bas, où les donations ne sont pas taxées du fait de leur enregistrement. 173 3% pour les donations en ligne directe, entre époux ou cohabitants légaux, 7% dans tous les autres cas, sauf dans la région wallonne (5% pour les frères, sœurs, neveux et nièces).
 
 <!-- p. 302 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 333
 
@@ -8821,7 +8585,6 @@ Ainsi, même s’il n’existe pas de dispositions fiscales visant explicitement
 ###### La France se caractérise en Europe par un taux marginal supérieur facialement très élevé (40 %), ainsi que le montre le graphique ci-dessous.
 
 <!-- p. 303 -->
-<!-- entete-page: 334 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Comparaison des taux minimum et maximum de droits de succession et du seuil de déclenchement du taux maximum (en milliers d'euros)
 
@@ -8914,7 +8677,6 @@ Afin de mieux mesurer le positionnement de la France par rapport à ses principa
 174 Cette hypothèse est rendue nécessaire pour l’Autriche qui, s’agissant des successions, exonère les obligations et impose une surtaxe sur les biens immobiliers.
 
 <!-- p. 304 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 335
 
@@ -9222,7 +8984,6 @@ En 2010, les droits de succession seront supprimés, ce qui ne sera pas le cas d
 Cependant, les résidents américains qui disposent d’un patrimoine important et qui désirent aménager leur succession constituent des trusts. Dans le cas de la constitution d’un trust « irrévocable » (ce qui signifie que le transfert de propriété des biens aux trusts est définitif et que le constituant ne garde pas la possibilité d’en reprendre la propriété), le contribuable acquitte des droits de donation. Il peut néanmoins continuer à percevoir les revenus des biens dont il s’est dessaisi au profit du trust.
 
 <!-- p. 312 -->
-<!-- entete-page: 344 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En 2001, près d’un quart des Américains âgés de plus de 50 ans détenaient un trust. L’objectif de ce transfert de biens à une telle structure n’est pas uniquement fiscal. En effet, si le trust a un rôle fondamental dans la gestion des patrimoines privés aux États-Unis, c’est qu’il est souvent utilisé pour permettre d’organiser une succession sans avoir recours à une décision de justice. Un tel aménagement est aujourd’hui impossible en France puisque la fiducie, inspirée du trust et adoptée très récemment en France175, ne permet pas d’effectuer des donations (« la fiducie ne peut pas être utilisée dans une intention libérale au profit du bénéficiaire »).
 
@@ -9239,7 +9000,6 @@ Comme indiqué, les droits de succession seront supprimés en 2010. Les droits d
 175 Loi n° 2007-211 du 19 février 2007 instituant la fiducie.
 
 <!-- p. 313 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS -->
 
 ###### ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 345
 
@@ -9268,7 +9028,6 @@ Comme indiqué, les droits de succession seront supprimés en 2010. Les droits d
 La structure des trusts est utilisée de manière quasi systématique aux États-Unis dans le cadre de la transmission d’un patrimoine familial important. Ce système permet notamment aux parents, en donnant la propriété des biens à un agent fiduciaire, d’assurer la pérennité du patrimoine et d’organiser un éventuel système de rentes pour leurs descendants. Les familles américaines qui détiennent d’importantes sociétés ont ainsi recours à des trusts, à qui sont transférées les actions des sociétés en question. C’est le cas par exemple de Wal-Mart, Ford et Cargill, classés parmi les dix premiers groupes familiaux mondiaux.
 
 <!-- p. 314 -->
-<!-- entete-page: 346 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### S’agissant de la fiscalité applicable à l’occasion des transferts de propriété lors de la création du trust, il faut distinguer selon que le trust est créé du vivant du créateur ou à l’occasion de son décès :
 
@@ -9309,7 +9068,6 @@ Cette évolution, qui encouragerait les donations entre actifs, serait limitée 
 176 Simulation réalisée avec l’aide de la direction de la législation fiscale.
 
 <!-- p. 316 -->
-<!-- entete-page: 348 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Selon les estimations effectuées par la direction de la législation fiscale pour le compte du Conseil des prélèvements obligatoires, une telle modification des règles de taxation n’entraînerait pas de perte de recettes fiscales : la taxation des donations déclarées en 2006 sur la base des dispositions introduites par la loi "TEPA" conduirait à des droits avant réduction de 1 320 millions d'euros, à des réductions de droit de 460 millions d'euros et donc à des droits après réduction de 860 millions d'euros. La taxation selon les règles exposées ci-dessus aboutirait (hors effet incitatif) à des droits avant réduction de 1 100 millions d'euros et des réductions de droits d’environ 180 millions d'euros seulement, car plus ciblées sur les donations de montant moyen. Les droits après réduction s’élèveraient par conséquent à 920 millions d'euros, soit 60 millions d'euros de plus qu’actuellement.
 
@@ -9361,7 +9119,6 @@ Une deuxième approche est une approche longitudinale consistant à faire le bil
 Un tel indicateur est tout aussi utile que le sont les indicateurs d’inégalité transversale mais sa portée doit-être bien comprise. C’est un indicateur de la redistribution entre générations : il nous indique si certaines générations profitent ou ont profité plus que d’autres du système. Mais il est impossible d’identifier systématiquement l’équité à l’égalisation de cet indicateur entre générations successives. Des redistributions entre générations sont admissibles et même souhaitables dès lors qu’elles profitent à des générations moins favorisées par
 
 <!-- p. 320 -->
-<!-- entete-page: 356 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### l’histoire. C’est notamment en ces termes qu’on peut justifier le fort rendement dont bénéficient les premières générations à profiter d’un système par répartition.
 
@@ -9382,7 +9139,6 @@ Il arrive même qu’on propose des chiffrages encore plus frappants de ce trans
 177 Les chiffres de 2007 sont tires de H.O. Duong, J. P. Perret, P. ViaL, D. Lefeuvre, et Briere, L.,  « Les comptes des administrations publiques en 2007 », INSEE Première,  n°1190, 2008. 178 Premier rapport du Conseil d’orientation des Finances Publiques, Février 2007.
 
 <!-- p. 322 -->
-<!-- entete-page: 358 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 d’exemple, le rapport Pébereau avait donné une fourchette de 380 à 490 Mds€ pour les seuls engagements implicites correspondant aux retraites futures des fonctionnaires de l’État, tout en indiquant que, selon d’autres mode de calcul, cette dette implicite pouvait aller jusqu’à 790 ou 1 000 Mds€179. Une extension de ces modes de calculs à l’ensemble des retraites débouche sur des ordres de grandeur encore plus importants, de l’ordre de 3 à 4 années de Produit Intérieur Brut180.
 
@@ -9393,7 +9149,6 @@ Mais cette même notion d’équité intergénérationnelle est accueillie de ma
 179 M. Pébereau, Rompre avec la facilité de la dette publique : pour des finances publiques au service de notre croissance économique et de notre cohésion sociale, rapport de la commission présidée par M. Pébereau, La Documentation Française, 2005. 180 D. Blanchet et J.F. Ouvrard, « Évaluer les engagements implicites des systèmes de retraite », l’Économie Française, Comptes et Dossiers, Coll. INSEE Référence, 2006. Voir aussi « Indicateurs d’engagements implicites des régimes de retraite : que mesurent-ils exactement ? », Revue Française d’Économie, vol XXII, n°1, 2007. 181 L. Chauvel, Le destin des générations, PUF, 1998. 182 Voir par exemple Artus, P et Virard, M.P. Comment nous avons ruiné nos enfants, La Découverte, 2006. 183 Parmi quelques références récentes, on citera Masson, A. « Economics of the Intergenerational Debate : normative, accounting and political viewpoint », in Ages, generation and the social contract : the demographic challenges facing the Welfare State, J. Véron, S. Pennec and J. Légaré, Eds, Springer Verlag, 2007.
 
 <!-- p. 323 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 359 -->
 
 Ce type de situation est en fait assez courante. On la retrouve  dans tous les débats qui tournent autour  de cette notion d’équité. Cette notion est simultanément omniprésente dans les débats de politiques économique et sociale et en même temps impossible à caractériser de manière consensuelle. La théorie du choix social a d’ailleurs plus ou moins fini par prendre acte de cette impossibilité. Elle se rabat en général sur des objectifs moins ambitieux : par exemple le fait d’offrir des guides de lecture devant aider le citoyen ou le décideur à caractériser ou qualifier les diverses acceptions possibles de cette notion d’équité, ou sur une approche par la négative consistant à d’abord essayer de délimiter le noyau dur des situations qui seraient les plus clairement inéquitables.
 
@@ -9406,7 +9161,6 @@ entre générations et de croissance. La croissance ou le progrès sont à l’o
 Face à ces difficultés, une tentation serait de classer l’ensemble de cette question comme non pertinente et d’en écarter l’examen. Ce n’est pas la position qui sera retenue dans ce texte, car ce serait priver le débat sur les transferts intergénérationnels de repères qui peuvent tout de même s’avérer utiles. De la même manière que la théorie usuelle du choix social aide à structurer les débats sur l’équité instantanée, une réflexion sur les différentes acceptions possibles de la notion d’équité intergénérationnelle peut aider à structurer le débat sur les politiques de transferts entre
 
 <!-- p. 324 -->
-<!-- entete-page: 360 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### générations. Même si elle ne suffira jamais à complètement définir ce que doit faire le décideur, elle aide à préciser au nom de quoi il peut choisir de pencher pour telle option ou pour telle autre.
 
@@ -9415,7 +9169,6 @@ Le présent rapport va développer cette démarche pour un domaine particulier, 
 L’objectif précis de ce rapport va être d’explorer divers angles d’attaque de ces questions. Ces angles d’attaque ne seront pas théoriques mais quantitatifs et statistiques. On va proposer une revue des différents indicateurs qui sont ou ont pu être proposés pour caractériser l’équité ou l’inéquité intergénérationnelle des transferts liés à la retraite, avec quelques éclairages complémentaires sur les transferts liés à l’éducation et à l’assurance maladie. Dans tous les cas l’objectif sera de faire la part entre les apports et les limites de ces indicateurs : tous les indicateurs sont potentiellement instructifs, mais à la condition d’en avoir les bons guides de lecture et de ne pas leur faire dire davantage que ce qu’ils peuvent dire. On distinguera deux grandes catégories d’approches.
 
 <!-- p. 325 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 361 -->
 
 On commencera par une vision restrictive mais incontournable du sujet qui est l’approche transversale, consistant à comparer les situations présentes des générations coexistant à un instant donné. Cette approche a l’intérêt d’éluder les deux difficultés conceptuelles indiquées plus haut, relatives respectivement à la difficulté des comparaisons à travers le temps et à la prise en compte de la croissance. Son caractère réducteur ne l’empêche pas de conduire à quelques messages importants. Elle reste néanmoins limitée  et ne permet d’aborder qu’une partie des questions qu’on se pose à propos de l’évolution des retraites et de leur financement.
 
@@ -9464,7 +9217,6 @@ Lecture : En 1960, les dépenses de retraite (poste vieillesse survie des compte
 On passera donc à la seconde approche qui traite bien le problème intergénérationnel dans sa dimension longitudinale, et qui le fait sous l’angle de la confrontation entre contributions et prestations acquittées ou perçues par les générations successives. On parlera d’approches actuarielles. C’est sans doute l’approche de la question qui a fait l’objet de la littérature la plus abondante. Elle se décline elle-même de plusieurs façons. On mettra ici un accent particulier sur la notion de taux de rendement des cotisations à la retraite, c’est à dire la valeur du taux d’actualisation qui, pour une cohorte donnée, égalise les valeurs actualisées du flux de cotisations et du flux de prestations. On connaît l’utilité de cette approche pour comparer les performances de la retraite par répartition et par capitalisation. Elle est également souvent utilisée pour les comparaisons intra-générationnelles184. Du point de vue intergénérationnel, cette approche permet elle-aussi de neutraliser les deux problèmes des comparaisons dans le temps et de la prise en compte de la croissance et elle est un instrument naturel pour évaluer l’ampleur de la redistribution intergénérationnelle.
 
 <!-- p. 326 -->
-<!-- entete-page: 362 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour autant, on verra que son usage en tant que norme d’équité soulève de nombreux problèmes. Un tel usage consiste à affirmer que la norme devrait être  l’égalisation parfaite des rendements d’une cohorte à l’autre. Or cet objectif n’a pas de fondement éthique, et il est de toute manière irréalisable dans la pratique.
 
@@ -9473,7 +9225,6 @@ Plus précisément, on verra tout d’abord que ce critère est contradictoire a
 En fait, il s’avèrera que l’essentiel des problèmes soulevés par cette approche actuarielle résultent de la confusion entre mesure de la redistribution et définition de l’équité. Les calculs de bilan actuariels sont une manière intéressante de mesurer la direction et l’intensité de la redistribution aussi bien intra- qu’intergénérationnelle. Là où il y a problème, c’est lorsqu’on pose l’égalité de ces bilans comme norme d’équité. Opérer ce glissement, c’est considérer qu’un système juste est un système qui se borne à l’application du principe de retour uniforme sur cotisations, c'est à dire à opposer redistribution et équité. Il s’agit à l’évidence d’une notion d’équité très particulière et très restrictive, celle 184 Voir par exemple Vincent, A. et Walraët, E. « La redistribution intragénérationnelle dans le système de retraitedes salariés du privé : une approche par microsimulation », Economie et Statistique, n°366, pp 31-56, 2003.
 
 <!-- p. 327 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 363 -->
 
 de la justice commutative, consistant à donner à chacun en fonction de son effort contributif passé. Ce n’est pas la notion d’équité qu’on a l’habitude d’appliquer aux questions de finances publiques. Un impôt juste n’est pas un impôt juste égal à la quantité de services publics dont chaque individu est individuellement bénéficiaire. De la même manière, au niveau intragénérationnel, on peut juger qu’il est tout à fait normal qu’un système avantage certains groupes ou certains individus par rapport à d’autres dès lors qu’on donne aussi à la retraite une fonction de redistribution verticale. La situation devrai-être exactement la même en termes intergénérationnels : rien ne s’oppose donc non plus à ce que le système se montre plus généreux pour certaines générations que pour d’autres. La vraie question est plutôt celle de savoir si ces différentiels de générosité profitent bien à des générations moins bien dotées à la base, ou viennent au contraire profiter à des générations mieux dotées. Les redistributions sont justes dès lors qu’elles compensent des inégalités de ressources primaires, c'est à dire lorsqu’elles se font bien au profit des moins avantagés, que ce soit entre les générations ou au sein des générations. On rejoint ici la façon dont Fleurbaey (2002185) ou Schokkaert et Van Parijs (2003186) proposent de s’attaquer à cette question de l’équité des retraites.
 
@@ -9484,7 +9235,6 @@ Tout ceci nous ramène finalement aux difficultés que nous avons citées en exe
 185 M. Fleurbaey, « Retraites, générations et catégories sociales: de l'équité comme contrainte à l’équité comme  objectif », Revue d'Économie Financière,  68: 91-112, 2002. 186 E.Schokkaert et P. Van Parijs, « Social Justice and the reform of Europe’s pension systems », Journal of European Social Policy, 13 (3): 245-263, 2003. 187 A.J. Auerbach, J. Gokhale et L. Kotlikoff « Generational accounting : a meaningful way to evaluate fiscal policy », Journal of Economic Perspectives, 8 (1), 1994 et L. Kotlikoff, Generational accounting : knowing who pays and when for what we spend, The Free Press, Macmillan, 1992.
 
 <!-- p. 328 -->
-<!-- entete-page: 364 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 les générations futures continueront à bénéficier d’une croissance économique significative, auquel cas un certain report de  charges n’est pas forcément inacceptable, où s’il faut considérer que les bénéfices de cette croissance vont progressivement s’essouffler, auquel cas il faut limiter le montant de charges qui leur sont transférées.
 
@@ -9509,7 +9259,6 @@ Comme indiqué en introduction, l’une des difficultés majeures des approches 
 Quelles sont les grandeurs que l’on peut chercher à comparer et éventuellement à égaliser dans un tel contexte ? S’agissant de la retraite, une approche centrée sur les seules contributions serait évidemment dénuée de sens. La comparaison instantanée d’efforts contributifs de personnes d’âges différents peut avoir un sens dans certains autres cas, par exemple lorsqu’il s’agit de prélèvements destinés à financer des biens ou services publics non individualisables. Dans de tels cas, il n’est pas illégitime de se demander si cet effort est réparti de manière adéquate entre les différents groupes d’âge, compte tenu de leurs capacités contributives respectives, en partant du principe que tous ces groupes d’âge tirent un égal parti de ces services non individualisables -ce qui n’est d’ailleurs pas toujours évident-. Mais, appliquée à la retraite, cette comparaison des efforts contributifs conduira au résultat trivial que les actifs contribuent au financement de la retraite et que les retraités ne le font pas. Or une telle inégalité est dans la nature même du système de retraite.
 
 <!-- p. 330 -->
-<!-- entete-page: 366 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 On déboucherait sur des résultats tout aussi triviaux si on calculait des soldes prestations-cotisations instantanés. On trouverait sans surprise des soldes largement positifs pour les tranches d’âge retraitées et des soldes largement négatifs pour les tranches d’âge actifs. Ce type de résultat n’est pas très utile. Calculer des soldes contributions/prestations instantanés peut avoir un intérêt si l’on s’intéresse à des prélèvements finançant des droits individualisables à effet immédiat : dans un tel cas, il est effectivement intéressant de se demander si certains groupes reçoivent plus ou moins que d’autres à efforts contributifs identiques. Mais le calcul est sans intérêt pour des prélèvements finançant des droits individualisables à effets différés, ce qui est le cas non seulement pour la retraite, mais aussi pour d’autres prélèvements tels que ceux finançant l’assurance maladie. On est certes bénéficiaire des prestations-maladie à tous les âges, et les cotisations à l’assurance-maladie ont donc une fonction d’assurance contre un risque immédiat. Mais une des fonctions de l’assurance maladie est aussi de gérer le décalage temporel entre capacité contributive, qui décroît passé un certain âge, et profil des dépenses de santé dont la tendance moyenne est plutôt croissante jusqu’au décès. Dans ces conditions, c’est sans surprise qu’on trouverait que l’avancée en âge fait passer de bilans déficitaires (on cotise plus qu’on ne récupère) à des bilans excédentaires (on coûte davantage qu’on ne contribue) sans qu’il y ait à cela la moindre anomalie : un tel profil du solde cotisations-prestations reflète simplement le fait que l’assurance-maladie offre un service d’assurance différée et pas seulement immédiate. On peut aussi dire qu’elle combine les deux fonctions d’assurance et de report sur cycle de vie aux sens donnés à ces termes par Padieu ou Bichot188.
 
@@ -9518,7 +9267,6 @@ On déboucherait sur des résultats tout aussi triviaux si on calculait des sold
 Cet exercice de comparaison par âge suppose évidemment de résoudre un certain nombre de problèmes techniques. Les revenus sont collectés au niveau des ménages : pour les traduire en termes de niveau de vie, il faut donc d’abord corriger de la taille du ménage ou plus exactement de son nombre d’unités de consommation, tenant compte des phénomènes d’économie d’échelle et des différences de niveaux de consommation selon l’âge. Les résultats dépendront du choix de l’échelle 188 R. Padieu, « Réflexions sur l’effet redistributif des transferts sociaux », Economie et Statistique, n° 143, 1982 et  J. Bichot, Economie de la Protection Sociale, Armand Colin, 1992. Pour une analyse de ces effets de superposition entre logiques d’assurance et de report, on pourra aussi se référer à D. Blanchet, « La référence assurantielle en matière de protection sociale : apports et limites », Economie et Statistique, n° 291-292, 1996.
 
 <!-- p. 331 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 367 -->
 
 d’équivalence. Il faut ensuite choisir un  critère d’âge. Dans la mesure où les revenus sont mesurés au niveau du ménage, le critère le plus simple est celui de l’âge du chef de ménage, mais il en résulte des biais notamment pour les ménages les plus jeunes. Compte tenu des calendriers d’accès à l’autonomie financière, les ménages dont les chefs sont très jeunes sont une population très particulière qui n’est pas représentative du niveau de vie de l’ensemble de la tranche d’âge correspondante. L’alternative est de raisonner au niveau individuel et d’attribuer à chaque individu de chaque âge le niveau de vie du ménage auquel il appartient, mais les données ne sont pas toujours disponibles selon ce critère.
 
@@ -9527,7 +9275,6 @@ Un autre problème est la prise en compte du patrimoine. Les revenus du patrimoi
 Il existe enfin une forme de revenu implicite du patrimoine qui sont les loyers fictifs dont bénéficient les ménages qui sont propriétaires de leur logement. Le taux de propriétaires est sensiblement plus important pour les retraités. Leur niveau de vie relatif est plus élevé si l’on prend en compte le revenu implicite que représentent ces loyers fictifs. Une façon symétrique de traiter le problème pourrait être de calculer pour les non-propriétaires un revenu net des dépenses consacrées au logement, qu’il s’agisse des loyers pour les locataires ou des remboursements d’emprunts pour les accédants à la propriété. On rentre ainsi dans une logique consistant à traiter de telles dépenses comme contraintes et à reformuler le problème des comparaisons de niveau de vie entre classes d’âge en termes de comparaison des revenus arbitrables. Mais on sait qu’une telle approche n’est pas non plus sans problème. La notion de dépense contrainte est une notion toute relative, et, autant il est indiscutable que se loger est un besoin incompressible, autant il est impossible de traiter comme contraintes l’ensemble des dépenses de logement. La taille et la qualité du logement restent des éléments d’arbitrage et bénéficier d’un logement de taille ou de qualité plus ou moins élevés est un élément de niveau de vie comme un autre.
 
 <!-- p. 332 -->
-<!-- entete-page: 368 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p332-t215 pages=332 -->
 - **Titre** : Tableau 1 : niveau de vie par âge, en, 2003, selon différentes conventions de mesure
@@ -9559,7 +9306,6 @@ Il existe enfin une forme de revenu implicite du patrimoine qui sont les loyers 
 Le tableau 1 illustre en quoi les résultats obtenus dépendent du traitement de ces différents problèmes. Il s’agit dans tous les cas de niveaux de vie par âge des individus. L’année de référence est l’année 2003. Quelle que soit la convention retenue, la forme typique du profil de revenu par âge est un profil en cloche, ascendant jusque vers 60 ans, puis descendant après. Avant 60 ans, la croissance s’explique par les bénéfices de l’ancienneté et d’une meilleure insertion sur le marché du travail qui l’emportent sur l’effet de la charge de famille croissante. Après 60 ans, le principal facteur explicatif est le fait que les retraités plus âgés ont débuté leur retraite il y a plus longtemps avec des droits à la liquidation plus faibles, car fondés sur des carrières plus anciennes. Dans un système où les retraites seraient indexées sur les salaires, cet effet serait compensé par les revalorisations ultérieures de ces pensions. Ce n’est pas le cas dans un système où les retraites sont indexées sur les prix, qui est le type de système qui prédomine désormais en France. Il s’y ajoute les effets progressifs du veuvage, qui s’accompagne en général d’une baisse du pouvoir d’achat par unité de consommation, du moins pour les femmes qui sont majoritaires dans la population des personnes âgées isolées. Au final, ce profil en cloche des revenus par âge se traduit par des niveaux de vie moyens à peu près équivalents pour les deux grands groupes d’âge des moins de 55 ans et des plus de 55 ans, mais avec un avantage de ces derniers qui s’accroît lorsque les loyers fictifs et une évaluation plus complète des revenus du patrimoine sont ajoutés à la mesure de base des revenus monétaires.
 
 <!-- p. 333 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 369 -->
 
 ###### Figure 2 : Ratio de niveau de vie par unité de consommation entre ménages âgés et ménages jeunes, de 1975 à 2005 (source ERF, INSEE-DGI)
 
@@ -9590,7 +9336,6 @@ Le tableau 1 illustre en quoi les résultats obtenus dépendent du traitement de
 Lecture : en 1990, le niveau de vie des ménages dont la personne de référence  avait plus de 65 ans représentait 98,7% de celui des ménages dont la personne de référence avait moins de 65 ans. Avec un seuil de 60 ans plutôt que de 65, le même ratio était, en 2003, de 95,2 et 96,6%, selon le degré de prise en compte des revenus du patrimoine.
 
 <!-- p. 334 -->
-<!-- entete-page: 370 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 3 : Taux de ménages pauvres selon l'âge de la personne de référence (source : ERF, INSEE-DGI; seuil de pauvreté à 50% du revenu médian)
 
@@ -9629,7 +9374,6 @@ Lecture : En 2001, 4% des ménages dont la personne de référence  avait plus d
 Cette situation de parité relative des niveaux de vie des actifs et des retraités remonte aux années 1980. La figure 2 donne l’évolution temporelle du ratio de niveau de vie relatif des ménages âgés et des ménages jeunes. Pour obtenir des séries longues, on a dû repasser à une mesure selon l’âge du chef de ménage plutôt que selon l’âge individuel, et il subsiste deux ruptures de série correspondant à un changement de l’âge servant à séparer les ménages « jeunes » et « âgés » (passage de 65 à 60 ans), et à la prise en compte, à partir de 2002, de la mesure élargie des revenus financiers (mais hors loyers imputés). Malgré ces discontinuités, on suit bien le mouvement de rapprochement des revenus des retraités et des actifs jusqu’à la fin des années 1990, avec notamment les fortes revalorisations des retraites intervenues dans les années 1970 sous l’effet de la loi Boulin et les revalorisations additionnelles intervenues au début des années 1980. Concomitamment, on a assisté à l’inversion relative des positions des ménages jeunes et âgés en termes d’exposition à la pauvreté, illustrée par la figure 3, avec un seuil de pauvreté correspondant à 50% du niveau de vie médian des ménages (le seuil à 60% donnerait évidemment des chiffres supérieurs, mais avec des profils d’évolution similaires).
 
 <!-- p. 335 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 371 -->
 
 Sur la période plus récente, la position économique relative des retraités s’est stabilisée en moyenne sous l’effet de forces contradictoires. La systématisation de l’indexation des retraites sur les prix, et le début des effets du durcissement des règles de calcul des droits introduit par la réforme de 1993 jouent dans le sens du recul du niveau de vie relatif des retraités. En termes de revenu net, il s’y est ajouté l’effet du basculement de la cotisation maladie des salariés vers la CSG dont le but a été de rééquilibrer la charge du financement des dépenses de santé entre actifs et retraités. A l’inverse, le niveau de vie moyen des retraités continue de bénéficier de l’accès à la retraite de générations ayant eu des carrières plus complètes, notamment pour la population féminine. D’autre part, les situations relatives des retraités et des actifs évoluent de façon différenciée selon la phase du cycle économique. Une conjoncture favorable bénéficie en effet davantage aux salariés qu’aux retraités, et inversement en conjoncture défavorable. Le renversement de la conjoncture peut expliquer qu’on ait plutôt assisté à une évolution en « U » sur la fin des années 1990 et le début des années 2000.
 
@@ -9646,7 +9390,6 @@ sensiblement entre le milieu des années 1970 et le début des années 1990, au 
 Ces résultats montrent bien que l’approche instantanée de l’équité intergénérationnelle fournit des éléments de constat intéressants. D’une part, si l’on choisit d’entendre par équité intergénérationnelle le fait d’assurer aux différentes tranches d’âge des revenus comparables à chaque date, on constate qu’il s’agit d’un objectif d’équité qui n’est pas inaccessible, puisqu’on y est pratiquement parvenu au début des années 1990. Un tel objectif ne doit évidemment pas être pris au pied de la lettre. Les réformes intervenues depuis cette date ont notamment fait l’hypothèse qu’un certain recul était admissible par rapport à cette norme.
 
 <!-- p. 336 -->
-<!-- entete-page: 372 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Mais, qu’on se fixe une norme de niveau de vie relatif des retraités à 100%, 90 ou 80%, le type de comparaison intergénérationnelle garde sa pertinence, et a l’intérêt supplémentaire de montrer en quoi la satisfaction de cette norme dépend à la fois de la politique de le retraite et du reste de la politique des transferts, comme le montre l’exemple de la montée en puissance de la CSG.
 
@@ -9655,7 +9398,6 @@ Parmi les éléments qu’il est particulièrement intéressant d’analyser à 
 La seconde de ces deux politiques ne semble pas éthiquement injustifiée. On fige les droits acquis au moment de la retraite en valeur réelle. L’individu cesse simplement de participer au partage des fruits de la croissance de la productivité, ce qu’on peut trouver légitime dès lors qu’il a cessé de contribuer par son travail à ces progrès de productivité. Mais on voit que cette règle a une conséquence clairement négative vis-à-vis de l’équité instantanée, puisqu’elle conduit à un profil de niveau de vie instantané décroissant avec l’âge entre les jeunes retraités et les vieux retraités. Et elle peut conduire à des difficultés lorsque l’arrivée au grand âge conduit à devoir prendre en charge des dépenses de dépendance, qui correspondent en général à un service pur, dont le coût a donc tendance à évoluer comme le salaire plutôt que comme l’indice général des prix. Cette problématique du coût de la dépendance ne justifie pas nécessairement de réindexer totalement les retraites sur les salaires : il est collectivement plus efficace de plutôt se focaliser sur la couverture de la dépendance pour ceux des très âgés qui y font effectivement face et uniquement au moment où ils y font face. Mais, quelle que soit la solution choisie, le cadre d’analyse transversal est le bon cadre à retenir pour poser le problème.
 
 <!-- p. 337 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 373 -->
 
 ### III - Cette approche demeure cependant restrictive
 
@@ -9682,14 +9424,12 @@ On peut commencer par s’intéresser aux flux de prestations reçues. Comme on 
 189 Le calcul n’est qu’indicatif : il se concentre sur le cas des hommes car, dans le cas des femmes, la notion d’âge moyen à la cessation d’activité est plus difficile à définir, compte tenu de la forte fréquence des situations d’inactivité.
 
 <!-- p. 339 -->
-<!-- entete-page: 376 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 réduire la proportion de décès intervenant avant le départ en retraite et cette baisse doit-être intégrée dans le constat. On calcule donc plutôt la durée de retraite espérée à partir d’un âge de référence fixe, pris égal à 50 ans, ce qui intégrera l’évolution du risque de décès entre cet âge et le moment du départ en retraite. On donne trois courbes : les durées espérées pour des départs aux âges fixes de 60 et 65 ans, et la durée espérée pour un départ à l’âge médian constaté dans chacune des générations. Cet âge médian au départ intègre ici l’impact des préretraites.
 
 Les courbes à âge fixe montrent que la hausse de l’espérance de vie a contribué à générer un avantage largement croissant d’une génération sur l’autre. Cette hausse de l’espérance de vie s’est traduite par des accroissements à peu près parallèles des durées espérées pour des départs aux âges fixes de 60 et 65 ans. En combinant mortalité effectivement observée dans le passé et mortalité prospective du scénario de référence des dernières projections de l’INSEE, on parvient à une hausse d’à peu près 7 à 8 ans entre la durée de retraite qu’a connue la génération 1900 et la durée à laquelle peuvent s’attendre les premières générations de baby-boomers qui quittent actuellement l’activité. Un gain équivalent est attendu pour les quarante générations suivantes, cohérent avec l’hypothèse d’une progression de l’espérance de vie globale un peu inférieure à un trimestre par an.
 
 <!-- p. 340 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 377 -->
 
 ###### Figure 4 : Durées espérées de la retraite, hommes, évaluées à 50 ans
 
@@ -9726,7 +9466,6 @@ Cet effet de l’allongement de la durée de vie s’est trouvé fortement ampli
 Si la durée de la retraite était le seul critère selon lequel juger de l’équité intergénérationnelle, on voit qu’il existe une marge assez importante de remontée de l’âge de la retraite sans pénalisation relative des générations futures, marge dont la réforme de 2003 a justement cherché à tirer parti. A la limite, avec les hypothèses de mortalité retenues, un âge de la retraite de 65 ans laisserait la génération 1985 avec une durée de retraite plus élevée que celle dont devrait bénéficier la génération 1946.
 
 <!-- p. 341 -->
-<!-- entete-page: 378 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Que trouve-t-on si l’on combine cette information sur la durée de la retraite avec l’information relative à son montant ? La façon de le faire est d’évaluer des sommes de droits actualisés à un âge de référence donné. Ce faisant, on combine non seulement l’information sur le montant de la retraite à sa liquidation et sur sa durée de service, mais aussi l’information sur ses conditions d’indexation tout au long de cette durée de service. On a effectué ces calculs pour le cas-type de non-cadres du secteur privé à carrières continues entre la fin de leurs études et l’accès à la retraite à taux plein du régime général. On fait l’hypothèse que ces individus sont rémunérés au plafond de la sécurité sociale sur l’ensemble de leur carrière. L’âge de fin d’études évolue linéairement de 15 à 21 ans entre la génération 1905 et la génération 1975. On prend en compte la mortalité effective au sein de chaque génération pour les périodes passées et les projections de mortalité pour les périodes futures. Les données règlementaires utilisées pour calcul sont reprises de Bozio (2007)190. S’agissant des paramètres futurs de calcul des retraites, ceux du régime général sont ceux qui découlent de la réforme de 2003. S’agissant de l’ARRCO, le scénario est celui d’une indexation parallèle du salaire de référence et de la valeur du point sur les prix. Le plafond de la sécurité sociale est par ailleurs supposé évoluer au rythme de 2% par an, légèrement supérieur au taux envisagé dans les projections du Conseil d’Orientation des Retraites (1,8% par an).
 
@@ -9735,7 +9474,6 @@ Le calcul d’une somme actualisée suppose évidemment le choix d’un taux d�
 190 A. Bozio,  Réforme des retraites : estimations sur données françaises, thèse  de doctorat de l’Ecole des hautes études en sciences sociales, 2007.
 
 <!-- p. 342 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 379 -->
 
 Les résultats sont donnés à la figure 5. Hormis les inflexions à la hausse dues successivement aux effets de la loi Boulin, puis au passage de la retraite à 60 ans, et hormis les légers décrochements par paliers en projection liés à des reports de 1 puis 2 et 3 ans de l’âge de départ en retraite découlant de la réforme de 2003, l’évolution est évidemment dominée par l’effet de la croissance économique.  Un tel critère ne peut donc pas valider l’idée de générations à venir qui tireraient un bénéfice de plus en plus faible du système de retraite.
 
@@ -9780,7 +9518,6 @@ Lecture : Pour un taux d’actualisation de 2 %, le flux actualisé de prestatio
 Pour mettre en évidence un « désavantage » des générations à venir par rapport aux générations passées, il faut mettre en regard ces flux de prestations et les flux de cotisations. Les générations les plus récentes ont certes des droits plus élevés, mais elles auront contribué davantage au système. Pour évaluer la balance entre ces deux éléments, on doit travailler sur des séries très longues. Typiquement, si on s’intéresse à la comparaison de générations nées entre les dates g0 et g1, il faudra mobiliser des données allant de la date g0+15, date approximative de début de cotisation de la plus ancienne des générations, à la date g1+100 ou davantage, correspondant à la date de décès des derniers membres de la plus jeune des générations considérées. On doit donc traiter un intervalle de temps correspondant au nombre de générations traitées augmenté d’environ 85.
 
 <!-- p. 343 -->
-<!-- entete-page: 380 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Sur le volet prospectif, les hypothèses de projection sont les mêmes que pour la figure 5. Pour la partie rétrospective, on s’appuie sur des barèmes de cotisations passées, toujours repris de Bozio (2007) et incluant une imputation de cotisations vieillesse pour la période 1930-1966 pour laquelle il n’existait qu’une cotisation globale à l’ensemble des assurances sociales.
 
@@ -9831,7 +9568,6 @@ La figure 6 donne tout d’abord les formes des profils pour quelques unes des g
 Lecture : Le graphique donne le profil par âge des contributions et prestations de retraite pondéré par la probabilité de survie à chaque âge pour des cas-types appartenant à 7 générations successives. Ces cas-types sont des individus non cadres à carrière complète, rémunérés durant toute leur vie active au plafond de la sécurité sociale. A titre d’exemple, le non cadre à carrière complète de la génération 1970 est supposé partir en retraite à 62 ans. L’année de son départ, ses contributions au système de retraite représentent en flux d’environ 11 000 euros de 2005 (y compris cotisations patronales. Il toucherait l’équivalent de 24 000 euros de 2005 la première année de sa retraite. Le montant perçu décroît ensuite en fonction de la baisse du taux de survie.
 
 <!-- p. 344 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 381 -->
 
 ###### Figure 7 : Bilans actualisés prestations-cotisations par génération (euros 2005)
 
@@ -9866,7 +9602,6 @@ Si on s’intéresse aux écarts entre générations, le phénomène dominant es
 La figure 6 est informative mais ne permet évidemment pas de se faire une idée des bilans comparés par génération. Il faut pour cela reconsolider les flux pour chaque génération. On va continuer à le faire avec les mêmes taux d’actualisation qu’à la figure 5, à partir d’un âge plus précoce antérieur au démarrage de la vie active de toutes les générations. Il s’agit ici de l’âge de 15 ans. Le résultat est donné sur la figure 7.
 
 <!-- p. 345 -->
-<!-- entete-page: 382 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce qu’on observe sur ce nouveau graphique mélange plusieurs effets. On observe des bilans positifs pour les premières générations, quel que soit le taux d’actualisation. Il s’agit en partie de l’effet de la montée en charge du système de retraite par répartition. Lorsque le système se met en place, les premières générations touchent sans avoir cotisé et bénéficient donc nécessairement de bilans prestations–cotisations positifs. A vrai dire, les premières générations mentionnées sur ce graphique ne sont pas les générations parties à la retraite lors de la mise en place du régime, puisque ce sont des générations parties en retraite à la fin des années 1960. Leurs bilans positifs ne tiennent donc pas uniquement à cet effet de mise en route du système. Il y a aussi le fait que ces générations ont bénéficié d’une période de croissance économique importante ce qui tire vers le haut l’écart prestations-cotisations. Il y a aussi le fait qu’elles ont bénéficié de la générosité accrue du système. Tous ces facteurs expliquent non seulement les bilans positifs des premières générations, mais aussi le fait qu’ils se sont accrus d’une génération sur l’autre sur les premières décennies.
 
@@ -9875,7 +9610,6 @@ Les bilans redécroissent ensuite, et deviennent même négatifs, y compris pour
 D’autres indicateurs dérivés de ces calculs de bilan actuariels permettent de dégager un message plus simple. On en citera trois. On peut par exemple calculer ce qu’on appelle un délai de récupération, c’est à dire l’âge jusqu’auquel l’individu doit survivre pour récupérer sous forme de prestations au moins autant que la somme des cotisations qu’il a versées durant sa vie active. On peut aussi établir des ratios entre prestations actualisées et cotisations actualisées plutôt que de calculer leur différence. Cet indicateur gomme l’essentiel des effets de la croissance économique générale, dans la mesure où celle-ci affecte parallèlement le dénominateur et le numérateur de cet indicateur. Mais il reste sensible au choix du taux d’actualisation, quoique de manière très amortie. Le dernier, comme annoncé plus haut, a l’avantage de permettre d’échapper totalement à l’arbitraire du choix du taux d’actualisation. Il consiste à inverser totalement la démarche : on ne calcule plus des bilans à taux d’actualisation fixés, on calcule au contraire, pour chaque génération, le taux d’actualisation qui permet d’annuler son bilan prestations- cotisations. On parle de taux de rendement interne. Son calcul revient à calculer ce qu’a été le rendement du placement retraite pour la génération en question, ou encore le taux auquel auraient dues être placées les cotisations dans un système par capitalisation pour offrir le même niveau de prestation, dans l’hypothèse d’un régime de capitalisation idéal à taux certain et sans coefficient de chargement.
 
 <!-- p. 346 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 383 -->
 
 Ce taux de rendement interne est donné à la figure 8191. On constate que le profil de cet indicateur est totalement dominé par l’effet de montée en charge du système. Il est sur une tendance décroissante, les politiques qui améliorent la générosité du système se traduisant au mieux par des inversions ou freinages temporaires de cette chute tendancielle. Le phénomène le plus marqué est la remontée du rendement par rapport aux générations précédentes pour les premières générations bénéficiaires de la retraite à  60 ans192. Si on met à part cet épisode, ce rendement passe de plus de 5% pour les plus anciennes des générations considérées à une valeur finale de l’ordre de 1,5% cohérente avec le fait que l’on trouvait des bilans finaux négatifs même avec un taux aussi faible que 2%.
 
@@ -9884,7 +9618,6 @@ Comment s’explique plus précisément cette chute ? A long terme, une fois sta
 191 Un calcul comparable est donné par Bozio, op. cité. Voir aussi le même type de calcul chez C. Bonnet et R. Mahieu, « taux de rendement interne par génération des régimes obligatoires de retraite », Revue Économique, vol 51, 2000. 192 On notera que cet accident serait fortement lissé si on prenait en compte les droits à préretraite dont ont bénéficié de nombreux salariés des générations ayant atteint la cinquantaine dans les années 1970 : le système des garanties de ressources ou les dérogations à la règle d’accès au taux plein à 65 ans ont permis à une part significative de ces cohortes de partir dans des conditions quasiment équivalentes à celles d’après la réforme de 1983. Un calcul incluant cet effet des départs anticipés est proposé dans Bozio, op. cité.
 
 <!-- p. 347 -->
-<!-- entete-page: 384 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 retraités. Globalement, un calcul moyen sur une famille de cas-types couvrant plus systématiquement l’ensemble des situations possibles -qui dépasse le cadre de ce travail- déboucherait sur un rendement plus proche de 2% et même légèrement supérieur dans la mesure où les barèmes actuels ne correspondent pas à une structure de cotisations et de droits compatible avec l’équilibre à long terme.
 
@@ -9909,7 +9642,6 @@ retraités. Globalement, un calcul moyen sur une famille de cas-types couvrant p
 Lecture : Le taux de rendement interne est le taux qui annule la valeur du bilan prestations-cotisations. On le calcule pour les mêmes cas-types que pour la figure 7. A titre d’exemple, un homme salarié non-cadre à carrière complète de la génération 1925 aura bénéficié d’un rendement actuariel d’environ 4,8 % sur les cotisations retraite versées durant sa vie active. Autrement dit, il aurait dû placer ses cotisations avec un rendement annuel de 4,8 % pour bénéficier du même niveau de prestations durant sa retraite que celui qu’il aura eu dans le cadre du système par répartition.
 
 <!-- p. 348 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 385 -->
 
 ###### Encadré 1 : Valeur d’équilibre du taux de rendement
 
@@ -9956,7 +9688,6 @@ On notera que ce résultat de régime permanent est valable quelle que soit la r
 Une autre façon d’expliquer ce résultat est de considérer que, dans un régime où les prélèvements et prestations croissent parallèlement au taux de croissance global, chaque génération récupère ce qu’elle a versé augmenté de ce qu’a été le taux de croissance de l’économie entre les périodes où elle a contribué et les périodes où elle perçoit des prestations. La seule façon pour une génération d’obtenir un rendement supérieur est d’avoir des prestations qui croissent à un rythme supérieur à la croissance économique globale. Ceci n’est possible que de manière transitoire.
 
 <!-- p. 349 -->
-<!-- entete-page: 386 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Globalement, le résultat dominant en matière de rendement de la retraite pour les générations successives est donc cette baisse tendancielle du rendement vers un rendement d’équilibre égal au taux de croissance, que l’on peut au plus freiner ou inverser temporairement, mais qui doit forcément reprendre ensuite son cours. Si on considère que l’équité intergénérationnelle devrait correspondre à l’égalité parfaite des rendements entre générations successives, alors la conclusion logique est qu’il y aurait une forme d’inéquité intrinsèque à la répartition qui la rend plus favorable aux premières générations qu’aux générations suivantes ? Mais à quel point peut-on parler d’entorse au principe d’équité entre générations ? Par ailleurs, compte tenu de cette tendance inéluctable au retour au rendement d’équilibre, quelle peut-être l’utilité prospective de ce critère actuariel ?
 
@@ -9969,7 +9700,6 @@ Par ailleurs, l’existence de bilans fortement positifs pour certaines généra
 D’autre part, une question est celle de la consolidation de ces transferts avec d’autres transferts sociaux. S’agissant des transferts d’assurance maladie, leur prise en compte n’est pas en mesure d’inverser le résultat. On peut appliquer formellement à l’assurance maladie le type de calcul mené plus haut pour la retraite. Pour la France, ce type de calcul a été exploré par Lenseigne et Ricordeau193. Même si on consomme des soins à tous les âges, leur profil croissant avec l’âge fait que l’assurance maladie fonctionne financièrement d’une manière assez comparable à un système de retraite, transférant des ressources des individus d’âge médian vers les individus d’âge élevé. Sans surprise, on parvient donc au même phénomène de baisse tendancielle du rendement sous l’effet de la montée en puissance des dépenses d’assurance maladie. Les premières générations à accéder massivement aux soins dans leur grand âge ont bénéficié de prestations qui sont allées sensiblement au-delà de ce qu’a été le flux de leurs contributions passées à l’assurance maladie, avec un rendement évalué à environ 4,5% pour la génération 1930, qui décline ensuite assez rapidement vers un niveau de l’ordre de 2%. Seul un scénario de poursuite de la dérive des dépenses de santé parvient à contrecarrer partiellement ce déclin du rendement.
 
 <!-- p. 350 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 387 -->
 
 ###### Figure 9 : Éducation et bilan actualisé des transferts (Source:
 
@@ -9980,7 +9710,6 @@ Lecture : Un individu de la génération 1920 aura bénéficié d’un transfert
 193 Pour ce qui concerne le seul volet santé, on trouvera une tentative d’application de cette démarche actuarielle dans F. Lenseigne et P. Ricordeau, « Assurance maladie : un bilan par génération », Économie et Statistique, n° 307, 1997-7.
 
 <!-- p. 351 -->
-<!-- entete-page: 388 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 On retrouve donc là encore l’avantage initial qu’accorde le système aux premières générations, mais, outre le fait qu’on imagine mal un scénario dans lequel on aurait privé ces générations des progrès du système de soins au seul motif que leurs contributions passées ne les auraient pas préfinancés, cet avantage a été en partie contrebalancé par les autres transferts de type descendant, et notamment les dépenses d’éducation. La mise en route d’un système de transferts descendants se traduit par un phénomène exactement symétrique de celui auquel on assiste pour des transferts ascendants : les premières générations à payer pour l’extension du système éducatif sont des générations qui, par construction, n’en ont pas profité dans leur jeunesse.
 
@@ -9993,14 +9722,12 @@ Enfin, même si ce calcul complet continue de faire apparaître un avantage au p
 194 A. Bommier, J. Bourdieu, A. Suwa-Eisenmann et S. Zuber, « Le développement des transferts publics d’éducation et d’assurance vieillesse par génération en France : 1850-2000 », Économie et Prévision, n° 180-181, pp. 1-17, 2007. 195 A. Bommier, R.D. Lee, T. Miller et A. Zuber, « Who wins and who loses? Public transfers accounts for US generations born 1850 to 2090 », document de travail NBER n° 10969.
 
 <!-- p. 352 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 389 -->
 
 Un tel critère peut se justifier dans certaines conditions ou certains contextes. La neutralité actuarielle est par exemple le critère normal d’équité dans un univers parfaitement stationnaire : il y est la transcription du principe général d’égal traitement des égaux, qui est le principe minimal sur lequel s’entendent l’ensemble des théories de la justice sociale. Par ailleurs, la neutralité actuarielle est souvent préconisée pour un aspect particulier du débat sur la retraite, celui du lien entre niveau des prestations et âge de la retraite. Dans ce domaine, on parle de neutralité actuarielle lorsque le report de l’âge de la retraite conduit à une majoration du niveau de la pension qui compense exactement à la fois le versement d’une année de cotisations supplémentaires et le fait que la durée de service de la pension va être réduite d’une année. Un tel principe a la double qualité d’assurer un juste retour sur le surcroît d’effort contributif et de minimiser les distorsions sur les choix d’âge de liquidation. Mais il faut bien noter que ce principe n’est qu’un principe de neutralité actuarielle à la marge, soit la mise en correspondance d’un surcroît de cotisations et d’un surcroît de pension. Il n’impose pas l’égalité à zéro des bilans actuariels globaux sur cycle de vie ni à l’intérieur des générations, ni entre les générations. Par exemple, au niveau intragénérationnel, un système de droits peut très bien combiner neutralité à la marge et redistribution au profit des catégories les moins favorisées. Il suffit pour cela que l’avantage dont bénéficieront les membres de ces catégories moins favorisées soit forfaitaire, c'est à dire indépendant de leurs choix d’âge de  liquidation.
 
 De la même manière, une neutralité à la marge peut très bien s’accompagner de redistributions entre générations, et rien ne justifie de présenter ce type de  redistributions comme inéquitables. Écarter de telles redistributions poserait en fait un double problème  pratique et éthique. Le problème pratique est que cette règle aurait été de toute manière incompatible avec le fonctionnement de la répartition, qui, comme on l’a vu, conduit inévitablement à des bilans très favorables aux premières générations. Le problème éthique est qu’il n’y a pas de motif normatif valable d’interdire ces redistributions entre générations. Les seules redistributions qu’on puisse légitimement exclure sont des redistributions au profit de générations déjà plus généreusement dotées en ressources primaires –qui seraient donc des anti-redistributions-. Mais toutes les autres formes de redistribution dirigées vers des générations moins favorablement dotées par la croissance ou par l’histoire sont a priori admissibles.
 
 <!-- p. 353 -->
-<!-- entete-page: 390 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le critère actuariel n’est donc pas suffisant pour juger de l’équité des transferts intergénérationnels passés. L’est-il davantage pour juger de l’équité des transferts à venir, tels qu’ils découleraient par exemple de différents scénarios de réforme des retraites ? Il se heurte là aussi à des limites. On pourrait les examiner en détail à l’aide de simulations explicites des évolutions de rendement pour des scénarios collant d’aussi près que possibles aux scénarios qui restent ouverts après les réformes de 1993 et 2003. Un tel exercice dépasse néanmoins le cadre de ce rapport. On se contentera plutôt de l’illustrer par une présentation de scénarios plus simplistes, qui ne correspondent pas aux scénarios de réforme que la France a effectivement mis en place en 1993 et 2003 mais dont le but est plutôt d’essayer de voir en quoi le critère de l’équité actuarielle aurait pu aider ou ne pas aider à arbitrer entre des scénarios types beaucoup plus stylisés.
 
@@ -10009,7 +9736,6 @@ Vu la nature illustrative de l’exercice, on a délibérément opté pour des s
 A part ces différences, tous ces scénarios utilisent les mêmes hypothèses : hypothèse centrale des dernières projections démographiques de l’INSEE, salaire moyen égal au plafond de la sécurité sociale (avec une croissance réelle de 2 points par an après 2005), taux de cotisations avant 2006 égaux aux valeurs historiques des taux du régime général et de l’ARRCO, âge de la retraite uniforme décroissant à peu près linéairement de 65 ans au début des années 1970 à 60 puis 59 ans au cours des années 1980. Lorsque capitalisation il y a, on lui attribue un rendement de 5% et la pension versée à chaque groupe d’âge retraité est égale au montant de capital qu’il détient divisé par la valeur actualisée du nombre d’années lui restant à vivre. Cette hypothèse d’une meilleure rentabilité de la capitalisation à long terme peut être discutée, notamment si on considère que cet avantage tendanciel de la capitalisation se paye d’une plus grande instabilité de son rendement. Elle est néanmoins empiriquement réaliste en très longue période et compatible avec les propriétés des modèles usuels de croissance économique196. On la retient ici pour le besoin de la démonstration, l’idée étant de montrer que l'avantage de la capitalisation ne suffit pas à la rendre intergénération-nellement plus équitable.
 
 <!-- p. 354 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 391 -->
 
 On dérive de ces quatre scénarios les indicateurs de rendement par génération donnés par la Figure 10. Comme on l’a dit, ces scénarios ne sont que des scénarios stylisés, mais ils sont amplement suffisants à illustrer le caractère peu conclusif du critère du rendement actuariel pour arbitrer entre des scénarios de réforme pourtant très différenciés.
 
@@ -10078,14 +9804,12 @@ supérieur au taux de croissance économique.
 .
 
 <!-- p. 356 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 393 -->
 
 Il en va de même pour les trois scénarios de répartition pure. Le scénario de hausse des cotisations peut certes paraître plus équitable pour les générations intermédiaires en comparaison de leurs aînées parce qu’il parvient à limiter pendant plus longtemps la décroissance du rendement. Mais on n’évite pas sa convergence finale vers le taux de croissance économique, et la conséquence de cette option est de laisser ces dernières générations avec des taux de cotisation beaucoup plus élevés que ceux des générations précédentes. Le scénario de baisse des prestations rend la situation plus inégalitaire entre générations passées et générations intermédiaires, mais moins inégalitaire entre ces générations intermédiaires et les suivantes. La baisse est un peu moins lente dans le cas de l’ajustement de l’âge de la retraite. En fait, les profils de baisse du rendement de ces trois scénarios reflètent exactement la rapidité avec laquelle ils répondent au choc démographique. Le scénario de baisse des prestations en fait tout de suite peser une partie sur les retraités du moment. Le scénario de recul de l’âge de la retraite ne touche pas aux retraités du moment et « pénalise » les générations de nouveaux retraités via le raccourcissement de leur durée de retraite. Le scénario de hausse des cotisations ne pénalise pas du tout les retraités du moment, il ne pénalise que faiblement les actifs déjà âgés dont la pension et l’âge de la retraite ne bougent pas et qui doivent juste s’acquitter d’un plus fort taux de prélèvement sur la période limitée de cotisation qui leur reste à courir. La pénalisation n’est maximale que pour les générations qui commencent juste leur vie active.
 
 Globalement, ces simulations montrent qu’il n’existe pas de solution miracle pour contrer cette chute du rendement. La stratégie qui contient le plus cette chute du rendement est celle qui consiste à continuer d’augmenter les cotisations. Mais elle se paye d’un taux de prélèvement fortement accru en fin de période. Au final, même s’il est intéressant de comparer les évolutions de rendement d’un scénario à l’autre, cet examen ne permet pas de dire lequel de ces scénarios est intergénérationnellement le plus équitable. Accélérer la baisse du rendement pour les générations courantes pour redresser le rendement des générations futures est-il plus équitable que la stratégie opposée ? Cela dépend de ce qu’on peut dire des positions avant transferts de ces générations respectives. Si on considère que la poursuite de la croissance assurera de toute manière un meilleur niveau de vie aux générations futures, rien n’impose de chercher à niveler les rendements entre ces différentes générations, encore moins d’imposer un sacrifice aux générations actuelles, comme le fait le scénario de substitution. Il faut d’autres critères pour choisir entre les différentes politiques. On y viendra au chapitre III mais, auparavant, on va rappeler que cette critique de l’approche par bilans actuariels et taux de rendement interne s'applique à d’autres approches apparentées et qui sont elles-aussi
 
 <!-- p. 357 -->
-<!-- entete-page: 394 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### assez souvent mobilisées dans le débat intergénérationnel : il s’agit des approches en termes d’engagements implicites et de l’approche dite de la comptabilité générationnelle.
 
@@ -10102,7 +9826,6 @@ Par dette implicite on entend plutôt la non-couverture ex ante de dépenses fut
 Les calculs d’engagements implicites des systèmes de retraite ont été mis en avant à l’occasion de la publication du rapport Pébereau197. La compréhension de cette notion est souvent obscurcie par le fait que le même terme recouvre plusieurs notions différentes198. On distingue en fait 197 Voir référence supra. 198 « Fonds de réserves pour les retraites et engagements des régimes de retraite par répartition », L. Vernière, Questions retraite, n° 02-54, 2002. Voir aussi « Indicateurs d’engagements implicites des régimes de retraite : que mesurent-ils exactement ? », D. Blanchet et J.F. Ouvrard, Revue Française d’Economie, vol XXII, n°1, 2007.
 
 <!-- p. 358 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 395 -->
 
 ###### trois modes de calcul. Les deux premiers sont d’interprétation voisine et sont présentés dans cette section. Le troisième a une signification toute différente et sera présenté à la section suivante.
 
@@ -10113,7 +9836,6 @@ Dans la mesure où on ne prend en compte que des prestations et aucune cotisatio
 Une seconde approche est l’approche dite « en système fermé ». Sa seule différence avec l’approche précédente est de ne pas supposer un blocage des droits des individus qui ont déjà commencé à cotiser au système. On comptabilise donc l’ensemble des droits à retraite qu’ils seront amenés à percevoir dans le futur, au terme de carrières complètes. En contrepartie, on défalque l’ensemble des cotisations que ces individus verseront sur le reste de leurs vies actives. Le résultat du calcul s’interprète cette fois comme le montant de réserves nécessaire à satisfaire les engagements du système dans un scénario de fermeture plus progressive où c’est uniquement le flux de nouveaux cotisants qui s’interrompt, tandis que les individus ayant déjà commencé à cotiser continuent à le faire jusqu’à la fin de leurs carrières.
 
 <!-- p. 359 -->
-<!-- entete-page: 396 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce calcul mobilise une plus large part de l’information issue des bilans complets tels que ceux présentés en figure 5, puisqu’il prend en compte l’ensemble des droits à venir des générations et une part de leurs cotisations, mais cette mobilisation reste tout de même partielle, puisque seule la partie à venir des cotisations est prise en compte. Tout ceci conduit au final à un résultat qui a le même ordre de grandeur que la dette implicite au sens des droits acquis, puisqu’il y a compensation entre le surplus de droits pris en compte et les cotisations qui les génèrent.
 
@@ -10124,7 +9846,6 @@ Mais cette lecture des calculs en droits acquis ou en système fermé doit être
 Par ailleurs, le gain qu’il y aurait eu pour les générations courantes à avoir plutôt mis en place un système par capitalisation doit aussi être relativisé. En capitalisation, une génération qui entre dans la vie active n’hérite certes d’aucune dette implicite vis-à-vis des générations antérieures, mais il lui incombe de se constituer ses propres droits par ses cotisations. Si le taux de croissance de l’économie est le même que le taux d’intérêt, les taux d’efforts requis en régime permanent sont les mêmes pour les deux systèmes. Dans ce cas, cela veut dire que l’avantage consenti aux premières générations n’implique en fait aucun surcoût pour les générations suivantes. L’explication de ce miracle apparent est que le financement de cet avantage est indéfiniment reporté d’une génération sur l’autre : ce n’est que s’il fallait un jour fermer le système qu’il faudrait procéder à ce remboursement.
 
 <!-- p. 360 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 397 -->
 
 Cet avantage initial ne génère de coût pour les générations du régime permanent que si le rendement de la capitalisation est supérieur au rendement de la répartition. Tout se passe dans ce cas comme si les générations successives avaient à acquitter un intérêt net sur la dette implicite juste égal à la différence entre taux d’intérêt brut et taux de croissance de l’économie. En ce sens, il y a donc bien redistribution au profit des premières générations. Mais il serait à nouveau inexact de qualifier cette redistribution d’inéquitable dès lors qu’elle a profité à des générations moins bien dotées par l’histoire.
 
@@ -10137,7 +9858,6 @@ Un problème pratique complique néanmoins l’utilisation de cet indicateur. Il
 Par ailleurs, comme pour les autres indicateurs vus jusqu’ici, le fait de laisser un besoin de financement aux générations futures n’est pas en soi un critère suffisant pour parler d’inéquité intergénérationnelle. Il n’y a inéquité que si ceci laisse ces générations avec un niveau de vie inférieur au notre : on est à nouveau ramené à la comparaison des niveaux de vies des générations successives.
 
 <!-- p. 361 -->
-<!-- entete-page: 398 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### C - La comptabilité générationnelle
 
@@ -10152,7 +9872,6 @@ Le troisième terme est évalué en fonction d'une hypothèse de fixité des pro
 199Voir références supra. 200 L’hypothèse est que ce patrimoine n’est source d’aucun revenu pour l’Etat et ne peut être vendu pour financer les dépenses publiques; s’il l’était, ceci imposerait à l’Etat de relouer les actifs physiques rendant les mêmes services aux générations futures, ce qui serait donc une opération neutre.
 
 <!-- p. 362 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 399 -->
 
 ###### période durant laquelle ils vont profiter du système, le bilan redescendant ensuite vers zéro au fur et à mesure que l’horizon de vie se raccourcit.
 
@@ -10165,7 +9884,6 @@ La première de ces limites tient aux nombreuses conventions sur lesquelles elle
 201 « Méthode et usages des comptes générationnels : un regard décalé », A. Masson, Economie et Prévision, n° 154, 2003. 202 « Une étude de comparaison générationnelle pour la France en 1996 », J. Accardo, et « Comptabilité générationnelle appliquée à la France : quelques facteurs d’instabilité des résultats », C. Bonnet, tous deux publiés dans Economie et Prévision, n° 154, 2003.
 
 <!-- p. 363 -->
-<!-- entete-page: 400 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au-delà de ces problèmes de mise en œuvre pratique, la méthode s’appuie sur une vision assez extrême du déséquilibre intergénérationnel : elle fait l’hypothèse que, face aux déséquilibres intertemporels des dépenses publiques, la réponse consiste à maintenir intégralement le statu quo vis-à-vis des générations actuellement en vie, comme si aucun ajustement du contrat intergénérationnel n’était possible vis-à-vis de ces générations déjà entrées par la naissance dans le système, et elle suppose en revanche un ajustement immédiat dès la génération suivante.  On comprend que cette méthode puisse donner une vision très extrême du déséquilibre intergénérationnel.
 
@@ -10182,7 +9900,6 @@ Pour finir, la méthode reste évidemment non pertinente pour juger de l’équi
 L’idée que certaines générations auraient été excessivement avantagées par l’évolution des transferts sociaux ou l’idée qu’on ne doit pas transférer de charges excessives vers les générations futures ne peut s’appuyer sur l’application mécanique d’un principe d’égalité actuarielle. Elle devrait se fonder sur une comparaison des trajectoires de revenu ou de bien-être de ces générations passées futures. Ceci oblige à se confronter à la question de la croissance économique. On a déjà tiré argument du plus faible niveau de vie de ces générations passées pour justifier les avantages dont elles ont profité. Symétriquement, les perspectives de croissance future justifient-elles ou interdisent-elles un transfert de charge vers les générations à venir ? On commencera par rappeler qu’une prospective déterministe et comptable du revenu par tête peut effectivement appuyer cette thèse de la légitimité d’un report de charges vers le futur. Mais elle correspond à une vision mécaniste des déterminants du bien-être et ignore les nombreuses incertitudes qui existent en matière de niveau et de contenu de cette croissance future. D’autres visions des déterminants du bien-être conduisent plutôt à prévoir une situation moins favorable pour les générations à venir par rapport à celle qu’ont connue les générations qui, à ce jour, ont le plus profité de la balance des transferts intergénérationnels.
 
 <!-- p. 365 -->
-<!-- entete-page: 402 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### I - L’apport théorique des gains de productivité
 
@@ -10195,7 +9912,6 @@ Le tableau suivant le précise en reprenant de manière plus détaillée les pro
 203 Conseil d’orientation des retraites, Retraites : perspectives 2020 et 2050 : troisième rapport, La documentation Française, 2006.
 
 <!-- p. 366 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 403 -->
 
 <!-- tableau id=p366-t203 pages=366 -->
 - **Titre** : Tableau 2 : Pouvoir d’achat du salaire net et de la pension moyenne sous diverses hypothèses
@@ -10218,7 +9934,6 @@ Dans l’hypothèse de référence, avec une indexation des retraites sur les pr
 On constate surtout que, même sous une hypothèse de productivité très ralentie (1% par an), on conserve un avantage aux générations futures, certes assez réduit (37% de gain de pouvoir d’achat en presque 50 ans) mais tout de même significatif. Un tel constat suggère effectivement que la hausse des prélèvements pour la retraite pourrait se faire sans défavoriser les générations futures par rapport aux générations courantes.
 
 <!-- p. 367 -->
-<!-- entete-page: 404 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Or il existe une réticence spontanée à tirer argument de cette croissance pour légitimer un transfert de charge important vers ces générations futures. On peut donc dire qu’il existe une sorte de paradoxe. Les gains de productivité semblent apporter, sur le papier, une solution miracle au problème que les retraites sont censées poser aux générations futures. Or l’intuition suggère qu’il n’en est rien et que le report de la charge sur ces générations futures constitue bien une stratégie de fuite en avant à la fois risquée et inéquitable. D’ailleurs, les enquêtes d’opinion font état d’un pessimisme plutôt marqué sur le bien-être relatif des générations futures. Selon l’édition 2006 de l’Eurobaromètre, ce sont 76% des Français interrogés qui prévoient une vie plus difficile pour leurs enfants que pour eux-mêmes, et seulement 8% qui leur prévoient une vie plus facile. On peut évidemment arguer que des opinions subjectives de cette nature ne peuvent être mises sur le même pied que des données quantitatives. Mais l’écart est ici trop grand pour qu’on puisse se contenter de cette position. S’il y a un tel décalage,  c’est que d’autres critères de comparaison intergénérationnelle rentrent implicitement en compte dans nos évaluations intuitives du problème des retraites ou dans notre perception globale du niveau de vie. Peut-on essayer de les objectiver ?
 
@@ -10231,7 +9946,6 @@ Les pistes sont en fait assez nombreuses pour dépasser l’analyse sommaire en 
 Une attention particulière peut d’abord être apportée aux questions de répartition de ce pouvoir d’achat au sein de la population active. Les inégalités verticales ne sont pas vécues de la même manière selon qu’elles se répartissent autour d’une moyenne de revenu net fortement ou faiblement croissante. Ces inégalités ont un aspect dynamique : elles sont le résultat de mouvements croisés entre des individus dont les revenus nets décrochent à la hausse ou à la baisse par rapport au niveau de vie moyen. Plus la croissance est lente, plus est importante la proportion d’individus pour qui il y a baisse effective du revenu individuel et qui ont donc le sentiment que la distribution intergénérationnelle des richesses leur est défavorable. Or ces cas de décroissance du revenu net pèsent proportionnellement plus lourd dans le sentiment global de bien-être collectif, notamment si l’on retient l’idée que les individus sont davantage sensibles aux pertes qu’aux gains.
 
 <!-- p. 368 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 405 -->
 
 Une question qui rejoint cette question des inégalités est celle de la répartition des risques. Une même espérance de revenu n’est pas valorisée de la même manière selon qu’il s’agit d’un revenu certain ou très aléatoire. Or la montée des risques économiques affecte les différentes générations ou tranches d’âge de manière très inégale. On a vu plus haut l’exemple de l’évolution des taux de pauvreté. Par nature, les retraités sont également protégés du risque de chômage, celui-ci affectant en priorité les jeunes entrants sur le marché du travail ou les individus du bas de la rémunération des salaires. Une poursuite de la hausse des prélèvements pour la retraite ou d’autres dépenses sociales pourrait aggraver encore ce phénomène sauf à imaginer que les plus bas salaires seraient totalement exonérés de cette hausse, avec un nouveau renforcement des mécanismes d’allègement de charge mais dont l’effet serait d’accroître plus fortement l’effort contributif demandé aux autres catégories de salariés.
 
@@ -10240,7 +9954,6 @@ Une autre approche met en avant le problème de la relativité des normes social
 Cette idée est confirmée par l’observation en longue période des mesures directes de bien-être subjectif. Le résultat central de cette littérature est connu sous le nom de paradoxe d’Easterlin, lequel avait relevé la contradiction entre la croissance du revenu réel aux Etats-Unis sur les décennies d’après-guerre et la quasi-stabilité du sentiment de bien-être subjectif exprimé dans les enquêtes d’opinion204. Le même 204 R.A. Easterlin « Does economic growth improve the human lot? Some empirical evidence », in David R. and Reder R. (Eds) Nations and Households in Economic Growth: essays in honor of Moses Abramovitz, New York, Academic Press, 1974.
 
 <!-- p. 369 -->
-<!-- entete-page: 406 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### constat a été confirmé depuis par de nombreuses autres sources de données205. On peut essayer de le formaliser en substituant au PIB ou au revenu par tête différents types d’indices de revenu relatif.
 
@@ -10353,7 +10066,6 @@ g71-75
 12000
 
 <!-- p. 372 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 409 -->
 
 Cette approche était également utilisée en projection dans Blanchet et Monfort208 conjointement à une autre méthode consistant à plutôt déflater les revenus courants par les revenus prévalant au moment de l’adolescence, supposée constituer la période de formation des aspirations en matière de consommation. Une approche de même type a encore été proposée par Cornilleau209 combinant à la fois la dynamique de la croissance et celle des inégalités. L’idée consiste à considérer que les individus ont un point de référence qui est le niveau de vie qu’avait la tranche la plus riche de la population à l’âge où se sont formées leurs aspirations. Le bien-être moyen est d’autant plus élevé que l’inégalité intragénérationnelle est faible, et également d’autant plus élevé que la croissance enregistrée entre cet âge de formation des aspirations et l’âge courant a elle-même été élevée. Cette croissance permet en effet à ces individus de se rapprocher, voire de dépasser cette norme initiale de niveau de vie. La caractéristique importante de ce type d’indice est qu’il n’y a plus de relation en niveau entre le PIB/tête et le bien-être. C’est uniquement la croissance du PIB qui affecte ce bien-être, et une croissance qui ralentit se traduit ainsi donc par un déclin du bien-être subjectif.
 
@@ -10362,7 +10074,6 @@ Evidemment, cette idée de corriger la croissance en fonction de l’évolution 
 208 « Croissance, transferts et inégalités entre générations », D. Blanchet et J. A. Monfort, Economie et Prévision, 154:  79-94, 2002. 209 «  Croissance économique et bien-être », G. Cornilleau, Revue de l’OFCE, n° 96, Janvier 2006.
 
 <!-- p. 373 -->
-<!-- entete-page: 410 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### B - La dynamique des autres besoins collectifs
 
@@ -10377,7 +10088,6 @@ En matière de dépenses d’éducation, un réflexe est de considérer qu’on 
 210 On citera principalement les travaux de l’Ageing Working Group de la commission européenne (« The impact of ageing on public expenditure: projections for the EU25 Member States on pensions, health care, longterm care, education and unemployment transfers (2004-2050) », European Commission, Special report, n° 1, 2006), et pour la France, les projections de M. Plane (« La démographie à la rescousse de la protection sociale en France », Lettre de l’OFCE, n° 281, 2007).
 
 <!-- p. 374 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 411 -->
 
 formation et tendent plutôt à accroître le coût collectif de l’insertion des générations successives sur le marché du travail. On rejoint ici pleinement la problématique intergénérationnelle : un choix de privilégier des transferts ascendants a non seulement des effets de répartition comptable entre générations mais peut aussi avoir des effets induits sur cette insertion des générations plus jeunes, qui non seulement pénaliserait ces générations mais se retournerait aussi in fine vers les générations plus âgées si ceci réduit la base de financement de ces transferts ascendants. Ce scénario de compétition et d’interaction négative entre transferts ascendants et descendants serait à rebours du scénario coopératif souvent mis en avant par Masson211 dans lequel les transferts ascendants sont plutôt la juste compensation de l’effort que chaque génération fait pour l’insertion de la génération suivante.
 
@@ -10398,7 +10108,6 @@ En matière de constat, on a montré la nécessité de varier les angles sous le
 L’une consiste à assimiler équité intergénérationnelle et égalité des taux de rendements des cotisations à la retraite entre générations successives. Un tel objectif d’égalisation systématique des taux de rendement est à la fois irréaliste et sans fondement éthique. Il est irréaliste car, par nature, un système par répartition génère mécaniquement une inégalité du taux de rendement au profit des premières générations de bénéficiaires, ce taux de rendement étant ensuite automatiquement ramené à long terme vers le taux de croissance global de l’économie, quelle que soit la politique des retraites qui est suivie. Cet objectif est en même temps sans fondement éthique car il voudrait dire que l’équité requiert l’absence de redistribution entre générations. Or les redistributions entre générations ne sont pas moins légitimes a priori que les redistributions intragénérationnelles.
 
 <!-- p. 376 -->
-<!-- entete-page: 414 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cela ne signifie pas que la référence à la neutralité actuarielle n’est pas légitime dans certains contextes, comme l'a montré le débat sur le lien entre niveau de pension et âge de liquidation. Ceci ne signifie pas non plus que les indicateurs de rendement par génération sont sans utilité. Mais ceci conduit à bien recadrer leur usage. Ces indicateurs mesurent la redistribution, ils ne mesurent pas l’équité. La vraie question de l’équité des transferts est de savoir si la redistribution que mesurent ces indicateurs est bien une redistribution et non pas une anti-redistribution.
 
@@ -10409,7 +10118,6 @@ L’autre position extrême que l’on peut récuser est la position inverse con
 Tout d’abord, une façon de contourner l’absence de critère intergénérationnel unique  est de commencer par  prendre le problème dans l’autre sens. La question n’est pas de réaliser l’équité intergénérationnelle, mais serait avant tout d’éviter que n’apparaissent des inégalités trop flagrantes sur tel ou tel critère d’une famille de critères jugés prioritaires.
 
 <!-- p. 377 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 415 -->
 
 Au vu des incertitudes sur le niveau de la croissance future, une première forme d’inéquité serait par exemple de léguer aux générations à venir une dette explicite découlant du fait que les dépenses passées n’ont pas été financées. Un tel report de charge explicite vers les générations futures se justifie lorsque la dette a servi à accroître le potentiel productif de ces générations futures et donc sa capacité de remboursement. Ceci peut-être vrai pour des dépenses d’investissement, que ce soit en capital physique ou en capital humain. Mais ceci n’est le cas ni pour la majeure partie des dépenses de santé (prévention exclue) ni pour les dépenses de retraite.
 
@@ -10422,7 +10130,6 @@ Les risques d’inéquité intergénérationnelle liée à la remontée de l’�
 Le premier problème serait particulièrement marqué pour les générations de transition si le durcissement des conditions d’accès à la retraite se fait sans qu’il y ait reconstitution d’un marché du travail significatif pour les seniors. Il appelle à une action parallèle sur les droits à la retraite et sur l’accès à l’emploi ou le maintien dans l’emploi pour cette catégorie de main d’œuvre, ainsi que des mesures spécifiques pour
 
 <!-- p. 378 -->
-<!-- entete-page: 416 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### les individus pour qui le maintien dans l’emploi est réellement impossible ou serait excessivement difficile.
 
@@ -10484,7 +10191,6 @@ Le présent rapport ne saurait pour autant être regardé comme énonçant des p
 213 La loi de financement de la Sécurité sociale pour 2008 prévoit que le retour à l’équilibre des comptes du régime général interviendra en 2012.
 
 <!-- p. 382 -->
-<!-- entete-page: 424 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Deux variantes sont néanmoins envisagées pour ce qui est de l’évolution des dépenses d’assurance maladie214. La première se fonde sur des projections établies par la CNAMTS, qui font apparaître un taux d’évolution des dépenses d’assurance maladie supérieur en moyenne de 0,65 point à celui du produit intérieur brut (PIB) sur la même période. La seconde, fondée sur le constat que ces trajectoires dessinées en tendance sont insoutenables, envisage l’hypothèse d’une maîtrise des dépenses d’assurance maladie permettant d’aligner leur taux de croissance sur celui du PIB sur la période de 2013 à 2050. La prise en compte de deux variantes, dont une incluant des efforts de maîtrise des dépenses d’assurance maladie, permet d’examiner l’impact des hypothèses sur les transferts intergénérationnels induits par les prélèvements obligatoires.
 
@@ -10505,7 +10211,6 @@ Dans l’hypothèse d’une reprise par la CADES des déficits du régime géné
 Il en va de même dans l’hypothèse d’une poursuite de l’endettement social au-delà de l’exercice 2012, de préférence à un retour à l’équilibre grâce à l’augmentation de la CSG à partir de 2013. La dette sociale étant incluse dans le périmètre de la dette publique, il est considéré ici qu’elle ne peut être pérenne qu’à condition de contenir son augmentation en proportion du PIB. Pour cela, il est nécessaire d’ajuster chaque année le taux de la CRDS, ce qui provoque là encore des transferts de prélèvements vers les générations futures et, du fait de l’alourdissement considérable de la charge des intérêts de la dette sociale,
 
 <!-- p. 384 -->
-<!-- entete-page: 426 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### empêche de modérer significativement le taux des prélèvements obligatoires nécessaires pour financer le régime général de la Sécurité sociale.
 
@@ -10534,7 +10239,6 @@ correspondant de l’offre, il peut générer des tensions inflationnistes qui, 
 215 Note sur la soutenabilité des finances publiques, en annexe II du présent rapport particulier.
 
 <!-- p. 386 -->
-<!-- entete-page: 428 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, s’endetter plutôt que prélever est économiquement opportun pour une administration publique lorsque l’endettement répond à une logique d’investissement, c’est-à-dire lorsqu’il génère des revenus futurs.
 
@@ -10555,7 +10259,6 @@ Analyser l’endettement public du point de vue de l’équité intergénératio
 - les dépenses du régime général de la Sécurité sociale bénéficient directement à l’ensemble des salariés ou anciens salariés des secteurs publics et privés et à leurs ayants droit, soit la majorité de la population française. Le nombre élevé de bénéficiaires directs réduit l’enjeu de la mesure des externalités des dépenses ;
 
 <!-- p. 387 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 429 -->
 
 ###### - les dépenses du régime général de la Sécurité sociale résultent de
 
@@ -10580,7 +10283,6 @@ sociaux et à leurs ayants droit, la diminution produisant des effets instantan�
 ###### - la hausse des prélèvements obligatoires affectés au régime général de la Sécurité sociale conduit à solliciter les générations principalement à proportion de leurs revenus et des prélèvements qui pèsent sur ceux-ci ;
 
 <!-- p. 388 -->
-<!-- entete-page: 430 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - la diminution du montant des prestations se traduit par un manque à gagner pour les générations à proportion des prestations dont elles bénéficient sur la période ; - le recours à l’endettement conduit à étaler dans le temps le
 
@@ -10603,7 +10305,6 @@ afin d’équilibrer à terme les comptes du régime général par une action su
 216 A l’exclusion de la branche famille et de la branche accidents du travail-maladie professionnelle.
 
 <!-- p. 389 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 431 -->
 
 ###### - la première partie est consacrée à la présentation de la dette sociale et de sa contribution à l’équilibre des comptes du régime général depuis 1993 ; - la deuxième partie détaille quelles sont les générations qui ont
 
@@ -10632,7 +10333,6 @@ L’ACOSS est un établissement public administratif créé en 1967 et chargé d
 ###### Lorsqu’un déficit naît de la différence entre les dépenses et les recettes du régime général, c’est à l’ACOSS qu’il revient de le combler par le recours à des ressources non permanentes : avances consenties par
 
 <!-- p. 391 -->
-<!-- entete-page: 434 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 la CDC ou émission de billets de trésorerie. La notion d’avance renvoie au fait que les organismes à statut mutualiste qui composent le régime général ne sont en principe pas autorisés à s’endetter. Ils ont l’obligation de financer leurs dépenses par des recettes de cotisations et d’impôts affectés. Les avances qui leur sont consenties sont donc théoriquement de simples prêts de trésorerie remboursables à une échéance inférieure à un an.
 
@@ -10675,7 +10375,6 @@ Vieilles s e-veuvage Ens emble
 C’est au mois d’octobre 1993 que l’État a pour la première fois autorisé l’ACOSS à s’endetter auprès de la CDC. A cette époque, le régime général a dû contracter un engagement financier de 110 milliards de francs (16,77 milliards d’euros) afin d’assurer la continuité du paiement des prestations versées. La somme empruntée par l’ACOSS lui a permis de couvrir les déficits cumulés durant les exercices 1990 à 1993. Sans précédent, cette disposition a marqué la première apparition de la notion de dette sociale – laquelle, à l’époque, contrariait la lettre du droit applicable. En effet, le régime général de la Sécurité sociale ne s’est jamais endetté depuis sa création à la Libération jusqu’en 1993, alors même que ses dépenses n’ont cessé d’augmenter en proportion du PIB. Jusqu’en 1993, les ajustements entre dépenses et recettes ont toujours consisté en l’augmentation de ces dernières.
 
 <!-- p. 392 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 435 -->
 
 Peu après la première opération d’endettement du régime général de la Sécurité sociale, la loi de finances pour 1994 a prévu la reprise par l’État de la dette de l’ACOSS et son remboursement progressif par le Fonds de solidarité vieillesse (FSV), instauré par la loi du 22 juillet 1993217 afin de financer les prestations non contributives de solidarité versées aux personnes âgées. Pour rembourser à l’État la dette initialement contractée par l’ACOSS, la loi de finances pour 1994 prévoyait que le FSV verse à l’État 6,78 milliards de francs (1,03 milliards d’euros) en 1994 et en 1995, puis 12,459 milliards de francs (1,90 milliards d’euros) pour chacune des années suivantes jusqu’en 2008. A cet effet, la loi de finances pour 1994 affectait au FSV le produit d’une fraction de la contribution sociale généralisée (CSG) et de droits perçus sur les alcools. Ces prélèvements avaient donc pour objet l’amortissement de la dette née de l’accumulation de déficits du régime général dans le passé.
 
@@ -10686,7 +10385,6 @@ En résumé, la notion de dette sociale est née de l’impossibilité, pour l�
 217 Loi n° 93-936 du 22 juillet 1993 relative aux pensions de retraite et à la sauvegarde de la protection sociale.
 
 <!-- p. 393 -->
-<!-- entete-page: 436 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### mesures destinées à assurer l’équilibre pérenne des comptes du régime général, d’apurer les déficits accumulés les années précédentes par le recours à des mesures exceptionnelles de reprise de dette.
 
@@ -10713,7 +10411,6 @@ dans les conditions prévue par la loi de finances pour 1994, pour un montant so
 218 Ordonnance n° 96-50 du 24 janvier 1996 relative au remboursement de la dette sociale.
 
 <!-- p. 394 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 437 -->
 
 ###### - en 2003 et 2004, des dettes contractées par l’État envers le
 
@@ -10722,7 +10419,6 @@ régime général de la Sécurité sociale du fait des exonérations de cotisati
 - enfin, à partir de 2004, des dettes contractées par le régime général du fait de l’accumulation des déficits de la branche maladie sur la période de 1999 à 2006, pour un montant total de 47,31 milliards d’euros. Le tableau ci-après détaille les fondements juridiques, les dates et les motifs de ces différentes reprises de dette. Il montre que, sur un montant total de 107,675 milliards d’euros de dettes reprises par la CADES depuis 1996, 107,033 milliards d’euros trouvent leur origine, par un canal ou un autre, dans les déficits du régime général de la Sécurité sociale.
 
 <!-- p. 395 -->
-<!-- entete-page: 438 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n°1 – Historique de la formation de la dette sociale portée par la CADES
 
@@ -10756,7 +10452,6 @@ régime général de la Sécurité sociale du fait des exonérations de cotisati
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 439 -->
 
 ###### Le graphique n°2 présente les montants annuels des dettes reprises par la CADES.
 
@@ -10809,7 +10504,6 @@ Au total, compte tenu des montants déjà amortis par la CADES, la dette sociale
 219 Dont 107,7 milliards d’euros pour la CADES et 18,3 milliards d’euros de dettes de l’ACOSS au titre du déficit du régime général en 2007 et du cumul des déficits des branches autres que l’assurance maladie depuis 1999.
 
 <!-- p. 397 -->
-<!-- entete-page: 440 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### II - La discussion du périmètre de la dette sociale
 
@@ -10834,7 +10528,6 @@ Restreinte à l’ACOSS et à la CADES, la dette sociale serait également sous-
 ###### - selon le rapport du Sénat, le montant de ces créances non honorées s’élevait fin 2005 au montant de 4,4 milliards d’euros. Il a atteint la somme de 5,079 milliards d’euros au 31 décembre 2006 ;
 
 <!-- p. 398 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 441 -->
 
 ###### - les dettes constatées par l’Etat vis-à-vis du régime général au
 
@@ -10866,7 +10559,6 @@ A titre indicatif, le tableau ci-après reprend les éléments des comptes finan
 220 Les autres comptes à recevoir ou à payer (« F7 ») ont été omis : pour la plupart issus de relations financières entre administrations de Sécurité sociale, ces éléments ne sont pas consolidés et l’interprétation des encours est délicate.
 
 <!-- p. 399 -->
-<!-- entete-page: 442 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Le tableau ci-dessus appelle les commentaires suivants :
 
@@ -10885,7 +10577,6 @@ administrations publiques, il n’est pas tenu compte, pour rapprocher l’actif
 221 Créé en 2001, le Fonds de réserve des retraites a pour mission de provisionner et de placer les ressources qui lui sont allouées afin de contribuer au financement de l’assurance vieillesse des travailleurs salariés à compter de 2020.
 
 <!-- p. 400 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 443 -->
 
 #### C - Définition conventionnelle de la dette sociale
 
@@ -10912,7 +10603,6 @@ L’article 20 de la loi organique relative aux lois de financement de la Sécur
 CADES dans les textes applicables à l’époque, les projections réalisées par la CADES montrent que la durée de vie résultant des dernières reprises de dette est, au 1er janvier 2008, d’environ 15 ans ; 222 Loi n° 2004-810 du 13 août 2004 relative à l'assurance maladie.
 
 <!-- p. 401 -->
-<!-- entete-page: 444 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - en conséquence, il n’est plus possible, sauf à adopter des
 
@@ -10973,7 +10663,6 @@ Pour chaque génération, identifiée par son année de naissance (de 1901 à 20
 branches maladie et vieillesse du régime général ainsi que pour le remboursement de la dette sociale. Par hypothèse, ces prélèvements obligatoires sont les cotisations sociales affectées à la branche vieillesse et à la branche maladie du régime général, la CSG pour sa part affectée à la branche maladie du régime général, la CRDS et le prélèvement social de 2% assis sur les revenus du patrimoine et de placement. Les ressources diverses
 
 <!-- p. 403 -->
-<!-- entete-page: 446 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### par les deux branches considérées ne varient pas en valeur absolue d’un scénario à l’autre. Les règles d’actualisation retenues sont les suivantes :
 
@@ -11048,7 +10737,6 @@ considérés en euros constants conformément à la méthode appliquée pour les
 [^5]: 5 000
 
 <!-- p. 404 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 447 -->
 
 #### B - La répartition des prestations versées par l'assurance vieillesse de 1993 à 1997
 
@@ -11081,7 +10769,6 @@ Source : CNAVTS, extrapolations pour les droits dérivés sur la période de 199
 ###### Le graphique n°6 montre le montant de dépenses de chacune des branches du régime général de la Sécurité sociale qui ont été financées par endettement sur la période 1993-2006.
 
 <!-- p. 405 -->
-<!-- entete-page: 448 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°6 – Les dépenses du régime général financées par endettement sur la période 1993-2006(millions d’euros courants)
 
@@ -11124,7 +10811,6 @@ Famille
 Le graphique n°7 montre la proportion des dépenses des branches maladie et vieillesse qui a été financée par endettement sur la période 1993-2006. Il montre l’ampleur du recours à l’endettement pour financer les prestations versées par le régime général. Jusqu’à 9% des prestations maladie (en 2003 et 2004) sont financés par des reprises de dettes de la CADES et donc par les prélèvements de CRDS à venir.
 
 <!-- p. 406 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 449 -->
 
 ###### Graphique n°7 – Part des dépenses de l’assurance maladie et de l’assurance vieillesse financées par endettement sur la période 1993-2006 (part du montant total des dépenses)
 
@@ -11203,7 +10889,6 @@ Le graphique n°8 montre le cumul des prestations maladie et vieillesse versées
 [^1]: 1 000
 
 <!-- p. 407 -->
-<!-- entete-page: 450 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### II - Le remboursement de la dette sociale
 
@@ -11252,7 +10937,6 @@ Source : Données retraitées par le CPO. Note de lecture : sur la période de 1
 La répartition par génération des prélèvements de CRDS pratiqués de 1996 à 2021 peut être rapprochée de la répartition par génération des prestations versées par le régime général et financées par les reprises de dettes de la CADES.
 
 <!-- p. 408 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 451 -->
 
 Le graphique n°10 présente le résultat de ce rapprochement sous la forme d’un bilan intergénérationnel partiel incluant, d’une part, les prélèvements de CRDS de 1996 à 2021 et, d’autre part, les prestations financées par endettement de 1993 à 2006.
 
@@ -11325,7 +11009,6 @@ Source : Données retraitées parle CPO. Note de lecture : de 1993 à 2006, les 
 ###### des pertes du fait de prélèvements de CRDS d’un montant total supérieur à celui des prestations financées par endettement dont elles bénéficient de 1993 à 2006 ;
 
 <!-- p. 409 -->
-<!-- entete-page: 452 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - les générations les plus favorisées sont celles nées entre 1926 et
 
@@ -11356,7 +11039,6 @@ retracer l’évolution des facteurs de croissance disponibles à un horizon de 
 - la trajectoire de croissance « potentielle » de l’économie n’est donc pas affectée par les fluctuations conjoncturelles de court terme, dont ni l’occurrence, ni la périodicité ne sont faciles à prévoir. Sans faire abstraction de la demande, la méthode fondée sur le modèle de croissance néoclassique retient simplement l’hypothèse que, sur une période relativement longue, les prix sont suffisamment flexibles pour permettre à la demande de s’ajuster à l’offre ;
 
 <!-- p. 411 -->
-<!-- entete-page: 454 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - sur longue période, les hypothèses sous-tendant le modèle de
 
@@ -11375,7 +11057,6 @@ Le Conseil d'orientation des retraites propose également des scénarios en vari
 Il est rappelé que le montant des prestations versées par le régime général n’est pas considéré comme une variable dans le cadre du présent rapport. Si les projections disponibles dessinent des trajectoires à l’évidence insoutenables, qui commanderont le moment venu des efforts de maîtrise des dépenses, l’analyse des transferts intergénérationnels est restreinte par convention aux seuls leviers de l’endettement et de la modulation des taux et de la durée des prélèvements obligatoires. Par convention225, comme indiqué dans l’avertissement placé en tête du présent rapport, c’est dans ce cas le seul levier de la modulation du taux 223 Troisième rapport du Conseil d’orientation des retraites, Retraites : perspectives 2020 et 2050, mars 2006. 224 Troisième rapport du Conseil d’orientation des retraites, op.cit. 225 Comme indiqué dans l'avertissement placé en tête du présent rapport particulier.
 
 <!-- p. 412 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 455 -->
 
 ###### de la CSG qui est actionné, à l’exclusion d’autres prélèvements obligatoires226.
 
@@ -11392,7 +11073,6 @@ jusqu’à l’exercice 2012 inclus ; le régime général est ensuite équilibr
 - scénario n°2 : la CADES reprend les déficits du régime général jusqu’à l’exercice 2012 inclus ; le régime général est ensuite équilibré chaque année par une modulation du taux de la CSG affectée à la CNAMTS ; le taux de la CRDS reste stable à 0,5% au-delà de 2012, ce qui repousse l’extinction de la dette sociale à l’exercice 2031 ; 226 La CSG se prête le mieux aux analyses développées dans le présent rapport dans la mesure où il s’agit d’un prélèvement direct, facilement imputable par génération, dont l’assiette est plus large que celle des cotisations sociales et qui, contrairement à ces dernières, a fait l’objet de plusieurs augmentations de taux depuis 1993, date de la première opération d’endettement du régime général de la Sécurité sociale. 227 La maîtrise de l’évolution des dépenses d’assurance maladie étant favorable aux générations les plus jeunes, compte tenu de la concentration individuelle de ces dépenses sur les dernières années de la vie. 228 Loi organique relative aux lois de financement de la Sécurité sociale, annexe à la loi de financement de la Sécurité sociale pour 2008 et programme de stabilité transmis chaque année par la France à la Commission européenne.
 
 <!-- p. 413 -->
-<!-- entete-page: 456 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - scénario n°3 : la CADES reprend les déficits du régime général
 
@@ -11415,7 +11095,6 @@ les déficits accumulés par le régime général : en plus des dettes reprises 
 - conformément à la loi organique relative aux lois de financement de la Sécurité sociale, cette nouvelle reprise de dettes s’accompagne de l’affectation à la CADES de recettes supplémentaires de façon à ne pas augmenter la durée d’amortissement de la dette sociale. Le taux de la CRDS s’établit donc à 1,03% à partir de 2013, contre 0,5% jusqu’en 2012, soit un taux inchangé jusqu’à cette date par rapport à la situation actuelle. La dette sociale est amortie en 2021, dernier exercice de prélèvement de la CRDS ;
 
 <!-- p. 414 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 457 -->
 
 ###### - de façon à prévenir par la suite la formation d’une dette sociale
 
@@ -11438,7 +11117,6 @@ CNAMTS est augmenté – ou, le cas échéant, diminué – chaque année à par
 229 Le taux de la CSG prélevée sur les revenus d’activité s’établit en 2008 à 7,5%. Sur ces 7,5 points, seuls 5,29 sont affectés à la CNAMTS, le produit restant étant réparti entre divers autres régimes. La première annexe au présent rapport revient plus en détails sur ces éléments.
 
 <!-- p. 415 -->
-<!-- entete-page: 458 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°11 – Impact de l’arbitrage en faveur de la stabilisation du taux de la CRDS de préférence à la stabilisation de la durée de vie de la dette sociale (millions d’euros 2006 – taux d’actualisation de 2%)
 
@@ -11535,7 +11213,6 @@ de prévenir une augmentation du taux de la CRDS se traduit, du fait de la nouve
 - dans le cadre d’analyse néoclassique, les générations nées à partir de 1971 sont toutes perdantes à l’arbitrage en faveur de l’allongement de la durée d’amortissement. Les générations les plus défavorisées sont celles nées entre 2001 et 2005, qui s’acquittent collectivement de plus de 2 milliards d’euros 2006 de CRDS sur l’ensemble de la période (taux d’actualisation de 2% hors inflation).
 
 <!-- p. 416 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 459 -->
 
 Dans la mesure où les deux scénarios examinés ne prévoient pas de reprises de dette par la CADES au-delà de 2012, l’évolution des dépenses d’assurance maladie après 2013 n’a pas d’impact sur l’arbitrage entre augmentation du taux de la CRDS et augmentation de sa durée. En l’absence d’endettement social au-delà de 2012, les transferts intergénérationnels induits par la CRDS sont les mêmes dans l’hypothèse d’une évolution tendancielle des dépenses d’assurance maladie et dans celle d’une maîtrise de ces dépenses de façon à contenir leur taux d’évolution au niveau de celui du PIB.
 
@@ -11558,7 +11235,6 @@ les déficits accumulés par le régime général. En pratique, à partir de 201
 230 Voir note en annexe II sur les calculs de soutenabilité de la dette sociale.
 
 <!-- p. 417 -->
-<!-- entete-page: 460 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 rembourser une partie du capital de façon à stabiliser la situation nette de la CADES en proportion du PIB. La comparaison du scénario n°3 avec le scénario n°1 est conduite deux fois :
 
@@ -11575,7 +11251,6 @@ Le graphique ci-après montre l’impact intergénérationnel de l’arbitrage e
 231 A partir d’hypothèses tenant compte des tendances démographiques et de l’augmentation de la prévalence des affections de longue durée (ALD), (annexe I au présent rapport). 232 Il n’est pas préjugé des mesures mises en œuvre pour concrétiser cet effort de maîtrise.
 
 <!-- p. 418 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 461 -->
 
 ###### Graphique n°12 – Impact intergénérationnel de poursuite des reprises par la CADES des déficits du régime général jusqu’en 2050, la dette sociale restant néanmoins soutenable, dans l’hypothèse de dépenses d’assurance maladie évoluant selon les projections de la CNAMTS
 
@@ -11614,7 +11289,6 @@ CNAMTS reste stable sur l’ensemble de la période de 2013 à 2050. Les transfe
 ###### financement par endettement des déficits du régime général, tandis que toutes les générations nées à partir de 1996 sont perdantes ;
 
 <!-- p. 419 -->
-<!-- entete-page: 462 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - les générations les plus favorisées sont celles nées entre 1961 et
 
@@ -11657,7 +11331,6 @@ Source : CPO, à partir des données intégrées au modèle simplifié du régim
 [^10]: 10 000
 
 <!-- p. 420 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 463 -->
 
 ###### Le graphique ci-dessus appelle les commentaires suivants :
 
@@ -11674,7 +11347,6 @@ Le graphique n°14 présente l’évolution du cumul du taux de la CRDS et de la
 233 Il est rappelé que le présent rapport n’a pas pour objet d’examiner les effets de transfert entre générations liés aux prestations sociales, seuls les prélèvements obligatoires étant pris en compte dans le raisonnement.
 
 <!-- p. 421 -->
-<!-- entete-page: 464 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°14 – Evolution du cumul des taux de la CRDS et de la CSG affectée à la CNAMTS prélevée sur les revenus d’activité pour chacun des trois scénarios234 dans l’hypothèse de dépenses d’assurance maladie évoluant au rythme tendanciel projeté par la CNAMTS
 
@@ -11723,7 +11395,6 @@ comparable à l’horizon 2050 si l’on considère exclusivement la CRDS et la 
 les scénarios n°1 et n°2 : dans les deux cas, la dette sociale est éteinte et les prélèvements considérés (en pratique la seule CSG affectée à la CNAMTS) sont ensuite intégralement affectés au financement du déficit de l’année ; 234 Pour atténuer certaines oscillations dues aux caractéristiques du modèle, la courbe a été lissée en tendance par application d’une technique de régression polynomiale.
 
 <!-- p. 422 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 465 -->
 
 ###### - quant au scénario n°3, il emporte un taux cumulé de prélèvement
 
@@ -11770,7 +11441,6 @@ Source : CPO, à partir des données intégrées au modèle simplifié du régim
 235 Pour atténuer certaines oscillations dues aux caractéristiques du modèle, la courbe a été lissée en tendance par application d’une technique de régression polynomiale.
 
 <!-- p. 423 -->
-<!-- entete-page: 466 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Le graphique appelle les commentaires suivants :
 
@@ -11795,7 +11465,6 @@ la pérennisation de cette dette – sous contrainte de soutenabilité – provo
 de soutenabilité, conduit à affecter une part importante du produit des prélèvements obligatoires considérés au financement des intérêts de la dette. Les taux de prélèvements ne sont pas pour autant significativement plus élevés sur la période, dans la mesure où le maintien d’une dette pérenne quoique soutenable épargne le remboursement d’une part substantielle du capital emprunté. Toutefois, comme d’ailleurs pour l’ensemble de la dette publique, ce scénario est celui qui expose le plus fortement la CADES au risque de taux sur longue période et l’on constate que le taux de prélèvement atteint dans le cadre du scénario n°3 rejoint en fin de période celui des scénarios d’extinction de la dette sociale ;
 
 <!-- p. 424 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 467 -->
 
 ###### - dans tous les cas de figure, il n’est pas tenu compte de l’impact
 
@@ -11820,7 +11489,6 @@ général se traduit par des reports de prélèvements obligatoires sur les gén
 - il en va de même de l’arbitrage en faveur d’un allongement de la durée d’amortissement de préférence à une augmentation du taux de la CRDS : là encore, une telle politique se traduit par des reports de prélèvements obligatoires sur les générations les plus jeunes ;
 
 <!-- p. 426 -->
-<!-- entete-page: 470 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - à l’horizon 2050, le cadre d’analyse néoclassique montre qu’une
 
@@ -11857,7 +11525,6 @@ celui retenu dans le cadre du scénario de base du COR. Le graphique ci-après p
 236 Voir infra ainsi que le troisième rapport du Conseil d’orientation des retraites, Retraites : perspectives 2020 et 2050, mars 2006.
 
 <!-- p. 428 -->
-<!-- entete-page: 472 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°1 – Evolution du PIB hors inflation (euros 2006)
 
@@ -11924,7 +11591,6 @@ Le Conseil d'orientation des retraites propose également des scénarios en vari
 237 Troisième rapport du Conseil d’orientation des retraites, Retraites : perspectives 2020 et 2050, mars 2006.
 
 <!-- p. 429 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 473 -->
 
 ###### 1.2. Les revenus des ménages
 
@@ -11995,7 +11661,6 @@ Assiette cotisations vieillesse (Mds€ 2006)
 [^1]: 1 000
 
 <!-- p. 430 -->
-<!-- entete-page: 474 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### 1.2.2. Les revenus du patrimoine et du placement
 
@@ -12068,7 +11733,6 @@ Revenus du patrimoine et de placements (Mds€ 2006)
 versées ont pu être retracées pour le Conseil des prélèvements obligatoires par la CNAVTS pour les prestations versées par le régime général de la Sécurité sociale, par la direction du budget du ministère du budget, des comptes publics et de la fonction publique pour les pensions versées aux anciens fonctionnaires de 238 Les revenus du patrimoine et de placement recouvrés par les URSSAF ne sont donc pas retracés dans le modèle simplifié du régime général. 239 L’assiette évolue comme le PIB de 2007 à 2050 à partir du niveau constaté en 2006. Elle évolue également comme le PIB à rebours de 1998 à 1993, à partir du niveau constaté en 1999. Les fluctuations sont plus prononcées durant la période pour laquelle des données sont disponibles, soit de 1999 à 2006, que pendant les périodes où l’assiette est extrapolée par indexation sur le PIB suivant les hypothèses du scénario de base du Conseil d'orientation des retraites.
 
 <!-- p. 431 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 475 -->
 
 l’Etat et par la Caisse nationale de retraite des agents des collectivités locales (CNRACL) en ce qui concerne ses assurés anciens agents des collectivités territoriales et de la fonction publique hospitalière ;
 
@@ -12083,7 +11747,6 @@ aux prestations directes versées par la CNAVTS ont pu être retracées. Le mont
 240 En 2006, la somme des prestations versées par la CNAVTS et des pensions versées par l’Etat représente 55,57% du montant total des pensions versées par l’ensemble des régimes de retraite obligatoires.
 
 <!-- p. 432 -->
-<!-- entete-page: 476 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°4 – Evolution de l’assiette de la CSG prélevée sur les revenus de remplacement et de la somme des montants totaux des prestations vieillesse versées par la CNAVTS, l’Etat et la CNRACL
 
@@ -12188,7 +11851,6 @@ Assiette de la CSG sur les revenus d'activité (Mds€ 2006)
 ###### Source : données retraitées par le CPO à partir des sources précédentes.
 
 <!-- p. 433 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 477 -->
 
 ###### 2. LES RÉGIMES D'ASSURANCE SOCIALE ET LEURS COMPTES
 
@@ -12211,7 +11873,6 @@ Le montant des prestations d’assurance vieillesse versées chaque année de la
 241 L’équilibre de long terme de la branche famille résulte des évolutions démographiques, tandis que celui de la branche accidents du travail et maladies professionnelles résulte des modalités de calcul des cotisations versées par les employeurs.
 
 <!-- p. 434 -->
-<!-- entete-page: 478 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - une fraction du prélèvement social de 2% sur les revenus du
 
@@ -12300,7 +11961,6 @@ Suivant les projections ci-dessus, le solde de l’assurance vieillesse est cons
 242 Le niveau retenu pour la période de 2006 à 2050 est celui du solde technique incluant, en recettes, les cotisations et les majorations versées par le FSV et, en dépenses, les pensions, les dépenses de gestion et l’action sociale. Le solde technique exclut en particulier les frais financiers.
 
 <!-- p. 435 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 479 -->
 
 ###### 2.2. L'assurance maladie 2.2.1. Les prestations versées par l'assurance maladie
 
@@ -12323,7 +11983,6 @@ l’échantillon permanent d’assurés sociaux, panel représentant environ 1% 
 général, celles-ci sont assises sur la masse salariale déplafonnée des cotisants au régime général et sur la masse salariale versée aux agents de l’Etat. Leur taux est de 13,55% au 1er janvier 2008 ;
 
 <!-- p. 436 -->
-<!-- entete-page: 480 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - la CSG prélevée sur les revenus d’activité et affectée à la
 
@@ -12374,7 +12033,6 @@ Solde
 Suivant les projections ci-dessus, le solde de l’assurance maladie est constamment négatif sur la période de 1993 à 2050. Il est le plus faible en 1999, à –0,05 points de PIB en 1999. Il culmine en 2045 à -2,38 points de PIB, soit un déficit à peu près comparable à celui des administrations publiques à la date du présent rapport.
 
 <!-- p. 437 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 481 -->
 
 Le graphique ci-après tient compte quant à lui d’une hypothèse de dépenses d’assurance maladie évoluant au même rythme que le PIB de 2013 à 2050. Le taux d’évolution des différentes recettes est inchangé par rapport à la projection précédente.
 
@@ -12435,7 +12093,6 @@ Les hypothèses simplificatrices retenues en ce qui concerne les assiettes des d
 - pour la CSG prélevée sur les revenus d’activité, du patrimoine et de placement et de remplacement, le calcul consiste à calculer un coefficient multiplicateur annuel s’appliquant au taux en vigueur pour calculer le taux apparent et à appliquer au taux en vigueur au 1er janvier 2008 la moyenne de ce coefficient sur la période de référence.
 
 <!-- p. 438 -->
-<!-- entete-page: 482 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p438-t203 pages=438 -->
 - **Titre** : Tableau n°1– Taux des prélèvements sociaux dans le champ du modèle
@@ -12466,7 +12123,6 @@ L’évolution des taux d’intérêt nominaux applicables au remboursement de l
 ###### 4,2%, suivant les hypothèses proposées par la CADES ; - par hypothèse formulée selon la CADES elle-même, le taux de refinancement augmente ensuite chaque année d’un dixième de points, jusqu’à atteindre 5,1% en 2021, date à partir de laquelle il demeure constant jusqu’en 2050.
 
 <!-- p. 439 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 483 -->
 
 ###### Graphique n°9 – Taux de refinancement de la CADES
 
@@ -12543,7 +12199,6 @@ social de 2% sur les revenus du patrimoine et de placement. Cette fraction s’�
 243 Il est également concevable de l’affecter au Fonds de solidarité vieillesse.
 
 <!-- p. 440 -->
-<!-- entete-page: 484 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les sommes non décaissées dès 2021 étant placées, le FRR dispose d’environ 150 milliards d’euros courants à répartir sur la période de 2021 à 2050 ;
 
@@ -12643,7 +12298,6 @@ Solde hors FRR (% PIB)
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 486 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p442-t173 pages=442 -->
 |  |
@@ -12676,7 +12330,6 @@ La simulation a consisté à pratiquer une hausse de la CSG permettant de rédui
 244 Annexe IV –Impact macroéconomique du financement du déficit structurel du régime général de la Sécurité sociale par une hausse de la CSG sur la période 1993-2008, Gérard CORNILLEAU, Mathieu PLANE et Henri STERDYNIAK, Observatoire français des conjonctures économiques, Paris, 2008.
 
 <!-- p. 444 -->
-<!-- entete-page: 488 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### - la même hausse de CSG, par son effet sur le taux d’emploi et le niveau des salaires réels, se traduit par une diminution de la masse salariale par rapport à son évolution tendancielle au cours des années suivantes.
 
@@ -12710,7 +12363,6 @@ De 1993 à 2008, le cumul des déficits du régime général représente 111 mil
 245 Ce travail a été réalisé par Gérard Cornilleau, Mathieu Plane et Henri Sterdyniak (Observatoire Français des Conjonctures Economiques).
 
 <!-- p. 446 -->
-<!-- entete-page: 490 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique 1. Solde du régime général par branche
 
@@ -12742,7 +12394,6 @@ De 1993 à 2008, le cumul des déficits du régime général représente 111 mil
 L’évolution du solde du régime général peut se décomposer en un solde structurel et un solde conjoncturel. Le calcul du solde structurel nécessite de prendre en compte l’écart de production de la croissance française à son potentiel. Nous retenons celui fourni par l’OCDE (graphique 2). Pour simplifier le calcul, nous avons supposé que la totalité des dépenses du régime général étaient d’ordre structurel et que les recettes avaient à la fois une composante structurelle et conjoncturelle. Selon nos calculs, sur les 111 milliards de déficits cumulés, 66 milliards sont structurels, soit 60 % du total. Les 40 % restant (45 milliards) sont conjoncturels. Le solde du régime général a été en moyenne déficitaire de 0,47 point de PIB sur la période 1993-2008. Le déficit structurel moyen représente 0,28 point de PIB (graphique 3).
 
 <!-- p. 447 -->
-<!-- entete-page: LA RÉPARTITION DES PRÉLÈVEMENTS OBLIGATOIRES ENTRE GÉNÉRATIONS ET LA QUESTION DE L'ÉQUITÉ INTERGÉNÉRATIONNELLE 491 -->
 
 ###### Graphique 2. Output gap de la France selon l’OCDE
 
@@ -12807,7 +12458,6 @@ L’évolution du solde du régime général peut se décomposer en un solde str
 ###### Quel aurait été l’impact macroéconomique d’un financement des déficits structurels du régime général par une hausse de CSG sur la période 1993-2008 ?
 
 <!-- p. 448 -->
-<!-- entete-page: 492 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Nous avons simulé une variante à partir du modèle e-mod.fr dans laquelle nous faisons un choc d’une hausse de CSG permettant de réduire chaque année de 1993 à 2008 le déficit ex post du régime général de 0,28 point de PIB (tableaux ci-dessous).
 

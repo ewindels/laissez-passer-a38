@@ -26,7 +26,6 @@ La capacité de la France à se projeter dans l’avenir et à faire face aux d�
 \1.  Note Flash du SIES n° 12, juin 2024.
 
 <!-- p. 3 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Or, la performance de ce premier cycle d’études est loin d’être optimale. Seuls 36 % des étudiants obtiennent leur licence en trois ans et 47 % en trois ou quatre ans2. Les redoublements ou les sorties sans diplôme ont un coût humain et financier considérable. L’échec s’explique en partie par le choix, désormais ancien, d’ouvrir l’accès à l’université à tous les bacheliers, sans procédure de sélection à l’entrée.
 
@@ -45,7 +44,6 @@ Les performances insuffisantes du système universitaire français au niveau de 
 \2.  Données du SIES (cohorte 2018). Pour les étudiants ayant eu leur baccalauréat en 2019, ces taux se sont établis à respectivement 34,3 % et 45,7 %.
 
 <!-- p. 4 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 # Chiffres clés
 
@@ -64,7 +62,6 @@ Ces chiffres concernent les étudiants inscrits en licence en 2021
 Source : note flash du SIES n°26, Parcours et réussite en licence : les résultats de la session 2022 », parue en novembre 2023
 
 <!-- p. 5 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 ## I. Un taux de diplômés insatisfaisant malgré
 
@@ -89,7 +86,6 @@ Il convient cependant de nuancer ce faible taux de réussite global en fonction 
 \7.  Il s’agit de la cohorte 2018.
 
 <!-- p. 6 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 Les sorties sans diplôme se maintiennent à un niveau élevé. Selon les données officielles, les étudiants « en échec » se limiteraient, soit aux étudiants sortant sans diplôme de l’enseignement supérieur (15 %), soit aux étudiants « fantômes ou décrocheurs », c’est-à-dire ceux qui, selon le ministère, « ne répondent plus aux sollicitations de l’équipe pédagogique, des services de scolarité et des services de soutien, notamment le service commun d’orientation et d’information ». Cette dernière catégorie est mal appréhendée. En effet, d’après la consultation réalisée par la Cour auprès des 93 % d’universités qui parviennent à les suivre, l’effectif concerné ne représenterait que 200 étudiants en moyenne par an, ce qui ne reflète certainement pas la réalité.
 
@@ -106,7 +102,6 @@ L’impact de ces dispositifs sur la réussite en licence n’est cependant pas 
 \9.  Comité éthique et scientifique de Parcoursup- 6ème rapport annuel au Parlement, mars 2024.
 
 <!-- p. 7 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 ##### Le dispositif « oui-si »
 
@@ -121,7 +116,6 @@ Les efforts des universités pour accentuer l’accompagnement des étudiants so
 \10.  Le mentorat et le tutorat ont été institués par l’arrêté du 9 avril 1997. 11.  Institué par le plan « Réussir en licence » de 2007.
 
 <!-- p. 8 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 Peu traçable dans les obligations de service et de ce fait peu valorisée, tant du point de vue indemnitaire12 que dans le déroulement de carrière des enseignants13, elle reste par ailleurs conditionnée au taux d’encadrement de l’établissement, lui-même lié aux tensions pesant sur certaines disciplines telles que le droit ou la psychologie, au sein desquelles les effectifs d’étudiants sont les plus importants. C’est pourquoi environ 40 % des universités, comme celle d’Angers, ont fait le choix de confier cette responsabilité à des « accompagnateurs pédagogiques » dont c’est l’unique mission et qui recueillent un fort taux de satisfaction des étudiants.
 
@@ -183,7 +177,6 @@ Source : Cour des comptes, à partir des données de la sous-direction des syst�
 [^0]: 0 %
 
 <!-- p. 9 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Entre 2015 et 2022, le nombre de néo-bacheliers inscrits en licence est passé de 167 024 à 185 763, soit une augmentation de presque 19 000 étudiants (+ 11 %). Le taux de passage des néo-bacheliers en deuxième année de licence (L2) a progressé dès la session 2019. Cette croissance s’est même accélérée pour les néo-bacheliers inscrits en licence à la rentrée 2019-2020 malgré la crise sanitaire : leur taux de passage en deuxième année a atteint 53 %, alors qu’il est revenu à 48 % pour les néo-bacheliers de 2022.
 
@@ -198,7 +191,6 @@ Bien que le ministère suive déjà les taux de réussite et de passage en deuxi
 Comme l’ont démontré de nombreuses études, synthétisées dans le graphique suivant, les causes de la réussite et de l’échec sont plurielles.
 
 <!-- p. 10 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 ##### SCHÉMA N° 1 | Les conditions de la réussite étudiante
 
@@ -263,7 +255,6 @@ Ce facteur peut être accentué par l’éloignement d’une université de leur
 La connaissance de la population étudiante et de ses conditions de vie relève aujourd’hui de plusieurs acteurs.
 
 <!-- p. 11 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Au niveau national, elle incombe à la direction de l’évaluation, de la prospective et de la performance (DEPP), placée sous l’autorité du ministre de l’éducation nationale, et à la sous-direction des systèmes d’information et des études statistiques (SIES), placée sous l’autorité du ministre de l’enseignement supérieur et de la recherche.
 
@@ -284,7 +275,6 @@ Le financement de la politique de prévention de l’échec en premier cycle dé
 \14.  Sondage Sphinx effectué par la Cour en 2024 auprès des universités. Chiffres correspondants aux réponses de 49 universités.
 
 <!-- p. 12 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 La plupart des universités font face à cette situation en recherchant des finan-cements extrabudgétaires. Dans ce but, elles répondent aux appels à projets et à manifestations d’intérêt organisés dans le cadre des plans et programmes exceptionnels (programmes d’investissements d’avenir, France 2030) consacrés au soutien de l’enseignement supérieur et de la recherche.
 
@@ -311,7 +301,6 @@ La plupart des universités font face à cette situation en recherchant des fina
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Les crédits obtenus au travers de ces différents guichets ont tous été engagés et la majorité des projets financés dans ce cadre est en cours de mise en œuvre. Si les parcours de type « nouveaux cursus à l’université » (NCU), visant à diversifier les formations et à favoriser la prise en compte de la diversité des publics accueillis en licence, sont clairement fléchés en direction de la réussite étudiante, il reste en revanche impossible à ce jour de décrire avec précision la part qu’y prennent les autres financements. De nature très diverse, ces derniers ont en commun la possibilité de concerner le premier cycle universitaire et donc de contribuer directement ou indirectement à la réussite étudiante et à la lutte contre le décrochage. Les dotations accordées dans le cadre de ces financements peuvent donc être considérées comme ayant contribué à cet objectif.
 
@@ -330,7 +319,6 @@ L’université de Poitiers, établissement pluridisciplinaire comprenant une fi
 Ce dispositif a bénéficié à 12 256 étudiants depuis sa mise en place.
 
 <!-- p. 14 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 Certaines initiatives sont toutefois mieux identifiables. Il en va ainsi de l’appel Excellence sous toutes ses formes, qui a permis de financer huit projets ciblés sur la réussite des étudiants en premier cycle15 pour un montant total de 104 M€.
 
@@ -347,7 +335,6 @@ Cependant, la pérennisation de ces projets constitue pour les universités un e
 Lille, POLYCAMPUS LH 2030 de l’université Le Havre Normandie et UNISSON de l’université Paris Nanterre (source : Agence nationale de la recherche (ANR)). 16.  Une enquête flash réalisée fin mars 2024 par l’ANR a recensé 571 postes, dont 140,5 d’ingénieurs pédagogiques, auxquels il faut ajouter 94 directeurs des études (enseignants-chercheurs), qui perçoivent pour leur mission des heures de référentiel service, générant des heures complémentaires. Au total, ce sont donc 665 postes qui, en totalité ou de manière partielle, sont financés par les NCU. Il faut de plus intégrer les emplois étudiants, pour des quotités variables, leurs missions étant différentes d’un établissement à l’autre. L’enquête réalisée par l’ANR a recensé 394 étudiants contribuant aux actions des NCU.
 
 <!-- p. 15 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 France 2030, les universités mobilisent des ressources propres et des cofinancements, en particulier de la part de collectivités territoriales ou d’acteurs privés afin de couvrir l’ensemble des besoins liés à leurs projets. Certaines d’entre elles, telles que l’université de Bordeaux avec le projet New Deal de l’appel NCU, ont intégré la pérennisation progressive des emplois et/ou leur revalorisation lors des dialogues de gestion.
 
@@ -372,7 +359,6 @@ La politique de prévention de l’échec en licence se heurte à une double dif
 \17.  Arrêté du 30 juillet 2018 relatif au diplôme national de licence, documents budgétaires, circulaires, contrats d’établissements, feuille de route ministérielle, dialogue stratégique de gestion, etc.
 
 <!-- p. 16 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 Ce cadre permettrait notamment de préciser l’articulation des missions de pilotage entre la direction générale chargée de l’enseignement supérieur (DGESIP) au sein de l’administration centrale du ministère, les rectorats–et notamment les recteurs délégués à l’enseignement supérieur, lorsqu’ils existent -, et les universités elles-mêmes.
 
@@ -393,7 +379,6 @@ Cette définition présente l’avantage de garantir une meilleure prise en comp
 Ces éléments invitent le ministère à se doter, en complément du renforcement du suivi statistique évoqué supra, d’une définition de l’échec en premier cycle tenant compte de la corrélation entre les choix initiaux des étudiants, le diplôme obtenu et la durée des parcours, afin de mieux cerner les causes de cet échec : processus d’orientation inexistant ou défaillant, niveau scolaire insuffisant au bac, manque de continuité pédagogique entre le lycée et l’enseignement supérieur, conditions de vie étudiante, etc..
 
 <!-- p. 17 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 #### 2. Un pilotage des crédits tenant peu compte des performances des universités et des formations
 
@@ -412,7 +397,6 @@ Cette évaluation permet pourtant de montrer des évolutions significatives du t
 Les autres dispositifs de soutien disposent de leurs propres objectifs et de leurs propres critères d’évaluation, mais tous n’intègrent pas la mesure de leur impact sur la réussite des étudiants. Dans la mesure où l’évaluation objective permet de soutenir le pilotage des transformations et l’élaboration de nouvelles politiques en faveur de la réussite, le ministère gagnerait à appliquer la méthode retenue pour les NCU à l’ensemble des actions mises en place dans les universités pour prévenir l’échec en licence.
 
 <!-- p. 18 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 ### B. Des dispositifs de soutien nombreux mais manquant
 
@@ -433,7 +417,6 @@ Toutefois, si la majorité des étudiants (84 %) se disent satisfaits de la for
 \18.  Cf. chapitre consacré à l’orientation.
 
 <!-- p. 19 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 indéniables et constituent une étape indispensable à la prévention de l’échec. Ils ne suffisent pourtant pas à garantir la pertinence ou la solidité de leur projet d’orientation, ni une bonne appréhension des prérequis d’une formation, qui relève davantage des missions d’accompagnement de l’enseignement secondaire que de celles de l’enseignement supérieur.
 
@@ -456,7 +439,6 @@ Dans le cadre du sondage réalisé par la Cour, 71 % des universités ont souli
 En effet, le retard de déploiement au sein des universités d’un logiciel de scolarité performant, dont le ministère de l’enseignement supérieur et de la recherche doit définir les fonctionnalités, conduit à un cloisonnement des mesures de prévention proposées. Le déploiement de ce logiciel faciliterait le suivi des parcours individuels des étudiants en établissant un lien entre les directeurs d’études, les chargés d’orientation, voire les tuteurs, pour que le dossier universitaire de l’étudiant puisse être appréhendé dans toutes ses dimensions (pédagogique et vie étudiante). Il permettrait également de renforcer l’efficacité des contrats pédagogiques pour la réussite étudiante (CPRE), conclus entre les étudiants et leur université au moment de leur inscription, qui sont censés permettre aux acteurs de suivre les parcours de formation et les mesures d’accompagnement décidées.
 
 <!-- p. 20 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 #### 2. Une réflexion nécessaire sur l’assiduité des étudiants
 
@@ -477,7 +459,6 @@ Même si ces estimations du coût de la licence peuvent être jugées imparfaite
 \20.  Source DGESIP, 15 mai 2024. 21.  L’estimation du CAE ne tient compte que des coûts directs et de soutien direct à la formation en isolant les autres dépenses comme la restauration, l’hébergement, la médecine scolaire, etc.
 
 <!-- p. 21 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 du DUT à 9 747 €22. Ces écarts s’expliquent principalement par la diversité des taux d’encadrement (nombre d’enseignants pour 100 étudiants) et du nombre d’heures d’enseignement (3,5 enseignants pour 100 étudiants en licence, contre 8,9 en DUT). Aujourd’hui, 92 % des universités interrogées indiquent ne pas disposer d’un taux d’encadrement suffisant en licence pour assurer les volumes d’enseignement nécessaires. Par ailleurs, l’étude susmentionnée du CAE a mis en évidence une certaine corrélation positive entre le coût d’une formation et le taux de réussite. Si une licence coûte en moyenne moins de 4 000 € par étudiant et par an, avec un taux de réussite avoisinant les 30 %, les étudiants en DUT coûtent eux près de 10 000 € par an pour un taux de réussite de 70 %.
 
@@ -488,7 +469,6 @@ La Cour a évalué à 534 M€ le coût des redoublements et des sorties sans d
 \22.  Conseil d’analyse économique, Les coûts des formations de l’enseignement supérieur français : déterminants et disparités, Focus n° 074-2021, décembre 2021. 23.  Source : DGESIP, 15 mai 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 ##### GRAPHIQUE N° 2 | Estimation par la Cour du coût des redoublements et sorties sans diplôme de la cohorte de néo-bacheliers 2018 sur trois ans
 
@@ -523,7 +503,6 @@ Source : Cour des comptes
 Alors que les financements publics sont plus que jamais comptés, une amélioration de la connaissance des coûts réels des formations dispensées en premier cycle paraît s’imposer. En fin de compte, c’est en effet bien le coût du diplôme acquis par étudiant plutôt que seulement celui du coût par étudiant inscrit qui devrait guider les choix de la collectivité pour déterminer le juste niveau des moyens à accorder aux licences générales et l’équilibre nécessaire entre les moyens publics consacrés aux voies d’accès à ces enseignements, ceux qui sont consacrés aux enseignements proprement dits et aux conditions de vie étudiante, et ceux affectés à la correction des imperfections du système et à la prévention et à la remédiation des échecs. C’est à ce prix que pourra être enrayée la dégradation du taux de réussite en licence et évité que le premier cycle universitaire soit considéré par les étudiants comme un choix par défaut.
 
 <!-- p. 23 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 # Conclusion et recommandations
 
@@ -538,7 +517,6 @@ Cependant, la mesure de l’impact de cet ensemble d’actions nationales et d�
 \23.  Rapport du Comité de suivi de la loi ORE, octobre 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: LA PRÉVENTION DE L’ÉCHEC EN PREMIER CYCLE UNIVERSITAIRE -->
 
 Alors que plus de 950 000 jeunes devraient se trouver en cycle de licence à la rentrée universitaire 2025, il est urgent de rechercher les moyens d’améliorer significativement leur réussite au diplôme, les progrès enregistrés depuis 2007 et, singulièrement depuis 2018, n’ayant pas permis de dépasser le taux de 40 % de diplômés en trois ans ou de 50 % en quatre ans. C’est au regard des possibilités concrètes d’adaptation des instruments mis en place pour la prévention de l’échec que la collectivité pourra se prononcer sur la viabilité à terme de ce maillon essentiel de l’enseignement supérieur.
 
@@ -553,7 +531,6 @@ Alors que plus de 950 000 jeunes devraient se trouver en cycle de licence à la
 #### 4. évaluer l’impact des projets PIA et France 2030 sur la réussite afin d’identifier les modèles les plus performants.
 
 <!-- p. 25 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 # Réponse reçue à la date de la publication
 
@@ -574,7 +551,6 @@ La notion de réussite ne peut pas être réduite au seul critère de l’obtent
 Plutôt que de tenter de discriminer des causes d’un échec qui peut occulter des réorientations ou des parcours choisis, le ministère chargé de l’enseignement supérieur cherche à apprécier la réussite en prenant en compte l’individualisation des parcours. À cette fin, différentes actions sont conduites, qui entrent en résonance avec la préconisation de la Cour visant à mieux identifier les causes de l’échec en premier cycle universitaire :
 
 <!-- p. 26 -->
-<!-- entete-page: RÉPONSE REÇUE À LA DATE DE LA PUBLICATION -->
 
 -analyser les profils des 15 % de jeunes qui ont quitté l’enseignement supérieur après une première année de licence et en préciser les causes ;
 
@@ -595,7 +571,6 @@ Il apparaît crucial que les établissements de formation et notamment ceux rele
 Ces processus sont déjà lancés de longue date, par exemple dans les cadres des projets Pégase, de la création de l’interface de programmation d’application (API) « Statut Étudiant » qui permettra à l’ensemble des services publics de s’assurer du statut étudiant de leurs usagers, ainsi que d’autres développements conduits menés par les éditeurs de logiciels de gestion.
 
 <!-- p. 27 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Ces processus permettront une couverture plus large et des remontées plus fiables des informations individuelles concernant les inscrits et diplômés, en complément des services de gestion rendus aux bénéficiaires. À partir de ces remontées individuelles, centralisées par le service chargé des systèmes d’information et des études statistiques de l’enseignement supérieur (SIES) lors des opérations annuelles du système d’information sur le suivi de l’étudiant, et compte tenu de la qualité atteinte depuis 2020 par l’identifiant national étudiant (numéro INE), des suivis de cohortes pourront désormais être établis :
 
@@ -616,7 +591,6 @@ La recommandation n° 4 invite à « évaluer l’impact des projets PIA et Fran
 Les conventions État-opérateurs signées entre le Secrétariat général pour l’investissement (SGPI), le ministère chargé de l’enseignement supérieur et les opérateurs de France 2030 (Agence nationale de la recherche – ANR et Caisse des dépôts et consignations – CDC), pour les actions concernant le premier cycle de l’enseignement supérieur, chargent les opérateurs du suivi des projets financés et de l’information du comité de pilotage quant aux difficultés et aux réussites des projets via les rapports annuels transmis par les établissements porteurs de projets. Le ministère chargé de l’enseignement supérieur participe également aux travaux organisés par la CDC et l’ANR en vue d’identifier les idées et solutions à partager et de prévenir les doublons éventuels.
 
 <!-- p. 28 -->
-<!-- entete-page: RÉPONSE REÇUE À LA DATE DE LA PUBLICATION -->
 
 Parmi les dispositifs qui sont de nature à réduire les risques d’échec en premier cycle, ceux dédiés à l’amélioration de l’orientation sont très pertinents. Deux actions financées dans le cadre du Programme d’investissement (PIA) 3 méritent d’être citées :
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Anciens combattants mémoire et liens avec la nation
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants mémoire et liens avec la nation Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -142,7 +139,6 @@ Les crédits 2019 ont assuré le financement de l’ensemble des dispositifs de 
 Le programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale », qui relève du Premier ministre, a poursuivi l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites, ainsi que l’indemnisation des orphelins dont les parents ont été victimes de persécutions antisémites et d’actes de barbarie nazie.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Anciens combattants mémoire et liens avec la nation Mission 9 -->
 
 ### BILAN DES RÉFORMES
 
@@ -165,7 +161,6 @@ Ce dispositif de comptabilité analytique des services est conçu pour s'adapter
 Dans le périmètre de la mission « Anciens combattants, mémoire et liens avec la nation », la comptabilité analytique a permis de mesurer le coût de la journée défense et citoyenneté (JDC), ainsi que des points spécifiques portant sur le service miliaire volontaire (SMV).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants mémoire et liens avec la nation Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -195,7 +190,6 @@ Dans le périmètre de la mission « Anciens combattants, mémoire et liens avec
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Anciens combattants mémoire et liens avec la nation Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -234,7 +228,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -266,7 +259,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Anciens combattants mémoire et liens avec la nation Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -318,7 +310,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 167 -->
 
 # Liens entre la Nation et son armée
 
@@ -334,7 +325,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -367,7 +357,6 @@ Le service militaire volontaire (SMV) est un service à compétence nationale, c
 En lien étroit avec les acteurs de la formation professionnelle, au plus près des bassins d’emploi, le SMV joue un rôle de véritable tremplin pour les jeunes qui en bénéficient : pour les cohortes formées et sorties en 2019, le taux d’insertion des jeunes s’établit à près de 74 %. Depuis la création du SMV en 2015, 3 654 jeunes ont bénéficié d’une formation qualifiante.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Liens entre la Nation et son armée BILAN STRATÉGIQUE Programme n° 167 17 -->
 
 ### La Journée Défense et Mémoire dans le cadre de la préfiguration du service national universel (SNU)
 
@@ -392,7 +381,6 @@ Enfin, des actions innovantes se sont poursuivies pour promouvoir le tourisme de
 ### INDICATEUR 1.2 Coût moyen par participant
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -450,7 +438,6 @@ Le périmètre de calcul se limite désormais aux coûts supportés par la DSNJ 
 Le coût de la JDC présenté ci-dessus comprend : la totalité des paiements supportés par le P167 (titres 3, 5 et 6) et les crédits SIC et INFRA du P212 (logiciels métiers et régie). Pour le titre 2 (crédits du P212 depuis 2015), le coût de la JDC comprend la rémunération et les indemnités JDC des agents civils et militaires. À cela s’ajoute, fondée sur le nombre d’animateurs des armées au profit de la DSNJ, l’évaluation du coût de rémunération d’une journée d’un animateur des armées.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Liens entre la Nation et son armée Programme n° 167 19 -->
 
 Source des données : le numérateur est extrait des restitutions Chorus avec un retraitement de la part de la DSNJ. Le dénominateur (nombre de présents) est extrait de la base de données de la DSNJ.
 
@@ -475,7 +462,6 @@ En gestion 2019, le coût moyen par participant est resté globalement stable co
 En 2019, le dispositif de comptabilité analytique s’est affiné. Une meilleure utilisation des centres de coûts dans le progiciel Chorus a permis de déterminer encore plus précisément la masse salariale affectée à la JDC. Compte tenu du poids des dépenses de personnel dans le coût total (80 %), le coût moyen par participant en ressort d'autant plus fiabilisé.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -514,7 +500,6 @@ En 2019, le dispositif de comptabilité analytique s’est affiné. Une meilleur
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 21 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -568,7 +553,6 @@ En 2019, le dispositif de comptabilité analytique s’est affiné. Une meilleur
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p022-t425 pages=22 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -593,7 +577,6 @@ En 2019, le dispositif de comptabilité analytique s’est affiné. Une meilleur
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 23 -->
 
 <!-- tableau id=p023-t136 pages=23 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -640,7 +623,6 @@ En 2019, le dispositif de comptabilité analytique s’est affiné. Une meilleur
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -665,7 +647,6 @@ En 2019, le dispositif de comptabilité analytique s’est affiné. Une meilleur
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 25 -->
 
 <!-- tableau id=p025-t433 pages=25 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -694,7 +675,6 @@ Le programme 167 a fait l’objet d’un décret du 4 décembre 2019 portant vir
 La loi de finances rectificative n° 2019-1270 du 2 décembre 2019 a annulé 244 € en AE et 1 031 974 € en CP soit 20,8 k€ au-delà du montant de la réserve de précaution initiale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -718,7 +698,6 @@ Le programme 167 a fait l’objet d’une ouverture de crédits de fonds de conc
 La loi de finances rectificative n° 2019-1270 du 2 décembre 2019 a annulé 244 € en AE et 1 031 974 € en CP soit 20,8 k€ au-delà du montant de la réserve de précaution initiale.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 27 -->
 
 <!-- tableau id=p027-t157 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -752,7 +731,6 @@ La loi de finances rectificative n° 2019-1270 du 2 décembre 2019 a annulé 244
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -794,7 +772,6 @@ La DSNJ assure, par ailleurs, la coordination de l’ensemble des dispositifs du
 Le PLF 2019 a été construit sur une base de 792 745 jeunes. L’exécution des dépenses en 2019 a été réalisée avec un nombre de 793 534 jeunes ayant participé à la JDC, soit une différence de 789 jeunes.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 29 -->
 
 <!-- tableau id=p029-t126 pages=29 -->
 |  | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ ADP du PAP (2) | CP › Conso (3) | CP › Écart Conso / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
@@ -828,7 +805,6 @@ Dispositif expérimental lors de sa création à l’été 2015, le SMV est pér
 Six centres, régiments et détachement couvrent le territoire métropolitain. Ils sont répartis sur cinq régions : Grand-Est, Île de France, Bretagne, Nouvelle-Aquitaine et Auvergne-Rhône-Alpes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le PLF 2019 a été construit sur une base de 1 000 volontaires stagiaires (VS) dont la formation professionnelle, jusqu’en 2018, était financée en grande partie dans le cadre de la formation professionnelle portée par le ministère du travail et ses opérateurs.
 
@@ -867,7 +843,6 @@ Les écarts entre la prévision et la consommation s’élèvent respectivement 
 - de l’annulation en 2019 d’une remise à niveau avec une maintenance lourde du site internet du SMV (0,08 M€). À la suite d’un incident sur l’exploitation du marché support, il n’a pas été possible de réaliser les prestations et ces dernières ont fait l’objet d’un report sur 2020. La ressource correspondante a pu être redéployée sur d’autres charges.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : SYNTHÈSE ACTION 01
@@ -914,7 +889,6 @@ Cela explique un écart de + 1 002 091 € en AE et + 19 389 € en CP av
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p032-t145 pages=32 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -959,7 +933,6 @@ L’OS « Mémoire » présente une consommation de 7,8 M€ en AE et de 7,7�
 Les crédits de l’opération budgétaire ont permis de financer, en 2019, 30 cérémonies, dont 11 au titre des journées nationales commémoratives. L’année a été marquée par le début d’un nouveau cycle mémoriel consacré au 75 e anniversaire de la libération de la France, avec plusieurs cérémonies internationales en Normandie et dans le Var, ainsi que par un hommage rendu le 8 juin aux anciens combattants de la guerre d’Indochine. La DPMA a pris en charge, pour la première fois, l’organisation logistique du défilé du 14 juillet et été associée à l’organisation de l’hommage national et public au président Jacques Chirac à l’Hôtel national des Invalides.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 33 -->
 
 Les opérations extérieures ont également marqué l’année 2019. Le 14 mai, un hommage national a été organisé à la mémoire de deux membres du commando Hubert, tués en opération au Burkina Faso. Le 2 décembre, un hommage national a également été rendu aux 13 soldats, morts en opération au Mali. Enfin, le monument aux morts pour la France en OPEX a été inauguré par le Président de la République le 11 novembre.
 
@@ -986,7 +959,6 @@ Le groupement d’intérêt public « Mission du centenaire de la Première Gue
 Les crédits de l’OB ont été consommés conformément à la programmation, soit 2,6 M€ en AE et en CP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### OPÉRATION STRATÉGIQUE : SEPULTURES DE GUERRE ET LIEUX DE MEMOIRE
 
@@ -1020,7 +992,6 @@ La couverture des dépenses nécessaires à l’entretien courant des sites (2,2
 Pour les nécropoles et les carrés militaires, ont été retenus les sites où les travaux étaient déjà engagés ou présentaient des risques pour la sécurité : achèvement des travaux sur la voûte de la basilique située dans la nécropole de Notre-Dame-de-Lorette (Pas-de-Calais), remplacement de la vidéosurveillance du site ; restauration partielle de la nécropole de Boulouris (Var) en prévision des cérémonies du 15 août 2019 ; achèvement des travaux paysagers dans le cimetière militaire français d’Oran Petit-Lac en Algérie.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 35 -->
 
 À ces travaux s’ajoutent la réalisation d’opérations diverses : mise aux normes des bases techniques dans divers sites pour lesquelles la réglementation impose des travaux de sécurité; mise en application de la charte paysagère et de la loi n° 2014-110 du 6 février 2014 - Zéro phyto (loi Labbé) ou encore remplacement de plaques et emblèmes dégradés.
 
@@ -1061,7 +1032,6 @@ Les éléments présentés ci-dessus intègrent à la consommation brute Chorus 
 - la correction des éventuelles erreurs d’imputation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Cela explique un écart de +15 606 € en AE et +24 473 € en CP avec le tableau en introduction de la JPE de l'action 02.
 
@@ -1079,7 +1049,6 @@ Cela explique un écart de +15 606 € en AE et +24 473 € en CP avec le tablea
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 37 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1103,7 +1072,6 @@ Cela explique un écart de +15 606 € en AE et +24 473 € en CP avec le tablea
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 169 -->
 
 # Reconnaissance et réparation en faveur du monde combattant
 
@@ -1120,7 +1088,6 @@ Cela explique un écart de +15 606 € en AE et +24 473 € en CP avec le tablea
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1155,7 +1122,6 @@ Conformément aux prévisions, ce sont 35 000 nouvelles cartes qui ont été at
 Dans la continuité du rapport du préfet Dominique Ceaux ( « Aux harkis, la France reconnaissante ») remis à la secrétaire d’État auprès de la ministre des armées en juillet 2018, le plan d’action en faveur des harkis et de leur famille s’est traduit en 2019 par la mise en œuvre de plusieurs mesures : les allocations de reconnaissance et viagère bénéficiant aux anciens membres des formations supplétives et à leurs conjoints survivants ont été revalorisées de 400 €. Un mécanisme de solidarité a été mis en place au profit des enfants de harkis rencontrant aujourd’hui des difficultés liées à leur histoire spécifique, et de premières aides ont été à ce titre attribuées en 2019.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant BILAN STRATÉGIQUE Programme n° 169 41 -->
 
 ### Une revalorisation effective des expertises médicales
 
@@ -1184,7 +1150,6 @@ L’INI a bénéficié en 2019 d’une dotation en fonds propres de 35 M€ en 
 ### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1227,7 +1192,6 @@ La tension sur la phase médico-administrative du traitement des dossiers consta
 Le recrutement de médecins en cours d’année (2 au 01/06/2019, 2 au 01/09/2019 et 1 au 01/11/2019 soit 5 au total, représentant la moitié des effectifs de MCE PMI) et leur formation sur une année (estimation du temps de formation nécessaire pour être pleinement opérationnel) permettront un gain substantiel de temps pour la production d'avis médicaux (préalable indispensable à une décision de la sous-direction des pensions (SDP)).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 43 -->
 
 ### OBJECTIF 2
 
@@ -1290,7 +1254,6 @@ Le nombre total de dossiers de soins traités (pondéré par des coefficients) c
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -1329,7 +1292,6 @@ Commentaires techniques
 Cet indicateur ne concerne que l’activité hôtelière et thérapeutique au profit des pensionnaires de l’INI.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 45 -->
 
 Mode de calcul :
 
@@ -1350,7 +1312,6 @@ Ce résultat s'explique par :
 - une baisse des charges directes (de 2,18 %) et indirectes (1,62 %) par rapport à l'exercice précédent qui traduit une volonté pérenne de diminution des coûts tout en préservant une qualité de prise en charge optimale au profit des pensionnaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1401,7 +1362,6 @@ Ce résultat s'explique par :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 47 -->
 
 <!-- tableau id=p047-t136 pages=47 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1448,7 +1408,6 @@ Ce résultat s'explique par :
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1493,7 +1452,6 @@ Ce résultat s'explique par :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 49 -->
 
 <!-- tableau id=p049-t136 pages=49 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1536,7 +1494,6 @@ Ce résultat s'explique par :
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1569,7 +1526,6 @@ Ce résultat s'explique par :
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 51 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1610,7 +1566,6 @@ Ce résultat s'explique par :
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1642,10 +1597,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 53 -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1698,7 +1651,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p056-t394 pages=56 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1727,7 +1679,6 @@ La loi de finances rectificative n° 2019-1270 du 2 décembre 2019 a annulé 
 Les crédits reçus par attributions de produits s’élèvent à 32 969 € en AE et CP. Ces derniers correspondent aux remboursements par les divers régimes d’assurance et d’assistance de toutes dépenses afférentes à l’appareillage des mutilés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1743,7 +1694,6 @@ Les crédits reçus par attributions de produits s’élèvent à 32 969 € e
 La loi de finances rectificative n° 2019-1270 du 2 décembre 2019 a annulé 821,7 k€ en AE et CP sur la réserve de précaution du programme.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p058-t157 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1777,7 +1727,6 @@ La loi de finances rectificative n° 2019-1270 du 2 décembre 2019 a annulé 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1817,7 +1766,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 L'arrêté du 23 octobre 2019 a porté rétroactivement le point PMI à 14,46 € au 1er octobre 2017, et à 14,57 € au 1er janvier 2019 à la suite des augmentations, à ces dates, de l'« indice de traitement brut - grille indiciaire » (publié conjointement par l'INSEE et le service statistique de la DGAFP).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1861,7 +1809,6 @@ La dépense constatée (990,7 M€) est plus importante que la prévision initi
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 61 -->
 
 (1) Les crédits consommés correspondent à la dépense enregistrée sur le programme 743 du « CAS Pensions ».
 
@@ -1899,7 +1846,6 @@ En 2019, 712,7 M€ ont été versés par le CAS « Pensions », en baisse de 
 Les effectifs réels au 31 décembre 2019 s’élèvent à 913 012, soit un écart de - 2 % avec la prévision initiale (931 754). Ces effectifs prennent en compte les bénéficiaires de la mesure d’attribution de la carte du combattant aux forces françaises présentes en Algérie entre juillet 1962 et 1964 (35 000 cartes ont été délivrées à ce titre en 2019, pour un effectif total de bénéficiaires de la mesure estimé à environ 50 000).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p062-t168 pages=62 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant
@@ -1949,7 +1895,6 @@ Les éléments présentés ci-dessus intègrent à la consommation brute Chorus 
 Cela explique un écart de + 31 077 € en AE et en CP avec le tableau en introduction de la JPE de l'action 01.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 63 -->
 
 <!-- tableau id=p063-t150 pages=63 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS TITRE 2
@@ -1996,7 +1941,6 @@ Cela explique un écart de + 31 077 € en AE et en CP avec le tableau en introd
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Sous-action 02.21
 
@@ -2026,7 +1970,6 @@ La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 65 -->
 
 #### 1) Les soins médicaux gratuits
 
@@ -2064,7 +2007,6 @@ La dépense globale d’appareillage est de 5,4 M€ en AE/CP, soit une baisse 
 Pour mémoire, la dépense en faveur des prothèses de nouvelle génération s’est élevée à 0,5 M€. Depuis 2015, ces prothèses sont accordées par la commission de secours et prestations complémentaires (CSPC), mise en place le 1er juillet 2015 et rattachée à l’action sociale du ministère des armées (arrêté du 16 avril 2015).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p066-t144 pages=66 -->
 - **Titre** : Évolution des crédits consacrés à l'appareillage des mutilés (la dépense CERAH est incluse dans les crédits consommés jusqu'en 2010)
@@ -2098,7 +2040,6 @@ Les APIAS présentent une dépense nette de 10,1 M€, déduction faite d’un 
 [^1]: [1] et [2] Arrêté du 28 décembre 2018 fixant en métropole, dans les départements et régions d'outre-mer les conditions de rémunération des médecins experts et surexperts agréés auprès du service désigné par le ministre chargé des anciens combattants et victimes de guerre en application du code des pensions militaires d'invalidité et des victimes de guerre.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 67 -->
 
 ### Sous-action 02.22
 
@@ -2164,7 +2105,6 @@ La dépense relative au remboursement des réductions accordées par la SNCF à 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Sous-action 02.23
 
@@ -2266,7 +2206,6 @@ Dépenses exécutées
 * Consommation réelle 2019 et effectifs réels au 31 décembre N-1.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 69 -->
 
 <!-- tableau id=p069-t186 pages=69 -->
 - **Titre** : SYNTHÈSE ACTION 02
@@ -2310,7 +2249,6 @@ Cela explique un écart de + 2 877 883 € en AE et en CP avec le tableau en int
 Les fonds de concours sont des attributions de produits et ressources exceptionnelles en provenance de la « Fondation Hassan II pour les œuvres sociales des anciens combattants et anciens militaires du royaume du Maroc », pour les dépenses afférentes à l'appareillage des mutilés. En 2019, le BOP Réparation a perçu un montant de 19 263 € au titre du report 2018 et 32 969 € au titre de la gestion 2019. Il convient de noter une sensible attrition du montant des attributions de produits en provenance du Maroc, d’où l’écart entre la consommation et la prévision initiale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 03
 
@@ -2362,7 +2300,6 @@ Les fonds de concours sont des attributions de produits et ressources exceptionn
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 71 -->
 
 ### Sous-action 03.30
 
@@ -2389,7 +2326,6 @@ Les titulaires de la carte du combattant ou du titre de reconnaissance de la Nat
 Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d'un plafond fixé par la loi de finances, au bénéfice d'une majoration spécifique variable selon l'âge et le délai de souscription, après la date de délivrance de la carte ou du titre. Le plafond donnant lieu à majoration de la retraite mutualiste du combattant est fixé à 125  points d'indice des pensions militaires d'invalidité (PMI), soit 1 821,25 € au 1er janvier 2019, à la suite de la parution de l’arrêté du 23 octobre 2019 portant rétroactivement la valeur du point PMI à 14,46 € au 1er octobre 2017 et à 14,57 € au 1er janvier 2019.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p072-t167 pages=72 -->
 - **Titre** : Les organismes mutualistes versent les majorations aux souscripteurs et sont remboursés l'année suivante par l'État.
@@ -2427,7 +2363,6 @@ Sur la dépense d’exercice, le coût moyen par bénéficiaire s’établit à 
 [^1]: [1] Arrêté du 12 décembre 2017 portant majoration de certaines rentes viagères
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 73 -->
 
 ### Sous-action 03.32
 
@@ -2470,7 +2405,6 @@ Les crédits de la sous-action financent le dispositif de prise en charge par l�
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pour l’année 2019, les frais de pèlerinage ont été payés sur les crédits de la trésorerie de l’ONAC-VG.
 
@@ -2560,7 +2494,6 @@ Dans l’attente du rapport annuel de l’Office, le tableau ci-dessous présent
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 75 -->
 
 ### Sous-action 03.35
 
@@ -2597,7 +2530,6 @@ Il n’y a pas eu de mesure particulière pour 2019.
 Cette sous-action finance la subvention pour charges de service public allouée à l’Institution nationale des invalides (INI).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p076-t126 pages=76 -->
 | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) | Volume | Unité d'œuvre |
@@ -2650,7 +2582,6 @@ L’exécution est conforme à la programmation 2019, la réserve de précaution
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 77 -->
 
 Les éléments présentés ci-dessus intègrent à la consommation brute Chorus :
 
@@ -2703,7 +2634,6 @@ Ce nouveau dispositif s’ajoute au dispositif historique doté de 2,2 M€ en 
 L’ensemble constitue donc les « aides et mesures en faveur des rapatriés », activité dotée de 9,55 M€ en LFI.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2790,7 +2720,6 @@ L’enveloppe, dont l’exécution AE-CP est conforme aux crédits votés en LFI
 - le nouveau plan d’aide aux enfants de harkis (2,5 M€).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 79 -->
 
 <!-- tableau id=p079-t136 pages=79 -->
 - **Titre** : SYNTHÈSE ACTION 07
@@ -2822,7 +2751,6 @@ L’enveloppe, dont l’exécution AE-CP est conforme aux crédits votés en LFI
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2862,7 +2790,6 @@ La ligne « Transferts » du P169 devrait atteindre 55 657 k€ en réalisation 
 Des erreurs d'imputation sont comprises dans les chiffres présentés, en particulier sur l'allocation de reconnaissance, qui devrait aboutir à 55 657 k€..
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 81 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2914,7 +2841,6 @@ Au titre du programme 169, la réalisation est de 1 276 ETPT pour 1 317 ETPT ins
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2019 -->
 
 ## OPÉRATEURS
 
@@ -2949,7 +2875,6 @@ Enfin, un tableau de bord à périodicité mensuelle est transmis à l’ensembl
 La subvention pour charges de service public (SCSP) a été versée en totalité (12,09 M€) à l'établissement au cours de l'exercice 2019.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 83 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -3005,7 +2930,6 @@ Ces résultats confirment les efforts engagés depuis trois ans.
 La capacité d’autofinancement s'établit à 1,77 M€, abondée des financements de l'actif par l'État. La dotation en fonds propres pour le schéma directeur de l’Infrastructure (SDI de 2,7 M€ en 2019) a permis de réaliser l’ensemble des investissements programmés (1,02 M€) et d’augmenter le fonds de roulement. L’INI a comptabilisé une variation positive du fonds de roulement de 3,79 M€, dont 2,19 M€ au titre du SDI.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p084-t177 pages=84 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3066,7 +2990,6 @@ La capacité d’autofinancement s'établit à 1,77 M€, abondée des financem
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 85 -->
 
 <!-- tableau id=p085-t141 pages=85 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3118,7 +3041,6 @@ Les recettes globalisées 2019 sont en diminution par rapport aux prévisions en
 Ces dernières, d'un montant de 9,7 M€, diminuent de 1,3 M€. Cette variation s'explique par la baisse d'activité de l'ensemble des services cliniques relevant de la patientèle relevant de l'article L.  212 du code des pensions militaires et des victimes de guerre, ainsi que la prise en charge tardive des ordres de recettes à recouvrer.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2019 -->
 
 #### Commentaires des tableaux « recettes par destination » et « équilibre financier »
 
@@ -3164,7 +3086,6 @@ En conclusion, les efforts de gestion engagés par l’établissement public son
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2019.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 87 -->
 
 La diminution des effectifs sous plafond se poursuit en 2019, passant de 420,30  ETPT en 2018 à 408,74 ETPT, alors même que le plafond d'emplois s'établit à 424 ETPT.
 
@@ -3204,7 +3125,6 @@ D'un point de vue financier, 2019 aura été marquée par une baisse de la subve
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2019 -->
 
 Au total, les crédits versés par le programme 169 à l’Office représentent 107 M€ en 2019 (y compris 19,7 M€ versés par le P169 via le SRE pour l’allocation reconnaissance et gérés en compte de tiers par l’ONAC-VG).
 
@@ -3241,7 +3161,6 @@ Les crédits du programme 167 permettent d’assurer la poursuite du programme 
 - Les rénovations de plusieurs nécropoles (Boulouris (83), Chasseneuil (16), Oran (Algérie)) et de carrés militaires ont été lancées, représentant 27 % de la dépense totale de rénovation.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 89 -->
 
 - Les crédits versés à l’ONAC-VG ont permis les principales réalisations dans les hauts lieux de la mémoire nationale (HLMN), soit 73 % de la dépense totale de rénovation : le Mont Faron (étanchéité et végétalisation des toitures terrasses), le Mont Valérien (réfection du bâtiment d’accueil et création d’une salle pédagogique modulaire) et Notre-Dame-de-Lorette (étanchéité et couverture des dômes de la basilique et de la sacristie).
 
@@ -3276,7 +3195,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p090-t141 pages=90 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -3318,7 +3236,6 @@ Le fond de roulement, est largement positif, à hauteur de 36,3 M€, la variat
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 91 -->
 
 <!-- tableau id=p091-t130 pages=91 -->
 - **Unité** : (en milliers d'euros)
@@ -3367,7 +3284,6 @@ Le fond de roulement, est largement positif, à hauteur de 36,3 M€, la variat
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p092-t141 pages=92 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3427,7 +3343,6 @@ Les principales variations en dépenses sont les suivantes :
 - en investissement : la légère sous consommation des dépenses d’investissement par rapport à la prévision s’explique par le report de quelques opérations de travaux sur le patrimoine foncier, tel que le report des travaux de sécurisation du service d’Algérie ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 93 -->
 
 - en dépenses de personnel : l’écart (de 1,2 M€) à la programmation initiale a pu être réduit lors des budgets rectificatifs. Ce pilotage fin est réalisé grâce à une analyse et une valorisation précise des mesures RH et un suivi des effectifs qui s’appuie sur le SIRH.
 
@@ -3471,7 +3386,6 @@ Les dépenses d’appareillage et soins médicaux gratuits en Afrique du Nord so
 Dans la perspective de la mise en œuvre à venir de son nouveau COP et de la réorganisation associée, l’ONAC-VG a poursuivi sa déflation. Ainsi, 20 ETPT ont été supprimés en un an et le niveau d’emploi sous plafond est inférieur de 25 par rapport à la prévision LFI. La signature du nouveau COP, prévue en 2020, permettra de redéfinir la cible de déflation ainsi que son cadencement annuel.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2019 -->
 
 ### CONSEIL NATIONAL DES COMMUNES « COMPAGNON DE LA LIBÉRATION »
 
@@ -3519,7 +3433,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 95 -->
 
 <!-- tableau id=p095-t164 pages=95 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -3561,7 +3474,6 @@ La capacité d’autofinancement 2019 et celle prévue dans le BI 2020 sont sup
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p096-t130 pages=96 -->
 - **Unité** : (en milliers d'euros)
@@ -3621,7 +3533,6 @@ La capacité d’autofinancement 2019 et celle prévue dans le BI 2020 sont sup
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 97 -->
 
 <!-- tableau id=p097-t127 pages=97 -->
 - **Unité** : (en milliers d'euros)
@@ -3669,7 +3580,6 @@ L’exercice 2019 présente un solde budgétaire et un abondement sur la trésor
 L'effectif réalisé au cours de l'exercice (14 ETPT) représente 93 % du plafond d'autorisation d'emplois (15 ETPT).
 
 <!-- p. 99 -->
-<!-- entete-page: PROGRAMME 158 -->
 
 # Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
@@ -3685,7 +3595,6 @@ L'effectif réalisé au cours de l'exercice (14 ETPT) représente 93 % du plaf
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3714,7 +3623,6 @@ L’objectif prioritaire demeure de régler les dossiers avec un profond souci d
 ### INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de OBJECTIFS ET INDICATEURS DE PERFORMANCE barbarie pendant la seconde guerre mondiale Programme n° 158 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3762,7 +3670,6 @@ Il est rappelé que le délai moyen constaté en 2007, avant que le programme n�
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Si le volume des dossiers traités est en baisse sur les dernières années du fait de la fin de vie du dispositif d’indemnisation après plus de 19 ans d’exercice, il s’accompagne d’une baisse des effectifs chargés de leur traitement, qui, quand ils sont maintenus, ont diversifié leurs missions. Toutefois, les missions élargies de la CIVS, telles que définies par le décret n° 2018-829 du 1er octobre 2018, et relatives à l’instruction des demandes de restitution des biens culturels spoliés du fait du national-socialisme, ainsi que sa compétence nouvelle d’auto-saisine en la matière, pourraient amener à un accroissement du nombre de demandes. Un nombre de demandes annuelles similaire à celui de l’exercice 2019 pourrait dans ce cas être envisagé.
 
@@ -3771,7 +3678,6 @@ Ainsi, les délais moyens constatés sont stables mais difficilement compressibl
 Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi que leur report en prévision 2020 puis en cible 2021.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 103 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3810,7 +3716,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3841,7 +3746,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 105 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -3883,7 +3787,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3910,7 +3813,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 107 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3935,7 +3837,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p108-t164 pages=108 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3975,7 +3876,6 @@ La réserve de précaution instituée par le 4° bis de l'article 51 de la loi 
 Le montant de la réserve de précaution initiale correspond à 0,5 % des crédits de titre 2 et à 3 % des crédits hors titre 2 votés en loi de finances initiale, conformément à la circulaire de la direction du budget n°  DF-1BE-18-3758 du 19 décembre 2018.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 109 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4026,7 +3926,6 @@ L'exécution du plafond d'emplois 2019 excède d'1 ETPT le plafond d'emplois aut
 Le schéma d’emplois de la CIVS n'a pas été intégralement réalisé en 2019. En effet, le schéma d'emplois, arbitré à - 7 ETP, a été exécuté à hauteur de - 5,7 ETP soit un dépassement de + 1,3 ETP, compte tenu des délais de réaffectation des agents. L'ETP manquant devrait être réalisé en 2020. Ce dépassement résulte d'un retard dans la mise en œuvre du nombre de suppression de postes prévu par la LFI 2019.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4076,7 +3975,6 @@ L’indicateur de gestion des ressources humaines correspond au ratio d’effici
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 111 -->
 
 L'ensemble des crédits de titre 2, destinés à rémunérer les personnels de la commission d'indemnisation des victimes de spoliations (CIVS) est regroupé dans l'action 01.
 
@@ -4132,7 +4030,6 @@ S'agissant des principaux facteurs d'évolution de la masse salariale, le détai
 - le GVT positif s'élève à 7 000 € ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - les dépenses au profil atypique s'élèvent à 2 475 € et correspondent à l'indemnisation des jours de CET ;
 
@@ -4166,7 +4063,6 @@ S'agissant des principaux facteurs d'évolution de la masse salariale, le détai
 Les agents du P158 relèvent de l'action sociale du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement », qui figure dans le rapport annuel de performance de la mission, dans la partie « Justification au premier euro ».
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 113 -->
 
 <!-- tableau id=p113-t157 pages=113 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4200,7 +4096,6 @@ Les agents du P158 relèvent de l'action sociale du programme 129 « Coordinatio
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En 2019, la consommation de CP hors titre 2 du programme 158 s'est élevée à 102 702 187 € et se décompose comme suit :
 
@@ -4211,7 +4106,6 @@ En 2019, la consommation de CP hors titre 2 du programme 158 s'est élevée à 1
 L'ensemble des restes à payer au 31 décembre 2019 devrait être couvert en 2020.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4259,7 +4153,6 @@ L'écart entre les AE et les CP correspond à des retraits d'engagements juridiq
 Le montant des crédits de titre 6 de l'action 01, voté en LFI pour 2019, s'élevait à 51,5 M€ en AE et CP.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 #### Les crédits d'intervention de l'action 01 recouvrent deux dispositifs d'indemnisation :
 
@@ -4294,7 +4187,6 @@ La consommation en 2019 est supérieure de 1,8 M€ en AE et CP par rapport à 
 - il est difficile de déterminer la date à laquelle les recommandations de la CIVS vont être présentées au Premier ministre, notamment celles concernant des patrimoines importants à forts enjeux financiers.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 117 -->
 
 ### Action 01, sous-action 2 : indemnisation des orphelins dont les parents ont été victimes des persécutions antisémites (décret n° 2000-657 du 13 juillet 2000)
 
@@ -4330,7 +4222,6 @@ La consommation en 2019 est inférieure de 2,3 M€ en AE et CP par rapport à 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p118-t145 pages=118 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4369,7 +4260,6 @@ Sur les 22 754 décisions d’indemnisation prises par les SPM, 13 906 bén�
 Le nombre de crédirentiers recensés au terme de la campagne de certification de vie, entreprise par l'ONAC-VG, était de 7 272 au 31 décembre 2017, de 7 026 au 31 décembre 2018 et est désormais de 6 841 au 31 décembre 2019.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 119 -->
 
 Conformément au décret n° 2009-1003 du 24 août 2009 modifiant le décret n° 2004-751, le montant de la rente viagère est revalorisé chaque année de 2,5 %, à compter du 1er janvier 2010. Le montant de la rente mensuelle pour l’année 2019 s’élève ainsi à 615,08 €.
 
@@ -4380,7 +4270,6 @@ La consommation en 2019 est inférieure de 1,2 M€ en AE et CP par rapport à 
 - la prévision s'effectue également à partir de tables de mortalité statistiques dont la fiabilité est par définition relative.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

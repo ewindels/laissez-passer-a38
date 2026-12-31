@@ -48,7 +48,6 @@ Sénatrice et Sénateur
 (2) Mme Marie-Claire Carrère-Gée a été nommée membre du Gouvernement le 21 septembre 2024.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -83,7 +82,6 @@ Sénatrice et Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
     - c) Le non-recours à la C2S : des améliorations à poursuivre — p. 103
@@ -121,7 +119,6 @@ Sénatrice et Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - B. DES ARGUMENTS À RELATIVISER POUR JUSTIFIER LES HAUSSES DE COTISATIONS — p. 190
@@ -157,7 +154,6 @@ Sénatrice et Sénateur
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
 - B. UN DÉFAUT DE LISIBILITÉ DES OFFRES DES COMPLÉMENTAIRES SANTÉ QUI PEUT POUSSER CERTAINS ASSURÉS À CHOISIR DES CONTRATS INUTILEMENT CHERS — p. 239
@@ -189,7 +185,6 @@ Sénatrice et Sénateur
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -216,7 +211,6 @@ Héritage de la Libération, l’assurance maladie obligatoire (AMO) garantit au
 L’adhésion à l’assurance maladie complémentaire (AMC) est, quant à elle, facultative, à l’exception de la souscription d’un contrat collectif pour les salariés et, prochainement, pour les fonctionnaires de l’État. Selon la Drees, plus de 96 % des Français de 15 ans et plus sont aujourd’hui couverts par une complémentaire santé.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ## 1. Un marché de 40,5 milliards d’euros, toujours dominé par les mutuelles
 
@@ -227,7 +221,6 @@ Parts de marché des trois catégories d’Ocam en 2022
 Source : Drees, rapport sur la situation financière des organismes complémentaires assurant une couverture santé, 2023
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 ## 2. Contrats collectifs, contrats individuels : des différences sensibles en termes de mutualisation des risques, de couverture et de ratio prestation / cotisations
 
@@ -246,7 +239,6 @@ Caractéristiques des contrats collectifs et individuels d’AMC
 - ils mutualisent davantage les risques (par exemple les tarifs « familles » concernent un bénéficiaire de contrat collectif sur deux) que les contrats individuels, qui peuvent prendre en compte des critères tels que l’âge des assurés, leur lieu de résidence ou leur ancienneté dans le contrat et peuvent prévoir des limites d’âge à l’entrée dans un contrat.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Des contrats collectifs négociés à l’échelle d’une collectivité territoriale peuvent être proposés aux personnes n’ayant pas accès à un contrat collectif, afin de leur permettre de bénéficier d’une couverture santé à des tarifs avantageux. La mission d’information souhaite qu’il soit procédé à un état des lieux et à un bilan de ces « mutuelles communales », qui concernent toutes les collectivités (communes, départements, régions), afin qu’un recueil de bonnes pratiques puisse accompagner les élus qui souhaitent s’engager dans une telle démarche.
 
@@ -263,7 +255,6 @@ Prise en charge d’une consultation chez le médecin traitant
 Source : L’Assurance maladie
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 \2. Des contrats réglementés : les contrats « solidaires et responsables », qui concernent 98 % des souscripteurs d’une complémentaire santé
 
@@ -290,7 +281,6 @@ Toutefois, faute de statistiques précises, il n’est pas certain que toutes le
 ## La mission d’information appelle donc à la réalisation d’une étude approfondie consacrée au coût des complémentaires santé pour les ressortissants du régime local.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 B. MALGRÉ UN RESTE À CHARGE MOYEN MODÉRÉ, DES DISPARITÉS
 
@@ -315,7 +305,6 @@ La part des dépenses supportée par les ménages varie toutefois selon le type 
 La C2S garantit à toute personne travaillant ou résidant en France de manière stable et régulière une couverture complémentaire gratuite lorsque ses ressources sont inférieures à 10 166 € par an (pour une personne seule). La C2S est accessible contre une participation financière comprise entre 8 et 30 € par mois, en fonction de l’âge de l’assuré, lorsque ses ressources sont comprises entre le plafond de la C2S gratuite et 13 724 € par an (pour une personne seule).
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Les 7,4 millions de bénéficiaires de la C2S (10,9 % de la population française hors Mayotte) qui ont accès au tiers payant intégral, ne peuvent se voir appliquer de dépassements d’honoraires et sont exonérés des participations forfaitaires et franchises médicales.
 
@@ -336,7 +325,6 @@ Le passage à la retraite marque un « triple effets ciseaux », provoquant une 
 De manière générale, la cotisation mensuelle augmente considérablement avec l’âge : 33 € à 20 ans ; 93 € à 60 ans ; 146 € à 85 ans.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Montant des primes mensuelles moyennes, en euros et en 2021, pour un assuré « de référence » (sans ayant droit et dont le revenu appartient
 
@@ -355,7 +343,6 @@ Le taux d’effort (part du revenu que représente la somme des cotisations aux 
 [^1]: 1 Drees, La complémentaire santé – Acteurs, bénéficiaires, garanties, édition 2024. 2 Drees, « L’assurance maladie publique contribue fortement à la réduction des inégalités de revenus », Études et résultats, n° 1220, février 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Les hausses des tarifs des complémentaires santé constatées ces deux dernières années (de l’ordre de 8,1 % pour les mutuelles en 2024 par exemple) affectent donc tout particulièrement les seniors.
 
@@ -382,7 +369,6 @@ La part de la population française ayant plus de 65 ans a progressé de 4,7 poi
 Or, en avançant en âge, les assurés voient leurs besoins en santé progresser : les personnes âgées nécessitent davantage de suivi médical, donc de consultations et d’actes et, lorsque leur santé se dégrade, des interventions plus coûteuses. Au total, la dépense moyenne remboursable par personne et par an est deux fois plus élevée chez les 60-74 ans (4 005 €) et quatre fois plus élevée chez les plus de 85 ans (8 102 €) que chez les 17-59 ans (1 757 €).
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Dépenses remboursables en ville et en établissement par tranche d’âge
 
@@ -405,7 +391,6 @@ COUVERTURE REQUIS DES COMPLÉMENTAIRES SANTÉ
 Lancée en 2019, la réforme du 100 % santé a permis, par une action concertée de l’AMO et de l’AMC, la définition de paniers de soins sans reste à charge en dentaire, optique et audiologie. À n’en pas douter, le 100 % santé a été une réforme utile en ce qu’il a permis un net progrès de l’équipement en dentaire et en audiologie, et a garanti, dans ces deux secteurs, une diminution de 20 points du reste à charge moyen pour les ménages.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Pour autant, l’équilibre financier de la réforme pour les complémentaires santé, qui reposait sur des économies à réaliser en optique, a été compromis par ses résultats mitigés dans ce secteur, avec un faible taux de pénétration du panier 100 % santé.
 
@@ -424,7 +409,6 @@ Depuis 2015, le contrat solidaire et responsable poursuit ainsi un objectif offi
 Pour revêtir un caractère responsable, un contrat doit, par exemple, prévoir la prise en charge intégrale du ticket modérateur pour des consultations avec un professionnel de santé, ou le remboursement biannuel de montures. L’enrichissement continu des garanties imposées par le contrat solidaire et responsable entraîne un renchérissement de ces derniers, suscitant des craintes – toutefois à ce stade non étayées par des données consolidées – que les assurés modestes se tournent vers des contrats non solidaires et responsables, à la fois moins couvrants et plus taxés.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 L’encadrement du contrat responsable et solidaire a, en outre, progressivement limité les marges de manœuvre des complémentaires santé pour proposer des prestations différenciées à leurs souscripteurs, à rebours de la logique concurrentielle de marché.
 
@@ -439,7 +423,6 @@ En restreignant les leviers de différenciation sur le champ du soin et en y sta
 Source : Mission d’information d’après des données de la Drees
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Aussi, les prestations connexes à la santé versées par les Ocam ont presque quintuplé en huit ans, pour avoisiner désormais le milliard d’euros. L’efficience des montants versés au titre de ces prestations dont l’efficacité n’est pas prouvée scientifiquement a de quoi interroger, compte tenu des difficultés globales de financement de notre système de santé.
 
@@ -458,7 +441,6 @@ En outre, ces évolutions ne traduisent pas un désinvestissement de l’AMO aux
 La hausse de 2,8 millions du nombre d’assurés en ALD depuis 2012 a ainsi provoqué un déport spontané de 3,2 milliards d’euros de ticket modérateur de l’AMC vers l’AMO. Les décisions de transferts de charges de l’AMO vers l’AMC peuvent donc, en fait, être considérées comme des mesures de rééquilibrage compensant très partiellement ces transferts de charges spontanés de l’AMC vers l’AMO.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 C. UN SECTEUR FAIBLEMENT LUCRATIF, DANS LEQUEL LES HAUSSES DE
 
@@ -477,7 +459,6 @@ Le défaut de rentabilité sur les activités de complémentaire santé est lié
 En fait, l’incitation pour les acteurs du secteur à gagner des parts de marché ne réside pas dans le gain financier direct qui en découlerait, mais plutôt dans une meilleure mutualisation des prestations et dans la réalisation de gains financiers indirects via la vente croisée.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 De plus, contrairement à l’assurance maladie obligatoire, les complémentaires santé ne peuvent pas soutenir indéfiniment une activité déficitaire du fait des exigences en capitaux propres qui s’appliquent à elles en vertu du régime prudentiel de la directive Solvabilité II : les Ocam doivent financer leur activité par des résultats à l’équilibre ou positifs.
 
@@ -509,7 +490,6 @@ Décomposition de la hausse attendue des prestations
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 E. DES FRAIS DE GESTION QUI DEMEURENT ÉLEVÉS
 
@@ -528,7 +508,6 @@ Une telle dynamique a de quoi étonner, alors que la numérisation et la noémis
 Dans ce contexte, 35 des 100 plus grands organismes se démarquent par des frais de gestion inférieurs à 17,5 %, et 13 par des frais de gestion inférieurs à 12,5 %.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 ## Cela confirme qu’il existe des marges de manœuvre, déjà mobilisées par certains organismes, afin de diminuer les frais de gestion : le taux de 20 % n’est pas un « plancher de verre » issu de contraintes structurelles.
 
@@ -551,7 +530,6 @@ La généralisation des contrats collectifs pour les salariés du secteur privé
 La dichotomie entre contrats collectifs et contrats individuels est donc à l’origine d’un système à deux vitesses, entre des contrats plus couvrants, moins chers et aidés en collectif, et des contrats individuels plus onéreux, à telle enseigne que les souscripteurs de contrats individuels choisissent en moyenne un niveau de garanties plus bas. Les premiers perdants en sont les retraités, qui ne bénéficient d’aucun mécanisme spécifique pour alléger le coût de la complémentaire santé.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 La mission estime qu’il est aujourd’hui nécessaire de mettre en œuvre des mécanismes de solidarité intergénérationnelle afin de garantir l’accessibilité financière des retraités à une complémentaire santé.
 
@@ -570,7 +548,6 @@ La mission appelle également à ouvrir aux non-salariés agricoles la déductib
 [^1]: 1 Plafonnement des cotisations à 175 % de la cotisation d’équilibre du contrat souscrit par l’administration employeur pour les bénéficiaires actifs, et dont le niveau ne peut plus être réévalué à la hausse après l’âge de 75 ans.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 B. UN DÉFAUT DE LISIBILITÉ DES OFFRES DES COMPLÉMENTAIRES
 
@@ -591,7 +568,6 @@ Pour pallier cela, deux instances sont nées : l’Unocam, qui regroupe les quat
 Si ces deux instances ont contribué activement à améliorer le pilotage de l’AMC, elles n’ont pour autant pas résolu le problème de l’insuffisance du dialogue entre assurance maladie complémentaire et pouvoirs publics. Elles sont en effet limitées quant à leur champ d’action, et, pour l’inter AMC, quant à sa représentativité. Elles incarnent, en outre, une diversité d’intérêts dont elles internalisent les divergences, ce qui limite leur capacité à engager les complémentaires santé sur des sujets complexes.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 La création du comité de dialogue avec les organismes complémentaires (CDOC), rassemblant l’Unocam, les trois grandes familles de complémentaires, l’assurance maladie obligatoire et les services de l’État et disposant d’un large champ de compétences, vise à répondre à ces insuffisances et à enfin installer un dialogue construit et continu entre l’État, l’AMO et l’AMC.
 
@@ -602,7 +578,6 @@ Le CDOC devra notamment contribuer à faire progresser la coopération entre AMO
 Réunie le 24 septembre 2024 sous la présidence de Corinne Imbert, vice-présidente, la mission d’information a adopté le rapport et les recommandations présentés par Xavier Iacovelli, rapporteur, et en a autorisé la publication sous forme d’un rapport d’information.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 # LISTE DES RECOMMANDATIONS
 
@@ -631,7 +606,6 @@ Recommandation n° 6. Afin de renforcer l’accessibilité financière aux soins
 [^1]: 1 Loi n° 89-1009 du 31 décembre 1989 renforçant les garanties offertes aux personnes assurées contre certains risques.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 - en adaptant le cadre juridique du traitement et du partage des données de santé.
 
@@ -662,7 +636,6 @@ Recommandation n° 10. Dans une logique de lutte contre le non-recours, poursuiv
 Lorsque le montant attendu de leur pension le justifie, mettre en place une information systématique des futurs retraités sur la C2S, en amont de la liquidation effective de leurs droits.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Recommandation n° 11. Faire connaître le dispositif Help ! pour les indépendants en difficulté, et en encourager le recours.
 
@@ -693,7 +666,6 @@ Préciser, dans une annexe au PLFSS, les impacts attendus des évolutions de l�
 Recommandation n° 17. Décider des modalités d’une extension du 100 % santé au regard d’analyses techniques et financières et d’un bilan partagé entre AMO et AMC de la réforme, incluant des éléments d’équilibre financier.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Évaluer l’incidence financière du remboursement des montures et des verres tous les trois ans au lieu de deux, sauf évolution de la vue.
 
@@ -718,7 +690,6 @@ Recommandation n° 21. Mettre en place une politique pluriannuelle nationale de 
 Recommandation n° 22. Procéder à un état des lieux et à un bilan des couvertures santé complémentaires initiées par les collectivités territoriales, afin d’établir un recueil de bonnes pratiques destiné à mieux accompagner les élus qui souhaiteraient s’engager dans une telle démarche pour permettre aux assurés d’avoir accès à une complémentaire santé à des tarifs accessibles.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 # LISTE DES SIGLES
 
@@ -791,10 +762,8 @@ Recommandation n° 22. Procéder à un état des lieux et à un bilan des couver
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 <!-- tableau id=p033-t103 pages=33 -->
 | I |  |
@@ -834,7 +803,6 @@ Recommandation n° 22. Procéder à un état des lieux et à un bilan des couver
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 <!-- tableau id=p034-t104 pages=34 -->
 | PLFSS | Projet de loi de financement de la sécurité sociale |  |
@@ -868,7 +836,6 @@ Recommandation n° 22. Procéder à un état des lieux et à un bilan des couver
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 # AVANT PROPOS
 
@@ -885,7 +852,6 @@ Divers arguments sont mis en avant par les organismes de complémentaires santé
 [^1]: 1 Communiqué de presse de la Mutualité française du 19 décembre 2023 : + 8,1% en moyenne pour les cotisations des mutuelles - une augmentation qui suit l’évolution globale des dépenses de santé (mutualite.fr)
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Dans ce contexte, le poids et la stabilité des frais de gestion des complémentaires – environ 20 % des cotisations – interroge : existe-t-il des marges d’amélioration, afin que ces frais de gestion pèsent moins lourd pour les assurés ?
 
@@ -902,7 +868,6 @@ Parallèlement à ces auditions, la plupart des personnes et structures audition
 [^1]: 1 Les vidéos et les comptes rendus des réunions plénières de la mission d’information sont disponibles sur la page internet du Sénat à l’adresse suivante : https://www.senat.fr/travaux-parlementaires/structures-temporaires/missions-dinformation-communes/mission-dinformation-sur-les-complementaires-sante-mutuelles-limpact-sur-le-pouvoir-dachat-des-francais.html#c79299. 2 Ce rapport s’appuie également sur divers rapports et études consacrés à la couverture maladie complémentaire, publiés notamment par la Cour des comptes, la direction de la recherche, des études, de l’évaluation et des statistiques (Drees) du ministère de la santé, la direction de la sécurité sociale (DSS) et le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM).
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Ce rapport a par ailleurs bénéficié d’une dizaine de contributions écrites, notamment de nos ambassades à Berlin et à Madrid ainsi que d’une étude de la division de la législation comparée du Sénat, conformément au souhait du rapporteur d’introduire une dimension internationale dans les réflexions de la mission d’information1.
 
@@ -921,7 +886,6 @@ Celle-ci a en outre procédé, sur le site du Sénat, à une consultation des é
 [^1]: 1 Une annexe est consacrée à des comparaisons internationales. 2 Une synthèse de cette consultation est annexée au rapport.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 - si les garanties offertes par les régimes obligatoires d’assurance maladie se sont harmonisées, les contrats d’assurance maladie complémentaire restent très divers, qu’il s’agisse de leurs tarifs ou du niveau de prise en charge, en dépit de la forte prédominance des contrats relevant de la catégorie dite « responsable et solidaire » qui prévoient un socle et un plafond de garanties identiques pour tous les assurés (souscripteurs individuels, salariés du privé, indépendants, agents de la fonction publique…) : forfait journalier hospitalier, ticket modérateur applicable aux soins de ville, prise en charge standardisée de l’optique, des soins dentaires et des prothèses auditives, plafonnement de la prise en charge des dépassements d’honoraires…;
 
@@ -938,7 +902,6 @@ Celle-ci a en outre procédé, sur le site du Sénat, à une consultation des é
 [^1]: 1 La répartition des interventions entre les assurances maladie obligatoire et complémentaire en matière de dépenses de santé, rapport du groupe de travail de la Commission des comptes de la Sécurité sociale présidé par Jean-François Chadelat, avril 2003.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 - l’AMC s’appuie sur une logique concurrentielle, mais les exigences du contrat « responsable et solidaire », assorti d’une fiscalité favorable, reviennent à limiter les marges de manœuvre des complémentaires santé pour se différencier aux yeux des consommateurs dont par ailleurs l’information reste lacunaire, tant l’assuré peine à s’y retrouver dans le « maquis », voire la « jungle » des contrats, selon des expressions qui sont régulièrement revenues au cours des auditions de la mission d’information ;
 
@@ -951,7 +914,6 @@ Celle-ci a en outre procédé, sur le site du Sénat, à une consultation des é
 [^1]: 1 La répartition des interventions entre les assurances maladie obligatoire et complémentaire en matière de dépenses de santé, rapport du groupe de travail de la Commission des comptes de la sécurité sociale présidé par Jean-François Chadelat, avril 2003.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Faut-il pour autant plaider pour la mise en place d’un système de prise en charge des dépenses de santé qui, au profit d’une « Grande sécu », supprimerait le double niveau de remboursement caractérisant notre système ? Tant les exemples étrangers que la fragilité de nos finances publiques appellent à la prudence dans ce domaine et suggèrent, parallèlement à la poursuite des efforts déjà engagés pour maîtriser l’évolution des dépenses de santé, de privilégier le perfectionnement de l’existant plutôt que la recherche de solutions aux gains aléatoires.
 
@@ -962,7 +924,6 @@ Dans cette logique, la mission d’information, convaincue de la nécessité de 
 - et pour mieux articuler assurance maladie obligatoire et assurance maladie complémentaire en permettant aux Ocam d’anticiper les charges qui leur incombent, en mettant en place des dispositifs de gouvernance et en renforçant l’efficacité du système.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 ## I. LES COMPLÉMENTAIRES SANTÉ : UNE COUVERTURE ÉTENDUE,
 
@@ -985,7 +946,6 @@ L’affiliation obligatoire à la sécurité sociale, gérée par les partenaire
 [^3]: 3 Idem. 4 Ordonnance n° 45-2250 du 4 octobre 1945 portant organisation de la sécurité sociale, article 5. 5 Ordonnance n° 45-2454 du 19 octobre 1945 fixant le régime des assurances sociales applicable aux assurés des professions non agricoles, article 2. 6 Loi n° 46-1146 du 22 mai 1946 portant généralisation de la sécurité sociale, article 1er.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Dans le même temps, le rôle des sociétés de secours mutuel, qui intervenaient jusqu’alors dans tous les champs de la protection sociale, fut restreint à une action complémentaire à celle du régime obligatoire de sécurité sociale, à savoir la conduite, dans l’intérêt de leurs membres ou de leur famille, d’une « action de prévoyance, de solidarité ou d’entraide visant notamment la prévention des risques sociaux et la réparation de leurs conséquences, l’encouragement de la maternité et la protection de l’enfance et de la famille ainsi que le développement moral, intellectuel et physique de leurs membres »2.
 
@@ -1002,7 +962,6 @@ Finalement, dans la mesure où la quasi-totalité de la population était couver
 [^4]: 4 Pierre-Louis Bras, Didier Tabuteau, op. cit. 5 Loi n° 48-1473 du 23 septembre 1948 étendant aux étudiants certaines dispositions de l’ordonnance n° 45-2454 du 19 octobre 1945 fixant le régime des assurances sociales applicable aux assurés des professions non agricoles, article 1er. 6 Loi n° 61-89 du 25 janvier 1961 relative aux assurances maladie, invalidité et maternité des exploitants agricoles et des membres non salariés de leur famille, article 1er. 7 Loi n° 66-509 du 12 juillet 1966 relative à l’assurance maladie et à l’assurance invalidité des travailleurs non salariés des professions non agricoles, article 1er. 8 Loi n° 99-641 du 27 juillet 1999 portant création d’une couverture maladie universelle, article 1er. 9 Loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016, articles 32 et 59.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 De la CMU à la PUMa : l’assurance maladie universelle
 
@@ -1019,7 +978,6 @@ Tandis que le nombre de personnes non couvertes était estimé à 150 000 au mom
 [^5]: 5 Jean-François Chadelat, « La couverture maladie universelle », in Revue d’histoire de la protection sociale, 2012/1 (n° 5). 6 Fonds de financement de la protection complémentaire de la couverture universelle du risque maladie, rapport d’activité 2015.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Effectifs de la CMU-B, densité par rapport à la population
 
@@ -1034,7 +992,6 @@ Cette réforme a permis à la fois de simplifier les conditions d’affiliation 
 [^1]: 1 Article L. 160-1 du code de la sécurité sociale.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 S’agissant des ressources, les cotisations d’assurance maladie acquittées par les employeurs des professions agricoles et non agricoles, ainsi que par les travailleurs non salariés des professions agricoles et non agricoles1, entièrement déplafonnées, ne représentent plus que près de 37 % des ressources de la branche, dont plus de 55 % sont issues de la contribution sociale généralisée (CSG) et d’autres impôts et taxes affectés (Itac), à l’instar de la taxe sur la valeur ajoutée (TVA). En effet, l’universalisation de l’AMO s’est accompagnée de la fiscalisation – ou « étatisation » - partielle de son financement.
 
@@ -1055,7 +1012,6 @@ Depuis 2018, il n’existe plus de cotisation salariale maladie2. Les employeurs
 [^1]: 1 Article L. 241-2 du code de la sécurité sociale. 2 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 8. 3 Article D. 242-3 du code de la sécurité sociale.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Depuis 2019 et la transformation du crédit d’impôt pour la compétitivité et l’emploi (CICE) en allègement pérenne de cotisations1, ce taux est réduit de 6 points2 et porté à 7 % lorsque le salaire est inférieur ou égal à 2,5 fois le Smic applicable au 31 décembre 20233.
 
@@ -1070,7 +1026,6 @@ Le législateur a toutefois réformé l’an dernier l’assiette sociale des tr
 [^1]: 1 Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019, article 8. 2 Article L. 241-2-1 du code de la sécurité sociale. 3 Article D. 241-1-2 du code de la sécurité sociale. 4 Articles L. 621-3, D. 621-2 et D. 621-3 du code de la sécurité sociale ; article L. 731-35 du code rural et de la pêche maritime. 5 Articles L. 621-1 et D. 621-1 du code de la sécurité sociale. 6 Loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024, article 18. 7 Décret n° 2024-688 du 5 juillet 2024 fixant les modalités de calcul des cotisations et contributions sociales des travailleurs indépendants.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Le contexte historique dans lequel s’est mise en place la logique de solidarité universelle qui sous-tend aujourd’hui l’AMO s’inscrit dans le préambule de la Constitution de 1946 selon lequel « la Nation garantit à tous (…) la protection de la santé », au travers :
 
@@ -1103,7 +1058,6 @@ Les charges de la branche maladie du régime général sont composées à 84 % d
 [^1]: 1 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 15. 2 Le régime d’assurance maladie obligatoire de la SNCF a été mis en extinction en 2020 ; les personnels recrutés après cette date sont donc affiliés au régime général.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Décomposition des charges nettes de la branche maladie
 
@@ -1122,7 +1076,6 @@ Part du financement des assurances obligatoire et complémentaire dans le revenu
 Source : Cour des comptes, Les complémentaires santé : un système très protecteur mais peu efficient, 2021
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Remboursement moyen de l’AMO et de l’AMC par décile de niveau de vie
 
@@ -1147,7 +1100,6 @@ D’autre part, le champ de compétences du mouvement mutualiste s’est inscrit
 [^3]: 3 Thierry Beaudet, Luc Pierron, La mutualité, PUF, Que sais-je ? 2018.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 ## Ce point inscrit l’AMC dans le périmètre des dépenses de santé prises en charge par la sécurité sociale.
 
@@ -1180,7 +1132,6 @@ En tout état de cause, il leur est interdit de pratiquer une tarification diff�
 [^4]: 4 Drees, La complémentaire santé – acteurs, bénéficiaires, garanties, édition 2024.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 ## Ces principes ne sont toutefois pas absolus :
 
@@ -1197,7 +1148,6 @@ En tout état de cause, il leur est interdit de pratiquer une tarification diff�
 [^7]: 7 Voir infra.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 b) Un marché que se partagent trois grandes catégories d’organismes
 
@@ -1226,7 +1176,6 @@ Elles mènent, notamment au moyen des cotisations versées par leurs membres et 
 [^1]: 1 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé. 2 Source : réponses écrites au questionnaire du rapporteur. 3 Article L. 110-1 du code de la mutualité. 4 Article L. 111-1 du code de la mutualité.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Elles peuvent avoir pour objet :
 
@@ -1249,7 +1198,6 @@ Les mutuelles ne peuvent en outre instaurer de différences dans le niveau des p
 [^1]: 1 Article L. 110-2 du code de la mutualité.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 (b) Les institutions de prévoyance : des organismes de protection sociale
 
@@ -1274,7 +1222,6 @@ Les entreprises d’assurance exercent leur activité dans des domaines très é
 [^3]: 3 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Selon la Drees, « les compagnies d’assurance […] ont tendance à générer de plus gros excédents que les sociétés d’assurance mutuelles, les mutuelles et les institutions de prévoyance, qui sont à but non lucratif, et qui doivent donc réinvestir leurs éventuels excédents dans l’organisme au bénéfice des adhérents »1.
 
@@ -1295,7 +1242,6 @@ Source : Drees, Rapport 2023 sur la situation financière des organismes complé
 [^1]: 1 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Les mutuelles conservent une position dominante sur le marché de l’AMC, avec près de la moitié des 40,5 milliards d’euros de cotisations d’assurance maladie complémentaire collectées en 20221. Les entreprises d’assurance en représentent plus d’un tiers, les institutions de prévoyance les 17 % restants.
 
@@ -1320,7 +1266,6 @@ Si chacun de ces types de contrat représente aujourd’hui la moitié du march�
 [^2]: 2 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Part des contrats individuels et collectifs dans l’ensemble des cotisations d’AMC
 
@@ -1337,7 +1282,6 @@ La loi Évin, qui s’applique indifféremment aux organismes des trois codes, a
 [^1]: 1 Loi n° 89-1009 du 31 décembre 1989 renforçant les garanties offertes aux personnes assurées contre certains risques. 2 Article 2. 3 Article 6.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Dans cette logique, les évolutions législatives récentes concernant les Ocam (par exemple l’allègement des conditions de résiliation pour les assurés, qui seront abordées ultérieurement), se sont appliquées aux trois familles indifféremment.
 
@@ -1364,7 +1308,6 @@ On comptait ainsi, en 2022 :
 [^1]: 1 Loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006, article 88. 2 Directive 92/49/CEE du Conseil du 18 juin 1992 portant coordination des dispositions législatives, réglementaires et administratives concernant l’assurance directe autre que l’assurance sur la vie et modifiant les directives 73/239/CEE et 88/357/CEE ; directive 92/96/CEE du Conseil du 10 novembre 1992 portant coordination de dispositions législatives, réglementaires et administratives concernant l’assurance directe sur la vie et modifiant les directives 79/267/CEE et 90/619/CEE.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Évolution du nombre d’organismes de complémentaire santé
 
@@ -1385,7 +1328,6 @@ En dépit de ce mouvement, la France se caractérise encore par un nombre d’or
 [^1]: 1 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé. Cette situation semble refléter la concentration de ces marchés dans ces pays : « Aux Pays-Bas, en Irlande et au Royaume-Uni, les trois premiers acteurs détiennent plus de 80% du marché », constatait un rapport publié en juin 2009 par l’Igas, le Ministère du budget et le Centre d’analyse stratégique (P. Fréhaut, T. Klein et P. Laffon, Comparaison internationale sur les choix effectués en matière de santé).
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 ## 3. Un deuxième niveau de couverture santé pour tous les types de soins et de biens médicaux
 
@@ -1412,7 +1354,6 @@ Contrairement à l’AMO, dont 57 % de la dépense correspond à la prise en cha
 [^1]: 1 Cette part a fortement diminué au début de la crise sanitaire, avant de rebondir en 2021.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Structure de la dépense des financeurs de la CSBM en 2022
 
@@ -1435,7 +1376,6 @@ En outre, une participation forfaitaire qui se cumule avec le ticket modérateur
 [^2]: 2 Idem.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Son montant, fixé par l’Uncam, après avis de l’Unocam, a été doublé en 2024, pour atteindre deux euros1. En tout état de cause, le nombre maximum de participations forfaitaires supportées par le bénéficiaire des soins au cours d’une année civile étant fixé à 25, la participation globale pouvant être exigée d’un assuré est plafonnée à 50 euros par an2.
 
@@ -1452,7 +1392,6 @@ Par ailleurs, une franchise médicale à la charge de l’assuré s’ajoute au 
 [^1]: 1 Décret n° 2024-113 du 16 février 2024 relatif à la participation forfaitaire des assurés sociaux aux frais de santé en application du II de l’article L. 160-13 du code de la sécurité sociale, article 1er ; article R. 160-19 du code de la sécurité sociale. 2 Article D. 160-6 du code de la sécurité sociale. 3 Projet de protocole d’accord des réunions tenues les 25, 26 et 27 mai 1968 au ministère des affaires sociales sous la présidence du Premier ministre, 8° (« Sécurité sociale »). 4 Ordonnance n° 67-707 du 21 août 1967 portant modification du livre V du code de la santé publique relatif à la pharmacie, de diverses dispositions du code de la sécurité sociale relatives aux prestations et de la loi n° 66-419 du 18 juin 1966 relative à certains accidents du travail et maladies professionnelles, article 20. 5 Décret n° 80-24 du 25 janvier 1980 fixant les limites de l’intervention des organismes pratiquant une assurance complémentaire du risque maladie, article 1er. 6 Décret n° 81-962 du 21 octobre 1981 portant abrogation du décret n° 80-24 du 15 janvier 1980 pris pour l’application de l’article 20 de l’ordonnance n° 67-707 du 21 août 1967, relatif à la part des frais de soins qui doit être obligatoirement laissée à la charge des assurés sociaux, article 1er ; loi n° 82-1 du 4 janvier 1982 portant diverses mesures relatives à la sécurité sociale, article 4. 7 Article L. 160-13 du code de la sécurité sociale. 8 Articles D. 160-9 et D. 160-11 du code de la sécurité sociale. 9 Article D. 160-10 du code de la sécurité sociale.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Exemple de la prise en charge d’une consultation chez le médecin traitant
 
@@ -1477,7 +1416,6 @@ Le système français se caractérise par une logique à deux étages, au sein d
 Cette organisation contraste avec le choix fait par d’autres pays, illustré dans le tableau ci-dessous, de concentrer l’intervention de l’AMO sur un panier de soins de base qui exclut généralement l’optique et, dans une moindre mesure, les soins dentaires.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 <!-- tableau id=p064-t125 pages=64 -->
 - **Titre** : Paniers de soins pris en charge par l’AMO dans les principaux pays européens
@@ -1513,7 +1451,6 @@ L’Allemagne a fait le choix d’un panier de soins de base plus étroit qu’e
 [^1]: 1 Source : Drees, Les dépenses de santé en 2022, 2023.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 c) Un système complexe
 
@@ -1538,7 +1475,6 @@ Source : L’Assurance maladie
 Le ticket modérateur peut faire l’objet de modulations, à la hausse comme à la baisse, dans une logique de responsabilisation ou de renforcement de l’accès aux soins.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Ainsi, lorsqu’un assuré consulte un médecin hors du parcours de soins coordonnés, le ticket modérateur peut être majoré par l’Uncam de 40 % de la base de remboursement de la sécurité sociale, le portant ainsi à 70 % de ce tarif1. De plus, il n’est pas possible à l’AMC de prendre en charge cette majoration dans le cadre d’un contrat responsable (voir infra).
 
@@ -1563,7 +1499,6 @@ Le ticket modérateur est réduit à 24 euros :
 [^1]: 1 Articles L. 162-5-3 et R. 160-6 du code de la sécurité sociale. 2 Articles L. 160-14 et R. 160-16 du code de la sécurité sociale. 3 Arrêté du 20 juin 2019 relatif aux montants du forfait journalier hospitalier prévu à l’article L. 174-4 du code de la sécurité sociale, articles 1er et 2. 4 Article L. 174-4 du code de la sécurité sociale. 5 Arrêté du 17 décembre 2021 relatif aux montants du forfait patient urgences prévu à l’article L. 160-13 du code de la sécurité sociale, articles 1er et 2. 6 Article L. 160-13 du code de la sécurité sociale.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 En revanche, le ticket modérateur est supprimé pour l’ensemble des frais intervenant au cours d’une hospitalisation à compter du 31ème jour d’hospitalisation consécutif ainsi que pour certains types d’actes, à savoir :
 
@@ -1588,7 +1523,6 @@ Il s’agit là soit de mécanismes incitatifs permettant de s’assurer de l’
 [^1]: 1 Article L. 160-9 du code de la sécurité sociale ; frais de santé liés à la grossesse lors des six premiers mois, puis pour l’ensemble des frais de santé jusqu’à douze jours après l’accouchement.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Lors de son audition par la mission d’information, le directeur général de la Cnam a montré que « la couverture complémentaire est l’une des composantes de la couverture des assurés, mais [que] dans cette répartition, c’est bien l’AMO qui porte le risque le plus lourd, au travers du système des affections de longue durée, des médicaments pris en charge à 100 %, etc. Cette répartition est fondée sur une logique très pertinente dans la mesure où le montant des cotisations à l’AMO ne dépend pas de votre âge, ni de votre risque ».
 
@@ -1603,7 +1537,6 @@ Ainsi, la Ligue contre le cancer, entendue par le rapporteur, alerte sur un « r
 Dans le cadre du tiers payant, l’assuré peut être dispensé, à l’initiative du professionnel de santé ou, dans certains cas, de droit, de l’avance de la part des dépenses de santé prise en charge par l’AMO. L’assuré peut également être dispensé d’avancer le ticket modérateur si le professionnel dispensant les soins est conventionné avec l’Ocam assurant sa couverture – ou avec l’association Inter-AMC, qui propose à cet effet un contrat de tiers payant unique couvrant la totalité des organismes qui en sont membres.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Vers le tiers payant généralisé ?
 
@@ -1628,7 +1561,6 @@ Par ailleurs, les professionnels de santé exerçant en ville devaient être ten
 [^5]: 5 Igas, Évaluation de la généralisation du tiers payant, octobre 2017. 6 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 63.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 En tout état de cause, le tiers payant est obligatoire dans certaines situations, notamment lorsque :
 
@@ -1674,7 +1606,6 @@ La pratique du tiers payant par les professionnels de santé
 [^7]: 7 Source : direction de la sécurité sociale, La complémentaire santé solidaire, rapport 2023.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Il ressort des auditions de la mission d’information que certains professionnels de santé demeurent réticents à l’idée d’un tiers payant généralisé, à la fois dans un souci d’indépendance vis-à-vis de l’AMO et du fait de la grande diversité des Ocam ainsi que de la forte variabilité de leurs pratiques en matière de remboursement.
 
@@ -1695,7 +1626,6 @@ En 2022, d’après 3AS, l’ensemble des traitements du tiers payant, tous acte
 À date, 99 % des pharmacies et 96 % des laboratoires sont liés par une convention avec un membre de 3AS, contre seulement 21 % des dentistes et 3 % des pédicures-podologues. Selon l’association, « la disparité entre professions tient pour l’essentiel à des raisons externes au processus du tiers payant : posture syndicale, mauvaise connaissance des solutions Inter-AMC… ».
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Part des professionnels de santé conventionnés avec un membre de 3AS
 
@@ -1714,7 +1644,6 @@ En janvier 2022, à la demande du Gouvernement, le HCAAM a publié un rapport d�
 [^1]: 1 HCAAM, Quatre scénarios polaires d’évolution de l’articulation entre Sécurité sociale et Assurance maladie complémentaire, janvier 2022.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Le scénario 1 apporte plusieurs correctifs dans le cadre de l’architecture actuelle. Il s’agit notamment, sans revenir sur les réformes conduites depuis 2013 (plus particulièrement les contrats collectifs obligatoires pour les salariés du privé) et sans viser une généralisation complète de la couverture complémentaire :
 
@@ -1735,7 +1664,6 @@ Afin d’améliorer la situation des personnes âgées, ce scénario se traduit 
 Le scénario 2 correspond à la mise en place d’une assurance complémentaire obligatoire, universelle et mutualisée qui consacrerait le couple AMO/AMC comme socle de la protection sociale en matière de santé. Il s’agit en pratique d’offrir à chacun un socle commun de garanties dans un cadre mutualisé ou « deuxième étage », permettant d’augmenter le niveau de solidarité grâce à un tarif unique par classe d’âge. Ce socle commun, défini a minima en référence à celui de l’ANI (ticket modérateur, frais d’hospitalisation, biologie médicale, médicaments, dispositifs médicaux, biens et soins relevant du 100 % santé), pourrait se prolonger par des garanties supplémentaires ou « troisième étage », auxquelles la souscription serait libre. On observe que ce scénario maintient la complexité du double remboursement des actes qui caractérise le système actuel.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Le scénario 3 (« augmentation des taux de remboursement de la sécurité sociale ») a retenu l’attention publique sous la dénomination de « Grande sécu ». Ses objectifs sont les suivants :
 
@@ -1754,7 +1682,6 @@ Par ailleurs, la « Grande sécu » impliquerait la mise en place d’un plan d�
 [^1]: 1 Compte rendu de l’audition du président du HCAAM, 3 avril 2024.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Le scénario 4, quant à lui, repose sur un décroisement entre les domaines d’intervention de l’AMO et de l’AMC. Sur un modèle semblable à celui de l’Allemagne, l’AMC prendrait exclusivement en charge les frais d’optique, de soins et de prothèses dentaires, d’audioprothèses et de médicaments à faible service médical rendu (SMR), voire d’automédication et de pratiques thérapeutiques telles que l’ostéopathie, tandis que les autres types de dépenses de santé seraient pris en charge par l’AMO à hauteur de 100 % de la base de remboursement de la sécurité sociale, avec suppression de l’ensemble des copaiements actuels. Les améliorations attendues de cette organisation tiendraient :
 
@@ -1775,7 +1702,6 @@ D’autre part, une telle réforme déplacerait les curseurs au moment de sa mis
 [^1]: 1 Il représentait 43,2 % du PIB en 2023.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Enfin, aucun des scénarios du HCAAM, pas plus la « Grande sécu » que les trois autres, ne règle la question des dépassements d’honoraires qui restent du ressort de l’assurance privée – complémentaire ou supplémentaire – c’est-à-dire à la charge des ménages. « Cette question se posera, quel que soit le scénario », a estimé le président du HCAAM lors de son audition, notant qu’une réflexion était en cours au sein du Haut Conseil sur ce sujet crucial pour l’accès aux soins.
 
@@ -1800,7 +1726,6 @@ Ses bénéficiaires4 sont les salariés assurés au régime général, ainsi que
 [^2]: 2 HCAAM, Quatre scénarios polaire d’évolution de l’articulation entre Sécurité sociale et l’Assurance maladie complémentaires, janvier 2022. 3 Compte rendu de l’audition du président du régime local d’assurance-maladie d’Alsace-Moselle, 10 avril 2024. 4 Source : réponses écrites du régime local au questionnaire du rapporteur. 5 Auxquels s’ajoutent les salariés d’un établissement implanté dans les trois départements concernés, qui exercent une activité itinérante dans d’autres départements (chauffeurs-livreurs, dépanneurs, commerciaux, chargés d’affaires, personnel naviguant des compagnies aériennes…).
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Les fonctionnaires des trois fonctions publiques, les travailleurs indépendants et les assurés des régimes spéciaux ne sont donc pas couverts.
 
@@ -1819,7 +1744,6 @@ Le régime local laisse donc un champ d’intervention plus restreint à l’AMC
 [^1]: 1 Source : réponses écrites du régime local au questionnaire du rapporteur.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 (2) Un équilibre financier maîtrisé, notamment grâce à des frais de gestion
 
@@ -1850,7 +1774,6 @@ En 2021, les confortables réserves du régime, qui atteignent neuf mois de pres
 L’ANI et la généralisation de contrats collectifs obligatoires pour les salariés du privé ont soulevé la question de leur articulation avec le régime local, dans la mesure où le champ de prestations couvert par l’ANI est plus large que celui du régime local, notamment en optique et en prothèses dentaires, et où les contrats collectifs, contrairement au régime local, sont cofinancés par les employeurs. De manière générale, relever du régime local est un motif de dispense de l’obligation de souscrire au contrat de complémentaire santé collectif de son employeur. Au terme d’une mission confiée en 2015 à des parlementaires1 par le Premier ministre, l’extension au régime local du panier de l’ANI a été écartée par les pouvoirs publics (et non par le régime local qui y était favorable), les organismes complémentaires intervenant pour compléter les prestations du régime local à hauteur des dépenses prises en charge dans le panier minimal de l’ANI.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Lors de la création du 100 % santé, la prise en charge par le régime local, demandée par celui-ci, des dépenses couvertes en matière d’optique, de soins dentaires et d’audiologie a également été écartée par les pouvoirs publics.
 
@@ -1877,7 +1800,6 @@ Toutefois, le nombre de ressortissants du régime local qui recourent à une com
 [^3]: 3 Selon les réponses écrites du régime local au questionnaire du rapporteur, « les flux de prise en charge des frais de santé sont générés par la carte vitale. Seul le taux de prise en charge diffère ». 4 Compte rendu de l’audition du président du régime local d’assurance-maladie d’Alsace-Moselle, 10 avril 2024.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Cette lacune statistique empêche d’évaluer la place des complémentaires santé pour les ressortissants du régime local et de documenter l’intérêt que représente ce « troisième étage » pour le public concerné : il importe de faire un point précis sur cette question.
 
@@ -1898,7 +1820,6 @@ Recommandation. – Réaliser une étude approfondie du coût des complémentair
 [^1]: 1 Source : réponses écrites du HCAAM au questionnaire du rapporteur. 2 Source : réponses écrites du HCAAM au questionnaire du rapporteur.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 B. UNE ASSURANCE MALADIE COMPLÉMENTAIRE INDISPENSABLE
 
@@ -1927,7 +1848,6 @@ Parallèlement à cette réforme, le choix des organismes assureurs par les empl
 [^4]: 4 Drees, La complémentaire santé – acteurs, bénéficiaires, garanties, édition 2024. 5 Loi n° 2013-504 du 14 juin 2013 relative à la sécurisation de l’emploi, article 1er.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Des clauses de désignation aux clauses de recommandation
 
@@ -1948,7 +1868,6 @@ Parmi les actions de solidarité susceptibles d’être financées par ce fonds 
 [^1]: 1 Article L. 912-1 du code de la sécurité sociale. 2 Décision n° 2013-672 DC du 13 juin 2013, loi relative à la sécurisation de l’emploi. 3 Loi n° 2013-1203 du 23 décembre 2013 de financement de la sécurité sociale pour 2014, article 14. 4 Décret n° 2017-162 du 9 février 2017 relatif au financement et à la gestion de façon mutualisée des prestations mentionnées au IV de l’article L. 912-1 du code de la sécurité sociale.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 En outre, il était prévu qu’à compter du 1er juillet 2014 et jusqu’au 1er janvier 2016, dans les entreprises non couvertes par un accord de branche, l’employeur engage une négociation sur ce thème.
 
@@ -1985,7 +1904,6 @@ Peuvent, à leur initiative, demander à ne pas adhérer au contrat collectif d�
 [^1]: 1 Articles L. 911-7 et D. 911-1 du code de la sécurité sociale.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 - les salariés qui bénéficient par ailleurs, y compris en tant qu’ayants droit, d’une couverture collective (autre contrat collectif d’entreprise, régime local d’Alsace-Moselle, contrat d’assurance de groupe, dispositif de protection sociale complémentaire des agents de l’État ou des collectivités territoriales ou régime complémentaire d’assurance maladie des industries électriques et gazières)1 .
 
@@ -2006,7 +1924,6 @@ Il en va de même pour les ayants droit de l’assuré décédé, pendant une p�
 [^4]: 4 Drees, La complémentaire santé – acteurs, bénéficiaires, garanties, édition 2024. 5 Loi n° 89-1009 du 31 décembre 1989 renforçant les garanties offertes aux personnes assurées contre certains risques, article 4.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Les tarifs applicables aux bénéficiaires de ce dispositif de portabilité sont plafonnés à compter de la date d’effet du contrat ou de l’adhésion. Ils ne peuvent être supérieurs aux tarifs globaux applicables aux salariés actifs la première année et ne peuvent leur être supérieurs de plus de 25 % la deuxième année et de plus de 50 % la troisième année1. La tarification devient libre à compter de la quatrième année.
 
@@ -2029,7 +1946,6 @@ Ainsi, selon la Drees :
 [^1]: 1 Décret n° 90-769 du 30 août 1990 pris pour l’application des articles 4, 9 et 15 de la loi n° 89-1009 du 31 décembre 1989 renforçant les garanties offertes aux personnes assurées contre certains risques, article 1er.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 - 58 % des bénéficiaires d’une couverture collective disposent d’un contrat classé comme « très couvrant », contre seulement 11 % des bénéficiaires d’un contrat individuel1.
 
@@ -2048,7 +1964,6 @@ Par ailleurs, un certain nombre d’avantages sociaux et fiscaux sont attachés 
 [^1]: 1 Drees, La dépense de santé en 2022, 2023 et La complémentaire santé – acteurs, bénéficiaires, garanties, édition 2024. 2 46 368 euros en 2024. 3 Articles L. 242-1 et D. 242-1 du code de la sécurité sociale. 4 Article L. 137-15 du code de la sécurité sociale.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 - les employeurs de 11 salariés au moins sont assujettis au forfait social sur ces contributions, mais au taux de 8 %, au lieu de 20 %1 ;
 
@@ -2069,7 +1984,6 @@ Pour les retraités qui choisissent de ne pas bénéficier de la portabilité d�
 [^1]: 1 Article L. 137-16 du code de la sécurité sociale. 2 Dans la limite d’un montant égal à la somme de 5 % du Pass et de 2 % de la rémunération annuelle brute, sans que le total ainsi obtenu puisse excéder 2 % de 8 fois le montant du Pass (article 83 du code général des impôts).
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Comme le relevait le Conseil de l’âge en 2020, « la très grande majorité des couvertures individuelles (97 %) sont tarifées en fonction de l’âge avec un tarif à 75 ans et 85 ans en moyenne 2,9 fois et 3,1 fois supérieur au tarif appliqué aux personnes âgées de 20 ans. Une partie des contrats, majoritaire parmi ceux proposés par les sociétés d’assurance ou les institutions de prévoyance, tiennent compte du lieu de résidence pour fixer leur tarif et/ou imposer une limite d’âge à la souscription. Les contrats individuels sont majoritairement des contrats offrant le niveau de garanties le moins élevé (appartenant à la première classe si les contrats sont regroupés en trois classes au regard du score de niveau de garantie) »1.
 
@@ -2086,7 +2000,6 @@ Les travailleurs non salariés, quant à eux, étaient couverts à 81 % par un c
 [^1]: 1 Haut Conseil de la famille, de l’enfance et de l’âge, Conseil de l’âge, « L’incidence des réformes du « 100 % santé » et de la complémentaire santé solidaire pour les personnes âgées », note, 17 avril 2020.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Les contrats de couverture santé « Madelin »
 
@@ -2121,7 +2034,6 @@ En 2019, le taux de couverture atteignait des taux élevés pour certaines caté
 [^4]: 4 Drees, La complémentaire santé : acteurs, bénéficiaires, garanties, 2024. 5 En 2014 et en 2017, la Drees estimait la proportion de retraités couverts par une complémentaire santé à 97 %.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Bien qu’élevé, le taux de couverture n’en demeure pas moins encore inégal et l’on peut craindre un phénomène de renoncement à une couverture maladie complémentaire en lien avec le statut professionnel : le taux de non-couverture était, en 2017, plus marqué chez les inactifs non retraités (7,8 %, stable par rapport à 2017) et chez les chômeurs (15,4 % – en recul de deux points et demi depuis 2017).
 
@@ -2144,7 +2056,6 @@ souscrit par l’employeur à l’échéance de 2025
 La couverture maladie complémentaire des agents de la fonction publique est en cours de refonte depuis 2021, l’objectif étant de passer d’un système reposant sur le subventionnement de mutuelles « historiques » à adhésion facultative à un système prévoyant l’obligation pour les agents de souscrire une couverture collective.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Le système antérieur de protection sociale complémentaire
 
@@ -2167,7 +2078,6 @@ En 2021, le Gouvernement a amorcé la réforme de la protection sociale complém
 [^2]: 2 IGF/IGA/Igas, Protection sociale complémentaire des agents publics, juin 2019. 3 Ordonnance n° 2021-175 du 17 février 2021 relative à la protection sociale complémentaire dans la fonction publique, article 4 ; décret n° 2021-1164 du 8 septembre 2021 relatif au remboursement d’une partie des cotisations de protection sociale complémentaire destinées à couvrir les frais de santé des agents civils et militaires de l’État, article 4. 4 Cette échéance était initialement fixée au 1er janvier 2024 et a été reportée d’un an par le législateur pour tenir compte des délais nécessaires à l’aboutissement des négociations avec les partenaires sociaux dans les ministères et garantir la mise en œuvre opérationnelle du régime (loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, article 196). 5 Ordonnance n° 2021-175 du 17 février 2021 relative à la protection sociale complémentaire dans la fonction publique, articles 1er et 4 ; article L. 827-1 du code général de la fonction publique.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Cette participation sera réservée aux contrats sélectionnés par les employeurs publics au terme d’une procédure de mise en concurrence. Ces contrats devront être conformes aux caractéristiques des contrats responsables et garantir la mise en œuvre de dispositifs de solidarité entre les bénéficiaires, notamment en faveur des familles et des retraités1.
 
@@ -2180,7 +2090,6 @@ Les contrats collectifs devront couvrir des garanties correspondant au moins aux
 [^1]: 1 Article L. 827-3 du code général de la fonction publique. 2 Article L. 827-2 du code général de la fonction publique. 3 Accord interministériel relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, 26 janvier 2022. 4 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, articles 1er et 6. 5 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, articles 2 et 6. 6 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 4. 7 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 22. 8 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 10.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 Le calcul des cotisations des bénéficiaires actifs et retraités des contrats collectifs obligatoires dans la fonction publique de l’État
 
@@ -2201,7 +2110,6 @@ Les cotisations des bénéficiaires retraités seront, quant à elles, fixées �
 [^1]: 1 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 14. 2 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 13. 3 Arrêté du 30 mai 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 2. 4 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 15. 5 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 17. 6 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 22 ; arrêté du 30 mai 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 6.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Plafonnement des tarifs de la couverture maladie complémentaire en cas de recours à la portabilité des garanties collectives par un bénéficiaire
 
@@ -2224,7 +2132,6 @@ Depuis lors, ils peuvent y participer dans le cadre de deux dispositifs :
 [^1]: 1 Décret n° 2011-1474 du 8 novembre 2011 relatif à la participation des collectivités territoriales et de leurs établissements publics au financement de la protection sociale complémentaire de leurs agents. 2 Article L. 827-4 du code général de la fonction publique.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 - et la convention de participation, qui peut être conclue avec un Ocam à l’issue d’une procédure de mise en concurrence transparente et non discriminatoire permettant de vérifier que les dispositifs de solidarité entre les bénéficiaires sont mis en œuvre (cette formule permet aux collectivités territoriales et à leurs établissements publics de ne verser d’aide qu’au bénéfice des agents actifs et retraités ayant souscrit un contrat collectif faisant l’objet d’une telle convention)1.
 
@@ -2241,7 +2148,6 @@ Source : Direction générale des collectivités locales
 [^1]: 1 Article L. 827-6 du code général de la fonction publique. 2 Décret n° 2011-1474 du 8 novembre 2011 relatif à la participation des collectivités territoriales et de leurs établissements publics au financement de la protection sociale complémentaire de leurs agents, article 24. 3 Décret n° 2011-1474 du 8 novembre 2011 relatif à la participation des collectivités territoriales et de leurs établissements publics au financement de la protection sociale complémentaire de leurs agents, article 27. 4 Décret n° 2011-1474 du 8 novembre 2011 relatif à la participation des collectivités territoriales et de leurs établissements publics au financement de la protection sociale complémentaire de leurs agents, article 23.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 À compter du 1er janvier 20261, les employeurs territoriaux seront tenus de participer au financement de la couverture maladie complémentaire de leurs agents, dont les garanties devront couvrir au moins le panier minimal applicable aux contrats collectifs d’entreprise, à hauteur de la moitié au moins d’un montant de référence fixé à 30 euros par mois2, soit 15 euros par mois.
 
@@ -2258,7 +2164,6 @@ De plus, le montant des frais d’hospitalisation non remboursés par l’AMO au
 [^1]: 1 Ordonnance n° 2021-175 du 17 février 2021 relative à la protection sociale complémentaire dans la fonction publique, article 4. 2 Articles L. 827-9 et L. 827-10 du code général de la fonction publique ; décret n° 2022-581 du 20 avril 2022 relatif aux garanties de protection sociale complémentaire et à la participation obligatoire des collectivités territoriales et de leurs établissements publics à leur financement, article 6. 3 Source : compte rendu du 2 mai 2024. 4 Article L. 872-2 du code général de la fonction publique. 5 Article L. 722-1 du code général de la fonction publique. 6 Article L. 722-2 du code général de la fonction publique.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Il convient de noter qu’un dispositif similaire existe au profit des praticiens hospitaliers1. Au total, les soins gratuits auraient représenté, en 2019, un coût annuel moyen de l’ordre de 15 euros par agent éligible2.
 
@@ -2281,7 +2186,6 @@ Afin d’éviter d’installer une concurrence entre établissements de santé d
 [^2]: 2 Igas/IGF, La protection sociale complémentaire des agents publics, rapport spécifique à la fonction publique hospitalière, juillet 2019. 3 Article L. 827-1 du code général de la fonction publique. 4 Article L. 827-2 du code général de la fonction publique. 5 Source : compte rendu du 2 mai 2024.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Quoi qu’il en soit, la DGOS, qui estime le coût d’une participation au financement d’une couverture obligatoire unique au niveau national à 460 millions d’euros, indique qu’« au vu du retard pris dans les négociations, [la date du 1er janvier 2026] semble de moins en moins tenable »1.
 
@@ -2300,7 +2204,6 @@ Par ailleurs, une aide au paiement d’une complémentaire santé (ACS) avait é
 [^1]: 1 Source : réponses écrites de la DGOS au questionnaire du rapporteur. 2 Loi n° 99-641 du 27 juillet 1999 portant création d’une couverture maladie universelle, article 20 ; ancien article L. 861-1 du code de la sécurité sociale. 3 Ancien article L. 861-3 du code de la sécurité sociale. 4 Loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, article 56. 5 Article L. 862-4 du code de la sécurité sociale. 6 Ancien article L. 863-1 du code de la sécurité sociale. 7 Loi n° 2006-1640 du 21 décembre 2006 de financement de la sécurité sociale pour 2007, article 50. 8 Loi n° 2010-1594 du 20 décembre 2010 de financement de la sécurité sociale pour 2011, article 27. 9 Loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012, article 55.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Concrètement, la présentation d’une attestation ACS1 permettait de réduire le montant de la cotisation ou de la prime annuelle due au titre de la souscription de l’un des trois contrats ACS proposés par les organismes complémentaires2, dont le tarif dépendait du niveau de couverture et de l’âge de l’assuré. Le montant de cette réduction variait selon le nombre et l’âge des membres du foyer couverts par le contrat. Annuellement, il était égal à :
 
@@ -2325,7 +2228,6 @@ Source : Drees, Minima sociaux et prestations sociales, Ménages aux revenus mod
 [^1]: 1 Ancien article L. 863-3 du code de la sécurité sociale. 2 Ancien article L. 863-2 du code de la sécurité sociale. 3 Ancien article L. 863-1 du code de la sécurité sociale. 4 Ancien article L. 322-4 du code de la sécurité sociale.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Dans une logique de simplification et d’amélioration du taux de recours aux droits – la Drees estime que ce dernier était compris entre 56 % et 68 % en 2018 dans le cas de la CMU-C et entre 43 % et 62 % dans celui de l’ACS, ces deux dispositifs ont été fusionnés au sein de la complémentaire santé solidaire (C2S) en 20191.
 
@@ -2356,7 +2258,6 @@ Ces plafonds sont majorés de 50 % au titre du deuxième membre du foyer, de 30 
 [^1]: 1 Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019, article 52. 2 Arrêté du 26 mars 2024 fixant le montant du plafond de ressources de la protection complémentaire en matière de santé, article 1er. 3 Arrêté du 21 juin 2019 fixant les montants de la participation financière à la protection complémentaire en matière de santé et la majoration application aux organismes complémentaires au titre des frais de gestion, article 1er. 4 Article L. 861-1 du code de la sécurité sociale. 5 Article R. 861-3 du code de la sécurité sociale. 6 Article D. 861-1 du code de la sécurité sociale.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Les tarifs de la C2S avec participation sont compris, selon l’âge du bénéficiaire, entre 8 et 30 euros par mois – les contributions financières étant minorées pour les ressortissants du régime local d’Alsace-Moselle, afin de tenir compte des spécificités des taux de remboursement de celui-ci.
 
@@ -2385,7 +2286,6 @@ Cette couverture peut être obtenue, au choix du bénéficiaire, soit auprès de
 [^2]: 2 Source : direction de la sécurité sociale, La complémentaire santé solidaire, rapport annuel 2023. 3 Articles L. 162-16-7, L. 861-3 et D. 861-2 du code de la sécurité sociale. 4 Article L. 162-5-13 du code de la sécurité sociale. 5 Article L. 160-15 du code de la sécurité sociale. 6 Article L. 861-3 du code de la sécurité sociale ; arrêté du 20 octobre 2019 relatif aux conditions de prise en charge au titre de la protection complémentaire en matière de santé pour les soins dentaires prothétiques et pour les équipements d’optique médicale ; arrêté du 23 février 2014 relatif aux conditions de prise en charge au titre de la protection complémentaire en matière de santé pour les soins dentaires prothétiques ou d’orthopédie dento-faciale. 7 Article L. 861-4 du code de la sécurité sociale.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Un fonds établi au sein de la Cnam1, auquel est affectée une part du produit de la TSA2, assure ensuite le remboursement des sommes correspondant à la prise en charge par ces organismes des dépenses couvertes3. En 2022, le fonds s’est vu attribuer 2,92 milliards d’euros à ce titre pour 3,23 milliards d’euros de charges – la différence s’expliquant par les participations des assurés, les régularisations comptables et les récupérations d’indus4.
 
@@ -2404,7 +2304,6 @@ Ainsi, les moins de 20 ans représentent plus de 40 % des bénéficiaires de la 
 [^5]: 5 Direction de la sécurité sociale, La complémentaire santé solidaire, rapport annuel 2023.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 En revanche, la répartition par tranche d’âge des bénéficiaires de la C2S payante (C2SP) se rapproche de la population générale pour les moins de 20 ans et pour les 40-60 ans. Les plus de 60 ans restent surreprésentés (37 % des bénéficiaires, 27 % en population générale).
 
@@ -2441,7 +2340,6 @@ En 2021, le taux de non-recours à la C2S était estimé par la Drees à 44 % :
 [^2]: 2 Source : direction de la sécurité sociale, La complémentaire santé solidaire, rapport annuel 2023.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Le dernier rapport annuel de la direction de la sécurité sociale sur la C2S1 fait par ailleurs observer que :
 
@@ -2468,7 +2366,6 @@ Les causes de non-recours rejoignent, de manière générale, le constat de la c
 [^3]: 3 Conseil d’État, Les conditions de ressources dans les politiques sociales : plus de simplicité, plus de cohérence, étude réalisée à la demande du Premier ministre, juillet 2021.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Ainsi, au sein d’une famille de prestations constituée par le RSA, la C2S et la prime d’activité1, les catégories de revenus pris en compte font l’objet d’un traitement différencié selon les allocations :
 
@@ -2493,7 +2390,6 @@ S’agissant par ailleurs de la C2S gratuite, celle-ci est, depuis le 1er janvie
 [^3]: 3 Source : direction de la sécurité sociale, La complémentaire santé solidaire, rapport 2023. 4 Loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022, article 88. 5 Article L. 861-2 du code de la sécurité sociale. 6 Loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023, article 105.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Lorsque le foyer est déjà bénéficiaire du RSA, l’allocataire peut demander la C2S à tout moment sans avoir à déclarer ses ressources. Le renouvellement est automatique tant que le foyer perçoit le RSA1.
 
@@ -2520,7 +2416,6 @@ Dans le même esprit, l’ouverture d’un service en ligne d’adhésion à la 
 [^5]: 5 Source : direction de la sécurité sociale, La complémentaire santé solidaire, rapport 2023. 6 Loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024, article 45. 7 Arrêté du 31 janvier 2023 modifiant l’arrêté du 25 février 2016 fixant les libellés, l’ordre et le regroupement des informations figurant sur le bulletin de paie mentionnées à l’article R. 3243-2 du code du travail, article 1er.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Selon la direction de la sécurité sociale, l’augmentation du nombre de bénéficiaires de la C2S gratuite en 2022 s’explique par1 :
 
@@ -2547,7 +2442,6 @@ Par ailleurs, la méconnaissance par les nouveaux retraités du dispositif de la
 [^4]: 4 Conseil national des politiques de lutte contre la pauvreté et l’exclusion sociale, Avis 2023 sur la complémentaire santé solidaire, janvier 2024.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Recommandation. – Lorsque le montant attendu de leur pension le justifie, mettre en place une information systématique des futurs retraités sur la C2S, en amont de la liquidation effective de leurs droits.
 
@@ -2582,7 +2476,6 @@ Une enquête conduite par la direction de la sécurité sociale montre une augme
 [^4]: 4 Source : direction de la sécurité sociale, La complémentaire santé solidaire, rapport 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 <!-- tableau id=p109-t119 pages=109 -->
 - **Titre** : Tarif des contrats de sortie de la C2S
@@ -2613,7 +2506,6 @@ En 2022, le reste à charge (RAC) en santé des ménages représentait 7,2 % de 
 [^2]: 2 Agrégat historique des comptes de la santé, qui représente la valeur totale de la consommation des biens et services concourant directement au traitement d’une perturbation de l’état de santé. Il regroupe : la consommation de soins des hôpitaux publics et privés (y compris les médicaments et les dispositifs médicaux) ; la consommation de soins de ville (soins dispensés par les médecins et les auxiliaires médicaux, soins dentaires, analyses médicales et cures thermales, rémunérations forfaitaires des professionnels de santé) ; la consommation de transports sanitaires ; la consommation de médicaments en ambulatoire hors remises conventionnelles (vendus en officines ou en rétrocession hospitalière) ; la consommation de biens médicaux en ambulatoire (optique, véhicules pour personnes en situation de handicap, matériels, pansements, etc.). En revanche, il ne comprend pas les dépenses de prévention, les soins de longue durée ni les dépenses de gouvernance.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Évolution de la part de reste à charge des ménages dans la CSBM
 
@@ -2644,7 +2536,6 @@ b) Le reste à charge moyen le moins élevé de l’OCDE
 La France est le pays de l’OCDE où le reste à charge des ménages en santé, après intervention des assurances maladie de base et complémentaire, est le moins élevé.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 Exprimé en pourcentage de la dépense courante de santé au sens international, le reste à charge des ménages s’établit à 8,7 % de la dépense courante de santé au sens international (DCSi)1 en France en 2021, soit le taux le plus faible au sein des pays de l’OCDE avec le Luxembourg (8,9 %)2.
 
@@ -2665,7 +2556,6 @@ La part des dépenses de santé financée par les ménages diffère sensiblement
 [^1]: 1 La DCSi retrace la consommation finale individuelle ou collective de biens et services de santé directement consommée par les ménages ou indirectement via la puissance publique, le secteur associatif (institutions à but non lucratif), les entreprises, etc. La DCSi recouvre ainsi un spectre plus large que la CSBM (consommation de soins et de biens médicaux), agrégat historique des comptes de la santé, qui regroupe les seules dépenses relatives aux traitements directs d’une perturbation de l’état de santé, alors que la DCSi comprend également les dépenses de prévention, les soins de longue durée et les dépenses de gouvernance. 2 Source : Drees, « Comparaisons internationales de la dépense courante de santé en 2021 et 2022 », Les dépenses de santé en 2022. Résultats des comptes de la santé, édition 2023. 3 Estonie, Hongrie, Lettonie, Lituanie, Pologne, République slovaque, République tchèque et Slovénie.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 La part prise en charge par les ménages est plus limitée pour les soins des sages-femmes (2,7 %), des infirmiers (3,3 %) ainsi que pour les prestations des laboratoires de biologie médicale (4,3 %), que l’AMO couvre plus largement. S’agissant des biens médicaux, le RAC pour les médicaments en ambulatoire s’établit à 13,8 %, plus élevé que le RAC moyen.
 
@@ -2678,7 +2568,6 @@ Part des Ocam dans les postes de dépenses (2022)
 Source : Drees
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Part des ménages dans les postes de dépenses (2022)
 
@@ -2699,7 +2588,6 @@ Ces conventions ne peuvent comprendre aucune stipulation portant atteinte au dro
 [^1]: 1 Article L. 863-8 du code de la sécurité sociale.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 L’adhésion des professionnels, établissements ou services à ces conventions doit s’effectuer sur la base de critères objectifs, transparents et non discriminatoires et ne peut comporter de clause d’exclusivité.
 
@@ -2730,7 +2618,6 @@ Néanmoins, le reste à charge des plus de 85 ans s’établit à un niveau troi
 [^1]: 1 Drees, La complémentaire santé – acteurs, bénéficiaires, garantie, édition 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Augmentation avec l’âge de la dépense et du reste à charge moyens
 
@@ -2749,7 +2636,6 @@ Source : Drees, La complémentaire santé, édition 2024
 En tout état de cause, le coût de la santé pour l’assuré dépasse le seul cadre du reste à charge, puisqu’il faut y adjoindre les cotisations versées au titre des contrats de complémentaire santé pour évaluer rigoureusement l’effort financier réellement consenti par les Français pour se soigner.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Or, il apparaît que le taux d’effort des Français pour leurs dépenses de santé, c’est-à-dire la part du revenu d’un ménage affectée au paiement des cotisations d’AMC et du reste à charge après intervention de l’AMO et de l’AMC, décroît avec le revenu et représente des montants importants chez les plus modestes. Il représentait ainsi environ 7 % du revenu des ménages du premier décile en 2017, contre un peu plus de 2 % de celui des ménages du dernier décile.
 
@@ -2770,7 +2656,6 @@ Source : Drees, La complémentaire santé – acteurs, bénéficiaires, garantie
 [^1]: 1 Drees, Études et Résultats n° 1220, « L’assurance maladie publique contribue fortement à la réduction des inégalités de revenu », février 2022.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 Le taux d’effort passe en effet, toujours selon la Drees, de 2,7 % entre 30 et 39 ans à 8,2 % après 80 ans. Cette hausse se traduit de façon inégalitaire en fonction des revenus : le taux d’effort des retraités français pour leur santé s’élève en effet à 3,9 % pour les 20 % des retraités les plus aisés, contre près de 10 % pour les 20 % des retraités les plus modestes.
 
@@ -2795,7 +2680,6 @@ Entre 2021 et 2022, des augmentations modérées des cotisations d’AMC ont ét
 Source : Drees, Rapport 2023sur la situation financière des organismes complémentaires assurant une couverture santé
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Ces deux dernières années cependant, les tarifs des complémentaires santé ont connu une progression considérable, posant la question de ses conséquences sur le pouvoir d’achat des assurés. Si le constat d’une hausse brutale est largement partagé, il s’avère particulièrement difficile d’obtenir des éléments chiffrés fiables et faisant consensus.
 
@@ -2816,7 +2700,6 @@ Enfin, l’organisme France Assureurs ne s’est pas montré beaucoup plus préc
 [^1]: 1 Source : compte rendu de l’audition des représentants des organismes de complémentaires santé, 26 mars 2024. 2 Source : compte rendu de l’audition des représentants des organismes de complémentaire santé, 26 mars 2024. 3 Source : réponses écrites de France Assureurs au questionnaire du rapporteur.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 En tenant compte des effets du vieillissement sur les tarifs des complémentaires santé, l’association UFC-Que Choisir estime, pour sa part, l’augmentation des cotisations à 10 % en 20241.
 
@@ -2847,7 +2730,6 @@ des recettes du Fonds de santé et des dépenses de l’Office fédéral
 [^1]: 1 Source : compte rendu de l’audition des associations de consommateurs, 27 mars 2024.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 En Suisse, une augmentation de la prime mensuelle moyenne de 8,7 % (+ 28,70 francs) - 7,7 % pour les enfants – a été annoncée pour 2024 par le Conseil fédéral, en raison de la « forte augmentation des coûts de la santé » (en hausse de 6,4 % pendant le premier semestre de 2023 par rapport au premier semestre de 2022), en lien avec « le vieillissement démographique, de nouveaux médicaments et traitements ainsi qu’une augmentation des prestations de santé »1 : + 8,5 % pour les prestations ambulatoires en milieu hospitalier ; + 5,1 % pour les consultations médicales. Le Conseil fédéral observait en outre que les réserves des assureurs avaient dû compenser les « pertes sur placement dues à une situation difficile sur les marchés de capitaux » : « les assureurs disposent de réserves suffisantes, mais ils n’ont plus de marges de manœuvre pour atténuer davantage l’augmentation des primes ».
 
@@ -2868,7 +2750,6 @@ Ce constat fait ressortir la spécificité du régime local d’assurance maladi
 [^3]: 3 Cour des comptes, Les complémentaires santé : un système très protecteur mais peu efficient, 2021.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 La Fédération nationale des associations de retraités (FNAR) estime que les prix des complémentaires santé supportés par les retraités ont augmenté de 10 à 30 euros en moyenne par personne et par mois en l’espace de cinq ans, passant de 120 euros à un niveau compris entre 130 et 150 euros1, ce qui représente 13 % à 15 % du revenu d’un allocataire de l’Aspa.
 
@@ -2891,7 +2772,6 @@ Il en résulte logiquement un risque accru de désaffiliation, dont témoignent 
 [^3]: 3 Idem.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 L’UFC-Que Choisir a rappelé, à cet égard, que « les conditions tarifaires sont le premier motif de résiliation à l’initiative de l’assuré » et que « les publics les plus à risque pourraient être les personnes non couvertes par un contrat collectif, et au revenu modeste dépassant légèrement les seuils d’éligibilité à la complémentaire santé solidaire ». L’association fait cependant observer que les données ne permettent pas d’évaluer la part des résiliations qui se fait au profit d’un contrat moins cher ni la proportion d’assurés résiliant leur contrat pour se passer de complémentaire santé1. Aucune donnée chiffrée n’a pu être fournie à la mission pour étayer cette tendance. Si elle était avérée, cette évolution serait d’autant plus préoccupante que la consommation de soins augmente avec l’âge (voir infra).
 
@@ -2912,7 +2792,6 @@ Un rapport indépendant de 2016 recensait 75 contrats collectifs mis en place en
 [^1]: 1 Source : réponses écrites de l’association au questionnaire du rapporteur. 2 Source : note de la division de la législation comparée du Sénat.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 S’agissant des contrats collectifs proposés par des associations de seniors, l’Association néerlandaise des personnes âgées propose par exemple une réduction de 10 % sur l’assurance maladie facultative chez trois assureurs, avec un « bon niveau de couverture » adapté aux personnes âgées de plus de 60 ans. Elle propose également son propre comparateur, ainsi que des conseils personnalisés en matière d’assurance maladie.
 
@@ -2929,7 +2808,6 @@ Cette baisse s’explique principalement par la suppression du « rabais de grou
 [^1]: 1 Les compagnies d’assurance santé peuvent toujours conclure des accords pour des contrats collectifs mais seules les réductions sur les assurances complémentaires facultatives restent possibles. La suppression du rabais de groupe sur l’assurance maladie de base part du constat selon lequel les assureurs avaient d’abord augmenté les primes pour tous les assurés, puis accordé une réduction à certains groupes, ce qui revient à une « subvention croisée ». Ainsi, par exemple, les jeunes en bonne santé pouvaient bénéficier d’une forte réduction, tandis que les personnes souffrant de maladies chroniques payaient le prix total. Cette situation, mise en évidence dès 2016, avait déjà conduit à une réduction du rabais de groupe de 10 % à 5 % au maximum en 2020, qui vise également à rendre l’offre en matière d’assurance maladie plus claire et plus facile à comparer pour les citoyens, à travers la diminution attendue du nombre de contrats de groupe proposés (Source : note de la division de la législation comparée du Sénat).
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 (2) Les initiatives locales pour faire bénéficier les assurés individuels des
 
@@ -2948,7 +2826,6 @@ Le contrat proposé est un contrat solidaire et responsable assurant une prise e
 [^1]: 1 Selon les informations transmises à la mission d’information par l’Association des départements de France, on peut citer la Haute-Vienne, les Hautes-Pyrénées, le Loiret, la Nièvre, les Bouches-du-Rhône et la Sarthe. 2 Source : réponses écrites de Régions de France au questionnaire du rapporteur. 3 Source : réponses écrites de Régions de France au questionnaire du rapporteur.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Une mutuelle est également mise en place en Auvergne-Rhône-Alpes1 à l’attention de tous les habitants de la région, « sans conditions de revenus, sans limite d’âge et sans questionnaire médical ». Les opérateurs retenus sont six mutuelles ; le public attendu représente « plusieurs dizaines de milliers de personnes en quatre ans ». Cette formule s’appuie sur « des tarifs significativement inférieurs à couverture équivalente, une augmentation tarifaire limitée dans le temps, une prise en compte des priorités de santé publique de la région, en particulier de la prévention »2.
 
@@ -2967,7 +2844,6 @@ selon le degré d’implication de la collectivité3
 [^1]: 1 Selon la contribution écrite transmise à la mission d’information par Régions de France, cette mutuelle est disponible depuis juin 2024. 2 D’autres initiatives régionales dans le champ de la complémentaire santé ont été identifiées par Régions de France, comme le Pass mutuelle étudiant en Occitanie ou le partenariat instauré entre la région Grand Est et une mutuelle à tarifs préférentiels accessibles aux personnes non éligibles à l’AC2S mais disposant de revenus modestes. 3 Source : réponses de l’Association des maires de France (AMF) au questionnaire du rapporteur.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Dans le premier cas, les associations d’assurés créées par des professionnels de l’assurance souscrivent un contrat de mutuelle au bénéfice de leurs membres à qui elles proposent un contrat collectif à adhésion facultative. Dans les deuxième et troisième cas, les contrats de complémentaire santé sont en tout état de cause signés individuellement par les assurés avec l’organisme partenaire, sur la base de tarifs négociés pour l’ensemble de la collectivité.
 
@@ -2982,7 +2858,6 @@ Dans les faits, ce type de contrat ne semble pas constituer une réponse pleinem
 - ces dispositifs pourraient tendre à transférer des Ocam vers les collectivités territoriales une partie de la charge de travail liée aux souscriptions, dans la mesure où elles se chargeraient de la promotion de la « mutuelle communale » ;
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 - compte tenu des contraintes liées à la mise en concurrence et du coût administratif que peut représenter pour une commune la mise en place d’une telle formule, et si l’on considère la déception que peut susciter le faible nombre d’adhésions recueillies in fine1, le bilan coût-avantages ne semble pas pertinent pour toutes les collectivités ;
 
@@ -2999,7 +2874,6 @@ Ils s’adressent toutefois en principe à un public plus large que les retrait�
 [^1]: 1 Selon certaines réponses, les adhésions s’échelonnent entre cinq foyers et 1 884 personnes (plus de 3 000 à Toulouse), certains élus consultés par le Sénat faisant état d’une dizaine de contrats seulement. 2 Si les associations d’assurés sont des associations à but non lucratif, l’usage fait de ce local municipal répond à un objet commercial.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Certaines collectivités ont cependant privilégié le ciblage d’une population précise. Lorsque ces complémentaires santé sont réservées à une catégorie d’assurés, les réponses mentionnent :
 
@@ -3036,7 +2910,6 @@ Compte tenu des contraintes liées à la mise en concurrence et de la charge de 
 Globalement, malgré les témoignages de satisfaction adressés à la mission, force est de constater que la mutuelle « communale » ne saurait garantir une couverture santé efficace et peu onéreuse, si l’on en juge par certains retours d’expérience négatifs : « Il s’agissait d’un dispositif permettant par la mutualisation du risque de bénéficier de tarifs moins élevés d’environ 30 % que le marché. Néanmoins après deux ans les tarifs ont rejoint les niveaux du marché voire plus ». Ce rattrapage des tarifs tient probablement à la difficile mutualisation des risques, en lien notamment avec la forte proportion de seniors parmi les souscripteurs.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 En outre, certains répondants estiment que la commune n’est pas l’échelon le plus approprié et mentionnent des initiatives de l’intercommunalité, du département ou de la région qui rendent superflu l’engagement de la commune. Selon un témoignage, le département semble offrir une « échelle de proximité intéressante pour ces questions de mutuelle santé », la commune étant moins bien armée pour faire face aux aspects financiers du sujet et aux difficultés de la mise en concurrence.
 
@@ -3059,14 +2932,12 @@ Les associations d’élus sollicitées par la mission d’information n’ont p
 Le rapporteur note que l’Association des maires de France, sollicitée par la mission d’information, s’abstient de soutenir ou de référencer les différentes formules de « mutuelles municipales » identifiées dans sa contribution écrite. Il est toutefois possible que l’obstacle constitué par l’insuffisante mutualisation des risques entre adhérents soit moins insurmontable à l’échelle d’un département ou d’une région qu’à celle d’une petite commune.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Il semble donc nécessaire de procéder à un état des lieux des formules de complémentaire santé collective négociées par les trois niveaux de collectivités territoriales, afin de faire le point sur le bilan coût-avantages des « mutuelles communales », tant pour les assurés, susceptibles de subir une hausse imprévue de leurs cotisations, que pour les collectivités qui engagent des moyens non négligeables – sans parler de leur éventuelle responsabilité juridique. Un recueil de bonnes pratiques pourrait ainsi être mis à la disposition des élus qui souhaiteraient s’engager dans un tel projet, afin de mieux les accompagner dans leur démarche.
 
 Recommandation. – Procéder à un état des lieux et à un bilan des couvertures santé complémentaires initiées par les collectivités territoriales, afin d’établir un recueil de bonnes pratiques destiné à mieux accompagner les élus qui souhaiteraient s’engager dans une telle démarche pour permettre aux assurés d’avoir accès à une complémentaire santé à des tarifs accessibles.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 ## II. LES HAUSSES DE COTISATIONS SUR LES CONTRATS DE
 
@@ -3091,7 +2962,6 @@ Différents facteurs peuvent affecter les charges des complémentaires santé :
 [^1]: 1 Articles L. 871-1 et R. 871-2 du code de la sécurité sociale. 2 Hors remboursement de certains médicaments.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 ## 1. L’incidence de la progression régulière des dépenses de santé
 
@@ -3120,7 +2990,6 @@ La Mutualité française fait ainsi de la hausse tendancielle des dépenses de s
 [^2]: 2 Voir supra. 3 Source : réponses écrites de la Mutualité française au questionnaire du rapporteur.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Il convient toutefois de nuancer cette vision : si les charges incombant à l’AMO et à l’AMC sont bien sûr corrélées, elles ne sont pas pour autant strictement proportionnelles. Certains régimes dérogatoires de prise en charge, comme celui des affections de longue durée1 impliquent, sur certains segments de la dépense, des trajectoires financières différenciées entre AMO et AMC.
 
@@ -3141,7 +3010,6 @@ Cette hausse n’est que partiellement absorbée par la croissance démographiqu
 [^1]: 1 Voir infra et supra. 2 Assurance maladie obligatoire, complémentaires santé et ménages.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 Cela signifie donc que la hausse globale de la consommation de soins et de biens médicaux s’accompagne d’une évolution dynamique de la CSBM par habitant : celle-ci est passée de 2 218 euros par habitant en 2002 à 2 806 euros par habitant en 2012, puis 3 475 euros par habitant en 2022.
 
@@ -3166,7 +3034,6 @@ La pyramide des âges se déforme en effet vers le haut depuis plus de vingt ans
 [^2]: 2 Insee, 2020, Tableaux de l’économie française, édition 2020, population par âge.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 Pyramide des âges en France en 2020 et en 2070
 
@@ -3179,7 +3046,6 @@ Ainsi, comme cela a été relevé plus haut, alors que les 17–59 ans présenta
 [^1]: 1 Hors dépassements d’honoraires.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 Dépenses remboursables en ville et en établissement par tranche d’âge
 
@@ -3198,7 +3064,6 @@ Le vieillissement de la population se traduit en une hausse des charges par assu
 [^2]: 2 Voir supra et infra.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 (2) La hausse des prix des actes en santé, reflet de l’inflation et de la cherté
 
@@ -3223,7 +3088,6 @@ Ces considérations démographiques s’accompagnent de facteurs faisant varier 
 [^2]: 2 Voir infra.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 Il en va ainsi des revalorisations salariales dans les établissements de santé. En 2021, la masse salariale représentait 56,2 milliards d’euros pour les établissements publics de santé, auxquels s’ajoutent 7,5 milliards d’euros dans le secteur privé lucratif, et 7,4 milliards d’euros dans le secteur privé non lucratif1 – soit un total de plus de 70 milliards d’euros.
 
@@ -3248,7 +3112,6 @@ Ainsi, de nombreux avenants signés depuis 2022 ont conduit à revaloriser les a
 [^1]: 1 Chiffre calculé en utilisant des données de 2019. 2 Article R. 871-2 du code de la sécurité sociale. 3 Articles L. 182-3 et L. 162-14-3 du code de la sécurité sociale.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 Sans aucunement remettre en question la nécessité de ces hausses tarifaires pour garantir le pouvoir d’achat des professionnels de santé dans un contexte inflationniste et s’inscrire dans un dialogue conventionnel fécond, on constate que ces revalorisations ne sont pas neutres pour les complémentaires santé, et expliquent pour partie les hausses de cotisations constatées en 2024.
 
@@ -3279,7 +3142,6 @@ Impact des revalorisations conventionnelles sur les prestations à verser
 [^1]: 1 Voir infra.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Les mesures de revalorisation des tarifs hospitaliers actées en 2023 et 2024 dans un contexte inflationniste contribuent, quant à elles, à un accroissement de 100 à 150 millions d’euros de la prise en charge des complémentaires au titre de l’année 2024.
 
@@ -3300,7 +3162,6 @@ La nouvelle convention médicale1, signée par l’ensemble des syndicats repré
 [^1]: 1 Convention médicale du 4 juin 2024. 2 Notamment MG France, principal syndicat de médecins généralistes et habilité à signer seul la convention pour les généralistes. 3 À nombre de consultations constant par rapport à 2022. L’estimation précise est de 213 millions d’euros supplémentaires, soit un surcoût de 305 millions d’euros pour les dépenses de généralistes par rapport au précédent avenant.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 S’y ajoutent diverses revalorisations pour les autres spécialistes : la consultation des gynécologues médicaux est revalorisée de 31,5 euros à 40 euros, et la consultation chez le psychiatre est revalorisée à 57 euros. Certaines consultations spécifiques sont également réévaluées à la hausse, comme le dépistage du mélanome chez le dermatologue, qui passe de 47,5 euros à 60 euros. Ces mesures en faveur des spécialistes pourraient justifier une hausse supplémentaire de 100 millions d’euros de dépenses en année pleine pour les complémentaires santé.
 
@@ -3323,7 +3184,6 @@ La signature, le 11 juillet 2023, de l’avenant 7 à la convention nationale de
 [^1]: 1 90 % en 2022.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 (4) La revalorisation des actes des auxiliaires médicaux : plus de
 
@@ -3346,7 +3206,6 @@ Les conséquences sur les complémentaires santé des revalorisations prévues p
 [^1]: 1 Article R. 160-5 du code de la sécurité sociale. 2 Augmentation du tarif des lettres-clés de 3 % et revalorisation progressive des coefficients des actes cotés en AMS 7,5 et 9,5. 3 L’acte médical d’orthophonie (AMO) est la valeur sur laquelle les différents actes des orthophonistes sont indexés afin de déterminer le niveau de rémunération associé. 4 L’avenant 9 à la convention nationale des infirmiers, signé le 27 juillet 2022, a principalement revalorisé les actes des infirmiers en pratique avancée. 5 L’avenant 10 à la convention nationale des infirmiers, signé le 16 juin 2023, a principalement revalorisé la prise en charge des patients à domicile.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 (5) La revalorisation des tarifs hospitaliers
 
@@ -3371,7 +3230,6 @@ Ces décisions prennent la forme d’une modification du taux de prise en charge
 [^1]: 1 Lamine Gharbi, président de la Fédération de l’hospitalisation privée, estime ces revalorisations « particulièrement choquantes ». 2 Articles L. 871-1 et R. 871-2 du code de la sécurité sociale, à l’exception de certains produits de santé.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 Aux termes de l’article L. 160-13 du code de la sécurité sociale, le ticket modérateur est « fixé dans des limites et des conditions fixées par décret en Conseil d’État, par décision de l’Union nationale des caisses d’assurance maladie, après avis de l’Union nationale des organismes d’assurance maladie complémentaire ».
 
@@ -3392,7 +3250,6 @@ Un arrêté du 25 novembre 20193 a répercuté l’évolution du cadre réglemen
 [^2]: 2 Voir supra, notamment dans la partie II. B. 2. 3 Arrêté du 25 novembre 2019 fixant le taux de la participation de l’assuré prévue à l’article L. 160-13 du code de la sécurité sociale pour les spécialités homéopathiques et les préparations homéopathiques mentionnées au 7° de l’article R. 160-5 du même code.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 Il reste loisible aux complémentaires de prendre en charge – ou non – tout ou partie du prix de ces spécialités, dont le prix a considérablement augmenté suite au déremboursement, celui-ci ayant entraîné une liberté tarifaire élargie pour les laboratoires producteurs.
 
@@ -3407,7 +3264,6 @@ Tirant les conséquences du décret n° 2023-701 du 31 juillet 2023 et en l’ab
 [^1]: 1 Décision du 18 juillet 2023 fixant le taux de la participation des assurés sociaux aux frais de transport sanitaire pris en charge au titre de l’article R. 160-5 du code de la sécurité sociale. 2 Arrêté du 12 octobre 2023 fixant le taux de la participation des assurés sociaux prévue à l’article L. 160-13 du code de la sécurité sociale pour les honoraires des chirurgiens-dentistes et actes relevant des soins dentaires mentionnés au 3° bis de l’article R. 160-5 du même code.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 Historique des principales évolutions de ticket modérateur de droit commun
 
@@ -3438,7 +3294,6 @@ La mesure est en effet considérée comme une mesure « d’économies »2 sur l
 [^1]: 1 Article L. 871-1 du code de la sécurité sociale. 2 Contribution écrite à la mission de la Fédération des syndicats dentaires libéraux. 3 Contribution écrite à la mission des Chirurgiens-dentistes de France.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 Les Chirurgiens-dentistes de France déplorent également un « très mauvais signal envoyé aux chirurgiens-dentistes qui ne sont plus considérés comme rendant les mêmes services que les autres disciplines médicales » : le ticket modérateur à 40 %, dix points plus élevés que celui applicable aux consultations en médecine, était jusqu’alors réservé aux actes des auxiliaires médicaux.
 
@@ -3451,7 +3306,6 @@ Ce transfert est « supérieur de 200 millions d’euros à ce qui avait été i
 [^1]: 1 Contribution écrite de la Fédération des syndicats dentaires libéraux.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 La contribution exceptionnelle des organismes complémentaires
 
@@ -3476,7 +3330,6 @@ L’ensemble de ces dépenses nouvelles atteint donc, pour les complémentaires 
 [^1]: 1 18,3 milliards d’euros en 2020, 18,3 milliards d’euros en 2021 et 11,7 milliards d’euros en 2022 puis 0,9 milliard d’euros attendus en 2023, soit 49,2 milliards d’euros. 2 Selon les différentes estimations transmises à la mission ou réalisées par la mission, le montant pourrait être compris entre 800 millions d’euros et 1,4 milliard d’euros. Toutefois, une partie de ces montants devraient avoir été anticipés par les complémentaires santé, et intégrés dans la hausse des tarifs pour 2023. 3 Ces montants ne prennent pas en compte d’autres éventuelles mesures nouvelles supplémentaires pour 2024.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 Ces mesures nouvelles constituent une part non négligeable des prestations versées par les complémentaires santé : un milliard d’euros supplémentaires représente une hausse de 3 % des prestations servies aux assurés2.
 
@@ -3499,7 +3352,6 @@ L’ensemble des décisions et des mesures nouvelles ne sont naturellement pas d
 [^4]: 4 Voir infra.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Des dispositions législatives permettent toutefois d’offrir une certaine visibilité sur l’évolution des charges des complémentaires santé. Ainsi, l’article L. 162-14-1-1 du code de la sécurité sociale prévoit une entrée en vigueur différée des mesures conventionnelles dépensières, au plus tôt six mois après l’approbation des conventions dont elles découlent. Ces dispositions peuvent cependant naturellement être écartées par des dispositions législatives contraires, comme l’a prévu l’article 33 de la loi de financement de la sécurité sociale pour 2023 sur l’extension des compétences d’administration de vaccins.
 
@@ -3524,7 +3376,6 @@ Le 100 % santé est une réforme entrée en vigueur progressivement à partir de
 [^1]: 1 Décisions de l’Uncam ou, en leur absence, arrêtés du ministre chargé de la sécurité sociale. 2 La réforme a débuté en janvier 2019 en audiologie, en avril 2019 en dentaire et en janvier 2020 pour l’optique.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 Le 100 % santé est l’une des conditions nécessaires pour pouvoir proposer un contrat dit « solidaire et responsable », bénéficiant d’une fiscalité avantageuse. Ces contrats représentant près de 95,9 % du marché, la réforme du 100 % santé a pu se déployer à grande échelle au sein de la population.
 
@@ -3551,7 +3402,6 @@ Toutefois, la logique de la réforme diffère entre les trois secteurs, selon le
 [^3]: 3 Cour des comptes, La réforme du cent pour cent santé, juillet 2022.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 Les dernières données disponibles sur le 100 % santé démontrent une atteinte partielle des objectifs qui lui étaient assignés en matière d’amélioration de l’accessibilité financière aux équipements en dentaire, optique et audiologie.
 
@@ -3568,7 +3418,6 @@ Afin de garantir le déploiement de la réforme, l’article L. 165-1-4 du code 
 [^1]: 1 Celui-ci est par exemple passé de 61 % à 36 % entre 2019 et 2022 sur les audioprothèses, voir infra. 2 Réponses écrites de l’UFC-Que choisir au questionnaire du rapporteur. 3 Avec un taux de croissance annuel moyen de 7,2 % entre 2010 et 2018. 4 Organisation professionnelle représentant la majeure partie de l’industrie du secteur des dispositifs médicaux. 5 Selon la direction de la sécurité sociale.
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 Nombre d’appareils auditifs vendus en France, en milliers
 
@@ -3581,7 +3430,6 @@ La concomitance entre l’accroissement des ventes d’appareils auditifs et l�
 La montée en charge du 100 % santé a également permis une réduction de près de moitié de la part de reste à charge pour les ménages sur ces équipements, qui atteint en moyenne 36 % en 2022.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 Évolution de la part du reste à charge des ménages
 
@@ -3604,7 +3452,6 @@ dans la consommation de prothèses dentaires
 Source : Drees
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 Cependant, les résultats  relatifs aux prothèses à tarifs modérés sont en-dessous des attentes : les Chirurgiens-dentistes de France se disent « préoccupés » que « les complémentaires ne respectent pas leurs engagements et que certaines [aie]nt même baissé leurs garanties sur ce panier, rendant inopérant l’effort des seuls chirurgiens-dentistes de plafonnement de leurs honoraires tout en diminuant l’accessibilité des patients à ces prothèses », sans toutefois que des preuves de tels comportements aient pu être portées à la connaissance de la mission d’information.
 
@@ -3623,7 +3470,6 @@ Plusieurs causes peuvent être avancées :
 - l’implication très perfectible du secteur de l’optique dans la visibilité des offres 100 % santé : la direction de la sécurité sociale, rejoignant la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), a ainsi indiqué à la mission que « 42 % des opticiens contrôlés ne respectaient pas en 2022 les obligations liées au 100 % santé », en premier lieu celle de proposer et de disposer d’équipements sans reste à charge prévue par l’article L. 165-1-4 du code de la sécurité sociale.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 Les contrôles de la DGCCRF sur l’application du 100 % santé :
 
@@ -3638,7 +3484,6 @@ Plus étonnant encore, l’entrée en vigueur de la réforme coïncide avec une 
 [^1]: 1 La publication de ses résultats définitifs est prévue en septembre 2024.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 Évolution de la part du reste à charge des ménages dans la
 
@@ -3661,7 +3506,6 @@ Selon la Cour des comptes, les déterminants des économies prévisionnelles ét
 « Les équipements optiques de classe B, dont les prix sont libres, voient leur base de remboursement [de sécurité sociale] diminuée à quelques centimes d’euro. La bonification de la prise en charge par l’assurance maladie obligatoire pour les enfants a été supprimée. Les plafonds de remboursement complémentaire des montures par les contrats responsables ont été abaissés de 150 € à 100 € par monture. Un plafond de remboursement par les contrats responsables des organismes complémentaires a été introduit pour les aides auditives de classe 2, à hauteur de 1 700 €. » Les bases de remboursement des prothèses dentaires ont également été revues.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 Initialement, le coût du 100 % santé était estimé à 87 millions d’euros pour l’AMO et 80 millions d’euros pour les complémentaires. Pour ces dernières, des hausses de dépenses conséquentes en dentaire (320 millions d’euros) et en audioprothèse (275 millions d’euros) devaient être pour partie compensées par des économies en optique, à hauteur de 515 millions d’euros, grâce aux baisses de plafonds de remboursement sur les montures et au moindre coût des équipements 100 % santé.
 
@@ -3684,7 +3528,6 @@ sur les paniers 100 % santé
 Source : Mission d’information d’après données Drees
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 La Drees1 évalue les dépenses prises en charge par les Ocam en 2022 sur les trois secteurs concernés par le 100 % santé à :
 
@@ -3709,7 +3552,6 @@ Source : Mission d’information à partir des données du baromètre de l’Uno
 [^1]: 1 Drees, Les dépenses de santé en 2022, 2023.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 Il est toutefois remarquable que les chiffres de l’Unocam pour 2021 s’éloignent de ceux calculés par la Drees1, qui chiffre la dépense des Ocam à 4,268 milliards d’euros sur les prothèses dentaires, 5,095 milliards d’euros en optique et 750 millions d’euros en audiologie, soit un total de 10,1 milliards d’euros.
 
@@ -3739,7 +3581,6 @@ La pression liée aux surcoûts de la réforme du 100 % santé s’est, en outre
 [^2]: 2 Cf supra. 3 Voir l’encadré ci-dessus. 4 En vertu d’un protocole d’accord du 7 juin 2018 signé entre les syndicats d’audioprothésistes et le ministère de la santé, le prix limite de ventes des audioprothèses du panier 100 % santé peut être réduit de 50 euros lorsque le volume vendu chez les adultes excède 650 000 sur neuf mois, ou 935 000 sur une année entière. Malgré le dépassement des seuils de volume en 2021, la clause de baisse du prix limite de vente n’a pas été activée au regard de la sous-consommation sur l’année 2020.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 Ainsi, la part des remboursements des Ocam sur les trois champs couverts par le 100 % santé est passée de 55 % à 61 % des dépenses totales sur la période 2019-2021, selon le baromètre de l’Unocam. Le principe initial d’un effort équitablement réparti entre AMO et AMC ne s’est donc, à ce jour, pas concrétisé.
 
@@ -3762,7 +3603,6 @@ L’absence d’économies en optique pour les Ocam compromettant l’équilibre
 [^1]: 1 Cette dernière donnée peut sembler étonnante dans la mesure où, selon la Drees, il s’agit de la prise en charge totale des frais d’audioprothèse par les Ocam.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 Alors qu’un éventuel élargissement du 100 % santé aux prothèses capillaires, aux fauteuils roulants ou à l’orthodontie est à l’étude, France Assureurs, le CTIP et la Mutualité française sont unanimes : dès lors que « le bilan de la montée en charge, de son impact et de son coût réel n’a jamais été réellement partagé [et] s’avère largement supérieur à ce qui était envisagé »1, un « bilan complet et partagé » est « indispensable »2, sans quoi les Ocam seront « très prudents quant à toute idée d’élargissement »3.
 
@@ -3775,7 +3615,6 @@ Le 100 % santé n’est pas la seule mesure prise par le Gouvernement afin d’a
 [^1]: 1 Réponses écrites de la Mutualité française au questionnaire du rapporteur. 2 Réponses écrites de France Assureurs au questionnaire du rapporteur. 3 Réponses écrites du CTIP au questionnaire du rapporteur.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 Le dispositif Mon soutien psy
 
@@ -3798,7 +3637,6 @@ L’effort des complémentaires santé en faveur de ce dispositif pourrait bien 
 [^1]: 1 Loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022. 2 Article L. 162-58 du code de la sécurité sociale. 3 Pour les majeurs, la prise en charge est conditionnée à la réponse à une des situations mentionnées à l’article 1er de l’arrêté du 8 mars 2022 relatif aux tarifs, codes de facturation et critères d’inclusion du dispositif de prise en charge de séances d’accompagnement psychologique. Pour les mineurs de plus de 3 ans, la seule condition à la prise en charge est « une situation de mal-être ou de souffrance psychique pouvant susciter l’inquiétude de l’entourage ». 4 Les troubles graves tels que les risques suicidaires ou les troubles du neurodéveloppement sévères sont hors du champ du dispositif aux termes de l’article 2 de l’arrêté du 8 mars 2022 relatif aux tarifs, codes de facturation et critères d’inclusion du dispositif de prise en charge de séances d’accompagnement psychologique. Pour les mineurs de plus de 3 ans, la seule condition à la prise en charge est « une situation de mal-être ou de souffrance psychique pouvant susciter l’inquiétude de l’entourage ». 5 Article R. 160-5, 18° du code de la sécurité sociale. 6 R. 871-2 du code de la sécurité sociale.
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 b) L’effet inflationniste sur les coûts des complémentaires santé de
 
@@ -3817,7 +3655,6 @@ Résultat de l’affrontement entre logiques possiblement contraires, le contrat
 En évoluant sans cap ni objectif clairement fixé, cet outil a perdu de sa cohérence.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 (1) Aux origines du contrat responsable, la volonté de rendre applicables
 
@@ -3838,7 +3675,6 @@ C’est dans ce même esprit que la loi de financement de la sécurité sociale 
 [^1]: 1 II de l’article L. 862-4 du code de la sécurité sociale. 2 Article L. 110-2 du code de la mutualité. 3 Article 57 de la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie. 4 Article 52 de la loi n° 2007-1786 du 19 décembre 2007 de financement de la sécurité sociale pour 2008.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 (2) L’intégration d’objectifs multiples, sans cohérence avec l’esprit de
 
@@ -3863,7 +3699,6 @@ Cette responsabilisation est toutefois indirecte : les pouvoirs publics ont esti
 [^1]: 1 Article 10 de la loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012. 2 Article L. 871-1 du code de la sécurité sociale et article 83 de la loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé. 3 Article 56 de la loi n° 2013-1203 du 23 décembre 2013 de financement de la sécurité sociale pour 2014 et décret n° 2014-1374 du 18 novembre 2014 relatif au contenu des contrats d’assurance maladie complémentaire bénéficiant d’aides fiscales et sociales. 4 Réponses écrites de la direction de la sécurité sociale au questionnaire du rapporteur. 5 2°de l’article R. 871-2 du code de la sécurité sociale : il s’applique, sur les dépassements tarifaires des médecins n’ayant pas adhéré à l’Optam, un plafond correspondant au minimum entre le tarif de responsabilité et le montant pris en charge pour les dépassements des médecins en Optam minoré de 20 % du tarif de responsabilité.
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 Le caractère indirect de la tentative de responsabilisation des professionnels de santé sur les tarifs pratiqués explique des résultats que France Assureurs estime particulièrement mitigés : « Les tarifs en optique ont continué d’augmenter et le nombre de médecins Optam1 n’a pas augmenté à la différence du montant des dépassements d’honoraires ». Il convient toutefois de rappeler que le précédent système, fondé sur la prise en charge des dépassements d’honoraires aux frais réels par les complémentaires, a fréquemment été décrié pour ses effets inflationnistes.
 
@@ -3882,7 +3717,6 @@ Dernière évolution majeure en date, l’introduction du 100 % santé dans les 
 [^1]: 1 L’option de pratique tarifaire maîtrisée (Optam, anciennement contrat d’accès aux soins) est un accord entre les médecins conventionnés et l’Assurance maladie autorisant des dépassements d’honoraires encadrés. Il est promu par les pouvoirs publics afin de garantir un niveau de dépassements d’honoraires soutenables pour les assurés. 2 Article 57 de la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie. 3 Article 56 de la loi n° 2013-1203 du 23 décembre 2013 de financement de la sécurité sociale pour 2014 et décret n° 2014-1374 du 18 novembre 2014 relatif au contenu des contrats d’assurance maladie complémentaire bénéficiant d’aides fiscales et sociales. 4 Article R. 871-2 du code de la sécurité sociale, à l’exclusion de celui portant sur les médicaments à faible taux de remboursement AMO et sur les soins thermaux. 5 2° de l’article R. 871-2 du code de la sécurité sociale : il s’applique, sur les dépassements tarifaires des médecins n’ayant pas adhéré à l’Optam, un plafond correspondant au minimum entre le tarif de responsabilité et le montant pris en charge pour les dépassements des médecins en Optam minoré de 20 % du tarif de responsabilité. 6 Article 65 de la loi n° 2020-1576 du 14 décembre 2020 de financement de la sécurité sociale pour 2021.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 Du fait de la multiplication des objectifs qui lui ont été assignés, la Mutualité française juge aujourd’hui qu’« on s’est écarté de la philosophie originelle du contrat responsable »1. Le contrat responsable et solidaire et l’article L. 871-1 du code de la sécurité sociale, qui le caractérise, sont progressivement devenus la prise législative privilégiée pour imposer des contraintes normatives aux contrats de complémentaire santé, sans lien avec une quelconque notion de responsabilité des assurés.
 
@@ -3905,7 +3739,6 @@ En resserrant toujours davantage le corridor de prestations éligibles à la lab
 [^4]: 4 Avec des conséquences financières certaines, voir infra.
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 Dans cette logique, c’est en principe à l’assurance maladie obligatoire davantage qu’à l’assurance maladie complémentaire qu’il revient de garantir l’existence d’un socle de protection satisfaisant contre la maladie.
 
@@ -3930,7 +3763,6 @@ Article 5 de la loi n° 2019-733 du 14 juillet 2019 relative au droit de résili
 [^1]: 1 Réponses écrites de France Assureurs au questionnaire du rapporteur.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 Article 65 de la loi n° 2020-1576 du 14 décembre 2020 de financement de la sécurité sociale pour 2021 : intégration du 100 % santé dans les garanties minimales que doit proposer un contrat de complémentaire santé responsable.
 
@@ -3949,7 +3781,6 @@ La DSS, dans ses réponses écrites au questionnaire du rapporteur, concède ain
 [^1]: 1 Les ménages peuvent toutefois être sollicités en cas de non-souscription à un contrat solidaire et responsable, de non-respect du parcours de soins coordonné ou pour les frais liés à une cure thermale ou à la consommation de certains médicaments.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 Le panier de soins du contrat solidaire et responsable aujourd’hui
 
@@ -3984,7 +3815,6 @@ Les fédérations de complémentaires santé craignent que le contrat responsabl
 [^1]: 1 Article R. 871-2 du code de la sécurité sociale. 2 Il s’applique, sur les dépassements tarifaires des médecins n’ayant pas adhéré à l’Optam, un plafond correspondant au minimum entre le tarif de responsabilité et le montant pris en charge pour les dépassements des médecins en Optam minoré de 20 % du tarif de responsabilité. 3 Sauf dans le cas où un renouvellement anticipé est prévu et en cas d’évolution de la vue. 4 Ces montants incluant le tarif de responsabilité fixé.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 La Mutualité française estime ainsi que le contrat solidaire et responsable « engendre un haut niveau de coût » et que « sa standardisation et son coût peuvent conduire à du renoncement à la complémentaire santé responsable (soit du fait de la non-soutenabilité, soit du fait de l’inadéquation du panier aux besoins ressentis) »1, tandis que France Assureurs juge que « le contrat responsable est progressivement devenu trop cher pour certaines populations »2.
 
@@ -4003,7 +3833,6 @@ En 2016, 13 % des Français équipés changeaient de lunettes tous les ans, 36 %
 [^1]: 1 Réponses écrites de la Mutualité française au questionnaire du rapporteur. 2 Réponses écrites de France Assureurs au questionnaire du rapporteur. 3 Réponses écrites de France Assureurs au questionnaire du rapporteur.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 Une telle mesure permettrait, en outre, d’accélérer les économies en optique nécessaires à l’équilibre financier de la réforme du 100 % santé et aujourd’hui bien moins importantes qu’anticipées.
 
@@ -4028,7 +3857,6 @@ Recommandation. – Sans réduire les protections en santé, réformer le cadre 
 [^1]: 1 Réponses écrites de la direction de la sécurité sociale au questionnaire du rapporteur. 2 Réponses écrites de la Mutualité française au questionnaire du rapporteur.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 ## 4. La taxation : un paramètre central pour les complémentaires santé
 
@@ -4051,7 +3879,6 @@ La somme des taux de ces deux taxes permet de retrouver le niveau de taxation de
 [^1]: 1 Article 22 de la loi n° 2014-1554 du 22 décembre 2014 de financement de la sécurité sociale pour 2015. 2 Contribution écrite de la direction de la sécurité sociale à la mission d’information. 3 Une partie des produits de la TSA est affectée au financement de la C2S par la Cnam. 4 Article L. 862-4 du code de la sécurité sociale.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 b) Une pression fiscale sur des contrats de complémentaire santé renforcée
 
@@ -4072,7 +3899,6 @@ Depuis 2016, la taxation sur les contrats de complémentaire santé reste consta
 [^1]: 1 À compter du 1er octobre 2002. 2 À compter du 1er janvier 2006.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 Historique des taux légaux de TSA et de TSCA pour les contrats de
 
@@ -4089,7 +3915,6 @@ France Assureurs réclame de « ramener à 6,27 % » le taux de TSA, ce qui équ
 [^1]: 1 Réponses écrites de France Assureurs au questionnaire du rapporteur. 2 Réponses écrites de la Mutualité française au questionnaire du rapporteur.
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 La part de TSA de 6,27 % visant historiquement à financer le fonds CMU et désormais destinée à la Cnam au titre de la complémentaire santé solidaire est également sous le feu des critiques. France Assureurs s’interroge ainsi sur la pertinence de l’utilisation d’une fiscalité proportionnelle pour asseoir un mécanisme de solidarité, sans toutefois préciser quel système leur semblerait préférable.
 
@@ -4114,7 +3939,6 @@ Alors que les ratios combinés typiques en assurance sont de l’ordre de 70 % �
 [^1]: 1 Réponses écrites du CTIP au questionnaire du rapporteur. 2 Réponses écrites de la direction de la sécurité sociale au questionnaire du rapporteur. 3 Réponses écrites de l’ACPR au questionnaire du rapporteur.
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 Le ratio combiné et le ratio sinistres/primes
 
@@ -4143,7 +3967,6 @@ Une telle logique d’équilibrage peut, il est vrai, exister dans certaines com
 [^1]: 1 Réponses écrites de l’ACPR au questionnaire du rapporteur. 2 Réponses écrites de l’ACPR au questionnaire du rapporteur.
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 Toutefois, à grande échelle, cette logique « ne peut exister car le mix collectif/individuel n’est pas le même selon d’une part les organismes des trois codes et au sein d’un même code entre les organismes », selon l’ACPR1. Il est par exemple impossible pour les institutions de prévoyance, dont 88 % des cotisations proviennent du collectif, d’équilibrer leur résultat technique en surfacturant les contrats individuels.
 
@@ -4168,7 +3991,6 @@ Source : Drees
 [^1]: 1 Réponses écrites de l’ACPR au questionnaire du rapporteur.
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 (2) Un défaut de rentabilité structurel compensé de différentes manières
 
@@ -4189,7 +4011,6 @@ Le cas des institutions de prévoyance est à cet égard remarquable. Alors que 
 [^1]: 1 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé. 2 Compte rendu du 15 mai 2024.
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 Résultat technique et résultat net total des organismes actifs en santé en 2022
 
@@ -4208,7 +4029,6 @@ de s’endetter durablement
 L’activité des complémentaires santé est encadrée par des normes prudentielles, visant à garantir la stabilité financière des organismes assureurs et leur capacité à honorer les prestations à leur charge.
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 Les grandes lignes de cet encadrement sont définies à l’échelle européenne selon un cadre commun à l’ensemble des activités d’assurance, défini par la directive Solvabilité II1, transposée en droit national depuis 20152. L’Autorité du contrôle prudentiel et de résolution (ACPR) confirme qu’« il n’y a pas de spécificités applicables aux assureurs exerçant dans les branches 1 et 2 (santé et prévoyance), la règlementation est la même que pour les autres assureurs. Il en allait de même sous la précédente directive »3.
 
@@ -4221,7 +4041,6 @@ L’objectif de Solvabilité II est donc de renforcer l’intégration du march�
 [^1]: 1 Directive 2009/138/CE publiée le 25 novembre 2009 et amendée par la directive 2014/51/UE dite « Omnibus II » du 16 avril 2014. 2 Ces directives ont été transposées en droit national par l’ordonnance n° 2015-378 du 2 avril 2015 et le décret n°2015-513 du 7 mai 2015. 3 Réponses écrites de l’ACPR au questionnaire du rapporteur. 4 France Assureurs indique par ailleurs qu’en vertu d’un arrêté du 17 mars 2023, le chiffre d’affaires doit désormais atteindre 5,4 millions d’euros, et le total des provisions techniques 26,6 millions d’euros. 5 Réponses écrites de l’ACPR au questionnaire du rapporteur. 6 Les accords de Bâle II, datant de 2004, ont contribué à fixer des standards communs de contrôle prudentiel des activités bancaires plus adaptés à la réalité des risques que les précédents cadres fixés par les accords de Bâle I en 1988.
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 (1) La directive Solvabilité II impose aux complémentaires santé de
 
@@ -4246,7 +4065,6 @@ Tous les fonds propres ne sont pas éligibles : le SCR doit être couvert au moi
 [^1]: 1 Réponses écrites de France Assureurs au questionnaire du rapporteur. 2 Article 101 de la directive 2009/138/CE : « Le capital de solvabilité requis correspond à la valeur en risque (Value-at-Risk) des fonds propres de base de l’entreprise d’assurance ou de réassurance, avec un niveau de confiance de 99,5 % à l’horizon d’un an ». 3 Réponses écrites de l’ACPR au questionnaire du rapporteur.
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 Là encore, aux termes de l’article 128 de la directive Solvabilité II, « les États membres exigent que les entreprises d’assurance et de réassurance détiennent des fonds propres de base éligibles couvrant le minimum de capital requis ». Le MCR doit être couvert au minimum par 80 % de fonds propres de niveau 1, et les fonds propres de niveau 3 ne sont pas autorisés.
 
@@ -4271,7 +4089,6 @@ Source : ACPR
 [^1]: 1 Site internet de l’ACPR.
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 - l’information à destination du public et du superviseur : ce pilier fait obligation aux organismes assureurs de mettre en œuvre un « reporting » harmonisé et rendu au superviseur trimestriellement ou annuellement, selon les catégories d’information.
 
@@ -4294,7 +4111,6 @@ Ces situations dégradées concernent « quelques exceptions, des acteurs géné
 [^2]: 2 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé. 3 Réponses écrites de l’ACPR au questionnaire du rapporteur.
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 Distribution de la couverture du SCR en 2022
 
@@ -4311,7 +4127,6 @@ Source : Drees
 Comme pour le SCR, la couverture du MCR repose à 98 % sur des fonds propres de niveau 1, excédant ainsi l’exigence réglementaire fixée à 90 %.
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 Couverture moyenne du MCR en 2022 et qualité des fonds propres
 
@@ -4334,7 +4149,6 @@ Sur ce champ, la trajectoire des taux de couverture moyen du SCR et du MCR depui
 [^1]: 1 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé. 2 Réponses écrites de l’ACPR au questionnaire du rapporteur.
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 Ainsi, le taux de couverture moyenne du SCR pour les mutuelles a diminué de 26 points en six ans, passant de 289 % à 263 %, tandis que le taux de couverture moyenne du MCR, qui excédait 1 000 % en 2016, est tombé à 951 %. Cette dynamique est d’autant plus préoccupante que, sur la période, le mouvement de concentration du secteur s’est poursuivi.
 
@@ -4349,7 +4163,6 @@ Compte tenu des marges de manœuvre certaines sur les seuils prudentiels dont di
 Toutefois, elle souligne la fragilisation de la situation financière des organismes dont l’activité est centrée sur la santé du fait d’une activité insuffisamment rentable.
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 (4) Des règles prudentielles proscrivant les déficits durables
 
@@ -4376,7 +4189,6 @@ Pour celles des complémentaires disposant de fonds propres confortables, la hau
 [^1]: 1 Réponses écrites de l’ACPR au questionnaire du rapporteur. 2 Réponses écrites de l’ACPR au questionnaire du rapporteur.
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 En somme :
 
@@ -4399,7 +4211,6 @@ a) Un lien confirmé entre l’évolution des cotisations et celle des prestatio
 Sur une longue période, on observe une forte corrélation entre le niveau des prestations et le niveau des cotisations, preuve que les premières sont les principales déterminantes des secondes. Ainsi, en base 100 en 2013, les prestations étaient de 116,37 et les cotisations de 117,01 en 2022.
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 Comparaison de l’évolution des prestations, des cotisations et de la CSBM
 
@@ -4420,7 +4231,6 @@ L’écart entre l’évolution de la CSBM et les prestations versées par les c
 [^3]: 3 Voir infra.
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 b) Une déconnexion entre les hausses de cotisations et de prestations en 2023
 
@@ -4443,7 +4253,6 @@ Les fédérations de complémentaires santé contestent ce chiffrage. Dans un do
 [^1]: 1 Compte rendu de l’audition du directeur de la sécurité sociale, 9 avril 2024. 2 Compte rendu de l’audition du directeur de la sécurité sociale, 9 avril 2024.
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 Décomposition de l’augmentation des cotisations santé pour 2024
 
@@ -4462,7 +4271,6 @@ Malgré le caractère incertain de la plupart des données, la mission d’infor
 Cette méthode n’est pas optimale : l’Ondam retrace les dépenses de l’assurance maladie obligatoire, et certaines évolutions – qu’elles figurent dans le tendanciel ou dans les mesures nouvelles d’économies – ne touchent pas de la même manière l’AMO et l’AMC. Elle constitue toutefois une approximation que les complémentaires utilisent elles-mêmes, faute de données plus précises.
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 La mission d’information souhaite donc que l’impact des évolutions de l’Ondam sur le niveau des charges des complémentaires santé soit mieux documenté. Elle estime que cette précision doit faire l’objet, chaque année, d’une annexe au projet de loi de financement de la sécurité sociale.
 
@@ -4477,7 +4285,6 @@ Les dépenses nouvelles pour les Ocam retracées par la mission découlent des t
 [^1]: 1 Rapport législatif n° 84 portant sur le projet de loi de financement de la sécurité sociale pour 2024, tome II (2023-2024) de Mmes Élisabeth Doineau, rapporteure générale, Corinne Imbert, Pascale Gruny, M. Olivier Henno, Mmes Marie-Pierre Richer et Chantal Deseyne, déposé le 8 novembre 2023. Examen des articles. 2 Calculées comme l’estimation de la Drees pour 2022 affectée d’un coefficient de 4,5 % de hausse des prestations en 2023 indiqué par la direction de la sécurité sociale.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 Impact estimé des mesures nouvelles sur les prestations
 
@@ -4506,7 +4313,6 @@ La mission peut donc expliquer, à l’aune des évolutions tendancielles et des
 [^1]: 1 Ces chiffres sont obtenus en sommant les composantes liées à l’évolution tendancielle de l’Ondam (+ 1,4 à 1,8 point), à la compensation au titre de la dérive attendue de l’Ondam (+ 1,1 point), et aux mesures nouvelles pour les complémentaires (+ 1,9 à 3,6 points selon les sources, avec une hypothèse médiane à + 3 points).
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 Décomposition de la hausse attendue des prestations de
 
@@ -4538,7 +4344,6 @@ maternité et les affections longue durée, dont les dépenses sont particulièr
 Certaines situations, pour la plupart mentionnées à l’article L. 160-14 du code de la sécurité sociale, bénéficient d’une prise en charge dérogatoire du droit commun par l’assurance maladie, caractérisée par la suppression du ticket modérateur à la charge de l’assuré ou de sa complémentaire santé.
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 La prise en charge par l’assurance maladie obligatoire à hauteur de 100 % des tarifs de la sécurité sociale concerne notamment certaines catégories :
 
@@ -4561,7 +4366,6 @@ Dans certains cas, le champ de l’exonération de ticket modérateur est restre
 [^1]: 1 Article L. 160-9 du code de la sécurité sociale ; frais de santé liés à la grossesse lors des six premiers mois, puis pour l’ensemble des frais de santé jusqu’à douze jours après l’accouchement. 2 Compte rendu du 9 avril 2024.
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 Les affections de longue durée
 
@@ -4586,7 +4390,6 @@ Au 31 décembre 2008, on comptait 8,3 millions d’assurés en ALD au régime g�
 [^1]: 1 3° de l’article L. 160-14 du code de la sécurité sociale. 2 Article D. 160-4 du code de la sécurité sociale. 3 Article L. 324-1 du code de la sécurité sociale. 4 Décret n° 2011-726 du 24 juin 2011.
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 Or la consommation de soins et de biens médicaux est très concentrée sur cette population, qui nécessite des soins à la fois particulièrement fréquents et coûteux – en 2020, les frais de santé pris en charge par la sécurité sociale pour un patient au titre de son ou ses ALD atteignaient, en moyenne, 9 124 euros.
 
@@ -4605,7 +4408,6 @@ Il s’agit donc là d’un changement dans la structure des patients que doit p
 [^1]: 1 Drees, 2023, Mieux connaître et évaluer la prise en charge des maladies chroniques : lancement de l’enquête PaRIS en septembre 2023.
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 b) Un recul du poids des Ocam dans la prise en charge des dépenses de santé
 
@@ -4622,7 +4424,6 @@ L’accroissement du taux de prévalence des ALD entre 2012 et 2022 a généré 
 [^1]: 1 Assurance maternité, accidents du travail et bénéficiaires de l’Aspa ou d’une pension d’invalidité, par exemple.
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 Transfert spontané de charges de ticket modérateur de l’AMC vers l’AMO
 
@@ -4637,7 +4438,6 @@ Signe que les transferts de charge spontanés de l’AMC vers l’AMO excèdent 
 [^1]: 1 En incluant les modifications de champ liées à l’intégration du fonds C2S aux dépenses de la sécurité sociale, auparavant catégorisées dans les dépenses de l’État, l’effort de la sécurité sociale a progressé de 76 % à 79,6 % entre 2012 et 2022. 2 France Assureurs note dans ses réponses écrites au questionnaire du rapporteur que « si on intègre toutes les dépenses connexes (de type chambres particulières, médecine douce...), leur contribution au financement du forfait patientèle médecin traitant, le financement de la CSS (complémentaire santé solidaire) et toutes les sommes, prélevées sous forme de taxe (TSA) qui alimentent la branche maladie du régime obligatoire, on se rend compte que la part des complémentaires est passée de 15,2 % en 2011 à 15,7 % en 2022 ». Toutefois, il s’agit là d’une vision extrêmement large de l’engagement des complémentaires santé, qui dépasse là le seul champ de la santé. Le champ retenu dans l’analyse des pouvoirs publics, portant sur la CSBM, semble donc plus pertinent pour analyser l’engagement de l’AMO et de l’AMC pour le financement du système de santé.
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - -->
 
 Part de la CSBM prise en charge par chaque financeur
 
@@ -4652,7 +4452,6 @@ Les frais de gestion des Ocam, fréquemment mis en cause dans le débat sur les 
 [^1]: 1 Compte rendu de l’audition du directeur général de la Cnam, 9 avril 2024.
 
 <!-- p. 203 -->
-<!-- entete-page: - 203 - -->
 
 a) Les frais de gestion des complémentaires santé : 20% des cotisations hors
 
@@ -4679,7 +4478,6 @@ Leur montant, qui dépasse 8 milliards d’euros en 2022, soit 20 % des cotisati
 [^6]: 6 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé. 7 Site de l’UFC-Que choisir, « Des frais de gestion scandaleusement élevés », 23 janvier 2024.
 
 <!-- p. 204 -->
-<!-- entete-page: - 204 - -->
 
 Les frais de gestion dépendent notamment des catégories de contrat : ils sont plus bas en collectif (18 %) qu’en individuel (21 %). Cela s’explique par des économies d’échelle – les mêmes garanties étant proposées à un nombre élevé d’assuré – mais aussi par des économies sur le recouvrement, le paiement des cotisations pouvant être assuré par l’employeur. Sur les contrats collectifs, les frais d’acquisition des clients sont également réduits : conquérir des clients en individuel demande un effort de démarchage particulièrement conséquent.
 
@@ -4694,7 +4492,6 @@ Les frais de gestion sont également hétérogènes entre les familles de compl�
 - Conséquence de leur spécialisation dans les contrats collectifs, les institutions de prévoyance se démarquent par les frais de gestion les plus bas, à 14 %. Elles se démarquent surtout par des frais d’acquisition et d’administration inférieurs à la moyenne, là encore en cohérence avec les avantages comparatifs des contrats collectifs. Ces frais sont toutefois plus bas que les frais moyens observés sur les contrats collectifs, ce qui démontre une efficacité supérieure de cette famille de complémentaires à structure de contrats constante.
 
 <!-- p. 205 -->
-<!-- entete-page: - 205 - -->
 
 - Les frais de gestion des mutuelles se situent dans la moyenne : environ 20 % des cotisations hors taxes perçues. Elles se démarquent toutefois par des frais d’administration particulièrement élevés, autour de 9 %.
 
@@ -4715,7 +4512,6 @@ Or cette comparaison apparaît fallacieuse, car elle met en rapport des frais de
 [^1]: 1 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé.
 
 <!-- p. 206 -->
-<!-- entete-page: - 206 - -->
 
 En effet, les régimes obligatoires de base constituent une assurance obligatoire et monopolistique, qui d’une part leur permet selon la Drees de « plus facilement réaliser des économies d’échelle », et d’autre part limite les frais d’acquisition aux démarches d’affiliation à la sécurité sociale. En revanche, le secteur de la complémentaire santé, « beaucoup plus morcelé » et sur lequel « la liberté de choix engendre des frais supplémentaires spécifiques aux organismes complémentaires », doit engager des dépenses plus importantes pour attirer et fidéliser les assurés.
 
@@ -4732,7 +4528,6 @@ Dans l’autre sens, il convient de remarquer que la « noémisation »2 effectu
 [^1]: 1 Drees, Rapport 2023 sur la situation financière des organismes complémentaires assurant une couverture santé. 2 La « noémisation » désigne la télétransmission de l’assurance maladie obligatoire vers l’assurance maladie complémentaire des données ouvrant droit au remboursement de la part complémentaire pour l’assuré. Son nom provient de celui du système de télétransmission NOÉMIE (Norme ouverte d’échanges maladie avec les intervenants extérieurs) développé à cet effet. Ce système numérique et ne nécessitant pas de démarche de l’assuré, remplace progressivement l’envoi de feuilles de soins, parfois en format papier, de l’assuré à sa complémentaire santé. Il fluidifie et accélère le remboursement de la part complémentaire.
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 c) Une dynamique à la hausse qui interroge
 
@@ -4747,7 +4542,6 @@ Source : Drees
 Pour autant, cette légère augmentation en ratio dissimule en réalité une nette augmentation en valeur. En effet, les cotisations des complémentaires santé ont augmenté de 26 % entre 2012 et 2022.
 
 <!-- p. 208 -->
-<!-- entete-page: - 208 - -->
 
 Dès lors, le passage en moyenne de 19 % à 20 % de frais de gestion sur le secteur entre 2011 et 2022 masque une augmentation de 33 % du montant nominal des frais de gestion.
 
@@ -4776,7 +4570,6 @@ Tout en concédant que les métiers et les structures des coûts entre AMO et AM
 [^2]: 2 Idem.
 
 <!-- p. 209 -->
-<!-- entete-page: - 209 - -->
 
 Les fédérations de complémentaires santé notent le poids des évolutions réglementaires et législatives sur la gestion du secteur, et plus particulièrement :
 
@@ -4797,7 +4590,6 @@ La numérisation et la noémisation auraient, par exemple, pu contribuer à dimi
 [^1]: 1 Réponses écrites de France Assureurs au questionnaire du rapporteur. 2 Il s’agit là de Solvabilité II, mais pas seulement : directive Corporate Sustainability Reporting Directive (CSRD), règlement Dora sur la résilience opérationnelle, directives sur la lutte contre le blanchiment d’argent et le financement du terrorisme, etc. 3 La Drees note toutefois que ces données, constituées sur un panel incomplet, doivent être interprétées avec prudence.
 
 <!-- p. 210 -->
-<!-- entete-page: - 210 - -->
 
 Le mouvement de concentration1, particulièrement marqué dans le monde mutualiste, aurait également pu générer des économies d’échelle, synonymes de moindres frais de gestion. Ces rapprochements peuvent conduire, il est vrai, dans un premier temps à une hausse transitoire des coûts liés à la lourdeur des procédures liés à la fusion et au temps nécessaire avant de réaliser les gains d’efficience.
 
@@ -4816,7 +4608,6 @@ La Mutuelle générale de l’économie et des finances (Mgéfi), mutuelle histo
 [^1]: 1 Voir supra. 2 Contribution écrite de l’ACPR à la mission d’information. 3 Contribution écrite de la Mgéfi à la mission d’information.
 
 <!-- p. 211 -->
-<!-- entete-page: - 211 - -->
 
 La Mutuelle générale, ancienne Mutuelle générale des postes, télégraphes et téléphones, fait état de frais de gestion de 17,8 % à la fin de 2023, un total en baisse continue depuis six ans (21 % en 2018).
 
@@ -4843,7 +4634,6 @@ En outre, le montant des frais de gestion devrait être exprimé, pour l’infor
 [^1]: 1 Contribution du groupe Aéma à la mission d’information. 2 Article L. 871-1 du code de la sécurité sociale.
 
 <!-- p. 212 -->
-<!-- entete-page: - 212 - -->
 
 Recommandation : Engager les organismes complémentaires à s’inscrire dans une trajectoire de réduction des frais de gestion. En parallèle, renforcer l’information des assurés à ce sujet :
 
@@ -4866,7 +4656,6 @@ Source : Drees
 [^1]: 1 Ces données doivent être regardées avec prudence du fait du panel incomplet sur lequel elles ont été collectées.
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 Ces montants très importants peuvent en partie être expliqués par l’importance croissante du courtage, mise en cause lors de nombreuses auditions de la mission. Celui-ci serait devenu quasiment systématique sur les contrats collectifs. Or la rémunération de ces intermédiaires, devenus nécessaires au développement de la base clients selon de nombreuses complémentaires, contribue à renchérir les prestations des complémentaires santé.
 
@@ -4879,7 +4668,6 @@ L’entreprise recourant à des courtiers doit notamment7, quant à elle, faire 
 [^1]: 1 Compte rendu de l’audition des médiateurs, 15 mai 2024. 2 Contribution écrite de la DGCCRF. 3 Article L. 512-1 du code des assurances. 4 Ordonnance n° 2018-361 du 16 mai 2018 relative à la distribution d’assurances, loi n° 2021-402 du 8 avril 2021 relative à la réforme du courtage de l’assurance et du courtage en opérations de banque et en services de paiement. 5 Article L. 112-2-2 du code des assurances. 6 Notamment, en cas de souscription, les dates de conclusion et de prise d’effet du contrat, l’éventuel droit de renonciation et les modalités d’exercice de ce droit, notamment l’adresse à laquelle la notification de la renonciation doit être envoyée ainsi que les modalités d’examen des réclamations. 7 Article L. 513-2 du code des assurances. 8 Article L. 521-1 du code des assurances.
 
 <!-- p. 214 -->
-<!-- entete-page: - 214 - -->
 
 (1) Des modes de commissionnement contestés
 
@@ -4898,7 +4686,6 @@ En ce sens, un meilleur encadrement du précompte est souhaitable afin de concil
 [^1]: 1 Argus de l’Assurance, « Le précompte divise les grossistes », 13 juillet 2022.
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 Ces risques sont encore majorés lorsque le précompte est associé à l’escompte : en cas de précompte escompté, la commission majorée est versée au moment de la conclusion du contrat, et non au moment de l’entrée en vigueur de la police d’assurance, ce qui permet un décalage de trésorerie favorable au courtier, parfois sur plusieurs mois.
 
@@ -4915,7 +4702,6 @@ L’exemple de la Mutuelle générale Santé est à cet égard parlant. Souhaita
 [^1]: 1 Argus de l’Assurance, « Courtage : le jour où le précompte a failli être interdit », 3 mai 2018.
 
 <!-- p. 216 -->
-<!-- entete-page: - 216 - -->
 
 Il semble au rapporteur que les risques associés au précompte escompté, tant sur les tarifs pour les assurés que sur la stabilité financière du secteur, justifieraient aujourd’hui l’interdiction de cette pratique, un temps envisagée par l’ACPR au premier semestre 2017. L’évolution du regard porté sur le précompte, qui ne fait plus l’unanimité au sein même du secteur du courtage, appelle désormais à mieux réguler les modes de commissionnement.
 
@@ -4936,7 +4722,6 @@ Le médiateur de la Mutualité observe que « le courtage et l’opacité qui en
 [^1]: 1 Dans ses réponses au questionnaire du rapporteur. 2 Compte rendu du 15 mai 2024.
 
 <!-- p. 217 -->
-<!-- entete-page: - 217 - -->
 
 La multiplicité des acteurs peut parfois empêcher le souscripteur du contrat d’identifier le courtier, l’intermédiaire et l’organisme assureur : selon le médiateur des assurances, « dans de nombreux cas, les assurés connaissent leur courtier, qui est leur intermédiaire, et pas leur assureur. […] Le courtier doit clairement rappeler qui est l’assureur du contrat. »1
 
@@ -4951,7 +4736,6 @@ Recommandation. – Charger le CCSF d’élaborer une convention-type entre orga
 [^1]: 1 Compte rendu du 15 mai 2024. 2 Réponses écrites du médiateur des assurances au questionnaire du rapporteur. 3 Voir le compte rendu de l’audition des médiateurs, d 15 mai 2024.
 
 <!-- p. 218 -->
-<!-- entete-page: - 218 - -->
 
 Afin d’encourager les complémentaires santé à limiter leurs frais de courtage et d’améliorer la transparence pour les assurés, les frais de gestion liés au courtage1 pourraient en outre faire l’objet d’une publication spécifique par les organismes complémentaires à chacune des communications sur les frais de gestion transmises aux assurés.
 
@@ -4970,7 +4754,6 @@ Si les comparateurs sont soumis à des obligations d’information et de transpa
 [^1]: 1 On entend par là l’ensemble des commissions versées à des courtiers par les organismes complémentaires. 2 Compte rendu de l’audition des représentants des comparateurs en ligne, 2 mai 2024. 3 Décret n° 2016-505 du 22 avril 2016 relatif aux obligations d’information sur les sites comparateurs en ligne. Les critères de classement, l’existence d’une relation contractuelle ou capitalistique avec les professionnels, l’existence d’une rémunération du site par ceux-ci et l’impact sur le classement des offres sont notamment obligatoirement communiqués. 4 Compte rendu de l’audition des représentants des comparateurs en ligne, 2 mai 2024.
 
 <!-- p. 219 -->
-<!-- entete-page: - 219 - -->
 
 Les offres mises en avant ne sont donc pas, dans l’absolu, les plus adaptées au besoin du consommateur, mais bien les plus adaptées parmi les organismes référencés, ce que les consommateurs ne savent pas nécessairement.
 
@@ -4989,7 +4772,6 @@ En outre, le sexe de l’auteur de la demande doit être renseigné dès le déb
 [^3]: 3 Drees, La complémentaire santé – acteurs, bénéficiaires, garanties, édition 2024.
 
 <!-- p. 220 -->
-<!-- entete-page: - 220 - -->
 
 La mission d’information souhaite donc limiter les données personnelles exigées lors d’une première recherche d’informations sur les complémentaires santé, que cette demande soit adressée à un comparateur en ligne ou directement à un organisme de complémentaire santé. Elle estime que l’identité de l’internaute et ses coordonnées complètes ne devraient être demandées que dans l’hypothèse où, après une première recherche, il souhaiterait être joint par un organisme pour finaliser une demande de devis et formaliser un éventuel engagement contractuel.
 
@@ -5008,7 +4790,6 @@ Selon France Assureurs, les réticences de certaines catégories de professionne
 [^1]: 1 Réponses écrites de France Assureurs au questionnaire du rapporteur.
 
 <!-- p. 221 -->
-<!-- entete-page: - 221 - -->
 
 La progression du tiers payant est un objectif louable, à laquelle la mission souscrit afin d’améliorer l’accès aux soins en allégeant la charge de trésorerie pour les assurés et de limiter les frais de gestion des complémentaires santé. Il est toutefois clair que celle-ci ne doit pas se faire au détriment du temps des soins. Il est donc nécessaire que les logiciels métier évoluent pour permettre une utilisation efficace, simple et rapide du tiers payant par les professionnels de santé, mais également que les professionnels de santé se saisissent des outils déjà développés pour s’inscrire dans une trajectoire de progression du tiers payant.
 
@@ -5029,7 +4810,6 @@ En effet, l’inadaptation du cadre juridique pose la question de la transmissio
 [^1]: 1 Réponses écrites de la direction de la sécurité sociale au questionnaire du rapporteur.
 
 <!-- p. 222 -->
-<!-- entete-page: - 222 - -->
 
 Selon une analyse juridique faite par la Cnil en 20221, la licéité du traitement des données de santé appelle les remarques suivantes :
 
@@ -5050,7 +4830,6 @@ S’agissant par ailleurs de la licéité des demandes de transmission des donn�
 [^1]: 1 Analyse juridique adressée aux organismes de complémentaire santé (cnil.fr). 2 En revanche, aux fins de remboursement par l’assurance maladie obligatoire, l’article L. 161-29 du code de la sécurité sociale impose aux professionnels ou établissements dispensant des actes ou prestations remboursables de communiquer aux organismes d’assurance maladie obligatoire le numéro de code des actes effectués.
 
 <!-- p. 223 -->
-<!-- entete-page: - 223 - -->
 
 - que dans le cadre du tiers payant, l’article L. 871-1 du code de la sécurité sociale précité prévoyant que les contrats responsables et solidaires doivent inclure un mécanisme de dispense d’avance de frais, la transmission d’informations couvertes par le secret médical aux Ocam est possible, pour autant que ces transferts respectent le cadre juridique de l’exécution de ces contrats. En revanche pour les autres contrats de complémentaire santé, la pratique consistant à faire signer par les patients un consentement à la transmission de données à l’Ocam pour chaque envoi ne peut s’appuyer, à ce jour, sur aucune norme juridique particulière ni aucune jurisprudence.
 
@@ -5075,7 +4854,6 @@ Les prestations qualifiées comme « connexes à la santé » par la Drees1 repr
 [^1]: 1 Drees, Les dépenses de santé en 2022, 2023.
 
 <!-- p. 224 -->
-<!-- entete-page: - 224 - -->
 
 Répartition des prestations des complémentaires santé par poste
 
@@ -5092,7 +4870,6 @@ par les complémentaires santé
 Source : Mission d’information d’après des données de la Drees
 
 <!-- p. 225 -->
-<!-- entete-page: - 225 - -->
 
 Preuve que le dynamisme de la dépense est loin d’être sans effet sur la situation financière des complémentaires santé, l’augmentation des prestations à la périphérie des soins de santé atteint sur deux ans 377 millions d’euros, soit un montant supérieur aux 350 millions d’euros liés au « transfert de charges » controversé de l’AMO vers l’AMC en dentaire selon le chiffrage de la DSS.
 
@@ -5113,7 +4890,6 @@ Les prestations à la périphérie des soins de santé sont le plus souvent remb
 Ce plafonnement, s’il vise en principe à éviter les excès et à limiter la dépense totale encourue par les complémentaires santé au titre de ces prestations à la périphérie des soins de santé, induit toutefois en réalité une logique de crédit, qui pousse les assurés à considérer qu’ils « ont droit » à un certain nombre de séances. L’existence d’un plafond annuel peut alors, paradoxalement, devenir une incitation à « consommer » ces prestations.
 
 <!-- p. 226 -->
-<!-- entete-page: - 226 - -->
 
 Un assuré s’apercevant en fin d’année qu’il lui reste une séance remboursable chez un professionnel du bien-être avant le renouvellement de ses droits peut être incité à programmer cette séance sans besoin avéré, par précaution, afin de ne pas avoir à entamer trop tôt ses « crédits » pour l’année suivante.
 
@@ -5134,7 +4910,6 @@ Compte tenu de la situation financière du secteur, alors que les dépenses de s
 [^1]: 1 Réponses écrites au questionnaire du rapporteur.
 
 <!-- p. 227 -->
-<!-- entete-page: - 227 - -->
 
 Les syndicats de professionnels de santé auditionnés par la mission ont, pour la plupart, exprimé une forme d’incompréhension face à la solvabilisation de disciplines ou de « méthode[s] [non] scientifiquement prouvée[s] »1. Le syndicat de médecins Avenir Spé-Le Bloc estime dans ses réponses au questionnaire du rapporteur qu’« au vu des difficultés de financement global de la santé, il parait tout à fait incompréhensible de payer des activités dont l’utilité et la pertinence ne sont pas scientifiquement établies ». Le syndicat national des masseurs-kinésithérapeutes rééducateurs avance, dans le même esprit, que « la définition d’un panier AMC doit tenir compte des données scientifiques et ne pas se baser sur la seule volonté de la population ou sur un effet de mode »2.
 
@@ -5149,7 +4924,6 @@ C’est pourquoi la mission appelle à ce que les complémentaires santé ne pro
 [^1]: 1 Réponses écrites de la FFMKR au questionnaire du rapporteur. 2 Réponses écrites au questionnaire du rapporteur.
 
 <!-- p. 228 -->
-<!-- entete-page: - 228 - -->
 
 La souscription d’une complémentaire santé se ferait en deux étapes :
 
@@ -5168,7 +4942,6 @@ De fait, la Miviludes (Mission interministérielle de vigilance et de lutte cont
 [^1]: 1 Réponses écrites de la FMF au questionnaire du rapporteur. 2 Réponses écrites de la FFMKR au questionnaire du rapporteur. 3 Source : site de la Miviludes.
 
 <!-- p. 229 -->
-<!-- entete-page: - 229 - -->
 
 Une commission d’enquête sénatoriale constituée en 2012 et présidée par notre collègue Alain Milon avait ainsi appelé à un encadrement rigoureux de ces pratiques, liées à des enjeux financiers considérables, et à une meilleure information du public sur leurs dangers potentiels pour des malades encouragés à mettre fin à leur traitement au profit de pratiques dénuées de fondement scientifique1. La crise sanitaire et le dynamisme des réseaux sociaux, qui offrent une tribune facile aux gourous de toute sorte, ont souligné l’actualité des alertes exprimées il y a plus de dix ans par cette commission.
 
@@ -5179,7 +4952,6 @@ Recommandation. – Organiser un rendez-vous annuel entre les organismes de comp
 [^1]: 1 Dérives thérapeutiques et dérives sectaires : la santé en danger, rapport fait au nom de la commission d’enquête sur l’influence des mouvements à caractère sectaire dans le domaine de la santé par M. Jacques Mézard (n° 480, 2012-2013).
 
 <!-- p. 230 -->
-<!-- entete-page: - 230 - -->
 
 ## III. TROIS EXIGENCES : AMÉLIORER LA SITUATION DES PUBLICS
 
@@ -5212,7 +4984,6 @@ Le déport des salariés des contrats individuels vers les contrats collectifs a
 [^1]: 1 Voir supra. 2 Cas de la portabilité des droits.
 
 <!-- p. 231 -->
-<!-- entete-page: - 231 - -->
 
 Ainsi, une conséquence importante de la réforme a été la concentration du risque sur les contrats individuels. Dans le même mouvement, la diversité des profils de risque couverts en individuel a diminué, entraînant une moindre mutualisation du risque sur ce segment de marché.
 
@@ -5239,7 +5010,6 @@ En effet, le contrat collectif :
 [^1]: 1 Voir supra. 2 Réponses écrites au questionnaire du rapporteur.
 
 <!-- p. 232 -->
-<!-- entete-page: - 232 - -->
 
 Au contraire, le risque concentré sur les assurés en individuel pousse les organismes assureurs à prendre davantage de marges dès lors que le risque a plus de chances de se matérialiser.
 
@@ -5262,7 +5032,6 @@ Le mécanisme de prise en charge similaire prévu dans la fonction publique dans
 [^1]: 1 Voir supra.
 
 <!-- p. 233 -->
-<!-- entete-page: - 233 - -->
 
 Les dispositifs fiscaux en faveur des assurés sont également concentrés sur les actifs. Salariés et indépendants non agricoles1 bénéficient ainsi, si leur contrat de complémentaire santé est solidaire et responsable, d’une déductibilité fiscale des montants versés au titre d’un contrat de complémentaire santé.
 
@@ -5287,7 +5056,6 @@ Dans cette situation, un retraité au-dessus du seuil d’éligibilité à la C2
 [^1]: 1 Il s’agit des contrats « Madelin » (voir supra). 2 Le taux d’effort se définit comme le ratio entre le coût des cotisations à une complémentaire santé et le revenu du ménage. 3 Réponses écrites de la direction de la sécurité sociale au questionnaire du rapporteur. 4 Voir supra pour davantage de détails sur le fonctionnement et le public visé par la C2S.
 
 <!-- p. 234 -->
-<!-- entete-page: - 234 - -->
 
 Pour cette raison, ce dispositif, tel qu’il est conçu à ce jour, ne saurait répondre à toutes les situations de difficulté financière à souscrire une complémentaire santé. Les assurés non éligibles à la C2S en raison de leurs revenus, mais dont le taux d’effort est élevé, sont les plus pénalisés, a fortiori lorsqu’ils ne disposent pas de la déductibilité fiscale ou des aides de leur employeur.
 
@@ -5300,7 +5068,6 @@ Tarification des contrats individuels
 Source : Haut Conseil de la famille, de l’enfance et de l’âge, Conseil de l’âge, « L’incidence des réformes du « 100 % santé » et de la complémentaire santé solidaire pour les personnes âgées », note, 17 avril 2020, d’après la Drees, 2019
 
 <!-- p. 235 -->
-<!-- entete-page: - 235 - -->
 
 ## 3. Une nécessité : améliorer l’accès à la complémentaire santé pour les exclus des contrats collectifs
 
@@ -5325,7 +5092,6 @@ La mission d’information souhaite améliorer l’accès des retraités aux com
 [^1]: 1 Voir supra. 2 Voir supra.
 
 <!-- p. 236 -->
-<!-- entete-page: - 236 - -->
 
 - La mission a constaté que la mise en œuvre de l’obligation de souscrire au contrat collectif de son employeur avait engendré une démutualisation et une perte de solidarité intergénérationnelle entre les assurés actifs d’une part, et les inactifs de l’autre – dont les premiers perdants sont les retraités.
 
@@ -5340,7 +5106,6 @@ Recommandation. – Mandater les partenaires sociaux pour réviser les mécanism
 [^1]: 1 Décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 22 ; arrêté du 30 mai 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l’État, article 6.
 
 <!-- p. 237 -->
-<!-- entete-page: - 237 - -->
 
 Afin de prendre en compte la spécificité de la situation des retraités et de leur permettre de souscrire à un contrat de complémentaire santé avec un taux de charge plafonné, la mission propose de créer une C2S dédiée aux seniors.
 
@@ -5363,7 +5128,6 @@ Recommandation. – Afin de leur garantir un taux d’effort raisonnable, créer
 [^1]: 1 La mission d’information estime que le principe d’égalité ne devrait pas s’opposer à la création de la C2S seniors, compte tenu de la spécificité de situation liée, au regard de la souscription d’une complémentaire santé, à l’âge et à la retraite.
 
 <!-- p. 238 -->
-<!-- entete-page: - 238 - -->
 
 b) Encourager le recours à la complémentaire santé pour les non-salariés
 
@@ -5390,7 +5154,6 @@ Alors que les indépendants présentent des taux d’affiliation à des complém
 [^1]: 1 Si leur degré de gravité n’excède pas un certain seuil et si elles ne figurent pas dans un tableau de maladies professionnelles. 2 HCAAM, 2022, « Quatre scénarios polaires d’évolution de l’articulation entre Sécurité sociale et Assurance maladie complémentaire ».
 
 <!-- p. 239 -->
-<!-- entete-page: - 239 - -->
 
 Le dispositif Help !, créé en 2022 à destination des indépendants en difficulté, peut être un relais intéressant pour mieux les accompagner dans leur accès aux droits.
 
@@ -5417,7 +5180,6 @@ Depuis les années 1980, le législateur s’est engagé pour garantir les droit
 [^1]: 1 Source : entreprendre.service-public.fr
 
 <!-- p. 240 -->
-<!-- entete-page: - 240 - -->
 
 (1) La protection contre les ruptures de couverture complémentaire
 
@@ -5442,7 +5204,6 @@ Ces dispositions ont renforcé les droits des consommateurs, en leur permettant 
 [^1]: 1 Article L. 911-8 du code de la sécurité sociale. 2 Loi n° 2019-733 du 14 juillet 2019 relative au droit de résiliation sans frais de contrats de complémentaire santé et décret n° 2020-1438 du 24 novembre 2020 relatif au droit de résiliation sans frais de contrats de complémentaire santé. 3 Cette loi ne s’applique toutefois pas si le contrat assure également le souscripteur contre certains dommages, comme les dommages aux biens. 4 Loi n° 2014-344 du 17 mars 2014 relative à la consommation.
 
 <!-- p. 241 -->
-<!-- entete-page: - 241 - -->
 
 Selon le bilan de la résiliation infra-annuelle effectué par le CCSF1, le premier motif de résiliation est le prix des contrats et le souhait de l’assuré de trouver une couverture santé moins chère. La moitié des résiliations sont le fait d’assurés de plus de 62 ans.
 
@@ -5461,7 +5222,6 @@ Recommandation. – Moderniser les cartes de mutuelles et les systèmes d’info
 [^2]: 2 Voir supra.
 
 <!-- p. 242 -->
-<!-- entete-page: - 242 - -->
 
 (3) La progression du droit d’information des assurés
 
@@ -5482,7 +5242,6 @@ Pour autant, la complexité provient aussi d’une insuffisante harmonisation de
 [^1]: 1 Articles L. 141-4 du code des assurances et L. 932-6 du code de la sécurité sociale. 2 Réponses écrites de la direction de la sécurité sociale au questionnaire du rapporteur. 3 Réponses écrites de France Assureurs au questionnaire du rapporteur 4 Compte rendu du 15 mai 2024.
 
 <!-- p. 243 -->
-<!-- entete-page: - 243 - -->
 
 Exemple d’un tableau de garanties de complémentaire santé
 
@@ -5499,7 +5258,6 @@ Dans un avis du 19 juin 2018, le CCSF « insiste sur l’importance d’une appl
 [^1]: 1 Article L. 614-1 du code monétaire et financier.
 
 <!-- p. 244 -->
-<!-- entete-page: - 244 - -->
 
 Source : Avis du CCSF en date du 19 juin 2018
 
@@ -5514,7 +5272,6 @@ Suite à cet avis de 2018, l’Unocam, la Mutualité Française, France Assureur
 [^1]: 1 Avis du CCSF en date du 10 décembre 2019.
 
 <!-- p. 245 -->
-<!-- entete-page: - 245 - -->
 
 Dans un nouvel avis du 10 décembre 2019, le CCSF :
 
@@ -5541,7 +5298,6 @@ Cette forme de satisfecit n’a pas pleinement convaincu le rapporteur. Dans le 
 [^1]: 1 Réponses écrites de l’UFC-Que choisir au questionnaire du rapporteur.
 
 <!-- p. 246 -->
-<!-- entete-page: - 246 - -->
 
 Même si les garanties sont, effectivement, disponibles et accessibles en ligne, la mission d’information a effectivement pu constater que ces tableaux ne sont pas nécessairement mis en avant sur les sites. Dans les faits, on ne peut les trouver que si on les cherche, ce qui suppose de connaître leur existence.
 
@@ -5558,7 +5314,6 @@ Les médiateurs des complémentaires santé auditionnés par la mission d’info
 [^1]: 1 Réponses écrites de l’UFC-Que choisir au questionnaire du rapporteur 2 Selon le médiateur de la protection sociale (compte rendu de l’audition des médiateurs, 15 mai 2024). 3 Compte rendu du 15 mai 2024.
 
 <!-- p. 247 -->
-<!-- entete-page: - 247 - -->
 
 Le rôle des médiateurs
 
@@ -5583,7 +5338,6 @@ Les principales causes des réclamations sont :
 [^1]: 1 Article L. 611-1 du code de la consommation. 2 Ou, en cas de non-réponse de l’organisme assureur, deux mois après la réclamation. 3 Articles L. 611-3 et L. 611-4 du code de la consommation. 4 Article L. 612-2 du code de la consommation. 5 Ce délai peut toutefois être prolongé si le dossier est complexe. 6 Compte rendu du 15 mai 2024.
 
 <!-- p. 248 -->
-<!-- entete-page: - 248 - -->
 
 - une forme de consumérisme des assurés, le médiateur de la Mutualité indiquant que les auteurs « considèrent souvent que les prestations prévues par leur garantie sont un dû. Même si les conditions de délivrance de la prestation prévue au contrat ne sont pas toujours remplies, ils estiment y avoir droit ». Cette dynamique est alimentée, selon le médiateur de la protection sociale, par l’obligation de souscrire au contrat collectif de l’employeur, les salariés estimant « qu’ils cotisent à la complémentaire santé comme ils cotisent à la sécurité sociale » et considèrent donc « normal que la complémentaire santé complète totalement la prise en charge des soins exposés »1 ;
 
@@ -5604,7 +5358,6 @@ En outre, le manque de lisibilité des contrats rend difficile, pour les non-ini
 [^2]: 2 Voir supra. 3 Compte rendu du 27 mars 2024.
 
 <!-- p. 249 -->
-<!-- entete-page: - 249 - -->
 
 Recommandation. – Poursuivre les efforts d’amélioration de la lisibilité des contrats :
 
@@ -5637,7 +5390,6 @@ Pour pallier ce problème, deux principales instances inter-complémentaires for
 [^1]: 1 Loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie.
 
 <!-- p. 250 -->
-<!-- entete-page: - 250 - -->
 
 La loi de 2004 avait fixé des objectifs clairs mais ambitieux à l’Unocam, chargée de rendre des avis sur les décisions relatives au ticket modérateur et de participer aux négociations conventionnelles associant l’AMO et les représentants des professionnels de santé1. En 2022 et 2023, l’Unocam a approfondi son investissement dans son rôle de partenaire conventionnel, en devenant cosignataire de plusieurs conventions avec des professions de santé pour lesquelles le financement AMC est minoritaire – notamment celle des masseurs-kinésithérapeutes. L’Unocam est également chargée de rendre des avis sur les projets de loi relatifs à l’assurance maladie et sur les PLFSS depuis la loi de financement de la sécurité sociale pour 20072.
 
@@ -5660,7 +5412,6 @@ Plus de vingt ans après la promulgation de la loi sur l’assurance maladie qui
 [^4]: 4 Voir supra.
 
 <!-- p. 251 -->
-<!-- entete-page: - 251 - -->
 
 Compte tenu des défis auxquels est confronté notre système de santé, notamment financiers, une approche partenariale est réellement indispensable. Le président du groupe Harmonie mutuelle a estimé, lors de son audition par la mission, que « pour réussir ce défi, qui est celui de notre système de santé dans son ensemble, nous avons une conviction forte et partagée, celle d’agir en complémentarité des pouvoirs publics et des parties prenantes sur des sujets aussi majeurs et structurants que la prévention, la lutte contre la fraude, la régulation des prix en santé. Il nous faut chercher ces complémentarités. Chacun doit être à sa place, là où il est le plus efficient, car nos défis sont communs. Il est illusoire de croire que nous les affronterons en ignorant les acteurs qui nous entourent »1. Le rapporteur souscrit pleinement à ces propos.
 
@@ -5677,7 +5428,6 @@ L’Unocam est certes invitée à réagir au coup par coup à des décisions mod
 [^3]: 3 Voir infra.
 
 <!-- p. 252 -->
-<!-- entete-page: - 252 - -->
 
 - En outre, l’Unocam comme l’inter AMC sont des personnes morales uniques, représentant pourtant une diversité d’intérêts incarnée par les trois familles de complémentaires santé. Ces instances internalisent les divergences qui peuvent exister entre les familles, même si le consensus n’est pas une condition sine qua non au fonctionnement de l’Unocam1. Leur légitimité à engager les complémentaires santé sur des sujets de discorde entre familles de complémentaire santé est donc limitée.
 
@@ -5694,7 +5444,6 @@ Elle estime également souhaitable que le régime local d’assurance maladie d�
 [^1]: 1 La décision par l’Unocam de signer une convention ou un avenant est prise par le conseil de l’Unocam, le cas échéant avec une majorité de 60 % lorsque l’AMC est financeur majoritaire de la profession. 2 Source : communiqué de presse publié à l’issue de la première réunion du CDoc (François Braun, ministre de la Santé et de la Prévention, a installé hier un comité de dialogue avec les organismes complémentaires (CDoc) - Ministère du travail, de la santé et des solidarités (sante.gouv.fr)) 3 La réunion de juin 2024, qui aurait dû porter sur le contrat solidaire et responsable, a été annulée.
 
 <!-- p. 253 -->
-<!-- entete-page: - 253 - -->
 
 Recommandation. – Institutionnaliser le Comité de dialogue avec les organismes complémentaires (CDoc) et en faire un comité de dialogue trimestriel, dont l’ordre du jour et la feuille de route sont définis conjointement par le Gouvernement, l’Assurance maladie et les complémentaires santé. Y associer le régime local d’assurance maladie d’Alsace-Moselle lorsque l’ordre du jour le justifie.
 
@@ -5719,7 +5468,6 @@ Selon l’organisation décrite par France Assureurs, l’AMO et l’AMC luttent
 « Les assureurs disposent de leur propre mécanisme de lutte contre la fraude (en interne ou de façon mutualisée via l’ALFA, l’agence de lutte contre la fraude à l’assurance), détectent et agissent pour lutter contre la fraude (ponctuelle – facturation d’actes fictifs par exemple ou organisée de type édition de fausses ordonnances et de fausses factures).
 
 <!-- p. 254 -->
-<!-- entete-page: - 254 - -->
 
 De son côté, l’assurance maladie a diligenté des actions fortes dans les domaines de l’optique et de l’audiologie. Nous en prenons connaissance par la presse et les données communiquées sont insuffisantes pour permettre aux organismes complémentaires de faire un recours et de récupérer les indus qui leur reviennent.
 
@@ -5742,7 +5490,6 @@ La mission a identifié deux principales causes à cette situation sous-optimale
 [^1]: 1 Réponses écrites de France Assureurs au questionnaire du rapporteur. 2 Source : dossier de presse de l’assurance maladie : 2024-03-28-DP-LCF.pdf (ameli.fr) 3 Compte rendu du 16 mai 2024.
 
 <!-- p. 255 -->
-<!-- entete-page: - 255 - -->
 
 - d’autre part, de l’aveu même de la direction de la sécurité sociale, « les relations entre AMO et AMC sont également rendues complexes par des difficultés d’ordre juridique en matière d’échange de données. […] Une amélioration du cadre juridique pourrait permettre d’approfondir la coopération entre AMO et AMC en matière de lutte contre la fraude. »1.
 
@@ -5761,7 +5508,6 @@ Les articles L. 114-9 à L. 114-22-2 du code de la sécurité sociale qui défin
 [^1]: 1 Réponses écrites de la direction de la sécurité sociale au questionnaire du rapporteur. 2 Compte rendu du 16 mai 2024. 3 Compte rendu du 10 avril 2024.
 
 <!-- p. 256 -->
-<!-- entete-page: - 256 - -->
 
 Selon France Assureurs, cette « base légale pour un échange d’informations sur la fraude [n’est] ni suffisante ni opérante »1. Le directeur général de la Cnam ne voit pour sa part « que des avantages à ce que l’on partage mieux avec les complémentaires santé les éléments dont nous disposons » pour renforcer la lutte contre la fraude2.
 
@@ -5786,7 +5532,6 @@ Dans un rapport de 20213, la Cour des comptes a pointé du doigt « des résulta
 [^3]: 3 Cour des comptes, La politique de prévention en santé, novembre 2021.
 
 <!-- p. 257 -->
-<!-- entete-page: - 257 - -->
 
 Plusieurs pathologies sont emblématiques à la fois de l’intérêt de développer la portée et l’efficience de la politique de prévention, et de l’insuffisance des mesures aujourd’hui mises en œuvre :
 
@@ -5811,7 +5556,6 @@ Indépendamment de la problématique du partage de données, il semble indispens
 [^1]: 1 Compte rendu du 16 mai 2024.
 
 <!-- p. 258 -->
-<!-- entete-page: - 258 - -->
 
 Cette répartition est aujourd’hui difficilement lisible pour les assurés, de sorte que l’efficience de l’action des complémentaires santé fait parfois l’objet de réserves. L’union syndicale de médecins Avenir Spé-Le Bloc estime ainsi que « l’action des complémentaires en termes de prévention, bien que portant sur de vrais enjeux de santé publique, paraît dispersée, déconnectée des parcours de soins et donc peu efficiente, parfois redondante avec des actions publiques et paraissant bien souvent plus être un affichage marketing qu’une action de fond »1.
 
@@ -5832,7 +5576,6 @@ C’est le cas de certains vaccins3, mais également des dépistages organisés 
 [^2]: 2 Hépatite B, coqueluche, diphtérie, tétanos, poliomyélite, etc… 3 Il en va ainsi du vaccin rougeole-oreillons-rubéole pour les jeunes jusqu’à 17 ans révolus, du vaccin contre la grippe saisonnière pour les populations pour lesquelles la vaccination est recommandée, pour le vaccin contre le papillomavirus humain dans le cadre du programme de vaccination au collège, notamment.
 
 <!-- p. 259 -->
-<!-- entete-page: - 259 - -->
 
 Le programme de prévention bucco-dentaire, qui remplacera M’T Dents à compter de 2025, sera toutefois cofinancé et co-porté par l’assurance maladie complémentaire. Ce programme présente, grâce au cofinancement, une ambition accrue qui permettra de diminuer l’espacement entre les consultations et d’élargir le champ des bénéficiaires. Bien que, comme vu plus haut, l’existence d’un reste à charge après AMO puisse avoir un effet dissuasif sur le recours pour les assurés dépourvus de complémentaire santé, France Assureurs estime également que le co-portage AMO/AMC permettra d’améliorer le taux de recours à ces consultations, « chaque acteur utilisant son canal d’information et ses démarches « d’aller vers » pour convaincre le maximum de nos concitoyens, et notamment ceux les plus éloignés des soins, de participer »1.
 
@@ -5849,14 +5592,12 @@ Dans cet esprit, le directeur général de la Cnam a estimé lors de son auditio
 [^1]: 1 Réponses écrites de France Assureurs au questionnaire du rapporteur. 2 Réponses écrites de France Assos Santé au questionnaire du rapporteur. 3 Compte rendu du 9 avril 2024.
 
 <!-- p. 260 -->
-<!-- entete-page: - 260 - -->
 
 Il convient donc de mettre en place une stratégie coordonnée en matière de prévention, dans une logique pluriannuelle et dans un esprit de complémentarité entre AMO et AMC. Une telle stratégie suppose aussi la définition d’objectifs quantifiés, la détermination de moyens adaptés et d’une évaluation rigoureuse des résultats obtenus.
 
 Recommandation. – Mettre en place une politique pluriannuelle nationale de prévention déclinant de manière coordonnée et cohérente, pour chaque priorité définie, le rôle attendu de chaque acteur, dans un esprit de complémentarité entre AMO et AMC, et en faisant toute la clarté sur les objectifs, les moyens et l’évaluation des résultats.
 
 <!-- p. 261 -->
-<!-- entete-page: - 261 - -->
 
 # TRAVAUX DE LA MISSION
 
@@ -5883,7 +5624,6 @@ Nous devons procéder à la désignation des membres de notre bureau, en commen�
 La mission d’information procède à la désignation de sa présidente, Mme Marie-Claire Carrère-Gée.
 
 <!-- p. 262 -->
-<!-- entete-page: - 262 - -->
 
 - Présidence de Mme Marie-Claire Carrère-Gée, présidente -
 
@@ -5906,7 +5646,6 @@ Mme Marie-Claire Carrère-Gée, présidente. – Nous procédons à présent à 
 Compte tenu de la désignation du président et du rapporteur, la répartition des postes de vice-président et de secrétaire est la suivante : pour le groupe Les Républicains, un vice-président et un secrétaire ; pour le groupe Socialiste, Écologiste et Républicain, deux vice-présidents ; pour le groupe Union Centriste, un vice-président et un secrétaire ; pour le groupe Communiste Républicain Citoyen et Écologiste – Kanaky, un vice-président ; pour le groupe Les Indépendants – République et Territoires, un vice-président ; pour le groupe Écologiste – Solidarité et Territoires, un vice-président. Le groupe RDPI est représenté au bureau par le rapporteur.
 
 <!-- p. 263 -->
-<!-- entete-page: - 263 - -->
 
 Pour les fonctions de vice-président, j’ai reçu les candidatures suivantes : pour le groupe Union Centriste, M. Jean-Michel Arnaud ; pour le groupe Les Républicains, Mme Corinne Imbert ; pour le groupe Socialiste, Écologiste et Républicain, Mme Annie Le Houérou et Mme Émilienne Poumirol. Siégeront également au bureau en tant que vice-présidents : pour le groupe du Rassemblement Démocratique et Social Européen, M. Bernard Fialaire ; pour le groupe Les Indépendants – République et Territoires, Mme Marie-Claude Lermytte ; pour le groupe Communiste Républicain Citoyen et Écologiste – Kanaky, Mme Silvana Silvani ; pour le groupe Écologiste – Solidarité et Territoires, Mme Anne Souyris.
 
@@ -5925,7 +5664,6 @@ L’un des objectifs de cette mission est de déterminer les causes des augmenta
 Peut-être serait-il également utile de procéder à des analyses comparées au niveau européen : comment fonctionnent l’équivalent des complémentaires chez nos voisins ? Quel type de cotisations ? Quel type de prise en charge ?
 
 <!-- p. 264 -->
-<!-- entete-page: - 264 - -->
 
 Je souhaite que nos travaux puissent déboucher sur des préconisations et des solutions pour réduire le gap sur les complémentaires santé entre les actifs et les retraités, afin d’éviter les renoncements aux soins et les baisses de pouvoir d’achat dues aux augmentations de cotisations. Ce sera l’un des enjeux de nos auditions et réflexions.
 
@@ -5950,7 +5688,6 @@ Mme Marie-Claire Carrère-Gée, présidente. – Nous procéderons à une analys
 Même remarque s’agissant des dépassements d’honoraires : il faut identifier finement ce qui est remboursé par la sécurité sociale et ce qui ne l’est pas, ce qui est pris en charge par les complémentaires et ce qui ne l’est pas… À ma connaissance, ce travail n’a pas été fait. Ce sera l’un des objets de notre mission.
 
 <!-- p. 265 -->
-<!-- entete-page: - 265 - -->
 
 Le pouvoir d’achat est la résultante de multiples facteurs. Il nous faudra aller creuser différents sujets.
 
@@ -5973,7 +5710,6 @@ Je vous annonce, par ailleurs, que l’audition de l’actuel ministre chargé d
 Nous vous proposons donc de reporter l’examen de notre rapport au mois de septembre prochain, dès que nous y verrons plus clair sur le plan politique. Avant de retenir une date précise, nous souhaiterions entendre nouveau ministre chargé de la santé. Nous veillerons à ce que la date retenue pour l’examen du rapport ne coïncide pas avec les journées parlementaires. Nous gardons aussi à l’esprit que les Jeux Paralympiques s’achèveront le 8 septembre.
 
 <!-- p. 266 -->
-<!-- entete-page: - 266 - -->
 
 M. André Reichardt. – J’abonde dans votre sens : l’objet de la mission d’information est sensible. Il concerne le pouvoir d’achat des Français. Il convient de trouver la bonne date pour être en mesure d’attirer l’attention du futur Gouvernement sur nos recommandations. Mettons à profit le temps dont nous disposons pour approfondir nos réflexions sur le sujet ; nous avons en effet jusqu’à la fin du mois de septembre, le cas échéant, pour rendre notre rapport.
 
@@ -5996,7 +5732,6 @@ Je précise que, conformément aux usages dans le cadre d’une mission commune 
 Nous reviendrons vers vous lorsque nous en saurons plus sur le calendrier.
 
 <!-- p. 267 -->
-<!-- entete-page: - 267 - -->
 
 ## III. EXAMEN DU RAPPORT
 
@@ -6021,7 +5756,6 @@ Parallèlement à ces auditions, des contributions écrites de qualité ont subs
 En outre, la mission d’information a mis en place au mois d’avril, sur le site du Sénat, une consultation des élus locaux sur le thème des mutuelles que l’on qualifie par commodité de « communales », même si l’échelon municipal n’est pas le seul concerné.
 
 <!-- p. 268 -->
-<!-- entete-page: - 268 - -->
 
 Je précise pour finir que les groupes, s’ils le souhaitent, pourront adresser au secrétariat d’éventuelles contributions écrites destinées à faire état, le cas échéant, de positions spécifiques. Ces contributions seront, conformément aux usages, annexées au rapport. Le délai limite de l’envoi au secrétariat de ces documents est fixé au jeudi 26 septembre à 11 h 30.
 
@@ -6040,7 +5774,6 @@ Comme vous le savez tous, l’assurance maladie obligatoire constitue une base c
 Une couverture de base est toutefois proposée aux plus démunis, gratuitement ou en contrepartie d’une participation modérée : la complémentaire santé solidaire (C2S), dont bénéficient près de 7,5 millions de personnes, mais qui affiche malheureusement un taux de non-recours très important, estimé à 44 % au total en 2021.
 
 <!-- p. 269 -->
-<!-- entete-page: - 269 - -->
 
 Il nous paraît nécessaire, à cet égard, de poursuivre la dynamique de simplification de l’accès à la C2S engagée ces dernières années dans le cadre de la « solidarité à la source ». De même, la méconnaissance du dispositif constituant l’un des principaux facteurs de non-recours, nous estimons que les futurs retraités devraient, lorsque le montant attendu de leur pension le justifie, être systématiquement informés de leur éventuelle éligibilité à la C2S en amont de la liquidation de leur pension. C’est la recommandation n° 10.
 
@@ -6053,7 +5786,6 @@ Quoi qu’il en soit, et pour nous replacer dans une perspective plus globale, l
 L’organisation de l’assurance maladie en France aboutit ainsi à un double niveau de facturation des dépenses de santé, car l’AMO et l’AMC interviennent sur le même panier de soins et de biens. Cette organisation contraste avec les systèmes de prise en charge adoptés par certains de nos voisins européens, où l’AMO prend en charge un panier de soins de base différent de celui sur lequel intervient l’assurance privée. Ce panier exclut généralement l’optique, les prothèses dentaires et les audioprothèses qui relèvent principalement, dans cette logique, des acteurs privés.
 
 <!-- p. 270 -->
-<!-- entete-page: - 270 - -->
 
 Le système français qui, de l’aveu même du directeur général de la Caisse nationale d’assurance maladie (Cnam), ne serait pas structuré de la même façon s’il fallait aujourd’hui repartir de zéro, induit dès lors une certaine complexité, tant pour les assurés que pour les professionnels de santé, ainsi qu’une perte d’efficience.
 
@@ -6068,7 +5800,6 @@ De même, le taux d’effort, c’est-à-dire la somme du reste à charge après
 C’est dans ce contexte que sont intervenues en 2023 et 2024 des hausses importantes des tarifs des complémentaires santé, de l’ordre de 8 % à 10 % selon les estimations. Il s’est avéré particulièrement difficile de chiffrer ces augmentations avec précision, à défaut de disposer de données publiques et établies sur les mêmes bases. Seule certitude : la hausse des cotisations entraîne de sensibles difficultés pour de nombreux Français, en particulier parmi les retraités.
 
 <!-- p. 271 -->
-<!-- entete-page: - 271 - -->
 
 Ce sont, précisément, les récentes hausses tarifaires des complémentaires santé qui sont à l’origine de la création de cette mission d’information. Ces hausses sont-elles justifiées ? Quelles en sont les causes principales ? Comment y remédier, notamment pour les populations les plus exposées, en premier lieu les seniors ?
 
@@ -6083,7 +5814,6 @@ Une fois ce constat posé, nous nous sommes donc attachés à faire l’inventai
 Dans un contexte de vieillissement démographique, les Ocam sont particulièrement sollicités. Les soins sont de plus en plus nombreux, et il a été procédé au cours de la période récente à des revalorisations des tarifs hospitaliers et conventionnels pour les professionnels de ville – des mesures ô combien justifiées, mais qui contribuent, bien sûr, à augmenter les montants à prendre en charge par les complémentaires santé, pour près d’un milliard d’euros après montée en charge.
 
 <!-- p. 272 -->
-<!-- entete-page: - 272 - -->
 
 Le cumul du vieillissement et de la hausse du coût des actes en santé explique que les dépenses de santé par personne et par an aient augmenté de 1 257 euros en vingt ans ; et cet écart est supporté par les trois piliers du financement de la santé : l’AMO, l’AMC et les ménages.
 
@@ -6098,7 +5828,6 @@ Nous estimons donc nécessaire, sans réduire les protections en santé, de rece
 L’autre sujet déterminant pour expliquer la hausse des prestations est le déploiement du 100 % santé depuis 2019. Par une action concertée de l’AMO et de l’AMC en dentaire, en audiologie et en optique, cette réforme a permis la définition de paniers de soins sans reste à charge pour l’assuré. Elle est à l’origine d’un net progrès de l’équipement et d’une diminution de 20 points du reste à charge moyen en dentaire et en audiologie, dont il faut se féliciter.
 
 <!-- p. 273 -->
-<!-- entete-page: - 273 - -->
 
 Toutefois, l’équilibre financier de la réforme, qui reposait sur des économies ambitieuses en optique, a été compromis par ses résultats mitigés dans ce secteur qui semblent liés, notamment, à un manque d’engagement de certains professionnels. Malgré les signaux d’alerte lancés dès 2022 par la Cour des comptes, aucune mesure corrective n’a été mise en œuvre pour endiguer le dérapage du coût du 100 % santé pour les complémentaires. En conséquence, dans les deux ans suivant le déploiement de la réforme, les prestations versées par les Ocam sur les trois postes du 100 % santé ont augmenté de 1,6 milliard d’euros selon l’Union nationale des Ocam (Unocam). Nous appelons donc à établir un bilan partagé de la réforme avant toute extension de son périmètre. C’est la recommandation n° 17. Je pense aussi au sujet de la lutte contre la fraude : on a pu détecter des fraudes, mais non liées à l’AMO ; il n’y a donc pas eu de sanctions contre les professionnels qui abusaient parfois du 100 % santé.
 
@@ -6111,7 +5840,6 @@ A contrario, un facteur rarement évoqué par les complémentaires santé pour e
 En réponse à une demande en évolution rapide, les complémentaires santé proposent des garanties toujours plus couvrantes pour des frais d’ostéopathie ou d’acupuncture par exemple, souvent sous la forme de forfaits annuels en euros ou en nombre de séances. Cette présentation, bien plus parlante que celle des garanties en santé, fait de l’offre en « médecines douces » un argument marketing d’autant plus déterminant que le contrat solidaire et responsable a restreint la possibilité, pour les Ocam, de différencier les contrats proposés sur le champ strict de la santé. Les prestations à la périphérie des soins de santé sont donc presque devenues un incontournable, y compris dans les contrats les moins couvrants, alors même que l’efficacité thérapeutique de ces pratiques n’est pas toujours avérée. Résultat : le montant pris en charge par les complémentaires santé pour les prestations connexes à la santé a quintuplé en huit ans, et atteint désormais 1 milliard d’euros pour les complémentaires. Cette évolution n’a rien d’anodin : elle dépasse par exemple largement le montant du transfert de charges en dentaire.
 
 <!-- p. 274 -->
-<!-- entete-page: - 274 - -->
 
 Afin d’endiguer cette évolution et de diminuer le coût de la complémentaire santé pour les assurés qui n’ont pas recours aux médecines dites « douces », nous proposons de rendre optionnelle la couverture pour ces prestations et de sortir ces garanties du contrat solidaire et responsable. La souscription d’une complémentaire santé se ferait alors en deux étapes : d’abord, l’assuré choisirait ses garanties en santé, le cas échéant avec un taux de taxe de solidarité additionnelle (TSA) réduit si celles-ci s’inscrivent dans le cadre du contrat solidaire et responsable ; puis il choisirait, s’il le souhaite, une option pour bénéficier d’une prise en charge sur les prestations à la périphérie de la santé, qui serait quant à elle soumise au taux plein de TSA. C’est la recommandation n° 4.
 
@@ -6120,7 +5848,6 @@ L’absence de véritable contrôle des pratiques sur le champ des prestations p
 L’augmentation des prestations versées n’explique toutefois pas, seule, l’intégralité de l’accroissement des charges des complémentaires santé. Celles-ci sont également portées par des frais de gestion dont le montant a évolué de manière dynamique sur les dernières années et atteint, en 2022, 7,8 milliards d’euros, soit 20 % des cotisations récoltées. Les frais de gestion se répartissent en trois catégories : frais d’acquisition, engagés pour faire souscrire de nouveaux clients ; frais d’administration liés à la gestion courante des contrats et au recouvrement ; et frais de gestion des sinistres, qui correspondent aux frais liés au traitement des dossiers. La ventilation et le niveau des frais de gestion varient selon les familles de complémentaires : les institutions de prévoyance, spécialisées dans les contrats collectifs, moins coûteux en gestion, parviennent par exemple à limiter leurs frais de gestion à 14 %.
 
 <!-- p. 275 -->
-<!-- entete-page: - 275 - -->
 
 Avant toute chose, il me revient de clarifier un point : les 20 % de frais de gestion des complémentaires santé ne sauraient validement être comparés aux 5 % de l’assurance maladie, comme on peut parfois l’entendre. Un tel parallèle serait excessif : l’AMO, en position monopolistique, n’engage peu ou pas de frais d’acquisition, et n’a pas à sa charge le recouvrement, géré par l’Agence centrale des organismes de sécurité sociale (Acoss), ce qui diminue d’autant ses frais d’administration.
 
@@ -6135,7 +5862,6 @@ En outre, la mission a pu constater l’importance des frais d’acquisition au 
 Les auditions ont également permis de souligner le besoin d’améliorer la transparence en matière de courtage : nous proposerons donc, à la recommandation n° 13, de prévoir une publication isolée des frais de courtage et de généraliser la pratique des conventions de courtage, qui permettent de définir les responsabilités respectives de l’assureur et du courtier.
 
 <!-- p. 276 -->
-<!-- entete-page: - 276 - -->
 
 Nous nous sommes intéressés aussi aux comparateurs en ligne. Ces plateformes font certes œuvre utile en permettant de mieux se repérer dans le « maquis » des contrats proposés. Néanmoins, les comparateurs n’offrent pas une vision complète du marché, tant s’en faut, puisque seules sont référencées les offres des complémentaires partenaires, c’est-à-dire les clientes de ces plateformes. Notre attention a été attirée sur le fait que celles-ci, à des fins commerciales, demandent aux internautes de renseigner des données personnelles non nécessaires à la comparaison des contrats – une pratique qu’il conviendrait de proscrire. La recommandation n° 14 tend donc à limiter au strict nécessaire les données qui doivent être communiquées lors d’une première recherche en ligne.
 
@@ -6148,7 +5874,6 @@ Les contrats collectifs obligatoires en entreprise et, demain, dans la fonction 
 Alors même que les inactifs souscrivent des contrats individuels en moyenne plus chers et moins couvrants, les aides à la souscription sont concentrées sur les actifs, qu’il s’agisse de la participation de l’employeur aux contrats collectifs ou de la déductibilité fiscale des cotisations, notamment dans le cadre des contrats « Madelin » aujourd’hui destinés aux indépendants. À cet égard, le projet de rapport estime souhaitable, à la recommandation n° 5, d’élargir le bénéfice de cette déductibilité aux non-salariés agricoles afin de diminuer leur taux d’effort et d’améliorer leur couverture.
 
 <!-- p. 277 -->
-<!-- entete-page: - 277 - -->
 
 Parmi les assurés en individuel, la situation des retraités doit être suivie avec une attention particulière. Le passage à la retraite entraîne en effet un « triple effet ciseaux », avec à la fois une diminution de revenus, la perte des aides à la souscription et des augmentations de tarifs liées à l’âge. Seule la C2S peut permettre aux retraités d’accéder à une complémentaire santé à un coût raisonnable, mais celle-ci ne couvre pas tous les seniors ayant des difficultés financières à s’affilier sur le marché, puisqu’elle n’est pas adaptée à leurs spécificités.
 
@@ -6161,7 +5886,6 @@ En outre, le développement des contrats collectifs a engendré une démutualisa
 Il est également indiqué dans le rapport que le défaut de lisibilité des offres des complémentaires santé peut pousser certains assurés à choisir des contrats inutilement onéreux. Si la difficulté à comprendre les offres est le reflet de la complexité de notre système de santé à deux étages, un travail de clarification a été instauré sous l’égide du comité consultatif du secteur financier (CCSF), notamment avec l’harmonisation des libellés des postes de remboursement et l’institution d’une liste de cas-types faisant apparaître, pour des actes donnés, le niveau de remboursement AMO, AMC et le reste à charge.
 
 <!-- p. 278 -->
-<!-- entete-page: - 278 - -->
 
 Toutefois, nous avons pu constater que certaines recommandations du comité pour améliorer l’information des assurés, pourtant répétées année après année d’une manière presque incantatoire, n’étaient toujours pas mises en œuvre : par exemple, la présentation des garanties en euros et non plus en pourcentage. La recommandation n° 12 vise à contraindre les complémentaires à appliquer ces recommandations.
 
@@ -6176,7 +5900,6 @@ Par conséquent, la recommandation n° 18 appelle à institutionnaliser le CDOC 
 Si j’estime que les 22 propositions qui concluent le projet de rapport sont de nature à améliorer l’efficacité, l’équité et la mutualisation du système des complémentaires santé, au service de tarifs maîtrisés pour tous, je ne saurais céder à aucun triomphalisme. L’objet de ces propositions est de maîtriser la hausse des tarifs, de la rendre soutenable, et non pas de l’éviter. Les auditions ont bien montré que dans un cadre financier contraint de toute part, avec des prélèvements obligatoires élevés, une branche maladie en déficit historique et des complémentaires santé qui peinent à atteindre l’équilibre économique, il ne pourrait pas exister de remède miracle pour faire cesser la hausse des tarifs des complémentaires santé.
 
 <!-- p. 279 -->
-<!-- entete-page: - 279 - -->
 
 Cela mène à un écueil que je redoute : la lassitude que pourrait provoquer l’augmentation progressive de la charge financière de la couverture en santé, et le risque que celle-ci pousse les assurés à réduire leur niveau de protection. Pour améliorer le consentement des Français à l’impôt et aux dépenses contraintes associées à la santé, il importe de renforcer leur information sur le coût réel de la santé, que de nombreux concitoyens sous-estiment. On pourrait par ailleurs faire de même pour l’ensemble des services publics… C’est pourquoi je préconise par la recommandation n° 15 que soit proposée sur Ameli une information complète des assurés sur le coût des soins qui leur ont été dispensés et le niveau des remboursements perçus.
 
@@ -6187,7 +5910,6 @@ Mme Corinne Imbert, présidente. – Merci de cette présentation très complèt
 M. Bernard Fialaire. – Je félicite le rapporteur pour ce très bon travail, très instructif, même si je rencontre quelques problèmes d’ajustement de chiffres lorsque je compare les pourcentages aux montants donnés, notamment sur les dépenses de santé nationales. Je regrette de n’avoir pu assister à toutes les auditions ; cependant, lorsque je sortais de celles-ci, j’étais dans une situation de malaise absolu : comment fait-on pour supporter, voire accompagner, un système aussi injuste et inefficace – 20 % de frais de gestion, contre 4 % pour la sécurité sociale et 1 % pour l’Alsace-Moselle –, qui rembourse des pratiques thérapeutiques ne reposant sur aucune preuve scientifique, alors que des patients rencontrent des difficultés d’accès aux soins ? Par rapport à ce que ferait une grande sécurité sociale qui rembourserait à 100 %, cela représente une baisse de pouvoir d’achat considérable !
 
 <!-- p. 280 -->
-<!-- entete-page: - 280 - -->
 
 Il est certes très intéressant d’analyser, d’apporter des solutions quasi cosmétiques et administratives, et d’inciter à réaliser des études complémentaires. Ce rapport est parlant : il faut aller vers une grande sécurité sociale. Nous avons plusieurs fois interrogé les intervenants, qui craignent des pertes d’emplois importantes dans le secteur des mutuelles. Mais ces emplois sont déjà bien menacés par l’intelligence artificielle ; ce n’est pas une bonne raison.
 
@@ -6206,7 +5928,6 @@ Si je partage les constats du rapport sur la hausse des cotisations aux contrats
 Je regrette que l’articulation entre l’assurance maladie et les complémentaires, d’une part, et l’organisation des complémentaires, d’autre part, n’ait pas fait l’objet d’une réflexion plus appuyée. Pourtant, deux pistes me semblent pertinentes. Le régime local d’Alsace-Moselle est un exemple de mutualisation poussée du risque, aux frais de gestion extrêmement faibles, dont nous devrions davantage nous inspirer. Si ses taux de cotisation sont légèrement plus élevés que dans le reste du territoire, le reste à charge est moindre : 10 % contre 30 % pour le régime général concernant les cotisations médicales ; 10 % contre 40 % pour les soins dentaires et auxiliaires.
 
 <!-- p. 281 -->
-<!-- entete-page: - 281 - -->
 
 La Cour des comptes, dans une étude commandée par la commission des affaires sociales, qui donna lieu en 2012 à un rapport d’information dont Patricia Schillinger a été rapporteure au nom de la commission, avait examiné ce régime et proposé deux scénarios pour améliorer notre système national : l’élargissement du régime de base au-delà des remboursements qu’il prend actuellement en charge, et la création d’un niveau complémentaire d’assurance maladie obligatoire. S’il reste à expertiser la couverture en assurance complémentaire des assurés du régime local d’Alsace-Moselle, son coût et son efficacité, ladite expérience devrait nous engager à élargir le régime de base.
 
@@ -6217,7 +5938,6 @@ Le Haut Conseil a estimé que ce scénario coûterait aux finances publiques 22,
 Si les mutuelles ont été au cœur de la construction de la sécurité sociale aux XIXe et XXe siècles, le modèle interrogé par ce rapport doit être revu. Le système d’une grande sécurité sociale est un horizon vers lequel nous souhaitons tendre, étant cependant entendu qu’une telle transition de notre système de protection sociale doit s’accompagner d’une unification des branches de la sécurité sociale et du retour de nombreux représentants des travailleurs dans sa gestion. Provoquons un retour au modèle de démocratie sociale de 1946 !
 
 <!-- p. 282 -->
-<!-- entete-page: - 282 - -->
 
 En attendant, bien que cette mission n’ait pas proposé de revoir fondamentalement l’articulation entre complémentaires et assurance maladie, je salue certaines propositions du rapporteur qui vont dans le bon sens, notamment la sortie des médecines « douces » du panier de soins solidaire et responsable, la réduction des frais de gestion et leur transparence, ainsi que la mise en place d’une C2S senior. Pour toutes ces raisons, je m’abstiendrai lors du vote.
 
@@ -6238,7 +5958,6 @@ L’augmentation des tarifs des mutuelles m’a toujours extrêmement choqué. E
 ## Mme Émilienne Poumirol. – Tout à fait !
 
 <!-- p. 283 -->
-<!-- entete-page: - 283 - -->
 
 M. Alain Milon. – Comme de nombreux soins et opérations ont également été retardés, elles n’ont pas eu de frais et ont réalisé des économies considérables qui auraient dû leur permettre soit de rembourser leurs cotisants, soit d’éviter une augmentation des cotisations les années suivantes.
 
@@ -6261,7 +5980,6 @@ Les charges de notre système de santé explosent cette année encore. Il faut a
 Mme Marie-Do Aeschlimann. – Je salue l’important travail réalisé, qui s’imposait. Aux difficultés de l’accès aux soins s’ajoute celle du financement de l’accès aux complémentaires santé. Les plus vulnérables de nos concitoyens – seniors, victimes d’accidents de la vie, personnes aux revenus modestes – sont les premières victimes de ces évolutions, qui contribuent à la complexification croissante et au manque de clarté de l’environnement réglementaire. Il n’y a aucune lisibilité, et vous l’avez bien indiqué lorsqu’il s’agissait de comparer des éléments difficilement comparables…
 
 <!-- p. 284 -->
-<!-- entete-page: - 284 - -->
 
 Je souscris à la plupart des préconisations du rapporteur, qui vont dans le bon sens.
 
@@ -6284,7 +6002,6 @@ Monsieur le rapporteur, vous pourriez informer les citoyens non seulement de ce 
 M. Alain Milon. – Lors du congrès de la Confédération des syndicats médicaux français (CSMF), il y a un an, j’avais indiqué au président de la
 
 <!-- p. 285 -->
-<!-- entete-page: - 285 - -->
 
 Mutualité française ce qui me choquait le plus dans les frais de gestion : le logo de ma précédente mutuelle figurait sur les maillots de foot de Saint-Étienne et sur les bateaux de la Transatlantique, qu’elle finançait… Ce n’est pas le rôle d’une mutuelle !
 
@@ -6303,7 +6020,6 @@ Mme Corinne Imbert, présidente. – De surcroît, contrairement à ce qui prév
 M. Xavier Iacovelli, rapporteur. – Faut-il informer chaque patient du coût réel de la santé ? Nous avons eu un long débat sur cette question : cela peut être un peu culpabilisant. Toutefois, j’estime que le consentement à l’impôt et aux cotisations sociales va de pair avec une réelle connaissance de ce que coûte le système de santé. Certes, pour ne prendre que cet exemple, le prix de chaque médicament délivré en pharmacie est indiqué sur l’ordonnance, mais les caractères sont minuscules. Et je ne dis pas que c’est la faute des pharmaciens ! Avec l’ancien système des vignettes, on savait au moins combien coûtaient les boîtes de médicaments.
 
 <!-- p. 286 -->
-<!-- entete-page: - 286 - -->
 
 Dans le même ordre d’idées, quand on indique à nos concitoyens, qui se plaignent de leur coût, le prix réel d’un repas à la cantine ou d’une place en crèche, bizarrement, même ceux d’entre eux qui gagnent le plus prennent conscience de ce qui est pris en charge par la collectivité...
 
@@ -6324,7 +6040,6 @@ S’agissant de la complémentaire santé solidaire destinée aux seniors, celle
 Un peu moins de 4 % de nos concitoyens ne disposent pas d’une couverture maladie complémentaire. C’est à la fois peu et beaucoup. Or, parmi ceux qui disposent d’une complémentaire, certains se serrent la ceinture pour s’acquitter de leur cotisation alors même qu’ils pourraient bénéficier de la C2S, qu’elle soit gratuite ou contributive. On connaît le taux de non-recours à la C2S : 44 %.
 
 <!-- p. 287 -->
-<!-- entete-page: - 287 - -->
 
 De fait, il faudrait envisager de rendre automatique le bénéfice de la C2S. Certes, ce serait un coût pour l’assurance maladie, mais nos concitoyens concernés auraient un meilleur accès aux soins. C’est pourquoi nous recommandons d’informer systématiquement les nouveaux retraités, le cas échéant, de leur éligibilité à la C2S gratuite ou contributive ou bien à l’éventuelle future C2S senior.
 
@@ -6345,7 +6060,6 @@ M. Xavier Iacovelli, rapporteur. –Nous pourrions intégrer votre remarque au r
 M. Xavier Iacovelli, rapporteur. – Nous avons démontré dans notre rapport que, contrairement à ce que les complémentaires santé tentaient de nous faire croire, la sécurité sociale ne se déchargeait pas sur elles des dépenses de santé. Certes, il existe des transferts de charges, mais, avec le 100 % santé, la sécurité sociale a accru sa prise en charge.
 
 <!-- p. 288 -->
-<!-- entete-page: - 288 - -->
 
 S’agissant des frais de gestion des mutuelles, nous avons cherché à comprendre les raisons pour lesquelles ils ne baissaient pas. Peut-être la sponsorisation d’épreuves sportives est-elle l’une des explications… D’ailleurs, treize des cent plus importantes mutuelles ont fait des efforts et sont parvenues à passer sous le seuil des 12,5 % de frais de gestion, étant entendu qu’il leur sera de toute façon impossible de parvenir au même taux que l’assurance maladie obligatoire, celle-ci étant en situation de monopole. En tout cas, cette réduction des frais de gestion devra se traduire par une baisse des cotisations dont s’acquittent les sociétaires.
 
@@ -6364,7 +6078,6 @@ Les recommandations sont adoptées et la mission d’information autorise la pub
 Mme Corinne Imbert, présidente. – Je rappelle que chaque groupe pourra, s’il le souhaite, adresser une contribution qui sera annexée au rapport, le délai-limite étant fixé au jeudi 26 septembre à11 h 30. Par ailleurs, une conférence de presse se tiendra ce même jeudi, à 8 h 30.
 
 <!-- p. 289 -->
-<!-- entete-page: - 289 - -->
 
 # CONTRIBUTIONS DES GROUPES
 
@@ -6385,7 +6098,6 @@ Et dans le « maquis » ou la « jungle » des contrats, comme le relève la mis
 S’il y avait un intérêt financier à recourir à la gestion des complémentaires santé par les Ocam, cela pourrait se justifier. Le rapport démontre qu’il n’en est rien ! Les groupes consacrent 20 % aux frais de gestion, à mettre au regard des moins de 4 % des frais de gestion pratiqués par la sécurité sociale et 1 % par le régime local d’Alsace-Moselle.
 
 <!-- p. 290 -->
-<!-- entete-page: - 290 - -->
 
 Et ce surcoût est justifié par les contraintes imposées aux Ocam qui naviguent dans un système concurrentiel. Pour élaborer des contrats sur mesure - et donc au fond non solidaires - les organismes recourent à des mécénats et des sponsorings qui interrogent. Ils mobilisent par ailleurs des réserves prudentielles investies dans un patrimoine conséquent qui, en outre, n’est pas sans impact sur certains segments du marché immobilier.
 
@@ -6402,7 +6114,6 @@ C’est pourquoi le groupe RDSE, fidèle à ses racines solidaristes et à ses v
 Le groupe Socialiste, Écologiste et Républicain salue le travail réalisé par la mission d’information sur les complémentaires santé et mutuelles : l’impact sur le pouvoir d’achat des Français, menée par sa présidente Marie-Claire Carrère-Gée et son rapporteur Xavier Iacovelli. Le groupe reconnaît la qualité de l’état des lieux exhaustif du régime de remboursement des frais de santé, basé sur l’articulation entre la sécurité sociale obligatoire et les complémentaires santé.
 
 <!-- p. 291 -->
-<!-- entete-page: - 291 - -->
 
 ## Un système complexe et inefficace
 
@@ -6419,7 +6130,6 @@ Nous défendons l’urgence d’une réforme en profondeur du système pour le r
 Nous nous interrogeons sur la proposition n° 3 de réformer le cadre solidaire et responsable afin de mieux adapter la couverture santé complémentaire aux besoins de chaque assuré. Cette réforme devra préserver le caractère solidaire de l’assurance maladie dans lequel chacun doit participer à la hauteur de ses moyens et bénéficier en fonction de ses besoins.
 
 <!-- p. 292 -->
-<!-- entete-page: - 292 - -->
 
 Par ailleurs, le non-recours aux dispositifs de couverture sociale reste un défi majeur. Malgré les réformes, les démarches administratives complexes continuent d’exclure une partie des populations les plus vulnérables. Favorables à la recommandation n° 10 du rapport, nous appelons à une simplification accrue de la Complémentaire Santé Solidaire (C2S) pour en garantir l’accessibilité et alléger les procédures administratives des caisses d’assurance maladie.
 
@@ -6436,7 +6146,6 @@ Nous plaidons pour un financement de la protection sociale qui ne repose plus un
 Le groupe Socialiste, Écologiste et Républicain continuera à soutenir toutes les initiatives visant à garantir l’accès équitable aux soins pour tous les Français, dans une logique de justice sociale et d’équité.
 
 <!-- p. 293 -->
-<!-- entete-page: - 293 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -6485,7 +6194,6 @@ Daniel Bideau, vice-président et animateur du réseau santé de l’association
 Maria Roubtsova, chargée de mission
 
 <!-- p. 294 -->
-<!-- entete-page: - 294 - -->
 
 - France Assos Santé
 
@@ -6538,7 +6246,6 @@ Cédric Ménager, directeur général
 Julien Fillaud, directeur général
 
 <!-- p. 295 -->
-<!-- entete-page: - 295 - -->
 
 - Meilleur Taux
 
@@ -6587,7 +6294,6 @@ Thomas Blanchette, vice-président du groupe mutualiste Vyv et président d’Ha
 Catherine Touvrey, directrice Assurance protection sociale du groupe Vyv et directrice générale d’Harmonie mutuelle
 
 <!-- p. 296 -->
-<!-- entete-page: - 296 - -->
 
 ## Auditions du rapporteur
 
@@ -6640,7 +6346,6 @@ Denis Millet, secrétaire général
 ## Dr Gilles Urbejtel, membre
 
 <!-- p. 297 -->
-<!-- entete-page: - 297 - -->
 
 - Syndicat des médecins libéraux (SML)
 
@@ -6699,7 +6404,6 @@ Dr Catherine Mojaïsky, conseillère technique
 Dr Pierre Schmidt, secrétaire général adjoint
 
 <!-- p. 298 -->
-<!-- entete-page: - 298 - -->
 
 - Fédération des syndicats dentaires libéraux (FSDL)
 
@@ -6756,7 +6460,6 @@ Sarah Degiovani-Pasquier, présidente, orthophoniste en Île-de-France
 Luis Godinho, vice-président
 
 <!-- p. 299 -->
-<!-- entete-page: - 299 - -->
 
 - Syndicat national des entreprises de l’audition (Synea)
 
@@ -6821,7 +6524,6 @@ Jocelyne Cabanal, secrétaire nationale
 Bérengère Faveaux, secrétaire confédérale chargée des relations avec le Parlement
 
 <!-- p. 300 -->
-<!-- entete-page: - 300 - -->
 
 - Confédération générale du travail (CGT)
 
@@ -6882,7 +6584,6 @@ Dr Michel Sala, vice-président
 ## Dr Lionel Barrand, président
 
 <!-- p. 301 -->
-<!-- entete-page: - 301 - -->
 
 ## Association des acteurs pour l’accès aux soins (3AS)
 
@@ -6929,7 +6630,6 @@ Me Jacques Barthélémy, avocat conseil en droit social honoraire
 Jean-Martin Cohen Solal, ancien directeur général de la Mutualité française
 
 <!-- p. 302 -->
-<!-- entete-page: - 302 - -->
 
 ## Mutuelles étudiantes
 
@@ -6982,7 +6682,6 @@ Christophe Morange, directeur de la communication et RSE
 François-Gilles Egretier, directeur de la communication et des affaires publiques
 
 <!-- p. 303 -->
-<!-- entete-page: - 303 - -->
 
 ## Comité consultatif du secteur financier (CCSF)
 
@@ -7005,7 +6704,6 @@ Régions de France : Laura Lehmann, conseillère santé, sociale, formation sani
 Laurence Tribillac, directrice influence et métiers
 
 <!-- p. 305 -->
-<!-- entete-page: - 305 - -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES1
 
@@ -7034,7 +6732,6 @@ Laurence Tribillac, directrice influence et métiers
 [^1]: 1 Indépendamment des réponses aux questionnaires du rapporteur, adressées à la mission par les personnes auditionnées.
 
 <!-- p. 307 -->
-<!-- entete-page: - 307 - -->
 
 # TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
 
@@ -7061,20 +6758,16 @@ Laurence Tribillac, directrice influence et métiers
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: - 308 - -->
 
 <!-- p. 307 -->
-<!-- entete-page: - 307 - -->
 
 [^1]: 1 Loi n° 89-1009 du 31 décembre 1989 renforçant les garanties offertes aux personnes assurées contre certains risques. 2 Arrêté du 21 juin 2019 fixant les montants de la participation financière à la protection complémentaire en matière de santé et la majoration applicable aux organismes complémentaires en matière de frais de gestion.
 
 <!-- p. 308 -->
-<!-- entete-page: - 308 - -->
 
 [^1]: 1 Loi n° 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés.
 
 <!-- p. 309 -->
-<!-- entete-page: - 309 - -->
 
 <!-- tableau id=p309-t099 pages=309 -->
 |  |  |  |  |  |
@@ -7089,7 +6782,6 @@ Laurence Tribillac, directrice influence et métiers
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: - 311 - -->
 
 # ANNEXES
 
@@ -7114,7 +6806,6 @@ On distingue traditionnellement trois modèles d’organisation de la couverture
 [^1]: 1 Audrey Lafon et Alexis Montaut, « La place de l’assurance maladie privée dans six pays européens », Les dossiers de la Drees, n° 19, juin 2017.
 
 <!-- p. 312 -->
-<!-- entete-page: - 312 - -->
 
 A. L’ASSURANCE PRIVÉE TOUJOURS PRÉSENTE, QUEL QUE SOIT LE
 
@@ -7139,7 +6830,6 @@ Ainsi, en Allemagne, les assurances privées couvrent également, à titre dupli
 [^2]: 2 L’assurance privé permet un accès aux soins plus rapide. L’obtention d’un rendez-vous peut être accéléré, notamment dans les spécialités comme l’ophtalmologie et l’orthodontie où la démographie est moins favorable. En outre, lorsqu’en fin d’exercice la caisse a un résultat positif, les assurés peuvent être remboursés d’une partie de leur cotisation.
 
 <!-- p. 313 -->
-<!-- entete-page: - 313 - -->
 
 L’assurance maladie en Allemagne
 
@@ -7158,7 +6848,6 @@ Par ailleurs, la « limite de charge » plafonne depuis 2004 les dépenses de sa
 [^3]: 3 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, 2015.
 
 <!-- p. 314 -->
-<!-- entete-page: - 314 - -->
 
 ## 2. Une tendance à l’augmentation de la part des assurances privées dans des pays ayant mis en place un système national de santé
 
@@ -7177,7 +6866,6 @@ Le panier de soins – pour les soins primaires comme pour les soins spécialis�
 [^1]: 1 Drees, « Comparaisons internationales de la dépense courante de santé en 2021 et 2022 », Les dépenses de santé en 2022. Résultats des comptes de la santé, édition 2023.
 
 <!-- p. 315 -->
-<!-- entete-page: - 315 - -->
 
 Le panier de soins supplémentaire, soumis à participation de l’usager, inclut les prestations ambulatoires (pharmacie, ortho-prothèse, produits diététiques, transport sanitaire non urgent sujet à prescription, soumis au même ticket modérateur que la pharmacie). Enfin, le panier de soins accessoire fait l’objet d’une contribution et/ou d’un remboursement de la part de l’utilisateur ; en relèvent « toutes les activités, services ou techniques n’ayant pas le caractère de prestation, qui ne sont pas considérés comme essentiels et/ou qui sont complémentaires ou de soutien pour l’amélioration d’une pathologie chronique ».
 
@@ -7198,7 +6886,6 @@ En Espagne et au Royaume-Uni, l’assurance privée revêt une fonction duplicat
 [^2]: 2 Audrey Lafon et Alexis Montaut, « La place de l’assurance maladie privée dans six pays européens », Les dossiers de la Drees, n° 19, juin 2017.
 
 <!-- p. 316 -->
-<!-- entete-page: - 316 - -->
 
 Au Royaume-Uni, environ 10 % de la population souscrit ce type d’assurance et a accès aux médecins du National Health Service (NHS) avec exercice privé, dans les hôpitaux publics, ou aux hôpitaux privés1. L’assurance privée y intervient également à titre complémentaire, dans une moindre mesure, pour certains soins (dentaire, optique)2.
 
@@ -7217,7 +6904,6 @@ La proportion de la population ayant souscrit une assurance privée s’établis
 [^1]: 1 Valérie Paris, « La couverture santé dans les pays de l’OCDE », Les tribunes de la santé, n° 65, 2020. 2 Drees, « Comparaisons internationales de la dépense courante de santé en 2021 et 2022 », Les dépenses de santé en 2022. Résultats des comptes de la santé, édition 2023. 3 Source : ambassade de France en Espagne.
 
 <!-- p. 317 -->
-<!-- entete-page: - 317 - -->
 
 Jusqu’en 2020, le nombre d’assurés croissait de 300 000 par an ; cette tendance s’est accélérée depuis la pandémie puisque l’on compte un million d’assurés de plus entre 2019 et 2022.
 
@@ -7238,7 +6924,6 @@ L’assurance privée présente également l’avantage, pour les assurés espag
 [^1]: 1 Audrey Lafon et Alexis Montaut, « La place de l’assurance maladie privée dans six pays européens », Les dossiers de la Drees, n° 19, juin 2017.
 
 <!-- p. 318 -->
-<!-- entete-page: - 318 - -->
 
 Par ailleurs, les fonctionnaires espagnols ont le choix entre le SNS et des mutuelles spécialisées. La Mutuelle générale des fonctionnaires civils de l’État assure ainsi la couverture de 1,5 million d’assurés.
 
@@ -7265,7 +6950,6 @@ La loi de 2006 sur l’assurance maladie a mis fin à la dichotomie entre le ré
 [^1]: 1 Audrey Lafon et Alexis Montaut, « La place de l’assurance maladie privée dans six pays européens », Les dossiers de la Drees, n° 19, juin 2017. 2 Consultations chez le généraliste, soins maternité. 3 Source : note de la division de la législation comparée du Sénat.
 
 <!-- p. 319 -->
-<!-- entete-page: - 319 - -->
 
 Pour une même police d’assurance, un assureur a l’obligation de proposer le même montant de prime, quels que soient l’âge et l’état de santé de l’assuré. En revanche, les montants de primes diffèrent selon les assureurs et les polices d’assurance. Selon le gouvernement, le niveau de la prime moyenne d’assurance maladie s’élève à 1 752 euros par an en 2024 (contre environ 1 200 euros en 2016).
 
@@ -7284,7 +6968,6 @@ En Allemagne, si les médicaments sont gratuits pour les mineurs, les personnes 
 [^1]: 1 Sur la période 2023-2024, 1,3 million d’assurés (soit 7,4 %) ont changé de compagnie d’assurance maladie. 2 Sous réserve de conditions d’âge (avoir 18 ans ou plus) et de revenu (revenu brut mensuel inférieur à 37 496 euros pour une personne seule, 47 368 euros pour un couple) auxquelles s’ajoute une exigence relative à la valeur du patrimoine possédé.
 
 <!-- p. 320 -->
-<!-- entete-page: - 320 - -->
 
 En Espagne, les médicaments pris en charge sont fournis gratuitement à certaines catégories d’assurés1. Les autres patients acquittent une participation dont le montant dépend de leurs revenus annuels2. Cette participation est soumise à des plafonds spécifiques pour les médicaments d’usage fréquent destinés à traiter des maladies chroniques.
 
@@ -7303,7 +6986,6 @@ Si les prestations sont les mêmes sur tout le territoire italien, les modalité
 [^1]: 1 Aux personnes atteintes d’un handicap sous certaines conditions, aux titulaires de pensions non contributives, aux victimes d’accidents du travail et de maladies professionnelles ainsi qu’aux chômeurs ayant épuisé leurs droits aux allocations chômage. 2 Revenus annuels supérieurs à 100 000 euros : 60 % ; compris entre 18 000 et 100 000 euros : 50 % ; inférieurs à 18 000 euros : 40 %. La participation est de 10 % pour les titulaires de pensions et les ayants droit dont les revenus sont inférieurs à 100 000 euros (60 % au-dessus de 100 000 euros).
 
 <!-- p. 321 -->
-<!-- entete-page: - 321 - -->
 
 Les patients sont libres de choisir leur médecin généraliste et le pédiatre de leurs enfants de moins de quatorze ans parmi ceux qui travaillent dans leur « unité sanitaire sociale ». Les patients ne peuvent pas changer de médecin généraliste pendant au moins douze mois. Les médecins généralistes et pédiatres doivent accepter tous les patients ; ils ne peuvent refuser un patient ou le retirer de leur liste que pour des raisons exceptionnelles et avérées d’incompatibilité. Une prescription d’un médecin généraliste est nécessaire pour bénéficier de soins spécialisés, ambulatoires ou hospitaliers. Cependant, les patients sont également libres de choisir les prestataires de soins de santé spécialisés et secondaires parmi les prestataires publics ou privés conventionnés avec le service national de santé, dans n’importe quelle région italienne, bien que ce choix puisse être limité par des contraintes de capacité. Les patients sont libres de choisir n’importe quel hôpital agréé, mais n’ont pas le droit de choisir des spécialistes hospitaliers.
 
@@ -7324,7 +7006,6 @@ En France et aux Pays-Bas, ces soins sont peu couverts par l’assurance maladie
 En Allemagne en revanche, les soins dentaires conservateurs sont pleinement pris en charge par les caisses d’assurance maladie. La prévention dentaire y est par ailleurs encouragée : si le patient consulte son dentiste au moins une fois par an, il peut obtenir une meilleure prise en charge d’une éventuelle prothèse. En outre, les dentistes sont payés directement par les caisses d’assurance maladie et ne facturent aux patients que les soins non couverts (en fonction des matériaux choisis, par exemple).
 
 <!-- p. 322 -->
-<!-- entete-page: - 322 - -->
 
 En Espagne, la plupart des soins dentaires ne sont pas pris en charge par l’AMO, mais certaines communautés autonomes offrent une couverture plus étendue en la matière. Les prothèses dentaires peuvent donner lieu à des aides financières.
 
@@ -7341,7 +7022,6 @@ Ce bouclier permet de faire contribuer chacun à ses dépenses de santé tout en
 [^3]: 3 Cour des comptes, Les complémentaires santé : un système très protecteur mais peu efficient, 2021.
 
 <!-- p. 323 -->
-<!-- entete-page: - 323 - -->
 
 C. DES RÔLES DIFFÉRENTS IMPARTIS À L’ASSURANCE MALADIE
 
@@ -7362,7 +7042,6 @@ Les compagnies d’assurance santé n’ont pas l’obligation d’accepter les 
 Certains frais de santé dits « spécifiques » (prothèses, certains médicaments, soins d’orthodontie) sont déductibles du revenu imposable à partir d’un certain seuil ou ouvrent droit à un crédit d’impôt pour les personnes ne payant pas ou très peu d’impôt sur le revenu.
 
 <!-- p. 324 -->
-<!-- entete-page: - 324 - -->
 
 Comme l’a relevé la Cour des comptes en 20151, le développement de l’AMC en France s’inscrit dans une logique de concentration des prises en charge sur les soins les plus lourds et les pathologies les plus graves, parallèlement à une certaine « érosion de la prise en charge des soins courants des autres assurés », « dans un contexte de désengagement de l’assurance maladie des soins courants ». Ainsi, « le poids des affections de longue durée dans les dépenses de l’assurance maladie obligatoire de base et son corollaire, l’importance des autres dépenses laissées à la charge des assurés (tickets modérateurs, participations à la charge des assurés et dépassements de tarifs) créent le besoin d’une couverture complémentaire santé ». L’AMC couvre ainsi une très forte majorité des Français (environ 96 %).
 
@@ -7371,7 +7050,6 @@ Comme l’a relevé la Cour des comptes en 20151, le développement de l’AMC e
 [^1]: 1 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, 2015. 2 Audrey Lafon et Alexis Montaut, « La place de l’assurance maladie privée dans six pays européens », Les dossiers de la Drees, n° 19, juin 2017.
 
 <!-- p. 325 -->
-<!-- entete-page: - 325 - -->
 
 ## II. BILAN DE LA CONSULTATION DES ÉLUS LOCAUX (AVRIL 2024)
 
@@ -7390,7 +7068,6 @@ SANTÉ NÉGOCIÉE AU NIVEAU DU TERRITOIRE : UN BILAN EN DEMI-TEINTE
 Les contrats de complémentaire santé retenus par les collectivités territoriales pour leurs habitants comportent des niveaux de cotisation plus ou moins élevés (« 3 niveaux de 20 à 45 euros par mois », « 4 niveaux de prise en charge de 20 à 130 euros environ », « 4 formules allant de 47,09 à 119,21 euros ») et tiennent compte des besoins des seniors, qu’il s’agisse du panier de soins couvert (prise en charge des frais dentaires, des audioprothèses, des cures thermales, de l’optique) ou du plafonnement des cotisations passé un certain âge (« 91,90 euros par mois pour les plus de 60 ans », « pas de hausse au-delà de 70 ans », « la négociation a permis de supprimer le palier de 80 ans qui bénéficie du même tarifs qu’à 70 ans », « 4 niveaux de garantie avec une tarification qui ne tienne plus compte de l’âge passé 60 ans »).
 
 <!-- p. 326 -->
-<!-- entete-page: - 326 - -->
 
 Ces mutuelles s’adressent toutefois à un public plus large que les retraités : s’agissant des besoins des assurés plus jeunes et des familles, on note par exemple la mention de l’orthodontie, de « nombreuses prestations de médecine douce » et de « cotisations gratuites à partir du troisième enfant », la prise en charge de consultations psychologiques et d’un forfait sevrage tabagique ainsi que des offres pour les étudiants.
 
@@ -7417,7 +7094,6 @@ D’après les informations dont disposent les répondants, ces contrats sont le
 Les principaux critères de choix retenus par les élus engagés dans une mutuelle négociée sont tout d’abord le niveau des cotisations (32,5 %), l’étendue de la couverture santé proposée (28,4 %) et la qualité de l’accompagnement des assurés, comme par exemple l’accueil téléphonique, la proximité et la possibilité d’une « rencontre en visuel » (28,7 %) : « La proximité de la mutuelle et une permanence assurée en mairie a été un facteur apprécié lors de la sélection ». La rapidité de traitement des dossiers n’est indiquée que par 5 % des répondants.
 
 <!-- p. 327 -->
-<!-- entete-page: - 327 - -->
 
 En définitive, les avantages de la formule, selon les élus qui l’ont expérimentée, tiennent à :
 
@@ -7454,7 +7130,6 @@ En revanche, la déception exprimée par certains élus tient :
 Si l’on met à part l’exemple de Toulouse qui compte 3 300 personnes concernées par la mutuelle communale, les réponses relatives au nombre de contrats souscrits font état d’effectifs modestes, qui s’échelonnent entre 5 foyers (voire moins) et 1 884 personnes, de nombreuses réponses renvoyant à « une dizaine de contrats ».
 
 <!-- p. 328 -->
-<!-- entete-page: - 328 - -->
 
 Compte tenu des contraintes liées à la mise en concurrence, de la charge de travail qu’elle représente pour les collectivités (18 mois de travail selon un témoignage) et du risque pris par les élus à l’égard de leurs électeurs, on comprend les élus, singulièrement de petites communes, qui s’interrogent sur la pertinence de la démarche, même si certains témoignages relativisent les inconvénients de celle-ci pour l’équipe municipale (« aucune dépense budgétaire pour la ville excepté quelques heures de travail et de réflexion pour les élus et les services »).
 
@@ -7471,7 +7146,6 @@ Des réponses témoignent par ailleurs d’un intérêt des élus consultés pou
 [^1]: 1 Une offre : 23 % des répondants ; deux offres : 13 % ; trois offres : 14,6 % ; cinq offres et plus : 17 % ; « je l’ignore » : 30 %.
 
 <!-- p. 329 -->
-<!-- entete-page: - 329 - -->
 
 C. TÉMOIGNAGES FAISANT ÉTAT DE RÉSERVES DE LA PART D’ÉLUS
 
@@ -7500,7 +7174,6 @@ Les réticences des élus tiennent à des causes diverses :
 - déception après une première approche par un assureur (« c’était un moyen [pour l’assureur] de trouver un fichier facilement, j’ai testé sur des proches et ce n’était pas meilleur que [la couverture complémentaire] qu’ils avaient »), voire « peur de se faire avoir » ;
 
 <!-- p. 330 -->
-<!-- entete-page: - 330 - -->
 
 - opacité des offres (« les détails de remboursement offerts ne sont jamais clairs et explicites ») : ce point conduit un répondant à recommander une « standardisation des couvertures proposées afin d’assurer la comparaison entre les propositions » ;
 

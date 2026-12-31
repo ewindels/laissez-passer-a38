@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -105,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -120,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -143,7 +140,6 @@ La deuxième section correspond :
 La troisième section comporte une unique action : « Prêts à la société concessionnaire de la liaison express entre Paris et l’aéroport Paris-Charles de Gaulle ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -184,7 +180,6 @@ Au sein de cette section, la consommation d’autorisations d’engagement du pr
 Enfin, le niveau de dépenses du programme 869 (section « Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle ») représente une part prépondérante de l'activité du compte en 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -208,7 +203,6 @@ Les recettes de la section « Prêts et avances pour le logement des agents de l
 Les recettes de la section « Prêts pour le développement économique et social » correspondent à des remboursements de prêts du fonds de développement économique et social (FDES) consentis à des entreprises en difficulté dans le cadre de plans de sauvetage. Compte tenu de la nature des prêts accordés, les recettes, comme la consommation de crédits du programme 862, sont volatiles et peuvent évoluer significativement en cours de gestion. Les recettes perçues en 2019 ont été nettement inférieures aux prévisions, compte tenu de nouvelles difficultés rencontrées par certains bénéficiaires de prêts FDES, parmi lesquels le groupe Presstalis.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -251,7 +245,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -277,7 +270,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -307,7 +299,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -322,7 +313,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -337,7 +327,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » 
 Il est composé d’un dispositif « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (action n°04). Ce dispositif vise à faciliter et accélérer la prise de fonction des agents servant à l’étranger par l’attribution d’une aide financière.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -370,7 +359,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’ét
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -410,7 +398,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’ét
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -443,7 +430,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’ét
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p020-t157 pages=20 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -477,7 +463,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’ét
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -511,7 +496,6 @@ Les dossiers sont présentés par les administrations gestionnaires des agents e
 La consommation totale de crédits en 2019 sur ce programme est de 47 691 €, proche du montant des  crédits ouverts en loi de finances initiale (50 000 €) et concerne une avance accordée à un agent de l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -527,7 +511,6 @@ La consommation totale de crédits en 2019 sur ce programme est de 47 691 €, p
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -554,7 +537,6 @@ Les modalités de ces prêts sont établies dans le respect de la réglementatio
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -595,7 +577,6 @@ Source des données  : CODEFI et CIRI.
 Mode de calcul  : nombre de prêts consentis en année n-3 sans incident de paiement au cours des années n-3 à n, rapporté au nombre total de prêts consentis en année n-3.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -610,7 +591,6 @@ Ce résultat ne rend qu’imparfaitement compte de la réalité des efforts cons
 Ce second indicateur mesure la pérennité des entreprises soutenues, trois ans après l’année d’octroi d’un prêt FDES. En 2016, cinq prêts ont été accordés : un prêt FDES de 70 M€ (plan de sauvetage du groupe Financière Turenne Lafayette) et quatre prêts accordés par les CODEFI (aux sociétés Profialis, Pillvuyt, Cerec et les Éditions des Fédérés, pour cette dernière société, le prêt a été octroyé en 2015 mais comptabilisé en 2016). 80 % de ces prêts ont été menés à leur terme ou respectent l’échéancier convenu. Seul le prêt aux Éditions des Fédérés a connu un incident de paiement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 27 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -645,7 +625,6 @@ Ce second indicateur mesure la pérennité des entreprises soutenues, trois ans 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -686,7 +665,6 @@ Ce second indicateur mesure la pérennité des entreprises soutenues, trois ans 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -708,7 +686,6 @@ Ce second indicateur mesure la pérennité des entreprises soutenues, trois ans 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -745,7 +722,6 @@ Ce second indicateur mesure la pérennité des entreprises soutenues, trois ans 
 Le programme 862 a bénéficié de reports à hauteur de 10 464 000 € en AE et 35 464 000 € en CP par arrêté du 13 mars 2019.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 31 -->
 
 <!-- tableau id=p031-t157 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -779,7 +755,6 @@ Le programme 862 a bénéficié de reports à hauteur de 10 464 000 € en AE et
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -827,7 +802,6 @@ Par ailleurs, la 4e tranche de 25 M€ de prêts FDES accordés au bénéfice du
 L’écart à la prévision de la LFI s’explique par la nature difficilement prévisible des dépenses du programme.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts et avances pour le développement du commerce avec l'Iran
 
@@ -842,7 +816,6 @@ L’écart à la prévision de la LFI s’explique par la nature difficilement p
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -857,7 +830,6 @@ Ce programme a été créé pour fournir les crédits nécessaires à l’amorç
 Cet outil de financement ne sera finalement pas mis en œuvre par Bpifrance, les gouvernements français, britannique et allemand ayant décidé de recourir à une structure ad hoc dont les modalités opérationnelles d’action sont en voie de définition.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 868 35 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -890,7 +862,6 @@ Cet outil de financement ne sera finalement pas mis en œuvre par Bpifrance, les
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -927,7 +898,6 @@ Cet outil de financement ne sera finalement pas mis en œuvre par Bpifrance, les
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 868 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -949,7 +919,6 @@ Cet outil de financement ne sera finalement pas mis en œuvre par Bpifrance, les
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -981,7 +950,6 @@ Cet outil de financement ne sera finalement pas mis en œuvre par Bpifrance, les
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Prêts et avances pour le développement du commerce avec l'Iran JUSTIFICATION AU PREMIER EURO Programme n° 868 39 -->
 
 <!-- tableau id=p039-t157 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1015,7 +983,6 @@ Cet outil de financement ne sera finalement pas mis en œuvre par Bpifrance, les
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1042,7 +1009,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Aucune structure financière adéquate n’ayant encore été rendue opérationnelle pour développer le crédit-export vers l’Iran en 2019, aucun crédit n’a été consommé en 2019.
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 869 -->
 
 # Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle
 
@@ -1057,7 +1023,6 @@ Aucune structure financière adéquate n’ayant encore été rendue opérationn
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1086,7 +1051,6 @@ Le besoin de financement actualisé (2,2 Md€) est ainsi couvert :
 Le caractère très atypique du projet a conduit le Gouvernement à proposer une solution de financement par un prêt de l’État au concessionnaire chargé de la construction de l’infrastructure. Le contrat de crédit, organisant le prêt entre l’État et le concessionnaire, a été signé le 20 décembre 2018. La durée du prêt est de 40 ans à partir de 2019 et son taux est fixe à 3,2%.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle BILAN STRATÉGIQUE Programme n° 869 43 -->
 
 En période d’exploitation, le service de la dette sera assuré grâce aux recettes du concessionnaire qui comprennent :
 
@@ -1099,7 +1063,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 Depuis la signature du contrat de concession en février 2019, les travaux de construction ont progressé conformément au calendrier prévu.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1133,7 +1096,6 @@ Depuis la signature du contrat de concession en février 2019, les travaux de co
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'aéroport Paris-Charles de Gaulle Programme n° 869 45 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1174,7 +1136,6 @@ Depuis la signature du contrat de concession en février 2019, les travaux de co
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1196,7 +1157,6 @@ Depuis la signature du contrat de concession en février 2019, les travaux de co
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1230,7 +1190,6 @@ Depuis la signature du contrat de concession en février 2019, les travaux de co
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p048-t157 pages=48 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1264,7 +1223,6 @@ Depuis la signature du contrat de concession en février 2019, les travaux de co
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 49 -->
 
 ### JUSTIFICATION PAR ACTION
 

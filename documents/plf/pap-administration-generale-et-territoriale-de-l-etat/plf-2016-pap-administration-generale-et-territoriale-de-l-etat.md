@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Administration générale et territoriale de l'État
 
@@ -108,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -137,7 +134,6 @@ Le programme 216 « Conduite et pilotage des politiques de l’intérieur » por
 ### Pour 2016, le programme porte toujours un effort soutenu de modernisation de la fonction support du ministère. Les enjeux majeurs sont l’amélioration de la prévision et du pilotage des dépenses de contentieux et de protection juridique
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Administration générale et territoriale de l'État Mission 9 -->
 
 des fonctionnaires, la poursuite de la rationalisation des implantations immobilières, l’optimisation de la politique achat ministériel et la dynamisation de sa politique de formation.
 
@@ -197,10 +193,8 @@ Enfin, le plan de lutte anti-terrorisme se traduira en 2016 par :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 Administration générale et territoriale de l'État RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -232,7 +226,6 @@ Enfin, le plan de lutte anti-terrorisme se traduira en 2016 par :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -265,7 +258,6 @@ Enfin, le plan de lutte anti-terrorisme se traduira en 2016 par :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 Administration générale et territoriale de l'État RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -279,7 +271,6 @@ Enfin, le plan de lutte anti-terrorisme se traduira en 2016 par :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -290,7 +281,6 @@ Enfin, le plan de lutte anti-terrorisme se traduira en 2016 par :
 Les programmes de la mission « Administration générale et territoriale de l’État » font l’objet de plusieurs déversements de crédits : Pour mener à bien les politiques publiques qui lui incombent en matière d’organisation des élections ainsi que les missions qu’exerce le ministère de l’intérieur dans le cadre de la vie associative et cultuelle, le programme 232 « Vie politique, cultuelle et associative » nécessite la participation active des fonctions support des programmes 307 « Administration territoriale » et 216 « Conduite et pilotage des politiques de l’intérieur ». Il bénéficie à ce titre d’un déversement de crédits en provenance de ces programmes. Le programme 307 procède à un déversement sur le programme 232 concernant les crédits dépensés dans le cadre de l’organisation des élections (masse salariale et fonctionnement des bureaux des élections au sein des préfectures).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 Administration générale et territoriale de l'État ANALYSE DES COÛTS Mission 15 -->
 
 Par ailleurs, le programme 307 reçoit des déversements de crédits de fonctions support en provenance de son action 5, du programme 333 pour les dépenses immobilières à la charge de l’occupant, du programme 309 pour les dépenses immobilières à la charge du propriétaire, du programme 176 et du programme 216 pour le volet d’action sociale. Ces différents déversements, qu’ils soient internes ou externes, entrants ou sortants, créent un différentiel sur chaque action du programme entre coûts directs et coûts complets. Enfin, le programme 216 « Conduite et pilotage des politiques de l’intérieur », en sa qualité de programme soutien, concourt à l’activité des autres programmes du ministère de l’intérieur et ceux du ministère des outre-mer. Les déversements de crédits s’effectuent majoritairement au profit de la mission « Sécurités » (73 %) dont 59 % au bénéfice de la Police nationale, et au profit des autres programmes de la mission « Administration générale et territoriale de l’État » pour 19 %. Les déversements restants (7 %) concernent les missions « Immigration, asile et intégration », « Outre-mer » et « Relations avec les collectivités territoriales ». Le montant total des crédits de la mission « Administration générale et territoriale de l’État », après déversements, s’établit à 2 113 M€ en coût complet, contre un coût direct de 2 597 M€.
 
@@ -325,7 +315,6 @@ Par ailleurs, le programme 307 reçoit des déversements de crédits de fonction
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration générale et territoriale de l'État Mission ANALYSE DES COÛTS PLF 2016 -->
 
 <!-- tableau id=p016-t123 pages=16 -->
 - **Unité** : (en milliers d’euros)
@@ -368,7 +357,6 @@ Ce déversement a été modifié par rapport au PLF 2015, d'une part pour prendr
 - à hauteur de 1,8 % du montant total des crédits sur les programmes 123 et 138 de la mission « Outre-mer » rattachée au ministère des outre-mer ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 Administration générale et territoriale de l'État ANALYSE DES COÛTS Mission 17 -->
 
 - à hauteur de 0,5 % du montant total des crédits pour le programme 161.
 
@@ -403,7 +391,6 @@ Au sein du programme 307 « Administration territoriale », les crédits inscrit
 Les programmes 307 et 216 de la mission « Administration générale et territoriale de l'État » bénéficient d’un déversement provenant du programme 309 « Entretien des bâtiment de l’État » de la mission « Gestion des finances publiques et des ressources humaines ». Le programme 307 bénéficie en outre de crédits en provenance du programme 333 « Moyens mutualisés des administrations déconcentrées ». Ces deux déversements sont répartis au prorata du nombre d’ETPT par action.
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 307 -->
 
 # Administration territoriale
 
@@ -422,7 +409,6 @@ Les programmes 307 et 216 de la mission « Administration générale et territor
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale Programme n° 307 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -441,7 +427,6 @@ Garantes de la permanence de l’État sur le territoire, les préfectures appui
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Administration territoriale Programme n° 307 21 -->
 
 ### INDICATEUR 1.3 Niveau de préparation aux crises
 
@@ -462,7 +447,6 @@ Garantes de la permanence de l’État sur le territoire, les préfectures appui
 ### INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -485,7 +469,6 @@ En application des codes de la défense et de la sécurité intérieure, les pr�
 L’indicateur mesure le niveau d’entraînement apprécié au regard des exercices préparatoires.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 23 -->
 
 L’indicateur est donc constitué de deux sous-indicateurs :
 
@@ -516,7 +499,6 @@ Mode de calcul : nombre de communes du département soumises à l'obligation de 
 L’adoption d'un plan communal de sauvegarde (PCS) est formalisée par un arrêté du maire. Le taux d'élaboration dépend néanmoins très souvent de l'accompagnement proposé par les services préfectoraux qui sensibilisent les maires à l'adoption du PCS, apportent un appui méthodologique et veillent à la cohérence du plan avec le dispositif ORSEC départemental. La valeur cible (68 %), en légère progression, a été fixée au regard de la capacité des services préfectoraux à accompagner les collectivités.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 1.2 Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
@@ -564,7 +546,6 @@ Mode de calcul : 1er sous-indicateur Cet indicateur permet de mesurer si tous le
 2ème sous-indicateur
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 25 -->
 
 Cet indicateur permet de mesurer le taux de préfectures ayant satisfait à une obligation minimale d’activation de leur centre opérationnel départemental pour la réalisation d’exercices de sécurité civile. Cette activation donne lieu à un enregistrement dans le système d’information de gestion de crise Synergi. Sont comptabilisés au numérateur : nombre de jours d’activation du COD pour les exercices réalisés Sont comptabilisés au dénominateur : nombre de départements *Pour mémoire : les valeurs 2012, 2013 et 2014 correspondent au précédent indicateur : taux de préfectures ayant activé leur COD au moins 12 jours dans l’année (exercices et événements réels).
 
@@ -591,7 +572,6 @@ Deux indicateurs ont été retenus pour mesurer l’atteinte des objectifs :
 - le premier, relatif à la lutte contre les fraudes, mesure les efforts engagés par les services de la préfecture pour sécuriser les titres délivrés, l’enjeu étant d’accroître la vigilance des préfectures, et donc le nombre de dossiers frauduleux détectés. Le critère de comptabilisation a été ajusté, de façon à ce que les seules fraudes avérées soient décomptées et non plus l’ensemble des vérifications approfondies.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 - le second, relatif aux délais moyens de délivrance des titres, décliné en deux sous-indicateurs (passeport et permis de conduire) permet de mesurer l’efficacité de l’ANTS et des services de préfectures et la qualité du service rendu à l’usager sur les deux titres concernés actuellement par la mise en place des nouvelles procédures.
 
@@ -639,7 +619,6 @@ Cet indicateur permet de mesurer l’efficacité de l’ANTS et des services des
 Les valeurs cibles 2016 concernant les pourcentages de passeports biométriques et permis de conduire mis à disposition du public respectivement dans un délai de 15 jours et de 20 jours correspondent à un niveau de qualité jugé satisfaisant par les usagers dans le cadre des dernières enquêtes de satisfaction.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 27 -->
 
 ### OBJECTIF N° 3 Moderniser et rationaliser le contrôle de légalité
 
@@ -682,7 +661,6 @@ Mode de calcul : Sont comptabilisés les actes relevant des 3 domaines (commande
 Seuls les actes contrôlés sur le fond et sur la forme sont pris en compte. Cet indicateur, renseigné de façon trimestrielle, ne concerne que le contrôle de légalité « stricto sensu » exercé par le préfet (et pas le contrôle budgétaire).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Le résultat national de cet indicateur est la moyenne pondérée des résultats départementaux.
 
@@ -719,7 +697,6 @@ Les préfectures se sont engagées depuis désormais plus de dix ans au profit d
 Depuis le 1er juillet 2013, l’ensemble des préfectures de métropole et des hauts-commissariats s’est vu décerner le label Marianne ou Qualipref par un organisme certificateur indépendant. La labellisation traduit la reconnaissance par un tiers de la capacité d’une préfecture à garantir durablement un niveau défini de qualité de service.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 29 -->
 
 L’engagement des préfectures dans les démarches qualité produit des résultats mesurables. Le baromètre public de la qualité de l’accueil dans les services de l’État enregistre depuis son lancement les résultats en progression constante et significative du ministère de l'intérieur :
 
@@ -753,7 +730,6 @@ Mode de calcul : Cet indicateur mesure le pourcentage de préfectures labellisé
 Pour 2016, l’objectif de 100 % des préfectures labellisées Qualipref 2.0 permettra d’assurer la pérennisation des démarches de qualité et le franchissement d’une étape supplémentaire dans la qualité des prestations offertes aux usagers. Il s’agit de maintenir la labellisation de toutes les structures avec l’appui des services de l’administration centrale et des ressources identifiées au niveau local.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -786,7 +762,6 @@ Pour 2016, l’objectif de 100 % des préfectures labellisées Qualipref 2.0 per
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 31 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -817,7 +792,6 @@ Pour 2016, l’objectif de 100 % des préfectures labellisées Qualipref 2.0 per
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -840,7 +814,6 @@ Pour 2016, l’objectif de 100 % des préfectures labellisées Qualipref 2.0 per
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -880,7 +853,6 @@ Hors titre 2 – transfert sortant à hauteur de 2,5 M€ en AE et CP. Ce montan
 - transfert sortant de 6 456 € en AE et CP au titre de la centralisation des commissions administratives paritaires d’Île-de-France vers la direction des ressources humaines du ministère de l'intérieur (programme 216 « Conduite des politiques publiques de l'intérieur »).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - transfert sortant de 8 608 € en AE et CP au titre du transfert de 4 ETPT du bureau des cultes à la direction des libertés publiques et des affaires juridiques (programme 216 « Conduite des politiques publiques de l'intérieur »),
 
@@ -931,7 +903,6 @@ Le plafond d'emplois ne tient pas compte à ce stade du débasage prévu en LFI 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 35 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -971,7 +942,6 @@ L’action 5 comprend l’intégralité des personnels affectés à Mayotte et �
 Les indicateurs de gestion des ressources humaines sont portés au programme 216 « Conduite et pilotage des politiques de l’intérieur » (volet performance).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p036-t176 pages=36 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -1035,7 +1005,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA, dont autres 
 - le surcoût annuel lié à un contentieux indemnitaire en Polynésie française (0,35 M€);
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 37 -->
 
 - l'évaluation afférente à la prise en charge du coût des apprentis sur le programme 307 (0,76 M€) soit 50 % de la dépense totale correspondant aux promotions 2015 et 2016.
 
@@ -1076,7 +1045,6 @@ Le PLF 2016 a été construit avec l’hypothèse d’une valeur constante du po
 Le GVT positif (1,6 %) représente une progression de la masse salariale hors CAS Pensions de 11,45 M€. Le GVT négatif minore la masse salariale de -10,83 M€. Le GVT solde ressort ainsi à 0,62 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1120,7 +1088,6 @@ Le montant de la contribution au compte d’affectation spéciale (CAS) « Pensi
 Les crédits dédiés aux prestations sociales (accidents du travail, accidents de service, indemnités chômage, remboursement domicile-travail, capital-décès…) et allocations diverses (allocations aux parents d’enfants handicapés, secours…) s’élèvent à 11,275 M€. Leur versement s’inscrit dans le cadre de la réglementation interministérielle en vigueur et de la politique d’action sociale portée par le ministère. Dans le tableau ci-dessus, la ligne « Autres » comprend les subventions individuelles pour séjours d’enfants, les secours pécuniaires, l’allocation spéciale pour jeune adulte handicapé et les bourses d’études aux orphelins.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 39 -->
 
 ### ACTION SOCIALE – HORS TITRE 2
 
@@ -1145,7 +1112,6 @@ Le programme 307 ne verse pas de subvention pour charges de service public à l�
 Cependant, les sommes perçues au titre de la redevance destinée à couvrir les frais d’acheminement des certificats d’immatriculation des véhicules (décret n° 2008-850 du 26 août 2008) ne sont pas versées directement à l’agence. Elles transitent par une attribution de produits et sont reversées, depuis le programme 307, à l’ANTS.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1181,7 +1147,6 @@ Cependant, les sommes perçues au titre de la redevance destinée à couvrir les
 Plus de 70% des engagements non couverts au 31/12/2015 ont trait à des opérations immobilières telles que la création d’un hall d’accueil à la préfecture de Mayotte, la restructuration du site Saint-Sébastien à la préfecture de Marseille ou encore le relogement de la sous-préfecture d’Aix-en-Provence. Le reste de ces engagements correspond d’une part aux commandes liées à la production de la CNI qui sont facturées en partie sur le début d’exercice suivant, d’autre part aux commandes de fin d’année dont les factures sont reçues après la fin de gestion. Le rythme des décaissements à venir tient compte de l’état d’avancement des travaux pour les opérations immobilières. Pour les autres dépenses, les décaissements sont entièrement prévus en 2016.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1232,7 +1197,6 @@ Les fonctions relevant de la réglementation générale, de la garantie apporté
 - les certificats d’immatriculation des véhicules dont le contrôle et la délivrance se font intégralement en préfecture (demandes chez les professionnels du secteur automobile ou en préfecture, production par l’ANTS) ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - les droits à conduire. Cette activité comprend :
 
@@ -1282,7 +1246,6 @@ ACTION N° 03 8,4 %
 Cette action recouvre les missions des préfectures en matière de contrôle de légalité et de contrôle budgétaire ainsi que les fonctions de conseil aux collectivités territoriales.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 43 -->
 
 Les préfectures demeurent en effet les interlocuteurs dédiés des élus et des services des collectivités territoriales dans ces domaines.
 
@@ -1322,7 +1285,6 @@ Les dépenses de communication et de représentation de l’État concernent les
 Par ailleurs, l’action 4 bénéficie du fonds de concours « Participation des agences de rénovation urbaine et de cohésion sociale aux frais engagés par le ministère dans le concours apporté à leur action » pour 0,02 M€ destiné à rembourser les frais avancés par les préfectures dans le cadre des formations organisées par l’Agence nationale pour la rénovation urbaine (ANRU).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -1365,7 +1327,6 @@ En outre, cette action rassemble les dépenses des personnels d’administration
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 45 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1388,7 +1349,6 @@ Les dépenses de titre 5 se répartissent comme suit :
 -33,9 M€ en AE et 33,7 M€ en CP affectés au programme national d’équipement (PNE) immobilier des préfectures et collectivités d’outre-mer ; - 4,9 M€ en AE et CP au titre de l’investissement immobilier déconcentré réalisé hors crédits relevant du PNE ; - 1,9 M€ en AE et CP au titre des dépenses d’entretien du locataire, dont0,5 M€ relevant du plan de lutte contre le terrorisme ; - 0,4 M€ en AE et CP au titre du programme national informatique (immobilisations incorporelles) ; - 1,9 M€ en AE et CP au titre de l’investissement du matériel informatique des préfectures.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Sont également rattachés sur le titre 5 par voie de fonds de concours :
 
@@ -1418,7 +1378,6 @@ Mise aux normes (3,5 M€ en AE et 4,5 M€ en CP) : sécurisation incendie du b
 Développement durable (0,5 M€ en AE et 0,3 M€ en CP) : poursuite de la réfection des installations thermiques de la préfecture de Nice.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Administration territoriale Programme n° 307 47 -->
 
 ## OPÉRATEURS
 
@@ -1463,7 +1422,6 @@ Développement durable (0,5 M€ en AE et 0,3 M€ en CP) : poursuite de la réf
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale Programme n° 307 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p048-t150 pages=48 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1484,7 +1442,6 @@ Développement durable (0,5 M€ en AE et 0,3 M€ en CP) : poursuite de la réf
 Rappel du schéma d’emplois 2016 en ETP (10)
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Administration territoriale Programme n° 307 49 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1505,7 +1462,6 @@ Le déploiement opérationnel des équipements et de l’application qui permet 
 L’ANTS a mis en service le SIV le 15 avril 2009 pour les véhicules neufs et le 15 octobre 2009 pour les véhicules d’occasion. Il permet d’attribuer un numéro d’immatriculation dans une série nationale et pour toute la durée d’utilisation du véhicule. Les professionnels de l’automobile qui ont passé une convention avec le préfet de leur département d’exercice sont raccordés au SIV. Le nombre croissant de professionnels habilités actifs dans le SIV a contribué à une meilleure sécurisation du processus de délivrance du certificat d’immatriculation. Sa production est centralisée à l’Imprimerie nationale et les certificats sont expédiés au domicile du demandeur. Le nombre de vendeurs-loueurs habilités à la fin août 2015 est de 26 357. Le changement d’adresse ne nécessite plus obligatoirement de démarche en préfecture grâce à l’ouverture de la télé déclaration en ligne sur www.mon.service-public.fr.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale Programme n° 307 OPÉRATEURS PLF 2016 -->
 
 Depuis le 15 avril 2009, 65 606 107 immatriculations ont été réalisées dans le SIV :
 
@@ -1539,7 +1495,6 @@ Depuis le 16 septembre 2013, près de 4,5 millions de permis de conduire au nouv
 Les vignettes visas sont réalisées pour le compte du ministère des affaires étrangères et européennes depuis le 1erjanvier 2009. Pour l’acquisition de ces vignettes visas, un montant prévisionnel de 2,27 M€ a été inscrit dans le budget 2015 de l’établissement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Administration territoriale Programme n° 307 51 -->
 
 ### Autres activités de l’Agence
 
@@ -1586,7 +1541,6 @@ Portant sur l’exercice 2014 et adopté par le conseil d’administration le 20
 Adopté par le conseil d’administration de l'ANTS en 2011. Il a été validé par France Domaine le 30 novembre 2011. Il a pour objet de définir précisément la situation du patrimoine immobilier de l’opérateur. Pendant l’exercice 2013, l’Agence a conçu un projet de regroupement de ses bureaux en Île-de-France dans la tour Montparnasse. Après un avis favorable de France Domaine et approbation du bail par le conseil d'administration, le déménagement a eu lieu le 9 janvier 2014.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale Programme n° 307 OPÉRATEURS PLF 2016 -->
 
 ### La lettre de mission du directeur
 
@@ -1626,7 +1580,6 @@ Les plafonds correspondant ont été révisés à la baisse respectivement de 10
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Administration territoriale Programme n° 307 53 -->
 
 <!-- tableau id=p053-t306 pages=53 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1677,7 +1630,6 @@ Les plafonds correspondant ont été révisés à la baisse respectivement de 10
 (1) voté
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale Programme n° 307 OPÉRATEURS PLF 2016 -->
 
 La situation budgétaire et financière dégradée de l'ANTS résulte principalement du financement du projet FAETON destiné à remplacer l'actuel système national des permis de conduire ainsi que de la prise en charge de la production des permis de conduire au format unique européen. Le rétablissement de cette situation comme celui de la capacité d'autofinancement de l'agence ont été inscrits dans le contrat d'objectif et de performance pour la période 2015 – 2017. Aux décisions prises pour alléger les charges en matière de production du permis de conduire s'ajoutent les gains obtenus par  l'établissement sur le coût des principaux postes de dépenses que représentent la production et l'acheminement des différents titres relevant de l'ANTS. Les effets de ces mesures sont programmés dans le budget triennal 2015 – 2017.
 
@@ -1723,7 +1675,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 232 -->
 
 # Vie politique, cultuelle et associative
 
@@ -1741,7 +1692,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Vie politique, cultuelle et associative Programme n° 232 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1760,7 +1710,6 @@ Le ministère de l’intérieur a pour mission de garantir l’exercice des droi
 ### INDICATEUR 2.1 Délai de traitement des comptes
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Vie politique, cultuelle et associative Programme n° 232 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1805,7 +1754,6 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Précisions méthodologiques
 
@@ -1816,7 +1764,6 @@ Aucune cible n’est indiquée dans la mesure où l’indicateur peut varier for
 L’année 2016 se caractérise par l’absence de scrutins généraux. S’agissant des élections sénatoriales de 2014 : Le coût moyen de l’élection par électeur inscrit est actualisé à 0,16 €, au lieu de 0,28 € indiqué dans le rapport annuel de performances pour 2014. En effet, la baisse de cet indicateur résulte du montant effectif des remboursements forfaitaires des dépenses de campagne des candidats aux élections sénatoriales, qui s’avère inférieur à la prévision (2 M€ contre 5,9 M€ estimés). S’agissant des élections départementales de 2015 : La prévision actualisée du coût moyen par électeur inscrit pour les élections départementales de 2015 s’élève à 3,61 € contre 2,17 € figurant dans le projet annuel de performances pour 2015. La hausse du coût de cet indicateur s’explique par l’abandon du projet de dématérialisation de la propagande électorale lors de l’adoption de la loi de finances initiale pour 2015. Par ailleurs, par comparaison aux dernières élections cantonales de 2008 et 2011, dont le coût moyen par électeur inscrit s’élevait à 3,19 €, la hausse de cet indicateur peut s’expliquer notamment par la suppression du seuil de 9 000 habitants qui conditionnait jusqu’à présent le remboursement forfaitaire des dépenses de campagne aux candidats aux élections cantonales. Dorénavant, tous les binômes de candidats dans l’ensemble des cantons pourront bénéficier du remboursement forfaitaire de leurs dépenses de campagne, sous réserve d’avoir obtenu au moins 5 % des suffrages exprimés à l’un des deux tours de scrutin et d’avoir respecté la réglementation relative au plafonnement des dépenses électorales. S’agissant des élections régionales de 2015 :
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Vie politique, cultuelle et associative Programme n° 232 59 -->
 
 Le coût moyen par électeur inscrit pour les élections régionales de 2015 est estimé à 3,96 € contre 2,30 € indiqué dans le projet annuel de performances pour 2015. La hausse du coût de cet indicateur s’explique également par l’abandon du projet de dématérialisation de la propagande électorale lors de l’adoption de la loi de finances initiale pour 2015. La hausse de cet indicateur, par comparaison aux dernières élections régionales de 2010, dont le coût moyen par électeur inscrit s’élevait à 3,11 € s’explique par les incertitudes liées au nombre de listes de candidats par région du fait de la nouvelle carte régionale.
 
@@ -1825,7 +1772,6 @@ Le coût moyen par électeur inscrit pour les élections régionales de 2015 est
 L’objectif de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP) est de renforcer la transparence sur le financement de la vie politique par une publication rapide et une analyse qualitative des comptes des partis politiques. À cette fin, la Commission met en place des procédures internes pour assurer la publication des comptes au Journal officiel dans des délais restreints et les assortir de notes d’observations issues de l’analyse des comptes déposés. La CNCCFP a transmis au Journal officiel pour publication le 17 décembre 2014, les comptes 2013 des partis politiques déposés au cours du premier semestre 2014. Ces comptes ont été publiés au Journal officiel du 31 décembre 2014. La CNCCFP a observé des délais légèrement inférieurs à ceux de l’année précédente (les comptes 2012 avaient été transmis le 26 décembre 2013 et publiés au Journal officiel le 22 janvier 2014). Le nombre de dossiers à traiter a encore une fois été plus important que les années précédentes (296 en 2011, 318 en 2012, 378 en 2013, 408 en 2014). Dans ce contexte, et avec des moyens humains constants, la CNCCFP ne peut pas s’engager sur une réduction du délai de publication au Journal officiel sans nuire à la qualité de l’instruction. En outre, des contraintes existent quant au calendrier de transmission et aux caractéristiques de la publication au Journal officiel. En effet, la CNCCFP doit transmettre au secrétariat général du gouvernement avant la fin du mois d’octobre la liste des partis politiques éligibles à l’aide publique pour lesquels la commission aurait constaté un manquement à leurs obligations comptables et doit procéder à une publication « sommaire » qui exige un retraitement et une simplification de la présentation des comptes déposés. Par ailleurs, depuis la loi du 11 octobre 2013 relative à la transparence financière de la vie publique, l’article 11-7 de la loi du 11 mars 1988 prévoit désormais que « la Commission demande, le cas échéant, communication de toutes les pièces comptables et de tous les justificatifs nécessaires au bon accomplissement de sa mission de contrôle ». Ainsi, la commission a demandé dans 27 cas la communication de justificatifs supplémentaires, ce qui a nécessité un travail d’analyse complémentaire. Dans ces conditions, le délai retenu de transmission des comptes à la direction de l’information légale et administrative (DILA) est fixé à cinq mois.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 2.1 Délai de traitement des comptes
 
@@ -1846,7 +1792,6 @@ Le délai est mesuré en prenant en compte la transmission officielle des docume
 L’année 2014 a vu l’enregistrement d’un toujours plus grand nombre de nouvelles formations politiques, le nombre de parti tenus de déposer des comptes 2014 en 2015 étant estimé à 441. Le maintien de l’objectif est donc ambitieux dans ces conditions. L’inflation du nombre des partis politiques et de la publication afférente de leurs comptes a conduit la commission à modifier les modalités de publication. Ainsi, afin de diminuer les contraintes techniques de publication, il a été décidé de publier les comptes sommaires des partis au sein de l’édition des documents administratifs du Journal officiel en lieu et place de l’édition « Lois et Décrets ». Ces nouvelles modalités de publication devraient permettre de maintenir un délai raisonnable de publication au Journal officiel. Par ailleurs, en plus de la publication des comptes au Journal officiel, la CNCCFP a publié pour la première fois le 11 décembre 2013, l’ensemble des données comptables des partis politiques sur la plate-forme ouverte des données publiques françaises (data.gouv.fr) pour les exercices 2008 à 2013.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique, cultuelle et associative Programme n° 232 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1879,7 +1824,6 @@ L’année 2014 a vu l’enregistrement d’un toujours plus grand nombre de nou
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1910,7 +1854,6 @@ L’année 2014 a vu l’enregistrement d’un toujours plus grand nombre de nou
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique, cultuelle et associative Programme n° 232 63 -->
 
 <!-- tableau id=p063-t237 pages=63 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1933,7 +1876,6 @@ L’année 2014 a vu l’enregistrement d’un toujours plus grand nombre de nou
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1967,7 +1909,6 @@ Les crédits de personnel (titre 2) de l’action 03 « Commission nationale des
 Enfin, les crédits de l’action 04 « Cultes » sont en hausse de 31,6 % par rapport à l’année 2015. Les moyens dédiés au plan de lutte anti-terrorisme sont inclus.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 65 -->
 
 <!-- tableau id=p065-t145 pages=65 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -2017,7 +1958,6 @@ En 2016, la Commission aura pour mission de :
 - contrôler les comptes des partis politiques soumis aux obligations comptables inscrites dans la loi du 11 mars 1988 relative à la transparence financière de la vie politique (dont le nombre est en progression sensible : au titre de l’exercice 2012, 378 partis étaient tenus de déposer des comptes. Ils étaient 408 en 2013 et 441 en 2014) avec la mise en œuvre des moyens d’investigation renforcés par la loi du 11 octobre 2013 et une nouvelle mission de contrôle des plafonds des dons et cotisations également confiée à la Commission par la même loi ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - contrôler les comptes de campagne des candidats qui se présenteront aux élections partielles ainsi que les recours gracieux et contentieux des candidats aux élections départementales et régionales ;
 
@@ -2077,7 +2017,6 @@ GVT solde
 GVT positif GVT négatif
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 67 -->
 
 <!-- tableau id=p067-t140 pages=67 -->
 - **Titre** : Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en millions d’euros)
@@ -2130,7 +2069,6 @@ Les crédits destinés au financement du CAS Pensions du programme s’élèvent
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -2147,7 +2085,6 @@ Les crédits destinés au financement du CAS Pensions du programme s’élèvent
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 69 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2195,7 +2132,6 @@ Les AE 2016 restant à couvrir au 31/12/2016 (1,3 M€) correspondent :
 Ces AE seront intégralement couvertes par des CP 2017.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2239,7 +2175,6 @@ La répartition de cette fraction entre les partis bénéficiaires s'effectue pr
 La loi n° 2000-493 du 6 juin 2000 modifiée, tendant à favoriser l'égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives, limite le montant de l’aide publique attribuée aux formations politiques méconnaissant l’objectif de parité des candidatures (art. 9-1 de la loi du 11 mars 1988 modifiée). Lorsque, pour un parti, l’écart entre le nombre de candidats de chaque sexe dépasse 2 % du nombre total de ces candidats, le montant de la première fraction qui lui est attribué est diminué d’un pourcentage égal aux trois-quarts de cet écart. Cette diminution n’est pas applicable aux partis ou groupements politiques n’ayant présenté des candidats qu’en outre-mer, lorsque l’écart entre le nombre de candidats de chaque sexe n’est pas supérieur à 1.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 71 -->
 
 ### La seconde fraction de l’aide publique :
 
@@ -2293,7 +2228,6 @@ Le montant prévisionnel des dépenses de titre 2 se décompose comme suit :
 - 0,3 M€ pour l’organisation d’élections partielles dans le courant de l’année 2016.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Des crédits de fonctionnement sont inscrits sur l’action 02 dans le cadre du projet de loi de finances 2016, à hauteur de 2,8 M€ en AE et 1,5 M€ en CP :
 
@@ -2339,7 +2273,6 @@ Les crédits inscrits en 2016 s’élèvent à 1,3 M€ en AE et à 2,5 M€ en 
 - les charges de fonctionnement courant et les diverses dépenses d’équipement et d’aménagement des locaux de la commission en prévision de la forte activité liée aux échéances électorales 2017 (élections présidentielles, législatives, sénatoriales) pour 0,4 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 73 -->
 
 ACTION N° 04 2,5 %
 
@@ -2380,7 +2313,6 @@ Les crédits d’intervention d’un montant de 1,3 M€ sont destinés au verse
 La mise en œuvre du plan de lutte anti-terrorisme augmente les crédits d’intervention d’un montant de 0,6 M€. Cette enveloppe sera consacrée au financement de diplômes universitaires et de recherches en islamologie. Ces crédits incluent le transfert sur le programme 232 de 0,1 M€ en AE et en CP, en provenance du programme 104 « Intégration et accès à la nationalité française », pour financer les diplômes universitaires.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 #### 1- Les diplômes universitaires de formation civile et civique :
 
@@ -2424,7 +2356,6 @@ L’action 5 « Vie associative » regroupe les activités liées au respect de 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 75 -->
 
 DĖPENSES DE FONCTIONNEMENT
 
@@ -2449,7 +2380,6 @@ En 2016, il est prévu :
 - d’étudier l’appareillement du RNA avec le fichier INSEE (SIREN).
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME 216 -->
 
 # Conduite et pilotage des politiques de l'intérieur
 
@@ -2468,7 +2398,6 @@ En 2016, il est prévu :
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2493,7 +2422,6 @@ Le second objectif intitulé « Rendre la gestion efficiente » vise à amélior
 En ce qui concerne la maîtrise des moyens de fonctionnement, le programme 216 contribue aux efforts de rationalisation, notamment dans le cadre du plan d’actions achat ministériel (PAAM). Ces efforts sont, pour partie, mesurés par l’indicateur « Gains relatifs aux actions achat » ainsi que par des objectifs de performance relatifs à l’accès des petites et moyennes entreprises (PME) à la commande publique, l’introduction de clauses environnementales et d’insertion sociale dans les marchés, ainsi que de clauses favorisant l’innovation.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur PROJET ANNUEL DE PERFORMANCES Programme n° 216 79 -->
 
 Dans la continuité des efforts entrepris sur les deux premières années du triennal achat (2013-2015), les services du ministère de l’intérieur poursuivent la recherche de gains achats. La cible de 193 M€ est suivie, et, sur les deux premières années, 174 M€ ont été réalisés, soit 90 % de la cible. En 2015, le ministère reste dans une dynamique très soutenue puisqu’il a d’ores et déjà atteint la cible triennale des 193 M€ depuis le mois de juin. Des travaux de fin d’année en lien avec le service des achats de l’État (SAE) seront menés afin de déterminer les objectifs du prochain exercice triennal. La structuration de la fonction achat et la professionnalisation des acheteurs restent des enjeux majeurs de la modernisation des achats. Le partenariat interministériel permettra d’enrichir les réflexions et les actions de mutualisation, de rationalisation et la formulation des justes besoins. Les relations avec les fournisseurs et le suivi de l’exécution des marchés seront enfin des axes de travail importants des services achats permettant d’optimiser la performance achat et la performance financière du ministère.
 
@@ -2510,7 +2438,6 @@ La recherche d’une plus grande efficience dans la gestion des ressources humai
 L’action sociale recouvre les différentes politiques sociales menées par le ministère (la restauration collective ou les espaces sociaux de restauration, les aides aux séjours, les secours, l’aide au logement, la petite enfance…) ainsi que les différents dispositifs d’accompagnement du personnel qui se traduisent notamment par les missions du service social, de médecine préventive et de la santé, sécurité au travail. Ces dispositifs accompagnent la mise en œuvre de la modernisation du ministère de l’intérieur dans un contexte de priorité donnée à l’amélioration de la qualité de vie au travail de l’ensemble des agents. En matière de recrutement, le nombre des concours et examens professionnels est en augmentation constante ces dernières années à la suite des réformes statutaires (NES), aux rattachements de services au sein du ministère de l’intérieur (sécurité routière) et des concours réservés pour les contractuels. Pour 2016, ce sont une trentaine de concours et examens qui devront être organisés, et pour lesquels les agents seront aidés dans leur préparation. Le ministère de l’intérieur sera également l’organisateur unique du concours de recrutement des ingénieurs des systèmes d’information du nouveau corps interministériel géré par ce ministère. Il poursuivra les actions de communication visant à mieux faire connaître les concours destinés à recruter dans les métiers en tension, ainsi que la formalisation des besoins des directions métiers pour obtenir la meilleure adéquation profil / poste des candidats admis, de même que sa réflexion sur la réforme des épreuves des concours.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 En matière de formation, le ministère de l’intérieur s’est doté d’un ambitieux plan de formation sur 3 ans (2015-2017) qui concerne tous les agents gérés par le secrétariat général (hors les personnels actifs de police nationale et les militaires de la gendarmerie nationale). Les axes prioritaires pour 2016 s’inscrivent autour des orientations suivantes :
 
@@ -2541,7 +2468,6 @@ L’amélioration de l’efficience immobilière est mesurée à travers plusieu
 ### INDICATEUR 2.4 Efficience de la fonction achat
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 81 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2579,7 +2505,6 @@ Source des données : MI / DLPAJ
 Mode de calcul : nombre de décisions gagnées / nombre de décisions notifiées
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2608,7 +2533,6 @@ Pour évaluer le taux de réussite des « autres contentieux » devant  les juri
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 83 -->
 
 <!-- tableau id=p083-t114 pages=83 -->
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
@@ -2652,7 +2576,6 @@ La prévision 2016 – 2017 est stable compte tenu du maintien des effectifs au 
 L’objectif du ministère de l’intérieur est de poursuivre le recrutement de travailleurs en situation de handicap et de maintenir le taux d’emploi au-delà du taux légal fixé à 6 %. Depuis trois ans, le taux d’emploi des 6 % est atteint: 6,01 % en 2013, 6,13 % en 2014 et 6,12 % en 2015. Désormais, le ministère de l’intérieur compte 10 507 bénéficiaires de l’obligation d’emploi. Le taux d’emploi 2016 devrait être similaire à celui observé en 2015 : 6,12 %. Néanmoins, l’effort doit être poursuivi, car le montant des dépenses prises en compte ne sera peut-être pas aussi important dans les prochaines années, au regard des contraintes budgétaires. Par ailleurs, le ministère souhaite désormais orienter sa politique handicap vers des actions plus qualitatives visant à favoriser l’insertion professionnelle de ses agents en situation de handicap.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 2.2 transversal Efficience informatique et bureautique
 
@@ -2699,7 +2622,6 @@ Le ministère poursuit le chantier de regroupement des fonctions transverses don
 ##### 2.2.3. Nombre de postes bureautiques
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 85 -->
 
 Le ministère poursuit l’effort de rationalisation engagé afin d’atteindre la cible fixée pour 2017.
 
@@ -2756,7 +2678,6 @@ Mode de calcul : Somme des coûts de l’entretien lourd (programmes : 216, 307,
 Source des données : MI / DEPAFI / SDAI, DGGN / MPP, DMAT/MPP et service immobilier de la DRCPN.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Mode de calcul : ratio (en€/ m²) : Somme des montants des travaux imputés sur les comptes PCE d’entretien courant immobilier, hors entretien lourd (programmes 216, 307, 176, 152, 207 et 161 / Somme des SUB (mêmes programmes). À compter de 2016, les surfaces dévolues aux services centraux des programmes de la DGEF (104 et 303) et de la DSCR (207) sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance.
 
@@ -2789,7 +2710,6 @@ L’examen de l’historique de l’évolution de ces deux ratios permet de cons
 L’augmentation sensible du ratio en 2016 de l’entretien lourd découle principalement des effets d’un plan d’urgence au bénéfice de la gendarmerie nationale, mesure exceptionnelle et circonscrite dans le temps.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 87 -->
 
 ### INDICATEUR 2.4 transversal Efficience de la fonction achat
 
@@ -2814,7 +2734,6 @@ Mode de calcul : La méthode de calcul des gains achat est fondée sur la compar
 L’objectif triennal des gains achats n’étant pas encore fixé et ses modalités de calcul devant évoluer pour la période 2016-2018, il a été décidé d’indiquer en cible 2016 et 2017, des cibles identiques à celles fixées sur le précédent triennal à savoir 193 M€ à réaliser sur 3 ans (pour la période 2013-2015). La cible pour la période 2016-2018 n’est pas connue à ce jour. Elle sera négociée dans les prochains mois. Il est proposé de maintenir par conséquent les objectifs de gains du triennal en cours.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2851,7 +2770,6 @@ L’objectif triennal des gains achats n’étant pas encore fixé et ses modali
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 89 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2886,7 +2804,6 @@ L’objectif triennal des gains achats n’étant pas encore fixé et ses modali
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p090-t237 pages=90 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2909,7 +2826,6 @@ L’objectif triennal des gains achats n’étant pas encore fixé et ses modali
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 91 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2939,7 +2855,6 @@ La maquette budgétaire du programme 216 n’a connu aucune évolution pour le P
 Le programme 216 « Conduite et pilotage des politiques de l’intérieur » intègre, pour le PLF 2016, différentes mesures de transfert qui traduisent des évolutions organisationnelles du ministère de l’intérieur. La plus significative porte sur le rattachement au programme 216 des effectifs déconcentrés effectuant des missions de sécurité et d’éducation routières et de leur masse salariale portés jusqu’alors par le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ».
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p092-t145 pages=92 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -2967,7 +2882,6 @@ Précisions méthodologiques
 En 2015, le plafond d’emplois du programme 216 comptait 6 585 ETPT. Compte tenu du solde des transferts (+660 ETPT), du recrutement d’apprentis (+52 ETPT), d’effectifs dans le cadre du plan anti-terrorisme (+38 ETPT) et de l’impact des schémas d’emplois (-59 ETPT), le plafond d’emplois 2016 s’établit à 7 276 ETPT. Par rapport à la LFI 2015, le plafond d’emplois connaît une augmentation de 691 ETPT. Le détail des mesures de transfert est le suivant : -17 ETPT au profit du programme 176 « Police nationale » au titre de la régularisation des mesures de transfert relatives au rassemblement des effectifs des services zonaux des systèmes d’information et de communication (SZSIC) et ceux de la filière immobilière de la gendarmerie nationale (SID) au sein des secrétariats généraux pour l’administration du ministère de l’intérieur ; -2 ETPT au profit du programme 307 « Administration territoriale » au titre du transfert d’un emploi du service social à la préfecture de l’Essonne et d’un emploi SIC à la préfecture de l’Aisne ; -1 ETPT au profit du programme 152 « Gendarmerie nationale » dans le cadre de l’exploitation de l’application RAMSES transférée à la gendarmerie nationale ; -8 ETPT au profit du programme 129 « Coordination du travail gouvernemental » : -5 ETPT dans le cadre du transfert de la délégation interministérielle à la lutte contre le racisme et l’antisémitisme et -3 ETPT au titre de la personnalité qualifiée en application de l'article L.246-2 de la sécurité intérieure ; -2 ETPT dont -1 ETPT au profit du programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » et -1 ETPT au profit du programme 218 « Conduite et pilotage des politiques économique et financière » dans le cadre du transfert de la gestion du Label diversité ; -1 ETPT au profit du programme 337 « Conduite et pilotage des politiques de l'égalité des territoires, du logement et de la ville » dans le cadre de la création de la Délégation interministérielle à la mixité sociale dans l'habitat ; +17 ETPT en provenance du programme 152 « Gendarmerie nationale » dont 11 ETPT dans le cadre du transfert à la direction des systèmes d’information et de communication de la maîtrise d'œuvre des infrastructures de téléphonie, des réseaux fixes et du poste de travail, 5 ETPT dans le cadre de la réinternalisation des prestations d’exploitation des applications métier de la police nationale et 1 ETPT au titre de la gestion du centre national d'assistance utilisateurs ; +13 ETPT dont 8 en provenance du programme 176 « Police nationale » et 5 en provenance du programme 161 «Sécurité civile » au titre de leur participation aux fonctions support de l’immeuble Garance ; +8 ETPT dont 5 en provenance du programme 176 « Police nationale » et 3 du programme 307 « Administration territoriale » au titre de la gestion des commissions administratives paritaires d’Île-de-France par la direction des ressources humaines ; +6 ETPT en provenance du programme 176 « Police nationale » dans le cadre du transfert des conducteurs automobiles mis à disposition des directions relevant du secrétariat général du ministère de l'intérieur par la police nationale ; +4 ETPT en provenance du programme 307 « Administration territoriale »au titre de la gestion des personnels des cultes par la direction des libertés publiques et des affaires juridiques ; +638 ETPT en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » dont 630 ETPT dans le cadre du transfert des effectifs dédiés à la sécurité routière des services déconcentrés du ministère de l’éc ologie, du développement durable et de l'énergie vers le ministère de l’intérieur, 6 ETPT dans le cadre du transfert des systèmes d’information de la direction de la sécurité et de la circulation routières (DSCR) et 2 ETPT dans le cadre de l’exécution des dépenses et des recettes de la DSCR par le ministère de l’intérieur ; +4 ETPT en provenance du programme 212 « Soutien de la politique de la défense » au titre du transfert de la gestion du contentieux de la Gendarmerie nationale à la Direction des libertés publiques et des affaires juridiques ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 93 -->
 
 +1 ETPT en provenance du programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » au titre de la gestion du fond interministériel de prévention de la délinquance.
 
@@ -2976,7 +2890,6 @@ La mesure de correction technique comprend notamment le recrutement sur le progr
 La structure par catégorie des corps administratifs, techniques (hors police et gendarmerie nationales), des inspecteurs et délégués du permis de conduire et des personnels des cultes est la suivante :
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Les pyramides des âges des personnels administratifs, techniques, des inspecteurs et délégués du permis de conduire et des personnels des cultes se présentent comme suit :
 
@@ -2997,7 +2910,6 @@ Les pyramides des âges des personnels administratifs, techniques, des inspecteu
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 95 -->
 
 Les primo-recrutements (296 ETP) comprennent les recrutements par voie de concours ainsi que les recrutements de personnels contractuels dont la durée du contrat est supérieure à un an.
 
@@ -3044,7 +2956,6 @@ Le plafond d’emplois des services d’administration centrale s’élève à 3
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p096-t142 pages=96 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3108,7 +3019,6 @@ La ligne « Autres variations des dépenses de personnel » (-0,1 M€) correspo
 (*) y compris charges sociales hors CAS Pensions
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 97 -->
 
 Les coûts sont calculés sur la base des entrées et sorties constatées sur l’année 2014. Les coûts d’entrée prévisionnels des personnels techniques et administratifs sont en moyenne supérieurs aux coûts de sortie en raison de l’arrivée sur le programme de personnels de grade et d’ancienneté supérieurs à celui des personnels sortants.
 
@@ -3142,7 +3052,6 @@ L'enveloppe globale 2016 d'un montant de 0,51 M€ financera la poursuite de deu
 Le GVT positif (1,8 %) permettant d’évaluer l’augmentation de la masse salariale résultant des avancements d’échelons et des avancements au choix ou par examen professionnel est estimé à +3,4 M€. Le GVT négatif résultant de la différence entre la rémunération des sortants, dont les départs à la retraite, et des entrants, dont les primo-recrutements, est estimé à +0,6 M€. Le solde des GVT cités ci-dessus s’élève ainsi à +4 M€.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p098-t150 pages=98 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -3194,7 +3103,6 @@ Le montant des prestations d’action sociale est estimé à 7,72 M€. Leur ver
 Le montant des prestations sociales (remboursement domicile-travail, capital décès et allocations pour perte d’emploi) est estimée à 3,43 M€. L’allocation pour perte d’emploi est évaluée à hauteur de 1,1 M€ en raison du non renouvellement de contrats de personnels non titulaires en 2015.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 99 -->
 
 <!-- tableau id=p099-t164 pages=99 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -3215,7 +3123,6 @@ L’action sociale et l’accompagnement du personnel s’adressent à tous les 
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances et restaurants administratifs).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### PARTENARIATS PUBLIC-PRIVÉ ET CONTRATS DE CRÉDIT-BAIL
 
@@ -3268,7 +3175,6 @@ Le ministère de la défense a signé, en 2008, une autorisation d’occupation 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 101 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3326,7 +3232,6 @@ Les CP 2016, 2017 et 2018 qui permettront de couvrir ces opérations sont détai
 - renouvellement de baux : 7 M€ par an entre 2016 et 2018.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3400,7 +3305,6 @@ L’action 1 porte les emplois des services suivants :
 - 15 officiers de la gendarmerie nationale ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 103 -->
 
 - 28 sous-officiers de la gendarmerie nationale ;
 
@@ -3457,7 +3361,6 @@ Les crédits inscrits à l’action 3 du programme « Conduite et pilotage des p
 En fonctionnement, les dépenses d’informatique s’établissent pour 2016 à 47,6 M€ en AE et CP. En incluant les crédits d’investissement (18,7 M€ en AE et 16,7 M€ en CP), ce poste représente 66,3 M€ en AE et 64,2 M€ en CP dont 19,7 M€ en AE et 17,6 M€ en CP dans le cadre du plan de lutte anti-terrorisme.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p104-t144 pages=104 -->
 - **Titre** : Ces dépenses sont présentées en briques techniques cohérentes intégrant les crédits de fonctionnement et d’investissement dans le tableau ci-après :
@@ -3500,7 +3403,6 @@ Les dépenses consacrées aux plates-formes d’exploitation centralisées ont u
 - des investissements pour permettre la création de plateformes et de surfaces d’hébergement sécurisées et de services associés à vocation interministérielle ainsi que de services informatiques en nuage de type privatif. À ce titre, dans le cadre de la rationalisation des centres informatiques de l’administration préconisée par la direction interministérielle des SIC (DISIC), la DSIC du ministère de l’intérieur porte à partir de 2016 une opération de réalisation d‘un datacenter interministériel permettant de proposer une offre interministérielle de service d’hébergement ultra sécurisé tout en optimisant les performances et l’empreinte énergétiques, et donc les coûts d’exploitation, du site. Ce datacenter devrait être livré en 2018.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 105 -->
 
 ### 4. Pilotage, outils communs et soutien (3,4 M€ en AE/CP)
 
@@ -3544,7 +3446,6 @@ Les crédits de l’action 4 « Action sociale et formation » (38,4 M€ en AE 
 - les dépenses relatives aux politiques sociales dont la sous-direction de l’action sociale et de l’accompagnement du personnel de la direction des ressources humaines a la responsabilité (33,5 M€). Formation, concours et promotion professionnelle (4,9 M€ en AE et CP)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p106-t114 pages=106 -->
 |  | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Observations | Montant (en CP) (3) = (1) x (2) |
@@ -3594,7 +3495,6 @@ Dans le domaine des concours et examens professionnels, le secrétariat généra
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 107 -->
 
 D’une manière générale, le budget 2016 augmente en raison notamment de transferts en provenance, d’une part, du programme 303 « Immigration et asile » (0,29 M€) relatif aux dépenses d’action sociale des personnels de la DGEF et, d’autre part, du programme 176 « Police nationale » (1,26 M€) dans le cadre du partenariat social.
 
@@ -3636,7 +3536,6 @@ L’action 5 « Affaires immobilières » comprend les dépenses immobilières d
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 L’action 5 « Affaires immobilières » est dotée de 108,9 M€ d’AE et de 124,4 M€ de CP en crédits de fonctionnement et permet d’assurer le financement des postes de dépenses suivants :
 
@@ -3687,7 +3586,6 @@ Ce budget a intégré, en 2009, les dépenses contentieuses de la gendarmerie à
 Ces crédits permettent de financer deux catégories de dépenses :
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 109 -->
 
 - les frais de contentieux, dont près de la moitié des dépenses concernent les refus de concours de la force publique ;
 
@@ -3731,7 +3629,6 @@ Outre la diffusion de conseils juridiques pour renforcer la défense contentieus
 - les indemnisations liées aux accidents de la circulation : sur la base des résultats d’une enquête menée auprès des SGAMI, la DLPAJ diffusera un guide des bonnes pratiques permettant d’assurer un traitement plus rapide des dossiers, de diminuer les dépenses et d’optimiser les recettes pouvant faire l’objet de rétablissements de crédits. Par ailleurs, le transfert au 1er janvier 2016 des dossiers d’accidents de la circulation de la gendarmerie au ministère de l’intérieur, jusqu’ici encore traités par le ministère de la défense, sera accompagné d’une refonte de la circulaire du 29 septembre 1992 relative au traitement des dossiers d’accidents de la circulation. Cette circulaire vise à rationaliser et à harmoniser le traitement des dossiers d’accidents de la circulation au plan national et à professionnaliser l’activité « assurance » de l’État.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Pour chacune de ces dépenses, un référentiel de coûts est en construction au regard des bonnes pratiques observées sur le terrain. Il constituera la cible de dépenses pour les préfectures et les SGAMI.
 
@@ -3784,7 +3681,6 @@ L’action 9 « Sécurité et éducation routières », qui regroupe les effecti
 - 1 379 inspecteurs et délégués du permis de conduire.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 111 -->
 
 ## OPÉRATEURS
 
@@ -3836,12 +3732,10 @@ La subvention versée au CNAPS en 2016 a été minorée de 10 778 €, suite au 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLF 2016 -->
 
 Rappel du schéma d’emplois 2016 en ETP (10)
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 113 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3874,7 +3768,6 @@ En outre, le CNAPS a été notamment chargé de préparer un code de déontologi
 ### 2. Présentation de l'actualité de son activité et de ses objectifs
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLF 2016 -->
 
 Au cours de l’année 2014, les commissions interrégionales d’agrément et de contrôle se sont prononcées sur environ 146 600 demandes d’autorisations, d’agréments et de cartes professionnelles.
 
@@ -3907,7 +3800,6 @@ Le contrat d’objectifs et de performance a été approuvé par le collège du 
 La lettre de mission du directeur du CNAPS, en accord avec les objectifs du contrat d’objectifs et de performance, a été signée par l’autorité de tutelle le 3 juillet 2015. Ainsi, la poursuite de l’amélioration des conditions de déllivrance des titres, ou le ciblage des contrôle du CNAPS, font partie des objectifs fixés. La lettre de mission fixe le cadre d’évolution du Conseil national des activités privées de sécurité pour l’année à venir. À cet égard, un tableau précisant les modalités de détermination de la part variable de la rémunération du directeur en fonction des objectifs assignés a été élaboré.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 115 -->
 
 <!-- tableau id=p115-t196 pages=115 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3958,7 +3850,6 @@ La lettre de mission du directeur du CNAPS, en accord avec les objectifs du cont
 (1) voté
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 

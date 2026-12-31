@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -167,7 +166,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ÉCONOMIE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -194,7 +192,6 @@ La direction générale de la concurrence, de la consommation et de la répressi
 L’autorité de régulation des communications électroniques et des postes (ARCEP) et l’autorité de la concurrence (ADLC) contribuent également au développement économique en visant à garantir une concurrence saine entre les acteurs. De son côté, l’agence nationale des fréquences (ANFR) contribue aux enjeux d’innovation, de développement du spectre hertzien et de déploiement des réseaux mobiles.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Économie Mission 9 -->
 
 2/ Le programme « Statistiques et études économiques » (programme 220) couvre les activités de l’Institut national de la statistique et des études économiques (Insee) : collecter, produire, analyser et diffuser des informations socio-économiques et gérer le répertoire des entreprises (Sirene), le répertoire national d’identification des personnes physiques (RNIPP) et le répertoire électoral unique. L’Insee a su s’adapter au contexte de crise sanitaire et développer en peu de temps les outils nécessaires pour répondre au besoin d’information des autorités publiques et de la société. Les enseignements de la crise confortent les orientations de l’Insee et les objectifs inscrits dans le contrat d’objectifs et de moyens passé avec la direction du budget et le secrétariat général du ministère de l’Économie, des finances et de la relance.
 
@@ -221,7 +218,6 @@ L’autorité de régulation des communications électroniques et des postes (AR
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### PRINCIPALES RÉFORMES
 
@@ -250,7 +246,6 @@ Les acteurs de la mission seront eux-mêmes au rendez-vous de la numérisation d
 La protection du consommateur et de l’ordre public économique sera renforcée au sein de la DGCCRF, qui verra ses capacités d’enquêtes augmenter, pour lutter encore plus efficacement contre les fraudes économiques. Cette direction continuera de développer les compétences de ses agents en la matière, ainsi que les outils techniques et organisationnels à leur disposition pour améliorer leur capacité de détection, et renforcer les moyens de correction et de sanction. La relation à l’usager continuera à évoluer, à travers un accueil du public à la fois plus simple et plus complet, reposant notamment sur des évolutions du site SignalConso et sur la généralisation du service de réponse aux consommateurs RéponseConso.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Économie Mission 11 -->
 
 De son côté, l’Autorité de la concurrence poursuivra son activité contentieuse en matière de contrôle des opérations de concentration et de lutte contre les pratiques anticoncurrentielles ainsi que son activité consultative.
 
@@ -287,7 +282,6 @@ Le périmètre des entreprises analysées est le suivant :
 - Population de comparaison : échantillon d’entreprises non bénéficiaires de la garantie en T ayant des caractéristiques observables similaires aux entreprises soutenues (secteur, taille, âge, ratios financiers, croissance passée, soutiens préalables de Bpifrance …). Cet échantillon est reconstitué via des techniques d’appariement sur score de propension (appariement avec le plus proche voisin, avec remise).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 L’indicateur d’impact mesure le différentiel de taux de croissance de la valeur ajoutée entre T-1 (un an avant le soutien en garantie) et T+2 (deux années après) entre l’échantillon des entreprises soutenues et la population de comparaison. L’indicateur était auparavant calculé sur la période allant de T à T+2, ce qui conduisait à légèrement sous-estimer les impacts du dispositif (dans la mesure où celui-ci peut contribuer à dynamiser l’activité des entreprises bénéficiaires dès l’année de soutien).
 
@@ -328,7 +322,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 Il est à noter que l'édition Doing business 2021, qui aurait du être publiée fin 2020, ne l'a pas encore été en raison de revues méthodologiques de la part de la Banque Mondiale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -367,7 +360,6 @@ Il est à noter que l'édition Doing business 2021, qui aurait du être publiée
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -383,7 +375,6 @@ Il est à noter que l'édition Doing business 2021, qui aurait du être publiée
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -418,7 +409,6 @@ Il est à noter que l'édition Doing business 2021, qui aurait du être publiée
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p016-t138 pages=16 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -451,7 +441,6 @@ Il est à noter que l'édition Doing business 2021, qui aurait du être publiée
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -490,7 +479,6 @@ Il est à noter que l'édition Doing business 2021, qui aurait du être publiée
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p018-t114 pages=18 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -537,7 +525,6 @@ Il est à noter que l'édition Doing business 2021, qui aurait du être publiée
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -572,7 +559,6 @@ Les actions visant à accélérer la transformation numérique des TPE/PME seron
 La DGE poursuivra de plus en 2022 son action de soutien à la compétitivité des entreprises électro-intensives affectées par le prix du carbone et qui fournissent les matières premières essentielles aux filières françaises (aluminium, sidérurgie, papier/carton, chimie, etc.), contribuant ainsi activement à la souveraineté économique de la France.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations PRÉSENTATION STRATÉGIQUE Programme n° 134 21 -->
 
 L'État consolidera son soutien auprès de La Poste dans le cadre sa mission de service public de contribution à l’aménagement du territoire afin d’assurer le maintien de services postaux sur les territoires les plus fragiles. L’exercice 2022 sera également marqué par la réforme globale du service public de distribution postale de la presse et la mise en place d’un nouveau mécanisme visant à renforcer et pérenniser le service universel postal sur l’ensemble du territoire.
 
@@ -591,7 +577,6 @@ Business France met en œuvre plusieurs dispositifs destinés à favoriser l’i
 Dans le contexte de profondes perturbations du commerce mondial causées par la crise sanitaire, l’agence joue un rôle de premier plan pour informer les entreprises des débouchés à l’international et fournir l’accompagnement dont elles ont besoin pour développer leurs exportations vers les marchés qu’elles ciblent : participation au plan d’urgence dès le printemps 2020, développement de nouvelles formes numériques de prospection numérique dans le contexte de fermetures des frontières aux déplacements,  et mise en œuvre de nouveaux outils de soutien aux PME et ETI exportatrices dans le cadre du volet export du Plan de relance du Gouvernement (chèque relance export visant à réduire de moitié le coût des opérations collectives ou individuelles de projection à l’international  ; chèque relance VIE mettant en place une subvention de 5000€ par mission ; communication relative aux marques France et sectorielles ; e-vitrines dédiées à des secteurs prioritaires et placement de PME-ETI sous bannière France sur des marketplaces  ; mise à disposition des entreprises d’informations sectorielles ciblées (comptes personnalisés de l’exportateur). Le programme 134 a contribué à initier à hauteur de 6,5 M€ en 2020 ces dispositifs qui sont toutefois financés en 2021 au titre du programme 363 (mission Relance).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 En 2022, dans le cadre du programme 134, l’État continuera de soutenir l’agence dans sa mission d’accompagnement des entreprises exportatrices et des investisseurs étrangers en France : les objectifs du COM  pourront être revus pour 2022 afin de tenir compte de la crise. L’évolution numérique de l’accompagnement export fortement renforcée par la crise pourra notamment se poursuivre au service de la projection à l’international.
 
@@ -614,7 +599,6 @@ En 2022, la DGCCRF continuera de développer sa mission de protection du consomm
 En 2022, l’Arcep continuera à mettre en œuvre les missions essentielles de suivi des obligations de couverture fixe et mobile en s’appuyant sur des outils de planification et de cartographie des réseaux. L’Autorité poursuivra son programme de travail sur la 5G, en préparant l’attribution de nouvelles fréquences. L’Arcep poursuivra le développement de ses compétences sur la mission de régulation de la presse. Elle mettra en œuvre les chantiers que le Gouvernement lui a confiés dans le cadre de la feuille de route sur le numérique et l’environnement de février 2021  : mise en place d’une collecte annuelle de données environnementales auprès de l’ensemble des acteurs du numérique, réalisation d’un baromètre environnemental des acteurs du numérique. Dans le secteur des Postes, l’Arcep exercera ses nouvelles compétences en matière postale avec notamment la mission de supervision du secteur du colis.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations PRÉSENTATION STRATÉGIQUE Programme n° 134 23 -->
 
 Pour l’année 2022, l’Autorité de la concurrence poursuivra son activité contentieuse en matière de contrôle des opérations de concentration et de lutte contre les pratiques anticoncurrentielles ainsi que son activité consultative. L’Autorité poursuivra son action vigoureuse dans le secteur de l’Économie numérique et continuera à s’engager pour la promotion du développement durable. L’activité de l’Autorité sera également marquée par la mise en œuvre des nouvelles dispositions issues de la loi DDADUE et de l’ordonnance de transposition de la directive ECN +. En matière de contrôle des concentrations, l’Autorité sera confrontée à la reprise des opérations de concentration faisant suite à la crise du Covid 19 ainsi qu’à la mise en œuvre concrète de l’approche renouvelée de l’article 22 du règlement n° 139/2004 qui permet aux autorités nationales de concurrence de renvoyer à la Commission européenne l’examen des opérations d’acquisition sous les seuils de contrôle nationaux exprimés en chiffre d’affaires et qui constitue un moyen efficace de répondre aux préoccupations de concurrence grandissantes liées notamment aux acquisitions prédatrices. Enfin, l’Autorité sera attentive au contexte de la crise sanitaire pour les entreprises et le fonctionnement concurrentiel des marchés.
 
@@ -637,7 +621,6 @@ Pour l’année 2022, l’Autorité de la concurrence poursuivra son activité c
 ### INDICATEUR 3.2 Taux de mise en conformité des opérateurs suite à une demande de l'administration
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -674,7 +657,6 @@ Le périmètre des entreprises analysées est le suivant :
 L’indicateur d’impact mesure le différentiel de taux de croissance de la valeur ajoutée entre T-1 (un an avant le soutien en garantie) et T+2 (deux années après) entre l’échantillon des entreprises soutenues et la population de comparaison. L’indicateur était auparavant calculé sur la période allant de T à T+2, ce qui conduisait à légèrement sous-estimer les impacts du dispositif (dans la mesure où celui-ci peut contribuer à dynamiser l’activité des entreprises bénéficiaires dès l’année de soutien).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -721,7 +703,6 @@ La reconstitution de l’échantillon contrefactuel s’appuie sur une méthodol
 - Sous-indicateur n°2 : L’impact des garanties sur la pérennité des entreprises sur le seul périmètre du fonds « création ». L’échantillon de comparaison est ici construit à partir de la dernière vague de l’enquête SINE disponible (en l’occurrence la vague 2014), en mobilisant des techniques d’appariement. Cet impact est « figé » jusqu’à la disponibilité d’une vague de l’enquête SINE plus récente.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le nouvel indicateur de pérennité proposé dans le cadre de la LOLF est obtenu en calculant la moyenne de chaque sous-indicateur, pondérée par le poids de leur périmètre respectif dans le total des bénéficiaires (soit le périmètre Bpifrance des fonds « développement », « transmission », « trésorerie » , d’un côté, et le périmètre du fonds « création » de l’autre).
 
@@ -762,7 +743,6 @@ Des valeurs plafonds ont été définies dans le COM pour chaque année de la p�
 Compte tenu des répercussions de la crise sanitaire sur les échanges mondiaux et par conséquent sur l’activité de l’agence, l’indicateur est fortement affecté en 2020 et 2021 au vu notamment de la baisse du nombre de PME-ETI accompagnées sur les marchés étrangers, du nombre de missions VIE et du nombre de projets d’investissements étrangers détectés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 27 -->
 
 Au titre de 2020, l’indicateur est très dégradé et s’élève à 26 168€ de subvention par opération d’internationalisation aboutie soit une hausse de 47% par rapport à 2019 et un dépassement de la cible initiale de 45%. Cette forte hausse s’explique par une très forte baisse (-35 %) du dénominateur directement imputable à la crise sanitaire (courants d’affaires export et projets d’investissement étrangers aboutis en France) passant de 5 679 en 2019 à 3 704 en 2020 alors que dans le même temps, le montant de la subvention ne diminue que de 4% (-4,1 M€ ; pour des motifs qui ne sont pas liés à la crise sanitaire).
 
@@ -793,7 +773,6 @@ Les mesures correctives visent à responsabiliser les professionnels et permette
 L'indicateur 3.2 permet de mesurer l'impact de l'action de la DGCCRF sur un opérateur lorsqu’elle contrôle la mise en œuvre de la mesure de police administrative par le professionnel et plus généralement sur un marché qu'elle aura particulièrement ciblé dans le cadre de ses enquêtes programmées.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 3.1 – Taux de suite opérationnelle des enquêtes en matière de pratiques anticoncurrentielles
 
@@ -836,7 +815,6 @@ Source de données : système d'information de la DGCCRF
 En 2020 et 2021, un grand nombre d'établissements ont été touchés par la crise sanitaire, occasionnant des fermetures et souvent l'allègement de la pression de contrôle. Parmi eux figurent certains secteurs, comme la restauration, qui constituent habituellement une part substantielle des opérateurs sur lesquels porte cet indicateur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -859,7 +837,6 @@ En 2020 et 2021, un grand nombre d'établissements ont été touchés par la cri
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -878,7 +855,6 @@ En 2020 et 2021, un grand nombre d'établissements ont été touchés par la cri
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 31 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -913,7 +889,6 @@ En 2020 et 2021, un grand nombre d'établissements ont été touchés par la cri
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p032-t226 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -940,7 +915,6 @@ En 2020 et 2021, un grand nombre d'établissements ont été touchés par la cri
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 33 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1031,10 +1005,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -1059,7 +1031,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p042-t150 pages=42 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -1073,7 +1044,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1117,7 +1087,6 @@ Cette forte augmentation s’explique pour l’essentiel par  la mise en place 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p044-t254 pages=44 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1153,7 +1122,6 @@ Le transfert sortant de 271 000 € de crédits hors titre 2 à destination du 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 45 -->
 
 Pour 2022, le plafond d’emplois du programme s’élève à 4 448 ETPT, dont 13 % de catégorie A+, 64 % de catégorie A,  20 % de catégorie B et  3 % de catégorie C.
 
@@ -1196,7 +1164,6 @@ Toutes catégories confondues, 565 départs sont prévus, dont 166 au titre des 
 Les 115 autres départs sont des départs en détachement d'agents du ministère, des départs réalisés dans le cadre d'une mobilité interne au ministère mais impliquant un changement de programme budgétaire, des départs en congé de longue durée (CLD), en congé de formation professionnelle, en congé parental et, enfin, en disponibilité.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les dates moyennes de sortie sont estimées comme intervenant au mois de juin pour l'ensemble des agents du programme à l'exception des cadres B (fin mai).
 
@@ -1246,7 +1213,6 @@ Les dates moyennes d'entrée sont estimées comme intervenant au mois de juin po
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 47 -->
 
 La rubrique "opérateur" comprend les emplois d'Atout France (19 ETPT).
 
@@ -1299,7 +1265,6 @@ Le recensement correspond au nombre d’apprentis relevant du T2 du ministère p
 Cet indicateur est présenté dans l'indicateur de performance 3.3 du programme 218 "conduite et pilotage des politiques économiques et financières" de la mission "Gestion des finances publiques".
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p048-t161 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1359,7 +1324,6 @@ Il est prévu le versement de 0,608 M€ au titre de l'allocation de retour à l
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 49 -->
 
 Les crédits correspondant aux mesures de transfert s'élèvent à -2,12 M€ en HCAS et se décomposent de la façon suivante :
 
@@ -1403,7 +1367,6 @@ Les coûts liés aux rémunérations d'activité s'entendent hors charges patron
 L'évolution des coûts par rapport au PLF 2021 s'explique par leur actualisation au regard des données constatées sur l'exécution 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p050-t161 pages=50 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1424,7 +1387,6 @@ L’enveloppe de 3,12 M€ (hors CAS) permet le financement de la mise en œuvre
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc) est portée par le Secrétariat général des ministères économiques et financiers : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1460,7 +1422,6 @@ Totaux 1 245 194 392 36 260 791 6 846 122 2 533 902
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Au 31 décembre 2021, les engagements non couverts par des CP correspondent essentiellement :
 
@@ -1475,7 +1436,6 @@ Au 31 décembre 2021, les engagements non couverts par des CP correspondent esse
 La forte diminution du montant des engagements non couverts entre le 31/12/2020 et le 31/12/2021 (-728 M€) est due essentiellement à la bascule au 1er janvier 2021 sur les programmes 362, 363 et 366 des engagements non couverts passés sur les crédits ouverts en LFR en 2020 sur le programme 134 pour financer les mesures du plan de relance (611,9 M€) et l’achat de masques textiles à usage non sanitaire (66,8 M€).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1519,7 +1479,6 @@ Ces crédits correspondent à des actions en faveur du numérique et concernent
 - l’initiative France Num pour la transformation numérique des TPE et des PME. Ces crédits permettront de poursuivre les actions précédemment menées : refonte du site « francenum.gouv.fr », animation de la communauté des activateurs et partenaires, production de contenus du site et communication vers le grand public des TPE et des PME sur les bénéfices de la transformation numérique (0,32 M€ en AE et 0,78 en CP).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Les subventions pour charges de service public (40,05 M€ en AE et en CP)
 
@@ -1558,7 +1517,6 @@ Les sujétions particulières supportées par La Poste en raison du régime d’
 L’année 2022 verra la  mise en œuvre de la réforme ambitieuse de l’aide au transport postal de la presse issue des rapports de E. Giannesini, remis en avril 2020 et octobre 2020. Cette réforme vise à faire face à l’érosion des volumes par une meilleure articulation entre postage et portage. Dans ce cadre, les crédits prévus en 2022 au titre de la compensation versée par l’État à La Poste ont fait l’objet d’un transfert partiel vers le ministère de la culture.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 55 -->
 
 ### Service universel postal (520 M€ en AE et en CP)
 
@@ -1590,7 +1548,6 @@ La dotation prévue pour l’Agence nationale des fréquences (ANFR) vise à pr�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L'action n° 07 a pour objectifs :
 
@@ -1634,7 +1591,6 @@ Les flux financiers liés aux garanties octroyées sont, pour leur part, retrac�
 Cette dotation permet de financer la participation du ministère de l’Économie, des finances et de la relance à l’organisation d’évènements en faveur du développement à l’international des entreprises françaises et de l’attractivité du territoire.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 57 -->
 
 ### La subvention pour charges de service public allouée à Business France (85,12 M€ en AE et en CP)
 
@@ -1682,7 +1638,6 @@ L'action n° 08 a pour finalité d'éclairer les décideurs publics au moyen d'a
 Ces dépenses recouvrent une dotation de 39 409 € finançant la contribution du CGE au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) et une dotation de 50 000 € finançant la quote-part du CGE à l’étude intitulée « baromètre du numérique », enquête sur la diffusion des outils numériques et l’évolution de leurs usages faisant l’objet d’un marché annuel lancé avec l’ARCEP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 1,3 %
 
@@ -1724,7 +1679,6 @@ En matière de cybersécurité, l’ARCEP pourra émettre des recommandations ai
 Dans le secteur des Postes, l’Arcep exercera ses nouvelles compétences en matière postale avec notamment la mission de supervision du secteur du colis.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 59 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1765,7 +1719,6 @@ Les dépenses d’investissement correspondent à des immobilisations incorporel
 Quelques dépenses d’opérations financières correspondent à des dépenses de prêts et avances pour l’indexation du dépôt de garantie sur l’indice des loyers des activités tertiaires (ILAT) (0,01 M€ en AE et CP).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 1,4 %
 
@@ -1815,7 +1768,6 @@ Ce poste comprend également les dépenses de fonctionnement courant (achats de 
 Ces dépenses correspondent principalement à des prestations intellectuelles directement liées à l’activité, notamment les honoraires d’avocats et les frais d’expertises économiques et juridiques nécessaires à l’instruction des dossiers et à la sécurisation des procédures (0,12 M€ en AE et en CP).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 61 -->
 
 Les dépenses de communication (0,50 M€ en AE et en CP) comprennent, outre les supports de communication (rapport annuel d’activité, et livrets thématiques), les frais de traduction (synthèse du rapport annuel, communiqués de presse, avis et décisions) ainsi que les dépenses d’hébergement et de développement du site institutionnel.
 
@@ -1857,7 +1809,6 @@ L'action n° 23, mise en œuvre par la direction générale des entreprises (DGE
 Les interventions prioritaires portent sur les facteurs de compétitivité des entreprises, tels que l’innovation, les stratégies immatérielles (marques, brevets, qualité, normes, outils de création industrielle, techniques d’intelligence économique…), l’accès aux technologies de l’information et de la communication et à leurs usages, et le développement international.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p062-t173 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1908,7 +1859,6 @@ Ces crédits correspondent à l’exercice des missions de la DGE :
 Ces crédits permettent le remboursement des rémunérations des agents mis à disposition auprès de la DGE par des personnes morales autres que l’État (notamment le commissariat à l'énergie atomique (CEA) et l’institut national de recherche en sciences et technologies du numérique (INRIA)) sur des emplois à profil technique très spécifiques, pour lesquels le ministère ne dispose pas des ressources internes requises.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 63 -->
 
 - les crédits de fonctionnement du réseau déconcentré des DREETS (pôles développement économique) et de la DGE
 
@@ -1945,7 +1895,6 @@ En septembre 2021, la France comptait 54 pôles de compétitivité.
 Avec la volonté d’une meilleure articulation des interventions respectives de l’État et des Régions en matière économique, l’État a souhaité une régionalisation complète de la gouvernance et du financement de la politique des pôles, selon un calendrier prévoyant un versement à chaque Région, dès 2020, de la part correspondante des crédits de gouvernance de l’État, fixés conformément à la trajectoire prévue au cahier des charges de la phase IV  : 15 M€ en 2020, 12 M€ en 2021, 9 M€ en 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La réduction progressive de l’enveloppe de l’État, qui s’élève à 9 M€ en 2022, s’inscrit dans le cadre des discussions engagées depuis janvier 2019 entre l’État et les Régions visant à un renforcement de la décentralisation et des responsabilités des Régions dans le champ du développement économique.
 
@@ -1980,7 +1929,6 @@ La normalisation constitue un facteur important de compétitivité pour les entr
 La subvention de l’État est versée au titre de la mission d’intérêt général de pilotage et de coordination du système français de normalisation prévue par le décret n° 2009-697 du 16 juin 2009. L’AFNOR, qui est une association régie par la loi de 1901 et reconnue d'utilité publique, représente la France au sein des organisations de normalisation non gouvernementales européennes (CEN et CENELEC) et internationales (ISO et IEC).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 65 -->
 
 Les pouvoirs publics interviennent en matière de normalisation :
 
@@ -2021,7 +1969,6 @@ La comparaison des taux de TVA dans l’Union européenne montre que l’hôtell
 Pour mémoire, le chiffre d’affaires du secteur de l’hôtellerie et des hébergements assimilés a été de 20 Mds€ en 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La mesure a bénéficié à 39 000 entreprises et son coût est évalué à 820 M€ en 2021 (dépense fiscale 730205).
 
@@ -2065,7 +2012,6 @@ L'activité de la DGCCRF est regroupée dans l'action n° 24 « Régulation conc
 À ce titre, l’action de la DGCCRF recouvre la lutte contre les pratiques anticoncurrentielles d'entreprises (ententes, abus de position dominante) et contre les pratiques restrictives de concurrence entre professionnels (pratiques abusives entre distributeurs et fournisseurs,notamment), le contrôle du respect des règles de concurrence dans les marchés publics, et la contribution aux travaux de l'Observatoire des prix et des marges, destinée à mesurer l'évolution du prix à la consommation et à analyser les Écarts entre prix d'achat et prix de vente.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 67 -->
 
 Cette action est mise en œuvre par les agents spécialisés des DREETS, ainsi que par la veille concurrentielle effectuée par les agents CCRF des directions départementales chargées de la protection des populations (DDPP).
 
@@ -2100,7 +2046,6 @@ La sécurité recouvre la sécurité physique et la santé des consommateurs. Po
 Les crédits inscrits au programme 134 sur l'action 24 concourent à la mise en œuvre par la DGCCRF de ses missions en matière de régulation concurrentielle des marchés, de protection économique et de sécurité du consommateur. Ils concernent aussi le fonctionnement de ses services à compétence nationale (service national d’enquêtes, école nationale et service informatique, sauf pour leurs agents hébergés au sein de DREETS (voir infra)), ainsi que certains frais de déplacement et les dépenses « métiers » des agents affectés dans les services régionaux et départementaux.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ces crédits intègrent les dépenses informatiques de la direction générale. Ils permettent notamment de financer, dans la durée, la poursuite de l’investissement et le maintien en conditions opérationnelles de plusieurs projets numériques stratégiques pour la direction générale, qui avaient bénéficié, à leur démarrage, de financements externes sur des fonds ministériels ou interministériels  :
 
@@ -2132,7 +2077,6 @@ L’action n°24 comporte des dépenses d’intervention en faveur de l’Instit
 Aucuns crédits ne sont prévus en 2022 au titre de l'action n° 25 « Mesures exceptionnelles dans le cadre de la crise sanitaire ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 69 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2171,7 +2115,6 @@ Aucuns crédits ne sont prévus en 2022 au titre de l'action n° 25 « Mesures e
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p070-t140 pages=70 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2191,7 +2134,6 @@ Aucuns crédits ne sont prévus en 2022 au titre de l'action n° 25 « Mesures e
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 71 -->
 
 ## OPÉRATEURS
 
@@ -2226,7 +2168,6 @@ L’ANFR joue un rôle essentiel pour le déploiement de la 5G en France en pour
 En 2021 l’ANFR a poursuivi le processus de revue de ses moyens et de son expertise des procédures de contrôle, engagé en 2020, afin de renforcer son action à la fois sur les mesures de champs électromagnétiques et de contrôle du débit d’absorption spécifique (DAS) des terminaux.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2022 -->
 
 Au-delà de la mise à disposition des fréquences 5G, la mise en œuvre de la feuille de route nationale fixée par le Gouvernement se poursuit, notamment au travers l’augmentation des mesures de champs effectués par l’Agence sur le territoire. Afin d’assurer l’information du public, l’ANFR continue de mener des études techniques pour évaluer l’impact de cette nouvelle technologie sur le niveau d’exposition aux ondes. Elle poursuivra également le pilotage des actions de concertation dans le cadre du comité national de dialogue mis en place fin 2018 pour accompagner les déploiements en toute transparence.
 
@@ -2264,7 +2205,6 @@ L’ANFR a bénéficié en 2021 d’une subvention de 30 k€ pour la mise en œ
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 73 -->
 
 Le montant de la subvention pour charges de service public pour 2022 reste stable par rapport à la LFI 2021.
 
@@ -2311,7 +2251,6 @@ L'Institut national de la propriété industrielle est un établissement public 
 - appliquer les lois et règlements en matière de propriété industrielle et de registre du commerce et des sociétés. À cet effet, l'INPI procède à la réception des dépôts de demandes des titres de propriété industrielle, à leur examen, à leur délivrance ou à leur enregistrement, à la surveillance de leur maintien ; il centralise le registre du commerce et des sociétés ; il participe à l'élaboration des accords internationaux ainsi qu'à la représentation de la France dans les organisations internationales en matière de propriété industrielle.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2022 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2351,7 +2290,6 @@ L’INPI est exclusivement financé par les redevances payées par les entrepris
 Le PLF 2022 prévoit un plafonnement de ces redevances affectées à l'INPI à hauteur de 94 millions d'euros.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 75 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2393,7 +2331,6 @@ Business France déploie son activité dans le cadre d’une convention pluriann
 Business France est au cœur de la réforme de l’internationalisation de l’Économie française annoncée par le Gouvernement en 2018, laquelle permet de rationaliser et simplifier les dispositifs d’accompagnement des entreprises à l’international et de prospection des projets d’investissements étrangers, tout en dégageant des Économies. Cette réforme, pilotée par Business France, s’accompagne d’une réorganisation de ses activités à la fois sur le territoire français et à l’étranger, du déploiement de nouveaux outils numériques et d’une collaboration et mutualisation accrues avec les divers acteurs compétents en matière d’internationalisation des entreprises. Dans ce cadre, Business France a signé en 2018 avec l’État un contrat d’objectifs et de moyens pour la période 2018-2022. Ce contrat fixe à l’agence des objectifs dans chacun de ses métiers, reflète les différents axes de la réforme en cours et lui garantit, en contrepartie d’engagements en matière de gestion, la prévisibilité de la trajectoire de ses subventions publiques, facilitant la bonne mise en œuvre de cette réforme.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2022 -->
 
 Ses missions comprennent en particulier :
 
@@ -2424,7 +2361,6 @@ Pour 2022, la trajectoire de l’opérateur en matière de subventions est celle
 En 2021, Business France a pris une part active au Plan de relance via les crédits du programme 363. Ce plan comporte un volet export dont une partie de la mise en œuvre en matière d’accompagnement non-financier incombe à l’agence, notamment avec la mise en place : i) de nouveaux services de veille et de prospection sur les marchés (comptes personnalisés de l’exportateur, webinaires, infos live sectoriels),  ii) d’un dispositif de soutien financier aux PME souhaitant repartir à l’export, y compris un soutien à l’envoi de VIE via des outils subventionnels de guichet permettant de réduire d’une part, le coût d’achat pour les entreprise de prestation d’aide à la projection à l’international et d’autre part, de financer à hauteur de 5000€ tout envoi de jeune VIE en mission à l’international, (iii) de campagnes de communication et de promotion de la marque France et des marques sectorielles et (iv) le renforcement des outils digitaux de soutien à l’export notamment en matière de promotion des produits français sur les marchés étrangers par la mise en place de e-vitrines ainsi que l’aide au référencement sur des marketplaces de référence.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 77 -->
 
 En 2022, il n’est pas prévu le versement de crédits additionnels à l’agence au titre du volet export du plan de relance.
 
@@ -2460,7 +2396,6 @@ Trois subventions pour charges de service public sont versées annuellement à l
 Enfin, au titre des autres financements de l'État, Business France bénéficie d'un financement de 1,79 M€ provenant du programme 349 « Fonds pour la transformation de l'action publique » (FTAP).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2500,7 +2435,6 @@ Le plafond d’emplois de Business France a temporairement été rehaussé de 50
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Plan France Très haut débit Programme n° 343 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2523,7 +2457,6 @@ Le financement du Plan France Très haut débit (PFTHD) est assuré, d’une par
 L’ensemble du territoire est découpé en deux grandes catégories de zones : la zone très dense (liste de communes définie par l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) dans ses décisions n° 2009-1106 et n° 2013-1475) et la zone moins dense correspondant au reste du territoire. L’intervention financière de l’État peut se faire seulement dans ces dernières zones dite moins denses, à condition que soit établie la carence de l’initiative privée. A cette fin, le Gouvernement a recueilli en 2011 les intentions des opérateurs à déployer sur fonds propres des réseaux à horizon de 5 ans dans ces zones dans le cadre d'un premier Appel à manifestation d’intérêt d’investissement (AMII). Les opérateurs privés doivent ainsi couvrir à terme 55% des logements (habitations principales et secondaires et logements vacants) et des locaux professionnels (associés à un numéro SIRET) en très haut débit (débit pic descendant supérieur ou égal à 30 Mbit/s). Face à l’enjeu que représente la couverture complète des territoires urbains et péri-urbains, le Gouvernement a demandé aux opérateurs privés de prendre des engagements de déploiement. Par ailleurs, le lancement des Appels à manifestation d’intentions d’engagements locaux (AMEL) à partir de 2017 visait à inciter les opérateurs privés à investir davantage dans les zones d’initiative publique. A date, 10 engagements contraignants portant sur 12 départements ont été acceptés par arrêté par le Gouvernement, correspondant à des engagements de déploiements sur fonds propres des opérateurs de plus d’1,2 million de lignes de fibre optique jusqu’à l’abonné. Ainsi, les zones moins denses du territoire se distinguent en deux zones : la zone moins dense d’initiative privée et la zone moins dense d’initiative publique dans laquelle les réseaux d’initiative publique peuvent être déployés par les collectivités locales.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Plan France Très haut débit Programme n° 343 81 -->
 
 Sur le reste du territoire français (zones dites « d’initiative publique »), les réseaux fixes à très haut débit sont majoritairement déployés dans le cadre de projets portés par les collectivités territoriales. L’État s’est déjà engagé à contribuer à hauteur de 3,3 milliards d’euros en soutien aux collectivités territoriales. La grande majorité des collectivités métropolitaines et ultra-marines concernées se sont inscrites dans cette démarche de déploiement de réseaux Internet à très haut débit et ont sollicité un financement de l’État, à travers le guichet «  réseaux d’initiative publique » (RIP) du plan « France très haut débit » (PTHD).
 
@@ -2546,7 +2479,6 @@ Des travaux sont en cours en vue du transfert, courant 2022, de la gestion admin
 ### INDICATEUR 1.1 Nombre cumulé de locaux (foyers et entreprises) éligibles à la FttH au titre de l’année N dans la zone d’initiative publique France entière
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Plan France Très haut débit Programme n° 343 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2587,7 +2519,6 @@ Périmètre  : Les locaux éligibles au réseau FttH correspondent aux logements
 Le nombre total de locaux de la zone d’initiative publique est estimé à 17 millions par l'Arcep au quatrième trimestre 2020. Ce chiffre est basé sur les données actuelles des déploiements en zone d’initiative publique (ZIPU) et sur une projection du nombre de locaux à couvrir pour atteindre les objectifs gouvernementaux. Les bases de données servant à estimer le nombre de locaux total à couvrir en ZIPU sont amenées à évoluer. Aujourd’hui, la ZIPU pris en compte par l’Arcep tient compte dans son périmètre les déploiements en zone RIP et en zone AMEL (Appel à Manifestation d’Engagements Locaux). La cible finale est à ce stade estimée à 17 millions de locaux par l'Arcep. Ce chiffre étant susceptible d’évoluer, un indicateur comportant un taux est exclu.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Plan France Très haut débit Programme n° 343 83 -->
 
 Les zones AMEL sont les zones sur lesquelles le département ou une collectivité locale lance un appel d’offres à destination des opérateurs privés afin de prendre en charge la couverture en fibre optique FTTH dans les communes Écartées de l’AMII en 2011 (ajouté MCG).
 
@@ -2612,7 +2543,6 @@ Au T4 2020, on constate sur la zone d’initiative publique un total cumulé de 
 - de 11,4 millions de locaux à fin 2023.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2639,7 +2569,6 @@ Au T4 2020, on constate sur la zone d’initiative publique un total cumulé de 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan France Très haut débit Programme n° 343 85 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2662,7 +2591,6 @@ Au T4 2020, on constate sur la zone d’initiative publique un total cumulé de 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p086-t226 pages=86 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2675,7 +2603,6 @@ Au T4 2020, on constate sur la zone d’initiative publique un total cumulé de 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan France Très haut débit Programme n° 343 87 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2702,7 +2629,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2737,12 +2663,10 @@ Une mesure de périmètre est prévue en PLF 2022 visant à la rebudgétisation 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 89 -->
 
 Suite aux remarques formulées par la Cour des comptes sur la nécessité d’une meilleure traçabilité des crédits du Plan « France très haut débit » et à son incitation visant à la suppression des fonds sans personnalité juridique tels que le Fonds pour la société numérique (FSN), une mesure de rebudgétisation à hauteur de 22 millions d’euros est prévue en PLF 2022. Une modification de la convention entre l’État et la Caisse des Dépôts et Consignations relative à la gestion du fonds Programme d’investissement d’avenir (PIA) (action « Développement de l’Économie numérique ») et du Plan « France Très Haut Débit » (version en date du 28 décembre 2016 modifié par avenants du 7 décembre 2018 et du 10 juillet 2019) est en cours à la date de rédaction du présent document.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2773,7 +2697,6 @@ Suite aux remarques formulées par la Cour des comptes sur la nécessité d’un
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 91 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2809,7 +2732,6 @@ En 2021, les projets de RIP déjà financés sont quasi finalisés s’agissant 
 Un redéploiement des crédits non consommés du FSN a été acté au bénéfice de l’appel à projet «  Réseaux d’initiative publique » (RIP). 104,5 M€ issus des crédits PIA sont ainsi disponibles pour l’appel à projet RIP et seront consommés en priorité, les crédits du programme 343 n’étant mobilisés qu’une fois ces crédits PIA épuisés. Enfin, une rebudgétisation de 22M€ d’une partie de la trésorerie résiduelle portée par le FSN est prévue en 2022 (voir ci-dessus dans l’évolution du périmètre du programme).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p092-t173 pages=92 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2853,7 +2775,6 @@ Un redéploiement des crédits non consommés du FSN a été acté au bénéfice
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Statistiques et études économiques Programme n° 220 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2890,7 +2811,6 @@ Le contrat définit trois grands projets stratégiques déclinés en six « pro
 - Les outils de gestion du répertoire des entreprises et des établissements Sirene sont modernisés avec, en 2021, une automatisation de l’identification des dirigeants et, au-delà, la prise en compte du service France Connect. La bascule effective des centres de formalités des entreprises vers le guichet unique, prévue par la loi PACTE, sera cruciale pour la réalisation des progrès d’efficience attendus ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Statistiques et études économiques Programme n° 220 95 -->
 
 - L’objectif du nouveau protocole d’enquête sur la fréquentation touristique par voie dématérialisée est d’atteindre 70 % de questionnaires collectés par cette voie (ce taux de dématérialisation a d’ailleurs été dépassé en 2020 en raison du caractère atypique des répondants lié à la crise sanitaire). Les travaux en cours portent sur la récupération automatisée d’informations issues des logiciels de gestion des établissements d’hébergement qui compléterait la gamme des outils de dématérialisation des réponses.
 
@@ -2921,7 +2841,6 @@ Deux axes particuliers d’évolution méritent d'être soulignés :
 - La modernisation des filières de production d’enquêtes et le développement de l’exploitation des données administratives et privées sont inscrits dans les programmes d’investissement de l’Insee. Ils répondent à l’ambition de diminuer les sollicitations auprès des acteurs économiques et des concitoyens ainsi que de leur offrir des modes de réponse variés. Il convient toutefois de souligner que l'accès aux données privées s'avère encore souvent difficile ou trop coûteux ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Statistiques et études économiques Programme n° 220 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - L’exploitation des données administratives « massives » dans toute la sphère publique a été soulevée par le rapport Bothorel. L’Insee a engagé avec la DINUM une mission commune auprès des administrateurs ministériels des données sur l’évaluation des besoins de l’État en compétences et expertise en matière de « données massives » pour explorer les voies de progrès en la matière et cantonner le recours à des prestations extérieures coûteuses.
 
@@ -2948,7 +2867,6 @@ Deux axes particuliers d’évolution méritent d'être soulignés :
 ### INDICATEUR 3.1 Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2992,7 +2910,6 @@ Sources des données :
 L'objectif est de stabiliser de façon durable la ponctualité de l'Insee, avec une diffusion de l’ensemble de ces données sans aucun retard. Les valeurs des indicateurs correspondent aux nombres de jours de retard cumulés entre les dates de diffusion effectives et les dates définies dans les engagements européens. Il n'y a donc pas de «  compensation » possible.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Concernant le sous-indicateur sur la diffusion des comptes trimestriels, l’Insee s’est organisé ces dernières années pour prendre en compte les réductions successives par Eurostat des délais de transmission des tableaux. Le calendrier de publication des comptes trimestriels a été revu à partir du deuxième trimestre 2019, la publication des résultats détaillés comprenant les comptes d’agents (pouvoir d’achat des ménages, taux de marge des entreprises, déficit public trimestriel…) étant avancée de 85 à 60 jours. En 2021, les opérations de la « campagne annuelle » des comptes trimestriels ont demandé des travaux supplémentaires dans un contexte de travail toujours perturbé par le télétravail. Elles n’ont pas pu être entièrement terminées avant la fin du mois de mai, ce qui a entraîné la diffusion de 2 tables sur 11 avec 14 jours de retard en mai 2021.
 
@@ -3013,7 +2930,6 @@ La possibilité de répondre au recensement de la population par internet a ét�
 Dans le domaine des enquêtes auprès des entreprises, le projet Coltrane a mis à disposition des entreprises un portail qui rassemblera à terme toutes les enquêtes du service statistique public. Ce point d’accès unique rend plus aisée la réponse aux enquêtes, en offrant aux répondants divers services tels que des formulaires de demande d’assistance, un service de réinitialisation de mot de passe en cas de perte ou le contrôle dynamique des réponses au questionnaire en cours de saisie, aidant ainsi le répondant. Ce projet est accompagné d’une offre de services qui permet l’envoi aux enquêtés de courriers ou de courriels standardisés. La phase d’intégration massive des enquêtes a commencé en septembre 2016 et se termine. Toute nouvelle enquête est directement collectée via le dispositif Coltrane. En 2020, 85 % des enquêtes auprès des entreprises ont utilisé ce dispositif. Ce taux continue de s’accroître avec l’utilisation de la plate-forme de collecte pour la quasi-totalité des enquêtes auprès des entreprises de l’Insee (exceptées celles utilisant le dépôt-retrait, option reliée à Coltrane en 2023) et de plus en plus d’enquêtes collectées par les services statistiques ministériels.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 99 -->
 
 Les enquêtes auprès des ménages sont actuellement réalisées principalement par des enquêteurs, en face-à face ou par téléphone. L’objectif de l’Insee est, à moyen terme, de développer largement le mode internet dans la collecte des données, non pas nécessairement comme mode de collecte exclusif, mais en lien avec les autres modes de collecte pour une même enquête.
 
@@ -3050,7 +2966,6 @@ Si l’objectif est bien qu’à terme toutes les enquêtes auprès des entrepri
 Dans le domaine des enquêtes auprès des ménages, les phases d’expérimentation et de tests de la collecte multimodale et du mode internet sont primordiales pour assurer une transition des protocoles et gérer les ruptures de séries. Désormais, de plus en plus d’enquêtés se verront proposer la réponse par internet aux enquêtes auprès des ménages de l’Insee ; en 2021 ils seront 62 % dans ce cas et 67 % en 2022.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -3087,7 +3002,6 @@ L’Insee rend ses statistiques accessibles au plus grand nombre sur son site In
 L’Insee porte une attention particulière à l’appréciation des utilisateurs sur la pertinence des données qu’il produit et diffuse. C’est un enjeu important pour l’Insee de maintenir une part élevée d’appréciations favorables de la part de ses utilisateurs dans un contexte où il lui faut faire preuve d’efficience, où les évolutions technologiques bouleversent la façon dont l’information est produite et diffusée et où les attentes sont toujours plus élevées. L’objectif est que le pourcentage d’appréciations favorables reste supérieur à un seuil prédéfini, fixé à 86 %.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 101 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3118,7 +3032,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3147,7 +3060,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 103 -->
 
 <!-- tableau id=p103-t226 pages=103 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3168,7 +3080,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3204,7 +3115,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 Pour 2022, le plafond d’emplois du programme s’élève à 5 044 ETPT, dont 6,9 % de catégorie A+, 24,8 % de catégorie A, 38,2 % de catégorie B et 30,1 % de catégorie C. Les enquêteurs de l’Insee, chargés de réaliser les enquêtes auprès des ménages et les relevés de prix nécessaires à l’élaboration de l’indice des prix à la consommation, figurent au sein de la catégorie C. Ils représentent 42,1 % des ETPT de catégorie C, soit 640 ETPT.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 105 -->
 
 Le plafond d’emplois a été construit sur :
 
@@ -3257,7 +3167,6 @@ Les dates moyennes de sortie sont estimées comme intervenant au mois de juillet
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Toutes catégories confondues, 714 entrées sont prévues, dont 125 primo-recrutements par voie de concours, d’examen ou de contrat de plus d’un an.
 
@@ -3305,7 +3214,6 @@ Les 144 ETPT indiqués en « Autres » correspondent aux élèves fonctionnaires
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 107 -->
 
 Le programme comprend 5 044 ETPT. La répartition par action est détaillée ci-après :
 
@@ -3355,7 +3263,6 @@ Les unités de gestionnaires sont exprimées en ETP : l'équivalent temps plein 
 - Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et facilitation des reconversions professionnelles en dehors du ministère ou de la fonction publique ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Effectifs consacrés aux conditions de travail : gestion de l'action sociale, insertion et gestion des travailleurs en situation de handicap, organisation de l'hygiène et de la sécurité, gestion de la médecine de prévention ;
 
@@ -3420,7 +3327,6 @@ En revanche ne sont pas comptabilisés :
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 109 -->
 
 Le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) est égal à 0,95 M€ pour un nombre de bénéficiaires estimé à 175.
 
@@ -3472,7 +3378,6 @@ Il est prévu de verser au titre de l’indemnité dite de garantie du pouvoir d
 La ligne "Autres" de la rubrique "Débasage de dépenses au profil atypique" (- 2,00 M€) concerne les dépenses de rappels sur exercices antérieurs.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La ligne "Autres" de la rubrique « Rebasage de dépenses au profil atypique – hors GIPA » (2,00 M€) regroupe les dépenses de rappels sur exercices antérieurs.
 
@@ -3514,7 +3419,6 @@ Une enveloppe de 1,1 M€ est prévue pour le programme au titre des mesures cat
 Elle permet par ailleurs l’achèvement de la mise en place du régime indemnitaire tenant compte des fonctions, des sujétions, de l’engagement et de l’expérience professionnelle (RIFSEEP) en faveur des agents des catégories A+ (0,8 M€).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 111 -->
 
 <!-- tableau id=p111-t161 pages=111 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -3533,7 +3437,6 @@ Elle permet par ailleurs l’achèvement de la mise en place du régime indemnit
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3571,7 +3474,6 @@ Totaux 73 900 956 4 361 056 3 496 257 5 004 171
 Les autorisations d’engagement non couvertes par des crédits de paiement à fin 2021 sont estimées à 15,7 M€, lesquels correspondent essentiellement à des engagements sur des baux privés.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 113 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3615,7 +3517,6 @@ Tous les ans, les populations légales sont authentifiées par décret à la fin
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 À cette action, il est prévu de rattacher 1,75 M€ en AE et en CP de fonds de concours et d’attributions de produits, portant le total des ressources qui permettront de couvrir les dépenses de fonctionnement de l’action à 7,7  M€ en AE et 7,5 M€ en CP.
 
@@ -3659,7 +3560,6 @@ Cette action comprend deux types d’activités, dont le bon exercice nécessite
 - les études et collaborations réalisées en partenariat avec les acteurs publics en région.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 115 -->
 
 Seuls les « acteurs publics en région » (APR) bénéficient d’un service spécifique auprès des directions régionales. L’action régionale en direction régionale comporte donc une part faible de fonction diffusion (principalement la production d’une « offre de base » : bilan économique et social, tableaux économiques régionaux, alimentation de sites Internet régionaux…) et une part importante de collaborations notamment (dans le cadre de conventions) avec les APR.
 
@@ -3701,7 +3601,6 @@ Cette action regroupe les activités concernant l’information économique, dé
 - les études et synthèses économiques : en vue d’identifier et de mieux comprendre les évolutions à court, moyen et long terme de l’Économie française, des études de synthèse sont publiées, notamment la Note de conjoncture de l’Insee et le Rapport sur les comptes de la Nation.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Les études démographiques (hors recensement), de ressources et de conditions de vie : entrent dans ce champ les investigations démographiques, mobilisant notamment les données d’État civil et les résultats spécifiques sur la population française, les enquêtes à périodicité de quatre à dix ans auprès des ménages sur des thèmes relatifs à des politiques publiques (éducation, logement, budget des familles, personnes sans domicile, dépendance, etc.) ainsi que des enquêtes et études sur des aspects de la vie sociale (utilisation du temps, patrimoine, sécurité, isolement social par exemple) ;
 
@@ -3740,7 +3639,6 @@ Cette action regroupe la réalisation des enquêtes auprès des entreprises pour
 À ces dépenses, s’ajoutent des dépenses diverses (traduction, impression hors enquêtes, colloques, prestations diverses) pour un montant prévu à hauteur de 0,3 M€ en AE et en CP.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 117 -->
 
 ### ACTION 30,9 %
 
@@ -3788,7 +3686,6 @@ Les dépenses liées à l’occupation des locaux (11,1 M€ en AE et 13,2 M€ 
 - 7,4 M€ en AE et 5,7 M€ en CP pour les dépenses de fluides, de nettoyage, de gardiennage et d’entretien courant des implantations régionales de l’Insee.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les autres dépenses de fonctionnement courant (mobilier, formation, subventions aux restaurants administratifs, informatique, téléphonie) sont estimées à 21,8 M€ en AE et 22,8 M€ en CP :
 
@@ -3823,7 +3720,6 @@ Les autres dépenses de fonctionnement courant (mobilier, formation, subventions
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Stratégies économiques Programme n° 305 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3852,7 +3748,6 @@ En 2022, la DG Trésor aura pour priorités :
 - la réussite de la Présidence française du Conseil de l’Union européenne (PFUE) au premier semestre 2022.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Stratégies économiques Programme n° 305 121 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3875,7 +3770,6 @@ INDICATEUR 2.1 Taux de réponse de la DG Trésor aux demandes d'avis adressées 
 ### INDICATEUR 3.2 Efficience du traitement des dossiers de surendettement
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Stratégies économiques Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3917,7 +3811,6 @@ Cet objectif est évalué à l’aide de deux indicateurs :
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 123 -->
 
 Précisions méthodologiques
 
@@ -3961,7 +3854,6 @@ La prévision pour l’année 2021, initialement estimée à 271,2 Md€ en proj
 Enfin, la prévision pour l’année 2022 s'établit à 292,0 Md€. Elle est présentée dans le tome 1 de l'annexe « Voies et moyens » 2022.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Stratégies économiques Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -4006,7 +3898,6 @@ Cet indicateur ayant été mis en place pour la première fois en PLF 2021, le t
 Les SE continueront à être sensibilisés à ce nouvel indicateur de performance afin de faire progresser encore ce taux dans les années à venir.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 125 -->
 
 ### INDICATEUR 2.2 – Taux de satisfaction des acteurs économiques locaux sur l'action des services économiques
 
@@ -4049,7 +3940,6 @@ Conformément aux articles L.712-4 et R.712-2 du code de la consommation, la Ban
 La loi n° 2010-737 du 1er juillet 2010 portant réforme du crédit à la consommation a modifié en profondeur les dispositions du code de la consommation relatives à la procédure de traitement des situations de surendettement. L’objectif de la réforme était, en particulier, de renforcer la protection des débiteurs en accélérant la procédure de traitement des dossiers et en privilégiant l’adoption de solutions pérennes. Cette volonté a été perpétuée par les mesures des lois n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique, et n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXI e siècle. La Banque de France s’est par ailleurs engagée à réduire ses coûts notamment dans le cadre d’une réorganisation et modernisation de son réseau, d’une baisse de ses effectifs et du nombre de dossiers de surendettement.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Stratégies économiques Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 3.1 – Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
@@ -4099,7 +3989,6 @@ Mode de calcul :
 - Nombre moyen de dossiers traités par agent : le numérateur est le nombre de dossiers traités (nombre de dossiers ayant fait l’objet d’une décision marquant la fin de la procédure de traitement du dossier par la commission au cours des douze derniers mois) par an ; le dénominateur est le nombre d’Equivalents Annuel Temps Plein (EATP) affectés au traitement des dossiers de surendettement.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 127 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4108,7 +3997,6 @@ La crise sanitaire a fortement perturbé le coût moyen de traitement d’un dos
 Les effets de la crise sanitaire à moyen terme sur la situation de surendettement des ménages sont incertains, mais après un retour aux tendances habituelles en 2021, il est prudent d’anticiper une remontée du nombre de dossiers déposés en 2022. Elle devrait conduire mécaniquement à une baisse du coût moyen de traitement d’un dossier, estimé à un montant proche de celui constaté en 2019. En outre, la productivité devrait continuer de s’améliorer en lien avec la diminution continue de l’effectif mobilisé pour le traitement du surendettement au sein de la Banque de France.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Stratégies économiques Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4137,7 +4025,6 @@ Les effets de la crise sanitaire à moyen terme sur la situation de surendetteme
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégies économiques Programme n° 305 129 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4164,7 +4051,6 @@ Les effets de la crise sanitaire à moyen terme sur la situation de surendetteme
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Stratégies économiques Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p130-t226 pages=130 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4184,7 +4070,6 @@ Les effets de la crise sanitaire à moyen terme sur la situation de surendetteme
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégies économiques Programme n° 305 131 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4212,7 +4097,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4249,7 +4133,6 @@ Pour 2022, le plafond d’emplois du programme s’élève à 1 264 ETPT, dont 
 Direction d’État-major, la direction générale du Trésor présente un fort taux d’encadrement supérieur. La comptabilisation des agents de droit local (ADL) du réseau à l’étranger au sein de la catégorie C explique l’importance de cette dernière dans l’effectif total.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 133 -->
 
 Le programme 305 ne connaissant pas de mesure de transfert au titre du PLF 2022 et l'extension en année pleine (EAP) des suppressions du schéma d’emplois 2021 sur 2022 étant nulle (ledit schéma d'emplois ayant entièrement pesé sur l'exercice 2021), la variation (+28 ETPT) de son plafond d’emplois au titre de 2022 s'explique par les facteurs suivants :
 
@@ -4296,7 +4179,6 @@ Les 309 autres départs sont des départs en détachement d’agents du minist�
 Les dates moyennes de sortie sont estimées comme intervenant au mois de juillet pour l'ensemble des catégories.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p134-t161 pages=134 -->
 - **Titre** : Hypothèses d’entrées
@@ -4346,7 +4228,6 @@ Le volume significatif des entrées et sorties de la catégorie C concerne pri
 La ligne "Autres" comporte les agents de la représentation permanente de la France auprès de l'Organisation de coopération et de développement économiques (OCDE).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4397,7 +4278,6 @@ Il convient de préciser que les personnels en charge de la gestion du réseau i
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4457,7 +4337,6 @@ Le montant des prestations relatives aux allocations d’aide au retour à l’e
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 137 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » (-0,93  M€) comprend principalement -0,49 M€ au titre des rappels sur exercices antérieurs et rétablissements de crédits et -0,44 M€ au titre du versement des indemnités de fin de fonctions versées aux ADL et aux agents contractuels .
 
@@ -4493,7 +4372,6 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 Pour les catégories B et C, les coûts moyens de sortie peuvent être inférieurs aux coûts moyens d'entrée en raison du turn-over et des modes de recrutement.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p138-t136 pages=138 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4536,7 +4414,6 @@ Pour être efficace, le versement de cette part variable s’appuie d’une part
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Contrôle et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 139 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4572,7 +4449,6 @@ Totaux 289 120 744 3 531 436 575 000 1 700 000
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En principe, la consommation des crédits du programme se réalise en AE = CP. Un différé, généralement d’un exercice budgétaire, peut néanmoins survenir dans le règlement notamment de certains marchés et introduire un décalage dans la consommation des crédits du programme.
 
@@ -4583,7 +4459,6 @@ Le stock d’engagements non couverts par des paiements résulte ici pour l’es
 - de la gestion pluriannuelle des CP associés aux 7 M€ d'AE ouverts en LFI 2019 au titre de l’installation de l’Autorité bancaire européenne (ABE) à Paris : sur ces 7 M€ d'AE, 3,575 M€ de CP ont été réalisés entre 2019 et 2021 (2,5 M€ en 2019, 0,5 M€ en 2020 et 0,575 M€ en 2021) ; 0,575 M€ le seront en 2022 et jusqu'en 2026, un dernier versement de 0,55 M€ en 2027 venant solder cette opération.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 141 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4628,7 +4503,6 @@ Les dépenses afférentes à cette action sont des dépenses de l’administrati
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Prestations réalisées pour le compte de l’État par la Banque de France (217,6 M€ en AE et CP)
 
@@ -4651,7 +4525,6 @@ Aux termes de l'article L. 141-7 du code monétaire et financier, l'État doit r
 - le secrétariat du Comité Consultatif du Secteur Financier (CCSF), créé par l’article 22 de la loi n°2003-706 du 1 er août 2003 dite loi de sécurité financière (LSF) et chargé d’étudier les questions liées aux relations entre d’une part les établissements de crédit, les établissements de paiement, les entreprises d’investissement et les entreprises d’assurance et d’autre part leurs clientèles et de proposer toute mesure appropriée dans ce domaine. L’enveloppe prévue s’élève à 1,5 M€.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 143 -->
 
 ### Prestations réalisées pour l’État par l’Institut d'émission des départements d'outre-mer (IEDOM) et l’Institut d'émission d'outre-mer (IEOM) (26,5 M€ en AE et CP)
 
@@ -4674,7 +4547,6 @@ En raison de la spécificité et de la technicité des opérations majeures port
 Le recours aux prestataires externes est fortement conditionné par les arbitrages pris au plus haut niveau de l’État quant à la mise en œuvre effective des opérations, et ce en fonction du contexte économique, des conditions de marché et des considérations d’opportunité politique.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 C’est ainsi que le contexte économique lié à la crise sanitaire de 2020 nécessitera de nouveau en 2022, comme en 2020 et 2021, le recrutement de conseils externes (juridiques et financiers) aux fins d’accompagnement de l’État dans la poursuite d’opérations de soutien en capital, quasi-capital ou sous d’autres formes via le CAS « Participations Financières de l’État » au bénéfice de grandes entreprises stratégiques françaises fragilisées par ledit contexte, à la fois économique et sanitaire.
 
@@ -4703,7 +4575,6 @@ Ces crédits correspondent principalement au coût des abonnements de l’AFT au
 Cette enveloppe couvre les audits et études économiques réalisés par la DG Trésor pour répondre à des besoins ponctuels en lien direct avec son activité. Elle couvre également diverses dépenses de l’administration centrale de la DG Trésor, les remboursements de mises à disposition de personnels et les dépenses liées aux marchés de certification des comptes des activités réalisées pour le compte de l’État par Natixis, la CFDI et Bpifrance Assurance Export.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 145 -->
 
 ### Participation au financement d’organismes de recherche en Économie et finance (1,1 M€ en AE et 1,68 M€ en CP)
 
@@ -4741,7 +4612,6 @@ Constitué de 31 circonscriptions, placées sous l’autorité des chefs des ser
 - l’analyse et la veille économique et financière de l’environnement économique international ;
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - le conseil et la prévision pour l’information du Gouvernement, les prises de position internationales, la préparation des entretiens ou déplacements du Président de la République ou des membres du Gouvernement ;
 
@@ -4783,7 +4653,6 @@ Les crédits maintenus sur l’action 2 du programme 305 couvrent principalement
 L'action 04 du programme 305 porte les crédits de soutien de l’État à l’Économie sociale, solidaire et responsable (ESSR)  dans le cadre du secrétariat d'État à l'ESSR créé auprès du ministre de l'Économie, des finances et de la relance en juillet 2020.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 147 -->
 
 ### Sous-action 1 : Développement de l’Économie sociale et solidaire (ESS) et soutien à l’investissement à impact social (IIS)
 
@@ -4806,7 +4675,6 @@ La sous-action 2 finance le dispositif local d’accompagnement (DLA), à partir
 Ce dispositif est destiné à accompagner la consolidation et le développement des entreprises de l’ESSR. Cofinancé par l’État, la Caisse des dépôts et consignations (CDC), le Fonds social européen (FSE) et les collectivités territoriales, le DLA accompagne à travers un réseau d’opérateurs régionaux et départementaux environ 6 000 structures de l’ESS chaque année. Cet accompagnement, à destination principalement des associations, se traduit par des missions d’ingénierie sur leurs projets stratégiques, leur organisation interne, leurs compétences internes, leur modèle économique, leurs projets de regroupements et de partenariats.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p148-t173 pages=148 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4853,7 +4721,6 @@ L’État poursuivra son soutien à l’accompagnement des projets bénéficiant
 Ces crédits permettront notamment de financer les dépenses obligatoires de représentation de la France auprès de l’OIT et de l’OCDE, ainsi que le volet ESS prévu au sein de la présidence française de l’UE au premier semestre 2022.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 149 -->
 
 ### II. Dispositif local d’accompagnement (DLA) (11,9 M€ en AE et 11,3 M€ en CP)
 
@@ -4876,7 +4743,6 @@ En 2022, l’État participera également au financement du DLA national et des 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d’affectation spéciale « Participations financières de l’État » Programme n° 367 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4903,7 +4769,6 @@ La dépense prévue sur ce programme présente les caractéristiques suivantes :
 - les dépenses se feront au rythme de la réalisation des opérations financières identifiées par l'APE.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 sur le compte d’affectation spéciale « Participations financières de l’État » Financement des opérations patrimoniales envisagées en 2021 et en 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 367 153 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4928,7 +4793,6 @@ La dépense prévue sur ce programme présente les caractéristiques suivantes :
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d’affectation spéciale « Participations financières de l’État » Programme n° 367 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4949,7 +4813,6 @@ La dépense prévue sur ce programme présente les caractéristiques suivantes :
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 sur le compte d’affectation spéciale « Participations financières de l’État » Financement des opérations patrimoniales envisagées en 2021 et en 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 367 155 -->
 
 <!-- tableau id=p155-t226 pages=155 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4962,7 +4825,6 @@ La dépense prévue sur ce programme présente les caractéristiques suivantes :
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d’affectation spéciale « Participations financières de l’État » Programme n° 367 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4978,7 +4840,6 @@ La dépense prévue sur ce programme présente les caractéristiques suivantes :
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 sur le compte d’affectation spéciale « Participations financières de l’État » Financement des opérations patrimoniales envisagées en 2021 et en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 367 157 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5014,7 +4875,6 @@ Totaux 748 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d’affectation spéciale « Participations financières de l’État » Programme n° 367 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 

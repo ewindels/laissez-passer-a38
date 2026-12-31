@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Recettes fiscales de l’État
 
@@ -54,7 +53,6 @@ errata: []
 Source : direction du budget
 
 <!-- p. 3 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 3 -->
 
 ## Synthèse
 
@@ -75,7 +73,6 @@ Par ailleurs, les mesures relatives à l’impôt sur les sociétés (hors créd
 En ce qui concerne la taxe sur la valeur ajoutée (TVA), l’effet des mesures est négligeable. Le rendement de la taxe intérieure sur la consommation de produits énergétiques (TICPE) a augmenté de 2,1 Md€, les gains liés à la hausse des tarifs votée en LFI pour 2014 (+1,3 Md€) étant en partie transférés à l’agence de financement des infrastructures de transports de France (AFITF) pour un montant de 0,77 Md€. Enfin, les recettes fiscales de l’État en provenance du service de traitement des déclarations rectificatives (STDR) ont diminué de 0,3 Md€ en 2016 par rapport à 2015.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Par rapport à la LFI pour 2016, le rendement des recettes fiscales en exécution a été globalement inférieur de 3,8 Md€ (- 1,2 Md€ par rapport à la LFR pour 2016). Sur les principaux impôts (impôt sur le revenu, TVA, TICPE), l’exécution est proche des prévisions de LFI, hormis s’agissant de l’impôt sur les sociétés dont l’exécution est en diminution de 2,85 Md€ (- 8,7 %). Cette baisse résulte pour l’essentiel d’une évolution spontanée très inférieure aux prévisions, du fait d’un bénéfice fiscal 2015 des entreprises moins important que prévu (+ 4,2 % dans les prévisions révisées de 2016 lors du PLF 2017, contre + 9,7 % anticipé en LFI 2016).
 
@@ -86,7 +83,6 @@ En exécution, l’écart sur le rendement des mesures est faible (- 1,6 Md€) 
 L’analyse par impôt permet de mettre en évidence quelques autres faits marquants de l’année 2016 comme l’impact limité de la baisse des prévisions de croissance et d’inflation sur les recettes de TVA et la bonne tenue de la TICPE.
 
 <!-- p. 5 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
 |  |
@@ -112,7 +108,6 @@ La Cour reformule en ce sens sa recommandation pour demander à l’administrati
 \3. Réaliser et publier, dans l’annexe Voies et moyens du projet de loi de finances, des analyses approfondies des écarts entre prévision et exécution de recettes fiscales (recommandation reconduite).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’administration estime que les documents budgétaires fournissent d’ores et déjà l’information demandée sur l’écart entre prévision et exécution, l’analyse menée étant appelée à être d’autant plus approfondie que ces écarts sont significatifs. En pratique, ces explications demeurent assez succinctes.
 
@@ -131,7 +126,6 @@ La Cour rappelle une autre recommandation relative aux recettes fiscales, formul
 Modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes.
 
 <!-- p. 7 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 7 -->
 
 ## Sommaire
 
@@ -154,7 +148,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015 ... 40 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ................................................................. 42
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -171,7 +164,6 @@ L’analyse par impôt détaille ces différents effets pour chacun d’eux.
 [^1]: 1 Cette note analyse les recettes fiscales comptabilisées en recettes du budget général de l’État. En revanche, elle n’examine pas la fraction des recettes fiscales qui est affectée à d’autres administrations publiques (sécurité sociale, collectivités locales). Les éventuelles modifications apportées à la répartition des recettes fiscales entre les administrations publiques sont mentionnées, lorsqu’elles concernent l’État, dans les mesures de transfert. Ces dernières concernent principalement la TVA et la TICPE.
 
 <!-- p. 9 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 9 -->
 
 # 1 Une augmentation de 4 Md€ par rapport à 2015 due essentiellement à l’évolution spontanée
 
@@ -186,7 +178,6 @@ Note : l’écart entre les recettes fiscales brutes et nettes correspond aux re
 L’évolution des recettes fiscales nettes au cours d’une année s’analyse selon deux composantes : l’évolution spontanée (à législation constante), qui dépend largement des évolutions de l’activité économique, et les mesures de hausse ou de baisse des impôts, parmi lesquelles sont distinguées les mesures antérieures à la LFI de l’année, les mesures nouvelles au sens strict (de la LFI et des LFR de l’année), enfin les mesures de périmètre et de transfert de ressources entre administrations publiques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’augmentation de 4,0 Md€ des recettes fiscales entre 2015 et 2016 résulte pour l’essentiel de leur évolution spontanée (à législation constante) qui a été de + 5,2 Md€. Les différentes mesures intervenant en 2016 ont eu un impact globalement négatif de - 1,3 Md€ sur le montant des recettes fiscales nettes, qui se décompose comme suit :
 
@@ -197,7 +188,6 @@ L’augmentation de 4,0 Md€ des recettes fiscales entre 2015 et 2016 résulte 
 Source : direction du budget – Cour des comptes
 
 <!-- p. 11 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 11 -->
 
 ### 1.1 Une évolution spontanée de 1,9 %, dans la continuité de l’exercice budgétaire 2015
 
@@ -210,7 +200,6 @@ Source : Rapport économique social et financier du PLF n+2 pour l’élasticit�
 L’élasticité des recettes fiscales au PIB, définie comme le rapport du taux de croissance spontanée des recettes fiscales au taux de croissance du PIB en valeur, ressort en 2016 à 1,2, proche de l’unité, comme en 2015 (0,9), alors que l’élasticité des trois années précédentes (2012, 2013 et 2014) avait été négative (comprise entre -0,2 et -1,6).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t194 pages=12 -->
 - **Titre** : Tableau n° 1 : Élasticité des recettes fiscales sur la période 2006-2017
@@ -237,7 +226,6 @@ S’agissant de la TVA, l’évolution spontanée des recettes nettes budgétair
 [^2]: 2 Insee, informations rapides, 16 mai 2017, n°128. Selon les Comptes trimestriels du 4ème trimestre 2016, le taux de croissance en valeur est la somme du taux de croissance en volume (1,2 %) et du taux de croissance du prix du PIB, également appelé « déflateur du PIB » (0,4 %). 3 Cf. Cour des comptes, référé sur la qualité des prévisions de recettes fiscales, du 16 décembre 2013. 4 La valeur anormalement basse de l’élasticité en 2013 reste néanmoins à ce stade sans explication.
 
 <!-- p. 13 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 13 -->
 
 L’évolution spontanée des recettes fiscales est donc, pour la deuxième année consécutive, positive, après trois années de baisse, et contribue significativement à l’augmentation des recettes fiscales par rapport à 2015.
 
@@ -260,7 +248,6 @@ Cet effet se décompose en - 3,54 Md€ pour les mesures antérieures à la LFI 
 [^5]: 5 Les mesures « antérieures à la LFI » recensent les conséquences en 2016 de modifications de la fiscalité adoptées dans des textes antérieurs. Il peut s’agir de mesures déjà en vigueur en 2015 dont la montée en charge se poursuit en 2016, comme par exemple le CICE dont le coût budgétaire augmente en 2016 par rapport à 2015 : c’est l’augmentation du coût entre les deux années qui est décomptée dans les « mesures antérieures ». Il peut également s’agir de mesures qui étaient en vigueur en 2015 et qui ne le sont plus en 2016.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’effet des mesures (-1,3 Md€ en 2016 après +1,1 Md€ en 2015), relativement faible, par rapport à ce qui a été observé certaines années6, recouvre en réalité un nombre important de mouvements, à la hausse comme à la baisse.
 
@@ -277,7 +264,6 @@ L’impact sur les recettes fiscales des mesures touchant à la législation a �
 [^6]: 6 L’impact des mesures a été de -9,3 Md€ en 2014 après +20,2 Md€ en 2013. 7 Voir l’encadré dans la partie 3.3
 
 <!-- p. 15 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 15 -->
 
 ###### Le traitement de la suppression de la prime pour l’emploi
 
@@ -290,7 +276,6 @@ La montée en charge du crédit d’impôt pour la compétitivité et l’emploi
 [^8]: 8 L’exposé des motifs de l’article 15 du PLFR précise : « Le présent article propose de supprimer la prime pour l’emploi (PPE), afin de permettre son remplacement, à compter du 1er janvier 2016, par un nouveau dispositif plus efficace d’incitation à l’activité et de soutien au pouvoir d’achat des salariés modestes. Le présent article permettra de créer un nouvel instrument de soutien au pouvoir d’achat des travailleurs modestes et d’incitation à l’activité, plus lisible et plus efficace. Ce dispositif sera opérationnel au premier janvier 2016. Pour contribuer à son financement, il est proposé de supprimer la prime pour l’emploi au titre des revenus perçus en 2015 ce qui dégagera un gain budgétaire de 1 940 M€ à compter de 2016 ». 9 Voir la note d’exécution budgétaire sur les dépenses fiscales pour 2016. 10 Voir la note d’exécution budgétaire pour la mission Remboursements et dégrèvements pour 2016.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t194 pages=16 -->
 - **Titre** : Tableau n° 3 : Coût budgétaire du CICE en 2015 et 2016 (Md€)
@@ -323,7 +308,6 @@ Les mesures sur l’impôt sur les sociétés, hors CICE11, ont eu un impact glo
 En ce qui concerne la TVA, l’effet des mesures est nul, les mesures nouvelles ayant un impact négligeable (régime des ventes à distance ; taux 12 Le 22 juillet 2015, la Commission européenne a adopté une décision qualifiant d’« aide d’État incompatible avec les règles de l’Union européenne » le traitement fiscal des provisions créées entre 1987 et 1996 pour le renouvellement des ouvrages du Réseau d’Alimentation Générale (RAG) d’EDF. Prenant acte de cette décision, EDF s’est engagé à procéder au remboursement des sommes exigées, à savoir le montant d’IS supplémentaire que la société aurait dû payer si les provisions en question n’avaient pas été déductibles de l’IS. Le montant encaissé en 2015 s’élève à 1,37 Md€.
 
 <!-- p. 17 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 17 -->
 
 réduit sur les produits d’hygiène féminines, …) et les mesures anciennes ne produisant pas d’effet report significatif en 2016.
 
@@ -336,7 +320,6 @@ Les encaissements du Service de traitement des déclarations rectificatives14 (S
 [^13]: 13 Soit un transfert de 1,14 Md€ en 2015. 14 Le Service de traitement des déclarations rectificatives (STDR), attaché à la direction nationale des vérifications de situations fiscales (DNVSF), a été mis en place en 2013 afin de traiter les dossiers des contribuables détenant des avoirs non déclarés à l'étranger et souhaitant régulariser leur situation. Les contribuables doivent s'acquitter du paiement intégral des impositions éludées et non prescrites dans les conditions de droit commun ainsi que des pénalités et amendes correspondantes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t206 pages=18 -->
 - **Titre** : Tableau n° 5 : Encaissements du STDR en 2015 et 2016 (droits et pénalités, Md€)
@@ -368,7 +351,6 @@ En ce qui concerne la TVA, les opérations de la gestion 2016 sont les suivantes
 [^15]: 15 La compensation des effets du Pacte sur la sécurité sociale a été opérée par plusieurs mesures : reprise par l’État du financement de l’aide personnalisée au logement (APL), affectation de recettes nouvelles (notamment le prélèvement de solidarité sur les revenus du capital). L’ensemble des compensations excédant le coût du Pacte pour la sécurité sociale, la fraction de TVA qui lui est affectée a été réduite. 16 Pour mémoire, le montant de 646 M€ affecté à la sécurité sociale en 2015 a été établi d’après l’état semestriel des relations entre l’État et la sécurité sociale au 30 juin 2015, publié dans l’annexe 6 du PLFSS 2016. Ce bilan faisait état d’une dette nette de l’État vis-à-vis de la sécurité sociale d’un montant de 104 M€ au 30 juin 2015. Ce solde résultait de l’écart entre 646 M€ de dette brute de l’État et 542 M€ de créances. La dette de l’État constituée sur chaque dispositif au titre des exercices 2014 et antérieurs a ainsi été annulée (voir le rapport de la Cour des comptes sur le budget de l’État pour 2016).
 
 <!-- p. 19 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 19 -->
 
 -une affectation de TVA de 0,47 Md€ pour compenser la baisse de 7 points des cotisations maladie des exploitants agricoles, décidée dans le cadre du plan de soutien à l’agriculture.
 
@@ -379,7 +361,6 @@ Les transferts de TICPE représentent un gain de 0,25 Md€ pour l’État. Il r
 Les mesures de plafonnement de taxes affectées et d’affectation à des opérateurs se sont soldées par une perte nette de 0,56 Md€ pour l’État.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t206 pages=20 -->
 - **Titre** : Tableau n° 6 :  Principales mesures de transfert en matière de taxes affectées en 2016 (en Md€)
@@ -411,7 +392,6 @@ Selon la loi de finances initiale pour 2016, les recettes fiscales de l’État 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
 L’écart entre la prévision initiale et l’exécution s’explique principalement par une moindre recette de 2,9 Md€ sur l’IS, liée à une croissance du bénéfice fiscal de 2015 moins importante que prévu (+ 4,2 % dans les prévisions révisées de 2016 lors du PLF 2017 contre + 9,7 % anticipé en LFI). En revanche, l’exécution demeure proche de la prévision initiale en matière de TVA ou de TICPE.
 
@@ -428,7 +408,6 @@ L’écart entre la prévision initiale et l’exécution s’explique principal
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Décomposition de l’écart entre la prévision de recettes fiscales de la LFI 2016 et l’exécution (Md€)
 
@@ -439,7 +418,6 @@ Source : direction du budget – Cour des comptes
 En exécution, les recettes fiscales en 2015 se sont élevées à 280,1 Md€, en hausse de 1,37 Md€ par rapport à la prévision de la loi de finances rectificative pour 2015 qui avait servi de base à la construction de la prévision des recettes fiscales en 2016 dans la LFI 2016.
 
 <!-- p. 23 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
 
 ### 2.2 Une évolution spontanée des recettes décevante
 
@@ -462,7 +440,6 @@ Supérieure à la valeur moyenne à long terme de 1, cette prévision prenait en
 En exécution, l’évolution spontanée des recettes fiscales, à +1,9 %, est moins forte qu’anticipée en partie en raison de la révision à la baisse du PIB en valeur de +2,5 % à +1,6 %.  L’élasticité, prévue à 1,3, a été revue dès avril 2016 à 1, chiffre maintenu en LFR. En exécution, les résultats indiquent plutôt une élasticité de 1,2, proche de la prévision de LFI.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t206 pages=24 -->
 - **Titre** : Tableau n° 10 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2016
@@ -495,7 +472,6 @@ L’écart entre la croissance constatée des recettes fiscales (1,9 %) et celle
 [^17]: 17 La prévision d’évolution spontanée à 3,4 % associée au PLF a été revue à 3,1 % dès la LFI.
 
 <!-- p. 25 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
 
 ### 2.3 Un impact faiblement défavorable des mesures cumulées en exécution
 
@@ -516,7 +492,6 @@ De même, le coût des contentieux communautaires a été inférieur de 0,47 Md�
 [^18]: 18 Le PLF pour 2016 prévoyait une dépense de CICE de 13,0 Md€, dont 12,3 Md€ pour l’IS et 0,7 Md€ pour l’IR, en hausse de 0,6 Md€ par rapport à 2015. En exécution, le coût du CICE est inférieur de - 0,4 M€ à la prévision de PLF 2016, à 12,6 Md€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t206 pages=26 -->
 - **Titre** : Tableau n° 12 : Coût des contentieux communautaires en 2016 (en Md€)
@@ -547,12 +522,10 @@ Enfin, la TVA s’est également révélée conforme à la prévision, en dépit
 - l’évolution spontanée a été moins dynamique qu’attendu en LFI (de 3,4 % à 1,9 %). En particulier, les recettes d’IS ont été très inférieures à la prévision initiale du fait d’un bénéfice fiscal 2015 des entreprises plus faible qu’escompté (- 2,85 Md€, soit une baisse de 8,7 %) ;
 
 <!-- p. 27 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 27 -->
 
 - de manière plus marginale, le poids des mesures (mesures antérieures, mesures de LFI, et mesures de périmètre et transfert), a été faiblement négatif (- 1,3 Md€) sur l’exécution.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # 3 L’analyse par impôt
 
@@ -587,7 +560,6 @@ L’effet des mesures antérieures à la LFI était supposé négatif (- 0,04 Md
 [^19]: 19 Outre le dynamisme des revenus, la quasi-stabilité des tranches du barème a majoré la progressivité de l’impôt.
 
 <!-- p. 29 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 29 -->
 
 En exécution, l’impôt sur le revenu est inférieur de 0,39 Md€ à ce qui était prévu initialement en LFI 2016, du fait d’une progression de l’IR pour 2015 plus faible qu’attendu (dégradation de 0,18 Md€) et du coût plus élevé du CITE (- 0,8 Md€ sur les recettes d’IR).
 
@@ -610,7 +582,6 @@ En effet, le coût du CITE pour 2016 avait été estimé à partir des déclarat
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t206 pages=30 -->
 - **Titre** : Tableau n° 16 : Décomposition de l’évolution de l’impôt sur les sociétés en 2016, en prévision et en exécution (Md€)
@@ -633,7 +604,6 @@ En exécution, le rendement de l’IS est nettement inférieur à la prévision 
 [^20]: 20 La part des charges financières déductibles du résultat imposable étant limitée à 75 % pour les exercices ouverts à partir du 1er janvier 2014, contre 85 % pour les exercices antérieurs. Contre-intuitivement, l’effet de la mesure est négatif sur les recettes d’IS. Cela s’explique par l’effet base de la mesure : les effets positifs historiques disparaissent. 21 En exécution, la montée en charge du CICE sur l’IS est de 0,1 Md€ par rapport à 2015, contre les 0,7 Md€ prévus en PLF pour 2016.
 
 <!-- p. 31 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 31 -->
 
 ###### Les prévisions en matière d’impôt sur les sociétés
 
@@ -646,7 +616,6 @@ En 2016, les sociétés assujetties à l’IS ont versé : le solde de l’impô
 Les prévisions sont réalisées séparément pour les acomptes, le solde et la contribution exceptionnelle. Pour l’IS de 2016, la variable déterminante est l’évolution du bénéfice fiscal qui peut être reconstitué à partir de l’observation des acomptes versés en 2014 et du solde versé en 2015, ou celle des premiers acomptes de 2015. Le bénéfice fiscal de 2015 est ensuite projeté à partir d’indicateurs macro-économiques : il permet d’évaluer le montant des acomptes et le solde qui sera versé en 2016. Enfin la projection du bénéfice fiscal 2016 permet d’évaluer le montant du 5ème acompte. Ces évaluations sont cependant affectées de fortes incertitudes. Le 5ème acompte est en particulier très dépendant du comportement d’un petit nombre de grandes entreprises, ce qui introduit un élément supplémentaire de volatilité dans la prévision.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Aussi, tandis que l’évolution spontanée ne ressort plus qu’à +1 % en exécution, les effets des mesures nouvelles, de périmètre et de transfert sont négligeables, en ligne avec les prévisions établies en LFI. Ainsi, la baisse de 10,6 % du rendement de l’IS entre 2015 et 2016 s’explique essentiellement par les effets des mesures antérieures (- 3,89 Md€ en exécution), proche de la prévision faite en LFI (- 3,4 Md€).
 
@@ -669,7 +638,6 @@ En 2016, l’évolution du coût du CICE a augmenté du fait de l’accroissemen
 En revanche, ce coût devrait augmenter significativement à compter de 2017, année lors de laquelle les entreprises autres que les PME pourront demander pour la première fois la restitution des créances qu’elles n’auront pas pu imputer sur leurs annuités d’impôts précédentes.
 
 <!-- p. 33 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 33 -->
 
 <!-- tableau id=p033-t222 pages=33 -->
 - **Titre** : Tableau n° 17 : Évolution du coût du CICE, en comptabilité budgétaire et en comptabilité nationale (en Md€)
@@ -701,7 +669,6 @@ Plus encore, l’abaissement progressif, prévu en LFI pour 2017, du taux de l�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 3.3 TICPE
 
@@ -740,7 +707,6 @@ En exécution, le rendement de la TICPE est quasi identique à la prévision ini
 [^22]: 22 0,77 Md€ ont été affectés à l’AFITF, dont 0,71 Md€ en LFI 2016 et 0,05 Md€ en LFR pour 2016, afin de compenser une perte de recette due au transfert d’une partie des ressources affectées à l’AFITF du financement du compte d’affectation spéciale « Trains d’équilibre du territoire ». En 2015, ce montant avait représenté 1,1 Md€.
 
 <!-- p. 35 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 35 -->
 
 ### 3.4 TVA
 
@@ -777,7 +743,6 @@ En exécution, le rendement de la TVA est légèrement inférieur à la prévisi
 De fait, l’évolution spontanée de la TVA est supérieure de 0,2 Md€ par rapport à la prévision faite en LFI, en dépit du contexte macro-économique marqué par une croissance du PIB et un niveau d’inflation moins élevés que prévu. Il y a donc une part inexpliquée dans l’évolution spontanée des recettes de TVA observée en 2016. Par ailleurs, la chronique de remboursements de TVA a pu concourir à la bonne tenue des recettes de TVA nette23.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Aucune mesure de périmètre significative n’a eu lieu en 2016. Concernant les transferts de TVA, ils ont été positifs pour l’État pour un montant de 0,33 Md€, solde des mouvements suivants :
 
@@ -802,7 +767,6 @@ Aucune mesure de périmètre significative n’a eu lieu en 2016. Concernant les
 [^23]: 23 Le montant des demandes de remboursement de TVA déposés en fin d’année, mais qui n’ont pas été traités en 2016, a augmenté de 361 M€ par rapport à fin 2015, soit 8 %. Les demandes de remboursement de TVA déposées avant le 31/12 représentaient 4,3 Md€ 2016, alors qu’elles étaient de 4 Md€ en 2014 et 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 37 -->
 
 <!-- tableau id=p037-t206 pages=37 -->
 - **Titre** : Tableau n° 24 : Décomposition de l’évolution des autres recettes fiscales en 2016, en prévision et en exécution (Md€)
@@ -829,7 +793,6 @@ S’agissant de la prévision d’ISF, les travaux réalisés par ailleurs par l
 A l’inverse, les « Enregistrements, timbres, autres contributions et droits indirects » progressent de 1,0 Md€ (+ 5 %), grâce au dynamisme des droits de mutation à titre gratuit (+ 0,3 Md€ sur les donations et + 0,4 Md€ sur les successions, par rapport à la prévision de la LFI).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Enfin, la diminution, en exécution, du montant des remboursements et dégrèvements d’impôts d’État hors IS, IR et TVA (- 1,0 Md€) est en partie compensée par la hausse des remboursements et dégrèvements d'impôts locaux (+ 0,7 Md€ par rapport à la LFI).
 
@@ -848,7 +811,6 @@ En 2016, le reversement de TICFE au budget de l’État réalisé dans le cadre 
 [^24]: 24 Dépenses fiscales n°820201 à 820204. Parmi celles-ci, le taux réduit de contribution au service public de l'électricité pour les installations industrielles électro intensives génère la majeure partie des coûts, 320 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 39 -->
 
 À l’inverse, l’évolution spontanée ressort en baisse, à 0,4 Md€.
 
@@ -857,7 +819,6 @@ Les mesures antérieures et nouvelles contribuent également à la baisse de l�
 Par catégorie d’impôt, on observe, par rapport à 2015, que les « Enregistrements, timbres, autres contributions et taxes indirectes », augmentent de + 2,8 Md€ (soit + 12,7 %), à 24,6 Md€, du fait de la réforme de la CSPE. Les droits de mutation à titre gratuit augmentent légèrement (+ 1 %). Cette augmentation est compensée par la diminution des recettes au titre des « Autres impôts directs et taxes assimilées » (- 1,5 Md€, soit - 10,5 %), qui s’établissent à 13,0 Md€, et par la progression des remboursements et dégrèvements d’impôts locaux (+ 8,8 %, soit + 1 Md€). Ainsi entre 2015 et 2016, les « Autres recettes fiscales nettes » ne progressent que de 0,3 Md€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 4 Les recommandations de la Cour
 
@@ -880,7 +841,6 @@ Le premier argument n’est pas recevable car les remboursements et dégrèvemen
 [^25]: 25 Cette question est également soulevée dans la note d’analyse de la mission Remboursements et dégrèvements.
 
 <!-- p. 41 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 41 -->
 
 Le deuxième argument ne convient pas non plus car les prélèvements sur recettes n’entrent pas dans le calcul des recettes fiscales nettes. Ils sont déduits du total des recettes (fiscales et non fiscales).
 
@@ -895,7 +855,6 @@ L’administration considère que de nombreux documents sont d'ores et déjà re
 S’il est vrai qu’un certain nombre d’informations existe dans les différentes documents mis en avant par l’administration, en revanche, les méthodes et le processus de prévision de recettes de l’année devraient être davantage détaillés dans chaque PLF. La Cour reformule sa recommandation pour demander à l’administration de préciser, impôt par impôt, les hypothèses d’élasticités, des bases taxables et de leurs 26 On peut penser aux dégrèvements conjoints de taxe d’habitation et de contribution à l’audiovisuel public. 27 Elle se classe 7ème dans l’étude 2015 de l’Open budget survey.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 déterminants. Elle fusionne, par ailleurs, cette recommandation avec la recommandation suivante qui porte sur l’explication des écarts entre prévision et exécution.
 
@@ -914,7 +873,6 @@ Au titre de la gestion 2016, la Cour reconduit la première recommandation et re
 \2. Présenter, dans l’annexe Voies et Moyens du projet de loi de finances, d’une part les méthodes et le processus de prévisions des recettes pour les principaux impôts, en précisant, impôt par impôt, les hypothèses d’élasticités, des bases taxables et de leurs déterminants, et d’autre part, des analyses approfondies des écarts entre prévisions et exécution de recettes fiscales pour l’année précédente (recommandation reformulée).
 
 <!-- p. 43 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 43 -->
 
 La Cour rappelle une autre recommandation relative aux recettes fiscales, formulée dans l’analyse de l’exécution budgétaire de la mission Remboursements et dégrèvements :
 

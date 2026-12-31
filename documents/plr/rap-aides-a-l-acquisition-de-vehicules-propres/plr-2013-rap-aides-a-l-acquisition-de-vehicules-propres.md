@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l’acquisition de véhicules propres
 
@@ -103,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AIDES À L’ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -114,7 +111,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 ÉQUILIBRE DU COMPTE ET RECETTES Mission Aides à l’acquisition de véhicules propres 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -134,7 +130,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -149,7 +144,6 @@ Le compte retrace :
 Dans le PAP 2013, il était prévu l'immatriculation de 1 850 000 véhicules neufs, dont 335 000 malussés (soit 18,1%). Or, les ventes se sont établies à un niveau inférieur à ces prévisions, avec 1 746 260 voitures particulières immatriculées en 2013, dont seulement 290 193 véhicules malussés (soit 16,6%). Il convient de rappeler que l'augmentation de recettes anticipées en 2013 par rapport à 2012 avait pris en compte le durcissement du malus automobile voté en LFI 2013. Cet article avait permis d’élargir le champ d’application du malus en abaissant de 5 grammes le seuil de déclenchement des malus. Les montants des malus avaient par ailleurs été significativement augmentés par rapport au barème en vigueur jusqu’à fin 2012. Compte tenu de ces évolutions, les véhicules impactés par ces changements ont rencontré moins d'acquéreurs que prévu, entraînant une perte de recettes (part de véhicules malussés plus faible couplée à la baisse du marché et donc des immatriculations de véhicules malussés).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Aides à l’acquisition de véhicules propres 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -172,7 +166,6 @@ Dans le PAP 2013, il était prévu l'immatriculation de 1 850 000 véhicules neu
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aides à l’acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -186,7 +179,6 @@ Dans le PAP 2013, il était prévu l'immatriculation de 1 850 000 véhicules neu
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Aides à l’acquisition de véhicules propres 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -200,7 +192,6 @@ Dans le PAP 2013, il était prévu l'immatriculation de 1 850 000 véhicules neu
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres
 
@@ -218,7 +209,6 @@ Dans le PAP 2013, il était prévu l'immatriculation de 1 850 000 véhicules neu
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -243,7 +233,6 @@ Dans le cadre du Grenelle de l’environnement, un objectif de réduction de la 
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 791 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -306,14 +295,12 @@ Pour 2014, les prévisions, tenant compte du recentrage du barème de bonus sur 
 Source des données : MEDDE / CGDD / SoeS.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le dispositif de bonus-malus automobile permet l’accompagnement des constructeurs automobiles dans la nécessaire adaptation de leur offre vers les véhicules les plus vertueux. En ce qui concerne les véhicules électriques et hybrides, il vise à compenser le surcoût technologique lié à la motorisation de ces véhicules, encore important à ce stade du développement de la filière. Le barème de bonus a été recentré au 1er novembre 2013 sur les véhicules les plus vertueux ; les véhicules émettant de 90 à 105 g CO2/km (qui ont représenté 29 % des ventes de véhicules neufs sur l’ensemble de l’année 2013) n’ont plus donné droit, après cette date, au versement d’un bonus. La baisse de la part des véhicules « bonussés » en 2013 qui en a résulté masque l’augmentation importante des ventes de véhicules électriques et hybrides, auxquels les bonus les plus importants sont servis, par rapport à 2012 (+ 55 % et + 60 % respectivement). La part moindre des véhicules « malussés » en 2013 par rapport aux prévisions du PAP 2013 s’explique par l’évolution du barème de malus, devenu plus dissuasif en 2013 et qui a entraîné une forte orientation des choix des consommateurs vers des véhicules moins polluants, au-delà de ce qui avait été envisagé. Si la plage des véhicules soumis au malus a été élargie au 1er janvier 2013 (avec les véhicules émettant de 136 à 140 g CO2/km), les montants des malus pour les tranches qui existaient déjà ont en effet été fortement revalorisés.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 791 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -346,7 +333,6 @@ Le dispositif de bonus-malus automobile permet l’accompagnement des constructe
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -373,7 +359,6 @@ Le dispositif de bonus-malus automobile permet l’accompagnement des constructe
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 791 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -391,7 +376,6 @@ Le dispositif de bonus-malus automobile permet l’accompagnement des constructe
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -406,7 +390,6 @@ Le dispositif de bonus-malus automobile permet l’accompagnement des constructe
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -427,7 +410,6 @@ Le dispositif de bonus-malus automobile permet l’accompagnement des constructe
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -544,14 +526,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^280]: 280 932 191 280 932 191 0
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
 En 2013, les recettes du malus se sont élevés à 276,6 M€ soit 68 % des recettes prévues en LFI (403,6 M€). Le CAS a également bénéficié d'un report de solde de 2012 de 6,7 M€ soit un montant total de  283,3 M€. Par ailleurs, 280,9 M€ ont été versés par le CAS à l'ASP pour financer les dépenses de bonus.. A ce montant, il convient d’ajouter le solde de trésorerie de l’ASP au début de l’année 2013 d’un montant de 20,2 M€. . Les ressources issues du CAS, et le reliquat de trésorerie de 2012 de 20,2 M€ de l’ASP étant insuffisants pour payer les aides en 2013, deux versements en provenance du budget général (P.174 « Energie, climat et après-mines ») ont été nécessaires à hauteur de 80 M€. La LFI a prévu un versement de 50M€ à l’ASP au début de l’année 2013. Puis, il a été décidé en fin d’année de procéder à un second versement de 30 M€ par levée partielle de la réserve du programme 174. En 2013, l’ASP a disposé d’un budget d’un montant total de 381,3 M. Le montant des aides effectivement versées par l'ASP en 2013 pour le bonus a été de 327,9 M€ et de 1,6 M€ pour les frais de gestion soit un total de 329,5 M€. Cela a laissé un solde de trésorerie positif à l'ASP (51,8 M€) qui a permis de couvrir les dossiers de bonus au début de l'année 2014. Compte tenu du délai de traitement des dossiers, un déport de dépenses est constaté chaque fin d'année sur l'année suivante. Au 31 décembre 2013, les dépenses de bonus restant à payer au titre des véhicules immatriculés en 2013 est estimé à 86 M€. Ces dépenses ont été payées au premier trimestre de l’année 2014.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -585,7 +565,6 @@ Le dispositif d'aide à l'acquisition des véhicules propres joue un rôle impor
 - 45 055 voitures particulières hybrides immatriculées (hybrides rechargeables compris), dont 36 883 sur les 10 premiers mois (jusqu'à 4 000 € de bonus) et 8 172 sur les 2 derniers (jusqu'à 3 300 € de bonus). La part des véhicules bénéficiant des aides de 550 € initialement (150 € ensuite) a donc largement été sous-évaluée dans le PAP 2013 (prévision à 57 185 véhicules). Celle des véhicules bénéficiant des aides de 200 € initialement (non éligibles ensuite) a été légèrement surévaluée (prévision à 496 273 véhicules), sachant que les immatriculations des deux derniers mois de l’année de la tranche 91-105gCO2/km n'ont pas été prises en compte dans les chiffres de l’exécution 2013 car elles n’étaient plus éligibles au bonus. La part des véhicules hybrides ainsi que celle des véhicules électriques, dont les prévisions restent délicates compte tenu de l'émergence du marché, ont été quant à elles surestimées dans le PAP 2013 (prévisions de 65 000 véhicules hybrides, 25 500 véhicules électriques et 2 000 véhicules hybrides rechargeables)
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l’attribution d’aides au retrait de véhicules polluants
 
@@ -603,7 +582,6 @@ Le dispositif d'aide à l'acquisition des véhicules propres joue un rôle impor
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -626,7 +604,6 @@ Dans le cadre du Grenelle de l’environnement, un objectif de réduction de la 
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 792 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -655,7 +632,6 @@ Source des données : Agence de Services et de Paiement (ASP).
 Le superbonus écologique consiste à verser une prime supplémentaire si la mise au rebut d’un véhicule de plus de 15 ans s’accompagne de l’acquisition d’un véhicule neuf bonussé. Ce superbonus avait été gelé en 2009-2010, et remplacé à cette période par la « prime à la casse », plus attractive (jusqu’à 1 000 €) et moins restrictive (aide à l’acquisition d’un véhicule non obligatoirement bonussé et destruction simultanée d’un véhicule de plus de 10 ans). Le dispositif a repris à compter du 1er avril 2011, avec une aide de 300 €. L’aide a ensuite été ramenée à 200 € à compter du 1er janvier 2012. Compte tenu du dispositif très incitatif précédent (prime à la casse) et du renouvellement du parc automobile déjà effectué, les superbonus ont été moins sollicités que prévu en 2013, notamment dans le contexte de crise du secteur automobile, ce qui explique l’écart à la prévision.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -690,7 +666,6 @@ Le superbonus écologique consiste à verser une prime supplémentaire si la mis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 33 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -717,7 +692,6 @@ Le superbonus écologique consiste à verser une prime supplémentaire si la mis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p034-t236 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -734,7 +708,6 @@ Le superbonus écologique consiste à verser une prime supplémentaire si la mis
 (*) y.c. FDC et ADP
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -755,7 +728,6 @@ Le superbonus écologique consiste à verser une prime supplémentaire si la mis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -776,7 +748,6 @@ Le superbonus écologique consiste à verser une prime supplémentaire si la mis
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 37 -->
 
 <!-- tableau id=p037-t170 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -812,7 +783,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Anciens combattants mémoire et liens avec la nation
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ La politique de mémoire des conflits du 20ème siècle contribue à renforcer l
 La vitalité de la politique de mémoire sera également assurée par le renouvellement des partenariats avec le monde de l’enseignement et des acteurs culturels, afin que la transmission du souvenir des conflits contemporains puisse éclairer la jeunesse actuelle. En 2020, sera ainsi par exemple mise en œuvre une mesure spécifique en faveur de l’éducation en matière de mémoire contre la haine et les préjugés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Anciens combattants mémoire et liens avec la nation Mission 9 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -185,7 +181,6 @@ Le SMV, acteur au quotidien de l’insertion socio-professionnelle durable de je
 L’exercice 2020 sera également marqué par la modernisation des deux opérateurs de la politique de reconnaissance et de réparation déployée en faveur du monde combattant. L’ONAC-VG poursuit son projet d’amélioration de la qualité des services rendus qui prévoit notamment la dématérialisation, d’ici à 2022, de l’ensemble des démarches spécifiques au monde combattant. L’Institution nationale des Invalides (INI) poursuit la mise en œuvre du vaste programme de travaux de rénovation de ses infrastructures engagé en 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -215,7 +210,6 @@ L’exercice 2020 sera également marqué par la modernisation des deux opérate
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Anciens combattants mémoire et liens avec la nation RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -256,7 +250,6 @@ L’exercice 2020 sera également marqué par la modernisation des deux opérate
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -284,7 +277,6 @@ L’exercice 2020 sera également marqué par la modernisation des deux opérate
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Anciens combattants mémoire et liens avec la nation RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 <!-- tableau id=p013-t140 pages=13 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -310,7 +302,6 @@ L’exercice 2020 sera également marqué par la modernisation des deux opérate
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Anciens combattants mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -324,7 +315,6 @@ L’exercice 2020 sera également marqué par la modernisation des deux opérate
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 167 -->
 
 # Liens entre la Nation et son armée
 
@@ -342,7 +332,6 @@ L’exercice 2020 sera également marqué par la modernisation des deux opérate
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -375,7 +364,6 @@ La politique de mémoire des conflits du 20ème siècle contribue à renforcer l
 Les financements mobilisés en 2020 permettent également de poursuivre les actions de rayonnement national et international des sites mémoriels. Ces actions concernent principalement la restauration des nécropoles et des lieux de mémoire, avec notamment l’objectif d’obtenir l’inscription de nombreux sites funéraires de la Première Guerre mondiale au patrimoine mondial de l’humanité, et le renouvellement des partenariats avec le monde de l’enseignement et les acteurs culturels concernés par la politique de mémoire, pour assurer la transmission du souvenir des conflits contemporains, principalement auprès des jeunes générations.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Liens entre la Nation et son armée Programme n° 167 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -390,7 +378,6 @@ Les financements mobilisés en 2020 permettent également de poursuivre les acti
 ### INDICATEUR Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -446,7 +433,6 @@ Explications sur la construction de l’indicateur : en fin de JDC, il est dema
 Le taux est calculé en retenant au numérateur, les réponses « d’accord » et « plutôt d’accord » et au dénominateur, la totalité des réponses enregistrées sur MOPATE pour cette question.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Liens entre la Nation et son armée Programme n° 167 19 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -455,7 +441,6 @@ Pour mémoire, la mesure de la performance du taux de satisfaction de l’« us
 Les cibles proposées pour les exercices 2019 et 2020 se sont basées sur les résultats 2017, issus de la dernière enquête à froid disponible. L’examen des résultats du premier semestre 2019 fait ressortir une performance très largement supérieure aux prévisions initiales, principalement liée au fait que le questionnaire est soumis à la fin de la JDC. C’est pourquoi les prévisions et cibles pour les exercices 2019 et 2020 sont revues à la hausse.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Coût moyen par participant
 
@@ -496,7 +481,6 @@ Au regard des résultats 2018 issus de la comptabilité analytique et de la traj
 L’objectif porté par le service militaire volontaire (SMV), service à compétence nationale mis en place fin 2015 et pérennisé à compter du 1er janvier 2019 (LPM 2019-2025) consiste à permettre une insertion socio-professionnelle à la jeunesse française métropolitaine éloignée de l’emploi. Les six centres et régiments désormais opérationnels interagissent étroitement au niveau local, en lien avec les partenaires de la formation professionnelle, afin de recruter et former les jeunes volontaires, en adéquation avec les bassins d’emplois.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Liens entre la Nation et son armée Programme n° 167 21 -->
 
 ### INDICATEUR Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
@@ -533,7 +517,6 @@ Le taux d'insertion professionnelle de plus de 70 % des stagiaires volontaires d
 Compte tenu du réseau de partenaires créé en métropole, des liens avec les acteurs de la formation professionnelle et les collectivités (régions), cet objectif est jugé accessible.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -560,7 +543,6 @@ Compte tenu du réseau de partenaires créé en métropole, des liens avec les a
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 23 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -585,7 +567,6 @@ Compte tenu du réseau de partenaires créé en métropole, des liens avec les a
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p024-t226 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -602,7 +583,6 @@ Compte tenu du réseau de partenaires créé en métropole, des liens avec les a
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -621,7 +601,6 @@ Compte tenu du réseau de partenaires créé en métropole, des liens avec les a
 REPARTITION PAR OPERATIONS STRATEGIQUES DES CREDITS DU PROGRAMME 167 « LIENS ENTRE LA NATION ET SON ARMEE » EN AUTORISATIONS D’ENGAGNEMENTS ET CREDITS DE PAIEMENT
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 1 1
 
@@ -693,7 +672,6 @@ Total
 Somme Eng. 69,50 Somme des paiements 69,50
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 27 -->
 
 <!-- tableau id=p027-t159 pages=27 -->
 - **Titre** : TABLEAU DES FdC-AdP (EN €)
@@ -706,7 +684,6 @@ Somme Eng. 69,50 Somme des paiements 69,50
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -742,7 +719,6 @@ Somme Eng. 69,50 Somme des paiements 69,50
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -786,7 +762,6 @@ Le budget de l’action 1 garantit la préparation et la bonne conduite de la JD
 Le budget 2020 repose sur une prévision de 766 382 jeunes convoqués en JDC (contre 770 245 jeunes présents en 2018) et s’établit à 18,46 M€ en AE et à 18,45 M€ en CP, soit une augmentation de 0,67 M€ en AE et de 0,66 M€ en CP par rapport à 2019. Cette augmentation fait suite à une réforme de l’indemnité de transport bénéficiant aux jeunes réalisant leur JDC.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le budget de l’action 1 est constitué de 2 opérations stratégiques (OS) « JDC » et « SMV » permettant de distinguer les dépenses respectives de ces deux dispositifs distincts pilotés par la DSNJ.
 
@@ -824,7 +799,6 @@ Les crédits de l’OB « Formation et soutien formation » s’élèvent à 1,8
 Les crédits de l’OB « Rayonnement et recrutement » s’élèvent à 0,7 M€ et sont destinés à financer l’ensemble des actions de représentation et de promotion du service militaire volontaire auprès des jeunes et des organisations privées et publiques.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 31 -->
 
 ### 2. Aspects financiers :
 
@@ -877,7 +851,6 @@ Un fonds de concours sera abondé par des partenaires publics et privés dont la
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 37,2%
 
@@ -919,7 +892,6 @@ La politique de mémoire est conçue et conduite, pour le ministère des armées
 La politique de mémoire est financée sur deux opérations stratégiques (OS), intitulées respectivement «  Mémoire » et « Sépultures de guerre et lieux de mémoire ».
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 33 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -958,7 +930,6 @@ Par ailleurs, une dotation de 0,35 M€ est réservée aux publications et actio
 - le dispositif « Héritiers de mémoire », renouvelé en 2020, qui finance la réalisation, avec le concours de l’Établissement de communication et de production audiovisuelle de la défense (ECPAD), de films documentaires retraçant l’implication de classes d’élèves dans un projet d’enseignement de défense ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### OB « Subventions et transferts »
 
@@ -1009,7 +980,6 @@ Au sein de cette dotation, les crédits alloués à l’ONAC-VG sont fixés à 2
 Par ailleurs, 0,05 M€ sont prévus pour l'entretien des sépultures militaires perpétuelles des carrés militaires de cimetières communaux.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 35 -->
 
 Enfin, la dotation vouée au développement du tourisme de mémoire est maintenue à 0,90 M€. Ces crédits permettront de finaliser les dossiers pour lesquels l’État s’est engagé les années précédentes et de débuter quelques nouveaux partenariats avec les collectivités territoriales pour la création et surtout la rénovation d’équipements mémoriels, en privilégiant les thématiques mémorielles de l’année 2020.
 
@@ -1056,7 +1026,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1078,7 +1047,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 169 -->
 
 # Reconnaissance et réparation en faveur du monde combattant
 
@@ -1097,7 +1065,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1130,7 +1097,6 @@ L’exercice 2020 sera également marqué par la modernisation des deux opérate
 Pour sa part, l’Institution nationale des Invalides (INI) a engagé en 2019 un vaste programme de travaux de rénovation de ses infrastructures, qui prévoit en particulier la création d’un pôle de réhabilitation post-traumatique.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant PRÉSENTATION STRATÉGIQUE Programme n° 169 39 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1153,7 +1119,6 @@ Pour sa part, l’Institution nationale des Invalides (INI) a engagé en 2019 un
 ### INDICATEUR Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1204,7 +1169,6 @@ La durée de traitement des instances contemporaines est passée de 260 jours en
 Ce constat, associé à une baisse du stock global d'instances passant de 12 500 au 31 décembre 2016 à 11 522 au 31 décembre 2017, puis à 8 789 au 31 décembre 2018, met en exergue les efforts de la sous-direction des pensions (SDP) pour l'année 2018.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 41 -->
 
 Néanmoins, il existe une forte tension sur la phase médico-administrative, cruciale dans le traitement des dossiers en raison du sous-effectif de médecins conseil experts (MCE). Toutefois, à la fin de l’année, l’équipe accueillera quatre nouveaux MCE. Compte tenu de ce renforcement des effectifs, la prévision pour 2020 est revue à 220 jours en cohérence avec la réalisation 2018.
 
@@ -1251,7 +1215,6 @@ Le mode de traitement des dossiers de soins médicaux gratuits et d'appareillage
 L'évaluation des cibles 2019 et 2020 suit la même logique de définition que pour les années antérieures, à savoir qu'elle tient compte du fait que la CNMSS continue à mettre en place des outils permettant d'automatiser les méthodes de traitement des dossiers pour gagner en efficacité. Par ailleurs, un déploiement plus important des versions logicielles de facturation idoines chez les professionnels de santé complétée d’actions de communication pour leur utilisation devraient favoriser à terme la productivité.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -1299,7 +1262,6 @@ L'année 2020 sera marquée par la poursuite de l'application de la mesure prév
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 43 -->
 
 Précisions méthodologiques
 
@@ -1352,7 +1314,6 @@ Sources des données : département achats finances, patientèle et systèmes d
 Ce coût est calculé sur une base d'ouverture de 81 lits théoriques au centre des pensionnaires de l'INI, avec une projection de taux d'occupation annuel prévisionnel du centre de 98 % en 2019 et 2020. L'impact d'une économie de dépenses annuelle prévue au contrat d'objectifs et de performance (COP) 2017-2021 de l'INI, est également intégré à cette prévision actualisée du coût de la journée pensionnaire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1363,7 +1324,6 @@ L'engagement de l'établissement, durant la période couverte par le COP, est de
 La volonté de l'établissement est de tendre vers une diminution des charges sur la période du COP, traduisant une économie globale de 500 K€. Cependant, il est à préciser qu'au-delà de l’évolution des dépenses constatées, le nombre de journées effectivement réalisées au centre des pensionnaires de l'INI (dénominateur) reste le facteur déterminant influençant le plus le résultat de l'indicateur.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1395,7 +1355,6 @@ La volonté de l'établissement est de tendre vers une diminution des charges su
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1423,7 +1382,6 @@ La volonté de l'établissement est de tendre vers une diminution des charges su
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 47 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1453,7 +1411,6 @@ La volonté de l'établissement est de tendre vers une diminution des charges su
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1481,7 +1438,6 @@ La volonté de l'établissement est de tendre vers une diminution des charges su
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 49 -->
 
 <!-- tableau id=p049-t226 pages=49 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1500,7 +1456,6 @@ La volonté de l'établissement est de tendre vers une diminution des charges su
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -1532,10 +1487,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 51 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1565,7 +1518,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 53 -->
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
@@ -1597,7 +1549,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p054-t425 pages=54 -->
 - **Titre** : Evolution des effectifs des pensionnés et de la retraite du combattant
@@ -1630,7 +1581,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 55 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1667,7 +1617,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1703,7 +1652,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1750,7 +1698,6 @@ Le paiement des pensions et de la retraite du combattant est assuré par l’int
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p058-t164 pages=58 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
@@ -1790,7 +1737,6 @@ Cette dotation est impactée par une mesure nouvelle de 0,6 M€, au profit des 
 Les dépenses prévisionnelles de pensions 2020 sont calculées selon une méthode de calcul basée sur l’évolution des « parties prenantes », c'est-à-dire sur une valorisation des effectifs à droit constant, en tenant compte des taux d’évolution constatés sur les années précédentes.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 59 -->
 
 Cette prévision repose sur une hypothèse de diminution des effectifs des pensionnés de 10 416 en 2019 et 9 891 en 2020, soit une diminution moyenne de 5,04 % par an.
 
@@ -1835,7 +1781,6 @@ La dotation inscrite au projet de budget pour 2020 s’élève à 660,2 M€, so
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La dotation prend également en compte l’extension de l’attribution de la carte du combattant aux forces françaises présentes en Algérie entre 1962 et 1964.
 
@@ -1880,7 +1825,6 @@ Cette action recouvre les droits accessoires ouverts aux titulaires d’une pens
 Les principaux intervenants dans la gestion des droits liés aux pensions militaires d’invalidité sont la caisse nationale militaire de sécurité sociale (CNMSS) et l’office national des anciens combattants et victimes de guerre (ONAC-VG) pour les soins médicaux gratuits et l’appareillage, ainsi que la caisse nationale d’assurance maladie (CNAM) pour le régime de sécurité sociale des pensionnés de guerre.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 61 -->
 
 <!-- tableau id=p061-t152 pages=61 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1928,7 +1872,6 @@ La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces
 Enfin, depuis 2016, la sous-action prend en compte le remboursement des frais de soins en milieu civil des militaires ayant été reconnus victimes d’une affection présumée imputable au service (APIAS).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2003,7 +1946,6 @@ La dotation des soins médicaux gratuits en 2020 (23,8 M€) diminue de 3,6 M€
 Les bénéficiaires potentiels des soins gratuits sont les titulaires d'une pension militaire d'invalidité. Les demandeurs ou « bénéficiaires actifs » (utilisateurs du carnet de soins) sont estimés au tiers des invalides pensionnés (hors ayants cause).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 63 -->
 
 #### 2) Appareillage des mutilés
 
@@ -2045,7 +1987,6 @@ La dotation 2020 de 5,3 M€, en augmentation par rapport à la LFI 2019 (4,7 M�
 La dotation 2020, fixée à 8,6 M€, est en diminution par rapport à celle de 2019 (10,4 M€) en lien avec la tendance baissière observée sur cette activité.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Fonds de concours et attribution de produits
 
@@ -2109,7 +2050,6 @@ La dotation diminue de 0,4 M€ par rapport à la LFI 2019 (2,2 M€.), pour s�
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 65 -->
 
 ### Sous-action n° 02-23
 
@@ -2139,7 +2079,6 @@ La dotation 2020, fixée à 73,8 M€, est en diminution de 3,1 M€ par rapport
 Cette dotation tient compte d'un trop versé prévisionnel constitué en 2019 de 4,8 M€, qui compte tenu des règles de paiement des factures à la CNAMTS, devrait minorer la consommation budgétaire pour l’année 2020. Les mécanismes de facturation impliquent que les dépenses d'exercice soient retraitées pour aboutir aux dépenses exécutées. Dans ce cadre, sur la base des dépenses prévisionnelles d'exercice (78,6 M€), il est possible d'établir un coût unitaire moyen par pensionné de 12 713 € en 2020 pour un effectif prévisionnel moyen de 5 807.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p066-t144 pages=66 -->
 - **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
@@ -2195,7 +2134,6 @@ Les principaux intervenants sont la DRH-MD (rentes mutualistes), la DPMA (subven
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 67 -->
 
 <!-- tableau id=p067-t136 pages=67 -->
 - **Titre** : SYNTHÈSE ACTION 03
@@ -2248,7 +2186,6 @@ Pas de mesure nouvelle.
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La dotation 2020, fixée à 226,1 M€, est en baisse de 8,6 M€ par rapport à la LFI 2019 (234,7 M€).
 
@@ -2300,7 +2237,6 @@ La dotation de 260 000 € versée les années précédentes a été réévalué
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 69 -->
 
 La dotation de 310 000€ est inchangée par rapport à 2019.
 
@@ -2344,7 +2280,6 @@ Cette sous-action retrace le montant de la subvention d’action sociale versée
 La dotation de 26 M€ est quasi-stable par rapport au montant de la LFI 2019 (26,4 M€).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2390,7 +2325,6 @@ La subvention pour charges de service public (SCSP) est réduite de 12,1 M€ p
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 71 -->
 
 La subvention pour charges de service public (SCSP) couvre les charges de rémunérations et de fonctionnement courant de la direction générale, de l’ensemble des services départementaux, des services des collectivités d’outre-mer et du Maghreb, ainsi que celles du pôle d’entretien des sépultures de guerre et des hauts lieux de la mémoire nationale.
 
@@ -2431,7 +2365,6 @@ Concernant les subventions d’investissement, le programme 169 prévoit pour 20
 Cette sous-action retrace les crédits versés à l’Ordre de la Libération, Conseil national des communes «  Compagnon de la Libération » (CNCCL). La co-présidence du conseil d’administration de cet établissement public administratif est assurée par le délégué national et, à tour de rôle, par le maire de l’une des cinq communes titulaires de la Croix de la Libération, dans l’ordre suivant : Nantes, Grenoble, Paris, Vassieux-en-Vercors et Ile-de-Sein.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2476,7 +2409,6 @@ L’ONAC-VG prend en charge l’instruction et le paiement de ces prestations de
 Les aides et mesures en faveur des rapatriés, dont le dispositif « solidarité aux Rapatriés et aux enfants de Harkis », sont pris en charge par la trésorerie de l’ONAC-VG en 2020.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 73 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2524,7 +2456,6 @@ La dotation 2020 de l’action 7 s’établit à 18,62 M€ pour l’allocation
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2564,7 +2495,6 @@ La dotation 2020 de l’action 7 s’établit à 18,62 M€ pour l’allocation
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 75 -->
 
 <!-- tableau id=p075-t139 pages=75 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2584,7 +2514,6 @@ La dotation 2020 de l’action 7 s’établit à 18,62 M€ pour l’allocation
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -2617,7 +2546,6 @@ Concernant l’infrastructure, la mise en œuvre du nouveau projet d’établiss
 La période de mise en œuvre du nouveau projet d’établissement, correspondant à la réalisation de la totalité des travaux immobiliers et d’infrastructure, a été évaluée à 7 ans, avec un début prévisionnel des travaux lourds au premier semestre 2019. Le coût global du projet est estimé à environ 50 M€, dont 11,2 M€ seront financés sur la trésorerie de l’établissement, et par des subventions d’investissement en provenance du programme 169.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2659,7 +2587,6 @@ L’action 3 « solidarité » du programme budgétaire 169 « Reconnaissance et
 L’établissement public est notamment chargé de la délivrance des cartes et titres de combattant et victime de guerre, ainsi que de l’établissement des cartes d’invalidité des pensionnés anciens combattants. Son action sociale s’attache à améliorer la prise en compte et l’accompagnement des combattants des opérations extérieures (OPEX), notamment des blessés et à accorder une attention particulière aux plus démunis de ses ressortissants.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2020 -->
 
 À la suite de la décision du comité interministériel de modernisation de l’action publique (CIMAP) du 17 juillet 2013 réformant la gestion des prestations en faveur du monde combattant, des victimes de guerre, des rapatriés et des harkis, la gestion et le paiement de l’allocation de reconnaissance et des autres mesures pérennes en faveur des harkis a été transféré à l’ONAC-VG. Ce transfert est effectif depuis le 29 décembre 2014. Parallèlement, l’Office a repris les activités de l’Agence nationale pour l’indemnisation des Français d’outre-mer (ANIFOM) et celles de la mission interministérielle aux rapatriés (MIR). En outre, le service central des rapatriés (SCR) du ministère de l’intérieur, qui procède à l’instruction des dossiers et à la gestion financière des dispositifs, est devenu depuis le 1er janvier 2018, un bureau à part entière de l’ONAC-VG. En 2018, aux termes de la réforme engagée en 2014, l’ONAC-VG est donc devenu le pôle unique pour la gestion des prestations en faveur des rapatriés et des harkis. L’ensemble des moyens budgétaires en faveur des harkis et rapatriés sont, quant à eux, retracés depuis le 1er janvier 2014 à l’action 7 du programme 169.
 
@@ -2697,7 +2624,6 @@ Enfin, l’Office contribue à la « mémoire combattante », par la voie de voy
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 79 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2728,7 +2654,6 @@ Cette loi modifie également la composition du conseil d’administration de l�
 L’Ordre de la Libération a pour mission d’assurer les traditions des Compagnons de la Libération, d’en conserver la mémoire, de gérer le musée, d’organiser les cérémonies commémoratives de l’appel du 18 juin et de la mort du Général de Gaulle, de participer à l’aide morale et matérielle apportée aux Compagnons de la Libération ainsi qu’aux médaillés de la Résistance et à leurs familles. L’Ordre de la Libération développe l’esprit de défense à travers l’exemple de l’engagement des Compagnons de la Libération.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p080-t150 pages=80 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2760,7 +2685,6 @@ L’Ordre de la Libération a pour mission d’assurer les traditions des Compag
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 81 -->
-<!-- entete-page: PROGRAMME 158 -->
 
 # Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
@@ -2778,7 +2702,6 @@ L’Ordre de la Libération a pour mission d’assurer les traditions des Compag
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2819,7 +2742,6 @@ S’agissant de l’indemnisation des victimes de spoliations, il est constaté 
 ### INDICATEUR Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de OBJECTIFS ET INDICATEURS DE PERFORMANCE barbarie pendant la seconde guerre mondiale Programme n° 158 83 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2853,7 +2775,6 @@ Calculé entre la date d’émission de la recommandation favorable par la commi
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -2898,7 +2819,6 @@ Par ailleurs, l’année 2019 connaît un contexte du renouvellement de la conve
 Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi que leur report en prévision 2019 puis en cible 2020.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 85 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2925,7 +2845,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2950,7 +2869,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 87 -->
 
 <!-- tableau id=p087-t226 pages=87 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2969,7 +2887,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -2996,7 +2913,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3028,7 +2944,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les seuls emplois figurant au programme 158 sont ceux de la CIVS, instituée par le décret n° 99-778 du 10 septembre 1999. La gestion des agents de la CIVS et la définition de la politique salariale sont intégralement assurées par la direction des services administratifs et financiers du Premier ministre.
 
@@ -3079,7 +2994,6 @@ Un schéma d'emplois de + 0 ETP est prévu en 2020.
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 91 -->
 
 <!-- tableau id=p091-t174 pages=91 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3124,7 +3038,6 @@ Socle Exécution 2019 retraitée 1,22 Prévision Exécution 2019 hors CAS Pensio
 Le rebasage des dépenses au profil atypique correspond à l'indemnisation des jours de CET pour 770 €.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p092-t136 pages=92 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3159,7 +3072,6 @@ Le montant des mesures catégorielles est de 7 000 € pour 2020 et comprend la 
 L'action sociale du programme 158 (hors titre 2) est prise en charge par l'action 10 "Soutien" du programme 129 "Coordination du travail gouvernemental".
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 93 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3195,7 +3107,6 @@ Le montant des engagements non couverts par des paiements au 31 décembre 2018
 Le solde des engagements non couverts sera soldé en 2020.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3223,7 +3134,6 @@ Les emplois de la CIVS sont les seuls à figurer au programme 158. La gestion ad
 Afin de clarifier la procédure de recherche et de restitution des biens culturels (livres, œuvres d'art…) spoliés pendant la Seconde Guerre mondiale, une réorganisation des démarches a été mise en œuvre. Ainsi l'instruction des dossiers a été confiée au ministère de la Culture ; cette mission doit permettre de faciliter la recherche des ayants-droits. Sur la base de cette instruction, la CIVS aura la compétence de recommander au Premier ministre la restitution des biens spoliés.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 95 -->
 
 <!-- tableau id=p095-t152 pages=95 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3287,7 +3197,6 @@ Les crédits de fonctionnement s'élèvent à 446 234 € en AE et CP, répart
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DEPENSES D'INTERVENTION
 
@@ -3304,7 +3213,6 @@ Le coût moyen prévisionnel s’élève à 20 000 € par recommandation, hor
 Toutefois, les recherches et instructions menées par la CIVS depuis l’année 2019 ont permis d'affiner la prévision, tant en montant qu’en calendrier de paiement. Ce qui explique notamment la diminution des crédits demandés à ce titre pour 2020 par rapport à la LFI 2019.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 97 -->
 
 Enfin, dans le but d'identifier les propriétaires d’œuvres spoliées, le décret n°  2018-829 du 1er octobre 2018 a créé une nouvelle mission au sein du ministère de la culture. Le but est de faciliter le travail avec les différents opérateurs de ce ministère qui ont la garde de certains des biens en cause et de responsabiliser pleinement les différents services concernés du ministère  par la recherche des ayants droit. Sur la base de l’instruction menée au sein de cette nouvelle mission pour traiter les spoliations de biens culturels, c’est bien la CIVS qui aura compétence pour recommander au Premier ministre la restitution des biens culturels spoliés, notamment ceux intégrés dans les collections publiques ou récupérés par la France après la Seconde Guerre mondiale et confiés depuis lors à la garde des musées nationaux (MNR). Cette mission devrait aboutir à une augmentation des restitutions d'œuvres.
 
@@ -3330,7 +3238,6 @@ Cette action concerne la mise en œuvre du décret n° 2004-751 du 27 juillet 2
 Pour ces orphelins, l'aide financière prend la forme, au choix du bénéficiaire, d'une indemnité en capital de 27 440,82 € ou d'une rente viagère mensuelle dont le montant est revalorisé chaque année depuis le 1er janvier 2009 en application du décret n° 2009-1003 du 24 août 2009 (l'indemnité était de 585,44 € en 2018, 600,08 € en 2019 et sera de 615,08  € en 2020).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p098-t152 pages=98 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3357,7 +3264,6 @@ Les prévisions pour 2020 sont établies, à dispositif réglementaire constant,
 Les montants demandés sont en légère diminution par rapport aux crédits fixés en loi de finances initiale pour 2019. Le nombre de crédirentiers et de décisions nouvelles diminuent (de nouvelles demandes continuent néanmoins d'être déposées). Toutefois, le montant des rentes est revalorisé de 2,5 % chaque année depuis le 1er janvier 2009 conformément au décret n°2009-1003 du 24 août 2009. Le montant de la rente mensuelle pour l'année 2020 s'élève ainsi à 615,08  €, pour un coût moyen d'arrérage annuel s'élevant à 7 381 € par crédirentier.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 99 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -159,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PLAN DE RELANCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan de relance Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -176,7 +174,6 @@ Au sein de la mission « Plan de relance », la ventilation des moyens au sein
 Cette mission est structurée autour de trois programmes, dont la direction du budget sera responsable sous l’autorité du ministre de l’Économie, des Finances et de la Relance. Ils sont assortis d’un objectif transversal de rapidité de déploiement et d’objectifs propres à la spécialité de chacun.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Plan de relance Mission 9 -->
 
 Le premier programme 362 « Écologie » retrace les crédits qui contribuent à la transition écologique de l’économie pour générer une croissance durable et juste. A ce titre, il porte un grand plan de rénovation énergétique des bâtiments, ciblant tant le bâti public que les logements privés, le logement social ou les locaux de TPE et PME. L’évolution des modes de transport constitue également un enjeu central, qui se traduit par des moyens sans précédent au sein des actions relatives aux infrastructures et mobilités vertes, ainsi qu’aux technologies vertes, avec des mesures d’investissement en infrastructures, de soutien à la transformation des filières ferroviaires, automobile et aéronautique, et à la demande en véhicules propres. Ce programme porte une ambition renouvelée pour limiter l’impact écologique de l’activité humaine, qu’il s’agisse de la mer, de la biodiversité et de l’artificialisation des sols, de la décarbonation de l’industrie, ou de l’accélération de la transition agricole.
 
@@ -187,7 +184,6 @@ Le troisième programme 364 « Cohésion » a pour objectif de garantir l’é
 Si la responsabilité des trois programmes est centralisée sous l’autorité du ministre de l’Économie, des Finances et de la Relance, la mise en œuvre effective des mesures qu’ils portent relèvera in fine des services prescripteurs de la dépense. A ce titre, les différents ministères associés à la définition des dispositifs et à leur pilotage auront un rôle majeur à jouer, tout comme les opérateurs dans la mise en œuvre ; l’échelon territorial sera par ailleurs mobilisé pour la mise en œuvre d'une part importante des mesures, pour répondre au mieux aux besoins identifiés localement. La logique présidant à la définition des circuits de gestion sera ainsi guidée à la fois par la nécessité de rendre compte de l’utilisation des crédits, la territorialisation des mesures du plan et par la volonté de maintenir une certaine flexibilité dans l’allocation des moyens, aux différents niveaux. En ce sens, des délégations de gestion pourront être mises en place, de façon privilégiée, entre les responsables de programme et les acteurs de la dépense, selon des modalités permettant à la fois d’exécuter les crédits de façon fluide, pour un impact rapide, et de rendre compte de l’utilisation des crédits, pour une traçabilité fine. Ceci soit avec les services centraux des ministères, soit avec le niveau régional dans la logique de déconcentration accrue.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan de relance Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -237,7 +233,6 @@ Les crédits de paiements ont été ouverts au regard des prévisions de décais
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Plan de relance Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -263,7 +258,6 @@ Les crédits de paiements ont été ouverts au regard des prévisions de décais
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan de relance Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -300,7 +294,6 @@ Les crédits de paiements ont été ouverts au regard des prévisions de décais
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Plan de relance Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -343,7 +336,6 @@ Les crédits de paiements ont été ouverts au regard des prévisions de décais
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Écologie Programme n° 362 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -362,7 +354,6 @@ La relance de l’investissement dans les infrastructures et mobilités vertes c
 Par ailleurs, pour répondre au besoin du maintien en bon État des écosystèmes terrestres, littoraux, maritimes et aquatiques, de manière à permettre aux territoires de s’adapter aux effets du changement climatique et d’être plus résilients, le programme « Écologie » intervient en faveur de la biodiversité et de la lutte contre l’artificialisation des sols. Cette action a pour objectif de réaliser des opérations de réparation écologique et d’aider les territoires et les filières dans leur transition écologique. Ces projets peuvent comprendre l’adaptation d’infrastructures routières et ferroviaires, des conurbations ou des barrages, des actions de désimperméabilisation et de désartificialisation. Un fonds sera en particulier déployé pour financer des opérations de recyclage des friches urbaines et industrielles. L’objectif de cette action est également d’aider les collectivités locales à construire plus dense en versant une prime aux maires accordant des permis de construire permettant de limiter l'artificialisation et l'étalement urbain. Si l'Outre-mer peut bénéficier de l'ensemble des mesures, une partie des moyens de cette action sera spécifiquement consacrée à l’Outre-mer, au titre du renforcement des infrastructures antisismiques aux Antilles (en priorité les hôpitaux et bâtiments publics), ou encore de la modernisation des réseaux d’eau.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Programme n° 362 Écologie 17 -->
 
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients : l’importance de notre souveraineté alimentaire, qui se traduit notamment par le plan protéines, ou encore les demandes pour des produits locaux, qui se retrouvent dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT), n’ont fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agro-équipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu'à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal.
 
@@ -393,7 +384,6 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 ### INDICATEUR 5.1 Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie Programme n° 362 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -441,7 +431,6 @@ La rénovation thermique des bâtiments publics financée par le plan de relance
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 362 Écologie 19 -->
 
 Précisions méthodologiques
 
@@ -468,7 +457,6 @@ La prévision 2021 et la cible 2023 seront déterminées à l'issue des appels �
 La rénovation énergétique des logements privés est un axe important du plan de relance. Elle permet, d’une part, de rendre le parc immobilier plus efficient énergétiquement et contribue ainsi aux objectifs climatiques nationaux. Elle vise, d’autre part, à lutter contre la précarité énergétique des ménages, notamment les plus modestes, en réduisant la facture d’énergie et en améliorant le confort thermique des logements.  L’action du Gouvernement dans le cadre de la relance met un accent fort sur les rénovations énergétiques ambitieuses, là où elles sont le plus nécessaires. Cela devrait se traduire notamment par l’amélioration de l’étiquette énergétique attribuée aux bâtiments concernés, avec l’objectif d’amplifier les sorties du statut de « passoire thermique » (étiquettes F et G).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie Programme n° 362 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.1 – Nombre de logements sortis du statut de « passoire thermique » grâce à MaPrimeRénov’
 
@@ -512,7 +500,6 @@ La part modale des transports non routiers est un indicateur qui permet de mesur
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 362 Écologie 21 -->
 
 Précisions méthodologiques
 
@@ -553,7 +540,6 @@ Compte tenu des incertitudes liées à la crise de la covid-19, les valeurs indi
 Les données relatives au transport routier de marchandises en 2019 n’étant pas disponibles à la date de la rédaction, celui-ci est estimé à hauteur de 89,5 % du transport de marchandises (hors oléoducs) en 2019 selon la nouvelle méthodologie de calcul du CGDD pour le TRM. Au total, la croissance du transport de marchandises s’accentue en 2019 avec une évolution de + 5,1 % contre + 2,2 % en 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie Programme n° 362 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les trafics du mode ferroviaire baissent légèrement (- 0,7 %), alors que ceux du mode fluvial augmentent fortement (+9,8%).
 
@@ -590,7 +576,6 @@ Précisions méthodologiques
 Les chiffres s'entendent par rapport au nouveau cycle européen de conduite (NEDC). À la suite des modifications introduites dans la loi de finances pour 2020, le dispositif tend à poursuivre l’adaptation de ce mécanisme en vue d’améliorer son efficacité et de l’adapter tant aux évolutions du comportement à l’achat des consommateurs qu’aux évolutions techniques des constructeurs. Il prend également en compte les changements attendus dans la structure des ventes des voitures neuves en raison de l’objectif contraignant réduction importante des émissions de CO2  pesant sur les constructeurs automobiles. Il a également pris en compte le changement de méthodologie de détermination du CO2 (cycle d’essai  « Worldwide harmonized light vehicles test procedure » (WLTP) au lieu de NEDC) en proposant un barème révisé au 1er mars 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 362 Écologie 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -599,7 +584,6 @@ Les adaptations continuelles de la politique d'aide à l'acquisition de véhicul
 Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'effet des mesures exceptionnelles de soutien de la demande en véhicules propres prévues dans le cadre du plan de relance (renforcement de la prime à la conversion et du bonus automobile notamment).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Écologie Programme n° 362 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -640,7 +624,6 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 362 Écologie 25 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -661,7 +644,6 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Écologie Programme n° 362 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p026-t226 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -681,7 +663,6 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -707,7 +688,6 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 A noter que les dépenses relevant du titre 3 (dépenses de fonctionnement) sont au service de dispositifs non récurrents (par exemple, communication au sujet des mesures MaPrimeRénov' ou promotion des métiers de la filière pêche et aquaculture).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -736,7 +716,6 @@ A noter que les dépenses relevant du titre 3 (dépenses de fonctionnement) sont
 Le plan de relance de 100 Md€ inclut en 2020 des ouvertures et redéploiements de crédits sur des missions autres que la mission relance. En ce qui concerne le volet "Écologie" du plan de relance, les restes à payer fin 2020 sur de tels crédits seront entièrement payés sur le programme "Écologie" de la mission "Plan de relance".
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -784,7 +763,6 @@ Le plan de relance consacre 3,7 Md€ au total dont 1,6 Md€ dès 2021 à la 
 - les bâtiments des collectivités (écoles, collèges, équipements sportifs, etc), bénéficieront de dotations de l’État, gérées au niveau local par les préfets.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Rénovation énergétique et réhabilitation lourde des logements sociaux : 500 M€ d’AE et 250 M€ de CP en 2021
 
@@ -821,7 +799,6 @@ Au sein de cette enveloppe, le plan de relance permettra également de renforcer
 Enfin, 10 M€ au total, dont 5 M€ dès 2021, seront consacrés au financement d’actions de communication autour du dispositif afin de mieux faire connaître cette aide.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 31 -->
 
 ### ACTION 6,8 %
 
@@ -877,7 +854,6 @@ Les crédits mis en œuvre en 2021 seront ainsi affectés pour :
 - 175 M€ de CP à l’aide aux maires qui accordent des permis de construire pour des opérations de logements denses ou des projets ambitieux en termes de densité du bâti.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Biodiversité sur les territoires, prévention des risques et renforcement de la résilience (300 M€ en AE, 70 M€ en CP en 2021)
 
@@ -923,7 +899,6 @@ Les crédits mis en œuvre en 2021 seront ainsi affectés pour :
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 33 -->
 
 Le plan de relance de l’économie prévoit une enveloppe totale de 1,2 Md€ pour accompagner les investissements de décarbonation des entreprises industrielles. Sur cette enveloppe, 200 M€ autorisations d’engagements et 10 M€ de crédits de paiement ont été ouverts dès la loi de finances rectificative du 30 juillet 2020. Le reste des engagements (1 Md€) et des crédits de paiements est porté par le programme « Écologie » de la mission Relance.
 
@@ -958,7 +933,6 @@ Alors que la consommation de chaleur issue de sources fossiles représente une p
 Un premier appel à projets sera lancé dès 2020 pour identifier et sélectionner les premiers bénéficiaires. Des crédits à hauteur de 14 M€ en CP sont prévus à ce titre en 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 2,7 %
 
@@ -1000,7 +974,6 @@ Le plan de relance prévoit une enveloppe de 0,3 Md€ pour accompagner la mode
 Des crédits à hauteur de 18 M€ en CP sont prévus à ce titre en 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 35 -->
 
 ### ACTION 6,1 %
 
@@ -1049,7 +1022,6 @@ Le plan de relance prévoit une dépense de 10 M€ de communication en faveur 
 - Enfin, le dernier volet prévoit la mise en place d'une convention ayant pour objet la promotion des métiers et des emplois avec l'Opérateur de compétences pour la coopération agricole, l’agriculture, la pêche, l’industrie agro-alimentaire et les territoires (OCAPIAT) pour un montant annuel de 1,5 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Transferts aux entreprises
 
@@ -1092,7 +1064,6 @@ Biosécurité et bien-être animal en élevage (100 M€ en AE et 20 M€ en C
 Cette mesure apportera un soutien à l’élevage, sous la forme d’un « Pacte biosécurité – bien-être animal » avec les régions visant à accompagner la recherche, l’investissement et la formation pour renforcer la prévention des maladies animales, tout en améliorant les conditions d'élevage au regard du bien-être animal.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 37 -->
 
 Modernisation des abattoirs (130 M€ en AE et 25 M€ en CP en 2021)
 
@@ -1131,7 +1102,6 @@ Investissements forestiers et outils de financement pour les entreprises de la f
 En 2021 et 2022, le volet « forêt » du plan de relance doit permettre le renouvellement et la diversification des forêts publiques et privées afin de renforcer leur résilience et accroître leur rôle de puits de carbone. Cette stratégie prendra la forme d’opérations d’amélioration de parcelles pauvres ou vulnérables et de reconstitution des forêts endommagées par les récentes attaques d’insectes (en Grand-Est et Bourgogne-Franche-Comté). Ces opérations s’accompagneront d’un soutien à l’investissement au bénéfice de la filière forêt-bois, pour accélérer sa modernisation et son adaptation aux changements induits par le dérèglement climatique.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Acquisition de données LiDAR pour les territoires à enjeux par l’IGN (22 M€ en AE et en CP en 2021)
 
@@ -1158,7 +1128,6 @@ Alimentation locale et solidaire (30 M€ en AE et en CP en 2021)
 En complément du soutien aux associations de lutte contre la pauvreté porté par le ministère des solidarités et de la santé, cette mesure vise à développer l’accès des ménages les plus modestes à des produits locaux et de qualité à travers des appels à projet organisés au niveau départemental au bénéfice des acteurs de l’alimentation locale solidaire.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 39 -->
 
 ### ACTION 1,4 %
 
@@ -1201,7 +1170,6 @@ L’accélération des investissements en faveur de la transition écologique de
 L’action comptera enfin 25 M€ destinés au renouvellement de la flotte de contrôle ou de balisage de l’État, afin d’améliorer ses performances environnementales.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 19,6 %
 
@@ -1245,7 +1213,6 @@ La répartition des crédits de cette action est à ce stade indicative : elle 
 4,75 Md€ sont dédiés au le secteur ferroviaire, dont 4,1 Md€ de recapitalisation de SNCF au bénéfice de SNCF Réseau, et 0,65 Md€ de crédits de la mission Relance. Cette dernière enveloppe pourrait permettre d’améliorer la qualité du réseau ferroviaire et les prestations offertes à plusieurs niveaux : en soutenant la régénération des petites lignes (en cofinancement notamment avec les régions dans le cadre des contrats de plan État-région), et en redéveloppant l’offre des trains de nuit. Elle servira également à développer des infrastructures multimodales de fret ferroviaire afin de renforcer sa compétitivité, là encore en cofinancement avec les régions valorisables sur 2021-2022 dans un cadre de CPER.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 41 -->
 
 ### Les mobilités du quotidien : développer le plan vélo et les projets de transports en commun (900 M€ en AE, 91 M€ de CP en 2021)
 
@@ -1274,7 +1241,6 @@ Afin de permettre un verdissement du parc automobile de l’État, 180M€ seron
 Ces flottes de véhicules automobiles représentent plus que la totalité des parcs des autres ministères et leurs établissements publics. Aussi, la mesure sera centrée sur les flottes de la police, de la gendarmerie, des douanes mais également de la pénitentiaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Résilience des réseaux électriques (50 M€ en AE, 20 M€ en CP en 2021)
 
@@ -1314,7 +1280,6 @@ La répartition des crédits de cette action est à ce stade indicative : elle 
 Alors que la consommation d’énergie représente près de 70% des émissions françaises de gaz à effet de serre, les leviers de décarbonation de secteurs entiers de l’économie offerts par l’hydrogène vert, ainsi que les nouvelles solutions de stockage qu’il apporte pour la montée en puissance des énergies renouvelables, en font en effet un vecteur énergétique indispensable pour l’atteinte de la neutralité carbone d’ici 2050. Dans le prolongement des premiers déploiements  accompagnés par l’État depuis 2018 dans le cadre du Programme d’investissement d’avenir (PIA), la stratégie nationale pour le développement de l’hydrogène décarboné en France, présentée le 8 septembre 2020, vise une accélération massive des investissements dans le secteur en engageant 7 milliards d’euros d’ici 2030.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 43 -->
 
 Dans le cadre de cette stratégie, le plan de relance prévoit une enveloppe totale de 2,0 Md€ sur 2021-2022 pour le développement d’une filière d’hydrogène renouvelable et bas carbone en France, autour de trois actions pour lesquelles des crédits à hauteur de 205 M€ en CP sont prévus en 2021 :
 
@@ -1341,7 +1306,6 @@ Dans le cadre de cette stratégie, le plan de relance prévoit une enveloppe tot
 - Le quatrième axe de cette action est l’aide à la R&D sur des solutions innovantes de gestion des déchets radioactifs. Il s’agit d’améliorer les solutions de gestion des déchets radioactifs et de faire émerger des solutions alternatives ou innovantes. En effet, la gestion des déchets radioactifs fait l’objet d’une attention particulière de la part du grand public et des associations de protection de l’environnement, en particulier sur les sujets suivants : mise en œuvre de Cigéo, alternatives à Cigéo, déchets issus des démantèlements et valorisation des matières « controversées ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Écologie Programme n° 362 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Plans de soutien aéronautique et automobile (1 532 M€ en AE, 556 M€ en CP en 2021)
 
@@ -1385,7 +1349,6 @@ Cette action s’inscrit dans le cadre de l’Accord de méthode signé entre l�
 L’enveloppe correspondante sera dédiée aux régions notamment pour les aider à engager un plan massif de rénovation énergétique des bâtiments publics et à accélérer le développement des mobilités douces et des transports publics.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 45 -->
 
 <!-- tableau id=p045-t150 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1408,7 +1371,6 @@ L’enveloppe correspondante sera dédiée aux régions notamment pour les aider
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Compétitivité Programme n° 363 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1429,7 +1391,6 @@ Par ailleurs, un plan de soutien à l’export est déployé : un accompagnemen
 La mise à niveau numérique de l’État, des territoires et des entreprises, ainsi que la modernisation des administrations régaliennes, constituent un enjeu central de modernisation au service de l’objectif de compétitivité porté par le programme. Un grand plan d’action pour moderniser les infrastructures numériques de l’État, des territoires et des entreprises sera ainsi financé, notamment par le biais d’appels à projets, avec deux objectifs distincts  : monter en gamme pour les TPE, PME et ETI, avec un accompagnement vers les technologies de l’industrie du futur ou encore les solutions d’intelligence artificielle ; améliorer le service public pour l’État et les collectivités, à la fois par la qualité de vie au travail, par l’efficacité de l’action publique et par l’amélioration de la relation entre les usagers et ces services, par le biais d’un effort sans précédent en faveur des infrastructures et des équipements sur tous les territoires pour le confort des agents et des usagers.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Programme n° 363 Compétitivité 49 -->
 
 Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et d’investissement à la hauteur de l’impact de la crise et de l’enjeu que représente le secteur pour l’économie et l’attractivité de la France. Les aides au secteur culturel comprennent des mesures de soutien aux opérateurs culturels, au secteur du cinéma, de la presse et du livre, de la musique et du patrimoine, notamment sur le chantier de restauration de Villers-Cotterêts et en faveur des cathédrales.
 
@@ -1460,7 +1421,6 @@ Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et 
 ### INDICATEUR 5.1 Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Compétitivité Programme n° 363 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1496,7 +1456,6 @@ Cet objectif permet de mesurer l'efficacité des dispositifs de soutien aux entr
 Ces interventions ont vocation à combler les défaillances du marché qui peuvent exister dans certains cas, notamment pour le financement des TPE, PME ou ETI, sans pour autant se substituer à l’intervention des acteurs privés. Les indicateurs de performance doivent permettre d’apprécier si les soutiens financiers apportés par Bpifrance sont ciblés sur les entreprises dont la croissance est limitée par leur capacité de financement et de mesurer l’effet des garanties sur le volume d’investissement déployé par les fonds dans les entreprises. Ils illustrent la capacité de Bpifrance à être un facteur de croissance pour les entreprises financées et un facteur d’accélération de déploiement des capitaux dans l’économie pour les fonds soutenus.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 363 Compétitivité 51 -->
 
 ### INDICATEUR 2.1 – Écart de taux de pérennité à 3 ans des entreprises aidées
 
@@ -1549,7 +1508,6 @@ Périmètre : Ensemble des véhicules d’investissement ayant contracté avec B
 Modalités de calcul : Agrégation des volumes de capitaux déployés par les véhicules d’investissement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Compétitivité Programme n° 363 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1587,7 +1545,6 @@ Périmètre : Nombre d'emplois créés ou maintenus par les entreprises bénéfi
 Modalités de calcul : Sondage auprès des entreprises bénéficiaires par BPI Financement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 363 Compétitivité 53 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1626,7 +1583,6 @@ Modalités de calcul : Nombre de missions VIE engagées dans les PME et les ETI.
 La mesure « Chèques VIE » entrant en vigueur au 1er janvier 2021. Le nombre de missions VIE engagées dans les PME et ETI prévu en 2021 correspond au nombre total de chèques VIE prévus dans le cadre du Plan de relance pour 2021 (3 000), minoré du nombre de contrats prévus à destination des grands groupes et permettant uniquement l’embauche de jeunes issus des quartiers prioritaires de la ville (QPV) ainsi que des jeunes issus de formations courtes (300). Aucune cible n'est prévue en 2023, la mesure étant uniquement mise en œuvre en 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Compétitivité Programme n° 363 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 4.2 – Taux d’impact en termes de courant d’affaire du chèque export
 
@@ -1679,7 +1635,6 @@ Modalités de calcul : les résultats sont issus de l’enquête TIC Entreprises
 - Indicateur 4b Commerce en ligne : La performance de la France sur le commerce en ligne (4b) est calculée uniquement sur le segment des PME (10 à 249 personnes occupées). Le résultat de l’indicateur est obtenu en faisant la moyenne des sous-critères : 4b1 - PME vendant en ligne (33 %), 4b2 - Chiffre d'affaires du commerce électronique des PME (33 %), 4b3 - Vente en ligne des PME dans les autres États membres (33 %).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 363 Compétitivité 55 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1688,7 +1643,6 @@ Il est proposé une position de 10 sur 28 en 2021 et une cible de 9 sur 28 en 20
 La France a opéré une remontée significative ces dernières années, et l’enjeu de l’initiative FranceNum, qui vise l’ensemble des TPE et PME et non les seules PME visées par l’enquête DESI, est de non seulement permettre à l’écosystème français de conserver sa place, mais également de continuer à progresser sur une base régulière. L’ambition est d’entrer dans le top 10 européen dès 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Compétitivité Programme n° 363 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1723,7 +1677,6 @@ La France a opéré une remontée significative ces dernières années, et l’e
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 363 Compétitivité 57 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1744,7 +1697,6 @@ La France a opéré une remontée significative ces dernières années, et l’e
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Compétitivité Programme n° 363 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p058-t226 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1768,7 +1720,6 @@ La France a opéré une remontée significative ces dernières années, et l’e
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1791,7 +1742,6 @@ La France a opéré une remontée significative ces dernières années, et l’e
 A noter que les dépenses relevant du titre 3 (dépenses de fonctionnement) sont au service de dispositifs non récurrents (par exemple plan filière musique, soutien aux opérateurs patrimoniaux, dotation aux fonds régionaux d'investissement, nouveau poste de travail de l'agent public...).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1829,7 +1779,6 @@ A noter que les dépenses relevant du titre 3 (dépenses de fonctionnement) sont
 Le plan de relance de 100 Md€ inclut en 2020 des ouvertures et redéploiements de crédits sur des missions autres que la mission "Plan de relance". En ce qui concerne le volet "Compétitivité" du plan de relance, les restes à payer fin 2020 sur de tels crédits seront, partiellement, payés sur le programme "Compétitivité" de la mission "Plan de relance", et donnent ainsi lieu à des CP à la fois sur leurs missions d'origine et sur le programme "Compétitivité" de la mission "Plan de relance".
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1869,7 +1818,6 @@ Tous les fonds labellisés « relance » ne feront pas l’objet d’un soutien 
 Cette dépense est exécutée en titre 6.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Abondement des fonds régionaux d’investissement : 250 M€ en AE et en CP
 
@@ -1907,7 +1855,6 @@ Cette dépense est exécutée en titre 3.
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 63 -->
 
 Le Plan de relance comprend un axe relatif à la souveraineté technologique et industrielle, qui se matérialise notamment par un soutien à l’innovation ainsi qu’à la relocalisation, afin d’assurer l’indépendance et la résilience de l’économie française. La LFR 3 en juillet 2020 a déjà donné lieu à l’ouverture de crédits à hauteur de 248  M€ d’AE et 30 M€ de CP en faveur de la relocalisation (sectorielle et dans les territoires).
 
@@ -1942,7 +1889,6 @@ Par ailleurs, en 2021, le Plan de relance financera également 150 M€ en AE e
 - Le Centre national d'études spatiales (CNES) recevra 38 M€ de SCSP (titre 3) et 90 M€ de dotation en fonds propres (titre 7). Dans le domaine aérospatial, seront notamment portés par le CNES les projets TELEMAK (démonstrateur technologique pour satellites de télécommunication), CERES (capacité d'écoute et de renseignement électromagnétique spatiale), CASTOR (capacité stratégique spatiale télécom mobile résilient), YODA (yeux en orbite pour un démonstrateur agile), OTOS (observation de la terre en optique super-résolue).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Préservation de l'emploi de R&D : 300 M€ en AE et 128 M€ en CP
 
@@ -1981,7 +1927,6 @@ La dépense est exécutée en titre 6.
 De la même manière que pour les subventions aux projets de sécurisation des approvisionnements critiques dans des secteurs stratégiques, l’enveloppe dédiée au soutien à des projets industriels territoriaux et ouverte en 2020 verra son montant accru en 2021.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 65 -->
 
 Ainsi, après l’ouverture de 149 M€ d’AE et 20 M€ de CP dans le cadre de la LFR 3 de juillet 2020, il sera ouvert 251 M€ d’AE et 205 M€ de CP supplémentaires en 2021 afin de financer des projets industriels dans les territoires, susceptibles d’induire un fort effet d’entraînement sur l’économie au niveau local, ainsi que sur le tissu industriel dans les territoires. Cette dépense sera principalement focalisée sur les 148 Territoires d’industrie, afin de contribuer à la relance de l’investissement dans des territoires ciblés.
 
@@ -2030,7 +1975,6 @@ L’action n° 03 « Plan de soutien à l’export » comporte le financement 
 Une subvention de 60,3 M€ en 2021 en AE et en CP en titre 6 à destination de Business France est inscrite au Plan de relance au titre de son volet export. Ces crédits s’ajoutent aux 6,5 M€ en AE et en CP ouverts en loi de finances rectificative 2020.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Au total, ces 66,8 M€ sont destinés à financer :
 
@@ -2073,7 +2017,6 @@ Cet effort de 30 M€ supplémentaires permettra à un plus grand nombre d’en
 Cette dépense est effectuée en titre 6 (transfert aux entreprises).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 67 -->
 
 ### ACTION 30,5 %
 
@@ -2128,7 +2071,6 @@ Elles viennent compléter les ouvertures déjà réalisées dans le cadre de la 
 L'enveloppe totale dédiée à cette mesure atteindra 385 M€ sur la durée du Plan de relance.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Transformation numérique de l’État et des territoires : 1 499,6 M€ en AE et 925,9 M€ en CP
 
@@ -2163,7 +2105,6 @@ Le MENJS sera particulièrement vigilant sur la cybersécurité dans la mesure o
 Ces dépenses sont effectuées en titre 3 - dépenses de fonctionnement.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 69 -->
 
 \3. Soutenir la transformation numérique des fédérations sportives : 8 M€ en AE et 4 M€ en  CP
 
@@ -2200,7 +2141,6 @@ Le renforcement des capacités d’enseignement à distance ainsi que de l’off
 Les offres de services numériques aux étudiants rendront possible la réalisation à distance et de façon dématérialisée de l’ensemble des démarches administratives.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### Ministère de l’Intérieur : 494,1 M€ en AE et 482 M€ en CP
 
@@ -2235,7 +2175,6 @@ Fournir une identité numérique de niveau élevé permettant aux usagers de bé
 Ces financements sont destinés au développement de nouvelles fonctionnalités des applications électorales existantes (ex : SI élections, répertoire national des élus, répertoire électoral unique, e-procuration, e-propagande, etc.). Ces dépenses sont effectuées en titre 5 - dépenses d’investissement.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 71 -->
 
 \7. Refonte SIV : 12,5 M€ en AE et en CP
 
@@ -2288,7 +2227,6 @@ Ces dépenses sont effectuées en titre 3 - dépenses de fonctionnement.
 Dans le cadre de la fusion des programmes budgétaires 307 « Administration territoriale » et 333 « Moyens mutualisés des administrations déconcentrées », la direction du numérique du ministère de l’intérieur (DNUM) a été sollicitée pour proposer un projet de construction du socle informatique de l’administration territoriale de l’État (ATE) accompagnée d’une nouvelle organisation pour animer le réseau des SIDSIC. Ce projet s’inscrit également dans l’action « environnement de travail numérique de l’agent » (ETNA) de la démarche TECH.GOUV lancée par la direction interministérielle du numérique (DINUM).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le projet a pour objectif de simplifier et améliorer le quotidien numérique des agents et services SIC en alignant les socles informatiques des directions départementales interministérielles (DDI) avec celui des préfectures.
 
@@ -2323,7 +2261,6 @@ Le Réseau Interministériel de l’État (RIE) raccorde l’ensemble des servic
 L’objectif de cette mesure vise à tirer les enseignements des enjeux de la crise sur le travail à distance, les moyens de communication des services et la sécurité numérique. Il s’agit d’accélérer la modernisation de l’environnement numérique de travail des agents du ministère. Ces dépenses sont effectuées en titre 5 - dépenses d’investissement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 73 -->
 
 \19. Développement du télétravail et création d'un environnement numérique commun : 12,1  M€ en AE et en CP
 
@@ -2358,7 +2295,6 @@ Cette enveloppe comprend les projets suivants :
 - Investissements immobiliers (101,2 M€ en AE et 101,5 M€ en CP) : Il s’agit de la rénovation de l’immobilier des secrétariats généraux pour l’administration du ministère de l’intérieur, le déploiement des « Espaces France services » des sous-préfectures dans le but de réaliser de la médiation envers les populations fragiles et les divers projets d’investissements immobiliers prévus par la police et la gendarmerie nationales. Ces dépenses sont effectuées en titre 5 - dépenses d’investissement.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 \23. Hébergement et aide au retour des demandeurs déboutés du droit d’asile : 37 M€ en AE et 18,5 M€ en CP
 
@@ -2391,7 +2327,6 @@ Ces dépenses sont effectuées en titre 3 - dépenses de fonctionnement à haute
 Il s’agit de moderniser le poste de travail des agents de l’État qui répond insuffisamment aux enjeux de mobilité, d’efficience, de personnalisation, de collaboration et de satisfaction des attentes des agents. L’objectif est de recherche un meilleur compromis entre performance et sécurité, et d’accompagner les équipes à l’adaptation de leur fonctionnement autour d’outils numériques, afin de renforcer l’efficacité des agents, d’améliorer leur qualité de vie au travail et d’accroître l’attractivité de la fonction publique. Ces dépenses sont effectuées en titre 3 - dépenses de fonctionnement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 75 -->
 
 \2. Soutien à l’innovation et à la transformation numériques de l’État et des territoires  : 291 M€ en AE et 94,9 M€ en CP
 
@@ -2440,7 +2375,6 @@ En 2021, il est prévu dans le Plan de relance une enveloppe de 614 M€ en AE 
 - Le soutien aux investissements réalisés par les propriétaires de monuments historiques n’appartenant pas l’État (40 M€ d’AE et 10 M€ de CP) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Un réinvestissement dans les monuments nationaux relevant du CMN (40 M€ en AE et 20 M€ en CP) ;
 
@@ -2483,7 +2417,6 @@ En 2021, il est prévu dans le Plan de relance une enveloppe de 113 M€ en AE 
 - La rénovation du réseau des écoles de l’enseignement supérieur culturel (réseau des écoles d’architecture et de création) et la modernisation de leur outil pédagogique et de leurs infrastructures informatiques (70 M€ en AE et 50 M€ en CP).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 77 -->
 
 Ces crédits s’ajoutent aux 37,14 M€ en AE et en CP déployés pour soutenir les acteurs de la création, aux 949  M€ en AE et en CP pour l’année blanche des intermittents et aux 2,871 Mds€ déployés via des mesures transversales de soutien ouverts par la LFR 3 de juillet 2020.
 
@@ -2522,7 +2455,6 @@ En 2021, il est prévu dans le Plan de relance une enveloppe de 428 M€ en AE 
 70 M€ en AE et 65 M€ en CP sont prévus en 2021 pour aider le secteur de l’audiovisuel public. Les médias publics jouent un rôle crucial dans l’équilibre de l’écosystème culturel en général (et audiovisuel en particulier) caractérisé par de fortes interdépendances entre les acteurs qui le composent. Ainsi, il est primordial de soutenir l’audiovisuel public fortement affecté par la crise et leur rôle de soutien à la création doit être réaffirmé dans le cadre de la relance.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compétitivité Programme n° 363 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Une stratégie d’avenir pour l’ensemble des industries culturelles et créatives (ICC) : 19 M€ en AE et 17,5 M€ en CP
 
@@ -2564,7 +2496,6 @@ L’acquisition de 10 hélicoptères H-160 par la gendarmerie nationale et de 2 
 La flotte des hélicoptères de la direction générale de la sécurité civile et de la gestion des crises  (DGSCGC) a été, en l’espace de quelques années, réduite de 38 à 34 appareils à la suite de 4 accidents, dont le dernier est survenu en décembre 2019. Ce déficit capacitaire entraîne d’une part la fermeture de bases estivales, alors que, d’une part, la DGSCGC est régulièrement sollicitée pour un renforcement du maillage territorial et que, d’autre part, le vieillissement prématuré des appareils très sollicités (650 heures de vol en moyenne) a pour corollaire une maintenance plus coûteuse.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 363 Compétitivité 79 -->
 
 Par ailleurs, une réflexion plus globale sur le format du parc d’hélicoptères de la gendarmerie nationale a été engagée. Elle converge avec les évolutions industrielles et technologiques qui ont permis la mise au point d’un nouvel hélicoptère H-160, à la capacité d’emport accrue et permettant des avancées en matière de disponibilité et d’employabilité, par rapport à la flotte d’AS350-B Écureuil, dont le renouvellement devait être engagé. Ces perspectives permettent d’envisager à moyen terme une réduction du parc, actuellement de 56 appareils, de l’ordre de 15 %. Elles participent par ailleurs d’une mutualisation accrue des usages, comme de l’entretien de ces appareils, tout en garantissant une meilleure capacité de projection et d’emploi en matière de contre-terrorisme.
 
@@ -2591,7 +2522,6 @@ En 2021, 9 M€ de CP seront dépensés pour un avion léger de surveillance et
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cohésion Programme n° 364 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2624,7 +2554,6 @@ Au-delà de la cohésion sociale, un objectif de cohésion territoriale est pour
 - la modernisation du réseau routier national et le renforcement des ponts.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Programme n° 364 Cohésion 83 -->
 
 Enfin, des efforts sont également consentis en faveur de la recherche et de la coopération sanitaire : des crédits additionnels à la trajectoire de la loi de programmation pour la recherche sont prévus dans le cadre du plan de relance au sein de ce programme pour accélérer la montée en charge des interventions de l’Agence nationale de la recherche  ; des actions de soutien à des projets dans le secteur de la sécurité sanitaire et pour l’accès à un vaccin seront mises en place dans les pays en développement.
 
@@ -2647,7 +2576,6 @@ Enfin, des efforts sont également consentis en faveur de la recherche et de la 
 ### INDICATEUR 3.1 Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cohésion Programme n° 364 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2693,7 +2621,6 @@ Précisions méthodologiques
 Sources des données :  Il s'agit du nombre d'entreprises ayant formulé une demande d'indemnisation auprès de l'agence de service des paiements (ASP). La donnée est produite par le système d'information de l'ASP. Elle fait ensuite l'objet d'un retraitement par le ministère du travail.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 364 Cohésion 85 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2742,7 +2669,6 @@ Les prévisions ne peuvent être définies à ce stade mais l’indicateur perme
 Le dispositif est prévu pour 2021 ; aucune cible n'est donc définie pour 2023.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cohésion Programme n° 364 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -2797,7 +2723,6 @@ Numérateur :nombre de sortants de contrats de professionnalisation en emploi n
 Dénominateur :nombre de sortants du dispositif (en y incluant ruptures et échecs à l’obtention de la qualification).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 364 Cohésion 87 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2812,7 +2737,6 @@ Le plan de relance contient une mesure sur l’apprentissage pour limiter les ef
 Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat d’apprentissage reste à un taux élevé de 75 %. Les effets de la crise sanitaire et économique que traverse le pays comportent une forte part d’incertitude quant à l’insertion après un contrat d’apprentissage, pour autant une prévision 2021 à l’identique peut s’envisager. En effet, la formation en alternance a démontré ces dernières années qu’elle permettait une insertion plus rapide et efficace que les voies de formation plus classique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cohésion Programme n° 364 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2851,7 +2775,6 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 364 Cohésion 89 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2872,7 +2795,6 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cohésion Programme n° 364 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p090-t226 pages=90 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2898,7 +2820,6 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 91 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2923,7 +2844,6 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 A noter que les dépenses relevant du titre 3 (dépenses de fonctionnement) sont au service de dispositifs non récurrents (par exemple, mesure pour le service civique, soutien de Pôle Emploi, création de places pour les métiers d'avenir...).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2961,7 +2881,6 @@ Totaux 11 367 263 678 1 995 628 914 683 720 489 147 674 669
 Le plan de relance de 100 Md€ inclut en 2020 des ouvertures et redéploiements de crédits sur des missions autres que la mission "Plan de relance". En ce qui concerne le volet "Cohésion" du plan de relance, les restes à payer fin 2020 sur de tels crédits seront, partiellement, payés sur le programme "Cohésion" de la mission "Plan de relance", et donnent ainsi lieu à des CP à la fois sur leurs missions d'origine et sur le programme "Cohésion" de la mission "Plan de relance".
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 93 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3002,7 +2921,6 @@ L’activité partielle s’adapte à la relance pour donner une meilleure visib
 - L’activité partielle de droit commun, pour faire face aux besoins ponctuels tels qu’ils se présentent en période de crise comme de bonne santé économique. Ce dispositif a pour objectif de préserver les emplois, notamment ceux proches du Smic, pour les entreprises subissant une baisse d’activité ponctuelle (3 mois de recours renouvelable une fois). L’indemnité versée aux salariés s’élève à 60%. La prise en charge publique de celle-ci est de 36% de la rémunération brute antérieure, jusqu’à 4,5 SMIC.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Au titre du plan de relance, un montant de 4,4 Md€ en autorisations d’engagement et en crédits de paiement est prévu au PLF 2021 pour le financement de l’activité partielle en 2021.
 
@@ -3044,7 +2962,6 @@ Les crédits dédiés à l’axe « jeunes » contribuent au financement du pl
 - Des emplois francs « plus » pour les jeunes résidant en quartier politique de la ville, portant la prime à 7000 € la première année, puis 5000 € les années suivantes, dans la limite totale de trois ans, pour un recrutement en contrat à durée indéterminée ; et à 5500 € la première année, puis 2500 € l’année suivante, dans la limite totale de deux ans, pour un recrutement en contrat à durée déterminée d’au moins six mois;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 95 -->
 
 - L’aide exceptionnelle de 5000€ pour recruter un alternant de moins de 18 ans (en contrat d’apprentissage ou de professionnalisation) ou de 8000€ pour recruter un alternant de plus de 18 ans ;
 
@@ -3085,7 +3002,6 @@ Les crédits dédiés à l’axe « jeunes » contribuent au financement du pl
 Ces financements pour 2021 s’ajoutent aux crédits d’ores et déjà ouverts en 2020 pour financer le plan jeunes (notamment au titre des aides exceptionnelles à l’alternance et à l’embauche), mais également aux crédits proposés en PLF 2021 sur les missions « Travail et emploi », « Recherche et enseignement supérieur » et « Enseignement scolaire », qui permettront également de financer les dispositifs en faveur de la formation et de l’emploi des jeunes.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p096-t150 pages=96 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3124,7 +3040,6 @@ Pour 2021, une inscription de 57 M€ en autorisations d’engagement est port�
 En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 97 -->
 
 ### Aide aux employeurs de contrats de professionnalisation
 
@@ -3165,7 +3080,6 @@ Le VTE vert sera une occasion pour les TPE et PME:
 - de participer au rebond économique de la France.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ces crédits complémentaires permettront le recrutement de 500 jeunes dans des TPE et PME sur des métiers de transformation écologique des modèles économiques. Une prime de 8 000 euros sera versée à l’entreprise qui accueille un jeune en Volontariat Territorial en Entreprise (VTE) « Vert ». Le ministère du Travail, de l’Emploi et de l’Insertion et l’ADEME verseront chacun la moitié du montant de l’aide. Dans le cadre du Plan de relance, un montant de 2M€ en autorisation d’engagement et en crédit de paiement est prévu au PLF 2021 pour le financement des VTE « Vert ».
 
@@ -3196,7 +3110,6 @@ Le monde sportif et de la jeunesse sont désormais reconnus comme des acteurs pe
 Pour 2021, les crédits inscrits au titre du dispositif sont de 6 M€ en autorisations d'engagement et en crédits de paiement.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 99 -->
 
 ### AXE « PRIME À L'EMBAUCHE »
 
@@ -3231,7 +3144,6 @@ Les parcours emploi compétences (PEC) constituent depuis 2018 la nouvelle formu
 Dans le cadre du Plan #1 Jeune1Solution, 60 000 PEC destinés aux jeunes doivent être réalisés en 2021 en supplément des 20 000 PEC habituellement prescrits à des jeunes. Il s’agit donc au total de 80 000 contrats dans le secteur non marchand destinés au public jeune en 2021.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits prévus pour le financement des entrées en contrats aidés en 2021 s’élèvent à 416 M€ en autorisations d’engagement et 239,6 M€ en crédits de paiement. Ils financent les 60 000 entrées complémentaires en contrats aidés en 2021 à destination des jeunes.
 
@@ -3274,7 +3186,6 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 Le projet CAP’JEUNES apporte un accompagnement et un soutien financier aux jeunes créateurs les plus en difficulté. Le dispositif, opéré par France Active, a tout d’abord fait l’objet d’une expérimentation dès 2011 sur 4 territoires dans le cadre du fonds d’expérimentation pour la jeunesse (FEJ) et a conduit à un déploiement dans les territoires. Depuis 2014, le dispositif bénéficie de l’appui de la délégation générale à l’emploi et à la formation (DGEFP) et des financements du fonds social européen (FSE). Le dispositif Cap’Jeunes repose sur deux volets : (i) Le versement d’une prime de 2 000 € afin de faire levier sur les autres financements nécessaires au développement du projet ; et (ii) un accompagnement renforcé et adapté aux besoins de chaque jeune entrepreneur en particulier sur la structuration de plan de financement, la validation du modèle économique et la viabilité du projet.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 101 -->
 
 <!-- tableau id=p101-t145 pages=101 -->
 - **Titre** : Dans le cadre du plan de relance, une prime renforcée de 10 000€ sera octroyée à 2500 jeunes en difficulté souhaitant créer leur entreprise.
@@ -3311,7 +3222,6 @@ L’allocation PACEA est prévue à l’article L. 5131-5 du code du travail. El
 Dans le cadre du plan #1jeune1solution, il est prévu d’accompagner 80 000 jeunes supplémentaires en PACEA en 2021. Les jeunes les plus vulnérables étant particulièrement touchés par la crise, il est également prévu qu’un plus grand pourcentage de jeunes touche au moins une fois dans l’année le montant mensuel maximal (soit le montant du RSA sans le forfait logement : 497€).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits prévus au PLF 2021 à ce titre sont de 22 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits supplémentaires portent le total de crédits de l’allocation PACEA à 104  M€ en AE et en CP, dont 82M€ en AE et en CP sur le programme 102 de la mission « Travail et emploi ».
 
@@ -3342,7 +3252,6 @@ Les crédits prévus pour l’allocation garantie jeune en PLF 2021 au titre du 
 L’association pour l’emploi des cadres (APEC), association paritaire, accompagne et conseille les cadres tout au long de leur parcours professionnel ainsi que les jeunes diplômés issus de l’enseignement supérieur. Pour ces derniers, l’objectif de l’APEC est de réduire la période de recherche d’emploi et favoriser leur accès à un premier emploi. Les missions de service public de l’APEC sont financées par une contribution due pour chaque salarié inscrit au régime de retraite et de prévoyance des cadres
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 103 -->
 
 Afin d’accompagner au mieux les jeunes diplômés arrivant sur le marché du travail dans le contexte actuel de crise, il est prévu, en sus de la cotisation perçue annuellement par l’APEC, une dotation ad hoc de 3M€ en 2021. Celle-ci permettra à l’APEC d’accompagner 30 000 jeunes diplômés.
 
@@ -3377,7 +3286,6 @@ La mise en œuvre sera assurée par les rectorats d’académie via le lancement
 Dans le cadre du Ségur de la Santé, la présente mesure vise à augmenter sur les deux prochaines années le nombre de formations menant aux diplômes d’infirmiers, d’aides-soignants et d’auxiliaires de vie.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 À ce titre, des parcours supplémentaires visant les métiers du soin et de la santé seront financés dans le cadre du plan de relance afin de former des jeunes éloignés de l’emploi vers ce secteur en tension : + 6 000 places en formation d’infirmiers sur 3 ans (de 2020 à 2022), + 6 600 places dans les formations d’aides-soignants (sur 2021 & 2022) et +3 400 places dans les formations d’auxiliaires de vie (sur 2021 & 2022)
 
@@ -3420,7 +3328,6 @@ Cette action vise à financer 15 000 formations certifiantes sur 2020-2021 via
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 105 -->
 
 ### Revalorisation de la rémunération des jeunes stagiaires de la formation professionnelle
 
@@ -3459,7 +3366,6 @@ La mesure vise à atteindre 200 000 élèves bénéficiaires (90 000 actuellem
 Le coût total 2021-2022 est de 10 M€ (5 M€ en 2021 et 5 M€ en 2022), dont 8 M€ sur le périmètre du ministère de l’éducation nationale, de la jeunesse et des sports et 2 M€ sur le périmètre du ministère de l’enseignement supérieur, de la recherche et de l’innovation.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Poursuite d’études pour les néo-bacheliers
 
@@ -3498,7 +3404,6 @@ Cette mesure bénéficie d’un financement de 180 M€ pour les trois années 
 Le financement de 60 M€ porte sur la totalité de l’année universitaire 2020-2021 (pour les places créées à la rentrée 2020) et les quatre premiers mois (septembre-décembre) de l’année universitaire 2021-22 (pour les places créées à la rentrée 2021).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 107 -->
 
 Les créations de places visent à répondre aux besoins en matière de santé publique et d’insertion professionnelle d’une part (via des créations de places ciblées dans les instituts de soins infirmiers ainsi que dans les formations courtes) ainsi qu’à augmenter les capacités d’accueil au regard de l’afflux de nouveaux bacheliers lié au taux de réussite exceptionnel du baccalauréat en 2020.
 
@@ -3541,7 +3446,6 @@ L’aide est attribuée aux structures des secteurs marchands et non marchands, 
 L’aide présentée est cumulable avec l’offre de services et d’aides financières de l’AGEFIPH visant à sécuriser les parcours professionnels des personnes handicapées et à compenser le handicap dans l’emploi.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour 2021, le coût de ce dispositif est de 85 M€ en AE et 78 M€ en CP. Ces dépenses constituent un transfert aux entreprises.
 
@@ -3569,7 +3473,6 @@ Les crédits dédiés à ce dispositif, portés à 7 M€ en 2019 (+ 2 M€) o
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 109 -->
 
 Les crédits dédiés à l’action « Formation professionnelle » financeront deux axes :
 
@@ -3609,7 +3512,6 @@ Dans le cadre du PLF 2021, une dotation de 100 M€ en autorisations d'engageme
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Promotion de l'alternance (PRO A)
 
@@ -3644,7 +3546,6 @@ La rémunération de stagiaire de la formation professionnelle est aujourd’hui
 - Pour les personnes indemnisées par l’assurance chômage, le maintien en formation peut en outre être remis en cause si leur droit à indemnisation s’interrompt en cours de formation et s’ils ne sont pas éligibles à la rémunération de fin de formation (R2F).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 111 -->
 
 Afin de lever ces freins financiers à l’entrée en formation il est prévu, dans le cadre du plan de relance, une revalorisation portant la rémunération de tous les stagiaires de plus de 25 ans révolus à 685 € (hors personnes handicapées dont le barème n’est pas modifié)
 
@@ -3681,7 +3582,6 @@ Les difficultés économiques amenuisent en 2020 les ressources de France compé
 Cette mesure est générale et vise à garantir les versements de France compétences aux OPCO qui prennent en charge notamment les frais de formation des apprentis dans les centres de formation d’apprentis (CFA) et soutenir ainsi la politique de l’apprentissage dans le contexte de crise.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Une dotation exceptionnelle de 750 M€ en autorisations d’engagements et crédits de paiements est prévue au PLF 2021. Comme prévu par l’article 56 du PLF 2021, le versement de cette subvention exceptionnelle sera conditionné au vote, par le Conseil d’administration d’ici au 30 novembre 2021, des mesures permettant de disposer d’un budget à l’équilibre pour 2022.
 
@@ -3723,7 +3623,6 @@ Le projet de loi de programmation pour la recherche (LPR) prévoit une augmentat
 Afin d’accélérer cette montée en charge des engagements de l’ANR, le plan de relance prévoit d’atteindre dès 2021, le niveau de +435 M€ par rapport à la LFI 2020. Cette accélération permettra une augmentation plus rapide des taux de succès des projets soumis et des montants de préciput accordés afin de mieux rémunérer l’effort des chercheurs et des laboratoires qui répondent aux appels d’offres.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 113 -->
 
 La mesure du nombre de projet financés par l’ANR (indicateur d’activité) et des taux de préciput et de succès (indicateurs d’impact) permettront de quantifier l’effet de cette accélération.
 
@@ -3765,7 +3664,6 @@ A ce titre, la mission "Plan de relance de l’Économie" porte 50 M€ de cré
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 10,8 %
 
@@ -3805,7 +3703,6 @@ La répartition des crédits de cette action est à ce stade indicative : elle 
 Afin de lutter contre l’illectronisme et la fracture numérique qui concerne près de 13 millions de Français, 250  M€ seront consacrés à un effort d’investissement conséquent par le déploiement de solutions d’accompagnement afin notamment de maintenir un accès effectif aux droits, aux soins, à l’éducation ou encore à l’information. Pour cela, cette mesure s’appuiera particulièrement sur trois dispositifs : le déploiement de médiateurs du numérique formés, la mise en place d’outils sécurisés à l’attention des personnes aidantes ainsi que la montée en charge d’espaces publics numériques.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 115 -->
 
 De plus, des crédits seront également consacrés, pour l’année 2021, au plan France Très haut débit (PFTHD) dans le but d’accélérer le déploiement généralisé de la fibre optique à l’horizon 2025, particulièrement dans les territoires les plus isolés.
 
@@ -3834,7 +3731,6 @@ Les crédits mis en œuvre en 2021 seront ainsi affectés pour :
 - 33 M€ en AE et 16,5 M€ en CP pour le programme Fabriques des territoires afin de développer un accès et un accompagnement aux outils numériques dans les territoires les plus fragiles, soit 300 structures envisagées (150 au sein des quartiers prioritaires de la politique de la ville – QPV – et 150 dans les territoires ruraux) pour animer territorialement les coopérations entre acteurs.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - 20 M€ en AE et 5 M€ en CP pour le déploiement des programmes nationaux de l’Agence nationale de cohésion des territoires (ANCT) à destination des territoires les plus fragiles (Petites villes de demain, Nouveaux lieux, nouveaux liens, Agenda rural, etc).
 
@@ -3865,7 +3761,6 @@ Face aux mutations économiques en cours, les investissements immatériels sont 
 L’offre de prêt « Croissance TPE » proposée par Bpifrance s’adresse en particulier aux TPE et à ce type de dépense pour des montants compris entre 10 k€ et 50 k€, sur une durée de cinq ans. Actuellement, elle est proposée en partenariat avec les régions qui financent le dispositif. En 2019, près de 2 700 prêts ont été accordés pour un encours de 121 M€.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 117 -->
 
 Les dépenses éligibles couvrent les besoins suivants :
 
@@ -3900,7 +3795,6 @@ Des crédits à hauteur de 5 M€ en CP sont prévus à ce titre en 2021.
 Une enveloppe de 350 M€ (350 M€ en AE et 88 M€ en CP en 2021) est prévue pour la modernisation du réseau routier national et pour l’entretien des ouvrages d’art, dont 60 M€ pour ceux des collectivités et 40 M€ pour ceux du réseau routier national. Les crédits dédiés à la rénovation d’ouvrages d’art (ponts) gérés par les collectivités permettront de soutenir les plus petites collectivités dans le recensement, les diagnostics, les études et expérimentations permettant de réduire les coûts de surveillance et d’entretien. Ils pourront aussi permettre le développement du concept de « ponts connectés » permettant par le biais de capteurs d'optimiser les coûts d'inspection et d'entretien, et d'alerter en cas d'anomalie.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 1,7 %
 
@@ -3945,7 +3839,6 @@ Les éléments socles définis au niveau national seront établis selon trois ax
 Des critères de sélection des associations seront intégrés au socle des appels à projets. Ces critères visent au respect des objectifs gouvernementaux en matière environnementale, de cohésion sociale et d prise en compte de la diversité des besoins des bénéficiaires.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 119 -->
 
 Ces critères sont au nombre de quatre :
 

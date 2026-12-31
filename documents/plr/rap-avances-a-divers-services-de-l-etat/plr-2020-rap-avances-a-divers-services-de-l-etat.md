@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -161,7 +160,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -194,7 +192,6 @@ Ce compte de concours financiers retrace:
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 Avances à divers services de l'État ou organismes gérant des services BILAN DE LA PROGRAMMATION PLURIANNUELLE publics Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -241,7 +238,6 @@ L’indicateur donne le nombre d’avances ayant donné lieu à :
 - constatation d’une perte probable faisant l’objet d’une disposition particulière en loi de finances.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l'État ou organismes gérant des services publics Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 L’objectif est le strict respect de la durée initiale de l'avance pour toutes les avances accordées.
 
@@ -286,7 +282,6 @@ Source des données : Direction générale du Trésor.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 Avances à divers services de l'État ou organismes gérant des services BILAN DE LA PROGRAMMATION PLURIANNUELLE publics Mission 11 -->
 
 Commentaires techniques (a) Sur le programme 824, les avances successivement accordées au BACEA ne constituent pas un renouvellement d’avances. En effet, les avances servent à financer de nouveaux projets ; de plus, jusqu'en 2019, le stock d’avances accordées était sur une trajectoire décroissante.
 
@@ -315,7 +310,6 @@ De même, les cibles des avances ayant donné lieu, au cours de l’année, à d
 Enfin, les bénéficiaires ont respecté les échéanciers de remboursement. Cependant, la cible relative aux avances ayant donné lieu, au cours de l'année, à rééchelonnement n'a pas été atteinte. Elle avait été fixée à 0 car il était prévu un décret pour permettre de déroger à la LOLF quant au niveau du taux de l’avance accordée à la Cité de la musique. In fine, il a été recommandé par le Conseil d’État de procéder à un rééchelonnement qui a été effectué en 2020.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -360,7 +354,6 @@ L'amélioration du solde de 209,5 M€ s'explique par :
 - Un écart de solde positif de 34,7 M€ pour l’Institut Mines-Telecom (IMT). Deux avances ont été accordées à l’Institut Mines Télécom (IMT) en 2018 et 2019, respectivement 34,7 M€ et 10 M€. Le remboursement devait être assuré par le produit de la vente des locaux de l’IMT sis à Paris en 2019 (102 M€). L’IMT a remboursé 10 M€ sur 44,7 M€ en 2019 car la vente de ses locaux a pris du retard, deux anciens employés de l'association des élèves de l’IMT n’ayant accepté de quitter leur logement de fonction que courant 2020. La cession a ainsi été reportée au deuxième semestre 2020, impliquant le report du remboursement du reliquat de l’avance de 34,7 M€ à 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET RECETTES publics Mission 13 -->
 
 - Un écart de solde positif de 45 M€ pour le Fonds d’assurance formation des chefs d’entreprise artisanale (FAFCEA) et CMA France (établissement national du réseau des Chambres de métiers et de l'artisanat). À partir de l’enveloppe destinée aux situations d’urgence, deux avances d’un montant total de 45 M€ ont été octroyées en novembre 2019 au FAFCEA et à CMA France. Le FAFCEA a bénéficié d’une avance de 30 M€ et CMA France a bénéficié d’une avance de 15 M€. Ni le versement de l’avance, ni le remboursement de l’avance fixé au 31 décembre 2020 n’étaient connus lors de l’élaboration du projet de loi de finances, d’où un écart positif de 45 M€ entre l’exécution et la prévision.
 
@@ -389,7 +382,6 @@ La troisième loi de finances rectificative pour 2020 a créé le programme 826 
 La quatrième loi de finances rectificative du 30 novembre 2020 a créé le programme 827 et a ouvert 1 175 M€ de crédits sur ce programme. En application du protocole signé le 8 septembre 2020 entre le Premier ministre et la présidente de la Région Île-de-France au titre d’Île de France Mobilités (IDFM), l’État a versé une avance du Trésor de 1 175 M€ à IDFM en 2020, afin de couvrir un besoin de trésorerie conséquence de la crise sanitaire de la COVID-19. L'avance a été accordée pour une durée maximale de 16 ans. La première échéance de remboursement du capital interviendra en 2023. En conséquence, le solde sur ce compte est négatif de 1 175 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -424,7 +416,6 @@ Les remboursements de cinq avances diffèrent de la prévision pour un montant t
 - en LFI, le montant de remboursement attendu de l’Agence de l'enseignement français à l'étranger (AEFE) était de 5,19 M€. Le montant de recettes s’élève finalement à 5,23 M€. L’écart de +0,04 M€ provient de l’estimation de la recette attendue à la suite de l’avance octroyée en décembre 2018. Lors de la préparation de la loi de finances 2020, l’AEFE prévoyait un tirage de 9,6 M€. Finalement, l’AEFE a tiré 9,9 M€ sur les 11,5 M€ de crédits ouverts en LFI pour 2019, impliquant une amélioration des recettes de 0,04 M€ en 2020 lors du remboursement de la première échéance en 2020 de l’avance accordée en 2019 pour une durée estimée à 8 ans.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET RECETTES publics Mission 15 -->
 
 - Un remboursement de 4,0 M€ de la Cité de la Musique était attendu au titre de l’avance accordée en 2009, correspondant à un montant forfaitaire des remboursements constatés au cours des dernières années. En application de la décision du 3 mars 2020 rééchelonnant le reliquat de l’avance consentie à la Cité de la musique - Philharmonie de Paris, le montant encaissé en 2020 s’élève à 3,7 M€, d’où un écart de -0,3 M€.
 
@@ -445,7 +436,6 @@ En LFI, un remboursement de 122,0 M€ a été inscrit au titre du BACEA pour un
 En l'absence de besoin de l'Office national d'indemnisation des victimes d'accidents médicaux (ONIAM), aucune avance n'a été octroyée depuis la création du programme 825. Par conséquent, aucune recette n'a été encaissée sur ce programme, d'où un écart de 15 M€ avec la prévision en LFI.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -503,10 +493,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS publics Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -542,7 +530,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS publics Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -592,7 +579,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## AVANCES À L'AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -609,7 +595,6 @@ Les avances de ce programme s’inscrivent dans le cadre particulier du mode de 
 Conformément aux règles financières applicables en matière d’avances, fixées par l'article 24 de la loi organique relative aux lois de finances (LOLF), l’opération de préfinancement des aides agricoles communautaires par des avances du Trésor est neutre financièrement pour l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 Avances à l'Agence de services et de paiement au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 23 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -644,7 +629,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -684,7 +668,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -719,7 +702,6 @@ Le montant des crédits d’autorisations d’engagement effectivement consommé
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -756,12 +738,10 @@ Le montant des crédits d’autorisations d’engagement effectivement consommé
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 27 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n'ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements doivent être annulés à la fin de l'exercice.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -815,7 +795,6 @@ Le montant de crédits consommé par l’ASP en 2020 s’élève à 8,1 Md€. L
 - Le 14 décembre 2020, un appel de fonds de 117,172 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 29 -->
 
 Le remboursement de l’avance a été réalisé en trois versements :
 
@@ -846,7 +825,6 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 ## AVANCES À DES ORGANISMES DISTINCTS DE L'ÉTAT ET GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -867,7 +845,6 @@ Les avances de moyen terme doivent financer exclusivement des dépenses d’inve
 L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Elle veille dans la limite de ses prérogatives au respect des règles d’utilisation des avances du Trésor, notamment leur remboursement à la date prévue. Cependant, elle n’assure pas la tutelle des organismes bénéficiaires de l'avance. Elle dispose de moyens limités pour contraindre un service bénéficiaire au remboursement de l’avance.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 33 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -902,7 +879,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -943,7 +919,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -965,7 +940,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1008,7 +982,6 @@ Le montant d’autorisations d’engagement effectivement consommées en 2020 s�
 La troisième loi de finances rectificative pour 2020 du 30 juillet 2020 a ouvert un montant de crédits de 50 M€ sur ce programme, au profit de l’Agence pour l’enseignement français à l’étranger (AEFE). Cette enveloppe a été accordée à l’AEFE afin de lui permettre dans le cadre du dispositif de soutien aux Français de l’étranger annoncé le 30 avril 2020 par le ministre de l’Europe et des Affaires étrangères, le ministre de l’Action et des Comptes publics et le Secrétaire d’État auprès du ministre de l’Europe et des Affaires étrangères, de venir en aide aux établissements qui en auront besoin. Ces ouvertures sont complétées par 50 M€ de crédits ouverts sur le Programme n° 185 : Diplomatie culturelle et d'influence. Cette avance est accordée pour une durée maximale d’un an. Le montant des crédits consommés s’élève à 20 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 37 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1045,12 +1018,10 @@ La troisième loi de finances rectificative pour 2020 du 30 juillet 2020 a ouver
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n'ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements doivent être annulés en fin d'exercice.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1092,7 +1063,6 @@ Le montant d’autorisations d’engagement effectivement consommées en 2020 s�
 ## AVANCES À DES SERVICES DE L'ÉTAT
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l'État Programme n° 824 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1119,7 +1089,6 @@ En conséquence, afin de permettre l’exécution en 2020 des dépenses du BACEA
 Les modalités de remboursement sont encadrées par deux conventions d’avances, fixant l’année limite de remboursement à 2030.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 43 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1154,7 +1123,6 @@ Les modalités de remboursement sont encadrées par deux conventions d’avances
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l'État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1195,7 +1163,6 @@ Les modalités de remboursement sont encadrées par deux conventions d’avances
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 45 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1219,7 +1186,6 @@ Les modalités de remboursement sont encadrées par deux conventions d’avances
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1260,7 +1226,6 @@ Ce montant d’avances a été octroyé en quatre tirages : 400 M€ en avril pu
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 47 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1275,7 +1240,6 @@ Quatre enveloppes ont été ouvertes sur ce programme au titre de l’année 202
 - La quatrième loi de finances rectificative pour 2020 du 30 novembre 2020 a ouvert en complément une avance de 200 M€ d’euros pour compenser les baisses de recettes du budget annexe. Cette enveloppe n’a pas été consommée compte tenu de recettes moins dégradées qu’anticipé sur les derniers mois de l’année.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1312,12 +1276,10 @@ Quatre enveloppes ont été ouvertes sur ce programme au titre de l’année 202
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 49 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n'ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements doivent être annulés en fin d'exercice.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1361,7 +1323,6 @@ Compte tenu de la chute du trafic aérien et par conséquent, de la forte baisse
 ## AVANCES À L'OFFICE NATIONAL D'INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AFFECTIONS IATROGÈNES ET DES INFECTIONS NOSOCOMIALES (ONIAM) AU TITRE DE L'INDEMNISATION DES VICTIMES DU BENFLUOREX
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1378,7 +1339,6 @@ La loi de finances rectificative pour 2011 a instauré un mécanisme de solidari
 En outre, comme le permet l’article 24 de la loi organique relative aux lois de finances, le décret n° 2013-909 du 10 octobre 2013 exonère d’intérêts les avances de l’Etat à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 53 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1411,7 +1371,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1451,7 +1410,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des JUSTIFICATION AU PREMIER EURO l'indemnisation des victimes du Benfluorex Programme n° 825 55 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1486,7 +1444,6 @@ En l'absence de besoin de financement de l'ONIAM, le montant d’autorisations d
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1523,12 +1480,10 @@ En l'absence de besoin de financement de l'ONIAM, le montant d’autorisations d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des JUSTIFICATION AU PREMIER EURO l'indemnisation des victimes du Benfluorex Programme n° 825 57 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n'ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements doivent être annulés en fin d'exercice.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1567,7 +1522,6 @@ L’enveloppe de crédits ouverte par la LFI pour 2020 s’élevait à 15M€. E
 ## AVANCES AUX EXPLOITANTS D'AÉROPORTS TOUCHÉS PAR LA CRISE DE COVID- 19 AU TITRE DES DÉPENSES DE SÛRETÉ-SÉCURITÉ
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1592,7 +1546,6 @@ ii. à la neutralité financière de l’avance pour l’État, cette neutralit�
 Compte tenu des prévisions estimant que le trafic aérien ne devrait pas retrouver son niveau de 2019 avant 2024, les premières échéances de remboursement interviendront à partir de 2024 et son remboursement intégral pourra intervenir jusqu'en 2030.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titre des dépenses de sûreté-sécurité Programme n° 826 61 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1627,7 +1580,6 @@ Compte tenu des prévisions estimant que le trafic aérien ne devrait pas retrou
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1668,7 +1620,6 @@ Compte tenu des prévisions estimant que le trafic aérien ne devrait pas retrou
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titre des dépenses de sûreté-sécurité Programme n° 826 63 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1690,7 +1641,6 @@ Compte tenu des prévisions estimant que le trafic aérien ne devrait pas retrou
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1731,7 +1681,6 @@ Une enveloppe a été ouverte sur ce programme au titre de l’année 2020, en l
 Les crédits ont été ouverts afin de couvrir les dépenses de sûreté-sécurité des aéroports, traditionnellement financées par la taxe d'aéroport dont le rendement a fortement baissé en raison de l’effondrement du trafic aérien en 2020. Cette enveloppe a été consommée à hauteur de 299 763 300 €.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au JUSTIFICATION AU PREMIER EURO titre des dépenses de sûreté-sécurité Programme n° 826 65 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1768,12 +1717,10 @@ Les crédits ont été ouverts afin de couvrir les dépenses de sûreté-sécuri
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n'ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFR mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements doivent être annulés en fin d'exercice.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au JUSTIFICATION AU PREMIER EURO titre des dépenses de sûreté-sécurité Programme n° 826 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1811,7 +1758,6 @@ Ce niveau d’avances, associé à une réduction des dépenses de sûreté-séc
 ## AVANCES REMBOURSABLES DESTINÉES À SOUTENIR ÎLE-DE-FRANCE MOBILITÉS À LA SUITE DES CONSÉQUENCES DE L'ÉPIDÉMIE DE LA COVID-19
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1830,14 +1776,12 @@ Les avances substituent à un financement bancaire ou obligataire obtenu par le 
 Les conditions de recours à une avance du Trésor tiennent : i) au caractère certain de la ressource financière permettant le remboursement de l’avance, qu’il s’agisse de son montant comme de la possibilité juridique et technique de la mobiliser. Cette condition est essentielle pour la qualité de la gestion de trésorerie de l’État. Elle évite que l’octroi d’une avance du Trésor ne se transforme de fait en subvention de l’État. Les ressources identifiées pour le remboursement des avances du programme 827 sont les recettes tarifaires et le versement mobilité ; ii) à la neutralité financière de l’avance pour l’État, cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance, conformément à l’article 24 de la LOLF qui prévoit que les prêts et avances « sont assortis d'un taux d'intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d'échéance la plus proche ». Cet article précise toutefois qu’il peut être dérogé à ce principe de neutralité budgétaire par décret en Conseil d’État. Le choix d’un taux d’intérêt nul est inscrit dans le protocole liant l’État et IDFM et supérieur aux conditions de marchés prévalant pour l’État au moment de l’octroi du prêt. Afin de parer à une éventuelle hausse des taux au moment précis de l’octroi du prêt, un décret pris en Conseil d’État 2 précise que l’avance peut être assortie d'un taux d'intérêt inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d'échéance la plus proche.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 BILAN STRATÉGIQUE Programme n° 827 71 -->
 
 1 L’article 21 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020. Le dispositif assure une compensation substantielle des pertes de versement mobilité supportées par IDFM.
 
 2 Décret n° 2020-1528 du 7 décembre 2020 relatif au taux d'intérêt du prêt accordé par l'État à l'établissement public « Île-de-France Mobilités » à la suite des conséquences de l'épidémie de la covid-19.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1872,7 +1816,6 @@ Les conditions de recours à une avance du Trésor tiennent : i) au caractère 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Avances remboursables destinées à soutenir Île-de-France Mobilités à la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES suite des conséquences de l'épidémie de la covid-19 Programme n° 827 73 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1913,7 +1856,6 @@ Les conditions de recours à une avance du Trésor tiennent : i) au caractère 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1935,7 +1877,6 @@ Les conditions de recours à une avance du Trésor tiennent : i) au caractère 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 827 75 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1976,7 +1917,6 @@ La quatrième loi de finances rectificative pour 2020 du 30 novembre 2020 a ouve
 Les crédits ont été ouverts afin de couvrir un besoin de trésorerie provoqué par la chute des recettes voyageurs engendrée par la crise sanitaire liée à l'épidémie de la Covid-19. L’enveloppe de crédits a été consommée dans sa totalité.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2013,7 +1953,6 @@ Les crédits ont été ouverts afin de couvrir un besoin de trésorerie provoqu�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 827 77 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2049,7 +1988,6 @@ La quatrième loi de finances rectificative pour 2020 a ouvert 1 175 M€ de cr�
 ## AVANCES REMBOURSABLES DESTINÉES À SOUTENIR LES AUTORITÉS ORGANISATRICES DE LA MOBILITÉ À LA SUITE DES CONSÉQUENCES DE L'ÉPIDÉMIE DE LA COVID-19
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2068,7 +2006,6 @@ L'avance remboursable octroyée fait l'objet d'une convention signée entre l'AO
 Le montant ouvert par la loi de finances rectificative est de 750 M€ en AE et en CP. Néanmoins, compte tenu du calendrier de publication du décret d’application de la mesure et des délais d’instructions des demandes des AOM par les services de la DGFIP, ces crédits n’ont pas été exécutés en 2020. Ils ont fait l’objet d’un arrêté de report en 2021.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 828 81 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2081,7 +2018,6 @@ Objectif : Assurer l'accès rapide des autorités organisatrices de la mobilité
 Compte tenu du calendrier de publication du décret d’application de la mesure et des délais d’instruction des demandes des AOM par les services de la DGFIP, le programme 828 n'a pas été sollicité en 2020.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2116,7 +2052,6 @@ Compte tenu du calendrier de publication du décret d’application de la mesure
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 828 83 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2155,7 +2090,6 @@ Compte tenu du calendrier de publication du décret d’application de la mesure
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2177,7 +2111,6 @@ Compte tenu du calendrier de publication du décret d’application de la mesure
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 828 85 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2210,7 +2143,6 @@ Compte tenu du calendrier de publication du décret d’application de la mesure
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2247,7 +2179,6 @@ Compte tenu du calendrier de publication du décret d’application de la mesure
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 828 87 -->
 
 ### JUSTIFICATION PAR ACTION
 

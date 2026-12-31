@@ -65,7 +65,6 @@ Assemblée nationale (15ème législ.) : 1255, 1285, 1288, 1302 à 1307, 1357 et
 Sénat : 146 et 147 à 153 (2018-2019)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -92,7 +91,6 @@ Sénat : 146 et 147 à 153 (2018-2019)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: LES PRINCIPALES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 5 - -->
 
 # LES PRINCIPALES OBSERVATIONS
 
@@ -111,7 +109,6 @@ Sénat : 146 et 147 à 153 (2018-2019)
 \6. Le présent projet de loi de finances prévoit en outre un effort significatif en faveur du premier degré. Les moyens humains supplémentaires (+ 1 800 postes) permettront le renforcement ou la mise de œuvre de différents dispositifs, en particulier l’extension du dédoublement des classes de CP et de CE1 en REP et REP +, l’abaissement de l’âge de l’instruction obligatoire à compter de la rentrée 2019 ou encore les stages de réussite. Si ces mesures semblent aller dans le bon sens, il conviendra cependant d’en évaluer précisément les résultats et d’accompagner, notamment financièrement, les collectivités territoriales concernées.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 \7. Ce rééquilibrage en faveur du primaire aura pour corollaire la suppression de 2 650 postes dans le second degré public. Cette suppression de postes sera en partie compensée par une augmentation du volume des heures supplémentaires. Si cette mesure présente un double avantage pour le ministère : en lui permettant d’une part d’ajuster l’offre aux besoins d’éducation et, d’autre part, en constituant un levier d’amélioration de la rémunération de ses enseignants, elle n’apparaît cependant pas optimale, tant en raison de son coût que de son caractère « conjoncturel ». À cet égard, une augmentation des obligations réglementaires de service des enseignants et l’annualisation de leur temps de travail auraient dû être envisagées.
 
@@ -130,7 +127,6 @@ Sénat : 146 et 147 à 153 (2018-2019)
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: I. ÉVOLUTION DES CRÉDITS DE LA MISSION « ENSEIGNEMENT SCOLAIRE » - 7 - -->
 
 # I. ÉVOLUTION DES CRÉDITS DE LA MISSION
 
@@ -162,7 +158,6 @@ Contribution au compte d’affectation spéciale (CAS) « Pensions » comprise, 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Cette augmentation des crédits de la mission « Enseignement scolaire », bien que significative, apparaît cependant plus modérée que celle constatée au cours du quinquennat précédent (+ 1,7 % en CP entre 2018 et 2019, contre + 2,4 % en moyenne annuelle entre 2012 et 2017).
 
@@ -191,7 +186,6 @@ Contribution au CAS « Pensions » comprise, les dépenses de personnel (titre 2
 Elles représenteront ainsi près de 93 % des CP de la mission.
 
 <!-- p. 9 -->
-<!-- entete-page: I. ÉVOLUTION DES CRÉDITS DE LA MISSION « ENSEIGNEMENT SCOLAIRE » - 9 - -->
 
 Répartition des crédits de paiement de la mission par nature
 
@@ -216,7 +210,6 @@ La diminution importante des crédits de fonctionnement (titre 3) prévue en 201
 En sens inverse, la progression des crédits d’intervention (titre 6) de la mission résultera en partie d’un transfert de crédits (de l’ordre de 124 millions d’euros) jusqu’alors portés par le programme 102 « Accès et retour à l’emploi » de la mission « Travail et emploi » vers le programme 230 « Vie de l’élève » au titre de la transformation des contrats aidés dans le secteur non-marchand (CUI-CAE) en CUI-PEC, ces derniers, principalement affectés à l’accompagnement des élèves en situation de handicap, étant désormais rémunérés par le ministère de l’éducation nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 ## 3. Un écart à la programmation triennale de l’ordre de 170 millions d’euros, posant un enjeu en termes de soutenabilité
 
@@ -247,14 +240,12 @@ Au cours des auditions, il a été indiqué que cet écart visait à prendre en 
 [^1]: 1 Loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: I. ÉVOLUTION DES CRÉDITS DE LA MISSION « ENSEIGNEMENT SCOLAIRE » - 11 - -->
 
 Si, ainsi qu’il l’indiquera plus loin, votre rapporteur spécial partage certaines des priorités poursuivies par le Gouvernement, il considère que celles-ci auraient dû être gagées par des économies à due concurrence.
 
 Au total, votre rapporteur spécial estime que, si le resoclage des dépenses de titre 2 opéré dans le présent projet de loi de finances participe d’un effort de sincérisation du budget, le dépassement du plafond triennal dès la deuxième année de mise en œuvre de la loi de programmation des finances publiques interroge la soutenabilité de la mission.
 
 <!-- p. 13 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 13 - -->
 
 # II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -303,7 +294,6 @@ Sur ce montant, 227 millions d’euros seront imputables à la mise en œuvre de
 En particulier, la reprise du protocole « Parcours professionnels, carrières et rémunérations » (PPCR), qui avait été suspendu en 2018, se traduira par un coût, hors contribution au CAS « Pensions », s’élevant à 133,3 millions d’euros (cf. infra) et à 294,27 millions d’euros, pensions comprises.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 <!-- tableau id=p014-t137 pages=14 -->
 - **Titre** : Répartition du coût de la mise en œuvre du protocole PPCR en 2019
@@ -330,7 +320,6 @@ Dans un rapport de 2018 sur le métier d’enseignant1, nos collègues Max Briss
 [^1]: 1 Métier d’enseignant : un cadre rénové pour renouer avec l’attractivité, rapport d’information n° 690 (2017-2018) de Max Brisson et Françoise Laborde, fait au nom de la commission de la culture, de l’éducation et de la communication, déposé le 25 juillet 2018. 2 CNESCO, Le métier d’enseignant attire-t-il toujours ?, novembre 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 15 - -->
 
 Différentes mesures ont par conséquent été prises au cours des dernières années afin d’améliorer la situation matérielle des enseignants, en particulier :
 
@@ -349,7 +338,6 @@ Différentes mesures ont par conséquent été prises au cours des dernières an
 - la relance du protocole « PPCR », applicable à l’ensemble des fonctionnaires des trois fonctions publiques.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Impact de la mise en œuvre du protocole PPCR
 
@@ -381,7 +369,6 @@ Si votre rapporteur spécial considère qu’une revalorisation de la rémunéra
 [^1]: 1 Les heures supplémentaires dans le second degré de l’éducation nationale : un enjeu budgétaire et de gestion des ressources humaines, rapport d’information de Gérard Longuet, fait au nom de la commission des finances, n° 194 (2016-2017), 7 décembre 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 17 - -->
 
 ## 3. En matière d’effectifs, l’année 2019 devrait confirmer l’inflexion amorcée en 2018 avec la suppression de 1 850 postes
 
@@ -410,7 +397,6 @@ Votre rapporteur spécial a indiqué à plusieurs reprises qu’une telle politi
 [^1]: 1 Loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Évolution des dépenses de personnel
 
@@ -447,7 +433,6 @@ Si le projet de loi de finances pour 2018 prévoyait initialement une stabilisat
 Le présent projet de loi de finances pour 2019 confirme et prolonge l’inflexion amorcée en 2018 en prévoyant la suppression de 1 850 postes l’année prochaine, selon la répartition figurant dans le tableau ci-après.
 
 <!-- p. 19 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 19 - -->
 
 <!-- tableau id=p019-t137 pages=19 -->
 - **Titre** : Schéma d’emplois 2019 de la mission « Enseignement scolaire »
@@ -492,7 +477,6 @@ Au total, hors contribution au CAS « Pensions », le schéma d’emplois ne con
 Le plafond d’emplois de la mission devrait quant à lui progresser de 5 813 équivalents temps plein travaillé (ETPT), du fait de la transformation de contrats aidés (CUI-CAE) en accompagnants d’élèves en situation de handicap (AESH) (cf. infra).
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 <!-- tableau id=p020-t137 pages=20 -->
 - **Titre** : Évolution du plafond d’emplois de la mission « Enseignement scolaire »
@@ -541,7 +525,6 @@ Le plafond d’emplois de la mission devrait quant à lui progresser de 5 813 é
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 21 - -->
 
 préparer les futurs enseignants à l’exercice de leur métier
 
@@ -560,7 +543,6 @@ Le ministère a souhaité étendre cette démarche en créant, à compter de la 
 Si ses modalités restent encore à définir, votre rapporteur spécial considère que l’intérêt de ce dispositif est double : d’une part, permettre aux candidats aux concours de disposer de trois années pour évaluer leur motivation et, d’autre part, permettre aux jeunes enseignants d’arriver mieux « armés » pour l’exercice de leur métier.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 \4. La priorité accordée au premier degré : une ambition louable, qui semble désormais effectivement partagée par le Gouvernement
 
@@ -587,7 +569,6 @@ La France participe ainsi à plusieurs programmes internationaux visant à mesur
 [^1]: 1 Rapport général n° 108 (2014-2015) de Gérard Longuet et Thierry Foucaud, fait au nom de la commission des finances, déposé le 20 novembre 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 23 - -->
 
 Au niveau national, le dispositif d’évaluations, qui reposait depuis 2013 sur des évaluations par échantillons, a en outre été renforcé à compter de la rentrée 2017 avec la mise en place d’évaluations exhaustives en entrée au CP, à mi-CP, en début de CE1, en début de 6e et en début seconde (cf. encadré ci-après).
 
@@ -614,7 +595,6 @@ L’évaluation exhaustive menée en novembre 2017 en classe de 6e laisse ainsi 
 ## Ce taux atteint près de 27 % en mathématiques.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Maîtrise des connaissances et des compétences en français
 
@@ -817,7 +797,6 @@ Source : évaluation exhaustive de début de sixième, novembre 2017, MEN-DEPP
 Plusieurs enseignements peuvent en outre être tirés de ces évaluations.
 
 <!-- p. 25 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 25 - -->
 
 En premier lieu, les élèves « en retard » scolaire affichent des résultats très significativement inférieurs à ceux des élèves « à l’heure ». Un peu plus de la moitié des élèves « en retard » maîtrise ainsi les connaissances et compétences en français et moins de 40 % en mathématiques.
 
@@ -836,7 +815,6 @@ En 2017, la DIE de la France s’élevait à 154,6 milliards d’euros. En euros
 La dépense moyenne par élève atteignait quant à elle à 8 690 euros, en augmentation de près de 84 % par rapport à 1980 (+ 1,7 % par an en moyenne).
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Évolution de la dépense intérieure d’éducation (DIE)
 
@@ -921,7 +899,6 @@ Dans son rapport annuel sur l’éducation1, l’OCDE relève que si la part du 
 [^1]: 1 OCDE, « Education at a glance 2018, OECD indicators, France – Country note », 2018. 2 Parité de pouvoir d’achat.
 
 <!-- p. 27 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 27 - -->
 
 Dépense moyenne pour un élève du primaire, public et
 
@@ -1064,7 +1041,6 @@ Les effectifs d’élèves dans le premier degré devraient en effet décroître
 - 45 500 élèves en 2019, soit une baisse de 0,8 % ;
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 - 43 500 élèves en 2020, soit une baisse de 0,7 % ;
 
@@ -1093,7 +1069,6 @@ Le coût brut (hors redéploiements) du dédoublement des classes de CP et CE1 e
 <!-- /figure -->
 
 <!-- p. 29 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 29 - -->
 
 Cette mesure vise à favoriser l’acquisition des savoirs fondamentaux et à lutter contre l’échec scolaire, en particulier parmi les élèves issus de catégories sociales défavorisées.
 
@@ -1120,7 +1095,6 @@ Cette mesure a pu en outre se traduire par des difficultés de mise en œuvre po
 [^3]: 3 Jean Ecalle, Annie Magnan et Fabienne Gibert, « Class-size effects on literacy skills and literacy interest in first grade: a large-scale investigation », Journal of School Psychology, 2006.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Le directeur général de l’enseignement scolaire et le commissaire général à l’égalité des chances demandaient par conséquent aux préfets de mobiliser certains instruments financiers tels que la dotation politique de la ville, la dotation de soutien à l’investissement local (DSIL) ou encore la dotation d’équipement des territoires ruraux (DETR).
 
@@ -1143,7 +1117,6 @@ Votre rapporteur spécial ne peut que soutenir une telle initiative, qui permet 
 [^1]: 1 La Gazette des communes, « La note salée du dédoublement des classes », 8 octobre 2018.
 
 <!-- p. 31 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 31 - -->
 
 (4) L’abaissement de l’âge de l’instruction obligatoire : une mesure qui
 
@@ -1168,7 +1141,6 @@ Celle-ci devrait en revanche se traduire par un surcoût pour les collectivités
 [^1]: 1 « L’école maternelle est et sera davantage à l’avenir un moment fondateur de notre parcours scolaire français. À ce titre, j’ai en effet décidé, et la " captatio benevolentiae " du ministre allait largement en ce sens, j’ai décidé de rendre obligatoire l’école maternelle, et ainsi d’abaisser de 6 à 3 ans en France l’obligation d’instruction dès la rentrée 2019 ».
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Dans sa réponse au questionnaire budgétaire, le ministère précise cependant qu’ « eu égard aux délais d’instruction des demandes présentées par les communes concernées, ce dispositif n’impactera pas l’exercice budgétaire 2019 ».
 
@@ -1195,7 +1167,6 @@ En particulier, il est prévu, qu’à partir de la rentrée 2019, les chefs d�
 [^1]: 1 Article 4 du décret n° 2014-940 du 20 août 2014 relatif aux obligations de service et aux missions des personnels enseignants exerçant dans un établissement public d’enseignement du second degré.
 
 <!-- p. 33 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 33 - -->
 
 Si cette solution présente un double avantage pour le ministère : d’une part, en lui permettant d’ajuster l’offre aux besoins d’éducation et, d’autre part, en constituant un levier d’amélioration de la rémunération de ses enseignants, elle n’apparaît cependant pas optimale.
 
@@ -1230,7 +1201,6 @@ Aux termes du décret du 20 août 20141, celui-ci prend la forme d’obligations
 [^1]: 1 Décret n° 2014-940 du 20 août 2014 relatif aux obligations de service et aux missions des personnels enseignants exerçant dans un établissement public d’enseignement du second degré. 2 Décret n° 50-581 du 25 mai 1950 portant règlement d’administration publique pour la fixation des maximums de service hebdomadaire du personnel enseignant des établissements d’enseignement du second degré.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 - 21 heures pour les professeurs d’éducation physique et sportive, chargés d’enseignement d’éducation physique et sportive et adjoints d’enseignement d’éducation physique et sportive ;
 
@@ -1255,7 +1225,6 @@ En 2017, 7,4 % des heures étaient effectuées devant des classes de dix élève
 [^1]: 1 Cour des comptes, référé sur le dispositif de remplacement des enseignants des premier et second degrés, 23 décembre 2016.
 
 <!-- p. 35 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 35 - -->
 
 Pourcentage d’heures d’enseignement délivrées
 
@@ -1332,7 +1301,6 @@ Pays-Bas
 Source : DEPP, l’état de l’école en 2017
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Or, comme le note le projet annuel de performances pour 2019, « le principal effort de rationalisation concerne actuellement les lycées d’enseignement général et technologique. Il vise à soutenir le mouvement en faveur de la mutualisation d’options entre établissements (langues vivantes, enseignements d’exploration, etc.) et de l’optimisation des sections de techniciens supérieurs (STS) ».
 
@@ -1353,7 +1321,6 @@ Selon la Cour des comptes, les facteurs de ce surcoût sont multiples : temps d�
 [^1]: 1 Cour des comptes, « Le Coût du lycée », rapport thématique, septembre 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 37 - -->
 
 La réforme du baccalauréat général et technologique
 
@@ -1378,7 +1345,6 @@ En classe de terminale, les élèves seront tenus de suivre deux enseignements d
 [^1]: 1 Décret n° 2018-614 du 16 juillet 2018 modifiant les dispositions du code de l’éducation relatives aux enseignements conduisant au baccalauréat général et aux formations technologiques conduisant au baccalauréat technologique. 2 Arrêté du 16 juillet 2018 relatif aux épreuves du baccalauréat général à compter de la session de 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Horaires de la voie générale en première et terminale
 
@@ -1393,7 +1359,6 @@ Les élèves en classe de première devront suivre trois enseignements de spéci
 En classe de terminale, ils seront tenus de suivre deux enseignements de spécialité de leur série et pourront choisir deux enseignements optionnels.
 
 <!-- p. 39 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 39 - -->
 
 Horaires de la voie technologique en première et terminale
 
@@ -1406,7 +1371,6 @@ Dans un rapport sur l’avenir de la voie professionnelle remis en février 2018
 [^1]: 1 Céline Calvez et Régis Marcon, « La voie professionnelle scolaire : viser l’excellence », rapport au ministre de l’éducation nationale remis le 22 février 2018.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Le pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins en lycée professionnel atteignait ainsi plus de 20 % en 2017. Une telle situation s’explique en partie par la structure même de cet enseignement. Les axes de transformation proposés (recentrage de la formation autour de certains métiers porteurs, regroupements d’établissements au sein de « campus », etc.) semblent néanmoins y apporter un élément de réponse.
 
@@ -1429,7 +1393,6 @@ Il sera poursuivi en 2019, pour un coût estimé à près de 247 millions d’eu
 Votre rapporteur spécial a déjà indiqué être par principe favorable à cette mesure, qui se rapproche des anciennes « études surveillées ». Il appelle cependant à ce qu’un bilan en soit établi afin, notamment, de s’assurer que ce dispositif bénéficie bien à son « public » cible et ne soit pas à l’origine d’un effet d’aubaine, c’est-à-dire majoritairement sollicité par des élèves ne présentant pas de difficulté scolaire ou sociale particulière.
 
 <!-- p. 41 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 41 - -->
 
 ## 6. Une relance de la politique de l’internat bienvenue mais dont les contours doivent encore être précisés
 
@@ -1452,7 +1415,6 @@ La mise en œuvre du PIA 2 apparaît quant à elle décevante. Si l’enveloppe 
 [^1]: 1 « Grande pauvreté et réussite scolaire », Jean-Paul Delahaye, inspecteur général de l’éducation nationale, mai 2015. 2 Avenant n° 3 du 12 décembre 2014 à la convention du 20 octobre 2010 entre l’État et l’ANRU relative au programme d’investissements d’avenir (action : « Internats de la réussite »), NOR : PRMI1426517X.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Sur ce montant, 12,6 millions d’euros ont été engagés et aucun paiement n’a été effectué. Sur un objectif initial de 5 500 places, ramené à 3 520, 674 seulement sont programmées, dont 300 en collège.
 
@@ -1485,7 +1447,6 @@ Si la demande semble donc globalement satisfaite, selon une étude du cabinet Ca
 [^1]: 1 Convention du 13 février 2017 portant avenant n° 4 à la convention du 20 octobre 2010 entre l’État et l’ANRU relative au programme d’investissements d’avenir (Actions : « Internats d’excellence et égalité des chances » et « Internats de la réussite »), NOR : PRMI1702231X.
 
 <!-- p. 43 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 43 - -->
 
 Si ce chiffre ne correspond évidemment pas au nombre de places en internat à atteindre, il constitue en revanche une indication intéressante sur les perspectives d’évolution de l’internat.
 
@@ -1508,7 +1469,6 @@ Dans son enquête1 remise à la demande de votre commission des finances en appl
 [^1]: 1 Rapport d’information n° 522 (2017-2018) de Gérard Longuet fait au nom de la commission des finances sur l’enquête de la Cour des comptes sur le recours aux personnels contractuels dans l’éducation nationale, déposé le 30 mai 2018. 2 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 En effet, le nombre de prescriptions est passé de 42 000 en 2008 à 172 000 en mars 2018 (+ 310 %). En moyenne, 20 000 mesures d’accompagnement supplémentaires sont prescrites chaque année, nécessitant le recrutement de 6 000 ETP environ.
 
@@ -1531,7 +1491,6 @@ Compte tenu du retard pris dans l’avancement du projet, un audit a été réal
 [^1]: 1 Audition du 30 mai 2018.
 
 <!-- p. 45 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 45 - -->
 
 Le projet SIRHEN a donc fait l’objet d’une refondation en 2015. En particulier, il a été décidé de concentrer ce programme sur les enseignants du premier degré.
 
@@ -1562,7 +1521,6 @@ Lors de son audition par votre commission des finances3, le ministre avait néan
 [^1]: 1 http://www.senat.fr/amendements/2015-2016/163/Amdt_II-153.html 2 Logiciel unique à vocation interarmées de la solde. 3 Audition du 8 novembre 2017.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Un rapport reprenant les principales réalisations 2017 a été adressé par le ministère à la DINSIC en janvier 2018, qui estimait que malgré la refondation du projet, « les défauts de conception initiale du programme, la complexité et les retards accumulés ne permettaient pas d’envisager sa réalisation dans le cadre opérationnel, calendaire et financier fixé ».
 
@@ -1592,7 +1550,6 @@ Coût cumulé de la mise en place d’un système d’information de gestion des
 Votre rapporteur spécial ne peut que se féliciter que le ministre n’ait pas persévéré dans l’erreur en décidant de suivre les mises en garde du Sénat et d’abandonner ce projet coûteux.
 
 <!-- p. 47 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 47 - -->
 
 Il sera néanmoins attentif à l’état d’avancement du remplaçant de SIRHEN et à ce que le coût des développements de ce projet respecte la trajectoire prévue dans le présent projet de loi de finances.
 
@@ -1627,7 +1584,6 @@ Les taux d’insertion professionnelle à sept mois des diplômés de l’enseig
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Par ailleurs, comme le rappelait notre collègue Antoine Karam dans son avis sur les crédits du programme 143 pour 20181, « en 2016, sept mois après la sortie de formation, l’écart en matière de taux d’insertion par rapport aux titulaires d’un diplôme équivalent de l’éducation nationale s’établit à 12,7 points en faveur des titulaires d’un BTSA, et l’écart avec les titulaires d’un baccalauréat professionnel et d’un CAPA respectivement de 18,1 et 5,2 ».
 
@@ -1652,7 +1608,6 @@ Comparaison des taux d’insertion dans l’emploi
 [^1]: 1 Projet de loi de finances pour 2018 : Enseignement scolaire, avis n° 112 (2017-2018) de Jean-Claude Carle et Antoine Karam, fait au nom de la commission de la culture, de l’éducation et de la communication, déposé le 23 novembre 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 49 - -->
 
 <!-- tableau id=p049-t137 pages=49 -->
 - **Titre** : Taux d’insertion professionnelle à 33 mois
@@ -1685,7 +1640,6 @@ Le programme 214 « Soutien de la politique de l’éducation nationale » est c
 Le présent projet de loi de finances prévoit une augmentation du montant des subventions pour charges de service public (SCSP) qui leur seront versées en 2019 à hauteur de + 1,53 millions d’euros (+ 1 %).
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Évolution des subventions versées par l’État aux opérateurs de la mission
 
@@ -1721,7 +1675,6 @@ Le projet annuel de performances pour 2019 rappelle que cette progression est no
 Votre rapporteur spécial regrette que ni les actions visant à contribuer à la maîtrise des dépenses publiques dont la mise en œuvre est demandée par le ministère, ni la diminution des effectifs à hauteur de - 13 ETP (dont - 3 ETP pour le CNED, - 15 ETP pour le Réseau Canopé et + 5 ETP pour le CIEP) n’aient permis de stabiliser, voire de réduire, les crédits consacrés aux opérateurs.
 
 <!-- p. 51 -->
-<!-- entete-page: LES MODIFICATIONS APPORTÉES PAR L’ASSEMBLÉE NATIONALE - 51 - -->
 
 # LES MODIFICATIONS APPORTÉES PAR L’ASSEMBLÉE NATIONALE
 
@@ -1754,12 +1707,10 @@ En seconde délibération, l’Assemblée nationale a adopté, avec l’avis fav
 - 5 683 201 euros en AE comme en CP sur le programme 212 « Soutien de la politique de l’éducation nationale » ;
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 - 994 584 euros en AE comme en CP sur le programme 143 « Enseignement technique agricole ».
 
 <!-- p. 53 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 53 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1778,7 +1729,6 @@ Les mesures du ministre de l’éducation nationale éclairent sa volonté de so
 En contrepartie, il faut des moyens. Sur l’enseignement secondaire, le ministre a été prudent ; on sent qu’il veut mettre de l’ordre mais qu’il n’a pas encore complètement arrêté sa politique. Les classes de moins de dix élèves par enseignant représentent environ 7 % des classes. Cette proportion s’explique notamment par l’organisation territoriale de l’enseignement technique et professionnel et par l’organisation actuelle du baccalauréat qui conduisent à une dispersion extrême des moyens humains et à des effectifs d’élèves réduits.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 En 2019, la maîtrise de l’offre dans l’enseignement secondaire général et technologique passe par deux mesures. La première est la diminution du nombre d’épreuves au baccalauréat, qui permettra la reconquête de semaines scolaires au mois de juin. C’est très important, car les obligations règlementaires de service (ORS) des enseignants s’entendent à l’échelle de la semaine, non de l’année, et, en 2019, les ORS ne seront pas remises en cause, alors que leur annualisation comblerait bien des besoins de remplacement.
 
@@ -1799,7 +1749,6 @@ Le ministère, réalisant que les enseignants sont mal payés en début de carri
 Néanmoins, d’une manière générale, – il y a là une ambiguïté –, la hiérarchisation des revenus liée à l’ancienneté et le poids du secondaire au sein de l’éducation nationale sont tels que l’effort, pour spectaculaire qu’il soit, bénéficie plus aux enseignants en fin de carrière. Ainsi, dans le cadre du protocole « Parcours professionnels, carrières et rémunérations » (PPCR), le surplus touché par un professeur certifié s’élèvera à 10 000 euros s’il est en fin de carrière et à 1 000 euros s’il est débutant.
 
 <!-- p. 55 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 55 - -->
 
 Par ailleurs, le fait de recruter moins permettra, on l’espère, de maintenir le niveau au concours. En outre, les étudiants pourront être associés dès la deuxième année de licence à l’enseignement, avec une indemnisation, ce qui les familiarisera avec leur futur métier. Ces mesures, qui favorisent le recrutement et les vocations, sont peu coûteuses, en raison précisément de cette hiérarchie fondée sur l’ancienneté.
 
@@ -1816,7 +1765,6 @@ Ainsi, le dédoublement des classes de primaire et la généralisation de la sco
 Deuxième partenaire auquel Jean-Michel Blanquer pense insuffisamment : les employeurs et les régions, en partie dépossédées de la formation au profit des branches professionnelles, qui ne connaissent pas la réalité des territoires et des parents. Dans le cadre de la revalorisation de l’enseignement professionnel, il faut remettre autour de la table, avec l’éducation nationale, les élus locaux, les employeurs mais aussi les intercommunalités.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Enfin, je veux évoquer un aspect un peu particulier que l’on commence à observer en milieu urbain. En 1959, les relations entre public et privé ont été réglées au travers d’une sorte de conférence de Yalta, mais, alors que les parents changent, les ratios demeurent. Il faudra en reparler un jour ou l’autre. En particulier, des écoles hors contrat émergent dans les très grandes villes, soit pour raisons de choix pédagogiques soit pour des raisons idéologiques et communautaires. Le ministre fait bien fonctionner son administration mais il est ministre de la France entière, non seulement de son administration. Nous devons interpeller le ministre au sujet de cet isolement face à ces partenaires.
 
@@ -1835,7 +1783,6 @@ M. Vincent Delahaye. – Notre rapporteur général évoquait la constance. Chaq
 Notre rapporteur se réjouit d’une légère diminution de postes d’enseignants, soit 1 850 ETP en moins, mais le tableau d’emploi montre une augmentation de 5 813 emplois, les contrats aidés étant en effet transformés en postes. Au final, les effectifs dans l’éducation nationale augmentent bel et bien.
 
 <!-- p. 57 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 57 - -->
 
 Les résultats scolaires se sont-ils améliorés du fait de l’augmentation de 48 000 postes sous le précédent quinquennat ?
 
@@ -1854,7 +1801,6 @@ M. Éric Bocquet. – Depuis plusieurs années, nous connaissons une crise du re
 M. Gérard Longuet, rapporteur spécial. – En 2018, 400 postes mis au concours du CAPES n’ont pas été pourvus, principalement en mathématiques, en lettres et en langues vivantes. Cet état de fait favorise la diminution des effectifs que j’évoquais tout à l’heure. Les métiers de l’enseignement sont en compétition avec d’autres métiers de services. Ainsi, les formations au numérique reposent en grande partie sur les mathématiques. Or, il faut une grande force de conviction pour préférer gagner moins dans une classe indisciplinée que de gagner plus dans l’ambiance décontractée d’une « start-up », même si les risques de licenciements ne sont ensuite pas minces… Le métier d’enseignant a donc besoin d’être soutenu, tant sur le plan matériel que psychologique : les enseignants ont trop souvent le sentiment d’être seuls. C’est un beau métier mais la matière est difficile et l’environnement incertain, surtout du fait que la hiérarchie tente de s’affranchir de ses responsabilités en demandant aux enseignants d’étouffer les incidents. Sans travail et sans discipline, pas de résultats.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Le primaire compte 3 000 contractuels et le secondaire 30 000. À une époque, la contractualisation permettait d’espérer une titularisation. Aujourd’hui, tel n’est plus le cas : ces emplois sont occasionnels. L’existence de contractuels est l’expression de la crise de cette profession.
 
@@ -1869,7 +1815,6 @@ L’augmentation de 5 813 postes qui figure dans le budget de l’éducation nat
 La scolarisation des enfants handicapés fonctionne assez bien. Les Maisons départementales des personnes handicapées (MDPH) ont augmenté de 300 % les prescriptions d’accompagnement au bénéfice d’enfants handicapés qui sont de plus en plus nombreux : il s’agit d’enfants qui souffrent souvent de problèmes psychologiques, plus que de handicaps physiques. Les MDPH font porter à l’éducation nationale des problèmes qui ne ressortent pas, à proprement parler, de l’éducation. La définition du handicap mériterait peut-être d’être revue.
 
 <!-- p. 59 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 59 - -->
 
 Le Comité CAP 2022 a proposé la création d’un nouveau statut pour les enseignants du secondaire. Depuis, plus rien. Les agrégés assurent 15 heures hebdomadaires tandis que les autres doivent dispenser, en fonction des catégories auxquelles ils appartiennent, 18 ou 21 heures de cours. Nous poserons la question au ministre en séance publique. Dans un rapport que j’ai commis, je proposais d’augmenter les obligations de service à 20 heures hebdomadaires pour les certifiés, les contractuels et les agrégés, hors classes préparatoires aux grandes écoles.
 
@@ -1892,7 +1837,6 @@ Comment seront financées les heures supplémentaires censées améliorer le pou
 Les collectivités locales doivent supporter le coût du dédoublement des classes et de l’abaissement de l’âge de l’instruction obligatoire. Certes, l’État compense grâce à la dotation d’équipement des territoires ruraux (DETR), mais toutes les communes ne sont pas éligibles.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Les territoires ruraux souffrent de postes non pourvus aussi bien dans le primaire que le secondaire.
 
@@ -1921,7 +1865,6 @@ S’agissant des conseils d’administration des établissements publics locaux 
 M. Emmanuel Capus. – Vous avez rapidement abordé la question de la détresse des enseignants confrontés aux problèmes de sécurité et d’incivilité, et de déliquescence de l’autorité. Des moyens complémentaires sont-ils prévus dans le projet de loi de finances pour assurer la sécurité des enseignants face à des classes toujours plus difficiles ?
 
 <!-- p. 61 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 61 - -->
 
 Votre rapport évoque le succès de l’enseignement technique agricole, dont les crédits augmentent moins vite que ceux des autres types d’enseignement, alors qu’il est en profonde mutation. Les sommes qui lui sont allouées sont-elles suffisantes ?
 
@@ -1944,7 +1887,6 @@ Marc Laménie et Jean-François Husson ont évoqué le partenariat avec les coll
 On voit bien la diversité dans la mise en œuvre des politiques publiques sur le territoire national, ce qui agace les parlementaires. Ceux-ci sont confrontés soit à des formules générales dont ils ne mesurent pas nécessairement les effets sur le terrain soit à des problèmes de terrain qui n’intéressent pas l’administration centrale.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - PROJET DE LOI DE FINANCES POUR 2019 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 Le ministre dirige le ministère, mais ce dernier doit bien être le ministère de l’éducation « nationale », une politique déclinée sur l’ensemble du territoire, dans toute sa diversité, avec l’ensemble des partenaires.
 
@@ -1961,7 +1903,6 @@ Patrice Joly souhaite savoir qui paye le dédoublement des classes primaires. Ce
 Fabienne Keller a évoqué la démographie : l’éducation nationale connaît parfaitement les tendances lourdes. Mais la répartition géographique est mal connue. Par ailleurs, les parents sont libres de choisir entre centre-ville et périphérie. Nous souhaitons tous sauver les centres-villes, mais les habitants ne veulent pas y vivre, ce qui a des conséquences sur les établissements scolaires… Par ailleurs, le choix de l’école reste assez libre dans notre pays, entre établissement public et privé et même au sein du public. Nous devons affiner au niveau régional des statistiques nationales que nous maîtrisons bien. En banlieue parisienne, on assiste à des phénomènes d’éviction : certains collèges sont abandonnés, et il sera impossible d’obliger les familles à y inscrire leurs enfants. La démographie doit se marier avec l’idée qu’ont les élus locaux du développement de leurs quartiers.
 
 <!-- p. 63 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 63 - -->
 
 Patrice Joly a également soulevé la question des relations entre le préfet, les élus locaux et la demande scolaire. Les élus disent qu’ils ne sont au courant de rien, les Dasen ne savent pas grand-chose et les préfets encore moins… Le fléchage des crédits d’État pour aider les collectivités locales ne fonctionne pas.
 
@@ -1984,7 +1925,6 @@ Le fort recours aux contractuels, évoqué par Bernard Delcros, touche particuli
 ## Réunie à nouveau le jeudi 22 novembre 2018, sous la présidence de M. Vincent Éblé, président, la commission des finances, après avoir pris acte des modifications introduites par l’Assemblée nationale, a confirmé sa décision de proposer au Sénat l’adoption, sans modification, des crédits de la mission « Enseignement scolaire ».
 
 <!-- p. 65 -->
-<!-- entete-page: LISTE DES PERSONNES ENTENDUES - 65 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 

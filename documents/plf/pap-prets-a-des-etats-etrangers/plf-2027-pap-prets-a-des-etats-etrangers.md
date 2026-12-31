@@ -116,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts à des États étrangers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -161,7 +160,6 @@ La quatrième section est débitée du montant des prêts consentis aux États m
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique de la mission
 
@@ -174,7 +172,6 @@ Ces prêts s’inscrivent dans les orientations de la politique française d’A
 Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi des prêts bilatéraux qui ont été accordés à la Grèce en 2010 afin d’assurer la stabilité financière de la zone euro, avant la mise en place du Fonds européen de stabilité financière (FESF) dès 2010, auquel a succédé le Mécanisme européen de stabilité (MES) en 2012. Ces deux dispositifs se sont substitués aux prêts bilatéraux du programme 854. Si aucun nouveau décaissement de prêt n’est plus mis en œuvre depuis 2012, la mission retrace désormais et jusqu’en 2041, les recettes en remboursement du capital des prêts antérieurement accordés.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -215,7 +212,6 @@ Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi 
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -252,7 +248,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 Le montant attendu en 2027 est de 0 €, la Grèce ayant remboursé en 2024 la totalité des échéances initialement prévues pour 2026, 2027 et 2028 (1,7 Md€). Le montant total de recettes en capital restant à recouvrer, après prise en compte du remboursement prévisionnel anticipé de la Grèce en 2026 (1,49 Md€), est de 4,2 Md€. La dernière échéance de remboursement est actuellement prévue en décembre 2039.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -278,7 +273,6 @@ Le montant attendu en 2027 est de 0 €, la Grèce ayant remboursé en 2024 la t
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -314,7 +308,6 @@ Le montant attendu en 2027 est de 0 €, la Grèce ayant remboursé en 2024 la t
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -340,7 +333,6 @@ Le montant attendu en 2027 est de 0 €, la Grèce ayant remboursé en 2024 la t
 # PROGRAMME 851 : Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -371,7 +363,6 @@ Le programme, doté de crédits évaluatifs, pourra engager jusqu’à 600 M€ 
 ##### INDICATEUR 2.1 : Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -414,7 +405,6 @@ La période de deux ans a été choisie en référence au délai de validité de
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -457,12 +447,10 @@ Numérateur : nombre d’engagements liés au climat sur l’année n-1 ; dénom
 Les prêts du Trésor engagés sur le programme 851 visent à financer des projets d’infrastructures dans des États étrangers relevant de secteurs variés (transport, énergie, eau et assainissement, etc.). Dans le cadre des engagements environnementaux pris par la France, l’accent est mis désormais sur le financement de projets ayant des objectifs climatiques, au sens de l’atténuation et/ou de l’adaptation au changement climatique (selon la méthodologie des marqueurs de Rio). Cet indicateur vise à identifier la part des engagements octroyés pour de tels projets. L’indicateur rend compte de la mobilisation effective des fonds correspondant aux engagements de financement signés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 La prévision actualisée pour 2026 est de 80 %, la quasi-totalité des engagements octroyés en 2025 répondant à un objectif climatique. La cible pour 2027 est de 55 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -491,7 +479,6 @@ La prévision actualisée pour 2026 est de 80 %, la quasi-totalité des engageme
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 <!-- tableau id=p023-t236 pages=23 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -522,7 +509,6 @@ La prévision actualisée pour 2026 est de 80 %, la quasi-totalité des engageme
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -538,7 +524,6 @@ La prévision actualisée pour 2026 est de 80 %, la quasi-totalité des engageme
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ### Dépenses pluriannuelles
 
@@ -578,14 +563,12 @@ La clé prévisionnelle de décaissement des CP est de : 0,5 % la première ann�
 Le montant des autorisations d’engagement sur années antérieures non couvertes par des crédits de paiement au 31 décembre 2026 correspond au montant des prêts à décaisser sur la totalité des protocoles engagés ; il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement, matérialisée par la signature d’accords intergouvernementaux donnant lieu à engagement, ne se concrétiseront pas, soit, dans le cadre d’un appel d’offres avec financement lié, parce que le contrat commercial aura été remporté par des industriels non français, soit, de manière générale, parce que l’État receveur aura choisi d’autres formes de financement (y compris par des banques de développement). De plus, après mise en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volume d’autorisations d’engagement non couvertes la première année par des crédits de paiement. En général seul l’acompte est versé la première année, permettant l’entrée en vigueur du contrat. Cet acompte est pris en charge par le financement dans le cas des prêts concessionnels. L’acompte peut alors couvrir jusqu’à 100 % du montant du contrat. À l’inverse, cet acompte est dû par l’emprunteur dans le cas des prêts directs, dont le montant du prêt ne peut couvrir que 85 % du montant total du contrat.
 
 Enfin, un travail d’apurement des autorisations d’engagement est effectué annuellement afin de ne conserver que des protocoles « vivants », l’objectif étant, ainsi, de fiabiliser le montant des restes à payer.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ### Justification par action
 
@@ -615,7 +598,6 @@ L’engagement juridique de l’État intervient lors de la signature de l’acc
 Pour 2027, 600 M€ sont prévus pour le financement de projets d’infrastructure dans un grand nombre de pays émergents, notamment dans les pays du Maghreb, d’Afrique occidentale et d’Asie, ainsi que des projets de reconstruction des infrastructures en Ukraine. Par ailleurs, l’opportunité de recourir aux prêts, concessionnels ou non, comme instrument de politique industrielle à l’export, permet à nos entreprises d’acquérir des références sur les marchés porteurs grâce à son caractère lié et contribue à la compétitivité de l’offre française à l’international.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les projets concernent principalement les secteurs du transport (trains à grande vitesse, métro, tramway), de l’environnement (secteur de l’eau), de l’énergie (renouvelable) et du numérique.
 
@@ -628,7 +610,6 @@ Pour 2027, le montant de CP prévu (664,9 M€) prend en compte les besoins de f
 # PROGRAMME 852 : Prêts à des États étrangers pour consolidation de dettes envers la France
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -647,7 +628,6 @@ La majorité des restructurations de dette octroyées par la France au cours des
 Depuis novembre 2020, les restructurations multilatérales de la dette des Pays à faible revenu (PFR) sont conduites au titre du « Cadre commun pour les traitements de dette au-delà de l’Initiative de suspension du service de la dette – ISSD »[3], adopté par le G20 et le Club de Paris et permettant d’élargir la coordination entre créanciers aux pays du G20 non membres du Club de Paris, et notamment la Chine, tout en s’appuyant sur les principes qui fondent l’action du Club de Paris : la solidarité, le consensus, le partage d’informations, la prise de décision au cas par cas, la conditionnalité et la comparabilité de traitement, en particulier vis-à-vis des créanciers privés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 Une fois arrêtés au niveau multilatéral, les termes de restructurations décidés dans le cadre du Club de Paris ou du Cadre commun sont déclinés dans des accords bilatéraux conclus entre le pays emprunteur et chaque pays créancier. Les crédits du programme 852 permettent ainsi de mettre en œuvre les opérations de refinancement correspondant aux traitements de dette consentis par la France. Un refinancement consiste à racheter la créance initialement portée par un opérateur (Agence Française de développement, Bpifrance Assurance Export pour les Prêts du Trésor, Banque de France pour un prêt ayant déjà fait l’objet d’une restructuration) et de modifier les conditions de remboursement de la créance conformément à l’accord de restructuration (nouvel échéancier pouvant inclure une éventuelle période de grâce, une nouvelle maturité et un nouveau taux d’intérêt). La Banque de France assure ensuite la gestion des créances restructurées pour le compte de l’État.
 
@@ -670,7 +650,6 @@ janvier et en avril 2021, l’Initiative de suspension du service de la dette (I
 [^3]: [3] Dans le contexte de la crise de la Covid-19, les membres du G20 et du Club de Paris ont décidé en avril 2020 de proposer à 73 PFR éligibles, une suspension de leur service de la dette pour les aider à faire face à d’éventuels problèmes de liquidité (court terme). Prolongée à deux reprises, en
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -705,7 +684,6 @@ Modalités de collecte des données :
 Consultation des analyses de viabilité de la dette du Fonds monétaire international et de la Banque mondiale, actualisées régulièrement et disponibles sur le site internet de ces institutions.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 Les analyses de viabilité de la dette (Debt Sustainability Analysis) classent les Pays à faible revenu (PFR) en trois catégories de risque de surendettement : élevé, moyen ou faible. Dans une vision prospective, on considère que le critère de soutenabilité est rempli pour les pays classés dans les catégories à risque faible de surendettement (aucun dépassement des plafonds d’endettement sur les 20 ans à venir) ou à risque moyen (dépassement des plafonds uniquement en cas de chocs exogènes). En revanche, un pays présentant aujourd’hui des ratios satisfaisants mais étant considéré comme à fort risque de surendettement (dépassement des seuils plafonds dans tous les scénarios étudiés) est considéré comme ne remplissant pas le critère de soutenabilité.
 
@@ -718,7 +696,6 @@ Fin 2025 (analyses de viabilité de la dette mise à jour par le FMI et la Banqu
 Si le risque de crise de la dette de grande ampleur semble contenu, les vulnérabilités liées à l’endettement souverain restent néanmoins élevées, dans un contexte international marqué par un accroissement de liquidité et par une hausse du service de la dette des pays à faible revenu, appelant dès lors à une vigilance continue et au cas par cas de ces situations nationales.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -747,7 +724,6 @@ Si le risque de crise de la dette de grande ampleur semble contenu, les vulnéra
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -778,7 +754,6 @@ Si le risque de crise de la dette de grande ampleur semble contenu, les vulnéra
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -794,7 +769,6 @@ Si le risque de crise de la dette de grande ampleur semble contenu, les vulnéra
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ### Dépenses pluriannuelles
 
@@ -830,7 +804,6 @@ Totaux 11 018 639 0 0 0
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -858,7 +831,6 @@ Pour 2027, 11 018 639 EUR en AE=CP sont prévus pour la suite (et fin) du traite
 # PROGRAMME 853 : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -877,7 +849,6 @@ Depuis 2021, l’opération annuelle de renforcement des fonds propres de l’AF
 Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement par le comptable national des prêts réalisés comme déficit public au sens du traité de Maastricht, à l’exception des opérations de soutien exceptionnel à l’Ukraine et à la Moldavie en 2022 réalisées sur crédits évaluatifs du programme. D’autres programmes du compte de concours financiers (programmes 851 et 852), ainsi que deux autres programmes du ministère de l’économie, des finances et de la souveraineté industrielle et numérique, relevant du budget général, participent à l’aide économique et financière au développement : le programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » et, le cas échéant, le programme 114 « Appels en garantie de l’État » de la mission « Engagements financiers de l’État ». Dans la mesure où les crédits du présent programme complètent les crédits de bonification versés via le programme 110 pour le financement de l’activité de prêts bonifiés de l’AFD, les objectifs structurants et les indicateurs de performance correspondants sont communs aux programmes 110 et 853. Ils sont intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -906,7 +877,6 @@ Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement pa
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p042-t236 pages=42 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -937,7 +907,6 @@ Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement pa
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ## Justification au premier euro
 
@@ -953,7 +922,6 @@ Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement pa
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -993,7 +961,6 @@ Totaux 115 000 000 100 000 000 75 000 000 186 974 249
 Pour mémoire, suite à des travaux menés par la DG Trésor avec le Contrôle général économique et financier, un retrait d’engagement (-783 M€) avait été réalisé en gestion 2025 afin d’ajuster les restes à payer à la réalité de la dépense (correction de l’écart accumulé au fil des années entre les engagements réalisés et les projets toujours actifs et nécessitant des décaissements vers l’AFD).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1019,7 +986,6 @@ Aucune autorisation d’engagement n’est inscrite dans le projet de loi de fin
 # PROGRAMME 854 : Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1036,7 +1002,6 @@ Ce programme a été mis en place en 2010 afin d’accorder des prêts bilatéra
 Conformément à l’accord instituant la « Greek Loan Facility » signée le 8 mai 2010, à son troisième avenant signé le 19 décembre 2012, et à l’échéancier modifié de la Commission européenne, aucun mouvement en recettes n’est théoriquement attendu pour 2027 sur ce compte au titre des remboursements en capital effectués par la Grèce, le pays ayant remboursé par anticipation en décembre 2024 la totalité des échéances initialement prévues pour 2026, 2027 et 2028 (1 710,7 M€). Toutefois, il est possible que la Grèce procède à nouveau en 2027 à un ou des remboursements anticipés en capital sur des échéances ultérieures à celles déjà remboursées, comme observé depuis 2023.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1059,7 +1024,6 @@ FdC et AdP attendus
 LFI 2026 PLF 2027
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p050-t236 pages=50 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1085,7 +1049,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ## Justification au premier euro
 
@@ -1101,7 +1064,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1131,7 +1093,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 ### Justification par action
 

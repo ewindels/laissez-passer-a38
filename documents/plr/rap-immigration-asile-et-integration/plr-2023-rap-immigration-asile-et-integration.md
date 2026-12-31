@@ -123,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Immigration, asile et intégration
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -148,7 +147,6 @@ Malgré ce contexte, le délai de rendez-vous en guichet unique pour demandeurs 
 La mise à niveau du parc d’hébergement des demandeurs d’asile et des réfugiés s’est poursuivie avec la création de la quasi-totalité des 5 900 places dont la création était prévue en LFI 2023, tout comme la montée en charge du dispositif d’orientation régionale des demandeurs d’asile depuis l’Île-de-France vers les autres régions métropolitaines avec 23 504 demandeurs d’asile orientés. En outre, 500 places de sas d’accueil temporaire, cofinancées par le programme 177 ont été créées hors Île-de-France. Ce dispositif a permis d’orienter 3 506 personnes à la suite d’opérations de mises à l’abri. L’année 2023 a également été marquée par la poursuite de la prise en charge des personnes déplacées d’Ukraine, bénéficiaires de la protection temporaire (BPT). Selon EUROSTAT, plus de 1 032 000 personnes ont obtenu une protection temporaire entre janvier et décembre 2023 dans l’ensemble des pays de l’Union. En France, 69 494 autorisations provisoires de séjour (APS) au titre de la protection temporaire étaient en cours de validité au 31 décembre 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Le programme 303 a financé un dispositif d’hébergement dédié, ainsi que le versement de l’allocation pour demandeurs d’asile (ADA). A l’échelle de la mission, les dépenses liées à la crise ukrainienne se sont élevées en crédits de paiement à plus de 326 M€ en 2023.
 
@@ -163,7 +161,6 @@ En dépit des glissements du calendrier européen, les travaux se sont poursuivi
 La délivrance des visas demeure affectée par les effets de la crise sanitaire et la demande pour la France n’a ainsi pas encore retrouvé son niveau d’avant la pandémie. Ce contexte n’a cependant pas affecté le déploiement d’une politique d’attractivité visant à des prises en charge facilitées et des procédures simplifiées pour des publics choisis (« talents », salariés qualifiés, étudiants, etc.), en lien étroit avec les politiques de séjour. La croissance de la demande de titres de séjour des étrangers en France après la crise sanitaire qui a mis sous forte pression les services compétents dans les préfectures et les sous-préfectures, a conduit le gouvernement à renforcer ces services par un plan de renfort 2022-2024 de 400 ETPT, et à initier un programme expérimental de réforme des services étrangers (Persée). L’année 2023 a par ailleurs permis de poursuivre et d’accélérer le déploiement du programme d’administration numérique pour les étrangers en France (ANEF). Dès février 2023, le système d’information NATALI a été généralisé sur l’ensemble du territoire permettant une dématérialisation du traitement des demandes d’accès à la nationalité par voie de décret et l’ouverture du service pour les travailleurs saisonniers et les demandes relatives à la vie privée et familiale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 La politique d’intégration des étrangers primo-arrivants s’est caractérisée en 2023 par la poursuite des actions impulsées par le C2I du 5 juin 2018. Le déploiement de cinq nouveaux marchés par l’OFII a permis de renforcer les exigences qualitatives en termes de formation linguistique. 127 876 contrats d’intégration républicaine (CIR) ont été signés au cours de l’année, soit +16,2 % par rapport à 2022.
 
@@ -182,7 +179,6 @@ L’année 2023 a été marquée par la poursuite et le renforcement des engagem
 En 2023, le nombre de titres étudiants est en augmentation de 21 % avec 338 765 titres détenus pour motif d’études contre 280 074 en 2022. En 2023, avec 101 943 titres de séjour pour études en primo-délivrance, contre 102 134 en 2022, la première place de l’immigration étudiante devant l’immigration familiale dans les motifs de primo-admission au séjour se confirme. S’agissant des titres talents, en 2023, il est constaté une baisse de 4,5 % de la délivrance, qui se concentre sur certains motifs de délivrance et n’affecte pas les nationaux des pays qui ont déjà le plus recours à ce dispositif. Ce constat justifie la nécessité de déployer des stratégies d’attractivité déconcentrées, adaptées aux caractéristiques de chaque pays, et intégrées aux plans d’action des ambassades. Dans le même temps, la loi du 26 janvier 2024 pour contrôler l’immigration, améliorer l’intégration a apporté une simplification des cartes talent et a par ailleurs, créé une nouvelle catégorie de Talent pluriannuelle portant la mention « Talent professions médicales et de la pharmacie ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 Concernant la politique d’intégration, les nouveaux marchés des prestations de formation civique, de positionnement et de formation linguistiques du CIR pour la période 2022-2024 sont entrés en vigueur au 1er janvier 2022. Le taux d’atteinte du niveau A1 du cadre européen commun de référence pour les langues (CECRL) à l’issue des formations linguistiques du CIR s’établit à 70,1 % (hors Mayotte), en progression de 3 points par rapport à 2022.
 
@@ -228,7 +224,6 @@ Mode de calcul :
 - [(Nombre de prestataires de formation linguistiques ayant obtenu 15/20 lors des audits soit des critères du cahier des charges respectées à 75 %) / (Nombre total de prestataires de formation linguistiques audités)] *100
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 Modalité d’interprétation :
 
@@ -261,7 +256,6 @@ Ministère de l’Intérieur – Direction centrale de la police aux frontières
 Mode de calcul : L’indicateur 3.1 comptabilise les retours forcés exécutés et exclut les retours volontaires. Les retours forcés comptabilisent, parmi les éloignements non aidés, les étrangers effectivement éloignés du territoire national (hors outre-mer) en application d’une mesure d’éloignement administrative (arrêté préfectoral de reconduite à la frontière, obligation de quitter le territoire français, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire) hors toute forme de retours aidés, qui sont financés par l’OFII, et hors retours spontanés. Les éloignements forcés comprennent les renvois des ressortissants de pays de l’Union européenne et les renvois des ressortissants des pays tiers hors Union européenne, ainsi que les remises Schengen et Dublin. La part des retours forcés de ressortissants de pays tiers correspond au pourcentage des retours forcés en dehors de l’Union européenne des ressortissants des pays tiers dans les éloignements non aidés, hors retours spontanés et renvois volontaires.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -295,7 +289,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -327,7 +320,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -371,7 +363,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 303 : Immigration et asile
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -396,7 +387,6 @@ En matière d’hébergement, la loi de finances pour 2023 prévoyait la créati
 Face à l’augmentation de la présence à la rue en région parisienne, le Gouvernement a décidé de davantage structurer les mises à l’abri des personnes qui ne peuvent être prises en charge par les dispositifs franciliens. 500 places de sas financées à parts égales par les programmes 303 et 177, ont ainsi été créées en métropole. La création de places supplémentaires de centres d’accueil et d’évaluation des situations (CAES) a permis de soutenir le mécanisme d’orientation directive qui permet de mieux répartir sur le territoire les demandeurs d’asile. Au 31 décembre 2023, plus de 57 000 demandeurs d’asile ont été orientées depuis l’Île-de-France vers les autres régions, permettant d’augmenter le nombre de demandeurs d’asile hébergés dans le dispositif national d’accueil (DNA).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Pour la deuxième année consécutive, deux dépenses liées à l’accueil des personnes déplacées d’Ukraine ont été prises en charge par le programme 303 : l’ADA à laquelle sont éligibles les BPT et des places d’hébergement ad hoc accessibles aux personnes ne pouvant être orientées vers d’autres solutions.
 
@@ -419,7 +409,6 @@ Ce déploiement s’est accompagné d’une généralisation des contrôles séc
 En matière de séjour, après la crise sanitaire liée à l’épidémie de COVID qui a mis sous forte pression les services chargés dans les préfectures et les sous-préfectures du séjour, la croissance de la demande de titres se poursuit. Le Gouvernement a donc engagé d’une part, le renforcement de ces services via notamment un plan de renfort d’effectif 2022-2024 de 400 ETPT pour le séjour et d’autre part, l’initiation d’un programme expérimental de réforme des services étrangers (Persée) visant à tester des modèles d’organisation innovants.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 L’année 2023 a également permis de poursuivre et d’accélérer le déploiement du programme d’administration numérique pour les étrangers en France (ANEF). En particulier, une réforme d’ampleur a été menée en matière d’immigration professionnelle, avec la dématérialisation de la démarche d’autorisation de travail et la création des plateformes « main d’œuvre étrangère » et l’ouverture du service pour les travailleurs saisonniers et les demandes relatives à la vie privée et familiale. En matière de lutte contre l’immigration irrégulière, les circulaires du ministre de l’intérieur des 3 août et 17 novembre 2022 ont organisé la priorisation de l’éloignement et du placement en rétention des étrangers représentant une menace pour l’ordre public. 5 653 étrangers en situation irrégulière (ESI) présentant un tel profil ont été éloignés en 2023, soit une augmentation de +56 % par rapport à 2022. En outre, 4 318 individus présentant ce type de profil ont été éloignés à partir des CRA en 2023, contre 3 606 en 2022 (+20 %). Ces profils représentaient 82,3 % des retenus en 2023.
 
@@ -450,7 +439,6 @@ L’objectif d’augmentation des capacités de rétention s’est enfin déjà 
 ##### INDICATEUR 3.2 : Nombre d'éloignements et de départs aidés exécutés
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -495,7 +483,6 @@ Cet indicateur est sensible à l’évolution des flux de demande d’asile qui 
 Le taux d’hébergement des demandeurs d’asile éligibles s’établit à 61 % pour l’année 2023. Il est en hausse de trois points par rapport à 2022 grâce à la réduction des places indisponibles et à la maîtrise du nombre de places vacantes. Le résultat est toutefois inférieur à la cible initiale du PAP 2023 (70 %) mais supérieure à la cible révisée en PAP 2024 (59 %). La prévision du PAP 2023 (70 %) se fondait notamment sur une réduction significative de la présence indue des déboutés et des réfugiés qui malgré une légère baisse est restée élevée.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -534,7 +521,6 @@ Les objectifs de présence indue ayant été fixés à 4 % pour les déboutés e
 Le taux d’occupation par des demandeurs d’asile et les autres personnes autorisées s’établit à 79 %. La cible initiale était de 84 %, révisée en PAP 2024 à 79 %. La prévision initiale reposait sur une réduction de la présence indue des réfugiés et des déboutés. La présence indue a diminué en 2023 mais dans des proportions moins importantes que prévues. Elle s’établit ainsi en fin d’année 2023 à 12,1 % pour les bénéficiaires d’une protection internationale (12,5 % en décembre 2022) et à 6,5 % pour les déboutés du droit d’asile (8,3 % en décembre 2022). Le taux de vacance s’est élevé à 2,5 %.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### OBJECTIF 2 – Réduire les délais de traitement de la demande d'asile
 
@@ -581,7 +567,6 @@ Numérateur : nombre de transferts réalisés en application du règlement (UE) 
 Dénominateur : nombre d’accords de prise en charge ou reprise en charge reçus par la France.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 Modalités d’interprétation
 
@@ -622,7 +607,6 @@ Ministère de l’Intérieur – Direction centrale de la police aux frontières
 Mode de calcul : L’indicateur 3.1 comptabilise les retours forcés exécutés et exclut les retours volontaires. Les retours forcés comptabilisent, parmi les éloignements non aidés, les étrangers effectivement éloignés du territoire national (hors outre-mer) en application d’une mesure d’éloignement administrative (obligation de quitter le territoire français, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire) hors toute forme de retours aidés, qui sont financés par l’OFII, et hors retours spontanés. Les éloignements forcés comprennent les renvois des ressortissants de pays de l’Union européenne et les renvois des ressortissants des pays tiers hors Union européenne, ainsi que les remises Schengen et Dublin. La part des retours forcés de ressortissants de pays tiers correspond au pourcentage des retours forcés en dehors de l’Union européenne des ressortissants des pays tiers dans les éloignements non aidés, hors retours spontanés et renvois volontaires.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -665,7 +649,6 @@ Le nombre de retours aidés exécutés comptabilise :
 Le dispositif des retours aidés participe également à la politique de la lutte contre l’immigration irrégulière. Par ailleurs, il convient de souligner la progression très dynamique des retours aidés (+32,7 %), grâce notamment à la réforme du régime mise en place par l’arrêté du 9 octobre 2023, qui modifie le dispositif pour le rendre plus incitatif (revalorisation des montants de l’aide et mécanisme de dégressivité incitatif), tout en renforçant le caractère durable du retour. Les éloignements à partir des DPAR ont connu une hausse de 32,8 % par rapport à 2022. Les aides au départ versées, qui incluent l’ensemble des personnes concernées, sont passées de 4 979 en 2022 à 6 746 en 2023 (source : OFII).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -712,7 +695,6 @@ Le dispositif des retours aidés participe également à la politique de la lutt
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -751,7 +733,6 @@ Le dispositif des retours aidés participe également à la politique de la lutt
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t222 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -789,7 +770,6 @@ Le dispositif des retours aidés participe également à la politique de la lutt
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -834,7 +814,6 @@ Le dispositif des retours aidés participe également à la politique de la lutt
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -881,7 +860,6 @@ Le dispositif des retours aidés participe également à la politique de la lutt
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ## Justification au premier euro
 
@@ -930,7 +908,6 @@ Le programme 303 peut bénéficier des ressources des fonds européens au titre 
 - de dépenses de fonctionnement et d’investissement au titre de l’assistance technique à la gestion de ces fonds, le REM et de la mise en place de systèmes d’information concourant à l’exercice des missions de la direction.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, le programme a bénéficié de rattachements de fonds de concours pour un montant de 18,8 M€ en AE et en CP (FAMI, FSI, IGFV, REM et fonds britanniques).
 
@@ -968,7 +945,6 @@ Le programme 303 porte également les crédits du Réseau européen des migratio
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ### Dépenses pluriannuelles
 
@@ -1017,7 +993,6 @@ En 2023, le programme 303 a participé au financement de l’ANEF (hors AGDREF, 
 - mettre en œuvre de véritables parcours pour les étrangers qui arrivent en France de façon régulière et souhaitent s’y installer ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 - garantir l’exercice du droit d’asile en renforçant le pilotage et en optimisant l’organisation et le fonctionnement de l’administration ;
 
@@ -1052,7 +1027,6 @@ Néanmoins, ces économies résulteront bien de la réduction des indus sur l’
 Le système d’information AEF permettra également une dématérialisation des archives ainsi qu’une réduction du nombre de passages physique des usagers en préfecture ainsi qu’une forte diminution des files d’attente.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t171 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1086,7 +1060,6 @@ Le système d’information AEF permettra également une dématérialisation des
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1114,7 +1087,6 @@ S’agissant des systèmes d’information liés à la délivrance des visas, le
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t167 pages=37 -->
 - **Titre** : ACTION 02 – Garantie de l'exercice du droit d'asile
@@ -1158,7 +1130,6 @@ Avec les fonds de concours dont les fonds européens, l’exécution a atteint 1
 Les dépenses pour l’accueil et l’hébergement des réfugiés d’Ukraine ont été couvertes par l’ouverture de 339 M€ en AE et CP en loi de finances de fin de gestion pour 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 Les besoins en trésorerie ont été couverts par :
 
@@ -1197,7 +1168,6 @@ La réserve de précaution (4,6 M€ en AE et CP dont 2,5 M€ pour « France as
 Ces subventions ont permis de financer principalement les dépenses de personnel de l’établissement qui se sont élevées à 65,8 M€ selon le compte financier. Ces dépenses représentent plus de 66 % des dépenses exécutées. Elles ont progressé de 4,6 M€ par rapport à 2022. L’exécution tient compte des mesures salariales interministérielles annoncées par le ministre de la transformation et de la fonction publiques dont le coût s’est élevé à 0,74 M€ (revalorisation du point d’indice de 1,5 %, indemnité exceptionnelle « inflation », revalorisation de la prise en charge du transport collectif des agents à 75 % au lieu de 50 % et mesures spécifiques dites « bas de grille »). Elle tient aussi compte du recrutement de 8 agents à la division de la protection chargée d’établir les actes d’état civil des personnes protégées.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 Les subventions couvrent également les dépenses de fonctionnement liées à l’activité de l’établissement, en particulier les frais d’interprétariat lors des entretiens de demande d’asile et les frais des 80 missions hors les murs qui ont mobilisé des officiers de protection en métropole et en outre-mer pour des missions foraines d’instruction ainsi qu’en Europe et en Afrique pour des missions préparatoires à des opérations de réinstallation et de relocalisation réalisées au titre de la solidarité. Selon les données du compte financier, les dépenses d’activité et de support se sont élevées à 32,6 M€ contre 31,8 M€ en 2022. L’année 2023 a été marquée par la finalisation d’un projet de prise à bail au sein de l’immeuble « Périgares » où est installé le siège de l’établissement à Fontenay-sous-Bois. Ces nouvelles emprises permettront, lorsque les travaux d’aménagement seront achevés, de regrouper sur un site unique l’ensemble des services. L’impact de cette opération a été pris en compte dans le cadre d’un budget rectificatif voté par le conseil d’administration le 5 juillet 2023. Ce budget rectificatif a également entériné une augmentation des dépenses d’activité au titre des frais postaux, des frais irrépétibles ainsi que des fonctions support (logistique et informatique).
 
@@ -1222,7 +1192,6 @@ Les allocations versées par l’ASP en 2023, toute population éligible confond
 L’allocation a été versée à 100 939 individus en moyenne à un coût mensuel moyen de 229 €. Le nombre d’individus bénéficiaires a diminué dans un premier temps : de 102 379 en janvier, il est passé à 96 649 en août. À partir de septembre, il a augmenté pour atteindre un pic à 104 058 individus en novembre. Cette augmentation s’explique par l’accélération des enregistrements de demandes d’asile en guichet unique (GUDA) à partir de septembre qui a conduit au plus haut niveau d’enregistrement mensuel constaté à ce jour en guichet unique (14 164 premières demandes avec mineurs enregistrées en novembre).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant additionnel versé aux allocataires auxquels aucune place d’hébergement ne peut être proposée, représente 8,3 M€ par mois en moyenne, soit au total 99,5 M€ en 2023. En moyenne, il a été versé à 29 096 individus en 2023.
 
@@ -1251,7 +1220,6 @@ Dans le cadre de la convention du 15 septembre 2009, la gestion de l’ATA a ét
 Depuis le 1er septembre 2017, les personnes sont orientées vers les dispositifs de droit commun : d’une part, le revenu de solidarité active (RSA) pour les personnes âgées de 25 ans ou plus et d’autre part, le parcours d’accompagnement contractualisé vers l’emploi et vers l’autonomie (PACEA) pour les personnes âgées de moins de 25 ans. Les personnes qui percevaient l’ATA au 1er septembre 2017 continuent à en bénéficier jusqu’à l’expiration de leurs droits.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 Le nombre de bénéficiaires de l’ATA a continué à diminuer en 2023. Selon Pôle emploi, l’allocation a été versée à 250 allocataires en moyenne. Le nombre d’allocataires avoisinait 200 personnes en décembre 2023. Le montant journalier de l’ATA a été revalorisé de 12,60 € à 12,80 euros, à compter du 1er avril 2023 dans le cadre du décret n° 2023-301 du 22 avril 2023. La subvention versée à Pôle emploi en 2023 s’élève à 1,0 M€. Ce montant correspond aux sommes dues de février à novembre 2023 ainsi qu’aux avances de décembre 2023 et janvier 2024.
 
@@ -1282,7 +1250,6 @@ L’exécution 2023 s’élève à 157,9 M€ en AE et à 60,8 M€ en CP. Elle 
 La revalorisation de 3 % des salariés du secteur privé non-lucratif que le ministre des solidarités, de l’autonomie et des personnes handicapées avait annoncée le 15 septembre 2022, a été financée (avec son effet rétroactif au 1er juillet 2022) notamment grâce aux moindres dépenses générées par l’ouverture progressive des nouvelles places de CAES créées pendant l’année. Elle représente en moyenne un surcoût journalier de 0,45 € par place.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution intègre en outre le coût des 500 places de sas temporaires ouvertes en 2023 pour conduire des opérations de mise à l’abri de l’Île-de-France vers les autres régions métropolitaines (hors Corse et Hauts-de-France). Les dépenses de ce dispositif ont été prises en charge à parts égales par les programmes 303 et 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables ». Elles s’élèvent au total à 5,2 M€ pour les deux programmes (dont 0,3 M€ de travaux pour faciliter l’installation rapide de ces places). Sur ces 5,2 M€, 2,6 M€ ont été exécutés sur le programme 303.
 
@@ -1307,7 +1274,6 @@ L’exécution de l’HUDA s’élève à 839,5 M€ en AE et à 533 M€ en CP.
 - 2,3 M€ en AE et 0,8 M€ en CP pour la spécialisation en métropole de 159 places pour les femmes victimes de violence et de la traite des êtres humains qui ont bénéficié d’un surcoût journalier de 13 € ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 - 25,6 M€ en AE et 15,7 M€ en CP pour 1 374 places en outre-mer complétées par des nuitées hôtelières, pour un montant de 3,7 M€ (2,9 M€ en Guyane, 0,4 M€ à la Réunion, 0,2 M€ à la Martinique et 0,2 M€ à Mayotte). La Guyane, malgré l’allocation de 900 places supplémentaires inscrites en loi de finances, a rencontré des difficultés pour fluidifier son parc d’hébergement, ce qui l’a obligée à mobiliser des places d’hôtel pour compenser les places occupées indûment par des réfugiés ou des déboutés. Il faut également préciser que les enregistrements de premières demandes d’asile, soutenus par le dynamisme de la demande haïtienne, ont augmenté en Guyane de 106 % en 2023 par rapport à 2022.
 
@@ -1326,7 +1292,6 @@ L’hébergement financé par le programme 303 a correspondu à une première é
 Le programme 177 a financé l’accès au logement et la mobilisation de l’offre d’hébergement citoyen. S’agissant du programme 303, le nombre de places mobilisées a progressivement diminué au cours de l’année, passant de 19 500 en janvier à 13 187 en décembre. Le taux d’occupation, qui s’établissait à 74 % en janvier, a atteint 79 % en décembre. La fermeture des sites les plus coûteux a été priorisée dans de nombreuses régions, comme l’Île-de-France. Au premier semestre, le coût journalier moyen s’est élevé à 32,50 €. Au second semestre, la fermeture des sites les plus coûteux a de nouveau été recherchée. L’échéance de la plupart des conventions ayant été fixée au 30 juin, des appels à projets locaux ont été diffusés afin de garantir un minimum de compétition et rechercher le meilleur coût journalier possible au second semestre. Ce coût journalier a avoisiné 30 € au second semestre, en baisse mais au-dessus de l’objectif qui avait été fixé à 25 €.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 Au total, les dépenses d’hébergement des BPT d’Ukraine ainsi que les accueils de jour et les transports (point 3.1) ont représenté 147,5 M€ en AE et 148,4 M€ en CP.
 
@@ -1363,7 +1328,6 @@ L’exécution 2023 correspond ainsi à :
 À partir du 1er janvier 2024, les paiements aux porteurs de projet autres que le programme 303 par l’autorité de gestion seront directement réalisés via les comptes de tiers. Ainsi, seuls les crédits dont le programme est porteur de projet seront rattachés au programme 303.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t167 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Lutte contre l'immigration irrégulière
@@ -1403,7 +1367,6 @@ En 2023, les fonds de concours rattachés à l’action 3 atteignent 44,7 M€.
 Le plan d’action volontariste institué par la circulaire du 10 janvier 2023, impliquant la mobilisation de l’ensemble des leviers organisationnels (ressources humaines, programmation des travaux, rehaussement du niveau de sécurisation des bâtiments) pour améliorer l’effectivité des places de rétention disponibles, en lien avec la Direction nationale de la police aux frontières, a permis en 2023 une augmentation du taux d’occupation en CRA passant de 84,7 % à 90,27 %. Parmi les personnes placées en rétention, 82,3 % sont des étrangers en situation irrégulière connus pour troubles à l’ordre public. Dès lors, la forte augmentation du nombre de placements (+7,2 %) corrélée avec le changement des profils des retenus ont eu pour conséquence une augmentation des dépenses de fonctionnement hôtelier à hauteur de 26 % en CP (31,52 M€ en 2023 contre 24,98 M€ en 2022) et des dépenses d’entretien immobilier en augmentation de 11 % (8,5 M€ en CP en 2023 contre 7,6 M€ en CP en 2022). Il doit être par ailleurs relevé que la durée moyenne de rétention en métropole est passée de 27 jours en 2022 à 30 jours en 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 Le nombre d’assignations à résidence a augmenté de 27,5 % entre 2022 et 2023 (24 767 personnes assignées en 2023 contre 19 427 en 2022) ce qui se traduit par une augmentation des dépenses en AE de 3,3 %.
 
@@ -1434,7 +1397,6 @@ Par ailleurs, des opérations de mise aux normes en matière de sécurisation, d
 Les dépenses d’intervention couvrent trois domaines : la prise en charge sanitaire des étrangers dans les CRA, LRA et ZA ; le financement des dispositifs sanitaires du Calaisis et du Dunkerquois, ainsi que l’accompagnement juridique et social destiné à garantir aux étrangers en instance d’éloignement l’exercice effectif de leurs droits.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 ##### 1 – Dépenses d’intervention sanitaire
 
@@ -1461,7 +1423,6 @@ Des fonds versés par le Royaume-Uni, dans le cadre du traité de Sandhurst, rel
 À partir du 1er janvier 2024, les paiements aux porteurs de projet autres que le programme 303 par l’autorité de gestion seront directement réalisés via les comptes de tiers. Ainsi, seuls les crédits dont le P303 est porteur de projet seront rattachés au programme 303.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t167 pages=48 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Soutien
@@ -1493,7 +1454,6 @@ L’année 2023 a notamment été marquée :
 -pour France Visas, par une consolidation du développement du programme qui a achevé son déploiement dans tous les postes consulaires, avec des migrations lourdes. Une solution spécifique pour les JOP a par ailleurs été totalement développée et réalisée en lien avec le COJO. Enfin, le programme a été migré sur le cloud Pi Gen 2 ministériel en fin d’année.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 -pour le programme ANEF, par un important décalage de 2022 sur 2023, la généralisation de NATALI, la mise en œuvre du module B mineur rejoignant D.
 
@@ -1535,7 +1495,6 @@ Les dépenses de fonctionnement du réseau européen des migrations (REM) atteig
 Enfin, les dépenses de fonctionnement de l’autorité responsable au titre de la gestion du fonds asile, migration et intégration (FAMI) et du fonds sécurité intérieure (FSI) sont de 0,4 M€ en AE et CP, dont 0,3 M€ en AE et CP de fonds de concours. À noter, une dépense d’investissement (0,02 M€ en AE) concerne l’achat d’un véhicule dont le renouvellement s’est avéré nécessaire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2 – Systèmes d’information
 
@@ -1562,7 +1521,6 @@ Concernant les SI Visas, un système de supervision sur BIONET a été prévu da
 Un maximum d’opérations techniques a été automatisé et fiabilisé ainsi que l’alimentation et la mise à jour du système central Eurodac tout en permettant à la partie française du système Eurodac (PFSE) de recevoir les nouvelles données prévues par le futur règlement EURODAC recast (en voie d’adoption) et de s’interconnecter avec d’autres systèmes d’information, notamment européens.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 ##### Exécution 2023 (CP) : 0,6 M€ de dépenses de fonctionnement et 0,1 M€ de dépenses d’investissement
 
@@ -1579,7 +1537,6 @@ Les dépenses de fonctionnement de l’autorité responsable au titre de la gest
 À partir du 1er janvier 2024, les paiements aux porteurs de projet autres que le programme par l’autorité de gestion seront directement réalisés via les comptes de tiers. Ainsi, seuls les crédits dont le P303 est porteur de projet seront rattachés au programme 303.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1622,7 +1579,6 @@ Enfin :
 -L’AFPA a bénéficié de plus de 2,3 M€ de crédits de paiement au titre des places de CAES situées dans ses locaux.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -1660,7 +1616,6 @@ Enfin :
 L’écart entre la prévision et la réalisation du plafond d’emplois s’explique par des vacances de postes au premier semestre, en particulier de catégorie A, qui n’ont pu être comblées, dans leur quasi-intégralité, qu’au second semestre.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -1677,7 +1632,6 @@ Cette tendance constatée en 2023 se vérifie également en outre-mer. Au total,
 Dans ce contexte, l’OFPRA a rendu près de 136 800 décisions en 2023, soit un niveau d’activité supérieur de 1,7 % à celui de 2022 (134 513 décisions). Le taux de protection s’établit à 32,8 %, contre 29,2 % en 2022 (44,9 % après recours devant la Cour nationale du droit d’asile). Cette hausse du taux de protection s’explique notamment par le poids, dans le total des décisions, de nationalités à taux de protection élevé. Avec 53 370 dossiers au 31 décembre 2023, le stock de dossiers en instance est en légère augmentation par rapport à la fin 2022 (47 300 dossiers). Toutefois, la structure du stock reste maîtrisée : la part des dossiers de plus d’un an qui avait progressivement diminué en 2022 s’est maintenue entre 3 % et 4 % du total depuis le début de l’année. En outre, sur la même période, la part des dossiers de moins de deux mois est passée de 35 % à 44 % en moyenne. Cette gestion maîtrisée du stock se traduit également dans l’orientation à la baisse du délai moyen d’instruction, qui atteint un niveau historiquement bas : il s’établit en effet à 127 jours pour l’ensemble de l’année 2023, contre 159 jours en 2022 et 261 jours en 2021. En 2023, l’OFPRA a effectué 80 missions hors de ses locaux (71 en 2022) : 47 missions foraines d’instruction en métropole et outre-mer, ainsi que 10 missions de relocalisation dans 4 pays (Chypre, Espagne, Grèce et Malte) et 23 missions de réinstallation dans 9 pays (Cameroun, Égypte, Éthiopie, Jordanie, Liban, Niger, Rwanda, Tchad et Turquie).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 ##### La protection juridique et administrative des bénéficiaires de la protection internationale
 
@@ -1698,7 +1652,6 @@ Le déploiement de ces pôles donnera à l’OFPRA de nouvelles implantations te
 Sur le site principal de l’OFPRA à Fontenay-sous-Bois, le regroupement des services actuellement répartis sur deux sites distincts géographiquement a été initié en 2023. Cette opération devrait être finalisée en 2024.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t165 pages=56 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1724,7 +1677,6 @@ Sur le site principal de l’OFPRA à Fontenay-sous-Bois, le regroupement des se
 In fine ce sont 97 298 559 € de SCSP qui ont été versés à l’OFPRA et 1 781 250 € de SCI. La divergence entre SCI et « dotation en fonds propres » apparaissant dans le tableau ci-dessus tient à la création récente de la catégorie de dépense 53 (subvention pour charges d’investissement) qui a conduit à des corrections d’écritures incomplètes dans Chorus. 0,07 M€ ont également été versés à l’OFPRA au titre des crédits FAMI.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -1770,7 +1722,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t151 pages=58 -->
 - **Titre** : TRÉSORERIE
@@ -1822,7 +1773,6 @@ Au compte financier 2023, le point de sortie de la trésorerie est de 18,84 M€
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t151 pages=59 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -1880,7 +1830,6 @@ Au compte financier 2023, le point de sortie de la trésorerie est de 18,84 M€
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1906,7 +1855,6 @@ Au compte financier 2023, le point de sortie de la trésorerie est de 18,84 M€
 # : Intégration et accès à la nationalité française
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1933,7 +1881,6 @@ La signature du CIR implique le suivi d’une formation civique pour s’appropr
 L’étranger qui le souhaite peut poursuivre son parcours d’apprentissage du français en suivant les formations linguistiques (100 heures) proposées par l’Office français de l’immigration et de l’intégration (OFII) pour atteindre le niveau A2. Ce niveau est l’une des conditions de délivrance de la carte de résident. Il peut ensuite bénéficier gratuitement d’une formation linguistique de niveau B1 de 100 heures.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 Dans la continuité des mesures décidées le lors du C2I en 2018, de nouvelles mesures ont conforté l’ambition de cette politique de l’intégration :
 
@@ -1950,7 +1897,6 @@ Dans la continuité des mesures décidées le lors du C2I en 2018, de nouvelles 
 Enfin, les crédits du programme 104 participent à la mise en œuvre du plan de transformation des foyers de travailleurs migrants (FTM) en résidences sociales piloté par le délégué interministériel pour l’hébergement et l’accès au logement (DIHAL).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ACCOMPAGNEMENT ET INTÉGRATION DES RÉFUGIÉS
 
@@ -1979,7 +1925,6 @@ Cette politique, concertée et travaillée en étroite collaboration avec le DIA
 Par ailleurs, la DIAIR porte le volet national de l’initiative Marianne, initiative présidentielle en faveur des défenseurs des droits humains. Elle gère ainsi l’accueil en France pour une durée de 6 mois des lauréats. La DIAIR a également développé le portail numérique « Pour l’Ukraine », plateforme d’information à destination de la société civile.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1998,7 +1943,6 @@ Par ailleurs, la DIAIR porte le volet national de l’initiative Marianne, initi
 ##### INDICATEUR 2.1 : Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2040,7 +1984,6 @@ L’indicateur « taux de conformité » peut évoluer en fonction du nombre de 
 Le taux d’atteinte du niveau A1 des bénéficiaires d’une formation linguistique prescrite dans le cadre du CIR a progressé de 0,9 points en 2023. Hors Mayotte, où les forfaits de formation linguistique relèvent de dispositions spécifiques, le résultat est de 70 %, soit une progression de près de 3 points. Dans cette deuxième année de mise en œuvre des nouveaux marchés de positionnement linguistique et de formation linguistique, les prestataires se sont désormais bien appropriés les outils et la mallette pédagogique. La progression limitée de l’indicateur s’explique toutefois par l’augmentation importante du nombre de bénéficiaires de la protection internationale parmi les signataires de CIR (+40 % en 2023). Ces publics, souvent peu alphabétisés et éloignés de la langue, constituent une population particulièrement vulnérable.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 ##### Indicateur « Taux de conformité aux exigences de la grille d’évaluation des modules de formation constaté pour les prestataires audités »
 
@@ -2075,7 +2018,6 @@ Compte tenu des données disponibles dans le système d’information de l’op�
 Les travaux relatifs aux échanges de données automatisées entre l’OFII et Pôle emploi se sont poursuivis en 2023 avec comme objectif l’amélioration de l’effectivité de l’orientation vers le service public de l’emploi (SPE). Néanmoins, l’inscription du signataire du CIR auprès du SPE relève avant tout d’une décision individuelle de celui-ci.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2125,7 +2067,6 @@ Le taux de sortie positive en logement pérenne et en emploi ou en formation des
 Périmètre : France métropolitaine (hors Corse)
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 Mode de calcul :
 
@@ -2173,7 +2114,6 @@ La durée moyenne d’instruction d’un dossier de naturalisation est établie 
 Numérateur : somme des délais de traitement des dossiers de demande de naturalisation selon l’issue du dossier traité.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 Dénominateur : nombre total de dossiers traités selon l’issue positive ou négative de la demande.
 
@@ -2192,7 +2132,6 @@ Le système d’information de gestion des naturalisations permet d’évaluer l
 S’agissant des décisions favorables, le délai moyen d’instruction (309 jours) est supérieur de 3 % à la prévision initiale (300 jours) en raison de la constitution d’un stock intermédiaire de dossiers au service central de l’état civil du MEAE qui allonge la durée moyenne d’instruction des dossiers de naturalisation avant publication des décrets au Journal Officiel. Pour les décisions défavorables, le délai moyen d’instruction (138 jours) est supérieur de 6 % à la prévision initiale (130 jours) pour des raisons conjoncturelles liées notamment au déstockage de dossiers anciens par les plateformes d’accès à la nationalité française.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 ## Présentation des crédits
 
@@ -2243,7 +2182,6 @@ S’agissant des décisions favorables, le délai moyen d’instruction (309 jou
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2286,7 +2224,6 @@ S’agissant des décisions favorables, le délai moyen d’instruction (309 jou
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t222 pages=73 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2324,7 +2261,6 @@ S’agissant des décisions favorables, le délai moyen d’instruction (309 jou
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2366,7 +2302,6 @@ S’agissant des décisions favorables, le délai moyen d’instruction (309 jou
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t136 pages=75 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -2405,7 +2340,6 @@ S’agissant des décisions favorables, le délai moyen d’instruction (309 jou
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2452,7 +2386,6 @@ Le programme 104 bénéficie des ressources du fonds européen FAMI au titre de 
 La direction générale des étrangers en France est autorité responsable de ce fonds.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 Le FAMI contribue à la gestion des flux migratoires et à la mise en œuvre, au renforcement et au développement de la politique commune en matière d’asile ainsi qu’en matière d’immigration.
 
@@ -2474,7 +2407,6 @@ Le programme 104 a exécuté 41 M€ en AE et en CP (dont 32,1 M€ de cas spéc
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t171 pages=78 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2508,7 +2440,6 @@ Le programme 104 a exécuté 41 M€ en AE et en CP (dont 32,1 M€ de cas spéc
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 ### Justification par action
 
@@ -2553,7 +2484,6 @@ Aucun crédit de fonds de concours n’a été versé à l’OFII via cette acti
 À partir du 1er janvier 2024, les paiements aux porteurs de projet autres que le programme seront directement réalisés via les comptes de tiers. Ainsi, seuls les crédits dont le P104 est porteur de projet seront rattachés au programme 104.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t167 pages=80 -->
 - **Titre** : ACTION 12 – Intégration des étrangers primo-arrivants
@@ -2589,7 +2519,6 @@ La sous-consommation en AE et CP est principalement due au déploiement progress
 87 % des crédits exécutés en AE l’ont été au niveau local.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 Concernant les actions visant l’ensemble des étrangers primo-arrivants, l’accompagnement global et vers l’emploi représente près de 71 % de ces actions.
 
@@ -2622,7 +2551,6 @@ L’écart entre la prévision et la réalisation concernant les dépenses de fo
 La dépense de 7,6 M€ imputée au titre des subventions pour charges de service public correspond au montant versé à l’OFII pour le financement des formations linguistiques de niveau A2 et B1 du cadre européen commun de référence pour les langues.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’INTERVENTION
 
@@ -2650,7 +2578,6 @@ Les dépenses d’intervention au titre du Fonds Asile, Migrations et Intégrati
 Les crédits de cette action sont destinés aux dépenses de fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF). Ils ont été exécutés à hauteur de 1,92 M€ en AE et 1,27 M€ en CP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 Une mise en réserve de 5 % des crédits a été opérée en début d’année. En gestion, elle a bénéficié d’un report de crédits 2022 sur 2023 à hauteur de 0,18 M€.
 
@@ -2694,7 +2621,6 @@ Au 31 décembre 2023, les crédits ouverts s’élevaient à 113,9 M€ en AE et
 L’exécution au 31 décembre 2023 s’est élevée à 113,4 M€ en AE et en CP (hors fonds européens), soit 99,6 % en AE et 99,5 % en CP des crédits ouverts. Avec les fonds européens, l’exécution a représenté 148,1 M€ en AE et en CP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p084-t157 pages=84 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2734,7 +2660,6 @@ L’exécution s’élève à 10,5 M€ en AE et en CP. Elle correspond au finan
 - des actions conduites par le GIP-HIS (Habitat et interventions sociales) qui accompagne les réfugiés franciliens vers le logement pérenne notamment par une plateforme de mobilité nationale (2,5 M€ en AE et CP).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 Enfin, l’exécution couvre :
 
@@ -2772,7 +2697,6 @@ L’État a, depuis 1997, lancé un plan de traitement pour transformer les foye
 Pour accompagner le plan de traitement, dans le cadre d’un appel à projets annuel piloté par la DGEF/DIAN, les crédits inscrits pour cette brique sont destinés à financer une partie des surcoûts liés aux travaux, de l’accompagnement social des résidents et de façon minoritaire, du mobilier adapté pour les personnes de plus de 60 ans.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 L’écart entre la prévision et l’exécution s’explique par la mise en réserve de 7,1 % des crédits LFI et la difficulté à mettre en œuvre l’accélération du plan de traitement des FTM, pour lequel des crédits à hauteur de 3 M€ d’euros ont été obtenus en LFI.
 
@@ -2800,7 +2724,6 @@ Concernant les dépenses d’intervention, les crédits ont permis de soutenir :
 - la prise en charge de l’aide transitoire au logement pour 0,66 M€ destinée à alléger le coût de la redevance pour les travailleurs migrants les plus vulnérables ne pouvant bénéficier de l’allocation personnalisée au logement en raison des caractéristiques de leur logement.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2841,7 +2764,6 @@ Le budget initial de l’opérateur prévoyait une subvention pour charge de ser
 La révision à la hausse en cours d’exercice de la principale cible d’activité de l’OFII, à savoir le nombre de contrats d’intégration républicaine (CIR) signés (de 109 000 CIR prévus initialement à 122 750), ainsi que de nouvelles mesures de personnel a conduit à l’inscription en budget rectificatif d’une augmentation du montant de la SCSP de +20,64 M€. Cette subvention complémentaire a fait l’objet d’un versement en décembre 2023, qui a permis à l’opérateur de maintenir un niveau de trésorerie suffisant pour faire face à ses charges.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 Les 264,56 M€ de SCSP au titre du programme 104 indiqués dans le tableau ci-dessus comprennent également 7,6 M€ versés au titre de l’accompagnement des étrangers primo-arrivants (action 12) pour financer la mise en œuvre des actions de formation de niveau A2 et B1 du cadre européen commun de référence pour les langues.
 
@@ -2875,7 +2797,6 @@ Enfin, les transferts aux universités correspondent à des contributions à des
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t164 pages=89 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2905,7 +2826,6 @@ Le schéma d’emplois de -2 ETP s’explique par un solde de recrutements néga
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2932,7 +2852,6 @@ La prévision initiale était de 109 000 CIR (dont 3 000 à Mayotte) signés pou
 L’OFII a également en charge la mission de premier accueil des demandeurs d’asile et le pilotage du dispositif national d’accueil (DNA) des demandeurs d’asile. En amont des prises en charge en centre d’accueil pour les demandeurs d’asile (CADA), l’OFII pilote un réseau de structures d’accueil, d’orientation et d’accompagnement des demandeurs d’asile. Ce réseau est composé de 68 plateformes d’accueil pour demandeurs d’asile (PADA), dont la gestion est assurée contractuellement par des prestataires dans le cadre de marchés publics pluriannuels.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 Un marché est venu prendre effet au 1er janvier 2022, principalement forfaitaire, mais avec un volet à bons de commandes pour les actions d’accompagnement à la sortie de la prise en charge et au profit des bénéficiaires de la protection internationale suivis en structures de premier accueil des demandeurs d’asile (SPADA). L’implantation des plateformes est articulée à la cartographie de la régionalisation de l’admission au séjour des demandeurs d’asile.
 
@@ -2961,7 +2880,6 @@ La tutelle de l’OFII est assurée par la direction générale des étrangers e
 Outre la tenue de CA, organisés 3 fois par an et au-delà en tant que de besoin, les orientations et missions de l’OFII sont encadrées par un contrat d’objectif et de performance (COP). Ce COP permet de suivre de façon régulière l’ensemble des activités dévolues à l’établissement. Les indicateurs de performance sont transmis à la tutelle et donnent lieu à des échanges réguliers entre la DGEF et l’OFII. D’autres réunions bilatérales permettent de conforter les relations entre l’opérateur et sa tutelle.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, au niveau du RFFIM, le club des tutelles et des opérateurs du ministère de l’Intérieur permet à l’OFII d’être informé de l’actualité budgétaire du ministère et de ses opérateurs.
 
@@ -2998,7 +2916,6 @@ Les 264,56 M€ de SCSP au titre du programme 104 indiqués dans le tableau ci-d
 Enfin l’OFII a bénéficié de 9,5 M€ de subvention pour charges d’investissement (SCI). La création récente de la catégorie de dépense 53 (SCI) a nécessité des retraitements informatiques dans Chorus qui, parfois incomplets, ont abouti à faire figurer dans le tableau ci-avant la mention comptablement inappropriée de « dotation en fonds propres ». Le montant de la SCI se répartit de fait sur ces deux lignes. Cette observation vaut également pour le P. 349. Le financement obtenu depuis ce programme correspond au solde du projet HIPE (Harmonisation et Innovation autour du Parcours des Étrangers).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 ##### Financements apportés par le P303
 
@@ -3048,7 +2965,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 Les subventions de l’État de 280,41 M€ comprennent :
 
@@ -3106,7 +3022,6 @@ Le niveau de trésorerie brute au 31 décembre 2023 s’établit à 51,39 M€. 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t151 pages=95 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3168,7 +3083,6 @@ Le niveau de trésorerie brute au 31 décembre 2023 s’établit à 51,39 M€. 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 En recettes, la baisse de la perspective initiale 2023 de fonds européens versés au titre du FAMI et l’accroissement du besoin en ressources liées au CIR et à des mesures de personnels a conduit la tutelle à compléter la subvention pour charge de service public (SCSP) en cours d’année. Malgré cette sous exécution au niveau du FAMI, le montant versé au titre de ce fonds européen s’établit à un niveau élevé et record pour l’opérateur, à 25,64 M€.
 

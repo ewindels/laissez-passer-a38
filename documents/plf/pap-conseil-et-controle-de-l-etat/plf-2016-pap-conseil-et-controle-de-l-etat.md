@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l'État
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -140,7 +137,6 @@ La Cour de discipline budgétaire et financière sanctionne les irrégularités 
 Les contrôles, enquêtes et évaluations de la Cour et des chambres régionales et territoriales des comptes portent sur la régularité – l’argent public est-il utilisé conformément aux règles en vigueur ? –, l’efficience – les résultats constatés sont-ils proportionnés aux moyens mis en œuvre ? – et l’efficacité – les résultats constatés correspondent-ils aux objectifs poursuivis ?
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 9 -->
 
 Selon l’article 47-2 de la Constitution, issu de la loi constitutionnelle du 23 juillet 2008, « la Cour des comptes assiste le Parlement dans le contrôle de l’action du Gouvernement. Elle assiste le Parlement et le Gouvernement dans le contrôle de l’exécution des lois de finances et de l’application des lois de financement de la sécurité sociale ainsi que dans l’évaluation des politiques publiques. Par ses rapports publics, elle contribue à l’information des citoyens ». PROGRAMME 340 « HAUT CONSEIL DES FINANCES PUBLIQUES »
 
@@ -179,7 +175,6 @@ La dernière année de la mandature s’inscrit dans le droit fil de la stratég
 - Conforter la coopération avec les CESER et avec les CES et institutions similaires à l’échelle européenne et internationale. Poursuivre la diffusion des travaux sur internet et via les réseaux sociaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -217,7 +212,6 @@ Une partie des gains réalisés est redéployée au profit des missions de contr
 - la nouvelle réforme de l’organisation territoriale des chambres régionales des comptes, conséquence de la loi n°2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 11 -->
 
 ### PROGRAMME 340 « HAUT CONSEIL DES FINANCES PUBLIQUES »
 
@@ -240,7 +234,6 @@ Toutefois, cette réduction des délais de jugement rencontrera bientôt ses lim
 L’évolution des moyens obtenus a permis la création de juridictions nouvelles, comme le tribunal administratif de Montreuil en 2009 ou celui de Toulon en 2008. Elle a aussi permis d’augmenter la capacité de jugement de certaines juridictions, notamment en Île-de-France. Cependant, ce redressement demeure fragile au regard de l’augmentation continue du contentieux et une augmentation des moyens humains s’avère nécessaire, en particulier dans les juridictions les plus sollicitées. Des moyens humains supplémentaires sont prévus en 2015-2017 pour répondre à ce besoin.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 En effet, la montée en puissance des contentieux de masse, tels que les contentieux sociaux, qui regroupent l’ensemble des litiges relatifs à l’aide sociale, au revenu de solidarité active (RSA), au logement et aux droits des travailleurs sans emploi, le contentieux fiscal et celui de la fonction publique, a contribué à alimenter la progression du contentieux dans les juridictions administratives. Celle-ci atteint 6 % en moyenne annuelle depuis près de 40 ans.
 
@@ -265,7 +258,6 @@ En 2016, le Conseil  poursuit l’effort de mutualisation et d’optimisation de
 En outre, le pilotage de la masse salariale continue de s’améliorer. Il prend désormais en compte l’ajustement technique du plafond d’emplois (150 ETPT en 2016) par rapport aux ETPF effectivement supportés par le budget ; ce pilotage mensuel sur un effectif modeste permet également de documenter le dialogue social sur la stratégie d’emploi et de promotion professionnelle.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 13 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -311,7 +303,6 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ### OBJECTIF MCA.3 (P165.1) :
 
@@ -331,7 +322,6 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Conseil et contrôle de l'État Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -365,7 +355,6 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -402,7 +391,6 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Conseil et contrôle de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -417,7 +405,6 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil et contrôle de l'État Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -430,7 +417,6 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 Au niveau du programme, les crédits complets progressent très légèrement (+0,3 %) par rapport aux crédits directs en raison de l’intégration des crédits déversés par le programme 309 « Entretien des bâtiments de l’État » sur le programme 165. Au niveau des actions, l’évolution entre crédits directs et crédits complets se situe essentiellement dans une fourchette allant de +26,6 % à +36,6 %. Cette progression résulte de la répartition des crédits de fonctionnement et de soutien qui s’opère en fonction des ETPT de chaque action. La CNDA présente une évolution plus marquée (+50,2 %) en raison de l’intégration des crédits de frais de justice qui représente à elle seule plus de 50 % des crédits hors titre 2 de cette juridiction.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 ANALYSE DES COÛTS Conseil et contrôle de l'État Mission 19 -->
 
 ### Programme 164 « Cour des comptes et autres juridictions financières »
 
@@ -485,7 +471,6 @@ Les crédits complets du programme 126 sont égaux aux crédits directs.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil et contrôle de l'État Mission ANALYSE DES COÛTS PLF 2016 -->
 
 <!-- tableau id=p020-t136 pages=20 -->
 - **Unité** : (en milliers d’euros)
@@ -527,7 +512,6 @@ Les crédits indirects, soit 51,18 M€ pour l’action n° 27 du programme 164 
 - 2,8 % sur l’action n° 26 (42 ETPT) ; Ces six actions comptent un total de 1 498 ETPT.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d'État et autres juridictions administratives
 
@@ -545,7 +529,6 @@ Les crédits indirects, soit 51,18 M€ pour l’action n° 27 du programme 164 
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -570,7 +553,6 @@ Ces résultats positifs ont pu être obtenus grâce, notamment, à la mobilisati
 Cependant, ces résultats demeurent fragiles et la situation des juridictions administrative est préoccupante au regard de l’augmentation du contentieux. En effet, la montée en puissance des contentieux de masse, tels que les contentieux sociaux, qui regroupent l’ensemble des litiges relatifs à l’aide sociale, au revenu de solidarité active (RSA), au logement et aux droits des travailleurs sans emploi, le contentieux fiscal et celui de la fonction publique, a contribué à alimenter la progression du contentieux dans les juridictions administratives. Cette progression, qui atteint 6 % en moyenne annuelle depuis près de 40 ans, s’est élevée à 11,3 %, en première instance, 3,3 % en appel et 30 % devant le Conseil d’État durant l’année 2014, étant précisé que cette dernière année est marquée par un volume important de contentieux relatifs au découpage cantonal et aux élections,
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives PROJET ANNUEL DE PERFORMANCES Programme n° 165 23 -->
 
 Par ailleurs, le dispositif relatif à la question prioritaire de constitutionnalité continue de représenter une charge significative pour les juridictions administratives et, en particulier, pour le Conseil d’État.
 
@@ -585,7 +567,6 @@ Par ailleurs, la gestion par objectifs sur une période pluriannuelle et la réa
 Enfin, le Conseil d’État veillera au maintien de la qualité de son activité consultative. Le Conseil d’État est en effet consulté, pour avis, par le Gouvernement sur tous les projets de loi et d’ordonnance, sur les principaux projets de décrets ainsi que sur certains projets d’actes communautaires. En outre, depuis la révision constitutionnelle du 23 juillet 2008, à l’initiative du président d'une assemblée parlementaire, les propositions de loi déposées par les membres du Parlement peuvent également être soumises pour avis au Conseil d'État, avant leur examen en commission. Face à un volume de normes qui a doublé en 15 ans, alors que le nombre des membres du Conseil d’État demeure inchangé, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ainsi, les objectifs de maîtrise des délais d’examen des textes soumis aux sections administratives ont été atteints et largement dépassés ces dernières années, grâce à l’implication particulière de tous les membres et agents affectés à ces sections et à la montée en puissance de la section de l’administration créée en 2008. De nouveaux objectifs ambitieux ont été fixés dans ce domaine, avec une cible maintenue de 95 % des projets ou propositions de loi et d’ordonnance examinés en moins de 2 mois d’ici 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -610,7 +591,6 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'Etat
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -652,7 +632,6 @@ Devant le Conseil d’État, si le nombre des entrées est en baisse depuis le d
 Pour les cours administratives d'appel, le délai prévisible moyen devrait pouvoir continuer de s’améliorer en 2015, malgré la progression des entrées (+3,3% au premier semestre 2015) et l’accroissement des dossiers complexes traités en formation collégiale, qui représentent désormais près de 74% des affaires. Dans ce contexte, le délai de jugement pourrait s’établir aux alentours de 10 mois et 15 jours en 2015. L’objectif de 10 mois pour 2017 est ambitieux, mais semble réalisable.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Pour les tribunaux administratifs, le délai prévisible moyen devrait être conforme aux prévisions faites lors de l’élaboration du PAP 2015. Ce délai de jugement, qui constitue un niveau plancher en dessous duquel il semble difficile de descendre, devrait pouvoir être maintenu jusqu’en 2017.
 
@@ -690,7 +669,6 @@ Le Conseil d’État poursuit son effort pour juger en priorité les affaires en
 Pour les cours administratives d'appel, les résultats pour 2015 devraient être meilleurs que les prévisions faites lors de l’élaboration du PAP 2015. Le pourcentage très faible (3,5 %) du nombre de dossiers en instance de plus de deux ans devrait pouvoir être maintenu jusqu’en 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 Pour les tribunaux administratifs, les progrès réalisés depuis 2008, date à laquelle le pourcentage des dossiers de plus de deux ans représentait près de 25 % des dossiers en stock, sont considérables. En 2015 et 2016, cet indicateur devrait continuer de s’améliorer. La cible fixée pour 2017 est ambitieuse. En effet, l’augmentation des contentieux qui doivent être jugés dans des délais contraints freine le déstockage des dossiers anciens.
 
@@ -730,7 +708,6 @@ Mode de calcul :
 - Le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les décisions de la Cour nationale du droit d’asile, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -770,7 +747,6 @@ Les données brutes désignent l’ensemble des requêtes enregistrées et trait
 S’agissant du Conseil d’État, après le phénomène conjoncturel survenu en 2014 né des très nombreux contentieux  en matière de découpage cantonal (2 626 affaires toutes jugées pendant l’année), la prévision du nombre d’affaires réglées repasse à un chiffre plus normal de 85 affaires réglées par membre en 2015, 2016 et 2017.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 S’agissant des cours administratives d’appel et des tribunaux administratifs, un important effort de productivité a été mené depuis plusieurs années. Cependant l’évolution de la structure du contentieux - augmentation sensible des dossiers jugés en formation collégiale (dans les TA, 43% des dossiers ont été jugés en formation collégiale contre 38% en 2010) - conduit à penser que les marges de progression dans ce domaine sont désormais extrêmement faibles. Dans ce contexte, les cibles fixées pour les années 2015 à 2017 constituent un objectif qu’il sera difficile de dépasser.
 
@@ -810,7 +786,6 @@ S’agissant du Conseil d’État, après le phénomène conjoncturel survenu en
 Dans les tribunaux administratifs et les cours administratives d’appel, beaucoup d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel; compte tenu de l’imbrication des fonctions, le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, secrétariat du président).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 La productivité des agents de greffe des tribunaux administratifs et cours administratives est directement corrélée à l’activité des juridictions. Les objectifs fixés jusqu’en 2017 pour cette population, qu’il sera difficile de dépasser, tiennent compte de l’ensemble des paramètres qui ont permis de déterminer le nombre de dossiers traités par les magistrats administratifs.
 
@@ -844,7 +819,6 @@ Nombre de textes examinés par les sections administratives du Conseil d’État
 Les bons résultats obtenus les années précédentes, qui se sont traduits par une large réalisation des objectifs fixés, et la difficulté de fixer des objectifs ambitieux mais réalisables dans ce domaine, au regard de la grande hétérogénéité des textes qui peuvent être soumis aux sections administratives, a conduit à maintenir la prévision en fixant un objectif plancher de 95% des lois et ordonnances et de 80% des décrets examinés en moins de deux mois par les sections administratives du Conseil d’État.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -881,7 +855,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -916,7 +889,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -941,7 +913,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -975,7 +946,6 @@ Les progressions de crédits de titre 2 sont affectées prioritairement à l'act
 Les crédits hors titre 2 sont en diminution (- 513 K€ de CP par rapport à la LFI 2015), ce qui s’explique par les économies mises en œuvre dans le cadre de la trajectoire de redressement des finances publiques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 <!-- tableau id=p035-t145 pages=35 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -1030,7 +1000,6 @@ Le schéma d’emplois du programme est de + 35 ETP pour l’année 2016. Ces cr
 Les tribunaux administratifs, les cours administratives d'appel et la Cour nationale du droit d'asile n'étant pas des « Services régionaux ou départementaux », leurs effectifs ont été inscrits dans la rubrique « Autres ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Les emplois répartis en « Administration centrale » correspondent aux membres et agents du Conseil d'Etat répartis sur les actions 1, 4, 5 et 6.
 
@@ -1067,7 +1036,6 @@ Action 6 : Soutien 580 ETPT seront affectés à cette action, soit 250 agents et
 Action 7 : Cour nationale du droit d’asile 367 ETPT sont affectés directement à cette action, dont notamment 1 membre au titre de la présidence de la Cour nationale du droit d’asile, 11 magistrats administratifs qui occupent des postes de présidents permanents de formation de jugement et 349 agents.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t164 pages=37 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1139,7 +1107,6 @@ L’indicateur relatif à la gestion des effectifs hors plafond d’emplois subi
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La ligne « Débasage de dépenses au profil atypique » intègre à la rubrique « Autres » +1 M€ au titre du remboursement perçu en 2015 pour les personnels mis à disposition par le programme 165. La ligne « Rebasage de dépenses au profil atypique » intègre à la rubrique « Autres » le rebasage du remboursement des agents mis à disposition à hauteur de -1 M€.
 
@@ -1168,7 +1135,6 @@ Les crédits destinés au financement de la garantie individuelle du pouvoir d'a
 Aucune mesure catégorielle n'est prévue en 2016.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1220,7 +1186,6 @@ Les crédits de l'action sociale en faveur des membres et agents du Conseil d'Et
 Toutefois, le programme « Conseil d'Etat et autres juridictions administratives » ne comprend pas les crédits de l'action sociale en faveur des agents de greffe des tribunaux administratifs et des cours administratives d'appel, qui relèvent statutairement du ministère de l'intérieur. Les dotations relatives à cette action sont inscrites au budget du ministère de l'intérieur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1257,7 +1222,6 @@ La Direction de l'équipement poursuit ses efforts en matière de recherche d'é
 Le renouvellement par cinquième du matériel bureautique est reconduit dans l'exécution 2015 et la programmation 2016. Une évolution du nombre de postes intervient du fait de l'augmentation des effectifs de la Cour nationale du droit d'asile au 1er août 2015. L'augmentation du coût bureautique est due à l'augmentation du périmètre du parc de licences et à la prise en compte du renouvellement du matériel par cinquième.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1293,7 +1257,6 @@ Totaux 64 351 937 23 336 591 17 313 807 81 347 294
 Le montant des engagements non soldés au 31/12/2015 est évalué à 109,9 M€. Il est principalement constitué des AE couvrant, après 2015, la durée ferme des baux en cours des juridictions administratives (90 M€), les opérations lancées en matière de projets informatiques (8 M€), les dépenses relatives à l'immobilier (7 M€) et les divers engagements pluriannuels (4,9 M€).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1325,7 +1288,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 ACTION N° 02 12,6 %
 
@@ -1360,7 +1322,6 @@ Cette action recouvre l’ensemble de l’activité contentieuse des tribunaux a
 Un projet de modification du Code la Juridiction Administrative est en cours pour changer la dénomination de certains tribunaux administratifs d’Outre-mer : la dénomination « Basse-Terre » devrait être remplacée par la dénomination « Guadeloupe », la dénomination « Cayenne » devrait être remplacée par la dénomination « Guyane », la dénomination « Fort-de-France » devrait être remplacée par la dénomination « Martinique », la dénomination « Saint-Denis » devrait être remplacée par la dénomination « Réunion », la dénomination « Mata-Utu » devrait être remplacée par la dénomination « Wallis-et-Futuna ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Les tribunaux administratifs sont organisés et se prononcent conformément aux dispositions du code de justice administrative.
 
@@ -1391,7 +1352,6 @@ ACTION N° 05 4,1 %
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 Cette fonction regroupe plusieurs missions dont peuvent être chargés les membres des juridictions administratives du fait de leur expertise en matière juridique et administrative et, plus globalement, de l’ensemble des problématiques liées à la gestion publique. La fonction « études » est exercée par la section du rapport et des études du Conseil d’État qui réalise le rapport annuel du Conseil d’État ainsi que diverses études à la demande du Gouvernement. Le Conseil d’État a retenu comme thème de son étude annuelle 2015 : « L'action économique des personnes publiques ». La fonction « expertise » est exercée par les membres du Conseil d’État et les magistrats des tribunaux administratifs et des cours administratives d’appel qui sont mis à disposition des cabinets ministériels, des institutions européennes, des assemblées parlementaires nationales ou des États étrangers. La fonction « services rendus aux administrations de l’État et des collectivités » est exercée par :
 
@@ -1432,7 +1392,6 @@ Cette action comprend les dépenses de personnel non affectées directement à u
 Les dépenses de fonctionnement (titre 3) comprennent les dépenses de frais de justice (sous-action 06-01) et les autres dépenses de fonctionnement (sous-action 06-02), tandis que les dépenses d’investissement (titre 5) correspondent aux immobilisations corporelles (travaux immobiliers) et incorporelles (projets informatiques).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 #### DÉPENSES DE FONCTIONNEMENT
 
@@ -1477,7 +1436,6 @@ Le montant prévisionnel 2016 de ces dépenses s’élève à 8,53 M€ en AE et
 - en matière d’investissement immobilier (6,78 M€ d’AE et 6,08 M€ de CP), la poursuite des travaux de mise en accessibilité et de mise en sûreté de l'ensemble du parc immobilier, la première phase des travaux de restructuration du tribunal administratif de Paris et la poursuite du plan de restauration du Palais Royal.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 ACTION N° 07 5,9 %
 
@@ -1503,7 +1461,6 @@ La cour connaît actuellement deux enjeux majeurs :
 - d’autre part, sa capacité à faire face à une potentielle augmentation du nombre de recours dont elle est saisie, à raison du contexte international.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique, social et environnemental
 
@@ -1521,7 +1478,6 @@ La cour connaît actuellement deux enjeux majeurs :
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1532,7 +1488,6 @@ L’année 2015 est marquée par la fin de la mandature avec un renouvellement i
 Pour l’année 2016 et la durée de la prochaine mandature, il serait souhaitable que la nouvelle assemblée ainsi que son président et le Bureau, élus en son sein, continuent de travailler à la pertinence des questions traitées en écho aux attentes des pouvoirs publics et de nos concitoyens, à la qualité des travaux et à leur promotion auprès des pouvoirs publics et de tous les relais d’opinion. Dans une période de métamorphose de notre société marquée par une accélération sensible des mutations technologiques, le CESE peut éclairer et nourrir le débat puis la décision publique en offrant un espace de dialogue à la fois pluriel et apaisé et en intégrant une vision de long terme, soucieuse des générations futures. L’activité consultative du Conseil apporte aux pouvoirs publics un éclairage sur les préoccupations et les propositions de la société civile organisée, nourri par les échanges entre ses diverses composantes réunies au sein de l’assemblée. À cet effet, toutes les voies de saisine prévues par la Constitution doivent pouvoir être activées. Ainsi, le nombre de saisines gouvernementales passé de 12, pour la période 2008-2010, à 20, pour la période 2011-2013, soit une augmentation de 66 %, a donné au CESE une visibilité accrue dans le paysage institutionnel français ; mais en 2014, seulement 4 saisines gouvernementales sont intervenues et 2 en 2015. Les relations soutenues avec l’Assemblée nationale et le Sénat devraient générer plus régulièrement des saisines parlementaires en vue d’éclairer les travaux législatifs ; après avoir été saisi en 2011 par le Président de l’Assemblée nationale sur le coût économique et social de l’autisme, le conseil a été sollicité en 2015, par le Président du Sénat sur le régime social des indépendants et à nouveau par le Président de l’Assemblée Nationale, sur le problème du chômage de longue durée et la possibilité d'expérimenter un « fonds zéro chômage de longue durée ». En ce qui concerne la pétition citoyenne, le CESE avait reçu en février 2013 comme un fait politique, les 700 000 signatures de la pétition sollicitant un avis du CESE sur le projet de loi ouvrant le mariage aux couples de personnes de même sexe ; le bureau avait alors conclu à son irrecevabilité pour des motifs juridiques ; cependant, le tribunal administratif de Paris ayant dans son jugement du 30 juin 2014 retenu une autre interprétation du droit, le CESE appelle désormais de ses vœux une clarification des dispositions applicables et notamment de l’article 4-1 de l’ordonnance du 29 décembre 1958 portant loi organique concernant la saisine par pétition citoyenne. En sus de ces saisines externes, le CESE doit continuer d’apporter sa contribution à l’évaluation et à l’élaboration de politiques publiques dans son champ de compétences en se fondant d’ailleurs sur les propositions du projet d’avis soumis à la plénière du 8 septembre 2015 ; en outre et avec le souci d’une continuité des travaux du Conseil, le bureau a d’ores et déjà attribué aux sections des auto-saisines susceptibles de déboucher sur des projets d’avis en 2016, sans attendre une nouvelle programmation. Pour une application pleine et entière de la réforme constitutionnelle de 2008, le CESE s’attache à valoriser ses travaux en assurant une promotion de ses avis, rapports et études auprès des pouvoirs publics et des institutions européennes, en utilisant les événements – colloques, assemblées générales, assises – organisés au CESE, sur notre territoire ou à l’échelle européenne et internationale, et en améliorant leur diffusion auprès de l’ensemble de nos concitoyens. La retransmission des séances et la mise à disposition d’auditions de personnalités sur internet, le doublement des visites des internautes sur notre site en trois ans et plus généralement le développement de la communication digitale via les réseaux sociaux, participent de cette ambition.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 Conseil économique, social et environnemental PROJET ANNUEL DE PERFORMANCES Programme n° 126 51 -->
 
 Les Conseils économiques sociaux et environnementaux régionaux (CESER), sont désormais régulièrement consultés à l’occasion de l’élaboration des rapports et avis, surtout si les sujets comportent une dimension territoriale forte. En concertation avec ses homologues européens, notre assemblée s’efforce également de relayer plus fortement les priorités de la société civile européenne auprès du nouveau Parlement et de la Commission renouvelée. L’action internationale doit aussi servir la démocratie sociale et répondre aux attentes des pays, notamment de ceux qui, de l’autre côté de la Méditerranée se sont engagés dans un processus démocratique et ce, grâce à l’action de la société civile. Enfin, en 2015, le CESE entend contribuer activement à la préparation de la COP 21 (Conférence des parties à la Convention-cadre des Nations-Unies sur les changements climatiques) et à la réussite de ce grand carrefour international sur l’avenir de la planète, accueilli dans notre pays. Les propositions du CESE ont d’ailleurs vocation à s’inscrire dans le temps long et à accompagner l’évolution de notre société en étant à l’écoute et en relais des préoccupations premières des citoyens. Cette volonté nécessite une association étroite de notre jeunesse, désormais représentée au sein d’un groupe identifié et un apprentissage des approches prospectives grâce à l’activité pionnière de la délégation à la prospective et à l’évaluation des politiques publiques en partenariat avec la délégation homologue du Sénat et en coopération avec France-Stratégie (Commissariat général à la stratégie et à la prospective (CGSP). Au cours des dernières années, le CESE s’est attaché à maîtriser la dépense publique et, par suite, le recours au budget de l’État en dégageant des ressources propres et en contribuant ainsi à financer la modernisation de ses équipements immobiliers et le régime de retraite des conseillers. Sur ces bases, le CESE se doit également d’être exemplaire dans son fonctionnement interne et de développer une démarche globale de développement durable.
 
@@ -1543,7 +1498,6 @@ En cohérence avec ses compétences économique, sociale et environnementale, l�
 - en dépenses, le montant des opérations décidées par le Président du CESE et visées par les questeurs qui effectuent un contrôle de régularité et d’opportunité de la dépense.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1564,7 +1518,6 @@ En cohérence avec ses compétences économique, sociale et environnementale, l�
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique, social et environnemental Programme n° 126 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1611,7 +1564,6 @@ Précisions méthodologiques
 Source des données : le CESE et le prestataire régie événementielle du CESE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1650,7 +1602,6 @@ L’actualisation des cibles de l’année 2015 tient compte du nombre de colloq
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique, social et environnemental Programme n° 126 55 -->
 
 Précisions méthodologiques
 
@@ -1699,7 +1650,6 @@ Précisions méthodologiques
 Bilan carbone des déplacements des conseillers : 95% des données sont fournies de façon contractuelle par Carlson Wagon Lits, le solde marginal est calculé par le CESE (carnet de bord des voitures). Sources de données : Prestataire et CESE
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1712,7 +1662,6 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 4) Il est prévu, dans le cadre de la démarche développement durable, une diminution de la consommation d'eau de 4% par an en généralisant la pose des robinetteries économiques avec des mitigeurs à détection électronique en remplacement des mélangeurs classiques et en planifiant des actions de sensibilisation sur la ressource en eau auprès des membres des personnels et des divers intervenants du CESE.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1741,7 +1690,6 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1768,7 +1716,6 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1791,7 +1738,6 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1839,7 +1785,6 @@ Depuis le 1er juillet 2011, les 233 membres du Conseil économique, social et en
 Les cotisations mensuelles à la Caisse de retraites des anciens membres dues par les conseillers en activité s’élèvent à 722,51 € pour une durée de mandat inférieure à cinq ans et 361,26 € au-delà de 5 ans.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2016 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 61 -->
 
 À noter qu’à compter de l’arrivée de la prochaine mandature, il n’y aura plus de différence entre le premier et le deuxième mandat, un taux unique étant prélevé sur les indemnités à hauteur de 599,81 € (suppression de la cotisation du double). Compte tenu de la CSG et de la CRDS, le montant net mensuel perçu est de 2 766,61 € pour une durée de mandat inférieure à cinq ans et 3 127,86 € au-delà de cinq ans. En ce qui concerne les personnalités associées, le montant maximum annuel de leur rémunération est de 11 366,28 €. Ce montant a été précisé par le décret n° 2012-288 du 29 février 2012 relatif aux indemnités des personnalités associées désignées en application du deuxième alinéa de l'article 12 de l'ordonnance n° 58-1360 du 29 décembre 1958 portant loi organique relative au Conseil économique et social et environnemental : la rémunération des 72 personnalités associées est de 284,01 € par présence en réunion de section et de 454,41 € pour chacun des rapports qu’elles sont amenées à présenter.
 
@@ -1881,7 +1826,6 @@ Il est prévu en 2016 de compenser la totalité des départs à la retraite, en 
 Au 1er juillet 2015, l’âge moyen des personnels du Conseil économique, social et environnemental était de 49 ans et 10 mois et, par catégorie, de 56 ans 3 mois pour la catégorie A+, 50 ans 1 mois pour la catégorie A, 53 ans 2 mois pour la catégorie B , 48 ans 6 mois pour la catégorie C et 47 ans 7 mois pour les contractuels.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1948,7 +1892,6 @@ Au 1er juillet 2015, l’âge moyen des personnels du Conseil économique, socia
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2016 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 63 -->
 
 <!-- tableau id=p063-t118 pages=63 -->
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
@@ -2007,7 +1950,6 @@ Les coûts d’entrée peuvent dans certains cas être supérieurs aux coûts de
 Les crédits consacrés aux prestations sociales de titre 2 sont estimées à 279 029 € dont 60 % concernent les allocations « d’aide au retour à l’emploi ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Au cours de l’année 2015 le CESE a dû faire face à un accroissement temporaire de son activité dans certains domaines d’activité en particulier la fonction consultative, et au placement de certains agents en arrêt maladie (7 agents en congé maladie ordinaire à demi traitement, 2 agents en congé longue maladie, 2 agents en congé longue durée, 1 agent en position de temps partiel thérapeutique), et un accroissement des délais de recrutement d’agents titulaires. La combinaison de ces trois facteurs a conduit à recruter des agents non titulaires et à prévoir en 2016 les crédits correspondant au paiement des allocations « d’aide au retour à l’emploi » conformément aux dispositions de la convention UNEDIC. La ligne « Autres » intègre les indemnités de départ à la retraite et les bourses.
 
@@ -2049,7 +1991,6 @@ Au cours de l’année 2015 le CESE a dû faire face à un accroissement tempora
 Le coût de l'entretien lourd du CESE provient essentiellement du programme pluriannuel de rénovation immobilière du Palais d'Iéna engagé sur la période 2014-2018. Pour l'année 2015, le coût total de l'entretien lourd atteindra 2,17 M€ en AE/CP, financés par 850 000 € de crédits budgétaires et 1,32 M€ de ressources de valorisation générées par l'accueil d'événements se déroulant au Palais. Les données de surfaces du Palais sont en évolution en 2015, suite à l'établissement de mesures et de plans certifiés par un géomètre-expert en 2014 dans le cadre du programme pluriannuel de rénovation immobilière engagé sur la période 2014-2018.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2016 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 65 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2083,7 +2024,6 @@ Totaux 5 542 082 1 250 000
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2132,7 +2072,6 @@ Les crédits de titre 3 concernent principalement les déplacements des membres 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2016 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 67 -->
 
 Cette action identifie les moyens nécessaires au bon fonctionnement de l’institution dans tous ces aspects, qu’il s’agisse de ressources humaines où un important effort de polyvalence et de formation est réalisé, de gestion logistique où l’accent est mis sur le respect des normes environnementales, ou encore de l’entretien et de la modernisation d’un bâtiment partiellement classé.
 
@@ -2182,7 +2121,6 @@ ACTION N° 03 3,2 %
 La volonté d’ouverture se poursuit grâce à une stratégie de communication volontariste dont la finalité reste de faire connaître l’institution au plus grand nombre et de valoriser ses travaux, en utilisant notamment les réseaux sociaux et professionnels, et les sites de partage de contenus vidéos et écrits, comme vecteurs privilégiés. Les relations avec la presse continuent d’assurer au CESE une bonne visibilité à l’occasion de la publication de chaque avis et étude. En parallèle, le CESE a accueilli un public diversifié et nombreux, à l’occasion des tables rondes, colloques et manifestations organisés ou accueillis.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Sur le plan de la communication éditoriale, il est envisagé de changer la formule du journal papier le Fil d’Iéna à compter de mars 2016, en adaptant le support à une consultation numérique plus ergonomique.
 
@@ -2213,7 +2151,6 @@ Créés par la loi sur les mêmes principes que le CESE, les Conseils économiqu
 Les crédits de fonctionnement sont estimés à 460 000€. Ils sont destinés aux dépenses de communication (390 000€) et aux actions internationales (70 000€).
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Cour des comptes et autres juridictions financières
 
@@ -2231,7 +2168,6 @@ Les crédits de fonctionnement sont estimés à 460 000€. Ils sont destinés a
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2248,7 +2184,6 @@ Les juridictions financières – la Cour des comptes, les chambres régionales 
 - les améliorations de gouvernance et de management dans la gestion publique. Ces priorités, harmonisées entre la Cour des comptes et les chambres régionales et territoriales des comptes, permettent de couvrir les grands enjeux d’actualité du contrôle des finances publiques, tant au niveau national qu’au niveau local, notamment dans le cadre des travaux communs réalisés en formations inter-juridictions. En ce qui concerne les conséquences de la loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral, les juridictions financières adaptent leur organisation territoriale à la nouvelle carte des régions métropolitaines. Passé de 22 à 15 dans la période récente, en application du décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des chambres régionales des comptes, le nombre des chambres régionales métropolitaines est à nouveau réduit pour être ramené à 13 en 2016, par la fusion des chambres régionales des comptes d’Alsace et de Champagne- Ardenne, Lorraine d’une part, et d’autre part, de celles de Languedoc- Roussillon et de Midi- Pyrénées. Parallèlement, les ressorts respectifs des CRC Centre, Limousin et Aquitaine, Poitou- Charentes sont modifiés pour tenir compte de la création de la future région Aquitaine, Poitou-Charentes, Limousin. Dans ce contexte, le budget 2016 du programme 164 est principalement marqué par des dépenses d’investissements liées à :
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières PROJET ANNUEL DE PERFORMANCES Programme n° 164 71 -->
 
 - la poursuite de la mise en œuvre du schéma pluriannuel de stratégie immobilière, visant notamment à renforcer et à densifier les capacités d’accueil des personnels de contrôle de la Cour ;
 
@@ -2291,7 +2226,6 @@ Les juridictions financières – la Cour des comptes, les chambres régionales 
 ### INDICATEUR 6.1 Efficience de la gestion des ressources humaines
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2333,7 +2267,6 @@ Mode de calcul : Le taux est constitué par le rapport entre :
 La cible de l'indicateur, dans une fourchette entre 15 et 25 %, tient compte à la fois de la fréquence des contrôles (de l'ordre de 4 à 5 ans) et de la stratégie de couverture des masses financières les plus significatives ou les plus risquées.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 73 -->
 
 ### INDICATEUR 1.2 Effets sur les comptes des travaux de certification
 
@@ -2382,7 +2315,6 @@ Il s'agit, pour la Cour et les chambres régionales et territoriales des comptes
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Précisions méthodologiques
 
@@ -2426,7 +2358,6 @@ Cet objectif correspond aux travaux effectués par la Cour dans le cadre de sa m
 Les travaux concernés sont les rapports obligatoires ainsi que les rapports réalisés en réponse aux demandes d’enquêtes formulées par le Parlement, prévus par la loi organique relative aux lois de finances (LOLF) et la loi organique relative aux lois de financement de la sécurité sociale (LOLFSS). En outre, entrent également dans le champ de cet objectif, les évaluations de politiques publiques demandées par le Parlement ainsi que les travaux réalisés à la demande du Premier ministre.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 75 -->
 
 La réalisation de cet objectif est mesurée de deux façons :
 
@@ -2473,7 +2404,6 @@ Source des données : Assemblée nationale et Sénat
 Mode de calcul : Nombre d'auditions de membres de la Cour ou des chambres régionales et territoriales des comptes devant les commissions parlementaires permanentes du Parlement durant l'année civile. Les membres des chambres régionales et territoriales des comptes peuvent notamment être entendus par le Parlement dans le cadre de leurs travaux au sein des formations inter-juridictions.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2507,7 +2437,6 @@ Mode de calcul :
 Pour la Cour : - jusqu’en 2013, sont comptabilisées les retombées presse relatives à chaque rapport durant les 30 jours suivant sa parution ; - à partir de 2014, est recensé le nombre annuel total des retombées presse, toutes citations de la Cour des comptes et de son Premier président, sans limitation de délai post-publication.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 77 -->
 
 Pour les chambres régionales et territoriales, est recensé le nombre annuel total des retombées presse, toutes citations des chambres régionales et territoriales des comptes.
 
@@ -2540,7 +2469,6 @@ La prévision 2015 a été réactualisée à la baisse pour tenir compte d’une
 Cet objectif concerne la mise en jeu de la responsabilité des comptables publics par la Cour et les chambres régionales et territoriales des comptes, ainsi que la mise en jeu de la responsabilité des ordonnateurs et autres gestionnaires publics par la Cour de discipline budgétaire et financière.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 L'indicateur retenu mesure les délais de jugement pour la Cour des comptes, les chambres régionales et territoriales des comptes et la Cour de discipline budgétaire et financière.
 
@@ -2579,7 +2507,6 @@ Cet objectif concerne la fonction pilotage, ainsi que la fonction soutien, garan
 L'indicateur mesure l'efficience de la gestion des ressources humaines.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 79 -->
 
 ### INDICATEUR 6.1 transversal Efficience de la gestion des ressources humaines
 
@@ -2608,7 +2535,6 @@ Le taux est constitué par le rapport entre :
 Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prendre en charge la gestion courante des personnels, hors ceux à l’extérieur des juridictions financières (notamment plus d’un tiers des magistrats de la Cour) qui génèrent pourtant une forte activité de gestion. La prévision 2015 a été actualisée pour tenir compte de la réorganisation des fonctions « support » de la Cour, particulièrement à la direction des ressources humaines (en particulier la finalisation de la mise en place d’une paye intégrée). Cette tendance est confirmée en prévision sur la période 2016-2017 avec une cible en baisse à 2,28 en 2016 puis 2,23 en 2017 qui intègre les effets attendus en termes d’efficience de la mise en œuvre des différentes réformes interministérielles de gestion des ressources humaines.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2645,7 +2571,6 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 81 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2680,7 +2605,6 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p082-t237 pages=82 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2705,7 +2629,6 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2748,7 +2671,6 @@ Précisions méthodologiques
 Le plafond d’autorisation d’emplois (PAE) 2016 est de 1 840 ETPT. Il résulte du PAE 2015 (1 840 ETPT) auquel s’ajoute l’impact des schémas d’emplois de 2015 et 2016 en 2016 (-5 ETPT) et l’effet des corrections techniques (+5 ETPT) au titre de l’ajustement de l’extension en année pleine du schéma d’emplois 2015.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p084-t162 pages=84 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2792,7 +2714,6 @@ Pour chacune des catégories de personnels, le coût moyen annuel 3 prévisionne
 [^3]: 3 Le coût moyen ici évoqué résulte du rapport entre les crédits demandés pour 2016 par catégorie de personnels (hors CAS pensions) et le plafond d'ETPT par catégorie d'emplois
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 85 -->
 
 Ces coûts moyens reflètent la pyramide des âges du programme 164 (coût de l’ancienneté des personnels) ainsi que le mode de recrutement par la voie du détachement. En effet, à la Cour des comptes et dans les autres juridictions financières, les besoins de recrutements correspondent à des profils d’agents expérimentés. En outre, s’agissant des agents de catégories A, B et C, il n’apparaît pas opportun ni efficient, au regard de la taille des corps concernés, de recourir à l’organisation de concours spécifiques.
 
@@ -2839,7 +2760,6 @@ Les départs temporaires prévus, notamment par la voie du détachement et de la
 La prévision intègre également le retour de 42 magistrats (réintégration après détachement ou mise en disponibilité), dont 26 à la Cour et 16 en CRTC. Il est précisé que la particularité du mode de gestion des magistrats de la Cour, dont plus du tiers exerce leur activité hors des juridictions financières (en position de détachement, de mise à disposition ou en disponibilité), ainsi que la forte rotation des effectifs, complexifient l’exercice de prévision des flux d’entrée et de sortie temporaires.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2890,7 +2810,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p088-t138 pages=88 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -2941,7 +2860,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 La ligne « Débasage de dépenses au profil atypique » correspond, au titre de l’exercice 2015, aux dépenses d’indemnisation des jours de congés non pris au titre des comptes épargne temps (CET), aux dépenses liées à la garantie individuelle du pouvoir d'achat (GIPA), aux mesures d’accompagnement des restructurations au titre de la réforme de 2012-2013 (décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des CRC) ainsi qu’au remboursement, au profit du programme 164, des rémunérations des agents mis à disposition à l’extérieur des juridictions financières. La ligne « Rebasage de dépenses au profil atypique – hors GIPA » réintègre, au titre de l’exercice 2016, les dépenses prévisionnelles d’indemnisation des jours de congé non pris déposés sur les comptes « épargne temps » (CET) pour 0,25 M€, la prévision de remboursement des rémunérations des agents mis à disposition (-0,66 M€) et les mesures prévisionnelles d’accompagnement des restructurations (0,12 M€) au titre de la réforme précitée.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
 <!-- tableau id=p089-t136 pages=89 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2990,7 +2908,6 @@ Le GVT positif prévisionnel des personnels des juridictions financières est es
 Le montant de la contribution employeur au compte d’affectation spéciale pensions est de 46,73 M€ dont 46,25 M€ au titre des personnels civils (taux de 74,60 %) et 0,48 M€ au titre des personnels militaires (taux de 126,07 %). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires (taux de 5,25 %) est estimé à 3,80 M€. Le montant prévisionnel de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,37 M€ (taux de 0,5 %).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -3056,7 +2973,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 91 -->
 
 Au lieu de « Administration centrale », il convient de lire « Cour des comptes » et au lieu de « Services déconcentrés », il convient de lire « Chambres régionales et territoriales des comptes ».
 
@@ -3092,7 +3008,6 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 - du respect du taux de rotation des équipements à 5 ans (fixes et portables). Le coût bureautique par poste devrait être stable par rapport à l’exercice 2015 notamment en raison de la maturité de la politique d'optimisation des achats et du maintien du niveau de service offert aux agents des juridictions financières.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3128,12 +3043,10 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 Au 31 décembre 2014, le montant des engagements non couverts par des paiements, soit 11,75 M€, correspond pour l’essentiel à des contrats de location d’immeubles et à leurs charges connexes (5,89 M€), à des prestations de service aux bâtiments pour 2,08 M€ (travaux, entretien, nettoyage, gardiennage), à des dépenses d’informatique et de téléphonie pour 2,16 M€ (dont la refonte des systèmes d’information engagée fin 2013), à des prestations de certification des comptes (0,29 M€) et à des dépenses de formation et d’action sociale (0,41 M€). Le reliquat (soit 0,92 M€) recouvre diverses dépenses de faibles montants (communications, transports et déplacements, réceptions, etc.).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 Au 31 décembre 2015, le montant des engagements non couverts par des paiements est estimé à 9,75 M€, dont 6,07 M€ à payer sur l’exercice 2016 (4,53 M€ hors loyers et 1,54 M€ de loyers) et 3,68 M€, correspondant essentiellement à des loyers, à payer sur les exercices suivants. En ce qui concerne les crédits hors loyers à hauteur de 4,53 M€ ils regroupent plusieurs restes à payer : le schéma immobilier de la Cour (1,9 M€), les services aux bâtiments (gardiennage, nettoyage, entretien) pour la Cour et les CRTC (0,9 M€), l’informatique et la télécommunication (0,72 M€), les prestations logistiques (0,5 M€), le marché d’assistance pour la certification des comptes de l’État et du régime général de la sécurité sociale (0,2 M€), et diverses dépenses de communication, de formation et d’action sociale (0,31 M€).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3167,7 +3080,6 @@ Le montant des crédits de fonctionnement inscrits sur l’action n°21 (1,4 M�
 Les autres crédits de fonctionnement ainsi que les crédits d’investissement du programme sont intégralement affectés à l’action n°27.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 ACTION N° 22 7,3 %
 
@@ -3196,7 +3108,6 @@ ACTION N° 23 27,6 %
 Cette action recouvre l’ensemble des contrôles effectués sur la régularité et la qualité de la gestion des collectivités et organismes publics par la Cour des comptes et les chambres régionales et territoriales des comptes. Il s’agit de la première activité des juridictions financières par le volume des moyens qu’elles y consacrent. En ce qui concerne la Cour, l’appréciation de la régularité et de la qualité de la gestion s’applique à l’État, aux établissements publics nationaux, aux organismes de sécurité sociale, aux entreprises publiques et aux organismes privés recevant des subventions publiques. Les chambres régionales et territoriales des comptes exercent les mêmes contrôles sur les collectivités territoriales et les organismes qui en dépendent. Par ailleurs, la Cour peut exercer des contrôles à l’égard de certains organismes privés. Elle est ainsi chargée de contrôler la conformité aux objectifs affichés de l’emploi des dons collectés par appel à la générosité publique ou ouvrant droit à un avantage fiscal.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 24 16,0 %
 
@@ -3236,7 +3147,6 @@ ACTION N° 26 2,1 %
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 Lors des contrôles des comptes des comptables publics, la Cour et les chambres régionales et territoriales des comptes peuvent mettre en jeu la responsabilité personnelle et pécuniaire des comptables publics. Cette procédure juridictionnelle peut également s’appliquer aux gestionnaires de fait, c'est-à-dire à des responsables publics qui, sans avoir le statut de comptable public, en ont de facto exercé les fonctions. Par ailleurs, à l’égard de l’ensemble des gestionnaires, et notamment des ordonnateurs, en cas d’irrégularité ou de faute de gestion, la Cour et les chambres régionales et territoriales des comptes peuvent également saisir toutes les autorités chargées d’exercer des poursuites, parmi lesquelles la Cour de discipline budgétaire et financière ou le juge judiciaire. La Cour de discipline budgétaire et financière sanctionne directement les irrégularités ou les fautes de gestion commises par tous les gestionnaires.
 
@@ -3269,7 +3179,6 @@ Le Premier président est chargé de l’administration de la Cour, des chambres
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le montant des dépenses de fonctionnement et d’investissement ne tient pas compte des crédits inscrits sur le programme 309 « Entretien des bâtiments de l’État » dans le cadre de la politique globale d’entretien des bâtiments de l’État.
 
@@ -3302,7 +3211,6 @@ Le poste « Informatique et télécommunications » (4,13 M€ en CP) est marqu�
 - la maintenance et la transformation numérique des télécommunications ainsi que les consommations téléphoniques fixes et mobiles de l’ensemble des juridictions financières pour 0,9 M€. La poursuite du développement de la téléphonie IP est tributaire de l’avancement des travaux immobiliers de renouvellement des câblages.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 Pour ce qui concerne les dépenses de fonctionnement courant (6,16 M€ en CP), les transports et les déplacements, effectués essentiellement par les magistrats et leurs assistants dans le cadre de leurs contrôles sur pièces et sur place, représentent 40 % du poste de dépenses (soit 2,6 M€). Le fonctionnement courant intègre également les dépenses liées à la documentation (papier et multimédias) en appui aux missions de contrôle, à la communication, à la gestion des archives, à la maintenance de matériels techniques, aux frais postaux, aux travaux d’impression ainsi qu’à diverses dépenses courantes (fournitures, mobilier, petit équipement, etc.).
 
@@ -3341,7 +3249,6 @@ S’agissant des travaux immobiliers (0,50 M€ en CP), ils sont destinés à :
 0,05 M€ sont inscrits sur le titre 6 afin de financer les cotisations d’adhésion des juridictions financières aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 101 -->
-<!-- entete-page: PROGRAMME 340 -->
 
 # Haut Conseil des finances publiques
 
@@ -3359,7 +3266,6 @@ S’agissant des travaux immobiliers (0,50 M€ en CP), ils sont destinés à :
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Haut Conseil des finances publiques Programme n° 340 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3380,7 +3286,6 @@ Créé par l'article 11 de la loi organique n° 2012-1403 du 17 décembre 2012 r
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 103 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3411,7 +3316,6 @@ Source des données : Haut Conseil des finances publiques. Mode de calcul : prop
 Soucieux de contribuer à la qualité de l’élaboration des projets de textes financiers dans le respect des contraintes du Gouvernement, le Haut Conseil ambitionne de rendre systématiquement ses avis dans les délais prévus par la loi organique du 17 décembre 2012.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3436,7 +3340,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 105 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3459,7 +3362,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p106-t237 pages=106 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3476,7 +3378,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 107 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3512,7 +3413,6 @@ Le plafond d’emplois du programme 340 demeure fixé pour l’exercice 2016 à 
 [^4]: 4 Le coût moyen ici évoqué résulte du rapport entre les crédits demandés pour 2016 (hors CAS pensions) et le plafond d'emplois.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### HYPOTHÈSES DE SORTIES
 
@@ -3563,7 +3463,6 @@ L’action unique « Haut Conseil des finances publiques » du programme 340 com
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 109 -->
 
 <!-- tableau id=p109-t142 pages=109 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3620,7 +3519,6 @@ Le GVT positif des personnels du Haut Conseil des finances publiques est estimé
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le montant prévisionnel de la contribution employeur au compte d’affectation spéciale pensions des personnels civils est de 0,09 M€ (taux de 74,60 %). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (taux de 5,25 %) est estimé à 5 000 €. Le montant prévisionnel de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de l’ordre de 500 € (taux de 0,5 %).
 
@@ -3645,7 +3543,6 @@ Le montant prévisionnel de la contribution employeur au compte d’affectation 
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 « Cour des comptes et autres juridictions financières » : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 111 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3706,7 +3603,6 @@ Totaux 250 000
 Au 31 décembre 2014, il n'y a pas d'engagements non couverts par des paiements et il n'en est pas prévu au 31 décembre 2015.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 

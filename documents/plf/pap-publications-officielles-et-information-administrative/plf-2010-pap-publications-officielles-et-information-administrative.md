@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -79,7 +78,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Publications officielles et information administrative Mission 7 -->
 
 ### MISSION
 
@@ -93,7 +91,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -102,7 +99,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 Les deux directions des Journaux officiels et de la Documentation française fusionnent à compter du 1° janvier 2010 en une seule direction dont l’appellation pressentie est Direction générale des publications officielles. Cette décision fait suite aux préconisations du conseil de modernisation des politiques publiques de décembre 2007, qui ont donné lieu à d’importants travaux d’analyse et de réflexion au sein des deux directions. Des propositions relatives à l’évolution des activités et des produits ont été faites et soumises à un groupe d’experts, rassemblant des personnalités du monde de l’édition, de la culture et de la formation, ainsi que des hauts fonctionnaires. A l’issue de cette phase, le Secrétariat général du gouvernement a dégagé les orientations de la future mission. Les missions de diffusion légale, d’information administrative et d’édition publique, essentielles pour le bon fonctionnement de la démocratie et le respect de l’état de droit, remplies par les deux actuelles directions sont confirmées. Les modalités d’exécution de cette mission doivent être toutefois profondément modernisées et l’organisation en être remaniée, au travers de la nouvelle direction qui succèdera aux Journaux officiels et à la Documentation française, pour mieux répondre à l’évolution des attentes, des besoins et des techniques. La prise en compte des progrès des technologies de l’information et de la communication, s’appuyant sur le succès des sites internet  Service-public et Legifrance, le développement de la saisie à la source devrait permettre aux deux directions de s’inscrire dans la démarche de fondation d’un service de référence pour l’application de ces technologies à l’information et à l’édition publiques. La diffusion légale concerne, au sens large, l’ensemble des données dont la publication est obligatoire ou nécessite des garanties particulières. Elle recouvre les missions de service public de l’accès au droit et de la transparence de la vie économique. Mis à part le cas particulier de l’édition « Lois et décrets » du Journal officiel, elle a vocation, à terme, à se faire exclusivement en ligne. Elle doit offrir de nouveaux produits, fondés sur les atouts des Journaux officiels en termes de fiabilité et expertise technique : organisation, authentification et conservation des données publiques, facilités d’accès aux données communicables, notamment. L’information administrative, dans le but d’aider les usagers à mieux appréhender leurs droits et obligations et faciliter leurs démarches au quotidien, doit être conçue à partir d’une utilisation combinée de différents canaux : diffusion sur internet, utilisation de la messagerie électronique et du téléphone. La formation en ligne assurée par la Documentation française est maintenue mais devra faire l’objet d’une évaluation dans un an. L’accès des citoyens à la vie publique est facilité par l’édition d’ouvrages, de rapports, de périodiques et par la mise à disposition de tous d’espaces de diffusion et de liens entre les ressources existantes. La nouvelle direction doit poursuivre les efforts précédemment engagés quant à la maîtrise du catalogue de ses publications et aux choix des supports les plus appropriés ; ainsi, à côté d’une diffusion papier réfléchie, elle devra définir de nouveaux produits conjuguant services en lignes documentaires et publications. Parallèlement, la nouvelle direction exercera un rôle interministériel particulier dans le domaine de l’édition publique et de l’information administrative. Ainsi, elle assurera le secrétariat permanent du Conseil d’orientation de la diffusion légale, de l’édition publique et de l’information administrative de l’Etat. Pour répondre efficacement à l’éventail de ses missions, la nouvelle direction devra redéfinir et organiser ses ressources. Ses dimensions régaliennes fortes ont amené à écarter la formule de l’établissement public et à maintenir son statut de direction d’administration centrale rattachée au Premier ministre ; le statut de ses agents reste inchangé. Elle continuera à disposer d’un budget annexe et à percevoir des redevances pour ses prestations et produits. Les centres interministériels de renseignement administratif (CIRA) seront réunis en un centre unique ; l’implantation de celui-ci est fixée à Metz, à compter de 2010. Afin de moderniser l’outil d’impression de la nouvelle direction, l’investissement dans une nouvelle rotative est décidé et devrait permettre un moindre recours aux prestataires extérieurs, tout en diminuant les coûts salariaux globaux. Un schéma d’implantation immobilière rationnel sera établi ; une seule librairie sera maintenue, sur le site de l’actuelle librairie de la Documentation française. Sur le plan budgétaire, la fusion devrait permettre, entre autres effets, une rationalisation des activités des deux institutions par une mutualisation des fonctions support notamment. Aux deux programmes 621 « Accès au droit, publications officielles et annonces légales » et 622 « Edition publique et information administrative » dont étaient responsables en 2009 respectivement la Direction des Journaux officiels et la Direction de la Documentation française, succèdent en 2010 les programmes 623 « Edition et diffusion » et 624 « Pilotage et activités de développement des publications ». Le programme 623 décline les activités « cœur de métier » de la direction fusionnée ; le programme 624 retrace les activités de support et les dépenses engagées dans la modernisation des missions (activités numériques, activités de promotion et de distribution). Les chiffres présentés au budget triennal initial, concernant l’évolution pluriannuelle des crédits pour 2009-2011 ont donc en partie été réactualisés au projet de budget 2010, des économies d’échelle supérieures aux prévisions d’origine pouvant être escomptées dès la première année de constitution de la nouvelle direction. Ainsi, sont demandés pour 2010  pour le budget annexe : en AE : 199, 4M€ contre 202M€, et en CP : 192,8M€ contre 196,4M€ initialement prévus en programmation triennale pour 2010. Cette évolution à la baisse est particulièrement sensible pour les dépenses de personnels, initialement chiffrées à 73,4M€ et en réalité prévues pour 72,6M€ pour 2010, grâce à une réduction marquée des effectifs (-75 ETPT en 2010) qui se poursuivra en 2011 et 2012. Globalement, le budget prévu pour 2010 est en baisse de 3,2M€ par rapport à celui de 2009 (en CP), ce qui permet de rester à l’équilibre en dépit d’une certaine baisse des recettes. L’écart à la baisse entre le budget triennal initial et le PLF 2010 permettra pour 2011 d’envisager un budget inférieur à celui figurant dans le PAP 2009.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission TABLEAU D’ÉQUILIBRE PLF 2010 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -147,7 +143,6 @@ Les deux directions des Journaux officiels et de la Documentation française fus
 [^2]: 2 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 11 -->
 
 ## ÉVALUATION DES RECETTES
 
@@ -193,7 +188,6 @@ Total recettes nettes du budget annexe 196 480 830 194 435 124 -2 045 706
 Total recettes nettes y.c. FDC et ADP 196 480 830 194 435 124 -2 045 706
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission ÉVALUATION DES RECETTES PLF 2010 -->
 
 NB : les recettes décrites ci-dessous prennent en compte les produits issus de la convention conclue entre la DGME, la DJO et la DDF pour 2009-2010-2011 , convention conclue fin 2008 dont les chiffres n’avaient pu être intégrés dans la rédaction initiale des documents budgétaires pour 2009. Recettes
 
@@ -253,7 +247,6 @@ Les recettes pour 2010 ont été réajustées par rapport aux prévisions du bud
 - La suppression de facturations internes entre la DJO et la DDF dans le cadre de la nouvelle direction unique. L’ensemble aboutit à une prévision de 194 435 124€, sur laquelle les annonces représentent 81% des recettes totales, avec 157M€. Le BOAMP représente le premier produit d’annonces, avec 84M€. A l’issue d’un premier semestre d’observation en 2009 des annonces parues depuis les modifications de seuil introduites par le décret du 19 décembre 2008 (relèvement du seuil d’obligation de consultation de 4 000€ à 20 000€, seuil des marchés de travaux porté de 206K€ à 5,1M€ par alignement sur le seuil européen), il apparaît que la prévision de 84M€ du budget triennal initial peut être maintenue. Il faut souligner qu’elle repose sur le maintien du seuil de publicité obligatoire pour les marchés de 90K€, et qu’une remise en question de ce seuil pourrait compromettre fortement la prévision. Le second produit d’annonces est celui du BODACC, avec une prévision de 69M€ (35% des recettes d’annonces) ; la dispenses de publications, pour leur création ou leurs modifications, pour les sociétés à gérant unique, n’a semble-t-il pas induit après six mois d’évolution la baisse crainte, d’où un réajustement de la prévision triennale initiale (66,5M€). Les dispositions législatives et réglementaires concernant les comptes des associations et fondations recevant plus de 153K€ de subventions publiques par an sont rentrées en application en juin 2009 ; elles ne permettent donc pas, à ce stade, de recul réel sur le nombre des associations concernées. Le produit du JOAFE est donc estimé à 3,4M€, contre 3,8M€ pour l’année 2009, concentrant la parution nouvelle des comptes des trois derniers exercices clos pour ces associations et fondations. Le BALO confirme la décrue de ses activités annoncée au PLF 2009 ; la suppression, depuis septembre 2009, de l’obligation de parution de leurs comptes au BALO par les sociétés cotées en bourse ne laisse subsister qu’un nombre résiduel d’annonces, d’où un produit escompté de 400K€ seulement pour cette parution. A ces produits d’annonces s’ajoutent les recettes liées à l’édition, l’impression et la distribution des diverses publications des anciennes directions des Journaux officiels et de la Documentation française ; si les recettes liées au support papier sont en baisse (abonnements : -1,5M€), des produits nouveaux liées aux supports numériques (licences, publicité, achats de prestations ponctuelles en ligne) devraient augmenter et atteindre 5,2M€. Il est à noter que les travaux d’impression effectués par la DJO pour le compte de la DDF ne donneront plus lieu à facturation interne, d’où une baisse générale d’environ 1M€ (en recettes pour l’ex DJO et en dépenses pour l’ex DDF).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -271,7 +264,6 @@ Les recettes pour 2010 ont été réajustées par rapport aux prévisions du bud
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -296,7 +288,6 @@ Les recettes pour 2010 ont été réajustées par rapport aux prévisions du bud
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -315,7 +306,6 @@ Les recettes pour 2010 ont été réajustées par rapport aux prévisions du bud
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 <!-- tableau id=p017-t260 pages=17 -->
 - **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
@@ -330,7 +320,6 @@ Les recettes pour 2010 ont été réajustées par rapport aux prévisions du bud
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -350,7 +339,6 @@ Les recettes pour 2010 ont été réajustées par rapport aux prévisions du bud
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 19 -->
 
 <!-- tableau id=p019-t260 pages=19 -->
 - **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
@@ -366,7 +354,6 @@ Les recettes pour 2010 ont été réajustées par rapport aux prévisions du bud
 # PROGRAMME 623
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 Edition et diffusion Programme n° 623 21 -->
 
 ### PROGRAMME 623
 
@@ -383,7 +370,6 @@ Les recettes pour 2010 ont été réajustées par rapport aux prévisions du bud
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Edition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -416,7 +402,6 @@ Le programme 623 « Edition et diffusion » poursuit les orientations stratégiq
 ### INDICATEUR 2.5 Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 623 Edition et diffusion 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -443,7 +428,6 @@ Le programme 623 « Edition et diffusion » poursuit les orientations stratégiq
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Edition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -465,7 +449,6 @@ Le programme 623 « Edition et diffusion » poursuit les orientations stratégiq
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 623 Edition et diffusion 25 -->
 
 ### ACTION n° 02 : Edition et information administratives (nouveau)
 
@@ -494,7 +477,6 @@ Le programme 623 « Edition et diffusion » poursuit les orientations stratégiq
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Edition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -524,7 +506,6 @@ Le programme 623 « Edition et diffusion » poursuit les orientations stratégiq
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 623 Edition et diffusion 27 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -545,7 +526,6 @@ Action n°01 (37,85%)
 Action n°02 (62,15%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Edition et diffusion Programme n° 623 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -570,7 +550,6 @@ ACTION n° 01 : Diffusion légale
 ACTION n° 02 : Edition et information administratives
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 623 Edition et diffusion 29 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -599,7 +578,6 @@ Par contre, ses dépenses sont globalement plus élevées qu’en 2009 (en AE : 
 La mesure de ses performances est assurée au travers des indicateurs 1-2 « satisfaction des visiteurs du site Service-public.fr», 3.2 « nombre de téléchargements de documents numériques » et en partie 2.1 pour le coût de la visite sur le site : Service-public.fr.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -608,7 +586,6 @@ La mesure de ses performances est assurée au travers des indicateurs 1-2 « sat
 Ces deux axes de modernisation ont été tracés par le Secrétaire général du gouvernement en novembre 2008, à la suite du rapport qui lui avait été remis par les deux directeurs. Depuis près de dix années, les deux directions ont développé les deux sites internet les plus consultés de la sphère publique (parmi les sites « .gouv.fr ») : « Service-Public » et « Légifrance ». Ces deux sites continuent de se développer et accueillent chaque mois plus de 3 millions de visiteurs uniques chacun. Leur notoriété est forte et leurs coûts maîtrisés (comme le montrent les indicateurs rattachés à l’objectif ci-après). La modernisation de la diffusion légale concerne plusieurs domaines : la mise à disposition sur internet des principales sources du droit, notamment l’ensemble des textes de lois et des codes, le développement des accès numériques aux données juridiques se substituant progressivement aux abonnements à l’édition imprimée des « Lois et décrets » (passés en dix années de 50.000 à 10.000 abonnés), la saisie à la source des textes et des annonces, la dématérialisation croissante de l’information, pour ne citer que certains d’entre eux. Les nouveaux sites développés plus récemment par l’ancienne direction des Journaux officiels répondent aussi à l’objectif de modernisation de la diffusion légale, qu’il s’agisse du site « BOAMP », sigle du bulletin officiel des annonces de marchés publics, ou du site « Circulaires » ouvert en mai 2009. Le site « BOAMP » est le site de saisie et de consultation des annonces de marchés publics développé précédemment par la direction des Journaux officiels. Remanié en 2009, il doit matérialiser la réussite des efforts de la nouvelle direction pour développer - avec des moyens modernes de production et de diffusion - la publication des annonces de marchés publics, tant par les services de l’État que par les collectivités territoriales, et leur consultation par un nombre croissant d’entreprises, afin que la libre concurrence puisse s’exercer pleinement. Le site « Circulaires » a été créé à la suite du décret du 8 décembre 2008 relatif aux conditions d’accès des instructions et circulaires. Il constitue un nouveau développement de l’accès aux sources du droit, qui est une des missions importantes de la nouvelle direction. Ouvert en moins de 5 mois en mai 2009, il a pour but de faciliter l’applicabilité des instructions et circulaires ainsi publiées. Le second axe de modernisation tracé par le Secrétaire général du gouvernement en application des préconisations du Conseil de modernisation des politiques publiques vise à rendre plus efficace la contribution de la nouvelle direction à l’information administrative. Cet axe de modernisation est mobilisateur pour l’ensemble des équipes de la nouvelle direction. Cependant, l’on peut considérer que c’est le site « Service-Public », portail de l’Administration française en constante évolution, qui incarne encore le mieux cette contribution. Il est donc proposé de pérenniser un indicateur de performance déjà suivi depuis plus de quatre années, qui combine le taux de satisfaction des usagers et la progression du nombre de visites sur ce site. Ce choix est d’autant plus justifié que de nouveaux développements ont été mis en œuvre avec succès sur le portail : fusion avec « Administration 24 heures sur 24 » en février 2008, intégration en janvier 2009 des deux téléprocèdures initiées auparavant par la DGME (changement d’adresse et demande d’acte d’état civil en ligne).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 31 -->
 
 ### INDICATEUR 1.1 : Progression du nombre de visiteurs uniques sur les nouveaux sites internet créés en 2009 (sites « BOAMP » et « Circulaires »)
 
@@ -642,7 +619,6 @@ Précisions méthodologiques
 L’indicateur de satisfaction des usagers du portail internet « service-public.fr » est relativement simple par rapport à l’ensemble des éléments qui concourent à la qualité globale du service rendu à l’usager. C’est à la fois un indicateur de performance (par la progression du nombre de visites des internautes depuis 2000) et un indicateur de qualité (par le coefficient de satisfaction des usagers mesuré par une enquête d’opinion externe). En effet, la Documentation française avait déjà porté ses efforts sur la qualité technique et la performance des sites en termes d’accessibilité, de rapidité d’affichage des pages et de faible nombre de pages d’erreur, mais aussi sur l’ergonomie, la fiabilité des informations, la rapidité de mise à jour, l’efficacité du moteur de recherche, etc., et les maintient au plus haut niveau. Plutôt qu’un indicateur composite fondé sur ces éléments de nature différente, c’est un indicateur à la fois plus simple à mesurer et plus « lisible » qui a été retenu depuis plusieurs années. L’indicateur combine le taux de satisfaction des usagers et le nombre annuel des visites pour déterminer le nombre total de « visites satisfaites » (nombre de visites multiplié par le taux de satisfaction). Le taux de satisfaction (mesuré par une société spécialisée en enquêtes d’opinion) est déterminé en additionnant les usagers « très satisfaits » et « plutôt satisfaits » (4 choix de réponse possibles dans le questionnaire). L’enquête 2008 a été réalisée sur le site, par des fenêtres de sollicitation, et a porté sur 3 250 réponses. Prévisions et cible : Le degré de satisfaction des usagers est mesuré annuellement et l’analyse des réponses au questionnaire d’enquête est publiée sur le site. Il s’est établi à 96% entre 2002 et 2004, puis à 97% entre 2005 et 2007, et a été mesuré à 96% à l’automne 2008. Le nombre de visites directes et indirectes a progressé de 21% en 2008, à plus de 48 millions de visites. Le nombre de visites satisfaites est passé de 38,8 millions à 46,5 millions.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Une nouvelle progression du nombre de visites est attendue en 2009, 2010 et 2011, ainsi qu’une hausse du taux de satisfaction d’un point par rapport à 2008.
 
@@ -664,7 +640,6 @@ Les outils quantitatifs de mesure de l’audience des sites internet et de la sa
 La nouvelle Direction des publications officielles est l’opérateur de 4 services publics majeurs de la diffusion légale et de l’information administrative des usagers : avec les 3 sites internet « Légifrance », « Journal officiel », « Service-Public » et le service de renseignement téléphonique « Allô 39-39 ». 1) Le site « Légifrance » est depuis 2002 la pierre angulaire du service public de l’accès gratuit au droit et répond à la préoccupation de mise à disposition du citoyen des données juridiques essentielles (la Constitution, les traités, les codes en vigueur, les textes législatifs et réglementaires, la jurisprudence, les bulletins officiels, les conventions collectives, etc.). 2) Le site « Journal officiel » est à la fois le site internet d’accès au journal officiel électronique authentifié et le site de consultation des annonces officielles (annonces de marchés publics, créations et vie des associations, annonces légales obligatoires, publicité légale des sociétés et commerçants, informations financières des sociétés cotées).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 33 -->
 
 3) Le site « Service-Public » est le portail de l’administration française. Il a pour mission d'informer l'usager et de l'orienter vers les services (accueil dans les organismes publics, services en ligne, services de renseignement tous supports, etc.) qui lui permettent de connaître ses obligations, d'exercer ses droits et d'accomplir ses démarches (fiches pratiques). Il est structuré en fonction des sujets de préoccupation des usagers et non à partir de l'organisation administrative. « Service-Public.fr » est utilisé soit comme point d'entrée sur le web public, soit comme carrefour pour passer d'un service ou d'un site à l'autre. 4) Le service « Allô 39-39 », créé en 2006 à l’initiative du Président de la République, permet de répondre de manière personnalisée aux appels téléphoniques avec un objectif de rapidité et de précision optimales, en évitant à l’usager d’avoir à rechercher quel service appeler parmi les différentes collectivités publiques. L’objectif commun à ces quatre services publics est de répondre efficacement aux usagers à coût optimal, notamment en maîtrisant les dépenses correspondantes, en proportion du volume des demandes. La présentation des indicateurs a été harmonisée pour le PLF 2010 et c’est le coût unitaire par visite sur les 3 sites internet ou par appel au service « Allô 39-39 » qui a été retenu. Il permet de suivre l’évolution de l’efficacité socio-économique de ce dispositif (le plus consulté des sites publics) et les efforts de réduction ou de limitation des coûts de sa mise à disposition de l’usager. Les valeurs cibles sont fondées sur la maîtrise ou la diminution du coût unitaire, nonobstant la progression attendue des visites (directes et indirectes) et des appels téléphoniques du public. Simultanément, la nouvelle Direction des publications officielles reprend au présent programme deux indicateurs de performance importants de la direction des Journaux officiels. Il s’agit de mesurer la performance des équipes en charge de la diffusion légale en phase de production amont : en termes de délai, avec le pourcentage d’annonces traitées en moins de 5 jours, et en termes de maîtrise des coûts de l’ensemble de la chaîne éditoriale, avec le coût moyen de traitement de la page pondérée. Rappelons que la saisie des textes à la source (lois et décrets, débats parlementaires, annonces d’associations, etc.) a été progressivement généralisée et ne constitue plus un indicateur de performance de la nouvelle direction, après que la cible du taux de saisie à la source a été atteinte en 2008.
 
@@ -685,7 +660,6 @@ Précisions méthodologiques
 Le coût unitaire de la visite sur chaque site est établi à partir des données détaillées de comptabilité analytique, hors contributions au contenu venant d’autres services ministériels. La méthodologie utilisée pour les indicateurs de coût unitaire présentés auparavant par la Documentation française a été retenue pour 2010, dans une logique d’harmonisation. Au numérateur : coûts complets de production et de diffusion des différentes rubriques suivies, extraits de la comptabilité analytique, intégrant notamment les coûts de développement et de gestion du site (outils logiciels, par exemple), les coûts de consultation (liaisons spécialisées, hébergement externe), et, bien évidemment, les coûts de personnel imputables à la gestion et à la consultation du portail. Au dénominateur : nombre annuel de visites sur chaque site, mesuré par un logiciel spécialisé ou une entreprise extérieure, titulaire du marché de diffusion et d’hébergement. Commentaire : 1) La nouvelle version du site « Légifrance » ouverte en 2008 a permis d’enregistrer une progression de plus de 60% des visites, qui ont dépassé les prévisions et se sont élevées à plus de 43 millions en 2008. Dans le même temps, les coûts complets ont moins progressé ; ils s’élèvent à 3,6 millions, en progression de 16%. En 2009, le rythme de progression des visites devrait rester plus élevé que celui des coûts, qui devrait ralentir par rapport à 2008. Il en résulterait une baisse du coût unitaire à 0,077 euros. L’objectif de la nouvelle direction est de diminuer le coût unitaire à 7 centimes d’euros d’ici la fin 2011, en franchissant une première étape dès 2010 en ramenant le coût unitaire autour de 7,4 centimes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 2) Le nombre de visites sur le site « Journal officiel » a augmenté de 11% en 2008, tandis que le coût de production et de diffusion restait à un point bas de 209 K€. En 2009, avec la nouvelle version du site lancée fin 2008, le nombre de visites devrait progresser sensiblement, mais des investissements sont consentis pour les nouvelles rubriques du site. Il en résulterait une stabilisation du coût unitaire à 0,02 euros. L’objectif de la nouvelle direction est de diminuer ce coût unitaire en 2010 et 2011, grâce à une nouvelle progression du nombre de visites. 3) Le coût unitaire mesuré pour 2007 et 2008 sur « Service-Public » était moins élevé que prévu, car, d’une part, les coûts externes ont été moins élevés que précédemment, en raison de l’étalement dans le temps de plusieurs projets de développement et, d’autre part, les effectifs et contributions internes dédiés au site ont diminué par rapport aux années précédentes. Dans le même temps, le nombre de visites a continué d’augmenter, permettant de faire diminuer le coût unitaire sous le seuil des 10 centimes d’euros. Des coûts supplémentaires sont prévus en 2009 et 2010 pour adapter le portail aux nouveaux besoins exprimés par les usagers, mais la poursuite de l’accroissement des visites devrait permettre dans le même temps de faire diminuer à nouveau le coût unitaire sous les 6 centimes par visite.
 
@@ -718,7 +692,6 @@ Précisions méthodologiques
 L'objectif est de publier les annonces au BOAMP (Bulletin officiel des annonces des marchés publics) dans des délais les plus courts possibles. La qualité des prestations de la DJO constitue un gage de la pérennité de sa présence dans un secteur désormais largement ouvert à la concurrence. Seuls les avis d’appels publics à la concurrence (AAPC) publiés au BOAMP (environ 130.000 annonces par an) sont concernés et non les avis d’attribution du BOAMP ou les avis du BODACC (Bulletin officiel des annonces civiles et commerciales) ou du BALO (Bulletin des annonces légales obligatoires). Le choix a été fait de suivre le délai de publication des annonces du BOAMP en raison de l’importance de ces avis en termes de réactivité et d'enjeu économique (point de départ de la procédure des marchés publics et délai réglementaire de 6 jours depuis 2006). Le délai examiné est celui entre la date de dépôt de l’annonce par l’annonceur et la date de parution aux Journaux officiels. Commentaire : Les efforts accomplis depuis 2005 ont permis de dépasser les prévisions en 2007 et 2008. Cependant, la mise en place de la nouvelle plate-forme éditoriale (NPPE) en 2010 pourrait entraîner des difficultés techniques et perturber momentanément les délais de publication (en cas d’augmentation du nombre d’annonces à traiter) et explique un plafonnement des prévisions, à titre prudentiel, avant une nouvelle amélioration en 2011 (92%). La nouvelle direction envisage toujours une extension de cet indicateur à d’autres catégories d’annonces dans les années à venir, lorsque l’outil de mesure adéquat sera mis au point (extension prévue pour les annonces au BALO en 2011).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 35 -->
 
 ### INDICATEUR 2.4 : Coût moyen de traitement de la page pondérée
 
@@ -753,7 +726,6 @@ Précisions méthodologiques
 Il s’agit d’un nouveau mode de calcul par rapport à l’indicateur précédent. L’indicateur mesure l’attractivité commerciale à partir du chiffre d’affaires moyen des 100 meilleures nouvelles publications de la Documentation française et des Journaux officiels. Pour 2008, les résultats de vente ont été mesurés sur 12 mois (d’octobre 2007 à septembre 2008 inclus) pour les 100 premières nouveautés et nouvelles éditions parues depuis juillet 2007 (ouvrages et périodiques, hors édition des Lois et décrets et bulletins d’annonces). Les ventes incluent l’ensemble des réseaux et facturations, y compris les ventes par abonnement. En revanche, les publications des autres administrations, dont la commercialité ne dépend pas de la nouvelle direction des publications officielles, ne sont plus prises en compte. L’indicateur comprend au numérateur le chiffre d’affaires cumulé des 100 premières publications et au dénominateur le chiffre 100. Commentaire : Il est recherché de faire progresser le chiffre d’affaires moyen des nouveautés pour donner une dynamique supplémentaire à l’édition et à la diffusion des publications de la nouvelle entité et d’élargir son public.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -807,7 +779,6 @@ Il s’agit d’un nouveau mode de calcul par rapport à l’indicateur précéd
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 37 -->
 
 Le plafond de 459 ETPT demandé pour  le programme 623 en 2010 représente respectivement 277 ETPT pour l’ex programme 621 (DJO) et 182 ETPT pour l’ex programmes 622 (DDF), soit une suppression de 60 ETPT au total entre 2009 et 2010, dont 22 pour l’ex DJO et 38 pour l’ex DDF. Pour l’ex direction des Journaux officiels, cette diminution combine deux éléments : le non remplacement des agents partis dans le cadre de la cessation anticipée d’activité (plan CAAPAT- 2007/2011) et la poursuite de la baisse du recours aux CDD, engagée en 2009. In fine, le plafond d’emplois pour la partie ex DJO est ramené de 588 en 2009 à 555 en 2010. Il est à noter que les 8 agents transférés de la DGME par convention tripartie DGME/DJO/DDF sont intégrés dans l’effectif de 555 pour 2010 (au programme 624). C’est donc en réalité une baisse d’effectifs de 41 ETPT, programmes 623 et 624 réunis, qui est prévue pour 2010 pour l’ex DJO. Pour l’ex direction de la Documentation française, la diminution de 38 ETPT correspond principalement à la suppression de 26 emplois des ex CIRA (fermeture des 9 CIRA existants et ouverture à METZ d’un nouveau centre unique), ainsi qu’à des départs en retraite définitives et à un moindre recours aux contractuels, toutes catégories confondues. Plus précisément, les suppressions d’emplois consistent en –15 ETPT d’agents de catégorie A, -6 ETPT de catégorie B, -12 de catégorie C et –5 non titulaires. Au total, la baisse d’effectifs imputable à l’ex DDF pour l’ensemble de la mission est de –42 ETPT, programmes 623 et 624 confondus, puisque les effectifs de l’ancienne direction passent de 385 en 2009 à 343 en 2010. Cet effort très important s’appuie sur les préconisations de la RGPP, concernant la restructuration des CIRA notamment, et également sur la volonté partagée des deux ex directions de ne pas juxtaposer les anciennes organisations mais au contraire d’entreprendre dès la première année des réorganisations en profondeur. En contrepartie de ces gains de productivité, dont les pleins effets devraient se faire sentir à l’horizon 2012, un crédit permettant d’entrer dans une démarche d’harmonisation des salaires entre agents de l’ex DDF et ceux de l’ex DJO qui exercent des fonctions strictement comparables a pu être dégagé (cf. éléments salariaux).
 
@@ -843,12 +814,10 @@ Le plafond de 459 ETPT demandé pour  le programme 623 en 2010 représente respe
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Partant d’un montant total de dépenses de personnels hors CAS pension de 31.4M€ pour 2009, l’évolution des éléments salariaux pour le programme 623 est marquée par divers éléments. D’une part, une mesure ponctuelle – versement de primes de restructuration des CIRA pour l’ex programme 622 en 2009 – n’est pas reconductible sur 2010. D’autre part, le schéma d’emplois ayant fortement évolué (-56 suppressions d’emplois, -6 départs en retraite, pour +2 entrées seulement, soit -60 suppressions d’ETPT pour le programme 623), la plus forte variation de la masse salariale entre 2009 et 2010 se situe sur ce poste. D’un montant total de -3,67M€, elle correspond à une baisse d’effectifs de -22 ETPT pour l’ex Direction des Journaux officiels et -38 ETPT pour l’ex Direction de la Documentation française, dont -26 au titre de la restructuration des CIRA  en un CIRA unique. Ce gain considérable de productivité a permis de provisionner, à hauteur de 0.7M€ pour le programme 623, une mesure catégorielle d’harmonisation des rémunérations entre agents de l’ex DDF et ceux de l’ex DJO qui exercent les mêmes fonctions. Elle repose sur le constat d’un différentiel annuel entre les rémunérations des agents des deux directions défavorable à ceux de la DDF. Elle a été calculée pour 2010 selon le double principe de progressivité (étalement de cette mesure sur 2010/2011/2012) et du plafonnement de ce différentiel à la situation observée au 1/1/2010, quelles que soient les évolutions catégorielles futures de la Fonction publique ou  des conventions de la Presse parisienne. Au total, sur les deux programmes 623 et 624, cette mesure d’harmonisation est de 1,3M€. Par comparaison avec les données de 2009, il a été prévu une hausse de 0,73% de la valeur du point Fonction publique (pour les agents fonctionnaires et contractuels de droit public) et de 1 % de la valeur du coefficient de la Presse parisienne (pour les contractuels soumis à cette convention collective à l’ex DJO) ; cette estimation est de 0,3M€. A l’intérieur de la nouvelle direction, les promotions, avancements, etc., feront apparaître un GVT positif de 700K€, alors que le mouvement entrant/sortant fera apparaître un GVT négatif de - 0,17M€. Enfin, une provision de  0.15M€ est prévue  pour faire face à des mesures diverses. Au total, c’est donc une masse de dépenses de personnels (hors CAS pension) de 29 M€ qui est attendue pour le programme 623  et qui,  ajoutée au montant du CAS pension (2,3M€), porterait les charges du titre 2 de ce programme à 31,3M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -866,7 +835,6 @@ Partant d’un montant total de dépenses de personnels hors CAS pension de 31.4
 Les cotisations employeurs sont de deux types pour le programme 623, comme pour l’ensemble de la mission. D’une part, les cotisations pour les salariés de l’ex DJO, sont les cotisations du secteur privé. Aucune évolution n’est attendue en 2010 pour ces salariés. D’autre part, les cotisations concernant les agents titulaires fonctionnaires de l’ex DDF (129 ETPT prévus en 2010) et contractuels de droit public (53 ETPT prévus en 2010) ont été calculées avec un taux de CAS pension fixé à 62,47% par circulaire de la direction du budget du 11 août 2009.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p040-t173 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -889,12 +857,10 @@ Les cotisations employeurs sont de deux types pour le programme 623, comme pour 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 41 -->
 
 Le projet de modernisation de l'imprimerie dont l'opération doit être lancée en 2009. Son montant total estimé est de 10 M€. Le montant est prévu d'être totalement engagé entre 2009 et 2010. Les paiements sont estimés à 200 000 € en 2009, 4 M€ en 2010 et le solde de 5,8 M€ en 2011. Le projet de gestion technique centralisée dont l'opération doit être lancée en 2010 pour un montant de 1 150 000 € dont les paiements seront répartis à hauteur de 500 000 € sur 2010 et 650 000 € sur 2011. Précision : les CP 2010 couvrant les AE 2010 sont égaux à 75 M€ pour un total d’AE 2010 de 101 M€, il restera à ouvrir 26 M€ pour couvrir le total des AE de 2010. Toutefois, l’échéancier fait apparaître un solde de CP à ouvrir de 16 M€. L’écart de 10 M€ représente la part structurelle des AE affectées mais non engagées, celles-ci n’apparaissent pas dans ce schéma.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -925,7 +891,6 @@ Les crédits de fonctionnement « autres charges de gestion courante » couvrent
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 43 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -942,7 +907,6 @@ Les autres charges de gestion courantes s’élèvent à 495 000€ en autorisat
 Les dépenses d’investissement s’élèvent à 12,2 millions d’euros en autorisations d’engagement (AE) et à 10,7 millions d’euros en crédits de paiement (CP) destinées à financer majoritairement l’outil de production. Une opération de modernisation de l’imprimerie, estimée à 10 millions d’euros dont 9,8 millions d’AE et 4 millions de CP sur 2010, dont le lancement est prévu dès 2009 pour se terminer en 2011, en constitue l’essentiel. L’objectif est d’acquérir une nouvelle rotative plus adaptée aux besoins afin de remplacer l’ancienne devenue obsolète. Une opération de gestion technique centralisée doit être lancée dès 2010 afin d’améliorer le suivi des équipements et des interventions concourant à améliorer la sûreté de fonctionnement de toutes les installations techniques. Elle devrait, à terme, contribuer, par la qualité de cette maîtrise de fonctionnement des installations techniques, à des économies d’énergie et de frais de maintenance et limiter les pertes d’exploitation. Son montant est estimé à 1,15 million d’euros dont 1,15 million en AE et 0,5 en CP en 2010 et le solde de CP en 2011. L’opération annuelle de « gros entretiens de matériels techniques » est budgétée à 300 000€ en AE et en CP. Des travaux liés à la sécurité sont également prévus : Le remplacement d’un monte-charge en cour industrielle : 660 000 € dont l’intégralité des AE en 2010 et les CP étalés sur 2 ans à raison de 560 000€ en 2010 et le solde en 2011.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 La poursuite de l’opération de fiabilisation du courant  commencée dès 2006  et prévue de s’achever en 2012. Le budget prévu est de 6 977 000€ dont 2 979 387€ de CP sur 2010. La création d’une nouvelle salle informatique respectant les critères de sécurité, d’environnement technique  est prise en compte dans cette opération. La mise en conformité du système incendie et foudre pour 199 571€ en CP. La 2ème tranche de l’opération de modernisation des ascenseurs  pour 150 000€ en AE et en CP. La 2ème tranche de la réfection et sécurisation des toitures terrasses pour 15 000€ en AE et en CP. Des travaux de protections solaires « screens électriques » pour 120 000€ en AE et en CP. La poursuite de l’opération de regroupement des services et redistribution des surfaces pour 1 850 000€ en CP. Cette opération débutée en 2005 d’un montant de 10 310 000 € a évolué depuis son lancement  et prend en compte le regroupement des services de la DJO et de la DDF.
 
@@ -951,7 +915,6 @@ La poursuite de l’opération de fiabilisation du courant  commencée dès 2006
 # PROGRAMME 624
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 Pilotage et activités de développement des publications Programme n° 624 47 -->
 
 ### PROGRAMME 624
 
@@ -968,7 +931,6 @@ La poursuite de l’opération de fiabilisation du courant  commencée dès 2006
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et activités de développement des publications Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -991,7 +953,6 @@ Le programme 624 « Pilotage et activités de développement des publications »
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 624 Pilotage et activités de développement des publications 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1018,7 +979,6 @@ Le programme 624 « Pilotage et activités de développement des publications »
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -1050,7 +1010,6 @@ Le programme 624 « Pilotage et activités de développement des publications »
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 624 Pilotage et activités de développement des publications 51 -->
 
 ### ACTION n° 02 : Promotion et distribution des publications (nouveau)
 
@@ -1070,7 +1029,6 @@ Le programme 624 « Pilotage et activités de développement des publications »
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1101,7 +1059,6 @@ Le programme 624 « Pilotage et activités de développement des publications »
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 624 Pilotage et activités de développement des publications 53 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1122,7 +1079,6 @@ Action n°01 (82,40%)
 Action n°02 (17,60%)
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1133,7 +1089,6 @@ ACTION n° 01 : Pilotage, modernisation et activités numériques
 ACTION n° 02 : Promotion et distribution des publications
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 624 Pilotage et activités de développement des publications 55 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1148,12 +1103,10 @@ L’action 1 « Pilotage, modernisation et activités numériques » retrace les
 L’action 2 « Promotion et distribution des publications » concentre les activités de développement commercial, marketing et  distribution, marquées dès la fin 2009 par d’importantes modifications. En effet, dans le double souci d’optimiser la richesse du potentiel représenté par le label de la Documentation française et de rationaliser l’organisation immobilière et humaine dans le cadre de la fusion des deux directions, il a été décidé de ne garder qu’une seule implantation de librairie pour la nouvelle direction, selon les préconisations du Secrétariat général du gouvernement. Dorénavant, le point de vente public sera celui de l’actuelle librairie de la Documentation française,  quai Voltaire à Paris. Ce choix stratégique s’est accompagné d’un autre choix pragmatique : celui de regrouper les services de distribution à Aubervilliers, où les bâtiments offrent des possibilités d’accueil et de stockage suffisants – les deux autres sites parisiens (rue DESAIX dans le 15° arrondissement et quai Voltaire) étant saturés ou d’une configuration ne se prêtant pas facilement à de telles activités. Bien que d’un effectif relativement réduit (135 ETPT sur les 439 ETPT du programme 624) et d’un montant réduit (17,3 M€ en AE et CP), en baisse importante par rapport à 2009 (28,5 M€ en CP en 2009), cette action s’inscrit donc résolument dans la volonté de modernité de la nouvelle direction des Publications officielles. Elle ne présente pas de dépenses d’investissement, les dépenses d’informatique comme les dépenses de travaux immobiliers étant imputées à l’action 1 du programme 624.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Pour la mesure de ses performances, elle est partie prenante de l’objectif 2 (« rationnaliser l’occupation du parc immobilier »), pour lequel, toutefois, il n’a pas été possible à ce stade de restructuration des deux anciennes directions et des locaux, de donner de valeur ferme pour 2010.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 624 Pilotage et activités de développement des publications 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1190,7 +1143,6 @@ Au numérateur : Coût des achats de PC fixes et portables, imprimantes, serveur
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et activités de développement des publications Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -1199,7 +1151,6 @@ Sont pris en compte au numérateur les effectifs gérants (en ETPT) consacrant l
 Cet objectif a été fixé par le secrétaire général du gouvernement en novembre 2008. Deux actions prioritaires doivent impérativement être menées à bien avant la fin 2010 : le regroupement à Metz des 9 centres interministériels de renseignement administratif (CIRA) en un centre unique et le lancement (après étude en 2009) d’un plan de réimplantation rationnelle des différents départements de la nouvelle direction sur les sites existants (nécessitant au moins des travaux d’agencement). Un CIRA était déjà installé à Metz, où l’implantation du centre d’appel unique est en cours. Une convention est en préparation pour que le nouveau centre puisse occuper des locaux (aménagés en bureaux) libérés par le ministère de la Défense. Le début de cette implantation commencera à l’automne 2009 et le nouveau centre d’appel sera pleinement opérationnel en 2010. Dans le même temps, les locaux occupés par les 9 CIRA devront être rendus à leurs propriétaires, après résiliation des baux existants et déménagement des matériels informatiques, d’une partie du mobilier et de la documentation juridique des services. Les locaux du CIRA situé à Paris, dans le 12e arrondissement, ont été vendus par l’agence spécialisée de l’Etat (France Domaines) et les locaux libérés à la fin octobre 2008. Le second chantier immobilier urgent consiste à établir une implantation rationnelle de l’ensemble des services de la nouvelle direction sur les 3 sites situés rue Desaix dans le 15e arrondissement de Paris, quai Voltaire dans le 7e arrondissement et à Aubervilliers. L’étude de réimplantation rationnelle des services a été lancée en mai 2009 et devrait aboutir avant la fin de l’année 2009. La fusion des 2 directions s’accompagne notamment d’une fusion des services « soutien » et des regroupements de certains services par site sont logiquement recherchés, tant pour certains services administratifs que pour des services techniques, afin d’améliorer les synergies et leur fonctionnement. Des travaux seront nécessaires pour la mise en œuvre de ce plan d’occupation des locaux. Précisons que les deux anciennes directions disposent de locaux adaptés à leurs activités industrielles et commerciales (avec des surfaces importantes pour les ateliers d’impression, de brochage, de routage et d’expéditions, ainsi que les magasins de stockage des publications et matières premières) et de locaux ouverts au public, avec la bibliothèque et la librairie situées quai Voltaire. L’indicateur ci-dessous vient d’être mis en construction en 2009 selon des modalités qui doivent être étudiées en commun d’ici 2010 pour la nouvelle direction.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 624 Pilotage et activités de développement des publications 59 -->
 
 ### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
@@ -1218,7 +1169,6 @@ Cet objectif a été fixé par le secrétaire général du gouvernement en novem
 - Précisions méthodologiques Les surfaces 2008 et les coûts d’entretien ayant servi pour le calcul des ratios sont les suivants : SHON  = 40 961 m² SUB = 31 041 m² SUN bureaux = 9 082 m² Coût d’entretien courant = 934 000 € Coût d’entretien lourd = 654 000 € Coût des travaux structurants  = 700 000 € Seuls les effectifs postés dans les bureaux ont été retenus pour le ratio SUN / poste de travail soit 879 ETPT en 2008. La caractéristique des deux directions est de disposer d’importants locaux industriels pour les activités d’impression et de façonnage, de stockage (matières premières et produits finis), de routage des périodiques, d’expédition des publications et même des espaces couverts de circulation et de livraison pour les véhicules poids lourds. Pour permettre des comparaisons homogènes avec d’autres administrations centrales, les surfaces des locaux industriels ont été écartées pour le calcul du ratio SUN/poste de travail. Commentaires : Le chantier engagé par la DJO et la DDF, suite à la fusion des deux entités, tant sur le plan immobilier que RH rend difficile l’évaluation de l’évolution de ces ratios sur 2009 et 2010. La tendance pour 2009 serait en première analyse une augmentation de ces dépenses du fait du programme de restructuration engagé par la DJO. Ainsi, dès 2009, l’espace librairie sera concentré sur le site de l’actuelle librairie de la documentation française, quai Voltaire. L’espace ainsi libéré rue Desaix permettra de dégager de nouveaux espaces de bureaux et de débuter le regroupement des services. Des déménagements auront lieu en 2010 mais le schéma de la nouvelle implantation immobilière reste à arrêter, c’est pourquoi il n’est pas possible de donner de prévision sur 2010. Pour ce qui est des ratios 2008, les locaux des CIRA de province ne sont pas inclus dans les surfaces ci-dessus et les agents du SG CIRA et du centre de Paris (12 personnes), installés à Aubervilliers depuis novembre 2008, sont comptabilisés dans l’effectif mentionné ci-dessus.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1260,7 +1210,6 @@ Cet objectif a été fixé par le secrétaire général du gouvernement en novem
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 61 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1289,7 +1238,6 @@ Le plafond d’emplois de 439 ETPT demandé pour le programme 624 représente re
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p062-t137 pages=62 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1315,7 +1263,6 @@ Le plafond d’emplois de 439 ETPT demandé pour le programme 624 représente re
 La masse salariale hors CAS Pension du programme 624 (38,6 M€) présente un montant plus important, à effectifs relativement similaires, que celui du programme 623 (31,4 M€). En effet, ce programme retranscrit les charges communes spécifiques de rémunérations de l’ex DJO : allocations et indemnités des agents entrés dans le dispositif de départs anticipés (CAAPAT), charges de la Caisse de pension, notamment. Ce poste fait l’objet d’une variation estimée de 0.5 M€ entre 2009 et 2010 (ligne « autres mesures » du tableau ci-dessus). Mise à part cette particularité, les dépenses de personnels du programme 624 connaissent le même type d’évolution que celles du programme 623. En premier lieu, la baisse (-1.2M€) liée au schéma d’emploi est la plus importante. Elle correspond à –15 ETPT, qui se décomposent en 11 entrées et 26 suppressions d’emplois, dont 3 départs en retraite non remplacés. Jointe à la baisse des effectifs et de la masse salariale constatée au programme 623, elle porte donc à –75 ETPT l’évolution du schéma d’emplois de la nouvelle direction pour 2010, et –4,8 M€ la masse financière correspondante. Comme pour le programme 623 a été inscrite une mesure d’harmonisation des salaires (0,6 M€) qui, additionnée à celle de 0,7 M€ du programme 623, porte à 1,3 M€ le total de cette mesure, destinée à combler progressivement le différentiel de rémunération des agents de la DDF par rapport à ceux de la DJO. Une mesure générale d’augmentation de 0,73% est prévue pour l’indice Fonction publique et de 1% pour le coefficient Presse parisienne, soit 0.3 M€. Les mesures d’avancement aboutiraient à un GVT positif de 0.6M€, tandis que le différentiel entrant/sortant aboutirait à un GVT négatif de –0.1 M€. Au total, la masse salariale hors CAS pension se situerait pour 2010 à 39,2 M€ ; jointe au CAS pension (2 M€), elle représente 41,3 M€, montant total du titre 2 pour le programme 624. Le montant total du titre 2 pour l’ensemble du budget annexe est donc de 72,6 M€.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 63 -->
 
 <!-- tableau id=p063-t150 pages=63 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1333,7 +1280,6 @@ La masse salariale hors CAS Pension du programme 624 (38,6 M€) présente un mo
 Le taux du CAS Pension appliqué pour 2010 est de 62, 47% conformément à la circulaire de la Direction du Budget en date du 11 août 2009.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p064-t173 pages=64 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1360,7 +1306,6 @@ Le taux du CAS Pension appliqué pour 2010 est de 62, 47% conformément à la ci
 - le projet de progiciel de gestion intégré dont l'opération a été lancé en 2008. Son montant total estimé est de 2 830 000 €. Les consommations de CP s'élèvent à 479 716 € au 31/12/2008 et sont estimées à 889 110 € en 2009, 800 000 € en 2010 et le solde en 2011. Le solde des restes à payer concerne des opérations de fonctionnement pluriannuelles.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1388,7 +1333,6 @@ Les crédits de charges de gestion courante s’élèvent à 1 383 981 en AE et 
 Les charges exceptionnelles sont estimées à 86 500€ dont 60 000€ destinés aux pénalités sur marchés.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -1418,7 +1362,6 @@ Les investissements s’élèvent à 6,37 millions d’euros en autorisations d�
 Les crédits de fonctionnement « achats et services extérieurs » s’élèvent à 9 304 558 € en autorisations d’engagement (AE ) et à 9 374 558€ en crédits de paiement (CP). Les dépenses couvrent : Les frais d’affranchissement des journaux et périodiques pour 5 139 108€ en AE et en CP. Les dépenses de sous-traitance pour 538 000€ en AE et en CP. Elles comprennent les dépenses de sous-traitance de la SACIJO pour 378 000€ en AE et en CP correspondant aux dépenses liées à l’effectif de la SACIJO mutualisé dans le département « développement commercial, nouveaux services ». Les achats de documents revendus en l’état pour 870 000€ en AE et 940 000€ en CP. Les frais de publicités, foires et exposition pour 965 000€ en AE et en CP. Le solde des dépenses de 1 792 450€ en AE et en CP est constitué de diverses dépenses dont de la documentation (674 000€), des collaborations diverses (1 100 000€), des frais de mission, des frais de colloques et séminaires.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 67 -->
 
 ### AUTRES CHARGES DE GESTION COURANTE
 

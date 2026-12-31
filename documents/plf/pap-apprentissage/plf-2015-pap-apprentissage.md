@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -80,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l’apprentissage
 
@@ -107,12 +105,10 @@ La répartition de la ressource régionale à l’apprentissage distingue une pa
 les disparités régionales dans les versements de la taxe d’apprentissage ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l’apprentissage Mission PLF 2015 -->
 
 l’évolution des effectifs régionaux d’apprentis inscrits dans les centres de formations d’apprentis et les sections d’apprentissage et leur répartition dans les formations conduisant aux premiers niveaux de qualification (niveaux IV et V) et celles de niveau supérieur (post-Baccalauréat). Désormais, compte tenu des dispositions législatives prises en PLF 2015,  ce compte retrace : 1º En recettes : a) La fraction régionale pour l’apprentissage mentionnée au I de l'article L. 6241-2 du code du travail ; b) Les versements opérés au Trésor public en application des articles L. 6252-10 et L. 6252-12 du même code ; c) Les fonds de concours. 2º En dépenses : a) Le versement aux régions, à la collectivité territoriale de Corse et au Département de Mayotte d’une partie de la ressource régionale pour l’apprentissage prévue à l’article L. 6241-2 du code du travail ; b) Le reversement de recettes indument perçues au titre des années antérieures à l'exercice budgétaire en cours. Par ailleurs, jusqu’au 31 décembre 2016, l’article de loi du PLF 2015 prévoit que le CAS assure les restes à payer dus au titre de dépenses engagées avant le 1er janvier 2015 et sur des postes de dépenses du CAS tels que prévus avant le 1er janvier 2015.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 Financement national du développement et de la modernisation de l’apprentissage ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -132,7 +128,6 @@ l’évolution des effectifs régionaux d’apprentis inscrits dans les centres 
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l’apprentissage Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -148,7 +143,6 @@ l’évolution des effectifs régionaux d’apprentis inscrits dans les centres 
 Les recettes perçues par le CAS augmentent sensiblement à compter du 1er janvier 2015. En effet, la fraction régionale pour l’apprentissage représentant 51 % de la taxe d’apprentissage se substitue à la totalité des autres recettes du CAS  (22 % de la taxe d’apprentissage et la contribution supplémentaire à l’apprentissage). La contribution supplémentaire à l’apprentissage est désormais affectée aux centres de formation d’apprentis et sections d’apprentissage. La prévision de recettes du CAS FNDMA résulte des prévisions d’évolution du rendement de la taxe d’apprentissage entre 2014 et 2015. La taxe d’apprentissage est assise sur la masse salariale. Son taux est de 0,68 % (0,44 % en Alsace Moselle). Ce nouveau taux, qui traduit la fusion de la taxe d’apprentissage et de la contribution au développement de l’apprentissage (cf. supra), s’applique aux contributions et taxes dues au titre des rémunérations versées à compter du 1er janvier 2014. Pour 2015, le rendement de la taxe d’apprentissage est estimé à 2 923 millions d’euros. La fraction régionale pour l’apprentissage s’élèvera ainsi à 1.491 millions d’euros (51 % du produit de la taxe).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 Financement national du développement et de la modernisation de l’apprentissage RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -173,7 +167,6 @@ Les recettes perçues par le CAS augmentent sensiblement à compter du 1er janvi
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement national du développement et de la modernisation de l’apprentissage Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -191,7 +184,6 @@ Les recettes perçues par le CAS augmentent sensiblement à compter du 1er janvi
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Répartition régionale de la ressource consacrée au développement de l’apprentissage
 
@@ -208,7 +200,6 @@ Les recettes perçues par le CAS augmentent sensiblement à compter du 1er janvi
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l’apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -257,7 +248,6 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 Répartition régionale de la ressource consacrée au développement de l’apprentissage PROJET ANNUEL DE PERFORMANCES Programme n° 787 15 -->
 
 <!-- tableau id=p015-t117 pages=15 -->
 |  | REGION | POURCENTAGE |
@@ -269,7 +259,6 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l’apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -296,7 +285,6 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 Répartition régionale de la ressource consacrée au développement de l’apprentissage PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 17 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -321,7 +309,6 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Répartition régionale de la ressource consacrée au développement de l’apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -334,7 +321,6 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 Répartition régionale de la ressource consacrée au développement de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 787 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -348,7 +334,6 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Répartition régionale de la ressource consacrée au développement de l’apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p020-t170 pages=20 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -381,7 +366,6 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 L’évaluation des engagements non couverts par des paiements au 31/12/2014 n’est pas encore disponible. Par convention, le montant renseigné est donc 0.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 Répartition régionale de la ressource consacrée au développement de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 787 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -405,7 +389,6 @@ Les recettes perçues par le CAS augmentent sensiblement à compter du 1er janvi
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 790 -->
 
 # Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage
 
@@ -423,7 +406,6 @@ Les recettes perçues par le CAS augmentent sensiblement à compter du 1er janvi
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage Programme n° 790 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -440,7 +422,6 @@ Ce programme a pour objet de procéder à la répartition du solde dynamique de 
 ### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 790 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -482,7 +463,6 @@ Dénominateur : Nombre des entrées en contrats d’apprentissage enregistrées 
 Ces prévisions et cibles tiennent compte de l’objectif fixé dans le pacte de stabilité et de croissance de 500 000 apprentis au 31 décembre 2017. Les mesures immédiates annoncées pour la rentrée 2014 devraient permettre d’enrayer la baisse des entrées en apprentissage. Par ailleurs, l’impact des mécanismes d’incitations financières sur les entreprises de plus de 250 salariés (modification des taux de la CSA et passage du seuil de 4% à 5%) et la création d’une nouvelle aide au recrutement des apprentis à compter du 1er juillet 2014 auront un effet levier sur les entrées en apprentissage.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -509,7 +489,6 @@ Ces prévisions et cibles tiennent compte de l’objectif fixé dans le pacte de
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 790 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -522,7 +501,6 @@ Ces prévisions et cibles tiennent compte de l’objectif fixé dans le pacte de
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -536,7 +514,6 @@ Ces prévisions et cibles tiennent compte de l’objectif fixé dans le pacte de
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -627,7 +604,6 @@ Totaux 92 906 600
 L’évaluation des engagements non couverts par des paiements au 31/12/2014 n’est pas encore disponible. Par convention, le montant renseigné est donc 0.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 

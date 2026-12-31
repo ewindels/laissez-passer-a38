@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l'apprentissage
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l'apprentissage Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -129,7 +126,6 @@ a) la fraction régionale pour l’apprentissage mentionnée au I de l'article L
 a) le versement aux régions, à la collectivité territoriale de Corse et au département de Mayotte d’une partie de la ressource régionale pour l’apprentissage prévue à l’article L 6241-2 du code du travail ; b) le reversement de recettes indûment perçues au titre des années antérieures à l'exercice budgétaire en cours.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 Financement national du développement et de la modernisation de ÉQUILIBRE DU COMPTE ET RECETTES l'apprentissage Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -160,7 +156,6 @@ a) le versement aux régions, à la collectivité territoriale de Corse et au d�
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l'apprentissage Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -194,7 +189,6 @@ a) le versement aux régions, à la collectivité territoriale de Corse et au d�
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS l'apprentissage Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -208,7 +202,6 @@ a) le versement aux régions, à la collectivité territoriale de Corse et au d�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Répartition régionale de la ressource consacrée au développement de l'apprentissage
 
@@ -223,7 +216,6 @@ a) le versement aux régions, à la collectivité territoriale de Corse et au d�
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -256,7 +248,6 @@ La loi comprend également des dispositions relatives au contrat de professionna
 Pour l’année 2018, les modalités de répartition des ressources en faveur de l’apprentissage restent celles appliquées depuis 2015.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 Répartition régionale de la ressource consacrée au développement de RAPPORT ANNUEL DE PERFORMANCES Programme n° 787 l'apprentissage 15 -->
 
 En 2018, une dépense de 1 390 M€ en autorisations d’engagement et en crédits de paiement a été exécutée, ce qui est conforme aux montants inscrits en loi de finances. Le versement aux conseils régionaux a été complétée par l’affectation d’une fraction du produit de la TICPE, à hauteur de 150,54 M€, pour atteindre le montant de la part fixe de la ressource régionale pour l’apprentissage fixé à 1 544,09 M€ par l’article L. 6241-2 du code du travail. Le versement auprès des conseils régionaux a fait l’objet d’un acte de gestion unique au mois de juin 2018 selon la répartition prévue au même article :
 
@@ -297,7 +288,6 @@ La part fixe garantit aux régions et collectivités concernées le maintien des
 La part dynamique de la ressource régionale pour l’apprentissage, définie à l’article L. 6241-2 du code du travail correspond au solde disponible, après versement de la part fixe de la ressource régionale. Elle est versée par le programme 790.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -332,7 +322,6 @@ La part dynamique de la ressource régionale pour l’apprentissage, définie à
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 17 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -359,7 +348,6 @@ La part dynamique de la ressource régionale pour l’apprentissage, définie à
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -377,7 +365,6 @@ La part dynamique de la ressource régionale pour l’apprentissage, définie à
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -408,7 +395,6 @@ La part dynamique de la ressource régionale pour l’apprentissage, définie à
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p020-t161 pages=20 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -444,7 +430,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -468,7 +453,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 790 -->
 
 # Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage
 
@@ -484,7 +468,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -509,7 +492,6 @@ Le versement aux régions s’est élevé à 300 M€ au titre de l’exercice 2
 ### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 Correction financière des disparités régionales de taxe d'apprentissage et OBJECTIFS ET INDICATEURS DE PERFORMANCE incitations au développement de l'apprentissage Programme n° 790 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -535,7 +517,6 @@ Pour le sous-indicateur concernant les effectifs d’apprentis : Les données pr
 Le stock d’apprentis au 31 décembre a fortement augmenté en 2018 puisque la hausse de 3,6 % est supérieure aux prévisions. En outre, sur la période de juin à décembre 2018, ce sont 271 000 contrats d’apprentissage dans les secteurs public et privé qui ont été enregistrés, ce qui représente une hausse de 4,2 % par rapport à la même période de 2017. Dans le contexte de transformation de l’apprentissage engagé par le Gouvernement fin 2017 qui s’est traduit par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, la dynamique favorable de la progression des entrées en apprentissage s’appuie sur plusieurs facteurs, en complément de la reprise économique parmi lesquels : amélioration de la visibilité des offres de formation en apprentissage dans les choix d’orientation ou élargissement de l’âge d’entrée en apprentissage jusqu’à 30 ans. Sur ce second facteur, l’expérimentation de l’apprentissage à 30 ans lancée par la loi relative au travail d’août 2016 a permis à 6 800 apprentis de 26 à 30 ans de signer un nouveau contrat d’apprentissage, soit quatre fois plus qu’entre juin 2016 et février 2017. Le nombre d’apprentis de 26 à 30 ans a été multiplié de 3 à 5 dans l’ensemble des régions expérimentatrices (Bretagne, Bourgogne-Franche-Comté, Centre-Val de Loire, Grand Est, Hauts-de-France, Nouvelle-Aquitaine, Pays de la Loire, Île-de-France et Occitanie). Cette expérimentation a été étendue à l’ensemble des régions par la loi du 5 septembre 2018.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -570,7 +551,6 @@ Le stock d’apprentis au 31 décembre a fortement augmenté en 2018 puisque la 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 27 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -597,7 +577,6 @@ Le stock d’apprentis au 31 décembre a fortement augmenté en 2018 puisque la 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -615,7 +594,6 @@ Le stock d’apprentis au 31 décembre a fortement augmenté en 2018 puisque la 
 (*) y.c. FDC et ADP
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 29 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -644,7 +622,6 @@ Le stock d’apprentis au 31 décembre a fortement augmenté en 2018 puisque la 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -675,7 +652,6 @@ Le stock d’apprentis au 31 décembre a fortement augmenté en 2018 puisque la 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 31 -->
 
 <!-- tableau id=p031-t161 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -711,7 +687,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 

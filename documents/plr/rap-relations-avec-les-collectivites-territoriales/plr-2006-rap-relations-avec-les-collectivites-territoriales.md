@@ -112,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Relations avec les collectivités territoriales 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -154,7 +153,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -176,7 +174,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Relations avec les collectivités territoriales 11 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -208,7 +205,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes Programme n° 119 13 -->
 
 ## PROGRAMME 119
 
@@ -225,7 +221,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -238,7 +233,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer le financement des nouveaux transferts de compétences autant que possible par l’affectation de ressources fiscales, l’effort financier de l’Etat en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Une grande partie des crédits affectés aux collectivités territoriales obéissent à des règles de calcul et d’évolution qui constituent pour elles autant de garanties. L’Etat poursuit à travers son effort financier en faveur des collectivités locales trois objectifs principaux : celui de compenser les charges transférées dans le cadre de la décentralisation ou les pertes de produit fiscal induit par des réformes des impôts locaux, celui d’accompagner l’investissement, notamment, en milieu rural, dans une logique de projet et d’effet de levier, et celui enfin de renforcer la péréquation, dans le cadre d’une intercommunalité plus intégrée et de dotations de péréquation plus efficaces. 1 - Pour les dotations établies pour la compensation des compétences transférées comme, par exemple, les différentes composantes de la dotation générale de décentralisation, l’Etat ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Pour les mêmes motifs, il n’est pas amené à apprécier la performance de la politique menée par le biais de la dotation générale de décentralisation, qui obéit uniquement à une logique de compensation. 2 - D’autres crédits répondent en revanche à une logique de projet et d’effet de levier : c’est alors la capacité de l’Etat à soutenir durablement les projets des collectivités territoriales, en évitant le saupoudrage, que cherchent à mettre en évidence les indicateurs retenus. Les résultats obtenus sont globalement très satisfaisants. En effet, ils font apparaître un recentrage des subventions au titre de la dotation globale d’équipement (DGE) et de la dotation de développement rural (DDR) sur des projets plus structurants, un moindre éparpillement des attributions et parallèlement, une augmentation du taux de concours moyen. Ce recentrage sur des projets moins nombreux, mais avec une intervention de l’Etat plus soutenue, se traduit mécaniquement par une baisse du volume des investissements soutenus. Il s’agit du corollaire de l’objectif principal, qui consiste à éviter le saupoudrage des subventions de l’Etat. Enfin, le délai séparant la décision de subvention de la fin de réalisation du projet, qui est de deux ans en moyenne pour 2006, est inférieur à la cible de quatre ans, ce qui traduit une action efficace pour soutenir une réalisation rapide des investissements subventionnés. L’effort de recentrage de la DGE et de la DDR vers des projets structurants a d’ores et déjà porté ses fruits et a permis d’éviter l’attribution de subventions nombreuses qui auraient un très faible effet de levier. Il convient de poursuivre cet effort, afin de maintenir et d’accroître l’effet incitatif de ces deux subventions sur l’investissement des communes et des établissements publics de coopération intercommunale. Enfin, la démarche de performance engagée au niveau déconcentré en termes d’attribution de subvention a été complétée au niveau central par la production d’une circulaire conjointe du ministre de l’intérieur et de l’aménagement du territoire et du ministre de l’économie, des finances et de l’industrie du 21 novembre 2006 sur le versement à échéances déterminées des dotations de l’Etat aux collectivités territoriales. Cette disposition devrait permettre d’améliorer sensiblement la gestion de trésorerie des collectivités locales. 3 - Le renforcement de la péréquation emprunte pour l’essentiel le canal de la DGF financée par un prélèvement sur recettes, et non par des crédits budgétaires. Le présent programme ne comprend donc pas d’indicateurs afférents à cet objectif stratégique qui est plus spécifiquement retracé dans l’annexe 1 au RAP de la mission Relation avec les collectivités territoriales. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes RAPPORT ANNUEL DE PERFORMANCES Programme n° 119 15 -->
 
 ## OBJECTIF 1 : Promouvoir les projets de développement local
 
@@ -249,7 +243,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 - INDICATEUR 1.3 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -292,7 +285,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -317,7 +309,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux communes et groupements de communes Programme n° 119 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -334,7 +325,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 19 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -351,7 +341,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux communes et groupements de communes Programme n° 119 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -383,7 +372,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 21 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -420,7 +408,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -441,7 +428,6 @@ Action n°01 (74,33%)
 Action n°02 (25,67%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Concours financiers aux communes et groupements de communes Programme n° 119 23 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -452,7 +438,6 @@ ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux communes et groupements de communes Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -495,12 +480,10 @@ Objectif rattaché à l’action n° 01 : Soutien aux projets des communes et gr
 Commentaires techniques : Les indicateurs de l’objectif n°1 sont renseignés à partir des données fournies par les préfectures dans les bilans d’utilisation des crédits de la DGE des communes et de la DDR pour l’exercice 2006.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 25 -->
 
 Analyse des résultats et des écarts : Indicateur n°1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF Les investissements réalisés grâce à la DGE des communes connaissent en 2006 une baisse sensible (-8,54%) par rapport à 2005. Cette évolution doit être analysée à l’aune de l’indicateur n°2 qui mesure la proportion de projets qui ont bénéficié d’un taux de subvention compris entre 25% et 35%. Plus l’on s’approche de cette cible de taux, plus le volume des investissements réalisés grâce aux subventions de la DGE et de la DDR se resserre sur certaines opérations. Cette concentration des investissements sur un volume réduit d’opérations répond ainsi à l’effort de réduction du saupoudrage des subventions relevant de la DGE et de la DDR recherché par le Gouvernement et approuvé par le Parlement. S’agissant de la DDR, les investissements réalisés par cette dotation connaissent une progression (+5,27%). La création d’une seconde part de la DDR relative au maintien et au développement des services publics en milieu rural explique en partie cette évolution. La première part de la DDR est toutefois marquée par une baisse du taux de subvention (18,45% en 2006 contre 21,82% en 2005). Cette évolution qui permet de faire progresser le volume des investissements réalisés grâce à la DDR, traduit néanmoins un certain saupoudrage. La charte de gestion du programme rappelle néanmoins la nécessité de concilier ces deux objectifs. Cet objectif devra donc être poursuivi dans les années à venir. Indicateur n° 2 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%. 46,79% des projets subventionnés au titre de la DGE des communes ont un taux de subvention compris entre 25% et 35%. Le pourcentage de projets subventionnés dans la fourchette déterminée est en nette progression par rapport à l’exercice 2005. Cette évolution s’explique notamment par le fait que les préfectures exercent une plus grande sélection dans le choix des dossiers et retiennent davantage des projets arrivés à maturité. La DDR connaît une évolution comparable. L’objectif poursuivi est ainsi atteint dès la mise en œuvre de la seconde part de cette dotation, en retenant là encore, des projets financièrement viables et arrivés à maturité. Indicateur n° 3 : Délai séparant la décision de subvention de la fin de réalisation du projet L’objectif de réalisation des opérations dans un délai inférieur à quatre ans est largement atteint (21 mois pour la DGE des communes et 27 mois pour la DDR) grâce au suivi rigoureux effectué sur les opérations subventionnées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -542,19 +525,16 @@ Analyse des résultats et des écarts : Indicateur n°1 : Evolution du volume de
 La principale caractéristique de la mission « Relations avec les collectivités territoriales » est que l’administration ne dispose d’aucune marge de manœuvre pour environ 80% des crédits dont la répartition découle mécaniquement de l’application de la loi.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 Dans ce cadre, l’Etat a consacré en 2006 une enveloppe globale de 795 403 702 euros d’autorisations d’engagement (AE) et 708 394 429 euros de crédits de paiement (CP) aux communes et groupements de communes. 792 006 832 euros d’AE et 723 672 832 euros de CP ont été votés en loi de finances initiale pour 2006. Plusieurs mouvements de crédits sont ensuite venus compléter l’enveloppe d’AE pour un montant cumulé de 3 396 870 euros :
 
 -1 041 503 euros d’AE non consommées en 2005 ont tout d’abord été reportés en gestion 2006 par arrêté du 28 mars 2006 ; - 5 646 849 euros d’AE ont ensuite été annulés par le décret d’avance n°2006-954 du 1er août 2006. La totalité des AE de la dotation globale d’équipement et de la dotation de développement rural ayant déjà été déléguée à cette date, cette annulation a porté sur la dotation générale de décentralisation ; - 2 352 216 euros d’AE 2006 annulés lors de la bascule en mode « LOLF » des outils de gestion ont été réouverts par le décret pour dépenses accidentelles ou imprévisibles n°2006-1472 du 28 novembre 2006 ; - enfin, 5 650 000 euros d’AE ont été ouverts en loi de finances rectificative pour 2006 afin de couvrir les AE annulées en août 2006 mais dues aux communes au titre de la dotation générale de décentralisation. Par ailleurs, plusieurs mouvements de crédits sont venus minorer l’enveloppe de CP ouverte au titre du programme 119 « concours financiers aux communes et groupements de communes » pour un montant total de 15 278 403 euros : - 3 441 503 euros de CP non consommés en 2005 ont tout d’abord été reportés en gestion 2006 par arrêté du 28 mars 2006 ; - 5 719 906 euros de CP ont ensuite été annulés par le décret d’avance n°2006-954 du 1er août 2006 ; - enfin, 13 millions d’euros de CP ont été annulés en loi de finances rectificative pour 2006. La gestion 2006 a, en outre, été impactée par les modalités et le calendrier de gestion de la mise en réserve. La circulaire n°1BRE-05-4524 du 12 décembre 2005 du ministère de l’économie, des finances et de l’industrie relative à la mise en œuvre de la régulation budgétaire 2006 a prévu que, pour les programmes d’intervention sur lesquels l’Etat ne dispose pas de pouvoir réglementaire, les crédits mis en réserve avaient vocation à être libérés au cours de l’exercice. Les programmes 119, 120 et 121 de la mission « Relations avec les collectivités territoriales » étaient à ce titre mentionnés en annexe de la circulaire comme un programme d’intervention sur lequel l’Etat ne dispose pas de marge de manœuvre. Dans ce cadre, 5% des crédits votés en loi de finances pour 2006 (hors titre 2) ont été mis en réserve à titre réglementaire (39 600 342 euros d’AE et 36 183 642 euros de CP). Dans l’attente de la levée de la mise en réserve et afin d’honorer ses obligations calendaires en matière de dotations, notamment pour la DGE des communes, le responsable de programme a fait porter la mise en réserve des AE sur des dotations dont le rythme de délégation permettait d’attendre le dégel de ces crédits en cours d’exercice. La dotation générale de décentralisation a ainsi supporté cette mise en réserve. Le dégel des AE non annulées du programme 119 (soit 33 953 493 euros) est intervenu par décision du ministre de l’économie, des finances et de l’industrie du 19 septembre 2006. S’agissant des CP, la mise en réserve a principalement porté sur la dotation globale d’équipement des communes et la dotation de développement rural, seules dotations dont les montants mandatés ne résultent pas d’obligations légales. Cette mise en réserve n’a été que partiellement levée en cours d’exercice : 10 463 736 euros ont été dégelés par tamponné du 19 septembre 2006. Au final, à l’exception des crédits restés en réserve jusqu’à la fin de gestion (7 millions d’euros de CP au titre de la dotation globale d’équipement des communes) ou ouverts en loi de finances rectificative pour 2006 (5 650 000 euros d’AE), la quasi-totalité des AE et CP ouverts en 2006 a été consommée. Il convient toutefois de noter, à titre de précision, que la ventilation des crédits en AE effectivement consommés action par action sur le programme 119 diffère pour une part résiduelle (0,4% des AE) des restitutions issues de l’infocentre
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 INDIA et retracées dans ce rapport annuel de performance. Des erreurs d’imputation comptable (mais n’affectant pas le respect de la nomenclature LOLF), liées notamment au caractère inédit de la gestion en mode en LOLF en 2006, ont été opérées au niveau local par les ordonnateurs secondaires et n’ont donné lieu à aucun contrôle “ infra-programme ” de la part des trésoreries générales. Ainsi, la restitution comptable fait apparaître pour 7 950 € de « transferts aux ménages » alors que l’ensemble des crédits du programme est consacré à des dépenses d’intervention au profit des collectivités territoriales. Ces incohérences, qui n’affectent que les restitutions produites par la chaîne comptable, devraient être corrigées dès la gestion 2007. La justification par action effectuée ci-après retrace précisément la réalité de la ventilation, action par action, des crédits consommés sur le programme 119.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -619,7 +599,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -663,14 +642,12 @@ Le montant indiqué ci-dessus pour les crédits ouverts en LFI 2006 au titre de 
 - 363 963 € d’AE et 363 829 € de CP pour la dotation « régisseurs de police municipale ». Conformément à la charte de gestion du programme 119 « Concours financiers aux communes et groupements de communes », les préfets sont autorisés à procéder à des réallocations de crédits, en AE et CP, entre la DGE des communes et la DDR, dans la limite des crédits délégués. Cette fongibilité n’entrave en rien le pouvoir des commissions d’élus respectives de ces deux dotations : tout projet supplémentaire présenté au titre de la DGE des communes doit être conforme à la liste des catégories d’opérations prioritaires définies par la commission d’élus de la DGE et toute opération supplémentaire présentée au titre de la DDR doit avoir recueilli un avis de la commission d’élus de la DDR. Par ailleurs, cette fongibilité reste conforme aux dispositions du code général des collectivités territoriales, puisqu’elle n’intervient qu’après la définition et la délégation des enveloppes départementales calculées pour chacune de ces dotations. Des mouvements de fongibilité ont été réalisés au niveau local entre la DGE des communes et la DDR et ont consisté à abonder, compte tenu des besoins importants de cette dotation, l’enveloppe de la DGE des communes de 11 M€ d’AE et de 47 M€ de CP. Les crédits ont été prélevés sur la DDR. En outre, certains ordonnateurs secondaires ont consommé des CP initialement attribués au concours pour l’organisation et le financement des transports scolaires de la dotation générale de décentralisation (DGD) de l’action n°2 pour des opérations subventionnées au titre de la DGE des communes. Effectués à la l’initiative des ordonnateurs secondaires, ces mouvements d’un montant de 1,7 M€ seront régularisés au cours de l’exercice 2007.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 ## 2) Crédits consommés
 
 La consommation des crédits retracée dans ce rapport annuel de performance au titre de l’action n°1 du programme 119 diffère quelque peu des restitutions issues de l’infocentre INDIA. L’infocentre INDIA indique en effet une consommation des AE de l’action n°1 à hauteur de 587 025 526 €. La justification effectuée ci-après retrace la ventilation des crédits consommés sur l’action n°1 du programme 119. 473 884 163 € d’AE ont été consommés en 2006 au titre de la DGE des communes. Les trois premières catégories d’opérations retenues par les commissions d’élus concernent les équipements scolaires (33%), le patrimoine bâti (30%) et la voirie (17%). Le reste des subventions se répartit entre les opérations d’équipement relatives à l’eau et l’assainissement, le traitement des déchets, les loisirs et le tourisme ainsi que les nouvelles technologies. Par ailleurs, 60 395 € d’AE n’ont pu être consommées sur cette dotation en fin d’exercice, en raison d’une défaillance d’engagement comptable par une trésorerie générale. 439 737 071 € de CP ont été consommés au titre de la DGE des communes. La DDR est destinée aux EPCI ruraux pour favoriser le financement de projets de développement économique, social et touristique ou d’actions en faveur des espaces naturels. Totalement déconcentrée, la DDR est répartie par les préfets sous forme de subventions aux collectivités bénéficiaires, après avis d’une commission d’élus. La LFI 2006 a créé, au sein de la DDR, une enveloppe spécifique de 20 M€ destinée à financer des projets de développement des services publics en milieu rural. Les règles d’éligibilité de la DDR (projets devant être portés par des EPCI) ont été élargies aux communes éligibles à la deuxième fraction de la dotation de solidarité rurale. 112 911 542 € d’AE ont ainsi été consommés en 2006 au titre de la DDR. 84,44% de ces crédits ont permis de subventionner des opérations au titre de la première part de la DDR et 15,56% de ces crédits ont financé des projets relevant de la seconde part de cette dotation. S’agissant des opérations subventionnées au titre de la première part, les projets liés au développement économique des EPCI représentent à eux seuls 58,42% de l’enveloppe globale de la DDR. 11,61% de cette dotation a permis de subventionner des opérations relatives au développement touristique. Le reste se répartit entre, les opérations à caractère social (6,16%) et les projets relatifs à la protection de l’environnement (4,28%). En ce qui concerne la seconde part, la mutualisation des services représente 4,29% de l’enveloppe nationale de la DDR, l’installation, le maintien de professionnels de santé en milieu rural représentent 4,22% et le maintien des services de l’Etat 3,28%. Le reste de ces crédits se répartit entre la création de services à la personne (2,78%) et les nouvelles technologies (0,29%). Au total, 59 397 106 € de CP ont été consommés au titre de la DDR.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Afin de permettre une meilleure visibilité de la gestion des deux parts de la DDR, il est prévu de distinguer dans le cadre du projet annuel de performance pour 2008 les indicateurs de performance de l’objectif n°1 « promouvoir les projets de développement local » relatifs à chacune des parts de cette dotation.
 
@@ -709,7 +686,6 @@ L’action 2 regroupe les crédits de la DGD affectés :
 -au concours particulier relatif à l’élaboration des documents d’urbanisme ; - au titre des autorisations de l’utilisation des sols ; - au titre du financement des services communaux d’hygiène et de santé ; - au titre de l’organisation et du financement des transports scolaires ; - au titre de l’entretien de la voirie parisienne. Le montant total des crédits ouverts en loi de finances pour 2006 au titre de la DGD s’élève à 207 525 832 euros en AE comme en CP. Une fois les différents mouvements de crédits intervenus, le montant des crédits disponibles s’élève à 208 538 546 euros en AE et 202 888 471 en CP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 Les crédits consommés au titre de la DGD s’élèvent à 202 888 545 euros en AE et 201 188 545 euros en CP. Ce montant diffère quelque peu des restitutions issues de l’infocentre INDIA retracées dans ce rapport annuel de performance. En effet, des erreurs d’imputation comptable, liées notamment au caractère inédit de la gestion en mode en LOLF en 2006, ont été opérées au niveau local par les ordonnateurs secondaires et n’ont donné lieu à aucun contrôle “ infra-programme ” de la part des trésoreries générales. A cet égard, l’infocentre INDIA indique une consommation inférieure à hauteur de 18 382 euros au titre de AE et de 20 316 euros au titre des CP. . La justification effectuée ci-après retrace précisément la réalité de la ventilation des crédits consommés sur l’action n°2 du programme 119. 1) La DGD relative aux autorisations des sols :
 
@@ -726,7 +702,6 @@ Le montant des crédits de la DGD ouvert en loi de finances pour 2006 au titre d
 Le montant des crédits de la DGD ouvert en loi de finances pour 2006 au titre des pavés de Paris  s’élève à 14 707 495 euros en AE et CP. La totalité des crédits a été consommée.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 Concours financiers aux départements Programme n° 120 35 -->
 
 ## PROGRAMME 120
 
@@ -743,7 +718,6 @@ Le montant des crédits de la DGD ouvert en loi de finances pour 2006 au titre d
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -760,7 +734,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 - INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la seconde part de la DGE comparée à l’évolution de la FBCF.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 120 Concours financiers aux départements 37 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -803,7 +776,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux départements Programme n° 120 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -828,7 +800,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 120 Concours financiers aux départements 39 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -845,7 +816,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux départements Programme n° 120 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -862,7 +832,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 120 Concours financiers aux départements 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -893,7 +862,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours financiers aux départements Programme n° 120 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -930,7 +898,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 120 Concours financiers aux départements 43 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -951,7 +918,6 @@ Action n°01 (71,98%)
 Action n°02 (28,02%)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours financiers aux départements Programme n° 120 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -962,7 +928,6 @@ ACTION n° 01 : Aides à l’équipement des départements
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 120 Concours financiers aux départements 45 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -985,7 +950,6 @@ Objectif rattaché à l’action n° 01 : Aides à l’équipement des départem
 Commentaires techniques : L’indicateur est renseigné à partir des données recensées par les préfectures auprès des conseils généraux. Analyse des résultats et des écarts : L’indicateur fait apparaître en 2006 une baisse de -3,06% des investissements soutenus par la DGE par rapport à l’exercice 2005, alors même que le taux de concours reste soutenu en 2006 (12,63% contre 13,92% en 2005). L’objectif de progression des investissements soutenus selon un taux équivalent à celui de la FBCF (+4% en 2006) n’est donc pas atteint. Le différentiel entre ces deux taux d’évolution s’établit à -7,06 pour l’exercice 2006. La cible de +4% étant fixée en fonction du taux prévisionnel de FBCF, il conviendra de comparer le résultat obtenu avec l’évolution effective de la FBCF, qui sera constatée au cours de l’année 2007 (donnée non connue au moment de la réalisation du RAP). Il faut également souligner que les investissements soutenus par la DGE des départements apparaissent toutefois élevés et atteignent un montant total de 1 087 549 330 €. La DGE des départements étant gérée dans une logique de taux de concours, les préfets n’ont donc guère de marge de manœuvre pour stimuler l’investissement local. Il en résulte, comme l’indique d’ailleurs la Cour des comptes dans son relevé d’observations provisoires sur l’exécution budgétaire 2006, que « l’indicateur relatif à l’évolution du volume des investissements des départements soutenus par la seconde part de la DGE des départements du programme 120 est factice et pourrait être supprimé sans inconvénient ». Cette suppression pourrait intervenir dans le projet annuel de performance pour 2008.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1027,17 +991,14 @@ Commentaires techniques : L’indicateur est renseigné à partir des données r
 La principale caractéristique de la mission « Relations avec les collectivités territoriales » est que l’administration ne dispose d’aucune marge de manœuvre pour environ 80% des crédits dont la répartition découle mécaniquement de l’application de la loi ou des décisions ou propositions du Comités des finances locales entérinées par le Gouvernement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 47 -->
 
 Dans ce cadre, l’Etat a consacré en 2006 une enveloppe globale de 987 252 822 euros d’autorisations d’engagement (AE) et 961 453 402 euros de crédits de paiements (CP) aux départements : 786 043 390 euros d’AE et 771 158 390 euros de CP ont été votés en loi de finances initiale pour 2006. Plusieurs mouvements de crédits sont ensuite venus compléter l’enveloppe d’AE pour un montant cumulé de 201 209 432 euros : - 17 171 333 euros d’AE non consommées en 2005 ont tout d’abord été reportés en gestion 2006 par arrêté du 28 mars 2006 ; - 86 108 088 euros d’AE correspondant aux crédits du ministère de la culture destinés au financement des bibliothèques départementales ont été transférés par décret n°2006-1237 du 11 octobre 2006 sur le programme 120 ; - 72 297 011 euros d’AE 2006 annulés lors de la bascule en mode « LOLF » des outils de gestion ont été rouverts par le décret pour dépenses accidentelles ou imprévisibles n°2006-1472 du 28 novembre 2006 ; - enfin, 25 633 000 euros d’AE ont été ouverts en loi de finances rectificative pour 2006 aux titres de la dotation départementale d’équipement des collèges et de la dotation générale de décentralisation. Par ailleurs, plusieurs mouvements de crédits sont venus abonder l’enveloppe de CP ouverte au titre du programme 120 « concours financiers aux départements » pour un montant total de 190 295 012 euros : - 93 432 842 euros de CP non consommés en 2005 ont tout d’abord été reportés en gestion 2006 par arrêté du 28 mars 2006 ; - 86 108 088 euros de CP correspondant aux crédits du ministère de la culture destinés au financement des bibliothèques départementales ont été transférés par décret n°2006-1237 du 11 octobre 2006 sur le programme 120 ; - enfin, 10 754 082 euros de CP ont été ouverts en loi de finances rectificative pour 2006 au titre de la dotation générale de décentralisation. La gestion 2006 a, en outre, été impactée par les modalités et le calendrier de gestion de la mise en réserve. La circulaire n°1BRE-05-4524 du 12 décembre 2005 du ministère de l’économie, des finances et de l’industrie relative à la mise en œuvre de la régulation budgétaire 2006 a prévu que, pour les programmes d’intervention sur lesquels l’Etat ne dispose pas de pouvoir réglementaire, les crédits mis en réserve avaient vocation à être libérés au cours de l’exercice. Les programmes 119, 120 et 121 de la mission « relations avec les collectivités territoriales » étaient à ce titre mentionnés en annexe de la circulaire comme un programme d’intervention sur lequel l’Etat ne dispose pas de marge de manœuvre. Dans ce cadre, 5 % des crédits votés en loi de finances pour 2006 (hors titre 2) sur le programme 120 ont été mis en réserve à titre réglementaire (39 302 170 euros d’AE et 38 557 920 euros de CP). Dans l’attente de la levée de la mise en réserve et afin d’honorer ses obligations calendaires en matière de dotations, notamment pour la DGE, le responsable de programme a fait porter la mise en réserve des AE sur des dotations dont le rythme de délégation permettait d’attendre le dégel de ces crédits en cours d’exercice. La dotation départementale d’équipement des collèges a ainsi supporté cette mise en réserve. Son dégel est intervenu le 19 septembre 2006 par décision du ministre de l’économie, des finances et de l’industrie. La mise en réserve des crédits de paiement du programme 120, qui correspondent à des opérations d’intervention sur lesquelles l’Etat ne dispose pas de pouvoir discrétionnaire d’attribution, a elle aussi été intégralement levée en cours d’exécution (décision du 19 septembre 2006). Au final, 36 779 471 euros d’AE et 23 027 700 euros de CP, dont 25 633 000 euros d’AE et 10 754 082 euros de CP ouverts en loi de finances rectificative pour 2006, sont restés sans emploi en 2006. La totalité de ces crédits a fait l’objet d’une demande de reports en 2007, à l’exception des AE non engagées en 2006 au titre de la DGE des départements (2 297 021 euros).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Il convient enfin de noter, à titre de précision, que la ventilation des crédits en AE effectivement consommés action par action sur le programme 120 diffère pour une part minime (1,7% des AE) des restitutions issues de l’infocentre INDIA et retracées dans ce rapport annuel de performance. Des erreurs d’imputation comptable (mais n’affectant pas le respect de la nomenclature LOLF), liées notamment au caractère inédit de la gestion en mode en LOLF en 2006, ont été opérées au niveau local par les ordonnateurs secondaires et n’ont donné lieu à aucun contrôle “ infra-programme ” de la part des trésoreries générales. 17 M€ d’AE ont ainsi été imputés en crédits de fonctionnement (titre 3) sur le programme, pourtant exclusivement composé de crédits de titre 6. Ces incohérences, qui n’affectent que les restitutions produites par la chaîne comptable, devraient être corrigées dès la gestion 2007. La justification par action effectuée ci-après retrace précisément la réalité de la ventilation, action par action, des crédits consommés sur le programme 120.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 49 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1102,7 +1063,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1145,7 +1105,6 @@ La DGE des départements bénéficie depuis 2006 uniquement aux départements. J
 - la première part a été supprimée en LFI 2006. Les montants correspondant à ses fractions "voirie " et "majoration potentiel fiscal" ont été basculés dans la DGF des départements pour un total de 54,3 M€. Une compensation partielle et pérenne de la suppression de la part principale de la première part de la DGE a également été intégrée à la dotation de compensation de la DGF des départements (à hauteur de 118,6 M€). La compensation de la part revenant habituellement aux services départementaux d’incendie et de secours est également venue abonder la dotation de compensation des départements.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 51 -->
 
 Enfin, les crédits ouverts en 2006 au titre de la première part ont permis de financer le solde des opérations subventionnées de l’année 2005.
 
@@ -1160,7 +1119,6 @@ Depuis 1986, la compensation des dépenses d'équipement et d’investissement d
 -11 461 509 euros de CP non consommées en 2005 ont tout d’abord été reportés en gestion 2006 par arrêté du 28 mars 2006 ; - les AE annulées lors de la bascule en mode « LOLF » des outils de gestion ont été réouvertes d’une part par le décret pour dépenses accidentelles ou imprévisibles n°2006-1472 du 28 novembre 2006 et d’autre part, par la loi de finances rectificative pour 2006, soit un montant total de 22,3M€. La consommation des crédits s’est élevée pour l’année 2006 à 326 705 330 euros en AE et à 319 060 379 euros en CP. Ce montant diffère des restitutions issues de l’infocentre INDIA retracées dans ce rapport annuel de performance. En effet, des erreurs d’imputation comptable, liées notamment au caractère inédit de la gestion en mode en LOLF en 2006, ont été opérées au niveau local par les ordonnateurs secondaires et n’ont donné lieu à aucun contrôle “ infra-programme ” de la part des trésoreries générales. Au 31 décembre 2006, le montant de crédits sans emploi s’élève à 18 705 879 euros en AE et à 1 251 129 euros en CP. Les 18,7 millions d’euros d’AE non engagées correspondent aux crédits ouverts en loi de finances rectificative et qui n’ont pas pu être consommés. Indispensables pour respecter les engagements constitutionnels et légaux en matière de compensation des transferts de compétences, la totalité des ces crédits sans emploi a été reportée, en AE comme en CP, par arrêté en date du 30 mars 2007 et seront consommés en 2007. ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p052-t209 pages=52 -->
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -1195,7 +1153,6 @@ Le montant total des crédits ouverts sur l’action 2 en loi de finances pour 2
 Le montant de la DGD des départements ouvert en loi de finances pour 2006 s’élève à 148 351 474 euros.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 53 -->
 
 Plusieurs mouvements de crédits sont ensuite venus abonder les crédits ouverts, en AE et CP. 8 888 019 euros d’AE et de CP non consommées en 2005 ont tout d’abord été reportés en gestion 2006 par arrêté du 28 mars 2006. Par ailleurs, les crédits relatifs aux transferts de compétences intervenus dans le domaine de la culture étaient inscrits en 2006 au budget du ministère de la culture et de la communication. La gestion de ces crédits étant en revanche assurée par le ministère de l’intérieur et de l’aménagement du territoire, ils ont été transférés de la mission « Culture » vers la mission « Relations avec les collectivités territoriales », par décret n°2006-1237 du 11 octobre 2006. Un montant de 86 108 088 euros a ainsi abondé les crédits ouverts au titre de la DGD des départements. Au total, le montant des crédits ouverts en 2006 s’est élevé à 243 347 581 euros. Au 31 décembre 2006, 243 191 453 euros ont été consommés en AE et en CP. Indispensables pour respecter les engagements constitutionnels et légaux en matière de compensation des transferts de compétences, le montant des crédits sans emploi, soit 156 128 euros, a été reportée en AE et CP, par arrêté en date du 30 mars 2007 et seront consommés en 2007. La loi de finances rectificative pour 2006 a par ailleurs ouvert des crédits pour un montant de 10 754 082 euros en AE et en CP, qui correspondent à :
 
@@ -1208,7 +1165,6 @@ Plusieurs mouvements de crédits sont ensuite venus abonder les crédits ouverts
 Le montant du concours particulier de la DGD relatif aux ports maritimes ouvert en loi de finances pour 2006 s’élève à 8 674 916 euros. Par ailleurs, 8 283 314 euros d’AE et de CP non consommées en 2005 ont été reportés en gestion 2006 par arrêté du 28 mars 2006. Au total, le montant des crédits ouverts en 2006 s’est élevé à 16 958 231 euros. Au 31 décembre 2006, 12 091 870 euros ont été consommés en AE et en CP. Indispensables pour respecter les engagements constitutionnels et légaux en matière de compensation des transferts de compétences, le montant des crédits sans emploi, soit 4 866 361 euros, a été reportée en AE et CP sur le programme 122, par arrêté en date du 30 mars 2007 et seront consommés en 2007.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 Concours financiers aux régions Programme n° 121 55 -->
 
 ## PROGRAMME 121
 
@@ -1224,7 +1180,6 @@ Le montant du concours particulier de la DGD relatif aux ports maritimes ouvert 
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1237,7 +1192,6 @@ Le montant du concours particulier de la DGD relatif aux ports maritimes ouvert 
 Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer le financement des nouveaux transferts de compétences autant que possible par l’affectation de ressources fiscales, l’effort financier de l’Etat en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Une grande partie des crédits affectés aux collectivités territoriales obéissent à des règles de calcul et d’évolution qui constituent pour elles autant de garanties. C’est en particulier le cas des différentes dotations établies pour la compensation des compétences transférées comme, par exemple, les différentes composantes de la dotation générale de décentralisation. Pour ces dotations, l’Etat ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Pour les mêmes motifs, il n’est pas amené à apprécier la performance de la politique menée par le biais de la dotation générale de décentralisation (DGD) et de la dotation régionale d’équipement scolaire (DRES), qui obéit uniquement à une logique de compensation.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 121 Concours financiers aux régions 57 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1280,7 +1234,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours financiers aux régions Programme n° 121 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1305,7 +1258,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 121 Concours financiers aux régions 59 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1322,7 +1274,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours financiers aux régions Programme n° 121 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1339,7 +1290,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 121 Concours financiers aux régions 61 -->
 
 <!-- tableau id=p061-t237 pages=61 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1369,7 +1319,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Concours financiers aux régions Programme n° 121 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1398,7 +1347,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 121 Concours financiers aux régions 63 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1419,7 +1367,6 @@ Action n°01 (46,15%)
 Action n°02 (53,85%)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Concours financiers aux régions Programme n° 121 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1430,7 +1377,6 @@ ACTION n° 01 : Aides à l’équipement des régions
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 65 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1472,7 +1418,6 @@ ACTION n° 02 : Dotation générale de décentralisation
 La principale caractéristique de la mission Relations avec les collectivités territoriales est que l’administration ne dispose d’aucune marge de manœuvre pour environ 80% des crédits dont la répartition découle mécaniquement de l’application de la loi.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Dans ce cadre, l’Etat a consacré en 2006 une enveloppe globale de 1 419 938 767 euros d’autorisations d’engagement (AE) et 1 401 528 767 euros de crédits de paiements (CP) aux régions : 1 397 802 245 euros d’AE et 1 379 392 245 euros de CP ont été votés en loi de finances initiale pour 2006. Plusieurs mouvements de crédits sont ensuite venus compléter l’enveloppe pour un montant cumulé de 22 136 522 euros en AE et CP :
 
@@ -1483,7 +1428,6 @@ Dans ce cadre, l’Etat a consacré en 2006 une enveloppe globale de 1 419 938 7
 - enfin, 7 729 394 euros ont été ouverts en loi de finances rectificative pour 2006 aux titres de la dotation générale de décentralisation allouée aux régions d’une part, et de la dotation générale de décentralisation allouée au STIF d’autre part. La gestion 2006 a, en outre, été impactée par les modalités et le calendrier de gestion de la mise en réserve. La circulaire n°1BRE-05-4524 du 12 décembre 2005 du ministère de l’économie, des finances et de l’industrie relative à la mise en œuvre de la régulation budgétaire 2006 a prévu que, pour les programmes d’intervention sur lesquels l’Etat ne dispose pas de pouvoir réglementaire, les crédits mis en réserve avaient vocation à être libérés au cours de l’exercice. Les programmes 119, 120, 121de la mission « relations avec les collectivités territoriales » étaient à ce titre mentionnés en annexe de la circulaire comme programmes d’intervention sur lequel l’Etat ne dispose pas de marge de manœuvre. Dans ce cadre, 5% des crédits votés en loi de finances pour 2006 (hors titre 2) sur le programme 121 ont été mis en réserve à titre réglementaire (69 890 112 euros d’AE et 68 969 612 euros de CP). La mise en réserve des AE et des CP, qui correspondent à des opérations d’intervention sur lesquelles l’Etat ne dispose pas de pouvoir discrétionnaire d’attribution, a été intégralement levée en cours d’exécution (décision du 19 septembre 2006). Il convient toutefois de noter, à titre de précision, que la ventilation des crédits en AE effectivement consommés action par action sur le programme 121 diffère pour une part minime (5,3% des AE) des restitutions issues de l’infocentre INDIA et retracées dans ce rapport annuel de performance. Des erreurs d’imputation comptable (mais n’affectant pas le respect de la nomenclature LOLF), liées notamment au caractère inédit de la gestion en mode en LOLF en 2006, ont été opérées au niveau local par les ordonnateurs secondaires et n’ont donné lieu à aucun contrôle “ infra-programme ” de la part des trésoreries générales. Alors que le programme 121 n’est composé que de dépenses d’intervention (titre 6), 75 M€ d’AE ont été imputés en fonctionnement (titre 3). Ces incohérences, qui n’affectent que les restitutions produites par la chaîne comptable, devraient être corrigées dès la gestion 2007. La justification par action effectuée ci-après, retrace précisément la réalité de la ventilation, action par action, des crédits consommés sur le programme 121.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 67 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1548,7 +1492,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1583,7 +1526,6 @@ sur 2007
 L'action n°1 regroupe les crédits affectés à la dotation régionale d’équipement scolaire (DRES). Depuis 1986, la compensation des dépenses d'équipement et d’investissement des lycées transférés aux régions (en dehors de la collectivité territoriale de Corse bénéficiant d’un concours particulier intégré dans la dotation générale de décentralisation) est effectuée au moyen de la DRES. Conformément aux dispositions de l’article L.4332-3 du CGCT, la DRES évolue comme la dotation globale d’équipement (indexation sur le taux d’évolution de la formation brute de capital fixe des administrations publiques, soit +4% en 2006). Cette indexation détermine le montant des autorisations d’engagement. Conformément à l’article R.4332-13 du CGCT, les crédits de paiement pour 2006 correspondant à 42% des AE 2006, +35% des AP 2005 et + 23% des AP en 2004). A ce titre, un montant de 640 347 000 euros en AE et de 621 937 000 euros en CP a été ouvert en loi de finances pour 2006. La consommation des crédits s’est élevée pour l’année 2006 à 627 453 639 euros en AE et à 621 395 374 euros en CP. Ce montant diffère des restitutions issues de l’infocentre INDIA retracées dans ce rapport annuel de performance (643 894 209 euros en AE). En effet, des erreurs d’imputation comptable, liées notamment au caractère inédit de la gestion en mode LOLF en 2006, ont été opérées au niveau local par certains ordonnateurs secondaires et n’ont donné lieu à aucun contrôle « infra-programme » de la part des trésoreries générales.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 69 -->
 
 Un montant de 16,4 M€ d’AE de la DGD des régions a ainsi été imputé à tort sur l’article d’exécution relatif à la DRES, faussant ainsi la restitution comptable de la consommation de cette dotation. En réalité, ces 16,4 M€ ont bien été consommés par les collectivités territoriales au titre de la DGD. Au 31 décembre 2006, le montant des crédits sans emploi s’élève à 12 893 361 euros en AE et à 541 626 euros en CP. Ces 12,89 millions d’euros d’AE non engagées correspondent à hauteur de 12,3 M€ aux crédits de la DRES d’une région, crédits dont l’affectation a bien reçu les visas du contrôleur financier et de la trésorerie générale, mais dont l’engagement comptable n’a pas été visé par cette dernière. Indispensables pour respecter les engagements constitutionnels et légaux en matière de compensation des transferts de compétences, la totalité de ces crédits sans emploi a été reportée, en AE comme en CP, par arrêté en date du 30 mars 2007 et seront consommés en 2007. ACTION n° 02 : Dotation générale de décentralisation
 
@@ -1626,7 +1568,6 @@ L’action 2 regroupe les crédits affectés :
 Le montant de la DGD des régions ouvert en loi de finances pour 2006 s’élève à 385 424 733 euros en AE et CP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Plusieurs mouvements de crédits sont ensuite venus abonder les crédits ouverts, en AE et CP. 2 569 346 euros d’AE et de CP non consommées en 2005 ont tout d’abord été reportés en gestion 2006 par arrêté du 28 mars 2006. Par ailleurs, les crédits relatifs aux transferts de compétences intervenus dans le domaine de la culture étaient inscrits en 2006 au budget du ministère de la culture et de la communication. La gestion de ces crédits étant en revanche assurée par le ministère de l’intérieur et de l’aménagement du territoire, ils ont été transférés de la mission Culture vers la mission Relations avec les collectivités territoriales, par décret n°2006-1237 du 11 octobre 2006. Un montant de 2 068 356 euros a ainsi abondé les crédits ouverts au titre de la DGD des régions. Au total, le montant des crédits ouverts en 2006 s’est élevé à 390 062 191 euros. Au 31 décembre 2006, 386 050 888 euros ont été consommés en AE et en CP. Ce montant diffère des restitutions issues de l’infocentre INDIA retracées dans ce rapport annuel de performance (369 610 562 euros). En effet, des erreurs d’imputation comptable, liées notamment au caractère inédit de la gestion en mode LOLF en 2006, ont été opérées au niveau local par certains ordonnateurs secondaires et n’ont donné lieu à aucun contrôle « infra-programme » de la part des trésoreries générales. Un montant de 16,4 M€ d’AE de la DGD des régions a ainsi été imputé à tort sur l’article d’exécution relatif à la DRES, faussant ainsi la restitution comptable de la consommation de cette dotation. En réalité, ces 16,4 M€ ont bien été consommés par les collectivités territoriales au titre de la DGD. Indispensables pour respecter les engagements constitutionnels et légaux en matière de compensation des transferts de compétences, le montant des crédits sans emploi, soit 4 011 303 euros, a été reporté en AE et CP, par arrêté en date du 30 mars 2007 et seront consommés en 2007. La loi de finances rectificative pour 2006 a par ailleurs ouvert des crédits pour un montant de 3 938 718 euros, qui correspondent à :
 
@@ -1639,14 +1580,12 @@ Plusieurs mouvements de crédits sont ensuite venus abonder les crédits ouverts
 Le montant de la DGD Corse ouvert en loi de finances pour 2006 s’élève à 254 839 020 euros, en AE et en CP. Les crédits relatifs aux transferts de compétences intervenus au profit de la collectivité territoriale de Corse dans le domaine de la culture étaient, comme pour les régions, inscrits auparavant au budget du ministère de la culture et de la communication et transférés en cours de gestion sur la mission Relations avec les collectivités territoriales. Un montant de 9 769 426 euros, en AE et CP, a ainsi été transféré par décret n°2006-1237 du 11 octobre 2006. Le montant des crédits ouverts en 2006 s’élevait donc à 264 608 446 euros et la totalité de ces crédits a été consommée.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 71 -->
 
 ## LA DGD STIF
 
 Le montant de la DGD « STIF » ouvert en loi de finances pour 2006 s’élève à 117 191 492 euros, en AE comme en CP. La mise en réserve, effectuée sur le programme 121 à hauteur de 5% des crédits, soit 69 890 112 euros en AE et 68 969 612 euros en CP, a exclusivement porté sur les crédits de la DGD STIF. Ces crédits ont été dégelés par tamponné n°49 du 19 octobre 2006 conformément à la circulaire n° 1BRE-05-4524 du 12 décembre 2005 relative à la mise en œuvre de la régulation budgétaire 2006. La totalité des crédits ouverts en loi de finances pour 2006 ont ainsi été consommés. La loi de finances rectificative pour 2006 a par ailleurs ouvert des crédits à hauteur de 3 790 676 euros, qui correspondent à la prise en compte de l’indexation 2005 d’une part (l’actualisation 2005 du montant du droit à compensation n’avait pas été prise en compte en 2006 minorant ainsi le montant des crédits inscrits au en loi de finances pour 2006), et à la rectification du montant de la compensation en valeur 2004, tel que constaté et validé par la Commission consultative sur l’évaluation des charges d’autre part. N’ayant pu être engagés et mandatés pendant la gestion 2006, ces crédits ont fait l’objet d’un report par arrêté en date du 30 mars 2007 et seront consommés en 2007.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 Concours spécifiques et administration Programme n° 122 73 -->
 
 ## PROGRAMME 122
 
@@ -1666,7 +1605,6 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2006 s’élève 
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1679,7 +1617,6 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2006 s’élève 
 1 - Au-delà des dotations versées de manière régulière, l’Etat assume une mission d’aide aux collectivités confrontées à des circonstances exceptionnelles, notamment à des catastrophes naturelles de grande ampleur. Ces aides, liées le plus souvent à la mise en œuvre de la solidarité nationale, sont susceptibles de bénéficier à tous les niveaux de collectivités : elles sont donc rattachées à un programme transversal. A cet égard, une troisième action devrait être ajoutée au programme dans le cadre du projet annuel de performance pour 2008. Cette action regroupera les crédits de la dotation générale de décentralisation destinés à plusieurs catégories de collectivités. Plus particulièrement, s’agissant de l’objectif de soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles, les résultats enregistrés pour 2006 sont satisfaisants, la cible étant quasiment atteinte dès la première année. En outre, un travail important de clôture d’opérations très anciennes, qui a pu jouer à la baisse sur les résultats obtenus, a été entrepris par les préfectures ; il permet d’avoir un suivi au plus près des opérations qui demeurent actives aujourd’hui. 2 - Le travail de répartition des dotations est l’une des missions fondamentales de la Direction générale des collectivités locales (DGCL) : il s’agit à la fois de maximiser la qualité des résultats de calcul notifiés aux collectivités et les délais dans lesquels ces résultats sont rendus disponibles sur le site internet de la DGCL. La baisse du nombre de rectifications et l’avancée des dates de mises en ligne par rapport aux années précédentes permettent de dire que les cibles ont été pleinement atteintes. Cet effort sera maintenu pour les années à venir. 3 - Par ailleurs, le ministère de l’intérieur et de l’aménagement du territoire se veut toujours plus réactif et transparent dans ses relations avec les collectivités territoriales. Dans cette perspective, ce programme doit permettre de mesurer la capacité de la direction générale des collectivités locales à satisfaire les attentes des collectivités territoriales, notamment qu’il s’agisse de sa mission d’élaboration de la norme, de sa responsabilité en tant que gestionnaire de dotations, ou plus généralement de la diffusion de l’information. La qualité du droit passe également par son accessibilité et sa visibilité. Cette préoccupation anime la DGCL qui s’attache à rendre accessibles à la fois les instruments juridiques et financiers utiles aux gestionnaires des collectivités locales mais aussi toute information sur la décentralisation, l’intercommunalité et la démocratie locale. Cette information se manifeste par de nombreux échanges écrits entre la DGCL et ses correspondants institutionnels (Parlement, Cour des Comptes, préfectures,…) et par la diffusion de publications régulières et l’alimentation constante de ses sites intranet et internet. Les indicateurs qui doivent permettre de mesurer l’efficacité de cette politique de qualité et d’information performante témoignent que la DGCL a su mobiliser les moyens nécessaires pour remplir cette mission. En effet, le délai moyen d’élaboration des 43 textes pilotés par la DGCL parus en 2006 est de 7,5 mois, soit une baisse de plus de 2 mois par rapport à 2005, gage d’amélioration de l’efficacité et de la crédibilité de l’action publique. Par ailleurs, la part des réponses aux pouvoirs publics en moins d’1 mois et moins de 3 moins s’élève respectivement à 46% et 82%, soit des taux supérieurs aux valeurs cibles, tandis que le nombre de connexions internet et intranet a doublé par rapport à 2005 pour s’élever à 2 166 100 visites dont 395 555 supérieures à 1 minute, soit une augmentation de 22% par rapport à 2005. Afin d’améliorer la pertinence de ces indicateurs, il sera mentionné dans le projet annuel de performance 2008 d’une part le nombre de textes réglementaires pilotés par la DGCL et d’autre part le nombre de mises à jour effectuées en moyenne par semaine sur les sites intranet et internet.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 122 Concours spécifiques et administration 75 -->
 
 ## Enfin, le dernier trait marquant de l’exercice 2006 aura résidé dans la mise en œuvre de la notion de fongibilité asymétrique au sein de la mission Relations avec les collectivités territoriales. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1706,7 +1643,6 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2006 s’élève 
 - INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1741,7 +1677,6 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2006 s’élève 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 77 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1766,7 +1701,6 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2006 s’élève 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1783,7 +1717,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 79 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1800,7 +1733,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p080-t237 pages=80 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1842,7 +1774,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 81 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1893,7 +1824,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Concours spécifiques et administration Programme n° 122 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1914,7 +1844,6 @@ Action n°01 (92,90%)
 Action n°02 (7,10%)
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 122 Concours spécifiques et administration 83 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1925,7 +1854,6 @@ ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
 ACTION n° 02 : Administration des relations avec les collectivités territoriales
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1957,7 +1885,6 @@ Objectif rattaché à l’action n° 02 : Administration des relations avec les 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 122 Concours spécifiques et administration 85 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -1974,7 +1901,6 @@ Commentaires techniques : La valeur mentionnée correspond à la moyenne, en moi
 - du décret n°2006-1284 du 19 octobre 2006 modifiant le décret n°2004-777 du 24 juillet 2004 relatif à la mise en œuvre du temps partiel dans la fonction publique territoriale, pris en application de la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Sans considérer ces deux décrets, le délai moyen de parution des textes pilotés par la DGCL en 2006 s’établit à 6,7 mois. Rapporté au nombre de décrets pris en 2006 (43) et au délai moyen constaté en 2005 (9,63 mois), ce résultat témoigne de la très grande mobilisation des personnels de la DGCL pour produire ces textes dans les délais impartis et contribue à l’efficacité et à la crédibilité de l’action publique. Cela est tout particulièrement vrai s’agissant des 11 textes d’application du protocole du 25 janvier 2006 conclu entre le ministre de la fonction publique et trois organisations syndicales (CFDT, UNSA, CFTC) sur l’amélioration des carrières et l’évolution de l’action sociale dans la fonction publique en 2006-2008 qui ont tous été publiés avant la fin de l’année 2006. OBJECTIF n° 3 : Garantir une gestion des dotations adaptée aux contraintes des collectivités locales (du point de vue de l’usager)
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Objectif rattaché à l’action n° 02 : Administration des relations avec les collectivités territoriales.
 
@@ -2012,7 +1938,6 @@ Objectif rattaché à l’action n° 02 : Administration des relations avec les 
 S’agissant en premier lieu du nombre de rectifications opérées au titre de l’exercice 2006, la cible a été pleinement atteinte ; 55 rectifications ont été effectuées en 2006 sur 200 initialement prévues. La forte diminution du nombre de rectifications ainsi constatée s’explique notamment par l’absence de réformes de fond de la DGF en 2006, contrairement à 2005. La stabilité des règles de répartition de la DGF conforte en effet la fiabilité de cette répartition. La nature des rectifications opérées en cours d’exercice a d’ailleurs tendance à évoluer. Il s’agit désormais essentiellement de rectifier des erreurs de recensement des données et non plus à corriger des erreurs de calcul. S’agissant en second lieu du montant moyen des rectifications, la prévision pour 2006 s’établissait à moins de 30 000 €. Le montant moyen des rectifications opérées en 2006 s’établit en réalité à 38 468 €. Alors que le volume des rectifications opérées en 2005 et 2006 est resté globalement stable (2,5 M€ en 2005 contre 2,1 M€ en 2006), la diminution du nombre de rectifications sur la période a induit une augmentation mécanique du montant moyen des rectifications opérées. Celle-ci traduit en réalité l’aboutissement de plusieurs contentieux perdus en première ou deuxième instance, et correspondant pour certains à une rectification de la DGF depuis 1993. Enfin, l’évolution entre la prévision du PAP 2006 et celle du PAP 2007 de la cible correspondant au volume en pourcentage des rectifications par rapport aux masses mises en répartition au titre de la DGF et du FSRIF s’explique par le fait que dès la préparation du PAP 2007, à l’été 2006, le volume des rectifications est en partie connu. En effet, à la suite de la notification des dotations, les collectivités ont un délai de 2 mois pour instruire un recours. Dès lors, la plupart des rectifications s’opère avant l’automne. Le volume de rectifications, en pourcentage de la DGF et du FSRIF, s’établit à 0,0055% en 2006. La cible est donc tout à fait atteinte.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 122 Concours spécifiques et administration 87 -->
 
 ## Indicateur 3.2
 
@@ -2048,7 +1973,6 @@ Objectif rattaché à l’action n° 02 : Administration des relations avec les 
 Les taux de réponses apportées par la DGCL aux pouvoirs publics en moins de 1 mois et moins de 3 mois ont atteint les objectifs fixés (respectivement 40% et 80%) puisque 46% des réponses ont été faites en moins d’1 mois et 82% en moins de 3 mois. Ce résultat, en nette amélioration par rapport à l’exercice 2005, illustre l’attention portée par la DGCL à sa mission d’information et l’appropriation par ses personnels de la logique de performance induite par la fixation d’objectifs. Le nombre des réponses aux pouvoirs publics a diminué, passant de 1 772 en 2005 à 1 706 en 2006 (soit -3,7%), mais dans une proportion moindre que le nombre de questions posées, qui a baissé de 28 % par rapport à 2005, passant de 3 056 à 2 199. Cette baisse du nombre de questions posées doit être mise en relation avec le résultat du second indicateur relatif au nombre de visites sur les sites intranet et internet de la DGCL. En effet, la hausse très importante de la fréquentation des sites de la DGCL (2 166 100 visites en 2006, soit une augmentation de 51% par rapport à 2005) témoigne de la qualité et de la fréquence des informations mises en ligne qui permettent d’anticiper les besoins d’information des interlocuteurs institutionnels de la DGCL et se traduit naturellement par une baisse du nombre de leurs saisines écrites. Le doublement du nombre de visites des sites intranet et internet de la DGCL en 2006 explique par ailleurs que, en proportion, la part des consultations supérieures à une minute ait diminué, passant de 23,1% à 18,7%. En valeur absolue, le nombre de consultations de plus d’une minute a considérablement augmenté, à un rythme certes moins exceptionnel que celui du nombre de connexions, passant de 324 164 en 2005 à 395 955 en 2006, soit +71 546 visites supérieures à une minute. C’est au mois de mars que les visites sont les plus nombreuses. Ce pic de fréquentation correspond à la mise en ligne des dotations.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 89 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2086,7 +2010,6 @@ Les taux de réponses apportées par la DGCL aux pouvoirs publics en moins de 1 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p090-t143 pages=90 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -2130,7 +2053,6 @@ En 2006, 23 départs ont été enregistrés pour 40 prévus dans le PAP. Ces sor
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 91 -->
 
 <!-- tableau id=p091-t150 pages=91 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -2161,7 +2083,6 @@ En 2006, l’Etat a consacré une enveloppe globale de 384 793 683 euros d’aut
 -879 247 euros d’AE non consommés en 2005 ont tout d’abord été reportés en gestion 2006 par arrêté du 28 mars 2006 ; - 45 000 000 euros d’AE ont été ouverts par le décret pour dépenses accidentelles n°2006-675 du 8 juin 2006 sur la ligne travaux divers d’intérêt local ; - 4 400 000 euros d’AE ont été ouverts par le décret n°2006-1148 du 14 septembre 2006 pour financer les travaux de réparation des dégâts occasionnés par les intempéries de 2005 dans l’Aude et les Pyrénées-Orientales ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 -76 857 790 euros d’AE correspondant aux crédits du ministère de la culture destinés au financement des bibliothèques départementales ont été transférés par décret n°2006-1237 du 11 octobre 2006 ; - 86 700 euros d’AE 2006 annulés lors de la bascule en mode « LOLF » des outils de gestion ont été rétablis par le décret pour dépenses accidentelles ou imprévisibles n°2006-1472 du 28 novembre 2006 ; - enfin, 11 984 653 euros d’AE ont été ouverts en loi de finances rectificative pour 2006 afin d’une part de couvrir les besoins de financement liés à la construction de ponts détruits par faits de guerre et à la répartition des dégâts causés par des calamités publiques, et d’autre part d’assurer le financement en 2007 du dispositif d’aides aux communes forestières (à hauteur de 5 millions d’euros). La Parlement a également procédé à l’annulation de 95 800 euros de réserves parlementaires imputées à tort sur le programme et à leur ré-imputation sur les missions Culture (80 500 euros) et Aide au développement (15 300 euros). 171 859 755 euros de CP ont également été ajoutés par voie d’abondements externes à l’enveloppe de CP du programme :
 
@@ -2170,7 +2091,6 @@ En 2006, l’Etat a consacré une enveloppe globale de 384 793 683 euros d’aut
 -448 772 euros d’AE et 461 950 euros de CP n’ont pas été consommés. La totalité de ces crédits a été reportée en 2007 ; - 331 441 € en AE et CP ont fait l’objet d’un mouvement de fongibilité asymétrique du titre 2 vers le hors titre 2 ; - 13 178 € en AE et CP sont restés sans emplois. Les CP ont été reportés en 2007 sur le hors titre 2.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 93 -->
 
 <!-- tableau id=p093-t174 pages=93 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2201,7 +2121,6 @@ Les données précises ne sont pas disponibles pour ce programme en 2006, l’ap
 - les consommations du titre 6 se rapportent, pour moitié, à des engagements 2006 et, pour moitié, à des engagements antérieurs.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2248,7 +2167,6 @@ Les données précises ne sont pas disponibles pour ce programme en 2006, l’ap
 Le montant indiqué ci-dessus pour les crédits ouverts en LFI 2006 au titre de l’action n°1 diffère de celui figurant au PAP 2006 pour un montant de 228 201 750 € en AE et 125 201 750 € en CP. Ces crédits correspondent à deux amendements adoptés lors du débat parlementaire et destinés à abonder la ligne relative aux subventions pour travaux d’intérêt local, gérée directement par le cabinet du ministre de l’intérieur et de l’aménagement du territoire. L’action « Aides exceptionnelles aux collectivités territoriales » regroupe des subventions qui étaient jusqu’à présent réparties sur plusieurs chapitres budgétaires et qui constituent des transferts aux collectivités territoriales.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 95 -->
 
 ## Subventions aux communes minières
 
@@ -2265,7 +2183,6 @@ Le principe du financement par l’Etat du coût de reconstruction des ponts dé
 Il s’agit d’une opération (pôle d’enseignement par alternance de Sens) soldée en 2006. 379 110 € de CP ont ainsi été consommés.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## Aides aux regroupements
 
@@ -2286,7 +2203,6 @@ L’action 1 porte aussi les crédits d’intervention consacrés aux subvention
 La gestion de ces crédits étant en revanche assurée par le ministère de l’intérieur et de l’aménagement du territoire, ces crédits ont été transférés sur la mission "Relations avec les collectivités territoriales » par le décret n°2006-1237 du 11 octobre 2006. A compter de 2007, ces crédits sont définitivement inscrits sur la mission Relations avec les collectivités territoriales.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 97 -->
 
 Par ailleurs, 243 713 euros d’AE et de CP non consommées en 2005 ont été reportés en gestion 2006 par arrêté du 28 mars 2006. Au total, le montant des crédits ouverts en 2006 au titre du concours particulier s’est élevé à 77 101 503 euros. Malgré le transfert tardif des crédits et la réforme de ce concours particulier introduite par l’article 141 de la loi du 30 décembre 2005 portant loi de finances pour 2006, 75 701 503 euros ont été consommés en AE et en CP. Le montant des crédits sans emploi, soit 1,4 millions d’euros, a été reporté en AE et CP, par arrêté en date du 30 mars 2007 et seront consommés en 2007.
 
@@ -2314,7 +2230,6 @@ Une vacance frictionnelle significative subie lors du premier semestre associée
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p098-t113 pages=98 -->
 |  |  | LFI 2006 (en AE/CP) | LFI 2006 (en AE/CP) | Budget régulé FDC ouverts (en AE/CP) | Budget régulé FDC ouverts (en AE/CP) | Budget consommé › AE | Budget consommé › AE | Budget consommé › CP |
@@ -2352,7 +2267,6 @@ Hors applications informatiques, qui se répartissent sur les titres 3 et 5, les
 - l’ouverture tardive de l’attribution de produits CFL qui a exigé de doter l’opération correspondante de 45 000 € en AE et en CP issus des crédits ouverts en LFI et initialement voués au paiement des dépenses de fonctionnement des organismes nationaux (l’ attribution de produits de 75 000 € a finalement été ouvert sur le titre 3, le 21 décembre 2006, soit après la fin de gestion) ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 99 -->
 
 - la modification du programme des études annoncé dans le PAP 2006 :
 
@@ -2378,7 +2292,6 @@ Hors applications informatiques, qui se répartissent sur les titres 3 et 5, les
 Les dépenses d’investissement initialement prévues pour les deux principales applications informatiques dont la direction générale des collectivités locales pilote et finance le développement, à savoir le projet ACTES (aide au contrôle et à la transmission électronique sécurisée) et l’ensemble des programmes COLBERT qui permettent un calcul sécurisé des dotations, ont fait l’objet de réévaluations à la baisse en cours d’exercice, en raison d’inflexions stratégiques demandées au niveau ministériel pour le projet ACTES et du report d’opérations de développement de l’application Colbert central. S’agissant du projet ACTES, il a notamment été décidé, dans l’attente de la passation d’un marché de maintenance commun à plusieurs applications du ministère de l’intérieur et de l’aménagement du territoire, de faire assurer temporairement en régie par la direction des systèmes d’information et de communication la maintenance corrective et évolutive, qu’il était initialement prévu de confier à un prestataire externe dans le cadre d’un marché uniquement dédié à ACTES, évalué pour 2006 à 120 000 € d’AE et à 40 000 € de CP. En outre, les tests de performance effectués sur la plate-forme du système ont révélé qu’elle pouvait assumer la charge équivalente à un déploiement national de l’application et qu’il n’était dès lors pas nécessaire d’acquérir en 2006 de nouveaux serveurs. Les 210 000 € d’AE et de CP budgétés pour cet achat de matériel ont donc été libérés en cours d’exercice. Au final, 2006 aura permis de réaliser le déploiement de l’application ACTES sur l’ensemble du territoire et d’assurer les formations correspondantes auprès de la plupart des services préfectoraux chargés du contrôle de légalité. Le marché de développement de l’application lancé au printemps 2007 (préparé à l’automne 2006) va permettre notamment d’améliorer encore davantage les fonctionnalités de l’outil (gestion des demandes de pièces complémentaires, des lettres d’observation, modalités d’archivage des actes,…) et surtout de développer un module expert de contrôle budgétaire installé dans toutes les préfectures en 2010 et doté d’un infocentre recevant sous un format compatible avec le système Hélios (DGCP) les budgets dématérialisés des collectivités territoriales. Ce programme n’a pu être lancé que début 2007, au vu des conclusions de l’audit de modernisation réalisé par l’Inspection générale des finances et le contrôle général économique et financier, remises au ministre du budget et au ministre de l’intérieur en janvier 2007. S’agissant des programmes COLBERT, les écarts entre les prévisions et les consommations de dépenses sont essentiellement le fait de l’abandon d’un développement de modernisation de l’application Colbert central (calcul des dotations de l’Etat aux collectivités locales, dont la DGF) qui était prévu depuis 2004 par la direction des systèmes d’information et de communication et la direction générale des collectivités locales dans leur stratégie commune de mise à niveau de ces applications et repris par la lettre d’observation définitive de la Cour des comptes (août 2006) consacrée à l’outil informatique de calcul des dotations. Cependant, une étude technique conduite au printemps 2006 a montré qu’une refonte de cette application spécifique était inutile dès lors que certaines de ses fonctions avaient été reconfigurées en régie par les programmeurs de la direction des systèmes d’information et de communication (campagne de répartition 2005-2006) et qu’un développement simple en accompagnement de la migration sur le serveur de la version à jour de l’environnement Oracle garantissait la pérennité d’un outil qui donne complète satisfaction désormais. Les 331 652 € d’AE et les 30 000 € de CP prévus en 2006 pour ce marché n’ont donc pas été consommés. Les dépenses d’investissement ont donc été sensiblement moins élevées que les prévisions initiales. En revanche, les dépenses de fonctionnement informatiques (maintenance, licences et formation relatives aux applications Colbert et ACTES) ont été supérieures aux prévisions sans toutefois compenser les écarts constatés en investissement. C’est dans ce contexte qu’une opération de fongibilité de 550 000 € en AE et de 700 000 € en CP issus du titre 5 a été effectuée en faveur des communes en difficultés, en appui à la reconstruction des ponts détruits et au titre des calamités publiques.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p100-t459 pages=100 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2390,7 +2303,6 @@ Les dépenses d’investissement initialement prévues pour les deux principales
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 101 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2459,7 +2371,6 @@ DE L’INTÉRIEUR
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLR 2006 -->
 
 ## DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -2498,14 +2409,12 @@ Il n’y a pas de ventilation interne au programme.  Les écarts constatés entr
 D’un point de vue méthodologique les règles et conventions adoptées lors de la préparation du PAP 2006 ont été conservées. Le ministère de l’intérieur et de l’aménagement du territoire est doté d’un programme soutien, intitulé « Conduite et pilotage des politiques de l’intérieur » (CPPI) qui regroupe les fonctions de soutien transversales, c’est-à-dire exercées au bénéfice d’au moins deux programmes. Le programme « Concours spécifiques et administration » bénéficie dans ce contexte, d’un reversement au prorata de ses effectifs. A la marge, l’action « commandement, ressources humaines et logistique » du programme « Police nationale » exerce des fonctions de soutien pour l’ensemble du ministère, en matière d’action sociale. Le programme « Concours spécifiques et administration » en bénéficie pour la part qui lui revient.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 103 -->
 
 ## ANALYSE DES RÉSULTATS
 
 Les résultats obtenus après déversements externes sont équivalents aux prévisions, la seule variation enregistrée en dépenses complètes concernant l’action « administration des relations avec les collectivités territoriales». Le montant du programme en dépenses complètes s’établit à 254 M€ au terme de l’exécution 2006.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLR 2006 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2534,21 +2443,18 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs des actions du programme comprennent des charges ayant donné lieu à décaissement (en majeure partie d’intervention, plus marginalement de personnel, de fonctionnement et de subventions) et la prise en compte des charges non décaissées recensées et calculées en fin d’exercice (pour l’essentiel les charges à payer rattachées aux exercices 2005 et 2006 et les dotations aux provisions pour charges, nettes des reprises). En ce qui concerne les charges non décaissées, les charges à payer à rattacher à l’exercice 2005 n’ayant pas été recensées par programme et action, leur répartition a été opérée selon une clé statistique basée sur le même recensement opéré en fin d’exercice 2006. Les ventilations internes et externes ont été opérées selon les mêmes règles que celles adoptées pour les dépenses complètes.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 107 -->
 
 ## ANNEXE 1
 
 ## OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2006 -->
 
 # PRÉSENTATION STRATÉGIQUE
 
 Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer autant que possible le financement des nouveaux transferts de compétences par l’affectation de ressources fiscales, l’effort financier de l’Etat en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Les concours financiers de l'Etat s'élèvent en 2006 à près de 65 milliards d'euros dont près des trois quarts sont gérés par le ministère de l'intérieur. La majeure partie de ces dotations (près de 47,100 Mds €, soit 75%) est constituée de prélèvements sur recettes au profit des collectivités locales. La loi organique relative aux lois de finances ne fait pas obligation de leur fixer des objectifs et indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Pour autant, au vu des montants en jeu, sont joints aux projets et rapports annuels de performances de la mission “relations avec les collectivités territoriales ” les objectifs et indicateurs suivants liés aux prélèvements sur recettes.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 109 -->
 
 # CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENT DE COMMUNES
 
@@ -2593,7 +2499,6 @@ Communautés de communes à fiscalité additionnelle
 Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration d’un établissement public de coopération intercommunale (EPCI) à travers le rapport entre la fiscalité qu’il lève et la totalité de la fiscalité levée sur son territoire par les communes et leurs groupements. Compris entre 0 et 1, il constitue un indicateur de la part des compétences exercées au niveau du groupement et permet de mesurer l’intégration réelle des EPCI ; plus il tend vers 1, plus l’EPCI est intégré. C’est à ce titre un paramètre essentiel du calcul de la dotation d’intercommunalité des EPCI puisqu’il intervient à la fois dans leur dotation de base et dans leur dotation de péréquation. S’agissant tout d’abord du CIF des communautés d’agglomérations (CA) et des communautés de communes (CC) à taxe professionnelle unique (TPU), la prévision pour 2006 s’établissait à respectivement 0,30 et 0,29. Le CIF moyen des CA constaté s’est établi à 0,28 et celui des CC à TPU à 0,27. La loi de finances pour 2005 a en effet prévu de prendre en compte 100% des dépenses de transferts dans le calcul du CIF en 2006 (contre seulement 70% prévu pour 2006 avant la réforme). Cette nouvelle disposition explique l’écart constaté entre la prévision et la réalisation du niveau du CIF moyen des CA et des CC à TPU pour 2006. Elle permet d’appréhender plus précisément le degré d’intégration des CA et des CC à TPU et d’assurer une meilleure fiabilité des comparaisons entre EPCI de même catégorie. Enfin, le CIF moyen des CC à fiscalité additionnelle s’établit à 0,29. La cible est donc atteinte.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2006 -->
 
 ## Indicateur 1.2
 
@@ -2629,7 +2534,6 @@ Les prévisions de proportion de communes couvertes par l’intercommunalité et
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 111 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -2642,7 +2546,6 @@ S’agissant des volumes financiers consacrés à la péréquation (en % des mas
 La méthodologie appliquée est celle retenue par le Commissariat Général du Plan (CGP) dans ses études relatives à la péréquation. Il s'agit de mesurer le taux de correction, grâce aux dotations de l'Etat, des inégalités de ressources des collectivités corrigées en fonction de leurs charges. Le taux de correction global des inégalités sera complété par une mesure de l'efficacité de chaque dotation et de sa contribution à la réduction des écarts entre collectivités. Une actualisation de cette étude sur une base quinquennale permettra d’apprécier avec le recul nécessaire l’efficacité des politiques conduites. Une convention d’acquisition du modèle économétrique et d’actualisation des enquêtes antérieures a été signée en novembre 2006 avec le CNRS et les professeurs Gilbert et Guengant. Les premiers résultats sont attendus pour l’été 2007. Le taux de correction global des inégalités s’établissait à 40% en 2001.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2006 -->
 
 # CONCOURS FINANCIERS AUX DÉPARTEMENTS
 
@@ -2675,7 +2578,6 @@ S’agissant du volume financier consacré à la péréquation des départements
 La méthodologie appliquée est celle retenue par le Commissariat Général du Plan (CGP) dans ses études relatives à la péréquation. Il s'agit de mesurer le taux de correction, grâce aux dotations de l'Etat, des inégalités de ressources des collectivités corrigées en fonction de leurs charges. Le taux de correction global des inégalités sera complété par une mesure de l'efficacité de chaque dotation et de sa contribution à la réduction des écarts entre collectivités. Une actualisation de cette étude sur une base quinquennale permettra d’apprécier avec le recul nécessaire l’efficacité des politiques conduites. Une convention d’acquisition du modèle économétrique et d’actualisation des enquêtes antérieures a été signée en novembre 2006 avec le CNRS et les professeurs Gilbert et Guengant. Les premiers résultats sont attendus pour l’été 2007. Le taux de correction global des inégalités s’établissait à 51% en 2001.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 113 -->
 
 <!-- tableau id=p113-t140 pages=113 -->
 - **Titre** : CONCOURS FINANCIERS AUX RÉGIONS
@@ -2697,14 +2599,12 @@ S’agissant du volume financier consacré à la péréquation des régions (en 
 La méthodologie appliquée est celle retenue par le Commissariat Général du Plan (CGP) dans ses études relatives à la péréquation. Il s'agit de mesurer le taux de correction, grâce aux dotations de l'Etat, des inégalités de ressources des collectivités corrigées en fonction de leurs charges. Le taux de correction global des inégalités sera complété par une mesure de l'efficacité de chaque dotation et de sa contribution à la réduction des écarts entre collectivités. Une actualisation de cette étude sur une base quinquennale permettra d’apprécier avec le recul nécessaire l’efficacité des politiques conduites. Une convention d’acquisition du modèle économétrique et d’actualisation des enquêtes antérieures a été signée en novembre 2006 avec le CNRS et les professeurs Gilbert et Guengant. Les premiers résultats sont attendus pour l’été 2007. Le taux de correction global des inégalités s’établissait à 54% en 2001.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 Collectivités locales et collectivité territoriale de Corse Annexe 2 115 -->
 
 ## ANNEXE 2
 
 ## COLLECTIVITÉS LOCALES ET COLLECTIVITÉ TERRITORIALE DE CORSE
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2006 -->
 
 ## DÉPENSES INCOMBANT ANTÉRIEUREMENT AUX COLLECTIVITÉS LOCALES ET PRISES EN CHARGE PAR L’ÉTAT SOUS FORME D’AJUSTEMENT DE LA DOTATION GÉNÉRALE DE DÉCENTRALISATION (DGD)
 
@@ -2734,7 +2634,6 @@ La méthodologie appliquée est celle retenue par le Commissariat Général du P
 Les montants positifs correspondent aux prélèvements opérés par l’Etat sur la DGD des collectivités territoriales concernées au titre du remboursement de dépenses assumées par l’Etat pour le compte de certaines collectivités (essentiellement le remboursement des traitements et salaires des agents que l’Etat met à disposition des collectivités territoriales). Les montants négatifs signifient à l’inverse que l’Etat est débiteur à l’égard des collectivités territoriales concernées qui voient ainsi leur DGD majorée à due concurrence du montant qui les intéresse.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2006 Collectivités locales et collectivité territoriale de Corse Annexe 2 117 -->
 
 ## EFFORT FINANCIER DE L’ÉTAT EN FAVEUR DES COLLECTIVITÉS LOCALES
 
@@ -2790,7 +2689,6 @@ Les montants positifs correspondent aux prélèvements opérés par l’Etat sur
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2006 -->
 
 ## RESSOURCES SPÉCIFIQUES ATTRIBUÉES À LA COLLECTIVITÉ TERRITORIALE DE CORSE
 
@@ -2815,7 +2713,6 @@ Les montants positifs correspondent aux prélèvements opérés par l’Etat sur
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 Collectivités locales et collectivité territoriale de Corse Annexe 2 119 -->
 
 ## PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS
 
@@ -2862,15 +2759,12 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2006 -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 Collectivités locales et collectivité territoriale de Corse Annexe 2 119 -->
 
 [^1]: 1 Source : DGCL et Préfectures
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 Collectivités locales et collectivité territoriale de Corse Annexe 2 121 -->
 
 <!-- tableau id=p121-t173 pages=121 -->
 - **Titre** : TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2006 2
@@ -2973,7 +2867,6 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 [^2]: 2 Source : DGI.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2006 -->
 
 <!-- tableau id=p122-t113 pages=122 -->
 | Département | Rendement effectif | Département | Rendement effectif |
@@ -2992,7 +2885,6 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 Collectivités locales et collectivité territoriale de Corse Annexe 2 123 -->
 
 ## TABLEAU 3 TAXE SUR LES VÉHICULES À MOTEUR (VIGNETTE) 3
 

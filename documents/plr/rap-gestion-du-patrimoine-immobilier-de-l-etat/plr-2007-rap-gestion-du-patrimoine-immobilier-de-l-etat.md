@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -95,7 +94,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -128,7 +126,6 @@ Conformément aux termes de la circulaire du Premier ministre du 28 février 200
 Les travaux menés avec les ministères en 2007 ont conduit à l’extension de ces loyers à 26 départements incluant notamment les 10 plus grandes agglomérations françaises pour 2008. Ce périmètre géographique s’ajoute à celui retenu dans le cadre des expérimentations 2006 et 2007. Plus de 1 500 bâtiments de bureaux sont ainsi concernés. Les loyers ont été calculés en prenant en compte le marché immobilier local. 700 M€ de crédits de loyer ont été inscrits sur les budgets des différentes administrations.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 #### L’avis domanial étendu :
 
@@ -151,7 +148,6 @@ Le recours de France Domaine à des professionnels de l’immobilier s’est, en
 De même, le recours à des notaires pour la sécurisation juridique des opérations et la rédaction d’actes authentiques de vente s’est intensifié. Après une expérimentation sur Paris, les modalités pratiques du recours aux notaires ont été organisées au cours du premier trimestre 2007 dans le cadre d’un partenariat avec le Conseil supérieur du notariat. La réalisation d’évaluations d’immeubles domaniaux par des professionnels privés  a été lancée pour certaines opérations de cessions complexes. Le Service France Domaine a souhaité diffuser dans le réseau les méthodes d’expertise immobilière les plus appropriées à l’évaluation de certains biens nécessitant une approche financière, il s’est fait assister pour cela par un cabinet de consultant. Un document élaboré par Ineum Consulting et IPD France a permis d’identifier les indicateurs de performance immobilière utilisés par les propriétaires occupants privés et, surtout, les indicateurs-cibles qui pourraient être autant d’objectifs à atteindre pour l’État. Enfin, les outils d’aide à la décision stratégique permettant d’élaborer le volet Diagnostic des SPSI ont été réalisés avec l’assistance d’un prestataire privé.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 9 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -184,7 +180,6 @@ De même, le recours à des notaires pour la sécurisation juridique des opérat
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -250,7 +245,6 @@ Si l’on exclut sur le total de 820 M€ l’opération exceptionnelle de l’a
 - 33,5 % représentent des cessions inférieures à 1 M€ (soit un montant de 139 M€).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ### Répartition géographique des ventes :
 
@@ -281,7 +275,6 @@ L’examen des cessions supérieures à 1 M€ fait apparaître le constat suiva
 La répartition des produits par ministères fait apparaître la place prédominante du ministère des affaires étrangères (75 % du total des ventes). Viennent ensuite le ministère de la défense (7,4 %), le ministère de l’équipement (6,97 %) et les ministères financiers (5,0 %). La répartition selon le nombre de cessions est sensiblement différente : le ministère de l’équipement représente 53,8 % des cessions, le ministère de la défense représente 15,9 % et les ministères financiers 14,1 %.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### Répartiton des cessions 2007
 
@@ -390,7 +383,6 @@ Défense et anciens combattants
 1er Ministre
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ### Justification de l’écart global entre le montant de recettes constaté et le montant de recettes prévu :
 
@@ -399,7 +391,6 @@ L’écart entre l’objectif de produit de cession fixé par la LFI pour 2007 (
 En outre, comme l’année passée, mais dans une moindre proportion, environ 62 M€ de produits de cessions encaissés en 2007 portent sur des opérations conclues en 2005 et 2006 (d’un montant supérieur à 1 M€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -423,7 +414,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -438,7 +428,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -459,7 +448,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 721
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Contribution au désendettement de l’État Programme n° 721 19 -->
 
 ### PROGRAMME 721
 
@@ -476,7 +464,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -501,7 +488,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 - INDICATEUR 1.1 : Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -536,7 +522,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -565,7 +550,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -584,7 +568,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -618,7 +601,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -632,7 +614,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -647,7 +628,6 @@ Après avoir constaté l’encaissement, en recettes du compte d’affectation s
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -674,7 +654,6 @@ France domaine souhaite porter un effort particulier sur cet objectif et a fixé
 Le recul de l'indicateur en 2007 par rapport à 2006 s'explique par la sous-évaluation des produits afférents aux deux principales cessions de l'exercice (Centre de conférences international Kléber et rue Monsieur), sous-évaluation qui tient aux conditions spécifiques du marché immobilier parisien et à la nature exceptionnelle des biens vendus.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -695,7 +674,6 @@ Le recul de l'indicateur en 2007 par rapport à 2006 s'explique par la sous-éva
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -760,7 +738,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -806,7 +783,6 @@ La contribution au désendettement, ventilée par ministère, apparaît dans le 
 # PROGRAMME 722
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 Dépenses immobilières Programme n° 722 33 -->
 
 ### PROGRAMME 722
 
@@ -823,7 +799,6 @@ La contribution au désendettement, ventilée par ministère, apparaît dans le 
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Dépenses immobilières Programme n° 722 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -858,7 +833,6 @@ France Domaine - INDICATEUR 1.2 : Rapport du nombre d’immeubles vendus au nomb
 Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût immobilier par agent
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 722 Dépenses immobilières 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -893,7 +867,6 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -927,7 +900,6 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 722 Dépenses immobilières 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -974,7 +946,6 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Dépenses immobilières Programme n° 722 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -988,7 +959,6 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 722 Dépenses immobilières 39 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1023,7 +993,6 @@ Le chef du service France Domaine est le responsable du présent programme.
 Il constate l’encaissement des recettes résultant de la vente des immeubles et met à disposition des budgets opérationnels de programme des ministères les crédits correspondants.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Dépenses immobilières Programme n° 722 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 S’agissant des ventes d’un montant inférieur à 2 millions €, les mises à disposition des crédits (au taux de 85 %) sont opérées globalement chaque mois. Les ministères peuvent alors librement les utiliser pour financer leurs dépenses immobilières.
 
@@ -1034,7 +1003,6 @@ Pour les cessions dont le produit est supérieur à 2 millions €, les crédits
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 722 Dépenses immobilières 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1080,7 +1048,6 @@ Source des données : France Domaine. Observations : Le service France Domaine l
 Le nombre d’immeubles recensés en 2007 a très nettement dépassé les prévisions du PAP 2007. Par anticipation de ces bons résultats, la prévision 2007 avait été actualisée à 300 dans le PAP 2008, la cible 2008 avait été réévaluée à 250.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Dépenses immobilières Programme n° 722 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 1.2 : Rapport du nombre d’immeubles vendus au nombre d’immeubles recensés en fin d’année précédente
 
@@ -1121,7 +1088,6 @@ Le taux de 14,17 %, sensiblement inférieur à la cible de 40 % prévue dans le 
 Toutefois, ramené au nombre d’immeubles restant à vendre au 31 décembre 2006, le taux des immeubles vendus au 31 décembre 2007 se situe à un niveau proche de 40 %.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 722 Dépenses immobilières 43 -->
 
 ### OBJECTIF n° 2 : S’assurer du caractère économiquement rentable des opérations de relogement de services
 
@@ -1140,7 +1106,6 @@ Source des données : France Domaine (mission Dynamisation). ANALYSE DES RÉSULT
 Les dossiers de remploi proposés à France Domaine par les administrations pour mobiliser les produits de cessions de plus de 2 M€ font l’objet d’un examen systématique quant à la réduction du coût immobilier attendu des opérations envisagées. Les administrations ont bien assimilé ces exigences qui ont été intégrées dans la charte de gestion du CAS immobilier. Il apparaît que les six opérations de remploi qui ont pu faire l’objet du chiffrage de la réduction des coûts par agent se situent au-delà de 10 %, conformément aux règles de gestion du CAS immobilier. Cela témoigne de la prise en compte par les administrations de la nécessité de réduire le coût de l’immobilier, qui ne constitue qu’un des éléments pris en compte dans les dossiers de remploi.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1161,7 +1126,6 @@ Les dossiers de remploi proposés à France Domaine par les administrations pour
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 45 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1226,7 +1190,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1280,7 +1243,6 @@ Le montant des crédits mis à la disposition des ministères au titre des produ
 Ce montant s’est élevé à 707 M€ en AE et 732 M€ en CP, dont 116 M€ en AE et en CP au titre des produits de cessions inférieurs à 2 M€ et 591 M€ en AE et 616 M€ en CP au titre des produits de cessions supérieurs à 2 M€, ces derniers crédits étant mis à disposition de ministères après validation d’un dossier.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 47 -->
 
 La répartition par ministère des crédits ainsi mis à leur disposition apparaît sur les graphiques ci-dessous :
 
@@ -1379,7 +1341,6 @@ En 2007, (cf. tableau ci-après) 20 dossiers ont été examinés, pour un ensemb
 [^50]: 50 000 000,00 €
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Ce tableau ne prend pas en compte les attributions complémentaires de crédits en AE et en CP mises à disposition de ministères au titre de dossiers de remploi ayant fait l’objet d’un accord du ministre en 2006 (exemple : crédit complémentaire de 1,5 million € attribué au ministère de l’éducation nationale dans le cadre de l’opération de relogement de sa direction des ressources humaines rue Régnault à Paris 13e).
 
@@ -1410,7 +1371,6 @@ Ce tableau ne prend pas en compte les attributions complémentaires de crédits 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 49 -->
 
 Les remplois du ministère des affaires étrangères et européennes (439 079 575 €) représentent par conséquent près de 80 % du montant total des crédits accordés en 2007 à l’ensemble des ministères sur la base d’un dossier.
 
@@ -1426,7 +1386,6 @@ Les remplois du ministère des affaires étrangères et européennes (439 079 57
 Les dépenses d’investissement représentent 84 % du montant total des dépenses (en crédits de paiement) constatées au 31/12/2007, celles de transfert ne représentant que 0,7 % de ce même montant :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La répartition des dépenses par titre - 2007
 

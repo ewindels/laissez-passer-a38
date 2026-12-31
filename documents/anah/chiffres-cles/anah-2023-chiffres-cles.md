@@ -105,7 +105,8 @@ LOGEMENTS EN COPROPRIÉTÉ
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: AMBITIONS SOCIALES ET ÉCOLOGIQUES -->
+
+## AMBITIONS SOCIALES ET ÉCOLOGIQUES
 
 ### 46 % des ménages aidés ont des revenus très modestes
 

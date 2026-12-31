@@ -63,7 +63,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 7 -->
 
 # Récapitulation des crédits
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 # Présidence de la République
 
@@ -132,7 +130,6 @@ Le budget initial 2025 de la présidence s’élevait à 125,6 M€, dont une do
 En outre, l’exercice 2025 a permis de largement diminuer le poids des reports de crédits (hors dépenses de personnel) sur l’année 2026 par rapport aux exercices précédents. Ils sont estimés à ce stade, aux alentours de 4 M€, contre 4,5 M€ en 2025, 4,9 M€ en 2024 et 5,7 M€ en 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 Les dépenses sont détaillées ci-après par nature de dépenses et par destination :
 
@@ -149,7 +146,6 @@ Au titre de 2026, la reconduction de la mesure dite « zéro valeur » sur la do
 Après une baisse des dépenses liées aux déplacements présidentiels entre 2023 et 2024, elle se stabilisent sur la période 2024-2025 à hauteur de 20 M€, pour respectivement 104 et 102 déplacements prévus sur l’année. Toutefois, la typologie des déplacements entre 2024 et 2025 diffère en raison d’une activité internationale prédominante en 2025 par rapport à l’agenda national : 31 déplacements en Europe contre 25 en 2024 et 24 déplacements hors Europe ou Outre-mer contre 16 en 2024. La stabilisation des dépenses reflète donc les efforts importants de maîtrise des coûts sur les déplacements internationaux notamment, qui se traduisent par une baisse conséquente du coût moyen par déplacement. En 2025, le nombre de déplacements Europe a ainsi augmenté de 24 % par rapport à 2024 pour une enveloppe budgétaire équivalente et le nombre de déplacements hors Europe et Outre-mer a augmenté de 50 % pour une enveloppe supérieure de seulement 7 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Les principales catégories de dépenses liées aux déplacements internationaux ainsi que les facteurs clés d’évolution des coûts ont été analysés. Cette étude a révélé plusieurs tendances notables, notamment une réduction des coûts moyens par déplacement lié au nombre de missions préparatoires, au choix des vecteurs aériens et au nombre de nuitées entraînant mécaniquement des dépenses d’hébergement et de location de véhicules.
 
@@ -160,7 +156,6 @@ Cependant, cette rationalisation des coûts de déplacement atteint ses limites,
 Les dépenses de fonctionnement liées à l’activité présidentielle affichent une baisse de 1 % en 2025 par rapport à 2024. Plus précisément, les dépenses de fonctionnement consacrées aux réceptions au sein du « palais » ont connu une réduction significative de 13 % par rapport à l’année précédente, passant de 3,1 M€ en 2024 à 2,7 M€ en 2025. Cette diminution s’explique par plusieurs facteurs : si les dépenses de déjeuners officiels et des remises de décorations sont restés stables pour un nombre équivalent de réceptions, on dénombre une baisse de 14 % des dépenses pour l’ensemble des dîners. Cette réduction tient principalement à la tenue de 4 dîners d’État en 2025, contre 6 en 2024. Par ailleurs, aucun dîner d’État n’a eu lieu en dehors du « palais » en 2025, contribuant ainsi à cette tendance à la baisse. Cette réduction globale des dépenses s’inscrit dans le cadre des efforts déployés pour limiter les dépenses de la cave, ainsi que le recours aux intérimaires dont les coûts ont diminué de 15 %, passant de 1,75 M€ en 2024 à 1,48 M€ en 2025. Cette baisse est d’autant plus significative qu’une révision de prix du marché de prestation d’intérim a eu lieu en avril 2024. En complément, parmi les grands événements organisés par la présidence en 2025 (Cérémonies, Fabriqué en France, Sommets...) et ayant fait l’objet de refacturations, une réduction des dépenses nettes est constatée, celles-ci passant de 1,8 M€ à 1,1 M€ restant à la charge de la présidence. Cette diminution témoigne d’une gestion rigoureuse et optimisée des ressources ainsi que du développement du mécénat, mis en œuvre dans le cadre de divers évènements et qui a joué un rôle clé dans la réalisation de ces économies.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ### C/ les dépenses hors activités présidentielles : 24,45 M€ en AE et 24,58 M€ en CP
 
@@ -195,7 +190,6 @@ La Maison Élysée : Depuis son ouverture fin juillet 2024, la Maison Élysée a
 Pour mémoire, les revenus générés par cette licence contribuent au financement des travaux de restauration du palais de l’Élysée et aux opérations permettant la mise en valeur du patrimoine culturel et historique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ### D/ l’exécution des recettes : 128,46 M€
 
@@ -204,7 +198,6 @@ La présidence équilibre son budget via la dotation annuelle d’une part et se
 Ces recettes propres ont permis de financer des besoins nouveaux et de réaliser un excédent budgétaire à hauteur de +1,9 M€ en 2025, permettant de reconstituer la trésorerie de la présidence conformément aux engagements pris.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 # Assemblées parlementaires
 
@@ -224,7 +217,6 @@ L’utilisation de la dotation de l’Assemblée nationale et les résultats de 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Sénat
 
@@ -239,7 +231,6 @@ Le montant des crédits initiaux ouverts au titre des dotations des assemblées 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ## La Chaîne parlementaire
 
@@ -254,7 +245,6 @@ Le montant des crédits initiaux ouverts au titre des dotations de la chaîne pa
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 # Conseil constitutionnel
 
@@ -300,7 +290,6 @@ Chapitre I- Membres 2 158 000 € Chapitre II- Personnels 10 083 456 €
 Chapitre III- Fonctionnement 3 080 403 € Chapitre IV -Investissement 2 608 141 €
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 ### ANALYSE DE LA GESTION 2025
 
@@ -319,7 +308,6 @@ Parmi les mesures prises, l’abandon de la prise à bail de bureaux avenue de l
 [1] Nota bene : les données présentées dans les tableaux de répartition résultent de l’application d’une clé de répartition de référence entre les différentes actions. La sous-répartition entre dépenses relatives aux rémunérations, au fonctionnement et à l’investissement a été opérée à ce stade sans qu’il ait pu être tenu compte de l’avancement effectif de tous les projets pluriannuels. Dans un cadre de fongibilité entre ces différentes actions, l’exécution pourra en différer puisqu’elle traduira la consommation réelle des crédits et prendra en compte, le cas échéant, des disponibilités restantes de l’année N-1.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 # Cour de justice de la République
 

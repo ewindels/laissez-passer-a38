@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -147,7 +146,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion des finances publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion des finances publiques Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -182,7 +180,6 @@ Les directions rattachées à la mission, et significativement la DGFiP et la DG
 Après la mise en œuvre du prélèvement à la source de l’impôt sur le revenu, la DGFiP approfondit les nombreuses réformes engagées ces dernières années, dans un nouveau cadre résultant de la suppression de la taxe d’habitation et de la contribution à l’audiovisuel public. La réforme du réseau de la DGFIP, initiée dans le cadre du nouveau réseau de proximité permettra d’aller au-delà de l’objectif en 2023 d’augmentation de 30 % par rapport à 2019 du nombre de communes dans lesquelles elle est présente, En 2023, un accueil de proximité à moins de 30 minutes sera ainsi garanti dans l’ensemble des cantons de France. La création des services relocalisés sera achevée en 2024, avec l’installation de 17 services en 2023, puis 9 en 2024.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Gestion des finances publiques Mission 9 -->
 
 Pour les collectivités locales, afin de simplifier la production des états comptables, d’améliorer la lisibilité de l’information financière, de fiabiliser les données comptables, et de constituer un meilleur outil de gestion pour les exécutifs locaux, l’expérimentation du compte financier unique (CFU) sera poursuivie avec l’objectif que le CFU devienne, à partir de 2024, la nouvelle présentation des comptes locaux pour les élus et les citoyens.
 
@@ -203,7 +200,6 @@ Les crédits inscrits au projet de loi de finances permettront de continuer d’
 Les moyens de la Commission interministérielle de coordination des contrôles seront également accrus afin de piloter l’audit de l’utilisation des fonds européens structurels et d’investissement et de la Facilité pour la reprise et la résilience, instrument du plan de relance européen « NextGenerationEU ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### 3/ La mobilisation des leviers de modernisation offerts par les nouvelles technologies
 
@@ -232,7 +228,6 @@ Le ministère s’inscrit dans la dynamique interministérielle de réforme de l
 Enfin, un fonds dédié aux achats d’innovation, doté de 3 M€ en AE et CP pour 2023, a été créé afin de mettre en œuvre le décret n° 2021-1634 du 13 décembre 2021 relatif aux achats innovants. Ce fonds, à vocation interministérielle, sera piloté par la DAE sur la base d’appels à projets. L’objectif est de permettre aux ministères candidats d’éprouver des solutions innovantes en bénéficiant d’un budget dédié.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Gestion des finances publiques Mission 11 -->
 
 ##### Le Secrétariat général poursuivra le renforcement du dispositif ministériel de maîtrise des risques, dans le contexte de la réforme de la responsabilité des gestionnaires publics issue de l’ordonnance du 23 mars 2022, ainsi que le développement du contrôle de gestion.
 
@@ -265,7 +260,6 @@ Afin de percevoir ces droits et taxes de manière efficiente tout en rendant le 
 - la simplification et la dématérialisation des procédures internes et externes..
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques Mission Présentation stratégique de la mission PLF 2023 -->
 
 De même, la direction générale des finances publiques (DGFiP) contribuera au rétablissement des finances publiques à travers des efforts humains et budgétaires.
 
@@ -316,7 +310,6 @@ Pour la composante coût de collecte des recettes fiscales, la prévision 2023 s
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Gestion des finances publiques Mission 13 -->
 
 Précisions méthodologiques
 
@@ -365,7 +358,6 @@ Le recouvrement des recettes publiques s’appuie notamment sur le développemen
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques Mission Présentation stratégique de la mission PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -440,7 +432,6 @@ Au numérateur, figurent les encaissements réalisés au titre des amendes forfa
 Le dénominateur comprend les amendes forfaitaires encaissées ainsi que les prises en charge retraitées d’amendes forfaitaires majorées issues des amendes forfaitaires non payées et les prises en charge des autres amendes forfaitaires majorées et condamnations pécuniaires, diminuées des annulations portant sur ces prises en charge. Compte tenu du cycle de vie des amendes, l’indicateur est calculé sur une période de référence de deux ans. Il ne prend en compte dans son calcul ni les amendes transport, y compris au stade majoré, dans la mesure où la fraction payée spontanément par les usagers auprès des transporteurs publics (c’est-à-dire en amont de l’émission du titre majoré) n’est pas connue de l’État, ni le forfait de post-stationnement, qui n’est pas à strictement parler une amende mais constitue une redevance domaniale.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Gestion des finances publiques Mission 15 -->
 
 - Sous-indicateur « taux brut de recouvrement des produits locaux (hors fiscalité et dotations) de l’exercice N-1 au 31 décembre N »
 
@@ -489,7 +480,6 @@ Le résultat de l’indicateur reposera pour une part de plus en plus importante
 En l’absence de visibilité à ce stade sur l’évolution de l’économie, et dans la mesure où cet indicateur porte sur le recouvrement des créances de l’année N, la cible est maintenue à un haut niveau (> 99 %).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques Mission Présentation stratégique de la mission PLF 2023 -->
 
 - Sous-indicateur « Taux de paiement des amendes »
 
@@ -508,7 +498,6 @@ Par ailleurs, en raison de l’impact très aléatoire et erratique que produise
 Compte tenu des bons résultats obtenus au cours des dernières années, il a été décidé d’actualiser la cible 2022 à 98 % et de maintenir cet objectif sur la période 2023-2025. Au niveau de performance désormais atteint, les marges de manœuvre apparaissent plus limitées. La DGFiP continuera pour autant d’œuvrer à la dématérialisation des actes de poursuite, facteur d’accélération des délais d’exécution des procédures et donc d’amélioration de l’efficience des poursuites, ainsi qu’à la fiabilisation des données relatives aux débiteurs, qui facilite le recouvrement ultérieur des titres de recettes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Gestion des finances publiques Mission 17 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -568,7 +557,6 @@ Compte tenu des bons résultats obtenus au cours des dernières années, il a é
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -646,10 +634,8 @@ Compte tenu des bons résultats obtenus au cours des dernières années, il a é
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Gestion des finances publiques Mission 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Gestion des finances publiques Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -696,7 +682,6 @@ Compte tenu des bons résultats obtenus au cours des dernières années, il a é
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -725,7 +710,6 @@ Après la mise en œuvre du prélèvement à la source de l’impôt sur le reve
 La démarche d’unification du recouvrement fiscal autour de la DGFiP sera poursuivie avec la poursuite du transfert à la DGFIP de taxes recouvrées par la Direction générale des Douanes et des Droits indirects (DGDDI) ou affectés directement à certains opérateurs. Elle garantira un recouvrement plus efficient, avec une consolidation de la notion d’interlocuteur fiscal unique pour les entreprises, et fera de la DGFIP l’acteur principal de l’État en matière de recouvrement et de contrôle. Au-delà, la DGFiP poursuivra sa participation à la mise en place du portail commun du recouvrement fiscal et social partagé entre les trois administrations concernées, ACOSS, DGDDI, et DGFiP.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Présentation stratégique Programme n° 156 23 -->
 
 Pour les collectivités locales, afin de simplifier la production des états comptables, d’améliorer la lisibilité de l’information financière, de fiabiliser les données comptables et de constituer un meilleur outil de gestion pour les exécutifs locaux, l’expérimentation du compte financier unique (CFU) sera poursuivie avec l’objectif que le CFU devienne, à partir de 2024, la nouvelle présentation des comptes locaux pour les élus et les citoyens.
 
@@ -746,7 +730,6 @@ La transformation numérique restera au cœur de la stratégie de la DGFIP, en s
 Le partenariat de la DGFIP avec de grandes entreprises ainsi que l’accompagnement des PME seront amplifiés. La conduite du changement auprès des agents et des entreprises sera renforcée, pour enraciner la relation de confiance et la culture de l’accompagnement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation stratégique PLF 2023 -->
 
 Après le succès du ciblage des contrôles permis par le datamining, les efforts en matière de lutte contre la fraude porteront principalement sur le développement des partenariats dans le domaine de la coopération internationale, ainsi que sur la détection et la répression des fraudes nouvelles et de certaines fraudes ciblées. Ainsi, les contrôles seront davantage ciblés en fonction des enjeux, ce qui conduira à leur allégement pour la majorité des entreprises, dans le cadre de la relation de confiance et d’accompagnement susmentionnée.
 
@@ -783,7 +766,6 @@ Le pilotage de cette transformation sera renforcé, notamment s’agissant du di
 ##### INDICATEUR 3.1 : Taux d'intervention et d'évolution de la productivité
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -808,7 +790,6 @@ La lutte contre la fraude fiscale vise à appréhender l’ensemble des manqueme
 Le traitement des dépenses publiques s’appuie sur l’optimisation des circuits de la dépense liée à la commande publique. La DGFiP poursuit la réorganisation des structures en charge de cette mission, en généralisant progressivement les rapprochements entre les services facturiers de la sphère de l’État et les centres de services partagés. Les centres de gestion financière nés de ces rapprochements s’inscrivent dans une démarche plus large que le seul cycle de la dépense. Ils permettront de fluidifier la chaîne de la dépense et d’accroître son efficacité. L’indicateur « Traitement des dépenses publiques » (1.2) permet de mesurer le déploiement de ces nouveaux services à travers le sous-indicateur « Nombre de centres de gestion financière mis en place » (1.2.1).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’amélioration de l’accessibilité à la norme fiscale traduit les efforts réalisés par l’administration pour assurer, dans les meilleurs délais, la mise en œuvre des dispositions fiscales adoptées par le Parlement. Sa mesure est réalisée par l’indicateur « Délais de production des textes réglementaires et de la doctrine fiscale opposable à l’administration  » (1.4), à travers le sous-indicateur « Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l’entrée en vigueur du texte appliqué » (1.4.2) qui retient le pourcentage d’instructions fiscales publiées au Bulletin Officiel des Finances Publiques (BOFiP) dans le délai de six mois après l’entrée en vigueur du texte nécessitant des mesures d’application, ainsi qu’à travers le sous-indicateur « Pourcentage des textes réglementaires publiés dans le délai de 3 ou 6 mois, selon leur nature, après l’entrée en vigueur du texte auquel ils se rapportent  » (1.4.1) qui retient le pourcentage de textes réglementaires transmis au Secrétariat général du Gouvernement dans le délai de trois mois après l’entrée en vigueur du texte auquel ils se rapportent.
 
@@ -856,7 +837,6 @@ En donnant une vision plus large de l’état du recouvrement des créances suit
 Source des données : DGFiP
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 27 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -895,7 +875,6 @@ Comme rappelé ci-dessus, ce sous-indicateur est soumis à une forte volatilité
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -948,7 +927,6 @@ Le montant des dépenses fiscales réalisé en 2020 est estimé à 92,7 Md€ e
 - des mesures nouvelles, à hauteur de 0,2 Md€.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 29 -->
 
 En PLF 2022, sur 471 dépenses fiscales, 158 ont été chiffrées avec une fiabilité « très bonne » (soit 15 de plus qu’en PLF 2021), 80 avec une fiabilité « bonne », 134 avec une fiabilité « ordre de grandeur », 59 n’ont pas été chiffrées et 40 ne produisaient pas encore d’incidence budgétaire au titre de l’année 2020.
 
@@ -994,7 +972,6 @@ Source des données : DGFiP
 L’objectif de 80 % des textes réglementaires publiés dans un délai de six mois à compter de l’entrée en vigueur du texte auquel il se rapporte est fixé au regard de l’activité de la Direction de la législation fiscale dans des conditions de travail ordinaires (hors circonstances exceptionnelles et activité législative soutenue). Il tient compte du petit nombre de textes concernés et du délai non pilotable de consultations générales.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Sous-indicateur « Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l’entrée en vigueur du texte appliqué »
 
@@ -1015,7 +992,6 @@ Souhaitant fournir des informations rapides et un service de qualité à chacun 
 Les évaluations réalisées par la Direction de l’Immobilier de l’État (DIE), au bénéfice de l’État, des collectivités territoriales ou d’autres services qui ont l’obligation de la consulter avant de réaliser leurs opérations immobilières, sont un gage de transparence et participent aux efforts de bonne utilisation des deniers publics. Ces évaluations ne produisent tous leurs effets juridiques qu’à condition d’être rendues dans un délai d’un mois. Le sous-indicateur «  Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluation réglementaire adressées aux services du Domaine » (2.1.8) mesure le niveau de respect de ce délai.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 31 -->
 
 En tant que teneur des comptes publics, la DGFiP se situe au cœur des opérations qui affectent l’activité et le patrimoine de l’État, ainsi que des collectivités et des établissements publics locaux et hospitaliers. La qualité des comptes, obligation constitutionnelle, est mesurée dans le secteur public local par l’« Indicateur de pilotage comptable (IPC) » (2.2.1) issu des travaux menés par le Comité de fiabilité des comptes locaux, instance pilotée par la DGFiP et associant la Cour des comptes et les représentants des associations d’élus.
 
@@ -1047,7 +1023,6 @@ Au service de ses usagers, la DGFiP veille à l’amélioration constante de son
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1086,7 +1061,6 @@ Ce sous-indicateur adopte pour périmètre les dossiers réglementaires hors dé
 Source des données : DGFiP
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 33 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1131,7 +1105,6 @@ Par rapport à 2022, la trajectoire 2023-2025 se fonde sur :
 La trajectoire 2023-2025 est stabilisée à un haut niveau de qualité de service de 8 sur 10.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Sous-indicateur : « Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluation réglementaire adressées aux services du Domaine »
 
@@ -1183,7 +1156,6 @@ L’IPC constitue un sous-indicateur de pilotage de la qualité des comptes du s
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 35 -->
 
 Précisions méthodologiques
 
@@ -1220,7 +1192,6 @@ La création de régies d’avance permet, en outre, de payer les dépenses éli
 De plus, l’ordonnateur et le comptable peuvent choisir de déterminer contractuellement un «  délai de règlement conventionnel » fixant pour chacun d’eux le délai imparti pour réaliser leurs missions respectives.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1263,7 +1234,6 @@ La DGFiP s’engage à améliorer les conditions dans lesquelles elle exerce ses
 Une politique ambitieuse de recherche de gains d’efficacité est conduite par la DGFiP depuis plusieurs années. Elle se matérialise par son engagement en matière de dématérialisation tant au profit des usagers particuliers que des professionnels ainsi que des collectivités locales, par la poursuite d’une vaste démarche de simplification des processus et la mise en place de son nouveau réseau de proximité.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 37 -->
 
 #### INDICATEUR
 
@@ -1318,7 +1288,6 @@ La prévision 2022 est actualisée à 0,71 %, elle est en retrait par rapport �
 La cible 2025 est fixée à 0,63 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Sous-indicateur : « Taux d’intervention sur la dépense publique »
 
@@ -1335,7 +1304,6 @@ L’estimation de l’évolution de la productivité est fondée sur la hausse d
 La variation à la hausse constatée entre la cible 2022 et la cible 2023 s’explique par le cumul entre les suppressions d’emploi qui retrouvent leur niveau de 2022 (-1.7 %) et un volume de charge en augmentation par rapport à la prévision 2022 (+3.94 en 2023 contre +3.18 en 2022).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 39 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1396,7 +1364,6 @@ La variation à la hausse constatée entre la cible 2022 et la cible 2023 s’ex
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p040-t226 pages=40 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1457,10 +1424,8 @@ La variation à la hausse constatée entre la cible 2022 et la cible 2023 s’ex
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 41 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1487,7 +1452,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 43 -->
 
 ## Justification au premier euro
 
@@ -1535,7 +1499,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p044-t291 pages=44 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1576,7 +1539,6 @@ Pour le Hors Titre 2, le solde positif de 0,35 M€ en AE et en CP provient not
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 45 -->
 
 Pour 2023, le plafond d’emplois du programme 156 s’élève à 94 049 ETPT , dont 1,9 % de catégorie A+, 31,5 % de catégorie A, 41,1 % de catégorie B et 25,5 % de catégorie C.
 
@@ -1624,7 +1586,6 @@ Le plafond d’emplois a été construit sur :
 Pour l’année 2023, le schéma d’emplois se traduit par une diminution de 850  ETP, qui sera accompagnée de redéploiements d’emplois.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 L’évolution des effectifs est retracée (à périmètre constant) dans les tableaux ci-après :
 
@@ -1678,7 +1639,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de juin�
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 47 -->
 
 <!-- tableau id=p047-t246 pages=47 -->
 - **Unité** : (en ETP)
@@ -1725,7 +1685,6 @@ Le programme comprend 94 049 ETPT :
 - l’action 05 représente 10,83 % de l’ensemble des ETPT du programme,
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 - l’action 06 représente 1,05 % de l’ensemble des ETPT du programme,
 
@@ -1785,7 +1744,6 @@ Les effectifs gérés sont exprimés en effectifs physiques.
 - Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs en situation de handicap, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 49 -->
 
 - Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins en emplois et en compétences et prévision des évolutions quantitatives et qualitatives des métiers, valorisation et maintien des compétences rares, constitution d’un répertoire des métiers, anticipation des recrutements et des formations, accompagnement des projets et parcours professionnels des agents, constitution de viviers de compétences, animation de bourses aux emplois, appui méthodologique aux services dans le domaine de RH, etc.
 
@@ -1844,7 +1802,6 @@ En revanche ne sont pas comptabilisés :
 Le montant prévu pour l’allocation au retour à l’emploi (ARE) est de 10,3 M€ pour 1 761 bénéficiaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1894,7 +1851,6 @@ Les personnels du programme connaissent une évolution de leur rémunération li
 La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique - hors GIPA » regroupe notamment les crédits relatifs aux rappels sur exercices antérieurs (4,4 M€), et au financement du dispositif de rupture conventionnelle (8,0 M€), ainsi qu’un dispositif exceptionnel d’accompagnement des agents les plus mobilisés par les transformations en cours (4,0 M€).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 51 -->
 
 La ligne « Prestations sociales et allocations diverses - catégorie 23 » de la rubrique « Autres variations des dépenses de personnel » comporte le financement de l’allocation d’aide au retour à l’emploi (3,0 M€) et de la mobilité durable (1,1 M€).
 
@@ -1939,7 +1895,6 @@ L’évolution du coût d’entrée de la catégorie A s’explique par le recru
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 L’enveloppe de 5.6 M€ permet le financement de mesures catégorielles (hors CAS « Pensions ») d’ores et déjà actées :
 
@@ -1983,7 +1938,6 @@ En 2021, les commandes d’ordinateurs portables se sont poursuivies, dans la co
 Pour 2022 et 2023, le coût devrait rester stable compte tenu du maintien du niveau d’investissement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 53 -->
 
 ### Dépenses pluriannuelles
 
@@ -2031,7 +1985,6 @@ Ces obligations feront l’objet d’une entrée en vigueur progressive en tenan
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -2081,7 +2034,6 @@ La DGFiP poursuivra les travaux d’adaptation engagés en 2022 s’agissant des
 La DGFiP et l’AIFE mettront en place, en étroite collaboration, une démarche d’accompagnement des entreprises vers la réforme, notamment avec une phase pilote qui s’engagera en janvier 2024 et s’achèvera en juin 2024.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 55 -->
 
 ##### FICOBA3
 
@@ -2140,7 +2092,6 @@ A ce stade l’avancement du projet est nominal.
 L’évolution du coût s’explique par l’actualisation de son mode de calcul, suite à la saisine en août 2021, de la direction interministérielle du numérique (DINUM) au titre de l’article 3 du décret 2019-1088. Le coût de FICOBA3 avait alors été évalué à 17,4 M€. A la suite de l’avis rendu par la DINUM, une actualisation a intégré les coûts d’accompagnement du changement (+3,1 M€) ainsi qu’une année supplémentaire de fabrication (+5,8 M€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 ##### FONCIER INNOVANT
 
@@ -2185,7 +2136,6 @@ Le coût total du projet inclut deux années de fonctionnement.
 Il n’a pas évolué depuis son lancement en 2020 compte tenu de la stabilité du périmètre défini au départ. Le projet doit s’achever courant 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 57 -->
 
 ##### GÉRER MES BIENS IMMOBILIERS - GMBI
 
@@ -2242,7 +2192,6 @@ En 2022 et 2023, il apportera :
 Le coût complet a été réévalué à 24,9 M€ en mars 2021, lors de la saisine de la direction interministérielle du numérique (DINUM) au titre de la procédure article 3 du décret 2019-1088. L’augmentation du coût prévisionnel du projet GMBI résulte de l’extension du périmètre du projet (intégration des taxes d’urbanisme), de la valorisation de certains modules complémentaires (impositions correctives et contentieux notamment), et de coûts annexes (campagne de communication, formations…).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 ##### NRP - NOUVEAU RÉSEAU DGFIP
 
@@ -2299,7 +2248,6 @@ La réécriture iso-fonctionnelle de l’application PAY vise à assurer les obj
 La réécriture de cette application a débuté en 2015 et se poursuivra jusqu’en 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 59 -->
 
 <!-- tableau id=p059-t156 pages=59 -->
 - **Titre** : La gouvernance du projet PAYSAGE, conduite avec la DINUM depuis septembre 2016, contribue à la sécurisation de sa trajectoire et de son déploiement.
@@ -2354,7 +2302,6 @@ Ce projet, dont le déploiement progressif est prévu entre 2021 et 2025, permet
 - mettre à disposition des directions du contrôle fiscal des outils de pilotage de leurs activités.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p060-t130 pages=60 -->
 | Année de lancement du projet | 2018 |
@@ -2406,7 +2353,6 @@ Les gains, attendus dès la première phase, portent sur :
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 61 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -2432,7 +2378,6 @@ Les gains, attendus dès la première phase, portent sur :
 Compte tenu de la complexité du projet, de premiers modules sur la gestion des créances des particuliers ont été expérimentés depuis 2021. L’analyse de ces expérimentations conduit à des travaux d’adaptation et d’amélioration des outils nécessitant une nouvelle définition du calendrier du projet. Une feuille de route globale précisera alors les modalités de déploiement des fonctionnalités des différents modules (recouvrement des créances des particuliers, des amendes, recouvrement amiable/forcé).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2470,7 +2415,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2022 est
 Le montant des restes à payer au 31 décembre 2022 concerne des dépenses ne permettant pas, au regard de leur objet, une gestion en AE et en CP sur la même année. Il s’agit d’opérations pouvant nécessiter une mobilisation importante d’AE et rendant nécessaire d’engager la totalité des AE (dont la couverture par des crédits de paiement s’effectuera les années suivantes).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 63 -->
 
 Il s’agit en particulier :
 
@@ -2497,7 +2441,6 @@ Il s’agit en particulier :
 En outre, l’évolution depuis la gestion 2019 des règles de gestion comptable et budgétaire des baux qui nécessite d’engager la totalité des AE dès la prise à bail, impacte également le solde des engagements non couverts par des paiements. A ce titre, il convient de souligner pour la gestion 2022, une prise à bail en Île-de-France d’un montant de 77 M€ afin de reloger trois directions nationales en charge du contrôle fiscal.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2533,7 +2476,6 @@ L’activité de contrôle s’inscrit dans une stratégie nationale articulée 
 - assurer un recouvrement optimal.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 65 -->
 
 EFFECTIFS
 
@@ -2586,7 +2528,6 @@ Les budgets de la DGE et DVNI sont structurés autour de quatre domaines :
 - Fonctionnement courant : à hauteur de 0,6 M€ en AE et en CP, ce poste regroupe diverses dépenses telles que les frais de transport, les dépenses de sécurité, de fourniture, d’action sociale ou encore de formation.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 #### ACTION (19,8 %)
 
@@ -2626,7 +2567,6 @@ Afin d’inciter les contribuables à régulariser spontanément leur situation,
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 67 -->
 
 Les emplois affectés à l’action n° 02 « Fiscalité des PME » correspondent :
 
@@ -2670,7 +2610,6 @@ Ces dépenses se répartissent comme suit :
 - la part des dépenses informatiques des services centraux directement rattachables à cette action, soit 59,7 M€ en AE et 45,30 M€ en CP.L’augmentation des crédits ouverts doit permettre à la DGFiP de renforcer son action en matière de recouvrement et de contrôle, et d’accompagnement des entreprises.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 Ces crédits se ventilent selon trois domaines d’activités :
 
@@ -2710,7 +2649,6 @@ Les crédits sont dédiés à des dépenses informatiques de centrale d’acquis
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 69 -->
 
 L’action n° 03 correspond à l’assiette, au recouvrement et au contrôle des différentes recettes fiscales émanant essentiellement des particuliers.
 
@@ -2737,7 +2675,6 @@ Dans le domaine de la fiscalité directe locale, la DGFiP s’engage également 
 Le premier volet de ce projet, relatif à la consultation des biens immobiliers bâtis, a été lancé début août 2021. Le deuxième volet ouvrira à la fin de l’automne 2022, avec la dématérialisation des déclarations foncières des propriétés bâties et la gestion des taxes d’urbanisme (transférée du ministère de la Transition écologique) à la DGFiP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 Le troisième volet, qui sera opérationnel début janvier 2023, fait suite à la réforme de la taxe d’habitation, tout en ayant vocation à s’intégrer dans le cadre de la future révision des valeurs locatives des locaux d’habitation (collecte des loyers en vue d’élaborer les grilles tarifaires et les nouveaux paramètres d’évaluation des locaux d’habitation).
 
@@ -2778,7 +2715,6 @@ Les emplois affectés à la « Fiscalité des particuliers et fiscalité direct
 - aux personnels chargés des missions cadastrales des particuliers dans les CDIF et au service de la documentation nationale du cadastre (SDNC) ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 71 -->
 
 - aux personnels des centres d’encaissement, des centres prélèvement service, des ESI, de la direction des créances spéciales du Trésor (DCST), de la direction des impôts des non-résidents (DINR), des DSCF (ou DIRCOFI) ;
 
@@ -2824,7 +2760,6 @@ DÉPENSES D’INVESTISSEMENT (13,6 M€ en AE et 16,7 M€ en CP)
 Ces crédits sont dédiés à des dépenses informatiques de centrale d’acquisition de matériel de type serveurs, de logiciels ou d’achat de prestations.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 #### ACTION (8,9 %)
 
@@ -2856,7 +2791,6 @@ Le déploiement d’une nouvelle approche du contrôle sélectif de la dépense 
 Dans ce cadre, la DGFiP a pour mission de s’assurer, en application de la Constitution et de la loi organique relative aux lois de finances, que les comptes de l’État sont réguliers, sincères et donnent une image fidèle de son patrimoine et de sa situation financière. À ce titre, elle doit s’assurer du respect des procédures ainsi que diffuser les normes de contrôle interne comptable pour l’ensemble des ministères.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 73 -->
 
 Les principaux axes d’amélioration mis en œuvre par la DGFiP sont :
 
@@ -2903,7 +2837,6 @@ S’y ajoutent également les personnels des services de contrôle budgétaire e
 Les emplois affectés à l’action n° 05 « Gestion financière de l’État hors fiscalité » s’élèvent à 10 189 ETPT et mobilisent 10,56 % du total des crédits de titre 2 du programme.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p074-t156 pages=74 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2949,7 +2882,6 @@ DÉPENSES D’INVESTISSEMENT (3,1 M€ en AE et 4,1 M€ en CP)
 Ces crédits correspondent à des dépenses consacrées aux « services applicatifs métiers » de la gestion publique directement rattachables à cette action (gestion budgétaire et comptable de l’État, pensions, paye et gestion du domaine de l’État), notamment les achats de matériels et de logiciels.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 75 -->
 
 #### ACTION (1,0 %)
 
@@ -2999,7 +2931,6 @@ Ils correspondent aux effectifs du service des retraites de l’État (SRE), à 
 L’action n° 06 mobilise 985 ETPT et 1,03 % du total des crédits de titre 2 du programme.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p076-t204 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3028,7 +2959,6 @@ Ces crédits regroupent :
 Enfin, ces crédits financent la poursuite des projets majeurs du SRE comme l’ENSAP (Espace Numérique Sécurisé de l’Agent Public), le CIR (compte individuel retraite) et le RGCU (répertoire général des carrières uniques).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 77 -->
 
 ##### Les attributions de produits et fonds de concours (0,56 M€)
 
@@ -3066,7 +2996,6 @@ Cinq principaux axes de progrès sont poursuivis en matière de recouvrement des
 La DGFiP définit, en relation avec ses partenaires institutionnels (DGCL ; DGOS ; etc.) la réglementation budgétaire et comptable des collectivités ainsi que des organismes publics locaux. Le réseau de ses comptables assure la tenue quotidienne des comptabilités publiques locales et met ses informations à la disposition permanente des ordonnateurs à des fins de suivi budgétaire et patrimonial régulier.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 La DGFiP accompagne la certification des comptes des établissements publics de santé, particulièrement affectés par la crise sanitaire, et suit l’expérimentation de la certification des comptes locaux de 25 collectivités, pilotée par la Cour des comptes. Après un premier exercice d’intervention des commissaires aux comptes sur les comptes 2020, l’expérimentation s’est poursuivie en 2022 sur les comptes 2021. Parallèlement, dans la perspective d’un déploiement, à terme, de l’exercice de certification des comptes des collectivités les plus importantes, la DGFiP pilote deux dispositifs expérimentaux (attestation de fiabilité ; synthèse de la qualité des comptes) auprès de collectivités volontaires.
 
@@ -3103,7 +3032,6 @@ L’action relative à la « Gestion financière du secteur public local hors f
 L’action n° 07 comptabilise 17 897 ETPT et mobilise 18,43 % du total des crédits de titre 2 du programme.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 79 -->
 
 <!-- tableau id=p079-t156 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3143,7 +3071,6 @@ DÉPENSES D’INVESTISSEMENT (1,8 M€ en AE et 3,1 M€ en CP)
 Ces crédits d’investissement correspondent principalement aux dépenses informatiques prévues pour le projet HELIOS dans le cadre notamment de la poursuite de la dématérialisation.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,6 %)
 
@@ -3185,7 +3112,6 @@ Ces missions sont principalement exercées dans les directions régionales et d�
 L’action n° 08 mobilise 733 ETPT et 0,74 % du total des crédits de titre 2 du programme.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 81 -->
 
 <!-- tableau id=p081-t156 pages=81 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3227,7 +3153,6 @@ L’action n° 09 regroupe les crédits des fonctions transversales et des dép
 - l’ensemble des dépenses indivises mises en œuvre dans le réseau de la DGFiP sur les titres 3 (dépenses de fonctionnement) et 5 (dépenses d’investissement), qu’il s’agisse de dépenses liées aux locaux, au fonctionnement des services, aux frais de justice ou aux dépenses informatiques. Les possibilités d’affectation directe des dépenses en cause sur une seule action de politique étant, par construction, limitées dans un tel réseau, les dépenses indivises représentent une part importante des moyens des titres 3 et 5 du programme. Afin d’assurer toute la lisibilité et transparence requises, la ventilation de ces dépenses indivises est assurée dans le cadre de l’analyse des coûts des actions.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : EFFECTIFS
@@ -3277,7 +3202,6 @@ Les financements immobiliers répondent à l’objectif prioritaire d’achèvem
 La poursuite de la réorganisation territoriale se concrétise également par la mise en œuvre en 2023 d’une quarantaine de projets de relocalisation de services actuellement situés en Île-de-France et dans les grandes métropoles vers des territoires ruraux et péri-urbains.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 83 -->
 
 Par ailleurs, les accueils des services des impôts des particuliers (SIP) conservés dans le cadre du NRP donneront lieu à des opérations de réaménagement, qui s’étaleront sur plusieurs années .
 
@@ -3322,7 +3246,6 @@ Les crédits immobiliers regroupent principalement :
 - les frais bancaires,(34 M€ en AE et 33 M€ en CP). Ces frais comprennent notamment les coûts liés au prestataire monétique de la Banque de France, au fonctionnement du service de paiement de proximité auprès des buralistes agréés ainsi que ceux liés à la prise en charge des opérations d’approvisionnement/dégagement de fonds des comptables publics et de leurs régisseurs.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 3) les dépenses informatiques (244 M€ en AE et 253 M€ en CP).Le programme 156 bénéficie en 2023 d’une enveloppe de crédits substantiellement accrue qui doit permettre notamment :
 
@@ -3371,7 +3294,6 @@ Les crédits pour les télécommunications (20 M€ en AE et 32 M€ en CP) do
 4) les charges de fonctionnement courant (78 M€ en AE et 76 M€ en CP)°. Ces crédits comprennent en particulier l’enveloppe de crédits finançant la participation croissante de la DGFiP au fonctionnement du réseau «  France Services ».
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 85 -->
 
 ##### Les attributions de produits et fonds de concours (0,76 M€)
 
@@ -3421,7 +3343,6 @@ La DLF poursuit trois grandes missions :
 - contribuer à l’élaboration de la norme fiscale au niveau international. Cela comprend :le suivi des projets de règlements et directives européennes ;le conseil du Gouvernement sur les aspects fiscaux des évolutions institutionnelles de la construction européenne ;la représentation de la France dans les instances fiscales internationales multilatérales et lors des négociations et du suivi des conventions fiscales bilatérales.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p086-t150 pages=86 -->
 - **Titre** : EFFECTIFS
@@ -3472,7 +3393,6 @@ DÉPENSES D’INTERVENTION (0,42 M€ en AE et en CP)
 La DGFiP représente la France dans les négociations internationales sur la fiscalité. Elle participe très activement aux travaux, conduits au sein de l’Organisation de coopération et de développement économiques (OCDE) et de l’Union européenne (UE), qui portent notamment sur le renforcement des outils de coopération administrative (en particulier les différents échanges de renseignements sur demande et automatiques entre États), la lutte contre l’optimisation fiscale des entreprises, la concurrence fiscale dommageable, la fraude et l’évasion fiscales, les travaux visant la convergence fiscale et l’harmonisation de la fiscalité, ou encore ceux relatifs à l’adaptation de la fiscalité aux enjeux posés par l’économie numérique.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 87 -->
 
 La DGFiP est notamment fortement impliquée au sein du cadre inclusif créé par l’OCDE à la demande du G20 pour la mise en œuvre du plan d’action relatif à la lutte contre l’érosion des bases fiscales et les transferts de bénéfices (projet BEPS – Base erosion and profit shifting) et participe activement à la négociation d’un accord réformant la fiscalité internationale articulé autour de deux piliers. Le premier pilier redéfinit les règles de répartition de l’impôt des grandes entreprises multinationales, de sorte que ces entreprises acquittent leur juste part de l’impôt quelles que soient les juridictions où elles exercent leurs activités et réalisent des bénéfices. Le deuxième pilier vise à assurer un niveau minimum effectif d’imposition pour l’ensemble des grandes entreprises multinationales.
 
@@ -3495,7 +3415,6 @@ En 2023, la DGFiP maintiendra donc son haut niveau d’investissement dans les n
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3534,7 +3453,6 @@ Dans une logique d’amélioration continue de la qualité de l’information bu
 La modernisation de l’information budgétaire se poursuit également par la mise à jour annuelle et l’enrichissement de la plateforme de visualisation des données issues du dispositif de performance. Cet outil, développé par le Secrétariat général pour la Direction du Budget, présente désormais de manière graphique, interactive et synthétique, les résultats de trente-deux missions du budget de l’État en matière de performance de la dépense publique, et intègre l’ensemble des indicateurs les plus représentatifs de chaque mission du dispositif.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Présentation stratégique Programme n° 218 91 -->
 
 La publication d’une troisième édition enrichie du rapport sur l’impact environnemental du budget de l’État, incluant le « budget vert », annexé au projet de loi de finances 2023, permettra d’affiner la connaissance de la contribution du budget de l’État aux politiques environnementales menées par le Gouvernement conformément aux engagements internationaux de la France. Dans le but de renforcer la lisibilité de ces informations, une plateforme de visualisation des données du « budget vert » a été publiée en mai 2022 et sera actualisée chaque année à l’aide des données du rapport.
 
@@ -3565,7 +3483,6 @@ Les moyens nouveaux alloués à Tracfin permettront de :
 Les moyens de la Commission interministérielle de coordination des contrôles seront également accrus, afin de piloter l’audit de l’utilisation des fonds européens structurels et d’investissement et de la Facilité pour la reprise et la résilience (instrument du plan de relance européen « NextGenerationEU »). Ils permettront de développer un outil de gestion des risques permettant, outre l’enregistrement des résultats des audits de l’année précédente, l’identification des risques par l’exploitation automatisée des résultats et le suivi des recommandations ou évolutions attendues par l’autorité d’audit pour maîtriser ces risques, ces travaux étant jusqu’alors effectués manuellement.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation stratégique PLF 2023 -->
 
 Par ailleurs, le Contrôle général économique et financier s’est engagé dans un chantier de transformation pour se recentrer sur son cœur de métier, à savoir le contrôle des organismes du secteur public. Son évolution, actée par le décret n° 2022-645 du 25 avril 2022, s’articule avec la réforme et le renforcement de l’audit interne du ministère, à travers la création d’un service d’audit ministériel rattaché à l’Inspection générale des finances.  Celle-ci voit ses moyens accrus en 2023 pour accompagner le développement de ses missions d’audit, de conseil et d’évaluation des politiques publiques.
 
@@ -3602,7 +3519,6 @@ Par ailleurs, le ministère poursuivra le déploiement de son plan managérial m
 Enfin, le ministère s’est pleinement investi pour l’accueil des apprentis dans le cadre, notamment, du renforcement des plans d’actions gouvernementaux en faveur des jeunes (doublement des apprentis du ministère, soutien à la création d’une amicale des apprentis). Dans ce cadre, l’Institut de la Gestion publique et du développement économique (IGPDE), en tant qu’opérateur de formation des agents en poste dans l’administration centrale du ministère, prend en charge financièrement le coût de formation des apprentis en administration centrale. Le renforcement des moyens alloués à l’IGPDE en 2023 permettra ainsi d’assurer le financement de la formation des apprentis et d’accompagner la montée en charge de cette politique publique.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Présentation stratégique Programme n° 218 93 -->
 
 ##### b) L’innovation au service des usagers et de la modernisation des outils de travail des agents
 
@@ -3621,7 +3537,6 @@ Parmi les leviers identifiés, le ministère poursuivra les actions pour renforc
 Ce levier s’inscrit en cohérence avec les démarches de maîtrise des risques, formalisée dans un plan d’actions ministériel 2022-2023, d’une part, et le renforcement du contrôle et de l’audit internes, d’autre part. Ces démarches permettent la mise en œuvre des obligations et l’atteinte des objectifs de la réforme de la responsabilité des gestionnaires publics issue de l’ordonnance du 23 mars 2022 et de la stratégie interministérielle définie par le décret n° 2022-634 du 22 avril 2022 relatif au contrôle et à l’audit internes de l’État. Elles se traduiront ainsi en particulier par une augmentation des effectifs dédiés au contrôle interne et la mise en place d’une fonction conformité au sein du Secrétariat général, et la réforme de l’audit ministériel désormais rattaché à l’Inspection générale des finances (voir supra).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation stratégique PLF 2023 -->
 
 L’amélioration de l’efficacité des fonctions support passe également par la mise en place de processus  automatisés au sein du service des ressources humaines du Secrétariat général (gestion administrative, paye, facturation). Ainsi le ministère initie un projet reposant sur l’introduction d’un outil d’analyse de données (Robotic Process Automation) pour une quinzaine de processus pré-identifiés, qui permettra par exemple l’automatisation d’extractions et de contrôles ciblés et le reporting systématisé de dossiers sensibles sujets à un précompte (maternité, jours de carence, demi-traitement). Son objet est la suppression de tâches répétitives à faible valeur ajoutée, la réduction de la durée de cycle d’un processus, ainsi que la sécurisation et l’amélioration de la qualité de la production. Le gain attendu repose sur une meilleure flexibilité (travail des robots hors heures ouvrées, adaptation aux fluctuations de la demande et aux pics d’activité) et un redéploiement des effectifs sur des fonctions de contrôle et d’expertise plus qualitatives.
 
@@ -3652,7 +3567,6 @@ Enfin, dans le domaine immobilier, l’effort de rationalisation de l’utilisat
 ##### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 95 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3689,7 +3603,6 @@ Mode de calcul   : La mesure porte sur la satisfaction à l’égard de l’ens
 L’élargissement du périmètre de l’indicateur entre 2020 et 2021 a eu pour effet de diminuer le taux de satisfaction. En 2021, le Parlement, destinataire traditionnel de l’enquête, démontre en effet un taux de satisfaction (87  %) supérieur de 4 points à celui des ministères (83 %) et de 8 points à celui de la Cour des comptes (79 %), nouvellement intégrés au périmètre. Le niveau record atteint en 2020 (95 %) n’est par conséquent pas atteignable à court-terme. Il est par ailleurs anticipé une légère baisse du taux de satisfaction du Parlement en raison du renouvellement d’une partie de l’Assemblée nationale et du temps nécessaire à la prise en main des documents budgétaires, ainsi que cela avait été observé au début de la précédente législature.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLF 2023 -->
 
 Les cibles 2023-2025 font donc apparaître une hausse graduelle de 86 % à 88 %, à un niveau certes inférieur à celui de 2020 mais nettement supérieur au taux de satisfaction moyen observé sur la période 2012-2021 (83  %). L’amélioration continue des outils destinés à informer le Parlement, les ministères et la Cour des comptes (renforcement de la qualité de l’information budgétaire, visualisation en ligne des données de la performance et des données du budget vert…) doit permettre de faire progresser à nouveau le taux de satisfaction.
 
@@ -3736,7 +3649,6 @@ Précisions méthodologiques
 Source des données  : AIFE
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 97 -->
 
 Mode de calcul  : l’indicateur de performance de l’AIFE est élaboré à partir d’enquêtes de satisfaction (questionnaire informatisé) selon une périodicité annuelle2017. Ces enquêtes se déroulent auprès d’un panel d’utilisateurs représentatifs des différents types de partenaires et utilisateurs (maîtres d’ouvrages, utilisateurs de lasphère publique et utilisateurs externes).
 
@@ -3779,7 +3691,6 @@ Source des données :
 Les données sont issues du Secrétariat général pour les données relatives à la prestation « restauration », de l’Association pour le logement du personnel des administrations financières (ALPAF)pour la mise en œuvre de la prestation «  aide au logement », et de l’Association éducation plein air finances pour la mise en œuvre de la prestation « vacances enfants ». Chacune des deux associations, qui disposent d’un droit exclusif, sont liées au ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique par une convention d’objectifs, de moyens et de performance.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLF 2023 -->
 
 Mode de calcul des sous-indicateurs :
 
@@ -3806,7 +3717,6 @@ Les leviers d’action identifiés pour contribuer à la maîtrise des coûts de
 La massification et la mutualisation des achats portées par la Direction des Achats de l’État (DAE), associées aux évolutions d’organisation et de processus, permettent d’accroître les économies réalisées chaque année, d’améliorer la politique d’achat de l’État et de faire monter en compétences les acheteurs publics.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 99 -->
 
 ##### L’efficience de la gestion immobilière
 
@@ -3851,7 +3761,6 @@ Afin d’évaluer la performance achat globale nette sur la totalité des projet
 En 2021, un ralentissement de la dynamique des économies pour les ministères est constaté, dans le contexte du prolongement de l’effet de la crise sanitaire sur l’activité des services, combiné à une réduction des achats d’urgence par rapport à 2020. Le temps d’appropriation du nouvel outil SI Appach en première année pleine d’exercice explique également en partie cette inflexion. La performance des établissements publics a quant à elle continué de progresser à la faveur de projets d’investissements importants.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR transversal *
 
@@ -3900,7 +3809,6 @@ Compte tenu de la crise sanitaire et des incertitudes quant à l’évolution de
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 101 -->
 
 Précisions méthodologiques
 
@@ -3935,7 +3843,6 @@ Alors que ce ratio est passé de 13,2 m² en 2017 à 12,4 m² en 2020, des pro
 En raison du vieillissement naturel du parc domanial, le résultat de ce ratio devrait se maintenir à un niveau relativement important notamment en raison de l’engagement de travaux de mise en conformité et plus généralement d’investissements immobiliers lourds dont la réalisation avait été différée dans un contexte budgétaire particulièrement contraint.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3980,7 +3887,6 @@ En raison du vieillissement naturel du parc domanial, le résultat de ce ratio d
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Présentation des crédits et des dépenses fiscales Programme n° 218 103 -->
 
 <!-- tableau id=p103-t226 pages=103 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4047,10 +3953,8 @@ En raison du vieillissement naturel du parc domanial, le résultat de ce ratio d
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 105 -->
 
 ## Justification au premier euro
 
@@ -4088,7 +3992,6 @@ En raison du vieillissement naturel du parc domanial, le résultat de ce ratio d
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p106-t136 pages=106 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4134,7 +4037,6 @@ Les transferts de crédits hors titre 2 correspondent aux transferts suivants :
 Pour 2023, le plafond d’emplois du programme s’élève à 4 881 ETPT, dont 16,2 % d’agents de catégorie A+, 46,7 % de catégorie A, 28,4 % de catégorie B et 8,7 % de catégorie C.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 107 -->
 
 La part des catégories B et C est en diminution entre 2022 et 2023 au profit des catégories A+ et A. Cette évolution s’explique par la ré-internalisation des prestations de conseil, notamment de conseils en organisation et stratégie et d’assistance à maîtrise d’ouvrage informatique, par le renforcement des fonctions d’audit, de contrôle interne et de maîtrise des risques au sein du ministère et par le rôle croissant des autorités de contrôle et régulation rattachées au programme, notamment dans le domaine de la lutte contre les circuits financiers clandestins, le blanchiment de capitaux et le financement du terrorisme, pour lesquels les missions sont principalement exercées par des agents de catégories A.
 
@@ -4177,7 +4079,6 @@ Le plafond d’emplois a été construit sur les hypothèses suivantes :
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 Le schéma d’emplois se traduit par une hausse de +181 ETP.
 
@@ -4217,7 +4118,6 @@ Les autres entrées prévues, au nombre de 509, sont constituées de détachemen
 Les dates moyennes d’entrées sont estimées comme intervenant au mois de juin pour l’ensemble des agents de catégories A+, A, B et C.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 109 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4284,7 +4184,6 @@ Le programme comprend 4 881 ETPT :
 - les effectifs de l’action n° 09 correspondent à 13,6 % de l’ensemble des ETPT du programme.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p110-t136 pages=110 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -4354,7 +4253,6 @@ Il est prévu le versement de 1,6 M€ au titre de l’allocation de retour à 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 111 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique – hors GIPA » à hauteur de -4,1 M€ comprend :
 
@@ -4381,7 +4279,6 @@ Le GVT solde ressort ainsi à -1,9 M€, soit -0,5 % de la masse salariale hor
 Les montants inscrits dans la rubrique « Autres variations des dépenses de personnels » à hauteur de 3,6 M€ portent notamment sur les variations liées aux allocations pour perte d’emplois (+0,2 M€), aux indemnités de fin de contrat (+0,3 M€), aux recrutements d’apprentis (+0,1 M€) et aux allocations forfaitaires des maîtres d’apprentissage (+0,1 M€).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p112-t136 pages=112 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4427,7 +4324,6 @@ L’évolution des coûts comparée à la LFI 2022 s’explique par la mise en c
 Les crédits concourant à l’action sociale ministérielle sont présentés dans la partie « justification par action » de ce PAP (action 9).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 113 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -4459,7 +4355,6 @@ Périmètre  : les chiffres mentionnés concernent le périmètre des immeubles
 (8) Le périmètre du ratio entretien lourd / SUB s’applique au parc domanial stricto sensu, et diffère de celui retenu pour l’indicateur immobilier du volet performance de ce programme, qui s’applique à l’ensemble du parc.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -4501,7 +4396,6 @@ Projet particulièrement complexe, interconnectant les systèmes d’information
 Ce projet pluriannuel vise, au fur et à mesure de l’obsolescence des centres informatiques du ministère (45 inventoriés), à les rénover et les regrouper dans quatre centres ministériels modernisés cibles d’ici 2025. Cela permettra d’optimiser les coûts d’hébergement (immobilier, électricité, climatisation, sécurité / gardiennage). Ces centres ont également une vocation interministérielle.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 115 -->
 
 La dernière opération programmée est la rénovation et l’extension du datacentre de la DGDDI à Toulouse (DNSCE). Les éléments présentés ci-dessous correspondent aux investissements à réaliser grâce à un cofinancement de la DGDDI, du Secrétariat général du ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique (MEFSIN) et du fonds de transformation pour l’action publique (FTAP) obtenu en 2020.
 
@@ -4544,7 +4438,6 @@ Ce projet, d’un montant de 18,27 M€, est cofinancé par le programme 218 (4
 Les dépenses réalisées jusqu’en 2019 concernaient le centre d’Osny, tandis que 2020 a été l’occasion de réaliser des études à caractère général, puis 2021 des études plus spécifiques concernant le datacentre toulousain. Ces dépenses ont été financées sur le fonds de transformation ministériel du P218.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 ##### SERVICE A COMPETENCE NATIONALE TRACFIN – SIRANO
 
@@ -4591,7 +4484,6 @@ Ces difficultés ont conduit à une réorientation stratégique du projet en avr
 L’année 2023 marquera la fin du projet SIRANO en tant que tel. Outre les améliorations indispensables apportées, il offrira aussi de nouvelles opportunités, par exemple l’amélioration de la qualité des données (déjà initiée par le rapprochement des informations d’identité) et la détection automatique de phénomènes d’ampleur dans le corpus des informations détenues.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 117 -->
 
 ##### TNCP
 
@@ -4640,7 +4532,6 @@ Ses objectifs sont plus précisément :
 Le projet a bénéficié d’un financement de 9,180 M euros au titre du Fonds de transformation de l’action publique (FTAP, Titre 3, P349) en sus du programme P218. Le coût total du projet à date est donc de 16,175 M euros (9,180 + 6,995). Deux ans et demi après le début du projet, son coût total est resté stable (+0,4  %) et le financement FTAP est identique au niveau initial.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 La légère augmentation du coût total s’explique essentiellement par une augmentation des dépenses de personnel sur 2020-2021 due au pilotage de développements non planifiés, notamment l’intégration d’un nombre plus important que prévu de formulaires d’avis de publicité. L’enveloppe FTAP a été maintenue à son niveau initial par des transferts entre lignes budgétaires.
 
@@ -4675,7 +4566,6 @@ Le projet TNCP génère des gains sur la performance des achats et des gains ET
 Par ailleurs, en permettant la diffusion d’un grand nombre de données ouvertes de la commande publique, le projet TNCP améliore la transparence en la matière et favorise le développement de nouveaux services en faveur des acheteurs publics et des entreprises qui candidatent à des marchés publics.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 119 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4721,7 +4611,6 @@ Ce montant tient compte :
 Les engagements non couverts à fin 2022 relèvent à près de 60 % de dépenses immobilières et logistiques et près de 30 % de dépenses informatiques.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -4767,7 +4656,6 @@ L’action n° 02 a pour finalité de contribuer à une gestion rigoureuse et e
 Cette action est mise en œuvre par l’Inspection générale des finances (IGF), le service du Contrôle général économique et financier (CGEFI), la Commission interministérielle de coordination des contrôles (CICC), la Commission de certification des comptes des organismes payeurs des dépenses financées par les Fonds européens agricoles (CCCOP), le Conseil de normalisation des comptes publics (CNoCP), et l’Autorité nationale des jeux (ANJ). Elle intègre également les moyens de TRACFIN, de la direction des affaires juridiques du ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique (MESFIN), du service commun des laboratoires (SCL) et de l’Agence française anticorruption (AFA).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 121 -->
 
 Le remboursement des agents mis à disposition des organismes extérieurs à l’administration, dont l’activité relève du programme 218, est également retracé sur cette action.
 
@@ -4814,7 +4702,6 @@ La budgétisation 2023 permet notamment de répondre aux demandes de l’AFA afi
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 L’Autorité nationale des jeux (ANJ) s’est substituée en juin 2020 à l’Autorité de régulation des jeux en ligne (ARJEL) pour mettre en place une régulation des jeux d’argent et de hasard unifiée et cohérente, dotée de pouvoirs renforcés, et ainsi assurer une meilleure protection des joueurs. De fait, l’ANJ régule près de 80 % du marché des jeux d’argent (contre 11 % auparavant), avec l’appui du ministère de l’Intérieur s’agissant des casinos terrestres.
 
@@ -4863,7 +4750,6 @@ Ces dépenses concernent le fonctionnement récurrent du système d’informatio
 Les crédits d’investissement sont consacrés à l’évolution du portail de télé-déclaration ERMES, au  développement de projets d’infrastructure et de sécurité des systèmes d’information ayant pour objet la refonte du SI afin de construire un réseau à diffusion restreinte, de repenser le réseau secret, de prévoir un site de dévolution (secours) et de permettre le télétravail. Plusieurs projets d’investissement, ayant tous vocation à améliorer l’activité des processus métier de Tracfin, sont également financés : outils pour le département technique en charge du développement capacitaire, outils pour l’international, simplification des transmissions, détection automatique des phénomènes d’ampleur et analyses automatiques des pièces jointes des déclarations de soupçon.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 123 -->
 
 ##### DIRECTION DES AFFAIRES JURIDIQUES (5,00 M€ EN AE ET EN CP)
 
@@ -4902,7 +4788,6 @@ Le Service Commun Des Laboratoires (scl) est un service à compétence nationale
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (6,68 M€ EN AE ET 6,76 M€ EN CP)
 
@@ -4949,7 +4834,6 @@ Ces crédits regroupent :
 Les prestations de marché d’audit de la CICC recouvrent deux types de prestations : la réalisation d’audits des fonds structurels et d’investissement (FESI) d’une part, et, d’autre part, l’élaboration du résumé annuel d’audit de la Facilité pour la reprise et la résilience (FRR).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 125 -->
 
 La prestation de réalisation d’audits FESI prévue dans un marché passé en 2020 pour 4 ans, doit permettre à la CICC de faire face à la montée en puissance de l’activité d’audit couvrant la fin de la programmation 2014-2020 et la nouvelle programmation 2021-2027 (par exemple financer les audits de la nouvelle fonction comptable dévolue, à partir de la programmation 2021-2027, aux autorités de gestion).
 
@@ -4985,7 +4869,6 @@ L’acquisition et le déploiement en 2023, pour 0,15 M€, d’un outil numér
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p126-t156 pages=126 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5028,7 +4911,6 @@ Le financement des actions de communication, mises en œuvre par le service de l
 Le Service du numérique (SNUM) du Secrétariat général est issu du rapprochement en 2022 du Service de l’environnement professionnel – 1 et de la Délégation aux systèmes d’informations. Il conçoit et met en œuvre, pour les directions et services de l’administration centrale, la politique de développement des technologies de l’information, de l’informatique, de la téléphonie et du travail en réseau. Son périmètre d’activité, porté par l’UO Informatique, couvre également un périmètre ministériel sur un certain nombre de dépenses mutualisées.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 127 -->
 
 <!-- tableau id=p127-t132 pages=127 -->
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -5075,7 +4957,6 @@ En matière d’achats de postes de travail et de téléphones portables (ordiph
 La maintenance des applications est en augmentation par rapport aux années précédentes. Ces dépenses intègrent notamment la maintenance du projet Rossignol (carte agent qui permettra, d’une part, de remplacer les supports existants utilisés auprès des fournisseurs de services et, d’autre part, un accès au système d’informations qualifié RGS**, donc plus sécurisé).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p128-t140 pages=128 -->
 - **Titre** : Les projets informatiques (5,76 M€ en AE et 5,54 M€ en CP)
@@ -5124,7 +5005,6 @@ Les principaux projets annoncés pour 2023 sont articulés pour répondre au sch
 - la trajectoire d’évolution de l’hébergement et exploitation des serveurs se déroule dans une logique de modernisation et d’état de l’art du maintien en conditions opérationnelles des applications, et d’intégration progressive des technologies de conteneurisation (Devops/Kubernetes/Docker).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 129 -->
 
 - de plus, le renforcement de la menace SSI et des exigences formulées par le SGDSN en matière de sécurité amène à renforcer progressivement le panel des outils de supervision et d’audit automatique en matière de SSI.
 
@@ -5171,7 +5051,6 @@ Ces crédits recouvrent la migration de la suite Microsoft Office 2013 à la ver
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p130-t140 pages=130 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT (114,58 M€ EN AE ET 109,33 M€ EN CP)
@@ -5224,7 +5103,6 @@ Ces dépenses, caractérisées par leur hétérogénéité, correspondent à la 
 Ces crédits relèvent de dépenses d’équipement liées principalement à l’achat de véhicules au titre du renouvellement du parc automobile du ministère.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 131 -->
 
 ##### INSTITUT DE LA GESTION PUBLIQUE ET DU DÉVELOPPEMENT ÉCONOMIQUE (4,32 M€ EN AE ET 4,40 M€ EN CP)
 
@@ -5263,7 +5141,6 @@ Le SIRCOM finance également des actions de communication pour le ministère de 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 L’essentiel du budget de communication concerne les campagnes de communication (1,2 M€) dans les médias à la demande des ministres (campagne sur la marque employeur, soutien aux réformes gouvernementales), la presse et veille médias (1,5 M€)), les actions événementielles (0,9 M€ ; par exemple la semaine de développement durable), ainsi que l’hébergement, la maintenance et le référencement (0,6 M€).
 
@@ -5302,7 +5179,6 @@ Les crédits versés par le Fonds pour l’insertion des personnes handicapées 
 Sont ainsi pris en charge, conformément à loi dite Le Pors du 13 juillet 1983, des dépenses telles que le remboursement des transports domicile/travail, les aménagements immobiliers, l’achat de prothèses auditives et de fauteuils roulants. Ces crédits permettent également le remboursement à un agent de son reste à charge relatif à une avance réalisée pour des dépenses entrant dans le champ du fonds, comme l’aménagement du véhicule personnel.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 133 -->
 
 <!-- tableau id=p133-t140 pages=133 -->
 - **Titre** : DÉPENSES DIVERSES (0,63 M€ EN AE ET EN CP)
@@ -5351,7 +5227,6 @@ Le programme 218 supporte diverses dépenses de fonctionnement, notamment la con
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 Cette action regroupe les moyens affectés au pilotage des finances publiques et à plusieurs directions ou services interministériels :
 
@@ -5396,7 +5271,6 @@ Par ailleurs, sous la maîtrise d’ouvrage de la Direction générale des Finan
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 135 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (70,37 M€ EN AE ET 63,75 M€ EN CP)
 
@@ -5448,7 +5322,6 @@ Ces crédits financeront en 2023 :
 - le renforcement de la plateforme PISTE afin d’en assurer la scalabilité et la résilience compte tenu du volume croissant de sollicitations (le nombre moyen d’appels par jour est passé de 13 millions en 2020 à 19 millions sur le 1er semestre 2022).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p136-t146 pages=136 -->
 - **Titre** : Les dépenses d’investissement se répartissent comme suit :
@@ -5495,7 +5368,6 @@ Ces crédits permettront de financer :
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 137 -->
 
 <!-- tableau id=p137-t160 pages=137 -->
 - **Titre** : EFFECTIFS
@@ -5547,7 +5419,6 @@ Ces projets visent à :
 - encourager des initiatives innovantes de type startup d’État dans le cadre de l’incubateur numérique Bercy Hub s’inscrivant dans le réseau gouvernemental Béta.gouv ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 - accélérer l’offre de services numériques aux agents (automatisation des processus répétitifs (RPA), outils décisionnels partagés, etc.) ;
 
@@ -5603,7 +5474,6 @@ Dans ce cadre, la hausse des crédits prévus pour 2023 permettra de financer l�
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 139 -->
 
 <!-- tableau id=p139-t156 pages=139 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5651,7 +5521,6 @@ Les politiques d’action sociale s’adressent aux personnels en activité, à 
 - 6,90 M€ alloués aux associations socioculturelles du MEFSIN. Cette dotation intègre le versement de la rémunération des personnels détachés au sein de ces associations, mais également au sein de la coopérative du ministère ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLF 2023 -->
 
 - 7,20 M€ consacrés à l’aide à la parentalité, contribuant notamment à soutenir les politiques de promotion de l’égalité professionnelle au sein du MEFSIN. Cette intervention prend en particulier la forme de réservation de places en crèche auprès de structures externes et d’aides à la garde des enfants sous forme de chèque emploi service (CESU). L’enveloppe de crédits consacrée à cette politique est en augmentation afin de rénover et de renforcer le dispositif actuel. Dans ce cadre les caisses d’allocations familiales contribuent, sous certaines conditions, au financement de ces réservations par l’intermédiaire du fonds de concoursdédié sur le programme 218 (0,5 M€ par an) ;
 
@@ -5686,7 +5555,6 @@ Ces crédits concernent le financement des prêts sociaux.
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Facilitation et sécurisation des échanges Programme n° 302 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5725,7 +5593,6 @@ Cette stratégie se décline au travers de trois objectifs :
 Au travers de sa mission de surveillance et de contrôle des flux de marchandises et de capitaux, la DGDDI joue un rôle essentiel de lutte contre les trafics illicites. Ainsi, elle restera fortement mobilisée sur la recherche des infractions qui sont au cœur de son activité traditionnelle de lutte contre la fraude, telles que celles portant sur les produits stupéfiants, les tabacs, les armes, les contrefaçons, les mouvements illicites de capitaux, les trafics de biens culturels ou d’espèces protégées, en privilégiant la recherche des infractions les plus significatives. Au-delà de la constatation des infractions et de la saisie des marchandises litigieuses, la douane maintiendra l’effort en vue d’entraver l’action des organisations criminelles.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Facilitation et sécurisation des échanges Présentation stratégique Programme n° 302 143 -->
 
 En matière de protection des entreprises et des consommateurs, la vérification de la conformité des produits industriels et de santé comme des denrées alimentaires exige le maintien d’un niveau de contrôle élevé. La douane enrichira ainsi son action, d’une part en exerçant de nouveaux contrôles en frontière, d’autre part en étant plus présente sur la chaîne logistique à l’intérieur du territoire.
 
@@ -5750,7 +5617,6 @@ Dans un contexte marqué par une diversification et une massification croissante
 Plus largement, la DGDDI ambitionne de poursuivre l’acquisition des capacités d’exploitation de données pour les mettre au service de l’ensemble de ses métiers. Qu’il s’agisse de la lutte contre les fraudes et les trafics illicites, de l’accompagnement des entreprises du commerce international et du secteur viti-vinicole, ou encore du développement de services aux agents, notamment dans la sphère des ressources humaines, cette évolution doit permettre à la douane de simplifier et d’optimiser son mode de fonctionnement, tout en améliorant les conditions d’exercice des missions pour les agents.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Facilitation et sécurisation des échanges Programme n° 302 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5771,7 +5637,6 @@ Plus largement, la DGDDI ambitionne de poursuivre l’acquisition des capacités
 ##### INDICATEUR 3.1 : Faire de la donnée un outil central de la douane
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 145 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5808,7 +5673,6 @@ L’indicateur illustre la forte mobilisation des services de la DGDDI tant en m
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -5861,7 +5725,6 @@ Le sous indicateur « quantités de tabac saisis par les services douaniers ou 
 Les services douaniers sont ainsi fortement mobilisés sur ce secteur de fraude, tant sur le vecteur de la contrebande de masse que des trafics dits de « fourmi ».
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 147 -->
 
 Le renforcement des enquêtes douanières et des actions de contrôle des services opérationnels se sont traduits par une hausse significative de la performance dans ce domaine ces dernières années, également corrélée à l’intensification des trafics illicites, qu’il s’agisse de contrebande ou de contrefaçon des produits du tabac. Au regard du résultat exceptionnel atteint en 2021 (402 tonnes de tabacs saisies) et de l’orientation des résultats pour l’année 2022 constatée au premier semestre, la cible de cet indicateur est significativement revue à la hausse pour 2023 par rapport à 2022 (400 tonnes contre 320 tonnes). Cette cible ambitieuse impliquera le maintien d’un haut niveau de mobilisation sur cette thématique pour les années à venir.
 
@@ -5916,7 +5779,6 @@ Mode de calcul :
 Le sous-indicateur « Nombre de constatations réalisées par les services douaniers sur des flux de fret express et postal  » totalise le nombre de dossiers réalisés sur ce vecteur.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5941,7 +5803,6 @@ Les cibles pour 2023 (29 000), 2024, (29 500) et 2025 (30 000) tiennent compt
 L’accompagnement des entreprises à l’international demeure une priorité de la Douane en 2023. Afin d’améliorer l’attractivité du territoire national et de soutenir la compétitivité des entreprises, la DGDDI poursuit son engagement auprès des entreprises en offrant un cadre sécurisé et cohérent aux opérations du commerce international. Ce cadre est favorisé par la délivrance des rescrits permettant aux opérateurs de bénéficier d’une réponse de l’administration des douanes quant à l’interprétation d’un texte réglementaire ou d’une situation de fait au regard du droit fiscal. Ces rescrits sont également applicables aux opérations d’importation et d’exportation, à travers la délivrance des renseignements tarifaires contraignants, des renseignements contraignants sur l’origine ou des avis sur la valeur en douane dans le cadre du code des douanes de l’Union.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 149 -->
 
 #### INDICATEUR
 
@@ -6004,7 +5865,6 @@ Le taux est composé :
 Les modalités de diffusion de l’enquête ont évolué en 2020 afin de tenir compte des règles relatives à la protection des données personnelles (passage d’une liste de diffusion à une mise à disposition sur le site internet douane.gouv.fr). Cette évolution s’est traduite par un nombre de réponses moins important en comparaison des années antérieures.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6044,7 +5904,6 @@ Précisions méthodologiques
 Source des données  : Information du SARC
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 151 -->
 
 Mode de calcul :
 
@@ -6067,7 +5926,6 @@ Les cibles pour les trois années à venir ont été fixées en se basant sur le
 Le sous-indicateur « Nombre de cas d’usage menés dans le cadre du projet « valorisation des données » déployés » introduit au PAP 2022, tient compte pour sa cible 2023 de l’existant ainsi que des projets devant aboutir d’ici la fin de l’année 2023. Ce même raisonnement a été retenu pour les années 2024 et 2025, sur la base d’une estimation reposant sur le nombre de projets en cours et à venir.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6116,7 +5974,6 @@ Le sous-indicateur « Nombre de cas d’usage menés dans le cadre du projet «
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 153 -->
 
 <!-- tableau id=p153-t226 pages=153 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -6181,10 +6038,8 @@ Le sous-indicateur « Nombre de cas d’usage menés dans le cadre du projet «
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 155 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6211,7 +6066,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -6255,7 +6109,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 157 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6298,7 +6151,6 @@ Le plafond d’emplois a été construit sur les hypothèses suivantes :
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 Le schéma d’emplois se traduit par une diminution de -11 ETP (hors transfert d’emplois). Il n’inclut pas les promotions inter-catégorielles.
 
@@ -6344,7 +6196,6 @@ Les autres entrées prévues, au nombre de 129, sont constituées des détacheme
 Les dates moyennes d’entrée sont estimées comme intervenant en juillet pour les agents de catégorie A+, août pour les agents de catégorie A, fin août pour les agents de catégorie B et en juin pour les agents de catégorie C.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 159 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6394,7 +6245,6 @@ La rubrique « autres » réunit les services à compétence nationale de la D
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 Le programme comprend 16 572 ETPT. La répartition par action est détaillée ci-après :
 
@@ -6444,7 +6294,6 @@ La DGDDI poursuit l’adaptation de sa fonction « ressources humaines », ave
 - parallèlement, développer la dimension qualitative de la fonction RH de proximité assurée par les pôles RH des directions interrégionales.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 161 -->
 
 Pour établir le ratio gérants/gérés prévisionnel au 31 décembre 2023, il est retenu un effectif global d’effectifs gérants évalué à 409 ETP. En termes méthodologiques, il est rappelé que seuls les effectifs dont l’activité principale est consacrée à la gestion RH sont comptabilisés comme « gérants ».
 
@@ -6495,7 +6344,6 @@ Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps pl
 - les agents en congé de longue durée ou grave maladie, en congé parental, congé formation professionnelle.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p162-t136 pages=162 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6555,7 +6403,6 @@ Le montant prévu pour l’allocation d’aide au retour à l’emploi (ARE) s�
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 163 -->
 
 La ligne « autres » des dépenses débasées du socle 2022, comprend les indemnités de rupture conventionnelle (-0,70 M€), et les indemnités de télétravail (-0,9 M€), .
 
@@ -6604,14 +6451,12 @@ L’enveloppe de 8,75 M€ permet le financement des mesures catégorielles sui
 - la mesure interministérielle de revalorisation des débuts de carrière de la catégorie B.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours...) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la justification au premier euro du programme 218 « conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 165 -->
 
 ### Dépenses pluriannuelles
 
@@ -6658,7 +6503,6 @@ Il a pour ambition de tirer parti du patrimoine de données à disposition de la
 L’évolution de la durée tient essentiellement à la crise sanitaire, qui a retardé d’environ un an le début des travaux du projet.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 Le projet 3D a d’ores et déjà permis de lancer 20 cas d’usage, dont 10 ont été déployés dans les services douaniers, notamment :
 
@@ -6696,7 +6540,6 @@ Le projet est lauréat du quatrième appel à projets du FTAP (1re session) en 2
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 167 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -6724,7 +6567,6 @@ Le déploiement de l’offre fonctionnelle intégrale FRANCE SESAME est bien pla
 Compte-tenu des délais incompressibles liés à l’ouverture de la plateforme à tous les sites éligibles métropolitains et ultra-marins, la fin du projet est planifiée au plus tard pour fin 2023, avec un retard potentiel d’un an par rapport au planning initial.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6758,7 +6600,6 @@ Compte-tenu des délais incompressibles liés à l’ouverture de la plateforme 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 169 -->
 
 Le solde prévisionnel des engagements non couverts au 31 décembre 2022 est évalué à 101,5 M€. Il concerne les dépenses ne permettant pas, par nature, une gestion en AE=CP. Il s’agit en particulier :
 
@@ -6771,7 +6612,6 @@ Le solde prévisionnel des engagements non couverts au 31 décembre 2022 est év
 - des autres dépenses (16,9 M€) : ces dépenses regroupent des dépenses de fonctionnement engagées en 2022 qui feront l’objet de paiement en 2023.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -6820,7 +6660,6 @@ Les effectifs correspondant à cette action sont ceux des brigades de surveillan
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 171 -->
 
 ##### 1- DÉPENSES DE FONCTIONNEMENT : 20,2 M€ EN AE ET 20,1 M€ CP
 
@@ -6860,7 +6699,6 @@ Enfin, les crédits d’investissement de cette action permettront de poursuivre
 L’action retrace la contribution de la DGDDI à la protection des frontières terrestres, maritimes et aériennes nationales et communautaires, à la sécurisation des flux de marchandises et aux contrôles de sûreté.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 En matière de sûreté, la DGDDI exerce l’ensemble des contrôles de sûreté sur les passagers, les véhicules de tourisme, les poids lourds et le fret empruntant le tunnel sous la Manche. Elle audite et supervise les opérateurs privés chargés de la sûreté du fret aérien.
 
@@ -6903,7 +6741,6 @@ Les effectifs correspondent aux services de pilotage opérationnel des contrôle
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 173 -->
 
 ##### 1 - DÉPENSES DE FONCTIONNEMENT : 25,3 M€ EN AE ET 25,5 M€
 
@@ -6961,7 +6798,6 @@ L’action s’inscrit dans un mouvement encouragé par de l’Organisation mond
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p174-t179 pages=174 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6996,7 +6832,6 @@ Lancé en 2020, le programme import/export comprend notamment : la refonte du d
 Des travaux d’adaptation du SI Brexit (frontière intelligente, mis en service le 1er janvier 2021) au nouveau système de dédouanement Delta IE seront menés début 2023. Toujours dans l’optique d’améliorer la fluidité du trafic à la frontière, ils feront suite à ceux achevés en 2022 (avec notamment l’optimisation du processus d’appairage et son ergonomie)..
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 175 -->
 
 Pour la mise en œuvre à l’échelle de l’UE du paquet TVA e-commerce, débutée en 2020, la douane a fait le choix de développer un nouveau service en ligne – l’applicatif Delta H7 - adapté aux spécificités du dédouanement des envois de faible valeur (forte volumétrie de déclarations/an, processus de traitements douaniers spécifiques, nouvelle déclaration au format défini par le code des douanes de l’Union). Après une mise en service du 1 er lot en 2021, le lot 2 a été livré en 2022 et intègre des nouvelles fonctionnalités ou exigences réglementaires (déploiement dans les DROM, dépôt et traitement des demandes de rectification des déclarations et analyse de risque sur la déclaration anticipée). En 2023, la douane fera évoluer Delta H7, en l’adaptant aux outils de mobilité, avec la possibilité pour les agents de libérer une déclaration sous contrôle depuis un téléphone portable.
 
@@ -7038,7 +6873,6 @@ En 2023, l’action 05 supporte un transfert au profit de la DGFiP de -35 ETPT 
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p176-t179 pages=176 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7075,7 +6909,6 @@ Par ailleurs, sans attendre le transfert de la gestion de la TICPE à la DGFIP, 
 La généralisation de l’autoliquidation de la TVA à l’import en 2022, qui a impliqué une ré-ingénierie du dispositif en place au sein des applications de dédouanement Delta et la mise en ligne d’un service de restitution des bases taxables aux redevables de la TVA à l’import (service TVAI sur douane.gouv.fr), sera poursuivie dans le cadre du projet de refonte du dédouanement import. Par ailleurs, la restitution sera améliorée en 2023.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 177 -->
 
 En tant que maillon de la chaîne du recouvrement fiscal et social de l’État, la Douane a contribué en 2022 aux versions 1 et 2 du projet PortailPro.fr visant à offrir aux professionnels une vision unifiée des contributions obligatoires. Les travaux d’interconnexion au sein du portail, d’adaptation de son système d’authentification unique et d’évolution de son système comptable pour exposer des informations de recouvrement, seront complétés en 2023 par la mise à disposition de nouvelles informations.
 
@@ -7115,7 +6948,6 @@ Cette action regroupe les services dont les activités de soutien permettent l�
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p178-t190 pages=178 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7167,7 +6999,6 @@ Ces crédits regroupent :
 - la formation des agents (7,2 M€ en AE et 7,5 M€ enCP), frais de déplacements compris ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 179 -->
 
 - les frais d’affranchissement (2,8 M€ en AE et CP) ;
 
@@ -7210,7 +7041,6 @@ Le système de téléphonie fixe étant obsolète, l’infrastructure doit être
 Les travaux de refonte et modernisation de l’infrastructure de la messagerie MERCURE ont été initiés en 2021 et se prolongeront jusqu’au premier semestre 2023 en vue d’installer un site de secours sur le datacentre du ministère de l’Agriculture en cas de défaillance du site principal sur la DNSCE.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLF 2023 -->
 
 - Le développement des infrastructures (3,5 M€ en AE/CP)
 
@@ -7252,7 +7082,6 @@ Cette action regroupe l’ensemble des dépenses d’intervention pour le soutie
 L’actuel protocole d’accord 2018-2022, qui régit la majeure partie du soutien au réseau des débitants de tabac, arrive à son terme. Les modalités de la poursuite de ces aides étant à définir, le montant et la répartition des dépenses afférentes en 2023 pourraient donc évoluer.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 181 -->
 
 <!-- tableau id=p181-t156 pages=181 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

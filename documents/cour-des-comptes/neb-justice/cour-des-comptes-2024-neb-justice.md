@@ -76,7 +76,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - LES FONDS SANS PERSONNALITÉ JURIDIQUE — p. 62
@@ -108,7 +107,6 @@ Enfin, des annulations votées en loi de fin de gestion ont été significatives
 L’ensemble des annulations avait pour but de contribuer à la réduction du déficit du budget de l’État. Le ministère indique avoir rempli cet objectif à hauteur de 1,15 Md€ en AE et de 375 M€ de CP (dont 64,7 M€ de crédits de titre 2 HCAS), soit 9,5 % et 3,7 % des crédits ouverts en LFI.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Des ETPT sous-exécutés malgré l’application d’une mesure d’ajustement de vacances structurelles d’emplois
 
@@ -165,7 +163,6 @@ Enfin, la méthodologie de calcul de l’indicateur de contexte « récidive » 
 \5. (Recommandation réitérée) Revoir la méthodologie retenue pour le calcul de l’indicateur de récidive introduit dans le PAP en vue d’assurer sa cohérence avec les études statistiques du ministère et faire de cet indicateur un indicateur de performance (SG, DACG, DAP, DB).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -184,7 +181,6 @@ En dépit de ces évolutions, la mission ne constitue qu’une faible part des d
 [^1]: 1 Il ne comprend pas les juridictions administratives, dont les crédits sont inscrits au programme 165 – Conseil d’État et autres juridictions administratives de la mission Conseil et contrôle de l’État.
 
 <!-- p. 11 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 11 -->
 
 <!-- tableau id=p011-t134 pages=11 -->
 - **Titre** : crédits ouverts en LFI, CAS Pensions compris, pour 2024 à périmètre constant en M€
@@ -262,7 +258,6 @@ La mission a également bénéficié de 192 M€ en AE=CP pour financer des mesu
 Tous les programmes ont connu une augmentation de leurs crédits en AE et en CP par rapport à 2023. En 2024, les crédits de paiement en plus forte progression en pourcentage sont ceux du programme 166 – Justice judiciaire, du programme 310 – Conduite et pilotage de la politique de la justice.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En volume, la plus importante est celle du programme 107 – Administration pénitentiaire. Celle-ci continue de bénéficier de la plus forte progression des AE, en volume comme en pourcentage, ce qui traduit le déploiement du programme de construction de nouveaux établissements pénitentiaires (plan 15 000).
 
@@ -283,7 +278,6 @@ Enfin pour le programme 166 – Justice judiciaire, la CBCM a rappelé que les f
 [^2]: 2 Le partenariat d’expertise permet d’alléger certaines contraintes du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable, notamment en exonérant le ministère de l’élaboration d’un document de répartition initiale des crédits et des emplois par BOP intégrant la réserve de précaution. Un contrôle a posteriori s’exerce néanmoins avec des correctifs possibles dans le cadre des comptes-rendus de gestion.
 
 <!-- p. 15 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 15 -->
 
 ###### construction de la LFI 2024 - détail des mesures nouvelles (CP)
 
@@ -311,7 +305,6 @@ Enfin pour le programme 166 – Justice judiciaire, la CBCM a rappelé que les f
 Source : Cour des comptes – ministère de la justice
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### La gestion des crédits et sa régularité
 
@@ -344,7 +337,6 @@ La gestion budgétaire a été affectée par une première annulation de crédit
 En dépit du caractère prioritaire de la mission, des mesures de surgel ont été prescrites par le ministère de l’économie et des finances en date du 11 juillet 2024 pour un montant de 742,6 M€ en AE et 296,5 M€ en CP. Elles ont pesé sur l’ensemble des programmes à l’exception des programmes 101 et 335.
 
 <!-- p. 17 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 17 -->
 
 Ces évolutions ont rendu l’exécution budgétaire peu prévisible pour les gestionnaires. Les difficultés ont notamment compliqué la réalisation des opérations de paye fin décembre 2024, faute de crédits disponibles. Un dégel de fin de gestion a été nécessaire en date du 9 décembre 2024 (175,8 M€ en AE et 356,4 M€ en CP, dont 16,5 M€ de crédits de titre 2) pour sécuriser les opérations préalables nécessaires et permettre le versement de la paye de décembre des programmes 107, 182 et 335.
 
@@ -377,7 +369,6 @@ Enfin, lors de l’avis du CBCM, un blocage à titre conservatoire de 150,9 M€
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Source : ministère de la justice
 
@@ -400,7 +391,6 @@ Les opérations de fongibilité ont principalement concerné :
 - Le programme 107 qui a bénéficié de 91,4 M€ en AE et 23 M€ en CP pour faire face à l’annulation précoce de crédits et permettre le fonctionnement des établissements pénitentiaires en gestion publique. En 2024, un mouvement de fongibilité asymétrique des crédits du T2 vers les crédits de hors titre 2 a été réalisé à hauteur de 0,3 M€ pour procéder à un redéploiement de 5 ETP du schéma d’emplois de l’administration pénitentiaire au bénéfice de l’ENAP (cf. supra). Des mouvements de fongibilité ont également concerné des crédits de titre 3 à hauteur de 9 M€ afin de régulariser une action du contrat de partenariat du site de Beauvais, action imputée à tort comme une « dépense du propriétaire ». En outre, 6 M€ issus de moyens de fonctionnement ont été rebudgétés pour financer des opérations d’achat de véhicules dans le cadre du protocole d’accord faisant suite au drame d’Incarville ;
 
 <!-- p. 19 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 19 -->
 
 - Le programme 166 qui a bénéficié de 42,8 M€ en AE et 8,3 M€ en CP pour répondre aux besoins croissants des frais de justice (cf. infra). Un mouvement de fongibilité asymétrique du titre 2 vers les crédits HT2 d’un montant de 1,8 M€ a permis à l’ENM de financer une partie l’augmentation de l’indemnité de stage des auditeurs ;
 
@@ -425,7 +415,6 @@ Les deux principaux programmes récipiendaires des attributions de produits (1,6
 L’évolution des dépenses de la mission est en progression constante depuis 2020. Elle est plus heurtée pour les AE que pour les CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution des dépenses en Md€ 2020-2024
 
@@ -491,7 +480,6 @@ Source : Cour des comptes
 En 2024 comme au cours des exercices précédents, les dépenses de personnel sont majoritaires au sein de la mission. Le poids relatif des dépenses du titre 2 reste stable, à 58,1 % par rapport à 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 21 -->
 
 ###### Graphique n° 5 : les dépenses 2020-2024 de la mission par titre (CP, en Md€)
 
@@ -546,7 +534,6 @@ Au stade de la LFI, ces moyens ont permis d’afficher les priorités suivantes 
 - La direction de l’administration pénitentiaire a bénéficié de 447 ETP supplémentaires et, comme prévu au projet annuel de performance, d’une mesure spécifique de rattrapage en gestion de son schéma d’emplois inexécuté de 2022 à hauteur de 149 ETP. Enfin un transfert en provenance du programme 310 de 5 ETP et un transfert de 2 ETP au profit de l’APIJ ont abouti à un schéma d’emplois de 599 ETP. Dans la même année, elle s’est vue appliquer un abattement de 213 ETPT de son plafond d’emplois (cf. infra).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le plafond d'emplois s’exprime en équivalent temps plein travaillé (ETPT) et correspond aux autorisations d'emplois ouvertes au titre des crédits ouverts sur le titre des dépenses de personnels rémunérés par l'État.
 
@@ -569,7 +556,6 @@ En outre, un amendement de coordination intervenu lors de la loi de fin de gesti
 Ces évolutions d’ajustement de la vacance structurelle du plafond d’emplois et la mesure de gestion sont relatées dans le tableau ci-après.
 
 <!-- p. 23 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 23 -->
 
 <!-- tableau id=p023-t120 pages=23 -->
 - **Titre** : constitution du plafond d’emplois 2024 en ETPT
@@ -604,7 +590,6 @@ Au total le plafond d’emplois de la mission approuvé par le Parlement a bén�
 Récurrente depuis 2020, cette situation traduit les difficultés persistantes de la mission à recruter des personnels en dépit de l’autorisation et de la priorité qui lui sont données par le Parlement. Le ministère de la justice indique que ces retards créent mécaniquement une vacance du plafond d’emplois.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : exécution du plafond d’emplois de 2020 à 2024 (en ETPT)
 
@@ -666,7 +651,6 @@ Source : Cour des comptes - Chorus
 Le schéma d’emploi de la mission en LFI prévoyait une hausse de 1 925 ETP pour l’année 2024. Les éléments transmis par le ministère de la justice à la date de dépôt du présent rapport indiquent que ce schéma a été réalisé à hauteur de 2 071 ETP, soit + 146 ETP par rapport à l’objectif prévu en LFI issus du rattrapage de 149 ETP autorisés en fin de gestion 2024, et du transfert de deux emplois à l’APIJ.
 
 <!-- p. 25 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 25 -->
 
 ###### Le programme 166 – Justice judiciaire
 
@@ -689,7 +673,6 @@ Enfin, le programme 182 – Protection judiciaire de la jeunesse a bénéficié 
 En 2024, le montant des crédits exécutés en intégrant le CAS Pensions s’élève à 7,02 Md€. Le ministère indique une exécution du titre 2 (hors CAS Pensions) à hauteur de 4,99 Md€ correspondant à 99,4 % du montant programmé (en augmentation de 7,7 % par rapport à 2023).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t123 pages=26 -->
 - **Titre** : facteurs d’évolution de la masse salariale hors CAS Pensions entre 2023 et 2024 (en M€)
@@ -723,7 +706,6 @@ Les mesures catégorielles d’un montant total de 192 M€ concernent majoritai
 En 2024, la LFI a prévu des CP à hauteur de 2 966,64 M€, soit +252,95 M€ par rapport à la LFI de 2023. Pourtant, l’exécution est supérieure à la programmation à hauteur de 26,9 M€, tendance imputable pour la majeure partie à la sur-exécution des programmes 107 (+19,19 M€, soit 1,54 %), 166 (+8,39 M€, soit 0,70%) et 182 (+11,89 M€, soit 11,85 %).
 
 <!-- p. 27 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 27 -->
 
 <!-- tableau id=p027-t168 pages=27 -->
 - **Titre** : évolution des dépenses de fonctionnement (CP en M€)
@@ -752,7 +734,6 @@ La sur-exécution constatée s’explique principalement par :
 - La mise en œuvre des actions du protocole d’accord Incarville à la suite du décès de deux agents du pôle de rattachement des extractions judiciaires
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 (PREJ) de Caen ; ce protocole vise à renforcer la sécurité des agents. La moitié de son coût, estimé à 110 M€ sur la période 2024/2027, porte sur les deux premières années, dont 25,9 M€ d’AE et 14,7 M€ de CP en 2024 pour les mesures les plus urgentes (parc automobile, armement et protections adaptées aux missions).
 
@@ -773,7 +754,6 @@ Les crédits de fonctionnement s’élèvent à 112,21 M€ en CP pour un montan
 La sur-exécution est importante en 2024 et s’établit à 10,89 %. Cela avait déjà été le cas en exécution 2023 (105,2 M€), l’écart s’accentuant en 2024. Cette différence entre l’exécution 2024 et l’exécution 2023 s’explique pour près de la moitié par les charges immobilières (loyers +1,83 M€, charges et impôts +0,41 M€, fluides +0,82 M€, nettoyage +0,3 M€ même si la maintenance diminue de 0,73 M€). Les dépenses de formation et éducatives du secteur public évoluent pour leur part très peu (respectivement +0,14 et +0,29 M€) tandis que celles de fonctionnement décroissent de 1,67 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 29 -->
 
 En dépit d’une année marquée par des mesures de gestion importantes et des contraintes fortes sur la capacité d’engagement de la dépense, la direction de la protection judiciaire de la jeunesse n’a pas renoncé à un accroissement important de ses dépenses informatiques pour l’achat de matériels (4,24 M€ dont 3,7 M€ pour l’achat de 2728 PC) et la poursuite de l’électrification de son parc automobile (+0,38 M€). Cette priorisation a sans doute contribué à ses difficultés de pilotage de ses dépenses.
 
@@ -792,7 +772,6 @@ Les crédits de fonctionnement s’élèvent à 2,1 M€ en CP pour un montant p
 L’accroissement entre l’exécution de 2023 et celle de 2024 s’explique par des dépenses d’informatique et des frais de déplacement (notamment à destination de l’outre-mer), qui procèdent des nouvelles modalités de fonctionnement du CSM. En revanche, les frais de réception et de communication ont fortement baissé, traduisant des efforts de gestion.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Le programme 101 – Accès au droit et à la justice
 
@@ -826,7 +805,6 @@ Les mesures de gestion au cours de l’année 2024 ont amplifié plus encore cet
 Les ajustements, en LFI puis en gestion, ont porté sur les deux principaux programmes de la mission, 107 et 166, considérés comme prioritaires mais dont le T5 fait de manière habituelle l’objet de régulation budgétaire au profit d’autres titres de la mission en raison, notamment des retards pris dans la conduite effective des opérations.
 
 <!-- p. 31 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 31 -->
 
 ###### Le programme 107 – Administration pénitentiaire
 
@@ -853,7 +831,6 @@ De nombreuses opérations présentées comme « en cours » n’ont fait l’obj
 [^3]: 3 Cour des comptes - Rapport public thématique Octobre 2023 – « Une surpopulation carcérale persistante, une politique d’exécution des peines en question ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Cette situation s’explique par :
 
@@ -870,7 +847,6 @@ Selon les indications fournies par l’administration pénitentiaire à la Cour,
 [^4]: 4 Pour les projets de Baie-Mahault ou de Saint-Laurent-du-Maroni, les AE ont été déléguées à l’APIJ les années précédentes, lors de l’engagement du marché avec le groupement constructeur. Toutefois, aucune consommation de CP n’est constatée.
 
 <!-- p. 33 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 33 -->
 
 Compte tenu des reports déjà constatés, l’ajustement du calendrier de mise en œuvre du plan 15 000 est nécessaire et doit s’accompagner d’une redéfinition de la programmation des AE et CP correspondants.
 
@@ -891,7 +867,6 @@ Dans un tel contexte, une planification et une priorisation rigoureuses des opé
 [^5]: 5 Cour des comptes -Rapport public thématique _ 13-12-2017_ La politique immobilière de l’a justice ; et Cour des comptes – Rapport public annuel 2015 - Les partenariats public-privé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Le programme 182 – Protection judiciaire de la jeunesse
 
@@ -912,7 +887,6 @@ Même si les crédits exécutés sont supérieurs à ceux constatés en 2023, ce
 En 2024 le montant des dépenses réalisées par la mission au titre des partenariats public-privé (PPP) est de 277,80 M€ en AE et 301,15 M€ en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 35 -->
 
 <!-- tableau id=p035-t134 pages=35 -->
 - **Titre** : exécution des crédits relatifs aux opérations immobilières réalisées dans le cadre des PPP en 2024 (en M€)
@@ -939,7 +913,6 @@ Comme la Cour l’a déjà relevé pour les exercices précédents, les contrats
 [^6]: 6 Arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Depuis 2014, aucun nouveau contrat de partenariat n’a été conclu par le ministère de la justice.
 
@@ -972,7 +945,6 @@ L’année 2024, à l’instar de l’année passée, a été marquée par la pr
 [^7]: 7 Cour des comptes, juillet 2023, observations définitives relatives à l’aide juridictionnelle
 
 <!-- p. 37 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 37 -->
 
 ###### Programme 107 – Administration pénitentiaire
 
@@ -993,7 +965,6 @@ Les dépenses d’intervention pour l’ensemble du programme se sont élevées 
 Les dépenses de guichet du programme 166, qui s’élèvent à 43,59 M€ sont en forte hausse (23,6 M€ en 2023), mais loin de leur niveau de 2022 (60,6 M€). Cette forte variabilité s’explique par la prise en charge des cotisations sociales des collaborateurs occasionnels du service public (COSP) (34 M€) qui évoluent fortement d’année en année.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les dépenses couvrent également des subventions à des organisations telles que le conseil national des barreaux, qui se caractérisent par une relative stabilité. En revanche, cette année, la contribution au budget de la juridiction unifiée du brevet (JUB), à hauteur de 2,5 M€, a connu une augmentation de 0,7 M€ par rapport au prévisionnel en raison d’un second appel à projet, pris en charge par un mouvement de fongibilité.
 
@@ -1029,7 +1000,6 @@ Elles n’ont pas significativement progressé par rapport à 2023.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 39 -->
 
 Source : ministère de la justice
 
@@ -1092,7 +1062,6 @@ De fait, le ministère a publié une série de textes réglementaires venant met
 - le statut particulier de cadre greffier des services judiciaires a été instauré par les décrets n° 2024-1089 et n° 2024-1091 du 3 décembre 2024, avec une entrée en vigueur au 1er janvier 2025.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### L’enjeu d’un pilotage rigoureux et d’une maîtrise des frais de justice
 
@@ -1149,7 +1118,6 @@ Sources : Cour des comptes
 Pour faire face à cette dynamique de dépenses non maîtrisée, la direction des services judiciaires a mis en place un plan d’action. Déployé à partir de l’année 2022, il comprend plusieurs axes identifiés en concertation avec l’ensemble des acteurs de la dépense, notamment les juridictions. En 2024, il est devenu inter-directionnel, afin d’impliquer la direction des affaires criminelles et des grâces
 
 <!-- p. 43 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 43 -->
 
 (DACG), la direction des affaires civiles et du sceau (DACS), l’Agence nationale des techniques d’enquêtes numériques judiciaires (ANTENJ) ainsi que le ministère de l’intérieur (DGPN et DGGN), qui est un prescripteur important en matière de frais de justice. Dans cet esprit, à compter de 2025, l'AGRASC sera intégrée à la gouvernance du plan.
 
@@ -1176,7 +1144,6 @@ En raison de cet arbitrage, dès le début de la gestion, des mesures ont été 
 - les crédits ouverts en LFI ont été augmentés par des mouvements de fongibilité interne mis en œuvre très tôt dans l’année 2024, mettant à contribution l’« immobilier occupant » (40,6 M€ en AE), l’« immobilier propriétaire »
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 (37,4 M€ en CP), le « fonctionnement courant », et le T2 HCAS (3,1 M€ en AE = CP.
 
@@ -1208,7 +1175,6 @@ L’analyse des données fournies par la CBCM et confirmées par la direction de
 En exécution, les analyses médicales ont constitué près du quart des dépenses qui sont très diversifiées.
 
 <!-- p. 45 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 45 -->
 
 ###### Graphique n° 8 : structuration des frais de justice en 2024
 
@@ -1237,7 +1203,6 @@ Au demeurant, même sur les segments de dépenses intégrées dans le plan, les 
 Dans un contexte où elle supporte la dépense budgétaire sans maîtriser entièrement sa prescription qui dépend, aussi, des services du ministère de l’intérieur, la direction des services judiciaires souligne que « le niveau des dépenses annuelles effectives reste plus dépendant des ressources budgétaires que de l’activité réelle sur la période, induisant ainsi une variation des charges à payer d’une année sur l’autre. Aussi, le pilotage des frais de justice est désormais effectué au regard du coût (net) des mémoires déposés ». Avec certaines juridictions, elle s’est engagée dans une démarche visant à contenir ce coût. Il est ainsi passé d'une moyenne comprise autour de +8 % ces dernières années (+ 9,6 % entre 2021 et
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 2022, puis +7,9 % entre 2022 et 2023) à + 4 % entre 2023 et 2024. Il reste très différencié selon les juridictions et leur adhésion à la démarche.
 
@@ -1272,7 +1237,6 @@ Dans un contexte où elle peine à pourvoir tous ses postes, la direction de l�
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 47 -->
 
 Source : ministère de la justice
 
@@ -1293,7 +1257,6 @@ Des mesures de sécurisation périmétrique des établissements pénitentiaires 
 La trajectoire du T2 du programme 182 a connu de grandes perturbations dans le cadre de la gestion 2024.  La direction de la protection judiciaire de la jeunesse n’a pas revu à la baisse sa programmation annuelle alors que le contexte l’y invitait, de même que le CBCM. Au-delà du caractère conjoncturel, celle-ci déplorait le fait que, contrairement aux autres programmes, le programme 182 n’identifie pas, dans sa présentation du schéma d’emplois mensuel par catégorie, les évolutions affectant les principaux corps, rendant difficile l’appréciation des mesures de pilotage des effectifs concernés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Au mois de juillet, l’exécution de la masse salariale était supérieure à la programmation, en raison du dynamisme des recrutements. Le caractère volontariste du recrutement, même s’il doit être salué compte tenu des difficultés à pourvoir certains postes8, a été excessif.
 
@@ -1312,7 +1275,6 @@ Certaines juridictions de taille importante se déclarent en difficulté pour re
 [^8]: 8 Cf. Cour des comptes, Les centres éducatifs fermés et les établissements pénitentiaires pour mineurs, 16 octobre 2023 9 Prime de fidélisation territoriale dans la fonction publique de l’État aux agents exerçant sur le département de la Seine-Saint-Denis (arrêté du 20 décembre 2023).
 
 <!-- p. 49 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 49 -->
 
 <!-- tableau id=p049-t120 pages=49 -->
 - **Titre** : délais procéduraux liés au CJPM (2023-2024)
@@ -1335,7 +1297,6 @@ Enfin, l’un des objectifs majeurs du CJPM consiste à réduire l’incarcérat
 [^10]: 10 Le CJPM durcit les conditions de révocation des mesures de contrôle judiciaire et d’assignation à résidence avec surveillance électronique, et restreint les hypothèses de placement en détention provisoire ab initio.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Enfin, une place plus importante des victimes semble se dessiner, en lien avec la diminution des délais. À cet égard, l’évolution du taux de constitution de partie civile dans les affaires jugées avec au moins une victime le confirme, puisqu’il augmente de 7 points entre 2019 et 2023, passant de 31 % à 38 %, s’établissant à 39,4% au troisième trimestre 2024.
 
@@ -1358,7 +1319,6 @@ Le programme 310, porté par le secrétariat général du ministère, a bénéfi
 [^11]: 11 Cour des comptes, Les centres éducatifs fermés et les établissements pénitentiaires pour mineurs, 16 octobre 2023.
 
 <!-- p. 51 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 51 -->
 
 Le budget de la DNUM a été exécuté à hauteur de 106 % en AE et 102 % en CP. Ces dépenses informatiques ne sont pas totalement comparables à celles présentées les années précédentes car elles intègrent tous les titres alors que seuls les crédits d’investissement étaient pris en compte dans le décompte des années précédentes.
 
@@ -1379,7 +1339,6 @@ Le programme 310 a internalisé certaines des prestations informatiques qui éta
 [^12]: 12 Le recours par l’État aux prestations intellectuelles de cabinets de conseil, juillet 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La DNUM a indiqué que ce nouveau pilotage des dossiers permet une économie sur les dépenses de prestataires sans toutefois pouvoir la chiffrer.
 
@@ -1406,7 +1365,6 @@ Lors de son examen de la gestion 2023, la Cour avait relevé leur importance, ce
 [^13]: 13 Améliorer la gestion du service public de la justice, les enjeux structurels pour la France, Octobre 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 53 -->
 
 - un apurement du stock des factures anciennes (>1an) sur les engagements juridiques des années antérieures : la résorption des factures les plus anciennes a été la priorité dès le début de l’année 2024. L’objectif consistait à payer les factures qui pouvaient l’être (après vérification des montants et de la réalité du service fait) et de rejeter les autres. Par conséquent, au 13/01/2025 le stock de factures anciennes (i.e. >1an) s'établit à 125 factures pour un montant de 1,61 M€, soit 5,40 % du montant global des factures dues en attente de paiement ;
 
@@ -1427,7 +1385,6 @@ Au sein du ministère, seuls les programmes 166 et 182 intègrent la transition 
 - s’agissant des opérations neuves qui viennent en substitution de locaux inadaptés et inadaptables, elles ont des objectifs ambitieux en matière de performance énergétique et bas carbone et intègrent un volet énergies renouvelables (EnR). Elles représentent cependant une part très minoritaire des constructions, le ministère de la justice privilégiant la restructuration de l’existant ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 - les opérations de gros entretien renouvellement (GER) consacrent environ
 
@@ -1454,7 +1411,6 @@ La PJJ est la principale direction du ministère à avoir intégré les jeux oly
 D’une manière générale, aucune des directions opérationnelles du ministère n’a été concernée par une suractivité (ce qui explique le faible montant des primes). La période estivale n’a toutefois pas connu la traditionnelle baisse d’activité. Tous les efforts d’anticipation se sont donc révélés efficaces pour une maîtrise de l’activité et les dispositifs prévus pour une suractivité n’ont pas été mis en œuvre.
 
 <!-- p. 55 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 55 -->
 
 ### La performance
 
@@ -1475,7 +1431,6 @@ L’évolution de la durée moyenne des affaires terminées doit s’interpréte
 S’agissant de la proportion d’affaires civiles terminées en moins de douze mois en première instance sur l’année écoulée, la cible était de 83 % en 2024 (contre 83,5 % en 2023). Au regard des données disponibles, l’exécution d’octobre 2023 à septembre 2024 (année glissante) était de 83,9 %.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 S’agissant de la proportion d’affaires pénales terminées en moins de douze mois en première instance sur l’année écoulée, la cible était de 81 % en 2024 (contre 80,4 % en 2022). Au regard des données disponibles, l’exécution de juillet 2023 à juin 2024 (année glissante) était de 79,9 %.
 
@@ -1500,7 +1455,6 @@ Le taux d’inscription des jeunes pris en charge dans un dispositif d’inserti
 [^14]: 14 SL : semi-liberté, PE : placement extérieur, DDSE : détention à domicile sous surveillance électronique.
 
 <!-- p. 57 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 57 -->
 
 La part des mesures de placement terminées de 3 mois et plus pour l’année 2024 reste loin des cibles (54% au lieu de 75 % pour les CEF et 46% au lieu de 65% pour les UEHC). Une hausse est souhaitée, car l’allongement de la durée de placement offre plus de garantie de consolidation du projet éducatif et du parcours du jeune.
 
@@ -1558,14 +1512,12 @@ Le ministère de la justice exerce la tutelle directe sur cinq opérateurs. Troi
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- p. 59 -->
 
 [^15]: 15 Dégrèvement de taxe d’habitation en cas de décès ; décharge de paiement d’impôt sur le revenu en cas de décès ; exonération de droits de mutation des dons en numéraires reçus par les victimes d’actes terroristes ; dégrèvement de contribution pour l’audiovisuel public en cas de décès.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Source : ministère de la justice
 
@@ -1621,7 +1573,6 @@ La subvention pour charges de service public s’établit en 2024 à 36,9 M€ e
 Le contrat d’objectifs et de performance (COP) 2024-2026 validé en conseil d’administration le 31 janvier 2024 place l’établissement de formation comme acteur de la mise en œuvre du plan 15 000.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les cinq ETPT redéployés en gestion depuis le schéma d’emplois de la DAP en 2023 ont été consolidés dans le plafond d‘emplois de l’opérateur via un amendement de coordination dans le cadre de la LFI 2024, portant le plafond à 275 ETPT. Cette consolidation du plafond d’emplois a été prise en compte dans les prévisions de ressources et de dépenses de masse salariale de l’École via un budget rectificatif adopté lors du CA du 7 mars 2024.
 
@@ -1640,7 +1591,6 @@ Aucun fonds sans personnalité juridique n’est rattaché à la mission justice
 ## Annexes
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1668,7 +1618,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- p. 67 -->
 
@@ -1685,7 +1634,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- p. 69 -->
 

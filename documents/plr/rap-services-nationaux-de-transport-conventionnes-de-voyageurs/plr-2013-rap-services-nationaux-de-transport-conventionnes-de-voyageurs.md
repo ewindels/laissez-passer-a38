@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -103,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -126,7 +123,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -146,7 +142,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -163,7 +158,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 Contribution de solidarité territoriale : Le taux de la contribution de solidarité territoriale prévu pour l'année 2013 est fixé à 1,905 % par l’arrêté du 28 juin 2013. L’application de ce taux a conduit à l’enregistrement d’un produit de 90 019 115 €, légèrement supérieur à la prévision de la LFI 2013. Taxe sur le résultat des entreprises ferroviaires : Le taux de la taxe sur le résultat des entreprises ferroviaires (TREF) est fixé à 30,65 % pour l'année 2013 par l’arrêté du 28 juin 2013. Le produit pour le compte d’affectation spéciale (CAS) de cette taxe serait alors de 200 023 396 € pour 2013. En raison du plafonnement de la taxe, le produit de la TREF a été de 200 000 000 € pour 2013, conformément aux prévisions de la LFI 2013. Taxe d’aménagement du territoire : La fraction de la taxe d’aménagement du territoire allouée au CAS a été de 35 M€ tel que prévu par la LFI 2013.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -186,7 +180,6 @@ Contribution de solidarité territoriale : Le taux de la contribution de solidar
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -203,7 +196,6 @@ Contribution de solidarité territoriale : Le taux de la contribution de solidar
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -218,7 +210,6 @@ Contribution de solidarité territoriale : Le taux de la contribution de solidar
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -236,7 +227,6 @@ Contribution de solidarité territoriale : Le taux de la contribution de solidar
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -259,7 +249,6 @@ L’Etat et la SNCF ont signé, le 13 décembre 2010, la convention d’exploita
 - améliorer la qualité de service offerte aux voyageurs. L’année 2013 a été marquée par plusieurs temps forts. Tout d’abord, l’offre TET a dû s’adapter aux importants travaux poursuivis par RFF sur l’ensemble du réseau pour assurer la modernisation des infrastructures. Ces travaux ont notamment empêché la circulation de la ligne de nuit Hendaye-Genève. Certaines lignes ont été provisoirement fermées au cours de l’année : Nantes-Bordeaux, Clermont-Ferrand-Nîmes (Cévenol), Clermont-Ferrand-Béziers (Aubrac), Bordeaux-Limoges-Lyon limitée à Bordeaux-Limoges, train de nuit Paris-Briançon. D’autres lignes ont dû connaître des adaptations de service : Paris-Caen-Cherbourg, Paris-Limoges-Toulouse. En outre, du fait de la saturation du réseau ferré, la ligne Cévenol qui était jusqu’au service annuel 2012 opérée entre Clermont-Ferrand et Marseille a été limitée au parcours Clermont-Ferrand-Nîmes. En plus des travaux de modernisation du réseau, quelques événements sont venus perturber l’offre TET au cours de l’année 2013. Tout d’abord, une vague de froid en début d’année a entrainé la paralysie des circulations sur la zone Nord-Normandie pendant une semaine en mars. Les inondations du mois de juin dans le Sud-Ouest ont provoqué des dégâts sur une partie de la voie entre Pau et Lourdes affectant la circulation des lignes Hendaye – Toulouse et des trains de nuit Paris – Hendaye. De même, la voie entre Montréjeau et Luchon a été endommagée entraînant des perturbations sur le train de nuit Paris – Luchon. Par ailleurs, l’accident tragique du 12 juillet à Brétigny-sur-Orge a paralysé les circulations au sud de Paris pendant plus de quinze jours. Enfin, le niveau de service de la ligne Paris – Troyes – Belfort a dû être diminué en raison de l’obsolescence des locomotives thermiques.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Exploitation des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 785 17 -->
 
 Malgré ces incidences, les efforts pour améliorer la qualité du service ont redoublé en 2013. La mise en œuvre des plans d’action établis dans le cadre de la démarche « Lignes sensibles » lancée par la SNCF en 2011 se traduit par une amélioration générale de la régularité des lignes TET concernées (Paris – Amiens – Boulogne, Paris – Caen – Cherbourg, Paris – Orléans – Tours, Paris – Clermont-Ferrand et l’ensemble des lignes de nuit). Aucune de ces lignes n’est désormais plus considérée comme sensible par la SNCF. En outre, les deux lignes Paris – Clermont-Ferrand et Paris – Limoges – Toulouse ont bénéficié de la mise en œuvre du programme « IMPACT », pour renforcer leur régularité. Ces actions constituent des exemples de la démarche d’amélioration de la qualité de service aux voyageurs pour l’ensemble des lignes d’équilibre du territoire. Au total, la satisfaction des usagers sur la qualité de service globale de leur voyage est en hausse sur l’ensemble de l’année 2013. L’amélioration de la régularité sur la période a contribué à la satisfaction générale des usagers. Si la satisfaction sur l’information voyageurs progresse, tout comme la satisfaction sur les produits de restauration à bord, des marges de progrès subsistent néanmoins (notamment sur la propreté du train et des toilettes). L’année 2013 a également été mise à profit pour négocier avec la SNCF la prolongation de la convention d’exploitation des TET pour un an supplémentaire, de manière à approfondir la réflexion sur les modalités de renouvellement de la convention en 2015. Dans cette perspective, les travaux qui viennent d’être engagés avec l’Association des régions de France et plusieurs régions intéressées sur l’amélioration de l’articulation des offres TET et TER peuvent modifier de manière significative les contours de la future convention. La présentation de la stratégie de renouvellement du matériel roulant des trains d’équilibre du territoire, plus largement exposée dans le bilan stratégique du programme 786, constitue l’autre acquis déterminant de l’année passée, avec de premières décisions concrètes prises dès le mois de décembre dernier pour engager l’acquisition de matériels automoteurs bimode destinés à remplacer un parc de matériel roulant thermique en bout de vie. La troisième réunion du comité de suivi de la convention, le 3 décembre 2013 a été l’occasion de présenter en détail aux représentants nationaux des collectivités territoriales ainsi que des fédérations d’usagers les actions ainsi engagées par l’Etat et la SNCF en faveur des les trains d’équilibre du territoire. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -275,7 +264,6 @@ Malgré ces incidences, les efforts pour améliorer la qualité du service ont r
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -330,7 +318,6 @@ Pour l’année 2013, sur la base d’une première évaluation du nombre de tra
 L’augmentation de l’indicateur par rapport à la prévision 2013 s’explique par une moindre réalisation de trains-kilomètres en 2013 au regard de ceux estimés par la SNCF, du fait notamment des travaux de maintenance du réseau ferré national qui ont impliqué des suppressions de trains. Pour l’année 2013, les premiers éléments transmis par la SNCF permettent d’évaluer le taux de remplissage à 35 % stable par rapport à 2011. Ce taux est largement inférieur aux prévisions annoncées en raison notamment de l’impact de la crise économique. Ce taux reste à confirmer sur la base des éléments qui seront communiqués par la SNCF à l’autorité organisatrice dans le cadre de son bilan annuel d’activité pour l’année 2013 qui doit être transmis au plus tard le 31 mai 2014. Ces premiers éléments d’explication seront à confirmer et à compléter une fois la facture définitive 2013 reçue. Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2015 permettra de communiquer la valeur exacte de la contribution à l’exploitation ramenée aux véhicules-kilomètres et du taux de remplissage pour 2013. OBJECTIF n° 2 : Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 19 -->
 
 ### INDICATEUR 2.1 : Régularité des services nationaux de transport conventionnés
 
@@ -356,7 +343,6 @@ La ponctualité terminus est définie comme le pourcentage des trains arrivant a
 La régularité des trains Intercités de jour est en hausse en 2013 pour atteindre l’objectif annoncé pour 2013 et retrouver le niveau de régularité atteint en 2011. L’amélioration de la régularité des trains de nuit est également notable entre 2012 et 2013, le résultat 2013 dépassant largement l’objectif fixé. Ces bons résultats mettent en évidence la mobilisation de l’exploitant pour améliorer la régularité des trains au travers notamment de la démarche « lignes sensibles » et du programme IMPACT mis en œuvre sur les lignes Paris-Limoges-Toulouse et Paris-Clermont, ainsi qu’évoqués dans le bilan stratégique. Toutefois, ces bons résultats peuvent masquer certains retards vécus par les voyageurs notamment lors d’intempéries exceptionnelles, la SNCF ne prenant pas en compte les trains affectés, conformément aux termes de la convention d’exploitation (cas de force majeure).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -395,7 +381,6 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 Exploitation des services nationaux de transport conventionnés 21 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -424,7 +409,6 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p022-t236 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -443,7 +427,6 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 Exploitation des services nationaux de transport conventionnés 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -472,7 +455,6 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -495,7 +477,6 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 (*) hors FDC et ADP pour les montants de la LFI Les modalités de paiement de la compensation à la SNCF pour l’exploitation des trains d’équilibre du territoire prévoient que le solde de la compensation dû au titre de l’année n-1 est versé en année n. Aussi, en année n-1, l’ensemble de la compensation prévisionnelle est engagé, mais les crédits de paiement sont consommés en année n-1 pour verser un acompte à la compensation et en année n pour le paiement du solde de la compensation. En 2013, le solde pour la compensation dû au titre de 2012 a été inférieur de 13 M€, au montant de 35 M€ prévisionnel qui avait été engagé en 2012. Aussi, l’ouverture d’autorisations d’engagement à hauteur de 10 M€, actée par la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013, a pour but de rendre possible la consommation de 10 M€ de crédits de paiement qui avaient été ouverts en 2012 mais n’ont, pour autant, pas été consommés en 2013. Par ailleurs, le fonctionnement du compte d’affectation spéciale explique l’inscription en ouvertures de 35 M€ de crédits : ces crédits proviennent de crédits non consommés la première année de fonctionnement du compte d’affectation spéciale et qui depuis lors ont été reportés. L’ensemble de ces éléments et en particulier les écarts entre les prévisions LFI et la consommation des crédits sont exposés en détail au point suivant relatif à la justification par action.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 <!-- tableau id=p025-t170 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -531,14 +512,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les 35 M€ de crédits engagés sans être consommés résultent du report des années précédentes. Par ailleurs, à ces reports s’ajoutent en 2013, le solde de la compensation 2012 qui a été inférieur de l’ordre de 13 M€, par rapport aux autorisations d’engagement consommées en 2012 à cet effet. Ceci explique le reliquat de crédits de paiement inscrits en R4 et P6.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -585,7 +564,6 @@ Chaque année, la convention TET prévoit le versement à la SNCF :
 -le paiement à la SNCF du solde de la compensation pour l’exploitation 2012 des trains d’équilibre du territoire, montant de 21,956 M€. En plus de l’acompte de 290 M€ versé en 2012, à partir des programmes 785 et 786, la compensation liée à l’exercice 2012 a donc été de 311,956 M€. Les autorisations d’engagement (AE) liées à ce paiement avaient été engagées en 2012 ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 -le paiement d’une partie de l’acompte pour l’exercice 2013, soit 290 M€. Ce paiement a fait l’objet d’un engagement d’AE global à hauteur du besoin de compensation prévisionnel pour 2013, soit de l’ordre de 325 M€. Les crédits de l’action n° 01 du programme 785 participent à la couverture de ces deux versements, qui contribuent au financement du déficit d’exploitation des trains d’équilibre du territoire y compris le bénéfice raisonnable de l’exploitant comme suit :
 
@@ -594,7 +572,6 @@ Chaque année, la convention TET prévoit le versement à la SNCF :
 La différence de près de 13 M€ entre les crédits prévus en LFI 2013 et ceux effectivement consommés s’explique par un moindre besoin de compensation pour l’exercice 2012. En effet, le besoin prévisionnel de compensation avait été évalué à 325 M€, impliquant le paiement d’un solde de 35 M€ en 2013 à partir des crédits de l’action n° 1. Le besoin de compensation pour 2012 ayant finalement été établi à 311,956 M€, le solde a été limité comme précisé plus haut à 21,956 M€. En AE, la consommation est proche de la prévision annoncée en LFI 2013. Le léger supplément s’explique par le choix de redéployer une partie des AE initialement prévues pour l’action n° 2 vers l’action n° 1. Les crédits de l’action n° 2 ont permis le recours à un cabinet d’audit extérieur pour assister l’autorité organisatrice dans le suivi du compte conventionnel. Cette mission a consisté en le contrôle exhaustif de l’ensemble des postes du décompte relatif à l’exercice 2012. Cette mission s’est ensuite poursuivie par un travail d’actualisation du devis 2013 à l’automne 2013 et sera finalisée en 2014 une fois contrôlé le décompte 2013. Cette mission a nécessité l’engagement en 2013 de 132 k€ d’AE et conduit à la consommation de 89 k€ de CP.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -612,7 +589,6 @@ La différence de près de 13 M€ entre les crédits prévus en LFI 2013 et ceu
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -631,7 +607,6 @@ L’Etat et la SNCF ont signé, le 13 décembre 2010, la convention d’exploita
 - le renouvellement des lignes du grand bassin parisien. Conformément à cette annonce, une première tranche de renouvellement a été engagée par la signature en décembre 2013 d’une convention de financement entre l’Etat, la SNCF et l’Agence pour le financement des infrastructures de transport de France (AFITF). Ainsi, l’investissement de 510 M€ porté par l’AFITF pour le compte de l’Etat permet d’assurer le renouvellement des anciennes locomotives diesel. Il pourra être complété ultérieurement à hauteur de 100
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Matériel roulant des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 786 31 -->
 
 ### M€. Dans ce cadre, une première commande de 34 rames Coradia Liner de type Régiolis bimode (thermique et électrique) a été souscrite auprès du constructeur Alstom. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -642,7 +617,6 @@ L’Etat et la SNCF ont signé, le 13 décembre 2010, la convention d’exploita
 ### INDICATEUR 1.2 Nombre de trains supprimés du fait d’une cause matériel roulant (du point de vue de l’usager) (nouvel indicateur)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -697,12 +671,10 @@ Cette valeur sera définitivement établie une fois la facture pour l’exploita
 La légère dégradation de l’indicateur par rapport à la prévision 2013 s’explique à ce stade par une moindre réalisation du nombre de trains-kilomètres en 2013 que celui estimé par la SNCF, du fait notamment des travaux de maintenance du réseau ferré national qui ont impliqué des suppressions de trains.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 33 -->
 
 Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nombre de trains supprimés du fait d’une cause matériel roulant est en nette progression par rapport au résultat 2012 et à la prévision 2013. Cette valeur de 0,75 % s’explique en raison de l’obsolescence du matériel roulant des trains d’équilibre du territoire. La ligne Paris-Troyes-Belfort a particulièrement été affectée par ces suppressions, du fait d’une défaillance des locomotives assurant son exploitation. Comme indiqué dans le bilan stratégique du programme pour 2013, l’Etat a pris la mesure du besoin d’investissement en engageant en 2013 la première tranche de renouvellement. Une part de l’enveloppe de 510 M€ sera consacrée à l’achat d’automoteurs bi-mode pour la ligne Paris-Troyes-Belfort. Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2015 permettra de communiquer la valeur exacte de ces deux indicateurs pour 2013, une fois la facture 2013 reçue. Les premiers éléments d’explication pourront également être complétés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -737,7 +709,6 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 Matériel roulant des services nationaux de transport conventionnés 35 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -766,7 +737,6 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p036-t236 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -786,7 +756,6 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 (*) y.c. FDC et ADP
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 Matériel roulant des services nationaux de transport conventionnés 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -801,7 +770,6 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -823,7 +791,6 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 (*) hors FDC et ADP pour les montants de la LFI Les consommations d’autorisations d’engagement et de crédits de paiement ont été conformes aux prévisions annoncées dans la loi de finances initiale pour 2013.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 <!-- tableau id=p039-t170 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -859,7 +826,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -906,7 +872,6 @@ Chaque année, la convention TET prévoit le versement à la SNCF :
 - d’un acompte à la compensation pour l’exercice en cours, à hauteur de la somme des produits de la taxe sur le résultat des entreprises ferroviaires et de la contribution de solidarité territoriale.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 41 -->
 
 En 2013, les versements à la SNCF ont donc eu pour objet :
 

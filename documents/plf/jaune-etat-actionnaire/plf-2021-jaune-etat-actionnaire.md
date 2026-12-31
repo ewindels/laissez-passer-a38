@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 ### ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
@@ -67,7 +66,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 2 Rapport d’activité 2019 – 2020 de l’APE -->
 
 « Le rôle de l’État est d’investir dans les technologies de rupture, de défendre nos intérêts et d’accompagner les secteurs et les territoires en difficulté. »
 
@@ -92,7 +90,6 @@ Deux ans seront nécessaires pour retrouver notre niveau d’activité d’avant
 Il est atteignable car nous avons agi dès les premières heures de la crise avec force pour protéger les emplois et les entreprises de toutes tailles, des petites entreprises artisanales aux grands groupes industriels en passant par les ETI familiales. Cette réponse immédiate et forte a permis d’amortir le choc de la crise. 470 Md€ ont été injectés dans notre économie en quelques mois au travers de trois lois de finances rectificatives adoptées en mars, en avril et en juillet. Ces décisions exceptionnelles ont protégé l’emploi et soutenu la demande grâce à une série de plans sectoriels pour venir en aide aux secteurs les plus en difficulté, l’hôtellerie, la restauration, l’aéronautique, l’automobile, le bâtiment, la culture ou encore l’évènementiel.
 
 <!-- p. 8 -->
-<!-- entete-page: 4 Rapport d’activité 2019 – 2020 de l’APE -->
 
 La filière automobile a, enfin, elle aussi été fortement soutenue. Un plan de plus de 8 Md€ d’aides, d’investissements et de prêts, accompagné d’engagements individuels et collectifs des grands donneurs d’ordre de la filière - notamment le constructeur Renault, dont l’État est actionnaire de référence - sur les relations avec leurs sous-traitants, sur la transition écologique ou sur la localisation de leurs activités stratégiques en France a été mis en place.
 
@@ -125,7 +122,6 @@ L’année 2020 a démarré par la finalisation de la constitution d’un grand 
 Au printemps 2020, la crise du Covid-19 et le confinement de la population française ont entraîné un arrêt temporaire de l’activité économique, avec des conséquences considérables et durables sur le bilan des entreprises du portefeuille. Le ministre de l’Économie, des Finances et de la Relance, Bruno Le Maire, et le
 
 <!-- p. 10 -->
-<!-- entete-page: 6 Rapport d’activité 2019 – 2020 de l’APE -->
 
 Gouvernement, ont fait le choix déterminé et rapide de sauver l’économie française et de protéger les Français des effets de la chute de l’activité. Pour ce faire, l’État a mobilisé massivement des instruments, notamment des prêts garantis par l’État, des plans de soutien sectoriels comme dans le tourisme, l’aéronautique, l’automobile, la restauration, des interventions en capital dans les entreprises stratégiques menacées par les faiblesses de leur valeur boursière, des prêts directs d’actionnaire.
 
@@ -198,7 +194,6 @@ Taux de détention de l’État au 31/12/2019 Société cotée Société non-cot
 Au sein de chaque secteur, la taille des cercles est proportionnelle à la capitalisation boursière (part de l’État) pour les entreprises cotées (ronds) et à la valeur des capitaux propres pour les entreprises non cotées (pointillés).
 
 <!-- p. 12 -->
-<!-- entete-page: 8 Rapport d’activité 2019 – 2020 de l’APE -->
 
 PANO-RAMA GÉNÉ-RAL
 
@@ -223,7 +218,6 @@ Panorama général 9
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 10 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### Missions et doctrine
 
@@ -306,7 +300,6 @@ Parmi les 20 premières sociétés du portefeuille, 10 d’entre elles ont une g
 [^2]: 2 – La loi n°2019-486 du 22 mai 2019, dite loi PACTE, a habilité le Gouvernement à transposer la directive UE 2017/828 du 17 mai 2017, modifiant la directive 2007/36 en vue de promouvoir l’engagement à long terme des actionnaires (SRD II). L’ordonnance n°2019-1234 du 27 novembre 2019 complétée par le décret n° 2019-1235 du même jour a transposé la directive 2007/36.
 
 <!-- p. 16 -->
-<!-- entete-page: 12 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### La nomination des dirigeants et administrateurs
 
@@ -385,7 +378,6 @@ Services & Finance
 Énergie
 
 <!-- p. 18 -->
-<!-- entete-page: 14 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### 85 entités relevant du périmètre de l’Agence des participations de l’État
 
@@ -560,7 +552,6 @@ Par ailleurs, la liste comprend les participations détenues via une holding tra
 [^1]: 1 – Il s’agit de l’annexe au décret n°2019-160 du 1er mars 2019 modifiant le décret n°2004-963 du 9 septembre 2004 modifié portant création du service à compétence nationale Agence des participations de l’État.
 
 <!-- p. 20 -->
-<!-- entete-page: 16 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### Chiffres clés
 
@@ -609,7 +600,6 @@ Le taux de féminisation de l’ensemble des conseils d’administration et de
 Dividendes reçus par l’État actionnaire en 2019 dont 1,7 Md€ en numéraire et 0,6 Md€ en actions
 
 <!-- p. 22 -->
-<!-- entete-page: 18 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### Faits marquants
 
@@ -656,7 +646,6 @@ Face aux nombreux défis internes et externes, un plan de sauvetage de la Socié
 EDF présente le plan « excell » destiné à permettre à la filière nucléaire française de retrouver le plus haut niveau de rigueur et d’excellence. Son déploiement doit intervenir en 2020-2021, notamment sous forme de plan d’actions détaillé, et un budget spécifique de 100 M€ lui est alloué pour cette période. Trois axes structurent ce plan d’actions : le renforcement de la qualité industrielle de la filière, le renforcement des compétences et le renforcement de la gouvernance des grands projets nucléaires. L’État attache la plus grande attention à la bonne mise en œuvre du plan, notamment à travers sa représentation au conseil d’administration d’EDF.
 
 <!-- p. 24 -->
-<!-- entete-page: 20 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### Faits marquants
 
@@ -693,7 +682,6 @@ Les autorités américaines ont approuvé la demande de mise sur le marché de S
 Annonce des plans de soutien à la filière automobile et à la filière aéronautique pour atténuer le choc lié à la crise du Covid-19.
 
 <!-- p. 26 -->
-<!-- entete-page: 22 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### Responsabilité sociale, sociétale et environnementale
 
@@ -788,7 +776,6 @@ certification des engagements de réduction volontaire des émissions de CO2, d�
 ###### 1 – Il s’agit du cumul des émissions sur l’ensemble des pays où ces entreprises opèrent
 
 <!-- p. 28 -->
-<!-- entete-page: 24 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### L’égalité femmes-hommes
 
@@ -827,7 +814,6 @@ Le Groupe fait aujourd’hui face à des défis stratégiques importants. En eff
 Le nouvel élan des réformes de la SNCF suite à sa transformation en un groupe intégré conformément au nouveau pacte ferroviaire s’est heurté à une double crise : sociale à l’hiver 2019-2020 avec une grève de longue durée liée à la réforme des retraites, puis sanitaire et économique liée au Covid-19. Au cœur de la crise sanitaire, compte tenu des restrictions de circulation sur le territoire français, la SNCF a dû réduire le trafic sur l’ensemble de ses réseaux. Les activités de transport de voyageurs ont été réduites au strict minimum. De nombreux chantiers de renouvellement et de développement du réseau ont été reportés. Le transport de marchandises et la logistique ont circulé au ralenti (sauf dans les secteurs de la pharmacie, santé, alimentaire et e-commerce). Les activités de la SNCF ont contribué à la continuité de la vie du pays (plan de transport minimal adapté pour les voyageurs, maintien d’un niveau de service élevé pour le transport de marchandises) ainsi qu’à la lutte contre l’épidémie, avec par exemple plusieurs « TGV sanitaires » afin d’assurer le transfert de malades des établissements hospitaliers sous tension vers des régions moins touchées.
 
 <!-- p. 30 -->
-<!-- entete-page: 26 Rapport d’activité 2019 – 2020 de l’APE -->
 
 important travail d’optimisation de l’ingénierie.
 
@@ -874,7 +860,6 @@ Les aéroports ont été, comme les compagnies aériennes et le secteur du trans
 En lien avec le ministère de l’Éducation nationale, La Poste a proposé la distribution sécurisée de matériels informatiques aux familles éloignées des dispositifs numériques. Un dispositif spécifique avec retrait d’espèces anticipé dans les distributeurs automatiques de la Banque postale a permis aux bénéficiaires de prestations sociales de percevoir leurs allocations.
 
 <!-- p. 32 -->
-<!-- entete-page: 28 Rapport d’activité 2019 – 2020 de l’APE -->
 
 de prêts, avec pour objectif de rendre l’industrie plus compétitive et décarbonée. Trois axes ont été retenus pour ce plan de soutien : renouveler le parc automobile français en faveur des véhicules propres (bonus à l’achat de véhicule électrique personnel et professionnel, bonus pour des véhicules hybrides rechargeables, prime à la conversion, accélération du nombre de bornes de recharge électrique…), investir et innover pour produire les véhicules de demain (Fonds d’avenir pour l’automobile d’un montant cible de 600 M€ destiné à la modernisation et la numérisation des chaînes de production, à la transformation écologique de la filière automobile et à l’innovation), soutenir les entreprises en difficulté et protéger les salariés (déploiement d’un plan massif de développement de compétences, plan d’urgence pour réduire le coût d’un jeune en alternance). La filière automobile s’engage à amplifier sa stratégie tournée vers la transition environnementale et faire évoluer sa gamme de véhicules en cohérence avec les objectifs européens en matière de réduction des émissions de CO2. Une nouvelle charte sera signée entre les acteurs de la filière pour renforcer les bases d’une relation équilibrée entre donneurs d’ordre et sous-traitants. Une stratégie de localisation en France des activités de recherche et de production à forte valeur ajoutée sera renforcée.
 
@@ -905,7 +890,6 @@ Enfin, l’Agence des participations de l’État interviendra à moyen terme po
 Ces interventions s’inscrivent dans un plan de relance économique, fondé sur des leviers macro-économiques transversaux, présenté fin août 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 30 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### Gestion du portefeuille
 
@@ -1004,7 +988,6 @@ La participation de l’État dans Engie en droits de vote se situe au-dessus du
 [^600]: 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
 
 <!-- p. 36 -->
-<!-- entete-page: 32 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Une gestion responsable du portefeuille coté, une rotation limitée depuis juin 2019, marquée par la privatisation de FDJ
 
@@ -1114,7 +1097,6 @@ Les secteurs de l’énergie, de l’aéronautique et des transports représente
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 34 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Poursuite d’une politique de dividendes adaptée à la situation du secteur énergétique
 
@@ -1207,7 +1189,6 @@ Le rendement actionnarial total du portefeuille hors énergie fait apparaître u
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 36 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### Synthèse des comptes combinés (2019)
 
@@ -1304,7 +1285,6 @@ En outre, l’État a annoncé les engagements suivants :
 - la limitation de l’évolution du tarif des péages au niveau de l’inflation pour les activités non conventionnées.
 
 <!-- p. 42 -->
-<!-- entete-page: 38 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Recherche d’une nouvelle dynamique de l’Alliance Renault-Nissan-Mitsubishi
 
@@ -1392,7 +1372,6 @@ Le chiffre d’affaires du secteur Énergie a augmenté de 2,8 Md€, soit +3,9%
 ###### Le chiffre d’affaires du secteur Transports a progressé de 2,6 Md€ sur l’exercice
 
 <!-- p. 44 -->
-<!-- entete-page: 40 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Résultat financier
 
@@ -1563,7 +1542,6 @@ Capitaux propres 2019
 La variation des capitaux propres de la période, qui passe de 108,9 Md€ en 2018 à 110,9 Md€ en 2019, est principalement due au résultat net de l’exercice (8,7 Md€), au résultat global négatif (2,5 Md€) et au versement de dividendes (3,2 Md€), dont une partie 0,9 Md€ a été recyclé en augmentation de capital.
 
 <!-- p. 46 -->
-<!-- entete-page: 42 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ### Lexique
 
@@ -1636,7 +1614,6 @@ Le ministre peut également saisir la Commission sur les acquisitions de partici
 La politique de dividendes mise en œuvre par l’État actionnaire a été sensiblement infléchie depuis 2015. Elle s’inscrit publique sont également préservées, en particulier la garantie d’une plus grande représentation des salariés dans les organes de gouvernance pour celles appartenant au secteur public et l’existence de dispositifs de protection des intérêts stratégiques de l’État.
 
 <!-- p. 48 -->
-<!-- entete-page: 44 Rapport d’activité 2019 – 2020 de l’APE -->
 
 Si la loi Copé-Zimmerman a permis une féminisation rapide des conseils d’administration, la même dynamique n’a pas encore été constatée dans les comités exécutifs. Cet objectif de parité dans les instances de gouvernance mais aussi de direction (comités exécutifs ou de direction) des entreprises du portefeuille de l’APE figure parmi les objectifs de l’État actionnaire en matière de responsabilité sociale, sociétale et environnementale (RSE) en cours d’élaboration.
 
@@ -1677,7 +1654,6 @@ La crise du Covid-19 qui a fragilisé l’existence de beaucoup de grandes entre
 L’État actionnaire a demandé aux entreprises de son portefeuille d’examiner la formulation d’une telle raison d’être afin qu’elle puisse être considérée au sein des organes de gouvernance de l’entreprise, en vue de son
 
 <!-- p. 50 -->
-<!-- entete-page: 46 Rapport d’activité 2019 – 2020 de l’APE -->
 
 # PANO-
 
@@ -1699,7 +1675,6 @@ Panorama sectoriel 47
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 48 Rapport d’activité 2019 – 2020 de l’APE -->
 
 # ÉNERGIE
 
@@ -1722,7 +1697,6 @@ S’agissant d’EDF, le Gouvernement a engagé des échanges approfondis avec l
 Eramet a poursuivi en 2019 les travaux de mise en conformité du système de management de la qualité de sa division Alliages Haute Performance. Sa filiale calédonienne SLN (Société Le Nickel) s’est par ailleurs fortement mobilisée pour mettre en œuvre le plan de sauvetage annoncé au début de l’année 2019, et tout particulièrement la croissance des exports de minerai, au centre du nouveau modèle économique de la SLN.
 
 <!-- p. 54 -->
-<!-- entete-page: 50 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### edf.fr
 
@@ -1801,7 +1775,6 @@ En 2019, le chiffre d’affaires de RTE s’établit à 4,9 Md€ (+1 % par r
 Le résultat net de RTE s’établit en 2019 à 681 M€, en hausse de 78 M€ par rapport à 2018. L’EBITDA de 2 182 M€ (en hausse de +123 M€ entre 2018 et 2019) reflète la maîtrise des charges opérationnelles conjuguée à une plus-value exceptionnelle réalisée sur la cession immobilière d’un site situé à Lyon.
 
 <!-- p. 56 -->
-<!-- entete-page: 52 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### enedis.fr
 
@@ -1866,7 +1839,6 @@ Par ailleurs, les négociations relatives au projet de construction d’une usin
 Avant de suspendre ses perspectives pour l’année 2020 le 20 mars 2020, dans le contexte de la crise du Covid-19, Orano visait une poursuite de la croissance de son chiffre d’affaires, une marge d’EBE comprise entre 23 % et 26 % et un cash flow net positif. La résilience de ses activités, ses ressources financières et les outils de financement dont elle dispose lui permettent de faire face à cette crise.
 
 <!-- p. 58 -->
-<!-- entete-page: 54 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### sa.areva.com
 
@@ -1927,7 +1899,6 @@ Les nouvelles orientations stratégiques, annoncées au marché en février 20
 Les résultats de l’exercice 2019 ont bénéficié notamment du retour à la normale de la production des centrales nucléaires belges et de la performance des activités de gestion
 
 <!-- p. 60 -->
-<!-- entete-page: 56 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### eramet.com
 
@@ -2002,7 +1973,6 @@ S’agissant des constructions neuves, la mise en service commerciale des premie
 ###### Framatome a par ailleurs poursuivi ses efforts d’amélioration de la qualité, en particulier au sein
 
 <!-- p. 62 -->
-<!-- entete-page: 58 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### groupe-lfb.com
 
@@ -2041,7 +2011,6 @@ Au cours des derniers mois, le LFB a emporté deux succès très importants pour
 Énergie 59
 
 <!-- p. 64 -->
-<!-- entete-page: 60 Rapport d’activité 2019 – 2020 de l’APE -->
 
 # INDUSTRIE
 
@@ -2066,7 +2035,6 @@ Les engagements environnementaux sont également un axe majeur du plan de soutie
 Dans le naval de défense, Fincantieri et Naval Group ont achevé la création d’une société commune transnationale pour mutualiser achats, recherche et développement, et conduire des programmes communs. Fin décembre 2019, la première divergence du réacteur du sous-marin nucléaire d’attaque de nouvelle génération Suffren de la Marine nationale, réalisé par Naval Group et Technicatome, a eu lieu et les premiers essais à la mer ont commencé au printemps 2020.
 
 <!-- p. 66 -->
-<!-- entete-page: 62 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### airbus.com
 
@@ -2133,7 +2101,6 @@ Comme l’ensemble de la filière aéronautique, Safran a été directement frap
 À plus long terme, le contrat cadre initial, première étape du lancement des démonstrateurs du Système de Combat Aérien Futur (SCAF), successeur du Rafale, a été attribué par la France et l’Allemagne le 12 février 2020. Safran sera maître d’œuvre du démonstrateur de moteur en partenariat avec MTU Aero Engines.
 
 <!-- p. 68 -->
-<!-- entete-page: 64 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### thalesgroup.com
 
@@ -2202,7 +2169,6 @@ Enfin, la coopération entre Naval Group et Fincantieri dans le domaine des navi
 Les années 2019-2020 ont été consacrées à la poursuite de l’exécution des programmes en cours destinés à assurer à la Marine nationale un haut niveau des prestations. La mise à l’eau le 1er août 2019 puis la première plongée le 28 avril 2020 du sous-marin nucléaire d’attaque Suffren a marqué une étape décisive dans la mise en œuvre du programme Barracuda. Naval Group poursuit également le développement en collaboration avec l’Australie d’un programme de 12 sous-marins, qui engage un partenariat de très long terme avec la marine australienne. Ce contrat illustre la stratégie
 
 <!-- p. 70 -->
-<!-- entete-page: 66 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### technicatome.com
 
@@ -2277,7 +2243,6 @@ Forts d’un réseau dense de sous-traitants et de savoir-faire spécifiques, le
 Le marché de la croisière a été profondément affecté par la crise liée au Covid-19, avec des incertitudes sur l’évolution de ce secteur qui a connu jusque-là une longue période de croissance ininterrompue.
 
 <!-- p. 72 -->
-<!-- entete-page: 68 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### snpe.com
 
@@ -2346,7 +2311,6 @@ Le premier contrat signé avec l’accord des gouvernements français et alleman
 À l’occasion du salon de défense et sécurité Eurosatory en juin 2018, les industriels ont dévoilé une première réalisation franco-allemande, en mariant la tourelle du char français Leclerc et le châssis du char allemand Leopard. KNDS dispose
 
 <!-- p. 74 -->
-<!-- entete-page: 70 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### group.renault.com
 
@@ -2423,7 +2387,6 @@ La Monnaie de Paris s’est mise en situation d’assurer son équilibre à l’
 À l’issue de sa deuxième année d’exploitation, le site entièrement rénové du 11 quai de Conti à Paris a entamé sa transformation afin de consolider sa contribution à la croissance de l’entreprise. Le cycle des expositions d’art contemporain a commencé à laisser progressivement la place à des événements tirant davantage parti des espaces prestigieux offerts par l’hôtel de la Monnaie.
 
 <!-- p. 76 -->
-<!-- entete-page: 72 Rapport d’activité 2019 – 2020 de l’APE -->
 
 # SERVICES
 
@@ -2448,7 +2411,6 @@ Le rapprochement entre la Banque Postale et CNP Assurances, accompagné de la pr
 Par la même opération, la Caisse des Dépôts est devenue l’actionnaire majoritaire de La Poste, l’État conservant 34 % du capital. Ce rapprochement favorisera les actions communes des deux entités publiques, au service des territoires. Cette opération doit être complétée
 
 <!-- p. 78 -->
-<!-- entete-page: 74 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### bpifrance.fr
 
@@ -2523,7 +2485,6 @@ Ce pôle financier aura une action résolument tournée vers les territoires, gr
 La création de ce pôle financier contribue à la poursuite de la transformation de La Poste vers un modèle multi activités, pour désensibiliser le groupe à la baisse continue des volumes de courrier. Malgré la conjoncture économique défavorable, marquée par l’accélération du recul des volumes du courrier, des taux d’intérêt durablement bas, la baisse de fréquentation des bureaux de poste, des pressions sur les marges du colis et le contexte européen du Brexit, le chiffre d’affaires de La Poste est en croissance de 5,2 % en 2019, à 26 Md€. Un nouveau plan stratégique à horizon 2030 sera élaboré en 2020 pour
 
 <!-- p. 80 -->
-<!-- entete-page: 76 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### orange.fr
 
@@ -2594,7 +2555,6 @@ Le plan stratégique à l’horizon 2025 réaffirme l’ambition de FDJ de trans
 L’accélération du développement de FDJ est portée par une politique de croissance externe active au service d’une diversification de ses activités, qui a conduit à l’acquisition de Sporting Groupe en mai 2019. Le montant total des investissements réalisés par FDJ s’élève à 178,9 M€ en 2019, en croissance de 92 % par rapport à 2018, afin d’améliorer la qualité du service dans ses 30 000 points de vente et d’accroître les capacités du Groupe par des acquisitions stratégiques.
 
 <!-- p. 82 -->
-<!-- entete-page: 78 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### dexia.com
 
@@ -2669,7 +2629,6 @@ Malgré le contexte géopolitique international mouvementé en 2019 et un enviro
 En 2019, SFIL a refinancé un montant record de 4,2 Md€ de prêts au secteur public local français. Depuis mai 2019, elle propose en partenariat avec La Banque Postale des prêts verts pour financer des projets environnementaux menés
 
 <!-- p. 84 -->
-<!-- entete-page: 80 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### francetelevisions.fr
 
@@ -2740,7 +2699,6 @@ Un plan d’économies, d’investissements de long terme et de renouvellement d
 Le chantier de réhabilitation de la Maison de la Radio s’est poursuivi.
 
 <!-- p. 86 -->
-<!-- entete-page: 82 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### pro.arte.tv
 
@@ -2805,7 +2763,6 @@ RFI, France 24 et Monte Carlo Doualiya comptent en 2019 207,3 millions de cont
 Enfin, l’année 2019 a été marquée par le renforcement des langues africaines de RFI autour de trois pôles régionaux basés à Dakar (mandingue, peul), à Lagos (haoussa) et à Nairobi (swahili). RFI s’est engagé aux côtés de CFI dans le projet MédiaSahel afin d’engager une action cohérente entre média et développement.
 
 <!-- p. 88 -->
-<!-- entete-page: 84 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### rungisinternational.com
 
@@ -2868,7 +2825,6 @@ IN Groupe poursuit le développement de la carte nationale d’identité électr
 IN Groupe a connu une activité dynamique sur l’ensemble de ses pôles d’activité (BU). Sur la BU Identité (documents d’identité), elle a remporté plusieurs projets en Afrique (Côte d’Ivoire, Togo, Bénin) et de nouvelles références Border Control en France (Bâle-Mulhouse et Bordeaux). La BU Services a vu le début du système de traçabilité des produits du tabac (qui permet de lutter contre la contrefaçon des produits du tabac), le remplacement des anciennes cartes VTC, et le gain ou renouvellement de 17 projets. Enfin la BU Connect (composants) a enregistré 12 nouveaux clients dans le secteur bancaire, un démarrage réussi sur le marché américain, et quatre nouveaux projets (Côte d’Ivoire, Belarus, Allemagne, Turquie).
 
 <!-- p. 90 -->
-<!-- entete-page: 86 Rapport d’activité 2019 – 2020 de l’APE -->
 
 # TRANS-
 
@@ -2901,7 +2857,6 @@ Le transport maritime assure, en temps normal, 90 % des échanges mondiaux et 
 S’agissant de la privatisation d’Aéroports de Paris, autorisée par loi PACTE et ayant fait l’objet d’une procédure de référendum d’initiative partagée, le Conseil constitutionnel a constaté le 26 mars 2020,la fin de cette procédure, le nombre de soutiens valablement déposés au soutien de la proposition de loi étant
 
 <!-- p. 92 -->
-<!-- entete-page: 88 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### airfranceklm.com
 
@@ -2974,7 +2929,6 @@ L’État est particulièrement attentif à la performance environnementale du g
 La crise sanitaire sans précédent pour le secteur du transport aérien s’est traduite par une diminution du trafic de 99 % au mois d’avril 2020 par rapport à l’année précédente. Cette situation exceptionnelle a conduit à la fermeture de l’aéroport d’Orly et de nombreux terminaux à Roissy-Charles de Gaulle. Le Groupe a demandé la résiliation du contrat de régulation économique en cours et à arrêter la procédure en cours pour le prochain contrat. Le projet de terminal 4 devrait être décalé de plusieurs années.
 
 <!-- p. 94 -->
-<!-- entete-page: 90 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### sncf.com
 
@@ -3043,7 +2997,6 @@ L’entreprise englobe désormais dans son périmètre l’ensemble des activit�
 SNCF Réseau a affiché en 2019 des résultats en amélioration malgré l’impact de la grève en décembre 2019, qui s’est prolongée en début d’année 2020. Le chiffre d’affaires de l’entreprise, essentiellement constitué des redevances d‘infrastructures, s’est établi à 6,5 Md€, en augmentation de 3 % par rapport à 2018.
 
 <!-- p. 96 -->
-<!-- entete-page: 92 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### ratp.fr
 
@@ -3114,7 +3067,6 @@ Face à la crise sanitaire du Covid-19, le port a assuré la continuité de son 
 Le chiffre d’affaires du GPMH est de 197 M€ (+1,4 % par rapport à 2018), porté majoritairement par les redevances domaniales. L’endettement financier net diminue de 164 M€ à 121 M€ et se maintient pour la deuxième année consécutive sous le seuil des trois années de marge brute et confirme la gestion maîtrisée du port.
 
 <!-- p. 98 -->
-<!-- entete-page: 94 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### marseille-port.fr
 
@@ -3187,7 +3139,6 @@ L’année 2019 a permis la réalisation des dernières opérations du projet st
 À l’occasion du CIMER 2019, le Gouvernement a confirmé sa volonté de renforcer la coordination interportuaire de l’axe Nord et de faire des ports des Hauts-de-France, et notamment du GPMD, des acteurs majeurs du hub marchandises nord européen.
 
 <!-- p. 100 -->
-<!-- entete-page: 96 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### www.atmb.com www.sftrf.fr
 
@@ -3226,7 +3177,6 @@ SFTRF a présenté en 2019 un compte de résultat amélioré par rapport à l’
 TRANSPORTS 97
 
 <!-- p. 102 -->
-<!-- entete-page: 98 Rapport d’activité 2019 – 2020 de l’APE -->
 
 # AN-NEXES
 
@@ -3253,7 +3203,6 @@ Annexe 8 136 Effectifs par entreprise et par secteur
 Annexe 9 138 L’équipe dirigeante
 
 <!-- p. 104 -->
-<!-- entete-page: 100 Rapport d’activité 2019 – 2020 de l’APE -->
 
 <!-- tableau id=p104-t216 pages=104 -->
 - **Titre** : Annexe 1 Participations directes de l’État
@@ -3338,7 +3287,6 @@ Annexes 101
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 102 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Annexe 2
 
@@ -3438,7 +3386,6 @@ Autre administrateur élu en AG : Pierre-Eric POMMELLET
 ###### * société cotée
 
 <!-- p. 108 -->
-<!-- entete-page: 104 Rapport d’activité 2019 – 2020 de l’APE -->
 
 <!-- tableau id=p108-t133 pages=108 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3511,7 +3458,6 @@ Annexes 105
 ###### * société cotée
 
 <!-- p. 110 -->
-<!-- entete-page: 106 Rapport d’activité 2019 – 2020 de l’APE -->
 
 <!-- tableau id=p110-t133 pages=110 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3583,7 +3529,6 @@ Annexes 107
 ###### * société cotée
 
 <!-- p. 112 -->
-<!-- entete-page: 108 Rapport d’activité 2019 – 2020 de l’APE -->
 
 <!-- tableau id=p112-t133 pages=112 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3660,7 +3605,6 @@ Annexes 109
 ###### * société cotée
 
 <!-- p. 114 -->
-<!-- entete-page: 110 Rapport d’activité 2019 – 2020 de l’APE -->
 
 <!-- tableau id=p114-t133 pages=114 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3741,7 +3685,6 @@ Annexes 111
 ###### * société cotée
 
 <!-- p. 116 -->
-<!-- entete-page: 112 Rapport d’activité 2019 – 2020 de l’APE -->
 
 <!-- tableau id=p116-t133 pages=116 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3809,7 +3752,6 @@ Annexes 113
 ###### * société cotée
 
 <!-- p. 118 -->
-<!-- entete-page: 114 Rapport d’activité 2019 – 2020 de l’APE -->
 
 <!-- tableau id=p118-t133 pages=118 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3879,7 +3821,6 @@ Annexes 115
 ###### * société cotée
 
 <!-- p. 120 -->
-<!-- entete-page: 116 Rapport d’activité 2019 – 2020 de l’APE -->
 
 <!-- tableau id=p120-t133 pages=120 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3919,7 +3860,6 @@ Annexes 117
 ###### * société cotée
 
 <!-- p. 122 -->
-<!-- entete-page: 118 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Annexe 3
 
@@ -3984,7 +3924,6 @@ Annexes 119
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 120 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### NA: Non applicable
 
@@ -4021,7 +3960,6 @@ M. Caine bénéficie en outre d’une assurance-chômage privée. Au 31 décembr
 Annexes 121
 
 <!-- p. 126 -->
-<!-- entete-page: 122 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Annexe 4
 
@@ -4091,7 +4029,6 @@ Annexes 123
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 124 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Annexe 5
 
@@ -4175,7 +4112,6 @@ Annexes 125
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 126 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Recettes et emplois du CAS PFE depuis 2010
 
@@ -4218,7 +4154,6 @@ c) les reversements de dotations en capital, produits de réduction de capital o
 Annexes 127
 
 <!-- p. 132 -->
-<!-- entete-page: 128 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Annexe 6
 
@@ -4269,7 +4204,6 @@ Annexes 129
 ###### *au 30 juin 2020
 
 <!-- p. 134 -->
-<!-- entete-page: 130 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Annexe 7
 
@@ -4383,7 +4317,6 @@ Parité dans les conseils d’administration ou de surveillance des entreprises
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 132 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### SOGEPA, TSA, FSI EQUATION, CGMF, GIAT INDUSTRIES et SLI sont des SAS non soumise aux dispositions de parité
 
@@ -4400,7 +4333,6 @@ Parité dans les conseils d’administration ou de surveillance des entreprises
 Annexes 133
 
 <!-- p. 138 -->
-<!-- entete-page: 134 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Annexe 8
 
@@ -4437,7 +4369,6 @@ Annexes 133
 Annexes 135
 
 <!-- p. 140 -->
-<!-- entete-page: 136 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Annexe 9
 
@@ -4510,7 +4441,6 @@ Entre janvier 2015 et août 2017, il a exercé, toujours au sein de la direction
 À l’issue de sa scolarité à l’ENA, Isabelle Bui débute sa carrière au ministère de l’économie et des Finances, en 2008, à la direction générale du Trésor comme adjointe au chef de bureau
 
 <!-- p. 142 -->
-<!-- entete-page: 138 Rapport d’activité 2019 – 2020 de l’APE -->
 
 ###### Vincent Le Biez
 

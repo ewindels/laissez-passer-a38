@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Recettes fiscales de l’État
 
@@ -50,7 +49,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 3 -->
 
 ##### Graphique n° 1 : ventilation des recettes fiscales nettes en 2021 (Md€)
 
@@ -67,7 +65,6 @@ Autres recettes fiscales nettes (19 %)
 Source : direction du budget
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -92,7 +89,6 @@ La hausse des recettes fiscales par rapport à 2020 est principalement la consé
 [^1]: 1 Les recettes fiscales nettes se calculent par différence entre les recettes fiscales brutes et les remboursements et dégrèvements. En 2021, le montant des recettes fiscales brutes a été de 426,1 Md€ et celui des remboursements et dégrèvements de 130,4 Md€.
 
 <!-- p. 5 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 5 -->
 
 Une telle progression est inédite. L’élasticité des recettes fiscales nettes budgétaires, qui est le rapport entre leur taux de croissance et celui du PIB en valeur, s’établit à 2,3, sur la base d’une hypothèse provisoire de croissance du PIB en volume de 7,0 % et de 7,9 % en valeur. Ce niveau est bien supérieur à sa tendance de long terme (proche de 1) et aux élasticités constatées en sortie de crise financière (respectivement 1,2 et 1,6 en 2010 et 2011). En comptabilité nationale, l’évolution spontanée des prélèvements obligatoires de l’État serait de l’ordre de 15,3 %, soit une élasticité de 1,9.
 
@@ -107,7 +103,6 @@ La plupart des autres mesures ont été décidées antérieurement et affectent 
 Dans un contexte sanitaire incertain, les prévisions de recettes fiscales nettes ont été fortement revues à la baisse (-13,3 Md€) pendant les débats parlementaires sur le projet de loi de finances 2021, qui se sont déroulés pendant la deuxième vague épidémique. Elles ont ensuite été légèrement relevées (+1,1 Md€) dans la première loi de finances rectificatives (LFR I) du 19 juillet 2021, malgré une nouvelle diminution des prévisions d’IS (-2,6 Md€). Les estimations d’IS ont été relevées trois mois plus tard de
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 8,0 Md€ à l’occasion des estimations révisées des recettes 2021 associées au PLF 2022. Les prévisions de recettes fiscales nettes dans la deuxième loi de finances rectificatives (LFR II) du 1er décembre 2021, supérieures de 18,6 Md€ à celles de la LFR I, ont permis de prendre en compte les données d’encaissement très dynamiques, en particulier sur l’IS et la TVA. Malgré ces dernières révisions, des plus-values de 18,2 Md€ au total ont été in fine constatées sur tous les grands impôts.
 
@@ -124,7 +119,6 @@ Le reste de l’écart, soit 13 Md€ environ, est plus délicat à expliquer. L
 L’analyse de l’exercice 2021, rendue très difficile par les incertitudes liées à la crise sanitaire, conforte l’intérêt des dispositions de la loi organique du 28 décembre 2021. Elle élargit notamment les compétences du Haut Conseil des finances publiques qui devra vérifier la cohérence des prévisions de recettes retenues en lois de finances. L’implication de tiers extérieurs disposant de suffisamment d’informations pour pouvoir auditer les estimations, pourrait contribuer au renforcement de la qualité des prévisions de recettes fiscales et à l’amélioration du pilotage infra-annuel des finances publiques.
 
 <!-- p. 7 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 7 -->
 
 # Recommandations
 
@@ -133,7 +127,6 @@ L’analyse de l’exercice 2021, rendue très difficile par les incertitudes li
 \2. Fournir dans les documents budgétaires, à l’occasion de chaque loi de finances (initiale et rectificative) et en exécution, les estimations d’emplois taxables et d’élasticité de la TVA à ces emplois taxables, de croissance de bénéfice fiscal d’IS, et des principaux revenus catégoriels soumis à l’IR, avec des séries longues. (nouvelle recommandation) (DB, DG Trésor, DGFiP)
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -158,7 +151,6 @@ L’analyse de l’exercice 2021, rendue très difficile par les incertitudes li
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 9 -->
 
 # Introduction
 
@@ -175,7 +167,6 @@ Les recettes fiscales nettes se calculent par différence entre les recettes fis
 [^2]: 2 Cette note analyse les recettes fiscales comptabilisées en recettes du budget général de l’État. En revanche, elle n’examine pas la fraction des recettes fiscales qui est affectée à d’autres administrations publiques (sécurité sociale, collectivités locales). Les éventuelles modifications apportées à la répartition des recettes fiscales entre les administrations publiques sont mentionnées, lorsqu’elles concernent l’État, dans les mesures de transfert. Ces dernières concernent principalement la TVA et la TICPE.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -266,7 +257,6 @@ Après un recul très marqué en 2020 (-25,3 Md€ soit -9,0 % par rapport à 20
 Source : ministère de l’économie, des finances et de la relance. Nota bene : le montant des recettes fiscales nettes de 2010 n’inclut pas le rendement de 16,6 Md€ des impôts locaux affectés transitoirement à l’État cette année-là.
 
 <!-- p. 11 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 11 -->
 
 Le produit de la quasi-totalité des lignes de recettes augmente à l’exception de la TVA qui fait l’objet de transferts d’ampleur inédite : à partir de 2021, près de la moitié de la TVA nette est transférée à d’autres administrations publiques que l’État (54 Md€ à la sécurité sociale et 37 Md€ aux collectivités locales) et cette taxe ne représente en 2021 plus qu’un tiers des recettes de l’État. Les autres grands impôts croissent fortement, en particulier l’IS sous la reprise d’activité et la TICPE, qui bénéficie de la rebudgétisation de la part qui était auparavant affectée au CAS « Transition énergétique ». L’IR progresse de 4,6 Md€, et les autres recettes fiscales nettes rebondissent, sous l’effet notamment de la disparition du dégrèvement qui finançait jusqu’en 2020 la réforme de la taxe d’habitation.
 
@@ -286,7 +276,6 @@ Le produit de la quasi-totalité des lignes de recettes augmente à l’exceptio
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Graphique n° 3 : part des différents impôts dans les recettes fiscales nettes de l’État
 
@@ -319,7 +308,6 @@ L’augmentation de 39,8 Md€ des recettes fiscales entre 2020 et 2021 résulte
 - les mesures classées comme mesures de périmètre et de transfert ont diminué les recettes fiscales de –4,0 Md€ par rapport à 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 13 -->
 
 ##### Graphique n° 4 : évolution des recettes fiscales entre 2020 et 2021 (Md€)
 
@@ -332,7 +320,6 @@ Source : direction du budget – Cour des comptes Note de lecture : suite à la 
 Le taux d’évolution spontanée des recettes fiscales nettes de l’État s’établit à +18,0 %, un tel taux de croissance n’ayant pas été atteint depuis
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 2005, même en sortie de crise financière de 2008-2009. L’élasticité des recettes fiscales nettes budgétaires s’élèverait à 2,3 en 20213 et atteindrait donc un niveau très élevé par rapport à sa valeur de long terme (proche de 1). Elle est bien supérieure à celle qui a prévalu en sortie de crise ainsi que dans les phases de forte croissance de PIB (2001 puis 2006). En 2017, l’élasticité avait cependant déjà dépassé 2, tirée par une évolution de la TVA plus forte que la croissance économique.
 
@@ -367,7 +354,6 @@ Un tiers de la croissance spontanée des recettes fiscales en 2021 résulte du d
 [^3]: 3 Ce calcul repose sur les estimations de croissance de l’Insee publiées fin janvier 2022, soit une croissance du PIB en valeur de 2021 de 7,9 % et du PIB en volume de 7,0 %. 4 L’écart principal entre l’évolution spontanée des recettes fiscales nettes de l’État en budgétaire et en comptabilité nationale provient du ralentissement du rythme de traitement des demandes de restitutions de crédits de TVA : elles accroissent les recettes nettes de 1,9 Md€ mais n’affectent pas la TVA de comptabilité nationale, qui les retraite.
 
 <!-- p. 15 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 15 -->
 
 <!-- tableau id=p015-t202 pages=15 -->
 - **Titre** : Tableau n° 3 : croissance des principaux impôts en 2021 (en Md€ sauf indication contraire)
@@ -391,7 +377,6 @@ S’agissant de la TVA, la croissance des emplois taxables était estimée à 9,
 [^5]: 5 Impact sur les recettes de la TVA de la déformation entre deux années de la consommation en faveur de produits plus ou moins taxés.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’assiette de l’IS a chuté entre 2019 et 2020 mais l’impact sur le solde d’IS versé en 2021 a été contenu car les entreprises ont anticipé dès 2020 leur baisse de résultat. Elles ont donc massivement autolimité6 leurs versements d’acomptes. L’évolution spontanée de l’IS de +36,1 % a bénéficié surtout du dynamisme du bénéfice fiscal en 2021 dont la croissance n’est pas encore connue avec certitude, mais qui est à l’origine d’un cinquième acompte exceptionnellement haut. La hausse du bénéfice fiscal 2021 a pu être accrue par une propension des entreprises à ajuster leurs acomptes à la hausse en fin d’année, amplifiant également l’effet positif sur l’IS de la diminution des impôts de production.
 
@@ -408,7 +393,6 @@ Les différentes mesures ont eu en 2021 un impact négatif sur les recettes fisc
 [^6]: 6 Les entreprises qui anticipent une baisse de leurs résultats peuvent réduire leurs versements d’IS en fin d’année.
 
 <!-- p. 17 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 17 -->
 
 #### A - Des mesures massives de transfert entre l’État et les collectivités locales
 
@@ -421,7 +405,6 @@ Un autre transfert de TVA, de 23,0 Md€, a par ailleurs été affecté aux dép
 Les collectivités locales bénéficient donc désormais d’une ressource dynamique, surtout en période de reprise économique, et beaucoup moins volatile que la CVAE, dont la mécanique d’acomptes et de solde pouvait parfois conduire à des évolutions heurtées. Sur les années récentes et avant sa suppression, la dynamique de la TH était pour sa part proche de celle de la TVA.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t186 pages=18 -->
 - **Titre** : Tableau n° 4 : mesures de périmètre et de transfert en 2021 (Md€)
@@ -452,7 +435,6 @@ En plus de ces mesures de transfert et de périmètre, d’autres mesures nouvel
 À l’exception de la suppression du crédit d’impôt pour la transition énergétique (CITE), les mesures de la LFI 2021 concernent principalement la réforme des impôts de production. Les mesures antérieures ont des impacts importants, à la hausse, comme à la baisse.
 
 <!-- p. 19 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 19 -->
 
 <!-- tableau id=p019-t245 pages=19 -->
 - **Titre** : Tableau n° 5 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2021 (Md€)
@@ -480,7 +462,6 @@ S’agissant de l’IS, la poursuite de la trajectoire de baisse du taux d’imp
 La suppression du CICE en 2019 a un impact positif sur les recettes nettes d’IS car les créances fiscales imputées et restituées diminuent progressivement. En 2021, cet impact positif est de +1,3 Md€ sur l’IS et de +0,2 Md€ sur l’IR. Le renforcement des allègements de cotisations sociales venus remplacer le CICE a conduit à élargir l’assiette de l’IS entre l’impôt dû au titre de 2018 et l’impôt dû au titre de 2019. Cet élargissement a joué favorablement sur l’IS 2019 via le 5ème acompte 2019 (+2,0 Md€) et sur l’IS 2020 via le solde 2019 et les acomptes calés sur l’exercice 2019 (+5,8 Md€ au-delà des 2 Md€ déjà perçus en 2019). En revanche, en 2021, si les acomptes établis sur l’exercice 2020 prennent bien en compte une assiette étendue, aucun accroissement supplémentaire de la base fiscale au titre de cette mesure ne vient affecter le solde et le 5ème acompte : il en résulte un contrecoup, qui pèse négativement sur les recettes d’IS, pour -2,3 Md€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Enfin, la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques prévoyait la possibilité de sur-amortir les coûts d’acquisition de certains investissements réalisés entre avril 2015 et avril 2016 ce qui a réduit le résultat fiscal des bénéficiaires pendant la durée d’utilisation des biens (5 à 6 ans). Cette mesure ne réduit plus l’assiette de l’IS en 2021, qui bénéficie donc d’un contrecoup positif, à hauteur de +0,4 Md€.
 
@@ -495,12 +476,10 @@ En conséquence, la Cour reconduit la recommandation suivante :
 [^7]: 7 « La situation d’ensemble des finances publiques (à fin janvier 2022) », rapport public annuel de la Cour 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
 ##### Recommandation n°1. (DB, DG Trésor, DGFiP, DGDDI) : Faire figurer le détail des mesures nouvelles de l’année écoulée dans une annexe au projet de loi de règlement (recommandation reconduite)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -548,7 +527,6 @@ Exécution 31 décembre 2021
 Source : ministère de l’économie, des finances et de la relance
 
 <!-- p. 23 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
 
 Un écart massif entre la prévision initiale et l’exécution est constaté sur chacun des grands impôts, mais tout particulièrement sur l’IS, avec des recouvrements supérieurs à la prévision de LFI 2021 de 15,3 Md€, ainsi que sur la TVA (écart de 10,0 Md€).
 
@@ -574,7 +552,6 @@ Les prévisions ont ensuite été très légèrement relevées en LFR I : cepend
 La LFR II, élaborée à partir des données comptables à fin septembre et publiée un mois avant la fin d’année, a permis de tenir compte partiellement du dynamisme des encaissements. Mais l’écart entre l’exécution et la LFR II, promulguée un mois avant la fin de l’année, reste très élevé et inédit : il résulte en grande partie d’un cinquième acompte d’IS exceptionnel, difficile à anticiper et connu seulement en toute fin d’année 2021.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### Graphique n° 8 : révisions des recettes fiscales nettes entre l’exécution et la LFI (en %)
 
@@ -613,7 +590,6 @@ Le vote de la LFI 2021 a été marqué par d’importantes modifications apport�
 À l’inverse, les données d’encaissements 2020 étaient meilleures qu’anticipé au moment de la confection du PLF : la révision en hausse des prévisions de recettes 2020 a eu mécaniquement un impact positif, d’un peu plus de 2 Md€, sur les prévisions 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
 
 Au total, la révision des recettes fiscales nettes entre le PLF 2021 et la LFI 2021 s’établit donc à -13,3 Md€. Alors que la prévision d’évolution spontanée des recettes fiscales nettes atteignait près de 11,6 % dans le PLF 2021, soit une élasticité au PIB de 1,48, elle n’est que de 5,7 % en LFI 2021, soit une élasticité de 0,9, légèrement inférieure à la moyenne observée des élasticités entre 2000 et 2019.
 
@@ -647,7 +623,6 @@ L’évolution spontanée de l’IR a été également abaissée pour prendre en
 [^8]: 8 Évolution du PIB valeur prévue à +8,3 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### B - Des révisions apportées ensuite en lois de finances rectificatives qui se sont révélées insuffisantes
 
@@ -662,7 +637,6 @@ Comme en 2020, la prévision d’impôt sur les sociétés a été particulière
 [^9]: 9 Loi n°2021-953 du 19 juillet 2021 et loi n°2021-1549 du 1er décembre 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 27 -->
 
 Les prévisions des autres impôts ont été relevées dès la LFR I, mais ont dû ensuite être de nouveau fortement réajustées. Les évaluations de TVA et d’autres recettes fiscales nettes, en particulier des droits de mutation à titre gratuit, ont ainsi été révisées en hausse en LFR I (+2,8 Md€ pour la TVA et + 1,2 Md€ pour les DMTG), puis de nouveau en LFR II, respectivement de +2,9 Md€ et de +1,1 Md€ afin de tenir compte des données mensuelles de recouvrement. L’IR a été revu en forte hausse en LFR I (+3,0 Md€), afin de prendre en compte l’exécution 2020 et les premières données d’encaissement, puis a peu été revu en LFR II (+0,7 Md€).
 
@@ -705,7 +679,6 @@ Les prévisions des autres impôts ont été relevées dès la LFR I, mais ont d
 Source : Cour des comptes, ministère de l’économie, des finances et de la relance
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## II - Un écart entre les prévisions et l’exécution principalement imputable à une évolution spontanée meilleure qu’anticipé
 
@@ -733,7 +706,6 @@ Les principaux écarts entre l’évaluation de LFR pour 2020 et l’exécution 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 29 -->
 
 #### B - Des allers-retours dans l’estimation de l’évolution spontanée
 
@@ -750,7 +722,6 @@ Au total, la plus-value de 18,2 Md€ par rapport à la prévision de la LFR II 
 [^10]: 10 Si l’élasticité des recettes fiscales nettes avait été de 1,7 comme prévu en LFR II, avec une croissance du PIB de 7,9 % en valeur, l’évolution spontanée des recettes aurait été de +13,2 %, soit +6,0 Md€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t339 pages=30 -->
 - **Titre** : Tableau n° 8 : estimation par la Cour des révisions en 2021 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
@@ -772,7 +743,6 @@ Jusqu’en 2016, l’élasticité des recettes fiscales nettes au PIB était inf
 11Les cinquièmes acomptes nets d’autolimitations se sont établis, depuis 2008, entre - 3,5 Md€ et +3,5 Md€.
 
 <!-- p. 31 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 31 -->
 
 <!-- tableau id=p031-t202 pages=31 -->
 - **Titre** : Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2021
@@ -805,7 +775,6 @@ Les transferts de TICPE aux collectivités locales et à l’AFITF sont moindres
 [^12]: 12 Il s’agit d’un montant de 765 M€ versé par l’Union européenne dans le cadre du financement européen du plan de relance français. L’État a gardé la totalité du versement de l’UE en 2021 (5,1 Md€) et a reversé à la sécurité sociale, par un transfert de TVA, la fraction qui finance certaines mesures relevant du « Ségur de la santé ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 D’autres révisions sont intervenues en cours d’année, mais sont quasiment sans effet sur l’écart entre la prévision de LFI et l’exécution.
 
@@ -834,7 +803,6 @@ Seule une partie de la plus-value de 18,2 Md€ (environ 5 Md€ en première an
 [^13]: 13 Y compris effet retour positif sur les recettes d’IR et d’IS.
 
 <!-- p. 33 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 33 -->
 
 # Chapitre III
 
@@ -855,7 +823,6 @@ En 2020, la DGFiP avait également accéléré le rythme de traitement des deman
 L’évolution des remboursements dépend aussi des choix des entreprises entre report de crédit et demande de restitution. En effet, lorsqu’une entreprise présente une TVA déductible supérieure à sa TVA brute, elle peut soit demander une restitution de TVA, soit reporter son crédit et l’utiliser ultérieurement. En supposant que l’écart entre TVA brute et TVA déductible est homogène entre les entreprises, leur préférence en 2020 pour les demandes de restitution pourrait être à l’origine d’un surcoût de restitutions cette même année pouvant aller jusqu’à 0,8 Md€, induisant un contrecoup positif de même ampleur sur la TVA nette 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’évolution de la crise a enfin pu jouer sur le coût des crédits d’impôt, avec par exemple la diminution du coût du crédit d’impôt d’IR pour l’emploi de salariés à domicile sous l’effet de la contraction de la dépense des ménages pendant les confinements (-0,2 Md€). L’activité du contrôle fiscal a aussi progressivement repris, de même que le fonctionnement des services chargés du suivi des contentieux et des tribunaux, permettant de rattraper tout ou partiellement le retard accumulé dans le traitement des dossiers.
 
@@ -872,7 +839,6 @@ En revanche trois autres facteurs ont peut-être été insuffisamment pris en co
 En supposant que l’écart entre TVA brute et TVA déductible est homogène entre les entreprises, leur plus forte propension à reporter  leurs crédits de TVA14 en 2021 par rapport à 2020 pourrait expliquer jusqu’à 0,8 Md€15 de baisse des remboursements et dégrèvements de TVA en 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 35 -->
 
 Des exonérations de TVA et de droits de douanes sur les importations de produits phytosanitaires ont aussi été accordées à compter de mars 2020 mais ont été peu mobilisées en 2021, induisant un contrecoup positif sur le rendement de la TVA d’environ 0,3 Md€.
 
@@ -885,7 +851,6 @@ Elle serait alors comparable à ce qui a été constaté sur certaines années r
 [^14]: 14 La comptabilité nationale corrige les effets liés aux rythmes de traitement des demandes de crédits de TVA mais pas les reports. 15 Estimation de la Cour, cf. annexe. 16 1,4 Md€ votés en LFR II pour compenser le coût des dons à des pays tiers de vaccins contre la Covid-19 (660 M€) et le transfert de la quote-part des financements européens reçus en 2021 au titre du financement d’investissements dans les établissements de santé et médico-sociaux (« Ségur Investissement », 765 M€). 17 D’autres facteurs peuvent expliquer, dans le passé, la décorrélation entre l’évolution de l’impôt et celle des emplois taxables : l’amélioration du recouvrement, de paiements tardifs, ou encore le développement de nouveaux marchés non pris en compte dans le calcul de l’assiette économique mais taxés à la TVA. À titre d’exemple certains marchés secondaires comme celui des certificats d’énergie ou les quotas carbone ne sont pas intégrés au calcul de l’assiette économique mais peuvent faire l’objet d’un assujettissement à la TVA.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## II - Une exécution d’IS dont les facteurs d’explication ne sont que partiellement identifiés
 
@@ -900,7 +865,6 @@ En LFR II, le Gouvernement avait retenu une hypothèse de croissance de bénéfi
 Par ailleurs, il est possible qu’en 2021 la propension à verser un 5ème acompte ait été bien supérieure à 50 %, avec des recettes tirées par la forte croissance des résultats de quelques grandes entreprises financières et industrielles, tandis que l’activité des petites entreprises de services a encore pâti de la situation sanitaire dégradée. Il est donc possible que la croissance du bénéfice fiscal en 2021 ait majoritairement bénéficié au 5ème acompte, au dépend du solde qui sera versé en 2022 (« propension à verser un 5ème acompte élevée »).
 
 <!-- p. 37 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 37 -->
 
 ##### Impact du 5ème acompte d’impôt sur les sociétés
 
@@ -921,7 +885,6 @@ Une partie du dynamisme de l’IR s’explique par la baisse en 2021 du coût de
 [^18]: 18 Par convention, l’administration considère qu’il n’y a pas de mesures nouvelles en dépenses et donc qu’il ne peut y avoir d’impact indirect sur les impôts de mesures nouvelles en dépenses. 19 Bien qu’il soit difficile de reconstituer une série historique compte-tenu des difficultés à chiffrer l’intégralité des mesures nouvelles d’IS.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En retraitant l’impact de ces crédits d’impôt, l’évolution spontanée de l’IR serait moindre, de 4,8 %, soutenue par l’évolution dynamique des revenus catégoriels. La croissance de la masse salariale en 2021, qui constitue le principal sous-jacent aux recettes d’IR s’établirait à +8,9 %20. En parallèle, l’impôt sur le revenu est tiré par la forte progression en 2021 des dividendes (+34 %) et des plus-values immobilières (+35 %).
 
@@ -936,7 +899,6 @@ Corrigés d’effets transitoires, la croissance spontanée de la TICPE se serai
 [^20]: 20 Source ACOSS, moyenne annuelle annoncée lors de la publication du quatrième trimestre 2021 21 Des différences de champ pourraient expliquer une partie de ces écarts.
 
 <!-- p. 39 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 39 -->
 
 En comptabilité nationale, l’évolution de la TICPE nette totale serait de l’ordre de 10 %.
 
@@ -953,7 +915,6 @@ La crise est donc indirectement responsable d’un contrecoup positif très impo
 [^22]: 22 Les grandes entreprises ayant bénéficié d’un report d’échéances fiscales et sociales ou d’un prêt garanti par l’État se sont engagées en effet à ne pas verser de dividendes à leurs actionnaires : les retenues à la source sur dividendes distribués à des non-résidents ont baissé de -1,4 Md€ entre 2019 et 2020. 23 En tenant compte de la réforme des paiements fractionnés et différés qui date de 2015 mais dont la montée en charge aurait été progressive si bien qu’un contrecoup de - 0,3 Md€ serait encore observé en 2021.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t186 pages=40 -->
 - **Titre** : Tableau n° 10 : produits des principales autres recettes fiscales nettes
@@ -978,7 +939,6 @@ La crise est donc indirectement responsable d’un contrecoup positif très impo
 La forte croissance des autres recettes fiscales nettes résulte aussi d’un effet transitoire, lié à un moindre coût des contentieux en 2021, après une année 2020 au cours de laquelle les décaissements de contentieux de séries avaient été particulièrement élevés (2,2 Md€ pour le contentieux OPCVM contre 2,2 Md€ en 2021 et 1,5 Md€ pour le précompte contre un coût presque nul en 2021, y compris intérêts moratoires). Ce ralentissement est cependant temporaire : des montants importants sont encore provisionnés dans les comptes de l’État et le contentieux précompte fait encore l’objet de jugements en cours.
 
 <!-- p. 41 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 41 -->
 
 ## VI - La prévision des recettes fiscales : un exercice compliqué, un processus à sécuriser
 
@@ -999,7 +959,6 @@ Il n’en demeure pas moins que, pour qu’un audit systématique et de qualité
 [^24]: 24 Loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Surtout, les hypothèses retenues lors des révisions en cours d’année mériteraient d’être davantage explicitées. La pression imposée par le contexte sanitaire dégradé a pu obliger l’administration et le Gouvernement à produire des estimations actualisées dans l’urgence. Il n’en reste pas moins que l’impact sur les recettes fiscales des modifications du cadrage macroéconomique pendant les débats du PLF n’a pas été détaillé. De même, les éléments justifiant les nouvelles estimations inscrites en loi de finances rectificative, en particulier en LFR I, ont été peu explicités. Les liens entre les indicateurs macroéconomiques et le rendement des recettes devraient être davantage explicités car il s’agit d’éléments importants dans les prévisions des plus grands impôts et qui sont susceptibles de se reproduire d’année en année.
 
@@ -1014,7 +973,6 @@ Une partie des plus-values enregistrées en 2021 provient par ailleurs d’une d
 Or les coûts futurs associés à ces engagements ne sont pas présentés explicitement dans les documents budgétaires.
 
 <!-- p. 43 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 43 -->
 
 En comptabilité budgétaire, comme le programme Remboursements et dégrèvements d’impôt d’État est un programme évaluatif, aucun de ces engagements n’est retracé ni en prévision, ni en exécution, au travers les autorisations d’engagement. En comptabilité générale, seuls les crédits d’impôt reportables et non restituables (en l’occurrence le crédit d’impôt mécénat), pour lesquels il est difficile de déterminer l’impact pluriannuel, sont classés en engagements hors bilan. En revanche, tous les autres crédits d’impôt25 ont un effet sur le bilan et le compte de résultat l’année de leur octroi, qu’ils soient dépensés dès cette année-là ou ultérieurement. Le mécanisme est similaire en comptabilité nationale qui enregistre l’effet de nombreux crédits d’impôt sur le solde public lorsque la créance est portée à la connaissance de l’administration.
 
@@ -1025,7 +983,6 @@ Les documents budgétaires devraient réconcilier ces trois comptabilités et pr
 [^25]: 25 CIR, CICE, PTZ…
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 # Chapitre IV
 
@@ -1048,7 +1005,6 @@ Recommandation n°2 (DB) : Faire figurer le détail des mesures nouvelles de l�
 Cette recommandation avait déjà été partiellement mise en œuvre en 2019, en faisant figurer dans l’exposé général des motifs du projet de loi de règlement pour 2019, un tableau décomposant pour chaque grand impôt la croissance des recettes entre évolution spontanée, mesures nouvelles et mesures de périmètre et de transfert. Ce tableau a été de nouveau introduit dans l’exposé général des motifs du projet de loi de règlement pour 2020 mais mériterait d’être assorti d’une liste plus détaillée, par impôt, des principales mesures nouvelles : cela permettrait de mettre en relief les grands motifs de révisions entre l’exécution d’une part et d’autre part le PLF qui fournit au travers des Voies et Moyens tome I et du Rapport Économique Social et Financier, la liste des mesures pour l’année à venir. Cette recommandation est dès lors reconduite.
 
 <!-- p. 45 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 45 -->
 
 ## II - Récapitulatif des recommandations formulées au titre de la gestion 2021
 
@@ -1059,7 +1015,6 @@ Recommandation n°1 (DB, DG Trésor, DGFiP, DGDDI) : Faire figurer le détail de
 Recommandation n°2 (DB, DG Trésor, DGFiP) : Fournir dans les documents budgétaires, à l’occasion de chaque loi de finances, initiale et rectificative, et en exécution, les estimations d’emplois taxables et d’élasticité de la TVA à ces emplois taxables, de croissance de bénéfice fiscal d’IS, des principaux revenus catégoriels soumis à l’IR, avec des séries longues. (nouvelle recommandation)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### Annexe n° 1 : Les modalités de compensation de la baisse des impôts locaux
 
@@ -1074,7 +1029,6 @@ Comme annoncé dans le cadre du Plan de Relance, les articles 2 et 3 de la loi d
 - L’abaissement du taux de plafonnement de la CET (CVAE et CFE) en fonction de la valeur ajoutée, ramené de 3 % à 2 % de la valeur ajoutée afin d’éviter que le gain pour certaines entreprises de la baisse de la CVAE et des impôts fonciers ne soit neutralisé par le plafonnement. Malgré cette baisse, le coût pour l’État du plafonnement de la CET diminue de 0,6 Md€ : la CET des entreprises plafonnées diminue en effet moins que de moitié (passant de 3 % de la valeur ajoutée à 2 % de la valeur ajoutée).
 
 <!-- p. 47 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 47 -->
 
 ##### Graphique n° 11 : impact de la réforme par agent économique
 
@@ -1105,7 +1059,6 @@ Plafonnement à la valeur ajoutée CET 0,9Md€
 Source : documents budgétaires, traitement Cour des comptes
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t186 pages=48 -->
 - **Titre** : Tableau n° 11 : gains et pertes liés à la réforme, par agent (Md€)
@@ -1134,7 +1087,6 @@ Source : documents budgétaires, traitement Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 49 -->
 
 Source : Ministère de l’économie, des finances et de la relance
 
@@ -1147,7 +1099,6 @@ Un autre transfert de TVA, de 23,0 Md€, a par ailleurs été affecté aux dép
 La réforme de la TH explique aussi l’importante diminution des remboursements et dégrèvements d’impôts locaux. Les dégrèvements de taxe d’habitation (plafonnement en fonction du revenu et dégrèvement permettant de compenser les communes de la suppression progressive de la taxe d’habitation) deviennent en effet des exonérations de taxe d’habitation en 2021 si bien que leur coût (13,7 Md€) n’est plus enregistré en dépenses mais vient minorer les recettes de TH restante. Le dégrèvement qui permettait de compenser les communes de la suppression progressive de la TH s’élevait à 10,3 Md€ : en contrepartie de sa suppression, les communes perçoivent désormais la part de TFPB précédemment perçue par les départements (modulo un coefficient correcteur versé par l’État).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t199 pages=50 -->
 - **Titre** : Tableau n° 12 : gains et pertes liés à la réforme, par agent économique (Md€)
@@ -1168,7 +1119,6 @@ La réforme de la TH explique aussi l’importante diminution des remboursements
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 51 -->
 
 ##### III- En conséquence, le financement des collectivités locales s’appuie désormais sur d’importants transferts de TVA
 
@@ -1203,7 +1153,6 @@ TVA CVAE TH
 Source : Insee comptes nationaux, traitement Cour des comptes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### Annexe n° 2 : Les mesures fiscales face à la crise sanitaire en 2021
 
@@ -1222,14 +1171,12 @@ L’importation de produits sanitaires a également fait l’objet d’exonérat
 [^26]: 26 En revanche, contrairement à 2020, le dépôt de la liasse fiscale et le paiement du solde de l’IS n’ont pas été décalés de mai à juin. 27 L’administration indique que ces données sont très fragiles et ne dispose pas de nouveau chiffrage à date. 28 Source : rapport économique, social et financier annexé au PLF pour 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 53 -->
 
 Enfin, un décret29 en 2020 avait aussi permis de réduire de six mois à trois mois la périodicité des remboursements de TICPE au profit des transporteurs routiers de marchandises et des exploitants de transport public routier de voyageurs. Ce système a été pérennisé en 2021 mais n’a pas engendré de coût supplémentaire dans la mesure où il était déjà en place l’année précédente.
 
 [^29]: 29 Décret 2020-665 du 2 juin 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### Annexe n° 3 : L’impôt sur le revenu
 
@@ -1262,7 +1209,6 @@ Les prévisions d’impôt sur le revenu ont ensuite été substantiellement rel
 L’IR net s’établit au final à 78,7 Md€, soit respectivement 5,4 Md€ et 1,6 Md€ de plus que les prévisions de LFI et de LFR 2.
 
 <!-- p. 55 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 55 -->
 
 La plus-value constatée en fin d’année par rapport à la LFR II résulte notamment de versements de solde plus dynamiques qu’anticipé : l’évolution des traitements et salaires soumis à l’IR et qui tiennent compte des indemnités de chômage partiel s’élève à +2,2 % contre une prévision à -0,6 % en LFR II. Cette prévision intégrait la forte croissance de l’activité partielle (+28 Md€) et reposait s’agissant des salaires sur les données macroéconomiques disponibles : la masse salariale 2020 soumise à cotisations sociales aurait décru de -5,7 % d’après l’ACOSS. Ces écarts résultent en partie de différences de champs car l’assiette de l’IR recouvre également les salaires agricoles et les branches non marchandes qui n’ont pas fait l’objet de chômage partiel. L’analyse reste cependant à affiner dans les prochains mois.
 
@@ -1290,7 +1236,6 @@ En tenant compte de ces mesures nouvelles, l’IR a crû spontanément de 5,9 % 
 [^30]: 30 Source ACOSS, troisième trimestre 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 L’évolution totale de l’impôt net sur le revenu est donc de +4,8 Md€ (+0,3 Md€ de mesures et +4,4 Md€ d’évolution spontanée). Elle se décompose en :
 
@@ -1305,7 +1250,6 @@ En retraitant aussi l’impact de ces deux derniers crédits d’impôt, l’év
 [^31]: 31 Il s’agit notamment des traitements et salaires, des pensions et des allocations chômage.
 
 <!-- p. 57 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 57 -->
 
 ##### Graphique n° 13 : recettes budgétaires d’IR depuis 2007 (Md€)
 
@@ -1343,7 +1287,6 @@ En retraitant aussi l’impact de ces deux derniers crédits d’impôt, l’év
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ### Annexe n° 4 : L’impôt sur les sociétés
 
@@ -1376,7 +1319,6 @@ L’évolution spontanée in fine constatée s’établirait à +36,1 %, soit fi
 L’impact des mesures nouvelles est un peu moins négatif qu’anticipé. Un crédit d’impôt introduit en LFI 2021 en faveur des bailleurs abandonnant leurs loyers de novembre 2021 devait coûter 0,8 Md€, son coût final n’est que de quelques dizaines de millions d’euros.
 
 <!-- p. 59 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 59 -->
 
 Les aménagements apportés au dispositif des reports en arrière de déficit pendant la crise ont au total diminué les recettes de 0,3 Md€. La LFR III pour 2020 a en effet autorisé les entreprises à demander, dès la liquidation en 2021 de l’IS au titre 2020, le remboursement immédiat de leurs stocks de créances de reports en arrière de déficits et de celles constatées en 2020 : l’impact de cette mesure, intégré dans l’estimation de la LFI 2021, était initialement estimé à -0,7 Md€. La LFR I pour 2021 a permis jusqu’au 30 septembre 2021 de reporter en arrière le déficit sur les trois dernières années au lieu d’une seule. L’impact de cette seconde mesure, pris en compte uniquement à compter de la LFR 1 dans les estimations, était évalué à -0,4 Md€ : le total des assouplissements de RAD devait donc peser sur les recettes d’IS à hauteur de -1,1 Md€.
 
@@ -1389,7 +1331,6 @@ Par ailleurs, la suppression du CICE en 2019 a plusieurs effets : elle a tout d�
 Enfin, la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques prévoyait la possibilité de sur-amortir les coûts d’acquisition de certains investissements réalisés entre avril 2015 et avril 2016 ce qui a réduit le résultat fiscal des bénéficiaires pendant la durée d’utilisation des biens. Pour une durée d’environ 5 à 6 ans, cette mesure ne réduit plus l’assiette de l’IS en 2021, qui bénéficie donc d’un contrecoup positif, à hauteur de +0,1 Md€.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t187 pages=60 -->
 - **Titre** : Tableau n° 18 : mesures nouvelles à l’impôt sur les sociétés (Md€)
@@ -1412,7 +1353,6 @@ Enfin, la loi du 6 août 2015 pour la croissance, l’activité et l’égalité
 Le rendement de l’IS a pu aussi être affecté par deux facteurs non recensés dans les mesures nouvelles mais jouant en sens contraire. D’une part, le coût des imputations de CIR diminue de -0,8 Md€ car les entreprises n’ont pu, lors de la liquidation en 2021 de leur IS 2020 imputer des montants importants de crédits d’impôts sur leurs versements de solde. L’IS au titre de 2020 liquidé en 2021 est en effet très faible en raison de la chute du bénéfice fiscal en 2020 (-14,6 %). En contrepartie, une restitution individuelle exceptionnelle de report en arrière de déficit ampute de 0,8 Md€ les recettes d’IS net.
 
 <!-- p. 61 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 61 -->
 
 <!-- tableau id=p061-t202 pages=61 -->
 - **Titre** : Tableau n° 19 :  imputations et restitutions de CICE et de CIR sur l’IS entre 2020 et 2021 (Md€)
@@ -1438,7 +1378,6 @@ Les exonérations d’IS (et d’IR) des aides versées par fonds de solidarité
 Enfin, l’autolimitation massive constatée en 2020 peut toutefois correspondre en partie à des reports d’acomptes non payés en 2020 et versés seulement au moment du solde 2021 : il est impossible d’en connaître les montants et l’impact est a priori neutre sur les encaissements de solde d’IS en 202132.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Corrigée de l’effet de modifications de comportement susceptibles d’affecter la propension au 5ème acompte et des exonérations des aides du fonds de solidarité, l’évolution spontanée de l’IS s’établirait à un peu plus de 20 %, encore très dynamique mais davantage cohérente avec ce qui a pu être constaté par le passé33.
 
@@ -1457,7 +1396,6 @@ S’agissant des modalités de versement, l’impôt est payé selon un système
 [^32]: 32 À titre d’exemple, pour une « autolimitation » de -10 Md€ en 2020, il y a deux cas polaires : soit il ne s’agit que d’autolimitation (anticipation par les entreprises de leurs mauvais résultats) et le solde versé en 2021 au titre de 2020 est nul ; soit il ne s’agit que de « reports sur 2021 d’acomptes » dus au titre de 2020 et les versements au moment du solde en 2021 se décomposent en +10Md€ de remboursement d’acomptes reportés et -10 Md€ de solde versé en 2021 au titre de 2020. 33 Bien qu’il soit difficile de reconstituer une série historique en raison des difficultés à chiffrer l’intégralité des mesures nouvelles d’IS.
 
 <!-- p. 63 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 63 -->
 
 ##### Graphique n° 14 : montant du 5ème acompte de l’IS (Md€)
 
@@ -1527,7 +1465,6 @@ Sur longue période, l’exécution budgétaire de l’IS fait apparaître d’u
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### Annexe n° 5 : La TICPE
 
@@ -1560,7 +1497,6 @@ Selon la LFI 2021, la TICPE (part État) devait augmenter de 10,7 Md€, sous l�
 - des mesures de périmètre et de transfert, pour +9,1 Md€, notamment du fait de la rebudgétisation de 6,8 Md€ auparavant affectés au CAS « Transition énergétique » et d’ajustements des transferts auprès des collectivités locales et de l’AFITF. Les remboursements et dégrèvements croissent modérément sous l’effet en 2021 du contrecoup du passage d’un versement semestriel à un versement trimestriel des remboursements de TICPE aux transporteurs routiers en 2020 : l’impact positif de ce contrecoup sur les recettes nettes de TICPE est d’environ 0,3 Md€.
 
 <!-- p. 65 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 65 -->
 
 Au cours de l’année 2021, la prévision de TICPE État a ensuite été revue à la marge. En exécution, le rendement de l’impôt est cependant supérieur de 1,3 Md€ par rapport aux prévisions de la LFI pour 2021.
 
@@ -1583,7 +1519,6 @@ Une fois les mesures nouvelles et de transfert de +8,9 Md€ neutralisées, l’
 Une partie du dynamisme de la TICPE brute de l’État résulte du rattachement à l’année 2021, au lieu de 2020, d’une fraction de TICPE (0,4 Md€) placée sur un compte d’attente en 2020. Cela était dû à un changement de comptabilisation des fractions régionalisées de TICPE34 à partir de 2020. Le système d’information de la DGDDI, chargée de la liquidation de la taxe, n’est en effet pas en mesure techniquement de réaliser certains partages du produit entre les affectataires (État, les régions et Île-de-France mobilités) en temps réel35. Celui-ci est réalisé au milieu du mois suivant les mises à la consommation. Le reliquat destiné à l’État relatif aux encaissements du mois de décembre 2020 n’a été connu que le 18 janvier 2021 soit à une date trop tardive pour être rattaché budgétairement à l’année 2020. Il a donc été rattaché budgétairement à l’année 2021. De même, un montant de 0,2 Md€ relatif à l’exercice 2021 sera rattaché budgétairement à 2022.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Corrigés de ces deux effets, la croissance spontanée de la TICPE État se serait plutôt établie à 21,5 % environ, soit au final une croissance très proche des prévisions de la LFI 2021 (+23,3 %).
 
@@ -1596,7 +1531,6 @@ Après une chute de plus de 70 millions d’hectolitres soit -13 % en 2020, les 
 [^34]: 34 Une fraction régionalisée de TICPE est une part de l’impôt qui présente des taux distincts par région et pour laquelle le produit de TICPE attribué à une région est assis sur ses consommations régionales de carburant. Au contraire, le produit de fractions non régionalisées pour lesquelles il n’existe qu’un taux fixe est assis sur les consommations nationale de carburant. 35 Le système d’information de la DGDDI est capable de faire une affectation de TICPE entre affectataires en temps réel uniquement si cette affectation ne dépend que de l’opération en cours et non des autres opérations du mois.
 
 <!-- p. 67 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 67 -->
 
 - la consommation de diesel a augmenté en 2021 par rapport à 2020 de
 
@@ -1647,7 +1581,6 @@ Super, davantage taxé ;
 Source : documents budgétaires – synthèse Cour des comptes
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t187 pages=68 -->
 - **Titre** : Tableau n° 23 :  décomposition de l’évolution de la TICPE
@@ -1670,7 +1603,6 @@ Source : documents budgétaires – synthèse Cour des comptes
 est l'évolution spontanée de la TICPE
 
 <!-- p. 69 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 69 -->
 
 ### Annexe n° 6 : La TVA
 
@@ -1707,7 +1639,6 @@ La TVA a ensuite été revue systématiquement en hausse au cours de l’année,
 En exécution, le rendement de la TVA est supérieur de 10,0 Md€ à la prévision initiale de la LFI 2021, et de 3,5 Md€ par rapport aux dernières prévisions de la LFR 2 pour 2021.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 L’évolution spontanée est beaucoup plus élevée qu’anticipé initialement, et s’établirait en exécution à +16,4 Md€, soit +14,4 %, tandis que l’impact des mesures nouvelles est plus négatif de -1,4 Md€, compte-tenu d’une augmentation du transfert de TVA à la Sécurité Sociale votée en LFR 2 pour 2021.
 
@@ -1732,7 +1663,6 @@ Un transfert de 9,8 Md€ compense tout d’abord tout le manque à gagner pour 
 Un montant de 23,0 Md€ de TVA a également été affecté aux communes et EPCI, afin de financer la suppression de la taxe d’habitation sur les résidences principales, le reliquat de taxe étant temporairement affecté au budget général de l’État (4,9 Md€). La suppression progressive de la TH, déjà effective pour 80 % des foyers selon des critères de revenu fiscal de référence, se poursuit donc pour les 20 % de contribuables encore soumis à cet impôt. Ils ont bénéficié en 2021 d’un premier dégrèvement de 30 %, relevé à 65 % en 2022 avant la suppression définitive de la TH en 2023.
 
 <!-- p. 71 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 71 -->
 
 En contrepartie de ces transferts importants, l’évolution spontanée de la TVA a en rebondi en 2021 à +14,4 % pour la part État (14,4 % pour l’ensemble des administrations publiques en comptabilité nationale), soit une élasticité aux « emplois taxables », son assiette économique, de l’ordre de 1,4 (emplois taxables y compris effets de structure de 10,7 % après -7,8 % pour 2020).
 
@@ -1745,7 +1675,6 @@ En 2020, les recouvrements nets de TVA ont évolué comme les emplois taxables :
 [^36]: 36 Notamment les loyers, non taxés à la TVA. 37 À titre d’exemple certains marchés secondaires comme celui des certificats d’énergie ou les quotas carbone ne sont pas intégrés au calcul de l’assiette économique mais peuvent faire l’objet d’une taxation à la TVA. 38 Lorsque la TVA déductible d’une entreprise est supérieure à la TVA collectée, l’entreprise a droit à un crédit de TVA dont elle peut demander le remboursement immédiat, ou qu’elle peut reporter. En 2020, les demandes de remboursement ont été particulièrement élevées, réduisant le stock de crédits reportables.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 La décorrélation en 2021 entre les données macroéconomiques et les recouvrements de TVA État, historique, pourrait donc s’expliquer par plusieurs contrecoups.
 
@@ -1762,7 +1691,6 @@ Le rythme mensuel d’encaissements nets de TVA avant transferts aux autres admi
 [^39]: 39 En cas de diminution de l’activité, la TVA déductible peut tendanciellement devenir supérieure à la TVA à payer : dans ce cas, les entreprises ont droit à des crédits de TVA, ce qui peut gonfler les reports.
 
 <!-- p. 73 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 73 -->
 
 ##### Graphique n° 17 : recouvrements mensuels de TVA nette totale en 2021 selon différents scénarii
 
@@ -1793,7 +1721,6 @@ TVA nette totale perçue Evolution de fin d'année comme le PIB Fin d'année sta
 Source : ministère de l’économie, des finances et de la relance, traitement Cour des comptes
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t186 pages=74 -->
 - **Titre** : Tableau n° 27 : sous-jacents à la TVA
@@ -1844,7 +1771,6 @@ Source : ministère de l’économie, des finances et de la relance, traitement 
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 75 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 75 -->
 
 ### Annexe n° 7 : Les autres recettes fiscales
 
@@ -1877,7 +1803,6 @@ Les autres recettes fiscales devaient s’élever en 2021 à 51,1 Md€ selon la
 - s’agissant des remboursements et dégrèvements, une forte baisse est imputable à la poursuite de la réforme de la taxe d’habitation (- 13,7 Md€) : les dégrèvements de taxe d’habitation (plafonnement en fonction du revenu et dégrèvement permettant de compenser les collectivités locales de la suppression progressive de la taxe d’habitation) deviennent en effet des exonérations de taxe d’habitation en 2021 si bien que leur coût n’est plus enregistré en dépenses mais vient minorer les recettes de TH restante. Enfin, dans le cadre de la réforme des impôts sur la production, le coût du dégrèvement barémique de CVAE diminue de 2,1 Md€.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 L’impact des mesures nouvelles est un peu modifié en exécution. La TH transférée à l’État s’élève finalement à 4,9 Md€, tandis que la CRIS est de +0,6 Md€. En cours d’année, la suppression de la part régionale de CVAE en 2021 a aussi conduit à affecter à l’État 50 % des paiements de CVAE sur les millésimes antérieurs à 2021, ainsi que les dégrèvements afférents, soit une recette nette de +0,3 Md€ en 2021. L’impact des mesures nouvelles et de transferts sur les remboursements et dégrèvements n’a en revanche pas été modifié.
 
@@ -1890,7 +1815,6 @@ Après un recul en 2020 en raison de la chute des dividendes versés entre 2019 
 En revanche, les recettes des taxes intérieures sur les consommations finales d’électricité et de gaz naturel sont stables, sous l’effet du gel des tarifs de gaz et d’électricité à compter de l’automne 2021. Enfin, les mesures sanitaires ont encore freiné l’activité des casinos ce qui explique la baisse de certaines taxes sur les jeux, qui avaient déjà chuté en 2020.
 
 <!-- p. 77 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 77 -->
 
 <!-- tableau id=p077-t210 pages=77 -->
 - **Titre** : Tableau n° 30 : impôts dont le produit a été touché par la crise sanitaire (en Md€ sauf indication contraire)
@@ -1927,7 +1851,6 @@ La hausse des autres recettes fiscales brutes s’explique aussi par la croissan
 L’impôt sur la fortune immobilière, qui repose sur la valeur des biens immobiliers des assujettis au 1er janvier 2021 est assez stable entre 2020 et 2021. Le prélèvement de solidarité, assis sur les revenus et plus-values du capital a en revanche progressé, de même que les droits de mutation à titre gratuit, particulièrement dynamiques. En tenant compte de l’impact de la réforme des crédits de paiement accordés par l’État qui pèse sur les recettes des successions à hauteur de - 0.3 Md€, les évolutions spontanées de ces deux impôts sont respectivement, de +55,8 % pour les donations et de +19,4 % pour les successions, contrecoup du ralentissement dans le traitement des dossiers en 2020 compte-tenu des confinements successifs. Une partie des recettes s’explique également par la croissance des prix de l’immobilier et par quelques opérations exceptionnelles
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Enfin, les remboursements et dégrèvements d’impôts d’État diminuent sous l’effet de la baisse des remboursements opérés dans le cadre du contentieux de série Précompte (diminution de son coût de 1,4 Md€). Les intérêts moratoires versés dans le cadre du contentieux OPCVM ont également diminué, de 0,2 Md€. Enfin, un contentieux individuel avait accru de 0,5 Md€ les intérêts moratoires versés en 2020 et implique un contrecoup du même montant en 2021.
 
@@ -1947,7 +1870,6 @@ Enfin, les remboursements et dégrèvements d’impôts d’État diminuent sous
 Note bene : les remboursements et dégrèvements d’impôts d’État excluent les remboursements et dégrèvements sur la TVA, l’IR, l’IS et la TICPE.
 
 <!-- p. 79 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 79 -->
 
 ##### Graphique n° 19 : recettes budgétaires tirées des « autres recettes fiscales » (Md€)
 
@@ -1980,7 +1902,6 @@ Note bene : les remboursements et dégrèvements d’impôts d’État excluent 
 Source : documents budgétaires – synthèse Cour des comptes
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ### Annexe n° 8 : Une analyse des remboursements et dégrèvements de TVA
 
@@ -2021,7 +1942,6 @@ En 2004, la part de TVA qui auparavant était affectée au budget annexe des pre
 Source : documents budgétaires, Cour des comptes
 
 <!-- p. 81 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 81 -->
 
 Corrigés de ces principaux effets, et en tenant compte des mesures nouvelles en 2020 et 2021, les évolutions sont beaucoup plus cohérentes, à l’exception des années 2020 et 2021.
 
@@ -2066,7 +1986,6 @@ i) L’impact du rythme de traitement des demandes de restitution de TVA par les
 À l’aide des systèmes d’information comptables dont elle dispose, la DGFiP est capable, en comparant les données historiques de paiements et d’ordonnancement, d’évaluer au mois le mois la rapidité avec laquelle sont ordonnancés les crédits puis avec laquelle ils sont payés aux entreprises. Lorsque des retards sont constatés en début d’année, ils ont en général vocation à disparaître et à ne pas impacter l’exécution budgétaire. Lorsqu’en revanche, ils apparaissent en fin d’année, ils peuvent avoir un impact sur l’exécution budgétaire de TVA, normalement corrigé pour l’estimation de la TVA de comptabilité nationale, qui intègre les paiements et restitutions tardifs en N+1 mais liés à l’activité économique de N.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 D’après la DGFiP, en 2021, les dépôts de demandes ont progressé de 2,6 Md€40 : il s’agit là d’une conséquence logique de la reprise de l’activité. En revanche, le rythme de traitement des demandes de remboursement a ralenti, contrecoup de l’accélération observée en 2020 dans le cadre de la réponse à la crise, avec un impact estimé par la DGFiP à -1,9 Md€ sur les remboursements et dégrèvements.
 
@@ -2089,7 +2008,6 @@ Rm = pm * [max(0 ; - TVAm) ]
 [^40]: 40 Par rapport à des restitutions de crédits de TVA de 60,0 Md€ en 2020, cela représente ainsi une augmentation de 4,3 %, à comparer à une évolution 2020-2021 de la TVA brute hors mesures nouvelles de près de 10 %
 
 <!-- p. 83 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 83 -->
 
 En effet, le report du mois m est égal aux TVA « négatives » (entreprises pour lesquelles la TVA déductible est supérieure à la TVA à payer), fois la propension à choisir un report.
 
@@ -2124,7 +2042,6 @@ En période de récession, en faisant l’hypothèse que la baisse de TVA est un
 Source : DGFiP
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ### Annexe n° 9 : Le poids du cinquième acompte dans la croissance de l’IS et enseignements
 
@@ -2135,7 +2052,6 @@ En pratique, l’article 1668 du Code général des impôts impose aux entrepris
 La législation afférente au 5ème acompte a cependant été fortement chahutée depuis la crise financière. Après la chute du CAC 40 en 2011, le Gouvernement a mis en place une contribution exceptionnelle imposant aux plus grandes entreprises d’anticiper davantage leurs versements d’IS dès l’année N. Cette contribution exceptionnelle a été ensuite prolongée jusqu’en 2015 inclus, avec un rendement compris entre 1 Md€ et 3 Md€ selon les années. Une seconde contribution exceptionnelle (4,9 Md€) a été mise en place en 2017 et supprimée dès 2018 pour financer le coût du contentieux OPCVM après la décision défavorable à l’État par le Conseil Constitutionnel fin 2017. Enfin, les modalités de fixation du cinquième acompte ont été réformées à plusieurs reprises, en LFI 2013 (+0,2 Md€), LFI 2017 (+0,5 Md€) et LFI 2019 (+1,5 Md€).
 
 <!-- p. 85 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 85 -->
 
 ##### Graphique n° 23 : effet des changements de législation relatifs au cinquième acompte
 
@@ -2168,7 +2084,6 @@ Sur la base des données historiques, l’administration suppose traditionnellem
 Ce choix se justifie notamment par une évolution du bénéfice fiscal cohérente avec celle du cinquième acompte, lorsque ce dernier est corrigé des changements de législation impactant ses modalités de calcul.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Graphique n° 24 : effet des changements de législation relatifs au cinquième acompte
 
@@ -2199,7 +2114,6 @@ L’hypothèse fixe d’une propension à 50 % demeure néanmoins très fragile.
 Dans certains cas, la propension peut aussi dépendre de la composition de la croissance de l’assiette de l’IS. Lorsque le dynamisme du bénéfice fiscal repose, comme en 2021, sur de bons résultats des sociétés financières, dont plus des trois quarts sont des grandes entreprises, ou encore sur le redressement de l’activité industrielle (deux tiers des entreprises de l’industrie sont des grandes entreprises ou des entreprises de taille intermédiaire), alors la propension à payer un cinquième acompte est élevée. Si la reprise est le fait de secteurs de services marchands non financiers (construction, commerce, hébergement et restauration), dans lesquels la part des PME est élevée, alors la propension à payer un cinquième acompte devrait en toute logique être plus faible.
 
 <!-- p. 87 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 87 -->
 
 Sur la base des données historiques, ces effets de composition apparaissent. En moyenne, la propension est proche de 60 %, mais compte tenu des incertitudes, une hypothèse de 50 % en première approche semble raisonnable. Quand le bénéfice fiscal est faible ou négatif, la propension est élevée car l’intégralité des entreprises peuvent s’autolimiter (2009, 2011, 2013, 2020 notamment). Quand la croissance de l’activité est plus dynamique, la propension est plus faible. En 2019, la croissance a été tirée par les PME (le chiffre d’affaires des PME a augmenté de +5,9 % contre +1,7 % pour les grandes entreprises), et la propension est faible.
 
@@ -2252,7 +2166,6 @@ Propension Croissance befi
 Notes de lecture : La croissance du bénéfice fiscal (échelle de droite) est celle qui est indiquée dans les tomes I des Voies et moyens. La propension calculée a été transmise par l’administration. Source : DGFiP, documents budgétaires, traitement Cour des comptes
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 En 2021, le dynamisme du 5ème acompte est notamment imputable aux résultats exceptionnels des sociétés financières et au bon redressement de certaines entreprises industrielles. A contrario, les secteurs du commerce et de l’hébergement et restauration, qui ont payé en 2019 des montants d’IS équivalents à ceux payés par le secteur financier, n’ont pas retrouvé leur niveau d’activité d’avant-crise. Le solde qui sera versé en 2022 par ces petites entreprises ne devrait donc pas être aussi dynamique que le cinquième acompte payé en décembre 2021 et il est possible que la propension en 2021 ait été plus élevée que sa valeur moyenne de 50 %.
 
@@ -2261,7 +2174,6 @@ En 2021, la question de la propension est d’autant plus sensible qu’elle inf
 La volatilité des chiffres et la variabilité des comportements des entreprises justifie, en première approche, une hypothèse de propension de 50 % : cette hypothèse demeure néanmoins extrêmement fragile et influence beaucoup la prévision d’IS. Seule l’analyse au cas par cas des résultats trimestriels des plus grandes entreprises peut éventuellement permettre de la modifier à la hausse en période de reprise : une surestimation de la propension peut conduire toutefois à une surestimation du solde public de plusieurs milliards d’euros et c’est pourquoi l’administration préfère retenir une hypothèse conservatrice mais prudente.
 
 <!-- p. 89 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 89 -->
 
 ### Annexe n° 10 : L’enregistrement d’un crédit d’impôt dans les différentes comptabilités de l’État
 

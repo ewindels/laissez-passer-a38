@@ -67,7 +67,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: Partie I - Formation professionnelle et emploi -->
 
 <!-- sommaire -->
     - 1. État des lieux et obligation de légiférer — p. 91
@@ -1991,7 +1990,6 @@ En cas de contestation ou de refus de la reconnaissance de représentativité d�
 [^10]: 10 Voir pour illustration CE, 12 mai 1997, Fédération nationale des parfumeurs détaillants, n° 160541 ou CE, 21 mai 2008, Société nouvelle de remorquage du Havre et Société de remorquage maritime de Rouen, n° 291115, n° 291210 et n° 291247, mentionnée au recueil Lebon
 
 <!-- p. 92 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Cette jurisprudence a été rappelée par le Conseil d’État dans une décision récente11 statuant sur le recours de l’Union des Syndicats et Groupements d’Employeurs Représentatifs dans l’Economie Sociale (USGERES) tendant à être reconnue représentative au niveau national et interprofessionnel et à être admise à désigner des représentants employeurs à la Commission nationale de la négociation collective (CNNC), au Conseil supérieur de la Prud’homie et à l’Agence nationale pour l’amélioration des conditions de travail (ANACT).
 
@@ -2010,7 +2008,6 @@ Le troisième cercle de représentation patronale est constitué des organisatio
 [^11]: 11 CE, 26 octobre 2012, USGERES, n° 336737, mentionnée au recueil Lebon
 
 <!-- p. 93 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 1.2.2. Un nombre de branches professionnelles pléthorique à l’origine d’une représentation éclatée
 
@@ -2042,7 +2039,6 @@ Au-delà de ces questions de taille, il existe, par ailleurs, une grande hétér
 [^13]: 13 DARES Analyses, mai 2013, n° 032 14 dites « agrégées » conformément aux définitions juridiques et statistique indiquées dans cette analyse
 
 <!-- p. 94 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Par ailleurs, le dynamisme de la négociation est très variable d’une branche à une autre de même que le nombre d’adhérents et les moyens humains et matériels mobilisés pour la négociation collective dont disposent les organisations patronales des branches.
 
@@ -2063,7 +2059,6 @@ Le ministère du travail constate au quotidien que le nombre d’organisations p
 L’idée reçue selon laquelle la présence d’un nombre important d’organisations professionnelles au sein d’une branche constituerait un obstacle ou un frein à la négociation doit être nuancée car la réalité est contrastée. Il existe ainsi des branches (ex : immobilier, commerce de gros, entreprises artistiques et culturelles) qui concluent régulièrement des accords collectifs alors que le collège patronal compte de nombreuses organisations professionnelles. À l’inverse, dans d’autres branches dont les employeurs sont représentés par un nombre réduit d’organisations, le dialogue social n’est pas aussi dynamique.
 
 <!-- p. 95 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 b) L’hétérogénéité et la complexité du monde patronal Au-delà des chiffres, une impression de grande diversité domine. Historiquement dans les branches, le collège des employeurs était souvent représenté par une seule organisation (ex : UIMM dans les branches de la métallurgie). Dans ce contexte, la question de la représentativité ne se posait pas en tant que telle. Progressivement, l’évolution des activités professionnelles des branches sur les plans économique, technique et social a suscité l’émergence de nouvelles organisations revendiquant une place au sein des collèges employeurs.
 
@@ -2076,7 +2071,6 @@ La différence de statut entre organisations d’employeurs conforte l’impress
 La structuration interne des organisations professionnelles ou des confédérations interprofessionnelles ajoute à la complexité constatée avec la présence aux niveaux régional ou départemental d’entités qui constituent des antennes des confédérations interprofessionnelles (ex : MEDEF, CGPME) ou des organisations professionnelles. Au niveau national, des entités – parfois dénommées « groupements » (ex : Groupement des professions de services au MEDEF), « conseils » (ex : Conseil du commerce de France au MEDEF),  « unions » (ex : Union nationale de la petite et moyenne industrie à la CGPME) ou « confédérations » (ex : Confédération nationale de l’artisanat, des métiers et des services à l’UPA) – peuvent regrouper des fédérations professionnelles et adhérer elles-mêmes à la confédération interprofessionnelle. Il s’en suit des adhésions multiples au niveau local, professionnel ou interprofessionnel.
 
 <!-- p. 96 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 branche interprofession
 
@@ -2119,7 +2113,6 @@ D’après ces premiers éléments statistiques, le « taux de multi-adhésion �
 [^15]: 15 Cette enquête est en cours de dépouillement par la Direction de l’animation de la recherche, des études et des statistiques (DARES).
 
 <!-- p. 97 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Dans le cadre des enquêtes de représentativité menées par le ministère du travail, le taux d’adhésion constaté se révèle très variable : de 25% à 40% dans certaines branches à quelques points (autour de 1% ou  2%) pour certaines organisations professionnelles dans d’autres branches. La présence d’un nombre important de petites entreprises composant les branches examinées contribue souvent à expliquer le très faible taux d’adhésion constaté.
 
@@ -2144,7 +2137,6 @@ Les enquêtes de représentativité sont un terrain fertile pour des contentieux
 Ces conflits ou contentieux ont la plupart du temps un effet négatif sur la négociation dans la branche. De la représentativité dépendent en effet, d’une part, la composition du tour de table de la négociation, d’autre part, la définition du champ de l’accord en négociation qui, sauf élargissement par le ministère du travail, ne peut aller au-delà des activités dont sont représentatives les organisations patronales signataires.
 
 <!-- p. 98 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Dans certaines branches, les négociations se poursuivent mais plus difficilement (exemple des hôtels-cafés-restaurants dans le passé ou des fleuristes et animaux familiers). Dans d’autres, les négociations se déroulent avec une partie seulement des organisations professionnelles (ex : particuliers employeurs). Dans certains rares cas, ces conflits débouchent sur des scissions (ex : esthétique -  parfumerie).
 
@@ -2169,7 +2161,6 @@ Enfin, il existe une procédure d’élargissement18 qui permet de rendre applic
 [^17]: 17 Voir Cass.soc, 16 mars 2005, Syndicat CGT Michelin et autre, ibid. 18 Articles L.2261-17 et L.2261-18 du code du travail.
 
 <!-- p. 99 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 L’application du dispositif de la loi du 31 janvier 2007 a rendu cette procédure sans objet dès lors que la plupart des ANI sont maintenant transposés dans une loi.
 
@@ -2198,7 +2189,6 @@ Au-delà,  la loi du 31 janvier 2007 conduit à aborder sous un jour nouveau la 
 L’article L.1 qui en est issu aboutit le plus souvent à faire reprendre dans une loi s’appliquant à toutes les entreprises employant des salariés, y compris donc celles du « hors champ », les stipulations d’un ANI qui a été négocié par une partie seulement des organisations représentant les entreprises.
 
 <!-- p. 100 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Par le lien qui existe désormais entre les contenus de l’ANI et de la loi de transposition, la loi du 31 janvier 2007 bouleverse indirectement les conditions, sinon de validité, du moins de négociation des ANI.
 
@@ -2225,7 +2215,6 @@ Dans un courrier datant du 14 novembre 2013, le Ministre relevait qu’il n’y 
 Les objectifs recherchés par la réforme de la représentativité patronale sont pluriels : légitimer les acteurs patronaux, construire un système opérationnel, mettre en place des règles de représentativité patronale transparentes et objectives placées sous le signe de la symétrie avec la représentativité syndicale.
 
 <!-- p. 101 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Les limites d’une représentativité patronale fondée sur la reconnaissance mutuelle et sur des décisions administratives ou judiciaire ont été soulignées par celles et ceux qui, par contraste, insistent sur la légitimité renouvelée des organisations syndicales de salariés. En entreprise comme au niveau des branches professionnelles ou au niveau national et interprofessionnel, celles-ci doivent en effet désormais périodiquement affronter les suffrages des salariés. Ce n’est pas le cas pour les organisations professionnelles qui n’ont pas eu jusqu’à présent à remettre en jeu leur mandat auprès des entreprises qu’elles représentent. Il en résulte une asymétrie entre les deux collèges présents autour de la table des négociations au niveau des branches et au niveau national et interprofessionnel. Dans un contexte de développement de la négociation collective, une telle asymétrie doit être corrigée.
 
@@ -2246,7 +2235,6 @@ S’agissant de la représentativité patronale, plusieurs options peuvent être
 Dans un système de représentativité ascendante, la représentativité au niveau supérieur (branche, national et interprofessionnel) est déterminée à partir de celle établie au niveau inférieur (entreprises, branches) : la mesure d’audience au niveau national et interprofessionnel est ainsi le résultat de l’agrégation des audiences enregistrées au niveau des branches professionnelles, lesquelles sont issues de celles des entreprises. À l’inverse, dans un système de représentativité descendante, la représentativité établie au niveau supérieur détermine celles des niveaux inférieurs. Dans le cadre législatif antérieur à la loi du 20 août
 
 <!-- p. 102 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 2008 relative à la démocratie sociale, le principe de la présomption irréfragable de représentativité syndicale fondée sur l'arrêté du 31 mars 1966 était une parfaite illustration d'une représentativité descendante.
 
@@ -2269,7 +2257,6 @@ Outre le risque potentiel de voir émerger des organisations d’employeurs qui 
 [^19]: 19 Les suffrages recueillis par les organisations syndicales à l’occasion des élections professionnelles (comité d’entreprise ou délégation unique du personnel ou, à défaut, délégués du personnel) ou du scrutin TPE sont agrégés au niveau de la branche (identifiée par une convention collective) dont relève l’entreprise et, à défaut de couverture des salariés de l’entreprise par une convention collective, au seul niveau national et interprofessionnel. Pour mémoire, les suffrages exprimés au niveau national et interprofessionnel ne sont pas le total de ceux exprimés au niveau des branches mais l’agrégation de ceux des salariés de l’ensemble des entreprises ou établissements.
 
 <!-- p. 103 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 b) Une mesure d’audience fondée sur les adhésions Outre les arguments précédemment évoqués pour écarter la mise en place d’un système visant à mesurer l’audience des organisations professionnelles d’employeurs au travers d’une élection, il faut souligner à ce stade que l’option d’une mesure d’audience fondée sur la prise en compte des adhésions des entreprises a les faveurs de ces organisations  patronales elles-mêmes qui considèrent qu’elle constitue la solution la plus adaptée pour tenir compte de leurs spécificités. Dans leur position commune du 19 juin 2013, le MEDEF, la CGPME et l’UPA préconisent ainsi « une représentativité montante fondée sur l’adhésion des entreprises ».
 
@@ -2284,7 +2271,6 @@ Appréciée ex ante, la représentativité des organisations professionnelles d�
 Figurant déjà au titre des objectifs affichés de la réforme, le principe de symétrie entre organisations syndicales et professionnelles commande de retenir un système reposant sur la même temporalité en matière d’établissement de la représentativité. Dans la réforme proposée, il est ainsi prévu que, tous les quatre ans, des arrêtés ministériels pour chaque branche et pour le niveau national et interprofessionnel définissent la liste, d’une part, des organisations syndicales, d’autre part, des organisations d’employeurs qui sont représentatives dans le champ considéré.
 
 <!-- p. 104 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Le point de départ envisagé est l’année 2017 qui est celle au cours de laquelle seront publiés les arrêtés ministériels à l’issue du second cycle de la représentativité syndicale engagée sur le fondement de la loi du 20 août 2008.
 
@@ -2309,7 +2295,6 @@ Parmi ces critères, figurent :
 [^20]: 20 Cass. soc., 18 mai 2011, Société Dékra Inspection n° 10-60.406. 21 CE, 2 mars 2011, Groupement hippique national, n° 313189.
 
 <!-- p. 105 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 À ces critères, il faut ajouter, au niveau des branches professionnelles, celui de l’implantation territoriale équilibrée qui permet de s’assurer que l’organisation dispose d’adhérents dans les régions et départements dans lesquels les entreprises de la branche sont le plus fortement implantées.
 
@@ -2324,7 +2309,6 @@ La transparence financière est la seule obligation issue de la loi du 20 août 
 [^24]: 24 Les organisations syndicales et professionnelles dont les ressources annuelles excèdent 230 000 euros doivent déposer leurs comptes sur le site www.journal.officiel.gouv.fr. Celles dont le montant des ressources est inférieur à ce montant peuvent les déposer sur leur propre site internet, en DIRECCTE ou sur le site www.journal.officiel.gouv.fr
 
 <!-- p. 106 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Le choix retenu est de faire du respect de l’obligation de transparence un critère de premier rang dans l’établissement de la représentativité patronale. Dans le projet de loi, il est prévu d’imposer à toute organisation d’employeurs une certification de ses comptes. En l’état actuel du droit, seules les organisations dont les ressources annuelles excédent le seuil de 230 000 € sont tenues de faire certifier leurs comptes25.
 
@@ -2347,7 +2331,6 @@ L’expérience acquise par le ministère du travail en matière d’enquêtes d
 [^25]: 25 Article D. 2135-9 du code du travail. 26 Assez étonnamment, dans une majorité des cas aujourd’hui, les représentants des organisations d’employeurs avouent ne pas avoir les moyens de connaître avec précision leurs effectifs d’adhérents.
 
 <!-- p. 107 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 S’inspirer de ce mode de calcul pourrait fragiliser la représentativité des organisations professionnelles dans certaines branches caractérisées par un très faible taux d’adhésion et mettre fin à toute représentation patronale et donc à toute négociation. Pour limiter ces inconvénients, le projet de loi prévoit de prendre en compte une assiette de calcul plus resserrée, constituée de l’ensemble des entreprises adhérant, à jour de leur cotisation, à toutes les organisations professionnelles sur le champ considéré, et de rapporter à ce total le nombre d’entreprises adhérant à chacune des organisations professionnelles.
 
@@ -2370,7 +2353,6 @@ Les adhésions d’employeurs à plusieurs organisations professionnelles et d�
 [^27]: 27 CE, 10 juillet 1992, Syndicat des médecins libéraux et autres, n° 105.440, n° 106.591, n° 110.594, n° 121.353, décision publiée au recueil Lebon.
 
 <!-- p. 108 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Constitutionnellement et dans la pratique, il n’est ni possible ni souhaitable d’interdire les multi-adhésions.
 
@@ -2397,7 +2379,6 @@ Il est apparu néanmoins nécessaire afin de conférer à l’adhésion à plusi
 Pour être valides, les accords collectifs doivent, en application de la loi du 20 août 2008 relative à la démocratie sociale, avoir été négociés par des organisations syndicales ayant recueilli 30% des suffrages exprimés en faveur des organisations syndicales représentatives et ne pas faire l’objet d’une opposition de la part d’organisations syndicales représentatives totalisant au moins 50% des suffrages exprimés en faveur des organisations syndicales représentatives28.
 
 <!-- p. 109 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Compte tenu de la spécificité patronale, le projet de loi prévoit la reconnaissance d’un droit d’opposition majoritaire : une convention collective ou un accord collectif – professionnel ou interprofessionnel – peut être étendu dès lors qu’il est signé par une organisation professionnelle d’employeurs représentative et qu’il n’a pas fait l’objet d’une opposition de la part d’une ou de plusieurs organisations professionnelles représentatives ayant un poids d’au moins 50% dans la branche ou au niveau national et interprofessionnel.
 
@@ -2422,7 +2403,6 @@ S’agissant des déclarations sur les entreprises adhérentes ou leur nombre de
 [^28]: 28 Articles L. 2232-6 et L. 2232-9 du code du travail s’agissant respectivement des accords interprofessionnels et des conventions de branche et accords professionnels.
 
 <!-- p. 110 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Les modalités techniques de cette attestation devront être définies en lien avec les différents acteurs concernés.
 
@@ -2445,7 +2425,6 @@ Le Ministère du travail, lors de l’extension, doit ainsi en particulier s’a
 Deuxièmement, des difficultés concrètes surgissent du fait de la faiblesse de la capacité de certains acteurs à mener des négociations dans le temps (négociation annuelle obligatoire, incitations à négocier) et sur des sujets techniques (ex : prévoyance). En effet, dans les branches professionnelles, les partenaires sociaux ont obligation de négocier tous les ans sur les salaires, puis tous les trois ans sur l’égalité professionnelle entre les femmes et les hommes, sur les conditions de travail et la gestion prévisionnelles des emplois et des compétences (GPEC), sur l’insertion dans l’emploi des travailleurs handicapés et sur la formation professionnelle et, enfin, tous les cinq ans, la négociation doit porter sur les thèmes des classification et de l’épargne salariale.
 
 <!-- p. 111 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Or si l’activité conventionnelle de branche est en constante augmentation sur le moyen terme29, en revanche, aucun texte n’a été signé depuis de nombreuses années dans une large proportion de conventions infranationales notamment.
 
@@ -2466,7 +2445,6 @@ En droit, le ministre du travail dispose du pouvoir qui lui a été reconnu  par
 [^29]: 29 Cf. Bilan de la négociation collective de 2012 p 285
 
 <!-- p. 112 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Les initiatives de l’administration du travail, autres que régaliennes, qui passent par la mobilisation de ses agents, notamment par le biais des présidences de commissions mixtes paritaires, reposent sur la persuasion et la pédagogie ce qui nécessite un temps considérable (plus de 500 réunions sous l’égide notamment du Ministère du travail ont ainsi été nécessaires entre 2005 et 2013  pour aboutir à une nouvelle structuration conventionnelle dans le spectacle en passant de 20 conventions collectives et 47 accords professionnels dans le spectacle vivant et le spectacle enregistré à 8).
 
@@ -2487,7 +2465,6 @@ En parallèle, le projet de loi donne une base législative pour refuser l’ext
 [^30]: 30 CE, 21 novembre 2008, Syndicat national des cabinets de recouvrement de créances et de renseignements commerciaux et autres, n° 300135, publiée au recueil Lebon.
 
 <!-- p. 113 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 L’ingénierie de la restructuration des branches est un exercice délicat qui implique tout à la fois un fort volontarisme de l’État et des moyens d’action mis à sa disposition puisque les décisions qu’il serait amené à prendre dans ce cadre impliqueraient, nécessairement en concertation avec les partenaires sociaux, un travail sur le contenu et le rapprochement des normes applicables aux salariés et aux entreprises couverts par les conventions collectives regroupées.
 
@@ -2510,7 +2487,6 @@ Aucune élection n’étant organisée dans le cadre du volet représentativité
 À l’inverse, la plus grande légitimité conférée aux acteurs patronaux devrait contribuer à renforcer la négociation notamment de branche. Parmi les obligations triennales de négocier au niveau des branches, figure celle relative à l’égalité professionnelle entre les femmes et les hommes.
 
 <!-- p. 114 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Il convient d’ailleurs de souligner que le nombre d’accords de branche conclus sur le thème de l’égalité professionnelle enregistre une progression en 201231 avec 186 accords abordant ce thème (contre 167 en 2011) dont 19 en traitant spécifiquement. Le contenu de ces accords est en amélioration constante.
 
@@ -2531,7 +2507,6 @@ Le présent projet de loi s’applique dans les départements d’outre-mer (hor
 [^31]: 31 La négociation collective en 2012, Ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social, édition 2013.
 
 <!-- p. 115 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 L’application du projet de loi à Mayotte, qui est régi par un code du travail spécifique, appelle un certain nombre d’adaptations. Le Gouvernement souhaite y procéder par voie d’ordonnance de l’article 38 de la Constitution.
 
@@ -2556,7 +2531,6 @@ La sécurité de la procédure de dépôt de ces informations sur le portail int
 b) Traitement des candidatures des organisations professionnelles d’employeurs : Les informations recueillies sont traitées par le ministère du travail qui doit disposer pour ce faire d’une application dédiée permettant de procéder aux vérifications nécessaires sur la complétude ou non des informations transmises, et d’instruire les demandes de reconnaissance de représentativité.
 
 <!-- p. 116 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 c) Calcul des seuils : Un système décisionnel doit être mis en place permettant de calculer l’atteinte des seuils d’audience de 8 % et d’opposition de 50 % à partir d’un ensemble de règles de gestion discutées avec les partenaires sociaux dans le cadre du Haut conseil du dialogue social.
 
@@ -2583,7 +2557,6 @@ La réforme de la représentativité patronale concerne au premier rang les orga
 Au titre de leur audience, l’ensemble de ces organisations va devoir faire attester son nombre d’entreprises adhérentes (et les salariés employés) par un commissaire aux comptes, ce qui suppose que chacune d’entre elles soit en capacité de fournir à ce dernier la liste détaillée de ses entreprises adhérentes et de leurs salariés ventilés par branche.
 
 <!-- p. 117 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Parallèlement, le projet de loi généralise la certification des comptes à l’ensemble des organisations professionnelles ou interprofessionnelles alors que le régime actuel n’impose cette obligation qu’à celles d’entre elles qui disposent de ressources annuelles supérieures ou égales à 230 000 €. Les obligations de dépôt des comptes sur le site  www.journal-officiel.gouv.fr, en DIRECCTE ou sur le site des organisations demeurent, quant à elles, inchangées. Au 25 novembre 2013, 620 organisations ayant des ressources supérieures à 230 000 € ont déposé leurs comptes sur le site internet www.journal-officiel.gouv.fr.
 
@@ -2608,7 +2581,6 @@ En termes organisationnels, après une première estimation, il faudrait mobilis
 Il n’est par contre pas à prévoir d’impact sur les DIRECCTE et autres services déconcentrés.
 
 <!-- p. 118 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 L’impact concernant l’aspect restructuration des branches du présent projet de loi nécessitera par ailleurs au moins 1 ETP puisqu’il faudra animer et préparer l’ensemble des travaux permettant d’aboutir à l’objectif de réduction des branches.
 
@@ -2629,7 +2601,6 @@ Il n’est évidemment pas possible d’estimer précisément le nombre de conte
 La réforme de la représentativité patronale n’emporte pas de conséquence en matière de pouvoirs et de fonctionnement des collectives territoriales.
 
 <!-- p. 119 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 5. Modalités d’application de la réforme
 
@@ -2716,10 +2687,8 @@ La CNNC  a été consultée dans sa séance du  14  janvier 2014.
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 <!-- p. 121 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 ### Section 2 - REPRESENTATIVITE SYNDICALE (article 17)
 
@@ -2748,7 +2717,6 @@ La première partie de la loi consacrée à la rénovation de la démocratie soc
 La première catégorie d'articles visait à moderniser le système de représentativité des organisations syndicales de salariés en supprimant la présomption irréfragable de représentativité et en fondant désormais celle-ci sur un ensemble de critères renouvelés et adaptés aux niveaux de l'entreprise, de la branche et interprofessionnel.
 
 <!-- p. 122 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 La seconde catégorie d'articles de ce projet prévoyait de nouvelles règles de validité de ceux-ci, renforçant ainsi leur légitimité.
 
@@ -2771,7 +2739,6 @@ Dès sa promulgation, la loi du 20 août 2008 qui a profondément bouleversé le
 Les arrêts rendus par la Cour de cassation dans le cadre de la mise en œuvre du 20 août 2008 dans les entreprises ont permis de renforcer ses principes mais aussi d’en décliner concrètement ses dispositions dans un esprit pragmatique. La jurisprudence a ainsi enrichi le corpus de la loi tant dans le domaine des élections professionnelles que dans celui du droit syndical et des règles de la négociation collective.
 
 <!-- p. 123 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 La jurisprudence de la Cour de cassation a également permis d’éclairer les échanges du Haut Conseil du dialogue social, dans la mesure où les options retenues pour l’entreprise pouvaient être transposées au niveau de la branche (s’agissant par exemple de la prise en compte des élections partielles ou encore de l’appréciation des différents critères de représentativité).
 
@@ -2792,7 +2759,6 @@ Ce travail de bilan a été nourri par une réflexion plus large associant tous 
 -un appel à contribution relayé par un communiqué de presse a été lancé sur le site du Ministère du travail ; - des sollicitations ont également été effectuées auprès de la Cour de cassation et du Conseil d’État ; - des questionnaires ont été envoyés à des organisations de DRH dont les adhérents ont eu à mettre en œuvre concrètement la loi dans les entreprises ; - des professeurs d’université ainsi que des avocats spécialistes du droit du travail ont également été sollicités afin qu’ils enrichissent la doctrine sur ce sujet ; - enfin un travail de bilan en interne du ministère chargé du Travail a été réalisé avec, d’une part,  la DARES, dont les analyses statistiques permettent de dresser un premier bilan quantitatif de la réforme et avec, d’autre part, les agents des services déconcentrés du ministère dont les indications ont nourri les appréciations qualitatives qu’il est possible de porter sur la mise en œuvre de la loi.
 
 <!-- p. 124 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Le bilan du Ministère du travail a été présenté pour avis à la Commission Nationale de la Négociation Collective le 16 décembre 2013.
 
@@ -2819,7 +2785,6 @@ Une abondante jurisprudence de la Cour de cassation a permis pour partie d’y r
 A titre d’exemple, tant la question de la délimitation du périmètre de compétence de l’administration que celle des effets de la saisine de l’autorité administrative sur le déroulement des opérations électorales ont pu être source d’insécurité juridique pour les différents acteurs du dialogue social. De même, l’absence de définition dans le code du travail du délai de convocation laissé aux organisations syndicales avant la tenue de la première réunion de négociation du protocole d’accord préélectoral a pu dans certains cas conduire à des comportements non coopératifs entre l’employeur et les organisations syndicales, source de tensions dans l’entreprise. Enfin, la coexistence de différentes règles de validité du protocole d’accord préélectoral a été de par la complexité qu’elle instaure source d’insécurité juridique voire de contentieux.
 
 <!-- p. 125 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 2.1.2. Approfondir le renforcement de la légitimité des organisations syndicales
 
@@ -2844,7 +2809,6 @@ Les options écartées par le Gouvernement dans ce projet de loi sont les propos
 Parmi ces propositions, deux options appellent des développements spécifiques :
 
 <!-- p. 126 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 La première des options écartée est une remise en cause profonde des fondations de la réforme de la représentativité (suppression des seuils d’audience électorale, mesure de l’audience basée sur le nombre d’adhérents des organisations syndicales et non les suffrages qu’elles ont recueillis lors des élections professionnelles ; suppression de l’obligation pour le syndicat de désigner un délégué syndical qui recueille un minimum de 10% des suffrages sur son nom.)
 
@@ -2869,7 +2833,6 @@ Il est proposé d’instaurer un délai fixe de quinze jours entre l’invitatio
 Les actuelles dispositions du code du travail relatives au calendrier d’organisation des négociations préélectorales ne fixent pas de délai entre l’invitation des organisations syndicales à participer aux négociations préélectorales et la date de la première réunion de négociation. En effet, les articles L 2314-3 et L 2324-4 posent uniquement le principe suivant lequel, en cas de renouvellement de l’instance, l’invitation à négocier le protocole est effectuée un mois avant l’expiration des mandats, sachant que le premier tour de scrutin a lieu dans la quinzaine précédant l’expiration des mandats. Ce calendrier très serré conduit en pratique les employeurs à convoquer au plus vite les organisations syndicales afin de pouvoir négocier avec elles dès que possible  les modalités de l’élection, et organiser l’ensemble des opérations préparatoires au scrutin.
 
 <!-- p. 127 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Or ce très court délai de convocation ne permet pas facilement aux organisations syndicales de s’organiser et de prendre les mesures nécessaires pour pouvoir participer utilement aux négociations préélectorales et présenter des listes de candidats.
 
@@ -2882,7 +2845,6 @@ Afin de remédier à cette situation et de réduire les cas d’absence des orga
 Afin de sécuriser la préparation des élections et les mandats en cours des représentants élus du personnel au moment de l’arbitrage préélectoral, il est devenu indispensable de clarifier le rôle et les limites de la compétence de l’autorité administrative lorsqu’elle est appelée à arbitrer les désaccords au sein de l’entreprise et de préciser les conséquences de l’intervention de l’administration sur les mandats en cours, en transposant la jurisprudence « AVIS » de la Cour de cassation32.
 
 <!-- p. 128 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Le processus électoral est organisé par un protocole préélectoral, signé de l’employeur et des organisations syndicales, qui en fixe les modalités. En cas de désaccord, l’autorité administrative, le DIRECCTE, peut être saisi pour procéder à un arbitrage. C’est en revanche le tribunal d’instance, juge de l’élection, qui est compétent pour fixer  les modalités matérielles d’organisation du scrutin.
 
@@ -2903,7 +2865,6 @@ Afin de sécuriser le processus électoral, il est proposé de poser ce principe
 [^32]: 32 Arrêt n°1855 du 26 septembre 2012 (11-60.231) de la chambre sociale de la Cour de cassation
 
 <!-- p. 129 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 3.2.3. Harmonisation et clarification des règles de validité du protocole d’accord préélectoral
 
@@ -2928,7 +2889,6 @@ A la suite de la jurisprudence de la Cour de cassation, il est désormais import
 Le présent projet de loi prévoit bien qu’il s’agit d’une faculté pour les organisations syndicales. La conséquence de l’absence d’indication par l’organisation syndicale en entreprise quant à sa non affiliation consiste à ce qu’il ne soit pas tenu compte des votes des salariés concernés lors de l’agrégation des résultats visant à la détermination de la mesure de la représentativité des confédérations auxquelles ces organisations sont affiliées.
 
 <!-- p. 130 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Cet équilibre permet de respecter le principe de la liberté syndicale.
 
@@ -2953,7 +2913,6 @@ Le deuxième alinéa de l’article L.2143-3 du code du travail dispose que « s
 La mesure vise à clarifier le texte actuellement appliqué dans le sens de la jurisprudence de la Cour de cassation pour garantir la possibilité de désigner un délégué syndical et rappeler l’ordre de priorité pour sa désignation. Par trois arrêts du 27 février 2013 la chambre sociale a en effet affirmé dans des attendus de principe que « l’exigence posée par le premier alinéa de l’article L.2143-3 imposait au syndicat une priorité dans le choix de désignation de son représentant, mais qu’elle ne devait pas conduire à empêcher totalement une organisation syndicale, reconnue représentative, de disposer d’un représentant dans l’entreprise, la désignation d’un délégué syndical étant un droit »33.
 
 <!-- p. 131 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 3.2.7. Déconnexion du périmètre de désignation du délégué syndical du périmètre de la représentativité
 
@@ -2978,7 +2937,6 @@ Dans son rapport la Cour de cassation considère que ce point mérite une attent
 [^33]: 33 Rapport de la Cour de cassation annexé au rapport de bilan sur la loi du 20 août 2008
 
 <!-- p. 132 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 3.2.9. Ajout d’un critère de transparence financière pour la recevabilité des candidatures au scrutin TPE
 
@@ -3005,7 +2963,6 @@ Les impacts sociaux des dispositions législatives présentées apparaissent div
 La déconnexion du périmètre de la mesure de l’audience syndicale de celui de la désignation du délégué syndical vise à permettre une représentation syndicale des salariés au plus proche de leur cadre de travail.
 
 <!-- p. 133 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Il apparaît difficile de quantifier le nombre de délégués syndicaux additionnels qui seront désignés dans les entreprises.
 
@@ -3022,7 +2979,6 @@ Les ajustements apportés vont nécessiter de la part des différents acteurs du
 -la modification de la règle d’agrégation des suffrages aux niveaux des branches et au niveau national et interprofessionnel permettra une meilleure lisibilité de la remontée des résultats des entreprises vers les niveaux supérieurs de mesure de l’audience. Une telle mesure contribue à améliorer la sincérité du vote et donc à légitimer les organisations syndicales bénéficiant des suffrages des salariés ; - la mesure visant à compléter les critères de recevabilité des candidatures au scrutin TPE par le critère de la transparence financière conduit à garantir la transparence à tous les niveaux de la mesure de l’audience, principe qui garantit la légitimité des acteurs syndicaux et contribue ainsi à les renforcer. Elle vise aussi à prévenir des contentieux qui ont eu un impact non négligeable sur le déroulé des élections TPE menées en 2012.
 
 <!-- p. 134 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Les ajustements au corpus juridique existant, notamment par la codification de la jurisprudence de la Cour de cassation, auront un impact social limité sur les acteurs du dialogue social dans les entreprises puisqu’ils sont déjà largement mis en œuvre, mais concourront à la clarification et à une meilleure accessibilité du droit.
 
@@ -3049,7 +3005,6 @@ La Cour de Cassation ne s’est pas encore prononcée sur cette question depuis 
 Ainsi, la mesure législative du projet de loi, en posant le principe de l’incompétence de l’administration permet d’harmoniser la position des services déconcentrés sur l’ensemble du territoire et conduit à diminuer le nombre de décisions que devront rendre les DIRECCTE et de recours hiérarchiques dont elles pourront faire l’objet. En outre, cette mesure donne tout son sens à l’arbitrage administratif en limitant les saisines des services aux seuls cas de désaccords réels entre deux parties qui ont des positions opposées.
 
 <!-- p. 135 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Selon les statistiques tirées du rapport d’activité de l’inspection du travail en 2011, environ 850 décisions d’arbitrage préélectoral ont été rendues par les services en 2011.
 
@@ -3094,7 +3049,6 @@ Le projet de loi ne s’applique pas en Nouvelle-Calédonie, en Polynésie fran�
 Les mesures législatives relatives aux ajustements à la réforme de la représentativité syndicale prévoient une application au lendemain du jour de leur publication au Journal Officiel, à l’exception de la disposition relative à l’indication de l’affiliation pour permettre l’agrégation des suffrages pour la mesure de l’audience dont l’entrée en vigueur est prévue à compter du 1er janvier 2015.
 
 <!-- p. 136 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 5.2. Application dans l’espace
 
@@ -3105,7 +3059,6 @@ Les mesures législatives sont applicables de plein droit sur l'ensemble du terr
 La Commission Nationale de la Négociation Collective a été consultée dans sa séance du 14 janvier 2014.
 
 <!-- p. 137 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 ### Section 3 - FINANCEMENT DES ORGANISATIONS SYNDICALES ET PATRONALES (article 18)
 
@@ -3130,7 +3083,6 @@ Les dispositions du présent projet de loi visent à une rationalisation des sou
 -une plus grande transparence globale quant à l’origine des financements, aux modalités de leur attribution et à leurs règles de répartition ; - une clarification des sources de financement pour prévenir toute confusion entre le financement des organisations et les politiques publiques qui justifient ces financements ;
 
 <!-- p. 138 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 -une prise en charge assumée des missions d’intérêt général assurées par les partenaires sociaux combinée à une exigence de rendu-compte global de l’usage des fonds.
 
@@ -3157,7 +3109,6 @@ b) Les ressources issues du paritarisme Les organisations syndicales et professi
 Elles participent en effet à un grand nombre d’organismes paritaires en charge de la gestion de politiques publiques spécifiques. Cela concerne essentiellement le champ social (caisses de sécurité sociale, assurance chômage, retraites complémentaires, institutions de prévoyance) et de la formation professionnelle, mais on trouve ce type d’organismes également de manière plus ponctuelle dans d’autres champs (« 1% logement »).
 
 <!-- p. 139 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Si le fait de siéger dans l’un de ces organismes ne donne jamais droit à rémunération, tous les organismes procèdent toutefois au défraiement direct des administrateurs qui y siègent, pour leurs frais de déplacement, de séjour, de restauration, etc.
 
@@ -3180,7 +3131,6 @@ Le produit du FONGEFOR représente environ 30 M€ par an.
 Le produit total des « préciputs » représente environ 30 M€ par an.
 
 <!-- p. 140 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Il convient de relever également que certaines branches professionnelles (une centaine) ou regroupement de branches (branches de l’artisanat notamment) ont mis en place des accords de financement du dialogue social. Ceux-ci prévoient une contribution obligatoire des entreprises de la branche, assise sur la masse salariale, pour financer le dialogue paritaire dans la branche. Les montants prélevés sont reversés aux organisations syndicales de salariés et d’employeurs représentatives dans la branche, selon des modalités déterminées par l’accord.
 
@@ -3205,7 +3155,6 @@ La loi n°2008-789 du 20 août 2008 portant rénovation de la démocratie social
 De plus, les organisations syndicales et professionnelles dont les ressources sont supérieures à 230 000 € sont tenues de désigner au moins un commissaire aux comptes et un suppléant.
 
 <!-- p. 141 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 1.1.3. Des faiblesses structurelles en amont en raison de l’atomisation des financements et de l’absence de lisibilité du système.
 
@@ -3222,7 +3171,6 @@ D’une manière générale, l’absence globale de transparence et de lisibilit
 Une part de cette problématique réside dans la faible documentation publique du sujet, le principal rapport officiel abordant le sujet restant à ce jour le rapport de Raphaël Hadas-Lebel sur la représentativité et le financement des organisations syndicales et patronales de mai
 
 <!-- p. 142 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 2006 (même si on peut relever que le sujet du financement fait l’objet de développement plus réduits que ceux relatifs aux questions de représentativité)
 
@@ -3255,7 +3203,6 @@ La réforme proposée permet de :
 -rationaliser les sources de financement, en particulier s’agissant des ressources justifiées  par la gestion paritaire d’organisme ;
 
 <!-- p. 143 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 -clarifier la gouvernance des sommes destinées aux financements des organisations et les missions au titre desquelles elles sont attribuées ; - poser un cadre modernisé de la répartition de ces sommes entre les organisations qui tiennent compte, lorsque que cela se justifie en raison du niveau de charges induit, de l’audience des organisations. Elle vise ainsi à construire un cadre pérenne de financement qui permette d’assurer une transparence des ressources mobilisées par les organisations patronales comme syndicales dans l’exercice de leurs missions d’intérêt général.
 
@@ -3300,7 +3247,6 @@ Le fond paritaire a vocation à être institué par le biais d’un accord concl
 Les éléments structurants de sa gouvernance sont fixés par la loi :
 
 <!-- p. 144 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 -il est administré par une association paritaire de gestion dont le conseil d’administration est composé des représentants des organisations syndicales et patronales représentatives au niveau national et interprofessionnel. Ce modèle d’association paritaire se retrouve aujourd’hui dans le cas des accords de financements du dialogue social existant au niveau sectoriel ou dans les branches. Il permet de se rattacher à une structure de gouvernance simple, connue des partenaires sociaux ; - sa présidence est assurée de manière tournante par un représentant des organisations syndicales et un représentant des organisations patronales. Un tel modèle se retrouve aujourd’hui par exemple pour la présidence de nombreux organismes paritaires. Il permet d’institutionnaliser un partage des responsabilités entre les partenaires sociaux syndicaux et patronaux ; - l’association se dote d’un règlement intérieur agréé par les pouvoirs publics. Ce règlement permet notamment de préciser les modalités concrètes de fonctionnement du fonds en matière de fonctionnement du conseil d’administration (convocation, quorum, modalités de vote le cas échéant) ; - les pouvoirs publics sont représentés au sein de l’association paritaire de gestion par le biais d’un commissaire du Gouvernement désigné par le Ministre du travail. Une telle présence est justifiée, outre par le souhait d’assurer une présence extérieure garante d’une forme de transparence institutionnelle demandée par les partenaires sociaux eux-mêmes, par le fait que le fonds paritaire sera amené à recevoir et à répartir des fonds d’origine publique. Le commissaire du gouvernement pourra s’opposer aux décisions du conseil d’administration portant sur les subventions publiques (cf. infra). La nature paritaire du fonds se justifie par son objet. Les structures alternatives – établissements publics, autorité indépendante – n’auraient pas permis un modèle fondé en premier lieu sur une construction conventionnelle à l’initiative des partenaires sociaux pour les besoins de leur financement, qui respecte leur autonomie dans le cadre posé par la loi.
 
@@ -3319,7 +3265,6 @@ On retrouve également ces caractéristiques dans le périmètre de la sécurit�
 L’intégralité de ce périmètre n’a pas nécessairement vocation à être inclus d’emblée dans le champ de compétence du fonds paritaire. Une approche graduelle permettant une montée en charge progressive du dispositif pourra être proposée au regard des concertations à mener avec les partenaires sociaux et avec les organismes concernés.
 
 <!-- p. 145 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Le projet loi reconnaît en deuxième lieu dans le périmètre d’intervention du fonds paritaire la participation des partenaires sociaux à la conception, à la mise en œuvre et au suivi des politiques publiques relevant de la compétence de l’État, notamment par la négociation, la consultation et la concertation.
 
@@ -3344,7 +3289,6 @@ Le fonds bénéficie de trois types de ressources :
 a) La contribution des entreprises La contribution des entreprises a vocation à se substituer aux sommes déjà acquittées  par les entreprises dans le cadre des financements aujourd’hui intermédiés par les organismes paritaires, en particulier les OPCA (cf. supra). Cette contribution pourra intégrer également des financements se substituant aux financements aujourd’hui assumés par d’autres organismes paritaires.
 
 <!-- p. 146 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Assise sur la masse salariale des entreprises, son taux est défini par accord national et interprofessionnel agréé par le Ministre du travail. A défaut d’accord agréé, il est défini par décret.
 
@@ -3373,7 +3317,6 @@ Ce mécanisme soulève plusieurs difficultés :
 - la suppression du 0,9 % perçue au titre du plan de formation dans le cadre de la réforme de la formation professionnelle proposée rend caduc le mécanisme d’imputation des frais engagés par l’employeur au titre de la rémunération de ses salariés en congés de formation syndicale sur son obligation fiscale.
 
 <!-- p. 147 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Dans ce cadre, le mécanisme de mutualisation de la prise en charge de la rémunération du congé de formation syndicale permet un meilleur accès pour les salariés tout en simplifiant la gestion pour les entreprises.
 
@@ -3402,7 +3345,6 @@ L’article L. 2145-3 du code du travail pose le principe d’une subvention acc
 ##### Dans le cadre de la réforme, seuls les financements accordés directement aux organisations
 
 <!-- p. 148 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 syndicales ont vocation à entrer dans le périmètre du fonds paritaire, le subventionnement des instituts supérieurs demeurant réalisé directement par le Ministère du travail sur la base d’un conventionnement.
 
@@ -3419,7 +3361,6 @@ Les contributions justifient un fléchage au regard des missions qu’elles cont
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Enveloppe attribuée au titre de la formation économique et sociale syndicale et de l’animation et l’information des représentants syndicaux
 
@@ -3454,7 +3395,6 @@ La politique à destination des personnes handicapées portée par l’AGEFIPH �
 Pas d’impact spécifique
 
 <!-- p. 150 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 4.3. Impacts juridiques
 
@@ -3491,7 +3431,6 @@ Le mécanisme de mutualisation du financement du congé pour formation syndicale
 Seule la contribution publique nouvelle au titre de la participation des organisations à la construction des politiques publiques relevant de la compétence de l’État implique une charge nouvelle. Celle-ci sera déterminée par décret, la charge qu’elle représente pouvant être estimée à ce jour approximativement autour de 5 M€.
 
 <!-- p. 151 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Cette charge nouvelle sera financée par réaffectation d’une partie des crédits inscrits au budget du Ministère du travail au titre de l’organisation de l’élection désignant les conseillers prud’hommes, qui doit être remplacée par un mécanisme de désignation dont la mise en œuvre permet de dégager des économies.
 
@@ -3530,7 +3469,6 @@ Ces dispositions législatives sont applicables sur l'ensemble du territoire.
 La CNNC a été consultée dans sa séance du 14 janvier 2014.
 
 <!-- p. 152 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 <!-- tableau id=p152-t116 pages=152 -->
 - **Titre** : 5.4. Textes d’application
@@ -3548,7 +3486,6 @@ La CNNC a été consultée dans sa séance du 14 janvier 2014.
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 ### Section 4 - TRANSPARENCE DES COMPTES DES COMITES D’ENTREPRISE (article 19)
 
@@ -3577,7 +3514,6 @@ Le CE dispose de moyens financiers pour remplir ses deux missions.
 Pour l’exercice de ses attributions économiques, l’employeur verse une subvention de fonctionnement d’un montant annuel équivalent à 0,2 % de la masse salariale brute (Art. L.2325-43 du code du travail). Le budget de fonctionnement est exclusivement destiné à financer les dépenses liées au fonctionnement administratif du comité et celles qui sont liées à l’exercice de ses attributions économiques et professionnelles (achat de documentation, papeterie, abonnement et communications téléphoniques, rémunération des experts libres, frais de formation, communication avec le personnel de l’entreprise etc.).
 
 <!-- p. 154 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Pour la gestion des activités sociales et culturelles, l’employeur verse une contribution annuelle (Art. L.2323-86, R.2323-34 et R.2323-35 du code du travail) qui sert à financer la création, la gestion et l’organisation des activités sociales et culturelles.
 
@@ -3600,7 +3536,6 @@ Le CCE exerce les attributions économiques qui concernent la marche générale 
 Les comités d’établissement et le CCE sont dotés de la personnalité civile (L.2327-12 et L.2327-18).
 
 <!-- p. 155 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### La subvention de fonctionnement dans les entreprises à établissements multiples
 
@@ -3625,7 +3560,6 @@ L’article R. 2323-38 du code du travail prévoit quant à lui un compte-rendu 
 Outre leur caractère laconique, ces dispositions présentent des imperfections techniques (mention du recours au commissaire aux comptes de l’entreprise hors du cadre d’intervention légal de celui-ci, absence de référentiel comptable spécifique applicable, etc.) qui en obèrent l’effectivité.
 
 <!-- p. 156 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 La réglementation actuelle relative aux comptes des comités d’entreprise, notamment l’article R. 2323-37 du code du travail, ne peut ainsi constituer le support d’une véritable transparence financière de ces instances.
 
@@ -3660,7 +3594,6 @@ Le document de synthèse du groupe de travail piloté par le Direction général
 Les partenaires sociaux partagent l’objectif d’une plus grande transparence des comptes des CE.
 
 <!-- p. 157 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Tous les CE sont soumis à des règles sur la tenue des comptes. Sont également concernés les CCE et les comités inter-entreprises (CIE).
 
@@ -3693,7 +3626,6 @@ Les seuils ainsi fixés sont les suivants :
 - les CE dont les ressources sont inférieures à 153 000 € de ressources appliquent une comptabilité ultra-simplifiée, - les CE dont les ressources sont supérieures à 153.000 € et qui ne remplissent pas au moins deux des trois critères fixés pour les associations (50 salariés en ETP, 1,55 M€ de bilan et 3,1 M€ de ressources) appliquent une comptabilité avec présentation simplifiée - les CE remplissant au moins deux des trois critères appliquent une comptabilité de droit commun
 
 <!-- p. 158 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 1.3 Ressources prises en compte pour l’appréciation du seuil
 
@@ -3724,7 +3656,6 @@ Les règles concernant l’appréciation des seuils entraînant les obligations 
 Seuls les membres élus du CE peuvent arrêter et approuver les comptes. Les modalités d’arrêté des comptes sont prévues par le règlement intérieur du CE. De ce fait, le règlement intérieur sera rendu obligatoire.
 
 <!-- p. 159 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 L’approbation des comptes a nécessairement lieu en plénière et fait l’objet d’un vote par l’ensemble des élus dans le cadre d’une réunion spécifique.
 
@@ -3765,7 +3696,6 @@ Ce rapport contiendra, notamment :
 - le bilan sur les ASC (et conventions passées si délégation) pouvant intégrer des données quantitatives et qualitatives avec :
 
 <!-- p. 160 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 - un descriptif de l’activité en rappelant la part subventionnée par le comité d’entreprise, le prestataire auquel a fait appel le comité d’entreprise, le lieu de réalisation de l’activité (par exemple pour un voyage) ;
 
@@ -3804,7 +3734,6 @@ Cette procédure d’alerte pourrait se dérouler selon les étapes suivantes :
 \3. si le problème persiste, le CAC informe de ses démarches le président du tribunal de grandes instances (TGI) et lui en communique les résultats.
 
 <!-- p. 161 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 L’ensemble des organisations syndicales ont approuvé au mois de janvier 2013 le document de synthèse. Le MEDEF l’a également approuvé, les autres organisations patronales n’ont  pas fait de commentaire.
 
@@ -3829,7 +3758,6 @@ Conformément au consensus dégagé lors du groupe de travail piloté par la Dir
 [^34]: 34 « Les dysfonctionnements du comité d’entreprise de la RATP » rapport public thématique novembre 2011 et « Les institutions sociales du personnel des industries électriques et gazières : une réforme de façade, une situation aggravée. » mai 2011.
 
 <!-- p. 162 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 (DUP), au comité central d’entreprise (CCE), aux comités d’établissement et aux comités interentreprises (CIE) qui ont toutes les attributions économiques et/ou des activités sociales et culturelles du CE.
 
@@ -3862,7 +3790,6 @@ Ces élus qui sont par ailleurs bien souvent sans étiquette syndicale ne possè
 Il est donc essentiel pour l’ensemble des partenaires sociaux et le Gouvernement que la réglementation sur la transparence des comptes des CE ne crée pas un risque important d’assèchement des vocations de salariés pour la fonction d’élu en les dissuadant  de s’engager et se présenter comme candidats aux élections professionnelles alors même qu’il est aujourd’hui parfois difficile de trouver des candidats.
 
 <!-- p. 163 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 #### 2.4. La lisibilité pour les salariés
 
@@ -3889,7 +3816,6 @@ Les dispositions du projet de loi reprennent ainsi la philosophie de ce cadre g�
 -l’obligation générale d’établir des comptes tout en aménageant un niveau d’exigence graduée au regard la taille du comité d’entreprise ;
 
 <!-- p. 164 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 -la mise en œuvre d’un mécanisme de publicité à l’égard des salariés. Les travaux du groupe de travail se sont néanmoins écartés des dispositions sur les comptes des organisations syndicales et professionnelles pour plusieurs raisons :
 
@@ -3916,7 +3842,6 @@ Compte tenu de la spécificité des CE (qui, notamment, ne sont pas concernés a
 -les CE dont les ressources sont inférieures à 153.000 € de ressources appliquent une comptabilité ultra-simplifiée ; - les CE dont les ressources sont supérieures à 153.000 € et qui ne remplissent pas au moins deux des trois critères fixés pour les associations (50 salariés en ETP, 1.55 millions d’€ de bilan et 3.1 millions d’€ de ressources) appliquent une comptabilité avec présentation simplifiée ;
 
 <!-- p. 165 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 -les CE remplissant au moins deux des trois critères appliquent une comptabilité de droit commun avec certification de leurs comptes par un commissaire aux comptes, mise en place d’une commission des marchés et application d’une procédure d’alerte en cas de difficulté constatée. Les principes dégagés par le groupe de travail piloté par la Direction générale du travail et repris dans le projet de loi répondent aux recommandations de la Cour des comptes.
 
@@ -3939,7 +3864,6 @@ Créée par l'ordonnance n° 2009-79 du 22 janvier 2009, l'Autorité des Normes 
 Dans le cadre du travail sur la transparence des comptes des comités d’entreprise, un groupe de travail technique piloté par l’ANC a débuté ses travaux le 5 septembre 2012. Ce groupe, présidé par Jean-Louis Bancel, membre du Collège et vice-président de la commission des normes privées de l’ANC, est composé des partenaires sociaux, de représentants des ministères de l’Economie, de la Justice, du Travail, ainsi que de représentants de la Compagnie nationale des commissaires aux comptes (CNCC) et de l’Ordre des experts comptables (OEC). Il est chargé de préparer le projet de règlement comptable pour l’élaboration des comptes annuels des CE et d’adapter les prescriptions comptables en fonction du dispositif législatif défini.
 
 <!-- p. 166 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Les travaux de l’ANC ont été conduits à partir des conclusions du groupe de travail piloté par la Direction générale du travail.
 
@@ -3974,7 +3898,6 @@ Un décret en Conseil d’État doit intervenir en vue :
 -de compléter les dispositions R.2323-32 et suivantes relatives au CIE ; - de remplacer les articles R.2323-37 et R.2323-38 ; - de fixer les conditions d’information, de réunion et les délais dans le cadre de la procédure d’alerte ; Un décret simple doit également être pris pour :
 
 <!-- p. 167 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 -fixer les seuils des ressources et des trois critères relatifs au nombre de salariés, aux ressources annuelles et au total du bilan ; - déterminer le contenu du rapport établi par le comité d’entreprise ; - fixer le délai de réponse du secrétaire du CE au commissaire aux comptes dans le cadre de la procédure d’alerte ; - définir les ressources annuelles ; - déterminer les conditions d’application des dispositions au comité central d’entreprise ; - déterminer les clauses de la convention de transfert de gestion.
 
@@ -4007,7 +3930,6 @@ Selon les chiffres de la DADS 2010, on compte 1.562.308 entreprises en France en
 40.340 entreprises d’au moins 50 salariés sont concernées par les nouvelles mesures législatives.
 
 <!-- p. 168 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 <!-- tableau id=p168-t095 pages=168 -->
 | Taille d'entreprise | Nombre d'entreprises en 2010 | % d’entreprises concernées | Masse salariale brute moyenne par entreprise (en euros) en 2010 | Budget de fonctionnement (0,2% de la masse salariale brute) | ASC (évalué à 0,8% en moyenne) | Ressources totales (BF+ASC) |
@@ -4037,7 +3959,6 @@ La mise en œuvre de ces dispositions va permettre aux salariés d’avoir une l
 En outre, en ayant accès à l’ensemble des documents comptables et à des informations explicatives, les salariés ont une vision des ressources de leur CE, sur la façon dont ces ressources sont utilisées et gérées. Les salariés deviennent pleinement acteurs de la
 
 <!-- p. 169 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 « politique » du CE.  Si les salariés ne sont pas d’accord avec la façon dont sont gérées et utilisées les ressources, les élus devront en répondre aux prochaines élections professionnelles.
 
@@ -4064,7 +3985,6 @@ Le projet de loi rend obligatoire l’intervention du commissaire aux comptes da
 La mission du commissaire aux comptes est porteuse de valeur ajoutée : elle s’inscrit dans une démarche itérative d’audit et de dialogue avec le CE afin d’améliorer progressivement la qualité de ses comptes. En effet, lors de l’analyse des différents cycles, le commissaire aux comptes identifie des zones de risques et indique les moyens susceptibles de les maîtriser en fiabilisant les procédures, par exemple, en renforçant certains dispositifs de contrôle interne.
 
 <!-- p. 170 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Les présentes mesures législatives prévoient également l’intervention du commissaire aux comptes qui pourra attirer l’attention du CE sur des éléments importants susceptibles de remettre en cause la pérennité ou l’avenir de ce dernier.
 
@@ -4101,7 +4021,6 @@ L’ensemble des dispositions du projet s’appliquent pour les exercices ouvert
 Les obligations de certification et de consolidation des comptes sont retardées en raison de la volonté des partenaires sociaux que l’entrée en vigueur soit progressive. Il leur semblait pertinent de donner aux comités d’entreprise le temps nécessaire pour mettre en œuvre leurs nouvelles obligations comptable avant que la phase de certification et de consolidation ne soit mise en œuvre.
 
 <!-- p. 171 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 Les dispositions qui complètent l’article L.2327-16 (III de l’article 18) s’appliquent à compter de la publication du décret qui viendra définir les clauses de cette convention de transfert de gestion.
 
@@ -4144,15 +4063,12 @@ Le Ministère du Travail a saisi l’ANC par lettre du 30 décembre 2013. Le Col
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 <!-- p. 173 -->
-<!-- entete-page: Partie II - Démocratie sociale -->
 
 # PARTIE III - INSPECTION ET CONTROLE (articles 20 à 22)
 
 <!-- p. 174 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 ### Section 1 - ORGANISATION ET POUVOIRS DU SYSTEME D’INSPECTION DU TRAVAIL (article 20)
 
@@ -4171,7 +4087,6 @@ Le modèle d’emploi salarié, sédentaire et stable, n’est plus exclusif et 
 Si les risques traditionnels sont toujours très présents (chutes de hauteur, équipements de travail), des risques plus difficiles à appréhender s’y ajoutent (substances cancérogènes, nanotechnologies, rayonnements ionisants, troubles musculo-squelettiques, risques psycho- sociaux, etc.), techniquement souvent plus déconcertants car non visibles et nécessitant des modes d’action particuliers et complexes.
 
 <!-- p. 175 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 Au regard des priorités affichées par le gouvernement en matière de lutte contre la fraude, l’inspection du travail risque de se trouver prise dans une lutte de vitesse face à l’évolution rapide de stratégies de contournement en matière de travail illégal, et d’être en difficulté dans la tâche de juguler la montée des fraudes. Elle est en effet entravée par son organisation émiettée et circonscrite sur des territoires limités, de sorte que, par rapport à certaines thématiques, ou face à des organisations complexes et à des secteurs d’activités problématiques, son caractère généraliste est difficile à concilier, dans la structure actuelle, avec la nécessité à la fois d’un travail collectif et d’une spécialisation technique.
 
@@ -4194,7 +4109,6 @@ Le système d’inspection du travail est organisé en quatre niveaux hiérarchi
 Le système est généraliste, organisé territorialement au sein des sections qui constituent l’échelon territorial d’intervention. On compte 790 sections dans l’ensemble des départements, dont 18 dans les DOM. Un agent de contrôle est compétent en moyenne en 2012 sur 813 établissements employant près de 8200 salariés.
 
 <!-- p. 176 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 Sur les 3032 agents affectés au sein des sections d’inspection, on dénombre 796 agents administratifs, 2236 agents de contrôle dont 1493 contrôleurs du travail et 743 inspecteurs. Une section couvre en moyenne 2300 établissements et 23200 salariés.
 
@@ -4221,7 +4135,6 @@ Le projet repose sur trois axes majeurs :
 Le système d’inspection du travail gardera son double caractère généraliste et territorial. La grande majorité des agents continuera à intervenir sur l’ensemble du champ couvert par le code du travail, dans le respect de la notion d’indépendance de l’agent, issue d’une convention internationale et érigée en principe général du droit.
 
 <!-- p. 177 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 L’organisation renforcera l’approche collective : l’échelon d’intervention, appelé unité de contrôle, regroupera 8 à 12 agents de contrôle (au lieu de 2 ou 3 dans l’actuelle « section ») ; chaque agent aura compétence sur un territoire cohérent toujours appelé section, mais exercera ses fonctions au sein d’un collectif favorable à la qualité du travail, animé et piloté par un responsable d’unité de contrôle. Les spécificités sectorielles (agriculture, transports, construction ou autres) ou socio-économiques (les petites entreprises, notamment) resteront prises en considération. Des échelons d’intervention seront créés aux niveaux régional et national pour la prise en charge de problématiques particulières. Cette réforme profonde de l’inspection se traduira par une évolution sensible des compétences : alors qu’elle est composée aujourd’hui d’un tiers d’inspecteurs du travail (catégorie A disposant de pouvoirs étendus) et de deux tiers de contrôleurs du travail (catégorie B, disposant de pouvoirs plus limités), l’inspection sera demain composée à 100 % d’inspecteurs. Un plan de transformation d’environ 1400 emplois de contrôleurs en inspecteurs, avec une première étape de 540 engagée en 2013-2015, s’étalera sur une dizaine d’années.
 
@@ -4238,7 +4151,6 @@ Le projet prévoit la possibilité de créer des unités de contrôle interdépa
 Le responsable d’unité de contrôle a pour mission centrale d’assurer l’efficacité de l’unité de contrôle et de faire vivre le collectif de travail. Il est un agent de contrôle et bénéficie à ce titre de tous les pouvoirs de contrôle. Il dispose des attributions liées au contrôle, y compris celles liées à la soustraction des salariés à une situation infractionnelle (arrêt de travaux, mise en demeure en matière de santé ou sécurité, référé en matière de sécurité ou de travail dominical), ce qui lui permet d’intervenir de façon opérationnelle et effective auprès des agents pour les aider, les appuyer et leur apporter les moyens d'accompagnement nécessaires au bon exercice de leurs missions. Le projet de loi prévoit que lorsqu'il lui est confiée, à titre exceptionnel, une section d'inspection, il bénéficie de la compétence confiée aux inspecteurs du travail en matière de décisions administratives autres que celles liées au contrôle.
 
 <!-- p. 178 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 b) L’échelon régional de la DIRECCTE Le niveau régional sera  pourvu obligatoirement d’une unité régionale d’appui et de contrôle en matière de travail illégal et, facultativement, en fonction des besoins, d’un réseau sur des risques particuliers, ou même, si nécessaire, une unité régionale de contrôle sur des risques particuliers ;
 
@@ -4251,7 +4163,6 @@ il sera créé dans chaque DIRECCTE une unité d’appui et de contrôle spécia
 c) L’échelon central Un groupe national de contrôle, d'appui et de veille, rattaché à la Direction générale du Travail, est créé pour prendre en charge la coordination des actions qui nécessitent un pilotage national. Ce groupe intervient de sa propre initiative ou en appui des unités de proximité ou régionales. Les thèmes d'intervention sont principalement le travail illégal et les actions concernant les entreprises à établissements multiples.
 
 <!-- p. 179 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 1.3.3. Les conséquences de cette réorganisation sur les métiers :
 
@@ -4272,7 +4183,6 @@ L’administration dispose de quatre principales mesures pour faire face à une 
 L’arrêt de travaux BTP qui permet à l’agent de contrôle de procéder à un arrêt temporaire de travaux afin de retirer un salarié d’une situation de danger grave et imminent pour sa vie ou sa santé et ce pour les risques limitativement énumérés par l’article L. 4731-1 du code du travail que sont un défaut de protection contre les chutes de hauteur, l’absence de dispositifs de nature à éviter les risques d’ensevelissement ou l’absence de dispositifs de protection de nature à éviter les risques liés aux opérations de confinement et de retrait de l’amiante. Cet arrêt de travaux, introduit en 1991, est régulièrement utilisé par l’inspection du travail. Le nombre de décisions d’arrêts de travaux sur le fondement de cet article est de 9053 en 2011 (Source : rapport au BIT 2011).C’est un dispositif efficace en ce qu’il protège immédiatement le salarié du risque encouru, et ce aussi longtemps que les protections nécessaires ne sont pas en place. Le nombre de recours sur ce dispositif est très marginal. Bien que créé par la loi 91-1414 du 31 décembre 1991, c'est-à-dire il y a plus de 20 ans, il n’a donné lieu à aucune décision de la part de la part de la chambre sociale de la Cour de cassation. Dans la quasi-totalité des cas, l'employeur ne conteste pas la réalité du risque. Il régularise l’infraction constatée par la mise en place des protections manquantes et sollicite la reprise des travaux. Dans les autres cas, que l’on peut estimer à moins de 10% des situations, il est constaté que l’entreprise a poursuivi ses travaux, nonobstant l’interdiction qui lui a été notifiée. Le non-respect de la décision d’arrêt de travaux peut donner lieu à verbalisation par l’inspecteur du travail (L. 4741-3 du code du travail). En 2011, 119 procédures pénales ont été engagées sur cette base. Un dispositif d’arrêt d’activité risque chimique existe également en cas de situation dangereuse liée à un risque d’exposition à des agents mutagènes, cancérogènes et toxiques pour la reproduction (CMR). Celui-ci s’applique à tous les secteurs d’activité. Cependant il est quasiment impossible à mettre en œuvre en raison des trop nombreuses contraintes procédurales prévues par la réglementation. En 2011, ce dispositif a été engagé à 7 reprises (Source : Direction Générale du Travail), sans atteindre l’étape de l’arrêt effectif d’activité.
 
 <!-- p. 180 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### Les mises en demeure du DIRECCTE
 
@@ -4287,7 +4197,6 @@ un accès aux documents rendus obligatoires par le code du travail (article L. 8
 35Le rapport au BIT 2011 mentionne 85 référés mais il ne distingue pas  la répartition entre le référé santé sécurité et le référé lié au travail dominical. L’ordre de grandeur est d’environ 50% pour chacun des thèmes.
 
 <!-- p. 181 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 Dans une très large majorité des cas cet accès se passe dans de bonnes conditions et les documents sollicités sont présentés. Par ailleurs la demande par l’agent de contrôle de la copie d’un document est accueillie favorablement par l’entreprise.
 
@@ -4310,7 +4219,6 @@ Il existe des situations où l’employeur s’oppose à la mission de l’inspe
 -un obstacle aux fonctions des inspecteurs et contrôleurs du travail. L'obstacle est réprimé par l'article L. 8114-1 du code du travail qui prévoit une peine d'amende de 3 750 euros. L’obstacle a été constaté à 441 reprises en 2011 (Source : Direction Générale du Travail) ; - le non-respect des décisions administratives dans le domaine de la santé sécurité au travail : Au regard des risques en matière de sécurité et santé au travail, les sanctions encourues restent peu dissuasives. Au regard des missions du ministère du travail, cette situation affaiblit l’autorité des agents du système d’inspection du travail. De surcroît, le non-respect de la législation crée une distorsion de concurrence entre les entreprises.
 
 <!-- p. 182 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 2.2. Objectifs de la réforme
 
@@ -4331,7 +4239,6 @@ b) Allongement de la liste des cas susceptibles de justifier le retrait d’un t
 -amiante : « les interventions sur des matériaux, des équipements, des matériels ou des articles susceptibles de provoquer l'émission de fibres d'amiante ». Jusqu’à présent l’arrêt temporaire d’activité « amiante » n’était possible que sur les chantiers de retrait d’amiante. Or il existe de nombreuses interventions, soit sur les chantiers (hors retrait d’amiante), soit dans les entreprises, sur des matériaux amiantés, interventions pour lesquelles aucun arrêt temporaire n’est actuellement possible. La modification de l’article L. 4731-1 du code du travail vient combler cette lacune en permettant le retrait du salarié exposé aussi longtemps que des mesures de protection adaptées ne sont pas mises en œuvre. - équipements de travail : « l’utilisation des équipements de travail dépourvus de protecteurs, de dispositifs de protection ou de composants de sécurité appropriés ou sur lesquels ces protecteurs, dispositifs de protection ou composants de sécurité sont inopérants ».Le risque machine a été à l’origine de 22 516 accidents du travail avec arrêt de travail en 2011, dont 1 990 ont abouti à une incapacité permanente et 4 ont entraîné le décès du salarié. (Source : statistiques CNAM 2011). - risque électrique : « le risque résultant de travaux ou d’une activité dans l’environnement des lignes électriques aériennes ou souterraines ». Ce risque n’est pas très élevé en termes de fréquence mais il est d’une gravité particulière, les accidents étant généralement mortels. En outre, il importe de pouvoir intervenir immédiatement en cas de « risque de contact électrique direct avec des pièces nues sous tension », sauf naturellement lorsque celles-ci sont prévues dans le cadre d’interventions nécessaires à l’exploitation, en conformité avec les articles R. 4544-1 et suivants du code du travail.
 
 <!-- p. 183 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 c) Auteur de la décision : simplification interne à l’administration relative à ce dispositif Point 6 a) et 7 du I de l’article 20 du projet de loi L’arrêt de travaux prévu à l’article L. 4731-1 du code du travail relève de la compétence de l’inspecteur, celui-ci pouvant aujourd’hui déléguer cette attribution aux contrôleurs placés sous son autorité. Il est prévu de supprimer cette délégation et de reconnaître le droit d’arrêter les travaux aux contrôleurs et d’autoriser leur reprise pour être cohérent avec les délégations accordées, aujourd’hui, quasi-systématiquement par les inspecteurs du travail.
 
@@ -4350,7 +4257,6 @@ La même logique s’appliquera en cas d’arrêt d’activité dans le cadre du
 En matière de recours : Par souci de cohérence, le régime juridique de la mise en demeure préalable est aligné sur celui des mises en demeure préalables obligatoires avant procès-verbal, la voie de recours est ainsi portée devant le directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) plutôt que le juge des référés.
 
 <!-- p. 184 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 2.3.3. Une extension des pouvoirs d'investigations.
 
@@ -4373,7 +4279,6 @@ Ce montant est aligné sur celui prévu pour les cas d’obstacles concernant le
 [^36]: 36 L. 215-3 « Pour rechercher et constater les infractions au présent livre, les agents peuvent … exiger la communication et obtenir ou prendre copie par tout moyen et sur tout support ou procéder à la saisie des documents de toute nature, entre quelques mains qu'ils se trouvent, propres à faciliter l'accomplissement de leur mission et la mise à leur disposition des moyens indispensables pour effectuer leurs vérifications. »
 
 <!-- p. 185 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 b) Le non-respect de la décision du DIRECCTE - Point 12 du I de l’article 20 du projet de loi. Il existe actuellement une disproportion entre le champ d’application de la mise en demeure du DIRECCTE, à savoir l’existence « d’une situation dangereuse », et les sanctions encourues en cas de non-respect de cette décision, en l’occurrence une contravention de 5ème classe. Il est proposé d’aligner sur ce montant les amendes encourues pour non-respect de la mise en demeure du DIRECCTE, ce qui contribuera à asseoir son autorité. Le non-respect des règles de sécurité sera est sanctionné par une amende délictuelle de 3 750 euros (L. 4741-1 du code du travail).
 
@@ -4394,7 +4299,6 @@ Les efforts de ces dernières années en matière de rationalisation des échang
 Les délais de traitement judiciaires sont longs et peu compatibles avec les réalités socio-économiques qui nécessitent des réponses répressives rapides. Le droit du pénal du travail est construit suivant des modes n’intégrant ni la transaction pénale à la différence de nombres d’autres codes (l’article 6 du code de procédure pénale) ni l’ordonnance pénale introduite par la loi n°72-5 du 3 janvier 1975 contrairement à l’ensemble des autres législations.
 
 <!-- p. 186 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 3.1.2. La grande absence de sanctions administratives.
 
@@ -4425,7 +4329,6 @@ En outre, elle est adaptée à un droit présentant des volets techniques en rai
 Le DIRECCTE assure une politique uniforme dans le prononcé des sanctions. Le projet de loi détaille précisément, au sein des nouveaux articles L. 8115-2 et suivants du code du travail, la procédure à suivre.
 
 <!-- p. 187 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 Le montant de l’amende est au maximum de 2000 euros avec un principe de multiplication par le nombre de travailleurs concernés. Afin de garantir le principe de personnalisation et de proportionnalité des peines, ce montant a vocation à être modulé en fonction de la situation de l’auteur du manquement : circonstances, gravité du manquement, comportement de l’auteur et ressources et charges de ce dernier.
 
@@ -4448,7 +4351,6 @@ La régularisation des infractions relatives à la rémunération doit être rap
 Ces infractions sont aujourd’hui sanctionnées pénalement par des amendes prévues pour les contraventions de la 3e classe à la 5e classe (450 à 1500 euros) multipliées par le nombre de salariés concernés.
 
 <!-- p. 188 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 c) Infractions aux règles d’hygiène et d’hébergement : Les règles relatives à l’hygiène et l’hébergement ne relèvent pas exactement de la sécurité au travail mais constituent bien un droit fondamental, celui du respect de la dignité des individus et du bien-être au travail. Bien que sanctionnées actuellement par une amende délictuelle (donc sans peine de prison), ces manquements nécessitent une action des DIRECCTE et une régularisation très rapides. L’hygiène est envisagée dans son sens large en y intégrant, outre les sanitaires, les vestiaires, le réfectoire et le local de repos.
 
@@ -4471,7 +4373,6 @@ La procédure de transaction est mise en œuvre par l’administration après ac
 La loi prévoit un régime spécifique de transaction pour chaque administration concernée. Le modèle procédural proposé dans le projet de loi est celui prévu dans le code de la consommation (cf. article L. 141-2 du code de la consommation). L’autorité administrative choisie pour mener la procédure de transaction est le DIRECCTE.
 
 <!-- p. 189 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 3.3.3. L’Ordonnance pénale
 
@@ -4496,7 +4397,6 @@ Le projet de loi habilite le Gouvernement à modifier par ordonnance les parties
 - Actualiser les références au code du travail, remédier aux éventuelles erreurs, abroger les dispositions devenues sans objet et adapter le plan des codes aux évolutions législatives et réglementaires.
 
 <!-- p. 190 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 Le projet habilite d’autre part le gouvernement à modifier la partie législative du code du travail afin de réviser l’échelle des peines en matière de santé et de sécurité au travail.
 
@@ -4519,7 +4419,6 @@ La convention de travail maritime de l’OIT 2006 qui entre en vigueur en France
 Compte tenu du fait qu’un grand nombre des dispositions à contrôler relève de la compétence des services en charge des affaires maritimes, la réforme nécessitera de favoriser des échanges sécurisés d’informations entre l’administration des affaires maritimes et l’inspection du travail.
 
 <!-- p. 191 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 L'ordonnance prévoira la circulation d'informations entre ces deux services afin de faciliter le suivi du contrôle des navires prévu par la convention de travail maritime 2006.
 
@@ -4546,7 +4445,6 @@ Les dispositions sur le serment seront donc abrogées par l'ordonnance prévue p
 Il s'agit d'actualiser des références au code du travail, de remédier aux éventuelles erreurs, d'abroger des dispositions devenues sans objet et d'adapter le plan des codes aux évolutions législatives et réglementaires. L’ordonnance prévue à cet effet permettra de répondre à cet objectif.
 
 <!-- p. 192 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 4.2. Le quantum des peines en matière de droit pénal du travail
 
@@ -4575,7 +4473,6 @@ Le choix des domaines devant faire l’objet d’une revalorisation des peines s
 Le projet de loi ne contient aucune disposition susceptible d’avoir un impact sur les droits des personnes en situation de handicap. Par contre la possibilité d’arrêter les travaux en cas de situation dangereuse contribue à la prévention du handicap. En effet les chiffres publiés par la caisse nationale d'assurance maladie établissent que 40 136 salariés qui ont été victimes en 2012 d'un accident du travail souffrent d'une incapacité de travail permanente. Par ailleurs, la possibilité de faire analyser les produits, et par ce biais de prévenir une exposition à des agents chimiques dangereux, concourt à la prévention des maladies professionnelles. Pour rappel 54 015 dossiers de maladies professionnelles ont été réglés en 2012 dont 29 267 avec une incapacité permanente.
 
 <!-- p. 193 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 5.2. Impacts en termes d’égalité entre les femmes et les hommes
 
@@ -4616,7 +4513,6 @@ Le champ d’application retenu est le suivant :
 Le projet de loi modifie le code de procédure pénale. Le code du travail n’est pas modifié.
 
 <!-- p. 194 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 5.4. Impacts outre-mer
 
@@ -4649,7 +4545,6 @@ a) Pouvoirs d'intervention La mise en place en 1991 du pouvoir d’arrêt de cha
 Il y a lieu ensuite de rapprocher le coût de la prévention (par exemple location d’une nacelle télescopique pour prévenir un risque de chute de hauteur) et celui pour l’entreprise d’un accident du travail. La quasi-inexistence de recours au juge démontre la justesse d’utilisation des arrêts de travaux.
 
 <!-- p. 195 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 La possibilité pour l’entreprise d’agir en référé en cas de désaccord encadre le dispositif et le sécurise.
 
@@ -4674,7 +4569,6 @@ En ce qui concerne l’extension des pouvoirs de l’inspection du travail, l’
 Les modifications apportées aux pouvoirs d'intervention peuvent, dans le domaine du risque chimique, contribuer à une protection de l'environnement. En effet une exposition des travailleurs à des agents chimiques dans des conditions contraires au code du travail est révélatrice par exemple d'un système d'aspiration ou de ventilation défaillant et par conséquent d'une éventuelle diffusion non contrôlée d'agents chimiques incriminés.
 
 <!-- p. 196 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 5.9. Impacts administratifs
 
@@ -4702,7 +4596,6 @@ Les responsables d’unité de contrôle, l'unité régionale d'appui et de cont
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 superflue, au moment où la requalification des contrôleurs en inspecteurs aurait conduit à devoir faire prêter serment à 540 agents dans les 3 ans en sus des recrutements annuels ordinaires.
 
@@ -4731,7 +4624,6 @@ a) Les arrêts de travaux et d’activité Le nombre de décisions d’arrêts d
 Chaque année, c’est moins de 10 décisions qui font l’objet d’une saisine du Président du Tribunal de Grande Instance. Cependant, en pratique, on observe que des décisions d’arrêt de travaux ne sont pas respectées sans faire l’objet d’une intervention du juge judiciaire. Le non-respect des décisions est estimé à 10 % qui donneront lieu à sanctions administratives prononcées par la DIRECCTE, soit un total de 780 actes administratifs.
 
 <!-- p. 198 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 En outre, l’élargissement des secteurs professionnels et des thèmes en matière d’arrêt de travaux pourrait donner lieu à 2.400 décisions supplémentaires. Pour ces situations nouvelles le non-respect des décisions initiales des agents de contrôle susceptibles de donner lieu à une sanction administrative par le DIRECCTE pourrait être également de l’ordre de 10 %, soit 240 décisions.
 
@@ -4760,7 +4652,6 @@ Afin de laisser un temps de mise en œuvre pour l’administration et un temps d
 Par contre les dispositions relatives à l’organisation seront applicables selon des modalités fixées par le décret d'application et au plus tard au 31 décembre 2014. Le décret prévoira la mise en œuvre de la réforme de l'organisation dès la nomination par le DIRECCTE des agents de contrôle dans les unités de contrôle. Ces nominations pourront intervenir dès la parution des arrêtés ministériels déterminant le nombre d'unités de contrôle pour chaque DIRECCTE.
 
 <!-- p. 199 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 Enfin, dès la publication du décret relatif à l'organisation, les DIRECCTE pourront désigner des agents de leur direction en charge de la préparation de la mise en place des futures unités de contrôle.
 
@@ -4789,7 +4680,6 @@ Le droit du travail en Nouvelle-Calédonie relève de la compétence des autorit
 #### Polynésie française
 
 <!-- p. 200 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 Le droit du travail en Polynésie relève de la compétence des autorités locales, l’État n’a donc pas vocation à intervenir en la matière (cf. loi organique n° 2004-192 du 27 février 2004 portant statut de l’autonomie de la Polynésie française).
 
@@ -4816,7 +4706,6 @@ d) Consultation du Conseil d’orientation des conditions de travail (COCT) La m
 Le tableau ci-dessous comporte la liste des dispositions du présent projet d’article de loi nécessitant des mesures réglementaires :
 
 <!-- p. 201 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 <!-- tableau id=p201-t071 pages=201 -->
 | Article de loi concerné | Base légale (code du travail) | Objet du texte | Catégorie de texte | Administrations concernées + Consultations |
@@ -4830,14 +4719,12 @@ Le tableau ci-dessous comporte la liste des dispositions du présent projet d’
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 En pratique, il est envisagé d’élaborer trois décrets en Conseil d’État :
 
 -un décret vise à préciser l’organisation interne du ministère du travail en matière d’inspection du travail tant au niveau local, régional que national. Ce décret viendra préciser le rôle du groupe national de contrôle, d'appui et de veille, l'organisation de l'inspection du travail en unités de contrôle et en sections, le rôle et les pouvoirs du responsable de l'unité de contrôle, la détermination du nombre et la localisation des unités de contrôles et des sections d'inspection, la prise en charge des secteurs particuliers, l'organisation des unités de contrôle sur le travail illégal et des unités régionales de contrôle pour les risques particuliers, la compétence réservée aux inspecteurs du travail en matière de décisions administratives. - un autre décret consacré aux moyens d’intervention de l’inspection du travail et au régime des sanctions a vocation à être publié rapidement après la promulgation de la loi. Il concernera le régime des sanctions administratives, la transaction pénale, la simplification du dispositif d’arrêt d’activité ; - enfin, un décret de nature plus technique sera consacré aux moyens d’expertise à disposition de l’inspection du travail et nécessitera plus de temps pour son élaboration. Il comportera les mesures nécessaires à la mise en application des dispositions du 3° de l’article L. 4722-2 permettant à l’agent de contrôle de demander à l’employeur de faire procéder à l’analyse de toutes matières susceptibles de comporter ou d’émettre des agents physiques, chimiques ou biologiques dangereux. Des arrêtés d’application seront en outre nécessaires pour encadrer précisément l’intervention des organismes chargés des contrôles. La priorité sera donnée dans un premier temps aux dispositions réglementaires nécessaires au contrôle de l’exposition des travailleurs à l’amiante.
 
 <!-- p. 203 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 ### Section 2 - CONTROLE DE LA FORMATION PROFESSIONNELLE (article 21)
 
@@ -4864,7 +4751,6 @@ Toutefois, les services de contrôle de la formation professionnelle des directi
 En réponse à ces constats, le projet d’article de loi propose de renforcer les capacités d’intervention des services de contrôle de la formation professionnelle des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE).
 
 <!-- p. 204 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 Par ailleurs, s’agissant de la formation professionnelle continue, le financement  est assuré essentiellement par les entreprises (13 milliards d’euros), mais aussi par les pouvoirs publics (État, Régions, Pôle emploi…) et les ménages. Ce financement fait l’objet de contrôles administratifs et financiers menés  par les services de contrôle des DIRECCTE.
 
@@ -4887,7 +4773,6 @@ Corrélativement, il est proposé l’instauration d’un droit de communication
 Enfin, s’agissant de la formation professionnelle continue, la réforme doit contribuer d’une part à responsabiliser les acteurs de la formation et à rendre plus efficaces les sanctions, d’autre part à protéger les stagiaires notamment les plus fragilisés contre les organismes indélicats ou pouvant porter atteinte à leur santé physique ou morale.
 
 <!-- p. 205 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 2. Dispositifs retenus
 
@@ -4910,7 +4795,6 @@ En effet, lorsque l’administration sollicite des renseignements dans le cadre 
 De même si l’article L. 6254-4-1 autorise les agents visés à l’article L. 6361-5 à contrôler les informations déclarées par les entreprises en matière de CSA, il n’en demeure pas moins que cet article ne les autorise pas formellement à s’adresser aux organismes susceptibles de détenir en la matière des informations nécessaires à la validation de certaines données factuelles tels que les organismes collecteurs agrées et les organismes de sécurité sociale compétents.
 
 <!-- p. 206 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 2.2. Renforcement des pouvoirs d’investigation et de sanctions en matière de contrôle de la formation professionnelle continue (II. du projet d’article 21)
 
@@ -4933,7 +4817,6 @@ En dernier lieu, le 1° du II prévoit que les inspecteurs et contrôleurs puiss
 Cette possibilité ouverte aux agents de contrôle trouvera rapidement une application opérationnelle dans les cas d’actions relevant par exemple de professions règlementées ou dont l’objet tend à l’enseignement de pratiques non conventionnelles à visée thérapeutiques
 
 <!-- p. 207 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 (PNCAVT). Elle leur permettra en effet de recueillir des avis ou expertises utiles des Agences régionales de Santé (ARS), d’autorités professionnelles comme les Ordres professionnels nationaux ou régionaux ou comme la Mission Interministérielle de Vigilance et de Lutte contre les Dérives Sectaires (MIVILUDES) pour les aider à apprécier les moyens financiers, techniques et pédagogiques mis en œuvre pour la formation professionnelle continue.
 
@@ -4968,7 +4851,6 @@ Au surplus, la réforme du réseau des collecteurs de la formation continue et d
 Le Pacte national pour la croissance, la compétitivité et l’emploi a fixé l’objectif de faire progresser le nombre d’apprentis de 435 000 aujourd’hui à 500 000 en 2017. L’extension du champ du contrôle est de nature à orienter les fonds de l’apprentissage vers l’apprentissage par son caractère dissuasif, et corrélativement permettre le financement de places supplémentaires dans les structures susceptibles d’accueillir des apprentis. De même, les mesures qui visent à renforcer le contrôle dans le champ de la formation professionnelle devraient contribuer à améliorer globalement la qualité de l’appareil de formation qui constitue un levier important dans la lutte pour le maintien ou le développement de l’emploi et des compétences.
 
 <!-- p. 208 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 #### 3.7. Impacts sociaux
 
@@ -4999,7 +4881,6 @@ Les éléments de réforme, à l’instar du corpus juridique actuel, concernent
 Le Conseil national de la formation professionnelle tout au long de la vie (CNFPTLV) a rendu son avis le 16 décembre 2013 sur le I et II du projet d’article de loi. Textes d’application
 
 <!-- p. 209 -->
-<!-- entete-page: Partie III - Inspection et contrôle -->
 
 ### Section 3 - MAYOTTE (article 22)
 

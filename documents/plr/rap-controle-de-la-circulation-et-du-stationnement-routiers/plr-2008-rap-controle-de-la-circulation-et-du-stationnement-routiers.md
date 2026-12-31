@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -101,7 +100,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -112,7 +110,6 @@ Ce compte d’affectation spéciale retrace principalement :
 - en dépenses : les coûts relatifs à la conception, à l’entretien, à la maintenance, à l’exploitation et au développement de systèmes automatiques de contrôle et sanction, y compris les frais d’impression, de personnalisation, de routage et d’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent sur leur permis de conduire et des lettres relatives à la restitution de points y afférents, ainsi que les dépenses d’investissement au titre de la modernisation du fichier national du permis de conduire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -145,7 +142,6 @@ Ce compte d’affectation spéciale retrace principalement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -162,7 +158,6 @@ Ce compte d’affectation spéciale retrace principalement :
 Le montant des recettes prévu a été versé en totalité au compte « Contrôle et sanction automatisés des infractions au code de la route », soit 194 M€. L’intégralité de ce montant était disponible dès juillet 2008.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -186,7 +181,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -200,7 +194,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -221,7 +214,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 751
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Programme n° 751 Radars 15 -->
 
 ### PROGRAMME 751
 
@@ -238,7 +230,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -275,7 +266,6 @@ Le renforcement et le développement des dispositifs de contrôle automatisés o
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 751 Radars 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -310,7 +300,6 @@ Le renforcement et le développement des dispositifs de contrôle automatisés o
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -337,7 +326,6 @@ Le renforcement et le développement des dispositifs de contrôle automatisés o
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 751 Radars 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -359,7 +347,6 @@ Le renforcement et le développement des dispositifs de contrôle automatisés o
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -380,7 +367,6 @@ Le renforcement et le développement des dispositifs de contrôle automatisés o
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 751 Radars 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -394,7 +380,6 @@ Le renforcement et le développement des dispositifs de contrôle automatisés o
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -417,7 +402,6 @@ Pour les systèmes de contrôle du respect des feux rouges, les premiers disposi
 ACTION n° 01 : Radars
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -457,7 +441,6 @@ Le programme de relevé des vitesses ayant été interrompu au cours du dernier 
 On constate que la moyenne annuelle des excès de vitesse, pour 2006 et 2007 est très proche de la moyenne respective des 8 premiers mois. Par extrapolation, la moyenne de l’année 2008 ne devrait pas différer des chiffres obtenus au cours des 2 premiers quadrimestres.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des radars
 
@@ -497,7 +480,6 @@ La vitesse moyenne des véhicules de tourisme sur les huit premiers mois de l’
 Depuis l’année 2002, la vitesse moyenne des véhicules de tourisme baisse régulièrement. En effet, de 90,5 km/h au 1er quadrimestre 2002, cette dernière est de 80,4 km/h au 2e quadrimestre 2008, soit une diminution de plus de 10 km/h en plus de six ans. Il est rappelé, cependant, que si tous les automobilistes respectaient les limitations de vitesse, la vitesse moyenne serait inférieure à 77 km/h.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 25 -->
 
 Évolution de la vitesse moyenne des VL
 
@@ -558,7 +540,6 @@ Dépassements > 30 km/h
 Dépassements > 40 km/h
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### Indicateur 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des radars
 
@@ -573,7 +554,6 @@ Le travail pour la signature d’accords opérationnels bilatéraux s’est pour
 Le niveau de disponibilité réalisé (92,38 %) est supérieur au niveau prévu (89 %). Ceci est dû à un renforcement du suivi des entreprises prestataires en raison de la formalisation d’exigences plus précises dans le marché notifié fin 2007. Une meilleure identification des besoins de l’administration a pu être faite en référence à l’expérience acquise et a donc permis d’identifier des indicateurs meilleurs, permettant notamment de contraindre les entreprises lorsque l’objectif n’est pas atteint.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -594,7 +574,6 @@ Le niveau de disponibilité réalisé (92,38 %) est supérieur au niveau prévu 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p028-t170 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -627,7 +606,6 @@ Le montant des CP reportés sur 2009 permet de couvrir intégralement le solde d
 En effet, dans le cadre du CAS « Contrôle et sanction automatisés des infractions au code de la route », l’intégralité des CP est ouverte à la même date que les AE. Par conséquent, l’intégralité du solde des engagements non soldés au 31/12 de l’année N sont couverts par les reports de CP de l’année N vers l’année N+1.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -675,7 +653,6 @@ _ Autres dépenses : 2,642 M€ en CP Cette dépense correspond à la clôture d
 - radars mobiles : 0,342 M€ en CP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### A2. Déploiement des nouveaux dispositifs de contrôle : 9,078 M€ en AE et 2,610 M€ en CP
 
@@ -718,7 +695,6 @@ _ WinOMP (Système informatique d'application de gestion des décisions de l'off
 - fourniture des consommables papiers : 0,709 M€ en AE (soit 775 lots de 1 000 feuilles par mois) et 0,636 M€ en CP (soit 700 lots de 1 000 feuilles par mois).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 _ Télépaiement des amendes : 1,558 M€ en AE et 1,399 M€ en CP L’application Télépaiement assure la gestion des paiements par internet, par l’intermédiaire d’une plate-forme téléphonique ou par l’utilisation d’un terminal chez les buralistes des amendes issues du contrôle automatisé. Les dépenses relatives à l'exploitation du système de télépaiement des amendes se sont décomposées de la manière suivante :
 
@@ -759,7 +735,6 @@ En 2008, le nombre d'AFM émises a été de l’ordre de 1,65 millions, soit pr�
 - éditique : 1,971 M€ en AE (1,95 million d’envois prévus à 1,01 €) et 1,662 M€ en CP (1,65 million d’envois réalisés à 1,01 €) ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - affranchissement : 6,012 M€ en AE (1,95 million d’envois prévus à 3,08 €) et 5,070 M€ en CP (1,65 million d’envois réalisés à 3,08 €).
 
@@ -812,7 +787,6 @@ En 2008, les principales dépenses sont les suivantes :
 Un désengagement d’AE d’années antérieures à 2008 a été opéré pour près de 13,215 M€ au courant de l’année. Ce désengagement correspond dans sa quasi-totalité à des engagements devenus sans objet du marché dit « Marché des 1 000 ». Ces crédits n’ont pas fait l’objet de réengagement au cours de la gestion 2008. Néanmoins, ces AE ont fait l’objet d’un report sur la gestion 2009.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 <!-- tableau id=p033-t166 pages=33 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -852,7 +826,6 @@ _ Minos (Système informatique d'application des décisions de justice) : 1,122 
 _ WinA (Système informatique d'application de gestion des amendes forfaitaires) : 0,424 M€ en AE et 0,364 M€ en CP L’intégralité des dépenses est relative à l'exploitation de l'application.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### B2. Dépenses liées au développement du CNT : 14,984 M€ en AE et 13,316 M€ en CP
 
@@ -917,7 +890,6 @@ L’intégralité des dépenses est relative à la mise en œuvre d’expérimen
 Un désengagement d’AE d’années antérieures à 2008 a été opéré pour près de 5,274 M€ au courant de l’année. Ce désengagement correspond dans sa quasi-totalité à des engagements devenus sans objet du marché dit « Marché des 1 000 ». Ces crédits n’ont pas fait l’objet de réengagement au cours de la gestion 2008. Néanmoins, ces AE ont fait l’objet d’un report sur la gestion 2009.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -974,7 +946,6 @@ Les dépenses de maintien en condition opérationnelle recouvrent les dépenses 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### 2. Déploiement des nouveaux dispositifs de contrôle : 40,834 M€ en AE et 28,149 M€
 
@@ -1029,7 +1000,6 @@ Cette présentation sépare les coûts rattachés au CNT en cinq grands blocs : 
 L'exploitation du CNT prend en compte l'ensemble des dépenses relatives au bon fonctionnement des applications informatiques traitant des données liées au contrôle automatisé. Elle comprend en particulier l’exploitation des applications dédiées au contrôle automatisé, dont les applications utilisées dans le cadre du traitement informatisé des infractions relevées par un dispositif de contrôle : lecture des plaques, vidéocodage. Elle comprend aussi le fonctionnement des applications participant partiellement à la politique de contrôle automatisé : Minos, WinA, WinOMP, ICAM.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 Il convient aussi d’y ajouter les dépenses nécessaires au fonctionnement du centre d’appels et à la prise en charge de l’assistance à maîtrise d’ouvrage.
 
@@ -1098,7 +1068,6 @@ Il s’agit d’un engagement global en fin de gestion 2008 afin de couvrir juri
 La comparaison entre le PAP 2008, après amendement, et le RAP 2008 n’est intéressante qu’au niveau des AE, en effet une partie des CP consommées en 2008 correspondent à des engagements antérieurs déjà couverts par des CP et n’ayant donc pas été intégrées dans la JPE du PAP 2008.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 En 2008, le montant prévisionnel des AE dédié au CNT de Rennes était de 89,400 M€ qui se décomposait de la manière suivante :
 
@@ -1151,7 +1120,6 @@ Cette rubrique retrace uniquement les désengagements sur années antérieures i
 # PROGRAMME 752
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 Fichier national du permis de conduire Programme n° 752 41 -->
 
 ### PROGRAMME 752
 
@@ -1168,7 +1136,6 @@ Cette rubrique retrace uniquement les désengagements sur années antérieures i
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1193,7 +1160,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 ### INDICATEUR 1.1 Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1228,7 +1194,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1255,7 +1220,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 45 -->
 
 <!-- tableau id=p045-t236 pages=45 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1275,7 +1239,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 (*) y.c. FDC et ADP
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1296,7 +1259,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 47 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1310,7 +1272,6 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1325,7 +1286,6 @@ Le responsable du programme s’appuie, pour l’exercice de sa fonction, sur le
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1348,7 +1308,6 @@ L’indicateur permet de mesurer l’avancement à la fois de la modernisation d
 L’avancement du projet FAETON de modernisation du système informatique subit des difficultés de mise en œuvre par rapport au schéma envisagé initialement. L’objectif poursuivi consiste à bâtir une architecture opérationnelle en 2012 utilisant les nouvelles technologies afin de satisfaire l’ensemble des besoins de communication et d’échanges avec les différents partenaires pour le permis de conduire, y compris ceux exprimés par nos partenaires européens. Elle doit notamment être en mesure de supporter un très grand nombre de traitements et de consultations et pouvoir s’adapter dans les meilleurs délais aux évolutions juridiques. Afin de déterminer le périmètre du projet FAETON, une démarche a été initiée dès 2007, visant à établir un document de synthèse répertoriant, de manière exhaustive, la réglementation relative au permis de conduire ainsi que les différentes règles de gestion juridiques et fonctionnelles actuellement mises en œuvre dans l’application SNPC. Ce document, base de travail dans le cadre de la conduite du projet FAETON, a été présenté aux principaux partenaires interministériels concernés (MEEDDAT, justice, Éducation Nationale, emploi, agriculture, santé, défense, police et gendarmerie nationales) lors de plusieurs réunions de travail organisées de fin 2007 à l’été 2008. Lors de ces rencontres, il a été demandé à chaque partenaire d’adresser au ministère de l’intérieur ses observations sur l’application actuelle, ainsi que les propositions d’évolutions juridiques et/ou techniques qu’il lui paraîtrait opportun d’examiner pour améliorer le dispositif existant, au regard notamment du service rendu aux usagers et de la rationalisation des procédures administratives. Ces contributions recueillies à partir de l’automne 2008 doivent servir de fondement juridique et fonctionnel au cahier des charges du projet FAETON dont le lancement est prévu durant le second semestre 2009.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1371,7 +1330,6 @@ L’avancement du projet FAETON de modernisation du système informatique subit 
 Au cours de l’année 2008, le programme 752 a bénéficié des arrêtés de reports relatifs aux crédits non consommés de l’année antérieure.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 51 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1436,7 +1394,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 

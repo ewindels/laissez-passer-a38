@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l'État
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ Les contrôles, enquêtes et évaluations de la Cour et des chambres régionales
 Selon l’article 47-2 de la Constitution, issu de la loi constitutionnelle du 23 juillet 2008, « la Cour des comptes assiste le Parlement dans le contrôle de l’action du Gouvernement. Elle assiste le Parlement et le Gouvernement dans le contrôle de l’exécution des lois de finances et de l’application des lois de financement de la sécurité sociale ainsi que dans l’évaluation des politiques publiques. Par ses rapports publics, elle contribue à l’information des citoyens ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 9 -->
 
 ### PROGRAMME 340 « HAUT CONSEIL DES FINANCES PUBLIQUES »
 
@@ -179,7 +175,6 @@ Pour la première fois, les orientations stratégiques de la nouvelle mandature 
 - émettre sur ces bases des avis et des préconisations opérationnelles, concrètes, co-construites entre l’ensemble des acteurs de la société civile membres du Conseil dans le but d’éclairer le décideur public sur l’opportunité et la faisabilité des mesures et des politiques envisagées ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 - assurer la traçabilité et la reprise des préconisations émises par le Conseil dans le but de les valoriser, d’en effectuer le suivi et si nécessaire de les renouveler en les actualisant et en les complétant ;
 
@@ -217,7 +212,6 @@ En 2017, les principales opérations qu’il est prévu de financer, notamment e
 - l’achèvement des travaux liés à la réforme de l’organisation territoriale des chambres régionales des comptes, conséquence de la loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 11 -->
 
 ### PROGRAMME 340 « HAUT CONSEIL DES FINANCES PUBLIQUES »
 
@@ -246,7 +240,6 @@ Le renforcement des moyens alloués depuis plusieurs années, avec l’engagemen
 L’évolution des moyens obtenus a permis l’ouverture de nouvelles juridictions, comme le tribunal administratif de Montreuil en 2009 ou celui de Toulon en 2008. Elle a aussi permis d’augmenter la capacité de jugement de certaines juridictions, notamment en Île-de-France. Cependant, ce redressement demeure fragile au regard de l’augmentation continue du contentieux et une augmentation des moyens humains s’avère nécessaire, en particulier dans les juridictions les plus sollicitées. Des moyens humains supplémentaires sont prévus en 2017 pour répondre à ce besoin.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 En effet, la progression régulière et souvent importante des contentieux de masse contribue à alimenter l’augmentation des recours devant les juridictions administratives, qui atteint 6 % en moyenne annuelle depuis près de 40 ans.
 
@@ -273,7 +266,6 @@ Pour mieux répondre aux besoins des formations de travail, mettre en place une 
 La nouvelle gouvernance a pour conviction que le CESE doit apporter des éléments de réflexion et d’analyse, en s’appuyant sur les avis rendus, au-delà de leur actualité immédiate. Ainsi a-t-il été décidé de se doter des moyens nécessaires pour en assurer une plus large et plus active promotion, en suivre l’impact, se nourrir des réactions qu’ils suscitent, construire des positions transversales et mieux participer aux débats sur ces questions.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 13 -->
 
 Dans un souci d’optimisation des moyens comme de plus grande proximité entre les formations de travail et la décision politique, le secrétaire général se voit directement rattacher la fonction consultative auparavant confiée à un directeur. Dès lors, des experts polyvalents et placés auprès du secrétaire général viendront appuyer en tant que de besoin les travaux des sections et des délégations. Ceci permettrait d’assumer la charge de travail accrue du fait du nombre, de la transversalité et de la complexité des avis à rendre, sans pour autant doter chacune des 12 formations de travail de moyens nouveaux, en mutualisant l’apport de ces agents.
 
@@ -309,7 +301,6 @@ Il convient enfin de noter que pour les indicateurs de programme, sauf exception
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ### OBJECTIF MCA.2 (P164.2) : Contribuer à l'amélioration de la gestion publique et des politiques publiques
 
@@ -338,7 +329,6 @@ Il convient enfin de noter que pour les indicateurs de programme, sauf exception
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Conseil et contrôle de l'État Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -372,7 +362,6 @@ Il convient enfin de noter que pour les indicateurs de programme, sauf exception
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -408,7 +397,6 @@ Il convient enfin de noter que pour les indicateurs de programme, sauf exception
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Conseil et contrôle de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -423,7 +411,6 @@ Il convient enfin de noter que pour les indicateurs de programme, sauf exception
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil et contrôle de l'État Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ## ANALYSE DES COÛTS
 
@@ -452,7 +439,6 @@ Après ventilation des crédits indirects (entre actions du programme pour un to
 - 6,13 M€ pour l'action n°26.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Conseil et contrôle de l'État Mission 19 -->
 
 ### Programme 165 « Conseil d’État et autres juridictions administratives »
 
@@ -493,7 +479,6 @@ Les crédits complets du programme 340 « Haut conseil des finances publiques »
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil et contrôle de l'État Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ### COMMENTAIRES MÉTHODOLOGIQUES
 
@@ -540,7 +525,6 @@ Les crédits de frais de justice sont répartis entre les actions 1, 2, 3 et 7 e
 Enfin, les autres crédits hors titre 2, y compris informatiques et immobiliers, sont reventilés entre toutes les actions de politique publique en fonction des ETPT affectés à chaque action.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d'État et autres juridictions administratives
 
@@ -558,7 +542,6 @@ Enfin, les autres crédits hors titre 2, y compris informatiques et immobiliers,
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -587,7 +570,6 @@ Par ailleurs, le dispositif relatif à la question prioritaire de constitutionna
 La Cour nationale du droit d’asile a également été confrontée à une hausse régulière et importante des entrées. Cette hausse s’est élevée à près de 41 % entre 2010 et 2015. Cette progression, déjà très importante, des recours déposés devant la Cour devrait connaître une accélération à compter de fin 2016. En effet, l’Office français de protection des réfugiés et apatrides (OFPRA), qui a obtenu une augmentation sensible de ses effectifs en 2016, devrait pouvoir procéder au déstockage annoncé de ses dossiers en instance, ce qui aura mécaniquement pour conséquence une augmentation du nombre de ses décisions contestables devant la CNDA (taux de recours de 90 % courant 2016).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 Conseil d'État et autres juridictions administratives PROJET ANNUEL DE PERFORMANCES Programme n° 165 23 -->
 
 Afin de renforcer la capacité de jugement des juridictions, il est prévu la création de 60 emplois en 2017. Dans le même temps, et pour soutenir les efforts budgétaires accordés, le Conseil d’État s’est engagé dans la poursuite de la modernisation de sa gestion des ressources humaines et de certaines procédures contentieuses. Les juridictions veilleront à tirer le meilleur profit de l’aide à la décision. Elles poursuivront également l’adaptation de leurs procédures, permettant ainsi d’adapter le mode de traitement des affaires à leur complexité réelle. Par ailleurs, la généralisation des télé-procédures, qui permettent aux avocats et aux administrations de transmettre électroniquement toutes leurs productions (requêtes, mémoires et pièces) au moyen d’une application sécurisée, accessible sur internet est de nature à constituer un facteur de rationalisation du travail des agents de greffe et à faciliter également la conduite de l’instruction par les magistrats.
 
@@ -620,7 +602,6 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'Etat
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -659,7 +640,6 @@ Mode de calcul : Somme des délais de jugement des dossiers de l’année (y com
 Au Conseil d’État le délai moyen constaté de jugement des affaires devrait se maintenir à 9 mois en 2016 et 2017. Compte tenu de la part importante des pourvois en cassation dans l’ensemble des affaires enregistrées (65 %) et de la complexité de certaines d’entre elles, il semble difficile de réduire ce délai.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 25 -->
 
 Dans les cours administratives d’appel et dans les tribunaux administratifs, ce délai devrait continuer de se réduire pour s’établir, en 2017, aux alentours de 10 mois et 15 jours en première instance et de 10 mois et 20 jours en appel.
 
@@ -705,7 +685,6 @@ Cet indicateur mesure l’ancienneté du stock.
 Au Conseil d’État, le stock des affaires enregistrées depuis plus de deux ans a considérablement diminué depuis 2014 (-44 %). Le taux de 3 % devrait être atteint au 31 décembre 2016 et se maintenir à ce niveau en 2017. Ainsi, l’objectif fixé lors de l’élaboration du PAP 2016 de réduire ce taux à 5 % sera largement réalisé.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Pour les cours administratives d’appel, les résultats pour 2016 devraient être meilleurs que les prévisions faites lors de l’élaboration du PAP 2016. Le pourcentage très faible (3,5 %) du nombre de dossiers en instance de plus de deux ans devrait pouvoir encore être réduit en 2017.
 
@@ -749,7 +728,6 @@ Mode de calcul :
 - le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les décisions de la Cour nationale du droit d’asile, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -791,7 +769,6 @@ S’agissant du Conseil d’État, après le phénomène conjoncturel survenu en
 S’agissant des cours administratives d’appel et des tribunaux administratifs, un important effort a été mené depuis plusieurs années. Cependant, l’évolution de la structure du contentieux – augmentation sensible des dossiers relevant de la formation collégiale (dans les tribunaux administratifs, au premier semestre 2016, 43 % des dossiers ont été jugés en formation collégiale contre 36 % en 2009, de même au premier trimestre 2016, 25 % des dossiers font l’objet d’une ordonnance contre 32 % en 2009) – conduit à penser que les marges de progression dans ce domaine sont désormais extrêmement faibles. Dans ce contexte, les cibles fixées pour les années 2016 à 2017 constituent un objectif qu’il sera difficile de dépasser.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Pour l’année 2015, le mouvement de grève conduit par les agents de la CNDA en février, les journées de grève en mai et en octobre tenues par certains avocats plaidant à la Cour avaient augmenté le taux de renvoi et dégradé cet indicateur. Pour les années 2016 et 2017, un taux de renvoi plus habituel se traduira par une augmentation sensible du nombre d’affaires réglées par rapporteur. Cependant, la cible fixée pour 2017 se révèle un objectif trop ambitieux notamment au regard du taux de renvoi qui, sauf lors des événements mentionnés ci-dessus, reste stable mais à un niveau élevé depuis plusieurs années.
 
@@ -827,7 +804,6 @@ S’agissant du Conseil d’État, après le phénomène conjoncturel survenu en
 Dans les tribunaux administratifs et les cours administratives d’appel, nombre d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel ; compte tenu de l’imbrication des fonctions, le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, secrétariat du président).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 La productivité des agents de greffe des tribunaux administratifs et cours administratives est directement corrélée à l’activité des juridictions. Les objectifs fixés jusqu’en 2017 pour ces agents, qu’il sera difficile de dépasser, tiennent compte de l’ensemble des paramètres qui ont permis de déterminer le nombre de dossiers traités par les magistrats administratifs.
 
@@ -861,7 +837,6 @@ Mode de calcul :nombre de textes examinés par les sections administratives du C
 Les bons résultats obtenus les années précédentes, qui se sont traduits par une large réalisation des objectifs fixés, et la difficulté de fixer des objectifs globaux normés dans ce domaine, au regard de la grande hétérogénéité des textes examinés, a conduit à maintenir la prévision en fixant un objectif plancher de 95 % des lois et ordonnances et de 80 % des décrets examinés en moins de deux mois par les sections administratives du Conseil d’État.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -898,7 +873,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -933,7 +907,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -958,7 +931,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -994,7 +966,6 @@ Les progressions de crédits de titre 2 sont affectées prioritairement aux acti
 Les crédits hors titre 2 sont en augmentation (+0,9 M€ de CP par rapport à la LFI 2016), en raison des coûts supplémentaires induits par la location, le fonctionnement et l’aménagement des locaux supplémentaires de la CNDA à compter de 2017 ainsi que par le relogement du tribunal administratif de Nice.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p034-t145 pages=34 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -1046,7 +1017,6 @@ Le schéma d’emplois du programme est de +60 ETP pour l'année 2017. Ces créa
 Les tribunaux administratifs, les cours administratives d’appel et la CNDA n’étant pas des « Services régionaux ou départementaux », leurs effectifs ont été inscrits dans la rubrique « Autres ». Les emplois inscrits en « Administration centrale » correspondent aux membres et agents du Conseil d’État répartis sur les actions 1, 4, 5 et 6.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1082,7 +1052,6 @@ Action 6 : Soutien 580 ETPT seront affectés à cette action, soit 250 agents et
 Action 7 : Cour nationale du droit d’asile 410 ETPT seront affectés directement à cette action, dont 1 membre au titre de la présidence de la Cour nationale du droit d’asile, 15 magistrats administratifs et 394 agents.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p036-t164 pages=36 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1127,7 +1096,6 @@ Les agents de greffe des tribunaux administratifs et cours administratives d’a
 Le montant de la cotisation employeur au Fonds national d'aide au logement est de 0,68 M€. Le montant de la cotisation employeur à la Caisse nationale d'allocations familiales pour les personnes titulaires et non titulaires du programme est de 7,13 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t140 pages=37 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1186,7 +1154,6 @@ Les coûts moyens d'entrée et de sortie sont susceptibles de faire apparaître 
 Les entrées pour les catégories d'emplois B et C se rapportent majoritairement à des personnels dont la carrière est plus avancée que les personnes concernées par les sorties. C'est notamment le cas pour les agents de greffe dont les postes sont soumis aux mouvements du ministère de l'intérieur.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### MESURES GÉNÉRALES
 
@@ -1242,7 +1209,6 @@ Les mesures catégorielles concernent :
 La ligne « Autres » correspond aux dépenses d'action médicale et sociale (télétravail, convention pour l'aide à la mobilité, matériel pour médecin de prévention, produits pharmaceutiques et vaccins, prothèses et matériels pour agents handicapés, honoraires médecins, chèques cadeaux Noël, bourses d'études, frais de fonctionnement de la Fondation d'Aguesseau, projet de labellisation « égalité et diversité »).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 Les crédits de l'action sociale en faveur des membres et agents du Conseil d’État, des agents de la Cour nationale du droit d'asile et des membres du corps des tribunaux administratifs et des cours administratives d'appel, sont estimés, pour 2017 à 1,13 M€.
 
@@ -1283,7 +1249,6 @@ La direction de l’équipement poursuit ses efforts en matière de recherche d�
 Le renouvellement du cinquième du matériel bureautique est reconduit. Aucune évolution du parc bureautique n’est prévue pour l’année 2017.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1318,7 +1283,6 @@ Le renouvellement du cinquième du matériel bureautique est reconduit. Aucune �
 Le montant des engagements non soldés au 31/12/2016 est évalué à 107,5 M€. Il est principalement constitué des AE couvrant, après 2016, la durée ferme des baux en cours des juridictions administratives (82,8 M€), les dépenses relatives à l'immobilier (12,9 M€), les opérations lancées en matière de projets informatiques (7,6 M€) et les divers engagements pluriannuels (4,2 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1359,7 +1323,6 @@ ACTION N° 02 12,3 %
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’action 2 recouvre l’ensemble de l’activité contentieuse des cours administratives d’appel. Les cours administratives d’appel ont été créées par la loi du 31 décembre 1987 portant réforme du contentieux administratif. Elles sont devenues les juges d’appel de droit commun des tribunaux administratifs, à l’exception, notamment, du contentieux des élections municipales et cantonales et des questions préjudicielles des juridictions judiciaires, qui relèvent du Conseil d’État en appel. Il existe actuellement huit cours administratives d’appel (Bordeaux, Douai, Lyon, Marseille, Nancy, Nantes, Paris et Versailles).
 
@@ -1396,7 +1359,6 @@ ACTION N° 04 2,8 %
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 L’action 4 recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs. Le Conseil d’État est conseiller du gouvernement. Il examine les projets de loi et d’ordonnance, avant que ceux-ci ne soient soumis au Conseil des ministres, ainsi que les projets de décrets en Conseil d’État. Il émet un avis sur la régularité juridique des textes, sur leur forme et sur leur opportunité administrative. Sauf exceptions, le gouvernement n’est pas tenu de suivre l’avis du Conseil d’État, mais il ne peut retenir que le texte adopté par le Conseil d’État ou le projet qui lui a été soumis. Le Conseil d’État peut, par ailleurs, être consulté par le gouvernement sur toute question ou difficulté d’ordre juridique ou administratif.
 
@@ -1426,7 +1388,6 @@ La fonction « études » est exercée par la section du rapport et des études 
 Cette action comprend également les tribunaux interrégionaux de la tarification sanitaire et sociale et la Cour nationale de la tarification sanitaire et sociale rattachés à la gestion de la juridiction administrative depuis le 1 er avril 2012.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 06 29,2 %
 
@@ -1479,7 +1440,6 @@ Le montant prévisionnel 2017 de ces dépenses s’élève à 59,48 M€ en AE e
 - les consommations énergétiques (1,98 M€ en AE=CP) ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 - les frais de déplacement (1,88 M€ d'AE et 1,5 M€ de CP) ;
 
@@ -1525,7 +1485,6 @@ La CNDA est une juridiction administrative unique, à caractère national, qui j
 La CNDA concentre la totalité du contentieux provoqué par les décisions de refus opposées par l’OFPRA aux demandeurs d’asile. Le taux de refus (de l’ordre de 77 % en 2016), ainsi que le taux très élevé de recours contre ces décisions de refus (environ 90 % en 2016) placent la juridiction directement dans le sillage des fluctuations d’activité de l’OFPRA et, d’une façon plus générale, du nombre d’étrangers demandeurs d’asile. Le niveau de l’activité juridictionnelle est donc essentiellement la conséquence, d’une part, du nombre de demandeurs d’asile qui se présentent en France (ce nombre est fluctuant, puisqu’il est fonction des événements géopolitiques qui se produisent dans le monde), et d’autre part, du rythme de l’activité de l’OFPRA.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 La Cour a rejoint au 1er janvier 2009 l’espace commun au Conseil d’État, aux cours administratives d’appel et aux tribunaux administratifs, sa gestion étant reprise par le secrétariat général du Conseil d’État. Des changements organisationnels forts ont accompagné cette modification institutionnelle.
 
@@ -1536,7 +1495,6 @@ Les enjeux actuels de la Cour sont doubles :
 - d’autre part, la poursuite du mouvement de modernisation (informatisation, dématérialisation) de son organisation afin notamment de mettre en œuvre la nouvelle procédure à juge unique et de faire face à l’augmentation du contentieux.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique, social et environnemental
 
@@ -1554,7 +1512,6 @@ Les enjeux actuels de la Cour sont doubles :
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1585,7 +1542,6 @@ Pour la première fois, les orientations stratégiques de la nouvelle mandature 
 - conforter la coopération avec les conseils économiques, sociaux et environnementaux régionaux (CESER), les conseils économiques et sociaux et les institutions similaires à l’échelle européenne et internationale ; renforcer la présence du Conseil au sein des associations internationales regroupant ses homologues.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 Conseil économique, social et environnemental PROJET ANNUEL DE PERFORMANCES Programme n° 126 49 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1606,7 +1562,6 @@ Pour la première fois, les orientations stratégiques de la nouvelle mandature 
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1649,7 +1604,6 @@ Précisions méthodologiques
 Source des données : le CESE et le prestataire régie événementielle du CESE.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique, social et environnemental Programme n° 126 51 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1700,7 +1654,6 @@ Mode de calcul : les taux de présence en section sont calculés de manière dif
 Les taux de présence constatés au premier semestre 2016 permettent d’espérer une hausse des taux aussi bien en plénière qu’en section. La hausse du taux de présence en section est d’autant plus significative que le nombre de réunions de section est aussi en croissance.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.2 Fonctionnement
 
@@ -1745,7 +1698,6 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 Le Conseil continue sa politique de développement durable en limitant le bilan carbone des déplacements des conseillers, notamment en favorisant la tenue des réunions par visioconférence, et en réduisant l’ensemble des consommations de fluides. En outre, le parc automobile sera changé en 2017, en diminuant la flotte de véhicules et en abandonnant la motorisation des véhicules diesel au profit des véhicules électriques et hybrides.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1774,7 +1726,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1801,7 +1752,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 55 -->
 
 <!-- tableau id=p055-t237 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1823,7 +1773,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1855,7 +1804,6 @@ Les cotisations mensuelles à la Caisse de retraites des anciens membres dues pa
 Instituée par la loi n° 57-761 du 10 juillet 1957, son maintien a été confirmé par l’article 8 du décret n° 59-601 du 5 mai 1959.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2017 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 57 -->
 
 Pour ce qui concerne son financement, l’article 2 de son règlement précise qu’il est assuré :
 
@@ -1902,7 +1850,6 @@ Le plafond d'autorisation d'emplois (PAE) pour 2017 est maintenu à 150 ETPT. Le
 Les recrutements de 4 agents de catégorie A+ et 6 agents de catégorie A prévus en 2017 ont pour but de renforcer prioritairement la fonction consultative et la promotion des travaux du Conseil, conformément aux orientations stratégiques définies par la nouvelle mandature issue du renouvellement de novembre 2015
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1956,7 +1903,6 @@ Au 1er juillet 2016, l’âge moyen des personnels du Conseil économique, socia
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2017 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 59 -->
 
 <!-- tableau id=p059-t140 pages=59 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2012,7 +1958,6 @@ Les coûts d’entrée se rapportant aux catégories A+ et A correspondent aux c
 Le PLF 2017 intègre la dépense liée à la garantie individuelle du pouvoir d’achat (4 020 €), ainsi que 30 527 € au titre de la revalorisation du point d’indice de 1,2 % (0,6 % au 1er juillet 2016 et 0,6 % au 1er février 2017).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2059,7 +2004,6 @@ La ligne « Autres » (3 775 €) correspond aux dépenses sociales spécifiques
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2017 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 61 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -2087,7 +2031,6 @@ La ligne « Autres » (3 775 €) correspond aux dépenses sociales spécifiques
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2118,7 +2061,6 @@ La ligne « Autres » (3 775 €) correspond aux dépenses sociales spécifiques
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2159,7 +2101,6 @@ ACTION N° 02 28,2 %
 Cette action identifie les moyens nécessaires au bon fonctionnement de l’institution dans tous ces aspects, qu’il s’agisse de ressources humaines où un important effort de polyvalence et de formation est réalisé, de gestion logistique où l’accent est mis sur le respect des normes environnementales, ou encore de l’entretien et de la modernisation d’un bâtiment partiellement classé. Les attributions de produits proviennent de la valorisation du Palais d’Iéna par l’accueil d’événements se déroulant au Palais.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p064-t156 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2205,7 +2146,6 @@ ACTION N° 03 3,1 %
 La volonté d’ouverture se poursuit grâce à une stratégie de communication volontariste dont la finalité reste de faire connaître l’institution au plus grand nombre et de valoriser ses travaux, en utilisant notamment les réseaux sociaux et professionnels, et les sites de partage de contenus vidéos et écrits, comme vecteurs privilégiés. Les relations avec la presse continuent d’assurer au CESE une bonne visibilité à l’occasion de la publication de chaque avis et étude. En parallèle, le CESE a accueilli un public diversifié et nombreux, à l’occasion des tables rondes, colloques et manifestations organisés ou accueillis. Sur le plan de la communication éditoriale, il est envisagé de changer la formule du journal papier le Fil d’Iéna à compter de fin 2016, en adaptant le support à une consultation numérique plus ergonomique et de modifier le public cible.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 65 -->
 
 ### L’action internationale
 
@@ -2233,7 +2173,6 @@ Créés par la loi sur les mêmes principes que le CESE, les Conseils économiqu
 Les crédits de fonctionnement sont estimés à 460 000€. Ils sont destinés aux dépenses de communication (390 000€) et aux actions internationales (70 000€).
 
 <!-- p. 67 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Cour des comptes et autres juridictions financières
 
@@ -2251,7 +2190,6 @@ Les crédits de fonctionnement sont estimés à 460 000€. Ils sont destinés a
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2272,7 +2210,6 @@ Le programme 164 « Cour des comptes et autres juridictions financières » regr
 - d’autre part, la loi n° 2016-41 de modernisation de notre système de santé a confié aux juridictions financières une nouvelle compétence de contrôle facultative relative à la gestion des établissements sociaux et médico-sociaux (ESMS) et des établissements de santé privés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières PROJET ANNUEL DE PERFORMANCES Programme n° 164 69 -->
 
 Dans ce contexte, le budget 2017 du programme 164 est principalement marqué par les dépenses d’investissements liées à :
 
@@ -2317,7 +2254,6 @@ Dans ce contexte, le budget 2017 du programme 164 est principalement marqué par
 ### INDICATEUR 6.1 Efficience de la gestion des ressources humaines
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2357,7 +2293,6 @@ Mode de calcul : Le taux est constitué par le rapport entre :
 La cible de l'indicateur, comprise entre 15 et 25 %, reflète la stratégie de contrôle qui vise à concentrer l'activité sur les masses financières les plus significatives ou les plus risquées, tout en tenant compte de la fréquence de contrôle de ces masses (tous les 4 à 5 ans) et de l'exercice équilibré de cette mission avec les autres activités des juridictions financières.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 71 -->
 
 ### INDICATEUR 1.2 Effets sur les comptes des travaux de certification
 
@@ -2398,7 +2333,6 @@ De manière générale, la méthodologie de cet indicateur devra être revue dan
 La prévision 2017 tient compte de la prévision actualisée pour 2016 et du poids des comptes du régime général de la sécurité sociale, pour lesquels les corrections demandées ne sont prises en compte que dans une faible mesure, alors que dans le même temps les anomalies constatées sur les comptes de l’État diminuent sensiblement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 2
 
@@ -2433,7 +2367,6 @@ Mode de calcul : Le taux est constitué par le rapport entre : - au numérateur,
 La cible fixée correspond à un juste milieu entre des recommandations qui seraient systématiquement mises en œuvre parce que trop peu ambitieuses et par conséquent non crédibles (ce que refléterait un taux supérieur à 80 %), et des recommandations non pertinentes ou trop ambitieuses, et donc difficiles à mettre en œuvre (ce que traduirait un taux inférieur à 50 %). Les années 2012 et 2013 ont été marquées par un nombre particulièrement élevé de publications, ce qui a eu une forte incidence sur le nombre de recommandations formulées et suivies par la Cour en 2014. En 2015, l’indicateur est resté stable autour de 70 % de recommandations partiellement ou totalement mises en œuvre. Les juridictions financières maintiennent donc l’objectif de 75 % de recommandations totalement ou partiellement suivies. Le nouvel article L.243-7 du code des juridictions financières issu de la loi n° 2015-991 du 7 août 2015 (loi NOTRe) instaure le suivi des recommandations formulées par les chambres régionales des comptes auprès des ordonnateurs visés par la loi. Il impose en effet aux ordonnateurs des collectivités territoriales et des établissements publics de coopération intercommunale à fiscalité propre, dont la gestion a été examinée par les chambres régionales des comptes, de présenter devant leur assemblée délibérante un rapport sur les actions qu’ils ont entreprises à la suite des observations de la chambre régionale des comptes, dans un délai d’un an à compter de la présentation du rapport d’observations définitives devant cette même assemblée. Cette nouvelle obligation conduira vraisemblablement à faire évoluer cet indicateur au prochain triennal.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 73 -->
 
 ### INDICATEUR 2.2 Délais des travaux d'examen de la gestion
 
@@ -2473,7 +2406,6 @@ Les travaux concernés sont les rapports obligatoires ainsi que les rapports ré
 - par le suivi, au niveau du Parlement, des travaux de la Cour et des chambres régionales et territoriales des comptes, mesuré par le nombre d’auditions auxquelles ils donnent lieu au Sénat et à l’Assemblée nationale (indicateur 3.2).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 3.1 Réalisation des travaux demandés par les pouvoirs publics dans les délais
 
@@ -2518,7 +2450,6 @@ Mode de calcul : Nombre d'auditions de membres de la Cour ou des chambres régio
 La cible fixée pour cet indicateur correspond à un nombre d’auditions devant les commissions parlementaires permanentes permettant une bonne appréciation des travaux de la Cour pour les parlementaires, sans pour autant porter atteinte aux travaux de contrôle. Il s’agit d’une cible équilibrée. La prévision actualisée 2016 tient compte du nombre d’auditions réalisées à mi-2016 devant le Parlement (35). La prévision 2017 tient quant à elle compte des périodes de réserve liées aux scrutins électoraux nationaux.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 75 -->
 
 ### OBJECTIF N° 4
 
@@ -2558,7 +2489,6 @@ La prévision actualisée des chambres régionales des comptes pour 2016 tient c
 Pour la Cour, le nombre de retombées pour 2016 devrait être inférieur aux résultats 2015 en raison du recalibrage du périmètre intervenu courant 2015 (exclusion des blogs). Cette prévision actualisée demeure toutefois sensiblement supérieure à la prévision initiale. Cette redéfinition du périmètre des retombées presse permet par ailleurs de maîtriser le budget des droits de copie et de reproduction.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Le nombre de retombées presse pour l’année 2017 devrait être affecté, aussi bien pour la Cour que pour les chambres régionales des comptes, par la période de réserve liée aux scrutins électoraux nationaux et par l'absence de publications pendant cette période. La prévision a été ajustée en conséquence.
 
@@ -2601,7 +2531,6 @@ Cet objectif concerne la mise en jeu de la responsabilité des comptables public
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 77 -->
 
 Précisions méthodologiques
 
@@ -2648,7 +2577,6 @@ Le taux est constitué par le rapport entre :
 -au dénominateur, les effectifs « gérés » (en ETPT).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2661,7 +2589,6 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 - la fin du projet de mise en place de la GA-paye intégrée à la Cour des comptes, issu de l’ancien projet « opérateur national de paye », avec le déploiement effectif d’une nouvelle organisation au sein de la DRH.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 79 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2698,7 +2625,6 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2733,7 +2659,6 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 81 -->
 
 <!-- tableau id=p081-t237 pages=81 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2758,7 +2683,6 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2805,7 +2729,6 @@ Le plafond d’autorisation d’emplois (PAE) 2017 est stable à 1 840 ETPT. Des
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 83 -->
 
 En 2017, le plafond d’emplois du programme 164 demeure stable à 1 840 ETPT. Il n’est pas envisagé de recrutements nets sur cet exercice : le solde prévisionnel des entrées et des sorties est par conséquent égal à 0 ETP (soit 166 entrées et 166 sorties). A titre exceptionnel, ce solde pourra toutefois être majoré des recrutements autorisés en cours d’année 2016 (schéma d’emplois à +53 ETP) et qui n'auraient pas été réalisés au 31 décembre 2016, dans la limite des plafonds autorisés. Dans le cadre de la politique de revalorisation des emplois et des compétences engagée en 2013, l'évolution prévisionnelle des emplois pour 2017 permet, d'une part, de consolider les recrutements dans les fonctions de contrôle (exercées principalement par des agents des catégories A+ et A) et, d'autre part, de rationaliser la fonction support (majoritairement composée d'agents des catégories B et C), en particulier dans les chambres régionales et territoriales des comptes (CRTC). Cette trajectoire de renforcement du cœur de métier aboutit à un léger réajustement de la structure d’emplois pour 2017, avec une augmentation de la catégorie A (+10 ETPT) et une baisse des catégories B et C (respectivement -6 ETPT et -4 ETPT). En 2017, la structure, par catégorie de personnels, du plafond d’emplois du programme est la suivante :
 
@@ -2854,7 +2777,6 @@ Il est prévu 54 départs à la retraite, qui se décomposent comme suit :
 - 7 de niveau C.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Départs temporaires
 
@@ -2897,7 +2819,6 @@ La prévision intègre également le retour de 37 magistrats (réintégration ap
 Les agents de la Cour des comptes figurent sur la ligne « Administration centrale » et ceux des chambres régionales et territoriales des comptes sur la ligne « Services régionaux ».
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 85 -->
 
 <!-- tableau id=p085-t136 pages=85 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -2930,7 +2851,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 87 -->
 
 <!-- tableau id=p087-t138 pages=87 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2990,7 +2910,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale pens
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 La rubrique « Débasage de dépenses au profil atypique » correspond, au titre de l’exercice 2016, aux dépenses d’indemnisation des jours de congés non pris au titre des comptes épargne-temps (CET), aux dépenses liées à la garantie individuelle du pouvoir d'achat (GIPA), aux mesures d’accompagnement des restructurations au titre des réformes de 2012-2013 (décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des CRC) et de 2015 (loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral) ainsi qu’au remboursement, au profit du programme 164, des rémunérations des agents mis à disposition à l’extérieur des juridictions financières. La rubrique« Rebasage de dépenses au profil atypique – hors GIPA » réintègre, au titre de l’exercice 2017, les dépenses prévisionnelles d’indemnisation des jours de congé non pris déposés sur les comptes épargne-temps (CET) pour 0,27 M€ et les mesures prévisionnelles d’accompagnement des restructurations (0,35 M€) au titre des réformes précitées. La ligne « Autres » correspond notamment à la prévision de remboursement des rémunérations des agents mis à disposition (-0,09 M€).
 
@@ -3028,7 +2947,6 @@ Le PLF 2017 intègre 0,07 M€ au titre de la garantie individuelle du pouvoir d
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -3077,7 +2995,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 - la médecine de prévention, à la fois dans le cadre d’une convention conclue avec les ministères économique et financier et d’un marché avec un prestataire privé.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -3111,7 +3028,6 @@ Le coût de l'entretien courant (ligne 5) correspond à la prévision de dépens
 Pour les dépenses relatives aux « services déconcentrés », les actions porteront sur l’entretien, le réaménagement et l’amélioration des performances thermiques des bâtiments, notamment de la CRC de Bretagne. Par ailleurs, l’année 2017 sera caractérisée par l’achèvement des travaux pour les chambres régionales des comptes impactées par la loi du 16 janvier 2015. Sur l’entretien lourd : Le coût de l’entretien lourd (ligne 7) correspond à la prévision de dépenses (en AE/CP) sur le titre 5 relevant des programmes 164 et 723. À cette occasion, des dépenses seront programmées, au titre de l’exercice 2017, pour financer la poursuite de l’opération de mise en conformité des ascenseurs sur l’ensemble du parc des juridictions financières, ainsi que de travaux structurants à la Cour.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 91 -->
 
 <!-- tableau id=p091-t150 pages=91 -->
 - **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
@@ -3133,7 +3049,6 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 - l'acquisition et la maintenance en sécurité logique et physique du domaine bureautique. Le coût bureautique par poste a été ajusté par rapport à la prévision 2016 afin de tenir compte de la réalisation 2015. Concernant le nombre de postes de travail, il se maintiendra pour l’exercice 2017 dans le respect du cycle de renouvellement des matériels fixé à 5 ans. S’agissant du poste Impression, le budget prévisionnel sera plus élevé que la prévision 2016 (+20 k€). Les autres dépenses bureautiques resteront stables.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3169,7 +3084,6 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 Au 31/12/2015, le montant des engagements non couverts par des paiements, soit 9,88 M€, correspond pour l’essentiel à des contrats de location d’immeubles et à leurs charges connexes (4,96 M€), à des prestations de services aux bâtiments pour 2,8 M€, (travaux, entretien, nettoyage et gardiennage), à des dépenses d’informatique et de téléphonie pour 0,64 M€, à des prestations de certification des comptes (0,18 M€) et à des dépenses de formation et d’action sociale (0,48 M€). Le reliquat (soit 0,82 M€) recouvre diverses dépenses de faibles montants (communication, transports et déplacements, documentation, réception, etc.). Au 31 décembre 2016, le montant des engagements non couverts par des paiements est estimé à 17,58 M€ dont 7,96 M€ à payer sur l’exercice 2017 (5,12 M€ hors loyers et 2,84 M€ de loyers) et 9,62 M€ correspondant essentiellement à des loyers à payer sur les exercices suivants. En ce qui concerne les crédits hors loyers à hauteur de 5,12 M€, ils regroupent plusieurs restes à payer : le schéma immobilier de la Cour (1,17 M€), les services aux bâtiments (gardiennage, nettoyage, entretien) pour la Cour et les CRTC (2,08M€), l’informatique et la télécommunication (0,46 M€), les prestations logistiques (0,60 M€) les marchés d’assistance pour la certification des comptes de l’État et du régime général de la sécurité sociale (0,16 M€) et diverses dépenses de communication, de transports et déplacements, de formation et d’action sociale (0,65 M€).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3203,7 +3117,6 @@ Le montant des crédits de fonctionnement inscrits sur l’action n°21 (1,4 M�
 Les autres crédits de fonctionnement ainsi que les crédits d’investissement du programme sont intégralement affectés à l’action n°27.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 22 7,2 %
 
@@ -3232,7 +3145,6 @@ ACTION N° 23 27,5 %
 Cette action recouvre l’ensemble des contrôles effectués sur la régularité et la qualité de la gestion des collectivités et organismes publics par la Cour des comptes et les chambres régionales et territoriales des comptes. Il s’agit de la première activité des juridictions financières par le volume des moyens qu’elles y consacrent. En ce qui concerne la Cour, l’appréciation de la régularité et de la qualité de la gestion s’applique à l’État, aux établissements publics nationaux, aux organismes de sécurité sociale, aux entreprises publiques et aux organismes privés recevant des subventions publiques. Les chambres régionales et territoriales des comptes exercent les mêmes contrôles sur les collectivités territoriales et les organismes qui en dépendent. Par ailleurs, la Cour peut exercer des contrôles à l’égard de certains organismes privés. Elle est ainsi chargée de contrôler la conformité aux objectifs affichés de l’emploi des dons collectés par appel à la générosité publique ou ouvrant droit à un avantage fiscal.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 ACTION N° 24 15,9 %
 
@@ -3272,7 +3184,6 @@ ACTION N° 26 2,1 %
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Lors des contrôles des comptes des comptables publics, la Cour et les chambres régionales et territoriales des comptes peuvent mettre en jeu la responsabilité personnelle et pécuniaire des comptables publics. Cette procédure juridictionnelle peut également s’appliquer aux gestionnaires de fait, c'est-à-dire à des responsables publics qui, sans avoir le statut de comptable public, en ont de facto exercé les fonctions. Par ailleurs, à l’égard de l’ensemble des gestionnaires, et notamment des ordonnateurs, en cas d’irrégularité ou de faute de gestion, la Cour et les chambres régionales et territoriales des comptes peuvent également saisir toutes les autorités chargées d’exercer des poursuites, parmi lesquelles la Cour de discipline budgétaire et financière ou le juge judiciaire. La Cour de discipline budgétaire et financière sanctionne directement les irrégularités ou les fautes de gestion commises par tous les gestionnaires.
 
@@ -3305,7 +3216,6 @@ Le Premier président est chargé de l’administration de la Cour, des chambres
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 Par rapport à la LFI 2016, la diminution des crédits de l’action 27 en 2017 (soit -2,3 M€ en CP hors titre 2) est permise par la sortie du dispositif des loyers budgétaires de plusieurs chambres régionales des comptes et par l'approfondissement, dans le cadre interministériel, de la politique d’optimisation des achats dans laquelle les juridictions financières sont engagées depuis plusieurs années.
 
@@ -3340,7 +3250,6 @@ Les crédits 2017 sont ainsi regroupés sur les principaux postes suivants :
 Pour ce qui concerne les dépenses de fonctionnement courant (6,07 M€ en CP), les transports et les déplacements, effectués essentiellement par les magistrats et les vérificateurs dans le cadre de leurs contrôles sur pièces et sur place, représentent près de 40 % du poste des dépenses de fonctionnement courant (soit 2,28 M€). Le fonctionnement courant intègre également les dépenses liées à la documentation (papier et multimédias) en appui aux missions de contrôle, à la communication, à la gestion des archives, à la maintenance de matériels techniques, aux frais postaux, aux travaux d’impression ainsi qu’à diverses dépenses courantes (fournitures, mobilier, petit équipement, etc.).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le poste « Ressources humaines » (2,44 M€ en CP) regroupe notamment :
 
@@ -3373,7 +3282,6 @@ S’agissant des travaux immobiliers (0,49 M€ en CP), il s’agit d’une part
 0,05 M€ sont inscrits sur le titre 6 afin de financer les cotisations d’adhésion des juridictions financières aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 99 -->
-<!-- entete-page: PROGRAMME 340 -->
 
 # Haut Conseil des finances publiques
 
@@ -3391,7 +3299,6 @@ S’agissant des travaux immobiliers (0,49 M€ en CP), il s’agit d’une part
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Haut Conseil des finances publiques Programme n° 340 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3412,7 +3319,6 @@ Créé par une disposition de la loi organique n° 2012-1403 du 17 décembre 201
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3441,7 +3347,6 @@ Source des données : Haut Conseil des finances publiques. Mode de calcul : prop
 Soucieux de contribuer à la qualité de l’élaboration des projets de textes financiers dans le respect des contraintes du Gouvernement, le Haut Conseil s’organise pour rendre systématiquement ses avis dans les délais prévus par la loi organique du 17 décembre 2012.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3466,7 +3371,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 103 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3489,7 +3393,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p104-t237 pages=104 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3506,7 +3409,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 105 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3539,7 +3441,6 @@ Par rapport à la LFI 2016 (soit 0,52 M€), le montant total des crédits inscr
 Le plafond d’emplois du programme 340 demeure fixé pour l’exercice 2017 à 3 ETPT. Il n’est pas prévu de flux d’entrées / sorties sur l’année : le solde des entrées / sorties est par conséquent égal à 0 ETP. Les 3 ETPT du programme comprennent deux magistrats de la Cour des comptes et un rapporteur extérieur (catégorie A+) : le rapporteur général chargé de diriger le secrétariat permanent du Haut Conseil des finances publiques et deux rapporteurs généraux adjoints chargés de préparer les projets d’avis du Haut Conseil et d’assurer le bon fonctionnement de l’institution.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### HYPOTHÈSES DE SORTIES
 
@@ -3597,7 +3498,6 @@ L’action unique « Haut Conseil des finances publiques » du programme 340 com
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 107 -->
 
 La masse salariale prévisionnelle, toutes charges incluses, s’établit à 0,40 M€. Le coût moyen annuel prévisionnel 20171, hors CAS pensions, s’établit à 100 000 € pour un ETPT.
 
@@ -3642,7 +3542,6 @@ Le GVT positif des personnels du Haut Conseil des finances publiques est estimé
 [^1]: 1 Le coût moyen ici évoqué résulte du rapport entre les crédits demandés pour 2017 (hors CAS pensions) et le plafond d'emplois.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p108-t150 pages=108 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -3665,7 +3564,6 @@ Le GVT positif des personnels du Haut Conseil des finances publiques est estimé
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 « Cour des comptes et autres juridictions financières » : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 109 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3699,7 +3597,6 @@ Totaux 100 000 0 0 0
 Il n'est pas prévu d'engagements non couverts par des paiements au 31 décembre 2016.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -132,7 +129,6 @@ Durant l'exercice 2017, ce compte était composé de deux sections :
 Une troisième section « Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle » a été créée par la loi de finances initiale pour 2018.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -166,7 +162,6 @@ Les recettes de la ligne 6 « Prêts pour le développement économique et socia
 Les recettes de la ligne 7 « Prêts à la filière automobile » perçues en 2017 correspondent à un remboursement anticipé d'un prêt accordé en 2010.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -184,7 +179,6 @@ Les recettes de la ligne 7 « Prêts à la filière automobile » perçues en 20
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -211,7 +205,6 @@ Les recettes de la ligne 7 « Prêts à la filière automobile » perçues en 20
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -230,7 +223,6 @@ Les recettes de la ligne 7 « Prêts à la filière automobile » perçues en 20
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -249,7 +241,6 @@ Les recettes de la ligne 7 « Prêts à la filière automobile » perçues en 20
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -264,7 +255,6 @@ Les recettes de la ligne 7 « Prêts à la filière automobile » perçues en 20
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -275,7 +265,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 Il est composé d’un dispositif « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (action n° 04) qui vise à faciliter et accélérer la prise de fonction des agents servant à l’étranger par l’attribution d’une aide financière.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -310,7 +299,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’étr
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -337,7 +325,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’étr
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -355,7 +342,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’étr
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -386,7 +372,6 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’étr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 21 -->
 
 <!-- tableau id=p021-t161 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -422,7 +407,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -464,7 +448,6 @@ Alors que les crédits ouverts pour 2017 s’élevaient à 450 000 €, la conso
 L’écart entre la budgétisation et l’exécution s’explique par le caractère difficilement prévisible de ces dépenses, le montant de ces dernières dépendant de la volumétrie des dossiers présentés par les administrations gestionnaires des agents en poste à l’étranger.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -480,7 +463,6 @@ L’écart entre la budgétisation et l’exécution s’explique par le caract�
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -499,7 +481,6 @@ Ces prêts constituent des interventions ponctuelles de l’État au plan de fin
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -540,7 +521,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiement au cours des années n-3 à n, rapporté au nombre total de prêts consentis en année n-3.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -553,7 +533,6 @@ Pour l'indicateur 1.2.
 En 2015, l’indicateur s’établit à 50 %, ce qui s’explique par le fait (i) que seulement deux prêts du FDES ont été réalisés en 2012 et (ii) que l’un des prêts, remboursé pour partie, devrait voir son solde étalé (ce qui constitue un incident de paiement). Pour 2016, l’un des trois prêts consentis en 2013 a fait l’objet d’une restructuration technique, ce qui justifie une prévision 2016 à 67 % plutôt que 100 %. Les deux autres prêts ont été remboursés dans les délais. S’agissant de 2017, l’indicateur s’élève à 16 %, ce qui s’explique par des événements de crédit (procédures collectives ou restructurations de dette) sur 5 des 6 prêts consentis en 2014. En particulier, 4 sociétés sur 6 ont fait l’objet de reprise dans le cadre de procédures de redressement judiciaire, ce qui a conduit à un remboursement partiel de la créance du FDES. Le prêt le plus important en montant (47,5 M€ sur un total de 114,5 M€) a toutefois été entièrement remboursé en 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -588,7 +567,6 @@ En 2015, l’indicateur s’établit à 50 %, ce qui s’explique par le fait (i
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -615,7 +593,6 @@ En 2015, l’indicateur s’établit à 50 %, ce qui s’explique par le fait (i
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -633,7 +610,6 @@ En 2015, l’indicateur s’établit à 50 %, ce qui s’explique par le fait (i
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -664,7 +640,6 @@ En 2015, l’indicateur s’établit à 50 %, ce qui s’explique par le fait (i
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 31 -->
 
 <!-- tableau id=p031-t161 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -700,14 +675,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960. Ils peuvent se composer de plusieurs tranches dont le paiement peut être prévu sur plusieurs années. Ce paiement peut être conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées. Le prêt FDES engagé en 2017 a été intégralement décaissé dans l’année 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -737,7 +710,6 @@ Ainsi, afin de gérer au mieux la sortie de la crise économique, l’État a so
 En LFI 2017, le montant des autorisations d’engagement (AE) et des crédits de paiement (CP) ouverts était de 100 M€. Un seul prêt FDES a été accordé en 2017, pour une société d’ingénierie, d’un montant de 132 000 €, la totalité de ce montant ayant été décaissée au cours de l’année. L’écart à la prévision de la LFI s’explique par la nature difficilement prévisible des dépenses du programme. En effet, les prêts octroyés sont peu nombreux chaque année, et de montants très variables (le montant unitaire des prêts octroyés en 2016 était ainsi compris entre 100 000 € et 70 M€).
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 863 -->
 
 # Prêts à la filière automobile
 
@@ -752,7 +724,6 @@ En LFI 2017, le montant des autorisations d’engagement (AE) et des crédits de
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -763,7 +734,6 @@ Le programme « Prêts à la filière automobile » permettait de financer les p
 Ce dispositif est devenu inactif et le programme a été supprimé en loi de finances initiale pour 2018. Certaines lignes de recettes correspondant à ces prêts restent néanmoins ouvertes afin de comptabiliser les remboursements.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -798,7 +768,6 @@ Ce dispositif est devenu inactif et le programme a été supprimé en loi de fin
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -823,7 +792,6 @@ Ce dispositif est devenu inactif et le programme a été supprimé en loi de fin
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -858,7 +826,6 @@ Ce dispositif est devenu inactif et le programme a été supprimé en loi de fin
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -893,7 +860,6 @@ Les prêts du fonds de soutien à la filière automobile (action n°03) visaient
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Prêts à la filière automobile Programme n° 863 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -928,7 +894,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 

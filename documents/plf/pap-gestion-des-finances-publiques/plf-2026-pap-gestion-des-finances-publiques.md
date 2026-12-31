@@ -134,7 +134,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion des finances publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -159,7 +158,6 @@ Les trois programmes de la mission « Gestion des finances publiques » poursuiv
 1/ Renforcer la lutte contre les fraudes et les trafics en améliorant l’échange et l’exploitation des données. La lutte contre la fraude fiscale contribue à la maîtrise des finances publiques. En la matière, la DGFIP est, par nature, en première ligne. La lutte contre la fraude à la TVA (première recette de l’État) et le blanchiment, qui sont souvent le fait de réseaux criminels, ainsi que la réévaluation des patrimoines sous-estimés s’appuieront sur la poursuite du renforcement, d’un côté, des échanges d’informations avec ses partenaires, de l’exploitation des échanges de renseignements et des coopérations internationales, et de l’autre, du ciblage des contrôles des particuliers et des professionnels en recourant au datamining et à l’intelligence artificielle.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 C’est dans une démarche analogue que TRACFIN et la douane s’inscriront. Tracfin, service de renseignement du ministère au cœur de la lutte contre les fraudes financières, le blanchiment d’argent, le financement du terrorisme et du narcotrafic et de la lutte contre la criminalité organisée, poursuivra en effet la modernisation de son système d’information et de ses moyens d’analyse de données volumineuses. Cela se fera par la mise en œuvre de la science des données, dans laquelle la DGDDI s’est également engagée, notamment pour cibler et détecter la fraude douanière. Cette évolution, pour la Douane, est indispensable face à l’explosion des flux de marchandises induite par le commerce en ligne, où le nombre d’articles importés est passé de 170 à 775 millions entre 2022 et 2024. La DGDDI pourra, en outre, compter sur des équipements dédiés aux missions de contrôle pour répondre à la sophistication des trafics et s’appuyer sur les dispositifs prévus par la loi visant à sortir la France du piège du narcotrafic afin de lutter plus efficacement contre la criminalité organisée qui œuvre dans ce domaine.
 
@@ -174,7 +172,6 @@ L’autorité nationale des jeux (ANJ), pour sa part, accentuera ses activités 
 La DGFIP consolidera ses missions régaliennes. Sans préjudice de la priorité donnée à la lutte contre la fraude, elle améliorera le recouvrement des amendes et des recettes publiques et développera son rôle de conseil auprès de l’État, des collectivités et des établissements publics afin d’assurer une gestion rigoureuse des finances publiques. Parallèlement, la DGFiP consolidera les métiers de l’accueil, essentiels en matière de qualité de service rendu aux usagers, par des actions de formation, pour assurer le maintien d’une offre « multi-canal » reposant tant sur la DGFiP que sur ses partenaires. L’amélioration continue du parcours usagers sur le site impots.gouv.fr comme la facilitation de la prise de rendez-vous seront également au cœur des transformations. En 2026, débutera le déploiement de la première étape de la facturation électronique avec l’AIFE, projet stratégique pour moderniser le recouvrement de la TVA et améliorer la transparence des transactions au bénéfice des entreprises comme des consommateurs. La Douane engagera une série d’actions de modernisation pour faciliter le travail de ses agents et offrir un service plus simple, plus rapide et plus sûr aux usagers. Dès 2026, plusieurs programmes viendront améliorer les outils numériques et les procédures. Le suivi des échanges commerciaux sera rendu plus fiable grâce à l’amélioration de la chaîne statistique, tandis que la Douane poursuivra la modernisation de certaines applications utilisées par les entreprises et les particuliers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 4/ Améliorer les conditions et les méthodes de travail et fidéliser les agents
 
@@ -193,7 +190,6 @@ L’effort de valorisation et d’optimisation des bâtiments sera poursuivi par
 En 2025, la direction générale des finances publiques (DGFIP) a diffusé son cadre d’objectifs et de moyens (COM) 2023-2027 avec son rapport d’activité 2024 et poursuivi la convergence entre son dispositif de performance interne et le PAP du programme 156. Pour 2026, la maquette de performance de la mission « Gestion des finances publiques » est inchangée afin de garantir une stabilité dans le temps de la mesure de la performance de la DGFiP et de la DGDDI. Pour la douane, aucune évolution n’a été apportée aux indicateurs et sous-indicateurs. Toutefois, en raison d’une nouvelle feuille de route pluriannuelle en cours de finalisation, ils seront révisés pour le PAP 2027.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### OBJECTIF 1 : Renforcer la qualité de service aux usagers et l'efficience des réseaux du recouvrement fiscal
 
@@ -236,7 +232,6 @@ Enfin, le ratio ainsi calculé est multiplié par 100 pour obtenir un coût de c
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -286,7 +281,6 @@ Remarques :
 - à l’instar des modalités de calcul du sous-indicateur « taux d’usagers particuliers respectant leurs obligations déclaratives », les deux composantes du sous-indicateur « taux d’usagers professionnels respectant leurs obligations déclaratives » permettent désormais d’opérer un suivi des obligations des contribuables, avant et après la phase de relance amiable mise en œuvre par les services.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### Indicateur 2.2 : Taux de recouvrement spontané (civisme) (P156)
 
@@ -337,7 +331,6 @@ Il rapporte le montant des recettes effectivement recouvrées (encaissements) au
 Calculé par l’application Delphes (outil de valorisation des données comptables et financières tenues par les comptables via l’application Hélios), il concerne l’exhaustivité des comptabilités gérées. Il est déterminé à partir de comptes budgétaires de la classe 7 pour filtrer les produits nécessitant une véritable action de recouvrement du comptable.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -399,10 +392,8 @@ Calculé par l’application Delphes (outil de valorisation des données comptab
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -480,10 +471,8 @@ Calculé par l’application Delphes (outil de valorisation des données comptab
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -526,7 +515,6 @@ Calculé par l’application Delphes (outil de valorisation des données comptab
 # PROGRAMME 156 : Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -549,7 +537,6 @@ L’amélioration des délais de paiement de l’ensemble des personnes publique
 En accompagnant la généralisation du compte financier unique, en déployant la synthèse de la qualité des comptes, en mettant en place de façon pérenne le dispositif d’accompagnement des collectivités locales volontaires pour faire certifier leurs comptes et en accompagnant les collectivités sur le premier exercice de cotation de l’annexe environnementale, la DGFiP participera activement à l’amélioration de la qualité des comptes locaux.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 La DGFiP poursuivra la démarche de modernisation de la chaîne financière en soutenant le déploiement de nouveaux centres de gestion financière. De plus, elle continuera les travaux visant à l’optimisation de la chaîne financière dans le secteur de la santé avec pour objectifs l’amélioration des conditions de gestion et du recouvrement, le renforcement des analyses de la situation financière pour les établissements médicaux et médico-sociaux et la réponse aux demandes d’appui des décideurs locaux (ARS, établissements de santé).
 
@@ -566,7 +553,6 @@ Comme l’illustre le schéma directeur du numérique de la DGFiP publié en 202
 De plus, la DGFiP consolidera les métiers de l’accueil, y compris par des actions de formation, pour assurer le maintien d’une offre « multi-canal » reposant tant sur la DGFiP que sur ses partenaires. L’amélioration de la qualité du service rendu aux usagers passera également par les chantiers numériques de la relation usagers incluant l’intelligence artificielle, des développements dans l’application mobile, l’amélioration continue du parcours usagers sur le site impots.gouv.fr comme la facilitation de la prise de rendez-vous.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 De plus, la DGFiP veillera à la bonne mise en œuvre de la stratégie de l’État en matière de transition écologique dans les politiques publiques qu’elle porte. Au titre de l’écoresponsabilité, elle actualisera le bilan d’émission de gaz à effets de serre, réalisé au niveau départemental, et le plan de transition national.
 
@@ -605,7 +591,6 @@ Enfin, dans le contexte d’évolution de ses missions, la DGFiP poursuivra l’
 ##### INDICATEUR 4.2 : Promouvoir l'égalité femmes-hommes
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -626,7 +611,6 @@ La lutte contre la fraude fiscale vise à appréhender l’ensemble des manqueme
 Le traitement des dépenses publiques s’appuie sur l’optimisation des circuits de la dépense. La DGFiP poursuit la réorganisation des structures en charge de cette mission. Concernant le secteur public local, les services facturiers (SFACT) sont la forme la plus intégrée du travail en commun des ordonnateurs et des comptables. Du côté de l’État, la réorganisation s’appuie sur la généralisation progressive des rapprochements entre les services facturiers de la sphère de l’État et les centres de services partagés, via la création des centres de gestion financière. Ces derniers s’inscrivent dans une démarche plus large que le seul cycle de la dépense (intégration des recettes non fiscales). L’indicateur « Déployer un cadre rénové de la gestion publique » (1.2) permet de mesurer le déploiement de ces nouveaux services à travers les sous-indicateurs « Nombre de centres de gestion financière mis en place » (1.2.1) et « Nombre de services facturiers (SFACT) dans le secteur local et hospitalier » (1.2.2).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 L’amélioration de l’accessibilité de la norme fiscale traduit les efforts réalisés par l’administration pour assurer, dans les meilleurs délais, la mise en œuvre des dispositions fiscales adoptées par le Parlement. Sa mesure est réalisée par l’indicateur « Délais de production des textes réglementaires et de la doctrine fiscale opposable à l’administration » (1.3), à travers le sous-indicateur « Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l’entrée en vigueur du texte appliqué » (1.3.2) ainsi qu’à travers le sous-indicateur « Pourcentage des textes réglementaires publiés dans le délai de 6 mois après l’entrée en vigueur du texte auquel ils se rattachent » (1.3.1)
 
@@ -679,7 +663,6 @@ Calculé en taux net, il mesure l’efficacité de l’action en recouvrement fo
 En donnant une vision plus large de l’état du recouvrement des créances suite à contrôle fiscal et en raison du raccourcissement de la période de référence (N-1 depuis 2018 au lieu de N-2), il favorise les synergies entre les services de contrôle et de recouvrement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Source des données : DGFiP
 
@@ -704,7 +687,6 @@ L’exploitation de la documentation issue des obligations en matière internati
 La consolidation du contrôle fiscal implique de maintenir la cible à 69 % en 2025, avant de faire progresser la trajectoire à 70 % à compter de 2026, sous l’influence des mesures portées par la feuille de route gouvernementale de lutte contre toutes les fraudes aux finances publiques présentée en 2023, prévoyant notamment une hausse des résultats des actions en recouvrement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -757,7 +739,6 @@ Le déploiement de SFACT progresse moins rapidement que prévu (27 SFACT au 1er 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 Précisions méthodologiques
 
@@ -796,7 +777,6 @@ Administration au service du citoyen, la DGFiP s’organise pour répondre aux b
 L’instauration d’une relation de confiance entre la DGFiP et ses interlocuteurs est à ce titre un enjeu important. La DGFiP s’attache à promouvoir le droit à l’erreur et à développer la sécurité juridique fiscale, dont le suivi est assuré par les sous-indicateurs « Part des contrôles se concluant par acceptation du contribuable » (2.1.1), « Taux de réponse de la DGFiP à une demande de rescrit dans le délai de 3 mois (rescrit général) » (2.1.2) et « Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluation réglementaire adressées aux services du Domaine » (2.1.3). Ce dernier est plus spécifiquement un gage de transparence des transactions immobilières du secteur public.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 La satisfaction des usagers constitue un enjeu essentiel pour la DGFiP. Dans la sphère locale, le conseil de proximité aux élus territoriaux et aux établissements de santé se développe. Les sous-indicateurs « Indice de satisfaction des collectivités territoriales et des établissements de santé concernant les prestations » des CDL, des SGC et des TH (2.2.2; 2.2.3; 2.2.4) mesurent le niveau de satisfaction des ordonnateurs à leur égard.
 
@@ -833,7 +813,6 @@ Ce sous-indicateur mesure la part des contrôles (sur pièces et sur place) se c
 Le périmètre de ce sous-indicateur correspond aux réponses apportées par la DGFiP, en application du 1° de l’article L.80 B du livre des procédures fiscales (LPF). Exprimé en taux, il mesure le pourcentage des réponses apportées par l’ensemble des services compétents de la DGFiP au cours de l’année dans le délai de trois mois.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 - Sous-indicateur « Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluation réglementaire adressées aux services du Domaine. » :
 
@@ -870,7 +849,6 @@ La sécurité juridique pour les contribuables mobilise toujours pleinement la D
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -917,7 +895,6 @@ La trajectoire, en hausse sur 2024-2026 (passage d’une qualité de service str
 -Sous-indicateur : « Indice de satisfaction des collectivités territoriales concernant les prestations des SGC » La trajectoire est stabilisée sur l’année 2025 et en hausse sur la période 2026-2027. Cette trajectoire s’explique par l’absence de données individualisées s’agissant du taux de satisfaction des SGC sur les années antérieures et donc de la nécessité de consolider l’année 2025 avant d’envisager une trajectoire en progression au titre de l’année 2026 (cible à 83 %) puis en 2027 (avec une cible à 85%). Les très bons résultats obtenus en 2024 (taux de satisfaction de 86,2 %) permettent d’envisager une réalisation de la trajectoire.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 -Sous-indicateur : « Indice de satisfaction des établissements de santé concernant les prestations des TH »
 
@@ -959,7 +936,6 @@ Source des données : DGFiP
 -Sous-indicateur : « Réduction de la durée d’indisponibilité des applications informatiques (usagers) » :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 Le cadre d’objectifs et de moyens de la DGFiP prévoit une diminution de moitié de la durée d’indisponibilité d’un panel d’applications usagers d’ici 2027, par rapport à celle constatée en 2022.
 
@@ -1007,7 +983,6 @@ Les cibles annuelles fixent une trajectoire d’amélioration progressive tenant
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Précisions méthodologiques
 
@@ -1042,7 +1017,6 @@ La DGFiP s’engage à améliorer les conditions dans lesquelles elle exerce ses
 Une politique ambitieuse de recherche de gains d’efficacité est conduite par la DGFiP depuis plusieurs années. Elle se manifeste par son engagement en matière de dématérialisation tant au profit des usagers particuliers que des professionnels ainsi que des collectivités locales, par la poursuite d’une vaste démarche de simplification des processus et la mise en place de son nouveau réseau de proximité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1087,7 +1061,6 @@ Les projections en matière de dépenses engagées directement et indirectement 
 ###### Taux annuel d’évolution de la productivité globale :
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 L’estimation de l’évolution de la productivité est fondée sur la hausse de la charge de travail globale constatée entre les trois dernières données d’exécution, soit +2.60 % entre 2022 et 2024, et sur un taux d’effort sur les effectifs de l’ordre de -0.5 % en moyenne par an entre 2025 et 2028.
 
@@ -1131,7 +1104,6 @@ Exprimé en pourcentage, il rapporte les consommations d’électricité et de g
 - Sous-indicateur : « Part du parc automobile composé de véhicules électriques (ou à très faibles émissions) » :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 Le cadre d’objectifs et de moyens de la DGFiP et le PAP 2024 visent à ce que dès 2025 la moitié de son parc automobile soit composée de véhicules électriques ou à très faibles émissions.
 
@@ -1174,12 +1146,10 @@ La loi n° 2023-623 du 19 juillet 2023 visant à renforcer l’accès des femmes
 En outre, le pilotage de cet objectif est assuré par les délégués de la directrice générale pour les emplois de chefs de pôle et de directeurs adjoints dont le recrutement est organisé au niveau local. Pour les emplois fonctionnels de centrale, les emplois de CBCM et de numéro 1 du réseau et des directions nationales spécialisées, cet objectif est piloté directement par la direction générale.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 Le cadre d’objectifs et de moyens, qui prévoit une augmentation continue du taux de nominations équilibrées, traduit cette ambition.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1240,7 +1210,6 @@ Le cadre d’objectifs et de moyens, qui prévoit une augmentation continue du t
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t302 pages=39 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1303,7 +1272,6 @@ Le cadre d’objectifs et de moyens, qui prévoit une augmentation continue du t
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1322,7 +1290,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2026, le montant pris en compte dans le total 2026 correspond au dernier chiffrage connu (montant 2025 ou 2024); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t151 pages=41 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
@@ -1335,7 +1302,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1398,7 +1364,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t502 pages=43-44 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1436,7 +1401,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 Le programme 156 fait l’objet de plusieurs transferts entrants et sortants pour un solde positif de 7,08 M€ en AE et CP en titre 2, et 118,13 ETPT. Ils concernent principalement la poursuite du déploiement des centres de gestion financière.
 
@@ -1464,7 +1428,6 @@ Pour 2026, le plafond d’emplois du programme 156 s’élève à 92 115 ETPT, d
 - l’extension en année pleine des suppressions figurant dans la LFI 2025, soit -550 ETP. L’effet année courante 2025 de ces suppressions étant estimé à -95 ETPT, l’extension année pleine s’établit en prévision à -455 ETPT en 2026. Compte tenu du calendrier budgétaire et des modalités de détermination du plafond d’emplois, il ne tient pas compte de l’éventuelle évolution du schéma d’emplois en cours d’exécution en 2025 ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 - des corrections techniques correspondent aux promotions intercatégories en ETPT et à un ajustement de +0,39 ETPT ;
 
@@ -1515,7 +1478,6 @@ Les 1850 autres départs sont des départs en détachement d’agents du minist�
 Toutes catégories confondues, 5 200 entrées sont prévues dont 3 700 primo-recrutements par voie de concours, d’examen ou de contrats.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Les autres entrées prévues, au nombre de 1 500, sont constituées des détachements entrants en provenance d’une autre entité ou de l’accueil d’agents dans le cadre d’une mobilité, des retours en détachement, des réintégrations de CLD, des retours de congés de formation professionnelle, de congé parental et de disponibilité.
 
@@ -1553,7 +1515,6 @@ La ligne « Autres » correspond aux directions et services dits « hors réseau
 Les suppressions nécessaires à la réalisation du schéma d’emplois seront réparties sur l’ensemble des services. La répartition en solde, quant à elle, tient compte des redéploiements, entre les différents services ou à l’intérieur des services, induits par le renforcement des moyens consacrés à la lutte contre la fraude et des besoins identifiés dans les domaines de la transformation numérique, du pilotage des transformations et de la performance. La répartition présentée ici est prévisionnelle et pourra être adaptée en fonction des décisions qui seront prises sur les emplois en fin d’année, à l’issue du comité social d’administration de réseau de la DGFiP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t151 pages=47 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1618,7 +1579,6 @@ Les trois principales filières d’emplois des apprentis sont la gestion fiscal
 Effectifs inclus dans le plafond d’emploi Effectifs hors plafond d’emplois
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t114 pages=48 -->
 |  | Effectifs intégralement gérés | Partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Intégralement gérés (CLD, disponibilité, etc.) | Partiellement gérés (agents en détachement sortant et en MAD entrante) |
@@ -1674,7 +1634,6 @@ En revanche ne sont pas comptabilisés :
 - les agents en congé de longue durée ou grave maladie, en congé parental, congé de formation (non fractionné), en position d’appel de préparation à la défense et de réserve.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t189 pages=49 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1734,7 +1693,6 @@ Le montant prévu pour l’allocation au retour à l’emploi (ARE) est de 13,8 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » correspond pour l’essentiel à la neutralisation de rappels sur exercices antérieurs au titre de régularisation sur rémunération, au débasage de la dépense afférente à la mobilisation exceptionnelle d’auxiliaires en soutien des services du bloc « Fonciers », au désoclage des transferts en gestion, au désoclage des dépenses liées au dispositif de rupture conventionnelle, compensés par le débasage d’économies exceptionnelles sur les retenues pour service non fait. L’économie enregistrée sur les mesures catégorielles (cf. ci-après) est liée principalement à la baisse de la dépense de prime de fidélité Seine-Saint-Denis instaurée par le décret n° 2020-1299 du 24 octobre 2020 portant création d’une prime de fidélisation territoriale dans la fonction publique de l’État. Il est prévu que les mesures bas salaires concernent 9 165 agents.
 
@@ -1756,7 +1714,6 @@ Enfin la ligne « Autres » de la rubrique « Autres variations des dépenses de
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Les évolutions des coûts d’entrée et de sortie en comparaison au rapport annuel de performance 2024 s’expliquent principalement par des variations dans la composition des flux (nature des entrées/sorties, statut des personnels recrutés [titulaire/non titulaire]).
 
@@ -1800,7 +1757,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 * Les données financières correspondent à la somme des engagements juridiques pour la partie « AE » ainsi qu’à la somme des crédits de paiement pour la partie « CP ».
 
@@ -1824,7 +1780,6 @@ S’agissant du coût bureautique par poste, la prévision 2025 est de 800 € e
 Cette augmentation attendue résulte du besoin de renouvellement de certains matériels portables acquis lors de l’équipement des agents pendant la crise du COVID-19 et du passage à Windows 11.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 ### Dépenses pluriannuelles
 
@@ -1875,7 +1830,6 @@ Dans le prolongement de la généralisation de la facture électronique entre le
 Conformément à l’article 91 de la loi de finances 2024, le calendrier de déploiement de la facturation électronique reste inchangé et progressif. L’obligation d’émission des factures électroniques entrera en vigueur :
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 - Au 1er septembre 2026 pour les grandes entreprises et celles de taille intermédiaire ;
 
@@ -1904,7 +1858,6 @@ Les gains liés à la facturation électronique ont été revus et sont en dehor
 Le projet NARA (Nouvelle Application du Recouvrement des Amendes) porte l’outil de recouvrement forcé des amendes et des condamnations pécuniaires. Il correspond à la reprise de la partie « amendes » du projet ROCSP. En effet, suite à de nombreuses difficultés, ce projet, qui s’inscrivait dans la réforme du recouvrement fiscal et social et visait à unifier progressivement le recouvrement forcé des différents types de créances de la sphère publique (impôts, amendes, condamnations pécuniaires), a été scindé en deux pans : amendes (projet NARA) et particuliers (projet RSP PART).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 NARA poursuit un quadruple objectif :
 
@@ -1949,7 +1902,6 @@ Le projet NARA a fait l’objet d’une saisine de la DINUM au titre de l’arti
 Les travaux se sont poursuivis sur l’année 2025 avec la réalisation du 5e lot durant l’été. À la date du 1er juillet, le taux d’avancement du projet était estimé à 33 % en développement.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ##### GAINS DU PROJET
 
@@ -2004,7 +1956,6 @@ Le projet PAYSAGE vise à moderniser l’application PAY et poursuit les objecti
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 L’évolution du coût complet et du planning prévisionnel est liée à un nombre de traitements de l’application PAY à convertir plus important et plus complexe qu’initialement envisagé, à l’actualisation de la projection faite sur le dernier lot, et à l’accroissement du périmètre dû à des impératifs législatifs et réglementaires.
 
@@ -2036,7 +1987,6 @@ Ce nouveau plan de projet, s’accompagnant d’un pilotage plus intégré des l
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ##### COUT ET DUREE DU PROJET
 
@@ -2074,7 +2024,6 @@ Le projet Pilier 2 consiste pour la DGFIP à mettre en œuvre la nouvelle obliga
 Pour la DGFiP, le projet vise à la mise en conformité de la France avec la directive européenne 2022/2523 et à terme de la directive DAC 9, structurant les échanges automatiques d’informations fiscales qui en découlent. Cette réforme implique la mise en place de nouvelles modalités déclaratives au sein du système d’information existant de la DGFIP, de traitement des données et de partage d’informations entre les administrations fiscales au plan international, qui existent déjà pour de nombreuses conventions et se nomment les échanges « automatisés » d’information (EAI).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t156 pages=59 -->
 | Année de lancement du projet | 2025 |
@@ -2119,7 +2068,6 @@ Au sens strict, le projet n’apporte pas de simplifications : il met en œuvre 
 Le projet RSP PART est l’outil de recouvrement forcé des créances fiscales des particuliers.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 Son objectif est de remplacer l’application RAR, techniquement obsolète, tout en offrant des nouvelles fonctionnalités pour un recouvrement plus efficient, notamment grâce à la dématérialisation, l’automatisation et au lien que RSP possède avec les référentiels fiscaux.
 
@@ -2168,7 +2116,6 @@ Le projet URF – unification du recouvrement fiscal - porté par la DGFiP et la
 - simplifier les démarches des professionnels en leur présentant un interlocuteur unique au sein de la sphère fiscale ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 - enrichir l’offre de service aux usagers par la mise en place du pré-remplissage de certaines déclarations et par la création de dispositifs d’aide au remplissage des déclarations.
 
@@ -2208,7 +2155,6 @@ La DGFiP (via le programme 156) et la DGDDI (via le programme 302) ont financé 
 Le calendrier de transfert de l’accise sur les produits énergétiques hors gaz naturel et charbon de la DGDDI vers la DGFiP, prévu à l’article 161 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, a été revu successivement par la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 (article 80 IX) et la loi n° 2025-127 du 14 février 2025 de finances pour 2025 (article 75 X). Ce transfert est désormais prévu en deux temps : le transfert de la gestion des demandes de remboursement consommateurs de l’accise est effectif depuis le 1er janvier 2025 ; le transfert de la gestion et du recouvrement de l’accise est programmé pour le 1er janvier 2027. La durée du projet s’en trouve augmentée, tandis que la complexité de la prise en compte de cette accise a induit une revue à la hausse du budget. Le transfert à la DGFiP de la gestion de l’essentiel des demandes de remboursement aux consommateurs de l’accise (demandes de remboursement des transporteurs routiers de marchandises, des transporteurs collectifs de personnes et des taxis) est ainsi effectif depuis le 1er janvier 2025. Le transfert à la DGFiP de la gestion et du recouvrement de l’accise est lui décalé au 1er janvier 2027.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ##### GAINS DU PROJET
 
@@ -2227,7 +2173,6 @@ Le calendrier de transfert de l’accise sur les produits énergétiques hors ga
 Les gains hors T2 sont évalués à 70 000 euros par an, représentatifs de l’arrêt de la téléprocédure douanière pour la Taxe Intérieure sur la Consommation Finale d’Électricité (TICFE), tandis que les gains T2 pour le ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique s’élèvent au global à 102 ETP dans le contrat de transformation qui a été révisé en novembre 2022. Ces derniers ont été revus à la baisse par rapport au contrat de transformation signé en juillet 2022 par la DGDDI, la DGFiP et la DB. Cette évaluation tient compte du décalage du calendrier et du périmètre de certains transferts, notamment celui de l’accise sur les produits énergétiques (hors charbons, gaz naturels et électricité).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2269,7 +2214,6 @@ Il s’agit en particulier :
 - des renouvellements de baux et des prises à bail de nouveaux locaux (immeuble SPALLIS à Saint-Denis) pour un montant de 25 M€ en 2025 ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 - mais également sur le maintien de la qualité du cadre de vie des agents et les conditions d’accueil des usagers avec la réalisation de travaux (amiante, sûreté immobilière, agencement des bureaux), tout en veillant au respect des mises aux normes réglementaires ; la DGFIP accompagne la mise en œuvre des agendas d’accessibilité programmée (Ad’AP) ;
 
@@ -2280,7 +2224,6 @@ Il s’agit en particulier :
 Ainsi que cela avait déjà été observé en 2024, l’évolution des restes à payer constatée fin 2025 traduit la volonté de la DGFiP d’avancer de manière volontariste sur le rattrapage de la dette technique, d’améliorer les outils existants (fonctionnalités nouvelles et amélioration des applications au service des usagers et des agents) et enfin de poursuivre les projets en cours.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ### Justification par action
 
@@ -2319,7 +2262,6 @@ L’activité de contrôle s’inscrit dans une stratégie nationale articulée 
 - assurer un recouvrement optimal.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t172 pages=66 -->
 - **Titre** : effectifs
@@ -2356,7 +2298,6 @@ Les crédits correspondent principalement aux dépenses directement imputables a
 - fonctionnement courant (0,70 M€ en AE et en CP), qui concerne les frais de transport et les dépenses de sécurité, de fourniture, d’action sociale ou encore de formation.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 #### ACTION (19,7 %)
 
@@ -2389,7 +2330,6 @@ Le territoire sera totalement couvert grâce à la création de 4 nouveaux centr
 De même, certaines tâches d’expertise nécessitant à la fois une plus grande technicité et une organisation du travail adaptée sont assurées par des pôles de compétence spécialisés. Il en va de même pour le recouvrement des créances les plus complexes. Afin d’améliorer l’efficacité des actions en recouvrement des créances fiscales et sociales impayées, la DGFiP et l’URSSAF-caisse nationale se sont engagées dans une démarche de partenariat visant à développer des synergies entre leurs deux réseaux. À ce titre, une convention-type de coopération a été déclinée dans chaque département entre la direction locale des finances publiques et la caisse URSSAF territorialement compétentes. La loi de finances pour 2025 offre un cadre juridique rénové portant sur un secret fiscal et un droit de communication assoupli pour une meilleure efficience des échanges et de recouvrement des créances fiscales et sociales. La DGFiP et l’Urssaf peuvent communiquer spontanément des informations relatives à leurs usagers dès lors qu’elles sont utiles au recouvrement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis la loi du 10 août 2018 pour un État au service d’une société de confiance (ESSOC) et afin de les inciter à régulariser leur situation, les contribuables bénéficient d’un droit à l’erreur en vertu duquel les intérêts de retard sont réduits de moitié en cas de régularisation spontanée et de bonne foi. Ainsi, différents supports de communication ont été aménagés afin de sensibiliser l’usager à la prévention d’erreurs et l’informer sur la manière dont il peut faire valoir ce droit (par exemple, enrichissement continu de la rubrique « j’ai droit à l’erreur » du site internet Services Publics +). Enfin, le service d’accompagnement fiscal personnalisé des PME, créé dans le prolongement de la loi ESSOC précitée, permet aux entreprises de sécuriser les modalités d’application de la norme fiscale à leur situation. À l’instar du service partenaire dédié aux grandes entreprises et aux ETI, ce service connaît une forte dynamique de développement. En effet, initialement installé dans les DRFiP (à l’exception de l’Île-de-France où ce service était rattaché à la DDFiP 92), ce service a été déployé dans 36 DDFiP, et bénéficie à 3 326 entités en 2024. Un objectif de 8 500 accompagnements supplémentaires a été fixé pour la période 2023-2027 dans le cadre d’objectifs et de moyens de la DGFiP, soit 10 000 entités accompagnées (avec des marches à 4 900 en 2024 et 6 600 en 2025).
 
@@ -2420,7 +2360,6 @@ Ces crédits regroupent :
 - les dépenses de fonctionnement des directions spécialisées du contrôle fiscal et de la direction nationale des enquêtes fiscales, qui s’élèvent à 15,48 M€ en AE et 19,10 M€ en CP. Ces crédits financent des dépenses immobilières (6,75 M€ en AE et 10,37 M€ en CP), métiers (4,90 M€ en AE et en CP), informatiques (0,68 M€ en AE et en CP) et de fonctionnement courant (3,15 M€ en AE et en CP) ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 - les remises diverses versées aux buralistes pour la vente de timbres, pour 16,50 M€ en AE et en CP ;
 
@@ -2453,7 +2392,6 @@ Ces crédits concernent l’acquisition de matériel tels que des serveurs, des 
 Ils serviront aussi à financer la poursuite des travaux informatiques relatifs à la mise en œuvre de la directive européenne DAC7. Cette dernière concerne la déclaration des revenus générés par des vendeurs et/ou prestataires sur des plateformes numériques dans le cadre du renforcement de la coopération administrative entre États avec l’objectif de promouvoir la transparence internationale et de lutter contre la fraude et l’évasion fiscale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (24,8 %)
 
@@ -2486,7 +2424,6 @@ La direction des impôts des non-résidents (DINR) est l’interlocuteur de réf
 Ainsi, le parcours fiscalo-social unifié, mis en place en 2021 par la fusion de la déclaration sociale des indépendants et de la déclaration de revenus en ligne, a été consolidé et sécurisé en 2022 (ajout de contrôles afin de garantir la qualité des données collectées), puis étendu en 2023 aux praticiens et auxiliaires médicaux conventionnés et aux agriculteurs. Depuis 2024, le service de la correction en ligne permet également de corriger les données sociales déclarées en ligne. Et toujours dans un esprit de simplification, depuis 2024 un nouveau service permet aux usagers avec des situations fiscales simples d’effectuer une déclaration des revenus, directement depuis l’application mobile « impots.gouv ».
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 Accessible et simple d’utilisation, la déclaration Smartphone affiche automatiquement, comme sur le web, les informations déjà connues de l’administration, simplifiant ainsi le processus de déclaration pour une population de plus en plus nombreuse à posséder un smartphone.
 
@@ -2507,7 +2444,6 @@ Dans le domaine de la fiscalité directe locale, en conséquence de la suppressi
 - l’importance du recouvrement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t150 pages=72 -->
 - **Titre** : effectifs
@@ -2548,7 +2484,6 @@ DÉPENSES DE FONCTIONNEMENT (110,35 M€ en AE et 112,14 M€ en CP) Ces crédit
 - les dépenses informatiques des services centraux directement imputées sur l’action n° 3 (46,70 M€ en AE et 46,50 M€ en CP). Ces dépenses sont destinées à financer la maintenance des applications de la sphère fiscalité des particuliers et de la sphère fiscalité directe locale et foncière, ainsi que des services à l’usager (notamment les projets Foncier Innovant, GMBI et CRM pour le suivi des contacts usagers dans le cadre d’une relation multicanale avec les contribuables) ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 - les frais de justice, et notamment ceux relatifs aux commissaires de justice engagés par les directions locales des finances publiques pour l’exercice des poursuites en matière de fiscalité des particuliers (0,44 M€ en AE et en CP).
 
@@ -2583,7 +2518,6 @@ Ce périmètre d’activité se caractérise, d’une part, par la très grande 
 Dans le cadre de ces missions, la DGFiP contribue à l’efficacité de l’action interministérielle en renforçant les relations partenariales nécessaires à la mise en œuvre de certaines politiques publiques (lutte contre le travail illégal, détachement des travailleurs étrangers, etc.) et à la réingénierie de certains produits non fiscaux. Elle œuvre en outre à moderniser la relation avec les redevables et les processus de paiement à travers le paiement en ligne (outil PayFiP permettant le paiement par carte bancaire, prélèvement ou, depuis fin 2024, l’expérimentation du virement simplifié) et l’amélioration des outils du recouvrement.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 Garante de la régularité des dépenses de l’État, la DGFiP contribue au pilotage de la dépense publique et à la sécurité juridique de la chaîne des procédures de dépense, à travers ses missions de contrôle et de paiement des dépenses centrales et déconcentrées ainsi que de contrôle externe de l’utilisation de fonds publics. Elle travaille également à la mise en place de nouvelles organisations de la chaîne de la dépense en déployant les centres de gestion financière, structures placées sous l’autorité du comptable qui regroupent les centres de services partagés relevant de l’ordonnateur et les services facturiers.
 
@@ -2614,7 +2548,6 @@ La direction de l’immobilier de l’État (DIE) assiste le ministre dans sa fo
 - professionnaliser et renforcer l’attractivité de la fonction immobilière au sein de l’État. La réalisation de cet objectif s’appuie en particulier sur la montée en puissance de l’Agence de gestion de l’immobilier de l’État, créée en 2021, ainsi que sur le pilotage (conjointement avec la direction générale de l’administration et de la fonction publique) d’une nouvelle feuille de route RH interministérielle de l’immobilier de l’État.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t146 pages=75 -->
 - **Titre** : effectifs
@@ -2659,7 +2592,6 @@ Ces crédits regroupent :
 - les dépenses informatiques des services centraux directement rattachables à cette action, soit 8 M€ en AE et 7,30 M€ en CP. Ces crédits sont destinés à financer le maintien en condition opérationnelle et les évolutions des applicatifs métiers de la gestion publique (gestion budgétaire et comptable de l’État, pensions, paye) tels que INDIA et PAY (travaux de réécriture de PAY) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 - les frais de justice engagés par les directions locales des finances publiques pour l’exercice des poursuites en matière de recouvrement des amendes et des produits divers (0,09 M€ en AE et en CP).
 
@@ -2690,7 +2622,6 @@ L’action n° 06 est intégralement mise en œuvre par les services déconcentr
 Cette action correspond pour l’essentiel à l’enregistrement des droits au compte individuel de retraite (CIR), à l’information retraite, au contrôle, à la liquidation et au paiement des droits à pension des agents de l’État. Les paiements sont imputés en dépense sur les programmes de la mission « Pensions » qui retracent les recettes et dépenses du compte d’affectation spéciale (CAS). Dans un cadre interministériel, le SRE poursuit la modernisation de la gestion des pensions, qui place dorénavant le régime des retraites de l’État comme interlocuteur unique du fonctionnaire, et continue d’animer une comitologie dense avec les ministères employeurs. Le SRE pilote par ailleurs le réseau centralisé depuis 2023 autour de 6 centres de gestion des retraites.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 Dans le cadre de la stratégie de numérisation de la DGFiP, un objectif majeur confié au SRE est de tenir à jour les CIR de tous les fonctionnaires de l’État et de poursuivre le déploiement de l’espace numérique sécurisé de l’agent public (ENSAP), qui est devenu l’interface privilégiée entre le SRE et l’usager, qu’il soit actif ou retraité.
 
@@ -2727,7 +2658,6 @@ Ils correspondent aux effectifs du service des retraites de l’État (SRE), de 
 L’action n° 06 mobilise 1 081 ETPT et 1,2 % du total des effectifs du programme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE DÉPENSES DE FONCTIONNEMENT (12,25 M€ en AE et 12,10 M€ en CP)
 
@@ -2746,7 +2676,6 @@ Ces crédits regroupent :
 Les attributions de produits et fonds de concours (0,78 M€ en AE et en CP) proviennent des recettes issues de la rémunération pour services rendus au titre de prestations fournies par la DGFiP au profit de l’établissement de retraite additionnelle de la fonction publique.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 #### ACTION (16,0 %)
 
@@ -2787,7 +2716,6 @@ Cinq principaux axes de progrès sont poursuivis en matière de recouvrement des
 - l’optimisation des renseignements mis à disposition du comptable et la fiabilisation des données relatives aux débiteurs afin de renforcer l’efficacité du recouvrement. Les principaux axes d’amélioration mis en œuvre par la DGFiP en matière de dépense :
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 - la poursuite de l’amélioration des délais de paiement qui passe notamment par la mise en open data des données individuelles relatives aux délais de paiement de l’ensemble des collectivités territoriales, y compris celles de moins de 3500 habitants et la sensibilisation des ordonnateurs au respect des délais de paiement par des actions ciblées
 
@@ -2810,7 +2738,6 @@ Les principaux axes d’amélioration mis en œuvre par la DGFiP en matière de 
 - le renforcement du contrôle interne pour fiabiliser les comptes. Les dispositifs d’amélioration de la qualité des comptes constituent un levier pour faire progresser la culture du contrôle interne au sein des collectivités locales, les incitant notamment à documenter leurs procédures et à initier une démarche de maîtrise des risques. Par ailleurs, dans le cadre de l’entrée en vigueur du nouveau régime de responsabilité des gestionnaires publics, la DGFiP s’est engagée dans une démarche d’accompagnement des collectivités locales en matière de contrôle interne via la mise à disposition d’outils simples et pédagogiques. Elle a ainsi confectionné à l’intention des plus petites collectivités locales un livret pour les aider à maîtriser leurs risques financiers et comptables dans des domaines clefs (commande publique, paye, subventions, régies) ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 - le développement du partenariat comptable avec les gestionnaires locaux, y compris le volet formation ;
 
@@ -2855,7 +2782,6 @@ DÉPENSES DE FONCTIONNEMENT (56,83 M€ en AE et 55,43 M€ en CP) Ces crédits 
 - les dépenses de fonctionnement de la direction spécialisée des finances publiques pour l’Assistance publique - Hôpitaux de Paris (DSFP AP-HP) et du pôle national d’analyse des comptes (3,79 M€ en AE et 2,40 M€ en CP), regroupant les dépenses d’immobilier (3,20 M€ en AE et 1,81 M€ en CP), métiers (0,22 M€ en AE et en CP), informatiques (0,04 M€ en AE et en CP) et de fonctionnement courant (0,33 M€ en AE et en CP) ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 - les dépenses d’affranchissement (30 M€ en AE et en CP) ;
 
@@ -2892,7 +2818,6 @@ Les crédits d’investissement affectés à cette action correspondent notammen
 L’action n° 08 correspond aux services bancaires rendus non seulement aux organismes publics, correspondants du Trésor, qui ont pour obligation de déposer leurs fonds auprès de l’État, mais aussi à la clientèle de la Caisse des Dépôts (CdC) (notaires, organismes de protection sociale, personnes protégées par la loi, etc.), pour laquelle la DGFiP agit en qualité de prestataire de services essentiels externalisés (PSEE).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 En tant que banque des organismes qui ont l’obligation de dépôt de fonds au Trésor, la DGFiP poursuit la montée en gamme des services financiers et des prestations bancaires qu’elle leur fournit, conformes aux standards de la place bancaire (gestion monétique, outils de paiement en ligne, etc.), notamment en modernisant les outils de tenue des comptes bancaires, la banque en ligne mise à disposition des organismes et offrant des protocoles d’échanges correspondants aux besoins des clients. S’agissant de la clientèle de la CDC, l’activité de PSEE s’exerce dans le cadre d’une relation partenariale conventionnelle. Une nouvelle version de la convention est entrée en vigueur au 1er janvier 2023, pour une durée de cinq ans, avec une clause de bilan à mi-échéance afin d’apprécier l’opportunité d’une reconduction.
 
@@ -2923,7 +2848,6 @@ Ces crédits concernent principalement les dépenses informatiques relatives au 
 Les attributions de produits et fonds de concours (8,28 M€ en AE et en CP) proviennent de l’intéressement sur la qualité des prestations réalisées par le réseau de la DGFiP versé par la Caisse des dépôts et Consignations (CDC) au titre de l’activité de préposé. Ce versement s’effectue en application de la convention de partenariat CDC-DGFiP et en complément du remboursement à l’État des dépenses engagées par la DGFiP pour cette mission.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (24,5 %)
 
@@ -2968,7 +2892,6 @@ L’action n° 09 regroupe les crédits des fonctions transversales et des dépe
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 Les effectifs affectés à l’action « Soutien » comprennent : les personnels affectés sur des fonctions transversales et de support (RH, formation, gestion du budget, contrôle de gestion, …) en directions régionales et départementales des finances publiques, recettes des finances, directions nationales et spécialisées et au sein de l’administration centrale. Il s’agit de l’ensemble des activités de la DGFiP permettant aux autres acteurs du programme de réaliser leurs missions. Cette action inclut également les effectifs ne pouvant être rattachés directement à des fonctions métier (stagiaires des écoles, agents à disposition d’autres programmes, etc.) : le périmètre de l’action est donc plus large que la notion de fonction support.
 
@@ -2997,7 +2920,6 @@ Dans ce contexte, la DGFIP priorisera fortement ses actions. Les projets impliqu
 1.2. Des dépenses pour mettre en œuvre ces orientations en matière immobilière - Les loyers, hors charges locatives et hors dépenses consacrées à la location de salle pour les formations et concours, qui relèvent de l’activité « formation » (55 M€ en AE et 68 M€ en CP). La mise en place des AE pluriannuelles se poursuivra en 2026 lors des renouvellements des baux et des prises à bail de nouveaux locaux ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 - Les dépenses d’énergie et de fluides (10,5 M€ en AE et 44,5 M€ en CP). Le besoin réduit en AE s’explique par l’engagement pluriannuel des marchés de fluides déjà opéré en 2025 (renouvelé tous les 2 ans) ;
 
@@ -3042,7 +2964,6 @@ Les crédits pour les dépenses de fonctionnement informatiques doivent permettr
 - développer des applications supports et transverses, notamment les référentiels métiers, avec l’adaptation des applications à ceux-ci ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 - financer le renouvellement de certains matériels portables acquis lors de l’équipement des agents pendant la crise du COVID-19 et du fait du passage à Windows 11.
 
@@ -3085,7 +3006,6 @@ Ces crédits regroupent :
 - du maintien en condition technique du système d’information ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 - d’applications relatives aux ressources humaines ;
 
@@ -3122,7 +3042,6 @@ En 2026, la DLF demeurera fortement investie dans les travaux internationaux con
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 La finalité de l’action n° 10 est d’aider le Gouvernement à définir sa politique fiscale, à concevoir et rédiger des normes fiscales ainsi qu’à assurer leur commentaire.
 
@@ -3167,7 +3086,6 @@ Ces dépenses comprennent les dépenses métiers de la DLF, telles que les dépe
 # PROGRAMME 218 : Conduite et pilotage des politiques économiques et financières
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3200,7 +3118,6 @@ Au cœur de la lutte contre les fraudes financières, le blanchiment d’argent,
 Le SCL renforcera son appui à l’action résolue menée par la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), la direction générale des douanes et droits indirects (DGDDI) et la direction générale de l’alimentation (DGAL) en matière de protection des consommateurs, de lutte contre les fraudes et de sécurité sanitaire des aliments. Dans ce cadre, grâce à des moyens renforcés, il confortera notamment ses capacités analytiques dédiées à la lutte contre les trafics et la criminalité organisée et se dotera de nouvelles capacités en matière de sécurité et de conformité des produits industriels sur le champ du commerce électronique et dans le domaine de la transition écologique et énergétique. Il adaptera ses capacités aux évolutions de la réglementation européenne en matière de contrôles officiels.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 En 2026, la DAJ poursuivra son action de protection des signes identitaires de l’État français contre le « cybersquattage ». Elle maintiendra également son action conjointe avec la direction interministérielle du numérique (DINUM) en faveur de la simplification des démarches des entreprises dans le cadre de la commande publique.
 
@@ -3219,7 +3136,6 @@ En 2026, les services des MEF poursuivront leurs actions pour atteindre les obje
 La délégation à l’encadrement supérieur (DES) privilégiera trois axes de travail : l’amélioration de la connaissance de l’encadrement ; l’accompagnement privilégié des personnels ayant bénéficié d’un bilan Parcours et Carrière ainsi que ceux identifiés par les revues de cadres ; le renforcement de la visibilité de l’offre de la DES et de l’incitation à la mobilité. A la suite des travaux menés en 2025, de nouveaux ajustements du cadre de gestion des agents contractuels pourront être mis en œuvre dans une démarche d’amélioration continue. Concernant les mesures relatives aux agents en situation de handicap, l’accent sera mis en 2026 sur leur accueil avec deux mesures fortes : l’accompagnement adapté des encadrants et collectifs de travail qui accueillent un agent par un prestataire extérieur spécialisé, et l’élaboration d’un guide d’accueil et de fiches d’information à l’attention des recruteurs et des encadrants. En outre, une initiation à la langue des signes française (LSF) sera mise en œuvre pour tous les agents, avec une priorité pour les équipes de travail qui accueillent un agent sourd ou malentendant. Enfin, la réforme de l’action sociale se poursuivra, avec la mise en œuvre d’une nouvelle gouvernance et d’une communication rénovée, visant à renforcer la professionnalisation des acteurs et la mise en place d’une offre et d’un parcours « usagers » plus lisibles. La revue des prestations sociales, initiée en 2025, sera poursuivie.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ##### b) Le soutien aux politiques publiques de performance économique et la transition écologique au cœur de la transformation du ministère
 
@@ -3256,7 +3172,6 @@ Par ailleurs, la modernisation du dispositif de sécurité bâtimentaire et la p
 ##### INDICATEUR 3.3 : Accompagner la transition écologique
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3297,7 +3212,6 @@ L’élargissement du périmètre des répondants de l’enquête engagé depuis
 La réalisation 2024 accuse un recul. Les répondants ministériels, absents jusqu’ici, représentent 43 % du total des réponses en 2024. Ils affichent un taux de satisfaction tendanciellement moins élevé. Le taux de satisfaction du parlement recule également, possiblement en raison des conditions particulières d’examen du PLF 2025. Afin de prendre acte de la variation de périmètre des répondants, les cibles ont été redéfinies. La nouvelle trajectoire proposée est une hausse progressive à partir des résultats de 2024 (soit 67 %.). La limitation du volume des documents budgétaires et la réorganisation du dispositif de performance entre les niveaux mission et programme devraient contribuer à l’atteinte de cet objectif.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3341,7 +3255,6 @@ Mode de calcul : le sous-indicateur rapport le nombre de fiches incident ayant u
 L’objectif à trois ans est d’atteindre la cible de 65 % d’incidents critiques traités dans un délai inférieur à 24 heures, soit une hausse de 10 points entre 2024 et 2027. L’AIFE devra ainsi compenser l’effet attendu de l’extension du périmètre des applications concernées par cet indicateur (mise en production de la plateforme de facturation électronique inter-entreprises, ré-internalisation de Chorus DT), le démarrage de nouvelles applications ou de nouvelles plateformes techniques, notamment la facturation électronique à compter de septembre 2026, tendant à dégrader le délai de résolution des incidents dans les premiers mois.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 #### INDICATEUR
 
@@ -3379,7 +3292,6 @@ Les résultats pour 2024 ont été favorablement impactés par des phénomènes 
 L’action sociale regroupe l’ensemble des prestations destinées à améliorer, directement ou indirectement, les conditions d’emploi, de travail et de vie des agents et de leurs familles, notamment en les aidant à faire face à diverses situations difficiles et en leur facilitant l’accès à des services collectifs. La mesure de la réalisation en matière d’action sociale est suivie par l’indicateur composé de trois sous-indicateurs qui illustrent les trois principaux domaines d’intervention de l’action sociale des ministères économiques et financiers : la restauration collective, l’aide au logement et les vacances-enfants. La formation professionnelle est un outil majeur de l’administration qui permet aux agents de se former tout au long de leur parcours professionnel, pour développer des compétences et ainsi accéder aux emplois, se maintenir dans l’emploi, voire engager une reconversion professionnelle. L’IGPDE en est le principal opérateur pour les ministères économiques et financiers.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3424,7 +3336,6 @@ Mode de calcul : rapport entre le nombre de familles bénéficiaires inscrites d
 - Sous-indicateur « Part des demandes de logements vides en Île-de-France attribués dans un délai inférieur ou égal à 6 mois »
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 Les nouvelles modalités de gestion du parc social introduites par la loi 3DS, entrée en vigueur au 1er janvier 2024, et une baisse du taux de rotation dans le logement social, contribue à une diminution du nombre de logements attribué aux ministères économiques et financiers. Ces éléments de contexte nécessitent de revoir la cible de l’indicateur à l’avenir.
 
@@ -3463,7 +3374,6 @@ Le suivi et le traitement des incidents lors des formations ainsi que le retour 
 - consolider, puis améliorer les bons résultats obtenus ces dernières années (les cibles internes à l’IGPDE de 4,3 pour 2022 et 2023 ont été dépassées).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Moderniser les fonctions support et maîtriser leur coût
 
@@ -3507,7 +3417,6 @@ Le premier sous-indicateur rend compte des économies achats générées par l�
 Le second rend compte des économies achats générées par les établissements publics et organismes de l’État devant rendre compte de leurs résultats à la DAE aux termes des dispositions de l’article 10 du décret n° 2016-247 du 3 mars 2016. Il s’agit des établissements dont le volume d’achats annuel est supérieur à 10 M€ HT. Les calculs sont réalisés et consolidés par la DAE à partir des données déclarées par les établissements et organismes concernés, dans un système d’information dédié (APPachWEB-EP), pour leurs marchés notifiés dans l’année.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3558,7 +3467,6 @@ Compte tenu du vieillissement naturel du parc domanial et des investissements n�
 -Sous-indicateur « Ratio SUB / Résident » : Le nouveau schéma pluriannuel de stratégie immobilière (SPSI) 2024-2028 définit une stratégie renouvelée de rationalisation des espaces immobiliers d’administration centrale conformément à la circulaire du Premier ministre du 08 février 2023 relative à la nouvelle doctrine d’occupation des immeubles tertiaires de l’État. L’ensemble des opérations de réduction des baux et de densification des locaux domaniaux permettront l’atteinte d’un palier intermédiaire proche de 20 m² SUB/résident, en cible de fin de SPSI (fin 2028).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 - Sous-indicateur « Ratio entretien courant / SUB (en €/m²) » :
 
@@ -3593,7 +3501,6 @@ Mode de calcul : évolution de la consommation d’eau soit le nombre de m³ d�
 La trajectoire de sobriété hydrique du SG des MEF s’inscrit dans celle interministérielle fixée par la circulaire du Premier ministre du 21 novembre 2023 relative aux engagements pour la transformation écologique de l’État : de -10 % en 2024 à -15 % en 2027 par rapport à 2022. Telle que présentée, la cible prévoit d’atteindre cet objectif en 2027, avec un pallier intermédiaire en 2026.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3638,7 +3545,6 @@ La trajectoire de sobriété hydrique du SG des MEF s’inscrit dans celle inter
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t236 pages=104 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -3705,10 +3611,8 @@ La trajectoire de sobriété hydrique du SG des MEF s’inscrit dans celle inter
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3755,7 +3659,6 @@ La trajectoire de sobriété hydrique du SG des MEF s’inscrit dans celle inter
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 Les transferts prévus en T2 représentent +2 ETPT en 2026. Ces transferts sont pris en compte dans le calcul du plafond d’emplois présenté dans la partie « Emplois rémunérés par le programme ».
 
@@ -3800,7 +3703,6 @@ La forte représentation des catégories A+ et A s’explique par l’internalis
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 Le schéma d’emplois 2026 du programme 218 se traduit par des suppressions d’emplois à hauteur de -26 ETP.
 
@@ -3846,7 +3748,6 @@ Toutes catégories confondues, les entrées, au nombre de 614 ETP, se décompose
 Les dates moyennes prévisionnelles d’entrée sont estimées au mois de juin pour les catégories A+, A et B et au mois de juillet pour la catégorie C.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -3913,7 +3814,6 @@ Le plafond d’emplois 2026 du programme 218 est fixé à 5 028 ETPT, ventilés 
 - 13 % sur l’action n° 09.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t136 pages=110 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -3988,7 +3888,6 @@ La contribution au CAS « Pensions » tient compte de la hausse du taux de contr
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 Les montants inscrits dans la ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » de -2,4 M€ portent sur :
 
@@ -4034,7 +3933,6 @@ Les montants inscrits dans la ligne « Autres » de la rubrique « Autres variat
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 Les tableaux ci-dessus font état des estimations des coûts moyens d’entrées et de sorties et des coûts moyens globaux en année pleine.
 
@@ -4074,7 +3972,6 @@ L’action sociale ministérielle portée par le programme 218 est détaillée d
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 Périmètre : les chiffres mentionnés concernent le périmètre des immeubles, majoritairement de bureaux, de l’administration centrale des ministères économiques et financiers dans le cadre du schéma pluriannuel de stratégie immobilière (SPSI) 2024-2028.
 
@@ -4085,7 +3982,6 @@ Périmètre : les chiffres mentionnés concernent le périmètre des immeubles, 
 (7) Le périmètre du ratio entretien lourd / SUB s’applique au parc domanial stricto sensu, et diffère de celui retenu pour l’indicateur immobilier du volet performance de ce programme, qui s’applique à l’ensemble du parc.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -4117,7 +4013,6 @@ Le dernier projet de regroupement, objet de la présentation faite ici, concerne
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ##### COUT ET DUREE DU PROJET
 
@@ -4167,7 +4062,6 @@ Malgré le surcoût constaté, l’opération reste vertueuse en terme de retour
 - des gains énergétiques, calculés selon le coût de l’énergie et l’efficacité énergétique des salles existantes, estimés entre 1,1 et 3,4 M€. L’analyse de la valeur du projet permet de déterminer que le retour sur investissement apparaît entre 2036 et 2045 (soit entre 7 et 11 ans à compter du début du déménagement, durée inférieure aux standards bâtimentaires), en fonction d’un coût de l’énergie restant élevé ou étant modéré. L’hypothèse de travail retenue pour cette évaluation est un scénario dans lequel l’opération permettra de déménager deux salles similaires à celles de Bercy et trois salles similaires à celles de la DNSCE ou de l’INSEE.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4209,7 +4103,6 @@ Le montant des engagements non couverts par des paiements à la fin 2025 devrait
 - des engagements restants à couvrir principalement liés aux calendriers des projets informatiques (AIFE, informatique des services centraux, Tracfin), et au service commun des laboratoires.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 ### Justification par action
 
@@ -4256,7 +4149,6 @@ L’action 02 a pour finalité de contribuer à une gestion rigoureuse et effica
 ##### DÉPENSES SPÉCIFIQUES LIÉES AUX ACTIVITÉS DES CORPS ET INSTANCES DE CONTRÔLE (0,37 M€ en AE et en CP)
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t127 pages=118 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -4301,7 +4193,6 @@ L’ANJ régule l’ensemble du secteur des jeux d’argent et de hasard, soit u
 Dans un contexte de fortes mutations du marché des jeux d’argent (digitalisation des pratiques, émergence de nouvelles offres), le budget de l’ANJ vise à mettre en œuvre les priorités qu’elle s’est donnée dans le cadre de son plan stratégique 2024-2026. Il s’agira en particulier de réduire la part des joueurs excessifs et pathologiques (notamment par un renforcement de l’encadrement de l’activité de jeu et de sa promotion et une intensification de l’action répressive) et de poursuivre son action pour préserver la transparence et l’intégrité du secteur (notamment en poursuivant la stratégie de lutte conte l’offre illégale).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 Par ailleurs, à la suite de l’entrée en vigueur de la loi du 21 mai 2024 visant à sécuriser et à réguler l’espace numérique et avec la publication à venir des décrets d’application, 2026 sera la première année de mise en œuvre de la nouvelle compétence confiée par cette loi à l’ANJ concernant la régulation des jeux à objet numérique monétisable (JONUM).
 
@@ -4334,7 +4225,6 @@ La DAJ assure la mission d’appui au patrimoine immatériel des services de l�
 DÉPENSES DE FONCTIONNEMENT
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t113 pages=120 -->
 | Catégorie | Autorisation d’engagement | Crédits de paiement |
@@ -4371,7 +4261,6 @@ Ces crédits regroupent :
 - le fonctionnement courant des onze laboratoires du réseau et de l’unité de direction (3,50 M€ en AE et 2,70 M€ en CP) permettant notamment le financement des frais d’analyse, des achats de consommables, du renouvellement des petits matériels, de l’entretien des locaux et des frais immobiliers ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 - les loyers et charges des laboratoires (Le Havre et les Antilles) installés dans des bâtiments en location (0,25 M€ en AE et en CP) ;
 
@@ -4408,7 +4297,6 @@ Ces dépenses d’investissement permettront au SCL :
 Ces dépenses de fonctionnement concernent principalement le remboursement d’agents mis à disposition des organismes extérieurs à l’administration dont l’activité relève du programme, pour 1,72 M€, d’une part, le marché d’audit et l’outil de gestion des risques de l’Autorité nationale d’audit des fonds européens (AnAFe) ainsi que les dépenses de fonctionnement de la CCCOP pour un total de 0,47 M€ en AE et en CP, d’autre part.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (43,4 %)
 
@@ -4455,7 +4343,6 @@ L’action 05, conduite par le Secrétariat général (SG) du ministère, consis
 - l’institut de la gestion publique et du développement économique (IGPDE) : service à compétence nationale rattaché au SG des MEF, il définit l’essentiel de l’offre de formation inter-directionnelle du ministère. En outre, il ouvre un certain nombre de ses actions aux agents des autres ministères ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 - le service des ressources humaines (SRH) : il assure la gestion et la formation des personnels appartenant aux corps d’administration centrale et celle des personnels non titulaires de l’administration centrale ;
 
@@ -4505,7 +4392,6 @@ DÉPENSES DE FONCTIONNEMENT (40,11 M€ en AE et 38,61 M€ en CP)
 En matière d’achats de matériels bureautiques, les acquisitions relatives aux postes de travail se rapportent au renouvellement des équipements ayant atteint la fin de leur cycle de vie. Il s’agit essentiellement des postes de travail déployés en 2021 ainsi que des terminaux mobiles dont le constructeur ne garantit plus la mise à jour.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 Les dépenses d’assistance/support et de téléphonie intègrent respectivement la reconduction annuelle des marchés d’assistance aux utilisateurs dans le domaine informatique et de maintien en condition opérationnelle des infrastructures filaires informatiques et téléphoniques.
 
@@ -4545,7 +4431,6 @@ En matière applicative :
 - Le SNUM poursuivra la refonte du dispositif d’archivage électronique ministériel avec la migration vers la solution interministérielle VaaS (VITAM as a Service).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 - Il s’attachera également à enrichir les applications bâtimentaires dont GMAO (Gestion de maintenance assistée par ordinateur) et GIPAM (Gestion du patrimoine artistique) avec des fonctionnalités IOT (internet des objets).
 
@@ -4588,7 +4473,6 @@ Ces dépenses d’investissement concernent la phase de développement du projet
 La gestion du parc immobilier s’inscrit dans le schéma pluriannuel de stratégie immobilière (SPSI) 2024-2028. Il vise à assurer tant la décarbonation des bâtiments de l’État, que l’optimisation économique et fonctionnelle du parc immobilier.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits dédiés à la gestion immobilière regroupent les dépenses relatives à l’exploitation et la sécurité des locaux, les dépenses de travaux de renforcement de la sécurité des sites, d’entretien courant des bâtiments et de restructuration des services, les dépenses de fonctionnement immobilier ainsi que les dépenses d’énergies (électricité et gaz).
 
@@ -4615,7 +4499,6 @@ Ces crédits relèvent de dépenses d’équipement liées à l’achat de véhi
 INSTITUT DE LA GESTION PUBLIQUE ET DU DÉVELOPPEMENT ÉCONOMIQUE (4,19 M€ en AE et 3,92 M€ en CP) À la fois objet et vecteur de la transformation de l’action publique, l’institut de la gestion publique et du développement économique (IGPDE) s’attachera à poursuivre les actions initiées au cours des dernières années, avec la mobilisation du levier numérique (par exemple, grâce à la pérennisation de nouvelles actions de formation dans ce domaine comme le cycle supérieur du numérique), la mise en œuvre du schéma directeur pour la formation professionnelle tout au long de la vie (cadre stratégique de la formation continue des agents de l’État) et veillera à ce que son offre de formation réponde aux besoins de professionnalisation des métiers transversaux (achat public, immobilier) et de renforcement des compétences dans les domaines de l’économie et de la gestion publique. L’IGPDE continuera également de participer à la transformation managériale et à la modernisation de la fonction RH, notamment par le biais d’une offre enrichie en faveur de l’encadrement supérieur (université des cadres, Bercy+, etc.). À cet égard, les efforts de l’institut s’articulent principalement autour de plusieurs grands axes : la poursuite du déploiement d’une offre de formation visant à sensibiliser les cadres supérieurs à la responsabilité des gestionnaires publics (RGP), l’accompagnement de la réforme de l’encadrement supérieur (adaptation des préparations aux concours, coopération renouvelée avec la DIESE, etc.), le soutien aux avancées en matière d’égalité femmes-hommes (consolidation du programme VirtuOses, poursuite du déploiement des formations contre les violences sexistes et sexuelles, etc.) et l’approfondissement d’une stratégie en matière de formation à distance.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 Une partie de l’activité de l’IGPDE continuera d’être consacrée à la préparation aux concours de la fonction publique, illustration de son ouverture aux autres départements ministériels.
 
@@ -4664,7 +4547,6 @@ Les crédits de fonctionnement seront également mobilisés à hauteur de 2,53 M
 - les actions à destination de l’encadrement supérieur (évaluation, coaching, supervision, etc.) ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 - diverses dépenses liées aux politiques des ressources humaines en administration centrale (actions en faveur de la diversité et l’égalité professionnelle, organisation de concours et examens professionnels, médecine statutaire, mise en œuvre du compte personnel de formation, exécution de décisions de justice administrative, actions de formation des corps techniques, projets de transformation de la gestion des ressources humaines). DÉPENSES D’INTERVENTION (0,35 M€ en AE et en CP)
 
@@ -4683,7 +4565,6 @@ FONDS DE CONCOURS (1,34 M€ en AE et en CP) Les crédits versés par le FIPHFP 
 Le programme 218 supporte diverses dépenses de fonctionnement, notamment la contribution du programme au FIPHFP et au fonctionnement spécifique à divers services (notamment les ambassades et les tribunaux de commerce).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 #### ACTION (18,6 %)
 
@@ -4736,7 +4617,6 @@ Les dépenses de fonctionnement sont essentiellement affectées au développemen
 Plus spécifiquement, la DB commencera en 2026 le volet opérationnel de la refonte de l’outil de budgétisation interministériel Tango, engagée en 2025, et poursuivra les travaux de modernisation de ses outils à destination du réseau de contrôle budgétaire.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 Cette ressource permet également de couvrir les besoins liés à la vie de la direction : achats de petit matériel non amortissable, accompagnement RH, prise en charge de stagiaires et d’alternants, hébergement du site internet budget.gouv.fr, etc.
 
@@ -4782,7 +4662,6 @@ Les dépenses de fonctionnement permanent, très significativement consacrées a
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t154 pages=131 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT (32,18 M€ en AE et 34,40 M€ en CP)
@@ -4830,7 +4709,6 @@ Les dépenses de fonctionnement recouvrent :
 - les études et les actions de formation, de communication et d’animation interministérielles de la politique des achats de l’État et de ses établissements publics (0,9 M€ en AE et CP).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,3 %)
 
@@ -4881,7 +4759,6 @@ Les dépenses de fonctionnement de la DSCI accompagnent la dynamique d’innovat
 ##### PROJET DE RÉNOVATION ET D’EXTENSION DU CENTRE DE DONNÉES DE TOULOUSE (0,63 M€ EN CP)
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 Ce projet, qui concerne le centre de données de la direction nationale des statistiques du commerce extérieur (service de la DGDDI), s’inscrit dans le plan de transformation des centres de données de l’État lancé en 2014 (atteinte de tailles critiques et montée en puissance). Le coût du projet, étalé sur 2023-2026, représente un montant de 25,77 M€ financés par le programme 218 et le programme 302 (douane) à hauteur de 15,77 M€ (la contribution pluriannuelle de la douane ayant été directement transférée au programme 218), par une enveloppe sur le fonds de transformation de l’action publique (programme 349) de 1,36 M€ et d’un financement de 8,64 M€ obtenu dans le cadre de l’appel à projet transition environnementale (AAP TE) de la direction de l’immobilier de l’État (programme 348). Ce projet engendrera des économies selon plusieurs axes :
 
@@ -4930,7 +4807,6 @@ Les dépenses d’investissement (628 000 € de CP sur le périmètre du progra
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4964,7 +4840,6 @@ DÉPENSES DE FONCTIONNEMENT (118,53 M€ en AE et 118,39 M€ en CP) Dépenses d
 - 6,43 en AE et 6,42 M€ en CP alloués aux associations socioculturelles du ministère au titre de leur fonctionnement. Cette dotation intègre le versement de la rémunération des fonctionnaires détachés au sein de ces associations, mais également au sein de la coopérative ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 - 6,68 en AE et 6,56 M€ en CP consacrés à l’aide à la parentalité, contribuant notamment à soutenir les politiques de promotion de l’égalité professionnelle au sein du ministère. Cette politique est déclinée sous la forme d’aides financières directes et de réservation de places en crèche auprès de structures externes, en plus des crèches dont le ministère est propriétaire. Les caisses d’allocations familiales contribuent, sous certaines conditions, au financement de ces réservations par l’intermédiaire du fonds de concours dédié sur le programme 218 (0,5 M€ par an). L’enveloppe de crédits consacrée à cette politique finance le dispositif des aides accordées sous forme de CESU pour la garde d’enfant ou le soutien scolaire (dispositif chèque famille finances), la mise en place d’un dispositif spécifique pour les DROM-COM et la mise en œuvre d’une prestation destinée à favoriser la pratique sportive des enfants (chèque sport finances) ;
 
@@ -5003,7 +4878,6 @@ Ces dépenses visent à couvrir le financement des prêts sociaux. La prévision
 # PROGRAMME 302 : Facilitation et sécurisation des échanges
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5030,7 +4904,6 @@ En 2026, la douane poursuivra son rôle central dans la lutte contre les trafics
 Afin de lutter plus efficacement contre la criminalité organisée, la douane va pouvoir s’appuyer sur la loi n° 2025-532 visant à sortir la France du piège du narcotrafic qui vient étoffer l’arsenal juridique dont disposent les douaniers. Elle permet, notamment, l’accès aux données des opérateurs de logistique et du transport, renforce les pouvoirs des agents de l’ONAF et adapte le blanchiment de droit commun et douanier aux évolutions technologiques. Parallèlement, le nouveau code des douanes, conçu pour permettre à l’administration de faire face aux menaces émergentes, entrera en vigueur le 1er mai 2026.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 En matière de méthodes de travail, la douane va, au niveau local, pérenniser le développement des GLAT (groupe de lutte anti-trafic). Ces structures, constituées de plusieurs services douaniers (brigade, services d’enquête, cellules de ciblage…) et initialement dédiées au tabac, vont s’élargir à d’autres domaines. Par leur approche transversale, les GLAT permettent d’entraver des réseaux de trafics locaux. Au niveau national, il s’agira de renforcer la coordination et les synergies entre la direction nationale du renseignement et des enquêtes douanières (DNRED), le service d’analyse de risque et de ciblage (SARC) et l’office national anti-fraude (ONAF) pour développer une action de démantèlement de filières, bien au-delà des simples saisies.
 
@@ -5049,7 +4922,6 @@ En 2026, la douane poursuivra sa modernisation en s’appuyant sur des outils nu
 La montée en gamme des équipements dédiés aux missions de contrôle se poursuivra, en réponse à la sophistication croissante des trafics. Elle s’appuiera sur une stratégie pluriannuelle de détection non intrusive, articulée autour d’un éventail complet de moyens adaptés aux différents contextes d’intervention : scanners fixes, mobiles, postaux, ainsi que d’autres outils de détection spécialisés.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 En cohérence avec le plan d’action dédié à la surveillance, la douane renforcera la sécurité de ses agents grâce à des équipements de protection individuelle de haut niveau, et des matériels sécurisant les dispositifs de contrôle.
 
@@ -5074,7 +4946,6 @@ En parallèle de l’amélioration des conditions de travail, la douane souhaite
 ##### INDICATEUR 3.1 : Faire de la donnée un outil central de la douane
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5111,7 +4982,6 @@ Concernant plus spécifiquement le respect des normes, le contrôle des denrées
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -5148,7 +5018,6 @@ Le renforcement des enquêtes douanières et des actions de contrôle des servic
 La cible est maintenue à 100 organisations criminelles entravées en 2026, compte tenu de la complexité croissante des enquêtes et de la sophistication des réseaux, qui limitent les perspectives d’augmentation malgré l’investissement constant des services.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 #### INDICATEUR
 
@@ -5199,7 +5068,6 @@ Sous-indicateur « Nombre de constatations réalisées par les services douanier
 Dans le contexte de la très forte croissance du e-commerce, la priorité donnée au contrôle des flux de fret express et postal conduit à un renforcement des moyens dédiés, avec l’arrivée de nouveaux outils de détection (déploiement de scanners, recours aux technologies d’intelligence artificielle pour la détection des flux frauduleux, etc.). Les cibles ont ainsi été revues à la hausse, soulignant l’ambition de la douane en la matière.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Assumer le rôle de première force de défense économique du pays
 
@@ -5244,7 +5112,6 @@ Le taux de réponse aux demandes de rescrit dans les délais réglementaires dem
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 Précisions méthodologiques
 
@@ -5280,7 +5147,6 @@ Ainsi, l’indicateur « faire de la donnée un outil central de la douane » a 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -5307,7 +5173,6 @@ Les cibles pour les années à venir ont été fixées en se basant sur les rés
 Ce sous-indicateur mesure le nombre de cas d’usage déployés depuis le début du programme de valorisation des données de la douane. La cible est en augmentation dans le cadre de la poursuite du projet VDD, qui fera l’objet d’une saisine article 3 de la DINUM, au courant de l’année 2026, et d’une intégration au panorama des grands projets informatiques et que la cible sera stable en 2028.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -5362,7 +5227,6 @@ Ce sous-indicateur mesure le nombre de cas d’usage déployés depuis le début
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t209 pages=148 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -5427,7 +5291,6 @@ Ce sous-indicateur mesure le nombre de cas d’usage déployés depuis le début
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -5456,7 +5319,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5500,7 +5362,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -5547,7 +5408,6 @@ Le schéma d’emplois se traduit par une augmentation de +18 ETP (hors transfer
 Pour l’année 2026, l’évolution des effectifs est retracée ci-après :
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t154 pages=152 -->
 - **Titre** : Hypothèses de sorties
@@ -5594,7 +5454,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant en mai pour les 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t128 pages=153 -->
 - **Unité** : (en ETP)
@@ -5642,7 +5501,6 @@ Le programme comprend 16 475 ETPT. La répartition par action est détaillée ci
 - l’action 09 comporte 102 ETPT qui correspondent à 0,6 % de l’ensemble des ETPT du programme.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p154-t136 pages=154 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5700,7 +5558,6 @@ La DGDDI poursuit l’adaptation de sa fonction « ressources humaines », avec 
 Unités de mesures : Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps plein prend en compte la quotité de travail mais pas la durée de la période d’emploi sur l’année, ni la sur-rémunération éventuelle liée au temps partiel. En revanche, les effectifs gérés sont exprimés en effectifs physiques.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 ###### Descriptifs des grandes catégories d’effectifs de gestionnaires :
 
@@ -5763,7 +5620,6 @@ En revanche ne sont pas comptabilisés :
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 1 M€ au titre du versement de l’allocation d’aides au retour à l’emploi pour 115 bénéficiaires.
 
@@ -5817,7 +5673,6 @@ Le montant prévisionnel des mesures bas salaires s’élève à 0,52 M€ au b�
 Le GVT négatif de -5,97 M€, hors contribution au CAS « Pensions » est prévu au titre de l’économie issue de l’écart de rémunération entre les effectifs sortants et entrants (effet de noria), soit une diminution représentant -0,63 % de la masse salariale hors contribution au CAS « Pensions ». Les personnels du programme connaissent une évolution de leur rémunération liée aux avancements et aux promotions, traduit dans le GVT positif (effet de carrière). Cette évolution du GVT positif, hors contribution au CAS « Pensions », s’établit à hauteur de +11,82 M€, soit +1,25 % de la masse salariale, hors contribution au CAS « Pensions ». Le GVT solde ressort ainsi à +5,85 M€, soit +0,62 % de la masse salariale, hors contribution au CAS « Pensions ».
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 - Rubrique « Rebasage de dépenses au profil atypique » - hors GIPA :
 
@@ -5856,7 +5711,6 @@ Aucune mesure catégorielle nouvelle n’interviendra pour 2026.
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours...) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la justification au premier euro du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5891,7 +5745,6 @@ Le projet Télémac est un des chantiers majeurs identifiés dans le cadre de la
 Techniquement, ce projet se déploie selon deux axes : moderniser le socle technologique qui permettra d’accueillir les applications sur la plateforme mobilité ; développer et mettre en service dix applications mobiles sur trois ans (de 2023 à 2025). Un des enjeux du projet est de rendre les équipes projet métier autonomes pour porter nativement les spécificités propres à la mobilité. Sur les dix applications mobiles prévues, neuf sont d’ores et déjà en production : MobiViti (aide aux contrôles des parcelles des viticulteurs), Visite (aide aux contrôles physiques des marchandises dédouanées dans le cadre de la procédure H7 – e-commerce), Sanibio (aide aux contrôles sanitaires et des normes des fruits et légumes en frontière), FIRE (consultation des fichiers douaniers), FPR, SIV, EUCARIS, FOVES (consultation des fichiers du Ministère de l’Intérieur) et Transaction (réalisation de procès-verbaux et transmission à l’infracteur). La dixième application, Scellés (aide aux contrôles de scellés des conteneurs maritimes), est en cours de développement et sera mise en production au 1er trimestre 2026. Le financement du projet est en partie assuré par le FTAP, à hauteur de 10,9 M€ sur la période 2023-2025, suite à la signature d’un contrat de transformation en avril 2023, qui a été respecté. Le coût total du programme a été globalement maîtrisé, avec un ajustement technique marginal (+0,2 M€, soit une hausse inférieure à 1 %) et une durée légèrement supérieure qui conduira à achever les travaux contractualisés dans le cadre du FTAP au 1er trimestre 2026.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 La douane pérennisera et augmentera le périmètre de ses applications mobiles destinées aux agents des douanes à compter de 2026 à l’aide de financements exclusivement internes. Le coût unitaire de chaque nouvelle application s’inscrira dans une enveloppe budgétaire maîtrisée.
 
@@ -5927,7 +5780,6 @@ La douane pérennisera et augmentera le périmètre de ses applications mobiles 
 Le coût total et la durée du programme sont actualisés pour tenir compte de l’ouverture d’un nouveau cycle de création d’applications mobiles sur financement interne. Cette actualisation ne remet pas en cause le respect du contrat de transformation ayant financé le premier cycle de réalisation sur la période 2023-2025.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5969,7 +5821,6 @@ Il s’agit en particulier :
 - des dépenses regroupent des dépenses de fonctionnement engagées en 2025 qui feront l’objet de paiement en 2026.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 ### Justification par action
 
@@ -6015,7 +5866,6 @@ L’action retrace les moyens consacrés à la lutte contre les trafics internat
 - 2,8 M€ en AE et en CP sont essentiellement dédiés à la maintenance et location des différents types de matériels de détection tels que les scanners (RX, SMS, scanner fixe du Havre), au retraitement des densimètres en fin de vie, à l’acquisition de consommables ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 - 6,7 M€ en AE et en CP pour le financement des frais de stockage des marchandises contrefaites, de poursuite et de contentieux engagés suite à des contrôles.
 
@@ -6052,7 +5902,6 @@ L’action retrace la contribution de la DGDDI à la protection des frontières 
 En matière de sûreté, la DGDDI exerce l’ensemble des contrôles de sûreté sur les passagers, les véhicules de tourisme, les poids lourds et le fret empruntant le tunnel sous la Manche. Elle audite et supervise les opérateurs privés chargés de la sûreté du fret aérien.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 La Douane exerce la mission de garde-frontières sur les 77 points de passage frontaliers (PPF) dont elle a la responsabilité. Cette mission, fondée sur l’application du code frontières Schengen, consiste à vérifier que les personnes, leurs moyens de transport et les objets en leur possession, peuvent être autorisés à entrer sur le territoire des États membres ou à le quitter.
 
@@ -6089,7 +5938,6 @@ S’agissant de l’informatique, des crédits à hauteur de 0,7 M€ en AE et 0
 -au réseau CISE (Environnement commun de partage de l’information), un des projets stratégiques de l’UE dédié au partage d’informations pour les autorités en charge de la sécurité et la surveillance. CISE vise à rendre les systèmes de surveillance maritime européens et nationaux interopérables. La douane va faire évoluer son SI aéromaritime afin d’intégrer le réseau CISE.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (14,2 %)
 
@@ -6142,7 +5990,6 @@ Ces montants correspondent aux dépenses relatives au maintien en condition opé
 - Delta H7 : afin de déclarer l’importation de marchandises dont la valeur n’excède pas 150 euros dans le nouveau service en ligne Delta H7.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 - France Sésame : point de contact unique numérique déployé par la DGDDI, la DGAL et la DGITM afin de faciliter le suivi et la gestion des formalités et des contrôles administratifs liés au passage aux frontières des marchandises sanitaires et phytosanitaires.
 
@@ -6161,7 +6008,6 @@ Concernant la chaîne statistique, le programme de transformation et de modernis
 La douane accélère le développement d’une approche KYC (Know Your Customer) au sein des systèmes d’information afin de centraliser, fiabiliser et enrichir les données relatives aux opérateurs (profil de risque, historique de conformité, type d’activité, flux déclarés, implantations géographiques, etc.). Ce travail préparera les prochaines échéances du Data Hub européen. Elle permet à la France d’être un acteur moteur dans la construction d’une douane européenne plus connectée, plus intelligente, et plus souveraine.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (7,3 %)
 
@@ -6208,7 +6054,6 @@ Les premiers transferts (dont certains encore en cours) regroupent notamment les
 Ces crédits financent le maintien en condition opérationnelle du système d’information fiscal, principalement la gestion dématérialisée des documents d’accompagnement pour les produits soumis à accises (GAMMA v2), l’informatisation de la saisie des opérations sur les produits énergétiques (ISOPE), et l’applicatif inter-administrations PortailPro (contribution de la DGDDI à hauteur de 20 %).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 ##### 2 - DÉPENSES D’INVESTISSEMENT : 2 M€ en AE et 1,8 M€ en CP
 
@@ -6225,7 +6070,6 @@ La refonte technique de l’application de gestion automatisée des poinçons de
 Elles concernent les aides versées aux ménages via le dispositif des secours financiers. Créé en 1810 sous la forme d’une aide par l’octroi d’un débit de tabac, puis transformé en 1967 en un régime de secours en numéraire consenti aux ayants droits de personnes ayant particulièrement œuvré pour la Nation, le système des « parts de redevance des débits de tabac » a été complètement refondu en 2006. Depuis 2006, il est fermé à tout nouveau bénéficiaire et évolue en fonction des reconductions et suppressions des secours déjà consentis et de l’évolution des ressources des intéressés.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (30,8 %)
 
@@ -6283,7 +6127,6 @@ Ces crédits regroupent :
 Ces crédits regroupent :
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 - le fonctionnement de l’environnement numérique de travail des agents, les frais de téléphonie, les abonnements réseaux, les services d’infrastructures et les logiciels ;
 
@@ -6334,7 +6177,6 @@ Ces crédits seront consacrés au renouvellement du parc automobile.
 ##### 3 - DÉPENSES D’INTERVENTION : 16,8 M€ EN AE et CP
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 A) Transferts aux collectivités : 2,5 M€ en AE et CP Il s’agit des subventions versées :
 
@@ -6371,7 +6213,6 @@ Elles comprennent tout d’abord un dispositif forfaitaire de soutien, qui vise 
 Par ailleurs, une aide dite conjoncturelle a été créée, sous la forme d’un dispositif de soutien exceptionnel prévu en cas de baisse anormale du chiffre d’affaires. En effet, ce dispositif est destiné aux buralistes dont le chiffre d’affaires tabac de l’année N-1 est compris entre 50 000 € et 400 000 € et qui ont subi une forte baisse de chiffre d’affaires sur un semestre, selon les critères cumulatifs suivants :
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 - leur chiffre d’affaires tabac connaît sur un semestre en année glissante une évolution inférieure d’au moins 20 % à l’évolution annuelle du chiffre d’affaires tabac national entre l’année N-1 et l’année N-2 ;
 
@@ -6412,7 +6253,6 @@ Elles comprennent :
 Cette action regroupe les travaux informatiques, l’acquisition de matériels techniques et les opérations immobilières que la direction nationale du renseignement et des enquêtes douanières (DNRED) mènera dans le cadre du plan gouvernemental de lutte contre toutes les fraudes aux finances publiques annoncé en mai 2023.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 En effet, la DNRED étant une centrale de renseignement du MEFSIN appartenant au premier cercle de la communauté du renseignement, il importe que soit maintenue sa capacité à accéder à l’ensemble des ressources de cette communauté, puis à les traiter en toute sécurité et à les exploiter de façon optimale. Par conséquent, dans un contexte de sophistication des fraudes et d’arrivée à maturité de nouvelles technologies, la DNRED poursuivra en 2026 son plan d’investissement capacitaire engagé en 2024. Il s’agira notamment de renforcer davantage les capacités techniques du service, de développer ses outils d’enquête, et de continuer la modernisation de son parc immobilier. Le plan de lutte contre la fraude a par ailleurs acté la création au sein de la DNRED d’une unité de renseignement fiscal (URF) pour la recherche et la prévention des fraudes fiscales les plus complexes et les plus graves. Après recrutement des effectifs en 2024, l’URF a commencé à fonctionner en 2025 dans les locaux de la DNRED à Ivry.
 
@@ -6451,7 +6291,6 @@ En matière de fonctionnement, les dépenses se répartissent entre les grandes 
 - enfin, des dépenses de fonctionnement à hauteur de 0,9 M€ concernent la contribution de la DNRED à des programmes interministériels. 2 - DÉPENSES D’INVESTISSEMENT : 9,9 M€ EN AE ET 8,4 M€ EN CP
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 ##### A) Immobilier : 8,8 M€ en AE et 7,3 M€ en CP
 

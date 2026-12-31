@@ -26,7 +26,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Gestion des finances publiques
 
@@ -41,14 +40,12 @@ errata: []
 Source : Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 3 -->
 
 ###### Graphique n° 2 : les dépenses de la mission par titre – exécution 2021 (en pourcentage des CP)
 
 Source : Cour des comptes
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 5 -->
 
 ## Synthèse
 
@@ -63,7 +60,6 @@ Le périmètre de la mission a connu une évolution notable entre la LFI pour 20
 [^1]: 1 i.e. les personnels de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction interministérielle de la transformation publiques (DITP) et du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH). 2 Par la suite, toutes les données relatives à la LFI pour 2021 s’entendent hors fonds de concours et attributions de produits, ces derniers étant par ailleurs marginaux.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -88,7 +84,6 @@ L’écart de 10,1 M€, soit 0,1 % des CP ouverts, s’explique pour l’essent
 [^3]: 3 Hors réforme des loyers budgétaires intervenue en 2019 et ayant conduit à leur suppression. 4 Par souci de lisibilité et de cohérence entre la présente note et les NEB antérieures, les évolutions retracées de 2014 à 2020 inclus ne sont pas retraitées des données relatives au programme 148 qui relevait encore de la mission. Néanmoins, en raison du faible poids de ce programme, les évolutions constatées sont similaires à périmètre constant.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 7 -->
 
 -les dépenses de fonctionnement s’élèvent à 1 503,7 M€, soit 154,4 M€ au-dessus de la prévision (11,4 %). Cette sur-exécution concerne tous les programmes, en particulier le programme 302 (+ 102 M€) du fait de la mise en paiement, en AE et CP, des mises à disposition tardives des droits de douane à l’Union européenne (UE) pour 73,7 M€ (cf. point 1.3.3) et dans une moindre mesure les programmes 218 et 156 (respectivement + 28,7 M€ et + 23,7 M€). Comme en 2020, cette sur-exécution est en partie liée à l’exécution sur le titre 3 de crédits initialement ouverts sur le titre 5 ;
 
@@ -97,7 +92,6 @@ L’écart de 10,1 M€, soit 0,1 % des CP ouverts, s’explique pour l’essent
 Les données fournies par les services des responsables de programme de la mission montrent que la gestion de la crise sanitaire a engendré 41,3 M€ de dépenses supplémentaires, mais également 37,6 M€ de moindres dépenses. Le coût net de 3,7 M€ en 2021 est deux fois moindre que celui observé en 2020, exercice caractérisé par des montants plus importants (87,6 M€ de dépenses et 95,6 M€ d’économies).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Une baisse du nombre d’emplois légèrement moindre que prévu
 
@@ -114,7 +108,6 @@ En 2019, le MEFR exprimait un refus de mettre en œuvre cette recommandation. En
 En 2021, le secrétariat général du MEFR précise que le PLF pour 2022 intègre, pour chacun des trois programmes de la mission, la déclinaison du schéma d’emplois fixé suivant la localisation des effectifs au sein des grandes catégories de services (administration centrale, services à l’étranger, services départementaux, autres). Le programme 302 a en outre présenté, toujours au sein du PLF pour 2022, les hypothèses de construction de son plafond d’emplois.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 9 -->
 
 Au regard des enjeux des transformations en cours dans les grandes directions du MEFR, il apparaît nécessaire d’améliorer l’information du Parlement sur les évolutions des schémas d’emplois dans les documents budgétaires et, en particulier, leur lien avec les réformes en train d’être menées. Tout en prenant acte des avancées présentées dans les PAP pour l’année 2022, la Cour réitère sa recommandation en la reformulant comme suit : « Préciser le lien entre les transformations des missions en cours et les schémas d’emplois présentés dans les documents budgétaires (PAP et RAP) ».
 
@@ -131,14 +124,12 @@ La Cour note que l’indicateur « taux de recouvrement des créances non conten
 [^5]: 5 PAP 2022 de la mission Gestion des finances publiques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Recommandation
 
 \1. Préciser le lien entre les transformations des missions en cours et les schémas d’emplois présentés dans les documents budgétaires (PAP et RAP) (recommandation reformulée). (secrétariat général du ministère de l'économie, des finances et de la relance)
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 11 -->
 
 ## Sommaire
 
@@ -161,7 +152,6 @@ gestion des finances publiques .................................................
 I. Les dépenses fiscales ............................................................ 52 II. Les opérateurs et les taxes affectées ..................................... 53 III. Les fonds sans personnalité juridique .................................. 53 IV. Le financement des programmes de la mission par les différents fonds et plans ....................................................... 54 V. L’évolution de la dépense totale sur moyenne période ........ 54
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 13 -->
 
 ## Introduction
 
@@ -180,7 +170,6 @@ Le périmètre de cette mission a connu une évolution notable entre la LFI pour
 [^6]: 6 i.e. les personnels de la DGAFP, de la direction interministérielle de la transformation publiques (DITP) et du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH). 7 Hors transferts d’ETPT en gestion et mouvement d’ETPT en loi de finances rectificative.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t293 pages=14 -->
 - **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2021 par programme
@@ -198,7 +187,6 @@ Le périmètre de cette mission a connu une évolution notable entre la LFI pour
 [^8]: 8 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales (direction du budget, crédits de titre 2 de la DGAFP, agence pour l'informatique financière de l'État (AIFE), centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH), direction des achats de l’État), inspection générale des finances (IGF), délégation interministérielle à la transformation publiques (DITP), contrôle général économique et financier (CGEFi) et plusieurs autres directions et entités : direction des affaires juridiques (DAJ) à laquelle est désormais rattachée la mission d’appui au patrimoine immatériel de l’État (APIE), service commun des laboratoires (SCL), autorité de régulation des jeux (ANJ), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, mission interministérielle de coordination anti-fraude (MICAF), médiateur des ministères économiques et financiers et agence française anti-corruption (AFA).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 15 -->
 
 # Chapitre I. Analyse de l’exécution budgétaire
 
@@ -217,7 +205,6 @@ Concernant le programme 156, la baisse sensible des crédits de personnel (- 113
 [^9]: 9 Hors réforme des loyers budgétaires intervenue en 2019 et ayant conduit à leur suppression. 10 Depuis le programme 305 désormais nommé Stratégie économique rattaché à la mission « Économie ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’évolution des crédits du programme 302 est marquée par une diminution des crédits de personnel (- 8,4 M€) après plusieurs années de hausse continue (+ 25,3 M€ en 2020, + 21,4 M€ en 2019, + 24,1 M€ en 2018 et + 43,7 M€ en 2017). Cette baisse s’explique en 2021 par un schéma d’emplois établi à - 178 ETP et une diminution significative du plafond d’emplois (- 387 ETPT) pour la première fois depuis de nombreuses années, pour partie liée à l’application de l’article 11 de la loi de programmation des finances publiques pour 2018-2022 qui a conduit à abaisser le plafond d’emplois du programme à hauteur de 206 ETPT (cf. point 1.3.2.2). Comme en 2020, les crédits hors titre 2 diminuent en 2021 à hauteur de 15,5 M€ (dont - 8,4 M€ pour les dépenses de fonctionnement, - 6,3 M€ pour les dépenses d’intervention et - 0,8 M€ pour les dépenses d’investissement).
 
@@ -234,7 +221,6 @@ Les moindres dépenses suivent le même trajet de réduction mais sont toutes re
 [^11]: 11 Frais de déplacement, dépenses de formation et d’action sociale notamment. 12 Dépenses de sécurité des conditions de travail des agents, prise en charge des frais de repas liée au contexte sanitaire, matériel de télétravail, suppression du jour de carence.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 17 -->
 
 Hors impact budgétaire direct sur les dépenses de la mission, la crise sanitaire a cette année encore perturbé la gestion des recrutements des programmes de la mission, soit par leur report de 2020 sur 2021, soit par la complexité persistante à organiser des sessions d’examens.
 
@@ -251,7 +237,6 @@ Source : Cour des comptes
 [^13]: 13 L’article 65 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 a autorisé 46 programmes du budget général, dont les programmes 156, 218 et 302, à dépasser la limite de report de 2020 à 2021 de 3 % des crédits hors titre 2 ouverts en LFI pour la remplacer par le montant des crédits ouverts en LFI et en LFR. 14 Cour des comptes, Note d’analyse de l’exécution budgétaire 2020 de la mission Gestion des finances publiques et des ressources humaines, avril 2021.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Outre ces reports de crédits, le programme 156 a bénéficié par décret du 19 novembre 2021 du transfert de 10,3 M€ en provenance du programme 351 Fonds d’accompagnement interministériel des ressources humaines (FAIRH)15 au titre des dépenses de personnel liées aux restructurations de la DGFiP, en particulier les primes de restructuration de service géographique et fonctionnelle (PRS, 8,5 M€) et les indemnités de départ volontaire (IDV, 1 M€) et de rupture conventionnelle (0,4 M€). Ces financements en provenance du FAIRH permettent de couvrir 50 % des besoins exprimés par la DGFiP.
 
@@ -262,7 +247,6 @@ Le taux de mise en réserve des crédits hors titre 2, appliqué à l’assiette
 15 En 2020, la mission alors nommée Action et transformation publique (ATP, devenue Transformation et fonction publiques - TFP), dont relève le FAIRH, était rattachée au MEFR, ce qui impliquait que les virements réalisés depuis le FAIRH vers des directions du MEFR fassent l’objet de décrets plafonnés à 2 % des crédits ouverts en LFI pour chacun des programmes concernés (article 12 de la LOLF). Le montant accordé en 2020 au programme 156 par le FAIRH en comité de sélection dépassait largement ce plafond. Le FAIRH n’avait finalement pas été sollicité et la direction du budget avait dégelé la réserve de précaution du programme 156 à hauteur du montant accordé, annulant en parallèle les crédits portés par le FAIRH. Cette pratique, critiquée par la Cour en 2020 (NEB ATP) n’a plus cours depuis la création du ministère de la transformation et de la fonction publiques, auquel est rattaché la mission TFP. 16 Le programme 156 déclare financer le programme France Services à hauteur de 13 % des contributions de l’ensemble des partenaires, soit au-delà des 11 % de sollicitations fiscales des usagers, entraînant un possible réexamen de la répartition du financement du programme dans les années à venir. 17 Crédits des missions « Plan de relance », « Plan d’urgence face à la crise sanitaire » et « Investissements d’avenir ». 18 Le taux de mise en réserve des crédits du titre 2 a été maintenu à 0,5 %.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 19 -->
 
 protection des personnes de bénéficier d’un taux réduit de 0,5 %19. Ce dispositif a été reconduit à l’identique en 202220.
 
@@ -277,7 +261,6 @@ Des crédits supplémentaires ont été ouverts sur le programme 302 en LFR 2 (8
 [^19]: 19 Circulaire 1BE-20-3927 (NOR CCPB2030099C du 10 novembre 2020 relative au lancement de la gestion budgétaire 2021 et mise en place de la réserve de précaution). 20 Circulaire 1BE-21-4008 (NOR CCPB2130558C du 26 novembre 2021). 21 Signé le 1er décembre 2021, le contrat de la DGDDI n’a pas eu d’effet sur la gestion 2021. 22 Hors 0,7 M€ de réserve CAS du programme, qui seront annulés en loi de règlement.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En fin de gestion, les crédits non consommés de la mission s’élèvent à 197,4 M€ en AE et 162,5 M€ en CP. Si ces montants sont proches de ceux constatés fin 2020 (201,7 M€ en AE et 164,3 M€ en CP) et trois fois supérieurs à ceux constatés fin 201723, le niveau des crédits non consommés hors titre 2 est en augmentation, passant de 93,8 M€ en CP en 2020 à 110,8 M€ en 2021. Alors que les crédits non consommés sur le titre 2 (53,2 M€ en AE et CP) ont été annulés, les crédits non consommés sur le hors titre 2 concernent pour l’essentiel, comme en 2020, les programmes 156 et 218, confrontés à des difficultés de réalisation de projets, de passation de marchés, de traitement de la dépense ou de facturation. Alors que jusqu’en 2020 le niveau des crédits de la mission restait relativement stable en LFI malgré leur sous-exécution récurrente, le niveau des crédits en LFI pour 2021 et 2022 est davantage corrélé au niveau d’exécution.
 
@@ -286,7 +269,6 @@ Au total, les crédits ouverts en 2021, soit 10,27 Md€ en CP (tenant compte de
 [^23]: 23 55,9 M€ pour l’année 2017, 93,4 M€ pour l’année 2018, 142,2 M€ pour l’année 2019 et 164 M€ pour l’année 2020.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 21 -->
 
 ###### Graphique n° 4 : évolution des crédits de la mission GFP à périmètre courant entre 2018 et 2022* (CP, en M€, hors coût des loyers budgétaires)
 
@@ -325,7 +307,6 @@ Les demandes de report de crédits pour 2022, soit 142,1 M€ en AE et 106,5 M�
 [^24]: 24 154,8 M€ en AE et 126,7 M€ en CP reportés de 2020 pour 2021 ; 102,2 M€ en AE et 95,3 M€ en CP de 2019 pour 2020 ; 62 M€ en AE et 51,8 M€ en CP de 2018 pour 2019).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### III. Analyse de l’évolution de la dépense et de ses composantes
 
@@ -338,7 +319,6 @@ Comme les années précédentes et à périmètre courant, l’écart entre AE c
 Source : Cour des comptes
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 23 -->
 
 De même, les écarts entre AE programmées et AE consommées sont généralement limités. Après un exercice 2020 spécifique lors duquel, en raison de l’impact de la crise sanitaire, les AE consommées avaient été significativement inférieures aux AE programmées (- 187,8 M€, du même ordre de grandeur que l’écart entre CP programmés et CP consommés de - 217,8 M€), l’écart entre AE programmées et AE consommées est limité en 2021 à 20,6 M€.
 
@@ -347,7 +327,6 @@ De même, les écarts entre AE programmées et AE consommées sont généralemen
 Source : Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La dépense exécutée en 2021 (10,11 Md€ en CP) est supérieure à la prévision de 10,10 M€ (+ 0,1 %). Cette légère sur-exécution s’explique par l’effet conjugué de la diminution du niveau des crédits ouverts en LFI (cf. point 1.1) et de l’augmentation des dépenses effectives, rapprochant ainsi plus que par le passé prévision et exécution, comme le montre le graphique ci-après.
 
@@ -356,7 +335,6 @@ La dépense exécutée en 2021 (10,11 Md€ en CP) est supérieure à la prévis
 Source : Cour des comptes
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 25 -->
 
 Toujours à périmètre courant, les dépenses réalisées sur la mission en 2021 baissent de 120,8 M€ par rapport à 2020, soit un montant inférieur aux dépenses exécutées sur le programme 148 en 2020 (198,4 M€).
 
@@ -367,7 +345,6 @@ Source : Cour des comptes
 Néanmoins, à périmètre constant (hors programme 148), les dépenses exécutées de la mission augmentent entre 2020 et 2021. La baisse des dépenses effectives sur le titre 2 (- 105 M€), principalement observée sur le programme 156, est compensée par l’augmentation des autres catégories de dépenses hors titre 2 : + 156,5 M€ pour les dépenses exécutées sur le titre 3, + 16,8 M€ sur le titre 5 et + 9,3 M€ sur le titre 6, majoritairement portée par les programmes 302 et 218.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La mission est également au cœur de la transformation numérique de l’État et les dépenses informatiques répondent à des enjeux significatifs.
 
@@ -390,7 +367,6 @@ Les dépenses de personnel exécutées s’élèvent à 8,37 Md€ (dont 2,6 Md�
 [^25]: 25 La DGFiP déclare ainsi être passée de 20 % de taux d’équipement des agents en matériels nomades fin 2019, à 50 % en février 2021 et 80 % fin 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 27 -->
 
 L’exécution des dépenses de personnel de la mission entre 2020 et 2021 se caractérise, comme le montre le graphique ci-après, par une baisse de 105 M€ (soit - 1,2 %).
 
@@ -403,7 +379,6 @@ Les dépenses de personnel sont orientées à la baisse depuis 2015 (sauf en 201
 La diminution enregistrée en 2021, supérieure à celle constatée en 2020 (- 88,8 M€ soit - 1 %), 2019 (- 67,4 M€ soit - 0,8 %) et 2018 (- 42,4 M€, soit - 0,5 %), reste néanmoins inférieure à celle de 2016 (- 126 M€ soit - 1,4 %). Dans un contexte d’absence de mesure générale de revalorisation des traitements et de stabilité du taux de cotisation au CAS Pensions d’une part, et en raison du poids des dépenses de personnel du programme 156 (qui représentent 79 % des crédits de la mission sur le titre 2) d’autre part, cette baisse s’explique, comme les années précédentes, par la sous-exécution des dépenses de personnel du programme 156 (- 100,6 M€). Elle s’accompagne pour la première fois de la sous-exécution constatée également sur le programme 302 (- 7,4 M€). Les dépenses de personnel du programme 218 connaissent à l’inverse une légère hausse (+ 3 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Sur le programme 156, les dépenses de personnel exécutées sont en baisse de 100,6 M€, soit - 1,5 %, par rapport à 2020 et de 69,3 M€, soit - 1 %, par rapport à la programmation initiale. Cette sous-exécution est principalement due à des dépenses de personnel en 2020 finalement inférieure à l’hypothèse retenue lors de l’élaboration de la LFI pour 2021 et à un schéma d’emplois à nouveau en baisse qui a permis de dégager davantage d’économies que prévu (cf. infra).
 
@@ -418,7 +393,6 @@ La LFI pour 2021 a fixé une baisse du schéma d’emplois de - 2 033 ETP répar
 [^26]: 26 Le glissement vieillesse technicité positif correspond à l’augmentation de la rémunération individuelle de l’ensemble de la population considérée. Le glissement vieillesse technicité négatif exprime le tassement de la masse salariale dû au départ d’une population au salaire plus élevé que celle qui la remplace.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 29 -->
 
 LFI (contre 397 ETP de plus en 2020, 135 ETP de plus en 2019 et 452 ETP de plus en 2018).
 
@@ -444,7 +418,6 @@ En 2021, les recrutements externes par concours et sans concours réalisés par 
 [^27]: 27 En dépit de l’appel des listes complémentaires des concours. 28 Notamment les services des impôts des entreprises, de la direction des grandes entreprises et des services centraux dans la gestion du fonds de solidarité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Sur le programme 302 la réduction prévue de 178 ETP a été totalement réalisée. Les départs, légèrement plus élevés que prévus, ont pu être exactement compensés par les entrées, parmi lesquelles les 100 ETP correspondant à la troisième et dernière vague de renforcement des effectifs liée au retrait du Royaume-Uni de l’Union européenne (Brexit), dont la réalisation avait été reportée au 1er janvier 2021.
 
@@ -455,7 +428,6 @@ Au total, le nombre d’emplois supprimés sur la mission a été légèrement i
 [^29]: 29 Cela concerne la commission interministérielle de coordination des contrôles (CICC, autorité d’audit des fonds européens en France, chargée de la préparation et de la coordination des audits dont la réalisation conditionne le versement des fonds européens de l’instrument européen de Facilité pour la reprise et la résilience – FRR, 16 ETP), , la direction des affaires juridiques du MEFR (5 ETP notamment pour la création d’une cellule de traitement des contentieux liés à la fraude aux aides), la direction du budget au titre du pilotage du plan de relance (3 ETP) et le secrétariat général au plan de relance, désigné comme autorité de coordination nationale du plan national de relance et de résilience (PNRR, 1 ETP).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 31 -->
 
 ###### Graphique n° 10 : évolution du nombre d’emplois supprimés sur la mission entre 2016 et 2021 à périmètre courant
 
@@ -468,7 +440,6 @@ Le secrétariat général du MEFR précise que le PLF pour 2022 intègre, pour c
 [^30]: 30 La rubrique « Autres » comprend les services à compétence nationale, les directions spécialisées, les écoles de formation (permanents et stagiaires) ainsi que les agents mis à disposition.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Si la Cour prend acte de ces deux avancées, elle avait observé pour le programme 156 que la mesure des gains de productivité résultant de la mise en place du prélèvement à la source, bien que difficile à mesurer, demeurait nécessaire même si la réforme n’avait pas encore produit tous ses effets32. La Cour constate aussi que les suppressions d’emplois au sein des hypothèses de construction du plafond d’emplois du programme 302 sont expliquées en des termes vagues par des « gains de productivité » qui mériteraient d’être précisés. À cet égard, la Cour avait rappelé la nécessité de tirer les conséquences, en termes d’effectifs et d’implantations territoriales, de la nécessaire révision du réseau fiscal de la Douane liée au transfert de ses missions fiscales à la DGFiP33. Au regard des enjeux des transformations en cours dans les grandes directions du MEFR, il apparaît nécessaire d’améliorer l’information du Parlement sur les évolutions des schémas d’emplois dans les documents budgétaires et, en particulier, leur lien avec les réformes en cours d’application. La Cour réitère sa recommandation de 2020 en la reformulant.
 
@@ -479,7 +450,6 @@ En 2021, le plafond d’emplois exécuté s’établit à 117 108 ETPT (119 113 
 [^31]: 31 « Consolidation de la frontière tierce née du Brexit, mise en place du paquet européen TVA e-commerce, intégration des contrôles sur les marchandises à la frontière et renforcement de la fonction informatique de la DNRED ». 32 Cour des comptes, La mise en œuvre du prélèvement à la source, janvier 2022. 33 Cour des comptes, La DGDDI, un recentrage nécessaire, septembre 2020. 34 383 ETPT ont été supprimés sur la mission entre le PLF et la LFI pour 2021 : 227 sur le programme 156 (sur l’ensemble des actions), 206 sur le programme 302 (action 6), en partie compensés par l’augmentation de 50 ETPT sur le programme 218 (action 2).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 33 -->
 
 ###### Graphique n° 11 : plafond d’emplois et exécution 2017-2021 (pour la mission, périmètre courant, en ETPT)
 
@@ -494,7 +464,6 @@ La Cour constate les efforts du MEFR ces dernières années sur ce sujet et l’
 [^35]: 35 1,6 % en 2018, 1,5 % en 2019, 1,9 % en 2020 et 2,1 % en 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### C. Les dépenses de fonctionnement
 
@@ -509,7 +478,6 @@ Sur le programme 302, les dépenses de fonctionnement s’élevaient à 162,6 M�
 [^36]: 36 Nouveau réseau de proximité, plan de transformation numérique et de résorption de la « dette technique », protection des agents dans le contexte de crise sanitaire. 37 Les mises à disposition tardives des droits de douane au profit de l’UE et les intérêts de retards afférents ont été versés jusqu’en 2020 inclus au moyen du prélèvement sur recettes au profit de l'UE (PSRUE). Elles ont fait l’objet d’une mesure de périmètre en
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 35 -->
 
 Sur le programme 218, les dépenses programmées en LFI pour 2021 (353,1 M€) sont stables comparées à celle prévues en LFI pour 2020 (- 0,4 M€, soit - 0,1 %). Les dépenses exécutées se sont élevées à 381,9 M€, en hausse de 17,3 M€ par rapport à 2020 (+ 4,7 %). Elles sont supérieures de 28,7 M€ à la dotation en LFI, soit + 8,1 % (contre 11 M€ soit + 3,1 % en 2020). Toutes les catégories de dépenses sont concernées par cette sur-exécution, qui s’explique notamment par les coûts de maintenance du SI Chorus et l’exécution sur le titre 3 de crédits initialement budgétés sur le titre 5.
 
@@ -520,7 +488,6 @@ Les dépenses d’investissement exécutées s’élèvent à 135,5 M€, soit 1
 LFI pour 2022 conduisant à leur rebudgétisation sur le programme 302, à hauteur de 4,3 M€ en AE et CP. En 2021, avant que cette mesure de périmètre n’intervienne, le montant de ces mises à disposition tardives a été majoré par une demande de régularisation formulée par la Commission européenne, qui a constaté l’inefficience de certains contrôles effectués aux frontières de l’UE par les services douaniers de plusieurs pays membres. Ce montant exceptionnellement élevé a été intégralement supporté en gestion par le programme 302, qui a bénéficié d’une ouverture de crédits en LFR 2 à due concurrence. 38 Ce paiement représente le principal des droits de douane demandés, sans pénalités pour paiement tardif. Il a été réalisé avec réserves, la France ayant contesté l'appréciation de la Commission par lettre du ministre délégué chargé des comptes publics, notifiée le 20 décembre 2021 auprès des autorités de l'UE. Ce litige oppose la Commission à plusieurs États membres et porte sur des minorations de la valeur déclarée par les opérateurs au moment de l'importation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Comme les années précédentes, les dépenses d’investissement exécutées en 2021 sont largement inférieures à la prévision initiale, dans une proportion moindre néanmoins que pour l’exercice 2020. Pour les AE, cet écart est de - 65 M€ en 2021 contre - 86 M€ en 2020 ; pour les CP, il est de - 47 M€ en 2021 (soit 26 % des crédits ouverts en LFI) contre - 67,9 M€ en 2020.
 
@@ -533,7 +500,6 @@ Les crédits ouverts sur le titre 5 du programme 218 pour 2021 sont en diminutio
 Le montant des crédits d’investissement du programme 302 inscrits en LFI est stable par rapport à 2020 (45,7 M€ en 2021 contre 46,5 M€ en 2020). Néanmoins, tandis que la sous-exécution s’établissait à 8,1 M€ en 2020 (- 17,5 %), elle s’accroît en 2021 pour atteindre 11,8 M€ (- 25,7 %). Cet écart s’explique, d’une part, par le report d’un investissement de 6 M€ concernant les vedettes garde-côtes et, d’autre part, par la dépense exécutée sur le titre 3 de crédits informatiques initialement budgétés sur le titre 5, comme la Cour l’avait déjà constaté en 2020.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 37 -->
 
 La sous-exécution des dépenses d’investissement de la mission en CP par rapport aux crédits ouverts en LFI, déjà observée les années précédentes en 2020 (- 70,1 M€ pour la mission, dont - 52,4 M€ pour le 218, - 8,1 M€ pour le 302, - 7,3 M€ sur le 156), en 2019 (- 47,3 M€ pour la mission soit - 40,1 M€ pour le 218, - 17,6 M€ pour le 302) et en 2018 (- 62 M€ pour la mission soit - 24,1 M€ pour le 218, - 8 M€ pour le 156, - 24,5 M€ pour le 302) est à nouveau observée en 2021 (- 47 M€ pour la mission). Elle est moins fréquente pour le programme 156, plus souvent concerné par une sur-exécution des dépenses de titre 5 (+ 13,7 M€ en 2019).
 
@@ -544,7 +510,6 @@ Les services des responsables de programme de la mission expliquent construire l
 Les dépenses d’intervention exécutées en 2021 s’élèvent à 99,8 M€, soit près de 1 % des crédits consommés de la mission. Elles sont constituées presque exclusivement de dépenses contraintes (dites « de guichet », dont le versement présente un caractère automatique dès lors que les conditions pour en bénéficier sont remplies) et non discrétionnaires. Elles sont supérieures à leur niveau de 2020 à périmètre constant (99,2 M€ en exécution mais 90,6 M€ après retraitement des données du programme 148), comme le montre le graphique ci-dessous.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : les dépenses d’intervention de la mission GFP (CP, périmètre constant, en M€)
 
@@ -579,7 +544,6 @@ La crise sanitaire en 2020 a bouleversé le fonctionnement du dispositif, en par
 [^39]: 39 Décret n° 2018-561 du 29 juin 2018 portant création d'une remise transitoire en faveur des débitants de tabac.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 39 -->
 
 Ces variations importantes ont mécaniquement gonflé le montant de remise transitoire dû aux buralistes en 2021. Cette aide, initialement budgétée à hauteur de 12 M€ en AE et CP, a été exécutée à hauteur de 27 M€ en raison de la prise en compte, conformément au décret, du chiffre d’affaires de l’année précédente, soit de 2020. Cette configuration très favorable pour les buralistes a perduré sur les trois premiers trimestres de l’année 2021, avant qu’un décret modificatif n’indexe le montant des aides du dernier trimestre 2021 (versé en janvier 2022) au chiffre d’affaires 201940. Cette sur-exécution a été financée par une moindre dépense sur d’autres aides aux buralistes et une ouverture de crédits à hauteur de 4,8 M€ en AE et 4,7 M€ en CP en LFR 2.
 
@@ -594,7 +558,6 @@ Les charges à payer, qui résultent des engagements ayant donné lieu à la con
 [^40]: 40 Décret n° 2021-1272 du 29 septembre 2021 modifiant le décret n° 2018-561 du 29 juin 2018 portant création d'une remise transitoire en faveur des débitants de tabac.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t194 pages=40 -->
 - **Titre** : Tableau n° 3 : charges à payer par programme (en M€)
@@ -616,7 +579,6 @@ Les charges à payer, qui résultent des engagements ayant donné lieu à la con
 L’état des engagements non couverts par des paiements en fin d’exercice a augmenté de 42,5 M€ entre 2020 et 2021 à périmètre constant, pour atteindre 1 128,3 M€. Comme en 2020, cette hausse s’explique par la progression des restes à payer sur le programme 156, qui correspond principalement à l’engagement de nouveaux projets informatiques permis par la trajectoire financière fixée dans le contrat d’objectifs et de moyens de la DGFiP. Elle s’explique aussi, mais dans une moindre mesure que l’année précédente, par l’engagement de marchés pluriannuels contractés en raison de la crise sanitaire (nettoyage et gardiennage, notamment). À l’inverse, la diminution des restes à payer se poursuit en 2021 sur le programme 218 en raison notamment des améliorations apportées sur la chaîne de la dépense.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 41 -->
 
 <!-- tableau id=p041-t194 pages=41 -->
 - **Titre** : Tableau n° 4 : restes à payer en fin d’exercice (en M€)
@@ -640,7 +602,6 @@ L’état des engagements non couverts par des paiements en fin d’exercice a a
 [^41]: 41 41,3 M€ de dépenses supplémentaires contre 37,6 M€ de moindres dépenses, soit un coût net de 3,7 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 # Chapitre II. Points d’attention par programme42
 
@@ -655,7 +616,6 @@ Avec près de 3 400 implantations locales43, la DGFiP dispose de l’un des rés
 [^42]: 42 Hors aspects liés à la crise sanitaire évoqués dans la 1ère partie de la NEB. 43 Auxquelles s’ajoute une présence ponctuelle dans 400 lieux tiers (maisons de services au public, permanence en mairie), soit 3 800 points de contact au total. Il est à noter que la DGFiP a renforcé en parallèle son engagement au sein du réseau « France services ». 44 Cour des comptes, La DGFiP dix ans après la fusion, juin 2018.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 43 -->
 
 ###### Graphique n° 13 : nombre de postes comptables fermés à la DGFiP entre 2012 et 2020
 
@@ -692,7 +652,6 @@ Ce premier exercice a vu la fermeture de 651 postes comptables, avec pour contre
 [^45]: 45 Particuliers, entreprises, collectivités et hôpitaux. 46 Au sein d’une structure de la DGFiP ou au sein d’une structure mutualisée, par exemple au sein du réseau France Services.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Dans une logique d’aménagement du territoire, la réorganisation du réseau territorial de la DGFiP s’est également traduite par la création en 2021 de 21 services relocalisés dotés de près de 500 emplois redéployés par transfert d’emplois situés en Île-de-France et dans les grandes métropoles régionales vers des territoires ruraux et péri-urbains. Ce processus se poursuivra jusqu’en 2026 pour relocaliser plus de 2 500 emplois dans 66 villes de province.
 
@@ -707,7 +666,6 @@ Deux ans après sa mise en œuvre, le bilan du PAS est jugé satisfaisant tant p
 En complément de cette évolution, la déclaration automatique des revenus a permis, en 2021, de simplifier les formalités déclaratives des plus de 11 millions d’usagers pour lesquels l’administration détient l’ensemble 47 Cour des comptes, La mise en œuvre du prélèvement à la source, janvier 2022. 48 Le taux de civisme fiscal des employeurs (déclarations effectivement déposées rapportées aux déclarations attendues) s’élève à 97,4 %, soit un taux de défaillance de 2,6 %.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 45 -->
 
 des informations nécessaires à la déclaration de revenus, qui constituait donc une formalité inutile. La DGFiP poursuit sa réflexion pour étendre le périmètre des informations pré-remplies dans la déclaration et ainsi permettre à davantage d’usagers de profiter de la déclaration automatique.
 
@@ -722,7 +680,6 @@ Ainsi, pour la première fois depuis 2016, le plafond d’emplois autorisé sur 
 [^49]: 49 PLAT consacré à la lutte contre le financement et à la collecte de renseignement (PLAT 1) et à la sécurisation des frontières (PLAT 2).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : évolution de l’exécution du plafond d’emplois du programme 302 (en ETPT)
 
@@ -762,7 +719,6 @@ Pour faire face aux conséquences du Brexit, la DGDDI a obtenu 700 ETP suppléme
 En 2021, les services de la DGDDI ont été plus particulièrement mobilisés sur l’accompagnement des différents acteurs concernés par le Brexit (services douaniers, opérateurs et particuliers) pour résoudre les difficultés rencontrées, ceci dans la continuité des travaux préparatoires menés durant la période de transition. Outre les actions de sensibilisation réalisées en lien avec de nombreux partenaires nationaux ainsi que ses homologues européens, la DGDDI a fait évoluer le volet informatique du système de « frontière intelligente » mis en place, conduit des travaux pour déterminer les modalités de contrôle pertinentes et communiqué à destination du grand public sur les formalités à effectuer par les voyageurs.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 47 -->
 
 ##### B. La signature du contrat pluriannuel d’objectifs et de moyens de la Douane
 
@@ -777,7 +733,6 @@ Dans le même temps, la douane poursuit son projet de valorisation des données 
 [^50]: 50 Prévu par l’article 184 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 (modifié par l’article 161 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 qui a ajouté la TICPE aux impôts transférés à la DGFiP), ce transfert concerne, au total, 11 impositions transférées à la DGFiP entre 2019 et 2024. Parmi celles-ci figurent la TGAP (en 2019 et 2020), la TVA sur les produits pétroliers (en 2021), les accises sur les tabacs et alcools (en 2024) ainsi que la TICPE (en 2024). Ce transfert représente 82 des 85,1 Md€ perçus par la DGDDI (données 2019). 51 Auxquels s’ajoutent 54 ETPT transférés vers la direction des affaires maritimes, soit 198 ETPT budgétaires transférés en 2022 au titre du transfert des missions fiscales de la DGDDI. 52 Projet Développement de la Donnée en Douane.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le réseau comptable de la DGDDI, constitué de onze recettes interrégionales, de cinq recettes régionales en outre-mer et de deux postes comptables particuliers (la trésorerie générale de la douane (TGD) et la recette de la direction) est le résultat d’une évolution significative au cours des années récentes en application notamment du plan stratégique « Douane 2018 »53. La DGDDI précise que les évolutions pour 2022 et au-delà ne sont pas encore précisément définies bien qu’une réflexion soit engagée pour repenser dans son ensemble l’organisation de la perception des recettes non transférées, afin de disposer à terme d’un réseau comptable efficient et répondant aux contraintes opérationnelles propres à la douane.
 
@@ -796,7 +751,6 @@ Pour répondre aux enjeux fixés dans la feuille de route du programme Action pu
 [^53]: 53 Les recettes interrégionales sont la résultante d’un resserrement du dispositif qui comprenait une quarantaine de recettes régionales.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 49 -->
 
 À partir de 2022, les crédits du CISIRH et de la DITP ainsi que les crédits de titre 2 de la DGAFP seront rattachés aux programmes 148 Fonction publique (pour les crédits hors titre 2) et 368 Conduite et pilotage de la transformation et de la fonction publique (pour les crédits du titre 2), tous deux rattachés à la mission Transformation et fonction publiques. L’exercice 2022 devrait être marqué par la finalisation du contrat d’objectifs et de moyens du CISIRH55 et le développement du SI décisionnel s’appuyant sur RenoiRH.
 
@@ -807,7 +761,6 @@ Compte tenu de son poids au sein de la mission et de la composition de ses dépe
 [^54]: 54 En outre, 4 ETPT sont mis à la disposition du CISIRH par le MENJS. 55 RenoiRH et les autres projets développés par le CISIRH représentent pour ce dernier un coût d’environ 15 M€. Le COM devrait permettre de préciser le modèle de financement de RenoiRH, qui repose encore essentiellement sur les crédits du programme 218, en vue de faire participer les utilisateurs au financement des projets menés par le CISIRH pour leur compte. 56 Selon les informations communiquées, indépendamment du passage à la nouvelle solution S/4HNA, la mise à jour du socle technique du SI Chorus coûte 5 M€ par an, un montant qui pourrait s’élever à 8 M€ en cas de nécessité de maintenance renforcée face à l’obsolescence de l’outil.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### IV. Le rapprochement des indicateurs de performance des programmes 156 et 302
 
@@ -828,7 +781,6 @@ Les travaux d’harmonisation menés ont conduit à unifier, dès le PAP 2018, l
 [^57]: 57 Coûts de collecte des recettes, efficacité du recouvrement fiscal et civisme fiscal des entreprises. 58 Cour des comptes, Recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances, référé, 19 juillet 2017.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 51 -->
 
 La DGFiP et DGDDI ont travaillé ensemble sur l’indicateur mesurant le civisme fiscal des entreprises. Ce travail conjoint a abouti en 2019 à l’inscription, dans le PAP 2020 de la mission, d’un nouvel indicateur au sein du programme 302, « taux de recouvrement dans l’année des créances non contentieuses des professionnels », en remplacement de l’indicateur « indice de civisme fiscal ». Son mode de calcul a évolué pour se rapprocher de celui de l’indicateur équivalent au sein du programme 156, « taux brut de recouvrement des impôts des professionnels (hors contrôle fiscal) », remonté au niveau de la mission.
 
@@ -837,7 +789,6 @@ Les modes de calcul utilisés par la DGFiP et la DGDDI restent légèrement dive
 Dans le PAP 2022 de la mission, l’indicateur « taux de recouvrement des créances non contentieuses » est supprimé car « il affichait depuis plusieurs années des résultats proches de 100 % et démontrait ainsi la maturité du dispositif ». Devenue obsolète, la recommandation de la Cour appelant à la convergence de cet indicateur avec celui du programme 156 n’est pas reconduite.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 # Chapitre III. Moyens consacrés par l’état à la politique de gestion des finances publiques
 
@@ -856,7 +807,6 @@ En conséquence, le coût global de ces dépenses fiscales a connu une augmentat
 [^59]: 59 Article 199 quater B du code général des impôts. 60 La DGFiP note une augmentation de plus de 10 % du nombre de foyers fiscaux bénéficiaires : 205 955 en 2020 contre 186 142 en 2019. 61 Applicable à compter de l’imposition des revenus 2020, cette réforme permet d’alléger la cotisation d’IR des foyers fiscaux imposés dans les deux premières tranches du barème (hors tranche à taux zéro), avant imputation des réductions d’impôt. 62 La DF n° 730225 Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés, a été renumérotée DF n° 710109 et renommée Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion en 2020. 63 Article 298 sexdecies du code général des impôts.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 53 -->
 
 <!-- tableau id=p053-t206 pages=53 -->
 - **Titre** : Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la mission 2017-2021 (M€)
@@ -880,7 +830,6 @@ Aucun opérateur ni taxe affectée ne sont rattachés à la mission.
 Il n’existe pas de fonds sans personnalité juridique sur la mission.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### IV. Le financement des programmes de la mission par les différents fonds et plans
 
@@ -899,7 +848,6 @@ Les projets portés par la DGFiP et la DGDDI bénéficient également de finance
 La dépense totale est composée à hauteur de 98 % de crédits budgétaires. En l’absence de taxes affectées et de fonds sans personnalité juridique, seules deux dépenses fiscales complètent les crédits budgétaires pour un montant de 195 M€. La dépense totale représente donc 10,3 Md€ en 2021, soit un montant légèrement inférieur à celui de 2020 à périmètre courant (10,4 Md€) mais supérieur à périmètre constant (10,2 Md€) après retraitement des dépenses du programme 148. À l’exception de 2021 et 2017, les dépenses ont baissé chaque année.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 55 -->
 
 ###### Graphique n° 15 : dépense budgétaire et fiscale - 2014-2021 (périmètre courant, en Md€)
 

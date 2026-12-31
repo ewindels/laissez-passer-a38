@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 ## ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -60,7 +59,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 2 Rapport d’activité 2020 – 2021 de l’APE -->
 
 « Le rôle de l’État est de protéger un certain nombre de secteurs stratégiques, c’est un impératif de souveraineté économique pour notre pays »
 
@@ -83,7 +81,6 @@ Et le rôle de l’État est aussi de protéger les entreprises. Nous les avons 
 L’État doit, en revanche, mieux allouer ses ressources en se désengageant ou réduisant ses participations dans certaines entreprises non stratégiques. Nous l’avons fait avec La Française des Jeux, en novembre 2019. L’ouverture du capital de la FDJ aux investisseurs particuliers a permis à plus de 500 000 Français de soutenir sur un temps long, une entreprise qui fait partie de leur quotidien. La privatisation de la FDJ a constitué une étape décisive dans le retour des particuliers vers la Bourse. En 2020, un nombre croissant de 400 000 nouveaux investisseurs, plus jeunes et plus actifs, a permis de confirmer l’orientation de l’épargne des Français vers l’économie et les entreprises. Ceci, grâce à des outils comme les PEA et les PEA-PME, dont l’accès a été assoupli par la loi PACTE.
 
 <!-- p. 6 -->
-<!-- entete-page: 4 Rapport d’activité 2020 – 2021 de l’APE -->
 
 Trois fonds sectoriels ont également été créés, dans lesquels l’État a contribué directement à hauteur de 400 M€ : le Fonds aéronautique, le Fonds Avenir Automobile 2 et le Fonds France nucléaire, pour soutenir et accompagner ces trois filières. Pour compléter ces dispositifs, un Fonds de transition, doté de 3 Md€, a été mis en place pour intervenir sous forme de prêts, de quasi-fonds propres et de fonds propres, par une politique de sur-mesure, auprès d’entreprises encore en situation de fragilité à la sortie de la crise.
 
@@ -118,7 +115,6 @@ Le compte de l’APE (le compte d’affectation spéciale) s’est vu mettre à 
 ###### Nous avons continué d’intervenir en 2021 en ce sens notamment en
 
 <!-- p. 8 -->
-<!-- entete-page: 6 Rapport d’activité 2020 – 2021 de l’APE -->
 
 transformant notre prêt d’actionnaire consenti à Air France - KLM en titres subordonnés et en souscrivant à une augmentation de capital de la compagnie en avril 2021.
 
@@ -212,7 +208,6 @@ Société cotée Société non-cotée Énergie Services &Finance Industrie Trans
 Au sein de chaque secteur, la taille des cercles est proportionnelle à la part de l’État dans la capitalisation boursière pour les entreprises cotées (pleins) et dans la valeur des capitaux propres pour les entreprises non cotées (vides).
 
 <!-- p. 12 -->
-<!-- entete-page: 10 Rapport d’activité 2020 – 2021 de l’APE -->
 
 # PANORAMA GÉNÉRAL
 
@@ -236,7 +231,6 @@ Panorama général 11
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 12 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ## Missions et doctrine
 
@@ -323,7 +317,6 @@ Parmi les 20 premières sociétés du portefeuille, 10 d’entre elles ont une g
 2  –  La loi n°2019-486 du 22 mai 2019, dite loi PACTE, a habilité le Gouvernement à transposer la directive UE 2017/828 du 17 mai 2017, modifiant la directive 2007/36 en vue de promouvoir l’engagement à long terme des actionnaires (SRD II). L’ordonnance n°2019-1234 du 27 novembre 2019 complétée par le décret n° 2019-1235 du même jour a transposé la directive 2007/36.
 
 <!-- p. 16 -->
-<!-- entete-page: 14 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### La nomination des dirigeants et administrateurs
 
@@ -398,7 +391,6 @@ Regroupées en quatre directions de participations, les équipes en charges du s
 ###### Énergie
 
 <!-- p. 18 -->
-<!-- entete-page: 16 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ## 83 entités relevant du périmètre de l’Agence des participations de l’État
 
@@ -565,7 +557,6 @@ La liste ci-dessus correspond aux sociétés à participation publique ou établ
 Par ailleurs, la liste comprend les participations détenues via une holding transparente dont la totalité du capital est détenu par l’État (ex. KNDS NV détenue via GIAT Industries)
 
 <!-- p. 20 -->
-<!-- entete-page: 18 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ## Chiffres clés
 
@@ -636,7 +627,6 @@ Plus généralement, le taux de féminisation de l’ensemble des conseils d’a
 - souscription à 30 000 titres super subordonnés à durée indéterminée (TSDI) émis par la société Air France-KLM pour 3 000 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 20 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ## Faits marquants
 
@@ -679,7 +669,6 @@ Renault Group présente son nouveau plan stratégique : « Renaulution ».
 La construction par Areva d’un réacteur nucléaire EPR à Olkiluoto en Finlande (projet OL3) a franchi une étape déterminante en mars 2021 avec l’autorisation délivrée par STUK, l’autorité de sûreté nucléaire finlandaise, de procéder au chargement du combustible nucléaire dans le réacteur. Cette étape constitue le premier chargement de combustible nucléaire dans un EPR européen et renforce la crédibilité de la filière électronucléaire française (à travers l’implication, aux côtés d’Areva, des équipes d’EDF et de Framatome notamment). Ce projet OL3 est également le fruit d’un effort collectif européen : le consortium mené par Areva et Siemens est franco-allemand, tandis que le chantier est conduit en pleine collaboration avec le client finlandais TVO. Areva, Siemens et TVO ont par ailleurs conclu en juin 2021 un nouvel accord (GSA2) qui vise à sécuriser le financement de l’achèvement du projet.
 
 <!-- p. 24 -->
-<!-- entete-page: 22 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ## Faits marquants
 
@@ -722,7 +711,6 @@ Fusion des trois ports de l’axe Seine (Le Havre, Rouen, Paris) en un établiss
 Engie a annoncé fin juillet 2020, avec le soutien de l’État actionnaire, de nouvelles orientations stratégiques visant à se repositionner sur les énergies renouvelables et les infrastructures, en simplifiant l’organisation du Groupe et son implantation géographique. Ces orientations incluaient la mise sous revue stratégique d’une partie des activités dites de Solutions Clients, à faible contenu en capital, considérées comme moins étroitement liées au cœur de métier d’Engie. Dans le cadre de ces orientations stratégiques, Engie a annoncé le 1er juillet 2021 la création d’Equans, nouvelle entité autonome au sein d’Engie. Avec 74 000 employés dans 17 pays et un chiffre d’affaires annuel de plus de 12 Md€, Equans est un nouveau leader mondial des services multi-techniques, destiné à un fort développement sur des marchés en croissance. Engie a reçu le 6 septembre 2021 les premières offres non engageantes de plusieurs acquéreurs potentiels.
 
 <!-- p. 26 -->
-<!-- entete-page: 24 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ## Responsabilité sociale, sociétale et environnementale
 
@@ -789,7 +777,6 @@ L’État a souscrit le 15 décembre 2020 à une augmentation de capital de la s
 ###### 1 – ouverte sur le programme 358
 
 <!-- p. 28 -->
-<!-- entete-page: 26 Rapport d’activité 2020 – 2021 de l’APE -->
 
 de marché avec une émission totale de 2,4 Md€. Cette émission a permis au Groupe de faire face aux difficultés rencontrées à la suite du premier confinement qui a notamment fortement perturbé le programme de maintenance du parc nucléaire et la production de l’année 2020, pesant ainsi sur la notation financière de sa dette. Par cet investissement, l’État français, souscripteur à cette opération, et actionnaire majoritaire d’EDF, a démontré dans une période de crise exceptionnelle, son soutien comme actionnaire avisé à la stratégie de développement rentable du Groupe dans le cadre de la transition énergétique.
 
@@ -840,7 +827,6 @@ Le déploiement du fonds devrait s’accélérer dans les prochains mois avec la
 ###### 3 – financés par les ressources du programme 358
 
 <!-- p. 30 -->
-<!-- entete-page: 28 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ## Gestion du portefeuille
 
@@ -927,7 +913,6 @@ Panorama général 29
 Les indices sectoriels pris en compte sont le Stoxx Europe 600 Industrial Goods & Services (ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thalès), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
 
 <!-- p. 32 -->
-<!-- entete-page: 30 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Une gestion adaptée du portefeuille de l’APE, marquée par la crise sanitaire
 
@@ -1034,7 +1019,6 @@ Portefeuille APE coté hors secteur énergétique : 81,9 le 30 juin 2021
 ###### Portefeuille APE coté CAC 40 Portefeuille APE coté hors secteur énergétique
 
 <!-- p. 34 -->
-<!-- entete-page: 32 Rapport d’activité 2020 – 2021 de l’APE -->
 
 Le premier semestre 2021 se conclut sur une performance exceptionnelle des marchés actions, le CAC 40 ayant dépassé son niveau atteint pré-crise (+17,2% sur les six premiers mois de l’année 2021 contre -0,4% pour le portefeuille coté de l’APE). La séquence de reprise cyclique a été marquée
 
@@ -1102,7 +1086,6 @@ du dividende de +1,8 % en moyenne pour le portefeuille coté de l’État (+3,
 * Entre le 31 décembre 2017 et le 30 juin 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 34 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ## Synthèse des comptes combinés (2020)
 
@@ -1199,7 +1182,6 @@ Du fait de la remontée de palier des actionnaires minoritaires de Bpifrance Fin
 Ces transformations n’ont cependant pas eu d’effet sur les comptes combinés, le groupe SNCF établissant des comptes consolidés préalablement à ces opérations.
 
 <!-- p. 38 -->
-<!-- entete-page: 36 Rapport d’activité 2020 – 2021 de l’APE -->
 
 Cette opération ne remet pas en cause la nature du contrôle exercé par l’EPIC Bpifrance sur le groupe Bpifrance, ni la méthode de consolidation par mise en équivalence qui en découle.
 
@@ -1254,7 +1236,6 @@ Enfin, afin de redresser rapidement et durablement l’économie française, un 
 ###### Dans le contexte de crise sanitaire, le Gouvernement a demandé aux entreprises
 
 <!-- p. 40 -->
-<!-- entete-page: 38 Rapport d’activité 2020 – 2021 de l’APE -->
 
 dans lesquelles il détient des participations, dont l’activité et la trésorerie ont été affectées par la crise, de ne pas verser de dividende.
 
@@ -1316,7 +1297,6 @@ Le chiffre d’affaires du secteur Energie a diminué de 2,7 Md€, soit -3,7 
 EDF pour -2,3 Md€, en lien avec les effets de la crise sanitaire. Cette évolution du chiffre d’affaires concerne principalement les secteurs Italie (- 21,8 % soit -1,6 Md€),
 
 <!-- p. 42 -->
-<!-- entete-page: 40 Rapport d’activité 2020 – 2021 de l’APE -->
 
 Autres métiers (- 19,5 % soit -0,4 Md€), Dalkia (- 8,9 % soit -0,3 Md€) et le Royaume-Uni (- 1,9 % soit -0,2 Md€), avec une hausse observée sur le secteur France – Activités de production et commercialisation (+ 0,6 % soit +0,2 Md€).
 
@@ -1375,7 +1355,6 @@ Les investissements bruts du groupe RATP avant subvention s’élèvent à 1,9 M
 Le niveau des investissements de SNCF, en diminution de 1,5 Md€ par rapport à 2019, s’établit au 31 décembre 2020 à 7,2 Md€. Les principales réductions portent sur SNCF Voyageurs et SNCF Réseau, compte tenu
 
 <!-- p. 44 -->
-<!-- entete-page: 42 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### La dette financière nette diminue de 18 Md€ sur la période pour s’élever à 100 Md€ au 31 décembre 2020.
 
@@ -1506,7 +1485,6 @@ La variation des capitaux propres de la période (+7 Md€), qui passent de 110,
 * Éléments enregistrés en variation des capitaux propres sans passer par le résultat net.
 
 <!-- p. 46 -->
-<!-- entete-page: 44 Rapport d’activité 2020 – 2021 de l’APE -->
 
 # PANORAMA SECTORIEL
 
@@ -1526,7 +1504,6 @@ Panorama sectoriel 45
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 46 Rapport d’activité 2020 – 2021 de l’APE -->
 
 # ÉNERGIE
 
@@ -1551,7 +1528,6 @@ L’année 2020 a aussi été marquée par une crise économique majeure dans le
 ###### S’agissant d’Engie, l’entreprise a annoncé fin juillet 2020, avec le soutien de l’État actionnaire, de nouvelles orientations
 
 <!-- p. 50 -->
-<!-- entete-page: 48 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### edf.fr
 
@@ -1634,7 +1610,6 @@ Le résultat net de RTE s’établit en 2020 à 521 M€, en baisse de 160 M€ 
 Lancée en 2019, l’étude de RTE « Futurs énergétiques 2050 », visant à présenter des scénarios de production et de consommation électriques permettant l’atteinte de la neutralité carbone à l’horizon 2050, s’est poursuivie en 2020. Les résultats de l’étude doivent être publiés à l’automne 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 50 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### enedis.fr
 
@@ -1711,7 +1686,6 @@ Framatome s’inscrit dans le plan Excell du groupe EDF, qui vise à permettre �
 * Framatome communique sur un EBITDA de 561 M€ en 2020. L’écart s’explique par un traitement différent de certains événements non récurrents et par certains ajustements interentreprises.
 
 <!-- p. 54 -->
-<!-- entete-page: 52 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### orano.group/fr
 
@@ -1764,7 +1738,6 @@ Les équipes d’Areva SA demeurent pleinement mobilisées pour la réussite de 
 D’autre part, les négociations conduites entre TVO (maître d’ouvrage), et le consortium formé par Areva et Siemens (maître d’œuvre) ont permis d’aboutir à la signature, le 2 juin 2021, d’un avenant à l’accord transactionnel global conclu en 2018, qui doit permettre d’assurer le financement du projet OL3 jusqu’à l’achèvement du chantier, prévu en 2022. Ce nouvel accord a fait l’objet d’une homologation par le Tribunal de commerce de Nanterre le 18 juin 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: 54 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### engie.com
 
@@ -1843,7 +1816,6 @@ S’agissant de la division Alliages Haute Performance, l’exercice 2020 a ét�
 En Indonésie, le démarrage de l’activité d’exploitation du gisement de nickel de Weda Bay a permis la production de 3,4 Mt de minerai de nickel en 2020, l’usine métallurgique de production d’alliages de nickel ayant atteint sa
 
 <!-- p. 58 -->
-<!-- entete-page: 56 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### groupe-lfb.com
 
@@ -1874,7 +1846,6 @@ Le LFB a obtenu, le 1er avril 2020, l’enregistrement aux Etats-Unis de son mé
 Énergie 57
 
 <!-- p. 60 -->
-<!-- entete-page: 58 Rapport d’activité 2020 – 2021 de l’APE -->
 
 # INDUSTRIE
 
@@ -1899,7 +1870,6 @@ Luca De Meo a pris, en juillet 2020, la direction de Renault, alors pleinement t
 ###### * Conseil pour la recherche aéronautique civile
 
 <!-- p. 62 -->
-<!-- entete-page: 60 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### airbus.com
 
@@ -1978,7 +1948,6 @@ Si le Groupe est aujourd’hui dans une position solide, pour 2021, Safran s’a
 ###### * Groupement des industries françaises aéronautiques et spatiales
 
 <!-- p. 64 -->
-<!-- entete-page: 62 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### thalesgroup.com
 
@@ -2057,7 +2026,6 @@ Le deuxième semestre 2020 a fait état d’une meilleure résilience, marquée 
 Renault a fait le choix de communiquer sur des objectifs à fin 2023, en visant un retour à une marge de l’automobile supérieure à 3%, un free cash flow cumulé de 2021 à 2023 de l’ordre de 3 Md€ et un niveau d’investissements et dépenses de R&D à environ 8% du chiffre d’affaires.
 
 <!-- p. 66 -->
-<!-- entete-page: 64 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### naval-group.com
 
@@ -2132,7 +2100,6 @@ Malgré la crise qui a touché le secteur de la croisière du fait des restricti
 Dans le domaine militaire, l’entreprise a reçu commande de quatre Bâtiments Ravitailleurs de Force destinés à la Marine nationale, dont la construction a été lancée en mai 2020. Par
 
 <!-- p. 68 -->
-<!-- entete-page: 66 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### knds.com
 
@@ -2201,7 +2168,6 @@ Ce maintien des compétences passe également par le nucléaire civil, où Techn
 2020 a été une année marquante pour la propulsion nucléaire française. La cérémonie de réception du nouveau sous-marin nucléaire d’attaque Suffren le 6 novembre 2020 a ainsi marqué le succès des essais à la mer de ce premier de série (les 5 exemplaires suivants étant à différents stades d’assemblage), tandis que les essais en puissance du réacteur d’essais au sol (RES) ont été poursuivis. L’année a aussi été marquée par l’annonce, le 8 décembre, par le président de la République du choix d’une propulsion nucléaire pour le successeur du porte-avions Charles de Gaulle et la signature, fin décembre, par les industriels Naval Group
 
 <!-- p. 70 -->
-<!-- entete-page: 68 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### snpe.com
 
@@ -2260,7 +2226,6 @@ L’année a toutefois été beaucoup plus compliquée pour le site historique d
 Si la commande de l’État (36 M€) est en baisse de 7 % par rapport à 2019 et les exportations de monnaies courantes étrangères n’atteignent qu’un niveau moyen (19 M€), inférieur de 38 % au record historique de 2019, les monnaies de collection parviennent à conserver le même niveau qu’en 2019 (45,9 M€ contre 46 M€) et 2018 (45,5 M€) avec le succès des nouvelles collections numismates et les ventes des collections traditionnelles qui continuent de progresser. Enfin, les ventes directes et le chiffre d’affaires réalisé via le site internet de l’entreprise ont progressé, signes de la modernisation de ses canaux de distribution.
 
 <!-- p. 72 -->
-<!-- entete-page: 70 Rapport d’activité 2020 – 2021 de l’APE -->
 
 # SERVICES ET FINANCE
 
@@ -2285,7 +2250,6 @@ La Poste a assuré durant la crise la continuité de ses missions de service pub
 Au cours de cette année, la direction Services et Finance a poursuivi la rationalisation de son périmètre. L’État a vendu le 30 septembre 2020 sa participation majoritaire dans la banque publique SFIL à la Caisse des Dépôts, parachevant ainsi la constitution du Grand Pôle Financier Public annoncé en 2018 par le ministre de l’Économie, des Finances et de la Relance. En mai 2021, la société de gestion immobilière Sovafim a été rebaptisée Agence de Gestion de l’Immobilier de l’État (AGILE) et sera désormais suivie par la direction de l’immobilier de l’État. Elle reste détenue à 100 % par l’État. Enfin, Dexia a poursuivi la mise en œuvre de sa stratégie de réduction de son bilan.
 
 <!-- p. 74 -->
-<!-- entete-page: 72 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### bpifrance.fr
 
@@ -2348,7 +2312,6 @@ La Poste est devenue en 2021 une entreprise à mission et prend des engagements 
 Le ratio dette nette / EBITDA ajusté a fortement augmenté sur l’année, passant de 4,1x en décembre 2019 à 7,1x en décembre 2020 (ce qui correspond à une augmentation de la dette nette de 2,4 Md€), dans le contexte de la politique de croissance externe menée par La Poste.
 
 <!-- p. 76 -->
-<!-- entete-page: 74 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### orange.fr
 
@@ -2413,7 +2376,6 @@ Le plan stratégique à 2025 réaffirme l’ambition de FDJ de transformer son m
 La digitalisation de l’offre de FDJ poursuit son cours, et permet un maintien d’un niveau élevé de performance, malgré les fermetures des points de vente qui ont affecté l’activité. FDJ a accompagné son réseau de 30 000 détaillants au travers de la crise, avec la mise en place de mesures de soutien comme la suspension ou l’assouplissement des prélèvements, en fonction de la situation des points de vente.
 
 <!-- p. 78 -->
-<!-- entete-page: 76 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### dexia.com
 
@@ -2478,7 +2440,6 @@ France Télévisions a également porté un plan de soutien à la production ind
 Afin d’assurer la continuité pédagogique dans le contexte de fermeture des écoles, France 4 a réorienté en deux semaines sa programmation vers un axe pédagogique, devenant ainsi « la plus grande salle de classe de France ». Dans le contexte du confinement et de la fermeture des salles obscures, le groupe a renforcé son offre de cinéma – dont il est resté en 2020 le premier financeur gratuit – notamment en soirée et les week-ends. Face à la crise du secteur culturel et la fermeture des lieux de spectacle, France Télévisions a proposé dès avril un spectacle vivant par semaine en première partie de soirée.
 
 <!-- p. 80 -->
-<!-- entete-page: 78 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### radiofrance.fr
 
@@ -2547,7 +2508,6 @@ L’année a également été marquée par la montée en puissance d’ARTE Édu
 Le numérique continue sa forte croissance grâce à l’adaptation des offres aux nouveaux usages. Sur la plateforme arte.tv (qui rassemble replay et nombreux programmes originaux), le nombre de vidéos vues s’est élevé en 2020 à 40,1 millions par mois, ce qui correspond à une progression de +178 % par rapport à 2017. Au total, l’offre numérique affiche en 2019 une moyenne de 136,3 millions de vidéos vues/mois, soit une hausse de + 50% par rapport à 2019.
 
 <!-- p. 82 -->
-<!-- entete-page: 80 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### francemediasmonde.com
 
@@ -2618,7 +2578,6 @@ La Semmaris est un acteur clé de la chaîne agro-alimentaire française et trav
 Malgré l’impact de la crise, le chiffre d’affaires demeure en progression de 2,4 % en 2020. Le résultat d’exploitation est en baisse de 11 %, à 24,5 M€. Le résultat net s’établit à 14,1 M€, en baisse de 15,3 %. Les flux nets de trésorerie générés par l’activité s’élèvent à 54,8 M€, en croissance de 2,6 %. La  dette  financière nette de la trésorerie s’établit à 51,7 M€ au 31 décembre 2020 avec un levier financier à 0,5x. La société a poursuivi son plan « Rungis 2035 » pour densifier le Marché et renforcer son attractivité (parcours usager, digitalisation, nouvelles tendances de consommation…) et a investi 64,8 M€ sur l’année.
 
 <!-- p. 84 -->
-<!-- entete-page: 82 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### ingroupe.com
 
@@ -2653,7 +2612,6 @@ IN Groupe a également signé le renouvellement pour 10 ans de la convention ave
 Services et Finance 83
 
 <!-- p. 86 -->
-<!-- entete-page: 84 Rapport d’activité 2020 – 2021 de l’APE -->
 
 # TRANSPORTS
 
@@ -2684,7 +2642,6 @@ Le Gouvernement a annoncé la suspension du projet de privatisation d’Aéropor
 Le transport terrestre a également été profondément marqué par cette crise. La SNCF, devenue au 1er janvier 2020 une société anonyme et un groupe intégré à la
 
 <!-- p. 88 -->
-<!-- entete-page: 86 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### parisaeroport.fr
 
@@ -2769,7 +2726,6 @@ Au premier semestre 2021, le CA s’élève à 4,9 Md€, l’EBITDA à -0,9 Md�
 ###### En 2021, l’État français a réaffirmé son soutien à Air France-KLM et à Air France en
 
 <!-- p. 90 -->
-<!-- entete-page: 88 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### sncf.com
 
@@ -2840,7 +2796,6 @@ Le premier semestre 2021 a été l’occasion de conclure le nouveau contrat d�
 Le développement des activités du groupe RATP en dehors de son périmètre historique, notamment via les contrats gagnés par RATP DEV, contribue à promouvoir une culture concurrentielle au sein du Groupe tout en valorisant ses missions de service public.
 
 <!-- p. 92 -->
-<!-- entete-page: 90 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### haropaports.com
 
@@ -2909,7 +2864,6 @@ Enfin, le GPMM a adopté son projet stratégique pour les années 2020 à 2024 d
 Le chiffre d’affaires du GPMM est en baisse de 14 % à 145 M€, sous l’influence de la diminution des droits de ports de 19,51 % (73,8 M€). Les redevances domaniales ne baissent que de 2,23 % (52,7 M€) et les recettes de réseaux de 1,47 % (12,3 M€). L’excédent brut d’exploitation chute à 35,3 M€ en baisse de 20,1 M€ à cause de la perte de chiffre d’affaires. La CAF se dégrade de plus de 50 % passant de 54,6 M€ à 25,2 M€. La dette financière nette d’élève à 136 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 92 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### dunkerque-port.fr
 
@@ -2976,7 +2930,6 @@ Depuis le début de la crise sanitaire en 2020, les deux infrastructures ont ét
 SFTRF a présenté en 2020 un compte de résultat dégradé  par rapport à l’exercice précédent mais qui demeure positif avec un résultat net de 24,8 M€ (contre 35,1  M€ en 2019). Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrées, la première étant structurellement moins rentable depuis la création de l’autoroute A43, en comparaison à la concession du tunnel frontalier. La société demeure aussi endettée, avec une dette totale
 
 <!-- p. 96 -->
-<!-- entete-page: 94 Rapport d’activité 2020 – 2021 de l’APE -->
 
 # ANNEXES
 
@@ -3003,7 +2956,6 @@ Annexe 8 128 Effectifs par entreprise et par secteur
 Annexe 9 129 L’équipe dirigeante
 
 <!-- p. 98 -->
-<!-- entete-page: 96 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p098-t216 pages=98 -->
 - **Titre** : Annexe 1 Participations directes de l’État (en M€)
@@ -3081,7 +3033,6 @@ Annexes 97
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 98 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Annexe 2
 
@@ -3153,7 +3104,6 @@ Annexes 99
 ###### * société cotée
 
 <!-- p. 102 -->
-<!-- entete-page: 100 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p102-t133 pages=102 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3247,7 +3197,6 @@ Commissaires aux comptes Ernst & Young, KPMG, KPMG Date de renouvellement ou de
 ###### * société cotée
 
 <!-- p. 104 -->
-<!-- entete-page: 102 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p104-t133 pages=104 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3327,7 +3276,6 @@ Annexes 103
 ###### * société cotée
 
 <!-- p. 106 -->
-<!-- entete-page: 104 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p106-t133 pages=106 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3397,7 +3345,6 @@ Annexes 105
 ###### * société cotée
 
 <!-- p. 108 -->
-<!-- entete-page: 106 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p108-t133 pages=108 -->
 | Entreprise |  | Administrateurs | Autres participants |
@@ -3471,7 +3418,6 @@ Annexes 107
 ###### * société cotée
 
 <!-- p. 110 -->
-<!-- entete-page: 108 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p110-t133 pages=110 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3545,7 +3491,6 @@ Annexes 109
 ###### * société cotée
 
 <!-- p. 112 -->
-<!-- entete-page: 110 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p112-t133 pages=112 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3624,7 +3569,6 @@ Annexes 111
 ###### * société cotée
 
 <!-- p. 114 -->
-<!-- entete-page: 112 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p114-t133 pages=114 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3681,7 +3625,6 @@ Annexes 113
 ###### * société cotée
 
 <!-- p. 116 -->
-<!-- entete-page: 114 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Annexe 3
 
@@ -3739,7 +3682,6 @@ Annexes 115
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 116 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- p. 119 -->
 
@@ -3760,7 +3702,6 @@ Annexes 117
 (*7) Sur proposition du président-directeur général, dans le contexte de la crise du Covid-19, le Conseil d’administration a approuvé, lors de sa réunion du 23 juillet 2020, une réduction de sa rémunération fixe annuelle par solidarité avec les employés du Groupe affectés par des mesures de chômage partiel. Sa rémunération fixe annuelle 2020 s’est ainsi élevée à 784 000 € au lieu de 800 000€.
 
 <!-- p. 120 -->
-<!-- entete-page: 118 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Annexe 4
 
@@ -3832,7 +3773,6 @@ Annexes 119
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 120 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Annexe 5
 
@@ -3927,7 +3867,6 @@ Annexes 121
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 122 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- p. 125 -->
 
@@ -3959,7 +3898,6 @@ Annexes 123
 ###### *au 30 juin 2021
 
 <!-- p. 126 -->
-<!-- entete-page: 124 Rapport d’activité 2020 – 2021 de l’APE -->
 
 <!-- tableau id=p126-t146 pages=126 -->
 - **Titre** : Emplois
@@ -4066,7 +4004,6 @@ Annexes 125
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 126 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2021 (50 entreprises)
 
@@ -4153,7 +4090,6 @@ Annexes 127
 ###### Exclues: SOFEMA, Sofresa, SNCM, SIMOSELLE, Chemins de fer du Luxembourg, AREA,Dassault Aviation, Casino Aix les bains, Airbus DS Holding, Airbus DS Geo, GEAST, Nexter, Safran Ceramics, Arianegroup SAS, Solinter holding
 
 <!-- p. 130 -->
-<!-- entete-page: 128 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Annexe 8
 
@@ -4228,7 +4164,6 @@ Il devient en 1997, directeur général du groupe La Poste. En décembre 2000, i
 Elle est titulaire d’un diplôme d’études approfondies (DEA), ancienne élève de l’Ecole polytechnique (1997), diplômée de l’Ecole nationale supérieure des Ponts et Chaussées.
 
 <!-- p. 132 -->
-<!-- entete-page: 130 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Charles Sarrazin
 
@@ -4303,7 +4238,6 @@ Claire Vernet-Garnier est responsable du pôle Finance de l’agence depuis avri
 ###### Vincent Le Biez est ingénieur en chef des Mines.
 
 <!-- p. 134 -->
-<!-- entete-page: 132 Rapport d’activité 2020 – 2021 de l’APE -->
 
 ###### Jérémie Gué
 

@@ -117,7 +117,6 @@ La mission ne comporte ni dépense fiscale, ni financement d’opérateurs, ni t
 [^1]: 1 Dénommée Commission du contentieux du stationnement payant (CCSP) jusqu’au 31 décembre 2024.
 
 <!-- p. 10 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Mission Conseil et contrôle de l’État
 
@@ -198,7 +197,6 @@ Si le périmètre du programme 126 – Conseil économique, social et environnem
 [^2]: 2 La CNDA est ainsi organisée en 23 chambres, dont sept chambres territoriales et seize chambres au siège de la Cour à Montreuil. 3 Conformément à la loi du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, les membres ayant rejoint ou rejoignant le CESE depuis le 1er septembre 2023 cotisent au régime général, dont ils relèveront pour leur pension. 4 Une convention a été signée à cet effet le 23 décembre 2024 entre le CESE, la Cnav et l’Urssaf Caisse nationale.
 
 <!-- p. 12 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 S’il ne constitue pas, à la différence des assemblées parlementaires, un pouvoir public constitutionnel, le CESE jouit d’une large autonomie budgétaire et financière (décret n°2017-934 du 10 mai 2017 relatif au régime administratif et financier du CESE). Ce régime se caractérise notamment par l’absence de comptable public - ce sont le trésorier et les questeurs qui remplissent ce rôle - et de contrôle budgétaire et financier. Il reste néanmoins soumis à la majeure partie des dispositions applicables à la gestion publique. Toutefois, dans la pratique il s’écarte de ces dispositions. Ainsi, chaque année, les crédits du programme 126 sont réputés intégralement consommés, au sens de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances, dès lors qu’ils ont été virés en intégralité sur le compte au Trésor détenu par le CESE dès le début de l’exercice5, puis sur un autre compte bancaire, de manière dérogatoire au regard de l’obligation de dépôt de fonds au Trésor. Le CESE conserve ainsi l’intégralité de ses crédits, même s’ils ne sont pas dépensés. Cette situation lui permet de constituer une trésorerie, dont le solde ne remonte pas dans le budget de l’État.
 
@@ -213,7 +211,6 @@ Suivant une des recommandations formulées par la Cour des comptes dans son rapp
 [^5]: 5 Ne disposant pas de Chorus, le CESE mobilise les services du Premier ministre pour effectuer ses opérations dans le système d’information financière de l’État : en début d’année, le versement en deux opérations (T2 et HT2) de la dotation annuelle du CESE sur un compte ouvert au Trésor. 6 L’article 12 du décret du 10 mai 2017 relatif au régime administratif et financier du CESE prévoit l’établissement d’un compte annuel et sa transmission à la Cour des comptes. Il dispose par ailleurs que « les comptes du Conseil économique, social et environnemental sont soumis à une certification annuelle », sans désigner l’instance chargée de cette mission. Par un échange de lettres du 27 mai et du 20 juillet 2021, le Premier président de la Cour des comptes a accepté la demande du président du CESE qu’un magistrat de la Cour se charge de superviser cet audit annuel. 7 Cour des comptes : Le Conseil économique, social et environnemental, 2025. Recommandation n° 6 (CESE, DB, DGFIP) : Retracer toutes les opérations exécutées par le CESE dans les comptes de l’État, publier les comptes du CESE et étudier les possibilités de son intégration dans Chorus.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 11 -->
 
 Il est important que ces travaux aboutissent.
 
@@ -239,7 +236,6 @@ Il est important que ces travaux aboutissent.
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : décomposition des hypothèses de programmation de la mission (en M€)
 
@@ -265,7 +261,6 @@ Source : Cour des comptes Nota : les mesures de périmètre et de transfert corr
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 Source : Cour des comptes
 
@@ -288,7 +283,6 @@ La LFI s’établit dès lors à 599 M€ en CP contre 583,4 M€ en 2024.
 [^8]: 8 Les interprètes qui interviennent dans les chambres territoriales bénéficient d’une rémunération de 25 % supérieure à celle qui est fixée pour le siège de la CNDA et du remboursement de leur frais de déplacement.
 
 <!-- p. 16 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### 2 - Programme 164 – Cour des comptes et juridictions financières
 
@@ -315,7 +309,6 @@ En l’absence de vote de la LFI 2025 en fin d’année 2024, l’exercice budg�
 [^9]: 9 Rapport de la Cour des comptes cité en note n° 7, recommandation n° 8 (DB, CESE, SGG) : Opérer un prélèvement sur le fonds de roulement du CESE à hauteur des fonds libres d’emploi.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 #### A - Des mouvements de crédits limités
 
@@ -336,7 +329,6 @@ Le programme 164 a été concerné en 2024 par des rétablissements de crédits 
 [^10]: 10 L’article 148 de loi de finances pour 2025 relatif à la majoration des plafonds de report de crédits de paiement autorise une dérogation au plafond de l’article 15 de la LOLF pour plusieurs programmes, dont les programmes 164 et 165. 11 Le mode d’utilisation des produits issus des mandats internationaux a été négocié avec la direction du budget. Les attributions de produit permettent de financer les frais de fonctionnement hors T2 liés directement à la mission (frais de mission, loyers correspondants). Le solde apparaissant en fin d’année, constaté en sous-exécution de crédits, est reporté l’année suivante afin de financer le schéma immobilier du programme.
 
 <!-- p. 18 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le programme 126 - CESE a bénéficié de 2,97 M€ de recettes propres issues des montants perçus au titre de la valorisation du Palais d’Iéna12, destinés à financer ses dépenses d’investissement.
 
@@ -357,7 +349,6 @@ Il convient de mentionner également 0,6 M€ en titre 2 intégrés à la constr
 [^12]: 12 Des travaux ont été engagés au printemps 2025 avec la direction du budget sur une méthode de rattachement de ces recettes, permettant de concilier les dispositions légales relatives aux ressources extra-budgétaires et les besoins comptables du CESE. Jusqu’en 2023, ces recettes faisaient l’objet d’une procédure d’attribution de produits et étaient ainsi reversées au CESE sous forme de dotations. Une attribution de produits n’ayant pu être réalisée avant la clôture de l’exercice budgétaire en décembre 2023, le CESE avait opéré à son initiative un changement de méthode concernant la constatation des recettes et produits dans le budget du CESE et leur matérialisation dans le budget de l’Etat, ces ressources n’apparaissant plus comme des attributions de produits. 13 La réserve n’a pas été levée sur le titre 2 CAS Pensions pour 0,3 M€.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Le programme 126 – CESE a procédé à une mise en réserve règlementaire demandée par la direction du budget pour un montant de 0,5 M€. Le décret du 25 avril 2025 a annulé la réserve en HT2 (0,4 M€) tandis que la réserve de précaution portant sur le T2 (0,1 M€) a été dégelée en fin d’exercice 2025, permettant de financer une partie de la convention citoyenne des temps de l’enfant (CCTE).
 
@@ -379,7 +370,6 @@ Les crédits exécutés de la mission s’établissent à 790,1 M€ en AE et 86
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : de la LFI à l’exécution de la mission (CP, en M€)
 
@@ -418,7 +408,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 (*) hors reports vers 2026
 
@@ -435,7 +424,6 @@ Pour l’année 2025, les écarts entre les crédits disponibles et la consommat
 Le programme 164 – Cour des comptes et autres juridictions financières affiche un taux d’exécution des crédits disponibles de 96,2 % en AE et de 98,7 % en CP, en légère baisse par rapport à 2024 (98% en AE et 99,2 % en CP).
 
 <!-- p. 22 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’écart entre crédits T2 disponibles et crédits exécutés atteint - 3,2 M€ (dont - 3,0 M€ sur le CAS Pensions et 0,11 M€ hors CAS Pensions). Hors titre 2, le montant des crédits non consommés atteint 6,7 M€ en AE : il correspond principalement au report du renouvellement du bail de la CRC Occitanie. 99,4 % des crédits ouverts en CP ont été consommés.
 
@@ -496,7 +484,6 @@ LFI Exécution
 Source : Cour des comptes
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### Graphique n° 6 : les dépenses 2021-2025 de la mission par titre (CP en M€)
 
@@ -551,7 +538,6 @@ Source : Cour des comptes
 Elles représentent 80,8 % des dépenses de la mission (contre 79,3 % en 2024). Leur évolution traduit notamment la mise en œuvre de la réforme indemnitaire décidée dans le cadre de la réforme de la haute fonction publique et dont les textes réglementaires ont été publiés en juillet 2025.
 
 <!-- p. 24 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Dans le cadre de la réforme de l'encadrement supérieur de la fonction publique de l'État engagée en 2021, les membres du Conseil d’État, les magistrats administratifs et les magistrats des juridictions financières ont bénéficié, à compter de juillet 2025, d’une revalorisation indemnitaire consécutive à l’adhésion au régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel (RIFSEEP) régi par le décret n°2014-513 du 20 mai 2014 en vigueur pour les administrateurs de l’État.
 
@@ -572,7 +558,6 @@ En exécution, près de 1,3 M€ des crédits ouverts en LFI au titre de cette r
 Les personnels administratifs et techniques des juridictions financières ont également bénéficié de mesures catégorielles, conformément à un accord du 4 juin 2025 relatif aux rémunérations et aux carrières portant revalorisation de l’IFSE et des plafonds de CIA. Ces mesures, qui n’étaient pas inscrites en LFI et n’ont pas donné lieu à des échanges avec la DGAFP, le CBCM ou la DB, ont été appliquées avec effet au 1er janvier 2025. Elles s’élèvent à 0,8 M€ sur l’année.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Ces évolutions ont conduit à une augmentation de la masse salariale. Son financement a nécessité la levée partielle de la réserve en fin de gestion et a été facilité par des mesures de gestion individuelles, notamment de nombreux départs à la retraite, et par le report de la mise en application de la protection sociale complémentaire, dotée en LFI 2025 à hauteur de 0,7M€, à mai 2026.
 
@@ -623,7 +608,6 @@ Source : Cour des comptes
 Dans ce cadre, le schéma d’emploi fixé à - 14 ETP en LFI pour la mission a été exécuté à hauteur de – 30 ETP, en raison du rattrapage d’une sur-exécution réalisée en 2024 par le programme 164 et de plusieurs départs à la retraite au sein du CESE.
 
 <!-- p. 26 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : Tableau n° 5 : schéma d’emploi 2025 de la mission CCE (périmètre courant, en ETP)
@@ -651,7 +635,6 @@ Le schéma d’emploi exécuté est de moins 15 ETP, correspondant au rattrapage
 Le plafond d’emplois du programme 126 – CESE a été maintenu à 154 ETPT. S’écartant pour la première fois de l’engagement pris en 2022 par la Première ministre de créer un emploi supplémentaire par an jusqu’en 2027 afin de rendre possible la réforme et les ambitions du
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 CESE14, ce maintien traduit la participation nécessaire du Conseil à l’effort de maîtrise des finances publiques. Celui-ci a davantage consommé son plafond d’emplois (152 ETPT contre 151 ETPT en 2024).
 
@@ -684,7 +667,6 @@ Les renouvellements et renégociations de baux destinés à obtenir des prix plu
 [^14]: 14 Lettre du 8 août 2022 de la Première ministre à l’attention de la secrétaire générale du Gouvernement, annexe 1 Quater.
 
 <!-- p. 28 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les dépenses ont pu être contenues en dépit des coûts induits par la régionalisation de la CNDA qui a notamment engendré des travaux d’aménagement dans les cours accueillant les nouvelles chambres territoriales (0,76 M€) ainsi que des surcoûts de déplacement et d’interprétariat (respectivement de 0,4 M€ et de 0,3 M€).
 
@@ -697,7 +679,6 @@ Cette exécution, de 4,2 M€ supérieure aux crédits votés, a été en grande
 [^15]: 15 Obligatoire pour les administrations et les avocats depuis le 1er janvier 2017, le recours à l’application sécurisée « Télérecours » permet de transmettre électroniquement l’ensemble des procédures. Ainsi les juridictions administratives communiquent électroniquement aux parties tous les actes de procédure. 16 Source Chorus
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Après avoir enregistrée une forte baisse en 2024, les dépenses de fonctionnement du programme 126 – CESE repartent à la hausse en 2025, passant de 9,4 M€ à 11,3 M€ (+ 20,6 %), en sur-exécution par rapport à la programmation (+ 4,6 M€). Cette évolution s’explique par la tenue de la convention citoyenne des temps de l’enfant, non programmée, ayant eu lieu entre juin et novembre 2025. Sept sessions de travail réunissant 140 citoyens venus de métropole et d’outre-mer se sont tenues dans cette période, contre une seule session de redevabilité de la convention citoyenne sur la fin de vie en avril 2024, marquant l’écart entre 2024 et 2025.
 
@@ -708,7 +689,6 @@ En revanche, des économies substantielles ont été générées par la réinter
 [^17]: 17 Ceux-ci ont fortement anticipé les réservations de billets jusqu’à la fin du mandat, en avril 2026. Un membre résidant en métropole a par ailleurs déménagé à La Réunion en cours d’année.
 
 <!-- p. 30 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : Tableau n° 7 :  évolution de certaines dépenses de fonctionnement (en M€)
@@ -736,7 +716,6 @@ En revanche, des économies substantielles ont été générées par la réinter
 En loi de finances initiales pour 2025, les crédits d’investissement programmés pour l’ensemble de la mission étaient en baisse de 69,4 % pour les autorisations d’engagement (4 M€) et en hausse de 4,3 % pour les crédits de paiement (63,4 M€). Cette évolution résulte principalement de l’achèvement prévu de plusieurs projets immobiliers majeurs qui nécessitent par conséquent moins d’engagements.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : Tableau n° 8 :  évolution des dépenses d’investissement de la mission
@@ -758,7 +737,6 @@ Le programme 165 – Conseil d’État et autres juridictions administratives po
 Les restitutions Chorus font état d’un montant de 69 216 € d’autorisations d’engagement et de 42 216 € de crédits de paiement exécutés en titre 5 par le programme 164 – Cour des comptes et autres juridictions financières. 32 456 € concernent le reliquat du décaissement pour l’achat de véhicules (destinés aux chambres régionales des comptes d’Île-de-France, Provence-Alpes-Côte d’Azur et Centre-Val-de-Loire, les autorisations d’engagement ayant été exécutées en 2024) et 9 760 € des dépenses d’investissement immobilier. Le responsable de programme précise pourtant que les opérations d’investissement immobilier concernent principalement la réalisation et l’achèvement de travaux immobilisés dans le cadre du schéma directeur immobilier. L’année 2025 a notamment vu la finalisation de la réorganisation spatiale des chambres de la Cour prévue dans le cadre de la réforme JF 2025 pour un montant de 0,4 M€, sur un total d’1 M€ de CP affectés au schéma directeur immobilier. Avec un taux d’exécution de 18 % pour les AE et 11 % pour les CP (0,4 M€ en LFI), le programme 164 sous-exécute nettement ses dépenses d’investissement au regard des crédits votés. La grande partie des dépenses immobilières, y compris les dépenses du propriétaire (notamment les dépenses de gros entretien renouvellement), qui devraient être enregistrées sur Chorus en titre 5, le sont en titre 3, induisant une sur-exécution des dépenses de fonctionnement. C’est aussi le cas pour l’ensemble des systèmes d’information dont aucune dépense n’est affectée aux investissements en dépit d’une stratégie numérique qui porte des projets d’envergure. Comme pour les dépenses de fonctionnement, la question de la pérennité du financement du schéma directeur immobilier par les recettes des mandats internationaux se pose avec l’échéance de certains mandats d’ici deux ans.
 
 <!-- p. 32 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les dépenses d’investissement du programme 126 – CESE qui, en raison des conditions d’exécution du programme, ne sont pas incluses dans les montants apparaissant dans le système d’information de l’État, ont atteint 3,8 M€ en AE et 3 M€ en CP, contre 2,8 M€ et 4,8 M€ en 2024. D’un montant de 2,97 M€, les recettes issues de la location des espaces du Palais d’Iéna ont permis de couvrir les besoins budgétaires programmées en titre 5. S’agissant des investissements immobiliers, ces recettes ont été mobilisées pour financer l’aménagement et la rénovation des bureaux (0,8 M€), l’opération de rénovation du « village du CESE » (transformation du rez-de-chaussée bas du Palais d’Iéna en un espace d’échange et de travail), la poursuite de l’aménagement de la terrasse (0,2 M€) et la réfection de l’étanchéité (0,2 M€). Elles ont permis également de conduire des projets informatiques de sécurisation de l’infrastructure réseau, de renouvellement et de maintenance du parc informatique, ainsi que l’acquisition et les mises à jour de logiciels.
 
@@ -771,7 +749,6 @@ Les seules dépenses d’intervention de la mission concernent le programme 164 
 Selon les données communiquées par les responsables de programme, le montant des charges à payer (infra, tableau n°9) est en légère baisse par rapport à 2024 (- 3,2 %). Les charges à payer résultent soit de l’absence de crédits en fin de gestion, soit de services faits certifiés en 2025 pour lesquels la facture n’a pas été reçue avant la clôture comptable.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : Tableau n° 9 :  charges à payer par programme (en M€)
@@ -810,7 +787,6 @@ Les restes à payer du programme 126 augmentent en revanche de 12 %. En dépit d
 1 M€ d’AE non consommées seront reportés pour le programme 165 (contre près de 10 M€ en 2024) afin de financer notamment les reports de charges générés par les engagements prévus en 2025 et qui n’ont pu être mis en œuvre avant la clôture comptable. D’importantes économies de loyer sont par ailleurs attendues dès l’année 2027 avec la réalisation des grands projets d’investissement du Conseil d’État que représentent le relogement de la CNDA et du tribunal administratif de Montreuil (ouverture prévue en septembre 2026), le relogement des services support du Conseil d’État sur le site Voltaire (installation prévue en novembre 2026) et le relogement du tribunal administratif de Guyane dans la future cité judiciaire de Cayenne (ouverture prévue au 1er trimestre 2028).
 
 <!-- p. 34 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le 5 mars dernier, le responsable de 164 a été informé que le report de 0,2 M€ demandé en CP n’avait pas été accordé et que le montant accordé en AE s’élevait à 5,1 M€ € (contre 5,5 M€ demandés et 2M€ obtenus en 2024). Ce report permettra de financer le renouvellement du bail de la CRC Occitanie prévu en 2025 mais qui n’a pas été réalisé.
 
@@ -845,7 +821,6 @@ S’agissant du nombre d’affaires réglées par magistrat et par agent, les r�
 [^18]: 18 Cette intégration fait suite à un amendement parlementaire retenu lors de l’examen du projet de loi de finances pour 2024.
 
 <!-- p. 36 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 en raison de la mise en place de la territorialisation et -3 affaires par agent de greffe de la CNDA (231) ; 905 affaires par agent de greffe du TSP.
 

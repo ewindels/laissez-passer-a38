@@ -59,7 +59,6 @@ FRÉDÉRIC LAVENIR Inspecteur général des finances
 ###### - AVRIL 2023 -
 
 <!-- p. 5 -->
-<!-- entete-page: Rapport -->
 
 ###### SYNTHÈSE
 
@@ -89,7 +88,6 @@ Les aides à la rénovation énergétique des logements devraient être plus eff
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: Rapport -->
 
 ###### INTRODUCTION
 
@@ -124,7 +122,6 @@ Dans ce contexte, le présent rapport (1) détaille l’offre des opérateurs de
 [^1]: 1 Ministère de l’économie et des finances, « Chantier réindustrialisation verte », séminaire du 8 décembre 2023. 2 Le bonus écologique et la prime à la conversion, MaPrimeRénov et les certificats d’économie d’énergie.
 
 <!-- p. 10 -->
-<!-- entete-page: Rapport -->
 
 ###### 1. Les aides à la transition écologique destinées aux entreprises
 
@@ -154,7 +151,6 @@ L’Ademe est le premier opérateur de la TEE en termes de financements publics.
 [^3]: 3 Convention entre l’État, l’établissement public et commercial et la société par actions simplifiée Bpifrance investissement relative au plan France 2030 en date du 31 mars 2022. 4 Les montants présentés dans la section 1.1.1. sont des montants exécutés en 2022 sauf indication contraire. 5 Choix méthodologique visant à éviter, pour le présent panorama, les doubles comptes.
 
 <!-- p. 11 -->
-<!-- entete-page: Rapport -->
 
 Ces dispositifs sont principalement financés (à 95 %) par les programmes 181 (prévention des risques) et 362 (écologie) du budget de l’État. Il faut noter que le programme 424 (financement des investissements stratégiques), qui finance ces aides à hauteur de 58 M€ en 2022, a vocation à prendre davantage d’importance à compter de 2023 s’agissant des financements mobilisés dans le cadre de France 2030.
 
@@ -199,7 +195,6 @@ Les 2,23 Md€ répartis sur neuf dispositifs de prêts accordés par Bpifrance 
 [^6]: 6 Les appels à projets « industrie zéro fossile » volets 1 (BCIAT), 2 (DECARB IND) et 3 (DECARB FLASH) reprennent les appels à projets IndusEE et IndusDECAR lancés en 2020 et opérés par l’Ademe dans le cadre du FDI ainsi que le guichet de soutien des projets d’investissements inférieurs à 3 M€ opéré par l’ASP. 7 Ces dispositifs sont financés à hauteur de 60 % par l’Ademe et de 40 % par les bénéficiaires. La différence entre le montant engagé et les subventions perçues par Bpifrance s’explique par les modalités de versement en trois temps des subventions de l’Ademe.
 
 <!-- p. 12 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p012-t089 pages=12 -->
 - **Titre** : Tableau 2 : Synthèse des interventions de Bpifrance en 2022
@@ -232,7 +227,6 @@ Enfin, Bpifrance et l’Ademe ont proposé en 2022, dans une note commune14, la 
 [^8]: 8 Convention de coopération Ademe-Bpifrance, 9 septembre 2020. 9 Convention de mandat confiant le paiement des dépenses de l’Ademe à Bpifrance, non datée. 10 Données Ademe en date du 7 mars 2023 ; données Bpifrance, 17 mars 2023. 11 Convention entre l’Ademe et Bpifrance relative à la mise en œuvre du prêt vert Ademe-Bpifrance, 5 juin 2020. 12 Convention entre l’Ademe et Bpifrance relative à la mise en œuvre du prêt méthanisation injection, 24 septembre 2020. 13 Projet de convention-cadre tripartite entre Bpifrance, l’établissement public industriel et commercial Bpifrance et l’Ademe relative à la subvention France nation verte, 2023. 14 Bpifrance et Ademe, octobre 2022, « Mobilisés face à l’urgence climatique pour accélérer la mise en transition énergétique et écologique des PME & ETI françaises, l’expertise de l’Ademe et la proximité du réseau Bpifrance se combinent autour d’un programme commun pour la transition des PME et ETI ». 15 Projet de convention-cadre tripartite entre Bpifrance, l’établissement public industriel et commercial Bpifrance et l’Ademe relative à la subvention France nation verte, 2023.
 
 <!-- p. 13 -->
-<!-- entete-page: Rapport -->
 
 Ces dispositifs d’aide à la TEE s’inscrivent – en plus des dispositifs poursuivant un autre objectif principal mais ayant un impact écologique de manière incidente – dans le cadre du plan Climat présenté par Bpifrance et la CDC en 2020, qui prévoyait 40 Md€, dont 19,9 Md€ pour Bpifrance, afin de financer la transition écologique sur quatre ans. Les montants d’aides à la TEE identifiés par la mission pour 2022 ont donc représenté près de 13 % des financements de Bpifrance dans le cadre de ce plan.
 
@@ -245,7 +239,6 @@ En synthèse, la mission identifie près de 340 dispositifs à la TEE proposés 
 [^16]: 16 Dans le cas général il s’agit de dispositifs de sensibilisation, conseil, formation, diagnostic, certification. 17 194 équivalents temps plein (ETP) dans le réseau des CCI en 2021, soit 2 % des effectifs totaux des CCI, pour 13,5 M€ de frais de personnel ; l’Ademe finançait 116 ETP dans le réseau des CMA à fin 2022. 18 124 CCI, dont 108 établissements publics, et 86 CMA de différents niveaux géographiques en 2021. 19 Avec un taux de retour satisfaisant de 10 CCI et CMA régionales sur 13. 20 Une convention nationale (620 000 € sur deux ans) et 59 conventions régionales et locales (~5,3 M€ par an) avec les CCI ; une convention nationale (118 000 € sur 30 mois) et 16 conventions régionales et locales (~2,6 M€ par an) avec les CMA. 21 Dont Ademe investissement.
 
 <!-- p. 14 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p014-t089 pages=14 -->
 - **Titre** : Tableau 3 : Financements par l’État des aides des opérateurs à la TEE en 2022 (en M€)
@@ -286,7 +279,6 @@ L’Agence de services et de paiement (ASP) a par ailleurs versé 280 M€ d’a
 [^22]: 22 À titre d’exemple, le budget de l’État précise que le taux de TVA réduit à 5,5 % sur la rénovation énergétique bénéficie aux entreprises mais il vise aussi à aider les ménages ainsi qu’à soutenir le secteur du bâtiment.
 
 <!-- p. 15 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p015-t089 pages=15 -->
 - **Titre** : Tableau 5 : Aides à la transition écologique des entreprises versées par l’ASP en 2022
@@ -316,7 +308,6 @@ Source : IGF, 2020, « La cinquième période du dispositif des certificats d’
 [^23]: 23 5 500 €. 24 Autorité de la concurrence, décision n° 17-D-16 du 7 septembre 2017 relative à des pratiques mises en œuvre par la société Engie dans le secteur de l’énergie.
 
 <!-- p. 16 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p016-t090 pages=16 -->
 - **Titre** : Tableau 6 : CEE délivrés en 2022 et valorisation des aides associées25
@@ -350,7 +341,6 @@ L’offre est aussi le reflet de la sédimentation des différents « paquets »
 [^25]: 25 Les certificats sont valorisés à hauteur de 6,2 €/MWh, prix moyen observé en 2022 (cf. COPIL CEE du 14 février 2023) ; certificats délivrés au titre des opérations standardisées uniquement. 26 Cour des comptes, 2023, rapport public annuel, « Les compétences de développement économique des collectivités territoriales : une rationalisation inachevée, un pilotage à renforcer ».
 
 <!-- p. 17 -->
-<!-- entete-page: Rapport -->
 
 Cette situation ne permet pas de s’assurer de l’allocation optimale de la dépense publique. Le financement des aides à la TEE par la puissance publique trouve en effet une justification théorique dans les failles de marché qui affectent la réalisation de telles opérations par les entreprises, et notamment les TPE et PME (externalités non prises en compte, coordination insuffisante entre les acteurs, contraintes de liquidité et accès au crédit, etc.). De ce point de vue, l’absence de réflexion globale sur la structuration de l’offre d’aides à la TEE présente au moins trois risques : des interventions ne répondant à aucune faille de marché réelle ; des dispositifs multiples répondant à une même faille de marché ; des failles de marché non couvertes par des dispositifs d’aides. Chacune de ces trois situations conduit à une dépense publique inefficiente, au risque d’effets d’aubaine et de sur-subventionnement.
 
@@ -365,7 +355,6 @@ Les aides à la transition écologique sont insuffisamment lisibles et visibles 
 [^27]: 27 IGF, 2022, « Le versement des aides de l’État », p. 10. 28 IGF, CGE, CGefi, 2018, « Revue des missions et scénarios d’évolution des chambres de commerce et d’industrie et des chambres des métiers et de l’artisanat » (p. 5) : « selon les régions, des doublons peuvent exister avec les missions et services proposés par les agences de développement économique qui dépendent du conseil régional ».
 
 <!-- p. 18 -->
-<!-- entete-page: Rapport -->
 
 De même, la spécificité des dispositifs d’aide présentés comme « verts » n’est pas toujours lisible : à titre d’exemple, l’assurance prospection verte opérée par Bpifrance ne diffère en rien d’une assurance prospection classique à l’exception d’une qualification comme « verte » après un questionnaire déclaratif complété par l’entreprise.
 
@@ -382,7 +371,6 @@ L’éclatement de l’offre des CCI et CMA illustre les problématiques de lisi
 [^29]: 29 DGE, 2023, communication à la mission. 30 Kantar, 2020, « Les entreprises et le financement de la transition écologique et énergétique », p. 42. 31 IGF, CGE, CGefi, 2018, ibid., p. 5.
 
 <!-- p. 19 -->
-<!-- entete-page: Rapport -->
 
 Cet exemple illustre, d’une part, la faible lisibilité de l’offre des CCI et CMA à travers des sites internet hétérogènes32 et, d’autre part, la disparité de l’offre financée par l’État selon les territoires, problématique soulignée par les organisations professionnelles et patronales auditionnées.
 
@@ -399,7 +387,6 @@ En l’absence d’évaluation d’impact pour la majorité des dispositifs et d
 [^32]: 32 Les sites internet des CMA et CCI de Corse illustrent aussi bien cette hétérogénéité. 33 Cabinet I-Care, non daté, « Étude d’impact prêt Vert » : 380 537 tCO2 évitées et 925 tCO2 évitées par M€ de prêts ; 1 € de dotation de l’État permet l’octroi de 8,2 € de prêt vert, soit 132 € de dotation publique par tCO2 évitée. 34 Données non disponibles pour CMA France. 35 Le projet de COP 2023 2027 de CCI France évoque, par exemple : l’impact carbone ou la baisse de la consommation énergétique de l’entreprise ; les investissements générés par les entreprises accompagnées. 36 IGF, IGEDD, IGA, 2022, « Action climatique du Gouvernement, des collectivités territoriales et des entreprises. Bilan et propositions », annexe IV, p. 28. 37 IGF, 2023, « Évaluation des activités de la Banque publique d’investissement », p. 40.
 
 <!-- p. 20 -->
-<!-- entete-page: Rapport -->
 
 - le rapport de l’OCDE de 2022 sur le financement de la transition écologique des PME38 souligne la diversité des interventions publiques déployées à l’étranger : prêts, prises de participation, subventions et avances remboursables, instruments hybrides, garanties et dispositifs fiscaux. Il mentionne, au titre des aides directes, les subventions mises en place en Allemagne dans le cadre de la campagne « Action climat » subventionnant jusqu’à 6 % du montant du prêt contracté pour un projet « vert ». S’agissant des prêts publics, il met en avant le dispositif incitatif mis en place en Corée du Sud de modulation du taux d’intérêt en fonction de l’atteinte d’indicateurs de performance prédéfinis.
 
@@ -412,7 +399,6 @@ De ce fait, le risque de redondance avec des dispositifs existants ne peut être
 [^38]: 38 OCDE, 2022, “Financing SMEs for sustainability: Drivers, Constraints and Policies”, p. 49-56. 39 Bpifrance et Ademe, 2023, « Projet de convention relative à la subvention France Nation Verte » ; Bpifrance, 2023, « Les enjeux de la transition énergétique du bâtiment industriel des entreprises : compétitivité, sobriété et maîtrise de la facture énergétique : le crédit-bail immobilier vert re-industrie ».
 
 <!-- p. 21 -->
-<!-- entete-page: Rapport -->
 
 ###### 1.2.2. Plus qu’une plateforme en ligne supplémentaire, une feuille de route partagée entre les opérateurs et une discipline d’évaluation d’impact doivent permettre d’engager une dynamique d’accessibilité et d’efficience
 
@@ -429,7 +415,6 @@ Dans ce contexte, la mission considère que le développement de ces outils doit
 [^40]: 40 IGF, 2022, ibid., annexe II, p. 39. 41 On trouve par exemple sur internet : au moins deux versions de la page du site internet du ministère de l’économie consacrée aux aides à la TEE, datées du 24 juin 2020 et du 23 février 2023 ; le guide « Les dispositifs à destination des PME et TPE. France Relance » de septembre 2021 et les deux guides sur les dispositifs pour la transition écologique des TPE et PME et des PME industrielles de février 2023. 42 CGE, 2023, « Audit flash sur le dispositif d’accompagnement des entreprises à la transition écologique par les réseaux consulaires CCI France et CMA France ».
 
 <!-- p. 22 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p022-t089 pages=22 -->
 - **Titre** : Tableau 7 : Exemples de portails d’informations sur les aides à la TEE
@@ -454,7 +439,6 @@ L’Ademe, premier opérateur des dépenses publiques de l’État d’aide à l
 Cette situation doit conduire à faire de l’Ademe le maître d’ouvrage privilégié des aides à la TEE. Indépendamment des organismes qui versent ces aides, dont le principe doit être validé par leur gouvernance, l’Ademe devrait avoir pour mission de définir et concevoir l’offre d’aides de l’État, d’assurer la cohérence globale des outils et interventions mis en œuvre, et de veiller à leur évaluation. En effet, comme le soulignait le rapport de l’IGF sur le versement des aides de l’État de 202245, le canal de versement des aides doit s’appuyer sur la distinction entre les aides « simples » ou « complexes », cette distinction reposant sur deux critères : les marges d’appréciation dans l’attribution et l’inscription de l’aide dans une offre globale de politique publique. Une fois identifiée par le maître d’œuvre comme complexe, l’aide a vocation à être 43  IGF, 2022, ibid., p. 45. 44  Budget initial de l’Ademe pour 2023. Les huit stratégies thématiques nationales sont la décarbonation de l’industrie, l’hydrogène, l’économie circulaire, les produits biosourcés et carburants, la ville durable et bâtiments innovants, la forêt-bois, la décarbonation des mobilités et les énergies renouvelables. 45  IGF, 2022, ibid., p. 25.
 
 <!-- p. 23 -->
-<!-- entete-page: Rapport -->
 
 versée par l’opérateur compétent pour mettre en œuvre la politique publique à laquelle elle se rattache afin d’être pleinement et de façon cohérente intégrée dans une politique publique. La fonction d’expertise est, de plus, fondamentale dans le champ de la transition écologique, éminemment technique, afin d’éviter les contre-références. Ces éléments justifient aussi de confier à l’Ademe les aides les plus spécifiques et ciblées, dont la gestion implique une large part d’appréciation, notamment à destination des grandes entreprises.
 
@@ -469,7 +453,6 @@ Source : IGF, 2022, « Le versement des aides de l’État ».
 [^46]: 46 IGF, 2023, ibid.
 
 <!-- p. 24 -->
-<!-- entete-page: Rapport -->
 
 En revanche, il n’est pas certain que les réseaux consulaires soient outillés pour accompagner la transition écologique des près de 3,9 M de PME françaises. La Cour des comptes, dans son rapport de 2021 sur ces établissements, relevait « la visibilité limitée » de leurs actions d’appui aux entreprises, notant que la connaissance précise des besoins à satisfaire, des acteurs présents sur le marché et des segments de marché « demeure, dans la plupart des cas, superficielle »47. De ce fait, le CGE préconisait dans un rapport de 202348 de faire évoluer les modalités d’intervention des CCI et CMA afin de permettre une sensibilisation des entreprises sans engager de coûts trop significatifs pour les finances publiques (ex : autodiagnostic avec recours optionnel à un conseiller, sessions collectives, etc.). La Cour des comptes, invitait, dans son rapport de 2021, à « vérifier la légitimité du maintien du financement public […] accordé » aux CCI et CMA.
 
@@ -488,7 +471,6 @@ Dans ce contexte, la mission suggère de recentrer l’offre d’aides des opér
 [^47]: 47 Cour des comptes, 2021, « Les chambres de commerce et d’industrie et les chambres de métiers et de l’artisanat : des réseaux en mutation, un avenir à mieux définir ». 48 CGE, 2023, « Audit flash sur le dispositif d’accompagnement des entreprises à la transition écologique par les réseaux consulaires CCI France et CMA France ». 49 Les recettes de TCCI finançant le programme transition écologique de la comptabilité analytique de CCI France représentaient 4 % du montant total des recettes de cette taxe affectée en 2021 ; le COP 2023 2027 prévoit, pour sa part, une cible de 23-24 % de TCCI affectée à cet axe en moyenne pour le réseau. Le projet de COP de CMA France n’était pas disponible en date de la mission. 50 IGF, 2022, ibid., p. 39. 51 Assemblée nationale, 2023, « Propositions des pilotes pour le projet de loi industrie verte », chantier 16, « Garantir une stabilité des normes sur 5 ans pour donner de la visibilité aux porteurs de projets industriels ».
 
 <!-- p. 25 -->
-<!-- entete-page: Rapport -->
 
 ###### Proposition n° 1 : Concentrer l’offre d’aides à la transition écologique des entreprises sur un nombre resserré de dispositifs stables dans le temps et de taille critique.
 
@@ -505,7 +487,6 @@ Une gouvernance informelle récemment réunie ne semble pas suivie d’effets. D
 [^52]: 52 Proposition formulée par le rapport de l’IGF de 2023 sur Bpifrance spécifiquement pour la « garantie verte ». 53 OCDE, 2022, ibid. 54 Assemblée nationale, 2023, « Propositions des pilotes pour le projet de loi industrie verte » : « les demandes de soutien public pour des aides à la transition et à la décarbonation devraient être conditionnées à la production d’un bilan de gaz à effet de serre et d’un plan de transition, a minima pour les entreprises soumises à l’obligation légale ». 55 L’orientation NAT 1 de la SNBC consistant à « assurer la cohérence de l’ensemble des politiques publiques nationales avec la stratégie nationale bas-carbone » en renforçant la gouvernance afin que « les orientations et objectifs de la SNBC soient ancrés efficacement dans le large spectre des politiques de l’État » (Ministère de la transition écologique, non daté, « Plan d’action du ministère de la transition écologique », p. 80). 56 IGF, 2022, ibid., p. 19. 57 MM. Pascal Canfin et Philippe Zaouati, 2018, « Pour la création de France transition, des mécanismes de partage des risques pour mobiliser 10 milliards d’euros d’investissement privés dans la transition écologique ».
 
 <!-- p. 26 -->
-<!-- entete-page: Rapport -->
 
 Pour autant, cette gouvernance ne semble pas établie de manière pérenne ni clairement identifiée par les acteurs et par les administrations concernées, et ses objectifs apparaissent en l’état indéfinis. Dans ce contexte, faute d’une démarche commune de réflexion sur l’offre d’aides à la TEE, les opérateurs ont engagé des travaux en vue d’améliorer le partage de données entre eux. Cette orientation apparaît pertinente, en particulier pour progresser vers le principe du « dites-le nous une fois ».
 
@@ -522,7 +503,6 @@ De plus, le reporting devrait être harmonisé dans une double logique d’allé
 [^58]: 58 IGF, IGEDD, IGA, 2022, « Action climatique du Gouvernement, des collectivités territoriales et des entreprise. Bilan et propositions », p. 9 du rapport de synthèse et p. 19 de l’annexe IV. 59 De nature administrative, elle ne nécessite pas de texte réglementaire ou législatif pour être constituée ; une charte en définissant les principes pourrait néanmoins être prévue et endossée par les participants. 60 La mission souligne que l’évaluation des aides à la TEE sur la base d’un indicateur unique serait peu pertinente. Une telle approche méconnaît les spécificités du secteur industriel, dont les projets de décarbonation peuvent nécessiter des investissements importants mais générant des faibles économies de CO2 ou des amorces de projets présentant des coûts d’abattement élevés mais nécessaires à une décarbonation plus profonde. Se fonder sur le seul coût d’abattement ne permet pas non plus de considérer les co-bénéfices de certains investissements, par exemple sur d’autres dimensions environnementales telles l’impact sur la biodiversité. 61 Ademe, 2023, « Cahier des charges - Étude de faisabilité de l’évaluation de l’impact environnementale des dispositifs financés par l’Ademe pour les entreprises ».
 
 <!-- p. 27 -->
-<!-- entete-page: Rapport -->
 
 ###### 2. Les aides à la transition écologique destinées aux ménages
 
@@ -545,7 +525,6 @@ Le contenu en importations de ces aides a été évalué à partir des pays d’
 [^62]: 62 Les économies d’énergie des CEE sont comptabilisées cumulées et actualisées (« cumac »).
 
 <!-- p. 28 -->
-<!-- entete-page: Rapport -->
 
 MaPrimeRénov et les CEE ont financé en 2022 respectivement 855 M€ et 584 M€ d’équipements et matériaux importés. Dans le détail, la part des équipements et matériaux importés subventionnés par MaPrimeRénov (MPR) était de 35 % en 2022 (25 % de l’UE et 10 % hors de l’UE), soit près de 855 M€ (cf. tableau 8). Pour les CEE, le contenu en importation apparaît moindre, de l’ordre de 16 % en 2022 (10 % de l’UE et 6 % hors de l’UE), soit près de 584 M€. La différence entre les deux aides peut s’expliquer par le fait que les CEE financent davantage des opérations dont le contenu en importation est plus faible, notamment d’isolation. Le détail de la part et du montant d’importations pour chacun des équipements et matériaux examinés par la mission figure en annexe I.
 
@@ -570,7 +549,6 @@ Ces résultats apparaissent cohérents avec la tendance observée dans l’UE à
 [^63]: 63 IGF et CGE, 2020, « Note de travail – Souveraineté industrielle de la France et plan de relance », p. 60. 64 Les PAC représentent la première opération financée par MaPrimeRénov (24 % de l’aide) et la deuxième pour les CEE (14 %) en 2022. 65 Le projet de règlement « Net-Zero Industry » présenté en mars 2023 par la Commission européenne identifie les PAC parmi les technologies contribuant significativement à la décarbonation et pour lesquelles l’UE devrait réduire sa dépendance aux importations. Cf. aussi Commission européenne, 2020, « Alimenter en énergie une économie neutre pour le climat : une stratégie de l'UE pour l'intégration du système énergétique » ; Commission européenne, 2022, communication « REPowerEU Plan ». 66 Commission européenne, 2021, « Progress on competitiveness of clean energy technologies. 4 & 5 - Solar PV and Heat pumps » ; 2022, communication « REPowerEU Plan ». 67 Euractiv, 2022, N.J. Kurmayer, « Battle for dominance in heat pump markets reaches Europe ». 68 DGEC, 2022, « La filière industrielle française de fabrication de PAC et de chaudières gaz ».
 
 <!-- p. 29 -->
-<!-- entete-page: Rapport -->
 
 Encadré 4 : Le marché des PAC en France
 
@@ -597,7 +575,6 @@ Les données communiquées par la douane à la mission font état de 524 M€ d�
 [^69]: 69 Les données de ce paragraphe sont issues d’Eurobserv’ER, 2022, « Suivi du marché et des prix 2021 des PAC individuelles ». 70 Eurobserv’ER Report, 2021, « The State of Renewable Energies in Europe ». 71 DGE, 2021, « Pompes à chaleur (PAC) et biomasse ».
 
 <!-- p. 30 -->
-<!-- entete-page: Rapport -->
 
 ###### 2.1.2. Le bonus écologique et la prime à la conversion ont financé à hauteur de 1,0 Md€ des véhicules particuliers et vélos importés en 2022
 
@@ -616,7 +593,6 @@ Source : Légifrance ; mission.
 [^72]: 72 Données communiquées par l’ASP et la Direction générale du Trésor s’agissant des versements ; par le Service des données et études statistiques (SDES) du ministère chargé de l’environnement, de la direction générale des entreprises (DGE) et du SGPE pour les pays d’assemblage. Ces données permettent de déterminer le lieu d’assemblage correspondant à 96 % du bonus et 97 % de la PAC. 73 Plateforme de l’automobile (PFA), 2021, « Feuille de route de la filière à l’horizon 2030 ». 74 Article D. 251-1 et s. du code de l’énergie. 75 Article L. 421-29 et s. du code de l’imposition sur les biens et services. 76 Article D. 251-4 du code de l’énergie.
 
 <!-- p. 31 -->
-<!-- entete-page: Rapport -->
 
 Le bonus écologique et la PAC ont financé à hauteur de ~960 M€ des voitures électriques et hybrides rechargeables particuliers importés en 2022. Le bonus écologique et la PAC ont représenté en 2022 respectivement 251 000 et 37 500 aides pour les ménages, pour un montant de 1 040 M€ et de 142 M€ cette même année, soit 1,2 Md€ au total. Les deux aides étant cumulables, le contenu en importations des deux aides apparaît relativement similaire :
 
@@ -641,7 +617,6 @@ Ce constat peut par ailleurs être mis en perspective en comparant la part des a
 [^77]: 77 DG Trésor, document non daté, « Note de présentation du bonus automobile » (les véhicules « bonusés » en 2021 et produits en France ont représenté 25 % de la dépense) ; DGE, 2023, « Les aides accordées via le bonus automobile bénéficient peu aux véhicules français et se polarisent sur quelques "best-seller" », document de travail (les véhicules « bonusés » en 2022 et produits en France ont représenté 23 % de la dépense). 78 IGF et France Stratégie, 2022, « Comité d’évaluation du plan France Relance. Deuxième rapport », p. 288.
 
 <!-- p. 32 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p032-t089 pages=32 -->
 - **Titre** : Tableau 10 : Subventions aux véhicules par le bonus écologique et la PAC en 2022 (en M€)
@@ -680,7 +655,6 @@ Le bonus écologique et la PAC ont également financé 5 M€ de vélos importé
 [^79]: 79 Il s’agit de vélos ordinaires, électriques, cargos, adaptés aux handicaps et remorques pour cycles. 80 Modèle identifiés comme assemblés en Europe et modèles identifiés comme assemblés en France ou en Europe.
 
 <!-- p. 33 -->
-<!-- entete-page: Rapport -->
 
 Graphique 3 : Origine des vélos subventionnés par le bonus écologique et la PAC en 2022
 
@@ -716,7 +690,6 @@ Le malus a taxé en 2022 des véhicules polluants acquis par des ménages à hau
 [^81]: 81 Il s’agit ici des véhicules acquis par des particuliers et des entreprises. 82 Données sur les immatriculations fournies par le CGDD ; données sur les pays d’assemblage communiquées par le SDES, le SGPE et la DGE.
 
 <!-- p. 34 -->
-<!-- entete-page: Rapport -->
 
 ###### 2.2. Revue des aides à la rénovation énergétique des logements
 
@@ -733,7 +706,6 @@ Plus généralement, les aides à la rénovation énergétique apparaissent insu
 [^83]: 83 Les constats présentés dans cette section de manière synthétique sont développés en annexe I. 84 IGF, CGE, CGEDD, 2020, « La cinquième période du dispositif des certificats d’économie d’énergie (CEE) ». 85 Sans tenir compte de la surévaluation des forfaits, de la non-qualité et de la fraude, et de l’effet rebond. 86 IGF et CGEDD, 2017, « Les aides à la rénovation énergétique des logements privés », p. 19. 87 Cour des comptes, 2016, « L’efficience des dépenses fiscales relatives au développement durable ».
 
 <!-- p. 35 -->
-<!-- entete-page: Rapport -->
 
 ###### 2.2.2. Le parcours usager devrait être amélioré par la généralisation du tiers-payant
 
@@ -748,7 +720,6 @@ Une simplification du parcours usager commune aux deux aides pourrait être envi
 [^88]: 88 Dans le mode de valorisation indirecte, la réduction sur devis intervient avant la valorisation des CEE par le professionnel ou l’intermédiaire. 89 UFC-Que Choisir, 2018, « CEE. Une efficacité loin d’être certifiée ». 90 IGF, 2022, « Analyse des risques de fraude sur la gestion de MaPrimeRénov par l’Anah ».
 
 <!-- p. 36 -->
-<!-- entete-page: Rapport -->
 
 Un tel système présenterait des bénéfices pour les ménages, l’État et les entreprises :
 
@@ -773,7 +744,6 @@ La sixième période des CEE devrait permettre d’améliorer leur efficience. A
 [^91]: 91 Un numéro d’identifiant unique par demande permettrait d’éviter les travaux qui doivent aujourd’hui être opérés pour croiser les données des ménages ayant bénéficié d’une aide CEE avec la base de MaPrimeRénov. 92 Convention de mise en œuvre du programme Optimisation et simplification des CEE pour les artisans de la rénovation (OSCAR), 1er février 2022. 93 Article L. 100-1 A du code de l’énergie.
 
 <!-- p. 37 -->
-<!-- entete-page: Rapport -->
 
 Encadré 7 : Le calibrage défaillant de l’obligation de cinquième période des CEE
 
@@ -798,7 +768,6 @@ Proposition n° 4 : Renforcer l’efficience du dispositif CEE en sixième péri
 [^94]: 94 Ministère de la transition écologique, 14 février 2023, « Comité de pilotage CEE ». 95 Pour l’application des articles R. 221-2, R. 221-6, R. 221-14, R. 221-16, R. 221-18, R. 221-31 du code de l’énergie. 96 IGF, CGE, CGEDD, 2014, « Les CEE : efficacité énergétique et analyse économique » ; IGF, CGE, CGEDD, 2020, « La cinquième période du dispositif des certificats d’économie d’énergie (CEE) ».
 
 <!-- p. 38 -->
-<!-- entete-page: Rapport -->
 
 S’agissant de la question plus générale de la prise en compte de l’objectif de décarbonation du parc par un dispositif centré sur les économies d’énergie, la mission note que les CEE intègrent déjà une part importante de réduction de gaz à effet de serre (GES). La suppression de la référence au coût des énergies pour définir l’obligation de cinquième période agit également en ce sens. Comme souligné par l’Ademe97, une adaptation marginale du dispositif semble possible pour accroître les gains en CO2, notamment l’intégration du poids carbone des énergies dans la répartition de l’obligation, comme pour le dispositif de certificats blancs au Royaume-Uni. La perspective d’un changement en profondeur, visant à créer des « certificats d’économies de carbone » devrait, en revanche être écartée, risquant de perturber son fonctionnement en accroissant la complexité de sa mise en œuvre.
 
@@ -818,7 +787,6 @@ L’étude de 2022 sur le dispositif des CEE dans l’industrie précitée formu
 [^97]: 97 Ademe, 2021, « L’intégration d’une composante carbone dans le dispositif des CEE ». 98 Alliance industrielle pour la compétitive et l’efficacité énergétique (ALLICE), 2022, « Mission d’évaluation de l’appropriation des CEE par l’offre française de décarbonation de l’industrie ».
 
 <!-- p. 39 -->
-<!-- entete-page: Rapport -->
 
 La présente mission note par ailleurs qu’à la différence du secteur résidentiel, pour lequel le cumul entre MaPrimeRénov et les CEE est encadré (cf. annexe I), l’absence d’informations sur les aides CEE obtenues ne permet pas aux opérateurs de l’État de prévenir le risque d’un subventionnement des projets industriels au-delà de 100 % de taux de couverture du fait du cumul d’aides publiques (ex : fonds chaleur de l’Ademe) et des CEE, ce qui affecte l’efficience de la dépense publique.
 
@@ -841,7 +809,6 @@ Cette orientation pourrait s’accompagner de modifications paramétriques perme
 [^99]: 99 Comptes rendus des réunions interministérielles du 21 octobre 2022, « Planification écologique : chantiers logement », et du 7 février 2023, « Préparation de la réunion de ministres du 10 février sur la rénovation énergétique des bâtiments ». 100 Ademe, 2022, « Financer la rénovation énergétique performante des logements ». 101 Les travaux de l’Ademe (2021, « Rénovation performante par étapes ») soulignent que certains travaux ne doivent jamais être conduits en premier et seuls : changements de fenêtres, changement de chaudière notamment.
 
 <!-- p. 40 -->
-<!-- entete-page: Rapport -->
 
 L’obligation qui serait définie pour la sixième période devrait être calibrée de façon à éviter un effet inflationniste sur le coût unitaire du certificat car l’exploitation de ce gisement pourrait s’avérer plus coûteuse – ce qu’il conviendra d’expertiser à travers une étude de gisements économiquement accessibles ;
 
@@ -864,7 +831,6 @@ Un tel fonds devrait, autant que possible, ne pas s’éloigner du mécanisme de
 [^102]: 102 Articles 7 bis et 20 de la directive efficacité énergétique (DEE) 2018. 103 Condition nécessaire pour éviter la qualification juridique de ce versement comme imposition de toute nature.
 
 <!-- p. 41 -->
-<!-- entete-page: Rapport -->
 
 ###### Liste des propositions
 
@@ -879,7 +845,6 @@ Proposition n° 4 : Renforcer l’efficience du dispositif CEE en sixième péri
 ###### Proposition n° 5 : Recentrer les CEE sur la rénovation performante des bâtiments résidentiels et tertiaires et financer les opérations dans le secteur industriel dans le cadre d’un fonds d’efficacité énergétique abondé par les obligés du dispositif CEE.
 
 <!-- p. 42 -->
-<!-- entete-page: Rapport -->
 
 À Paris, le 13 avril 2023
 
@@ -931,7 +896,6 @@ ANNEXE I : ÉVALUATION DES AIDES À LA RÉNOVATION ÉNERGÉTIQUE DES LOGEMENTS A
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: 1 Annexe I -->
 
 ###### 1. Évaluation du contenu en importations des aides à la rénovation énergétique des logements
 
@@ -961,7 +925,6 @@ Les aides MaPrimeRénov et les certificats d’économie d’énergie (CEE) sont
 De même, les dix principales opérations représentaient 93 % des CEE délivrés pour le secteur résidentiel en 2022 (cf. tableau 2). Le montant d’aide par type d’opération n’étant pas connu, la mission a calculé un prix moyen par MWhc appliqué à chaque fiche à partir des informations collectées dans un examen de 12 000 factures MaPrimeRénov qui mentionnaient un cumul des deux aides (6,2 €/MWhc).
 
 <!-- p. 52 -->
-<!-- entete-page: Annexe I 2 -->
 
 Tableau 2 : Valorisation des certificats délivrés pour les principales opérations standardisées
 
@@ -993,7 +956,6 @@ La mission s’est appuyée sur cette même méthode pour évaluer la part des a
 Il ressort de cette analyse que MaPrimeRénov et les CEE ont financé en 2022 respectivement 850 M€ et 580 M€ d’équipements et matériaux importés (cf. tableau 3).
 
 <!-- p. 53 -->
-<!-- entete-page: 3 Annexe I -->
 
 Tableau 3 : Évaluation de la part des aides MaPrimeRénov et les CEE finançant des équipements
 
@@ -1047,14 +1009,12 @@ Tableau 3 : Évaluation de la part des aides MaPrimeRénov et les CEE finançant
 [^1]: 1 Estimation à partir de l’analyse des factures MaPrimeRénov.
 
 <!-- p. 54 -->
-<!-- entete-page: Annexe I 4 -->
 
 Enfin, la mission note que la base de données INIES pourrait être utilisée, à l’avenir, pour suivre finement la provenance des équipements subventionnés importés. Cette base de données, propriété de l’association Alliance QHE-GBC et administrée par le Centre scientifique et technique du bâtiment (CSTB), est la base de données nationale de référence sur les données environnementales et sanitaires des produits et équipements de la construction. Elle donne en particulier accès, pour chaque produit et équipement de rénovation du logement et par marque, au(x) lieu(x) de production. L’accès à ces données est toutefois contraint à la fois par la politique d’accès à la base – l’accès gratuit ne permet pas le téléchargement des données – ainsi que, pour les équipements électriques, électroniques et de génie climatique, par les modalités de gestion de la base – les données relatives à la production ne figurant que dans les fiches de déclaration environnementale et sanitaire, sans possibilité d’extraction des données.
 
 Un reporting plus fin de MaPrimeRénov, précisant par exemple le modèle des équipements installés, couplé à une ouverture de la base, permettraient ainsi, à l’avenir, d’identifier plus finement la provenance des équipements subventionnés. La mission note que des discussions en ce sens sont en cours entre le ministère chargé du logement et l’association propriétaire de la base INIES.
 
 <!-- p. 55 -->
-<!-- entete-page: 5 Annexe I -->
 
 ###### 2. Évaluation de l’efficience des aides à la rénovation énergétique des logements
 
@@ -1075,7 +1035,6 @@ Le pilotage du dispositif par la puissance publique affecte toutefois considéra
 - la délivrance de certificats « bonifiés » (dits aussi « pondérations ») : les bonifications consistent à délivrer un nombre de certificats supérieur à celui prévu par les fiches d’opérations standardisées afin d’encourager certaines opérations correspondant à des priorités de politique publique. Il s’agit notamment des « coups de pouce » (72 % des certificats bonifiés délivrés en 2022) par exemple pour la décarbonation du chauffage (« coups de pouce » chauffage) et la rénovation performante (« coups de pouce » rénovation performante d’une maison individuelle et rénovation globale d’un bâtiment résidentiel), des opérations en faveur des ménages en situation de « grande précarité énergétique » (20 %) (bonification supprimée au 31 août 2022), qui s’accompagnent de garanties de performance (dite CPE, 6 %) et dans les zones non interconnectées (1 %). Les bonifications représentaient 42 % des certificats délivrés au titre des opérations standardisées entre janvier 2018 et mai 2020. Cette situation a en partie évolué pour 2 IGF, CGE, CGEDD, 2020, « La cinquième période du dispositif des certificats d’économie d’énergie (CEE) ». 3 IGF, CGE, CGEDD, 2020, ibid.
 
 <!-- p. 56 -->
-<!-- entete-page: Annexe I 6 -->
 
 la cinquième période, pour laquelle le volume des CEE délivrés au titre des bonifications est plafonné à 25 %4. Pour autant, il est notable qu’en 2022, première année de cette période, les bonifications ont représenté 38 % des certificats délivrés au titre des opérations standardisées, soit un niveau similaire à celui de la 4ème période. De plus, deux nouvelles bonifications ont été créées en 2023, pour le covoiturage courte distance et les systèmes de gestion technique des bâtiments ;
 
@@ -1088,7 +1047,6 @@ Or, le pilotage du dispositif à travers les bonifications ainsi que la suréval
 [^4]: 4 Article R. 221-18 du code de l’énergie. 5 Cour des comptes, 2013 ; IGF, CGE, CGEDD, 2014 ; Ademe, 2019 ; M. Glachant et al., 2020 ; P. Christensen et al., 2020 ; IGF, CGE, CGEDD, 2020. 6 Ademe, 2019, « Évaluation du dispositif des CEE » ; les fiches BAR-EN-104, BAT-EN-101, IND-UT-102 et 103 par exemple n’ont pas été modifiées depuis. 7 M. Glachant et al., 2020, « Une analyse économique et économétrique des CEE ».
 
 <!-- p. 57 -->
-<!-- entete-page: 7 Annexe I -->
 
 S’agissant spécifiquement des programmes, ils présentent de surcroît l’avantage, pour l’État, de financer des politiques publiques autrement que par des crédits budgétaires – sans effet quantifié en termes d’économies d’énergie réelles. En fixant un prix des CEE inférieur au prix de marché8, l’État s’assure qu’ils sont intégralement financés et, dans le même temps, réduit le coût de l’obligation à atteindre par les obligés.
 
@@ -1105,7 +1063,6 @@ Enfin, il y a lieu de noter que l’instabilité dans le temps des « coups de p
 [^8]: 8 5 €/MWh pour les programmes « classiques » en 4ème période ; c’est le cas de 17 des 43 programmes en cours en mars 2023. 9 À titre d’exemple, cf. communiqué du ministère chargé de l’énergie du 28 avril 2021, « Le Gouvernement précise les niveaux d'obligation des certificats d'économies d'énergie pour la 5ème période, afin de renforcer l'ambition écologique et le soutien aux ménages les plus modestes ». 10 ENEA Consulting, 2020, « Impacts des opérations à rester à charge nul sur le marché des CEE ».
 
 <!-- p. 58 -->
-<!-- entete-page: Annexe I 8 -->
 
 La gouvernance du dispositif ne garantit pas son efficience. Il y a lieu, à ce sujet, de rappeler trois principaux constats déjà formulés par l’IGF en 2020 :
 
@@ -1118,7 +1075,6 @@ La gouvernance du dispositif ne garantit pas son efficience. Il y a lieu, à ce 
 [^11]: 11 Cour des comptes, 2013, « Les certificats d'économies d'énergie ». 12 Site internet du ministère chargé de l’énergie, « Opérations standardisées d'économies d'énergie ». 13 Cf. par exemple Alliance industrielle pour la compétitive et l’efficacité énergétique (ALLICE), 2022, « Mission d’évaluation de l’appropriation des CEE par l’offre française de décarbonation de l’industrie ». 14 En contradiction avec les stipulations de la directive efficacité énergétique (annexe V) qui prévoient que les économies d’énergie réalisées sont déterminées selon des modalités transparentes. 15 Articles R. 221-14 et 221-18 du code de l’énergie. Avis dont la portée consultative limite l’intérêt : la création de la bonification pour l’installation d’un système de gestion technique des bâtiments tertiaires et d’une fiche relative au développement du fret ferroviaire a été actée malgré l’avis défavorable des services du ministre chargés de l’économie et du budget en date du 22 septembre 2022. 16 Au demeurant biaisée car elle ne présente pas les économies d’énergie réelles mais « bonifiées ». 17 Article L. 221-1-2 du code de l’énergie. 18 L’article R. 221-18 du code de l’énergie prévoit la publication, chaque trimestre, du volume des CEE délivrés au titre des bonifications (ces données n’apparaissent, en l’état, que sous un format non réutilisable dans les comptes rendus des COPIL CEE) ; l’article R. 221-12 du même code prévoit la publication de la liste des obligés de la cinquième période.
 
 <!-- p. 59 -->
-<!-- entete-page: 9 Annexe I -->
 
 ###### 2.2. MaPrimeRénov
 
@@ -1150,7 +1106,6 @@ L’articulation insuffisante entre les CEE et MaPrimeRénov limite leur efficie
 [^19]: 19 En 2022, devenue MPR Sérénité. 20 CGEDD et CGE, 2020, « La rénovation énergétique des logements du parc privé », p.55. 21 Article 2 du décret n° 2020-26 du 14 janvier 2020 pour MaPrimeRénov ; article R. 221-14 du code de l’énergie pour les CEE. Les gestes éligibles à la TVA à taux réduit sont définis par arrêté conjoint des ministres chargés du budget, du logement et de l'énergie (article 278-0 bis A du code général des impôts). 22 Depuis plus de deux ans, sauf exceptions, pour la TVA à 5,5 % en revanche.
 
 <!-- p. 60 -->
-<!-- entete-page: Annexe I 10 -->
 
 Les opérations de contrôles et lutte contre la fraude de MaPrimeRénov et des CEE sont aussi insuffisamment articulées. Le dispositif de contrôle interne de MaPrimeRénov s’articule en quatre niveaux23, avec un dernier niveau correspondant à des contrôles sur place (CSP) réalisés par des prestataires (~3 % des dossiers en 2022). Dans 95 % des cas, les contrôles interviennent avant la mise en paiement de la prime. En cas de non-respect des conditions d’attribution de la prime, la décision attributive peut être retirée en totalité ou partiellement. Toutefois, comme le souligne le rapport de l’IGF de 2022 sur MaPrimeRénov24, la politique de l’agence en matière de suspension, retrait ou recouvrement des primes est insuffisante : alors que 17 % des CSP diligentés en 2022 ont fait état d’une non-conformité, seul 1,7 % de ces CSP ont donné lieu à un rejet du paiement de la prime. L’établissement estime, en effet, que les non-conformités liées à un problème de qualité des travaux ou de fonctionnement des équipements n’ont pas à être vérifiées en CSP et ne justifient pas un retrait de la prime ; interprétation que ne partage pas l’IGF dans son rapport de 2022 sur MaPrimeRénov. Le même rapport identifie en outre un risque de fraude non négligeable qui affecte l’efficience de l’aide : l’examen d’un échantillon de 800 000 dossiers payés par l’Anah conduit à identifier 7 100 dossiers (1,4 % du montant) classés en niveau de risque « critique » et 47 000 (6 % du montant) en niveau de risque « très fort ».
 
@@ -1161,7 +1116,6 @@ La réalisation de CSP diligentés à la fois par le PNCEE et l’Anah pose ques
 [^23]: 23 Cf. pour le détail IGF, 2022, « Analyse des risques sur la gestion de MaPrimeRénov par l’Anah ». 24 IGF, 2022, « Analyse des risques sur la gestion de MaPrimeRénov par l’Anah ». 25 Article 4-1 de l’arrêté du 4 septembre 2014 fixant la liste des éléments d'une demande de certificats d'économies d'énergie et les documents à archiver par le demandeur. 26 Articles 10 et 11 du décret n° 2020-26 du 14 janvier 2020. 27 À date trois marchés publics pour les CEE, de l’ordre de 1,1 M€ en 2020-2021, 2,5 M€ en 2021-2022, et 4,9 M€ engagés en 2022.
 
 <!-- p. 61 -->
-<!-- entete-page: 11 Annexe I -->
 
 Au total, si des contrôles sur pièces communs au titre des deux aides par des marchés publics unifiés apparaissent souhaitables, cette perspective n’est envisageable qu’à trois conditions : disposer de référentiels de qualité technique et d’une doctrine de contrôles communs ; faire intervenir les contrôles dans une temporalité commune (ce qui apparaît déjà possible dans le cadre du mode de valorisation indirecte des CEE, c’est-à-dire lorsque les ménages bénéficient d’une réduction sur devis) ; partager les mêmes données sur le bénéficiaire des aides. Si une convention a été signée en 2022 entre l’Anah et le PNCEE (notamment afin d’améliorer le partage de données et éviter le double contrôle), cette perspective ne semble pas envisagée à date.
 
@@ -1182,7 +1136,6 @@ Cette situation peut trouver, selon la mission, au moins deux causes :
 [^28]: 28 Article 3 du décret n° 2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique. 29 IGF et France Stratégie, 2022, « Comité d’évaluation du plan France Relance. Deuxième rapport », p. 167 et s. 30 Les économies d’énergie des CEE sont comptabilisées cumulées et actualisées (« cumac »), ce qui doit être retraité pour pouvoir comparer le dispositif à MaPrimeRénov.
 
 <!-- p. 62 -->
-<!-- entete-page: Annexe I 12 -->
 
 Tableau 5 : Estimation ex-ante des gains énergétiques associés à MaPrimeRénov rapportés au
 
@@ -1208,7 +1161,6 @@ Tableau 5 : Estimation ex-ante des gains énergétiques associés à MaPrimeRén
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: 13 Annexe I -->
 
 <!-- tableau id=p063-t089 pages=63 -->
 - **Titre** : Tableau 6 : Gains énergétiques associés aux CEE rapportés au montant du dispositif en 2022
@@ -1247,7 +1199,6 @@ Tableau 5 : Estimation ex-ante des gains énergétiques associés à MaPrimeRén
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: Annexe I 14 -->
 
 ###### 2.3. La taxe sur la valeur ajoutée (TVA) à taux réduit
 
@@ -1266,7 +1217,6 @@ Cette dépense fiscale a par ailleurs un coût dynamique, passé de 1,1 Md€ en
 [^31]: 31 Travaux dont le périmètre est défini à l’article 278-0 bis A du code général des impôts. 32 Cour des comptes, 2016, « Le taux réduit de TVA sur les travaux d’entretien et d’amélioration des logements de plus de deux ans ». 33 IGF et CGEDD, 2017, « Les aides à la rénovation énergétique des logements privés », p. 19. 34 Le principe de neutralité de la TVA ainsi que l’obligation de se fonder sur des éléments concrets et spécifiques des opérations taxées empêchent, au demeurant, de différencier le taux de TVA applicable à des travaux de rénovation selon qu’ils soient réalisés dans des résidences principales ou secondaires. 35 Ce qui avait bien identifié lors de l’adoption du taux de 5,5 % en 2014 (cf. Sénat, 21 novembre 2013, rapport général n° 156 fait au nom de la commission des finances sur le projet de loi de finances pour 2014).
 
 <!-- p. 65 -->
-<!-- entete-page: 15 Annexe I -->
 
 Compte tenu de ces éléments, la mission rappelle la conclusion du rapport du Conseil des prélèvements obligatoires (CPO) de 2023 sur la TVA37, qui soulignait que les taux réduits de TVA sont des outils inefficaces de politique économique et qu’étant insuffisamment ciblée, la TVA n’est pas le meilleur instrument face aux défis environnementaux.
 
@@ -2241,7 +2191,6 @@ entreprises – 0,7 M€
 <!-- /sommaire -->
 
 <!-- p. 91 -->
-<!-- entete-page: 1 Annexe III -->
 
 ###### 1. Cabinets ministériels
 
@@ -2288,7 +2237,6 @@ entreprises – 0,7 M€
 - M. François Emmanuel Lacassagne, SPP, sous-direction POLSEC, adjoint au chef du bureau des transports et de l’énergie (POLSEC 3)
 
 <!-- p. 92 -->
-<!-- entete-page: Annexe III 2 -->
 
 - M. François-Emmanuel Lacassagne, SPP, sous-direction POLSEC, adjoint au chef du bureau POLSEC 3
 
@@ -2339,7 +2287,6 @@ entreprises – 0,7 M€
 [^1]: 1 Les personnes ayant transmis une contribution écrite à la mission sont signalées par un *.
 
 <!-- p. 93 -->
-<!-- entete-page: 3 Annexe III -->
 
 - M. Bruno Geeraert, service du tourisme, du commerce, de l'artisanat et des services (STCAS), sous-directeur des chambres consulaires (SDCC)
 
@@ -2394,7 +2341,6 @@ entreprises – 0,7 M€
 - M. Angel Prieto, DREETS Auvergne Rhône-Alpes, chef du département entreprises*
 
 <!-- p. 94 -->
-<!-- entete-page: Annexe III 4 -->
 
 - M. Hugo Thierry, DRIEETS d'Ile-de-France, adjoint au chef du département entreprises*
 
@@ -2443,7 +2389,6 @@ entreprises – 0,7 M€
 - Mme Doris Nicklaus, chargée de mission économie circulaire
 
 <!-- p. 95 -->
-<!-- entete-page: 5 Annexe III -->
 
 ###### 2.3.4. Direction générale des infrastructures, des transports et des mobilités (DGITM)
 
@@ -2506,7 +2451,6 @@ entreprises – 0,7 M€
 - M. Arnaud de Rouffignac, direction des relations internationales export, chef des affaires environnementales et sociales
 
 <!-- p. 96 -->
-<!-- entete-page: Annexe III 6 -->
 
 - M. Alexandre Amar, direction des relations internationales export, chef du développement commercial et des données
 
@@ -2565,7 +2509,6 @@ entreprises – 0,7 M€
 - M. Pierre Claudel, directeur général
 
 <!-- p. 97 -->
-<!-- entete-page: 7 Annexe III -->
 
 ###### 4. Collectivités territoriales
 
@@ -2620,7 +2563,6 @@ entreprises – 0,7 M€
 - M. Philippe Macquart, délégué général
 
 <!-- p. 98 -->
-<!-- entete-page: Annexe III 8 -->
 
 - Mme Virgine Muzzolini, directrice de la communication
 
@@ -2673,7 +2615,6 @@ entreprises – 0,7 M€
 ## Lettre de mission
 
 <!-- p. 101 -->
-<!-- entete-page: Pièce jointe -->
 
 ... MINISTÈRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ
 
@@ -2710,7 +2651,6 @@ Vous synthétiserez votre panorama des aides dans une cartographie claire, hiér
 - 1 -
 
 <!-- p. 102 -->
-<!-- entete-page: Pièce jointe -->
 
 \2. Impact des aides aux ménages sur la production industrielle
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +121,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -157,7 +153,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -190,7 +185,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -205,7 +199,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -221,7 +214,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -242,7 +234,6 @@ Par la signature de la convention d’exploitation des TET, l’État définit l
 Le présent programme (n° 785) du compte d’affectation spéciale « Services nationaux de transport conventionnés de voyageurs » a essentiellement vocation à couvrir le financement de la part de la compensation relative à l’exploitation des trains d’équilibre du territoire. La part de la compensation relative à la contribution de l’État aux investissements relatifs à la maintenance et à la régénération du matériel roulant existant, relève du second programme (n° 786) de ce compte d’affectation spéciale.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 Exploitation des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 Il retrace plus précisément en dépenses :
 
@@ -265,7 +256,6 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -308,7 +298,6 @@ La stabilité de cet indicateur par rapport à 2016 s’explique par une baisse 
 - pour l’offre de nuit, les dernières circulations de trains sur la ligne Paris-Irun à la fin du mois de juin 2017 et l’interruption de la liaison de Paris-Portbou de décembre 2016 à juillet 2017, tandis que 2016 avait été marquée par la fermeture des lignes Luxembourg – Nice / Cerbère (juin 2016), Strasbourg – Cerbère (juin 2016), Paris – Saint-Gervais (septembre 2016), Strasbourg – Nice (septembre 2016) et Paris – Bourg-Saint-Maurice (septembre 2016) ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 17 -->
 
 - pour l’offre de jour, le transfert des lignes Hirson-Metz et Reims-Dijon à la région Grand Est au 1 er janvier 2017.
 
@@ -344,7 +333,6 @@ La régularité des trains de nuit s’est en revanche nettement dégradée (81,
 D’une manière générale, comme en 2016, les trains de jour et de nuit ont souffert des limitations de vitesse et du moindre débit provoqué par les importantes campagnes de travaux qui fragilisent sensiblement la production avec un effet domino dans les zones denses dès qu’un train se trouve en retard. Les dernières lignes utilisant du matériel thermique ont également connu une baisse de leur performance du fait de l’ancienneté du matériel et de sa faible fiabilité.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -383,7 +371,6 @@ D’une manière générale, comme en 2016, les trains de jour et de nuit ont so
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 19 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -414,7 +401,6 @@ D’une manière générale, comme en 2016, les trains de jour et de nuit ont so
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -433,7 +419,6 @@ D’une manière générale, comme en 2016, les trains de jour et de nuit ont so
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -464,7 +449,6 @@ D’une manière générale, comme en 2016, les trains de jour et de nuit ont so
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -505,7 +489,6 @@ En 2017, les consommations de crédits se sont limitées :
 1Article 2 de la loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 23 -->
 
 <!-- tableau id=p023-t150 pages=23 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -524,7 +507,6 @@ Les arrêtés du 15 février 2017 et 28 mars 2017 portant report de crédits ont
 La loi de finances rectificative du 28 décembre 2017 a ouvert 50 M€ de crédits supplémentaires en AE et CP en parallèle de la hausse des recettes de taxe d’aménagement du territoire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p024-t161 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -560,7 +542,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -592,7 +573,6 @@ Le prélèvement de la CST et de la TREF nécessaires au financement de la contr
 La différence entre les crédits prévus en LFI et ceux effectivement consommés s’explique par le décalage de calendrier de prélèvement des taxes portant sur SNCF Mobilités qui alimentent le CAS (la CST et la TREF) qui a entraîné un décalage du paiement de la contribution 2016 sur 2017 et de la contribution 2017 sur 2018.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p026-t174 pages=26 -->
 - **Titre** : ACTION N° 02 Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
@@ -618,7 +598,6 @@ Conformément à la feuille de route du Gouvernement relative aux TET en date du
 Les crédits de l'action n° 02 du programme 785 ont permis en 2017 de poursuivre les prestations confiées aux conseils techniques, juridiques et financiers recrutés par l'autorité organisatrice dans sa démarche de pilotage de la convention d'exploitation des TET conclue avec SNCF Mobilités pour la période 2016-2020, notamment au travers de l’ouverture à la concurrence et du lancement de la démarche des schémas directeurs des lignes TET structurantes.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -634,7 +613,6 @@ Les crédits de l'action n° 02 du programme 785 ont permis en 2017 de poursuivr
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -655,7 +633,6 @@ Par la signature de la convention d’exploitation des TET, l’État définit l
 Le présent programme (n° 786) du compte d’affectation spéciale « Services nationaux de transport conventionnés de voyageurs » a essentiellement vocation à couvrir le financement de la part de la compensation liée à la contribution de l’État aux investissements relatifs à la maintenance de régénération du matériel roulant existant.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 Matériel roulant des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 786 29 -->
 
 Il retrace plus précisément en dépenses :
 
@@ -690,7 +667,6 @@ Enfin, dans le cadre des accords de reprises de lignes TET conclus avec les rég
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -731,7 +707,6 @@ Cet objectif traduit la performance globale de la contribution au matériel roul
 Du point de vue de l’efficience de la gestion, la performance est évaluée par l’indicateur « contribution au matériel roulant rapportée aux véhicules-kilomètres » (indicateur 1.1). Cet indicateur a pour finalité d’évaluer les efforts financiers publics déployés pour assurer la bonne disponibilité du matériel roulant nécessaire à l’exploitation des trains d’équilibre du territoire au regard des travaux de maintenance et de régénération réalisés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 31 -->
 
 L’indicateur relatif au nombre de trains supprimés du fait d’une cause matériel roulant (indicateur 1.2) permet d’évaluer, du point de vue de l’usager, l’amélioration de la qualité du service apportée par la régénération du matériel roulant, laquelle est financée par la convention d’exploitation des trains d’équilibre du territoire. Les défaillances de matériel roulant sont la première cause de suppression de trains, mettant ainsi en exergue la moyenne d’âge élevée des matériels roulants nécessaires à l’exploitation des trains d’équilibre du territoire et leur fragilité qui en découle. Le programme d’investissement engagé a notamment pour but de réduire leur nombre.
 
@@ -744,7 +719,6 @@ Les valeurs de ces deux indicateurs seront définitivement établies avec les é
 Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2019 permettra de communiquer la valeur exacte de ces deux indicateurs pour 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -781,7 +755,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 33 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -808,7 +781,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -828,7 +800,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 (*) y.c. FDC et ADP
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -866,7 +837,6 @@ En 2017, les consommations de crédits du CAS se sont limitées :
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -901,7 +871,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 ### JUSTIFICATION PAR ACTION
 

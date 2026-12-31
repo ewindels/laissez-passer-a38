@@ -86,7 +86,6 @@ La France hexagonale comprend les 96 départements d’Europe. S’y ajoutent le
 Des informations complémentaires sont disponibles sur le portail des collectivités locales : www.collectivites-locales.gouv.fr
 
 <!-- p. 6 -->
-<!-- entete-page: ﻿ Sommaire -->
 
 ### 1
 
@@ -126,7 +125,6 @@ Des informations complémentaires sont disponibles sur le portail des collectivi
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: Sommaire ﻿ -->
 
 <!-- sommaire -->
   - 4-2b Les comptes des communes de 10 000 habitants et plus — p. 48
@@ -164,7 +162,6 @@ Des informations complémentaires sont disponibles sur le portail des collectivi
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: ﻿ Sommaire -->
 
 ### 8
 
@@ -212,7 +209,6 @@ Des informations complémentaires sont disponibles sur le portail des collectivi
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 1 Les chiffres clés des collectivités locales -->
 
 #### SYNTHÈSE
 
@@ -233,7 +229,8 @@ Toutefois, derrière cette situation d’ensemble, de fortes disparités existen
 1.  En incluant les établissements publics à caractère administratif, les centres de gestion et le CNFPT. 2.  Sur le périmètre des budgets principaux.
 
 <!-- p. 11 -->
-<!-- entete-page: Les chiffres clés des collectivités locales 1-1 -->
+
+### 1-1 Les chiffres clés des collectivités locales
 
 #### 68,4 millions d’habitants en France au 1er janvier 2026, répartis dans 18 régions, 101 départements et 34 875 communes.
 
@@ -340,7 +337,8 @@ Source : DGCL, Banatic ; Insee, recensement de la population
 CU : communautés urbaines ; CA : communautés d’agglomération ; CC : communautés de communes. Population totale = population municipale + population comptée à part.
 
 <!-- p. 12 -->
-<!-- entete-page: 1-2 Les chiffres clés des finances locales -->
+
+### 1-2 Les chiffres clés des finances locales
 
 Taux de croissance annuels des principaux agrégats comptables
 
@@ -406,7 +404,8 @@ Source : DGCL - Données DGFIP, comptes de gestion - budgets principaux.
 Source : DGCL - Données DGFIP, comptes de gestion - budgets principaux.
 
 <!-- p. 13 -->
-<!-- entete-page: Les chiffres clés de la fiscalité locale 1-3 -->
+
+### 1-3 Les chiffres clés de la fiscalité locale
 
 Produits des principales recettes fiscales
 
@@ -465,7 +464,8 @@ CVAE
 Source : DGCL. Données DGFiP, REI et comptes de gestion - budgets principaux et annexes.
 
 <!-- p. 14 -->
-<!-- entete-page: 1-4 Les chiffres clés des transferts de l’État aux collectivités -->
+
+### 1-4 Les chiffres clés des transferts de l’État aux collectivités
 
 Montants des transferts
 
@@ -554,7 +554,8 @@ Source : PLF 2025.
 (a) Fonds de sauvegarde des départements ; ressources formation professionnelle et apprentissage.
 
 <!-- p. 15 -->
-<!-- entete-page: de la fonction publique territoriale 1-5 Les chiffres clés -->
+
+### 1-5 Les chiffres clés de la fonction publique territoriale
 
 Taux de croissance annuel des effectifs de la FPT
 
@@ -726,7 +727,6 @@ Catégorie C Indéterminée Catégorie A Catégorie B
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 2 Les collectivités locales et leur population -->
 
 #### PRÉSENTATION
 
@@ -751,7 +751,6 @@ Entre janvier 2025 et janvier 2026, la baisse du nombre de syndicats s’est pou
 - Les données de synthèse sur les intercommunalités sont téléchargeables sur : www.collectivites-locales.gouv.fr/etudes-et-statistiques-locales.
 
 <!-- p. 19 -->
-<!-- entete-page: Les collectivités locales et leur population 2 -->
 
 #### DÉFINITIONS
 
@@ -794,7 +793,6 @@ Les établissements publics de coopération intercommunale (EPCI) désignent les
 - La communauté de communes (CC) Créée par la loi du 6 février 1992 et renforcée par la loi du 12 juillet 1999, la communauté de communes est un EPCI à fisca­ lité propre regroupant plusieurs communes, associées au sein d’un espace de solidarité, autour d’un projet commun de développement économique et d’aménagement de l’espace.
 
 <!-- p. 20 -->
-<!-- entete-page: 2 Les collectivités locales et leur population -->
 
 - La communauté d’agglomération (CA) Créée par la loi du 12 juillet 1999 et modifiée par la loi du 16 décembre 2010, la communauté d’agglomération est un EPCI à fiscalité propre regroupant plusieurs communes formant, à la date de sa création, un ensemble de plus de 50 000 habitants d’un seul tenant et sans enclave, autour d’une ou plusieurs com­ munes-centre de plus de 15 000 habitants (des dérogations existent pour ces deux seuils démographiques).
 
@@ -827,7 +825,6 @@ Les établissements publics de coopération intercommunale (EPCI) désignent les
 - les communes de 10 000 habitants ou plus réalisent tous les ans une enquête par sondage auprès d’un échantillon de 8 % des logements. Le recensement de la population des collectivités d’outre-mer et de la Nouvelle-Calédonie relève, selon les cas, des articles 156 ou 157 du titre V de la loi no 2002-276 du 27 février 2002. Les populations légales de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon, dont le recensement est réalisé dans le cadre général du recensement rénové (article 156), sont actualisées chaque année.
 
 <!-- p. 21 -->
-<!-- entete-page: Les collectivités locales et leur population 2 -->
 
 Les autres COM ainsi que la Nouvelle-Calédonie procèdent, par dérogation (article 157), à des recensements généraux de la popu­ lation tous les cinq ans. Pour Mayotte, le dernier recensement général a eu lieu en 2017, sous la forme d’une enquête exhaustive dans toutes les communes. À la suite de la loi no 2017–256 du 28 février 2017 relative à l’égalité réelle outre-mer, Mayotte intègre progressivement le même protocole de collecte annuelle que les autres départements français.
 
@@ -840,7 +837,8 @@ Les autres COM ainsi que la Nouvelle-Calédonie procèdent, par dérogation (art
 - La population totale d’une commune est égale à la somme de la population municipale et de la population comptée à part de la commune.
 
 <!-- p. 22 -->
-<!-- entete-page: 2-1 Le découpage administratif de la République et sa population -->
+
+### 2-1 Le découpage administratif de la République et sa population
 
 <!-- tableau id=p022-t094 pages=22 -->
 - **Titre** : Le découpage administratif de la République (en nombre)
@@ -890,7 +888,8 @@ Futuna (Territoire, découpé en trois circonscriptions territoriales). Terres a
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Le nombre de collectivités territoriales 2-2 -->
+
+### 2-2 Le nombre de collectivités territoriales
 
 <!-- tableau id=p023-t094 pages=23 -->
 - **Titre** : Les collectivités territoriales en France métropolitaine et dans les départements d’outre-mer (en nombre de collectivités)
@@ -924,7 +923,8 @@ Futuna (Territoire, découpé en trois circonscriptions territoriales). Terres a
 (a) Le passage en 2021 de 96 à 95 conseils départementaux est lié à la création de la Collectivité européenne d’Alsace, département de droit commun, par le décret n° 2019-142 du 27 février 2019 portant regroupement des départements du Bas-Rhin et du Haut-Rhin.
 
 <!-- p. 24 -->
-<!-- entete-page: 2-3a Les communes par taille -->
+
+### 2-3a Les communes par taille
 
 <!-- tableau id=p024-t095 pages=24 -->
 - **Titre** : Nombre de communes et population municipale au 1er janvier 2026, selon la taille des communes
@@ -966,7 +966,8 @@ Futuna (Territoire, découpé en trois circonscriptions territoriales). Terres a
 Le département de Mayotte a été recensé en 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: Les communes par taille 2-3b -->
+
+### 2-3b Les communes par taille
 
 <!-- tableau id=p025-t095 pages=25 -->
 - **Titre** : Répartition (en % et en % cumulés) du nombre de communes et de la population municipale au 1er janvier 2026, selon la taille des communes
@@ -1038,7 +1039,8 @@ Champ : France métropolitaine + DOM.
 Lecture : les communes de moins de 3 000 habitants regroupent 89,2 % des communes ; elles regroupent 28,1 % de la population.
 
 <!-- p. 26 -->
-<!-- entete-page: 2-4 Les communes de plus de 100 000 habitants -->
+
+### 2-4 Les communes de plus de 100 000 habitants
 
 Les communes de plus de 100 000 habitants (en nombre d’habitants)
 
@@ -1108,7 +1110,8 @@ sur 6 ans 2020
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: de collectivités territoriales 2-5a Les groupements -->
+
+### 2-5a Les groupements de collectivités territoriales
 
 <!-- tableau id=p027-t085 pages=27 -->
 - **Titre** : Nombre de groupements de communes à fiscalité propre
@@ -1171,7 +1174,8 @@ sur 6 ans 2020
 (a) Y compris syndicats en arrêt de compétence.
 
 <!-- p. 28 -->
-<!-- entete-page: 2-5b Les groupements de collectivités territoriales -->
+
+### 2-5b Les groupements de collectivités territoriales
 
 L’intercommunalité à fiscalité propre au 1er janvier 2026
 
@@ -1184,7 +1188,8 @@ Cartographie : DGCL - DESL/CAT, janvier 2026.
 Fond de carte : © IGN - 2023. Tous droits réservés.
 
 <!-- p. 29 -->
-<!-- entete-page: Les groupements de communes à fiscalité propre par taille 2-6 -->
+
+### 2-6 Les groupements de communes à fiscalité propre par taille
 
 <!-- tableau id=p029-t095 pages=29 -->
 - **Titre** : Répartition des groupements de communes à fiscalité propre par taille démographique au 1er janvier 2026
@@ -1248,7 +1253,8 @@ EPCI à fiscalité propre car elle en exerce les compétences.
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 2-7a Les principaux groupements de communes à fiscalité propre -->
+
+### 2-7a Les principaux groupements de communes à fiscalité propre
 
 Les 21 métropoles au 1er janvier 2026
 
@@ -1342,7 +1348,8 @@ tement
 (a) Population totale en vigueur en 2026 (millésimée 2023).
 
 <!-- p. 31 -->
-<!-- entete-page: de communes à fiscalité propre 2-7b Les principaux groupements -->
+
+### 2-7b Les principaux groupements de communes à fiscalité propre
 
 Les 97 communautés d’agglomération de plus de 100 000 habitants au 1er janvier 2026
 
@@ -1417,7 +1424,6 @@ tement
 974 CA du Sud 4 135 696
 
 <!-- p. 32 -->
-<!-- entete-page: 2-7b Les principaux groupements de communes à fiscalité propre -->
 
 N° du
 
@@ -1494,7 +1500,8 @@ Champ : France.
 (a) Population totale en vigueur en 2026 (millésimée 2023).
 
 <!-- p. 33 -->
-<!-- entete-page: de communes à fiscalité propre Les principaux groupements 2-7c -->
+
+### 2-7c Les principaux groupements de communes à fiscalité propre
 
 Les 41 communautés de communes de plus de 50 000 habitants au 1er janvier 2026
 
@@ -1590,7 +1597,6 @@ Champ : France.
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 3 Les finances des administrations publiques locales -->
 
 #### PRÉSENTATION
 
@@ -1613,7 +1619,6 @@ Les données figurant dans ce chapitre sont établies par l’Insee, selon les c
 Les données détaillées sont disponibles sur le site de l’Insee : www.insee.fr dans le thème « Les comptes de la Nation en 2025 », rubrique « Finances publiques ».
 
 <!-- p. 37 -->
-<!-- entete-page: Les finances des administrations publiques locales 3 -->
 
 #### DÉFINITIONS
 
@@ -1650,7 +1655,8 @@ Les données détaillées sont disponibles sur le site de l’Insee : www.inse
 - le PIB est égal à la somme des emplois des comptes d’exploi­ tation des secteurs institutionnels : rémunération des salariés, impôts sur la production et les importations moins les subven­ tions, excédent brut d’exploitation et revenu mixte.
 
 <!-- p. 38 -->
-<!-- entete-page: 3-1 Les administrations publiques locales dans les comptes de la Nation -->
+
+### 3-1 Les administrations publiques locales dans les comptes de la Nation
 
 <!-- tableau id=p038-t094 pages=38 -->
 - **Titre** : Les administrations publiques locales dans les comptes de la Nation (en milliards d’euros)
@@ -1726,7 +1732,8 @@ Poids des dépenses des administrations publiques locales dans les dépenses pub
 Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 
 <!-- p. 39 -->
-<!-- entete-page: Les comptes des administrations publiques locales 3-2 -->
+
+### 3-2 Les comptes des administrations publiques locales
 
 <!-- tableau id=p039-t094 pages=39 -->
 - **Titre** : Les comptes des administrations publiques locales (en milliards d’euros)
@@ -1780,7 +1787,8 @@ Les intitulés sont suivis de la codification correspondante dans la nomenclatur
 (d) Production pour emploi final propre (P12), paiements partiels des ménages (partie de P13) et autres subventions sur la production (D39).
 
 <!-- p. 40 -->
-<!-- entete-page: 3-3 La formation brute de capital fixe des administrations publiques -->
+
+### 3-3 La formation brute de capital fixe des administrations publiques
 
 <!-- tableau id=p040-t094 pages=40 -->
 - **Titre** : Formation brute de capital fixe des administrations publiques (en milliards d’euros)
@@ -1843,7 +1851,8 @@ Taux de croissance annuel de la formation brute de capital fixe des administrati
 Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 
 <!-- p. 41 -->
-<!-- entete-page: Les capacités ou besoins de financement des administrations publiques 3-4 -->
+
+### 3-4 Les capacités ou besoins de financement des administrations publiques
 
 <!-- tableau id=p041-t094 pages=41 -->
 - **Titre** : Capacités (+) ou besoins (-) de financement des administrations publiques (en milliards d’euros)
@@ -1913,7 +1922,8 @@ Capacités (+) ou besoins (-) de financement des administrations publiques (en %
 Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 
 <!-- p. 42 -->
-<!-- entete-page: 3-5 Les dépenses des administrations publiques par fonction -->
+
+### 3-5 Les dépenses des administrations publiques par fonction
 
 <!-- tableau id=p042-t096 pages=42 -->
 - **Titre** : Les dépenses(a) des administrations publiques en 2024 (en milliards d’euros)
@@ -1991,7 +2001,6 @@ Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 4 Les finances des co llectivités locale -->
 
 #### PRÉSENTATION
 
@@ -2008,7 +2017,6 @@ Aux résultats fournis par les budgets principaux des collectivités, on peut aj
 En termes fonctionnels (finalité de la dépense), les dépenses liées à l’aménagement des territoires et habitat (+ 2,7 %) et à la santé et à l’action sociale (+ 5,0 %) sont celles qui ont le plus augmenté en 2025. À l’inverse, celles consacrées à l’« Enseignement, formation et apprentissage » ou à la « Culture, vie sociale, sport et jeunesse » marquent le pas cette année (respectivement - 1,2 % et - 1,1 % en 2025) (fiches 4.13).
 
 <!-- p. 45 -->
-<!-- entete-page: Les finances des co llectivités locale 4 -->
 
 #### POUR EN SAVOIR PLUS
 
@@ -2053,7 +2061,6 @@ Ratio 11 = Dette /RRF = taux d’endettement : mesure la charge de la dette d
 Population « municipale », « comptée à part », « totale », et popu­ lation « DGF » Dans le recensement de la population, la « population totale » est égale à la « population municipale » augmentée de la « population comptée à part », c’est-à-dire les personnes recensées sur d’autres communes mais qui ont conservé un lien avec une résidence sur la commune (par exemple les étudiants). Pour le calcul des dota­ tions on inclut ces habitants comptés à part ; on considère en effet que ces personnes pèsent sur le budget de fonctionnement de la commune même si elles résident habituellement dans une autre commune. Pour tenir compte des conditions particulières de certaines com­ munes, qui pèsent sur leur fonctionnement, cette population totale est, en plus, majorée en fonction de deux critères particuliers. Il ne s’agit plus d’habitants « réels » recensés, mais d’une attribution for­ faitaire exprimée en nombre d’habitants par commodité de calcul.
 
 <!-- p. 46 -->
-<!-- entete-page: 4 Les finances des co llectivités locale -->
 
 - majoration en fonction du nombre de résidences secondaires :
 
@@ -2072,7 +2079,8 @@ la population totale issue du recensement est forfaitairement majorée d’un ha
 - Les communes classées en zone de montagne Le classement des communes en zone de montagne repose sur les dispositions du règlement no 1257/1999 du Conseil de l’UE du 17 mai 1999 concernant le soutien au développement rural et plus particulièrement sur son article 18 pour la montagne, et la directive 76/401/CEE du Conseil du 6 avril 1976 (détermination précise des critères pour le classement en France en zone de montagne).
 
 <!-- p. 47 -->
-<!-- entete-page: et de leurs groupements à fiscalité propre 4-1 Les comptes des collectivités territoriales -->
+
+### 4-1 Les comptes des collectivités territoriales et de leurs groupements à fiscalité propre
 
 Les comptes des collectivités territoriales et de leurs groupements à fiscalité propre(a) - Opérations réelles (en milliards d’euros)
 
@@ -2130,7 +2138,8 @@ Les comptes des collectivités territoriales et de leurs groupements à fiscalit
 Montants non consolidés entre les différents niveaux de collectivités ; la consolidation est présentée à l’annexe 2D en incluant les budgets principaux et annexes. (a) Y compris les établissements publics territoriaux (EPT) de la métropole du grand Paris (MGP). (b) Les évolutions des Achats et charges externes, des Dépenses d’intervention et des Ventes de biens et services sont calculées hors CTU Martinique et deux régions suite à des modifications d’inscriptions comptables importantes. (c) La dette de l’année N n’est pas exactement égale à la dette de l’année N - 1 augmentée du flux net de dette de l’année N, du fait de certaines différences conceptuelles entre le stock et les flux reportés ici. (d) La trésorerie nette rapportée aux dépenses de fonctionnement exprimée en jour. Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montants en opérations réelles calculés hors gestion active de la dette.
 
 <!-- p. 48 -->
-<!-- entete-page: 4-2 Les comptes des communes -->
+
+### 4-2 Les comptes des communes
 
 Les comptes des communes - Opérations réelles (en milliards d’euros)
 
@@ -2196,7 +2205,8 @@ Les comptes des communes - Opérations réelles (en milliards d’euros)
 Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montants en opérations réelles, calculés hors gestion active de la dette.
 
 <!-- p. 49 -->
-<!-- entete-page: Les comptes des communes 4-2a -->
+
+### 4-2a Les comptes des communes
 
 Les comptes des communes de moins de 10 000 habitants - Opérations réelles (en milliards d’euros)
 
@@ -2255,7 +2265,8 @@ Les comptes des communes de moins de 10 000 habitants - Opérations réelles (e
 Variations calculées à champ constant, c’est-à-dire sur les communes ayant le même numéro Siren sur deux années consécutives (et qui n’ont donc a priori pas changé significativement de contour). Communes ayant moins de 10 000 habitants en population totale l’année N pour les variations entre les années N - 1 et N. (a) La dette de l’année N n’est pas exactement égale à la dette de l’année N - 1 augmentée du flux net de dette de l’année N, du fait de certaines différences conceptuelles entre le stock et les flux reportés ici. (b) La trésorerie nette rapportée aux dépenses de fonctionnement exprimée en jour. Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montants en opérations réelles calculés hors gestion active de la dette.
 
 <!-- p. 50 -->
-<!-- entete-page: 4-2b Les comptes des communes -->
+
+### 4-2b Les comptes des communes
 
 Les comptes des communes de 10 000 habitants et plus - Opérations réelles (en milliards d’euros)
 
@@ -2323,7 +2334,8 @@ Variations calculées à champ constant, c’est-à-dire sur les communes ayant 
 Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montants en opérations réelles calculés hors gestion active de la dette.
 
 <!-- p. 51 -->
-<!-- entete-page: de communes à fiscalité propre 4-3 Les comptes des groupements -->
+
+### 4-3 Les comptes des groupements de communes à fiscalité propre
 
 Les comptes des groupements de communes à fiscalité propre(a) - Opérations réelles (en milliards d’euros)
 
@@ -2390,7 +2402,8 @@ Les comptes des groupements de communes à fiscalité propre(a) - Opérations r�
 Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montants en opérations réelles calculés hors gestion active de la dette.
 
 <!-- p. 52 -->
-<!-- entete-page: 4-4 Les comptes du secteur communal -->
+
+### 4-4 Les comptes du secteur communal
 
 Les comptes des communes et de leurs groupements à fiscalité propre(a) - Opérations réelles (en milliards d’euros)
 
@@ -2459,7 +2472,8 @@ Montants non consolidés entre les différents niveaux de collectivités ; la co
 Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montants en opérations réelles calculés hors gestion active de la dette.
 
 <!-- p. 53 -->
-<!-- entete-page: Les comptes des départements 4-5 -->
+
+### 4-5 Les comptes des départements
 
 Les comptes des départements(a) - Opérations réelles (en milliards d’euros)
 
@@ -2529,7 +2543,8 @@ Les comptes des départements(a) - Opérations réelles (en milliards d’euros)
 Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montants en opérations réelles calculés hors gestion active de la dette.
 
 <!-- p. 54 -->
-<!-- entete-page: 4-6 Les comptes des régions et des CTU -->
+
+### 4-6 Les comptes des régions et des CTU
 
 Les comptes des régions et des collectivités territoriales uniques (CTU) (a) - Opérations réelles (en milliards d’euros)
 
@@ -2598,7 +2613,8 @@ Les comptes des régions et des collectivités territoriales uniques (CTU) (a) -
 (d) La trésorerie nette rapportée aux dépenses de fonctionnement exprimée en jour.
 
 <!-- p. 55 -->
-<!-- entete-page: Les ratios financiers obligatoires du secteur communal 4-7a -->
+
+### 4-7a Les ratios financiers obligatoires du secteur communal
 
 <!-- tableau id=p055-t094 pages=55 -->
 - **Titre** : Ratios financiers des communes par strate de population en 2025
@@ -2699,7 +2715,8 @@ Champ : France métropolitaine.
 [^1]: 1 000
 
 <!-- p. 56 -->
-<!-- entete-page: 4-7b Les ratios financiers obligatoires du secteur communal -->
+
+### 4-7b Les ratios financiers obligatoires du secteur communal
 
 <!-- tableau id=p056-t094 pages=56 -->
 - **Titre** : Ratios financiers des communes en 2025 selon le type de communes et leur population
@@ -2752,7 +2769,8 @@ Hors gestion active de la dette.
 Champ : France métropolitaine.
 
 <!-- p. 57 -->
-<!-- entete-page: Les ratios financiers obligatoires du secteur communal 4-7c -->
+
+### 4-7c Les ratios financiers obligatoires du secteur communal
 
 <!-- tableau id=p057-t094 pages=57 -->
 - **Titre** : Ratios financiers des groupements de communes à fiscalité propre en 2025 (a)
@@ -2846,7 +2864,8 @@ Hors gestion active de la dette.
 (a) Hors métropole de Lyon, mais y compris métropole du grand Paris (MGP) et établissements publics territoriaux (EPT) de la MGP.
 
 <!-- p. 58 -->
-<!-- entete-page: 4-8 Les ratios financiers obligatoires des départements et des régions -->
+
+### 4-8 Les ratios financiers obligatoires des départements et des régions
 
 <!-- tableau id=p058-t094 pages=58 -->
 - **Titre** : Ratios financiers des conseils départementaux par strate de population en 2025
@@ -2907,7 +2926,8 @@ Champ : France hors Mayotte.
 Hors gestion active de la dette.
 
 <!-- p. 59 -->
-<!-- entete-page: Les comptes des syndicats 4-9 -->
+
+### 4-9 Les comptes des syndicats
 
 Les comptes des syndicats (a) - Opérations réelles (en milliards d’euros)
 
@@ -2965,7 +2985,8 @@ Les comptes des syndicats (a) - Opérations réelles (en milliards d’euros)
 (a) Types 421 à 424 dans les comptes de gestion, c’est-à-dire y compris les syndicats intercommunaux à vocation multiple (SIVOM), les syndicats intercommuaux à vocation unique (SIVU), les pôles métropolitains et les PETR, mais hors EPT (assimilés à des EPCI à fiscalité propre dans nos statistiques). (b) La dette de l’année N n’est pas exactement égale à la dette de l’année N - 1 augmentée du flux net de dette de l’année N, du fait de certaines différences conceptuelles entre le stock et les flux reportés ici. (c) La trésorerie nette rapportée aux dépenses de fonctionnement exprimée en jour. Source : DGCL. Données DGFiP, comptes de gestion ; budgets principaux. Montants calculés hors gestion active de la dette.
 
 <!-- p. 60 -->
-<!-- entete-page: 4-10 Les comptes des collectivités locales y compris les syndicats -->
+
+### 4-10 Les comptes des collectivités locales y compris les syndicats
 
 Les comptes des collectivités locales y compris syndicats (a) - Opérations réelles (en milliards d’euros)
 
@@ -3023,7 +3044,8 @@ Les comptes des collectivités locales y compris syndicats (a) - Opérations ré
 (a) Types 421 à 424 dans les comptes de gestion, c’est-à-dire y compris les syndicats intercommunaux à vocation multiple (SIVOM), les syndicats intercommuaux à vocation unique (SIVU), les pôles métropolitains et les PETR, mais hors EPT (assimilés à des EPCI à fiscalité propre dans nos statistiques). (b) Les évolutions des Achats et charges externes, des Dépenses d’intervention et des Ventes de biens et services sont calculées hors CTU Martinique et deux régions en 2024 et 2025, à la suite des modifications d’inscriptions comptables importantes. (c) La dette de l’année N n’est pas exactement égale à la dette de l’année N - 1 augmentée du flux net de dette de l’année N, du fait de certaines différences conceptuelles entre le stock et les flux reportés ici. (d) La trésorerie nette rapportée aux dépenses de fonctionnement exprimée en jour. Source : DGCL. Données DGFiP, comptes de gestion ; budgets principaux. Montants calculés hors gestion active de la dette. Données non consolidées entre les différents niveaux de collectivités, sauf reversements fiscaux.
 
 <!-- p. 61 -->
-<!-- entete-page: Les budgets annexes 4-11 -->
+
+### 4-11 Les budgets annexes
 
 Ensemble des collectivités locales (y compris syndicats) (a) - Opérations réelles (en milliards d’euros)
 
@@ -3083,7 +3105,8 @@ Montants non consolidés entre les différents niveaux de collectivités. La con
 Source : DGCL. Données DGFiP, comptes de gestion ; budgets annexes, y compris les EPSM (M22). Montants en opérations réelles calculés hors gestion active de la dette.
 
 <!-- p. 62 -->
-<!-- entete-page: 4-12a Les comptes consolidés des collectivités locales et leur décomposition -->
+
+### 4-12a Les comptes consolidés des collectivités locales et leur décomposition
 
 Consolidation de l’ensemble des collectivités (y compris syndicats) (a) - Opérations réelles (en milliards d’euros)
 
@@ -3141,7 +3164,8 @@ Consolidation de l’ensemble des collectivités (y compris syndicats) (a) - Op�
 Source : DGCL. Données DGFiP, comptes de gestion ; budgets principaux et annexes, consolidés des flux croisés. Montants en opérations réelles calculés hors gestion active de la dette.
 
 <!-- p. 63 -->
-<!-- entete-page: Les comptes consolidés des collectivités locales et leur décomposition par région 4-12b -->
+
+### 4-12b Les comptes consolidés des collectivités locales et leur décomposition par région
 
 <!-- tableau id=p063-t094 pages=63 -->
 - **Titre** : Consolidation de l’ensemble des collectivités (y compris syndicats) (a) par région
@@ -3198,7 +3222,8 @@ Source : DGCL. Données DGFiP, comptes de gestion ; budgets principaux et annexe
 Source : DGCL. Données DGFiP, comptes de gestion ; budgets principaux et annexes, consolidés des flux croisés. Insee, recensement de la population.
 
 <!-- p. 64 -->
-<!-- entete-page: 4-13a Ventilation fonctionnelle des dépenses des communes -->
+
+### 4-13a Ventilation fonctionnelle des dépenses des communes
 
 <!-- tableau id=p064-t094 pages=64 -->
 - **Titre** : Communes de 3 500 habitants ou plus (en millions d’euros)
@@ -3274,7 +3299,8 @@ Source : DGCL. Données DGFiP, comptes de gestion ; budgets principaux et annexe
 La Ville de Paris est considérée comme une commune.
 
 <!-- p. 65 -->
-<!-- entete-page: Ventilation fonctionnelle des dépenses des groupements de communes à FP 4-13b -->
+
+### 4-13b Ventilation fonctionnelle des dépenses des groupements de communes à FP
 
 <!-- tableau id=p065-t094 pages=65 -->
 - **Titre** : GFP ayant au moins une commune de 3 500 habitants ou plus (en millions d’euros)
@@ -3351,7 +3377,8 @@ La Ville de Paris est considérée comme une commune.
 Champ : GFP ayant au moins une commune de 3 500 habitants ou plus. La métropole de Lyon est considérée comme un GFP.
 
 <!-- p. 66 -->
-<!-- entete-page: 4-13c Ventilation fonctionnelle des dépenses des départements -->
+
+### 4-13c Ventilation fonctionnelle des dépenses des départements
 
 <!-- tableau id=p066-t094 pages=66 -->
 - **Titre** : Départements (en millions d’euros)
@@ -3428,7 +3455,8 @@ hors Paris, Guyane, Martinique, Corse et communes de la métropole de Lyon.
 Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux.
 
 <!-- p. 67 -->
-<!-- entete-page: Ventilation fonctionnelle des dépenses des régions et des CTU 4-13d -->
+
+### 4-13d Ventilation fonctionnelle des dépenses des régions et des CTU
 
 <!-- tableau id=p067-t094 pages=67 -->
 - **Titre** : Régions et CTU (en millions d’euros)
@@ -3499,7 +3527,8 @@ Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux.
 Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux.
 
 <!-- p. 68 -->
-<!-- entete-page: 4-13e Ventilation fonctionnelle des dépenses des CT et de leurs groupements à FP -->
+
+### 4-13e Ventilation fonctionnelle des dépenses des CT et de leurs groupements à FP
 
 <!-- tableau id=p068-t094 pages=68 -->
 - **Titre** : Collectivités territoriales et leurs groupements à fiscalité propre (en millions d’euros)
@@ -3555,7 +3584,8 @@ Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux.
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: Ventilation fonctionnelle des dépenses des budgets annexes et des syndicats 4-13f -->
+
+### 4-13f Ventilation fonctionnelle des dépenses des budgets annexes et des syndicats
 
 <!-- tableau id=p069-t094 pages=69 -->
 - **Titre** : Budgets annexes (a)
@@ -3634,7 +3664,6 @@ Source : DGCL. Données DGFiP ; comptes de gestion.
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 5 La fiscalité local -->
 
 #### PRÉSENTATION
 
@@ -3657,7 +3686,6 @@ Aux impôts directs s’ajoutent d’autres taxes locales, dont les plus importa
 « La fiscalité directe locale en 2025 », DGCL, BIS n° 209, mai 2026.
 
 <!-- p. 73 -->
-<!-- entete-page: La fiscalité local 5 -->
 
 #### DÉFINITIONS
 
@@ -3696,7 +3724,6 @@ Autres taxes locales
 - Taxe additionnelle spéciale annuelle (TASA) Instaurée en 2015 au profit de la région Île-de-France, elle permet de financer les dépenses d’investissements en faveur des transports en commun de la région. Cette taxe prend la forme de deux taxes additionnelles : une à la taxe foncière sur les propriétés bâties et une à la cotisation foncière des entreprises.
 
 <!-- p. 74 -->
-<!-- entete-page: 5 La fiscalité local -->
 
 Autres impôts et taxes
 
@@ -3727,7 +3754,8 @@ Taux d’imposition
 - Effet base, effet taux L’effet base correspond à l’évolution que les produits auraient connue à taux d’imposition constants, c’est-à-dire si les bases avaient été les seules à évoluer ; l’effet taux explique la part res­ tante de l’évolution globale. De cette façon, quand un groupement perçoit une année une taxe alors qu’il ne la percevait pas l’année précédente, l’augmentation du produit qui en résulte est intégra­ lement retranscrite dans l’effet taux : sa base imposable n’a pas changé (à contour du groupement identique, bien sûr) et comme l’effet base est calculé en multipliant cette base inchangée à des taux d’imposition constants, cet effet base est forcément nul. Par déduction, toute l’augmentation du produit provient de l’effet taux.
 
 <!-- p. 75 -->
-<!-- entete-page: Vue d’ensemble de la fiscalité locale 5-1 -->
+
+### 5-1 Vue d’ensemble de la fiscalité locale
 
 Impôts et taxes perçus par les collectivités locales (en millions d’euros)
 
@@ -3766,7 +3794,8 @@ Champ : ensemble des budgets (principaux et annexes) des collectivités locales 
 Source : DGCL. Données DGFiP, REI pour les impôts locaux et comptes de gestion pour les autres.
 
 <!-- p. 76 -->
-<!-- entete-page: 5-2 Les recettes de la fiscalité locale -->
+
+### 5-2 Les recettes de la fiscalité locale
 
 <!-- tableau id=p076-t094 pages=76 -->
 - **Titre** : Les recettes de la fiscalité locale(a)
@@ -3827,7 +3856,8 @@ Source : DGCL. Données DGFiP, REI pour les impôts locaux et comptes de gestion
 (a) La métropole de Lyon et les EPT de la métropole du grand Paris (MGP) sont, par convention statistique, intégralement assimilés aux GFP.      (b) Y compris majo­ ration des résidences secondaires.      (c) Y compris la taxe additionnelle au foncier non bâti.      (d) Par collectivité réellement bénéficiaire, après reversement des GFP aux syndicats. Source : DGCL. Données DGFIP, REI.
 
 <!-- p. 77 -->
-<!-- entete-page: Bases nettes et taux moyens d’imposition 5-3 -->
+
+### 5-3 Bases nettes et taux moyens d’imposition
 
 <!-- tableau id=p077-t094 pages=77 -->
 - **Titre** : Les bases nettes(a)
@@ -3871,7 +3901,6 @@ Source : DGCL. Données DGFiP, REI pour les impôts locaux et comptes de gestion
 (a) La métropole de Lyon et les EPT de la métropole du grand Paris (MGP) sont, par convention statistique, intégralement assimilés aux GFP. (b) À partir de 2021, la base nette de la TH sur les résidences secondaires pour les communes et les GFP. Base nette de la TH sur tous les locaux pour les syndicats. (c) Non compris la taxe additionnelle au foncier non bâti. (d) La base du secteur communal est la somme des bases communales et intercommunales en FPU, en ZAE et en ZDE. Source : DGCL. Données DGFIP, REI.
 
 <!-- p. 78 -->
-<!-- entete-page: 5-3 Bases nettes et taux moyens d’imposition -->
 
 <!-- tableau id=p078-t094 pages=78 -->
 - **Titre** : Les taux moyens d’imposition (a)
@@ -3938,7 +3967,8 @@ Pour chaque type de collectivité, les taux moyens des taxes dites « ménages
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: des taxes en 2025 : effet base et effet taux Décomposition de l’évolution des produits 5-4 -->
+
+### 5-4 Décomposition de l’évolution des produits des taxes en 2025 : effet base et effet taux
 
 <!-- tableau id=p079-t094 pages=79 -->
 - **Titre** : Décomposition de l’évolution des produits des taxes en 2025 : effet base et effet taux (en %)
@@ -3991,7 +4021,8 @@ Pour chaque type de collectivité, les taux moyens des taxes dites « ménages
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 5-5 Les contributions de l’État à la fiscalité directe locale -->
+
+### 5-5 Les contributions de l’État à la fiscalité directe locale
 
 <!-- tableau id=p080-t094 pages=80 -->
 - **Titre** : Compensations et dégrèvements législatifs au titre de la fiscalité directe locale (en millions d’euros)
@@ -4052,7 +4083,8 @@ Source : DGCL. Données DGFIP.
 Source : DGCL. Données DGFIP.
 
 <!-- p. 81 -->
-<!-- entete-page: Redevances et recettes tarifaires 5-6 -->
+
+### 5-6 Redevances et recettes tarifaires
 
 Principales redevances et recettes tarifaires en 2025 (en millions d’euros)
 
@@ -4133,7 +4165,6 @@ Présentations - Définitions 82
 6-3 Détail des dotations et compensations, et répartition de la DGF 86
 
 <!-- p. 84 -->
-<!-- entete-page: 6 Les concours financiers de l’Éta -->
 
 #### PRÉSENTATION
 
@@ -4154,7 +4185,6 @@ Par rapport aux montants prévus en loi de finances initiale ou en projets de lo
 Consulter l’espace dédié aux dotations sur le site www.collectivites-locales.gouv.fr : http://www.dotations-dgcl.interieur.gouv.fr/consultation/accueil.php.
 
 <!-- p. 85 -->
-<!-- entete-page: Les concours financiers de l’Éta 6 -->
 
 #### DÉFINITIONS
 
@@ -4195,7 +4225,8 @@ Les transferts de compétences opérés depuis 1984 ont donné lieu à un transf
 - Le fonds de compensation de la TVA (FCTVA) assure aux collectivités locales, à leurs groupements et aux établissements publics locaux, la compensation, à un taux forfaitaire, de la TVA dont elles s’acquittent pour leurs dépenses d’investissement.
 
 <!-- p. 86 -->
-<!-- entete-page: 6-1 Transferts financiers de l’État aux collectivités locales -->
+
+### 6-1 Transferts financiers de l’État aux collectivités locales
 
 <!-- tableau id=p086-t094 pages=86 -->
 - **Titre** : Les transferts financiers de l’État aux collectivités locales (autorisations d’engagement en millions d’euros)
@@ -4245,7 +4276,8 @@ Les transferts de compétences opérés depuis 1984 ont donné lieu à un transf
 Pour le détail des parties III et IV, voir la version en ligne
 
 <!-- p. 87 -->
-<!-- entete-page: aux collectivités locales exécutés Transferts financiers de l’État 6-2 -->
+
+### 6-2 Transferts financiers de l’État aux collectivités locales exécutés
 
 <!-- tableau id=p087-t094 pages=87 -->
 - **Titre** : Les transferts financiers exécutés (autorisations d’engagement en millions d’euros)
@@ -4294,7 +4326,8 @@ Pour le détail des parties III et IV, voir la version en ligne
 Pour le détail des parties III et IV, voir la version en ligne
 
 <!-- p. 88 -->
-<!-- entete-page: 6-3 Les dotations, subventions de fonctionnement, compensation d’exonérations et dégrèvements -->
+
+### 6-3 Les dotations, subventions de fonctionnement, compensation d’exonérations et dégrèvements
 
 <!-- tableau id=p088-t094 pages=88 -->
 - **Titre** : Dotations et subventions de fonctionnement (autorisations d’engagement en millions d’euros, votés en loi de finances initiale)
@@ -4342,7 +4375,6 @@ Source : Direction du budget ; projets de loi de finances.
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: compensation d’exonérations et dégrèvements Les dotations, subventions de fonctionnement, 6-3 -->
 
 <!-- tableau id=p089-t085 pages=89 -->
 - **Titre** : Répartition de la DGF
@@ -4382,7 +4414,6 @@ Présentation - Définitions 90
 7-2 Part des femmes parmi les élus locaux 93
 
 <!-- p. 92 -->
-<!-- entete-page: 7 Les élus locaux -->
 
 #### PRÉSENTATION
 
@@ -4405,7 +4436,6 @@ La décomposition par région des statistiques est disponible en ligne sur le si
 « Les femmes sont de plus en plus présentes dans la vie politique locale en 2022, mais les plus hautes fonc­ tions restent majoritairement l’apanage des hommes », bulletin d’information statistique (BIS) de la DGCL, n° 162, mars 2022.
 
 <!-- p. 93 -->
-<!-- entete-page: Les élus locaux 7 -->
 
 #### DÉFINITIONS
 
@@ -4420,7 +4450,8 @@ Les données sont recueillies et produites au ministère de l’Intérieur par l
 - Parité et conseils communautaires Dans les communes de moins de 1 000 habitants, les conseillers communautaires sont désignés parmi les conseillers municipaux élus en suivant l’ordre du tableau (maire, adjoints, puis conseillers) et dans la limite du nombre de sièges attribués à la commune au sein du conseil communautaire. Dans les communes de 1 000 habitants ou plus, la liste des can­ didats au mandat de conseiller communautaire est établie sur la base des candidats aux élections municipales qui lui correspond : les citoyens utilisent un seul bulletin de vote, mentionnant une liste de candidats aux élections municipales et la liste des candidats au mandat de conseiller communautaire qui lui est liée (quelle que soit la taille de la commune, il n’est pas possible d’être conseiller commu nautaire sans être au préalable conseiller municipal ou conseiller d’arrondissement). Par construction, les groupements ayant beaucoup de communes de 1 000 habitants ou plus intègre­ ront alors davantage de femmes dans leur conseil, puisque les listes se présentant dans ces communes ont l’obligation de respecter la parité.
 
 <!-- p. 94 -->
-<!-- entete-page: 7-1 Structure par âge et par catégories socioprofessionnelle des élus locaux -->
+
+### 7-1 Structure par âge et par catégories socioprofessionnelle des élus locaux
 
 Nombre d’élus locaux en 2026 et répartition par âge(a)
 
@@ -4504,7 +4535,8 @@ ou plus
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: Part des femmes parmi les élus locaux 7-2 -->
+
+### 7-2 Part des femmes parmi les élus locaux
 
 Part des femmes parmi les élus locaux en 2026, selon l’âge(a)
 
@@ -4624,7 +4656,6 @@ Champ : France métropolitaine + DOM.
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 8 La fonction publique territoriale -->
 
 #### PRÉSENTATION
 
@@ -4649,7 +4680,6 @@ Le salaire mensuel net moyen dans la FPT est de 2 317 € en 2024, soit des ha
 Les dernières élections professionnelles dans la fonction publique ont eu lieu le 8 décembre 2022 (fiche 8.12). Les prochaines auront lieu en décembre 2026.
 
 <!-- p. 99 -->
-<!-- entete-page: La fonction publique territoriale 8 -->
 
 #### POUR EN SAVOIR PLUS
 
@@ -4686,7 +4716,6 @@ L’Insee a ainsi changé la notion d’emploi principal dans ses publica­ tion
 - Les établissements publics à caractère administratif (EPA) Le statut de recrutement des agents dans ces établissements est de droit public. Sont notamment classés en EPA les universités, les établissements publics scientifiques et techniques, dont le per­ sonnel relève surtout de la FPE, les centres communaux d’action sociale, les organismes intercommunaux (FPT), les hôpitaux publics et les maisons de retraite publiques autonomes (FPH).
 
 <!-- p. 100 -->
-<!-- entete-page: 8 La fonction publique territoriale -->
 
 - La métropole de Lyon Elle a été créée au 1er janvier 2015. Elle reprend les compétences de la communauté urbaine (CU) de Lyon et exerce de plus sur son territoire les compétences d’un conseil départemental. Bien que son statut soit unique, ses effectifs ont été comptabilisés avec ceux des EPCI à fiscalité propre.
 
@@ -4709,7 +4738,8 @@ La loi dispose que chaque cadre d’emplois est régi par un statut particulier,
 - Les centres de gestion Établissements publics à caractère administratif, les centres de gestion sont gérés par des élus des collectivités. Ils sont départe­ mentaux à l’exception de la région parisienne où deux centres inter­ départementaux gèrent l’un la petite couronne (Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne), l’autre la grande couronne (Val d’Oise, Essonne, Yvelines). Les centres de gestion ont pour mission la gestion du personnel territorial et regroupent obligatoirement les collectivités et leurs établissements employant moins de 350 agents et, de façon facultative, toute autre collectivité qui le souhaite.
 
 <!-- p. 101 -->
-<!-- entete-page: dans les collectivités locales Les effectifs totaux 8-1 -->
+
+### 8-1 Les effectifs totaux dans les collectivités locales
 
 <!-- tableau id=p101-t094 pages=101 -->
 - **Titre** : Effectifs et volumes de travail par type d’emploi (en milliers)
@@ -4754,7 +4784,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL .
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 <!-- p. 102 -->
-<!-- entete-page: 8-2a Les effectifs par statut et catégorie hiérarchique -->
+
+### 8-2a Les effectifs par statut et catégorie hiérarchique
 
 <!-- tableau id=p102-t094 pages=102 -->
 - **Titre** : Effectifs et volumes de travail par statut et catégorie hiérarchique (en milliers)
@@ -4815,7 +4846,8 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 (a) Collaborateurs de cabinet, ouvriers d’État, agents en parcours d’accès aux carrières territoriales (PACT), médecins hospitaliers. Source : Siasp, Insee. Traitement DGCL-DESL . Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 <!-- p. 103 -->
-<!-- entete-page: et catégorie hiérarchique Les effectifs par statut 8-2b -->
+
+### 8-2b Les effectifs par statut et catégorie hiérarchique
 
 <!-- tableau id=p103-t104 pages=103 -->
 - **Titre** : Effectifs des emplois permanents(a) par statut et catégorie hiérarchique selon la durée et le sexe, au 31 décembre 2024 (en milliers)
@@ -4865,7 +4897,8 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 8-2c Les effectifs par statut et catégorie hiérarchique -->
+
+### 8-2c Les effectifs par statut et catégorie hiérarchique
 
 <!-- tableau id=p104-t094 pages=104 -->
 - **Titre** : Effectifs par statut et catégorie hiérarchique selon le type de collectivité, au 31 décembre 2024 (en milliers)
@@ -4936,7 +4969,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 105 -->
-<!-- entete-page: Les effectifs des collectivités locales par filière 8-3a -->
+
+### 8-3a Les effectifs des collectivités locales par filière
 
 <!-- tableau id=p105-t094 pages=105 -->
 - **Titre** : Effectifs et volumes de travail des emplois permanents(a) des collectivités locales par filière (en milliers)
@@ -4997,7 +5031,8 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 EQTP concernent les agents sur toute l’année.
 
 <!-- p. 106 -->
-<!-- entete-page: 8-3b Les effectifs des collectivités locales par filière -->
+
+### 8-3b Les effectifs des collectivités locales par filière
 
 <!-- tableau id=p106-t104 pages=106 -->
 - **Titre** : Effectifs des fonctionnaires par filière selon le sexe et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
@@ -5054,7 +5089,6 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 EQTP concernent les agents sur toute l’année.
 
 <!-- p. 107 -->
-<!-- entete-page: Les effectifs des collectivités locales par filière 8-3b -->
 
 <!-- tableau id=p107-t104 pages=107 -->
 - **Titre** : Effectifs des emplois permanents(a) par filière selon le statut et le type de durée, au 31 décembre 2024 (en milliers)
@@ -5086,7 +5120,8 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 EQTP concernent les agents sur toute l’année.
 
 <!-- p. 108 -->
-<!-- entete-page: 8-3c Les effectifs des collectivités locales par filière -->
+
+### 8-3c Les effectifs des collectivités locales par filière
 
 <!-- tableau id=p108-t094 pages=108 -->
 - **Titre** : Effectifs des fonctionnaires par filière selon le type de collectivité, au 31 décembre 2024 (en milliers)
@@ -5151,7 +5186,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 109 -->
-<!-- entete-page: de collectivités locales Les effectifs par type 8-4a -->
+
+### 8-4a Les effectifs par type de collectivités locales
 
 <!-- tableau id=p109-t104 pages=109 -->
 - **Titre** : Effectifs et volumes de travail des emplois permanents(a) des collectivités locales par type de collectivité locale (en milliers)
@@ -5190,7 +5226,8 @@ Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’out
 (a) La distinction entre contractuels permanents et non permanents n’est pas possible dans la base Siasp. (b) CCAS ET CIAS : centre communal ou intercomunal d’action sociale - SIVU et SIVOM : syndicats intercommunaux à vocation unique ou multiple - EPCI : établissement public de coopération intercommunale - SDIS : services départementaux d’incendie et secours - CNFPT : centre national de la fonction publique territoriale. (c) Y compris la métropole de Lyon et les établissements publics territoriaux (EPT). (d) Y compris les pôles métropolitains et les pôles d’équilibre territorial (PETR). (e) Y compris les collectivités uniques de Guyane et Martinique, ainsi que la collectivité de Corse. (f) Caisses des écoles, régies, Institution interdépartementale ou entente, caisse de crédit municipal, EPA locaux. Source : Siasp, Insee. Traitement DGCL-DESL. Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 <!-- p. 110 -->
-<!-- entete-page: 8-4b Les effectifs par type de collectivités locales -->
+
+### 8-4b Les effectifs par type de collectivités locales
 
 <!-- tableau id=p110-t104 pages=110 -->
 - **Titre** : Part des femmes des effectifs et volumes de travail des emplois permanents(a) des collectivités locales par type de collectivité locale (en milliers)
@@ -5229,7 +5266,8 @@ Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’out
 (a) La distinction entre contractuels permanents et non permanents n’est pas possible dans la base Siasp. (b) CCAS ET CIAS : centre communal ou intercomunal d’action sociale - SIVU et SIVOM : syndicats intercommunaux à vocation unique ou multiple - EPCI : établissement public de coopération intercommunale - SDIS : services départementaux d’incendie et secours - CNFPT : centre national de la fonction publique territoriale. (c) Y compris la métropole de Lyon et les établissements publics territoriaux (EPT). (d) Y compris les pôles métropolitains et les pôles d’équilibre territorial (PETR). (e) Y compris les collectivités uniques de Guyane et Martinique, ainsi que la collectivité de Corse. (f) Caisses des écoles, régies, Institution interdépartementale ou entente, caisse de crédit municipal, EPA locaux. Source : Siasp, Insee. Traitement DGCL-DESL. Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 <!-- p. 111 -->
-<!-- entete-page: de collectivités locales Les effectifs par type 8-4c -->
+
+### 8-4c Les effectifs par type de collectivités locales
 
 <!-- tableau id=p111-t094 pages=111 -->
 - **Titre** : Effectifs par type de collectivité selon le statut et le sexe, au 31 décembre 2024 (en milliers)
@@ -5268,7 +5306,8 @@ Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’out
 (a) Assistantes maternelles, apprentis, collaborateurs de cabinet, ouvriers d’État, agents en parcours d’accès aux carrières territoriales (PACT), médecins hospitaliers. (b) CCAS ET CIAS : centre communal ou intercomunal d’action sociale - SIVU et SIVOM : syndicats intercommunaux à vocation unique ou multiple - EPCI : établissement public de coopération intercommunale - SDIS : services départementaux d’incendie et secours - CNFPT : centre national de la fonction publique territoriale. (c) Y compris la métropole de Lyon et les établissements publics territoriaux (EPT). (d) Y compris les pôles métropolitains et les pôles d’équilibre territorial (PETR). (e) Y compris les collectivités uniques de Guyane et Martinique, ainsi que la collectivité de Corse. (f) Caisses des écoles, régies, Institution interdépartementale ou entente, caisse de crédit municipal, EPA locaux. Source : Siasp, Insee. Traitement DGCL-DESL. Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer), en emploi principal au 31 décembre et nombre de collectivités employant au moins un de ces agents.
 
 <!-- p. 112 -->
-<!-- entete-page: 8-4d Les effectifs par type de collectivités locales -->
+
+### 8-4d Les effectifs par type de collectivités locales
 
 <!-- tableau id=p112-t094 pages=112 -->
 - **Titre** : Effectifs par type de collectivité selon le statut et le type de contrat, au 31 décembre 2024 (en milliers)
@@ -5307,7 +5346,8 @@ Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’out
 (a) Assistants maternels et familiaux (b) Collaborateurs de cabinet, ouvriers d’État, agents en parcours d’accès aux carrières territoriales (PACT), médecins hospitaliers. (c) CCAS ET CIAS : centre communal ou intercomunal d’action sociale - SIVU et SIVOM : syndicats intercommunaux à vocation unique ou multiple - EPCI : établissement public de coopération intercommunale - SDIS : services départementaux d’incendie et secours - CNFPT : centre national de la fonction publique territoriale. (d) Y compris la métropole de Lyon et les établissements publics territoriaux (EPT). (e) Y compris les pôles métropolitains et les pôles d’équilibre territorial (PETR). (f) Y compris les collectivités uniques de Guyane et Martinique, ainsi que la collectivité de Corse. (g) Caisses des écoles, régies, Institution interdépartementale ou entente, caisse de crédit municipal, EPA locaux. Source : Siasp, Insee. Traitement DGCL-DESL. Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 113 -->
-<!-- entete-page: Les mouvements de personnel dans les collectivités locales 8-5 -->
+
+### 8-5 Les mouvements de personnel dans les collectivités locales
 
 <!-- tableau id=p113-t094 pages=113 -->
 - **Titre** : Les mouvements de personnel par type de collectivité entre 2023 et 2024 (en milliers)
@@ -5364,7 +5404,8 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 EQTP concernent les agents sur toute l’année.
 
 <!-- p. 114 -->
-<!-- entete-page: 8-6a Les salaires dans les collectivités locales -->
+
+### 8-6a Les salaires dans les collectivités locales
 
 <!-- tableau id=p114-t086 pages=114 -->
 - **Titre** : Salaires nets mensuels moyens en équivalent temps plein en 2024
@@ -5423,7 +5464,8 @@ EQTP concernent les agents sur toute l’année.
 (a) Les agents sont classés en fonction de leur situation en 2024. (b) La rémunération moyenne des personnes en place (RMPP) est calculée sur le champ des agents des collectivités territoriales présents les deux années consécutives (24 mois) chez le même employeur et ayant la même quotité de travail les deux années. (c) Principalement les collaborateurs de cabinet. Source : Siasp, Insee. Traitement DGCL-DESL . Champ : Agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi non annexe présents en 2023 et 2024, hors apprenti et hors assistante maternelle.
 
 <!-- p. 115 -->
-<!-- entete-page: Les salaires dans les collectivités locales 8-6b -->
+
+### 8-6b Les salaires dans les collectivités locales
 
 <!-- tableau id=p115-t094 pages=115 -->
 - **Titre** : Salaires nets mensuels moyens en équivalent temps plein des fonctionnaires par filière en 2024 (en milliers)
@@ -5474,7 +5516,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL .
 Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi non annexe.
 
 <!-- p. 116 -->
-<!-- entete-page: 8-6c Les salaires dans les collectivités locales -->
+
+### 8-6c Les salaires dans les collectivités locales
 
 <!-- tableau id=p116-t094 pages=116 -->
 - **Titre** : Part de primes des fonctionnaires par filière en 2024 (en % du salaire brut)
@@ -5525,7 +5568,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL .
 Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi non annexe.
 
 <!-- p. 117 -->
-<!-- entete-page: Les effectifs des collectivités locales par âge 8-7a -->
+
+### 8-7a Les effectifs des collectivités locales par âge
 
 <!-- tableau id=p117-t094 pages=117 -->
 - **Titre** : Effectifs et volume de travail des collectivités locales par âge (en milliers)
@@ -5574,7 +5618,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL .
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 118 -->
-<!-- entete-page: 8-7b Les effectifs des collectivités locales par âge -->
+
+### 8-7b Les effectifs des collectivités locales par âge
 
 <!-- tableau id=p118-t094 pages=118 -->
 - **Titre** : Effectifs par âge selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
@@ -5639,7 +5684,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 119 -->
-<!-- entete-page: Les effectifs des collectivités locales par âge 8-7c -->
+
+### 8-7c Les effectifs des collectivités locales par âge
 
 <!-- tableau id=p119-t094 pages=119 -->
 - **Titre** : Effectifs des emplois permanents(a) par filière, selon l’âge, au 31 décembre 2024 (en milliers)
@@ -5698,7 +5744,6 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 120 -->
-<!-- entete-page: 8-7c Les effectifs des collectivités locales par âge -->
 
 <!-- tableau id=p120-t094 pages=120 -->
 - **Titre** : Répartition des emplois permanents(a) par filière, selon l’âge, au 31 décembre 2024 (en %)
@@ -5728,7 +5773,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 121 -->
-<!-- entete-page: Les effectifs des collectivités locales par âge 8-7d -->
+
+### 8-7d Les effectifs des collectivités locales par âge
 
 <!-- tableau id=p121-t094 pages=121 -->
 - **Titre** : Effectifs des emplois permanents(a) par type de collectivité, selon l’âge, au 31 décembre 2024 (en milliers)
@@ -5780,7 +5826,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 122 -->
-<!-- entete-page: 8-8a L’emploi dans les collectivités locales selon le nombre d’agents employés -->
+
+### 8-8a L’emploi dans les collectivités locales selon le nombre d’agents employés
 
 <!-- tableau id=p122-t094 pages=122 -->
 - **Titre** : Répartition des collectivités locales par type de collectivité selon leur taille, au 31 décembre 2024 (en milliers)
@@ -5837,7 +5884,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : collectivités locales de la FPT en France (hors Mayotte et collectivités d’outre-mer) ayant au moins un agent au 31 décembre.
 
 <!-- p. 123 -->
-<!-- entete-page: L’emploi dans les collectivités locales selon le nombre d’agents employés 8-8b -->
+
+### 8-8b L’emploi dans les collectivités locales selon le nombre d’agents employés
 
 <!-- tableau id=p123-t094 pages=123 -->
 - **Titre** : Effectifs par taille des collectivités selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
@@ -5917,7 +5965,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 124 -->
-<!-- entete-page: 8-9 Les collectivités locales selon le nombre d’habitants -->
+
+### 8-9 Les collectivités locales selon le nombre d’habitants
 
 <!-- tableau id=p124-t104 pages=124 -->
 - **Titre** : Répartition des collectivités locales ayant des emplois principaux par type de collectivité selon le nombre d’habitants, au 31 décembre 2024 (en milliers)
@@ -5967,7 +6016,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : collectivités locales de la FPT en France (hors Mayotte et collectivités d’outre-mer) ayant au moins un agent au 31 décembre, sans aucun agent principal.
 
 <!-- p. 125 -->
-<!-- entete-page: Les effectifs des collectivités locales par région 8-10a -->
+
+### 8-10a Les effectifs des collectivités locales par région
 
 <!-- tableau id=p125-t094 pages=125 -->
 - **Titre** : Effectifs et volume de travail des collectivités locales par région (en milliers)
@@ -6022,7 +6072,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL. Carte : © IGN - Insee 2024
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 <!-- p. 126 -->
-<!-- entete-page: 8-10b Les effectifs des collectivités locales par région -->
+
+### 8-10b Les effectifs des collectivités locales par région
 
 <!-- tableau id=p126-t094 pages=126 -->
 - **Titre** : Effectifs par région selon le statut, au 31 décembre 2024 (en milliers)
@@ -6093,7 +6144,6 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 127 -->
-<!-- entete-page: Les effectifs des collectivités locales par région 8-10b -->
 
 <!-- tableau id=p127-t094 pages=127 -->
 - **Titre** : Répartition des effectifs par région selon le statut, au 31 décembre 2024 (en %)
@@ -6129,7 +6179,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 128 -->
-<!-- entete-page: 8-10c Les effectifs des collectivités locales par région -->
+
+### 8-10c Les effectifs des collectivités locales par région
 
 <!-- tableau id=p128-t094 pages=128 -->
 - **Titre** : Effectifs des emplois permanents(a) par région selon la filière, au 31 décembre 2024 (en milliers)
@@ -6202,7 +6253,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 129 -->
-<!-- entete-page: Les effectifs des collectivités locales par région 8-10d -->
+
+### 8-10d Les effectifs des collectivités locales par région
 
 <!-- tableau id=p129-t094 pages=129 -->
 - **Titre** : Effectifs par région selon le type de collectivité, au 31 décembre 2024 (en milliers)
@@ -6279,7 +6331,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 130 -->
-<!-- entete-page: 8-11 La fonction publique territoriale au sein de la fonction publique -->
+
+### 8-11 La fonction publique territoriale au sein de la fonction publique
 
 <!-- tableau id=p130-t094 pages=130 -->
 - **Titre** : Effectifs dans les trois versants de la fonction publique, par statut (en milliers)
@@ -6353,7 +6406,8 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 131 -->
-<!-- entete-page: dans la fonction publique territoriale 8-12 Les élections professionnelles -->
+
+### 8-12 Les élections professionnelles dans la fonction publique territoriale
 
 <!-- tableau id=p131-t085 pages=131 -->
 - **Titre** : Résultats des élections professionnelles dans la fonction publique territoriale
@@ -6426,7 +6480,6 @@ Présentation - Définitions 132
 9-3 Le contexte départemental 138
 
 <!-- p. 134 -->
-<!-- entete-page: 9 Éléments de contexte -->
 
 #### PRÉSENTATION
 
@@ -6449,7 +6502,6 @@ Pour la liste des régions statistiques européennes (NUTS), voir : http://ec.e
 Pour la liste des unités administratives locales (UAL), voir : http://ec.europa.eu/eurostat/fr/web/nuts/local-administrative-units
 
 <!-- p. 135 -->
-<!-- entete-page: Éléments de contexte 9 -->
 
 #### DÉFINITIONS
 
@@ -6474,7 +6526,8 @@ La formation brute de capital fixe des administrations publiques (SEC2010 code 
 La dette publique est définie (dans le Traité de Maastricht) comme la dette brute consolidée des administrations publiques en valeur nominale, c’est-à-dire le passif exigible des administrations publiques dans les comptes suivants : les numéraires et dépôts, les titres autres qu’actions et les crédits. Les données de base sont exprimées en monnaie nationale, convertie en euros en utilisant les taux de change de fin d’année fournis par la Banque Centrale Européenne (BCE).
 
 <!-- p. 136 -->
-<!-- entete-page: 9-1 Le contexte européen -->
+
+### 9-1 Le contexte européen
 
 Données économiques, territoriales et démographiques
 
@@ -6551,7 +6604,6 @@ France, Eurostat retient les nouvelles délimitations régionales comme NUTS1 en
 Source : DGCL. Données Eurostat. Valeurs provisoires.
 
 <!-- p. 137 -->
-<!-- entete-page: Le contexte européen 9-1 -->
 
 Données des finances publiques 2025 (en % du PIB)
 
@@ -6636,7 +6688,8 @@ du PIB
 Source : Eurostat ; valeurs mises à jour le 26 juin 2026.
 
 <!-- p. 138 -->
-<!-- entete-page: 9-2 Le contexte régional -->
+
+### 9-2 Le contexte régional
 
 Caractéristiques physiques et démographiques
 
@@ -6733,7 +6786,6 @@ Insee)(b)
 Source : DGCL. Données Insee.
 
 <!-- p. 139 -->
-<!-- entete-page: Le contexte régional 9-2 -->
 
 Caractéristiques démographiques et économiques
 
@@ -6820,7 +6872,8 @@ n. d. : non disponibles.
 Source : DGCL. Données Insee.
 
 <!-- p. 140 -->
-<!-- entete-page: 9-3a Le contexte départemental -->
+
+### 9-3a Le contexte départemental
 
 Caractéristiques physiques, démographiques et sociales
 
@@ -6917,7 +6970,6 @@ Insee)(b)
 Source : DGCL. Données Insee.
 
 <!-- p. 141 -->
-<!-- entete-page: Le contexte départemental 9-3a -->
 
 Caractéristiques physiques, démographiques et sociales
 
@@ -7014,7 +7066,8 @@ Insee)(b)
 Source : DGCL. Données Insee.
 
 <!-- p. 142 -->
-<!-- entete-page: 9-3b Le contexte départemental -->
+
+### 9-3b Le contexte départemental
 
 Caractéristiques physiques, démographiques et sociales
 
@@ -7111,7 +7164,6 @@ du RSA(c)
 Source : DGCL. Données Insee, Drees.
 
 <!-- p. 143 -->
-<!-- entete-page: Le contexte départemental 9-3b -->
 
 Caractéristiques physiques, démographiques et sociales
 

@@ -74,7 +74,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -95,7 +94,6 @@ La DGFIP affine ses capacités à détecter la fraude au plus tôt, ce qui perme
 La DGFiP a été une administration pionnière dans l’exploitation de données (datamining, analyse). Depuis 2017, l’exploitation des données en masse n’a cessé de se diversifier et de gagner en pertinence. Le ciblage réalisé par le bureau de la programmation des contrôles et de l’analyse des données de l’administration fiscale s’appuie sur un silo de données qui intègre de façon décloisonnée des informations de nature et d’origine différentes. Dans le respect de la réglementation relative à la protection des données personnelles, le bureau est également en mesure d’analyser les données non structurées (analyse de texte et d’images) et utilise en les enrichissant des informations recueillies sur internet en application des dispositions de l’article 154 de la loi de finances pour 2020, dispositif élargi et étendu par la loi de finances pour 2024.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 Cette meilleure sélectivité des dossiers s’accompagne d’un calibrage des méthodes de contrôle, allégées et à distance pour régulariser, ou plus intrusives et sur place pour les manquements plus complexes. L’administration fiscale poursuit la mobilisation du renseignement aussi bien interne qu’externe, notamment à travers ses services de recherche qui, dans le cadre légal prévu, échangent au quotidien avec les partenaires de la lutte contre la fraude (services judiciaires, police, gendarmerie, organismes sociaux…).
 
@@ -112,7 +110,6 @@ En l’espèce, l’adoption de la loi relative à la lutte contre la fraude en 
 Les moyens juridiques évoluent afin de moderniser les méthodes de contrôle et de lutter contre les différentes formes de fraude. L’arsenal juridique s’est accru avec l’adoption de la loi relative à la lutte contre la fraude et les lois de finances successives. Conformément au plan de lutte contre les fraudes aux finances publiques de 2023, la loi de finances pour 2024 a ainsi resserré les règles en matière de documentation des prix de transfert des entreprises (seuils d’application, opposabilité, sanctions et extension du délai de reprise s’agissant des cessions d’actifs incorporels difficiles à évaluer). La coopération avec les partenaires de l’administration fiscale (Intérieur, Justice, Douane, organismes sociaux) est facilitée par l’ouverture ou l’accès croisés aux applications informatiques. À cet égard, et tel qu’inscrit dans le plan de lutte contre les fraudes aux finances publiques, la DGFiP matérialise l’intensification de ces échanges en conduisant une rénovation des protocoles nationaux et locaux avec ses partenaires. De plus, face à des fraudes toujours plus organisées, complexes et mobiles, les travaux initiés par la mission interministérielle de coordination anti-fraude (MICAF)2 orchestrent une réponse collective en matière de lutte contre la fraude aux finances publiques. De son côté, la DGFiP poursuit plusieurs axes de contrôles stratégiques. Elle a en particulier adapté ses structures pour renforcer son action en matière de lutte contre la fraude à la TVA, mais aussi en matière de fiscalité patrimoniale. Ainsi, elle est cheffe de file du groupe opérationnel national anti fraude (GONAF) « Lutte contre la fraude à la TVA », successeur de la « task force TVA » au niveau national, et a éclairci les règles d’assujettissement à la TVA des activités de dropshipping. En matière de fiscalité patrimoniale, les pôles de contrôles revenus/patrimoine (PCRP) au niveau départemental permettent de mieux répondre à l’exigence de compétences, de même que les brigades patrimoniales (BPAT) au niveau interrégional. En outre, s’agissant du contrôle fiscal, il faut souligner l’importance prise par les mesures trouvant leur origine dans les instances internationales de concertation (OCDE, UE) que ce soit en matière d’échanges automatiques d’information (directives européennes : DAC 2/Common Reporting Standard (CRS), DAC 3, DAC 4/CBCR, DAC 6, DAC 7 et DAC 8) ou d’établissement de l’impôt (par exemple, adoption par l’OCDE en 2022 d’une réforme de la fiscalité internationale reposant sur deux « Piliers » dont l’imposition minimale effective de 15 % pour les multinationales entrée en vigueur à compter du 1er janvier 2024). Dans un contexte d’internationalisation et de dématérialisation des échanges , le contrôle des opérations internationales est devenu une priorité essentielle du contrôle fiscal et de la lutte contre la fraude, qui s’appuie sur une meilleure identification des comportements et opérations frauduleux. La lutte contre la fraude liée aux paradis fiscaux, états et territoires non coopératifs ou le démantèlement de schémas d’optimisation fiscale agressifs constituent des objectifs prioritaires. En conséquence, la DGFiP adapte ses moyens et son organisation pour optimiser ses actions sur les questions internationales.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 1 Détails en annexes 2 Au niveau national, les groupes opérationnels nationaux anti-fraude (GONAF) sont mis en place. Trois de ces GONAF sont pilotés par le service de la sécurité juridique et du contrôle fiscal de la
 
@@ -131,7 +128,6 @@ La fraude aux cotisations sociales fragilise les fondements de notre économie e
 #### L’émergence de fraudes massives et sophistiquées avec de lourds impacts financiers, facilitée par l’environnement numérique, invite les pouvoirs publics à mettre l’accent sur la lutte contre les fraudes à enjeux, c’est à dire les fraudes
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 avec un préjudice financier important, les fraudes complexes, les fraudes touchant plusieurs régions ou plusieurs organismes, les fraudes avec une dimension internationale.
 
@@ -146,7 +142,6 @@ La loi de financement de la sécurité sociale pour 2022 aligne les conditions d
 #### B - Le renforcement du pilotage de l’activité de contrôle par l’autorité de tutelle
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La lutte contre la fraude constitue un axe majeur des conventions d’objectifs et de gestion (COG) conclues entre l’État et les organismes de recouvrement. Dans les COG signées avec l’ACOSS pour la période 2023-2027 et avec la CCMSA pour la période 2021-2025, l’État demande à ces organismes de conforter leurs dispositifs de maîtrise des risques et de lutte contre la fraude.
 
@@ -161,7 +156,6 @@ Ce nouveau plan fixe des objectifs ambitieux en matière de lutte contre la frau
 Des dispositions règlementaires (décret n° 2024-751 du 7 juillet 2024) ont permis d’adapter les procédures de transmission universelle de patrimoine (publication au Bulletin des annonces civiles et commerciales (BODACC) en lieu et place des journaux d’annonces légales) et de liquidation amiable des sociétés (production au greffe du tribunal de commerce d’attestations de régularité sociale et fiscale) pour faciliter l’intervention des créanciers publics et prévenir les détournements par des sociétés éphémères. Une réforme de la solidarité financière des donneurs d’ordre en cas de travail illégal constaté est également envisagée.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 Le Plan national de lutte contre le travail illégal (PNLTI) 2023-2027 prolonge ces orientations avec une cinquantaine de mesures visant à un pilotage et à des modalités d’actions modernisés pour promouvoir une meilleure efficacité des contrôles, des sanctions et de la réparation des préjudices liés au travail illégal. La politique de ciblage des actions de contrôle sur des secteurs et enjeux prioritaires notamment les grands évènements sportifs, les faux statuts, les fraudes les plus graves et complexes, les fraudes transnationales sera adaptée au niveau territorial. Par exemple, dans le domaine agricole, les échanges d’informations seront renforcés entre les caisses MSA et les plateformes délivrant les autorisations de travail des salariés saisonniers pour renforcer la lutte contre les filières de main-d’œuvre clandestine.
 
@@ -174,7 +168,6 @@ Dans le régime agricole, la MSA poursuit ses travaux d’évaluation du manque 
 Les estimations de la fraude menées en 2021 dans de nouveaux champs sectoriels (travailleurs indépendants, micro-entrepreneurs, plateformes collaboratives) ont permis de mieux cibler les contrôles. La présence des inspecteurs et contrôleurs du recouvrement est désormais plus affirmée sur cette catégorie de cotisant. Les contrôles des TI représentent plus aujourd’hui de 37 % des actions ciblées, contre 10 % en 2015. De fait, les redressements pour dissimulation d’activité des TI pour atteindre plus de 91 millions d’euros (soit plus de 18,8 % en un an). Cet accroissement résulte principalement de la mobilisation du réseau sur la population des micro-entrepreneurs. L’exploitation des données communiquées par les plateformes en application de la loi fraude de 2018 ont permis de mener des travaux d’évaluation de la fraude qui ont, entre autres, confirmé une dissimulation très élevée d’assiette des micro-entrepreneurs. Les relevés annuels des transactions des utilisateurs de plateformes transmis par la DGFIP ont par ailleurs permis de sensibiliser les utilisateurs sur le dispositif d’affiliation au Centre national de l’économie numérique (CNEC) mis en place pour faciliter certaines déclarations (locations saisonnières, meublés, etc.). Dans le même esprit et à la suite d’une expérimentation menée en région PACA en vue de fiabiliser les revenus des micro-entrepreneurs par comparaison des données sociales et fiscales déclarées, un Guichet de régularisation des micro-entrepreneurs (ME) a été mis en place à l’échelle nationale. Après une phase amiable, les ME refusant de régulariser les écarts constatés pourront faire l’objet de sanctions. Ce nouveau dispositif s’inscrit dans une volonté de renforcer plus encore le pilotage national des contrôles relatifs à l’économie des plateformes. Le Guichet de régularisation des auto-entrepreneurs, déployé en 2023, a atteint la cible attendue de 34 millions d’euros de cotisations redressées.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La lutte contre la fraude à la mobilité internationale demeure une priorité pour les caisses. A la suite des préconisations du PNLTI 2019-2021 et du rapport IGAS n° 20195-051R sur le pilotage de la fonction internationale dans le champ de la sécurité sociale, la gestion du traitement des situations de mobilité internationale (détachement entrant et sortant et pluriactivité) a été réorganisée. L’ACOSS est désormais l’interlocuteur privilégié pour le régime général en matière de mobilité internationale. La caisse a ouvert en octobre 2022 une interface de consultation des bases de données détenues par le ministère du Travail (SIPSI) et par les organismes de Sécurité sociale (archives de SIRDAR, DSN, EESSI). Cette interface dénommée CLASS pourra être consultée par les différents corps de contrôle habilités. A terme, ces données seront croisées pour un meilleur ciblage.
 
@@ -193,7 +186,6 @@ Placée par délégation du Premier Ministre, auprès du Ministre auprès du Pre
 En lien étroit avec le cabinet du Ministre et ses partenaires institutionnels, la MICAF a consolidé courant 2023 la feuille de route relative à « la lutte contre toutes les fraudes aux finances publiques ». Elle assure auprès du Ministre le suivi de sa mise en œuvre et joue un rôle d’alerte sur l’atteinte des objectifs fixés. Cette feuille de route ministérielle comporte au total 81 mesures dont 35 mesures phares. Dans ce cadre, le Ministre délégué chargé des Comptes publics a décidé de créer une cellule interministérielle de veille et d’analyse des risques de fraude aux aides publiques rattachée à la MICAF. Il revient aussi à la MICAF d’impulser les adaptations juridiques et/ou technologiques indispensables à une meilleure détection et sanction des fraudes aux finances publiques.
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 Elle doit par ailleurs faciliter la coopération avec les instances européennes chargées de la protection des intérêts financiers de l’Union européenne (UE), et notamment les échanges opérationnels avec l’Office européen de lutte anti-fraude (OLAF) et le Parquet européen.
 
@@ -226,7 +218,6 @@ Il s’agit de favoriser le décloisonnement des approches, le partage d’infor
 #### Par ailleurs, afin de faire face de manière systématique aux fraudes d’ampleur attaquant les dispositifs d’aides publiques, il a été décidé par le ministre délégué aux Comptes publics de mettre en place au sein de la MICAF un
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 dispositif interministériel spécifique de veille et d’analyse des risques de fraude (mesure 10 de la feuille de route « lutte contre toutes fraudes aux finances publiques »).
 
@@ -245,7 +236,6 @@ D’autres chantiers sont portés par la MICAF en 2023-2024, dans le cadre notam
 Certains travaux ont d’ores et déjà abouti. C’est le cas de la mesure 13 de la feuille de route concernant la création d’une sanction administrative ad hoc permettant une réponse rapide et dissuasive en cas de fraude aux aides publiques. C’est aussi le cas des mesures 14 et 15 en matière de lutte contre les sociétés éphémères ou qui organisent leur insolvabilité sans s’acquitter de leurs dettes sociales et fiscales. La MICAF a porté, en lien avec la DSS, un décret renforçant la publicité des transmissions universelles de patrimoine (TUP) et rendant obligatoire la production d’attestations fiscales et sociales lors des liquidations amiables. La MICAF porte, par ailleurs, en lien avec l’Agence nationale des données de voyage (ANDV) du ministère de l’intérieur un décret visant à permettre l’accès de certains agents de la DGFiP et des OPS aux données de voyage de PNR. Outre les textes qu’elle porte actuellement dans le cadre de la feuille de route ministérielle, la MICAF propose régulièrement, au travers des échanges mis en place dans le cadre des GONAF et des autres groupes de travail interministériels, des adaptations juridiques ou techniques qui lui semblent nécessaires pour une plus grande efficacité de la lutte contre la fraude. Elle en assure la mise en œuvre effective et opérationnelle avec ses partenaires. En concertation avec Pôle emploi, deux mesures législatives dans le cadre de la loi de finances pour 2021 ont été ainsi portées : la création d’un droit de communication au profit de Pôle emploi ; la mise en place d’un accès direct à FICOVIE pour compléter ses accès aux bases fiscales en vue d’améliorer les saisies patrimoniales et de renforcer l’efficacité du recouvrement. Elle a également porté dans le cadre de la loi de finances pour 2022 de nouvelles possibilités d’échanges d’informations entre greffiers des tribunaux de commerce et DGFiP en matière de détection des sociétés éphémères frauduleuses. En 2023, l’exploitation des informations transmises par le CNGTC a permis à la DGFIP de détecter un phénomène d’immatriculation massive de sociétés françaises sans substance par des e-commerçants établis hors de l’UE. La DGFIP a procédé au signalement à son réseau de près de 5 600 entreprises avec un rappel des consignes de vigilance afin d’éviter une fraude à la TVA. L’extension de cette mesure à l’ensemble des autres partenaires en charge de la lutte contre la fraude sociale (OPS, Police, Gendarmerie, Inspection du travail notamment) est également intervenue dans le cadre de la loi de financement de la sécurité sociale pour 2023 ainsi que la mise en place de prérogatives de police judiciaire et de cyber-enquête pour certains agents des OPS spécialement désignés et habilités. Enfin, dans le cadre de la loi de finances pour 2024, la MICAF a porté un texte permettant des transmissions et/ou échanges d’informations entre les agents des services préfectoraux chargés de la délivrance des titres en matière de droit à conduire et d’immatriculation des véhicules et les agents de l’administration fiscale et des douanes. Cette proposition a été codifiée à l’article L135 EP du LPF. Il est entré en vigueur le 31 décembre 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 #### Elle a par ailleurs récemment consolidé avec ses partenaires, dans le cadre de sa cellule de veille, un ensemble de mesures législatives visant à mieux lutter contre la fraude aux aides publiques et tout particulièrement la fraude à la rénovation énergétique
 
@@ -262,7 +252,6 @@ Instances locales de référence en matière de lutte contre la fraude aux finan
 La coordination des CODAF prend la forme d’un appui opérationnel aux secrétaires permanents qui sont les points de contact privilégiés au niveau local. Elle répond à leurs interrogations juridiques et techniques ainsi qu’à celles des parquets et préfectures. Elle relaie également auprès des GONAF les problématiques rencontrées au niveau local qui nécessitent une réflexion et un traitement au niveau national. Elle favorise les pratiques locales dont la généralisation pourrait être envisagée pour plus d’efficacité. Elle diffuse régulièrement des FOCUS (FOCUS CODAF) sur des fraudes émergentes afin d’en améliorer le traitement local. Elle assure parallèlement un suivi renforcé de l’activité des CODAF dont elle établit le bilan annuel d’activité. Le bilan 2023 traduit la vitalité de ce dispositif : 13 151 contrôles coordonnés ont été menés et 18 643 transmissions d’informations entre partenaires des CODAF sont intervenues. Leurs actions ont permis des redressements à hauteur de 184,9 M€ M.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### C - La coordination de la lutte contre la fraude aux intérêts financiers de l’Union européenne (UE)
 
@@ -291,7 +280,6 @@ OBJECTIF P302-20129 : Amplifier la lutte contre les trafics et la criminalité o
 marchandises sur l'ensemble de la chaîne logistique
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -320,7 +308,6 @@ marchandises sur l'ensemble de la chaîne logistique
 # AXE 1 : La lutte contre la fraude fiscale
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -365,7 +352,6 @@ Ce sous-indicateur, exprimé en pourcentage, reflète l’action du gouvernement
 Il est désormais recentré sur les seules directions spécialisées du contrôle fiscal (DIRCOFi, DNEF, DNVSF et DVNI) qui détiennent le niveau d’expertise requis face à la technicité croissante des schémas de fraude à l’international.
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 - Sous-indicateur : « Taux net de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal (CFE et CSP) prises en charge en N-1 »
 
@@ -404,7 +390,6 @@ L’exploitation de la documentation issue des obligations en matière internati
 La cible 2024 et 2025 est maintenue au niveau fixé dans le PAP 2024 (69 %), la prévision pour 2026 et 2027 prévoyant de placer ce sous-indicateur dans une démarche de progression avec une cible portée à 70 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Comme rappelé ci-dessus, ce sous-indicateur est soumis à une forte volatilité, les créances les plus importantes – voire des créances exceptionnelles – emportant par construction des variations difficilement anticipables. La consolidation du contrôle fiscal à la suite de la crise sanitaire conforte le maintien de cette cible à 69 % pour les années 2024 et 2025, avant de la faire progresser à compter de 2026 à 70 % sous l’influence des mesures portées par la feuille de route gouvernementale de lutte contre toutes les fraudes aux finances publiques de 2023, prévoyant notamment une hausse des résultats des actions en recouvrement.
 
@@ -413,7 +398,6 @@ Comme rappelé ci-dessus, ce sous-indicateur est soumis à une forte volatilité
 # AXE 2 : La lutte contre la fraude douanière
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -444,7 +428,6 @@ le sous indicateur « Nombre de constatations réalisés par les services douani
 Dans le contexte de la très forte croissance du e-commerce, la priorité donnée au contrôle des flux de fret express et postal conduit à un renforcement des moyens dédiés, avec l’arrivée de nouveaux outils de détection (déploiement de scanners, recours aux technologies d’intelligence artificielle pour la détection des flux frauduleux, etc.). Au regard du niveau de hausse entre les cibles 2024 et 2025 (+2500 constatations), les cibles pour 2026 et 2027 sont stabilisées avant d’envisager une nouvelle augmentation.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 ### OBJECTIF P302-20133 Faire de la douane une administration moderne et innovante-
 
@@ -479,7 +462,6 @@ Les cibles pour les trois années à venir ont été fixées en se fondant sur l
 # Présentation des crédits par programme
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P156 – Gestion fiscale et financière de l'État et du secteur public local
 
@@ -509,7 +491,6 @@ Le nouveau cycle de réformes porté par ce cadre stratégique exige un importan
 #### 1 - La poursuite des réformes engagées visant la consolidation des missions régaliennes
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 La modernisation de la DGFiP passe tout d’abord par la simplification de la gestion comptable et financière et par celle du recouvrement au bénéfice de l’usager. Elle exige également le renforcement du contrôle fiscal au bénéfice du citoyen.
 
@@ -524,7 +505,6 @@ Dans ce cadre, elle continuera à renforcer le contrôle fiscal par le recours a
 Les chantiers de transformation d’ampleur, lancés dans le cadre du COM 2023-2027, seront poursuivis et accélérés en 2025, afin d’atteindre les objectifs fixés pour 2027. La transformation numérique reste au cœur de la stratégie de la DGFiP, en s’appuyant en particulier sur d’importants investissements en moyens informatiques selon quatre axes (résorption de la dette technique, remise à niveau informatique, amélioration des outils existants et nouveaux projets). L’objectif est également d’améliorer la qualité du service rendu aux utilisateurs des systèmes d’information de la DGFiP, usagers de services dématérialisés ainsi qu’agents pour leurs outils métier, notamment par une réduction de moitié de la durée d’indisponibilité applicative d’ici 2027. Par ailleurs, la DGFiP relèvera de nouveaux défis tels que le déploiement de la facturation électronique inter-entreprises en vue d’enrichir les fonctionnalités du portail Chorus Pro mis à la disposition des entreprises. Au sein du secteur public local, afin de développer l’offre de services fournie aux collectivités locales, la DGFiP offrira un bouquet de services comprenant la mise à disposition d’informations fiscales, financières et comptables, un outil de transmission des délibérations en matière de fiscalité directe locale et un simulateur des produits fiscaux. Ces services faciliteront et sécuriseront les démarches que les collectivités doivent réaliser en matière fiscale en direction de la DGFiP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 De plus, la DGFiP veillera à la bonne mise en œuvre de la stratégie de l’État en matière de transition écologique dans les politiques publiques. Elle poursuit la mise en œuvre de ses actions dans le cadre de son plan de transition énergétique pour 2023-2025, dans lequel elle s’est engagée à réduire en priorité ses principaux postes d’émission (mobilité, achats, bâtiments, informatique). Le suivi de l’évolution de ses consommations d’énergie, intégré dans le PAP à compter de 2025, permettra d’accentuer les actions pour réduire l’impact environnemental des bâtiments. Dans le contexte d’évolution de ses missions, la DGFiP poursuivra l’accompagnement individuel de ses agents dans leur parcours professionnel, et confortera les collectifs de travail, tout en veillant à promouvoir la mixité et la diversité à tous les niveaux hiérarchiques.
 
@@ -545,7 +525,6 @@ La mission de contrôle fiscal mobilise à cet effet des moyens humains conséqu
 Par ailleurs, la DGFIP poursuit un effort constant en matière d’équipements de ses agents et d’investissements dans des projets informatiques innovants. Les moyens et objectifs du programme permettent ainsi à la mission de contrôle fiscal de contribuer pleinement à la politique transversale de lutte contre l’évasion et la fraude fiscales du gouvernement.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 ### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
@@ -571,7 +550,6 @@ Le programme « facilitation et sécurisation des échanges » regroupe les moye
 #### I - AMPLIFIER LA LUTTE CONTRE LES TRAFICS ET LA CRIMINALITÉ ORGANISÉE ET GARANTIR LA CONFORMITÉ DES MARCHANDISES SUR L’ENSEMBLE DE LA CHAÎNE LOGISTIQUE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au travers de sa mission de surveillance et de contrôle des flux de marchandises et de capitaux, la douane joue un rôle essentiel dans la lutte contre les trafics illicites.
 
@@ -590,7 +568,6 @@ Le soutien à la compétitivité et à la croissance des entreprises françaises
 Dans le cadre de la « refonte import-export » qui vise à transposer le Code des douanes de l’Union dans les outils informatiques de la douane pour atteindre l’objectif de dématérialisation complète des échanges entre les douanes et les entreprises, la douane a entrepris la modernisation de son système informatique. Cela se traduira notamment en 2025 par la généralisation de DELTA I (import), en remplacement des applicatifs de dédouanement actuels (Delta X et Delta G). L’année 2025 sera également marquée par la généralisation pour les opérateurs de deux téléservices en matière d’avant-dédouanement qui ont été déployés en 2024 : ICS 2 et ANTES. ICS2 est un système centré sur l’envoi d’informations préalablement à l’arrivée des marchandises sur le territoire douanier de l’Union, permettant d’assurer une analyse de risque sûreté/sécurité mutualisée entre les États membres concernés. ANTES désigne le service en ligne proposé par la douane pour dématérialiser les formalités douanières à l’importation liées à la présentation des marchandises et à la gestion du dépôt temporaire. Leur généralisation permettra de simplifier les démarches administratives pour les opérateurs afin de gagner en fluidité et en efficacité mais également de mieux tracer et sécuriser le processus d’importation de bout en bout.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 Dans le cadre de ses nouvelles prérogatives en matière de contrôles sanitaires, mission auparavant gérée par la DGCCRF, la douane va ouvrir en 2025 de nouveaux points de contrôles frontaliers (PCF) sur le territoire, accélérant ainsi la rationalisation des missions de contrôle à la frontière.
 
@@ -613,7 +590,6 @@ Le rôle central de la DGDDI dans la lutte contre la fraude fiscale et douanièr
 # Annexes
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Lutte contre la fraude fiscale
 
@@ -632,7 +608,6 @@ La DGFiP a pour ambition depuis de nombreuses années de réduire la fraude fisc
 - l’impact sur la fraude évitée des décisions de rescrits prises par l’administration.
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 #### A - LA NOUVELLE ORIENTATION DU CONTRÔLE FISCAL
 
@@ -653,7 +628,6 @@ Dans le prolongement du plan pour « Améliorer les relations entre l’administ
 [^1]: 1 https ://www.economie.gouv.fr/dgfip/carte-des-pratiques-et-montages-abusifs
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La publication de ces schémas contraires à la loi, qu’ils concernent les entreprises ou les particuliers, sont caractéristiques de ce que les services de contrôle peuvent rencontrer. Elle s’inscrit dans une démarche de prévention et de transparence vis-à-vis des contribuables. Lorsque le schéma décrit le permet, les fiches indiquent le service pouvant être directement contacté pour solliciter une régularisation auprès de la DGFiP.
 
@@ -680,7 +654,6 @@ L’activité de lutte contre la fraude caractérisée est appréciée par l’i
 [^2]: 2 N° MEFI-D19-00468 Au 31/12/2023, 136 dossiers avaient été déposés depuis la création du SMEC, contre 123 en 2022, dont 80 ont abouti à la mise en recouvrement de 138 M€ de droits et pénalités depuis 2019 (c’est 114 M€ de plus qu’en 2022).
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 Par ailleurs, l’action répressive des services de contrôle, sur des affaires qui ne sont pas nécessairement transmises au parquet continuent de faire l’objet d’une attention particulière. En 2023, un peu plus de 31 % des opérations de contrôle fiscal externe ont conduit à l’application de pénalités exclusives de bonne foi (incluant les cas de défaillance déclarative).
 
@@ -713,7 +686,6 @@ Le nombre de visites domiciliaires en 2023 a connu une nette progression, avec 1
 Comme les années précédentes, une majorité des affaires réalisées a porté sur des problématiques internationales.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ce positionnement est constant dans les dossiers traités par les brigades nationales d’enquête et de perquisition fiscale (BNEPF), confirmant la démarche extrêmement volontariste de la direction à lutter contre la fraude fiscale internationale. La DNEF demeure par exemple fortement impliquée dans la détection des activités occultes exercées en France, via un siège de direction effective (SDE) ou un établissement stable (ES) non déclaré, de sociétés de droit étranger. D’une manière générale, l’origine des affaires donnant lieu à la mise en œuvre du droit de visite ou de saisie, provient pour une part majoritaire des enquêtes d’initiative menées par les services de la DNEF. D’autres sources d’informations, tant internes à la DGFIP qu’externes, font également l’objet d’une exploitation. Les résultats financiers des contrôles clos en 2023 menés à la suite de la mise en œuvre du droit de visite et de saisie s’élèvent à plus de 188 M€ en droits et 91 M€ en pénalités.
 
@@ -734,7 +706,6 @@ Avec la mise en place du SEJF, la France adoptait la même organisation que ses 
 Or, les dossiers de la DGFiP portent majoritairement sur une fraude fiscale caractérisée par des montages patrimoniaux complexes (avoirs et revenus dissimulés à l’étranger, interposition de structures opaques, montages fiscaux abusifs), sans lien avec d’autres infractions pénales. Ces dossiers nécessitent de mobiliser une expertise essentiellement fiscale et très spécialisée qui appellent donc une organisation spécifique.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 Les officiers fiscaux judiciaires étaient initialement compétents pour le blanchiment fraude fiscale aggravée et pour les plaintes de l’administration fiscale en cas de présomption caractérisée de fraude fiscale aggravée. Leur champ de compétence a été élargi en 2023 à l’escroquerie à la TVA et à l’escroquerie aux finances publiques. Le décret n° 2024-235 du 18 mars 2024 a créé un service à compétence nationale dénommé « Office national anti-fraude » qui vient se substituer au SEJF et demeure rattaché conjointement au directeur général des douanes et droits indirects et au directeur général des finances publiques.
 
@@ -761,7 +732,6 @@ Outre l’aggravation des amendes pénales, la loi n° 2018-898 du 23 octobre 20
 [^3]: 3 CE 9e -10e ch. 24 avr. 2019, n° 412390, Sasu Groupe Ferry
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En application de ce dispositif, une publication des sanctions administratives à l’encontre d’une société a été effectuée en 2023. Ce renforcement se poursuit avec l’instauration, par la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, d’une nouvelle peine complémentaire de privations des droits à réduction et crédit d’impôt sur le revenu et sur la fortune immobilière.
 
@@ -796,7 +766,6 @@ Certains risques sont déjà bien identifiés, parmi lesquels la dissimulation d
 La loi du 23 octobre 2018 relative à la lutte contre la fraude (article 242 bis du CGI) met à la charge des plateformes qui mettent en relation à distance, par voie électronique, des personnes en vue de la vente d’un bien ou de la fourniture d’un service – par exemple les plateformes de l’économie collaborative ou les places de marché (marketplaces) – plusieurs obligations dont celle d’adresser, au plus tard le 31 janvier de chaque année :
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 - à chacun de leurs utilisateurs (vendeur ou prestataire de service) ayant perçu des sommes à l’occasion de transactions réalisées par leur intermédiaire et dont elles ont connaissance, par voie électronique, un document d’information mentionnant notamment le nombre d’opérations réalisées l’année précédente et le montant brut perçu au titre de ces opérations ;
 
@@ -819,7 +788,6 @@ La première transmission d’informations auprès de l’administration fiscale
 À ce jour, les données transmises par les plateformes sont intégrées aux travaux d’analyse de données mis en œuvre pour le ciblage des opérations de contrôle fiscal. Plusieurs milliers d’anomalies potentielles ont été transmises aux services depuis 2021. Enfin, un groupe de travail national dédié à la lutte contre la fraude à la TVA dans le secteur du e-commerce a été lancé en janvier 2024. Dans ce cadre, un plan d’actions a été arrêté, préconisant notamment un axe de contrôle visant les sociétés vendant à distance des produits reconditionnés et l’élaboration de plans nationaux de contrôle des sociétés inscrites au guichet unique de TVA et des dropshippers. Des réflexions sont également menées en matière de recouvrement, notamment s’agissant de la clarification de la mise en œuvre de la solidarité des représentants fiscaux ou l’amélioration du recouvrement à l’international.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### c) La lutte contre la fraude à la TVA
 
@@ -853,7 +821,6 @@ Le contrôle des fraudes « carrousel » demeure par ailleurs un axe prioritaire
 [^4]: 4 Créé en 2010, ce réseau permet aux administrations fiscales des États membres de l’Union européenne d’échanger rapidement des informations relatives à la TVA intracommunautaire.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 Elle permet à l’autorité judiciaire de travailler sur un dossier « vivant » et de mettre en œuvre toutes les techniques d’investigation qui sont à sa disposition et à l’administration fiscale de concentrer ses efforts sur les opérateurs solvables, qui tirent profit du réseau en aval de la chaîne frauduleuse.
 
@@ -884,7 +851,6 @@ Les travaux conduits en marge du groupe opérationnel national anti-fraude dédi
 Les investigations menées sur l’e-commerce ont été recentrées sur les vendeurs dont les entrepôts de stockage se situaient en France, pour proposer 27 contrôles. Dès la phase d’enquête, la prévention de la fraude a été privilégiée en procédant à 27 signalements aux plateformes facilitatrices, faute de perspective de recouvrement, conduisant à 25 déréférencements et 2 régularisations.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 À compter du 1er juillet 2021, la mise en œuvre du paquet TVA e-commerce au sein de l’Union européenne a changé les règles applicables, en tirant les conséquences de schémas de fraudes identifiées : les plateformes sont désormais redevables de la TVA sur les ventes réalisées par leur biais par des vendeurs localisés hors de l’Union européenne et, corrélativement à la création d’un guichet unique de TVA (IOSS – OSS), le Trésor a enregistré des versements importants de TVA de la part de ces plateformes. L’obligation faite aux plateformes facilitatrices de déclarer les ventes de leurs marchands réalisées par leur intermédiaire donne plus de visibilité sur les opérateurs. Néanmoins, la DNEF a observé des comportements nouveaux de la part des vendeurs étrangers qui créent fictivement des sociétés en France pour éviter la redevabilité de la TVA par la plateforme tout en étant défaillants s’agissant de la TVA reversée sur leurs ventes en France. Parallèlement, la résonance des réseaux sociaux et des influenceurs dans le partage des informations est un puissant vecteur du développement de sites marchands autonomes, qui échappent au dispositif du tiers déclarant que sont les plateformes.
 
@@ -897,7 +863,6 @@ Par ailleurs, un droit de contrôle spécifique a été créé en matière de d�
 Dans un contexte d’internationalisation et de dématérialisation des échanges, le contrôle des opérations transfrontières est un axe essentiel de lutte contre la fraude. La coopération entre États membres joue un rôle central dans ce domaine, et tout particulièrement sur le plan de l’échange de renseignements en matière fiscale, afin de faciliter l’identification des comportements et opérations frauduleux. La France a mis en place des « mesures défensives » afin de lutter contre les montages abusifs prévoyant des dispositifs particuliers de sanction des flux non justifiés à destination des États et territoires non coopératifs (ETNC). La liste des ETNC encadrée par l’article 238-0 A du CGI, enrichie à partir de celle adoptée par le Conseil de l’Union européenne, a été mise à jour par arrêté du 16 février 2024, en application de la loi du 23 octobre 2018 relative à la lutte contre la fraude fiscale.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 Par ailleurs, les échanges automatiques d’information offrent aux services de contrôle plusieurs sources d’information dans le cadre de la réalisation des contrôles et de leur programmation :
 
@@ -928,7 +893,6 @@ Les dispositifs en discussion :
 - le projet de directive dite « Unshell » vise à lutter contre l’utilisation abusive des sociétés sans substance économique au sein de l’UE et à mettre en place un EAI les concernant.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - le projet de directive dite « Faster » instaure un mécanisme de coopération et d’assistance mutuelle entre États membres pour détecter et sanctionner les cas d’utilisation abusive des procédures de remboursement des retenues à la source.
 
@@ -949,7 +913,6 @@ Enfin, sur la base du volontariat, quelques directions locales contribuent à l�
 La mise en œuvre concrète de ces objectifs s’est traduite en 2023 par la mise en place de groupes de travail nationaux sur les hauts patrimoines et sur les personnes physiques non résidentes. Ces groupes de travail, pilotés par le service en charge de l’IA dans le contrôle fiscal, ont réuni chaque mois des experts fiscalistes sur ces sujets afin d’identifier les requêtes ou les modèles d’IA à créer pour mieux couvrir, selon une approche d’analyse risque et non uniquement d’enjeux de patrimoine, les risques associés à ces populations très spécifiques. Les premières listes de dossiers à contrôler seront envoyés dans les services locaux de contrôle d’ici fin 2024.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 Les travaux de couverture de l’IFI et des déclarations de donation et de succession à partir du data-mining se sont poursuivis en 2023. Ainsi, par exemple, les rectifications en matière d’IFI ont pour origine une liste issue du data-mining dans 23 % des cas en 2023 contre 15 % en 2021. Ce taux s’élève désormais à 34 % à fin avril 2024, témoignant à la fois d’une présence accrue du data-mining sur le patrimonial et d’une amélioration du ciblage des dossiers grâce à la valorisation des données et à l’optimisation de leur exploitation au niveau national.Les enjeux portent enfin sur la détection des schémas complexes de fraude et notamment en cas d’intervention de sociétés étrangères. Les travaux en cours sur la transparence internationale participent à la volonté générale de mieux identifier la fraude patrimoniale, y compris à l’international. i) La lutte contre la fraude en matière d’investissements outre-mer
 
@@ -976,7 +939,6 @@ Le contrôle fiscal est une chaîne à laquelle participent de façon successive
 - en aval, une action en recouvrement afin d’encaisser des créances issues du contrôle ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - une phase contentieuse administrative puis juridictionnelle peut également survenir et, dans les cas où le contrôle a révélé une fraude caractérisée, il peut aboutir au dépôt d’une plainte pénale pour fraude fiscale.
 
@@ -1009,7 +971,6 @@ Afin d’améliorer sa programmation, la DGFiP a constitué, dès 2014, une équ
 Ces investissements se sont traduits par :
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 - l’acquisition de matériels informatiques pour accroître la puissance de calcul et absorber la volumétrie croissante des données traitées, ainsi que de solutions logicielles permettant d’accélérer la mise en œuvre des travaux (ordonnanceurs de tâches et intégrateurs de données capables de gérer l’augmentation de la volumétrie et la diversité des données, outil d’analyse sémantique...) ;
 
@@ -1028,7 +989,6 @@ Le développement de cette nouvelle méthode de ciblage constitue un des moyens 
 - L’activité de la direction nationale d’enquêtes fiscales (DNEF) La DNEF est chargée au plan national de la recherche et de l’exploitation fiscale des renseignements permettant de lutter contre les fraudes les plus graves. Elle a en charge la détection des procédés de fraude et la conduite des opérations de recherche et d’enquête en vue notamment de proposer des contrôles fiscaux aux autres services de la DGFiP. Elle peut conduire des opérations de collecte de renseignements à grande échelle en utilisant le droit de communication non nominatif (DCNN). En effet, elle assure le pilotage de la programmation et la mise en œuvre des DCNN des services de contrôle et possède une compétence exclusive pour la mise en œuvre du droit de visite et de saisie (article L.16 B du livre des procédures fiscales). Elle est également chargée d’opérations de contrôle fiscal dans les secteurs économiques à risque (carrousels TVA par exemple). Elle est l’interlocutrice, au plan national et européen, d’acteurs majeurs de la lutte contre la fraude (échanges avec les autorités fiscales européennes dans le cadre d’EUROFISC, partenariat avec la direction nationale du renseignement et des enquêtes douanières (DNRED), exploitation des informations émanant de TRACFIN, alimentation en dossiers de poursuites correctionnelles de la « police fiscale », participation à certains groupements opérationnels nationaux anti-fraude…). Sur le plan opérationnel, pour la détection de la fraude, la DNEF dispose :
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - de brigades nationales d’intervention (BNI), chargées de la détection des mécanismes frauduleux, de la conduite d’enquêtes en vue de propositions de contrôle et de production documentaire ;
 
@@ -1049,7 +1009,6 @@ ceux relatifs à la fiscalité internationale, ceux relatifs à la TVA et enfin 
 Depuis le 1er janvier 2016, parallèlement à la mise en place d’un réseau des référents fraude, le pilotage fonctionnel des BCR a été confié aux DIRCOFI, avec l’appui technique de la DNEF. L’objectif est de progresser dans la détection de la fraude et la réactivité des services. Ces modalités de pilotage apportent aux BCR un soutien technique, rompent l’isolement de certaines d’entre elles, mutualisent les fraudes découvertes et les bonnes pratiques de détection et permettent une meilleure coordination des différents services de recherche.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 Les pôles inter-régionaux de programmation, positionnés au sein des DIRCOFI, constituent un soutien à l’activité de programmation des pôles de contrôle et expertise (PCE). Les travaux d’analyse-risque menés par ces équipes spécialisées doivent aider les équipes locales dans la sélection des dossiers, avec la constitution de listes de dossiers à examiner.
 
@@ -1066,7 +1025,6 @@ Le choix de la procédure permet aux services de contrôle d’adapter leurs mod
 Le premier niveau de CSP, dit « de régularisation », vérifie les données présentées (contrôle des obligations déclaratives, contrôle formel des déclarations, complété pour le contrôle des dossiers de particuliers par le recoupement des données déclarées avec celles transmises par les tiers déclarants). Le second niveau, dit « d’initiative », repose sur un programme établi à partir de l’analyse du tissu fiscal ou d’informations événementielles et d’un ciblage des dossiers en fonction des enjeux et des risques. Le contrôle sur place ou « contrôle fiscal externe » (CFE) peut se traduire, pour les entreprises, par la vérification de la comptabilité des entreprises ou l’examen de comptabilité (EC), et pour les particuliers, par l’examen contradictoire de la situation fiscale personnelle (ESFP). > La vérification de comptabilité permet de confronter les déclarations du redevable avec l’examen sur place (en général dans les locaux de l’entreprise) des écritures comptables, pour contrôler la sincérité de ces déclarations. Elle porte sur l’ensemble des déclarations sur une période déterminée ou peut être ciblée. Lorsque la comptabilité est tenue au moyen de systèmes informatisés, l’administration fiscale peut effectuer son contrôle en procédant à des traitements informatiques des données conservées par le contribuable. L’article 117 de la loi n° 2023-1322 de finances pour 2024 prévoit la possibilité pour l’administration de délocaliser la vérification de comptabilité dans un lieu déterminé en accord avec l’administration ou, à défaut d’accord, dans les locaux de l’administration et assouplit le dispositif d’anonymisation prévu à l’article L. 286 B du LPF par l’introduction d’un mécanisme de délégation de signature.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 \> Depuis le 1er janvier 2017, l’examen de comptabilité permet d’examiner la comptabilité d’une entreprise du bureau, à partir du fichier de ses écritures comptables transmises à l’administration fiscale de façon dématérialisée.
 
@@ -1091,7 +1049,6 @@ Cette procédure, entrée en vigueur le 1er janvier 2018, permet aux services de
 Dorénavant, l’administration peut comparer sa copie de fichier à des fichiers ou résultats de traitements mis à disposition ou remis par le contribuable (c du III de l’article L 47 A du LPF) et opposer à ce dernier le résultat de cette comparaison. Cette mesure vise à mettre fin aux pratiques de certaines entreprises qui modifient ou détruisent, accidentellement ou non, les données comptables et de gestion avant ou pendant les opérations de contrôle sur place. Cette procédure permet d’effectuer deux copies des fichiers et de les mettre sous scellés. Une copie est remise au contribuable, l’autre est conservée par l’administration. À l’issue du délai raisonnable pour que le contribuable puisse faire appel à un conseil avant l’examen au fond des documents, les copies conservées par le contribuable et par l’administration sont comparées. Si aucune altération des scellés ou des copies de fichiers n’est constatée, le contrôle s’effectue conformément aux procédures de droit de commun. En revanche, si tel n’est pas le cas, le vérificateur peut exploiter les données figurant sur la copie des fichiers conservée par ses soins.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 #### b) Des services opérationnels organisés selon trois mailles territoriales et économiques
 
@@ -1116,7 +1073,6 @@ Les équipes de vérification sont aujourd’hui généralistes, même si certai
 Alors que les exigences de la lutte contre la fraude s’accroissent et que les schémas de fraude sont toujours plus complexes et innovants, la DGFiP tire un bilan positif de l’expérimentation de brigades spécialisées sur certains types de fraude mises en place par certaines DIRCOFI. La DIRCOFI Île-de-France dispose ainsi de six brigades fraude :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 trois spécialisées dans les fraudes patrimoniales, une pour la fraude internationale, une sur la fraude en réseau et une dans le secteur du BTP La DIRCOFI Sud-Est dispose de deux brigades dédiées à la lutte contre la fraude en réseau. Plus récemment, en janvier 2022, la DIRCOFI Est a créé une brigade dédiée au traitement des affaires frauduleuses et particulières et la DIRCOFI Centre-Est a mis en place en avril 2022 trois brigades fraude, deux spécialisées sur la fraude aux impôts professionnels et une sur la sphère des particuliers. D’autres DIRCOFI ont constitué un réseau de référents fraude composé de vérificateurs positionnés au sein de chaque brigade et dédiés au contrôle des affaires les plus frauduleuses ou ont créé une division en direction dédiée au suivi opérationnel des dossiers frauduleux afin d’en assurer un pilotage resserré.
 
@@ -1135,7 +1091,6 @@ Le projet PILAT poursuit trois objectifs : supprimer les ruptures applicatives s
 Au 30 juin 2024, le taux national d’encaissement net des créances issues du contrôle fiscal, au titre des impôts auto-liquidés et des impôts sur rôle, est de 66,97 %, le taux brut est de 50,30, %. Le recouvrement des créances issues du contrôle fiscal est assuré, selon la nature de l’impôt rappelé, par les services des impôts des entreprises (SIE) et les services des impôts des particuliers (SIP), qui sont chargés du recouvrement amiable et des poursuites de premier niveau. Les dossiers complexes, tels que ceux relevant d’un contrôle fiscal externe (sur place), sont transférés aux pôles de recouvrement spécialisés (PRS) afin de gagner en efficience. Créés en 2010, ces postes comptables sont chargés du recouvrement offensif, réactif et pugnace des créances des professionnels et des particuliers.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 Le « taux net de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal (CFE et CSP) prises en charge en N-1 » est un indicateur de performance du programme 156, dont la cible est stable pour 2024 (69 %). La DGFiP poursuit sa stratégie d’optimisation du recouvrement des créances du contrôle fiscal.
 
@@ -1158,7 +1113,6 @@ Des outils sont également mis à disposition des services pour faciliter le sui
 Cette fiche constitue un outil de contrôle interne, permettant de vérifier a posteriori les diligences effectuées par chaque acteur (contrôle et recouvrement). Complétée par le comptable, elle permet au vérificateur d’orienter ses recherches, lors de contrôles ultérieurs, vers les données les plus efficientes en termes de recouvrement forcé. La fiche Licorn a d’ores-et-déjà démontré toute son utilité. Elle permet de créer une véritable relation partenariale durable entre les acteurs du contrôle et du recouvrement et ainsi d’assurer l’encaissement effectif des droits issus du contrôle. Les bilans de l’exploitation de la fiche de liaison réalisés, en 2021 et 2023, en associant l’ensemble des acteurs du contrôle et du recouvrement se révèlent très positifs. La fiche répond aux besoins des services de contrôle et permet de mieux cibler les dossiers à enjeux présentant un risque de recouvrement, notamment en rénovant la liste des risques.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 De plus, la mise en place d’une organisation spécifique (référent « contrôle fiscal » dans les services de recouvrement et de référent « recouvrement » dans les services du contrôle fiscal), d’une comitologie adaptée a permis de renforcer les liaisons entre services de contrôle et de recouvrement, favorisant ainsi la définition commune d’une stratégie de recouvrement adaptée. Cette fiche constitue également un outil de contrôle interne, permettant de vérifier a posteriori les diligences qui auront pu être effectuées par chaque acteur (contrôle et recouvrement).
 
@@ -1175,7 +1129,6 @@ Pour l’année 2023, la DCST a traité 4 119 demandes émanant du réseau des c
 La France a conclu des travaux législatifs de modification de l’article L283 D du livre des procédures fiscales (article 13 de la loi n° 2024-364 du 22 avril 2024 portant diverses dispositions d’adaptation au droit de l’Union européenne) afin de permettre aux autorités de lutte anti-fraude françaises et à celles des autres États membres de l’UE, d’utiliser les informations collectées dans le cadre de l’assistance internationale au recouvrement des créances fiscales à d’autres fins que le recouvrement, comme la lutte anti blanchiment. Les informations échangées dans le cadre de l’AIR portent sur l’identification du débiteur, la nature et la localisation des biens meubles et immeubles en sa possession, comptes bancaires, biens meubles corporels, incorporels ou immeuble.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 Pour permettre une utilisation à des fins autres que le seul recouvrement international par les autorités anti-fraude françaises, dans le cadre des dérogations au secret fiscal permises en France, il suffit désormais que l’État à l’origine de l’information autorise l’utilisation des données fiscales à des fins similaires.
 
@@ -1206,7 +1159,6 @@ Au 1er janvier 2019, la SATD s’est substituée à l’ensemble des saisies sim
 - la dématérialisation des saisies pour certains tiers détenteurs : l’envoi et le traitement dématérialisées des SATD sont autorisés pour toutes les catégories de tiers détenteurs et obligatoire pour les établissements de crédit, depuis le 1er janvier 2019, pour les plus grands établissements et, depuis le 1er janvier 2021, pour les autres.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Le renforcement de la procédure de flagrance fiscale
 
@@ -1235,7 +1187,6 @@ L’article 112, II-4° de la loi de finances pour 2024 institue, à l’article
 #### 1- Une coopération accrue avec les autres services
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 La coopération avec les autres ministères en charge de la lutte contre la fraude (ministère de l’intérieur, de la justice et organismes de protection sociale) est ancienne.
 
@@ -1272,7 +1223,6 @@ Elle a poursuivi sa collaboration avec le Conseil National des Greffiers des Tri
 Au plan local, la DGFiP participe activement aux comités opérationnels départementaux anti-fraude (CODAF) qui sont pilotés par la mission interministérielle de coordination anti-fraude (MICAF). Présidés conjointement par le Préfet et le procureur de la République, ces comités ont pour mission d’une part, de définir les procédures et actions prioritaires à mettre en place pour améliorer la coordination de la lutte contre les fraudes portant atteinte aux finances publiques et d’autre part, de veiller au développement d’échanges d’informations entre leurs membres (police, gendarmerie, administrations préfectorale, fiscale, douanière et organismes de protection sociale). En 2023, l’action des CODAF ainsi que les informations qui ont transité par eux ont permis aux services de contrôle de la DGFiP de réaliser 597 contrôles fiscaux externes dont 66 % à finalité répressive. Ces contrôles ont donné lieu à des rehaussements de plus de 68 M€ en droits et 41 M€ de pénalités.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### b) La coopération avec le ministère de l’intérieur
 
@@ -1295,7 +1245,6 @@ Créée le 5 mars 1948, la BNEE est un service de la DGFiP composée de 45 inspe
 40 agents de la DGFiP sont affectés dans les 34 GIR sis en France métropolitaine, Guadeloupe, Martinique, La Réunion et Guyane. Ils sont fonctionnellement mis à disposition d’une unité d’organisation et de commandement (UOC) du ministère de l’intérieur, mais demeurent gérés administrativement par leur direction d’origine.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 Les GIR sont essentiellement appelés en soutien sur le volet patrimonial des enquêtes et aux fins de préparation des saisies pénales. S’agissant d’affaires s’inscrivant dans un contexte pénal, la finalité répressive des contrôles émanant de la programmation des GIR est marquée.
 
@@ -1316,7 +1265,6 @@ Cette disposition a ouvert un espace de dialogue entre l’administration fiscal
 L’évolution des échanges se traduit également par la généralisation des envois dématérialisés, qui s’inscrit dans le cadre plus large de la procédure pénale numérique, ainsi que par la valorisation des bonnes pratiques (signature de protocoles locaux, diffusion de trames d’audition type, etc). Ces nouvelles dispositions ont été présentées en parallèle par une instruction du directeur général au réseau du 4 octobre 2021 et par une circulaire du directeur des affaires criminelles et des grâces adressée à cette même date aux parquets. Ce renforcement de la coopération entre l’administration fiscale et l’autorité judiciaire a été mis en exergue à l’occasion d’un séminaire ayant réuni à Bercy, le 30 novembre 2021, l’ensemble des procureurs généraux, procureurs de la République, directeurs régionaux et départementaux des finances publiques ainsi que des directions nationales et spécialisées de contrôle fiscal, favorisant ainsi une culture commune DGFIP-Justice dans la lutte contre les fraudes aux finances publiques.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 De la même manière, le magistrat chargé de mission judiciaire auprès de la DGFiP a impulsé une offre de formation continue des magistrats, validée par l’École Nationale de la Magistrature, présentant les leviers du renforcement de la coopération entre l’autorité judiciaire et la DGFiP.
 
@@ -1333,7 +1281,6 @@ En application de la loi relative à la lutte contre la fraude de 2018, des acc�
 Par ailleurs, le LPF prévoit que les URSSAF et les organismes chargés d’un régime obligatoire de sécurité sociale bénéficient de dérogations au secret fiscal et que les informations susceptibles de constituer des infractions fiscales doivent être spontanément communiquées par les services des URSSAF aux services de la DGFiP. De nombreux échanges interviennent au sein des comités opérationnels départementaux anti-fraude (CODAF). Dans ce cadre, la DGFiP transmet régulièrement des informations susceptibles d’intéresser les URSSAF : en 2023, 4 205 opérations de contrôle fiscal externe ont donné lieu à l’envoi d’un bulletin de recoupement aux URSSAF (+13 % par rapport à 2022). Au 30 juin 2024, 2 205 bulletins ont d’ores et déjà été transmis, soit plus de 52 % du nombre de bulletins transmis sur l’ensemble de l’année 2023. Enfin, des travaux ont été initiés début 2024 entre la DGFiP et l’URSSAF Caisse nationale pour élaborer une convention nationale de coopération en matière de lutte contre la fraude. Cette convention renforcera les liens entre la DGFiP et l’URSSAF par exemple en facilitant et en amplifiant les échanges d’informations relatifs à certaines thématiques d’intérêt commun.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 10 Déclaration sociale des indépendants fusionnée à la déclaration n° 2042 complémentaire à l’impôt sur le revenu 11 Le fichier des comptes bancaires (FICOBA), le fichier des contrats d’assurance-vie (FICOVIE), la base nationale des données patrimoniales (BNDP) et la bases relatives aux transactions immobilières (PATUELA) ont été ouverts à la CCMSA et à l’ACOSS. La CNAF dispose des mêmes accès à l’exception de FICOBA et Pôle Emploi peut accéder à BNDP et à PATUELA. La CNAV et la
 
@@ -1370,7 +1317,6 @@ Le service d’enquêtes judiciaires des finances (SEJF) a été mis en place à
 - la taxe générale sur les activités polluantes ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la taxe annuelle sur les véhicules lourds de transport de marchandises (ancienne taxe spéciale sur certains véhicules routiers) ;
 
@@ -1419,7 +1365,6 @@ La France a participé activement au renforcement de la transparence fiscale au 
 [^17]: 17 Traitement du renseignement et action contre les circuits financiers clandestins. Il s’agit de la cellule française de lutte contre le blanchiment de capitaux et le financement du terrorisme 2 - La coopération administrative internationale
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 La France participe également à des enquêtes administratives et à des opérations de contrôles simultanés (dits CML) et coordonnés au niveau européen, en étroite collaboration avec les administrations fiscales d’autres États membres. Les enquêtes administratives permettent un déplacement de fonctionnaires français à l’étranger dans le cadre de leurs enquêtes ou contrôles afin d’organiser une collecte de l’information. Ces deux types d’investigations constituent une des formes les plus abouties de coopération internationale en matière de lutte contre la fraude fiscale ou de planification fiscale agressive. En 2023, la DGFiP a participé à 8 contrôles multilatéraux (CML) et à 5 enquêtes administratives en coopération avec 14 États membres de l’Union européenne dont l’Allemagne, la Belgique, l’Espagne et les Pays-Bas. L’examen des politiques de prix de transfert de groupes internationaux constitue la majorité des dossiers. Les autres problématiques traitées portent sur la fraude à la TVA intracommunautaire, sur les sujets de domiciliation fiscale de particuliers ou d’imposition de revenus spécifiques. S’agissant des enceintes permanentes de coopération, Eurofisc est un réseau opérationnel d’échange rapide d’informations regroupant les administrations fiscales des États membres de l’UE. Il vise la détection précoce des réseaux et des nouveaux schémas de fraude à la TVA et assure la coordination des actions de lutte contre la fraude à la TVA intracommunautaire. Il est animé par des officiers nationaux de liaison et organisé en groupes de travail dédiés à des secteurs spécifiques d’activités. La France assure depuis février 2021 la direction de l’atelier e-commerce. Avec l’entrée en vigueur du paquet TVA « e-commerce » à compter du 1er juillet 2021, cette coordination facilite les synergies entre les services du contrôle fiscal international et les acteurs européens chargés de surveiller les opérateurs du commerce en ligne. Plus généralement, l’échange de renseignements à des fins fiscales permet d’obtenir des informations détenues à l’étranger et constitue à ce titre un outil de premier rang dans la lutte contre la fraude fiscale internationale. Il prend principalement trois formes : l’échange sur demande, l’échange automatique et l’échange spontané (cf. supra paragraphe VIII).
 
@@ -1444,7 +1389,6 @@ La France participe également à des enquêtes administratives et à des opéra
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p070-t114 pages=70 -->
 | Impôts directs : | + |  |  |  |  |  |  |  |  |  |  |  |
@@ -1480,7 +1424,6 @@ La France participe également à des enquêtes administratives et à des opéra
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 <!-- tableau id=p071-t114 pages=71 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1512,7 +1455,6 @@ Globalement, les directions nationales qui contrôlent les grandes entreprises e
 [^19]: 19 Chiffre d’affaires supérieur à 152,4 M€ pour les entreprises de vente ou 76,6 M€ pour les prestataires de service
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p072-t140 pages=72 -->
 - **Titre** : Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en M€).
@@ -1563,7 +1505,6 @@ Globalement, les directions nationales qui contrôlent les grandes entreprises e
 [^20]: 20 Direction des vérifications nationales et internationales (DVNI), direction nationale des vérifications de situations fiscales (DNVSF) et direction nationale d’enquêtes fiscales (DNEF)
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 - La procédure de régularisation
 
@@ -1586,7 +1527,6 @@ S’agissant de l’impôt sur le revenu (IR), les résultats du contrôle se ca
 #### 1 - Les résultats par inter-régions
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le contrôle fiscal externe est organisé par inter-régions, au sein desquelles les contrôles sont assurés par les directions départementales ou régionales des finances publiques (DDFiP/DRFiP) et les directions spécialisées de contrôle fiscal (DIRCOFI). Au niveau national, les contrôles sont effectués par les brigades de vérification des directions nationales.
 
@@ -1632,7 +1572,6 @@ Les tableaux ci-après présentent les résultats 2023 des inter-régions et des
 (Nombres en unités et montants en M€)
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 <!-- tableau id=p075-t114 pages=75 -->
 | INTERRÉGION | INTERRÉGION | ÎLE DE FRANCE | CENTRE OUEST | SUD PYRÉNÉES | BRIG. VERIF. NATIONALES | TOTAL |
@@ -1701,7 +1640,6 @@ Les tableaux ci-après présentent les résultats 2023 des inter-régions et des
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### IV- LES RESULTATS DU CONTROLE FISCAL INTERNATIONAL
 
@@ -1719,7 +1657,6 @@ Les tableaux ci-après présentent les résultats 2023 des inter-régions et des
 [^21]: 21 Les dispositions en matière de prix de transfert, prévues à l’article 57 du CGI, ont pour objet de lutter contre les bénéfices indûment transférés au sein des groupes multinationaux. Elles
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 Pour ce faire, l’article 57 du CGI, demeure le dispositif le plus pertinent, et par conséquent le plus utilisé dans le cadre du contrôle de ces transactions.
 
@@ -1738,7 +1675,6 @@ exercice vérifié, d’une amende pouvant atteindre 0,5 % du montant des transa
 [^22]: 22 Le défaut de réponse ou la réponse partielle à la mise en demeure mentionnée au III de l’article L.13 AA et au second alinéa de l’article L.13 AB du LPF entraîne l’application, pour chaque
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p078-t179 pages=78 -->
 - **Titre** : Afin de sécuriser leurs pratiques en matière de prix de transfert, les entreprises peuvent solliciter la procédure de l’accord préalable en matière de prix de transfert (APP)
@@ -1776,7 +1712,6 @@ Les résultats de la mise en œuvre des dispositifs anti-abus ont atteint un mon
 Ce dispositif modifié suite à une décision du Conseil constitutionnel23 rendue en 201724 permet d’imposer une personne physique domiciliée en France à raison de bénéfices réalisés par une entité établie dans une juridiction à régime fiscal privilégié dont elle détient plus de 10 % des droits et dont l’actif est principalement financier. Au sein de l’Union européenne, son application est limitée aux seules entités qui résultent de montages artificiels mis en place afin de contourner l’application de la législation française.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 La mise en œuvre des dispositions de l’article 123 bis du CGI se maintient à un niveau important en 2022, qu’il s’agisse de dossiers de régularisation d’avoirs à l’étranger faisant suite à une demande de mise en conformité déposée par les contribuables, ou de dossiers identifiés par les services de programmation sur la base de renseignements obtenus grâce à l’échange automatique d’information notamment. En 2023, 82 dossiers ont donné lieu à des rectifications à hauteur de 136 M€ en base (325 M€ en 2022 pour 75 dossiers, 109 M€ en 2021 pour 76 dossiers).
 
@@ -1803,7 +1738,6 @@ Cet article vise à lutter contre les versements à destination de pays à régi
 [^25]: 25 Cette clause de sauvegarde peut être combattue par la démonstration de la fictivité de l’activité établie à l’étranger : sociétés holding sans activité opérationnelle situées aux Îles Caïmans,
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les territoires à l’égard desquels l’article 238 A du CGI s’applique sont principalement : Andorre, la Tunisie, l’Irlande, le Luxembourg, le Maroc, Hong-Kong, Singapour, les Émirats Arabes Unis, les Îles Vierges Britanniques, les États-Unis et l’Île Maurice.
 
@@ -1843,7 +1777,6 @@ Au total, 1 889 dossiers ont fait l’objet d’une saisine de l’autorité jud
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 #### C - PLAINTES POUR ESCROQUERIE FISCALE
 
@@ -1883,7 +1816,6 @@ Le montant global des sommes recouvrées en 2023 (10,6 Md€) est stable par rap
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### B - RECOUVREMENT DES IMPOSITIONS DE CONTRÔLE FISCAL SUR PLACE 1 - Indicateur de recouvrement des créances de contrôle sur place
 
@@ -1926,7 +1858,6 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2020-2021
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 - Taux de recouvrement constatés au 31 décembre 2023 sur les années 2020 et 2021
 
@@ -1971,7 +1902,6 @@ Au 31 décembre 2023, le montant des paiements effectifs progresse de 56 M€ pa
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre, avec 53 % du montant des cotes restant à recouvrer, représentant près de 35 % du nombre des émissions. Pour l’impôt sur le revenu et les prélèvements sociaux, 53,2 % du montant des cotes restent à recouvrer, ce qui représente 34,7 % du nombre des émissions. Pour les autres impôts, 20 % du montant des cotes restent à recouvrer, ce qui représente 20 % du nombre des émissions.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2022 ET 2023
 
@@ -2005,7 +1935,6 @@ Par ailleurs, le taux net des suspensions légales de poursuite, apprécié au 3
 En écartant les suspensions légales de paiements des émissions 2022, sur lesquelles aucune action en recouvrement ne peut être engagée par l’administration, le taux de recouvrement net au 31 décembre 2023 se situe à 49,74  %.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 - Les émissions de 2023
 
@@ -2041,7 +1970,6 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 - Recouvrement selon l’année de mise en recouvrement des rappels de taxes sur le chiffre d’affaires faisant suite à des vérifications (droits et pénalités).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p086-t128 pages=86 -->
 - **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2020 à 2023.
@@ -2094,7 +2022,6 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 (*) les montants portés colonnes 4, 9 et 11 sont arrondis en millions d’euros après avoir procédé aux additions/soustractions de montants en euros. Ils peuvent donc présenter des discordances avec un calcul effectué directement avec les chiffres arrondis en millions mentionnés dans le tableau.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 #### VII - EXPLOITATION FISCALE DES ARTICLES L. 82 C ET L. 101 DU LPF
 
@@ -2125,7 +2052,6 @@ Il appartient à l’autorité judiciaire d’apprécier souverainement si les r
 Suite à la loi relative à la lutte contre la fraude de 2018, la garde des sceaux, ministre de la justice et le ministre de l’action et des comptes publics ont cosigné une circulaire relative à la réforme de la procédure de poursuite pénale de la fraude fiscale et au renforcement de la coopération entre l’administration fiscale et la Justice en matière de lutte contre la fraude fiscale. Datée du 7 mars 2019, elle précise et prévoit notamment :
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la levée du secret fiscal à l’égard du procureur de la République indépendamment de l’existence d’une plainte ou d’une dénonciation déposée en application de l’article L. 228 du LPF (nouvel article L. 142 A du LPF) ;
 
@@ -2156,7 +2082,6 @@ Par conséquent, lorsque des enjeux fiscaux sont identifiés29, les contrôles d
 [^27]: 27 Dossiers dont le montant des droits ou des pénalités rappelés est non nul 28 Pénalités exclusives de bonne foi 29 Par ailleurs, la réponse fiscale n’est pas toujours la plus adaptée au regard de l’action pénale en cours
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 <!-- tableau id=p089-t114 pages=89 -->
 |  | Droits nets | Droits nets | Pénalités | Pénalités |
@@ -2194,7 +2119,6 @@ Dans la continuité de l’année 2022, l’année 2023 confirme l’intensifica
 - la poursuite de la progression des échanges automatiques. Cette dynamique se manifeste dans les nombreux projets de registres au sein de l’Union européenne (registres CESOP, OSS/IOSS en matière de TVA) et des directives en cours de transposition, ainsi que les initiatives de l’OCDE pour renforcer la transparence fiscale.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### A – LES ÉCHANGES DE RENSEIGNEMENTS SUR DEMANDE
 
@@ -2211,7 +2135,6 @@ Depuis le 1er janvier 2023, le délai de droit commun applicable pour répondre 
 Au sein de l’UE, ces délais de réponse sont réduits respectivement à un mois (TVA) et deux mois (impôts directs) dans le cas où l’autorité requise dispose déjà des informations demandées (article 7 de la DAC et article 10 du règlement 904/2010 précités). La France demeure particulièrement active dans le domaine de l’échange de renseignements sur demande. Par rapport à l’année précédente, le nombre de demandes envoyées a sensiblement augmenté en 2023, aussi bien en matière d’impôts directs que de TVA, pour atteindre 8 217 demandes.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 Ces chiffres confirment la détermination des services fiscaux dans la lutte contre l’évasion fiscale internationale, ainsi que la vitalité de la coopération administrative internationale.
 
@@ -2248,7 +2171,6 @@ La France a transmis 730 réponses dans un délai moyen de 169 jours qui ne cess
 #### B – LES ÉCHANGES AUTOMATIQUES
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’échange automatique de renseignements consiste en la transmission périodique (généralement annuelle), sans demande préalable, d’informations relatives à des contribuables percevant des revenus ou détenant des avoirs à l’étranger. La France est engagée dans plusieurs dispositifs internationaux d’échange automatique d’informations fiscales. La directive 2011/16/UE (DAC1) prévoit que les États membres européens échangent automatiquement les informations disponibles correspondant aux cinq catégories de revenus et de capital suivantes : les revenus d’emploi, les jetons de présence, les produits d’assurance-vie, les pensions, la propriété et les revenus des biens immobiliers. La France reçoit chaque année plus de 1,5 millions informations concernant des résidents fiscaux français.
 
@@ -2285,14 +2207,12 @@ La France a adressé 30 renseignements en matière d’impôts directs en 2023, 
 #### b) L’échange spontané de l’étranger vers la France
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 La France a reçu 640 renseignements en matière d’impôts directs en 2023, soit une forte augmentation de 64,95 % par rapport à 2022 (388 renseignements). Cette forte croissance s’explique notamment par une information entrante groupée en provenance d’un État partenaire européen et concernant plus de 250 contribuables français.
 
 Nos 3 principaux partenaires sont l’Estonie, le Portugal et le Danemark.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Lutte contre la fraude douanière
 
@@ -2309,7 +2229,6 @@ La DGDDI a ainsi fixé comme objectif à l’ensemble de ses services, la sécur
 En France, il relève de la responsabilité de la douane, seule administration compétente dans la perception de ces ressources à la frontière, de tout mettre en œuvre pour protéger les intérêts financiers de l’Union européenne, étant tenue, à cet égard, à une obligation de résultat. Ainsi, afin d’assurer la correcte perception des droits et taxes et l’effectivité des contrôles, la Commission européenne, par l’intermédiaire de la Direction Générale du budget (DG BUDG), mène régulièrement des audits pouvant amener à évaluer des pertes de ressources propres pour le budget de l’UE, qui seront à la charge des États membres concernés. Au-delà de l’obligation de résultat des États membres, l’engagement de la douane dans la lutte contre les fraudes à l’espèce, l’origine et la valeur, présente un enjeu d’équité commerciale et protège les entreprises européennes des phénomènes de concurrence déloyale. En 2023, un plan d’action a été élaboré par la douane, pour identifier et structurer les rôles et les actions des différents acteurs, nationaux et locaux, qu’il s’agisse du domaine réglementaire, de l’analyse de risque, du ciblage, des contrôles et des enquêtes. Dans ce cadre, et plus particulièrement en lien avec la mesure n° 19 visant à mieux contrôler les flux à risque par le renforcement du travail en réseau, la DNRED a la charge d’animer un réseau d’enquêteurs PIF (protection des intérêts financiers nationaux et de l’UE), à but opérationnel, qui vise notamment à partager les bonnes pratiques, articuler les procédures d’enquêtes concernant les mêmes opérateurs et susciter de nouveaux champs d’investigations. Un premier atelier de travail a ainsi été consacré à un retex sur l’enquête douanière menée sous l’égide du parquet européen (PE). Ce plan d’action d’ambitieux constitue une étape importante de valorisation et d’amélioration d’une mission historique et essentielle de la douane. La construction du plan d’action, dédié à la protection des intérêts financiers de la France et de l’Union européenne est la résultante de travaux collectifs entre la direction générale et des directions régionales au sein d’une task force interservices, dédiée à la PIF.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 Il s’articule autour de trois axes étroitement liés : la prévention et la détection des risques de fraude et le contrôle des flux à risques, qui illustrent l’implication de tous les services dans une chaîne intégrée de contrôle. L’interconnexion, la coopération et la communication entre les services douaniers, constituent des piliers importants de la mise en œuvre d’une politique des contrôles cohérente et efficace.
 
@@ -2332,7 +2251,6 @@ Ainsi, en 2023 la DGDDI a pris l’initiative de la création et l’animation d
 Le e-commerce s’appuie sur des schémas logistiques variés dont l’objectif est de livrer le produit le plus rapidement possible au consommateur. Soit les plate-formes mettent sur le marché via leur chaîne logistique souvent complexe, des produits directement importés, soit elles stockent les produits importés dans des entrepôts pour satisfaire des achats en ligne. Outre les contrôles au moment du dédouanement, les produits vendus en ligne ne sont contrôlables par la douane que dans les entrepôts de stockage avant leur livraison au consommateur final. Le développement de contrôles dans les entrepôts, en complément des contrôles des prestataires de service d’exécution de commande (PSEC) effectués par la DGCCRF, nécessite de disposer d’une cartographie de ces entrepôts, et d’une connaissance des lieux de stockage quelle que soit l’origine des flux (extra-communautaires, communautaires, nationaux). Cela implique aussi de connaître les opérateurs concernés et les types de marchandises susceptibles d’y être stockées, pour pouvoir orienter l’action des services. La douane poursuivra ainsi, en 2025, le travail de cartographie des entrepôts.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le schéma e-commerce, ont également émergé des marketplaces, interfaces électroniques servant d’intermédiation commerciale entre vendeur et acheteur. Le dropshipping, où le vendeur ne se charge que de la commercialisation et de la vente d’un produit, et où son fournisseur se charge de la livraison et de la logistique, s’est aussi développé, ouvrant la voie à de nouveaux schémas de fraude. La douane s’adapte à ces nouveaux schémas logistiques. Les contrôles liés à la protection des intérêts financiers européens et nationaux (PIF) constituent une priorité en matière de commerce électronique pour la DGDDI. Cette priorité de contrôle vise à détecter les fausses déclarations de valeur en douane, le cas échéant combinées avec de fausses déclarations d’espèce pour sécuriser les ressources propres traditionnelles (RPT) (droits de douane, droits antidumping, droits compensateurs) et la TVA.
 
@@ -2353,7 +2271,6 @@ B - LE RENFORCEMENT DE LA COOPÉRATION AVEC LA DIRECTION GÉNÉRALE DES FINANCES
 La DGFiP et la DGDDI travaillent ensemble de manière active depuis de très nombreuses années dans le cadre d’un protocole de coopération. Il s’agit de favoriser les échanges d’informations entre les deux directions (bulletins de transmission d’informations, et consultation croisée d’applications informatiques), de conduire des contrôles conjoints ou coordonnés au niveau national, mais également européen, ou de mener des actions de sensibilisation et de formation communes. Depuis 2022, la mise en œuvre de récentes réformes législatives nationales et européennes (auto-liquidation de la TVA à l’importation, échanges en masse de données déclaratives) impose aux deux directions de repenser les partenariats existants pour tirer toutes les conséquences de l’unification du recouvrement, organiser la coopération autour de chantiers structurants dans les domaines d’intervention partagés et porter la collaboration dans des domaines de pointe de la lutte contre la fraude, notamment la valorisation des données collectées.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 L’approfondissement de la coopération institutionnelle en matière de lutte contre la fraude correspond également à une priorité du gouvernement. Celle-ci se traduit par deux mesures figurant dans la feuille de route « Lutte contre toutes les fraudes aux finances publiques » 2023 du Ministère de l’économie, des finances et de la souveraineté industrielle et numérique :
 
@@ -2378,7 +2295,6 @@ La réalisation des missions de la DGFiP et de la DGDDI rend incontournable l’
 La DGFiP en lien avec la DGDDI est chargée de centraliser et de moderniser les travaux d’analyse de données, par le décloisonnement des données, le recensement et la généralisation des requêtes en matière d’analyse risque les plus pertinentes, et le recours à des techniques innovantes reposant sur l’utilisation de la science des données afin d’améliorer le ciblage des opérations de contrôle fiscal. a) La mise à disposition des données de dédouanement par à la DGDDI à la DGFiP.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour permettre une prise en charge plus complète des données des opérations de dédouanement dans les travaux de ciblage de la fraude et de sécurisation des recettes de TVA à l’importation, un nouveau dispositif de coopération a été mis en place.
 
@@ -2401,7 +2317,6 @@ d) Les échanges de données aux fins d’amélioration des capacités d’analy
 - l’orientation des contrôles et des enquêtes et procède à leur transmission aux services douaniers les plus appropriés en fonction des risques identifiés ;
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 - sur son initiative ou à la demande d’un autre service douanier, la réalisation de toute étude ou analyse relative à la fraude.
 
@@ -2420,7 +2335,6 @@ La DGDDI maintient son implication dans le réseau de coopération administrativ
 En matière de lutte contre la fraude aux accises, la DGDDI doit prendre en compte dans son programme de contrôle, les risques posés par l’augmentation du commerce intracommunautaire et de schémas de fraude impliquant des sociétés opérant dans plusieurs États membres par le biais de branches et de filiales ou de partenaires commerciaux diversifiés et parfois opaques. Ces pratiques renforcent la difficulté pour une seule administration de disposer d’une appréhension globale des activités d’une société. Le contrôle multilatéral poursuit des objectifs particuliers.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Il s’agit d’un contrôle coordonné de l’assujettissement à l’impôt d’un ou de plusieurs opérateurs imposables, organisé par deux ou plusieurs États membres ayant des intérêts communs ou complémentaires (des pays tiers peuvent également être invités à participer à un contrôle multilatéral).
 
@@ -2449,7 +2363,6 @@ En 2024, plusieurs chantiers ont été conduits (recrutement, organisation, juri
 La décision du Conseil Constitutionnel du 22 septembre 2022 déclarant contraire à la Constitution le droit de visite des marchandises, des moyens de transport et celui des personnes attribué aux agents des douanes par l’article 60 du Code des douanes, traduit plus généralement un besoin de modernisation du cadre juridique d’intervention de la douane. La loi du 18 juillet 2023 amorce la modernisation du Code des douanes pour adapter certaines dispositions aux normes juridiques européennes et nationales actuelles et aux évolutions des fraudes que la douane est chargée de rechercher, de constater et de sanctionner.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 Cette modernisation se poursuit par une recodification du Code des douanes dont les travaux ont été engagés dès le mois de septembre 2023. La loi réaffirme la spécificité de la mission de l’administration des douanes de surveillance du territoire douanier de l’Union européenne et de ses frontières extérieures, conduisant à la recherche et à la constatation des infractions douanières, dont l’article 60 du Code des douanes constitue la pierre angulaire.
 
@@ -2462,7 +2375,6 @@ Les agents de la DNRED pourront recourir à des dispositifs de captation d’ima
 La loi dote les agents des douanes d’un pouvoir d’injonction aux opérateurs de plateformes en ligne, selon une procédure graduée, de faire cesser le référencement sur leurs sites de produits manifestement illicites. La procédure pourra être enclenchée en cas de constatation d’un délit douanier ou d’une infraction, prévue par le code général des impôts, sur l’interdiction de vente ou acquisition à distance de tabac. Dans le cadre de la transformation du SEJF en « Office national anti-fraudes aux finances publiques » (ONAF), la loi donne compétence aux officiers de douane judiciaire (ODJ) et aux officiers fiscaux judiciaires (OFJ) pour rechercher et constater toutes les infractions d’escroqueries commises au préjudice d’une personne publique, d’un organisme de protection sociale ou d’un organisme chargé d’une mission de service public pour l’obtention d’une allocation, d’une prestation ou d’un avantage indu.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, la loi autorise la création aux côtés des ODJ et des OFJ des agents de police judiciaire des finances (APJF issus de la douane et de la DGFIP), chargés de seconder les ODJ et les OFJ, dans les matières relevant de leur compétence. Le cadre normatif est désormais complet avec la publication en 2024 des décrets d’application.
 
@@ -2479,7 +2391,6 @@ Par ailleurs, la loi n° 2023-610 du 18 juillet 2023 visant à donner à la doua
 La création du Parquet européen a conduit la Douane à développer de nouvelles méthodes de travail. Un guide de l’enquête douanière conduite sous la direction du Parquet européen a été élaboré par les procureurs européens délégués et l’administration des douanes. Il a fait l’objet d’une diffusion à l’ensemble des services douaniers le 18 mars 2024. Ce guide compile sous forme de fiches thématiques une documentation utilement exploitable afin d’accompagner les services d’enquête susceptibles d’effectuer des investigations dans ce cadre.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 Au 24 juin 2024, 75 dossiers ont été signalés au Parquet européen. Sur ces 75 dossiers :
 
@@ -2510,7 +2421,6 @@ Les services de la DGDDI, à l’instar des autres douanes européennes, sont mo
 - d’interdire les transactions financières au bénéfice de personnes physiques, morales, entités ou organismes repris sur des listes de sanctions et les empêcher de disposer de leurs avoirs dans l’UE afin d’exercer des pressions sur différents acteurs politiques, économiques ou militaires influents qui permettraient de faire évoluer le comportement de la Russie, ou visant la SMP Wagner et ses dirigeants, pour essayer de limiter les fonds tirés de la prédation de ressources naturelles dans d’autres pays que la Russie et qui pourraient in fine, permettre d’alléger les contraintes financières pesant sur ce pays. Dans ce cadre, des actions visant à identifier et immobiliser (geler) les biens et ressources économiques, appartenant à des personnes privées, personnes morales, entités ou organismes listés et dont la propriété est souvent dissimulée derrière un enchevêtrement de sociétés écrans, sont engagées dans le cadre d’une task force constituée au sein du
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 MEFSIN, au sein de laquelle la DNRED représente la DGDDI, et a également pour mission de sanctionner toutes les manœuvres des personnes visées pour essayer de se soustraire à ces mesures de gel.
 
@@ -2545,7 +2455,6 @@ Le non-respect de ces dispositions est considéré comme une participation à de
 - Directive (UE) 2024/1226 du Parlement européen et du Conseil du 24 avril 2024 relative à la définition des infractions pénales et des sanctions en cas de violation des mesures restrictives de l’Union et modifiant la directive (UE) 2018/1673 Le 2 décembre 2022, la Commission a adopté une proposition de directive du Parlement européen et du Conseil relative à la définition des infractions pénales et des sanctions applicables en cas de violation des mesures restrictives de l’Union.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 Adoptée, à la fois, par le Conseil et le Parlement européen, cette directive établit des règles minimales relatives à la définition des infractions pénales et des sanctions en cas de violation des mesures restrictives de l’Union. Le projet de directive définit notamment les actes que les États membres devront ériger en infraction pénale (par ex. le fait de ne pas geler sans retard indu des fonds ou des ressources économiques appartenant à une personne, à une entité ou à un organisme désignés). En France, le Code des douanes érige déjà en infraction pénale les violations aux mesures restrictives de l’Union européenne (articles 451 et suivants du code des douanes) qu’il conviendra de compléter. Afin de garantir l’application effective des mesures restrictives de l’Union, les États membres doivent disposer de sanctions, pénales et non pénales, effectives, proportionnées et dissuasives applicables en cas de violation de ces mesures restrictives de l’Union. Il est aussi nécessaire que ces sanctions visent le contournement des mesures restrictives de l’Union. Les États membres mettent en vigueur les dispositions législatives, réglementaires et administratives nécessaires pour se conformer à cette directive au plus tard le 20 mai 2025.
 
@@ -2564,7 +2473,6 @@ Les organisations criminelles qui opèrent par-delà les frontières, y compris 
 Concernant le contrôle des mouvements physiques transfrontaliers d’argent liquide, d’instruments négociables au porteur et de valeurs très liquides (comme l’or par exemple), la DGDDI a largement modifié ses méthodes de travail au cours des deux dernières années. Tout d’abord, la DGDDI a développé depuis 2019 et déployé début 2020, une nouvelle plateforme pour l’enregistrement des déclarations de transports de ce type de fonds, dénommée DALIA 2. Il s’agit d’un outil moderne, permettant à toute personne de déclarer facilement, préalablement, en toute sécurité et partout dans le monde, les transports de fonds à destination ou à la sortie de France. Ensuite, sur le plan législatif et réglementaire, le règlement (UE) n° 2018/1672 du 23 octobre 2018 relatif aux contrôles de l’argent liquide entrant dans l’Union ou sortant de l’Union, le règlement d’exécution (UE) n° 2021/776 de la Commission du 11 mai 2021 établissant des modèles pour certains formulaires ainsi que des règles techniques pour l’échange effectif d’informations au titre du règlement (UE) 2018/1672 et la loi n° 2020-1508 du 3 décembre 2020 sont entrés en vigueur et applicables à compter du 3 juin 2021.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces textes prévoient :
 
@@ -2587,7 +2495,6 @@ L’analyse nationale des risques LCB-FT publiée, en 2019, par le Conseil d’o
 L’ONAF est ainsi un acteur de première importance de la stratégie financière de la douane laquelle inscrit pleinement l’enquête judiciaire, en suite de contrôles douaniers, comme un moyen de lutte contre le blanchiment de capitaux, le financement de la criminalité organisée et du terrorisme. Si l’objectif des enquêtes est de parvenir à démontrer l’existence d’un blanchiment douanier ou de droit commun, le recours à la présomption prévue aux articles 415-1 du Code des douanes ou 324-1-1 du Code pénal) permet, sous certaines conditions et en l’absence de justifications présentées, de présumer l’illicéité des fonds détenus. La douane dispose ainsi, aux fins de répondre au mieux à l’objectif poursuivi et au travers de ses différents services, des moyens lui permettant de définir une stratégie globale efficace en matière de lutte contre le blanchiment de capitaux.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 Outre le traitement en flagrant délit, les services d’enquête de la DGDDI, dont en premier lieu la Direction nationale du renseignement et des enquêtes douanières (DNRED), ont développé une compétence pour enquêter d’initiative sur des infractions financières. C’est le cas à la suite d’analyses et de recoupement d’informations (exploitation des déclarations de mouvements internationaux de capitaux, par exemple), ou de recueil d’informations.
 
@@ -2608,7 +2515,6 @@ L’objectif de cette stratégie renouvelée est de consolider, au niveau minist
 En second lieu, la loi du 18 juillet 2023 introduit un nouveau pouvoir à la disposition des agents des douanes : la décision de retenue temporaire d’argent liquide intérieure (« RTAL intérieure »), prévue à l’article 67 ter B du Code des douanes. Ce dispositif permet aux agents des douanes de retenir temporairement de l’argent liquide lorsqu’ils relèvent des indices de lien de cet argent liquide avec des activités criminelles (« ILAC ») et lorsque celui-ci circule sur le territoire national. Les ILAC couvrent un champ infractionnel particulièrement large, à la fois douanier et de droit commun (exemples : infractions terroristes, corruption, fraude fiscale avérée, etc.). Ainsi, ce nouveau pouvoir complète, de manière opportune, les capacités de retenue temporaire prévues par le règlement (UE) 2018/1672 et le Code monétaire et financier, dont la mise en œuvre est conditionnée par le franchissement physique d’une frontière. Enfin, la notion d’intérêt à la fraude, spécifique au droit douanier et prévue à l’article 399 du Code des douanes, est explicitement étendue au délit de blanchiment douanier. L’objectif est de mieux appréhender, sur le plan des poursuites relevant du Code des douanes, l’ensemble des protagonistes de l’infraction et non les seuls auteurs des flux financiers illicites et leurs complices.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 8 – la poursuite des objectifs fixés dans le plan national de lutte contre les trafics illicites de tabacs 2023-2025
 
@@ -2617,7 +2523,6 @@ La lutte contre toutes les formes de trafic de produits du tabac demeure une des
 La douane reste pleinement mobilisée dans le déploiement de mesures innovantes comme les nouveaux moyens de détection et de dispositifs de détection et d’analyse d’images, le réseau « Cybertabac » contre la fraude sur internet, ou encore l’adaptation des missions de lutte contre la fraude à la composante aéromaritime par le biais de la surveillance côtière. Enfin, la transformation du SEJF en Office national anti-fraude (ONAF), lui confère les attributs attachés à un office de police judiciaire, en particulier la reconnaissance d’un chef de file qui inclut les trafics de tabacs. À cet égard, l’ONAF est identifié par les magistrats et les autorités judiciaires étrangères comme le service devant être prioritairement saisi sur cette thématique des enquêtes judiciaires à forts enjeux, complexes ou impliquant des structures organisées. À l’international, l’ONAF constitue, pour la France, le point de contact central dans les échanges internationaux et présenté en tant que tel pour les services partenaires et les institutions, tels EUROPOL ou Interpol.
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 #### 9 – L’activité, l’évolution du le service national de douane judiciaire (SEJF) et sa mutation vers un Office national anti-fraudes aux finances publiques » (ONAF)
 
@@ -2659,12 +2564,10 @@ En 2023, les services douaniers ont réalisé 14 671 constatations, contre 13 95
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : données SEJF/ONAF issues des procédures judiciaires clôturées au titre de l’année considérée.
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 ## Lutte contre la fraude aux cotisations sociales
 
@@ -2693,7 +2596,6 @@ Ainsi, lorsqu’une infraction de travail dissimulé est constatée par procès-
 - un redressement de l’assiette des cotisations et contributions sociales à partir des constatations figurant dans les procès-verbaux établis par les partenaires (art. L. 8271-8-1 du Code du travail)
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - une annulation du bénéfice des exonérations et réductions de cotisations sociales dont a pu bénéficier l’auteur du travail dissimulé sur la période durant laquelle il était en infraction, dans la limite de la prescription applicable (art. L.133-4-2 du Code de la sécurité sociale);
 
@@ -2740,7 +2642,6 @@ La stratégie du réseau des URSSAF est donc organisée autour de quatre axes ma
 - L’optimisation du ciblage des contrôles de la mobilité internationale (travaux d’analyse de la fraude, constitution du lac de données Class/Sipsi, diffusion de plans de datamining) ;
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 - La définition et le déploiement d’un pilotage rénové des dossiers LCTI à forts enjeux.
 
@@ -2771,7 +2672,6 @@ Dans la continuité de la COG pour la période 2016-2020, il a été demandé à
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La stratégie du réseau de la MSA est organisée autour de deux axes majeurs :
 
@@ -2796,7 +2696,6 @@ Apparu pour la première fois en 2012, l’outil HALF (Halte à la Fraude) a fai
 Dans un contexte d’intensification des contrôles ciblés (+8,5 %), 36 037 actions de lutte contre le travail dissimulé ont été conduites par le réseau des URSSAF en 2023 (-6,4 %).
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 <!-- tableau id=p115-t114 pages=115 -->
 | Type d’actions de contrôle | Nombre d’actions de contrôle |
@@ -2831,7 +2730,6 @@ En 2023, ce sont 7 974 actions conjointes (actions de prévention et actions cib
 En 2023, les organismes du recouvrement affichent à nouveau des résultats exceptionnels en matière de lutte contre le travail dissimulé. Le réseau a procédé au redressement de 1,17 milliard d’euros, un résultat en progression très significative (+49,4 %) au regard des 788 millions comptabilisés en 2022. Le montant des redressements et l’application des sanctions financières associées s’établit comme suit :
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p116-t115 pages=116 -->
 |  | Montants globaux de redressements (en euros) | dont redressements forfaitaires (en euros) | dont annulations d’exonération (en euros) | dont majorations de redressements complémentaires 25 % ou 40 % (en euros) |
@@ -2863,7 +2761,6 @@ En 2023, les inspecteurs du recouvrement des URSSAF et CGSS ont procédé, dans 
 Les montants moyens de redressements sont globalement à la hausse au cours des 4 dernières années :
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 <!-- tableau id=p117-t113 pages=117 -->
 |  | Actions ciblées régime général | Actions ciblées travailleur indépendant | Actions exploitation PV partenaires |
@@ -2902,7 +2799,6 @@ L’enjeu financier de la dissimulation et de la minoration de l’emploi salari
 Les redressements sont principalement opérés au motif de dissimulation/minoration d’emploi salarié (89 %), de fraude aux mesures dérogatoires en faveur de l’emploi comme la réduction Fillon (3 %) et de manière plus résiduelle pour dissimulation d’activité notamment par les travailleurs indépendants (8 %). Les redressements forfaitaires mis en œuvre lorsque les rémunérations dissimulées et la durée de l’infraction ne sont pas connues - en particulier lors de l’exploitation directe des PV partenaires, représentent une part importante en nombre des redressements (2 176 situations) mais une part limitée en montant : 40,2 millions euros (3,4 % de la somme globale redressée).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### f) Les sanctions et la solidarité financières
 
@@ -2921,7 +2817,6 @@ La prévention de la fraude passe nécessairement par une bonne information des 
 L’action des MSA s’organise autour de trois grandes catégories de risques. Le détachement et les fraudes complexes : cette priorité a été réaffirmée par instruction du 27 octobre 2022. L’ouverture de la consultation de la base de données SIPSI (déclaration de détachement) au profit des agents de MSA a été rendue opérationnelle à l’automne 2023. Ce nouvel accès direct à la base de données SIPSI a permis à la MSA de poursuivre, dans une logique d’action partenariale, le ciblage des contrôles sur ces dossiers, dans le cadre d’échanges d’informations préalables ou l’organisation de contrôles conjoints avec les DEETS. Une démarche de conventionnement entre la CCMSA et l’ACOSS a été engagée en 2023 en vue d’assurer l’accès des corps de contrôle MSA à la base SIRDAR permettant de consulter en ligne les formulaires E101 ou A1 émis par les autorités de SS de l’Espace européen. 13 contrôles effectués par 7 caisses de MSA donnant lieu au contrôle de 73 salariés intérimaires. La dissimulation d’activité ou d’emploi salarié par défaut de déclaration : ces contrôles ont été prioritairement déployés auprès des entreprises du secteur forestier. 30 caisses ont exploité la requête « Recours massif au temps partiel » portant sur le risque de sous-déclaration et de dissimulation d’activité, en ciblant prioritairement les secteurs à risque (ex : bucheronnage). La fraude aux cotisations par détournement d’un dispositif légal ou réglementaire : ce type de détournement peut résulter de la production intentionnelle de fausses déclarations par le cotisant en vue de s’assurer l’ouverture / le maintien d’un dispositif d’exonération ou de l’abus volontaire d’une qualité erronée (cotisant de solidarité, cotisant résidant à l’étranger) afin de minorer indument le montant des cotisations et contributions exigibles. Les priorités de contrôle ont porté sur la vérification des situations d’emploi salarié des cotisants solidaires (en dépassement manifeste des 1200 heures) et des pratiques déclaratives des exploitants sous le régime du micro-BA (afin de ne pas sortir du seuil du micro-BA). 2-Les résultats du plan de contrôle de l’année 2023
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 En 2023, la MSA a réalisé 6 347 contrôles de lutte contre la fraude  : 3 040 contrôles de travail illégal et 3 307 contrôles de fraudes aux cotisations. Les contrôles de travail dissimulé ont été prioritairement déployés auprès des entreprises relevant des secteurs cheval, paysage et forestier.
 
@@ -2964,7 +2859,6 @@ La répartition des actions de contrôle : En 2023, les 3 040 actions de contrô
 - 36,8 % d’actions concertées entre la MSA et d’autres corps de contrôle : le montant des redressements s’élève à 5,38 millions d’euros, soit 21,3 % du total des redressements (18 % en 2022). Sur les 1 120 contrôles, 36 redressements ont été réalisé et 713 salariés sont concernés.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - 1,6 % après réception de procès-verbaux (PV) d’autres organismes : 50 PV de travail dissimulé établis par d’autres corps de contrôle ont été transmis à la MSA (37 en 2022). Le montant des redressements de cotisations s’élève à 2,72 millions d’euros, soit 10,7 % du total des redressements (10,4 % l’année précédente).
 
@@ -2973,7 +2867,6 @@ Le montant total des redressements est de 25,2 millions d’euros en 2023  : 37 
 L’action pénale des caisses de la MSA sur le champ du travail dissimulé  : 186 procès-verbaux de travail dissimulé ont été dressés en 2023. La constatation de situations de travail dissimulé par dissimulation totale ou partielle d’activité et/ou de salariés donne lieu à l’établissement d’un procès-verbal directement transmis au Procureur de la République afin que l’auteur de l’infraction soit poursuivi. Lors de contrôles réalisés en collaboration avec d’autres corps de contrôle, les contrôleurs MSA n’établissent pas systématiquement le procès-verbal. Ainsi, 135 PV sont signés par les seuls agents MSA, 33 PV sont co-signés entre la MSA et un autre corps de contrôle, 18 PV sont exclusivement établis par le ou les corps de contrôle habilités avec participation des agents MSA à l’opération. Enfin, 235 plaintes ont été déposées (186 pour des salariés, 49 pour des non-salariés).
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 ## L'action des ministères de l'intérieur et de la justice dans ces trois champs de fraude
 
@@ -3002,7 +2895,6 @@ La BNRDF a pour mission de rechercher et constater, sur l’ensemble du territoi
 Cette typologie de fraudes, qui peuvent également être aggravées par la circonstance de la bande organisée définie à l’article 132-71 du code pénal, est passible d’une amende de 3 millions d’euros (qui peut être portée au double du produit tiré de l’infraction) et d’une peine d’emprisonnement de 7 ans. Cette brigade travaille principalement à partir des plaintes déposées par la DGFIP, en suspicion de fraude fiscale, qui ne nécessitent pas l’avis de la commission des infractions fiscales (CIF). Elle peut également se saisir d’initiative ou être saisie par l’autorité judiciaire d’enquêtes en blanchiment de fraude fiscale complexe ou portant sur les délits autonomes d’escroquerie portant sur la TVA ou les fraudes sociales, ou le nouveau délit de mise à disposition d’instrument de facilitation de la fraude fiscale. Outre une activité soutenue à l’occasion du traitement des enquêtes judiciaires qui lui sont confiées, la BNRDF dispense de nombreuses formations aussi bien pour la filière de la police judiciaire à l’adresse des enquêteurs spécialisés qu’en collaboration avec l’École nationale de la magistrature (ENM) et la Mission interministérielle de coordination anti-fraude (MICAF). Enfin, la BNRDF est membre permanent du groupe opérationnel national anti-fraude dédié à la lutte contre la fraude à la TVA. Les effectifs
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La BNRDF est un service interministériel, composé à la fois de fonctionnaires des corps actifs de la police nationale, officiers de police judiciaire, et de fonctionnaires de l’administration fiscale, cadres de catégorie A ou B (administrateurs des finances publiques adjoints, inspecteurs divisionnaires, inspecteurs ou contrôleurs des finances publiques). Ces agents de l’administration fiscale obtiennent la qualité d’officier fiscal judiciaire (OFJ) à l’issue d’une formation de 6 mois, de la réussite d’un examen technique et de l’avis conforme de la commission OFJ. Cette qualité est obligatoire pour pouvoir exercer les missions définies à l’article 28-2 du CPP. Les policiers ont une compétence générale sur l’ensemble du champ infractionnel tandis que les OFJ ont une compétence strictement délimitée à l’article 28-2 du CPP. Afin de conserver une étanchéité totale entre l’enquête judiciaire et la procédure fiscale, les OFJ ne peuvent pas participer à une procédure de contrôle de l’impôt. La BNRDF a permis de s’attaquer à une délinquance fiscale qui jusqu’alors ne pouvait pas être appréhendée, faute d’un cadre juridique et institutionnel adapté. La plus-value de la brigade provient de son interministérialité ; la présence d’OFJ en son sein constitue toute sa force et son originalité. Sa double compétence OPJ/OFJ lui apporte une importante capacité opérationnelle, notamment en ayant à sa disposition toutes les forces d’appui de la police judiciaire (police technique et scientifique, service de la preuve numérique, BRI, etc.) et son réseau de coopération policière internationale. Cette approche duale des enquêtes (fiscale et pénale) permet d’appréhender au mieux les enjeux et d’établir des stratégies extrêmement efficaces. Le niveau des emplois affectés à la brigade s’établit pour 2023 à 42 effectifs, 21 policiers et 21 agents des impôts, dirigés par un commissaire de police assisté d’un administrateur des finances publiques.
 
@@ -3035,7 +2927,6 @@ Par ailleurs, la BNRDF, en accédant par ses enquêtes aux montages juridiques e
 En 2023, la BNRDF a été saisie de 24 nouvelles enquêtes (17 provenant de plaintes DGFiP, 5 affaires en blanchiment sur saisine de l’autorité judiciaire et 2 affaires en initiative). Elle a auditionné 96 mis en cause et placé en garde à vue
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 33 personnes. Cette année a été doublement exceptionnelle : outre une saisie record de 461 millions d’euros effectuée à l’occasion d’une enquête de fraude fiscale et blanchiment de fraude fiscale, les autres saisies ont représenté un total de 77 035 900 €, cette seule somme constituant le troisième meilleur résultat sur 14 ans de l’OCLCIFF.
 
@@ -3052,7 +2943,6 @@ Elle comporte notamment deux offices centraux ainsi que la coordination national
 Dans le cadre des priorités d’action publique qui lui sont fixées, la BNEE apporte son concours aux services de police judiciaire en matière fiscale et financière sur l’ensemble de la thématique criminelle : criminalité financière et organisée, lutte contre le trafic de stupéfiants, anti-terrorisme. Son action vise à aider à l’identification des mis en cause et à favoriser la sanction financière de faits criminels dans le cadre, soit de la procédure judiciaire, soit de la procédure fiscale. La BNEE a répondu à 326 réquisitions à personne en 2023 dont 232 en matière de criminalité financière et a participé à plus 900 auditions et perquisitions (659 auditions et 300 perquisitions).La BNEE est à l’origine de 404 propositions de contrôle fiscal en 2023. Les résultats financiers 2023 s’élèvent à 131 055 757 € (74 610 139 € en droits et 56 445 618 € de pénalités).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### B - L’ACTION DES SERVICES TERRITORIAUX DE POLICE JUDICIAIRE
 
@@ -3087,7 +2977,6 @@ Au niveau départemental, 34 brigades financières départementales sont dédié
 - Le groupe financier traite de la délinquance astucieuse, tels que les abus de confiance, les escroqueries et les infractions économiques et financières du quotidien.
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 -7 services territoriaux de police judiciaire de l’Outre-mer doivent reprendre la structuration d’un SIPJ ou SDPJ ;
 
@@ -3124,7 +3013,6 @@ Les fraudes fiscales et sociales sont constitutives de différents délits visé
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p126-t189 pages=126 -->
 | DZPN | NOMBRE D’ENQUÊTEURS traitant de la fraude fiscale et sociale | AVOIRS CRIMINELS SAISIS EN RAPPORT AVEC LES FRAUDES FISCALES ET SOCIALES TRAITÉES |
@@ -3157,7 +3045,6 @@ En 2023, 226 opérations concernaient du travail dissimulé (15,29 %) contre 210
 En 2023, 65 opérations étaient en lien avec des fraudes aux prestations sociales (4,40 %) contre 64 en 2022. Sur les 144 mis en cause, 114 ont été placés en garde à vue et 1 a été écroué. Le montant des saisies patrimoniales en lien avec les fraudes sociales s’élève à 13 963 110 €.
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 L’année 2023 a été marquée par la finalisation du projet de réécriture de la doctrine d’emploi des GIR en concertation avec l’ensemble des administrations partenaires et l’autorité judiciaire.
 
@@ -3188,7 +3075,6 @@ Les deux leviers d’action de la DNPAF sont la lutte contre les filières d’i
 La lutte contre la fraude documentaire  : la Division Nationale de lutte contre la Fraude Documentaire et à l’Identité (DNLFDI) et les analystes en fraude documentaire répartis sur l’ensemble du territoire sont chargés de l’analyse des documents pour l’ensemble des administrations partenaires. Leurs analyses donnent régulièrement lieu à des rapports attestant de la présence de faux documents dont les services d’investigations s’emparent pour diligenter des procédures judiciaires pouvant déboucher sur l’identification de moyen d’évasion fiscale ou sociale. Par ailleurs, dans le cadre de divers protocoles et conventions, les analystes en fraude documentaire de la DNPAF dispensent des formations dans leur domaine de compétence auprès des administrations partenaires, notamment sous l’égide de a MICAF.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p128-t177 pages=128 -->
 - **Titre** : Évolution des effectifs des BMR et des cellules de fraude documentaire :
@@ -3221,7 +3107,6 @@ L’année 2023, connaît une baisse de tous les indicateurs, cependant :
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 <!-- tableau id=p129-t122 pages=129 -->
 | Filières Fraude |  |  |  |  |  |  |
@@ -3244,7 +3129,6 @@ La majorité des dossiers traités par le BRDE concernent les fraudes à la TVA 
 L’abandon de la stratégie de simplification mise en place entre le Parquet de Paris et la BRDE, la saisine de dossiers plus complexes et donc plus chronophages contribuent cependant à maintenir une charge de travail conséquente. La Brigade de Répression de la Délinquance Astucieuse (BRDA) compte un groupe spécialisé dans la répression des fraudes aux prestations sociales. Ce groupe dont l’activité quotidienne consiste à démontrer les infractions commises par les fraudeurs et à chiffrer les prestations obtenues indûment, est essentiellementsaisi par les parquets de Paris et de petite couronne à la suite de signalements ou de plaintes effectués par les organismes sociaux CAF, CPAM, CNAV, Mutuelles mais aussi Pôle Emploi et TRACFIN.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les organismes sociaux cités supra participent avec le Parquet et la BRDA aux réunions CODAF qui ont notamment pour but de dégager les tendances, d’alerter sur de nouvelles fraudes ou modes opératoires permettant ainsi aux organismes sociaux d’être proactifs par la mise en place de contrôles internes, et ainsi multiplier les faits portés à la connaissance des autorités judiciaires. D’un effectif théorique de 10 enquêteurs, la cellule compte 9 agents.
 
@@ -3270,7 +3154,6 @@ Ce contentieux représente entre 80 et 100 saisines annuelles, dont plus des tro
 En 2019, afin de répondre plus rapidement et efficacement à l’inflation du nombre de dossiers de travail dissimulé, le Parquet de Paris a institué une stratégie de traitement simplifié des dossiers. Cette stratégie consiste à ne diligenter des investigations approfondies, à la suite de celles déjà réalisées par l’URSSAF, TRACFIN ou la DDETSPP, que si les sociétés impliquées sont toujours actives. Le Parquet de Bobigny devrait à son tour prochainement adopter une stratégie similaire. Cette démarche, qui démontre la pertinence des choix effectués en amont des enquêtes, n’est cependant pas entièrement ancrée, et nécessite pour s’inscrire dans la continuité une concertation régulière avec l’autorité judiciaire, notamment en raison des changements d’affectation des magistrats du Parquet.
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 Les services fiscaux sont toujours étroitement associés aux enquêtes diligentées via la BNEE et son GREE parisien. Ce partenariat permet à la BRDP de cibler prioritairement les sociétés encore actives, afin de réaliser des saisies d’avoirs criminels. Le GREE peut quant à lui initier des procédures de vérification de ces entités.
 
@@ -3299,7 +3182,6 @@ Dans le cadre de la stratégie GEND 20.24, la gendarmerie met en œuvre une acti
 Outre, son implication dans la recherche et l’analyse du renseignement financier, il participe en appui à des opérations nationales d’envergure pour la centralisation des résultats, pour des criblages de cibles, etc. L’action de la gendarmerie nationale en matière de lutte contre la fraude sociale et fiscale est organisée à différents échelons dans un principe de complémentarité ou de subsidiarité des unités. Concrètement, en fonction du degré de gravité, de complexité, de sensibilité, ou de sérialité d’une affaire ou d’un phénomène, les investigations seront prises en compte par le niveau local (unité territoriale généraliste) ou aux niveaux départemental, régional voire national avec des unités d’enquête spécialisées ; ces moyens pouvant se combiner pour une meilleure efficience.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Outre le travail illégal et la fraude sociale, la gendarmerie est pleinement engagée dans la lutte contre l’ensemble des fraudes entrant dans le champ missionnel de la Mission Interministérielle de Coordination Anti-Fraude (MICAF) et ayant des conséquences sur les finances publiques, l’environnement ou encore la santé publique. C’est le cas par exemple du blanchiment de fraude fiscale, des fraudes à l’immatriculation (V. ci-après), au bilan carbone des entreprises, à la rénovation énergétique pour le volet environnement, ou des fraudes dans les centres de santé ou des trafics de médicaments1 pour le volet santé publique. 1 Délivrance de spécialités pharmaceutiques à l’aide de fausses ordonnances.
 
@@ -3322,7 +3204,6 @@ Son champ d’action couvre à la fois la criminalité organisée sous toutes se
 ##### La Task Force DEFI
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 Dans la lutte contre la délinquance économique et financière, les unités mènent des investigations nécessitant régulièrement des compétences et des connaissances techniques rares.
 
@@ -3335,7 +3216,6 @@ La Cellule Nationale Avoirs Criminels (CeNAC) L’effort porté par la gendarmer
 Répartition des avoirs criminels selon les principales typologies infractionnelles Pour l’année 2023 :
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les cyber-escroqueries : La gendarmerie nationale est pleinement mobilisée dans la lutte contre les escroqueries et les fraudes dans l’espace numérique.
 
@@ -3358,7 +3238,6 @@ La lutte contre les cybermenaces et les cybercriminalités par la Gendarmerie na
 Enfin, près de 160 enquêteurs formés « fintech » apportent une aide technique opérationnelle aux unités territoriales et de recherches visant à lutter contre les usages illégaux de crypto-monnaies dans des dossiers relatifs à des fraudes sur internet ou encore de blanchiment via les cryptomonnaires. D’autre part, la coopération entre la Direction Générale de la Gendarmerie Nationale et la Direction Nationale du Renseignement et des Enquêtes Douanières (DNRED) est engagée depuis plusieurs années notamment avec l’Unité nationale Cyber de la gendarmerie sur les segments de l’appui opérationnel (accès aux enquêteurs « cyberdouanes » à la Cyberaide gendarmerie et au portail Guti, participation à des Task Force nationales fraude) et des formations cyber de la GN à la DNRED (places de formation à la licence professionnelle Nouvelle Technologie et à l’enquête sous pseudonyme). Parallèlement, des échanges mutuels techniques sur les solutions forensiques et les renseignements d’intérêt cyber sur la menace sont développés avec le Commandement du ministère de l’intérieur dans le cyberespace (échanges d’informations techniques sur les outils forensiques utilisés, travaux de réflexion communs, etc.).
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 ##### Un effort soutenu de formation des enquêteurs financiers :
 
@@ -3373,7 +3252,6 @@ Doté, comme tous les offices centraux, d’une compétence judiciaire nationale
 ##### Une action foncièrement partenariale
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les dispositions du décret comme la pratique de l’office en font une structure dont la dimension partenariale constitue l’essence même, puisqu’il a pour interlocuteurs naturels les services de la police et de la gendarmerie nationales, les services des ministères en charge des affaires sociales, de l’agriculture, du budget, de l’économie, de l’emploi, de l’environnement, des finances, de la sécurité sociale, du travail et des transports ainsi que les autres administrations publiques et organismes de protection sociale concernés, et Pôle emploi. Il est donc amené à échanger régulièrement avec plus d’une dizaine de ministères, ainsi que diverses autorités comme la MIPROF1 ; au sein de la Direction générale du Travail, il a plus particulièrement pour interlocuteur le GNVAC2 avec qui il partage la fonction d’animation et d’analyse stratégique en matière de travail illégal. L’OCLTI se situe pleinement dans la ligne de l’action de coordination menée par la MICAF, en participant activement à la plupart des GONAF et aux GT relevant de son domaine de compétence. A ce titre, il contribue à la réflexion collégiale menée sur les nouvelles formes de fraudes aux finances publiques dans les sphères travail et sociale, et à la recherche de méthodologies appropriées pour un traitement optimal sous les angles administratifs et judiciaires, ou par la combinaison des deux approches. L’effort est porté sur le rapprochement avec les services anti-fraude des organismes de protection sociale relevant de la Direction de la Sécurité Sociale (DSS) et avec Pôle emploi pour accompagner leur montée en puissance, leur structuration et l’optimisation de leurs outils, dans une logique d’amélioration qualitative des signalements à la justice et d’efficience dans le choix des modes d’action. Ce travail de fond qui se poursuit activement doit contribuer à accompagner la mise en œuvre progressive des dispositions de l’article 98 de la LFSS3 2023 relatif à l’attribution de nouveaux pouvoirs d’enquête et de cyber-enquête à un périmètre élargi d’agents des corps de contrôle qui sont les interlocuteurs habituels de l’OCLTI en matière de lutte contre le travail illégal et la fraude sociale. L’OCLTI constitue pour la France, le point de contact central dans la coopération policière internationale dans son domaine de compétence, et entretient à ce titre des liaisons opérationnelles avec les services spécialisés des autres États et avec les organismes internationaux. Sans préjudice de plusieurs collaborations directes avec des États-Membres de l’UE (en particulier les pays d’origine de travailleurs employés illégalement ou dans des conditions attentatoires à leur dignité), le cadre de coopération opérationnel principal est celui d’EUROPOL, avec l’échange et le traitement d’informations par messagerie sécurisée, le support opérationnel lors d’opérations sur le territoire national et pour des projections à l’étranger, ainsi que pour l’attribution de financements européens. EUROPOL est également le support de la mise en œuvre du programme EMPACT (European Multidisciplinary Program against Criminal Threats) consacré à la lutte contre la traite des êtres humains, dont l’OCLTI est un des acteurs majeurs. Destiné à conduire des actions stratégiques et opérationnelles sur les thématiques criminelles principales au sein de l’UE, ce programme permet de détecter des infractions de travail illégal et de fraude en matière sociale sous l’angle de l’exploitation par le travail. L’autre partenaire majeur au niveau européen est l’Agence Européenne du Travail (European Labour Authority). Cette agence mise en place en 2019 a pour mission de faciliter et d’encadrer la mobilité intra-européenne des travailleurs, fort gisement de fraudes en matière de travail illégal et de protection sociale. Les relations tripartites nouées entre l’OCLTI, l’AET et EUROPOL ont permis de créer rapidement des synergies stratégiques et opérationnelles au niveau européen pour développer des approches conjointes entres forces de l’ordre et services d’inspection du travail en matière de lutte contre la fraude dans ces domaines.
 
@@ -3388,7 +3266,6 @@ Sur le sujet de l’exploitation par le travail et de toutes les fraudes associ�
 5Office des Nations Unies contre la Drogue et le Crime.
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
 6Organisation Internationale du Travail.
 
@@ -3422,7 +3299,6 @@ Sur une matière pénale relativement technique et dont les sujets les plus comp
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p138-t197 pages=138 -->
 - **Titre** : 3165 dont 3022 gendarmes
@@ -3446,7 +3322,6 @@ La saisie des avoirs criminels poursuit sa progression avec un effort accru sur 
 Les JAD de septembre 2023 (secteur agricole) ont permis de diligenter en France, près de 673 contrôles, d’initier 83 procédures de travail illégal et 31 procédures d’exploitation par le travail au préjudice de 353 victimes. L’OCLTI poursuit au niveau central le recours aux dispositions de l’article 28 du CPP qui permet au parquet de co-saisir dans une enquête judiciaire, un service de gendarmerie ou de police, et les services partenaires concourant à la lutte contre le travail illégal, en l’occurrence l’inspection du travail et l’URSSAF, de façon à développer l’interopérabilité et l’acculturation entre les services pour donner sa pleine mesure à l’action combinée. Ce dispositif se développe également au travers du réseau territorial de lutte contre le travail illégal et la fraude, qui a recours plus fréquemment à cette modalité procédurale intéressante. La complémentarité des différents partenaires, le partage d’informations et leur union au sein d’une même enquête permet une action rapide et une enquête resserrée dans le temps favorable à une bonne administration de la justice et à une prise en compte optimale des victimes (exemple dossiers de traites des êtres humains aux fins d’exploitation par le travail, sociétés éphémères, etc.).
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 #### 2 - Le niveau régional
 
@@ -3475,7 +3350,6 @@ Une « cellule régionale avoirs criminels » (CeRAC) composée d’au moins deu
 La lutte contre le travail illégal et les fraudes s’intéresse aux phénomènes de délinquance économique et sociale recouvrant le travail dissimulé et les trafics de main d’œuvre, les fraudes importantes aux prestations sociales, les fraudes documentaires ou à l’identité et des infractions connexes telles que les atteintes à la vulnérabilité ou la traite des êtres humains. L’échelon départemental, avec le groupement de gendarmerie, ou le commandement de la gendarmerie dans les départements et les collectivités territoriales d’outre-mer (COMGEND), est un maillon essentiel du réseau territorial de lutte contre le travail illégal et la fraude reposant avant tout sur une approche au contact des dérives recherchées.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au projet de loi de finances : Document de politique transversale -->
 
 À ce titre, le commandant de groupement (CCGD) ou le COMGEND est membre de droit du comité départemental antifraude (CODAF) et participe, ou peut se faire représenter par son officier adjoint de police judiciaire départemental (OAPJ-D), lors des réunions organisées par cette structure.
 
@@ -3510,7 +3384,6 @@ A l’initiative du commandant de groupement ou du COMGEND, des enquêteurs (pri
 - Au sein des CELTIF, ce sont plus de 179 enquêteurs, dont 117 enquêteurs permanents et 62 non permanents, qui œuvrent au quotidien dans la lutte contre les fraudes aux finances publiques sous toutes leurs formes.
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 141 -->
 
 Le constat est fait que la mission « travail illégal et fraude sociale » ne représente parfois qu’une partie de l’activité des CeLTIF, certaines étant utilisées également sur la lutte contre l’immigration irrégulière ou la saisie des avoirs criminels. Mais l’expérience montre que des CeLTIF actives dans leur cœur de métier apportent une plus-value indéniable au niveau local sur le champ infractionnel « travail illégal-fraude sociale-TEH ». La remontée vers l’OCLTI des comptes rendus de belles affaires traitées par les CeLTIF en est la preuve. L’OCLTI les soutient également par une dotation financière ainsi que par la fourniture de matériel. De même, elles sont prioritaires dans le cadre des formations prodiguées par l’Office (ETIF, ESTIF, ETEH) ou celles proposées au travers de l’offre de formation inter-administrations recensées par la MICAF. L’OCLTI anime enfin deux séminaires à distance par semestre avec l’ensemble des OAPJ-D et des CeLTIF pour présenter les divers points d’actualité et moyens de lutte (projets, dispositifs, fichiers) comme des retours d’expérience. Les CeLTIF interviennent aussi en présentant des dossiers qui ont été identifiés comme une bonne pratique. Enfin, des échanges concrets permettent de valoriser les actions locales ou les propositions du terrain. 1Enquêteurs travail illégal et fraude – Enquêteurs spécialisés travail illégal et fraude.
 
@@ -3535,7 +3408,6 @@ Ce rebond statistique constaté concerne principalement dans l’hexagone la lut
 2 Qui a connu le troisième et dernier confinement liés à l’épidémie de la Covid-19 en France.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### V-L’ORGANISATION, LES MOYENS ET LES EFFECTIFS ALLOUÉS À LA LUTTE CONTRE L’ÉVASION FISCALE ET LA FRAUDE EN MATIÈRE D’IMPOSITIONS DE TOUTES NATURES ET DE COTISATIONS SOCIALES AU MINISTÈRE DE LA JUSTICE
 
@@ -3579,7 +3451,6 @@ Depuis 2020, la direction des services judiciaires organise chaque année un dia
 [^4]: [4] Ordonnance pénale
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 143 -->
 
 Il convient néanmoins de rester prudents concernant ces données. En effet, les cours d’appel ne remplissent pas les tableaux de manière uniformisée, certaines comptabilisant toutes les habilitations JIRS et ne se limitant pas aux affectations réelles des magistrats sur le contentieux JIRS.
 
@@ -3626,7 +3497,6 @@ Les juridictions comprenant une JIRS font l’objet d’une attention soutenue d
 Les effectifs de la JIRS de Bordeaux Nombre de magistrats au parquet JIRS Bordeaux  : 4 (traitant tous à la fois le contentieux de la criminalité organisée et l’économique/financier) ; sans compter le procureur de la République qui participe à la marge à l’activité JIRS ; Nombre de magistrats à l’instruction JIRS Bordeaux : 4 dont 2 affectés à l’économique/financier ; sans compter le 1er Vice-Président coordonnateur qui participe à la marge à l’activité JIRS ;
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Nombre de magistrats siège correctionnel JIRS Bordeaux : 2 présidents et 12 assesseurs (affectés pour tout ou partie) ;
 
@@ -3689,7 +3559,6 @@ Nombre de magistrats au parquet JIRS Nancy : 3 (traitant tous à la fois le cont
 Effectifs prévisionnels au 1er septembre 2024 :
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 145 -->
 
 - Siège : 46 magistrats
 
@@ -3722,7 +3591,6 @@ Dans le cadre des détachements offerts aux magistrats de l’ordre judiciaire, 
 Au 1er juillet 2024, trente magistrats sont détachés ou mis à disposition de cinq organismes compétents en matière de lutte contre la fraude et l’évasion fiscale. Ainsi, le tableau ci-dessous met en évidence les magistrats actuellement détachés sur ce type de postes :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p146-t113 pages=146 -->
 | ORGANISME D’ACCUEIL | FONCTION DU MAGISTRAT DETACHE |
@@ -3743,7 +3611,6 @@ Les personnels du secrétariat des parquets de Paris sont affectés à l’inté
 Le PNF ne dispose donc pas d’une localisation propre de ses emplois de greffe, qui est commune à l’ensemble des services de greffe des parquets de Paris.
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 147 -->
 
 Si au sein du PNF, certains postes de fonctionnaires, de chefs de service ou greffiers notamment, présentent une spécificité, la direction des services judiciaires peut effectuer une publication en poste profilé afin de favoriser l’adéquation profil/poste. Pour autant, l’agent qui aura obtenu sa mutation sera nommé par arrêté, comme tout le personnel, au parquet du TJ de Paris. Concernant les règles d’avancement et de gestion de carrière, les personnels affectés au PNF bénéficient des règles applicables au corps auquel ils appartiennent quelle que soit l’affectation. La création du PNF a été accompagnée par la localisation en 2014 de 10 emplois supplémentaires (1 directeur des services de greffe, 5 greffiers, 2 adjoints administratifs et 2 adjoints techniques conducteurs), conformément aux créations budgétaires obtenues à ce titre. Au-delà, entre 2014 et 2018, 10 emplois supplémentaires ont été localisés au secrétariat des parquets autonomes en renfort de la juridiction, dont 3 spécifiquement ciblés au PNF. La localisation 2022 comporte 16 emplois de greffe dédiés à l’activité du PNF au sein du parquet du TJ de Paris (1 directeur des services de greffe, 1 attaché chef de cabinet du procureur de la république, 9 greffiers, 2 adjoints administratifs, 2 adjoints techniques conducteurs et 1 adjoint technique polyvalent).
 
@@ -3762,7 +3629,6 @@ Cependant, pour la 4e année consécutive, conformément aux préconisations du 
 Rappel des renforts octroyés en localisation 2020 au titre des JIRS : 7 emplois de greffe localisés :
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - 2 en accompagnement de la création d’un juge d’instruction (TJ de Lille et Fort de France) ;
 
@@ -3805,7 +3671,6 @@ Ces données permettent de décrire, à chaque phase de l’activité judiciaire
 #### a) Structure de la réponse pénale en matière de fraude fiscale
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 149 -->
 
 Cette évaluation porte sur la fraude fiscale pénalisée sur le fondement des dispositions du Code général des impôts (CGI), qui recouvre plusieurs types de fraudes, dont les fraudes à la taxe sur la valeur ajoutée (TVA). À ce titre, il convient de préciser qu’une part non négligeable des affaires de fraude à la TVA est signalée par l’administration fiscale sur le fondement de l’article 40 du Code de procédure pénale, sous la qualification d’escroquerie, qui n’est donc pas comprise dans les données ici présentées. De 2017 et jusqu’à 2021, le nombre de personnes mises en causes dans les affaires orientées est en hausse : passant de 1 648 personnes à 2 355, soit +43 %. En 2022, est toutefois observée une baisse avec 2 183 personnes orientées par les parquets, puis en 2023, une nouvelle hausse avec 2 432 personnes orientées soit +11 % par rapport à 2022. Le nombre de personnes dans les affaires non poursuivables s’accroît sur la même période avec près de 740 en 2023, ces personnes non poursuivables faisaient, dans près de 2/3 des cas, l’objet de classements sans suite pour absence d’infraction ou infraction insuffisamment caractérisée (65 % en 2023). Le volume des personnes dans les affaires poursuivables suit le même schéma que celui des personnes dans les affaires orientées, passant de 1 197 personnes en 2017 à 1 783 en 2021 (+49 %). Il baisse en 2022, avec 1 572 personnes, puis augmente de nouveau en 2023 pour atteindre 1 693 personnes (soit +8 % par rapport à 2022). Sur la période, le nombre de classement sans suite pour inopportunité des poursuites augmente passant de 75 en 2017 à 282 en 2023. Ces classements sont essentiellement prononcés pour recherches infructueuses ou pour préjudice ou trouble peu important causé par l’infraction (96 % en 2023).
 
@@ -3852,7 +3717,6 @@ Le taux de réponse pénale en matière de fraude fiscale, à peu près équival
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP b) Les condamnations et peines prononcées en matière de fraude fiscale En 2023, est observé une forte diminution du nombre d’infractions liées à la fraude fiscale sanctionnées, -23,2 % par rapport à 2022, soit 1 086 infractions correspondant à 616 condamnations.
 
@@ -3888,7 +3752,6 @@ Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP b) Les condamnations et pein
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 151 -->
 
 Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -3919,7 +3782,6 @@ Les chiffres relatifs aux condamnations selon la procédure de CRPC pour fraude 
 #### Tableau 5 : Condamnations et peines prononcées par la voie procédurale de la CRPC par les juridictions correctionnelles de première instance
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p152-t113 pages=152 -->
 | Année | Condamnation s (infraction principale) | Emprisonnemen t | Taux d’emprisonnemen t | Emprisonnemen t ferme | Taux d’emprisonnemen t ferme | Quantum emprisonnemen t ferme | Ensemble des amendes | Amende s fermes | Montant moyen de l’ensemble des amendes fermes |
@@ -3964,7 +3826,6 @@ Au 1er juillet 2024, 11 convention judiciaire d’intérêt public (CJIP) ont é
 - Une convention avec les sociétés de l’un des GAFAM[1] des chefs de fraude fiscale pour un montant d’amende d’intérêt public de 500 millions d’euros ; [1] acronyme des géants du web : Google, Apple, Facebook, Amazon et Microsoft.
 
 <!-- p. 153 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 153 -->
 
 - En 2020, deux CJIP ont été conclues :
 
@@ -4018,7 +3879,6 @@ Le nombre de personnes orientées pour des infractions de blanchiment de fraude 
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP Depuis 2017, le nombre d’infractions de blanchiment de fraude fiscale ne cesse d’augmenter, passant de 14 à 120 infractions sanctionnées en 2023. Ces 120 infractions, concernent 110 condamnations dont 59 où l’infraction de blanchiment est principale.
 
@@ -4043,7 +3903,6 @@ Entre 2017 et 2023, le taux de peines d’emprisonnement prononcées oscille ent
 #### Tableau 9 : Condamnations et peines prononcées en matière de fraude fiscale, lorsque celles-ci constituent l’infraction principale
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 155 -->
 
 <!-- tableau id=p155-t127 pages=155 -->
 | Année | Condamnation s (infraction principale) | Emprisonnemen t | Taux d’emprisonnemen t | Emprisonnemen t ferme | Taux d’emprisonnemen t ferme | Quantum emprisonnemen t ferme | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
@@ -4113,7 +3972,6 @@ De 2018 à 2022, le nombre de personnes dans les affaires orientées concernant 
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -4124,7 +3982,6 @@ Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 Depuis 2018, les infractions douanières sanctionnées varient entre 5 851 (année 2020) et 7 578 (année 2022), elles sont de 6 933 en 2023. L’unité de compte par infraction tend à surévaluer le volume des condamnations annuelles pour ses infractions douanières. En effet, il n’est pas rare que les condamnations visent plusieurs infractions de ce champ. Ainsi, les 6 933 infractions douanières visées par les condamnations de 2023 concernent en réalité 4 334 décisions de condamnation.
 
 <!-- p. 157 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 157 -->
 
 <!-- tableau id=p157-t192 pages=157 -->
 - **Titre** : Tableau 2 : Condamnations de personnes physiques prononcées par les juridictions correctionnelles de première instance
@@ -4159,7 +4016,6 @@ Le taux d’emprisonnement ferme en tout ou partie semble en diminution, il éta
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p158-t153 pages=158 -->
 - **Titre** : Tableau 4 : Condamnations de personnes morales prononcées par les juridictions correctionnelles de première instance
@@ -4202,7 +4058,6 @@ Les infractions constitutives du travail illégal sont définies à l’article 
 Ces données permettent de décrire, à chaque phase de l’activité judiciaire : les flux d’affaires enregistrées puis orientées par les parquets et les décisions prononcées par les juridictions pénales de première instance.
 
 <!-- p. 159 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 159 -->
 
 En raison du principe du secret statistique, les données inférieures à 5 unités ne peuvent pas être communiquées.
 
@@ -4253,7 +4108,6 @@ La tendance générale à la baisse du volume des personnes orientées et poursu
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -4299,7 +4153,6 @@ Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 161 -->
 
 Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -4342,7 +4195,6 @@ Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP b) Les décisions rendues par les juridictions correctionnelles de première instance pour les infractions de travail illégal
 
@@ -4363,7 +4215,6 @@ Est présenté ici le nombre de condamnations pour au moins une des infractions 
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 163 -->
 
 L’analyse des peines porte sur les condamnations pour lesquelles l’infraction de travail illégal est principale, c’est-à-dire la plus grave[1] des infractions visées par la condamnation, lorsqu’elle vise plusieurs incriminations. Elles ne prennent donc pas en compte les condamnations pour lesquelles l’infraction concernée est connexe ou apparaît à un rang inférieur. [1] la plus sévèrement réprimée.
 
@@ -4406,7 +4257,6 @@ S’agissant des peines prononcées contre des personnes morales, les peines d�
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -4459,7 +4309,6 @@ S’agissant des peines prononcées contre des personnes morales, les peines d�
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 165 -->
 
 Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -4494,7 +4343,6 @@ En 2023, 41,3 % des condamnations de personnes physiques pour emploi d’étrang
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2023, 93 % des peines prononcées contre des personnes morales pour emploi d’étranger sont des peines d’amende fermes, dont le quantum moyen s’élève à 8 354 €.
 

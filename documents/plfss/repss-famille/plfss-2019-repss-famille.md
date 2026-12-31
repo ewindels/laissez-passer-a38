@@ -70,7 +70,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: Sommaire -->
 
 <!-- sommaire -->
     - 2.8.1. Nombre de solutions d’accueil créées en accueil collectif et d’enfants supplémentaires gardés par un assistant maternel — p. 71
@@ -110,7 +109,6 @@ Par ailleurs, l’article 50 de la loi du 10 août 2018 pour un Etat au service 
 Malgré le fort impact redistributif des prestations familiales et des minima sociaux, des marges de progression demeurent en matière de lutte contre la pauvreté des enfants. Face à ce constat, la politique familiale, dans le cadre des lois de finances et de financement de la Sécurité sociale, traduit depuis 2014 la volonté de mieux soutenir les familles les plus exposées à la pauvreté, et notamment les familles monoparentales et les familles nombreuses.
 
 <!-- p. 6 -->
-<!-- entete-page: Présentation stratégique -->
 
 Dans cette voie, en application du Plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale pour la période 2013-2018, le complément familial majoré, versé aux familles modestes de trois enfants et plus a été majoré entre 2014 à 2018 pour atteindre une augmentation de 50 %; l’allocation de soutien familial (ASF), dont bénéficient les parents élevant seuls leurs enfants, a également fait l’objet d’une revalorisation de 25 % sur la même période.
 
@@ -141,7 +139,6 @@ Les résultats obtenus seront examinés successivement au regard de ces quatre o
 Il convient de rappeler que d’autres acteurs importants contribuent aux politiques familiales, en particulier en matière de services aux familles (modes d’accueil du jeune enfant, soutien à la parentalité, accueil péri et extra-scolaire…) : les collectivités locales, co-financeurs essentiels des services aux familles, dont elles sont par ailleurs fréquemment à l’initiative et souvent gestionnaires ; l’Etat, animateur de la politique nationale de soutien à la parentalité, désormais structurée dans le cadre d’une stratégie nationale pour la période 2018-2022, « Dessine-moi un parent » et les partenaires privés, assocatifs ou à but lucratif, qui portent au quotidien la majorité des dispositifs d’accompagement des familles.
 
 <!-- p. 7 -->
-<!-- entete-page: Présentation stratégique -->
 
 #### Objectif n°1: Contribuer à la compensation financière des charges de famille
 
@@ -248,7 +245,6 @@ Source : Insee, DGFiP, Cnaf, Cnav, MSA, enquêtes sur les revenus fiscaux et soc
 Ces résultats sont à mettre en relation avec les mesures prises par le précédent gouvernement (revalorisation exceptionnelle de l'allocation de rentrée scolaire, mesures prises en application du plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale de 2013, cf. supra) qui contribuent à enrayer cette tendance, en apportant un supplément de pouvoir d’achat aux familles à revenus modestes et moyens.
 
 <!-- p. 8 -->
-<!-- entete-page: Présentation stratégique -->
 
 Malgré un taux de pauvreté des enfants qui reste trop élevé (3 millions d’enfants pauvres selon l’Insee en 2015), les prestations familiales et les aides au logement ont un rôle décisif dans la limitation du risque de précarité. En effet, les calculs réalisés par la Drees et l’Insee à l’aide du modèle de micro-simulation Ines montrent que les prestations familiales contribuent à elles seules à près de 60 % de la réduction du taux de pauvreté des enfants imputable aux transferts sociaux (indicateur n°2-4).
 
@@ -273,7 +269,6 @@ Cet effort sera maintenu dans le cadre de la COG 2018-2022. D’ici à 2022, il 
 La création de la PAJE en 2004 visait à réduire et à rapprocher le coût des modes de garde payants supporté par les ménages, afin de favoriser le libre choix des parents. La prise en charge publique des coûts de garde, qui décroît avec l'augmentation du revenu du ménage quel que soit le mode d'accueil retenu, représente en 2018 au minimum 64 % de ces coûts (57 % dans le cas d’une garde à domicile). Cette part diminue légèrement depuis 2008 à l’exception des places en accueil collectif où elle peut atteindre 96 % pour les couples actifs les plus modestes (indicateur n°1-8-1). Ainsi, sauf dans le cas de la garde à domicile, les ménages consacrent généralement moins de 11,6 % de leur revenu net (y compris l’allocation de base de la PAJE) à la garde de leur enfant selon les évaluations fondées sur des cas-types (indicateur n°2-10). On observe toutefois, pour les familles monoparentales et les couples actifs les plus modestes, que le recours à un assistant maternel est plus de deux fois plus onéreux qu’un accueil en crèche.
 
 <!-- p. 9 -->
-<!-- entete-page: Présentation stratégique -->
 
 Le développement de l’offre d’accueil des jeunes enfants contribue à favoriser le maintien en emploi des femmes. Le taux d’emploi des femmes âgées de 20 à 64 ans atteint 66,7 % en 2017 (cf. graphique 3). Il progresse depuis 2012, après avoir connu trois années de baisse en lien avec la crise économique qui a touché la France fin 2008. Il est en hausse de plus de six points depuis 2000, alors que celui des hommes, plus élevé (74,6 % en 2017), a légèrement régressé sur la même période (indicateur n°2-11).
 
@@ -324,7 +319,6 @@ Outre la capacité, presque unique en Europe, de notre pays à assurer le renouv
 - la participation élevée des femmes à l’activité économique est pour partie la résultante de l’effort important réalisé par la France en matière d’offre et de tarification des différents modes d’accueil des jeunes enfants. La conciliation vie familiale-vie professionnelle doit encore progresser, quel que soit le niveau de revenu, mais est facilitée par une offre d’accueil du jeune enfant substantielle, diverse et financièrement accessible ;
 
 <!-- p. 10 -->
-<!-- entete-page: Présentation stratégique -->
 
 - toutefois des marges de progrès demeurent, dans la mesure où les familles moins aisées recourent moins que dans d’autres pays aux modes d’accueil formels, notamment collectifs, qui sont pourtant favorables au développement de l’enfant et donc à l’égalité des chances dès le plus jeune âge.
 
@@ -345,7 +339,6 @@ Sécurité sociale (DSS).
 # 1. DONNEES DE CADRAGE
 
 <!-- p. 12 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.1. Part des dépenses en faveur de la famille dans le PIB, comparaisons internationales
 
@@ -368,7 +361,6 @@ Parmi les pays de l’UE 15, il n’y a qu’en Grèce, en Italie et au Portugal
 En moyenne sur les 15 premiers États membres, les dépenses en part de PIB consacrées à la famille sont supérieures en 2015 à leur niveau de 2000 (2,4 % du PIB en 2015 contre 2,0 % en 2000). Les principales différences d’évolution des dépenses en direction des familles d’un pays à l’autre sont dues à l’évolution relative de la politique d’aide aux familles. Néanmoins, deux facteurs ont joué sur la dépense pour l’ensemble des pays : d’une part, la part des moins de 20 ans dans la population totale a diminué dans tous les pays, orientant toutes choses égales par ailleurs les dépenses famille-enfant à la baisse. D’autre part, le PIB a reculé au plus fort de la crise économique, augmentant les dépenses en faveur des familles en proportion de la richesse nationale.
 
 <!-- p. 13 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Prestations couvrant la fonction famille-enfants en 2000 et 2015 en parts de PIB
 
@@ -401,7 +393,6 @@ En moyenne sur les 15 premiers États membres, les dépenses en part de PIB cons
 - Précisions méthodologiques Source des données : Comparaisons internationales Le Système européen de statistiques intégrées de protection sociale (SESPROS) d’Eurostat retrace de manière harmonisée pour les pays européens les prestations sociales et leur financement. Les prestations retracées dans la fonction famille-enfant regroupent les revenus de remplacement pendant le congé maternité, les primes de naissance, le congé parental, les allocations familiales, les prestations versées pour aider les familles à faire face à des dépenses particulières, les prestations d’hébergement, de crèche, d’aide à domicile et tous les services et biens divers fournis aux familles, jeunes ou enfants, accordés au titre de la protection sociale. Le système SESPROS ne prend pas en compte les dépenses d’éducation maternelle, qui ne sont pas considérées comme étant de la protection sociale mais de l’éducation. Cela entraine des difficultés de comparaisons entre les pays où il existe un système d’éducation maternelle largement répandu, comme la France, et ceux où un tel système n’existe pas. Pour aller plus loin : « La protection sociale en France et en Europe en 2016 – édition 2018 », coll. Panoramas, Drees, juin 2018 – fiche 31. Organisme responsable de la production de l’indicateur : Drees
 
 <!-- p. 14 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.2. Nombre de naissances et indice conjoncturel de fécondité
 
@@ -472,7 +463,6 @@ naissances vivantes Indicateur conjoncturel de fécondité (échelle de droite)
 [^740]: 740 000
 
 <!-- p. 15 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 2 ● Indicateur conjoncturel de fécondité en Europe en 2017
 
@@ -539,7 +529,6 @@ Source : Eurostat. (*) : rupture de série ; (e) : estimation ; (p) : provisoire
 - Précisions méthodologiques Source des données : Les données et la plupart des commentaires présentés pour illustrer cet indicateur proviennent du « Bilan démographique 2017 » (Insee Première n°1683) publié par l’Insee en janvier 2018 pour la France et de la base de données Eurostat pour l’Europe. Les statistiques d’état civil sur les naissances sont issues d’une exploitation des informations transmises par les communes à l’Insee. Pour l’année 2017, il s’agit d’une estimation provisoire. L’indicateur conjoncturel de fécondité (ICF) est le plus indiqué pour les comparaisons internationales car il ne dépend pas de la structure par âge des populations : il représente le nombre moyen d’enfants qu’aurait une femme si elle connaissait durant toute sa vie féconde les conditions de fécondité observées l’année considérée. Il est calculé en additionnant les taux de fécondité par âge observés une année donnée. Organismes responsables de la production de l’indicateur : DSS/Insee
 
 <!-- p. 16 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.3. Âge moyen à la maternité et descendance finale
 
@@ -562,7 +551,6 @@ Au fil des générations nées après guerre, le nombre moyen d’enfants pour 1
 S’agissant des générations nées à partir de 1977 (encore trop jeunes pour que l’on puisse inférer de manière fiable leur descendance finale), le report de l’âge à la maternité est très attenué  et les comportements de fécondité relativement similaires  : les femmes nées en 1977 et celles de la génération 1987 ont eu en moyenne 1,1 enfant à l’âge de 30 ans.
 
 <!-- p. 17 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Évolution de l’âge moyen à l’accouchement
 
@@ -633,7 +621,6 @@ Source : Insee, estimations de population et statistiques de l’état civil. Ch
 - La notion d’âge retenue par l’Insee est celle du recensement de la population de 1999 : l'âge est calculé en « différence de millésime », c’est-à-dire par différence entre l'année du recensement et l'année de naissance. Organismes responsables de la production de l’indicateur : DSS/Insee
 
 <!-- p. 18 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.4. Nombre de familles en fonction de leur taille
 
@@ -671,7 +658,6 @@ La structure familiale a par ailleurs évolué en faveur des familles moins nomb
 - une famille monoparentale comprend un parent isolé (sans conjoint) et un ou plusieurs enfants célibataires (n'ayant pas d'enfant). Pour en savoir plus : Pour des développements sur le thème de la monoparentalité, se reporter à l’Insee première N° 1539 - mars 2015 (Insee, G. Buisson et al., 2015), l’Insee Références, édition 2015 - Dossier – « Les familles monoparentales en Europe : de nouvelles façons de faire famille pour de nouvelles normes ? », le Dossiers Solidarité Santé n°67, Juillet 2015 (Drees, M.-C. Le Pape, B. Lhommeau, E. Raynaud). Organismes responsables de la production de l’indicateur : DSS/Insee.
 
 <!-- p. 19 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.5. Bénéficiaires des prestations familiales
 
@@ -702,7 +688,6 @@ Enfin, le complément de libre choix du mode de garde (CMG) - qui s’adresse au
 [^1]: 1 Source : Insee, recensement de la population.
 
 <!-- p. 20 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### Une baisse du nombre de mères en congé maternité depuis 2015
 
@@ -740,7 +725,6 @@ Le nombre de pères bénéficiaires d’un congé paternité (hors fonction publ
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Précisions méthodologiques
 
@@ -764,7 +748,6 @@ Sources des données : Les données concernant les bénéficiaires des principal
 (1) Les AF sont modulées en fonction des ressources depuis le 1er juillet 2015. Elles étaient auparavant universelles, hormis en 1998 où elles ont été versées sous condition de ressources. (2) Le CF et l'AB de la PAJE sont modulés en fonction des ressources depuis le 1er avril 2014. Ils étaient auparavant seulement sous condition de ressources. Le congé paternité, mis en place à partir du 1er janvier 2002, a pour but de permettre aux pères ayant reconnu leur enfant de prendre un congé à la naissance ou à l’adoption de leur enfant (né ou adopté après le 31 décembre 2001). Il est financé par la Cnaf. Sa durée est de 11 jours calendaires consécutifs (18 jours en cas de naissances multiples) qui doivent être pris avant le 4ème mois de l’enfant. Ce congé est cumulable avec les 3 jours d’absence accordés par l’employeur pour une naissance ou une adoption (art. L. 3142-1 du code du travail). Organismes responsables de la production de l’indicateur : Cnaf/DSS
 
 <!-- p. 22 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### 1.5.2. Masses de prestations versées par décile de niveau de vie et selon la configuration familiale
 
@@ -797,7 +780,6 @@ De la même manière, les familles monoparentales sont surreprésentées parmi l
 Les prestations versées remplissent donc un double objectif de soutien financier aux familles avec enfant(s) et d’aide aux ménages les plus fragiles économiquement.
 
 <!-- p. 23 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Masse des prestations versées en 2017 par décile de niveau de vie, en milliards d’euros
 
@@ -810,7 +792,6 @@ Source : Insee, enquête Revenus fiscaux et sociaux 2015 (actualisée 2017) ; mo
 - Précisions méthodologiques Champ des prestations : Les prestations intégrées dans la présente analyse comprennent la majeure partie des prestations familiales, des minima sociaux et des aides au logement. Au sein des prestations familiales, on distingue les allocations familiales – AF –, des prestations destinées à la garde d’enfant (la prestation d’accueil du jeune enfant – Paje –, incluant l’allocation de base, la prime à la naissance ou à l’adoption, la prestation partagée d’éducation de l’enfant – PreParE –ainsi que le complément de mode de garde – CMG –, et la subvention aux crèches) et des autres prestations (l’allocation de soutien familial – ASF-, l’allocation d’éducation de l’enfant handicapé – AEEH –, le complément familial – CF –, l’allocation de rentrée scolaire – ARS – et les bourses de l’enseignement du second degré). Au sein de la Paje, la prestation partagée d'éducation de l'enfant (PreParE) concerne les enfants nés ou adoptés à partir du 1er janvier 2015 ; elle remplace le complément de libre choix d’activité (CLCA). Les minima sociaux (le revenu de solidarité active – RSA - ainsi que la prime de Noël, la garantie jeunes, l’allocation aux adultes handicapés – AAH – et ses compléments, l’allocation supplémentaire d’invalidité – ASI – et l’allocation de solidarité aux personnes âgées –ASPA), la prime d’activité et les aides au logement à destination des locataires ou des accédants à la propriété ne sont pas uniquement destinés aux ménages avec enfants mais comportent souvent, dans leurs barèmes, une forte dimension familiale. Certaines prestations familiales et certains minima sociaux ne sont pas pris en compte ici. Cela concerne l’allocation journalière de présence parentale – AJPP -, la prime de déménagement ainsi que certains minima sociaux : l’allocation de solidarité spécifique – ASS, l’allocation temporaire d’attente – ATA – et l’allocation veuvage – AV. Le modèle de simulation Ines Les transferts monétaires dont peuvent bénéficier les ménages ont été estimés à l’aide du modèle de microsimulation Ines, géré conjointement par la Drees, l’Insee et la Cnaf. Les barèmes de la législation 2017 ont été appliqués à une population représentative, à cette date, des ménages ordinaires (c'est-à-dire ne vivant ni en habitation mobile ni en collectivité) en France métropolitaine. Le modèle Ines est adossé à l’enquête Revenus fiscaux et sociaux (ERFS) réalisée par l’Insee, la DGFiP, la Cnaf, la Cnav et la MSA, qui apparient les caractéristiques sociodémographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales et sociales. Il s’agit ici de l’ERFS 2015 actualisée pour l’année 2017, c'est-à-dire prenant en compte l’évolution démographique ainsi que l’évolution des revenus des ménages entre 2015 et 2017. L’analyse par décile de niveau de vie porte sur les ménages ordinaires dont la personne de référence n’est pas étudiante et est âgée de moins de 60 ans. Pour l’analyse par configuration familiale, le champ est restreint aux ménages non « complexes », i.e. aux ménages composés d’un adulte ou d’un couple d’adultes, avec ou sans enfant, sans enfant âgé de 21 ans ou plus. Organisme responsable de la production de l’indicateur : Drees
 
 <!-- p. 25 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.6. Évolution de la masse des prestations familiales, en faveur du logement, de l’action sociale, handicap et minima sociaux (financées et versées par la Cnaf)
 
@@ -835,7 +816,6 @@ Les minima sociaux versés par la branche famille ont crû de 6,9 % par an en mo
 En effet, la réforme de l’assurance chômage a induit un déport sur les minima sociaux de demandeurs d’emploi en fin de droits. A partir de 2009, le montant des minima sociaux a été tiré à la hausse par de nouveaux dispositifs, tels que le revenu de solidarité active (RSA) venu se substituer au RMI, la création de la prime de retour à l’emploi ou l’allocation parent isolé.
 
 <!-- p. 26 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 La part des prestations universelles financées par la branche famille a progressé très faiblement en 2017, passant de 72,3 % en 2016, à 72,4 % en 2017. Cette part avait augmenté significativement en 2016, en raison principalement du transfert à l’État du financement des aides au logement, mais cette évolution rompait avec la tendance à la baisse depuis 2009, en lien avec la progression plus rapide de la part des minima sociaux.
 
@@ -866,7 +846,6 @@ La part des prestations universelles financées par la branche famille a progres
 Précisions sur le financement des prestations : Les prestations financées par la branche famille sont les prestations familiales légales (allocations d’entretien en faveur de la famille et prestation d’accueil du jeune enfant notamment). De plus, la Cnaf finançait une fraction des APL jusqu’en 2015 et la totalité de l’ALF jusqu’en 2016. Enfin, la dépense relative à l’action sociale est financée par la branche famille dans le cadre du Fonds national d’action sociale (Fnas). Les dépenses financées par la branche dépassent celles qui sont présentées dans cette fiche. En effet, la branche finance aussi des transferts à destination de la branche vieillesse qui assurent : d’une part, la prise en charge des cotisations pour assurance vieillesse des parents au foyer (AVPF) ; et d’autre part, la prise en charge des majorations de pensions de retraite pour enfants. Par ailleurs, la Cnaf verse aussi des prestations financées par l’État. Il s’agit : d’une part, d’aides au logement, à savoir la fraction restante de l’APL (l’intégralité depuis 2015) et l’allocation de logement sociale (ALS), ainsi que l’allocation logement familiale (ALF) depuis 2016 ; d’autre part, des minima sociaux, tels que le revenu de solidarité active (RSA) et des prestations d’aide aux handicapés, principalement l’allocation aux adultes handicapés (AAH). Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 27 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.7. Capacité théorique par mode d'accueil formel pour 100 enfants de moins de trois ans
 
@@ -893,7 +872,6 @@ d’allocations familiales de produire des statistiques plus tôt depuis 2015 po
 [^1]: 1 Un important travail de fiabilisation des données permet aux caisses
 
 <!-- p. 28 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 employés directement par des parents (cf. tableau 2). Ils offrent environ 967 700 places d’accueil aux enfants de moins de six ans ce qui situe à 3,2 le nombre moyen de places proposées par chaque salarié. Les 789 400 places réservées aux enfants de moins de trois ans constituent plus de 81 % de cette offre.
 
@@ -912,7 +890,6 @@ Dans le même temps, le nombre de places proposées par les salariés à domicil
 Concernant les établissements d’accueil du jeune enfant, on dénombre 437 600 places offertes dans l’ensemble des structures d’accueil collectif (crèches collectives y compris crèches de personnel non financées par la PSU, haltes-garderies, accueil polyvalent, jardins d’enfants, crèches familiales, crèches parentales et micro-crèches) au 31 décembre 2016. A cette date, l’accueil collectif au sens strict (multi-accueil, crèches collectives y compris crèches de personnel non financées par la PSU, haltes-garderies, ou jardins d’enfants) représente 81 % de l’offre proposée par les établissements d’accueil du
 
 <!-- p. 29 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p029-t054 pages=29 -->
 - **Titre** : Tableau 1 ● Capacité théorique des modes de garde formels pour 100 enfants de moins de 3 ans
@@ -970,14 +947,12 @@ Légende : nd : non disponible. * Pour les assistants maternels, seules les plac
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Précisions méthodologiques
 
 Construction de l’indicateur : La capacité d’accueil théorique correspond à l’ensemble des places offertes aux enfants de moins de 3 ans à un instant donné. Pour la calculer, il convient donc de connaître les places mises à disposition pour les enfants de cette tranche d’âge par les assistant(e)s maternel(le)s (qui peuvent également accueillir des enfants plus âgés), les établissements d’accueil collectif ou familial, les salarié(e)s à domicile (qui peuvent aussi s’adresser à des enfants plus grands) et l’école préélémentaire. Ces informations n’étant pas toutes disponibles, la capacité d’accueil théorique est approchée en mobilisant parfois des données sur l’accueil constaté. C’est le cas de l’accueil effectué par un(e) salarié(e) au domicile des parents, de l’école ou de l’accueil dans les micro-crèches financées par la Paje. Cet indicateur comptabilise des places d’accueil à un instant donné, et non des enfants gardés. Ainsi, on ignore le fait que certaines places peuvent être utilisées par plusieurs enfants à temps partiel. Ce peut être le cas de places en établissement d’accueil du jeune enfant. De même, d’autres places ne comblent pas tout à fait les besoins : ce peut être le cas des places en écoles maternelles, utilisées souvent pour la tranche d’âge des 2-3 ans à mi-temps, et qui nécessitent un complément d’accueil. Un enfant peut donc occuper deux places d’accueil (école et assistant(e) maternel(le) par exemple). Pour l’accueil collectif, sont repris les agréments délivrés dans chaque département par les services du conseil départemental. Ils sont suivis par le biais des données de gestion issues du système d’informations Sias des Caf. Ce système d’information permet de disposer au cours de l’année n+2 – voire n+1 désormais – d’un grand nombre de renseignements sur les établissements ayant bénéficié d’un soutien financier de la part de la branche Famille sous forme de prestation de service unique (PSU) pour leur fonctionnement de l’année N. En revanche, il ne permet pas de connaître les places non financées par la PSU. Il peut dans ces cas s’agir de crèches de personnel (par exemple certaines crèches hospitalières) qui ne disposent pas d’un minimum de places destinées au public du quartier d’implantation de la crèche et/ou de structures n’appliquant pas le barème national des participations familiales. Le nombre de places non financées par la PSU est alors approché par le nombre de places disponibles dans les établissements de personnel exclusivement, déterminé à partir de l’enquête PMI de la Drees. Cette enquête recueille annuellement des informations auprès des conseils départementaux sur le nombre de places d’accueil collectif et familial des enfants de moins de 6 ans. L’approximation opérée pour prendre en compte les places non comptabilisées dans le système d’information Sias peut toutefois conduire à des doubles comptes car une partie des établissements de personnel exclusif bénéficie désormais de la PSU. C’est pourquoi un travail a été effectué pour supprimer ces doubles-comptes potentiels. A partir de 2010, il est en effet possible de distinguer dans les données issues du système d’information des Caf, le nombre de places de personnels dans les établissements relevant de la PSU. Pour chaque département, il a été décidé de retenir la donnée de l’enquête PMI en totalité uniquement lorsqu’il n’y a aucune information dans les données Cnaf sur des places de personnels. Dans les autres cas, si la donnée Cnaf est supérieure à la donnée PMI, seule celle-ci est retenue et apparait comme le nombre de places financées par la PSU. Si la donnée Drees est supérieure à la donnée Cnaf, la différence entre les deux est retenue comme le nombre de places en personnel exclusivement hors places relevant de la PSU ou de structures pour lesquelles les parents perçoivent le complément de mode de garde de la Paje. Par ailleurs, pour les autres données concernant l’accueil collectif, l’estimation de l’offre en nombre de places est faite à partir de l’usage. Ainsi, le nombre de places en classes préélémentaires pour les enfants de moins de 3 ans, le nombre de places auprès de salarié(e)s à domicile et le nombre de places en micro-crèches financées par la Paje correspondent au nombre d’enfants bénéficiaires de ces modes d’accueil. Dans le cas particulier des enfants gardés par un(e) salarié(e) à domicile financé(e) par un complément de mode de garde en mode prestataire, les premiers travaux locaux sur l’usage de la prestation semblent indiquer qu’il s’agit d’une offre de garde pour un accueil complémentaire (accueil du soir), et non d’une offre pour un mode d’accueil principal. Pour prendre en compte ces éléments, a été retenu dans la détermination de la capacité d’accueil théorique le nombre d’enfants de moins de 3 ans bénéficiant uniquement d’un complément de mode de garde en mode prestataire pour un(e) salarié(e) à domicile. Enfin, le nombre de places chez les assistant(e)s maternel(le)s « réservées » aux enfants de moins de 3 ans n’est pas directement disponible. Il est obtenu en appliquant une clef de répartition sur le nombre de places total offertes par les assistant(e)s maternel(le)s calculé à partir de l’enquête PMI de la Drees et des données obtenues par l’Acoss à partir du dispositif Centre Pajemploi. Ces dernières permettent de recenser les assistant(e)s maternel(le)s en activité employé(e)s directement par des particuliers ou par une entreprise proposant ce type de service en mode prestataire. L’enquête PMI fournit la taille moyenne de l’agrément attribué aux assistant(e)s maternel(le)s. La combinaison de ces deux informations permet de connaître le nombre d’agréments délivrés dans chaque département par les services du conseil départemental pour l’ensemble des assistant(e)s maternel(le)s en activité et n’exerçant pas au sein d’une crèche familiale (une partie des agréments recensés peut être le fait de personnes qui se sont en réalité retirées du marché du travail et une autre partie est le fait d’assistant(e)s maternel(le)s déjà comptabilisé(e)s en accueil familial au sein des Eaje). La clef appliquée à ce nombre de places correspond à la part des cotisations sociales prises en charge par les Caf pour les enfants de moins de 3 ans dans le total des cotisations sociales prises en charge par les Caf pour les enfants effectivement gardés par les assistant(e)s maternel(le)s au 31 décembre de l’exercice. Elle est calculée – pour chaque département – à partir des données de la Cnaf disponibles sur les familles percevant un complément mode de garde pour l’emploi direct d’un(e) assistant(e) maternel(le) agréé(e). Le nombre de places d’accueil pour 100 enfants de moins de 3 ans pour l’exercice n est calculé en utilisant le nombre d’enfants de moins de 3 ans au 1er janvier n+1 estimé notamment pour les calculs de taux de scolarisation. La Cnaf a, à compter de l’exercice 2016, procédé à une refonte de ses chaînes de production de données statistiques sur les bénéficiaires de prestations légales. Il en résulte un recul d’observation différent (plus court ou plus long) que celui qui prévalait jusqu’alors. Cette évolution a un impact significatif sur les bénéficiaires du CMG de la Paje et induit une rupture de série à partir de 2016. Organisme responsable de la production de l’indicateur : Cnaf/Drees
 
 <!-- p. 31 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### 1.7.2. Disparités territoriales des modes d’accueil formels pour les enfants de moins de trois ans
 
@@ -1002,7 +977,6 @@ Les disparités constatées sur la carte départementale se retrouvent sur le d�
 En termes d’accueil collectif, la dispersion de la capacité d’accueil, par zone d’emploi, est plus importante que celle observée au niveau départemental. Les 50 zones d’emploi les moins bien couvertes affichent des taux inférieurs à 8 % alors que, à l’opposé, les 50 zones les mieux couvertes affichent des taux compris entre 20 et 38 %. De même, la dispersion du taux de couverture par les assistants maternels est importante. La capacité d’accueil pour
 
 <!-- p. 32 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 100 enfants de moins 3 ans par les assistants maternels varie de moins de 1 % dans les zones d’emploi les moins bien dotées à plus de 77 % pour la zone d’emploi la mieux dotée.
 
@@ -1019,7 +993,6 @@ Sources : Cnaf (FILEAS), Drees (enquête PMI), Acoss (CNTPAJE), CCMSA, MENESR-DE
 Sources : Cnaf (FILEAS-MTEAJE), Drees (enquête PMI), MENESR-DEPP et Insee. Champ : France entière, y compris places non financées par la prestation de service unique. Note : pour le détail de l’estimation, cf. encadré méthodologique du sous-indicateur n°1-7-1.
 
 <!-- p. 33 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Carte 3 ● Capacité théorique d’accueil des enfants de moins de 3 ans par les modes de garde « formels » pour 100 enfants de moins de 3 ans (en %), selon la zone d’emploi au 31 décembre 2016
 
@@ -1038,7 +1011,6 @@ Sources : Cnaf (Fileas-MTEAJE), MENESR-DEPP et Insee. Champ : France entière, h
 Note : pour le détail de l’estimation, cf. encadré méthodologique du sous-indicateur n°1-7-1.
 
 <!-- p. 34 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.8. Coût des différents modes de garde « formels » pour les finances publiques
 
@@ -1069,7 +1041,6 @@ Concernant les établissements d’accueil du jeune enfant (EAJE), la participat
 CAF peut être plus importante si un contrat « enfance et jeunesse » (CEJ) est signé entre les collectivités locales et la CAF pour la création de nouvelles places d’accueil. La CAF prend alors en charge 55% du coût résiduel de la place à la charge des collectivités locales. 5 Les CAF versent à la structure 66% du prix de revient de la place (dans la limite d’un plafond), déduction faite de la participation des familles. Ainsi, les CAF prennent en charge le coût financier de la modulation des tarifs suivant les revenus des familles.
 
 <!-- p. 35 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 CAF à l’EAJE mécaniquement plus importante (respectivement 46 % et 39 %). En 2018, hors contrat « enfance et jeunesse », la part des CAF dans le financement des EAJE varie de 23 % (couple avec 6 Smic) à 46 % (famille avec 1 Smic). Les collectivités locales assurent également une part importante du financement des places en accueil collectif : près de la moitié du coût mensuel total est
 
@@ -1196,7 +1167,6 @@ Etat* CAF RAC
 [^2]: 2 456 € 2 548 € 2 565 € 2 551 €
 
 <!-- p. 36 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### c. Garde à domicile partagée
 
@@ -1359,14 +1329,12 @@ Construction de l’indicateur : Les cas-types sont construits pour illustrer de
 - un couple dont les deux membres travaillent avec un enfant de moins de trois ans né après le 1er avril 2014 et avant le 1er avril 20181, pour lequel sont présentés 4 niveaux de revenus (1, 2, 4 et 6 Smic brut), en considérant que les revenus du couple se partagent à parts égales entre les 2 parents ; 1 Les modifications de plafonds de la PAJE intervenues pour les naissances postérieures au 01/04/2014 sont intégrées. En revanche, l’alignement des montants et des plafonds de ressources de l’allocation de base de la PAJE sur ceux du CF n’est pas intégré (naissances postérieures au 01/04/2018).
 
 <!-- p. 37 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - une famille monoparentale avec un enfant de moins de trois ans né après le 1er avril 2014 et avant le 1er avril 2018, pour laquelle on présente un niveau de revenus équivalent à 1 Smic brut. Ils décrivent les dépenses occasionnées par la garde à temps plein (soit 9 heures par jour et 18 jours par mois) de l’unique enfant au 1er juillet de l’année considérée pour les années 2014 à 2017, et, exceptionnellement, au 1er octobre pour l’année 20181, selon quatre modes de garde : assistant maternel, garde à domicile, garde à domicile partagée et accueil collectif en établissement d’accueil du jeune enfant. La garde à domicile partagée consiste à employer une personne qui garde deux enfants de familles différentes, le coût pour une famille correspond alors à un emploi à mi-temps. L’indicateur retrace, pour chaque mode de garde, l’évolution des coûts de la garde pris en charge par les différents financeurs publics : les CAF, l’Etat et les collectivités locales. Les participations financières estimées résultent de la prise en compte des montants du CMG de la PAJE pour l’ensemble de l’année en cours ainsi que des plafonds en vigueur au 1er janvier. Concernant les dispositifs fiscaux, on considère également par hypothèse que les familles sont éligibles au crédit d’impôt relatif à l’emploi d’une garde d’enfant à domicile et à la garde hors du domicile (assistant maternel et EAJE). Ainsi, le reste à charge correspondant à une garde utilisée l’année N inclut par anticipation l’avantage fiscal que le ménage obtient l’année N+1. Depuis le PQE annexé au PLFSS 2017, le calcul de la prise en charge publique du coût de la garde à domicile intègre la déduction forfaitaire de cotisations sociales entrée en vigueur en 2013. Cette déduction a été portée à 2€ par heure travaillée à compter du 1er décembre 2015 et porte sur la part des cotisations de Sécurité sociale non prise en charge par la branche famille. Source des données : La tarification des EAJE correspond au barème national des participations familiales fixé par la Cnaf et le prix plafond retenu pour le calcul de la PSU est celui applicable à un établissement d’accueil collectif dont le niveau de service se situe dans la catégorie 2 ou 3. Les salaires des assistants maternels et des personnes employées pour une garde à domicile sont estimés à partir du salaire horaire réel net moyen calculé par l’Acoss. Le prix de revient est calculé sur les équipements d’accueil collectif et de multi-accueil accueillant uniquement des enfants de moins de 3 ans en métropole, il tient compte de l’ensemble des heures payées par les parents. Les coûts des gardes peuvent ainsi être modifiés par rapport aux PQE annexés aux précédents PLSS, du fait de la mise à jour des séries de coût horaire moyen de l’accueil individuel (assistant maternel et salarié à domicile) et des prix de revient horaires des équipements d’accueil collectif. Organismes responsables de la production de l’indicateur : Cnaf/DSS cette date : la majoration de 30% du montant plafond de CMG pour les familles monoparentales et la suppression des cotisations salariales chômage.
 
 [^1]: 1 La simulation de la législation sociale en vigueur à compter du 1er octobre 2018 permet d’intégrer deux mesures importantes entrées en application à
 
 <!-- p. 38 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### 1.8.2. Au niveau macroéconomique
 
@@ -1385,7 +1353,6 @@ Pour les moins de 3 ans la branche Famille consacre un effort très important po
 Pour les enfants de trois à moins de six ans, l’accès à l’école préélémentaire structure largement les dépenses en montant et en type de financeur. En effet, la préscolarisation représente le poste budgétaire le plus important avec 14,9 Md€ financés à parts égales par l’Etat et les collectivités territoriales. Par ailleurs, les dépenses liées aux compléments de mode de garde de la Paje s’élèvent à 1,2 Md€. L’accueil de loisirs sans hébergement (220 M€) et les dépenses fiscales (308 M€) constituent respectivement 1,3 % et 1,9 % des dépenses pour cette tranche d’âge.
 
 <!-- p. 39 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p039-t066 pages=39 -->
 - **Titre** : Tableau 1 ● Dépenses en 2017 pour les modes de garde formels (en M€)
@@ -1428,7 +1395,6 @@ Préscolarisation (école maternelle) : ce chiffre est estimé à partir des don
 Réduction d’impôt pour emplois familiaux : ce montant est estimé en mobilisant deux sources d'informations. La première est constituée des données des Caf sur les montants de prise en charge par famille des cotisations sociales en cas de garde des enfants par un salarié à domicile. A partir de ces données, le reste à charge déclaré au fisc est recalculé. Cette méthode peut conduire à minorer les dépenses déclarées à l’administration fiscale dans le cas où le montant de prise en charge par la Caf atteint le plafond en vigueur. La seconde source d'informations est l’Enquête revenus fiscaux et sociaux 2014 qui permet de repérer les montants de dépenses liées à des emplois familiaux pour les parents bénéficiant d’un CMG pour une garde à domicile. Ces montants peuvent être majorés car en dehors de la garde des enfants, cette case de la déclaration fiscale peut contenir les dépenses liées à l'emploi de personnel d'entretien. En conséquence, on calcule le montant de la réduction ou du crédit d’impôt avec ces deux méthodes et on effectue la moyenne des deux. Organisme responsable de la production de l’indicateur : Cnaf
 
 <!-- p. 40 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.9. Nombre de bénéficiaires d’aides à la cessation ou la réduction d’activité professionnelle pour l’accueil d’un jeune enfant
 
@@ -1453,7 +1419,6 @@ et des contraintes des parents en matière de conciliation entre vie familiale e
 [^1]: 1 La Cnaf réalise une enquête sur l’évolution des attentes, des besoins
 
 <!-- p. 41 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 Avec la mise en place de la PAJE, la structure des familles ayant recours à la prestation a sensiblement évolué. A fin décembre 2017 les familles avec un seul enfant à charge constituent 10,2 % des bénéficiaires du CLCA/ PreParE. Les familles de deux enfants et plus dans lesquelles l’un des parents a cessé totalement son activité professionnelle, qui représentaient 72 % des utilisateurs de l’APE il y a onze ans, ne représentent plus que 45,6 % des bénéficiaires de ce types de prestation en 2017. Enfin, les familles de deux enfants et plus utilisant le CLCA/ PreParE à temps partiel constituent 42,1 % des bénéficiaires de la prestation en décembre 2017 contre 26 % treize ans plus tôt.
 
@@ -1482,7 +1447,6 @@ L’obligation de partage instaurée avec la mise en place de la PreParE à comp
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● CLCA/PreParE pour une activité réduite inférieure ou égale à 50%
 
@@ -1565,7 +1529,6 @@ Source : Cnaf fichier ALLSTAT FR2 – données des droits du mois. Champ : Franc
 - Nombre de versements par génération d’année de naissance du benjamin selon le mois et l’année de versement L’analyse par génération du nombre de versements d’un complément d’activité montre leur baisse pour les générations concernées par la PreParE. Dans le graphique ci-dessous, chaque courbe concerne une génération de familles ayant connu une naissance au cours d’une année civile N donnée (entre 2012 et 2017). Pour une génération, chaque point du graphique est égal au nombre de familles relevant du régime général ayant bénéficié d’un versement d’un complément d’activité de Clca/PreParE, du mois de janvier de l’année N au mois de décembre de l’année du troisième anniversaire de l’enfant (N+3). De façon schématique, pour les générations nées avant 2015, non concernées par la PreParE, le nombre de versements par mois a une forme en trapèze qui s’explique assez simplement : la première année les versements sont en hausse progressive au fur et à mesure des naissances de l’année, les deuxième et troisième années le nombre de versements se stabilise avec une légère décroissance liée aux sorties précoces du dispositif et la quatrième année correspond aux sorties progressives du dispositif du fait de l’atteinte de l’âge limite des 3 ans de l’enfant. Pour toutes les générations représentées, le recours au Clca/PreParE est en baisse d’une génération sur l’autre. Cet effet est particulièrement prononcé pour la génération 2015, première concernée par la mise en place de la PreParE. Il s’observe sur les deux premières années de versement pour lesquelles l’obligation de partage ne s’applique pas encore. Ainsi, fin décembre 2015, le nombre de versements pour les familles ayant accueilli un enfant en 2015 et relevant du régime général est en diminution de 15,9% par rapport au nombre de versements pour les familles ayant accueilli un enfant en 2014.
 
 <!-- p. 43 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 Par ailleurs, à partir de janvier 2017, date à laquelle l’obligation de partage commence à s’appliquer pour les enfants nés en janvier 2015, la baisse des versements s’accentue très fortement. Entre décembre 2016 et mai 2017, on constate une baisse de l’ordre de 40 000 versements pour la génération 2015 relevant du régime général largement supérieure à la baisse constatée un an auparavant pour la génération d’enfants nés en 2014. Nombre de versements par génération d’année de naissance du benjamin selon le  mois et l’année de versement
 
@@ -1574,7 +1537,6 @@ Champ : France entière, bénéficiaires du CLCA ou de la PreParE Source : Cnaf 
 - Précisions méthodologiques Construction de l’indicateur : L’indicateur consiste à dénombrer les bénéficiaires de l’APE, du CLCA, de la PreParE et du COLCA recensés par la Cnaf au 31 décembre de chaque année. La part des femmes correspond au rapport entre le nombre de femmes bénéficiaires d’un de ces dispositifs et le nombre de bénéficiaires total. Source des données : Les données sont issues du Fichier des Prestations Légales et d’Action Sociale (FILEAS) de la Cnaf. Le champ correspond au régime général. Il a été élargi aux allocataires de La Poste le 1er juillet 2004, à ceux de la Fonction Publique et de France Télécom le 1er janvier 2005, à ceux de l’Éducation nationale le 1er juillet 2006, aux agents de l’État en poste à l’étranger le 1er janvier 2010 et aux agents EDF en 2012. Organisme responsable de la production de l’indicateur : Cnaf
 
 <!-- p. 44 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.10. Proportion de femmes en emploi après un CLCA
 
@@ -1599,7 +1561,6 @@ La quasi-totalité (96 %) des sortants du CLCA à taux réduit, qui travaillaien
 Une analyse à plus long terme des trajectoires a notamment fourni des éléments complémentaires. Cette étude a notamment conclu que l’interruption d’activité s’accompagne d’effets négatifs sur la trajectoire des mères, même à long terme. Ces effets sont cependant plus faibles que ceux observés au moment des trois ans du benjamin. En outre, ce constat peut être relativisé puisque cet effet varie selon la nature et la durée de l’interruption. On retiendra notamment que s’arrêter en dehors d’un congé parental ou pendant trois ans ou plus augmente les risques que les mères soient ensuite inactives ou qu’elles connaissent une trajectoire précaire. À l’inverse, une interruption de moins d’un an dans le cadre d’un congé parental tend à augmenter légèrement la probabilité de connaître une trajectoire ascendante. Si le congé parental permet de limiter l’exclusion de l’emploi suite à une interruption d’activité, il n’empêche pas le risque de précarité des trajectoires professionnelles. Toujours selon cette étude, l’activité réduite n’a pas d’impact à long terme sur la probabilité d’être en emploi. Avoir été en congé parental à temps partiel a même un effet positif sur la probabilité d’être en emploi en 2010, et notamment en emploi stable.
 
 <!-- p. 45 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p045-t054 pages=45 -->
 - **Titre** : Tableau 1 ● Proportion de bénéficiaires en emploi après un CLCA
@@ -1617,7 +1578,6 @@ Une analyse à plus long terme des trajectoires a notamment fourni des élément
 - Précisions méthodologiques Source des données : Les données concernant les sortants du CLCA sont issues d’une enquête, que la Drees a mené en collaboration avec la Cnaf en avril-mai 2010, auprès des bénéficiaires sortis du CLCA entre août et octobre 2009. 3 500 allocataires de la Cnaf qui avaient perçu le CLCA en juillet 2009 mais ne le percevaient plus en octobre 2009 ont été interrogés sur leurs situations professionnelles avant, pendant et après la période de perception du CLCA. Le repérage des situations d’emploi se fonde sur certains concepts définis ci-dessous (travailler, situations professionnelles juste avant le CLCA et quelques mois après le CLCA). Les bénéficiaires du COLCA ne sont pas concernés par cette enquête. Les résultats présentés dans cet indicateur sont uniquement valables sur la population des sortants du CLCA entre août et octobre 2009 et ne peuvent être extrapolés à une autre population de sortants. En effet, les dates d’entrée et de sortie du dispositif pourraient influer fortement le retour sur le marché du travail du fait des effets de la conjoncture économique notamment. Définitions : Travailler : sont considérées comme exerçant une activité professionnelle les personnes qui, à la question « Travaillez-vous ? » disent spontanément qu’elles travaillent, sont en congé maternité, en congé annuel, en RTT (réduction du temps de travail) ou en arrêt maladie (moins de 6 mois). Pour les personnes en congé, il leur a été demandé de décrire leur situation professionnelle immédiatement avant leur congé. Situation professionnelle quelques mois après la sortie : il s’agit de la situation 6 à 9 mois après la sortie du CLCA. Situation professionnelle juste avant le CLCA : les sortants déclarant travailler le mois précédant le début de la perception du CLCA et ceux ayant arrêté leur activité professionnelle 4 mois ou moins avant cette date sont considérés comme travaillant « juste avant » l’entrée dans le CLCA. À l’inverse, ceux qui ont arrêté de travailler 5 mois ou plus avant le début du CLCA sont considérés comme ne travaillant pas « juste avant » l’entrée dans le CLCA. Congé parental d’éducation total : le congé parental d’éducation offre le droit aux parents d’enfants de moins de 3 ans de cesser leur activité professionnelle pour s’occuper de leurs enfants sans rompre leur contrat de travail. Ils ont l’assurance de retrouver leur emploi ou un emploi similaire dans la même entreprise ou administration à la fin du congé parental. Pour aller plus loin : Les travaux du Credoc et de la Cnaf permettent de compléter l’analyse. Le Credoc a mené en 2010 une étude portant sur les trajectoires professionnelles des mères selon qu’elles aient ou non interrompu leur activité professionnelle, en bénéficiant ou non d’un congé parental (le repérage des bénéficiaires d’une prestation du type du CLCA n’est toutefois pas possible dans cette enquête). L’objectif est d’analyser les trajectoires professionnelles des mères en examinant leurs situations professionnelles à quatre étapes clefs : la naissance de leur aîné, la naissance de leur benjamin, les 3 ans de leur benjamin et les 12 ans de leur benjamin. Il s’agit d’une enquête téléphonique mise en œuvre en 2010 auprès de 3 000 mères ayant au moins deux enfants et dont le benjamin était âgé de 12 ans. Organisme responsable de la production de l’indicateur : Drees
 
 <!-- p. 46 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.11. Protection sociale et gains à l’emploi
 
@@ -1648,7 +1608,6 @@ Pour les couples avec 2 enfants, on observe que le niveau de vie est plus faible
 Les familles avec trois enfants et plus, âgés de plus de 3 ans bénéficient du complément familial, versé sous condition de ressources. Depuis 2014, un complément familial majoré a été introduit pour les familles les plus modestes portant le montant total de la prestation (base et majoration) à 256,09€ à partir d’avril 2018. La majoration n’est pas déduite du RSA, ni de la prime d’activité.
 
 <!-- p. 47 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### Gains à l’emploi
 
@@ -1663,7 +1622,6 @@ Graphique 1 ● Personne seule Graphique 2 ● Couple avec 2 enfants de 11 à 14
 Source : cas-types, barèmes juillet 2018, calculs Cnaf. Notes de lecture : dans le cas-type relatif à un couple avec deux enfants, il est supposé qu’il y a un seul travailleur pour un revenu d’activité allant jusqu’à 100 % du Smic. Au-delà, l’un des conjoints perçoit le Smic à temps plein et l’autre le différentiel de revenu salarial. Pour un revenu salarial de 50 % du Smic, une personne seule perçoit 213 € d’aides au logement (18 % du Smic), et peut bénéficier de la prime d’activité pour un montant de 242 € (20 % du Smic). Au total, son niveau de vie atteint 88 % du Smic. Remarque : Le couple avec 2 enfants de 2 et 4 ans bénéficie de la PreParE, cette prestation minore le montant de Prime d’Activité versé qui devient nul quand les revenus du couple sont compris entre 58% et 180% Smic. Lorsque le couple allocataire n’est plus éligible à la PreParE (au delà de 180% smic), il perçoit à nouveau la Prime d’Activité dont le montant diminue progressivement jusqu’a la sortie du dispositif à 208% du Smic.
 
 <!-- p. 48 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p048-t093 pages=48 -->
 - **Titre** : Tableau 1 ● Niveau de vie des familles en pourcentage du Smic en fonction de leur revenu salarial et de leur recours au RSA activité
@@ -1689,7 +1647,6 @@ Source : cas-types, barèmes juillet 2018, calculs Cnaf. Notes de lecture : dans
 Construction de l’indicateur : Le niveau de vie est le revenu disponible par unité de consommation (ou par équivalent adulte). Les unités de consommation sont définies par l’échelle d’équivalence de l’OCDE qui retient la pondération suivante : 1 unité pour le premier adulte, 0,5 unité pour les autres personnes de 14 ans ou plus et 0,3 unité pour les enfants âgés de moins de 14 ans. Les barèmes du RSA et de la prime d’activité reposent sur une échelle d’équivalence implicite différente de l’échelle de l’OCDE. Pour le RSA et la prime d’activité non majorés, la pondération est la suivante : 1 unité pour le premier adulte, 0,5 unité pour la deuxième personne (conjoint ou premier enfant d’une famille monoparentale quel que soit son âge), 0,3 unité pour le deuxième enfant quel que soit son âge, 0,4 unité pour les enfants à partir du troisième. Pour le RSA et la prime d’activité majorés, on compte 1,28 unité pour une femme enceinte sans enfant et 0,43 unité par enfant quel que soit leur rang. Hypothèses pour les cas-types : Les cas types sont réalisés à partir du barème en vigueur en juillet 2018. Pour les couples, on suppose que de 0 à 1 Smic, il y a un seul salarié dans le couple puis qu’il y a un conjoint au Smic à temps plein et l’autre à 0,5 ou 1 Smic. En conséquence, pour le cas-type avec PreParE, de 0 à 1 Smic, le conjoint qui ne travaille pas perçoit la PreParE à taux plein, et jusqu’à 1,8 Smic le conjoint qui travaille à temps partiel perçoit la PreParE à taux partiel correspondant à sa quotité travaillée. En outre, pour l’attribution de l’allocation de rentrée scolaire, on affecte le montant intermédiaire de cette prestation correspondant aux enfants de 11 à 14 ans. La réforme d’alignement des montants et des plafonds de l’allocation de base de la Paje sur ceux du complément familial est appliquée pour tous les cas-types dans lesquels un enfant a moins de 3 ans bien que, dans la législation, cette réforme ne concernent que les enfants nés à compter d’avril 2018. Organisme responsable de la production de l’indicateur : Cnaf
 
 <!-- p. 49 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.12. Dispositifs et actions de soutien à la parentalité, répartition territoriale
 
@@ -1720,7 +1677,6 @@ Le CLAS est un dispositif partenarial, qui propose aux enfants et aux jeunes hor
 Sur l’année scolaire 2016-2017, environ 3 100 structures portent un CLAS. Elles ont touché 133 600 familles et 180 000 enfants ou jeunes qui ont été recensés comme ayant participé à une action CLAS (cf. tableau 3). En 2015-2016, 2,1 % des enfants ou jeunes de 6 à 17 ans ont participé à une action du Clas. Le CLAS touche en majorité des écoliers (57 %). Lors des séances du CLAS, l’aide au travail scolaire et l’aide méthodologique sont des activités incontournables.
 
 <!-- p. 50 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p050-t066 pages=50 -->
 - **Titre** : Tableau 1 ● Dépenses de la branche Famille selon le dispositif de soutien à la parentalité (en millions d’euros
@@ -1759,7 +1715,6 @@ Source : Cnaf, questionnaire annuel d’activité.
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 Elles sont présentes à chaque séance respectivement dans 8 structures sur 10 et dans 7 structures sur 10. Les jeux éducatifs et les activités culturelles ou artistiques sont présentes au moins plusieurs fois par mois dans les trois quarts des structures. Au cours de l’année scolaire 2016-2017, des actions CLAS ont été conduites dans 1 550 communes. Pour les deux tiers des actions, l’essentiel des familles bénéficiaires résidait dans un quartier prioritaire (QPV).
 
@@ -1813,7 +1768,6 @@ Source : Cnaf questionnaire annuel d’activité
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Précisions méthodologiques
 
@@ -1824,7 +1778,6 @@ Dans le cadre de son soutien au développement à la parentalité la branche fam
 # 2. OBJECTIFS / RESULTATS
 
 <!-- p. 55 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 <!-- tableau id=p055-t117 pages=55 -->
 - **Titre** : LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
@@ -1882,7 +1835,6 @@ Dans le cadre de son soutien au développement à la parentalité la branche fam
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Objectif n°1 : Contribuer à la compensation financière des charges de familles 2.1. Niveau de vie médian avant et après impôt sur le revenu, prestations familiales, aides au logement, minima sociaux et prime d’activité, en fonction de la configuration familiale
 
@@ -1967,7 +1919,6 @@ Pour les couples sans enfant, la baisse du niveau de vie médian liée à l’im
 En ce qui concerne le quotient familial, l’avantage maximal tiré de la prise en compte des enfants à charge via ce mécanisme est passé de 2 336 euros par demi-part fiscale en 2012 à 1 500 euros en 2014 suite aux abaissements successifs de son plafond. En 2017, il s’élève à 1 512 euros en raison de l’actualisation des barèmes de l’impôt sur l’inflation.
 
 <!-- p. 57 -->
-<!-- entete-page: Objectif n°1 : Contribuer à la compensation financière des charges de familles 2 • Objectifs / Résultats -->
 
 Les prestations familiales réduisent les disparités de niveaux de vie entre les différents types de famille. La redistribution horizontale (des ménages sans enfant vers les familles) est marquée. Les prestations familiales permettent en effet aux familles d’accroître leur niveau de vie et cette augmentation est d’autant plus forte qu’il y a beaucoup d’enfants dans la famille. Ainsi par exemple, un couple avec un enfant à charge voit le niveau de vie médian de sa catégorie augmenter de 4,9 % du fait des prestations familiales, alors que l’augmentation atteint 24 % pour les couples ayant au moins trois enfants. Les familles monoparentales voient leur niveau de vie augmenter de manière encore plus importante : les prestations familiales augmentent ainsi de 31 % le niveau de vie médian des parents isolés avec deux enfants ou plus. L’impact des prestations familiales sur la réduction des écarts de niveau de vie apparaît donc plus important pour les familles nombreuses et pour les familles monoparentales. Depuis 2015, le montant des allocations familiales est modulé en fonction des ressources des familles : à nombre d’enfants égal, les familles ne perçoivent plus le même montant selon leur revenu. Pour les familles avec deux enfants à charge, les allocations familiales sont, en 2017, réduites de moitié quand les ressources annuelles dépassent 67 407 euros et divisées par quatre au-delà de 89 847 euros.
 
@@ -1990,14 +1941,12 @@ Précisions méthodologiques Le tableau présente différentes définitions des 
 L'effet du quotient familial calculé ici correspond à l'impact de l'attribution de demi-parts ou parts fiscales liées à la présence d’enfants à charge dans le foyer fiscal, ainsi que l'attribution de demi-parts fiscales liées à des situations familiales particulières (vivre seul et avoir un enfant décédé après l'âge de 16 ans, vivre seul et avoir élevé un enfant en étant seul pendant au moins 5 ans…). Cet avantage peut aussi concerner des enfants fiscalement rattachés mais non présents dans le ménage. Cela explique que l’on observe un léger effet du quotient familial sur le niveau de vie des familles sans enfant, notamment des personnes seules. Par convention, cet effet est calculé sans tenir compte des parts fiscales liées aux situations d’invalidité.
 
 <!-- p. 58 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Le type de famille retenu est celui au sens des prestations familiales. Un couple est formé de deux conjoints, mariés ou non, et cohabitant. Les enfants sont les enfants à charge de moins de 21 ans. Les ménages ne correspondant pas à cette typologie (notamment ceux avec enfants de 21 ans ou plus), dits « complexes », ne sont pas traités ici.
 
 Par définition, les prestations familiales (cf. indicateur de cadrage n° 5) sont destinées aux seules familles et visent à compenser en partie les charges liées à l’entretien et à l’éducation des enfants. Les prestations familiales comprennent des prestations attribuées sans conditions de ressources (allocations familiales - AF -, allocation de soutien familial - ASF -, allocation d’éducation de l’enfant handicapé - AEEH -, prestation partagée d’éducation de l’enfant – PreParE –, complément de libre choix du mode de garde) et des prestations versées sous conditions de ressources (complément familial - CF -, allocation de base et prime à la naissance ou à l’adoption de la prestation d’accueil du jeune enfant – PAJE- , allocation de rentrée scolaire – ARS -, bourses de l’enseignement du second degré). Les minima sociaux (revenu de solidarité active – RSA –, allocation de solidarité aux personnes âgées - ASPA -, allocation supplémentaire d’invalidité - ASI -, allocation aux adultes handicapés - AAH - et ses compléments), la prime d’activité et les aides au logement à destination des locataires et des accédants à la propriété ne sont pas uniquement destinés aux ménages avec enfants mais comportent, dans leurs barèmes, une forte dimension familiale. Il est donc utile d’étudier l’impact de ces transferts sur le niveau de vie des ménages, même si la composante liée aux seules charges de famille ne peut être isolée ici.
 
 <!-- p. 59 -->
-<!-- entete-page: Objectif n°2 : Aider les familles vulnérables 2 • Objectifs / Résultats -->
 
 Objectif n°2 : Aider les familles vulnérables 2.2. Impact redistributif du quotient familial, des prestations familiales, des minima sociaux, de la prime d’activité et des allocations logement pour des ménages de même composition familiale
 
@@ -2036,7 +1985,6 @@ Avant impôt sur le revenu et prestations sociales, les inégalités de niveau d
 En intégrant l’impôt sur le revenu, les écarts de niveaux de vie au sein des ménages de même composition familiale ne se réduisent que modestement, le mécanisme du quotient familial jouant toujours dans le sens d’une stabilité ou d’un accroissement des disparités de niveaux de vie, malgré les abaissements de son plafond réalisés en 2013 et 2014. En particulier, l’attribution d’une demi-part fiscale supplémentaire à partir du troisième enfant atténue l’effet redistributif de l’impôt sur le revenu pour les familles nombreuses.
 
 <!-- p. 60 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 L’incidence de la prise en compte des prestations familiales est en revanche plus importante en termes de redistribution. Au total, pour les couples avec trois enfants ou plus, le rapport interdécile des niveaux de vie passe de 8,6 avant impôt et prestations familiales à 4,2 après, du fait notamment du complément familial. Après prise en compte de la prime d’activité, des minimas sociaux et des aides personnelles au logement, le rapport s’établit à 3,1, soit un niveau proche de celui observé pour les couples avec 1 ou 2 enfants.
 
@@ -2049,7 +1997,6 @@ Précisions méthodologiques L’analyse porte sur les ménages ordinaires dont 
 Pour rendre compte de la situation initiale du ménage, avant le bénéfice éventuel des transferts monétaires liés à la politique familiale, est retenu ici le revenu net des cotisations et des contributions sociales (CSG, CRDS…). Le champ de la politique familiale est entendu dans un sens assez large puisqu’il comprend l’ensemble des prestations familiales (y compris les aides à la garde et les bourses du second degré), les minima sociaux, la prime d’activité, les aides personnelles au logement ainsi que le quotient familial.
 
 <!-- p. 61 -->
-<!-- entete-page: Objectif n°2 : Aider les familles vulnérables 2 • Objectifs / Résultats -->
 
 ### 2.3. Nombre d’enfants âgés de moins de 18 ans vivant dans des familles dont les ressources sont inférieures au seuil de pauvreté
 
@@ -2085,7 +2032,6 @@ Enfin, le taux de pauvreté des enfants dont l’un des deux parents au moins es
 Le taux de pauvreté des enfants âgés de moins de 18 ans en France est inférieur à la moyenne des pays de l’Union européenne1. Les pays du sud et de l’est de l’Europe ont en moyenne des taux de pauvreté infantile plus élevés que les pays du nord et de l’ouest, traduisant en cela de fortes disparités. Dans la majorité des pays, à l’exception de six pays (Allemagne, Finlande, Danemark, Estonie, Lettonie et Slovénie), ce taux de pauvreté infantile est superieur à celui de l’ensemble de la population. La Roumanie se distingue par des taux de pauvreté infantile et de l’ensemble de la population particulièrement élevés, ainsi qu’un important écart entre ces derniers. 1 Source : Eurostat, EU-SILC 2016 (revenus 2015)
 
 <!-- p. 62 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Graphique 1 ● Taux et intensité de la pauvreté selon la configuration familiale
 
@@ -2166,7 +2112,6 @@ La pauvreté en conditions de vie, appelée également material deprivation (pri
 Précisions méthodologiques L’indicateur du taux de pauvreté monétaire est calculé à partir des données de l’enquête Revenus fiscaux et sociaux élaborées par l’Institut national de la statistique et des études économique (Insee), la Direction générale des finances publiques (DGFiP), la Caisse nationale des allocations familiales (Cnaf), la Caisse nationale d’assurance vieillesse (Cnav) et la Caisse centrale de la mutualité agricole (CCMSA). Le champ retenu est celui des personnes vivant dans des ménages dont le revenu est non nul, et dont la personne de référence n’est pas étudiante. La série d’enquêtes réalisée à compter de 2006 (et rétropolée sur les années antérieures) repose sur un appariement des données relatives aux allocations versées par la Cnaf et la CCMSA, des données fiscales et des revenus du patrimoine par imputation à partir des informations contenues dans l’enquête « Patrimoine 2010 » réalisée par l’Insee. L’indicateur de pauvreté en conditions de vie est mesuré à partir de l’enquête statistique sur les ressources et conditions de vie (dispositif SRCV).
 
 <!-- p. 63 -->
-<!-- entete-page: Objectif n°2 : Aider les familles vulnérables 2 • Objectifs / Résultats -->
 
 ### 2.4. Impact des prestations familiales, des minima sociaux, de la prime d’activité et des aides au logement sur le taux de la pauvreté monétaire des enfants, en fonction de la configuration familiale
 
@@ -2196,7 +2141,6 @@ Enfin, ajoutées au RSA, les aides au logement ont un impact non négligeable à
 Construction de l’indicateur Les données présentées ci-dessus ont été estimées à l’aide du modèle de microsimulation Ines, géré conjointement par la Drees, l’Insee et la Cnaf. Les barèmes de la législation 2017 ont été appliqués à une population représentative, à cette date, des ménages ordinaires en France métropolitaine. Le modèle Ines est adossé aux enquêtes Revenus fiscaux et sociaux (ERFS) réalisées par l’Insee, la DGFiP, la Cnaf, la Cnav et la MSA, qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales et sociales. Il s’agit ici de l’ERFS 2015 actualisée pour l’année 2017. Pour l’analyse par configuration familiale, les enfants à charge sont définis au sens de la Cnaf : ils sont âgés de moins de 21 ans (âge limite pour le complément familial et les aides au logement) et ne doivent pas percevoir un salaire supérieur à 55 % du Smic. Les enfants vivant dans des ménages « complexes » (notamment ceux avec enfants de 21 ans ou plus), sont pris en compte dans la rubrique ‘Ensemble’ uniquement. Le niveau des taux de pauvreté qui en découle diffère donc légèrement de celui présenté à l’indicateur n° 2-3. Cependant, cet indicateur a un objet différent du précédent puisqu’il cherche à évaluer l’impact de chaque transfert sur le taux de pauvreté. A cet égard, le choix de la distribution des revenus de référence a relativement peu d’impact.
 
 <!-- p. 64 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Précisions méthodologiques Le seuil de pauvreté monétaire est défini au niveau européen à 60 % du niveau de vie médian de l’ensemble des personnes. Le niveau de vie médian est le niveau de vie après transferts qui partage la population en deux : la moitié des personnes dispose d’un niveau de vie inférieur au niveau de vie médian et l’autre moitié dispose d’un niveau de vie supérieur.
 
@@ -2213,7 +2157,6 @@ Le type de famille retenu est celui au sens des prestations familiales. Un coupl
 Le champ de la politique familiale comprend ici l’ensemble des prestations familiales, des minima sociaux, de la prime d’activité et des aides personnelles au logement, mais ne tient pas compte de l’impôt sur le revenu. Par définition, les prestations familiales sont destinées aux seules familles et visent à compenser en partie les charges liées à l’entretien et à l’éducation des enfants. Les prestations familiales comprennent des prestations attribuées sans conditions de ressources (AF, ASF, AEEH, PreParE, complément de libre choix du mode de garde) et des prestations versées sous conditions de ressources (CF, allocation de base et prime à la naissance ou à l’adoption de la Paje, ARS, bourses de l’enseignement du second degré). Les minima sociaux (RSA, AAH et ses compléments), la prime d’activité et les aides au logement à destination des locataires ou des accédants à la propriété ne sont pas uniquement destinés aux ménages avec enfants mais comportent, dans leurs barèmes, une dimension fortement familialisée. Il est donc utile d’étudier l’impact de ces transferts sur le niveau de vie des ménages, même si la composante liée aux seules charges de famille ne peut être isolée ici.
 
 <!-- p. 65 -->
-<!-- entete-page: Objectif n°2 : Aider les familles vulnérables 2 • Objectifs / Résultats -->
 
 ### 2.5. Taux d’effort médian des ménages titulaires d’une allocation logement, en fonction de la configuration familiale, du type de parc et du montant du loyer
 
@@ -2256,7 +2199,6 @@ Les allocations logement conduisent à une forte baisse du taux d’effort médi
 La contribution des aides au logement à la réduction du taux d’effort est plus élevée pour les familles monoparentales que pour les couples avec enfants. Cela s’explique par le fait que les barèmes de loyers plafonds et de charges sont identiques pour les familles monoparentales et pour les couples dès lors qu’un ou plusieurs enfants sont présents dans le ménage. En outre, les familles monoparentales, du fait de ressources moins élevées ou d’un accès plus large au parc de logements publics, s’acquittent de loyers moins élevés que les couples, ce qui se traduit par une plus forte diminution de leur taux d’effort médian.
 
 <!-- p. 66 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Dans le parc locatif privé, après déduction de l’aide au logement, le reste de loyer à payer représente près du quart du budget (25,8 %), prestations familiales incluses. Il est plus de deux fois plus élevé que dans le parc public (11,9 %). Cet écart traduit essentiellement des loyers nettement plus élevés dans le secteur privé non compensés par le barème des aides au logement. En effet, au delà d'un certain seuil de loyer, dont le barème dépend de la zone géographique (3 zones différentes sur l'ensemble du territoire) et de la configuration familiale, l'aide au logement n'est plus calculée à partir du loyer réellement acquitté mais à partir de ce seuil (loyer plafond). Plus de 3 foyers allocataires sur 4 s'acquittent d'un loyer supérieur au montant plafonné, avec une répartition inégale selon le type de parc. Dans le parc social, un peu plus d'1 foyer allocataire sur 2 paie un loyer supérieur au montant plafonné. Dans le parc privé, près de 9 foyers sur 10 sont dans cette situation.
 
@@ -2281,7 +2223,6 @@ Les revenus et les charges forfaitaires sont déterminés comme suit :
 -en l’absence d’information sur les charges réelles, on calcule des charges forfaitaires correspondant au barème des allocations logement.
 
 <!-- p. 67 -->
-<!-- entete-page: Objectif n°2 : Aider les familles vulnérables 2 • Objectifs / Résultats -->
 
 ### 2.6. Améliorer le recouvrement des pensions alimentaires
 
@@ -2305,7 +2246,6 @@ L’amélioration du recouvrement peut se mesurer sous deux angles. Le premier c
 Au moment de la création de la Gipa en octobre 2014, la procédure du paiement direct a connu deux changements importants. D’un côté, la période d’impayés couverte par le paiement direct a été étendue de six mois à deux ans. De l’autre, les organismes gérant le recouvrement n’ont plus eu à gérer deux procédures pour couvrir les 24 mois d’impayés (passer d’un paiement direct pour les six premiers mois d’arriérés à une saisie sur rémunération pour les autres mois dus) mais une seule. Ces changements ont accru la performance du paiement direct en montant recouvré mais non en proportion du montant à recouvrer.
 
 <!-- p. 68 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Dans la mesure où la part des procédures en paiement direct dans l’ensemble des procédures actives s’est accrue depuis 2014, cela se traduit par une progression du taux de recouvrement global pour les organismes débiteurs des prestations familiales même si le taux de recouvrement s’est un peu dégradé en 2017 sur ce type de procédures. Selon les donnnées de la Cnaf1, pour les caisses relevant de la Gipa ce taux était de 43 % sur le dernier trimestre 2014, puis de 59 % au premier trimestre 2016, et il atteint 62,5 % sur le champ France entière pour l’ensemble de l’année 2017 (cf. tableau 1).
 
@@ -2333,7 +2273,6 @@ n°167. 2 Source : Auvigne F. et al. (2016). « Création d’une agence de reco
 [^1]: 1 Source ; Cnaf (2016), « La garantie contre les impayés de pensions alimentaires : un bilan de l’expérimentation (octobre 2014-mars 2016), e-ssentiel,
 
 <!-- p. 69 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 Objectif n°3 : Concilier vie familiale et vie professionnelle 2.7. Taux d’occupation des établissements d’accueil pour jeunes enfants
 
@@ -2365,12 +2304,10 @@ Construction de l’indicateur Le taux d’occupation correspond au nombre d’a
 Précisions méthodologiques La notion d'actes théoriques correspond au volume d'heures maximum que les structures sont susceptibles de proposer au regard de leur capacité agréée, et de leur amplitude d'ouverture annuelle. Dans les faits, il s’agit d’un seuil maximum potentiel, puisque les établissements d’accueil du jeune enfant (EAJE) ne fonctionnent jamais au maximum de leur capacité (disponibilité des personnels, concentration de la demande sur certaines plages horaires).
 
 <!-- p. 70 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Cette amplitude d’ouverture annuelle ne doit pas être confondue avec la durée d’accueil d’un enfant à temps plein. En effet, une hypothèse raisonnable est de supposer que cette durée s’établit à 1 944 heures par an (9 heures par jour sur 18 jours par mois, en moyenne). C’est cette hypothèse qui est utilisée dans les cas-types du sous-indicateur 1.8.1 de la partie portant sur les données de cadrage. La durée d’accueil ainsi calculée est donc très inférieure à l’amplitude ici retenue, puisque l’équipement peut être ouvert même quand l’enfant accueilli à temps plein est absent : soit parce que l’équipement a une plage d’ouverture journalière supérieure au temps de garde de l’enfant, soit parce que l’équipement a une plage d’ouverture annuelle supérieure au nombre de jours de présence de l’enfant (cas des congés de ses parents notamment).
 
 <!-- p. 71 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 ### 2.8. Suivi du développement de la garde collective et individuelle d'enfants de moins de 3 ans sur la période 2013-2017
 
@@ -2405,7 +2342,6 @@ La troisième composante de la création nette de solutions d'accueil en collect
 Enfin, la dernière contribution à la création de solutions d'accueil en EAJE est liée à l’augmentation de la fréquentation en équipement relevant de la prestation de service unique, ce qui correspond à l’amélioration du taux d’occupation des places existantes et conduit à comptabiliser des équivalents places. L'augmentation de la fréquentation par place (AFP)
 
 <!-- p. 72 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 résulte de l'accroissement du taux d'occupation et de l’assouplissement des normes en structures collectives. Concrètement, cela peut se traduire de deux manières : soit, à amplitude d’ouverture égale et à un nombre de places égal, par une augmentation du taux d’occupation des places (un même enfant occupe sa place plus longtemps ou plusieurs enfants occupent la même place à des heures différentes), soit, à nombre de places égal, par une augmentation de l’amplitude d’ouverture journalière ou annuelle de la structure (de ce fait, un même enfant peut être accueilli plus longtemps ou de nouveaux enfants peuvent bénéficier d’heures d’accueil). Cette stratégie d’optimisation porte sur les anciennes places qui ont achevé leur phase de montée en charge et sur les places qui ont ouvert l’année précédente et achèvent leur montée en charge. Ce volume d’heures supplémentaires facturées permet de calculer des « équivalents places ». Ainsi, au sein de l’objectif des 100 000 solutions d’accueil collectif supplémentaires indiqué dans la COG 2013-2017, 34 000 doivent correspondre à des équivalents places. Le taux de réalisation de cet axe du développement pour ces cinq années est de 18 %.
 
@@ -2434,14 +2370,12 @@ Plusieurs différences existent :
 -D’abord de définition : solution et place sont deux concepts distincts. Les indicateurs de capacité (places) d’accueil s’intéressent aux nombre de places physiques disponibles à un instant donné. Pour l’accueil collectif, la solution d’accueil intègre également les efforts d’optimisation de l’utilisation des places qui sont réalisés par les gestionnaires. A nombre de places physiques donné, si un équipement parvient à occuper son parc davantage d’heures, cet effort se traduira par des solutions d’accueil supplémentaires. A contrario, si l’usage des places diminue – du fait par exemple de la conjoncture économique – le nombre de solutions d’accueil s’en trouvera diminué. Du côté de l’accueil individuel, une solution d’accueil est égale à un enfant gardé : elle fait donc référence à l’usage exclusivement et non à l’offre.
 
 <!-- p. 73 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 -Ensuite de champ : les indicateurs de capacités d’accueil intègrent les places non financées par la prestation de service (crèches de personnel exclusivement, micro-crèches PAJE), les salariés à domicile, les données du régime agricole. Les cibles décrites ici en matière de solution d’accueil ont un champ plus restreint. Ainsi, pour l’accueil collectif, le champ retenu ici est celui des places financées en fonctionnement par une prestation de service enfance 0-6 ans (champ de la table MTEAJE) ou par un CMG pour les micro-crèches PAJE. En 2015, ceci conduit à un écart entre le nombre de places nettes créées indiqué dans l’indicateur 7.1 et celui restitué dans la première et la dernière ligne du tableau du présent indicateur. En effet, les structures déjà existantes qui ont rejoint cette année le champ des financements de la branche Famille (3 500 places de l’Assistante publique des hôpitaux de Paris) sont comptabilisées dans le présent indicateur puisqu’elles relèvent désormais de la prestation de service unique et auront un impact sur les financements en action sociale. Par contre, elles n’apparaissent pas dans l’indicateur 7.1 comme de nouvelles places, car cet indicateur fait abstraction des financements pour se concentrer sur l’offre globale disponible : ces places sont donc comptabilisées depuis leur ouverture. Il faut noter que ce phénomène existe chaque année mais qu’il a été particulièrement marqué en 2015.
 
 -Enfin de sources : concernant l’accueil individuel, l’indicateur suit des enfants effectivement gardés par un assistant maternel alors que la capacité d’accueil mesure le nombre de places offertes par cette profession, que ces places soient utilisées ou non, qu’elles soient fréquentées par un ou plusieurs enfants (cf. l’encadré méthodologique de l’indicateur de cadrage 7.1). Ainsi, les données diffèrent de celles sur les places potentielles de l’indicateur de cadrage n° 7 puisqu’elles portent sur l’usage des places et non sur l’offre précisément.
 
 <!-- p. 74 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 #### 2.8.2. Part des enfants en situation de pauvreté fréquentant les établissements d’accueil du jeune enfant
 
@@ -2483,7 +2417,6 @@ La branche famille a construit un système d’information statistique, en s’a
 Sur le territoire « Filoue » en 2015, 52,6 % des familles ayant un enfant en EAJE sont des couples biactifs. Les familles monoparentales (actives occupés et au chômage ou inactives) représentent 16,4% du total (cf. tableau 1). Sur l’ensemble du territoire « Filoue », 19,5 % des familles ayant eu recours à un EAJE sont en situation de fragilité, c’est-à-dire avec un revenu par unité de consommation (Ruc) inférieur au seuil de bas revenu. Cette proportion est supérieure pour les communes peu denses et à Paris (respectivement 22,4 % et 20,5 %). C’est dans les communes les plus densément peuplées que la part des familles « Filoue » bénéficiant des prestations de garde est la plus élevée : 37,0 % pour le CLCA (ou PrePare) (taux plein et réduit confondus), et 20,7 % pour le Complément mode de garde (CMG). Pour ces communes, bien couvertes par « Filoue », les EAJE accueillent une proportion significative d’enfants appartenant à des familles précaires – bénéficiaires d’un minimum social, et/ou dont les ressources sont inférieures au seuil de bas revenu. Cependant, les proportions sont moindres que leur représentation dans la population totale de ces mêmes localités (19,5 % de bas revenus en EAJE vs 27 % dans la population). Ceci demeure vrai dans les analyses fournies pour toutes les tailles de communes des structures même si les écarts observés sont variables.
 
 <!-- p. 75 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 Comparativement à l’ensemble des familles ayant un enfant de moins de 6 ans et résidant dans ces mêmes communes, la population des familles connues dans « Filoue » perçoit plus fréquemment des prestations familiales (99,7% contre 94,8%) et du C(o)lca ou PreParE (21,5% contre 11,3%) (cf. tableau 2). En cohérence avec leur choix de se tourner vers un accueil collectif pour leur(s) enfant(s), ces familles bénéficient moins souvent d’un CMG. Il faut toutefois noter que dans 15,6 % des cas, les familles cumulent une place en EAJE et un droit au CMG ce qui traduit probablement des organisations familiales complexes en matière d’accueil du jeune enfant. Enfin, elle sont moins fréquemment titulaire d’un revenu garanti ou d’une aide au logement, et elles disposent moins souvent d’un revenu par unité de consommation (Ruc) inférieur au seuil de bas revenu.
 
@@ -2509,14 +2442,12 @@ Comparativement à l’ensemble des familles ayant un enfant de moins de 6 ans e
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 L’expérimentation de ce dispositif a débuté en 2014 sur quatre départements, sur les données 2013. En 2016, pour la troisième année (concernant les données 2015), le recueil a été étendu à 10 départements. Pour chaque enfant, les données requises portent sur le lieu de résidence de l’enfant et de l’établissement, le nombre d’heures d’accueil, les montants facturés aux parents, la période d’accueil au cours de l’année civile. Ces informations croisées avec les données sur les ressources et les prestations des familles déjà détenues par la branche (fichier Fileas) permettront de déterminer la répartition des enfants accueillis par tranche de niveau de vie ou la situation connue vis-à-vis de l’emploi.
 
 Les établissements ayant répondu à « Filoue » étant différents chaque année et les taux de réponse départementaux et par famille ayant également évolué entre ces deux années, il n’est pas possible de comparer les résultats de cette fiche avec ceux de l’année 2014.
 
 <!-- p. 77 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 ### 2.9. Indicateur sur l’évolution de la dispersion territoriale des modes d’accueil
 
@@ -2577,7 +2508,6 @@ Capacité théorique d'accueil pour 100 enfants de moins de 3 ans - total
 Sources : Cnaf (MTEAJE et FILEAS), Drees (enquête PMI), DEPP, Insee et Acoss. Champ : France métropolitaine + DROM hors Mayotte.
 
 <!-- p. 78 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 La dispersion – tous modes d’accueil confondus – est plus faible que pour chacun des modes d’accueil formels considérés isolément : l’offre proposée par les différents modes d’accueil apparaît donc comme relativement complémentaire sur le plan géographique, même si des disparités demeurent.
 
@@ -2609,7 +2539,6 @@ Précisions méthodologiques De façon à répondre aux demandes d’analyse à 
 Les résultats mentionnés dans cette fiche s’appuyant sur la même méthodologie que celle retenue dans l’indicateur de cadrage n°1-7, ils sont directement comparables. Le calcul de la capacité d’accueil est détaillé dans l’encadré relatif à l’indicateur de cadrage n°1-7-1.
 
 <!-- p. 79 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 #### 2.9.2. Densité moyenne de la capacité théorique d'accueil par les établissements d’accueil du jeune enfant pour 100 enfants de moins de trois ans par département et zone d’emploi
 
@@ -2729,7 +2658,6 @@ Sources : Cnaf (MTEAJE et FILEAS), CCMSA, Drees (enquête PMI), DEPP, Insee et A
 La dispersion entre départements et groupes de départements reflétée par ces résultats peut illustrer tout à la fois l’insuffisance de l’offre proposée par les EAJE, la plus forte présence d’autres modes d’accueil, la difficulté à développer de l’accueil collectif sur des territoires de faible densité urbaine, le moindre besoin des familles. Le lien avec le marché du travail départemental est plus délicat à établir : ainsi, la comparaison entre la carte du chômage et celle des densités de places agréées ne permet pas de faire un lien entre ces deux indicateurs.
 
 <!-- p. 80 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Pour les mêmes raisons que celles évoquées dans le sous-indicateur précédent, cette analyse par département est complétée par une analyse par zone d’emploi qui offre une approche plus fine et plus proche des rythmes de vie des populations exerçant une activité professionnelle. Le découpage en zones d’emploi, qui constitue une partition du territoire adaptée aux études locales sur le marché du travail, s’avère adapté aux besoins des familles et à la conception des politiques territorialisées.
 
@@ -2749,7 +2677,6 @@ En 2016 la densité par zone d’emploi médiane se situe à 12,8 places d’acc
 ##### Construction de l’indicateur et précisions méthodologiques Voir le sous-indicateur précédent.
 
 <!-- p. 81 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 #### 2.9.3. Part des nouvelles places d’accueil collectif créées dans les zones prioritaires
 
@@ -2778,7 +2705,6 @@ La source des données est la base MTEAJE de la Cnaf.
 Ce résultat n’est pas directement comparable à celui de l’indicateur de cadrage n°1-7-1 pour le volet collectif, car ce dernier intègre notamment les micro-crèches relevant de la prestation d’accueil du jeune enfant, les crèches de personnel exclusivement et les données de la CCMSA. Il n’est pas non plus directement comparable au sous-indicateur n°2-8-1 qui mentionne des solutions d’accueil, sauf pour la partie concernant la « variation du nombre de solutions d'accueil par création nette de places physiques en équipement relevant de la prestation de service unique ».
 
 <!-- p. 82 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.10. Taux d’effort et reste à charge des familles selon le mode d’accueil, le revenu et la configuration familiale
 
@@ -2871,7 +2797,6 @@ La mise en place de la prestation d’accueil du jeune enfant (PAJE) en 2004 s�
 [^1]: 1 SMIC 2 SMIC 4 SMIC 6 SMIC
 
 <!-- p. 83 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 ##### L’accueil en EAJE est deux fois moins onéreux que l’accueil individuel pour les familles modestes
 
@@ -2918,7 +2843,6 @@ Taux d'effort pour 4 SMIC Taux d'effort pour 6 SMIC
 Taux d'effort pour 4 SMIC Taux d'effort pour 6 SMIC
 
 <!-- p. 84 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Garde à domicile
 
@@ -2975,7 +2899,6 @@ montants et des plafonds de ressources de l’allocation de base de la PAJE sur 
 [^1]: 1 Les modifications de plafonds de la PAJE intervenues pour les naissances postérieures au 01/04/2014 sont intégrées. En revanche, l’alignement des
 
 <!-- p. 85 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 L’indicateur retrace, pour chaque mode de garde, l’évolution des coûts de la garde pris en charge par les différents financeurs publics : les CAF, l’Etat et les collectivités locales.
 
@@ -3016,7 +2939,6 @@ Les familles recourant à la garde à domicile bénéficient d’un crédit d’
 (*) Ce plafond annuel de dépense s'applique à l'ensemble des salariés employés à domicile et non exclusivement à l'emploi d'une garde d'enfant à domicile.
 
 <!-- p. 86 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.11. Indicateurs sur l'emploi des femmes
 
@@ -3047,7 +2969,6 @@ Avec un taux d’emploi des femmes de 66,7 % en 2017, la France se situe au-dess
 Le taux d’emploi des femmes varie fortement au sein de l’UE : moins d’une femme sur deux est en emploi en Grèce tandis que plus de 3 femmes sur 4 le sont en Suède. Le taux d’emploi des femmes est plus élevé dans les pays nordiques (notamment Islande, Norvège et Suède) avec un taux avoisinant les 80 % et plus faible dans les pays du Sud de l’Europe et de la Méditerranée, avec moins de 60 % des femmes en emploi, à l’exception de Chypre et du Portugal. Il est aussi relativement faible dans les pays de l’Est de l’Europe, nouvellement intégrés à l’Union Européenne, hormis certains pays comme les pays baltes qui affichent un taux d’emploi féminin supérieur à 72 %.
 
 <!-- p. 87 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 ##### Graphique 1 ● Taux d’emploi des 20-64 ans en Europe en 2017
 
@@ -3062,7 +2983,6 @@ Construction de l’indicateur Les classes d’âges visées par l’engagement 
 Précisions méthodologiques Les données proviennent d’Eurostat. L’enquête communautaire sur les forces de travail (EFT) sur laquelle se fonde l’indicateur ne couvre pas le champ des personnes vivant dans des ménages collectifs (pensions, cités universitaires, établissements hospitaliers). Les notions de taux d’emploi obtenues grâce à l’enquête sont uniformisées au niveau européen afin de présenter des valeurs comparables d’un pays à l’autre. Elles peuvent toutefois différer des notions usuellement retenues par les instituts statistiques des États membres et entraîner de ce fait des écarts avec les sources nationales. La comparaison des taux d’emploi des différents pays présente par ailleurs une limite importante dans la mesure où ces taux sont construits par agrégation de valeurs sensiblement variables selon l’âge alors que les situations démographiques des pays de l’Union peuvent différer.
 
 <!-- p. 88 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 #### 2.11.2. Taux d’emploi des femmes et des hommes selon le nombre et l’âge des enfants
 
@@ -3097,7 +3017,6 @@ En 2017, parmi les personnes en emploi, 29 % des femmes occupent un emploi à te
 Une partie des personnes en emploi à temps partiel subissent cette situation : elles souhaitent travailler davantage et sont disponibles pour le faire. En 2017, 9 % des femmes en emploi sont touchées par le sous-emploi contre 3 % des hommes en emploi.
 
 <!-- p. 89 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 Construction de l’indicateur Les données utilisées dans cet indicateur sont issues des enquêtes Emploi de l’INSEE. Cette enquête a subi en 2013 une refonte complète avec une rénovation du questionnaire et la réécriture de l’ensemble des chaînes de traitement. Des changements intervenus dans le module « Position sur le marché du travail » ont modifié la teneur des réponses apportées par une faible proportion de la population enquêtée et ceci a eu un impact sur les niveaux de l'emploi, du chômage, du halo et de l'inactivité pure. Pour tenir compte de ces modifications, l’INSEE a procédé à une rétropolation des poids pour les années 2003 à 2012.
 
@@ -3110,7 +3029,6 @@ Le taux d’emploi d’une classe de la population est obtenu en divisant le nom
 Est considérée comme enfant toute personne célibataire qui n’est pas en couple avec une personne de son ménage, ayant un parent (père ou mère) dans son ménage, et n’étant pas elle-même parent (père ou mère) d’une personne de son ménage. Aucune limite d’âge n’est retenue ici pour la définition des enfants.
 
 <!-- p. 90 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 #### 2.11.3. Taux d'activité des femmes et des hommes selon le nombre et l’âge des enfants
 
@@ -3149,7 +3067,6 @@ La différence entre le taux d’activité des femmes et celui des hommes est la
 L’écart entre le taux d’activité et le taux d’emploi reflète le chômage. Historiquement, le chômage est plus fréquent parmi les femmes, mais l’écart tend à se réduire sur une longue période. En 2017, la différence sur le champ retenu ici (champ des personnes âgées de 20 à 64 ans vivant en ménages) s’établit à 0,9 point : 7,2 % des hommes actifs sont au chômage contre 8,1 % des femmes actives. L’écart atteignait 1,4 point en 2011 (respectivement 6,5 % contre 7,9 %).
 
 <!-- p. 91 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 Construction de l’indicateur Le taux d’activité féminin est obtenu en divisant le nombre de femmes actives (actives occupées et chômeuses) de 20 à 64 ans par la population féminine totale de la même tranche d’âge (en excluant les personnes qui ne sont pas personne de référence ou conjoint au sein de leur ménage). La population active occupée regroupe l’ensemble des personnes qui ont un emploi. Les personnes au chômage sont les personnes âgées de 20 à 64 ans au chômage au sens du Bureau international du travail, c'est-à-dire, sans travail durant la semaine de référence, disponibles pour travailler, activement à la recherche d’un emploi au cours des quatre semaines précédentes ou ayant trouvé un emploi débutant au cours des trois mois suivants.
 
@@ -3162,7 +3079,6 @@ Ces indicateurs sont issus des enquêtes Emploi de l’INSEE. Cette enquête a s
 Est considérée comme enfant toute personne célibataire qui n’est pas en couple avec une personne de son ménage, ayant au moins un parent (père ou mère) dans son ménage, et n’étant pas elle-même parent (père ou mère) d’une personne de son ménage. Aucune limite d’âge n’est retenue ici pour la définition des enfants.
 
 <!-- p. 92 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.12. Disparités salariales entre hommes et femmes
 
@@ -3239,7 +3155,6 @@ Le revenu salarial intègre deux dimensions qu’il convient de séparer pour co
 Les trois-quarts de l’écart de salaire moyen entre femmes et hommes restent liés à une différence moyenne de salaire en EQTP : les femmes salariés perçoivent ainsi, en moyenne, 17,4% de moins de l’heure que leurs homologues masculins en 2014. Cet écart peut être attribué à de multiples facteurs : le fait que les femmes occupent plus fréquemment des positions socioprofessionnelles moins favorables que les hommes, dans des secteurs d’activité moins rémunérateur, une moindre valorisation de l’expérience professionnelle des femmes, des différences de pouvoir de négociation voire des comportements discrimminatoires à l’encontre des femmes. Il est resté globalement assez stable sur la période de 2000 à 2008, avant d’amorcer une légère baisse à partir de 2008.
 
 <!-- p. 93 -->
-<!-- entete-page: Objectif n°3 : Concilier vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
 
 La quantité de travail annuelle explique aussi mécaniquement une partie des écarts de revenus salariaux : en 2014, la différence moyenne de volume de travail entre femmes et hommes est de 7,7%, expliquant seulement un quart de l’écart total de salaire (cf. graphique 2). Le temps de travail moyen est en effet moins élevé chez les femmes, qui sont davantage concernées par les temps partiels et font en moyenne moins d’heures supplémentaires que les hommes. En particulier, les femmes sont surreprésentées dans les emplois à temps très partiels (inférieurs ou égaux à un travail à mi-temps) : près de 60 % de ces derniers sont occupés par des femmes. L’inégale répartition des responsabilités familiales et du travail domestique au sein des familles est susceptible d’expliquer ces écarts de temps de travail moyen et contribuerait donc indirectement aux différences de rémunération. La différence moyenne de volume de travail apparaît néanmoins en régression sur les 15 dernières années, passant de 11,3% en 2000 à 7,7% en 2014.
 
@@ -3282,7 +3197,6 @@ La deuxième partie dite « non expliquée » correspond à l’écart de salair
 Construction de l’indicateur L’indicateur donne la valeur moyenne du revenu salarial, c'est-à-dire de la somme des salaires mensuels perçus au cours d’une année, pour chaque sexe. Le revenu salarial correspond à la somme de tous les 1 Toutes les caractéristiques ne peuvent être prises en compte au degré le plus fin, elles ne mesurent ainsi ni parfaitement ni uniquement les compétences et la productivité du salarié.
 
 <!-- p. 94 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 salaires perçus par un individu au cours d’une année donnée, nets de toutes cotisations sociales, y compris contribution sociale généralisée (CSG) et contribution au remboursement de la dette sociale (CRDS). Cet indicateur permet de comparer, année après année, l’ampleur moyenne « globale » des écarts de salaires entre femmes et hommes mais ne permet pas de distinguer ce qui relève d’un écart durable, correspondant au profil des carrières, de ce qui relève d’un écart plus conjoncturel, lié à l’instabilité temporaire des revenus d’activités (épisodes de chômage ou d’inactivité, changement d’emploi ou de durée de travail…).
 
@@ -3293,7 +3207,6 @@ Les données relatives aux différences de revenu salarial entre hommes et femme
 Les éléments d’explication relatifs à la décomposition des écarts moyens de revenu salarial entre hommes et femmes cités proviennent, eux, de l’étude « Ecarts salariaux entre les entreprises et au sein de l’entreprise : femmes et hommes payés à la même enseigne ? ».
 
 <!-- p. 95 -->
-<!-- entete-page: Objectif n°4 : Garantir la viabilité financière de la branche famille 2 • Objectifs / Résultats -->
 
 Objectif n°4 : Garantir la viabilité financière de la branche famille 2.13. Taux d’adéquation des dépenses avec les recettes de la Cnaf
 
@@ -3329,14 +3242,12 @@ En 2019, l’excédent de la Cnaf s’établirait à 1,2 Md€. La branche bén�
 A l’horizon 2022, la branche famille demeurerait à l’équilibre. Les dépenses demeureraient en progression contenue par la revalorisation maitrisée jusqu’en 2021. Parallèlement, l’amélioration continue de la conjoncture économique sur la période tirerait à la hausse les recettes. Toutefois, le solde de la Cnaf demeurerait tout juste à l’équilibre en raison de sa contribution à l’apurement de la dette portée par l’Acoss et de sa participation au partage entre l’Etat et la sécurité sociale des baisses de prélèvements obligatoires programmés. Ces derniers font donc l’objet d’un transfert de la sécurité sociale vers l’Etat, échelonné jusqu’en 2022. .
 
 <!-- p. 96 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Construction de l’indicateur Fondé sur les comptes de la branche famille du régime général pour les exercices clos jusqu’en 2017 et prévisionnels pour 2018 à 2022, l’indicateur rapproche, année après année, le total des charges supportées par la Cnaf du total de ses produits et apprécie l’écart éventuel entre ces deux grandeurs. L’équilibre de base de la branche est apprécié à l’aide du scénario macroéconomique sous-jacent aux projets de loi de finances et de loi de financement de la sécurité sociale pour 2018. Ce scénario inclut les mesures nouvelles et diffère des prévisions publiées dans le rapport de la Commission des comptes de la sécurité sociale.
 
 Précisions méthodologiques Le champ de cet indicateur est celui de la Cnaf. Les dépenses sont exprimées en milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges et les produits sont diminués des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et admissions en non valeur (ANV) sur actifs circulants (admissions en non-valeur de dettes qui n’ont plus de chances raisonnables d’être recouvrées). En outre, les cotisations et la CSG que la Cnaf prend en charge dans le cadre du complément mode de garde mais qui lui reviennent sont également consolidées.
 
 <!-- p. 97 -->
-<!-- entete-page: Objectif n°4 : Garantir la viabilité financière de la branche famille 2 • Objectifs / Résultats -->
 
 ### 2.14. Indicateur du paiement « à bon droit »
 
@@ -3358,7 +3269,6 @@ inférieure et la borne supérieure de l’intervalle de confiance. Champ : Pres
 Sur le champ du Fonds national des prestations familiales (hors AVPF, ARS et AJPP), l’indicateur de paiement à bon droit est estimé entre 96,3 % et 98,4 % des sommes versées. Pour les autres prestations (Prime d’activité, RSA, AAH, APL, ALS, ALF), il est compris entre 90,2 % et 92,8 %. L’indicateur de paiement à bon droit est meilleur lorsque la liquidation des prestations repose sur des données peu variables, ou que les Caf peuvent obtenir de manière automatique. A contrario, pour les prestations reposant sur une déclaration fréquente de l’allocataire d’informations très variables, (ce qui est par exemple le cas pour la Prime d’activité et le RSA), l’indicateur de paiement à bon droit est moins bon.
 
 <!-- p. 98 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Actions conduites pour limiter les erreurs de paiement Afin de limiter les erreurs de paiement, la branche Famille simplifie les canaux par lesquels les informations des allocataires peuvent lui parvenir (dématérialisation), développe les échanges avec des partenaires pour obtenir les informations nécessaires sans les demander aux allocataires (via Pôle emploi, les données fiscales, la Cnam, …), met en place des contrôles de cohérence dans ses processus de liquidation, réalise des contrôles sur pièces ou sur place. L’indicateur de paiement à bon droit de 2016 a également été calculé à un horizon de 24 mois. En effet, la politique de contrôle des Caf permet de détecter un certain nombre d’anomalies après 9 mois. Aussi, les résultats de l’indicateur 2016 montrent que les indus et rappels résiduels diminuent significativement entre 9 mois et 24 mois de recul : le taux de paiement à bon droit passe en effet d’une valeur estimée entre 92,7 % et 94,7 % des prestations versées sur un horizon de 9 mois, à une valeur estimée comprise entre 94,8 % et 96,8 % quinze mois plus tard. La plupart des régularisations non détectées après 24 mois sont des indus. Après deux ans, on considère que les erreurs de paiement qui n’ont toujours pas été détectées ont une faible probabilité de l’être.
 

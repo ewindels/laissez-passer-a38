@@ -111,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Médias, livre et industries culturelles
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -130,7 +129,6 @@ Par ailleurs, l’accès de nos concitoyens à une presse pluraliste sur l’ens
 Classée parmi les trois grandes agences de presse mondiales, l’Agence France Presse représente à la fois un vecteur du rayonnement international de la France et un rempart contre la désinformation ; son indépendance et son expertise reconnues sont le gage d’une information certifiée et de qualité. C’est pourquoi l’État soutient l’agence au travers d’un contrat d’objectifs et de moyens qui a été renouvelé pour la période 2024-2028.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Présentes sur l’ensemble du territoire, au plus près des populations, les radios associatives constituent, depuis la libéralisation des ondes au début des années quatre-vingt, un acteur irremplaçable du paysage médiatique français. Chaque année, plus de 700 d’entre elles bénéficient des aides du fonds de soutien à l’expression radiophonique locale (FSER), qui représente en moyenne 40 % de leurs ressources.
 
@@ -147,7 +145,6 @@ Plus largement, les politiques en faveur des industries culturelles s’applique
 Le plafond d’emplois des opérateurs de la mission s’élèvera en 2025 à 3 109 ETP, en baisse de 20 ETPT par rapport à la LFI 2024.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 - Taxes affectées plafonnées
 
@@ -177,7 +174,6 @@ Le ministère de la Culture poursuivra par ailleurs son effort en direction de l
 Le contexte de la crise sanitaire, qui a permis au Centre national de la musique (CNM) de démontrer sa pertinence et son rôle structurant pour la filière musicale, a bouleversé les équilibres de celles-ci et remis en cause le schéma de financement du jeune établissement. La mission parlementaire confiée au sénateur Julien Bargeton et les travaux qui ont suivi ont permis de déterminer un calibrage du niveau nécessaire des interventions du CNM afin qu’il constitue un appui solide pour le secteur, en particulier sur les volets export, innovation, ou encore études et observations, axes essentiels à la structuration et à la performance de la filière. Pilier essentiel de cette structure, la nouvelle ressource affectée que constitue la taxe sur la diffusion en ligne d’enregistrements phonographiques musicaux ou de vidéomusiques est venue compléter les ressources du CNM.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Enfin, le Centre national de la musique (CNM) a signé son premier contrat d’objectifs et de performance pour la période 2024-2028. Dans ce cadre, il sera amené à adapter en 2025 son schéma d’intervention pour continuer d’accompagner les évolutions de la filière musicale.
 
@@ -209,7 +205,6 @@ Ces actions et dispositifs ont vocation à continuer à se déployer sur l’ens
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 2 : Favoriser l'accès du public aux bibliothèques et le développement de la lecture (P334)
 
@@ -226,7 +221,6 @@ Ces actions et dispositifs ont vocation à continuer à se déployer sur l’ens
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -258,7 +252,6 @@ Ces actions et dispositifs ont vocation à continuer à se déployer sur l’ens
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -300,7 +293,6 @@ Ces actions et dispositifs ont vocation à continuer à se déployer sur l’ens
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -334,7 +326,6 @@ Ces actions et dispositifs ont vocation à continuer à se déployer sur l’ens
 ##### MINISTRE CONCERNEE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -353,7 +344,6 @@ Les aides au pluralisme visent à garantir la diversité des médias, essentiell
 Par ailleurs, l’accès de nos concitoyens à une presse pluraliste sur l’ensemble du territoire et dans de bonnes conditions constitue un enjeu démocratique de premier plan. Aussi, les aides au transport et à la diffusion permettent de réduire le prix de vente final des publications et favorisent la plus large diffusion des titres. Elles assurent le maintien d’un réseau efficace de distribution notamment via l’aide à la distribution (27,9 M€), l’aide à la modernisation des diffuseurs de presse (6 M€) et la nouvelle aide à l’exemplaire posté et porté : issue d’une vaste concertation avec l’ensemble des acteurs de la filière, cette dernière sera dotée en 2025 de 35,2 M€ pour l’aide aux titres de presse portés (en hausse de 2,5 M€ par rapport à 2024) et 65,5 M€ pour l’aide aux titres de presse postés (-2,7 M€ par rapport à 2024). Concernant l’aide à la distribution, l’État continue d’apporter son concours à la distribution au numéro des quotidiens d’information politique et générale (IPG) et de soutenir la restructuration industrielle indispensable à la pérennité du secteur. Créée en juillet 2020, la société France Messagerie a repris la majeure partie des activités de la principale messagerie de presse, Presstalis, après sa faillite la même année. L’année 2025, qui voit l’aide à la distribution de la presse quotidienne nationale d’information politique et générale reconduite à son niveau exceptionnel de 27,9 M€, pourrait être celle de la mise en œuvre de la réforme de la distribution de la presse, à la suite de la mission IGF/IGAC qui a rendu son rapport fin 2023 et des travaux engagés dans le cadre de la concertation menée par Sébastien Soriano. Cette réforme, si elle est confirmée, viserait à garantir la continuité de la distribution de la presse sur l’ensemble du territoire et à assurer sa soutenabilité économique.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 Le soutien de l’État vise également à renforcer la modernisation et l’investissement au sein de la filière afin de répondre aux nouveaux défis de la transition numérique et écologique, à travers le fonds stratégique pour le développement de la presse (17,3 M€ en AE et 16,3 M€ en CP).
 
@@ -370,7 +360,6 @@ Les crédits alloués au FSER (25,3 M€) sont en baisse par rapport à la LFI 2
 Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’intermédiaire de la Compagnie internationale de radio et de télévision (CIRT), pour assurer la couverture des coûts salariaux des journalistes français travaillant à Médi1, sont maintenus en 2024.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -397,7 +386,6 @@ Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’interm�
 ##### INDICATEUR 4.1 : Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -439,7 +427,6 @@ Le chiffre d’affaires des régions hors Europe exclut la France, l’Europe, e
 L’AFP enregistre des opérations dans 90 devises différentes environ, chaque opération étant convertie en euros selon le taux constaté de la devise concernée au moment où l’écriture est enregistrée. Les taux de croissance (2023 et 2024) indiqués dans le tableau ci-dessus sont calculés avec les taux de change constatés les années correspondantes. Or, une comparaison non faussée des performances réelles de 2024 par rapport aux années précédentes ne peut se faire qu’en recalculant l’ensemble des réalisations passées à partir des taux de change moyens constatés en 2024. Les fluctuations de taux de change constituent donc un élément significatif d’écart d’une année sur l’autre.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -480,7 +467,6 @@ Concernant l’indicateur 1.2, l’évolution des charges d’exploitation entre
 Cet objectif est décliné à travers un indicateur qui vise, d’une part, à mesurer l’impact des aides sur les titres de presse d’information politique et générale à travers l’évolution de leur diffusion et, d’autre part, à comparer cette évolution avec le développement de la consultation des sites d’actualité et d’information généraliste.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR mission
 
@@ -516,7 +502,6 @@ L’indicateur 3.1 « Taux de portage de la presse d’abonnés » mesure l’ef
 L’indicateur 3.2 « Effet de levier des aides directes d’investissement à la presse » mesure l’effet de levier des aides à la mutation et à la modernisation industrielle de la presse imprimée et des aides aux innovations technologiques de la presse en ligne, accordées dans le cadre du fonds stratégique pour le développement de la presse (FSDP).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -561,7 +546,6 @@ Source des données  : DGMIC
 L’écart entre la cible 2024 et le réalisé 2023 résulte de l’achèvement du plan de relance et de résilience (PNRR) fin 2022 et des crédits mis à disposition dans ce cadre. En effet, durant la période du PNRR, les projets d’investissement ont pu bénéficier, à certaines conditions, de subventions à taux bonifié, ce qui a incité les entreprises de presse à réaliser un grand nombre d’investissements leur permettant de faire face à la crise sanitaire ainsi qu’à la crise structurelle auquel le secteur est confronté. Après une année de transition, les estimations pour 2024 prévoient la reprise de nouveaux projets majeurs d’investissement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -600,7 +584,6 @@ Cet indicateur est complété par des indicateurs de suivi supplémentaires, non
 La subvention sélective est conçue comme un outil incitatif, spécialement dédié au développement de la mission de communication sociale de proximité des radios associatives. La réforme du décret régissant le FSER, effective depuis le début de l’année 2015, a permis notamment de mettre fin à l’augmentation du nombre de bénéficiaires de la subvention sélective directement liée au critère de la part de programmes produits par la radio demandeuse, constatée de 2007 à 2014. En effet, la part des radios bénéficiant d’une subvention sélective, qui s’élevait à 90,6 % en 2014, est passée à 55,6 % en 2022 avec 411 subventions sélectives accordées, traduisant des résultats conformes à l’objectif de sélectivité renforcée fixé par la réforme de 2015. Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires (indicateur de suivi)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l’aide (plus de 700) à développer leurs ressources propres pour les rendre moins dépendantes des subventions publiques attribuées par le FSER. L’indicateur retenu rend compte des efforts effectués par les radios pour diversifier leurs ressources propres, entendues ici comme l’ensemble des ressources autres que celles provenant du FSER. Symétriquement, il permet de prendre la mesure de l’importance de l’aide versée aux radios associatives.
 
@@ -629,7 +612,6 @@ Source des données : DGMIC
 La part du budget du FSER consacrée aux subventions sélectives traduit le caractère incitatif du dispositif étant souligné que cette part doit rester limitée, sauf à remettre en cause le principe de soutien automatique aux radios. Le montant consacré aux subventions sélectives correspond au solde des crédits disponibles une fois l’ensemble des aides automatiques accordées. Le décret régissant le FSER a été modifié en 2023 afin de mettre en place un accompagnement supplémentaire pour les radios associatives diffusant à la fois en FM et en DAB+. La réforme de 2023 a donc permis de mettre en place un coefficient de majoration de la subvention d’exploitation de 5 %, fixé par arrêté de la ministre chargée de la communication et du ministre chargé du budget. Dès la mise en œuvre du dispositif, en 2023, 125 radios émettant en double diffusion ont perçu une majoration de leur subvention d’exploitation.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -674,7 +656,6 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t157 pages=28 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -723,7 +704,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Les chiffrages présentés pour 2025 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2025. L'impact des dispositions fiscales de ce dernier sur les recettes 2025 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier.
 
@@ -760,7 +740,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t309 pages=30 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
@@ -784,7 +763,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 ## Justification au premier euro
 
@@ -816,7 +794,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -856,7 +833,6 @@ S’agissant des aides à la presse, l’écart entre la consommation d’AE et 
 Les subventions accordées et engagées au titre du FSDP sont effectivement payées, par tranche, à réception des factures correspondantes attestant de la réalisation des investissements soutenus. Les opérations de paiement s’étendent donc sur plusieurs mois, voire plusieurs années, en fonction du rythme d’investissement et de l’ampleur des projets financés.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Concernant le FSEIP, les versements sont effectués en deux fois (bourses d’émergence, programmes d’incubation) ou trois fois (programmes de recherche et développement), après la remise d’un rapport d’étape par les bénéficiaires, ce qui peut conduire à des paiements échelonnés sur plusieurs années.
 
@@ -873,7 +849,6 @@ Le montant des CP 2025 demandés sur des AE antérieures à 2025 (8,8 M€) corr
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -913,7 +888,6 @@ Cette action regroupe les crédits du programme consacrés aux aides directes à
 Les « aides à la diffusion » regroupent : d’une part, l’aide à l’exemplaire pour les titres de presse postés ou portés et, d’autre part, la compensation à la Sécurité sociale de l’exonération de charges patronales pour les vendeurs-colporteurs et porteurs de presse.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Les « aides au pluralisme » comprennent l’aide aux quotidiens et aux publications nationaux d’information politique et générale à faibles ressources publicitaires (QFRP et PFRP), l’aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (QFRPA) et l’aide au pluralisme de la presse périodique régionale et locale (PPR). Deux autres dispositifs viennent compléter ces aides depuis 2021 : une aide spécifique au pluralisme des titres ultramarins et une aide au pluralisme des services de presse tout en ligne (SPTEL).
 
@@ -934,7 +908,6 @@ L’aide à l’exemplaire pour les titres de presse postés est la contrepartie
 L’aide à l’exemplaire est destinée aux éditeurs des publications IPG et QFRP/QFRPA d’une périodicité au maximum hebdomadaire ainsi qu’aux quotidiens qui apportent régulièrement des informations et des commentaires sur l’actualité de l’ensemble des disciplines sportives. Une demande formelle doit être déposée auprès du ministère de la Culture pour bénéficier de l’aide.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 L’assiette de l’aide est constituée de tous les exemplaires distribués par La Poste au tarif urgent (J/J+1) donnant lieu à facturation à l’éditeur et son barème unitaire est calculé de telle sorte qu’il garantisse la neutralité économique de la réforme à l’échelle de l’ensemble des titres éligibles.
 
@@ -959,7 +932,6 @@ En complément de l’aide au portage, le souhait de renforcer le soutien au dé
 Les bénéficiaires sont les VCP ou porteurs de presse effectuant sur la voie publique ou par portage à domicile la vente de publications quotidiennes et assimilées, au sens de l’article 39 bis A du code général des impôts, ainsi que d’hebdomadaires d’information politique et générale (depuis 2014). L’exonération est applicable aux employeurs pour les porteurs de presse payante et pour les porteurs de presse gratuite, au titre de leur rémunération effective relative à l’activité de portage de presse. Il s’agit ainsi d’une dépense de « guichet », versée automatiquement aux acteurs remplissant les conditions. L’organisme gestionnaire en est l’Agence centrale des organismes de sécurité sociale (ACOSS).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 AIDES AU PLURALISME (25,9 M€ AE=CP)
 
@@ -991,7 +963,6 @@ Le dispositif est divisé en deux sections. La répartition des crédits entre l
 L’aide attribuée au titre de la 1re section bénéficie aux publications répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et, enfin, au pourcentage de recettes de publicité dans leurs recettes totales (moins de 25 %). Une règle de plafond a été introduite à la demande de la Commission européenne : le montant de l’aide attribuée à une entreprise éditrice ne peut dépasser 30 % des charges d’exploitation de l’exercice correspondant à l’année de l’attribution de l’aide.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 L’aide attribuée au titre de la 2e section bénéficie à des publications qui ont perçu une aide au titre de la première section pendant au moins trois années, mais ne peuvent plus en bénéficier du fait de leurs recettes publicitaires et dont les recettes de publicité représentent moins de 35 % des recettes totales de l’entreprise. Aucun titre n’en bénéficie actuellement. Le montant de crédits alloués en totalité en 2025 aux deux sections relatives aux publications hors quotidiens est inscrit en reconduction par rapport aux crédits 2023 et 2024 à 4 M€.
 
@@ -1030,7 +1001,6 @@ Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,4 M€ en 
 L’aide au pluralisme de la presse périodique régionale et locale (PPR) est destinée à conforter les titres de la presse d’information politique et générale (IPG) qui contribuent au pluralisme d’expression et à la cohésion du tissu économique et social.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 Les règles régissant ce dispositif sont fixées par le décret n° 2004-1312 du 26 novembre 2004 modifié. Elles sont complétées par le décret n° 2016-1161 du 26 août 2016, qui a procédé à l’extension du dispositif d’aide à toutes les périodicités de titres locaux d’IPG, hors quotidiens, jusqu’aux trimestriels. Le décret n° 2023-347 du 4 mai 2023 a prorogé le dispositif jusqu’au 31 décembre 2025.
 
@@ -1066,7 +1036,6 @@ L’aide est divisée en deux sections :
 - la deuxième section concerne les publications d’information politique et générale de périodicité au minimum hebdomadaire édités dans les territoires ultramarins. L’aide est assise sur le nombre d’exemplaires vendus au cours de l’année précédant l’année d’attribution de l’aide.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 Une bonification est accordée aux publications dont le chiffre d’affaires résultant de leurs ventes au numéro ou par abonnement représente plus de 25 % du chiffre d’affaires total hors taxes enregistrés pendant l’exercice précédant l’année d’attribution de l’aide.
 
@@ -1104,7 +1073,6 @@ AIDES À LA MODERNISATION (56,7 M€ AE – 55,6 M€ CP)
 ##### Sous-action 10 : Aide à la modernisation de la distribution de la presse (27,9 M€)
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 L’aide à la distribution de la presse a été réformée et divisée en deux sections par le décret n° 2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
@@ -1125,7 +1093,6 @@ Créé par le décret n° 2012-484 du 13 avril 2012, le fonds stratégique pour 
 Cette réforme vise à mieux soutenir les territoires ultra-marins, la protection de la propriété intellectuelle et la transition écologique. Pour renforcer l’incitation envers les investissements verts et durables, le taux d’aide « super-bonifié » de 70 %, réservé aux entreprises éditrices émergentes de moins de 3 ans et de moins de 25 salariés, est désormais ouvert aux projets collectifs reconnus innovants pour le secteur et qui soutiennent cet objectif. Afin ensuite de tenir compte de la singularité de l’outre-mer, le taux bonifié de 60 % s’étend désormais à l’ensemble des projets portés par des titres ultra-marins. Pour mémoire, le taux de droit commun de l’aide est de 40 % des dépenses éligibles. La réforme du FSDP est complétée par la mise en place d’outils et de procédures simplifiés, à l’instar du projet de dématérialisation totale du fonctionnement du fonds et de la hausse du seuil de demande en dessous duquel les projets font l’objet d’une procédure d’examen simplifiée (de 75 000 € à 150 000 €). Les aides du FSDP sont versées sous forme de subventions. Elles sont instruites et versées conformément au décret du 25 juin 2018 relatif aux subventions de l’État pour des projets d’investissement. L’éligibilité de chaque dépense et le montant d’aide proposé sont expertisés conformément au décret n° 2012-484.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 A périmètre constant, la dotation du FSDP est reconduite dans le cadre du PLF 2025 au même niveau qu’en 2024.
 
@@ -1158,7 +1125,6 @@ Total 1 831 660 1 831 660 0 0
 Les médias d’information sociale de proximité, citoyens et participatifs, contribuent à la vigueur du débat démocratique en donnant la parole aux habitants des territoires, urbains et ruraux, et en favorisant son partage dans l’espace public. Dynamiques mais précaires, souvent nouveaux et de petite taille, ces magazines, webradios, webtélés, webzines etc. agissent à destination des jeunes dans les quartiers prioritaires de la politique de la ville, ou encore dans les zones rurales à revitaliser. Ils apportent ainsi une contribution essentielle au lien social sur les territoires, et participent en outre à la valorisation et au changement d’image de ces territoires. Enfin, ils permettent à un large public de se familiariser avec la pratique journalistique, participant ainsi à l’objectif d’éducation aux médias.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 Pour toutes ces raisons, le ministère de la Culture a décidé d’engager une politique volontariste et durable en faveur des médias de proximité qui œuvrent sur les territoires et ne sont pas couverts par les dispositifs de soutien existants, à destination de la presse en particulier (ces derniers étant conçus pour des titres édités à titre professionnel).
 
@@ -1188,7 +1154,6 @@ Ces radios occupent une place particulière dans le paysage médiatique françai
 Depuis le 28 février 2007, l’aide publique aux radios locales associatives est régie par le décret n° 2006-1067 du 25 août 2006 pris en application de l’article 80 de la loi du 30 septembre 1986 modifiée, relative à la liberté de communication. Ce décret a été modifié par le décret n° 2014-1235 du 22 octobre 2014 afin de renforcer la sélectivité des aides selon des critères objectifs. Dans le but de soutenir le secteur radiophonique local associatif, quatre types de subventions sont attribués, trois subventions à caractère automatique (subvention d’installation, subvention d’équipement et subvention d’exploitation) et une subvention à caractère sélectif (subvention sélective à l’action radiophonique) :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 - la subvention d’installation est accordée aux services de radio nouvellement autorisés par l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), en vue de contribuer aux financements nécessaires au démarrage de l’activité radiophonique. Son montant ne peut excéder 16 000 € et elle ne peut être accordée qu’une seule fois ;
 
@@ -1211,7 +1176,6 @@ Ainsi, au 31 décembre 2023, on comptait, en France 746 radios associatives non 
 L’origine des recettes des radios est très variable :
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 - les différentes aides du fonds (subvention d’installation, subventions de fonctionnement, subvention d’équipement) représentent en moyenne 40 % de leurs ressources ;
 
@@ -1242,7 +1206,6 @@ Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Int
 ##### MINISTRE CONCERNEE : RACHIDA DATI, MINISTRE DE LA CULTURE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1261,7 +1224,6 @@ Si la lecture publique est d’abord une compétence décentralisée, elle bén�
 L’État joue en outre un rôle moteur en matière d’expérimentation et d’innovation dans les pratiques de lecture. Cette politique passe soit par des opérations nationales sur les objectifs prioritaires que constituent l’éducation artistique et culturelle ou l’éducation aux médias et à l’information, soit par un soutien aux associations qui développent des actions en direction de certains publics, en particulier les plus éloignés de la lecture (publics empêchés notamment). En la matière, la Bibliothèque publique d’information (Bpi), établissement public de référence, joue un rôle de laboratoire au service de toutes les bibliothèques, en expérimentant certaines pratiques pour élargir et diversifier les publics qui la fréquentent. Ses missions nationales ont été revues et consolidées en 2024.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France (BnF) ou dans des bibliothèques relevant de collectivités territoriales. L’État soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF, dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques. La priorité est donnée à la numérisation et à la conservation de la presse ancienne, à la BnF et en région.
 
@@ -1286,7 +1248,6 @@ Dans le secteur de la musique enregistrée, le Centre national de la musique (CN
 ##### INDICATEUR 2.2 : Part de marché des librairies indépendantes
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1329,7 +1290,6 @@ Sources de données :
 -2e ligne : compteur d’entrées et de sorties du Centre national d’art et de culture Georges Pompidou.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 -3e ligne : rapports annuels des bibliothèques municipales traités dans la base de données du service du livre et de la lecture du ministère de la culture.
 
@@ -1364,7 +1324,6 @@ Sources des données :
 - Système d’information de la BnF
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1402,7 +1361,6 @@ Sources des données :
 -2de ligne : base bibliographique Électre. La classification Dewey, utilisée par la base bibliographique Électre, qui recense tous les ouvrages commercialisés en France, permet de cerner finement les secteurs considérés comme relevant de la vente lente : art et bibliophilie, littérature classique, littérature étrangère, littérature scientifique et technique, philosophie, sciences humaines et sociales, poésie et théâtre.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1445,7 +1403,6 @@ En 2025, la part de marché des librairies indépendantes pourrait se maintenir 
 - La régulation des frais de livraison est entrée en vigueur en octobre 2023 ; parmi les effets anticipés, elle pourrait inciter les clients en ligne à préférer désormais l’achat en magasin, notamment en librairie, plutôt que l’achat en ligne livré à domicile.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1501,7 +1458,6 @@ En 2025, la part de marché des librairies indépendantes pourrait se maintenir 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t363 pages=55 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1530,7 +1486,6 @@ En 2025, la part de marché des librairies indépendantes pourrait se maintenir 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t157 pages=56 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -1572,7 +1527,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2025, le montant pris en compte dans le total 2025 correspond au dernier chiffrage connu (montant 2024 ou 2023); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t151 pages=57 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (7)
@@ -1591,7 +1545,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1608,7 +1561,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ### Dépenses pluriannuelles
 
@@ -1636,7 +1588,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1672,7 +1623,6 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2024, so
 Ce montant sera couvert en CP 2025 à hauteur de 4,8 M€, en CP 2026 à hauteur de 9,1 M€, en CP 2027 à hauteur de 10,7 M€ et en CP au-delà de 2027 à hauteur de 20,8 M€. Les CP 2025 demandés sur AE nouvelles s’établissent ainsi à 353,2 M€ sur un montant total de CP de 358 M€.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ### Justification par action
 
@@ -1718,7 +1668,6 @@ Les quatre axes du COP 2022-2026 sont les suivants :
 - AXE 4 : S’appuyer sur un modèle de gestion responsable pour remplir efficacement nos missions.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs, la BnF a conclu depuis janvier 2013, via sa filiale BnF-Partenariats, des contrats avec des entreprises privées afin de mettre en œuvre des partenariats de numérisation susceptibles de bénéficier de financements dans le cadre du programme des investissements d’avenir.
 
@@ -1737,7 +1686,6 @@ Le ministère de la Culture poursuivra en 2025 l’élan donné par le plan Bibl
 Parmi les dispositifs ainsi mis en œuvre, il convient de citer les « contrats territoire-lecture » (CTL) qui constituent un outil de soutien majeur au développement de la lecture, en particulier dans les quartiers prioritaires, et les contrats départementaux lecture (CDL), créés en 2018 pour soutenir le développement des bibliothèques départementales, au service de la ruralité et des petites villes. Portés au niveau déconcentré par les directions régionales des affaires culturelles (DRAC), ces contrats se sont imposés comme un outil efficace pour ancrer le livre et la lecture dans les territoires et, parfois, accentuer le rôle déterminant des bibliothèques dans l’aménagement culturel et économique du territoire.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 L’action spécifique en faveur de l’économie du livre vise, quant à elle, à promouvoir et à préserver la diversité de la création éditoriale. Elle s’attache, pour cela, à la défense des grands équilibres économiques du secteur et à l’amélioration de la situation de l’édition et de la distribution indépendantes.
 
@@ -1758,7 +1706,6 @@ Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et des
 - à la promotion de l’action des médiathèques grâce à l’organisation d’une journée annuelle Biblis en folie ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 - à la Maison du dessin de presse, visant à affiner le programme scientifique et culturel, à concevoir le parcours muséographique, à la faire vivre avant son incarnation parisienne en 2027, au travers d’un site Internet, de l’organisation d’expositions et de manifestations culturelles, à Paris ou en régions, ou l’organisation d’un réseau de partenaires français et étrangers.
 
@@ -1798,7 +1745,6 @@ Ces crédits permettent de soutenir plusieurs types d’actions.
 ###### 1) Le soutien à la conservation et à la diffusion du patrimoine écrit :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Il s’agit en premier lieu des crédits destinés à la nouvelle ambition nationale consacrée à la presse, en lien avec la construction du Conservatoire national de la presse de la BnF à Amiens : plan national de numérisation, par la BnF et par les bibliothèques territoriales, et politique nationale de conservation partagée entre l’ensemble des bibliothèques, dans une logique de développement durable (4,65 M€ en CP). L’objectif est double : 1° porter, en cinq ans (2024-2028), de 40 à 60 millions le nombre de pages de presse numérisées par la Bibliothèque nationale de France (BnF) et par les collectivités territoriales (bibliothèques municipales, services d’archives) ; 2° coordonner la conservation définitive des titres de presse (journaux, magazines, revues) par certaines bibliothèques sur le territoire national, pour permettre à d’autres bibliothèques de les éliminer. Cette rationalisation, coordonnée au niveau national et décentralisée, de la conservation vise à dégager des surfaces de magasin dans les bibliothèques territoriales et universitaires, dans une logique de développement durable. Par ailleurs, s’ajoutent les crédits destinés à l’achèvement du signalement des manuscrits et des livres anciens, au déploiement des plans de sauvegarde des biens culturels et au soutien des collectivités territoriales pour des acquisitions d’intérêt national, en particulier dans le cas des régions dépourvues de Fonds régionaux de restauration et d’acquisition des bibliothèques (FR(R)AB). La dotation 2025 s’élèvera à 0,6 M€.
 
@@ -1824,7 +1770,6 @@ Par ailleurs, des crédits d’intervention sont destinés à différentes struc
 3) Le développement de l’accès aux livres pour les personnes en situation de handicap visuel (0,5 M€ en AE et 1,3 M€ en CP) : Un accès rapide des personnes handicapées au livre constitue un enjeu majeur pour simplifier la vie quotidienne des 12 millions de nos concitoyens. Grâce au numérique, il s’agit d’aider la scolarité des enfants, en accélérant la mise à disposition de manuels accessibles à leur handicap, comme d’offrir la lecture tout au long de la vie, pour le plaisir, pour l’exercice d’un métier ou pour la vie quotidienne.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 Fruit d’un travail de longue haleine entre administrations (Culture, Affaires sociales, Éducation nationale, Enseignement supérieur), établissements publics (BnF, Institut national des jeunes aveugles/INJA), professionnels de l’édition et représentants des personnes en situation de handicap, la création de portail national de l’édition accessible et adaptée, décidée en 2022 par le Gouvernement, est entrée en phase opérationnelle en 2024.
 
@@ -1851,7 +1796,6 @@ Ces crédits ont vocation à être mobilisés pour soutenir le secteur de l’é
 ·- la Centrale de l’édition, groupement d’intérêt économique chargé à la fois de favoriser l’exportation à l’étranger des livres en langue française et de permettre l’application dans les territoires ultramarins de la loi de 1981 sur le prix du livre, en soutenant l’approvisionnement des détaillants ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 ·- le Syndicat de la librairie française, qui regroupe aujourd’hui près de 700 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l’activité principale. Au cœur de ses missions figure l’amélioration de la connaissance par les acteurs du secteur des principes inscrits dans la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d’un large public sur l’ensemble du territoire. ·- le Bureau international de l’édition française (BIEF) qui est chargé de faciliter et d’encourager les exportations et les échanges de droits pour les 280 maisons et groupes d’édition française qui en sont membres (environ 300), par des actions de promotion de la production éditoriale française sur les salons et foires du livre à l’international, par une activité de veille et d’analyse des marchés étrangers et par une mise en réseau des éditeurs français avec leurs homologues étrangers dans le cadre de rencontres professionnelles.
 
@@ -1882,7 +1826,6 @@ Ces crédits ont principalement vocation à :
 L’action « Industries culturelles » soutient les politiques transversales en faveur du développement des industries culturelles et créatives, et de la diversité et du renouvellement de la création, dans un contexte où toutes les industries de contenu (livre, musique, cinéma et audiovisuel) ont vu leur modèle fortement remis en cause par la transition numérique et ont subi à des degrés divers l’impact de la crise sanitaire.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 En effet, si la numérisation et la diffusion de contenus sur Internet constituent une opportunité de promotion et de rayonnement des artistes et de leurs œuvres, y compris au-delà de nos frontières, elles sont également des facteurs de déséquilibre pour les modèles économiques de la filière, en raison du piratage de masse qu’elles sont susceptibles d’induire. Cela constitue une menace pour la rémunération des créateurs et de l’ensemble de la chaîne de valeur et, partant, pour le renouvellement de la création et de la diversité culturelle.
 
@@ -1901,7 +1844,6 @@ Les interventions en faveur du cinéma, intégralement prises en charge par le C
 Les crédits centraux destinés à soutenir le secteur de la musique enregistrée sont reconduits par rapport à 2024. Si les principaux organismes d’intérêt général que le ministère contribuait à financer pour animer sa politique en direction du secteur ont été intégrés au CNM en cours d’année 2020, d’autres organismes dédiés au développement, à la structuration et la mise en valeur de l’industrie musicale continuent d’être directement soutenus par le ministère : Fédération nationale des labels indépendants (FELIN), Victoires de la musique, Marché des musiques actuelles (MAMA), Guilde des artistes de la musique (GAM), etc.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 L’établissement dispose des ressources de deux taxes affectées : la taxe sur les spectacles de musiques actuelles et de variétés et, depuis 2024, de la taxe sur la diffusion en ligne d’enregistrements phonographiques musicaux ou de vidéomusiques (dite taxe « streaming »).
 
@@ -1922,7 +1864,6 @@ Enfin, la contribution française au financement de l’observatoire européen d
 L’établissement a achevé sa structuration en 2021, en accueillant les personnels et les missions des associations d’intérêt général de la filière pressenties pour le rejoindre ; en 2022, il atteint le niveau cible de sa subvention pour charge de service public, qui correspond à la somme des crédits historiquement dévolus au soutien des organismes intégrés au CNM (FCM, Calif, Bureau Export, IRMA) et des dispositifs dont il a repris la gestion (aide à l’innovation et à la transition numérique, observatoire de l’économie de la filière musicale), soit 6,8 M€, auxquels sont venus s’ajouter 20 M€ de montée en puissance triennale du financement de l’État en faveur de l’établissement, conformément aux engagements pris par le Gouvernement lors de sa création (7,5 M€ de mesures nouvelles en 2020, puis 7,5 M€ en 2021 et 5 M€ en 2022). En 2023, un complément de 0,97 M€ a été intégré en base, correspondant, d’une part, au soutien apporté par l’État dans le contexte de hausse des prix et en particulier des tensions sur ceux de l’énergie et destiné, d’autre part, à financer un dispositif d’accompagnement de la transition écologique du secteur.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1958,7 +1899,6 @@ Tableau non publié dans le PAP, visant à assurer la cohérence entre le Lot Cr
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -1979,7 +1919,6 @@ Tableau non publié dans le PAP, visant à assurer la cohérence entre le Lot Cr
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2014,7 +1953,6 @@ En 2025, la BnF poursuivra sa stratégie de développement pour accueillir davan
 En 2023 et 2024, une remontée progressive du niveau de fréquentation s’est poursuivie pour les salles de lecture d’étude et de recherche, s’approchant des chiffres antérieurs à la crise sanitaire. Les nouveaux espaces du site
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 Richelieu (salle Ovale, tous publics ; musée) ont remporté un franc succès, depuis leur ouverture en septembre 2022. Cet élargissement de l’offre culturelle a permis à la BnF d’atteindre en 2023 un record de fréquentation : 1 483 940 visites (contre 1 310 574 en 2019, avant la crise sanitaire). La fréquentation en ligne a totalisé, toutes sites Internet de la BnF confondus, 41 millions de visites en 2023. La BnF continuera, en dialogue avec ses usagers, à enrichir et à moderniser ses offres et services, physiques et numériques, pour les faire correspondre au plus près des attentes des publics. L’année 2025 verra également, grâce à un financement exceptionnel dédié, la poursuite du programme national de numérisation de la presse ancienne, conservée à la BnF et en région, et dont elle assure le pilotage. Cette politique de numérisation double une stratégie nationale visant à coordonner la conservation partagée des titres dans toutes les bibliothèques françaises, dans une logique de développement durable.
 
@@ -2045,7 +1983,6 @@ Enfin, en 2025, la BnF débutera la mise en œuvre progressive du dépôt légal
 La subvention pour charges de service public connaît une évolution de +4,74 M€ entre le PLF 2025 et la LFI 2024 afin notamment de compenser les charges incompressibles de l’établissement. La subvention pour charges d’investissement reste stable par rapport à 2024.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2083,7 +2020,6 @@ La directrice, Christine Carrier, a été renouvelée pour la troisième et dern
 L’élaboration d’un nouveau COP dépend désormais du projet scientifique et culturel de la Bpi et des impératifs liés au relogement provisoire de l’établissement (infra). Le mandat de l’actuelle directrice arrivant à échéance en octobre 2024, la rédaction du COP de la Bpi sera différée afin que sa durée coïncide avec celle du mandat du prochain dirigeant. Enfin, en tant qu’établissement hébergé par le CNAC-GP, la Bpi sera intégrée dans le futur schéma pluriannuel de stratégie immobilière du Centre Pompidou.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 L’année 2024 a permis une révision des missions nationales de la Bpi, conduite avec sa tutelle. Ont été réaffirmées ses missions de diffusion du cinéma documentaire dans les bibliothèques territoriales, de veille des ressources numériques éditées pour ces bibliothèques, d’étude sur l’évolution des bibliothèques et de centre de ressources en matière de handicap.
 
@@ -2116,7 +2052,6 @@ Les subventions courantes sont en reconduction entre le PLF 2025 et la LFI 2024.
 L’échéancier de délégation de CP en faveur du projet de relogement a été recalé conduisant à une diminution de 1,65 M€ au PLF 2025 par rapport à la LFI 2024.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2151,7 +2086,6 @@ Le Conseil d’Administration du 5 juillet 2024 a renouvelé son Bureau comme su
 - Costa-Gavras, Président ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 - Olivier Assayas et Laurence Braunberger, vice-Président et vice-Présidente ;
 
@@ -2180,7 +2114,6 @@ La reconstruction image du film Napoléon d’Abel Gance, ainsi que l’enregist
 Le projet d’installation d’une antenne à Marseille dans le cadre du plan « Marseille en grand » se poursuit sur 2025 en espérant une installation effective en 2026 ou 2026 sur le site de la Plateforme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t151 pages=78 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2221,7 +2154,6 @@ Institué par la loi, le CNC a pour mission de financer et de développer tous l
 Pour remplir sa mission culturelle et économique, le CNC attribue des aides dont les principes sont prévus dans le Règlement général des aides (RGA). Ces aides sont exclusivement financées par des taxes affectées suivant le principe selon lequel l’aval (les diffuseurs) finance l’amont (la création des œuvres qui enrichissent leurs programmes).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2242,7 +2174,6 @@ En premier lieu, il s’agira d’accentuer le rééquilibrage des soutiens du C
 Enfin, le quatrième axe consiste à inscrire, encore et toujours, le CNC lui-même dans un processus d’amélioration continue. Fort des enseignements tirés de la revue générale des soutiens menée de 2019 à 2021, le Centre poursuivra la démarche de rénovation et de rationalisation progressive de ses aides, l’objectif étant de corriger les dysfonctionnements identifiés et d’adapter les soutiens aux évolutions du secteur.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t151 pages=80 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2283,7 +2214,6 @@ Le CNL est un établissement public à caractère administratif, placé sous la 
 Il a pour mission de favoriser la création, l’édition, la diffusion et la promotion des œuvres littéraires ou scientifiques les plus qualitatives, à travers des actions de soutien aux professionnels de la chaîne du livre, qu’ils s’agissent d’auteurs, de traducteurs, d’éditeurs, de libraires, de bibliothécaires, d’organisateurs de manifestations littéraires ou de structures d’accompagnement ou de valorisation du secteur du livre. Il attribue des subventions et des prêts après avis de commissions spécialisées. Les interventions du CNL répondent à un double objectif culturel et économique, par un soutien à la création littéraire et à la diffusion des œuvres auprès du public ainsi que par un soutien à la prise de risque intrinsèque aux choix des acteurs de la chaîne du livre, notamment en matière de création et de diffusion culturelle la plus large. Par ailleurs, le CNL est aussi un lieu d’échanges entre professionnels du livre, lui conférant une place particulière au cœur du secteur.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2326,7 +2256,6 @@ Dans le cadre de la politique d’éducation artistique et culturelle, le CNL po
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 Entre le PLF 2025 et la LFI 2024 la subvention pour charges de service public (SCSP) apparaît en diminution de 0,44 M€. La subvention pour charges d’investissement est reconduite.
 
@@ -2363,7 +2292,6 @@ Le Centre national de la musique (CNM) est un établissement public à caractèr
 - Soutenir l’ensemble du secteur professionnel, dans toutes ses pratiques et dans toutes ses composantes ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 - Soutenir l’écriture, la composition, l’interprétation, la production, l’édition, la promotion, la distribution et la diffusion de la musique et des variétés sous toutes leurs formes et auprès de tous les publics, aux niveaux national et territorial, en complémentarité des dispositifs directement déployés par le ministère chargé de la culture ;
 
@@ -2398,7 +2326,6 @@ Le CP comporte 40 membres représentants des organisations directement concerné
 Enfin, l’article 3 dudit décret prévoit qu’un contrat pluriannuel d’objectifs et de performance soit conclu entre l’établissement et l’État au regard de ses missions. L’établissement ayant été entièrement mobilisé durant ses trois premières années d’existence au soutien de la filière musicale dans le contexte de crise sanitaire et par les étapes de sa propre construction, il n’apparaissait pas pertinent de procéder à la fixation d’objectifs et d’indicateurs avant un retour à un rythme de fonctionnement de croisière et à des activités plus pérennes. Des orientations stratégiques pour la période 2023-2025 ont été approuvées par le Conseil d’administration et ont servi de socle à l’élaboration du contrat pluriannuel d’objectifs et de performance adopté pour la période 2024-2028.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Perspectives 2025
 
@@ -2425,7 +2352,6 @@ Les concertations menées en 2023 sur le financement de la filière musicale ont
 Le montant de la subvention pour charge de service public allouée au Centre national de la musique est en diminution en 2025 à hauteur de -1,3 M€ par rapport à 2024.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 

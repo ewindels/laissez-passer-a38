@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -168,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Économie
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -193,7 +191,6 @@ Bpifrance Assurance Export accompagne à l’international des PME et des ETI en
 L’autorité de régulation des communications électroniques et des postes (ARCEP) et l’autorité de la concurrence (ADLC) contribuent également au développement économique en visant à garantir une concurrence saine entre les acteurs. De son côté, l’agence nationale des fréquences (ANFR) contribue aux enjeux d’innovation, de développement du spectre hertzien et de déploiement des réseaux mobiles.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Économie Mission 9 -->
 
 2/ Le programme « Statistiques et études économiques » (programme 220) couvre les activités de l’Institut national de la statistique et des études économiques (Insee) : collecter, produire, analyser et diffuser des informations socio-économiques et gérer le répertoire des entreprises (Sirene), le répertoire national d’identification des personnes physiques (RNIPP) et le répertoire électoral unique. L’Insee coordonne les travaux des services statistiques ministériels et contribue, en lien avec Eurostat et avec ses homologues de l’Union européenne, à la production de statistiques européennes harmonisées.
 
@@ -214,7 +211,6 @@ Sur le plan national, la mission supporte des politiques ambitieuses de soutien 
 Le secteur postal connaîtra en 2023 des changements majeurs : le lancement de la nouvelle gamme courrier du service universel postal, le déploiement de la réforme globale du service public de distribution postale de la presse et la mise en place du nouveau contrat de présence postale territoriale 2023-2025. Le soutien financier de l’État à La Poste pour la réalisation de ses missions de service public sera confirmé pour les cinq prochaines années dans le contrat d’entreprise conclu entre l’État et La Poste (2023-2027).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission Présentation stratégique de la mission PLF 2023 -->
 
 La DG Trésor aura pour priorités la poursuite des actions en faveur du soutien à l’économie française dans le contexte post crise sanitaire et de guerre en Ukraine. Elle porte la rémunération de la Banque de France au titre des missions que l’État lui confie et, à compter de 2023, la rémunération de la Banque Postale au titre de la mission d’accessibilité bancaire.
 
@@ -237,7 +233,6 @@ La Direction générale des entreprises et la Direction générale du Trésor pa
 ##### Dans le cadre du projet de loi de finances, et à la suite de son engagement lors de la COP26, le Gouvernement souhaite par ailleurs anticiper à 2023 l’arrêt des garanties publiques à l’export aux secteurs pétroliers et gaziers, cet
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Économie Mission 11 -->
 
 arrêt concernant l’ensemble de la chaîne de valeur du secteur de toutes les énergies fosiles  : depuis l’exploration-production, jusqu’au raffinage en aval, en passant par le transport et le stockage.
 
@@ -269,7 +264,6 @@ En 2023, l’Arcep continuera à mettre en œuvre ses missions pour répondre au
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -308,7 +302,6 @@ L’indicateur d’impact mesure le différentiel de taux de croissance de la va
 L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garantie sur la croissance de la VA entre T -1 et T+2, T étant l’année du soutien. Le périmètre de cet indicateur couvre l’ensemble des fonds (développement, transmission, trésorerie) à l’exclusion du fonds création (l’analyse d’impact tient compte de la dynamique de la trajectoire économique des entreprises soutenues et de leur contrefactuel avant le soutien, ce qui ne permet pas d’inclure les entreprises en création par construction). Le résultat 2021 indique que le taux de croissance à trois ans des entreprises soutenues par Bpifrance pour la cohorte 2016 est de 7,8 points supérieur à celui des entreprises de comparaison. L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour la cohorte 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Économie Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -366,10 +359,8 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Économie Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -451,10 +442,8 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Économie Mission 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -503,7 +492,6 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 19 -->
 
@@ -514,7 +502,6 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -541,7 +528,6 @@ En 2022, le programme a porté des mesures de soutien aux entreprises dans le ca
 En 2023, les enjeux financiers du programme continuent de porter sur les aides et le soutien à la compétitivité de l’économie, à travers notamment le dispositif de compensation carbone pour prévenir le risque de délocalisation des industries. Ils traduisent également la volonté de l’État de soutenir les territoires les plus fragiles, avec notamment la consolidation de son soutien à la Poste dans le contexte de la négociation d’un nouveau contrat d’entreprise avec l’État. Les enjeux d’innovation, sous la forme notamment d’un accompagnement renforcé des start-ups, de transition écologique et de développement durable seront structurants pour le programme, justifiant la création d’emplois au sein des services concernés. Le renforcement des moyens dédiés à Business France permettra d’augmenter sensiblement le nombre d’entreprises accompagnées sur les marchés internationaux et de poursuivre le développement de nouveaux outils de promotion à l’international. A partir de 2023, le ministère devenant pleinement compétent en matière de tourisme, le programme 134 contribuera à la politique de soutien à ce secteur d’activité vital pour l’économie nationale.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Présentation stratégique Programme n° 134 21 -->
 
 Enfin, le programme gagne en lisibilité en adoptant une présentation de ses dépenses fiscales par grands objectifs de politiques publiques et en se dotant de deux nouveaux indicateurs de performance relatifs au dispositif de garantie de Bpifrance et au suivi du prix de l’électricité pour les industries électro-intensives.
 
@@ -564,7 +550,6 @@ Au travers de la tutelle de l’Agence nationale des fréquences (ANFR), la DGE 
 L’exercice 2023 marquera des évolutions majeures dans le domaine postal : le lancement de la nouvelle gamme courrier du service universel postal, le déploiement de la réforme globale du service public de distribution postale de la presse et la mise en place du nouveau contrat de présence postale territoriale 2023-2025. Le soutien financier de l’État à La Poste pour la réalisation de ses missions de service public sera confirmé pour les cinq prochaines années dans le contrat d’entreprise entre l’État et La Poste 2023-2027.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 Présentation stratégique PLF 2023 -->
 
 ##### 2/ Le renforcement du soutien à l’internationalisation des entreprises face à la crise
 
@@ -589,7 +574,6 @@ En 2023, Bpifrance Assurance Export reprendra différentes missions financières
 ##### a) La direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) protège les consommateurs et les entreprises en veillant à la loyauté des marchés ainsi qu’au respect des règles de concurrence entre les acteurs économiques.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Présentation stratégique Programme n° 134 23 -->
 
 La DGCCRF contrôle les délais de paiement, lutte contre les déséquilibres significatifs manifestes dans les relations commerciales et sur les marchés émergents, vérifie l’égalité d’accès à la commande publique et lutte contre les pratiques anti-concurrentielles. Elle garantit également la confiance des consommateurs en s’assurant de la bonne application, par les professionnels, de leurs obligations en ce qui concerne la qualité et la sécurité des produits de consommation courante.
 
@@ -610,7 +594,6 @@ L’Arcep poursuivra également le développement de ses compétences pour assur
 En 2023, l’Autorité déploiera son action autour de plusieurs objectifs thématiques. Tout d’abord, elle veillera au bon fonctionnement concurrentiel des marchés numériques. L’Autorité poursuivra ainsi le décryptage des enjeux liés au développement des marchés numériques et aux pratiques des grands acteurs du secteur qu’elle a entrepris depuis plusieurs années. Dans cette perspective, l’Autorité a lancé en 2022 une enquête sectorielle pour appréhender le fonctionnement du secteur de l’informatique en nuage (cloud) et ses enjeux en matière de concurrence. Elle assurera également la mise en place de la législation européenne sur les marchés numériques («  Digital Markets Act ») au niveau national.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 Présentation stratégique PLF 2023 -->
 
 En 2023, l’Autorité de la concurrence poursuivra son engagement en faveur des objectifs de développement durable fixés par la loi climat au niveau national et par le Pacte vert au niveau européen en accordant une attention spécifique aux pratiques anticoncurrentielles nuisibles au développement durable et en accompagnant les entreprises souhaitant promouvoir des comportements vertueux.
 
@@ -647,7 +630,6 @@ Enfin, l’Autorité de la concurrence continuera son engagement en faveur de la
 ##### INDICATEUR 4.2 : Renforcement des partenariats d'Atout France
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -682,7 +664,6 @@ Cet objectif permet également d’évaluer la performance des dépenses fiscale
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -729,7 +710,6 @@ Périmètre des entreprises analysées  : entreprises soutenues en garantie, ho
 Définition de la pérennité ; le taux de pérennité est déterminé par le nombre d’entreprises pour lesquelles aucune dissolution ou radiation définitive n’a été prononcée dans les trois ans suivant l’intervention, rapporté au nombre total d’entreprises dans l’échantillon initial. Ce taux est déterminé à partir des données issues d’Altarès provenant du Bulletin officiel des annonces civiles et commerciales / BODACC.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 27 -->
 
 Modalités de calcul : cet indicateur mesure l’écart de taux de pérennité à 3 ans entre l’échantillon des entreprises soutenues et une population de comparaison. Il s’appuie sur une méthodologie similaire à celle de l’indicateur de valeur ajoutée décrite supra (construction d’un échantillon témoin d’entreprises non soutenues mais initialement similaires aux entreprises soutenues, à partir d’une méthode d’appariement sur caractéristiques observables)
 
@@ -773,7 +753,6 @@ Mode de collecte des données :
 Les données afférentes aux interventions en garanties et à l’identification des entreprises bénéficiaires sont collectées via les systèmes d’information de Bpifrance, puis stockées dans un entrepôt de données de Bpifrance accessible à la Direction des Études de Bpifrance.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2023 -->
 
 Modalités de calcul :
 
@@ -798,7 +777,6 @@ Le résultat 2021 indique que chaque euro de fonds publics mobilisés en 2020 a 
 Il convient toutefois de noter que l’évolution future de ces trois indicateurs (supra) est soumise à de nombreuses inconnues indépendantes de l’action de Bpifrance. Ces aléas incluent notamment le comportement de la demande de financement émanant des entreprises sur les différents segments de marché couverts par la garantie, cette demande étant susceptible de varier en fonction de la conjoncture. D’autre part, le recours ou non à la garantie pour servir cette demande dépend du comportement des banques partenaires (politique commerciale, stratégie de gestion du risque, perception de ce niveau de risque en lien avec la conjoncture, etc…). Enfin, les performances des entreprises bénéficiaires ainsi que celles du contrefactuel dépendent également de nombreux facteurs indépendants de l’action de Bpifrance, et notamment de l’évolution de la conjoncture.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 29 -->
 
 #### INDICATEUR
 
@@ -836,7 +814,6 @@ L’indicateur proposé vise à mesurer la préservation de la compétitivité-p
 L’indicateur vise un maintien d’un différentiel de prix comparable aux différentiels historiques. En 2021, la situation a été plutôt favorable en France. Une explication possible est l’augmentation des prix de l’électricité observée pendant le second trimestre, conduite principalement par l’augmentation des prix sur les marchés du gaz qui aurait affecté plus significativement l’Allemagne, pour laquelle la production électrique à partir de gaz représente une part plus importante qu’en France. Cette augmentation du prix du gaz a été le résultat d’un faisceau d’effets conjoncturels et notamment une offre en gaz limitée par de moindres investissements pendant la crise du Covid et qui s’est révélée insuffisante pour répondre à la demande faisant suite à la reprise économique post-Covid plus forte que prévue. La cible, moins importante pour la période 2022-2023, se justifie par la prise en compte de la très faible disponibilité du parc nucléaire français qui dégradera fortement la compétitivité de l’électricité française via une augmentation significative du prix en France. Cette situation devrait demeurer dégradée jusqu’en 2024, d’où une cible plus faible, puis être totalement résorbée à l’horizon 2025.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Améliorer l'efficacité du soutien public à l'internationalisation des entreprises
 
@@ -873,7 +850,6 @@ Compte tenu des répercussions de la crise sanitaire sur les échanges mondiaux 
 Au titre de 2020, l’indicateur s’élevait à 26 168 € de subvention par opération d’internationalisation aboutie soit une hausse de 47 % (dégradation) par rapport à 2019 et un dépassement de la cible initiale de 45 %. Cette forte hausse s’explique par une très forte baisse (-35 %) du dénominateur directement imputable à la crise sanitaire (courants d’affaires export et projets d’investissement étrangers aboutis en France) passant de 5 679 en 2019 à 3 704 en 2020 alors que dans le même temps, le montant de la subvention ne diminue que de 4 % (-4,1 M€ ; pour des motifs qui ne sont pas liés à la crise sanitaire).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 31 -->
 
 La prévision 2021 correspondait initialement à la valeur plafond définie pour cet indicateur dans le contrat d’objectifs et de moyens (COM) de Business France. Elle reposait, d’une part, sur la trajectoire de la subvention versée à Business France et, d’autre part, sur les résultats attendus à la hausse en termes de contribution de Business France à l’internationalisation de l’économie française (augmentation des courants d’affaires à l’export et des projets d’investissements étrangers réalisés en France). Pour 2021, la cible a donc été révisée afin de la mettre en cohérence avec les objectifs fixés dans le COM de l’agence qui ont fait l’objet d’un avenant pour 2021. Pour ce faire, la cible initiale a été réduite de sa composante « salons » étant considéré que cette activité est la plus sinistrée par la crise et que l’agence n’a pas de maîtrise sur la tenue ou non de ces événements dont les annulations sont imputables aux dispositions sanitaires dans les pays hôtes.
 
@@ -902,7 +878,6 @@ Les mesures correctives visent à responsabiliser les professionnels et permette
 L'indicateur 3.2 permet de mesurer l'impact de l'action de la DGCCRF sur un opérateur lorsqu’elle contrôle la mise en œuvre de la mesure de police administrative par le professionnel et plus généralement sur un marché qu'elle aura particulièrement ciblé dans le cadre de ses enquêtes programmées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -949,7 +924,6 @@ Source de données : système d'information de la DGCCRF
 L’évolution des types de contrôles effectués à partir de 2023 compte tenu du transfert de la mission de sécurité sanitaire de l’alimentation au Ministère de l’Agriculture et de la Souveraineté alimentaire, va entraîner un impact difficile à prédire sur cet indicateur. En effet, l’activité de sécurité sanitaire de l’alimentation représentait environ 15 000 visites par an dédiées à la sécurité sur un total de 130 000 visites par an.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 33 -->
 
 #### OBJECTIF 4 – Développer l'attractivité touristique de la France
 
@@ -981,7 +955,6 @@ En vertu des décrets d’attribution du ministère de l’Europe et des Affaire
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1034,10 +1007,8 @@ En vertu des décrets d’attribution du ministère de l’Europe et des Affaire
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 35 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p036-t226 pages=36 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1112,10 +1083,8 @@ En vertu des décrets d’attribution du ministère de l’Europe et des Affaire
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1205,7 +1174,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 45 -->
 
 <!-- tableau id=p045-t622 pages=45 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -1219,7 +1187,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p046-t173 pages=46 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -1261,7 +1228,6 @@ Les dépenses fiscales du programme 134 participent à cinq grandes politiques p
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 47 -->
 
 Les différents objectifs des dépenses fiscales présentés ci-dessous ont été reconstitués à partir des débats parlementaires, des études d’impact, des textes réglementaires et de travaux d’évaluation de ces mesures.
 
@@ -1313,7 +1279,6 @@ Avant 2009, la restauration à emporter bénéficiait d’un taux de TVA à 5,5
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 Source  : tome II des voies et moyens, PLF2023.
 
@@ -1364,7 +1329,6 @@ Dans le contexte de hausse significative des prix de l’énergie, la loi de fin
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 49 -->
 
 Source  : tome II des voies et moyens, PLF2023.
 
@@ -1393,7 +1357,6 @@ Les FIP et FCPI constituent une part réduite de l’activité du capital dével
 Concernant le plan d’épargne actions, les actions détenues par les ménages au travers du PEA représentent, en 2020, 17,2 % du total d’actions détenues par les ménages [6].
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p050-t144 pages=50 -->
 - **Titre** : Tableau n° 4 : Mesures visant à soutenir le développement des fonds propres des entreprises et les jeunes entreprises ( M€)
@@ -1433,7 +1396,6 @@ Neuf dépenses fiscales du programme 134 visent à favoriser la transmission d�
 - l’exonération des plus-values professionnelles en cas de cession à titre onéreux d’une entreprise individuelle ou d’une activité par une société de personnes ou en cas de cessation d’un office d’avoué dans le cadre du départ à la retraite du cédant ou de l’associé de la société cédante, pour 87 M€ en 2022 ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 51 -->
 
 - l’abattement fixe applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite, estimé à 73 M€ en 2022.
 
@@ -1477,7 +1439,6 @@ Quatre dépenses du programme 134 allègent le régime fiscal des impatriés, p
 La principale exonération, qui porte sur l’impôt sur les revenus liés à l’impatriation, est ainsi estimée à 229  M € de pertes de recettes en 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 Les allègements fiscaux en faveur des impatriés visent à attirer les cadres et les dirigeants arrivant en France depuis l’étranger, en allégeant notamment l’impôt sur le revenu auquel ces personnes sont assujetties. L’objectif est de rendre le territoire national plus attractif pour les sièges d’entreprise en facilitant l’accueil de leurs cadres et de leurs dirigeants, et, ainsi, de favoriser l’activité et l’emploi. Le régime fiscal des impatriés a été amélioré en 2017, à la suite du Brexit.
 
@@ -1553,14 +1514,12 @@ Les allègements fiscaux en faveur des impatriés visent à attirer les cadres e
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 53 -->
 
 Source : Tome II Voies et moyens.
 
 Lecture : Epsilon : estimation inférieure à 500 000 € des non-recettes liées à la mesure
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### 7. Mesures dont l’incidence a pris ou va prendre fin
 
@@ -1601,7 +1560,6 @@ Douze mesures sont des mesures conjoncturelles ou dont l’extinction a été d�
 [3] Un second taux réduit de 7 % a été créé par la LFR 2011-1978 du 28 décembre 2011, en plus du taux réduit de 5,5 %.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 55 -->
 
 ## Justification au premier euro
 
@@ -1634,7 +1592,6 @@ Cette augmentation s’explique pour l’essentiel par l’augmentation de 361,7
 Les principales évolutions du programme concernent le transfert de 60 emplois de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) vers la Direction générale de l’alimentation (DGAL) du ministère de l’agriculture et de la souveraineté alimentaire (MASA) dans le cadre de la création d’une police unique en charge de la sécurité sanitaire des aliments (SSA), le transfert de 35,49 M€ des dispositifs liés au tourisme en provenance du ministère de l’Europe et des affaires étrangères (MEAE), et l’intégration de la reprise des activités de soutien aux exportations des entreprises de Natixis par Bpifrance Assurance Export.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -1679,7 +1636,6 @@ Les transferts de crédits hors titre 2 sont au nombre de 4 :
 - un transfert sortant de 40 198 € à destination du programme 206 « Qualité et sécurité sanitaires de l’alimentation " (13 771 €) et 215 « Conduite et pilotage des politiques de l’agriculture » (26 427 €) dans le cadre du transfert des emplois de la DGCCRF vers la Direction générale de l’Alimentation (DGAL) du ministère de l’agriculture et de la souveraineté alimentaire (MASA) au titre de la création d’une police unique en charge de la sécurité sanitaire des aliments (SSA).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 57 -->
 
 <!-- tableau id=p057-t164 pages=57 -->
 - **Titre** : MESURES DE PÉRIMÈTRE
@@ -1721,7 +1677,6 @@ Le plafond d’emplois a été construit en intégrant :
 - le solde des corrections techniques de +58 ETPT qui tient compte notamment d’un ajustement de la répartition par catégorie d’emplois du plafond d’emplois de la LFI 2022 ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 - un solde des transferts de -54 ETPT résultant des mouvements suivants :
 
@@ -1771,7 +1726,6 @@ Les 137 autres départs sont des départs en détachement d’agents du ministè
 Les dates moyennes de sortie sont estimées comme intervenant au mois de juin pour l’ensemble des agents des catégories A+, A et C, et au mois de mai pour les agents de la catégorie B.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 59 -->
 
 <!-- tableau id=p059-t160 pages=59 -->
 - **Titre** : Hypothèses d’entrées
@@ -1819,7 +1773,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de mai p
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 La rubrique « Autres » porte les effectifs suivants :
 
@@ -1870,7 +1823,6 @@ Le programme comprend 4 478 ETPT. La répartition par action est détaillée c
 Le recensement correspond au nombre d’apprentis relevant du T2 du ministère pour le programme au titre du recrutement pour l’année scolaire 2022/2023.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 61 -->
 
 <!-- tableau id=p061-t136 pages=61 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1930,7 +1882,6 @@ Il est prévu le versement de 0,78 M€ au titre de l’allocation de retour à
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 Les crédits correspondant aux mesures de transfert s’élèvent à -2,74 M€ en HCAS.
 
@@ -1982,7 +1933,6 @@ L’évolution des coûts par rapport au PLF 2022 s’explique par leur actualis
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 63 -->
 
 3,3 M€ de mesures catégorielles sont intégrées au programme 134 en PLF 2023 dont :
 
@@ -2005,7 +1955,6 @@ L’évolution des coûts par rapport au PLF 2022 s’explique par leur actualis
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc) est portée par le Secrétariat général des ministères économiques et financiers : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2043,7 +1992,6 @@ Au 31 décembre 2022, les engagements non couverts par des CP correspondent esse
 - aux dispositifs relevant du périmètre de la DGE pour 31 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 65 -->
 
 ### Justification par action
 
@@ -2089,7 +2037,6 @@ Ces crédits correspondent à des actions en faveur du numérique et concernent
 - l’initiative France Num pour la transformation numérique des TPE/PME. Ces crédits permettront de poursuivre les actions menées en 2022 : refonte du site francenum.gouv.fr, animation de la communauté des activateurs et partenaires développement du contenu du site, actualisation du baromètre France Num (0,32 M€ en AE et CP).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 Les subventions pour charges de service public sont fixées à 41,55 M€ en AE = CP.
 
@@ -2128,7 +2075,6 @@ La loi du 20 mai 2005 a désigné La Poste comme prestataire chargé de la miss
 La crise sanitaire, en baissant brutalement le volume des plis échangés, a fragilisé le service universel postal dont l’équilibre financier est considérablement dégradé. Afin d’accompagner la mutation de ce service, garantir sa pérennité et son caractère abordable, l’État verse à La Poste depuis 2022 une dotation budgétaire annuelle, modulée en fonction des résultats de qualité de service. La dotation est versée pour compenser les surcoûts supportés par La Poste au titre de l’année N-1. L’avenant au contrat d’entreprise 2018-2022 entre l’État et La Poste signé le 16 janvier 2022 a confirmé le principe de cette dotation et détaillé ses modalités de mise en œuvre.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 67 -->
 
 <!-- tableau id=p067-t184 pages=67 -->
 - **Titre** : Ainsi, la dotation budgétaire versée en 2023 au titre de l’année 2022 variera entre 500 et 520  M€ selon le barème suivant :
@@ -2167,7 +2113,6 @@ Par ailleurs, 5,3 M€ permettront le développement du réseau de soutien à l
 Une dotation est prévue pour l’Agence nationale des fréquences afin de préparer les Jeux Olympiques et Paralympiques de Paris 2024. Cette préparation, débutée dès 2021, se traduit en 2023 par des investissements dans l’acquisition de matériels radioélectriques supplémentaires pour permettre un contrôle simultané sur un grand nombre de sites différents. L’État contribue au financement de ces investissements.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 #### ACTION (8,1 %)
 
@@ -2208,7 +2153,6 @@ Elle finance enfin la participation du ministère aux évènements contribuant 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 69 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2249,7 +2193,6 @@ Cette dotation permet de financer la participation du ministère à l’organisa
 Le programme 134 contribue pour le ministère à la participation de la France à la future exposition universelle d’Osaka-Kansaï (2025), assurée par la société par action simplifiées publique Cofrex.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,7 %)
 
@@ -2296,7 +2239,6 @@ Ces dépenses recouvrent une dotation de 89 409 € finançant la contribution
 Architecte et gardien des biens communs que constituent les réseaux d’échanges, l’Arcep intervient afin de favoriser une concurrence équilibrée fondée sur l’innovation et l’investissement des opérateurs dans les réseaux de communications électroniques à très haut débit fixe et mobile, vecteur du développement économique, de la compétitivité du secteur et de l’attractivité des territoires. Elle veille à la fourniture du service universel, accompagne les pouvoirs publics pour étendre la connectivité sur l’ensemble du territoire et protège contre les atteintes possibles à la neutralité de l’internet. Afin d’intégrer les enjeux de protection environnementale dans sa régulation, elle poursuit aussi ses travaux dans le cadre de la « plateforme pour un numérique soutenable ». Enfin, depuis 2019, l’Arcep est en charge de la régulation de la distribution de la presse.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 71 -->
 
 <!-- tableau id=p071-t190 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2341,7 +2283,6 @@ Les dépenses relatives à l’acquisition des connaissances incluent :
 La politique de développement de régulation par la donnée sur l’ensemble des secteurs régulés se poursuit et se développe avec des travaux de modernisation de l’exploitation des données. Ces évolutions se concrétisent à travers plusieurs projets SI : sites et outils de cartographie fixe et mobile, observatoires enrichis et publiés par l’Arcep, demandés par les utilisateurs.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses d’organisation du débat public-concertation et de groupes de travail européens - prospective (0,66 M€ en AE et CP)
 
@@ -2385,7 +2326,6 @@ Elle a pour objectif de veiller au libre jeu de la concurrence et d’apporter s
 Aux termes de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques, elle est également compétente en matière de régulation de certaines professions du droit (avis sur la fixation des tarifs, établissement d’une cartographie des implantations).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 73 -->
 
 <!-- tableau id=p073-t156 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2434,7 +2374,6 @@ Les frais de déplacement (transport, hébergement et indemnités) sont liés à
 Ce poste comprend les dépenses de formation des agents évaluées, les gratifications des stagiaires accueillis par l’Autorité de la concurrence, la mise à disposition de 2 administrateurs ainsi que les dépenses relatives à l’action sociale et à la santé au travail.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 ##### DEPENSES D’INVESTISSEMENT -0,62 M€ EN AE ET 0,65 M€ EN CP
 
@@ -2475,7 +2414,6 @@ Les interventions prioritaires portent sur les facteurs de compétitivité des e
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 75 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -2518,7 +2456,6 @@ En 2023 les crédits porteront également sur des actions prioritaires de cyber 
 Ces crédits financent l’organisation de manifestations (colloques, rencontres nationales) et le soutien à des événements pour la promotion des politiques publiques en faveur des entreprises.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 ##### Accompagnement restructuration et résilience PME (0,5 M€ en AE et en CP)
 
@@ -2553,7 +2490,6 @@ Les pôles de compétitivité regroupent, dans une démarche partenariale, entre
 Au sortir de la phase IV de la politique (2019-2022) 54 pôles de compétitivité sont labellisés. En 2023 s’ouvre une nouvelle phase pour les quatre prochaines années (2023-2026). L’action des pôles labellisés pour cette phase visera notamment à mieux articuler priorités régionales et nationales.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 77 -->
 
 ##### Les centres techniques industriels et organismes assimilés (7,23 M€ en AE et en CP)
 
@@ -2598,7 +2534,6 @@ S’inscrivant dans un contexte économique très évolutif, porteur d’enjeux 
 Le décret n° 2008-1401 du 19 décembre 2008 désigne le COFRAC (Comité français d’accréditation) comme l’organisme unique d’accréditation français. Le COFRAC est une association loi 1901 dont l’activité est reconnue comme mission d’intérêt général.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 L’État s’appuie de plus en plus sur l’accréditation pour garantir la compétence technique et l’impartialité des organismes d’évaluation de la conformité (en charge de vérifier que des produits, services, systèmes, installations et personnes répondent à des exigences spécifiées). Par ailleurs, le COFRAC est signataire d’accords multilatéraux, faisant bénéficier l’accréditation française d’une reconnaissance dans plus de 80 pays et favorisant ainsi la libre circulation des produits et services.
 
@@ -2638,7 +2573,6 @@ L’activité de la Direction générale de la concurrence, de la consommation 
 Cette action est mise en œuvre par les agents spécialisés des Directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS), ainsi que par la veille concurrentielle effectuée par les agents CCRF des directions départementales chargées de la protection des populations (DDPP).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 79 -->
 
 - les règles relatives à l’information des consommateurs et à la loyauté des pratiques commerciales vis-à-vis de ces derniers
 
@@ -2671,7 +2605,6 @@ La sécurité recouvre la sécurité physique et la santé des consommateurs. Po
 Les crédits inscrits au programme 134 sur l’action 24 concourent à la mise en œuvre par la DGCCRF de ses missions en matière de régulation concurrentielle des marchés, de protection économique et de sécurité du consommateur. Ils concernent aussi le fonctionnement de ses services à compétence nationale (service national d’enquêtes, école nationale et service informatique, sauf pour leurs agents hébergés au sein de DREETS (voir  infra)), ainsi que certains frais de déplacement et les dépenses « métiers » des agents affectés dans les services régionaux et départementaux.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 Ces crédits intègrent les dépenses informatiques de la direction générale. Ils permettent notamment de financer, dans la durée, la poursuite de l’investissement et le maintien en conditions opérationnelles de plusieurs projets numériques stratégiques pour la direction générale, qui avaient bénéficié, à leur démarrage, de financements externes sur des fonds ministériels ou interministériels :
 
@@ -2699,7 +2632,6 @@ L’action n° 24 comporte des dépenses d’intervention en faveur de l’Inst
 Aucun crédit n’est prévu prévu en 2023 au titre de l’action n° 25 « Mesures exceptionnelles dans le cadre de la crise sanitaire ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Justification au premier euro Programme n° 134 81 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2743,7 +2675,6 @@ Aucun crédit n’est prévu prévu en 2023 au titre de l’action n° 25 «
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p082-t140 pages=82 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2773,7 +2704,6 @@ Le plafond d’emplois a été construit en intégrant :
 Le schéma d’emplois se traduit par une hausse de 30 ETP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Opérateurs Programme n° 134 83 -->
 
 ## Opérateurs
 
@@ -2808,7 +2738,6 @@ Elle joue également un rôle important en matière de mesure de l’exposition 
 L’ANFR poursuit le développement de ses moyens et de son expertise des procédures de contrôle afin de renforcer son action à la fois sur les mesures de champs électromagnétiques et de contrôle du débit d’absorption spécifique (DAS) des terminaux. Elle met en application un programme renforcé des mesures de champs sur le territoire. Afin d’assurer l’information du public, l’ANFR continue de mener des études techniques pour évaluer l’impact de cette nouvelle technologie sur le niveau d’exposition aux ondes, notamment le contrôle du rayonnement des terminaux mobiles. Elle poursuit également les actions de concertation dans le cadre du comité national de dialogue mis en place fin 2018 pour accompagner les déploiements en toute transparence.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2849,7 +2778,6 @@ L’ANFR débutera les travaux de mise en conformité pour la transition énerg�
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Opérateurs Programme n° 134 85 -->
 
 Le montant de la subvention pour charges de service public prend en compte 310  k€ prévus pour la nouvelle mission de surveillance des équipements de contrôle parental.
 
@@ -2894,7 +2822,6 @@ Les emplois rémunérés par d’autres collectivités ou organismes corresponde
 Atout France, opérateur national pour le développement touristique de la France, a été créé par la loi n° 2009-888 du 22 juillet 2009 de développement et de modernisation des services touristiques. Constitué sous forme de Groupement d’intérêt économique (GIE), il est issu du regroupement d’ODIT (Observation, développement et ingénierie touristiques) France, groupement d’intérêt public spécialiste d’ingénierie touristique et du GIE Maison de la France, agence de promotion de la France à l’étranger.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2023 -->
 
 S’appuyant sur un réseau de 29 bureaux répartis dans 26 pays et développant une collaboration étroite avec les ambassades sur près de 70 destinations, l’agence dispose d’une connaissance pointue des marchés, des acteurs et des clientèles touristiques internationales. Elle déploie une active stratégie de promotion visant à accroître l’attractivité touristique de la France.
 
@@ -2931,7 +2858,6 @@ Dans ce cadre, un transfert de crédits en provenance de l’action n° 7 du pr
 Non concerné.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Opérateurs Programme n° 134 87 -->
 
 <!-- tableau id=p087-t150 pages=87 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2989,7 +2915,6 @@ Au PLF 2023, dans le cadre d’un transfert en base du programme 185 vers le pro
 Le plafond d’emplois d’Atout France demeure stable entre la LFI 2022 et le PLF 2023. Les emplois rémunérés par l’État par d’autres programmes correspondent à des personnels mis à disposition de l’opérateur par le ministère de l’économie, des finances et de souveraineté industrielle et numérique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR Business France
 
@@ -3028,7 +2953,6 @@ Pour 2023, le cadre du prochain contrat d’objectifs entre l’État et l’op�
 Cette augmentation de la subvention permettra notamment de financer des mesures de renforcement de la cybersécurité de l’agence ; de développer les outils digitaux de prospection (en particulier via une pérennisation des outils e-vitrines et marketplaces permettant de soutenir le référencement de produits français sur des plateformes internationales B2B sectorielles de référence) ; d’accroître les programmes « booster » d’accompagnements collectifs intensifs sur des secteurs et géographies ciblés (en lien avec France 2030 notamment) ; de réduire le reste à charge pour les entreprises exportatrices des frais de participation à des salons internationaux et foires d’affaires (afin de rapprocher la France des niveaux de prises en charge d’autres pays comme l’Allemagne) et enfin d’expérimenter une offre visant à financer la venue d’acheteurs internationaux sur des salons en France. Elle permettra en outre et à titre subsidiaire de compenser une partie de la hausse tendancielle de la masse salariale et des effets de l’inflation sur les coûts de l’agence.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Opérateurs Programme n° 134 89 -->
 
 ##### Participation de l’opérateur au plan de relance
 
@@ -3061,7 +2985,6 @@ Les mesures « accompagnement export » du plan France Relance ont été prolo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2023 -->
 
 Trois subventions pour charges de service public sont versées annuellement à l’opérateur :
 
@@ -3101,7 +3024,6 @@ L’Institut national de la propriété industrielle est un établissement publi
 - appliquer les lois et règlements en matière de propriété industrielle et de registre du commerce et des sociétés. À cet effet, l’INPI procède à la réception des dépôts de demandes des titres de propriété industrielle, à leur examen, à leur délivrance ou à leur enregistrement, à la surveillance de leur maintien ; il centralise le registre du commerce et des sociétés ; il participe à l’élaboration des accords internationaux ainsi qu’à la représentation de la France dans les organisations internationales en matière de propriété industrielle.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Développement des entreprises et régulations Opérateurs Programme n° 134 91 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3158,7 +3080,6 @@ L’INPI est exclusivement financé par les redevances payées par les entrepris
 Le PLF 2023 prévoit un plafonnement de ces redevances affectées à l’INPI à hauteur de 94 millions d’euros.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3188,7 +3109,6 @@ Au PLF 2023, le plafond d’emplois de l’opérateur augmente, compte tenu de s
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Plan France Très haut débit Programme n° 343 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3219,7 +3139,6 @@ Sur la zone dite « d’initiative publique », les réseaux fixes à très ha
 Au 31 décembre 2021, 84 dossiers de collectivités territoriales, recouvrant 98 départements ou collectivités d’outre-mer, sont inscrits dans le cadre du PFTHD. Plusieurs projets ont un second volet de déploiement financé dans le cadre de l’AAP RIP. Parmi ces projets, 67 ont fait l’objet de contractualisation et 60 ont bénéficié au minimum d’un premier décaissement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Plan France Très haut débit Programme n° 343 95 -->
 
 Afin de contribuer aux objectifs de connectivité, le PFTHD est également composé du guichet « Cohésion numérique des territoires » (CNT) et du guichet « Continuité territoriale numérique » (CTN) en outre-mer.
 
@@ -3234,7 +3153,6 @@ L’année 2023 s’inscrira pour le programme 343 dans la poursuite de l’ann�
 ##### INDICATEUR 1.1 : Nombre cumulé de locaux (foyers et entreprises) éligibles à la FttH au titre de l’année N dans la zone d’initiative publique France entière
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Plan France Très haut débit Programme n° 343 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3273,7 +3191,6 @@ Mode de calcul :
 Les données sont consolidées par l’Arcep à partir de données collectées auprès des opérateurs (d’infrastructures ou commerciaux) au titre de la décision n° 2018-0170 de l’Autorité du 22 février 2018. Les informations publiées constituent une synthèse des réponses des opérateurs. Les chiffres sont arrondis à la centaine de millier et peuvent faire l’objet de corrections ultérieures. Enfin, la donnée est extraite du recensement trimestriel fait par l’Arcep pour les locaux couverts en FttH de la zone d’initiative publique. Une somme est faite pour additionner les valeurs trimestrielles.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Plan France Très haut débit Programme n° 343 97 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3284,7 +3201,6 @@ La cible finale est à ce stade estimée à 16,6 millions de locaux par l’Arce
 Au T4 2021, 8,5 millions de locaux étaient raccordables à la fibre optique jusqu’à l’abonné (FttH) sur la zone d’initiative publique, démontrant les fortes capacités industrielles disponibles malgré la crise sanitaire. Au vu de l’atteinte de la cible de 2021 (7,4M de locaux en cible et un réalisé de 8,5 M de locaux, soit 1 M de plus), les cibles annuelles ont été réévaluées à la hausse.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Plan France Très haut débit Programme n° 343 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3317,7 +3233,6 @@ Au T4 2021, 8,5 millions de locaux étaient raccordables à la fibre optique ju
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Plan France Très haut débit Programme n° 343 99 -->
 
 <!-- tableau id=p099-t226 pages=99 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3348,7 +3263,6 @@ Au T4 2021, 8,5 millions de locaux étaient raccordables à la fibre optique ju
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Plan France Très haut débit Programme n° 343 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3375,7 +3289,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Plan France Très haut débit Programme n° 343 101 -->
 
 ## Justification au premier euro
 
@@ -3396,7 +3309,6 @@ Les projets de réseaux d’initiative publique (RIP) sont quasi finalisés avec
 En 2023, des engagements seront pris sur l’appel à projet « Raccordement final » (action 1) et sur les deux appels à projet « Cohésion numérique des territoires » et « Continuité territoriale numérique » (action 2).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Plan France Très haut débit Programme n° 343 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -3427,7 +3339,6 @@ En 2023, des engagements seront pris sur l’appel à projet « Raccordement f
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Plan France Très haut débit Programme n° 343 103 -->
 
 ### Justification par action
 
@@ -3473,7 +3384,6 @@ Les crédits de paiement seront mobilisés pour les décaissements des travaux a
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Plan France Très haut débit Programme n° 343 Justification au premier euro PLF 2023 -->
 
 #### ACTION (11,2 %)
 
@@ -3515,7 +3425,6 @@ La gestion du Fonds pour la société du numérique (FSN), fonds sans personnali
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Statistiques et études économiques Programme n° 220 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3544,7 +3453,6 @@ Les innovations se sont poursuivies visant en particulier à rendre compte de la
 Les 14es Journées de méthodologie statistique organisées par l’Insee se sont déroulées en mars 2022 et ont réuni en mode hybride plus de 240 auteurs. Les thèmes novateurs abordés par les chercheurs font écho à de nombreux investissements de l’Insee : données massives, machine learning, intelligence artificielle, collecte multimode, fichiers administratifs et appariements.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Statistiques et études économiques Programme n° 220 107 -->
 
 Les nouvelles fonctionnalités du répertoire électoral unique ont parfaitement fonctionné lors des scrutins électoraux du printemps 2022.
 
@@ -3581,7 +3489,6 @@ L’institut a maintenu son action pédagogique à l’attention des professeurs
 ##### - Valorisation des données auprès de l’ensemble des publics.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Statistiques et études économiques Programme n° 220 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3598,7 +3505,6 @@ L’institut a maintenu son action pédagogique à l’attention des professeurs
 ##### INDICATEUR 3.1 : Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Statistiques et études économiques Programme n° 220 109 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3640,7 +3546,6 @@ Sources des données :
 - publication des communiqués de presse d’Eurostat. Délais dans les règlements et plan d’action de l’Union économique et monétaire (UEM).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Statistiques et études économiques Programme n° 220 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3663,7 +3568,6 @@ La possibilité de répondre au recensement de la population par internet a ét�
 Dans le domaine des enquêtes auprès des entreprises, le dispositif Coltrane met à disposition des entreprises un portail qui rassemblera à terme toutes les enquêtes du service statistique public. Ce point d’accès unique rend plus aisée la réponse aux enquêtes, en offrant en outre aux répondants divers services. Désormais, toute nouvelle enquête est directement collectée via le dispositif Coltrane. En 2021, 91 % des enquêtes auprès des entreprises ont utilisé ce dispositif. Ce taux continue de s’accroître avec l’utilisation de la plate-forme de collecte pour la quasi-totalité des enquêtes auprès des entreprises de l’Insee (exceptées celles utilisant le dépôt-retrait, option reliée à Coltrane en 2023) et de plus en plus d’enquêtes collectées par les services statistiques ministériels.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Statistiques et études économiques Programme n° 220 111 -->
 
 Les enquêtes auprès des ménages sont actuellement réalisées principalement par des enquêteurs, en face-à face ou par téléphone. Le développement du mode internet dans la collecte des données, non pas nécessairement comme mode de collecte exclusif, mais en lien avec les autres modes de collecte pour une même enquête, est un enjeu stratégique pour l’Insee. Désormais, l’ensemble des enquêtes sont examinées dans l’optique d’une refonte (ou d’une conception) en multimode, lorsqu’elle est souhaitable au regard des critères de qualité statistique et d’efficience. Ces refontes sont étagées dans le temps en fonction des possibilités techniques de complexité croissante liées au développement des outils de collecte et des gains attendus.
 
@@ -3702,7 +3606,6 @@ S’agissant de l’indicateur relatif aux enquêtes auprès des entreprises, la
 Pour la plateforme Coltrane, les enjeux pour les années à venir tiennent à l’évolution des technologies permettant de sécuriser le processus et de développer de nouvelles fonctionnalités, et au rapprochement avec la plateforme de l’Insee traitant des enquêtes auprès des ménages.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Statistiques et études économiques Programme n° 220 Objectifs et indicateurs de performance PLF 2023 -->
 
 Concernant l’indicateur relatif aux enquêtes auprès des ménages, la cible pour 2023 est revue à la baisse. En effet, ce ratio dépend des tailles précises des échantillons des enquêtes faisant appel à internet mais également du nombre total de ménages interrogés, y compris par téléphone ou en face-à-face. Les hypothèses les plus récentes sur les tailles d’échantillons conduisent à ajuster la prévision à la baisse.
 
@@ -3741,7 +3644,6 @@ L’Insee rend ses statistiques accessibles au plus grand nombre via son site In
 L’Insee porte une attention particulière à l’appréciation des utilisateurs sur la pertinence des données qu’il produit et diffuse. C’est un enjeu important pour l’Insee de maintenir une part élevée d’appréciations favorables de la part de ses utilisateurs dans un contexte où il lui faut faire preuve d’efficience, où les évolutions technologiques bouleversent la façon dont l’information est produite et diffusée et où les attentes sont toujours plus élevées. L’objectif est que le pourcentage d’appréciations favorables reste supérieur à un seuil prédéfini, fixé à 88 % à partir de 2023.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Statistiques et études économiques Programme n° 220 113 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3782,7 +3684,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p114-t206 pages=114 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3833,7 +3734,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Statistiques et études économiques Programme n° 220 115 -->
 
 ## Justification au premier euro
 
@@ -3877,7 +3777,6 @@ Le plafond d’emplois a été construit sur :
 - l’extension année pleine des suppressions figurant dans le PAP 2022, soit -67 ETP.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p116-t189 pages=116 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -3922,7 +3821,6 @@ Les dates moyennes de sortie sont estimées comme intervenant au mois d’août 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Statistiques et études économiques Programme n° 220 117 -->
 
 Hors effet des promotions inter-catégorielles, et toutes catégories confondues, 713 entrées sont prévues, dont 161 primo-recrutements par voie de concours, d’examen ou de contrat de plus d’un an.
 
@@ -3970,7 +3868,6 @@ Les 140 ETPT indiqués en « Autres » correspondent aux élèves fonctionnai
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2023 -->
 
 Le programme comprend 5 037 ETPT. La répartition par action est détaillée ci-après :
 
@@ -4018,7 +3915,6 @@ Le recensement correspond au nombre d’apprentis relevant du T2 du ministère p
 Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps plein emploi prend en compte la quotité de travail mais pas la durée de la période d’emploi sur l’année, ni la sur-rémunération éventuelle liée au temps partiel. Les effectifs gérés sont exprimés en effectifs physiques.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Statistiques et études économiques Programme n° 220 119 -->
 
 ###### Descriptifs des grandes catégories d’effectifs de gestionnaires :
 
@@ -4082,7 +3978,6 @@ En revanche ne sont pas comptabilisés :
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2023 -->
 
 Le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) est égal à 1,25  M€ pour un nombre de bénéficiaires estimé à 230.
 
@@ -4126,7 +4021,6 @@ La masse salariale hors CAS Pensions progresse de 11,07 M€ entre 2022 et 2023
 Les personnels du programme connaissent une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif, hors pensions, des agents présents a été provisionnée pour 4,45 M€ représentant 1,65 % de progression de masse salariale hors CAS Pensions.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Statistiques et études économiques Programme n° 220 121 -->
 
 Le GVT négatif de – 2,64 M€, hors CAS pensions est prévu au titre de l’économie naturelle due à l’écart de rémunération entre les effectifs sortants et entrants, soit une diminution de 0,98 % de la masse salariale hors CAS Pensions. Le GVT solde ressort ainsi à +1,81 M€ et + représente une progression de 0,67 % de la masse salariale hors CAS Pensions par rapport à l’année 2022.
 
@@ -4176,7 +4070,6 @@ Le coût de sortie des personnels des catégories A+ est inférieur au coût moy
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2023 -->
 
 Une enveloppe de 2,35 M€ est prévue pour le programme au titre des mesures catégorielles (hors CAS Pensions).
 
@@ -4199,7 +4092,6 @@ Elle permet le financement de la revalorisation des conditions d’emploi des en
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Statistiques et études économiques Programme n° 220 123 -->
 
 ### Dépenses pluriannuelles
 
@@ -4237,7 +4129,6 @@ Totaux 77 713 056 4 411 881 3 428 899 7 715 551
 Les autorisations d’engagement non couvertes par des crédits de paiement à fin 2022, sont estimées à 11,5  M€, lesquels correspondent essentiellement à des engagements sur des baux privés.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -4279,7 +4170,6 @@ Tous les ans, les populations légales sont authentifiées par décret à la fin
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Statistiques et études économiques Programme n° 220 125 -->
 
 À cette action, il est prévu de rattacher 0,7 M€ en AE et en CP de fonds de concours et d’attributions de produits, portant le total des ressources qui permettront de couvrir les dépenses de fonctionnement de l’action à hauteur de 10,9 M€ en AE et 9,9 M€ en CP.
 
@@ -4319,7 +4209,6 @@ Les dépenses de fonctionnement hors recensement couvrent l’indice des prix à
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2023 -->
 
 L’action régionale consiste à éclairer la situation économique, démographique et sociale dans toutes les régions de France, ainsi que les politiques publiques en œuvre, qu’elles soient décidées au niveau national ou local. L’action régionale contribue ainsi à l’animation du débat public. Cela passe par la définition et la réalisation d’études, analyses et synthèses pertinentes au niveau territorial, ainsi que la diffusion, l’accompagnement et la promotion des productions de l’Insee, nationales et locales.
 
@@ -4361,7 +4250,6 @@ Cette action regroupe les activités concernant l’information économique, dé
 - les études et synthèses économiques : en vue d’identifier et de mieux comprendre les évolutions à court, moyen et long terme de l’économie française, des études de synthèse sont réalisées et publiées, notamment la Note de conjoncture de l’Insee et le Rapport sur les comptes de la Nation.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Statistiques et études économiques Programme n° 220 127 -->
 
 - Les études démographiques (hors recensement), de ressources et de conditions de vie : entrent dans ce champ les investigations démographiques, mobilisant notamment les données d’état-civil, les enquêtes apériodiques auprès des ménages sur des thèmes relatifs à des politiques publiques (éducation, logement, budget des familles, personnes sans domicile, dépendance, etc.) ainsi que des enquêtes et études sur des aspects de la vie sociale (utilisation du temps, patrimoine, sécurité, isolement social par exemple) ;
 
@@ -4400,7 +4288,6 @@ Cette action regroupe la réalisation des enquêtes auprès des entreprises pour
 À ces dépenses, s’ajoutent des dépenses diverses (traduction, impression hors enquêtes, colloques, prestations diverses) pour un montant prévu à hauteur de 0,35 M€ en AE et en CP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2023 -->
 
 #### ACTION (31,2 %)
 
@@ -4452,7 +4339,6 @@ Les dépenses liées à l’occupation des locaux (15,95 M€ en AE et 15 M€
 - 1 M€ en AE et 1,05 M€ en CP pour d’entretien lourd pour les huisseries, l’étanchéité des terrasses, la sécurisation des bâtiments et les aménagements intérieurs du site de Lille,
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Statistiques et études économiques Programme n° 220 129 -->
 
 Les autres dépenses de fonctionnement courant (mobilier, formation, subventions aux restaurants administratifs, informatique, téléphonie) sont estimées à 25,75 M€ en AE et 26 M€ en CP :
 
@@ -4485,7 +4371,6 @@ Les autres dépenses de fonctionnement courant (mobilier, formation, subventions
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Stratégies économiques Programme n° 305 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4512,7 +4397,6 @@ Le programme 305 porte la rémunération de la Banque de France au titre des mis
 En 2023, la DG Trésor aura pour priorités la poursuite des actions en faveur du soutien à l’économie française dans le contexte post crise sanitaire et de guerre en Ukraine. Elle contribuera à la définition et à l’analyse des mesures de lutte contre le changement climatique.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Stratégies économiques Programme n° 305 133 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4535,7 +4419,6 @@ En 2023, la DG Trésor aura pour priorités la poursuite des actions en faveur d
 ##### INDICATEUR 3.2 : Efficience du traitement des dossiers de surendettement
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4579,7 +4462,6 @@ Cet objectif est évalué à l’aide de deux indicateurs :
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 135 -->
 
 Précisions méthodologiques
 
@@ -4621,7 +4503,6 @@ Mode de calcul : il s’agit des recettes fiscales nettes (des remboursements e
 Les services économiques de la direction générale du Trésor (DG Trésor) à l’étranger sont un maillon clé de la mise en œuvre à l’international des politiques économiques et financières de la France et constituent un interlocuteur privilégié de nos entreprises. L’efficacité de leur action est évaluée à travers deux indicateurs.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le premier doit permettre d’apprécier la participation des Services économiques aux travaux d’institutions financières internationales, comme le Fonds monétaire international (FMI) ou l’Organisation de coopération et de développement économiques (OCDE). Ainsi, le taux de réponse apporté par les services économiques aux saisines du bureau de l’administrateur auprès du FMI et de la représentation permanente auprès de l’OCDE illustre leur réactivité et leur capacité d’expertise macroéconomique.
 
@@ -4662,7 +4543,6 @@ Cet indicateur a été mis en place pour l’exercice 2021. Le taux de réponse 
 Les SE seront sensibilisés afin que la cible maximale soit également atteinte en 2024 et 2025.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 137 -->
 
 #### INDICATEUR
 
@@ -4707,7 +4587,6 @@ Conformément aux articles L.712-4 et R.712-2 du code de la consommation, la Ban
 La loi n° 2010-737 du 1er juillet 2010 portant réforme du crédit à la consommation a modifié en profondeur les dispositions du code de la consommation relatives à la procédure de traitement des situations de surendettement. L’objectif de la réforme était, en particulier, de renforcer la protection des débiteurs en accélérant la procédure de traitement des dossiers et en privilégiant l’adoption de solutions pérennes. Cette volonté a été perpétuée par les mesures des lois n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique, et n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXI e siècle. La Banque de France s’est par ailleurs engagée à réduire ses coûts notamment dans le cadre d’une réorganisation et modernisation de son réseau, d’une baisse de ses effectifs et du nombre de dossiers de surendettement.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -4759,7 +4638,6 @@ Mode de calcul :
 - Nombre moyen de dossiers traités par agent : le numérateur est le nombre de dossiers traités (nombre de dossiers ayant fait l’objet d’une décision marquant la fin de la procédure de traitement du dossier par la commission au cours des douze derniers mois) par an ; le dénominateur est le nombre d’Équivalents Annuel Temps Plein (EATP) affectés au traitement des dossiers de surendettement.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 139 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4768,7 +4646,6 @@ La cible de 240 dossiers traités par agent est maintenue pour la période 2023 
 S’agissant du coût complet, l’hypothèse formulée est celle d’une baisse en 2023, puis d’une hausse contenue en 2024 et 2025. La baisse attendue entre 2022 et 2023 est directement liée à la hausse de la cible de productivité. La hausse contenue en 2024 (+1,5 %) et 2025 (+2 %) est inférieure aux prévisions d’inflation de la Banque en 2024 (+2,2 %) puis égale à la cible d’inflation en 2025.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4805,7 +4682,6 @@ S’agissant du coût complet, l’hypothèse formulée est celle d’une baiss
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 141 -->
 
 <!-- tableau id=p141-t206 pages=141 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4858,7 +4734,6 @@ S’agissant du coût complet, l’hypothèse formulée est celle d’une baiss
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4886,7 +4761,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 143 -->
 
 ## Justification au premier euro
 
@@ -4929,7 +4803,6 @@ Pour 2023, le périmètre du programme 305 est augmenté de 303 M€ en AE et 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p144-t136 pages=144 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4967,7 +4840,6 @@ Dans ce contexte, le projet de loi de finances prévoit de dorénavant faire p
 Pour 2023, la mesure est neutre sur le solde budgétaire, une recette équivalente au montant de la dépense dédiée à la MAB, soit 303 M€, pouvant être prélevée sur le Fonds d’épargne. Ce prélèvement sera possible grâce à l’importante reprise de provision que pourra opérer le Fonds d’épargne grâce à l’abaissement du coût de la ressource qu’entraîne la suppression du financement de la MAB.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 145 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5014,7 +4886,6 @@ En 2023, le schéma d’emplois se traduit par une augmentation de 33 ETP, exc
 Pour l’année 2023, l’évolution des effectifs est retracée (à périmètre constant) dans les tableaux ci-après :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p146-t146 pages=146 -->
 - **Titre** : Hypothèses de sorties
@@ -5067,7 +4938,6 @@ Le volume significatif des entrées et sorties de la catégorie C concerne pri
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 147 -->
 
 <!-- tableau id=p147-t246 pages=147 -->
 - **Unité** : (en ETP)
@@ -5111,7 +4981,6 @@ Le programme comprend 1 278 ETPT. La répartition par action est détaillée c
 Le coût moyen estimatif par apprenti pour 2022-2023 étant de 15 739 €, la prévision de 16 apprentis sur 2022-2023 donne un coût total chargé en T2 d’environ 0,25 M€.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p148-t136 pages=148 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -5166,7 +5035,6 @@ Outre les agents de corps directionnel (attachés économiques ; décret n° 9
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 149 -->
 
 Le montant des prestations relatives aux allocations d’aide au retour à l’emploi (ARE) est estimé à 0,5 M€, pour 27 bénéficiaires (11 agents de catégorie A+ et 16 de catégorie A), au titre de 2023.
 
@@ -5216,7 +5084,6 @@ Le GVT solde ressort ainsi à -0,98 M€ et -0,8 % de la masse salariale hors 
 La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique » (+0,95 M€) comprend +0,47 M€ au titre des rappels sur exercices antérieurs et +0,48 M€ au titre du versement des indemnités de fin de fonctions versées aux ADL (pour 0,40 M€) et aux agents contractuels (pour 0,08 M€).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 La ligne « Autres » de la rubrique « Autres variations des dépenses de personnel » (+3,61 M€) intègre principalement le coût prévisionnel d’un ajustement lié aux variations des indemnités de résidence à l’étranger (IRE : +3,55 M€) ainsi que la variation du coût indemnitaire annuel (CIA) qui sera versé en 2023 (+0,06 M€) au titre de l’année 2022.
 
@@ -5260,7 +5127,6 @@ Pour les catégories B et C, les coûts moyens de sortie peuvent être inférieu
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 151 -->
 
 L’enveloppe de 2,4 M€ est quasi exclusivement composée de mesures indemnitaires :
 
@@ -5279,7 +5145,6 @@ L’enveloppe de 2,4 M€ est quasi exclusivement composée de mesures indemnit
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Contrôle et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -5310,7 +5175,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 153 -->
 
 En principe, la consommation des crédits du programme se réalise en AE = CP. Un différé, généralement d’un exercice budgétaire, peut néanmoins survenir dans le règlement notamment de certains marchés et introduire un décalage dans la consommation des crédits du programme.
 
@@ -5325,7 +5189,6 @@ Le stock d’engagements non couverts par des paiements résulterait ici pour l�
 - de la gestion pluriannuelle des CP associés aux 7 M€ d’AE ouverts en LFI 2019 au titre de l’installation de l’Autorité bancaire européenne (ABE) à Paris : 4,15 M€ de CP ayant été réalisés entre 2019 et 2022, il reste un montant de 2,85 M€ à payer à ce titre entre 2023 et 2027.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -5370,7 +5233,6 @@ Les dépenses afférentes à cette action sont des dépenses de l’administrati
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 155 -->
 
 ##### Prestations réalisées pour le compte de l’État par la Banque de France (200,7 M€ en AE et CP)
 
@@ -5393,7 +5255,6 @@ Par ailleurs, la Banque de France, appuyée par l’État, a engrangé des gains
 - la gestion des accords de consolidation des dettes des États étrangers , dans la mesure où ces accords prévoient le recours à des opérations de refinancement sur ressources apportées par le Trésor public ou par un organisme désigné par ce dernier ; l’enveloppe prévue s’élève à 1,7 M€ ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 - le secrétariat du Comité monétaire de la zone franc : la Banque de France rédige et publie le rapport annuel de la zone franc, organise les réunions semestrielles des ministres de la zone franc et en rédige les comptes rendus ; elle effectue à la demande de la direction générale du Trésor toutes études sur les pays de cette zone. L’enveloppe prévue s’élève à 0,7 M€ ;
 
@@ -5417,7 +5278,6 @@ Le financement de la MAB est assuré à ce jour par le Fonds d’épargne de la 
 Dans ce contexte, le projet de loi de finances prévoit de dorénavant faire porter le coût de la MAB par le budget général. Ceci permettra de redonner des marges de manœuvre au Fonds d’épargne tout en ne présentant pas d’impact budgétaire négatif à long terme pour l’État. En effet, moyennant l’évolution des besoins en fonds propres du Fonds d’épargne, la rebudgétisation de la MAB rehausserait les excédents de fonds propres du Fonds que l’État prélève en rémunération de sa garantie, augmentant les recettes budgétaires par rapport à la situation actuelle. Si les besoins en fonds propres du Fonds d’épargne venaient à augmenter fortement, le retour à l’équilibre de fonds propres serait facilité par la mesure, limitant le risque de recapitalisation qui pèse sur l’État et permettant une reprise plus rapide des prélèvements.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 157 -->
 
 Pour 2023, la mesure est neutre sur le solde budgétaire, une recette équivalente au montant de la dépense dédiée à la MAB, soit 303 M€, pouvant être prélevée sur le Fonds d’épargne. Ce prélèvement sera possible grâce à l’importante reprise de provision que pourra opérer le Fonds d’épargne grâce à l’abaissement du coût de la ressource qu’entraîne la suppression du financement de la MAB.
 
@@ -5458,7 +5318,6 @@ En rémunération de ces prestations, les crédits prévus pour 2023 s’élève
 En raison de la spécificité et de la technicité des opérations majeures portant sur les sociétés de son portefeuille (opérations de cession, d’acquisition, d’évaluation d’actifs), l’Agence des participations de l’État (APE) a recours à l’expertise diversifiée de conseils financiers (banques d’affaires) et juridiques (cabinets d’avocats) et de consultants experts (cabinets de conseil et d’audit) afin de l’accompagner dans la conduite desdites opérations ainsi que dans l’analyse des perspectives d’entreprises jugées stratégiques par le Gouvernement.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 Le recours aux prestataires externes est fortement conditionné par les arbitrages pris au plus haut niveau de l’État quant à la mise en œuvre effective des opérations, et ce en fonction du contexte économique, des conditions de marché et des considérations d’opportunité politique.
 
@@ -5491,7 +5350,6 @@ Ces crédits permettent à l’Agence France Trésor (AFT) de financer princip
 Cette enveloppe couvre les audits et études économiques réalisés par la DG Trésor pour répondre à des besoins ponctuels en lien direct avec son activité. Elle couvre également diverses dépenses de l’administration centrale de la DG Trésor, les remboursements de mises à disposition de personnels et les dépenses liées aux marchés (certification des comptes des activités réalisées par les opérateurs) pour le compte de l’État par Natixis, la CFDI et Bpifrance Assurance Export. En outre, l’enveloppe prévoit en 2023 les crédits nécessaires aux opérations préalables (marchés) portant sur le renouvellement de la concession du Stade de France.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 159 -->
 
 ##### Participation au financement d’organismes de recherche en économie et finance (1,22 M€ en AE et 1,8 M€ en CP)
 
@@ -5527,7 +5385,6 @@ Le montant des crédits rattachés à ce fonds de concours en 2023 est estimé 
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 Cette action porte une partie des dépenses du réseau international de la DG Trésor, la majeure partie des dépenses exécutées à l’étranger étant supportée par le programme 105 relevant du ministère de l’Europe et des affaires étrangères depuis le 1er janvier 2019.
 
@@ -5562,7 +5419,6 @@ Depuis le 1er janvier 2019, les dépenses courantes, les dépenses de déplaceme
 Les crédits maintenus sur l’action 2 du programme 305 couvrent principalement les dépenses gérées par l’administration centrale de la DG Trésor : frais de changement de résidence des agents, dépenses informatiques, paiement de prestations de la Banque de France, prise en charge de la couverture sociale des volontaires internationaux en administration (VIA) et dépenses de formations spécifiques aux agents des services économiques.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 161 -->
 
 #### ACTION (2,7 %)
 
@@ -5594,7 +5450,6 @@ Enfin, elle participe au développement de l’ESSR à l’échelle européenne 
 La sous-action 2 finance le dispositif local d’accompagnement (DLA), à partir de crédits déconcentrés, délégués aux directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS), y compris en outre-mer.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2023 -->
 
 Ce dispositif est destiné à accompagner la consolidation et le développement des entreprises de l’ESSR. Cofinancé par l’État, la Caisse des dépôts et consignations (CDC), le Fonds social européen (FSE) et les collectivités territoriales, le DLA accompagne à travers un réseau d’opérateurs régionaux et départementaux environ 6 000 structures de l’ESS chaque année. Cet accompagnement, à destination principalement des associations, se traduit par des missions d’ingénierie sur leurs projets stratégiques, leur organisation interne, leurs compétences internes, leur modèle économique, leurs projets de regroupements et de partenariats.
 
@@ -5637,7 +5492,6 @@ Enfin, ils financent certaines dépenses engagées pour la dématérialisation d
 Ces crédits soutiennent les chambres régionales de l’économie sociale et solidaire (CRESS), les organismes de recherche, les têtes de réseaux et les organismes fédérateurs de l’ESSR, dans leurs actions de promotion de l’ESSR, de structuration des acteurs de l’ESSR et d’accompagnement des entreprises et des porteurs de projet.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Stratégies économiques Programme n° 305 163 -->
 
 ###### 2. Soutien à l’IIS (0,22 M€ en AE et 1,7 M€ en CP)
 
@@ -5680,7 +5534,6 @@ En 2023, l’État participera au financement du bouquet de services et subventi
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5703,7 +5556,6 @@ Compte tenu du contexte actuel, à la fois économique et géopolitique, marqué
 Les équilibres du CAS PFE pour 2023 ne nécessitent pas d’ouvertures de crédits sur le programme 367 à l’occasion de la loi de finances initiale pour 2023. Les dépenses de l’État actionnaire pourront être financées par report de solde, par abondement fléché du budget général ainsi que par le report des crédits ne seraient pas consommés en 2022 sur le programme 367.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » Présentation des crédits et des dépenses fiscales Programme n° 367 167 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5732,7 +5584,6 @@ Les équilibres du CAS PFE pour 2023 ne nécessitent pas d’ouvertures de créd
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p168-t226 pages=168 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -5754,7 +5605,6 @@ Les équilibres du CAS PFE pour 2023 ne nécessitent pas d’ouvertures de créd
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » Justification au premier euro Programme n° 367 169 -->
 
 ## Justification au premier euro
 
@@ -5770,7 +5620,6 @@ Les équilibres du CAS PFE pour 2023 ne nécessitent pas d’ouvertures de créd
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -5801,7 +5650,6 @@ Les équilibres du CAS PFE pour 2023 ne nécessitent pas d’ouvertures de créd
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » Justification au premier euro Programme n° 367 171 -->
 
 ### Justification par action
 

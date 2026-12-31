@@ -74,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - III - LES FONDS SANS PERSONNALITÉ JURIDIQUE — p. 50
@@ -101,7 +100,6 @@ Les effets de la première de ces deux mesures ont pu être anticipés en LFI, m
 [^1]: 1 Au sein duquel la direction générale des infrastructures, des transports et des mobilités (DGITM) est responsable du programme 198 et la direction générale des affaires maritimes, de la pêche et de l’aquaculture (DGAMPA) a la responsabilité du programme 197. 2 Article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative (LFR) pour 2021 et décret n° 2021-1623 du 11 décembre 2021 relatif aux modalités de versement de l’aide exceptionnelle. 3 Article 9 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat et loi n° 2022-1157 du 16 août 2022 de finances rectificative (LFR) pour 2022 ouvrant des crédits supplémentaires pour la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 À la suite du plan de résilience économique et sociale présenté par le gouvernement le 16 mars 2022 pour faire face aux conséquences de la guerre en Ukraine, le décret d’avance d’avril 20224 a annulé près de 60 % des crédits mis en réserve sur la mission, soit 144,9 M€ (27,3 M€ pour le programme 195, 18,7 M€ pour le programme 197 et 98,9 M€ pour le programme 198). Mais pour financer la revalorisation anticipée de 4 % des pensions, la LFR du 16 août 2022 a quasiment rétabli ces crédits pour le programme 195 (25,3 M€) et les a rétabli en les complétant par des crédits supplémentaires pour le programme 197 (20 M€) et surtout pour le programme 198 (132,4 M€).
 
@@ -172,7 +170,6 @@ L’exercice 2022 n’est plus marqué par les effets directs de la crise sanita
 ###### Programme 198 – Régimes sociaux et de retraite des transports terrestres
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : mission « Régimes sociaux et de retraite » - exécution 2022 (AE et CP, en Md€)
 
@@ -225,7 +222,6 @@ L’enjeu de budgétisation tient donc à la robustesse des prévisions macro-é
 Enfin, des évolutions statutaires peuvent affecter les crédits de la mission : c’est le cas de la loi n° 2018-515 du 27 juin 2018 pour un nouveau pacte ferroviaire, qui « ferme » à compter du 1er janvier 2020 les recrutements au statut SNCF (cf. infra) ; ce sera le cas si les dispositions du projet de réforme des retraites, faisant l’objet du projet de loi de financement de la sécurité sociale rectificatif, sont mises en œuvre.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### B - Une architecture de la mission qui évolue progressivement vers davantage de cohérence
 
@@ -240,7 +236,6 @@ La direction du budget était ouverte sur le principe d’une modification du re
 [^5]: 5 Référé n° 2017-2207 relatif aux recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances adressé au Ministre de l’action et comptes publics. 6 Mais la fermeture du statut des cheminots depuis le 1er janvier 2020 et la politique de filialisation conduite par la RATP dé-corrèlent progressivement les populations de salariés des deux groupes publics de celle des affiliés des régimes spéciaux. 7 Suite au rapport Bassères sur la responsabilisation des gestionnaires publics (juillet 2020), des travaux de rationalisation du contrôle budgétaire ont été engagés. Des programmes tests ont été retenus pour expérimenter une nouvelle organisation des relations entre le RFFiM et le CBCM. Suite à la mise en place de l'expérimentation de rapprochement entre, d’une part, la direction des affaires financières (DAF) du ministère de la transition écologique et de la cohésion des territoires, du ministère de la transition énergétique et du secrétariat d’État de la mer et, d’autre part, le département de contrôle budgétaire du service du CBCM de ces ministères depuis le 1er janvier 2022, c'est depuis cette date la DAF de ces ministères qui est en charge des missions de contrôle budgétaire sur les deux programmes 197 et 198. Le CBCM n'a plus compétence en matière budgétaire pour ces programmes mais en reste bien évidemment le comptable.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Le CFA reste de la responsabilité de la DGITM mais, conformément à la recommandation de la Cour, la direction du budget a transféré les crédits relatifs au CFA à une mission et programme portant des dépenses sectorielles. A compter du 1er janvier 2023, le programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilités durables » s’est vu transférer les crédits relatifs au CFA depuis le programme 1988. Le CFA, créé par deux accords collectifs du 28 mars 1997 et du 2 avril 1998, permet un départ en préretraite des conducteurs routiers de partir de 57 ans, sous condition de durée de service, chaque départ devant être remplacé par l’embauche d’un cotisant au CFA, dans la même entreprise. Ce dispositif, dont le coût est pris en charge à 50 % par l’État, s’apparente à une mesure sectorielle.
 
@@ -257,7 +252,6 @@ Ces prévisions sont moins maîtrisées dans le cas de la CRP RATP, qui fait app
 [^8]: 8 Le périmètre de la mission a déjà évolué en 2020 dans un souci de cohérence d’ensemble de la mission. La LFI 2020 a prévu, à compter du 1er janvier 2020, de ne plus financer par des crédits budgétaires le régime complémentaire obligatoire (RCO) des non-salariés agricoles qui a disparu ainsi de la maquette de la mission. 9 Assemblée nationale, Commission des finances, de l’économie générale et du contrôle budgétaire, annexe n° 38 du rapport, M. Benoît Mournet, rapporteur spécial de la mission.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour l’ensemble de la mission, les prévisions n’ont pas été affectées par la crise sanitaire en 2022, dont les effets sur les cotisations et les dépenses des régimes ont été très faibles, contrairement à 2020 et 2021. Elles l’ont été davantage par les mesures destinées à préserver le pouvoir d’achat des bénéficiaires de prestations de retraite décidées en réaction à la hausse de l’inflation : l’aide exceptionnelle de 100 € pour faire face à la hausse du coût de la vie au cours du dernier trimestre 2021 (appelée « prime inflation »)10, qui a notamment été versée début 2022 aux retraités percevant une pension nette mensuelle inférieure à 2 000 €, et la revalorisation anticipée de 4 % des pensions de retraite et d’invalidité de base décidée en août 2022 avec effet rétroactif au 1er juillet 2022 (cf. infra)11.
 
@@ -266,7 +260,6 @@ Les effets de la première de ces deux mesures ont pu être anticipés en loi de
 [^10]: 10 Article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative (LFR) pour 2021 et décret n° 2021-1623 du 11 décembre 2021 relatif aux modalités de versement de l’aide exceptionnelle. 11 Article 9 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat et loi n° 2022-1157 du 16 août 2022 de finances rectificative (LFR) pour 2022 ouvrant des crédits supplémentaires pour la mission. 12 Dont 13,2 M€ pour la CPRP SNCF, 2,5 M€ pour la CRP RATP et 0,5 M€ pour le CFA.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -283,7 +276,6 @@ Afin de constituer en 2022 une réserve de précaution, prévue à l’article 5
 [^13]: 13 La subvention pour charge de service public (SCSP) de l’Énim permet une mise en réserve de 0,5 % sur la part finançant des dépenses de personnel.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Néanmoins, pour financer la revalorisation anticipée de 4 % des pensions, la LFR du 16 août 2022 a quasiment rétabli ces crédits pour le programme 195 (25,3 M€) et les a rétabli en les complétant par des crédits supplémentaires pour le programme 197 (20 M€) et surtout pour le programme 198 (132,4 M€15, soit 33,4 M€ crédits supplémentaires au-delà de la compensation des crédits qui avaient été annulés par le décret d’avance).
 
@@ -310,7 +302,6 @@ La mise en réserve ainsi effectuée demeure purement faciale pour une mission q
 [^14]: 14 Décret n° 2022-512 du 7 avril 2022. 15 Dont 104,2 M€ pour la CPRP SNCF, 24,9 M€ pour la CRP RATP et 2,9 M€ pour le CFA. 16 Loi n° 2022-1499 du 1er décembre 2022 de finances rectificative (LFR) pour 2022. 17 L’écart de 852 000 € entre les CP et les AE pour le programme 198 résulte d’une erreur matérielle de fin de gestion en 2021 qui a conduit à une annulation supplémentaire de crédits en CP de ce montant. 18 Article 51, 4°bis : « des mesures envisagées pour assurer en exécution le respect du plafond global des dépenses […] en particulier […] le taux de mise en réserve ».
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 La direction du budget considère que la réserve de précaution permet principalement une plus grande vigilance des responsables de programmes et ne souhaite pas faire d’exception sur le principe de mise en réserve. Les responsables des programmes estiment quant à eux que la réserve ayant été levée suffisamment tôt, ce système ne crée pas de risque particulier, mais suppose une certaine prudence en termes de gestion pour assurer la continuité des opérations de versement aux organismes bénéficiaires.
 
@@ -335,7 +326,6 @@ Les effets de la prime inflation versée en début d’année 2022 sur les dépe
 Pour le régime de retraite des mines (programme 195), la sous-exécution par rapport à la LFI est de 7,3 M€, conduisant même à annuler 324 600 € de crédits en fin de gestion. En particulier, la masse des pensions versées aurait été inférieure d’environ 2 M€ à celle prévue en LFI, malgré la revalorisation de 4 % des pensions au 1er juillet, dont les effets ont été absorbés par la surestimation des effets de la prime inflation de 15 M€ en LFI.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les crédits consommés au titre du régime de retraite des marins (Énim, programme 197) ont été un peu supérieurs à ceux prévus en LFI, de 1,3 M€. Ces crédits supplémentaires ont été ouverts par la LFR du 16 août 2022 (20 M€, qui ont permis de rétablir l’annulation de 18,7 M€ par le décret d’avance d’avril et d’ajouter 1,3 M€ de crédits). La masse des pensions serait plus élevée que celle prévue en LFI, d’environ 7 M€, les effets de la revalorisation de 4 % au 1er juillet étant plus élevés que la surestimation des effets de la prime inflation de près de 9 M€ en LFI. La masse des cotisations serait à l’inverse inférieure, d’environ 7 M€, à celle prévue en LFI, compte tenu d’un nombre de cotisants moindre que prévu et alors même que les salaires forfaitaires sur lesquels sont assises les cotisations ont été revalorisés davantage que prévu (+1,8 % contre 1,1 % en LFI). Au total, le compte de résultat provisoire de l’Énim est plus dégradé que celui prévu lors de la LFI, conduisant à un déficit (environ 2 M€) qui diminuerait d’autant la trésorerie du régime.
 
@@ -348,7 +338,6 @@ La sous-exécution du programme 198 est concentrée sur la CPRP SNCF, dont les c
 [^19]: 19 Le taux T1 est déterminé chaque année afin de couvrir, déduction faite du produit des cotisations salariales, les montants qui seraient dus si les agents de la SNCF relevaient des régimes de droit commun des salariés du secteur privé. Le taux T1 utilisé dans la prévision d’exécution 2022 est fixé à 24,08 % (arrêté du 9 décembre 2022) contre 23,41 % dans la prévision initiale. 20 Le montant de l’indemnité du CFA est indexé sur la valeur du point Agirc-Arrco.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ### III - L’analyse de l’évolution de la dépense et de ses composantes par rapport à l’année précédente
 
@@ -413,7 +402,6 @@ LFI (AE) Exécution (AE)
 Source : Cour des comptes, équipe de synthèse du rapport sur le budget de l’État
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : LFI et exécution 2018-2022 (CP,Md€)
 
@@ -482,7 +470,6 @@ Dépenses d'intervention (T6) Dépenses de fonctionnement (T3)
 Source : Cour des comptes, équipe de synthèse du rapport sur le budget de l’État
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t146 pages=23 -->
 - **Titre** : Tableau n° 3 : synthèse des crédits programmés en LFI et consommés 2019-2022 (en M€)
@@ -507,7 +494,6 @@ Source : Cour des comptes, équipe de synthèse du rapport sur le budget de l’
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t146 pages=24 -->
 - **Titre** : Tableau n° 4 : crédits autorisés et exécutés en 2022 par action (CP, en M€)
@@ -540,7 +526,6 @@ Source : Cour des comptes, équipe de synthèse du rapport sur le budget de l’
 En 2022, les dépenses de la mission « Régimes sociaux et de retraite » ont diminué de 0,5 % (-30,9 M€ en CP et 30,1 M€ en AE) par rapport à l’exécution 2021. L’exécution 2021 avait toutefois été affectée par les effets de la crise sanitaire, dont les plus visibles ont été une hausse des dépenses de près de 30 M€ compensant les pertes de recettes pour la CPRP SNCF et la CRP RATP liées au chômage partiel. Après neutralisation des effets de la crise sanitaire, les dépenses apparaissent relativement stables entre 2021 et 2022. La tendance baissière des dépenses de la mission depuis 2014, où elles ont atteint 6,51 Md€, a été en partie contrecarrée en 2022 par les mesures de soutien au pouvoir d’achat des retraités.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 La baisse en 2022 a été plus forte pour le programme 195 (-3,3 %, soit -37,6 M€), mais moindre qu’en 2021 (-69,7 M€). Ce programme couvre principalement le régime des mines qui est en extinction. Pour le régime de retraite des marins (programme 197), dont le nombre d’affiliés est en constante diminution, les crédits consommés ont baissé de 0,8 % (-6,3 M€), après une baisse de 13,6 M€ en 2021. À l’inverse, les dépenses du programme 198 ont augmenté, de 0,3 % (+12,9 M€).
 
@@ -561,7 +546,6 @@ Les subventions apportées par l’État financent la majeure partie des dépens
 [^21]: 21 Le besoin d’équilibre non financé par l’État en 2022 s’élèverait à 5,3 M€, mais il existait une dette de la CPRP SNCF envers l’État de 3,8 M€ au titre de 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t199 pages=26 -->
 - **Titre** : Tableau n° 5 : rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2015-2022
@@ -597,7 +581,6 @@ Depuis 2008, plusieurs réformes ont été mises en œuvre afin de faire converg
 [^22]: 22 Le régime bénéficie en outre de la compensation démographique inter-régimes. 23 Dans le cas de la CRP RATP, la subvention correspond au besoin d’équilibre du régime estimés par la caisse. L’écart d’estimation est in fine supporté par la CRP RATP via sa trésorerie. Dans le cas de la CPRP SNCF, la subvention doit couvrir le besoin effectif d’équilibre du régime, pouvant conduire à une dette ou une créance de l’État en cas d’écart à la prévision. 24 Voir le rapport de la Cour remis en juin 2019 à la commission des affaires sociales de l’Assemblée Nationale, Les régimes spéciaux de retraite de la RATP, de la SNCF et des industries électriques et gazières.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Les régimes spéciaux de retraite ont vu leurs dépenses et leurs recettes affectées à plusieurs titres. Pour le régime de la SNCF, dont le poids financier est le plus élevé, les impacts sont estimés comme suit en 2022 :
 
@@ -612,7 +595,6 @@ Les projections des caisses en euros constants mettent en évidence une décrois
 [^25]: 25 Par comparaison avec les recettes calculées sur la base des taux de cotisation patronale de 2011. 26 Les premières générations concernées seront celles nées en 1981 pour les agents de conduite et en 1978 pour les autres agents de la SNCF. 27 Dans le cadre de son « audit » des finances publiques (La situation et les perspectives des finances publiques, juin 2017) ou dans son rapport précité de juin 2019. 28 Les subventions venant équilibrer peu ou prou les régimes, une moindre dépense de pensions ou une hausse de cotisations affecte directement le niveau des crédits.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t138 pages=28 -->
 - **Titre** : Tableau n° 7 : masse des pensions 2022-2026 (en M€ constants)
@@ -646,7 +628,6 @@ Ces perspectives ne prennent pas en compte les effets, s’il est adopté, du pr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 #### D - Les conséquences de la fermerture du régime de retraite de la SNCF du pacte ferroviaire de 2018
 
@@ -671,7 +652,6 @@ La question des ressources de la CPRP SNCF est essentielle pour limiter la charg
 [^29]: 29 Hors les mesures inscrites dans le PLFRSS pour 2023, telles que le relèvement des âges d’ouverture des droits et l’accélération de la hausse de la durée d’assurance. 30 Subvention d’équilibre, compensation démographique inter-régimes et compensation versée par la Cnav et l’Agirc-Arrco (cf. infra).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les régimes ont signé début 2021 une convention31 qui prévoit que jusqu’en 2024, dès lors qu’aucune charge liée à la liquidation de droits directs ne sera constatée et que les charges d’allocations de droit dérivé seront faibles, le montant de la compensation sera déterminé selon la formule suivante : (Cotisations de base estimées statistiquement par la Cnav + cotisations réellement perçues par l’Agirc-Arrco)
 
@@ -698,7 +678,6 @@ Les dépenses de la mission n’ont pas d’impact sur l’environnement.
 [^31]: 31 Convention relative aux transferts financiers entre la CPRP SNCF, la Cnav et l'Agirc-Arrco en application de l'article 25 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020. 32 Coefficient visant à tenir compte de la part estimée des cotisations liées aux recrutements au cadre permanent dans les cotisations relatives à la totalité des recrutements des salariés pris en compte pour l’estimation.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t069 pages=31 -->
 |  |
@@ -721,7 +700,6 @@ Le versement de la prime inflation de 100 € en début d’année 2022 a fait l
 À la suite du plan de résilience présenté par le gouvernement en mars 2022, 27,3 M€ ont été annulés sur le programme 195 par le décret d’avance du 7 avril 2022. Par la suite, 25,3 M€ ont été ouverts pour le programme en LFR du 16 août 2022 en vue de financer la revalorisation rétroactive des pensions de 4 % au 1er juillet 2022. Cette ouverture de crédits a, à peu près, compensé l’annulation de crédits prévue par le décret d’avance.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t151 pages=34 -->
 - **Titre** : Tableau n° 11 : compte de résultat simplifié du régime de retraite des mines en 2022  (en M€)
@@ -784,7 +762,6 @@ Malgré la revalorisation significative des salaires forfaitaires (1,8 % contre 
 [^34]: 34 L’article 6 de la loi n° 2014-40 du 20 janvier 2014 a modifié l’article L. 5552-20 du code des transports : « les pensions sont revalorisées dans les conditions fixées à l’article L. 161-23-1 du code de la sécurité sociale », c’est-à-dire selon les mêmes règles que le régime général. Auparavant, les pensions étaient revalorisées au même taux que le salaire forfaitaire servant d’assiette au calcul des cotisations et à la liquidation des pensions. 35 En prenant comme base les hypothèses de revalorisation initiales de 0,7 % pour les pensions et 0,3 % pour les salaires forfaitaires sur lesquelles étaient construites le PLF 2022, le surcoût total des revalorisations appliquées en 2022 est évalué par l’Énim à 15,7 M€. 36 Considérée sur une base viagère, la différence est significative. Une pension de l’Énim étant servie en moyenne pendant 20 ans, un différentiel de 8 € par mois revient à un gain ou une perte (non actualisée) de 1 920 € imputable à seulement quelques mois d’écart sur la date de liquidation de la pension.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les difficultés rencontrées par l’Énim liées au transfert du recouvrement des cotisations à l’Acoss persistent en 2022, notamment l’absence de connaissance par l’Énim des données DSN agrégées et les difficultés de gestion de la trésorerie qui en découlent, dès lors que l’Énim a une visibilité insuffisante des recouvrements effectués par l’Urssaf Poitou-Charentes. Le décalage des informations transmises par l’Acoss concernant le montant des cotisations émises/encaissées (données transmises en Mois + 2) ne facilite en effet pas les projections de trésorerie, l’Énim ne disposant d’aucun autre moyen de connaître le niveau des cotisations recouvrées.
 
@@ -844,7 +821,6 @@ Les pensions servies s’élèveraient à 5 310,1 M€ en 2022, en hausse de 92,
 Au total, le solde technique provisoire de la CPRP SNCF serait négatif de 7,3 M€, conduisant à accroître la dette de l’État envers le régime (estimée à 1,5 M€ à fin 2022).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### B - La CRP RATP
 
@@ -911,7 +887,6 @@ Lors du conseil d’administration du FONGECFA de juin 2022, dans le cadre du ra
 Le gestionnaire indique en outre avoir constaté une diminution de 10 % des entrées en CFA en 2021 et une diminution de la rente moyenne liquidée de 4,2 % sur la même année. Ces chiffres ne sont pas confirmés par les documents transmis à la Cour, qui attestent (cf. tableau n° 16) d’une diminution de seulement 59 entrées dans le dispositif en 2021 par rapport à 2020 (soit -2,5 %). Ils demandent en outre à être complétés par les données d’exécution définitives pour l’exercice 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’absence de données stabilisées37 et d’analyses précises est d’autant plus préjudiciable que les crédits alloués au CFA ont fortement augmenté sur la période récente, passant de 88,7 M€ en 2017 à 146,2 M€ en 2022.
 
@@ -962,7 +937,6 @@ Le seul opérateur de la mission (l’Énim) et les caisses de sécurité social
 La subvention pour charges de service public (SCSP) en 2022 est versée pour sa totalité prévue en LFI. Elle représente 10,2 M€ comme pour les deux exercices précédents.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : subventions à l’Énim 2011-2022 (AE=CP, en M€ courants)
 
@@ -1058,7 +1032,6 @@ Néanmoins, les dépenses immobilières n’ont pas fait l’objet d’un cadrag
 Depuis 2012, l’État ajuste sa subvention à l’Énim en faisant appel à la trésorerie de l’opérateur pour verser ses prestations. Cette subvention demeure donc stable, comme indiqué supra. L’évolution de la trésorerie de la branche vieillesse de l’Énim entre 2016 et 2022 (prévision établie le 31/12/2022) est la suivante.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t189 pages=46 -->
 - **Titre** : Tableau n° 20 : Résultat et trésorerie de l’Énim branche vieillesse 2016-2021 (en M€ courants)
@@ -1117,7 +1090,6 @@ Les indicateurs de performance utilisés dans les différents documents budgéta
 [^42]: 42 Le montant mensuel de pension spéciale (hors bonifications pour enfants) est en moyenne de 191 € et le montant médian de 140 € en 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Des indicateurs de performance concentrés sur l’efficience de la gestion des régimes
 
@@ -1164,7 +1136,6 @@ La justification au premier euro gagnerait à être enrichie afin de faire appar
 [^45]: 45 Le périmètre pris en compte est celui des frais directs et indirects de personnel et de fonctionnement, hors charges non décaissables.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Ce travail a été réalisé pour l’exécution 2022 dans le cadre des échanges avec la Cour, et devrait donc figurer dans les RAP et les PAP sur les exercices à venir. Plus précisément, pour chacun des quatre principaux régimes de retraite de la mission, le RAP de l’année N devrait faire apparaître les comptes de résultat simplifiés en LFI et en exécution pour l’année N (c’est le cas actuellement seulement pour les régimes de retraite de la SNCF et de la RATP), et le PAP de l’année N devrait faire apparaître les comptes de résultat simplifiés en LFI pour l’année N-1, selon les dernières prévisions en année N-1 et en PLF pour l’année N (seuls ces deux derniers comptes de résultats figurent actuellement dans le PAP et uniquement pour les régimes de retraite de la SNCF et de la RATP46). Selon la direction du budget, le RAP portant sur l’exercice budgétaire 2022, qui sera publié en avril prochain, comprendra également les comptes de résultats simplifiés pour le régime de retraite des mines et celui des marins.
 
@@ -1209,7 +1180,6 @@ Depuis 2014, à l’exception de l’année 2018 qui ressort comme exceptionnell
 [^48]: 48 4° à 10° de l’article.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : dépenses budgétaires de la mission « Régimes sociaux et de retraite », 2006-2022 (en Md€)
 
@@ -1258,7 +1228,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1299,7 +1268,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- p. 59 -->
 

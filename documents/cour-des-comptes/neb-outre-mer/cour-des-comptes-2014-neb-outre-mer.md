@@ -51,7 +51,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION OUTRE-MER 3 -->
 
 ## Synthèse
 
@@ -74,7 +73,6 @@ La Cour regrette le niveau élevé d’approximation des dépenses fiscales. Com
 Enfin, la fragilité encore persistante de certains indicateurs de performance ne leur permet pas de remplir la tâche d’évaluation que leur assigne la LOLF.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Appréciation d’ensemble
 
@@ -91,7 +89,6 @@ Par ailleurs, les AENE enregistrent une troisième augmentation après trois exe
 La Cour incite donc la DGOM à poursuivre la fiabilisation de la comptabilité des engagements et à rester vigilante sur le retrait des AE prévues pour des projets qui ne se réalisent pas.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION OUTRE-MER 5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
 |  |
@@ -121,7 +118,6 @@ La Cour incite donc la DGOM à poursuivre la fiabilisation de la comptabilité d
 \3. Pérenniser le travail de fiabilisation et de suivi des AE en lien avec la réalisation des projets.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -150,7 +146,6 @@ La Cour incite donc la DGOM à poursuivre la fiabilisation de la comptabilité d
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION OUTRE-MER 7 -->
 
 ## Introduction
 
@@ -169,7 +164,6 @@ La contribution au rattrapage des équipements structurants est maintenue en 201
 L’outre-mer participe à l’effort de redressement des finances publiques : les dispositifs d’exonération de cotisations patronales dans les départements d’outre-mer ont été recentrés sur les bas salaires2 pour lesquels ils apparaissaient plus efficaces en termes d’emploi et de 1 Depuis le 2 octobre 2013, la DéGéOM (délégation générale à l’outre-mer)  est devenue la Direction Générale des Outre-mer (DGOM). Cette évolution est intervenue dans le cadre plus global de la réorganisation1 de l’administration centrale du ministère de l’intérieur, d’août 2013. 2 Rémunérations dont le montant est inférieur ou égal à 1,4 SMIC.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 compétitivité. Visant les deux tiers des salariés outre-mer, ils ont été complétés par des nouvelles mesures d’aide ciblées. Ces dispositions figurent au projet de loi des finances pour 2014.
 
@@ -184,7 +178,6 @@ Les montants consommés sur ce programme ont été en 2014 de 1385,10 M€ en AE
 Le programme 123 ne comporte pas de crédits de titre 2. Il est principalement destiné à faciliter l’accès au logement des ultra marins, à développer et rénover les logements sociaux  et à résorber les logements insalubres. Il participe également à la politique d’aménagement du territoire en contribuant au financement des équipements publics et des infrastructures. Les montants consommés sur ce programme ont été en 2014 de 712,30 M€ en AE et 667,40 M€ en CP. Au sein de ce programme, les dépenses liées à la mise en œuvre des politiques de logement, action n°1 « Logement », ont représenté en exécution, 34,3%  en CP, tandis que la contribution au rattrapage des équipements publics, action n°2 « Aménagement du territoire » a compté en CP pour 22,7%. L’action n°6 « Collectivités territoriales », qui concerne notamment les dotations et financements adaptés aux spécificités des collectivités territoriales représente en CP exécutés, 3 Source : Projet annuel de performance 2014.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION OUTRE-MER 9 -->
 
 26,3% du programme. Le « Fonds exceptionnel d’investissement », action n°8, intervient pour sa part, à hauteur de 3,6% du programme exécuté.
 
@@ -216,7 +209,6 @@ En termes de crédits d’intervention, la mission « Outre-mer » représente 3
 Le tableau ci-dessous présente les montants des crédits initiaux alloués à la mission outre-mer en 2014, les montants des crédits intervenus en cours de gestion et les montants des crédits consommés au titre de l’année budgétaire 2014.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Tableau n° 2 : Montants des crédits disponibles et
 
@@ -255,7 +247,6 @@ On constate en revanche des écarts importants au sein des actions. Le programme
 Les écarts se creusent au sein du programme 123 : +55,4% en CP pour l’action n°4 « Sanitaire, social, culture, jeunesse et sports » et +33,2% en CP pour l’action 3 « Continuité territoriale ». Ces écarts s’expliquent, pour l’action n°4 par une convention, le « Pacte social de Wallis et Futuna » signée, en cours d’exercice pour 1,7 M€ en AE et en CP, entre l’Etat et les  collectivités correspondantes. Par ailleurs, une part du financement du centre hospitalier de Mayotte continue d’être assurée par des dépenses imputées sur l’action 4 du programme 123 depuis 2011 alors que l’article 34 de l’ordonnance n°96-1122 du 20 septembre 19964 prévoyait une contribution de l’Etat jusqu’en 2010. Ainsi, la prorogation en 2014 de ce financement, à hauteur de  1,5 M€ en CP, a été imputée de manière tacite, à défaut de base législative, sur une enveloppe de 2,9 M€ en AE et 3 M€ en CP, destinée au financement d’associations  œuvrant pour la lutte contre l’isolement des personnes âgées, le développement des dispositifs d’accompagnement social en faveur des mineurs isolés, et le renforcement du dispositif d’hébergement d’urgence.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION OUTRE-MER 11 -->
 
 Ces dépenses n’étaient pas prévues en LFI 2014, leur financement a du faire l’objet de redéploiements internes en cours d’exercice.
 
@@ -266,7 +257,6 @@ Pour l’action n°3, il apparaît un écart qui s’explique à la fois par la 
 La DGOM précise toutefois qu’ils le sont en LFI 2015 à hauteur de 6 M€. 4 Article n°34 de l’ordonnance n°96-1122 du 20 septembre 1996 relative à l’évolution de la sécurité sociale à Mayotte dans le cadre de la départementalisation : « Pour l’année 2004, la contribution de l’Etat et de la collectivité départementale de Mayotte aux dépenses de fonctionnement de l’établissement public de santé de Mayotte au titre des frais d’hospitalisation et de consultations externes des personnes non affiliées au régime d’assurance maladie, maternité, invalidité et décès de Mayotte., est arrêtée pour chaque collectivité à 1 900 000 € auxquels s’ajoutent 4 855 000 € de contribution de l’Etat au titre des activités mentionnées à l’article L 6424-1 du code de la santé publique. Pour les années 2005 à 2010, dans les conditions prévues chaque année par la loi de finances, la contribution de l’Etat aux dépenses de fonctionnement de l’établissement public de santé de Mayotte, au titre des frais d’hospitalisation et de consultations externes des personnes non affiliées au régime d’assurance maladie, maternité, invalidité et décès de Mayotte, est déterminée après intégration des activités prévues à l’article L 6424-1 du code de la santé publique et est réévaluée annuellement en fonction du nombre de bénéficiaires et du coût des soins correspondants.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### 2 - Des crédits en baisse par rapport à l’exercice 2013
 
@@ -285,7 +275,6 @@ L’action n°8 « Fonds exceptionnel d’investissement » enregistre une augme
 Enfin l’action n°8 « Appui à l’accès aux financements bancaires », avec 21,9% d’augmentation de CP consommés par rapport à 2013, reflète la stratégie de soutien aux collectivités territoriale, par l’intermédiaire des prêts bonifiés dont elles bénéficient auprès de l’Agence Française de développement (AFD.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION OUTRE-MER 13 -->
 
 Les écarts  enregistrés par rapport à la loi de finance initiale concernent des dépenses dont le poids reste faible5 au sein de la mission. L’action n°1 « soutien aux entreprises » du programme 138 dont les dépenses représentent près de 60% de la mission, enregistrent en CP consommés, un écart de -1,5% par rapport aux crédits initiaux. Ce résultat reste essentiellement lié à l’effet des mesures de recentrage sur les bas salaires appliqué aux dispositifs d’exonération des cotisations patronales. La difficulté des organismes de sécurité  sociale (OSS) à fiabiliser leurs modèles prévisionnels demeure : la Cour invite donc la DGOM à la plus grande vigilance quant à l’évolution de ces données.
 
@@ -306,7 +295,6 @@ Les dépenses à fort taux de rigidité telles que les dépenses de guichet (con
 [^5]: 5 Les dépenses liées à la continuité territoriale, action n°3 du programme 123, représentent 3,6% de la mission, ceux de la LBU attachée à l’action n°1 « Logement » représentent 4% de la mission, enfin l’action n°3 « Sanitaire, jeunesse, culture et sports » représente 0,5% de la mission outre-mer. 6 Le décret n°2014-616 du 12 juin 2014, s’inspirant des modalités d’attribution de la DETR des communes, précise les conditions d’attribution de cette subvention.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
  Des hypothèses inhérentes aux prévisions des organismes de sécurité sociale (OSS) Le mécanisme de compensation d’exonérations de cotisations sociales outre-mer représente plus de la moitié des crédits de la mission (53% en AE en LFI 2014). La prévision des dépenses correspondantes est essentiellement formulée par  les organismes de sécurité sociale (OSS) qui expriment leur besoins pour l’exercice à venir. Or ces derniers sont confrontés à la difficulté de prévoir, un an à l’avance des besoins susceptibles d’évoluer en fonction de la conjoncture économique.
 
@@ -327,7 +315,6 @@ a) Une tendance persistante à anticiper sur des dégels
 Le document initial de répartition des crédits et des emplois a été visé par le CBCM. Ce dernier  a émis un avis défavorable concernant la programmation de certains crédits attachés aux deux programmes de la mission.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION OUTRE-MER 15 -->
 
 S’agissant du programme 123, la note du 24 janvier 2014 concerne une demande de dégel de 25 M€,  émise par la DGOM, aux fins de couvrir des dépenses afférentes au fonds de secours. La DGOM justifiait cette demande  à la suite du cyclone Bejisa qui a touché la Réunion en janvier 2014. Le CBCM a refusé estimant que la DGOM avait effectué des redéploiements  vers d’autres dépenses en « supposant l’obtention du dégel de la réserve de précaution ».
 
@@ -346,7 +333,6 @@ S’agissant du programme 123, le dégel des crédits mis en réserve a notammen
 On peut par ailleurs observer que les crédits des actions n°2 « Aménagement du Territoire » ont été votés en LFI avec des montants d’AE inférieurs à ceux des CP (respectivement  AE =145,4 M€ et CP = 164,11 M€ pour l’action n°2).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ces écarts portent essentiellement sur des contrats de projet de la période 2007-2013 dont le taux d’exécution devait atteindre environ 85% de la programmation initiale à fin 2014. De fait les crédits consommés pour cette action restent inférieurs aux crédits disponibles en AE (148,18 M€ d’AE disponibles pour 127,56 M€ d’AE consommés), comme en CP (165,35 M€ de CP disponibles pour 152,22 M€ de CP consommés).
 
@@ -367,7 +353,6 @@ Sur la réserve initiale du programme 123, environ 30% des AE (15, 49 M€) et 5
 Sur la réserve initiale du programme 138, 67 % des AE (58,84 M€) et 62 % des CP Hors T2 (53,79 M€) ont été dégelés en fin de gestion, notamment pour couvrir les besoins des organismes de sécurité sociale dans le cadre de la compensation des exonérations de cotisation sociales patronales. Le solde des AE et des CP a fait l’objet d’une annulation en LFR pour respectivement 28% (24,96 M€) et 25 %  (21,56 M€) de la réserve initiale. Un report sur 2015,  soit 4% des AE (3,85 M€) et 13 % des CP (11,17 M€). Concernant le T2 (hors CAS), l’annulation de la totalité de la réserve a été effectuée en LFR en AE comme en CP.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION OUTRE-MER 17 -->
 
 ##### 2 - Les mouvements effectués par voie réglementaire ou législative
 
@@ -392,7 +377,6 @@ La mission a fait l’objet d’annulations de crédits à hauteur de 6,07 M€ 
 [^7]: 7 FSE et FEDER
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 S’agissant du programme 123, ces annulations concernent principalement  la ligne budgétaire unique, LBU  (-2,7 M€ en AE et -0,5 M€ en CP). Le programme 138 est concerné par une diminution de 3 M€ sur son action n°1 « Soutien aux entreprises ». Ces annulations ont été opérées compte tenu du rythme décalé dans le temps de certaines opérations, elles n’ont pas impacté les programmes.
 
@@ -413,7 +397,6 @@ a) Les dépenses inhabituelles
 Une dépense inhabituelle est intervenue au cours de l’exercice dont le montant impacte faiblement l’équilibre de la mission.  En raison des subventions accordées lors d'exercices antérieurs à l'entretien du port de Saint-Laurent du Maroni, le Ministère des outre-mer a été concerné par la constitution tardive de la dotation globale de décentralisation devant être allouée à la Communauté de Communes de l'Ouest Guyanais liée au transfert de ce port.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION OUTRE-MER 19 -->
 
 Le transfert en base prévu sur le programme 122 des crédits correspondants est intervenu en PLF 2015 pour les années à venir. Dans l’attente de ce transfert, l'annuité 2014 a fait l'objet d'un engagement de 253 194 € en fin de gestion. Cet engagement sera l'objet d'un mandatement en 2015.
 
@@ -432,7 +415,6 @@ En fin 2014, l’amélioration de la soutenabilité du programme 123 se poursuit
 [^8]: 8 Charges à payer : il s’agit des charges qui ont donné lieu à service fait au cours de l’exercice mais qui n’ont pas été comptabilisées avant la clôture de celui-ci (dépenses non réglées aux fournisseurs au titre de l’année n).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Divers : Les charges à payer sur l’ensemble des autres dispositifs s’élèvent en fin 2014, à 18 M€. Les principaux dispositifs concernés sont, sur le programme 123, le troisième instrument financier (3IF) inhérent à l’aide à la reconversion de l’économie polynésienne (7 M€), les opérations non contractualisées (4,3 M€), ainsi que le Fonds exceptionnel d’investissement (3,6 M€).
 
@@ -459,7 +441,6 @@ La réforme10 du dispositif de compensations des exonérations de charges social
 [^9]: 9 Au sens strict de la comptabilité publique, il n’existe pas de charges à payer envers les organismes de sécurité sociale dans la mesure où la présence d’un éventuel différentiel entre les prévisions et les réalisations ne correspond pas à un engagement juridique initial faisant grief pour le ministère des outre-mer. La présence d’un écart témoigne cependant bel et bien d’un service fait par les organismes de sécurité sociale qu’il conviendrait d’honorer. Cependant, il ne s’agit pas pour les services du ministère d’une dépense « obligatoire » mais d’une dépense dite « inéluctable ». 10 Il s’agit de la modification des seuils avec des exonérations maintenues sur les bas salaires et revues à la baisse pour les salaires plus élevés
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION OUTRE-MER 21 -->
 
 Le dégel intervenu en fin d’exercice sur l’action n°1 « Soutien aux entreprises » du programme 138, à hauteur de 53,8 M€ en CP, ainsi que les redéploiements internes, devraient  permettre de couvrir la dette.
 
@@ -478,7 +459,6 @@ La loi de programmation des finances publiques n°2012-1558 du 31 décembre 2012
 Avec un niveau de CP consommées hors CAS pensions de 1,89 Md€, l’exécution du 2014 dans le budget triennal 2013-2015 est bien respectée.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### II - Les grandes composantes de la dépense
 
@@ -513,7 +493,6 @@ S’agissant des crédits de titre 2, le programme 138 disposait de 144  874  68
 L’impact du schéma d’emploi a été valorisé à 1,7 M€ en 2014. Le GVT positif fixé à 0,50 M€ au PLF 2014, atteint 0,3 M€ en exécution.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION OUTRE-MER 23 -->
 
 Les mesures catégorielles ont été exécutées à hauteur de 0,2 M€ conformément au PLF 2014.
 
@@ -543,7 +522,6 @@ A périmètre constant, les montants des dépenses de fonctionnement (titre 3 - 
 Pour 2014, les dépenses relatives au changement de résidence du personnel militaire d’encadrement sont en diminution. Le contrôle accru des devis fournis par les sociétés de déménagement par rapport au prix moyen du marché est à l’origine de cette diminution. Pour les autres dépenses de fonctionnement, le niveau de consommation est constant par rapport à 2013.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### C - Les dépenses d’intervention
 
@@ -574,7 +552,6 @@ Pour l’exécution 2014, les montants respectifs  des dépenses de guichet et d
 [^11]: 11 Il est passé en 2013 de dix-huit à dix-sept dispositifs à la suite du transfert des crédits de l’agence de santé des îles Wallis et Futuna sur le programme 204 « Prévention sanitaire et offres de soins » du ministère chargé de la santé (25,9 M€ en AE/CP).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION OUTRE-MER 25 -->
 
 <!-- tableau id=p025-t199 pages=25 -->
 - **Titre** : Tableau n° 7 :  Dépenses d’intervention par catégorie en 2014
@@ -613,7 +590,6 @@ Le tableau ci-dessous présente la nature des dépenses de guichet de la mission
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Certaines dépenses, même si elles ne relèvent pas d’une obligation juridique, présentent un caractère de rigidité affirmé compte tenu de la demande sociale et des besoins exprimés. C’est le cas par exemple du financement du logement social, dont la rigidité de la dépense est en outre accentuée par le montant des restes à payer.
 
@@ -647,7 +623,6 @@ a) Les dépenses de guichet
 Pour le programme 138,  les consommations en AE dispositif de compensation des exonérations de charges sociales, se sont établies à 1 088 934 431 € en 2012 et à 1 208 255 920 € (AE/CP) en 2013. Pour 2014, le montant des AE consommées sur ce dispositif s’est élevé à 1 124 749 560 € (AE/CP) soit une diminution de 7% par rapport à l’année précédente.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION OUTRE-MER 27 -->
 
 La réforme des dispositifs d’exonérations de cotisations patronales dans les départements d’outre-mer, qui s’est traduite en PLF 2014 par des mesures de recentrage de ces dispositifs sur les bas salaires, devrait contribuer à assurer une économie de 90 M€ la première année et de 108 M€ en année pleine, et ce en cohérence avec la mise en œuvre du crédit d’impôt compétitivité emploi (CICE) dans les outre-mer.
 
@@ -674,7 +649,6 @@ En matière de logement, des programmations sont arrêtées annuellement par les
 Les consommations de la LBU se sont élevées en 2012 à 245,77 M€ en AE et 225,36 M€ en CP, et en 2013 respectivement à 233,71 M€ et 243,35 M€. Au 31 décembre 2014, le niveau de consommation s’établit à 226,7 M€ en AE et 228,7 M€ en CP, soit une baisse de 4% en AE et de 6% en CP par rapport à 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le fonds exceptionnel d’investissement (FEI ), est destiné à participer au financement des équipements collectifs portés par des personnes publiques dans les départements et collectivités d’outre-mer en partenariat avec les collectivités territoriales dans des domaines tels que la prévention des risques naturels, l’adduction en eau potable, le désenclavement des territoires, le développement durable.
 
@@ -691,7 +665,6 @@ S’agissant des dépenses « de guichet », le RPROG bénéficie d’une marge 
 Concernant les dépenses relatives à des dispositifs discrétionnaires ou contractualisés, le RPROG peut décider d’orienter les crédits, et les économies budgétaires, en fonction des objectifs fixés dans les documents budgétaires tels que le PAP ou le RAP.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION OUTRE-MER 29 -->
 
 Le renforcement et l’amélioration des conditions d’engagement de certaines dépenses, après analyse et sensibilisation des RBOP sur les procédures, permet également d’améliorer la performance de la dépense.
 
@@ -720,7 +693,6 @@ Par rapport à 2013, les crédits d’investissement augmentent de 26,7% en AE e
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 2 - Les écarts à la prévision
 
@@ -747,7 +719,6 @@ S’agissant des crédits de paiement (CP), une partie des crédits (2,21 M€) 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION OUTRE-MER 31 -->
 
 Les dispositions du décret 7 novembre 201212 restent toutefois respectées.
 
@@ -766,7 +737,6 @@ L’opérateur ne perçoit pas de taxes affectées.
 [^12]: 12 En cas de clôture d’une opération, seuls les engagements et affectations de l’année en cours sont rendus disponibles après un retrait, sauf exceptions autorisés par un arrêté du ministre chargé du budget. 13 Le programme 138 « Emploi outre-mer », regroupe les dépenses directement liées à la formation professionnelle en mobilité (prise en charge des frais pédagogiques, de l’indemnisation des stagiaires et d’une allocation d’installation). 14 Le programme 123 « Conditions de vie outre-mer » regroupe les aides mises en œuvre dans le cadre de la continuité territoriale - aide à la continuité territoriales (ACT), passeport mobilité études (PME), passeport mobilité formation professionnelle (PMFP).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t173 pages=32 -->
 | en M€ | LFI 2014 | Exécution 2014 | PLF 2015 |
@@ -809,7 +779,6 @@ Le plafond d’emploi reste par ailleurs maîtrisé sur le triennal 2012-2014 (v
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION OUTRE-MER 33 -->
 
 Depuis 2012, la diminution des crédits de fonctionnement de LADOM s’est accentuée afin de respecter, sur trois exercices, une réduction de 10 % conforme aux objectifs fixés par la LPFP pour 2011-2014.
 
@@ -837,7 +806,6 @@ Les dispositifs gérés par LADOM dans le cadre des crédits de transfert en pro
 Aussi, une réforme de l’aide à la continuité territoriale a-t-elle été adoptée pour 2015,  qui se traduira par l’instauration d’un droit triennal associé à  la révision du montant des aides.  Le ministère de l’outre-mer est encouragé à vérifier l’impact de ces nouvelles dispositions sur l’évolution des crédits de transfert.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t197 pages=34 -->
 - **Titre** : Tableau n° 17 :  Budget triennal de LADOM 2013-2015
@@ -866,7 +834,6 @@ Avant 1999, cinq dispositifs  sur les neuf existants avaient fait l’objet de m
 L’article 21 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a prévu la mise en place de deux dispositifs à titre expérimental15. Le premier consiste en un crédit d’impôt, ouvert, sur option, aux organismes de logements sociaux (OLS) ; le second prend la forme d’un crédit d’impôt sur les investissements productifs des entreprises.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION OUTRE-MER 35 -->
 
 En matière de logement social, le crédit d’impôt est entré en vigueur le 1er janvier 2015 (décision D/18802 de la Commission européenne du 11 décembre 2014) et la décision en matière d’investissement productif est attendue courant janvier. Le crédit d’impôt investissement productif est entré en vigueur le 1er janvier 2015. Ce dispositif a été placé sous RGEC (règlement général d’exemption par catégorie). Aucune décision de la commission européenne n’est donc attendue.
 
@@ -895,7 +862,6 @@ Le montant des dépenses fiscales est lié au montant des investissements réali
 [^15]: 15 L’entrée en vigueur de ces nouvelles dispositions, initialement prévue au 1er juillet 2014, a été différée le temps que la Commission européenne poursuive l’examen de leur conformité avec le droit communautaire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Enfin, s’agissant des décisions délivrées par le bureau des agréments, le niveau reste stable en 2014  pour les décisions favorables avec une augmentation du nombre des dossiers classés sans suite en raison des projets d’investissement considérés comme prématurés (bouclage du plan de financement, absence d’autorisations administratives…).
 
@@ -916,7 +882,6 @@ Sur l’ensemble de la mission, la valeur approximative des dépenses atteint ai
 Au regard du poids important que représente la dépense fiscale au sein du la mission, la Cour appelle à une plus grande rigueur dans la fiabilisation de ces données. Ces recommandations viennent appuyer celles déjà formulées dans son référé n°68319 du 27 décembre 2013 relatif à la défiscalisation dans le secteur du logement social outre-mer.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION OUTRE-MER 37 -->
 
 b) Des évaluations qui restent à consolider
 
@@ -931,7 +896,6 @@ Depuis que la loi17 n°2012-1558 de programmation des finances publiques du 31 d
 [^16]: 16 Impôt sur le revenu, article 199 undecies B du CGI. 17 L’article 18 précise que « les dépenses fiscales d’une part, et les réductions, exonérations ou abattements d’assiette s’appliquant aux cotisations et contributions affectées aux régimes obligatoires de base de sécurité sociale ou aux organismes concourant à leur financement, d’autre part, font l’objet d’une évaluation annuelle de leur efficience et de leur efficacité. Ces évaluations sont réalisées chaque année par cinquième des dépenses fiscales, réductions, exonérations ou abattements d’assiette et sur l’ensemble de ceux qui, aux termes du texte qui les a institués, cesseront de s’appliquer dans les douze mois. Ces évaluations seront transmises au Parlement ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Dans ce cadre, une première évaluation de la production de logements sociaux neufs a été conduite en 2011-2012 dans les départements le Guyane et de La Réunion.
 
@@ -948,7 +912,6 @@ Ses conclusions montrent que si le dispositif a permis de réduire le surcoût l
 [^18]: 18 Les dispositifs d’incitation fiscale à l’investissement outre-mer ont fait l’objet d’une évaluation à l’occasion du Comité interministériel pour la modernisation de l’action publique (CIMAP) de 2013.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION OUTRE-MER 39 -->
 
 Il est en outre apparu impossible de chiffrer le coût global du dispositif. Sa flexibilité s’accompagne donc, in fine, d’une difficulté à le mesurer et à en évaluer l’impact global sur l’économie des territoires.
 
@@ -969,7 +932,6 @@ La Cour n’observe pas d’irrégularité pour l’exercice 2014.
 [^19]: 19 Deux autres pistes de réflexion ont également été proposées par la DLF : - un alignement sur le droit commun des cotisations de réductions de l’impôt sur le revenu avec une réduction « en sifflet » sur chaque année du triennal ; - et la suppression de l'abattement à la taxe foncière sur le bâti pour les immeubles antisismiques.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - La démarche de performance
 
@@ -988,7 +950,6 @@ L’indicateur 2.1 du programme 138,  « Emploi outre-mer » : « Taux d’inser
 A l’occasion du projet annuel de performance (PAP) 2013, l’indicateur 2.1 avait été modifié afin de prendre en considération les observations émises par la Cour des comptes dans la note d’exécution budgétaire 2011 sur les logiques d’intégration différentes au sein du SMA, selon les stagiaires, et la non prise en considération de l’échec dans les taux affichés. De ce fait, le périmètre du premier sous-indicateur, « Taux d'insertion des volontaires du SMA en fin de contrat », a  été modifié en 2013 : l’accueil des volontaires techniciens (1ère expérience professionnelle) participant davantage à une mission de « soutien à l’emploi » qu’à une mission d’insertion, les volontaires techniciens ont été sortis du calcul de ce sous-indicateur.  Seuls les volontaires stagiaires sont désormais pris en compte. Les réalisations antérieures ont été recalculées en tenant compte de cette modification, il n’y a donc pas de perte d’information pour le Parlement.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION OUTRE-MER 41 -->
 
 En outre, un deuxième sous-indicateur  le « Taux de sorties anticipées du dispositif sans insertion professionnelle » a été créé en 2013. Il complète l’analyse du précédent en indiquant le taux de sortie anticipée du SMA, c'est-à-dire le pourcentage de volontaires stagiaires qui renoncent à effectuer la totalité du parcours SMA et qui partent sans être insérés. Il renforce ainsi l’exhaustivité et la sincérité de la maquette de performance de l’action 2.
 
@@ -1007,7 +968,6 @@ On observe toutefois des ajustements réguliers, apportés aux indicateurs au co
 Ainsi en 2012,  si la maquette budgétaire relative à la performance n’a pas fait l’objet de modifications substantielles en reconduisant à la fois les objectifs et leurs huit indicateurs associés, en revanche, les 3 sous-indicateurs de l’indicateur 2.220 du P123 ont fusionné en un indicateur unique, pour en faciliter la lisibilité.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En 2013, l’indicateur 2.1 « Taux d’insertion des volontaires en fin de contrat » du programme 138,  a fait l’objet d’aménagements pour les raisons déjà citées ci-dessus. Pour le même exercice budgétaire 2013, la maquette performance du programme 123 « Conditions de vie outre-mer », a été en outre complètement remaniée dans le but d’offrir une vision plus  qualitative de la situation  du logement outre-mer. Un seul des cinq indicateurs associés aux trois objectifs subsiste, il s’agit de l’indicateur 3.1 « Coût moyen des passeports mobilité ».
 
@@ -1022,7 +982,6 @@ L’atteinte ou non des objectifs fixés pour un exercice n peut difficilement d
 [^20]: 20 L’indicateur 2.2 mesure la part des opérations contractuelles (CPER 2007-2013, contrat de projets et contrat de développement) de l’action n°02 « Aménagement du territoire », des opérations non contractualisées de cette même action (recherche, IFRECOR…) ainsi que les opérations de l’action n°08 « Fonds exceptionnel d’investissement », consacrées à des investissements en faveur du développement environnemental. 21 Auparavant il comportait deux sous-indicateurs : le sous-indicateur « Subventions d’investissement » et le sous-indicateur « Bonifications de prêt ».
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION OUTRE-MER 43 -->
 
 b) Des outils de gestion qui ne sont pas encore opérationnels
 
@@ -1041,7 +1000,6 @@ Le tableau ci-après dresse les résultats en 2012, 2013 et 2014 pour les indica
 [^22]: 22 La lecture des résultats mesurés par les indicateurs est supposée avoir une influence sur le vote des crédits.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Tableau n° 19 : Résultats des trois indicateurs emblématiques
 
@@ -1069,7 +1027,6 @@ Le sous-indicateur 1 de l’indicateur 138-1.1 tend , pour la première fois, à
 Le sous-indicateur 1 de l’indicateur 138.2.1 traduit le taux d’insertion des stagiaires  volontaires du SMA en fin de de contrat. Après l’infléchissement observé  sur la période 2009 à 2012, l’amélioration observée en 2013, se confirme en 2014, en lien avec les efforts menés sur l’insertion par le SMA. Le sous-indicateur 2 de l’indicateur 138.2.1 s’améliore également par rapport à 2013 reflétant les effets du suivi personnalisé dont bénéficient les stagiaires du SMA.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION OUTRE-MER 45 -->
 
 Les deux sous-indicateurs du programme 123 traduisent la fluidité du parc  de logements sociaux. Ils tendent à atteindre des niveaux similaires à l’exercice 2013, traduisant le maintien sous tension du secteur du logement dans les DOM. S’agissant du sous-indicateur 2 « Taux de mobilité dans le parc social » son niveau global dénote des situations très contrastées : pour la Guadeloupe et la Réunion il est de l’ordre de 8,5% à 8,6%,  pour la Martinique il atteint 6,3%. La Guyane enregistre les taux de mobilité les plus faibles avec 3,6%.
 
@@ -1086,7 +1043,6 @@ En matière de logement, le montant des restes à payer au titre de la LBU est �
 [^23]: 23 Les restes à payer sont la différence entre les engagements juridiques souscrits sur l’exercice et les exercices passés (AE consommées sur exercice n + AE consommées sur exercices antérieurs) et les paiements de l’année en cours (CP consommés) sans considération du service fait. RESTES A PAYER = ∑(AE engagées jusqu’au 31/12/N) – ∑( CP consommés jusqu’au 31/12/N).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 D’autres dispositifs du programme 123 dont les restes à payer viennent à échéance sur plusieurs exercices concernent :
 
@@ -1113,7 +1069,6 @@ Les autorisations d’engagement affectées non engagées (AENE) doublent en 201
 Pour le programme 123, la DGOM a entrepris avec la direction du budget, une démarche d’apurement des AENE à hauteur de 1,3 M€. Elles concernent diverses tranches fonctionnelles de la LBU. Un solde d’AE non consommées, d’un montant de 3,2 M€,  fera l’objet d’une demande de report. S’agissant du programme 138, le montant des AE non engagées reportées sur l’exercice 2015 est de 9,81M€. Il s’agit d’AE essentiellement destinées :
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION OUTRE-MER 47 -->
 
 -aux révisions de prix pour les marchés d’infrastructure en cours ;
 
@@ -1136,7 +1091,6 @@ Des réformes touchant ces deux actions ont été engagées. Pour le programme 1
 Le dispositif de l’aide à la continuité territoriale du programme 123 est réformé, en 2015.  La réforme a vocation à préserver, à l’identique les aides destinées aux étudiants et aux stagiaires en formation professionnelle. Elle se traduira par l’instauration d’un droit triennal et d’une révision du montant des aides. L’économie attendue sur le dispositif en 2015 est de 13 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### IV - Les recommandations de la Cour
 
@@ -1164,7 +1118,6 @@ Les trois autres actions ont été partiellement mises en œuvre et sont donc ma
 S’agissant de la desserte maritime de Saint-Pierre-et-Miquelon, des crédits ont été prévus pour l’exercice 2015 à hauteur de 6 M€. La recommandation la concernant devient donc sans objet pour l’exercice à venir.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION OUTRE-MER 49 -->
 
 Les trois autres recommandations sont reconduites au titre de l’exercice 2015.
 

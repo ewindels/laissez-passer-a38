@@ -30,7 +30,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2013
 
@@ -87,7 +86,6 @@ errata:
 # Présentation générale
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2013 Présentation générale Voies et Moyens II 5 -->
 
 L’annexe Voies et Moyens tome II associée au projet de loi de finances pour 2013 permet de donner une information exhaustive sur les dispositifs de « dépenses fiscales », en détaillant notamment leur impact global sur les recettes du budget de l’État et en expliquant l’évolution de leur coût depuis le dernier projet de loi de finances. Cette annexe présente aussi des informations détaillées pour chaque dispositif de dépenses fiscales.
 
@@ -118,7 +116,6 @@ La partie « chiffrage des dépenses fiscales » permet d’obtenir une descript
 # Le concept de dépense fiscale
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2013 Le concept de dépense fiscale Voies et Moyens II 7 -->
 
 L’annexe Voies et moyens, tome II destinée au Parlement et à l'ensemble des citoyens présente les dispositions fiscales dérogatoires induisant un coût pour le budget de l'État et considérées comme des dépenses fiscales.
 
@@ -143,7 +140,6 @@ La notion de dépense fiscale doit être distinguée de celles de “rembourseme
 A titre d’exemple, la dépense fiscale “Prime pour l’emploi”, qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’IR au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. La PPE donne lieu d’autre part, pour la part de crédit 1 Quatrième rapport au Président de la République relatif à l’impôt sur le revenu, 1979, Journaux officiels. 2 En application de l’article 32 de la loi de finances pour 1980 : « Chaque année, dans le fascicule « Voies et Moyens » annexé au projet de loi de finances, le Gouvernement retracera l’évolution des dépenses fiscales en faisant apparaître de manière distincte, les évaluations initiales, les évaluations actualisées, ainsi que les résultats constatés. Les dépenses fiscales seront ventilées, de manière détaillée, par nature de mesures, par catégories de bénéficiaires et par objectifs. » 3 En application de la loi organique relative aux lois de finances (LOLF), article 51 5°b.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Le concept de dépense fiscale Voies et Moyens II PLF 2013 -->
 
 d’impôt excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une “dépenses en atténuation de recette” imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
@@ -180,7 +176,6 @@ L’impôt sur les sociétés touche l’ensemble des bénéfices réalisés en 
 - au taux réduit de 15 % pour une fraction des bénéfices sous réserve de respecter plusieurs conditions dont un plafond de chiffre d’affaires, qui fait partie intégrante de la norme, dans la mesure où elle prend ainsi en compte la capacité contributive particulière et les charges des plus petites entreprises.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 Le concept de dépense fiscale Voies et Moyens II 9 -->
 
 Par ailleurs, les modalités de calcul de l’IS intègrent plusieurs dispositions permettant d’aménager l’application du taux d’imposition, sans pour autant constituer des dépenses fiscales visant un public particulier ou destinées à inciter un comportement spécifique. Elles participent de la rationalité économique de cet impôt et trouvent généralement leur équivalent chez nos principaux partenaires étrangers.
 
@@ -213,7 +208,6 @@ Restent donc classés en dépenses fiscales les exonérations et abattements ré
 L’application de la TVA est encadrée par la directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée (TVA).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Le concept de dépense fiscale Voies et Moyens II PLF 2013 -->
 
 Ainsi, conformément à l’article 98 de la directive précitée, peuvent être appliqués soit un, soit deux taux réduits aux livraisons de biens et aux prestations de services relevant des catégories figurant à l'annexe III modifiée par la directive 2009/47 du 5 mai 2009 en ce qui concerne les taux réduits de taxe sur la valeur ajoutée.
 
@@ -263,7 +257,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 Le concept de dépense fiscale Voies et Moyens II 11 -->
 
 #### LES TAXES INTÉRIEURES DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES ET L’ÉLECTRICITÉ
 
@@ -288,7 +281,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 # Chiffres-clés
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2013 COÛT DES DÉPENSES FISCALES POUR 2013 Voies et Moyens II Chiffres-clés 13 -->
 
 ### COÛT DES DÉPENSES FISCALES POUR 2013
 
@@ -355,7 +347,6 @@ Le précédent Voies et Moyens tome II recensait 491 dépenses fiscales dont 449
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Chiffres-clés Voies et Moyens II COÛT DES DÉPENSES FISCALES POUR 2013 PLF 2013 -->
 
 <!-- tableau id=p014-t449 pages=14 -->
 - **Titre** : DÉPENSES FISCALES PAR IMPÔT
@@ -386,7 +377,6 @@ Le précédent Voies et Moyens tome II recensait 491 dépenses fiscales dont 449
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES Voies et Moyens II Chiffres-clés 15 -->
 
 ### BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF
 
@@ -441,20 +431,16 @@ Le tableau ci-dessous, détaille l’ensemble des créations, augmentations, sup
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES Voies et Moyens II Chiffres-clés 17 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES Voies et Moyens II Chiffres-clés 15 -->
 
 [^4]: 4 Concernant les mesures adoptées en loi de finances pour 2012, les mesures présentées en article initial étant présentées en PLF 2012, seules sont donc ici prises en compte les mesures adoptées par voie d’amendement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES Voies et Moyens II Chiffres-clés 17 -->
 
 *Un signe positif représente une économie ; un signe négatif représente un coût
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Chiffres-clés Voies et Moyens II DÉPENSES FISCALES LES PLUS COÛTEUSES PLF 2013 -->
 
 ### DÉPENSES FISCALES LES PLUS COÛTEUSES
 
@@ -491,7 +477,6 @@ Le tableau ci-dessous, détaille l’ensemble des créations, augmentations, sup
 # Évolution depuis le précédent PLF
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 Évolution depuis le précédent PLF Voies et Moyens II 21 -->
 
 Les dépenses fiscales créées et supprimées depuis le dernier PLF ont été isolées, il en est de même des mesures classées ou déclassées de la liste des dépenses fiscales, au regard de l’évolution législative.
 
@@ -506,7 +491,6 @@ Une mise à jour de la liste des dépenses fiscales est ainsi effectuée chaque 
 Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un reclassement conduisant, d’une part, à la suppression d’une mesure particulière et, d’autre part à la création d’une dépense fiscale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Évolution depuis le précédent PLF Voies et Moyens II CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES PLF 2013 -->
 
 ### CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES
 
@@ -531,7 +515,6 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES Voies et Moyens II Évolution depuis le précédent PLF 23 -->
 
 #### SUPPRESSIONS
 
@@ -565,7 +548,6 @@ Les dépenses fiscales échues sont définies comme les mesures dont le fait gé
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Évolution depuis le précédent PLF Voies et Moyens II CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES PLF 2013 -->
 
 #### DÉPENSES FISCALES SUPPRIMÉES PAR LE LÉGISLATEUR
 
@@ -581,7 +563,6 @@ Les dépenses fiscales supprimées par le législateur sont définies comme les 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES Voies et Moyens II Évolution depuis le précédent PLF 25 -->
 
 ### CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES
 
@@ -592,14 +573,12 @@ Les variations du périmètre des dépenses fiscales intervenues dans le cadre d
 [^5]: 5 Cf. Rapport d’information sur Les niches fiscales de la commission des finances de l’Assemblée nationale, présenté par MM. Didier Migaud, Président, Gillez Carrez, Rapporteur général, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gaël Yanno, rapport n°946, 5 juin 2008.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Évolution depuis le précédent PLF Voies et Moyens II CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES PLF 2013 -->
 
 #### CLASSEMENTS
 
 Les dépenses fiscales classées se définissent comme les mesures créées avant la parution de la précédente annexe Dépenses fiscales et regardées pour la première fois comme des dépenses fiscales. Au titre du présent Voies et Moyens tome II, aucun classement n’a été opéré.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES Voies et Moyens II Évolution depuis le précédent PLF 27 -->
 
 #### DÉCLASSEMENTS
 
@@ -615,7 +594,6 @@ Les dépenses fiscales déclassées se définissent comme des mesures désormais
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Évolution depuis le précédent PLF Voies et Moyens II CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES PLF 2013 -->
 
 #### RECLASSEMENT DE DÉPENSES FISCALES PAR RENUMÉROTATION
 
@@ -635,7 +613,6 @@ Les mesures ayant fait l’objet d’un reclassement conduisant, d’une part, �
 # Évolution proposée dans le présent PLF
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES Voies et Moyens II Évolution proposée dans le présent PLF 31 -->
 
 ### CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES
 
@@ -662,7 +639,6 @@ Les mesures ayant fait l’objet d’un reclassement conduisant, d’une part, �
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Évolution proposée dans le présent PLF Voies et Moyens II SUPPRESSIONS ET DIMINUTIONS DE DÉPENSES FISCALES PLF 2013 -->
 
 ### SUPPRESSIONS ET DIMINUTIONS DE DÉPENSES FISCALES
 
@@ -687,7 +663,6 @@ Les propositions de diminution n’impactent pas les coûts 2011, 2012 et 2013 d
 # Chiffrages des dépenses fiscales
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales MÉTHODOLOGIE Voies et Moyens II 35 -->
 
 ### MÉTHODOLOGIE
 
@@ -732,7 +707,6 @@ L’année de fin d’incidence budgétaire est précisée lorsque la dépense f
 La dernière année du fait générateur est précisée lorsque la dépense fiscale est bornée dans le temps. Dans le cas contraire, la mention « dépenses fiscale non-bornée » est précisée.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Chiffrages des dépenses fiscales Voies et Moyens II MÉTHODOLOGIE PLF 2013 -->
 
 #### LES DÉPENSES FISCALES RELATIVES AUX IMPÔTS DIRECTS LOCAUX
 
@@ -745,7 +719,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 La norme fiscale de référence utilisée pour chiffrer le coût de chaque dépense fiscale est présentée pour chacune d’entre elles. Elle consiste à ne pas tenir compte de l’avantage procuré par la dépense fiscale lors de la détermination de l’impôt.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2013 PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES Voies et Moyens II Chiffrages des dépenses fiscales 37 -->
 
 ### PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES
 
@@ -823,10 +796,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Chiffrages des dépenses fiscales Voies et Moyens II PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales NORME FISCALE Voies et Moyens II 39 -->
 
 ### NORME FISCALE DE RÉFÉRENCE DES DÉPENSES FISCALES
 
@@ -865,11 +836,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales NORME FISCALE Voies et Moyens II 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Déductions et abattements pratiqués sur le revenu global de la Mesure mesure -->
 
 ### IMPÔT SUR LE REVENU
 
@@ -966,8 +934,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 67 -->
-<!-- entete-page: (en millions d’euros) Numéro Déductions et abattements pratiqués sur le revenu global 2011 2012 2013 de la Mesure mesure -->
 
 ##### Abattements
 
@@ -1016,8 +982,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Calcul de l’impôt de la Mesure mesure -->
 
 #### CALCUL DE L’IMPÔT
 
@@ -1090,8 +1054,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 69 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110107 Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge
 
@@ -1186,8 +1148,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110202 Réduction d’impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés
 
@@ -1280,8 +1240,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 71 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés
 
@@ -1374,8 +1332,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110216 Réduction d’impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de petites sociétés en phase d’amorçage, de démarrage ou d’expansion créées depuis moins de cinq ans
 
@@ -1467,8 +1423,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 73 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110223 Réduction d’impôt au titre de la prestation compensatoire versée sous forme d’argent ou d’attributions de biens ou de droits ou sous forme de capital se substituant à des rentes
 
@@ -1581,8 +1535,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110229 Réduction d’impôt au titre des intérêts d’emprunts souscrits par une personne physique en vue de financer la reprise d’une entreprise exploitée sous forme de société soumise à l’impôt sur les sociétés
 
@@ -1675,8 +1627,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 75 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110238 Crédit d’impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus
 
@@ -1767,8 +1717,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110242 Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur
 
@@ -1862,8 +1810,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 77 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110246 Crédit d’impôt au titre de l’emploi d’un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d’emploi depuis au moins trois mois
 
@@ -1955,8 +1901,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110250 Réduction d’impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle
 
@@ -2047,8 +1991,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 79 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110256 Réduction d’impôt au titre des investissements effectués dans le secteur du logement social dans les départements et collectivités d’outre-mer. Subordonnée à un agrément pour les projets dont le montant est supérieur à 2M€.
 
@@ -2141,8 +2083,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ###### 110260 Réduction d’impôt en faveur des résidents des départements et collectivités d’outre-mer au titre de la souscription de parts de fonds d’investissement de proximité (FIPOM) investis dans des sociétés qui exercent leurs activités dans ces départements et collectivités
 
@@ -2211,8 +2151,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 81 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Traitements, salaires, pensions et rentes viagères de la Mesure mesure -->
 
 #### TRAITEMENTS, SALAIRES, PENSIONS ET RENTES VIAGÈRES
 
@@ -2285,8 +2223,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120109 Exonération du salaire des apprentis
 
@@ -2379,8 +2315,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 83 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120113 Exonération partielle de la prise en charge par l’employeur des frais de transport entre le domicile et le lieu de travail
 
@@ -2472,8 +2406,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120121 Exonération des primes et indemnités versées par l’Etat aux agents publics et aux salariés dans le cadre de la délocalisation
 
@@ -2566,8 +2498,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 85 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120127 Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat
 
@@ -2658,8 +2588,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120132 Exonération d’impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires
 
@@ -2752,8 +2680,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 87 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120136 Exonération d’impôt sur le revenu des heures (et jours) supplémentaires et des heures complémentaires de travail
 
@@ -2866,8 +2792,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120141 Exonération de l’indemnité de départ volontaire versée dans le cadre d’une restructuration ou d’une réorganisation du ministère de la défense
 
@@ -2960,8 +2884,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 89 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120202 Exonération des prestations familiales, de l’allocation aux adultes handicapés ou des pensions d’orphelin, de l’aide à la famille pour l’emploi d’une assistante maternelle agréée, de l’allocation de garde d’enfant à domicile, et, depuis le 1er janvier 2004, de la prestation d’accueil du jeune enfant
 
@@ -3055,8 +2977,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120206 Exonération de la prestation de compensation servie aux personnes handicapées en application de l’article L. 245-1 du code de l’action sociale et des familles
 
@@ -3169,8 +3089,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 91 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ##### Déductions
 
@@ -3265,8 +3183,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ##### Régimes spéciaux d’imposition
 
@@ -3359,8 +3275,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 93 -->
-<!-- entete-page: (en millions d’euros) Numéro Traitements, salaires, pensions et rentes viagères 2011 2012 2013 de la Mesure mesure -->
 
 ###### 120507 Etalement sur quatre ans de l’imposition du montant des droits transférés d’un compte épargne-temps vers un plan d’épargne pour la retraite collectif (PERCO) ou d’un plan d’épargne entreprise investi en titres de l’entreprise ou assimilés et de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite
 
@@ -3408,8 +3322,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Revenus fonciers de la Mesure mesure -->
 
 #### REVENUS FONCIERS
 
@@ -3483,8 +3395,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 95 -->
-<!-- entete-page: (en millions d’euros) Numéro Revenus fonciers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 130207 Déduction des dépenses spécifiques exposées dans les secteurs sauvegardés et les zones de protection du patrimoine architectural, urbain et paysager, et imputation sur le revenu global sans limitation de montant du déficit foncier résultant de l’ensemble des charges, à l’exclusion des intérêts d’emprunt : Ancien dispositif MALRAUX
 
@@ -3575,8 +3485,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Revenus fonciers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 130212 Déduction supplémentaire égale à 10 % des revenus tirés de la location de l’ancienne habitation principale en cas de mobilité professionnelle
 
@@ -3689,8 +3597,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 97 -->
-<!-- entete-page: (en millions d’euros) Numéro Revenus fonciers 2011 2012 2013 de la Mesure mesure -->
 
 ##### Régimes spéciaux d’imposition
 
@@ -3717,8 +3623,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Revenus de capitaux mobiliers de la Mesure mesure -->
 
 #### REVENUS DE CAPITAUX MOBILIERS
 
@@ -3814,8 +3718,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 99 -->
-<!-- entete-page: (en millions d’euros) Numéro Revenus de capitaux mobiliers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 140105 Exonération des intérêts des livrets d’épargne populaire
 
@@ -3926,8 +3828,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Revenus de capitaux mobiliers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 140117 Exonération des dividendes capitalisés sur un plan d’épargne en actions
 
@@ -4038,8 +3938,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 101 -->
-<!-- entete-page: (en millions d’euros) Numéro Revenus de capitaux mobiliers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 140123 Exonération des produits des plans d’épargne populaire
 
@@ -4152,8 +4050,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Revenus de capitaux mobiliers 2011 2012 2013 de la Mesure mesure -->
 
 ##### Abattements
 
@@ -4226,8 +4122,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 103 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Plus-values des particuliers de la Mesure mesure -->
 
 #### PLUS-VALUES DES PARTICULIERS
 
@@ -4300,8 +4194,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Plus-values des particuliers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 150119 Exonération des plus-values immobilières réalisées à l’occasion des cessions d’immeubles au profit des collectivités territoriales en vue de leur cession par celles-ci à des organismes de logements sociaux
 
@@ -4390,8 +4282,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 105 -->
-<!-- entete-page: (en millions d’euros) Numéro Plus-values des particuliers 2011 2012 2013 de la Mesure mesure -->
 
 ##### Plus-values réalisées lors de la cession de biens meubles : Exonérations
 
@@ -4486,8 +4376,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Plus-values des particuliers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 150514 Abattement spécial sur les plus-values réalisées lors de la cession d’un cheval de course ou de sport
 
@@ -4598,8 +4486,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 107 -->
-<!-- entete-page: (en millions d’euros) Numéro Plus-values des particuliers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 150706 Exonération des plus-values réalisées à l’occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions
 
@@ -4708,8 +4594,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Plus-values des particuliers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 150711 Exonération des plus-values de cession de titres de jeunes entreprises innovantes ou de jeunes entreprises universitaires
 
@@ -4756,8 +4640,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 109 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Bénéfices non commerciaux de la Mesure mesure -->
 
 #### BÉNÉFICES NON COMMERCIAUX
 
@@ -4852,8 +4734,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Bénéfices non commerciaux 2011 2012 2013 de la Mesure mesure -->
 
 ###### 160205 Exonération, dans la limite de 14,5 % d’un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
@@ -4966,8 +4846,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 111 -->
-<!-- entete-page: (en millions d’euros) Numéro Bénéfices non commerciaux 2011 2012 2013 de la Mesure mesure -->
 
 ##### Dispositions diverses
 
@@ -4994,8 +4872,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Bénéfices agricoles de la Mesure mesure -->
 
 #### BÉNÉFICES AGRICOLES
 
@@ -5070,8 +4946,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 113 -->
-<!-- entete-page: (en millions d’euros) Numéro Bénéfices agricoles 2011 2012 2013 de la Mesure mesure -->
 
 ##### Régimes spéciaux d’imposition
 
@@ -5122,8 +4996,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Bénéfices industriels et commerciaux de la Mesure mesure -->
 
 #### BÉNÉFICES INDUSTRIELS ET COMMERCIAUX
 
@@ -5218,8 +5090,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU Voies et Moyens II Chiffrages des dépenses fiscales 115 -->
-<!-- entete-page: (en millions d’euros) Numéro Bénéfices industriels et commerciaux 2011 2012 2013 de la Mesure mesure -->
 
 ###### 180305 Imputation sur le revenu global, sur agrément, des déficits industriels et commerciaux non professionnels provenant de la location d’un hôtel, d’une résidence de tourisme ou d’un village de vacances classé, situé dans les départements d’outre-mer, et ayant fait l’objet de travaux de rénovation ou de réhabilitation
 
@@ -5312,8 +5182,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et de la bénéfices non commerciaux mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES AUX BÉNÉFICES INDUSTRIELS ET COMMERCIAUX, BÉNÉFICES AGRICOLES ET BÉNÉFICES NON COMMERCIAUX
 
@@ -5364,8 +5232,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 117 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux et de la bénéfices agricoles) et à l’impôt sur les sociétés mesure Mesure -->
 
 ### IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -5442,8 +5308,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux et 2011 2012 2013 de la bénéfices agricoles) et à l’impôt sur les sociétés mesure Mesure -->
 
 ###### 200206 Amortissement exceptionnel des immeubles à usage industriel ou commercial construits dans les zones de revitalisation rurale ou de redynamisation urbaine, ainsi que des travaux de rénovation réalisés dans ces immeubles
 
@@ -5534,8 +5398,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 119 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux et 2011 2012 2013 de la bénéfices agricoles) et à l’impôt sur les sociétés mesure Mesure -->
 
 ###### 200216 Majoration du taux d’amortissement dégressif pour certains matériels des entreprises de première transformation du bois
 
@@ -5646,8 +5508,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux et 2011 2012 2013 de la bénéfices agricoles) et à l’impôt sur les sociétés mesure Mesure -->
 
 ###### 200309 Exonération des entreprises qui exercent une activité dans les bassins d’emploi à redynamiser
 
@@ -5673,8 +5533,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 121 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices de la agricoles et bénéfices non commerciaux) et à l’impôt sur les sociétés mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L’IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX, BÉNÉFICES AGRICOLES ET BÉNÉFICES NON COMMERCIAUX) ET À L’IMPÔT SUR LES SOCIÉTÉS
 
@@ -5751,8 +5609,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices 2011 2012 2013 de la agricoles et bénéfices non commerciaux) et à l’impôt sur les sociétés mesure Mesure -->
 
 ###### 210306 Réduction de l’impôt au titre des sommes consacrées par les entreprises à l’achat d’un trésor national
 
@@ -5865,8 +5721,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 123 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices 2011 2012 2013 de la agricoles et bénéfices non commerciaux) et à l’impôt sur les sociétés mesure Mesure -->
 
 ###### 210312 Crédit d’impôt pour dépenses de prospection commerciale
 
@@ -5979,8 +5833,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices 2011 2012 2013 de la agricoles et bénéfices non commerciaux) et à l’impôt sur les sociétés mesure Mesure -->
 
 ###### 210320 Crédit d’impôt en faveur de l’intéressement
 
@@ -6069,8 +5921,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 125 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux et de la bénéfices non commerciaux) et à l’impôt sur les sociétés mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L’IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX ET BÉNÉFICES NON COMMERCIAUX) ET À L’IMPÔT SUR LES SOCIÉTÉS
 
@@ -6143,8 +5993,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux et 2011 2012 2013 de la bénéfices non commerciaux) et à l’impôt sur les sociétés mesure Mesure -->
 
 ###### 220105 Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement
 
@@ -6169,8 +6017,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 127 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux) et à l’impôt de la sur les sociétés mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L’IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX) ET À L’IMPÔT SUR LES SOCIÉTÉS
 
@@ -6265,8 +6111,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux) et à l’impôt 2011 2012 2013 de la sur les sociétés mesure Mesure -->
 
 ##### Amortissements
 
@@ -6363,8 +6207,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 129 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux) et à l’impôt 2011 2012 2013 de la sur les sociétés mesure Mesure -->
 
 ###### 230405 Provision pour reconstitution des gisements de substances minérales solides
 
@@ -6477,8 +6319,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux) et à l’impôt 2011 2012 2013 de la sur les sociétés mesure Mesure -->
 
 ###### 230506 Exonération des plus-values réalisées à l’occasion de la reconversion des débits de boissons
 
@@ -6591,8 +6431,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 131 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux) et à l’impôt 2011 2012 2013 de la sur les sociétés mesure Mesure -->
 
 ###### 230602 Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent entre le 1er janvier 1995 et le 31 décembre 2010 dans les zones revitalisation rurale et de redynamisation urbaine et entre le 1er janvier 2007 et le 31 décembre 2013 dans les zones d’aide à finalité régionale
 
@@ -6661,8 +6499,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Exonérations de la Mesure mesure -->
 
 ### IMPÔT SUR LES SOCIÉTÉS
 
@@ -6736,8 +6572,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 133 -->
-<!-- entete-page: (en millions d’euros) Numéro Exonérations 2011 2012 2013 de la Mesure mesure -->
 
 ###### 300105 Exonération des sociétés de développement régional pour la partie des bénéfices provenant des produits nets de leur portefeuille ou des plus-values qu’elles réalisent sur la vente des titres ou parts sociales faisant partie de ce portefeuille
 
@@ -6848,8 +6682,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Exonérations 2011 2012 2013 de la Mesure mesure -->
 
 ##### Exonérations de produits
 
@@ -6936,8 +6768,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 135 -->
-<!-- entete-page: (en millions d’euros) Numéro Exonérations 2011 2012 2013 de la Mesure mesure -->
 
 ###### 300206 Exonérations des produits retirés par les sociétés d’investissements immobiliers cotées, ainsi que par leurs filiales ou des filiales de sociétés de placement à prépondérance immobilière à capital variable ou des filiales conjointes de ces dernières sociétés, et provenant de la location d’immeubles, de la sous-location des immeubles pris en crédit bail ou dont la jouissance a été conférée à titre temporaire par l’Etat, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession
 
@@ -7028,8 +6858,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Exonérations 2011 2012 2013 de la Mesure mesure -->
 
 ###### 300210 Exonération des sociétés de placement à prépondérance immobilière à capital variable (SPPICAV)
 
@@ -7122,8 +6950,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 137 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Provisions et amortissements de la Mesure mesure -->
 
 #### PROVISIONS ET AMORTISSEMENTS
 
@@ -7195,8 +7021,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Modalités particulières d’imposition de la Mesure mesure -->
 
 #### MODALITÉS PARTICULIÈRES D’IMPOSITION
 
@@ -7290,8 +7114,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 139 -->
-<!-- entete-page: (en millions d’euros) Numéro Modalités particulières d’imposition 2011 2012 2013 de la Mesure mesure -->
 
 ##### 320113 Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d’outre-mer et des souscriptions au capital de sociétés qui réalisent de tels investissements. Dispositions applicables jusqu’au 31 décembre 2017
 
@@ -7382,8 +7204,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Modalités particulières d’imposition 2011 2012 2013 de la Mesure mesure -->
 
 ##### 320119 Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires
 
@@ -7475,8 +7295,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 141 -->
-<!-- entete-page: (en millions d’euros) Numéro Modalités particulières d’imposition 2011 2012 2013 de la Mesure mesure -->
 
 ##### 320125 Imposition au taux de 19 % des plus-values de cessions de biens immobiliers ou de titres de sociétés à prépondérance immobilière à des bailleurs sociaux réalisée avant le 31 décembre 2011
 
@@ -7590,8 +7408,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Modalités particulières d’imposition 2011 2012 2013 de la Mesure mesure -->
 
 ##### 320132 Réserve spéciale de solvabilité constituée par les mutuelles et unions régies par le Code de la mutualité et les institutions de prévoyance régies par les dispositions du Code de la sécurité sociale ou du Code rural à hauteur d’une fraction dégressive de leur résultat imposable des exercices ouverts entre 2009 et 2013.
 
@@ -7683,8 +7499,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2013 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens II Chiffrages des dépenses fiscales 143 -->
-<!-- entete-page: (en millions d’euros) Numéro Modalités particulières d’imposition 2011 2012 2013 de la Mesure mesure -->
 
 ##### 320138 Déduction de la part des excédents mis en réserves impartageables par les sociétés coopératives d’intérêt collectif
 
@@ -7773,8 +7587,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Régimes spéciaux de la Mesure mesure -->
 
 #### RÉGIMES SPÉCIAUX
 
@@ -7823,8 +7635,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2013 AUTRES IMPÔTS DIRECTS Voies et Moyens II Chiffrages des dépenses fiscales 145 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Impôt de solidarité sur la fortune de la Mesure mesure -->
 
 ### AUTRES IMPÔTS DIRECTS
 
@@ -7917,8 +7727,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Impôt de solidarité sur la fortune 2011 2012 2013 de la Mesure mesure -->
 
 ###### 400110 Exonération des titres reçus en contrepartie de la souscription au capital de certaines petites et moyennes entreprises
 
@@ -8033,8 +7841,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2013 AUTRES IMPÔTS DIRECTS Voies et Moyens II Chiffrages des dépenses fiscales 147 -->
-<!-- entete-page: (en millions d’euros) Numéro Impôt de solidarité sur la fortune 2011 2012 2013 de la Mesure mesure -->
 
 ###### 400202 Réduction d’impôt au titre des investissements au capital des PME
 
@@ -8106,8 +7912,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Imposition forfaitaire annuelle de la Mesure mesure -->
 
 #### IMPOSITION FORFAITAIRE ANNUELLE
 
@@ -8157,8 +7961,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2013 DROITS D’ENREGISTREMENT ET DE TIMBRE Voies et Moyens II Chiffrages des dépenses fiscales 149 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes aux droits d’enregistrement et de timbre de la Mesure mesure -->
 
 ### DROITS D’ENREGISTREMENT ET DE TIMBRE
 
@@ -8209,8 +8011,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D’ENREGISTREMENT ET DE TIMBRE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes aux mutations à titre gratuit et à titre onéreux de la Mesure mesure -->
 
 #### DISPOSITIONS COMMUNES AUX MUTATIONS À TITRE GRATUIT ET À TITRE ONÉREUX
 
@@ -8237,8 +8037,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2013 DROITS D’ENREGISTREMENT ET DE TIMBRE Voies et Moyens II Chiffrages des dépenses fiscales 151 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Mutations à titre gratuit de la Mesure mesure -->
 
 #### MUTATIONS À TITRE GRATUIT
 
@@ -8328,8 +8126,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D’ENREGISTREMENT ET DE TIMBRE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Mutations à titre gratuit 2011 2012 2013 de la Mesure mesure -->
 
 ###### 520109 Exonération partielle de droits de mutation des bois et forêts, des parts d’intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
@@ -8420,8 +8216,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2013 DROITS D’ENREGISTREMENT ET DE TIMBRE Voies et Moyens II Chiffrages des dépenses fiscales 153 -->
-<!-- entete-page: (en millions d’euros) Numéro Mutations à titre gratuit 2011 2012 2013 de la Mesure mesure -->
 
 ###### 520114 Abattement sur la part nette de l’héritier à concurrence du montant des dons effectués au profit de fondations, de certaines associations, de certains organismes reconnus d’utilité publique, des organismes mentionnés à l’article 794 du C.G.I., de l’Etat et de ses établissements publics
 
@@ -8514,8 +8308,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D’ENREGISTREMENT ET DE TIMBRE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Mutations à titre gratuit 2011 2012 2013 de la Mesure mesure -->
 
 ###### 520122 Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l’accomplissement de leur mission
 
@@ -8612,8 +8404,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2013 DROITS D’ENREGISTREMENT ET DE TIMBRE Voies et Moyens II Chiffrages des dépenses fiscales 155 -->
-<!-- entete-page: (en millions d’euros) Numéro Mutations à titre gratuit 2011 2012 2013 de la Mesure mesure -->
 
 ##### Déductions de l’actif
 
@@ -8638,8 +8428,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D’ENREGISTREMENT ET DE TIMBRE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Mutations à titre onéreux - Taxe de publicité foncière de la Mesure mesure -->
 
 #### MUTATIONS À TITRE ONÉREUX - TAXE DE PUBLICITÉ FONCIÈRE
 
@@ -8713,8 +8501,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2013 DROITS D’ENREGISTREMENT ET DE TIMBRE Voies et Moyens II Chiffrages des dépenses fiscales 157 -->
-<!-- entete-page: (en millions d’euros) Numéro Mutations à titre onéreux - Taxe de publicité foncière 2011 2012 2013 de la Mesure mesure -->
 
 ###### 530203 Exonération des cessions de parts de fonds communs de placement à risques
 
@@ -8805,8 +8591,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D’ENREGISTREMENT ET DE TIMBRE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Mutations à titre onéreux - Taxe de publicité foncière 2011 2012 2013 de la Mesure mesure -->
 
 ###### 530209 Exonération du droit d’enregistrement de 1,10 % pour les ventes publiques d’objet d’art, d’antiquité ou de collection réalisées au profit de certains organismes d’intérêt général ayant une vocation humanitaire d’assistance ou de bienfaisance
 
@@ -8876,8 +8660,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2013 DROITS D’ENREGISTREMENT ET DE TIMBRE Voies et Moyens II Chiffrages des dépenses fiscales 159 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Actes soumis à un droit fixe d’enregistrement ou à une taxe fixe de publicité foncière de la Mesure mesure -->
 
 #### ACTES SOUMIS À UN DROIT FIXE D’ENREGISTREMENT OU À UNE TAXE FIXE DE PUBLICITÉ FONCIÈRE
 
@@ -8904,8 +8686,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D’ENREGISTREMENT ET DE TIMBRE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Partages et opérations assimilées de la Mesure mesure -->
 
 #### PARTAGES ET OPÉRATIONS ASSIMILÉES
 
@@ -8976,8 +8756,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2013 DROITS D’ENREGISTREMENT ET DE TIMBRE Voies et Moyens II Chiffrages des dépenses fiscales 161 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Droits dus par les sociétés de la Mesure mesure -->
 
 #### DROITS DUS PAR LES SOCIÉTÉS
 
@@ -9050,8 +8828,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D’ENREGISTREMENT ET DE TIMBRE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Droits dus par les sociétés 2011 2012 2013 de la Mesure mesure -->
 
 ###### 570204 Enregistrement gratis des constitutions et dissolutions : - de sociétés de bains-douches et organismes de jardins familiaux ; - de sociétés coopératives artisanales ; - de sociétés mutualistes
 
@@ -9076,8 +8852,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2013 DROITS D’ENREGISTREMENT ET DE TIMBRE Voies et Moyens II Chiffrages des dépenses fiscales 163 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Prélèvement de 20% sur l’assurance vie de la Mesure mesure -->
 
 #### PRÉLÈVEMENT DE 20% SUR L’ASSURANCE VIE
 
@@ -9104,8 +8878,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Territorialité de la Mesure mesure -->
 
 ### TAXE SUR LA VALEUR AJOUTÉE
 
@@ -9154,8 +8926,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2013 TAXE SUR LA VALEUR AJOUTÉE Voies et Moyens II Chiffrages des dépenses fiscales 165 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Régimes des départements d’Outre-Mer de la Mesure mesure -->
 
 #### RÉGIMES DES DÉPARTEMENTS D’OUTRE-MER
 
@@ -9248,8 +9018,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Exonérations de la Mesure mesure -->
 
 #### EXONÉRATIONS
 
@@ -9327,8 +9095,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2013 TAXE SUR LA VALEUR AJOUTÉE Voies et Moyens II Chiffrages des dépenses fiscales 167 -->
-<!-- entete-page: (en millions d’euros) Numéro Exonérations 2011 2012 2013 de la Mesure mesure -->
 
 ##### Autres exonérations
 
@@ -9422,8 +9188,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Assiette et taux de la Mesure mesure -->
 
 #### ASSIETTE ET TAUX
 
@@ -9518,8 +9282,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2013 TAXE SUR LA VALEUR AJOUTÉE Voies et Moyens II Chiffrages des dépenses fiscales 169 -->
-<!-- entete-page: (en millions d’euros) Numéro Assiette et taux 2011 2012 2013 de la Mesure mesure -->
 
 ###### 730207 Taux de 5,5% (7% à compter du 1er janvier 2012) pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA
 
@@ -9612,8 +9374,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Assiette et taux 2011 2012 2013 de la Mesure mesure -->
 
 ###### 730213 Taux de 5,5% (7% à compter du 1er janvier 2012) pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien portant sur des logements achevés depuis plus de deux ans
 
@@ -9706,8 +9466,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2013 TAXE SUR LA VALEUR AJOUTÉE Voies et Moyens II Chiffrages des dépenses fiscales 171 -->
-<!-- entete-page: (en millions d’euros) Numéro Assiette et taux 2011 2012 2013 de la Mesure mesure -->
 
 ###### 730218 Taux de 5,5% pour la fourniture par réseaux d’énergie d’origine renouvelable
 
@@ -9799,8 +9557,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Assiette et taux 2011 2012 2013 de la Mesure mesure -->
 
 ##### Taux particuliers
 
@@ -9916,8 +9672,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2013 TAXE SUR LA VALEUR AJOUTÉE Voies et Moyens II Chiffrages des dépenses fiscales 173 -->
-<!-- entete-page: (en millions d’euros) Numéro Assiette et taux 2011 2012 2013 de la Mesure mesure -->
 
 ###### 730307 Taux de 2,10% applicable aux ventes et apports de terrains à bâtir, aux constructions (LASM) et ventes de logements neufs à usage locatif réalisés dans le cadre d’investissements locatifs donnant lieu à défiscalisation
 
@@ -9942,8 +9696,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Régimes particuliers de la Mesure mesure -->
 
 #### RÉGIMES PARTICULIERS
 
@@ -10015,8 +9767,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2013 TAXE SUR LA VALEUR AJOUTÉE Voies et Moyens II Chiffrages des dépenses fiscales 175 -->
-<!-- entete-page: (en millions d’euros) Numéro Régimes particuliers 2011 2012 2013 de la Mesure mesure -->
 
 ##### 740106 Déduction intégrale de la TVA par les organismes du service public de la communication audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 %
 
@@ -10043,8 +9793,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Taxe intérieure de consommation sur les produits énergétiques de la Mesure mesure -->
 
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -10120,8 +9868,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2013 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Voies et Moyens II Chiffrages des dépenses fiscales 177 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe intérieure de consommation sur les produits énergétiques 2011 2012 2013 de la Mesure mesure -->
 
 ###### 800111 Exonération de taxe intérieure de consommation pour les huiles végétales pures utilisées comme carburant agricole ou pour l’avitaillement des navires de pêche professionnelle
 
@@ -10212,8 +9958,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe intérieure de consommation sur les produits énergétiques 2011 2012 2013 de la Mesure mesure -->
 
 ###### 800117 Exonération de taxe intérieure de consommation pour les produits énergétiques utilisés comme carburant ou combustible pour le transport de marchandises sur les voies navigables intérieures
 
@@ -10307,8 +10051,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2013 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Voies et Moyens II Chiffrages des dépenses fiscales 179 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe intérieure de consommation sur les produits énergétiques 2011 2012 2013 de la Mesure mesure -->
 
 ###### 800206 Taux réduit de taxe intérieure de consommation applicable aux émulsions d’eau dans du gazole
 
@@ -10423,8 +10165,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe intérieure de consommation sur les produits énergétiques 2011 2012 2013 de la Mesure mesure -->
 
 ##### Dispositions diverses
 
@@ -10517,8 +10257,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2013 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Voies et Moyens II Chiffrages des dépenses fiscales 181 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe intérieure de consommation sur les produits énergétiques 2011 2012 2013 de la Mesure mesure -->
 
 ###### 800406 Autorisation à titre expérimental de l’usage des huiles végétales pures (HVP) comme carburant pour les flottes captives des collectivités locales ou de leurs groupements ayant signé avec l’Etat un protocole permettant d’encadrer cet usage à un taux réduit
 
@@ -10543,8 +10281,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Taxe intérieure de consommation sur la fourniture d’électricité de la Mesure mesure -->
 
 #### TAXE INTÉRIEURE DE CONSOMMATION SUR LA FOURNITURE D’ÉLECTRICITÉ
 
@@ -10616,8 +10352,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales AUTRES DROITS Voies et Moyens II 183 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications de la électroniques mesure Mesure -->
 
 ### AUTRES DROITS
 
@@ -10693,8 +10427,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications 2011 2012 2013 de la électroniques mesure Mesure -->
 
 ##### Taxe sur les services fournis par les opérateurs de communications électroniques
 
@@ -10721,8 +10453,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales AUTRES DROITS Voies et Moyens II 185 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Contribution à l’audiovisuel public de la Mesure mesure -->
 
 #### CONTRIBUTION À L’AUDIOVISUEL PUBLIC
 
@@ -10793,8 +10523,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Taxe annuelle sur la détention des voitures particulières les plus polluantes de la Mesure mesure -->
 
 #### TAXE ANNUELLE SUR LA DÉTENTION DES VOITURES PARTICULIÈRES LES PLUS POLLUANTES
 
@@ -10821,8 +10549,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 187 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Cotisation sur la valeur ajoutée des entreprises de la Mesure mesure -->
 
 ### IMPÔTS LOCAUX
 
@@ -10897,8 +10623,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Cotisation sur la valeur ajoutée des entreprises 2011 2012 2013 de la Mesure mesure -->
 
 ###### 040105 Exonération en faveur des entreprises dont les établissements existants ou créés dans les ZFU créées en 1996 peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
@@ -10989,8 +10713,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 189 -->
-<!-- entete-page: (en millions d’euros) Numéro Cotisation sur la valeur ajoutée des entreprises 2011 2012 2013 de la Mesure mesure -->
 
 ###### 040109 Abattement en faveur des entreprises dont les établissements situés dans la Zone franche Corse peuvent bénéficier d’un abattement dégressif de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
@@ -11015,8 +10737,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Taxe foncière sur les propriétés bâties de la Mesure mesure -->
 
 #### TAXE FONCIÈRE SUR LES PROPRIÉTÉS BÂTIES
 
@@ -11111,8 +10831,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 191 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe foncière sur les propriétés bâties 2011 2012 2013 de la Mesure mesure -->
 
 ###### 050106 Abattement en faveur des immeubles en ZUS
 
@@ -11227,8 +10945,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe foncière sur les propriétés bâties 2011 2012 2013 de la Mesure mesure -->
 
 ###### 050202 Dépenses pour faciliter l’accessibilité pour personnes handicapées
 
@@ -11295,8 +11011,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 193 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Taxe foncière sur les propriétés non bâties de la Mesure mesure -->
 
 #### TAXE FONCIÈRE SUR LES PROPRIÉTÉS NON BÂTIES
 
@@ -11391,8 +11105,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe foncière sur les propriétés non bâties 2011 2012 2013 de la Mesure mesure -->
 
 ###### 060106 Exonération en faveur des parcelles NATURA 2000
 
@@ -11505,8 +11217,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 195 -->
-<!-- entete-page: (en millions d’euros) Numéro Taxe foncière sur les propriétés non bâties 2011 2012 2013 de la Mesure mesure -->
 
 ###### 060203 Dégrèvement d’office jeunes agriculteurs
 
@@ -11531,8 +11241,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Taxe d’habitation de la Mesure mesure -->
 
 #### TAXE D’HABITATION
 
@@ -11629,8 +11337,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 197 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Cotisation foncière des entreprises de la Mesure mesure -->
 
 #### COTISATION FONCIÈRE DES ENTREPRISES
 
@@ -11725,8 +11431,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Cotisation foncière des entreprises 2011 2012 2013 de la Mesure mesure -->
 
 ###### 090105 Exonération en faveur des établissements existants ou créés dans les ZFU créées en 1996
 
@@ -11839,8 +11543,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2013 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 199 -->
-<!-- entete-page: (en millions d’euros) Numéro Cotisation foncière des entreprises 2011 2012 2013 de la Mesure mesure -->
 
 ##### Dégrèvements à la charge de l’Etat
 
@@ -11873,7 +11575,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 # Annexes
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2013 DÉPENSES FISCALES PAR MISSION ET PROGRAMME Voies et Moyens II Annexes 201 -->
 
 ### DÉPENSES FISCALES PAR MISSION ET PROGRAMME
 
@@ -11915,7 +11616,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Annexes Voies et Moyens II DÉPENSES FISCALES PAR MISSION ET PROGRAMME PLF 2013 -->
 
 <!-- tableau id=p202-t124 pages=202-216 -->
 - **Unité** : (en millions d’euros)
@@ -12431,10 +12131,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Annexes Voies et Moyens II DÉPENSES FISCALES PAR MISSION ET PROGRAMME PLF 2013 -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2013 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 217 -->
 
 ### DÉPENSES FISCALES PAR BÉNÉFICIAIRE
 
@@ -12481,7 +12179,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2013 -->
 
 <!-- tableau id=p218-t124 pages=218-223 -->
 - **Unité** : (en millions d’euros)
@@ -12672,10 +12369,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2013 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 223 -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2013 -->
 
 <!-- tableau id=p224-t183 pages=224 -->
 - **Titre** : ENTREPRISES, MÉNAGES
@@ -12714,7 +12409,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2013 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 225 -->
 
 <!-- tableau id=p225-t183 pages=225-230 -->
 - **Titre** : MÉNAGES
@@ -12925,10 +12619,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2013 -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2013 INDICATEURS DE PERFORMANCE Voies et Moyens II Annexes 231 -->
 
 ### INDICATEURS DE PERFORMANCE
 
@@ -12951,10 +12643,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexes Voies et Moyens II INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2013 TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES Voies et Moyens II Annexes 233 -->
 
 ### TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES
 
@@ -13538,7 +13228,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Annexes Voies et Moyens II TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p244-t285 pages=244 -->
 | Articles du Code des Douanes | Numéro de la dépense fiscale |
@@ -13592,7 +13281,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2013 TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES Voies et Moyens II Annexes 245 -->
 
 <!-- tableau id=p245-t272 pages=245 -->
 | Décisions ministérielles | Numéro de la dépense fiscale |
@@ -13616,7 +13304,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
 
 ### PRÉSENTATION DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT
 
@@ -13627,9 +13314,6 @@ Ces mesures ne constituent pas en effet des régimes fiscaux dérogatoires pours
 Leur recensement ainsi que leur évaluation est l’objet de la présente annexe.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 247 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Déductions et abattements pratiqués sur le revenu global de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
 
 ### CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT
 
@@ -13706,9 +13390,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Calcul de l’impôt 2011 2012 2013 de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Traitements, salaires, pensions et rentes viagères de la Mesure mesure -->
 
 ##### Dispositions diverses
 
@@ -13799,9 +13480,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 249 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Revenus fonciers de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Revenus de capitaux mobiliers de la Mesure mesure -->
 
 #### REVENUS FONCIERS
 
@@ -13895,8 +13573,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Plus-values des particuliers de la Mesure mesure -->
 
 #### PLUS-VALUES DES PARTICULIERS
 
@@ -14022,8 +13698,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 251 -->
-<!-- entete-page: (en millions d’euros) Numéro Plus-values des particuliers 2011 2012 2013 de la Mesure mesure -->
 
 ###### 150208 Abattement au-delà de la cinquième année par année de détention de biens immobiliers ou de droits relatifs à ces biens
 
@@ -14147,9 +13821,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Plus-values des particuliers 2011 2012 2013 de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Bénéfices non commerciaux de la Mesure mesure -->
 
 ##### Gains de cessions de valeurs mobilières : Exonérations
 
@@ -14244,9 +13915,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 253 -->
-<!-- entete-page: (en millions d’euros) Numéro Bénéfices non commerciaux 2011 2012 2013 de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Bénéfices agricoles de la Mesure mesure -->
 
 ###### 160403 Report d’imposition de la plus-value réalisée lors de la levée d’option d’un immeuble pris en crédit-bail et donné en sous-location à un tiers
 
@@ -14351,9 +14019,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Bénéfices agricoles 2011 2012 2013 de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Bénéfices industriels et commerciaux de la Mesure mesure -->
 
 ###### 170304 Régime forfaitaire spécial des bois et forêts
 
@@ -14420,8 +14085,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 255 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et de la bénéfices non commerciaux mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES AUX BÉNÉFICES INDUSTRIELS ET COMMERCIAUX, BÉNÉFICES AGRICOLES ET BÉNÉFICES NON COMMERCIAUX
 
@@ -14534,8 +14197,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et 2011 2012 2013 de la bénéfices non commerciaux mesure Mesure -->
 
 ###### 190205 Report d’imposition des plus-values d’apport réalisées par une société civile professionnelle à l’occasion d’une fusion et d’opérations assimilées, régime spécial d’imposition des plus-values constatées lors de l’apport d’une entreprise individuelle, et report d’imposition de la plus-value d’apport de titres réalisée par un exploitant individuel ou l’associé d’une société de personnes
 
@@ -14620,9 +14281,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 257 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux et de la bénéfices agricoles) et à l’impôt sur les sociétés mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices 2011 2012 2013 de la agricoles et bénéfices non commerciaux) et à l’impôt sur les sociétés mesure Mesure -->
 
 #### IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -14711,9 +14369,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices 2011 2012 2013 de la agricoles et bénéfices non commerciaux) et à l’impôt sur les sociétés mesure Mesure -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux) et à l’impôt de la sur les sociétés mesure Mesure -->
 
 ###### 210304 Etalement de l’imposition des subventions d’équipement versées par l’Etat ou les collectivités publiques
 
@@ -14819,8 +14474,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 259 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions communes à l’impôt sur le revenu (bénéfices agricoles) et à l’impôt sur les sociétés de la Mesure mesure -->
 
 #### DISPOSITIONS COMMUNES À L’IMPÔT SUR LE REVENU (BÉNÉFICES AGRICOLES) ET À L’IMPÔT SUR LES SOCIÉTÉS
 
@@ -14845,9 +14498,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Modalités particulières d’imposition de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) Numéro Régimes spéciaux 2011 2012 2013 de la Mesure mesure -->
 
 #### IMPÔT SUR LES SOCIÉTÉS
 
@@ -14935,10 +14585,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 261 -->
-<!-- entete-page: (en millions d’euros) Numéro Régimes spéciaux 2011 2012 2013 de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Dispositions relatives à l’imposition forfaitaire annuelle de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) Numéro Contribution sur les revenus locatifs 2011 2012 2013 de la Mesure mesure -->
 
 ##### 330102 Régime spécial des fusions de sociétés et opérations assimilées (apports partiels d’actif et scissions)
 
@@ -15042,8 +14688,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Impôt de solidarité sur la fortune de la Mesure mesure -->
 
 #### AUTRES IMPÔTS DIRECTS
 
@@ -15094,8 +14738,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 263 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Mutations à titre gratuit de la Mesure mesure -->
 
 #### DROITS D’ENREGISTREMENT ET DE TIMBRE
 
@@ -15190,8 +14832,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) Numéro Mutations à titre gratuit 2011 2012 2013 de la Mesure mesure -->
 
 ###### 520204 Abattement sur la résidence principale.
 
@@ -15300,9 +14940,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 265 -->
-<!-- entete-page: (en millions d’euros) Numéro Mutations à titre gratuit 2011 2012 2013 de la Mesure mesure -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Droits dus par les sociétés de la Mesure mesure -->
 
 ###### 520305 Réduction de droits de 50% pour certaines donations d’entreprises répondant aux conditions des articles 787 B et 787 C du CGI
 
@@ -15389,8 +15026,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Régimes particuliers de la Mesure mesure -->
 
 #### TAXE SUR LA VALEUR AJOUTÉE
 
@@ -15417,8 +15052,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2013 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 267 -->
-<!-- entete-page: (en millions d’euros) 2011 2012 2013 Numéro Taxe intérieure de consommation sur les produits énergétiques de la Mesure mesure -->
 
 #### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -15490,7 +15123,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
 
 ### TABLES DE CORRESPONDANCES JURIDIQUES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L'IMPÔT
 
@@ -15618,7 +15250,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Annexes Voies et Moyens II MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2013 -->
 
 <!-- tableau id=p270-t565 pages=270 -->
 | Articles du Code des Douanes | Numéro de la mesure considérée comme une modalité de calcul de l’impôt |

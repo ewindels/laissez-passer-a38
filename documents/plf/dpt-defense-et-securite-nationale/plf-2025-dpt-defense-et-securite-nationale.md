@@ -109,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -132,7 +131,6 @@ Le Livre blanc sur la défense et la sécurité nationale de 2013 a confirmé la
 La protection permet à l’État d’assurer la sécurité des citoyens, de la société et de la vie économique du pays, pour l’essentiel sur le territoire national dans l’hexagone et les outre-mer. L’intervention donne à la sécurité nationale, en étroite coordination avec nos partenaires européens et avec nos Alliés, la profondeur, la capacité d’adaptation et la mobilité nécessaires à toute stratégie de défense dans le monde du XXIe siècle. Indissociable de ces deux premières fonctions, la dissuasion nucléaire vise à protéger notre pays de toute agression d’origine étatique contre ses intérêts vitaux, d’où qu’elle vienne et quelle qu’en soit la forme. Les citoyens attendent de l’État qu’il soit en mesure de comprendre les évolutions internationales, de préparer et d’orienter les moyens de la défense et de la sécurité intérieure et, autant que nécessaire, d’aider la société française à s’y adapter. C’est ce que permet de faire la fonction connaissance et anticipation, qui a vocation à éclairer les incertitudes qui caractérisent notre environnement stratégique. Les capacités correspondant à la fonction connaissance et anticipation sont utiles à toutes les missions, tant des armées que du dispositif de sécurité intérieure et de sécurité civile.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 #### En s’appuyant sur une coordination interministérielle consolidée, la prévention permet d’empêcher ou de limiter l’apparition de menaces ou de guerres susceptibles de viser la France directement ou par enchaînement.
 
@@ -147,7 +145,6 @@ Par ailleurs, le secrétaire général de la défense et de la sécurité nation
 Pour l’exercice de leurs responsabilités en matière de défense et de sécurité, les ministres concernés sont assistés par un haut fonctionnaire de défense et de sécurité qui relève directement du ministre. Ces hauts fonctionnaires animent et coordonnent, au sein du département dont ils relèvent, la politique en matière de défense, de vigilance, de prévention de crise et de situation d’urgence. Ils sont en liaison permanente avec le secrétaire général de la défense et de la sécurité nationale et avec leurs homologues des autres ministères. Aux échelons territoriaux, sous l’autorité de la Première ministre et sous réserve des compétences du ministre des armées et de l’autorité judiciaire, le préfet de zone de défense et de sécurité est le délégué des ministres dans l’exercice de leurs attributions en matière de défense et de sécurité nationale. À cet effet, il dirige les services des administrations civiles de l’État dans le cadre de la zone de défense et de sécurité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Un officier général de zone de défense est placé, dans chaque zone de défense, sous l’autorité directe du chef d’état-major des armées. Cet officier général exerce les responsabilités de conseiller militaire du préfet de zone. Dans le cadre des objectifs fixés par ce dernier, il est responsable de la coordination des moyens des trois armées et des services interarmées contribuant à la fonction protection.
 
@@ -190,14 +187,12 @@ OBJECTIF P129-3581 : Améliorer la sécurité et la performance des systèmes d'
 historiques et faire face à la menace terroriste
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 #### AXE : Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales
 
 OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -312,10 +307,8 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
@@ -336,7 +329,6 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 # AXE 1 : Optimiser la mise en œuvre de la stratégie de sécurité nationale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -360,7 +352,6 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 ### OBJECTIF DPT-1864 Développer les capacités scientifiques, technologiques et industrielles nécessaires à la défense.
 
@@ -409,7 +400,6 @@ Cet indicateur mesure le taux de progression des technologies nécessaires à la
 L’indicateur mesure la performance annuelle dans la maturation de ces technologies, sur la base d’un échantillonnage des différents domaines technologiques investigués (agrégats de science, recherche, technologie et innovation (S&T)). Les jalons des feuilles de route de maturation de ces technologies sont des étapes clés dans la progression technologique et sont exprimés en TRL (technology readiness level) permettant de situer le niveau de maturité de la technologie sur une échelle allant de 1 à 7, le niveau 7 correspondant à une maturité suffisante pour une prise en compte éventuelle dans un programme d’armement.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cette méthodologie (TRL) est reconnue au niveau international dans le domaine des sciences et des technologies (S&T), utilisée par des organismes dont l’Agence Européenne de Défense, la Commission Européenne, le Commissariat à l’Énergie Atomique et aux énergies alternatives, sur des domaines analogues aux études amont notamment dans les domaines de la recherche, de l’innovation, mais aussi ceux de l’industrie spatiale, de l’aéronautique de défense…
 
@@ -459,7 +449,6 @@ Menée avec nos partenaires, la préparation opérationnelle des forces conditio
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 Précisions méthodologiques
 
@@ -498,7 +487,6 @@ Données de base collectées par la brigade aérienne des opérations spatiales 
 La cible de ce nouvel indicateur est fixée à 100 %. L’objectif est de maîtriser les aptitudes et compétences liées aux opérations spatiales militaires et ce, pour les trois prochaines années, eu égard à la trajectoire de montée en puissance du Commandement de l’espace (CDE) et des besoins d’entraînement afférents.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le nombre d’exercices du domaine spatial planifiés au cours des prochaines années devrait se stabiliser voire continuer à croître à la faveur de la montée en puissance du domaine Espace dans le champ des opérations, aussi bien à l’échelle nationale que multinationale. En 2026, le CDE participera à l’exercice ORION 26.
 
@@ -541,7 +529,6 @@ Dans le domaine de la L2I (LI d’influence), la mise à disposition de la plate
 Il n’y a pas de modèle capacitaire crédible, équilibré et cohérent, ni d’autonomie stratégique, sans des soutiens robustes et de qualité, correctement dotés en ressources. Il s’agit pour cela de conserver la maîtrise des transformations engagées et de renforcer les capacités de soutien en cohérence avec l’ambition opérationnelle des armées. Il est nécessaire de prendre en compte trois impératifs : l’excellence opérationnelle, la résilience et la soutenabilité. Cela nécessite une technicité et des savoir-faire acquis par la combinaison de périodes d’entraînement et d’activités, lesquelles sont fortement dépendantes de la disponibilité technique.
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 ### INDICATEUR P178-20285-179
 
@@ -596,7 +583,6 @@ Le coût de MCO est stable sur 2022-2024. L’augmentation en 2025-2027 s’expl
 - le vieillissement des parcs et la prolongation de certains bâtiments nécessitant des travaux lourds afin de traiter les obsolescences ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la transition entre les sous-marins nucléaires d’attaque de type Rubis et Suffren ;
 
@@ -635,7 +621,6 @@ Ces données sensibles font l’objet d’une mention de protection « Diffusion
 Ces données sensibles font l’objet d’une mention de protection « Diffusion Restreinte – Spécial France ». Elles ne sont donc pas accessibles sur les documents disponibles en source ouverte. Elles sont uniquement communiquées aux commissions de Défense du Parlement.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 ### INDICATEUR P178-20285-11886
 
@@ -694,7 +679,6 @@ Le calcul est constitué par un ratio entre le nombre de réponses positives et 
 Source des données :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les données de base sont collectées dans les formations opérationnelles (Direction des hôpitaux, Direction de la médecine des forces, Direction du ravitaillement médical) et présentées dans des tableaux formatés transmis à leurs autorités hiérarchiques pour exploitation et synthèse.
 
@@ -752,7 +736,6 @@ Les cibles d’acquisition de matériel ont été mises à jour afin de prendre 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 Précisions méthodologiques
 
@@ -783,7 +766,6 @@ La cible de cet indicateur permet de mesurer l’efficacité opérationnelle du 
 # AXE 2 : Renforcer les capacités de connaissance et d'anticipation
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -824,7 +806,6 @@ Pour faire face aux aléas liés à la coordination avec les entreprises demanda
 L’investissement dans la numérisation du processus d’inspection se poursuit en 2025.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 ### OBJECTIF P178-20283 Commander des forces, aptes à comprendre et influencer-
 
@@ -870,7 +851,6 @@ Source des données :
 La valorisation des activités (déploiements comme exercices) est systématiquement recherchée à des fins de signalements stratégiques auprès de nos partenaires, comme face aux compétiteurs. Il s’agit principalement d’actions ponctuelles (physiques ou cybernétiques) dans un cadre espace-temps précis, et qui sont l’objet d’un ou plusieurs messages stratégiques (démontrant, informant ou valorisant la position de la France et de ses partenaires, dénonçant ou informant celle des compétiteurs).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La multiplicité des sous-actions contribuant à l’effet de signalement stratégique est telle que les chiffres indiqués correspondent aux principales activités physiques auxquelles ces sous-actions sont adossées.
 
@@ -895,7 +875,6 @@ La cible annuelle est estimée à environ trois exercices par mois de niveau CPC
 # AXE 3 : Œuvrer en faveur de la prévention des crises
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -930,7 +909,6 @@ Le rééquilibrage constaté depuis 2021 entre le nombre de nouvelles licences, 
 L’efficacité de nos réponses militaires dépend de la qualité de la chaîne de commandement et de conduite (C2) qui constitue le premier des facteurs de supériorité opérationnelle notamment face à une confrontation polymorphe, de la compétition à l’affrontement, multi-milieux et multi-champs (M2MC) pour comprendre, décider et prendre de vitesse l’adversaire. Pour être au rendez-vous des opérations, il s’agit de :
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 - cultiver l’habitude du travail en réseau pour permettre à chaque niveau de commandement d’être autonome chaque fois que nécessaire et de prendre l’initiative dès qu’une opportunité se présente ;
 
@@ -977,7 +955,6 @@ La diminution des effectifs déployés en Afrique centrale et en Afrique de l’
 # AXE 4 : Protéger la population et le territoire
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1022,7 +999,6 @@ En 2023, le nombre de consultations des pages Conseils aux voyageurs (CV) a atte
 C’est un objectif essentiel des cellules de crise ; il consiste à localiser les personnes dont les proches sont sans nouvelles. Pour 2024, la crise ouverte a concerné l’aide à la mise en sécurité des Français d’Haïti. Seuls les ressortissants volontaires à l’évacuation se manifestaient, aussi l’indicateur n’a pu être renseigné sur la crise. En 2023, la crise au Soudan a été un test pour l’indicateur. Les opérations du CDCS avec les Armées ont permis d’évacuer 214 Français/ayants droit. Tous les compatriotes s’étant signalés ont pu être localisés, pris en charge et/ou rapatriés (taux de 100 % de l’indicateur, rapporté à cette crise). La valeur retenue de 95 % représente la marge d’erreur toujours possible pour des crises dont la durée peut parfois s’allonger. 1.2.3 « Temps moyen d’attente d’un appelant »
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 Lorsque le CDCS active une réponse téléphonique, le nombre de répondants est calibré en fonction du volume d’appels, avec pour objectif de réduire au plus court le temps d’attente. Ce temps varie en fonction des crises, des pics d’appel et du type d’échange. La moyenne annuelle peut être dégradée par un pic ou des contextes rendant les appels moins urgents /plus longs ; Cf. attaques du 7/10/2023 en Israël (7 278 appels, temps moyen d’attente (tma) de 3 minutes et 47 secondes) ; crise au Niger, 346 appels et un tma de 18 s ; mise en sécurité des Français de Port-au-Prince, 1567 appels, avec un tma de 1 minute et 43 secondes. La cible est portée en 2025 à 2,5 minutes de temps d’attente, compatible avec la nécessité de répondre rapidement et reste ambitieuse au regard du volume d’appels à absorber lorsqu’une crise touche une communauté française de grande taille. Le vivier des répondants est régulièrement formé à l’utilisation de la nouvelle version du logiciel de recensement / suivi des situations individuelles (2024).
 
@@ -1060,7 +1036,6 @@ Ratio entre :
 - le nombre de contrôles majeurs ayant généré une prescription lors de l’ensemble des visites périodiques de l’année et,
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - le nombre de contrôles majeurs effectués lors de l’ensemble des visites périodiques de l’année.
 
@@ -1106,7 +1081,6 @@ Lorsque les escadrons de gendarmerie mobile ne sont pas engagés sur des opérat
 - en concentrant l’emploi de la GM sur les secteurs les plus sensibles (dispositifs estivaux et hivernaux de protection des populations, zones de sécurité prioritaire, quartiers de reconquête républicaine, outre-mer, grands événements, aménagements du territoire contestés, etc.). Cette action s’est par exemple traduite, entre la fin 2023 et le premier semestre 2024, par l’engagement des escadrons Guépard dans des missions de lutte contre les stupéfiants et de contrôle de zone renforcé « Place nette ». Dans le cadre des plans gouvernementaux (type plans nationaux de sécurité renforcée (PNSR), la gendarmerie mobile est également fréquemment déployée en renfort des unités de la police nationale, donc hors de la zone de compétence gendarmerie.
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 ### OBJECTIF P161-11332 Faire évoluer la cartographie des centres de déminage pour éliminer les munitions historiques et faire face à la menace terroriste-
 
@@ -1151,7 +1125,6 @@ Les cibles ont été fixées en prenant en compte ces considérations et la prob
 Les objectifs à partir de 2025 sont plus ambitieux et s’inscrivent dans la perspective de l’acquisition d’un site propre de destruction et du projet concernant le C4 (développement d’une chaîne mobile de neutralisation des munitions chimiques).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P161-11332-12609
 
@@ -1211,7 +1184,6 @@ Les cibles demeurent stables sur les années à venir. Elles représentent un ha
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 Précisions méthodologiques
 
@@ -1260,7 +1232,6 @@ Depuis 2023, la mise en place des EDR « Endpoint Detection and Response » a pe
 Les jeux olympiques et paralympiques (JOP) ont également permis de donner de la perspective à ces travaux. Sous-indicateur : « Taux de réalisation du schéma directeur des systèmes d’information interministériels classifiés »
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le schéma directeur des déploiements des systèmes d’information interministériels classifiés (SIIC) élaboré par l’opérateur des systèmes d’information interministériels classifiés (OSIIC) en concertation avec l’ensemble des ministères est actualisé trimestriellement et vise à planifier le déploiement des systèmes d’information interministériels classifiés sur une période de 18 mois glissants.
 
@@ -1275,7 +1246,6 @@ Ces exigences de sécurité qui peuvent être d’ordres organisationnelles, tec
 # AXE 5 : Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1318,7 +1288,6 @@ Le commandement des opérations multinationales ou nationales relève du niveau 
 Le niveau tactique est celui de la mise en œuvre des capacités de chaque composante de la force, en vue d’atteindre les objectifs définis par le niveau opératif. C’est à ce niveau que sont réglées les contraintes spécifiques à chaque armée. Chaque composante dispose donc généralement d’un commandement de composante (terrestre - Land Component Command (LCC), maritime - Maritime Component Command (MCC), aérienne - Joint Force Air Component (JFAC), etc.), qui peut être national ou international, pour planifier et conduire les opérations tactiques qui lui reviennent. La mise sur pied de composantes spécialisées peut être nécessaire lorsque les moyens provenant de plusieurs armées sont utilisés conjointement pour une mission nécessitant l’unité du commandement et des savoir-faire communs ou conjoints, impliquant une coordination spécifique.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 Une composante s’appuie sur une chaîne de commandement propre, qui peut être très centralisée comme pour les composantes aériennes ou maritimes, ou au contraire comporter plusieurs niveaux tactiques subordonnés, comme l’est la composante terrestre, où l’on parle alors de niveau. Ainsi le niveau 1 (corps d’armée) est celui possédant l’intégralité des fonctions opérationnelles de l’action terrestre, alors que le niveau 2 (division) est le niveau de synthèse de la manœuvre tactique à dominante terrestre.
 
@@ -1349,7 +1318,6 @@ Par états-majors tactiques aptes, l’armée de l’Air et de l’Espace (AAE) 
 - le centre d’opération des Forces aériennes stratégiques (COFAS), doublé d’un centre de dévolution, assure la permanence des FAS et conduit leurs opérations aériennes au titre de la Composante Nucléaire Aéroportée. En lien avec les autres centres d’opérations militaires, le COFAS constitue pour les FAS le point d’entrée pour tout ce qui relève des opérations et une capacité opérative pour le commandement d’opérations interarmées conventionnelles à dominante aérienne (Projection de puissance, RESEVAC…).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P178-20283-17542
 
@@ -1389,7 +1357,6 @@ Niveau expertise et perfectionnement pour la composante aérienne En tenant comp
 Niveau Interarmées : La préparation opérationnelle constitue le socle de crédibilité des armées. Vecteurs contribuant au signalement stratégique, des exercices interarmées et interalliés sont régulièrement organisés. Ils participent à l’élévation continue de la qualité de préparation opérationnelle des armées en M2MC, dans un contexte de haute intensité. Le développement d’un C2 interarmées (C2IA) efficient et résilient reste une priorité dans le cadre d’un engagement majeur, offrant aux décideurs de l’agilité et de la plasticité : l’exercice ORION 26 a pour ambitions de mettre sous tension la nouvelle organisation du C2IA et d’assumer la capacité de nation cadre.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 ### INDICATEUR P178-20283-17541
 
@@ -1442,7 +1409,6 @@ Mode de calcul :
 Ce sous-indicateur correspond au taux de réalisation des actions de coopération opérationnelle visant à soutenir la montée en puissance des forces armées : effectif des forces étrangères réellement formées par rapport à l’effectif prévu.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source des données :
 
@@ -1488,7 +1454,6 @@ Source des données :
 La valorisation des activités (déploiements comme exercices) est systématiquement recherchée à des fins de signalements stratégiques auprès de nos partenaires, comme face aux compétiteurs. Il s’agit principalement d’actions ponctuelles (physiques ou cybernétiques) dans un cadre espace-temps précis, et qui sont l’objet d’un ou plusieurs messages stratégiques (démontrant, informant ou valorisant la position de la France et de ses partenaires, dénonçant ou informant celle des compétiteurs).
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 La multiplicité des sous-actions contribuant à l’effet de signalement stratégique est telle que les chiffres indiqués correspondent aux principales activités physiques auxquelles ces sous-actions sont adossées.
 
@@ -1509,7 +1474,6 @@ La cible annuelle est estimée à environ trois exercices par mois de niveau CPC
 # Présentation des crédits par programme
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
@@ -1553,7 +1517,6 @@ Dans le domaine de la politique de défense et de sécurité nationale, la Const
 - appuyer l’action du coordonnateur national du renseignement et de la lutte contre le terrorisme ;
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 - assurer le secrétariat du comité interministériel aux crises nucléaires ou radiologiques ;
 
@@ -1588,7 +1551,6 @@ Cette mission revêt plusieurs volets :
 - coordination interministérielle : le SGDSN anime la mise en œuvre de la stratégie nationale de résilience (SNR) et participe à la démarche de continuité d’activité, préside les instances et travaux interministériels relatifs à la politique de défense et de sécurité nationale et participe à l’analyse des crises internationales pouvant affecter notre environnement de sécurité ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - coordination du renseignement : il apporte son appui à l’action du coordonnateur national du renseignement et de la lutte anti-terroriste ;
 
@@ -1619,7 +1581,6 @@ Les fonds spéciaux sont consacrés au financement de diverses actions liées à
 Service du Premier ministre, le groupement interministériel de contrôle (GIC) centralise les techniques de renseignement. Il enregistre les demandes de mise en œuvre de techniques de renseignement émises par les services, recueille sur chacune d’elles l’avis de la Commission nationale de contrôle des techniques de renseignement (CNCTR), autorité indépendante chargée de vérifier que celles-ci sont employées dans le respect du cadre légal, et les soumet à l’autorisation du Premier ministre. Il a l’exclusivité du recueil des données auprès des opérateurs de communications électroniques ou des fournisseurs de services de communication sur internet. Il centralise et contrôle, pour le Premier ministre, l’exploitation de la plupart des techniques de renseignement. Il assure également la défense du Premier ministre devant la formation spécialisée du Conseil d’État en cas de contentieux touchant aux techniques de renseignement.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 Le GIC est adossé administrativement et financièrement au SGDSN depuis le 1er mai 2016. Cette évolution a été actée par le décret n° 2016-1772 du 20 décembre 2016 qui a fait du GIC un service à compétence nationale rattaché au Premier ministre.
 
@@ -1636,7 +1597,6 @@ L’agence nationale de la sécurité des systèmes d’information (ANSSI) est 
 - délivrer des labels à des produits de sécurité. Créé en 2020, l’opérateur des systèmes d’information interministériels classifiés (OSIIC) est un service à compétence nationale. Il est le produit de la fusion du centre de transmissions gouvernemental (CTG) et de la sous-direction numérique de l’ANSSI. La création de cet opérateur vise à rationaliser les déploiements de moyens classifiés, à optimiser le service rendu aux autorités et à faciliter la convergence technologique des systèmes mis en œuvre. Il assure également la fonction de direction des systèmes d’information pour l’ensemble des entités composant le Secrétariat général de la défense et de la sécurité nationale. Il met en œuvre les moyens gouvernementaux de commandement et de liaison en matière de défense et de sécurité nationale, notamment le réseau de téléphonie et de messagerie Rimbaud et le réseau intranet Isis. Il participe à la construction et à la maintenance des systèmes d’information sécurisés pour les services de l’État et de la Première ministre. Il participe à la mise en œuvre des plans gouvernementaux concourant à la continuité de l’État et de l’action gouvernementale. Créé en 2021, le service de vigilance et de protection contre les ingérences numériques étrangères (Viginum) est un service à compétence nationale. Il a été conçu en étroite concertation avec les administrations concernées et les principaux acteurs garants de la protection des libertés. Viginum répond aux défis majeurs de la menace informationnelle et des ingérences numériques qui s’immiscent aujourd’hui dans le débat public. Il a pour mission principale de protéger les intérêts fondamentaux de la Nation en détectant et analysant l’apparition et la manipulation de la visibilité des contenus hostiles à la France sur les plateformes numériques, orchestrées depuis l’étranger. A ce titre, le service est chargé de :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - détecter et de caractériser, en analysant les contenus accessibles publiquement sur les plateformes numériques ;
 
@@ -1671,7 +1631,6 @@ Les crédits relatifs à l’ancienne action n° 01 " Administration de la dette
 Le programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » regroupe les crédits consacrés aux actions et interventions réalisées au profit du monde combattant dans le cadre de la réparation et de la reconnaissance de la Nation à son égard et aux politiques concourant à la diffusion de l’esprit de défense au sein de la Nation. Le programme 169 s’adresse à la fois au monde combattant, à la jeunesse ainsi qu’à l’ensemble de la société française et permet ainsi une vision globale des politiques concourant aux liens entre les armées et la Nation.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 Comptant près de 1,8 million de ressortissants, le monde combattant rassemble tous ceux qui, titulaires de la carte du combattant, anciens combattants, victimes civiles de guerre et conjoints survivants, peuvent se prévaloir du bénéfice du code des pensions militaires d’invalidité et des victimes de guerre (CPMIVG), ainsi que les associations et fondations qui œuvrent pour la mémoire des conflits des XXe et XXIe siècles. Les dispositifs déployés au bénéfice du monde combattant concernent pour l’essentiel :
 
@@ -1694,7 +1653,6 @@ Levier majeur du lien armées-Nation, la JDC participe à bâtir une citoyennet�
 Acteur reconnu de l’insertion socio-professionnelle durable des jeunes Français les plus éloignés de l’emploi, le service militaire volontaire (SMV) a atteint sa maturité et continue à développer, au sein des bassins d’emploi locaux, ses liens avec les acteurs et les financeurs de la formation professionnelle. Fidèle à sa spécificité militaire d’accompagnement du jeune volontaire du recrutement jusqu’à son insertion, le SMV permet aux jeunes volontaires-stagiaires de suivre des formations professionnelles qualifiantes et/ou certifiantes, en adéquation avec les besoins des entreprises, favorisant ainsi une employabilité durable avec une insertion professionnelles d’environ 70 % chaque année.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le ministère des Armées prendra également part, aux côtés du ministère de l’Éducation nationale et de la jeunesse, à la montée en puissance du service national universel (SNU).
 
@@ -1725,7 +1683,6 @@ L’action n° 2 « PMI et soutien aux invalides » recouvre les dépenses relat
 Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d’un plafond fixé par la loi de finances, au bénéfice d’une majoration spécifique variable selon l’âge et le délai de souscription, après la date de délivrance de la carte ou du titre. Le plafond donnant lieu à une majoration de la retraite mutualiste du combattant est fixé à 125 points d’indice de pension militaire d’invalidité (PMI) soit 1 987,50 € à compter du 1er janvier 2024.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 L’action n° 7 « Actions en faveur des rapatriés » financent les aides versées au bénéfice des rapatriés et des harkis. Ces aides se composent de :
 
@@ -1752,7 +1709,6 @@ Quant au SMV, ses crédits sont stables à hauteur de 3,41 M€ en AE et CP.
 L’action n° 9 « Politique de mémoire » contribue à renforcer le lien entre les armées et la Nation, à consolider l’adhésion des concitoyens aux objectifs et aux choix de défense définis démocratiquement, à soutenir la cohésion et la résilience de la Nation comme le rappelle la loi de programmation militaire pour les années 2024 à 2030. Elle vient en soutien des fondations de mémoire et des associations du monde combattant. Elle s’adresse plus largement à tous les Français par la voie :
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - des commémorations, telles que les cérémonies inscrites au calendrier commémoratif national et les saisons mémorielles autour des grands anniversaires événementiels ;
 
@@ -1793,7 +1749,6 @@ Placé sous la protection du chef de l’État et sous la tutelle du ministre de
 Créée en vue de continuer l’œuvre de l’Hôtel royal des Invalides, fondé par l’édit d’avril 1674, l’Institution nationale des Invalides (INI) est devenue en 1991 un établissement public à caractère administratif. Qualifiée par l’article L.621-
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 2 du code des pensions militaires d’invalidité et des victimes de la guerre de « maison des combattants âgés, malades ou blessés au service de la patrie », elle a une triple mission :
 
@@ -1826,7 +1781,6 @@ En 2025, l’ONaCVG prend en compte la montée en puissance de ses nouvelles mis
 - la mention « Mort pour le service de la République » (MPSR) : instaurée par l’article 30 de la loi n° 2021-1520 du 25 novembre 2021, complétée par le décret n° 2022-618 du 22 avril 2022 ; deux commissions se sont réunies en 2023, lesquelles ont emporté l’attribution de 28 mentions.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’ONaCVG bénéficie en 2025 d’une subvention pour charge d’investissement exceptionnelle lui permettant notamment de financer des investissements dans le domaine de la sécurité informatique et de la mise aux normes de locaux des services départementaux. La SCSP est en augmentation de 3,2 M€, dont 1,12 M€ sur le dispositif des maisons ATHOS au profit des blessés psychologiques de guerre, 1 M€ pour le soutien aux travaux dans les hauts lieux de la mémoire nationale et les sépultures de guerre et 0,45 M€ pour le relogement de services départementaux. Une subvention pour charges d’investissement exceptionnelle est prévue pour un montant de 0,65 M€. Elle financera notamment le déploiement d’une seconde plateforme de serveurs. Les transferts entre l’annuité 2024 et l’annuité 2025 augmentent très légèrement concernant le dispositif du droit à réparation (69,8 M€ en LFI 2024, 70,0 M€ en 2025). Cette hausse traduit la prise en compte de l’augmentation du montant d’indemnisation suite à l’arrêt de la Cour européenne des droits de l’homme en faveur de la famille Tamazount. La charge de travail induite par cet ajustement s’étalera sur plusieurs annuités.
 
@@ -1854,7 +1808,6 @@ Les crédits finançant la rénovation des sépultures et lieux de mémoire pass
 Le programme 144 « Environnement et prospective de la politique de défense » rassemble les crédits destinés à éclairer le ministère des Armées sur l’environnement stratégique présent et futur, dans le but d’élaborer et de conduire la politique de défense de la France. La directrice générale des relations internationales et de la stratégie est responsable du programme 144, en cohérence avec les responsabilités qu’elle exerce par ailleurs en matière de stratégie d’influence internationale du ministère, de prospective et de stratégie de défense.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 Dans le contexte stratégique actuel caractérisé par le durcissement de la conflictualité à l’échelle mondiale, le projet de loi de finances (PLF) 2025 permet de traduire et de poursuivre pour la 2e année de mise en œuvre de la loi de programmation militaire (LPM) 2024-2030, l’effort autour des démonstrateurs LPM, de préparer le réinvestissement au profit des nouveaux champs de conflictualité (espace, grands fonds marins et guerre cognitive), de maintenir à niveau les capacités de renseignement de premier rang au profit de toute la communauté du renseignement et d’assurer la résilience et la sécurité de nos systèmes d’information.
 
@@ -1879,7 +1832,6 @@ Après la notification du marché de travaux du nouveau siège début 2024, les 
 La DRSD poursuit la transformation de sa structure et de son fonctionnement, qui s’appuie sur une modernisation de ses moyens techniques, de ses infrastructures et une augmentation de ses effectifs. La dotation 2025 de la DRSD s’élève à 28,52 M€ en AE et 28,51 M€ en CP. Par rapport au PLF 2024, elle est en diminution de 10 % en AE et de 44 % en CP. Cette évolution est principalement liée à la finalisation des travaux de construction du nouveau bâtiment de la direction centrale de la DRSD. Engagé en 2021, ce projet est porté par l’opération stratégique « Renseignement » sur l’opération budgétaire « Matériels techniques ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cette nouvelle infrastructure et les ressources consenties pour son équipement permettront de continuer à faire face à l’évolution des menaces qui s’accroissent et se diversifient sur tout le spectre TESSCo (terrorisme, espionnage, sabotage, subversion, crime organisé). Le besoin de protection de la sphère Défense et l’évolution du contexte international conduisent la DRSD à poursuivre sa montée en puissance, à se transformer et se moderniser en un service de renseignement de temps de crise durable. La DRSD prévoit d’accompagner en 2025 le déploiement de sa nouvelle base de souveraineté à partir d’une solution logicielle purement nationale et de conduire la manœuvre d’emménagement de la direction centrale dans le nouveau bâtiment. Elle poursuit sa démarche de numérisation et d’automatisation de ses activités, en particulier dans le domaine de la protection et notamment de la fluidification du processus d’habilitation. Enfin, elle inscrit dans ses prévisions le renouvellement de certains de ses matériels techniques.
 
@@ -1900,7 +1852,6 @@ La prospective des systèmes de forces identifie les nouvelles menaces, particip
 Les études opérationnelles et technico-opérationnelles sont réparties sur deux opérations stratégiques (OS) : « dissuasion » et « prospective et préparation de l’avenir ». Elles se déclinent en six systèmes de force : dissuasion (DISS), commandement et maîtrise de l’information (CMI), engagement-combat (EC), études transverses (ET), projection-mobilité-soutien (PMS) et protection-sauvegarde (PS). Les EOTO éclairent, dans les domaines opérationnels et techniques, les réflexions capacitaires en matière d’équipement et d’emploi. Ces études visent à :
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 - contribuer aux stades de préparation des programmes (décision de lancement d’initialisation d’un programme, document d’orientation, document de choix) ;
 
@@ -1935,7 +1886,6 @@ Les études amont, sont des recherches et études appliquées rattachées à la 
 L’action n° 7 porte également les crédits destinés aux subventions versées aux opérateurs de l’État rattachés au programme 144 (Office national d’études et de recherches aérospatiales - ONERA, écoles sous tutelle de la direction générale de l’armement et Institut Polytechnique de Paris créé en mai 2019) et à celles versées à des organismes d’études, à l’Institut franco-allemand de recherches de Saint-Louis (ISL) et au titre du soutien aux petites et moyennes entreprises et industries (PME-PMI). L’Office national d’études et de recherches aérospatiales (ONERA) a pour mission de développer, d’orienter, de coordonner et de promouvoir les recherches dans le domaine aérospatial. Le montant de la SCSP s’élève à 118 M€. Il intègre les effets de l’inflation, des surcoûts liés au prix de l’énergie et des mesures salariales.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En parallèle, une subvention pour charges d’investissement permet à l’ONERA de disposer de moyens de meilleur niveau (grands calculateurs, etc.) pour soutenir la compétitivité des produits industriels futurs. Une partie de cette subvention est dédiée à l’opération immobilière PRISME, dont l’objectif est le regroupement sur Palaiseau des équipes et des moyens situés sur les sites de Meudon et de Chatillon. Le financement de cette opération est complété par le CAS Immobilier, dans l’attente de la vente des anciens sites une fois le déménagement réalisé (à l’horizon 2027). Les écoles d’ingénieurs sous tutelle de la DGA bénéficient d’une SCSP au titre de leur rôle dans la formation d’ingénieurs de haut niveau répondant aux besoins de l’industrie de défense, dans le cadre des orientations fixées par les contrats d’objectifs et de performance.
 
@@ -1962,7 +1912,6 @@ La DGA assure la tutelle de l’École polytechnique et d’écoles « spéciali
 Ces organismes forment simultanément des ingénieurs militaires des corps de l’armement, quelques officiers pour les Armées, et en majorité des ingénieurs civils destinés aux industries de haute technologie, dont celles liées à l’industrie de défense. L’ONERA participe quant à lui à la recherche dans le domaine aérospatial. À ces écoles, s’ajoute l’Institut Polytechnique de Paris.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 En 2025, ENSTA Bretagne poursuit la mise en œuvre de son contrat d’objectifs et de performance pour la période 2022-2026. Les orientations stratégiques qui y sont définies permettent de poursuivre le développement de l’école dans les domaines de la formation, de la recherche et de l’innovation.
 
@@ -1975,7 +1924,6 @@ Cette fusion a pour objectif d’étendre les missions des ENSTA, de renforcer l
 L’offre de formation de l’ENSTA, ainsi constituée, sera à la fois consolidée et enrichie avec la création de nouveaux cursus qui contribueront au renforcement du maillage des écoles placées sous tutelle de la direction générale de l’armement. En matière de recherche, l’apport scientifique des missions actuellement réalisées par l’ENSTA Bretagne aux activités et projets d’IP Paris concernera en particulier les sciences et l’ingénierie des mers et océans. Les communautés scientifiques des deux écoles et d’IP Paris ont ainsi identifié les enjeux de recherche qui constituent des défis scientifiques motivant la création d’un centre interdisciplinaire « Mers et Océans » au sein d’IP Paris valorisant le campus brestois et ayant pour objectif de s’intéresser à des problématiques scientifiques et technologiques d’intérêt notamment pour le secteur défense.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P146 – Équipement des forces
 
@@ -2022,7 +1970,6 @@ Le programme est composé de 7 actions :
 La nomenclature par destination du programme 146 est établie à partir de cinq systèmes de forces. Chacun d’entre eux fédère des moyens qui répondent à des besoins opérationnels dans une logique interarmées.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 - Le premier système de forces, la « Dissuasion », représente la garantie fondamentale de la sécurité nationale. Elle est au cœur des moyens qui permettent à la France d’affirmer son autonomie stratégique.
 
@@ -2045,7 +1992,6 @@ Les travaux d’ajustement annuel de la programmation militaire conduits en 2024
 - Pour le système de forces « Protection Sauvegarde », les principales commandes concernent des bâtiments hydrographiques nouvelle génération et systèmes de drones CHOF, des camions SECOIA, des systèmes de décontamination pour l’armée de terre, des infrastructures d’accueil pour les avions de surveillance et d’intervention maritime Albatros à Tahiti, des missiles MISTRAL et MICA. Les principales livraisons portent sur 1 patrouilleur outre-mer, des fusils brouilleurs, 1 moyens de lutte anti-drones Laser, des missiles ASTER, MISTRAL et MICA.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P178 – Préparation et emploi des forces
 
@@ -2077,7 +2023,6 @@ Enfin, la protection du territoire national restera une priorité avec l’impor
 [^1]: [1] Nucléaire, radiologique, bactériologique et chimique.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 #### Crédibilité opérationnelle
 
@@ -2102,7 +2047,6 @@ Militaires d’active ou de réserve et personnel civil du ministère forment av
 La structuration en actions et sous-actions s’inscrit dans une perspective de mise en cohérence entre les domaines capacitaires et interarmées et le domaine organique qui offre le cadre nécessaire à la préparation des forces et à l’exécution budgétaire.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Trois actions majeures (actions n° 2, 3 et 4) décrivent les crédits des forces terrestres, navales et aériennes. Les actions n° 1 et 5 décrivent respectivement l’emploi des forces et la logistique interarmées. Enfin, les deux dernières actions ont vocation à identifier les surcoûts des opérations extérieures (action n° 6) et des missions intérieures (action n° 7), afin d’améliorer la lisibilité du coût d’emploi de l’outil militaire.
 
@@ -2129,7 +2073,6 @@ La DRM garde son ambition de montée en puissance validée en LPM. Le PMV5 est p
 En outre, l’interopérabilité des systèmes d’information et la convergence des réseaux classifiés (A3R et SIA SSF) sont des enjeux majeurs pour cette année 2025 afin de rendre le renseignement produit plus pertinent et d’en faciliter la diffusion à tous niveaux. Ainsi, les problématiques de convergence des réseaux classifiés ont pu être saisies au plus haut niveau de responsabilité (EMA, AND, DIRISI, DGA). Parallèlement, le développement d’outils d’exploitation du renseignement portés par le socle ARTEMIS se poursuivra en 2025, avec notamment l’agrégation d’un dispositif d’optimisation pour l’emploi des capteurs (DOPEC). Les budgets alloués depuis 2024 permettront de consolider l’intégration de solutions de traitement automatique des données par l’intelligence artificielle, pour garantir notre compétitivité dans ce domaine d’excellence au fort potentiel opérationnel et partenarial.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 Dans le domaine spatial, 2025 verra la mise sur orbite du 3e satellite d’observation CSO3. Par ailleurs, le segment spatial d’observation souverain sera pleinement opérationnel et s’étoffera de briques complémentaires reposant sur des offres commerciales et des partenariats entretenus par la DRM. Enfin, la Fonction Interarmées du Renseignement (FIR) sera le principal bénéficiaire de ces évolutions, tandis que le développement de fonctionnalités au niveau interministériel se poursuivra par la mutualisation au sein des services du premier cercle, voire au-delà, favorisant ainsi les capacités de traitement multi sources. Les réflexions relatives à l’interconnexion du socle classifié SSF avec celui de la communauté Lagrange se concrétiseront à partir de 2025.
 
@@ -2164,7 +2107,6 @@ Dans ce contexte, l’armée de Terre poursuivra en 2025 sa transformation vers 
 - l’opérationnalisation, en rendant son organisation et son fonctionnement plus proches de leur forme opérationnelle et en augmentant sa réactivité ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la responsabilisation et l’autonomisation des échelons de commandement, notamment en rapprochant et intégrant davantage les forces et les soutiens dans la vie quotidienne comme à l’entraînement.
 
@@ -2193,7 +2135,6 @@ Les forces navales sont constituées autour :
 - du groupe d’action maritime (GAM), constitué notamment de frégates, pour la maîtrise du milieu aéro-maritime et la protection des voies de communication ;
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 - du groupe amphibie (GA), qui permet la mise à terre des premiers éléments d’une force aéroterrestre ou des actions aéromobiles vers la terre (projection de forces) ;
 
@@ -2222,7 +2163,6 @@ Les principaux enjeux de l’armée de l’air et de l’espace pour 2025 sont l
 - pour ce qui concerne le CDE, ce dernier poursuivra le renouvellement capacitaire existant (lancement du satellite d’observation CSO3 en décembre 2024, recette du satellite de télécommunication SYRACUSE 4B) et fera l’acquisition de nouvelles capacités spatiales, notamment dans les domaines de l’action dans l’espace (développement du démonstrateur Yoda dont le lancement est prévu en 2026 voire 2027) et du commandement et contrôle (SIS-NEXT), poursuivra la contractualisation de services commerciaux, suivra la construction d’infrastructures dédiées pour le CDE et le Centre d’excellence OTAN (COE) (première pierre posée en fin d’année 2023) et préparera l’accueil du personnel dans ces nouvelles installations à leur livraison en octobre 2025.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’action n° 5 « logistique et soutien interarmées » regroupe les crédits destinés au soutien du service de santé des Armées (SSA) et des bases de défense (BdD). Elle comprend également les crédits, nécessaires à l’ensemble des unités et activités interarmées concourant au soutien des forces en métropole et outre-mer (Soutiens complémentaires), ceux du service interarmées des munitions (SIMu) et du service du commissariat des Armées (SCA). En ce qui concerne le SSA, l’année 2025 sera marquée par la poursuite des projets lancés conformément à l’ambition de la feuille de route du SSA. Il s’agit plus particulièrement de poursuivre les études et de rédiger le programme du projet de construction de l’hôpital national d’instruction des armées (HNIA) de nouvelle génération sur Marseille, projet qui s’inscrit dans le processus d’un programme infrastructure suivi en comitologie ministérielle. L’année 2025 sera également marquée par l’engagement de la phase transitoire sur le site de l’HIA Robert-Picqué, en vue de libérer des espaces fonciers avant la construction d’un hôpital spécialisé des armées (HSA) sur le même site.
 
@@ -2241,7 +2181,6 @@ Pour 2025, les principales mesures seront les suivantes :
 - la médecine des forces poursuivra la mise en œuvre des recommandations issues du plan ÉVALUSAN, en procédant notamment à une refonte de l’aptitude qui conduira à un changement de paradigme permettant l’accompagnement de l’augmentation des effectifs militaires d’active et de réserve. En parallèle, la médecine de prévention fera l’objet d’une attention soutenue, pour une meilleure intégration de cette fonction, afin à terme d’en réduire les coûts d’externalisation. Tout en continuant de remplir le contrat opérationnel au côté des armées et de la gendarmerie nationale, la médecine des forces entamera une réorganisation territoriale visant à une plus grande proximité avec les unités soutenues, en particulier les brigades interarmes, renforçant par là même le conseil médical au commandement à tous les niveaux de décision et de subsidiarité. Enfin, le projet médical partagé entre la direction de la médecine des forces et la direction des hôpitaux des armées permettra de renforcer le parcours de soins du personnel de la communauté de défense au sens large ;
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 - la composante « ravitaillement médical » continuera à déployer sa feuille de route pour répondre aux enjeux du soutien médical opérationnel 2030 en intégrant les concepts d’hyper mobilité, d’adaptabilité mais également en tenant compte de l’hypothèse d’engagement majeur et des conflits de haute intensité. A cet effet, elle poursuivra la modernisation des unités médicales opérationnelles, la production de nouvelles contremesures médicales et la préservation des stocks stratégiques. Par ailleurs, elle recherchera à amplifier sa résilience en renforçant ses partenariats (centrales d’achats, sous-traitants, marchés fournisseurs) ;
 
@@ -2272,7 +2211,6 @@ En ce qui concerne le SIMu, les mesures principales de 2025 seront :
 - la poursuite du soutien apporté à la mission intérieure Sentinelle ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - l’amélioration continue du soutien apporté aux militaires déployés dans les différents engagements opérationnels (Europe de l’Est et OPEX). Le pivot des opérations de l’Afrique vers l’Est de l’Europe fait partie des efforts conséquents à réaliser dès 2025 ;
 
@@ -2307,7 +2245,6 @@ Deux opérateurs sont rattachés au P178 : L’École de l’air et de l’espac
 L’École de l’Air et de l’Espace forme tous les officiers de l’armée de l’air et de l’espace. Elle accueille également des stagiaires et cadets étrangers dans le cadre de partenariats validés par l’État-major des armées et l’État-major de l’armée de l’air et de l’espace. Ces enseignements portent sur la partie « formation militaire » et sur le volet « formation académique ». Ces missions sont complétées par un volet « recherche » en lien avec l’espace et le milieu aéronautique.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 Depuis sa transformation en établissement public sous statut EPSCP-GE, l’offre de formation s’est étoffée avec des mastères spécialisés développés en partenariat (ISAé, Centrale Marseille ou l’IEP d’Aix en Provence) ou en organisateur unique comme pour le mastère « Defense and Security in Space ».
 
@@ -2330,19 +2267,16 @@ En 2025, l’école poursuit son développement selon les axes stratégiques ins
 La subvention pour charges de service public, versée par l’État, finance les dépenses de personnel et de fonctionnement courant de l’opérateur. La subvention pour charges d’investissement permet à l’opérateur de procéder à des dépenses d’investissements au titre de la formation et de la recherche, mais aussi de réaliser des travaux de rénovation du réseau informatique.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La hausse de la subvention pour charges de service public permettra de prendre en compte les transferts d’ETP et l’impact sur la masse salariale des dispositifs gouvernementaux pris en faveur du pouvoir d’achat.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p084-t113 pages=84-85 -->
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
@@ -2375,7 +2309,6 @@ Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire g�
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 #### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2394,7 +2327,6 @@ Enfin, le P212 poursuivra en 2025 les efforts engagés dans les domaines de l’
 #### Le système d’information de l’État, outil majeur de la transformation numérique du ministère
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le Secrétariat général pour l’administration définit la politique des systèmes d’information d’administration et de gestion (SIAG), appartenant au système d’information de l’État (SIE), et concourt à la modernisation des métiers transverses au sein des armées, directions et services, en veillant systématiquement à rationaliser et optimiser le parc des applications informatiques indispensables au bon fonctionnement du ministère. Il est engagé dans une démarche de réinternalisation des compétences avec l’aide, notamment, de la Direction interministérielle du numérique (DINUM). Le budget 2025 soutient plusieurs projets structurants répondant aux enjeux majeurs du ministère des armées, parmi lesquels :
 
@@ -2419,7 +2351,6 @@ Cette politique consiste notamment à déployer des infrastructures adaptées à
 Le budget 2025 poursuit la modernisation des hébergements en enceinte militaire des jeunes engagés et cadres célibataires, de remise à niveau des ensembles de restauration et, d’une manière générale, d’adaptation des immeubles d’administration générale et de soutien commun des bases de défense. La politique immobilière contribue ainsi au développement des territoires, en liaison avec les acteurs locaux, et participe à la dynamisation des tissus économiques locaux.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 #### La politique environnementale : relever le défi du changement climatique
 
@@ -2454,7 +2385,6 @@ L’action 4 « Politique immobilière » du programme 212 comprend les crédits
 La dotation budgétaire 2025 permet de financer la trajectoire pluriannuelle de la loi de programmation militaire en matière d’amélioration des conditions de vie en emprise militaire, d’attractivité et de fidélisation via l’offre de logement et d’hébergement au profit des personnels civils et militaires du ministère. Elle permet également de poursuivre l’approche volontariste en matière de transition écologique du ministère des armées.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’action 5 « Système d’information, d’administration et de gestion » regroupe les crédits nécessaires à l’élaboration et au maintien des systèmes d’information d’administration et de gestion (SIAG). Les derniers systèmes d’information logistique (SIL) en 2023 seront transférés du programme 212 vers le programme 178 au 1er janvier 2024 (les principaux SIL avaient été transférés en 2023). Les principales mesures prévues en 2025 sont :
 
@@ -2499,7 +2429,6 @@ L’action n° 8 « Politique culturelle et éducative » finance les moyens con
 - au musée national de la Marine, le lancement de la réhabilitation des sites de Rochefort et les travaux liés à la création d’un parcours muséographique harmonisé à Port-Louis avec le musée de la compagnie des Indes ;
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 - au musée de l’Air et de l’Espace : le projet NAVACA visant à valoriser la tour de contrôle en y proposant un parcours consacré à la navigation aérienne et au contrôle aérien et le projet ASTREOS destiné à construire une salle d’exposition permanente intégrant la visite d’un Airbus ;
 
@@ -2528,7 +2457,6 @@ Les crédits de l’action 11 « Pilotage, soutien et communication » permetten
 Les principales mesures pour l’année 2025 concernent la mise en œuvre des programmes d’investissement des opérateurs, financés par les subventions pour charges d’investissement. Ainsi, le programme 212 poursuit le financement de travaux d’infrastructure de l’ECPAD et soutient le développement des projets dédiés à la conservation et à la valorisation des archives de cet établissement public. Le SHOM poursuit également son programme d’investissement en infrastructure. À ce titre plusieurs opérations majeures débuteront en 2025 comme la construction d’un laboratoire de métrologie. L’année 2025 est aussi marquée par le transfert de la Direction de l’expertise nucléaire de défense (DEND), un des pôles de l’IRSN, vers le ministère des armées. Ce transfert est réalisé dans le cadre de la mise en œuvre de la loi du 21 mai 2024 relative à l’organisation de la gouvernance de la sûreté nucléaire et de la radioprotection pour répondre au défi de la relance de la filière nucléaire qui conduit à une fusion entre l’IRSN et l’Autorité de sûreté nucléaire (ASN). En conséquence, les effectifs de la DEND sont transférés vers le CEA pour un total de 131 ETPT, soit un transfert de crédit de +13,9 M€. Les actions n° 50 à 67 regroupent l’ensemble des crédits de personnels du ministère des Armées répartis au sein de budgets opérationnels de programme établis par gestionnaire statutaire (et non plus par employeur).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2547,7 +2475,6 @@ Le SHOM participe activement à différents programmes de recherche cofinancés 
 Concernant le musée de l’air et de l’espace, l’année 2025 sera consacrée à la poursuite du programme d’investissements prévu par le COP 2020-2024. Le musée prévoit d’ouvrir son nouvel espace dédié à la navigation aérienne et au contrôle aérien situé dans la tour de contrôle, en juin 2025 (projet NAVACA), à l’occasion de la tenue du Salon international de l’aéronautique et de l’espace. Ce projet a été financé en partie par la Direction générale de l’aviation civile et par le programme 212 HT2 au titre de la subvention pour charges d’investissement. Les travaux liés au projet ASTREOS devraient débuter au second semestre 2025 à la suite de la signature d’une convention de maîtrise d’ouvrage déléguée avec l’Opérateur du patrimoine et des projets immobiliers de la Culture (OPPIC) prévue en fin d’année 2024.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 Concernant le Musée national de la Marine, l’année 2025 sera consacrée à la conduite des projets initiés par le musée sur ses sites de Rochefort et Port-Louis. À Rochefort, l’Opérateur du patrimoine et des projets immobiliers de la Culture (OPPIC) devrait mener des études préalables à la conduite du chantier dont elle a accepté d’assurer la maîtrise d’ouvrage déléguée. À Port-Louis, l’objectif est de construire un parcours harmonisé et complémentaire entre le musée national de la marine et le musée de la compagnie des Indes dans l’ensemble des espaces de la citadelle qu’ils occupent. Suite au préprogramme présenté par l’assistance à maîtrise d’ouvrage diligentée par la ville de Lorient et le musée, le chantier devrait débuter en 2025. Concernant le Musée de l’armée, les espaces prévus dans la première phase du projet MINERVE ont été livrés en juillet 2024. La seconde phase du projet débutera en 2026 avec la signature de la convention de maîtrise d’ouvrage déléguée avec l’Opérateur du patrimoine et des projets immobiliers de la Culture (OPPIC). Dans la perspective des travaux de la seconde phase du projet MINERVE, l’année 2025 sera consacrée à la préparation des opérations de réaménagement des réserves de Satory.
 
@@ -2576,7 +2503,6 @@ Le programme finance des actions d’intérêt pour la défense, menées par deu
 - le commissariat à l’énergie atomique et aux énergies alternatives (CEA), pour les actions « Recherche duale dans le domaine NRBC-E » et « Autres recherches et développements technologiques duaux ». Les financements effectués via le P191 portent sur des projets duaux intéressant directement le domaine de la défense, pour le CNES sur les activités labellisées d’intérêt sécurité et défense et, pour le CEA, sur le financement du programme interministériel NRBC-E (lutte contre les menaces nucléaire, radiologique, biologique, chimique et explosif) et la mise en œuvre de l’accord général de partenariat avec le ministère des armées relatif à l’innovation de défense.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le domaine sécurité et défense du CNES, les principaux projets à financer en 2025 concernent l’innovation dans le domaine des systèmes orbitaux, l’observation de la Terre (CO3D et OTOS) et la télécommunication par satellites (CASTOR). Des études ont été lancées en préparation de futurs démonstrateurs d’observation de la terre dans les domaines de l’imagerie hyperspectrale et de l’imagerie radar.
 
@@ -2611,7 +2537,6 @@ Le responsable du programme est le Délégué général pour l’armement. Les o
 - le Commissariat à l’énergie atomique et aux énergies alternatives (CEA), pour les actions « Recherche duale en lutte contre la menace NRBC-E » et « Autres recherches et développements technologiques duaux ».
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
@@ -2651,7 +2576,6 @@ Les crédits du programme 105 supportent les moyens de fonctionnement et le pers
 Le programme 105 participe à la politique transversale de défense et de sécurité nationale à différents titres.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 1/ La Direction de la coopération de sécurité et de défense (DCSD) met en œuvre la coopération structurelle de sécurité et de défense de la France avec les pays partenaires. Son action s’inscrit dans celle du MEAE qui est largement engagé dans les questions stratégiques et de sécurité, notamment à travers notre positionnement au sein de l’Alliance atlantique, notre participation à l’Europe de la défense, l’accompagnement politico-diplomatique de nos opérations militaires extérieures, la lutte contre la prolifération des armes de destruction massive, la sécurité des activités dans l’espace, la lutte contre le terrorisme et la criminalité organisée, ou encore la lutte contre les drogues et les conduites addictives. En Afrique subsaharienne se développent des partenariats ouverts, lisibles et attractifs dans une approche régionale et pluridisciplinaire visant à l’appropriation par les États africains des outils de leur propre sécurité et de leur souveraineté. Les objectifs principaux de la DCSD en Afrique sont :
 
@@ -2670,7 +2594,6 @@ De plus, un projet interministériel d’Académie du Pacifique est en cours de 
 En Afrique du Nord et au Moyen-Orient, la DCSD a poursuivi une politique de consolidation de ses points d’appui aux Émirats Arabes Unis (EAU), en Jordanie et au Qatar. Ainsi, un nouveau poste de coopérant a été créé aux EAU auprès de la Garde Nationale. Par ailleurs, la DCSD a continué à soutenir les forces armées et de sécurité intérieure au Liban grâce à un nombre important d’actions de coopération. La coopération avec les pays d’Afrique du Nord a été maintenue malgré des tensions politiques handicapantes. La coopération de défense avec les pays du Golfe, essentiellement centrée sur la relation d’armement est demeurée pérenne, permettant d’envisager de futurs contrats. En zone Europe continentale, la coopération s’est amplifiée en raison des conflits qui s’y déroulent. Deux postes de coopérants sécurité civile et garde nationale ont été créés en Ukraine afin d’appuyer le pays dans sa résilience face à l’agression russe et dans ses efforts pour répondre aux critères d’adhésion à l’UE. L’effort en faveur de la coopération de défense et de sécurité dans les Balkans occidentaux a été poursuivi et accentué par l’élargissement du programme EVOFINDER à la Moldavie et l’installation du Centre de Développement des Capacités Cyber C3BO au Monténégro. Par ailleurs, un effort a été fait pour développer l’influence française dans la région, via la promotion de la francophonie, et le déploiement d’un coopérant pour accompagner la transformation des forces armées arméniennes. 2/ L’action du Centre de crise et de soutien (CDCS), au service de la sécurité des Français à l’étranger, contribue également à la politique de sécurité et de défense nationale. Ce Centre a vocation à coordonner et à mobiliser l’ensemble des acteurs français impliqués dans une crise à l’étranger, voire en France, dans un contexte mondial marqué par des situations sécuritaires difficiles, des catastrophes de grande ampleur et où un nombre croissant de ressortissants français vivent et voyagent à l’étranger. Cette action prend plusieurs formes : veille et alerte sécuritaires, conseils aux voyageurs, conseils aux entreprises et opérateurs de la coopération internationale intervenant dans des environnements de sécurité dégradés, réponse aux crises consulaires et traitement des affaires individuelles sensibles.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 Le CDCS contribue par ailleurs à la politique de défense et de sécurité nationale via l’installation, la maintenance, la modernisation et l’extension des systèmes de communication de sécurité autonomes (radios et lignes satellitaires) dans les postes, ce matériel jouant un rôle central dans le dispositif de protection de la communauté française à l’étranger et des emprises. En 2023, les besoins de nos postes en installation, maintenance ou renouvellement des réseaux de sécurité ont été très élevés, dans un contexte marqué par des difficultés mondiales d’approvisionnement en composants électroniques. L’année 2024 ne différant pas dans ce domaine, le CDCS envisage de mettre en œuvre de nouvelles technologies, comme le passage des lignes analogiques au numérique et la mise en place d’un réseau de téléphonie satellitaire Starlink.
 
@@ -2687,7 +2610,6 @@ Dans un contexte de retour de la guerre de haute intensité en Europe, de compé
 - L’impulsion ou l’accompagnement stratégique et diplomatique des évolutions de nos engagements sur les divers théâtres d’opération, notamment par la réarticulation de nos dispositifs au Sahel, au Levant et dans le Golfe arabo-persique (animation politique et réflexions sur l’avenir de l’opération multinationale EMASoH, de surveillance maritime dans le détroit d’Ormuz).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La sous-direction ASD/Cyber contribue à la définition et à la mise en œuvre de la politique étrangère de la France dans le domaine de la cybersécurité et de la cyberdéfense. En lien étroit avec l’interministériel, elle élabore des stratégies de réponse aux cyber-attaques visant les intérêts de la France et de ses alliés. Elle poursuit également l’élaboration d’un cadre normatif international visant à assurer la stabilité et la sécurité du cyberespace et est à ce titre à l’initiative de la création du programme d’action cyber (PoA) visant à apporter un cadre pérenne pour les négociations sur la cybersécurité à l’ONU. ASD/CYBER a également contribué activement à l’adoption de la Convention des Nations Unies sur la cybercriminalité en août 2024. Elle développe aussi des mécanismes de solidarité internationale face à la menace cyber, en particulier en Afrique et dans les Balkans occidentaux. La sous-direction concourt par ailleurs à la mise en place d’une cybersécurité et d’une cyberdéfense collectives au niveau de l’UE et de l’OTAN. Enfin, la sous-direction est également impliquée dans la prise en compte des risques de sécurité liés aux nouvelles technologies, elle contribue à ce titre à la préparation du Sommet pour l’action sur l’IA que la France accueillera en février 2025. La sous-direction du contrôle des armements et de l’OSCE (ASD/DT) s’est tout particulièrement investie pour soutenir les principales enceintes et instruments de désarmement, de non-prolifération et de maîtrise des armements, particulièrement menacées par les effets directs et indirects de la guerre d’agression russe en Ukraine (obstructionnisme de la Russie, fausses allégations russes relatives aux armes biologiques et chimiques en Ukraine, retrait de la Russie du TFCE, opposition russe à la participation de l’UE et de la société civile aux négociations internationales, etc.) Cette sous-direction a activement participé aux travaux menés au sein de la Convention sur certaines armes classiques (CCAC), consacrée à la lutte contre la prolifération de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination. Ces travaux portent notamment sur la problématique des systèmes d’armes létaux autonomes, où ASD/DT est force de proposition. Elle a également soutenu le renforcement de la Convention sur l’interdiction des armes biologiques (CIABT) lors des premières réunions du groupe de travail dédié au sein duquel elle exerce la vice-présidence, et où elle a porté de nombreuses initiatives. Elle s’est également engagée en vue de veiller à la mise en œuvre de la Convention sur les armes chimiques (CIAC) et à lutter contre l’impunité concernant leur emploi.
 
@@ -2700,7 +2622,6 @@ Dans la continuité des années précédentes, les crédits 2024 et 2025 seront 
 La sous-direction du désarmement et de la non-prolifération nucléaire (ASD/QA) s’occupe quant à elle de la préparation et participation aux négociations sur l’accord nucléaire de Vienne, et du suivi de la prolifération balistique au Moyen-Orient. Elle suit également la crise de prolifération nord-coréenne, ainsi que la conduite des travaux de mobilisation des partenaires sur le renforcement de l’application des sanctions internationales à l’encontre de la Corée du Nord (G7+). ASD/QA s’occupe également du suivi des principaux dossiers associés au régime multilatéral de contrôle de la technologie des missiles, au Code de conduite de La Haye, et aux nouveaux développements dans le domaine des missiles.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 Par ailleurs, elle contribue à la préparation et au suivi de la conférence d’examen du traité sur la non-prolifération nucléaire (TNP), évènement quinquennal majeur. Elle promeut également l’approche française de régulation de l’espace extra-atmosphérique, via notamment une contribution au Secrétariat général des Nations Unies sur des normes de comportement responsable dans l’espace.
 
@@ -2737,7 +2658,6 @@ En 2024/2025, il est prévu que, à ces priorités précédentes, s’ajoutent :
 - Mettre en œuvre les décisions du Sommet franco-britannique du 10 mars 2023 relatives au renforcement de la coopération dans la lutte contre la criminalité organisée et la grande criminalité.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2024 et 2025, il est prévu d’employer des crédits à l’organisation en France d’une conférence ministérielle sur la criminalité environnementale.
 
@@ -2766,7 +2686,6 @@ Sur les années 2023 et 2024, la DUE a œuvré :
 - au suivi pour les pays de sa zone géographique de l’ensemble des relations bilatérales de la France, notamment dans le domaine de la défense et de la sécurité nationale.
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 6/ Enfin, la France dispose de plusieurs représentations permanentes, par exemple, auprès du Comité politique et de sécurité de l’Union européenne (COPS) ou de l’OTAN à Bruxelles, de l’OSCE à Vienne, de la Conférence du désarmement à Genève ou encore du de l’ONU à New-York, mais aussi à Vienne et à Genève, qui participent directement à la mise en œuvre de sa politique de sécurité.
 
@@ -2785,7 +2704,6 @@ L’action n° 6 « Soutien » regroupe les crédits engagés pour couvrir les f
 Enfin, l’action 7 « Réseau diplomatique » réunit les crédits relatifs à l’action du réseau et notamment des représentations permanentes concernées (OSCE, OTAN, Conférence du désarmement à Genève et le Comité politique et de sécurité à Bruxelles) consacrés à la fois aux ETP contribuant directement à la politique de défense et de sécurité nationale et aux frais de fonctionnement alloués à ces représentations.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
@@ -2823,7 +2741,6 @@ Ces actions de protection civile s’inscrivent par ailleurs dans deux logiques 
 Un certain nombre d’autres actions sont financées sur le P209, comme par exemple la Réforme du secteur de sécurité (RSS), pour laquelle une stratégie interministérielle est en cours d’élaboration (GOUV et DCSD pour le
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 MEAE), de même que celles qui déclinent, au niveau de la DCSD, le Plan national d’action Femmes paix sécurité (FPS) en conformité avec la Résolution 1325 (2000) du Conseil de sécurité des Nations unies.
 
@@ -2862,7 +2779,6 @@ La DCSD devrait intensifier son action sur les enjeux climatiques, et sur la con
 S’agissant des géographies des projets de coopération, ceux en zone Indopacifique seront encore intensifiés avec la poursuite du projet Global Ports Safety lancé en 2024, la poursuite des projets de lutte contre les feux de forêt et la préparation du grand projet Forest fire mangement Asia (FFMA), et les projets concernant les petits États du Pacifique Sud en lien avec l’Académie du Pacifique. Les volets RSS, FPS et ToT ONU devraient se poursuivre en 2025 sur une tendance haussière. Les partenaires sont par exemple demandeurs de l’organisation, en sus de la session à Paris, d’un ToT ONU régional dans une école de formation aux OMP du continent africain.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
@@ -2896,7 +2812,6 @@ L’action 01 « Sécurité et sûreté maritime » du programme « Affaires mar
 Outre la DG AMPA, les services déconcentrés, les CROSS, les centres de sécurité des navires ainsi que l’association SNSM participent à la mise en œuvre du programme.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 ### PROGRAMME P181 – Prévention des risques
 
@@ -2930,7 +2845,6 @@ La politique de prévention des risques technologiques et des pollutions (action
 L’action 01 intègre la lutte contre les pollutions générées par les installations industrielles et agricoles (réduction des rejets, en particulier toxiques, mise en œuvre de la directive européenne IED relative aux émissions industrielles sur les installations les plus importantes) et la phase opérationnelle des plans de prévention des risques technologiques (PPRT) créés par la loi sur les risques de 2003 et dont les enjeux humains et financiers peuvent être importants. Elle met en œuvre en particulier des dispositifs de contrôles s’agissant de la prévention des accidents ou des émissions diffuses, liés notamment aux installations classées pour la protection de l’environnement (ICPE), aux explosifs, au transport de matières dangereuses, aux appareils à pression, aux canalisations de transport de fluides dangereux, notamment le gaz, mais également aux industries extractives. Elle met en œuvre l’action gouvernementale en matière de santé environnement, notamment pour les produits chimiques (stratégie nationale sur les perturbateurs endocriniens, nanoparticules, produits phytosanitaires…) ainsi que la mise en œuvre du 4ᵉ plan national Santé Environnement pour la période 2021-2025.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - ACTION n° 09 : Sûreté nucléaire et radioprotection (jusqu’en 2024)
 
@@ -2953,7 +2867,6 @@ Des établissements publics sous tutelle ou co-tutelle du ministère chargé de 
 - L’Institut national de l’environnement industriel et des risques (INERIS) contribue en particulier à la prévention des risques et des pollutions générées par les installations classées, la prévention des risques du sol et du sous-sol, la gestion des risques chroniques et l’évaluation des substances et produits chimiques.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 ### PROGRAMME P235 – Sûreté nucléaire et radioprotection
 
@@ -2974,7 +2887,6 @@ A compter du 1er janvier 2025, la création du programme 235 « Sûreté nucléa
 L’action 02 consacre les crédits qui participent au contrôle et à l’expertise dans le domaine de la sûreté nucléaire et la radioprotection ; à la recherche dans le domaine des risques nucléaires et radiologiques et à l’appui aux pouvoirs publics. Assurer la protection des personnes et de l’environnement contre les risques liés aux activités nucléaires nécessite un contrôle efficace, adapté et performant des installations et activités mettant en œuvre ou utilisant des rayonnements ionisants (installations nucléaires de base, transports des matières radioactives, gestion des déchets radioactifs, installations médicales, installations de recherche…), s’appuyant sur une expertise au meilleur état de l’art et proportionnée aux enjeux. Ce contrôle et cette expertise sont appelés à jouer un rôle clef dans la conduite des grands dossiers nationaux que sont l’examen de la demande de mise en service du réacteur EPR de Flamanville, les réexamens de sûreté et la poursuite de fonctionnement des installations nucléaires, ainsi que la gestion des matières et des déchets radioactifs. Ils sont tout aussi essentiels dans le domaine des activités nucléaires médicales ou industrielles et des transports de matières radioactives. À cette fin, l’ASNR assure au nom de l’État le contrôle de la sûreté nucléaire et de la radioprotection. Elle contribue à l’information des citoyens et met en œuvre une politique de transparence et d’ouverture à la société. Elle propose des actions au Gouvernement ou précise la réglementation et l’assiste en cas de situation d’urgence radiologique. L’ASNR poursuit l’effort de recherche au bénéfice de la sûreté nucléaire et de la protection des personnes et de l’environnement contre les rayonnements ionisants, au travers des programmes engagés pour la plupart dans le cadre de partenariats nationaux, européens ou internationaux. Les travaux menés ont pour objectif de mieux comprendre et appréhender les phénomènes qui peuvent être à l’origine d’accidents majeurs, l’amélioration de l’efficacité des parades envisageables, le développement des connaissances qui sous-tendent le cadre des actions de protection, et la mise au point des techniques et outils opérationnels dont l’ASNR a besoin pour remplir ses missions (métrologie des rayonnements ionisants, bases de données, outils de calcul et de modélisation…). Ces travaux de recherche portent sur l’ensemble des domaines d’usages des rayonnements ionisants et, dans le secteur électronucléaire, concernent tout autant les installations en fonctionnement que les nouveaux projets ou concepts d’installations telles que les petits réacteurs modulaires. L’ASNR apporte son appui technique aux services de l’État qui, dans leurs domaines d’intervention respectifs (environnement, santé, travail, alimentation…) ont à prendre en compte des risques liés aux rayonnements ionisants. Cet appui technique repose sur l’expertise des services de l’ASNR et sur l’ensemble des moyens techniques dont elle dispose (capacités métrologiques, bases de données, outils de simulation...). Cet appui technique concerne également le domaine de la sûreté et de la radioprotection des activités et installations intéressant la défense. Pour l’ensemble de ces actions, des conventions cadre bilatérales seront élaborées.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
@@ -3000,7 +2912,6 @@ Le programme 218 intègre l’ensemble des fonctions d’état-major, de pilotag
 Tracfin est le service de renseignement financier français chargé de de lutter contre les circuits financiers clandestins, le blanchiment de l’argent et le financement du terrorisme. Composé d’environ 200 agents, il est à la fois la cellule de renseignement financier) française depuis 1990 (au sens du Groupe d’action financière, des directives européennes et du code monétaire et financier) et l’un des six services de la communauté nationale du renseignement depuis 2008 (au sens du code de la sécurité intérieure), placé sous l’autorité des ministres en charge de l’économie et des finances.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 En tant que service de renseignement financier, Tracfin assure, grâce à ses capteurs et aux techniques de renseignements auxquels il a accès, trois missions prioritaires : la lutte contre la criminalité économique et financière ; la lutte contre la fraude aux finances publiques ; la défense et la promotion des intérêts fondamentaux de la Nation, notamment en matière de lutte contre le financement du terrorisme, contre les ingérences criminelles ou étrangères et contre la prédation économique.
 
@@ -3031,7 +2942,6 @@ Dans un contexte d’accroissement des menaces sur les systèmes d’information
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p108-t114 pages=108 -->
 |  |  |  |  |  |  |  |
@@ -3062,7 +2972,6 @@ L’action 5 comporte également les DGF de Tracfin et du commissariat aux commu
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 ### PROGRAMME P134 – Développement des entreprises et régulations
 
@@ -3093,7 +3002,6 @@ En 2025, le CCED bénéficie en projet de loi de finances d’une enveloppe budg
 #### Action n° 04 : Développement des télécommunications, des postes et de la société de l’information
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cette action, mise en œuvre par la direction générale des entreprises, a pour objet de favoriser le développement des services de communications électroniques par une politique d’ouverture à l’innovation, ainsi que par le maintien d’un service public de qualité.
 
@@ -3127,7 +3035,6 @@ Concernant le T2, la prévision de dépenses pour 2024 est de 3 374 825 € pour
 Le programme « Facilitation et sécurisation des échanges » regroupe l’ensemble des activités de la direction générale des douanes et droits indirects (DGDDI).
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 #### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -3168,7 +3075,6 @@ Le pôle Lutte anti-subversions violentes et terrorisme relevant de la DNRED pou
 #### II - Les directions des douanes participent à la sécurité nationale à travers la sécurisation des échanges internationaux de marchandises, le contrôle des personnes et la lutte contre les flux financiers illicites 1. La sécurisation de la chaîne logistique
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La douane est en charge de la prévention des actes terroristes et de la protection du territoire européen dans le cadre de ses missions spécifiques de contrôle en matière de sûreté et de sécurité des marchandises. Elle met ainsi en œuvre le programme communautaire Import Control System (ICS), prévu par le règlement communautaire n° 1875/2006 du 18 décembre 2006. L’objectif est de faire face à la menace terroriste dans le cadre des recommandations de l’Organisation mondiale des douanes (normes SAFE).
 
@@ -3189,7 +3095,6 @@ La stratégie financière de la douane, initiée en 2015, a été refondue en ju
 Dans le cadre de la législation sur l’obligation de déclaration et de divulgation en matière de mouvements physiques transfrontaliers d’argent liquide d’un montant supérieur ou égal à 10 000 € et du délit spécifique de blanchiment douanier (article 415 du code des douanes), la douane dispose d’un pouvoir de retenue de l’argent liquide et de saisie des fonds en circulation ainsi que de placement en retenue douanière de l’auteur d’un flagrant délit de blanchiment douanier.
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 En outre, la douane met en œuvre le régime de gel des avoirs financiers (article 459 du code des douanes) liés au terrorisme – la mesure de gel pouvant être prise au niveau international (ONU), européen (UE) ou national. Les violations de ces embargos ou gels sont constitutives d’un délit prévu et réprimé par le code des douanes.Dans le cadre de son action, la DGDDI a développé le service en ligne DALIA qui permet d’intégrer les déclarations d’argent liquide et ainsi disposer de données fiables sur les mouvements transfrontaliers d’argent liquide à des fins d’analyse de risque. Les contrôles qu’elle mène lui permettent d’intercepter de l’argent liquide ou des fonds, susceptibles de provenir d’une activité illicite ou d’être liés au financement du terrorisme. Ces constatations peuvent donner lieu à des enquêtes administratives douanières (DNRED, SRE) ou judiciaires.
 
@@ -3210,7 +3115,6 @@ La douane dispose de pouvoirs et de moyens d’action pour garantir l’applicat
 Cette mission incombe tout particulièrement à la DNRED.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La DGDDI ainsi joue un rôle primordial dans la mise en œuvre des mesures restrictives décidées par l’Union européenne (UE) contre la Russie et la Biélorussie depuis l’annexion de la Crimée en 2014, et plus particulièrement à la suite de l’invasion de l’Ukraine en février 2022.
 
@@ -3237,7 +3141,6 @@ Les services centraux et déconcentrés de la DGDDI, ainsi que la DNRED et la Di
 - mettre en œuvre les mesures sectorielles ;
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 - rechercher et poursuivre les violations des règlements européens instaurant des mesures restrictives à l’encontre de la Russie et de la Biélorussie.
 
@@ -3278,7 +3181,6 @@ Une trentaine d’enquêtes sont en cours au sein de la DNRED pour des contourne
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Piloté par le directeur général de la santé, le programme 204 est structuré autour des trois axes des politiques de santé conduites par l’État : la prévention, la sécurité sanitaire et la modernisation de l’offre de soins.
 
@@ -3307,7 +3209,6 @@ La préparation de la réponse aux situations sanitaires exceptionnelles s’ins
 Les dépenses exécutées ou programmées sur l’action 16 du programme 204 ont notamment pour objet :
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 - la préparation des crises sanitaires via le fonctionnement de la cellule d’intervention biologique d’urgence (CIBU) ;
 
@@ -3346,7 +3247,6 @@ La défense et la sécurité nationale sont des missions essentielles de la poli
 - l’action 01 « Ordre public et protection de la souveraineté », qui rassemble les activités concourant d’une part, à la maîtrise des troubles à l’ordre public pouvant fragiliser le fonctionnement des pouvoirs publics et d’autre part, à la lutte contre le terrorisme et les menaces pouvant affecter la sécurité nationale. Les services de police concourant à l’action 01 sont les effectifs de la direction générale de la sécurité intérieure (DGSI), du service de la protection (SDLP), de l’unité de recherche, d’assistance, d’intervention et de dissuasion (RAID), du service national des enquêtes administratives de sécurité (SNEAS) et enfin de l’agence nationale des données de voyage (ANDV). Concourent également à l’objectif de défense : les effectifs de la direction nationale du renseignement territorial (DNRT), de la préfecture de police de Paris avec sa direction du renseignement (DRPP) et de la direction centrale des compagnies républicaines de sécurité (DCCRS). Les unités CRS, par leur présence et leur action en matière de maintien de l’ordre ou de sûreté au moment des grands rassemblements, contribuent à l’exécution de la mission ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - l’action 04 « Police des étrangers et sûreté des transports internationaux », qui correspond aux moyens affectés à la sûreté des transports internationaux, ports, aéroports et trains internationaux. Pour l’action 04, ce sont principalement les effectifs en charge de la police aux frontières qui concourent à cette action de sécurisation des moyens et des infrastructures de transports placés sous sa responsabilité. La sécurité publique, les compagnies républicaines de sécurité ainsi que les effectifs de la préfecture de police complètent le dispositif ;
 
@@ -3367,7 +3267,6 @@ Le directeur du service d’ordre (DSO), fonction assurée par le directeur dép
 Pour les services de sécurité publique, la gestion de l’ordre public se fonde sur les principes de l’anticipation (analyse des risques), de la désescalade de la violence (grâce à une démarche partenariale) et de l’entrave à l’action des fauteurs de troubles (ex : mise en œuvre de mesures préliminaires telles que des réquisitions du procureur de la République, les arrêtés préfectoraux).
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 En 2023, la sécurité publique a enregistré un volume horaire de 2 756 013 heures concernant les opérations de maintien, de service d’ordre et de protection spécialisée et mobilisé 1 715 ETPT à ce sujet. Elle y a consacré un budget de fonctionnement à hauteur de 4 834 504 € (MO et SO confondus).
 
@@ -3400,7 +3299,6 @@ La sécurité publique dispose de plusieurs types d’unités d’intervention p
 - 23 compagnies d’intervention dont treize départementales, quand l’unité est formée d’au moins deux sections.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les unités d’intervention sont prioritairement chargées de la lutte contre la délinquance de proximité et les violences urbaines, du maintien ou du rétablissement de l’ordre, de la lutte contre la délinquance routière, du soutien et de l’assistance opérationnelle aux services de la police nationale. Au nombre de 69 unités d’intervention, le volume des effectifs s’élève à 2 215 policiers au 30 juin 2024, contre 2 322 au 30 juin 2023. Cette diminution (-107 effectifs) se justifie en raison des mouvements de mutations vers d’autres directions, notamment vers les services de police judiciaire.
 
@@ -3417,7 +3315,6 @@ Les unités d’intervention sont prioritairement chargées de la lutte contre l
 L’augmentation du nombre de djihadistes issus du territoire national désireux de rejoindre la zone syro-irakienne ou de commettre des actions violentes en France a porté la menace terroriste visant la France à un niveau inégalé. Les services de police observent aussi une radicalisation des mouvements contestataires tant d’ultra droite que d’ultra gauche visant à déstabiliser le régime politique. Ces mouvements ont recours à des actions s’apparentant aux méthodes utilisées par les organisations terroristes. La multiplication d’opérations de désobéissance civile, d’atteintes aux biens et aux personnes met en lumière la convergence de différents groupuscules.
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 Ce nouveau contexte a renforcé la nécessité d’un pilotage opérationnel intégré de la lutte anti-terroriste par l’ensemble des services impliqués au plan du renseignement et du judiciaire, et d’un renforcement de la gouvernance de cette coordination. Ainsi, l’application de ces mesures a conduit la police nationale à :
 
@@ -3430,7 +3327,6 @@ Parallèlement, le service de la protection (SDLP) complète le dispositif en as
 Par ailleurs, l’engagement des forces de police a été renforcé concernant les missions de maintien de l’ordre, de service d’ordre et de voyages officiels (MOSOVO). Ainsi, l’activité des services de la sécurité publique dans ces missions a été particulièrement important au cours de l’année 2023. La multiplication des crises sociales (notamment la contestation contre la réforme des retraites) et les violences urbaines de l’été ont conduit à mobiliser fortement les policiers de la sécurité publique. Plus de 2 millions d’heures fonctionnaires ont ainsi été consacrées aux missions de maintien de l’ordre (MO), de service d’ordre (SO) et de voyages officiels (VO) au cours de l’année 2023, soit une augmentation de près de 42 % par rapport à l’année précédente.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Avec plus de 30 000 évènements MOSOVO recensés au cours de l’année 2023, le nombre de missions effectuées par la sécurité publique, avec ou sans renfort d’unités de forces mobiles (UFM), est également en hausse de près de 22 %. Compte tenu de la part importante des missions MOSOVO effectuées en autonomie et afin d’assurer la bonne mise en œuvre des dispositifs d’ordre public, les services territoriaux de la sécurité publique mobilisent leurs ressources dans le cadre de renforts, à l’échelle nationale et zonale. Si le nombre de renforts nationaux est resté stable par rapport à l’année 2022, les renforts zonaux ont augmenté de manière significative en 2023, passant de 1 311 missions à 1 733, soit une hausse de 32 %. Pour la Préfecture de police de Paris, 2 296 ETPT ont été mobilisés en 2023 pour assurer les 9 986 missions MOSOVO et qui ont concerné entre autres la protection des lieux de pouvoirs (Palais de l’Élysée, 1er Ministère, Assemblée Nationale), les manifestations kurdes, contre le projet de réforme des retraites, différentes rencontres sportives (matchs du PSG ou de l’équipe de France de Rugby), les évènements musicaux, divers salons (Salon International de l’Aéronautique et de l’Espace). Ainsi que, l’arrivée de la dernière étape du Tour de France, les cérémonies du 14 juillet, de la Coupe du Monde de Rugby, les « tests event » dans le cadre de la préparation et l’organisation des JOP 2024, ou encore les rassemblements en lien avec le conflit israélo-palestinien et la Saint-Sylvestre. Ce savoir-faire des forces de police en matière de MOSOVO et la capacité à projeter des renforts sur l’ensemble du territoire a constitué un véritable atout pour la police nationale, notamment dans la sécurisation des Jeux Olympiques et Paralympiques de Paris.
 
@@ -3443,7 +3339,6 @@ Il est à souligner l’émergence de l’usage des moyens aériens dans le cadr
 - La direction du renseignement de la Préfecture de Police (DRPP), composée de 711 effectifs au 31 décembre 2023, contribue pour l’agglomération parisienne à la prévention des actes de terrorisme et à la surveillance des individus, groupes ou organisations et phénomènes de société susceptibles, par leur caractère radical, leur inspiration et leurs modes d’action, de porter atteintes à la sécurité nationale. Elle est également chargée de la recherche, de la centralisation et de l’analyse des renseignements destinés à informer le Préfet de Police dans les domaines institutionnel, économique et social, ainsi qu’en matière de phénomènes urbains violents, et dans les domaines susceptibles d’intéresser l’ordre public et le fonctionnement des institutions. Elle concourt enfin aux enquêtes administratives et de sécurité. Au titre de ses missions, elle intervient dans la prévention de la radicalisation, de la délinquance, notamment la lutte contre l’économie souterraine et les trafics de produits stupéfiants. Les renseignements obtenus font, le cas échéant, l’objet d’une judiciarisation.
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 - La direction nationale du renseignement territorial (DNRT) appartient au second cercle de la communauté du renseignement et constitue le seul service de renseignement de la direction générale de la police nationale (DGPN). Sa compétence thématique générale et nationale (hors périmètre de la préfecture de police de Paris) l’inscrit dans une pleine participation à la politique de sécurité nationale. Elle est notamment engagée à hauteur de plus de 25 % de l’ensemble de ses capacités sur la prévention de la radicalisation et du terrorisme.
 
@@ -3464,7 +3359,6 @@ Par son contentieux et sa compétence nationale, la SDAT projette des effectifs 
 Afin de s’adapter à l’évolution des menaces terroristes, la police judiciaire a fait évoluer ses outils numériques. Parmi les projets les plus avancés se trouvent la nouvelle version de la main-courante attentat (AMC), l’adaptation d’un outil de gestion de crise en cas d’attentat ou d’une application de recueil de témoignages d’urgence en mobilité. La SDAT s’emploie également à développer ses compétences en matière d’exploitation judiciaire des données relatives à l’usage de drones pouvant être utilisés comme vecteurs d’une attaque terroriste comme c’est le cas à l’étranger. Pour ce faire, les agents nouent des liens étroits avec le SNPS ou encore la DGAC.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Le 3 juillet 2023, une plateforme européenne de retraits de contenus illégaux (PERCI) a été mise en place par EUROPOL dans le cadre de la mise en œuvre du règlement européen relatif à la prévention de la diffusion de contenus à caractère terroriste en ligne (règlement « TCO ») applicable depuis le 7 juin 2022. Cet outil va interfacer les plateformes de signalement européennes et des fournisseurs de service d’hébergement facilitant la mise en œuvre du règlement européen qui prévoit notamment des ordres de retrait des contenus terroristes exécutables par les fournisseurs de service d’hébergement dans le délai d’une heure. La première injonction de retrait de contenu a été réalisée le 13 juillet 2023.
 
@@ -3483,7 +3377,6 @@ Trois actions de formation continue demeurent prioritaires :
 - Utilisation de l’application API-PNR. Elle porte sur les données relatives à l’enregistrement et à la réservation. Ces données sont notamment une source essentielle de comparaison pour les services judiciaires et de renseignement. Pour accéder aux informations de l’API-PNR, les différents services de police, de gendarmerie et de renseignement doivent adresser leurs requêtes auprès de l’unité information passagers (UIP), service interministériel à compétence nationale qui assure l’interface entre les données relatives aux passagers aériens et les services opérationnels, et de l’agence nationale des données de voyage (ANDV) ;
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 - Utilisation du fichier judiciaire national automatisé d’infractions terroristes (le FIJAIT). Ce fichier a pour finalité de prévenir le renouvellement des infractions de nature terroriste et de faciliter l’identification des auteurs. Il permet d’améliorer la surveillance des individus connus pour acte de terrorisme. Mis en service depuis le 1er juillet 2016, les services de police et de gendarmerie sont tenus d’assurer le suivi des individus inscrits dans le FIJAIT. Afin de former les agents de police nationale à l’utilisation du logiciel et de les informer sur la législation en vigueur, l’Académie de police a conçu une formation mise à disposition depuis fin 2018, d’une durée de 6 heures, en présentiel ;
 
@@ -3502,7 +3395,6 @@ En 2023, neuf formations ont été organisées. A ce jour, 14 formations ont ét
 De même, il apparait indispensable de maintenir les formations à l’étranger de forces de sécurité en matière de lutte contre le terrorisme. C’est ainsi que la SDAT participe à des formations en Côte d’Ivoire dans le cadre de l’AILCT (Académie Internationale de Lutte contre le Terrorisme). Si des attentats survenaient à l’étranger et visaient particulièrement des intérêts français, la SDAT serait amenée à y prendre pleinement part.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### III. Un renforcement des moyens opérationnels en matière de lutte contre la délinquance financière et la cybercriminalité
 
@@ -3525,7 +3417,6 @@ Deux plateformes sont rattachées à l’office :
 En 2023, les infractions économiques et financières constatées par les services de police (hors ressort de la préfecture de police de Paris) étaient de 209 346 faits constatés (-3.5 % par rapport à 2023), soit une part d’environ 10 % de la délinquance constatée, pour un taux d’élucidation d’environ 23 % (-3.3 %). Les escroqueries et abus de confiance (135 318 faits constatés) ainsi que les falsifications et usages de cartes de crédits (43 394 faits) composent principalement la délinquance économique et financière.
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 - Sur le plan opérationnel :
 
@@ -3544,7 +3435,6 @@ Afin de contribuer à la prévention des menaces et d’accompagner les victimes
 Le plan cyber prévoit également le recrutement, d’ici 2027, de 306 effectifs à l’OFAC (ces recrutements seulement initiés sont à poursuivre) et la formation de 2 450 enquêteurs cyber supplémentaires (dont une partie importante s’agissant des primo-investigateurs en cybercriminalité et des enquêteurs sous pseudonyme a déjà pu être réalisée).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Déployer la brigade cybertraque afin d’accroître la lutte contre toutes les formes de trafics sur Internet et les réseaux sociaux
 
@@ -3561,7 +3451,6 @@ L’utilisation de la corruption par les groupes criminels organisés étant de 
 - Poursuite de la réforme de la formation des enquêteurs financiers Un fond de sécurité intérieure (FSI) de 1 M€ a été alloué en 2022 par la Commission européenne pour la refonte de la formation des enquêteurs en matière financière. L’objectif est de moduler l’apprentissage de la lutte contre la délinquance financière en 3 niveaux progressifs (investigateur en criminalité financière généraliste, avancé, expert) pour répondre aux besoins de la filière police judiciaire. Ces formations prennent également en compte les nouveaux enjeux de la criminalité financière : narco blanchiment, corruption, utilisation de crypto-actifs, nécessaire développement de la coopération internationale. Une centaine d’enquêteurs a déjà été formée au niveau 1 de l’ICF depuis mars 2024, date de conception de la mallette pédagogique. La montée en puissance de la nouvelle formation s’effectuera jusqu’en 2026.
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 ### PROGRAMME P152 – Gendarmerie nationale
 
@@ -3597,7 +3486,6 @@ Pour faire face à un niveau de menace élevé et persistant, la gendarmerie dis
 Au niveau central, la sous-direction de l’anticipation opérationnelle (SDAO) est chargée d’animer et de coordonner la manœuvre d’anticipation opérationnelle en s’appuyant sur les capteurs de terrains, les cellules de renseignement départementales et les bureaux renseignements zonaux. Elle participe, aux côtés des services de la communauté nationale du renseignement, à des réunions organisées par la CNRLT (coordination nationale du renseignement et de lutte contre le terrorisme).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Avec la mise en œuvre des plans gouvernementaux de lutte contre la radicalisation et le terrorisme, ce sont 66 antennes gendarmerie du renseignement territorial qui assurent la recherche de renseignement et la détection des signaux faibles en Zone Gendarmerie Nationale (ZGN). Elles renforcent les SDRT (services départementaux du renseignement territorial) et 10 antennes aéroportuaires, dont celles de Roissy et d’Orly rattachées à la DRPP (direction du renseignement de la préfecture de police de Paris). Ainsi, la gendarmerie contribue à la lutte contre la radicalisation en mobilisant les analystes spécialisés mais aussi les gendarmes des unités territoriales placés au plus près de la population. La gendarmerie est notamment engagée dans le suivi des individus inscrits au Fichier de Signalements pour la Prévention de la Radicalisation à caractère Terroriste (FSPRT). Ce dispositif de lutte fait aussi appel à des unités possédant un haut niveau de technicité (commandement de la gendarmerie dans le cyberespace, unité nationale cyber de la gendarmerie, groupes d’observation et de surveillance, GIGN).
 
@@ -3618,7 +3506,6 @@ En parallèle, la refonte juridique conduite par la DGGN en lien avec la Directi
 Le dispositif territorial de la gendarmerie s’appuie sur un maillage d’unités départementales et des unités spécialisées (intervention, police judiciaire, sécurité routière, haute montagne, NRBC…) qui interviennent à leur profit.
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 Forte de sa capacité de montée en puissance grâce aux unités et moyens spéciaux zonaux, à la gendarmerie mobile et à la réserve opérationnelle, l’institution est en mesure d’adapter en tout temps et tous lieux sa posture opérationnelle.
 
@@ -3635,7 +3522,6 @@ Elle se traduit par l’emploi des Pelotons Spécialisés de Protection de la Ge
 La gendarmerie nationale contribue également aux moyens du commandement spécialisé pour la sécurité nucléaire (COSSEN), service à compétence nationale, rattaché à la DGGN et qui œuvre au profit de 3 ministères (MIOM, MTECT et MINARM). Il coordonne l’ensemble des mesures prises par le ministère de l’Intérieur pour assurer la protection des installations et matières nucléaires contre tout acte de malveillance ou menace.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Conformément à la loi du 3 août 2009, la gendarmerie nationale participe à la défense de la patrie et des intérêts supérieurs de la nation, notamment au contrôle et à la sécurité des armements nucléaires. Ainsi la gendarmerie de la sécurité des armements nucléaires (GSAN), relevant du programme 212 (55 ETP en 2024), emploie en permanence, au sein des installations nucléaires intéressant la dissuasion, 135 ETP issus d’escadrons de gendarmerie mobile relevant du programme 152. En complément, afin d’assurer la protection des transports les plus sensibles intéressant la dissuasion, plusieurs escadrons de gendarmerie mobile sont mis à disposition au profit de l’état-major des Armées, de la Délégation Générale de l’Armement et du Commissariat à l’Énergie Atomique. Ces missions d’escorte font l’objet de conventions. b) Protéger le territoire national
 
@@ -3658,7 +3544,6 @@ D’ici fin 2024, l’ensemble des 398 PSIG métropolitains et ultra-marins port
 En complément, afin de cadrer l’action des forces de gendarmerie en contre-terrorisme maritime (CTM), la DGGN continue de décliner sa réponse opérationnelle en cas d’attaque terroriste survenant à bord d’un bâtiment en mer ou dans les eaux intérieures. Les différents exercices métropolitains réalisés chaque année avec les forces armées (Antifer, Esterel, Armor…) ont permis de valider cette nouvelle doctrine avec un rôle majeur pour le GIGN. Ces modes opératoires ont été testés pour la première fois outre-mer le 1er juin 2023 sur la plaque antillaise avec l’exercice « Colibri » afin de les adapter aux spécificités ultramarines. Seront concernés en 2024 les territoires polynésiens et guyanais.
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 Enfin la signature de l’accord intergouvernemental dédié au CTM avec le Royaume-Uni applicable depuis le 1er mai 2023 détermine les compétences du GIGN pour intervenir en Manche – Mer du Nord. Des négociations sont actuellement en cours avec l’Algérie pour la zone méditerranéenne. En application du contrat capacitaire interministériel NRBC 2021, la gendarmerie maintient le niveau de ses équipements NRBC dans le but de garantir la continuité de son activité en atmosphère contaminée ou susceptible de l’être. Elle a aussi développé et renforcé ses capacités pour s’adapter à la variété des menaces, notamment dans le cadre de la lutte anti-drones ou contre les cyber-menaces.
 
@@ -3689,7 +3574,6 @@ Ses priorités sont :
 - La lutte contre les trafics de produits illicites en ligne.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En plus du traitement des dossiers diligentés en lien avec des instances supranationales, 48 familles de rançongiciels sont confiées à la division des opérations du ComCyberGend et ses 20 antennes. Par cet engagement et les nombreux partenariats, la gendarmerie nationale française contribue aux évolutions législatives cyber nationales et européennes particulièrement dans le domaine du traitement et de la conservation des données. La coopération avec nos pays partenaires (Allemagne, Italie, Espagne, Portugal, Pays-Bas, Royaume-Uni, États-Unis…) et les acteurs institutionnels et privés cyber est régulièrement renforcée. La division des enquêtes spécialisées, de la donnée et des investigations techniques du Comcyber-MI développe des compétences criminalistiques de haut niveau (suivi des crypto-actifs, mécanismes de la blockchaîn, expertise numérique sur véhicules, rétroconception et preuve numérique avancée…) et apporte un appui opérationnel cyber à l’ensemble des unités. De plus, le Centre National des Opérations de la DGGN mobilise sa task force numérique à l’occasion de crises particulières (évènements en Nouvelle-Calédonie, JOP 2024...). La GN poursuit le renforcement de ses capacités de veille et d’anticipation de la menace avec la création du CECYBER GN (CERT-GN d’observation et d’analyse des cybermenaces) appuyé par la plateforme SONAAR. Elle ambitionne de densifier le maillage territorial de ses antennes C3N d’ici 2025 (de 12 à 30).
 
@@ -3710,7 +3594,6 @@ La F2NRBC assure également la sécurisation NRBC de sites tels que les palais n
 #### 3. Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 Acteur de la sécurité globale, la gendarmerie participe à l’engagement de la France à l’extérieur du territoire. La gendarmerie assure principalement des missions :
 
@@ -3745,7 +3628,6 @@ Ces dernières années, prenant acte des décisions des autorités de plusieurs 
 Elle a également participé à l’équipe d’experts internationaux déployée sous bannière de la Force de gendarmerie européenne (FGE) au profit de la Garde nationale ukrainienne où un officier de gendarmerie y est déployé.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le CGMEx poursuit, par ailleurs, son action de soutien au projet européen « Groupe d’action rapide de surveillance et intervention au Sahel (GARSI) » qui vise à créer des unités autonomes dédiées au contrôle des flux et à la lutte contre le crime organisé et le terrorisme. Conduit par la garde civile espagnole et financé par des fonds européens, le projet « GARSI » est entré en 2024 dans sa troisième phase.
 
@@ -3776,7 +3658,6 @@ La direction générale de la sécurité civile et de la gestion des crises (DGS
 [^1]: [1] La chaîne de contre-terrorisme nucléaire est constituée de l’ensemble des unités d’intervention spécialisée de la gendarmerie concourant à la protection physique des installations et matières nucléaires.
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
 La DGSCGC regroupe également les fonctions de préparation, d’anticipation et de gestion des crises et de coordination de l’ensemble des acteurs nationaux et locaux de la sécurité civile, et contribue ainsi, à ce titre, à la politique transversale « défense et sécurité nationale ».
 
@@ -3799,7 +3680,6 @@ L’action 12 porte également les crédits du groupement d’intervention du d�
 #### Les moyens aériens
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les avions de la sécurité civile (12 bombardiers d’eau amphibies Canadair CL415, 8 bombardiers d’eau multi rôles DASH 8 Q400 et 3 avions Beechcraft) ne contribuent pas de manière régulière aux missions de défense et de sécurité nationale.
 
@@ -3838,7 +3718,6 @@ Le ministère de l’intérieur est chargé des missions relatives à la sécuri
 Depuis le 1er janvier 2020, le programme 354 regroupe :
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 - d’une part, les crédits de masse salariale et les emplois du réseau des préfectures et des sous-préfectures (y compris les membres du corps préfectoral en affectation territoriale), les personnels affectés au sein des SGAR (y compris les emplois DATE), les emplois des secrétariats généraux communs départementaux (SGCD) ainsi que les emplois des directeurs des directions départementales interministérielles et les crédits afférents ;
 

@@ -64,7 +64,6 @@ IMPACTS DU SYSTÈME DE RETRAITES SUR LA COMPÉTITIVITÉ
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 III - AGIR SUR LES CONDITIONS D’INDEXATION DES PENSIONS DE RETRAITE ........................... 71 A - Un très faible impact négatif sur l’emploi d’une sous-indexation des pensions par rapport à l’inflation ........ 72 B - Une nécessaire réflexion sur les modalités d’indexation des pensions  ........................................................... 73
 
@@ -93,7 +92,6 @@ Par une lettre datée du 20 janvier 2025, le Premier ministre a confié à la Co
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Conformément à la demande du Premier ministre, le rapport documente l’impact économique
 
@@ -122,7 +120,6 @@ En France, la réforme des retraites de 2010, qui a porté l’âge de départ �
 [^2]: 2 Le taux d’emploi rapporte le nombre de personnes en emploi, c’est-à-dire effectuant un travail rémunéré, à la population en âge de travailler. Il se distingue du taux d’activité qui inclut également les personnes au chômage.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 S’agissant des femmes, la réforme des retraites de 2010 a eu des effets comparables à ceux observés pour les hommes, avec une augmentation de l’emploi après 60 ans. Cependant, cette poursuite de l’emploi s’est davantage faite à temps partiel que pour les hommes. Enfin, au-delà de 55 ans, les femmes sont plus souvent « ni en emploi ni en retraite » que les hommes, fréquemment en raison de contraintes familiales ou personnelles.
 
@@ -163,7 +160,6 @@ Compte tenu de ces évolutions de l’espérance de vie, plusieurs pays ont intr
 Les principaux leviers qui peuvent être mobilisés pour modifier les paramètres du système de retraites ont des effets différenciés sur la compétitivité et l’emploi. Une hausse des cotisations aurait un impact négatif sur l’emploi et la compétitivité, même si son ampleur peut varier selon que l’augmentation concerne les cotisations employeurs ou salariales et qu’elle cible ou non les bas salaires. À l’inverse, retarder l’âge de départ à la retraite (que ce soit par une augmentation de la durée de cotisation ou par un recul de l’âge d’ouverture des droits) aurait un impact positif sur le taux moyen d’emploi et l’augmentation de l’emploi des seniors n’affecterait pas négativement la productivité. Cependant, pour les ouvriers, les personnes ayant des difficultés de santé et les femmes, le recul de l’âge de départ au cours des années 2010 s’est traduit davantage par un allongement du temps passé « ni en emploi ni en retraite ». Ces constats appellent la mise en place de mesures adaptées pour qu’un âge de départ à la retraite plus tardif se traduise également pour ces populations par un allongement du temps passé en emploi. Enfin, la question de l’impact des modalités d’indexation des pensions est plus délicate : une indexation inférieure à l’inflation aurait un faible impact sur l’emploi. Cependant, ce critère d’indexation n’apparaît pas le plus adapté pour assurer un équilibre durable du système de retraites, alors qu’une indexation sur les salaires favoriserait une meilleure équité intergénérationnelle.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Ces considérations conduisent nos partenaires à mobiliser, en même temps, plusieurs de ces leviers. Nos trois principaux voisins (Allemagne, Italie, Espagne) ont ainsi mis en place différents outils d’équilibrage de leur système de retraites. Les modalités d’association des partenaires sociaux à la gouvernance de ces dispositifs sont variables selon les pays européens et reflètent les traditions de dialogue social qui leur sont propres. Ces dispositifs prévoient, par exemple, d’ajuster l’âge de la retraite en fonction des gains d’espérance de vie ou de revaloriser les pensions en tenant compte des conditions démographiques et économiques. L’Italie et l’Allemagne revalorisent ainsi les pensions en fonction de l’évolution des salaires en appliquant un facteur de soutenabilité qui tient compte du rapport entre actifs et retraités et entre les ressources et les charges du système de retraites, de manière à ajuster ces dernières à la capacité des actifs à les financer. Une telle règle permettrait d’équilibrer dans la durée le système de retraites.
 
@@ -188,7 +184,6 @@ La Cour a choisi d’examiner trois paramètres qui ont un effet direct sur le s
 Ces règles sont spécifiques au système français mais des comparaisons avec d’autres pays sont nécessaires pour apprécier leur effet sur la compétitivité de l’économie et l’emploi, notamment dans le cadre européen. En effet, la notion de compétitivité est relative et elle s’apprécie par rapport à nos principaux concurrents. De même, la comparaison des dynamiques d’emploi entre États membres de la zone euro fournit des éléments éclairants. La Cour a choisi de concentrer son analyse sur les trois principaux partenaires économiques européens de la
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 France, qui ont en outre des modèles sociaux et en particulier de retraites proches du modèle français : Allemagne, Italie et Espagne. Avec la France, ces pays représentent 70 % du PIB de la zone euro.
 
@@ -219,7 +214,6 @@ Le « rapport sur le vieillissement » (Ageing report) publié par les instituti
 [^6]: 6 Direction générale pour les affaires économiques et financières de la Commission européenne et comité de politique économique du Conseil de l’Union européenne, 2024 Ageing Report. Economic and Budgetary Projections for the EU Member States (2022-2070), 2024
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : évolution du ratio de dépendance dans les quatre principales économies européennes entre 2022 et 2050 (en %)
 
@@ -254,7 +248,6 @@ Dans un pays donné, les personnes qui participent au marché du travail constit
 [^9]: 9 Deux indicateurs principaux mesurent l’espérance de vie en bonne santé : l’espérance de vie sans incapacité d’Eurostat et l’espérance de vie corrigée de l’incapacité de l’OMS. Le premier est mesuré de manière déclarative, ce qui le rend difficilement comparable entre pays. Quant au second, calculé à partir de données sanitaires objectives, il est à la fois stable dans le temps et corrélé à l’espérance de vie. Ainsi, pour la France, 78 % de l’espérance de vie à 60 ans est en bonne santé, une proportion stable depuis les années 2000. 10 Drees, L’espérance de vie sans incapacité a 65 ans est de 12 ans pour les femmes et de 10,5 ans pour les hommes en 2023, Études et résultats, décembre 2024 11 Insee, Les écarts d’espérance de vie entre cadres et ouvriers : 5 ans chez les hommes, 3 ans chez les femmes, Insee Première, 2024 12 Florian Bonnet, Carlo Giovanni Camarda, Emmanuelle Cambois, Ophélie Merville. Les ouvriers vivent moins longtemps que les cadres : combien de temps passent-ils à la retraite et en (in)activité ? Population et sociétés, 2023, https://hal.science/hal-04105587v1 13 Un chômeur au sens du bureau international du travail (BIT) est une personne de 15 ans ou plus sans emploi au sens du BIT pendant une semaine de référence, qui est disponible pour prendre un emploi dans les 15 jours et qui a recherché activement un emploi dans le mois précédent ou en a trouvé un qui commence dans les trois mois.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### A - Un taux d’emploi qui a retrouvé le niveau des années 1980 mais reste inférieur à celui de nos partenaires européens
 
@@ -285,7 +278,6 @@ Source : d’après Insee.
 [^15]: 15 Entre 1980 et 1995, le taux d’emploi des femmes est resté stable (de 53,3 % à 54,9 %), alors que le taux d’emploi des hommes a connu une baisse de 80 % à 68,2 %. 16 Cette baisse du taux d’emploi est également observée dans les pays européens de taille comparable à la France, mais de manière moins prononcée : entre 1983 et 1995, le taux d’emplois des 60 à 64 ans a diminué de 19 points en France, contre 12 points en Allemagne et 6 points en Italie (données non disponibles avant 1983).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Entre 1995 et 2023, à l’inverse, c’est l’augmentation du taux d’emploi qui a été la principale source des créations d’emploi, les taux d’emploi des hommes de 55 ans et plus retrouvant désormais leur niveau du début des années 1980.
 
@@ -335,7 +327,6 @@ L’Allemagne se distingue par un fort recours aux emplois à faible quotité de
 [^17]: 17 Dans la zone euro, le taux d’emploi des femmes est inférieur à celui des hommes, et cela pour chaque classe d’âge quinquennal. De même, le taux d’emploi des jeunes, que ce soit des 15 à 19 ans ou des 20 à 24 ans, est inférieur à celui des 25 à 54 ans dans tous les pays de la zone euro. 18 Plus précisément, la classe d’âge des 55 à 59 ans contribue pour 0,7 point à cet écart, celle des 60 à 64 ans pour 2,9 points. 19 Ces minijobs se caractérisent par une rémunération annuelle inférieure à 6 672 € en 2025 (soit 556 € par mois en moyenne), avec un temps de travail mensuel au maximum de 43 heures et 20 minutes. En principe, le salarié ne paie pas de cotisations, hormis des cotisations assurance vieillesse. L’employeur s’acquitte d’une cotisation forfaitaire pour l’assurance maladie, l’assurance vieillesse, les impôts et autres prélèvements.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t138 pages=20 -->
 - **Titre** : Tableau n° 2 : part des emplois à temps partiel en 2023 (en %)
@@ -393,7 +384,6 @@ Hormis en Espagne, le taux de chômage est faible parmi les 65 ans ou plus. En 2
 [^21]: 21 Dares, Emploi et chômage des seniors en 2018, mars 2019.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Une augmentation du taux d’emploi qui améliorerait le financement du système de retraites
 
@@ -434,7 +424,6 @@ M. Draghi a donc proposé un agenda de compétitivité dont le principal objecti
 [^28]: 28 La balance des biens et service correspond à la différence entre les biens et les services exportés et les biens et services importés. 29 Mario Draghi, The future of European competitiveness, septembre 2024. 30 La productivité est définie comme le rapport entre le PIB et le travail mis en œuvre pour l’obtenir. On parle aussi de productivité apparente du travail.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 S’agissant des retraites plus spécifiquement, M. Draghi constate que le sous-développement des fonds de pension est l’une des causes de la faiblesse de la part des capitaux à long terme sur les marchés de capitaux européens31. Il invite donc les États membres à envisager l’introduction de mécanismes de retraites complémentaires, intégrant une part de capitalisation, sur le modèle des mécanismes existant aux Pays-Bas, au Danemark et en Suède.
 
@@ -471,7 +460,6 @@ On mesure traditionnellement la compétitivité coût par les coûts salariaux u
 [^35]: 35 Cour des comptes, 10 ans de politiques publiques en faveur de l’industrie : des résultats encore fragiles, communication à la commission des finances de l’Assemblée nationale, novembre 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : coût salarial unitaire, industrie manufacturière, base 100 en 2000
 
@@ -498,7 +486,6 @@ Enfin, compte tenu de l’importance de la dépense publique en France (56,4 poi
 [^36]: 36 À la recherche des gains de productivité perdus depuis la crise sanitaire, blog de l’Insee, juillet 2024. 37 Les prélèvements obligatoires affectent les comportements des agents économiques. Lorsque leur assiette est corrélée à la production et ses facteurs (chiffre d’affaires, valeur ajoutée, masse salariale, bénéfices…), ils peuvent peser sur l’activité économique, l’emploi, l’investissement et la compétitivité. Ce coût macroéconomique doit toutefois être mis en regard de l’utilité et de l’efficacité des dépenses publiques que ces prélèvements permettent de financer. Sur la nécessaire qualité de la dépense publique et de son évaluation, cf. notamment Cour des comptes, Une indispensable revue des dépenses publiques au périmètre large, axée sur la qualité et les résultats, Rapport sur la situation et les perspectives des finances publiques, juin 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Tableau n° 4 : structure des prélèvements obligatoires qui s’exercent
 
@@ -544,7 +531,6 @@ En raison notamment de la multiplicité des facteurs susceptibles d’affecter l
 [^41]: 41 Cet impact négatif serait amoindri sur le long terme par la baisse des niveaux de pensions liés à la diminution d’acquisition des droits.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -579,7 +565,6 @@ Comme la Cour l’a montré dans le rapport remis au Premier ministre le 20 fév
 [^42]: 42 De multiples validations de durée d’assurance existent, notamment au titre des enfants. L’atteinte de la durée d’assurance requise n’implique donc pas d’avoir cotisé pendant la totalité de cette durée.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Dans le cas général, la liquidation de la pension de retraite de base sans décote est soumise à la double condition de l’atteinte de l’âge d’ouverture des droits et de la durée d’assurance requise ou, à défaut, de l’âge d’obtention automatique du taux plein. La liquidation des pensions par les régimes complémentaires, qui fonctionnent par points, suit les mêmes paramètres légaux44. Cette réglementation est atypique. Dans la majorité des pays européens, la pension est liquidée avant un âge légal unique généralement compris entre 65 et 69 ans.
 
@@ -620,7 +605,6 @@ La Cour a décomposé l’écart de dépenses des retraites en part de PIB entre
 [^47]: 47 La dépense privée de retraite, qui correspond aux sommes versées par les organismes versant des retraites constituées par capitalisation, représente 0,3 point PIB en France, 0,4 point en Espagne, 0,7 points en Allemagne et 1,1 point en Italie. Cependant, le taux élevé en Italie reflète plus des arbitrages de placement en fonction de la fiscalité applicable qu’une place structurante de l’épargne retraite par capitalisation dans le système de retraites, la place jouée par l’épargne retraite en Italie est ainsi comparable à celle de l’assurance vie en France.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : contribution des différentes composantes à l’écart de dépenses de retraite en pourcentage du PIB en France et en Allemagne en 2022
 
@@ -659,7 +643,6 @@ L’âge moyen de départ à la retraite constitue un levier important de l’é
 [^50]: 50 Conseil d’orientation des retraites, Panorama des systèmes de retraite en France et à l'étranger, décembre 2020 51 Seulement 22 000 bénéficiaires en 2022. 52 On parle de corrélation pour désigner cette évolution parallèle de deux variables. Cependant, la simple corrélation ne permet pas d’établir de causalité entre celles-ci. En l’espèce, l’augmentation du taux d’emploi des seniors concomitante du relèvement progressif de l’âge de départ à la retraite ne suffit pas à établir que c’est cette dernière réforme qui entraîne une augmentation du taux d’emploi des seniors, d’autres facteurs ayant pu jouer. 53 Pour la France, l’Insee a mené une telle évaluation à la suite de la réforme des retraites de 2010 qui a augmenté de deux ans l’âge d’ouverture des droits. La comparaison entre les générations affectées par la réforme et celles qui les ont immédiatement précédées, proche d’une « expérience naturelle » au sens des méthodes d’évaluation, a permis d’apprécier l’effet causal de la réforme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : taux d’emploi des 60 à 64 ans et âge de sortie du marché du travail dans la zone euro en 2022
 
@@ -680,7 +663,6 @@ Des nombreuses études ont cependant essayé d’isoler un lien de causalité en
 [^54]: 54 Le programme pour la formation continue des travailleurs peu qualifiés et des travailleurs âgés employés dans les entreprises (WeGebAU) a été lancé par la Bundesagentur für Arbeit en 2006 Il s’est terminé en 2018 mais a été poursuivi et élargi par les lois Qualifizierungschancengesetz de 2019 et Arbeit von morgen Gesetz de 2020. 55 Ces aides prennent la forme d’aides financières discrétionnaires en Allemagne et d’exonérations de cotisations en Espagne et en Italie. 56 Les réformes autrichiennes des pré-retraites ont, malgré l’augmentation des dépenses de chômage qu’elles ont induites, eu un bilan net positif pour les finances publiques autrichiennes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t165 pages=38 -->
 - **Titre** : Tableau n° 6 : effet à court terme des réformes visant à augmenter l’âge minimal de départ à la retraite ou l’âge permettant de bénéficier d’une pré-retraite, selon différentes études économiques, en points de pourcentage
@@ -722,7 +704,6 @@ En France également, le taux d’emploi des seniors a progressé depuis 1993. A
 64 En Italie, les entreprises qui employaient de nombreux seniors concernés par la réforme de 2011 ont davantage réduit leurs recrutements de jeunes entre 2011 et 2014 (qui a été une période de récession pour l’Italie) que les entreprises qui employaient peu de ces seniors. Source: Boeri, T., P. Garibaldi, and E. R. Moen. “A Clash of Generations? Increase in Retirement Age and Labor Demand for Youth”., Centre for Economic, 2016. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2820077 65 Nicola Bianchi, Giulia Bovini, Jin Li, Matteo Paradisi, Michael Powell, “Career Spillovers in Internal Labour Markets”, The Review of Economic Studies, 2023. https://academic.oup.com/restud/article-abstract/90/4/1800/6754834?redirectedFrom=fulltext&login=true 66 Filip Chybalski, Edyta Marcinkiewicz, “Does the professional activity of older workers contribute to youth unemployment? A cross-section study of European countries”, 2014. https://www.researchgate.net/publication/273122443_Does_the_professional_activity_of_older_workers_contribute_to_ youth_unemployment_A_cross-section_study_of_European_countries 67 Böheim, R., Nice, T. “The effect of early retirement schemes on youth employment.”, IZA World of Labor, 2019. https://wol.iza.org/articles/effect-of-early-retirement-schemes-on-youth-employment 68 Gilles Le Garrec et Vincent Touzé, L’emploi des seniors en Europe, OFCE, 2024. https://www.ofce.sciences-po.fr/pdf/ouvrage/2024-EE-07.pdf 69 Aubert, P. « Les âges de départ à la retraite depuis 2010 : quels enseignements pour la réforme à venir ? », note de l’Institut des politiques publiques no84, 2022, https://shs.hal.science/halshs-04083339v1 70 Si cette corrélation ne suffit pas à établir un lien de causalité entre l'emploi des jeunes et des seniors, les auteurs concluent ne pas avoir identifié de preuves que la réduction de la participation des seniors au marché du travail créerait des emplois pour les jeunes. 71 Melika Ben Salem, Didier Blanchet, Antoine Bozio, and Muriel Roger, Labor Force Participation by the Elderly and Employment of the Young: The Case of France, 2010. https://www.nber.org/books-and-chapters/social-security-programs-and-retirement-around-world-relationship-youth-employment/labor-force-participation-elderly-and-employment-young-case-france que cette augmentation du taux d’emploi n’a pas été uniforme et qu’elle a été plus marquée pour les catégories socio-professionnelles les plus favorisées (cf. chapitre III).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : taux d’emploi des hommes par âge (en%)
 
@@ -751,7 +732,6 @@ Champ : ouvertures de droit initiales en 2008 et 2022 après 6 mois d'interrupti
 [^75]: 75 Ce rebond d’entrées au chômage concerne entre 6 000 et 10 000 personnes, soit l’équivalent d’environ 10 % du nombre d’entrées au chômage entre 58 et 60 ans, et moins de 1 % du nombre de salariés du privé de cette classe d’âge (1,3 million en 2022). 76 Ce ressaut pourrait relever d’un comportement stratégique consistant à utiliser la filière senior de l’assurance chômage, qui prévoyait une durée maximale d’indemnisation de trois ans avant le 1er février 2023, comme « sas » avant le départ à la retraite. 77 Ce ressaut était également observé s’agissant des ruptures conventionnelles. Il a conduit, en septembre 2023, à harmoniser les règles du régime social applicables aux ruptures conventionnelles et celles applicables à la mise en retraite d’un salarié. Une nouvelle contribution patronale au taux de 30 % remplace le forfait social de 20 % pour les ruptures conventionnelles, tandis la contribution patronale s’appliquant pour les mises à la retraite a été réduite de 50 % à 30%. Ces modifications visent à mettre fin à une situation où le régime social applicable aux indemnités de rupture conventionnelle était plus avantageux que celui s'appliquant à l'indemnité de mise à la retraite.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Au total, la Drees note que la part des personnes « ni en emploi ni à la retraite » a diminué de 2005 à 2012 (de 19 % à 14,6 %), puis est restée relativement stable autour de 15 % de 2013 à 202278.
 
@@ -792,7 +772,6 @@ Les seniors sont moins concernés par le chômage que les plus jeunes : le taux 
 [^84]: 84 Dares, Les seniors sur le marché du travail en 2023, Dares Résultats, septembre 2024. 85 Un tiers des personnes de 55 à 64 ans en emploi sont diplômées du supérieur en 2023 (35 %), soit la même proportion que parmi les personnes âgées de 25 à 54 ans qui étaient en emploi. 86 Le salaire de réserve d’un chômeur est le salaire minimal en-dessous duquel il refuse une offre d’emploi. 87 Cette discrimination ne se limite toutefois pas à l’embauche : si l’apparence physique, le sexe et l’origine ethnique sont les motifs de discriminations les plus fréquemment cités par les personnes qui déclarent avoir été témoins de discriminations ou de harcèlement discriminatoire au cours de leur carrière, l’« âge avancé » est ensuite cité quasiment dans les mêmes proportions que la nationalité ou l’exercice d’activités syndicales. Voir Défenseur des droits, La perception des discriminations dans l'emploi - 13e baromètre, 2020. https://www.defenseurdesdroits.fr/sites/default/files/2023-08/ddd_enquete-oit-13e-barometre-20201204.pdf
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les règles d’assurance chômage pour les seniors
 
@@ -833,7 +812,6 @@ Or, pour le même type d’emploi, les salariés seniors se forment moins que le
 [^93]: 93 Source : Dares, Second rapport du comité scientifique de l’évaluation du Plan d’investissement dans les compétences, 2021. https://dares.travail-emploi.gouv.fr/sites/default/files/9d80ee925557c938ff1416da9a5872ef/Rapport%20CS.pdf 94 Dominique Demailly, Formation professionnelle : quels facteurs limitent l’accès des salariés seniors ?, 2016. https://dares.travail-emploi.gouv.fr/sites/default/files/pdf/2016-031.pdf
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Toutefois, un tiers des seniors en emploi met en avant l’absence de soutien ou le refus par leur employeur d’une telle démarche97 et la Dares a montré que les personnes de plus de 50 ans ont moins de chances que les plus jeunes d’être retenues pour des formations alors qu’elles se présentent plus souvent aux convocations98. Cette sélection réalisée au détriment des seniors réduit leur probabilité d’être embauchés, étant donné qu’indiquer avoir participé à une formation en lien avec le poste sur lequel on candidate améliore la probabilité d’être recruté, quel que soit l’âge du candidat99.
 
@@ -874,7 +852,6 @@ Les cotisations sociales affectées au financement des retraites représentent e
 [^103]: 103 La CSG finance le système à hauteur de 20,6 Md€ mais uniquement pour sa fraction assise sur les revenus de remplacement et du capital. La part de CSG finançant les retraites n’est donc pas assise sur les revenus du travail. 104 Observatoire de l’impact du travail dissimulé sur les finances sociales (HCFiPS), réunion du 5 décembre 2024
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t219 pages=48 -->
 - **Titre** : Tableau n° 7 : poids des prélèvements affectés aux systèmes de retraite dans les principaux pays de la zone euro en 2022 (en points de PIB)
@@ -925,7 +902,6 @@ Ces allègements, qui ont été progressivement augmentés en France depuis le d
 [^106]: 106 Le Beitragsbemessungsgrenze (BBG), c'est-à-dire le plafond de cotisation sociale en Allemagne, représente historiquement environ 1,5 à 1,8 fois le salaire moyen brut en Allemagne. Il augmente chaque année en fonction de l’évolution du salaire moyen brut. 107 Le plafond de la sécurité sociale espagnole est fixé discrétionnairement par le gouvernement en fonction du montant du salaire minimum espagnol et de l’évolution des salaires dans le secteur privé. 108 Lorsque le salaire concerné est supérieur au plafond, une surcotisation d’équilibre technique de 0,35% au régime complémentaire s’applique à la totalité du salaire, y compris sa part inférieure au plafond, portant le taux de cotisations retraite global sous le plafond à 28,12 %. 109 Le plafond annuel de la sécurité sociale française est fixé, pour chaque année civile, à partir du plafond applicable au cours de l’année antérieure. Il tient compte de l’évolution moyenne estimée des salaires de l’année antérieure et d’une correction de l’estimation de l’évolution moyenne des salaires de l’année antérieure. Il ne peut être défini à une valeur inférieure à celle de l’année antérieure. 110 Ce taux s’applique sur la partie de la rémunération salariale comprise entre une et huit fois le plafond de la sécurité sociale. 111 Ce plafond (Massimale Retributivo) ne s’applique que pour les salariés affiliés à la sécurité sociale italienne après le 1er janvier 1996. 112 Cf. notamment Kramarz F., Philippon T. (2001), « The impact of differential payroll tax subsidies on minimum wage employment », Journal of Public Economics, 82(1), 115-146, ainsi que « Baisses de charges : stop ou encore ? », note du Conseil d’analyse économique, janvier 2019.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le coût de ces allégements pour l’ensemble des cotisations patronales est estimé à 75 Md€ en 2023, ce qui représente environ 2,8 points de PIB dont la charge a été transférée à l’État qui en finance la compensation à la sécurité sociale par d’autres ressources, notamment fiscales et budgétaires114. La baisse des cotisations sociales patronales spécifiquement retraite permise par le dispositif d’allégement général est chiffré à 20,4 Md€ pour le système de retraites, dont 13,2 Md€ pour le régime général et 7,2 Md€ pour les régimes complémentaires115. Sans ces allégements, le poids des cotisations sociales affectées au système de retraites en France serait supérieur de 0,86 point de PIB, et atteindrait près de 10,35 points de PIB.
 
@@ -956,7 +932,6 @@ Ce niveau de prélèvement sur l’emploi qualifié traduit le choix d’une soc
 [^118]: 118 La déductibilité dont bénéficient certains compléments de salaires (intéressement et participation, notamment) peut avoir pour effet de réduire marginalement l’assiette globale de ces cotisations sociales. 119 En Italie, une cotisation de 1 % est appliquée sur les revenus salariaux supérieurs au plafond, mais n’est pas spécifiquement affectée au financement du système de retraites. 120 37,3 % des cotisations sont non-créatrices de droits pour la part des rémunérations comprises entre 1 et 8 Pass. 121 37,3 % des cotisations sont non-créatrices de droits pour la part des rémunérations comprises entre 1 et 8 Pass.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Cette structure de financement, en réduisant le salaire net versé et en augmentant le coût du travail pour les activités à haute valeur ajoutée (industries de pointe, R&D, finance…) pourrait avoir pour effet à moyen-long terme de limiter la montée en gamme du système productif et nuire à la compétitivité hors-coût de l’économie française. C’est pour éviter cet effet que l’Italie a choisi en 1995 de ne pas prélever de cotisations sociales au-delà d’un niveau de salaire équivalent à trois plafonds annuels de sécurité sociale français. Cependant, à la différence des pays anglo-saxons, il n’existe quasiment aucune étude sur le cas français permettant de confirmer l’existence de cet effet122.
 
@@ -1003,7 +978,6 @@ L’ajustement des paramètres repose sur trois leviers :
 La présente partie propose une analyse des effets attendus sur l’emploi et la compétitivité de ces principaux leviers. Elle ne vise ni à déterminer quels leviers devraient être privilégiés, ni la façon dont ils devraient être mobilisés. Elle ne propose qu’une analyse partielle de ces leviers qui peuvent également affecter l’équité intra ou intergénérationnelle. Par ailleurs, chacun de ces leviers est analysé isolément, alors qu’une réforme pourrait combiner plusieurs leviers, compte tenu de leurs interactions, de la nécessité d’équilibrer le solde du système de retraites et de leurs effets sur les finances publiques. Enfin, les prévisions d’évolution du système de retraites restant incertaines à moyen terme, la plupart de nos pays partenaires ont mis en place des revues périodiques permettant d’actionner ces leviers pour que le système de retraites atteigne les objectifs qui lui sont assignés, notamment en termes d’équité.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les modalités de pilotage des systèmes de retraites en Europe
 
@@ -1048,7 +1022,6 @@ Comme exposé précédemment, le système de retraites est financé aux deux-tie
 [^129]: 129 Dans un système de comptes notionnels, les pensions sont calculées à partir des cotisations accumulées tout au long de la carrière. Une conversion en rente viagère est effectuée au moment de la liquidation de la pension grâce à un coefficient de transformation, qui varie selon l’âge de départ et l’espérance de vie. 130 Chaque année, l’Agence nationale des pensions suédoise compare les actifs du système (fonds de pension + cotisations attendues) avec ses engagements (pensions futures dues). Si le ratio actifs/engagements est inférieur à un, le mécanisme d’équilibre s'applique. Il a été mis en œuvre à trois reprises (2010, 2011 et 2014) depuis son entrée en vigueur en 2001. 131 Ce système interdit une baisse nominale des pensions sur une année donnée, mais organise le rattrapage d’une période économique défavorable par leur revalorisation les années suivantes. 132 Ce mécanisme consiste, entre 2023 et 2032, à constituer un fonds de réserve de 42 Md€ pour la sécurité sociale en augmentant de 0,6 point les cotisations sociales (0,5 pour les employeurs et 0,1 pour les salariés). À partir de 2033, ce fonds sera utilisé comme un système assurantiel en cas de déviation par rapport aux prévisions de dépenses du système de retraites figurant dans le rapport sur le vieillissement de la population (Ageing report) afin d’éviter une augmentation plus importante des cotisations. Cette réforme découle de la spécificité de la démographie espagnole, dont l’indice de fertilité est resté élevé plus longtemps et dont la baisse consécutive de la natalité a été plus accentuée que dans les autres pays européens.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Schématiquement, une hausse des cotisations sociales de l’employeur augmente l’écart entre le coût du travail pour l’employeur et le salaire net après impôt sur le revenu perçu par le salarié. L’augmentation du coût du travail induite a, à court terme, un impact négatif sur l’emploi et sur la compétitivité. Elle se répercute également en partie à la hausse sur les coûts de production et sur les prix à la consommation. Dans un second temps, les négociations salariales intègrent la hausse des prix à la consommation, ce qui conduit à une hausse des salaires, laquelle amplifie et alimente la hausse initiale des coûts et de prix de production. On parle alors de boucle prix-salaires133 qui augmente l’effet négatif sur l’emploi et la compétitivité. Ces effets s’atténuent progressivement. En effet, l’augmentation du chômage tempérant progressivement les demandes de hausses de salaires, la boucle prix-salaires est interrompue, ce qui évite l’apparition d’une spirale inflationniste, mais conduit à une perte de pouvoir d’achat des salariés et donc à une baisse de la consommation.
 
@@ -1081,7 +1054,6 @@ D’après le modèle Mésange, une hausse permanente de 1 point des cotisations
 [^135]: 135 Cf. le document de Travail de la DG Trésor Numéro 2017/04 (Mai 2017), " Le modèle macro économétrique Mésange : réestimation et nouveautés " 136 Le modèle Mésange est notamment utilisé en « variante » pour simuler l’impact macroéconomique de décisions de politique économique (hausses de prélèvements obligatoires ou de l’investissement public par exemple) ou de chocs exogènes (baisse des prix du pétrole par exemple). Le modèle permet ainsi d’analyser la manière dont une perturbation initiale sur une ou plusieurs variables exogènes (fiscalité, dépenses publiques, demande extérieure…) affecte au cours du temps l’évolution des différentes grandeurs macroéconomiques (PIB, consommation, exportations, emploi, salaires, prix à la consommation…) en variante par rapport à un scénario « normal » d’évolution spontanée sans perturbation. 137 Le coût nominal du travail est calculé en appliquant le déflateur de la valeur ajoutée marchande au coût réel du travail.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Les mécanismes économiques à l’œuvre dans l’hypothèse alternative d’une hausse équivalente des cotisations sociales salariales présentent une certaine forme de symétrie dans le cadre du modèle Mésange. À court terme, cette hausse dégraderait le revenu net des salariés (baisse de 1,25 % du salaire net) et pèserait donc sur la consommation des ménages. Au bout de deux ans, la consommation serait inférieure de 0,35 point et l’activité économique serait inférieure de 0,15 point. Dans ce contexte de moindre demande, l’emploi diminuerait (- 32 000 postes), alors que les prix et les exportations seraient quasiment inchangés.
 
@@ -1104,7 +1076,6 @@ Le modèle e-mod.fr utilisé par l’OFCE donne, dans le cas d’une hausse des 
 Les écarts avec le modèle Mésange proviennent d’hypothèses différentes sur le processus de formation des salaires. Contrairement à Mésange, le modèle e-mod.fr de l’OFCE suppose que les prélèvements obligatoires sur les salaires (notamment les cotisations sociales) sont neutres sur le chômage de long terme. Ainsi, dans le modèle e-mod.fr, une hausse des cotisations sociales employeurs pèse à court terme sur le coût du travail et la compétitivité mais, à long terme, la baisse de l’activité économique et la hausse du chômage tempèrent suffisamment les salaires pour estomper progressivement ces effets. Toujours dans le modèle e-mod.fr, la hausse des cotisations salariales a essentiellement un impact négatif sur le pouvoir d’achat des salariés et donc sur la demande. La baisse de l’activité économique et la hausse du chômage entraînent une modération des prix et des salaires favorables à la compétitivité.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Ces écarts de fonctionnement des modèles montrent à quel point ils sont sensibles à certaines hypothèses, notamment sur le fonctionnement du marché du travail : leurs résultats doivent donc être considérés avec prudence.
 
@@ -1137,7 +1108,6 @@ Au total, les différents modèles convergent sur les principaux effets d’une 
 Dans son rapport de février 2025, la Cour avait examiné deux leviers qui permettent de faire évoluer l’âge de départ à la retraite : l’âge d’ouverture des droits et la durée d’assurance requise pour une liquidation de la pension à taux plein. Les travaux économiques qui analysent le lien entre l’âge de départ à la retraite, l’emploi et la compétitivité de l’économie ne distinguent pas ces deux leviers et se concentrent sur l’évolution de l’âge effectif de départ à la retraite. Les analyses qui suivent se sont donc attachées à documenter les effets du recul de l’âge effectif de départ à la retraite constatés au cours des années 2010 sur l’emploi et la compétitivité.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 #### A - Un départ postérieur à l’âge d’ouverture des droits pour les plus modestes et les plus aisés
 
@@ -1184,7 +1154,6 @@ Note : les retraités sont classés par vingtile de pension croissant, de ceux �
 [^143]: 143 Dares, « Quels facteurs influencent la capacité des salariés à faire le même travail jusqu’à la retraite ? », 2023, 144 Le soutien social peut être apporté par le supérieur, les collègues, ou les instances représentatives de personnels. En revanche, les dispositifs de prévention mis en place par les entreprises et la consultation d’un médecin du travail sont moins susceptibles d’accroître la soutenabilité du travail, selon l’étude de la Dares. 145 Source : Patrick Aubert, « Mieux prendre en compte les personnes défavorisées dans les règles de retraite : quelles pistes pourrait-on envisager ? », Blog IPP, 2024. https://blog.ipp.eu/2024/10/25/mieux-prendre-en-compte-les-personnes-defavorisees-dans-les-regles-de-retraite-quelles-pistes-pourrait-on-envisager/ 146 Pour lesquels l’âge d’ouverture des droits était de 60 ans et l’âge d’annulation de la décote de 65 ans.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Enfin, parmi les personnes parties à la retraite entre 2018 et 2020, alors que 89 % des cadres qui prennent leur retraite à 65 ans ou plus sont en emploi l’année qui précède leur retraite, ce n’est le cas que de 25 % des employés qualifiés et de 35 % des ouvriers non qualifiés.
 
@@ -1221,7 +1190,6 @@ Dès lors, les personnes ayant le plus de difficultés de santé ont été celle
 [^148]: 148 Éliette Castelain, 2023. 149 Ben Halima M.A., Ciriez C., Koubi M., Skalli A, Âge légal de départ en retraite et absences maladie : quels effets du passage à 62 ans en 2010 ?, Centre d’études de l’emploi et du travail, 2023. https://ceet.cnam.fr/publications/connaissance-de-l-emploi/age-legal-de-depart-en-retraite-et-absences-maladie-quels-effets-du-passage-a-62-ans-en-2010--1394102.kjsp 150 Rabaté et Rochut, 2020. 151 Depuis le 1er janvier 2021, l’assuré qui a atteint l’âge minimal de la retraite et bénéficie de sa pension ne peut plus bénéficier des indemnités journalières maladie que dans la limite de soixante jours, consécutifs ou non, pendant toute la durée de versement de sa pension. Cette restriction a significativement diminué la dépense d’indemnisation des plus de 60 ans au titre des arrêts maladie (12,6 M€ en 2023).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### 3 - Après 55 ans, les femmes également plus fréquemment ni en emploi, ni en retraite
 
@@ -1256,7 +1224,6 @@ Si la progression salariale avant 55 ans est une tendance commune à de nombreux
 [^157]: 157 Yves Dubois et Malik Koubi, 2017. 158 D’après données Insee. Aurélie Delaporte, « En 2022, le salaire horaire brut moyen varie du simple au double entre les employés et les cadres », Insee, 2025. https://www.insee.fr/fr/statistiques/8382421
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Graphique n° 20 : estimation des salaires annuels bruts des hommes en fonction de l'âge et de la classe sociale
 
@@ -1285,7 +1252,6 @@ En France, les pensions sont revalorisées en fonction de l’inflation164 depui
 [^160]: 160 Les salariés les plus âgés pourraient être moins productifs du fait de l’obsolescence de leurs compétences ou d’une diminution des capacités physiologiques ou psychiques. Sur ce dernier point, il a été notamment été relevé que la baisse de ces capacités avec l’âge n’est pas uniforme et est fortement influencée par les conditions de travail cumulées tout au long de la vie professionnelle et qu’en réponse aux éventuelles limitations liées à l’âge, les travailleurs âgés développent des stratégies adaptatives basées sur leur expérience, leur permettant de maintenir leur performance et leur efficacité. Voir notamment Volkoff, Molinié et Jolivet, « Efficaces à tout âge ? Vieillissement démographique et activités de travail », Centre d'Études de l'Emploi, 2000, cité par Patrick Aubert, Bruno Crépon, « La productivité des salariés âgés : une tentative d'estimation », Économie et statistique, 2003. https://www.persee.fr/doc/estat_0336-1454_2003_num_368_1_7300 . 161 Steven G. Allen, « Demand for older workers: What do we know? What do we need to learn? », The Journal of the Economics of Ageing, 2023. https://doi.org/10.1016/j.jeoa.2022.100414 162 Pour une synthèse de ces études, voir Allen (2023). 163 Aubert et Crépon (2003). 164 L’art. L161-25 du code de la sécurité sociale dispose que « la revalorisation annuelle des montants de prestations […] est effectuée sur la base d'un coefficient égal à l'évolution de la moyenne annuelle des prix à la consommation, hors tabac, calculée sur les douze derniers indices mensuels de ces prix publiés par l'Insee l'avant-dernier mois qui précède la date de revalorisation des prestations concernées. Si ce coefficient est inférieur à un, il est porté à cette valeur. » 165 La croissance potentielle à l’horizon de moyen terme, HCFP, juillet 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 #### A - Un très faible impact négatif sur l’emploi d’une sous-indexation des pensions par rapport à l’inflation
 
@@ -1320,7 +1286,6 @@ Cependant, une valorisation des pensions de retraite sur les salaires peut entra
 [^172]: 172 Le taux de pauvreté mesure la proportion de personnes âgées de plus de 65 ans dont le revenu est inférieur à 60 % du revenu médian national. 173 Toutefois, cette moyenne nationale est affectée par la situation des retraités dans les anciens Länder de l’Est, dans lesquels la pension moyenne est sensiblement plus faible et le taux de pauvreté des retraités plus élevé que dans les Länder de l’Ouest. 174 Part de la population de plus de 65 ans comparée à la population de 20 à 64 ans. 175 IPP, Didier Blanchet, Retraites – quelles règles d’indexation dans un régime en annuités ?, avril 2024. 176 Une indexation des pensions sur les prix rend la situation financière du système de retraites fortement dépendante du rythme de la croissance économique, passée et à venir. En effet, l’évolution du rapport entre la pension moyenne des retraités et le revenu d’activité moyen dépend de l’écart – cumulé sur plusieurs années – entre le taux de croissance des prix et le taux de croissance des revenus d’activité. Cet écart évolue en fonction de la productivité du travail. Plus la productivité est faible, et plus la part des dépenses de retraite dans le PIB sera importante. 177 Le salaire moyen par tête a évolué 0,7 point de pourcentage au-dessus de l’inflation en moyenne ces 20 dernières années.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Tel est en particulier le choix qui a été fait par l’Allemagne avec une indexation sur les salaires moyens, nets des cotisations retraites, ajustée par un facteur de soutenabilité (Nachhalitgkeitsfaktor). Celui-ci permet de tenir compte de l’évolution de la démographie : lorsque le nombre de retraités par rapport aux cotisants augmente, le taux d’indexation diminue178. Par ailleurs, dans la plupart des pays qui ont opté pour cette solution, des mécanismes ont été mis en place qui interdisent de diminuer les pensions sur une année donnée. Ainsi, en Allemagne, la clause de protection (Schutzklausel) prévoit que, si l’application du coefficient correcteur de soutenabilité implique une baisse des pensions, celle-ci est lissée par une moindre revalorisation les années suivantes.
 

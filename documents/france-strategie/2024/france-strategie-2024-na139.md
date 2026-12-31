@@ -88,7 +88,6 @@ Lecture : en 2023, 47,5 % des achats de voitures particulières neuves étaient 
 [^0]: 0 %
 
 <!-- p. 2 -->
-<!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
 
 # INTRODUCTION
 
@@ -241,7 +240,6 @@ https://www.primealaconversion.gouv.fr/dboneco/accueil/media/documents/PAC_VP.pd
 ## https://www.dumas.ccsd.cnrs.fr/dumas-04079587v1
 
 <!-- p. 4 -->
-<!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
 
 en compte l’empreinte carbone liée à la production des véhicules électriques a mené à l’introduction d’un score environnemental15 depuis début 2024, conduisant à exclure les véhicules dont les principales composantes (batteries) sont produites en dehors de l’Europe16. Si une condition de poids est également appliquée depuis début 2023 (à 2,4 tonnes), celle-ci demeure symbolique car le prix élevé des véhicules de ce type les exclut de facto du dispositif.
 
@@ -339,7 +337,6 @@ https://www.eea.europa.eu/data-and-maps/figures/water-exploitation-index-plus-we
 #### https://www.journals.openedition.org/developpementdurable/11463
 
 <!-- p. 6 -->
-<!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
 
 ### Encadré 1 — Arbitrages des ménages pour l’acquisition d’un véhicule électrique : présentation des cas-types et principales hypothèses de calcul
 
@@ -433,7 +430,6 @@ https://www.avere-france.org/publication/barometre-fevrier-2024-40-002-vehicules
 https://www.lemonde.fr/economie/article/2023/12/10/les-kei-cars-japonaises-avenir-potentiel-de-la-petite-voiture-en-europe_6204964_3234.html
 
 <!-- p. 8 -->
-<!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
 
 ### Encadré 2 — Cas-types : véhicules d’occasion
 
@@ -508,7 +504,6 @@ https://www.rte-france.com/actualites/bilan-electrique-2022
 9 FRANCE STRATÉGIE www.strategie.gouv.fr
 
 <!-- p. 10 -->
-<!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
 
 ### Encadré 3 — SUV : cas-types, ménages supérieurs
 
@@ -666,7 +661,6 @@ Lecture : en 2023, la part des véhicules électriques parmi les nouvelles immat
 ##### Source : European Alternative Fuels Observatory
 
 <!-- p. 12 -->
-<!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
 
 En 2024, plusieurs pays ont mis fin aux subventions pour soutenir l’achat de véhicules propres — c’est notamment le cas de l’Allemagne, de la Croatie et de la Finlande —, quand d’autres, comme la Roumanie ou l’Espagne, les ont diminuées.
 
@@ -911,7 +905,6 @@ La part de marché des véhicules électriques, quant à elle, a crû de 1,9 % e
 \63. Il convient de noter que les niveaux des émissions de CO2 présentés dans le tableau 3 sont distincts des émissions de CO2 illustrées dans la figure 9 car l’unité diffère : les émissions provenant d’Eurostat sont exprimées en WLTP et celles présentées dans les tableaux 3 et 4 sont estimées en NEDC par l’IPP, à partir des données AAA Data transmises par l’Ademe. Ces deux sources de données sont proches de la base RSVERO du SDES. Bien que les tendances entre les deux bases soient similaires, une comparaison des niveaux n’est pas pertinente.
 
 <!-- p. 14 -->
-<!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
 
 <!-- tableau id=p014-t110 pages=14 -->
 - **Titre** : Tableau 4 − Exercice contrefactuel : le malus à 0 en France mais le bonus est conservé en l’état
@@ -1008,7 +1001,6 @@ https://www.banque-france.fr/fr/publications-et-statistiques/statistiques/taux-i
 https://www.ecologie.gouv.fr/sites/default/files/thema_essentiel_21_prime_a_la_conversion_2021_septembre_2022.pdf une hausse du recours de 10 points de pourcentage à la PAC serait associée à une hausse moyenne de la part de marché des véhicules électriques de 0,8 %. Il faut cepen-dant rappeler que le périmètre de cette analyse est
 
 <!-- p. 16 -->
-<!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
 
 ## CONCLUSION
 

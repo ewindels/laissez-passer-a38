@@ -94,7 +94,6 @@ La contrôleure budgétaire et comptable ministérielle a émis des avis favorab
 Afin de faire face à cette annulation, un surgel significatif a dû être réalisé, en complément de la réserve de précaution de début d’année. Sur les crédits ainsi gelés, 50,89 M€ en AE et CP ont été annulés, représentant 4,2 % des crédits de titre 2 programmés en LFI et 5,2 % en hors titre 2. Les annulations ont été répercutées en fonction du poids des BOP respectifs, selon les mêmes règles utilisées, pour ce qui concerne les crédits hors titre 2, pour le calcul de la réserve de précaution. Le BOP du SGDSN a ainsi été celui qui a connu le plus d’annulation de crédits (avec -9 %). Un dégel, suivi d’un virement entre programmes de la mission, ont dû être opérés afin de faire face à l’impasse dans laquelle se trouvait le financement de l’autorité de régulation de la communication audiovisuelle et numérique (ARCOM). Les autres insuffisances pressenties en fin de gestion sur les crédits de titre 2 hors CAS Pensions ont été couvertes par des ouvertures en loi de finances de fin de gestion.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Il apparaît ainsi un fort décalage entre la volonté exprimée par le vote du Parlement en LFI et l’exécution finale des crédits, compte tenu de l’annulation intervenue dès le début d’année, en raison d’un contexte budgétaire plus dégradé que prévu.
 
@@ -131,7 +130,6 @@ En 2024, l’architecture budgétaire interne comporte huit budgets opérationne
 [^1]: 1 - Sept autorités administratives indépendantes : le Défenseur des droits, la commission nationale de l’informatique et des libertés (CNIL), le contrôleur général des lieux de privation de liberté (CGLPL), la commission d’accès aux documents administratifs (CADA), la commission nationale de contrôle des techniques de renseignement (CNCTR), la commission du secret de la défense nationale (CSDN) et la Haute autorité pour la transparence de la vie publique (HATVP) - Une autorité publique indépendante, l’autorité de régulation de la communication audiovisuelle et numérique (ARCOM), - Deux instances de consultations, le comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE), la commission nationale consultative des droits de l’homme (CNCDH).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 La mission connaît des évolutions de périmètre régulières et importantes comme en témoignent les transferts entrants ou sortants observés les trois dernières années. Les évolutions de crédits en AE et CP connaissent des dynamiques diverses d’une année sur l’autre avec ces ajustements de périmètre, pour la plupart portés par le programme 129.
 
@@ -226,7 +224,6 @@ La dynamique est essentiellement portée en volume par le programme 129 (+ 103 M
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### B - Une évolution de périmètre notable qui se conjugue avec des mesures nouvelles importantes
 
@@ -260,7 +257,6 @@ Le programme 308 n’a pas fait l’objet de modification de périmètre.
 [^2]: 2 Décret n° 2021-1775 du 24 décembre 2021 relatif à la délégation interministérielle à l'encadrement supérieur de l'État, aux délégués ministériels à l'encadrement supérieur et au comité de pilotage stratégique de l'encadrement supérieur de l'État
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 <!-- tableau id=p015-t138 pages=15 -->
 - **Titre** : Tableau n° 3 :  LFI 2024 : détail des mesures nouvelles
@@ -299,7 +295,6 @@ Cette budgétisation en LFI 2024 est à mettre en perspective avec l’exécutio
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### C - Une programmation fortement affectée par le décret d’annulation de crédits du 21 février 2024
 
@@ -342,7 +337,6 @@ S’agissant du programme 308, elle a considéré que la soutenabilité de la pr
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 (*) hors reports vers 1
 
@@ -355,7 +349,6 @@ Taux de consommation 94,7% 92,5% 98,7% 97,9% 95,2% 93,2%
 Source : Cour des comptes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### A - Un surgel significatif pour faire face à l’annulation des crédits de février 2024
 
@@ -390,7 +383,6 @@ En début d’année 2024, des mises en réserve ont été réalisées selon deu
 [^3]: 3 Circulaire relative au lancement de la gestion budgétaire 2024 et mise en place de la réserve de précaution
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 Après le décret d’annulation de février 2024, les mesures de régulation ont conduit à un surgel complémentaire conséquent sur les deux programmes. Sur les crédits ainsi gelés, 50, 9 M€ en AE et CP ont été annulés, représentant 4.2 % des crédits de titre 2 programmés en LFI et 5,2 % en hors titre 2.
 
@@ -419,7 +411,6 @@ La situation des crédits restant sur la mission est contrastée selon le progra
 [^4]: 4 Les dépenses de personnel de l’ARCOM étant financées par le versement de crédits en titre 6, du fait de son statut d’autorité publique indépendante.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Un reliquat de réserve de précaution a été préservé sur le titre 2 des deux programmes et sur les seuls crédits hors titre 2 pour le programme 129.
 
@@ -440,7 +431,6 @@ Les reports des crédits budgétaires hors fonds de concours et attribution de p
 [^5]: 5 Cette clé de répartition a été arbitrée en réunion interministérielle en 2007. 6 L’article 176 de la LFI 2024 prévoyait que le programme 129 figure parmi les 43 programmes pour lesquels les crédits de paiement disponibles à la fin de l'année 2023 pouvaient être reportés en 2024, au-delà de la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Malgré la baisse globale des crédits reportés hors fonds de concours et attributions de produits, le report des autorisations d’engagement affectées non engagées (AEANE) a été plus significatif en 2024, en vue d’opérations immobilières au bénéficie du BOP soutien et du SGDSN (11,5 M€ contre 2,04 M en 2023).
 
@@ -459,7 +449,6 @@ Le programme 129 a été un des huit programmes concernés par le décret du 4 f
 [^7]: 7 La mission comprend un nombre important de fonds de concours, ce qui est cohérent d’une part avec ses missions de coordination de l’action du gouvernement et d’autre part avec la présence d’acteurs éligibles au plan d’investissement d’avenir. 8 Ces annulations ont pour objet de rectifier des erreurs de comptabilisation des recettes de fonds de concours et d'attributions de produits constatées postérieurement au rattachement des crédits. Les écritures rectificatives portant réduction ou annulation de recettes qui s'ensuivent entraînent alors la constatation d'un rattachement excédentaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### III - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -530,7 +519,6 @@ LFI (AE) LFI (CP) Exécution (AE) Exécution (CP)
 Source : Cour des comptes
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### les dépenses 2020-2024 de la mission par titre (CP, en M€)
 
@@ -571,7 +559,6 @@ Au-delà des variations de périmètre, tels que le financement de la présidenc
 Des évolutions, plus modestes en valeur relative, affectent également les moyens donnés à de nouvelles instances de planification et de coordination, tels que le secrétariat général à la planification écologique (SGPE) ou la DIESE, ou aux autorités administratives ou publiques indépendantes (AAI et API), qui doivent assumer un nombre croissant de missions confiées par le législateur national ou l’Union européenne.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### A - Des dépenses de personnel marquées par une sous-exécution
 
@@ -632,7 +619,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 En LFI 2024, le plafond d’emplois du programme 129 s’élevait à 3 173 ETPT, en hausse de 146 ETPT par rapport au plafond de la LFI 2023 et de 301,5 ETPT par rapport au plafond de la LFI 2022.
 
@@ -651,7 +637,6 @@ Cette sous-exécution est constatée sur les deux programmes. La sous-consommati
 Le schéma d’emploi à l’échelle de la mission avait été arbitré à +159 ETP et révisé à la baisse suite aux annulations de crédits de 2024 (+ 103). La sous-réalisation globale cache une situation différenciée entre un programme 129 en sous-exécution importante et un programme 308 qui sur-réalise le schéma prévu en raison du comblement de postes vacants en fin d’année.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t185 pages=26 -->
 - **Titre** : Tableau n° 9 :  schéma d’emploi 2024 de la mission (périmètre courant, en ETP)
@@ -693,7 +678,6 @@ Sur la totalité de la mission, la consommation des crédits de titre 2 s’él�
 La consommation des crédits de titre 2 du programme 129 s’élève, au 31 décembre 2024, à 284,1 M€, dont 251,7 M€ de crédits hors CAS et 32,4 M€ de CAS Pensions. L’écart entre la LFI 2024 et l’exécution est de 9,2 M€, dont 6,4 M€ de crédits hors CAS Pensions et 2,8 M€ de crédits CAS.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Ce solde s’explique principalement par les efforts fournis pour réduire le schéma d’emploi du programme et décaler des recrutements, dans un contexte budgétaire contraint. Comme pour le plafond d’emplois, le changement de gouvernement au dernier trimestre 2024 a aussi contribué à une exécution réelle moins importante qu’anticipée lors de l’élaboration du schéma de fin de gestion, en septembre 2024.
 
@@ -727,7 +711,6 @@ Les facteurs principaux d’évolution des dépenses T2 hors CAS sont principale
 Les montants des mesures générales diminuent notablement (passant de 4 M€ à 1,6 M€), alors que le montant des évolutions des mesures catégorielles par rapport à 2023 reste stable. Si, à l’origine, les mesures statutaires et indemnitaires s’équilibraient, la prévision actualisée 2024 montre des mesures essentiellement d’ordre indemnitaire, liées notamment à la mise en œuvre du nouveau référentiel numérique. On observe par ailleurs une augmentation importante de la catégorie « autres variations de dépenses », qui passe de -0,2 à 8 M€. Ce montant correspond essentiellement à des dépenses exceptionnelles de l’année 2024 liées au changement de gouvernement (1,6 M€) et aux primes et astreintes versées au titre des JOP (1,9 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le GVT solde, estimé à 3,1 M€, traduit l’augmentation de la masse indiciaire des agents présents sur les deux dernières années consécutives et le coût moyen plus élevé des agents entrants par rapport à celui des agents sortants.
 
@@ -760,7 +743,6 @@ Concernant les autres dépenses de fonctionnement du programme 129, malgré une 
 [^9]: 9 En 2021, la consommation des crédits de fonctionnement s’élevait à 390,2 M€. 10 Les dépenses hors titre 2 s’élèvent à 671,12 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Le responsable du programme 129 s’attache toutefois à réduire, dans la mesure du possible, les dépenses de fonctionnement en misant sur :
 
@@ -789,7 +771,6 @@ En ce qui concerne le programme 308, la consommation reste stable par rapport à
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Source : Chorus
 
@@ -806,7 +787,6 @@ Avec un taux de 56 % par rapport au total des dépenses immobilières de fonctio
 [^11]: 11 En 2019, la Cour notait dans ses observations définitives relatives à l’opération Ségur-Fontenoy : « D’un point de vue comptable, le montage juridique a permis à l’État de ne pas enregistrer l’investissement dans la dette de l’État, au sens des traités européens. Celui-ci est remboursé plus tard à la livraison des bâtiments et lissé dans des loyers. » 12 Les loyers sont indexés sur l’indice des loyers des activités tertiaires (ILAT), indice positif depuis 2021. 13 Une convention d’utilisation des locaux sert de base au remboursement.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t138 pages=31 -->
 - **Titre** : Tableau n° 14 :  évolution des dépenses immobilières de fonctionnement (en M€)
@@ -836,7 +816,6 @@ Avec un taux de 56 % par rapport au total des dépenses immobilières de fonctio
 Les crédits d’investissement ouverts en loi de finances initiale pour 2024 représentaient 148,3 M€ en autorisations d’engagement (en baisse de 7,9 %) et 150,2 M€ en crédits de paiement (en hausse de 13,5 %).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t138 pages=32 -->
 - **Titre** : Tableau n° 15 :  évolution des dépenses d’investissement de la mission
@@ -863,7 +842,6 @@ Les crédits d’investissement du programme financent également la subvention 
 [^14]: 14 92,23 M€ ont été transférés en 2024 (contre 103,49 M€ prévus en LFI). 15 3,5 M€ ont d’ores et déjà été affectés pour ce projet qui s’inscrit dans la durée avec un plan d’investissement de rénovation énergétique des bâtiments historiques sur la période 2024-2027.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 En 2024, les seules dépenses d’investissement du programme 308 s’élèvent à 40 607 € en AE et concernent des dépenses informatiques de la CNIL. L’écart avec la LFI s’explique notamment par une dépense programmée pour l’achat d’un serveur destiné à la réalisation de travaux importants portant sur l’intelligence artificielle, dépense qui sera reportée.
 
@@ -892,7 +870,6 @@ La principale augmentation concerne la coordination de la sécurité et de la d�
 [^16]: 16 Le budget prévisionnel de l’opération a été estimé à 13 M€ et le versement nécessaire à la réalisation de la convention avec l’OPPIC a été effectué.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Par ailleurs, les crédits d’intervention de la MILDECA excèdent de 6,2 M€ les crédits programmés (17,1 M€ exécutés). Ces dépenses, majoritairement exécutées par les préfectures, servent au versement de subventions à des associations qui mettent en œuvre des actions de formation, de sensibilisation et de prévention. S’ajoutent les dépenses liées à l’action internationale, par le biais de contributions à l’organisation des Nations unies contre la drogue et le crime (ONUDC), et enfin les actions formalisées par des conventions destinées à financer des travaux menés sur les addictions, en collaboration avec des ministères partenaires.
 
@@ -921,7 +898,6 @@ Le volume des restes à payer de la mission diminue de 15 % entre 2023 et 2024, 
 Cette évolution est portée par le programme 129 dont les restes à payer sont en baisse de 21 % par rapport à 2023 (soit 49,2 M€). Cette amélioration est notamment due au paiement d’une année de loyer (et charges afférentes) du bâtiment Ségur-Fontenoy ainsi qu’à l’action menée depuis septembre 2024 sur la consommation des crédits de paiements des engagements juridiques les plus importants (principalement pour le réseau interministériel de l’État). Le solde correspond essentiellement à des reports relatifs au fonctionnement des services ou à la maintenance corrective d’équipement ainsi qu’à plusieurs engagements immobiliers et à des conventions pluriannuelles de recherche ou d’investissements. Ces conventions concernent notamment la MILDECA qui, en échelonnant ses paiements, peut maintenir un niveau de financement nécessaire à la mise en œuvre de la politique de lutte contre les politiques addictives17.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Sur le programme 308, le montant des restes à payer au 31 décembre 2024 est de 4,3 M€, en hausse de 63 % par rapport à 2023 (1,7 M€).
 
@@ -946,7 +922,6 @@ Le montant des autorisations d’engagement non engagées (AENE) disponibles s�
 [^17]: 17 Du fait de l’augmentation de ces conventions pluriannuelles ces trois derniers exercices, les restes à payer de la Mildeca sont en légère hausse en 2024.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t138 pages=36 -->
 - **Titre** : Tableau n° 19 :  Évolution des AENE
@@ -989,7 +964,6 @@ L’événement a également mobilisé les équipes de l’ANSSI dont la mission
 [^19]: 19 Il s’agit du coût communiqué par le responsable de programme, auquel s’ajoutent des dépenses de titre 2 et de titre 6 non comptabilisées à cet effet.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 De plus, le service de vigilance et de protection contre les ingérences numériques étrangères (VIGINUM) a été particulièrement sollicité pendant la période des JOP. Pour lutter contre les campagnes de de manipulation de l’information organisées par des pays étranger, le service a ainsi poursuivi sa montée en puissance. Doté de 3 M€ en 2023 et de 45 agents, ce service a élevé son niveau d’expertise technique en élargissant ses partenariats stratégiques.
 
@@ -1038,7 +1012,6 @@ En 2024, la LFI autorise un plafond d’emplois de 1 283 ETPT. Le schéma d’em
 Les dépenses de titre 2 évoluent constamment à la hausse depuis 2021, du fait de l’augmentation des effectifs. En montant, les dépenses de masse salariale sont ainsi passées de 78,9 M€ en 2021 à 109,8 M€ en 2024, soit une hausse de 39 % sur la période. Le taux d’exécution des crédits de titre 2 était de l’ordre de 91 % en 2021, mais il s’est nettement amélioré, pour atteindre 99 % en 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t152 pages=40 -->
 - **Titre** : Tableau n° 21 :  évolution des crédits de titre 2 du SGDSN en programmation et exécution
@@ -1161,7 +1134,6 @@ Les missions des différents opérateurs n’ont pas évolué en 2024.
 En 2024, le nombre d’emplois rémunérés sous plafond de l’INSP a été programmé à 455, soit un de plus qu’en LFI 2023. L’exécution avait été seulement de 443, du fait de la difficulté à recruter les enseignants-chercheurs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les plafonds d’emplois de l’IHEDN et de l’OFDT n’ont pas évolué entre les LFI 2023 et 2024. La sous-exécution 2023 du plafond de l’OFDT était due à un taux de rotation important (avec notamment six départs) et des procédures de recrutement longues.
 
@@ -1192,7 +1164,6 @@ Concernant le programme 129, trois indicateurs transversaux de l’objectif « O
 [^21]: 21 Circulaire du 13 avril 2023 du ministre délégué chargé des comptes publics, relative à la préparation des volets « performance » des projets annuels de performance du projet de loi de finances pour 2024. 22 Il s’agit des indicateurs : efficience bureautique, efficience de la gestion des ressources humaines, respect de l’obligation d’emploi des personnes handicapées. 23 Il s’agit des taux d’écart calendaires et budgétaires agrégés pour les projets immobiliers et informatiques. 24 Surface utile nette.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Concernant le programme 308, les trois mêmes indicateurs transversaux, ainsi que le sous-indicateur ratio SUN/poste de travail de l’ARCOM, sont supprimés. Des intitulés sont par ailleurs modifiés. Pour la HATVP, l’indicateur « Délai moyen de traitement des demandes d’avis portant sur la conversion professionnelle des responsables et agents publics » est devenu « Délai moyen de traitement des demandes d’avis portant sur le départ dans le secteur privé des responsables et agents publics ». Pour le CCNE, l’indicateur « Délai moyen d’instruction des dossiers du CCNE » a été ajusté en « Délai moyen d’instruction des dossiers dont le CCNE est saisi en application de l’article R. 1412-4 du code de la santé publique ». Ces deux modifications n’entraînent pas de changement dans le calcul de la cible. Pour la CNCTR, l’indicateur « Nombre de contrôles a posteriori sur pièces et sur place » a fait l’objet d’une précision destinée à inclure les contrôles dématérialisés réalisés à distance. Il est devenu « Nombre de contrôles a posteriori réalisés annuellement », modification qui pourrait entraîner une modification de périmètre à terme. Enfin, les deux objectifs « Renforcer l’efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs » et « Protéger les œuvres et objets à l’égard des atteintes aux droits d’auteur » ont été transférés du jaune AAI-API. L’ARCOM se trouve ainsi dotée d’un nouvel indicateur assorti de trois sous-indicateurs pour l’objectif 1 et trois nouveaux indicateurs pour l’objectif 225.
 
@@ -1237,7 +1208,6 @@ Pour la mission DAG, il est toutefois difficile de corréler le montant de la do
 ## Annexe
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

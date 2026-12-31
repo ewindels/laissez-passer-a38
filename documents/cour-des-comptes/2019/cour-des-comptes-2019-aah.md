@@ -60,7 +60,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - II - Un élargissement de la notion de handicap qui se heurte au besoin de critères objectifs pour fonder les décisions administratives — p. 54
@@ -128,7 +127,6 @@ La publication d’un rapport public est nécessairement précédée par la comm
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs.
 
@@ -211,7 +209,6 @@ Le nombre d’allocataires de l’AAH-2 a ainsi été multiplié par deux depuis
 La Cour des comptes a déjà consacré plusieurs publications à l’AAH depuis 2005, mais elle n’avait pas encore dressé un tableau d’ensemble de cette allocation. Le présent rapport élargit et complète ces travaux et analyse la conception d’ensemble de l’AAH, ses modalités concrètes d’attribution et sa gestion.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### La notion de handicap a considérablement évolué depuis le début des années 2000
 
@@ -248,7 +245,6 @@ En 2005, la nouvelle loi d’orientation sur le handicap a revu les conditions d
 En 2017, les MDPH ont été saisies de 4,5 millions de demandes diverses et ont préparé 550 000 décisions relatives à l’AAH, les autres concernant la prestation de compensation du handicap (PCH), les cartes d’invalidité, les reconnaissances de situation de travailleur handicapé, etc. Cette activité augmente régulièrement. Dans le même temps, il est demandé aux MDPH de respecter des délais de réponse inférieurs à trois mois. Pour faire face à cette double contrainte, les MDPH ont « industrialisé » leur processus de décision. Elles ont mis en place un mode d’examen des demandes marqué par un impératif de rapidité et de fluidité qui a des conséquences sur les conditions d’instruction des demandes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les CDAPH valident ainsi sans examen en séance 95 % à 98 % des pré-décisions établies par les équipes des MDPH et la présence de l’État au sein de ces commissions n’a plus aucune portée concrète. En moyenne, une CDAPH valide environ 1 100 décisions par réunion.
 
@@ -271,7 +267,6 @@ Alors que les départements sont les chefs de file de la politique du handicap, 
 L’État s’efforce néanmoins de piloter le dispositif de l’AAH au niveau national en produisant les textes de référence ou en précisant certaines notions comme celle de « restriction durable et substantielle d’accès à l’emploi » qui conditionne l’octroi de l’AAH-2. Cependant, ce pilotage s’avère inopérant en l’absence de présence locale forte et l’État observe la croissance rapide du nombre d’allocataires de l’AAH, en particulier de l’AAH-2, avec un relatif fatalisme. Il finance ainsi une dépense sur laquelle son droit de regard est très limité, voire inexistant, alors qu’elle augmente de 400 M€ tous les ans. Les départements et associations de personnes handicapées ne sont pas directement concernés par la dimension budgétaire du dispositif dans son ensemble et par la croissance annuelle rapide de son coût. En matière d’AAH, aucun acteur ne semble être le gardien de la juste utilisation des deniers publics et de l’équité territoriale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Des réformes paraissent indispensables
 
@@ -304,7 +299,6 @@ Quelles que soient les orientations prises, la Cour identifie les recommandation
 [^3]: 3 Les recommandations sont classées ici selon deux thèmes. Leur numérotation correspond à leur ordre d’apparition dans le rapport.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 À destination du ministère chargé des affaires sociales :
 
@@ -339,7 +333,6 @@ L’AAH a été conçue dès l’origine comme une prestation d’aide sociale, 
 [^4]: 4 Article 1er de la loi du 30 juin 1975. À l’occasion de la présentation du projet de loi, le secrétaire d’État auprès de la ministre de la santé indiquait que « la dignité de tout homme dépend de son degré d’autonomie, et l’autonomie suppose des ressources suffisantes » (séance à l’Assemblée nationale du 13 décembre 1974). La création de l’AAH donne aussi une traduction concrète aux principes posés dans le préambule de la Constitution de 1946 : « Tout être humain qui, en raison de son âge, de son état physique ou mental, de la situation économique, se trouve dans l'incapacité de travailler a le droit d'obtenir de la collectivité des moyens convenables d'existence ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Son introduction a profondément modifié l’équilibre de la protection sociale. Jusqu’alors, dans un contexte économique de croissance et de plein emploi, la logique assurantielle des pensions d’invalidité prévalait. Grâce aux cotisations versées à la sécurité sociale par les assurés sociaux et leurs employeurs, étaient compensées les pertes de revenu liées à des incapacités physiques.
 
@@ -370,7 +363,6 @@ Plusieurs études et rapports ont été consacrés à l’AAH, en tout ou partie
 [^6]: 6 Le montant de référence mensuel de l’AAH sera ainsi passé de 600 € en 2005 à 900 € fin 2019 (hors compléments de revenus éventuels). 7 Parmi les rapports de l’inspection générale des affaires sociales (IGAS) et de l’inspection générale des finances (IGF), le plus complet est le rapport d’audit de modernisation relatif à l’AAH, remis en avril 2006. Il dresse cependant un état des lieux sur la période antérieure à loi de 2005. On peut également citer le rapport et le plan d’action de juillet 2013, consacrés à l’« amélioration du dispositif de l’AAH » et au « pilotage de l’AAH » : la plupart des actions préconisées – dont beaucoup ont été mises en œuvre – étaient plutôt d’ordre technique et ne concernaient pas l’organisation ou la gouvernance de l’AAH. Un rapport parlementaire des sénateurs Albéric de Montgolfier, Auguste Cazalet et Paul Blanc a traité de l’évaluation des coûts de l’AAH (octobre 2010). Un ensemble de rapports au Premier ministre a enfin abordé l’AAH à travers des problématiques particulières : en 2009, la mission dirigée par le docteur Michel Busnel étudiait par exemple la question de l’employabilité des personnes handicapées.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La Cour des comptes a déjà consacré plusieurs publications à l’AAH depuis 2005, mais elle n’avait pas encore dressé un tableau d’ensemble de cette allocation.
 
@@ -417,7 +409,6 @@ Créée en 1975, l’allocation aux adultes handicapés (AAH) partage avec les a
 Le fait que l’AAH soit antérieure, et spécifiquement destinée aux personnes handicapées explique en partie ses différences avec le RSA, notamment son montant significativement plus élevé que celui de ce revenu. Mais cela est aussi porteur d’ambiguïtés quant à la nature et aux objectifs de l’AAH, entre soutien au revenu, compensation du handicap ou plus indirectement, compensation de difficultés à percevoir des revenus d’activité.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### I - L’ambiguïté d’un minimum social, également outil de la politique du handicap
 
@@ -454,7 +445,6 @@ Selon un mécanisme commun à l’ensemble des minima sociaux, l’AAH permet de
 La qualité d’allocataire de l’AAH emporte également des conséquences fiscales et sociales : l’exonération de la taxe d’habitation, de la taxe foncière sur les propriétés bâties et de la contribution à l’audiovisuel public, la non-imposabilité ou ½ part fiscale supplémentaire selon les situations ; l’affiliation gratuite au régime d’assurance maladie et maternité ; la réduction spécifique de la facture téléphonique en cas d’abonnement à un service téléphonique fixe.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Conjugalisation, familialisation, individualisation : quelle logique ?
 
@@ -492,7 +482,6 @@ Créés au même moment en 1974, le minimum vieillesse et l’AAH ont été dès
 Comme l’illustre le graphique ci-après, la différence entre les montants respectifs du RMI/RSA et de l’AAH était, en valeur absolue, de 175 € en 2005 et de 309 € fin 2018. Avec la revalorisation intervenue en 2019, c’est une différence de près de 350 € qui existe entre le RSA et l’AAH.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : montants plafonds comparés du RMI/RSA et de l’AAH pour une personne seule
 
@@ -521,7 +510,6 @@ Dans un rapport de 2018, le Sénat a constaté la persistance d’une confusion,
 [^12]: 12 Cette singularité de l’AAH (et du minimum vieillesse, qui est aligné sur l’AAH) vaut vis-à-vis de tous les minima sociaux : alors qu’en 2005, l’AAH était déjà l’allocation dont le montant était le plus élevé (derrière l’allocation équivalent retraite de remplacement, AER-R), c’est elle qui a connu la revalorisation la plus importante entre 2005 et 2019. 13 Note pour la ministre de la cohésion sociale du 18 novembre 2016 d’accompagnement au guide pratique sur l’attribution de l’AAH-2 s’agissant de l’appréciation de la RSDAE. 14 Rapport d’information n° 35 du 10 octobre 2018 fait au nom de la commission des affaires sociales par le groupe de travail sur le financement de l’accompagnement médico-social des personnes handicapées, par M. Philippe Mouiller, sénateur.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Du point de vue des associations représentant les personnes handicapées ou leurs familles, l’AAH est, au sens propre, une dette de la société envers les personnes touchées par un handicap15. L’AAH n’est alors pas un minimum social comme un autre, relevant d’une logique de solidarité nationale et prenant en compte la situation familiale de la personne. Elle est considérée comme un mécanisme par lequel l’État soutient toute personne concernée par un handicap de naissance, par des accidents invalidants ou encore par des troubles de santé tels qu’elle ne peut exercer une activité professionnelle. L’AAH s’apparente ainsi à un régime d’invalidité général non contributif. Ce point de vue, qui fait de l’AAH une dette, n’est cependant pas le seul. Il est aussi possible de considérer que l’AAH est l’expression d’un choix collectif de solidarité.
 
@@ -548,7 +536,6 @@ Cette situation résulte notamment de l’encadrement précis des dépenses pouv
 [^17]: 17 Rapport n° 210 fait au nom de la commission des Affaires sociales sur le projet de loi pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, par M. Paul Blanc, sénateur (2004). 18 En y incluant les 65 100 bénéficiaires de l’ACTP, en voie d’extinction, ainsi que les bénéficiaires âgés en perte d’autonomie. Cf. DREES : L’aide et l’action sociale en France, 2018. 19 Même périmètre que le nombre de bénéficiaires cité au-dessus : il s’agit d’un total des versements incluant les 65 100 bénéficiaires de l’ACTP, en voie d’extinction, ainsi que les bénéficiaires âgés en perte d’autonomie.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Handicap et invalidité
 
@@ -583,7 +570,6 @@ Source : Cour des comptes d’après DREES 2018 et Insee
 [^22]: 22 Avec des croissances annuelles maximales de 9,6 % en 2011 ou 8,3 % en 2017. 23 Par comparaison, la croissance du nombre d’allocataires du RSA apparaît plus irrégulière, avec une amplitude de taux annuel allant de – 2,5 % à + 10,5 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En 2017, parmi les nouveaux allocataires de l’AAH, deux sur trois sont bénéficiaires de l’AAH-2. Cette proportion est croissante puisqu’elle était de 46 % en 2008, et de 58 % en 2013.
 
@@ -626,7 +612,6 @@ Pour l’année 2017, par exemple, la moyenne nationale était de 2,3 allocatair
 [^25]: 25 Ces simulations sont présentées dans l’annexe relative aux facteurs d’évolution du nombre d’allocataires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Carte n° 1 : part d’allocataires de l’AAH parmi la population âgée de plus de 20 ans (2017)
 
@@ -666,7 +651,6 @@ En 2013, la DREES a étudié ces disparités territoriales et a cherché à en d
 [^26]: 26 État de santé (espérance de vie à 20 ans), taux de pauvreté, niveau de vie médian, taux de chômage et taux d’activité. 27 DREES, L’allocation aux adultes handicapés attribuée dans les départements. Des disparités liées au contexte sociodémographique des territoires, In : dossiers solidarité et santé n° 49, décembre 2013.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Cette étude soulève toutefois une question méthodologique. En retenant des variables qui sont elles-mêmes déterminées par les choix départementaux en faveur du handicap (par exemple l’attribution de la PCH, ou le nombre de places en établissements), l’analyse repose sur des paramètres qui ne sont pas indépendants les uns des autres et peuvent à l’inverse s’inscrire dans une dynamique cumulative. Une étude plus récente de l’université d’Aix-Marseille et du CREAI, cofinancée par la CNSA, s’appuie sur cette objection de méthode pour estimer que la part des disparités territoriales explicables par des différences sociodémographiques serait plutôt de l’ordre de 31 %29, conduisant symétriquement à expliquer par d’autres facteurs, parmi lesquels les écarts de pratiques, plus des deux tiers des disparités observées30.
 
@@ -701,7 +685,6 @@ Plusieurs éléments permettent de prendre la mesure de leur importance dans le 
 [^31]: 31 De 2007 à 2017, la loi de finances initiale a été votée avec un niveau de crédits consacrés à l’AAH manifestement insuffisant au regard des projections de dépenses, conduisant la Cour à signaler une sous-budgétisation chronique affectant la sincérité de la mission « Solidarité, insertion, égalité des chances » du budget de l’État. Entre 2008 et 2017, cet écart s’est élevé à 267 M€ en moyenne chaque année et a nécessité à chaque fois un abondement en fin d’année, de 249 M€ en moyenne, les autres dispositifs de la mission ne pouvant guère contribuer au financement de l’AAH par redéploiement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t210 pages=44 -->
 - **Titre** : Tableau n° 3 : montant et poids de la dépense au titre de l’AAH dans le budget de l’État, à périmètre constant 2008 (*)
@@ -744,7 +727,6 @@ La DREES prévoit une poursuite de la tendance actuelle à la hausse du nombre d
 [^33]: 33 L’étude la plus récente de la DREES anticipe ainsi un nombre d’allocataires de 1 271 000 en 2023, soit + 13 % par rapport à 2017. Ce niveau se décomposerait en + 14 300 pour l’AAH-1 et + 128 000 pour l’AAH-2 (+ 26 %).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Selon la CNAF34, la croissance des dépenses d’AAH sera « dynamique » en 2019 (+ 6,5 %) et 2020 (+ 4,5 %) sous l’effet des revalorisations exceptionnelles intervenues aux 1er novembre 2018 et 201935. Au total, l’AAH devrait atteindre 11,8 Md€ en 2022. La croissance prévue pour la période 2018-2022 serait donc proche de + 18 % (en euros courants), soit quatre points de plus que la croissance observée entre 2014 et 2018 (+ 14 %).
 
@@ -797,7 +779,6 @@ Pendant longtemps, les définitions et les barèmes hérités des régimes de l�
 Cette évolution profonde de la notion de handicap aurait dû avoir pour corollaire l’élaboration d’outils d’aide à la décision destinés à asseoir les décisions relatives à l’AAH sur les bases les plus objectives possibles. Tel n’a pas été le cas. Aujourd’hui encore, le guide-barème et les autres références utilisés pour attribuer les deux AAH sont jugés incomplets par une grande partie des associations représentant les personnes handicapées, tout en laissant une très large place à l’interprétation locale des équipes chargées de la préparation des décisions.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### I - Infirmité, invalidité, handicap : évolutions sémantiques et ambiguïtés associées
 
@@ -830,7 +811,6 @@ En 1980, l’OMS a ainsi adopté une première classification internationale des
 [^38]: 38 Cf. Wynance Myriam, Handicap et normalisation. Analyse des transformations du rapport à la norme dans les institutions et les interactions, In Politix, vol. 17, n° 66, deuxième trimestre 2004.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 En 2001, cette classification, considérée comme encore trop médicale, est remplacée par la classification internationale du fonctionnement, du handicap et de la santé (CIF) qui cherche à prendre en compte l’environnement autant que la personne39. La CIF pose les concepts qui sont depuis au cœur des politiques du handicap : la notion d’interaction entre un problème de santé et des fonctions de la personne (déplacement, participation à la vie sociale, etc.) ; la notion de facteurs environnementaux (attitudes sociales et culturelles, cadre de vie) et personnels (sexe, âge, profession, etc.), qui constituent un contexte, lui-même en interaction avec les éléments précédents ; la notion de facteurs individuels qui renvoient à ce qui est ressenti par la personne. Le handicap est alors la situation qui résulte des interactions complexes entre toutes ces dimensions : dans cette logique, le handicap d’une personne en fauteuil roulant provient aussi de l’absence de rampe.
 
@@ -872,7 +852,6 @@ Cette évolution crée une difficulté pour appréhender la population concerné
 [^41]: 41 Ces définitions sont : reconnaissance administrative du handicap ou de perte d'autonomie (7,4 % de la population) ; limitations fonctionnelles graves (12,1 %) ; restrictions d’activité (8,4 %) ; handicap identifié (8,6 %) ; handicap ressenti (9,5 %).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 C’est ce dernier chiffre de 12 millions de personnes handicapées en France (23 % de la population de 16 ans et plus, incluant donc aussi les personnes âgées) que la DGCS et le secrétariat d’État aux personnes handicapées affichent dans leur communication.
 
@@ -923,7 +902,6 @@ Le guide-barème se présente sous la forme de huit chapitres spécialisés par 
 [^42]: 42 Ce guide, datant de 1924, répertoriait de manière très détaillée toutes les atteintes corporelles pouvant résulter d’une situation de guerre et y faisait correspondre des taux d’invalidité qui pouvaient d’ailleurs s’additionner entre eux selon la règle dite de « Balthazar ». 43 Décret n° 93-1216 du 4 novembre 1993, modifié en 2007 pour tenir compte de la définition nouvelle du handicap introduite par la loi du 11 février 2005. Ce guide-barème est commun avec d’autres prestations : AEEH et carte d’invalidité, notamment. 44 Cour des comptes, Rapport public particulier, Les politiques sociales en faveur des personnes handicapées adultes. La Documentation française, novembre 1993, 195 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 (vi) Déficiences viscérales et générales ;
 
@@ -974,7 +952,6 @@ Par ailleurs, la nouvelle introduction du guide pose le principe selon lequel l�
 [^46]: 46 Ajout opéré par le décret n° 2007-1574 du 6 novembre 2007. Témoin de la sensibilité de cette réforme, tout comme celle de 1993, elle a nécessité trois ans, alors même que son objet était en apparence limité. Le décret réécrit, par ailleurs, le chapitre relatif aux déficiences viscérales et générales.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Dans ce schéma conceptuel, le diagnostic médical est un élément utile à la connaissance de la situation, mais il n’est pas strictement nécessaire et dans tous les cas ne suffit pas pour caractériser et évaluer le handicap.
 
@@ -1023,7 +1000,6 @@ Pour remédier à cette lacune, la loi du 11 février 2005 prévoyait la créati
 [^48]: 48 Articles L. 247-2 et L. 247-4 du code de l’action sociale et des familles.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Ces obligations n’ont jusqu’à présent jamais été respectées.
 
@@ -1064,7 +1040,6 @@ la CNSA ne prévoit le codage des déficiences dans un premier temps que pour un
 [^51]: 51 Source : CNSA. À la question : « En 2017, pratiquiez-vous le codage ? », 46 MDPH ont répondu : « non, pas du tout » ; 33 : « oui pour certains dossiers » ; 20 : « oui pour tous les dossiers ». 33 n’ont pas répondu à la question.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 En d’autres termes, une fois déployé, le SI commun des MDPH ne garantira toujours pas le respect de l’impératif posé par la loi en 2005 d’une meilleure connaissance statistique des usagers des MDPH.
 
@@ -1112,7 +1087,6 @@ Année 2016 pour le département B, année 2018 pour les départements A, C et D
 [^52]: 52 Dans la précédente enquête statistique, qui avait eu lieu dix ans auparavant, en 1998, la déficience psychique représentait 39 % des AAH-2 accordées, soit 3 points de moins qu’en 2007.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Ces données soulignent l’importance du handicap psychique, qui représente, selon les départements, entre 21 et 44 % des déficiences principales des nouveaux attributaires de l’AAH. Cette proportion atteint 50 % des nouveaux attributaires dans un département pour l’AAH-2, et 51 % dans un autre département pour l’AAH-1.
 
@@ -1163,7 +1137,6 @@ Bien que cela n’ait pas été formulé avec beaucoup de clarté au moment de l
 Au fil du temps, depuis 1975 et avec une nette accélération depuis l’intervention de la loi de 2005, cette conception a changé. L’idée selon laquelle les personnes en situation de handicap doivent être encouragées et accompagnées vers l’emploi, en milieu ordinaire ou en milieu protégé, s’est progressivement imposée. En conséquence, depuis une dizaine d’années, l’AAH s’est vue assigner un nouvel objectif, celui de constituer un « tremplin pour l’emploi », et différentes facilités ont été mises en place pour permettre aux allocataires de cumuler partiellement revenus d’activité et AAH. Cet objectif n’est de fait pas pertinent pour tous les allocataires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ### I - L’accès à l’emploi : un nouvel objectif qui n’a de sens que pour une partie des allocataires
 
@@ -1196,7 +1169,6 @@ Ainsi, à partir de 2006, l’AAH doit remplir non seulement son objectif initia
 [^55]: 55 En 2006, l’État s’est fixé comme objectif pour l’AAH d’« accompagner le retour vers l’emploi pour développer la part du revenu du travail dans les ressources des allocataires de l’allocation aux adultes handicapés (AAH) », objectif qui demeure inchangé depuis (objectif n° 3 du programme « Handicap et dépendance »). 56 Par exemple, l’examen de la qualité de travailleur handicapé lors d’une demande d’AAH est devenu systématique. En cas de reconnaissance de la qualité de travailleur handicapé (RQTH), l’ambition était de proposer à l’allocataire un bilan professionnel et un accompagnement par le service public de l’emploi.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Ces évolutions se retrouvent dans les rédactions successives de la condition d’emploi prévue pour l’AAH-2.
 
@@ -1245,7 +1217,6 @@ Les allocataires sans activité ou au chômage représentent 81 % de l’ensembl
 [^59]: 59 Exemple de l’audition du 25 mai 2000 de M. Patrick Segal, délégué interministériel aux handicapés (1995-2002), devant la mission d'évaluation et de contrôle de l’Assemblée nationale, au sujet du fonctionnement des COTOREP : « Les COTOREP ne sont pas du tout préparées à aborder correctement le handicap social […] Cette appellation qui, à mon sens, est fallacieuse, qui a trompé son monde et qui a contraint les COTOREP à faire un métier qui n'était pas le leur, c'est-à-dire à amalgamer […] des handicapés physiques, mentaux, sensoriels et polyhandicapés à ceux que l'on appelle des handicapés sociaux. À mon sens, c'est là une erreur sémantique, une erreur fonctionnelle. [...] Aujourd’hui, il y a presque une forme de provocation à dire aux personnes handicapées physiques, mentales, sensorielles et polyhandicapées qu’elles sont amalgamées à des personnes qui sont dans le stress du chômage. Ce sont deux choses totalement séparées ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Par comparaison avec les autres minima sociaux, cette situation est relativement moins défavorable. Les statistiques de la DREES60 indiquent que l’AAH est le minimum social présentant le taux d’allocataires salariés le plus important : 17,5 % pour l’AAH fin 2015, contre 12,4 % pour le RSA socle et 9,6 % pour l’ASS. Cela s’explique néanmoins par l’emploi en établissement ou service d’aide par le travail (ESAT), dispositif d’emploi protégé qui bénéficie spécifiquement aux personnes handicapées. Parmi les allocataires de l’AAH qui occupent un emploi salarié, la majorité (58 %) travaillent ainsi en ESAT et une minorité (42 %) travaillent en milieu ordinaire61.
 
@@ -1287,7 +1258,6 @@ Comme l’évaluation du handicap, la notion de RSDAE est « complexe et globale
 [^62]: 62 CNSA, MDPH : cinq ans déjà ! synthèse des rapports d’activité 2010 des maisons départementales des personnes handicapées, décembre 2011, p 5. 63 Il s’est écoulé cinq ans entre l’introduction de la RSDAE dans le code de la sécurité sociale (2007) et la publication d’un décret d’application et d’une circulaire (2011), et six ans supplémentaires pour l’élaboration par la DGCS d’un guide pratique (sans portée obligatoire) sur l’attribution de l’allocation aux adultes handicapés (2017), guide largement centré sur la question de la RSDAE.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 La DGCS a mis en place des outils d’aide à la décision, de plus en plus riches et volumineux, mais ils font appel à des notions qui elles-mêmes peuvent être sources de difficultés d’appréciation importantes.
 
@@ -1316,7 +1286,6 @@ Le cumul d’explications nécessaires et la profusion de cas-types montrent que
 [^66]: 66 Travaux du groupe d’experts convoqué en 2010. 67 Une note de la DGCS du 16 janvier 2014 indique que le besoin de financement annuel pour pérenniser le dispositif était de 25 M€, qui correspondent à 20 000 bilans par an dont un quart de bilan pour des situations de handicaps psychiques. 68 Cf. éléments présentés en annexe qui décrivent les systèmes existant pour la prise en charge des situations de handicap et de travail dans plusieurs pays européens. 69 Ce schéma est reproduit en annexe.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### 2 - Exemples de situations complexes : addictions et refus de soin
 
@@ -1355,7 +1324,6 @@ La CNSA indique à ce propos qu’une telle obligation « pourrait être perçue
 Ces éléments montrent que la situation actuelle n’est ni optimale ni satisfaisante puisque l’attribution de l’AAH apparaît bien dans certain cas comme un pis-aller en l’absence de solution de prise en charge ou d’accompagnement réellement adaptée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### B - Des passages fréquents du RSA vers l’AAH-2
 
@@ -1398,7 +1366,6 @@ Sans que ces directives ne soient explicites et encore moins écrites, les inter
 [^73]: 73 Cette ancienneté est légèrement plus courte pour les allocataires basculant vers l’AAH-2, sans que cette différence ne soit significative, tandis qu’elle est plus élevée pour les passages vers l’AAH-1 (21 % perçoivent le RSA depuis neuf ans ou plus, contre 15 % en moyenne). 74 Un rapport d’information du Sénat sur l’évaluation des coûts de l’allocation aux adultes handicapés, par MM. Albéric de Montgolfier, Auguste Cazalet et Paul Blanc, observait déjà, en 2010 : « Certaines MDPH ont reconnu avoir tendance à attribuer assez facilement l’AAH à des personnes âgées de plus de cinquante ans, qui percevaient le RSA depuis plus de trois ans, présumant ainsi que l’échec de leur insertion serait imputable à leur état de santé. […] Ces pratiques se sont légitimement accentuées consécutivement à la mise en œuvre de la loi du 11 février 2005, qui intègre dans la définition du handicap, le handicap psychique ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1433,7 +1400,6 @@ Depuis leur création, les MDPH font face à une augmentation régulière des de
 En 2017, d’après les données de la CNSA, les MDPH ont reçu 4,5 millions de demandes, formulées par 1,73 million de personnes. Ce sont 26 personnes pour 1 000 habitants qui sollicitent annuellement une ou plusieurs décisions de la MDPH dont elles dépendent. Au total, la CNSA estime que 5,3 millions de personnes ont des droits ouverts auprès d’une MDPH, soit 8 % de la population française, cette proportion variant selon les départements entre 5 % et 23 %.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### A - Un taux d’accord stable au niveau national, proche de 70 % mais masquant des disparités départementales importantes
 
@@ -1475,7 +1441,6 @@ Pour faire face à cette évolution, les MDPH ont mis en place des processus de 
 [^76]: 76 Indicateur 1.1 du programme 157 Handicap et dépendance. Jusqu’en 2018, cet indicateur faisait partie des trois indicateurs érigés au rang d’indicateurs les plus représentatifs de l’ensemble de la mission Solidarité, insertion et égalité des chances. 77 Les modalités de calcul de ce délai ne sont pas totalement uniformes : certains départements calculent le temps écoulé entre le dépôt et la décision, d’autres entre le dépôt d’une demande recevable et la décision.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ### II - Des modalités d’attribution qui ne respectent plus l’esprit de la loi
 
@@ -1500,7 +1465,6 @@ Révisé en 2017, le format du certificat médical est passé de quatre à huit 
 [^78]: 78 Dans le nouveau formulaire comme dans l’ancien, en cas de demande de renouvellement, le médecin n’est toutefois pas tenu de remplir l’ensemble du document si la situation du demandeur est inchangée. Une rubrique lui permet de certifier qu’aucun changement n’est intervenu depuis le précédent certificat.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### Aide directe ou aide par stimulation : une mention nouvelle dans les formulaires médicaux de demande d’AAH
 
@@ -1529,7 +1493,6 @@ Cette nouvelle version n’a été généralisée qu’à partir de mai 2019 et 
 80 Document devant accompagner toute demande à la MDPH, et comportant entre autres rubriques : « la situation du handicap : ce que la personne en dit sur ses répercussions dans sa vie personnelle, familiale, sociale et professionnelle » et « analyses et commentaires : retentissement des difficultés de santé sur l’environnement, la vie quotidienne et l’employabilité de la personne ». 81 Il s’agit du questionnaire dit « triptyque », destiné spécifiquement aux demandeurs souffrant d’un handicap psychique. Ce questionnaire à choix multiples est en trois volets à compléter respectivement par la personne concernée, par un membre de son entourage (aidant familial), et par des professionnels en contact avec elle (assistante sociale ou personnel soignant). 82 Le projet de transformation des formulaires de certificat médical et de demande, intitulé IMPACT, a été lancé lors du Comité interministériel de modernisation de l’action publique (CIMAP) de décembre 2013. Les innovations proposées devaient permettre « conformément à l'esprit de la loi handicap du 11 février 2005 de renforcer le traitement personnalisé des demandes tout en diminuant les délais de réponse et en facilitant le travail des agents ». Mené entre début 2014 et fin 2015, il a été conduit conjointement par le secrétariat général pour la modernisation de l'action publique (SGMAP), la CNSA et la DGCS dans une « démarche de co-construction avec les usagers ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Le nouveau formulaire comporte cependant une autre nouveauté fondamentale puisqu’il donne aux MDPH l’initiative d’attribuer des droits et des prestations pour répondre aux besoins exprimés par le demandeur, même si ce dernier n’en a pas fait la demande expresse. Il reviendra donc aux évaluateurs de la MDPH de proposer des réponses sous forme de droits et de prestations (par exemple accorder le bénéfice de l’AAH), même en l’absence de demandes explicites83. Dans la configuration actuelle, ce choix peut aboutir à attribuer à l’État une dépense (puisque celui-ci finance en totalité l’AAH) à la seule initiative d’agents qui ne relèvent pas de son autorité.
 
@@ -1568,7 +1531,6 @@ De fait, les MDPH ont déployé des organisations variables qui tiennent compte 
 [^85]: 85 Secrétariat général pour la modernisation de l’action publique (SGMAP), comité de pilotage du projet IMPACT, janvier 2016. 86 Article L. 146-8 du code de l’action sociale et des familles. 87 Source : CNSA. 88 Soit une moyenne d’environ 20 ETP par département.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 •L’organisation par binômes d’évaluation en premier niveau reste la plus
 
@@ -1605,7 +1567,6 @@ Consciente de la situation, la CNSA a mis en place, avec le CNFPT, de nouveaux o
 [^93]: 93 Source : CNSA. En 2016, pour 57 % des MDPH, le nombre de formations mises en place est inférieur à cinq ; pour deux d’entre elles, aucune formation n’était disponible. Seules 25 % des MDPH indiquent que le guide-barème faisait partie des sujets abordés en formation ; cette part tombe à 18 % concernant l’AAH. Seules 56 % des MDPH indiquent que les formations ont pu être dispensées à des nouveaux arrivants. Des membres de la CDAPH ont été formés dans 18 % des MDPH seulement. 94 Convention-cadre du 10 janvier 2017 entre le CNFPT et la CNSA ; convention d’application du 25 novembre 2017. Ce dispositif a permis des réalisations concrètes, par exemple la création de kits pédagogiques sur le guide-barème ou l’AAH. La CNSA a également mis en place un appui juridique sous forme de questions-réponses (utilisé par plus de 90 % des MDPH), ainsi que des réunions réseaux (auxquelles 94 % des MDPH déclarent participer).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Résultat des deux enquêtes de la CNSA menées en 2017 et 2018 auprès des MDPH sur la question de la formation
 
@@ -1640,7 +1601,6 @@ Selon la CNSA, parmi les 18 500 dossiers évalués par MDPH en moyenne en 2017 (
 [^96]: 96 Circulaire du 27 février 2002 relative au fonctionnement des COTOREP. 97 Ces données proviennent des 55 MDPH ayant répondu sur ce point à l’enquête annuelle 2017 de la CNSA.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Parmi les facteurs expliquant cette situation figurent les contraintes de délais et de moyens des MDPH, la relative démédicalisation du handicap puisque l’existence formelle d’un diagnostic n’est pas une condition nécessaire à la reconnaissance d’une situation de handicap, ainsi que les difficultés à recruter des médecins98.
 
@@ -1669,7 +1629,6 @@ La prise de décision a été transférée de facto aux équipes pluridisciplina
 [^101]: 101 Article L. 146-9 du code de l’action sociale et des familles. 102 Ces données proviennent des 88 MDPH ayant répondu sur ce point à l’enquête annuelle 2017 de la CNSA.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Les critères qui conduisent à examiner un dossier en séance de CDAPH varient d’un département à l’autre. Peuvent être retenus, selon les départements, les dossiers concernant des enfants, les demandes de PCH, les situations complexes, les premières demandes d’AAH. L’examen en séance peut aussi être demandé par l’équipe pluridisciplinaire.
 
@@ -1704,7 +1663,6 @@ L’AAH ne fait pas partie des prestations prioritairement contrôlées au nivea
 [^104]: 104 Le financement des CAF et des caisses de MSA est lui-même assuré par l’État, via l’Agence centrale des organismes de sécurité sociale (ACOSS). Une convention financière entre l’État et l’ACOSS règle les modalités de transferts de trésorerie. Trois versements par an sont prévus depuis le programme 157 - Handicap et dépendance, au bénéfice de l’ACOSS, au 5 février, 31 mai et 5 septembre. L’ACOSS répartit ensuite les acomptes reçus entre les réseaux des CAF et des caisses de MSA, puis attribue la trésorerie nécessaire en cours d’année. L’ACOSS, avant la clôture de ses comptes, fait un dernier versement (le cas échéant après avoir reçu une dernière échéance complémentaire de l’État) aux organismes payeurs. 105 Les autres risques de fraude identifiés sont liés à une dissimulation de vie maritale ; à une non-résidence en France ou une résidence insuffisante sur l’année ou encore à une omission de déclaration d’hospitalisation, d’incarcération ou de placement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p098-t222 pages=98 -->
 - **Titre** : Tableau n° 12 : écart entre la proportion d’allocataires contrôlés sur pièces et celle observée parmi l’ensemble des allocataires en 2006, 2010, 2013 et 2014 (en points de pourcentage)
@@ -1759,7 +1717,6 @@ Dans ces conditions, la recherche de fraude se focalise sur des questions d’in
 [^106]: 106 S’agissant d’enjeux de santé publique et de politiques financées par des fonds publics, l’argument selon lequel les prérogatives des CPAM et des MPDH sont différentes n’apparaît pas pertinent. Les MDPH devraient en toute logique disposer d’une fonction d’observation statistique à fin de contrôles comparable à celle des CPAM. 107 On peut citer ici une affaire récente dans laquelle un réseau d'escroquerie aux allocations versées aux adultes handicapés a été fortuitement découvert par la Police de l’air et des frontières (PAF) de Toulouse en juillet 2017. À l’occasion d’un contrôle de douane, la présence dans les bagages de volumes importants de faux documents à l’appui de demandes d’AAH a été découverte. Cette activité durait depuis un an, et le préjudice subi par la CAF s'élèverait à 200 000 €. L’AAH était versée à trente personnes fictives.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Plusieurs mesures susceptibles d’améliorer le contrôle de l’attribution à bon droit sont en cours d’élaboration au moment de la rédaction de ce rapport. Il est donc trop tôt pour constater leur portée réelle.
 
@@ -1796,7 +1753,6 @@ Les MDPH ont réussi à faire face à l’augmentation massive des demandes qui 
 - l’organisation de visites médicales en MDPH ou d’une contre-expertise par des professionnels de santé pour l’attribution de l’AAH est rare, voire exceptionnelle. Plus généralement, l’évaluation des demandes n’est qu’exceptionnellement complétée par un entretien avec le demandeur. La CNSA estime que le coût de mise en œuvre d’une évaluation médicale systématique serait compris entre 9 M€ et 16 M€ par an pour les premières demandes d’AAH. Cette estimation est convergente avec celle de la DGCS, qui chiffre ce coût à 13 M€ par an.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Ces derniers points révèlent une zone de risque concernant la lutte contre la fraude, dont les garanties minimales ne sont pas réunies. En amont, les MDPH ne sont pas organisées pour détecter d’éventuelles fausses déclarations. En aval, lors de la liquidation des droits, les CAF (ou les MSA) concentrent leurs contrôles sur les ressources déclarées, contrôles au demeurant moins nombreux pour l’AAH que pour d’autres prestations.
 
@@ -1823,7 +1779,6 @@ Si la législation relative à l’AAH et, chaque année, la mise en place des c
 En sens inverse, les associations représentant les personnes handicapées ont pris dans cette organisation une place croissante depuis 2005, au point d’en apparaître comme les co-animatrices. Cette situation reflète l’engagement national exprimé en 2005 d’une participation accrue des personnes handicapées aux décisions qui les concernent. Elle a pour contrepartie une plus grande difficulté pour l’État et ses services à engager les réformes ou même les ajustements identifiés comme nécessaires.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ### I - Des compétences partagées entre l’État et les départements
 
@@ -1856,7 +1811,6 @@ Les acteurs de cette politique publique ne semblent pourtant pas identifier cett
 [^110]: 110 La Cour des comptes en a proposé une synthèse récente dans son rapport sur Les finances publiques locales. La Documentation française, octobre 2017, 510 p., disponible sur www.ccomptes.fr. 111 DREES, L’aide et l’action sociale en France, édition 2018. 112 Rapport d’information sur l’évaluation des coûts de l’AAH, 2010, précité.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ### II - Une gestion éloignée de l’équilibre prévu par la loi de 2005
 
@@ -1905,7 +1859,6 @@ DDCS : direction départementale de la cohésion sociale ; DIRECCTE : direction 
 [^114]: 114 La loi n° 2011-525 du 17 mai 2011 de simplification et d’amélioration de la qualité du droit définit le GIP dans son article 98 : « Le groupement d'intérêt public est une personne morale de droit public dotée de l'autonomie administrative et financière. Il est constitué par convention approuvée par l'État soit entre plusieurs personnes morales de droit public, soit entre l'une ou plusieurs d'entre elles et une ou plusieurs personnes morales de droit privé. Ces personnes y exercent ensemble des activités d'intérêt général à but non lucratif, en mettant en commun les moyens nécessaires à leur exercice ». 115 Ils sont nommés pour quatre ans, par arrêté conjoint du préfet de département et du président du conseil départemental.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ##### B - En pratique : prépondérance du département, désengagement de l’État et présence active des associations
 
@@ -1944,7 +1897,6 @@ Pour ce qui concerne les autres représentants de l’État, la « participation
 Il n’existe pas de données agrégées rendant compte de la participation de l’État aux réunions des Comex de MDPH. L’analyse des comptes rendus de séance atteste néanmoins que des Comex peuvent se dérouler alors que, par exemple, l’État n’y représente que 12 % des voix (conséquence des absences et des pouvoirs donnés par les représentants du conseil départemental à des représentants associatifs), ou encore, dans un format où cinq membres délibérants sur onze sont issus du seul collège associatif. Interrogée par la Cour sur ce qui peut apparaître comme une carence ou une abstention préoccupante, la DGCS indique que « la diversité des missions des services déconcentrés de l’État et des ARS au regard de leurs moyens rend difficilement envisageable une participation systématique en CDAPH et en Comex et à hauteur des attentes des associations et du conseil départemental ».
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ##### C - Le pilotage de l’AAH par l’État-financeur :
 
@@ -1981,7 +1933,6 @@ Depuis 2013, aucun changement significatif n’est intervenu sur l’organisatio
 La séparation entre décideur et financeur, pour ce qui concerne l’AAH, était inscrite dans la nouvelle gouvernance voulue par le législateur en 2005, à l’inverse du choix et de l’argumentation déployée deux ans auparavant pour justifier l’attribution du RMI – devenu RMA puis RSA – aux départements. Cependant la pratique a accentué encore cette dichotomie, comme le montre le schéma ci-dessous établi par la direction du budget.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : la répartition des rôles en matière d’AAH
 
@@ -2018,7 +1969,6 @@ Source : ministère de la santé et des solidarités
 [^121]: 121 Note du DGCS du 21 mars 2011 : « le comité d’entente, qui représente au niveau national 66 associations de personnes handicapées, a exprimé sa vive opposition à l’article 3 [du] projet de décret, lequel vise à instaurer au profit des représentants de l’État siégeant au sein de la [CDAPH] une majorité absolue des voix pour toute décision relative à l’AAH. Le retrait de cet article a été présenté par le comité d’entente comme un préalable à la poursuite de la concertation sur les autres dispositions du projet de décret. (…) Dans ce contexte, après des échanges avec le cabinet de la Présidence de la République et le cabinet du Premier ministre, il a été décidé de reformuler cet article 3 », en réalité complètement supprimé de la version définitive (décret n° 2011-974 du 16 août 2011).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 La mise en regard de ces conditions d’attribution révèle l’existence de deux modes de fonctionnement bien distincts : contrairement aux départements qui disposent de moyens de pilotage de leur action en matière de PCH et d’APA, l’État est un financeur sans levier opérationnel sur l’AAH. Les premiers revendiquent d’être des financeurs-décideurs, le second est progressivement devenu un financeur – non décideur.
 
@@ -2059,7 +2009,6 @@ les trois ans l’ensemble des acteurs du handicap – associations, départemen
 [^123]: 123 Le site internet de l’Unapei indique que cette union regroupe 55 000 familles, 72 000 bénévoles, 3 000 ESMS, 94 000 professionnels accompagnant 200 000 personnes handicapées. 124 Le site internet de l’APF France Handicap indique 22 330 adhérents en 2016, environ 300 000 donateurs, 25 000 bénévoles dont 4 000 réguliers. 125 Article L. 146-1 du CASF. Il est chargé « d'évaluer la situation matérielle, financière et morale des personnes handicapées (…) et de présenter toutes les propositions jugées nécessaires au Parlement et au Gouvernement, visant à assurer, par une programmation pluriannuelle continue, la prise en charge de ces personnes ». « Il peut se saisir de toute question relative à la politique concernant les personnes handicapées ».
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 •Les conseils départementaux consultatifs de l’autonomie (CDCA)
 
@@ -2106,7 +2055,6 @@ Le comité interministériel du handicap (CIH) du 25 octobre 2018 a décidé de 
 [^127]: 127 Les liens entre handicap et pauvreté : les difficultés dans l’accès aux droits et aux ressources, rapport IGAS 2014-048 R établi par Christine Abrossimov et François Chérèque (2014).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Lors de la présentation du projet au CNCPH, certaines associations
 
@@ -2141,7 +2089,6 @@ Cet appel aux partenaires extérieurs a été encouragé par la puissance publiq
 [^129]: 129 Bilan du fonctionnement et du rôle des maisons départementales des personnes handicapées (MDPH), 2010, précité.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 En 2017, les associations ont participé à l’activité d’évaluation des demandes, avec les équipes pluridisciplinaires, dans 54 MDPH, pour une quotité moyenne de 5,1 journées par mois.
 
@@ -2198,7 +2145,6 @@ L’absence constatée d’équité territoriale, pour une prestation reposant p
 Une autre question concerne la prise en charge de certaines déficiences qui ne présentent pas un caractère irréversible, notamment des troubles addictifs. La question de la prescription de soins, ou plus simplement de l’incitation et de l’accès aux soins, pour certains allocataires de l’AAH dont l’altération de fonction ne présente pas un caractère définitif, devrait être à nouveau posée. Le risque existe que l’AAH devienne la seule réponse disponible dans des situations qui justifieraient un suivi ou un accompagnement médical ou médico-social. Les préconisations actuelles de la DGCS et la pratique des MDPH reposent sur le principe que le refus de se soigner, par exemple dans des situations d’addiction (toxicomanie, éthylisme), qui peuvent d’ailleurs s’accompagner d’un déni par la personne concernée, ne doit pas conduire à refuser le bénéfice de l’AAH. Cette pratique, consistant à allouer une prestation financière dans des situations qui pourraient être réversibles, et en l’absence de prise en charge médicale ou médico-sociale, pourrait être jugée contradictoire avec les objectifs de la loi de 2005 visant à garantir le meilleur niveau d’accompagnement des personnes en situation de handicap.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 La dernière question tient à l’application d’un principe de responsabilisation consistant à ce que le payeur d’une prestation – en l’occurrence l’État – ne soit pas marginalisé dans la gestion de cette prestation, comme c’est actuellement le cas pour l’AAH. Il semble délicat de soutenir que le prescripteur ou le décideur doive être le financeur dans le cas du RSA, de la PCH ou de l’APA, et que le principe contraire prévale dans le cas de l’AAH. Cette situation pourrait être résolue, en théorie, de deux manières radicales : en attribuant à nouveau aux services de l’État la gestion de l’AAH ou, à l’inverse, en la confiant intégralement aux départements, y compris dans son volet de financement. L’hypothèse d’une étatisation du financement du RSA a été évoquée par le Gouvernement avec l’Assemblée des départements de France début 2017 avant d’être laissée en suspens. En sens inverse, le transfert du financement de l’AAH aux départements, qui sont déjà les pilotes de fait de la politique du handicap à l’échelon territorial, pourrait apparaître comme cohérent avec le fait qu’ils gèrent et financent déjà la prestation de compensation du handicap, qui bénéficie principalement aux allocataires de l’AAH. À défaut, il pourrait être envisagé d’établir a minima des convergences entre les fonctions de décision et de financement, par exemple en instaurant avec les départements un mécanisme d’incitation ou de coresponsabilité financière dans la gestion de l’AAH.
 
@@ -2221,7 +2167,6 @@ Cette réflexion s’inscrit en tout état de cause dans un projet d’ensemble 
 AAH ............. Allocation aux adultes handicapés ACTP ........... Allocation compensatrice pour tierce personne AEEH ........... Allocation d’éducation de l’enfant handicapé AGEFIPH ..... Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées ARS .............. Agence régionale de santé Aspa ............. Allocation de solidarité aux personnes âgés ASI ............... Allocation supplémentaire d’invalidité AT-MP ......... Accidents du travail et maladies professionnelles CAF .............. Caisse d’allocations familiales CASF ............ Code de l’action sociale et des familles CCMSA ........ Caisse centrale de la Mutualité sociale agricole CDAPH ........ Commission des droits et de l’autonomie des personnes handicapées CDCA .......... Conseil départemental de la citoyenneté et de l'autonomie CDI ............... Contrat à durée indéterminée CIF ............... Classification internationale du fonctionnement, du handicap et de la santé CIH ............... Classification internationale des handicaps CMU ............ Couverture médicale universelle CNAF ........... Caisse nationale des allocations familiales CNAV .......... Caisse nationale d’assurance vieillesse CNFPT………Centre national de la fonction publique territoriale CNSA ........... Caisse nationale de solidarité pour l’autonomie COTOREP ... Commission technique d'orientation et de reclassement professionnel DDASS ........ Direction départementale des affaires sanitaires et sociales) Direccte ........ Directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi DITP  ............ Direction interministérielle de la transformation publique DRASS  ........ Direction régionale des Affaires sanitaires et sociales DGCS ........... Direction générale de la cohésion sociale
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 DREES ......... Direction de la recherche, des études, de l’évaluation et des statistiques Eniacrams ..... Échantillon national inter régimes d’allocataires de compléments de revenus d’activité et de minima sociaux ESAT ............ Établissement et service d’aide par le travail ESMS………Établissements sociaux et médico-sociaux FIPHFP ........ Fonds pour l’insertion des personnes handicapées dans la fonction publique GEVA .......... Guide d’évaluation des besoins de compensation de la personne handicapée GIP ............... Groupement d’intérêt public GRTH ........... Garantie de ressources des personnes handicapées IGAS ............ Inspection générale des affaires sociales IGF ............... Inspection générale des finances IMPACT....... Innover et moderniser les processus MDPH pour l’accès à la compensation sur les territoires Insee ............. Institut national de la statistique et des études économiques IPE................ Impossibilité de se procurer un emploi LOLF ............ Loi organique n° 2001-692 du 1er août 2011 relative aux lois de finances MDPH .......... Maison départementale des personnes handicapées MVA ............ Majoration pour la vie autonome OMS ............. Organisation mondiale de la santé PAG .............. Plan d’accompagnement global PCH .............. Prestation de compensation du handicap RMI .............. Revenu minimum d’insertion RQTH ........... Reconnaissance de la qualité de travailleurs handicapés RSA .............. Revenu de solidarité active RSO .............. Revenu de solidarité RSDAE ........ Réduction substantielle et durable pour l’accès à l’emploi SAMSAH ..... Service d’accompagnement médico-social pour adultes handicapés SAVS ........... Service d’accompagnement à la vie sociale SGMAP ........ Secrétariat général pour la modernisation de l’action publique Unafam ......... Union nationale de familles et amis de personnes malades et/ou handicapées psychiques Unapei .......... Union nationale des associations de parents, de personnes
 
@@ -2246,7 +2191,6 @@ handicapées mentales, et de leurs amis
 <!-- /sommaire -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 #### Annexe n° 1 : panorama d’ensemble : prestations de la politique du handicap, minima sociaux et aide sociale départementale
 
@@ -2304,7 +2248,6 @@ L’action publique qui découle de la loi d’orientation du 11 février 2005 e
 - L’accès à l’emploi (obligation d’emploi des travailleurs handicapés dans la proportion de 6 % des effectifs pour les établissements de 20 salariés ou plus ; services d’aide par le travail, dispositifs de formation professionnelle financés par l’AGEFIPH et le FIPHFP) et la garantie des ressources (versement de rentes d’incapacité et pensions d’invalidité par la Sécurité sociale, AAH, garantie des ressources du travailleur en ESAT).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ###### Les minimas sociaux
 
@@ -2361,7 +2304,6 @@ L’aide sociale départementale représente un montant global de 39 Md€ en 20
 Les dépenses d’aide sociale des départements ont fortement progressé au cours des dernières années : + 58 % au total entre 2005 et 2016, dont + 74 % au titre du RSA et du RSO, et + 43 % concernant l’APA, selon les chiffres de la DREES.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 #### Annexe n° 2 : l’allocation d’éducation de l’enfant handicapé (AEEH)
 
@@ -2429,7 +2371,6 @@ exercer une activité professionnelle et doivent en outre, être aidées par un 
 Le niveau des pensions d’invalidité dépend des salaires perçus antérieurement, ce qui correspond effectivement à une logique assurantielle et contributive. En revanche, pour les pensions dont le montant serait trop faible, le mécanisme assurantiel laisse place au versement d’une prestation financée par l’État, et donc non-contributive, l’Allocation supplémentaire d’invalidité (ASI) (229 M€ en 2016).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ###### L’articulation entre AAH, ASI et l’invalidité
 
@@ -2470,7 +2411,6 @@ Articulation entre AAH et ASI
 Fusionner l’ASI et l’AAH : avec le décrochage entre ASI et AAH, la fusion de ces minima semble incontournable sauf à voir se multiplier des situations de cumul particulièrement complexes car impliquant deux réseaux différents. Les inspections qui ont fait cette recommandation proposent d’ailleurs la suppression de cette allocation au profit d’un différentiel d’AAH, les crédits de l’ASI étant redéployés vers l’AAH au sein du budget de l’État […]. Cette fusion n’est toutefois possible que si les conditions de reconnaissance de l’invalidité et du handicap sont harmonisées […]. La Cour estime que les surcoûts occasionnés par cette réforme, qui devrait être calibrée de façon à ce qu’ils restent raisonnables, pourraient être compensés, au moins en partie, par les gains en gestion liés à la disparition de l’ASI et par la révision du dispositif d’exonération du ticket modérateur. Par ailleurs, le mode d’appréciation des ressources ouvrant droit à l’AAH pourrait notamment être rendu plus strict, ce qui permettrait d’envisager une réforme à coût constant. En tout état de cause, seule cette fusion serait à même de résoudre l’inégalité de traitement entre invalides et handicapés. Comme le conclut le rapport précité, « elle répondrait à un triple objectif de simplicité, d’efficience et d’équité ».
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 - Référé au Premier ministre du 21 septembre 2015 « Les minima sociaux » :
 
@@ -2489,7 +2429,6 @@ Le soutien financier des personnes handicapées au Royaume-Uni repose sur des al
 Les formulaires de demande ressemblent à ceux utilisés par les MDPH avant 2019 : les demandeurs doivent indiquer dans une liste de fonctions (ESA) ou de situations courantes de la vie quotidienne (PIP) comment ils se situent (facilité pour accomplir une tâche) ou encore le type d’aide qu’ils reçoivent au quotidien. Les résultats sont synthétisés sous la forme d’un score chiffré.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Les entretiens d’évaluation personnalisés pour tout demandeur sont la règle. 98 % des personnes demandant la PCH britannique ont un entretien d’évaluation médicale (qui n’est pas nécessairement conduit par un médecin). Pour l’ESA, c’est la capacité à travailler qui est évaluée, en tenant compte d’aménagements ou de caractéristiques personnelles. Ces évaluations ont été confiées par le ministère en charge du handicap à des sociétés privées prestataires. Dans les deux cas, c’est le représentant local du ministère du travail et des retraites (Department for Work and Pensions) qui est l’autorité décisionnaire. Cette évaluation a lieu quel que soit le niveau du handicap du demandeur.
 
@@ -2512,7 +2451,6 @@ Entre 1967 et 1980, les Pays-Bas ont connu une période d’augmentation excepti
 À partir de 1980, les Pays-Bas ont engagé diverses réformes qui ont eu pour effet de restreindre considérablement le champ de cette prise en charge financière du handicap. Le passage du régime de l’assurance-maladie vers l’invalidité/ handicap intervient désormais au bout de deux ans au lieu d’un, et une participation au financement du mécanisme a été demandée aux employeurs. Ceux-ci sont tenus de financer des programmes de prise en charge médico-sociale de leurs employés et d’aménager suffisamment les postes de travail pour permettre le maintien dans l’emploi. Le niveau de référence de l’allocation a par ailleurs été abaissé à 70 % du revenu minimum ou du salaire précédent et non plus 80 % voire 85 % comme c’était le cas auparavant. Le nombre de bénéficiaires du WIA et du WAO est passé de 800 000 en 2002 à 600 000 en 2010.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 #### Annexe n° 5 : portrait sociodémographique des allocataires de l’AAH-1 et de l’AAH-2
 
@@ -2578,7 +2516,6 @@ Représentée sous forme de pyramide des âges, la répartition des allocataires
 [^132]: 132 DREES, Études et résultats, octobre 2018. 133 La loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 (article 87) a exclu l’ASPA des prestations vieillesse à faire valoir en priorité par rapport à l'AAH. Cette disposition ne s’applique qu’aux personnes dont le taux d’incapacité est supérieur ou égal à 80 % et qui atteignent l’âge légal de départ à la retraite (62 ans) à partir du 1er janvier 2017. Auparavant, l’ASPA figurait au rang des prestations vieillesse à faire valoir prioritairement à l’AAH. Les bénéficiaires de l’AAH dont le taux d’incapacité est supérieur ou égal à 80 % peuvent désormais continuer à en bénéficier après 62 ans sans être obligés de demander l’ASPA.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : pyramide des âges des allocataires de l’AAH-1 (bleu) et de l’AAH-2 (orange) au 31/12/2017
 
@@ -2675,7 +2612,6 @@ Source : Cour des comptes d’après données de la DREES
 Source : Cour des comptes d’après données de la DREES
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : évolution de la fréquence de l’AAH-2 en fonction de l’âge pour les femmes
 
@@ -2735,7 +2671,6 @@ Deux faits marquants caractérisent aussi cette période :
 (i) Les revalorisations de l’AAH observées entre 2008 et 2013 (+ 16 % hors inflation) puis entre 2017 et 2019 (+ 8 % hors inflation). Ces deux phases d’augmentation visaient à répondre aux engagements pris au cours de leurs campagnes électorales par les présidents de la République élus en 2007 et 2017.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 La première phase de revalorisation (2008-2013) a accentué l’écart qui existait entre le pouvoir d’achat de l’AAH et celui du RSA. L’écart s’est réduit lorsque le RSA a connu à son tour une réévaluation à compter de 2013. Les revalorisations de l’AAH de novembre 2018 (+ 5 %) et 2019 (+ 3,6 % à compter du 1er novembre 2019) vont à nouveau accentuer cet écart.
 
@@ -2787,7 +2722,6 @@ La situation des allocataires est, logiquement, contrastée selon leur taux d’
 [^136]: 136 L’intensité de la pauvreté (ou poverty gap) correspond à l'écart relatif entre le niveau de vie médian de la population pauvre et le seuil de pauvreté ; il permet d'apprécier à quel point le niveau de vie de la population pauvre est éloigné du seuil de pauvreté. 137 Dont 88 % en tant qu’ouvriers essentiellement non qualifiés. Dont 76 % à temps complet. 138 La répartition pour les personnes en milieu ordinaire est de 47 % en CDI, 8 % en CDD, 8 % en contrat aidé ; 45 % d’ouvriers et 44 % comme employés ; 47 % à temps complet et 53 % à temps partiel.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 <!-- tableau id=p150-t206 pages=150 -->
 - **Titre** : Tableau n° 22 : situation des allocataires AAH au regard de l’emploi au 31 décembre 2017
@@ -2828,7 +2762,6 @@ ANNEXES 151
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 #### Annexe n° 6 : analyse des facteurs d’évolution du nombre d’allocataires de l’AAH
 
@@ -2932,7 +2865,6 @@ Dans le tableau ci-dessous, les autres effets réglementaires hors retraite sont
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ###### Effet des revalorisations
 
@@ -2976,7 +2908,6 @@ ANNEXES 155
 Les mêmes simulations de la CNAF montrent que si le plafond de l’AAH était aligné avec celui du RSA non majoré (535 € pour une personne seule sans enfants, soit 35 % de moins que le plafond AAH), toutes choses égales par ailleurs, le nombre d’allocataires de l’AAH diminuerait de 18 % environ.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Les simulations de la DREES
 
@@ -3037,7 +2968,6 @@ Attribution AAH-1 Attribution AAH-2 Refus : absence RSDAE Refus : incapacité < 
 Source : Cour des comptes d’après CNSA, enquête AAH 2017 Lecture : les départements sont rangés par taux d’attribution de l’AAH (AAH-1 et 2) décroissant. Dans le département le plus à gauche, 29 % des demandeurs se voient attribuer l’AAH-1, 55 % l’AAH-2, 2 % refuser l’AAH pour absence de RSDAE, 14 % refuser l’AAH pour taux d’incapacité inférieur à 50 %, et aucun pour un motif non renseigné (en gris).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 La même variabilité des décisions s’observe en ce qui concerne les motifs de refus. Dans certains départements, l’absence de RSDAE ne concernerait que 2 % des personnes handicapées faisant une demande d’AAH à la MDPH, tandis qu’elle atteindrait 20 %, soit 10 fois plus, dans d’autres départements. De même, un taux d’incapacité inférieur à 50 % serait le motif de plus de 90 % des refus d’AAH dans cinq départements, tandis que cette part tomberait à moins de 35 % dans quatre autres142.
 
@@ -3112,7 +3042,6 @@ Exemple : lombalgies chroniques ou lombo-sciatalgies gênantes (port de charges)
 [^143]: 143 Ces actes essentiels sont définis au gré des chapitres du guide-barème. Ils ont été rassemblés, en 2007, sous forme de liste non exhaustive, dans la nouvelle introduction du guide : se comporter de façon logique et sensée ; se repérer dans le temps et les lieux ; assurer son hygiène corporelle ; s’habiller et se déshabiller de façon adaptée ; manger des aliments préparés ; assumer l’hygiène de l’élimination urinaire et fécale ; effectuer les mouvements (se lever, s’asseoir, se coucher) et les déplacements (au moins à l’intérieur d’un logement).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 \3. Déficience importante (taux : 50 à 75 p. 100) : Ayant un retentissement important sur la vie sociale, professionnelle et domestique ou limitant la réalisation de certains actes essentiels de la vie courante.
 
@@ -3169,7 +3098,6 @@ d) Troubles affectifs majeurs ne permettant plus aucun contact avec la réalité
 a) Somatisation à type de plaintes subjectives sans retentissement notable sur la vie quotidienne et professionnelle (taux : 20 à 45 p. 100).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 b) Somatisation systématisée importante perturbant la vie socioprofessionnelle et entraînant une demande répétée de soins (taux : 50 à 75 p. 100) […].
 
@@ -3206,7 +3134,6 @@ L’approche évaluative en vue de la détermination du taux d'incapacité doit 
 Il n’est pas nécessaire que la situation médicale de la personne soit stabilisée pour déterminer un taux d'incapacité. La durée prévisible des conséquences doit cependant être au moins égale à un an pour déterminer le taux ».
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ###### Analyse des contradictions entre chapitres du guide-barème et introduction
 
@@ -3246,7 +3173,6 @@ Seules sont disponibles des données issues des 33 MDPH qui ont transmis des inf
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ###### Nature des déficiences principales des demandeurs et des attributaires de l’AAH
 
@@ -3300,7 +3226,6 @@ Données codées par quatre MDPH (2016 et 2018)
 Année 2016 pour le département B, année 2018 pour les départements A, C et D Source : Cour des comptes, d’après les données des quatre MDPH concernées
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 #### Annexe n° 10 : définition de la restriction substantielle et durable pour l’accès à l’emploi (RSDAE)
 
@@ -3347,7 +3272,6 @@ b) L’activité professionnelle en milieu ordinaire de travail pour une durée 
 c) Le suivi d'une formation professionnelle spécifique ou de droit commun, y compris rémunérée, résultant ou non d’une décision d’orientation prise par la commission des droits et de l’autonomie des personnes handicapées mentionnée à l’article L. 241-5 du code de l'action sociale et des familles. »
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ###### Circulaire du 27 octobre 2011
 
@@ -3362,7 +3286,6 @@ ANNEXES 171
 L’« arête de poisson »
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 #### Annexe n° 11 : données DREES ENIACRAMS sur le transfert RSA-AAH
 
@@ -3430,7 +3353,6 @@ ANNEXES 173
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 <!-- tableau id=p174-t210 pages=174 -->
 - **Titre** : Tableau n° 33 : caractérisation des individus allocataires de l'AAH ou allocataires ou conjoints d'allocataires du RSA socle fin 2017
@@ -3497,7 +3419,6 @@ ANNEXES 175
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 <!-- tableau id=p176-t222 pages=176 -->
 - **Titre** : Tableau n° 36 : répartition des nouveaux allocataires de l’AAH-2 en N, qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
@@ -3589,7 +3510,6 @@ ANNEXES 177
 <!-- /sommaire -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 <!-- tableau id=p182-t206 pages=182 -->
 - **Titre** : Destinataires n’ayant pas d’observation
@@ -3619,7 +3539,6 @@ Les groupes de travail qui se sont réunis de janvier à juin 2019 afin de prép
 Plus largement, et toujours dans le cadre de la préparation de la future CNH, de nombreuses propositions visant à améliorer le pilotage des MDPH aux niveaux local et national ont été formulées conjointement par l’État et les départements, parmi lesquelles : la mise en place d’un tableau de bord de l’activité normalisé permettant notamment de renforcer l’équité de réponses aux personnes dans les territoires (y compris s’agissant des délais), le renforcement de l’appui technique assuré par la CNSA pour davantage harmoniser les pratiques, la constitution d’une mission nationale d’audit et de contrôle, la révision des modalités de conventionnement entre l’État et les MDPH, etc.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Le pilotage de l’AAH, au travers des procédures d’attributions et de contrôle, compte parmi les transformations qui s’engagent aujourd’hui pour améliorer le service rendu par les MDPH, autour de plusieurs objectifs, qu’il s’agisse de la simplification de l’accès aux droits, de la maîtrise des délais de réponses, d’un travail d’évaluation qui facilite une réponse plus en ligne avec les choix et désirs des personnes, notamment dans le champ du travail, ou encore d’un renforcement de l’accompagnement des personnes dans l’exécution de leurs droits.
 
@@ -3646,7 +3565,6 @@ Des dispositifs ont donc été mis en place afin de renforcer le pilotage de l�
 Sur notre demande, une mission de l’IGAS étudie depuis avril 2019 l’opportunité et la faisabilité d’une mission nationale de contrôle et d’audit des MDPH, qui pourrait notamment analyser les modalités d’attribution de l’AAH. Cette mission nationale de contrôle pourrait se voir confier des fonctions d’audit approfondi de plusieurs MDPH par an, afin d’en contrôler le fonctionnement et l’organisation et de diffuser parmi le réseau les bonnes pratiques, sur le modèle de la mission nationale de contrôle des organismes de sécurité sociale. La mise en place d’une telle mission pourrait permettre de contribuer à limiter les disparités territoriales d’attribution non justifiées, et de simplifier le pilotage pour l’État, et de le situer dans une démarche partenariale avec les départements, qui partagent cette exigence de qualité de service et d’équité de traitement pour les bénéficiaires. Une gouvernance innovante et ouverte doit donc être trouvée en ce sens.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 L’ensemble de ces réflexions doit permettre à la fois de réaffirmer l’impératif de solidarité qui structure notre politique publique en direction des personnes en situation de handicap et s’est notamment traduit par un plan de revalorisation exceptionnelle du montant de l’AAH en 2018 et en 2019 ainsi que par l’affirmation de l’absence de conditionnalité de retour à l’emploi pour les personnes en situation de handicap dans la réflexion conduite sur le revenu universel d’activité, et d’augmenter significativement les choix des personnes dans une société qui doit se construire dans une ouverture bien plus forte à la différence.
 
@@ -3671,7 +3589,6 @@ Plus particulièrement, parmi les neuf recommandations soumises au débat, une e
 Comme le souligne à juste titre la Cour, le dynamisme structurel des dépenses d’AAH est essentiellement porté par l’évolution des dépenses d’AAH-2, liée à la forte croissance du nombre de ses bénéficiaires. Si le RAP 2018 fait état des évolutions du nombre de bénéficiaires des deux régimes de l’AAH, le PAP 2020 accroît le niveau d’information du Parlement en précisant les montants des dépenses d’AAH-1, d’AAH-2 et des compléments de l’AAH versés en 2017 et 2018.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 Ces données, issues des remontées comptables de la Caisse nationale d’allocations familiales et de la Caisse centrale de la mutualité sociale agricole, permettent également de constater la consolidation de l’exécution comptable et budgétaire établissant l’absence de dette supportée par la sphère sociale sur cette politique publique.
 
@@ -3710,7 +3627,6 @@ De plus, le CNSA ayant identifié ce sujet de la formation comme prioritaire, no
 Enfin, le CNFPT et l’ADF ont conclu en 2019 une convention de partenariat, qui identifie le sujet de l’autonomie comme un des sujets prioritaires. Il est certain que la mobilisation spécifique des Départements sera de nature à favoriser le déploiement de la formation auprès des MDPH, et permettra également, dans le cadre de l’approche territorialisée envisagée, d’y associer progressivement d’autres acteurs clefs, pour optimiser la synergie des interventions et apporter des solutions nouvelles à ce problème social majeur.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA DIRECTRICE GÉNÉRALE DE LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE (CNSA)
 
@@ -3749,7 +3665,6 @@ Sans attendre les conclusions de la prochaine conférence nationale du handicap,
 - le déploiement, actuellement en cours, de solutions harmonisées du système d’information des MDPH qui implique, au-delà des modifications techniques, un changement des organisations internes des MDPH sur l’instruction et l’évaluation des demandes ; il permettra également de disposer de données d’activité pour l’ensemble des MDPH à partir de 2020, d’une meilleure connaissance des situations individuelles et de mieux comprendre les disparités apparentes, les analyses existantes que mentionne la Cour n’apportant que des éléments partiels de compréhension ; à cet égard, le codage des déficiences, des besoins et des pathologies par les professionnels des MDPH est essentiel notamment en ce qui concerne l’AAH ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 - la mise en œuvre d’un accompagnement plus personnalisé des
 
@@ -3782,7 +3697,6 @@ Les MDPH jouent un rôle essentiel dans le cadre des politiques du handicap. L�
 La prochaine conférence nationale du handicap devrait porter cette ambition.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DE L’ASSEMBLÉE DES DÉPARTEMENTS DE FRANCE (ADF)
 
@@ -3819,7 +3733,6 @@ Après lecture, étude et réflexion, les recommandations que la Cour formule co
 À titre liminaire, nous regrettons certaines formulations qui ont été reçues comme « blessantes » à l’endroit des « associations », lesquelles ne sont pas des acteurs de la Société civile qui ne feraient aucun cas des finances publiques. Les sociétaires de ces associations, qui luttent contre les discriminations et pour l’égalité des chances sont également des citoyens, des parents, des amis, des proches des personnes handicapées qui, pour une large majorité, contribuent par leurs cotisations et impôts au financement de la protection sociale et de l’AAH et restent soucieux de l’efficience des deniers publics.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 Plus globalement, nous restons assez surpris que ce rapport « thématique » intervienne alors que le Gouvernement a initié une concertation sur le RUA, comme vous le savez et comme vous le mentionnez en appelant de vos vœux que vos conclusions s’inscrivent dans ce projet gouvernemental.
 
@@ -3854,7 +3767,6 @@ Il conviendrait dans ces conditions de conserver un minimum-plancher qui serait 
 La situation du conjoint, s’agissant d’une prestation en espèces de Sécurité sociale, ne serait pas une condition de la modulation ou du versement de la prestation. Sur ce point la FNATH est favorable à une étude et évaluation.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 Ces travaux devraient prendre en compte la situation des bénéficiaires de l'AAH selon un taux supérieur ou inférieur à 80 %, en tenant compte de leur capacité ou non à exercer un emploi.
 
@@ -3893,7 +3805,6 @@ La question n’est donc pas de conditionner l’attribution de l’AAH-2 à une
 S’agissant de la recommandation liée à la nécessité de disposer d’un système d’information installé par chaque MDPH et permettant une connaissance fine des populations, la FNATH ne peut qu’encourager ce mouvement qui seul permettra de poser un diagnostic partagé et donc vérifié des enjeux de l’AAH.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DE LA CONFÉDÉRATION FRANÇAISE POUR LA PROMOTION SOCIALE DES AVEUGLES ET AMBLYOPES (CFPSAA)
 
@@ -3950,7 +3861,6 @@ Les associations représentantes des personnes handicapées qui freinent les ré
 Dire que les associations « ont acquis une place centrale dans les différents niveaux de conception et d’exécution des politiques qui leur sont destinées » ne correspond à la réalité du terrain. Elles ne décident pas, elles sont consultées. D’ailleurs, l’instance de débat entre les pouvoirs publics et les associations s’appelle Conseil National Consultatif des Personnes handicapées.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 Le vote défavorable à une proposition de loi n’entrave pas son adoption.
 
@@ -4005,7 +3915,6 @@ Quand ils ne sont pas pris en compte, ces facteurs produisent la non-participati
 La cause du handicap est une déficience mais elle est renforcée par une situation. Le rapport de la Cour des comptes s’obstine à remettre en cause les travaux de l’OMS, parle de changement profond de la notion de handicap qui est maintenant de nature « sociétale », sous-entend que de simples difficultés psychologies liées à des difficultés économiques et sociales permet d’accéder à l’AAH, est une approche erronée.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 Parler de « handicap social » entretient la confusion entre le champ de la précarité sociale et le champ du handicap tel que défini dans la loi de 2005.
 
@@ -4060,7 +3969,6 @@ budgétaire de cette allocation au sein du budget de l’État et sur la nécess
 L’APAJH considère que les droits instaurés par la loi du 30 juin 1975 et réaffirmés par la loi du 11 février 2005 doivent pleinement être ouverts à toutes les personnes en situation de handicap, en s’appuyant sur la solidarité nationale que notre pays leur doit, et conformément à l’article 21 de la Déclaration des droits de l’Homme et du Citoyen du 23 juin 1793 qui stipule que « les secours publics sont une dette sacrée. La société doit la subsistance aux citoyens malheureux, soit en leur procurant du travail, soit en assurant les moyens d’exister à ceux qui sont hors d’état de travailler ». À cet égard, nous nous permettons de rappeler que le montant actuel maximum de l’AAH (900 €) demeure inférieur au seuil monétaire de pauvreté, fixé à 1 026 €.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 Pour sa part, l’APAJH se réjouit de voir davantage de bénéficiaires potentiels de l’AAH solliciter et parfois obtenir l’ouverture de leur droit garanti par la loi, et ne considère pas cet état de fait comme un « risque » comme le stipule le rapport.
 
@@ -4095,7 +4003,6 @@ Nous considérons que le devoir de notre société est de proposer une réponse 
 Nous notons également à la suite de la CNSA qu’une telle obligation pourrait heurter le principe de consentement aux soins posé par le code de la santé publique et pénaliser doublement certains bénéficiaires de l’AAH, en particulier les personnes en situation de handicap psychique.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 ###### 5. Instaurer un entretien d'évaluation de l’employabilité préalablement à l’attribution de l’AAH-2.
 
@@ -4124,7 +4031,6 @@ Cette recommandation ignore la réalité de terrain que les associations observe
 L’APAJH considère que la priorité serait davantage de garantir à toute personne en situation de handicap la possibilité d’être reçue et accompagnée par une équipe pluridisciplinaire qualifiée, diversifiée, mêlant les compétences nécessaires afin d'appréhender la complexité de la vie de chaque personne. Des moyens humains et financiers considérables doivent être mobilisés pour atteindre cet objectif, afin de garantir le respect de la dignité des personnes.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 ###### 9. Donner la majorité des voix à l’État, en tant que financeur, en CDAPH pour les décisions relatives à l'AAH.
 
@@ -4157,7 +4063,6 @@ L’AAH n’est pas un minimum social comme les autres. Elle se donne pour objec
 L’APAJH milite depuis 1962 pour la pleine citoyenneté et l’accès aux droits des personnes en situation de handicap, dans le cadre de notre République sociale, solidaire et laïque. Elle estime que si le chantier de l’AAH doit être rouvert, ce doit être pour faire progresser les droits des personnes en situation de handicap et améliorer leurs conditions de vie.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA PRÉSIDENTE DE LA FÉDÉRATION FRANÇAISE DES DYS
 
@@ -4214,7 +4119,6 @@ Ainsi, des personnes porteuses de troubles Dys peuvent se trouver dans le champ 
 Trop souvent méconnus, ces troubles et leurs conséquences sont mal évalués. Quand ils sont plusieurs à cohabiter (comorbidité) et/ou mal ou trop tardivement pris en compte, quand les compétences limites ne permettent pas de mettre en place les compensations performantes envisagées ; alors la personne devra solliciter des aides en rapport avec un trouble devenu parfois lourd et invalidant.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Les conséquences dans le domaine de l’accès à l’emploi, que ce soit dans le champ de l’emploi protégé (entreprise protégée ou ESAT) ou dans le milieu ordinaire sont complexes. Le manque d’information des managers rend difficile l’insertion professionnelle et surtout la pérennisation de l’emploi.
 
@@ -4265,7 +4169,6 @@ De même la nomenclature des déficiences utilisée par les MDPH ne permet pas d
 Cette nomenclature (de la Classification Internationale des Handicaps (CIH) - 1980) n’est plus d’actualité elle a d’ailleurs été remplacée par la Classification Internationale du Fonctionnement (CIF) en 2001.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 Elle pose de manière générale des problèmes de cohérence. Quelques exemples :
 
@@ -4358,7 +4261,6 @@ Par exemple, le chapitre XX de la CIM-10 donne une classification des causes ext
 Une catégorie « origine neurodéveloppementale », bien que peu précise, serait plus appropriée pour les troubles dys, et plus informative que la simple mention « origine inconnue ».
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 ###### 2.1.2 instituer à minima une contre-visite médicale obligatoire avant toute première attribution de l’AAH
 
@@ -4395,7 +4297,6 @@ Le projet de réforme créant le Revenu Universel d’Activité (RUA) induit for
 Il convient de rappeler qu’il faut distinguer le principe général du droit à compensation lequel doit permettre à la personne handicapée de faire face aux conséquences de son handicap (art. L. 114-1 du CASF) et la prestation de compensation du handicap (art. L.245-1 du CASF).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 Si l’on peut s’accorder sur le fait que l’AAH s’inscrive dans une logique de « réponse financière à une situation de handicap « au sens très général du terme (car l’impossibilité de subvenir aux besoins quotidiens est la conséquence directe du handicap) il ne faut pas pour autant confondre l’objectif de l’AAH avec celui de l’objet de la Prestation de Compensation du Handicap (PCH) destinée à couvrir les frais générés par le handicap.
 
@@ -4438,7 +4339,6 @@ L’accès à l’AAH (1 et 2) est conditionné à une situation de handicap, in
 L’AAH, revenu minimum d’existence, a pour objectif de couvrir les dépenses de la vie courante, et la PCH est destinée à couvrir tout ou partie des frais supplémentaires liés au handicap. Il n’y a donc pas de confusion entre les deux ni d’ambiguïté.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 Le rapport souligne que la PCH est restée limitée dans son ampleur du fait que les dépenses pouvant être prises en charge par la PCH sont encadrées. Or, cette explication occulte le fait que les personnes handicapées du fait d’altérations des fonctions mentales, cognitives, psychiques, neuro-développementales sont dans leur immense majorité exclues du bénéfice de la PCH qui n’a pas été conçue pour elles en 2005.
 
@@ -4481,7 +4381,6 @@ Sur la base de données plus que parcellaires, fournies par 4 départements (on 
 [^145]: 145 Cf. définition du handicap dans la C1DPH et rapport de M. Blatman au Défenseur des Droits sur la convention des Nations Unies. 146 Le non-accès à la PCH a été dénoncé par le rapport de l’IGAS de 2016 « l'évolution de la PCH ».
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 Tout aussi inquiétant, le chapitre du guide-barème relatif aux déficiences du psychisme de l'adulte est présenté en annexe du rapport pour illustrer « le flou des définitions et des critères, la difficulté à évaluer la situation en particulier ce qui établit spécifiquement le handicap et l'interprétation extensive qui peut en résulter ».
 
@@ -4526,7 +4425,6 @@ L’Unafam est favorable à :
 L’Unafam constate également des disparités entre MDPH dans les procédures d’instruction, la fixation des taux d’incapacité pour l'ouverture du droit à l’AAH, tout comme la reconnaissance de la RSDAE.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 Il est prioritaire de renforcer la formation des professionnels sur le guide-barème, la connaissance des handicaps, notamment ceux qualifiés « d'invisibles », d’améliorer le recueil d’informations nécessaires à l’application de ce guide-barème,
 
@@ -4571,7 +4469,6 @@ Cela nous semble irréalisable compte-tenu du nombre de demandes d’AAH.
 [^148]: 148 Chiffres CNAF Juin 2018 : AAH-1 = 100 421 personnes, AAH-2 = 109 577 (milieu ordinaire + ESAT).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 Cependant, il est important qu’à chaque CDAPH soient présentés et discutés des dossiers de premières demandes d’AAH, avec proposition d’accord ou proposition de rejet, avec un taux de 80 %, entre 50 et 79 %, et moins de 50 %.
 
@@ -4614,7 +4511,6 @@ Il n'est pas question de nier les liens et basculements possibles entre ces deux
 - L'entrée dans l’AAH est déterminée par l’évaluation d’un taux d’incapacité à partir de critères objectifs définis dans le guide-barème, c'est-à-dire par la reconnaissance d'une altération de fonctions à l'origine de retentissements : limitations d'activité et restrictions de participation à la vie sociale.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 La spécificité du régime de l’AAH est directement corrélée à la situation de handicap de ses bénéficiaires, qui, pour beaucoup, sera pérenne et irréversible.
 
@@ -4665,7 +4561,6 @@ Le rapport expose et interroge la place des associations dans les instances et p
 La loi du 11 février 2005 reconnaît dès son article I le rôle des associations représentatives des personnes handicapées (art. 146-1 du CASF).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 Interlocutrices des pouvoirs publics, les associations ont un rôle de représentation reconnu par l'État et siègent dans les instances territoriales et nationales.
 
@@ -4716,7 +4611,6 @@ Pour l'Unapei, plutôt que d'envisager une telle rencontre médicale systématiq
 L'Unapei considère que conditionner l'attribution de l'AAH-2 à une prise en charge médico-sociale risque, d'une part, de précariser les personnes handicapées au détriment d’un réel accompagnement dans l'accès aux soins pour les personnes qui en sont le plus éloignées, et, d'autre part, d'emboliser encore davantage les MDPH.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Nous rejoignons les propos de la CNSA sur :
 
@@ -4767,7 +4661,6 @@ Les observations d’APF France handicap s’organisent autour des recommandatio
 APF France handicap rappelle que le champ de l’AAH s’inscrit dans le cadre de la convention des Nations Unies relative aux droits des personnes handicapées dont l’article 28 reconnait le droit à un niveau de
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 « vie adéquat »149. L’AAH est construite également autour de la notion de « dette sacrée » de la société vis-à-vis des personnes en situation de handicap telle qu’énoncée à l’alinéa 11 du préambule de la Constitution de 1946150. Par conséquent, la solidarité nationale doit garantir un revenu d’existence décent et individuel, notamment, pour toutes les personnes en situation de handicap et/ou de maladie et ce, quel que soit leur âge.
 
@@ -4796,7 +4689,6 @@ Le rapport questionne à plusieurs reprises le rôle joué par les associations 
 [^152]: 152 « Par personnes handicapées on entend des personnes qui présentent des incapacités physiques, mentales, intellectuelles ou sensorielles durables dont l’interaction avec diverses barrières peut faire obstacle à leur pleine et effective participation à la société sur la base de l’égalité avec les autres ». Article 1 de la Convention.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 APF France handicap tient à rappeler l’un des fondements de l’action associative qui consiste à organiser une représentation collective des personnes et à œuvrer pour l’effectivité de leurs droits, dans une perspective d’intérêt général. Ce rôle est d’ailleurs largement reconnu par la puissance publique et il s’organise dans le cadre d’instances de concertation au sein desquelles les associations n’ont qu’un rôle consultatif et sont amenées à émettre des avis qui ne lient pas la puissance publique. Il ne s’agit nullement d’une logique de cogestion de l’AAH, comme le suggère le rapport, mais d’une logique de participation qui s’inscrit pleinement dans une perspective démocratique permettant aux acteurs associatifs représentant les personnes en situation de handicap de jouer leur rôle citoyen.
 
@@ -4823,7 +4715,6 @@ Cette présomption d’une fraude potentielle à l’AAH s’inscrit dans une re
 [^154]: 154 Le montant du seuil de pauvreté : 1 041 euros - 60 % du niveau de vie médian (Insee, données 2017). 155 Rapport du défenseur des droits, « Lutte contre la fraude aux prestations sociales : à quel prix pour les droits des usagers ? », septembre 2017.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 Le rapport s’appuie ainsi sur des constats aléatoires et inexacts (délivrance de certificats médicaux de complaisance, équipes sous dotées en médecins qui rendraient les équipes pluri disciplinaires inefficaces, MDPH débordées par le nombre de demandes et qui accorderaient des droits sans fondement ...). Les témoignages de personnes en situation de handicap illustrent plutôt des situations où certaines personnes renoncent à leurs droits face à la complexité des démarches administratives à accomplir qui peuvent se solder par un échec (ex : difficulté à faire remplir le formulaire MDPH …).
 
@@ -4862,7 +4753,6 @@ APF France handicap revendique aussi la création d’un réel revenu individuel
 Enfin, même si cela ne figure pas dans le périmètre direct du rapport, APF France handicap attire l’attention sur le fait que nombre de bénéficiaires de pension d’invalidité ont des revenus parfois très inférieurs au montant de l’AAH. L’ASI (Allocation supplémentaire d’invalidité) ne répond que partiellement au complément de ressources nécessaires pour atteindre l’AAH. L’ASI devrait être fusionnée avec l’AAH.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 Observations d’APF France handicap portant sur les recommandations énoncées dans le rapport Sur les conditions d’attribution de l’AAH :
 
@@ -4903,7 +4793,6 @@ Le rapport interroge la gouvernance actuelle de l’AAH et la place de l’État
 [^156]: 156 AAH-1 : 100 421 personnes ; AAH-2 : 109 577 (chiffres comprenant ESAT + milieu ordinaire) - Source : CNAF - DSER, fichiers définitifs ALLSTAT FR6 de juin 2018.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 ###### 3. Sanctionner financièrement l’absence de mise en œuvre par les MDPH de leurs obligations en matière de suivi statistique
 
@@ -4948,7 +4837,6 @@ L'attribution de l'AAH est aujourd'hui déconnectée de l'évaluation de capacit
 [^157]: 157 Sauf pour l'ASPA. 158 Source : Minima sociaux et prestations sociales, DREES, Edition 2018. 159 Article D.821-1-2 du code de la sécurité sociale. 160 La loi oblige le bénéficiaire du RSA à rechercher un emploi, entreprendre les démarches nécessaires à la création de sa propre activité ou entreprendre les actions nécessaires à une meilleure insertion sociale ou professionnelle.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 attribuée lorsque l'on a un taux d'incapacité inférieur à 80 %, à la condition de s'être vu reconnaître une RSDAE.
 
@@ -4996,7 +4884,6 @@ Le rapport critique à demi-mot à plusieurs reprises le rôle joué par les ass
 Les associations n'ont qu’un rôle consultatif, et leur mission est de défendre les droits des personnes, conformément à leurs statuts, et c’est encore plus vrai quand ce sont des associations RUP. Comme le rappelle la Convention ONU des droits des personnes handicapées, les politiques du handicap doivent être construites avec les personnes handicapées ou leurs représentants. La participation des personnes handicapées aux travaux qui les concernent est prévue dans la loi, par exemple au CNCPH, et réaffirmée par les politiques publiques. Nous ne comprenons donc pas cette mise en cause. Il n’appartient pas aux associations de se pencher sur le financement public des prestations et la charge qu'il représente.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 ###### 4. Rapport entre AAH et RSA
 
@@ -5029,7 +4916,6 @@ Nous sommes sidérés devant la proposition d'instituer une rencontre ou une vis
 Quand il s'agit d'autisme, quelques MDPH un peu plus pragmatiques et soucieuses des droits des personnes, s'appuient sur les évaluations que peuvent faire des médecins libéraux ou des équipes médico-sociales, en lien avec les CRA, pour faire leur travail de manière plus précise et plus juste. Avoir une reconnaissance du handicap et une AAH reste pour la plupart des adultes autistes un parcours du combattant indécent, très loin de ce que décrit le rapport. Ces failles des MDPH (incompétence des équipes, outils inadaptés, formation à côté de la plaque, turn-over des personnels) ont été soulignées par toutes les associations membres des groupes de travail de la CNH : elles n'ont pas à être imputées aux personnes concernées, qui en sont seulement les victimes.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 \4. Conditionner l'attribution de l'AAH-2 à une prise en charge médico-sociale adaptée, quand celle-ci est possible.
 

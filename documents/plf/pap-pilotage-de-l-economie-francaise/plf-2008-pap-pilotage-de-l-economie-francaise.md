@@ -73,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Pilotage de l’économie française Mission 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pilotage de l’économie française Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Pilotage de l’économie française Mission 9 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -140,7 +137,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 Statistiques et études économiques Programme n° 220 11 -->
 
 ### PROGRAMME 220
 
@@ -158,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -175,7 +170,6 @@ Le programme « Statistiques et études économiques » est un programme essenti
 En termes de gains de productivité, la réflexion prospective de l’Insee porte sur la rénovation des applications statistiques, le développement des nouvelles technologies et la poursuite de la rationalisation de l’organisation interne de l’Institut. Cette réflexion reste ouverte dans la mesure où l’INSEE doit anticiper sur l’allégement de charge attendu avec la mise en place de nouveaux outils et le recours à des solutions de mutualisation au-delà du périmètre du programme. Certains projets, ne relevant pas du métier de la statistique, ne verront leurs effets se déployer qu’à moyen terme selon le bon déroulement d’un calendrier dont l’Institut n’a pas la maîtrise. Tel est le cas des projets interministériels du nouveau système d’information des ressources humaines (SIRHIUS pour l’ex-MINEFI) et du futur système de gestion budgétaire, financière et comptable de l'État (CHORUS). Le chantier consacré à la réforme des services d’administration des ressources en direction régionale prend en compte l’évolution de la fonction de gestion et la recherche de rationalisation. Les solutions mises en œuvre bénéficieront à terme du développement des nouveaux outils. Elles conjuguent la mutualisation des moyens entre établissements régionaux et une réorganisation visant au développement des fonctions de gestion des ressources humaines. En matière de diffusion et d’action régionale, les orientations Moyen Terme préconisent la diffusion la plus large des informations par Internet, d’une part, et l’amélioration du service rendu aux acteurs régionaux, d’autre part. La mutualisation des moyens évoquée précédemment sous-tend la réorganisation des services de diffusion en direction régionale. Sont distinguées les fonctions de « back  office» constituées par des pôles d’études méthodologiques d’action régionale, les fonctions de « front office » portant l’offre de l’INSEE vers les utilisateurs potentiels et la réponse à la demande assurée par le service INSEE-Contact. Cette structuration des services favorise la réorientation de la clientèle vers la consultation sur Internet, en particulier sur le site insee.fr. Les deux chantiers intitulés « RESANE » et « BRPP2 » correspondent à des opérations de réingénierie dans le domaine de la production statistique et ont également pour objectif des gains de productivité significatifs. Ils déboucheront sur des systèmes d’information rénovés et plus performants dans les domaines de la statistique d’entreprises et de la gestion des répertoires des personnes physiques. La refonte des statistiques structurelles des entreprises (programme RESANE) prévoit de tirer parti des progrès réalisés par la statistique administrative en allégeant d’autant le système d’information actuel devenu coûteux. Le projet repose sur une réingénierie importante des processus avec l’abandon des Enquêtes Annuelles d’Entreprises (EAE) dans leur forme actuelle et la fusion de processus visant à réduire le nombre de services enquêteurs de sorte que seuls l’INSEE et le SESSI resteront impliqués. Il permettra de répondre aux évolutions de la demande en termes de délais et de résultats en particulier par une meilleure connaissance des « groupes » d’entreprises. Le programme RESANE répond, d’une part, au besoin d‘information au niveau européen et constitue, d’autre part, l’une des priorités du programme moyen terme du Conseil national de l’information statistique (CNIS).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 220 Statistiques et études économiques 13 -->
 
 La rénovation du système d’information des répertoires des personnes physiques (programme BRPP2) concerne l’amélioration de la qualité de l’information et la réduction des délais de mise à jour du répertoire national d’identification des personnes physiques (RNIPP) et du fichier général des électeurs. Elle vise à rendre leur gestion plus efficace et moins coûteuse, tout en améliorant les services rendus aux administrations clientes. Elle repose sur le renouvellement de l’architecture informatique devenue trop ancienne, le développement de la dématérialisation des échanges avec nos partenaires et le développement de l’automatisation des traitements. Enfin, l’INSEE, soucieux de la qualité de sa production statistique, met en œuvre, depuis 2006, un plan d’action qualité, actualisé chaque année, qui s’appuie sur le Code de bonnes pratiques de la statistique européenne adopté en 2005. Orientations stratégiques : L’INSEE contribue activement à la construction du système statistique public européen :
 
@@ -192,7 +186,6 @@ La rénovation du système d’information des répertoires des personnes physiq
 - maintenir le niveau de qualité des enquêtes auprès des ménages pour un coût maîtrisé (objectif n°6). Ainsi les objectifs retenus au Projet Annuel de Performances, sans couvrir l’intégralité du programme, participent-ils donc bien à la mise en œuvre des priorités fixées pour les prochaines années, par le Plan d’action Moyen Terme 2006-2010.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -221,7 +214,6 @@ La rénovation du système d’information des répertoires des personnes physiq
 - INDICATEUR 6.1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 15 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -254,7 +246,6 @@ La rénovation du système d’information des répertoires des personnes physiq
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -285,7 +276,6 @@ La rénovation du système d’information des répertoires des personnes physiq
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 17 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -316,7 +306,6 @@ La rénovation du système d’information des répertoires des personnes physiq
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -346,7 +335,6 @@ La rénovation du système d’information des répertoires des personnes physiq
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 220 Statistiques et études économiques 19 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -376,7 +364,6 @@ Action n°04 (5,48%)
 Action n°05 (28,92%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Statistiques et études économiques Programme n° 220 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -403,7 +390,6 @@ Le programme aboutit à de nombreux services rendus, depuis la tenue de réperto
 Ce programme est composé de cinq actions. L’action Infrastructure statistique regroupe les activités à caractère régalien ou normatif : comptabilité nationale et indice des prix à la consommation, registres des personnes physiques et des entreprises (SIRENE), fichier électoral, recensement annuel de population, action internationale, mise à disposition de l’information auprès de tous les publics. L’action Information sur les entreprises et synthèses économiques comprend les statistiques structurelles et conjoncturelles des entreprises, l’observation et le diagnostic sur l’industrie française, les études et synthèses économiques nationales et locales, souvent en partenariat. L’action Information démographique et sociale comprend les informations de cadrage nécessaires à l’élaboration ou à la mise en œuvre de grandes politiques sociales nationales et locales, souvent en partenariat. L’action Formation regroupe les écoles supérieures de statisticiens-économistes. Enfin, l’action Soutien regroupe les fonctions de direction, de gestion des moyens, de communication et de formation continue lorsqu’elles bénéficient indistinctement à l’ensemble des actions.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 220 Statistiques et études économiques 21 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -418,7 +404,6 @@ ACTION n° 04 : Formation
 ACTION n° 05 : Soutien
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Statistiques et études économiques Programme n° 220 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -429,7 +414,6 @@ ACTION n° 05 : Soutien
 L’action regroupe les activités à caractère régalien et normatif. Leur nature est diverse : établissement des comptes nationaux, collecte et calcul de l’indice des prix à la consommation, réalisation du recensement de la population et tenue des registres relatifs aux personnes physiques, en collaboration avec les services d’état civil des mairies et enfin gestion du répertoire des entreprises, en association avec les centres de formalités des entreprises et diverses autres administrations. Elle comprend également la mise à disposition de l’information à tous les publics, mission centrale assignée à l’INSEE et aux services statistiques tels que le SESSI. Le recensement de la population est une opération de grande envergure dont la méthodologie vient d’être rénovée et qui s’étend sur un cycle de 5 années. Pour cette raison, l’action infrastructure statistique est décomposée en deux parties, afin d’assurer l’identification des crédits qui lui sont consacrés. L’infrastructure statistique comprend également l’activité de mise à disposition externe de l’information. Infrastructure statistique hors recensement de la population Cette première partie comporte 6 composantes. 1) Les normes, la méthodologie, la coordination nationale et internationale. Les statistiques nationales s’inscrivent dans un contexte national, européen et international plus large que le seul périmètre du programme, puisqu’elles couvrent l’ensemble du système statistique public. Conformément à la loi du 7 juin 1951, l’INSEE coordonne ce système et anime les travaux de construction de normes, notamment des nomenclatures économiques et sociales, de niveau français, européen ou mondial. La construction européenne implique la mise en place de ces différents outils de base de la statistique, selon des concepts et calendriers souvent contraignants, en vue de l’élaboration des données à produire. 2) La comptabilité nationale permet d’établir les références macroéconomiques majeures nécessaires au pilotage économique et social. L’indice des prix à la consommation constitue l’une de ces références essentielles. 3) Le système informatisé du répertoire national des entreprises et des établissements (répertoire SIRENE). En collaboration avec les centres de formalités des entreprises et d’autres organismes publics, l’INSEE tient à jour le répertoire SIRENE : celui-ci enregistre dans les meilleurs délais les événements juridiques essentiels touchant les entreprises et leurs établissements. 4) Le répertoire national d'identification des personnes physiques (RNIPP). L’INSEE met à jour les répertoires des personnes physiques à partir des données qui lui sont transmises par les services chargés de l’état civil dans les mairies. 5) Le fichier électoral. En partenariat avec les mairies, l’INSEE assure la tenue et la mise à jour régulière des données du fichier électoral. 6) La mise à disposition externe de l’information. La mise à disposition de l’information auprès de tous les publics potentiellement utilisateurs est au centre des activités du programme : au-delà de la donnée brute, son conditionnement, sa mise sur support externe, sa présentation et, le cas échéant, le commentaire afférent, sont indispensables pour la rendre véritablement accessible à tous. Cette mise à disposition fait l’objet d’une offre active et cohérente sur l’ensemble du territoire. Elle repose de plus en plus sur l’utilisation des technologies de l’information dans un cadre de gratuité. Recensement de la population La seconde partie de l’action porte sur le recensement de la population dont l'objectif administratif premier est la production de résultats fiables et récents relatifs à la population légale de chaque commune. Depuis 2004, cette opération est annualisée avec une enquête exhaustive tous les cinq ans par rotation dans les communes de moins de 10.000 habitants et un sondage annuel dans les communes de 10.000 habitants ou plus. Elle mobilise pendant trois mois, pour la phase de collecte, l’intervention d’agents recenseurs recrutés par les collectivités locales qui reçoivent à cet effet une dotation particulière.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 220 Statistiques et études économiques 23 -->
 
 ### ACTION n° 02 Information sur les entreprises et synthèses économiques
 
@@ -454,7 +438,6 @@ Ce premier domaine regroupe les activités d’enquêtes statistiques et les ét
 Face aux importantes mutations que connaît l’industrie française depuis trois décennies, il a paru important de développer, pour ce second domaine, conduit par le SESSI, deux axes d’analyse : l’observation et le diagnostic. Le premier axe vise à établir un ensemble de constats (conjoncturels ou structurels, sectoriels ou thématiques) sur l’industrie française. Il conduit à la réalisation de travaux statistiques dont les résultats sont largement diffusés. Le second axe le complète par des études visant à mettre en évidence les mécanismes à l’œuvre sur un vaste ensemble de thématiques : aspects économiques généraux, spécificités sectorielles, mondialisation, recherche et développement, innovation, etc.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Statistiques et études économiques Programme n° 220 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### ACTION n° 03 Information démographique et sociale
 
@@ -489,7 +472,6 @@ Dans le cadre d’une décentralisation accrue des responsabilités publiques en
 Cette action correspond au Groupe des écoles nationales d’économie et statistique (GENES). La formation de statisticiens-économistes pour l’administration et les secteurs public et privé est une mission de l’INSEE : elle contribue à la diffusion et au développement des connaissances dans les domaines de la statistique, de l’économie, de la finance, de la sociologie quantitative et du traitement de l’information. Le GENES regroupe deux grandes écoles, l’École nationale de la statistique et de l’administration économique (ENSAE) et l’École nationale de la statistique et de l’analyse de l’information (ENSAI), qui accueillent chacune plus de 300 étudiants. Ces écoles s’appuient sur un ensemble d’enseignants-chercheurs (CREST, centre de recherche en économie et statistique) et participent aux actions de formation continue pour les administrations et les entreprises (CEPE, centre d’étude des programmes économiques). En conformité avec les orientations de la loi de programme n° 2006-450 du 18 avril 2006 pour la recherche, l’ENSAE participe à plusieurs regroupements, dont l’École d’économie de Paris (EEP) et l’Institut d’économie et de finances (INSEFI).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 220 Statistiques et études économiques 25 -->
 
 ### ACTION n° 05 Soutien
 
@@ -498,7 +480,6 @@ Cette action correspond au Groupe des écoles nationales d’économie et statis
 Cette action regroupe l’ensemble des activités contribuant aux autres actions du programme sans qu’il soit possible de les affecter plus particulièrement à l’une ou l’autre d’entre elles. Elle comprend d’une part, les fonctions de direction exercées à la Direction générale et dans les établissements régionaux, d’autre part, les fonctions de gestion des ressources humaines et des moyens à la Direction générale et en Direction régionale. Une part importante des moyens engagés pour le support informatique, tout particulièrement les infrastructures, relève de l’action soutien. Enfin, la communication générale de l’Institut et l’activité de formation dispensée aux agents dans le cadre de la formation continue, lorsqu’elle n’est pas dédiée à la réalisation d’une opération particulière, incluant à ce titre l’ensemble des activités du Centre de formation INSEE de Libourne (CEFIL), sont partie prenante de l’action de soutien.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -523,7 +504,6 @@ Précisions méthodologiques : L’écart est apprécié d’après son signe en
 Cet objectif vise la qualité et la rapidité de la production des indicateurs économiques. En matière d’indicateurs conjoncturels, la fraîcheur de l’information est un critère important de qualité. Une norme internationalement reconnue fixe les délais dans lesquels chacun des six indices retenus doit être envoyé à Eurostat. On observe chaque mois la date de cet envoi, qui peut être légèrement antérieure à la mise à disposition du public des indices, l’envoi à Eurostat étant fait sous embargo pour le calcul des indices agrégés européens.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 27 -->
 
 ### INDICATEUR 2.1 : Ecart (retards cumulés en jours) entre les dates de diffusion des indices économiques conjoncturels et les dates prévues dans les engagements européens
 
@@ -554,7 +534,6 @@ Le recensement de la population a deux principaux objectifs : la détermination 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### OBJECTIF n° 4 : Améliorer la rapidité d’immatriculation des entreprises au répertoire SIRENE
 
@@ -575,7 +554,6 @@ Précisions méthodologiques : Les stocks de liasses non traitées par les équi
 L'allégement de la charge de réponse des entreprises est une préoccupation depuis longtemps affirmée par l'INSEE et par le SESSI. Cette préoccupation est largement reprise au plan européen. Pour autant, cet allégement ne doit se faire au détriment ni de la mise à disposition des décideurs des informations qui leur sont nécessaires, ni de la qualité de celles-ci ; l'allègement est donc prioritairement recherché dans une utilisation des technologies plus économes en ressources : méthodologie statistique, technologie de l'information, etc. Depuis plusieurs années, sont ainsi mis à la disposition des entreprises des sites Internet pour répondre aux enquêtes statistiques. L'effort pour alléger la charge de réponse des entreprises est suivi à l'aide d'un indicateur mesurant la propension des entreprises à utiliser les sites Internet pour leurs réponses. Plus le site facilite réellement la réponse de l'entreprise, plus il pourra être utilisé. La valeur cible de l’année 2008 est inchangée. La réalisation 2006 enregistre un meilleur résultat que la prévision (valeur modifiée). Ce résultat est en partie dû aux efforts de promotion effectués auprès des entreprises, pour les inciter à utiliser toutes les possibilités de réponse par Internet qui leur sont offertes. Par ailleurs, les restitutions ciblées d'information ont été développées, ce qui permet aux entreprises qui répondent par Internet d'accéder plus rapidement aux résultats qui les intéressent.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 29 -->
 
 ### INDICATEUR 5.1 : Pourcentage de variables-entreprises transmises par les entreprises via Internet dans le cadre du suivi mensuel et annuel de la production et des entrées de commandes
 
@@ -604,7 +582,6 @@ La fiabilité des résultats obtenus à partir des enquêtes par sondage réalis
 Précisions méthodologiques : Cet indicateur a été calculé pour la première fois en 2005 sur l’enquête emploi et son enquête complémentaire. L’année 2005 est l’année de référence. Les années suivantes, l’indicateur sera calculé en € constants, sur un périmètre constant. En l’absence d’expérience sur le comportement de l’indicateur, il est raisonnable d’envisager un intervalle de confiance de +/-10% autour d’une valeur de référence fixée à 0,50 pour définir la stabilité. La valeur plancher au-dessous de laquelle, suivant cette règle, on observe une dégradation du ratio est fixée à 0,45. Source des données : INSEE-fichiers de gestion.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -643,7 +620,6 @@ Précisions méthodologiques : Cet indicateur a été calculé pour la première
 Pour 2008, le plafond d’emplois du programme s’élève à 6.131 ETPT, dont 522 de catégorie A+, 1.261 de catégorie A, 2.214 de catégorie B, 2.134 de catégorie C. Les coûts moyens des agents du programme sont de 90.341 € pour un agent de catégorie A+, 54.276 € pour un agent de catégorie A, 37.476 € pour un agent de catégorie B, et 31.151 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales. Le programme connaît une diminution de son plafond d’emplois par rapport à 2007 de 111 ETPT.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 31 -->
 
 Pour l’année 2008, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
@@ -685,7 +661,6 @@ Toutes catégories confondues, 345 entrées sont prévues, dont 170 au titre des
 Un GVT négatif de 7,86 millions d’euros représente l’économie naturelle due à l’écart de rémunération entre les sortants et les entrants.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Les personnels du programme connaissent une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents a été provisionnée pour 2,13 millions d’euros.
 
@@ -721,7 +696,6 @@ Une enveloppe de 5,08 millions d’euros a été prévue pour le programme au ti
 Le programme 220 présente d’autres dépenses de personnel indépendantes de son plafond d’emploi. La rémunération des enquêteurs prévue pour 2008 s’élève à 18,84 millions d’euros, les indemnités d’enseignement et de jury à 3,12 millions d’euros et celles des doctorants du CREST à 0,53 million d’euros. Les prestations sociales et allocations diverses prises en charge par l’État dont le financement est prévu par le programme sont estimées à 3,43 millions d’euros.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 33 -->
 
 Elles concernent notamment les congés de longue durée (revenu de substitution des agents en position de CLD), les accidents de service / accidents du travail et maladies professionnelles, les revenus de remplacement du congé de fin d’activité, les allocations pour perte d’emplois, les allocations d’invalidité temporaire, et le capital. Le remboursement forfaitaire des trajets domicile-travail coûte 0,83 millions d’euros au programme. Le financement de ces prestations sociales est prévu dans les crédits du programme.
 
@@ -738,7 +712,6 @@ Les crédits du titre 2 qui lui sont consacrés sont inscrits au sein du program
 -les aides pécuniaires (secours d’urgence non remboursables) attribuées aux agents confrontés à un ou des évènements ayant pour conséquence de déstabiliser gravement leur budget (3,03 millions d’euros de dépenses en 2006, 2.464 bénéficiaires pour un montant moyen de 1.231 €) ; - les subventions interministérielles pour séjours d’enfants : 0,43 million d’euros de dépenses en 2006 pour 8.717 bénéficiaires et 80.702 jours subventionnés (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par les services d’action sociale du MINÉFI) ; il s’agit d’une prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère. Remarque : les dépenses hors titre 2 du programme sont couvertes, pour partie et en fonction des besoins de financement constatés en gestion, par le produit de la rémunération des services rendus par l’INSEE. Celui-ci est rattaché par voie d’attribution de produits, en application de la procédure définie dans l’article 17-III de la loi organique n° 2001-692 relative aux lois de finances. Ces prestations fournies par l’INSEE sont des prestations d’ordre général (vente de publication, organisation de conférences ou de séminaires, conventions d’études, recensements complémentaires, etc.) prévues par le décret n° 95-171 du 17 février 1995. L’INSEE perçoit également par voie de fonds de concours des contributions de l’Union européenne à certaines de ses enquêtes et études. Ces fonds peuvent aussi être rattachés sur les différentes actions du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p034-t173 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -761,7 +734,6 @@ Les crédits du titre 2 qui lui sont consacrés sont inscrits au sein du program
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -801,7 +773,6 @@ Il est prévu 2,11 millions d’euros au titre des crédits de personnel pour r�
 Un aspect essentiel de l’action Infrastructure statistique concerne les recensements de population réalisés chaque année par l’INSEE. En 2008, l’INSEE réalisera le recensement annuel de population auprès de 8.101 communes de métropole et des DOM, soit une commune de moins de 10.000 habitants sur cinq, et toutes les communes de 10.000 habitants et plus (par sondage auprès de 8% environ des habitants pour ces dernières). La population visée est de l’ordre de 9 millions de personnes et correspond à 4.510.000 logements. Parallèlement, 6.800 communautés seront recensées par des enquêteurs de l’INSEE. 540 superviseurs, agents titulaires de l’INSEE principalement, seront mobilisés en janvier-février 2008 et accompagneront les enquêtes de recensement réalisées sous la responsabilité des communes concernées. Le recensement de la population de Wallis-Et-Futuna sera réalisé également en 2008, sous la responsabilité de l’INSEE.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 En crédits de fonctionnement et d’interventions le coût annuel estimé pour la réalisation de ces deux recensements de population en 2008 s’élève à 29,10 millions d’euros en AE et 28,50 millions d’euros en CP, dont 18,33 millions d’euros au titre de la seule dotation forfaitaire de recensement versée aux communes. Les crédits au titre des marchés informatiques s’élèvent à 5,143 millions d’euros en AE et 5,139 millions d’euros en CP, essentiellement consacrés au marché d’acquisition des données (montant en hausse par rapport à 2007 compte tenu du quadruplement de l’échantillon démographique permanent). Le reste des crédits de fonctionnement - hormis les 0,18 millions d’euros prévus pour le recensement de Wallis-Et-Futuna - concerne pour l’essentiel les achats de fichiers administratifs, ainsi que les prestations diverses d’impression, de communication externe et interne (3,06 millions d’euros en AE et 2,32 millions d’euros en CP), auxquels il convient d’ajouter les crédits inscrits aux BOP des directions régionales pour financer les déplacements des superviseurs et diverses prestations induites par le recensement de la population en région (transports de documents entre communes et INSEE, affranchissement de courriers à destination des communes, téléphone, etc.) soit 2,50 millions d’euros en AE=CP.
 
@@ -820,7 +791,6 @@ L’action Infrastructure statistique regroupe d’autres activités à caractè
 Une dotation forfaitaire de recensement est versée chaque année aux communes concernées. Elle dépend du nombre d’habitants et de logements à recenser par commune. Pour 2008, le montant de la dotation est de 1,68 € par habitant de métropole (2,01 € dans les DOM) et de 1,02 € par logement en métropole (1,21 € dans les DOM) avec un minimum de 124 € par commune. La dotation globale à verser aux communes au titre du recensement annuel s’élève ainsi pour 2008 à 18,33 millions d’euros en AE et CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 37 -->
 
 <!-- tableau id=p037-t151 pages=37 -->
 - **Titre** : ACTION n° 02 : Information sur les entreprises et synthèses économiques
@@ -860,7 +830,6 @@ L’action Information sur les entreprises et synthèses économiques comprend l
 Afin d’alléger la charge de réponse aux enquêtes statistiques des entreprises, de nombreuses données comptables sont achetées à d’autres acteurs publics. Par exemple, les abonnements aux banques de données et autres fichiers relatifs aux entreprises font l’objet d’une demande inscrite au budget à hauteur de 0,30 million d’euros en CP. Les demandes relèvent aussi des frais de routage liés aux enquêtes annuelles d’entreprises dans le commerce et les services. Cette première catégorie de dépenses représente au total 1,1 million d’euros en AE et 0,71 million d’euros en CP. Le projet RESANE vise à mettre en œuvre à partir de 2009 une réorganisation de fond de la statistique structurelle relative aux entreprises. Cette opération nécessite des crédits de sous-traitance informatique à hauteur de 2 millions d’euros en AE=CP. Les crédits liés aux dépenses informatiques s’élèvent à 4,47 millions d’euros en AE et à 4,68 millions d’euros en CP. Le SESSI contribue, par ailleurs, à hauteur de 0,225 million d’euros en AE et CP aux crédits informatiques relatifs à cette action. La dotation de fonctionnement, dépenses informatiques comprises, de cette action s’élève au global à 8,615 millions d’euros en AE et 8,435 millions d’euros en CP, dont 0,82 million d’euros en AE et CP pour le fonctionnement du SESSI (hors informatique). Remarque : le SESSI perçoit, par voie d’attribution de produits, des recettes perçues en contrepartie de travaux statistiques et du produit de la vente de ses publications, en application de la procédure prévue dans l’article 17-III de la loi organique relative aux lois de finances.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p038-t151 pages=38 -->
 - **Titre** : ACTION n° 03 : Information démographique et sociale
@@ -914,7 +883,6 @@ Les enquêtes auprès de ménages sont le plus souvent réalisées en partenaria
 - enquête Technologies de l’information et de la communication : 0,02 million d’euros.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 39 -->
 
 <!-- tableau id=p039-t202 pages=39 -->
 - **Titre** : Les crédits de l’action couvrent également les dépenses informatiques spécifiques à hauteur de 3,30 millions d’euros en AE et 3,48 millions d’euros en CP. ACTION n° 04 : Formation
@@ -954,7 +922,6 @@ L’action Formation recouvre le Groupe des écoles nationales de l’économie 
 Les crédits de fonctionnement, pour cette action, se montent à 2 millions d’euros en AE et en CP. En application du décret n° 2006-781 du 3 juillet 2006 versant aux fonctionnaires stagiaires en formation initiale des indemnités de stage, celles-ci sont inscrites en 2008 à hauteur de 638.000 €. Pour le reste du fonctionnement la dotation reste stable par rapport à 2007. Cette maîtrise de la dépense courante permet aux deux grandes écoles de l’INSEE, dont la fonction dépasse la seule mission de formation des cadres supérieurs de l’INSEE, de former des professionnels de très haute qualification pour les entreprises françaises et européennes. L’ENSAE dont les débouchés sont l’économie, la finance et l’assurance se classe parmi les dix premières écoles scientifiques en termes de recrutement et de salaires. L’ENSAI implantée en Bretagne depuis 1996 offre des débouchés dans les applications de la statistique à la gestion, l’industrie, la santé et les développements des nouveaux traitements de l’information. C’est une école d’ingénieurs qui malgré sa jeunesse offre des débouchés dont la valorisation par le marché du travail lui offre une place enviée. Ces résultats sont obtenus à des coûts par étudiant de niveau « Master » comparables voire inférieurs aux autres formations universitaires de ce niveau. Il faut ajouter que le montant des crédits ci-dessus concerne aussi le centre de recherche, le CREST, qui couvre les domaines de recherche des écoles et de l’INSEE. En économie, ce centre se place parmi les trois premiers centres français et les dix premiers en Europe.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### DÉPENSES D’INFORMATIQUE
 
@@ -990,7 +957,6 @@ Les dépenses informatiques, à hauteur de 1,245 million d’euros en AE et en C
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 41 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1023,7 +989,6 @@ Les dépenses informatiques de soutien correspondent aux dépenses relatives aux
 Pour 2008, le besoin de couvrir des engagements liés à des opérations ayant fait l’objet d’une affectation d’autorisations d’engagement sur exercices antérieurs explique une demande de CP supérieure à celle des AE. La gestion budgétaire des opérations immobilières, initialement confiée aux établissements régionaux est transférée, depuis 2006, à l’échelon central. Ces opérations concernent la réalisation d’une série de travaux de réfection d’étanchéité des toitures et terrasses, de remplacement de câblage informatique et de travaux d’amélioration de la qualité thermique des locaux (changement de menuiseries, travaux de chaufferie). L’année 2008 doit également enregistrer le paiement des premières situations de travaux de réhabilitation lourde de l’établissement d’Aquitaine, dont le marché doit être notifié au quatrième trimestre 2007, ainsi que celui des premières opérations importantes de désamiantage. Les AE affectées sur exercices antérieurs ne seront pas engagées dans leur intégralité en 2007. Certaines opérations sont en effet encore en phase d’étude et les marchés de travaux seront engagés en 2008. Cela concerne notamment les directions régionales de Midi-Pyrénées, d’Auvergne et de Lorraine. L’objectif prioritaire étant de mener à terme ces opérations en cours, avant de lancer d’autres projets d’entretien lourd qui par ailleurs doivent s’inscrire dans un schéma de stratégie immobilière. La demande d’AE pour 2008, inférieure à celle formulée ces deux dernières années, 1,1 million d’euros au lieu de 3,3 millions d’euros en 2007 et 2,8 millions d’euros en 2006, vise en particulier à couvrir de nouvelles opérations de désamiantage. Au total, la demande de crédits immobiliers pour 2008 s’établit à 1,1 million d’euros en AE et 3,73 millions d’euros en CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p042-t229 pages=42 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1036,7 +1001,6 @@ Pour 2008, le besoin de couvrir des engagements liés à des opérations ayant f
 40.000 € en AE et CP permettent notamment de financer les subventions à des associations nationales et internationales de statisticiens et d’économistes.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 43 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1115,7 +1079,6 @@ Soutien
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLF 2008 -->
 
 ### OBSERVATIONS
 
@@ -1148,7 +1111,6 @@ COMMENTAIRE DES RESULTATS
 A ce stade et malgré le peu de recul que permet le caractère récent de l’exercice, l’analyse des coûts du programme a permis d’identifier que la part relative des crédits de soutien est relativement importante (36%) dans le total après ventilation, (soit 26% pour le soutien interne au programme et 10% pour le soutien assuré par le programme « Conduite et pilotage des politiques économique et financière »), du fait de l’importance des moyens indivis qui couvrent pour l’essentiel le fonctionnement lié aux activités transversales.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 Politique économique et de l’emploi Programme n° 305 47 -->
 
 ### PROGRAMME 305
 
@@ -1166,7 +1128,6 @@ A ce stade et malgré le peu de recul que permet le caractère récent de l’ex
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique économique et de l’emploi Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1187,14 +1148,12 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 - INDICATEUR 2.1 : Délais de codification et de production des textes d’application
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 305 Politique économique et de l’emploi 49 -->
 
 ### OBJECTIF 3 : Assurer la transposition des directives européennes dans les délais
 
 - INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition - INDICATEUR 3.2 : Nombre de directives restant à transposer et dont la date de transposition est dépassée
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique économique et de l’emploi Programme n° 305 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1229,7 +1188,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 51 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1260,7 +1218,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique économique et de l’emploi Programme n° 305 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p052-t237 pages=52 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1283,7 +1240,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 53 -->
 
 ### PRÉSENTATION DES DÉPENSES FISCALES1
 
@@ -1341,15 +1297,12 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique économique et de l’emploi Programme n° 305 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 53 -->
 
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que le chiffrage de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux » élargit la notion de « dépense fiscale » aux mesures dérogatoires applicables aux impôts directs locaux présentant un impact direct sur les ressources et les charges de l'État (mesures compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 305 Politique économique et de l’emploi 55 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1376,7 +1329,6 @@ Action n°03 (3,33%)
 Action n°04 (5,11%)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique économique et de l’emploi Programme n° 305 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1405,7 +1357,6 @@ Le programme est structuré en quatre actions :
 4/ Moyens des programmes "accès et retour à l’emploi" et "accompagnement des mutations économiques et développement de l’emploi"
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 305 Politique économique et de l’emploi 57 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -1418,7 +1369,6 @@ ACTION n° 03 : Elaboration de la législation fiscale
 ACTION n° 04 : Moyens des programmes "accès et retour à l’emploi" et "accompagnement des mutations économiques et développement de l’emploi"
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique économique et de l’emploi Programme n° 305 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1445,7 +1395,6 @@ Cette action, mise en œuvre par la Direction Générale du Trésor et de la Pol
 Cette finalité concentre les activités nécessitant une expertise financière pour conseiller le ministre chargé des finances et mettre en œuvre les décisions du Gouvernement qui intéressent la politique économique et financière de l’État et la préservation de ses intérêts patrimoniaux. L’objectif qui dicte l’action de la DGTPE est de stimuler la croissance de l’économie française, de défendre ses intérêts dans une économie globalisée, avec le souci de protéger les épargnants, les emprunteurs, les investisseurs et les assurés.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 305 Politique économique et de l’emploi 59 -->
 
 Dans ce cadre, la DGTPE contribue ainsi plus particulièrement :
 
@@ -1474,7 +1423,6 @@ Cette finalité est mise en œuvre sous deux formes :
 - La préparation et la mise en œuvre de la politique commerciale extérieure de la France : la politique commerciale, qui régit nos échanges de biens et de services, joue un rôle de plus en plus déterminant pour le développement des économies, comme pour notre société. Pour la France, cette politique est définie en concertation avec ses partenaires européens au niveau communautaire depuis le traité de Rome. Elle se traduit par des accords tant multilatéraux, à l’Organisation Mondiale du Commerce (OMC) notamment, que bilatéraux, entre l’Union européenne et des pays ou groupes de pays tiers, accords qu’il convient d’élaborer, de négocier, puis de faire respecter. Sous l’autorité du Gouvernement, la DGTPE prépare et met en œuvre la politique commerciale extérieure de la France. Elle représente la France au Comité 133 qui assiste la Commission dans l’élaboration de la politique commerciale de l’Union européenne. La DGTPE s’appuie sur le réseau international du MINEFE décrit dans l’action 2 « Développement international de l’économie française », dans lequel elle a notamment organisé un réseau mondial de 18 correspondants multilatéraux et 4 correspondants en propriété intellectuelle. Un réseau « lutte contre la contrefaçon » a également été mis en place en 2004.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique économique et de l’emploi Programme n° 305 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Cette composante contribue à l’ouverture des marchés extérieurs de biens et de services, dans un sens favorable aux intérêts offensifs de la France. L’accent est mis essentiellement sur l’avancée des négociations multilatérales en matière d’agriculture, d’industrie et de services et sur l’établissement d’accords préférentiels entre l’Union et les pays tiers. La politique commerciale n’a pas pour seul objectif l’ouverture des marchés. Il est tout aussi important qu’elle s’accompagne de la définition de règles, nécessaires au développement harmonieux des échanges internationaux. L’existence d’une institution multilatérale, l’OMC, garante de règles communes à l’ensemble de ses membres et approuvées à l’unanimité, est le meilleur garant d’un commerce équitable. Mais il faut que ce cadre progresse et que les règles communes soient respectées : c’est le rôle des instruments de politique commerciale (antidumping, anti-subvention, sauvegarde) et des procédures engagées devant l’organe de règlement des différends de l’OMC. La DGTPE participe également, à l’OCDE, à l’élaboration d’un cadre international offrant des conditions de concurrence loyale en matière de crédits à l’exportation. Enfin, comme les Gouvernements et la société civile militent en faveur d’une plus grande cohérence entre la politique commerciale et les autres politiques publiques (développement durable, santé, éducation, diversité culturelle, etc), la DGTPE s’attache, tant au niveau international (au Conseil de l’Union européenne, à l’OCDE et aux côtés des institutions de Bretton Woods et des Nations Unies) qu’au plan national dans les diverses instances de coordination existantes, à ce que les politiques françaises en matière de développement et de commerce soient cohérentes. Cette action retrace les moyens en personnel et de fonctionnement nécessaires à l’ensemble de ces activités à l’exception du réseau international et régional de la DGTPE qui relève de l’action 2. Les politiques d’interventions et celles faisant l’objet de dispositions spécifiques de la LOLF (crédits évaluatifs et comptes spéciaux) sont retracées par ailleurs au sein d’autres programmes. La part la plus significative des crédits de fonctionnement de l’action est consacrée au remboursement des missions d’intérêt général exécutées par la Banque de France pour le compte de l’État. ACTION n° 02 Développement international de l’économie française
 
@@ -1493,7 +1441,6 @@ Cette action, mise en œuvre par la Direction Générale du Trésor et de la Pol
 - la défense des positions françaises dans les négociations économiques et financières menées dans un cadre bilatéral ou multilatéral.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 305 Politique économique et de l’emploi 61 -->
 
 Les deux dernières activités contribuent à la réalisation des prestations menées, sous la tutelle de la DGTPE, par les opérateurs UBIFRANCE et Agence Française pour les Investissements Internationaux au sein de l’action 7 « Développement international et compétitivité des territoires » du programme 134 « Développement des entreprises, des services et de l’activité touristique ». Cette action retrace les moyens en personnel et de fonctionnement nécessaires à l’ensemble des activités relevant du réseau régional (DRCE) et international (Missions économiques) de la DGTPE. ACTION n° 03 Elaboration de la législation fiscale
 
@@ -1508,7 +1455,6 @@ La finalité de cette action est d’aider le Gouvernement à définir sa politi
 - des services territoriaux de la direction générale des impôts. Afin de garantir une application uniforme du droit, elle les assiste dans l’interprétation de questions juridiques complexes. La DLF contribue à l’élaboration de la norme fiscale au niveau international. Elle assure à ce titre le suivi des projets communautaires et participe à l’élaboration des règlements et directives qui concourent à l’harmonisation des législations nationales en matière de fiscalité directe et indirecte. Elle éclaire le Gouvernement sur les aspects fiscaux des évolutions institutionnelles de la construction européenne. En outre, elle représente la France dans les négociations fiscales au sein des différentes enceintes multilatérales compétentes, en particulier l’OCDE. Elle négocie les conventions fiscales bilatérales et assure le suivi de leur application. La France est liée par plus d’une centaine de conventions fiscales, ce qui constitue l’un des réseaux conventionnels les plus importants au monde. Elle participe à l’assistance administrative internationale. ACTION n° 04 Moyens des programmes "accès et retour à l’emploi" et "accompagnement des mutations économiques et développement de l’emploi"
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique économique et de l’emploi Programme n° 305 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 5,1 %
 
@@ -1519,7 +1465,6 @@ Cette action retrace les moyens en effectifs de la Délégation générale à l'
 - d'autre part, des actions orientées vers les entreprises et les salariés, destinées notamment à favoriser l’anticipation des mutations économiques, le développement des compétences, l'adaptation des qualifications et la création d'activités et d'emplois.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Politique économique et de l’emploi 63 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1560,7 +1505,6 @@ Source des données : Pour 2005 (respectivement 2006 et 2007), les prévisions s
 Précisions méthodologiques : Sources des données : Il s’agit des recettes fiscales nettes (des remboursements et dégrèvements) affectées au budget. Source des données : Pour 2007, la prévision est celle inscrite dans la loi de finances initiale pour 2007 (article 52). A l’heure d’impression des projets annuels de performances, la prévision 2008 du Gouvernement en matière de recettes fiscales n’a pas encore été arrêtée. Pour 2006, la réalisation est celle de l’exécution budgétaire. Pour 2008 et 2010, l’incertitude inhérente à la prévision de recettes dans un cadre pluriannuel conduit à des fourchettes de prévision présentées dans le débat d’orientation budgétaire (rapport sur l’évolution de l’économie nationale et sur les orientations des finances publiques). OBJECTIF n° 2 : Contribuer à l’accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d’application de la législation fiscale
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique économique et de l’emploi Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Les délais de codification et de production des textes d’application de la législation fiscale permettent de mesurer la qualité du service rendu par le programme dans ce domaine. Chaque année, la direction de la législation fiscale met à jour le code général des impôts (CGI) en y intégrant les dispositions législatives et réglementaires en vigueur au premier janvier de l’année en cours. Cet effort de codification contribue de façon essentielle à la qualité et à la lisibilité de la norme fiscale et constitue donc un élément important de l’accessibilité au droit. Pour répondre pleinement à ces objectifs, la version actualisée du CGI doit être élaborée dans les meilleurs délais en début d’année. Il a donc été décidé de retenir la date d’achèvement du CGI applicable au premier janvier comme l’un des indicateurs de qualité de la norme fiscale. Le second sous-indicateur retient le pourcentage de textes d’application publiés dans le délai de six mois après l’entrée en vigueur du texte appliqué. Il traduit ainsi les efforts réalisés par l’administration pour garantir, dans les meilleurs délais, l’applicabilité des dispositions fiscales adoptées par le Parlement.
 
@@ -1579,7 +1523,6 @@ Précisions méthodologiques : Le premier sous-indicateur retient la date de pub
 Les normes européennes contribuent à renforcer l’harmonisation des conditions économiques et sociales dans lesquelles évoluent les citoyens et des entreprises de l’Union européenne. La participation de la France à ce processus à la fois en amont et en aval permet d’asseoir sa position dans la négociation européenne. Le degré de transposition de la norme européenne dans le droit français est en particulier un facteur de crédibilité du pays. L’objectif porte en conséquence sur l’amélioration de la qualité de cette production en accroissant le nombre de textes qui sont élaborés en conformité avec le calendrier initialement prévu par chaque directive. Le premier indicateur mesure la réduction du flux de directives non transposées dans les délais et le second indicateur la diminution du stock de directives non transposées dans les délais. La lecture des résultats des années antérieures montre que l’effort de transposition porte dans un premier temps sur la résorption du stock de directives à transposer. L’objectif est de parvenir en 2008 à un apurement complet du stock et la transposition des directives l’année même où les délais de transposition arrivent à échéance. Il convient néanmoins de relever que le calendrier des transpositions par voie législative peut échapper aux services qui ne maîtrisent pas l’inscription à l’ordre du jour parlementaire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Politique économique et de l’emploi 65 -->
 
 ### INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition
 
@@ -1612,7 +1555,6 @@ Précisions méthodologiques : Source des données : SGAE (ex-SGCI), DGTPE L’i
 Précisions méthodologiques : Source des données : SGAE (ex SGCI). L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le stock est constitué par l’ensemble des directives dont la date de transposition est dépassée, c’est-à-dire le stock des directives de l’année n-1 auquel s’ajoute le flux de l’année.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1652,7 +1594,6 @@ Précisions méthodologiques : Source des données : SGAE (ex SGCI). L’indicat
 La répartition des emplois pour 2007 mentionnée dans le premier tableau relatif aux dépenses de personnel ci-dessus est celle qui figurait dans le Projet annuel de performances pour 2007.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 67 -->
 
 <!-- tableau id=p067-t153 pages=67 -->
 - **Titre** : Toutefois, l’effet de diverses décisions prises en fin de gestion 2006 et en gestion 2007 a conduit à actualiser la ventilation des emplois par catégorie de la façon suivante :
@@ -1693,7 +1634,6 @@ Toutes catégories confondues, 142,3 départs définitifs sont prévus, dont 24,
 Toutes catégories confondues, 137 entrées sont prévues hors transferts, dont 71 au titre des recrutements externes de titulaires ou de contractuels. Les autres entrées concernent pour 34 d’entre elles des accueils en détachement et 26 les retours (de congés parentaux, de congés de longue durée, etc.). Par ailleurs, 6 entrées représentent les entrées en provenance d’autres catégories d’emplois.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 S’agissant des 292 transferts :
 
@@ -1731,7 +1671,6 @@ Un GVT négatif de 2,5 millions d’euros représente l’économie naturelle du
 L’action n°01 et l’action n°02 sont mises en œuvre par la direction générale du Trésor et de la politique économique (DGTPE). Les effectifs participant à l’action n°01 sont composés à 33% de catégorie A+, 21% de A, 20% de B et 26% de catégorie C. Les agents mènent à bien des études, des analyses et des prévisions sur la mise en œuvre des politiques économiques, fiscales et budgétaires. Ils proposent et évaluent les orientations des politiques macroéconomiques ainsi que des analyses et des recommandations en matière de politiques microéconomiques et sectorielles.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 69 -->
 
 Ils apportent une expertise dans le domaine de la politique financière et de la négociation économique et financière et veillent au financement de l’économie et à la gestion des intérêts patrimoniaux de l’État. Les effectifs participant à l’action n°02, appartiennent au réseau régional (directions régionales du commerce extérieur) et international (missions économiques) de la DGTPE. Ils sont composés à 6% de catégorie A+, 23% de catégorie A, 9% de catégorie B et 62% de catégorie C, qui regroupent les volontaires internationaux en administration et les agents de droits locaux. L’action n°03 est mise en œuvre par les agents de la Direction de la législation fiscale. Les effectifs participant à cette action sont composés à 11% de A+, 63% de A, 7% de B et 19% de C. Les agents fournissent des expertises juridique et budgétaires afin de déterminer et de mettre en œuvre la politique fiscale du gouvernement. Ils rédigent et mettent en œuvre les textes d’application de la loi fiscale. L’action n°04 est mise en œuvre par la délégation générale à l'emploi et à la formation professionnelle – DGEFP. Les effectifs participant à l’action n°04 sont composés à 8% de catégorie A+, 65% de A, 12% de B et 15% de catégorie C. Les agents contribuent aux fonctions de conception, de pilotage, d'animation et de mise en œuvre des politiques de l'emploi et de la formation professionnelle, qui sont retracées dans les programmes 102 « Accès et retour à l'emploi », d'une part, et 103 « Accompagnement des mutations économiques et développement de l'emploi », d'autre part.
 
@@ -1750,7 +1689,6 @@ Une enveloppe de 1,35 million d’euros a été prévue pour le programme au tit
 Les prestations sociales et allocations diverses prises en charge par l’État dont le financement est prévu par le programme sont estimées à 1,34 million d’euros. Elles concernent notamment les congés de longue durée (revenu de substitution des agents en position de CLD), les accidents de service / accidents du travail et maladies professionnelles, les revenus de remplacement du congé de fin d’activité, les allocations pour perte d’emplois, les allocations d’invalidité temporaire, et le capital décès. Le financement de ces prestations sociales est prévu dans les crédits du programme.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### L’action sociale interministérielle
 
@@ -1767,7 +1705,6 @@ Les crédits du titre 2 qui lui sont consacrés sont inscrits au sein du program
 - les subventions interministérielles pour séjours d’enfants : 0,43 million d’euros de dépenses en 2006 pour 8.717 bénéficiaires et 80.702 jours subventionnés (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par les services d’action sociale de l’ex-MINÉFI) ; il s’agit d’une prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 71 -->
 
 <!-- tableau id=p071-t173 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1790,7 +1727,6 @@ Les crédits du titre 2 qui lui sont consacrés sont inscrits au sein du program
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1840,7 +1776,6 @@ Les moyens de fonctionnement courant de la direction générale du Trésor et de
 - gestion des accords de consolidation des dettes des États étrangers, - adjudication des valeurs du Trésor. La Banque de France est également rémunérée pour la tenue du fichier des démarcheurs pour le compte du comité des entreprises d’assurance.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 73 -->
 
 S’agissant de l’Institut d’émission des départements d’Outre-mer (IEDOM), la convention du 1er octobre 2002 signée avec l’État prévoit que les prestations fournies par l'IEDOM à l'État dans le cadre de l'article L.711-3 de ses statuts sont remboursées par l'État. Ces prestations sont retracées dans quatre sous-conventions :
 
@@ -1865,7 +1800,6 @@ Le montant permettra au MINEFE de participer aux initiatives d’autorité publi
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### Contribution de la France au financement de Bruegel, 0,15 million d’euros en AE et en CP
 
@@ -1903,7 +1837,6 @@ Le montant correspond à la subvention annuelle que s’est engagé à verser l�
 Dépenses de fonctionnement : 35.220.000 € en AE et en CP. Les dépenses de fonctionnement concernent environ un peu plus de 2 000 agents de la DGTPE en poste dans le réseau à l’étranger (missions économiques - ME) et en région (directions régionales du commerce extérieur-DRCE) pris en compte dans le plafond d’ETPT du programme. A l’exception des conseillers et attachés économiques qui relèvent de l’action 2, les agents en poste à l’administration centrale en charge de la gestion ou de l’animation de ce réseau sont décomptés à l’action n°01 « Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen » de ce programme. Les principaux postes de dépenses sont les suivants : déplacements, informatique, parc automobile, formation, fonctionnement courant, charges immobilières. 70% des dépenses sont effectuées à l’étranger à partir de crédits gérés par des UO locales (dotation globale de fonctionnement). La DGTPE possède 120 UO à l’étranger (une UO par pays d’implantation) et 26 UO en région. Pour les dépenses gérées en centrale (soit 30%), elles sont gérées par une UO centrale. La DGTPE s’est engagée dans une réduction importante du coût du fonctionnement de son réseau à l’étranger. Après une baisse de 2% du coût de fonctionnement en 2007, pour 2008 les crédits inscrits dans le contrat de performance sont à nouveau en baisse de 2% conformément à l’application du contrat pluriannuel de performance 2006-2008. Le coût de fonctionnement du réseau est donc ramené de 36,52 millions d’euros à 35,92 millions d’euros (hors transfert partiel de frais de déplacement vers le programme 218 « Conduite et pilotage des politiques économique et financière » – cf infra). De plus, la mise en place de SAFU (service administratif et financier unifié) au 1er janvier 2007 dans 58 pays dans le monde fait suite aux décisions du Comité interministériel des moyens de l’État à l’étranger. Ces SAFU doivent notamment permettre aux services de l’État à l’étranger de rationaliser, de simplifier les procédures et les pratiques comptables susceptibles de conduire à terme à des économies de gestion. Sur ce total, les dépenses obligatoires 2008 devraient se répartir comme suit :
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 75 -->
 
 - 14 millions d’euros pour les baux des missions économiques (baux directs ou colocations avec le ministère des affaires étrangères), des DRCE et des charges de chancelleries pour les missions économiques installées dans les ambassades ;
 
@@ -1920,7 +1853,6 @@ Dépenses de fonctionnement : 35.220.000 € en AE et en CP. Les dépenses de fo
 L’ensemble de ce patrimoine représente 106.000 m2 de SHON pour 92.000 m2 de surface utile dont, pour les seuls bureaux, plus de 74.000m2 de SHON (dont 35.000 m2 pour les locaux en pleine propriété) pour 64.000 m2 de surface utile (31.000 m2 pour les locaux en pleine propriété). Le ratio SHON est de 35 m2/agent et de 30 m2/agent en surface utile. Les dépenses d’exploitation des immeuble (entretien courant plus consommables) se sont élevées en 2006 à 67 €/m2 SHON. Le coût exposé par les loyers au m2 SHON en 2006 a été de 232 €. Dépenses d’informatique : Si ce poste reste un poste important de dépense lié à la nature internationale de la DGTPE et aux impératifs de sécurité qui en découlent en matière de protection  des données, il baissera globalement en 2008 de 2% conformément au CPP.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p076-t139 pages=76 -->
 - **Titre** : État du parc :
@@ -1972,7 +1904,6 @@ Le total des dépenses prévues en 2008 s’élève à 2,5 millions d’euros, d
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 77 -->
 
 <!-- tableau id=p077-t145 pages=77 -->
 - **Titre** : EFFECTIFS
@@ -2025,7 +1956,6 @@ Le total des dépenses prévues en 2008 s’élève à 2,5 millions d’euros, d
 Il s’agit des crédits permettant le remboursement des rémunérations des agents mis à disposition de la délégation générale à l’emploi et à la formation professionnelle, notamment par ses grands opérateurs (ANPE, AFPA, etc.) pour 1,85 million d’euros en AE=CP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique économique et de l’emploi Programme n° 305 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2158,7 +2088,6 @@ PUBLIC LOCAL
 PUBLIC LOCAL
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 305 Politique économique et de l’emploi 79 -->
 
 <!-- tableau id=p079-t168 pages=79 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2194,7 +2123,6 @@ PUBLIC LOCAL
 Interactions entre l’action « Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européens » du programme « Politique économique et de l’emploi » et les autres programmes auxquels participe la DGTPE. Les effectifs de la direction générale du Trésor et de la politique économique (DGTPE) participent à la mise en œuvre de sept programmes du budget général du MINEFE : « Politique économique et de l’emploi », « Aide économique et financière au développement », « Charge de la dette et trésorerie de l’état », « Appels en garantie de l’État », « Epargne », « Majoration de rentes » et « Développement des entreprises ». De ce fait, les ressources humaines affectées à chaque programme présentent un seuil de matérialisation trop restreint et trop émietté pour permettre une gestion de manière optimisée ou pour être significatif en matière d’analyse des coûts . Dans ces conditions, il a été convenu que la totalité des effectifs des services centraux de la DGTPE concourant à la mise en œuvre des programmes du MINEFE sera rattachée à l’action « Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européens » du programme « Politique économique et de l’emploi». Outre les effectifs concourant à la mise en œuvre des six programmes autres que « Politique économique et de l’emploi », cette action regroupe les crédits de ce programme qui ne peuvent être imputés directement à l’une de ses autres actions de par l’ampleur ou du fait de la spécificité de leur champ d’intervention. L’action « Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européens » concentre ainsi les activités nécessitant une expertise financière pour :
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique économique et de l’emploi Programme n° 305 ANALYSE DES COÛTS PLF 2008 -->
 
 - conseiller le ministre de l’économie, des finances et de l’industrie ;
 
@@ -2225,7 +2153,6 @@ Interactions entre l’action « Définition et mise en œuvre de la politique �
 Le fonctionnement de la direction de la législation fiscale, qui participe au programme « politique économique et de l’emploi», est pris en charge par la DGI (gestion des ressources, logistique, etc…). Les crédits correspondants sont ventilés au sein de l’action « Élaboration de la législation fiscale » au prorata des ETPT de la direction contribuant à la réalisation de ce programme. Interactions entre l’action « Moyens des programmes d’accès à l’emploi et d’accompagnement des mutations économiques, sociales et démographiques »  du programme « Politique économique et de l’emploi » et les autres programmes auxquels participe la DGEFP. Les services de la direction générale de l’emploi et de la formation professionnelle (DGEFP) rattachés au programme « Politique économique et de l’emploi » contribuent à la mise en œuvre des programmes « Accès et retour à l’emploi » et « Accompagnement des mutations économiques, sociales et démographiques ». Les crédits en provenance du programme « Politique économique et de l’emploi » sont ventilés dans les actions de ces deux programmes selon une clé de répartition basée sur la part relative des effectifs contribuant à leur mise en œuvre.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 305 Politique économique et de l’emploi 81 -->
 
 ### FONCTIONS DE SOUTIEN MINISTÉRIELLES ET MODALITÉS DE VENTILATION DES CRÉDITS
 

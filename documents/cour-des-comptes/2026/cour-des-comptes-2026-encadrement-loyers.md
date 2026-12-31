@@ -65,7 +65,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III LES EFFETS INCERTAINS ET DIFFICILES À MESURER DE L’ENCADREMENT DES LOYERS OUVRANT SUR DEUX SCÉNARIOS POSSIBLES — p. 81
@@ -103,7 +102,6 @@ La Cour des comptes a été saisie par le président de la commission des financ
 [^1]: 1 La Cour comprend aussi la chambre du contentieux, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En premier lieu, l’enquête a porté sur l'analyse du dispositif d’encadrement des loyers instauré
 
@@ -166,7 +164,6 @@ Cette expérimentation de plafonnement du montant des loyers, qui s’achève le
 [^5]: 5 Loi n° 2028-1021 portant évolution du logement, de l’aménagement et du numérique. 6 Les zones tendues sont des « zones d’urbanisation continue de plus de 50 000 habitants où il existe un déséquilibre marqué entre l’offre et la demande de logements, entraînant des difficultés sérieuses d’accès au logement sur l’ensemble du parc résidentiel existant » - Article 22 de la loi ALUR. 7 INSEE Première n° 2128, septembre 2026. Sont considérées les dépenses totales liées à l’habitation principale (remboursements d’emprunt, taxe foncière et charges de copropriété pour les propriétaires ; loyers et charges locales pour les locataires ; dépenses en eau, en énergie et assurance habitation pour tous les ménages). Le taux d’effort rapporte le montant de ces dépenses, minorées des éventuelles aides au logement perçues, au revenu disponible. 8 Loi n° 2005-841 du 26 juillet 2005 relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Des méthodes de fixation des plafonds de loyers fragiles et imparfaites
 
@@ -209,7 +206,6 @@ Compte tenu des fragilités méthodologiques et des incertitudes entourant la qu
 [^12]: 12 Cour des comptes, Le rôle des observatoires dans la connaissance des loyers – Exercices 2017 à 2019 (non publié). 13 Guillaume Chapelle et Gabrielle Fack, l’encadrement des loyers : effets économiques et redistributifs, mai 2026.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Face à l’incertitude des effets mesurés et aux lacunes méthodologiques identifiées, la Cour formule une recommandation générale pour la politique du logement, portant sur la fiabilisation de la collecte et de l’exploitation statistique des données relatives au secteur locatif privé.  Les données issues de l’administration fiscale seront rendues plus fiables, notamment pour celles tirées de l’application GMBI, actuellement renseignées à hauteur de 65 %, qui seront collectées de façon obligatoire à compter de la campagne 2028. Les autres sources comme les données et les analyses de l’INSEE devraient également être mobilisées.
 
@@ -290,7 +286,6 @@ En troisième lieu, il revient à l’État de définir un zonage (« zone tendu
 [^17]: 17 Loi n°2018-1021 portant évolution du logement, de l’aménagement et du numérique du 23 novembre 2018. 18 Loi n° 2014-366 du 24 mars 2014 pour l'accès au logement et un urbanisme rénové. 19 Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l'action publique locale. 20 Guillaume Chapelle et Gabrielle Fack, l’encadrement des loyers : effets économiques et redistributifs, mai 2026. 21 Les deux autres outils sont, en dépenses, le financement du logement social, ainsi que le système des aides au logement (16,6 Md€ pour ce dernier), et en dépenses fiscales – la défiscalisation, qui représente un volume de 16 Md€. 22 INSEE, Tableau de bord de l’économie française, 2026. 23 27,6 millions de personnes sont propriétaires seules ou en commun de 29,2 millions de logements. Source : INSEE Première, n° 2046, 2 avril 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La notion de zone tendue s’est progressivement élargie. Aujourd’hui, 1 434 communes réparties sur 47 agglomérations de France métropolitaine et d’outre-mer relèvent du statut de zones tendues.
 
@@ -319,7 +314,6 @@ On dénombre 38,4 millions de logements au 1er janvier 2025 en France hors Mayot
 [^27]: 27 Loi n° 2028-1021 portant évolution du logement, de l'aménagement et du numérique. 28 2,2 % des ménages sont par ailleurs logés gratuitement. INSEE, estimations annuelles du parc de logement (EAPL), France hors Mayotte, juillet 2026. https://www.insee.fr/fr/statistiques/series/103212763. 29 Les zones tendues s’entendent ici au sens de la taxe sur les logements vacants. Cour des comptes d’après INSEE, recensement de la population, 2022, France métropolitaine.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : évolution du parc de logements
 
@@ -360,7 +354,6 @@ La dépense courante de logement, qui intègre à la fois les loyers et les char
 [^34]: 34 Cour des comptes, faciliter le parcours d’accès au logement social dans les territoires, rapport public annuel, mars 2026. 35 INSEE, EAPL, ibid. et INSEE Focus n° 359 « Le parc de logements en France au 1er janvier 2025 ». 36 Cour des comptes d’après SDES, Sitadel, estimations en date réelle, France métropolitaine. 37 Inspection générale des finances, Conseil général de l’environnement et du développement durable, Inspection générale de l’administration, Lutte contre l’attrition des résidences principales dans les zones touristiques en Corse et sur le territoire continental, juin 2022. 38 Les transactions dans l’ancien ont diminué de 23 % en 2023 et 13 % en 2024. L’investissement en logements neufs a baissé de 7 % puis 13 % sur ces deux années. SDES, comptes du logement 2023 et 2024. 39 Cour des comptes d’après SDES, Sitadel, estimations en date de prise en compte, France métropolitaine. 40 La dépense courante de logement regroupe les loyers réels et imputés, les dépenses d’énergie et d’eau des occupants, ainsi que les charges annexes allant de l’entretien courant du logement et des parties communes aux services d’assurance. INSEE, comptes nationaux, https://www.insee.fr/fr/statistiques/8612568 41 SDES, rapport du compte du logement 2024, novembre 2025. https://www.statistiques.developpement-durable.gouv.fr/rapport-du-compte-du-logement-2024.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les loyers du parc locatif privé non meublé ont progressé plus rapidement entre 2000 et 2022 que les prix à la consommation42. La tendance s’est ensuite inversée entre fin 2022 et 2024, les hausses de loyers ayant été limitées par un mécanisme plafonnant l’évolution de l’indice de référence des loyers43. Depuis, les loyers ont accéléré dans le secteur libre (+ 1,9 % en 2024, après + 1,6 % en 2023 et + 0,9 % en 2022), alors que les prix à la consommation ont ralenti (+ 2,0 % en 2024, après + 4,9 % en 2023 et + 5,2 % en 2022)44.
 
@@ -385,7 +378,6 @@ Source : Cour des comptes d’après INSEE et SDES Note de lecture : base 100 en
 La conjonction d’une demande soutenue et d’une offre structurellement insuffisante se traduit par une hausse des prix à l’achat comme à la location et par une progression de la dépense de logement excédant nettement celle des revenus. Face à ce constat, le législateur a fait le choix d’instituer un dispositif expérimental d’encadrement du niveau des loyers dans les zones tendues, en sus des instruments existants.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### II - Le choix d’un encadrement supplémentaire
 
@@ -438,7 +430,6 @@ La loi ÉLAN du 23 novembre 2018 opère à cet égard un changement de nature : 
 [^51]: 51 La substitution a été opérée par la loi n° 2005-841 du 26 juillet 2005 portant diverses mesures de cohérence sociale, à compter de janvier 2006.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### III - Une expérimentation déployée de manière différenciée
 
@@ -475,7 +466,6 @@ Source : Cour des comptes d’après l’Observatoire des territoires, ANCT 2025
 [^52]: 52 Décret n° 2025-1267 du 22 décembre 2025 modifiant le décret n° 2013-392 du 10 mai 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t136 pages=28 -->
 - **Titre** : Tableau n° 1 : les dates clés de l’expérimentation de l’encadrement des loyers
@@ -545,7 +535,6 @@ Sont concernés : les baux d’habitation ou mixtes (professionnel et d’habita
 [^53]: 53 Cf. décret du 10 juin 2015, actualisé en 2019 et 2021. 54 La résidence principale est définie à l’article 2 de la loi n° 89-462 du 6 juillet 1989 comme le logement occupé au moins huit mois par an.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Sont exclus : les baux relevant de la loi de 1948, les baux civils découlant des articles 1714 à 1762 du code civil, les logements appartenant ou gérés par des organismes HLM et des sociétés d’économie mixte (SEM) conventionnés (notamment ceux ouvrant droit à l’APL), les résidences secondaires, les locations de courte durée telles que les meublés de tourisme, les logements-foyers, logements de travailleurs saisonniers, logements de fonction ou à usage d’occupation par une personne morale, les résidences meublées avec services telles que définies par le code général des impôts (par exemple, les résidences privées étudiantes ou pour séniors), les baux commerciaux et professionnels55.
 
@@ -586,7 +575,6 @@ Les propositions de périmètre de l’expérimentation ont été instruites ent
 [^58]: 58 Par exemple, ce sont bien les métropoles européennes de Lille, la métropole de Lyon, Montpellier Méditerranée métropole ou Bordeaux métropole qui ont candidaté respectivement pour la commune de Lille, de Lyon et Villeurbanne, de Montpellier ou Bordeaux. 59 « Dans les zones mentionnées à l’article 17 de la loi n° 89-462 du 6 juillet 1989 ». 60 Il recense chaque année les communes concernées par la taxation sur les logements vacants qui figurent dans une annexe. 61 Décret n° 2023-822 du 25 août 2023. 62 Décret n °2025-1267 du 22 décembre 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t136 pages=32 -->
 - **Titre** : Tableau n° 2 : périmètres et dates de mise en œuvre de l’expérimentation de la loi ÉLAN
@@ -631,7 +619,6 @@ Dans la continuité de cette décision, le Conseil d’État a confirmé par tro
 Le dispositif institué par l’article 40 de la loi ÉLAN encadre les rapports entre deux personnes privées, le bailleur et le locataire, au moyen d’une réglementation préfectorale annuelle fixant les niveaux de loyers applicables. Son architecture de contrôle et de sanction présente un caractère hybride, dans la mesure où son effectivité repose principalement sur l’initiative du locataire, tandis que l’intervention de l’administration, notamment de la DGCCRF, demeure relativement limitée.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’une des principales innovations de la loi ÉLAN réside ainsi dans l’attribution au préfet d’un pouvoir de sanction administrative, pouvant être analysé comme l’expression d’un véritable pouvoir de police administrative spéciale63 du bail.
 
@@ -682,7 +669,6 @@ Ainsi, hormis Paris, la charge de l’instruction des signalements et l’applic
 [^67]: 67 Décret n° 2019-437 relatif aux modalités d'application de la mise en demeure en cas de non-respect du dispositif expérimental d'encadrement du niveau des loyers et au recouvrement des amendes administratives dans le cadre des rapports locatifs.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le préfet se voit ainsi reconnaître une compétence s’apparentant à un pouvoir de police administrative spéciale du bail, ce qui est atypique dans la mesure où le contrat de bail ne régit qu’un rapport de droit privé et où le préfet intervient traditionnellement davantage dans la sphère du droit public et des atteintes à l’ordre public.
 
@@ -729,7 +715,6 @@ Les dépenses les plus importantes se trouvent dans la catégorie animation et c
 Par ailleurs, l’ANIL indique consacrer 3% de son budget à la mission de suivi d’encadrement des loyers.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Enfin, les préfectures participant au dispositif expérimental d’encadrement des loyers
 
@@ -774,7 +759,6 @@ La métropole de Lyon se distingue également par une mise en œuvre particuliè
 [^68]: 68 Arrêtées au 5 décembre 2025.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -807,7 +791,6 @@ En l’absence d’alternative à l’époque, ce sont donc les observatoires lo
 La production de la donnée d’observation locale des loyers repose sur des prescriptions méthodologiques communes établies par un comité scientifique placé auprès du ministère chargé du logement, qui précisent les règles d’échantillonnage, de contrôle et de redressement. Les observatoires assurent la collecte locale des données et un centre national de traitement contrôle, harmonise, redresse et restitue les bases de données exploitables. L’agence nationale pour l’information sur le logement (ANIL)69 joue ce rôle pour l’ensemble des observatoires, à l’exception de l’agglomération parisienne (voir infra). Cette architecture centralisée permet de garantir l’homogénéité des pratiques, ce qui facilite en particulier la comparabilité entre les territoires, et d’assurer une seconde vérification de la qualité des données collectées. La procédure d’agrément vise par ailleurs à formaliser que l’observatoire est en mesure de respecter les prescriptions méthodologiques établies par le comité. Tous les observatoires situés dans les territoires faisant l’objet de l’expérimentation d’encadrement des loyers sont agréés par la DHUP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 L’enquête de la Cour a porté sur les sept observatoires des territoires concernés par l’expérimentation d’encadrement des loyers, ainsi que sur trois autres observatoires de zones tendues non soumises à l’encadrement70 sur la période 2019-2025. La partie 1 de l’annexe n° 5 présente les objectifs, la méthodologie et les résultats complets de cette enquête.
 
@@ -836,7 +819,6 @@ Dans les faits, la location en gestion directe reste très minoritaire dans les 
 [^72]: 72 Démarchage des personnes venues pour une consultation en agence d’information pour le logement, partenariats avec des associations de propriétaires, campagnes de communication sur les sites des caisses d’allocation familiales ou des intercommunalités, etc.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 De façon corollaire, les observations à poids extrêmes (top 1 % des poids) correspondent presque exclusivement à des logements en gestion directe. Toute fragilité sur la collecte de ce segment se trouve donc concentrée sur des références qui pèsent le plus dans le calcul des médianes (pondérées). En particulier dans les catégories de logement correspondant aux arrêtés préfectoraux, les médianes de loyers sont sensibles dans une part non négligeable de cas à une poignée de biens très fortement pondérés, qui ne sont pas nécessairement représentatifs de l’ensemble du segment direct de cette catégorie.
 
@@ -871,7 +853,6 @@ Ces moyennes d’ensemble recouvrent des situations territoriales contrastées. 
 [^74]: 74 Hors meublés et maisons individuelles, qui font l’objet d’une estimation économétrique, voir infra.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Tableau n° 3 : principaux indicateurs de dispersion et de pouvoir explicatif
 
@@ -914,7 +895,6 @@ Cette fourchette couvre largement la dispersion typique mesurée dans les donné
 [^75]: 75 Les modèles hédoniques basés sur les enquêtes nationales atteignent 74–78 % de variance expliquée sur le parc locatif privé collectif en y incluant notamment des variables de confort du logement (ascenseur, balcon, état) et de statut socio-économique infra-communal. Cf. études citées en annexe. 76 Les IRIS (Îlots Regroupés pour l’Information Statistique) constituent le découpage infra-communal de référence de l’INSEE mobilisé pour le recensement. Chaque IRIS regroupe environ 2 000 habitants et présente une homogénéité relative en termes d’habitat. Les communes de moins de 10 000 habitants ne sont généralement pas découpées en IRIS et constituent elles-mêmes une unité statistique unique. À titre d’illustration de leur superficie, on dénombre près d’un millier d’IRIS sur la seule commune de Paris et de l’ordre de quelques centaines à Lyon et Bordeaux.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### 2 - Le zonage n’explique que faiblement les écarts de loyers
 
@@ -951,7 +931,6 @@ L’examen empirique conduit à constater que lorsque les loyers sont recalculé
 [^78]: 78 Font exception les zones qui se situent très largement en dehors du périmètre encadré, pour lesquelles l’écart peut atteindre 5 à 10 %. Cela concerne certaines zones périphériques montpelliéraines, bordelaises et lilloises, et plus systématiquement les deux établissements publics territoriaux de banlieue parisienne (Plaine Commune et Est Ensemble), dont les secteurs géographiques comportent en médiane plus de 70 % d’observations issues d’autres communes de la petite couronne. Mais dans ces cas-là, l’instabilité de la médiane ainsi recalculée peut difficilement être interprétée autrement que comme un effet du dépeuplement des observations. Cela ne signifie pas qu’avec davantage d’observations dans les communes encadrées, on n’aurait pas abouti in fine à des résultats comparables.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le décalage de périmètre est ainsi un choix méthodologique défendable. Il convient cependant de rester vigilant quant au risque de divergence entre les territoires encadrés et leurs périphéries en suivant dans le temps les écarts entre médianes, particulièrement dans les configurations à faible recoupement, en vue de déclencher au besoin une révision du zonage.
 
@@ -1009,7 +988,6 @@ Toutefois, les profils de dispersion des loyers en fonction du nombre de pièces
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 De fait, le critère du nombre de pièces agrège des logements de surfaces très différentes. Or, à nombre de pièces constant, le loyer au mètre carré décroît avec la surface : un studio de 18 m² se loue plus cher au mètre carré qu’un studio de 30 m². Ce phénomène d’économies d’échelle résidentielles, documenté dans la littérature, s’explique par plusieurs mécanismes convergents : les charges fixes du logement (cuisine, salle de bains, équipements) sont réparties sur une surface moindre pour les petits logements, ce qui élève mécaniquement le loyer au mètre carré ; les seuils psychologiques de loyer total limitent le consentement à payer sur les grandes surfaces ; la contrainte de solvabilité des locataires plafonne le loyer total que le marché tolère, indépendamment de la surface louée.
 
@@ -1054,7 +1032,6 @@ Cette singularité introduit cependant des écarts de méthode dans le dispositi
 [^79]: 79 Ce choix d’une maille plus large que l’IRIS à Paris est justifié par l’OLAP par la trop grande finesse de ce découpage, qui définit en effet plus de 800 IRIS sur cette seule commune, rendant plus difficilement accessible le fait de disposer d’un nombre suffisant d’observations pour produire des indicateurs statistiques robustes à cette échelle. Les quartiers administratifs haussmanniens constituent des regroupements d’IRIS, ce qui répond à la contrainte de disposer de données externes à partir desquelles effectuer les traitements statistiques, et sont considérés par l’OLAP comme représentatifs de la structure de l’espace urbain à Paris (cf. II.B du chapitre II infra).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Le point de divergence le plus significatif porte sur la méthode de redressement statistique. L’OLAP applique en effet, pour la production des médianes destinées à l’encadrement des loyers, une procédure de calage qui diffère qualitativement des autres observatoires et des prescriptions méthodologiques nationales. Cette procédure vise à ajuster les données de sorte que les médianes pondérées par zone géographique, nombre de pièces et époque de construction convergent vers le loyer de référence précédent actualisé de l’IRL, et non vers leur valeur brute observée dans l’échantillon80. Elle est appliquée depuis le début de l’encadrement des loyers à Paris et dans les deux EPT de l’agglomération francilienne.
 
@@ -1083,7 +1060,6 @@ Dans le cas de la banlieue parisienne, les découpages géographiques opèrent u
 [^83]: 83 Alors qu’ils ne pèsent que pour un tiers des catégories réglementaires auditées (au sens zone x nombre de pièces x époque de construction x année).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : Tableau n° 6 : principaux indicateurs par observatoire
@@ -1139,7 +1115,6 @@ Si la DHUP a identifié cette complexité juridique, elle n’a pas encore forma
 [^84]: 84 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. 85 « Lorsqu’à l'expiration du terme d’un contrat conclu à durée déterminée, les contractants continuent d'en exécuter les obligations, il y a tacite reconduction. Celle-ci produit les mêmes effets que le renouvellement du contrat ». 86 Cass. Civ III : 28.5.20, n° 19-14089 ; Cass. Civ III : 8.7.21, n° 21-11231. 87 Action en diminution de loyer à l'occasion du renouvellement du bail en vue de l’application d’un loyer conforme au loyer de référence majoré (Cass. Civ III : 4.12.25, n° 24-15.589 ; CA Paris : 2.9.22, n° 22/03673 ; CA Paris : 26.6.25, n° 24/12439), mais le bailleur est en droit de solliciter à titre reconventionnel l'application d'un complément de loyer, lorsque les caractéristiques du logement le justifient (Cass. Civ III : 4.12.25, n° 24-15.589 ; TJ Lyon : 16.10.25, n° 25/00989). 88 Une note interne informe les territoires expérimentateurs de cette problématique juridique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### 2 - Des interprétations variables de la notion de complément de loyer
 
@@ -1208,7 +1183,6 @@ La réalisation de travaux consistant notamment dans le remplacement des radiate
 [^91]: 91 Cass civ III, 4 décembre 2025. 92 CA de Paris 30 janvier 2024, le Sacré Cœur et le complément de loyer, AJDI 2025 page 699. 93 TJ Montpellier 11 décembre 2025. 94 CA de Paris 19 mars 2021. 95 CA Paris, 25 mai 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Un logement optimisé par un architecte, présentant des matériaux et des prestations de qualité exceptionnelle, ainsi qu’une cuisine équipée, peut justifier l’application d’un complément de loyer96. Il en va de même lorsque le logement est doté d’équipements tels qu’un lave-vaisselle, un lave-linge ou des placards aménagés dans les chambres, dès lors que ces éléments le rendent particulièrement fonctionnel et demeurent peu fréquents dans des biens comparables97. En revanche, le simple remplacement de fenêtres vétustes ou la présence d’une cave ou d’un local à vélos dans une agglomération où ces équipements sont courants, ne sauraient être retenus pour justifier un tel complément98.
 
@@ -1253,7 +1227,6 @@ Ces annulations sont en principe rétroactives, ce qui signifie que l’acte est
 [^101]: 101 En effet, si les plans cadastraux produits au débat par la locataire montrent l’existence de distances inférieures à dix mètres entre les murs de l’immeuble et ceux des immeubles voisins, ils ne permettent pas d’établir l’existence d’un vis-à-vis inférieur à dix mètres, entendu comme des vues directes sur d’autres logements, de sorte qu’un complément de loyer peut s’appliquer au logement. 102 Le juge a conclu que les requérants ne démontraient pas l’erreur manifeste d’appréciation dans la délimitation des zones géographiques et dans l’application d’un coefficient de correction pour les meublés et que l’OLAP pouvait à juste titre inclure dans son champ d’observation les loyers conventionnés par l’Agence nationale de l’habitat (ANAH) ou les logements financés par un prêt locatif social (PLS).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Il est intéressant de noter qu’à deux reprises, le juge administratif a décidé de moduler dans le temps des effets de l’annulation afin de ne pas déstabiliser les relations contractuelles déjà établies. Les arrêtés préfectoraux de Paris de 2020103 et de 2023104 ont été annulés non rétroactivement. S’agissant de celui de 2023, la juridiction administrative a considéré qu’une annulation pleinement rétroactive aurait porté une atteinte excessive aux droits des locataires, dont beaucoup pouvaient encore agir dans le délai de prescription de trois ans.
 
@@ -1296,7 +1269,6 @@ Autrement dit pour apprécier si un secteur est homogène, il faut s’intéress
 [^105]: 105 L’erreur manifeste d’appréciation s’entend d’une erreur particulièrement évidente et grave dans l’évaluation des faits par l’administration, telle qu’aucune justification sérieuse tirée des données du marché locatif ne permet de la soutenir. 106 Décret n° 2015-650 du 10 juin 2015. 107 L’erreur de droit est un vice de légalité interne commis par une administration lorsqu’une décision est prise sur la base d’une mauvaise interprétation ou d’une mauvaise application des règles juridiques. 108 C’est-à-dire l’ampleur des écarts entre les loyers : plus les loyers sont proches les uns des autres, plus la dispersion est faible, et inversement lorsqu’ils sont très éloignés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Observations sur la portée de cette jurisprudence
 
@@ -1335,7 +1307,6 @@ Cette coexistence de mécanismes poursuivant des finalités différentes soulèv
 [^109]: 109 TJ Paris 21 aout 2025, TJ Paris 15 octobre 2025, TJ Paris 15 octobre 2025, TJ Lille 15 décembre 2025. 110 « Article 140 III. - A. - Dans les territoires où s'applique l'arrêté mentionné au I, le loyer de base des logements mis en location est fixé librement entre les parties lors de la conclusion du contrat de bail, dans la limite du loyer de référence majoré. (…) ». 111 CA Paris : 6.3.25 ; TJ Paris : 23.5.24, TJ Paris : 31.7.25.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : Tableau n° 7 : les encadrements des loyers
@@ -1383,7 +1354,6 @@ Le litige qui oppose le locataire à son bailleur peut relever de la commission 
 [^112]: 112 En application de l’article 750-1 du code de procédure civile. 113 Composée de manière paritaire de représentants des bailleurs et des locataires du secteur privé et du logement social. 114 Son organisation est décrite dans le décret n° 2015-733 du 24 juin 2015 relatif aux commissions départementales de conciliation des litiges locatifs.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La commission ne dispose toutefois d’aucun pouvoir juridictionnel. En cas d’accord, un document de conciliation peut être signé et produire des effets contractuels entre les parties. La saisine de la CDC n’empêche pas, en cas d’échec de la conciliation, le recours au juge judiciaire.
 
@@ -1458,7 +1428,6 @@ Sur certains territoires119, le préfet s’appuie sur les secrétariats des CDC
 [^115]: 115 Si l’une des parties au moins sollicite l’homologation d'un accord ; lorsque l’exercice d'un recours préalable est imposé auprès de l’auteur de la décision ; si l’absence de recours à l'un des modes de résolution amiable est justifiée par un motif légitime, notamment l’indisponibilité de conciliateurs de justice dans un délai raisonnable. 116 Arrêté du 16 février 2023 modifiant l'arrêté du 29 mai 2015 relatif au contenu de la notice d'information annexée aux contrats de location de logement à usage de résidence principale. 117 Décret n° 2019-437. 118 En l’absence de précision dans les textes, la saisine peut être regardée comme ouverte à tout moment. 119 Métropole européenne de Lille, la CAPB et les EPT Plaine commune et Est Ensemble.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Autrement dit, le prononcé des sanctions administratives a, en pratique, été subordonné à un passage préalable devant la CDC, alors même que la loi ÉLAN ne le prévoit pas. L’autonomie de la procédure administrative de contrôle et de sanction n’est donc pas pleinement garantie des vis-à-vis des CDC.
 
@@ -1495,7 +1464,6 @@ UN DISPOSITIF COMPLEXE, MARQUÉ PAR DE FORTES CONTRAINTES MÉTHODOLOGIQUES ET SO
 Les associations de défense des locataires, aux côtés des collectivités territoriales et des services de l’État jouent un rôle important dans l’accompagnement des locataires. Elles leur apportent conseils juridiques et des informations et s’attachent à éclairer leurs démarches dans ce maquis procédural qu’est devenu l’encadrement des loyers.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : la mise en œuvre de l’encadrement des loyers à Lille
 
@@ -1544,7 +1512,6 @@ L’instruction a révélé que, s’agissant du territoire de Grenoble, la comm
 Cette situation est source d’inégalités pour l’usager.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 c) L’absence de « doctrine » harmonisée entre commissions départementales de conciliation
 
@@ -1589,7 +1556,6 @@ L’exploitation de ces données d’annonces immobilières pourrait reposer sur
 L’association Clameur (Connaître les loyers et analyser les marchés et les espaces urbains et ruraux) a été créée en 1999 par des professionnels de l’immobilier résidentiel privé et une fédération de propriétaires privés. Elle comprend 28 membres, qui réalisent chaque année une collecte de références de marché dont les données sont extraites directement de leurs fichiers de gestion locative, conformément à la règlementation. Actuellement, la base de données représente plus d’un million de baux signés, et 200 000 à 300 000 nouveaux baux sont intégrés annuellement. Cette base, retraçant le marché intermédié, représenterait 35 % du marché locatif total.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 #### C - Les données issues de l’INSEE
 
@@ -1636,7 +1602,6 @@ L’ensemble du calendrier de mise en œuvre de cette révision et de collecte d
 [^125]: 125 Cour des comptes, Gérer mes biens immobiliers, rapport public thématique, janvier 2025.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Ensuite, la dérogation au secret professionnel qui permet à la DGFIP de transmettre à des tiers des données fiscales étant limitée, l’article 30 du projet de loi portant simplification des normes applicables aux collectivités territoriales, en discussion au Parlement, prévoit que l’administration fiscale devrait pouvoir transmettre chaque année aux services de l’État compétents en matière de logement, d’aménagement et d’environnement, la liste des locaux loués avec les montants des loyers déclarés à l’administration en application de l’article 1496 ter du code général des impôts.
 
@@ -1689,7 +1654,6 @@ Une analyse économique comparative127 de 2024 ou méta-analyse, fait la synthè
 [^127]: 127 Konstantin Kholodilin, “Rent control effects through the lens of empirical research: An almost complete review of the literature”, Journal of Housing Economics, 63, 101983, 2024, et “Rent Control: Does it work?”, Institute of Economic Affairs, 2024.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### Tableau n° 9 : constats issus de la comparaison internationale de 196 études
 
@@ -1752,7 +1716,6 @@ En deuxième lieu, les conclusions des trois évaluations successives depuis la 
 [^129]: 129 Atelier Parisien d’Urbanisme, Impact de l’encadrement des loyers à Paris en 2025 – 3ème année d’évaluation, avril 2026 130 Le CESAER (UMR 1041) est une unité mixte de recherche en sciences sociales qui associe depuis 1998 l’Institut Agro Dijon et l’Institut national de recherche pour l'agriculture, l'alimentation et l'environnement (INRAE). 131 Données qui ne sont toutefois pas disponibles sur l’ensemble de la période.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 - l’analyse contrefactuelle est réalisée entre Paris et des villes de province, qui n’ont pas les même caractéristiques.
 
@@ -1801,7 +1764,6 @@ Dans le cadre du dispositif actuel, les évaluations produites ne permettent pas
 [^132]: 132 Friedman Milton et Stigler George, Roofs or ceilings? The current housing problem, Foundation for Economic Education, 1946 traduit par « Un toit ou un plafond ? Une critique du contrôle des loyers ». 133 Loïc Bonneval, Florence Goffette-Nagot, Zhejin. Zhao, The impact of rent control: investigations on historical data in the city of Lyon, Growth and Change, 2021.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Avec toutes ces précautions méthodologiques, le rapport remis au Premier ministre estime la baisse du flux de nouvelles annonces par semestre, exprimé en part du stock de logements total dans les villes, entre 2019 et 2022 :
 
@@ -1852,7 +1814,6 @@ Outre le rapport à la demande du Gouvernement, transmis au Parlement le 22 mai 
 [^139]: 139 Le Conseil constitutionnel juge que « si, sur le fondement de l’article 37-1 de la Constitution, le Parlement peut autoriser, dans la perspective de leur éventuelle généralisation des expérimentations dérogeant, pour un objet et une durée limitée, au principe d’égalité devant la loi, il doit en définir de façon suffisamment précise l’objet et les conditions et ne pas méconnaître les autres exigences de valeur constitutionnelle » (CC, n°2004-503 DC du 12 août 2004, parag.9). 140 Guillaume Chapelle et Gabrielle Fack, L’encadrement des loyers : effets économiques et redistributifs, mai 2026.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 <!-- tableau id=p088-t136 pages=88 -->
 - **Titre** : Tableau n° 11 : les quatre rapports sur l’encadrement des loyers cités
@@ -1928,7 +1889,6 @@ pour la fixation des loyers de référence
 Le premier levier d’amélioration concerne la qualité de la donnée sur laquelle repose le calcul des loyers de référence. Les observatoires locaux des loyers ne recueillent qu’un faible nombre d’observations dans le parc en gestion directe, alors que celui-ci représente une part importante du marché locatif privé. Ces effectifs limités conduisent à attribuer des poids statistiques élevés à ces logements dans les bases de données retraitées, ce qui fragilise les indicateurs qui en sont dérivés.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Pour autant, une intensification de la collecte des observatoires ne constituerait pas une réponse adaptée à cette difficulté. Outre son coût, elle se heurterait par construction aux limites de représentativité d’une collecte dépourvue de base de sondage exhaustive, dont les biais de couverture et de non-réponse sont difficiles à corriger.
 
@@ -1977,7 +1937,6 @@ a) Une décision de l’encadrement des loyers qui doit demeurer au niveau inter
 L’initiative de l’encadrement des loyers relève, dans le cadre de l’expérimentation prévue par la loi ÉLAN, de la collectivité territoriale compétente en matière de politique locale de l’habitat, au sens des articles L. 5214-16, L. 5216-5 et suivants du CGCT, c’est-à-dire des établissements publics de coopération intercommunale (EPCI).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 L’EPCI peut solliciter la mise en œuvre de l’encadrement des loyers sur tout ou partie de son périmètre. Le dispositif peut ainsi être appliqué à l’échelle de l’ensemble du territoire intercommunal, de certaines communes membres seulement, voire de portions de communes, comme c’est notamment le cas au sein de Grenoble-Alpes Métropole.
 
@@ -2026,7 +1985,6 @@ Toutefois, la faiblesse du dispositif réside dans le fait que l’absence de re
 [^144]: 144 Pour rappel, ainsi qu’il ressort du tableau présenté supra, la loi n° 89-462 du 6 juillet 1989 encadre l’évolution des loyers au moyen de deux mécanismes. 145 Sur le fondement de l’article 17-1 de la loi n° 89-462 du 6 juillet 1989. 146 En application de l’article 18 de la loi n° 89-462 du 6 juillet 1989.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Afin d’améliorer l’efficacité de l’encadrement de l’évolution des loyers, plusieurs points de vigilance nécessitent d’être pris en considération.
 
@@ -2071,7 +2029,6 @@ Au total, les différents travaux des juridictions financières convergent pour 
 [^149]: 149 Cour des comptes, Assurer la cohérence du logement face à ses nouveaux défis, note thématique, juillet 2023. 150 Cour des comptes, La délivrance du permis de construire, un parcours complexe dans un cadre instable, rapport public thématique, septembre 2024. 151 CRC Île-de-France, L’adéquation de l’offre aux besoins en logements sociaux, rapport thématique régional, mars 2025. 152 Cour des comptes, La lutte contre les logements vacants dans le parc privé, observations définitives, mai 2025. 153 Loi n° 2024-1039 du 19 novembre 2024 visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale. 154 CPO, Pour une fiscalité du logement plus cohérente, décembre 2023. 155 Cour des comptes, L’aide fiscale à l’investissement locatif Pinel, rapport public thématique, septembre 2024.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -2118,7 +2075,6 @@ et de la répression des fraudes DGCL ............................... Direction 
 et du logement d’Île-de-France EPCI ................................. Établissement public de coopération intercommunale
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 EPT Est Ensemble ............ Établissement public territorial Est Ensemble EPT Plaine Commune ...... Établissement public territorial Plaine Commune ETPT ................................ Équivalent temps plein travaillé FIDÉLI ............................. Fichier démographique sur les logements et les individus FILOSOFI ........................ Fichier localisé social et fiscal FNAIM ............................. Fédération nationale de l’immobilier GMBI ............................... Gérer mes biens immobiliers HLM ................................. Habitation à loyer modéré ICC ................................... Indice du coût de la construction IGEDD ............................. Inspection générale de l’environnement et du développement durable INRAE.............................. Institut national de recherche pour l’agriculture, l’alimentation
 
@@ -2142,7 +2098,6 @@ et l’environnement INSEE .............................. Institut national de l
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : lettre de la Présidente de la première chambre
 
@@ -2151,7 +2106,6 @@ et l’environnement INSEE .............................. Institut national de l
 ##### du 26 janvier 2026
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : histoire de l’encadrement des loyers
 
@@ -2170,7 +2124,6 @@ Privés de revenus réels depuis près de trois décennies, les propriétaires d
 [^156]: 156 Konstantin Kholodilin : From ancient Rome to Paris commune : The factors behind its introduction, DIW Berlin : Politikberatung kompakt, Deutsches Institut für Wirtschaftsforschung (DIW), Berlin 2024. 157 Fondé sur la loi du 5 août 1914. 158 Loi du 9 mars 1918 relative aux modifications apportées aux baux à loyer par l'état de guerre. 159 Rober Ellickson et David Le Bris, Les dégâts du contrôle des loyers (France 1914-1948), Métropolitiques 2019. 160 Loïc Bonneval et François Robert, L’immeuble de rapport : l’immobilier entre gestion et spéculation-Lyon 1860-1990, Rennes, Presses universitaires de Rennes, 2013 et Thomas Piketty, « Income Inequality in France », 1901-1998, Journal of Political Economy, 2003.
 
 <!-- p. 103 -->
-<!-- entete-page: ANNEXES 103 -->
 
 ###### L’encadrement des loyers anciens (1948‑1980)
 
@@ -2183,7 +2136,6 @@ Aujourd’hui, le dispositif d’encadrement des loyers soumis à la loi du 1er 
 [^161]: 161 Loi n° 48-1360 du 1er septembre 1948 portant modification et codification de la législation relative aux rapports des bailleurs et locataires ou occupants de locaux d'habitation ou à usage professionnel et instituant des allocations de logement
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : du dispositif ALUR au nouveau cadre expérimental ÉLAN
 
@@ -2202,7 +2154,6 @@ Dans sa décision n° 2014-691 DC du 20 mars 2014, le Conseil constitutionnel a 
 [^163]: 163 Prononcé du Conseil des ministres du 26 juin 2013 sur le projet de loi ALUR : « Ce projet de loi vise à combattre la crise du logement marquée depuis de nombreuses années par une forte augmentation des prix, une pénurie de logements et une baisse de pouvoir d’achat des ménages…Il …est porteur d’une démarche de régulation, d’une logique de protection…..il marque une rupture avec l’idée selon laquelle le secteur du logement et de l’immobilier serait un marché comme un autre et que sa dérégulation faciliterait son fonctionnement … ». 164 La GUL visait à sécuriser les bailleurs en leur offrant une garantie publique et gratuite contre les impayés de loyers pour tous les logements du parc privé (résidence principale), couvrant jusqu’à 18 mois de loyers sur la base du loyer médian local. Non obligatoire pour les bailleurs, elle devait fluidifier le marché en supprimant le besoin de garanties locatives ; toutefois, elle a été abandonnée en 2017 au profit du dispositif Visale (Action Logement), qui cible les jeunes et ménages modestes. 165 La loi ALUR (articles 92 et 93, codifiés aux articles L. 634-1 et suivants du Code de la construction et de l’habitation) instaure le « permis de louer » pour lutter contre l’habitat indigne dans les zones à risque, en autorisant les communes ou EPCI à soumettre les locations à usage principal (vides ou meublées, loi 1989) à une déclaration préalable (dans les 15 jours suivant le bail, formulaire CERFA 15651) ou à une autorisation préalable (avant signature du bail, CERFA 15652, avec diagnostics et contrôles possibles). En cas de refus (non-décence, sécurité/salubrité), le bailleur doit réaliser des travaux sous peine d’amendes (jusqu’à 15 000 €) et d’interdiction de louer ; en 2026, plus de 500 communes l’appliquent, le document étant annexé au bail.
 
 <!-- p. 105 -->
-<!-- entete-page: ANNEXES 105 -->
 
 La décision du Conseil constitutionnel du 24 mars 2014 relative à la loi ALUR
 
@@ -2231,7 +2182,6 @@ L’agrément de l’observatoire local des loyers de Lille du 25 mars 2015 ains
 167Georges Xynopoulos, Le contrôle de proportionnalité dans le contentieux de la constitutionnalité et de la légalité en France, en en Allemagne et en Angleterre, LGDJ, 1995. 168 TA de Paris 28 novembre 2017 et TA de Lille 17 octobre 2017, annulations non rétroactives.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 du 21 juillet 2021, consacrant la validation définitive du dispositif qui s’était appliqué à Paris de 2015 à 2017. L’encadrement précédemment mis en place à Lille a également été validé par la Cour administrative d’appel de Douai le 17 décembre 2019.
 
@@ -2242,7 +2192,6 @@ L’étude d’impact169 de la loi du 23 novembre 2018 portant évolution du log
 [^169]: 169 Étude d’impact du projet de loi ÉLAN -article 49-, pages 284 et suivantes.
 
 <!-- p. 107 -->
-<!-- entete-page: ANNEXES 107 -->
 
 ##### Annexe n° 4 : une instruction par la direction de l’habitat, de l’urbanisme et des paysages (DHUP) débouchant sur des fixations
 
@@ -2259,7 +2208,6 @@ La première période de candidature, ouverte jusqu’en novembre 2020, a donné
 [^170]: 170 Les délais d’instruction ont été compris entre 4,5 mois pour la Ville de Paris et deux ans pour l’EPT Est Ensemble. 171 Les dates de dépôt des candidatures sont les suivantes : Ville de Paris (23/11/2018), EPT Plaine Commune (16/05/2019), l’EPT Est Ensemble (16/05/2019), la Métropole de Lille (5/06/2019), la Métropole de Bordeaux (20/05/2020), la Métropole de Lyon (12/11/2020) et la Métropole de Montpellier (18/11/2020). Les délais d’instruction ont été compris entre 4,5 mois pour la ville de Paris et deux ans pour l’EPT Est Ensemble.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 - celle de la Ville de Marseille172, déclarée irrecevable faute d’avoir été portée par l’autorité compétente ;
 
@@ -2290,20 +2238,16 @@ La phase d’instruction de la DHUP s’est soldée par l’adoption de neuf dé
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: ANNEXES 109 -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 [^172]: 172 Sa candidature a été déposée le 18 novembre 2020. La candidature de la métropole n’a pas été finalisée avant la date limite du 24 novembre 2024.
 
 <!-- p. 109 -->
-<!-- entete-page: ANNEXES 109 -->
 
 Source : Cour des comptes
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : audit des données des observatoires locaux des loyers
 
@@ -2348,7 +2292,6 @@ Une deuxième partie est consacrée à la fixation des loyers de référence à 
 Les observatoires locaux des loyers (OLL) ont pour objectif de constituer un échantillon représentatif de tous les segments du parc locatif privé local. Ils ont été formellement mis en place en France par la loi ALUR du 24 mars 2014, dans le but de combler une lacune persistante dans la connaissance statistique des loyers du parc privé à une maille géographique fine. Les sources de la statistique publique nationale ne répondent en effet pas à ce besoin : l’enquête nationale Logement de l’INSEE n’est pas exploitable à une échelle infranationale, tandis que le recensement de la population ne donne pas d’information sur les niveaux de loyers. Les sources privées telles que celle produite par l’association Clameur ne couvrent que la gestion intermédiée, laissant de côté le vaste segment de la location directe entre particuliers. Les bases d’annonces privées et la carte des loyers renseignent quant à elles sur les loyers demandés, et non sur les baux effectivement signés ; elles surreprésentent de surcroît les logements à forte rotation (petites surfaces, meublés) et incluent souvent les charges locatives dans le montant affiché.
 
 <!-- p. 111 -->
-<!-- entete-page: ANNEXES 111 -->
 
 Le champ des OLL porte donc sur l’ensemble des locaux à usage d’habitation ou à usage mixte (professionnel et habitation), meublés ou non, occupés à titre de résidence principale quelle que soit l’ancienneté d’occupation du ménage, à l’exception des logements sociaux (habitation à loyer modéré et société d’économie mixte) ou construits en maîtrise d’ouvrage d’insertion173. Ils recueillent aussi bien les baux nouvellement signés ou renouvelés que les baux en cours ou reconduits tacitement.
 
@@ -2359,7 +2302,6 @@ L’audit effectué par la Cour porte sur un total de 2 275 593 observations de 
 [^173]: 173 Il s’agit de logements très sociaux construits pour les plus démunis ou transformés à partir de logements anciens dégradés et/ou insalubres.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- tableau id=p112-t136 pages=112 -->
 - **Titre** : Tableau n° 14 : nombre d’observations par observatoire et année d’enquête
@@ -2384,7 +2326,6 @@ L’audit effectué par la Cour porte sur un total de 2 275 593 observations de 
 La banlieue parisienne domine volumétriquement (plus de 100 000 observations chaque année depuis 2020, 29 % du total) tandis que les OLL de Grenoble et du Pays-Basque présentent les effectifs les plus faibles (d’un ordre de grandeur de 10 000 observations par an en moyenne sur la période), en lien avec le plus faible nombre de logements du parc locatif privé dans ces territoires (cf. tableau ci-dessous). La tendance est à la hausse du nombre de données collectées, notamment dans les territoires soumis à l’encadrement des loyers, même si les difficultés d’enquête s’accentuent (cf. 1.2 infra). Enfin, les effectifs fluctuent d’une année à l’autre de façon parfois importante (par exemple Grenoble 2022 : 14 804 puis 2024 : 7 715, ou Montpellier 2024 : 14 258 contre 23 885 en 2025), reflétant la dépendance de la collecte aux relevés des professionnels partenaires.
 
 <!-- p. 113 -->
-<!-- entete-page: ANNEXES 113 -->
 
 <!-- tableau id=p113-t136 pages=113 -->
 - **Titre** : Tableau n° 15 : structure du parc locatif privé sur le périmètre d’observation des loyers
@@ -2413,7 +2354,6 @@ Les données incluent le montant de loyer mensuel hors charges (au 1er janvier e
 [^174]: 174 Les logements dans les bases de données des OLL, hormis l’OLAP, possèdent un identifiant unique qui permet de donner un ordre de grandeur du volume de logements qui pourraient a priori constituer un panel : Alpes-Maritimes : 34 618 logements suivis plus de 2 ans sur 109 294 identifiants uniques (31,7 %) ; Toulouse : 48 910 logements suivis plus de 2 ans sur 122 115 identifiants uniques (40,1 %) ; Gironde : 43 541 logements suivis plus de 2 ans sur 74 886 identifiants uniques (58,1 %) ; Montpellier : 12 159 logements suivis plus de 2 ans sur 106,583 identifiants uniques (11,4 %) ; Ille-et-Vilaine (Rennes) : 23 103 logements suivis plus de 2 ans sur 37 429 identifiants uniques (61,7 %) ; Grenoble : 12 553 logements suivis plus de 2 ans sur 42 582 identifiants uniques (29,5 %) ; Lille : 41 143 logements suivis plus de 2 ans sur 57 393 identifiants uniques (71,7 %) ; Pays Basque / Sud Landes : 14 212 logements suivis plus de 2 ans sur 28 365 identifiants uniques (50,1 %) ; Lyon : 64 053 logements suivis plus de 2 ans sur 117 002 identifiants uniques (54,7 %).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Les variables structurantes, notamment pour le calcul des loyers de référence (type d’habitat (L31), époque de construction (L32), nombre de pièces (L41), surface (L42), type de location (L51), type de gestion (L52), localisation (L5 et L6, N_Zone), loyer (n_loyc, N_loym2c), etc.) sont renseignées intégralement dans l’ensemble des observatoires et pour toutes les années, signe que les contrôles opérés par les observatoires et le centre national de traitement éliminent bien les observations dont les variables essentielles seraient manquantes.
 
@@ -2424,7 +2364,6 @@ Globalement, l’OLAP présente les taux les plus importants de variables option
 On peut indiquer pour finir que 69 244 observations (3,04 %) sont codées comme des logements conventionnés (L53=2) ou défiscalisés (L53=3). Leur inclusion dans les calculs de médiane est débattue par certains acteurs qui estiment que le loyer, qui est d’ores et déjà plafonné par des mécanismes indépendants de l’encadrement, introduit un biais baissier. En tout état de cause, cette variable est très médiocrement renseignée et il est difficile d’estimer le volume réel de ces logements dans les bases des OLL.
 
 <!-- p. 115 -->
-<!-- entete-page: ANNEXES 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : Tableau n° 16 : taux de remplissage des principales variables non obligatoires
@@ -2446,7 +2385,6 @@ On peut indiquer pour finir que 69 244 observations (3,04 %) sont codées comme 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Le rôle de l’ANIL dans l’observation des loyers
 
@@ -2475,7 +2413,6 @@ La collecte des données des observatoires locaux des loyers se fait principalem
 [^175]: 175 Conformément à l’article 3 du décret n° 2014-1334 du 5 novembre 2014 relatif aux observatoires locaux des loyers, aux modalités de communication et de diffusion de leurs données et à la création du Comité scientifique de l'observation des loyers pour application de l’article 16 de la loi n° 89-462 du 6 juillet 1989, « Le traitement des données nécessaires à l'élaboration de résultats statistiques représentatifs peut, à la demande de l'observatoire, être réalisé par [l’ANIL], sous condition du respect des prescriptions méthodologiques définies par l'instance scientifique mentionnée à l'article 5. Le cas échéant, l'ensemble des données traitées sont transmises à l'observatoire local des loyers compétent. ». 176 https://www.observatoires-des-loyers.org/decouvrir-le-reseau/publications/details/les-loyers-du-parc-prive-en-france-edition-2026.
 
 <!-- p. 117 -->
-<!-- entete-page: ANNEXES 117 -->
 
 - d’une part, les professionnels de l’immobilier (administrateurs de biens, agences, syndics, ainsi que les bailleurs privés disposant d’un parc locatif important) sont dans l’obligation d’après la loi du 6 juillet 1989 (art. 5-II) modifiée par la loi ÉLAN du 23 novembre 2018 (art. 139) de transmettre leurs informations aux OLL agréés par l’État177 ;
 
@@ -2490,7 +2427,6 @@ Les volumes collectés auprès des professionnels de l’immobilier dépassent l
 [^177]: 177 Ces informations doivent être transmises chaque année par fichier informatique avant le 1er mars, selon un format et un contenu précisé par l’arrêté du 10 novembre 2014 relatif aux observatoires locaux des loyers et aux modalités de communication et de diffusion de leurs données. L’observatoire ou l’ANIL délivre en retour aux professionnels un certificat de transmission. Des sanctions administratives (amende administrative pouvant aller jusqu’à 5000 euros pour une personne physique et 15 000 euros pour une personne morales) sont prévues par l’article 5 de la loi du 6 juillet 1989.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : Tableau n° 17 : concentration des sources en gestion déléguée
@@ -2532,7 +2468,6 @@ Les volumes collectés auprès des professionnels de l’immobilier dépassent l
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: ANNEXES 119 -->
 
 <!-- tableau id=p119-t136 pages=119 -->
 - **Titre** : Tableau n° 19 : collecte en gestion directe
@@ -2560,7 +2495,6 @@ Les enquêtes menées auprès des particuliers sont difficiles et longues. En am
 La seconde difficulté tient au faible taux de réponse à ces enquêtes. L’observatoire des loyers d’Ille-et-Vilaine a calculé que les taux de non-réponse se situaient dans une fourchette comprise entre 20 % et 40 % pour la collecte à Rennes Métropole sur la période 2019-2024. Dans les Alpes-Maritimes, la non-réponse se situerait également autour de 30 % pour les premières prises de contact et autour de 15 à 20 % pour les panellistes. Dans d’autres territoires la situation est plus contrastée. À Lyon le taux de non-réponse est de 42 % sur le panel historique et de 63 % pour les personnes auto-déclarées volontaires à répondre à l’enquête, mais il monte à 90 % voire 97 % pour les appels spontanés à des numéros de téléphone obtenus à travers des annonces en ligne ou les fichiers fonciers. À Paris, le taux de non-réponse auprès des personnes déjà enquêtées les années précédentes oscille entre 50 % et 75 % sur la période. Les prises de contact prospectives nécessitent quant à elles entre 30 et 40 appels avant de décrocher un entretien.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Une réticence accrue des particuliers à répondre à ces sollicitations téléphoniques est observée de manière plus globale dans les enquêtes statistiques au niveau national et européen178 et se trouve parfois aggravée dans les territoires où s’applique l’encadrement des loyers par une méfiance vis-à-vis de l’utilisation qui sera faite de la donnée collectée. Les leviers actionnés par les observatoires pour maintenir leur portefeuille de contacts (démarchage des personnes venues pour une consultation en ADIL, partenariats avec des associations de propriétaires, campagnes de communication sur les sites des CAF ou des EPCI, …) sont ainsi plutôt de nature à accroître les biais de représentativité. Le poids croissant de la location meublée en gestion directe rend également plus difficile l’atteinte des objectifs sur ce segment puisque les logements meublés ne sont pas conservés dans les bases de données.
 
@@ -2573,7 +2507,6 @@ Les territoires qui recueillent les parts les plus importantes de gestion direct
 [^178]: 178 Comme en témoigne un article du Courrier des statistiques n° 7 publié par l’INSEE en janvier 2022 : « La diminution tendancielle du taux de réponse aux enquêtes ménages (par exemple, le taux de réponse a baissé pour les enquêtes en face-à-face Cadre de vie et sécurité (de 72 % à 66 % entre 2012 et 2021) et SRCV (de 85 % à 80 % entre 2010 et 2019). […] Les enquêtes téléphoniques, qui ont été très utilisées dans les années 1990 par les instituts de sondages et une partie de la statistique publique, se heurtent à des taux de participation plus faibles désormais, à cause de la lassitude engendrée par les incessantes démarches marketing entreprises par ce moyen. Le téléphone fixe, qui était le socle de ces enquêtes jusqu’aux années 2010, est désormais un outil qui est très rarement décroché (voire activé) par les nouvelles générations ».
 
 <!-- p. 121 -->
-<!-- entete-page: ANNEXES 121 -->
 
 Comme on le verra infra, ce déséquilibre dans la représentation entre la gestion directe et la gestion déléguée est corrigé par des méthodes de redressement de la base de données, au risque d’une amplification des biais éventuels sur le segment désintermédié.
 
@@ -2590,14 +2523,12 @@ Les résultats confirment la cohérence comportementale des données pour l’en
 Le fait que ces signaux soient présents dans les données est donc rassurant malgré les fragilités méthodologiques et les risques de biais de sélection, particulièrement sur le segment direct.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : gradient de loyer par ancienneté d’occupation et mode de gestion
 
 Source : Cour des comptes à partir des bases pondérées des OLL sur leur périmètre complet ; logements loués vides ; ensemble des années disponibles (2019-2025)
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES 123 -->
 
 ###### 1.3. Le contrôle des données
 
@@ -2616,7 +2547,6 @@ Au stade de la collecte, la qualité des données fournies par les professionnel
 [^179]: 179 Autres exemples (liste non exhaustive) : cohérences structurelles (ex : maisons situées au rez-de-chaussée sans ascenseur) ; contrôles liés à l’époque de construction et aux caractéristiques du logement (étage, équipements sanitaires, ascenseur, chauffage, etc.) ; cohérence du DPE avec l’année de construction (seuls les logements postérieurs à 1990 peuvent être classés A ou B) ; cohérence entre nombre de pièces (<15) et surface (avec bornes définies selon le territoire et la source) ; plafond de surface (< 500 m²) ; cohérence du loyer au m² selon des fourchettes définies par département et typologie de logement ; cohérence des dates (emménagement, construction) ; cohérence entre l’enquête de l’année N-1 et l’année N pour un même logement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Les informations relatives au type d’habitat (immeuble ou maison individuelle) ou à l’époque de construction peuvent être estimées à partir de bases de données externes, principalement les fichiers fonciers enrichis par le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA). Les autres variables obligatoires (adresse, date d’emménagement ou de bail, montant du loyer), en raison de leur finalité administrative, sont généralement bien renseignées.
 
@@ -2633,7 +2563,6 @@ Les anomalies sur les données collectées auprès des particuliers par le biais
 En dernier lieu, la majorité des anomalies observées au stade des contrôles de niveau (3) par l’ANIL et l’OLAP donnent lieu à une correction de la saisie ou à une confirmation après analyse. Les suppressions définitives d’observations sont limitées et concernent principalement les cas d’incohérences majeures ou non résolubles.
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : Tableau n° 20 : nombre de biens retirés après les contrôles effectués par l’ANIL
@@ -2651,7 +2580,6 @@ Dans le cadre de l’audit des données des OLL, des contrôles de cohérence on
 Les différents tests ont cherché à vérifier les plages de valeurs admissibles pour les variables clés, les incohérences croisées (surface vs. nombre de pièces, DPE vs. époque, maison avec ascenseur), les anomalies réglementaires (surface sous le seuil de décence) et les incohérences temporelles (loyer antérieur supérieur au loyer courant pour un locataire stable). Les taux d’anomalie très faibles valident le dispositif de contrôle et de traitement des données mis en place. Un résultat notable est toutefois que 9 496 observations (0,42 %) concernant des locataires stables (ancienneté ≥ 1 an) affichent un loyer déclaré à l’enquête précédente supérieur au loyer courant. Hors révision à la baisse du loyer dans le cas de l’encadrement, cette situation est incohérente et peut signaler une erreur de saisie ou un mélange entre loyer charges comprises et loyer hors charges. Elle peut toutefois refléter également une révision à la baisse imposée par l’encadrement. Des faux doublons ont par ailleurs été repérés dans les données de l’OLAP sur la variable L1 d’identifiant du logement, qui reflètent le fait que cette variable n’est pas utilisée comme un identifiant unique dans la base parisienne, dans la mesure vraisemblablement où l’OLAP tient sa propre base de données en panel par ailleurs.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ###### Tableau n° 21 : résultats des tests de cohérence appliqués
 
@@ -2682,7 +2610,6 @@ Les différents tests ont cherché à vérifier les plages de valeurs admissible
 Une fois franchies les étapes de contrôle, un redressement statistique est opéré par le centre national de traitement sur les bases OLL afin de compenser les déséquilibres structurels de la collecte pour rendre l’échantillon représentatif du parc locatif privé. Il combine deux étapes : un poids initial calculé par segment de gestion (P = N/n), puis un calage sur marges. Les variables de calage sont la zone croisée avec le type d’habitat et le nombre de pièces (source : RP), le type de gestion (source dires d’expert), l’époque de construction et l’ancienneté du locataire (source Filocom ou RP). Sauf exception, le ratio entre le poids initial et le poids final reste compris dans une fourchette définie entre 0,3 et 3. Un traitement préalable des effets de grappe atténue par ailleurs la surreprésentation de logements partageant la même adresse. La précision des médianes obtenues est estimée suivant une méthode de bootstrap.
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 127 -->
 
 Une méthode de redressement propre à l’OLAP qui contraint la trajectoire des médianes publiées
 
@@ -2701,7 +2628,6 @@ Ce choix méthodologique est critiquable au regard de la nature normative des m�
 Les médianes publiées dans les arrêtés préfectoraux ne peuvent en effet être interprétées comme un constat statistique direct de l’état du marché locatif privé de l’année considérée puisqu’elles sont partiellement projetées à partir de la médiane précédente indexée sur l’IRL – elle-même partiellement projetée d’une médiane antérieure également indexée. Si la méthodologie statistique intègre comme contrainte le fait que le marché se conforme à l’encadrement de l’évolution des loyers à l’IRL, alors la médiane publiée reflète moins l’état du marché libre que sa projection réglementaire.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 L’OLAP indique avoir conduit, lors du déploiement initial du dispositif, une évaluation
 
@@ -2718,7 +2644,6 @@ Néanmoins, le redressement ne peut corriger que les éventuels déséquilibres 
 Par ailleurs, les marges elles-mêmes reposent sur des sources imparfaites. Trois fragilités méritent d’être signalées. Premièrement, la part de la gestion directe est estimée à dire d’expert, sans source administrative consolidée. Compte tenu du déséquilibre massif entre les segments dans l’échantillon brut, le résultat du calage est très sensible à une erreur sur cette ventilation : si le partage est en réalité 60/40 alors que l’expert estime 50/50, le poids initial est biaisé d’environ 20 %, et ce biais se propage dans tout le calage. Les modalités uniques de gestion directe d’une part et gestion déléguée d’autre part dans le calage de l’échantillon ignorent par ailleurs l’hétérogénéité interne de ces segments.
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXES 129 -->
 
 Pour l’époque de construction, les prescriptions méthodologiques du comité scientifique n’indiquent pas de préférence entre le RP de l’INSEE et le fichier FILOCOM produit par la DGFIP à partir du croisement de la taxe d’habitation et de la taxe foncière. Or ces deux sources de données diffèrent significativement dans l’estimation de l’ancienneté du parc de logements.
 
@@ -2751,7 +2676,6 @@ Cette analyse vise en particulier à mesurer les risques qu’une poignée d’o
 180 https://doc-datafoncier.cerema.fr/doc/guide/ff/jannath-annee-de-construction#3-des-dates-de-construction-non-renseignees-sont-actualisees-ulterieurement-et-concernent-des-locaux-de-toutes-les-epoques.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Les pondérations restent globalement maîtrisées dans les bases de données des OLL, avec un poids moyen compris entre 3,5 et 7,5 selon les territoires et les millésimes, un poids médian se situant le plus souvent entre 1,5 et 5, et le top 1 % des poids variant entre 25 et 120 selon les cas. L’OLAP présente des pondérations beaucoup plus dispersées, qui traduisent vraisemblablement à la fois l’hétérogénéité du parc francilien et la logique de calage spécifique sur les médianes actualisées de l’IRL présentée précédemment. Celle-ci n’est pleinement active qu’à partir de 2022-2023 dans les données sur la banlieue parisienne, ce qui rend la lecture temporelle particulièrement délicate.
 
@@ -2760,7 +2684,6 @@ Les pondérations restent globalement maîtrisées dans les bases de données de
 Source :  Cour des comptes à partir des bases pondérées des OLL sur leur périmètre complet. Dernière année disponible (2024 ou 2025). Tronqué à P99.
 
 <!-- p. 131 -->
-<!-- entete-page: ANNEXES 131 -->
 
 ###### Graphique n° 5 : poids moyen par type de gestion et par observatoire
 
@@ -2773,7 +2696,6 @@ Les écarts les plus extrêmes entre la pondération du parc intermédié et du 
 Ces ratios fluctuent avec les aléas de la collecte des données. Paris affiche ainsi en 2023 un ratio de 7,4, contre 21-23 les années précédentes, alors que l’échantillon de la gestion directe a plus que doublé cette année-là. À Toulouse, le ratio moyen passe de 11,2 à 34,9 en six ans ; en parallèle la part de la gestion directe dans l’échantillon brut chute de 7,6 % à 2,5 %. La communauté d’agglomération du Pays Basque connaît aussi une rupture entre 2021 et 2022 (passage d’une moyenne de 19,8 à 10,5) cohérente avec un doublement des observations directes qui permet de modifier durablement le profil de pondération. Grenoble est le seul territoire où le ratio entre le poids moyen en gestion directe et en gestion déléguée reste inférieur à 6 dans la plupart des millésimes, grâce à son effort de collecte directe structurellement plus élevé (20 % de l’échantillon).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 La sur-collecte appliquée dans les observatoires concernés par l’encadrement des loyers ne prémunit pas contre le recours à des pondérations élevées. Elle est associée à de meilleurs indicateurs moyens de distribution des poids dans quelques territoires (Grenoble, Bordeaux, Lille). Mais dans la majorité des cas, elle ne corrige pas le déséquilibre structurel entre gestion directe et déléguée ni la concentration des poids qui en résulte.
 
@@ -2811,7 +2733,6 @@ De façon corollaire, les poids extrêmes correspondent à près de 100 % à des
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXES 133 -->
 
 En dehors de l’agglomération parisienne, les observations à poids extrêmes présentent en moyenne des loyers au mètre carré inférieurs au reste de la base, ce qui tend à tirer les médianes pondérées vers le bas. C’est cohérent avec le constat établi en amont selon lequel les bailleurs directs, sous-représentés dans la collecte et donc redressés à la hausse par le calage sur marges, pratiquent des loyers plus modérés.
 
@@ -2828,7 +2749,6 @@ En calculant dans un premier temps les médianes pondérées par zone, sur l’e
 En considérant à présent le croisement des zones, nombre de pièces et époque de construction, les effectifs se réduisent et la sensibilité de la médiane augmente mécaniquement. 32 % des tests montrent un écart supérieur à 2 %, 17 % un écart supérieur à 5 % et 7 % un écart supérieur à 10 %. À la maille réglementaire des arrêtés préfectoraux, le loyer de référence est donc sensible à une poignée d’observations dans une proportion non négligeable de cellules, en particulier les segments peu collectés. Par territoire détaillé dans le tableau ci-dessous, Grenoble et Lille présentent les médianes les plus stables, tandis que la banlieue parisienne affiche les résultats les plus dégradés. Lyon a également un grand nombre de cellules au-delà de 10 % d’écart.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 <!-- tableau id=p134-t189 pages=134 -->
 - **Titre** : Tableau n° 24 : résultats des tests de sensibilité des médianes aux poids extrêmes
@@ -2857,7 +2777,6 @@ L’instabilité n’est pas simplement liée au faible effectif de certaines ce
 Cette partie a pour objectif d’interroger l’adéquation des critères réglementaires et des zonages retenus pour le calcul des médianes dans le cadre de l’encadrement des loyers. Les arrêtés préfectoraux fixent en effet les loyers de référence selon les secteurs géographiques déterminés en fonction « de la structuration du marché locatif constatée par l’observatoire local des loyers » (art. 140 de la loi ÉLAN) et les catégories de logement distinguant au minimum les critères suivants : location meublée ou vide, nombre de pièces principales et époque de construction. On appellera « cellule » la strate élémentaire constituée par le croisement d’un secteur géographique donné, d’une catégorie de nombre de pièces et d’une époque de construction. Le loyer de référence est calculé comme la médiane pondérée des loyers observés dans la cellule considérée. Le loyer majoré (plafond) en est dérivé par un coefficient multiplicateur de 1,2 et le loyer minoré (plancher) par un coefficient de 0,7. Les loyers de référence pour les logements meublés et les maisons individuelles sont construits à partir d’un coefficient multiplicateur dérivé d’un modèle économétrique.
 
 <!-- p. 135 -->
-<!-- entete-page: ANNEXES 135 -->
 
 L’hypothèse implicite est que les logements regroupés dans une même cellule réglementaire sont suffisamment homogènes pour qu’un loyer unique les résume correctement.
 
@@ -2870,7 +2789,6 @@ L’analyse porte sur l’ensemble des dix observatoires pour lesquels des donn�
 [^181]: 181 CE, 18 novembre 2024, n° 489856, FNAIM et autres c/ ville de Paris, 5ème 6ème chambres réunies, mentionné aux tables du recueil Lebon.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Les bases de données sont par ailleurs filtrées sur les logements loués vides, voire les appartements loués vides, en cohérence avec le calcul des médianes, sans conséquences significatives sur les effectifs de l’échantillon.
 
@@ -2898,7 +2816,6 @@ Pour finir, les révisions de zonage intervenues dans la plupart des observatoir
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: ANNEXES 137 -->
 
 ###### 2.1. Décomposition de variance par ANOVA séquentielle pondérée
 
@@ -2927,7 +2844,6 @@ La grille réglementaire explique en moyenne moins de la moitié de la variance 
 [^182]: 182 La transformation logarithmique est usuelle en économétrie du logement. Elle permet de réduire l’hétéroscédasticité (la dispersion des loyers augmente avec leur niveau) et d’interpréter les coefficients en termes d’écarts relatifs (%) plutôt qu’absolus.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Ce résultat fixe un cadre d’interprétation qui sera confirmé par la suite : la médiane d’une cellule de la grille réglementaire résume une distribution de loyers qui reste substantiellement dispersée et cette dispersion découle de la construction d’une classification des logements réduite à seulement trois dimensions (hors meublé/vide et dans quelques cas maison individuelle/appartement).
 
@@ -2936,7 +2852,6 @@ Pour autant, les différences parfois marquées entre les territoires démontren
 [^183]: 183 Virginie Christel (SES/CGDD), Des loyers de plus en plus sensibles au cadre de vie, notes de synthèse du SES, n° 156, novembre-décembre 2004, pp. 19-30. Modèle estimé sur l’Enquête Logement 2002 (INSEE), champ : résidences principales de France métropolitaine, parc locatif privé collectif loué vide. Service des données et études statistiques (SDES/CGDD), L’estimation des loyers dans le compte satellite du logement 2022 — Actualisation avec l’Enquête Logement 2020. Notice méthodologique, juin 2024. R² ajusté de 78 % dans le collectif privé et 63 % dans l’individuel privé, avec révision méthodologique intégrant une classification communale des loyers en vingt catégories issues de la carte des loyers.
 
 <!-- p. 139 -->
-<!-- entete-page: ANNEXES 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : Tableau n° 26 : décomposition de variance séquentielle des loyers par m²
@@ -2963,7 +2878,6 @@ Le zonage explique une part limitée de la variance des loyers. Le R² de la zon
 Ce sont principalement les caractéristiques intrinsèques du logement, et non sa localisation géographique, qui structurent les niveaux de loyer. Le gain apporté par les catégories réglementaires relatives au nombre de pièces et à l’époque de construction est en effet significatif puisque celles-ci apportent 30 points de R² supplémentaires en médiane par rapport au zonage seul. Ce résultat est constant dans le temps et entre les observatoires. Il s’agit donc de loin du facteur le plus explicatif de l’hétérogénéité des prix. Savoir si un logement est un studio ancien ou un T4 récent renseigne trois fois plus sur son loyer que de connaître sa zone. C’est un résultat attendu : le nombre de pièces et l’époque de construction sont des déterminants structurels du loyer au m² (effet taille, qualité constructive). Cela relativise néanmoins le rôle du zonage dans le dispositif d’encadrement : l’homogénéité de la grille réglementaire (zone × pièces × époque) est avant tout garantie grâce aux caractéristiques du logement.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Le R² incrémental des caractéristiques du logement est très variable, de 14 pts à Paris jusqu’à 40 points à Montpellier. Le Pays Basque dénote : la localisation pèse quasiment autant que les caractéristiques du logement (R² de 23 % et 26 %), ce qui reflète vraisemblablement l’intensité du gradient géographique littoral/intérieur captée par le zonage.
 
@@ -2984,7 +2898,6 @@ La démarche est en deux temps.
 On estime d’abord un modèle des moindres carrés pondérés du loyer hors charges au m², sans variable de zone (uniquement nombre de pièces + époque de construction + type de gestion + ancienneté), dont on extrait les résidus. Ces résidus représentent la part du loyer non expliquée par les caractéristiques précédentes du logement. Si le zonage est pertinent, la distribution des résidus doit différer significativement d’une zone à l’autre : les zones « chères » présenteront des résidus systématiquement plus élevés que les zones « moins chères », reflétant un effet de localisation non capté par les autres variables.
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXES 141 -->
 
 Un test de Kruskal-Wallis est ensuite appliqué pour évaluer l’existence d’un effet global de la zone sur les résidus. Si ce test est significatif (ce qui est le cas en pratique pour l’ensemble des OLL et des années disponibles), on procède à des tests de Mann-Whitney par paires de zones consécutives, classées par médiane de résidu croissante (tester l’ensemble des paires possibles serait coûteux et inutilement redondant). L’intuition fondamentale est que si le zonage capture bien un effet de localisation, alors les résidus devraient être systématiquement plus élevés dans les zones chères et plus bas dans les zones bon marché. Pour cela, on compare les rangs des résidus au sein de chacune des deux zones en testant l’hypothèse nulle selon laquelle les deux distributions sont identiques.
 
@@ -3006,7 +2919,6 @@ Prenons les 2 200 résidus de la zone 3 et les 1 800 résidus de la zone 1. Le t
 Il convient de souligner plusieurs limites à cette approche. D’abord, la significativité statistique est fortement influencée par la taille de l’échantillon : avec plusieurs milliers d’observations par zone, un écart même très faible en valeur absolue peut devenir statistiquement significatif. La significativité ne garantit donc pas la pertinence pratique de la distinction. Inversement, l’absence de significativité après correction peut refléter un faible effectif plutôt qu’une absence réelle de différence. Il est donc nécessaire de combiner à la fois la lecture de l’ampleur de l’écart entre les médianes de résidu et de la significativité. Enfin, cette analyse ne permet pas de tester si le zonage est trop grossier, autrement dit si un zonage alternatif plus fin serait plus discriminant. Ce diagnostic pourra être étayé à partir des tests de bimodalité réalisés infra en 2.3.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Ce test rejoint la logique de la méthode « iso-loyer » mise en œuvre par l’ANIL pour la construction des zonages des observatoires. Cette méthode consiste à estimer une régression hédonique dans laquelle les indicatrices de zones élémentaires de territoire (IRIS ou communes) capturent un coefficient de localisation « toutes choses égales par ailleurs », puis à classer ces zones élémentaires par ordre croissant de coefficient et à les regrouper en un nombre limité d’agrégats aux points de rupture de la distribution. Les résidus extraits dans le test de séparabilité présenté ci-dessus jouent, à l’échelle de la zone agrégée, le même rôle que les coefficients : ce sont des « effets de localisation » purs. Les résultats présentés pourront donc à ce titre être lus comme une vérification a posteriori de la bonne application de la méthode « iso-loyer », à deux nuances près. D’une part, la construction du zonage repose sur des centaines de mailles géographiques élémentaires tandis que le test porte sur les quelques zones agrégées résultantes : on teste donc la séparabilité du résultat final, pas la cohérence du regroupement initial des ZET. D’autre part, la spécification du modèle des résidus diffère légèrement de celle de l’ANIL (qui inclut notamment un effet de la surface par pièces).
 
@@ -3015,7 +2927,6 @@ La méthode de construction des zones utilisée par l’OLAP pour la banlieue pa
 [^184]: 184 La méthode exploite une propriété algébrique de la formulation duale du problème quantile pour construire une matrice de dissimilarité entre zones élémentaires de territoire : ce problème d’optimisation admet une solution dont les composantes appartiennent à un cône convexe. Les coefficients de localisation estimés héritent de cette structure, ce qui permet de définir entre eux une distance géométrique rigoureuse et d’en déduire une matrice de dissimilarité. Cette matrice est ensuite projetée dans un espace euclidien de faible dimension par la méthode du positionnement multidimensionnel (MDS), qui préserve au mieux les distances relatives entre secteurs. Les zones élémentaires de territoire, représentées comme des points dans ce plan, sont enfin regroupées par une méthode de classification standard (« clustering k-means »), le nombre de classes étant déterminé par la méthode du coude. Cette mesure de similarité entre secteurs n’est pas une simple proximité de coefficients sur une droite réelle, mais une distance dans un espace géométrique multidimensionnel tenant compte de la structure de l’ensemble de la distribution conditionnelle des loyers, ce qui est à la fois plus informatif et moins directement interprétable.
 
 <!-- p. 143 -->
-<!-- entete-page: ANNEXES 143 -->
 
 ###### Graphique n° 6 : illustration de la construction du zonage
 
@@ -3026,7 +2937,6 @@ Source : ANIL Le graphique de gauche représente l’histogramme des coefficient
 Sur les 546 paires de zones testées sur l’ensemble des observatoires et des millésimes disponibles, 116 (21 %) s’avèrent non séparables.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Tableau n° 27 : résultats des tests de séparabilité des zones
 
@@ -3059,7 +2969,6 @@ Avec cette grille de lecture, on peut dégager quatre profils de territoire :
 - Les territoires présentant un découpage géographique faiblement discriminant mais une excellente séparabilité : autrement dit, le zonage ne capture peut-être pas toute la granularité géographique mais les secteurs existants se distinguent bien les uns des autres. Montpellier et Grenoble sont dans cette situation, avec un R² global de moins de 10 % mais des zones presque toutes séparables. Ce résultat peut être cohérent avec un territoire relativement compact dont le marché serait effectivement peu différencié spatialement.
 
 <!-- p. 145 -->
-<!-- entete-page: ANNEXES 145 -->
 
 - Les territoires dont les révisions de zonage ont apporté une nette amélioration, tant en termes de la contribution statistique à l’homogénéité des cellules que de séparabilité des zones : c’est le cas de Bordeaux, qui affiche un R² médian de 10 % sur la période (assez faible donc) mais avec une rupture à partir de la révision opérée en 2022. Avant cette date, les tests de séparabilité montrent que les zones 1, 2 et 3 se confondent systématiquement. Après 2022, aucune paire non séparable n’est observée sur quatre années consécutives, tandis que le pouvoir discriminant du découpage géographique progresse modestement.
 
@@ -3074,7 +2983,6 @@ Le cas des Alpes-Maritimes est le plus frappant puisque 57 % des paires de zones
 À Paris-même, sur les 14 secteurs géographiques distingués, 27 % de paires sont non séparables. En particulier, 4 paires de secteurs (8/12, 10/5, 3/6, 4/2) sont systématiquement non distinctes après contrôle des caractéristiques du logement. Combiné avec le faible pouvoir discriminant du zonage, cela suggère que le découpage en 14 secteurs lui-même ne capture qu’imparfaitement la structure spatiale des loyers parisiens, mélangeant possiblement des micromarchés très différents.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Enfin, la banlieue parisienne peut également être placée dans cette catégorie. Son zonage présente un pouvoir explicatif plutôt élevé (R² de 20 %) mais le nombre élevé de paires de zones non séparables (26 sur 108) suggère un zonage qui demeure imparfait.
 
@@ -3099,7 +3007,6 @@ rapporté à la médiane pondérée. Il mesure la dispersion du cœur de distrib
 - Le ratio P90/P10 est le rapport entre le 90ème et le 10ème centile de loyer au m². C’est l’écart entre les 10 % les plus chers et les 10 % les moins chers, exprimé en multiplicateur. Il mesure l’amplitude des extrêmes d’une cellule. Plus il est élevé, plus la cellule contient des logements éloignés de sa médiane. Un P90/P10 de 2 signifie par exemple que les 10 % de logements aux loyers les plus élevés se louent au moins deux fois plus cher au m² que les 10 % aux loyers les plus bas.
 
 <!-- p. 147 -->
-<!-- entete-page: ANNEXES 147 -->
 
 - Le coefficient bimodal de Sarle (BC) vise à signaler deux sous-marchés superposés dans une cellule donnée185, avec l’idée que le loyer médian d’une cellule bimodale ne représente bien aucun des deux sous-marchés agrégés.
 
@@ -3114,7 +3021,6 @@ Sur 6 717 cellules examinées, l’IQR relatif médian s’établit à 24,6 %. 2
 [^185]: 185 Le coefficient de Sarle est un indicateur indirect : il signale une distribution dont les moments d’ordre 3 et 4 sont compatibles avec deux modes, mais ne prouve pas leur existence. L’inspection visuelle des histogrammes reste indispensable pour distinguer une vraie bimodalité d’une distribution unimodale asymétrique avec quelques valeurs extrêmes.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 <!-- tableau id=p148-t136 pages=148 -->
 - **Titre** : Tableau n° 28 : indicateurs de dispersion intra-cellule réglementaire
@@ -3143,7 +3049,6 @@ Le P90/P10 affiche une valeur médiane de 1,64. Autrement dit, dans la cellule t
 Enfin, 6,1 % des cellules présentent un signal positif de bimodalité au sens d’un BC dépassant 0,555. Ce phénomène est qualitativement distinct de la dispersion mesurée par l’IQR : près d’un tiers des cellules bimodales ont un IQR inférieur à 25 %, c’est-à-dire des distributions étroites mais à deux pics. La fréquence de la bimodalité est très inégale selon les territoires. Paris (96 cellules) et la banlieue parisienne (176 cellules) concentrent 66 % des signaux bimodaux alors qu’elles ne représentent que 32 % des cellules. À noter cependant que la banlieue parisienne présente surtout un pic à 34 % en 2019, avec une décrue l’année suivante (entre 3 et 13 %). La bimodalité demeure significative sur la banlieue parisienne, mais plus proche des niveaux observés dans les autres OLL. Le phénomène est dans l’ensemble plutôt épisodique, avec peu de cellules qui restent bimodales sur toute la période où elles sont observées. Il convient de rappeler que les révisions du zonage pratiquées dans un large nombre d’observatoires compliquent l’analyse intertemporelle des résultats.
 
 <!-- p. 149 -->
-<!-- entete-page: ANNEXES 149 -->
 
 ###### Graphique n° 7 : distribution des interquartile relatifs mesurés par OLL pour chaque année disponible et chaque cellule de la grille réglementaire
 
@@ -3158,7 +3063,6 @@ Le groupe intermédiaire constitué de Bordeaux, Lille, Lyon et du Pays Basque p
 Le troisième groupe est composé essentiellement de Paris et de la banlieue parisienne, dont les indicateurs ressortent nettement plus dégradés : l’IQR médian se situe autour de 26-29 % et plus de 7 % des cellules affichent un IQR supérieur à 50 % (Paris et sa banlieue comptabilisent à ce titre 77 % du total des anomalies). Le ratio P90/P10 est supérieur à 2 dans 23 à 28 % des cellules et la bimodalité est très importante (9 % à Paris et 13 % en banlieue parisienne). Ce sont les marchés les plus tendus et les plus segmentés. Une cellule typique de l’arrêté préfectoral contient non seulement une forte dispersion mais aussi des sous-marchés structurellement distincts que la grille n’arrive pas à séparer. Peut être rattaché à ce groupe les Alpes-Maritimes, avec un IQR médian de 27 % et 3,5 % de cellules ayant un IQR > 50 %. La bimodalité est cependant limitée (1,4 % des cellules), signalant l’absence a priori de sous-marchés superposés. Ce résultat est à relier à la faible efficacité de la segmentation produite par le zonage (cf. 2.1 et 2.2 supra).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Dans la même logique, le croisement des différents indicateurs fait apparaître quatre profils-types de cellules présentant des anomalies, qui appellent des interprétations distinctes :
 
@@ -3180,7 +3084,6 @@ Dans la même logique, le croisement des différents indicateurs fait apparaîtr
 Les profils A et C signalent une cellule dont le loyer de référence ne peut représenter aucune fraction substantielle des logements concernés. Ils sont minoritaires (239 cellules au total, 3,6 % de l’échantillon) et fortement concentrés sur Paris-banlieue, à 73 % pour le profil A et 90 % pour le profil C, qui est quasi exclusivement une pathologie parisienne. Le profil B est le deuxième plus fréquent et le plus subtil : la médiane est techniquement bonne (IQR contenu) mais ne représente en réalité ni l’un ni l’autre des deux sous-marchés qui composent la cellule. Le profil D, enfin, est le plus fréquent, mais signale moins un défaut de conception qu’une caractéristique structurelle des marchés locatifs (queues lourdes liées aux logements de standing ou très dégradés). Il doit s’interpréter surtout en regard des valeurs réglementaires choisies pour les loyers de référence majorés et minorés.
 
 <!-- p. 151 -->
-<!-- entete-page: ANNEXES 151 -->
 
 ###### Graphique n° 8 : exemples de distributions de logements présentant des anomalies
 
@@ -3193,7 +3096,6 @@ Source : Cour des comptes à partir des bases pondérées des OLL Champ : périm
 On examine dans quelle mesure les différents indicateurs déjà mobilisés présentent des variations systématiques selon le nombre de pièces du logement, autrement dit si les cellules de type « studios », « 2 pièces », « 3 pièces » et « 4 pièces et plus » ont des profils de dispersion et de bimodalité différenciés.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Les résultats montrent une hétérogénéité importante des loyers spécifique aux studios et aux grands logements, mais de natures différentes. Pour les studios, l’hétérogénéité tient en grande partie à un biais structurel de surface. Pour les grands logements, la surface joue un rôle marginal ; le fait qu’il y ait davantage de logements atypiques aux extrémités de la distribution et de bimodalité suggère qu’il s’agit d’une hétérogénéité qualitative mal captée par les variables de la grille réglementaire.
 
@@ -3215,7 +3117,6 @@ Les studios présentent ainsi un IQR médian de 28 % contre 22-23 % pour les 2 e
 Les résultats de la réduction d’IQR après contrôle de la surface confirment le biais déjà identifié en 2.1 supra. 97 % des cellules de type « studio » analysées présentent une corrélation négative supérieure à 0,3 en valeur absolue entre le loyer au m² et la surface. La réduction médiane d’IQR atteint 36 % et 49 % au troisième quartile. Concrètement, dans une cellule typique de studio d’un secteur géographique et d’une époque de construction donnés, où l’IQR relatif observé est de 28 %, la dispersion réelle attribuable à l’hétérogénéité qualitative à surface comparable et à d’autres caractéristiques inobservées n’est en moyenne que de 18 %.
 
 <!-- p. 153 -->
-<!-- entete-page: ANNEXES 153 -->
 
 Sur les 581 cellules présentant une forte dispersion ou bimodalité (profils A, B et C précédents), 29 % voient leur IQR réduit de plus de 30 % après contrôle de la surface et 13 % de plus de 50 %. Pour les seules cellules de studios concernées par ces profils d’anomalies, ce dernier ratio atteint 35 % : autrement dit, un tiers des distributions « anormales » dans des cellules réglementaires de type « studio » sont des artefacts du biais de surface.
 
@@ -3237,7 +3138,6 @@ Sur les 581 cellules présentant une forte dispersion ou bimodalité (profils A,
 - la réduction d’IQR mesure le pourcentage de dispersion résiduelle absorbé lorsqu’on contrôle linéairement la surface dans une régression pondérée du loyer au m². Une réduction de 35 % signifie que plus du tiers de l’écart interquartile observé dans la cellule s’explique par la seule hétérogénéité des surfaces parmi les logements qu’elle agrège.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : cas-types de cellules à fort gradient de surface
 
@@ -3246,7 +3146,6 @@ Source : Cour des comptes à partir des bases pondérées des OLL. Champ : péri
 L’effet de la surface sur la dispersion intra-cellule s’éteint progressivement avec la taille du logement. Sur les 4 pièces et plus, la corrélation médiane n’est plus que de −0,1 et la réduction d’IQR de 2 % seulement. Ce résultat suggère que l’hétérogénéité constatée dans les cellules de ce type est peu liée à la surface et serait d’une autre nature que le phénomène observé pour les studios.
 
 <!-- p. 155 -->
-<!-- entete-page: ANNEXES 155 -->
 
 De fait, la bimodalité est plus fréquente dans les cellules de 4 pièces et plus (9,1 % contre 6,2 %). Lorsqu’on considère Paris et la banlieue parisienne, qui concentrent les anomalies de ce type (voir supra), ce profil est confirmé : 14 % des 4 pièces et plus parisiens et 20 % en banlieue parisienne, contre seulement 3 % des studios à Paris. Ce phénomène parisien traduit la coexistence, dans une même cellule réglementaire, de sous-marchés qualitativement distincts. Par exemple d’un côté, dans le haut de la distribution : de grands appartements bourgeois haussmanniens, des duplex, des logements à très belle vue ou avec terrasse, des surfaces annexes significatives qui se répercutent sur le loyer. Et de l’autre côté, dans le bas de la distribution : de grands logements déclassés ou en immeuble ancien dégradé, des logements familiaux occupés par des ménages fragiles avec un loyer ancien peu ré-évalué.
 
@@ -3277,7 +3176,6 @@ Dans l’ensemble, les cellules de zones différentes présentent des profils co
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ###### 2.3.4. Un découpage par époque de construction insuffisamment discriminant pour certaines périodes
 
@@ -3303,7 +3201,6 @@ Les époques de construction récentes, à savoir « 1991-2005 » et « après 2
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: ANNEXES 157 -->
 
 Les OLL concernés par l’encadrement des loyers sont-ils différents des autres ?
 
@@ -3331,7 +3228,6 @@ Dans un certain nombre d’observatoires, le zonage est construit « à cheval �
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 <!-- tableau id=p158-t114 pages=158 -->
 | Gradient centre-périphérie : les zones centrales sont très largement dans les communes concernées par l’encadrement des loyers ; les zones périphériques contiennent en revanche une minorité de logements sous encadrement. | Gradient centre-périphérie : les zones centrales sont très largement dans les communes concernées par l’encadrement des loyers ; les zones périphériques contiennent en revanche une minorité de logements sous encadrement. |
@@ -3352,7 +3248,6 @@ En premier lieu, les analyses réalisées dans les volets 2.1 à 2.3 précédent
 Les résultats de ces confrontations restent ambigus car ils conduisent à considérer des mailles géographiques infra-zonage de l’OLL, lesquelles par construction ne sont pas nécessairement représentatives à ces échelles-là. Ils ont donc vocation essentiellement à présenter des signaux dont l’interprétation doit être maniée avec prudence.
 
 <!-- p. 159 -->
-<!-- entete-page: ANNEXES 159 -->
 
 Un premier constat est que les médianes sont globalement stables et peu sensibles au fait de retirer d’un secteur géographique donné les observations des communes qui ne sont pas sous encadrement des loyers. Les seules exceptions sont rencontrées dans les cellules subissant un fort effet de dépeuplement, typiquement dans les zones périphériques où le fait de recalculer la médiane sur le périmètre de l’encadrement seul retire plus de la moitié des observations. Cela concerne typiquement les deux EPT de la banlieue parisienne (dont les pertes d’observations par cellules sont telles que les médianes fluctuent entre 5 et 10 %) ainsi que les zones 3 et 4 de l’OLL de Gironde à partir de 2022 (ces zones ont le plus d’observations en dehors de la commune bordelaise, les médianes peuvent varier de 5 à 8 % lorsqu’elles sont recalculées) et les zones 3 et 5 de l’OLL montpelliérain (de façon plus ponctuelle selon les années).
 
@@ -3380,7 +3275,6 @@ En revanche, le pouvoir discriminant du zonage s’effondre sur le périmètre d
 Par construction, aucun effet n’est observé sur Paris, puisque le périmètre de la base de données est identique à celui de l’encadrement des loyers. On pourrait s’attendre à un résultat similaire pour Lyon et Villeurbanne dans la mesure où ces deux communes sous encadrement sont couvertes par leur propre zonage strict. Pourtant, le R² passe de 15 à 4 %. Ce cas précis illustre le fait que les zones de Lyon et Villeurbanne sont davantage différentes des zones périphériques qu’elles ne sont hétérogènes entre elles en termes d’effet de localisation du logement. Dit autrement et de façon plus générale, les gradients de loyer périphérie-centre-ville sont assez forts, mais les gradients de loyer au sein d’une ville-centre sont plus faibles. Cela explique que le R² du zonage chute fortement à Lyon et Villeurbanne même s’il est spécifique à ces deux communes.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 À Grenoble et au Pays-Basque, où les secteurs géographiques de l’encadrement des loyers étaient constitués très largement d’observations situées dans les communes effectivement soumises à cet encadrement, le même phénomène est à l’œuvre : le R² du zonage pour Grenoble est divisé par deux, de 10 % à 5 %, et par 3 pour le Pays Basque, de 22 % à 7 %. Les tests de séparabilité ne mettent en avant aucun problème de séparabilité chronique – le zonage distingue donc bien a minima des secteurs du périmètre réglementaire présentant des niveaux de loyers structurellement différents.
 
@@ -3393,7 +3287,6 @@ Le zonage de l’OLL est calibré sur l’ensemble d’une agglomération, mais 
 Un troisième constat est que dans la majorité des OLL, les indicateurs de dispersion ne se dégradent pas sur le périmètre de l’encadrement. Le sous-périmètre encadré n’est ni plus ni moins homogène que l’agglomération entière, au moins sur ces indicateurs. Pour la banlieue parisienne on a un peu plus de cellules avec un IQR > 50 % et un peu plus de risques de bimodalité dans les distributions. Il pourrait donc y avoir un double effet de la perte de profondeur statistique (-71,5 % d’observations dans les zones « à cheval » contenant à la fois les communes encadrées des deux EPT Est Ensemble et Plaine Commune et des communes non encadrées) et de l’hétérogénéité initiale des distributions de logements dans les données de la banlieue parisienne.
 
 <!-- p. 161 -->
-<!-- entete-page: ANNEXES 161 -->
 
 ###### Tableau n° 36 : évolution de la dispersion et de la bimodalité intra-cellule
 
@@ -3417,7 +3310,6 @@ Un troisième constat est que dans la majorité des OLL, les indicateurs de disp
 Enfin, bien que les données des OLL ne soient pas construites pour être nécessairement représentatives du parc locatif privé à l’échelle du périmètre de l’encadrement, elles ne présentent pas d’écarts de structure majeur sur le type d’habitat, le nombre de pièces ou l’époque de construction par rapport aux données de la statistique publique nationale. S’agissant du type d’habitat (individuel ou collectif), l’écart médian avec le recensement de la population de l’INSEE est de 0,5 point. L’écart médian avec les données de l’INSEE est tout aussi faible sur le nombre de pièces à seulement un point. Un seul cas dépasse cinq points (l’EPT Plaine Commune avec une surreprésentation des logements de 3 pièces). Des écarts apparaissent sur l’époque de construction pour Lille, le bâti très ancien étant sous-représenté dans la base OLL réduite au périmètre de l’encadrement au sens de Filocom. À Paris les écarts très importants par rapport à Filocom s’expliquent par le fait que l’OLAP redresse ses données par rapport au recensement de la population de l’INSEE et illustrent l’importance du choix des références utilisées pour le calage (voir supra).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ###### Tableau n° 37 : représentativité des données des OLL sur le périmètre
 
@@ -3461,7 +3353,6 @@ Enfin, bien que les données des OLL ne soient pas construites pour être néces
 Ce volet s’intéresse plus spécifiquement à la cohérence entre les loyers de référence arrêtés par le préfet et les observations disponibles. Il vise à répondre à plusieurs questions : comment les médianes observées se comparent-elles aux loyers de référence ? quelle est leur volatilité d’une année sur l’autre ? quelle part du marché locatif se situe au-delà de la fourchette réglementaire au moment où l’encadrement des loyers est mis en place ?
 
 <!-- p. 163 -->
-<!-- entete-page: ANNEXES 163 -->
 
 À noter que trois secteurs géographiques sur huit (311, 315, 318) sont communs aux deux EPT de la banlieue parisienne, ce qui signifie que les loyers de référence sont identiques sur ces secteurs dans les arrêtés préfectoraux. Une partie des résultats qui suivent et qui sont présentés distinctement pour chaque EPT se recoupent donc par construction.
 
@@ -3492,7 +3383,6 @@ Est calculée ci-dessous la proportion de cellules renseignées par moins de 50 
 De la même manière, les loyers de référence applicables aux logements loués meublés ne peuvent être déduits de l’observation directe en raison de volumes insuffisants dans les échantillons. Ils sont donc déterminés par l’application de coefficients correcteurs aux loyers de référence des logements loués vides, ces coefficients étant issus d’analyses économétriques et pouvant varier selon les territoires, voire selon les zones infra-territoriales. Le tableau ci-dessous récapitule ces différents coefficients pour la période sous revue.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 <!-- tableau id=p164-t211 pages=164 -->
 - **Titre** : Tableau n° 40 : coefficients correcteurs appliqués pour définir les loyers de référence pour les logements meublés à partir des loyers de références des logements loués vides
@@ -3521,7 +3411,6 @@ De la même manière, les loyers de référence applicables aux logements loués
 Les maisons sont distinguées des appartements dans certains territoires sous encadrement : Bordeaux, la communauté d’agglomération du Pays-Basque, ainsi que les deux EPT de région parisienne. Ces territoires présentent la double particularité de concentrer une part de maisons non négligeable dans le parc locatif privé et avec des écarts de loyers entre ces deux types de biens toutes choses égales par ailleurs significativement différents de zéro. Dans ces cas de figure, un coefficient économétrique est appliqué aux appartements par nombre de pièces pour le calcul des loyers de référence.
 
 <!-- p. 165 -->
-<!-- entete-page: ANNEXES 165 -->
 
 ###### Tableau n° 41 : part des maisons dans l’ensemble du parc locatif privé et écarts de loyers
 
@@ -3564,7 +3453,6 @@ En revanche, les loyers de référence des arrêtés préfectoraux sont systéma
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Source : Cour des comptes à partir des bases pondérées des OLL Champ : périmètre OLL complet ; logements loués vides uniquement et le cas échéant hors maisons individuelles (pour les territoires qui les distinguent dans les arrêtés). Pour chaque territoire ne sont considérés que les millésimes de données pour lesquelles un arrêté préfectoral a été pris (avec une correspondance : données de l’année N-1 pour un arrêté pris l’année N). Le Pays Basque et Grenoble n’ayant qu’une année d’encadrement des loyers, ils ne sont pas inclus. Panel de cellules zone x pièces x époque suivies sur deux années consécutives d’arrêté ; seules les paires (année N−1, année N) pour lesquelles la cellule atteint au moins 50 observations les deux années sont retenues. Indicateurs : |Δ%| OLL = valeurs absolues des variations en % de la médiane pondérée entre deux millésimes consécutifs. |Δ%| référence = valeurs absolues des variations en % du loyer de référence entre deux arrêtés consécutifs. Ces variations absolues sont présentées en médiane sur l’ensemble des cellules analysées par territoire (deux premières colonnes) ainsi qu’en % de variations absolues supérieures à 10 % (deux dernières colonnes). Par ailleurs, pour tenir compte des révisions de zonage à Lyon et à Lille qui introduisent une rupture de série dans les données, les lignes du tableau « hors révision du zonage » présentent les résultats sans comparaison entre les arrêtés de transition. Point de vigilance : pour rappel, Paris et les deux EPT doivent s’interpréter à part puisque les médianes pondérées disponibles dans la base de données utilisée pour cet audit sont déjà retraitées pour être plus stables, en les redressant pour une valeur actualisée de l’IRL.
 
@@ -3579,7 +3467,6 @@ En tout état de cause, le fait que cette règle de production des loyers de ré
 On s’intéresse ici au taux de logements du périmètre de l’encadrement qui se situent au-delà des fourchettes réglementaires (loyer minoré, loyer majoré) des arrêtés préfectoraux. Sont considérés l’ensemble des logements loués vides, dont les baux ne sont donc pas tous nécessairement concernés par le dispositif.
 
 <!-- p. 167 -->
-<!-- entete-page: ANNEXES 167 -->
 
 <!-- tableau id=p167-t149 pages=167 -->
 - **Titre** : Tableau n° 43 : taux moyen de logements dont les loyers se situent en dehors des bornes réglementaires pour chaque année d’arrêté préfectoral
@@ -3604,7 +3491,6 @@ Selon les années, 14 à 30 % des loyers collectés par les observatoires se sit
 C’est un ordre de grandeur plutôt élevé au regard des effets juridiques du dispositif d’encadrement. Les écarts montrent également que la contrainte réglementaire joue très différemment selon le territoire. Les profils des deux EPT se détachent nettement : le top 5 % des cellules affiche un taux de logements dépassant le loyer majoré de plus de 50 %, voire plus de 60 % de dépassement dans 2,3 % des cellules. Il existe donc des catégories réglementaires pour lesquelles la majorité des baux se situe au-delà du plafond. Cela étant dit, les résultats sur les deux EPT sont à interpréter avec prudence : l’écart entre la maille statistique et la maille réglementaire évoqué précédemment (2.4) implique que les observations restreintes aux communes de ces EPT ne sont pas nécessairement représentatives du marché locatif à cette échelle. Il a été conçu pour être représentatif à un maillage territorial plus large.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 <!-- tableau id=p168-t149 pages=168 -->
 - **Titre** : Tableau n° 44 : part des logements relevant d’une catégorie réglementaire à forte concentration de loyers au-dessus du plafond majoré
@@ -3629,7 +3515,6 @@ Ces résultats sont à mettre en regard des analyses de dispersion précédentes
 Sur tous les territoires en dehors de l’agglomération parisienne, ce sont les zones les plus chères qui ont les taux de dépassement les plus élevés. Ce n’est pas un paradoxe : dans les zones plus chères et plus tendues, la dispersion du marché est plus grande. Paris fait figure d’exception avec des zones peu chères qui dépassent autant que les zones chères, peut-être parce que le zonage non révisé depuis 2017 ne capture pas des rattrapages de niveaux de loyers qui ont pu avoir lieu entre les différents secteurs.
 
 <!-- p. 169 -->
-<!-- entete-page: ANNEXES 169 -->
 
 ##### Annexe n° 6 : catégories réglementaires de logement définies par les arrêtés préfectoraux dans les territoires expérimentateurs
 
@@ -3687,12 +3572,10 @@ Le décret n°2015-650 du 10 juin 2015 modifié relatif aux modalités de mise e
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
 <!-- p. 171 -->
-<!-- entete-page: ANNEXES 171 -->
 
 ##### Annexe n° 7 : panorama des contentieux administratifs des arrêtés
 
@@ -3719,12 +3602,10 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
 <!-- p. 173 -->
-<!-- entete-page: ANNEXES 173 -->
 
 ##### Annexe n° 8 : propositions de réforme de la méthode
 
@@ -3751,7 +3632,6 @@ Plusieurs points de vigilance doivent toutefois être explicitement documentés1
 [^186]: 186 Cour des comptes « Gérer mes biens immobiliers (GMBI) », rapport public thématique, janvier 2025.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 - aucune distinction n’est faite actuellement entre la location meublée et la location non meublée, condition pourtant nécessaire au redressement statistique des bases de données et à la définition des loyers de référence (critère réglementaire)187 ;
 
@@ -3778,7 +3658,6 @@ Plusieurs pistes d’améliorations indispensables se dégagent :
 [^187]: 187 La DGFIP indique que l’information sur la nature meublée ou non meublée pourrait être intégrée dans une prochaine version de GMBI.
 
 <!-- p. 175 -->
-<!-- entete-page: ANNEXES 175 -->
 
 Le traitement des biais liés à la surface comme axe prioritaire d’amélioration
 
@@ -3799,7 +3678,6 @@ Par ailleurs, dans les cas où le découpage géographique conduit à dessiner d
 [^188]: 188 Cf. 2.2 en annexe n° 8.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 Des ajustements complémentaires ciblés
 
@@ -3826,14 +3704,12 @@ Plusieurs conditions sont nécessaires au respect de ces critères de transparen
 - les prescriptions méthodologiques devraient documenter plus clairement les traitements appliqués aux médianes pour le calcul des loyers de référence. Les traitements appliqués aux médianes observées, leur périmètre d’application exact et leur justification devraient faire l’objet d’une publication explicite, afin que les parties prenantes du dispositif puissent en évaluer les effets et en débattre de façon éclairée ;
 
 <!-- p. 177 -->
-<!-- entete-page: ANNEXES 177 -->
 
 - il s’agit également de renforcer la transparence statistique des arrêtés. De façon plus générale, aucun des territoires couverts par le dispositif ne publie actuellement d’indicateurs permettant d’apprécier la robustesse statistique de chaque loyer de référence. L’intervalle de confiance associé à la médiane, le mode d’estimation retenu (médiane observée, estimation modélisée), les indicateurs de dispersion, sont des informations indispensables à une utilisation éclairée des références publiées, pour les propriétaires, les locataires et les juridictions amenées à se prononcer sur des litiges. Leur publication systématique, par exemple en annexe des arrêtés préfectoraux, constituerait une avancée en termes de transparence du dispositif.
 
 De façon plus anecdotique il serait utile lors des révisions de zonage de publier dans les arrêtés une table de correspondance millésimée entre anciennes et nouvelles zones.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 ##### Annexe n° 9 : comparaisons internationales
 
@@ -3852,7 +3728,6 @@ Source : Eurostat
 [^189]: 189 Les données Eurostat harmonisent les données obtenues avec une méthodologie qui leur est propre en se basant sur les données nationales transmises. Les données produites par Eurostat donnent donc des résultats différents des données INSEE. Dans le corps du rapport, les données INSEE sont privilégiées mais à titre comparatif les données Eurostat permettent de comparer la France aux autres pays de l’Union Européenne.
 
 <!-- p. 179 -->
-<!-- entete-page: ANNEXES 179 -->
 
 Au sein de l’Union Européenne, en 2024 :
 
@@ -3889,7 +3764,6 @@ Au sein de l’Union Européenne, en 2024 :
 [^190]: 190 Cour des comptes, S-2023-0075, le recours aux comparaisons européennes en matière de logement, 2023. 191 Même constat sur les données que le précédent tableau.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 - Les locataires payant un loyer au prix du marché avaient déjà une propension à posséder le taux de surcharge le plus important (26,3 %).
 
@@ -3934,7 +3808,6 @@ Ce panorama met en évidence des disparités entre les pays de l’Union Europé
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: ANNEXES 181 -->
 
 Source : Eurostat
 
@@ -3956,12 +3829,10 @@ Le tableau ci-dessous extrait d’un rapport de l’OCDE, synthétise les avanta
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 Source : OCDE : Terner Center for Housing Innovation (2018[43]) ; Diamond, Mcquade et Qian (2019[44]) ; Favilukis, Mabille et Van Nieuwerburgh (2018[45]) ; Andrews et Sánchez (2011[31]) ; Causa et Woloszko (2019[46]) ; Banque mondiale (2018[47]) ; Whitehead et Williams (2018[42]) ; Dougherty (2018[48]) ; Jenkins (2009[49]).
 
 <!-- p. 183 -->
-<!-- entete-page: ANNEXES 183 -->
 
 Cette mise en perspective européenne et internationale relative au dispositif de l’encadrement des loyers dresse un tableau des différents types d’encadrement et des mécanismes juridiques utilisés. D’autres pays appliquent également des dispositifs d’encadrement des loyers et auraient pu être analysés, à l’instar du Danemark, de la Suède, de la Suisse, des Pays-Bas, de l’Inde ou encore de l’Égypte.
 
@@ -3992,7 +3863,6 @@ En novembre 2020, le Land de Berlin a voulu aller plus loin avec une mesure plus
 [^192]: 192 SVR. 2018. “Vor wichtigen wirtschaftspolitischen Weichenstellungen. Jahresgutachten 2018/19.” Sachverst¨andigenrat zur Begutachtung der gesamtwirtschaftlichen Entwicklung. 193 § 556d BGB, Bürgerliches Gesetzbuch. 194 § 558-3 BGB, Bürgerliches Gesetzbuch.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Synthèse de la littérature économique sur les effets des politiques allemandes
 
@@ -4009,7 +3879,6 @@ L’Autriche utilise un système hybride combinant un contrôle de première gé
 [^195]: 195 P. Deschermeier, P., H. Haas, M. Hude, and M. Voigtländer. A first analysis of the new German rent regulation. International Journal of Housing Policy, 2016 et Deschermeier, P., B. Seipelt, and M. Voigtländer. Evaluation der mietpreisbremse. Technical report, IW policy paper, 2017. 196 Mense, A., Michelsen, C., & Kholodilin, K. Empirics on the causal effects of rent control in Germany. German Economic Association, 2018 et Breidenbach, P., Eilers, L., & Fries, J. L.Rent control and rental prices: High expectations, high effectiveness? (No. 07/2018). Arbeitspapier. German Economic Association, 2019. 197 Hahn, A. M., Kholodilin, K. A., Waltl, S. R., & Fongoni, M. Forward to the past: Short-term effects of the rent freeze in Berlin. Management Science, 70(3), p.1901-1923, 2024 et Borck, R., & Gohl, N. Gentrification and affordable housing policies. Leibniz Institute for Economic Research at the University of Munich, 2021. 198 Bundesgesetz vom 12. November 1981 über das Mietrecht (Mietrechtsgesetz – MRG) StF: BGBl. Nr. 520/1981 (NR: GP XV RV 425 AB 880 S. 90. BR: S. 415.).
 
 <!-- p. 185 -->
-<!-- entete-page: ANNEXES 185 -->
 
 Richtwertgesetz199 qui fixe un loyer de référence par mètre carré pour chaque Land. La catégorisation des logements (A, B, C, D) permet ensuite d’ajuster le prix de manière plus précise.
 
@@ -4028,7 +3897,6 @@ Toutefois, la spécificité de Vienne réside dans l’organisation de son parc 
 [^199]: 199 Bundesgesetz über die Festsetzung des Richtwertes für die mietrechtliche Normwohnung (Richtwertgesetz – RichtWG) StF: BGBl. Nr. 800/1993 (NR: GP XVIII IA 579/A AB 1268 S. 134. BR: 4644 AB 4653 S. 575.). 200 Bundesgesetz, mit dem ein Mieten-Wertsicherungsgesetz erlassen sowie das Mietrechtsgesetz und das Richtwertgesetz geändert werden (5. Mietrechtliches Inflationslinderungsgesetz – 5. MILG), BGBl. I Nr. xxx/2025.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 Synthèse de la littérature économique sur les effets des politiques autrichiennes
 
@@ -4045,7 +3913,6 @@ La loi espagnole 12/2023 du 24 mai 2023205 est la première loi sur le logement 
 [^201]: 201 Statistik Austria, Microcensus Housing, 2025. 202Bundesgesetz vom 8. März 1979 über die Gemeinnützigkeit im Wohnungswesen (Wohnungsgemeinnützigkeitsgesetz – WGG) StF: BGBl. Nr. 139/1979 (NR: GP XIV RV 760 AB 1220 S. 122 . BR: 2000 AB 2014 S. 385.). 203 Morawetz, U. B., & Klaiber, H. A. Rent control and neighborhood income. Evidence from Vienna, Austria. Economic Analysis and Policy, 84, 145-158, 2024. 204 Gross, M. The long-term impacts of rent control. Job market paper. Ann Arbor: University of Michigan, 2020. 205 Ley 12/2023, de 24 de mayo por el derecho a la vivienda, publicado en el Boletín Oficial del Estado, núm. 124, de 25 de mayo de 2023, páginas 71477 a 71537 (61 págs.). 206 Constitución Española, en el Boletín Oficial del Estado núm. 311, de 29 de diciembre de 1978, páginas 29313 a 29424 (112 págs.).
 
 <!-- p. 187 -->
-<!-- entete-page: ANNEXES 187 -->
 
 Concernant l’encadrement des loyers, cette loi introduit la distinction entre les grands et les petits propriétaires. Les grands détenteurs sont des personnes physiques ou morales avec plus de dix biens immobiliers ou plus de 1 500 m2 de surface résidentielle. Ce seuil peut être abaissé à cinq logements dans certaines zones spécifiques, notamment les zones de marchés résidentiel tendu.
 
@@ -4070,7 +3937,6 @@ La situation de risque est déterminée par l’une des conditions suivantes :
 [^207]: 207 Ley 11/2020, de 18 de septiembre, de medidas urgentes en materia de contención de rentas en los contratos de arrendamiento de vivienda y de modificación de la Ley 18/2007, de la Ley 24/2015 y de la Ley 4/2016, relativas a la protección del derecho a la vivienda, publicado en el Boletín Oficial del Estado núm. 258, de 29 de septiembre de 2020, páginas 81960 a 81974 (15 págs.). 208 Sentencia 37/2022, de 10 de marzo (BOE núm. 84, de 08 de abril de 2022) y Sentencia 57/2022, de 7 de abril (BOE núm. 113, de 12 de mayo de 2022).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 - lorsque la moyenne des loyers des logements dans cette zone connaît une croissance soutenue clairement supérieure à la moyenne de l’ensemble du territoire de la Catalogne ;
 
@@ -4095,7 +3961,6 @@ En Belgique, l’encadrement des loyers est une compétence régionale et les tr
 [^209]: 209 Garcia, L. P. , Effectiveness of Rent Controls : Evidence from Spain. arXiv preprint arXiv:2602.08631, 2026. 210 Kholodilin, K. A., López, F. A., Rey Blanco, D., & Gonzalez Arbués, P., Lessons from an aborted second-generation rent control in Catalonia, Deutsches Institut für Wirtschaftsforschung, 2022, et Jofre-Monseny, J., Martínez-Mazza, R., & Segú, M., Effectiveness and supply effects of high-coverage rent control policies. Regional Science and Urban Economics, 101, 103916, 2023, Monràs, J., J. G. Montalvo, et al.,The effect of second generation rent controls: New evidence from Catalonia, Universitat Pompeu Fabra, Department of Economics and Business, 2022. 211 Décret wallon du 15 mars 2018 relatif au bail d’habitation paru au Moniteur belge le 28 mars 2018.
 
 <!-- p. 189 -->
-<!-- entete-page: ANNEXES 189 -->
 
 Un système d’indexation des loyers est toutefois mis en place à partir du loyer initial librement fixé ; à l’exception de certaines spécificités propres à la région de Bruxelles-Capitale. Cette compétence a été régionalisée à la suite de la sixième réforme de l’État Belge. Chaque région a ainsi mis en place des critères qui lui sont propres. Par exemple, les critères relatifs à la performance énergétique influençant le taux d’indexation diffèrent selon les régions. Il faut souligner que ces encadrements restent moins contraignants qu’en France, en Allemagne ou encore en Espagne.
 
@@ -4116,7 +3981,6 @@ Plus récemment, la loi217 sur les loyers édictés en 2020 s’inscrit dans cet
 [^212]: 212 Article 225 de l’Ordonnance du 27 juillet de 2017 de la Région de Bruxelles-Capitale visant la régionalisation du bail d’habitation et prise de l’arrêté d’exécution le 19 octobre 2017. 213 Ordonnance du 28 octobre 2021 de la Région de Bruxelles-Capitale visant à instaurer une commission paritaire locative et à lutter contre les loyers abusifs. 214 Articles 8 à 13 en vigueur depuis le 1er mai 2025. 215 65% en 2022 selon l’INDEC (Instituto Nacional de Estadísticas y Censos). 216 Decreto/Ley 1580/1943, Poder Ejecutivo Nacional (P.E.N.), 29 junio de 1943, publicado en el Boletín Oficial del 10 de julio de 1943, N° 14649. 217 Decreto/Ley 27551/2020, Poder Ejecutivo Nacional (P.E.N.), publicado en el Boletín Oficial del 30 junio de 2020, N° 34416.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Cette loi est un échec, avec pour conséquence un retrait massif des biens du marché créant un déséquilibre entre l’offre et la demande. Une tentative de réforme n’a pas réussi à inverser la donne en 2023219. Dès son arrivée, le nouveau président Javier Milei a mis fin220 à ces politiques et a complétement libéralisé le marché locatif jusqu’ici contrôlé.
 
@@ -4139,7 +4003,6 @@ Seuls quelques États comme l’Oregon ou le Washington et des grandes villes co
 [^218]: 218 Decreto 320/2020, Poder Ejecutivo Nacional (P.E.N.), publicado en el Boletín Oficial del 29 marzo de 2020, N° 34342. 219 Decreto/Ley 27737/2023, Poder Ejecutivo Nacional (P.E.N.), publicado en el Boletín Oficial del 17 de octubre de 2023, N° 35278. 220 65 % en 2022 selon l’INDEC (Instituto Nacional de Estadísticas y Censos). 220 Decreto/DNU 70/2023, Poder Ejecutivo Nacional (P.E.N.), publicado en el Boletín Oficial del 21 de diciembre de 2023, N° 35326. 221 Jacobo, A. D., & Kholodilin, K. A., One hundred years of rent control in Argentina: Much ado about nothing. Journal of Housing and the Built Environment, 37(4), 1923-1970, 2022 222 Elfert, M., & Thomsen, S. L., The impact of the chainsaw-liberation on the rental housing market in Buenos Aires (No. 18107). IZA Discussion Papers, 2025
 
 <!-- p. 191 -->
-<!-- entete-page: ANNEXES 191 -->
 
 Pour détailler un exemple, l’Oregon en 2019 est devenu le premier État à adopter des mesures strictes sur l’encadrement de l’évolution des loyers sur l’ensemble son territoire. Le Senate Bill 608 (SB 608), signé le 28 février 2019 plafonne les hausses annuelles de loyer de 7 % plus l’indice des prix à la consommation (IPC). Le législateur a modifié la loi en 2023 pour que l’augmentation maximum ne dépasse pas 10 %223. Cet indice est annoncé chaque mois de septembre par le département des services administratifs de l’Oregon qui fixe l’augmentation maximale. Les propriétaires ne peuvent augmenter le loyer plus d’une fois sur une période de 12 mois quel qu’en soit le montant. Les nouveaux logements datant de moins de 15 ans, les locations de courte durée et les logements abordables subventionnés ne sont pas concernés.
 
@@ -4154,7 +4017,6 @@ Au niveau national, ce tableau se confirme226, l’encadrement accroît l’acce
 [^223]: 223 ORS (Oregon Revised Statutes) 90.324, Calculation of maximum rent increase. 224 Diamond, R., McQuade, T., & Qian, F. The effects of rent control expansion on tenants, landlords, and inequality: Evidence from San Francisco. American Economic Review, 109(9), 3365-3394, 2019. 225 Autor, D. H., Palmer, C. J., & Pathak, P. A., “Housing market spillovers: Evidence from the end of rent control in Cambridge, Massachusetts”, Journal of Political Economy, 122(3), 661-717, 2014. 226 Stacy, C., Hodge, T. R., Komarek, T. M., Davis, C., Stern, A., Noble, O. & Rogin, A., “Rent control and the supply of affordable housing”, Journal of Housing Economics, 68, 102063, 2025. 227 Glaeser, E. L., Does rent control reduce segregation? Harvard Institute of Economic Research, 2022.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ##### Annexe n° 10 : évolution des loyers d’habitation charges comprises
 
@@ -4175,7 +4037,6 @@ Ainsi, l’augmentation de la dépense de logement supportée et ressentie par l
 [^228]: 228 L’indice des loyers d’habitation de l’INSEE mesure l’évolution des loyers pratiqués dans le parc locatif privé de logements vides, à qualité constante, c’est-à-dire en neutralisant les variations de loyers qui seraient dues à une modification du confort des logements ou à des travaux d’amélioration allant au-delà d’une simple remise en l’état.
 
 <!-- p. 193 -->
-<!-- entete-page: ANNEXES 193 -->
 
 ###### Graphique n° 11 : répartition des hausses des différentes dépenses relatives au logement (loyer, IRL, inflation, indices des prix, taxe foncière)
 

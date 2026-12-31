@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -109,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Travail et emploi
 
@@ -125,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -142,17 +139,14 @@ Elle est composée de 4 programmes budgétaires, dont 1 programme de soutien :
 - la directrice des finances, des achats et des services (DFAS) est responsable du programme 155 « Conception, gestion, et évaluation des politiques de l’emploi et du travail ». Les politiques publiques financées par la mission « Travail et emploi » sont notamment mises en œuvre par le réseau des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE et DIECCTE), placées sous la double autorité de la ministre du Travail et du ministre de l’Économie et des Finances. En ce qui concerne les programmes 102 « Accès et retour à l’emploi » et 103 « Accompagnement des mutations économiques et développement de l’emploi », l’année 2018 a constitué un temps fort de conception et de mise en œuvre des orientations structurelles portées sur les champs de l’emploi et des compétences, au service d’une stratégie globale de réallocation des moyens des politiques actives du marché du travail pour à la fois concentrer les efforts sur les personnes les plus éloignées de l’emploi et accompagner les transitions économiques ainsi que les territoires et les entreprises dans leurs démarches d’adaptation. Tout d’abord, l’élaboration et l’adoption de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, qui réforme en profondeur les règles de gouvernance et de financement des politiques de la formation professionnelle et de l’apprentissage, permet de replacer l’individu au centre du jeu et dans une posture de décideur de son propre parcours. A ce titre, les évolutions attachées au compte personnel de formation permettront d’en renforcer fortement la mobilisation. Par ailleurs, la réforme élargit la couverture de l’assurance chômage pour mieux sécuriser les transitions professionnelles, lutter contre la précarité et asseoir le retour à l’emploi, objectifs au cœur du document de cadrage remis aux partenaires sociaux en septembre dernier et sur la base duquel les travaux se poursuivent encore en 2019. Deuxième chantier, le déploiement du Plan d’investissement dans les compétences, avec 1,4 Md€ engagés en 2018 pour lancer une vingtaine de programmes servant deux objectifs principaux : d’une part, accompagner et former les personnes peu qualifiées en recherche d’emploi dans une logique d’acquisition des compétences attendues sur le marché du travail ; d’autre part, intensifier les effets de la loi avenir professionnel en accélérant par l’investissement et l’innovation la transformation du système de formation professionnelle. Concrètement, l’année 2018 a permis de lancer les programmes majeurs du Plan, qu’il s’agisse des premières contractualisations avec les régions parallèlement à la négociation d’un cadre pluriannuel porteur d’exigences qualitatives renouvelées, du renforcement des efforts de formation adossés aux dispositifs d’emploi habituels pour en accroître l’efficacité (au bénéfice par exemple des salariés de l’insertion par l’activité économique, qui se heurtaient jusque-là à des barrières fortes dans leurs parcours de formation), du déploiement d’outils prospectifs pour assurer une meilleure adéquation des compétences aux besoins économiques, ou encore du lancement de programmes, tels que « prépa-compétences », traitant des freins périphériques à l’entrée en parcours de formation pour les personnes les moins qualifiées. Enfin, le déploiement de la Garantie jeunes a été poursuivi avec un nombre de nouvelles entrées accru par rapport à 2017.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 9 -->
 
 La troisième transformation est l’approche renouvelée de la politique d’inclusion dans l’emploi, fondée notamment sur la création des parcours emploi-compétences et des moyens effectivement mis en œuvre pour associer à la mise en emploi des ambitions en termes d’accompagnement par les conseillers du service public de l’emploi et de formation pendant et à l’issue des contrats. La dimension territoriale du pilotage des outils de l’insertion a en outre été renforcée avec la création du Fonds d’inclusion dans l’emploi, qui a permis à l’échelle régionale d’adapter l’allocation des moyens aux besoins observés. Parallèlement, les bases ont été posées, à travers la Stratégie de prévention et de lutte contre la pauvreté présentée par le président de la République en septembre dernier, pour accroître notamment l’ambition portée par le secteur de l’insertion par l’activité économique pour le retour à l’emploi des personnes qui en sont les plus éloignées. A ce titre, un travail de réflexion a été confié au nouveau Conseil de l’inclusion dans l’emploi pour proposer des évolutions de nature à sécuriser cette stratégie de croissance et renforcer l’efficacité de ce dispositif. En outre, le Gouvernement a fixé, à travers un accord pluriannuel « Cap vers l’entreprise inclusive » signé avec le secteur du handicap en juillet 2018, une trajectoire visant un changement d’échelle en termes d’accès à l’emploi des personnes handicapées. Le cadre législatif et réglementaire de cette réforme a été posé au second semestre 2018, et a notamment permis dès mi-novembre le lancement de l’expérimentation des emplois dits « tremplins » qui vise à faciliter les passerelles vers le milieu ordinaire, avec de premiers contrats signés. Enfin, et en complément de la poursuite du mouvement de déconcentration des moyens de la politique de l’emploi, le Gouvernement a eu à cœur de s’emparer des questions territoriales spécifiques. A ce titre, l’année 2018 a vu la mise en œuvre de l’expérimentation des « emplois francs », qui vise à lever les barrières à l’entrée dans l’emploi des habitants des quartiers prioritaires de la politique de la ville. Cette expérimentation, qui s’est déployée en 2018 au bénéfice potentiellement du quart des demandeurs d’emploi présents au total dans les quartiers du territoire national, est montée en charge progressivement, et verra ses contours aménagés en 2019 pour tirer les leçons des premiers mois de mise en œuvre. Pour les rendre pleinement opérationnels, ces programmes de transformation ont été déclinés en 2018 dans les orientations pluriannuelles fixées aux opérateurs des politiques d’emploi et de formation professionnelle, aux premiers rangs desquels Pôle emploi et le réseau des missions locales. La négociation de la convention tripartite de Pôle emploi a débuté en 2018 et aboutira en 2019 à une feuille de route opérationnelle partagée servant les stratégies conduites par le Gouvernement. Pour les missions locales, la nouvelle génération des conventions pluriannuelles d’objectifs et de moyens 2019-2022 a été travaillée sur le second semestre de l’année 2018 pour tenir compte des programmes de transformation et intégrer plus distinctement une logique de résultats en cohérence avec les ambitions d’évolution portées sur ce réseau. Parallèlement, un projet a été présenté par la direction générale de l’Agence nationale de formation professionnelle des adultes (AFPA) de façon à assurer la rénovation de son modèle social et économique, et permettre à la fois le rétablissement de la soutenabilité financière de l’établissement ainsi que sa pleine efficacité dans l’exercice des missions de service public qui lui sont confiées et sur le marché concurrentiel de la formation professionnelle. L’année 2018 a vu la poursuite des nombreux chantiers relevant du champ d’intervention du programme 111 « Amélioration de la qualité de l’emploi et des relations du travail », et plus largement de la politique du travail. En matière de relations de travail, l’année 2018 a été consacrée à la mise en œuvre des diverses mesures en faveur du renforcement de la négociation collective et du dialogue social adoptées par ordonnance le 22 septembre 2017. Cette mise en œuvre a nécessité un travail d’accompagnement et de pédagogie afin de garantir sa bonne appropriation par les partenaires sociaux, ainsi que le déploiement de la publicité des accords d’entreprise qui a ainsi atteint en 2018 son régime régulier. En matière de représentativité syndicale et patronale a été mise en œuvre en 2018 la réforme du paysage de la représentation du personnel dans l’entreprise issue de l’ordonnance n° 2017-1386 du 22 septembre 2017 avec la création d’une instance unique de dialogue social, le Comité Social et Économique (CSE). L’année 2018 a ainsi été consacrée à la mise en place de la collecte des procès-verbaux de cette nouvelle instance.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 Le chantier de restructuration des branches s’est poursuivi en 2018 avec un accent mis sur la restructuration des branches de moins de 5 000 salariés ou sans négociation depuis 10 ans : l’objectif de ce chantier est de parvenir à un paysage composé de 200 branches en août 2019. L’année 2018 aura également été la première année d’installation des nouveaux conseillers prud’hommes, désignés pour la première fois par les organisations syndicales de salariés et des organisations professionnelles d’employeurs, en fonction de leur audience. Par ailleurs, concernant les droits et moyens syndicaux et le financement du paritarisme, la Direction générale du travail a assuré le suivi du processus de remboursement des défenseurs syndicaux en lien avec l’Agence de services et de paiement. Dans le champ de la rémunération du travail a été mis en place l’index pour l’égalité salariale femmes-hommes, prévu par la loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018 entré en vigueur au début de l’année 2019. L’année 2018 a vu une nouvelle réforme de l’épargne salariale, de l’intéressement et de la participation via, d’une part, la loi de financement de la sécurité sociale pour 2019, et d’autre part, le projet de loi pour la croissance et la transformation des entreprises (PACTE). La politique publique de prévention des risques professionnels et de promotion de la santé au travail s’est poursuivie de manière particulièrement active, dans le cadre du troisième Plan santé au travail (PST 3) couvrant la période 2016-2020. Les risques psychosociaux (RPS) et la qualité de vie au travail, ainsi que les risques prioritaires identifiés en matière de risques chimiques ont ainsi fait l’objet de nombreux travaux et productions. Les chutes de hauteur, autre risque prioritaire, ont fait l’objet d’une importante action de sensibilisation vis-à-vis de l’ensemble des publics concernés. De plus, l’accompagnement des branches dans l’élaboration de leurs référentiels « pénibilité », outils d’aide à destination des employeurs dans le cadre de leurs obligations au titre du compte professionnel de prévention, a été poursuivi en 2018. Le ministère du travail a par ailleurs accompagné en 2018 le déroulement de la mission confiée par le Premier Ministre à la députée Charlotte Lecocq sur la santé au travail. Une nouvelle réforme de la législation en matière de contrôle des situations de détachement de travailleurs et de travail illégal a été réalisée au travers de la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. La carte d’identification professionnelle est entrée effectivement en vigueur sur l’ensemble du territoire dans le BTP ; son déploiement s’accompagne d’une action de contrôle spécifique qui se concrétise par l’appropriation croissante de la sanction administrative pour défaut de carte. L’efficacité de la lutte contre la fraude à la prestation de service internationale (PSI) nécessite en effet une activité de contrôle soutenue et permanente des unités de contrôle territoriales ainsi que des unités de contrôle régionales d’appui et de contrôle en matière de travail illégal (URACTI). Enfin, les conditions indignes d’hébergement et de travail, en particulier celles qui concernent les personnes vulnérables, et la traite des êtres humains ont fait l’objet de l’attention forte des services d’inspection du travail, mobilisant l’ensemble des acteurs du contrôle. La mutualisation des crédits de fonctionnement au sein des ministères sociaux a franchi une nouvelle étape en 2018 via un transfert en base depuis le programme soutien 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » vers le programme soutien 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de l’ensemble des dépenses de l’administration centrale du ministère du travail en matière de fonctionnement courant, d’immobilier, de bureautique et d’infrastructures informatiques ainsi que des projets et maintenance applicative des directions supports. La surface financière du programme 155 est donc maintenant limitée aux dépenses de fonctionnement des DIECCTE (Outre-mer), à la subvention pour charges de service public de l’Institut national du travail, de l’emploi, et de la formation professionnelle (INTEFP) ainsi qu’aux dépenses d’études et statistiques, de communication et des systèmes d’information « métier » du ministère du travail. Ces dépenses ont été pilotées en 2018 dans une logique d’optimisation et d’efficience.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 11 -->
 
 <!-- tableau id=p011-t165 pages=11 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -200,7 +194,6 @@ Le chantier de restructuration des branches s’est poursuivi en 2018 avec un ac
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### DÉVELOPPEMENT DE LA COMPTABILITÉ ANALYTIQUE
 
@@ -209,7 +202,6 @@ Des réflexions sur la mise en place d’éléments de comptabilité analytique 
 Les responsables de programme de la mission seront associés à ces travaux, afin d’intégrer dans cette démarche les spécificités des politiques portées par chacun. La comptabilité analytique permettra notamment d’enrichir certains éléments de la partie « justification au premier euro » des Rapports annuels de performance.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -254,7 +246,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 <!-- tableau id=p014-t231 pages=14-15 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -317,10 +308,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -375,10 +364,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 17 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 102 -->
 
 # Accès et retour à l'emploi
 
@@ -395,7 +382,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -412,7 +398,6 @@ Les grands axes stratégiques de l’opérateur pour les années 2015-2018 ont �
 Ces objectifs, par ailleurs déclinés dans le cadre du plan stratégique Pôle emploi 2020 , s’accompagnent ≪ ≫ d’indicateurs de suivi qui quantifient et mesurent l’atteinte des objectifs et le respect des priorités stratégiques de Pôle emploi sur la période. Les principaux indicateurs de la convention tripartite sont repris dans le présent document. Ils permettent de mesurer l’amélioration de la qualité et de l’efficacité de Pôle emploi en faveur du retour et de l’accès à l’emploi, avec une attention particulière pour le chômage de longue durée et récurrent, l’amélioration de la satisfaction des demandeurs d’emploi et des entreprises, ainsi que les moyens alloués par Pôle emploi au suivi et à l’accompagnement personnalisés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Accès et retour à l'emploi Programme n° 102 21 -->
 
 L’année 2018 a été marquée par plusieurs événements :
 
@@ -431,7 +416,6 @@ Le nouveau cadre d’intervention des Cap emploi est fixé dans une convention p
 Sur l’année 2018, les Cap emploi ont accompagné près de 180 000 travailleurs handicapés éloignés de l’emploi et permis la signature de 81 100 contrats, dont 51 % en CDI ou en CDD de 6 mois et plus. En outre, des travaux ont été conduits pour une plus forte complémentarité et synergie entre ce réseau et celui de Pôle emploi, au service d’une efficacité augmentée dans la prise en charge des personnes handicapées.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Aussi, l’année 2018 est marquée à la fois par la suppression du délégué ministériel aux missions locales afin de simplifier la gouvernance nationale du réseau et par la préparation des travaux visant à élaborer un nouveau cadre de performance des Missions locales. Ce nouveau cadre sera porté dans la nouvelle génération de conventions pluriannuelles d’objectifs 2019-2022, avec des objectifs structurés autour des deux axes suivants :
 
@@ -462,7 +446,6 @@ La transformation des CUI-CAE en PEC a permis différentes évolutions important
 - une maîtrise des paramètres de prescription pour respecter l’enveloppe financière, dans un cadre souple permettant aux préfets de région, dans la limite d’une fourchette, de fixer le niveau de prise en charge par l’État des contrats en fonction des spécificités des territoires et/ou des publics ou encore du niveau d’engagement des employeurs.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Accès et retour à l'emploi Programme n° 102 23 -->
 
 L’insertion par l’activité économique : en contribuant à l’accès à l’emploi des personnes rencontrant des difficultés sociales et professionnelles, les structures de l’insertion par l’activité économique (IAE) sont un maillon essentiel de la politique de lutte contre le chômage. 70 400 ETP ont été conventionnés par l’État en 2018. Les conseils départementaux se sont également mobilisés, assurant un cofinancement des aides au poste des ateliers et chantiers d’insertion (ACI) à hauteur d’environ 5 500 ETP conventionnés sur l’année 2018.
 
@@ -479,7 +462,6 @@ L’ensemble de ces actions visent à renforcer le développement des compétenc
 Ainsi, l’année 2018 a été marquée par un travail en profondeur sur le champ de l’emploi des travailleurs handicapés. L’ensemble des acteurs intervenant sur ce champ a été particulièrement mobilisé sur les sujets de l’accompagnement vers l’emploi, du maintien dans l’emploi, du respect de l’obligation d’emploi des travailleurs handicapés et du développement des échanges entre le secteur protégé, adapté et les entreprises du milieu ordinaire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Dès le 1er janvier, les missions des organismes de placement spécialisés (OPS) ont été élargies au maintien dans l’emploi. Le rapprochement au sein des OPS des missions exercées précédemment par les Cap emploi et les services d'appui au maintien dans l'emploi des travailleurs handicapés (Sameth) a permis la création d’un guichet unique pour accompagner les personnes en situation de handicap et les employeurs. Le dispositif de l'emploi accompagné, qui associe acteurs de l’emploi et acteurs du médico-social au service de l’entreprise et de la personne handicapée, est aussi désormais opérationnel dans toutes les régions.
 
@@ -500,7 +482,6 @@ Signée dans le cadre de l’engagement 2019-2022 « Cap vers l’entreprise inc
 A fin 2018, et seulement deux mois après le lancement de l’expérimentation « CDD Tremplin » au sein des entreprises adaptées, 53 entreprises se sont déjà engagées dans l’expérimentation pour 400 contrats en équivalents temps plein.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Accès et retour à l'emploi Programme n° 102 25 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -529,7 +510,6 @@ A fin 2018, et seulement deux mois après le lancement de l’expérimentation �
 ### INDICATEUR 3.4 Taux de sortie positive vers l'emploi et l'autonomie des jeunes ayant bénéficié de la Garantie jeunes
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -560,7 +540,6 @@ En outre, une partie seulement de ces reprises d’emploi non repérées par des
 Pour information, les cibles annuelles s’interprètent par rapport à un niveau de référence 2014 (3 613 870 retours à l’emploi) et à conjoncture constante. Elles sont fixées par le comité de suivi de la convention tripartite État- Unédic- Pôle emploi.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 27 -->
 
 ### INDICATEUR 1.2 Taux de retour à l'emploi de tous les publics
 
@@ -604,7 +583,6 @@ Entre octobre 2017 et septembre 2018, 4 262 527 demandeurs d’emploi ont trouv�
 Sur la même période, le nombre de demandeurs d’emploi en catégorie A (personnes sans activité réduite et tenues de rechercher un emploi) diminue de 1,5 % sur un an et de 0,3 % pour les catégories A, B et C confondues (personnes tenues de rechercher un emploi, qu’elles soient en activité réduite ou non).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Au-delà de l’impact positif de la conjoncture économique, ces bons résultats peuvent être attribués aux évolutions de l’offre de services de Pôle emploi avec, notamment, la mise en place du « nouveau parcours du demandeur d’emploi », le déploiement de 4 300 conseillers dédiés à la relation aux entreprises depuis la mi-2015, ainsi que la mise en œuvre du conseil en évolution professionnelle (CEP) et une personnalisation encore accrue de l’accompagnement de Pôle emploi.
 
@@ -639,7 +617,6 @@ Source des données : Pôle emploi (fichier issu de l’appariement du Fichier N
 - pour les missions d’intérim, car la durée de mission n’est pas renseignée dans les DPAE.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 29 -->
 
 Ne sont pas prises en compte les sorties pour reprise d’emploi déclarée ou les bascules en catégorie C, dans la mesure où on ne connaît pas la durée du contrat. En outre, ne sont pas pris en compte les CDD ou mission d’intérim d’une durée inférieure à 6 mois qui donnent lieu ensuite à un contrat de travail durable. En effet, dans le cas du renouvellement d’un contrat, les entreprises ne sont pas tenues de faire une DPAE. On sous-estime ainsi les accès à l’emploi durable. Pour information, les cibles annuelles sont fixées par le comité de suivi de la convention tripartite État- Unédic- Pôle emploi.
 
@@ -679,7 +656,6 @@ Calcul de l’indicateur trimestriel :
 Limites et biais connus:Comme pour toute enquête de satisfaction, les données sont redressées. Seuls les demandeurs d’emploi ayant une adresse mail connue de Pôle emploi et valide sont interrogés, ce qui peut être une source de biais. Pour l’enquête à destination des employeurs, le volume de répondants peut s’avérer assez faible au niveau local et dès lors peu représentatif.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.3 Temps consacré au suivi et à l'accompagnement personnalisé des demandeurs d'emploi (en ETPT)
 
@@ -726,7 +702,6 @@ Si l’on s’attache à l’ensemble des retours à l’emploi (d’une durée 
 La meilleure adéquation entre les formations prescrites et les besoins du marché du travail – recherchée notamment à travers la mobilisation de nouveaux outils numériques tels que les applications « La Bonne formation » ou « Forma’Diag », et le suivi intensifié des demandeurs d’emploi sortant de formation - ont contribué à l’atteinte des objectifs précités.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 31 -->
 
 Cette progression est notamment le résultat de l’action de Pôle emploi en faveur du développement des compétences des demandeurs d’emploi pour accélérer leur retour vers l’emploi, aussi bien à travers la mise en œuvre du Plan d’Investissement dans les Compétences (PIC) porté par le ministère du Travail, qu’à travers le développement de services et d’outils destinés à valoriser les compétences dans le cadre du recrutement. Indicateur 2.2 : Taux de satisfaction des services rendus par l’opérateur aux usagers
 
@@ -745,7 +720,6 @@ L’objectif pluriannuel fixé par la convention tripartite État-Unédic-Pôle 
 Les effectifs dédiés au suivi et à l’accompagnement personnalisé des demandeurs d’emploi ont augmenté grâce à la poursuite du mouvement de redéploiements internes permis par différentes mesures telles que la dématérialisation de certains services (inscription, automatisation du traitement des dossiers d’indemnisation et numérisation des attestations employeurs) et l’appui de 2 200 personnes mobilisées au titre du programme du service civique. En outre, l’entretien de situation et de diagnostic des demandeurs d’emploi a été rénové puisqu’il cible désormais les nouveaux inscrits uniquement (les personnes réinscrites retrouvant directement leur ancien conseiller référent).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -789,7 +763,6 @@ Source des données : ASP/DARES (enquête effectuée par voie postale auprès de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 33 -->
 
 Commentaires techniques
 
@@ -825,7 +798,6 @@ Source des données : Dares (enquête Sortants Dares / Pôle emploi) et Agefiph 
 - Le repérage des travailleurs handicapés dans les données de la Statistique du Marché du Travail (STMT) est imparfait, ce qui est susceptible de biaiser le taux de reprise d’emploi estimé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 - Les deux ratios Pôle emploi et Cap emploi ne sont pas comparables. D’une part, ils sont issus de sources différentes (données d’enquête pour l’un, données extraites d’un système d’information de suivi pour l’autre). D’autre part, ils rapportent le nombre de retours à l’emploi durable à deux données différentes : le nombre de bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) inscrits sur les listes de Pôle emploi (leur repérage est imparfait, car ce statut est déclaratif) et le nombre de BOETH accompagnés par les Cap emploi durant l’année. Un biais important consiste dans le fait que tous les demandeurs d’emploi BOETH ne font pas systématiquement l’objet d’un accompagnement par Pôle emploi, et peuvent bénéficier d’un accompagnement par les Cap emploi dans le cadre de la cotraitance.
 
@@ -870,7 +842,6 @@ Les taux d’insertion dans l’emploi pour 2018 ne sont pas encore disponibles 
 En 2018, en prenant en compte l’ensemble des financeurs (État et conseils départementaux), plus de 76 000 ETP ont été conventionnés au sein des structures de l’IAE contre environ 74 000 en 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 35 -->
 
 Le dispositif est centré sur les publics les plus éloignés de l’emploi, ainsi que l’illustre la structure des publics accueillis dans les SIAE en 2018. Ainsi, la part des travailleurs handicapés connaît une augmentation en 2018 (+1,1 point, s’établissant à 7,2 % en 2018 contre 6,1 % en 2017). La part des demandeurs d’emploi de très longue durée progresse de manière significative (37 % en 2018, 28,8 % en 2017). La proportion de seniors progresse de 0,5 point (17,5 % en 2018 contre 17 % en 2017).
 
@@ -885,7 +856,6 @@ Dans la continuité de 2017, le fléchissement du taux (-4 %) est lié à une fo
 Si les taux de sortie en formation, en emploi et en création d’entreprise sont restés globalement stables, le taux de jeunes ayant bénéficié d’au moins 80 jours ouvrés de mise en situation professionnelle est en hausse significative (+8,3 point), expliquant ainsi à lui seul l’augmentation globale du taux de sortie positive. Il traduit le développement important de la logique « l’emploi d’abord » pendant l’accompagnement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -918,7 +888,6 @@ Si les taux de sortie en formation, en emploi et en création d’entreprise son
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 37 -->
 
 <!-- tableau id=p037-t256 pages=37 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -947,7 +916,6 @@ Si les taux de sortie en formation, en emploi et en création d’entreprise son
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -994,7 +962,6 @@ Si les taux de sortie en formation, en emploi et en création d’entreprise son
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1029,7 +996,6 @@ Si les taux de sortie en formation, en emploi et en création d’entreprise son
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1075,7 +1041,6 @@ Si les taux de sortie en formation, en emploi et en création d’entreprise son
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 41 -->
 
 <!-- tableau id=p041-t138 pages=41 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1086,7 +1051,6 @@ Si les taux de sortie en formation, en emploi et en création d’entreprise son
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1111,7 +1075,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1156,7 +1119,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 L’amendement de -11,7 M€ correspond à une mesure de solidarité interministérielle.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p044-t151 pages=44 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1202,12 +1164,10 @@ Au total, la réserve disponible avant mise en place du schéma de fin de gestio
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 45 -->
 
 Le total des autorisations d’engagement correspondant aux transferts effectués vers l’Agence de services et de payements est de  213 M€. Après neutralisation des retraits d’engagements juridiques budgétaires (REJB), le total des autorisations d’engagements est de 2 243 M€, et de 2 802 M€ en crédits de paiements. Les allocations pour les demandeurs d’emplois portées par le programme 102, l’Allocation de solidarité spécifique (ASS) et la rémunération de fin de formation (R2F) notamment, sont versées par Pôle emploi qui gère ces prestations pour compte de tiers. Ces prestations apparaissent donc comme des transferts à Pôle emploi mais n’apparaissent pas directement dans son budget de fonctionnement et d’intervention retranscrit dans la partie opérateur. En effet, selon les termes de l’article L. 5312-7 du code du Travail, le budget de Pôle emploi est divisé en quatre sections non fongibles. Les deux premières concernent les dépenses au titre de l’assurance-chômage et des allocations de solidarité et les deux suivantes concernent les dépenses d’intervention et de fonctionnement de l’opérateur. Au total, le conseil d’administration qui adopte chaque année le budget initial, ne se prononce que sur les deux dernières sections. C’est pourquoi ces transferts (2 463 M€) n’apparaissent pas dans le compte financier de l’opérateur, restreint aux deux dernières sections (cf. infra).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1243,7 +1203,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1252,7 +1211,6 @@ Afin d’assurer une vision sincère des engagements de l’État sur la Mission
 De ce fait, le montant de crédits de paiements permettant de couvrir les engagements passés (case n°P6) tend à se rapprocher de la réalité des besoins à venir. Ces travaux de clôture des engagements devenus sans objet, portant essentiellement sur les contrats aidés, se poursuivent en 2019.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1296,7 +1254,6 @@ Le montant des crédits facturés en 2018 a été de 0,32 M€. L’écart avec 
 Ces frais de gestion sont donc identifiés dans la partie « intervention » de la justification au premier euro, au titre des mesures pour lesquelles Pôle emploi assure le versement des aides de l’État aux bénéficiaires.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 49 -->
 
 ### SUBVENTION POUR CHARGES DE SERVICE PUBLIC
 
@@ -1337,7 +1294,6 @@ Les crédits inscrits en LFI 2018 étaient de 2 607,02 M€ en autorisations d�
 - au financement des maisons de l’emploi pour un montant de 8,82 M€ en autorisations d’engagement et de 10,34 M€ en crédits de paiement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### SOUS ACTION 1 : INDEMNISATION DES DEMANDEURS D’EMPLOI
 
@@ -1387,7 +1343,6 @@ Concernant les allocations de solidarité, la LFI 2018 prévoyait 2 449,2 M€ e
 - aucune dépense n’a été effectuée sur la ligne « intermittents » qui concerne la participation à l’indemnisation chômage de certaines catégories de publics- intermittents. Aucun circuit de prise en charge par l’État des deux mesures issues de l’accord du 28 avril 2016 n’a été mis en place, car aucune convention n’a été signée, ce qui explique l’absence de dépense ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 51 -->
 
 - une augmentation de la prime forfaitaire : malgré l’arrêt des entrées dans le dispositif depuis le 1 er septembre 2017, les prévisions de paiements ont été revues à la hausse. Cela s’explique par un décalage des paiements, qui n’avait pas été anticipé, et qui explique l’écart avec la LFI.
 
@@ -1419,7 +1374,6 @@ Les dépenses dont le détail est présenté ci-dessous ont été engagées afin
 En 2018, l’État a effectivement versé à Pôle emploi 8,44 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p052-t114 pages=52 -->
 | AER (stock 2009) | LFI 2018 | Réalisé 2018 |
@@ -1462,7 +1416,6 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 L’écart entre la prévision sous-jacente à la LFI 2018 et l’exécution s’explique donc par un nombre de bénéficiaires légèrement plus faible que prévu (1370 contre 1493). Cette dépense constitue un transfert aux ménages.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 53 -->
 
 L’allocation temporaire d’attente est supprimée depuis le 1 er septembre 2017 en application du décret n° 2017-826 du 5 mai 2017 relatif à l’intéressement à la reprise d’activité des bénéficiaires de l’allocation de solidarité spécifique et à la suppression de l’allocation temporaire d’attente. Cette suppression s’intègre au cadre plus général de la réforme des minima sociaux. Cette allocation a été supprimée pour les seuls nouveaux entrants : les allocataires qui bénéficiaient de cette allocation à la veille du 1er septembre 2017 continuent de la percevoir et ce jusqu’à extinction de leurs droits, ce qui explique la dépense assurée en 2018 par l’État.
 
@@ -1493,7 +1446,6 @@ Les crédits inscrits en LFI 2018 au titre du financement des MDE étaient de 12
 L’exécution 2018 est de 9,27 M€ en autorisations d’engagement et de 10,33 M€ en crédits de paiement. Après neutralisation des clôtures de 0,45 M€ d’autorisations d’engagements antérieurs, l’exécution finale est de 8,83 M€ en autorisations d’engagement. Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p054-t205 pages=54 -->
 - **Titre** : ACTION N° 02 Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
@@ -1533,7 +1485,6 @@ Cette consommation intègre en AE des retraits d’engagement juridique budgéta
 La LFI ne prévoyait pas de crédits en 2018 au titre de ces dépenses. La consommation finale s’est établie à -40,8 M€ en AE et 1,65 M€ en CP, en tenant compte de REJB à hauteur de 42,11 M€. Au total, la consommation réelle a donc été de 1,31 M€ en AE et 1,65 M€ en CP. Ces dépenses correspondent notamment au financement de l’animation du réseau des missions locales.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 55 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1559,7 +1510,6 @@ L’écart entre la LFI et l’exécution tient compte d’une actualisation du 
 1 090 ETPT ont été recensés au 31 décembre 2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 3- Autres dépenses de fonctionnement
 
@@ -1596,7 +1546,6 @@ Les crédits consommés couvrent la participation de l’État :
 - les Parcours emploi-compétences (auparavant CUI-CAE) pour un montant de 615,28 M€ en autorisations d’engagement et de 727,09 M€ en crédits de paiement ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 57 -->
 
 - les Contrats initiative emploi (CUI-CIE) pour 1,90 M€ en autorisations d’engagement et 19,76 M€ en crédits de paiement ;
 
@@ -1637,7 +1586,6 @@ L’année 2018 a été l’occasion d’une refonte profonde de la politique de
 La circulaire du 11 janvier 2018 a recentré les entrées en contrats aidés sur les contrats d’accompagnement dans l’emploi non marchands (CUI-CAE) transformés en Parcours emplois compétences (PEC).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le financement de contrats dans le secteur marchand (Contrat initiative-emploi-CUI CIE) a été limité aux seuls départements et régions d’Outre-mer dans le cadre de la fongibilité prévue par le fonds d’inclusion dans l’emploi.
 
@@ -1666,7 +1614,6 @@ La dotation prévue en LFI 2018 s’élevait à 765,26 M€ en autorisations d�
 L’exécution 2018 est de 632,52 M€ en autorisations d’engagement et 1 192,15 M€ en crédits de paiement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 59 -->
 
 L’écart à l’autorisation budgétaire est donc de -132,74 M€ en autorisations d’engagement et -262,14 M€ en crédits de paiement.
 
@@ -1701,7 +1648,6 @@ L’exécution budgétaire attachée au flux de prescription des nouveaux Parcou
 En nomenclature, les dépenses relatives aux PEC constituent un transfert aux autres collectivités. Les dépenses afférentes aux CUI-CIE  constituent un transfert aux entreprises. Les dépenses liées aux emplois d’avenir constituent un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 2. Le coût des contrats aidés en cours et conclus avant le 1er janvier 2018
 
@@ -1742,7 +1688,6 @@ En neutralisant l’effet des retraits d’engagement des années antérieures (
 Les structures de l’insertion par l’activité économique ont été, en 2018, intégrées au fonds d’inclusion dans l’emploi qui permet une gestion globalisée des dispositifs de ce fonds. La dotation initiale inscrite en LFI pour 2018 était de 1 047,30 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 <!-- tableau id=p061-t152 pages=61 -->
 - **Titre** : La dépense 2018 s’élève à 1 113,48 M€ en autorisations d’engagement et en crédits de paiement et se répartit de la manière suivante :
@@ -1785,7 +1730,6 @@ L'exécution 2018 correspond donc au paiement des factures émises par l’Agenc
 Ces crédits ont permis un conventionnement de l’ordre de 70 500 ETP sur l’année 2018, sachant que les chiffres relatifs à l’exécution effective ne seront connus à titre définitif que plus tardivement. Cette exécution tient compte de la réalité de la répartition des moyens entre les différentes structures, qui bénéficient selon leur type de niveau de financement différent. La répartition des moyens relève en effet d’une approche déconcentrée permettant à l’État localement d’adapter l’allocation des ressources en fonction de la réalité du tissu économique et associatif, de la dynamique de projets des structures, et de la performance de ces dernières.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’écart avec les crédits prévus par la LFI 2018 s’explique notamment par :
 
@@ -1816,7 +1760,6 @@ Une dotation de 18,72 M€ en autorisations d’engagement et en crédits de pai
 La dépense de l’ASP en faveur des SIAE au titre du FDI s’est élevée quant à elle à 17,93 M€ en 2018. En nomenclature, cette dépense représente un transfert aux entreprises.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 63 -->
 
 ### 1.2 Exonérations de cotisations sociales pour les associations intermédiaires et pour les ateliers et chantiers d’insertion
 
@@ -1845,7 +1788,6 @@ La dotation initiale inscrite en LFI pour 2018 était de 376,88 M€ en autorisa
 Les entreprises adaptées comptent, avant la mise en œuvre de la réforme prévue par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, au moins 80 % de travailleurs handicapés parmi leurs effectifs de production.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La budgétisation repose sur 3 facteurs :
 
@@ -1892,7 +1834,6 @@ L’écart à l’exécution est pour l’année 2018 dû :
 -à la mise en œuvre dès la fin de l’année 2018 de l’expérimentation dite « CDD Tremplin » créée par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel : 75 ETP annuels ont été notifiés dans ce cadre (sous la forme de 450 ETP d’une durée de deux mois) soit un surcoût de 1,49 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
 La dépense réellement effectuée par l’ASP en 2018 pour le financement des aides au poste s’établit quant à elle à 342,49 M€. Ces crédits ont permis de financer en moyenne sur l’année 23 781 ETP. Cette dépense constitue un transfert aux entreprises.
 
@@ -1923,7 +1864,6 @@ La dépense d’intervention s’élève à 1,65 M€ en autorisations d’engag
 0,04 M€ de retraits d’engagement ont été réalisés sur cette ligne. La dépense de titre 6 constitue un transfert aux ménages et aux autres collectivités
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 4 – Accompagnement renforcé des jeunes vers l’emploi
 
@@ -1952,7 +1892,6 @@ Cette dépense comprend le coût :
 Le parrainage vise à faciliter l’accès ou le maintien dans l'emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, notamment les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 67 -->
 
 La dépense s’élève à 4,63 M€ en autorisations d’engagement et 4,66 M€ en crédits de paiement pour une dotation inscrite en LFI 2018 de 5,00 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1973,7 +1912,6 @@ La loi n° 2016-231 du 29 février 2016 a instauré une expérimentation territo
 La dépense s’élève à 16,40 M€ en autorisations d’engagement et 8,97 M€ en crédits de paiement. De plus, 1,59 M€ en autorisations d’engagement et en crédits de paiement du Programme 103 ont contribué à l’amorçage des entreprises à but d’emploi (EBE), leur permettant d’investir et de se doter en trésorerie. Au 31 décembre 2018, le volume d’ETP recrutés s’élevait à 621 contre 346 à la date du 31 décembre 2017. La montée en charge progressive des recrutements explique l’écart avec les crédits inscrits en LFI 2018 (18,22 M€).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 6- Soutien de l’État au secteur de l’aide sociale et le contrat à impact social
 
@@ -2014,7 +1952,6 @@ Cette section recouvre le financement des dépenses d’investissement de l’ag
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
 ### La Garantie jeunes
 
@@ -2051,7 +1988,6 @@ La sous-exécution est due à :
 1)   L’actualisation du stock et flux d’entrées : o  Actualisation des entrées 2017 : 81 223 jeunes en 2017 contre 86 049 entrées retenues dans la budgétisation en LFI 2018 ; o  Actualisation des entrées 2018 : 91 502 jeunes en 2018 contre 100 000 entrées retenues dans la budgétisation en LFI 2018 ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 o  Actualisation du rythme d’entrées 2018 pour prendre en compte l’étalement observé des entrées tout au long de l’année. Cela a pour conséquence une durée de présence moyenne en GJ plus importante en 2018 et donc un montant d’allocations versées plus élevé.
 
@@ -2092,7 +2028,6 @@ Les subventions afférentes aux entrées du 1er janvier 2015 au 30 juin 2016 ont
 - par ailleurs, le forfait pris en charge par l’IEJ est passé de 3 600 à 6 400 € en cours d’année 2018. Aucun appel de crédits au niveau du FSE n’a été effectué dans l’attente de l’adoption de l’acte délégué revalorisant le forfait. De ce fait, la revalorisation ne sera prise en compte qu’en 2019, ce qui explique l’écart avec la budgétisation qui intégrait la hausse du forfait pris en charge par l’IEJ.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 71 -->
 
 <!-- tableau id=p071-t151 pages=71 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -2108,7 +2043,6 @@ Cf. supra pour le détail de la contribution au grand plan d’investissement (A
 L’évolution du coût repose principalement sur le nombre d’entrées en Garantie Jeunes constaté (91 502) inférieur à l’objectif fixé par la LFI 2018 (100 000 entrées).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -2159,7 +2093,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -341
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 73 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2192,7 +2125,6 @@ Les enquêtes d’insertion réalisées par l’établissement font apparaître 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2018 -->
 
 La subvention de l’État votée en LFI pour 2018 s’élevait pour le programme 102 à 54,86 M€ en autorisations d’engagement et en crédits de paiement (soit une couverture par le budget de l’emploi à hauteur de deux tiers de la contribution totale de l’État, des financements étant apportés de façon additionnelle par le ministère de la cohésion des territoires). La consommation des crédits sur ce programme s’est élevée à 51,81 M€ en autorisations d’engagement et en crédits de paiement, soit une progression à hauteur de 1 M€ par rapport à 2017.
 
@@ -2235,7 +2167,6 @@ L’écart entre la LFI et l’exécution tient compte d’une actualisation du 
 (1) voté
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 75 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2299,7 +2230,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p076-t151 pages=76 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2352,7 +2282,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 La consommation des emplois s’établit pour l’exercice 2018 à 1 090 ETPT pour un plafond d’emplois voté en LFI de 1 157 ETPT équivalent à 1 103 ETPT en tenant compte du report de l’ouverture du 20e centre. Il s’agit d’une sous-consommation frictionnelle.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 77 -->
 
 ### Pôle emploi
 
@@ -2399,7 +2328,6 @@ Conformément à l’article L.5312-7 du code du travail, l’activité de Pôle
 - la section 4, « fonctionnement et investissement », comporte les charges de personnel et de fonctionnement, les charges financières, les charges exceptionnelles et les dépenses d’investissement.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2018 -->
 
 L’équilibre des sections 1 et 2 est assuré par des transferts de fonds de l’Unédic, de l’État. Ces sections sont gérées en comptes de tiers et n’ont pas d’impact dans le compte de résultat de Pôle emploi (sections 3 et 4), mis à part les frais de gestion comptabilisés en section 4. Le budget de fonctionnement, d’intervention et d’investissement de Pôle emploi est ainsi retracé dans les sections 3 et 4. Le financement de ces dépenses est assuré par une contribution de l’Unédic (au moins égale à 10 % des contributions chômage collectées auprès des employeurs affiliés), une subvention de l’État, ainsi que, le cas échéant, par des subventions de collectivités territoriales ou autres organismes publics et par les produits reçus au titre de prestations pour services rendus, les produits financiers et exceptionnels.
 
@@ -2432,7 +2360,6 @@ Dans le cadre du PIC, Pôle emploi a d’ores et déjà bénéficié de moyens s
 Au total, le financement des formations supplémentaires dans le cadre du PIC par Pôle emploi s’est élevé à 199,35 M€ en 2018 dont 144,34 M€ au titre du plan d’amorçage national et 55,01 M€ au titre des autres dispositifs financés par le PIC.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 79 -->
 
 <!-- tableau id=p079-t158 pages=79 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2459,7 +2386,6 @@ Par ailleurs, Pôle emploi est un des principaux acteurs qui réalise les dépen
 Ces deux éléments expliquent donc l’écart entre le total des financements de l’État du tableau ci-dessus et la subvention de l’État du tableau ci-dessous, qui reprend exactement les éléments du compte financier pour 2018 approuvé par le conseil d’administration de l’opérateur.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -2522,7 +2448,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 81 -->
 
 <!-- tableau id=p081-t162 pages=81 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2546,7 +2471,6 @@ Avertissement
 En 2018, le nombre d’emplois sous plafond rémunérés par l’opérateur s’est élevé à 46 084 ETPT soit une baisse de 330 ETPT par rapport à 2017. Pôle emploi a ainsi respecté de plus de 360 ETPT son plafond d’emplois inscrits en loi de finances initiale pour 2018.
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME 103 -->
 
 # Accompagnement des mutations économiques et développement de l'emploi
 
@@ -2563,7 +2487,6 @@ En 2018, le nombre d’emplois sous plafond rémunérés par l’opérateur s’
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2586,7 +2509,6 @@ Plus globalement, les moyens mobilisés sur le programme 103 permettent :
 - d’assurer le développement et l’efficience des dispositifs de formation dans un triple objectif d’insertion professionnelle, de sécurisation des parcours et de maintien dans l’emploi.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de RAPPORT ANNUEL DE PERFORMANCES Programme n° 103 l'emploi 85 -->
 
 L’action 1 est dédiée à l’anticipation et à l’accompagnement des conséquences des mutations économiques sur l’emploi et vise à assurer la dynamique sur chaque territoire. Les problématiques de restructuration font l’objet d’une attention particulière. L’activité partielle, dispositif désormais bien identifié par les entreprises, est devenue un instrument incontournable de soutien aux entreprises et aux salariés confrontés à des difficultés conjoncturelles, comme dans le cas des inondations dans l’Aude ou du mouvement social de la fin de l’année. Afin d’optimiser le recours à ce dispositif, des modifications d’ordre législatif sont intervenues en 2018 dans le cadre de la loi de finances pour 2019, permettant, d’une part, de ramener le délai de prescription des indemnisations à un an, en cohérence avec la nature même du dispositif qui doit être mobilisé en urgence pour répondre à des situations de crise et, d’autre part, la mise en place d’une sanction administrative visant à lutter contre son usage abusif.
 
@@ -2595,12 +2517,10 @@ Au-delà, les problématiques de restructuration portent sur l’accompagnement 
 Par ailleurs, l’obligation de revitalisation du territoire apparaît pleinement intégrée par les entreprises, comme en témoignent les faibles taux de recours et de recouvrement des sommes auprès du Trésor Public. Ce dispositif permet de recréer les emplois détruits à la suite de restructurations importantes et d’impulser une nouvelle dynamique économique par le soutien à des projets structurants pour les territoires. Ces résultats s’expliquent par un travail continu, qui se poursuivra en 2019, de structuration et d’homogénéisation de la doctrine de revitalisation sur l’ensemble du territoire, par le déploiement de nouveaux outils d’accompagnement des entreprises et des services de l’État (notamment via un système d’information dédié) ainsi que d’un meilleur ciblage des outils mobilisés grâce aux fonds de la revitalisation. Enfin, au titre d’un objectif de plus forte équité territoriale, le dispositif expérimental des emplois francs a été lancé en 2018. Il a été conçu comme une réponse volontaire et innovante aux barrières à l’emploi que rencontrent de nombreux habitants des quartiers prioritaires de la politique de la ville (QPV). Il s’inscrit en complémentarité des autres dispositifs concourant à l’insertion professionnelle, à la formation ou à la mobilité, qui sont prévus dans les actions des contrats de ville et que le Gouvernement développe par ailleurs. L’expérimentation a été introduite par la loi de finances pour 2018, pour la période courant du 1 er avril 2018 au 31 décembre 2019 et concerne, en 2018, de l’ordre de 25 % des résidents en QPV. Elle constitue une étape nécessaire pour conforter les conditions d’efficacité du dispositif et en stabiliser les paramètres, en lien avec les acteurs concernés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 L’action 2 vise l’amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences. L’Agence nationale pour la formation professionnelle des adultes (AFPA), sous statut d’établissement public industriel et commercial (EPIC) depuis le 1er janvier 2017, est un contributeur essentiel à l’objectif d’édification d’une société de compétences. L’année 2018 a été marquée par l’élaboration d’un plan de transformation ambitieux. Présenté par la direction générale de l'établissement aux salariés, il porte le recentrage de l’agence sur la mission de formation des actifs peu ou pas qualifiés, le développement de structures plus flexibles pouvant répondre aux attentes du marché, ainsi que la transformation de son modèle économique ayant conduit au cumul de pertes financières ces dernières années. Ce plan doit permettre à l’AFPA de conforter sa position d’acteur majeur de la formation professionnelle. L’AFPA a également poursuivi son action au titre des missions de service public qu’elle exerce pour le compte du ministère chargé de l’emploi en contrepartie de la subvention qui lui est allouée chaque année. Elle contribue ainsi à l’émergence et à l’organisation de nouveaux métiers et de nouvelles compétences, notamment par le développement d’une ingénierie de formation adaptée aux besoins. Elle a ainsi assuré, pour le compte du ministère chargé de l’emploi, l’ingénierie de certification visant la création de 9 titres professionnels et la révision de 48 titres professionnels. La certification relative aux compétences acquises dans l’exercice d’un mandat de représentants du personnel ou d’un mandat syndical a été déployée à titre expérimental en région Pays de la Loire. Une certification relative aux compétences de maître d’apprentissage/tuteur a par ailleurs été élaborée dans le cadre d’un groupe de travail constitué de la Délégation générale à l’emploi et à la formation professionnelle (DGEFP), de branches professionnelles, de représentants de centres de formation d’apprentis (CFA) et d’institutions publiques. Au titre de son appui à l’ingénierie de certification pour le compte d’autres ministères certificateurs, les travaux d’ingénierie de certification pour les diplômes du travail social ont été finalisés en 2018. Des travaux ont été menés pour le compte de la Direction des sports visant à créer un livret de compétences pour les sportifs de haut niveau. S’agissant de sa mission de veille et de prospective sur l’émergence de nouvelles activités, l’AFPA a déployé plusieurs sessions expérimentales autour des compétences numériques, comme la modélisation des informations du bâtiment (BIM), de la maintenance d’éoliennes, des compétences transversales en chimie et environnement. Des travaux d’ingénierie ont porté sur des métiers émergents dans la fabrication additive, la robotique en soudage, la maintenance et le reconditionnement de batteries embarquées. Dans le cadre de son appui aux mutations économiques, l’année 2018 a permis la réalisation de 89 études territoriales dont 62 études multi-filières et 27 diagnostics de territoire. Au niveau national, l’AFPA a contribué à des travaux sur la filière automobile dans le cadre d’un projet porté par la plateforme automobile française. Elle a également participé à des études portant sur le développement d’un outil numérique de croisement des bases de données du travail et de l’emploi, sur le règlement général sur la protection des données (RGPD) et le « facility management ». Chargée du conseil et de l’accompagnement pour l’insertion et l’égal accès à l’emploi des personnes qui en sont les plus éloignées, l’AFPA a par ailleurs poursuivi la mise en œuvre du dispositif Déclic pour l’action qui a permis d’accueillir en 2018 plus de 15 000 jeunes dans le cadre d’ateliers ayant pour objectif de leur permettre de se rapprocher du monde du travail. Enfin, le lancement, en 2018, du Plan d’investissement dans les compétences (PIC) a permis à l’AFPA d’être partie intégrante du renouveau du monde de la formation par l’intermédiaire de deux dispositifs : d'une part Prépa Compétences, qui  propose des parcours préalables en vue de clarifier les projets professionnels des personnes, d’identifier et de lever les freins périphériques à la formation ; d'autre part HOPE, qui propose une offre globale aux réfugiés afin de faciliter leur intégration dans la société française et leur insertion dans l’emploi. Dans le cadre du programme de rénovation de notre modèle social, le Gouvernement a par ailleurs décidé de développer le recours à l’apprentissage au bénéfice des jeunes, des entreprises, des territoires et du développement économique.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de RAPPORT ANNUEL DE PERFORMANCES Programme n° 103 l'emploi 87 -->
 
 L’année 2018 a également été consacrée à la production de textes normatifs afin de parachever la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Les décrets d’application qui ont été pris sont la traduction juridique de la majorité des propositions issues du rapport pour le développement de l’apprentissage établi par Madame Sylvie Brunet, présidente de la concertation des acteurs de l’apprentissage. La transformation de l’apprentissage sera complète en 2020. La loi comprend également des dispositions relatives au contrat de professionnalisation avec la mise en place d’une expérimentation pour trois ans d’un contrat de professionnalisation qui doit permettre l’acquisition de blocs de compétences définis par l’employeur et l’opérateur de compétences.
 
@@ -2619,7 +2539,6 @@ L’action 4 permet l’identification et le suivi spécifique des mesures relev
 - des appels à projets d’innovation seront enfin lancés à échéances régulières pour faire prospérer des initiatives publiques et privées, qui ont vocation à essaimer.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Au terme de sa première année de lancement, le PIC soutient une vingtaine de programmes divers, servant les orientations du plan, répartis en 5 grands axes :
 
@@ -2640,7 +2559,6 @@ Au terme de sa première année de lancement, le PIC soutient une vingtaine de p
 - le financement de l’évaluation du plan, de sa communication et de son animation.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de RAPPORT ANNUEL DE PERFORMANCES Programme n° 103 l'emploi 89 -->
 
 <!-- tableau id=p089-t182 pages=89 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2663,7 +2581,6 @@ Au terme de sa première année de lancement, le PIC soutient une vingtaine de p
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2698,7 +2615,6 @@ Les priorités pour 2018 et 2019 ont été fixées par une instruction du 31 jan
 - le contrôle de la contribution supplémentaire à l’apprentissage. En 2017, la réforme du système de financement de la formation professionnelle introduite par la loi n° 2014-288 relative à la formation professionnelle, à l’emploi et à la démocratie sociale du 5 mars 2014 a conduit à modifier le dénominateur de l’indicateur. En effet, depuis le 1er janvier 2015, le système de financement de la participation des employeurs est modifié et les contributions des employeurs au développement de la formation professionnelle sont simplifiées. La suppression des contrôles des déclarations des employeurs a été progressive, puis est devenue totale au 1er janvier 2018. Cette situation nouvelle a donc imposé une redéfinition du dénominateur de l’indicateur. L’année 2018 est la première année prenant en compte le recentrage des activités de contrôle sur les dispensateurs de formation puisque les résultats des années antérieures reposaient pour moitié sur des contrôles sur pièces de la participation des employeurs. En pratique, les contrôles des dispensateurs de formation sont plus longs et plus complexes que les contrôles de participation des employeurs, le nombre total de contrôles visé avait donc été revu en fonction de ces paramètres. La prévision pour 2017 avait été ajustée, à 1,85 %, en fonction des modalités de mise en œuvre des contrôles sur le terrain. En effet, ces contrôles sur place mobilisent d’importants moyens humains compte tenu des procédures qui impliquent :
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 91 -->
 
 - des vérifications sur place, · un rapport de contrôle suite aux investigations, · une instruction des réponses, · une décision préfectorale, · une instruction des réclamations, · une décision sur recours et le cas échéant, contentieux. De plus, il convient de noter que les contrôles engagés à la suite de signalements ou plaintes demandent un important travail de reconstitution des moyens pédagogiques et techniques mis en œuvre pour la réalisation des actions de formation (croisement des données entre présence des stagiaires, présence des formateurs et disponibilité des locaux). Lorsqu’il est constaté que les actions n’ont pas été totalement réalisées, les sanctions prises génèrent des contentieux et la production des mémoires diminue d’autant la capacité des services à engager de nouveaux contrôles. Les résultats de cette année sont inférieurs à la prévision fixée : la valeur affichée de 1,65 % correspond à 1 111 contrôles soit une réalisation à 90 % de l’objectif. Le recentrage des activités de contrôle sur les dispensateurs de formation a été effectué. Toutefois, la prévision n’est pas atteinte car, malgré l’anticipation de la complexité de ces contrôles, les services ont été confrontés à une forte rotation des moyens humains notamment due à la transformation des emplois de contrôleurs en emplois d’inspecteurs. Enfin il convient de noter que l’activité contentieuse est de plus en plus importante car les contrôles sur signalement conduisent à des sanctions contestées par les organismes. L’objectif cible pour 2020 est cependant maintenu car cet objectif semble à ce stade atteignable.
 
@@ -2721,7 +2637,6 @@ Commentaires techniques
 Source des données :    Enquête nationale élaborée par la DGEFP, mise en œuvre via les Organismes Paritaires Collecteurs Agréés (OPCA) et réalisée auprès des entreprises ayant bénéficié d’une action dans le cadre d’un Engagement ou d’un Accord de développement de l’emploi et des compétences (EDEC/ADEC). Mode de calcul :   taux de satisfaction des entreprises ayant bénéficié d’une action mise en œuvre dans le cadre d’un EDEC/ADEC. Numérateur : nombre d’entreprises ayant répondu que l’action proposée a contribué à améliorer la gestion de leurs politiques RH. Dénominateur : nombre total d’entreprises ayant répondu.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires : L’enquête a été réalisée au cours du premier semestre 2017 et le résultat final de l’indicateur pour 2017 est connu en juin 2017. Les entreprises interrogées sont celles qui ont bénéficié d’une action mise en œuvre dans le cadre d’un EDEC ou ADEC, piloté au niveau national ou au niveau déconcentré, et qui s’est déroulée et terminée en 2016.
 
@@ -2768,7 +2683,6 @@ En 2018, l’indicateur n’a pu être renseigné car l’enquête dont il étai
 - L’évaluation de la démarche.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 93 -->
 
 ### Indicateur 2.2.Part des embauches en CDI par rapport aux jeunes embauchés
 
@@ -2801,7 +2715,6 @@ Commentaires techniques
 Source des données : Indicateur nombre d’emplois créés : le résultat des années 2015 à 2017 étaient établis sur la base d’une enquête en ligne auprès des Direccte. A partir de 2018, les données sont collectées à partir de systèmes d’information dédiés. Indicateurs taux de recouvrement par le Trésor Public et taux de recours : les données correspondent aux informations remontées par les Direccte. Mode de calcul : Indicateur nombre d’emplois créés : conventions arrivées à échéance en 2018. Indicateurs taux de recouvrement par le Trésor Public : nombre de titres de perception sur le nombre de décision d’assujettissement, pas de titre émis en 2018. Indicateur taux de recours : seuls sont comptabilisés les recours juridictionnels, pas les recours hiérarchiques.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 3.2 Taux de reclassement à l’issue des dispositifs d’accompagnement des licenciés économiques
 
@@ -2844,7 +2757,6 @@ Lorsque les entreprises refusent de signer une convention de revitalisation avec
 La décision d’assujettissement est la décision administrative qui fonde juridiquement l’obligation de revitalisation. Le Préfet est compétent pour la former. A ce titre, elle est la seule décision administrative, avec le titre de perception, susceptible de fonder un recours contentieux. En 2018, trois décisions ont fait l’objet d’un recours contentieux devant le Tribunal administratif. Elles ont conduit à un désistement d’instance, un rejet et une annulation. Ce faible taux traduit également une bonne acceptabilité du dispositif par les entreprises.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 95 -->
 
 ### In dicateur 3.2 : taux de reclassement à l’issue des dispositifs d’accompagnement des licenciés économiques
 
@@ -2882,7 +2794,6 @@ Commentaires techniques
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -2917,7 +2828,6 @@ Cependant, ce taux global masque de fortes disparités de situations selon le ni
 Par exemple, en 2017 (dernière année complète pour laquelle les données sont disponibles), pour un jeune apprenti sortant de niveau CAP, le taux d’emploi varie de 42 % dans la « Coiffure-esthétique » à 79 % dans le « Transport-manutention-magasinage ». En baccalauréat professionnel, la variabilité s’étend aussi de 41 % d’emploi en sortant des formations « Finances-comptabilité » jusqu’à 78 % pour le « Génie civil-construction-bois ». En BTS, ce sont les formations aux « Services aux personnes (santé-social) » qui offrent les meilleurs débouchés (86 %).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 97 -->
 
 La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a renforcé l’obligation faite aux centres de formation d’apprentis de publier des informations permettant ainsi aux jeunes et aux familles de disposer d’éléments utiles pour le choix d’orientation. Ainsi, le taux d’obtention des diplômes ou titres, le taux de poursuite d’études, le taux d’interruption en cours de formation, le taux d’insertion professionnelle à la suite des formations, le taux de rupture des contrats d’apprentissage ainsi que la valeur ajoutée de l’établissement seront désormais rendus publics (mise en place progressive à compter de 2019).
 
@@ -2934,7 +2844,6 @@ Cette politique repose sur un investissement important des services déconcentr�
 Lors des deux premières enquêtes, réalisées en 2016 et 2017, 52 % des entreprises ayant répondu ont estimé que le ou les salariés recrutés titulaires d’un titre professionnel avaient su s’adapter au poste de travail. La part des entreprises ayant répondu positivement lors de l’enquête 2018 demeure inchangée, à 52 %, soit légèrement en deçà de la prévision (55 %). Cette stabilisation de l’indicateur peut en partie s’expliquer par l’élargissement de l’échantillon des répondants, qui dépasse cette année les 1 200 entreprises.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2973,7 +2882,6 @@ Lors des deux premières enquêtes, réalisées en 2016 et 2017, 52 % des entrep
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 99 -->
 
 <!-- tableau id=p099-t256 pages=99 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -3008,7 +2916,6 @@ Lors des deux premières enquêtes, réalisées en 2016 et 2017, 52 % des entrep
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3042,7 +2949,6 @@ Lors des deux premières enquêtes, réalisées en 2016 et 2017, 52 % des entrep
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 101 -->
 
 <!-- tableau id=p101-t256 pages=101 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -3074,7 +2980,6 @@ Lors des deux premières enquêtes, réalisées en 2016 et 2017, 52 % des entrep
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p102-t237 pages=102 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3107,7 +3012,6 @@ Lors des deux premières enquêtes, réalisées en 2016 et 2017, 52 % des entrep
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 103 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3154,7 +3058,6 @@ Lors des deux premières enquêtes, réalisées en 2016 et 2017, 52 % des entrep
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p104-t151 pages=104 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -3205,7 +3108,6 @@ Lors des deux premières enquêtes, réalisées en 2016 et 2017, 52 % des entrep
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 105 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3236,20 +3138,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 107 -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 105 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 107 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3288,7 +3186,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 109 -->
 
 <!-- tableau id=p109-t152 pages=109 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3333,7 +3230,6 @@ Conformément aux règles de gestion budgétaires, le montant de la mise en rés
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -3370,7 +3266,6 @@ Conformément aux règles de gestion budgétaires, le montant de la mise en rés
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 111 -->
 
 <!-- tableau id=p111-t179 pages=111 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -3395,7 +3290,6 @@ Conformément aux règles de gestion budgétaires, le montant de la mise en rés
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p112-t161 pages=112 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3431,7 +3325,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 113 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3478,7 +3371,6 @@ En plus de l’aide au conseil et à la gestion prévisionnelle des emplois et d
 - d’accompagner les entreprises dans leurs politiques de ressources humaines.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Pour permettre aux services déconcentrés de répondre à ces objectifs, différentes prestations peuvent être mobilisées, notamment l’appui individuel aux projets de reconversion, le diagnostic collectif d’employabilité et de transfert de compétences et l’organisation de journées d’appui au service public de l'emploi.
 
@@ -3518,7 +3410,6 @@ L’écart avec l’autorisation budgétaire est dû à un nombre de trimestres 
 Au 31 décembre 2018, 2 427 902 demandes avaient été adressées à l’ASP, gestionnaire du dispositif, qui en avait validé 2 216 053 à cette même date, soit un taux de chute de 8,8 %.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 115 -->
 
 Au total, le nombre de paiements réalisés par l’ASP depuis le début du dispositif s’élève à 7 511 488, pour une dépense totale de 2 789 M€. .
 
@@ -3543,7 +3434,6 @@ Aucun crédit n'a été prévu en LFI 2018car cette activité a été fondue dan
 Un dispositif d’appui-conseil en ressources humaines (RH) est mis en place auprès des petites et moyennes entreprises afin de faciliter l’élaboration et la mise en œuvre d’une politique RH adaptée à leurs besoins, permettant ainsi la consolidation de leur développement économique. Aucun crédit n'a été prévu en LFI 2018 car cette activité a été fondue dans la nouvelle ligne relative à l'appui aux filières, aux branches et aux entreprises.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Il persiste toutefois une dépense sur l'exercice 2018, au titre d'engagements juridiques antérieurs qui s’élève à 2,03 M€ en CP. La fusion de cette activité a conduit à procéder à des retraits d’engagement juridiques budgétaires (REJB) devenus sans objet de -7,94 M€ ce qui explique la consommation finale de -7,94 M€ en autorisations d'engagement qui était en réalité nulle hors retraitement. Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
@@ -3566,7 +3456,6 @@ Les crédits prévus en LFI pour 2018 s'élevaient à 43,45 M€ en autorisation
 Une partie des crédits des contrats de plan État-région (CPER) permettent de financer des actions de gestion prévisionnelle des emplois et des compétences. Cette dépense fait l’objet de plus amples développements dans la partie « Contrats de plan État-région (CPER) ». Les crédits prévus en LFI pour 2018 s’élevaient à 14,00 M€ en autorisations d’engagements et en crédits de paiement.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 117 -->
 
 La dépense au titre de l’exercice 2018 s’élève à 15,28 M€ en autorisations d’engagements et à 15,42 M€ en crédits de paiement. L’écart constaté par rapport à la LFI s’explique par des redéploiements de crédits opérés par les services déconcentrés, gestionnaires des enveloppes CPER, afin de répondre aux besoins de leurs territoires. Cette dépense constitue, en nomenclature, un transfert aux entreprises, aux collectivités territoriales et aux autres collectivités.
 
@@ -3589,7 +3478,6 @@ Les crédits destinés à financer les mesures d’âge se sont établis en loi 
 La dépense constatée au terme de l’exercice 2018 s’élève à -85,58 M€ en autorisations d’engagement et 60,32 M€ en crédits de paiement. Hors retraits d’engagement (d’un volume de 90,77 M€), la consommation s’élève à 5,19 M€ en autorisations d’engagement.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 À cette dépense s’ajoutent les frais de gestion versés à Pôle emploi à hauteur de -0,52 M€ en autorisations d’engagement et 0,28 M€ en crédits de paiement, comme mentionné dans le volet relatif aux dépenses de fonctionnement de cette action. Les crédits à destination des mesures d’âge permettent le financement des quatre dispositifs suivants :
 
@@ -3630,7 +3518,6 @@ La dépense d’allocations proprement dite s’est élevée à 1,33 M€ en aut
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 119 -->
 
 ### 1.2 Les conventions de cessation d’activité de certains travailleurs salariés (CATS)
 
@@ -3660,7 +3547,6 @@ Le Gouvernement a pris la décision de supprimer ce dispositif dans le cadre de 
 Les dotations inscrites en LFI 2018 s’élevaient  à 67,68 M€ en crédits de paiement uniquement afin de couvrir le coût du stock de contrats encore éligibles à l’aide (conclus avant le 24 septembre 2017). La dépense finale en 2018 s’élève à -90,75 M€ en autorisations d’engagement et à 55,15 M€ en crédits de paiement. A ce montant s’ajoutent les dépenses de fonctionnement (titre 3) pour -0,54 M€ en autorisations d’engagement et 0,26 M€ en crédits de paiement. L’écart à l’exécution s’explique vraisemblablement par un taux de rupture des contrats plus important que celui considéré en budgétisation. L’exécution négative en autorisations d’engagement tient au retrait d’engagement juridique budgétaire (REJB) qui a été effectué en clôture comptable, dans un objectif de sincérité des éléments présentés, afin de tenir compte des contrats arrivés à terme ou rompus et pour lesquels des engagements étaient encore comptabilisés. Hors REJB, la consommation réelle a donc été nulle en autorisations d’engagement et de 55,41 M€ en crédits de paiement.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En nomenclature cette dépense constitue un transfert aux entreprises. Des dépenses de titre 3 au titre des frais de gestion existent également pour ce dispositif.
 
@@ -3697,7 +3583,6 @@ L’allocation temporaire dégressive favorise le reclassement extérieur d’un
 Selon les données disponibles non consolidées, environ 2 200 personnes ont bénéficié d’au moins un versement ATD en 2018 dans le cadre des conventions signées avec la participation de l’État. Le nombre d’adhésions individuelles poursuit sa baisse. Sur les trois premiers trimestres 2018, 617 salariés licenciés pour motif économique ont adhéré à l’ATD contre 1127 sur la même période en 2017 et 1747 en 2016.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 121 -->
 
 Cette dépense constitue, en nomenclature, un transfert aux ménages et aux autres collectivités.
 
@@ -3733,7 +3618,6 @@ Le contrat de sécurisation professionnelle est un dispositif d’accompagnement
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p122-t114 pages=122 -->
 | 2/ COUT ACCOMPAGNEMENT CSP |  |  |
@@ -3759,7 +3643,6 @@ Les zones de restructuration de la défense (ZRD) ont été instaurées afin d�
 Créé par le règlement (CE) n° 1927/2006 du 20 décembre 2006, le Fonds européen d’ajustement à la mondialisation (FEM) vise à compléter les moyens nationaux dégagés en faveur de la réinsertion de travailleurs licenciés en raison de la mondialisation des échanges ou du fait de la crise économique et financière mondiale. Ce fonds dispose d’un budget annuel maximum de 150 M€ et peut financer jusqu’à 60 % du coût des projets destinés à aider les personnes ayant perdu leur emploi à retrouver du travail ou à créer leur propre entreprise. Dans le cadre du règlement (UE) n° 1309/2013 du Parlement européen et du Conseil du 17 décembre 2013 relatif au Fonds européen d'ajustement à la mondialisation pour la période 2014-2020 et abrogeant le règlement (CE) n° 1927/2006, la France a déposé une demande en faveur de l’entreprise Air France le 23 octobre 2017. Après examen de cette demande, le Parlement européen et le Conseil ont adopté, le 4 juillet 2018, une aide de 9,89 millions d’euros afin de cofinancer les mesures d’accompagnement destinées aux 1 858 employés d’Air France licenciés en 2017. Aucun crédit budgétaire n’était prévu en LFI pour 2018 pour ce dispositif. La dépense au titre de l’exercice 2018 s’élève à 9,54 M€ en autorisations d'engagement et 10,00 M€ et en crédits de paiement. Cette dépense correspond à une dépense de fonds de concours effectuée au niveau déconcentré. L’écart entre les montants dépensés et le montant de l’aide en faveur d’Air France s’explique notamment, pour les autorisations d’engagements, par l’existence de frais de gestion, et pour les crédits de paiements, par des restes à payer au titre d’exercices antérieurs. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 123 -->
 
 <!-- tableau id=p123-t248 pages=123 -->
 - **Titre** : ACTION N° 02 Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences
@@ -3798,7 +3681,6 @@ Le Centre pour le développement de l’information permanente (Centre INFFO) es
 La subvention pour charge de service public prévue en LFI pour 2018 pour Centre Inffo s’élevait à 4,39 M€ en autorisations d’engagements et en crédits de paiement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La dépense au titre de l’exercice 2018 s’élève, après un retraitement d’engagement de 0,01 M€, à 4,33 M€ en autorisations d’engagements et en crédits de paiement. L’écart avec la LFI s’explique par l’absence de dégel de la réserve de précaution.
 
@@ -3834,7 +3716,6 @@ L'écart par rapport à la LFI s’explique par la fongibilité opérée par les
 ### Cette dépense constitue, en nomenclature, un transfert aux ménages, aux entreprises, aux collectivités territoriales et aux autres collectivités.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 125 -->
 
 ### SOUS ACTION 2 - AMÉLIORATION DE L’ACCÈS À LA QUALIFICATION PAR LE DÉVELOPPEMENT DE L’ALTERNANCE ET DE LA CERTIFICATION
 
@@ -3875,7 +3756,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 L’aide TPE-Jeunes apprentis a été créée par le décret n° 2015-773 du 29 juin 2015. Elle concerne l’ensemble des embauches d’apprentis mineurs effectuées par les entreprises de moins de 11 salariés depuis le 1 er juin 2015 et d’ici le 1er janvier 2019, l’aide unique à l’apprentissage, créée par la loi du 5 septembre 2018 relative à la liberté de choisir son avenir professionnelle, se substituant à compter de cette date à cette aide ainsi que trois autres aides existantes dans une logique de simplification. L’aide, d’un montant maximum de 4 400 €, est versée sur un an, à raison de 1 100 € par trimestre exécuté du contrat. Les crédits inscrits en LFI 2018 s’élevaient à 226,78 M€ en autorisations d’engagement et à 195,06 M€ en crédits de paiement, sur la base d’une prévision de 163 237 demandes d’aides à la fin 2018, déclinée comme suit : 53 615 au titre d’embauches 2016, 54 408 au titre d’embauches 2017 et 55 214 au titre d’embauches 2018.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Au 31 décembre 2018, le nombre total de dossiers validés depuis le début du dispositif s’élève à 136 114 mais ce chiffre n’est pas définitif car les demandes d’aide au titre des contrats éligibles de juillet à décembre 2018 peuvent être encore réalisées sur le premier semestre 2019. Il s’explique comme suit :
 
@@ -3922,7 +3802,6 @@ Une partie des crédits des contrats de plan État-régions (CPER) permettent de
 Cette dépense fait l’objet de plus amples développements dans la partie « Contrats de plan État-région (CPER) ».
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 127 -->
 
 Les crédits prévus à ce titre en LFI 2018 s’élevaient à 15,88 M€ en autorisations d’engagement et à 15,55 M€ en crédits de paiement.
 
@@ -3961,7 +3840,6 @@ L’Agence nationale pour la formation professionnelle des adultes (AFPA) est un
 L’année 2018 a été marquée par la présentation d’un plan de transformation par la direction générale aux salariés de l’AFPA, visant à assurer la soutenabilité financière de l’établissement ainsi que la modernisation et la refonte de son projet social.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’AFPA a également contribué aux objectifs fixés par le Plan d’investissement dans les compétences (PIC), à travers deux dispositifs :
 
@@ -4008,7 +3886,6 @@ La LFI 2018 prévoyait le solde des plans, avec le règlement du solde dû par l
 L’écart entre le prévisionnel et le réalisé s’explique par le fait que les réalisations définitives des plans de formation n’ont été connues qu’en 2018 et que les volumes exécutés ont été un peu supérieurs à la prévision. Le total des crédits dépensés a donc été supérieur de 30,4 M€ par rapport à la LFI.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 129 -->
 
 <!-- tableau id=p129-t126 pages=129 -->
 |  | Consommation AE (M €) | Consommation CP (en M €) › 2016 | Consommation CP (en M €) › 2017 | Consommation CP (en M €) › 2018 | Consommation CP (en M €) › Total | Nombre de formations supplémentaires › conventionnées | Nombre de formations supplémentaires › réalisées |
@@ -4035,7 +3912,6 @@ La loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du
 Ce montant comprend la consommation du Fonds de concours de 14,6 M€ versé fin 2017 par le programme d’investissement d’avenir (PIA) mais non consommé en 2017. L’ensemble de ces crédits ont permis de couvrir les coûts engagés par la CDC en 2018 pour le développement et la maintenance du CPF (hors développements issus de la loi du 5 septembre 2018 précitée) ainsi qu’une partie des coûts de développement du SI Agora, venant enrichir le projet CPA-CPF pour améliorer la coordination des acteurs de la formation professionnelle. En effet, Agora permettra notamment d’éclairer la connaissance des trajectoires de formation. Il constitue un accélérateur de la mise en cohérence et du décloisonnement des SI de la formation professionnelle et améliorera le suivi et l’évaluation des parcours des personnes engagées dans le plan d’investissement dans les compétences, à travers des échanges systématiques d’informations entre les opérateurs en charge de l’accompagnement des personnes et ceux en charge de la formation. Les dépenses relatives au CPF/CPA sur le Programme 103 ont été complétées par un apport du Plan d’investissement dans les compétences (PIC) à hauteur de 1,36 M€ en autorisations d’engagement et en crédits de paiement. Cet apport a participé aux investissements liés au SI Agora. Ces dépenses constituent, en nomenclature, un transfert aux entreprises et aux collectivités territoriales.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p130-t297 pages=130 -->
 - **Titre** : ACTION N° 03 Développement de l'emploi
@@ -4075,7 +3951,6 @@ Les dépenses s’élèvent à 3,25 M€ en autorisations d’engagement et 1,93
 Les crédits d’intervention prévus en LFI pour 2018 pour cette action s’élevaient à 3 022,37 M€ en autorisations d’engagement et 3 022,87 M€ en crédits de paiement.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 131 -->
 
 Les dépenses d’intervention 2018 au titre de cette action se sont élevées à 3 208,26 M€ en autorisations d’engagement et 3 213,26 M€ en crédits de paiement.
 
@@ -4102,7 +3977,6 @@ L’écart entre la LFI et la consommation découle de l’actualisation des pr�
 Selon l’ACOSS et la CCMSA, en 2017, ce dispositif s’appliquait à 17 023 personnes réparties entre 2 479 établissements déclarants. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 4. La déduction forfaitaire pour les particuliers employeurs
 
@@ -4133,7 +4007,6 @@ Les aides à la création et à la reprise d’entreprise se composent de diffé
 Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation pour la cohésion sociale (article 80-III) du 18 janvier 2005 dans le cadre du volet emploi du plan de cohésion sociale. Il a pour objet de « garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires de minima sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 133 -->
 
 La gestion des crédits affectés au FCS est confiée par mandat à Bpifrance depuis le 1 er janvier 2019, qui prend la suite de la Caisse des dépôts et consignations (CDC). En effet, dans le contexte de la volonté du gouvernement de renforcer l’offre de soutien aux entreprises et à l’entreprenariat, en particulier dans les quartiers prioritaires de la politique de la ville, par une porte d’entrée unique pour accompagner les entrepreneurs, les missions de la Caisse des dépôts et de l’Agence France Entrepreneur, en matière de soutien à la création d'entreprises et à l’entrepreneuriat, sont dorénavant confiées à Bpifrance. Le FCS intervient, soit en dotant des fonds de garantie existants soit par engagement de signature sur des portefeuilles de prêts, par un apport en garantie allant jusqu’à 50 % des encours de micro crédit social et jusqu’à 80 % des encours de crédit professionnel.
 
@@ -4166,7 +4039,6 @@ S’agissant du volet microcrédit personnel, les données indiquent que le FCS 
 Les crédits prévus en LFI 2018 étaient de 14 M€ en autorisations d’engagement et en crédits de paiement. L’exécution 2018 est de 12,46 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La dépense relative au fonds de cohésion sociale s’établit en 2018 à 15,80 M€ en autorisations d’engagement et en crédits de paiement. Cette consommation a été rendue possible par :
 
@@ -4211,7 +4083,6 @@ Les bénéficiaires des interventions retenues sont en priorité les publics fra
 D'autres ressources publiques (DGCS, FSE, Caisse des dépôts et consignations) ou privées peuvent cofinancer les projets.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 135 -->
 
 En LFI 2018, 1,5 M€ en autorisations d’engagement et 2 M€ en crédits de paiement étaient prévus en  pour ce dispositif.
 
@@ -4254,7 +4125,6 @@ Les DLA sont des structures qui assurent des services d’accompagnement profess
 Les DLA font l’objet d’un partenariat financier entre de multiples acteurs : l’État, la Caisse des dépôts et consignations, le fonds social européen, les régions, les  départements, les communes et les structures intercommunales.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Leur gestion financière a été transférée au 1er janvier 2018 au Ministère de la transition écologique et solidaire (Programme 159).
 
@@ -4289,7 +4159,6 @@ L'écart par rapport à la LFI s’explique par la fongibilité opérée par les
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et autres collectivités.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 137 -->
 
 <!-- tableau id=p137-t162 pages=137 -->
 - **Titre** : ACTION N° 04 Plan d'investissement des compétences
@@ -4332,7 +4201,6 @@ Il s’agit d’erreurs d’imputation, ces dépenses étant par nature des dép
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’année 2018 marque le lancement du Plan d’investissement dans les compétences, qui poursuit deux objectifs majeurs :
 
@@ -4367,7 +4235,6 @@ L’exécution 2018 du programme 103 s’élève à 916 M€ en AE et 391,4 M€
 - Financer une nouvelle prestation de Pôle emploi pour améliorer les compétences relationnelles (soft-skills) pour 12 000 demandeurs d’emploi formés en 2018 (13,7 M€ d’AE).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 139 -->
 
 - Prototyper trois outils digitaux d’évaluation des compétences clés et numériques, pour stimuler le désir de se former (1 M€ d’AE).
 
@@ -4391,7 +4258,6 @@ Cf. supra pour le détail de la contribution au grand plan d’investissement (A
 L’écart de 1,4 M€ en AE et en CP avec les montants exécutés sur l’action 4 résulte de l’imputation par erreur de ce montant sur l’action 2.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -4422,7 +4288,6 @@ L’écart de 1,4 M€ en AE et en CP avec les montants exécutés sur l’actio
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 141 -->
 
 <!-- tableau id=p141-t138 pages=141 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -4445,7 +4310,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -2 -348
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4493,7 +4357,6 @@ Dans l’objectif d’éviter toute cessation de paiement dans un contexte de di
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 143 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -4540,7 +4403,6 @@ La baisse des frais de fonctionnement s’explique par une baisse de la sous-tra
 Au final, l’exercice 2018 se solde par un résultat déficitaire de -117,2 M€ contre une prévision initiale de -52,9 M€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p144-t149 pages=144 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4588,7 +4450,6 @@ En 2018, Centre INFFO a développé six grandes familles d’activité :
 - la publication de deux titres de presse, INFFO Formation(787 ventes) et Le Quotidien de la formation (880 ventes) ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 145 -->
 
 - les partenariats, d’une part avec la comCEP (communauté des conseillers en évolution professionnelle) et d’autre part avec le Copanef (Comité paritaire interprofessionnel national pour l’emploi et la formation) ;
 
@@ -4632,7 +4493,6 @@ Centre INFFO affiche au 31 décembre 2018 un effectif de 79 personnes, représen
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p146-t131 pages=146 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4683,7 +4543,6 @@ Avertissement
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 147 -->
-<!-- entete-page: PROGRAMME 111 -->
 
 # Amélioration de la qualité de l'emploi et des relations du travail
 
@@ -4700,7 +4559,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4719,7 +4577,6 @@ Enfin, en 2018, le chantier de restructuration des branches s’est poursuivi av
 En ce qui concerne la mesure de la représentativité syndicale et patronale, l’année 2018 a été consacrée à la mise en place de la collecte des procès-verbaux de cette nouvelle instance qu’est le CSE. Il a fallu concevoir un nouveau formulaire CERFA, réaliser des évolutions techniques pour la saisie des données des procès-verbaux d’élection et modifier les contrôles-qualité opérés sur les données les plus sensibles. Il a fallu également former les opérateurs du centre de traitement des élections professionnelles afin qu’ils puissent répondre aux appels téléphoniques des entreprises sur ce nouveau dispositif. Un chantier sur la dématérialisation des procès-verbaux d’élection professionnelle a également été lancé en 2018 pour automatiser la transmission des résultats entre les établissements organisant des élections professionnelles et le centre de traitement, chargé de centraliser les données servant au calcul de l’audience.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 111 149 -->
 
 L’année 2018 aura été la première année d’installation des nouveaux conseillers prud’hommes, désignés pour la première fois par les organisations syndicales de salariés et des organisations professionnelles d’employeurs, en fonction de leur audience. Cette année a été consacrée à la mise en place du cadre conventionnel pour assurer la formation continue des nouveaux conseillers, aux premières désignations complémentaires afin de pourvoir les postes restés ou devenus vacants, ainsi qu’à l’organisation du transfert de la compétence d’instruction et de contrôle des candidatures au ministère de la justice.
 
@@ -4736,7 +4593,6 @@ En matière de salaires, une attention particulière a été portée à l’acco
 Les risques psychosociaux (RPS) et la qualité de vie au travail ont ainsi fait l’objet de nombreuses productions dans le cadre des actions prévues par le PST 3. En matière de RPS, par exemple, ont été élaborés une cartographie de l’offre régionale en matière de prévention des RPS, qui permettra à terme de constituer une base de données nationale de l’offre de service, et un guide sur le télétravail. Sur la qualité de vie au travail, un webinaire sur la mise en œuvre d’une démarche qualité de vie au travail (QVT) dans les très petites entreprises (TPE) a été réalisé, ainsi qu’un bilan de la négociation en entreprise.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Au titre des risques prioritaires identifiés en matière de risques chimiques, les travaux de normalisation des arrêtés d’application du décret du 9 mai 2017 concernant le repérage avant travaux en matière d’amiante ont été engagés. Le risque routier professionnel, 1re cause d’accidents mortels dans le cadre du travail a fait pour la première fois l’objet d’une instruction commune le 17 décembre 2018 avec la délégation à la sécurité routière avec pour objectif de sensibiliser à la fois le réseau des correspondants des DIRECCTE et des préfectures en charge de ce sujet.
 
@@ -4757,7 +4613,6 @@ S’agissant des risques physiques, la DGT a achevé les travaux complexes de tr
 L’arsenal juridique a été notablement renforcé par la loi du 10 juillet 2014, la loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques, la loi du 8 août 2016 et la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Les nouveaux outils introduits par ces lois (amendes administratives, suspensions de la prestation de service international (PSI), fermetures administratives, responsabilité solidaire, etc.) sont mobilisés pour lutter contre les fraudes graves aux règles du détachement, au respect des règles du noyau dur ou aux droits des salariés sont identifiées. L’accent est mis sur l’appropriation opérationnelle des textes récents par les agents et sur le développement d’actions de contrôle partenariales notamment en cas de fraude complexe.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 111 151 -->
 
 Par ailleurs, la carte d’identification professionnelle est entrée à présent effectivement en vigueur sur l’ensemble de territoire dans le BTP. Son déploiement s’accompagne d’une action de contrôle spécifique qui se concrétise par l’appropriation croissante de la sanction administrative pour défaut de carte.
 
@@ -4790,7 +4645,6 @@ Les interventions portent sur des manquements et des situations de plus en plus 
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4821,7 +4675,6 @@ On constate ainsi que les résultats de l’indicateur 1.1 sont en progression p
 On constate également une progression importante de la part de contrôles sur les priorités nationales par rapport au nombre global de contrôles (+12 points). Cette progression résulte à la fois d’une meilleure appropriation du système d’information de l’inspection du travail (WIKI’T), qui conduit à un suivi plus performant de l'activité des services déconcentrés, d’une politique effective de suivi local de la qualité, de l’exhaustivité des saisies ainsi que d’un pilotage renforcé au niveau national puis territorial.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 153 -->
 
 ### OBJECTIF N° 2
 
@@ -4866,7 +4719,6 @@ De fait, l’ANACT a continué à mener les actions nécessaires à l’atteinte
 Au titre de l’action 1.8 du PST 3, relative au développement d’une offre de service en direction des entreprises pour leur donner les moyens d’accompagner le vieillissement actif, l’ANACT a pu tirer parti en 2018 du bilan de l’expérimentation menée dans le cadre du partenariat ANACT/CNAM/CNAV et des remontées des actions régionales en produisant un « kit pour prévenir l’usure professionnelle » qui propose des outils de sensibilisation, une démarche outillée en 4 étapes et des témoignages d’entreprises.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Dans le cadre de l’action 2.4, dont le but est le déploiement d’une offre de services en matière de qualité de vie au travail, notamment en direction des TPE-PME, par exemple en leur offrant l’accès à un réseau de consultants de qualité, l’ANACT a réalisé une charte d’adhésion au réseau, un référentiel d’animation commun pour les consultants en région ainsi qu’un guide « comment choisir son consultant QVT », en cours de finalisation.
 
@@ -4893,7 +4745,6 @@ Commentaires techniques
 Source des données : DGT Mode de calcul : L’indicateur est calculé via les données fournies par le système d’information WIKI’T sur la base d’un rapport : contre-visites sans observation / contre-visites. L’indicateur ne mesure que partiellement l’efficacité des contrôles de l’inspection du travail puisque son mode de calcul exclut les régularisations portées à la connaissance de l’inspection du travail par une autre voie que celle de la contre-visite. La cible est donc un minorant de la mise en conformité suite à un premier constat d’infraction. Cet indicateur est supprimé au PAP 2019.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 155 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4935,7 +4786,6 @@ Source des données : DARES Mode de calcul : L’indicateur mesure l’importanc
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -4962,7 +4812,6 @@ Il faut relier cette évolution aux deux ordonnances relatives au renforcement d
 Le retard pris est lié au temps nécessaire d’appropriation des réformes par les négociateurs de branche et aux questions d’interprétation soulevées à l’occasion du contrôle de légalité des accords en vue de leur extension. Les deux premiers mois de 2019 devraient permettre la résorption du retard accumulé et permettre une nette amélioration des délais d’extension.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 157 -->
 
 ### OBJECTIF N° 5
 
@@ -5004,7 +4853,6 @@ S'agissant de l'indicateur 5.1 « Taux de participation de l’inspection du tra
 La projection 2018 de 22 % de taux de participation de l’inspection du travail aux opérations de contrôles ayant donné lieu à procès-verbal ne traduit pas une moindre participation des services de l’inspection du travail à des opérations de contrôles conjoints. Elle correspond plutôt à une participation sur des affaires plus complexes, nécessitant plus de temps d’investigations et des délais de finalisation des procédures pénales plus longs (en rapport avec la complexification des montages juridiques frauduleux à expertiser et démanteler).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Comme en 2017, une approche concertée entre les différents services concernés a été menée en 2018 sur des dossiers de fraude complexe bien choisis dans des secteurs ciblés, sur des situations bien identifiées avec des moyens optimisés. Ainsi, et parmi d’autres, l’action des administrations et organismes engagés dans la lutte contre la fraude au détachement, associés à la procédure pénale établie par l’Unité régionale d’appui et de contrôle en matière de lutte contre le travail illégal (URACTI) ont permis la condamnation au tribunal correctionnel d’une société de travail temporaire étrangère qui, sous couvert du régime du détachement, n’exerçait pas la moindre activité dans son pays de domiciliation et fournissaient des travailleurs temporaires à des entreprises du bâtiment du sud de la France. L’entreprise a été condamnée à une amende de 10.000 € et au paiement à l’URSSAF de 1.379.000 € au titre des cotisations éludées en France auxquels se sont ajoutés 4 mois d’emprisonnement et 4 000 € d’amendes infligés au gérant.
 
@@ -5023,7 +4871,6 @@ Le travail de suivi et de contrôle plus qualitatif des saisies dans le SI de l�
 S’agissant des procès-verbaux, outre les limites de l’évaluation d’une performance par rapport à une donnée quantitative en matière de PV, cet indicateur connaît des difficultés de fiabilité et de temporalité de consolidation des données interministérielles dans l’outil TADEES qui ont conduit à modifier l’indicateur pour le PAP 2019.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 159 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5068,7 +4915,6 @@ S’agissant des procès-verbaux, outre les limites de l’évaluation d’une p
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5103,7 +4949,6 @@ S’agissant des procès-verbaux, outre les limites de l’évaluation d’une p
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 161 -->
 
 <!-- tableau id=p161-t237 pages=161 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5128,7 +4973,6 @@ S’agissant des procès-verbaux, outre les limites de l’évaluation d’une p
 (*) y.c. FDC et ADP
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5157,7 +5001,6 @@ S’agissant des procès-verbaux, outre les limites de l’évaluation d’une p
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 163 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -5182,20 +5025,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 163 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5241,7 +5080,6 @@ L'arrêté du 29 mars 2018 portant report de crédits 2017 sur 2018 a ouvert 2 3
 - « Renouvellement des conseillers prud'hommes » à hauteur de 555 219 € en CP, - « Défenseur syndical » à hauteur de 1 440 000 € en CP, - « Représentativités syndicale et patronale » à hauteur de 360 228 € en CP.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Au titre de la Loi de finances rectificative n°2018-1104 du 10 décembre 2018, le programme 111 a fait l’objet d’une annulation de 9 648 576 € en AE, dont 4 400 336 € au titre de la réserve et 5 248 240 € au titre des crédits disponibles sans objet et 12 434 665 € en CP, dont 2 348 225 € au titre de la réserve et 10 086 440 € au titre des crédits disponibles sans objet.
 
@@ -5277,7 +5115,6 @@ Les audiences syndicale et patronale sont mesurées tous les quatre ans. Les pro
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 167 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -5335,7 +5172,6 @@ Le montant total du projet s’élève à 39,1 M€. L’écart avec le coût in
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En application de règles communes, ont été imputées comme subvention pour charges de service public, l’ensemble des subventions versées à des organismes dès lors que :
 
@@ -5346,7 +5182,6 @@ Les montants versés sur le programme 111 à ce titre s’élèvent à 6,086 M�
 La mise en œuvre de cette instruction explique l’écart observé entre la prévision de la LFI et l’exécution, tant en AE qu’en CP.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 169 -->
 
 <!-- tableau id=p169-t161 pages=169 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5382,7 +5217,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5391,7 +5225,6 @@ Le montant des restes à payer du programme 111 à fin 2018 s’élève à 78,2 
 -le paritarisme et la formation syndicale pour 68,00 M€, -la formation continue des conseillers prud’hommes pour 5,36 M€, -la recherche et l’exploitation des études en matière de santé/sécurité au travail pour 1,60 M€, -le défenseur syndical pour 1,44 M€, -la mesure de la représentativité syndicale et patronale pour 1,05 M€, -le soutien aux acteurs du dialogue social pour 0,58 M€. Pour 68 M€, les restes à payer correspondent aux tranches CP 2019 et 2020 de la contribution de l’État au Fonds paritaire national pour 65,2 M€ et aux instituts du travail dans le cadre de leur activité de formation syndicale pour 2,8 M€. En effet, ce sont 102 M€ en AE qui ont été engagés à ce titre en 2018 pour couvrir la période 2018-2020. Les restes à payer fin 2018 avec des paiements prévus en 2019 s'élèvent à 43,9 M€
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 171 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5429,7 +5262,6 @@ Les subventions pour charges de service public versées aux opérateurs du P111,
 Les crédits d'intervention de cette action ont concerné le Fonds pour l'amélioration des conditions de travail (FACT) et le financement d'études liées à la connaissance des risques professionnels. Les crédits destinés au FACT, qui correspondent à un « transfert aux entreprises », ont été consommés à hauteur de 1,22 M€. Ces crédits ont permis à l'ANACT de sélectionner, d'instruire et de conventionner avec des entreprises présentant des projets améliorant les conditions de travail et contribuant ainsi à une meilleure prévention des risques professionnels. Les autres dépenses d'intervention ont permis la passation, soit par l'administration centrale, soit par les services déconcentrés, de conventions d'études et de recherche avec divers organismes compétents en matière de santé et de sécurité au travail.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p172-t175 pages=172 -->
 - **Titre** : ACTION N° 02 Qualité et effectivité du droit
@@ -5474,7 +5306,6 @@ Ces crédits d'intervention ont concerné les actions relatives à la formation 
 Le dynamisme moindre que prévu du dispositif de prise en charge des frais du défenseur syndical a occasionné la non utilisation des crédits prévus en AE et CP (7,8 M€) et leur annulation en LFR.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 173 -->
 
 Par ailleurs, sur la ligne « Formation des conseillers prud'hommes », la consommation 2018 sur les crédits de paiement à hauteur de 7,8 M€ présente un écart avec les prévisions LFI (13,7 M€). Au titre de la formation 2018, le dispositif contractuel avait prévu, pour 2018, un versement initial à la conclusion des conventions et un versement intermédiaire sur la base des formations réalisées à fin septembre, le solde devant être versé en 2019 sur la base de l’ensemble des réalisations 2018. Un décalage intervenu dans la fourniture des justifications du versement intermédiaire par les prestataires a occasionné cette sous-consommation des CP en 2018.
 
@@ -5509,7 +5340,6 @@ Par ailleurs, en application des règles communes, les subventions versées à d
 Les montants versés dans ce cadre s’élèvent à 4 129 950 € en AE et 1 596 650 € en CP, au titre de la formation syndicale dispensée par les organismes chargés d'assurer la formation économique, sociale et syndicale.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p174-t151 pages=174 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5538,7 +5368,6 @@ S'agissant de la ligne « Formation syndicale et paritarisme », l'exécution es
 S’agissant des conventions triennales 2018-2020 passées avec les organismes chargés d'assurer la formation économique, sociale et syndicale (4,2 M€ en AE et 1,4 M€ en CP), la dépense correspondante est affichée dans les dépenses de fonctionnement.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 175 -->
 
 ## OPÉRATEURS
 
@@ -5584,7 +5413,6 @@ Le détail de ces financements figure dans le tableau « subventions aux opérat
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p176-t138 pages=176 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5607,7 +5435,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -2 -2
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 177 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5640,7 +5467,6 @@ En région, l’agence a accompagné la mise en place d’actions partenariales 
 L’ANACT s’est rapprochée de la Fédération Des Particuliers Employeurs De France (FEPEM) pour conduire une expérimentation visant à améliorer les méthodes de prévention des risques professionnels - notamment les chutes de plain-pied - et les diffuser efficacement.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2018 -->
 
 ### 1.3. Valoriser le développement d’un management de qualité (action 2.1 du PST3)
 
@@ -5679,7 +5505,6 @@ Dans le prolongement de ces actions l’ANACT a travaillé en 2018 à la rédact
 L’ANACT a en parallèle continué de porter le dispositif d’intervention AReSo (Appui aux Relations Sociales) sur l’ensemble du territoire, dont le volume de signalements et d’intervention se confirme aussi soutenu qu’en 2017.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 179 -->
 
 L’ANACT s’est fortement engagée à renforcer le travail d'évaluation des impacts de ce dispositif en sélectionnant au moins 10 des interventions réalisées en 2018 pour en faire une évaluation et en organisant dès maintenant le processus qui permettra en 2019 l’évaluation plus systématique de chacune des interventions.
 
@@ -5718,7 +5543,6 @@ En 2018, l’agence s’est attachée à consolider son réseau :
 -en développant l’implication des ARACT et en veillant à ce que leurs membres s’en approprient davantage les enjeux  et soient porteurs d’initiatives (journées des gouvernances des 23 février puis 28 novembre 2018, journées du réseau les 10 et 11 juillet 2018…) ;
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2018 -->
 
 -en l’opérationnalisant autour d’enjeux concrets : organisation d’ateliers ayant permis de convenir de sujets consensuels (comptabilité/paie) et d’une méthodologie d’action ; -en consolidant une organisation qui permette le développement pérenne de cette action en mode projet.
 
@@ -5761,7 +5585,6 @@ Par ailleurs, le montant affiché des subventions pour charges de service public
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 181 -->
 
 <!-- tableau id=p181-t131 pages=181 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5811,7 +5634,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2018 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -5860,7 +5682,6 @@ Les principales évolutions en matière de dépenses et de recettes entre le bud
 Le solde budgétaire est déficitaire de 0,7 M€.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2018 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 183 -->
 
 <!-- tableau id=p183-t151 pages=183 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5915,7 +5736,6 @@ Le déficit budgétaire constaté inférieur de 0,5 M€ à la prévision du BI 
 La consommation des emplois sous plafond s’élève à 71 ETPT en 2018, contre 74 ETPT en 2017, en lien avec le respect du schéma d’emplois attribué à l’ANACT, accentué par l’impact d’absences de longue durée.
 
 <!-- p. 185 -->
-<!-- entete-page: PROGRAMME 155 -->
 
 # Conception, gestion et évaluation des politiques de l'emploi et du travail
 
@@ -5932,7 +5752,6 @@ La consommation des emplois sous plafond s’élève à 71 ETPT en 2018, contre 
 <!-- /sommaire -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5967,7 +5786,6 @@ En termes de masse salariale et de suivi des emplois, le programme 155 a pleinem
 ### INDICATEUR 3.2 Notoriété des travaux d’études, statistiques, recherche et évaluation
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 187 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6005,7 +5823,6 @@ Source des données : direction des ressources humaines (DRH) / sous-direction d
 Mode de calcul : Les bénéficiaires de l’obligation d’emploi, définie aux articles L5212-2  et L5212-3 du code du travail, sont listés aux articles L5212-13 et L5212-15 de ce même code. Le taux d’emploi des bénéficiaires de l’obligation d’emploi est calculé sur l’effectif physique total rémunéré. Il intègre les dépenses associées donnant lieu à unités déductibles de l’ensemble de l’effectif. Il s’agit du taux d’emploi légal au sens du Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Depuis 2017, les données sont issues du logiciel de gestion des personnels renseigné par chaque gestionnaire, régional ou central. La mission de la diversité et de l’égalité des chances réalise une requête permettant de connaître le taux, dans le calendrier imparti par le FIPHFP. Les données présentées en RAP sont provisoires, et font l’objet d’une consolidation au 30 juin de l’année N+1.
 
@@ -6038,7 +5855,6 @@ La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°8
 En 2017, 50,81 % des effectifs concernés étaient âgés de 55 ans ou plus. Compte tenu des dispositions spécifiques dont peuvent bénéficier les agents titulaires d’une reconnaissance de la qualité de travailleurs handicapés (RQTH), ce taux laisse présager à moyen terme de nombreux départs à la retraite. Par ailleurs, la catégorie A représente 46 % des effectifs des ministères sociaux, pour seulement 18,37 % du total des personnes en situation de handicap.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 189 -->
 
 Dans la continuité du 4e plan d’action en faveur des personnes handicapées 2015-2017, la politique des ministères sociaux a été fortement axée sur le recrutement. Il a été conduit un rééquilibrage en faveur des agents de catégorie A. 6 % des postes de catégorie A ouverts chaque année par concours sont ainsi accessibles aux personnes en situation de handicap par voie contractuelle. Le recrutement des apprentis a fait également l’objet de mesures spécifiques en faveur des personnes handicapées.
 
@@ -6079,7 +5895,6 @@ Mode de calcul : le ratio d’efficience bureautique mesure le coût bureautique
 Conformément à la méthodologie interministérielle, le dénominateur est établi depuis plusieurs exercices à partir de l’inventaire des comptes nominatifs de messagerie.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.2 transversal Efficience de la gestion immobilière
 
@@ -6128,7 +5943,6 @@ Commentaires techniques
 Source des données : secrétariat général des ministères sociaux / DSI / BRHAF pour les SI. Tableau de bord des projets SI sensibles pour le gouvernement. secrétariat général des ministères sociaux / DFAS / SGI pour l’immobilier
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 191 -->
 
 Mode de calcul : les indicateurs, conformément à la méthodologie interministérielle, rendent compte des dépassements (respectivement des coûts et des délais) en mesurant le taux d’écart agrégé pour les projets concernés. Ne sont concernés que les projets en dépassement sur le secteur santé / solidarité
 
@@ -6149,7 +5963,6 @@ S’agissant du ratio entretien courant / SUB, les dépenses d’entretien coura
 S’agissant du ratio SUN / poste de travail : Pour l’administration centrale, le ratio réalisé en 2018, 13m², est au-delà des prévisions qui avaient été fixées au regard de la trajectoire baissière engagée par les ministères sociaux depuis déjà quelques années avec la libération de plusieurs sites locatifs. Cette différence s’explique par la baisse des effectifs qui n’a pas encore été accompagnée de nouvelles réductions de surfaces. Néanmoins, les ministères sociaux sont résolument engagés dans une démarche de regroupement des trois sites locatifs actuels sur un site unique situé sur la commune de Malakoff en 1ère couronne parisienne. L’audition des ministères sociaux devant le conseil de l’immobilier de l’État en février 2019 a permis de présenter la trajectoire future d’un ratio d’occupation de 18m² SUB par poste de travail en 2024.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 2.3 – Efficience de la fonction achat
 
@@ -6186,7 +5999,6 @@ Source des données :  direction de l’animation de la recherche, des études e
 Mode de calcul :  l’indicateur mesure, pour les publications faisant l’objet d’une programmation, le respect du calendrier mis en ligne en début d’année. Sa valeur correspond à la part des publications diffusées au plus tard le mois suivant la date programmée par rapport au total des publications programmées. La publication est considérée comme ayant respecté la programmation initiale si elle a été publiée, à un mois près, le mois annoncé dans le calendrier.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 193 -->
 
 ### INDICATEUR 3.2 Notoriété des travaux d’études, statistiques, recherche et évaluation
 
@@ -6213,7 +6025,6 @@ Mode de calcul :  l’indicateur mesure la notoriété des travaux d’études, 
 Les prévisions s’appuient sur le développement et la valorisation d’actions de communication auprès des médias et des partenaires institutionnels. Elles se fondent également sur l’intérêt suscité par les travaux de la DARES dans le contexte socio-économique actuel et sur le rôle accru d’Internet, devenu le premier relais de médiatisation des travaux de la DARES depuis 2012. Le site Internet de la DARES représente un levier d’action important pour faire connaître les publications de la DARES, tant au niveau des médias que des citoyens. Des travaux sont engagés en 2019 pour refondre le site internet et le rendre plus riche en données, en visualisations, plus clair, et de façon plus générale plus attractif.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6256,7 +6067,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 195 -->
 
 <!-- tableau id=p195-t256 pages=195 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -6295,7 +6105,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6333,7 +6142,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 197 -->
 
 <!-- tableau id=p197-t256 pages=197 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -6369,7 +6177,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p198-t237 pages=198 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6409,7 +6216,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 199 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6458,7 +6264,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p200-t164 pages=200 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -6491,7 +6296,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6544,7 +6348,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Pour les crédits de titre 2
 
@@ -6583,7 +6386,6 @@ Plusieurs transferts de crédits ont été organisés par décrets en 2018, pour
 Par arrêté du 2 mars 2018 portant report de crédits de fonds de concours, a été reporté le montant de 690 643 € en AE et CP au titre du Fonds social européen.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
 #### Hors titre 2
 
@@ -6624,7 +6426,6 @@ En 2018, les quatre fonds de concours suivants ont été abondés sur le program
 1-1-00863 - Contribution du FSE à l’assistance technique (HT2) : ce fonds porte les crédits cofinançant des projets européens sous maîtrise d’ouvrage de l’État ainsi que les crédits cofinançant les dépenses d’assistance technique de l’État mises en œuvre en tout ou partie par recours aux marchés publics dans le cadre de projets liés au FSE.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 1-2-00771 - Contribution du Fonds pour l’insertion des personnes handicapées de la fonction publique (FIPHFP) : le fonds finance des aménagements de postes de travail, la rémunération d’auxiliaires de vie, des actions de communication et de formation et plus généralement l’ensemble des mesures favorisant l’amélioration des conditions de vie au travail des personnes handicapées affectées dans la fonction publique. 1-2-00551 - Contribution des partenaires sociaux au Plan d’investissement dans les compétences (PIC) : ce fonds accompagne le déploiement du PIC, déclinaison du Grand plan d’investissement dans le domaine de l’emploi et de la formation professionnelle, en termes de communication, d’évaluation ainsi que la poursuite de la modernisation des systèmes d’information. La répartition des ouvertures de crédits en 2018 sur ces fonds est la suivante :
 
@@ -6651,7 +6452,6 @@ En 2018, deux attributions de produits ont été abondées sur le programme 155 
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
 <!-- tableau id=p205-t151 pages=205 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -6701,7 +6501,6 @@ En cours de gestion, la somme de 60 222 € en AE et CP a été dégelée. Ce d�
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le plafond d’emplois 2018 (9 251 ETPT en LFI) a été ramené à 9 091 ETPT en LFR 2018. Cette baisse de 160 ETPT est le résultat de l’application transversale de l'article 11 de la LPFP réalisée en LFR, atténué par le recrutement de 15 agents pour la mise en œuvre du plan d’investissement dans les compétences. Cet article 11 est une mesure technique qui ne durcit pas le schéma d’emplois, car il supprime des vacances d’emplois structurellement non pourvus.
 
@@ -6745,7 +6544,6 @@ Les sorties prévues en 2018 (hors promotions vers la catégorie d’emplois sup
 Au terme de l’exercice 2018, les sorties s’élèvent à 819 (441 départs à la retraite et 378 autres sorties).
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 207 -->
 
 ### ENTRÉES RÉALISÉES EN 2018
 
@@ -6804,7 +6602,6 @@ Les agents en poste dans les services déconcentrés représentent 87 % des effe
 La consommation totale des emplois 2018 du programme 155 a pour source les données des outils interministériels INDIA Rémunération et Chorus.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p208-t136 pages=208 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -6846,7 +6643,6 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 93
 Le nombre d’apprentis pour l’année scolaire 2017 – 2018 représente 93 ETPT sur le programme 155.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 209 -->
 
 <!-- tableau id=p209-t138 pages=209 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6910,7 +6706,6 @@ Les prestations sociales et allocations diverses versées en 2018 s’élèvent 
 Les -0,2 M€ inscrits sur la ligne « Autres » du poste « Débasage de dépenses au profil atypique » correspondent au versement de l’indemnité de départ volontaire (IDV).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### GVT solde
 
@@ -6956,7 +6751,6 @@ Le coût global correspond au coût moyen par agent, hors catégorie 23, constat
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 211 -->
 
 Les mesures catégorielles exécutées en 2018, dont le montant s’établit à 0,6 M€, sont les suivantes :
 
@@ -6995,7 +6789,6 @@ Elles se décomposent de la manière suivante :
 - 0,6 M€ pour des dépenses qui concernent notamment l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés mais aussi des mesures de sensibilisation à l’égalité, à la diversité et à la lutte contre les discriminations.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p212-t165 pages=212 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -7028,7 +6821,6 @@ Elles se décomposent de la manière suivante :
 La DARES a attribué par ailleurs, au titre de 2018, des subventions dans le cadre de cinq appels à projet de recherche. Sur les 22 conventions de subventions signées durant l’année, 17 projets retenus ont été proposés par des entités dites « contrôlées » (universités, instituts de recherche, CNRS…), ce qui explique pourquoi les subventions qui leur ont été allouées, pour un montant total de 1 557 364 € en AE et 492 055 € en CP, ont été imparties pour charges de service public.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 213 -->
 
 <!-- tableau id=p213-t161 pages=213 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7064,7 +6856,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7083,7 +6874,6 @@ Les engagements non couverts par des paiements au 31 décembre 2018, d’un mont
 - 0,8 M € pour les dépenses de communication.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 215 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7128,7 +6918,6 @@ Les crédits inscrits sur cette action contribuent au financement d’opération
 - les actions de communication, qui constituent également des obligations réglementaires à la charge des autorités de gestion.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En 2018, les dépenses liées à l’hébergement et à la poursuite du déploiement du système d’information et de gestion (Ma-démarche-FSE) restent majoritaires. Sont ensuite équivalentes dans l’ordre d’importance celles relatives à l’évaluation des programmes et à l’appui aux services.
 
@@ -7162,7 +6951,6 @@ Cette action regroupe en exécution les dépenses de fonctionnement des services
 - une subvention à l’EPIC « Expertise France ». Dans le cadre de la loi de finances initiale pour 2018, les moyens de fonctionnement courant des administrations centrales du ministère du travail ont été transférés en base au programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative », qui portait déjà ceux des administrations centrales des ministères chargés des solidarités et de la santé, de la jeunesse et des sports. Ce transfert s’élève à 4 855 620€ en AE et 4 963 250€ en CP. En outre, depuis 2017, dans le cadre d’une expérimentation de mutualisation, il est opéré chaque année en gestion un transfert des crédits de fonctionnement courant de la DIECCTE de Martinique vers le programme 333 (voir éléments transversaux).
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 217 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7204,7 +6992,6 @@ Les dépenses d’investissement constatées concernent exclusivement des achats
 Les dépenses d’intervention correspondent au versement d’une subvention à Expertise France. Expertise France est un établissement public à caractère industriel et commercial (EPIC) créé par le décret n° 2014-1656 du 29 décembre 2014. Il concourt à la promotion de l’assistance technique et de l’expertise publique française à l’étranger. La participation financière du ministère en charge du travail et de l'emploi, d'un montant de 0,2 M€, vise à des actions de coopération internationale sur les champs travail, emploi et formation professionnelle.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p218-t177 pages=218 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -7247,7 +7034,6 @@ L’écart entre les crédits ouverts en LFI et les crédits consommés (+1, 6 M
 Une dépense de titre 2 est inscrite sur l’exercice 2018 en raison d’une erreur d’imputation.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 219 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7288,7 +7074,6 @@ L’autre partie de ces dépenses est effectuée par la DARES, pour un montant e
 Les dépenses pour immobilisations incorporelles de l’État correspondent à une dépense de la DARES relative à la création et au développement du portail Thessalie, principal support de mise à disposition de données localisées pour les services études, statistiques et évaluation des DIRECCTE. Cet outil s’inscrit dans la comptabilisation des Logiciels de l’État (logiciels produits en interne).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p220-t151 pages=220 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7334,7 +7119,6 @@ Cette action porte les dépenses immobilières des DIECCTE d’Outre-mer (hors M
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 221 -->
 
 En 2018, ces dépenses couvrent les loyers, l’entretien, la maintenance et l’aménagement des locaux (y compris le câblage), le nettoyage des locaux, l’énergie et les fluides (eau, électricité, gaz, fuel, chauffage urbain et réseau de climatisation) et les autres dépenses immobilières (gardiennage, charges connexes aux loyers, impôts relatifs à l’immobilier) des DIECCTE d’outre mer.
 
@@ -7372,7 +7156,6 @@ Ces dépenses servent à financer des opérations menées d’une part par la D�
 Les dépenses de communication effectuées en administration centrale par la DICOM se sont élevées en 2018 à 3 163 779 € en AE et 3 043 712 € en CP et se décomposent de la manière suivante :
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - 1 100 440 € en AE et 1 000 774 € en CP, ont permis de financer des dépenses nécessaires pour assurer la continuité de l’activité. Ces dépenses correspondent à des prestations de veille média, fournitures de services audiovisuels et photographiques, maintenance et modération des sites internet et réseaux sociaux du ministère. Sont également prises en compte les dépenses de conception et de diffusion de vidéos, d’infographies, de dossiers de presse et documents à destination de publics internes ou externes. Enfin, sont incluses les dépenses relatives à des études qualitatives et quantitatives.
 
@@ -7401,7 +7184,6 @@ Les 16 758 € en AE et CP de dépenses d’intervention se décomposent ainsi :
 - 2 508 € correspondent à des dépenses en services déconcentrés.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 223 -->
 
 <!-- tableau id=p223-t162 pages=223 -->
 - **Titre** : ACTION N° 12 Etudes, statistiques évaluation et recherche
@@ -7448,7 +7230,6 @@ Pour l’année 2018, la DARES a également poursuivi l’évaluation de l’exp
 La DARES a également participé au programme « Évaluation des compétences des adultes » (PIAAC) de l’Organisation de coopération et de développement économiques (OCDE) et à l’enquête « Sortants » réalisée par Pôle emploi. La DARES a, d’autre part, mobilisé ses crédits pour poursuivre sa mission de production statistique récurrente avec, en particulier, l’enquête sur l’activité et les conditions d’emploi de la main d’œuvre (ACEMO). Elle a poursuivi activement son action de réception et de traitement des données issues de la Déclaration sociale nominative (DSN), pour reconstituer les mouvements de main-d’œuvre.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Elle a parallèlement contribué au programme de travail du Groupement d’intérêt scientifique « Centre de Recherche sur l'Expérience, l'Âge et les Populations au Travail » (GIS-CREAPT), rattaché au Conservatoire national des arts et métiers (CNAM) et participé au financement des enquêtes sur le coût de la main d'œuvre et la structure des salaires (ECMOSS) de l’Institut national de la statistique et des études économiques (INSEE).
 
@@ -7484,7 +7265,6 @@ Dans le cadre de ses dépenses d’intervention, la DARES a notamment participé
 La DARES dans le cadre de sa mission d’animation de la recherche a également participé au financement de plusieurs appels à projet de recherche dont les thématiques étaient, notamment, « Formes d’économie collaborative et protection sociale » ; « Quels usages des contrats courts ? » etc.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 225 -->
 
 <!-- tableau id=p225-t162 pages=225 -->
 - **Titre** : ACTION N° 13 Politique des ressources humaines
@@ -7538,7 +7318,6 @@ En administration centrale, ces dépenses financent les formations continues, no
 En DI(R)ECCTE, les dépenses de formation constatées sont, en métropole, principalement liées au paiement des formations des apprentis de la fonction publique. En effet les plans régionaux de formation métier des DIRECCTE métropolitaines sont gérés de façon mutualisée par l’Institut national du travail, de l’emploi, et de la formation professionnelle (INTEFP).
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En outre-mer, les dépenses de formation exécutées par les DIECCTE concerne également le financement de la formation continue hors offre nationale de formation de leurs agents.
 
@@ -7577,7 +7356,6 @@ La dépense constatée correspond au versement d’une subvention à l’INTEFP 
 Constitués d’une partie des effectifs de la délégation générale à l’emploi et à la formation professionnelle (DGEFP) et d’une partie des effectifs des services déconcentrés, les effectifs de l’action 14 contribuent aux politiques de lutte contre le chômage et l’exclusion durable du marché du travail. Leur nombre s’élève à 1 032 ETPT annuels, soit 11,5 % des emplois consommés en 2018.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 227 -->
 
 <!-- tableau id=p227-t174 pages=227 -->
 - **Titre** : ACTION N° 15 Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi
@@ -7614,7 +7392,6 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p228-t162 pages=228 -->
 - **Titre** : ACTION N° 17 Personnels de statistiques, études et recherche
@@ -7651,7 +7428,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 229 -->
 
 ## OPÉRATEURS
 
@@ -7701,7 +7477,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -2 -2
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7743,7 +7518,6 @@ Il a été confié à l’INTEFP, par la loi n°2016-1088 du 8 août 2016, une n
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 231 -->
 
 La recette de 100 000 € en provenance du programme 111 visait à couvrir une dépense spécifique et n’a donc pas été intégrée en tant que subvention pour charges de service public par l’INTEPF dans son compte financier. Ce qui explique l’écart entre le tableau de financement de l’État et le compte financier de l’opérateur.
 
@@ -7802,7 +7576,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p232-t150 pages=232 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7860,7 +7633,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 959 106
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 233 -->
 
 <!-- tableau id=p233-t126 pages=233 -->
 - **Unité** : (en milliers d’euros)

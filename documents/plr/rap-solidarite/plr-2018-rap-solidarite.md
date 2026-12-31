@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Solidarité, insertion et égalité des chances
 
@@ -123,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -142,7 +139,6 @@ Le programme 304 finance également les structures et les mandataires judiciaire
 Le programme 157 « Handicap et dépendance » vise à permettre aux personnes handicapées et aux personnes âgées en perte d’autonomie de choisir librement leur mode de vie en leur facilitant l’accès au droit commun et en ouvrant des dispositifs adaptés à leurs besoins, évalués de façon individualisée. Cette politique répond aux principes affirmés par la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Le programme finance essentiellement les ressources d’existence, à l’instar de l’allocation aux adultes handicapés pour 9,7 Md€ en 2018 et allocation supplémentaire d’invalidité pour 245 M€) mais aussi des mécanismes d’accompagnement vers l'activité professionnelle tel que l’aide au poste versée aux établissements et services d’aide par le travail pour1,4 Md€ en 2018 , ou le dispositif d’emploi accompagné en milieu ordinaire pour 4,7 M€ ou les actions mises en œuvre pour renforcer les dispositifs de lutte contre la maltraitance des personnes âgées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Solidarité, insertion et égalité des chances Mission 9 -->
 
 Plus précisément, le dispositif d’emploi accompagné s’adresse tant aux salariés qu’aux employeurs et vise à accompagner les personnes en situation de handicap dans leur projet professionnel en milieu ordinaire.
 
@@ -167,7 +163,6 @@ Dans le champ de l’égalité entre les femmes et les hommes portée par le pro
 Enfin, la mutualisation des crédits de fonctionnement a franchi une nouvelle étape via un transfert en base en 2018 en provenance du programme soutien 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail ». Ce transfert concerne l’ensemble des dépenses d’administration centrale de fonctionnement courant, d’immobilier, de bureautique et d’infrastructures informatiques ainsi que les projets et la maintenance applicative des directions supports, et en permet une gestion rationalisée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité, insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -210,14 +205,12 @@ Enfin, la mutualisation des crédits de fonctionnement a franchi une nouvelle é
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Solidarité, insertion et égalité des chances Mission 11 -->
 
 ### DÉVELOPPEMENT DE LA COMPTABILITÉ ANALYTIQUE
 
 Des réflexions sur la mise en place d’éléments de comptabilité analytique ont été initiées, en lien avec les services du ministère de l’action et des comptes publics. Il s’agit, en se basant sur la comptabilité générale, de procéder au calcul de différents coûts en vue d’éclairer les décisions d’organisation et de gestion. Les responsables de programme de la mission seront associés à ces travaux, afin d’intégrer dans cette démarche les spécificités des politiques portées par chacun. La comptabilité analytique permettra notamment d’enrichir certains éléments de la partie « Justification au premier euro » des Projets et bilans annuels de performance.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité, insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -262,7 +255,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Solidarité, insertion et égalité des chances Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -337,10 +329,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité, insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Solidarité, insertion et égalité des chances Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -390,7 +380,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 304 -->
 
 # Inclusion sociale et protection des personnes
 
@@ -407,7 +396,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -452,7 +440,6 @@ Les six groupes de travail ont rendu leurs propositions le 15 mars 2018.
 Par ailleurs, le délégué interministériel a réalisé 30 rencontres territoriales et déplacements en région et une consultation en ligne a permis de recevoir 7 200 contributions, dont la moitié émane de personnes en situation de pauvreté.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Inclusion sociale et protection des personnes Programme n° 304 19 -->
 
 La stratégie nationale de prévention et de lutte contre la pauvreté a été présentée par le Président de la République le 13 septembre 2018. Elle s’articule autour de cinq engagements :
 
@@ -491,7 +478,6 @@ Le Gouvernement poursuit également son engagement en matière de lutte contre l
 En outre, le programme 304 porte l’aide alimentaire, politique qui concourt à la lutte contre la pauvreté et permet d’initier des démarches d’inclusion. Le Fonds européen d’aide aux plus démunis (FEAD) contribue à la mise en œuvre de cette politique. Pour la programmation 2014-2020 du FEAD la France bénéficie d’une enveloppe financière d’un montant total de 587,4 M€ (après l’Italie (788,9 M€) et l’Espagne (662,8 M€)).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Inclusion sociale et protection des personnes Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 L’aide alimentaire vise à répondre à l’insécurité alimentaire des personnes démunies. Cependant, toutes les personnes en insécurité alimentaire n’y ont pas accès : en 2015, on comptait 4,8 millions d’inscriptions dans les structures d’aide alimentaire (7% de la population générale) alors que 8 millions de personnes sont en insécurité alimentaire. La moitié des personnes inscrites a moins de 25 ans.
 
@@ -522,7 +508,6 @@ Dans ce contexte, les crédits déployés localement visent à soutenir priorita
 - Des actions complémentaires visant à poursuivre l’appui au réseau des établissements de formation en travail social, en vue de faire évoluer la structuration de l’appareil de formation en travail social et d’améliorer la qualité pédagogique des formations délivrées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Inclusion sociale et protection des personnes Programme n° 304 21 -->
 
 L’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS), créée dans ce but, est entrée en vigueur depuis le 1er janvier 2016. Elle est gérée par la Caisse des dépôts et consignations.
 
@@ -537,7 +522,6 @@ La politique de la protection de l’enfance est organisée autour de trois axes
 Dans le champ du soutien à la jeunesse vulnérable, les Points accueil et écoute jeunes (PAEJ) constituent une réponse efficace et de proximité visant à prévenir les ruptures et à rétablir le lien de confiance entre les jeunes vulnérables et les institutions. A ce titre, les PAEJ participent à la lutte contre le décrochage scolaire, concourent à la politique territoriale de santé mentale - telle qu’issue de la loi de modernisation de notre système de santé-, interviennent pour prévenir tous les types de ruptures qui peuvent toucher certains jeunes et participent ainsi également au plan de lutte contre la radicalisation et le terrorisme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Depuis  2017, les PAEJ ont vu leur gouvernance renforcée avec l’instruction N° DGCS/2B/2017/118 du 4 avril 2017 qui définit des orientations stratégiques pour 2018 et présente le cahier des charges rénové de ce dispositif.
 
@@ -548,7 +532,6 @@ Concernant les mineurs non accompagnés (MNA), la loi n°2016-297 du 14 mars 201
 Face au vieillissement des travailleurs migrants -et en particulier des « Chibanis », arrivés en France dans les années 1970 pour contribuer au développement industriel national- qui résident depuis lors en foyers de travailleurs migrants ou en résidences sociales, le législateur a souhaité sécuriser les droits sociaux des intéressés lorsqu’ils effectuent des séjours prolongés dans leur pays d’origine et faciliter ainsi les rapprochements familiaux.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Inclusion sociale et protection des personnes Programme n° 304 23 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -571,7 +554,6 @@ Face au vieillissement des travailleurs migrants -et en particulier des « Chiba
 ### INDICATEUR 3.1 Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -594,7 +576,6 @@ Commentaires techniques
 Mode de calcul : La méthode de calcul de ces indicateurs tient compte d’une moyenne sur quatre trimestres. Pour l’indicateur 1.1.1 Au numérateur : nombre de foyers allocataires de la prime d’activité, qui étaient allocataires du RSA sans revenu d’activité au trimestre précédent Au dénominateur : foyers bénéficiaires du RSA en T-1 sans revenu d’activité dans la déclaration trimestrielle de ressources (DTR) Pour l’indicateur 1.1.2 : Au numérateur : nombre de foyers en couple allocataires de la prime d’activité, sans activité au trimestre précédent, et au sein desquels une femme a repris une activité Au dénominateur : nombre de foyers en couple et sans activité au trimestre précédent, et dont l’un des membres au moins a repris une activité. Au sein de l’ensemble des couples bénéficiaires du RSA qui reprennent une activité, ce sous-indicateur mesure ainsi la proportion de ceux où une femme a repris une activité. Les modalités de calcul de ces données sont les mêmes que pour l’indicateur 1.1.1. Pour l’indicateur 1.1.3 : Au dénominateur : nombre de travailleurs (allocataires, conjoints, enfants à charge : toutes personnes couvertes confondues) couverts par la prime d’activité en T-1 Au numérateur : parmi eux, nombre de ceux qui sont toujours travailleurs connus en T (qu’ils soient encore bénéficiaires de la prime d’activité ou non) Source des données : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 25 -->
 
 ### INDICATEUR 1.2 Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié
 
@@ -624,7 +605,6 @@ L’indicateur mesure, au sein des foyers bénéficiaires de la prime d’activi
 Commentaires techniques Mode de calcul : La méthode de calcul de cet indicateur tient compte d’une moyenne sur quatre trimestres. La méthode de calcul de cet indicateur tient compte d’une moyenne sur quatre trimestres. Les calculs des indicateurs de l’année 2016 sont réalisés dans les limites des données disponibles. La méthode de calcul a été revue en 2018 pour afficher la part des jeunes adultes bénéficiant de la prime parmi l’ensemble des bénéficiaires de la prime (et non plus parmi les jeunes adultes comme jusqu’alors). Numérateur : nombre de bénéficiaires (responsables de dossiers et conjoints) de 18-24 ans en emploi. Dénominateur : ·          en 2017 : nombre de personnes couvertes de 18-24 ans en emploi (responsables de dossiers, conjoints et enfants), ·          à partir de 2018 : nombre de personnes couvertes en emploi appartenant à un foyer bénéficiaire de la PA, pour l’ensemble de la France. Source des données : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 1.4 Taux de sortie de la prime d'activité pour dépassement de ressources
 
@@ -669,7 +649,6 @@ Les taux de reprise d’activité en 2016 n’ont pas pu être calculés pour le
 Cependant, la part des foyers allocataires du RSA sans emploi dont au moins l’un des membres reprend une activité et accède à la prime d’activité (indicateur 1.1.1) est stagnant. Après une légère hausse entre 2015 et 2016 de 7 % à 8,5 %, ce taux se stabilise à 8,4 %, en dessous de la cible fixée pour 2018 à 9,5 %.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 27 -->
 
 Le second sous-indicateur permet de mesurer la part des foyers allocataires du RSA sans emploi dont au moins l’un des membres reprenant une activité est une femme. Pour l’année 2018, ce taux s’élève à 30,2 % qui reste en-deçà de la prévision 2018, fixée à 31 %. L’incitation à l’activité des femmes créée par le versement d’une bonification individuelle à la prime d’activité lorsque le bénéficiaire a un montant de revenu d’activité supérieur à 0,5 SMIC reste donc à confirmer.
 
@@ -708,7 +687,6 @@ L’indicateur 1.4 permet d’indiquer si la prime d’activé atteint l’objec
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -746,7 +724,6 @@ Mode de calcul : total du budget des services mandataires / nombre de points des
 S’agissant du coût moyen des mesures de protection exercées par les services tutélaires, il faut noter que la valeur du point service s’établit à 13,87, en diminution de 1,37% par rapport à 2017 (14,06), en raison d’une évolution des budgets des services moins importante que l’évolution du nombre de points.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 29 -->
 
 Les résultats de ces indicateurs montrent la poursuite de la politique de convergence tarifaire :
 
@@ -757,7 +734,6 @@ Les résultats de ces indicateurs montrent la poursuite de la politique de conve
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -790,7 +766,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 31 -->
 
 <!-- tableau id=p031-t256 pages=31 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -819,7 +794,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -872,7 +846,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -905,7 +878,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -942,7 +914,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 35 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -969,15 +940,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 35 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p036-t500 pages=36-37 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
@@ -995,15 +963,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 37 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1046,7 +1011,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 39 -->
 
 <!-- tableau id=p039-t151 pages=39 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1082,7 +1046,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Il est à noter que 11,3 M€ en AE et 10,8 M€ en CP ont été imputés par erreur sur la catégorie 32 « Subvention pour charge de service public » et correspondent en réalité à des dépenses de fonctionnement (5 M€ en AE et 4,5 M€ en CP) et à des dépenses d’intervention (6,3 M€ en AE et en CP).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1118,7 +1081,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1165,7 +1127,6 @@ En 2018, les crédits d’intervention consommés sur cette action s’élèvent
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### PRIME D’ACTIVITÉ
 
@@ -1196,7 +1157,6 @@ Par mesure de solidarité à l’égard des ménages les plus modestes, le verse
 Le montant des dépenses liées au RSA jeune actifs d’élève à 5 238 000 €. Ces dépenses correspondent à la composante « socle » du « RSA jeunes actifs ». Des frais de gestion sont versés aux caisses de sécurité sociale, pour un montant de 102 706 €. Il est à noter que ces frais de gestion ont été comptabilisés par erreur en transfert aux ménages correspondent en réalité à un transfert aux autres collectivités. Enfin, selon la CNAF, cette prestation bénéficie à environ 700 foyers.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 43 -->
 
 ### Le Fonds d’appui aux politiques d’insertion
 
@@ -1230,7 +1190,6 @@ Les crédits de l’action 13 soutiennent les pratiques innovantes dans le champ
 Le montant des dépenses de fonctionnement s’élève pour 2018 à 291 065 €en AE et 98 676 € en CP. Le cabinet Eurogroup Consulting a finalisé des travaux d’appui à l'évaluation de l'expérimentation de la mise en place d’un référent de parcours. Cette expérimentation a été conduite dans quatre départements : Paris, Ariège, Pas-de-Calais, Bas-Rhin. Elle s’inscrit dans le cadre de l’appui à l’évaluation des politiques publiques et à la conception et la mise en œuvre de projet porté par le secrétariat général pour la modernisation de l’action publique. En 2018, 1 049 € en AE et 29 602 € en CP ont été consacrés à l’évaluation de l’expérimentation sur les personnes accompagnées, les travailleurs sociaux, et d’identifier les difficultés et les leviers pour le déploiement du référent de parcours. Sur la base de cette évaluation, il a été décidé une généralisation des référents de parcours dans le cadre de la stratégie de prévention et de lutte contre la pauvreté. Enfin, en vue de mieux préparer et accompagner la mise en œuvre des politiques décentralisées, un abonnement a été souscrit auprès d’Idéal connaissances SAS (19 800 € en AE et en CP), à destination des agents de la Direction générale de la cohésion sociale et des services déconcentrés, pour l’utilisation d’une plate-forme de services reliée aux collectivités territoriales et surtout aux conseils départementaux.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Le système d’information « aide alimentaire » : 49 274 € en AE et en CP
 
@@ -1260,7 +1219,6 @@ La DGCS a pour ambition d’organiser et mettre en œuvre progressivement une d�
 Le montant des dépenses d’intervention s’élève à 334 396 € en AE et 454 396 € en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 45 -->
 
 Référents parcours :  120 000 € en CP Des conventions ont été passées en 2017 avec les départements de l’Ariège, du Bas-Rhin et de Paris, qui s’ajoutent à la convention signée avec le Pas-de-Calais en 2016, correspondant à une consommation de crédits de 120 000 € en CP. Ces crédits ont permis de mettre en œuvre l’expérimentation portant sur le référent de parcours. A l’issue de la phase expérimentale, il a été décidé la généralisation de cette expérimentation dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté.
 
@@ -1275,7 +1233,6 @@ Création du site internet tuteurs familiaux de l’Association nationale des ce
 Centres ressources pour intervenants auprès des auteurs de violences sexuelles (CRIAVS)Occitanie (CHU) : 15 000 € en AE et en CP : Les CRIAVS ont été créés à partir de 2016. Ils sont composés d’équipes pluri-professionnelles et proposent différentes services et accompagnements auprès des professionnels en matière de formation, de recherche, de prévention, d’animation de réseau, d’espace expert et de documentation. Dans ce cadre, il a été élaboré une mallette composée de diverses fiches et documents pratiques, à partir d’un recensement d’outils de prévention existants et d’une dizaine de fiches créées par un groupe de travail regroupant un panel d’acteurs territoriaux avec le soutien financier notamment de l’agence régionale de santé d’Occitanie et du CHU de Montpellier. Cette mallette permet aux professionnels (enseignants, animateurs et éducateurs par exemple) au contact des enfants et adolescents d’aborder avec eux diverses thématiques : compétences psychosociales / respect et différence / relation et sexualité / du virtuel au réel / compréhension et respect de la loi. Le financement 2018 a permis de numériser la boîte à outils afin que cet outil puisse être porté au niveau national.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p046-t162 pages=46 -->
 - **Titre** : ACTION N° 14 Aide alimentaire
@@ -1322,7 +1279,6 @@ La consommation des crédits de fonctionnement en 2018 atteint 3 829 382 € en 
 - 584 833 € en AE : cela correspond à une opération engagée au titre des dépenses d’assistance technique du FEAD et visant à compenser FranceAgriMer pour le financement des contrôles sur place au sein des associations pour la campagne FEAD 2017. Cette opération a été financée à hauteur de 87 725 € en AE par des crédits nationaux et 497 108 € en AE par des crédits européens. Cette dépense a été imputé par erreur sur la catégorie « Subventions pour charges de service public.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 47 -->
 
 - Subventions pour charges de service public : 2 136 970 € en AE et en CP correspondent à la subvention pour charge de service public (SCSP) versée à FranceAgriMer pour la gestion du FEAD.
 
@@ -1368,7 +1324,6 @@ Les achats de denrées dans le cadre du FEAD sont réalisés par FranceAgriMer. 
 L’établissement FranceAgriMer verse également un forfait logistique aux associations du FEAD à hauteur de 5 % des dépenses d’achat de denrées et destiné à compenser les coûts supportés pour la gestion administrative, le transport et le stockage des denrées financées par le FEAD. La contribution nationale au titre des forfaits logistique est de 604 722 € en AE et en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Pour l’année 2018, le montant des crédits du FEAD pour l’achat de denrées et le forfait logistique aux associations s’élève à 84,7 M€ dont 72 M€ de contribution européenne.
 
@@ -1404,7 +1359,6 @@ Les crédits exécutés ont permis la mise en œuvre du stockage, du transport e
 La qualification en travail social recouvre des actions de développement des ressources pédagogiques nationales et d’appui au développement de l’emploi social, qui se déclinent au niveau national et au niveau régional, par l’intermédiaire des services déconcentrés. Le montant des crédits exécutés sur l’action 15 en 2018 s’élève à 5 728 233 € en AE et en CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 49 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1439,7 +1393,6 @@ Les dépenses d’intervention s’élèvent à 1 246 441 € en AE et 1 246 441
 Les crédits exécutés ont permis le financement de trois associations afin de mener des actions de soutien et de partenariat notamment auprès du réseau des établissements de formation. La principale association bénéficiant de ce soutien est l’Union nationale des associations de formation et de recherche en intervention sociale (UNAFORIS) qui bénéficie d’un soutien financier de 210 000 €. Grâce à ce financement, l’UNAFORIS a apporté sa contribution à plusieurs mesures prévues dans le cadre du plan d’action en faveur du travail social et du développement social, notamment sur la réingénierie de diplômes du travail social. L’association a, par ailleurs, contribué au développement d’actions de formation continue en lien avec les politiques publiques (protection de l’enfant, lutte contre les violences faites aux enfants, fonction de référent de parcours complexe, participation des personnes accompagnées à la pédagogie (formation de formateurs)) et poursuivi sa démarche d’amélioration de la qualité des formations dispensées par les établissements de formation adhérents.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Deux autres associations (l’association internationale pour la formation, la recherche et l’intervention sociale (AIFRIS) et l’association des chercheurs des organismes de formation et de l’intervention sociale (ACOFIS)) ont été soutenues pour un montant 5 000 € chacune, également sur des mesures en lien avec le plan d’actions en faveur du travail social et du développement social, comme le développement de la recherche en travail social. Enfin 184 572 € sont affectés à l’EHESP pour sa contribution à la certification du CAFDES.
 
@@ -1487,7 +1440,6 @@ Les dépenses inscrites en fonctionnement correspondent à des erreurs d’imput
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 51 -->
 
 Les dépenses au titre de la protection juridique des majeurs s’élèvent en 2018 à 646 967 007 € en AE et 646 955 889 € en CP en tenant compte du retraitement des erreurs d’imputation signalées supra. La légère baisse par rapport à 2017 est liée à la mise en œuvre de la réforme du barème de la participation des majeurs protégés entrée en vigueur le 1er septembre 2018 qui a permis un réajustement modéré de la couverture entre fonds publics et privés.
 
@@ -1520,7 +1472,6 @@ Le nombre de mesures confiées aux mandataires individuels progresse de 9 %. Cet
 - même si les textes ne précisent pas de critères dans l’affectation d’une mesure à un mandataire judiciaire, il s’avère que les mandataires individuels se voient confier une part importante de personnes âgées. Or, avec le vieillissement de la population, la part des personnes âgées dépendantes placées sous mesure de protection augmente également.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 S’agissant du dispositif d’information et de soutien aux tuteurs familiaux (ISTF), le montant des crédits alloués s’élève à 4 022 404 € en AE et en CP.
 
@@ -1557,7 +1508,6 @@ En 2018, 150 services financés ont mis en place cette information sur les terri
 Ces crédits comprennent des dépenses de contentieux, le financement de l’agence française de l’adoption ainsi que des dépenses d’ingénierie. Les dépenses de contentieux et de frais de justice se sont élevées en 2018 à 104 171 € en AE et en CP . Elles recouvrent principalement le paiement des honoraires d’avocats des pupilles de l’État, lorsqu’ils sont mis en cause dans une procédure juridictionnelle ou victimes d’infractions et parties civiles à une action pénale mais aussi, dans une moindre proportion, l’exécution des décisions de justice correspondant aux frais de justice ou frais irrépétibles prévus à l’article L.761-1 du code de justice administrative. L’agence française de l’adoption (AFA), opérateur de l’État, a bénéficié d’une subvention pour charge de service public à hauteur de 2 282 288 € en AE et en CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 53 -->
 
 Enfin, les crédits d’ingénierie représentent 294 373 € en AE et 361 082 € en CP répartis comme suit :
 
@@ -1599,7 +1549,6 @@ Au niveau central, 148 072 525 € en AE et 148 080 525 € en CP ont permis de 
 - L’observatoire national de la protection de l’enfance (ONPE) (nouvelle appellation de l’observatoire national de l’enfance en danger (ONED), à la suite de la loi n°2016-297 du 14 mars 2016 relative à la protection de l’enfant), dont l’objectif est d’améliorer les connaissances en matière de protection de l’enfance (recensement des pratiques de prévention et de dépistage, recueil et analyse des données et des études concernant la protection de l’enfance…etc.) ainsi que la connaissance des phénomènes de mise en danger des mineurs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le GIPED a reçu une dotation de 2,1 M€ en AE et en CP . Les subventions aux associations œuvrant sur le plan national versées par le ministère ont représenté une dépense de 0,8M€ en AE et en CP et permis le soutien de 44 associations œuvrant dans les domaines suivants : les services aux familles, la médiation familiale, la protection de l’enfance, l’adoption, la jeunesse et la lutte contre les dérives sectaires.
 
@@ -1612,7 +1561,6 @@ La loi n°2016-297 du 14 mars 2016 relative à la protection de l’enfant a pé
 Au niveau local, les crédits de l’action 17 ont permis de financer pour l’essentiel, les points d’accueil et d’écoute des jeunes (PAEJ) à hauteur de 4,8 M€ en AE et en CP, soit 3% des dépenses totales de l’action 17 et de solder une convention passée avec un conseil conjugal et familial, avant le rattachement du dispositif au programme 137, pour un montant de 17 887 € en CP. 9 K€ ont été consacrés au soutien d’autres actions locales. L’exécution des dépenses locales s’élèvent ainsi à un total de 4 822 545 € en AE et 4 840 432 € en CP. Les points accueil écoute jeunes (PAEJ) sont des lieux de proximité, inconditionnels et réactifs qui permettent de maintenir une réponse inconditionnelle, immédiate et de proximité aux besoins des jeunes vulnérables âgés de 12 à 25 ans et de leur entourage. Ils ont pour objectif de prévenir les situations à risques pour éviter les décrochages et les ruptures des adolescents et jeunes adultes, de rétablir le dialogue et restaurer des liens de confiance entre ces jeunes et leur famille, les adultes, les institutions et la société dans son ensemble et participer à leur « mieux être ». Situés au carrefour des récents enjeux sociaux et de santé pour les jeunes, les PAEJ sont des maillons essentiels de la chaîne préventive entre repérage et accompagnement vers la prise en charge. Le public des PAEJ ne se limite pas aux jeunes (12-26 ans) : les personnes accueillies peuvent aussi être des membres de leurs familles, de leur entourage ou de professionnels. Afin de réaffirmer les missions socles des PAEJ et donner une nouvelle impulsion à ce dispositif de proximité, le cahier des charges des PAEJ a été rénové. Il vise le renforcement des modes d’intervention et d’organisation des PAEJ en fixant des plages minimums d’accueil inconditionnel par semaine et un nombre minimum de trois équivalents temps plein (ETP) par PAEJ. La gouvernance de ce dispositif est également rénovée tant au niveau national qu’au niveau régional et départemental.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 55 -->
 
 <!-- tableau id=p055-t162 pages=55 -->
 - **Titre** : ACTION N° 18 Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)
@@ -1648,7 +1596,6 @@ La convention de gestion a pu être signée en 2018. Les dépenses de fonctionne
 Le montant des crédits consommés correspond aux prestations versées aux bénéficiaires de l’aide, au titre de l’année 2018 ou 2017.En 2018, 24 dossiers ont été payés pour un montant de 90 374 €. La prestation compte 17 bénéficiaires au titre de l’année 2018 pour un montant de prestations correspondant de 76 024 €. Sept personnes étaient bénéficiaires au titre de l’année 2017.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale et protection des personnes Programme n° 304 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -1680,7 +1627,6 @@ Il est à noter que 11,3 M€ en AE et 10,8 M€ en CP ont été imputés par er
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes OPÉRATEURS Programme n° 304 57 -->
 
 <!-- tableau id=p057-t138 pages=57 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1705,7 +1651,6 @@ Schéma d’emplois 2018  en ETP 0 0
 La sous-exécution du plafond d’emplois résulte notamment de vacances de poste constatées tout au long de l’année à l’Agence française de l’adoption et du retard pris dans certains recrutements de personnels.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale et protection des personnes Programme n° 304 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1727,7 +1672,6 @@ L’AFA a pour mission d’informer, de conseiller et de servir d’intermédiai
 Un taux de mise en réserve réduit sur la part des dépenses de personnel inscrites au budget initial 2017 de l’Agence Française de l’Adoption a été appliqué à la subvention pour charge de service public qui lui a été versée. La réserve de précaution représentait ainsi, au total, 1,32 %,
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes OPÉRATEURS Programme n° 304 59 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -1786,7 +1730,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale et protection des personnes Programme n° 304 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1840,7 +1783,6 @@ Le solde budgétaire 2018 légèrement déficitaire s’explique notamment :
 S’agissant des recettes propres, l’écart entre le budget initial et le compte financier 2018 s’explique par une sur-évaluation des dépenses d’intermédiation (participation des familles à l’ensemble des frais engagés lors de la procédure d’adoption).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 Inclusion sociale et protection des personnes OPÉRATEURS Programme n° 304 61 -->
 
 <!-- tableau id=p061-t151 pages=61 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -1893,7 +1835,6 @@ S’agissant des recettes propres, l’écart entre le budget initial et le comp
 La sous-consommation s’explique par plusieurs vacances de poste et le retard pris sur le recrutement de deux personnels.
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 157 -->
 
 # Handicap et dépendance
 
@@ -1909,7 +1850,6 @@ La sous-consommation s’explique par plusieurs vacances de poste et le retard p
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1930,7 +1870,6 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 - Une attention particulière sera apportée à la qualité de vie des aidants familiaux, notamment s’agissant de leurs conditions de travail. Un nouveau comité interministériel s’est tenu le 25 octobre 2018. Il a permis de dresser un bilan des réalisations et de mobiliser l’ensemble des ministères sur la mise en œuvre de mesures de simplification en faveur des droits des personnes handicapées afin de lutter contre les ruptures de parcours. Le Comité Interministériel du Handicap a aussi permis de réaffirmer le cap du Gouvernement : changer le quotidien des personnes en situation de handicap. Ce travail s’est appuyé sur les propositions du rapport « Plus simple la vie » du député Adrien Taquet et du conseiller économique, social et environnemental Jean-François Serres.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Handicap et dépendance Programme n° 157 65 -->
 
 A côté des deux chantiers-phares, l’école et l’emploi, dix nouvelles mesures vont faciliter la vie des personnes notamment l’attribution à vie des principaux droits aux personnes dont le handicap n’est pas susceptible d’évoluer favorablement : l’allocation aux adultes handicapés, la reconnaissance de qualité de travailleur handicapé, la carte mobilité inclusion. Pour mieux accompagner les personnes avec autisme, une « Stratégie nationale pour l’autisme, au sein des troubles du neuro-développement 2018-2022 », prenant la suite du 3ème plan autisme, a été présentée le 6 avril 2018 par le Premier ministre. Dotée d’un budget global de 342 M€, elle s’inscrit dans le cadre de la stratégie de transformation de l’offre médico-sociale avec l’objectif de développer davantage de services médico-sociaux et de solutions innovantes s’articulant avec la scolarisation, l’habitat ou l’emploi en milieu ordinaire. Pour les enfants et adolescents, comme pour les adultes, la totalité des mesures proposées sont inclusives. La feuille de route « Grand âge et autonomie » présentée le 30 mai 2018 vise à renforcer la prévention de la perte d’autonomie et à améliorer la qualité des soins et de l’accompagnement des personnes âgées dépendantes vivant à domicile ou en établissements. Un débat et une concertation associant l’ensemble des acteurs et des citoyens se sont tenus à l’automne 2018, afin de préparer le projet de loi annoncé par le président de la République sur  la dépendance qui interviendra en complément de la loi d’orientation et de programmation relative à l’adaptation de la société au vieillissement (ASV) du 28 décembre 2015. S’agissant du handicap comme de la dépendance, la politique menée s’appuie sur de nombreux acteurs au plan interministériel, plusieurs organismes sociaux, les collectivités territoriales et les acteurs associatifs et institutionnels dont le rôle est particulièrement important. Ainsi, les établissements et services accueillant des personnes âgées et des personnes handicapées sont financés sur les crédits de l’objectif national de dépenses d’assurance maladie (ONDAM), dans sa composante médico-sociale, abondés par la Caisse nationale de solidarité pour l’autonomie (CNSA). Le recours à cet opérateur permet de rassembler  les moyens mobilisables pour prendre en charge la perte d’autonomie liée au handicap ou à l’âge, veiller à l’égalité de traitement sur le territoire, et développer la prévention et l’anticipation du risque dépendance. Les dépenses publiques en ces domaines sont donc principalement retracées par la loi de financement de la sécurité sociale. Les collectivités territoriales, en premier lieu les conseils départementaux dont le rôle a été réaffirmé par la loi ASV en tant que chef de file de la politique gérontologique, sont également fortement mobilisées pour répondre aux différents besoins de ces personnes, en fonction de leur âge, de leur degré de handicap ou de perte d’autonomie, de la nature de leurs restrictions en matière de participation à la vie sociale. C’est pourquoi la palette de réponses doit être diversifiée en renforçant les solidarités locales pour une adaptation au plus près des besoins. Au total, l’État, l’assurance maladie, la CNSA et les collectivités territoriales mobilisent des moyens financiers considérables pour apporter à nos concitoyens les plus fragiles toute l’aide nécessaire à leur autonomie. Les dépenses de protection sociale liées à la compensation de la perte d’autonomie des personnes âgées et handicapées (hors dépenses de santé) se sont élevées à près de 63,2 milliards d’euros (Md€) en 2016, dont environ 22,8 Md€ en faveur des personnes âgées et 40,4 Md€ pour les personnes handicapées (source : chiffres clés CNSA 2018).
 
@@ -1939,7 +1878,6 @@ A côté des deux chantiers-phares, l’école et l’emploi, dix nouvelles mesu
 Les crédits du programme 157 « Handicap et dépendance » contribuent très majoritairement au soutien du revenu des personnes handicapées par le financement de l’allocation aux adultes handicapés (AAH), qui représentent 86 % des dépenses du programme. La revalorisation de l’AAH, destinée à lutter contre la pauvreté  des personnes auxquelles leur handicap interdit ou limite fortement l’accès au travail, constitue un engagement présidentiel majeur  mis en œuvre dès 2018.  Une revalorisation exceptionnelle de l’allocation a en effet complétée la revalorisation légale d’avril, indexée sur l'inflation constatée, et portée alors le montant mensuel versé pour une allocation à taux plein à 860 € en novembre 2018, soit un gain de 41 € mensuel pour les allocataires. Une deuxième revalorisation exceptionnelle sera mise en œuvre pour porter le montant mensuel de l’AAH à taux plein à 900 € à fin 2019. Il s’agit d’une hausse sans précédent, qui représente un effort de plus de 40 M€ en 2018 et 500 M€ en 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Parallèlement aux revalorisations exceptionnelles de cette prestation, le rapprochement des règles de prise en compte de la situation familiale des bénéficiaires de l’AAH avec celles applicables aux bénéficiaires d’autres minima, au regard des disparités de traitement, mises en lumière tant par le rapport Sirugue de 2016 relatif à la réforme des minima sociaux que par l’enquête de la Cour des comptes sur les prestations monétaires aux ménages modestes, se poursuivra, comme annoncé dans le cadre du comité interministériel du handicap de septembre 2017. Enfin, les dispositifs de soutien complémentaire aux bénéficiaires de l’AAH, le complément de ressources et la majoration pour la vie autonome, seront fusionnés en un seul. Une mesure transitoire permettra  de préserver la situation des allocataires actuels. Le programme finance également l’ « aide au poste » versée par l'État aux établissements et services d’aide par le travail (ESAT), au titre de la garantie de rémunération des travailleurs handicapés (GRTH). Cette aide bénéficie à quelque 120 000 personnes employées en ESAT. Le programme 157 retrace en outre les dépenses liées à l’allocation supplémentaire d’invalidité (ASI), qui vise à garantir un minimum de ressources aux bénéficiaires d’une pension d’invalidité ou d’un avantage vieillesse s’ils sont atteints d’une invalidité générale réduisant leur capacité de travail ou de gain d’au moins deux tiers. Enfin, les crédits dédiés à l’emploi accompagné ont été augmentés de 40 % (+2 millions d’euros) afin de mettre en œuvre les mesures s’inscrivant dans le cadre de la stratégie nationale pour l’autisme, notamment son axe 4 « Promouvoir l’inclusion sociale des adultes » qui prescrit l’amélioration de l’insertion et du maintien en emploi en milieu ordinaire des personnes handicapées souffrant de troubles autistique et ce quel que soit leur lieu de résidence. A la fin de l’année 2018, on dénombrait près de 1 000 personnes accompagnées dans l’emploi ordinaire.
 
@@ -1948,7 +1886,6 @@ Parallèlement aux revalorisations exceptionnelles de cette prestation, le rappr
 La politique mise en place par l’État pour lutter contre ce phénomène vise à protéger les personnes vulnérables en raison de leur âge ou de leur handicap en facilitant le signalement des faits de maltraitance et en renforçant les contrôles opérés au sein des établissements sociaux ou médico-sociaux. Elle cherche également à prévenir et à repérer les risques de maltraitance en accompagnant les institutions et les professionnels dans la mise en œuvre d’une politique active de bientraitance. Le programme finance un numéro national unique d’accueil téléphonique et de traitement des appels : le 3977, mis en place en 2008. Cette plate-forme nationale (premier accueil téléphonique) est relayée par un réseau de proximité constitué d’antennes chargées de l’analyse des signalements et du suivi des situations en relation, le cas échéant, avec les autorités administratives locales (services de l’État et du conseil départemental), voire judiciaires. Un système d’information spécifique permet d’assurer un suivi du traitement de la situation entre les écoutants de la plate-forme nationale et les équipes des centres de proximité. Il permet également d’établir une analyse statistique quantitative et qualitative annuelle des situations ainsi révélées. La gouvernance de ce dispositif a été progressivement renforcée avec la création de la « Fédération 3977 contre la maltraitance » en février 2014. Il importe  de poursuivre l’accompagnement de la Fédération pour optimiser la cohérence et l’efficacité du dispositif, d’améliorer l’articulation entre le niveau national (plate-forme et équipe nationales) et le niveau local (réseau de proximité) et de renforcer les relations des antennes avec les autorités administratives et les acteurs locaux. Par ailleurs, une nouvelle organisation a été mise en place depuis le second semestre 2017 afin de couvrir l’ensemble des départements et assurer une offre d’écoute et d’accompagnement à tous les appelants, y compris pour ceux relevant de départements sans centre local ou dont le centre local peut s’avérer en difficulté passagère. Pour aller au-delà du dispositif de signalement, la ministre des solidarités et de la santé et la secrétaire d’État auprès du Premier ministre chargée des personnes handicapées ont installé le 19 février la Commission de promotion de la bientraitance et de lutte contre la maltraitance, conjointe entre le Haut Conseil de la famille, de l’enfance et de l’âge (HCFEA) et le Conseil national consultatif des personnes handicapées (CNCPH). Cette commission, présidée par Monsieur Denis Piveteau, conseiller d’État, est composée, outre des membres désignés par le HCFEA et le CNCPH, de personnes qualifiées (experts) et de représentants de tous les secteurs concernés notamment des ministères des solidarité et de la santé, de la justice, de l’intérieur et des personnes handicapées, des agences régionales de santé, des conseils départementaux.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Handicap et dépendance Programme n° 157 67 -->
 
 Prévue par la loi d’adaptation de la société au vieillissement, cette commission est chargée de faire des propositions sur le risque de maltraitance dans tous les lieux de vie, que ce soit à domicile ou en établissement. Elle doit permettre d’améliorer la connaissance du phénomène, de faciliter le repérage, le signalement et le traitement de situations de maltraitance, et de promouvoir la bientraitance et l’accompagnement des acteurs dans le quotidien. Elle proposera notamment une définition commune de la bientraitance, et  les mesures pour l’inscrire dans une prise en compte de qualité des personnes vulnérables.
 
@@ -1977,7 +1914,6 @@ Au titre du pilotage, le programme « Handicap et dépendance » finance notamme
 INDICATEUR 4.1 Taux d’appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2016,7 +1952,6 @@ Commentaires techniques
 Sous-indicateur 1.2.1 Le terme renouvellement correspond aux droits accordés à l’expiration de la période pendant laquelle le précédent droit avait été octroyé alors que la révision intervient en cours de droits à la demande de l’intéressé, de l’organisme débiteur ou du préfet de département en cas de modification de l’incapacité du bénéficiaire.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 69 -->
 
 Selon les données de la CNSA, ce taux correspond au nombre d’accords après une demande de révision ou de renouvellement d’AAH-2 (c’est-à-dire pour les personnes qui présentent un taux d’incapacité permanente égal ou supérieur à 50% et inférieur à 80% et une restriction substantielle et durable pour l’accès à l’emploi (RSDAE)) rapporté au nombre total de décisions (favorables ou défavorables) d’AAH-2 rendues suite à une demande de révision ou de renouvellement de droits à l’AAH-2. Cet indicateur permet de mesurer, parmi les demandes de renouvellement ou de révision déposées par des personnes allocataires de l’AAH-2, le nombre qui a donné lieu, en 2018, à un accord de la même nature d’AAH. Il détermine donc la fréquence avec laquelle les droits à l’AAH-2 sont maintenus après une demande de renouvellement ou de révision. Toutefois, ce sous-indicateur est  supprimé puisque les données nécessaires pour le renseigner ne correspondent pas aux données disponibles en MDPH. De plus, son évolution à la hausse ou à la baisse ne renseigne pas sur la qualité du service rendu au bénéficiaire ni à l'efficience de la dépense publique. Sous-indicateur 1.2.2 Ce sous indicateur est supprimé car la collecte des données auprès des DRJSCS via les Tribunaux du Contentieux de l’Invalidité (TCI) est très parcellaire. Sous-indicateur 1.2.3 Source des données: enquête annuelle de la CNSA auprès des MDPH. Mode de calcul : application de la formule de l’écart type. Pour le PAP 2019, la borne haute de 59 ans passe à 62 ans sur la population de référence de ce sous-indicateur.
 
@@ -2033,7 +1968,6 @@ Sous-indicateur 1.2.4 Source des données: enquête annuelle de la CNSA auprès 
 Pour atteindre les cibles et réduire les disparités d’attribution de l’AAH, le pilotage renforcé de l’allocation continue d’être mis en place. Ainsi, un réseau de référents AAH en DDCS-PP, a été mobilisé tout au long de l’année 2018 afin de siéger en CDAPH et d’assurer la juste attribution du droit et la réduction des inégalités territoriales. Avec  le concours de la CNSA, la DGCS met également en place des outils d’aide à la décision à destination des MDPH, notamment sur la notion de RSDAE complexe et composite de restriction substantielle et durable pour l'accès à l'emploi (RSDAE) . Outre, le décret n° 2011-974 du 16 août 2011 relatif à l'attribution de l'allocation aux adultes handicapés aux personnes handicapées subissant une restriction substantielle et durable pour l'accès à l'emploi et à certaines modalités d'attribution de cette allocation et sa circulaire d’application, un guide pratique sur l’attribution de la prestation a été publié et largement diffusé en 2017 à l’ensemble des acteurs impliqués dans le processus de décision. Ce guide doit faciliter l’interprétation de la notion de restriction substantielle et durable pour l’accès à l’emploi (RSDAE) en rappelant les grands principes juridiques régissant l’allocation, en proposant un raisonnement structuré à adopter, en exposant des cas problématiques rencontrés régulièrement par les MDPH et en proposant des outils d’aide à la décision (arbre de décision).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Enfin, le tableau de bord Siperf-AAH, qui retrace l’évolution du nombre de bénéficiaires de la prestation et le montant des dépenses de l’AAH a été enrichi des données relatives aux MDPH ou au contexte socio-économique de l’attribution de la prestation nationalement, par région et par département. Ce système d’informations, mis à jour fin 2018, offre une vision affinée de l’attribution de l’AAH sur le territoire. L’écart type des taux départementaux des accords sur première demande d’allocation aux adultes handicapés (AAH) est de 1,7 pour 1000 habitants de 20 à 59 ans en 2018 (sur 88 MDPH ayant répondu). Sur l’échantillon des 82 MDPH pour lesquelles l’information est disponible à la fois en 2017 et en 2018, il y a une légère diminution des écarts entre 2017 et 2018, cet écart type passant de 1,8 à 1,7. L’écart type des taux départementaux des accords sur décision de renouvellement d’allocation d’adulte handicapé (AAH) est de 2,8 pour 1000 habitants de 20 à 59 ans en 2018 (toujours sur 88 MDPH ayant répondu). Sur ce même échantillon de 82 MDPH ayant répondu en 2017 et 2018, on observe également une légère diminution des écarts entre les départements, l’écart type passant de 3 à 2,8. La réalisation est donc inférieure à la prévision actualisée en 2018 de 3 pour 1000 habitants de 20 à 59 ans.
 
@@ -2065,7 +1999,6 @@ Lors de la dernière conférence de performance permettant de faire évoluer les
 La cible pour 2017 intégrait une montée en charge progressive du nombre de travailleurs handicapés en ESAT qui bénéficient d’une action de formation professionnelle. La réalisation 2018 n’a pas pu être mesurée compte tenu de l’évolution actuelle du mode de collecte de cette donnée. En 2017, près d’un quart des travailleurs handicapés ont bénéficié d’une action de formation financée par un OPCA conventionné avec l’État, soit une proportion jamais atteinte jusqu’à présent.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 71 -->
 
 Cette progression est en ligne avec les orientations définies lors du CIH du 20 septembre 2017 sur l’accompagnement du secteur protégé sur la formation professionnelle de leurs travailleurs. Elle va s’appuyer sur les deux conventions 2017-2021 conclues avec UNIFAF (pour les ESAT associatifs) et l’ANFH (pour les ESAT publics). Ces conventions visent tout particulièrement à renforcer la qualité de la démarche de formation (efficience de l’offre, meilleure définition des besoins, accès plus équitable dans les territoires). Par ailleurs, elles définissent des priorités nationales qui visent  à faciliter les passerelles avec le milieu ordinaire de travail, en particulier par la reconnaissance et la validation des acquis de l’expérience et les bilans de compétences. La collecte des OPCA est en progression constante  en raison  d’une augmentation du nombre des ESAT  cotisants. Elle est de nature à permettre l’accompagnement de la montée en charge du nombre de bénéficiaires d’actions de formation et de faire face aux actions dont le coût par travailleur est élevé (VAE, bilan de compétences).
 
@@ -2096,7 +2029,6 @@ Sous-indicateur 3.1.1
 Ce sous-indicateur est supprimé car il n’est plus pertinent pour évaluer les politiques publiques menées en faveur de l’insertion professionnelle des personnes en situations de handicap. Sous-indicateur 3.1.2 Source des données : CNAF, fichier BENETRIM et CCMSA (SIPERF) Mode de calcul : allocataires de l'AAH percevant des ressources d'activité professionnelle propres en milieu protégé / allocataires de l'AAH de moins de 62 ans. Ce sous-indicateur correspond au nombre de bénéficiaires de l’AAH qui exercent une activité à caractère professionnel en milieu protégé (ESAT). Sous-indicateur 3.1.3 Source des données : CNAF, fichier BENETRIM et CCMSA (SIPERF). Mode de calcul : allocataires de l'AAH percevant des ressources d'activité professionnelle propres en milieu ordinaire / allocataires de l'AAH de moins de 62 ans. Ce sous-indicateur correspond au nombre de bénéficiaires de l’AAH qui exercent une activité à caractère professionnel en milieu ordinaire.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2117,7 +2049,6 @@ Après une baisse continue observée depuis 2015, il a été proposé de rehauss
 De plus, la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a créé le cadre propice à plusieurs expérimentations en entreprises adaptées visant à favoriser l’emploi et le maintien en emploi des personnes en situation de handicap en milieu ordinaire de travail. Une expérimentation a ainsi été mise en place afin de créer des contrats de travail à durée déterminée dit « tremplin » pour les personnes en situation de handicap particulièrement éloignées de l’emploi, tels que les bénéficiaires de l’AAH, visant à favoriser leur insertion pérenne vers le milieu ordinaire de travail.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 73 -->
 
 S’agissant de la part des allocataires de l’AAH percevant une rémunération d’activité en milieu protégé, après une légère baisse entre 2016 et 2017 - qui s’expliquait par la progression du nombre de bénéficiaires de l’AAH à mettre au regard du moratoire sur les créations de places en ESAT – le pourcentage a légèrement augmenté, passant de 9,2% en 2017 à 9,6% en 2018.
 
@@ -2148,12 +2079,10 @@ Source des données : Système d’information du dispositif national d’écout
 Sur la base de calcul des années précédentes, la plateforme nationale 3977 a reçu 18 645 appels en 2018, dont 13 960 ont été répondus par les écoutants, soit un taux d’appels traités de 75%, en progression au regard de l’année 2017. En prévision de son rapport d’activité 2018, la Fédération 3977 a procédé à une analyse plus approfondie des appels « non répondus » pour mesurer le volume d’appels effectivement « perdus ». Cette analyse a ainsi mis en évidence que ces 18 645 appels reçus correspondaient à 11 056 numéros appelant différents, dont au final seuls 846 (7,7%) n’ont effectivement pas obtenu de réponse, même après avoir renouvelé leur appel. Ainsi, ce sont au final 10 210 appelants qui ont pu être pris en ligne, dès le premier appel ou après un renouvellement d’appel, soit un taux de réponse par appelant de 92,4%. Cela permet de constater que le pourcentage d’appels réellement perdu est très faible, les appelants « manqués » ayant le plus souvent renouvelé leur appel lorsqu’ils n’avaient pas été pris en ligne lors du premier appel.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Au regard de ces nouveaux éléments d’analyse, il est proposé de retenir dorénavant le taux de réponse par numéro et non plus par nombre d’appels reçus (plusieurs appels possibles pour un même appelant). Par ailleurs, depuis plusieurs années, la Fédération indique que le nombre total d’appels reçus au 3977 prend en compte aussi bien les appels spécifiquement dédiés au 3977 que les erreurs de numéro ou les appels raccrochés sans que la personne ne parle. Aussi, à partir de cette année, il a été demandé à ce que soient plus clairement isolés, parmi l’ensemble des appels reçus et répondus par le numéro 3977, ceux relevant d’erreurs de numéro ou d’appels fantaisistes de ceux relevant réellement du dispositif. Il apparaît en particulier que le numéro 3977 est source d’assez nombreux appels correspondant à des erreurs de numéro, par exemple le 3979 (Cdiscount), le 3949 (Pôle emploi), le 3975 (Mairie de Paris), ou encore le 3477 (BNP). Ces appels non destinés au 3977 ont représenté 32 % des appels en 2018.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 75 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2192,7 +2121,6 @@ Au regard de ces nouveaux éléments d’analyse, il est proposé de retenir dor
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2227,7 +2155,6 @@ Au regard de ces nouveaux éléments d’analyse, il est proposé de retenir dor
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 77 -->
 
 <!-- tableau id=p077-t237 pages=77 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2260,7 +2187,6 @@ Au regard de ces nouveaux éléments d’analyse, il est proposé de retenir dor
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2306,7 +2232,6 @@ Au regard de ces nouveaux éléments d’analyse, il est proposé de retenir dor
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 79 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2340,15 +2265,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 81 -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 79 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 81 -->
 
 <!-- tableau id=p081-t472 pages=81-82 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -2364,15 +2286,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 81 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p082-t294 pages=82-83 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (7)
@@ -2391,10 +2310,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 83 -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2447,7 +2364,6 @@ Il a été procédé à la suppression du fonds de concours « Employabilité »
 La réserve de précaution initiale représentait 3 % du montant total des crédits votés en LFI.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 85 -->
 
 <!-- tableau id=p085-t178 pages=85 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2467,7 +2383,6 @@ La réserve de précaution initiale représentait 3 % du montant total des créd
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p086-t161 pages=86 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2503,7 +2418,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 87 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2545,7 +2459,6 @@ Les frais de gestion de 851 198 € en AE = CP sont comptabilisés par erreur d�
 Les crédits de l’action 12 financent très majoritairement l’allocation aux adultes handicapés. L’AAH est une allocation différentielle, régie par les articles L. 821-1 et suivants du code de la sécurité sociale, destinée à garantir un revenu  de subsistance sous conditions de ressources et d’incapacité du fait d’un handicap. L’AAH se décompose en deux sous-régimes en fonction du taux d’incapacité :
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - l’AAH perçue au titre de l’article L. 821-1 du code de la sécurité sociale (« AAH L.821-1 »), pour les personnes dont le taux d’incapacité est supérieur à 80 % et pour lesquelles l’AAH est versée en fonction de la seule condition de ressources ;
 
@@ -2560,7 +2473,6 @@ La croissance des dépenses d’AAH hors compléments s’élève selon la  CNAF
 Le nombre de bénéficiaires, au 31 décembre 2018, est estimé par la DREES en octobre 2018 à 1 200 100. On comptait 1 145 712 allocataires au 30 septembre 2018 contre 1 117 239 allocataires 12 mois plus tôt (source CNAF/CCMSA). L’évolution du nombre de bénéficiaires de l’AAH est particulièrement dynamique avec une progression de 3,2% entre juin 2016 et juin 2017 puis de 3,1% entre juin 2017 et juin 2018. Plus précisément, cette évolution générale masque une quasi stabilité depuis 2014 du nombre d’allocataires de l’AAH L.821-1 (personnes présentant un taux d’incapacité permanente égal ou supérieur à 80 %) et une plus forte augmentation du nombre d’allocataires bénéficiant de l’AAH L.821-2 (personnes présentant un taux d’incapacité permanente compris entre  50 % et 80 % avec reconnaissance d’une restriction substantielle et durable d’accès à l’emploi (RSDAE)).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 89 -->
 
 <!-- tableau id=p089-t127 pages=89 -->
 |  | Évolution du nombre de bénéficiaires entre les mois de juin › 2013 et 2014 | Évolution du nombre de bénéficiaires entre les mois de juin › 2014 et 2015 | Évolution du nombre de bénéficiaires entre les mois de juin › 2015 et 2016 | Évolution du nombre de bénéficiaires entre les mois de juin › 2016 et 2017 | Évolution du nombre de bénéficiaires entre les mois de juin › 2017 et 2018 |
@@ -2594,7 +2506,6 @@ L’analyse de la répartition territoriale des bénéficiaires montre que l’a
 La reconnaissance du droit à l’AAH par les maisons départementales des personnes handicapées (MDPH) répond à deux impératifs : (i) l’attribution du juste droit et (ii) l’égalité de traitement des personnes en situation de handicap dans les territoires. Une expérimentation sur le pilotage renforcé de l’allocation a débuté en 2010. Elle a été généralisée à l’ensemble des MDPH en 2012.  Concrètement, différentes actions ont été mises en place pour harmoniser les modalités d’attribution de la prestation. Dans un premier temps, des textes d’application à destination des équipes techniques ont été publiés : le décret n° 2011-974 du 16 août 2011 relatif à l’attribution de l’AAH aux personnes handicapées subissant une restriction substantielle et durable pour l’accès à l’emploi (RSDAE) et la circulaire précisant la mise en œuvre du décret. . Dans un second temps, des outils d’aide à la décision et d’accompagnement à disposition des services déconcentrés de l’État siégeant en commissions des droits et de l’autonomie des personnes handicapées (CDAPH) et de l’ensemble des acteurs concernés ont également été élaborés. Un « arbre de décision », a  été mis à disposition des services en
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 MDPH lui-même repris au sein d’un guide pratique relatif aux cas complexes dans l’appréciation de la RSDAE qui a été diffusé en février 2017. Le ministère reste mobilisé sur l’animation du réseau des référents AAH et poursuit un travail d’harmonisation des pratiques des CDAPH, en lien avec les  services déconcentrés et la CNSA. A cet égard, un questionnaire relatif aux pratiques d’attribution de l’AAH est diffusé chaque année aux référents régionaux et départementaux de l’AAH afin de disposer d’informations actualisées pour chaque territoire. Enfin, le tableau de bord Siperf-AAH, outil de suivi de l’évolution du montant des droits et des bénéficiaires de l’AAH à disposition des référents, a été mis à jour et déployé auprès des services déconcentrés de l’État fin 2018/début 2019. Il permettra  d’obtenir une vision affinée de l’attribution de l’AAH sur les territoires et de disposer de données  relatives au contexte socio-économique ou aux pratiques des MDPH. Ces outils doivent offrir une vision complète et affinée du pilotage de l’AAH par territoires. L’allocation supplémentaire d’invalidité (ASI) (245 M€)
 
@@ -2607,7 +2518,6 @@ L’allocation supplémentaire d’invalidité vise à compléter les ressources
 - 4 % dépendent des autres régimes, soit près de 10 168 bénéficiaires en moyenne (chiffres provisoires), contre 10 241 en 2017 soit une légère diminution de 0,7 %. Les dépenses des régimes autres que le régime général sont à la charge du Fonds spécial d'invalidité (FSI), dont la gestion financière est assurée par la Caisse des dépôts et consignations. La diversité des régimes concernés (régime social des indépendants - RSI, CCMSA, Établissement national des invalides de la marine - ENIM, etc.) rend difficile toute analyse fine de l’évolution des effectifs. Depuis plusieurs années, une diminution de la dépense est observée, s’expliquant principalement par l’amélioration relative des ressources des pensionnés d’invalidité. D’autres facteurs expliquaient également l’évolution de la dépense, tel que le départ à la retraite des classes d’âge importantes issues du « Baby-Boom ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 91 -->
 
 La dynamique à la baisse observée ces dernières années a cependant été ralentie par le relèvement de l’âge minimum légal de départ à la retraite qui a abouti à maintenir des cohortes de bénéficiaires plus longtemps dans le dispositif. L’aide au poste au titre de la garantie de rémunération des travailleurs handicapés - GRTH (1 367,82 M€ y.c. frais de gestion ASP) Les crédits de l’action 12 permettent le financement de l’aide au poste dans le cadre de la garantie de rémunération des travailleurs handicapés (GRTH), correspondant à la compensation partielle de la rémunération des travailleurs handicapés, des cotisations sociales afférentes et de la formation professionnelle continue et de la prévoyance, des personnes accueillies en ESAT. En complément de la part directement financée par l’ESAT qui doit être supérieure à 5 % du SMIC, l’aide au poste a vocation à permettre la compensation par l’État des charges supportées par les ESAT au titre de la rémunération, des cotisations sociales afférentes, du financement partiel de la formation professionnelle continue et de la prévoyance des travailleurs handicapés admis dans ces établissements et services, dans les conditions définies par les articles L. 243-4 et suivants du code de l’action sociale et des familles. La rémunération directement servie par les ESAT à partir de la valeur ajoutée dégagée sur le budget annexe de l’activité de production et de commercialisation (BAPC) est en moyenne égale à 10,27 % du SMIC au 31/12/2018 (source des données : extranet ESAT de l’ASP). L’aide au poste est versée aux ESAT par l’intermédiaire de l’Agence des services et de paiement (ASP). Les crédits 2018, d’un montant de 1 366,97 M€, correspondent au financement de la compensation servie pour la rémunération de l’ensemble des travailleurs handicapés orientés et accompagnés dans les 119 070 places d’ESAT autorisées (source Extranet ESAT). Ils prennent en compte les effets de la revalorisation du SMIC (+1,23%) ainsi que des variations des cotisations patronales (-1,8%).
 
@@ -2627,7 +2537,6 @@ L’action 13 « Pilotage du programme et animation des politiques inclusives »
 - la mobilisation des services déconcentrés (DRJSCS, DDCS/DDCSPP) et des agences régionales de santé (ARS), au sein desquels sont désignés des « correspondants bientraitance » et le développement des inspections et contrôles dans les établissements sociaux et médico-sociaux ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - la réalisation d’outils méthodologiques de gestion des risques ;
 
@@ -2671,7 +2580,6 @@ Les dépenses de fonctionnement autres que celles de personnel recouvre des frai
 Créés par la loi n° 2005-102 du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, les FDCH s’adressent aux bénéficiaires de la prestation de compensation du handicap (PCH) et visent à accorder des aides financières aux personnes handicapées pour leur permettre de faire face aux frais liés au handicap et pouvant rester à leur charge après déduction des prestations légales.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 93 -->
 
 Ils sont financés de manière volontaire par de nombreux acteurs intervenants dans le champ du handicap : État, Conseils départementaux, autres collectivités locales, organismes d’assurance maladie, caisses d’allocations familiales, l’association de gestion du fonds pour l'insertion des personnes handicapées (AGEFIPH), le fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
@@ -2694,7 +2602,6 @@ L’année 2017 a  constitué la phase de lancement de ces dispositifs avec la p
 En fonction des régions, certains publics ont été ciblés plus particulièrement dans le cadre des cahiers des charges établis pour la sélection des structures porteuses. Cependant, conformément au décret n°2016-1889 du 27 décembre 2016, les dispositifs d’emploi accompagné restent ouverts à tout type de public ayant une reconnaissance de travailleurs handicapés. L’entrée dans un dispositif demande une décision de la Commission des droits et de l'autonomie des personnes handicapées (CDAPH) qui vient en complément d’une reconnaissance de la qualité de travailleur handicapé (RQTH) et d’une orientation vers le milieu ordinaire ou le milieu protégé.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 A fin 2018, 54 structures ont été sélectionnées avec un nombre de structures par région allant de une en Bretagne à dix en Grand Est. Les gestionnaires de ces dispositifs d’emploi accompagné sont principalement des établissements médico-sociaux tels que des ESAT (18), des centres de rééducation professionnelle (CRP) ou des centres de pré-orientation CPO (10), et un institut médico-éducatif. Dans une moindre mesure, le dispositif est porté par des services d’Accompagnement Médico-Social d’Adultes Handicapés SAMSAH (4) et des services d’accompagnement à la vie sociale SAVS (3).
 
@@ -2719,7 +2626,6 @@ Les effectifs globaux d’enseignants des INJA/S représentent 261,5 ETP votés 
 ### Le Centre national de formation des enseignants intervenant auprès des déficients sensoriels (CNFEDS) (0,19 M€)
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 95 -->
 
 Le montant dépensé en 2018 pour le CNEFDS s’élève à 194 000 €. La participation financière au titre de 2018 est sensiblement identique à 2017 (196 354 €).
 
@@ -2742,7 +2648,6 @@ Au niveau local : Depuis 2017, il a été décidé de réviser le montant des su
 Depuis 2016, tous les départements (sauf la Guyane et Mayotte) bénéficient d’une prise en charge de proximité. Au total, l’ensemble du réseau de proximité du dispositif 3977 a bénéficié en 2018 d’une subvention de 603 000 € en AE = CP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Les centres régionaux d’études, d’actions et d’informations en faveur des personnes en situation de vulnérabilité – CREAI (0,61 M€)
 
@@ -2769,14 +2674,12 @@ Un montant de 297 000 € en AE = CP a permis de soutenir des associations jouan
 Ces crédits de fonctionnement ont pour objet de couvrir les condamnations de l’État dans les contentieux principalement liés au défaut de prise en charge d’enfants handicapés en milieu scolaire ordinaire, au refus de délivrance de cartes de stationnement ou des contentieux relatifs aux maisons départementales des personnes handicapées. Un montant de 1 974 674 € en AE = CP a été consommé à ce titre en 2018. Cette hausse s’explique principalement par le traitement d’un volume de dossiers d’affaires qui était déjà en cours d’une part, et par l’augmentation du montant moyen des condamnations d’autre part, avec une prise en compte plus large du préjudice moral.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 97 -->
 
 ### Les crédits d’ingénierie, d’observation et de recherche (0,2 M€ en AE et 0,1 M€ en CP)
 
 Les crédits destinés à l’ingénierie, à l’observation et à la recherche représentent en 2018 un montant total de 177 943,53 € en AE et 81 848,81 € en CP. Il s’agit notamment de financer un système d’information décisionnel transverse pour la Direction générale de la cohésion sociale (élaboré dans le cadre d’un marché avec UGAP) et d’une étude menée par ACCESMETRIE sur les retombées économiques pour les professionnels du tourisme et les territoires de la mise aux normes "accessibilité".
 
 <!-- p. 99 -->
-<!-- entete-page: PROGRAMME 137 -->
 
 # Égalité entre les femmes et les hommes
 
@@ -2792,7 +2695,6 @@ Les crédits destinés à l’ingénierie, à l’observation et à la recherche
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2815,7 +2717,6 @@ LA PROMOTION DE L’ÉGALITÉ PROFESSIONNELLE ET UNE MEILLEURE CONCILIATION DES 
 6Programmes de l’université d’été du féminisme https://www.egalite-femmes-hommes.gouv.fr/wp-content/uploads/2018/09/ProgrammeUnivdFem2018.pdf.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Égalité entre les femmes et les hommes Programme n° 137 101 -->
 
 Désormais, toutes les négociations de branche, quel que soit leur champ d’application, doivent définir et programmer les mesures permettant de supprimer les écarts de rémunération entre les femmes et les hommes. En outre, s’agissant des entreprises d’au moins 50 salariés, couvertes, ou non, par un accord de branche, elles doivent également négocier au niveau de chaque entreprise en matière d’égalité professionnelle et encourent une sanction financière de 1 % de leur masse salariale si elles n’ont pas engagé de démarche de négociation en ce sens. À l’issue d’une concertation avec les partenaires sociaux initiée le 7 mars 2018,  la ministre du travail, et la secrétaire d’État à l’égalité entre les femmes et les hommes, ont présenté dix actions pour en finir avec les écarts de salaires injustifiés et cinq actions pour lutter contre les violences sexistes et sexuelles, en conclusion de la concertation sur l’égalité salariale7. Les actions nécessitant des mesures législatives ont été reprises par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Cette loi implique désormais de s’inscrire dans une obligation de résultats et non plus seulement de moyens en matière d’égalité salariale avec cinq grands axes, notamment la création de l’index de l’égalité entre les femmes et les hommes mis en place par le décret n° 2019-15 du 8 janvier 2019 portant application des dispositions visant à supprimer les écarts de rémunération entre les femmes et les hommes dans l'entreprise et relatives à la lutte contre les violences sexuelles et les agissements sexistes au travail. Sur le champ de l’entrepreneuriat au féminin un nouvel « accord-cadre de l’entrepreneuriat des femmes 2018-2020 » a été conclu.
 
@@ -2824,7 +2725,6 @@ Afin de soutenir les nouvelles dispositions contre les violences sexistes et sex
 [^715]: 715 actions | Pour en finir avec les inégalités salariales et lutter contre les violences sexistes et sexuelles https://travail-emploi.gouv.fr/actualites/l-actualite-du-ministere/article/15-actions-pour-en-finir-avec-les-inegalites-salariales-et-lutter-contre-les
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 La lutte contre les violences sexistes et sexuelles prend appui sur les 25 mesures annoncées par le Président de la République lors de la journée internationale pour l’élimination des violences à l’égard des femmes de novembre 2017 et de celles présentées lors du CIEFH de mars 2018 sur ce champ. Celles-ci visent à amplifier et renforcer les actions, engagées dans le cinquième plan (2017-2019) de mobilisation et de lutte contre toutes les violences faites aux femmes. À cet égard, il s’agit d’apporter une réponse ciblée au plus près des besoins des victimes de ces violences sur tout le territoire, notamment par une consolidation des dispositifs et dynamiques ayant fait la preuve de leur efficience.Il s’agit notamment de poursuivre le soutien au fonctionnement du 39.19, numéro de référence à destination des femmes victimes de toutes violences, aux accueils de jour pour ce public ainsi qu’aux lieux d’écoute, d’accueil et d’orientation intervenant en complémentarité. Parallèlement, la loi n° 2018-703 du 3 août 2018 renforçant la lutte contre les violences sexistes et sexuelles a complété l’arsenal législatif en ce domaine, notamment par des dispositions allongeant le délai de prescription aux crimes sexuels commis sur mineurs, réprimant davantage les atteintes sexuelles sur mineurs ou créant de nouvelles infractions sur des situations où jusqu’alors aucune sanction ne pouvait être prononcée (contravention d’outrage sexiste, délit de voyeurisme, administration de substances en vue de commettre un viol ou une agression sexuelle). Par ailleurs, les actions de prévention et d’accompagnement des personnes en situation de prostitution seront poursuivies, afin de permettre aux personnes concernées d’entrer dans un parcours de sortie de la prostitution et d’insertion sociale et professionnelle.
 
@@ -2845,7 +2745,6 @@ Cela implique de :
 Plusieurs réunions du groupe de travail se sont tenues depuis le printemps 2018 et les travaux se poursuivront tout au long de 2019 avec une perspective de présentation lors du PLF 2020. L’expérimentation vise à faire la preuve de la faisabilité de l’exercice en précisant les obstacles rencontrés, les prérequis indispensables, les outils à adapter, les solutions proposées, soit une méthodologie duplicable à d’autres programmes.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Égalité entre les femmes et les hommes Programme n° 137 103 -->
 
 Parce que la culture de l’égalité se construit dès le plus jeune âge, une attention particulière a été portée en 2018 aux travaux devant conduire au renouvellement de la convention 2019- 2024 pour l’égalité entre les filles et les garçons dans le système éducatif, en mobilisant tous les ministères responsables de mission d’enseignement : éducation nationale, enseignement supérieur et recherche, agriculture, culture, et armées. Cette convention sera déclinée en cinq grands objectifs permettant de piloter la politique d’égalité au plus près des élèves, des étudiantes et étudiants, de former l’ensemble des personnels à l’égalité, de transmettre la culture de l’égalité et du respect mutuel, de prévenir et combattre toutes les formes de violence sexistes et sexuelles et d’orienter les jeunes vers une plus grande mixité des filières de formation. Cette convention cadre a vocation à être déclinée dans tous les territoires. Comme c’est déjà le cas dans le cadre des Journées Défense Citoyenneté, le sujet des droits des femmes et de l’égalité entre les hommes et les femmes sera traité de manière encore plus approfondie dans le corpus de l’expérimentation pour la mise en place du Service National Universel (SNU). Enfin, le Service civique continuera à accueillir des jeunes qui souhaitent s’engager auprès d’associations intervenant dans les champs de l’égalité femme homme et l’accès aux droits. La culture de l’égalité est également promue au niveau international au travers d’une diplomatie « féministe » résolument engagée en faveur de l’universalité des droits de l’Homme et de l’égalité des sexes. Au Conseil de l’Europe, la diplomatie féministe se décline autour du combat pour l’égalité et de la lutte contre les violences faites aux femmes. La France mène une campagne de promotion de la Convention d’Istanbul sur la lutte contre les violences à l’égard des femmes et la violence domestique qui vise à accroître le nombre de ratification de la convention par d’autres États, tant à l’intérieur qu’à l’extérieur du Conseil de l’Europe. À l’ONU, la France met en œuvre cette diplomatie féministe par son action continue en faveur des droits des femmes. En novembre 2018, la France a porté avec les Pays-Bas, à l’Assemblée générale, une résolution sur les violences à l’égard des femmes contenant pour la première fois des dispositions relatives à la lutte contre harcèlement sexuel. Au Conseil de sécurité l’agenda féministe est également à l’ordre du jour par la tenue d’événements dédiés à la participation des femmes aux processus de paix, mais également, en marge de la Commission de la Condition de la Femme (CSW), sur la lutte contre les violences sexistes et sexuelles. Enfin, d’ici 2022, 50 % de l’aide publique au développement française devra être affectée à des mesures genrées. L’Agence Française pour le Développement (AFD) dispose de crédits pour financer des programmes qui ont pour principal objectif de réduire les inégalités entre les femmes et les hommes.
 
@@ -2862,7 +2761,6 @@ L’ensemble des actions portées par le programme sont conduites dans le cadre 
 - prévention et lutte contre la prostitution et la traite des êtres humains à des fins d’exploitation sexuelles. Le pilotage du programme 137 est assuré au niveau national par la DGCS. Les déclinaisons locales du programme relèvent des directrices régionales aux droits des femmes et leurs équipes placées auprès des secrétariats généraux aux affaires régionales (SGAR) et les délégués départementaux aux droits des femmes et à l’égalité, positionnés au sein des préfectures de département ou au sein des directions départementales interministérielles, directions départementales de la cohésion sociale et de la protection des populations (DDCSPP) ou directions départementales de la cohésion sociale (DDCS).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2879,7 +2777,6 @@ L’ensemble des actions portées par le programme sont conduites dans le cadre 
 ### INDICATEUR 2.2 Accompagnement offert par les CIDFF
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 105 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2924,7 +2821,6 @@ Mode de calcul : part des crédits du programme 137 par rapport a l’ensemble d
 La proportion d’accords de branche abordant le thème de l’égalité professionnelle augmente en 2018 par rapport à 2017 pour s’établir à 18,1 %. Au 8 mars 2019, on dénombre 219 accords de branche (contre 174 en 2017) visant à la réduction des inégalités entre les femmes et les hommes pour 1 209 textes signés en 2018 et déposés (contre 1 094 en 2017). Il s’agit de données provisoires dans la mesure où l’administration reçoit encore des accords signés en 2018.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Le résultat n’en est pas moins déjà remarquable dans la mesure où cette augmentation s’inscrit dans un contexte marqué par une activité conventionnelle de branche elle-même en nette progression (+10,5 % entre 2017 et 2018). Il traduit donc une hausse de 26 % du nombre d’accords de branche signés traitant de l’égalité professionnelle, liée à l’action conjointe des Directions régionales aux droits des femmes et à l’égalité (DRDFE) et des Directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) en matière de pédagogie et de promotion de la négociation collective en faveur de l’égalité professionnelle entre les femmes et les hommes.
 
@@ -2939,7 +2835,6 @@ Coordonnées par la DGCS, une évaluation intermédiaire, puis une évaluation f
 Pour l’année 2018 comme cela a été le cas en 2017, ces crédits ne sont plus fléchés « Territoires d’excellence », les DRDFE étant incitées à reconduire les partenariats préexistants et à en contracter d’autres avec une mobilisation du programme 137 très résiduelle. Aussi les remontées des informations ont été renseignées de façon inégale en fonction des régions. Pour calculer l’indice 1.2 il a été tenu compte, au numérateur, des crédits exécutés en 2018 et au dénominateur des remontées d’information concernant les co-financements et les crédits du programme 137. Le taux pour la réalisation 2018 comme pour 2017 s’inscrit dans une trajectoire descendante comme attendu dans ce type d’expérimentation qui correspond à une plus forte mobilisation d’année en année des partenaires co-financeurs. Ce dispositif n’ayant plus vocation à faire l’objet de financements directs à partir de 2019, cet indicateur a été supprimé dans le cadre du projet annuel de performance pour 2019.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 107 -->
 
 ### OBJECTIF N° 2
 
@@ -2989,7 +2884,6 @@ Le taux de réponse en 2018 est donc pratiquement conforme à celui de la cible 
 Le taux de réponse du CFCV s’élève à 14 %, soit une légère augmentation par rapport à l’année précédente. La cible de 50 % n’est pas encore atteinte dans la mesure où d’une part l’augmentation considérable du nombre d’appels entrants depuis 2015 abaisse le taux de réponse (18 640 appels en 2015 – 40 553 appels en 2018). D’autre part, la permanence téléphonique du CFCV a dû faire face en 2018 à l’absence prolongée de deux écoutantes (soit 1,2 ETP).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 L’afflux d’appels s’explique par les communications portées par l’association pour mieux faire connaître le numéro de la permanence téléphonique et d’un nouveau site Internet qui développe depuis un an des ressources en ligne pour les victimes (le livret juridique « Faire valoir vos droits » a été téléchargé plus de 5 000 fois), les témoins et les professionnels.
 
@@ -2998,7 +2892,6 @@ L’afflux d’appels s’explique par les communications portées par l’assoc
 L’indicateur constitue une moyenne annuelle du nombre de personnes reçues individuellement par des juristes des CIDFF soit 2 269 personnes reçues par juriste en 2018, contre 2 275 en 2017. Les liquidations des CIDFF du Tarn-et-Garonne et des Hauts-de-Seine (Boulogne-Billancourt), associées aux difficultés budgétaires rencontrées par le CIDFF de la Marne se traduisant par des licenciements de personnel, impactent le résultat de l’indicateur 2018. Malgré ces difficultés, il n’apparaît pas d’évolution significative entre le réalisé 2017 et le réalisé 2018.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 109 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3047,7 +2940,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3088,7 +2980,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 111 -->
 
 <!-- tableau id=p111-t237 pages=111 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3121,7 +3012,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3166,7 +3056,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 113 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES8
 
@@ -3192,7 +3081,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^9]: 9 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3244,7 +3132,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 L’intégralité de la réserve de précaution, soit 896 147 € en AE et en CP, a été levée en fin de gestion.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 115 -->
 
 <!-- tableau id=p115-t161 pages=115 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3280,7 +3167,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3323,7 +3209,6 @@ L’exécution des dépenses d’intervention s’élève à 4 910 035 € en AE
 Un total de 3 819 131 € en AE et 3 808 943 € en CP a été consacré à l’égalité et la mixité professionnelle en 2018.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 117 -->
 
 Cette sous-action contribue au financement d’associations favorisant l’égalité professionnelle entre les femmes et les hommes, en termes d’insertion sur le marché de l’emploi, d’accès à la formation, de déroulement de carrière ou encore d’articulation entre les temps de vie professionnelle et personnelle. Elle vise également à lutter contre les stéréotypes de sexe à l’école, dans l’enseignement supérieur et sur le marché du travail, à favoriser la mixité femmes-hommes dans les métiers à prédominance féminine ou masculine et à accroître le nombre de femmes créatrices d’entreprise.
 
@@ -3348,7 +3233,6 @@ La convention interministérielle pour l’égalité entre les filles et les gar
 Un nouvel accord-cadre devrait être signé entre l’État et Pôle emploi au premier semestre 2019.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Par ailleurs, dans l’objectif de faire progresser le nombre de femmes entrepreneures en France d’ici 2020, un nouvel accord-cadre en faveur de l’entrepreneuriat des femmes 2018-2020 a été signé. Ce plan mobilise les acteurs territoriaux à travers les plans d’actions régionaux (PAR) ainsi que les associations et les banques, autour de cinq axes :
 
@@ -3391,7 +3275,6 @@ Au niveau national, en 2018, six associations ont été subventionnées. Ces der
 - France active, dans le cadre d’une convention pluriannuelle d’objectifs (CPO), qui s’engage à développer et à promouvoir la « Garantie égalité femmes » ainsi qu’à sensibiliser et communiquer auprès des femmes sur les dispositifs existants d’aide à la création ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 119 -->
 
 - L’association « Les Premières » qui déploie un réseau de soutien et de promotion de l’entrepreneuriat féminin pour les femmes porteuses d’un projet de création d’entreprise avec la mis en place du dispositif « Boost » permettant d’accompagner les entrepreneures dans leur projet de développement en France et à l’international ;
 
@@ -3426,7 +3309,6 @@ Le niveau de représentation des femmes dans les conseils des entreprises augmen
 Par ailleurs, en 2018, on comptabilise 96 structures détentrice du « label Égalité », parmi lesquelles les ministères chargés des finances, de la culture et des affaires européennes et internationales.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En 2018, dix associations œuvrant en faveur de l’égalité femmes-hommes dans les secteurs de la culture, des loisirs et des sports ont été financées au niveau national : ces subventions permettent de soutenir des projets ayant une portée pédagogique destinés à lutter contre les stéréotypes / comportements sexistes et à développer le respect de l’autre (création d’outils pédagogiques, sites internet, films, concours, formation de professionnels), organiser des événements culturels et sportifs d’envergure nationale promouvant les femmes et leurs pratiques ainsi que des actions favorisant une meilleure reconnaissance des femmes dans le secteur culturel (musiques, spectacle vivant).
 
@@ -3449,7 +3331,6 @@ Dans la lignée des efforts significatifs portés sur le champ des violences fai
 En 2018, un autre partenariat a été lancé avec l’INED afin d’obtenir une base de données sexuées permettant d’objectiver la situation socio-démographique des femmes et des hommes en Nouvelle-Calédonie.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 121 -->
 
 De même, en matière d’études, un appel à projets de recherche a été lancé sur les discriminations vécues par les familles monoparentales et, en particulier, par les mères et les pères isolés. Dans ce cadre, trois études ont été lancées par l’Observatoire français des conjonctures économiques (OFCE), l’Université de Lorraine et l’Observatoire de l’équilibre des temps et de la parentalité en entreprise (OPE). Les résultats des travaux seront rendus en 2019.
 
@@ -3487,7 +3368,6 @@ Une évaluation de l’ensemble des projets est prévue et portée par un cabine
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3523,7 +3403,6 @@ Au niveau local, la consommation s’élève à 7 982 853€ en AE et 7 992 836 
 Les actions conduites par les 106 CIDFF, ayant pour mission principale d’assurer gratuitement l’accès des femmes à l’information sur leurs droits dans les domaines juridique, économique, professionnel, social et familial, ont été financées à hauteur de 4 048 485 € en AE et 4 053 743 € en CP. En 2018, les CIDFF ont accueilli 326 554 personnes dont 65 161 femmes victimes de violences et ont répondu à 963 066 demandes d’information. Cette information est assurée a travers des permanences dans 1 464 lieux dont 393 dans les quartiers prioritaires de la politique de la ville.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 123 -->
 
 Les domaines d’information portent plus particulièrement sur le droit de la famille (rupture de couple, modalités d’exercice de l’autorité parentale, pensions alimentaires…) et la lutte contre les violences sexistes et sexuelles.
 
@@ -3562,7 +3441,6 @@ La fédération nationale solidarité femmes (FNSF) assure la gestion du numéro
 Les crédits dégagés par l’allocation financière d’insertion sociale ont également permis d’augmenter  le soutien financier à la FNSF de 71 K€ par rapport au montant inscrit en LFI. La libération de la parole suscitée par le mouvement « Meetoo » a rendu cet effort indispensable pour faire face à l’afflux des appels. Ainsi, 1 621 228 € en AE et en CP ont été alloués à l’association en 2018.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Les actions de formation et de prévention en faveur de la lutte contre la récidive
 
@@ -3602,7 +3480,6 @@ La consommation sur cette action se décompose de la manière suivante :
 - 776 554 € en AE et 851 898 € en CP au titre de dépenses de communication au niveau national : il s’agit d’actions réalisées en matière de communication internet (refonte et maintenance évolutive des sites du ministère, vidéos et habillage au titre de la Grande cause du quinquennat), de création multimédia (infographie Kit de communication « Violence faites aux femmes »), de publication (Chiffres-clés de l’égalité, réalisation de fiches réflexe relatives à la conduite à tenir dans les situations de harcèlement sexuel au sein de la fonction publique, affiches d’information et de prévention sur l'endrométriose, routage), d’abonnement (Panorama Presse Papier), d’événements (Tour de France de l’Égalité, Université d’été du féminisme organisée à la Maison de la radio à Paris, sixième Rencontres interprofessionnelles de la mission interministérielle pour la protection des femmes (MIPROF) 2018, Festival de film sur l’égalité Femmes/hommes) ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 125 -->
 
 - 117 750 € en AE et 112 856 € en CP au titre des dépenses de fonctionnement courant des délégations régionales aux droits des femmes et à l’égalité (DRDFE) de l’outre-mer, à l’exception de la Martinique qui fait partie de l’expérimentation de la mise en place d’un BOP 333 « Moyens mutualisés des administrations déconcentrées ».
 
@@ -3651,7 +3528,6 @@ La consommation sur cette action se décompose de la manière suivante :
 Les dépenses d’intervention constatées au 31 décembre 2018 s’établissent à 3 558 975 € en AE et en CP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Après correction des erreurs d’imputation, l’exécution 2018 s’élève à 3 561 975 € en AE et 3 562 475 € en CP. L’écart entre la LFI et l’exécution résulte de la révision à la baisse du tendanciel de bénéficiaires de l’allocation financière d’insertion sociale (AFIS) accordée aux personnes engagées dans un parcours de sortie de la prostitution et ne pouvant prétendre au bénéfice des minima sociaux. Comme indiqué précédemment, les crédits libérés ont été redéployés vers les dispositifs d’accompagnement des femmes victimes de violences de l’action 12 pour lesquels des moyens supplémentaires avaient été sollicités.
 
@@ -3668,7 +3544,6 @@ Le comité contre l’esclavage moderne a également bénéficié d’un soutien
 Par ailleurs, les crédits déconcentrés ont financé des actions locales, pour un montant de 2 596 739 € en AE et 2 597 239 € en CP et ont permis de soutenir des associations locales spécialisées. Dans ce cadre, l’accueil et l’accompagnement sanitaire et social des personnes prostituées constituent l’axe prioritaire d’utilisation de ces crédits par les équipes territoriales aux droits des femmes via des actions de rencontre, d’accueil et d’accompagnement des personnes prostituées. Parmi le public pris en charge par les associations, certaines personnes ont pu s’inscrire dans un parcours de sortie de la prostitution et d’insertion sociale et professionnelle autorisé par le préfet et mis en œuvre par des associations agréées à cet effet. Il permet à la personne de bénéficier d’un accompagnement et d’une prise en charge globale ayant pour finalité l’accès à des alternatives à la prostitution. Il conditionne l’ouverture de droits spécifiques en matière d’accès au séjour pour les personnes étrangères et la perception, le cas échéant, d’une aide financière. Au 30 novembre 2018, 85 associations étaient agréées pour la mise en œuvre du parcours de sortie de la prostitution sur 63 départements. 55 commissions départementales étaient installées sous l’autorité des préfets et 113 parcours de sortie de la prostitution autorisés par décision préfectorale.
 
 <!-- p. 127 -->
-<!-- entete-page: PROGRAMME 124 -->
 
 # Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative
 
@@ -3685,7 +3560,6 @@ Par ailleurs, les crédits déconcentrés ont financé des actions locales, pour
 <!-- /sommaire -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3694,7 +3568,6 @@ Valérie DELAHAYE-GUILLOCHEAU Directrice des finances, des achats et des service
 Le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » est le programme soutien des politiques portées par les ministres des solidarités et de la santé, des sports, ainsi que les secrétaires d’État aux personnes handicapées, à l’égalité entre les femmes et les hommes et à la jeunesse et à la vie associative. Il est piloté par la Direction des finances, des achats et des services (DFAS), placée sous l’autorité du Secrétaire général des ministères sociaux (SGMS). Ce programme contribue à l’objectif gouvernemental d’amélioration de la qualité globale du service public tout en optimisant le pilotage des moyens. Depuis quatre exercices, la mutualisation des fonctions de soutien en administration centrale sous l’égide du Secrétariat général des ministères sociaux participe pleinement à cet objectif et s’accompagne d’une vigilance accrue sur la maîtrise des risques (budgétaires, comptables, juridiques, informatiques et organisationnels), ainsi que du pilotage stratégique des systèmes d’information. Les objectifs transversaux du programme ont été maintenus autour de trois priorités : accroître l’efficience de la gestion des moyens ; professionnaliser la gestion des emplois, des effectifs et des compétences ; accroître le degré de satisfaction des utilisateurs des statistiques, études et évaluations. L’année 2018 a été marquée par une gestion apaisée. Deux facteurs ont grandement contribué à la qualité de cette gestion : d’une part, le taux de réserve initiale des crédits de fonctionnement (hors titre 2) a été fixé à 3%, contre 8% précédemment ; d’autre part, les programmes soutien n’ont pas fait l’objet de mesure de régulation budgétaire en cours d’exercice, permettant une meilleure prévisibilité des crédits disponibles et une optimisation de leur gestion. En termes de masse salariale et de suivi des emplois, le programme 124 a pleinement respecté ses engagements votés au titre de la mission « Solidarité, insertion et égalité des chances ». L’exécution du plafond d’emploi s’élève à 9 858 ETPT, soit 99,19% du total voté en LFI. Les dépenses de personnel (titre 2) s’élèvent à 723,3 M € (soit 98,88% de la dotation initiale). Les moyens alloués aux agences régionales de santé ont été également maîtrisés. Le plafond d’emploi, fixé à 8 338 ETPT, a été respecté. Les crédits alloués en LFI 2018, de 594,8 M€ (réserve comprise) ont été consommés à hauteur de 584 M€, déduction faite de la réserve de précaution et du financement des systèmes d’information mutualisés pris en charge en administration centrale. La mutualisation des crédits de fonctionnement a franchi quant à elle une nouvelle étape via le transfert en LFI2018 de l’ensemble des dépenses d’administration centrale de fonctionnement courant, d’immobilier, de bureautique et d’infrastructures informatiques ainsi que les projets et la maintenance applicative des directions supports en provenance du programme soutien 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail ». Par ailleurs, des projets majeurs ont pu être financés en 2018 sur le programme 124 comme le déploiement du service public d’information en santé, conformément à l’article 88 de la l oi de modernisation de notre système de santé du 26 janvier 2016.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la RAPPORT ANNUEL DE PERFORMANCES jeunesse et de la vie associative Programme n° 124 129 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3719,7 +3592,6 @@ Le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du 
 ### INDICATEUR 3.1 Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3759,7 +3631,6 @@ Mode de calcul : Les bénéficiaires de l’obligation d’emploi, définie aux 
 Depuis 2017, les données sont issues du logiciel de gestion des personnels renseigné par chaque gestionnaire, régional ou central. La mission de la diversité et de l’égalité des chances réalise une requête permettant de connaître le taux, dans le calendrier imparti par le FIPHFP. Les données présentées en RAP sont provisoires, et font l’objet d’une consolidation au 30 juin de l’année N+1.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 131 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3778,7 +3649,6 @@ L’efficience de la gestion des ressources humaines (RH) est mesurée par le ra
 2) Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 : La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 en faveur de l’emploi des personnes en situation de handicap constitue le second indicateur présenté. Les ministères sociaux poursuivent depuis plusieurs années une politique volontariste, en faveur de l’insertion et du maintien dans l’emploi des personnes en situation de handicap. Le taux d’emploi provisoire est supérieur à 6 % en 2018. Pour mémoire, ce taux d’emploi était de 6,9% en 2016, et de 6,04% en 2017. En 2017, 50,8 % des effectifs concernés étaient âgés de 55 ans ou plus. Compte tenu des dispositions spécifiques dont peuvent bénéficier les agents titulaires d’une reconnaissance de la qualité de travailleurs handicapés (RQTH), ce taux laisse présager à moyen terme de nombreux départs à la retraite. Par ailleurs, la catégorie A représente 46% des effectifs des ministères sociaux, pour seulement 18,4 % du total des personnes en situation de handicap.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Dans la continuité du quatrième plan d’actions en faveur des personnes handicapées 2015-2017, la politique des ministères sociaux a été fortement axée sur le recrutement de ces publics. Il a été conduit un rééquilibrage en faveur des agents de catégorie A. 6% des postes de catégorie A ouverts chaque année par concours sont ainsi accessibles aux personnes en situation de handicap par voie contractuelle. Le recrutement des apprentis a fait également l’objet de mesures spécifiques en faveur des personnes handicapées. Les ministères sociaux se sont également assurés du maintien dans l’emploi des agents dont le handicap survient ou s’aggrave au cours de leur carrière. L’accompagnement des personnels concernés, en particulier la compensation du handicap pour permettre la pleine expression de leurs compétences, constitue une priorité. Les résultats provisoires de la mesure du taux d’emploi légal, comptabilisant les effectifs auxquels s’ajoute une pondération de l’effort financier en leur faveur, traduisent un résultat conforme aux prévisions, sur l’ensemble du périmètre santé et solidarité,sport, jeunesse et vie associative, travail et emploi. Dans le cadre plus global de la politique interne de promotion de la diversité et de lutte contre les discriminations, dont le handicap constitue l’un des 25 critères, les ministères sociaux sont détenteurs du label Diversité, obtenu en 2012 et renouvelé en 2018, et du label Égalité obtenu en 2018.
 
@@ -3813,7 +3683,6 @@ Mode de calcul : le ratio d’efficience bureautique mesure le coût bureautique
 Conformément à la méthodologie interministérielle, le dénominateur est établi depuis plusieurs exercices à partir de l’inventaire des comptes nominatifs de messagerie.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 133 -->
 
 ### INDICATEUR 2.2 transversal Efficience de la gestion immobilière
 
@@ -3863,7 +3732,6 @@ Commentaires techniques
 Source des données : secrétariat général des ministères sociaux / DSI / BRHAF pour les SI. Tableau de bord des projets SI sensibles pour le gouvernement. secrétariat général des ministères sociaux / DFAS / SGI pour l’immobilier
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Mode de calcul : les indicateurs, conformément à la méthodologie interministérielle, rendent compte des dépassements (respectivement des coûts et des délais) en mesurant le taux d’écart agrégé pour les projets concernés. Ne sont concernés que les projets en dépassement sur le secteur santé / solidarité.
 
@@ -3878,7 +3746,6 @@ La performance mesurée par l’indicateur d’efficience bureautique s’inscri
 En matière immobilière, l’année 2018 a été une année de consolidation de la trajectoire engagée en 2016 avec la libération de surfaces, générant des économies sur l’entretien courant. S’agissant du ratio entretien courant / SUB, les dépenses d’entretien courant intègrent la maintenance préventive, les diagnostics, audits et expertises, les contrôles réglementaires, l’entretien espaces verts et les collectes des déchets. Le ratio pour 2018 affiche une baisse sensible par rapport au chiffre de 2017. Ce montant est également en baisse au regard du prévisionnel inscrits en PAP 2018 qui avait été fixé sur la base du réalisé 2016 mais correspond avec un peu d’avance au prévisionnel fixé pour 2020. Au sein de l’entretien courant, les dépenses liées à la maintenance affichent une baisse de 13% qui correspond en grande partie à une meilleure ventilation des dépenses entre ce qui relève de la partie travaux et ce qui relève de la partie entretien. En revanche, celles liées aux contrôles réglementaires ont augmenté, de même que celles liées aux diagnostics, audits et expertises. Afin d’améliorer la gestion du parc immobilier qu’ils occupent, les ministères sociaux se dotent en 2018/2019 d’un nouvel outil digital d’information et d’exploitation. Ce logiciel composé de plusieurs modules va permettre la gestion des espaces et des données occupants ainsi que la planification et le suivi des interventions de maintenance. Un portail Web permettra la saisie et le suivi de ces demandes. S’agissant du ratio SUN / poste de travail : Pour l’administration centrale, le ratio réalisé en 2018, 13m², est au-delà des prévisions qui avaient été fixées au regard de la trajectoire baissière engagée par les ministères sociaux depuis déjà quelques années avec la libération de plusieurs sites locatifs. Cette différence s’explique par la baisse des effectifs qui n’a pas encore été accompagnée de nouvelles réductions de surfaces. Néanmoins, les ministères sociaux sont résolument engagés dans une démarche de regroupement des trois sites locatifs actuels sur un site unique situé sur la commune de Malakoff en première couronne parisienne. L’audition des ministères sociaux devant le conseil de l’immobilier de l’État en février 2019 a permis de présenter la future trajectoire d’un ratio d’occupation de 18m² SUB par poste de travail en 2024.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 135 -->
 
 Pour les ARS, le ratio 2018 est de 13,9 m² SUN par poste de travail. Bien que légèrement supérieur aux 12m² préconisés par la politique immobilière de l’Etat, ce ratio affiche une baisse par rapport à 2017 et est en deçà des prévisions fixées pour 2018.
 
@@ -3893,7 +3760,6 @@ A l’issue des dialogues de gestion organisés par la direction des achats de l
 En matière immobilière, aucun projet porté par les programmes 124 et 155 ne dépasse le seuil des cinq millions d’euros retenu pour cet indicateur. S’agissant des systèmes d’information et de communication (SIC), le périmètre est défini par la liste actualisée annuellement par la direction interministérielle du numérique et des systèmes d’information et de communication (DINSIC) des cinquante projets informatiques sensibles pour le gouvernement. 2018 a été marqué par l’achèvement du SI de gestion des stages d’internat de médecine IMOTEP, qui sort du champ de l’indicateur. Sur les deux projets relevant du périmètre des secteurs solidarité et santé en cours de mise en œuvre - SI de gestion des ressources humaines RenoiRH, et SI et télécommunication des SAMU centre 15 - seul ce dernier fait l’objet d’une actualisation du dépassement calendaire et budgétaire : Le planning de déploiement calendaire du SI SAMU est impacté par les difficultés rencontrées par les industriels en charge des marchés d’applicatifs et de téléphonie. Afin de réduire les impacts calendaires de ces difficultés, le principe d'accélération de la trajectoire de déploiement a été validé par le cabinet de la ministre de la santé. Les conditions de cette accélération, notamment une étude d'impacts et de risques, sont en cours d'instruction.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Parallèlement, une démarche de startup d’État (en relation avec l'incubateur d’État "beta.gouv.fr") a été lancée pour apporter des services numériques couvrant deux besoins prioritaires (visualisation vidéo et géolocalisation, à horizon 2022, au-delà du projet DINSIC stricto sensu). Entre 2017 et 2018, l'évolution du budget du SI SAMU de 75 M€ à 109 M€ s'explique par :
 
@@ -3928,12 +3794,10 @@ L’écart est apprécié en moyenne annuelle d’avances (>à). L’objectif es
 La liste des opérations statistiques prises en compte pour l’année 2018 a été élargie à 7 nouvelles publications, portant le total à 22 publications (contre 15 en 2017). La mise à disposition des données issues des principales opérations menées par la DREES en 2018 apparaît, avec une réalisation de -15 jours, comme exceptionnellement très éloignée de la cible. Ce retard constaté est dû à l’application d’un nouveau processus technique de mise en ligne des données. La phase d’adaptation a requis en 2018 de nombreux correctifs tant pour la fourniture des données que pour la mise en place de contrôles. De ce fait, les délais se sont avérés plus longs que ceux estimés.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 137 -->
 
 Si l’on extrait de la liste les 10 opérations statistiques non concernées par le nouveau processus technique data.drees, le résultat obtenu est comparable à celui des années précédentes. Il s’agit par conséquent d’une phase transitoire qui ne devrait pas se reproduire, le procédé devant être de fait, davantage maîtrisé pour 2019. Les actions menées seront poursuivies afin d'améliorer le process de mise en ligne des données sur data.drees. Pour 2019, l’effort engagé pour sensibiliser les bureaux aux échéances va être poursuivi et les auteurs veilleront tout particulièrement à leurs engagements de production. Le bureau des publications et de la communication est associé étroitement à la réalisation de la cible et la liste des opérations, définie en comité de direction, fera l’objet d’une vigilance accrue.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3978,7 +3842,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 139 -->
 
 <!-- tableau id=p139-t256 pages=139 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -4019,7 +3882,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4059,7 +3921,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 141 -->
 
 <!-- tableau id=p141-t256 pages=141 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -4097,7 +3958,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p142-t237 pages=142 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4127,7 +3987,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 (*) y.c. FDC et ADP
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 143 -->
 
 <!-- tableau id=p143-t237 pages=143 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4140,7 +3999,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4198,7 +4056,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 145 -->
 
 <!-- tableau id=p145-t317 pages=145 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -4231,7 +4088,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4286,7 +4142,6 @@ Si l’on extrait de la liste les 10 opérations statistiques non concernées pa
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 147 -->
 
 #### Pour les crédits de titre 2
 
@@ -4325,7 +4180,6 @@ Le solde des mouvements intervenus au titre de l’exercice 2018 s’élève à 
 - un transfert entrant (décret n°2018-981 du 12 novembre 2018) en provenance du programme 147 « Politique de la ville » pour un montant de +1 965 167 € en AE et CP, au titre du remboursement par le ministère chargé de la ville, des agents mis à disposition pour la mise en œuvre de la politique de la ville dans le cadre du dispositif des délégués du préfet.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Hors titre 2
 
@@ -4369,7 +4223,6 @@ Les crédits de fonds de concours non consommés en 2017 ont été reportés en 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 149 -->
 
 Les crédits budgétaires non consommés en 2017 sur le programme 124 (401 112 € en AE et 701 111 € en CP) ont été obtenus en report sur 2018. Le programme a également bénéficié d’un report croisé de 1 400 000 € en AE et CP en provenance du programme 129 « Coordination du travail gouvernemental », afin de couvrir une partie des dépenses de fonctionnement du Haut-commissariat à la réforme des retraites institué par le décret n°2017-1328 du 11 septembre 2017.
 
@@ -4414,7 +4267,6 @@ La loi n°2018-1104 du 10 décembre 2018 de finances rectificative pour 2018 a p
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Hors Titre 2
 
@@ -4467,7 +4319,6 @@ Pour les crédits hors titre 2, la mise en réserve initiale s’est élevée à
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 151 -->
 
 <!-- tableau id=p151-t139 pages=151 -->
 - **Unité** : (en ETPT)
@@ -4513,7 +4364,6 @@ L’écart au plafond de 108 ETPT en 2018 est inférieur au niveau observé en 2
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### RÉPARTITION DES EFFECTIFS
 
@@ -4564,7 +4414,6 @@ La comparaison de la réalisation 2018 avec la prévision LFI doit être appréc
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 153 -->
 
 Les effectifs inscrits dans la catégorie « Autres » correspondent aux élèves des métiers sanitaires et sociaux inscrits en formation initiale à l’École des hautes études en santé publique (EHESP).
 
@@ -4614,7 +4463,6 @@ ETPT
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### RECENSEMENT DU NOMBRE D’APPRENTIS
 
@@ -4680,7 +4528,6 @@ Les prestations sociales et allocations diverses versées en 2018 s’élèvent 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 155 -->
 
 ### Socle Exécution 2017 retraitée
 
@@ -4730,7 +4577,6 @@ Le coût global correspond au coût moyen par agent, hors catégorie 23, constat
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les mesures catégorielles exécutées en 2018, dont le montant total s’établit à 0,35 M€, sont les suivantes :
 
@@ -4771,7 +4617,6 @@ Les dépenses d’action sociale 2018 se décomposent comme suit par postes :
 - 0,3 M€ ont été consacrés à la participation aux frais de transport des travailleurs handicapés et à l'aménagement de postes de travail.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 157 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -4818,7 +4663,6 @@ Depuis 2014 l’intégralité des dépenses est comptabilisée sur le programme 
 L’écart constaté entre la prévision 2018 et l’exécution 2018 (- 1,1 M€ en CP) a pour origine une surévaluation des prestations d’assistance à maîtrise d’ouvrage ainsi qu’un engagement tardif sur l’exercice des crédits destinés à la réalisation du module PEPS (prestations sociales) générant ainsi un reste à charge pour l’année 2019.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p158-t165 pages=158 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -4847,7 +4691,6 @@ L’écart constaté entre la prévision 2018 et l’exécution 2018 (- 1,1 M€
 En dehors des ARS, des subventions pour charge de service public ont été versées à des universités ainsi qu’à divers organismes de recherche dans le cadre de travaux de recherche dans le champs de la santé et de la solidarité (0,7 M€ en AE et 0,7 M€ en CP).
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 159 -->
 
 <!-- tableau id=p159-t161 pages=159 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4883,7 +4726,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4898,7 +4740,6 @@ Le montant des engagements non couverts par des paiements au 31 décembre 2018 e
 - 8,7 M€ pour des engagements pluriannuels relatifs aux études et statistiques (4,6 M€), au fonctionnement des services (2,2 M€, correspondant par exemple aux contrats de maintenance) et aux actions de communication (1,9 M€).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 161 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4947,7 +4788,6 @@ Le périmètre des dépenses de fonctionnement courant a évolué ces dernières
 - En 2017, les crédits de fonctionnement courant des DR(D)JSCS de métropole ont été transférés en base au programme 333 « Moyens mutualisés des administrations déconcentrées ». Pour ces services, les dépenses de fonctionnement courant consommées sur le programme 124 correspondent désormais aux seuls frais d’organisation des sessions de concours VAE et hors VAE du secteur social et paramédical, considérées comme des dépenses métier. En revanche, pour les directions de la jeunesse, des sports et de la cohésion sociale (DJSCS) des services ultramarins, le périmètre reste inchangé et couvre tout le champ des dépenses de fonctionnement courant (logistique et immobilier).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - A titre expérimental, les crédits de fonctionnement courant de la DJSCS de Martinique, sont transférés pour la deuxième année consécutive vers le programme 333 en gestion. Ils figurent en loi de finances sur le programme 124 mais sont consommés sur le programme 333.
 
@@ -4983,7 +4823,6 @@ Ils couvrent également les frais liés à l’organisation, par les services d�
 Les services des ministères sociaux sont appelés à recourir à des prestations externes intellectuelles, qui concernent pour l’essentiel des opérations d’accompagnement à la modernisation de l’administration (appui, conseil et fourniture de prestations intellectuelles).
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 163 -->
 
 Les principaux projets financés en 2018 par l’administration centrale sont les suivants :
 
@@ -5028,7 +4867,6 @@ Ces dépenses regroupent l’ensemble des projets concourant à améliorer la pe
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les dépenses d’investissement concernent le renouvellement d’une partie du parc de véhicules de l’administration centrale pour un montant de 173 527 € en AE et 173 466 € en CP. Ces dépenses ont été contenues et sont inférieures à celles des années antérieures. Les services déconcentrés d’outre-mer ont également effectué des dépenses d’investissement pour un montant de 64 667 € en AE et 64 667 € en CP pour l’achat de véhicules.
 
@@ -5056,7 +4894,6 @@ Enfin, 2 000 € en AE et en CP correspondent au versement en tout début d’an
 Cette action porte les crédits destinés aux systèmes d’information des services centraux et des directions de la jeunesse, des sports et de la cohésion sociale (DJSCS) d’outre-mer. Depuis 2018, les crédits destinés à porter les dépenses informatiques dédiées aux infrastructures et à la bureautique des agents du ministère chargé du travail et de l’emploi, affectés en administration centrale sont inscrits en LFI sur le programme 124. Précédemment inscrits sur le programme 155, ils faisaient précédemment l’objet d’un transfert annuel en gestion et étaient donc consommés sur le programme 124.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 165 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5087,7 +4924,6 @@ Les dépenses de fonctionnement se répartissent selon la nomenclature des opér
 - des redéploiements internes au programme qui ont permis d’abonder les crédits de cette action à hauteur de 2,6 M€ en AE et en CP afin de permettre aux ministères sociaux de couvrir une partie de leurs besoins croissants en matière de systèmes d’information sur plus d’un centaine d’applications et produits numériques existants ou en cours de construction, et en fin de gestion à hauteur de 0,7 M€ de CP pour couvrir des restes à payer.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le tableau ci-dessous présente l’ensemble des dépenses de fonctionnement de l’action n°11, par opérations budgétaires issues de la nomenclature interministérielle de la DINSIC, et en distinguant celles de l’administration centrale et des services déconcentrés.
 
@@ -5126,7 +4962,6 @@ Concernant les infrastructures et la bureautique , un socle incompressible d’e
 Concernant les services déconcentrés d’outre-mer, les dépenses se concentrent sur les services bureautiques. Ce poste représente 65 % de leur consommation de crédits sur l’action n° 11 en 2018.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 167 -->
 
 <!-- tableau id=p167-t151 pages=167 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5171,7 +5006,6 @@ Cette action porte l’ensemble des dépenses immobilières des services centrau
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### 1) Les dépenses locatives
 
@@ -5223,7 +5057,6 @@ Ces dépenses correspondent essentiellement aux frais de gardiennage (4 M€), m
 La consommation constatée concerne des dépenses d’entretien et d’amélioration du site Duquesne.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 169 -->
 
 <!-- tableau id=p169-t162 pages=169 -->
 - **Titre** : ACTION N° 14 Communication
@@ -5251,7 +5084,6 @@ Ces dépenses financent en grande majorité des opérations menées par la Dél�
 Les dépenses de communication effectuées en administration centrale par la DICOM se sont élevées en 2018 à 6 228 324 € en AE et 5 279 664 € en CP.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’écart entre les crédits ouverts en LFI et la consommation (+ 1 538 592 € AE et + 595 600 € CP) s’explique principalement par l’allocation de crédits, en gestion, suite à l’obtention de report de crédits budgétaires 2017 sur 2018, afin de financer la communication du haut-commissariat à la réforme des retraites (HCRR). Les dépenses de communication au titre du HCRR se sont élevées à 1 313 579 € AE et 988 674 € CP en 2018 et ont permis notamment de financer l’organisation de la participation citoyenne autour du futur système universel de retraites avec la mise en place de huit ateliers régionaux et d’un atelier citoyen visant à produire un avis collectif, fruit des contributions recueillies sur la plateforme de consultation.
 
@@ -5270,7 +5102,6 @@ En outre, en cours de gestion, des crédits ont été transférés depuis l’As
 Enfin, les services déconcentrés ont consommé en 2018 39 830 € en AE et 45 498 € en CP pour des dépenses de communication au niveau local.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 171 -->
 
 <!-- tableau id=p171-t162 pages=171 -->
 - **Titre** : ACTION N° 15 Affaires européennes et internationales
@@ -5318,7 +5149,6 @@ Dans le cadre de l’activité européenne et internationale des ministères soc
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits d'intervention consommés en 2018 correspondent au financement de contributions pour un montant global de 5 341 576 € en AE et CP. Il s’agit :
 
@@ -5331,7 +5161,6 @@ Les crédits d'intervention consommés en 2018 correspondent au financement de c
 Le tableau suivant récapitule les crédits dépensés par bénéficiaire :
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 173 -->
 
 <!-- tableau id=p173-t162 pages=173 -->
 - **Titre** : ACTION N° 16 Statistiques, études et recherche
@@ -5370,7 +5199,6 @@ Les travaux marquants du programme de travail 2018 d’études et de statistique
 - dans le domaine de la santé (1,3 M€ en AE et 1,0 M€ en CP) : Outre la réalisation des travaux récurrents (notamment la collecte de la statistique annuelle des établissements de santé et l’exploitation annuelle des certificats de santé des enfants), ces dépenses ont permis, entre autres, de contribuer au financement en 2018 de deux enquêtes importantes : d’une part, une enquête sur la qualité de l’accessibilité aux soins, et d’autre part, l’enquête santé européenne (EHIS) dans les départements d’outre-mer (DOM).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Par ailleurs, l’avis des français sur l’organisation du système de santé et les pistes de réformes possibles, a été mesuré et analysé à l’aide du Baromètre d’opinion de la DREES. Enfin, 0,09 M€ en AE et 0,07 M€ en CP ont été alloués à des universités pour conduire des travaux de recherche dans le champ de la santé.
 
@@ -5400,7 +5228,6 @@ En 2018, les dépenses d’intervention en administration centrale s’élèvent
 Les dépenses d’intervention des services déconcentrés ont été consommées en 2018, dans le domaine de l’observation de la solidarité, pour un montant de 0,3 M€ en AE et CP.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 175 -->
 
 <!-- tableau id=p175-t162 pages=175 -->
 - **Titre** : ACTION N° 17 Financement des agences régionales de santé
@@ -5439,7 +5266,6 @@ Les agences régionales de santé (ARS), instituées par la loi n° 2009-879 du 
 Constitués des personnels mettant en œuvre les politiques sociales et de santé, les effectifs de l’action 18 s’élèvent à 3 263 ETPT annuels, soit 33,1 % des emplois consommés en 2018.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p176-t174 pages=176 -->
 - **Titre** : ACTION N° 19 Personnels mettant en oeuvre les politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative
@@ -5485,7 +5311,6 @@ Constitués des personnels mettant en œuvre les politiques sociales et de sant�
 Constitués des personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement, les effectifs de l’action 21 s’élèvent à 776 ETPT annuels, soit 7,9 % des emplois consommés en 2018.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 177 -->
 
 <!-- tableau id=p177-t162 pages=177 -->
 - **Titre** : ACTION N° 22 Personnels transversaux et de soutien
@@ -5537,7 +5362,6 @@ Les dépenses de fonctionnement sur l’action n°23 s’élèvent en 2018 à 22
 La justification de la consommation des crédits d’action sociale, 5,3 M€ en AE et 5,1 M€ en CP, est décrite dans la partie dépenses de personnel - Action sociale Hors titre 2 de la justification au premier euro.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Formation
 
@@ -5579,7 +5403,6 @@ Les crédits consommés pour cette nature de dépense s’élèvent à 14,3 M€
 Ces dépenses correspondent à des subventions à diverses associations culturelles et sportives au titre de l’action sociale, exécutées par les services déconcentrés.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 179 -->
 
 ## OPÉRATEURS
 
@@ -5609,7 +5432,6 @@ En dehors des ARS, des subventions pour charge de service public ont été vers�
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p180-t138 pages=180 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5634,7 +5456,6 @@ Schéma d’emplois 2018  en ETP -215 -338
 L’écart au plafond 2018 s’élève à 93 ETPT (8 338 plafond LFI 2018 -8 245 exécution du plafond 2018), ce qui représente pour les ARS un taux de saturation de leur plafond supérieur à celui de 2017. La non saturation du plafond s’explique principalement par le taux frictionnel de vacance d’emplois lié au délai incompressible entre les sorties et les entrées et par des problèmes d’attractivité dans certaines régions. Ces mêmes motifs expliquent aussi pourquoi le schéma d’emplois réalisé (-338 ETP) s’avère supérieur à la prévision (-215 ETP de schéma d’emplois et  -100 ETP de correction technique, soit -315 ETP).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 181 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5663,7 +5484,6 @@ Le Conseil national de pilotage des ARS (CNP) occupe une place essentielle dans 
 - ils intègrent les stratégies régionales définies par chaque agence pour la mise en œuvre des objectifs communs, traduites dans des plans d’actions annexés au contrat ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2018 -->
 
 - ils comprennent un nombre restreint d’indicateurs, communs à l’ensemble des ARS, pour lesquels des cibles nationales chiffrées, ainsi que leur déclinaison régionale, sont fixées. Des indicateurs complémentaires de suivi, sans cible contractuelle, permettent également d’approfondir l’analyse des résultats obtenus.
 
@@ -5686,7 +5506,6 @@ En vue de développer la professionnalisation de la fonction achat en ARS, un r�
 Toutes les ARS peuvent par ailleurs bénéficier des supports mutualisés proposés dans le cadre du comité des achats des opérateurs de l’État, notamment à travers des conventions passées avec l’Union des groupements d’achats publics (UGAP). Ils permettent de réaliser des économies substantielles sur des segments transversaux (fournitures générales, fluides…).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 183 -->
 
 <!-- tableau id=p183-t158 pages=183 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5744,7 +5563,6 @@ Le programme 162 finance des actions dans les ARS ultramarines liées à la lutt
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2018 -->
 
 L’exécution 2018 retracée en comptabilité générale conduit à constater un résultat bénéficiaire de 35,7M€ et un apport au fonds de roulement de 81M€. Cette différence s’explique par les écritures comptables concernant les provisions et les amortissements puisque les dotations s’élèvent à 64M€ pour 2018, contre seulement 8M€ de reprises.
 
@@ -5789,7 +5607,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2018 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 185 -->
 
 <!-- tableau id=p185-t150 pages=185 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5842,7 +5659,6 @@ Ainsi, le solde budgétaire hors intervention, corrigé de l’effet de la recet
 Il est à noter que les montants des dépenses de personnel et de fonctionnement mentionnés dans le tableau des autorisations budgétaires sont différents de ceux indiquées dans le tableau du compte de résultat. En effet, les dépenses fiscales sur rémunération sont comptées dans les dépenses de personnel en comptabilité budgétaire, tandis qu’elles font partie des charges de fonctionnement en comptabilité générale.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p186-t151 pages=186 -->
 - **Titre** : ÉQUILIBRE FINANCIER

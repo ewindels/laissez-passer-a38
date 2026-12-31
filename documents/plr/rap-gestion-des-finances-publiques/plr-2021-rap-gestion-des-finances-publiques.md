@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -153,7 +152,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion des finances publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -180,7 +178,6 @@ Le programme regroupe l’ensemble des moyens de la direction générale des dou
 Le programme porte des fonctions de pilotage, de coordination (à dimension interministérielle) et de soutien pour le ministère de l’économie, des finances et de la relance (MEFR) et le ministère de la transformation et de la fonction publiques (MTFP). Il regroupe les crédits et effectifs des directions et services suivants : les cabinets ministériels, l’inspection générale des finances (IGF), le secrétariat général des ministères économiques et financiers, les directions en charge de missions transversales (direction du budget (DB), direction générale de l’administration et de la fonction publiques (DGAFP), agence pour l’informatique financière de l’État (AIFE), centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH), délégation interministérielle à la transformation publique (DITP), direction des achats de l’État (DAE), contrôle général économique et financier (CGEFi), commission interministérielle de coordination des contrôles (CICC) et commission de certification des comptes des organismes payeurs des dépenses financées par les fonds européens agricoles (CCCOP) et plusieurs autres directions et entités : direction des affaires juridiques (DAJ), à laquelle est désormais rattachée la mission d’appui au patrimoine immatériel de l’État (APIE), service commun des laboratoires (SCL), autorité de régulation des jeux (ANJ), haut fonctionnaire de défense et de sécurité (HFDS), TRACFIN, direction des achats de l’État (DAE), mission interministérielle de coordination anti-fraude (MICAF), médiateur des ministères économiques et financiers et agence française anticorruption (AFA) et le secrétariat général du plan de relance (SGPR).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 9 -->
 
 ##### BILAN STRATÉGIQUE
 
@@ -205,7 +202,6 @@ En outre, dans le prolongement de la première édition du budget vert annexée 
 ##### La DGFiP a pour sa part signé une convention de délégation de service public permettant à son établissement de formation de Noisiel de passer d’un système de chauffage au gaz à un système de chauffage urbain générant des économies carbones conséquentes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### 3. La mission se modernise par un investissement fort dans la dématérialisation et dans la donnée
 
@@ -232,7 +228,6 @@ La douane a poursuivi sa politique volontariste en matière d’exploitation et
 En cohérence avec les missions de la DITP, l’outil PILOTE a permis une montée en puissance du pilotage des réformes du Gouvernement par la donnée et l’industrialisation de la plateforme Services Publics+propose désormais un modèle performant de recueil des expériences des usagers des services publics.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 11 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -257,7 +252,6 @@ Pour la DGFiP, la stratégie de simplification s’est poursuivie avec l’ouver
 Dispositif complémentaire à la certification par un professionnel, la synthèse de la qualité des comptes pilotée également par la DGFiP a fait l’objet d’un retour d’expérience positif au terme de la deuxième vague expérimentale de la certification des comptes locaux. La modernisation des moyens de paiement s’est également prolongée en 2021. A la faveur d’une dématérialisation des échanges qui s’est intensifiée, les délais de paiement des dépenses ont été maintenus à des niveaux très satisfaisants. En effet, en 2021 le délai global de paiement des dépenses de l’État s’établit à 15,4 jours, un niveau sensiblement inférieur à l’objectif fixé de 20 jours. S’il se dégrade très légèrement par rapport à 2020 (15,2 jours), il est à replacer dans le contexte de hausse d’activité (+4,2 % de demandes à traiter).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 La DGDDI est, elle aussi, engagée sur plusieurs projets de simplification. Avec FRANCE SESAME , point de contact unique numérique aux frontières, l’objectif est de fluidifier le passage aux frontières des marchandises soumises à des réglementations sanitaires et phytosanitaires en améliorant la coordination des contrôles réalisés par la DGDDI et la direction générale de l’alimentation (DGAL) au moyen de la mise en œuvre d’une plateforme numérique unique. Au terme de deux années de travaux, la plateforme FRANCE SESAME offre aux opérateurs et aux administrations depuis novembre 2021 un premier lot de services numériques dans les ports du Havre, de Marseille et de Dunkerque. En 2022, l’offre sera élargie à de nouveaux services et progressivement étendue aux autres ports.
 
@@ -282,7 +276,6 @@ En 2021, l’AIFE a mis à disposition deux nouvelles restitutions dans Chorus q
 Les travaux engagés en 2020 par la direction générale de l’administration et de la fonction publique (DGAFP) pour une meilleure connaissance des coûts se poursuivent. La DGAFP pilote une démarche interministérielle sur les coûts de formation professionnelle continue des agents de l’État à partir d’un référentiel construit sur des données de comptabilité générale. En 2021, la DGAFP et la direction du budget (DB) ont présenté ce référentiel à l’ensemble des ministères.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 13 -->
 
 Afin de mieux mobiliser les données dont elle dispose et d’améliorer l’efficacité de son contrôle de gestion, la DGFiP a lancé une expérimentation de comptabilité analytique, en abordant ses coûts sous l’angle analytique et non plus seulement budgétaire.
 
@@ -333,7 +326,6 @@ Côté DGFiP, il correspond au numérateur du sous-indicateur 2.1.3 « Taux de 
 Le dénominateur correspond à la somme des réponses apportées par la DGDDI et la DGFiP.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -360,7 +352,6 @@ Pour la composante DGDDI de l’indicateur, ces éléments sont détaillés dans
 Pour la composante DGFiP de l’indicateur, ces éléments sont détaillés dans le programme 156 (sous -indicateur 2.1.3 « Taux de réponse de la DGFiP aux demandes de rescrit dans le délai de trois mois (rescrit général) »).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 15 -->
 
 ##### OBJECTIF 2 : Améliorer l'efficacité de la lutte contre la fraude fiscale et du traitement des dépenses publiques, assurer
 
@@ -433,7 +424,6 @@ Remarques :
 - par construction, ce sous-indicateur ne peut faire l'objet d'aucun rétrocalcul.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 - à compter du PAP 2022, de manière à suivre l'évolution du taux de recouvrement sur les cycles suivants de recouvrement complet, ce sous-indicateur est remplacé par le « Taux brut de recouvrement des prélèvements sur les revenus de N-2 des particuliers en mode PAS (prélèvement à la source) ».
 
@@ -494,7 +484,6 @@ Ce bon résultat trouve son origine dans la conjugaison d'une pluralité de fact
 - la réforme du prélèvement à la source (PAS), en ce qu'elle a produit un effet pédagogique sur les usagers en les incitant à déposer leur déclaration de revenus. L’intérêt du dépôt de la déclaration, qui permet à l'usager d’accéder à un taux personnalisé dans le cadre du PAS et non à un taux par défaut pouvant lui être défavorable, a ainsi été bien appréhendé ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 17 -->
 
 - la déclaration automatique, qui permet à l'usager disposant de revenus pré-remplissables et n’ayant pas enregistré de changement de situation de famille ou d’adresse, d’être taxé sans intervention de sa part ;
 
@@ -519,7 +508,6 @@ Le taux brut de recouvrement des impôts des particuliers hors contrôle fiscal 
 Pour sa part, le taux brut de recouvrement des impôts des professionnels hors contrôle fiscal (sous-indicateur 2.1.5) s'établit à 99,49 %, en légère progression, par rapport à 2020 (99,43 %) et à 2019 (99,41 %), et en conformité avec la prévision (>99 %). En 2021, le montant des paiements acquittés spontanément atteint 483,5 Md€ contre 435,3 Md€ fin décembre 2020, soit une augmentation de +11,1 %.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Le taux de paiement des amendes (sous-indicateur 2.1.6) s’établit à 61,96 %, en baisse de plus de six points par rapport à 2020 (68,23 %), en dessous de la prévision actualisée (65 %).
 
@@ -536,7 +524,6 @@ Enfin, la mise en place prévue au cours du premier semestre 2022 d’une interf
 En matière de recouvrement des recettes des collectivités locales, le résultat obtenu en 2021 (sous -indicateur 2.1.7) s’établit à un niveau élevé (98,00 %), au-dessus de la prévision (97 %). La légère progression enregistrée par rapport à 2020 (+0,12 point) s’explique par un retour en 2021 de la conduite des poursuites sur l’ensemble de l’année. Par ailleurs, la politique d’harmonisation du recouvrement contentieux se poursuit et bénéficiera aux créances locales, avec notamment l’extension de l'usage de l'hypothèque légale du Trésor à l'ensemble des comptables publics (article 130 de la loi de finances pour 2022).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Gestion des finances publiques Mission 19 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -577,7 +564,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Gestion des finances publiques Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -633,7 +619,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Gestion des finances publiques Mission 21 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -695,7 +680,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion des finances publiques Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 23 -->
 
@@ -704,7 +688,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 156 : Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -733,7 +716,6 @@ Par ailleurs, afin de garantir une meilleure fiabilité des bases de la fiscalit
 En matière de traitement de la dépense publique, l'expérimentation des rapprochements entre les services facturiers (SFACT) de la sphère de l'État et les centres de services partagés (CSP), source d'efficacité, a été étendue pour créer, conformément à la prévision, 16 nouveaux centres de gestion financière. Sur la base d’un bilan partagé de son fonctionnement, ce modèle sera généralisé à partir de 2023.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Bilan stratégique Programme n° 156 25 -->
 
 Concernant la lutte contre la fraude fiscale, la part des contrôles ciblés avec l'intelligence artificielle a progressé de plus de 12 points. Le développement de la procédure de régularisation en cours de contrôle prévu par la loi ESSOC a également permis au taux de recouvrement de se maintenir à un haut niveau (72,44%) au-dessus de la prévision (67%).
 
@@ -758,7 +740,6 @@ En 2021, le déploiement de la navigation assistée (ou co-browsing) dans les se
 ##### Dispositif complémentaire à la certification par le professionnel du chiffre, la synthèse de la qualité des comptes, pilotée par la DGFiP, a fait l’objet d’un retour d’expérience positif au terme de la 2ᵈᵉ vague expérimentale de la
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Bilan stratégique PLR 2021 -->
 
 certification des comptes locaux : le Comité de fiabilité des comptes locaux réuni le 8 décembre 2021 autour des représentants de la direction générale des collectivités locales (DGCL), des associations d’élus et des juridictions financières a validé le principe de la poursuite de l’expérimentation en 2022 avec non seulement un élargissement du public (100 à 200 nouvelles collectivités et ouverture aux communes et EPCI de plus de 10 000 habitants), mais aussi l’introduction d’un volet consacré au contrôle interne et à la maîtrise des risques.
 
@@ -779,7 +760,6 @@ Très attendu, tant par le Conseil supérieur du notariat (CSN) que par la DGFiP
 Seconde illustration : en 2021, est intervenue la généralisation du dispositif dit de « Remboursement des Organismes Complémentaires » (ROC) :  elle permet d'automatiser les échanges entre les hôpitaux, les organismes complémentaires et les trésoreries hospitalières chargées du recouvrement des créances. Initié en 2014, ce chantier par lequel la DGFiP accompagne pleinement ses interlocuteurs du monde hospitalier dans leurs objectifs de performance, tout en permettant, en interne, aux trésoreries hospitalières de réaliser elles-mêmes des gains de productivité importants, permettra aux comptables de la DGFiP de fluidifier la chaîne de la recette et d’accélérer les procédures au bénéfice des patients. Après les six hôpitaux engagés dans la phase préalable d’expérimentation, 70 nouveaux établissements hospitaliers sont entrés dans ROC en 2021 (dont les CHU de Nancy et de Nice), pour atteindre 3 000 fin 2022. A cette date, 73% de la population couverte par un organisme complémentaire bénéficiera du dispositif.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Bilan stratégique Programme n° 156 27 -->
 
 Par ailleurs, avec un budget issu de la seconde année d’application du contrat d'objectifs et de moyens qui garantit une trajectoire financière lui permettant d’engager une importante réorganisation de ses services (mise en place du NRP évoquée supra), ainsi qu’une profonde transformation numérique, la DGFiP a poursuivi en 2021 les travaux nécessaires à la résorption de la dette technique de ses systèmes d'information.
 
@@ -810,7 +790,6 @@ La conception d'un exercice de crise spécifique aux services de la DGFiP est �
 ##### INDICATEUR 1.4 : Délais de production de la doctrine fiscale opposable à l'administration
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Bilan stratégique PLR 2021 -->
 
 ##### OBJECTIF 2 : Renforcer la qualité de service au profit des usagers et des partenaires
 
@@ -827,7 +806,6 @@ La conception d'un exercice de crise spécifique aux services de la DGFiP est �
 ##### INDICATEUR 3.1 : Taux d'intervention et d'évolution de la productivité
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 29 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -883,7 +861,6 @@ Il comprend, au dénominateur, le montant des créances nettes issues du contrô
 Il exclut les créances de contrôle fiscal sur lesquelles les comptables ne peuvent pas agir (créances en procédures collectives et contestées avec sursis de paiement) ainsi que les créances relatives aux impôts locaux et à « l’exit tax ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2021 -->
 
 Calculé en taux net, il mesure l'efficacité de l'action en recouvrement forcé de la DGFiP dans le cadre du contrôle fiscal. Il est donc soumis à une certaine volatilité (l'exclusion du périmètre de l'indicateur d'une créance en sursis de paiement d'un montant exceptionnel ou, à l'inverse, sa réintégration peut provoquer une variation brutale de son résultat).
 
@@ -945,7 +922,6 @@ Il correspond au rapport entre le coût constaté en PLF n+2 des dépenses fisca
 Remarque : compte tenu du calendrier de disponibilité des données composantes de l’indicateur ( cf. ci-avant : PLF n+2), la réalisation 2021 sera disponible et analysée dans le cadre du volet Voies et moyens annexé au projet de loi de finances 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 31 -->
 
 #### INDICATEUR
 
@@ -990,7 +966,6 @@ La part des dossiers répressifs transmis au Parquet (sous-indicateur 1.1.2) s�
 Cette dégradation de l’indicateur, importante et conjoncturelle, s’explique par le contexte sanitaire qui a engendré une baisse importante du nombre de contrôles diligentés au cours de l’année 2020, avant qu’un retour à un niveau d’avant crise ne s’opère en 2021. A contrario, l’activité pénale, qui s’inscrit dans le temps long, s’est maintenue durant cette période. La reprise des contrôles en 2021 a donc mécaniquement eu un impact négatif sur le résultat de l’indicateur, qui retrouve en 2021 un niveau comparable à celui de l’année 2019 (8,73 %).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2021 -->
 
 Par ailleurs, une part non négligeable des dossiers pénaux concerne désormais la fraude au fonds de solidarité (en 2021, 2 542 plaintes pour escroquerie et 331 signalements au titre de l'article 40 du code de procédure pénale ont impacté l’activité des services de contrôle et des pôles pénaux interrégionaux), mais le recentrage de l’activité pénale sur ce sujet n’est pas pris en compte par cet indicateur, créé avant le début de la crise sanitaire, dont le périmètre exclut toutes les affaires non fiscales. Pour information, sa prise en compte aurait porté le résultat à 10,57  % pour l’année 2021.
 
@@ -1021,7 +996,6 @@ Le taux de recouvrement s'établit en 2021 à 72,44 %, en repli par rapport à 
 Cette tendance doit toutefois être analysée avec prudence, car l’indicateur est par construction volatil.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 33 -->
 
 Le traitement des dépenses publiques s'appuie sur l'optimisation des circuits de la dépense liée à la commande publique. La DGFiP poursuit la réorganisation des structures en charge de cette mission, en prolongeant l'expérimentation des rapprochements entre les services facturiers (SFACT) de la sphère de l'État et les centres de services partagés (CSP).
 
@@ -1036,7 +1010,6 @@ En 2021, le pourcentage des instructions fiscales publiées dans le délai de 6 
 Cette situation s’explique par l’importance de l’activité législative à laquelle la DGFiP a dû faire face en 2021 (LFR 2021 et LFI 2022). En outre, la production d’instructions fiscales a été particulièrement soutenue, avec l’objectif de résorption du retard pris dans la rédaction des instructions fiscales initialement prévues pour l’année 2020, et de lourds travaux ont également été menés dans le cadre de la rédaction de l’ordonnance n° 2021-1843 du 22 décembre 2021 portant partie législative du code des impositions sur les biens et services et transposant diverses normes du droit de l'Union européenne.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Renforcer la qualité de service au profit des usagers et des partenaires
 
@@ -1092,7 +1065,6 @@ Mode de calcul :
 Exprimé en taux, déterminé à l’appui d’un questionnaire adressé à l’ensemble des entreprises ayant signé un protocole de partenariat, il mesure le taux de satisfaction des entreprises vis-à-vis des méthodes et procédures appliquées par la Direction des grandes entreprises de la DGFiP (DGE) dans le cadre de la relation de confiance (qualité des échanges, délais et qualité de traitement des rescrits, etc).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 35 -->
 
 - Sous-indicateur : “Indice de satisfaction des collectivités territoriales concernant les prestations des CDL”
 
@@ -1177,7 +1149,6 @@ Commentaires techniques
 Source des données  : DGFiP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2021 -->
 
 - Sous-indicateur : “Indice de qualité des comptes locaux”
 
@@ -1244,7 +1215,6 @@ Mode de calcul :
 Ce sous-indicateur mesure la proportion d'entités publiques (collectivités locales et leurs groupements, établissements publics locaux, établissements publics de santé, établissements publics sociaux et médico-sociaux, offices publics de l'habitat) mettant en œuvre la dématérialisation totale des procédures comptables.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 37 -->
 
 La dématérialisation est considérée comme totale dès lors que plus de 90 % des mandats de dépense donnant lieu à paiement sont appuyés de pièces justificatives dématérialisées et que la collectivité a adopté la signature électronique des bordereaux récapitulatifs de mandats de dépense.
 
@@ -1273,7 +1243,6 @@ En matière de développement de la sécurité juridique fiscale, la DGFiP s'org
 Par ailleurs, les rescrits « entreprises nouvelles déjà en activité », qui représentent près de 54 % des rescrits généraux instruits en 2021 ont été traités dans près de 98 % des cas en moins de trois mois (contre 90 % en 2020 et 89 % en 2019).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le taux de satisfaction des grandes entreprises et ETI bénéficiant d’un partenariat fiscal (sous-indicateur 2.1.4) atteint de son côté 89,74 % en 2021 pour une prévision fixée au-dessus des 80 %.
 
@@ -1300,7 +1269,6 @@ Le taux de respect du délai d'un mois, hors délais négociés, pour la répons
 Cette situation s’explique par la dégradation enregistrée en début d’année 2021, corrélativement à une forte reprise de l’activité (report des projets liés à la crise sanitaire et aux élections municipales) conjuguée avec une transition applicative (mise en service d’un nouvel outil informatique de suivi des évaluations OSE), qui n'a pu être totalement compensée par l'amélioration du taux constatée depuis la mise en place d'OSE (92,21% sur la période du 10 février au 31 décembre 2021).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 39 -->
 
 Outre l’amélioration du pilotage de la mission et de la qualité du service rendu aux services consultants attendue du nouvel outil OSE, de nouveaux allégements de la charge des évaluateurs sont également à l’étude («  démarche de confiance » avec certains consultants, recours à l'intelligence artificielle pour la réalisation des évaluations «  simples » dans des pôles d’évaluation domaniale volontaires, …) pour recentrer l’activité d’évaluation sur les dossiers complexes et à enjeux, et concourir à l’amélioration des résultats.
 
@@ -1333,7 +1301,6 @@ En matière de dématérialisation de l'offre de service aux usagers, la part de
 Ce constat en demi-teinte mérite toutefois d’être nuancé. En effet, les organismes soumis à une obligation législative (loi n°2014-58 du 27 janvier 2014 MAPTAM et loi n°2015-991 du 7 août 2015 NOTRé) sont au rendez-vous de la dématérialisation avec un taux de dématérialisation au quatrième trimestre 2021 de 93,10 %.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2021 -->
 
 Par ailleurs, le reporting réalisé par les pilotes d’accompagnement du changement de la DGFiP à fin juillet 2021 a mis en évidence un passage à la dématérialisation totale pour près de 96 % des plus grandes entités.
 
@@ -1372,7 +1339,6 @@ Cette dynamique s’explique par un contexte favorable qui devrait perdurer en 2
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 41 -->
 
 Commentaires techniques
 
@@ -1423,12 +1389,10 @@ Cette tendance s’explique par un recul des recettes fiscales brutes (- 2,68 
 Le taux d’intervention sur la dépense publique (sous-indicateur 3.1.2) enregistre un résultat provisoire de 0,08 % en 2021, en amélioration de 0,01 point par rapport à l’exécution définitive de 2020. Cette amélioration s’explique notamment par une baisse des coûts de gestion de la DGFiP (-2,3 %) alors que des tendances contraires sont enregistrées en matière de volumes de dépenses. Ainsi, du côté du secteur public local, les flux de dépenses provisoires apparaissent en retrait par rapport à 2020 (-5,2 %) alors que, du côté du budget de l’État, une augmentation des dépenses du budget général de +3% qui a notamment servi à financer le plan de relance est constatée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3), hors déploiement du projet FIDES (Facturation Individuelle des Établissements de Santé), s'établit à +7,81 % en 2021. Il marque la reprise de l’activité avec une hausse globale des charges de +5,17 %, qui se concentre principalement dans la prise en charge des amendes avec le rattrapage des émissions de titres exécutoires de 2020 en 2021 (+117 %), l’ouverture croissante du nombre de compte à vue DFT et CDC suite à des changements de réglementation et le développement de l’offre de services (+14,6 %), le traitement des actes cadastraux dont le niveau est revenu à celui avant la crise sanitaire (+10,7 %) et la fiscalité professionnelle avec un nombre d’entreprises imposées en augmentation (+9,7  %). La baisse des effectifs se poursuit au rythme de -1,45 % sur la période 2020-2021.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 43 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1495,7 +1459,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1519,7 +1482,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 45 -->
 
 <!-- tableau id=p045-t136 pages=45 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1562,7 +1524,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p046-t114 pages=46 -->
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes Consommées* en 2021 en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts Consommés* en 2021 en 2021 +11 381 809 +35 351 496 |
@@ -1607,7 +1568,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 47 -->
 
 <!-- tableau id=p047-t136 pages=47 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1657,7 +1617,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -1707,7 +1666,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 49 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1736,7 +1694,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 La loi de finances pour 2018 ayant doublé les seuils du régime micro, cela a augmenté mécaniquement le champ des entreprises susceptibles de bénéficier de la réduction d'impôt, ce qui explique l'augmentation de la dépense fiscale constatée depuis 2018.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1787,7 +1744,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 51 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1828,7 +1784,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 - Le décret n° 2021-1508 du 19 novembre 2021 portant virement de crédits a viré 558 502 € en AE et CP en titre 2, en provenance du programme 156 à destination du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques », destiné au financement du projet de la facturation électronique mené par l'agence pour l'informatique financière de l'État (AIFE), représentant 11 ETP dont 6 ETPT au titre de l'année 2021 ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 - Le décret n°2021-830 du 28 juin 2021 portant virement de crédits hors titre 2 en provenance de divers programmes d’un montant de 35 203 € en AE et 45 203 € en CP, destinés au financement de fournitures de services d’hébergement sur le cloud interministériel Nubo ;
 
@@ -1856,7 +1811,6 @@ Les lois n°2021-953 du 19 juillet 2021 et n°2021-1549 du 01 décembre 2021 de 
 Conformément aux dispositions prévues dans le contrat d’objectifs et de moyens signé en 2020, la DGFiP a pu bénéficier de trois mouvements de fongibilité asymétrique, en cours de gestion, pour un montant total de 48,31  M€ en AE et CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 53 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1900,7 +1854,6 @@ Les deux transferts entrants en gestion sont issus du programme 147 « Politiqu
 L’écart en emplois entre la réalisation et la LFI 2021 (après transferts en gestion) de - 2 139 ETPT a pour origine  le niveau de vacances récurrentes constatées en exécution qui s’explique par une saisonnalité différente des départs en retraite et des recrutements.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 Entre 2020 et 2021, l’évolution de la consommation d’emplois à périmètre constant est de - 2 071 ETPT contre une prévision initiale de - 1 510 ETPT et traduit :
 
@@ -1947,7 +1900,6 @@ Cet écart s’explique par :
 - une réalisation 2021 des autres sorties inférieure à la prévision en PAP de -304 ETP. Les autres départs correspondent à des réductions de quotités de travail, des départs en détachement d’agents du ministère, des départs réalisés dans le cadre d’une mobilité interne au ministère mais impliquant un changement de programme budgétaire, des départs en congé de longue durée (CLD), en congé de formation professionnelle, en congé parental et, enfin, en disponibilité.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 55 -->
 
 <!-- tableau id=p055-t146 pages=55 -->
 - **Titre** : ENTRÉES RÉALISÉES EN 2021
@@ -1996,7 +1948,6 @@ Les autres entrées, au nombre de 1 465, sont constituées des détachements ent
 A compter de 2021, les effectifs d'administration centrale intègrent la Direction de la Législation Fiscale (DLF) dont les effectifs (198 ETPT) et les crédits afférents ont été transférés du programme 305 vers le programme 156.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 La ligne « AutreS » correspond aux directions et services dits « hors réseau » à savoir, les services à compétence nationale y compris, à compter de septembre 2021 la Direction des Projets Numériques (les effectifs de la DPN sont composés d'agents du Service des Systèmes d'Information (SSI) antérieurement rattachés à l'administration centrale et d'agents antérieurement affectés au SCN Cap numérique) et les directions spécialisées, les délégations interrégionales, les départements comptables ministériels (DCM), les stagiaires en formation dans les écoles et les personnels en poste dans les écoles de formation, ainsi que les agents mis à disposition.
 
@@ -2046,7 +1997,6 @@ Les trois principales filières d'emplois des apprentis sont la gestion fiscale,
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 57 -->
 
 ##### Unités de mesure :
 
@@ -2109,7 +2059,6 @@ Le périmètre retenu intègre :
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 Le montant prévu pour l'allocation au retour à l'emploi (ARE) est de 4 M€ pour 692 bénéficiaires.
 
@@ -2149,7 +2098,6 @@ Le montant prévu pour l'allocation au retour à l'emploi (ARE) est de 4 M€ p
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 59 -->
 
 L'exécution des crédits du titre 2 hors CAS « Pensions » du programme 156 s'est élevée à 4 563,6 M€, soit une exécution inférieure de 37,8 M€ par rapport à la LFI résultant d’écarts à la fois positifs et négatifs par rapport à la prévision et notamment :
 
@@ -2168,7 +2116,6 @@ L'exécution des crédits du titre 2 hors CAS « Pensions » du programme 156 
 - d'une variation à la baisse de -0,5 M€ du poste « Autres variations des dépenses de personnel » résultant principalement d'économies supplémentaires de - 3,3 M€ réalisées au titre de rappels négatifs non prévus, d’économies sur diverses primes liées à des fins de garantie compensés par des dépenses de prestations sociales plus fortes qu’attendues (+2,7 M€) en raison notamment de la progression de la dépense d’allocation chômage et au coût de la réforme du calcul du capital décès.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2216,7 +2163,6 @@ Elle a également permis de financer :
 - la prime de fidélité pour la Seine-Saint-Denis prévu par le décret n°2020-1299 du 24 octobre 2020 portant création d'une prime de fidélisation territoriale dans la fonction publique de l’État, qui concerne les agents séjournant depuis plus de cinq ans dans le département.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 61 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
@@ -2238,7 +2184,6 @@ Le ratio moyen d’efficience bureautique (REB) pour la DGFiP rapporte la somme 
 Pour la DGFiP, le nombre de postes de travail en 2021 s’élève à 133 259 (contre 144 989 en 2020). La réalisation 2021, à 856 € de coût bureautique par poste, est en recul d'environ 4% par rapport à l'année précédente. En 2021, les commandes d'ordinateurs portables ont été moins importantes que l'an passé, une importante campagne d’acquisition ayant été effectuée en 2020.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -2286,7 +2231,6 @@ En 2022 et 2023, ce service en ligne permettra aux propriétaires d’accomplir 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 63 -->
 
 <!-- tableau id=p063-t155 pages=63 -->
 - **Titre** : Évolution du coût et de la durée
@@ -2336,7 +2280,6 @@ La V5 du projet (création d’un compte DFT pour les collectivités) avait pou
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 ###### Précisions apportées :
 
@@ -2387,7 +2330,6 @@ La modification du coût complet et du planning prévisionnel de déploiement d
 A terme, le passage à une architecture informatique à l’état de l’art permettra de réduire les coûts de maintenance de l'applicatif.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 65 -->
 
 ##### PILOTAGE ET ANALYSE DU CONTROLE - PILAT
 
@@ -2440,7 +2382,6 @@ La durée et le coût du projet se trouvent augmentés en raison de la crise sa
 Par ailleurs, une stratégie d’accompagnement et de déploiement est en cours d’élaboration.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p066-t184 pages=66 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2474,7 +2415,6 @@ Par ailleurs, une stratégie d’accompagnement et de déploiement est en cours 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 67 -->
 
 Au 31 décembre 2021, les restes à payer du programme 156 s’établissent à 672 M€.
 
@@ -2487,7 +2427,6 @@ Ils se situent en hausse par rapport à ceux enregistrés en fin de gestion 2020
 - par la défaillance d’un fournisseur et la nécessité de déployer dès la fin de gestion 2021 de nouveaux marchés d’électricité destinés à entrer en vigueur à compter du 1er janvier 2022.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2535,7 +2474,6 @@ Ainsi, par rapport au RAP 2020, les effectifs de l’action 01 diminuent de 118 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 69 -->
 
 <!-- tableau id=p069-t152 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2579,7 +2517,6 @@ Les dépenses de fonctionnement relatives à l’action n°01 concernent la DGE 
 Le nombre d'établissements intégrés dans le périmètre de la DGE est en augmentation (+3,3 %) entre 2020 et 2021.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p070-t144 pages=70 -->
 - **Titre** : Évolution du coût direct (en €) de gestion d’un dossier d’une grande entreprise :
@@ -2625,7 +2562,6 @@ Les effectifs consacrés à l’action n°02 « Fiscalité des PME » correspo
 - aux personnels contribuant à la mise en œuvre de cette action au sein des services centraux, des ESI, des centres des impôts fonciers (CDIF), des centres de contact (CDC), des équipes départementales de renfort (EDR), des directions régionales et départementales des finances publiques (DR/DFiP), des pôles de contrôle revenus/patrimoine (PCRP) et de la direction des créances spéciales du Trésor (DCST).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 71 -->
 
 Remarque  : Les effectifs de l’action 02 du RAP 2020 doivent être corrigés afin de prendre en compte les effectifs des PCE et des ESI concourant à cette action. L’action 02 comptait 19 793 ETPT et non 18 223 comme indiqué lors du précédent exercice.
 
@@ -2675,7 +2611,6 @@ Les dépenses de fonctionnement de l'action n°02 se sont élevées à 56,13 M�
 - les dépenses de fonctionnement courant pour un total de 2,69 M€ en AE et 2,54 M€ en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 ##### 2- les dépenses de remises diverses versées aux buralistes pour la vente de timbres, de 15,77 M€ en AE et en CP, sont en légère baisse par rapport à la prévision initiale (19 M€ en AE et en CP), l’activité des services ayant été moins importante que prévu dans le contexte de la crise sanitaire.
 
@@ -2719,7 +2654,6 @@ Les flux d’activité caractéristiques de l’action n°02 « Fiscalité des 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 73 -->
 
 BIC/IS : bénéfices industriels et commerciaux/impôt sur les sociétés
 
@@ -2778,7 +2712,6 @@ Le coût direct de gestion d’un dossier PME prend en compte l’ensemble des e
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 Les effectifs affectés à l’action n°03 « Fiscalité des particuliers et fiscalité directe locale » correspondent :
 
@@ -2828,7 +2761,6 @@ Dès lors, par rapport au RAP 2020, les effectifs de l’action 03 diminuent de 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 75 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2869,7 +2801,6 @@ Les dépenses d’investissement (8,51 M€ en AE et 8 M€ en CP) ont été s
 Ces dépenses ont également concerné en 2021 le projet d’accès des Notaires au Fichier immobilier (ANF) en vue de permettre la sécurisation des ventes immobilières par un droit du notaire à la consultation directe des fichiers immobiliers.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 COÛTS SYNTHÉTIQUES
 
@@ -2919,7 +2850,6 @@ Le coût direct de gestion d’un foyer fiscal diminue de -5 % entre 2020 et 20
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : EFFECTIFS
@@ -2970,7 +2900,6 @@ Dès lors, les effectifs de l’action 05 diminuent de 64 ETPT, soit de -0,6% pa
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p078-t152 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3018,7 +2947,6 @@ Ces dépenses ont concerné les deux applications suivantes :
 - ANGELIS et Portail SV, qui interviennent dans la gestion domaniale.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 79 -->
 
 4- les frais de justice engagés pour l’exercice des poursuites en matière de recouvrement des amendes et des produits divers à hauteur de 0,14 M€ en AE et en CP.
 
@@ -3070,7 +2998,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p080-t130 pages=80 -->
 | Domaine mobilier de l’État : | 2020 | 2021 |
@@ -3128,7 +3055,6 @@ Les effectifs de l’action n°06 « Gestion des pensions » ont pour missions
 - le paiement des droits à pensions.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 81 -->
 
 Ils correspondent aux effectifs du service des retraites de l’État (SRE), de services des directions participant à la gestion des pensions (centres de gestion des retraites, directions des finances publiques, trésoreries à l'étranger) et à une part des services informatiques centraux et déconcentrés.
 
@@ -3168,7 +3094,6 @@ Les dépenses de fonctionnement se sont élevées à 7,61 M€ en AE et 8,11 M
 1- les dépenses de fonctionnement du service en charge de la mise en œuvre et du pilotage de la réforme de la gestion des retraites (SRE) se sont élevées à  4,27 M€ en AE et 4,52 M€ en CP, et incluent notamment les crédits informatiques consacrés au maintien en condition opérationnelle et aux développements afférents au système d’information « retraites » porté par le service.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 En effet, la DGFIP, via le SRE, pilote et anime la réforme de la gestion des retraites. Fin 2021, tous les comptes des fonctionnaires civils de l'État sont désormais gérés par le SRE qui centralise l’information de l’agent et le processus de départ en retraite.
 
@@ -3203,7 +3128,6 @@ Les crédits rattachés à cette action par voie d’attributions de produits ou
 Aucune dépense d’investissement n’a été enregistrée en 2021 par le SRE.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 83 -->
 
 COÛTS SYNTHÉTIQUES
 
@@ -3256,7 +3180,6 @@ Les effectifs affectés à l’action n°07 « Gestion financière du secteur p
 Remarque  : Les effectifs de l’action 07 du RAP 2020 doivent être corrigés afin de prendre en compte les effectifs des ESI concourant à cette action. L’action 07 compte 18 381 ETPT et non 18 923 ETPT comme indiqué lors du précédent exercice.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 Dès lors, par rapport au RAP 2020, les effectifs de l’action 07 diminuent de 235 ETPT, soit -1,3% (18 381 ETPT en RAP 2020) dans le cadre de la baisse généralisée des effectifs de la DGFiP. En 2021 dans le cadre du nouveau réseau de proximité les structures concourant à la gestion financière du secteur public local ont évolué. Les services de gestion comptable sont largement déployés suite au transfert des équipes des trésoreries mixtes et des trésoreries secteur public dans cette nouvelle structure.
 
@@ -3301,7 +3224,6 @@ Elles se ventilent comme suit :
 Ces dépenses de fonctionnement permettent de financer les applications destinées aux collectivités locales, en particulier HELIOS (application informatique de gestion comptable et financière des collectivités locales et d’établissements publics locaux), TIPI (application d’encaissement des titres payables par Internet) et CDG-D SPL qui permet la dématérialisation du compte de gestion des comptables du secteur local.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 85 -->
 
 ##### 3- les dépenses de fonctionnement de la direction spécialisée des Finances publiques pour l’Assistance publique - Hôpitaux de Paris (DSFP AP-HP) et des pôles inter-régionaux d’apurement administratif (PIAA), qui s’élèvent à 0,96 M€ en AE et 1,87 M€ en CP.
 
@@ -3348,7 +3270,6 @@ Le coût moyen du contrôle et du paiement d’une dépense du secteur public lo
 Ce coût est en diminution entre 2020 et 2021 suite à une baisse des dépenses de la DGFiP (-4,34  %) plus importante que celle du nombre de paiements effectués (-1,1 %).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p086-t178 pages=86 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Gestion des fonds déposés
@@ -3393,7 +3314,6 @@ Dès lors, les effectifs de l’action 08 baissent de 87 ETPT, soit -10,8% entre
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 87 -->
 
 <!-- tableau id=p087-t152 pages=87 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3437,7 +3357,6 @@ Le nombre de comptes à vue des clientèles CDC est en augmentation de +15,9 % 
 Le nombre de comptes clientèle DFT est également en hausse en 2021, +13,81  % par rapport à 2020. Cette tendance va se poursuivre Elle s'explique notamment par la politique menée auprès des régies du secteur public local d’optimiser leur offre de service en se dotant d’un compte DFT. De même les EPLE doivent se doter d'un compte DFT en application du décret n° 2020-542 du 7 mai 2020. Enfin, quelques organismes importants   (Fonds de garantie des dépôts et de résolution, l'institut de France et ses académies, l'Agence nationale pour la gestion des déchets radioactifs....) sont depuis le 01/10/2021 dotés d'un compte DFT conformément à l'ordonnance du 02/12/2020 et au décret du 14/01/2021.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p088-t232 pages=88 -->
 - **Titre** : ACTION 09 – Soutien
@@ -3484,7 +3403,6 @@ Les effectifs de l’action 09 augmentent de 859 ETPT entre 2020 et 2021, soit d
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 89 -->
 
 L’action n° 09 « Soutien » regroupe l’ensemble des dépenses des directions locales de la DGFiP non ventilables sur une action de politique publique spécifique, ainsi que les dépenses payées en administration centrale.
 
@@ -3507,7 +3425,6 @@ a) les loyers privés hors charges à hauteur de 84,61 M€ en AE et 75,97 M�
 La démarche de rationalisation du parc de la DGFIP s'est accélérée en 2021, en particulier dans le cadre de la mise en place du NRP, avec la libération de 337 bâtiments pour une superficie totale de 85 989 m² (dont 314 implantations locatives, représentant 63 770 m²). La diminution progressive des dépenses de loyers est le reflet de l’évolution du parc locatif de la DGFIP, mais également des premiers effets de la mise en place du NRP en 2021.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 ##### b) les fluides et taxes énergétiques ont été exécutés à hauteur de 46,12 M€ en AE et 39,19 M€ en CP.
 
@@ -3544,7 +3461,6 @@ Dans la continuité de 2020, ce poste est durablement impacté par les effets de
 Ces dépenses correspondent aux dépenses informatiques transverses, tant en fonctionnement qu'en investissement et par conséquent non rattachables à une action particulière de politique publique, aux dépenses informatiques des directions locales et aux frais de réseau et de télécommunication (hors dépenses des directions nationales et spécialisées affectées à une des actions n° 01 à n° 08) :
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 91 -->
 
 Elles sont en augmentation de 73,10 M€ en AE et 54,86 M€ en CP par rapport aux prévisions faites en LFI (132,80 M€ en AE et 126,06 M€ en CP).  Cette hausse s'explique principalement par le fort dynamisme des dépenses d’informatique de centrale, et la poursuite du déploiement de la téléphonie sur IP (ToIP).
 
@@ -3587,7 +3503,6 @@ Les crédits affectés à cette brique couvrent les frais suivants :
 - e) la sécurité, pour un montant global de 4,70 M€ en AE et 4,48 M€ en CP, conforme à la prévision initiale (4,70 M€ en AE et CP). Celle-ci traduisait une baisse de ces dépenses par rapport à 2020 dans le cadre du déploiement du dispositif de paiement de proximité chez les buralistes qui réduit le recours aux transporteurs de fonds ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 - f) les dépenses de fournitures pour 6,08 M€ en AE et 6,01 M€ en CP, soit des montants supérieurs à la LFI (4,80 M€ en AE et en CP). L'écart par rapport à la prévision s'explique par la poursuite de l'achat de petits matériels de protection des agents (plexiglas, gels et masques) dans le contexte sanitaire.
 
@@ -3630,7 +3545,6 @@ Les dépenses d’investissement immobilier de 2021 sur le programme 156 viennen
 En 2021, les crédits d’investissement immobilier ont tout d'abord permis de financer les dépenses liées à la mise en place du nouveau réseau de proximité (NRP). Ainsi, plus de 170 opérations immobilières "NRP" ont été lancées en 2021, parmi lesquelles la réhabilitation du CDFIP de Villejuif, ou la densification du site de Vincennes.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 93 -->
 
 Ont également été financées une cinquantaine d’opérations de relocalisation, notamment à Tarbes, Troyes, et Château-Thierry.
 
@@ -3670,7 +3584,6 @@ Enfin, des transferts aux collectivités territoriales et autres collectivités 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2021 -->
 
 Les effectifs de l’action 10 comprennent uniquement les emplois de la Direction de la législation fiscale (DLF).
 
@@ -3705,7 +3618,6 @@ Ces dépenses comprennent, pour 0,12 M€ en AE et 0,13 M€ en CP, les dépen
 L’ensemble des dépenses d’intervention a été imputé, en 2021, sur l’action n°09.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 95 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3729,7 +3641,6 @@ Dans le cadre de la convention financière du 2 juillet 2018 régissant les rela
 # PROGRAMME 218 : Conduite et pilotage des politiques économiques et financières
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3762,7 +3673,6 @@ En dépit des effets prolongés de la crise sanitaire, qui dans certains secteur
 La DITP a piloté la transformation de l’État et a accompagné les administrations dans la mise en œuvre des changements attendus, au travers de la déclinaison opérationnelle des circulaires du 5 juin 2019 relative à la transformation des administrations centrales et du 12 juin 2019 relative à la mise en œuvre de la réforme de l'organisation territoriale de l’État notamment, ainsi que des orientations définies par le Gouvernement dans le cadre des comités interministériels de la transformation publique (CITP) des 5 février et 23 juillet 2021. Elle a notamment établi un baromètre des résultats de l’action publique, présentant sous forme de tableau de bord les réformes prioritaires du gouvernement. L’outil PILOTE a permis une montée en puissance du pilotage de ces réformes par la donnée. Enfin, l’industrialisation de la plateforme Services Publics+propose désormais un modèle performant de recueil des expériences des usagers des services publics et davantage de transparence sur les résultats et les engagements pris par les administrations.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Bilan stratégique Programme n° 218 99 -->
 
 ##### b) La qualité de l’information financière a fait l’objet d’améliorations continues et la modernisation de la gestion publique s'est poursuivie
 
@@ -3781,7 +3691,6 @@ S’agissant de la maîtrise d’ouvrage du système d’information (SI) Chorus
 La stratégie interministérielle de transformation numérique de la fonction ressources humaines, visant notamment à assurer la consolidation des SIRH, à dématérialiser les processus et les documents et à offrir de nouveaux services et usages numériques aux agents, a été poursuivie. Inscrivant son action dans le cadre de la feuille de route «  SIRH 2022 », le CISIRH a porté des chantiers majeurs, tels que RenoiRH, l’application Estève et le concentrateur-traducteur de la déclaration sociale nominative (DSN), dans un contexte d’accroissement des partenaires utilisateurs de ses développements (ministères et établissements publics). Ainsi, à partir de 2021, l’arrivée des personnels non enseignants dans la solution RenoiRH conduira à un doublement des agents gérés, passant de 200 000 à 400 000 à la fin de ce déploiement d’ici 2024.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 Bilan stratégique PLR 2021 -->
 
 ##### 2/ L’activité a été soutenue en matière de contrôle, de lutte contre la fraude financière et de promotion de la conformité, en particulier dans le contexte du Plan de relance national et de son volet européen
 
@@ -3796,7 +3705,6 @@ TRACFIN (Service de traitement du renseignement et d’action contre les circuit
 Des structures financées par le programme 218 ont été particulièrement mobilisées par le pilotage du Plan de relance et par les contrôles de l’usage des fonds de l’Union européenne. C’est le cas de la direction du budget, du Secrétariat général chargé du plan de relance (SGPR), désigné comme autorité de coordination nationale du Plan national de relance et de résilience (PNRR) présenté par la France dans le cadre de l’instrument européen de Facilité de relance et de résilience (FRR), mais aussi de la Commission Interministérielle de Coordination des Contrôles (CICC) chargée du pilotage et de la coordination de la réalisation des audits de l’utilisation de ces fonds. La  direction des affaires juridiques (DAJ) a, en outre, constitué une cellule de traitement des contentieux liés à la fraude aux aides allouées dans le cadre des dispositifs d’urgence.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Bilan stratégique Programme n° 218 101 -->
 
 ##### 3/ Des chantiers de modernisation internes ont été conduits au sein du ministère de l’économie, des finances et de la relance, au bénéfice tant de ses agents que des usagers des services publics
 
@@ -3837,7 +3745,6 @@ En matière de télétravail, un cycle de négociation ministérielle s’est te
 Enfin, la réflexion engagée en 2019 sur la réforme de l’action sociale ministérielle, portée par le Secrétariat général, a débouché en 2021 sur une évolution de l’offre de vacances loisirs et une réorganisation interne des services locaux de l’action sociale. La réflexion continuera en 2022 et portera sur la gouvernance des opérateurs de l’action sociale et la communication.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques économiques et financières Programme n° 218 Bilan stratégique PLR 2021 -->
 
 ##### c) La modernisation des fonctions support s’est poursuivie dans un objectif d’efficacité et de rationalisation de la dépense
 
@@ -3874,7 +3781,6 @@ Dans le prolongement de la circulaire du premier ministre du 25 février 2020 re
 ##### INDICATEUR 3.5 : Efficience de la gestion immobilière
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 103 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3928,7 +3834,6 @@ Commentaires techniques
 Source des données : CGefi et DAJ
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2021 -->
 
 La mesure de la satisfaction des deux prestations s’évalue grâce à un questionnaire adressé aux commanditaires :
 
@@ -3979,7 +3884,6 @@ Le taux de satisfaction global exprimé à l’égard des PAP et RAP s’élève
 Parlement – Sur le périmètre d’origine de l’indicateur, le taux de satisfaction du Parlement diminue de 8 points pour s’établir à 87 % en 2021. Si ce résultat est en retrait par rapport à 2019 (91%) et 2020 (95%), le niveau de satisfaction reste très élevé. Par comparaison, il est nettement supérieur aux taux relevés en 2017 (67%) et 2018 (79%). La satisfaction vis-à-vis des PAP (88 %) est très proche de celle vis-à-vis des RAP (87 %).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 105 -->
 
 La qualité de l’information des PAP et des RAP est à nouveau soulignée par les participants, comme le montre un taux de satisfaction de 86 % vis-à-vis de leur précision, fiabilité et exploitabilité. L’appréciation de la facilité de lecture et de la qualité éditoriale (conception, rédaction, mise en page) est satisfaisante mais en retrait (respectivement 73  % et 71 % d’opinions favorables contre 79 % et 83 % en 2020). Les principales propositions d’évolution concernant les PAP et les RAP se rapportent à une meilleure mise en perspective pluriannuelle, qui permettrait aux parlementaires et administrateurs de mieux appréhender les évolutions des éléments qualitatifs et quantitatifs d’un exercice à l’autre.
 
@@ -4008,7 +3912,6 @@ Il est à noter que le sous-indicateur relatif au taux de satisfaction des struc
 L’indicateur est élaboré à partir d'une enquête de satisfaction annuelle, réalisée par un prestataire externe, dont le champ a été élargi. Son périmètre comprend l’ensemble des utilisateurs des produits et services offerts par l’AIFE et permet à la fois une appréhension de la satisfaction des bénéficiaires, évaluée sur une échelle comprise entre 0 et 10, mais aussi une analyse approfondie ciblée sur les lignes de produits, tenant compte des appréciations des utilisateurs.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’indice global de satisfaction s’établit à 6,6 soit en très légère progression par rapport à l’année précédente. Ce résultat global recouvre des évolutions contrastées entre les solutions applicatives concernées. Tandis que la satisfaction des utilisateurs de Chorus cœur se maintient à un niveau satisfaisant (6,7), l’indice global de satisfaction progresse sur 3 cibles principales : Chorus formulaires (de 6,8 en 2020 à 6,9 en 2021), Chorus DT (de 6,3 en 2020 à 6,4 en 2021) et Chorus Pro utilisateurs « entreprises » (de 5,8 en 2020 à 6,3 en 2021).
 
@@ -4045,7 +3948,6 @@ Mode de calcul des sous indicateurs:
 (3) Le troisième sous-indicateur est le rapport entre le nombre de familles bénéficiaires inscrites dans le logiciel ULYSSE (gestion automatisée des inscriptions en colonies de vacances) ayant un quotient familial fiscal mensuel inférieur ou égal à 1 000 euros, en euros constants base 2006, et le nombre total de familles bénéficiaires.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 107 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4076,7 +3978,6 @@ Malgré les difficultés liées à la pandémie, les familles bénéficiaires de
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -4130,7 +4031,6 @@ Compte tenu de la crise sanitaire et des incertitudes quant à l’évolution de
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 109 -->
 
 Commentaires techniques
 
@@ -4186,7 +4086,6 @@ L'indicateur est calculé par la mise en rapport :
 - au dénominateur : du nombre de postes bureautiques "plafonné" gérés par le ministère (PC fixes, PC portables). Ce nombre est le minimum des ETPT et des postes physiques : nombre de postes bureautiques = Min (ETPT ; postes physiques). Le nombre de postes de travail est "plafonné", c'est à dire limité à un nombre de postes correspondant à un taux d'équipement moyen de 1,1 poste par agent lorsque le nombre de postes de la direction excède ce plafond.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -4235,7 +4134,6 @@ L’amélioration de la gestion des ressources humaines de l’État est au cœu
 L’indicateur d’efficience bureautique vise à mesurer l’une des dimensions de la performance des fonctions de soutien informatique au travers de la maîtrise de la dépense bureautique. La réalisation de cet objectif s’apprécie par référence au coût direct annuel moyen du poste de travail bureautique pour un parc donné de postes de travail.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 111 -->
 
 ##### L’efficience de la gestion immobilière
 
@@ -4276,7 +4174,6 @@ Les deux postes de la performance économique achat du MEFR, i.e. les gains acha
 (*) en millions d'euros
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2021 -->
 
 - Indicateur 3.3 (transversal) : Ratio d’efficience de la gestion des ressources humaines
 
@@ -4303,7 +4200,6 @@ Le REB devrait se maintenir à ce niveau, avec, dans certaines directions, la ha
 L’écart à la cible est notamment lié à l’incertitude pesant sur l’acquisition des équipements complémentaires nécessaires pour atteindre l’objectif fixé par le comité interministériel de la transformation publique (CITP) du 5 février 2021, afin de garantir la capacité de travail des agents en situation de télétravail. Il s’explique également par les incertitudes sur les niveaux de prix étant donné les tensions sur le marché et l’indisponibilité des équipements les plus économiques. Cette incertitude avait conduit à surestimer la prévision de dépenses.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 113 -->
 
 - Indicateur 3.5 (transversal) Efficience de la gestion immobilière
 
@@ -4314,7 +4210,6 @@ Le ratio entretien courant / SUB a augmenté, de manière notable, en 2021 par r
 Le résultat du ratio d’entretien lourd / SUB demeure à un niveau assez important en raison, principalement, d’un vieillissement naturel du parc domanial. Dans ce contexte, des travaux de mise en conformité (sécurité incendie, ascenseurs, etc.) et d’amélioration de sa performance énergétique sont engagés.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -4365,7 +4260,6 @@ Le résultat du ratio d’entretien lourd / SUB demeure à un niveau assez impor
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Présentation des crédits et des dépenses fiscales Programme n° 218 115 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4408,7 +4302,6 @@ Le résultat du ratio d’entretien lourd / SUB demeure à un niveau assez impor
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p116-t152 pages=116 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4448,7 +4341,6 @@ Le résultat du ratio d’entretien lourd / SUB demeure à un niveau assez impor
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Présentation des crédits et des dépenses fiscales Programme n° 218 117 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4499,7 +4391,6 @@ Le résultat du ratio d’entretien lourd / SUB demeure à un niveau assez impor
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -4549,7 +4440,6 @@ Le résultat du ratio d’entretien lourd / SUB demeure à un niveau assez impor
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Présentation des crédits et des dépenses fiscales Programme n° 218 119 -->
 
 <!-- tableau id=p119-t136 pages=119 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4570,7 +4460,6 @@ Le résultat du ratio d’entretien lourd / SUB demeure à un niveau assez impor
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -4613,7 +4502,6 @@ Le résultat du ratio d’entretien lourd / SUB demeure à un niveau assez impor
 Les crédits ont été modifies par un amendement transverse au programme (- 3 500 000 € sur le hors titre 2) destiné a gager les mesures prises en cours de débat.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 121 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4648,7 +4536,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi
 - Sortant de 0,028 M € en AE et 0,21 M€ en CP hors titre 2 (décret n°2021-831 du 28/06/2021), à destination du programme 129 «Coordination du travail gouvernemental» de la mission «Direction de l’action du Gouvernement» et destinés au financement de la montée en résilience du réseau interministériel de l’État (RIE) ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 - Sortant de 0,999 M€ en AE et en CP hors titre 2 (décret n°2021-831 du 28/06/2021), à destination du programme 129 «Coordination du travail gouvernemental» de la mission «Direction de l’action du Gouvernement» et destinés au financement d’ordinateurs sur le stock stratégique de l’État géré par la Direction interministérielle du numérique (DINUM) ;
 
@@ -4681,7 +4568,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi
 - Sortant de 0,10 M€ en AE/CP en titre 2 (décret n° 2021-830 du 28/06/2021), à destination du programme 305 « Stratégies économiques » de la mission « Économie » pour le financement de la contribution à la Présidence Française de l’Union Européenne (PFUE).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 123 -->
 
 ##### Décrets de virement (HT2)
 
@@ -4716,7 +4602,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi
 Les rattachements des crédits en hors titre 2 sont inférieurs aux montants prévus initialement en raison notamment des moindres ouvertures sur le fonds de concours « Participation du FIPHFP à des actions en faveur de l'insertion des personnels handicapés » (-1,6 M€)
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p124-t136 pages=124 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4763,7 +4648,6 @@ L’écart en ETPT entre la réalisation 2021 et la LFI retraitée des transfert
 Les corrections techniques (+16 ETPT) correspondent principalement aux apprentis et aux promotions inter-catégorielles.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 125 -->
 
 <!-- tableau id=p125-t175 pages=125 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4812,7 +4696,6 @@ Les primo-recrutements comprennent les concours externes ou internes (dès lors 
 Le PAP 2021 prévoyait 837 entrées. Les mouvements réellement intervenus, hors transferts, s’élèvent à 902 ETP. Cet écart s’explique notamment par un volume de mobilités des agents titulaires plus important que prévu.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4870,7 +4753,6 @@ La ligne « Autres » porte sur les effectifs :
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 127 -->
 
 Le programme comprend 5 243 ETPT :
 
@@ -4923,7 +4805,6 @@ La consommation totale de crédits de titre 2 est supérieure de 0,6 % à l’
 Cette hausse résulte principalement de l’impact du schéma d’emplois, des mesures catégorielles relatives aux assistants et conseillers techniques de service social, de la revalorisation des rémunérations des médecins de prévention, de l’augmentation des dépenses de secours, des versements au titre du capital décès, des indemnités de rupture conventionnelle et des allocations de retour à l’emploi ainsi que des rémunérations des personnels de la DGE transférées auprès du centre de services des ressources humaines du service des ressources humaines du secrétariat général des ministères économiques et financiers (CSRH-SG) et des personnels de la Direction générale des douanes et droits indirects (DGDDI) transférées auprès de la mission France Recouvrement.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 Le montant des prestations sociales relatives aux allocations pour retour à l’emploi s’est élevé à 1,3  M€ et a concerné 115 bénéficiaires.
 
@@ -4973,7 +4854,6 @@ L’exécution des crédits de titre 2 hors CAS « Pensions » du programme 21
 - une variation à la baisse (-3,6 M€) des dépenses regroupées sur la ligne « rebasage de dépenses au profil atypique - hors GIPA». Ce poste se compose du rachat de jours CET (-0,6 M€), des indemnités liées aux mesures de restructuration (-0,1 M€) et du poste « autres » (-3,0 M€) incluant les rappels sur exercice antérieur (-1,7 M€), la valorisation des autres impacts de la loi de transformation de la Fonction publique (-0,5 M€) et les indemnités pour rupture conventionnelles (-0,6 M€).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 129 -->
 
 L’indemnité dite de « garantie individuelle du pouvoir d’achat » (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 186  agents pour un coût de 68 683 € (6 agents de catégorie A+, 120 agents de catégorie A, 43 agents de catégorie B et 17 agents de catégorie C).
 
@@ -5012,7 +4892,6 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 L’enveloppe prévue en LFI 2021 a été réévaluée pour permettre le financement de la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations et à l’avenir de la fonction publique (PPCR) pour 0,52 M€,  la revalorisation indiciaire (0,17 M€) et la mise en œuvre du RIFSEEP (0,3 M€) des assistants et des conseillers techniques de service social ainsi que la revalorisation des rémunérations des médecins de prévention (0,27 M€) et du barème indemnitaire des secrétaires-assistantes (0,08 M€) pour montant total de 1,34 M€, supérieur de 0,82 M€ à la LFI.
 
@@ -5046,7 +4925,6 @@ Périmètre : les chiffres mentionnés concernent le périmètre des immeubles,
 (1) Surfaces : les surfaces SHON (surface hors œuvre nette), SUB (surface utile brute) et SUN (surface utile nette) sont calculées conformément aux notes de la direction de l’immobilier de l’État (DIE) concernant les définitions des surfaces, mesurages d’occupation et ratios.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 131 -->
 
 (2) Effectif : postes de travail des effectifs physiques logés dans l’ensemble du parc concerné, y compris prestataires et hors agents techniques des services généraux.
 
@@ -5061,7 +4939,6 @@ Périmètre : les chiffres mentionnés concernent le périmètre des immeubles,
 Les indicateurs du ratio d'efficience bureautique sont présentés dans la partie «  Objectifs et indicateurs de performance » de ce RAP.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -5099,7 +4976,6 @@ Le marché de conception et de mise en production arrivant à terme fin 2022, un
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 133 -->
 
 <!-- tableau id=p133-t155 pages=133 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5147,7 +5023,6 @@ L’objectif est de regrouper d’ici 2025 les 45 centres inventoriés sur le p�
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 Les efforts de concentration des centres d’hébergement engagés au MEFR depuis 2013 ont produit des résultats très positifs en réduisant à ce stade de 55 à 18 le nombre des sites d’exploitation opérationnels.
 
@@ -5172,7 +5047,6 @@ En 2021, le projet a bénéficié de financements, reconnaissant ainsi son rôle
 L’importance de RenoiRH est désormais reconnue par nombre de structures ministérielles qui souhaitent y adhérer, comme le ministère de l’Éducation nationale, de la jeunesse, des sports et de la recherche pour ses 188 000 agents non enseignants. Ayant démarré avec 60 000 agents des trois premiers ministères en gestion administrative en 2016, en 2024 RenoiRH gérera 400 000 dossiers sur un périmètre fonctionnel enrichi de la pré-liquidation de paye, de la gestion des temps et des activités, de la formation, d’un module indemnitaire, d’un outil de dématérialisation des actes et leur transmission dématérialisée au comptable au titre des pièces justificatives de la paye.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 135 -->
 
 <!-- tableau id=p135-t117 pages=135 -->
 | Année de lancement du projet | 2011 |
@@ -5215,7 +5089,6 @@ Le projet SIRANO concerne la rénovation du système d’information décisionne
 Dans un contexte marqué par l'augmentation des informations reçues par TRACFIN, le projet SIRANO vise à améliorer l'efficacité opérationnelle du service.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p136-t117 pages=136 -->
 | Année de lancement du projet | 2014 |
@@ -5262,7 +5135,6 @@ Le projet de Transformation Numérique de la Commande Publique (TNCP), porté co
 Les premiers bénéficiaires en seront les utilisateurs de la plateforme des achats de l’État (PLACE) et ceux de profils d’acheteurs mutualisés.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 137 -->
 
 A terme, le projet TNCP 2020-2022 devrait permettre de rendre interopérables les profils d’acheteur avec les autres systèmes d’information (SI) de la chaîne de la commande publique (ex : gestion financière, contrôles, archivage) et de développer une nouvelle économie des marchés publics, devenue entièrement numérique, capitalisant sur la donnée, plus sûre et plus performante en matière d’achats. Ses objectifs sont plus précisément :
 
@@ -5311,7 +5183,6 @@ Sur 2021, l’avancement du projet hors titre 2 a été conforme aux prévisions
 Si l’année 2020 a été consacrée aux chantiers initiaux, tels que la réalisation d’un standard numérique d’échange de la commande publique, 2021 a permis le lancement et l’avancement des principaux développements pour mettre en place l’interopérabilité des SI. L’ensemble des services et outils nécessaires à cette dernière devraient être finalisés en 2022.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 Le projet TNCP génère des gains sur la performance des achats et des gains ETP pour l’État, mais aussi pour les autres acheteurs publics. Ces économies diffuses sont portées par :
 
@@ -5324,7 +5195,6 @@ Le projet TNCP génère des gains sur la performance des achats et des gains ETP
 - une mutualisation des développements des outils et services (interopérabilité).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 139 -->
 
 <!-- tableau id=p139-t164 pages=139 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5358,7 +5228,6 @@ Le projet TNCP génère des gains sur la performance des achats et des gains ETP
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 Le montant des engagements non couverts par des crédits de paiement au 31/12/2021 s'élève à 283,15  M€. Il est en diminution de près de 13 M€  par rapport aux engagements non couverts par des crédits de paiement au 31/12/2020 et correspond notamment :
 
@@ -5369,7 +5238,6 @@ Le montant des engagements non couverts par des crédits de paiement au 31/12/20
 - aux dépenses relatives à l'action sociale ministérielle (13,18 M€).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 141 -->
 
 ### Justification par action
 
@@ -5423,7 +5291,6 @@ Le montant des engagements non couverts par des crédits de paiement au 31/12/20
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 Ces crédits ont permis de couvrir les dépenses de fonctionnement de l'Inspection Générale des Finances (IGF) et du Contrôle Général Économique et Financier (CGEFI).
 
@@ -5476,7 +5343,6 @@ Une partie des dépenses de l’ANJ, celles relatives à la communication ou l�
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 143 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT
 
@@ -5527,7 +5393,6 @@ La DAJ a par ailleurs bénéficié du fonds de concours créé en 2021 et intit
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT
 
@@ -5583,7 +5448,6 @@ Les dépenses diverses de fonctionnement de l’action n°02 concernent essentie
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 145 -->
 
 <!-- tableau id=p145-t160 pages=145 -->
 - **Titre** : Effectifs
@@ -5632,7 +5496,6 @@ La consommation de l’exercice 2021 s’est établie à 29 233 200 € en AE
 Elle se décompose en 28 614 570 € en AE et 30 272 891€ en CP de titre 3 et 618 631 € en AE et 512 653 € en CP de titre 5.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 ###### 1) Les dépenses de fonctionnement courant : 22 127 907 € en AE et 24 262 196 € en CP
 
@@ -5681,7 +5544,6 @@ Sont recensées en fonctionnement les dépenses de maintenance. L’exécution g
 Pour les projets bureautiques, le fonds de transformation ministériel (FTM) est venu en appui pour l’achat des matériels de rénovation des salles audiovisuelles. Les dépenses bureautiques ToIP (téléphonie par internet) ont été transférées dans les services d’infrastructures.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 147 -->
 
 En matière de dépenses d’infrastructure, la réalisation des projets a été tenue. Le projet de recâblage et de ToIP a pu être lancé pour les premiers sites d’administration centrale. De plus, des projets de sécurisation des infrastructures ont été priorisés.
 
@@ -5728,7 +5590,6 @@ Les moyens de fonctionnement dédiés à la gestion, l’entretien, l’exploita
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 L’année 2021 a été marquée par l’augmentation des dépenses de travaux, qui s’élèvent à 13,62 M€ en AE et 11,68 M€ en CP. Elle s’explique principalement par des opérations de grande envergure pour le relogement de directions d’administration centrale et par d’importants travaux de réaménagement de Bercy ou d’entretien de bâtiments à la vétusté croissante.
 
@@ -5764,7 +5625,6 @@ Les prévisions du PAP se fondaient pour 2021 sur la fin de la crise sanitaire e
 L’écart en AE et en CP s’explique principalement par le report de l’opération immobilière du bâtiment Vincent Auriol (travaux structurants). La consommation 2021 sur les travaux correspond, en AE et CP, aux derniers engagements et paiements des marchés de travaux des installations de sécurité de Bercy et aux marchés passés pour la rénovation du complexe immobilier de Bercy.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 149 -->
 
 ##### 2. Dépenses relatives à la logistique des services centraux : 0,04 M€ en AE et CP
 
@@ -5813,7 +5673,6 @@ Ces ajustements à la baisse de la programmation ont permis d’absorber un surc
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT
 
@@ -5869,7 +5728,6 @@ Ces dépenses, qui s’élèvent à 0,30 M€ en AE et 0,31 M€ en CP, ont po
 - frais de d’élection des tribunaux de commerce.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 151 -->
 
 ###### DÉPENSES D’INVESTISSEMENT
 
@@ -5918,7 +5776,6 @@ Ces dépenses concernent le versement d’une subvention de 40 000€ accordée
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p152-t146 pages=152 -->
 - **Titre** : DIRECTION DU BUDGET : 1,44 M€ en AE et 1,17 M€ en CP
@@ -5961,7 +5818,6 @@ La présentation ci-après distingue les dépenses de maintien en condition op�
 Certaines dépenses initialement considérées comme des dépenses de projet ont été repositionnées comme dépenses de MCO pour les raisons décrites infra.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 153 -->
 
 <!-- tableau id=p153-t140 pages=153 -->
 - **Titre** : DÉPENSES de MAINTIEN en CONDITION opérationnelle du SI CHORUS : 44,84 M€ en AE et 48,02 M€ en CP
@@ -6011,7 +5867,6 @@ Par ailleurs, les coûts d’accompagnement de terrain sont inférieurs aux pré
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 Les principales évolutions entre la prévision et l’exécution concernent les lignes suivantes :
 
@@ -6056,7 +5911,6 @@ Ces dépenses comprennent également, pour une faible part, les dépenses d’ap
 Les dépenses d’investissement s’élèvent à 0,14 M€ en AE et 0,29 M€ en CP. Par rapport à la prévision effectuée (3,8 M€ en AE et 4 M€ en CP), la moindre consommation s’explique pour partie par des dépenses qui relevaient du fonctionnement, alors qu’elles étaient inscrites dans le PLF en tant que dépenses d’investissement. Elle s’explique en outre par le report en 2022 de certaines opérations d’investissement, générant ainsi une sous consommation globale par rapport à la prévision établie dans le PLF 2021.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 155 -->
 
 <!-- tableau id=p155-t160 pages=155 -->
 - **Titre** : DIRECTION DES ACHATS DE L’ÉTAT (DAE) : 1,31 M€ en AE et 1,55 M€ en CP
@@ -6115,7 +5969,6 @@ Les dépenses d’investissement s’élèvent à 0,14 M€ en AE et 0,29 M€
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 ###### DIRECTION INTERMINISTÉRIELLE DE LA TRANSFORMATION PUBLIQUE (DITP) : 10,68 M€ en AE et 12,56 M€ en CP
 
@@ -6141,7 +5994,6 @@ En 2021, la DITP a également étendu son action aux démarches de consultation,
 Les nouvelles dépenses d’investissement et le recours à des financements externes pour certains projets (via le Fonds d’innovation et de transformation numérique) expliquent l’écart entre les consommations prévisionnelles et l’exécution réelle des dépenses de fonctionnement en 2021. De plus, les projets réalisés par la DITP et co-financés par les administrations bénéficiaires peuvent donner lieu à des rétablissements de crédits dans le cadre de conventions de refacturation. Les dépenses de fonctionnement ont ainsi été atténuées de 0,96 M€ en AE et en CP en 2021. Enfin, des engagements réalisés en 2020 ont été soldés avec des paiements intervenus en 2021. L’exécution en CP supérieure à celle en AE traduit en partie une reprise du rythme d’exécution de certains projets (ralentis durant la crise sanitaire de 2020) et une résorption des restes à payer.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 157 -->
 
 ###### DÉPENSES D’INVESTISSEMENT
 
@@ -6166,7 +6018,6 @@ Enfin, le FTM a permis l’amorçage ou l’accompagnement de projets structuran
 Les montants consommés prennent en compte les remboursements par l’URSSAF-Caisse Nationale et par la DGDDI des avances faites par le programme 218 en 2020 pour le projet de Portail Commun du Recouvrement (PCR), et qui ont minoré de 1,3 M€ la dépense.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p158-t132 pages=158 -->
 - **Titre** : La ventilation par type de dépenses est la suivante :
@@ -6209,7 +6060,6 @@ L’exécution des dépenses retrace l’amplification de la dynamique d’innov
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 159 -->
 
 <!-- tableau id=p159-t152 pages=159 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6256,7 +6106,6 @@ Au sein du budget global « action sociale et santé-sécurité au travail »,
 Un total de 45,46 M€ en AE et 45,53 M€ en CP a été consacré tant à la restauration collective qu’au financement du titre restaurant. Si les dépenses sont conformes aux prévisions de 45,5 M€, il convient de noter une hausse substantielle des dépenses de titres-restaurant (+2 M€ par rapport à l’année dernière) qui ont constitué une mesure palliative à la fermeture de certains restaurants administratifs au niveau local.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2021 -->
 
 ###### Le logement
 
@@ -6295,7 +6144,6 @@ En 2021, 1 M€ en AE/CP ont été consacrés au support de l’administration 
 Une partie des dépenses immobilières, relatives aux travaux réalisés dans les centres de vacances, les crèches, les restaurants et les implantations des différents réseaux locaux, n’est pas immobilisable et est imputée sur les dépenses de fonctionnement. En 2021, ces dépenses se sont élevées à 0,39 M€ en AE et 0,73 M€ en CP.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 161 -->
 
 - Les dépenses en matière de politique ministérielle de santé et sécurité au travail
 
@@ -6316,7 +6164,6 @@ Les prêts délivrés dans le cadre du dispositif d’aides et de secours au pro
 # PROGRAMME 302 : Facilitation et sécurisation des échanges
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Facilitation et sécurisation des échanges Programme n° 302 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6343,7 +6190,6 @@ Enfin, les services douaniers ont maintenu un haut niveau de contrôle de la con
 Au-delà de sa mission de contrôle, la DGDDI a également poursuivi son action dans le domaine de l’action économique et du dédouanement. L’entrée en vigueur du paquet TVA e-commerce au 1er juillet aura ainsi constitué l’un des jalons majeurs de l’année 2021. Conformément aux dispositions réglementaires, la DGDDI a développé un nouveau système de déclaration permettant aux opérateurs de déposer une déclaration au jeu de données simplifié pour les envois de e-commerce d’une valeur inférieure ou égale à 150 euros. Baptisé Delta H7, ce système a été conçu pour offrir une très haute disponibilité et permettre une plus grande fluidité du dédouanement. Au total, plus de 40 millions de déclarations auront été déposées via ce nouveau système entre le 1 er juillet et le 31 décembre. La montée en charge de ce système se poursuit en 2022.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Facilitation et sécurisation des échanges Bilan stratégique Programme n° 302 165 -->
 
 La DGDDI a par ailleurs été fortement mobilisée dans le cadre de la création du point de contact numérique unique aux frontières FRANCE SESAME. Fruit d'un partenariat entre la DGDDI, la Direction générale de l’alimentation (DGAL), la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) et la Direction générale des infrastructures, des transports et de la mer (DGITM), la plateforme FRANCE SESAME a été mise en service le 17 novembre 2021 sur les grands ports maritimes du Havre, de Dunkerque et de Marseille. FRANCE SESAME offre aux opérateurs des fonctionnalités de suivi en temps réel de l’état d’avancement des formalités et des contrôles liés au passage des marchandises soumises à contrôle vétérinaire, sanitaire ou phytosanitaire.
 
@@ -6364,7 +6210,6 @@ En matière de fiscalité, les travaux préparatoires nécessaires au transfert 
 Enfin, la douane a poursuivi sa politique volontariste en matière d'exploitation et de valorisation  de ses données, par la consolidation de son lac de données et le développement de plusieurs cas d’usage dans le cadre du projet « valorisation des données ». La mise à disposition et l’exploitation de la donnée demeureront au cœur des priorités de la DGDDI pour les années à venir, comme en témoigne l’axe 17 du contrat d’objectifs et de moyens signé en décembre 2021.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Facilitation et sécurisation des échanges Programme n° 302 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6389,7 +6234,6 @@ Enfin, la douane a poursuivi sa politique volontariste en matière d'exploitatio
 ##### INDICATEUR 3.2 : Efficacité des contrôles douaniers et fiscaux
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 167 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6433,7 +6277,6 @@ Le sous-indicateur « Nombre d’organisations criminelles entravées par les s
 - le nombre d’organisations criminelles identifiées et entravées par la Direction Nationale du Renseignement et des Enquêtes Douanières (DNRED) répondant aux 4 critères suivants : dossier ayant donné lieu à la notification d'une infraction réprimée par un ou des articles du CDN /CGI prévoyant une peine d'emprisonnement d’au moins quatre ans (articles 414 alinéa 2, 414 alinéa 3, 415, 451 bis, 459 du CDN et article 1810 alinéa 10 du CGI sous couvert du 1811), dossier donnant lieu à des suites judiciaires, pour lequel existe une association structurée, établie dans le temps et comptant plus de deux personnes (cf. décision-cadre 2008/841 du Conseil du 24 octobre 2008) et dossier dont les investigations doivent être formalisées et exploitables en procédure judiciaire.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -6485,7 +6328,6 @@ Le nouveau format de cet indicateur a été intégré au PAP pour l’année 202
 Avec un total de 94 organisations criminelles entravées, la performance 2021 est orientée à la hausse par rapport aux années antérieures. La prévision fixée pour 2021 est ainsi atteinte.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 169 -->
 
 La contribution de la direction nationale du renseignement et des enquêtes douanières (DNRED) à ce résultat est stable, avec 42 organisations criminelles entravées. Le service des enquêtes judiciaires des finances (partie douane judiciaire) voit sa performance augmenter de manière significative (+24 %). Ce résultat s’explique notamment par la clôture par les officiers de douane judiciaire du SEJF d’un nombre important de dossiers d’enquête répondant aux critères de cet indicateur (criminalité organisée). De manière générale, les enquêtes judiciaires portant sur des faits de contrebande ou d’escroquerie à la TVA, qui constituent une part importante des enquêtes confiées aux officiers de douane judiciaire, comportent nécessairement un volet international et tendent de plus en plus à mettre en évidence des réseaux criminels structurés.
 
@@ -6528,7 +6370,6 @@ L’indicateur évalue le pourcentage de rescrits délivrés dans des délais r�
 - le pourcentage des rescrits issus de la loi pour un État au service d’une société de confiance délivrés dans les trois mois.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -6591,7 +6432,6 @@ Introduit au PAP pour la première fois en 2020, cet indicateur vise à mesurer 
 Ces rescrits comprennent les rescrits liés au dédouanement (renseignements tarifaires contraignants, renseignements contraignants sur l’origine, avis sur la valeur en douane), ainsi que les rescrits ESSOC (classements fiscaux et prises de position formelle de l’administration). La DGDDI aura délivré près de 8 300 rescrits en 2021, soit un chiffre en hausse constante ces dernières années (+25 % par rapport à 2018). Cette augmentation du nombre de rescrits délivrés ne s’est pas traduite par une dégradation des délais de délivrance puisque le taux de réponse aux demandes de rescrit dans les délais réglementaires poursuit sa tendance haussière pour s’établir à 97% en 2021, pour un taux estimé à 90% en 2019 lors de la création de l'indicateur.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 171 -->
 
 Les services de la DGDDI ont maintenu un haut niveau d’engagement afin de respecter les délais réglementaires en matière de délivrance de rescrits, dans un contexte marqué par la déconcentration de la délivrance des renseignements tarifaires contraignants (RTC), intervenue au 1er janvier 2021. Comme en 2020, cette augmentation s’explique essentiellement par la hausse du nombre de RTC délivrés dans les délais réglementaires, les RTC représentant une part prépondérante des rescrits délivrés par la DGDDI. Le transfert de cette compétence depuis la direction générale vers le Service national douanier de remboursement et de délivrance de renseignements tarifaires contraignants (SND2R) a donc permis le maintien d’un service public de qualité à destination des opérateurs recherchant la sécurisation de leurs opérations commerciales à l’international. La prévision conservatrice qui avait été établie pour 2021 du fait des incertitudes liées au transfert de cette activité est ainsi dépassée.
 
@@ -6612,7 +6452,6 @@ La DGDDI poursuivra sa politique de dématérialisation dans les années à ven
 Le taux de satisfaction des opérateurs du commerce international est orienté à la baisse en 2021, avec 82,9  % de sondés qui se déclarent satisfaits ou très satisfaits, pour une prévision établie à 93 %. La part des « non satisfaits » reste toutefois inférieure à 5 %, tandis que la part des opérateurs du commerce international s’étant déclarés « neutres » est en augmentation. L’analyse des éléments littéraux apportés par les opérateurs dans le questionnaire est en cours et permettra d’identifier plus précisément les motifs d’insatisfaction remontés.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Améliorer l'efficacité de la collecte et des contrôles en matière douanière et fiscale
 
@@ -6668,7 +6507,6 @@ Remarque : les dépenses engagées pour l'année 2020 ont été mises à jour, c
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 173 -->
 
 Commentaires techniques
 
@@ -6723,7 +6561,6 @@ Avec 97,93%, le taux de recouvrement des créances non contentieuses des profess
 Le transfert des missions fiscales constitue le principal élément d’explication au léger infléchissement du taux de civisme fiscal observé en 2021. Le transfert à la DGFiP du recouvrement de la TVA pétrole et de la TGAP, intervenu au 1er janvier 2021, s’est ainsi traduit par une réduction du nombre de bordereaux créditaires traités par la DGDDI, pour lesquels le taux de civisme fiscal est structurellement supérieur à celui relatif aux sommes à recouvrer (SAR), avec un niveau proche de 100% (99,81% en 2021). En outre, ces fiscalités représentant une volumétrie conséquente en montant, le transfert se traduit par une augmentation de la part des fiscalités moins aisément recouvrables dans les créances de la DGDDI. Dans ce contexte, une dégradation structurelle du taux de civisme fiscal est attendue par la DGDDI pour les années à venir.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Nombre de contentieux fiscaux à enjeu (indicateur 3.2.1)
 
@@ -6744,7 +6581,6 @@ Cette amélioration s’explique notamment par la reprise des contrôles physiqu
 La part des contrôles réalisés à l’aide de la cellule datamining sur le total des prescriptions du SARC s’établit à 26 % en 2021, pour une prévision fixée à 50%. Cette performance en retrait par rapport à la prévision s’explique par deux facteurs. D’une part, la livraison tardive du cas d’usage « minoration de valeur » développé dans le cadre du projet « Valorisation des données » s’est traduite par une baisse des cibles issues du datamining. D’autre part, la forte hausse des cibles issues de l’analyse de risque classique en ce qui concerne la protection des intérêts financiers de l’UE a engendré une dégradation du ratio.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 175 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6799,7 +6635,6 @@ La part des contrôles réalisés à l’aide de la cellule datamining sur le t
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6846,7 +6681,6 @@ La part des contrôles réalisés à l’aide de la cellule datamining sur le t
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 177 -->
 
 <!-- tableau id=p177-t344 pages=177 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6885,7 +6719,6 @@ La part des contrôles réalisés à l’aide de la cellule datamining sur le t
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6932,7 +6765,6 @@ La part des contrôles réalisés à l’aide de la cellule datamining sur le t
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 179 -->
 
 <!-- tableau id=p179-t164 pages=179 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -6982,7 +6814,6 @@ La part des contrôles réalisés à l’aide de la cellule datamining sur le t
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p180-t136 pages=180 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -6993,7 +6824,6 @@ La part des contrôles réalisés à l’aide de la cellule datamining sur le t
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 181 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7020,7 +6850,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -7069,7 +6898,6 @@ L'amendement n°1236 présenté par le Gouvernement, sous l'article 33 état B d
 Après la prise en compte de cet amendement, les crédits votés en loi de finances initiale pour 2021 s'élèvent à 1 572 623 991 € en AE et 1 564 944 129 € en CP.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 183 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7112,7 +6940,6 @@ Décret n° 2021-830 du 28 juin 2021 portant virement de crédits d’un montant
 - 620 256 € en AE et en CP (HT2) destinés au financement de prestations d’hébergement (location de baies informatiques) dans le Centre serveur des Douanes à Osny et 292 525 € en AE et en CP (HT2) dans le Datacenter de Toulouse ;
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 - 106 114 € en AE et en CP (T2) à destination du programme 218 « Conduite et pilotage des politiques économiques et financières », et destiné au financement de la contribution au recrutement de 2 agents contractuels par la mission interministérielle France-Recouvrement.
 
@@ -7150,7 +6977,6 @@ Sur le titre 2, le programme 302 n'a pas eu besoin de recourir à la réserve de
 En hors titre 2, l’annulation de crédits de 4,7 M€ portée par la loi de finances rectificative n°2021-953 du 19 juillet 2021 est venue diminuer la réserve de précaution disponible. Le reste de la réserve, 7,6  M€ en AE et 7,3 M€ en CP a été dégelé en fin de gestion pour faire face à des dépenses imprévus mis à la charge de la DGDDI.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 185 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7194,7 +7020,6 @@ La baisse du plafond d'emplois en 2021 à périmètre constant s'établit à -2
 Les corrections techniques à hauteur de -46 ETPT, représentent l'effet des différences entre les dates de gestion et celles retenues en budgétisation ainsi que la variation du nombre d'emplois pour les apprentis et les auxiliaires.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p186-t149 pages=186 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -7254,7 +7079,6 @@ Toutes catégories confondues, 773 départs sont intervenus en 2021 (hors transf
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 187 -->
 
 Avec un schéma d’emplois à -178 ETP, le PAP 2021 prévoyait 583 entrées dont 438 primo-recrutements et 145 autres entrées.
 
@@ -7296,7 +7120,6 @@ Compte tenu du surplus global de sorties (+12 ETP), les entrées ont été ajust
 - La rubrique « Autres » réunit les services à compétence nationale de la DGDDI qui sont, par ordre décroissant des effectifs : la direction nationale des gardes-côtes de la douane (DNGCD) créée au 1 er juillet 2019, la direction nationale du renseignement et des enquêtes douanières (DNRED), la direction nationale du recrutement et de la formation professionnelle (DNRFP) comprenant les écoles de formation de la Rochelle et de Tourcoing, le centre informatique douanier (CID) et la direction nationale des statistiques et du commerce extérieur (DNSCE), le service d'enquêtes judiciaires des finances (SEJF), l'unité opérationnelle du "Passenger Name Record" (PNR) et le service d'analyse de risque et de ciblage (SARC).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p188-t136 pages=188 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -7350,7 +7173,6 @@ Au titre de l'année scolaire 2020-2021, la direction générale des douanes et 
 Unités de mesures : Les unités de gestionnaires sont exprimées en ETP : l'équivalent temps plein emploi prend en compte la quotité de travail mais pas la durée de la période d'emploi sur l'année, ni la sur-rémunération éventuelle liée au temps partiel. Les effectifs gérés sont exprimés en ETP.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 189 -->
 
 ###### Descriptifs des grandes catégories d'effectifs de gestionnaires :
 
@@ -7425,7 +7247,6 @@ Le périmètre retenu intègre les agents :
 - Les agents en réorientation professionnelle dans la mesure où ils ne sont pas mis en disponibilité.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 En revanche ne sont pas comptabilisés, les agents :
 
@@ -7508,7 +7329,6 @@ Les prestations relatives aux allocations pour perte d'emplois s'élèvent à 0,
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 191 -->
 
 L'exécution des crédits de titre 2 hors CAS « Pensions » du programme s'est élevée à 860,14 M€ soit une exécution inférieure de 16,92 M€ à la LFI 2021. Cet écart recouvre notamment :
 
@@ -7531,7 +7351,6 @@ En variation, la modification des modalités de calcul du capital décès (décr
 La ligne « autres variations des dépenses de personnel » comprend les rétablissements de crédits (0,13 M€), la contribution à France recouvrement (0,079 M€) et des rappels sur années antérieures (-0,62 M€).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p192-t136 pages=192 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7573,7 +7392,6 @@ L'action sociale (aide aux familles, logement, restauration, secours...) est por
 Le P302 porte également des crédits d’action sociale, qu’il s’agisse de subventions à l’association «  Œuvre des orphelins des douanes » et à la mutuelle des douanes. Le programme subventionne en outre l’établissement public de la Masse des douanes, dans le cadre de l'action sociale d'hébergement. Enfin, des secours financiers sont versés à des ayants droit, fonctionnaires ou non, à qui la Nation accorde son mérite (dispositif fermé depuis 2006).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 193 -->
 
 <!-- tableau id=p193-t164 pages=193 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7607,7 +7425,6 @@ Le P302 porte également des crédits d’action sociale, qu’il s’agisse de 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 Les engagements non couverts par des CP au 31 décembre 2021 s’élèvent à 169,9 M€, en baisse de 5 M€ par rapport au montant de l’exercice précédent (175 M€ au 31 décembre 2020).
 
@@ -7624,7 +7441,6 @@ Dans le détail, les restes à payer au 31 décembre 2021 concernent principale
 - Les moyens de la surveillance : 29,5 M€, niveau en baisse par rapport à l'exercice précédent (36,8 M€).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 195 -->
 
 ### Justification par action
 
@@ -7673,7 +7489,6 @@ Les effectifs correspondant à cette action sont ceux des brigades de surveillan
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 ##### 1) Dépenses de fonctionnement (14,69 M€ en AE et 13,23 M€ en CP)
 
@@ -7692,7 +7507,6 @@ En ce qui concerne les moyens terrestres de la surveillance, les crédits ont é
 Concernant les investissements en informatique, les dépenses ont été moindres que prévues (0,91  M€ en AE et 0,53 M€ en CP contre 3,38 M€ en AE et 3,27 M€ en CP prévus en PAP). Ces derniers ont été consacrés au développement des applications et informatiques dédiées à l’action de lutte contre la fraude (refonte du système d’information de lutte contre la fraude).
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 197 -->
 
 <!-- tableau id=p197-t161 pages=197 -->
 - **Titre** : ACTION 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen
@@ -7741,7 +7555,6 @@ Les effectifs correspondent aux services de pilotage opérationnel des contrôle
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 ##### 1) Dépenses de fonctionnement : 31,89 M€ en AE, 22,95 M€ en CP
 
@@ -7764,7 +7577,6 @@ L’écart en AE entre la prévision inscrite en PAP 2021 et l’exécution, s�
 S'agissant des dépenses informatiques, la contribution de la douane au PNR, devenu SNDV, sur le volet des investissements, s'élève à 0,02 M€ en CP. Le solde correspondant à des acquisitions logicielles pour la sécurité des moyens aéromaritimes (0,09 M€ en AE et 0,42 M€ en CP) et à la clôture d'engagements juridiques (-0,22 M€ en AE).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 199 -->
 
 <!-- tableau id=p199-t161 pages=199 -->
 - **Titre** : ACTION 04 – Promotion des échanges internationaux et qualité du dédouanement
@@ -7809,7 +7621,6 @@ L'action s'inscrit dans un mouvement encouragé au niveau de l'Organisation mond
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 ##### 1) Dépenses de fonctionnement : 7,18 M€ en AE et 8,27 M€ en CP
 
@@ -7836,7 +7647,6 @@ Le projet France Sésame, dont l’ambition est de fluidifier la circulation des
 Enfin, les travaux entamés depuis 2019 pour la refonte technique du système d’information SOPRANO, qui supporte le processus dématérialisé de demandes d’autorisations douanières et fiscales octroyées aux opérateurs, se sont poursuivis en 2021.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 201 -->
 
 <!-- tableau id=p201-t161 pages=201 -->
 - **Titre** : ACTION 05 – Fiscalité douanière, énergétique et environnementale
@@ -7884,7 +7694,6 @@ Cette action a pour finalité la perception des droits et taxes confiées à la 
 Les crédits ont servi au financement des prestations d’assistance à maîtrise d’ouvrage (AMOA) et de maintenance pour les applications informatiques de la douane dans le domaine de la fiscalité.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 Il s'agit notamment des logiciels contribuant à la fiscalité énergétique (TETICE pour la taxation intérieure de consommation sur les produits énergétiques), à la fiscalité routière (TSVR pour la taxation sur les véhicules routiers), ainsi que pour la gestion des mouvements de marchandises soumises à accises (EMCS GAMMA) dont le projet de modernisation a été lancé essentiellement dans sa partie étude préalable (cadrage technique et fonctionnel).
 
@@ -7914,7 +7723,6 @@ Les montants versés en 2021 s’élèvent à 5,42 M€ en AE et CP. Ils corres
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 203 -->
 
 Cette action vient en support des actions "métier" du programme et regroupe les services dont les activités de soutien permettent l'exercice des missions opérationnelles. Le périmètre de l'action correspond aux fonctions d'état-major et de pilotage des services (commandement et secrétariat général des directions territoriales, services de l'administration centrale), à la gestion des ressources humaines (y compris la formation professionnelle) et des moyens budgétaires, informatiques et immobiliers.
 
@@ -7960,7 +7768,6 @@ Les dépenses de fonctionnement exécutées sur l’action 6 se présentent comm
 - Les autres dépenses de l’État occupant se décomposent de la manière suivante : énergie et fluides (6,09 M€ en AE et 6,04 M€ en CP), dépenses du propriétaire dont l’entretien lourd (2,96 M€ en AE et 2,89 M€ CP) et les autres dépenses d’immobilier (entretien du locataire, marchés de nettoyage, gardiennage, taxes) pour 20,01 M€ en AE et 20,66 M€ en CP.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 ###### B. Informatique :
 
@@ -7997,7 +7804,6 @@ L’écart avec la prévision PAP est principalement lié aux frais de déplacem
 - 74,06 M€ en AE et en CP consacrés à la mise en paiement des mises à disposition tardives des droits de douane (ressources propres traditionnelles ou RPT) à l’Union européenne. Cette dépense concerne principalement un dossier réglé par la France à l’Union Européenne pour un montant de 72,98 M€ en AE et CP. En effet, la Commission a identifié un phénomène de fraude à l’échelle de l’Union européenne consistant en une minoration significative de la valeur déclarée d’importation de textiles et de chaussures en provenance de Chine. Cette fraude à conduit à une perte systématique de RPT sur plusieurs années (2012 à 2019). Par conséquent la Commission a exigé le paiement des mises à dispositions correspondantes aux pays concernés. Le programme 302 a bénéficié d’une ouverture de crédits en loi de finances rectificative n°2021-1549 du 1er décembre 2021 pour le paiement de ces dépenses exceptionnelles.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 205 -->
 
 ##### 2) Dépenses d'investissement : 13,50 M€ en AE et 17,24 M€ en CP
 
@@ -8028,7 +7834,6 @@ La crise sanitaire a impliqué un changement dans l’organisation du travail e
 Le système de téléphonie fixe étant obsolète, l’infrastructure doit être remplacée. L’étude initiée en 2019 et poursuivie en 2020 a permis l’achat en 2021 de l’ensemble des matériels et prestations projet associées qui seront mis en œuvre en 2022.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 En matière d’infrastructures, un investissement en plateformes pour les projets applicatifs majeurs a été réalisé en 2021, à savoir :
 
@@ -8064,7 +7869,6 @@ La subvention annuelle versée à l’établissement public administratif de la
 Cette action regroupe l'ensemble des dépenses d'intervention pour le soutien et la transformation du réseau des débitants de tabac.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 207 -->
 
 <!-- tableau id=p207-t172 pages=207 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8107,7 +7911,6 @@ De manière générale, malgré un contexte sanitaire dégradé, le niveau de co
 L’écart entre la prévision de dépenses et l’exécution s’explique par une forte augmentation des aides de compensation à la perte d’activité (+9 M€) et notamment sur la remise transitoire (RT). Créée en 2018 pour compenser les augmentations de fiscalité programmées dans le cadre de la trajectoire fiscale, la remise transitoire est versée à chaque buraliste éligible à la fin d’un trimestre échu. Les évolutions très atypiques du marché du tabac en 2020 ont bouleversé le fonctionnement du dispositif, calibré pour soutenir l’activité des buralistes les plus fragiles enregistrant habituellement des pertes de chiffres d’affaires dont, par exemple, ceux situés en zone frontalière.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2021 -->
 
 Selon un fonctionnement erratique, le marché du tabac a connu plusieurs mois de hausses importantes des ventes en volume en 2020 avant d’enregistrer plusieurs baisses conséquentes au cours du premier semestre 2021. Ces variations importantes et imprévisibles ont mécaniquement gonflé les montants de remise transitoire dus aux buralistes au titre des deuxième et troisième trimestres 2021. L’aide, initialement budgétée pour 12 M€ AE=CP, a été finalement exécutée à 27 M€ AE=CP. Faute de disponible budgétaire et de trésorerie pour couvrir cette sur-exécution substantielle de la remise transitoire, la douane a sollicité et obtenu une ouverture de crédits en loi de finances rectificative.
 

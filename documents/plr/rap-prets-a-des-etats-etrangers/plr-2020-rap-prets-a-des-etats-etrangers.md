@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -139,7 +138,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÊTS À DES ÉTATS ÉTRANGERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -180,7 +178,6 @@ La quatrième section est :
 Nature des crédits inscrits : les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Prêts à des États étrangers Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -224,7 +221,6 @@ L'écart entre le solde prévu et le solde réalisé provient du niveau de dépe
 L'écart entre le solde prévu et le solde réalisé provient d’un niveau de dépenses exécutées (70,8 M€), nettement inférieur à la prévision (250,3 M€), en raison du report de traitements de dette initialement prévus en 2020. La signature de l’accord bilatéral le 26 novembre 2020 entre la France et la Somalie a permis de mettre en œuvre les recommandations du Procès-Verbal agréé le 31 mars 2020 entre la Somalie et les créanciers du Club de Paris. Suite à la signature de cet accord, une opération de refinancements de créances via le programme 852 a été réalisée pour un montant de 70,8 M€, soit le montant intégral des dépenses exécutées en 2020.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### Justification de l’écart entre le solde prévu et le solde réalisé au titre de la section n° 3
 
@@ -235,7 +231,6 @@ L'écart entre le solde prévu et le solde réalisé provient de décaissements 
 Le solde est revu légèrement à la hausse en conformité avec l’échéancier complet de remboursement en capital fourni par la Commission européenne, qui remplace de précédentes estimations.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Prêts à des États étrangers Mission 11 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -262,7 +257,6 @@ Les recettes constatées sur la section « Prêts du Trésor à des États étra
 Par rapport à la prévision de la LFI 2020 (284,2 M€), le montant des recettes constatées s’établit à 276,8 M€. Cet écart, minime, provient de reports de créances dont plusieurs pays ont demandé à bénéficier pour faire face à la crise, dans le cadre de l’initiative de suspension du service de la dette (ISSD) prise par le Club de Paris. En 2020, le Lesotho, la Mauritanie, le Myanmar, le Népal, le Pakistan et le Sénégal n’ont pas versé les remboursements attendus.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### Justification de l’écart entre le montant des recettes constatées et le montant des recettes prévues au titre de la section n° 2
 
@@ -277,7 +271,6 @@ Il n'y a pas d'écart constaté : conformément à la prévision de la loi de fi
 Le solde est revu légèrement à la hausse en conformité avec l’échéancier complet de remboursement en capital fourni par la Commission européenne, qui remplace de précédentes estimations.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Prêts à des États étrangers Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -320,7 +313,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -344,7 +336,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Prêts à des États étrangers Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -382,7 +373,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## PRÊTS DU TRÉSOR À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -417,7 +407,6 @@ Compte tenu de la multiplicité des secteurs d’intervention, de la grande vari
 INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 France 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -458,7 +447,6 @@ Différents facteurs exogènes, indépendants de l’activité du programme (dil
 En 2020, l’indicateur se situe à  83,33 %. Six protocoles signés en 2018 dans cinq pays (Indonésie, Mali, Sénégal, Tunisie et Ukraine) sont concernés par l’indicateur et cinq sur six (Indonésie, Mali, Sénégal et Ukraine) ont fait l’objet d’une imputation dans un délai de deux ans après la signature. Le protocole signé avec la Tunisie a fait l’objet d’une imputation en janvier 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -495,7 +483,6 @@ En 2020, l’indicateur se situe à  83,33 %. Six protocoles signés en 2018 da
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 France 21 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -538,7 +525,6 @@ En 2020, l’indicateur se situe à  83,33 %. Six protocoles signés en 2018 da
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -560,7 +546,6 @@ En 2020, l’indicateur se situe à  83,33 %. Six protocoles signés en 2018 da
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la JUSTIFICATION AU PREMIER EURO Programme n° 851 France 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -597,7 +582,6 @@ En 2020, l’indicateur se situe à  83,33 %. Six protocoles signés en 2018 da
 478,6 M€ ouverts en loi de finances initiale en AE et 68,1 M€ en CP ont fait l’objet d’une annulation en loi de finances rectificative pour tenir compte du décalage constaté entre les prévisions de signature des protocoles, le rythme de déroulement des négociations et du ralentissement de plusieurs projets du fait de la crise sanitaire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -634,7 +618,6 @@ En 2020, l’indicateur se situe à  83,33 %. Six protocoles signés en 2018 da
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la JUSTIFICATION AU PREMIER EURO Programme n° 851 France 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : Échéancier prévisionnel des crédits de paiement (CP) sur les autorisations d’engagement (AE) restant à couvrir au 31/12/2020 :
@@ -649,7 +632,6 @@ Le volume des AE sur années antérieures non couvertes par des CP au 31 déce
 Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volant d’AE non couvertes par des CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -687,7 +669,6 @@ En 2020, 7 protocoles de prêts (6 concessionnels et 1 direct) ont été signés
 Le montant d’engagement présenté (-1,44 M€ d'AE) résulte des engagements effectivement réalisés (317,7 M€), déduction faite de 319,14 M€ d’apurements de divers.protocoles. En 2020, un effort particulier a été apporté à l’exercice d’annulation de protocoles inusités soit parce que l’Etat receveur a choisi d’autres formes de financement ou des industriels non français soit parce que les opérations ont été abandonnées ou réduites après mise en vigueur du prêt.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la JUSTIFICATION AU PREMIER EURO Programme n° 851 France 27 -->
 
 La consommation de CP représente 252,5 M€. Les principaux décaissements ont concerné les projets suivants : en Mongolie, la création d’unités de secours aériens (32 M€) ; au Maroc, les équipements ferroviaires pour la LGV Tanger-Casablanca (26,15 M€) et la fourniture de 30 locomotives à l’ONCF (16 M€) ;  au Sénégal, l’installation de candélabres solaires (25,23 M€) ; au Vietnam, la ligne pilote de transport ferré urbain de Hanoï (25 M€ +15,73 M€) ;  au Sénégal, le TER reliant Dakar à Diamniadio (23,6 M€) ; au Mali, le déploiement de la TNT (15,25 M€) ; en Ukraine, la fourniture d’hélicoptères (12,31 M€).
 
@@ -720,7 +701,6 @@ Enfin, en 2020, le CGEFi a livré à la DG Trésor sept évaluations sur la part
 ## PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -749,7 +729,6 @@ L'année 2020 a permis de concrétiser le traitement de la dette de la Somalie. 
 La détérioration de l’indicateur de performance du programme depuis quelques années traduit la situation préoccupante en matière de dette de plusieurs pays bénéficiaires de l’initiative PPTE.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Prêts à des États étrangers pour consolidation de dettes envers la France BILAN STRATÉGIQUE Programme n° 852 31 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -758,7 +737,6 @@ La détérioration de l’indicateur de performance du programme depuis quelques
 ### INDICATEUR 1.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -789,7 +767,6 @@ Plusieurs pays bénéficiaires de l’initiative PPTE apparaissent ainsi dans un
 Cette dégradation générale de la soutenabilité de la dette est en partie due à la crise sanitaire actuelle ainsi qu’à des évènements climatiques et sécuritaires, mais également à des dérapages budgétaires, à la variation des taux de change ou encore au recours à des financements externes auprès du secteur privé ou à d’autres créanciers souverains non membres du Club de Paris, afin de financer le développement.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 33 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -824,7 +801,6 @@ Cette dégradation générale de la soutenabilité de la dette est en partie due
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -865,7 +841,6 @@ Cette dégradation générale de la soutenabilité de la dette est en partie due
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -887,7 +862,6 @@ Cette dégradation générale de la soutenabilité de la dette est en partie due
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -924,7 +898,6 @@ Cette dégradation générale de la soutenabilité de la dette est en partie due
 Une partie des crédits ouverts sur ce programme en loi de finances initiale, devenue inutile en cours d'année,  a été annulée par la loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 37 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -961,7 +934,6 @@ Une partie des crédits ouverts sur ce programme en loi de finances initiale, de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -999,7 +971,6 @@ Suite à la signature d’un accord bilatéral entre la France et la Somalie le 
 ## PRÊTS À L'AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1028,7 +999,6 @@ Outre les programmes du présent compte de concours financiers (programmes 851, 
 Dans la mesure où le présent programme du compte spécial participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme 110, voire dans certains cas cofinancés par le programme 110, ses performances ne peuvent être isolées. De ce fait, il a été décidé que les objectifs structurants définis dans le cadre du programme 110, ainsi que les indicateurs de performance correspondants, seraient communs aux deux programmes et intégrés en totalité dans les projets et rapports annuels de performances du programme 110.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 41 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1063,7 +1033,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1104,7 +1073,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 43 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1126,7 +1094,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1163,7 +1130,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 L’annulation de 177,3 M€ de CP en loi de finances rectificative traduit le retard et la forte sous-exécution constatés en 2020, du fait de la crise liée à la pandémie de covid-19, sur les décaissements de projets de l’AFD adossés à de la ressource à conditions spéciales.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 45 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1200,7 +1166,6 @@ L’annulation de 177,3 M€ de CP en loi de finances rectificative traduit le�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1244,7 +1209,6 @@ Les crédits budgétaires du programme 853 sont eux-mêmes décaissés selon le 
 ## PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1267,7 +1231,6 @@ L’action du FESF et du MES s'est substituée aux prêts bilatéraux du program
 Le remboursement en capital de la Grèce a débuté en 2020, pour un montant cumulé sur l’année de 149,61 M€. Un mouvement correspondant en recettes a donc été enregistré en 2020.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 49 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1302,7 +1265,6 @@ Le remboursement en capital de la Grèce a débuté en 2020, pour un montant cum
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1340,7 +1302,6 @@ Total des CP prévus en LFI 0 0
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 51 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1373,7 +1334,6 @@ Total des CP prévus en LFI 0 0
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1410,7 +1370,6 @@ Total des CP prévus en LFI 0 0
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 53 -->
 
 ### JUSTIFICATION PAR ACTION
 

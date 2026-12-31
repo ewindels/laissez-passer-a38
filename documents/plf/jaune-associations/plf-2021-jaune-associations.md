@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
@@ -65,7 +64,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations PRÉSENTATION GÉNÉRALE 5 -->
 
 # Présentation générale
 
@@ -82,7 +80,6 @@ Le présent document présente les orientations stratégiques de la politique na
 D’autre part, la liste des crédits attribués diffusée dans un format électronique et classée en fonction des programmes sur lesquels les versements sont imputés.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2021 -->
 
 # Orientations stratégiques
 
@@ -113,7 +110,6 @@ Deux rapports ont permis la consolidation du troisième pilier de la feuille de 
 Les mesures de simplification de la gestion associative entreprises sont poursuivies afin que les bénévoles puissent consacrer leur énergie à l’action. De nouvelles démarches en ligne des associations seront facilitées avec Le Compte association et Le Compte bénévole.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 7 -->
 
 En matière d’accompagnement des associations, un nouveau schéma de l’organisation de l’accompagnement de la vie associative locale est expérimenté dans les régions de Nouvelle-Aquitaine, des Hauts-de-France et du Centre-Val de Loire avant le déploiement progressif dans les autres régions.
 
@@ -149,7 +145,6 @@ Plus de 96 700 versements aux associations au niveau des programmes constituent 
 Plus de 60 % des versements aux associations au niveau des programmes sont des subventions et leur montant représente 84,3 % de l’ensemble des montants versés, soit 6,5 milliards d’euros. Les prestations de services s’élèvent à 392 millions d’euros, soit 5,1 % du total des montants versés mais correspondent à 30,3 % du nombre de versements. Le montant moyen des prestations de service par association est d’environ de 13 400 euros, mais la moitié des prestations de service sont inférieures à 1 200 euros et 10 % sont supérieures à 15 000 euros.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2021 -->
 
 <!-- tableau id=p008-t158 pages=8 -->
 - **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
@@ -172,7 +167,6 @@ Plus de 60 % des versements aux associations au niveau des programmes sont des s
 Les trois quarts (75,9 %) de l’ensemble des versements aux associations au niveau des programmes (73 420 sur 96 737) sont constitués de montants inférieurs à 20 K€. Le montant de ces versements aux associations au niveau des programmes compte pour 4,1 % dans le montant total des versements aux associations. À l’opposé, 9,0 % des versements aux associations au niveau des programmes sont constitués de montants supérieurs ou égaux à 100 K€ (3,3 % sont mêmes constituées de montants supérieurs ou égaux à 500 K€) et représentent 87,7 % du montant total des versements aux associations au niveau des programmes (71,2 % pour les versements supérieurs ou égaux à 500 K€). La part des versements de subventions dont le montant est inférieur à 20 K€ est un peu plus faible (69 %) et 13 % des versements de subventions sont supérieurs ou égaux à 100 K€. Le montant moyen des versements de subventions (107 900 €) est ainsi supérieur à celui de l’ensemble des versements (80 000 €).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 9 -->
 
 <!-- tableau id=p009-t390 pages=9-10 -->
 - **Titre** : RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
@@ -223,7 +217,6 @@ Les trois quarts (75,9 %) de l’ensemble des versements aux associations au niv
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2021 -->
 
 La segmentation des versements par mission du budget de l’État, ainsi qu’aux programmes budgétaires correspondants, témoigne de leur articulation avec les politiques publiques mises en œuvre. Leur classement par ministère n’a pas été retenu dans la mesure où les changements de périmètres ministériels compliquent la lecture des données.
 
@@ -242,7 +235,6 @@ L’Île-de-France est le territoire qui perçoit le plus, aussi bien en ce qui 
 Toutefois, ces résultats doivent être relativisés car la localisation des subventions est issue des données administratives des associations. Ceci ne présage pas toujours que l’utilisation des fonds y est également localisée. Globalement, les versements sont principalement localisés au lieu du siège social. Elle dépend en réalité du territoire où l’association exerce son activité qui peut être bien plus large que le département ou la région du siège social. Ainsi, certaines associations, notamment parmi les plus subventionnées, disposent de leur siège social en région Île -de-France alors que leurs activités se déroulent sur l’ensemble du territoire national, voire au-delà.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 11 -->
 
 ## LISTE DES DÉPENSES FISCALES RELATIVES AUX ASSOCIATIONS
 
@@ -279,10 +271,8 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2021 -->
 
 # Politiques ministérielles de subventionnement
 
@@ -313,7 +303,6 @@ Ces subventions couvrent aussi :
 - aux organisations syndicales, à l'association des membres du mérite agricole, au Réseau d'Information Comptable Agricole.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 15 -->
 
 ## MINISTÈRE DES ARMÉES
 
@@ -342,7 +331,6 @@ En 2019, 43 subventions ont été versées pour un montant total de 3,4 M€.
 Le programme 146 subventionne principalement des associations professionnelles au titre d’actions de soutien à l’industrie d’armement nationale. Ces associations contribuent notamment à la tenue et l’animation de salons internationaux du domaine de l’armement, en France et à l’étranger. En 2019, 0,76 M€ ont été versés à ce titre.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2021 -->
 
 ### PROGRAMME 178 « EMPLOI ET PRÉPARATION DES FORCES »
 
@@ -367,7 +355,6 @@ Dans un contexte général de diminution des subventions publiques, ces associat
 C’est notamment pour cette raison que la circulaire portant sur les orientations de la politique de la ville en 2018 insiste sur la nécessité d’amplifier la dynamique de conventionnements pluriannuels d’objectifs (CPO) pour conforter les associations structurantes et reconnues localement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 17 -->
 
 LES PERSPECTIVES ET LES PROPOSITIONS
 
@@ -401,7 +388,6 @@ Dans le cadre de la mobilisation nationale pour les quartiers, la feuille de rou
 - À l’attribution de 15 M€ supplémentaires aux associations nationales les plus structurantes qui permettront de mobiliser celles qui sont implantées dans les quartiers, afin qu’elles amplifient et déploient davantage leurs actions. Les associations de proximité implantées dans ces mêmes quartiers seront également confortées grâce à des partenariats sous forme de conventions pluriannuelles d’objectifs (CPO) sécurisant leurs financements.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2021 -->
 
 ### Le dispositif adultes-relais
 
@@ -431,7 +417,6 @@ Le programme 112 participe au niveau central à la politique de soutien aux asso
 Le programme 112 participe également à la politique de soutien aux associations par le biais de l’action 11 « FNADT section locale ». Les crédits de cette action financent des actions principalement intégrées aux contrats de plan État-régions (CPER) et aux contrats de convergence et de transformation (CCT) dans les Outre-mer. Ces crédits, délégués aux services déconcentrés (SGAR), permettent la conception et la mise en œuvre d’une politique d’aménagement du territoire qui prend en compte les objectifs d’un développement durable et équilibré en fonction des territoires. Cette politique d’aménagement et de cohésion territoriale joue un rôle d’impulsion, d’animation et de coordination dans le but de valoriser les territoires et leurs spécificités, notamment à travers l’accompagnement des associations et le soutien à la mise en œuvre de leurs actions. En 2019, 15 801 948 € ont été dédiés au soutien d’associations œuvrant au niveau local. Les actions menées par les associations soutenues sont diverses : sauvegarde des races animalières locales, soutien à la biodiversité, financement d’évènements locaux (festivals, foires agricoles), actions en matière de soutien à l’emploi, etc.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 19 -->
 
 ### HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES (PROGRAMME 177)
 
@@ -460,7 +445,6 @@ Les programmes 134, 220 305, relevant de la mission « Économie », le programm
 Quinze associations nationales de défense des consommateurs bénéficient de l’agrément prévu par le livre VIII du Code de la consommation. Cinq d’entre elles bénéficient d’une reconnaissance spécifique, prévue aux articles R. 812-1 et suivants de ce code, accordée aux associations les plus actives et les plus représentatives qui en font la demande. Il existe en outre plusieurs centaines d’associations locales de défense des consommateurs, affiliées le plus souvent à l’une des associations nationales agréées, et disposant parfois de leur propre agrément, délivré au niveau départemental.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2021 -->
 
 ### Présentation des associations de consommateurs agréées
 
@@ -487,7 +471,6 @@ Les subventions accordées par la DGE aux associations, s’inscrivent dans le c
 Les subventions les plus importantes versées concernent l’association française de normalisation, les CTI (centres techniques industriels) et CPDE (Comités professionnels de développement économique) et les associations intervenant sur les pôles de compétitivité.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 21 -->
 
 ### MISSION « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 
@@ -504,7 +487,6 @@ Celles allouées par la DGDDI (P302) concernent essentiellement les domaines de 
 Le ministère de l'éducation nationale, de la jeunesse et des sports soutient les associations qui concourent à la mise en œuvre et à l’accompagnement des politiques éducatives. En 2019, ce soutien s’est élevé à 219,5 M€ : 127,4 M€ pour les programmes de la  mission « Enseignement scolaire » (140, 141, 214 et 230) et 92,1 M€ pour le programme 163. En 2019, sur un total de 127,4 M€ pour la mission «enseignement scolaire » en faveur des associations, le programme 230 « vie de l’élève » notamment, a contribué à hauteur de 68,4 M€ pour, en particulier, renforcer la qualité de la vie scolaire nécessaire à l’enseignement. Le financement se fait en direction des acteurs qui favorisent le développement des pratiques artistiques et culturelles, de la pratique sportive, de la scolarisation des élèves handicapés, de la lutte contre le décrochage ou de dispositifs éducatifs tels que « devoirs faits » mis en œuvre depuis la rentrée scolaire 2017. En qualité de ministère chargé de la jeunesse et de la vie associative, le ministère de l'éducation nationale, de la jeunesse et des sports se fixe comme priorité d’aider les associations à porter leur projet associatif. Il apporte un appui aux têtes de réseaux et coordinations (6,80 M€ en 2019) ainsi qu’à la structuration du tissu associatif (32 M€ versés aux associations par l’intermédiaire du fonds de coopération de jeunesse et d’éducation populaire (FONJEP) en 2019). Au niveau local, il aide les projets portés par des organismes agréés de jeunesse et d’éducation populaire (12,3 M€ en 2019).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2021 -->
 
 Par ailleurs, le programme « Jeunesse et vie associative » soutient les actions de formation organisées par les associations à destination de leurs bénévoles. Il favorise l’émergence de projets ou d’activités créés par les associations au service de la population et répondant aux enjeux territoriaux dans une logique de développement de la vie associative locale. En 2019, 7,4 M€ ont été versés au titre du Fonds de développement de la vie associative (FDVA) sur son volet « Formation des bénévoles », et 25,5 M€ sur son volet « Fonctionnement et innovations ».
 
@@ -525,7 +507,6 @@ En 2019, le ministère de l’Europe et des Affaires étrangères a attribué de
 La majorité de ces subventions relève du programme 209 « Solidarité à l’égard des pays en développement ». Dans le cadre de sa politique de développement et de solidarité internationale, le MEAE valorise le partenariat avec les ONG françaises et met en œuvre l’objectif d’accroissement de l’aide transitant par les ONG. Les subventions versées en 2019 à partir du programme 209 ont permis de financer des actions en matière de solidarité internationale, d’aide d’urgence, de missions de volontaires, d’appui en matière d’objectifs du développement durable et de protection des droits humains, de santé et de protection des femmes et des enfants, ainsi que des projets menés dans le cadre de la coopération décentralisée.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 23 -->
 
 Pour le reste, les subventions versées relèvent principalement des domaines suivants : actions en matière de politique culturelle, audiovisuelle, scientifique et universitaire, de soutien à la francophonie et de diplomatie économique (programme 185) ; actions en faveur de la politique sociale au profit des agents du ministère, de la recherche en relations internationales, de l’aide aux victimes du terrorisme et de la promotion de l’idée européenne, notamment auprès du jeune public (programme 105) ; actions de soutien aux associations agréées pour l’adoption et aux associations d’accueil des Français expatriés (programme 151).
 
@@ -552,7 +533,6 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents du minis
 Le montant total des subventions versées en 2019 à ces associations sur les crédits d’action sociale s’est élevé à 10 498 531,11 €.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2021 -->
 
 Le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation est chargé de concevoir, au plan national, les politiques de prévention de la délinquance et de prévention de la radicalisation. Il coordonne l’animation des réseaux des services déconcentrés de l’État, interministériel et européen, et des grands réseaux associatifs dans la déclinaison de ces deux politiques publiques au plan territorial.
 
@@ -577,7 +557,6 @@ Les associations constituent un appui indispensable pour mener à bien les multi
 - Des dépenses sur droits constatés (dépenses dites « de guichet »). Ce sont les rétributions des auxiliaires de justice pour les missions qu’ils ont effectuées au profit de justiciables bénéficiant de l’aide juridictionnelle, dans le cadre de la loi du 91-647 du 10 juillet 1991 sur l’aide juridique. Cela concerne, d’une part, 122 caisses des règlements judiciaires des avocats (CARPA), qui paient les avocats pour leurs missions d’aide
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 25 -->
 
 ### juridictionnelle (380,6 M€) et, d’autre part, 246 associations diverses réalisant directement des prestations au titre de l’aide juridictionnelle (1,9 M€).
 
@@ -588,7 +567,6 @@ Les associations constituent un appui indispensable pour mener à bien les multi
 Le ministère de la Mer (ex composante du ministère de la Transition écologique en 2019) apporte d’abord son soutien financier aux associations dans le domaine des affaires maritimes, les subventions couvrent un large champ allant de la participation à la conservation du patrimoine architectural (phares), de la lutte contre les pollutions marines, des aides aux marins, leur formation, de la plaisance au sauvetage bénévole en mer.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2021 -->
 
 ## MINISTÈRE DES OUTRE-MER
 
@@ -608,7 +586,6 @@ Pour l’essentiel, les subventions aux associations allouées par le ministère
 Les subventions accordées par le Premier ministre sur le programme 129 sont destinées aux fondations et associations œuvrant en faveur des droits de l'homme ou du développement de la citoyenneté. Les subventions octroyées sur le programme 162 sont destinées aux associations intervenant dans les domaines du développement agricole et de la protection de l'environnement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 27 -->
 
 ## MINISTÈRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -634,7 +611,6 @@ Nombre de ces associations sont présentes au sein d’instances consultatives n
 Les crédits sont également attribués aux associations de la société civile qui, par le contact qu’elles sont en mesure d’établir avec les citoyens, présentent un intérêt avéré pour le ministère, en ce qu’elles contribuent efficacement à un débat public ouvert et de qualité dans le domaine de l’environnement et de la transition écologique. Enfin, des subventions sont accordées afin de consolider les fédérations et associations qui contribuent à une meilleure coordination du tissu associatif environnemental et à la formation des bénévoles.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Effort financier de l’État en faveur des associations DESCRIPTION DE LA LISTE DES CRÉDITS ATTRIBUÉS PLF 2021 -->
 
 # Description de la liste des crédits attribués
 
@@ -659,7 +635,6 @@ L’administration utilise le service public des données de référence prévu 
 Les établissements situés dans les collectivités des outre-mer et à l’étranger ne sont pas immatriculés avec un SIRET. Il peut toutefois exister des exceptions.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations DESCRIPTION DE LA LISTE DES CRÉDITS ATTRIBUÉS 29 -->
 
 ### DESCRIPTION DES INFORMATIONS
 

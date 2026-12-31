@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -108,7 +106,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçu à la Banque de France.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -128,7 +125,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Participation de la France au désendettement de la Grèce 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -142,7 +138,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 La Banque de France s’est engagée, dans une première convention signée le 3 mai 2012 avec le ministre de l’économie et des finances, à verser à l’État la somme de 754,3 M€ pour la période 2012-2020. Cette somme a été intégralement versée en 2012 et 2013 : 198,7 M€ en 2012 et le solde de 555,6 M€ en 2013. Il s’agissait de la restitution des revenus qu’elle a perçus sur les titres grecs détenus en compte propre. La Banque de France s’est engagée, dans une deuxième convention signée le 26 juin 2013 avec le ministre de l’économie et des finances, à verser à l’État le montant décidé par l’Eurogroupe le 26 novembre 2012, soit 2 060 M€, par tranches annuelles. Les versements pour les années 2013, 2014 et 2015 sont respectivement de 450 M€, 399 M€ et 309 M€. Ces sommes correspondent à la restitution des revenus perçus sur les titres grecs détenus au titre du programme pour les marchés de titres (programme dit SMP). Depuis 2014, seul le programme dit SMP donne donc lieu à la perception de recettes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -159,7 +154,6 @@ La Banque de France s’est engagée, dans une première convention signée le 3
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -174,7 +168,6 @@ La Banque de France s’est engagée, dans une première convention signée le 3
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
@@ -191,7 +184,6 @@ La Banque de France s’est engagée, dans une première convention signée le 3
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -211,7 +203,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 795 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -240,7 +231,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -267,7 +257,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 795 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -282,7 +271,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -297,7 +285,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs JUSTIFICATION AU PREMIER EURO Programme n° 795 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -366,7 +353,6 @@ Totaux 432 500 000 92 600 000 56 000 000 32 700 000
 Concernant la restitution des revenus sur les titres grecs détenus en compte propre, la Banque de France a versé à l’État, conformément à la convention du 3 mai 2012, l’intégralité du montant décidé par l’Eurogroupe, soit 754,3 M€, dont une première tranche de 198,7 M€ en 2012 et le solde en 2013 (555,6 M€ dont 149 M€ reversés à la Grèce en 2013 et 406,6 à verser entre 2014 et 2020). Par conséquent, l’intégralité des 555,6 M€ a été engagé en 2013. Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres (programme dit SMP), les versements de la Banque de France seront effectués annuellement, de sorte que les AE seront ouvertes et consommées annuellement, au même rythme que les CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -413,7 +399,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État nul en 2012
 [^1]: 1 Cf. 3e rapport de revue du deuxième programme, Commission, Juillet 2013, p. 214
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs JUSTIFICATION AU PREMIER EURO Programme n° 795 21 -->
 
 ### ACTION n° 02 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP
 
@@ -462,7 +447,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État sera donc n
 [^2]: 2 Cf. 3ème rapport de revue du deuxième programme, Commission, Juillet 2013, p. 214
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -479,7 +463,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État sera donc n
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -492,7 +475,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État sera donc n
 Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 février 2012 prévoit en contrepartie de l’aide financière apportée à la Grèce un certain nombre de conditionnalités à la charge de cette dernière. Dans le cas où les conditions d’exécution du plan de désendettement ne seraient plus réunies, il y aurait lieu de revoir les conditions dans lesquelles la France rétrocède à la Grèce les revenus tirés des titres détenus par la Banque de France en compte propre et au titre du programme pour les marchés de titres. Les articles 2 des conventions du 3 mai 2012 et du 26 juin 2013 prévoient à cet égard que « le dispositif sera revu dans l’hypothèse d’une rupture par la Grèce des conditions contractuelles fixées par le plan, ou d’une restructuration des titres détenus par la Banque de France ou de l’annonce par le Fonds monétaire international et/ou de l’Union européenne de l’interruption de leur soutien financier en raison d’une rupture par la Grèce des conditions qui y sont attachées ». Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas échéant, le reversement à la Banque de France de tout ou partie des sommes versées au compte d’affectation spéciale par la Banque de France dans l’hypothèse d’une remise en cause du plan de désendettement de la Grèce. Le présent programme serait alors doté des crédits nécessaires au reversement à la Banque de France du trop-perçu.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 796 Rétrocessions de trop-perçus à la Banque de France 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -519,7 +501,6 @@ Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 fé
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -544,7 +525,6 @@ Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 fé
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 796 Rétrocessions de trop-perçus à la Banque de France 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -556,7 +536,6 @@ Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 fé
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -570,7 +549,6 @@ Le plan de désendettement adopté le 21 juillet 2011 et mis en œuvre le 20 fé
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -657,7 +635,6 @@ Totaux 0
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 

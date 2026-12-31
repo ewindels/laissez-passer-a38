@@ -90,7 +90,6 @@ Ont été entendus :
 - en son rapport, M. Hayez, rapporteur général, rapporteur du projet devant la chambre du conseil, assisté de M. Soubeyran, conseiller maître, M. Zerah, conseiller référendaire en service extraordinaire, Mme Loisey, experte de certification, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Fulachier, conseiller maître, contre-rapporteur devant cette même formation ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - en ses observations orales, sans avoir pris part au délibéré,
 
@@ -127,7 +126,6 @@ Dans onze autres cas, elle ne dispose pas de suffisamment d’éléments probant
 Ces anomalies et insuffisances d’éléments probants sont détaillées ci-après dans un ordre de présentation similaire à celui que retient le compte général de l’État (CGE) pour les postes comptables concernés : actifs, passifs, trésorerie ; charges et produits de fonctionnement, d’intervention, financiers, puis produits régaliens ; engagements hors bilan.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## A - Anomalies significatives
 
@@ -182,7 +180,6 @@ Cependant, l’État exerce des pouvoirs de contrôle importants :
 [^1]: 1 C’est-à-dire des obligations « hybrides » qui offrent des options de remboursement et de rémunération sous le seul contrôle d’EDF.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - le groupe doit remplir des missions d’intérêt général « en appui des politiques publiques conduites par l’État et les collectivités territoriales » ;
 
@@ -233,7 +230,6 @@ Pour répondre aux besoins de liquidités de l’Ukraine, l’Union européenne 
 [^2]: 2 Par exemple, une ressource propre fondée sur les déchets plastiques non recyclés, un mécanisme d’ajustement carbone, etc. 3 Accord interinstitutionnel du 16 décembre 2020 entre le Parlement, le Conseil et la Commission, dite « décision ressources propres ». 4 Outil d’assistance macro financière (AMF+), cf. règlement (UE) 2022/2463 du 14 décembre 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les comptes de l’État pour 2024 ne mentionnent pas l’engagement hors bilan de 8,8 Md€ pris par l’État envers l’Union européenne au titre de ces différents instruments européens de soutien financier à l’Ukraine.
 
@@ -276,7 +272,6 @@ Les normes comptables applicables à l’État prévoient que ces infrastructure
 [^8]: 8 Cf. arrêté du ministre chargé des comptes publics du 8 décembre 2021 relatif à la révision de la norme n° 6 « Les immobilisations corporelles » du recueil des normes comptables de l’État, conduisant à abandonner la valeur vénale au profit du coût amorti. 9 Avis n° 2024-07 du 17 octobre 2024 relatif à la date d’application de la norme n° 6 révisée. 10 Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale, dite loi « 3DS ». 11 Dans le cas des autoroutes concédées, aucune dépréciation n’est cependant constatée dès lors que l’obligation de remise en état incombe aux concessionnaires à l’issue de la concession.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 a) L’absence de fiabilité des inventaires comptables et physiques
 
@@ -327,7 +322,6 @@ Or, à cette diversité de statuts juridiques correspondent de multiples référ
 En l’absence de retraitement des comptes des principales entités concernées par ces divergences, les valeurs inscrites à l’actif du bilan ne sont pas homogènes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 b) Le manque de fiabilité des comptes de certaines entités contrôlées
 
@@ -380,7 +374,6 @@ En application, notamment, du code de l’environnement, l’État doit, sauf ex
 Un correct provisionnement des charges susceptibles d’être engagées pour satisfaire à cette obligation supposerait de disposer d’un recensement des faits de pollution et de leurs caractéristiques qui ne se limite pas aux sites historiques. À défaut, il n’est pas possible de se prononcer sur le caractère exhaustif de la provision comptabilisée au 31 décembre 2024, soit 0,2 Md€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 De même, les bâtiments de l’État exposés au risque d’amiante, parmi les 90 000 environ qu’il contrôle, ne sont pas correctement recensés, faute de disposer d’un outil adapté à cette fin. De ce fait, le montant des provisions constituées au titre des coûts de désamiantage, soit 23 M€ au 31 décembre 2024, est manifestement sous-évalué, sans qu’il soit possible d’estimer le montant de la correction à y apporter.
 
@@ -429,7 +422,6 @@ Enfin, des traitements comptables incorrects conduisent à surévaluer les produ
 [^15]: 15 C’est-à-dire dont les redevables calculent et déclarent eux-mêmes le montant : taxe sur la valeur ajoutée (211,5 Md€ en 2024), impôt sur le revenu au titre du prélèvement à la source (64,9 Md€), impôt sur les sociétés (59,4 Md€), droits de mutation à titre gratuit (21,9 Md€), principalement. 16 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI : investir davantage, gérer autrement, avril 2019, pages 32 et suivantes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 10 - L’absence de mention des engagements pris dans le domaine de la formation professionnelle
 
@@ -466,7 +458,6 @@ En tant qu’institution membre de l’Organisation internationale des instituti
 [^17]: 17 Conformément à la norme ISA 200 « Objectifs généraux de l’auditeur indépendant et conduite d’un audit selon les normes internationales d’audit ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Dans le domaine de la certification des comptes, les normes ISSAI sont, au 31 décembre 2024, une transposition directe des normes internationales d’audit (ISA) et de la norme internationale de contrôle qualité en matière d’audit financier (ISQC 1), édictées par la Fédération internationale des experts-comptables (IFAC).
 
@@ -519,7 +510,6 @@ En raison des limites inhérentes à cette démarche, le risque que certaines an
 [^18]: 18 Norme ISA 320 « Caractère significatif lors de la planification et de la réalisation d’un audit ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Le référé du 1er octobre 2024 sur la mise en œuvre de la certification des comptes de l’État
 
@@ -572,7 +562,6 @@ La non-adoption de ces textes a pour conséquence que les soldes des opérations
 L’absence d’approbation des comptes de ces trois années ne remet pas en cause l’opinion avec réserve exprimée par la Cour, ceux-ci ayant été valablement signés par le ministre chargé des comptes publics.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Dans les comptes de l’exercice 2024, les soldes des opérations des exercices 2021 à 2023 sont présentés au bilan, dans la situation nette, sur une ligne distincte du report à nouveau des exercices antérieurs. Ces soldes sont également présentés sur une ligne distincte dans le tableau qui introduit la note n° 17 « Situation nette » de l’annexe.
 
@@ -623,7 +612,6 @@ La partie comptable et budgétaire de Chorus reposait en effet, depuis sa mise e
 [^20]: 20 Soit 2 % environ du nombre total des enregistrements, mais 11 % des montants des mouvements comptables qu’ils entraînent.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La migration vers S/4HANA s’est déroulée de juillet 2022 à mai 2024 à organisation, modèle de données et fonctionnalités inchangés. La mise en service proprement dite de S/4HANA a nécessité d’interrompre l’accès à Chorus du 27 avril au 12 mai 2024. Il s’agissait d’une opération complexe comportant des risques multiples.
 
@@ -666,7 +654,6 @@ La Cour a examiné la correcte intégration des comptes des Pouvoirs publics à 
 [^23]: 23 Les assertions - ou critères - sont précisées par la norme ISA 315 « Identification et évaluation des risques d’anomalies significatives » pour les flux d’opérations (réalité, exhaustivité, exactitude, séparation des périodes, classification, présentation) et les soldes des comptes (existence, droits et obligations, exhaustivité, exactitude, classement, présentation). 24 Dans les conditions fixées par des conventions signées le 23 juillet 2013 par le Premier président de la Cour avec les présidents de l’Assemblée nationale et du Sénat.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Afin d’apprécier l’organisation du système comptable et financier et la fiabilité des comptes des entités contrôlées par l’État, la Cour s’est appuyée sur les rapports des commissaires aux comptes de ces entités lorsqu’ils étaient disponibles, ainsi que sur les rapports des audits réalisés par la mission « risques et audits » de la DGFiP et par le contrôle général économique et financier (CGefi).
 
@@ -715,7 +702,6 @@ Au terme des vérifications sur les comptes de l’exercice 2024, auront été c
 - 5 rapports d’audit détaillant les vérifications réalisées et leurs résultats.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les anomalies détectées dans les comptes dont le montant individuel était inférieur à 300 M€ et qui n’avaient pas d’incidence significative de manière cumulée n’ont pas fait l’objet d’observations d’audit, mais ont néanmoins été signalées à la DGFiP en vue d’en obtenir la correction.
 
@@ -736,7 +722,6 @@ Association pour le régime de retraite complémentaire des salariés CDC ......
 Annexe n° 1 : résumé du CGE pour 2024 ......................................................40
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### Annexe n° 1 : résumé du CGE pour 2024
 
@@ -831,7 +816,6 @@ En M€
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t185 pages=42 -->
 - **Titre** : En M€ 2024 2023 retraité Variation

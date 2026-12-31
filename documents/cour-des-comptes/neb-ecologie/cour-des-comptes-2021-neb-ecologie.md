@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Écologie, développement et mobilité durables
 
@@ -55,7 +54,6 @@ errata: []
 ###### Graphique n° 1 : Mission EDMD - exécution 2021 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 3 -->
 
 ## Synthèse
 
@@ -74,7 +72,6 @@ Dans le cadre du plan de relance, des mesures d’urgence en réponse à la cris
 [^1]: 1 25,8 Md€ après retraitement des REJB début février 2022.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Certaines des mesures prises ont été complétées par l’appui du programme 362 – Écologie de la nouvelle mission Plan de relance pour accélérer la montée en puissance de certains dispositifs (notamment aide à la conversion automobile et MaPrimeRénov’). L’examen de la gestion de 2021 confirme, à l’échelle de la mission, la nécessité de clarifier l’articulation du Plan de relance avec les autres programmes concernés, notamment lorsqu’un opérateur assure les décaissements, et d’améliorer l’information sur son avancement et l’évaluation de son efficacité.
 
@@ -91,7 +88,6 @@ Les dépenses d’intervention représentent près des trois quarts des dépense
 Les dépenses d’investissement identifiées dans le seul titre 5 ont baissé d’un tiers en AE (1 144 M€, soit un niveau proche de celui de 2019) et ont crû de 19 % en CP. Elles représentent respectivement 4,5 % et 5 % des crédits de la mission. Elles financent principalement des infrastructures routières, soit au titre de l’entretien lourd, soit au titre du développement de nouvelles infrastructures. À l’échelle de la mission, d’autres investissements en matière de transports sont financés par l’AFITF ou le groupe public ferroviaire (qui bénéficie de crédits au travers du titre 6).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 5 -->
 
 ##### Masse salariale et emplois
 
@@ -108,7 +104,6 @@ Par ailleurs, il faut reconnaitre que la capacité d’évaluation des dépenses
 [^2]: 2 Rapport sur l’impact environnemental du budget de l’État, annexe au projet de loi de finances pour 2022
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Recommandations
 
@@ -125,7 +120,6 @@ Par ailleurs, il faut reconnaitre que la capacité d’évaluation des dépenses
 \6. Engager ou poursuivre l’évaluation des coûts et des économies résultant de la reprise au sein de l’administration centrale de la gestion des fonds sans personnalité juridique confiée à des tiers. (Recommandation modifiée), (DGEC).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 7 -->
 
 ## Sommaire
 
@@ -154,7 +148,6 @@ Par ailleurs, il faut reconnaitre que la capacité d’évaluation des dépenses
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 9 -->
 
 ## Introduction
 
@@ -175,7 +168,6 @@ La mission EDMD porte des politiques publiques variées dans les domaines des tr
 La première partie de la présente note analyse l’exécution budgétaire 2021 au niveau de la mission. La deuxième partie analyse les principaux enjeux de l’exécution par programme. La troisième partie vise à mettre l’exécution budgétaire en perspective notamment par une présentation des autres moyens qui financent les politiques publiques portées par la mission.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -188,7 +180,6 @@ Par rapport à la LFI 2020, les crédits de la mission ont augmenté en 2021 de 
 S’agissant des années 2021 et 2022, il convient de souligner les interactions entre les programmes et actions de la mission EDMD et le programme 362 – Écologie du plan de relance, doté de 18,3 Md€ sur les 100 Md€ (dont 30 Md€ pour le volet « Ecologie ») du plan prévu pour 2021-2022. Afin de disposer d’une vision complète, le lecteur se réfèrera utilement à la NEB dédiée à la mission Plan de relance.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 11 -->
 
 <!-- tableau id=p011-t209 pages=11 -->
 - **Titre** : Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2020 et 2021 (en M€)
@@ -220,7 +211,6 @@ Le programme 113 – Paysages, eau et biodiversité connaît une hausse importan
 Le programme 159 – Expertise, information géographique et météorologie connaît une baisse de crédit de 4,9 %, principalement liée au transfert de l’action 14 relative à l’économie sociale et solidaire vers le programme 305 – Stratégies économiques (- 19,5 M€ en AE et CP) et le rattachement du centre national des ponts de secours au Cerema (+ 1,38 M€ en AE et CP décidé par amendement parlementaire). À périmètre constant, les crédits sont comparativement stables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le programme 174 – Énergie, climat et après-mines connaît une hausse limitée à périmètre courant et une baisse marquée à périmètre constant. A périmètre courant, la hausse est liée à des mesures de périmètre avec la suppression du CAS Transition énergétique dont une partie des crédits échoit au P.174 (+ 67,5 M€ en AE et CP3), ainsi que la transformation du crédit d’impôt pour la transition énergétique (CITE) en prime budgétée sur le P.174 (+ 350 M€ en AE et CP). A périmètre constant, la baisse porte principalement sur l’aide aux « véhicules propres », néanmoins compensée par les crédits du Plan de relance.
 
@@ -231,7 +221,6 @@ Le programme 203 – Infrastructures et services de transports, a connu en 2021 
 [^3]: 3 Il s’agit du montant indiqué par les documents budgétaires (PAP du programme 174 pour 2021). Toutefois, seule une partie des 35,2 M€ consacrés à la ligne « études » provient effectivement du CAS Transition énergétique. La mesure de périmètre est donc plus faible. 4 Cette expérimentation fait suite à la tempête Alex qui a causé d’importantes inondations dans les Alpes-maritimes en 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 13 -->
 
 Le programme 345 – Service public de l’énergie, connait en 2021 une évolution majeure (+ 252 % en AE et + 242 % en CP) du fait de la suppression annoncée du CAS Transition énergétique. A périmètre constant, les crédits sont légèrement en baisse.
 
@@ -246,7 +235,6 @@ Les programmes 203 (hors BOP CRET), 159, 174, 345 et 217 ont reçu un avis favor
 [^5]: 5 Le report à septembre 2021 était d’ores et déjà acté, accompagné de l’estimation du surcoût induit par deux reports successifs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -259,7 +247,6 @@ Comme les années précédentes, les crédits ouverts (28,2 Md€ en CP) sont la
 Conformément à la circulaire n° 1BE-20-3927, les taux de mise en réserve appliqués aux programmes de la mission ont été de 4 % pour les crédits hors titre 2 (comme en 2020) et de 0,5 % des crédits de titre 2. En application de la lettre-plafond, des exonérations ont concerné en particulier des crédits au titre de la budgétisation du fonds Barnier (P.181), de dépenses auparavant imputées sur le CAS Transition énergétique (P.174 et P.345) et sur le CAS SNTCV. Les crédits relevant des missions Plan d’urgence face à la crise sanitaire, Plan de relance et Investissements d’avenir ont été exonérés de mise en réserve. Des exonérations ou atténuations de réserve ont été appliquées à quelques lignes contraintes, en augmentant la réserve sur d’autres lignes ou programmes6.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 15 -->
 
 Au total, la réserve initiale s’est élevée à 379,6 M€ en CP hors titre 2 et à 13,5 M€ en AE et CP de crédits de titre 2.
 
@@ -287,7 +274,6 @@ Rapporté à l’ensemble des crédits ouverts en LFI 2021 (P.355 inclus), le mo
 [^6]: 6 Notamment pour le P.203, exonération totale des crédits destinés à SNCF Réseau et augmentation de la réserve sur une autre ligne du même programme (ligne de compensation fret) ; pour le P.205, atténuation de la mise en réserve des crédits destinés aux exonérations de charges aux armateurs de la flotte de commerce ; pour le P.217, exonération totale des loyers et des charges. 7 Un taux effectif de mise en réserve des crédits hors titre 2 de la mission est évalué à plus de 3,6 %, compte tenu des exonérations mentionnées plus haut.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La totalité de la réserve (en CP) a été annulée ou libérée dans l’année, de façon semblable à 2019 et 2020. Un dégel de la réserve a notamment été mobilisé pour répondre au besoin du chèque énergie exceptionnel (P.174), au financement du congrès de l’UICN (P.113) ou dans le cadre des arbitrages de fin de gestion du P.203, en plus de financements complémentaires en LFR ; pour le P.345, le dégel intégral a permis de financer le dernier versement de la compensation CSPE aux opérateurs. Les 157 M€ d’AE restantes correspondent à la réserve sur financement du déficit des TET et ont été dégelées après la fin de gestion (cf. le paragraphe 1.2.2).
 
@@ -313,7 +299,6 @@ Les reports de crédits de 2020 vers 2021 de la mission se sont élevés à 5 66
 Le programme 203 – Infrastructures et services de transports représente à lui seul 99 % des reports en CP et 90 % en AE. Les reports entrants comprennent les crédits liés à la recapitalisation de la SNCF rattachés en fin d’année 2020 et non dépensés (soit 4,05 Md€ en fonds de concours).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 17 -->
 
 ###### Graphique n° 3 : évolution des reports de crédits (en M€)
 
@@ -324,7 +309,6 @@ Même en tenant compte de cette seule opération, les reports d’AE et de CP de
 Les reports de 2021 sur 2022 resteront élevés. En fin d’exercice, il demeure notamment 2 405 M€ (AE+ CP) de solde de FDC rattachés en fin de gestion 2020 au titre des mesures en faveur de la SNCF et versés sur plusieurs exercices. Les programmes 174, 203 et 205 présentent des montants de crédits disponibles non consommés importants. Ils portent des mesures de relance ou de soutien à l’économie. Ils ont été autorisés à déroger à la règle des 3 % de report, à l’exception du programme 203 dont les crédits non consommés sont essentiellement des FDC reportables de droit. De plus, le programme 181 est autorisé à déroger à la règle des 3 % de report en raison de la budgétisation en 2021 du fonds Barnier (43 M€ non consommés à la clôture de la gestion 2021).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### C - Des mouvements réglementaires réduits
 
@@ -356,7 +340,6 @@ Les programmes de la mission ont été concernés par plusieurs décrets de tran
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 19 -->
 
 Au total, le solde des ouvertures et des annulations en LFR s’élève à 590,4 M€ en AE et 489,6 M€ en CP hors titre 2, soit moins de 2 % des crédits disponibles. Ce niveau d’ouverture est en retrait par rapport à 2020 mais reste sans commune mesure par rapport aux années antérieures à 2018 marquées au contraire par des annulations, avec de plus des reports entrants importants.
 
@@ -379,7 +362,6 @@ En 2020, la mission EDMD concentrait 57 % des crédits issus de fonds de concour
 En 2021, la mission reçoit une nouvelle fois une grande part des fonds de concours et attributions de produits, pour un montant de 3,31 Md€ en AE et 2,43 Md€ en CP (hors reports, cf. 1.2.3), représentant 11,7 % des crédits de paiements de la LFI. En tenant compte des reports, ces montants 8  La date tardive du dernier décret d’annulation des FDC rend difficile la réalisation dans Chorus du bilan de l’année N-1 (demandé le 13/01 pour les reports cette année). 9 Annexe au projet de loi de finances pour 2022 – État récapitulatif des crédits de fonds de concours et attributions de produits.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 sont augmentés de 4,05 Md€ de crédits relatifs à une opération unique, visant à recapitaliser le groupe SNCF et ayant donné lieu à un rattachement dans les derniers jours de l’année 2020.
 
@@ -390,7 +372,6 @@ Les fonds de concours en provenance de l’AFITF et au bénéfice du seul progra
 L’essentiel de la sous-exécution des dépenses sur fonds de concours se concentre mécaniquement sur le programme 203 (pour environ 2,69 Md€ en CP). D’une part sur les 4,05 Md€ de l’opération liée à la SNCF, 2,41 Md€ sont désormais programmés pour une dépense ultérieure. D’autre part, s’agissant des autres fonds de concours non dépensés, selon la DGITM, elle porterait sur 120 M€ touchés tardivement de la SNCF (20 M€ dépensés en 2021) et par ailleurs sur une sous exécution se concentrant sur les routes du fait de difficultés techniques et en moyens humains pour engager les dépenses. Cependant, l’exécution sur les fonds de concours apparaît forte (de plus de 90 %) compte tenu de l’augmentation des ressources liées au plan de relance.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 21 -->
 
 ###### Graphique n° 4 : exécution des crédits de paiement de fonds de concours en 2021
 
@@ -401,7 +382,6 @@ La gestion infra-annuelle des crédits de la mission a été moins perturbée qu
 Hors éléments liés au plan de relance, la gestion apparait maîtrisée à la faveur d’un dialogue de gestion plus fluide notamment avec le MACP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les programmes de la mission ont globalement fait bon usage de l’auto-assurance, en ayant recours toutefois à des mouvements à l’échelle du ministère et non uniquement de la mission. Les taux de consommation corrigés d’éléments atypiques (en particulier la recapitalisation SNCF) sont élevés. Néanmoins, dans le cadre du retour à la normale, les actions marquées par une sous exécution devront faire l’objet d’un pilotage plus serré et d’une évaluation de leur efficience (mesures relatives aux « véhicules propres », investissement dans les infrastructures existantes, dispositif MaPrimeRénov’, etc.).
 
@@ -414,7 +394,6 @@ Le tableau en annexe n° 4 détaille par programme les dépenses supplémentaire
 En 2021, l’exécution de la mission s’élève à 25,48 Md€ en AE et 25,00 Md€ en CP. Elle se caractérise par un fort taux de consommation des crédits et par une augmentation significative des dépenses par rapport à 2020 (+ 49,4 % en CP), ce qui s’explique principalement par des mesures de périmètre, et en premier lieu l’intégration au budget général des dépenses auparavant portées par le CAS Transition énergétique.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 23 -->
 
 ##### 1. Un taux de consommation sur crédits ouverts variable selon les programmes
 
@@ -429,7 +408,6 @@ Il n’en est pas de même pour les crédits ouverts : une partie des crédits o
 Ce taux doit cependant être relativisé car il résulte essentiellement de la sous-exécution des dépenses sur fonds de concours : si l’on neutralise les 2,69 Md€ de fonds de concours non-consommés, dont 2,4 Md€ sont dus à l’opération de recapitalisation de la SNCF, le taux d’exécution est de 90 % en AE et 97 % en CP (ce dernier taux étant proche du niveau de 2019, et du niveau de 2020 hors recapitalisation de la SNCF). Seul le programme
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 205 – Affaires maritimes a un taux de consommation significativement bas (72 %), ce qui s’explique principalement par la crise sanitaire (report de crédits ouverts pour financer une partie de la subvention exceptionnelle au profit de Brittany Ferries, sous-consommation sur les exonérations de charges patronales dédiées au soutien à la flotte de commerce) ; les montants concernés étant toutefois réduits (moins de 10 M€).
 
@@ -446,7 +424,6 @@ Source : données Chorus ; tableau Cour des comptes
 La principale évolution de la gestion 2021 par rapport à la gestion précédente porte sur le programme 345 – Service public de l’énergie, qui passe de 2,9 Md€ à 9,1 Md€ en CP. Cette augmentation résulte de la suppression du CAS Transition énergétique, les dépenses concernées (5,8 Md€ en 202010, 6,3 Md€ en 2021) étant désormais portées principalement par le programme 345 qui regroupe l’ensemble des dépenses liées aux charges du service public de l’énergie.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 25 -->
 
 Le programme 203 connaît également une forte augmentation, passant de 6,6 Md€ à 8,1 Md€ en AE (+ 23 %) et de 5,9 Md€ à 7,7 Md€ en CP (+ 31 %). Cela résulte principalement de l’opération de recapitalisation de la SNCF ainsi que des mesures du plan de relance (cf. partie 2.1.).
 
@@ -457,7 +434,6 @@ En cours de gestion, hors report de crédits et fonds de concours, le principal 
 [^10]: 10 Le CAS Transition énergétique représentait un montant de 6,7 Md€ en 2020, mais 0,9 Md€ concernait le désendettement vis-à-vis des opérateurs supportant des charges de service public de l’énergie, qui n’a plus lieu d’être en 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t209 pages=26 -->
 - **Titre** : Tableau n° 5 : évolution des crédits consommés à périmètre courant et à périmètre constant
@@ -487,7 +463,6 @@ En cours de gestion, hors report de crédits et fonds de concours, le principal 
 Les dépenses d’intervention représentent une part prépondérante des dépenses de la mission (cf. annexe 3), en augmentation de plus de 80 % par rapport à la gestion précédente en crédits de paiement. Elles constituent dorénavant 73 % des dépenses de la mission, contre un peu plus de la moitié l’année précédente.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 27 -->
 
 Cette évolution est due à la réintégration au budget général des dépenses portées auparavant par le CAS Transition énergétique et par le fonds Barnier.
 
@@ -500,7 +475,6 @@ Source : Cour des comptes, d’après Chorus.
 Les dépenses d’intervention s’élèvent à 18,7 Md€ en AE et à 18,0 Md€ en CP, en hausse de plus de 80 % par rapport à 2020 (respectivement 10,3 Md€ et 9,8 Md€). Cette augmentation significative est due principalement à la réintégration du CAS Transition énergétique pour 6,3 Md€ : le programme 345 – Service public de l’énergie porte dorénavant plus de la moitié (51 %) des dépenses d’intervention de la mission. Les autres dispositifs d’intervention sont concentrés sur deux programmes (174 – Énergie, climat et après mines et 203 – Infrastructures et services de transport), représentant l’autre moitié (48 %). C’est ce dernier programme qui porte l’autre part de l’augmentation, avec un accroissement de 35 % en AE et 38 % en CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : répartition des dépenses de titre 6 par programme en 2021 (CP, en M€)
 
@@ -511,7 +485,6 @@ Les dépenses en crédits de paiement destinées aux entreprises11 représentent
 [^11]: 11 Catégorie 62.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 29 -->
 
 <!-- tableau id=p029-t209 pages=29 -->
 - **Titre** : Tableau n° 6 : répartition des dépenses d’intervention 2021 de la mission par catégorie
@@ -539,7 +512,6 @@ Le montant des « transferts aux autres collectivités », de 314,3 M€ en AE e
 [^12]: 12 Bonus et PAC sont en 2021 en partie portés par le 362, d’où une baisse faciale de l’ordre de 700 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 2. Des emplois et des dépenses de personnel (titre 2)
 
@@ -559,7 +531,6 @@ Le titre 2 représente 10,8 % des CP consommés de la mission. Les dépenses de 
 Le plafond d’emplois qui s’établit à 36 438 ETPT a été exécuté au même niveau qu’en 2020 (99,6 % au périmètre de gestion) et s’établit à 36 289 ETPT. L’écart entre le plafond d’emplois et son exécution représente moins de 1 % des emplois exécutés. Les crédits de masse salariale ont été totalement consommés.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 31 -->
 
 ###### Un plafond d’emplois en diminution constante
 
@@ -572,7 +543,6 @@ Le plafond d’emplois du pôle ministériel a connu une diminution de 49 % depu
 [^13]: 13 Cf. NEB précédentes pour le détail des années antérieures.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t197 pages=32 -->
 - **Titre** : Tableau n° 8 : évolution du plafond d’emplois entre 2017 et 2021
@@ -600,7 +570,6 @@ Le schéma d’emploi a pour sa part, évolué en cours de gestion 2021 et a ét
 [^14]: 14 Avec + 10A d’allègement au titre de la renégociation des contrats photovoltaïques et de -8A pour renforcer l’ANAH.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 33 -->
 
 <!-- tableau id=p033-t197 pages=33 -->
 - **Titre** : Tableau n° 9 : évolution du schéma d’emploi entre 2017 et 2021
@@ -645,7 +614,6 @@ La déqualification de la structure des emplois (ou « dépyramidage », corresp
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Sur moyenne période, le ministère a eu tendance à « détruire » des emplois de catégorie A au-delà des cibles tandis qu’il « créait » plus d’emplois de catégorie C, en contradiction avec les besoins exprimés par le ministère en personnels qualifiés. La Cour recommande, depuis 2018, l’établissement d’un plan ministériel de gestion prévisionnelle des ressources humaines : cette démarche engagée en 2021 est toujours en cours après des retards15. Par ailleurs, l’outil RenoiRH-SD n’est pas encore développé pour ce qui concerne la masse salariale mais peut néanmoins être utilisé pour consolider les analyses utiles au pilotage.
 
@@ -662,7 +630,6 @@ Les dépenses de fonctionnement courant représentent 3,2 % des AE et 3,5 % des 
 [^15]: 15 La Cour a en effet recommandé au ministère d’élaborer, au plus tard en 2020, un plan ministériel de GPRH, incluant la gestion prévisionnelle des emplois, des effectifs et des compétences (GPEEC) dans son rapport sur le bilan de l’organisation de l’administration centrale des ministères de la transition écologique et solidaire et de la cohésion des territoires – Recommandation n°3 (21 décembre 2018).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 35 -->
 
 <!-- tableau id=p035-t210 pages=35 -->
 - **Titre** : Tableau n° 12 : répartition des dépenses de fonctionnement de la mission par catégories
@@ -685,7 +652,6 @@ Inversement, l’exécution en baisse des CP est due à l’absence, cette anné
 [^16]: 16 La subvention de 551,6 M€ à l’ADEME représente plus de 87 % des SCSP du programme. 17 Le programme 159 est composé à 95 % des SCSP versées aux opérateurs suivants : le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA, 191,1 M€), l’Institut national de l’information géographique et forestière (IGN, 89,2 M€) et Météo-France (185,1 M€).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 4. Dépenses d’investissement (titre 5)
 
@@ -704,7 +670,6 @@ Les dépenses d’opérations financières de la mission s’élèvent à 7,43 M
 [^18]: 18 Ces mouvements sont dus principalement à la politique routière portée par le 203 : moindre engagement sur des projets de développement (d’où baisse des AE), mais poursuite d’importants projets lancés les années précédentes (d’où hausse des CP).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 37 -->
 
 ##### 6. Des dépenses de titre 4 (charges de la dette) portées exclusivement par le programme 355
 
@@ -721,7 +686,6 @@ Pour 2021, le montant des charges à payer automatiques est estimé à 94 M€ (
 Le niveau reste donc maîtrisé. S’agissant du programme 203, le montant indiqué renvoie à des dépenses « frictionnelles » (demandes faites après la date de fin de gestion, pièces de dossier manquantes, échéances de paiement début janvier etc.), donc liée principalement à l’activité en fin d’année. A ces montants s’ajoutent des charges à payer complémentaires et supplémentaires, en forte suite à la disparition d’éléments propres au programme 345 et à une baisse de celles relevant du programme 203.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t209 pages=38 -->
 - **Titre** : Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2019 -2021
@@ -743,7 +707,6 @@ Le niveau reste donc maîtrisé. S’agissant du programme 203, le montant indiq
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 39 -->
 
 ##### 2. Des restes à payer en augmentation notamment du fait de la rebudgétisation du fonds Barnier
 
@@ -775,7 +738,6 @@ Le programme 203 représente plus des deux tiers des restes à payer de la missi
 Les provisions pour litiges, tous programmes et services (centraux et déconcentrés) confondus, ont été évaluées par le ministère à fin 2021 à 1,90 Md€ (en augmentation de 27 % par rapport à 2020, près de 75 % de plus depuis 2019), à mettre en regard de 4,50 Md€ de requêtes présentées devant le juge sur ces cas. La hausse des contentieux provisionnés est liée notamment à de nouvelles affaires (contentieux de série en matière d’énergie renouvelable, en lien avec l’abandon de projets, dégradations, lors de manifestations, des parcs éoliens). Par ailleurs, les litiges non provisionnés cumulent 2,83 Md€ de requêtes (contre 2,29 Md€ en 2020 soit, pour des requêtes d’un montant total de 2,29 Md€ (en augmentation de 24 % par rapport à 2020). La part du risque contentieux provisionnée en 2021 par rapport au risque financier total est de 22 %, en léger recul par rapport à 2021 (28,9 %).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’évaluation comptable des provisions pour litiges fait l’objet de règles interministérielles dans le cadre de la procédure de certification des comptes de l’État : les litiges pour lesquels la demande est inférieure à 1 M€ sont provisionnés de façon forfaitaire ; pour les autres, une estimation du risque, que l’État soit condamné ou transige, est réalisée ; lorsque le risque est estimé supérieur à 50 %, le contentieux est provisionné dans une proportion variable. Par ailleurs, le ministère ne provisionne qu’à partir du dépôt de la requête devant le juge. Les recours administratifs préalables ne sont donc pas recensés pour les provisions. Un élargissement du périmètre de recensement des risques au stade pré-contentieux pour les dossiers à fort enjeux financiers permettrait une évaluation des risques plus complète.
 
@@ -790,7 +752,6 @@ Le Plan de relance prévoit une enveloppe de 100 Md€ consacrée à la relance 
 [^19]: 19 Réduction du nombre de « passoires énergétiques » (P.174), accompagnement du remplacement de véhicules polluants (P.174), soutien à la rénovation du réseau routier et ferré (P.203), développement de fonds gérés par l’ADEME (P181)
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 41 -->
 
 L’articulation entre les crédits portés par la mission et ceux du Plan de relance est un enjeu d’efficacité et de lisibilité de l’action publique20. Les actions concernées se recoupent parfois. Des mesures sont ainsi prévues au sein du programme 203 – Infrastructures et services de transports comme au titre du programme 362 – Écologie pour régénérer le réseau ferroviaire ou routier et développer les mobilités douces (notamment le « plan vélo »). Les recoupements sur les dispositifs du programme 174 – Énergie, climat et après-mines sont encore plus forts. Sur le périmètre de la mission EDMD, le Plan de relance a par ailleurs participé au financement de mesures en faveur de l’eau, de la biodiversité et des aires protégées (par versement direct aux agences de l’eau, à l’OFB et au conservatoire du littoral), en interaction avec les actions du programme 113 – Paysages, eau et biodiversité et un soutien à l’investissement porté par le programme 205 – Affaires maritimes (cf. 2.).
 
@@ -801,12 +762,10 @@ Les programmes 174 et 362 ont tous deux participé au financement des aides au r
 Une attention particulière est nécessaire, s’agissant de MaPrimeRénov’. En effet, en loi de finances initiale pour 2021, ce dispositif a fait l’objet d’une ouverture de crédits de 740 M€ en AE = CP 20 Ce constat a également été porté par la Cour dans une communication à la commission des finances du Sénat, La préparation et la mise en œuvre du Plan de relance, Février 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 au sein du programme 174 – Énergie, climat et après-mines, mais également de 2 Md€ d’AE et 915 M€ de CP au sein du programme 362 – Écologie de la mission Plan de relance. Ces ouvertures visaient à accompagner une extension de son périmètre aux propriétaires bailleurs, aux copropriétés et à tous les ménages. La clé de répartition entre le programme 362 et le programme 174, fixée par une convention de gestion entre l’État et l’ANAH signée le 20 avril 2021, prévoyait que cette extension reposerait sur le programme 362, le programme 174 continuant à couvrir les dépenses de l’ancien périmètre et le programme 362 couvrant le reliquat éventuel. Fin 2021, il est apparu que cette clé de répartition pouvait ne pas avoir été respectée. Les crédits inscrits sur le programme 174 n’ont pas suffi à satisfaire le besoin des premiers bénéficiaires, nécessitant un appel insuffisamment retracé aux crédits du programme 362. Dans le même temps, les dépenses au profit des nouveaux publics sont moins dynamiques que prévu. L’engagement annoncé de consacrer 2 Md€ supplémentaires à cette politique, uniquement sur les nouvelles catégories de bénéficiaires, ne paraît pas pouvoir être atteint : a minima, un meilleur suivi apparaît nécessaire comme la reformulation des objectifs en termes financiers et de publics visés (cf. 2.).
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 43 -->
 
 # Chapitre II
 
@@ -823,7 +782,6 @@ La structuration du programme 203 demeure marquée par le poids des concours à 
 Au-delà des évolutions tendancielles ou contractualisées, les principaux changements entre la LFI pour 2020 et le PLF pour 2021 ont porté sur une hausse du plafond de dépense de 249 M€ (+ 7,9 %, à périmètre constant), une augmentation des crédits pour le fret ferroviaire (170 M€, en réponse notamment aux crises sociale puis sanitaire rencontrées), une augmentation des concours ferroviaires obligatoires (+ 78 M€), et une augmentation des financements pour le transport aérien relevant du programme (+ 4 M€).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les crédits en LFI ont été diminués de 25 M€, dont 20 M€ pour prendre en compte le transfert du réseau routier alsacien et d’une partie domaine public fluvial.
 
@@ -840,7 +798,6 @@ S’agissant de l’opérations de recapitalisation, il a été indiqué à la C
 [^21]: 21 Les fonds de concours AFITF, complétés des crédits du plan de relance, étaient en augmentation (1 783 M€ contre 1 576 M€ en 2020).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 45 -->
 
 Cette trajectoire a été déterminée afin de mettre en cohérence les versements avec la programmation des travaux de SNCF Réseau. Seule la signature du contrat de performance entre l’Etat et SNCF Réseau – à venir - actera cette chronique qui aura été insuffisamment présentée en amont de l’abondement fin 2020 du fonds de concours.
 
@@ -855,7 +812,6 @@ Une subvention du Plan de relance de 599 M€ a soutenu la hausse attendue des d
 [^22]: 22 La trajectoire apparaît avoir été présentée à l’occasion du PLF au travers d’une réponse à une question parlementaire (AN-FIN-RELANCE 045), après le premier versement de 1,645 Md€. La Cour avait relevé qu’aucune des administrations associées à la contradiction en 2020 n’avait été en mesure de fournir la notification de cette opération par le MACP à la Commission européenne. Ce constat reste valable. 23 Du fait d’un précontentieux sur la taxe d’aménagement du territoire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’année 2021 a de nouveau prouvé la réactivité des différentes parties pour ajuster les ressources de l’AFITF en cours d’année. Cependant, le rapport prévu à l’article 60 de la LFR3 de 2020 n’a toujours pas été rendu, ce qui est l’indice de l’absence de réponse durable aux problèmes de ressources rencontrés. La pérennisation des ressources de l’agence reste toujours un point d’attention au vu des restes à payer en croissance (13,9 Md€25, + 1,4 Md€) et des trajectoires de la LOM.
 
@@ -872,7 +828,6 @@ Les investissements en faveur des transports s’appuient à la fois sur des cr�
 [^24]: 24 Qui a ainsi compensé la baisse de collecte : 278 M€ prévus au budget initial, 271 M€ finalement reçus. 25 Dont 1,27 Md€ au titre du plan de relance. 26 Sur le plan des AE, depuis 2015, le responsable du programme 203 signale que « les dotations annuelles du CPER sont significativement inférieures aux dotations moyennes attendues se déduisant des contrats signés et de la période de réalisation du
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 47 -->
 
 Le plan de relance a soutenu ces apports. S’agissant de l’investissement routier (cf. annexe 9), qui est l’une des cinq priorités inscrites dans la LOM, le Plan de relance a bien pris le relais du Grand plan d’investissement, les dépenses ont crû, mais la fin de gestion depuis deux ans dénote une difficulté des services à suivre le rythme attendu
 
@@ -889,7 +844,6 @@ Les variations par rapport au PLF sont mineures : les crédits du programme ont 
 CPER. Cette insuffisance de financement a conduit à décaler des projets matures sur le plan technique ou administratif. Le plan de relance décidé par le gouvernement en 2020 permet toutefois d’accélérer et de rattraper une partie de ce retard de financement. » 27 Annonces du Premier ministre du 25 mai 2018.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La reprise de la dette a été encadrée par un dispositif, présenté notamment à l’occasion de la loi de finances 2020 en ces termes : « Le mécanisme retenu repose sur la conclusion de prêts croisés entre la Caisse de la dette publique (CDP) et SNCF Réseau. Les caractéristiques de ces deux prêts sont identiques et représentatives de celles de la dette de SNCF Réseau. Aux termes du PLF pour 2020, l'État pourra se substituer à SNCF Réseau comme débiteur de la CDP. Ce mécanisme, bien que complexe, permettra d'augmenter les fonds propres de SNCF Réseau et ainsi de mettre fin à la dérive de la trajectoire financière de SNCF Réseau. »28
 
@@ -904,7 +858,6 @@ En 2021, 2 731,91 M€ de CP ont été consommés sur le programme 174, soit une
 La gestion 2021 a vu le périmètre du programme complété par des transferts en provenance du CAS Transition Énergétique, supprimé fin 2020 (études sur les énergies renouvelables, interconnexion France-Irlande) et en provenance du programme 345 – Service public de l’énergie 28 PLF 2020, transports, Avis n° 144 (2019-2020) de MM. Didier MANDELLI, Jean-Pierre CORBISEZ, Michel VASPART et Mme Nicole BONNEFOY, fait au nom de la commission de l'aménagement du territoire et du développement durable, déposé le 21 novembre 2019 https://www.senat.fr/rap/a19-144-3/a19-144-33.html
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 49 -->
 
 (Médiateur national de l’énergie, coûts de portage des contentieux CSPE). L’augmentation des dépenses liées à cette modification est limitée, de 65,7 M€ selon le PAP 2021. Cette estimation, qui comprend, outre le budget du Médiateur de l’énergie et du Fonds d’interconnexion, l’ensemble des crédits liés aux études relatives à l’énergie (et non seulement les études pour les énergies renouvelables, provenant du CAS Transition Énergétique), devrait en réalité être inférieure.
 
@@ -921,7 +874,6 @@ Le bonus automobile et la prime à la conversion (PAC) ont fait l’objet d’un
 [^29]: 29 En 2021, seuls 597 chèques, soit 0,02 % du total, ont été utilisés dans le cadre de travaux de rénovation et d’efficacité énergétiques. 30 Frais de gestion par l’ASP inclus qui s’élèvent pour l’ensemble du dispositif à 6,52 M€ en CP payés en 2021 (dont une partie au titre de 2020, le dernier trimestre au titre de 2021 n’étant payé qu’en 2022). Le rapport entre les coûts de gestion et le nombre de bénéficiaires atteint 17 €, en légère baisse par rapport à 2020, plus élevé que ceux observés avant 2018.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le déroulement de l’année a été marquée par des dépenses plus dynamiques sur le bonus alors que dans le même temps la PAC l’était moins. D’un commun accord, la direction du budget et la DGEC ont ventilé les dépenses entre les programmes 174 et 362 différemment de ce qui était prévu dans la convention initiale31. Les crédits PAC sous-utilisés ont été redéployés sur le bonus. Le dégel de la réserve a abondé cette ligne pour 15,12 M€. En outre, une partie de la trésorerie disponible à l’ASP en début d’année a contribué de façon importante à répondre au besoin. L’appui sur trois sources de financement (deux programmes et la trésorerie disponible à l’ASP), les changements de barèmes et le décalage des paiements du fait du temps de traitement des aides rendent difficiles l’analyse, entre prévision et réalisé, et les comparaisons interannuelles.
 
@@ -930,7 +882,6 @@ Le gouvernement s’est appuyé sur ces dispositifs pour amplifier le soutien à
 [^31]: 31 Convention tripartite du 4 février 2021. 32 Au 1er juillet, le bonus pour les voitures neuves a été réduit de 1 000 €, les véhicules Crit’Air 2 exclus de la prime à la conversion et les plafonds d’émissions de CO2 applicables ont été abaissés. 33 Extension de la prime à la conversion à l’achat de vélo à assistance électrique ou de vélo cargo à assistance électrique, en échange de la mise au rebut d’un véhicule polluant. Extension du bonus à l’acquisition d’un vélo-cargo. Les conditions de soutien au vélo sont donc bien différentes de celles rencontrés durant un temps dans ces dispositifs. Cf. notamment les NEB 2017 et 2018 relatives au CAS Aides à l’acquisition de véhicules propres.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 51 -->
 
 <!-- tableau id=p051-t209 pages=51 -->
 - **Titre** : Tableau n° 15 : Synthèse sur les bonus et primes à la conversion en 2021, comparaison avec 2020, utilisation des crédits de paiement
@@ -957,7 +908,6 @@ Le gouvernement s’est appuyé sur ces dispositifs pour amplifier le soutien à
 La prévision de dépenses sur ce dispositif est confrontée à la difficulté d’anticiper les évolutions du marché automobile et les réactions des consommateurs. Les mesures en direction des poids lourds et autobus électriques, innovantes et sur un marché encore à structurer, ont suscité peu de demandes à ce stade (moins de cinquante) mais représentent tout de même une dépense de près de 5 M€. Hors mesures liées à la crise, les montants collectés au titre du malus et les dépenses au titre des aides sont du même ordre.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Le bonus, la prime à la conversion et le malus en 2021
 
@@ -972,7 +922,6 @@ Comme souligné les années précédentes dans la NEB de la présente mission, l
 [^34]: 34 Prime à la conversion des véhicules : bilan économique et environnemental pour 2020, novembre 2021, CGDD 35 En 2020, plus de 640 M€ ont été dépensés sur ce dispositif.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 53 -->
 
 #### 2 (DGEC) : Subordonner toute modification des dispositifs de bonus-malus automobile et d’aide à la conversion à une étude d’impact et approfondir l’évaluation de l’efficacité environnementale de ces dispositifs. (Recommandation réitérée)
 
@@ -987,7 +936,6 @@ L’exécution a été conforme aux attentes, avec un taux de 89,6 % en AE et 87
 [^36]: 36 Articles L.124-1 et suivants du code de l’énergie.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### C - MaPrimeRénov’ : une montée en puissance progressive, une articulation avec le plan de relance à préciser
 
@@ -1014,7 +962,6 @@ Les crédits consommés sont en nette augmentation par rapport à 2020 (+ 185,3 
 [^37]: 37 S’agissant du P362, le ministère conteste ces chiffres, arguant d’une meilleure exécution (1,41 Md€ d’AE consommées pour 1,44 Md€ d’AE ouvertes en 2021), en contradiction avec les documents budgétaires, et sans apporter d’éléments étayant cette rectification.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 55 -->
 
 Pour comparer les exercices 2020 et 2021, il faut toutefois ajouter la dépense fiscale du CITE, dont l’objet est le même que la prime de transition énergétique. On constate que l’accroissement est plus limité (+ 3,8 %), signe que l’augmentation des crédits affichée grâce au Plan de relance doit être fortement nuancée.
 
@@ -1039,7 +986,6 @@ La clé de répartition entre les deux programmes recèle une autre contradictio
 La LFI 2022 a prévu une ouverture, au sein du programme 174, de 1 700 M€ en AE et 1 390 M€ en CP. En ajoutant les crédits pour 2022 du programme 362 (0€ en AE et 565,6 M€ en CP), le total des crédits en CP
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 MaPrimeRénov’ est en augmentation de 5 %. La montée en puissance de la prime de transition énergétique aura ainsi été relativement lente.
 
@@ -1070,7 +1016,6 @@ Les actions provenant du CAS TE ont été réparties comme suit entre le program
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 57 -->
 
 En conséquence, les crédits portés par le programme ont sensiblement augmenté (bien que certaines dépenses, comme le soutien à la cogénération, soient en baisse, cf. annexe n°6) : 9 149,4 M€ de crédits de paiement ont été consommés sur le programme 345, soit plus du tiers (37 %) des CP de la mission, contre 18 % en 2020.
 
@@ -1091,7 +1036,6 @@ Les crédits inscrits en LFI 2021 intègrent les compensations au titre de trois
 Les dispositions de l’article R. 121-33 du code de l’énergie prévoient que 11/12èmes des charges dues pour une année N sont payées au cours de l’année N, de février à décembre. Le 1/12ème restant est payé en janvier N+ 1. Ce calendrier de paiement est un héritage de l’ancien mécanisme de compensation lorsque les fournisseurs d’électricité devaient reverser le produit de la CSPE à la CDC. Il n’y a plus de justification et il paraîtrait possible désormais d’organiser le paiement des compensations prévisionnelles entre janvier et décembre de l’année N.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Un traitement dérogatoire réservé à EDF sur la base de dispositions réglementaires peu claires
 
@@ -1106,7 +1050,6 @@ La Cour invite donc le ministère et la direction du budget à clarifier les rè
 -limiter l’ajustement sur deux années, en supprimant la reprévision des charges en N+ 1 ; - mettre fin au système de paiement des charges prévisionnelles sur deux exercices, en organisant le paiement des compensations prévisionnelles entre janvier et décembre de l’année N ; - clarifier réglementairement les règles de budgétisation et de paiement des compensations et retenir la même règle pour tous les opérateurs, y compris EDF. Du fait de la réintégration du CAS TE au budget général et de la clôture subséquente du compte « Transition énergétique », une modification de l’article R. 121-33 devrait dans tous les cas intervenir.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 59 -->
 
 #### 3 (DGEC et DB) : Revoir les modalités de budgétisation et de paiement des charges du service public de l’énergie pour mettre fin à une gestion des échéanciers de dépenses guidée par des considérations d’opportunité budgétaire. (Recommandation réitérée)
 
@@ -1119,7 +1062,6 @@ Les montants en jeu sont pourtant significatifs. Le troisième rapport comité d
 L’information du Parlement sur l’impact financier des dépenses de soutien à la transition énergétique a été améliorée depuis 2019, suivant en cela les recommandations de la Cour40. Les engagements de l’État sont 38 Comité institué par la loi de transition énergétique du 17 août 2015 et codifié à l’article L. 121-28-1 du code de l’énergie. 39 Donc selon un prix moyen de l’électricité haut, à 56 € / MWh en 2028 ; il s’agit de la même hypothèse que dans le précédent rapport du CGCSPE. 40 Recommandation n° 3 de la NEB 2018 et recommandation n° 5 de la NEB 2017.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 dorénavant inscrits en annexe du compte général de l’État, au sein des engagements hors bilan au titre du « service public de l’énergie » (cf. annexe n° 7). Au 31 décembre 2020, le montant inscrit est de 118,5 Md€, en hausse de 10 Md€ par rapport à la gestion précédente : 102,0 Md€ (+ 6 %) pour les engagements relatifs au soutien aux EnR électriques ; 4,6 Md€ (- 17 %) pour la cogénération gaz ; 11,8 Md€ pour le biométhane, montant en augmentation significative par rapport aux chiffres d’avril 2020 (+ 114 %) du fait de la hausse du volume prévisionnel de biométhane ainsi que d’une trajectoire différente de prix à partir de 2025. Par ailleurs, les PAP et les RAP sont enrichis de ces informations. Elles ont ainsi figuré pour la première fois dans le PAP du programme 345 pour le PLF 2021 et dans le RAP du CAS Transition énergétique en avril 2021. La diffusion des travaux du CGCSPE auprès des parlementaires a par ailleurs été engagée.
 
@@ -1130,7 +1072,6 @@ La Cour relève les améliorations apportées à l’information du Parlement su
 [^41]: 41 Aucune date précise n’est indiquée. 42 Article 37, III. de la LOLF.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 61 -->
 
 Toutefois, l’objectif d’association du législateur en amont des décisions d’engagement de soutien des nouvelles installations de production d’énergies renouvelables n’est pas atteint, alors que le Parlement ne se prononce actuellement que sur les crédits correspondant aux échéances annuelles des contrats. Par ailleurs, alors même que l’article D. 121-34 du code de l’énergie prévoit la présence d’un sénateur et d’un député au sein du CGCSPE, aucun parlementaire ne participe effectivement aux travaux du Comité, en l’absence de base légale43.
 
@@ -1143,7 +1084,6 @@ Dans l’attente d’une décision définitive sur une refonte de la méthode de
 [^43]: 43 La participation d’un parlementaire à une telle instance est régie en particulier par l’article LO. 145 du code électoral, modifié par la loi organique du 15 septembre 2017 : seule une disposition législative peut prévoir la participation d’un parlementaire dans un organisme extraparlementaire.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 #### C - Des indicateurs de performance à redéfinir
 
@@ -1158,7 +1098,6 @@ La Cour invite le ministère à n’intégrer dans le calcul que la production �
 [^44]: 44 Fixé l’année dernière à 8 TWh, l’objectif a été finalement réduit à 6 TWh pour être mis en cohérence avec l’objectif figurant dans la programmation pluriannuelle de l’énergie (PPE) pour 2019-2028.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 63 -->
 
 ### IV - Programme 217
 
@@ -1177,7 +1116,6 @@ L’exécution du programme 217 HT2 ne reflète pas la répartition des crédits
 Les ouvertures de crédits s’élèvent à 2 672,1 M€ et la consommation à 2 647,9 M€, soit un reliquat de 24,2 M€ et un taux de consommation des crédits ouverts de 99,1 %, niveau semblable à celui de 2020. Ce solde de gestion tient compte du dégel de la réserve de précaution (8,96 M€ hors CAS et 4,27 M€ de CAS).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Le montant total des dépenses de personnel hors CAS 2021 augmente de 0,98% par rapport à l’exécution 2020 retraitée et s’élève à 1 807,75 M€ (contre 1 858 M€ en 2020, soit -50,25 M€).
 
@@ -1196,7 +1134,6 @@ L’évolution de la masse salariale du programme en 2021 est due notamment aux 
 La masse salariale des OPA mis à disposition des collectivités territoriales représente 9,84 M€ en 2021, remboursée à l’Etat par les collectivités bénéficiaires du transfert à hauteur de 8,67 M€. Le ministère a souligné que le processus de rattachement des fonds de concours OPA a été piloté de manière à limiter le risque inhérent et qu’il a fait l’objet d’adaptations ayant permis d’obtenir un rattachement en gestion de la majorité des montants appelés.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 65 -->
 
 ### V - Autres programmes : 113 (biodiversité), 181, 205, 159
 
@@ -1211,7 +1148,6 @@ Le soutien aux compagnies de ferries (annoncé dès le 15 septembre 2020 par le 
 Le programme a en partie exploité les sous-consommations rencontrées sur les aides pour soutenir des investissements (achats de moyens nautiques), identifiés mais non prévus dans la programmation annuelle. Le responsable de programme souligne l’apport notable du plan de relance sur les investissements dédiés aux CROSS (surveillance trafic maritime, 20 M€) et à la signalisation maritime (achat de deux navires prévu à hauteur de 25 M€).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 #### B - Programme 159 – Expertise, information géographique et météorologique : une exécution centrée sur les opérateurs
 
@@ -1226,7 +1162,6 @@ L’IGN voit sa SCSP augmenter à 89,2 M€. L’IGN mène actuellement, avec le
 [^45]: 45 Loi de finances rectificative n°2021-1549 du 1er décembre 2021
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 67 -->
 
 #### C - Programme 113 – Paysages, eau et biodiversité : une multiplicité des actions au bénéfice de la biodiversité, des aires protégées et du littoral
 
@@ -1241,7 +1176,6 @@ Le programme a renforcé ses actions en faveur des aires protégées, et de la b
 [^46]: 46 Estimé à - 25,3 M€ dans un premier temps, il serait finalement de - 6,0 M€ en compte financier, selon la direction du budget.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Ces mesures de renforcement doivent être évaluées à l’aune de l’engagement pris en Conseil de défense écologique à atteindred’ici fin 2022, de 30 % d’aires protégées, dont un tiers sous protection forte, bien loin du résultat attendu pour 2021, soit seulement 1,8 % du territoire national sous protection forte, d’après le PLF 2022.
 
@@ -1256,7 +1190,6 @@ En 2021, 1 047,0 M€ en autorisations d’engagement et 882,6 M€ de crédits 
 [^47]: 47 41 M€ de crédits de titre 2 financent la masse salariale de l’Autorité de sûreté nucléaire.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 69 -->
 
 Ces crédits sont en augmentation de 37 % en AE et de 15 % en CP par rapport à la gestion précédente, principalement du fait de la réintégration au budget général du fonds Barnier. En plus d’une ouverture à 205 M€ en AE=CP pour la reprise de ce fonds48, 50 M€ d’AE supplémentaires ont été ouvertes concernant les conséquences de la tempête « Alex » dans les Alpes-Maritimes (octobre 2020), et une dotation de 160 M€ d’AE dits « complémentaires » a été créée en 2021 pour couvrir des opérations n’ayant pas été concrétisées par un acte juridique, mais représentant un engagement moral de l’Etat. En tout, l’action 14 porte donc 415 M€ d’AE et 205 M€ de CP.
 
@@ -1269,7 +1202,6 @@ Certains décalages temporels pour des travaux (comme ceux financés par le fond
 [^48]: 48 Auparavant de 131,5 M€, le plafond du fonds passe ainsi à 205 M€ en 2021 (et à 235 M€ en 2022).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 # Chapitre III
 
@@ -1282,7 +1214,6 @@ Certains décalages temporels pour des travaux (comme ceux financés par le fond
 Le nombre de dépenses fiscales principales rattachées à la mission s’élève à 61 en 2021. Sur la période 2008-2021, leur nombre a augmenté de huit, avec des variations parfois importantes selon les années (34 en 2015, mais 49 en 2018). Pour 2021, il convient de souligner le rattachement au P.174, et donc à la mission EDMD, d’une dépense fiscale notable, le tarif réduit du gazole non routier autre que celui utilisé pour les usages agricoles (DF 800201), précédemment portée par la mission Agriculture, alimentation, forêt et affaires rurales.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 71 -->
 
 ###### Graphique n° 10 : dépenses fiscales et budgétaires 2021 de la mission (Md€)
 
@@ -1299,7 +1230,6 @@ L’ensemble des dépenses fiscales de la mission représente près du quart du 
 Les deux principales dépenses fiscales représentent plus de la moitié du coût total (2,56 Md€). Il s’agit du tarif réduit pour le gazole utilisé comme carburant par les véhicules de transport de marchandises d'au moins 7,5 tonnes (1,41 Md€) et du tarif réduit du gazole non routier autre que celui utilisé pour les usages agricoles (1,15 Md€). Elles sont toutes deux cotées défavorablement dans le « budget vert », comme ¾ des dépenses fiscales de la mission (cf. partie suivante).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Deux programmes, le programme 174 – Énergie, climat et après-mines et le programme 203 – Infrastructures et services de transports, portent la majorité des dépenses fiscales. Alors que la répartition des montants était équilibrée en 2020, 56 % du montant des dépenses fiscales relèvent désormais du premier, et 41 % du second. S’agissant du programme 174, le coût des dépenses fiscales qui y sont rattachées représente à peu près les crédits budgétaires du programme.
 
@@ -1312,7 +1242,6 @@ Source : Cour des Comptes, données Chorus s’agissant des dépenses budgétair
 La principale raison de ces évolutions tient à la part croissante prise par trois dépenses fiscales relatives à la taxe intérieure de consommation des produits énergétiques (TICPE) : le tarif réduit appliqué au gazole pour le transport routier de marchandises supérieur à 7,5 tonnes, principale dépense fiscale de la mission, dont le coût est passé de 292 M€ en 2010 à 1 408 M€ en 2021 (avec un pic à 1 510 M€ en 2020), soit + 482 % (mais en baisse de 7 % entre 2020 et 2021) ; le tarif réduit appliqué au gazole pour le transport public collectif de voyageurs, dont le coût est passé de 30 M€ en 2010 à 197 M€ en 2021, soit + 657 % (la dépense est stabilisée à environ 200 M€ en 2020 et 2021) ; et la création, en 2013, du tarif réduit de TICPE utilisés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS49, dont le coût est passé de 13 M€ en 2014 à 626 M€ en 2021 (PLF 2022)50 .
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 73 -->
 
 Par ailleurs, les évolutions sont dues aussi à la création, en 2015, du taux réduit de taxe intérieure de consommation sur la fourniture d'électricité (TICFE)51 et de la variation du coût du crédit d’impôt pour la transition énergétique (CITE) – précédemment CIDD –, passé de 2 100 M€ en 2008 à 300 M€ en 2021.
 
@@ -1321,7 +1250,6 @@ Deux faits saillants marquent la gestion 2021. D’une part, la suppression de l
 [^49]: 49 ETS : emissions trading schemes, permis d’émissions négociables. 50 La dépense a été scindée en 2020 en trois dépenses fiscales : Tarif réduit pour le gaz naturel et le méthane utilisés dans les installations grandes consommatrices d'énergie et soumises au régime des quotas d'émission de gaz à effet de serre du dispositif ETS (DF 830201), tarif réduit pour le gaz naturel et le méthane utilisés dans les installations grandes consommatrices d'énergie exerçant une activité considérée comme exposée à un risque important de fuite carbone (DF830202), et tarif réduit pour les charbons utilisés dans les installations grandes consommatrices d'énergie (DF840201). Le chiffrage cumule les trois dépenses fiscales. 51 Pour l'électricité consommée par les transports collectifs ferroviaires et routiers, dont le coût est chiffré à 200 M€ en 2021 52 Une telle suppression avait déjà été inscrite dans le projet de loi de finances pour 2019, avant d'être retirée à la suite du mouvement des « gilets jaunes ». 53 Sont concernés les travaux qui ne pouvaient pas être couverts par MaPrimeRénov’ au premier semestre 2021, le dispositif n’ayant pas encore été élargi à l’ensemble des bénéficiaires actuels.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Hors cotation de leur impact environnemental (cf. partie suivante), la Cour constate qu’en 2021, à nouveau, aucune dépense fiscale n’a fait l’objet d’une évaluation spécifique. L’impact économique n’est en particulier pas évalué. Cinq dépenses fiscales rattachées à la mission ne sont pas chiffrées. 22 dépenses fiscales concernent moins de 300 bénéficiaires, parmi lesquelles 15 affichent un nombre nul de bénéficiaires d’après les indications du PLF 2021. La moitié des dépenses fiscales n’ont pas de nombre de bénéficiaires déterminé, alors même que, pour certaines d’entre elles, le coût concerné peut être significatif : c’est le cas du tarif réduit pour le gaz naturel et le méthane utilisés dans les installations grandes consommatrices d'énergie et soumises au régime des quotas d'émission de gaz à effet de serre du dispositif ETS (DF 830201), qui représente pourtant 467 M€. Certaines indications sont erronées : d’après le PLF 2022, l’impact budgétaire de la DF 970104 (réduction du malus quand le foyer comprend au moins trois enfants accueillis au titre de l’aide sociale) est estimé à 10 M€ en 2021, pour aucun ménage bénéficiaire.
 
@@ -1332,7 +1260,6 @@ Au regard du nombre, du coût et de l’absence d’évaluation des dépenses fi
 [^54]: 54 Au total, sur les années 2014-2019, le CITE a représenté une dépense de 8 311 M€ pour un coût moyen par bénéficiaire de 1 353 € (source MTE/DGEC).
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 75 -->
 
 ### II - Une méthode de budgétisation environnementale à améliorer
 
@@ -1345,14 +1272,12 @@ Les crédits budgétaires et taxes affectées ayant un impact sur l’environnem
 Certaines cotations peuvent susciter des interrogations sans commentaire d’aide à la lecture : des dépenses fiscales soutenant l’utilisation du gazole pour le transport collectif de passagers ou utilisées pour le transport ferroviaire financent le recours à des énergies fossiles et sont jugées favorables en raison du soutien au report modal ; les crédits du chèque énergie,  mesure à vocation d’abord sociale pour lutter contre la précarité énergétique, sont considérés comme favorables à l’environnement, alors qu’ils ne participent pas à adapter le bâti au changement climatique. En cas de révision de la cotation de cette seule mesure57, le montant total des crédits budgétaires considérés comme 55 Sur la totalité du budget de l’État proposé en PLF 2021 (488,4 Md€), seuls 41,8 Md€, soit moins de 10 %, sont considérés comme ayant un impact environnemental, qu’il soit favorable, défavorable ou mixte. S’agissant des dépenses fiscales, qui représentent un total de 90,3 Md€ pour 475 dépenses fiscales, 107 d’entre elles, soit 11,0 Md€, sont considérées comme ayant un impact environnemental. 56 Contrairement, par exemple, aux PAP ou au tome 2 de Voies et moyens. 57 La Cour a dans plusieurs rapports conclu au caractère défavorable de dépenses budgétaires ou fiscales. Voir notamment L’efficience des dépenses fiscales relatives au développement durable, communication à la commission des finances du Sénat, 2016 ou plus récemment Les politiques de lutte contre la pollution de l’air, 2020, et Le favorables à l’environnement pourrait ainsi être inférieur d’au moins 800 M€58. Par ailleurs, la convention qui associe les crédits affectés à certains établissements (CRE, ACNUSA) ou opérateurs (INERIS), en réalité des dépenses de fonctionnement, à des dépenses favorables à l’environnement, peut sembler discutable. Enfin, les dépenses en soutien aux énergies renouvelables, qui représentent un quart des dépenses de la mission, sont cotées favorablement sur l’axe « adaptation au changement climatique » ; pour autant, l’axe « biodiversité » n’est pas renseigné, alors que l’installation d’éoliennes peut par exemple causer des dommages aux milieux et aux espèces.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Les dépenses fiscales de la mission favorables à l’environnement représentaient 1 235 M€ ; en réalité, d’après le coût établi en PLF 2022, ce montant est plus faible, de 1 043 M€. Les dépenses défavorables à l’environnement sont plus de deux fois plus élevées : 2 648 M€ en prévision (« budget vert » pour 2021), 3 278 M€ d’après les chiffres du PLF 202259. Cette différence significative entre le coût prévu et le coût provisoire s’explique principalement par des dépenses fiscales favorables à l’environnement plus réduites en gestion (CITE et tarif réduit d’électricité pour les transports collectifs notamment), et par le report de la suppression de la dépense relative au GNR autre que celui utilisé pour les usages agricoles, conduisant à maintenir une dépense fiscale défavorable à l’environnement. Sur la période 2019-2021, le graphe suivant illustre la prépondérance de dépenses fiscales défavorables, dépenses qui restent relativement stables sur la période. Les dépenses fiscales considérées comme favorables à l’environnement représentent moins du quart du total (22,2 %), tandis que celles qui sont néfastes en représentent plus des deux-tiers (69,8 %). Les dépenses fiscales emportent plus de la moitié des crédits jugés défavorables de la mission.
 
 chèque énergie Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, février 2022. 58 Il s’agit du coût du chèque énergie « classique », le chèque énergie « exceptionnel » ne pouvait pas être pris en compte dans les estimations d’octobre 2020. 59 Ces calculs proviennent du retraitement des cotations « budget vert » du PLF 2021 avec les chiffres actualisés du montant 2021 des dépenses fiscales d’après le PLF 2022.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 77 -->
 
 ###### Graphique n° 12 : cotation des dépenses fiscales sur 2019-2021 (M€)
 
@@ -1397,7 +1322,6 @@ La méthodologie du « budget vert » n’a pas permis de rationaliser les dépe
 La Cour encourage le ministère à approfondir la démarche de budgétisation « verte » des crédits budgétaires et dépenses fiscales. La présentation de l’exécution du « budget vert » constituerait un progrès. Il pourrait être envisagé l’actualisation des cotations environnementales au vu de l’amélioration de l’évaluation des impacts sur l’environnement des actions visées.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ### III - Le rôle majeur des opérateurs au sein de la mission
 
@@ -1416,7 +1340,6 @@ Les taxes affectées aux opérateurs de la mission représentent environ 32 % du
 [^60]: 60 5,34 Md€ en exécution 2020, 5,31 Md€ en prévision 2021, 5,25 Md€ en prévision 2022, Voies et moyens Tome 1 2022.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 79 -->
 
 #### B - Évolution des dépenses
 
@@ -1435,7 +1358,6 @@ Source : MTE.
 En LFI 2021, le nombre maximal d’emplois rémunérés par les opérateurs de la mission a été fixé à 19 266 ETPT. L’exécution 2021 (provisoire) montre une sous exécution (-1,2%) du même ordre qu’en 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 La plupart des opérateurs ont connu à périmètre constant des baisses d’effectifs plus ou moins marquées, avec des mouvements internes complexes et diversifiés. Par exemple, le Cerema a perdu de 2017 à 2021 de 72 à 158 ETP par an (tout en augmentant en parallèle les effectifs hors plafond). Les agences de l’eau connaissent une baisse limitée mais continue de leurs effectifs, couplée à des problèmes de mobilité et de vieillissement au vu de la pyramide des âges. L’ADEME, après plusieurs années de baisse, a connu en 2021 une légère hausse de son plafond d’emplois. Exception dans ce panorama, la Société du Grand Paris bénéficie d’une hausse dynamique de son plafond d’emplois depuis cinq ans, avec une sous–exécution, en 2021, de 789 ETPT pour un plafond de 875, soit la moitié de la sous exécution à l’échelle de la mission.
 
@@ -1450,7 +1372,6 @@ Les signatures des COP de l’OFB, de l’ANDRA, de l’ENTPE (et peut-être l�
 La progression du nombre de COP sera bientôt arrêtée, puisqu’il n’en est pas envisagé pour trois des opérateurs (voir annexe n° 10). Cette position est compréhensible pour GEODERIS (un GIE) et le CITEPA (une association), mais pas pour la SGP. Pour cette dernière, le MTE indique que la définition dans la loi n°2010-597 des objectifs rend « moins nécessaire l’appui sur un contrat d’objectifs » ; de plus, toujours selon le MTE, l’audition du futur président du directoire par le Parlement et l’existence de comité de pilotage permettent un suivi au plus haut niveau de l’Etat. La Cour prend acte de cette réponse mais relève qu’aucun des items mentionnés ne permet par exemple de suivre les moyens de fonctionnement de l’établissement ou son efficience avec les mêmes repères qu’un COP.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 81 -->
 
 ### IV - Les fonds sans personnalité juridique :
 
@@ -1467,7 +1388,6 @@ S’agissant des deux autres fonds relevant du périmètre de la mission, il n�
 S’agissant du compte « Service public de l’énergie », la Cour a recommandé en 2017 et 2018 de « dénoncer la convention de gestion avec la Caisse des dépôts et consignations relative au Service public de 61 Article 90 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 l’énergie » et a invité en 2019 ainsi qu’en 2020 le ministère à estimer le coût d’une reprise en interne. Le ministère considère qu’au regard de la baisse des frais de gestion liés au compte et des faibles moyens humains disponibles en interne, une telle reprise n’est pas souhaitable. Contrairement à ce qu’il avait indiqué en 2020, et au regard de l’absence de volonté du ministère de mettre fin à la convention de gestion, aucun travail de réflexion pour une gestion en régie n’a été conduit ni une analyse de l’impact financier d’une telle reprise fournie.
 
@@ -1480,7 +1400,6 @@ Compte tenu du caractère significatif des frais de gestion des fonds sans perso
 À périmètre courant, les dépenses budgétaires de la mission ont augmenté de 103 % entre 2009 et 2020. Elles ont diminué régulièrement entre 2009 et 2015, avant d’augmenter à nouveau à partir de 2016, à la faveur de la création du programme 345 – Service public de l’énergie et particulièrement de l’intégration en son sein en 2021 des missions du CAS Transition énergétique.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 83 -->
 
 ###### Graphique n° 14 : crédits budgétaires exécutés 2009-2021 (CP, M€)
 
@@ -1493,14 +1412,12 @@ La seule consommation des crédits budgétaires apparaît donc insuffisante pour
 [^62]: 62 En y adjoignant, des dépenses estimées des fonds sans personnalité juridique (FSPJ), et des dépenses du budget annexe relatif au contrôle et à l’exploitation aériens (BACEA), ces deux derniers étant connexes, au moins pour partie, aux politiques de développement durable portées par la mission.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ## Annexes
 
 Annexe n° 1 Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution budgétaire 2021 Annexe n° 3 Présentation graphique globale de la mission Annexe n° 4 Impact de la crise sanitaire en M€ Annexe n° 5 Répartition des transferts des crédits provenant du CAS Transition énergétique entre les programmes 345 et 174 Annexe n° 6 Des dépenses en diminution pour les charges de soutien à la cogénération Annexe n° 7 Charges de service public de l’énergie : un système peu lisible à réformer Annexe n° 8 Comptabilisation en engagements hors bilan des compensations de charges de service public Annexe n° 9 Éléments complémentaires sur le programme 203 Annexe n° 10 Etat des lieux des contrats d’objectifs et de performance des opérateurs Annexe n° 11 Compléments sur les opérateurs Annexe n° 12 Les fonds sans personnalité juridique de la mission Écologie, développement et mobilité durables Annexe n° 13 Evolution de la dépense totale sur moyenne période – périmètre élargi
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 85 -->
 
 #### Annexe n° 1 Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1531,7 +1448,6 @@ Mars 2021, ENEDIS : Contrôle des comptes et de la gestion
 Mars 2021, Rapport public annuel, tome I
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 -La SNCF face à la crise sanitaire : une mobilisation réussie, un modèle économique fragilisé
 
@@ -1564,7 +1480,6 @@ Juillet 2019, L’aval du cycle du combustible nucléaire (rapport public théma
 Avril 2019, Le plan de relance autoroutier, référé
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 87 -->
 
 Février 2019, Rapport public annuel, tome 2 :
 
@@ -1658,12 +1573,10 @@ Ainsi, mettre un terme à la convention de gestion par la CDC engendrerait une d
 Pour mémoire, la NEB relative au compte d’affectation spéciale « service nationaux de transport conventionnés de voyageurs » n’avait pas donné lieu à de recommandation au titre de 2020. En 2019, il était recommandé la suppression du CAS.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 95 -->
 
 #### Annexe n° 3 Présentation graphique globale de la mission
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 97 -->
 
 #### Annexe n° 4 Impact de la crise sanitaire en M€
 
@@ -1693,7 +1606,6 @@ Pour mémoire, la NEB relative au compte d’affectation spéciale « service na
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Source : MTE, estimation Cour des comptes
 
@@ -1719,12 +1631,10 @@ Source : MTE, estimation Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 99 -->
 
 Source : MTE, estimation Cour des comptes
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 <!-- tableau id=p100-t230 pages=100 -->
 - **Titre** : Annexe n° 5 Répartition des transferts des crédits provenant du CAS Transition énergétique entre les programmes 345 et 174
@@ -1755,7 +1665,6 @@ Source : MTE, estimation Cour des comptes
 [^63]: 63 Les zones insulaires non interconnectées au réseau électrique métropolitain français (ZNI) désignent les îles françaises dont l’éloignement géographique empêche ou limite une connexion au réseau électrique continental : la Corse, la Guadeloupe, la Martinique, la Guyane, La Réunion, Mayotte, Saint-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélemy, Wallis-et-Futuna et les îles du Ponant et Chausey. 64 La plupart de ces dispositifs ont disparu avec la création du chèque énergie (directement versé par l’État aux bénéficiaires). La majeure partie d’entre eux recoupe la compensation des versements au fonds de solidarité logement, pour 21 M€ (montant comparable aux 22 M€ de la gestion précédente).
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 101 -->
 
 #### Annexe n° 6 des dépenses en diminution pour les charges de soutien à la cogénération
 
@@ -1766,7 +1675,6 @@ En 2020, contrairement à ce qu’indiquait le ministère, une augmentation du s
 [^65]: 65 Les installations de cogénération permettent la production combinée de chaleur et d’électricité à partir de gaz naturel ou d’autres ressources. 66 Décret du 21 avril 2020 relatif à la programmation pluriannuelle de l’énergie. NOR : TRER2006667D. 67 Ce qui était plus élevé qu’en 2018 (699 M€) et 2019 (726 M€). 68 Délibération 2021-230 du 15 juillet 2021.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 #### Annexe n° 7 Charges de service public de l’énergie : un système peu lisible à réformer
 
@@ -1791,7 +1699,6 @@ Le montant des charges de service public dues pour l’année N ne sont pas paya
 En application des dispositions de l’article R. 121-33 du code de l’énergie, 11/12èmes des charges dues pour une année N sont payées au cours de l’année N, de février à décembre. Le 1/12ème restant est payé en janvier N+ 1.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 103 -->
 
 Ce calendrier qui entraîne le paiement sur la gestion suivante d’un volume significatif de dépenses n’a plus de justification : dans l’ancien dispositif de compensation entre les opérateurs électriques, ce report était motivé par le souhait de ne pas peser sur la trésorerie du fonds de gestion de la Caisse des dépôts et consignations dès lors que celle-ci n’encaissait la CSPE qu’avec un retard dû, en premier lieu, au délai de paiement des factures d’électricité par les consommateurs et en second lieu, au délai avec lequel les fournisseurs d’électricité en reversaient le produit à la Caisse.
 
@@ -1810,7 +1717,6 @@ La Cour estime que ces dispositions se contentent d’indiquer que le remboursem
 [^69]: 69 « Lorsque la compensation annuelle due à un opérateur est inférieure à 10 % du montant total des charges déterminé conformément à l'article R. 121-31, le montant des sommes à lui reverser mensuellement est égal au douzième de la compensation due au titre de la période considérée. Dans le cas contraire, le montant reversé mensuellement compense prioritairement la différence mentionnée au b du I de l'article R. 121-31 faisant l'objet d'un échéancier prévisionnel de compensation, et les intérêts correspondant prévus à l'article L. 121-19-1 ».
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 En tout état de cause, le paiement de la dernière échéance du remboursement de la dette à l’égard d’EDF paraît rendre caduques ces dispositions. Il serait souhaitable que le ministère en tire les conséquences et se saisisse de l’occasion pour clarifier l’échéancier de paiement des compensations aux opérateurs.
 
@@ -1829,7 +1735,6 @@ En conséquence, les baisses de crédits intervenues en LFR n’ont pas pour eff
 [^70]: 70 Cette absence d’ajustement « en temps réel » permet de ne pas faire peser sur les petits opérateurs des changements en cours d’année qui pourraient avoir un impact sur leur trésorerie.
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 105 -->
 
 #### Annexe n° 8 Comptabilisation en engagements hors bilan des compensations de charges de service public
 
@@ -1844,14 +1749,12 @@ Au 31 décembre 2020, les engagements hors bilan sont évalués à 118,5 Md€ e
 [^71]: 71 Cette hypothèse n’a pas varié depuis la gestion précédente. 72 Notamment tous les contrats d’installations désignées lauréates d’appels d’offres qui ne sont pas encore mises en service au moment de la clôture de l’exercice annuel mais qui induiront des charges de service public sur les années à venir 73 Depuis sa mise en place, le Comité a rendu trois rapports, en juin 2019, en juillet 2020 et en septembre 2021.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 -102,0 Md€ de soutien de production d’énergies renouvelables électriques ; - 11,9 Md€ de soutien de production de biométhane injecté ; - 4,6 Md€ de soutien de cogénération au gaz naturel. S'agissant des politiques dans les zones non interconnectées au réseau électrique métropolitain continental, le rapport et le ministère indiquent qu’un modèle de calcul des charges est en cours d’élaboration, mais aucune évaluation précise n'était disponible.
 
 Le troisième rapport du CGCSPE affine ces montants d’engagement. Il évalue le coût total des engagements pris par l’État entre le début des années 2000 et la fin de l’année 2020 en matière de dispositifs de soutien aux énergies renouvelables électriques, à la cogénération au gaz naturel en métropole continentale, et financés au titre des charges de service public de l’énergie, entre 153 et 172 Md€ (hors biométhane injecté). Sur ces montants, entre 108 et 126 Md€ restent à payer dans les années à venir et, eu égard aux dates d’engagements et à la durée des contrats, jusqu’en 2047 selon le scénario de prix de marché retenu. Le montant déjà payé, environ 45 Md€, représente environ un quart du coût global de ces engagements. Sur ces 153 à 172 Md€, les filières représentant le principal coût demeurent le photovoltaïque prémoratoire (environ 39 Md€), l’éolien terrestre (entre 31 et 38 Md€), l’éolien en mer (entre 23 et 27 Md€) et le photovoltaïque post-moratoire (entre 20 et 23 Md€). Ces quatre filières représentent plus des trois quarts du coût total des dispositifs de soutien. Le coût des engagements induits par les contrats de soutien à l’injection de biométhane représente environ 11 Md€, soit environ 11 % du soutien aux EnR électriques et à la cogénération au gaz naturel.
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 107 -->
 
 <!-- tableau id=p107-t209 pages=107 -->
 - **Titre** : Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 202074
@@ -1882,7 +1785,6 @@ Le reste à payer des engagements pris avant fin 2020 se traduit par des charges
 [^74]: 74 Selon deux hypothèses d’évolution des prix de gros de l’électricité (56€/MWh et 42€/MWh en 2028).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : Charges correspondant aux restes à payer à horizon 2047
 
@@ -1893,12 +1795,10 @@ Une variation de 1 € / MWh à la hausse ou à la baisse des prix de marché su
 [^75]: 75 D’après les estimations de l’année précédente, la baisse devait être plus marquée, de 50 %.
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 109 -->
 
 Les montants induits par les nouveaux contrats engagés à compter du 1er janvier 2021 et nécessaires à l’atteinte des objectifs de la programmation pluriannuelle de l’énergie (PPE) viendront s’ajouter à ces charges. D’après le Comité, la hausse des prix du gaz et de l’électricité pour 2021-2023 devrait conduire à diminuer les charges que dans les scénarios établis.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 #### Annexe n° 9 Éléments complémentaires sur le programme 203
 
@@ -1928,7 +1828,6 @@ Depuis 2017, le programme 203 sert de véhicule au reversement à SNCF Réseau d
 [^76]: 76 En 2020, les dépenses de ce CAS représentaient 276,2 M€ en CP. Le solde du CAS a été reversé au budget général.
 
 <!-- p. 111 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 111 -->
 
 Elle prend la forme d’un fonds de concours, versé au programme 203, qui le reverse en intégralité à SNCF Réseau (Cf. NEB EDMD 2020 pour la critique de la Cour sur ce circuit).
 
@@ -1951,7 +1850,6 @@ L’entretien et la modernisation des réseaux est l’une des cinq priorités i
 En 2021, les engagements et dépenses (tous titres confondus) pour ce mode se montent à 1 661,8 M€ en AE et 1 663,1 M€ en CP (contre 1 734,7 M€ en AE et 1 427,2 M€ en CP en 2020). Ces montants se répartissent entre les investissements de développement et l’entretien ou la régénération du réseau.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : évolution de la structuredes investissements d’entretien routier et de régénération (en CP, titre 5 du programme 203)
 
@@ -1989,7 +1887,6 @@ MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 113
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 #### Annexe n° 11 Compléments sur les opérateurs
 
@@ -2024,7 +1921,6 @@ CEREMA
 Source : CP des actions 159-011, 159-012 et 159-013, prévus dans les PAP depuis 2017
 
 <!-- p. 115 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 115 -->
 
 #### B - Opérateur du programme 203 - L’AFITF Une trajectoire financière qui reste à confirmer
 
@@ -2079,7 +1975,6 @@ Source : MTES. 2,4 Md€ en 2011 correspondent au financement par l’AFITF du c
 Les engagements totaux ont été en forte hausse par rapport à 2020. Les engagements nouveaux ont été de 4 426 M€, soit 1 831 M€ de plus qu’en 2020 (+ 70 %). Cette hausse provient de l’augmentation de la ligne dédiée aux transports ferroviaires, après une année particulièrement basse en 2020. La hausse des soutiens aux transports collectifs d’agglomération et mobilités actives lui permet d’atteindre un niveau inédit (à 1 083M€). La ligne dédiée aux infrastructures routières se maintient à un niveau élevé (1212 M€), comparable aux niveaux antérieurs à 2013.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### Du Conseil d’orientation des infrastructures à la Loi d’orientation des mobilités
 
@@ -2122,7 +2017,6 @@ Infrastructures routières
 Source des données : MTES
 
 <!-- p. 117 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 117 -->
 
 Les paiements sont en hausse de 8 % à 3 051 M€ (+ 227 M€ par rapport à 2020). Cette hausse se concentre sur les voies navigables (+ 130 M€) et les transports collectifs (+ 115 M€). Sur la période 2018-2021, l’AFITF a payé 10,9 Md€, ce qui apparaît en ligne avec les engagements de la LOM à ce stade, malgré les interrogations persistantes sur les ressources (cf. ci-après).
 
@@ -2165,7 +2059,6 @@ L’AFITF a connu des à-coups très importants avant 2015 dans ses engagements.
 [^2]: 2 000
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ###### Les ressources
 
@@ -2188,7 +2081,6 @@ L’article 17 de la LOLF prévoit que les fonds de concours sont constitués pa
 [^77]: 77 Plafonnement prévu à l’article 81 de la loi n° 2019-1749 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 119 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 119 -->
 
 Le même article précise que « l’emploi des fonds doit être conforme à l'intention de la partie versante ». L’absence de réelle autonomie de gestion de l’AFITF permet de douter d’une véritable intention de l’AFITF distincte de celle de son ministère de tutelle qui bénéficie d’une grande partie des crédits de l’établissement.
 
@@ -2199,7 +2091,6 @@ Sur un plan moins formel, il peut être relevé que la séparation entretenue en
 La faiblesse des moyens de fonctionnement mobilisés (3-4 ETP) pour l’AFITF malgré la hausse des crédits et la croissance du nombre de conventions à gérer est aussi à signaler. L’appui sur l’expertise et sur les agents de la DGITM pour le suivi des opérations est indispensable, mais souligne d’une autre façon la transparence de l’activité de l’agence.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 #### Annexe n° 12 Les fonds sans personnalité juridique de la mission Écologie, développement et mobilité durables
 
@@ -2216,7 +2107,6 @@ Le Fonds d'indemnisation des commissaires enquêteurs (FICE), institué par la l
 Le Fonds de l’Agence nationale pour la gestion des déchets radioactifs (ANDRA) a été institué par l’article 58 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificatives pour 2013 et codifié à 78 Le fonds de prévention des risques naturels majeurs (FPRNM, dit « Fonds Barnier ») a été intégré au programme 181. Les fonds « Transition énergétique », « Contribution au service public de l’électricité » (CSPE dite « historique »), « Tarif spécial de solidarité du gaz » (TSSG) et « Biométhane » sont censés avoir été fermés au cours de la gestion 2021. Le fonds « ESTE » et le FICE devraient être clôturés en 2022. 79 Ce cadre a été modernisé par l’ordonnance n° 2016-1060 du 3 août 2016 portant réforme des procédures destinées à assurer l'information et la participation du public à l'élaboration de certaines décisions susceptibles d'avoir une incidence sur l'environnement.
 
 <!-- p. 121 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 121 -->
 
 l’article L. 542-12-3 du code de l’environnement. Il a pour objet de financer les études nécessaires à la conception des installations de stockage, notamment la conception de Ci géo. Il est géré par l’ANDRA.
 
@@ -2235,7 +2125,6 @@ Pour les comptes liés au financement de la transition énergétique et nés de 
 Les fonds sont également marqués par une pluralité de modes de financement. Certains sont directement abondés par le budget général (ESTE, Service public de l’énergie) alors que d’autre bénéficient de recettes externes : contributions des maîtres d’ouvrage pour le FICE ; contributions des producteurs de déchets nucléaires pour le Fonds de l’ANDRA.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 La plupart d’entre eux relèvent d’une stricte logique de débudgétisation, ce que la Cour a rappelé déjà à plusieurs reprises. Ils se caractérisent par leur transparence à l’égard de l’État. Les gestionnaires de ces comptes n’ont en effet qu’un pouvoir de décision limité.
 
@@ -2248,7 +2137,6 @@ Le fonds relatif aux études Cigéo géré par l’ANDRA fait l’objet d’une 
 Pour la plupart des fonds sans personnalité morale, les frais de gestion prélevés sont significatifs. Ainsi, concernant l’ESTE, les frais de la CDC étaient de 1,93 M€ selon les travaux de la Cour de la NEB précédente. Le ministère n’a pas souhaité répondre aux questions concernant les frais de gestion. Pour les fonds liés à la transition énergétique, les frais de gestion de 2020 s’élevaient à 124 800€ et le prévisionnel pour 2021 est de 154 712 €, dont un tiers environ concerne le fonds « SPE » ; les frais de gestion devraient toutefois significativement diminuer en 2022 (prévisionnel de 67 732 €). S’agissant des autres fonds, la Cour n’a pas eu communication des frais de gestion 2020. Elle demande que ces informations lui soient transmises.
 
 <!-- p. 123 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 123 -->
 
 #### Annexe n° 13 Évolution de la dépense totale sur moyenne période – périmètre élargi
 
@@ -2259,7 +2147,6 @@ Une consolidation des données pour les années 2014 à 2021 sur un périmètre 
 [^80]: 80 En y adjoignant, des dépenses estimées des fonds sans personnalité juridique (FSPJ), et des dépenses du budget annexe relatif au contrôle et à l’exploitation aériens (BACEA), ces deux derniers étant connexes, au moins pour partie, aux politiques de développement et mobilité durables portées par la mission.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ###### Graphique n° 21 : évolution de la dépense totale des politiques publique portées par la mission depuis 2014 en M€
 
@@ -2270,7 +2157,6 @@ Sur un premier périmètre81, les dépenses liées aux politiques portées par l
 [^81]: 81 Consolidation des crédits budgétaires, des dépenses des opérateurs et des dépenses fiscales.
 
 <!-- p. 125 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 125 -->
 
 En 2021, l’intégration des CAS TE et CAS SNTCV ainsi que la prise en compte des dépenses liées à la recapitalisation de la SNCF expliquent le saut des crédits budgétaires.
 

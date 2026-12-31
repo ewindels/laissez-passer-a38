@@ -1258,7 +1258,6 @@ Les valeurs de point des cotisations et de la CSG sont calculées en rapportant 
 # PARTIE II « OBJECTIFS / RÉSULTATS »
 
 <!-- p. 44 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : Garantir la viabilité financière des régimes de base
 
@@ -1325,7 +1324,6 @@ Dans les deux cas, les charges et produits présentés ici sont cohérents avec 
 Il est à noter que si les soldes globaux du régime général et des régimes de base s’obtiennent par une simple addition des soldes des différentes branches, ce n’est pas le cas pour le total des charges et des produits car il s’agit de comptes consolidés (les transferts entre branches y sont donc neutralisés).
 
 <!-- p. 46 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : Garantir la viabilité financière des régimes de base
 
@@ -1356,7 +1354,6 @@ Construction de l’indicateur : le montant de la dette sociale non reprise par 
 Précisions méthodologiques : pour le régime général, comme l’a indiqué le rapport de la Mission d’évaluation et de contrôle de la Sécurité sociale du Sénat (MECSS) de mai 2006, il n’est pas possible de trouver une pleine cohérence entre la somme des résultats cumulés de la CNAVTS, de la CNAF et de la CNAMTS-AT depuis 1998 (date de la reprise par la CADES des soldes cumulés négatifs de l’ensemble des branches) et les reports à nouveau figurant au bilan des caisses. Compte tenu de cette limite méthodologique, la dette non reprise du régime général correspond donc aux déficits 2005 du régime général (hors maladie). C’est également ce chiffre qui figure dans le rapport de la MECSS.
 
 <!-- p. 47 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : Garantir la viabilité financière des régimes de base
 
@@ -1448,7 +1445,6 @@ L’extinction de la CADES dépend essentiellement de trois paramètres : le ren
 Construction de l’indicateur : l’indicateur détermine à partir de trois scénarios d’amortissement de la dette de la CADES dont la probabilité est de 5%, 50% et 95%, les trois dates correspondantes d’extinction totale de la dette.
 
 <!-- p. 50 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : Garantir la viabilité financière des régimes de base
 
@@ -1485,7 +1481,6 @@ L’indicateur présente, en volume et en taux d'évolution, la "situation nette
 La "situation nette" correspond aux dettes arrêtées au 31 décembre de l'exercice, après déduction des versements éventuels intervenus en période complémentaire de la gestion budgétaire de l'Etat pour apurer les dettes de l'exercice précédent, notamment en application de disposition de loi de finances rectificative.
 
 <!-- p. 52 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Veiller à l’équité du prélèvement social
 
@@ -1538,7 +1533,6 @@ Précisions méthodologiques : le modèle INES est adossé aux enquêtes Revenus
 Le revenu disponible d'un ménage comprend les revenus d'activité, les revenus du patrimoine, les transferts en provenance d'autres ménages et les prestations sociales (y compris les pensions de retraite et les indemnités de chômage), nets des impôts directs. Quatre impôts directs sont pris en compte : l'impôt sur le revenu, la taxe d'habitation et les contributions sociales généralisées (CSG) et contribution à la réduction de la dette sociale (CRDS). Le revenu disponible est rapporté aux nombres d’unités de consommation afin de le rendre comparable entre des ménages de taille différentes.
 
 <!-- p. 54 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Veiller à l’équité du prélèvement social
 
@@ -1583,7 +1577,6 @@ L’estimation de la perte d’assiette relative à la protection sociale compl�
 L’estimation de la perte d’assiette relative aux indemnités de licenciement et de départ en retraite a été réalisée en appariant les données de l’enquête sur la structure des salaires de 2002 de l’INSEE respectivement aux données d’inscriptions à l’ANPE dans l’année selon le motif du licenciement, et aux effectifs potentiellement concernés par une dérogation conventionnelle de branche permettant une mise à la retraite d’office avant 65 ans estimés par la CNAV (une estimation basse issue des données du rapport de la mission conjointe sur l’évolution de la législation relative aux mises à la retraite d’office est également fournie). Il convient de souligner que ces estimations des montants dérogeant à l’assiette des cotisations aux titres des indemnités de rupture sont très fragiles en raison d’une part de l’ancienneté des données relatives aux indemnités versées (2002), et d’autre part du taux élevé de non-réponses à cet item de l’enquête structure des salaires de l’INSEE en 2002.
 
 <!-- p. 56 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : Concilier le financement de la Sécurité sociale et la politique de l’emploi
 
@@ -1643,7 +1636,6 @@ La catégorie « autres cotisations » comprend la contribution de solidarité p
 L’indicateur est calculé au 1er juillet de chaque année pour une entreprise en tenant compte à partir du 1er juillet 2005, de l’allègement « Fillon » qui consiste en une exonération de 26 points pour un salarié rémunéré au SMIC pour toutes les entreprises du secteur privé jusqu’au 1er juillet 2007, et à partir de cette date, une exonération de 28,1 points au niveau du SMIC pour les entreprises de moins de 20 salariés (l’allègement de 26 points étant maintenu pour les entreprises de plus de 20 salariés).
 
 <!-- p. 58 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : Concilier le financement de la Sécurité sociale et la politique de l’emploi
 
@@ -1689,7 +1681,6 @@ En application de la réforme de la compensation des allègements généraux (ar
 Les montants d’exonération mentionnés pour un exercice donné représentent les exonérations constatées (comptabilisées) par l’ACOSS au titre du régime général du 1er janvier au 31 décembre de cet exercice.
 
 <!-- p. 60 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : Concilier le financement de la Sécurité sociale et la politique de l’emploi
 
@@ -1785,7 +1776,6 @@ Précisions méthodologiques : les nombres d’employeurs correspondent au nombr
 Un compte est considéré comme actif  au titre d'une période si la date de début d'emploi du volet social fourni fait partie de cette période (comptes actifs au cours d'un mois). Les données d’effectifs de particuliers employeurs sont issues de l’ACOSS.
 
 <!-- p. 64 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : Simplifier les procédures de financement
 
@@ -1841,7 +1831,6 @@ Cet indicateur mesure la montée en charge de la dématérialisation du paiement
 Précisions méthodologiques : les objectifs 2009 convergent avec les cibles fixées par la COG ACOSS.
 
 <!-- p. 65 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : Simplifier les procédures de financement
 
@@ -1862,7 +1851,6 @@ Les indicateurs mesurant la complexité intrinsèque du calcul des cotisations s
 La faisabilité d’un indicateur synthétique de complexité pourrait être étudiée.
 
 <!-- p. 66 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°4 : Simplifier les procédures de financement
 
@@ -1881,7 +1869,6 @@ Un indicateur mesurant l’instabilité du financement de la sécurité sociale 
 Précisions méthodologiques : la principale limite de ces indicateurs proposés tient au fait, que, par construction, ils ne retracent la complexité du financement de la sécurité sociale qu’au travers des comptes de la branche du recouvrement (de ce fait, ils ne retracent ni la complexité du financement du seul régime général, ni celle de l’ensemble de la sécurité sociale). Ils sont proposés ici à titre exploratoire, des études à entreprendre pendant le second semestre 2007 permettront de vérifier leur robustesse.
 
 <!-- p. 68 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Améliorer l'efficience de la gestion financière et du recouvrement
 
@@ -1930,7 +1917,6 @@ Les indicateurs retenus pour mesurer le principe de neutralité financière entr
 -L’impact sur le profil annuel traduit le montant moyen quotidien des besoins de financement en plus ou en moins induits par le non respect de la neutralité financière par le tiers.
 
 <!-- p. 70 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement
 
@@ -1997,7 +1983,6 @@ Pour chacune des années, les valeurs de l’indicateur (a) ont été obtenues �
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement
 
@@ -2163,7 +2148,6 @@ Construction de l’indicateur : il rapporte les charges de fonctionnement de ge
 Pour en faciliter la lecture, le coût de l’euro recouvré ainsi obtenu est ensuite multiplié par 100 afin d’aboutir au coût du recouvrement pour 100 euros.
 
 <!-- p. 76 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement
 
@@ -2176,7 +2160,6 @@ Résultats : à titre d’illustration, le récent rapport du Conseil des Prél�
 La faisabilité d’un indicateur complémentaire est en cours d’expertise.
 
 <!-- p. 77 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement
 
@@ -2206,7 +2189,6 @@ Précisions méthodologiques : les indicateurs sont calculés pour l’ensemble 
 L’accroissement du taux de couverture n’est pas mécanique, il rend bien compte du déploiement des actions de contrôle. Son accroissement montre que les efforts de ciblage des contrôles ne se sont pas fait au détriment de la couverture du fichier.
 
 <!-- p. 78 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement
 

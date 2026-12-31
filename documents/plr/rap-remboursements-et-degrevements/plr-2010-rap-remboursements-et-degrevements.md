@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -76,7 +75,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements Mission 7 -->
 
 ### MISSION
 
@@ -85,7 +83,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -111,7 +108,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS Mission Remboursements et dégrèvements 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -144,7 +140,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -175,7 +170,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 200
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 13 -->
 
 ### PROGRAMME 200
 
@@ -192,7 +186,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -213,7 +206,6 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 ### INDICATEUR 1.3 Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -263,7 +255,6 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p016-t113 pages=16 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -276,7 +267,6 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 17 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -326,7 +316,6 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p018-t236 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -348,7 +337,6 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -383,7 +371,6 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -407,7 +394,6 @@ Action n°12 (16,65%)
 Action n°13 (9,19%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 200 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -422,7 +408,6 @@ ACTION n° 12 : Remboursements et dégrèvements liées à des politiques publiq
 ACTION n° 13 : Remboursements et dégrèvements liés à la gestion des produits de l’Etat
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -467,7 +452,6 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 23 -->
 
 Commentaires techniques
 
@@ -500,7 +484,6 @@ La possibilité pour les entreprises de déposer leur déclaration et de demande
 Ainsi, près de 1,4 million de demandes ayant reçu une décision d'admission ont été traitées en 2010, contre un peu plus de 1,3 million en 2009, soit une augmentation de 4,5 %. Parmi ces demandes, 90,89 % ont reçu une suite favorable ou partiellement favorable dans un délai inférieur ou égal à 30 jours, contre 93,0 % en 2009.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### Composante IS de l’indicateur
 
@@ -548,7 +531,6 @@ Les taux calculés correspondent aux parts de crédits de TVA ayant eu un impact
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 25 -->
 
 ### INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
@@ -561,7 +543,6 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 [^1]: 1 Et de contribution à l’audiovisuel public des particuliers à compter de 2011
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -609,7 +590,6 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 <!-- tableau id=p027-t113 pages=27 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
@@ -624,7 +604,6 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p028-t184 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -662,7 +641,6 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -699,7 +677,6 @@ L’autorisation d’engagement inscrite en LFI pour 2010 s’élevait à 45 106
 Le coût budgétaire du bouclier fiscal a été estimé à 700 M€ en LFI 2010. Il correspondait à l’exécution 2009. À périmètre législatif constant, ce niveau a été retenu pour déterminer la cible 2010. Le coût budgétaire constaté pour 2010 est de 658 M€, soit une réalisation inférieure de 6 % à la prévision.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p030-t160 pages=30 -->
 - **Titre** : ACTION n° 12 : Remboursements et dégrèvements liées à des politiques publiques
@@ -740,7 +717,6 @@ Ce poste comprend toutes les déclinaisons des remboursements de la taxe intéri
 [^2]: 2 Une erreur matérielle du Projet annuel de performance pour 2011 affectant l’évaluation de la sous-action 12-01 « prime pour l’emploi » en loi de finances initiale pour 2010 a été rectifiée dans le présent rapport.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 ### Sous-action 12-05 : enregistrement, timbres, autres contributions et taxes directes
 
@@ -774,7 +750,6 @@ Les dépenses de fonctionnement propres à la sous-action 06 couvrent notamment 
 [^3]: 3 Une erreur matérielle du Projet annuel de performance pour 2011 affectant l’évaluation de la sous-action 12-05 en loi de finances initiale pour 2010 a été corrigée dans le présent RAP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p032-t150 pages=32 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -815,7 +790,6 @@ La sous action 13-06 comprend en intervention notamment les dations en paiement,
 # PROGRAMME 201
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 35 -->
 
 ### PROGRAMME 201
 
@@ -832,7 +806,6 @@ La sous action 13-06 comprend en intervention notamment les dations en paiement,
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -851,7 +824,6 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 ### INDICATEUR 1.1 Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -878,7 +850,6 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -900,7 +871,6 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 39 -->
 
 <!-- tableau id=p039-t236 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -919,7 +889,6 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 (*) y.c. FDC et ADP
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -954,7 +923,6 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 201 41 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -981,7 +949,6 @@ Action n°03 (20,23%)
 Action n°04 (3,42%)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -996,7 +963,6 @@ ACTION n° 03 : Taxe d’habitation
 ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1021,7 +987,6 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 En 2010, le taux des réclamations contentieuses traitées dans le délai d'un mois en matière de taxe d'habitation progresse encore, atteignant 97,3 %. Avec près de 872 000 réclamations reçues contre 922 000 l'année précédente, le contentieux TH qui avait légèrement fléchi en 2009 diminue significativement en 2010 (-5,5 %, soit 50 000 réclamations de moins). Représentant toujours près de 25 % du flux contentieux total, ce contentieux reste important en volume et, malgré une baisse des dégrèvements fondés sur ces motifs (-3,5 % soit 17 000 dégrèvements de moins), les erreurs d'affectation à la suite d'une non déclaration ou d'une mauvaise gestion des déménagements constituent toujours les motifs les plus fréquents des litiges (57 % du nombre de dégrèvements et 60 % des montants dégrevés en TH sont fondés sur ce motif). Si le contentieux portant sur ces impositions est en retrait, en revanche le gracieux s'accroit à nouveau significativement en 2010 (+43 000 demandes supplémentaires) pour se situer à 388 000 affaires. Cette évolution, imputable sans aucun doute au contexte économique dégradé et à la hausse des taux d'imposition de la fiscalité directe locale, s'explique également par la fin de la suppression pour les bénéficiaires du RSA de l'exonération accordée aux allocataires du RMI. En effet, au cours du second semestre 2010, près de 25 000 remises de TH ont été prononcées sur ce motif. Par ailleurs la survenance de différentes catastrophes naturelles a entraîné une forte hausse des demandes gracieuses dans les départements concernés.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1048,7 +1013,6 @@ En 2010, le taux des réclamations contentieuses traitées dans le délai d'un m
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 45 -->
 
 <!-- tableau id=p045-t184 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1086,7 +1050,6 @@ En 2010, le taux des réclamations contentieuses traitées dans le délai d'un m
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1113,7 +1076,6 @@ En 2010, le taux des réclamations contentieuses traitées dans le délai d'un m
 L’autorisation d’engagement inscrite dans la LFI pour 2010 s’élevait à 11 549 000 000 €. La consommation de crédit atteint 11 651 159 920 €. Une révision à la baisse de 60 M€ avait été opérée en LFR du 9 mars 2010 à la suite de l’annulation par le Conseil constitutionnel de la taxation de 5,5 % des bénéfices non commerciaux (BNC) prévue en LFI 2010 dans le cadre de la réforme de la taxe professionnelle. Les remboursements et dégrèvements de cette action sont au final très proches de la prévision initiale. La baisse de la consommation de crédits de près de 1,9 Md€ par rapport à 2009 s’explique en grande partie par l’impact de la suppression de la taxe professionnelle à compter de 2010, ce qui entraîne la disparition progressive des dégrèvements de taxe professionnelle.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
 <!-- tableau id=p047-t173 pages=47 -->
 - **Titre** : ACTION n° 02 : Taxes foncières
@@ -1156,7 +1118,6 @@ L’autorisation d’engagement inscrite en LFI était de 611 300 000 €. Ce mo
 Les crédits ouverts en LFI s’élevaient à 3 260 000 000 €. Cette cible a été augmentée de 40M€ en LFR du 29 décembre 2010 pour une consommation de crédit de 3 267 303 899 €, soit une exécution supérieure de 2,7 % à celle de 2009.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p048-t147 pages=48 -->
 - **Titre** : ACTION n° 04 : Admission en non valeur d’impôts locaux

@@ -198,7 +198,6 @@ lée nationale
 [^3]: 3 et T.A. 7 (20
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages AVANT-PROPOS .......................................................................................................... — p. 19
@@ -223,7 +222,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
   - III. PRINCIPAUX APPORTS DE VOTRE COMMISSION DES LOIS ....................... — p. 35
@@ -253,7 +251,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
 - Chapitre III – Repenser l’office des juridictions ................................................................ — p. 75
@@ -275,7 +272,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 <!-- sommaire -->
 - SOUS-TITRE II – ASSURER L’EFFICACITÉ DE L’INSTANCE — p. 130
@@ -299,7 +295,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 <!-- sommaire -->
       - Article 19 ter (supprimé) (art. 234-1, 611-2, 611-2-1 [abrogé], 611-3, 611-4, 611-5, 621-2, 640-5, 662-3, 662-6, 713-6, 713-7, 713-11, 713-12, 721-1, 721-2, 721-3, 721-3-1, 721-4, 721-5 [abrogé], 721-6, 721-7, 721-8, 722-1, 722-2, 722-3, 722-3-1, 722-4, 722-5, 722-6, 722-6-1, 722-6-2, 722-6-3, 722-7, 722-8, 722-9, 722-10, 722-11, 722-12, 722-13, 722-14, 722-15, 722-16, 722-17, 722-18, 722-19, 722-20, 722-21, 723-1, 723-3, 723-4, 723-7, 723-9, 723-10, 723-11, 723-12, 724-1, 724-1-1, 724-2, 724-3, 724-3-1, 724-3-3, 724-4, 724-7, 731-2, 731-4, 732-1, 732-2, 732-3, 732-4, 732-5, 732-6, 732-7, 741-1, 741-2, 742-1, 742-2, 743-1, 743-2, 743-3, 743-4, 743-5, 743-6, 743-7, 743-8, 743-12, 743-12-1, 743-13, 743-14, 743-15, 744-1 et 744-2 du code de commerce, art. 351-2 du code rural et de la pêche maritime, art. 215-1 et 261-1 du code de l’organisation judiciaire, art. 145 A du livre des procédures fiscales et art. 2315-74, 2325-55 et 7322-5 du code du travail) : Nouvelle dénomination et élargissement du champ de compétence des juridictions consulaires — p. 208
@@ -320,7 +315,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 <!-- sommaire -->
       - Article 25 ter (supprimé) (art. L. 229-1, L. 229-4 et L. 229-5 du code de la sécurité intérieure) : Extension du régime procédural prévu pour la saisie administrative de données et supports informatiques aux documents saisis — p. 232
@@ -344,7 +338,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 <!-- sommaire -->
 - Section 2 : Dispositions propres à l’enquête — p. 277
@@ -370,7 +363,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 <!-- sommaire -->
 - Sous-section 2 : Dispositions relatives aux alternatives aux poursuites, à la composition pénale et à la comparution sur reconnaissance préalable de culpabilité — p. 332
@@ -391,7 +383,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 <!-- sommaire -->
       - Article 42 bis C (art. L. 122-3, L. 213-12 [nouveau], L. 217-1 à L. 217-4 et L. 217-5 [nouveau] du code de l’organisation judiciaire, 41, 628 à 628-3, 628-10, 702, 706-17 à 706-17-2, 706-18, 706-19, 706-22-1, 706-25 et 706-168 à 706-170 du code de procédure pénale et L. 225-2, L. 225-3, L. 228-2 à L. 228-5 et L. 229-1 du code de la sécurité intérieure) : Organisation judiciaire en matière de lutte contre le terrorisme — p. 381
@@ -410,7 +401,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 <!-- sommaire -->
     - Article 45 bis A (supprimé) (art. 717-1, 721 à 721-2, 723-29 du code de procédure pénale, 132-24 du code pénal et 41 de la loi n° 2005-1549 du 12 décembre 2005 relative au traitement de la récidive des infractions pénales) : Suppression du crédit « automatique » de réduction de peine — p. 435
@@ -432,7 +422,6 @@ lée nationale
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 <!-- sommaire -->
       - Article 50 (art. 48-1, 706-54, 706-54-1 [nouveau], 706-56-1-1, 710, 711, 712-4-1 [nouveau], 712-5, 723-1, 723-3, 723-7, 730-2 et 747-1 à 747-2 du code de procédure pénale) : Simplification de diverses modalités d’exécution de peines — p. 470
@@ -460,7 +449,6 @@ lée nationale
 Article 53 (art. 121-1, 121-3, 121-4, 122-1, 123-1, 123-4, 211-1, 211-3, 211-4, 211-4-1 [nouveau], 211-4-2 [nouveau], 211-5 [abrogé], 211-6, 211-7, 211-8, 211-9-2, 211-9-3 [nouveau], 211-10, 211-11, 211-11-1, 211-12, 211-13, 211-14, 211-16, 212-1, 212-2, 212-3, 212-4, 212-6, 212-6-1 [nouveau], 212-7 [nouveau], 213-1, 213-2, 213-4-1
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 <!-- sommaire -->
         - [nouveau], 213-4-2 à 213-4-8 [nouveaux], 213-5, 213-6, 213-7, 213-9, 215-1, 215-2 et 215-3 à 215-7 [nouveaux], 216-1, 216-2, 217-1, 217-2, 218-1, 218-6 et 218-10 du code de l’organisation judiciaire, art. 39-4 [nouveau], 52-1, 80 et 712-2 du code de procédure pénale, 1134-10, 1422-1, 1423-11, 1454-2, 1521-3, 2312-15, 2312-46, 2315-74, 2323-4, 2323-39, 2325-38, 2325-40, 2325-55 et 3252-6 [abrogé] du code du travail, 4261-2 et 4262-2 du code des transports) : Réorganisation juridictionnelle et statutaire — p. 517
@@ -476,7 +464,6 @@ Article 53 (art. 121-1, 121-3, 121-4, 122-1, 123-1, 123-4, 211-1, 211-3, 211-4, 
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 <!-- sommaire -->
   - TITRE VII – DISPOSITIONS RELATIVES À L’ENTRÉE EN VIGUEUR ET À L’APPLICATION OUTRE-MER — p. 537
@@ -496,7 +483,6 @@ Article 53 (art. 121-1, 121-3, 121-4, 122-1, 123-1, 123-4, 211-1, 211-3, 211-4, 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 <!-- sommaire -->
 - Article 1er octies (supprimé) (art. 28-2 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature) : Durée minimale d’exercice des fonctions de chef de juridiction pour les magistrats du premier grade — p. 552
@@ -515,7 +501,6 @@ Article 53 (art. 121-1, 121-3, 121-4, 122-1, 123-1, 123-4, 211-1, 211-3, 211-4, 
 <!-- /sommaire -->
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 <!-- sommaire -->
   - TITRE II – DISPOSITIONS DIVERSES ET TRANSITOIRES — p. 564
@@ -535,7 +520,6 @@ Article 53 (art. 121-1, 121-3, 121-4, 122-1, 123-1, 123-4, 211-1, 211-3, 211-4, 
 <!-- /sommaire -->
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 MESDAMES, MESSIEURS,
 
@@ -552,7 +536,6 @@ Malgré tout, ces évolutions n’ont pas permis de rattraper le retard qu’a p
 (1) L’antépénultième alinéa de l’article 34 de la Constitution dispose, depuis, que « des lois de programmation déterminent les objectifs de l’action de l’État ».
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 La hausse continue des moyens consacrés à la justice ces dernières années n’a pas davantage mis les acteurs de la justice en mesure de faire face à l’alourdissement de l’activité juridictionnelle générée par la multiplication des réformes législatives.
 
@@ -571,7 +554,6 @@ Sous la précédente législature, les présidents des commissions des Lois de l
 Dès novembre 2017, la commission des Lois de l’Assemblée nationale organisait la visite, simultanée et sur l’ensemble du territoire, de députés au sein de prisons. Elle prolongeait sa réflexion, d’abord par la création de quatre groupes de travail sur les conditions de détention en France, qui rendaient leurs conclusions en mars 2018 (1), puis par un déplacement au nouveau tribunal de grande instance des Batignolles et par l’organisation d’une réunion « hors les murs » au centre pénitentiaire de Fresnes le 17 octobre 2018.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Lors de sa déclaration de politique générale du 4 juillet 2017, le Premier ministre annonçait la présentation au Parlement d’une loi quinquennale de programmation des moyens de la justice afin d’engager un mouvement de dématérialisation, de simplification et de réorganisation de la justice civile, administrative et pénale ainsi que du système pénitentiaire. M. Édouard Philippe rappelait alors que « dans un État de droit, rien n’est possible sans une justice forte », qu’« avoir confiance dans la justice, c’est pouvoir y recourir simplement et savoir qu’elle tranchera rapidement, en particulier sur les infractions les plus graves, (…) sans oublier jamais que la prison n’est pas une fin en soi » et sans s’interdire « de réfléchir au sens de la peine, à la nécessité d’empêcher la récidive, à l’obligation de préparer la réinsertion ».
 
@@ -586,7 +568,6 @@ Pour mener à bien la concertation, le ministère de la Justice a ouvert cinq ch
 - le troisième, dédié à l’amélioration et à la simplification de la procédure civile, dont les référents étaient Mme Frédérique Agostini, présidente du tribunal de grande instance de Melun, et M. Nicolas Molfessis, professeur de droit privé à l’université Panthéon-Assas, visant à simplifier la procédure civile en première (1) Rapport (n° 808, XVe législature) fait par les groupes de travail sur la détention au nom de la commission des Lois de l’Assemblée nationale, Repenser la prison pour mieux réinsérer, mars 2018. (2) J-F. Beynel et D. Casas, Transformation numérique. (3) J. Beaume et F. Natali, Amélioration et simplification de la procédure pénale.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 instance (dématérialisation, simplification des règles de saisine, développement de la conciliation et de la médiation, etc.) (1) ;
 
@@ -603,7 +584,6 @@ D’autres dispositions ou modifications débattues au Sénat résultent de réf
 de préjudice corporel en matière de terrorisme, mars 2018.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 par MM. Dimitri Houbron et Xavier Breton sur le régime des fouilles en détention (1) ou celle conduite par votre rapporteur, conjointement avec M. Pierre Morel-À-L’Huissier, sur les fichiers mis à la disposition des forces de sécurité (2).
 
@@ -612,7 +592,6 @@ Le volet « programmation » et « orientation » du projet de loi a notamment �
 (1) Rapport d’information (n° 1295, XVe législature) fait par MM. Dimitri Houbron et Xavier Breton en conclusion des travaux d’une mission d’information sur le régime des fouilles en détention, octobre 2018. (2) Rapport d’information (n° 1335, XVe législature) fait par MM. Didier Paris et Pierre Morel-À-L’Huissier en conclusion des travaux d’une mission d’information sur les fichiers mis à la disposition des forces de sécurité, octobre 2018. (3) Jusqu’à l’article 25 bis A inclus et à partir de l’article 52 bis de la loi ordinaire, et la loi organique. (4) De l’article 25 bis à l’article 52 de la loi ordinaire. (5) K. Amellal, L. Avia et G. Taieb, Renforcer la lutte contre le racisme et l’antisémitisme sur Internet, rapport au Premier ministre le 20 septembre 2018. (6) D. Paris et D. Layani, Les leviers permettant de dynamiser le travail d’intérêt général, rapport à la garde des Sceaux, ministre de la Justice, le 5 mars 2018.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # SYNTHÈSE
 
@@ -643,7 +622,6 @@ Les articles 2 à 19 procèdent à une simplification et à des améliorations d
 - un renforcement de l’exécution des décisions du juge aux affaires familiales grâce à la possibilité pour le procureur de requérir le concours de la force publique (article 18) ;
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 - la mise en place d’un processus de diffusion au public des décisions de justice qui seraient désormais accessibles à tous, en ligne ou auprès des greffes, selon un régime unifié (article 19).
 
@@ -676,7 +654,6 @@ Les articles 26 à 42 mettent en œuvre diverses dispositions de simplification 
 - la réduction des obligations de présentation du mis en cause au magistrat, remplacées par un recours accru à la visioconférence (article 35) ou par un caractère désormais facultatif de la comparution à fin de prolongation de la garde à vue (article 31) ;
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 - la mise en place d’une procédure de comparution différée destinée à éviter l’ouverture d’informations judiciaires inutiles (article 39).
 
@@ -695,7 +672,6 @@ Les articles 43 à 52 ont pour objet de renforcer l’efficacité et le sens de 
 - la modification de l’échelle des peines correctionnelles, avec la création d’une peine autonome de détention à domicile sous surveillance électronique (article 43) et la fusion de la contrainte pénale, du sursis assorti de l’obligation d’accomplir un travail d’intérêt général et du sursis avec mise à l’épreuve au sein d’un sursis probatoire (articles 46 et 47) ;
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 - l’interdiction du prononcé des peines d’emprisonnement ferme de moins d’un mois, l’aménagement obligatoire de celles de moins de six mois et l’aménagement de principe de celles de six mois à un an (article 45) ;
 
@@ -724,7 +700,6 @@ Les articles 1er à 7 modifient le statut de la magistrature afin notamment de :
 - permettre aux magistrats exerçant à titre temporaire d’être nommés pour exercer les fonctions de juge chargé du service d’une chambre détachée du tribunal de grande instance, appelée à remplacer le tribunal d’instance (article 4).
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Aux articles 8 à 10 figurent diverses dispositions, notamment transitoires, parmi lesquelles l’extension, dans le cadre de l’expérimentation du tribunal criminel départemental, de la compétence des magistrats exerçant à titre temporaire et des magistrats exerçant des fonctions juridictionnelles à la formation collégiale du tribunal criminel départemental pour une durée limitée de trois ans (article 9).
 
@@ -751,7 +726,6 @@ Le Sénat s’est montré attaché à la liberté de représentation devant le t
 Réticent à l’idée de progresser sur la voie de la déjudiciarisation, le Sénat a supprimé les dispositions qui prévoient, à l’article 5, la compétence exclusive du notaire en matière de recueil du consentement dans le cadre d’une assistance médicale à la procréation avec tiers donneur, ainsi que l’article 12, qui met fin à la phase de conciliation de la procédure de divorce. Il a également fortement encadré la possibilité pour le directeur de l’organisme débiteur des prestations familiales de réviser le montant des pensions alimentaires à l’article 6, a imposé le maintien d’une homologation judiciaire pour tout changement de régime matrimonial en présence d’un enfant mineur à l’article 7 et limité l’autonomie des personnes chargées de la mise en œuvre d’une mesure de protection (tutelle ou curatelle) à l’article 8.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 À l’article 9, les sénateurs ont refusé d’habiliter le Gouvernement à prendre les mesures relevant du domaine de la loi pour permettre la gestion par la Caisse des dépôts et consignations des sommes issues des saisies de rémunérations et des consignations pour expertise ordonnées en justice.
 
@@ -768,7 +742,6 @@ Le Sénat est également à l’origine des articles 12 bis, alignant le régime
 Le Sénat a créé un article 18 bis qui tend à permettre au juge aux affaires familiales de statuer sur la jouissance du domicile, dans le cadre de la définition des modalités d’exercice de l’autorité parentale, en cas de séparation des parents non-mariés.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 À l’article 19, le Sénat a modifié le régime d’ouverture des décisions de justice en substituant à l’obligation d’occulter les seuls éléments identifiants en cas de risque pour la vie privée ou la sécurité des personnes un principe général de respect de la vie privée et de prévention de « tout risque de ré-identification » ainsi que de « tout risque, direct ou indirect, d’atteinte à la liberté d’appréciation des magistrats et à l’impartialité des juridictions ».
 
@@ -787,7 +760,6 @@ Aux articles 27 à 29, le Sénat est revenu sur l’effort de simplification et 
 Aux articles 30 et 32 bis, le Sénat s’est montré attentif aux demandes des représentants des forces de l’ordre en conférant la qualité d’agent de police judiciaire aux réservistes opérationnels de la gendarmerie nationale et en oralisant la procédure pour la répression de certains délits routiers. À l’article 42 bis, il a pris l’initiative de rendre obligatoire le ministère d’avocat devant la chambre criminelle de la Cour de cassation.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 Les sénateurs ont exprimé leurs réticences à l’encontre des mesures de simplification de la procédure pénale dans lesquelles ils ont fréquemment cru deviner un risque pour les droits des parties. Ils ont ainsi :
 
@@ -814,7 +786,6 @@ Il n’a pas retenu la nouvelle peine de détention domiciliaire sous surveillan
 Il a supprimé l’interdiction des peines de prison ferme de moins d’un mois, posé un principe d’aménagement de toutes les peines d’emprisonnement de moins d’un an et supprimé la saisine automatique du juge de l’application des peines postérieurement au jugement (article 45).
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 Le Sénat a par ailleurs adopté une série de dispositions conduisant à un durcissement de la répression et à une moindre personnalisation des peines :
 
@@ -839,7 +810,6 @@ Enfin, il a approuvé sans réserve les nouveaux dispositifs destinés à prépa
 Le Sénat a introduit, aux articles 52 bis à 52 quinquies, une réforme de l’aide juridictionnelle, consistant notamment dans le rétablissement d’une contribution pour l’aide juridique en première instance et l’obligation de consultation préalable d’un avocat avant toute demande d’aide.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Il a substantiellement modifié l’article 53 relatif à la réorganisation des juridictions de premier degré. La dénomination du tribunal de grande instance a été changée en tribunal de première instance. Le socle de compétence des chambres détachées sera fixé au niveau national, par décret pris en Conseil d’État. Des compétences supplémentaires pourront leur être attribuées par les chefs de cours sur proposition des chefs de juridiction. Outre la mise en place de garanties de localisation des emplois de magistrat et de greffier, le Sénat a créé un dispositif d’encadrement de toute modification de la carte judiciaire, ainsi qu’une fonction non-statutaire de juge chargé des contentieux de la proximité. Enfin, il a supprimé la possibilité de spécialiser des tribunaux de grande instance au sein d’un même département en matière civile et pénale.
 
@@ -858,7 +828,6 @@ En outre, il a modifié l’article 2 afin d’introduire une durée minimale de
 Surtout, les sénateurs ont saisi l’occasion de l’examen du projet de loi organique pour introduire treize articles additionnels reprenant le contenu de la proposition de loi organique pour le redressement de la justice adoptée par le Sénat le 24 octobre 2017 à l’initiative de M. Philippe Bas, président de la commission des Lois. Ces dispositions visent à encadrer la carrière des magistrats en établissant des critères conditionnant leur progression dans la hiérarchie judiciaire (articles 1er ter, 1er septies et 2 ter), encadrant la durée pendant laquelle ils occupent leurs fonctions dans un même tribunal (articles 1er A, 1er sexies, 1er octies, 2 bis, 2 quater et 2 quinquies), imposant des obligations de formation (article 1er quater), organisant leurs mutations (article 1er B) et même les relations de travail entre les jeunes magistrats et leurs collègues plus expérimentés (articles 1er bis et 1er quinquies).
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 III.  PRINCIPAUX APPORTS DE VOTRE COMMISSION DES LOIS
 
@@ -881,7 +850,6 @@ La Commission a rétabli les dispositions initiales de l’article 3 relatif à 
 La Commission a rétabli les dispositions relatives à la compétence exclusive du notaire en matière de recueil du consentement à l’assistance médicale à la procréation avec tiers donneur et a étendu cette compétence à la procédure d’accueil d’embryon, tout en prévoyant, à l’initiative de votre rapporteure, d’exonérer ces procédures de droits d’enregistrement (article 5).
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 À l’article 6, la Commission a rétabli la plénitude des pouvoirs du directeur de l’organisme débiteur des prestations familiales pour la révision du montant de la pension alimentaire. Le Gouvernement s’est engagé, à cette occasion, à assortir, par voie réglementaire, le nouveau mécanisme d’une procédure en référé afin de prévenir d’éventuels abus.
 
@@ -896,7 +864,6 @@ La Commission a rétabli l’article 12 relatif au divorce, tout en le modifiant
 S’agissant des personnes protégées, la Commission, qui a récemment mis en place sur ce sujet une mission d’information (« Droits fondamentaux des majeurs protégés ») confiée à Mme Caroline Abadie (LaREM) et Aurélien Pradié (LR), s’est fortement investie. Elle a affermi les règles de subsidiarité relatives au mandat de protection future (article 16). Elle a supprimé le dispositif gradué de sanctions instauré par le Sénat en cas de défaillance dans la transmission de l’inventaire et rétabli la possibilité pour le juge de désigner un professionnel qualifié pour y procéder. Pour ce qui concerne les modalités de contrôle des comptes de gestion, la Commission a rétabli, d’une part, le principe du contrôle interne si plusieurs personnes sont désignées pour exercer la mesure de protection et, d’autre part, la désignation, par le juge, à défaut de contrôle interne et dès lors que la personne sous tutelle dispose d’un patrimoine important, d’un professionnel qualifié chargé de la vérification de ses comptes (article 17). Elle a limité l’intervention du juge aux situations les plus délicates et les plus conflictuelles, confiant une responsabilité étendue à la personne chargée de la mise en œuvre de la mesure de protection et à la personne protégée elle-même (article 8). Surtout, elle a rendu une autonomie de décision aux personnes protégées dans les matières matrimoniale (article 8 bis) et électorale (article 8 ter). Les membres de la commission des Lois ont enfin adopté une mesure transitoire évitant aux familles dont un proche est frappé par la maladie sans espoir de guérison l’épreuve consistant à faire renouveler la mesure de protection avant 2025 (article 8 quater).
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 À l’article 18, la Commission a supprimé l’obligation préalable d’engager une démarche auprès d’un officier de police judiciaire introduite au Sénat, tout en précisant que la faculté laissée au procureur de la République pour requérir le concours de la force publique s’effectue à titre exceptionnel. La Commission a par ailleurs apporté des clarifications rédactionnelles à l’article 18 bis afin de sauvegarder l’effet utile de ces dispositions.
 
@@ -907,7 +874,6 @@ En l’absence d’études préalables et de concertations menées sur la réfor
 Concernant la justice administrative, la Commission a adopté sans modification, ou en apportant de simples précisions rédactionnelles, les articles 20 à 24. À l’initiative de votre rapporteure, elle a adopté l’article 22 bis qui assouplit les conditions de mobilité professionnelle des magistrats administratifs. La Commission a également complété l’article 25 afin de simplifier l’activité et le fonctionnement de la commission du contentieux du stationnement payant et créé un article 25 bis A afin de mettre en cohérence la procédure administrative avec les dispositions introduites par la loi du 30 juillet 2018 relative à la protection du secret des affaires.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 \3.  Apport n° 3 : simplifier réellement la procédure pénale sans renoncer à la garantie des droits
 
@@ -922,7 +888,6 @@ La Commission s’est également employée à renforcer la protection des droits
 Attachée à la mise à disposition des services de police et de l’autorité judiciaire des avancées de la technologie, la Commission a adopté deux amendements identiques du rapporteur et du groupe La République en marche visant à généraliser l’usage du numérique tout au long de la procédure pénale.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 À l’oralisation de quelques infractions relevant du code de la route proposée par le Sénat, la Commission a préféré une expérimentation de grande ampleur permettant, pour l’ensemble des infractions, l’oralisation de la notification de ses droits au mis en cause (article 32 bis).
 
@@ -943,7 +908,6 @@ Toutes les dispositions relatives au terrorisme et au crime organisé, qui se tr
 (1) Rapport d’information (n° 1335, XVe législature) précité.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 judiciaire en matière de terrorisme, cadre procédural des opérations de surveillance en matière de criminalité et délinquance organisées…).
 
@@ -960,7 +924,6 @@ En particulier, elle a restauré, au sein de l’échelle des peines correctionn
 Votre rapporteur a significativement enrichi les dispositions relatives au travail d’intérêt général, en rétablissant la possibilité de prononcer cette peine avec le consentement différé de la personne condamnée, en augmentant le plafond d’heures susceptibles d’être ordonnées, en permettant le prononcé de cette peine pour les mineurs âgés de 16 ans lors du jugement et en étendant l’expérimentation au secteur marchand en visant, aux côtés des acteurs de l’économie sociale et solidaire, les sociétés à mission en cours de création.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 À l’article 44, la Commission a créé, à titre expérimental, sur proposition du Gouvernement, un dossier unique de personnalité pour les personnes majeures suivies par la justice, afin de permettre aux juridictions et à leurs partenaires de disposer, en un seul endroit et de manière dématérialisée, de l’ensemble des éléments de personnalité d’un individu.
 
@@ -981,7 +944,6 @@ Il en va ainsi des dispositions introduites à l’initiative de sa présidente 
 (1) Rapport (n° 808, XVe législature) précité, pp. 51 et s.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Toujours sur proposition de sa présidente, la Commission a adopté un article 49 bis A relatif à l’agrément et au conventionnement des structures faisant du placement à l’extérieur, afin d’en sécuriser l’existence et d’en développer le nombre.
 
@@ -1004,7 +966,6 @@ La Commission a rétabli les dispositions modifiées par le Sénat à l’articl
 La Commission a ainsi adopté la dénomination de tribunaux judiciaires, en lieu et place du tribunal de première instance créé par le Sénat.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Elle a instauré la fonction statutaire de juge des contentieux de la protection, illustrant ainsi la nécessité d’unifier le traitement des litiges afférents aux questions économiques et sociales du quotidien, telles que les baux d’habitation, le surendettement et les crédits à la consommation.
 
@@ -1027,14 +988,12 @@ La Commission a adopté diverses mesures de coordination aux articles 1er
 La Commission a supprimé la durée minimale d’exercice de fonctions spécialisées au sein d’une juridiction introduite par le Sénat à l’article 2.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Elle a adopté un amendement de coordination pour prendre en compte, dans le texte organique, la nouvelle dénomination de la « cour criminelle », juridiction expérimentale créée à l’article 42 du projet de loi ordinaire.
 
 Enfin, la Commission s’est attachée à raffermir le lien entre le projet de loi organique et le projet de loi simple en supprimant la totalité des ajouts du Sénat encadrant le déroulement de la carrière des magistrats.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 # CONTRIBUTION DE M. JEAN-LOUIS MASSON, RAPPORTEUR SUR LA MISE EN APPLICATION DE LA LOI
 
@@ -1051,7 +1010,6 @@ La France s’enorgueillit peut-être de dispenser une justice gratuite. Résult
 C’est pourquoi nos collègues sénateurs ont adopté un texte largement remanié tant du point de vue des moyens que de certaines réformes de fond par rapport au texte soumis à leur examen par le Gouvernement.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 II.  SUR LES MOYENS GÉNÉRAUX ET LA POLITIQUE PÉNALE
 
@@ -1072,7 +1030,6 @@ Au demeurant, il faut saluer les quelques avancées en direction d’une simplif
 S’agissant de l’exécution des peines, le projet du Gouvernement ne marque aucune rupture avec la pratique résultant des règles actuelles de l’aménagement des peines. Aussi, les peines exécutées sont rarement celles prononcées. En outre, l’introduction de la peine de détention à domicile sous surveillance électronique et le caractère automatique de la libération sous contrainte aux deux tiers de la peine risquent de créer confusion et incompréhension.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Enfin, le rapporteur d’application se dit plutôt hostile aux tribunaux criminels départementaux, lesquels se traduisent par la suppression des jurys populaires pour les crimes réprimés par une peine de 15 à 20 ans de réclusion criminelle.
 
@@ -1097,7 +1054,6 @@ Dans certains cas, la déjudiciarisation paraît défavorable aux parties, par e
 De manière générale, la dématérialisation des procédures ne doit pas se faire au détriment de l’accès au juge pour tous les justiciables. Par ailleurs, il convient d’assurer l’encadrement des services en ligne de résolution à l’amiable des litiges en prévoyant une certification obligatoire.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 D.  SUR LA RÉORGANISATION DE LA JUSTICE
 
@@ -1110,7 +1066,6 @@ Enfin, des efforts accentués doivent être consacrés à la mobilité des magis
 Concernant cette réforme, si on cumule les analyses des critères de moyens comme d’efficacité, le constat de l’insuffisance tombe. Or, cette efficacité, c’est-à-dire la capacité de répondre aux attentes des justiciables, est nécessaire à la confiance des citoyens dans leur justice. Un sentiment de confiance est vital pour la démocratie.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 # EXAMEN DES ARTICLES DU PROJET DE LOI
 
@@ -1137,7 +1092,6 @@ Cet article a été modifié par un amendement présenté par les rapporteurs lo
 Lors de l’examen en séance, un amendement présenté par les rapporteurs contre l’avis du Gouvernement a été adopté afin de décaler le calendrier de programmation à la période 2019-2022 et d’adapter en conséquence le montant des crédits et le nombre de créations d’emplois pour chaque année de la période. En outre, 23 amendements de coordination visant à modifier le rapport annexé ont été adoptés contre l’avis du Gouvernement, dans le but de mettre en cohérence le contenu de celui-ci avec les suppressions, ajouts ou modifications d’articles du projet de loi effectués par le Sénat. Le Gouvernement a également présenté un amendement, rejeté par le Sénat, tendant à rétablir la version initiale de cet article.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 # Modifications apportées par la Commission
 
@@ -1160,7 +1114,6 @@ L’article 15 de la loi n° 2018-32 du 22 janvier 2018 de programmation des fin
 (1) Décision n° 2012-658 DC du 13 décembre 2012 sur la loi organique relative à la programmation et à la gouvernance des finances publiques.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 \2.  Le projet de loi initial
 
@@ -1203,7 +1156,6 @@ Ces créations d’emplois s’élèvent par conséquent à 6 500 entre 2018 et 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Le Gouvernement a par ailleurs souhaité inscrire dans la loi le principe selon lequel la présente programmation ferait l’objet d’actualisations, dont l’une obligatoirement avant le 31 décembre 2021, afin de vérifier la bonne adéquation entre les objectifs fixés dans le rapport annexé et les réalisations et moyens effectivement consacrés.
 
@@ -1224,7 +1176,6 @@ Lors de l’examen en séance, un amendement adopté à l’initiative des rappo
 contre 13 728 envisagées par l’amendement adopté en commission sur la période 2018-2022.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 <!-- tableau id=p053-t087 pages=53 -->
 - **Titre** : TEXTE MODIFIÉ PAR LE SÉNAT
@@ -1253,7 +1204,6 @@ Supprimé par la Commission
 Le présent article vise à programmer la hausse annuelle du recrutement de conciliateurs de justice afin de porter leur nombre à 3 420 en 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 # Modifications apportées au Sénat
 
@@ -1278,7 +1228,6 @@ Selon les chiffres communiqués par le Gouvernement lors de l’examen du prése
 (1) Tels que des problèmes de voisinage, des différends entre propriétaires et locataires, des litiges de la consommation, des malfaçons de travaux, etc.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 Lors de son audition par vos rapporteurs, la Fédération nationale des conciliateurs de justice a présenté des statistiques similaires, faisant état de 2 179 conciliateurs de justice en activité aujourd’hui.
 
@@ -1313,7 +1262,6 @@ Le présent article vise à prévoir jusqu’à 2022 la présentation au Parleme
 (1) L’amendement reprend les dispositions prévues par l’article 4 de la proposition de loi d’orientation et de programmation pour le redressement de la justice adoptée par le Sénat le 24 octobre 2017.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 # Modifications apportées au Sénat
 
@@ -1348,7 +1296,6 @@ Le présent article vise à :
 - favoriser le développement du recours aux modes de règlement amiable en supprimant l’interdiction faite au juge de désigner un médiateur pour procéder aux tentatives préalables de conciliation dans le cadre de la procédure de divorce et de séparation de corps, par coordination avec la suppression de la phase de conciliation en la matière prévue par l’article 12 ;
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 - généraliser la faculté laissée au juge d’enjoindre aux parties de rencontrer un médiateur familial à tout moment de la procédure, y compris en référé ;
 
@@ -1375,7 +1322,6 @@ Lors de l’examen en séance publique, le Gouvernement a présenté un amendeme
 L’article 21 du code de procédure civile prévoit une disposition générale par laquelle la conciliation des parties relève intrinsèquement des missions dévolues au juge. Cependant, cet objectif de conciliation fait également appel au recours à des modes alternatifs de règlement des différends qui peut revêtir un caractère facultatif ou obligatoire.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Ainsi, l’article 22-1 de la loi n° 95-125 du 8 février 1995 relative à l’organisation des juridictions et à la procédure pénale, civile ou administrative prévoit que le juge peut enjoindre aux parties de rencontrer un médiateur, dans les hypothèses où une tentative préalable de conciliation est prescrite par la loi (1). En raison de la phase de conciliation afférente aux procédures de divorce prévue par l’article 252 du code civil, il est interdit au juge de désigner un médiateur pour procéder aux tentatives préalables de conciliation en la matière.
 
@@ -1400,7 +1346,6 @@ L’article 2 du projet de loi a pour objet de renforcer le recours aux règleme
 (1) Il s’agit de la procédure ordinaire devant le tribunal d’instance, de la procédure de saisie des rémunérations et des procédures devant le conseil de prud’hommes et les tribunaux paritaires des baux ruraux. (2) Les frais de médiation peuvent être couverts par le versement de l’aide juridictionnelle aux parties éligibles (articles 118-9 et suivants du décret n° 91-1266 du 19 décembre 1991 portant application de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique). (3) C’est-à-dire les litiges dont le montant est inférieur à 4 000 € selon l’article 843 du code de procédure civile.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 de la loi n° 95-125 du 8 février 1995 en permettant au juge, en tout état de la procédure y compris en référé, d’enjoindre aux parties de rencontrer un médiateur.
 
@@ -1419,7 +1364,6 @@ Par ailleurs, la nouvelle rédaction de l’article 4 de la loi n° 2016-1547 du
 (1) Lors de l’examen en séance au Sénat, le Gouvernement a indiqué que le montant retenu s’élèverait environ à 5 000 €, soit une augmentation de 25 % du plafond correspondant aux litiges relevant du champ de compétence des tribunaux d’instance. (2) Il s’agit d’un terme générique regroupant l’ensemble des modes alternatifs de règlement des différends.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 - si le juge doit procéder à une tentative préalable de conciliation, par exemple dans le cadre de litiges relatifs aux baux ruraux ou aux saisies sur rémunération ;
 
@@ -1448,7 +1392,6 @@ Deux amendements présentés par le Gouvernement ont été adoptés afin de rét
 Le premier amendement vise à supprimer l’interdiction qui est faite au juge aux affaires familiales de désigner un médiateur pour procéder aux tentatives préalables de conciliation prescrites par la loi en matière de divorce et de séparation de corps, conformément au rétablissement de la suppression de l’audience de non conciliation prévu par l’article 12.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Le second amendement prévoit le rétablissement des dispositions relatives à l’extension du périmètre de l’obligation de tentative préalable de conciliation prévue par l’article 4 de la loi n° 2016-1547 du 18 novembre 2016, afin de développer le recours aux modes de résolution amiables de différends pour des litiges dont la nature même le justifie.
 
@@ -1475,7 +1418,6 @@ Lors de l’examen en séance, trois amendements de nature rédactionnelle ou de
 Le Gouvernement a présenté un amendement, rejeté par le Sénat, visant à rétablir le caractère facultatif de la certification des plateformes par un organisme accrédité.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 # Modifications apportées par la Commission
 
@@ -1498,7 +1440,6 @@ Un article 4-1 est ainsi créé afin de soumettre les plateformes proposant des 
 Le fonctionnement de ces services, dont la dimension informatique et donc technique peut souffrir d’une forme d’opacité, doit faire l’objet d’une transparence suffisante pour que les parties disposent des informations nécessaires à la compréhension du processus de médiation, de conciliation ou d’arbitrage dans lequel elles ont décidé de s’engager. À cette fin, l’activité accomplie par les plateformes ne peut résulter d’un seul traitement algorithmique. Il est également précisé que l’utilisation d’algorithmes doit être portée à la connaissance des parties et que celles-ci doivent expressément y consentir.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Ces règles de transparence se conjuguent au respect d’obligations imposées aux personnes physiques responsables de ces services, qui sont tenues au secret professionnel et doivent accomplir leur mission avec diligence et compétence, et de façon indépendante et impartiale.
 
@@ -1521,7 +1462,6 @@ Lors de l’examen en séance, trois amendements rédactionnels et de précision
 (1) Le deuxième alinéa de l’article 4-2 prévoit que : « Par exception au deuxième alinéa, la certification est accordée aux conciliateurs de justice, aux médiateurs qui justifient de leur inscription sur la liste prévue à l’article L. 615-1 du code de la consommation au titre de leur activité de médiation de consommation ainsi qu’aux personnes inscrites, dans le ressort d’une cour d’appel, sur la liste des médiateurs prévue à l’article 22-1 A de la loi n° 95-125 du 8 février 1995 relative à l’organisation des juridictions et à la procédure civile, pénale et administrative ». (2) Lors de l’examen en séance au Sénat, le Gouvernement a indiqué qu’il s’agirait d’un des organismes accrédités par le Comité français d’accréditation (COFRAC).
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 sur le fonctionnement de leurs services et à expliciter l’interdiction faite à celles-ci de donner des consultations juridiques et de réaliser des actes sous seing privés conformément au « monopole du droit » prévu par l’article 54 de la loi n° 71-1130 du 31 décembre 1971.
 
@@ -1542,7 +1482,6 @@ Enfin, un amendement a été adopté tendant à rétablir le caractère facultat
 * *     *
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 CHAPITRE II Étendre la représentation obligatoire
 
@@ -1575,7 +1514,6 @@ Le Sénat a exclu l’extension de la représentation obligatoire au contentieux
 Dans un procès civil, les parties disposent de la liberté de se défendre elles-mêmes, sauf lorsque la représentation par un avocat leur est imposée par la loi ou le règlement (1). Le mandat de représentation en justice « emporte pouvoir et devoir d’accomplir au nom du mandant les actes de la procédure » (2) ; les lois et règlements en vigueur l’imposent en matière civile devant le tribunal de grande instance (3), la cour d’appel (4) et la Cour de cassation (5).
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 L’article 4 de la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques prévoit que « nul ne peut, s’il n’est avocat, assister ou représenter les parties, postuler (6) et plaider devant les juridictions et les organismes juridictionnels ou disciplinaires de quelque nature que ce soit sous réserve des dispositions régissant les avocats au Conseil d’État et à la Cour de cassation (7) ». En revanche, la prestation de conseil juridique échappe à ce monopole (8).
 
@@ -1590,7 +1528,6 @@ En première instance, les parties peuvent se défendre elles-mêmes sans avoir 
 (1) Art. 18 du code de procédure civile. Cette obligation ne fait pas obstacle à ce que le juge entende les parties elles-mêmes, aux termes de l’article 20 du même code. (2) Art. 441 du code de procédure civile. (3) Art. 751 du code de procédure civile. (4) Art. 899 du code de procédure civile. (5) Art. 973 du code de procédure civile. (6) La postulation est une règle de procédure civile qui impose aux parties à un procès devant un tribunal de grande instance d’être représentées par un avocat inscrit dans un barreau du ressort de la cour d’appel dont dépend le tribunal de grande instance. L’obligation de postulation est prévue par les articles 1er, 5 et 10 de la loi du 31 décembre 1971. (7) Devant les juridictions suprêmes, les parties ne peuvent être représentées par un avocat au barreau. Les avocats au Conseil d’État et à la Cour de cassation sont seuls compétents pour agir en la matière. (8) L’article 54 de la loi du 31 décembre 1971 réglemente la profession de conseil juridique. (9) Conseil d’État, 19 mars 1993, n° 108246 et 109457 : « ni l’article 4 de la loi du 31 décembre 1971, qui confère aux avocats le monopole de la représentation des parties devant les juridictions et les organismes juridictionnels ou disciplinaires, ni le principe général des droits de la défense, n’ont pour objet ni pour effet d’interdire au pouvoir réglementaire, dans le cadre des pouvoirs qu’il détient pour régler la procédure civile ou administrative, de dispenser les justiciables de recourir, en certaines matières, au ministère d’un avocat ». (10) Conseil d’État, 6 avril 2001, n° 205136.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 d’instance (1) et du conseil de prud’hommes (2). Il en va de même devant le tribunal de commerce (TC) (3), le tribunal paritaire des baux ruraux (TBPR) (4), le tribunal des affaires de sécurité sociale (TASS) (5), le tribunal du contentieux de l’incapacité (TCI) (6), les commissions départementales et centrales d’aide sociale (CDAS) (7), ainsi que la Cour nationale de l’incapacité et de la tarification de l’assurance des accidents du travail (CNITAAT) (8).
 
@@ -1601,7 +1538,6 @@ Il est cependant constant que le représentant, s’il n’est avocat, doive jus
 (1) Sont portés devant le tribunal d’instance les litiges civils en matière personnelle et mobilière à concurrence de 10 000 euros (art. L. 221-4 du code de l’organisation judiciaire). Le tribunal d’instance connaît également des injonctions de payer, des saisies sur salaire, des baux d’habitation, du surendettement, des tutelles des majeurs et autres contentieux (art. L. 221-4 et suivants et R. 221-3 et suivants du code de l’organisation judiciaire). L’article 827 du code de procédure civile autorise les parties à se défendre elles-mêmes et à se faire assister ou représenter à leur convenance. (2) Art. 1411-3 du code du travail : « Le conseil de prud’hommes règle les différends et litiges nés entre salariés à l’occasion du travail. » Les parties se défendent elles-mêmes et ont la faculté de se faire assister ou représenter, aux termes de l’article R. 1453-1 du même code. (3) Art. 853 du code de procédure civile. (4) Le tribunal paritaire des baux ruraux connaît des litiges relatifs au contrat de bail rural entre un propriétaire agricole et son preneur. (5) Le tribunal des affaires de sécurité sociale est compétent pour les litiges relatifs aux prestations et droits sociaux entre les assurés sociaux et les organismes de sécurité sociale. (6) Le tribunal du contentieux de l’incapacité statue sur les questions médicales relatives à l’appréciation des taux d’invalidité, d’incapacité ou de nécessité de soins. Ses décisions relèvent, en appel, de la Cour nationale de l’incapacité et de la tarification de l’assurance des accidents du travail (art. L. 143-2 du code de la sécurité sociale). (7) Les commissions départementales d’aide sociale, présidées par le président du tribunal de grande instance et relevant de l’ordre administratif, connaissent des recours sur les prestations d’aide sociale versées par l’État ou le département. L’appel de leurs décisions est porté devant les commissions centrales d’aide sociale (CCAS) (articles L. 134-1 et suivants du code de l’action sociale et des familles). (8) La CNITAAT connaît des appels contre les décisions des TCI, mais aussi en premier et dernier ressort du contentieux relatif à la fixation des taux de cotisation des accidents du travail (articles L. 143-3 et suivants du code de la sécurité sociale). (9) Art. 828 du code de procédure civile. (10) Art. 83 de la loi n° 90-85 du 23 janvier 1990 complémentaire à la loi n° 88-1202 du 30 décembre 1988 relative à l’adaptation agricole à son environnement économique. (11) Art. L. 1453-4 et R. 1453-2 du code du travail. (12) Art. 853 du code de procédure civile.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Enfin, le principe selon lequel le ministère d’avocat est obligatoire devant le tribunal de grande instance et la cour d’appel est lui-même grevé de nombreuses exceptions énumérées par les rapporteurs du Sénat (1) :
 
@@ -1620,7 +1556,6 @@ Au stade de l’appel, la représentation obligatoire par avocat est plus fréqu
 tutelles (art. 1192 et 1239 du code de procédure civile), du juge des libertés et de la détention en droit des décisions du conseil de prud’hommes, la représentation des parties est désormais obligatoire mais elle peut être confiée à un avocat ou à un défenseur syndical (1).
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 \2.  Les dispositions du projet de loi
 
@@ -1637,7 +1572,6 @@ charge totale ou partielle par l’État des honoraires et frais de justice occa
 [^6]: 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques, dite « loi Macron », le défenseur syndical est un salarié autorisé à assister ou représenter un autre salarié engagé dans une procédure contentieuse (conseil de prud’hommes, cour d’appel). Il est soumis à diverses obligations et bénéficie de droits et garanties. (2) Conseil d’État, section de l’intérieur, avis sur le projet de loi de programmation pour la justice 2018-2022,
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Le I abroge l’article 83 de la loi du 23 janvier 1990 complémentaire à la loi n° 88-1202 du 30 décembre 1988 relative à l’adaptation de l’exploitation agricole à son environnement économique et social, de sorte que la représentation par avocat devienne obligatoire devant le tribunal paritaire des baux ruraux. Il en résulterait la fin de la possibilité pour les parties de se faire assister ou représenter par des salariés ou membres des organisations professionnelles agricoles.
 
@@ -1652,7 +1586,6 @@ Le V et le VI appliquent la même extension au contentieux général et techniqu
 (1) La détermination de ces critères est renvoyée à un décret en Conseil d’État, mais le Gouvernement a exposé son intention de les faire correspondre avec l’actuel périmètre de compétence du tribunal d’instance.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 instance (1). Les parties demeureront libres de se défendre elles-mêmes en première instance. Une dérogation dispense les organismes de sécurité sociale du ministère d’avocat pour des raisons de maîtrise des dépenses et de connaissance suffisante de la procédure parmi les agents spécialisés dans le contentieux.
 
@@ -1671,7 +1604,6 @@ En outre, le projet de loi maintient l’assistance et la représentation en jus
 En conséquence, la commission des Lois a fait le choix de maintenir le droit en vigueur en adoptant quatre amendements de ses rapporteurs, de M. Jacques Bigot au nom du groupe socialiste et républicain, de Mme Josiane Costes et de M. Daniel Gremillet, qui suppriment le I de l’article 4. (1) La réforme des juridictions sociales a été adoptée dans la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle avec une entrée en vigueur différée. Les procédures actuellement traitées par les tribunaux des affaires de sécurité sociale et les tribunaux du contentieux de l’incapacité relèveront du tribunal de grande instance à compter du 1er janvier 2019. (2) Articles 54 et suivants de la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques. (3) Étude d’impact jointe au projet de loi.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 ii.  Une élévation au rang législatif des règles de procédure prud’homale et commerciale
 
@@ -1692,7 +1624,6 @@ Aucun amendement au projet de loi n’a été adopté au cours de la discussion 
 (1) Rapport n° 11 (2018-2019) de MM. François-Noël BUFFET et Yves DÉTRAIGNE, fait au nom de la commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 4.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 \4.  La position de la Commission
 
@@ -1709,7 +1640,6 @@ Outre deux amendements rédactionnels, la Commission a adopté trois amendements
 XXIe siècle. Elle reprend les dispositions de l’actuel article L. 144-3 du code de la sécurité sociale qui précise qui peut assister ou représenter les parties devant les tribunaux des affaires de sécurité sociale (TASS) et les tribunaux du contentieux de l’incapacité (TCI).
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 expressément dans la loi. Par ailleurs, alors que l’article 4 impose un ministère d’avocat devant les cours d’appels spécialement désignées pour connaitre de l’ensemble des recours sur les contentieux sociaux, mais qu’il admet une dispense pour les organismes de sécurité sociale autorisés à être représentés par un de leurs agents, la Commission a souhaité qu’une dispense analogue bénéficie aux personnes publiques parties au litige.
 
@@ -1720,7 +1650,6 @@ La Commission a également approuvé le choix du Sénat de réunir dans la loi l
 * *     *
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 CHAPITRE III Repenser l’office des juridictions
 
@@ -1753,7 +1682,6 @@ Le Sénat a supprimé les dispositions qui prévoient que seul le notaire est co
 À l’initiative du Gouvernement et avec l’avis favorable de votre rapporteure, la Commission a rétabli la compétence exclusive des notaires en matière de recueil de consentement à l’assistance médicale à la procréation en cas de recours à un tiers donneur et l’a étendue à la procédure d’accueil d’embryon. À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a également exonéré de droits d’enregistrement ces deux procédures.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 I.  L’ÉTAT DU DROIT
 
@@ -1788,7 +1716,6 @@ Alors que les articles 71 et 730-1 du code civil prévoient la délivrance, par 
 - qu’elle porte le nom de celui ou ceux dont on la dit issue. (2) En vertu de l’article 70 du code civil, chaque futur époux doit fournir l’extrait avec indication de la filiation de son acte de naissance. En cas d’impossibilité de fournir un tel acte, l’article 71 du même code prévoit que le futur époux peut le suppléer « en rapportant un acte de notoriété délivré par un notaire ».
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 L’article 317 dispose en effet que l’acte de notoriété faisant foi de la possession d’état peut être demandé au juge du tribunal d’instance du lieu de naissance ou de domicile de la personne. Ce document est établi à partir des déclarations d’au moins trois témoins et, si nécessaire, de tout autre document attestant de faits qui révèlent le lien de filiation et de parenté nécessaires à l’établissement de la possession d’état.
 
@@ -1807,7 +1734,6 @@ La loi n° 68-671 du 25 juillet 1968 modifiée relative à l’état civil des F
 (1) L’expédition est aussi dénommée « copie authentique ».
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 l’état civil, soit, à défaut, au vu de tous documents judiciaires ou administratifs ou même sur des déclarations de témoins recueillies sans frais par le juge d’instance.
 
@@ -1838,7 +1764,6 @@ Le juge ou le notaire enregistre la déclaration de consentement sans exercer au
 - leur remettre un dossier comportant le rappel des dispositions législatives et réglementaires relatives à l’assistance médicale à la procréation, un descriptif de ces techniques et le rappel des dispositions législatives et réglementaires relatives à l’adoption, ainsi que l’adresse des associations et organismes susceptibles de compléter leur information à ce sujet.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 pourraient refuser de recevoir le consentement d’un couple qui ne remplirait manifestement pas les exigences légales.
 
@@ -1869,7 +1794,6 @@ Les II à V de l’article 5 transfèrent aux notaires l’établissement des ac
 (1) 2 382 couples ayant fait appel à un donneur et 818 couples à une donneuse. (2) Créé par la loi 1803-03-11 du 21 mars 1803, l’article 46 du code civil prévoit que « lorsqu’il n’aura pas existé de registres, ou qu’ils seront perdus, la preuve en sera reçue tant par titres que par témoins ; et, dans ces cas, les mariages, naissances et décès pourront être prouvés tant par les registres et papiers émanés des pères et mères décédés, que par témoins ».
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 Il prévoit que jusqu’à ce que la reconstitution ou la restitution des registres ait été effectuée, il peut être suppléé par des actes de notoriété à tous les actes de l’état civil dont les originaux ont été détruits ou sont disparus par suite d’un sinistre ou de faits de guerre. Ces actes de notoriété sont délivrés par un notaire, sur la foi des déclarations d’au moins trois témoins et de tout autre document produit qui attestent de l’état civil de l’intéressé. L’acte de notoriété est signé par le notaire et par les témoins.
 
@@ -1892,7 +1816,6 @@ Outre un amendement rédactionnel, la commission des Lois du Sénat a, sur propo
 Le Sénat n’a en effet pas souhaité anticiper sur les débats à venir dans le cadre de la révision des lois bioéthiques.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 En séance publique, le Gouvernement a déposé un amendement destiné à rétablir les dispositions supprimées, mais il n’a pas été adopté.
 
@@ -1919,7 +1842,6 @@ Les modalités de fixation et de modification des pensions alimentaires ont ét�
 D’une part, la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle, tirant les conséquences de la création du divorce par consentement mutuel sans juge, a soumis à l’autorité judiciaire toute modification ultérieure des dispositions contenues dans la convention de divorce, ce qui inclut les stipulations relatives à la pension alimentaire.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 D’autre part, la loi n° 2016-1827 du 23 décembre 2016 de financement de la sécurité sociale pour 2017 a étendu les missions et pouvoirs des caisses d’allocations familiales en matière de recouvrement des impayés de pensions alimentaire.
 
@@ -1942,7 +1864,6 @@ En 2016, le législateur a renforcé les pouvoirs des caisses d’allocations fa
 (1) Dernier alinéa de l’article 373-2-1 et article 371-2 du code civil. (2) Article 373-2-2 du code civil issu de la loi n° 2016-1827 du 23 décembre 2016 de financement de la sécurité sociale pour 2017.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 <!-- tableau id=p083-t087 pages=83 -->
 - **Titre** : LES MODALITÉS DE FIXATION ET DE RÉVISION DE LA PENSION ALIMENTAIRE
@@ -1964,7 +1885,6 @@ Toutefois, hormis dans les cas d’un accord amiable non homologué ou d’une c
 (1) Art. L. 582-2 du code de la sécurité sociale : sur demande de parents qui ont mis fin à leur concubinage ou qui dissolvent le pacte civil de solidarité qui les liait, « le directeur de l’organisme débiteur des prestations familiales donne force exécutoire à l’accord par lequel ils fixent le montant de la contribution à l’entretien et à l’éducation en faveur de l’enfant mise à la charge du débiteur ». Cette faculté est notamment subordonnée à la condition qu’aucun d’entre eux ne soit titulaire d’une créance alimentaire fixée par une décision de justice, que le montant défini par l’accord soit supérieur à un certain seuil dépendant de la situation d’espèce et que l’accord contienne les informations nécessaires à la détermination de ce seuil. Enfin, toute décision judiciaire exécutoire postérieure au titre exécutoire ainsi délivré le prive d’effet. (2) Cette homologation prévue à l’article 373-2-7 du code civil donne force exécutoire à la convention établissant les devoirs de chacun et permet de contraindre le parent défaillant à s’y conformer. (3) Article 373-2-8 du code civil. (4) Article 229-3 du code civil. (5) L’article 229-2 du code civil exclut le divorce par consentement mutuel en l’absence d’un juge lorsque l’un des époux est un majeur protégé ou si un enfant mineur du couple demande à être entendu. (6) Art. 373-2-13 du code civil : « Les dispositions contenues dans la convention homologuée ou dans la convention de divorce par consentement mutuel prenant la forme d’un acte sous signature privée contresigné par avocats déposé au rang des minutes d’un notaire ainsi que les décisions relatives à l’exercice de l’autorité parentale peuvent être modifiées ou complétées à tout moment par le juge, à la demande des ou d’un parent ou du ministère public, qui peut lui-même être saisi par un tiers, parent ou non. »
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 # toute modification des modalités et du montant de la pension alimentaire relève du juge aux affaires familiales, y compris en cas d’accord des parents.
 
@@ -1989,7 +1909,6 @@ Il s’agit, en premier lieu, de confier aux caisses d’allocations familiales 
 (1) F. Agostini et N. Molfessis, Amélioration et simplification de la procédure civile, p. 43. (2) Le projet de loi ne précise pas quelle profession serait plus particulièrement concernée : notaires, huissiers de justice…
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 barème national (1°). Afin de préserver le droit de tout parent de voir sa demande de modification examinée par un juge lorsqu’elle est complexe ou exige une appréciation circonstanciée d’éléments d’espèce (déménagement entraînant une évolution du coût du logement ou des frais de trajets, modification d’une activité sportive ou de loisir onéreuse…), l’expérimentation est circonscrite aux demandes les plus simples, correspondant à quatre conditions cumulatives :
 
@@ -2012,7 +1931,6 @@ D’après l’étude d’impact jointe au projet de loi, ce dispositif s’insp
 famille-2016-2017/
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Le Gouvernement espère de cette mesure un recentrage de l’office du juge aux affaires familiales sur ses missions essentielles, estimant qu’un tiers de son temps de travail serait consacré au jugement des 170 000 dossiers déposés chaque année.
 
@@ -2031,7 +1949,6 @@ En conséquence, les rapporteurs ont considéré que la procédure proposée pr�
 La commission des Lois a adopté un amendement des rapporteurs portant rédaction globale de l’article 6. Le dispositif, désormais inscrit dans la loi, limite l’expérimentation aux hypothèses dans lesquelles les parents ont trouvé un accord sur le montant révisé de la pension alimentaire. Sur le modèle de ce que prévoit l’article L. 582-2 du code de la sécurité sociale, seules les caisses d’allocations familiales – et non les officiers publics ou ministériels – homologueraient cet accord et lui donneraient force exécutoire après avoir vérifié, au moyen du barème national, qu’il préserve les intérêts de toutes les parties.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 # b. En séance publique
 
@@ -2050,7 +1967,6 @@ Pour déterminer le montant de la nouvelle pension alimentaire, il sera fait usa
 Les droits des parties sont respectés puisque les pièces sont échangées contradictoirement et le recours en cas de contestation du titre sera formé devant le juge aux affaires familiales. En cas de carence d’un parent dans la production des renseignements et documents requis, il sera possible de moduler forfaitairement le montant de la contribution de façon à compenser une éventuelle dissimulation ou une potentielle manœuvre dilatoire.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Enfin, la garde des sceaux a indiqué devant la commission des Lois qu’un dispositif réglementaire serait adjoint à l’expérimentation de sorte que la revalorisation décidée par l’organisme débiteur des prestations familiales soit non seulement contestable au fond devant le juge aux affaires familiales, mais également par voie de référé devant le président du tribunal de grande instance. La Commission a jugé cette procédure de nature à définitivement apaiser la crainte d’une décision administrative frappée d’erreur manifeste d’appréciation et susceptible de mettre une famille dans l’embarras alors que plusieurs mois seraient nécessaires pour en obtenir l’annulation.
 
@@ -2069,7 +1985,6 @@ Adopté par la Commission avec modifications
 L’article 7 allège les conditions dans lesquelles les époux peuvent changer de régime matrimonial en supprimant la durée minimale requise avant toute modification et l’exigence d’homologation judiciaire en présence d’enfants mineurs. L’objectif est de moderniser des règles qui ne sont plus en adéquation avec les aspirations et le rythme de vie des couples et de recentrer l’office du juge sur les seuls dossiers sensibles ou problématiques.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -2092,7 +2007,6 @@ Les conditions de modification du régime matrimonial des époux sont énoncées
 (1) L’article 1387 du code civil dispose que « la loi ne régit l’association conjugale, quant aux biens, qu’à défaut de conventions spéciales que les époux peuvent faire comme ils le jugent à propos, pourvu qu’elles ne soient pas contraires aux bonnes mœurs ni aux dispositions qui suivent ». L’article 1393 ajoute : « Les époux peuvent déclarer, de manière générale, qu’ils entendent se marier sous l’un des régimes prévus au présent code. À défaut de stipulations spéciales qui dérogent au régime de communauté ou le modifient, les règles établies dans la première partie du chapitre II formeront le droit commun de la France. » (2) Loi n° 65-570 du 13 juillet 1965 portant réforme des régimes matrimoniaux.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 changement purement conventionnel de régime est possible, quoique soumis à certaines conditions de forme et de fonds, et plus rarement à homologation judiciaire.
 
@@ -2115,7 +2029,6 @@ Il est proposé de supprimer le délai minimal de deux ans qui sépare aujourd�
 (1) Loi n° 2006-728 du 23 juin 2006 portant réforme des successions et des libéralités. (2) Sauvegarde de justice, curatelle ou tutelle (chapitre II du titre XI du livre Ier du code civil).
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 Cette évolution serait aussi un alignement avec la souplesse du pacte civil de solidarité dont le régime juridique n’exige aucun délai minimal avant une première modification de la convention initiale (1).
 
@@ -2136,7 +2049,6 @@ L’étude d’impact jointe au projet de loi mentionne un taux très réduit de
 L’article 7 lève une ambiguïté née de la rédaction de l’article 1397 du code civil sur la nature – acte de disposition engageant le patrimoine de la personne protégée ou non – du droit des enfants majeurs protégés de s’opposer au (1) Article 515-3 du code civil. (2) Ordonnance n° 2015-1288 du 15 octobre 2015 portant simplification et modernisation du droit de la famille. (3) Articles 385 et 386 du code civil. (4) Loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 changement de régime matrimonial de leurs parents et, par voie de conséquence, la nécessité ou non pour le tuteur de requérir l’autorisation du conseil de famille ou du juge des tutelles pour former opposition.
 
@@ -2163,7 +2075,6 @@ Comme le Sénat, la commission des Lois a approuvé la décision du Gouvernement
 - le premier aligne la situation juridique des mineurs sous tutelle sur celle des majeurs bénéficiant d’une mesure de protection juridique, de sorte que le représentant désigné pour la défense de ses intérêts soit informé du changement de régime matrimonial des parents et puisse être en mesure d’engager les démarches utiles ;
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 - le second, dans l’esprit de l’ordonnance du 15 octobre 2015 portant simplification et modernisation du droit de la famille, réaffirme la présomption de bonne gestion des biens du mineur par ses représentants légaux. Contrairement aux sénateurs, les membres de la Commission ont considéré qu’il revenait prioritairement aux parents de sauvegarder les intérêts du mineur sous administration légale, et qu’il n’y avait pas lieu de présumer de la part du père ou de la mère une volonté de spolier son enfant au point qu’une homologation judiciaire systématique s’impose. Le mécanisme de contrôle prévu par le projet de loi initial, dans lequel le notaire peut saisir le juge des tutelles des mineurs, est apparu suffisant pour prévenir le risque d’abus.
 
@@ -2190,7 +2101,6 @@ Les règles applicables aux actes de gestion matrimoniale concernant des mineurs
 - l’ordonnance n° 2015-1288 du 15 octobre 2015 portant simplification et modernisation du droit de la famille a déjudiciarisé la procédure de partage amiable en présence de mineurs soumis au régime de l’administration légale, en posant une présomption de bonne gestion des administrateurs légaux.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 # Modifications apportées au Sénat
 
@@ -2211,7 +2121,6 @@ Les modalités de gestion du patrimoine des absents, mineurs et majeurs en tutel
 (1) Absents et personnes qui se trouvent, par suite d’éloignement, hors d’état de manifester leur volonté. (2) Mineurs en tutelle. (3) Mineurs et majeurs en tutelle. (4) Assemblée de parents ou de personnes qualifiées, chargée, sous la présidence du juge des tutelles, d’autoriser certains actes graves accomplis au nom du majeur en tutelle, et de contrôler la gestion du tuteur. (5) L’article L. 221-9 du code de l’organisation judiciaire dispose que le juge des tutelles des majeurs siège au tribunal d’instance. En revanche, les fonctions de juge des tutelles des mineurs étant exercées par les juges aux affaires familiales aux termes de l’article L. 213-3-1 du même code, il siège au tribunal de grande instance. (6) Article 500 du code civil.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Par ailleurs, les articles 503 à 509 du code civil dressent la liste des actes que le tuteur peut effectuer sans autorisation, ceux qu’il doit réaliser après autorisation ainsi que ceux qu’il ne peut accomplir.
 
@@ -2250,7 +2159,6 @@ Les actes du tuteur
 (1) Acte nécessaire et urgent qui prévient la perte d’un bien ou d’un droit. (2) Acte de gestion d’un patrimoine sans atteinte au capital. (3) Acte comportant transmission de droits pouvant avoir pour effet de diminuer la valeur d’un patrimoine.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 Parmi les actes soumis à l’exigence d’une autorisation préalable figurent notamment, outre les actes de disposition, le partage amiable (1) à l’égard de la personne protégée à travers la soumission de l’état liquidatif à l’approbation du conseil de famille ou du juge (article 507) et, en matière successorale, le renoncement à une succession et sa révocation ainsi que l’acceptation pure et simple d’une succession (2) si l’actif dépasse manifestement le passif (articles 507-1 et 507-2).
 
@@ -2273,7 +2181,6 @@ L’article 8 du projet de loi poursuit le mouvement de simplification et de dé
 Mme Anne Caron-Déglise du 21 septembre 2018, L’évolution de la protection juridique des personnes : reconnaître, soutenir et protéger les personnes les plus vulnérables.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 La plus grande autonomie de décision accordée aux représentants des personnes en tutelle a une conséquence sur le régime de la curatelle. En effet, si une personne placée sous curatelle « ne peut, sans l’assistance de son curateur, faire aucun acte qui, en cas de tutelle, requerrait une autorisation du juge ou du conseil de famille » (1), elle peut accomplir seule les actes que, dans la tutelle, un tuteur accomplit sans autorisation.
 
@@ -2298,7 +2205,6 @@ En matière de partage amiable, l’autorisation préalable du conseil de famill
 (1) Article 467 du code civil. (2) L’article 113 du code civil prévoit que « le juge peut désigner un ou plusieurs parents ou alliés, ou, le cas échéant, toutes autres personnes pour représenter la personne présumée absente dans l’exercice de ses droits ou dans tout acte auquel elle serait intéressée ». Comme l’absent et le représentant appartiennent à la même famille, il n’est pas exclu qu’ils soient tous deux appelés à la même succession et que leurs intérêts respectifs divergent à cette occasion. (3) L’article 425 du code civil prévoit qu’une protection juridique est accordée aux majeurs dont les facultés personnelles sont altérées : « toute personne dans l’impossibilité de pourvoir seule à ses intérêts, en raison d’une altération, médicalement constatée, soit de ses facultés mentales, soit de ses facultés corporelles de nature à empêcher l’expression de sa volonté peut bénéficier d’une mesure de protection juridique (...)
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 L’allégement des démarches préalables au partage amiable permettra des procédures plus rapides et moins coûteuses sans priver les personnes absentes ou protégées de garanties importantes. Il appartiendra au notaire d’exercer avec vigilance son devoir de conseil renforcé dans l’instruction des dossiers qui lui sont présentés, en veillant à la sauvegarde de tous les intérêts.
 
@@ -2328,7 +2234,6 @@ destinée à la protection tant de la personne que de ses intérêts patrimoniau
 lorsque le défunt possédait un bien immobilier, si le montant de la succession excède 5 000 euros ou si le défunt avait rédigé un testament ou consenti une donation entre époux.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 \3.  Les modifications apportées par le Sénat
 
@@ -2351,7 +2256,6 @@ En conséquence, la commission des Lois a adopté un amendement de M. Jean Terli
 - permettre au procureur de la République et au juge de définir au mieux la mesure la plus adaptée pour s’assurer du réel besoin de protection du majeur. Toute saisine du juge par le parquet dans les suites d’une alerte d’un service médical, social ou médico-social devra impérativement être accompagnée, outre le certificat médical prévu par l’article 431 du code civil, d’une évaluation sociale et financière et d’une évaluation des solutions d’accompagnement de l’intéressé au regard des solutions de soutien déjà existantes (1° ter du II) ;
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 - clarifier le rôle du juge des tutelles lorsque des décisions médicales doivent être prises en faveur de la personne protégée. En effet, dans ce domaine, l’intervention du médecin, tiers à la mesure de protection et expert en son domaine, constitue une garantie suffisante, d’autant que les médecins sont formés au recueil du consentement. Le juge n’interviendrait plus qu’en cas de difficultés, notamment en cas d’opposition entre la volonté du patient et celle de la personne chargée de la mesure, même lorsqu’il s’agit d’un « acte médical grave » (1° quater du II) ;
 
@@ -2366,7 +2270,6 @@ Par voie de sous-amendement, le Gouvernement a souhaité adjoindre à ces dispos
 (1) L’article L. 1111-6 du code de la santé publique, créé par la loi n° 2002-303 du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé, a institué la personne de confiance : « Si le patient le souhaite, la personne de confiance l’accompagne dans ses démarches et assiste aux entretiens médicaux afin de l’aider dans ses décisions. » L’article L. 311-5-1 du code de l’action sociale et des familles formule des prescriptions similaires. La loi n° 2005-370 du 22 avril 2005 relative aux droits des malades et à la fin de vie, dite « loi Léonetti », fait également référence à la personne de confiance obligatoirement consultée avant toute décision d’arrêt ou de limitation d’un traitement chez un patient hors d’état de s’exprimer.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 * *     *
 
@@ -2393,7 +2296,6 @@ Or, le mariage et le pacte civil de solidarité (PACS), actes engageant personne
 (1) Articles 460 e 462 du code civil pour, respectivement, le mariage et le pacte civil de solidarité.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 empêcher un mariage suppose une opposition sur laquelle le tribunal de grande instance statue dans un délai de dix jours (1).
 
@@ -2416,7 +2318,6 @@ Le 6° ordonne l’interruption de la procédure de divorce jusqu’à la décis
 (1) L’opposition au mariage est une action attitrée qui ne peut être exercée que par la famille proche (art. 173 et 174 du code civil), la personne déjà mariée à l’un des deux époux (art. 172 du même code), le tuteur ou le curateur (art. 175) et le ministère public (art. 175-1).
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 Le 8° substitue au régime d’autorisation du mariage, par le conseil de famille ou par le juge, une simple obligation d’information de la personne chargée de la mesure de protection.
 
@@ -2445,7 +2346,6 @@ Issu d’un amendement de M. Jean Terlier et du groupe La République en marche 
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a mis fin à l’interdiction d’inscrire les personnes sous tutelle sur les listes électorales sous condition d’autorisation par le juge.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 La loi n° 2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs a renversé cette logique en posant le principe du droit de vote des personnes sous tutelle sauf exception décidée par le juge.
 
@@ -2466,7 +2366,6 @@ Il convient néanmoins de garantir le respect du principe de sincérité du scru
 Le dispositif trouve application aux scrutins tenus en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna. Pour ce faire, des mesures d’adaptation sont prévues et le « compteur Lifou » de l’article L. 388 du code électoral est relevé.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 * *     *
 
@@ -2495,7 +2394,6 @@ La loi n° 2007-308 du 5 mars 2007 portant réforme de la protection juridique d
 Enfin, le juge peut périodiquement renouveler la mesure de protection pour une durée de cinq ans ou, aux termes de l’article 442 du même code, pour une durée plus longue « lorsque l’altération des facultés personnelles de l’intéressé (…) n’apparaît manifestement pas susceptible de connaître une amélioration selon les données acquises de la science ». Dans ce dernier cas, il statue par décision spécialement motivée et sur avis conforme du médecin.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 Ces dispositions ont été réformées par la loi n° 2015-177 du 16 février 2015 relative à la modernisation et à la simplification du droit et des procédures dans les domaines de la justice et des affaires intérieures. La durée initiale de la mesure de protection peut désormais atteindre dix ans en cas d’altération des facultés personnelles insusceptible d’amélioration en l’état de la science, toujours par une décision spécialement motivée avec avis conforme d’un médecin. Pour ce qui est du renouvellement, la durée maximale est de vingt ans dans les mêmes conditions.
 
@@ -2516,7 +2414,6 @@ Ces dispositions ont pour conséquence qu’un grand nombre de mesures de protec
 Il ne saurait être envisagé de porter atteinte aux libertés fondamentales des majeurs protégés. Ceci étant affirmé, si le certificat médical fourni au moment du renouvellement de la mesure indique expressément que l’état de santé du majeur n’est susceptible d’aucune amélioration, et si aucune constatation ne vient infirmer cette position, il n’est pas forcément utile de contraindre le renouvellement avant son terme initialement prévu.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 La Commission a donc adopté un amendement de Mme Caroline Abadie sous-amendé par la rapporteure avec l’avis favorable du Gouvernement. Il prévoit que, dans le cas d’une mesure renouvelée pour une durée supérieure à dix ans avant l’entrée en vigueur de la loi du 16 février 2015, la révision aura lieu à la date initialement prévue dès lors qu’un certificat médical indiquant qu’aucune amélioration de l’état de santé du majeur n’était envisageable a été produit alors, et au plus tard vingt ans après l’entrée en vigueur de ladite loi. Il en résulte que la révision obligatoire des mesures de protection édictée sous la législation antérieure est repoussée de 2025 à 2035.
 
@@ -2543,7 +2440,6 @@ Le Sénat a supprimé l’article 9.
 La Commission a rétabli l’article 9.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 \1.  L’état du droit
 
@@ -2576,7 +2472,6 @@ Recettes encaissées par les régisseurs de greffes
 (1) L’ordonnateur est un agent d’autorité qui constate les recettes, en arrête le montant et en ordonne le recouvrement ; il décide en outre de la dépense, la liquide et en ordonne la mise en paiement. Mais il ne manipule pas l’argent public : cette tâche revient au comptable public qui, sur ordre de l’ordonnateur, encaisse ou décaisse la somme en question. Le comptable public est responsable sur ses deniers propres des sommes qui viendraient à manquer de son compte. La séparation des ordonnateurs et des comptables poursuit une double finalité de contrôle, en permettant de repérer les irrégularités en amont, et de probité, car deux agents sont moins tentés de s’écarter des règles qu’un seul. (2) Articles R. 123-20 et R. 123-21 du code de l’organisation judiciaire. (3) Article R. 123-24 du même code.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 # a. La gestion des saisies sur rémunération et leur répartition
 
@@ -2593,7 +2488,6 @@ La régie du tribunal d’instance ou de grande instance gère également les so
 (1) Un titre exécutoire est un acte juridique constatant une créance et permettant au créancier d’en poursuivre l’exécution forcée sur les biens de son débiteur dans les conditions propres à chaque mesure d’exécution (par exemple par voie d’huissier de justice). (2) Article R. 3252-27 du code du travail. (3) Article L. 3252-10 du même code. (4) Article R. 3252-34 du même code. (5) Aux termes de l’article L. 518-2 du code monétaire et financier, « la Caisse des dépôts et consignations et ses filiales constituent un groupe public au service de l’intérêt général et du développement économique du pays. Ce groupe remplit des missions d’intérêt général en appui des politiques publiques conduites par l’État et les collectivités territoriales et peut exercer des activités concurrentielles. La Caisse des dépôts et consignations est un établissement spécial chargé d’administrer les dépôts et les consignations, d’assurer les services relatifs aux caisses ou aux fonds dont la gestion lui a été confiée et d’exercer les autres attributions de même nature qui lui sont légalement déléguées. » (6) Article R. 3252-10 du même code. (7) « Le juge qui ordonne l’expertise ou le juge chargé du contrôle fixe, lors de la nomination de l’expert ou dès qu’il est en mesure de le faire, le montant d’une provision à valoir sur la rémunération de l’expert aussi proche que possible de sa rémunération définitive prévisible. Il désigne la ou les parties qui devront consigner la provision au greffe de la juridiction dans le délai qu’il détermine ; si plusieurs parties sont désignées, il indique dans quelle proportion chacune des parties devra consigner. Il aménage, s’il y a lieu, les échéances dont la consignation peut être assortie. »
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 Par exception, les sommes en cause sont confiées à la Caisse des dépôts et consignations en l’absence de régie constituée auprès de la juridiction qui ordonne l’expertise, comme c’est le cas pour les tribunaux d’Alsace-Moselle et les conseils de prud’hommes.
 
@@ -2614,7 +2508,6 @@ L’intervention du législateur dans cette matière qui relève actuellement, �
 (1) Il s’agit d’une proposition issue de l’un des cinq chantiers de la justice, consacré à l’amélioration et à la simplification de la procédure civile (F. Agostini et N. Molfessis, Amélioration et simplification de la procédure civile, p. 43).
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 Le projet de loi de ratification des ordonnances devra être déposé dans un délai de quatre mois suivant leur publication (II).
 
@@ -2639,7 +2532,6 @@ Pour ces raisons, la commission des Lois a adopté un amendement des rapporteurs
 (1) Article 2 de l’ordonnance du 3 juillet 1816 relative aux attributions de la Caisse des dépôts et consignations créée par la loi du 28 avril 1816 et L. 518-23 du code monétaire et financier. (2) Rapport n° 11 (2018-2019) de MM. François-Noël BUFFET et Yves DÉTRAIGNE, fait au nom de la commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 9. (3) Ibid.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 # b. En séance publique
 
@@ -2670,7 +2562,6 @@ Issu d’un amendement du Gouvernement adopté en séance publique par le Sénat
 Les articles visés du code des procédures civiles d’exécution n’ont pas été modifiés depuis la création dudit code par l’ordonnance n° 2011-1895 du 19 décembre 2011.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 # Modifications apportées par la Commission
 
@@ -2691,7 +2582,6 @@ Si le juge accorde une vente amiable de l’immeuble, celle-ci produit les effet
 (1)  Un titre exécutoire est un acte juridique constatant une créance et permettant au créancier d’en poursuivre l’exécution forcée sur les biens de son débiteur dans les conditions propres à chaque mesure d’exécution. (2) Art. R. 321-1 à R. 321-3 du code des procédures civiles d’exécution. (3) Art. L. 321-2 du code des procédures civiles d’exécution. (4) Art. R. 322-4 du code des procédures civiles d’exécution.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 auprès de la Caisse des dépôts et consignations et justification du paiement des frais taxés (1).
 
@@ -2710,7 +2600,6 @@ Le 2° autorise la vente de gré à gré de l’immeuble même après la tenue d
 (1) Art. L. 322-4 du code des procédures civiles d’exécution. (2) Art. L. 433-2 et R. 433-2 du code des procédures civiles d’exécution. (3) Le premier alinéa dudit article dispose : « Le créancier qui a procédé à la saisie d’un immeuble de son débiteur ne peut engager une nouvelle procédure de saisie sur un autre bien immobilier de celui-ci que dans le cas d’insuffisance du bien déjà saisi. » (4) Art. L. 321-6 du code des procédures civiles d’exécution, laissé inchangé par le présent projet de loi : « En cas de saisies simultanées de plusieurs de ses immeubles, le débiteur peut demander au juge le cantonnement de celles-ci. Il peut également solliciter du juge une conversion partielle des saisies en hypothèque sur certains de ses immeubles qui prendra rang au jour de la publication de la saisie, sous réserve de l’inscription de la sûreté dans le mois de la notification de la décision. »
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 plus possible lorsque sa vente par adjudication a été décidée : le débiteur saisi ne peut céder son bien hors de la procédure de saisie immobilière, même si ses créanciers soutiennent cette option. Il en résulte d’inutiles frais d’adjudication et un prix de vente souvent inférieur au prix du marché. La modification proposée de l’article L. 322-1 du code des procédures civiles d’exécution préviendra ces inconvénients et évitera au tribunal de mener à terme une vente aux enchères dont les parties sont d’accord pour se passer.
 
@@ -2731,7 +2620,6 @@ La Commission a donc prévu que la notification adressée au débiteur puisse pr
 (1) « Une procédure simplifiée de recouvrement des petites créances peut être mise en œuvre par un huissier de justice à la demande du créancier pour le paiement d’une créance ayant une cause contractuelle ou résultant d’une obligation de caractère statutaire et inférieure à un montant défini par décret en Conseil d’État. » Ce montant est fixé à 4 000 euros par le décret n° 2016-285 du 9 mars 2016 relatif à la procédure simplifiée de recouvrement des petites créances.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 triple bénéfice : elle renforce la probabilité que la proposition parvienne bien au débiteur ; elle simplifie la tâche du créditeur et de l’huissier de justice qu’il sollicite ; elle s’inscrit pleinement dans la logique du projet de loi en faveur d’une dématérialisation des procédures judiciaires.
 
@@ -2762,7 +2650,6 @@ Quant à la saisie conservatoire des créances de sommes d’argent, elle permet
 (1) Plus de 450 000 actes relatifs à une procédure de saisie-attribution ont cependant été délivrés par voie électronique depuis le début de l’année 2018.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 l’égard d’un tiers. Sa conversion en saisie-attribution entraîne attribution immédiate de la créance saisie au saisissant. Là encore, la procédure est engagée par la signification au tiers saisi d’un acte de saisie conservatoire. Selon l’article 653 du code de procédure civile, « la signification est faite sur support papier ou par voie électronique ».
 
@@ -2783,7 +2670,6 @@ Or, l’article L.  151 A du livre des procédures fiscales autorise un accès a
 1er janvier 2019 à l’art. 16 de l’ordonnance n° 2016-728 du 2 juin 2016 relative au statut de commissaire de justice.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 Article 10 Modernisation des modalités de délivrance des apostilles et légalisations
 
@@ -2814,7 +2700,6 @@ Deux formalités distinctes coexistent, dont la réalisation est fonction du pay
 - la légalisation est une formalité qui découle de la coutume internationale. Elle est réalisée, successivement, par le bureau des légalisations du ministère français des affaires étrangères afin d’attester de la signature de l’auteur de l’acte, puis par l’ambassade ou le consulat de l’État destinataire en vue de garantir l’authenticité du cachet apposé ;
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 - l’apostille est une formalité allégée unique prévue par la Convention de La Haye du 5 octobre 1961 (1). Elle consiste, pour les parquets généraux, à vérifier la qualité, le sceau et la signature de l’auteur de l’acte et à apposer sur celui-ci un timbre confirmant sa valeur dans les États parties à la convention.
 
@@ -2839,7 +2724,6 @@ Le Gouvernement justifie le recours à une ordonnance par la nature même des pr
 (1) Convention du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers, entrée en vigueur le 24 janvier 1965.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 La réforme participera à la mise en conformité de la législation française avec les dispositions du règlement européen sur les conditions de présentation de certains documents publics dans l’Union européenne (1), adopté le 6 juillet 2016 et dont l’entrée en vigueur est prévue le 16 février 2019. Ce règlement dispense certains documents de légalisation et d’apostille sauf si un « doute raisonnable » concernant leur authenticité justifie une demande d’information par l’intermédiaire d’une plateforme dédiée.
 
@@ -2858,7 +2742,6 @@ Aucun amendement à l’article 10 n’a été discuté en séance publique.
 (1) Règlement (UE) 2016/1191 du Parlement européen et du Conseil du 6 juillet 2016 visant à favoriser la libre circulation des citoyens en simplifiant les conditions de présentation de certains documents publics dans l’Union européenne, et modifiant le règlement (UE) n° 1024/2012. (2) L’ordonnance a été ratifiée par la loi n° 2009-526 du 12 mai 2009 de simplification et de clarification du droit et d’allégement des procédures. (3) Malgré l’abrogation par l’ordonnance n° 2006-460 du 21 avril 2006 relative à la partie législative du code général de la propriété des personnes publiques des dispositions de l’ordonnance de Colbert d’août 1681 qui posait le principe de la légalisation en droit interne, la Cour de cassation maintient que « la formalité de la légalisation des actes de l’état civil établis par une autorité étrangère et destinés à être produits en France demeure, selon la coutume internationale et sauf convention contraire, obligatoire » (Cass. civ. 1ère, 4 juin 2009, n° 08-13.541). (4) La Cour estime nécessaire « d’affirmer, en droit positif, le principe d’obligation de légalisation des actes de l’état civil étranger, qui relève de la coutume internationale, depuis l’abrogation de l’ordonnance royale d’août 1681 par une ordonnance n° 2006-460 du 21 avril 2006 relative à la partie législative du code général de la propriété des personnes publiques ratifiée par la loi n° 2009-526 du 12 mai 2009 de simplification et de clarification du droit et d’allégement des procédures. L’objectif consiste à assurer la stabilité et la sécurité juridiques que requiert un principe comme la légalisation des actes de l’état civil étranger » (rapport annuel de la Cour de cassation 2016, p. 23).
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 \4.  La position de la Commission
 
@@ -2893,7 +2776,6 @@ Aucune.
 Le changement d’usage des locaux destinés à l’habitation est soumis à l’autorisation préalable du maire dans les communes de plus de
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 200 000 habitants et les communes des Hauts-de-Seine, de Seine-Saint-Denis et de Val-de-Marne (1).
 
@@ -2918,7 +2800,6 @@ Aucun amendement n’a été déposé en séance publique sur cet article.
 (1) Article L. 631-7 du code de la construction et de l’habitation.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 \4.  Une disposition adoptée sans modification par la Commission
 
@@ -2947,7 +2828,6 @@ La loi n° 2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyen
 Le code de la santé publique dispose, en son article L. 3332-3, que tout individu qui souhaite ouvrir un café, un cabaret ou un débit de boissons à consommer sur place est tenu de faire, quinze jours au moins à l’avance et par écrit, une déclaration comprenant diverses informations sur sa personne et sur son projet d’établissement. Jusqu’à la loi n° 2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyenneté, il devait également justifier de sa nationalité française ou de son appartenance à un autre État qui soit membre de l’Union européenne ou partie à l’accord sur l’Espace économique européen. La déclaration est faite en mairie et, à Paris, à la préfecture de police ; elle est transmise dans les trois jours au procureur de la République ainsi qu’au préfet.
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 Ce régime extrêmement strict remonte à la loi du 9 novembre 1915 relative à la réglementation de l’ouverture de nouveaux débits de boissons. À l’époque, c’est-à-dire en pleine Première Guerre mondiale, ce choix manifestait une volonté de préserver la moralité, composante de l’ordre public, dans un contexte particulièrement exigeant. L’intervention du procureur de la République était justifiée par cette même préoccupation d’ordre public et par la volonté d’informer systématiquement l’autorité judiciaire de l’existence de tels lieux, où l’alcool était susceptible de favoriser la commission d’infractions pénales, et de l’identité de leurs exploitants.
 
@@ -2970,7 +2850,6 @@ Adopté par la Commission sans modification
 L’article 11 modifie les règles de fixation des tarifs des professions réglementées du droit. Il est proposé qu’ils soient désormais fixés sur la base d’un objectif de taux de résultat moyen. Des remises peuvent être consenties pour certaines prestations et au-delà d’un certain montant d’émolument.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -2995,7 +2874,6 @@ Un décret du 26 février 2016 (3) a précisé les modes d’évaluation des co�
 (1) Ce dispositif est codifié aux articles L. 444-1 et suivants du code de commerce. (2) Art. L. 441-2 du code de commerce. (3) Les dispositions du décret n° 2016-230 du 26 février 2016 relatif aux tarifs de certains professionnels du droit et au fonds interprofessionnel de l’accès au droit et à la justice sont codifiées au titre IV bis du livre IV du code de commerce, soit aux articles R. 444-1 et suivants.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 Les professions réglementées du droit peuvent consentir des remises sur leurs émoluments (1) pour les prestations dont le tarif est fixé proportionnellement à la valeur du bien ou du droit en cause, à la condition que l’assiette de ce tarif excède un seuil établi par voie réglementaire. Le taux des remises est fixe, identique pour tous.
 
@@ -3016,7 +2894,6 @@ Cette rédaction inscrit dans la loi l’interprétation du dispositif de régul
 398986, 399218, 399289, 399290, 399291 & 401921. L’étude d’impact jointe au projet de loi signale toutefois que cette jurisprudence est contraire à l’avis adressé au Gouvernement par la section de l’intérieur du Conseil d’État au moment de la préparation du décret du 26 février 2016, qui défendait la par dérogation à la méthode de tarification acte par acte, les tarifs puissent être fixés sur la base d’une péréquation entre les prestations en cause dès lors qu’elle a pour effet de garantir une rémunération raisonnable globale aux professionnels concernés.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 Une tarification globale répond aux souhaits des représentants des professions réglementées dans la mesure où elle dispense les études et offices de mettre en place une comptabilité analytique incorporant le temps passé par les praticiens pour chaque prestation afin de déterminer ses coûts pertinents.
 
@@ -3039,7 +2916,6 @@ tarification acte par acte et dont la philosophie était réaffirmée dans le ra
 et limite les prélèvements fiscaux assis sur la mutation immobilière.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 \3.  Des dispositions approuvées par le Sénat
 
@@ -3076,7 +2952,6 @@ L’article 45 de l’ordonnance n° 45-1418 du 28 juin 1945 relative à la disc
 commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 11.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 publication de sa nomination au Journal officiel est démissionné d’office de ses fonctions à moins de justifier d’un cas de force majeure (1).
 
@@ -3103,7 +2978,6 @@ En conséquence, la Commission a adopté un amendement de la rapporteure bénéf
 (Cass. Ass. plén., 14 avril 2006, n° 04-18902). La disposition est applicable aux greffiers des tribunaux de commerce par l’effet de l’article R. 742-31 du code de commerce.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 SOUS-TITRE II ASSURER L’EFFICACITÉ DE L’INSTANCE
 
@@ -3136,7 +3010,6 @@ Le Sénat a supprimé cet article.
 À l’initiative du Gouvernement et avec, sous réserve d’un sous-amendement, l’avis favorable de votre rapporteure, la Commission a rétabli l’article 12 en le modifiant afin de prévoir la tenue systématique d’une audience de fixation des mesures provisoires en début de procédure.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 I.  L’ÉTAT DU DROIT
 
@@ -3165,7 +3038,6 @@ Le régime procédural commun aux divorces contentieux comporte deux phases : un
 (1) Alors que le droit du divorce issu de la loi du 27 juillet 1884, dite loi Naquet, avait réintroduit le divorce mais ne l’avait admis que sur preuve de la faute de l’un des époux – l’idée du divorce-sanction l’ayant emporté –, la loi du 11 juillet 1975 a ouvert une pluralité de cas de divorce (le divorce pour faute, le divorce pour rupture de la vie commune et le divorce par consentement mutuel qui recouvre deux procédures : l’une gracieuse, le divorce sur demande conjointe des époux, l’autre contentieuse, le divorce demandé par l’un des époux et accepté par l’autre), en a organisé les effets en s’efforçant de dédramatiser le divorce et d’assurer l’équilibre des intérêts des époux et des enfants et a promu un règlement définitif des rapports entre époux. (2) Article 252 du code civil.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 \1.  La phase de tentative de conciliation
 
@@ -3188,7 +3060,6 @@ Le demandeur doit se présenter en personne pour solliciter ces mesures, au cour
 (1) Article 251 du code civil précisé par l’article 1106 du code de procédure civile. (2) Article 1106, alinéa 2, du code de procédure civile.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 ait pu les discuter, à l’exception de la mesure consistant à attribuer le logement familial à l’époux victime de violences, qui doit être précédée d’un débat contradictoire.
 
@@ -3209,7 +3080,6 @@ Dans le cas, beaucoup plus fréquent, où la tentative de conciliation n’about
 (1) Article 1107 du code de procédure civile. (2) Alinéa 1er de l’article 1111 du code de procédure civile. (3) Ces mesures sont énumérées à l’article 255 du code civil : recours à la médiation, résidence séparée, attribution en jouissance du logement et du mobilier du ménage, attribution et gestion des autres biens, remise des vêtements et objets personnels, pension alimentaire, prise en charge provisoire du passif, provisions, préparation de la liquidation des intérêts patrimoniaux des époux. (4) Article 254 du code civil. (5) Article 252-3 du code civil.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 LE DÉROULEMENT DE LA TENTATIVE DE CONCILIATION (articles 252 à 252-2 et 252-4 à 253 du code civil et 1108 à 1110 du code de procédure civile)
 
@@ -3230,7 +3100,6 @@ Au cours de la tentative de conciliation, les époux peuvent opter pour un divor
 La phase décisoire, ou phase de divorce proprement dite, débute avec l’acte introductif d’instance – assignation ou requête conjointe – et obéit à la procédure écrite.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 # a. Introduction de l’instance en divorce
 
@@ -3251,7 +3120,6 @@ C’est enfin à partir de l’assignation que les époux peuvent conclure des c
 (1) Alinéa 1er de l’article 257-1 du code civil. (2) Article 1113 du code de procédure civile. (3) La représentation est obligatoire en matière de divorce. (4) Toutefois, lorsqu’à l’audience de conciliation les époux ont déclaré accepter le principe de la rupture du mariage et le prononcé du divorce, l’instance ne peut être engagée que sur ce même fondement, comme précisé à l’alinéa 2 de l’article 257-1. (5) Article 1077 du code de procédure civile. (6) Article 257-2 du code civil.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 # b. Les passerelles
 
@@ -3270,7 +3138,6 @@ L’article 247-2 organise enfin une passerelle vers le divorce pour faute. Lors
 Pendant la phase écrite du divorce, le juge intervient comme juge de la mise en état : il est chargé de veiller au bon déroulement de la procédure, en particulier que les parties se sont communiqué leurs arguments et leurs preuves, et il peut être amené à rendre des ordonnances d’incident, notamment sur les modalités d’exercice de l’autorité parentale.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 À l’issue des débats au cours desquels les preuves rapportées sont discutées, le juge rend sa décision, qui est susceptible de voies de recours.
 
@@ -3295,7 +3162,6 @@ L’acceptation du principe de la rupture du mariage sans considération des fai
 (1) Article 258 du code civil. (2) Introduit dans le code civil par la loi du 26 mai 2004 afin de remplacer le divorce demandé par un époux et accepté par l’autre, il s’en distingue, d’une part, par son fondement qui ne réside plus dans le double aveu de faits rendant intolérable le maintien de la vie commune mais dans l’acceptation commune du principe de la rupture du mariage et, d’autre part, par l’absence de possibilité de rétractation de l’acceptation du principe de la rupture du mariage même par la voie de l’appel. Ce divorce est donc devenu un véritable divorce pour cause objective, dans lequel il n’est pas tenu pas compte d’un quelconque partage des torts. Du point de vue procédural le divorce accepté est très différent de l’ancien divorce sur demande acceptée : l’exigence de mémoires échangés par les époux a fait place à un formalisme plus simple, traduisant ainsi l’évolution de ce cas de divorce désormais fondé moins sur un aveu que sur un accord sur le principe du divorce. Le caractère définitif de l’acceptation du divorce entraîne par ailleurs un certain nombre de précautions pour s’assurer de la réalité du consentement des époux.
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 i.  Le formalisme simplifié de l’acceptation
 
@@ -3318,7 +3184,6 @@ Quels que soient sa forme – procès-verbal ou déclaration – et le moment o�
 (1) Alinéa 2 de l’article 1123 du code de procédure civile.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 # b. Le règlement du divorce
 
@@ -3343,7 +3208,6 @@ Ce délai de séparation doit être prouvé par le demandeur par tous moyens. La
 (1) Cour de cassation, deuxième chambre civile, 30 janvier 1980, n° 79-12.470. (2) Article 1126 du code de procédure civile.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 Si le divorce pour altération définitive du lien conjugal est demandé à titre reconventionnel dans le cadre d’une demande en divorce pour faute, le délai de deux ans n’est pas requis. En effet, lorsqu’un époux est assigné en divorce pour faute, la vie commune est difficilement supportable, et l’altération du lien conjugal ne fait pas de doute. Aussi, lorsqu’un époux forme une demande en divorce pour faute et que le défendeur forme une demande reconventionnelle en divorce pour altération définitive du lien conjugal, le juge examine d’abord la demande pour faute et, s’il la rejette, prononce le divorce pour altération définitive du lien conjugal.
 
@@ -3364,7 +3228,6 @@ Le groupe de travail mené par Mme Frédérique Agostini et M. Nicolas Molfessis
 (1) Divorces : une procédure à deux vitesses, Zakia Belmokhtar, Infostat Justice n° 117, mai 2012.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 Justice le 15 janvier 2018, que l’audience de conciliation, « qui n’a d’évidence plus de sens eu égard au nombre très limité des conciliations effectuées, retarde l’introduction de l’instance pour les époux. En outre, elle affecte fortement l’activité des greffes civils des juridictions qui ont à gérer un stock important d’ordonnances de non conciliation en attente de la délivrance de l’assignation ».
 
@@ -3385,7 +3248,6 @@ Il prévoit par ailleurs qu’un époux peut également introduire l’instance 
 L’article 252 prévoit les mentions devant figurer dans la demande introductive d’instance. Elle doit comporter, comme c’est déjà prévu aujourd’hui, une proposition de règlement des intérêts pécuniaires et patrimoniaux des époux, sous peine d’irrecevabilité. Elle doit en outre comporter – et c’est une nouveauté qui doit être soulignée – le rappel des dispositions relatives à :
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 - la médiation en matière familiale et à la procédure participative ;
 
@@ -3406,7 +3268,6 @@ En revanche, les articles 255, qui dresse la liste des mesures provisoires pouva
 - Le troisième paragraphe, relatif aux preuves, qui comprend les articles 259 à 259-3, n’est pas davantage modifié.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 Ainsi, la procédure de divorce contentieux commencera avec l’assignation en divorce, qui sera le seul acte de saisine du juge aux affaires familiales. S’en suivra la constitution d’avocat par le défendeur.
 
@@ -3431,7 +3292,6 @@ En supprimant la phase de conciliation et l’éventuel délai de réflexion qui
 - Les 7°, 8°, 9° et 10° du présent article tirent les conséquences de la suppression de la phase de conciliation, en procédant aux coordinations nécessaires aux articles 262-1, consacré aux conséquences du jugement de divorce sur les biens des époux, 311-20 (recueil du consentement des époux en cas de recours à l’assistance médicale à la procréation), 313 (présomption de paternité), 375-3 (assistance éducative) et 515-12 (protection des victimes de violences) du code civil.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 \2.  Favoriser le recours au divorce accepté
 
@@ -3452,7 +3312,6 @@ Le 4° de l’article 12 propose de compléter l’article 247-2 du code civil, 
 Le 5° de l’article 12 prévoit d’ajouter un article 247-3 qui crée une nouvelle passerelle entre les cas de divorce qui, à rebours de celle prévue à l’article 247-1, va dans le sens d’une « aggravation » du conflit. Il prévoit en effet qu’un des époux peut engager la procédure de divorce accepté sans que les autres voies procédurales (divorce pour altération définitive du lien conjugal ou divorce pour faute) ne lui soient fermées si l’autre époux n’accepte pas le principe de la rupture du mariage sans considération des faits à l’origine de celle-ci.
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 \4.  Revoir le délai du divorce pour altération définitive du lien conjugal
 
@@ -3475,7 +3334,6 @@ Sur proposition de ses rapporteurs, la commission des Lois du Sénat a supprimé
 - il ne serait pas pertinent de confier au juge de la mise en état la compétence de fixer les mesures provisoires régissant le fonctionnement du foyer jusqu’au prononcé du divorce ;
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 - le problème de lenteur de la procédure de divorce ne résulterait pas tant de la phase de conciliation que de l’insuffisance des moyens octroyés aux juridictions pour se prononcer dans des délais raisonnables.
 
@@ -3498,7 +3356,6 @@ Il est enfin procédé aux coordinations nécessaires afin de tirer les conséqu
 * *     *
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 Article 12 bis A (art. 238 du code civil) Réduction du délai de séparation requis pour constater la cessation de la vie
 
@@ -3529,7 +3386,6 @@ Adopté par la Commission avec modifications
 Issu d’un amendement de M. André Reichardt et plusieurs de ses collègues adopté en séance publique par le Sénat avec le soutien du Gouvernement et un avis de sagesse des rapporteurs, l’article 12 bis déjudiciarise la procédure de séparation de corps par consentement mutuel.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -3550,7 +3406,6 @@ La séparation de corps prend fin soit avec la reprise volontaire de la vie comm
 (1) Art. 299 du code civil. (2) Art. 296 du code civil. Par renvoi de l’article 298 du même code, « le tribunal de grande instance statuant en matière civile est seul compétent » pour prononcer une séparation de corps. (3) Art. 300 du code civil. (4) Art. 301 du code civil. (5) Art. 302 du code civil. (6) Art. 305 du code civil. (7) Art. 307 du code civil. (8) Art. 306 et 308 du code civil.
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 La séparation de corps présente un intérêt pour les croyants qui souhaitent respecter le précepte religieux d’indissolubilité du mariage (1). « La séparation de corps est une décision judiciaire opérant un relâchement du mariage qui autorise les époux à vivre séparément. Elle permettait la solution pratique aux mésententes entre époux, à défaut de divorce. Comme le lien du mariage lui-même n’est pas dissous, la doctrine du droit canon sur l’indissolubilité du mariage ne se trouvait pas atteinte. La séparation de corps est donc compatible avec la doctrine catholique et c’est pourquoi elle a été conservée dans notre droit comme étant ‘le divorce des catholiques’. (2) » Elle est cependant résiduelle aujourd’hui puisque, en 2015, la France a compté 977 séparations de corps et 566 conversions de celles-ci en divorces pour 123 102 divorces directs (3).
 
@@ -3569,7 +3424,6 @@ L’article 12 bis est issu d’un amendement de M. André Reichardt et plusieur
 Matthieu, chap. 19, verset 6). Il en va différemment des religions juive et musulmane qui admettent le principe du divorce. (2) Alain BENABENT, Droit de la famille, 9e édition, 1998, p. 328. (3) Les données statistiques publiées par le ministère de la justice indiquent par ailleurs que le taux de conversion des séparations de corps en divorce s’établit constamment, pour les années 2010 à 2015, entre 50 % et 60 %. On peut en déduire qu’un tiers à une moitié des mariages concernés par une séparation de corps soit voient une reprise volontaire de la vie commune, soit prennent fin au décès de l’un des conjoints (http://www.justice.gouv.fr/statistiques-10054/donnees-statistiques-10302/les-divorces-et-ruptures-dunion-25130.html). (4) Art. 229-1 à 229-4 du code civil. (5) Sauvegarde de justice, curatelle ou tutelle (chapitre II du titre XI du livre Ier du code civil). (6) Art. 229-2, 230 et 231 du code civil. (7) Sénat, séance du 9 octobre 2018 (n° 3).
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 ministre de la justice, Mme Nicole Belloubet, il « répond à un oubli, puisque les dispositions proposées auraient dû figurer d’emblée dans la loi de modernisation de la justice du XXIe siècle » (1).
 
@@ -3596,7 +3450,6 @@ La Commission a estimé que l’initiative du Sénat venait combler cette carenc
 (1) Ibid. (2) Comme pour le divorce, cette option resterait donc fermée aux époux si l’un d’eux bénéficie d’une mesure de protection ou en présence d’un enfant mineur sollicitant son audition par le juge.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 * *     *
 
@@ -3627,7 +3480,6 @@ Avec la déjudiciarisation de la procédure de divorce par consentement mutuel d
 1° Les nom, prénoms, profession, résidence, nationalité, date et lieu de naissance de chacun des époux, la date et le lieu de mariage, ainsi que les mêmes indications, le cas échéant, pour chacun de leurs enfants ; 2° Le nom, l’adresse professionnelle et la structure d’exercice professionnel des avocats qui assistent les époux ainsi que le barreau auquel ils sont inscrits ;
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 L’article 1175 du code civil exclut expressément que la signature de la convention de divorce par les époux puisse être recueillie par voie électronique : « Il est fait exception aux dispositions de l’article [1174 autorisant l’utilisation de la signature électronique] pour : 1° Les actes sous signature privée relatifs au droit de la famille et des successions ».
 
@@ -3648,7 +3500,6 @@ D’autre part, il est à craindre qu’une procédure entièrement virtuelle em
 3° L’accord des époux sur la rupture du mariage et sur ses effets dans les termes de la convention ; 4° Les modalités du règlement des effets du divorce, notamment s’il y a prestation compensatoire ; 5° L’état liquidatif du régime matrimonial, le cas échéant en la forme authentique devant notaire lorsque la liquidation porte sur des biens soumis à publicité foncière ; 6° La mention que l’enfant mineur a été informé par ses parents de son droit à être entendu par le juge et qu’il ne souhaite pas faire usage de cette faculté. (1)  En cohérence avec l’amendement adopté par le Sénat et devenu l’article 12 bis du projet de loi.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 Souhaitant parvenir à une solution de consensus qui respecte tant l’ambition de modernité qui préside au présent projet de loi, que la volonté de préserver les droits des personnes que nul membre du Parlement ou du Gouvernement ne saurait abdiquer, la Commission a adopté un amendement de la rapporteure permettant l’emploi de la signature électronique dans la procédure de divorce sans juge à la condition expresse que les parties soient présentes – accompagnées de leurs avocats – au moment de conclure. Cette rédaction, qui a obtenu le soutien du Gouvernement, concilie les avantages de la numérisation et la garantie du caractère libre et éclairé du consentement de chacun.
 
@@ -3677,7 +3528,6 @@ Le Sénat a codifié les dispositions inscrites à l’article 13 au sein du cod
 La Commission a adopté un amendement de votre rapporteure avec l’avis favorable du Gouvernement qui vise à inclure dans le champ de la procédure dématérialisée les oppositions aux ordonnances portant injonction de payer. Elle a par ailleurs rétabli, à l’initiative du Gouvernement et avec l’avis favorable de votre rapporteure, la possibilité offerte au tribunal de rejeter la demande d’une des parties en faveur de la tenue d’une audience.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 I.  L’ÉTAT DU DROIT
 
@@ -3700,7 +3550,6 @@ La Cour a en effet admis, en grande chambre, dans une affaire relative au non-ve
 (1) Après avoir rappelé que la publicité des débats judiciaires constitue un principe fondamental consacré par l’article 6§1, la Cour a en effet reconnu que « ni la lettre ni l’esprit de ce texte n’empêchent une personne d’y renoncer de son plein gré de manière expresse ou tacite, mais pareille renonciation doit être non équivoque et ne se heurter à aucun intérêt public important », CEDH, Håkansson et Sturesson contre Suède, 21 février 1990, n° 11855/85.
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 d’audience était conforme à l’article 6 §1 dans la mesure où les requérants avaient la possibilité de solliciter une audience, que la décision du juge refusant de tenir une audience était motivée et que les requérants avaient eu amplement l’occasion de présenter leur thèse par écrit et de répondre aux conclusions de la partie adverse (1).
 
@@ -3721,7 +3570,6 @@ Le Conseil d’État a précisé que la publicité des débats judiciaires est u
 (1) CEDH, Grande chambre, Vilho Eskelinen et autres contre Finlande, 19 avril 2007, n° 63235/00. (2) CEDH, Schuler-Zgraggen contre Suisse, 24 juin 1993, n° 14518/89. (3) CEDH, Pönkä c. Estonie, 8 novembre 2016, n° 64160/11. (4) Cour de cassation, deuxième chambre civile, 2 décembre 1965 : Bull. civ. 1965, II, n° 969. (5) Conseil d’État, Assemblée, 4 octobre 1974, Dame David, n° 88930, Lebon.
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 Pour l’ensemble des procédures civiles, les articles 22 et 433 du code de procédure civile affirment le principe de la publicité des débats, sauf dans les cas où la loi exige ou permet qu’ils aient lieu en chambre du conseil.
 
@@ -3742,7 +3590,6 @@ Cette procédure relative aux petits litiges transfrontaliers trouve désormais 
 (1) Au-delà de certaines matières spécifiquement mentionnées (matière gracieuse, prononcé d’une sanction personnelle contre un dirigeant de société, etc.), le juge peut en particulier décider que les débats auront lieu en chambre du conseil s’il doit résulter de leur publicité une atteinte à l’intimité de la vie privée ou si toutes les parties le demandent ou s’il survient des désordres de nature à troubler la sérénité de la justice. (2) Règlement (CE) du Parlement européen et du Conseil n° 861/2007 du 11 juillet 2007 instituant une procédure européenne de règlement des petits litiges modifié par le règlement (UE) 2015/2421 du Parlement européen et du Conseil du 16 décembre 2015. (3) Règlement (CE) UE n° 1896/2006 modifié par le règlement (UE) n° 2015/24214 du 16 décembre 2015.
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 créances, une passerelle entre la procédure d’injonction de payer et celle de règlement des petits litiges.
 
@@ -3757,7 +3604,6 @@ Une première exception au principe de comparution obligatoire des parties a con
 (1) Article 779 du code de procédure civile. (2) Voir notamment Cour de cassation, deuxième chambre civile, 23 septembre 2004, no 02-20.497. (3) Cour de cassation, chambre sociale, 8 novembre 1994, n° 91-41.134. (4) Article R. 713-4 du code de la consommation. (5) Article 1141 du code de procédure civile. (6) Article R. 142-20-2 du code de la sécurité sociale.
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 Introduit par le décret n° 2010-1165 du 1er octobre 2010, l’article 446-1 du code de procédure civile a étendu la possibilité de dispenser les parties de se présenter à l’audience. Il dispose en effet, en son second alinéa, que « lorsqu’une disposition particulière le prévoit, les parties peuvent être autorisées à formuler leurs prétentions et leurs moyens par écrit sans se présenter à l’audience. Le jugement rendu dans ces conditions est contradictoire. Néanmoins, le juge a toujours la faculté d’ordonner que les parties se présentent devant lui ».
 
@@ -3770,7 +3616,6 @@ II.  LA RÉFORME PROPOSÉE
 Afin d’adapter l’offre de justice à la demande des justiciables, il est proposé d’instaurer la possibilité de procédures sans audience dès lors que les parties en sont d’accord. En effet, il convient d’assouplir les règles qui veulent qu’aujourd’hui un tribunal ne peut statuer si le demandeur n’est pas présent ou représenté par un avocat même si la demande est très simple et que les pièces sont fournies au tribunal. (1) Article 861-1 du code de procédure civile. (2) Article 882 du même code. (3) Articles R. 1454-1 et R. 1454-19-2 du code du travail. (4) Articles R. 142-20-2, R. 143-10-1 et R. 143-26 du code de la sécurité sociale. (5) Article R. 121-9 du code des procédures civiles d’exécution. (6) Article 847-2 du code de procédure civile. (7) Article 861-2 du même code.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 La transformation numérique de la justice doit en outre permettre de renforcer l’efficacité de la justice en permettant au juge de traiter les litiges sans audience lorsque les parties choisissent de ne pas se déplacer au regard de l’enjeu du litige ou des contraintes matérielles que cela représente pour elles.
 
@@ -3793,7 +3638,6 @@ Il s’agit de permettre la mise en œuvre de l’engagement pris par le Présid
 (1) Article 779 du code de procédure civile. (2) Articles 446-1 et 847-1 du code de procédure civile.
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 PROPOSITIONS EN FAVEUR D’UN RÈGLEMENT DÉMATÉRIALISÉ
 
@@ -3816,7 +3660,6 @@ Sur proposition de ses rapporteurs, la commission des Lois du Sénat a adopté u
 Par ce même amendement, elle a prévu que la procédure sans audience ne pourrait être mise en œuvre qu’à l’initiative des parties et l’a complétée avec la comparution des parties à l’audience, si le juge l’estime nécessaire ou si l’une des parties le demande.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 Elle a enfin précisé que la procédure dématérialisée pour le règlement des litiges de faible montant serait soumise à l’accord exprès des parties et a supprimé la faculté offerte au tribunal de refuser une demande de retour à l’audience formulée de la part de l’une des parties.
 
@@ -3843,7 +3686,6 @@ Adopté par la Commission avec modifications
 Le présent article prévoit le traitement dématérialisé des injonctions de payer ainsi que la désignation d’une juridiction nationale à cet effet.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -3872,7 +3714,6 @@ Elle peut être employée, pour une créance civile ou commerciale, dans trois c
 - lorsque l’engagement résulte de l’acceptation ou du tirage d’une lettre de change, ou de la souscription d’un billet à ordre ou de l’endossement ou de l’aval de l’un ou l’autre de ces titres ; (1) Cette procédure est prévue par les articles 1405 à 1424 et 1425 du code de procédure civile et la procédure d’injonction de payer européenne par les articles 1424-1 à 1424-16 du même code.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 - si l’engagement résulte de l’acceptation de la cession de créances.
 
@@ -3893,7 +3734,6 @@ Toutefois, le nombre d’oppositions est assez faible. Seulement 18 000 oppositi
 (1) Article 1407 du code de procédure civile.
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 Parmi les décisions rendues sur opposition en 2017, 43 % environ ne statuent pas sur la demande (irrecevabilité, désistement, caducité et radiation). Sur les 57 % de décisions statuant sur les demandes, 18 % environ confirment totalement la décision rendue, 30 % l’infirment totalement et 52 % partiellement.
 
@@ -3912,7 +3752,6 @@ Selon le rapport remis en 2016 par la Commission européenne au Parlement europ�
 (1) Règlement n° 1896/2006 du Parlement européen et du Conseil du 12 décembre 2006 instituant une procédure européenne d’injonction de payer modifié par le règlement n° 2015/2421 du 16 décembre 2015. (2) Article L. 221-1 du code de l’organisation judiciaire. (3) Article L. 722-3-1 du code de commerce. (4) Rapport de la Commission au Parlement européen et au Conseil économique et social européen sur l’application du règlement (CE) n° 1896/2006 du Parlement européen et du Conseil instituant une procédure européenne d’injonction de payer.
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 LA PROCÉDURE D’INJONCTION DE PAYER EUROPÉENNE
 
@@ -3941,7 +3780,6 @@ Alors que ce contentieux est aujourd’hui éparpillé entre les tribunaux, l’
 (1) Cf. commentaire de l’article 13.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 afin de permettre une instruction rapide des procédures d’injonction de payer et d’unifier la jurisprudence en la matière.
 
@@ -3964,7 +3802,6 @@ Il précise également que les oppositions aux ordonnances portant injonction de
 Montaigne, novembre 2017. (2) Sur ce sujet, voir commentaire de l’article 13.
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 Il dispose enfin que les oppositions aux ordonnances portant injonction de payer autres que celles qui tendent à l’obtention de délais de paiement relèveront des juridictions matériellement et territorialement compétentes. Une contestation sur le droit du créancier justifie en effet que la procédure soit confiée à un juge proche des plaideurs.
 
@@ -3991,7 +3828,6 @@ Elle a ensuite précisé que les oppositions aux injonctions de payer sont form�
 Puis elle a indiqué que les oppositions aux ordonnances portant injonction de payer, lorsqu’elles tendent exclusivement à l’obtention de délais de paiement, sont traitées par le tribunal de grande instance spécialement désigné.
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 La Commission a enfin précisé que les oppositions aux ordonnances portant injonction de payer, autres que celles qui ont pour objet d’obtenir des délais de paiement, sont transmises par le greffe du tribunal de grande instance spécialement désigné aux tribunaux de grande instance territorialement compétents.
 
@@ -4026,7 +3862,6 @@ Le référé en la forme présente la particularité d’être une procédure au
 (1) À la différence des ordonnances de référé.
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 Alors que le législateur a multiplié les références à cette procédure, qui figure aujourd’hui dans treize codes (1) et six lois, sous des dénominations diverses, le pouvoir réglementaire a voulu mettre un terme aux confusions et aux difficultés qu’elle pouvait susciter en jurisprudence. Le décret n° 2011-1043 du 1er septembre 2011 a donc inséré dans le code de procédure civile, à la fin de la présentation de la procédure de référé, un article 492-1 qui précise le régime juridique du référé en la forme (2).
 
@@ -4041,7 +3876,6 @@ La procédure peut par ailleurs varier selon les cas. Tantôt seule la saisine d
 (1) Dont le code civil, le code du travail, le code des assurances, le code de commerce, le code monétaire et financier et le code de la construction et de l’habilitation. (2) Ce texte peut toutefois être écarté par des dispositions spéciales contraires, ce qui assez fréquent en pratique. (3) La procédure en la forme des référés est introduite par assignation à l’audience habituelle. Si le cas requiert célérité, il est possible de demander à être autorisé à assigner d’heure à heure même les jours fériés ou chômés. La procédure est contradictoire et le juge doit s’assurer qu’il s’est écoulé un temps suffisant entre l’assignation et l’audience pour que le défendeur ait pu préparer sa défense. L’appel est ouvert en principe dans les quinze jours de la signification de l’ordonnance.
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 Les cas dans lesquels cette procédure est prévue sont en outre très nombreux. Il en va ainsi, à titre d’exemple, en matière d’autorisation de l’appel d’une décision ordonnant une expertise ou un sursis à statuer, de demande de relevé de forclusion en cas d’expiration d’un délai de recours, de saisine du juge aux affaires familiales ou du juge d’appui en matière d’arbitrage ou encore de désignation d’un expert pour évaluer les droits sociaux ou pour présenter un rapport sur une ou plusieurs opérations de gestion dans les sociétés anonymes.
 
@@ -4064,7 +3898,6 @@ Quant à son objet, le ministère de la Justice a précisé à votre rapporteure
 Agostini et M. Nicolas Molfessis, janvier 2018.
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 - la première consisterait en un simple changement de dénomination, par l’harmonisation de l’appellation des procédures en la forme des référés et autres sous l’appellation unique d’« ordonnances au fond » ;
 
@@ -4093,7 +3926,6 @@ Le présent article prévoit plusieurs mesures destinées à faciliter le recour
 L’habilitation familiale est une mesure de protection juridique des majeurs vulnérables qui n’a pas été modifiée depuis sa création par l’ordonnance n° 2015-1288 du 15 octobre 2015 portant simplification et modernisation du droit des personnes et de la famille, prise en application de la loi n° 2015-177 du
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 16 février 2015 relative à la modernisation et à la simplification du droit et des procédures dans les domaines de la justice et des affaires intérieures.
 
@@ -4116,7 +3948,6 @@ L’habilitation familiale rencontre un succès croissant auprès des familles :
 (1) Descendant, ascendant, frère ou sœur, époux, concubin ou partenaire de Pacs. (2) Les conditions relatives à la personne à protéger sont identiques à celles en cas de mise sous tutelle : il faut que le majeur soit atteint d’une altération de ses facultés mentales ou corporelles suffisamment grave pour justifier une mesure de représentation. L’état doit être attesté par un certificat médical circonstancié.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 La durée de l’habilitation est fixée très majoritairement, dans plus de 90 % des cas, à 10 ans. Le juge des tutelles rejette rarement – à hauteur de 3 % – les demandes.
 
@@ -4139,7 +3970,6 @@ Si les règles relatives à l’étendue des pouvoirs ne sont pas respectées, l
 Outre le décès et l’arrivée du terme, des causes spécifiques sont prévues pour l’extinction de l’habilitation, qui peut prendre fin par le placement de l’intéressé sous sauvegarde de justice, sous curatelle ou sous tutelle ou en cas de jugement de mainlevée passée en force de juge jugée prononcé par le juge à la demande de l’un des proches ou du procureur de la République.
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 I.  LA SAISINE DU JUGE
 
@@ -4166,7 +3996,6 @@ Cette définition, qui résulte de l’emprunt fait par l’ordonnance de 2015 a
 (1) Articles 217 et 219 du code civil.
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 facultés mentales ou corporelles de nature à empêcher l’expression de leur volonté.
 
@@ -4195,7 +4024,6 @@ S’inscrivant dans la logique de la proposition du Défenseur des droits, M. Ja
 (1) 113e Congrès des notaires, septembre 2017. (2) Protection juridique des majeurs vulnérables, Défenseur des droits, septembre 2016, proposition n° 20.
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 ayant besoin d’une assistance temporaire dans la gestion de leur patrimoine », l’article 16 ouvre l’habilitation familiale aux hypothèses d’assistance, qui se matérialise par l’apposition de la signature de la personne habilitée au côté de celle du majeur protégé lors de la conclusion d’actes écrits.
 
@@ -4216,7 +4044,6 @@ Le 8° de l’article 16 complète enfin l’article 494-9 du code civil, relati
 (1) L’article 467 du code civil dispose que « la personne en curatelle ne peut, sans l’assistance du curateur, faire aucun acte qui, en cas de tutelle, requerrait une autorisation du juge ou du conseil de famille. Lors de la conclusion d’un acte écrit, l’assistance du curateur se manifeste par l’apposition de sa signature à côté de celle de la personne protégée. À peine de nullité, toute signification faite à cette dernière l’est également au curateur ».
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 IV.  LES PASSERELLES AVEC LES MESURES DE PROTECTION JUDICIAIRE
 
@@ -4235,7 +4062,6 @@ Certains juges de tutelle, de première instance et d’appel, ont fait applicat
 (1) La loi n° 2015-177 du 16 février 2015 a habilité le gouvernement à « aménager le droit de la protection juridique des majeurs, en prévoyant un dispositif d’habilitation par justice au bénéfice des ascendants, descendants, frères et sœurs, partenaire d’un pacte civil de solidarité ou concubin, au sens de l’article 515-8 du code civil, d’un majeur hors d’état de manifester sa volonté, permettant de le représenter ou de passer certains actes en son nom sans qu’il soit besoin de prononcer une mesure de protection judiciaire ». (2) En application des articles 217 et 219 du code civil, l’un des époux peut se faire habiliter en justice, d’une manière générale ou pour certains actes particuliers, à représenter l’autre époux, hors d’état de manifester sa volonté.
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 d’une requête aux fins d’ouverture d’une mesure de protection judiciaire, à ouvrir une mesure d’habilitation familiale » (1).
 
@@ -4254,7 +4080,6 @@ Le 3° de l’article 16 complète l’article 494-3 du code civil, relatif aux 
 [^5]: 5 avril 2018.
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 # b. Vers une mesure de protection judiciaire
 
@@ -4271,7 +4096,6 @@ Suivant l’avis favorable de votre rapporteure, la Commission a par ailleurs ad
 * *     *
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 Article 17 (art. 486, 503, 511 à 513, 513-1 [nouveau] et 514 du code civil) Réforme des modalités d’inventaire et de contrôle des comptes de gestion des
 
@@ -4302,7 +4126,6 @@ Suivant l’avis favorable de la rapporteure, la Commission a adopté plusieurs 
 - la clarification des règles relatives au contrôle des comptes de gestion des mineurs sous tutelle ;
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 - le rétablissement, pour la vérification des comptes de gestion du majeur protégé, du contrôle interne en cas de désignation de plusieurs personnes pour exercer la mesure ;
 
@@ -4341,7 +4164,6 @@ A.  L’ÉTAT DU DROIT
 Aux termes de l’article 503 du code civil, le tuteur ou le curateur désigné dans le cadre d’une mesure de curatelle renforcée – d’un mineur ou d’un majeur – doit faire procéder, dans les trois mois de l’ouverture de la tutelle, à un inventaire qu’il transmet au juge des tutelles.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 Les mandataires professionnels doivent en outre formaliser, au début de la mesure, deux documents : le budget prévisionnel de la personne protégée et le document individuel de protection du majeur.
 
@@ -4362,7 +4184,6 @@ La Cour des comptes concluait que « seul le recours à un commissaire-priseur o
 (1) Cour des comptes, La protection juridique des majeurs, septembre 2016.
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 EXTRAIT DU RAPPORT DE LA COUR DES COMPTES SUR LA PROTECTION
 
@@ -4391,7 +4212,6 @@ Mais cette disposition n’apporte pas toujours une réponse adaptée et est rar
 (1) L’évolution de la protection juridique des personnes : reconnaître, soutenir et protéger les personnes les plus vulnérables, rapport de la mission interministérielle dirigée par Mme Anne Caron Déglise, La Documentation française, octobre 2018.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 B.  LE DISPOSITIF PROPOSÉ
 
@@ -4420,7 +4240,6 @@ En séance publique, le Gouvernement a déposé un amendement qui précisait le 
 Suivant l’avis favorable de la rapporteure, la Commission a adopté plusieurs amendements proposés par le Gouvernement qui prévoient :
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 - la possibilité, pour le juge, de désigner, dès l’ouverture de la mesure de protection, un commissaire-priseur judiciaire pour qu’il procède à l’inventaire des biens meubles et des espèces de la personne protégée ;
 
@@ -4445,7 +4264,6 @@ L’article 514 du code civil prévoit par ailleurs que, lorsque sa mission pren
 (1) Cour de cassation, première chambre civile, 13 décembre 1994, n° 93-13.826.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 Dans les trois mois qui suivent la fin de sa mission, le tuteur remet, en outre, une copie des cinq derniers comptes de gestion à la personne devenue capable si elle n’en a pas déjà été destinataire ou à la personne nouvellement chargée de la mesure de gestion ou aux héritiers de la personne protégée. Le tuteur remet enfin à ces personnes les pièces nécessaires pour continuer la gestion ou assurer la liquidation de la succession, ainsi que l’inventaire initial et les actualisations auxquelles il a donné lieu.
 
@@ -4466,7 +4284,6 @@ L’article 1254-1 du code de procédure civile lui permet d’être assisté pa
 (1) Cour de cassation, première chambre civile, 7 octobre 2015, n° 14-23.955.
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 Dans l’hypothèse où le directeur des services de greffe judiciaires refuse d’approuver le compte, le juge des tutelles doit statuer sur la conformité du compte, à la lumière d’un rapport du directeur des services de greffe judiciaires dressant les difficultés rencontrées.
 
@@ -4499,7 +4316,6 @@ Parmi les manquements les plus fréquemment relevés peuvent être cités :
 - dans certains dossiers, qui concernent plus particulièrement des patrimoines importants (placements mobiliers nombreux et/ou propriétés immobilières), une défaillance du mandataire qui s’est retrouvé en incapacité de gérer en raison de la complexité de la situation financière.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 Ces défaillances résultent notamment du manque de moyens humains consacrés à cette mission.
 
@@ -4522,7 +4338,6 @@ B.  LE DISPOSITIF PROPOSÉ
 Afin de « décharger complètement les directeurs des services de greffe judiciaires et les juges des tutelles de cette charge de travail chronophage » (2) et de remédier aux défauts du contrôle des comptes de gestion des mesures de (1) Protection juridique des majeurs vulnérables, Défenseur des droits, septembre 2016. (2) Exposé des motifs du projet de loi.
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 protection, les paragraphes I, III et IV à VII de l’article 17 du projet de loi proposent d’en revoir en profondeur les modalités.
 
@@ -4545,7 +4360,6 @@ Par dérogation à ce contrôle interne à la mesure de protection, lorsque l’
 En l’absence de désignation d’un subrogé tuteur, d’un co-tuteur ou d’un conseil de famille, le juge pourrait également faire application de cette procédure externe de contrôle des comptes de gestion par la désignation d’une personne qualifiée. Ainsi, dans cette hypothèse, le juge devrait statuer sur les modalités de contrôle des comptes (dispense de contrôle, d’établissement de comptes ou contrôle par un tiers extérieur) dès la réception de l’inventaire et du budget prévisionnel.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 Le V de l’article 17 du projet de loi réécrit également l’article 513 du code civil pour étendre aux mandataires judiciaires à la protection des majeurs la possibilité, aujourd’hui réservée aux mandataires familiaux, d’être dispensé, par le juge, de soumettre à approbation leurs comptes de gestion, compte tenu de la modicité des revenus ou du patrimoine de la personne protégée.
 
@@ -4566,7 +4380,6 @@ Ce dispositif retient tout d’abord le principe proposé par le Gouvernement d�
 (1) Rapport n° 11 fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d’administration générale sur le projet de loi de programmation 2018-2022 et de réforme pour la justice et sur le projet de loi organique relatif au renforcement de l’organisation des juridictions, par MM. François-Noël Buffet et Yves Détraigne, déposé le 3 octobre 2018.
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 pour les personnes chargées d’établir les comptes (lorsque plusieurs personnes sont en charge de la tutelle) de les approuver, compte tenu du risque de manque d’impartialité.
 
@@ -4593,7 +4406,6 @@ Suivant l’avis favorable de la rapporteure, la Commission a adopté plusieurs 
 * *     *
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 Article 18 (art. 373-2, 373-2-6 et 373-2-10 du code civil) Renforcement de l’exécution des décisions du juge aux affaires familiales en
 
@@ -4624,7 +4436,6 @@ Cet article a été modifié par un amendement adopté lors de l’examen en com
 Lors de l’examen en séance, un amendement présenté par Mme Muriel Jourda (groupe Les Républicains) ayant recueilli un avis de sagesse de la commission et un avis défavorable du Gouvernement a été adopté afin de rétablir la possibilité de saisir le procureur de la République pour requérir le concours de la force publique, uniquement après l’échec de toute démarche préalablement engagée par l’un des parents auprès d’un officier de police judiciaire. Le Gouvernement a présenté un amendement, rejeté par le Sénat, tendant à rétablir la version initiale de l’article.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 # Modifications apportées par la Commission
 
@@ -4645,7 +4456,6 @@ Dans le cadre de cette expérimentation, les décisions fixant les modalités de
 (1) Sauf dans l’hypothèse où des violences ont été commises par l’un des parents sur l’autre parent ou sur l’enfant, conformément à l’article 6 de la loi n° 2016-1547 du 18 novembre 2016. (2) Il en est de même pour les stipulations d’une convention de partage de l’autorité parentale homologuée par le juge aux affaires familiales.
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 - l’absence de recours à la médiation est justifiée par un motif légitime ;
 
@@ -4670,7 +4480,6 @@ Le présent article complète l’article 373-2-10 afin de laisser la faculté a
 (1) Article 34-1 de la loi n° 95-125 du 8 février 1995 relative à l’organisation des juridictions et à la procédure civile, pénale et administrative. (2) Article 375-3 du code civil résultant de la loi n° 2017-258 du 28 février 2017 relative à la sécurité publique.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 familial dans le but d’appliquer de façon consensuelle la décision définitive rendue par le juge sur les modalités d’exercice de l’autorité parentale.
 
@@ -4693,7 +4502,6 @@ Le recours à la force publique demeure une simple faculté laissée à l’appr
 (1) Cette nouvelle amende civile en matière d’exercice de l’autorité parentale s’ajoute aux autres amendes civiles plafonnées à 10 000 euros prévues par le code de procédure civile telle que celle réprimant les recours dilatoires ou abusifs (article 32-1) ou celle sanctionnant le non-respect de l’obligation d’apporter son concours à la justice en vue de la manifestation de la vérité (article 10 du code civil).
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 familiales ou du parent dont les droits ne sont pas respectés. Son existence revêt une dimension dissuasive susceptible de renforcer l’effectivité des décisions relatives au partage de l’autorité parentale, sans qu’il soit par ailleurs nécessaire d’actionner in fine ce mécanisme, dont il convient de circonscrire l’utilisation aux cas les plus graves et pour lesquels la mise en œuvre de l’ensemble des dispositions précitées n’aura été suivie d’aucun effet.
 
@@ -4716,7 +4524,6 @@ Des précisions ont également été apportées afin de clarifier le régime app
 (1) Contre l’avis du Gouvernement qui a déposé un amendement, rejeté par le Sénat, visant à rétablir la version initiale de l’article 18. (2) Il peut également s’agir d’exécuter les stipulations d’une convention homologuée ou les stipulations d’une convention de divorce par consentement mutuel déterminant les modalités d’exercice de l’autorité parentale.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 * *     *
 
@@ -4749,7 +4556,6 @@ L’article 373-2-9 du code civil permet au juge aux affaires familiales de dét
 Ainsi, la résidence de l’enfant peut être fixée en alternance au domicile de chacun des parents, ou au domicile de l’un d’eux. Le juge peut également ordonner, à titre provisoire puis définitif, la résidence alternée ou au domicile de l’un des parents, en cas de désaccord entre ces derniers. Les modalités de droit de visite du parent qui n’héberge pas son enfant sont précisées dans un cadre adapté à la protection de la sécurité de l’enfant et au respect de ses intérêts.
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 Dans le cadre des mesures provisoires susceptibles d’être prononcées au cours de la procédure de divorce, l’article 255 autorise le juge à statuer sur les modalités de la résidence séparée des époux. Il peut également attribuer à l’un d’eux la jouissance du logement du ménage ou partager entre eux cette jouissance, en précisant son caractère gratuit ou en déterminant le montant d’une indemnité d’occupation dont s’acquitte le conjoint qui occupe le domicile.
 
@@ -4768,7 +4574,6 @@ Il convient cependant de constater que, hormis les cas avérés de violences con
 (1) Créé par la loi n° 2010-769 du 9 juillet 2010 relative aux violences faites spécifiquement aux femmes, aux violences au sein des couples et aux incidences de ces dernières sur les enfants. (2) Sauf circonstances particulières, la jouissance de ce logement est attribuée au conjoint qui n’est pas l’auteur des violences. (3) Elles peuvent être prolongées au-delà si, durant ce délai, une requête en divorce ou en séparation de corps a été déposée.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 \2.  Le dispositif proposé par le Sénat
 
@@ -4791,7 +4596,6 @@ L’amendement précise également qu’il n’appartient pas au juge aux affair
 (1) Lorsque le bien est détenu en indivision par les parents, la mesure peut être prorogée au-delà de six mois, à la demande de l’un ou l’autre des parents.
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 CHAPITRE III Concilier la publicité des décisions de justice
 
@@ -4824,7 +4628,6 @@ Le Sénat a substantiellement modifié ces conditions, en particulier en substit
 À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a remanié la rédaction de cet article, en rétablissant notamment une obligation d’occultation préalable, de principe pour les nom et prénoms des parties et des tiers et possible, en cas de risque sur la sécurité ou la vie privée, pour les autres éléments susceptibles d’identifier ces personnes et ceux susceptibles de se rapporter aux magistrats et personnels de greffe.
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 \1.  L’état du droit
 
@@ -4839,7 +4642,6 @@ La loi n° 2018-493 du 20 juin 2018 relative à la protection des données perso
 (1) « Toute personne a droit à ce que sa cause soit entendue équitablement, publiquement et dans un délai raisonnable, par un tribunal indépendant et impartial, établi par la loi (…). Le jugement doit être rendu publiquement, mais l’accès de la salle d’audience peut être interdit à la presse et au public pendant la totalité ou une partie du procès dans l’intérêt de la moralité, de l’ordre public ou de la sécurité nationale dans une société démocratique, lorsque les intérêts des mineurs ou la protection de la vie privée des parties au procès l’exigent, ou (…) lorsque dans des circonstances spéciales la publicité serait de nature à porter atteinte aux intérêts de la justice ». (2) CE, 4 octobre 1974, Dame David. (3) Articles L. 321-1 à L. 326-1 du code des relations entre le public et l’administration. (4) Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE.
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 - elle a étendu la liste des personnes habilitées à procéder au traitement de données pénales, à des fins autres que la prévention et la répression d’infractions pénales, aux réutilisateurs des informations publiques figurant dans les décisions de justice sous réserve que les traitements mis en œuvre n’aient ni pour objet ni pour effet de permettre la réidentification des personnes concernées (1) ;
 
@@ -4864,7 +4666,6 @@ Sur la forme, il est procédé à une clarification des règles applicables dont
 (1) 5° de l’article 9 de la loi n° 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés. (2) 10° du II de l’article 8 de la même loi. (3) Mission d’étude et de préfiguration sur l’ouverture au public des décisions de justice, L’open data des décisions de justice, novembre 2017.
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 Sur le fond, il est prévu que les décisions seront « mises à la disposition du public à titre gratuit sous forme électronique, dans des conditions de nature à garantir leur authenticité », sous réserve d’occulter « les éléments permettant d’identifier les personnes physiques mentionnées dans la décision (…) si leur divulgation est de nature à porter atteinte à la sécurité ou au respect de la vie privée de ces personnes ou de leur entourage ». Pourront donc être occultés non seulement les noms des parties et des tiers mais aussi ceux des magistrats et des personnels de justice mentionnés dans le jugement.
 
@@ -4885,7 +4686,6 @@ S’inspirant des dispositions qu’elle avait adoptées lors de la discussion, 
 (1) En l’état du droit, les jugements ne sont pas prononcés publiquement en matière gracieuse – lorsque le juge intervient dans une affaire qui n’est pas un litige, en particulier pour contrôler une situation ou un acte – et dans celles relatives à l’état et à la capacité des personnes déterminées par décret. Pour les mêmes matières, les débats peuvent se tenir en chambre du conseil ainsi que dans les cas décidés par le juge « s’il doit résulter de leur publicité une atteinte à l’intimité de la vie privée, ou si toutes les personnes le demandent, ou s’il survient des désordres de nature à troubler la sérénité de la justice ».
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 prévention de « tout risque de ré-identification des magistrats et des fonctionnaires de greffe, des parties et de leur entourage et de toutes les personnes citées dans la décision, de même que tout risque d’atteinte à la liberté d’appréciation des magistrats et à l’impartialité des juridictions ».
 
@@ -4908,7 +4708,6 @@ Sur le plan formel, les dispositions relatives à la publicité des décisions d
 Sur le fond, la Commission est revenue sur l’obligation générale posée par le Sénat, qui aurait eu pour effet d’empêcher l’open data des décisions de justice en imposant d’effacer des parties entières des décisions avant leur diffusion au public. Elle a remplacé cette obligation par une exigence d’occultation préalable :
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 - systématique s’agissant des nom et prénom des tiers et parties, personnes physiques, mentionnés dans la décision ;
 
@@ -4931,7 +4730,6 @@ Supprimé par la Commission
 Le présent article vise à étendre le corps électoral des tribunaux de commerce aux agriculteurs et professionnels indépendants. Il porte également à cinq mandats consécutifs le nombre maximal de mandats qu’un juge consulaire peut accomplir.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -4958,7 +4756,6 @@ L’article 723-4 fixe l’ensemble des conditions d’éligibilité aux fonctio
 (1) La durée du premier mandat s’élève à deux ans. Les mandats suivants ont une durée de quatre ans.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 \2.  Le dispositif proposé par le Sénat
 
@@ -4977,7 +4774,6 @@ La Commission a adopté un amendement présenté par le Gouvernement tendant à 
 * *     *
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 Article 19 ter (art. 234-1, 611-2, 611-2-1 [abrogé], 611-3, 611-4, 611-5, 621-2, 640-5, 662-3, 662-6, 713-6, 713-7,
 
@@ -5004,7 +4800,6 @@ Cet article a été introduit par un amendement présenté par les rapporteurs e
 À l’initiative du Gouvernement, la Commission a adopté un amendement tendant à supprimer cet article.
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 \1.  L’état du droit
 
@@ -5023,7 +4818,6 @@ Cet article ouvre le champ de compétence des juridictions consulaires délimit�
 (1) Il peut s’agir par exemple d’associations, de fondations ou de coopératives. (2) L’extension du corps électoral aux personnes morales non commerçantes n’est pas envisagée en raison de l’inexistence de registre permettant de disposer d’une liste exhaustive de celles-ci.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 Cette unification du contentieux au sein des tribunaux de commerce, renommés tribunaux des affaires économiques (1), est présentée comme une mesure de simplification permettant au tribunal de grande instance de se recentrer sur son activité civile et de bénéficier de l’expertise économique qui caractérise de longue date des juridictions consulaires dont la nouvelle dénomination consacre expressément leur rôle de « tribunal des entreprises ».
 
@@ -5042,7 +4836,6 @@ Les rapporteurs du Sénat font état de nombreux dysfonctionnements organisation
 (1) Cette nouvelle dénomination induit la modification formelle de plus d’une soixantaine d’articles du code de commerce. À cette fin, un amendement de coordination a été adopté en séance publique au Sénat. (2) Rapport d’information de M. Richard Ferrand sur l’application de la loi n° 2015-990 pour la croissance, l’activité et l’égalité des chances, 15 février 2017, p.194. (3) http://www.outre-mer.gouv.fr/intervention-lors-de-lassemblee-generale-de-la-fedom
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 \3.  La position de la Commission
 
@@ -5075,7 +4868,6 @@ L’article L. 145-56 du code de commerce prévoit que les règles de compétenc
 (1) Cet article codifie l’article 29 du décret n° 53-960 du 30 septembre 1953 réglant les rapports entre bailleurs et locataires en ce qui concerne le renouvellement des baux à loyer d’immeubles ou de locaux à usage commercial, industriel ou artisanal.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 La jurisprudence de la Cour de cassation (1) confirme la compétence exclusive du TGI en matière de litiges relatifs aux baux commerciaux, à l’exception de ceux concernant le prix du bail (2). La compétence du TGI sur ces contentieux revêt une dimension historique consacrant le juge civil comme détenant une compétence générale pour connaître des litiges immobiliers, dans la mesure où le bailleur peut ne pas être un commerçant ou une société commerciale.
 
@@ -5098,7 +4890,6 @@ La Commission a adopté deux amendements présentés par le Gouvernement et M. U
 (1) Cour de cassation, 3è chambre civile, 9 mai 2012. (2) Article R. 211-4 du code de commerce.
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 * *     *
 
@@ -5133,7 +4924,6 @@ L’article 54 de la loi n° 71-1130 du 31 décembre 1971 portant réforme de ce
 À ce titre, seules les personnes exerçant une profession juridique réglementée (avocats, notaires, huissiers de justice, commissaires-priseurs judiciaires, administrateurs judiciaires, mandataires-liquidateurs), les organismes chargés d’une mission de service public et l’ensemble des organismes agréés (associations, fondations, syndicats…) peuvent ainsi effectuer des consultations juridiques pour autrui, à titre habituel et rémunéré.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 Si l’article 54 identifie l’ensemble des personnes autorisées à réaliser une consultation juridique, il ne contient aucune disposition explicitant cette notion dont la définition résulte d’une réponse ministérielle du 8 juin 1992 que rappelle la jurisprudence de la Cour de cassation (1) : « la consultation est une prestation intellectuelle personnalisée qui tend à fournir un avis concourant par les éléments qu’il apporte à la prise de décision du bénéficiaire de la consultation et donc distincte de l’information à caractère documentaire qui consiste à renseigner un interlocuteur sur l’état du droit ou de la jurisprudence relativement à un problème donné ».
 
@@ -5152,7 +4942,6 @@ La Commission a adopté deux amendements présentés par le Gouvernement et la r
 (1) Cour de cassation, 1ère chambre civile, 15 novembre 2010.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 Article 20 (art. 5 de la loi n° 2016-1547 du 18 novembre 2016) Allongement de la durée de l’expérimentation de la médiation préalable
 
@@ -5183,7 +4972,6 @@ Les arrêtés du 2 mars et du 6 mars 2018 déterminent les collectivités territ
 1983 portant droits et obligations des fonctionnaires à l’encontre d’actes relatifs à leur situation personnelle et les requêtes relatives aux prestations, allocations ou droits attribués au titre de l’aide ou de l’action sociale, du logement ou en faveur des travailleurs privés d’emploi.
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 \2.  Le dispositif adopté par le Sénat
 
@@ -5218,7 +5006,6 @@ L’article 50 de la loi n° 2011-672 du 16 juin 2011 relative à l’immigratio
 Lors de l’examen en commission, cet article a été modifié par un amendement présenté par le rapporteur M. Yves Détraigne (groupe UC) précisant que c’est uniquement à la demande des magistrats honoraires que ces derniers pourront être désignés par les chefs de juridiction afin d’exercer des fonctions d’aide à la décision au profit de magistrats en exercice.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 # Modifications apportées par la Commission
 
@@ -5241,7 +5028,6 @@ Inspiré des mesures applicables aux magistrats honoraires de l’ordre judiciai
 publique de l’État.
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 déontologique et étend aux cours administratives d’appel la possibilité de désigner des magistrats honoraires.
 
@@ -5260,7 +5046,6 @@ Sur le modèle des obligations statutaires et déontologiques applicables aux ma
 (1)  Articles 41-25 à 41-32 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 Parallèlement aux règles relatives au cumul d’activités ainsi qu’au régime de sanctions disciplinaires, le nouvel article 222-2-2 prévoit une limite d’âge fixée à 75 ans. Le nouvel article 222-2-3 relatif aux fonctions d’aide à la décision susceptibles d’être confiées à des magistrats honoraires encadre également le cumul d’activités et précise que ces derniers sont tenus au secret professionnel. La limite d’âge de 75 ans est également applicable.
 
@@ -5291,7 +5076,6 @@ Le présent article vise à créer une fonction de juriste assistant confiée à
 (1) Cet amendement modifie l’article 732-1 du CESEDA.
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -5316,7 +5100,6 @@ Les juridictions administratives ont aujourd’hui principalement recours à tro
 (1) Articles 122-2 et 227-1 du code de justice administrative.
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 Ces personnels exercent un ensemble de tâches notamment documentaires et procédurales, dont la délimitation s’avère relativement imprécise et différente selon l’organisation du travail propre à chaque juridiction.
 
@@ -5345,7 +5128,6 @@ Introduit par la Commission
 Le présent article vise à assouplir les conditions de mobilité administrative des conseillers des tribunaux administratifs et cours administratives d’appel en élargissant les fonctions qu’ils sont susceptibles d’exercer au sein d’administrations déconcentrées ou territoriales situées dans le ressort de leur juridiction.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 # Modifications apportées par la Commission
 
@@ -5372,7 +5154,6 @@ Adopté à l’initiative de votre rapporteure, cet article ne maintient l’int
 (1) Néanmoins, un représentant français au Parlement européen peut être nommé membre d’un tribunal administratif ou d’une cour administrative d’appel à l’issue de son mandat.
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 Cette évolution permet d’atteindre un point d’équilibre entre le nécessaire maintien d’un régime d’incompatibilités professionnelles et le besoin légitime d’assouplir les conditions de mobilité des magistrats administratifs.
 
@@ -5401,7 +5182,6 @@ L’article 45 de la loi organique n° 2016-1090 du 8 août 2016 relative aux ga
 L’article 233-7 du code de justice administrative prévoit que les magistrats des tribunaux administratifs et des cours administratives d’appel peuvent être maintenus en activité, sur leur demande, lorsqu’ils ont atteint la limite d’âge, soit 67 ans selon l’article 1er de la loi n° 84-834 du 13 septembre 1984 relative à la limite d’âge dans la fonction publique et le secteur public. Le maintien en activité est donc de droit.
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 L’article 1er de la loi n° 86-1304 du 23 décembre 1986 relative à la limite d’âge et aux modalités de recrutement de certains fonctionnaires civils de l’État prévoit une disposition identique pour les membres du Conseil d’État.
 
@@ -5428,7 +5208,6 @@ La Commission a adopté cet article modifié par deux amendements rédactionnels
 (1) Article 1er de la loi n° 86-1304 du 23 décembre 1986 relative à la limite d’âge et aux modalités de recrutement de certains fonctionnaires civils de l’État. (2) Pour les magistrats du parquet, le CSM ne donne qu’un simple avis.
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 CHAPITRE II Renforcer l’efficacité de la justice administrative
 
@@ -5459,7 +5238,6 @@ L’article 62 de la loi n° 2016-483 du 20 avril 2016 relative à la déontolog
 (1) Articles 551-1 à 551-12. (2) Articles 551-13 à 551-24. (3) CE 19 mars 1997, SA Entreprise générale des terrassements et de travaux publics et autres, n° 163293.
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 administrative. L’alinéa 3 de l’article 511-2 prévoit désormais que, lorsque la nature de l’affaire le justifie, le président de juridiction peut décider qu’elle sera jugée par une formation composée de trois juges des référés, sans préjudice du renvoi de l’affaire à une autre formation de jugement dans les conditions de droit commun.
 
@@ -5492,7 +5270,6 @@ Adopté par la Commission avec modifications
 Le présent article vise à renforcer l’effectivité des décisions prononcées par la juridiction administrative. Il permet notamment au juge de prescrire d’office des mesures d’exécution qu’il peut au besoin définir lui-même, de déterminer un délai dans lequel ces mesures doivent être exécutées et d’assortir d’office ses décisions d’une astreinte.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 Le présent article renforce également les pouvoirs dévolus à la commission du contentieux du stationnement payant.
 
@@ -5519,7 +5296,6 @@ Les articles 911-4 et 911-5 précisent les pouvoirs de la juridiction administra
 L’article 911-4 prévoit qu’en cas d’inexécution du jugement, la partie intéressée peut demander au tribunal administratif ou à la cour administrative d’appel d’en assurer l’exécution. Si le jugement dont l’exécution est demandée n’a pas défini les mesures d’exécution, la juridiction saisie procède à cette définition. Elle peut également déterminer un délai d’exécution et prononcer une astreinte. L’article 911-5 prévoit des dispositions similaires relatives au Conseil d’État qui bénéficie au surplus d’un pouvoir de prescription d’office d’une astreinte.
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 # b. La commission du contentieux du stationnement payant (CCSP)
 
@@ -5538,7 +5314,6 @@ Ces modifications tendent à renforcer l’effectivité des décisions prononcé
 (1) Prévue par la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles, l’organisation et les missions de la CCSP ont été précisées par les ordonnances n° 2015-45 du 23 janvier 2015 et n° 2015-401 du 9 avril 2015, et par le décret n° 2015-646 du 10 juin 2015. (2) CE, 29 juin 2001, Vassilikiotis, n° 213229.
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 Les articles 911-4 et 911-5 font l’objet d’une nouvelle rédaction, dans un souci de simplification et de cohérence rédactionnelle.
 
@@ -5567,7 +5342,6 @@ Introduit par la Commission
 Le présent article prévoit le caractère suspensif du recours devant la juridiction administrative dirigé contre une ordonnance exigeant la communication d’une pièce couverte par le secret des affaires.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -5586,7 +5360,6 @@ Dans une perspective de renforcement des garanties procédurales en faveur des j
 * *     *
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 Article 25 bis (art. L. 228-2 et L. 228-5 du code de la sécurité intérieure et
 
@@ -5615,7 +5388,6 @@ Votre rapporteur renvoie au commentaire de l’article 42 bis AB pour plus de pr
 * *     *
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 Article 25 ter (art. L. 229-1, L. 229-4 et L. 229-5 du code de la sécurité intérieure) Extension du régime procédural prévu pour la saisie administrative de
 
@@ -5644,7 +5416,6 @@ Votre rapporteur renvoie au commentaire de l’article 42 bis AC pour plus de pr
 * *     *
 
 <!-- p. 233 -->
-<!-- entete-page: — 233 — -->
 
 Article 25 quater (art. L. 285-1, L. 286-1, L. 287-1 et L. 288-1 du code de la sécurité intérieure)
 
@@ -5669,7 +5440,6 @@ Votre rapporteur renvoie au commentaire de l’article 57 pour plus de précisio
 * *     *
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 TITRE IV DISPOSITIONS PORTANT SIMPLIFICATION ET RENFORCEMENT
 
@@ -5702,7 +5472,6 @@ Tout en approuvant cette facilitation des démarches des victimes, le Sénat a e
 Avec le soutien du Gouvernement, la Commission a adopté des amendements revenant sur des modifications opérées par le Sénat, clarifier l’obligation pour les forces de sécurité de recevoir une plainte et préciser les modalités d’audition et d’accompagnement de la victime après un dépôt de plainte en ligne.
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 A.  L’ÉTAT DU DROIT
 
@@ -5741,7 +5510,6 @@ Ce dépôt de plainte doit faire l’objet d’un procès-verbal et donner lieu 
 Si le dépôt de plainte se fait aujourd’hui par le déplacement physique de la victime présumée dans un commissariat de police ou une brigade de gendarmerie,
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 # plusieurs expériences numériques sont en cours de développement afin, d’une part, de faciliter la démarche des victimes et, d’autre part, d’améliorer l’analyse, le rapprochement et le traitement des infractions :
 
@@ -5764,7 +5532,6 @@ La constitution de partie civile a pour effet de faire de la victime une partie 
 (1) Plateforme d’harmonisation, d’analyse, de recoupement et d’orientation des signalements : https://www.internet-signalement.gouv.fr/PortailWeb/planets/Accueil!input.action. (2) https://www.service-public.fr/particuliers/vosdroits/R46526.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 - de se voir signifiée les actes importants de la procédure (articles 89 et 183) ;
 
@@ -5795,7 +5562,6 @@ Aux termes du nouvel article 15-3-1 du code de procédure pénale, la victime po
 Le procès-verbal de réception de la plainte et le récépissé ainsi que, le cas échéant, la copie du procès-verbal, lui seront adressés de manière dématérialisée par le recours à une signature électronique et numérique. La plainte ainsi déposée pourra être traitée conjointement avec d’autres si elles sont susceptibles de faire l’objet de recoupements ou sera transférée au procureur de la République et aux services enquêteurs territorialement compétents selon les règles de droit commun.
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 La victime pourra également se constituer partie civile à l’audience par voie dématérialisée, et non plus seulement par lettre recommandée avec avis de réception ou par télécopie. L’irrecevabilité tirée du non-respect du délai de vingt-quatre heures avant la date de l’audience ne lui sera pas opposable dès lors que « le tribunal [en] a effectivement eu connaissance, avant les réquisitions du ministère public sur le fond » (VI).
 
@@ -5822,7 +5588,6 @@ Le Sénat a approuvé ces dispositions sous les réserves suivantes, toutes adop
 - à l’initiative de Mme Josiane Costes et de plusieurs sénateurs du groupe Rassemblement démocratique et social européen, il a été prévu que soit expressément fait mention, au moment du dépôt de la plainte par voie électronique, des poursuites encourues en cas de dénonciation calomnieuse et, sur proposition de M. Jacques Bigot et plusieurs sénateurs du groupe Socialiste et républicain, a été ajoutée une disposition interdisant que la plainte par voie électronique soit imposée à la victime ;
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 - sur proposition de M. Jacques Bigot et plusieurs sénateurs du groupe Socialiste et républicain, la disposition permettant que le procès sur l’action publique se tienne en l’absence de la victime à qui un avis a été adressé mais dont il n’est pas certain qu’il a été reçu a été supprimée.
 
@@ -5841,7 +5606,6 @@ La Commission a également adopté un amendement du Gouvernement, suivant l’av
 Enfin, sur proposition du Gouvernement et avis favorable de votre rapporteur, elle a rétabli le IV sur le renvoi par le tribunal correctionnel de l’audience sur les intérêts civils, dans une version améliorée faisant de ce renvoi une simple faculté et le réservant aux cas où l’avis à victime lui aurait été adressé sans qu’il soit certain qu’elle l’ait reçu.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 * *     *
 
@@ -5870,7 +5634,6 @@ Le présent article résulte de l’adoption par le Sénat d’un amendement de 
 Il modifie les conditions d’information de la victime sur l’exécution de la peine de l’auteur des faits.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 La place de la victime dans l’exécution de la peine
 
@@ -5893,7 +5656,6 @@ Parmi les dispositions du code de procédure pénale prenant en compte les inté
 En l’état du droit, en vertu du IV de l’article 707 du code de procédure pénale, la victime d’une infraction pénale se voit reconnaître plusieurs droits au cours de l’exécution de la peine de la personne condamnée pour cette infraction :
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 - celui de saisir l’autorité judiciaire de toute atteinte à ses intérêts (1°) ;
 
@@ -5928,7 +5690,6 @@ Le présent article vise à simplifier et sécuriser le parcours procédural d�
 Sénat.
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 - en confiant à un juge civil unique et spécialisé, situé à Paris, la compétence de statuer sur l’ensemble des litiges liés à la reconnaissance de leur droit à indemnisation, à l’organisation d’une expertise judiciaire et à la réparation de leur préjudice ;
 
@@ -5953,7 +5714,6 @@ Votre rapporteur renvoie au commentaire de l’article 42 bis AA pour plus de pr
 * *     *
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 CHAPITRE II Dispositions relatives aux phases d’enquête et d’instruction
 
@@ -5966,7 +5726,6 @@ pseudonyme et aux techniques spéciales d’enquête
 La présente sous-section vise à simplifier et harmoniser les règles applicables à certaines techniques d’investigation susceptibles d’être utilisées dans le cadre d’une information judiciaire ou d’une enquête, pour certaines infractions de droit commun ou lorsque ces infractions relèvent de la délinquance et de la criminalité organisées.
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 TECHNIQUES SUSCEPTIBLES D’ÊTRE MISES EN ŒUVRE POUR LA RECHERCHE ET LA
 
@@ -5998,7 +5757,6 @@ TECHNIQUES SUSCEPTIBLES D’ÊTRE MISES EN ŒUVRE POUR LA RECHERCHE ET LA
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 Article 27 (art. 60-4, 77-1-4 [nouveaux], 100, 100-1, 230-32 à 230-35, 230-45,
 
@@ -6027,7 +5785,6 @@ Sur proposition du Gouvernement et de parlementaires et suivant l’avis favorab
 Les services enquêteurs peuvent, en vue de constater des infractions, d’en rassembler les preuves et d’en rechercher les auteurs, utiliser plusieurs techniques. L’usage de ces techniques, susceptible de porter atteinte aux droits et libertés des personnes, est encadré par le code de procédure pénale en fonction de la nature et de la gravité de l’infraction en cause d’une part, et du cadre procédural dans lequel la technique est sollicitée d’autre part. Parmi ces techniques figurent les interceptions de correspondances émises par la voie des communications électroniques et la géolocalisation. L’article 27 du projet de loi vise à répondre aux difficultés soulevées par l’état du droit en la matière qui, d’une part, réserve les interceptions au cours de l’enquête aux faits de délinquance et criminalité organisées alors que tel n’est pas le cas à l’instruction, et, d’autre part, comporte deux seuils de recours à la géolocalisation, assortis de deux exceptions.
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 A.  LES INTERCEPTIONS DE CORRESPONDANCES ÉLECTRONIQUES
 
@@ -6048,7 +5805,6 @@ Le présent article harmonise, pour l’enquête et l’instruction, le champ de
 Le choix du seuil de trois ans, déjà retenu par le droit actuel pour de nombreuses autres dispositions de procédure (mandat de recherche, détention provisoire, gel et confiscation de biens, anonymisation des enquêteurs et témoins…) permet de couvrir un large spectre d’infractions pour lesquelles cette technique pourrait être utile. L’évolution proposée constitue un abaissement du seuil d’emprisonnement permettant les interceptions au stade de l’enquête et un accroissement d’une année de celui applicable à l’instruction.
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 Ces dispositions figureront au sein d’un nouvel article 60-4 du code de procédure pénale s’agissant de l’enquête de flagrance (I), auquel un nouvel article 77-1-4 fait référence pour l’enquête préliminaire (II), et par la modification de l’article 100 du même code autorisant les interceptions durant l’information judiciaire (III). Les dispositions relatives aux interceptions permises dans les enquêtes en matière de délinquance et de criminalité organisées sont en conséquence abrogées (IV).
 
@@ -6073,7 +5829,6 @@ La commission des Lois du Sénat a accepté l’extension des possibilités de r
 - supprimer, durant l’enquête, la procédure d’urgence qui permet, en l’état actuel du droit, au procureur de la République d’autoriser des interceptions pour une durée de vingt-quatre heures, sous le contrôle a posteriori du juge des libertés et de la détention.
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 Le Sénat, sur proposition de sa commission des Lois et malgré l’avis défavorable du Gouvernement, a également relevé à cinq ans le seuil d’emprisonnement permettant les interceptions au stade de l’enquête préliminaire, par cohérence avec ce qui avait été adopté en commission pour l’enquête de flagrance.
 
@@ -6100,7 +5855,6 @@ Aux termes des articles 230-32 et 230-44 du code de procédure pénale, la géol
 # Dans le même souci d’harmonisation, le présent article autorise le recours à la géolocalisation pour les nécessités d’une enquête ou d’une
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 instruction portant sur un crime ou un délit puni d’au moins trois ans d’emprisonnement (V), y compris dans le cadre d’une enquête douanière (VII).
 
@@ -6131,7 +5885,6 @@ Sur proposition du Gouvernement et suivant l’avis favorable de votre rapporteu
 Dans les mêmes conditions, elle a modifié le plafond de la durée de mise en œuvre d’une géolocalisation, fixé uniformément à deux ans par le Sénat, en l’abaissant, comme pour les interceptions, à un an, sauf en matière de criminalité et de délinquance organisées où il serait de deux ans.
 
 <!-- p. 251 -->
-<!-- entete-page: — 251 — -->
 
 ÉVOLUTION DES POSSIBILITÉS DE RECOURS AUX INTERCEPTIONS DE
 
@@ -6150,7 +5903,6 @@ Dans les mêmes conditions, elle a modifié le plafond de la durée de mise en �
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 * *     *
 
@@ -6177,7 +5929,6 @@ Tout en approuvant l’harmonisation du cadre applicable à l’enquête sous ps
 Sur proposition de votre rapporteur et de parlementaires, avec l’avis favorable du Gouvernement, la Commission a rétabli le recours à cette technique aux délits punis d’emprisonnement.
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 \1.  L’état du droit
 
@@ -6209,7 +5960,6 @@ Cette technique d’enquête peut être mise en œuvre pour la poursuite d’une
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: — 254 — -->
 
 \2.  Le dispositif proposé
 
@@ -6234,7 +5984,6 @@ Elle a par ailleurs complété le cadre juridique applicable au recours à cette
 - l’interdiction de « recourir à des procédés frauduleux ou à des stratagèmes de nature à déterminer des agissements délictueux » ;
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 - l’exigence, pour réaliser des « coups d’achat », d’une autorisation écrite et motivée ;
 
@@ -6265,7 +6014,6 @@ Le présent article, dans un souci de clarté et d’opérationnalité, harmonis
 Le régime applicable à ces techniques ainsi qu’à l’accès à distance aux correspondances électroniques stockées, également modifié par le présent article, a été substantiellement revu par la loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement.
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 # Modifications apportées au Sénat
 
@@ -6292,7 +6040,6 @@ SIM. (2) Équipement terminal utilisé ; date, horaire et durée de chaque commu
 communication…
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 « keylogger », permettant aux enquêteurs d’accéder, en temps réel, aux données informatiques telles qu’elles s’affichent au même moment pour l’utilisateur sur son écran ou telles qu’il les introduit sur un terminal et de les enregistrer, conserver et transmettre.
 
@@ -6322,7 +6069,6 @@ Le présent article vise à lever ces trois difficultés.
 (1) Articles 706-1-1 et 706-1-2 du code de procédure pénale. (2) Article 706-72 du même code.
 
 <!-- p. 258 -->
-<!-- entete-page: — 258 — -->
 
 Sur le plan formel, il procède à une profonde réorganisation des dispositions du code de procédure pénale régissant ces techniques :
 
@@ -6347,7 +6093,6 @@ Il est procédé à une harmonisation des conditions d’autorisation, de durée
 (1) 2° du II pour l’accès à distance aux correspondances stockées par la voie des communications électroniques et deuxième alinéa du nouvel article 706-95-11 pour les autres techniques. (2) Décisions nos 2013-679 du 4 décembre 2013, Loi relative à la lutte contre la fraude fiscale et la grande délinquance économique et financière, cons. 75, et 2014-420/421 QPC du 9 octobre 2014, M. Maurice L. et autre [Prolongation exceptionnelle de la garde à vue pour des faits d’escroquerie en bande organisée], cons. 24.
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 données techniques de connexion, la sonorisation, la captation d’images et la captation de données informatiques (2° du III).
 
@@ -6376,7 +6121,6 @@ En premier lieu, elle a rejeté l’extension du recours à ces techniques aux e
 - par l’obligation de motiver l’autorisation « par référence aux éléments de fait et de droit justifiant que ces opérations sont nécessaires » ;
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 - si la technique est mise en œuvre dans le cadre d’une enquête, par l’information sans délai du juge des libertés et de la détention et la possibilité pour ce dernier d’ordonner la destruction des procès-verbaux et du support des enregistrements effectués s’il estime que les opérations n’ont pas été réalisées conformément à son autorisation ou dans le respect du code de procédure pénale ou si la mise en œuvre de la technique, autorisée en urgence par le procureur de la République, n’a pas été confirmée dans les vingt-quatre heures ;
 
@@ -6403,7 +6147,6 @@ Elle a, dans les mêmes conditions, modifié le champ d’application de la capt
 * *     *
 
 <!-- p. 261 -->
-<!-- entete-page: — 261 — -->
 
 Sous-section 2 Dispositions relatives au statut et aux compétences des officiers, fonctionnaires et agents exerçant des missions de police judiciaire
 
@@ -6432,7 +6175,6 @@ Le Sénat a souhaité conférer la qualité d’agent de police judiciaire aux o
 La Commission a supprimé la disposition ajoutée par le Sénat faisant de tous les réservistes de la gendarmerie nationale des agents de police judiciaire. Elle a également facilité les modalités de co-saisine de différents services exerçant des missions de police judiciaire. Elle a enfin permis aux agents des douanes et des administrations qui disposent de pouvoirs de police judiciaire de délivrer des convocations en justice.
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 \1.  La police judiciaire
 
@@ -6449,7 +6191,6 @@ La procédure (8) prévoit que, à peine de nullité de ses actes, l’OPJ ne pe
 (1) Art. 12 du code de procédure pénale. (2) Art. 14 du code de procédure pénale. Une fois l’information judiciaire ouverte, la police judiciaire défère aux réquisitions des juridictions d’instruction. (3) Conseil constitutionnel, décision n° 2011-625 DC du 10 mars 2011, Loi d’orientation et de programmation pour la performance de la sécurité intérieure, cons. n° 59 : « il résulte de l’article 66 de la Constitution que la police judiciaire doit être placée sous la direction et le contrôle de l’autorité judiciaire […], l’exigence de direction et de contrôle de l’autorité judiciaire sur la police judiciaire ne serait pas respectée si des pouvoirs généraux d’enquête criminelle ou délictuelle étaient confiés à des agents qui, relevant des autorités communales, ne sont pas mis à la disposition des officiers de police judiciaire ». (4) Articles 13 et 224 et suivants du code de procédure pénale. (5) Art. 15 du code de procédure pénale. (6) Les officiers et les gradés de la gendarmerie, les gendarmes comptant au moins trois ans de service dans la gendarmerie, nominativement désignés par arrêté des ministres de la justice et de l’intérieur, après avis conforme d’une commission. (7) Les inspecteurs généraux, les sous-directeurs de police active, les contrôleurs généraux, les commissaires de police et les officiers de police ainsi que les fonctionnaires du corps d’encadrement et d’application de la police nationale comptant au moins trois ans de services dans ce corps, nominativement désignés par arrêté des ministres de la justice et de l’intérieur, après avis conforme d’une commission. (8) Articles R. 13 à R. 15-2 pour la gendarmerie nationale et. R. 15-3 à R. 15-6 du code de procédure pénale pour la police nationale.
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 procureur général près la cour d’appel de Paris s’il agit sur l’ensemble du territoire national (1). Le procureur général accorde ou refuse l’habilitation par arrêté, au regard de la nature des fonctions en cause et du dossier disciplinaire de l’intéressé lui permettant d’apprécier ses qualités professionnelles et morales. L’habilitation est accordée seulement pour les fonctions déterminées et pour le temps de leur exercice. Son renouvellement est sollicité à chaque changement d’affectation. Elle peut aussi être retirée ou suspendue par le procureur général, au terme d’une procédure disciplinaire, en cas de manquement professionnel et d’atteinte à l’honneur ou à la probité. En temps normal, le contrôle du procureur général prend la forme d’une notation comptant pour l’avancement de l’OPJ (2).
 
@@ -6470,7 +6211,6 @@ L’APJ seconde l’OPJ dans ses fonctions. Il peut constater les crimes, délit
 (1) Si un OPJ est appelé à exercer ses fonctions habituelles sur le ressort de plusieurs cours d’appel, le procureur général du ressort de laquelle se trouve le siège des fonctions de l’officier recueille l’avis de chaque procureur général dont le ressort est concerné par lesdites fonctions. (2) Art.19-1 du code de procédure pénale. (3) « La garde à vue est une mesure de contrainte décidée par un officier de police judiciaire, sous le contrôle de l’autorité judiciaire », dispose l’article 62-2 du code de procédure pénale. (4) Art. 60 et 60-1 à 60 -3 du code de procédure pénale. (5) Art. 77-1 à 77-1-3 du code de procédure pénale. (6) Articles 20 et 20-1 du code de procédure pénale.
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 les déclarations qui lui sont faites. En revanche, il ne peut placer une personne en garde à vue.
 
@@ -6491,7 +6231,6 @@ Cette compétence géographique limitée peut néanmoins être exceptionnellemen
 (1) Art. 21 du code de procédure pénale et L. 411-5, L. 411-6 et L. 511-1 à L. 515-1 du code de la sécurité intérieure. (2) Il s’agit essentiellement d’infractions au code de la route dont la liste est déterminée par décret, mais aussi de l’outrage sexiste défini à l’article 621-1 du code pénal et créé par la loi n° 2018-703 du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes. (3) Articles 22 à 29-1 du code de procédure pénale. Il s’agit notamment de personnes habilités à rechercher des infractions forestières (agents des services de l’État chargés des forêts et de l’Office national des forêts, gardes champêtres), des agents des douanes et des services fiscaux, des agents chargés de la surveillance de la voie publique ou encore des gardes-chasse ou gardes-pêche. (4) Articles 28-1 et 28-2 du code de procédure pénale. (5) Art. 18 et 21-1 du code de procédure pénale. (6) Art. 15-1 du code de procédure pénale. (7) Art. 171 du code de procédure pénale : « Il y a nullité lorsque la méconnaissance d’une formalité substantielle prévue par une disposition du présent code ou toute autre disposition de procédure pénale a porté atteinte aux intérêts de la partie qu’elle concerne. »
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 - aux circonscriptions limitrophes, pour poursuivre des investigations dans le cadre d’une enquête débutée sur leur circonscription habituelle (1) ;
 
@@ -6512,7 +6251,6 @@ Les rapporteurs du Sénat ont estimé que ces mesures permettraient de réduire 
 commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 30.
 
 <!-- p. 266 -->
-<!-- entete-page: — 266 — -->
 
 L’étude d’impact jointe au projet de loi souligne qu’il ne résultera pas de cette simplification une distension du lien qui unit les juridictions à la police judiciaire. Le procureur général conserve son pouvoir de notation de l’OPJ ainsi que la capacité de suspendre ou de retirer son habilitation. Les prérogatives de la chambre de l’instruction sont également inchangées, de même que la compétence de l’inspection générale de la justice lors de toute enquête administrative relative au comportement d’un officier ou d’un agent de police judiciaire dans l’exercice de sa mission. De plus, conformément aux recommandations formulées à l’occasion des chantiers de la justice (1), le Gouvernement constituera un fichier national des officiers de police judiciaire afin de permettre au parquet de disposer de toutes les informations utiles concernant la situation administrative des OPJ sous leur autorité.
 
@@ -6529,7 +6267,6 @@ Les IV et VI accordent aux agents de police judiciaire, sous le contrôle d’un
 (1) Rapport de MM. Jacques Beaume et Franck Natali portant sur l’amélioration et la simplification de la procédure pénale rendu dans le cadre des chantiers de la justice. (2) Cette information se substituerait à la commission rogatoire expresse qu’exige actuellement le code de procédure pénale pour qu’un OPJ agisse en dehors des limites de sa circonscription. Le procureur ou le juge d’instruction pourraient également ordonner que l’OPJ soit assisté d’un OPJ territorialement compétent.
 
 <!-- p. 267 -->
-<!-- entete-page: — 267 — -->
 
 essentielles de sa mission. Le IV fait évoluer le droit dans l’enquête de flagrance ; le VI procède aux mêmes changements dans l’enquête préliminaire (1).
 
@@ -6552,7 +6289,6 @@ Enfin, en matière de réquisition faite par l’officier de police judiciaire e
 (1) La distinction entre l’enquête de flagrance et l’enquête préliminaire fait l’objet d’un développement dans le commentaire des dispositions de l’article 32. (2) Art. 77-1-1 du code de procédure pénale.
 
 <!-- p. 268 -->
-<!-- entete-page: — 268 — -->
 
 Cette simplification est d’ailleurs largement appliquée dans les faits – quoique contra legem – puisque tant la jurisprudence (1) que l’administration (2) ont neutralisé l’exigence d’une autorisation formelle du procureur de la République pour que soit requise une communication d’information.
 
@@ -6575,7 +6311,6 @@ Outre des modifications d’ordre rédactionnel, la Commission a adopté plusieu
 (1) La chambre criminelle de la Cour de cassation estime que « l’autorisation de procéder à "toutes réquisitions utiles" au visa "des articles 75 et suivants" » suffit à satisfaire l’exigence légale (Cass. crim, 20 juillet 2011, n° 11-81823). L’année suivante, elle a jugé que « l’article 77-1-1 du code de procédure pénale ne soumet l’autorisation du procureur de la République à aucune forme particulière et n’exige pas, notamment, que figure à la procédure la formalisation écrite et préalable d’une demande d’autorisation ou de cette autorisation elle-même ni l’indication de la forme sous laquelle cette autorisation a été donnée » (Cass. crim, 27 novembre 2012, n° 12-85645). (2) La circulaire JUSD1625322C du ministre de la justice du 8 septembre 2016, relative aux mesures de simplification de la procédure pénale et portant présentation des dispositions du décret n° 2016-1202 du 7 septembre 2016 portant simplification des dispositions du code de procédure pénale, recommande aux parquets de délivrer aux services de police judiciaire une autorisation permanente pour une série de réquisitions, sous la seule condition de veiller aux frais de justice qu’elles viendraient causer (point 1.2).
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 - à l’initiative du rapporteur et avec le soutien du Gouvernement, elle est revenue sur la décision du Sénat de conférer à tous les réservistes de la gendarmerie nationale la qualité d’agent de police judiciaire.
 
@@ -6592,7 +6327,6 @@ La disposition adoptée par le Sénat ne bénéficiait, en fait, qu’aux seuls 
 (1) L’article 41-1 du code de procédure pénale permet notamment le rappel à la loi, la réparation du dommage causé par l’infraction et diverses autres alternatives. (2) Cette mesure sera particulièrement utile pour le traitement des procédures concernant les personnes qui, notamment en Guyane, ingèrent des produits stupéfiants afin de pouvoir les acheminer par avion en métropole.
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 * *     *
 
@@ -6621,7 +6355,6 @@ Le Sénat s’est opposé à la modification des règles de présentation au par
 La Commission a rétabli le principe d’une prolongation de la mesure de garde à vue sans présentation systématique au procureur, sauf à ce que ce dernier en décide autrement. Elle a également réduit l’avis à l’avocat en cas de transport du gardé à vue aux cas prévus par le droit de l’Union européenne. Enfin, elle a édicté des règles spéciales applicables à la garde à vue des personnes bénéficiant d’une mesure de protection juridique.
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 \1.  L’état du droit
 
@@ -6634,7 +6367,6 @@ Dès le début de la garde à vue, la personne peut demander à être assistée 
 (1) Art. 63 du code de procédure pénale. Ces règles sont les mêmes au cours de l’instruction, l’article 154 du code de procédure pénale confiant alors au juge d’instruction les attributions du procureur de la République. Le Conseil constitutionnel a déjà admis le principe d’une présentation facultative dans le cadre de la flagrance dans la décision n° 93-326 DC du 11 août 1993, Loi modifiant la loi n° 93-2 du 4 janvier 1993 portant réforme du code de procédure pénale. (2) Art. 63-3-1 du code de procédure pénale. (3) Art. 63-4-3-1 du code de procédure pénale.
 
 <!-- p. 272 -->
-<!-- entete-page: — 272 — -->
 
 national et si le suspect ou la personne poursuivie est tenu d’y assister ou autorisé à y assister : séances d’identification des suspects, confrontations, reconstitutions de la scène d’un crime » (1).
 
@@ -6657,7 +6389,6 @@ Le II de l’article 31 revient sur l’article 63-4-3-1 du code de procédure p
 (1) Art. 3 de la directive 2013/48/UE du 22 octobre 2013 du Parlement européen et du Conseil relative au droit d’accès à un avocat dans le cadre des procédures pénales et des procédures relatives au mandat d’arrêt européen, au droit d’informer un tiers dès la privation de liberté et au droit des personnes privées de liberté de communiquer avec des tiers et avec les autorités consulaires. (2) Art. 803-2 du code de procédure pénale. (3) Ces locaux n’existent que dans trois juridictions franciliennes : Paris, Créteil et Bobigny. (4) Conseil constitutionnel, décision n° 2010-80 QPC du 17 décembre 2010, M. Michel F., cons. n° 11. (5) Voir, parmi d’autres arrêts, Cass crim., 24 juin 2015, n° 14-86.731. (6) En l’occurrence, le procureur de la République ou le juge d’instruction.
 
 <!-- p. 273 -->
-<!-- entete-page: — 273 — -->
 
 lieu impose l’information de son avocat sans délai. Cette prescription est motivée par le fait que le transport du gardé à vue peut mener les enquêteurs à la découverte d’éléments susceptibles de l’incriminer.
 
@@ -6684,7 +6415,6 @@ Par ailleurs, la Commission a considéré que la limitation de l’avis de trans
 En dépit d’amendements du Gouvernement visant à rétablir les dispositions du texte initial en matière de prolongation de la garde à vue et d’avis à l’avocat en cas de transport du gardé à vue, l’article 31 a été adopté sans modification par le Sénat en séance publique.
 
 <!-- p. 274 -->
-<!-- entete-page: — 274 — -->
 
 \4.  Des dispositions modifiées par la Commission
 
@@ -6699,7 +6429,6 @@ Par ailleurs, la Commission a profité de la discussion du projet de loi pour ti
 (1) Cette architecture juridique avait déjà été jugée conforme à la Constitution (Conseil constitutionnel, décision n° 2010-14/22 QPC du 30 juillet 2010, M. Daniel W. et autres). (2) L’article 706-113 code de procédure pénale prévoit l’information du curateur ou du tuteur par l’autorité judiciaire uniquement en cas de poursuites, d’alternative aux poursuites, de composition pénale, de comparution sur reconnaissance préalable de culpabilité ou de placement sous le statut de témoin assisté.
 
 <!-- p. 275 -->
-<!-- entete-page: — 275 — -->
 
 de concilier respect des droits de la défense et efficacité de l’enquête, un délai de six heures est laissé à l’enquêteur pour procéder à cet avis, qui pourra être différé si cette décision est, au regard des circonstances, indispensable au recueil ou à la conservation des preuves ou à la prévention d’une atteinte grave à la vie, à la liberté ou à l’intégrité physique d’une personne (1).
 
@@ -6728,7 +6457,6 @@ Les jurisprudences de la Cour européenne des droits de l’Homme (2), du Consei
 (1) Ces cas sont les mêmes que ceux prévus par l’article 63-2 du code de procédure pénale pour différer le droit à l’assistance d’un avocat dans la procédure de droit commun. (2) CEDH (grande chambre), 27 novembre 2008, Salduz c. Turquie, req. n° 36391/02 ; CEDH (grande chambre), 13 octobre 2009, Dayanan c. Turquie, n° 7377/03 ; CEDH, 14 octobre 2010, Brusco c. France, n° 1466/07. (3) Décision n° 2010-14/22 QPC du 30 juillet 2010, M. Daniel W. et autres. (4) Cass crim., 19 octobre 2010, n° 10-82902.
 
 <!-- p. 276 -->
-<!-- entete-page: — 276 — -->
 
 admettre la présence de l’avocat au côté du mis en cause dès le début de sa garde à vue (1).
 
@@ -6749,7 +6477,6 @@ Le 3° étend, à l’article 61-2 du code de procédure pénale, le droit de la
 (1) Loi n° 2011-392 du 14 avril 2011 relative à la garde à vue.
 
 <!-- p. 277 -->
-<!-- entete-page: — 277 — -->
 
 \3.  Une disposition supprimée par la Commission
 
@@ -6784,7 +6511,6 @@ Adopté par la Commission avec modifications
 L’article 32 accroît les pouvoirs des enquêteurs par diverses modifications : il allonge l’enquête de flagrance, étend les possibilités de perquisition lors d’une enquête préliminaire, autorise la police judiciaire à pénétrer dans un domicile pour l’exécution d’une comparution forcée et permet la fouille systématique de navires. En contrepartie, il ouvre au justiciable un droit au recours pour contester la régularité d’une perquisition.
 
 <!-- p. 278 -->
-<!-- entete-page: — 278 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -6809,7 +6535,6 @@ Parmi les cadres d’enquête, l’enquête de flagrance se caractérise par l�
 (1) Art. 53 du code de procédure pénale. (2) Art. 75 et suivants du code de procédure pénale.
 
 <!-- p. 279 -->
-<!-- entete-page: — 279 — -->
 
 <!-- tableau id=p279-t087 pages=279 -->
 - **Titre** : POUVOIRS DES ENQUÊTEURS EN ENQUÊTE PRÉLIMINAIRE ET EN FLAGRANCE
@@ -6838,7 +6563,6 @@ portant adaptation de la justice aux évolutions de la criminalité.
 [^5]: 5 octobre 2016, n° 16-81521). La durée maximale de huit jours, d’abord jurisprudentielle, a été inscrite dans le code de procédure pénale par la loi n° 99-515 du 23 juin 1999 renforçant l’efficacité de la procédure pénale. (11) L’article 53 du code de procédure pénale a été modifié en ce sens par la loi n° 2004-204 du 9 mars 2004
 
 <!-- p. 280 -->
-<!-- entete-page: — 280 — -->
 
 Par rapport à l’enquête préliminaire, qui constitue le régime de droit commun des enquêtes, l’enquête de flagrance se caractérise par des prérogatives très coercitives confiées directement aux officiers de police judiciaire (OPJ), voire aux agents de police judiciaire. Ces pouvoirs accrus sont admis par la jurisprudence constitutionnelle en raison de l’urgence et de la forte suspicion qui pèse sur un individu mis en cause dans le cadre de la flagrance, éléments absents dans l’enquête préliminaire (1).
 
@@ -6865,7 +6589,6 @@ L’article 76 du code de procédure pénale prescrit les conditions alternative
 (1) Décision n°96-377 DC du 16 juillet 1996, Loi tendant à renforcer la répression du terrorisme et des atteintes aux personnes dépositaires de l’autorité publique ou chargées d’une mission de service public et comportant des dispositions relatives à la police judiciaire ; décision n° 2004-49 DC du 2 mars 2004, Loi portant adaptation de la justice aux évolutions de la criminalité.
 
 <!-- p. 281 -->
-<!-- entete-page: — 281 — -->
 
 perquisitions, visites domiciliaires et saisies de pièces à conviction selon des modalités par ailleurs contraintes (1). Elles supposent :
 
@@ -6886,7 +6609,6 @@ Toutefois, la commission des Lois a adopté la mesure proposée par le Gouvernem
 (1) L’article 59 du code de procédure pénale prévit par exemple que, sauf réclamation faite de l’intérieur de la maison ou exceptions prévues par la loi, les perquisitions et les visites domiciliaires ne peuvent être commencées avant 6 heures et après 21 heures. L’article 56 du même code définit la procédure à suivre durant la perquisition. (2) Rapport de MM. Jacques Beaume et Franck Natali portant sur l’amélioration et la simplification de la procédure pénale rendu dans le cadre des chantiers de la justice.
 
 <!-- p. 282 -->
-<!-- entete-page: — 282 — -->
 
 Par ailleurs, la Commission a également adopté un amendement de Mme Jacky Deromedi alignant le régime des visites douanières effectuées au domicile ou au cabinet d’un avocat sur celui de l’article 56-1 du code de procédure pénale relatif à la perquisition en ces mêmes lieux (1) (VI).
 
@@ -6905,7 +6627,6 @@ Par ailleurs, la Cour de cassation a jugé que l’article 78 du code de procéd
 (1) La perquisition au domicile ou au cabinet d’un avocat, qui est susceptible de porter atteinte aux droits de la défense, est entourée de garanties particulières : présence obligatoire d’un magistrat sur les lieux, association étroite du bâtonnier pouvant s’opposer à la saisie d’un objet, etc. (2) Le Conseil constitutionnel a jugé cette disposition conforme à la Constitution (décision n° 2012-257 QPC du 18 juin 2012, Société OLANO CARLA et autre. (3) Art. 77-4 du code de procédure pénale. (4) Cass. crim., 22 février 2017, n° 16-82.412.
 
 <!-- p. 283 -->
-<!-- entete-page: — 283 — -->
 
 # b. Les dispositions du projet de loi
 
@@ -6936,7 +6657,6 @@ L’article 78-2-2 du code de procédure pénale (1) autorise, sur réquisitions
 (1) Dans sa rédaction issue de la loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l’efficacité et les garanties de la procédure pénale.
 
 <!-- p. 284 -->
-<!-- entete-page: — 284 — -->
 
 de poursuites des infractions relatives au terrorisme, aux armes, aux stupéfiants, au vol et au recel. La visite suppose la présence du conducteur ou du propriétaire du véhicule, ou d’un tiers requis à cet effet. Le véhicule est immobilisé pour le temps nécessaire au contrôle seulement. Un procès-verbal des opérations de fouilles est rédigé sur demande ou en cas de découverte d’une infraction.
 
@@ -6963,7 +6683,6 @@ Considérant les dispositions précédentes, le Conseil d’État a estimé, dan
 (1) Les « eaux intérieures » sont les voies navigables sur le territoire français. La mer territoriale est la bande côtière, d’une largeur maximale de 12 milles marins, sur laquelle la France exerce pleinement sa souveraineté. (2) Un navire est employé en mer tandis qu’un bateau navigue dans les eaux intérieures. Quant à l’engin flottant, il n’est pas affecté à la navigation.
 
 <!-- p. 285 -->
-<!-- entete-page: — 285 — -->
 
 « tel assouplissement du recours aux perquisitions et au régime de l’enquête de flagrance ne peut être admis que si le régime des perquisitions prévu par le code de procédure pénale est mis en conformité avec les exigences du droit à un recours juridictionnel effectif. Les personnes qui ont fait l’objet d’une perquisition et à l’encontre desquelles l’action publique n’est pas mise en mouvement doivent, comme les personnes poursuivies, disposer du droit de faire juger de la légalité et de la régularité, en droit et en fait, de la mesure dont elles ont fait l’objet » (1). Le Conseil d’État recommande notamment que ces personnes puissent saisir d’une demande tendant à l’annulation de la perquisition le juge des libertés et de la détention ou, dans le cadre d’une instruction, la chambre de l’instruction.
 
@@ -6980,7 +6699,6 @@ Un amendement des rapporteurs a été adopté, qui confie le soin de statuer sur
 (1) Conseil d’État, avis sur le projet de loi, 12 avril 2018, point n° 73. Sont notamment citées les décisions de la Cour européenne des droits de l’homme du 21 février 2008, Ravon et autres contre France (n° 18497/03) et du Conseil constitutionnel, n° 2013-357 QPC du 29 novembre 2013, Société Wesgate Charters Ltd, et n° 2014-387 QPC du 4 avril 2014, M. Jacques J. (2) Il s’agit bien d’un contrôle de la régularité de la mesure et non de sa proportionnalité. (3) Une personne ayant acquis l’une de ces qualités dispose déjà d’un droit au recours aujourd’hui.
 
 <!-- p. 286 -->
-<!-- entete-page: — 286 — -->
 
 détention ne soit amené à se prononcer a posteriori sur la régularité d’une perquisition dont il aurait lui-même jugé a priori du bien-fondé.
 
@@ -6997,7 +6715,6 @@ Si elle a apporté plusieurs améliorations rédactionnelles à l’article 32 �
 - rétablir la compétence du juge des libertés et de la détention pour contrôler les perquisitions, ce qui permet un recours à l’encontre de ses décisions devant le président de la chambre de l’instruction. La solution retenue par le Sénat confiant d’emblée la compétence de premier ressort audit président de la chambre de l’instruction, avec un recours de ses décisions devant cette même chambre, soulève d’importantes difficultés puisqu’un magistrat présiderait la formation statuant sur le recours formé contre sa propre décision. Au contraire, la (1) L’amendement du Gouvernement en ce sens a été adopté en même temps qu’un amendement identique présenté par Mme Isabelle Florennes et les membres du groupe du Mouvement démocrate et apparentés.
 
 <!-- p. 287 -->
-<!-- entete-page: — 287 — -->
 
 compétence du juge des libertés et de la détention n’appelle aucune critique, quand bien même il aurait préalablement ordonné la perquisition, puisqu’il lui serait demandé de vérifier le bon déroulement de celle-ci et non sa justification en opportunité ;
 
@@ -7028,7 +6745,6 @@ La Commission a remanié le dispositif de l’article 32 bis. Elle a limité l�
 Le formalisme constitue l’une des caractéristiques de la procédure pénale : il garantit le justiciable contre l’arbitraire et protège l’auteur des investigations contre les accusations d’abus de pouvoir. Il convient, cependant, que cette protection ne se mue pas en carcan, et que les outils mis à la disposition de la police judiciaire par les nouvelles technologies puissent être employés pour libérer les officiers et les agents des tâches administratives les plus rébarbatives.
 
 <!-- p. 288 -->
-<!-- entete-page: — 288 — -->
 
 Rapport Beaume, 2014 (1)
 
@@ -7045,7 +6761,6 @@ Mais, comme le souligne un rapport du Sénat remis à l’été, « force est to
 beaume-2014.pdf partie conséquente des actes de procédures, notamment dans les affaires qui ne prospèrent pas, n’est pas lue par les magistrats » (1). Le lancement d’une expérimentation avait été envisagé en 2015 par la direction générale de la gendarmerie nationale, avec l’accord de la direction des affaires criminelles et des grâces, sans trouver de concrétisation.
 
 <!-- p. 289 -->
-<!-- entete-page: — 289 — -->
 
 \2.  Les dispositions adoptées par le Sénat
 
@@ -7064,7 +6779,6 @@ La Commission s’est attachée à rédiger un dispositif complet, à la fois am
 de M. François GROSDIDIER, fait au nom de la commission d’enquête sur l’état des forces de sécurité intérieure, déposé le 27 juin 2018. (2) Chapitres IV, V et VI du titre III du livre II du code de la route.
 
 <!-- p. 290 -->
-<!-- entete-page: — 290 — -->
 
 par le rapporteur et par M. Stéphane Mazars et les membres du groupe La République en marche, auxquels le Gouvernement a apporté son soutien.
 
@@ -7081,7 +6795,6 @@ La consécration dans le code de procédure pénale du dossier de procédure num
 (1) Notamment l’article 801-1 relatif aux signatures numérique et électronique.
 
 <!-- p. 291 -->
-<!-- entete-page: — 291 — -->
 
 Article 32 ter Rapport sur le recours aux données issues des objets connectés dans le cadre
 
@@ -7112,7 +6825,6 @@ Issu d’un amendement de M. Dany Wattebled (groupe Les Indépendants – Répub
 (1) Art. 230-32 du code de procédure pénale et art. 67 bis-2 du code des douanes.
 
 <!-- p. 292 -->
-<!-- entete-page: — 292 — -->
 
 Le meurtre et l’objet connecté (extraits) (1)
 
@@ -7135,7 +6847,6 @@ Par ailleurs, la Commission a jugé peu évident le sujet du rapport commandé �
 Numerama, 27 avril 2017
 
 <!-- p. 293 -->
-<!-- entete-page: — 293 — -->
 
 Sous-section 2 Dispositions diverses de simplification
 
@@ -7162,7 +6873,6 @@ Le Sénat a transformé en obligation la faculté de dépayser une enquête offe
 La Commission a rétabli la simple faculté de dépaysement d’une enquête dont dispose le procureur général en cas de danger pour l’apparence d’impartialité de la cour d’appel.
 
 <!-- p. 294 -->
-<!-- entete-page: — 294 — -->
 
 \1.  L’état du droit et les dispositions du projet de loi
 
@@ -7183,7 +6893,6 @@ l’article 706-17 du code de procédure pénale donne compétence au procureur 
 puisque l’article 662 du code de procédure pénale fait alors intervenir la chambre criminelle de la Cour de cassation qui prononce le dessaisissement pour cause de suspicion légitime.
 
 <!-- p. 295 -->
-<!-- entete-page: — 295 — -->
 
 procureur général près la cour d’appel la plus proche, ce dernier chargeant de l’enquête le procureur de la République près le tribunal de grande instance voisin.
 
@@ -7208,7 +6917,6 @@ En cohérence avec l’article 30 du projet de loi visant à recentrer l’OPJ v
 (1) Art. 60 du code de procédure pénale. (2) La loi n° 99-515 du 23 juin 1999 renforçant l’efficacité de la procédure pénale leur en a donné le droit. (3) Art. L. 234-9 du code de la route. (4) Art. L. 234-4 et L. 234-5 du code de la route.
 
 <!-- p. 296 -->
-<!-- entete-page: — 296 — -->
 
 de l’article 33 autorise l’APJ à soumettre le conducteur contrôlé à un dépistage sans pour cela se placer sous les ordres et la responsabilité d’un OPJ.
 
@@ -7231,7 +6939,6 @@ En séance publique, le Sénat a adopté un amendement de Mme Brigitte Lherbier 
 (1) Art. L. 235-2 du code de la route. (2) Rapport n° 11 (2018-2019) de MM. François-Noël BUFFET et Yves DÉTRAIGNE, fait au nom de la commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 30.
 
 <!-- p. 297 -->
-<!-- entete-page: — 297 — -->
 
 obligation faite au procureur général – et non, comme le prévoyait le texte initial, une faculté laissée à son appréciation.
 
@@ -7246,7 +6953,6 @@ Sur proposition du rapporteur, la Commission a donc rétabli le pouvoir du procu
 * *     *
 
 <!-- p. 298 -->
-<!-- entete-page: — 298 — -->
 
 Section 3 Dispositions propres à l’instruction
 
@@ -7275,7 +6981,6 @@ Le Sénat a limité la possibilité de perpétuer les mesures de l’enquête da
 La Commission a recherché une voie médiane pour la perpétuation des mesures de l’enquête dans les premiers jours de l’instruction, décidant que celle-ci serait limitée à quarante-huit heures comme le souhaitait le Sénat, mais concernerait l’ensemble des crimes et des délits punis d’une peine d’emprisonnement supérieure ou égale à trois ans.
 
 <!-- p. 299 -->
-<!-- entete-page: — 299 — -->
 
 \1.  La prolongation de certaines mesures ordonnées par le procureur de la République après l’ouverture d’une information judiciaire
 
@@ -7296,7 +7001,6 @@ La durée de ce sas serait doublement limitée puisqu’elle ne pourrait :
 (1) Sont concernés tous les dispositifs d’enquête spécifiques à la lutte contre la délinquance et la criminalité organisées : la géolocalisation (art. 230-32 à 230-34 du code de procédure pénale), la surveillance (art. 706-80 du même code), l’infiltration (art. 706-81), l’interception de correspondance (art. 706-95), l’accès à distance à des données informatiques (art. 706-95-1), l’utilisation de l’IMSI-catcher (art. 706-95-4), la sonorisation et la fixation d’images de lieux privés (art. 706-96) et la captation des données informatiques (art. 706-102-1). (2) Le réquisitoire introductif est la pièce de la procédure par laquelle le ministère public saisit le juge d’instruction (art. 80 du code de procédure pénale). (3) Les actes d’enquête sont ceux prévus par le droit en vigueur pour le « sas » en matière terroriste auxquels le projet de loi adjoint l’interception, l’enregistrement et la transcription de correspondances émises par la voie des communications électroniques (art. 60-4 et 77-1-4 du code de procédure pénale dans sa rédaction résultant de l’article 27 du projet de loi).
 
 <!-- p. 300 -->
-<!-- entete-page: — 300 — -->
 
 - excéder sept jours à compter du réquisitoire introductif ;
 
@@ -7323,7 +7027,6 @@ L’enquête préliminaire n’ayant pas de terme légal, cette disposition ne s
 l’Assemblée nationale.
 
 <!-- p. 301 -->
-<!-- entete-page: — 301 — -->
 
 ayant donné lieu soit à une décision du parquet de ne pas engager des poursuites, soit à une absence de réponse (1).
 
@@ -7344,7 +7047,6 @@ En 2016, 23 % des ouvertures d’informations judiciaires l’ont été à la su
 commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 34.
 
 <!-- p. 302 -->
-<!-- entete-page: — 302 — -->
 
 # doublé peut-être de l’obligation, en cas de classement sans suite, d’exercer préalablement le recours devant le procureur général. (1) »
 
@@ -7371,7 +7073,6 @@ Par cohérence, le IV mentionne que la consignation versée par le plaignant à 
 (1) Rapport de MM. Jacques Beaume et Franck Natali portant sur l’amélioration et la simplification de la procédure pénale rendu dans le cadre des chantiers de la justice. (2) L’article 40-1 du code de procédure pénale permet au procureur de la République d’apprécier souverainement l’opportunité d’engager des poursuites, de mettre en œuvre une procédure alternative aux poursuites ou de procéder à un classement sans suite, en fonction des circonstances de l’espèce et de la politique pénale qu’il développe. (3) Prévue aux articles 389 à 392-1 du code de procédure pénale, la citation directe permet de saisir directement un tribunal pénal en cas d’infraction. Le procès se tient sans instruction ni enquête, à charge au plaignant de produire devant le tribunal des éléments probants. La procédure est ouverte pour les délits et les contraventions, non pour les crimes. Elle exige une consignation et suscite des frais d’huissier.
 
 <!-- p. 303 -->
-<!-- entete-page: — 303 — -->
 
 \3.  Des dispositions modifiées par le Sénat
 
@@ -7392,7 +7093,6 @@ Par ailleurs, les rapporteurs se sont opposés à l’allongement à sept jours 
 (1) L’article 29 du projet de loi lève cependant en partie cet obstacle. (2) Rapport n° 11 (2018-2019) de MM. François-Noël BUFFET et Yves DÉTRAIGNE, fait au nom de la commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 34. Il convient de préciser que les actes de terrorisme, qui font l’objet d’un « sas » dans le droit en vigueur, comptent parmi les infractions relevant de la délinquance et de la criminalité organisées. En conséquence, la commission des Lois du Sénat a maintenu le V de l’article 34 du projet de loi abrogeant l’article 706-24-2 du code de procédure pénale.
 
 <!-- p. 304 -->
-<!-- entete-page: — 304 — -->
 
 ii.  Le régime de la plainte avec constitution de partie civile
 
@@ -7411,7 +7111,6 @@ En dépit de la tentative du Gouvernement de revenir à la rédaction initiale d
 (1) Une ordonnance constatant l’existence de « charges suffisantes » rendue par un juge d’instruction semblerait préjuger de la décision de la juridiction de jugement.
 
 <!-- p. 305 -->
-<!-- entete-page: — 305 — -->
 
 \4.  Des dispositions modifiées par la Commission
 
@@ -7426,7 +7125,6 @@ En revanche, la Commission a constaté le désaccord opposant le Sénat et le Go
 * *     *
 
 <!-- p. 306 -->
-<!-- entete-page: — 306 — -->
 
 Sous-section 2 Dispositions relatives au déroulement de l’instruction
 
@@ -7459,7 +7157,6 @@ La Commission a adopté une série d’amendements du Gouvernement permettant au
 Aux termes de l’article 81 du code de procédure pénale, « le juge d’instruction procède, conformément à la loi, à tous les actes d’information qu’il juge utiles à la manifestation de la vérité. Il instruit à charge et à décharge ». Il peut ainsi « prescrire un examen médical, un examen psychologique ou ordonner toutes mesures utiles ».
 
 <!-- p. 307 -->
-<!-- entete-page: — 307 — -->
 
 Les parties peuvent solliciter par demande écrite et motivée qu’il soit procédé à l’un des examens ou à toutes autres mesures utiles. Par principe, cette demande prend la forme d’une déclaration au greffier du juge d’instruction saisi du dossier, qui la date et la signe. L’article 81 admet cependant deux exceptions :
 
@@ -7486,7 +7183,6 @@ Le II simplifie la procédure, sans réduire pour autant les droits de la défen
 Le Sénat a adopté cette disposition sans modification, soulignant sa cohérence avec les autres articles du projet de loi simplifiant la procédure en matière de scellés.
 
 <!-- p. 308 -->
-<!-- entete-page: — 308 — -->
 
 \3.  L’assignation à résidence avec surveillance électronique
 
@@ -7513,7 +7209,6 @@ Le 2° autorise le juge à prononcer l’assignation à résidence avec surveill
 (1) La détention provisoire avait fait l’objet d’une ordonnance du juge d’instruction et d’une décision du juge des libertés et de la détention, de sorte que le dossier du prévenu avait déjà étudié en profondeur. (2) Art. 142-7 du code de procédure pénale. (3) Sur plus de 47 000 contrôles judiciaires.
 
 <!-- p. 309 -->
-<!-- entete-page: — 309 — -->
 
 un mois avant la date de prolongation de sa détention, sauf si le juge s’y oppose par ordonnance spécialement motivée.
 
@@ -7536,7 +7231,6 @@ Les règles formelles de l’instruction demeurent cependant celles du droit com
 (1) L’assignation à résidence avec surveillance électronique à la suite du renvoi devant le tribunal correctionnel ou la cour d’assises est régie respectivement par les articles 179 et 181 du code de procédure pénale. (2) Art. 29 de la loi du 29 juillet 1881 précitée. (3) Art. 55 et 56 de la loi du 29 juillet 1881 précitée. (4) Cass. crim., 24 octobre 1989, n° 85-91.647; Cass. crim., 2 novembre 2016, n° 16-82.328.
 
 <!-- p. 310 -->
-<!-- entete-page: — 310 — -->
 
 qu’après l’audition de la personne assistée de son avocat et le recueil de ses observations par le juge d’instruction (1).
 
@@ -7563,7 +7257,6 @@ L’utilisation de moyens de télécommunication dans le cadre d’une instructi
 Plusieurs textes ont depuis étendu leur périmètre.
 
 <!-- p. 311 -->
-<!-- entete-page: — 311 — -->
 
 détention provisoire ou encore le contentieux de la détention provisoire. Elle est même obligatoire pour la notification d’une expertise lorsque la personne est détenue, sauf décision motivée ou s’il doit être procédé concomitamment à un autre acte.
 
@@ -7584,7 +7277,6 @@ Le 2° modifie la règle applicable au débat contradictoire prévu pour la prol
 Alors que la personne mise en cause peut aujourd’hui exiger de comparaître en personne pour une audience au cours de laquelle il doit être statué sur son placement en détention provisoire ou sa prolongation, et ne peut y être contrainte qu’en cas de graves risques d’évasion ou de trouble à l’ordre public, le 3° supprime cette possibilité de refuser la visioconférence. (1) Cette disposition résulte de la loi n° 2011-267 du 14 mars 2011 d’orientation et de programmation pour la performance de la sécurité intérieure. (2) Il bénéficie des moyens nécessaires pour s’entretenir avec son client de façon confidentielle. (3) Une copie intégrale du dossier est mise à sa disposition, le cas échéant dans les locaux de détention. (4) Art. 179 du code de procédure pénale.
 
 <!-- p. 312 -->
-<!-- entete-page: — 312 — -->
 
 Le 4° modifie l’article 706-71 du code de procédure pénale pour tenir compte de la présence éventuelle d’un interprète. Celui-ci pourra se trouver auprès du juge ou auprès du détenu, éventuellement dans un lieu différent de l’avocat.
 
@@ -7607,7 +7299,6 @@ La Commission a cependant procédé à deux modifications :
 - un amendement de Mme Naïma Moutchou sous-amendé par le rapporteur et bénéficiant du soutien du Gouvernement a étendu la simplification de la procédure pénale en matière de diffamation à celle applicable à l’injure publique, ces deux infractions suivant un régime similaire fondé sur la loi du 29 juillet 1881 sur la liberté de la presse. Il est expressément précisé que, en dépit de l’échange écrit entre le juge d’instruction et le prévenu qu’instaure le projet de loi, les débats de fond restent de la seule compétence des juridictions de jugement ;
 
 <!-- p. 313 -->
-<!-- entete-page: — 313 — -->
 
 - quatre amendements du Gouvernement soutenus par le rapporteur revenant sur les conditions de recours à la visio-conférence. Ces dispositions retirent à l’intéressé la possibilité de refuser cette modalité d’organisation en cas de débat portant sur la prolongation de la détention provisoire. En revanche, contrairement au projet de loi initial, elles laissent au mis en cause la capacité de refuser des débats à distance pour un placement initial en détention provisoire – sauf, comme c’est déjà le cas, en raison de risques graves d’évasion ou de trouble à l’ordre public. Il est également précisé, pour des raisons de bonne administration de la justice, que l’acceptation d’une visio-conférence est définitive et qu’il n’est pas possible de se rétracter par la suite. La Commission a estimé ces dispositions équilibrées et préservant un contact direct entre le justiciable et le magistrat au moment du placement en détention.
 
@@ -7632,7 +7323,6 @@ L’article 40 de la loi n° 2009-1436 du 24 novembre 2009 pénitentiaire, qui a
 L’article 40 de la loi n° 2009-1436 du 24 novembre 2009 pénitentiaire énonce, en son premier alinéa, que « les personnes condamnées et, sous réserve que l’autorité judiciaire ne s’y oppose pas, les personnes prévenues peuvent correspondre par écrit avec toute personne de leur choix ». Cette faculté offerte à l’autorité judiciaire se justifie par le risque de concertation entre les personnes et de destruction de preuves qui pourrait mettre en péril le bon déroulement de l’enquête.
 
 <!-- p. 314 -->
-<!-- entete-page: — 314 — -->
 
 Dans sa décision n° 2018-715 QPC du 22 juin 2018, Section française de l’Observatoire international des prisons, le Conseil constitutionnel a déclaré ces prescriptions contraires à la Constitution, au visa de l’article 16 de la Déclaration des droits de l’homme et du citoyen du 26 août 1789, au motif qu’elles contreviennent au droit des prisonniers à un recours effectif. En effet, ni la loi pénitentiaire du 24 novembre 2009 ni aucune autre disposition législative ne permet de contester devant une juridiction une décision refusant l’exercice du droit de correspondance à un justiciable en détention provisoire.
 
@@ -7649,7 +7339,6 @@ Ces décisions peuvent faire l’objet d’un recours devant le président de la
 * *     *
 
 <!-- p. 315 -->
-<!-- entete-page: — 315 — -->
 
 Sous-section 3 Dispositions relatives à la clôture et au contrôle de l’instruction
 
@@ -7680,7 +7369,6 @@ Le Sénat a également supprimé les dispositions du présent article relatives 
 La Commission a rétabli la capacité octroyée au président de la chambre de l’instruction de juger seul certains contentieux ainsi que la possibilité, pour le procureur de la République, d’opter dans le cadre d’une information pour une comparution sur reconnaissance préalable de culpabilité. Elle a également prévu que la date de l’audience devant la juridiction de jugement puisse figurer dans l’ordonnance de renvoi du juge d’instruction, celle-ci valant alors convocation des parties à l’audience.
 
 <!-- p. 316 -->
-<!-- entete-page: — 316 — -->
 
 \1.  L’ordonnance de règlement
 
@@ -7701,7 +7389,6 @@ Le II réduit les délais prévus à l’article 175 du code de procédure péna
 (1) Ce délai de réponse est de dix jours si une personne mise en examen est détenue ou d’un mois dans les autres cas. (2) Le témoin assisté est mis en cause au cours d’une instruction judiciaire sans qu’il lui soit directement reproché la commission d’une infraction. Il s’agit d’un statut intermédiaire entre mis en examen et simple témoin, qui confère certains droits à la personne qui en est l’objet. Alors que le mis en examen est celui à l’encontre duquel existent « des indices graves ou concordants rendant vraisemblable qu’il ait pu participer à la commission des infractions dont le juge est saisi », le témoin assisté est celui à propos de qui le juge d’instruction détient « des indices rendant vraisemblable qu’il ait pu participer à la commission des infractions dont le juge est saisi ». (3) Art. 84-1 du code de procédure pénale.
 
 <!-- p. 317 -->
-<!-- entete-page: — 317 — -->
 
 - le I prévoit que le juge d’instruction avise de sa volonté de mettre un terme à l’information judiciaire les avocats des parties, et non les parties elles-mêmes à moins qu’elles ne soient pas représentées ;
 
@@ -7722,7 +7409,6 @@ Par coordination, le I de l’article 36 modifie l’article 84-1 du code de pro
 - d’adresser, l’information judiciaire terminée, des observations écrites au juge d’instruction, ce que prévoit l’actuel article 175 du code de procédure pénale.
 
 <!-- p. 318 -->
-<!-- entete-page: — 318 — -->
 
 Par coordination avec le II, l’article 84-1 serait modifié pour ne plus viser que le seul article 161-1.
 
@@ -7745,7 +7431,6 @@ La procédure commence par une proposition de peine formulée par le procureur d
 La CRPC est généralement proposée dans le cadre de l’enquête de flagrance ou de l’enquête préliminaire. Toutefois, il est également possible d’y recourir à l’issue d’une information judiciaire. « Si le juge d’instruction estime que les faits constituent un délit, que la personne mise en examen reconnaît les faits et qu’elle accepte la qualification pénale retenue, il peut, à la demande ou avec l’accord du procureur de la République, du mis en examen et de la partie civile, prononcer par ordonnance le renvoi de l’affaire au procureur de la République aux fins de mise en œuvre d’une comparution sur reconnaissance préalable de culpabilité (1) ». Le recours à une CRPC suppose donc un accord général : du juge d’instruction, du procureur de la République, du mis en examen et de la partie civile. L’acquiescement de chacun fait l’objet d’un écrit ou d’une mention sur procès-verbal.
 
 <!-- p. 319 -->
-<!-- entete-page: — 319 — -->
 
 # b. Les dispositions du projet de loi supprimées par le Sénat
 
@@ -7764,7 +7449,6 @@ L’article 185 du code de procédure pénale autorise le procureur de la Répub
 (1) Art. 180-1 du code de procédure pénale. (2)  « L’Association française des magistrats instructeurs évoque une autre simplification pour la clôture d’une information où les faits seraient reconnus : le parquet, au lieu de procéder au règlement selon le formalisme de l’art. 175 du code de procédure pénale, pourrait proposer directement une comparution sur reconnaissance préalable de culpabilité (avec l’accord du juge d’instruction ?), laquelle, en cas d’acceptation, permettrait une clôture très simplifiée du dossier. » (rapport de MM. Jacques Beaume et Franck Natali portant sur l’amélioration et la simplification de la procédure pénale rendu dans le cadre des chantiers de la justice).
 
 <!-- p. 320 -->
-<!-- entete-page: — 320 — -->
 
 Le IV porte ce délai d’appel de cinq à dix jours de façon à l’aligner sur ceux prévus pour le procureur général (1) ainsi que pour le mis en examen et la partie civile (2).
 
@@ -7789,7 +7473,6 @@ Aux termes du VII, le président de la chambre de l’instruction est également
 (1) Art. 185, dernier alinéa, du code de procédure pénale. (2) Art. 186 du code de procédure pénale. (3) La chambre de l’instruction est régie par les articles 191 et suivants du code de procédure pénale. (4) Lorsqu’une procédure s’est achevée par la condamnation définitive par une cour d’assises, l’article 41-6 prévoit que le procureur de la République ou le procureur général qui envisage d’ordonner la destruction des objets placés sous main de justice – ou leur remise au service des domaines ou à l’Agence de gestion et de recouvrement des avoirs saisis et confisqués – doit, en cas d’opposition du condamné, saisir la chambre de l’instruction. (5) L’article 706-153 du code de procédure pénale prévoit que l’appel formé contre l’ordonnance du juge des libertés et de la détention lors d’une enquête, ou du juge d’instruction au cours d’une information, qui autorise la saisie, aux frais avancés du Trésor, de biens ou droits incorporels, est examiné par la chambre de l’instruction. (6) L’article 778 du code de procédure pénale dispose que lorsque le procureur de la République ou le juge d’instruction constate qu’un individu a été condamné sous une fausse identité, la requête en rectification d’identité est formée par le procureur de la République et, si la décision a été rendue par une cour d’assises, soumise à la chambre de l’instruction. La même procédure est applicable au cas de contestation sur la réhabilitation de droit et sur l’interprétation d’une loi d’amnistie.
 
 <!-- p. 321 -->
-<!-- entete-page: — 321 — -->
 
 si la décision qui s’impose est l’annulation des actes de procédure, le président pourrait statuer par ordonnance et sans audience si le ministère public en convient.
 
@@ -7810,7 +7493,6 @@ En ce qui concerne la possibilité pour le procureur de la République d’opter
 commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 36.
 
 <!-- p. 322 -->
-<!-- entete-page: — 322 — -->
 
 ce qui représente un gain de temps incomparable avec celui que le juge du siège consacre à l’homologation d’une CRPC.
 
@@ -7837,7 +7519,6 @@ Issu d’un amendement du rapporteur adopté par la Commission avec le soutien d
 Aucune modification législative n’est intervenue récemment en la matière.
 
 <!-- p. 323 -->
-<!-- entete-page: — 323 — -->
 
 \1.  L’état du droit
 
@@ -7854,7 +7535,6 @@ L’article 559 du même code précise toutefois que, « si la personne visée p
 (1) Le jugement par défaut est prévu à l’article 487 du code de procédure pénale. Le condamné conserve la possibilité de faire opposition tant qu’il n’est pas possible de considérer qu’il a pris connaissance de la procédure ; il est alors jugé à nouveau. L’intérêt principal du jugement par défaut consiste à écarter le risque de prescription.
 
 <!-- p. 324 -->
-<!-- entete-page: — 324 — -->
 
 Sous-section 1 Dispositions clarifiant et étendant la procédure de l’amende forfaitaire
 
@@ -7889,7 +7569,6 @@ La Commission est revenue sur la généralisation de l’amende forfaitaire dél
 La procédure de l’amende forfaitaire contraventionnelle remonte au décret-loi du 28 décembre 1926 concernant l’unification des compétences en matière de police de la circulation et de la conservation des voies publiques. Elle permet une réponse pénale simplifiée aux contentieux de masse par la verbalisation immédiate et automatique certaines infractions, que le contrevenant peut contester devant le juge. C’est aussi une procédure de transaction : lorsque le contrevenant acquitte l’amende, dont le montant est inférieur au maximum encouru, il éteint l’action publique. Prévue pour les contraventions des quatre premières classes (1), la forfaitisation a été étendue aux contraventions de cinquième classe par la loi n° 2011-1862 du 13 décembre 2011 relative à la répartition des contentieux et à l’allégement de certaines procédures juridictionnelles, mais aucun décret n’est venu fixer le montant de l’amende forfaitaire encourue.
 
 <!-- p. 325 -->
-<!-- entete-page: — 325 — -->
 
 La loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a également instauré une amende forfaitaire applicable à certains délits (2). Pour l’heure, seules sont concernées les infractions de conduite sans permis (3) et de conduite sans assurance (4). La procédure est exclue si plusieurs infractions sont constatées simultanément et que l’une d’entre elle ne peut pas donner lieu à une amende forfaitaire, ou lorsque le délit a été commis en récidive ou par un mineur.
 
@@ -7900,7 +7579,6 @@ Le mécanisme permet de sanctionner l’auteur de l’infraction qui doit s’ac
 (1) Art. 529 du code de procédure pénale : « Pour les contraventions dont la liste est fixée par décret en Conseil d’Etat l’action publique est éteinte par le paiement d’une amende forfaitaire qui est exclusive de l’application des règles de la récidive. » Les contraventions sont passibles d’une amende de 38 euros pour la première classe (forfaitisée à 4, 11 ou 17 euros), de 150 euros pour la deuxième classe (forfaitisée à 35 euros), de 450 euros pour la troisième classe (forfaitisée à 68 euros) et de 750 euros pour la quatrième classe (forfaitisée à 135 euros). (2) Article 495-17 du code de procédure pénale : « Lorsque la loi le prévoit, l’action publique est éteinte par le paiement d’une amende forfaitaire délictuelle dans les conditions prévues à la présente section. » (3) Amende forfaitaire de 800 euros, amende encourue de 15 000 euros. (4) Amende forfaitaire de 500 euros, amende encourue de 3 750 euros. (5) L’article 495-18 du code de procédure pénale prévoit une minoration de l’amende afin d’inciter à un recouvrement dans un délai inférieur à quinze jours. (6) Le contrevenant peut former une requête en exonération dans les 45 jours de la contestation de l’infraction ou l’envoi de l’avis, ou une réclamation dans les 30 jours de l’envoi de l’avis invitant à payer l’amende majorée auprès du ministère public. Le ministère public peut alors déclarer la requête irrecevable, renoncer aux poursuites ou saisir la juridiction de jugement. En cas de condamnation par le tribunal correctionnel, l’amende prononcée ne peut être inférieure au montant de l’amende forfaitaire augmenté d’un taux de 10 %.
 
 <!-- p. 326 -->
-<!-- entete-page: — 326 — -->
 
 L’article 495-23 du code de procédure pénale prévoit que le paiement de l’amende forfaitaire est assimilé à une condamnation définitive pour l’application des règles du code pénal en matière de récidive délictuelle.
 
@@ -7921,7 +7599,6 @@ La Cour européenne des droits de l’homme considère que rien ne s’oppose pa
 M. Mohamed D. (4) Décision n° 2011-162 QPC du 16 septembre 2011, Société LOCAWATT, cons. n° 5 : « en imposant, pour les contraventions des quatre premières classes ayant fait l’objet d’une procédure d’amende forfaitaire, que l’amende prononcée par le juge en cas de condamnation ne puisse être inférieure au montant, selon le cas, de l’amende forfaitaire ou de l’amende forfaitaire majorée, le législateur a, dans l’intérêt d’une bonne administration de la justice et pour assurer la répression effective des infractions, retenu un dispositif qui fait obstacle à la multiplication des contestations dilatoires ». (5) CEDH, 21 février 1984, Oztürk c. Allemagne, n° 8544/79.
 
 <!-- p. 327 -->
-<!-- entete-page: — 327 — -->
 
 Encore faut-il, cependant, que le droit au recours effectif devant un juge indépendant se trouve garanti (1).
 
@@ -7952,7 +7629,6 @@ Par ailleurs, l’article 37 opère diverses modifications dans le droit en vigu
 (1) CEDH, 21 mai 2002, Peltier c. France, n° 32872/96 : la déclaration d’irrecevabilité prononcée à la suite d’une erreur de droit à l’encontre d’une requête en exonération présentée contre une amende forfaitaire constitue une entrave à l’accès du requérant à un tribunal. (2) Art. L. 3315-5 du code des transports. (3) Art. L. 3353-3 du code de la santé publique. (4) Art. L. 3421-1 du code de la santé publique. (5) Le Conseil d’État estime difficile, dans son avis sur le présent projet de loi, qu’une procédure transactionnelle entre dans le décompte des infractions donnant lieu à récidive. (6) Les mentions des amendes forfaitaires apparaitraient au bulletin n° 2 du casier judiciaire. Elles seraient retirées après trois ans à compter de leur paiement à condition que la personne n’ait pas, pendant ce délai,
 
 <!-- p. 328 -->
-<!-- entete-page: — 328 — -->
 
 - il admet que l’amende forfaitaire s’accompagne d’une mesure administrative de rétention et de suspension du permis de conduire, voire d’immobilisation et de mise en fourrière (1° du IV), mais pas sa confiscation (2° du IV).
 
@@ -7973,7 +7649,6 @@ Néanmoins, comme précédemment, les auteurs de l’infraction ont pour particu
 subi de condamnation criminelle ou correctionnelle, exécuté une composition pénale, ou fait de nouveau l’objet d’une amende forfaitaire délictuelle. (1) Art. L. 3353-3 du code de la santé publique. (2) Art. L. 3315-5 du code des transports.
 
 <!-- p. 329 -->
-<!-- entete-page: — 329 — -->
 
 # c. Le délit d’usage illicite de stupéfiants
 
@@ -7996,7 +7671,6 @@ d’une procédure simplifiée comme la comparution sur reconnaissance préalabl
 [^15]: 15 emplois de magistrats et 36 emplois de fonctionnaires. (3) Rappel à la loi, orientation vers une structure sanitaire et sociale, stage de sensibilisation, injonction
 
 <!-- p. 330 -->
-<!-- entete-page: — 330 — -->
 
 de choisir soit une procédure alternative aux poursuites, soit le recours à l’amende forfaitaire délictuelle.
 
@@ -8017,7 +7691,6 @@ En adoptant un amendement de M. Stéphane Mazars et du groupe La République en 
 (1) Ce report figure à l’article 56 du projet de loi. (2) L’article 446-1 du code pénal dispose : « La vente à la sauvette est le fait, sans autorisation ou déclaration régulière, d’offrir, de mettre en vente ou d’exposer en vue de la vente des biens ou d’exercer toute autre profession dans les lieux publics en violation des dispositions réglementaires sur la police de ces lieux. La vente à la sauvette est punie de six mois d’emprisonnement et de 3 750 € d’amende. »
 
 <!-- p. 331 -->
-<!-- entete-page: — 331 — -->
 
 la philosophie du dispositif : la vente à la sauvette est un délit fréquent, notamment dans les grandes villes, peu réprimé en raison de la lourdeur de la procédure au regard des faits reprochés, et dans lequel il n’existe d’autre victime que la collectivité.
 
@@ -8030,7 +7703,6 @@ Enfin, deux amendements du Gouvernement ont précisé la procédure applicable :
 * *     *
 
 <!-- p. 332 -->
-<!-- entete-page: — 332 — -->
 
 Sous-section 2 Dispositions relatives aux alternatives aux poursuites, à la composition pénale et à la comparution sur reconnaissance préalable de culpabilité
 
@@ -8065,7 +7737,6 @@ Préalablement à sa décision sur l’action publique, le procureur de la Répu
 (1) Art. 41-1 du code de procédure pénale.
 
 <!-- p. 333 -->
-<!-- entete-page: — 333 — -->
 
 dispositions figurent l’accomplissement d’un stage, la réparation du dommage causé à la victime, l’obligation de résider hors du domicile conjugal ou encore le rappel à la loi.
 
@@ -8090,7 +7761,6 @@ En conséquence, le 2° abroge l’article 41-1-1 du code de procédure pénale 
 (1) Loi n° 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales. (2) Tous les délits prévus par le code pénal et punis d’une peine d’amende ou d’un an d’emprisonnement au plus, à l’exception du délit d’outrage, le vol lorsque la valeur de la chose volée n’excède pas 300 euros, l’usage de stupéfiants et l’occupation illicite d’espaces communs dans un immeuble d’habitation. (3) Conseil d’État, 24 mai 2017, Syndicat de la magistrature et autres / Syndicat national des magistrats force ouvrière, n° 395321 et 395509.
 
 <!-- p. 334 -->
-<!-- entete-page: — 334 — -->
 
 \3.  La composition pénale
 
@@ -8117,7 +7787,6 @@ Le a) du 3° prévoit d’élargir le recours à la composition pénale à tous 
 (1) La composition pénale admet que soient traités plusieurs délits en même temps ainsi que des infractions connexes auxdits délits. Si le justiciable n’est l’auteur que d’infractions contraventionnelles, le mécanisme est également applicable sur le fondement de l’article 41-3 du code de procédure pénale, mais toutes les mesures de composition délictuelle ne sont pas applicables.
 
 <!-- p. 335 -->
-<!-- entete-page: — 335 — -->
 
 Le b) du 3°, en cohérence avec le 1°, aligne la rédaction de la mesure de composition d’interdiction de paraître avec celle que peut édicter le procureur de la République préalablement à sa décision sur l’action publique. Les lieux dans lesquels l’auteur des faits réside habituellement peuvent désormais lui être interdits, ce qui est très souhaitable dans le cas de violences familiales.
 
@@ -8142,7 +7811,6 @@ La CRPC est applicable à tous les délits commis par des majeurs punis d’une 
 (1) Conformément à l’article 131-38 du code pénal.
 
 <!-- p. 336 -->
-<!-- entete-page: — 336 — -->
 
 La procédure commence par une proposition de peine formulée par le procureur de la République à la personne mise en cause et à son avocat (1), peine qui ne peut excéder un an d’emprisonnement ni la moitié de la peine d’emprisonnement encourue, et dont il précise si elle sera susceptible d’aménagement ou immédiatement exécutée (2). Si la personne mise en cause refuse la proposition (3) du procureur de la République ou si le président du tribunal correctionnel refuse de l’homologuer, la procédure se poursuit suivant les règles du droit commun. Si la proposition est acceptée, elle est soumise pour homologation au président du tribunal correctionnel (4). L’ordonnance a les effets d’un jugement de condamnation ; elle est immédiatement exécutoire sous réserve d’appel interjeté dans les dix jours suivant la notification à l’intéressé (5).
 
@@ -8157,7 +7825,6 @@ Le 5° réforme la procédure de la CRPC afin de la rendre plus opérationnelle 
 Le a) du 5° supprime, à l’article 495-8 du code de procédure pénale, la limitation du quantum de la peine à un an d’emprisonnement. Une peine plus lourde peut être proposée à la seule condition de ne pas dépasser la moitié de la peine d’emprisonnement encourue. Comme les délits sont punis d’une peine maximale de dix années d’emprisonnement (6), la peine d’emprisonnement proposée dans le cadre de la CRPC pourrait donc atteindre cinq ans. Toutefois, les dispositions du code pénal qui répriment la récidive sont également applicables (7) : en matière délictuelle, elles induisent un doublement de la peine encourue. Le plafond de la peine proposée en CRPC serait donc, dans ce cas, de dix années. (1) La représentation par avocat est une condition de la mise en œuvre de la CRPC (art. 495-9 du code de procédure pénale). (2) Le procureur peut également proposer une peine d’amende ainsi que des peines complémentaires. La peine d’emprisonnement peut être assortie de sursis. Son aménagement est du ressort du juge d’application des peines. (3) La loi permet de solliciter un délai de réflexion de dix jours francs. Le procureur peut requérir du juge des libertés et de la détention que ce délai donne lieu à une assignation à résidence avec surveillance électronique ou, si la peine proposée est supérieure à deux mois d’emprisonnement à exécuter immédiatement, à un placement en détention provisoire. (4) Le juge peut décider d’homologuer ou refuser la proposition. Il ne peut pas la réformer. L’audience est publique. L’audience et la décision du président doivent avoir lieu le même jour. (5) La cour d’appel prononce une peine qui ne peut excéder celle homologuée par le juge. (6) Les peines supérieures sont réservées aux crimes et consistent en une réclusion criminelle. (7) Art. 132-8 à 132-11 du code pénal.
 
 <!-- p. 337 -->
-<!-- entete-page: — 337 — -->
 
 Le b) du 5° élargit la palette des sanctions à la disposition du procureur de la République, qui pourrait décider que la peine d’emprisonnement proposée emporte révocation de sursis précédemment accordés.
 
@@ -8180,7 +7847,6 @@ En séance publique, le Gouvernement a proposé avec succès une voie de comprom
 (1) Ces raisons de refuser l’homologation s’ajoutent à celles déjà prévues à l’article 495-11 du code de procédure pénale : la mauvaise reconnaissance des faits par l’auteur, le défaut d’acceptation de la peine proposée, le manque de justification de celle-ci au regard des circonstances et de la personnalité de l’auteur.
 
 <!-- p. 338 -->
-<!-- entete-page: — 338 — -->
 
 cadre d’une CRPC. Un amendement rédactionnel des rapporteurs a également été adopté.
 
@@ -8213,7 +7879,6 @@ La loi n° 2014-535 du 27 mai 2014 portant transposition de la directive 2012/13
 Le Sénat s’est opposé à la création d’une procédure de comparution différée. Il a également adopté un amendement portant de trois à cinq jours la durée maximale de la détention provisoire d’une personne déférée en comparution immédiate dans l’hypothèse où le tribunal ne pourrait siéger le jour même.
 
 <!-- p. 339 -->
-<!-- entete-page: — 339 — -->
 
 # Modifications apportées par la Commission
 
@@ -8238,7 +7903,6 @@ Le IV modifie l’article 393 du code de procédure pénale pour autoriser le re
 (1) Art. 390-1 du code de procédure pénale : « Vaut citation à personne la convocation en justice notifiée au prévenu, sur instructions du procureur de la République et dans les délais prévus par l’article 552, soit par un greffier, un officier ou agent de police judiciaire ou un délégué ou un médiateur du procureur de la République, soit, si le prévenu est détenu, par le chef de l’établissement pénitentiaire. » (2) Art. 390 du code de procédure pénale. La citation directe attrait un prévenu à l’instance sans enquête ni instruction. La charge de la preuve incombe à celui qui a lancé la citation. (3) Cette évolution est suggérée dans le rapport de MM. Jacques Beaume et Franck Natali portant sur l’amélioration et la simplification de la procédure pénale rendu dans le cadre des chantiers de la justice.
 
 <!-- p. 340 -->
-<!-- entete-page: — 340 — -->
 
 Dans le cadre d’une convocation par procès-verbal ou d’une comparution immédiate, le procureur de la République peut fixer à la même audience, pour qu’elles soient jointes à la procédure ou examinées ensemble, de précédentes poursuites dont le prévenu a fait l’objet pour d’autres délits. Sauf comparution immédiate, la décision du procureur devrait intervenir au moins dix jours avant la date de l’audience afin que la défense puisse se préparer.
 
@@ -8269,7 +7933,6 @@ Le rapport de MM. Jacques Beaume et Franck Natali sur l’amélioration et la si
 2012/13/UE du Parlement européen et du Conseil du 22 mai 2012 relative au droit à l’information dans le cadre des procédures pénales.
 
 <!-- p. 341 -->
-<!-- entete-page: — 341 — -->
 
 faveur d’une procédure intermédiaire entre la comparution immédiate et les modalités classiques. « L’expérience des juridictions a montré que, très souvent, certaines enquêtes, dans lesquelles les gardes à vue se terminent par un défèrement, sont ouvertes à l’instruction pour la simple raison qu’une mesure de sûreté (1) est opportune alors qu’il ne manque, dans le délai de l’enquête initiale, que la réponse à une réquisition, le résultat écrit d’une expertise, un acte médical non terminé, une audition éloignée toujours en cours, en un mot un acte de pur complément à une enquête globalement achevée. Dans ce cas, l’ouverture d’une information occupe du temps d’instruction (déjà compté) sans bénéficier d’une quelconque plus-value de fond autre que d’attendre le versement de la pièce attendue. En outre, cette ouverture déclenche tout le formalisme chronophage de clôture (2). Il est donc proposé qu’une procédure intermédiaire puisse être créée, sous l’égide du parquet, permettant le complément de procédure assorti du prononcé d’une mesure de sûreté en attendant la comparution devant le tribunal saisi de l’action publique ».
 
@@ -8284,7 +7947,6 @@ Le troisième alinéa précise que l’ordonnance prescrivant une mesure de sûr
 sûreté se révèle nécessaire parce que le tribunal ne peut se réunir le jour même.
 
 <!-- p. 342 -->
-<!-- entete-page: — 342 — -->
 
 Le quatrième alinéa indique les conséquences du non-respect par le prévenu de la mesure de sûreté. Le procureur de la République décerne à son encontre un mandat d’arrêt ou un mandat d’amener et saisit le juge des libertés et de la détention pour demander le placement en détention provisoire (1). Les forces de l’ordre ont tout pouvoir pour l’appréhender (2).
 
@@ -8311,7 +7973,6 @@ D’une manière générale, les rapporteurs ont déploré la « tendance à rog
 (1) Art. 141-2 du code de procédure pénale. (2) Art. 141-4 du code de procédure pénale.
 
 <!-- p. 343 -->
-<!-- entete-page: — 343 — -->
 
 pourtant reconnue, au profit d’enquêtes conduites par le parquet qui ne présentent pas autant de garanties du point de vue de l’égalité des armes entre les parties ».
 
@@ -8334,7 +7995,6 @@ Issus d’un amendement de M. Bruno Retailleau et de plusieurs de ses collègues
 (1) Art. 396 du code de procédure pénale.
 
 <!-- p. 344 -->
-<!-- entete-page: — 344 — -->
 
 Article 40 (art. 398-1, 495, 495-1 et 495-3 du code de procédure pénale ; art. L. 163-3 du code monétaire et
 
@@ -8369,7 +8029,6 @@ Le principe de collégialité désigne le fait qu’une affaire soit examinée p
 Les formations du tribunal correctionnel sont collégiales. Toutefois et par dérogation, la formation du tribunal correctionnel statuant à juge unique a été créée par la loi n° 72-1226 du 29 décembre 1972 dans un souci de simplification et d’efficacité de la justice pénale.
 
 <!-- p. 345 -->
-<!-- entete-page: — 345 — -->
 
 La loi n° 95-125 du 8 février 1995 relative à l’organisation des juridictions et à la procédure civile, pénale et administrative a considérablement élargi la compétence du juge unique en matière délictuelle. Plus de 592 délits différents – contre 175 en application des anciennes dispositions – ont été attribués à la formation statuant à juge unique, constituant alors près de la moitié des affaires jugées chaque année par les tribunaux correctionnels.
 
@@ -8390,7 +8049,6 @@ Le I s’inscrit dans la tendance consistant, depuis vingt ans, à élargir la c
 Les rapporteurs ont affirmé ne pas être hostiles sur le fond à l’extension du champ de la compétence du juge unique en matière correctionnelle. Toutefois, ils ont élevé une critique sur la forme des évolutions successives, qui égrainent des listes d’infractions considérables et, ce faisant, participent à la complexification de la procédure pénale.
 
 <!-- p. 346 -->
-<!-- entete-page: — 346 — -->
 
 En conséquence, la commission des Lois a adopté un amendement des rapporteurs simplifiant de façon drastique la procédure : le juge unique a compétence générale pour toute infraction du code pénal faisant encourir une peine d’emprisonnement n’excédant pas cinq ans – à l’exception des délits d’agression sexuelle. L’extension de la procédure aux délits des autres codes, notamment le code de la route ou le code de la construction et de l’habitation, a été conservée.
 
@@ -8413,7 +8071,6 @@ L’article 495 du code de procédure pénale édicte les conditions pour recour
 (1) Conseil constitutionnel, décision n° 2002-461 DC du 29 août 2002, Loi d’orientation et de programmation pour la justice.
 
 <!-- p. 347 -->
-<!-- entete-page: — 347 — -->
 
 - il n’apparaît pas nécessaire, compte tenu de la faible gravité des faits, de prononcer une peine d’emprisonnement ou une peine d’amende d’un montant supérieur à 5 000 euros ;
 
@@ -8440,7 +8097,6 @@ L’étude d’impact jointe au projet de loi prévoit que ces évolutions engen
 (1) Les ordonnances pénales viennent principalement réprimer les infractions routières (75,9 % des ordonnances en 2016), celles en matière de santé publique (15,9 %) et les atteintes aux biens (4,5 %). (2) Le défaut d’exécution pouvant conduire à un emprisonnement, cette précision a été jugée nécessaire au respect des droits de la défense par le Conseil d’État dans son avis sur le présent projet de loi : « la relative complexité de la peine de travail d’intérêt général et de la peine de jours-amende, et les conséquences qui résultent de l’inexécution de ces peines, au regard de la liberté individuelle, interdisent qu’une ordonnance pénale infligeant l’une de ces peines soit notifiée par écrit à la personne mise en cause. »
 
 <!-- p. 348 -->
-<!-- entete-page: — 348 — -->
 
 # c. Une disposition modifiée par le Sénat
 
@@ -8465,7 +8121,6 @@ La Commission ne partage pas l’avis du Sénat quant à l’opportunité de sub
 La liste des délits susceptibles d’être sanctionnés par ordonnance pénale est alignée sur celle établissant la compétence du juge unique, à une exception découlant d’un amendement de la rapporteure concernant l’injure et la (1) Art. 225-12-1 du code pénal. (2) Art. 226-3-1 du code pénal issu la loi n° 2018-703 du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes. (3) Art. L. 163-3 du code monétaire et financier.
 
 <!-- p. 349 -->
-<!-- entete-page: — 349 — -->
 
 diffamation à caractère raciste, sexiste, homophobe ou handiphobe (1). Ces délits, prévus par la loi du 29 juillet 1881 sur la liberté de la presse, sont principalement réprimés par des peines d’amende et des stages de sensibilisation au racisme et à l’antisémitisme, qui pourraient utilement être prononcés par la voie de l’ordonnance pénale. Cette évolution permettra une meilleure sanction des comportements délictueux, particulièrement dans la perspective d’une généralisation de la plainte en ligne dont les internautes sauront se saisir avec la plus grande efficacité. Toutefois, dans le respect des dispositions spéciales qui régissent le droit de la presse, cette disposition ne sera pas applicable aux infractions commises sur un média dont la responsabilité éditoriale pourrait être mise en jeu par d’autres voies et moyens. Elle ne sera pas non plus applicable aux déclarations formulées dans l’espace public réel, mais uniquement à celles réalisées en ligne.
 
@@ -8490,7 +8145,6 @@ La loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organis�
 (1) Cette disposition fait suite au rapport qu’a rédigé la rapporteure avec MM. Amellal et Taieb sur la lutte contre le racisme et l’antisémitisme sur internet.
 
 <!-- p. 350 -->
-<!-- entete-page: — 350 — -->
 
 # Modifications apportées au Sénat
 
@@ -8521,7 +8175,6 @@ Cette mesure entre en vigueur trois mois après la publication de la loi au Jour
 (1) Art. 502 du code de procédure pénale dans sa rédaction résultant de la loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l’efficacité et les garanties de la procédure pénale. (2) Art. 56 du présent projet de loi.
 
 <!-- p. 351 -->
-<!-- entete-page: — 351 — -->
 
 La commission des Lois « a approuvé, sans réserve, ces dispositions » (1).
 
@@ -8550,7 +8203,6 @@ En second lieu, la Commission a rétabli le principe d’un appel jugé à juge 
 (1) Rapport n° 11 (2018-2019) de MM. François-Noël BUFFET et Yves DÉTRAIGNE, fait au nom de la commission des lois, déposé le 3 octobre 2018, commentaire sous l’article 41. (2) L’étude d’impact jointe au projet de loi évoque 12 000 condamnations sur 22 000 prononcées.
 
 <!-- p. 352 -->
-<!-- entete-page: — 352 — -->
 
 si le prévenu est en détention provisoire ou s’il réclame que son affaire soit examinée par une formation collégiale. De plus, la cour d’appel à juge unique ne peut prononcer de peine d’emprisonnement ferme d’une durée supérieure à cinq ans. Enfin, le retour à la collégialité est toujours possible si le magistrat, d’office ou à la demande d’une des parties, estime l’affaire excessivement complexe ou susceptible de donner lieu à une peine importante.
 
@@ -8577,7 +8229,6 @@ La décision du Conseil constitutionnel n° 2017-964 QPC du 2 mars 2018 impose q
 (1) L’article 464 du code de procédure pénale prévoit, en son quatrième alinéa : « Après avoir statué sur l’action publique, le tribunal peut, d’office ou à la demande du procureur de la République ou des parties, renvoyer l’affaire à une date ultérieure pour statuer sur l’action civile, même s’il n’ordonne pas de mesure d’instruction, afin de permettre à la partie civile d’apporter les justificatifs de ses demandes. Ce renvoi est de droit lorsqu’il est demandé par les parties civiles. Le tribunal doit alors fixer la date de l’audience à laquelle il sera statué sur l’action civile. La présence du ministère public à cette audience n’est pas obligatoire. À cette audience, le tribunal est composé du seul président siégeant à juge unique. »
 
 <!-- p. 353 -->
-<!-- entete-page: — 353 — -->
 
 # Modifications apportées au Sénat
 
@@ -8606,7 +8257,6 @@ Le Sénat a adopté ces dispositions sans modification.
 La procédure devant la cour d’assises est marquée par l’oralité des débats. En conséquence, ni les deux assesseurs, ni les jurés, n’ont accès au dossier : celui-ci est connu seulement du président. Les autres membres du jury forgent leur opinion sur la base des débats contradictoires auxquels ils assistent.
 
 <!-- p. 354 -->
-<!-- entete-page: — 354 — -->
 
 La cour d’assises pourrait cependant bénéficier d’une communication du dossier aux assesseurs, qui sont des magistrats professionnels et qui pourraient le mettre à profit au cours de l’audience, voire qui pourraient plus facilement remplacer le président si celui-ci se trouvait subitement empêché.
 
@@ -8623,7 +8273,6 @@ Issu d’un amendement de M. Jean-Pierre Grand adopté en commission des Lois et
 Évoquée dans le cadre des chantiers de la justice, cette mesure en cohérence avec l’aménagement du principe de l’oralité permettra aux jurés de mieux suivre les débats, par exemple au cours de la déposition d’un témoin se référant en profondeur à une pièce figurant dans le dossier. Il conviendra cependant que le président veille à ce que la pièce sollicitée ne soit pas de nature à manifestement influencer le sentiment des jurés.
 
 <!-- p. 355 -->
-<!-- entete-page: — 355 — -->
 
 \4.  La possibilité d’interrompre un témoin
 
@@ -8648,7 +8297,6 @@ Le 5° du I (numéroté 4° par erreur) modifie l’article 365-1 du code de pro
 compromettre leur dignité ou à les prolonger sans donner lieu d’espérer plus de certitude dans les résultats. »
 
 <!-- p. 356 -->
-<!-- entete-page: — 356 — -->
 
 d’assises sur le choix de la peine. Les termes employés sont ceux du Conseil constitutionnel dans sa décision.
 
@@ -8675,7 +8323,6 @@ Le II procède à l’expérimentation du tribunal criminel départemental en r�
 (1) Voir le commentaire sous l’article 41. (2) L’étude d’impact jointe au projet de loi fait état d’un stock d’affaires en attente de jugement représentant treize mois d’activité, contre neuf mois en 2009.
 
 <!-- p. 357 -->
-<!-- entete-page: — 357 — -->
 
 Ce tribunal criminel aurait une compétence déterminée : les crimes punis de quinze ou vingt ans de réclusion criminelle, ainsi que les délits connexes (1). Il siégerait au même lieu que la cour d’assises. Il serait exclusivement composé de magistrats professionnels, avec quatre assesseurs (2) et un président (3).
 
@@ -8698,7 +8345,6 @@ Issu d’un amendement du groupe Socialiste et républicain adopté par la commi
 (1) La cour d’assises resterait donc compétente pour juger les crimes passibles de peines plus lourdes – essentiellement les affaires de meurtre – et les dossiers de récidivistes. (2) Choisis parmi les conseillers et les juges du ressort de la cour d’appel. (3) Choisi parmi les présidents de chambre et les conseillers du ressort de la cour d’appel. (4) La seule différence consiste dans le délai au terme duquel l’accusé détenu est remis en liberté s’il n’a pas comparu devant la juridiction de jugement. Ce délai, pour la cour d’assises, est d’une année qui peut être augmentée de deux prolongations de six mois. Pour le tribunal criminel, il serait de six mois renouvelables une seule fois.
 
 <!-- p. 358 -->
-<!-- entete-page: — 358 — -->
 
 présentée par le président Jean-Pierre Sueur et adoptée par le Sénat en 2013 (1). Il modifie la rédaction de l’article 689-11 du code de procédure pénale afin d’élargir la compétence des tribunaux français pour juger les auteurs de génocide, crimes de guerre et crimes contre l’humanité commis à l’étranger.
 
@@ -8719,7 +8365,6 @@ La Commission a approuvé la majorité des dispositions de l’article 42 dans l
 - par amendement du rapporteur soutenu par le Gouvernement, la Commission a rétabli la possibilité, pour la cour d’assises, de renvoyer sa décision sur l’action civile devant son président siégeant à la cour d’appel. Cette disposition est une simplification attendue, considérant que la décision sur l’action civile est aujourd’hui d’ores et déjà prise par les magistrats professionnels de la cour d’assises hors la présence du jury, ce qui s’apparente à une forme de (1) Proposition de loi tendant à modifier l’article 689-11 du code de procédure pénale relatif à la compétence territoriale du juge français concernant les infractions visées par le statut de la Cour pénale internationale. (2) Pour un exemple récent : « Au ‘procès Méric’, Serge Ayoub, figure de l’extrême droite radicale, s’offre une tribune », Le Monde, 12 septembre 2018.
 
 <!-- p. 359 -->
-<!-- entete-page: — 359 — -->
 
 collégialité restreinte. Cette évolution est, de surcroît, en pleine cohérence avec le principe de jugement à juge unique étendu aux articles 36, 40 et 41 du projet de loi ;
 
@@ -8732,7 +8377,6 @@ collégialité restreinte. Cette évolution est, de surcroît, en pleine cohére
 * *     *
 
 <!-- p. 360 -->
-<!-- entete-page: — 360 — -->
 
 CHAPITRE IV (NOUVEAU)
 
@@ -8765,7 +8409,6 @@ Les dernières modifications législatives intervenues dans cette matière conce
 Le présent article résulte de l’adoption d’un amendement de votre rapporteur avec l’avis favorable du Gouvernement, reprenant les dispositions de l’article 26 ter auxquelles votre rapporteur a souhaité apporter des modifications visant à mieux encadrer les pouvoirs du FGTI.
 
 <!-- p. 361 -->
-<!-- entete-page: — 361 — -->
 
 \1.  Le parcours procédural d’indemnisation des victimes d’actes de terrorisme
 
@@ -8784,7 +8427,6 @@ Si la victime refuse l’offre amiable formulée par le FGTI, elle peut saisir, 
 Enfin, le FGTI a reconnu en mars 2017 deux préjudices spécifiques, le préjudice d’angoisse subi par les personnes présentes sur les lieux de l’attentat et le préjudice d’attente et d’inquiétude subi par leurs proches.
 
 <!-- p. 362 -->
-<!-- entete-page: — 362 — -->
 
 Activités et financement du Fonds de garantie des victimes
 
@@ -8815,7 +8457,6 @@ D’autres critiques, mises en lumière par la mission sur l’amélioration du 
 corporel en matière de terrorisme, mars 2018.
 
 <!-- p. 363 -->
-<!-- entete-page: — 363 — -->
 
 Or, la participation de la victime au procès pénal « répond davantage à une préoccupation répressive que réparatrice » et, « s’agissant de l’action civile, elle doit rester l’accessoire de l’action publique » (1).
 
@@ -8844,7 +8485,6 @@ Le I donne compétence exclusive au TGI de Paris pour connaître, en matière d�
 Concrètement, la victime d’un acte de terrorisme pourra saisir le juge de l’indemnisation des victimes d’actes de terrorisme lorsque le FGTI ne reconnaîtra pas sa qualité de victime, lui allouera une provision qu’elle estime insuffisante, mettra en œuvre une expertise médicale amiable dont elle contestera les modalités, ne lui transmettra pas une offre d’indemnisation dans le délai de trois mois prévu par la loi ou lorsque la victime refusera le montant de l’offre de l’indemnisation. (1) Idem, p. 38.
 
 <!-- p. 364 -->
-<!-- entete-page: — 364 — -->
 
 # b. La fin de la compétence concurrente des juridictions civiles et pénales en matière d’indemnisation
 
@@ -8867,7 +8507,6 @@ Le 1° insère un nouvel article L. 422-1-1 pour doter le Fonds de prérogatives
 (1) La commission d’indemnisation des victimes d’infractions est une commission spéciale siégeant dans chaque TGI et dont le rôle est de faciliter l’indemnisation des victimes d’infractions pénales.
 
 <!-- p. 365 -->
-<!-- entete-page: — 365 — -->
 
 # Le 2° modifie l’article L. 422-2 :
 
@@ -8896,7 +8535,6 @@ Votre rapporteur, attentif aux inquiétudes qu’ont fait naître ces dispositio
 (1) Décision du Défenseur des droits n° 2017-193 du 30 juin 2017.
 
 <!-- p. 366 -->
-<!-- entete-page: — 366 — -->
 
 - il existe déjà un point d’entrée unique pour l’indemnisation des victimes d’actes de terrorisme, au travers de la procédure amiable devant le FGTI, installé à Vincennes et disposant d’une antenne à Marseille ;
 
@@ -8921,7 +8559,6 @@ En premier lieu, votre rapporteur, avec l’avis favorable du Gouvernement, a so
 - d’autre part, reporter de six mois supplémentaires – soit dix-huit mois au total au lieu des douze initialement proposés – l’entrée en vigueur des nouvelles conditions de désignation des médecins habilités à procéder à l’examen médical de la victime, le temps pour ces derniers d’effectuer les démarches nécessaires à leur inscription sur les listes des experts judiciaires des cours d’appel.
 
 <!-- p. 367 -->
-<!-- entete-page: — 367 — -->
 
 En second lieu, le Gouvernement, par un sous-amendement à l’amendement de rédaction globale présenté par votre rapporteur, a étendu, par coordination, le bénéfice de l’aide juridictionnelle sans condition de ressources aux victimes d’actes de terrorisme pour la constitution de partie civile devant les juridictions pénales (V).
 
@@ -8950,7 +8587,6 @@ Le présent article résulte de l’adoption d’un amendement de votre rapporte
 Les articles L. 228-1 à L. 228-7 du code de la sécurité intérieure permettent au ministre de l’intérieur, aux fins de prévenir des actes de terrorisme, de soumettre une personne pouvant constituer « une menace d’une particulière gravité́ pour la sécurité́ et l’ordre publics et qui soit entre en relation de manière habituelle avec des personnes ou des organisations incitant, facilitant ou participant à des actes de terrorisme, soit soutient, diffuse, lorsque cette diffusion s’accompagne d’une manifestation d’adhésion à l’idéologie exprimée, ou adhère à des thèses incitant à la commission d’actes de terrorisme ou faisant l’apologie de tels actes » à plusieurs obligations, notamment d’assignation au sein d’un périmètre géographique donné, afin de faciliter sa surveillance, et d’interdiction de fréquenter certaines personnes.
 
 <!-- p. 368 -->
-<!-- entete-page: — 368 — -->
 
 # a. Le régime complet de l’assignation dans un périmètre géographique avec obligations de pointage et de déclaration de domicile
 
@@ -8975,7 +8611,6 @@ En plus de ces obligations, le ministre peut, dans les mêmes conditions, oblige
 Les obligations mentionnées aux articles L. 228-4 et L. 228-5 peuvent être imposées pour une durée maximale de six mois, renouvelable pour la même durée « lorsque les conditions (…) continuent d’être réunies » sans que la durée totale cumulée ne puisse excéder douze mois, chaque renouvellement au-delà d’une durée cumulée de six mois étant également subordonné à « l’existence d’éléments nouveaux ou complémentaires ».
 
 <!-- p. 369 -->
-<!-- entete-page: — 369 — -->
 
 # d. Le contrôle de la légalité de ces dispositifs
 
@@ -8996,7 +8631,6 @@ D’une part, le Conseil a censuré les dispositions limitant à un mois le dél
 (1) Consulter les chiffres détaillés ici. (2) Décisions nos 2017-691 QPC du 16 février 2018, M. Farouk B. [Mesure administrative d’assignation à résidence aux fins de lutte contre le terrorisme] et 2017-695 QPC du 29 mars 2018, M. Rouchdi B. et autre [Mesures administratives de lutte contre le terrorisme].
 
 <!-- p. 370 -->
-<!-- entete-page: — 370 — -->
 
 mesure porte aux droits de l’intéressé » et de la nécessité de préserver le droit à un recours juridictionnel effectif, qui impose que le juge administratif statue sur la demande d’annulation de la mesure dans de brefs délais (1). Cette censure est entrée immédiatement en application.
 
@@ -9021,7 +8655,6 @@ Dans son amendement, le Gouvernement proposait :
 (1) Décision n° 2017-691 du 16 février 2018 précitée, §18. (2) Idem, §19.
 
 <!-- p. 371 -->
-<!-- entete-page: — 371 — -->
 
 Par un sous-amendement adopté contre l’avis du Gouvernement, la commission des Lois du Sénat a porté à deux mois la durée pendant laquelle l’intéressé pourra faire ce recours et réduit à quinze jours le délai laissé au juge administratif pour statuer.
 
@@ -9042,7 +8675,6 @@ Le présent article, issu du déplacement par votre rapporteur de l’article 25
 (1) III de l’article L. 512-1 du code de l’entrée et du séjour des étrangers et du droit d’asile et article R. 776-21 du code de justice administrative.
 
 <!-- p. 372 -->
-<!-- entete-page: — 372 — -->
 
 a fait l’objet de modifications par la Commission, à l’initiative du Gouvernement et suivant l’avis favorable de votre rapporteur, afin de :
 
@@ -9073,7 +8705,6 @@ Ces règles ont été créées par la loi du 30 octobre 2017 renforçant la séc
 Le présent article résulte de l’adoption d’un amendement de votre rapporteur avec l’avis favorable du Gouvernement, reprenant, sans les modifier, les dispositions de l’article 25 ter.
 
 <!-- p. 373 -->
-<!-- entete-page: — 373 — -->
 
 \1.  Le régime des saisies et visites administratives
 
@@ -9092,7 +8723,6 @@ Si les règles applicables à la saisie sont déterminées pour l’ensemble de 
 Le juge des libertés et de la détention, statuant dans un délai de quarante-huit heures à compter de sa saisine, est seul compétent pour autoriser, sur demande de l’autorité administrative, l’exploitation des données saisies ou pour prolonger celle-ci en cas de besoin :
 
 <!-- p. 374 -->
-<!-- entete-page: — 374 — -->
 
 - s’il autorise l’exploitation, les données ainsi que les supports saisis sont conservés pendant le temps strictement nécessaire à leur exploitation, les systèmes informatiques ou équipements terminaux sont restitués à leur propriétaire, le cas échéant après copie des données, à l’issue d’un délai maximal de quinze jours à compter de la date de leur saisie ou de la date à laquelle le juge a autorisé́ l’exploitation des données et les données copiées sont détruites à l’expiration d’un délai maximal de trois mois à compter de la date de la visite ou de la date à laquelle le juge en a autorisé́ l’exploitation ;
 
@@ -9115,7 +8745,6 @@ Dans sa décision du 29 mars 2018, le Conseil constitutionnel a déclaré ces di
 (1) Consulter les chiffres détaillés ici.
 
 <!-- p. 375 -->
-<!-- entete-page: — 375 — -->
 
 En effet, contrairement au régime prévu en matière de saisie et conservation de données figurant dans les supports numériques, l’exploitation, la conservation et la restitution des autres documents et objets n’obéissait à aucune formalité particulière à l’article L. 229-5. Le Conseil constitutionnel a donc jugé que ces règles méconnaissaient le droit de propriété (1).
 
@@ -9140,7 +8769,6 @@ Le présent article tire les conséquences d’une décision du Conseil constitu
 (1) Décision n° 2017-695 QPC du 29 mars 2018 précitée, § 69. (2) Extrait de l’exposé sommaire de l’amendement n° 228 déposé par le Gouvernement en séance au Sénat.
 
 <!-- p. 376 -->
-<!-- entete-page: — 376 — -->
 
 susceptibles de constituer un acte préparatoire constitutif, à côté d’autres éléments, du délit d’entreprise individuelle terroriste.
 
@@ -9175,7 +8803,6 @@ Le législateur avait défini cette infraction à l’article 421-2-6 du code p�
 - le fait d’introduire dans l’atmosphère, sur le sol, dans le sous-sol, dans les aliments ou les composants alimentaires ou dans les eaux, y compris celles de la mer territoriale, une substance de nature à mettre en péril la santé de l’homme ou des animaux ou le milieu naturel lorsque l’acte préparé est susceptible d’entraîner des atteintes à l’intégrité physique d’une ou de plusieurs personnes.
 
 <!-- p. 377 -->
-<!-- entete-page: — 377 — -->
 
 - un second élément matériel, cumulatif, caractérisé par le fait soit de « recueillir des renseignements sur des lieux ou des personnes permettant de mener une action dans ces lieux ou de porter atteinte à ces personnes ou exercer une surveillance sur ces lieux ou ces personnes », soit de « s’entraîner ou se former au maniement des armes ou à toute forme de combat, à la fabrication ou à l’utilisation de substances explosives, incendiaires, nucléaires, radiologiques, biologiques ou chimiques ou au pilotage d’aéronefs ou à la conduite de navires », soit de « consulter habituellement un ou plusieurs services de communication au public en ligne ou détenir des documents provoquant directement à la commission d’actes de terrorisme ou en faisant l’apologie », soit d’« avoir séjourné à l’étranger sur un théâtre d’opérations de groupements terroristes ».
 
@@ -9196,7 +8823,6 @@ La Commission a adopté cet article sans lui apporter de modification.
 (1) Décision n° 2017-625 QPC du 7 avril 2017, M. Amadou S. [Entreprise individuelle terroriste]. (2) Idem, § 17. (3) Extrait de l’exposé sommaire de l’amendement n° 179 présenté par le Gouvernement au Sénat.
 
 <!-- p. 378 -->
-<!-- entete-page: — 378 — -->
 
 * *     *
 
@@ -9233,7 +8859,6 @@ La Commission a adopté cet article sous réserve de modifications rédactionnel
 Le traitement des affaires de délinquance et de criminalité organisées obéit, dans notre droit, à un certain nombre de règles procédurales dérogatoires fixées par le code de procédure pénale et destinées à garantir l’efficacité des investigations dans ces matières sensibles et complexes.
 
 <!-- p. 379 -->
-<!-- entete-page: — 379 — -->
 
 En vertu des articles 706-75 à 706-79-1 de ce code, huit juridictions interrégionales spécialisées (JIRS) (1), dotées de moyens renforcés et disposant d’un ressort de compétence plus étendu que celui de chacun des tribunaux de grande instance, regroupent des magistrats du parquet et de l’instruction possédant une expérience particulière dans ces matières.
 
@@ -9252,7 +8877,6 @@ Le présent article, issu de l’adoption d’un amendement du Gouvernement par 
 (1) À Paris, Lyon, Marseille, Lille, Rennes, Bordeaux, Nancy et Fort-de-France. (2) Dont le cadre juridique est clarifié et rénové par l’article 28 du projet de loi. (3) Dont les règles sont également clarifiées par les articles 27 et 29 du projet de loi.
 
 <!-- p. 380 -->
-<!-- entete-page: — 380 — -->
 
 # a. La centralisation à Paris des affaires d’une très grande complexité
 
@@ -9275,7 +8899,6 @@ L’autorisation pourrait être donnée par tout moyen et devrait être mentionn
 Les enquêteurs pourraient également, dans le cadre d’une opération de surveillance de l’acheminement ou du transport d’objets, de biens ou de produits, être autorisés par l’autorité judiciaire à « livrer ou délivrer à la place des prestataires de services postaux et des opérateurs de fret ces objets, biens ou produits, sans être pénalement responsables ». L’autorisation devrait être délivrée, selon le cas, par le procureur de la République ou le juge d’instruction après en avoir avisé le parquet, par une décision écrite et motivée, versée au dossier de la procédure. Les actes autorisés ne pourraient en aucun cas constituer une incitation à commettre des infractions (nouvel article 706-80-2).
 
 <!-- p. 381 -->
-<!-- entete-page: — 381 — -->
 
 Cette évolution, nécessaire à l’efficacité des opérations de démantèlement des réseaux, permettra, dans un souci de sécurité, de ne pas exposer les services postaux ou les opérateurs de fret au danger que peut représenter la livraison de tels objets, biens ou produits.
 
@@ -9302,7 +8925,6 @@ Le présent article modifie l’organisation judiciaire en matière de lutte con
 - en précisant les règles de réquisition de procureurs de la République ou d’officiers de police judiciaire pour réaliser des actes d’enquête sur tout le territoire ;
 
 <!-- p. 382 -->
-<!-- entete-page: — 382 — -->
 
 - en permettant aux magistrats de la section antiterroriste du parquet de Paris de représenter le ministère public auprès de la cour d’assises spéciale chargée de juger les crimes terroristes.
 
@@ -9329,7 +8951,6 @@ Depuis la loi du 9 septembre 1986 relative à la lutte contre le terrorisme et a
 L’article 706-17 du code de procédure pénale organise une compétence concurrente au profit des juridictions parisiennes, qui permet la poursuite, l’instruction et le jugement par le procureur de la République, le pôle de l’instruction, le tribunal correctionnel et la cour d’assises de Paris de l’ensemble des infractions terroristes et des infractions commises en détention par une personne poursuivie ou condamnée pour terrorisme.
 
 <!-- p. 383 -->
-<!-- entete-page: — 383 — -->
 
 Cette compétence concurrente est, dans les faits, une compétence exclusive pour les faits de nature terroriste d’une certaine gravité puisque les délits de provocation aux actes de terrorisme et d’apologie de ces actes demeurent traités par les parquets territorialement compétents, sauf dans les cas où ces infractions s’inscrivent dans une démarche organisée et structurée de propagande.
 
@@ -9348,7 +8969,6 @@ La section C1 peut également compter, en cas de crise, sur le renfort d’autre
 La spécialisation du parquet et de l’instruction se poursuit, dans une certaine mesure, au stade du jugement.
 
 <!-- p. 384 -->
-<!-- entete-page: — 384 — -->
 
 D’une part, les délits terroristes sont jugés par la 16e chambre correctionnelle du tribunal de grande instance de Paris, dont les magistrats sont spécialisés dans ce contentieux, mais cette spécialisation ne s’étend pas à la cour d’appel de Paris.
 
@@ -9373,7 +8993,6 @@ Le Sénat, après avoir rejeté un amendement du Gouvernement tendant à institu
 (1) Prévue à l’article 698-6 du code de procédure pénale, elle est composée d’un président et, lorsqu’elle statue en premier ressort, de quatre assesseurs ou, lorsqu’elle statue en appel, de six assesseurs. Les assesseurs sont désignés soit parmi les conseillers de la cour d’appel, soit parmi les présidents, vice-présidents ou juges du tribunal de grande instance du lieu de tenue des assises. Lorsqu’elle juge des mineurs âgés de seize ans au moins, deux des assesseurs sont désignés parmi les juges des enfants du ressort de la cour d’appel.
 
 <!-- p. 385 -->
-<!-- entete-page: — 385 — -->
 
 organisation judiciaire. Les évolutions proposées reprennent une partie de celles proposées dans l’amendement du Gouvernement qui a été rejeté.
 
@@ -9396,7 +9015,6 @@ Le procureur de la République de Paris devrait fixer le délai dans lequel la d
 Les magistrats commis pour l’exécution de la délégation judiciaire disposeraient, dans les limites de celle-ci, de tous les pouvoirs du procureur de la République de Paris.
 
 <!-- p. 386 -->
-<!-- entete-page: — 386 — -->
 
 Cette réquisition s’exercerait sans préjudice de la possibilité, reconnue à l’article 41 du même code, pour tout autre procureur de la République de demander au procureur territorialement compétent de procéder ou de faire procéder à des actes d’enquête dans un autre ressort que celui de son tribunal de grande instance et de requérir tout officier de police judiciaire sur l’ensemble du territoire national de procéder à ces actes (1° du II).
 
@@ -9419,7 +9037,6 @@ Le II prévoit que ce parquet serait compétent pour :
 - les infractions terroristes (2° bis à 4° ter), y compris l’application des peines des auteurs de telles infractions (4° quater) ;
 
 <!-- p. 387 -->
-<!-- entete-page: — 387 — -->
 
 - les crimes contre l’humanité, les crimes et délits de guerre ainsi que les infractions qui leur sont connexes (1° bis à quinquies) ;
 
@@ -9448,7 +9065,6 @@ Ce magistrat serait chargé de plusieurs missions :
 - le suivi des personnes placées sous main de justice identifiées comme étant radicalisées ;
 
 <!-- p. 388 -->
-<!-- entete-page: — 388 — -->
 
 - la diffusion auprès de ses collègues magistrats des informations permettant d’aider à prévenir les actes de terrorisme.
 
@@ -9485,7 +9101,6 @@ La Commission a adopté l’article 42 bis sans modification.
 À la différence de la procédure devant les chambres civile et commerciales de la Cour de cassation, l’accès à la chambre criminelle n’impose pas que les pourvois soient soutenus par un avocat aux Conseils (1) : les justiciables peuvent ainsi, sans intermédiaire, saisir la Cour de cassation et faire valoir leurs arguments juridiques. Cette dérogation a été justifiée par la volonté de faciliter l’accès à la juridiction suprême dans une matière pénale où, par nature, la liberté individuelle du plaideur peut être en jeu. Aussi a-t-il été jugé préférable de lui permettre d’éviter d’engager des frais d’avocat.
 
 <!-- p. 389 -->
-<!-- entete-page: — 389 — -->
 
 Néanmoins, cette exception peut avoir pour effet de réduire les chances réelles de voir aboutir les pourvois présentés directement par les requérants. Ainsi, en 2016, le taux de non-admission pour les pourvois soutenus par un mémoire personnel était de 54 %, contre 10 % pour les pourvois soutenus par un avocat aux Conseils. De même, la probabilité d’une cassation est plus élevée en cas de représentation. Ce taux était de 25,35 % pour les pourvois soutenus par un avocat aux Conseils, contre 14,44 % pour les pourvois soutenus par un mémoire personnel.
 
@@ -9500,7 +9115,6 @@ Issu d’un amendement des rapporteurs adopté par la commission des Lois du Sé
 (1) Les avocats au Conseil d’État et à la Cour de cassation, ou avocats aux Conseils, sont des avocats titulaires de leur office. Ils sont seuls à même d’intervenir devant les juridictions suprêmes. (2) Cette étude a été publiée dans le rapport annuel de la Cour de cassation pour l’année 2003. (3) Art. 585-1 du code de procédure pénale.
 
 <!-- p. 390 -->
-<!-- entete-page: — 390 — -->
 
 la chambre criminelle de la Cour de cassation. Il reprend l’article 26 de la proposition de loi d’orientation et de redressement de la justice adoptée par le Sénat le 24 octobre 2017 (1).
 
@@ -9535,7 +9149,6 @@ Les règles relatives à l’entraine judiciaire internationale ont été récem
 (1) Rapport n° 33 (2017-2018) de MM. Jacques BIGOT et François-Noël BUFFET, fait au nom de la commission des lois, déposé le 18 octobre 2017, sur la proposition de loi d’orientation et de programmation pour le redressement de la justice.
 
 <!-- p. 391 -->
-<!-- entete-page: — 391 — -->
 
 - par la loi du 5 août 2013 portant diverses dispositions d’adaptation dans le domaine de la justice en application du droit de l’Union européenne, qui a mis en conformité avec la législation européenne la procédure de remise entre les États membres de l’Union européenne (UE) ;
 
@@ -9560,7 +9173,6 @@ En premier lieu, le I prévoit l’inscription au fichier des personnes recherch
 - les interdictions prévues par une mesure de protection en matière civile ou pénale, ordonnées dans un autre État membre de l’UE et ayant force exécutoire, imposant à une personne l’interdiction de se rendre dans certains lieux, l’interdiction ou la réglementation des contacts avec la victime et l’interdiction de l’approcher à moins d’une certaine distance ou dans certaines conditions.
 
 <!-- p. 392 -->
-<!-- entete-page: — 392 — -->
 
 Le III complète l’article 227-4-2 du code pénal afin de punir de deux ans d’emprisonnement et 15 000 euros d’amende – peines encourues en cas de violation d’une obligation ou d’une interdiction imposée dans une ordonnance de protection – toute violation d’une mesure de protection en matière civile ordonnée dans autre État membre de l’UE.
 
@@ -9585,7 +9197,6 @@ En troisième lieu, les 1° et 4° du II procèdent à deux modifications au sei
 Parlement européen et du Conseil du 3 avril 2014 relative à la décision d’enquête européenne en matière pénale.
 
 <!-- p. 393 -->
-<!-- entete-page: — 393 — -->
 
 \4.  L’extension de l’aide juridictionnelle aux procédures relatives au mandat d’arrêt européen
 
@@ -9616,7 +9227,6 @@ Compte tenu du caractère parfois inefficace ou injustifié de l’emprisonnemen
 - crée une nouvelle peine autonome de détention à domicile sous surveillance électronique, aujourd’hui simple modalité du contrôle judiciaire des personnes avant leur procès ou d’aménagement d’une peine d’emprisonnement ; (1) Directive (UE) 2016/1919 du Parlement européen et du Conseil du 26 octobre 2016 concernant l’aide juridictionnelle pour les suspects et les personnes poursuivies dans le cadre des procédures pénales et pour les personnes dont la remise est demandée dans le cadre des procédures relatives au mandat d’arrêt européen.
 
 <!-- p. 394 -->
-<!-- entete-page: — 394 — -->
 
 - unifie le régime applicable aux peines de stages ;
 
@@ -9655,7 +9265,6 @@ Les peines en matière correctionnelle, définies aux articles 131-3 à 131-9 du
 (1) Cette peine consiste, pour le condamné, « à verser au Trésor une somme dont le montant global résulte de la fixation par le juge d’une contribution quotidienne pendant un certain nombre de jours » sans pouvoir excéder 1 000 euros (article 131-5 du code pénal).
 
 <!-- p. 395 -->
-<!-- entete-page: — 395 — -->
 
 - le stage de citoyenneté ;
 
@@ -9686,7 +9295,6 @@ La contrainte pénale ne peut être prononcée à l’encontre d’un mineur (4)
 (1) Prévues par l’article 131-6 du code pénal, il peut s’agir de la suspension ou de l’annulation du permis de conduire, de la confiscation d’un véhicule, de l’interdiction de détenir ou porter une arme, de l’interdiction de paraître dans certains lieux ou de fréquenter certaines personnes. (2) Cette peine consiste dans l’obligation, pour le condamné, « de procéder (…) à l’indemnisation du préjudice de la victime » (article 131-8-1 du code pénal). (3) Entre sa création en 2014 et le 1er janvier 2017, la contrainte pénale n’était encourue que par les auteurs de délits punis d’une peine d’emprisonnement d’une durée inférieure ou égale à cinq ans. (4) Article 20-4 de l’ordonnance n° 45-174 du 2 février 1945 relative à l’enfance délinquante.
 
 <!-- p. 396 -->
-<!-- entete-page: — 396 — -->
 
 Mesures susceptibles d’être prononcées dans le cadre d’une contrainte pénale
 
@@ -9719,7 +9327,6 @@ Les stages sont des mesures ou des peines susceptibles d’être prononcés en p
 Le stage de citoyenneté, « tendant à l’apprentissage des valeurs de la République et des devoirs du citoyen », peut être prononcé pour tous les délits, sauf si le prévenu la refuse ou n’est pas présent à l’audience, à moins qu’il ait fait connaître son accord par écrit et ait été représenté par son avocat (article 131-5-1).
 
 <!-- p. 397 -->
-<!-- entete-page: — 397 — -->
 
 Il n’est pas la seule peine de stage susceptible d’être prononcée par une juridiction. Il existe en effet de nombreuses autres peines de stage prévues comme peines complémentaires pour certains délits (stage de sensibilisation à la sécurité routière, stage de sensibilisation aux dangers de l’usage de produits stupéfiants, stage de responsabilisation pour la prévention et la lutte contre les violences au sein du couple et sexistes, stage de sensibilisation à la lutte contre l’achat d’actes sexuels, stage de responsabilité parentale), dont le stage de lutte contre le sexisme et de sensibilisation à l’égalité entre les femmes et les hommes, créé par la loi n° 2018-703 du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes et encouru en cas d’outrage sexiste (1).
 
@@ -9742,7 +9349,6 @@ Cela s’est accompagné d’un renforcement massif des effectifs et moyens donn
 (1) Article 621-1 du code pénal.
 
 <!-- p. 398 -->
-<!-- entete-page: — 398 — -->
 
 Cette loi entendait ainsi répondre aux limites que présentait alors le système probationnaire français, dans lequel le suivi en milieu ouvert, quantitativement plus important que l’incarcération, n’était pas perçu comme une véritable peine. Insuffisamment intense, peu orienté vers le soutien social aux condamnés et trop centré sur le contrôle formel du respect d’obligations, le suivi en milieu ouvert souffrait également du manque de moyens des services pénitentiaires d’insertion et de probation.
 
@@ -9763,7 +9369,6 @@ Cette situation a pu s’expliquer, au départ, par des difficultés conjoncture
 (1) J.J. Urvoas, Rapport sur la mise en œuvre de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, 21 octobre 2016, p.17. (2) Articles 713-47 à 713-49 du code de procédure pénale.
 
 <!-- p. 399 -->
-<!-- entete-page: — 399 — -->
 
 RÉPARTITION DES PEINES PRINCIPALES DANS LES CONDAMNATIONS
 
@@ -9807,7 +9412,6 @@ Parmi ces recommandations figurent quatre évolutions notables :
 - l’instauration « d’une peine de probation combinant ce qu’il y a de meilleur dans l’actuel sursis avec mise à l’épreuve (…) et dans la contrainte (1) Pour une refonte du droit des peines, rapport de la commission présidée par M. Bruno Cotte, décembre 2015. (2) B. Cotte et J. Minkowski, Sens et efficacité des peines, p. 12.
 
 <!-- p. 400 -->
-<!-- entete-page: — 400 — -->
 
 pénale, (…) par une fusion de ces deux mesures ou (…) par un rapprochement (…) dans un objectif de plus grande simplicité et de plus grande lisibilité » ;
 
@@ -9846,7 +9450,6 @@ Il est procédé, en premier lieu, à une réécriture partielle de l’échelle
 (1) Voir infra, le commentaire des articles 46 et 47 du projet de loi.
 
 <!-- p. 401 -->
-<!-- entete-page: — 401 — -->
 
 - le TIG, qui figurait jusqu’alors à la sixième place, devient la troisième peine correctionnelle (3° et 4°) ;
 
@@ -9871,7 +9474,6 @@ Le régime applicable au prononcé de cette nouvelle peine, appelée « détenti
 Cette nouvelle peine emprunte à l’assignation à résidence sous surveillance électronique prononcée à l’égard d’une personne mise en examen dans le cadre d’une information judiciaire ou d’une personne faisant l’objet d’une convocation par procès-verbal ou d’une comparution immédiate (1), et au placement sous surveillance électronique comme modalité d’exécution des peines d’emprisonnement de moins de deux ans (2).
 
 <!-- p. 402 -->
-<!-- entete-page: — 402 — -->
 
 Le VII, qui crée un nouvel article 20-2 au sein de l’ordonnance du 2 février 1945 relative à l’enfance délinquante, rend cette nouvelle peine applicable aux mineurs délinquants, sous réserve de certains aménagements reprenant les règles prévues par l’ordonnance de 1945 en matière de justice des mineurs et consacrées par le Conseil constitutionnel au rang de principes fondamentaux reconnus par les lois de la République (3) :
 
@@ -9894,7 +9496,6 @@ Il est par ailleurs proposé d’étendre les peines de stage encourues en regro
 - les règles relatives au déroulement du stage et aux frais qu’il génère, figurant aux articles 131-35-1 et 131-35-2 du code pénal, sont regroupées et (1) Articles 142-5 à 142-13 du code de procédure pénale. (2) Articles 723-7 à 723-13-1 du même code. (3) Ces règles sont fondées sur l’atténuation de la responsabilité pénale des mineurs en fonction de l’âge ainsi que la nécessité de rechercher le relèvement éducatif et moral des enfants délinquants par des mesures adaptées à leur âge et à leur personnalité, prononcées par une juridiction spécialisée ou selon des procédures appropriées.
 
 <!-- p. 403 -->
-<!-- entete-page: — 403 — -->
 
 clarifiées : le stage, dont la durée ne pourra excéder un mois, sera par principe effectué aux frais du condamné, sauf décision contraire de la juridiction, et dans un délai de six mois à compter de la condamnation définitive, sauf cas exceptionnel (deuxième et troisième alinéas) ;
 
@@ -9917,7 +9518,6 @@ D’une part, il élargit les conditions de mise en œuvre de la peine de TIG d�
 - par l’extension, à titre expérimental et dans des conditions précisées par décret en Conseil d’État, de cette liste aux coopératives, mutuelles, unions, sociétés d’assurance mutuelles, fondations ou associations relevant du champ de l’économie sociale et solidaire et poursuivant un but d’utilité sociale. L’expérimentation serait limitée à vingt départements et n’excéderait pas trois ans, au terme desquels une évaluation de ses résultats serait communiquée au Parlement (X).
 
 <!-- p. 404 -->
-<!-- entete-page: — 404 — -->
 
 Ces améliorations du droit régissant le TIG sont la traduction de propositions formulées par votre rapporteur, conjointement avec M. David Layani, dans le cadre d’une mission que leur avait confiée le Gouvernement et au terme de laquelle il est apparu nécessaire de remédier au « manque patent de dynamique » de cette peine, « lié tout autant à la faiblesse des prescriptions judiciaires, qu’à la complexité de sa mise en œuvre et la durée excessive de son exécution » (1).
 
@@ -9940,7 +9540,6 @@ Enfin, elle a adopté une disposition permettant le prononcé de peines privativ
 M. Édouard Philippe, mars 2018, p. 7. (2) Avis n° 394535 sur un projet de loi de programmation pour la justice 2018-2022, 12 avril 2018.
 
 <!-- p. 405 -->
-<!-- entete-page: — 405 — -->
 
 l’amende et le prononcé de la peine de TIG en même temps que l’emprisonnement, et non pas seulement à la place.
 
@@ -9967,7 +9566,6 @@ S’agissant de l’architecture générale des peines correctionnelles, sur pro
 Par ailleurs, à l’initiative du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission est revenue sur la possibilité, ouverte par le Sénat, de prononcer cumulativement une peine de prison ou d’amende et une peine privative ou restrictive de droits. Sur proposition de votre rapporteur et avec l’avis favorable du Gouvernement, la Commission a également supprimé la possibilité, permise par le Sénat, de prononcer en même temps une peine de TIG et une peine d’emprisonnement. Ces deux possibilités auraient généré une aggravation très importante et injustifiée de la répression ainsi qu’une multiplication des courtes peines.
 
 <!-- p. 406 -->
-<!-- entete-page: — 406 — -->
 
 # b. Les travaux d’intérêt général
 
@@ -9990,7 +9588,6 @@ Suivant l’avis favorable de votre rapporteur et du Gouvernement, la Commission
 (1) En cours de création par le projet de loi relatif à la croissance et à la transformation des entreprises, ces sociétés sont dotées de statuts qui définissent une mission assignant la poursuite d’objectifs sociaux et environnementaux.
 
 <!-- p. 407 -->
-<!-- entete-page: — 407 — -->
 
 Article 43 bis (art. 131-30-3 [nouveau] du code pénal) Peine obligatoire complémentaire d’interdiction du territoire français pour
 
@@ -10021,7 +9618,6 @@ L’interdiction judiciaire du territoire français est une peine, définie à l
 Parmi les nombreuses infractions concernées, figurent les crimes contre l’humanité et contre l’espèce humaine, les crimes et délits de guerre, des atteintes à la personne humaine, à l’intégrité physique ou psychique de la personne ou à sa dignité, des appropriations frauduleuses, des atteintes aux biens, des atteintes aux intérêts fondamentaux de la Nation, les actes de terrorisme, des atteintes à la paix publique, à l’autorité de la justice, à l’administration publique et à la confiance publique ou encore l’aide à l’entrée et au séjour irréguliers.
 
 <!-- p. 408 -->
-<!-- entete-page: — 408 — -->
 
 Le législateur a récemment étendu cette liste aux violences aggravées ayant entraîné une incapacité totale de travail supérieure à huit jours, aux violences habituelles sur personne vulnérable, aux violences commises avec usage ou menace d’une arme sur une personne dépositaire de l’autorité publique en bande organisée ou avec guet-apens, aux manœuvres dolosives en vue d’un mariage forcé à l’étranger, à l’embuscade, aux agressions sexuelles et leur tentative, à la tentative des infractions à la législation sur les stupéfiants, à l’interruption illégale de grossesse sans le consentement de l’intéressé, à des atteintes aux libertés de la personne, aux vols aggravés ou encore aux destructions, dégradations ou détériorations d’un bien d’autrui par l’effet d’une substance explosive, d’un incendie ou d’un moyen dangereux pour les personnes (1).
 
@@ -10038,7 +9634,6 @@ Certaines personnes étrangères bénéficient d’une protection particulière 
 (1) Par la loi n° 2018-778 du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie. (2) Sont visés l’étranger, ne vivant pas en état de polygamie, père ou mère d’un enfant français mineur résidant en France, s’il établit contribuer effectivement à l’entretien et à l’éducation de l’enfant, depuis sa naissance ou depuis un an en cas de reconnaissance postérieure ; l’étranger marié depuis au moins trois ans avec un conjoint de nationalité française à condition que le mariage soit antérieur aux faits ayant entraîné la condamnation, que la communauté de vie n’ait pas cessé et que le conjoint ait conservé la nationalité française ; l’étranger justifiant qu’il réside habituellement en France depuis plus de quinze ans, sauf s’il était titulaire pendant cette période d’une carte de séjour temporaire ou pluriannuelle portant la mention « étudiant » ; l’étranger résidant régulièrement depuis plus de dix ans en France, sauf s’il était titulaire pendant cette période d’une carte de séjour temporaire ou pluriannuelle portant la mention « étudiant » ; l’étranger titulaire d’une rente d’accident du travail ou de maladie professionnelle servie par un organisme français et dont le taux d’incapacité permanente est égal ou supérieur à 20 %. (3) Sont concernés l’étranger qui justifie par tous moyens résider en France habituellement depuis qu’il a atteint au plus l’âge de treize ans ; l’étranger qui réside régulièrement en France depuis plus de vingt ans ; l’étranger qui réside régulièrement en France depuis plus de dix ans et qui, ne vivant pas en état de polygamie, est marié depuis au moins quatre ans avec un ressortissant français ayant conservé la nationalité française, à condition que ce mariage soit antérieur aux faits ayant entraîné sa condamnation et que la communauté de vie n’ait pas cessé depuis le mariage ou, sous les mêmes conditions, avec un ressortissant étranger qui justifie par tous moyens résider en France habituellement depuis qu’il a atteint
 
 <!-- p. 409 -->
-<!-- entete-page: — 409 — -->
 
 \2.  Le dispositif proposé
 
@@ -10059,7 +9654,6 @@ Enfin, la peine d’interdiction du territoire français est déjà encourue à 
 au plus l’âge de treize ans ; l’étranger qui réside régulièrement en France depuis plus de dix ans et qui, ne vivant pas en état de polygamie, est père ou mère d’un enfant français mineur résidant en France, à condition qu’il établisse contribuer effectivement à l’entretien et à l’éducation de l’enfant depuis la naissance de celui-ci ou depuis au moins un an ; l’étranger qui réside en France sous couvert du titre de séjour portant la mention « vie privée et familiale » délivré en raison de l’exceptionnelle gravité de son état de santé.
 
 <!-- p. 410 -->
-<!-- entete-page: — 410 — -->
 
 Article 43 ter (art. 132-16-5 du code pénal) Systématisation de l’aggravation de la peine
 
@@ -10092,7 +9686,6 @@ L’état de récidive légale constitue une cause aggravante de la peine, ce qu
 (1) Elle se distingue du concours d’infractions (l’auteur n’a pas fait l’objet d’une condamnation définitive entre les deux infractions commises) et de la réitération d’infractions (la personne a déjà été condamnée définitivement pour une infraction et en commet une nouvelle qui ne répond pas aux conditions de la récidive légale).
 
 <!-- p. 411 -->
-<!-- entete-page: — 411 — -->
 
 - un doublement des peines d’emprisonnement et d’amende encourues pour la seconde infraction, sous réserve des règles applicables aux crimes ;
 
@@ -10118,7 +9711,6 @@ L’état de récidive légale constitue une cause aggravante de la peine, ce qu
 En application de l’article 132-16-5 du code pénal, l’état de récidive légale ne peut être relevé par la juridiction saisie de la seconde infraction que lorsqu’il est mentionné dans l’acte de poursuites ou, lorsqu’il n’y est pas mentionné, « dès lors qu’au cours de l’audience la personne poursuivie en a été informée et qu’elle a été mise en mesure d’être assistée d’un avocat et de faire valoir ses observations ».
 
 <!-- p. 412 -->
-<!-- entete-page: — 412 — -->
 
 \2.  Le dispositif proposé
 
@@ -10143,7 +9735,6 @@ D’autre part, l’obligation faite à la juridiction de jugement de relever d�
 * *     *
 
 <!-- p. 413 -->
-<!-- entete-page: — 413 — -->
 
 Article 43 quater (art. 132-29, 132-35 à 132-39, 132-42, 132-47 à 132-50 du code pénal
 
@@ -10176,7 +9767,6 @@ En vertu des articles 132-29 à 132-39 du code pénal, le sursis simple a pour e
 Il ne peut être prononcé que lorsque le prévenu n’a pas fait l’objet, au cours des cinq années précédentes, d’une peine de réclusion ou d’emprisonnement pour un crime ou un délit de droit commun (article 132-30).
 
 <!-- p. 414 -->
-<!-- entete-page: — 414 — -->
 
 Par ailleurs, il ne peut s’appliquer qu’à certaines peines limitativement énumérées par l’article 132-31 pour la matière criminelle et contraventionnelle (1) et l’article 132-34 en matière contraventionnelle (2).
 
@@ -10201,7 +9791,6 @@ Lorsque la personne condamnée ne commet pas de nouvelle infraction pendant ce d
 (1) Peines d’emprisonnement de cinq ans au plus, peines d’amende, peines de jour-amende, peines privatives ou restrictives de droits mentionnées à l’article 131-6 à l’exception de la confiscation et peines complémentaires mentionnées à l’article 131-10 à l’exception de la confiscation, de la fermeture d’établissement et de l’affichage (2) Peines d’amendes de la cinquième classe, peines restrictives de droits de l’article 131-14 à l’exception de la confiscation et certaines peines complémentaires prévues à l’article 131-16 du même code.
 
 <!-- p. 415 -->
-<!-- entete-page: — 415 — -->
 
 est soumise, la condamnation est réputée non avenue (article 132-52). Dans le cas contraire, le SME peut faire l’objet, en tout ou partie, d’une révocation (articles 132-47 à 132-51) :
 
@@ -10224,7 +9813,6 @@ Ainsi, toute nouvelle condamnation à une peine d’emprisonnement ou de réclus
 Toutefois, la juridiction pourrait, « par décision spéciale et motivée », ne pas révoquer le sursis, ne le révoquer que partiellement et limiter les effets de la dispense à un ou plusieurs sursis précédemment accordés (5°).
 
 <!-- p. 416 -->
-<!-- entete-page: — 416 — -->
 
 # b. Le rapprochement des conditions de révocation du SME sur celles du sursis simple
 
@@ -10249,7 +9837,6 @@ La Commission a substitué à ces dispositions de nouvelles dispositions amélio
 Il est ainsi proposé de permettre à la juridiction d’assortir la révocation du sursis simple de l’exécution provisoire afin que, si elle l’estime nécessaire, elle puisse ordonner l’incarcération immédiate du condamné pour l’exécution de la peine révoquée. Cette précision permettra de remédier aux actuelles divergences d’application entre les juridictions et d’aligner le régime de la révocation du sursis simple sur celui des actuels sursis avec mise à l’épreuve et sursis avec obligation d’accomplir un travail d’intérêt général (et donc du futur sursis probatoire), laissant ainsi à la juridiction la possibilité, quel que soit le sursis prononcé, d’aménager la peine révoquée ou d’ordonner l’incarcération immédiate ou différée du condamné.
 
 <!-- p. 417 -->
-<!-- entete-page: — 417 — -->
 
 * *     *
 
@@ -10276,7 +9863,6 @@ Deux lois ont récemment modifié les règles applicables en la matière :
 Le Sénat a approuvé cet article sous réserve, d’une part, de maintenir le recours par priorité au secteur associatif pour les enquêtes pré-sentencielles et, d’autre part, d’étendre la mise en œuvre de la procédure d’ajournement aux fins d’investigations pour permettre le prononcé de toutes les peines, sans limitation.
 
 <!-- p. 418 -->
-<!-- entete-page: — 418 — -->
 
 # Modifications apportées par la Commission
 
@@ -10297,7 +9883,6 @@ Le principe d’individualisation des peines, qui a aujourd’hui valeur constit
 (1) Décision n° 2005-520 DC du 22 juillet 2005, Loi précisant le déroulement de l’audience d’homologation de la comparution sur reconnaissance préalable de culpabilité, cons. 3 ; décision n° 2007-553 DC du 3 mars 2007, Loi relative à la prévention de la délinquance, cons. 28.
 
 <!-- p. 419 -->
-<!-- entete-page: — 419 — -->
 
 chaque espèce » (1), n’implique toutefois pas « que la peine soit exclusivement déterminée en fonction de la personnalité de l’auteur de l’infraction » (2).
 
@@ -10322,7 +9907,6 @@ Par ailleurs, durant l’information judiciaire, en application du même article
 (1) Décision n° 2010-6/7 QPC du 11 juin 2010, M. Stéphane A. et autres [Article L. 7 du code électoral], cons. 4. (2) Décision n° 2007-554 DC du 9 août 2007, Loi renforçant la lutte contre la récidive des majeurs et des mineurs, cons. 13.
 
 <!-- p. 420 -->
-<!-- entete-page: — 420 — -->
 
 La rédaction des articles 41 et 81 du code de procédure pénale conduit à ce que ces enquêtes soient par priorité confiées au secteur associatif, sauf si une impossibilité matérielle justifie de saisir le service pénitentiaire d’insertion et de probation (SPIP). Il en allait différemment avant 2012 (1), où le procureur de la République ou le juge d’instruction pouvait les confier indifféremment au SPIP, au service compétent de la protection judiciaire de la jeunesse ou à toute personne habilitée.
 
@@ -10349,7 +9933,6 @@ Le Gouvernement a proposé trois mesures afin de développer les enquêtes de pe
 (1) Loi n° 2012-409 du 27 mars 2012 de programmation relative à l’exécution des peines. (2) Par la loi n° 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales.
 
 <!-- p. 421 -->
-<!-- entete-page: — 421 — -->
 
 - autoriser le ministère public à requérir de telles enquêtes y compris « après le renvoi d’une personne devant le tribunal correctionnel par le juge d’instruction, lorsque celle-ci est en détention provisoire » (2° du I).
 
@@ -10376,7 +9959,6 @@ La Commission est revenue sur certaines de ces modifications.
 En premier lieu, sur proposition de votre rapporteur et avec l’avis favorable du Gouvernement, elle a adopté une solution de compromis sur la mise en œuvre des enquêtes pré-sentencielles, entre, d’une part, la proposition initiale du Gouvernement, qui consistait à prévoir, en premier recours, la compétence des services pénitentiaires d’insertion et de probation (SPIP), et, d’autre part, la position du Sénat qui a maintenu le recours par priorité au secteur associatif et l’intervention à titre subsidiaire (« en cas d’impossibilité matérielle ») des SPIP.
 
 <!-- p. 422 -->
-<!-- entete-page: — 422 — -->
 
 Il est proposé de supprimer le recours à titre subsidiaire aux SPIP mais de conserver, dans l’ordre d’énumération, la place prépondérante du secteur associatif. Cette rédaction permettra une complémentarité des interventions entre les SPIP et le secteur associatif dans le champ pré-sentenciel, ainsi que, dans certains cas, des évaluations approfondies afin d’éviter le prononcé de peines d’emprisonnement ferme et un rôle de coordination des SPIP, sans instituer une primauté de ces derniers sur les associations.
 
@@ -10395,7 +9977,6 @@ Pour le Gouvernement, « en plaçant l’ensemble des acteurs de la justice à u
 Pour sa mise en place pratique, le DUP consolidera les données des différents systèmes d’information existants et pourra s’appuyer sur l’expérience acquise dans le cadre de la mise en œuvre du répertoire des données à caractère personnel prévu à l’article 706-56-2 du code de procédure pénale pour les personnes encourant un suivi socio-judiciaire.
 
 <!-- p. 423 -->
-<!-- entete-page: — 423 — -->
 
 Votre rapporteur se félicite de l’expérimentation proposée par le Gouvernement, laquelle permettra aux juridictions et à leurs partenaires de disposer, en un seul endroit et de manière dématérialisée, de l’ensemble des éléments sur la personnalité d’un individu.
 
@@ -10424,7 +10005,6 @@ Les règles applicables au prononcé et à l’aménagement des peines de prison
 - la loi pénitentiaire du 24 novembre 2009, qui a affirmé le caractère subsidiaire de l’emprisonnement ferme ainsi que la nécessité de prévoir son aménagement et relevé à deux ans le seuil d’aménagement des peines d’emprisonnement ;
 
 <!-- p. 424 -->
-<!-- entete-page: — 424 — -->
 
 - la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, qui a réaffirmé le principe d’individualisation des peines par l’abrogation des « peines planchers » et renforcé l’obligation de motivation des peines d’emprisonnement sans sursis ainsi que des refus d’aménagement.
 
@@ -10449,7 +10029,6 @@ Dans ce cas, « si la personnalité et la situation du condamné le permettent, 
 Le code pénal définit quatre modalités d’aménagement d’une peine d’emprisonnement ferme pour une personne qui justifie de l’exercice d’une activité professionnelle, du suivi d’un stage, d’un enseignement ou d’une formation professionnelle, de la recherche d’un emploi, de la participation à la vie de sa famille, du suivi d’un traitement médical ou d’efforts sérieux de réadaptation sociale :
 
 <!-- p. 425 -->
-<!-- entete-page: — 425 — -->
 
 - la semi-liberté : elle astreint la personne à rejoindre l’établissement pénitentiaire en fonction du temps nécessaire à l’activité en vue de laquelle elle a été admise à ce régime (articles 132-25 et 132-26) ;
 
@@ -10468,7 +10047,6 @@ Toutes les personnes condamnées à de l’emprisonnement ferme ne sont pas inca
 En l’absence de mandat de dépôt ou de maintien en détention de la personne condamnée, les modalités d’exécution de la peine prononcée à son égard peuvent être décidées, ab initio, par la juridiction de jugement (articles 132-25 à
 
 <!-- p. 426 -->
-<!-- entete-page: — 426 — -->
 
 132-26-3 du code pénal) ou postérieurement au jugement par le juge de l’application des peines qui examine la situation des condamnés libres (articles 474 et 723-15 du code de procédure pénale).
 
@@ -10869,7 +10447,6 @@ des peines, pp
 p. 13-14.
 
 <!-- p. 429 -->
-<!-- entete-page: — 429 — -->
 
 sursis–travail d’intérêt général et 5 000 conversions en jour-amende. 1 000 libérations conditionnelles avaient été accordées, 500 placements en extérieur et un nombre réduit de semi-libertés.
 
@@ -10902,7 +10479,6 @@ Suivant les propositions formulées dans le cadre du chantier de la justice cons
 (1) En particulier la loi n° 2005-1549 du 12 décembre 2005 relative au traitement de la récidive des infractions pénales, la loi n° 2007-1198 du 10 août 2007 renforçant la lutte contre la récidive des majeurs et des mineurs et la loi n° 2012-409 du 27 mars 2012 de programmation relative à l’exécution des peines.
 
 <!-- p. 430 -->
-<!-- entete-page: — 430 — -->
 
 # de celles, plus longues, permettant de punir sévèrement l’auteur de l’infraction et de préparer sa sortie de détention.
 
@@ -10933,7 +10509,6 @@ Le champ des peines d’emprisonnement ferme susceptibles d’être aménagées 
 arrêts de cour d’assises], § 8.
 
 <!-- p. 431 -->
-<!-- entete-page: — 431 — -->
 
 Aux termes des nouveaux articles 132-25 et 132-26 du code pénal, ces peines devront être aménagées sous le régime de la semi-liberté, du placement à l’extérieur ou de la détention à domicile sous surveillance électronique, qui est appelé à remplacer l’actuel placement sous surveillance électronique, par cohérence avec la création, par l’article 43 du projet de loi, de cette nouvelle peine correctionnelle à l’article 131-3 du code pénal (II).
 
@@ -10956,7 +10531,6 @@ Lorsque le quantum de peine prononcé sera inférieur ou égal à un an, et donc
 - à défaut d’éléments suffisants pour choisir entre ces trois modalités de personnalisation de la peine, elle pourra ordonner la convocation de la personne devant le juge de l’application des peines et le service pénitentiaire d’insertion et de probation pour le prononcé de la mesure adéquate, dans les conditions prévues par l’article 723-15 du code de procédure pénale (2°) ;
 
 <!-- p. 432 -->
-<!-- entete-page: — 432 — -->
 
 - pour les peines de six mois à un an, elle pourra « décerner un mandat de dépôt à effet différé », qui aura pour conséquence d’interdire tout aménagement de peine a posteriori par le juge de l’application des peines et d’ordonner la convocation du condamné dans un délai d’un mois devant le procureur de la République afin qu’il fixe la date d’incarcération (3°) ;
 
@@ -10971,7 +10545,6 @@ Le renforcement de l’obligation de motivation spéciale des peines de prison f
 La création d’un mandat de dépôt à effet différé sera propice à une mise à exécution plus rapide des peines d’emprisonnement ferme que la juridiction a estimé indispensable de prononcer et de mettre en œuvre. La fixation de la date d’incarcération de la personne condamnée par le procureur de la République permettra que soient mieux prises en compte la capacité d’accueil de l’établissement pénitentiaire concerné et la situation de la personne condamnée, ce qui contribuera à la maîtrise de la surpopulation carcérale d’une part et évitera les ruptures de parcours – personnelles ou professionnelles – souvent induites par une incarcération. (1) Article 397-4 du code de procédure pénale. (2) Article 465 du même code. (3) Article 465-1 du même code.
 
 <!-- p. 433 -->
-<!-- entete-page: — 433 — -->
 
 La contrepartie de ces évolutions réside dans la nécessaire limitation du recours aux aménagements décidés après le jugement par le juge de l’application des peines sur le fondement des articles 474 et 723-15 du code de procédure pénale :
 
@@ -10998,7 +10571,6 @@ La commission des Lois du Sénat, suivant ses rapporteurs, est revenue sur nombr
 - elle a supprimé la saisine automatique du juge de l’application des peines dans le cadre de la procédure d’aménagement des peines de
 
 <!-- p. 434 -->
-<!-- entete-page: — 434 — -->
 
 l’article 723-15 du code de procédure pénale afin de laisser à la juridiction de jugement la compétence exclusive de décider de recourir ou non à cette procédure.
 
@@ -11017,7 +10589,6 @@ En dernier lieu, la Commission, suivant l’avis favorable de votre rapporteur, 
 À ce dispositif progressif, cohérent et équilibré, permettant de diminuer le prononcé des courtes peines d’emprisonnement, le Sénat avait en effet substitué un dispositif de nature à augmenter de façon significative et excessive, le nombre des incarcérations.
 
 <!-- p. 435 -->
-<!-- entete-page: — 435 — -->
 
 Par le même amendement, a été rétablie la peine de détention à domicile sous surveillance électronique qui allie un contrôle strict des mouvements du condamné à un suivi du service pénitentiaire d’insertion et de probation en milieu ouvert, propice à la réinsertion du condamné.
 
@@ -11044,7 +10615,6 @@ Le régime applicable aux réductions de peines a fait l’objet de deux modific
 - la loi du 21 juillet 2016 prorogeant l’application de la loi du 3 avril 1955 relative à l’état d’urgence a exclu les personnes condamnées pour terrorisme du bénéfice du crédit « automatique » de réduction de peine.
 
 <!-- p. 436 -->
-<!-- entete-page: — 436 — -->
 
 # Modifications apportées au Sénat
 
@@ -11071,7 +10641,6 @@ Ces crédits peuvent toutefois être retirés par le juge de l’application des
 - lorsque la personne condamnée qui était atteinte, au moment des faits, d’un trouble psychique ou neuropsychique ayant altéré son discernement ou entravé le contrôle de ses actes, refuse les soins qui lui sont proposés.
 
 <!-- p. 437 -->
-<!-- entete-page: — 437 — -->
 
 Les personnes condamnées pour actes de terrorisme – hors les cas de provocation à la commission d’actes de terrorisme, d’apologie de tels actes et d’entrave intentionnelle au blocage de sites terroristes – sont exclues du bénéfice de ces crédits (article 721-1-1).
 
@@ -11094,7 +10663,6 @@ Sauf décision contraire du juge de l’application des peines, cette réduction
 Le présent article vise à supprimer les crédits de réduction de peine « automatiques » (1°, 2°, 4°, 5° et 6° du I et II) et adapter, en conséquence, l’actuel régime de réduction de peine supplémentaire accordée pour « efforts sérieux de réadaptation sociale ».
 
 <!-- p. 438 -->
-<!-- entete-page: — 438 — -->
 
 La réduction supplémentaire de peine deviendrait ainsi la seule réduction susceptible d’être accordée aux seuls condamnés manifestant des efforts sérieux de réadaptation sociale, dans les mêmes proportions qu’aujourd’hui mais en tenant compte des efforts de formation du condamné, de son travail en détention ou de sa participation à des activités culturelles, de ses recherches d’emploi, de l’indemnisation des parties civiles et de sa soumission à des mesures d’examen, de traitement ou de soins (3°).
 
@@ -11115,7 +10683,6 @@ Contrairement à une idée reçue, les crédits « automatiques » de réduction
 * *     *
 
 <!-- p. 439 -->
-<!-- entete-page: — 439 — -->
 
 Article 45 bis B (art. 785 du code de procédure pénale) Allongement du délai de demande de réhabilitation judiciaire
 
@@ -11146,7 +10713,6 @@ Cette réhabilitation est de plein droit, en raison de l’absence de condamnati
 Elle peut également être prononcée par décision juridictionnelle de la chambre de l’instruction constatant que l’intéressé s’est totalement réinséré et amendé. Dans ce cas, l’article 785 du code de procédure pénale prévoit qu’elle ne peut être demandée en justice, du vivant du condamné, que par celui-ci ou son représentant légal. En cas de décès du condamné, la demande peut être suivie par son conjoint, ses ascendants ou ses descendants, qui peuvent
 
 <!-- p. 440 -->
-<!-- entete-page: — 440 — -->
 
 # également la former mais seulement dans un délai d’un an à compter de la date du décès.
 
@@ -11171,7 +10737,6 @@ Afin d’améliorer la connaissance des magistrats sur l’état réel des condi
 (1) Extrait de l’exposé sommaire de l’amendement n° 141 déposé au Sénat par M. Jean-Pierre Sueur.
 
 <!-- p. 441 -->
-<!-- entete-page: — 441 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -11196,7 +10761,6 @@ Reprise d’une disposition que le Sénat avait adoptée lors de la discussion, 
 Sur proposition de M. Jacques Bigot et des membres du groupe Socialiste et républicain, avec l’avis favorable de la commission des Lois et défavorable du Gouvernement, le Sénat a prévu que ce rapport fasse l’objet d’échanges au sein du conseil de juridiction et soit présenté au sein des conseils locaux de sécurité et de prévention de la délinquance ainsi qu’au sein des conseils intercommunaux de sécurité et de prévention de la délinquance.
 
 <!-- p. 442 -->
-<!-- entete-page: — 442 — -->
 
 La Commission, suivant l’avis favorable de votre rapporteur, a adopté un amendement de suppression de cet article déposé par le Gouvernement.
 
@@ -11229,7 +10793,6 @@ Le présent article est issu de l’adoption par le Sénat d’un amendement du 
 La Commission a adopté cet article sans modification.
 
 <!-- p. 443 -->
-<!-- entete-page: — 443 — -->
 
 Le présent article modifie l’article L. 132-5 du code de la sécurité intérieure afin de permettre aux conseils locaux de sécurité et de prévention de la délinquance (CLSPD) de traiter, à la demande de leurs membres et plus seulement celle de l’autorité judiciaire, des questions relatives à l’exécution des peines et à la prévention de la récidive.
 
@@ -11254,7 +10817,6 @@ La loi du 15 août 2014 relative à l’individualisation des peines et renforç
 (1) Article L. 132-4 du code de la sécurité intérieure. (2) Articles D. 132-7 à D. 132-10 du même code.
 
 <!-- p. 444 -->
-<!-- entete-page: — 444 — -->
 
 # Modifications apportées au Sénat
 
@@ -11281,7 +10843,6 @@ Le présent article généralise la possibilité de prononcer une mesure de suiv
 Créé par la loi du 17 juin 1998 relative à la prévention et à la répression des infractions sexuelles, le suivi socio-judiciaire a vu son champ d’application s’élargir au fil des années pour concerner également, depuis la loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, les personnes condamnées pour actes de terrorisme.
 
 <!-- p. 445 -->
-<!-- entete-page: — 445 — -->
 
 # Modifications apportées au Sénat
 
@@ -11302,7 +10863,6 @@ Liste des infractions pour lesquelles le suivi socio-judiciaire est encouru – 
 (1) Pour les auteurs de ces infractions lorsqu’elles sont commises sur un mineur de 15 ans par un ascendant légitime, naturel ou adoptif, ou par toute autre personne ayant autorité sur la victime, le suivi socio-judiciaire est obligatoire en matière correctionnelle lorsqu’il s’agit de violences habituelles, sauf en cas de condamnation à une peine d’emprisonnement assortie du sursis avec mise à l’épreuve ou si le tribunal correctionnel considère, par décision spécialement motivée, qu’il n’y a pas lieu de prononcer cette mesure ; en matière criminelle, la cour d’assises doit délibérer de façon spécifique sur cette question.
 
 <!-- p. 446 -->
-<!-- entete-page: — 446 — -->
 
 En cas de non-respect du suivi, le condamné encourt une peine d’emprisonnement de trois ans en matière délictuelle et sept ans en matière criminelle.
 
@@ -11323,7 +10883,6 @@ Repris d’une disposition que le Sénat avait adoptée lors de la discussion, e
 (1) Le tribunal de l’application des peines peut toutefois mettre fin à la mesure à l’issue d’un délai de trente ans. (2) Articles 723-29 à 723-39 du code de procédure pénale.
 
 <!-- p. 447 -->
-<!-- entete-page: — 447 — -->
 
 \3.  La position de la Commission
 
@@ -11344,7 +10903,6 @@ Adopté par la Commission sans modification
 Le présent article assouplit les conditions dans lesquelles une personne condamnée pour une infraction pour laquelle le suivi socio-judiciaire est encouru peut être placée sous surveillance électronique mobile dans le cadre d’une libération conditionnelle.
 
 <!-- p. 448 -->
-<!-- entete-page: — 448 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -11367,7 +10925,6 @@ La Commission a adopté cet article sans modification.
 * *     *
 
 <!-- p. 449 -->
-<!-- entete-page: — 449 — -->
 
 CHAPITRE II Dispositions relatives à la probation
 
@@ -11398,7 +10955,6 @@ Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, 
 Parmi les peines prévues par le code pénal, certaines sont plus particulièrement destinées à assortir la répression de l’auteur de l’infraction d’un accompagnement spécifique en faveur d’une sortie de la délinquance et de sa réinsertion sociale et professionnelle.
 
 <!-- p. 450 -->
-<!-- entete-page: — 450 — -->
 
 # a. Le sursis avec mise à l’épreuve
 
@@ -11421,7 +10977,6 @@ Il ne peut être ordonné si le prévenu le refuse ou n’est pas présent à l�
 Cette peine peut aussi résulter de la décision du juge de l’application des peines de surseoir à l’exécution d’une peine d’emprisonnement ferme de six mois maximum et d’ordonner l’accomplissement d’un TIG, l’inexécution de ce dernier pouvant donner lieu à une conversion de la partie non exécutée en jour-amende.
 
 <!-- p. 451 -->
-<!-- entete-page: — 451 — -->
 
 # c. La contrainte pénale
 
@@ -11451,7 +11006,6 @@ OBLIGATIONS ET INTERDICTIONS SUSCEPTIBLES D’ÊTRE IMPOSÉES DANS LE CADRE
 (1) Entre sa création en 2014 et le 1er janvier 2017, la contrainte pénale n’était encourue que par les auteurs de délits punis d’une peine d’emprisonnement d’une durée inférieure ou égale à cinq ans. (2) Votre rapporteur renvoie supra au commentaire de l’article 43 pour plus de précisions sur les obligations et interdictions susceptibles d’être prononcées par le cadre d’une contrainte pénale.
 
 <!-- p. 452 -->
-<!-- entete-page: — 452 — -->
 
 \2.  Le dispositif proposé
 
@@ -11472,7 +11026,6 @@ La juridiction pourra définir elle-même les obligations et interdictions auxqu
 (1) Deux condamnations assorties d’un tel sursis pour des délits identiques ou assimilés et se trouvant en état de récidive légale ou, dans le cas d’un crime ou d’un délit de violences volontaires, d’agressions ou d’atteintes sexuelles ou commis avec la circonstance aggravante de violences, une condamnation assortie de ce sursis.
 
 <!-- p. 453 -->
-<!-- entete-page: — 453 — -->
 
 Les autres dispositions du présent article procèdent aux coordinations rendues nécessaires par cette réforme et les dispositions de l’article 43 sur les peines de stages :
 
@@ -11499,7 +11052,6 @@ Cette peine pourrait être prononcée à la place ou en même temps que l’empr
 - le nouvel article 131-4-3 porterait sur les mesures de contrôle auxquelles le condamné serait soumis, qui seraient identiques à celles du SME ;
 
 <!-- p. 454 -->
-<!-- entete-page: — 454 — -->
 
 - le nouvel article 131-4-4 prévoirait les obligations spéciales susceptibles de lui être imposées, également identiques à celles du SME sous réserve de l’ajout de l’obligation d’accomplir un TIG et de l’injonction de soins ;
 
@@ -11522,7 +11074,6 @@ Plusieurs modifications ont cependant été apportées au texte initial afin d�
 - par l’ajout de trois obligations nouvelles demandées par les praticiens (restitution d’objet confisqué, justification du paiement des impôts et justification d’une comptabilité) :
 
 <!-- p. 455 -->
-<!-- entete-page: — 455 — -->
 
 - au travers de précisions sur les obligations de la personne faisant l’objet d’un sursis probatoire avec TIG (examen médical obligatoire avant d’exécuter les travaux) ;
 
@@ -11555,7 +11106,6 @@ Le Sénat a procédé à une réécriture d’ensemble de cet article tirant les
 Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission a rétabli le texte initial de cet article, sous réserve de plusieurs modifications destinées à améliorer le sursis probatoire renforcé.
 
 <!-- p. 456 -->
-<!-- entete-page: — 456 — -->
 
 \1.  L’état du droit
 
@@ -11584,7 +11134,6 @@ Sur le fond, il insère un nouvel article 741-2 afin de déterminer la procédur
 - à l’issue de cette évaluation, il adressera au juge de l’application des peines « un rapport comportant des propositions relatives au contenu et aux modalités de mise en œuvre des mesures de contrôle et d’assistance, des obligations et des interdictions » (deuxième alinéa), au vu duquel le juge déterminera ces mesures, obligations et interdictions si le tribunal ne l’a pas fait au moment du prononcé de la peine ou pourra les modifier, supprimer ou compléter si elles ont déjà été fixées (troisième alinéa) ;
 
 <!-- p. 457 -->
-<!-- entete-page: — 457 — -->
 
 - le juge devra statuer dans les quatre mois suivant la condamnation, « par ordonnance motivée, après réquisitions écrites du procureur de la République et après avoir entendu les observations du condamné ainsi que, le cas échéant, celles de son avocat », la personne condamnée conservant le droit de refuser l’accomplissement d’un travail d’intérêt général (quatrième alinéa) ;
 
@@ -11609,7 +11158,6 @@ Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, 
 (1) Aujourd’hui, ces associations ne peuvent pas prendre en charge la personne dans le cadre de la contrainte pénale et ne peuvent le faire dans le cadre d’un SME que si elles l’avaient suivie, avant sa condamnation, au titre d’une mesure de contrôle judiciaire.
 
 <!-- p. 458 -->
-<!-- entete-page: — 458 — -->
 
 * *     *
 
@@ -11638,7 +11186,6 @@ Le Sénat a supprimé cet article par cohérence avec son rejet, à l’article 
 La Commission, à l’initiative du Gouvernement et suivant l’avis favorable de votre rapporteur, a rétabli cet article dans une version améliorée.
 
 <!-- p. 459 -->
-<!-- entete-page: — 459 — -->
 
 \1.  L’état du droit
 
@@ -11663,7 +11210,6 @@ Les modalités d’exécution du placement sous surveillance électronique comme
 Le présent article précise, dans le code de procédure pénale, les modalités d’exécution de la détention à domicile sous surveillance électronique instituée comme nouvelle peine correctionnelle autonome à l’article 131-3 du code pénal (1) et comme modalité d’aménagement des peines de prison d’une durée égale ou inférieure à un an aux articles 132-19 et 132-25 du même code (2). (1) Voir supra, le commentaire de l’article 43 du projet de loi. (2) Voir supra, le commentaire de l’article 45 du projet de loi.
 
 <!-- p. 460 -->
-<!-- entete-page: — 460 — -->
 
 À cette fin, il substitue au titre Ier bis du livre V du code de procédure pénale, consacré à la contrainte pénale absorbée dans le nouveau sursis probatoire (1), un nouveau titre Ier bis consacré à la peine de détention à domicile sous surveillance électronique et composé des articles 713-42 à 713-44.
 
@@ -11686,7 +11232,6 @@ Le texte adopté est cependant amélioré afin de permettre au juge de l’appli
 - dans un souci de prévention de la récidive, lorsqu’il met fin de manière anticipée à la surveillance électronique en raison de la bonne conduite du condamné, de soumettre celui-ci jusqu’à la date de fin de peine aux mesures de contrôle de l’article 132-44 du code pénal ainsi qu’à certaines obligations ou (1) Voir supra, le commentaire des articles 43, 46 et 47.
 
 <!-- p. 461 -->
-<!-- entete-page: — 461 — -->
 
 interdictions spéciales prévues à l’article 132-45 du même code, telles que par exemple l’interdiction de contact avec la victime ou encore l’obligation de soins ;
 
@@ -11717,7 +11262,6 @@ Le présent article est issu de l’adoption par le Sénat d’un amendement du 
 Le présent article, issu de l’adoption par le Sénat d’un amendement de M. Henri Leroy et plusieurs sénateurs du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement, empêche l’octroi d’une seconde libération conditionnelle après l’échec d’une première.
 
 <!-- p. 462 -->
-<!-- entete-page: — 462 — -->
 
 En vertu des articles 729 à 733 du code de procédure pénale, la libération conditionnelle est une mesure d’aménagement de peine permettant la mise en liberté d’un condamné avant la date d’expiration normale de sa peine de prison sous réserve de respecter, pendant un délai d’épreuve, certaines obligations. En l’état du droit, elle peut être octroyée alors même qu’une précédente mesure de même nature avait échoué.
 
@@ -11740,7 +11284,6 @@ Adopté par la Commission avec modifications
 Le présent article systématise le prononcé d’une libération sous contrainte au bénéfice de toute personne ayant purgé les deux tiers d’une peine de prison de moins de cinq ans, sauf décision spécialement motivée du juge de l’application des peines, afin de réduire au maximum les « sorties sèches » de détention.
 
 <!-- p. 463 -->
-<!-- entete-page: — 463 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -11767,7 +11310,6 @@ Aux termes de l’article 720 du code de procédure pénale, le juge de l’appl
 - soit de prononcer une mesure de libération sous contrainte, ce qui entraîne l’exécution du reliquat de peine sous le régime de la semi-liberté, du (1) La commission de l’application des peines, présidée par le juge de l’application des peines et composée du procureur, du chef d’établissement ainsi que des membres du personnel de surveillance et du service pénitentiaire d’insertion et de probation, est chargée de donner son avis sur les aménagements de peine.
 
 <!-- p. 464 -->
-<!-- entete-page: — 464 — -->
 
 # placement à l’extérieur, du placement sous surveillance électronique ou de la libération conditionnelle ;
 
@@ -11788,7 +11330,6 @@ Le présent article tend à faciliter la mise en œuvre d’une mesure de libér
 (1) Jean-Jacques Urvoas, Rapport sur la mise en œuvre de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, octobre 2016, pp. 39-41.
 
 <!-- p. 465 -->
-<!-- entete-page: — 465 — -->
 
 En premier lieu, il rappelle, au premier alinéa de l’article 720 précité, le caractère obligatoire de l’examen, aux deux tiers de leur peine, de la situation des personnes condamnées à une ou plusieurs peines privatives de liberté d’une durée de cinq ans au plus, « afin que soit prononcée une libération sous contrainte ». Le juge de l’application des peines devra la décider après avis de la commission d’application des peines en déterminant la mesure d’exécution du reliquat de peine « la mieux adaptée à la situation du condamné ». Il ne pourra la refuser « qu’en constatant, par ordonnance spécialement motivée, qu’il est impossible de mettre en œuvre une de ces mesures au regard des exigences de l’article 707 » (1° et 2°).
 
@@ -11807,7 +11348,6 @@ Afin de tenir compte des observations formulées par le parquet du tribunal de g
 * *     *
 
 <!-- p. 466 -->
-<!-- entete-page: — 466 — -->
 
 Article 49 bis A (art 723-6-1 [nouveau] du code de procédure pénale) Agrément et conventionnement des structures
 
@@ -11836,7 +11376,6 @@ Le placement à l’extérieur, régi par les articles 132-25 et 132-26 du code 
 Le présent article complète les dispositions du code de procédure pénale par un nouvel article 723-6-1 permettant de doter ces structures d’un statut susceptible de sécuriser juridiquement et pérenniser financièrement leurs activités, qui jouent un rôle essentiel dans la réinsertion des personnes détenues :
 
 <!-- p. 467 -->
-<!-- entete-page: — 467 — -->
 
 - elles seraient agréées par l’État ;
 
@@ -11861,7 +11400,6 @@ Le présent article permet au juge de l’application des peines de prononcer, �
 (1) Rapport sur l’évaluation des politiques interministérielles d’insertion des personnes confiées à l’administration pénitentiaire par l’autorité́ judiciaire, juillet 2016, pp. 50-52.
 
 <!-- p. 468 -->
-<!-- entete-page: — 468 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -11892,7 +11430,6 @@ En l’absence de décision de placement, la personne condamnée pouvait saisir 
 La loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales avait abrogé ce dispositif, tirant les conséquences de sa faible utilisation et des critiques formulées à son encontre quant au suivi minimal de la personne concernée, au caractère quasi-automatique de sa mise en œuvre et aux craintes sur les motifs de son utilisation à des fins de gestion des flux de la population carcérale.
 
 <!-- p. 469 -->
-<!-- entete-page: — 469 — -->
 
 La suppression de ce dispositif s’était accompagnée de la création de la procédure de la libération sous contrainte (1), répondant au même objectif d’éviter les sorties « sèches » de prison, facteur de récidive.
 
@@ -11917,7 +11454,6 @@ La surveillance électronique de fin de peine ne présente plus d’intérêt pr
 (1) Procédure d’examen obligatoire de la situation, aux deux tiers de la peine, des personnes condamnées à une ou plusieurs peines privatives de liberté d’une durée de cinq ans au plus (article 720 du code de procédure pénale).
 
 <!-- p. 470 -->
-<!-- entete-page: — 470 — -->
 
 * *     *
 
@@ -11950,7 +11486,6 @@ La Commission a procédé à plusieurs modifications :
 - sur proposition de sa présidente, Mme Yaël Braun-Pivet, et suivant l’avis favorable de votre rapporteur et du Gouvernement, elle a modifié les conditions d’accès, par les services statistiques du ministère de la justice, aux données nominatives du logiciel Cassiopée, afin d’améliorer l’évaluation des politiques pénales ;
 
 <!-- p. 471 -->
-<!-- entete-page: — 471 — -->
 
 - à l’initiative de votre rapporteur et avec l’avis favorable du Gouvernement, elle a modifié les règles relatives au fichier national automatisé des empreintes génétiques afin d’en améliorer le fonctionnement et de renforcer la garantie des droits des personnes qui y figurent.
 
@@ -11973,7 +11508,6 @@ Pour ce qui concerne les règles applicables aux juridictions de l’application
 commises en concours exécute les peines prononcées de manière cumulative, à titre dérogatoire, le juge peut procéder à la confusion de ces peines, qui permet leur exécution simultanée.
 
 <!-- p. 472 -->
-<!-- entete-page: — 472 — -->
 
 surveillance électronique ou en placement extérieur sans surveillance de l’administration pénitentiaire – le condamné n’étant pas hébergé dans son établissement, le chef d’établissement n’a pas connaissance de son comportement – et en autorisant les délibérations par voie dématérialisée (III et IV).
 
@@ -11996,7 +11530,6 @@ Le VII vise à simplifier, à l’article 730-2, la procédure d’octroi de la 
 (1) La permission de sortir autorise un condamné à s’absenter d’un établissement pénitentiaire pendant une période de temps déterminée qui s’impute sur la durée de la peine en cours d’exécution afin de préparer la réinsertion professionnelle ou sociale du condamné, maintenir ses liens familiaux ou lui permettre d’accomplir une obligation exigeant sa présence. (2) Avis n° 394535 sur un projet de loi de programmation pour la justice 2018-2022, 12 avril 2018.
 
 <!-- p. 473 -->
-<!-- entete-page: — 473 — -->
 
 prison égale ou supérieure à dix ans pour une infraction pour laquelle la rétention ou la surveillance de sûreté est encourue.
 
@@ -12021,7 +11554,6 @@ Suivant ses rapporteurs, la commission des Lois du Sénat a approuvé l’essent
 2015, pp. 72-74. (3) Voir supra, le commentaire de l’article 46.
 
 <!-- p. 474 -->
-<!-- entete-page: — 474 — -->
 
 - elle a supprimé la possibilité de fixer par décret des règles de quorum ainsi que les cas et modalités dans lesquels la CAP pourrait délibérer par voie dématérialisée ;
 
@@ -12044,7 +11576,6 @@ Actuellement, la SDSE, service statistique ministériel au sens de la loi n° 51
 Cette situation freine le travail d’évaluation, qui implique de pouvoir constituer et suivre des cohortes d’individus et de rapprocher des informations relatives à une même personne enregistrées dans des fichiers différents ou dans un même fichier mais à des dates successives, lors de retours en justice. Pour le faire et s’assurer de la qualité du rapprochement, c’est-à-dire vérifier que des informations relatives à des personnes différentes ne soient pas rapprochées à tort, il est indispensable de disposer d’un identifiant commun. En l’absence d’un identifiant unique dans les fichiers de la justice, il appartient au statisticien de construire un tel identifiant, ce qui ne peut se faire que sur la base d’éléments nominatifs.
 
 <!-- p. 475 -->
-<!-- entete-page: — 475 — -->
 
 C’est pourquoi l’article 48-1 précité est modifié afin de permettre que, au-delà de l’autorité judiciaire, la SDSE, dans le cadre de sa mission de service statistique ministériel soumis au secret statistique, soit rendue destinataire de données nominatives issues de Cassiopée, dans des conditions précisées par décret en Conseil d’État.
 
@@ -12063,7 +11594,6 @@ D’autre part, il est proposé diverses modifications destinées à améliorer 
 - le refus par une personne condamnée de se soumettre au prélèvement entraînera de plein droit le retrait des seuls crédits de réduction de peine liés aux faits qui lui sont reprochés, à savoir ceux dont elle bénéficie au titre de la condamnation pour cette infraction et de celle fondant le prélèvement, à l’exclusion des autres réductions de peine (I D). (1) Rapport d’information (n° 1335, XVe législature) fait par MM. Didier Paris et Pierre Morel-À-L’Huissier en conclusion des travaux d’une mission d’information sur les fichiers mis à la disposition des forces de sécurité, octobre 2018. (2) CEDH, Aycaguer c. France, 22 juin 2017, n° 8806/12.
 
 <!-- p. 476 -->
-<!-- entete-page: — 476 — -->
 
 - les recherches en parentalité ne seront plus limitées aux parents en ligne directe, ce qui renforcera l’efficacité du FNAEG (1° du I E) ;
 
@@ -12088,7 +11618,6 @@ Introduit par la Commission
 Le présent article ouvre la possibilité aux personnes détenues placées en hospitalisation sans leur consentement de solliciter une remise en liberté médicale ou une suspension de peine pour raison médicale, afin d’améliorer la continuité de la prise en charge dont elles doivent faire l’objet.
 
 <!-- p. 477 -->
-<!-- entete-page: — 477 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -12113,7 +11642,6 @@ La juridiction qui accorde la suspension peut décider de soumettre le condamné
 Depuis la loi du 15 août 2014 précitée, une personne prévenue placée en détention provisoire peut également solliciter une mise en liberté pour motif médical. Cette procédure, prévue par l’article 147-1 du même code, s’inspire de la suspension médicale de peine prévue pour les personnes détenues condamnées.
 
 <!-- p. 478 -->
-<!-- entete-page: — 478 — -->
 
 La mise en liberté du prévenu peut être prononcée, sauf en cas de risque grave de renouvellement de l’infraction, dès lors qu’une expertise médicale établit qu’il est atteint « d’une pathologie engageant le pronostic vital ou que son état de santé physique ou mentale est incompatible avec le maintien en détention ». La personne remise en liberté peut alors être placée sous contrôle judiciaire ou assignée à résidence avec surveillance électronique. Cette remise en liberté peut toutefois prendre fin si les conditions ne sont plus réunies ou si la personne ne respecte pas les obligations qui lui ont été imposées. En cas d’amélioration de l’état de santé de la personne, il appartient au juge d’instruction de demander à nouveau son placement en détention provisoire.
 
@@ -12134,7 +11662,6 @@ Par ailleurs, il est proposé de modifier le délai à partir duquel, après l�
 des Lois de l’Assemblée nationale, Repenser la prison pour mieux réinsérer, pp. 45-46, mars 2018.
 
 <!-- p. 479 -->
-<!-- entete-page: — 479 — -->
 
 accomplie si une nouvelle expertise établit que leur état de santé physique ou mental est toujours durablement incompatible avec le maintien en détention et si le condamné justifie d’une prise en charge adaptée à sa situation, conformément à l’article 729 du même code. Aux termes de la nouvelle rédaction de cet article, le délai serait fixé à un an, au lieu de trois actuellement (3°).
 
@@ -12163,7 +11690,6 @@ Le présent article est issu de l’adoption par la commission des Lois du Séna
 À l’initiative du Gouvernement et suivant l’avis favorable de votre rapporteur, la Commission a supprimé cet article.
 
 <!-- p. 480 -->
-<!-- entete-page: — 480 — -->
 
 \1.  L’état du droit
 
@@ -12186,7 +11712,6 @@ Outre un rôle de représentation au sein des instances internationales compéte
 - assurer la mise à exécution des peines de confiscation prononcées par les juridictions françaises sur des biens ou une personne étrangère.
 
 <!-- p. 481 -->
-<!-- entete-page: — 481 — -->
 
 \3.  La position de la Commission
 
@@ -12217,7 +11742,6 @@ Le présent article est issu de l’adoption par le Sénat d’un amendement de 
 À l’initiative conjointe de votre rapporteur, du groupe La République en marche et du Gouvernement, la Commission a remplacé le dispositif adopté par le Sénat par celui initialement envisagé par le Gouvernement et présentant des garanties supérieures en termes de secret du vote, de sincérité du scrutin et de sécurité.
 
 <!-- p. 482 -->
-<!-- entete-page: — 482 — -->
 
 \1.  L’état du droit
 
@@ -12242,7 +11766,6 @@ Ainsi, seules 3,9 % des 53 000 personnes détenues titulaires du droit de vote l
 (1) Article D. 143-4 du code de procédure pénale.
 
 <!-- p. 483 -->
-<!-- entete-page: — 483 — -->
 
 Plusieurs propositions ont été formulées afin de faciliter le droit de vote en prison. En 2012, les sénateurs Jean-René Lecerf et Nicole Borvo Cohen-Seat recommandaient l’installation de bureaux de vote dans les établissements pénitentiaires, sous réserve d’adaptations aux spécificités de ces établissements (1). À la suite, notamment, d’une mobilisation et de recours formés devant le juge administratif par l’association Robin des lois (2), le précédent garde des Sceaux, M. Jean-Jacques Urvoas, avait annoncé, en mai 2017, des pistes de réflexion en faveur de l’introduction en détention du vote par correspondance sous pli fermé, sur le modèle de l’élection des députés représentant les Français de l’étranger, après avoir renoncé au lancement d’une expérimentation de bureaux de vote dans un centre pénitentiaire pour les élections de 2017, faute de temps et de base légale.
 
@@ -12263,7 +11786,6 @@ Cohen-Seat au nom de la commission des Lois du Sénat sur l’application de la 
 en personne au sein de leur établissement d’affectation, sans modification du périmètre des bureaux de vote, consistait, en réalité, en un vote par correspondance, lequel n’est pas autorisé par la loi dans cette circonstance (TA Poitiers, 17 novembre 2016, n° 1602559 et TA Paris, 21 mars 2017, n° 1703348/9).
 
 <!-- p. 484 -->
-<!-- entete-page: — 484 — -->
 
 L’Institut national de la statistique et des études économiques, désormais chargé de centraliser et mettre à jour l’ensemble des demandes d’inscription et de radiation sur les listes électorales communales au sein d’un répertoire électoral unique, devrait notifier aux chefs d’établissements pénitentiaires les communes dans lesquelles les personnes détenues sont inscrites afin que ceux-ci puissent transmettre le pli à la commune d’inscription de la personne, « au plus tard le vendredi précédant le scrutin ».
 
@@ -12288,7 +11810,6 @@ En effet, les dispositions adoptées par le Sénat soulevaient plusieurs difficu
 - un risque de stigmatisation des détenus, dans la mesure où les listes d’émargement sur lesquelles les détenus seraient identifiés comme les seuls votants par correspondance pourraient être consultées par tout électeur ;
 
 <!-- p. 485 -->
-<!-- entete-page: — 485 — -->
 
 - une charge supplémentaire pour les communes et les établissements pénitentiaires, à travers l’obligation faite aux 190 chefs d’établissements d’être en lien direct avec l’INSEE pour identifier les électeurs détenus pouvant voter par correspondance et d’adresser leurs votes à de très nombreuses communes ;
 
@@ -12313,7 +11834,6 @@ Le présent article vise à permettre l’affectation dans les établissements p
 Les règles applicables à l’incarcération des personnes prévenues n’ont pas fait l’objet de modifications législatives récentes. La loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement a consacré dans la loi l’existence de ces unités dédiées, en les réservant aux personnes condamnées.
 
 <!-- p. 486 -->
-<!-- entete-page: — 486 — -->
 
 # Modifications apportées au Sénat
 
@@ -12336,7 +11856,6 @@ Par ailleurs, l’article 726-2 prévoit, depuis 2016, un programme d’évaluat
 (1) Notamment l’article 10(2)(a) du Pacte international relatif aux droits civils et politiques et la règle 11(b) de l’ensemble de règles minima pour le traitement des détenus établi par les Nations Unies.
 
 <!-- p. 487 -->
-<!-- entete-page: — 487 — -->
 
 \2.  Le dispositif proposé
 
@@ -12359,7 +11878,6 @@ Tout en approuvant cet article, la Commission, sur proposition du Gouvernement e
 (1) Extrait de l’exposé sommaire de l’amendement n° 202 rect. bis déposé par le Gouvernement au Sénat.
 
 <!-- p. 488 -->
-<!-- entete-page: — 488 — -->
 
 - la décision d’affectation serait prise par l’autorité administrative, et non plus spécialement par le chef d’établissement, devrait être motivée et ne pourrait « intervenir qu’après une procédure contradictoire au cours de laquelle la personne concernée, qui peut être assistée de son avocat, présente ses observations orales ou écrites » ;
 
@@ -12386,7 +11904,6 @@ Le présent article adapte les règles d’urbanisme applicables aux opérations
 Il repousse en conséquence à 2022 la mise en œuvre effective du principe d’encellulement individuel.
 
 <!-- p. 489 -->
-<!-- entete-page: — 489 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -12695,7 +12212,6 @@ s effectuées e
 [^60]: 60 jo
 
 <!-- p. 491 -->
-<!-- entete-page: — 491 — -->
 
 Certains projets, qui font l’objet d’une évaluation environnementale, sont exemptés d’enquête publique, comme les projets de création de zone d’aménagement concerté et des projets de faible importance (1). Pour ceux-ci, la participation du public s’effectue par voie électronique, en application de l’article L. 123-19 de ce même code. Cette procédure plus courte consiste dans la mise à disposition du public du dossier par voie électronique, l’information de celui-ci, en ligne et par affichage en mairie, quinze jours avant l’ouverture de la participation électronique, laquelle est ouverte pour une durée d’au moins trente jours.
 
@@ -12716,7 +12232,6 @@ Conseil d’État, des demandes de permis de construire et de permis d’aménag
 biens.
 
 <!-- p. 492 -->
-<!-- entete-page: — 492 — -->
 
 # c. La mise en compatibilité des documents d’urbanisme
 
@@ -12803,7 +12318,6 @@ leur réinse
 # IAIRE
 
 <!-- p. 494 -->
-<!-- entete-page: — 494 — -->
 
 C’est à ce double défi qu’entend répondre le Gouvernement au travers du plan pénitentiaire annoncé par la garde des Sceaux le 12 septembre 2018 et financé à hauteur d’un milliard et demi d’euros. 15 000 places de prisons seront construites d’ici 2027, dont 7 000 livrées dès 2022. 2 500 places seront construites en maisons d’arrêt, le cas échéant avec un haut niveau de sécurité. Pour mieux adapter les régimes de détention, 2 000 places seront créées au sein de structures d’accompagnement vers la sortie (SAS) – situées en agglomération pour favoriser la réinsertion sociale et professionnelle, elles accueilleront les condamnés à des peines de moins d’un an ou à de longues peines en fin de détention – et deux prisons expérimentales centrées autour du travail et dotées de 360 places permettront d’intégrer des entreprises partenaires à la prise en charge en détention (voir, en annexe du présent rapport, la carte des 15 000 places de prison).
 
@@ -12822,7 +12336,6 @@ Cette dérogation à l’obligation de réaliser une enquête publique ne sera t
 Le gain de temps attendu par le Gouvernement est estimé à 45 à 120 jours.
 
 <!-- p. 495 -->
-<!-- entete-page: — 495 — -->
 
 # b. Recourir à la procédure d’expropriation d’extrême urgence
 
@@ -12845,7 +12358,6 @@ Enfin, pour remédier aux difficultés soulevées par la phase d’acquisition f
 (1) Ces deux nouveaux cas ont été ajoutés par la loi portant évolution du logement, de l’aménagement et du numérique. (2) Loi du 26 mars 2018 relative à l’organisation des Jeux Olympiques et Paralympiques de 2024.
 
 <!-- p. 496 -->
-<!-- entete-page: — 496 — -->
 
 Une telle cession n’est pas admise en l’état du droit, une collectivité publique ne pouvant céder un bien de son patrimoine privé à un prix inférieur à sa valeur réelle. Contraire aux principes d’égalité et de protection due au droit de propriété, cette pratique est assimilée à une aide indirecte et prohibée depuis la loi du 13 août 2004 relative aux libertés et responsabilités locales. Par exception, l’article L. 1511-3 du code général des collectivités territoriales permet à certaines collectivités territoriales (1) d’octroyer des aides sur leur territoire mais seulement en matière d’investissement immobilier des entreprises et de location de terrains ou d’immeubles, aux seules fins de création ou d’extension des activités économiques.
 
@@ -12864,7 +12376,6 @@ Introduit dans notre droit par la loi du 5 juin 1875 sur le régime des prisons 
 (1) Les communes, la métropole de Lyon, les établissements publics de coopération intercommunale à fiscalité propre et, par convention avec eux, les régions. (2) Il était alors réservé aux prévenus et condamnés à des peines inférieures ou égales à un an et un jour, dans l’objectif de les isoler totalement pour faciliter leur amendement et éviter leur corruption.
 
 <!-- p. 497 -->
-<!-- entete-page: — 497 — -->
 
 Afin de réduire les risques de contentieux pour l’État nés de la suroccupation des établissements, l’entrée en vigueur de ce principe a, par la suite, été reportée, de cinq années supplémentaires par la loi du 12 juin 2003 renforçant la lutte contre la violence routière puis par la loi pénitentiaire du 24 novembre 2009. Enfin, le moratoire a une nouvelle fois été prorogé de cinq ans, jusqu’au 31 décembre 2019, par la loi du 29 décembre 2014 de finances rectificative pour 2014.
 
@@ -12891,7 +12402,6 @@ La commission des Lois du Sénat, sur proposition de ses rapporteurs, est revenu
 - d’une part, elle a supprimé la limitation du champ d’application des dispositions du présent article aux seuls projets en phase d’études opérationnelles : le Sénat ayant ramené à fin 2022, au lieu de 2026, la période de recours à ces dispositions, il importe de viser non seulement les projets en phase d’études opérationnelles mais aussi ceux faisant encore l’objet, à cette date, d’études préalables, d’opportunité et de faisabilité technique d’implantation ;
 
 <!-- p. 498 -->
-<!-- entete-page: — 498 — -->
 
 - d’autre part, elle a rétabli les dispositions permettant le recours à la procédure d’expropriation d’extrême urgence dans la mesure où cette procédure est très encadrée et s’applique déjà dans d’autres domaines d’intérêt comparable.
 
@@ -12920,7 +12430,6 @@ Le présent article est issu de l’adoption par le Sénat d’un amendement du 
 À l’initiative du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission a supprimé cet article.
 
 <!-- p. 499 -->
-<!-- entete-page: — 499 — -->
 
 \1.  L’état du droit
 
@@ -12945,7 +12454,6 @@ L’article 40 de cette loi règle les conditions dans lesquelles les personnes 
 Si « les personnes condamnées et, sous réserve que l’autorité judiciaire ne s’y oppose pas, les personnes prévenues peuvent correspondre par écrit avec toute personne de leur choix », ces correspondances peuvent être contrôlées et retenues par l’administration pénitentiaire lorsqu’elles paraissent « compromettre gravement leur réinsertion ou le maintien du bon ordre et la sécurité ». Cette possibilité de contrôle et de retenue est exclue pour les correspondances échangées entre les personnes détenues et leur défenseur, certaines autorités administratives et judiciaires françaises et internationales et les aumôniers agréés auprès de l’établissement.
 
 <!-- p. 500 -->
-<!-- entete-page: — 500 — -->
 
 # c. L’interdiction de contrôler les échanges avec le Contrôleur général des lieux de privation de liberté
 
@@ -12972,7 +12480,6 @@ Sur proposition du Gouvernement et suivant l’avis favorable de votre rapporteu
 Sénat.
 
 <!-- p. 501 -->
-<!-- entete-page: — 501 — -->
 
 Article 51 ter (art. 35 de la loi n° 2009-1436 du 24 novembre 2009 pénitentiaire) Palpations systématiques des visiteurs en détention
 
@@ -13003,7 +12510,6 @@ S’agissant des prévenus, le permis de visite doit être délivré par l’aut
 - aux membres de la famille pour des motifs liés au maintien du bon ordre et de la sécurité ou à la prévention des infractions ;
 
 <!-- p. 502 -->
-<!-- entete-page: — 502 — -->
 
 - à d’autres personnes que les membres de la famille pour les mêmes motifs « ou s’il apparaît que les visites font obstacle à la réinsertion du condamné ».
 
@@ -13030,7 +12536,6 @@ Adopté par la Commission avec modifications
 Le présent article améliore les outils de la protection judiciaire de la jeunesse pour préparer la réinsertion des mineurs délinquants, en autorisant l’accueil temporaire à l’extérieur d’un mineur placé en centre éducatif fermé (CEF) afin de préparer sa sortie du centre ou gérer certaines situations de crise, en prévoyant un droit de visite et d’hébergement pour les parents à l’égard d’un mineur placé et en expérimentant une nouvelle mesure d’accueil de jour, intermédiaire entre les actuelles activités de jour, qui n’offrent pas une prise en charge assez intensive, et le placement.
 
 <!-- p. 503 -->
-<!-- entete-page: — 503 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -13055,7 +12560,6 @@ En vertu de l’article 2 de cette ordonnance, les magistrats peuvent prononcer,
 - lorsque les circonstances et sa personnalité l’exigent, une sanction éducative s’il est âgé de plus de 10 ans ou, s’il a plus de 13 ans, une peine (1) Décision n° 2002-461 DC du 29 août 2002, Loi d’orientation et de programmation pour la justice, cons. 26.
 
 <!-- p. 504 -->
-<!-- entete-page: — 504 — -->
 
 (amende, emprisonnement, travail d’intérêt général tenant compte de l’atténuation de sa responsabilité pénale), le cas échéant complétée d’une sanction éducative.
 
@@ -13076,7 +12580,6 @@ Si le nombre de places en CER tend à diminuer ces dernières années, la progra
 M. Michel Amiel au nom de la mission d’information sur la réinsertion des mineurs enfermés, tome I, septembre 2018, pp. 95-99.
 
 <!-- p. 505 -->
-<!-- entete-page: — 505 — -->
 
 B.  LE DISPOSITIF PROPOSÉ
 
@@ -13095,7 +12598,6 @@ Par ailleurs, le présent article reconnaît un droit de visite et d’hébergem
 (1) Rapport de l’inspection générale des services judiciaires (n° 34-15) et de l’inspection générale des affaires sociales (n° 2015-014R) sur le dispositif des centres éducatifs fermés, juillet 2015, p. 15. (2) Rapport d’information (n° 726, session extraordinaire de 2017-2018) précité, pp. 109-110. (3) Étude d’impact annexée au projet de loi, p. 615.
 
 <!-- p. 506 -->
-<!-- entete-page: — 506 — -->
 
 Votre rapporteur voit deux bénéfices principaux à ces dispositions :
 
@@ -13116,7 +12618,6 @@ L’expérimentation ferait l’objet d’une évaluation transmise au Parlement
 Cette nouvelle mesure éducative d’accueil de jour, intermédiaire entre l’accompagnement du mineur en milieu ouvert et son placement, contribuera elle aussi à faciliter le passage du CEF aux dispositifs de droit commun, tels que la mesure d’activité de jour, qui n’offrent pas une prise en charge aussi contenante.
 
 <!-- p. 507 -->
-<!-- entete-page: — 507 — -->
 
 \2.  Les modifications opérées par le Sénat
 
@@ -13147,7 +12648,6 @@ Créée par la loi du 29 juillet 2011 de finances rectificative pour 2011 afin d
 (1) Rapport d’information (n° 495, session ordinaire de 2016-2017) de M. Philippe Bas au nom de la mission d’information sur le redressement de la justice, avril 2017, pp. 251-275.
 
 <!-- p. 508 -->
-<!-- entete-page: — 508 — -->
 
 # Modifications apportées au Sénat
 
@@ -13178,7 +12678,6 @@ Cette contribution n’était toutefois pas due par l’État et les bénéficia
 - devant la commission d’indemnisation des victimes d’infraction, le juge des enfants, le juge des libertés et de la détention et le juge des tutelles ;
 
 <!-- p. 509 -->
-<!-- entete-page: — 509 — -->
 
 - celles de traitement des situations de surendettement des particuliers ainsi que de redressement et de liquidation judiciaires ;
 
@@ -13205,7 +12704,6 @@ Afin de ne pas freiner l’accès à la justice, en particulier pour les justici
 [^29]: 29 décembre 2013 de finances pour 2014. (2) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015. (3) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 510 -->
-<!-- entete-page: — 510 — -->
 
 À titre indicatif, dans le projet de loi de finances pour 2019, les dépenses d’aide juridictionnelle pour l’année prochaine devraient atteindre 506,7 millions d’euros (contre 453,9 millions d’euros l’année dernière), financées par 423,7 millions d’euros de crédits budgétaires (contre 370,9 millions d’euros l’année dernière) et 83 millions d’euros de ressources extrabudgétaires, stables par rapport à 2018 (45 millions d’euros au titre de la taxe sur les contrats d’assurance et 38 millions d’euros au titre du prélèvement forfaitaire sur le produit d’une partie des amendes pénales). Les aides aux interventions non-juridictionnelles des avocats devraient représenter 69,8 millions d’euros.
 
@@ -13226,7 +12724,6 @@ Pour les sénateurs qui en sont à l’origine, le rétablissement de cette cont
 (1) Rapport d’information (n° 495, session ordinaire de 2016-2017) précité, pp. 251-259.
 
 <!-- p. 511 -->
-<!-- entete-page: — 511 — -->
 
 \3.  La position de la Commission
 
@@ -13257,7 +12754,6 @@ Le présent article vise à rendre obligatoire, sauf exceptions, la consultation
 Le principe du filtrage des demandes d’aide juridictionnelle pour des actions manifestement irrecevables ou dénuées de fondement existe depuis l’adoption de la loi du 10 juillet 1991 relative à l’aide juridique et n’a pas fait l’objet de modification depuis lors.
 
 <!-- p. 512 -->
-<!-- entete-page: — 512 — -->
 
 # Modifications apportées au Sénat
 
@@ -13280,7 +12776,6 @@ Cette disposition est la reprise de l’article 19 de la proposition de loi d’
 Sur proposition de votre rapporteure et suivant l’avis favorable du Gouvernement, la Commission a supprimé cet article, dans l’attente d’une réforme d’ensemble de l’aide juridictionnelle.
 
 <!-- p. 513 -->
-<!-- entete-page: — 513 — -->
 
 Par ailleurs, des consultations juridiques gratuites, préalables à une demande d’aide juridictionnelle, sont d’ores et déjà délivrées dans le cadre des dispositifs d’accès au droit pour mieux conseiller les justiciables et favoriser le recours aux modes alternatifs de règlement des différends quand ils sont plus adaptés.
 
@@ -13311,7 +12806,6 @@ Le présent article est issu de l’adoption par la commission des Lois du Séna
 À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article.
 
 <!-- p. 514 -->
-<!-- entete-page: — 514 — -->
 
 Dans le même esprit que les deux précédents, le présent article, qui résulte de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs, vise à rendre obligatoire, à l’article 21 de la loi du 10 juillet 1991 relative à l’aide juridique, la consultation, aujourd’hui facultative, par les bureaux d’aide juridictionnelle (BAJ) des services ou des organismes sociaux compétents pour apprécier les ressources des demandeurs.
 
@@ -13332,7 +12826,6 @@ Enfin, la consultation d’administrations détentrices d’informations pertine
 (1) Rapport d’information (n° 495, session ordinaire de 2016-2017) précité, pp. 263-266.
 
 <!-- p. 515 -->
-<!-- entete-page: — 515 — -->
 
 Article 52 quinquies (art. 44 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique) Attribution au Trésor public du recouvrement des sommes
 
@@ -13365,7 +12858,6 @@ La loi du 10 juillet 1991 relative à l’aide juridique prévoit que le bénéf
 - en cas de déclarations ou de pièces inexactes (premier alinéa de l’article 50) ;
 
 <!-- p. 516 -->
-<!-- entete-page: — 516 — -->
 
 - si le bénéficiaire perçoit ultérieurement des ressources (1° du même article) ou lorsque la décision passée en force de chose jugée lui a procuré des ressources (2° du même article) telles que, si elles avaient existé au jour de la demande d’aide juridictionnelle, celle-ci aurait été refusée ;
 
@@ -13390,7 +12882,6 @@ Par ailleurs, le circuit de recouvrement a été modifié plusieurs fois ces der
 (1) Rapport d’information (n° 495, session ordinaire de 2016-2017) précité, pp. 267-268. (2) L’adversaire perdant, ne bénéficiant pas de l’aide juridictionnelle et condamné aux dépens, devra, sauf dispense totale ou partielle prononcée par le juge, rembourser l’État.
 
 <!-- p. 517 -->
-<!-- entete-page: — 517 — -->
 
 * *     *
 
@@ -13429,7 +12920,6 @@ Le présent article vise à :
 La loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a modifié les articles 211-1 et 221-1 du code de l’organisation judiciaire afin de retirer la compétence pénale exercée par le tribunal d’instance en tant que tribunal de police au profit du tribunal de grande instance et créé l’article 123-3 qui institue un service d’accueil unique du justiciable (SAUJ).
 
 <!-- p. 518 -->
-<!-- entete-page: — 518 — -->
 
 # Modifications apportées au Sénat
 
@@ -13458,7 +12948,6 @@ La Commission a adopté un amendement de réécriture globale présenté par le 
 Cet amendement a fait l’objet d’un sous-amendement à l’initiative de la rapporteure afin de prévoir, à titre exceptionnel, un mécanisme de spécialisation contentieuse inter-départementale entre tribunaux judiciaires.
 
 <!-- p. 519 -->
-<!-- entete-page: — 519 — -->
 
 \1.  L’état du droit
 
@@ -13477,7 +12966,6 @@ Le fonctionnement et la compétence du tribunal d’instance sont fixés par les
 (1) Article 15 de la loi n° 2016-1547 du 18 novembre 2016. (2) Article D. 211-6-1. (3) Article D. 211-9. (4) Sous réserve des dispositions fixant la compétence particulière d’autres juridictions.
 
 <!-- p. 520 -->
-<!-- entete-page: — 520 — -->
 
 qui lui est propre, bénéficiant ainsi d’une véritable autonomie vis-à-vis du tribunal de grande instance.
 
@@ -13500,7 +12988,6 @@ Dans sa version originelle, le présent article supprime le tribunal d’instanc
 Saint-Laurent du Maroni, Millau, Guingamp et Saint-Martin.
 
 <!-- p. 521 -->
-<!-- entete-page: — 521 — -->
 
 Le champ de compétence minimal de ces chambres détachées est déterminé par un décret pris en Conseil d’État. Des compétences supplémentaires peuvent également leur être attribuées par décret sur décision conjointe des chefs de cours après avis conjoint des chefs de juridictions.
 
@@ -13519,7 +13006,6 @@ En dernier lieu, cette réorganisation aboutira à unifier la gestion budgétair
 La fusion du tribunal d’instance et du tribunal de grande instance rend nécessaire une importante coordination formelle des textes en vigueur. À cette fin, l’article 55 du projet de loi prévoit une habilitation du Gouvernement à prendre par ordonnance les mesures qui visent à tirer les conséquences de cette réforme dans l’ensemble du droit existant.
 
 <!-- p. 522 -->
-<!-- entete-page: — 522 — -->
 
 # b) La possibilité de spécialisation d’un ou plusieurs tribunaux de grande instance au sein d’un même département.
 
@@ -13536,7 +13022,6 @@ Cette mesure vise à éviter l’isolement de certains juges d’instruction au 
 (1) Actuellement, la moitié des départements disposent d’au moins deux tribunaux de grande instance sur leur territoire, la seconde moitié n’abritant, pour chacun d’entre eux, qu’un seul tribunal de grande instance. (2) À l’exclusion des délits punis par l’article 398-1 du code de procédure pénale. (3) La procédure civile et le régime des contraventions relèvent du domaine réglementaire (Conseil constitutionnel, décision n° 2002-461 DC du 29 août 2002). (4) Actuellement, on dénombre 72 tribunaux de grande instance au sein desquels un seul emploi de juge d’instruction est localisé.
 
 <!-- p. 523 -->
-<!-- entete-page: — 523 — -->
 
 En outre, l’article 80 est modifié afin d’adapter la procédure pénale à ces mesures d’assouplissement. Ainsi, le procureur près le tribunal de grande instance dans lequel aucun juge d’instruction n’est affecté pourra ouvrir lui-même une information devant le tribunal où se trouve le juge d’instruction territorialement compétent, y compris en faisant déférer les personnes concernées devant lui. Le procureur près le tribunal de grande instance compétent demeure le seul compétent pour suivre le déroulement des informations judiciaires. Si l’instruction est ainsi délocalisée, l’affaire restera jugée par le tribunal correctionnel du tribunal initialement compétent.
 
@@ -13559,7 +13044,6 @@ Cette disposition permet de répondre à l’enjeu décisif que représente la n
 (1) S’agissant des magistrats du siège, il est ainsi prévu que l’ordonnance de roulement prise par le président du tribunal de première instance pouvait les affecter, sur une durée d’un an, au siège de la juridiction ou dans une chambre détachée. S’agissant des fonctionnaires, l’amendement adopté par le Sénat prévoit une
 
 <!-- p. 524 -->
-<!-- entete-page: — 524 — -->
 
 - une fonction non-statutaire (1) de juge chargé des contentieux de proximité au sein du tribunal de première instance est créée afin de garantir que plusieurs magistrats seront réellement affectés au traitement des contentieux anciennement dévolus au juge d’instance, c’est-à-dire les litiges sériels à caractère socio-économique (2). En conséquence, l’amendement supprime l’attribution de la compétence en matière de surendettement et de saisies sur rémunération au juge de l’exécution, et confie le traitement de ces affaires au nouveau juge chargé des contentieux de proximité au sein du tribunal de première instance ;
 
@@ -13582,7 +13066,6 @@ garantie de localisation géographique des emplois soit au siège du tribunal, s
 chambres détachées.
 
 <!-- p. 525 -->
-<!-- entete-page: — 525 — -->
 
 \4.  La position de la Commission
 
@@ -13599,7 +13082,6 @@ Afin de garantir l’efficacité du traitement des litiges qui relèvent actuell
 * *     *
 
 <!-- p. 526 -->
-<!-- entete-page: — 526 — -->
 
 Article 53 bis A (art. 148-1 du code de l’action sociale et des familles, art. 723-3 du code de commerce, art. 1114-1,
 
@@ -13626,7 +13108,6 @@ Dans un souci de cohérence et de rationalisation des structures administratives
 * *     *
 
 <!-- p. 527 -->
-<!-- entete-page: — 527 — -->
 
 ER BIS (NOUVEAU) Améliorer l’efficacité des juridictions en cas de crise
 
@@ -13651,7 +13132,6 @@ Le présent article crée l’article 121-5 du code de l’organisation judiciai
 En outre, cet article introduit, par la création d’un article 124-1, la possibilité pour le premier président de la cour d’appel après avis du procureur général, de transférer temporairement, en tout ou partie, les services d’une juridiction dans une commune autre que celle où la juridiction a son siège, dans la limite du ressort de leur cour et pour une durée limitée à six mois, renouvelable une fois. Il s’agit de répondre à des situations de crise majeure, notamment d’ordre météorologique, susceptibles d’entraver le fonctionnement régulier des juridictions.
 
 <!-- p. 528 -->
-<!-- entete-page: — 528 — -->
 
 * *     *
 
@@ -13682,7 +13162,6 @@ Le livre foncier est un système de publicité foncière propre à l’Alsace-Mo
 (1) Il s’agit de l’application AMALFI (Alsace-Moselle application pour un livre foncier informatisé). (2) L’Alsace et la Moselle appartenaient alors à l’Empire allemand depuis la signature du Traité de Francfort du 10 mai 1871, avant d’être réintégrées au sein de la République française à l’issue de la Première guerre mondiale.
 
 <!-- p. 529 -->
-<!-- entete-page: — 529 — -->
 
 des propriétés immobilières situées dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle. Le décret n° 2009-1193 du 7 octobre 2009 relatif au livre foncier et à son informatisation dans les départements précités énonce les conditions de consultation électronique du livre foncier, dont l’EPELFI garantit la sécurité d’accès et réalise le paramétrage.
 
@@ -13701,7 +13180,6 @@ La Commission a adopté cet article sans modification.
 * *     *
 
 <!-- p. 530 -->
-<!-- entete-page: — 530 — -->
 
 CHAPITRE II Améliorer la cohérence du service public de la justice
 
@@ -13732,7 +13210,6 @@ Le titre I du livre III du code de l’organisation judiciaire définit l’orga
 Certaines cours d’appel peuvent bénéficier d’une spécialisation sur un ou plusieurs contentieux. À titre d’exemple, la cour d’appel de Paris détient une compétence exclusive pour connaître de certains recours tels que :
 
 <!-- p. 531 -->
-<!-- entete-page: — 531 — -->
 
 - les recours formés contre les décisions de certaines autorités administratives indépendantes (Autorité de la concurrence, Autorité des marchés financiers, Autorité de régulation des communications électroniques et des postes, Autorité de régulation et de distribution de la presse…) ;
 
@@ -13755,7 +13232,6 @@ L’article 54 du projet de loi prévoit la mise en œuvre à titre expérimenta
 (1) En matière d’élection des membres du Conseil national des barreaux ou de procédures disciplinaires relatives aux administrateurs et mandataires judiciaires. (2) Article L.142-2 du code de la sécurité sociale.
 
 <!-- p. 532 -->
-<!-- entete-page: — 532 — -->
 
 Le Gouvernement remettra un rapport d’évaluation du dispositif au plus tard six mois avant le terme de l’expérimentation.
 
@@ -13778,7 +13254,6 @@ Les chefs de cours désignés par décret n’exerceraient aucune autorité hié
 Lors de l’examen en séance, le Gouvernement a précisé que l’expérimentation de ces nouveaux pouvoirs d’animation et de coordination pourrait notamment concerner la mise en cohérence des procédures d’hospitalisation sous contrainte avec l’agence régionale de santé, ou l’harmonisation des seuils de transactions douanières avec la direction régionale des douanes.
 
 <!-- p. 533 -->
-<!-- entete-page: — 533 — -->
 
 \3.  La position de la Commission
 
@@ -13813,7 +13288,6 @@ La Commission a adopté un amendement de coordination présenté par le Gouverne
 L’article 38 de la Constitution prévoit que le Gouvernement peut, pour l’exécution de son programme, demander au Parlement l’autorisation de prendre par ordonnances, pendant un délai limité, des mesures qui sont normalement du domaine de la loi.
 
 <!-- p. 534 -->
-<!-- entete-page: — 534 — -->
 
 Les ordonnances entrent en vigueur dès leur publication mais deviennent caduques si le projet de loi de ratification n’est pas déposé devant le Parlement avant la date fixée par la loi d’habilitation. La réforme constitutionnelle du 23 juillet 2008 a précisé qu’elles ne peuvent être ratifiées que de manière expresse.
 
@@ -13830,7 +13304,6 @@ Un amendement présenté par les rapporteurs et adopté lors de l’examen en co
 (1) Décision n° 99-421 DC du 16 décembre 1999, considérant n° 12. (2) La version initiale de l’article 55 prévoit que l’habilitation permet au Gouvernement de « modifier » les textes et codes en vigueur. Ce terme a été supprimé par l’amendement des rapporteurs eu égard à la nécessaire précision des finalités de l’habilitation exigée par la jurisprudence constitutionnelle. (3) Dans sa décision n° 2004-510 DC du 20 janvier 2005, le Conseil constitutionnel a considéré « qu’il résultait des termes mêmes du premier alinéa de l’article 38 de la Constitution que “ seul le Gouvernement peut demander au Parlement l’autorisation de prendre [des] ordonnances » en application de cet article”. Il a ainsi censuré une mesure d’habilitation qui figurait dans le texte initial de la proposition de loi à l’origine de la loi soumise à son examen. La portée de cette décision a été par la suite étendue aux demandes d’habilitation et aux extensions d’une habilitation résultant d’un amendement d’origine parlementaire.
 
 <!-- p. 535 -->
-<!-- entete-page: — 535 — -->
 
 Cette nouvelle dénomination du tribunal de grande instance adoptée par le Sénat dans le cadre de l’article 53 a cependant recueilli un avis défavorable du Gouvernement qui a déposé un amendement en séance afin de rétablir la notion de tribunal de grande instance.
 
@@ -13861,7 +13334,6 @@ L’ordonnance n° 2011-1895 du 19 décembre 2011 intègre les dispositions pré
 Cet article a été introduit par un amendement présenté par M. André Reichardt (groupe LR) lors de l’examen en commission. À l’initiative du rapporteur
 
 <!-- p. 536 -->
-<!-- entete-page: — 536 — -->
 
 François-Noël Buffet, un amendement de précision qui a recueilli un avis favorable du Gouvernement a également été adopté en séance.
 
@@ -13888,7 +13360,6 @@ La Commission a adopté cet article sans modification.
 (1) Cour de cassation, 2è chambre civile, 22 mars 2018.
 
 <!-- p. 537 -->
-<!-- entete-page: — 537 — -->
 
 TITRE VII DISPOSITIONS RELATIVES À L’ENTRÉE EN VIGUEUR
 
@@ -13923,7 +13394,6 @@ Ainsi, il est précisé que :
 - l’article 14 qui prévoit le traitement dématérialisé des requêtes en injonction de payer par un tribunal de grande instance à compétence nationale (1) À l’exception des V et VI.
 
 <!-- p. 538 -->
-<!-- entete-page: — 538 — -->
 
 entrera en vigueur à une date fixée par décret en Conseil d’État et au plus tard le 1er janvier 2021 ;
 
@@ -13952,7 +13422,6 @@ Lors de l’examen en commission, plusieurs amendements ont été adoptés à l�
 (1) À l’exception du IV de l’article 43 et des I à VII de l’article 50.
 
 <!-- p. 539 -->
-<!-- entete-page: — 539 — -->
 
 - prévoir l’entrée en vigueur au 1er janvier 2022 de l’extension du champ de compétence des juridictions consulaires à l’ensemble des entreprises en matière de prévention et de traitement des difficultés des entreprises ;
 
@@ -13973,7 +13442,6 @@ La Commission a également adopté un amendement à l’initiative du Gouverneme
 * *     *
 
 <!-- p. 540 -->
-<!-- entete-page: — 540 — -->
 
 Article 57 (art. 4 de l’ordonnance n° 2012-1222 du 2 novembre 2012 portant extension et adaptation à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie des dispositions du droit civil et du droit de l’action sociale relatives à la protection juridique des majeurs, 711-1 du code pénal, 804 du code de procédure pénale, L. 243-1, L. 243-2, L. 244-1, L. 244-2, L. 245-1 et L. 245-2 du code de
 
@@ -14008,7 +13476,6 @@ En séance publique, le Sénat a adopté six amendements des rapporteurs et un a
 * *     *
 
 <!-- p. 541 -->
-<!-- entete-page: — 541 — -->
 
 # EXAMEN DES ARTICLES DU PROJET DE LOI ORGANIQUE
 
@@ -14039,7 +13506,6 @@ L’article 1er A reprend l’article 2 de la proposition de loi organique pour 
 (1) Ces durées maximales d’exercice de certaines fonctions sont de dix ans pour les juges spécialisés, au sein d’une même juridiction (juge d’instruction, juge des enfants, juge de l’application des peines, juge des
 
 <!-- p. 542 -->
-<!-- entete-page: — 542 — -->
 
 Ces nouvelles règles seraient applicables aux magistrats nommés à compter du 1er septembre 2019. Les magistrats nommés avant cette date et ayant exercé leurs fonctions depuis au moins dix années dans la même juridiction disposeraient d’un délai supplémentaire de trois années pour s’acquitter de leur obligation de mobilité.
 
@@ -14070,7 +13536,6 @@ libertés et de la détention, juge chargé du service d’un tribunal d’insta
 (TA n° 8) et dans l’attente de son examen à l’Assemblée nationale (texte n° 337).
 
 <!-- p. 543 -->
-<!-- entete-page: — 543 — -->
 
 # Modifications apportées au Sénat
 
@@ -14097,7 +13562,6 @@ Pour les mêmes raisons que celles évoquées à propos de l’article 1er A, la
 (1) Article 28-1 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature.
 
 <!-- p. 544 -->
-<!-- entete-page: — 544 — -->
 
 * *     *
 
@@ -14124,7 +13588,6 @@ La Commission a adopté un amendement de coordination présenté par le Gouverne
 * *     *
 
 <!-- p. 545 -->
-<!-- entete-page: — 545 — -->
 
 Article 1er bis (art. 3-2 [nouveau] de l’ordonnance n° 58-1270 du 22 décembre 1958
 
@@ -14157,7 +13620,6 @@ Le Gouvernement a échoué à faire supprimer cette disposition en séance publi
 Pour les mêmes raisons que celles évoquées à propos de l’article 1er A, la Commission a adopté, avec l’avis favorable de la rapporteure, un amendement de suppression présenté par le Gouvernement.
 
 <!-- p. 546 -->
-<!-- entete-page: — 546 — -->
 
 * *     *
 
@@ -14190,7 +13652,6 @@ L’article 12-1 prévoit que l’activité professionnelle de chaque magistrat 
 Ces dispositions sont complétées pour la prise en compte, lors de l’évaluation des chefs de juridiction nommés à compter du 1er septembre 2019, des critères de nomination des chefs de cour et de juridiction prévus aux articles 1er septies et 2 ter du projet de loi organique : qualités juridictionnelles, aptitude à exercer des fonctions d’encadrement et à conduire des projets, à conduire et à animer le dialogue social, à dialoguer avec l’ensemble des auxiliaires de justice du ressort de la juridiction, ainsi qu’avec les services de l’État, à représenter l’institution judiciaire...
 
 <!-- p. 547 -->
-<!-- entete-page: — 547 — -->
 
 Le Gouvernement n’est pas parvenu à faire supprimer cette disposition en séance publique.
 
@@ -14223,7 +13684,6 @@ La Commission a supprimé cet article.
 L’article 1er quater reprend l’article 6 de la proposition de loi organique pour le redressement de la justice adoptée par le Sénat le 24 octobre 2017 à l’initiative de M. Philippe Bas, président de la commission des Lois. Il modifie l’article 14 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature pour instituer une obligation de formation pour les chefs de cour et de juridiction.
 
 <!-- p. 548 -->
-<!-- entete-page: — 548 — -->
 
 L’article 14 de l’ordonnance précitée du 22 décembre 1958 dispose que les magistrats sont soumis à une obligation de formation continue organisée par l’École nationale de la magistrature dans les conditions fixées par un décret en Conseil d’État.
 
@@ -14252,7 +13712,6 @@ L’article 1er quinquies, en lien avec l’article 1er bis, vise à mettre en p
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
 <!-- p. 549 -->
-<!-- entete-page: — 549 — -->
 
 # Modifications apportées par la Commission
 
@@ -14285,7 +13744,6 @@ Supprimé par la Commission
 L’article 1er sexies du projet de loi organique a pour objet d’instituer une durée minimale d’exercice des fonctions de conseiller référendaire ou d’avocat général référendaire à la Cour de cassation.
 
 <!-- p. 550 -->
-<!-- entete-page: — 550 — -->
 
 # Modifications apportées au Sénat
 
@@ -14312,7 +13770,6 @@ Pour les mêmes raisons que celles évoquées à propos de l’article 1er A, la
 * *     *
 
 <!-- p. 551 -->
-<!-- entete-page: — 551 — -->
 
 Article 1er septies (art. 28-1 A et 28-1 B [nouveaux] de l’ordonnance n° 58-1270 du 22 décembre 1958
 
@@ -14341,7 +13798,6 @@ Le nouvel article 28-1 A confie à la formation du Conseil supérieur de la magi
 Des critères similaires sont prévus, au sein d’un nouvel article 28-1 B, pour l’avis que la formation compétente du Conseil supérieur de la magistrature formule sur les propositions de nomination du garde des Sceaux aux fonctions de procureur de la République près un tribunal de grande instance.
 
 <!-- p. 552 -->
-<!-- entete-page: — 552 — -->
 
 Le Gouvernement n’est pas parvenu à faire supprimer cette disposition en séance publique.
 
@@ -14376,7 +13832,6 @@ La Commission a supprimé cet article.
 L’article 1er octies reprend l’article 9 de la proposition de loi organique pour le redressement de la justice adoptée par le Sénat le 24 octobre 2017 à l’initiative de M. Philippe Bas, président de la commission des Lois. Il modifie l’article 28-2 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature pour instituer une durée minimale d’exercice des fonctions de chef de juridiction, pour les magistrats du premier grade nommés à compter du 1er septembre 2019.
 
 <!-- p. 553 -->
-<!-- entete-page: — 553 — -->
 
 Cette durée minimale serait fixée à trois années d’exercice pour les fonctions de président et de procureur de la République d’un même tribunal de grande instance ou de première instance, pour les magistrats du premier grade. Les dispositions actuelles qui limitent à sept années la durée maximale d’exercice de ces mêmes fonctions resteraient inchangées.
 
@@ -14407,7 +13862,6 @@ Le présent article vise à tirer les conséquences de la suppression du tribuna
 La loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature a modifié l’article 28-3 en insérant les fonctions de juge de la liberté et de la détention parmi les fonctions spécialisées.
 
 <!-- p. 554 -->
-<!-- entete-page: — 554 — -->
 
 # Modifications apportées au Sénat
 
@@ -14444,7 +13898,6 @@ La Commission a supprimé cet article.
 L’article 2 bis reprend l’article 11 de la proposition de loi organique pour le redressement de la justice adoptée par le Sénat le 24 octobre 2017 à l’initiative de M. Philippe Bas, président de la commission des Lois. Il modifie l’article 37 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature pour instituer une durée minimale d’exercice des fonctions de premier président d’une même cour d’appel nommés à compter du 1er septembre 2019.
 
 <!-- p. 555 -->
-<!-- entete-page: — 555 — -->
 
 Cette durée minimale serait de trois années d’exercice pour les fonctions de premier président d’une même cour d’appel. Les dispositions actuelles qui limitent à sept années la durée maximale d’exercice de ces mêmes fonctions resteraient inchangées.
 
@@ -14475,7 +13928,6 @@ L’article 2 ter du projet de loi organique a pour objet d’instituer de nouve
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
 <!-- p. 556 -->
-<!-- entete-page: — 556 — -->
 
 # Modifications apportées par la Commission
 
@@ -14498,7 +13950,6 @@ Pour les mêmes raisons que celles évoquées à propos de l’article 1er A, la
 * *     *
 
 <!-- p. 557 -->
-<!-- entete-page: — 557 — -->
 
 Article 2 quater (art. 38-1 de l’ordonnance n° 58-1270 du 22 décembre 1958
 
@@ -14531,7 +13982,6 @@ Pour tenir compte des difficultés pratiques susceptibles de découler de cette 
 Le Gouvernement n’est pas parvenu à faire supprimer cette disposition en séance publique.
 
 <!-- p. 558 -->
-<!-- entete-page: — 558 — -->
 
 \2.  Un dispositif supprimé par la Commission
 
@@ -14566,7 +14016,6 @@ L’article 2 quinquies reprend l’article 13 de la proposition de loi organiqu
 Cette durée minimale serait de trois années d’exercice. Les dispositions actuelles qui limitent à sept années la durée maximale d’exercice de ces mêmes fonctions resteraient inchangées.
 
 <!-- p. 559 -->
-<!-- entete-page: — 559 — -->
 
 Pour tenir compte des difficultés pratiques susceptibles de découler de cette nouvelle règle, il pourrait y être dérogé sur avis motivé du Conseil supérieur de la magistrature, pour des raisons personnelles ou professionnelles, ou pour garantir l’égalité de traitement des magistrats dans leur déroulement de carrière.
 
@@ -14597,7 +14046,6 @@ La loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaire
 * *     *
 
 <!-- p. 560 -->
-<!-- entete-page: — 560 — -->
 
 Article 4 (art. 41-10 de l’ordonnance n° 58-1270 du 22 décembre 1958
 
@@ -14626,7 +14074,6 @@ Lors de l’examen en séance, le Gouvernement a présenté un amendement, rejet
 La Commission a adopté un amendement du Gouvernement visant, d’une part, à assurer une coordination avec la création de la fonction de juge des contentieux de la protection, et, d’autre part, à préciser que les magistrats à titre temporaire puissent être nommés pour connaître d’une part limitée des compétences matérielles pouvant être dévolues par voie réglementaire aux chambres de proximité.
 
 <!-- p. 561 -->
-<!-- entete-page: — 561 — -->
 
 * *     *
 
@@ -14655,7 +14102,6 @@ Cet article a fait l’objet d’un amendement adopté lors de l’examen en com
 La Commission a adopté un amendement du Gouvernement visant à assurer une coordination des dispositions relatives à l’encadrement de l’activité des magistrats à titre temporaire avec la création de la fonction de juge des contentieux de la protection.
 
 <!-- p. 562 -->
-<!-- entete-page: — 562 — -->
 
 * *     *
 
@@ -14690,7 +14136,6 @@ Adopté par la Commission sans modification
 Le présent article modifie par cohérence l’article 41-26 de l’ordonnance n° 58-1270 du 22 décembre 1958 afin de tirer les conséquences des précisions apportées par l’article 3 du projet de loi organique en supprimant les dispositions relatives au nombre maximal de magistrats honoraires susceptibles d’exercer des fonctions d’assesseur au sein d’une formation collégiale de la cour d’appel ou du tribunal de grande instance.
 
 <!-- p. 563 -->
-<!-- entete-page: — 563 — -->
 
 # Dernières modifications législatives intervenues
 
@@ -14715,7 +14160,6 @@ Cet article a été introduit par un amendement adopté lors de l’examen en co
 La Commission a adopté un amendement de coordination du Gouvernement relatif à la création du tribunal judiciaire.
 
 <!-- p. 564 -->
-<!-- entete-page: — 564 — -->
 
 * *     *
 
@@ -14748,7 +14192,6 @@ Adopté par la Commission avec modifications
 Le présent article tire les conséquences de la suppression du tribunal de grande instance et de la création concomitante du tribunal de première instance prévue par l’article 53 du projet de loi afin de modifier, par cohérence, l’ensemble des dispositions de la loi organique n° 94-100 du 5 février 1994 sur le Conseil supérieur de la magistrature dans lesquelles apparaît la mention du tribunal de grande instance.
 
 <!-- p. 565 -->
-<!-- entete-page: — 565 — -->
 
 # Modifications apportées au Sénat
 
@@ -14779,7 +14222,6 @@ Le présent article tire les conséquences de la suppression du tribunal d’ins
 L’article 9 de la loi organique n° 76-97 du 31 janvier 1976 relative aux listes électorales consulaires et au vote des Français établis hors de France pour l’élection du Président de la République a été modifié par la loi organique n° 2016-506 du 25 avril 2016 de modernisation des règles applicables à l’élection présidentielle qui précise que la radiation d’un Français du registre des Français établis hors de France entraîne de plein droit sa radiation de la liste électorale consulaire, sauf opposition de sa part.
 
 <!-- p. 566 -->
-<!-- entete-page: — 566 — -->
 
 # Modifications apportées au Sénat
 
@@ -14812,7 +14254,6 @@ La Commission a adopté un amendement de coordination.
 L’article 9 effectue une coordination avec l’article 42 du projet de loi ordinaire pour l’expérimentation, dans deux départements au moins et dix départements au plus, du tribunal correctionnel départemental destiné à juger des crimes punis d’une peine de réclusion n’excédant pas vingt ans.
 
 <!-- p. 567 -->
-<!-- entete-page: — 567 — -->
 
 Il dispose que les fonctions d’assesseur du tribunal criminel départemental peuvent être occupées par :
 
@@ -14833,7 +14274,6 @@ La Commission a approuvé les dispositions figurant à l’article 9 du projet d
 (1) Le magistrat à titre temporaire, dont le statut est prévu aux articles 41-10 et suivants de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature, est nommé pour cinq ans, renouvelable une fois, après avis du Conseil supérieur de la magistrature. Le recrutement est soumis à des conditions d’âge, de nationalité et de diplôme. Il traite des contentieux civil et pénal en qualité d’assesseur au tribunal de grande instance et du contentieux civil au tribunal d’instance. (2) Le magistrat honoraire, dont le statut est prévu aux articles 41-25 et suivants de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature, est nommé pour exercer des fonctions d’assesseur au tribunal de grande instance et à la cour d’appel ou des fonctions de substitut près le tribunal de grande instance ou de substitut général près la cour d’appel. Il peut également être désigné par le premier président de la cour d’appel pour présider la formation collégiale statuant en matière de contentieux social du tribunal de grande instance et de la cour d’appel. Il est nommé pour cinq ans.
 
 <!-- p. 568 -->
-<!-- entete-page: — 568 — -->
 
 Article 9 bis Coordination avec la création du juge des contentieux de la protection
 
@@ -14858,7 +14298,6 @@ Eu égard aux spécificités de certains contentieux posant des problématiques 
 Dans ce cadre, il ne sera pas nécessaire de procéder à la nouvelle nomination prescrite à l’article 31 de l’ordonnance du 22 décembre 1958. Cette solution est conforme au principe d’inamovibilité dès lors que le lieu d’exercice des fonctions est inchangé et que les compétences exercées évoluent peu.
 
 <!-- p. 569 -->
-<!-- entete-page: — 569 — -->
 
 Il est prévu que cette réaffectation n’ait aucune incidence sur le calcul de la durée d’exercice des fonctions, limitée à dix ans pour les actuels juges d’instance comme pour les futurs juges des contentieux de la protection.
 
@@ -14885,7 +14324,6 @@ Par ailleurs, les fonctions exercées par les magistrats exerçant à titre temp
 Afin que les magistrats exerçant à titre temporaire puissent poursuivre leur mandat et l’exercice de leurs fonctions au sein du même lieu de justice, il convient de le prévoir sous la forme d’une disposition transitoire au sein du projet de loi organique.
 
 <!-- p. 570 -->
-<!-- entete-page: — 570 — -->
 
 C’est la raison pour laquelle la Commission a adopté un amendement du Gouvernement en ce sens avec l’avis favorable de la rapporteure.
 
@@ -14908,7 +14346,6 @@ Cet article a fait l’objet d’un amendement adopté lors de l’examen en com
 La Commission a adopté un amendement de coordination du Gouvernement rendu nécessaire par la modification de l’article 2 du projet de loi organique.
 
 <!-- p. 571 -->
-<!-- entete-page: — 571 — -->
 
 # PERSONNES ENTENDUES PAR LES RAPPORTEURS
 
@@ -14965,7 +14402,6 @@ TGI de Rennes
 - M. Florent Boitard, chargé de mission
 
 <!-- p. 572 -->
-<!-- entete-page: — 572 — -->
 
 # Syndicat de la magistrature
 
@@ -15024,7 +14460,6 @@ Côte-D’azur
 - M. Marc Lifchitz, secrétaire général adjoint
 
 <!-- p. 573 -->
-<!-- entete-page: — 573 — -->
 
 - Mme Claire Danko, membre du bureau national
 
@@ -15077,7 +14512,6 @@ Côte-D’azur
 - Mme Françoise Louis-Tréfouret, directrice des relations institutionnelles
 
 <!-- p. 574 -->
-<!-- entete-page: — 574 — -->
 
 # Barreau de Paris
 
@@ -15140,7 +14574,6 @@ Côte-D’azur
 - Mme Isabelle Goanvic, secrétaire générale de la Cour de cassation
 
 <!-- p. 575 -->
-<!-- entete-page: — 575 — -->
 
 - Mission interministérielle sur l’évolution de la protection juridique des personnes
 
@@ -15199,7 +14632,6 @@ Côte-D’azur
 - M. Ivan Pertuy, président
 
 <!-- p. 576 -->
-<!-- entete-page: — 576 — -->
 
 # Conseil d’État
 
@@ -15260,7 +14692,6 @@ Côte-D’azur
 - M. Gregory Rivière, membre
 
 <!-- p. 577 -->
-<!-- entete-page: — 577 — -->
 
 # MARDI 16 OCTOBRE 2018
 
@@ -15319,7 +14750,6 @@ Côte-D’azur
 - M. Alexandre de Montesquiou, consultant
 
 <!-- p. 578 -->
-<!-- entete-page: — 578 — -->
 
 # Chambre nationale des huissiers de justice (*)
 
@@ -15376,7 +14806,6 @@ Côte-D’azur
 - M. Vincent Plumas, chef du bureau des questions pénales
 
 <!-- p. 579 -->
-<!-- entete-page: — 579 — -->
 
 # VENDREDI 19 OCTOBRE 2018
 
@@ -15431,7 +14860,6 @@ Côte-D’azur
 - Mme Frédérique Agostini, référente, présidente du TGI de Melun
 
 <!-- p. 580 -->
-<!-- entete-page: — 580 — -->
 
 # MERCREDI 24 OCTOBRE 2018
 
@@ -15482,7 +14910,6 @@ Côte-D’azur
 - M. Loïc Cadiet, professeur à l’école de droit de la Sorbonne, auteur du rapport sur l’open data des décisions de justice
 
 <!-- p. 581 -->
-<!-- entete-page: — 581 — -->
 
 # MARDI 13 NOVEMBRE 2018
 
@@ -15511,7 +14938,6 @@ Bobigny
 (*) Ces représentants d’intérêts ont procédé à leur inscription sur le registre de la Haute Autorité pour la transparence de la vie publique, s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.
 
 <!-- p. 583 -->
-<!-- entete-page: — 583 — -->
 
 # ANNEXE : LES CINQ CHANTIERS DE LA JUSTICE
 
@@ -15534,7 +14960,6 @@ Les chantiers se sont articulés autour de cinq thèmes :
 Cette consultation a abouti à la remise de cinq rapports à la garde des Sceaux, le 15 janvier 2018, à la suite de laquelle une nouvelle concertation fut ouverte le 9 mars 2018, dont les résultats furent intégrés dans le projet de loi de programmation 2018–2022 et de réforme pour la justice ainsi que dans le projet de loi organique relatif au renforcement de l’organisation des juridictions présentés le 20 avril 2018 en Conseil des ministres.
 
 <!-- p. 584 -->
-<!-- entete-page: — 584 — -->
 
 CHANTIER RELATIF À LA TRANSFORMATION NUMÉRIQUE
 
@@ -15557,7 +14982,6 @@ Elle serait également mise en œuvre via la mise en place de la saisine en lign
 L’engagement de la transformation numérique suppose, enfin, la mise en place précoce d’instruments de soutien aux publics les plus éloignés du numérique afin de garantir l’égal accès de tous au droit. Les référents évoquent, à ce titre, une intégration du numérique aux services d’accueil uniques des justiciables, l’utilisation du réseau des maisons de justice et du droit ainsi qu’une collaboration renforcée avec le réseau associatif.
 
 <!-- p. 585 -->
-<!-- entete-page: — 585 — -->
 
 \2.  À l’horizon 2020, une refonte des systèmes d’information du ministère
 
@@ -15578,7 +15002,6 @@ Cette évolution offrirait en outre une aide à la rédaction, ainsi qu’une in
 Les référents notent enfin que la transformation numérique doit permettre une amélioration des systèmes d’information de l’administration pénitentiaire et de la protection judiciaire de la jeunesse.
 
 <!-- p. 586 -->
-<!-- entete-page: — 586 — -->
 
 CHANTIER RELATIF À LA SIMPLIFICATION DE LA PROCÉDURE PÉNALE
 
@@ -15609,7 +15032,6 @@ Les référents préconisent également une réduction des formalités :
 - en ce qui concerne l’exercice des missions des officiers de police judicaire et afin d’éviter qu’ils recherchent une nouvelle habitation à chaque changement d’affectation, une habilitation unique par le procureur général du premier lieu d’exercice, valable dix ans, est proposée ;
 
 <!-- p. 587 -->
-<!-- entete-page: — 587 — -->
 
 - l’autorisation nécessaire à la consultation des fichiers administratifs par les officiers et agents de police judiciaire devrait être supprimée ;
 
@@ -15682,7 +15104,6 @@ Les référents soulignent qu’un renforcement de la première instance requier
 Enfin, afin d’améliorer l’effectivité de la justice civile, les référents préconisent de généraliser l’exécution provisoire de droit, d’offrir au parquet la possibilité de requérir la force publique pour la mise à exécution forcée en matière familiale, et de renforcer l’évaluation de la qualité de la justice civile en privilégiant une analyse qualitative et la réalisation d’enquêtes de satisfaction.
 
 <!-- p. 590 -->
-<!-- entete-page: — 590 — -->
 
 CHANTIER RELATIF À L’ADAPTATION DE L’ORGANISATION JUDICIAIRE
 
@@ -15705,7 +15126,6 @@ L’architecture de la première instance doit concilier un besoin de proximité
 Les rapporteurs estiment toutefois nécessaire de prévoir des exceptions à la création d’un tribunal judiciaire unique par département, au regard des spécificités de certains territoires. Par ailleurs, dans l’hypothèse où plusieurs tribunaux judiciaires seraient maintenus dans un même département, chacun conserverait la plénitude de ses compétences juridictionnelles. Le tribunal judiciaire départemental se verrait alors investi d’une mission de coordination des autres tribunaux judiciaires du département.
 
 <!-- p. 591 -->
-<!-- entete-page: — 591 — -->
 
 Enfin, il est proposé de procéder à une nouvelle répartition des contentieux :
 
@@ -15726,7 +15146,6 @@ Un renforcement de l’autonomie budgétaire des cours d’appel régionales est
 Enfin, dans l’hypothèse où plusieurs cours d’appel territoriales seraient localisées dans un même ressort régional, chacune devrait disposer d’un socle commun de compétences juridictionnelles généralistes. Les contentieux spécialisés se verraient répartis entre les cours d’une même région en s’appuyant sur les domaines d’expertise de chacune. Les cours ainsi désignées seraient compétentes pour en connaître sur l’ensemble de la région.
 
 <!-- p. 592 -->
-<!-- entete-page: — 592 — -->
 
 CHANTIER RELATIF AU SENS ET À L’EFFICACITÉ DES PEINES
 
@@ -15753,7 +15172,6 @@ Redonner du sens à la peine ne pourrait toutefois être effectif sans repenser 
 Il est enfin recommandé de repenser la détention provisoire, qui conditionne souvent le prononcé de peines d’emprisonnement ferme, en réexaminant les critères de placement, en élevant le seuil d’emprisonnement encouru requis et en limitant sa durée.
 
 <!-- p. 593 -->
-<!-- entete-page: — 593 — -->
 
 \2.  Renforcer l’efficacité des peines
 

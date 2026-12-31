@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -166,7 +165,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## CONSEIL ET CONTRÔLE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -193,7 +191,6 @@ La stratégie de contrôle des juridictions financières (Cour et CRTC) s’insc
 Créé par une disposition de la loi organique n°2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, le Haut Conseil des finances publiques (HCFP) est un organisme indépendant du Gouvernement et du Parlement. Placé auprès de la Cour des comptes et distinct de cette dernière, il est présidé par le Premier président de la Cour des comptes et comprend dix membres : quatre magistrats de la Cour des comptes désignés par son Premier président, quatre membres nommés par les présidents des assemblées parlementaires et par les présidents des commissions des finances de ces assemblées, un membre nommé par le président du Conseil économique, social et environnemental et le directeur général de l’Institut national de la statistique et des études économiques (INSEE).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 9 -->
 
 ### PROGRAMME 126 « CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL »
 
@@ -226,7 +223,6 @@ En effet, pour renforcer la capacité de jugement de la Cour, des moyens importa
 Ainsi elle a pu juger, en 2019, 66 464 affaires (soit 178 % de plus qu’en 2010). Le délai moyen constaté pour les procédures ordinaires s’est établi à 9 mois et 20 jours, et celui des procédures relevant du juge unique à 3 mois et 29 jours, alors qu’il avoisinait 15 mois en 2010.  Par ailleurs, cette même année, le stock des affaires en instance a été réduit de 20%, passant de 36 868 fin 2018 à 29 495 fin 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 En 2020, malgré les effets de la crise sanitaire, et le report d’une partie des créations d’emplois initialement prévues, la Cour a réussi à tenir 70% des quelque 6 000 audiences programmées, et à rendre 42  025 décisions pour 46 046 recours enregistrés, contenant ainsi les effets sur le stock et les délais. Le délai moyen constaté pour les procédures ordinaires s’est établi à 10 mois et 9 jours, et celui des procédures relevant du juge unique à 16 semaines.
 
@@ -255,7 +251,6 @@ La loi organique marquant réforme du Conseil économique, social et environneme
 Les formations de travail, au nombre maximum de 8 poursuivront leur mission de répondre ou bien aux saisines parlementaires et gouvernementales ou bien aux saisines d’initiative éventuellement issues de pétitions validées par le Bureau en entendant les experts les plus reconnus de chaque sujet, en s’appuyant sur la proximité et les retours de terrain des représentants de la société civile organisée, et, de plus en plus, en alimentant leurs travaux de l’expression de la parole citoyenne, grâce aux outils expérimentés et évalués en 2020.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 11 -->
 
 Dans ce contexte de réforme, parmi les enjeux auxquels l’administration du Conseil sera confrontée figurent notamment le renforcement de l’appui administratif aux membres en nombre plus faible alors que leurs missions sont accrues, l’internalisation des compétences nécessaires à la prise en compte de la parole citoyenne, ou encore la conclusion des partenariats pour mettre en place certains des outils indispensables à l’accomplissement des mesures décidées, comme la pétition dématérialisée.
 
@@ -291,7 +286,6 @@ Le premier indicateur concerne les avis votés par l'assemblée quel que soit le
 Source des données :   CESE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -322,7 +316,6 @@ Par conséquent, il a été décidé d’utiliser la prochaine campagne de suivi
 Parallèlement à ces campagnes de suivi systématiques, les juridictions financières continuent de veiller, à l’occasion de chacun de leurs rapports, à la qualité de leurs recommandations afin qu’elles soient des outils d’aide à la décision dont les acteurs publics puissent pleinement se saisir. On peut noter que la part des recommandations totalement mises en œuvre est passée de 24 % des recommandations suivies en 2018, à environ 30 % en 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 13 -->
 
 ### OBJECTIF 3 : Réduire les délais de jugement (P165)
 
@@ -359,7 +352,6 @@ Le délai moyen constaté de jugement des affaires en 2020 est de 7 mois et 29 j
 La crise sanitaire a eu un fort impact sur l’activité des juridictions. Dans les tribunaux comme dans les cours, les sorties ont baissé, respectivement de 9% et 10%. Cependant, malgré une augmentation de 26 jours les TA et de 1 mois 7 dans les CAA en 2020, les délais de jugement, qui avaient été très sensiblement réduits ces dernières années, ont pu être maintenus à un niveau qui peut être qualifié d’acceptable. La reprise d’une activité plus normale à la fin de la crise sanitaire devrait permettre, si la progression des entrées n’est pas trop forte, de retrouver rapidement les délais constatés avant la crise.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 #### Devant la Cour nationale du droit d’asile :
 
@@ -374,7 +366,6 @@ Le stock a progressé de 14% passant de 29 495 à 33 513 dossiers. Le délai m
 La reprise d’une activité normale associée à la réalisation de toutes les créations d’emplois prévues en 2020 et qui ont été reportées en partie sur 2021 devraient permettre, courant 2021, de se rapprocher à nouveau des objectifs de délais, tels qu’ils ont été fixés par la loi. La performance de la Cour en la matière dépendra de la progression des recours en 2021.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -417,7 +408,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -471,7 +461,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -535,7 +524,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- p. 19 -->
 
@@ -546,7 +534,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -575,7 +562,6 @@ Le dispositif de question prioritaire de constitutionnalité (QPC), entré en vi
 En 2020, les tribunaux administratifs et les cours administratives d'appel ont examiné 669 QPC. Les deux niveaux de juridiction ont transmis 34 QPC au Conseil d’État, soit un taux de transmission de 5%. En ajoutant les QPC présentées directement devant lui, le Conseil d’État en a examiné 159 et en a transmis 44 au Conseil constitutionnel, soit un taux de transmission de 28%.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives BILAN STRATÉGIQUE Programme n° 165 21 -->
 
 Pour ce qui concerne l’activité consultative, l’objectif fixé était d’examiner 95% des projets de lois et ordonnances et 80% des projets de décrets en moins de 2 mois. Cet objectif a pu être atteint. En effet, durant l’année 2020, 100% des projets de loi et près de 95% des projets de décrets réglementaires ont été examinés en moins deux mois par le Conseil d’État, qui a rendu au total 1 163 avis sur des projets de texte.
 
@@ -606,7 +592,6 @@ INDICATEUR 3.1 Nombre d'affaires réglées par membre du Conseil d'État, par ma
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -658,7 +643,6 @@ Pour le Conseil d’État, les cours administratives d’appel et les tribunaux 
 Pour la Cour nationale du droit d’asile, les données statistiques sont établies par le secrétariat Général de la Cour nationale du droit d’asile, avec l’assistance des services du secrétariat général du Conseil d’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 23 -->
 
 Mode de calcul :
 
@@ -691,7 +675,6 @@ Le nombre de décisions rendues a, pour sa part, augmenté de plus de 40% en att
 Cette progression a été brutalement interrompue par l’État d’urgence sanitaire en 2020. Les audiences ont été suspendues pendant 8 semaines, puis ont repris progressivement entre le 11 mai et le 1er septembre, pour tenir compte des contraintes sanitaires destinées à assurer la sécurité du public accueilli et des membres de la juridiction. La Cour a malgré tout réussi à tenir 70% des quelques 6 000 audiences prévues initialement, et à rendre 42 025 décisions pour 46 046 recours enregistrés, contenant ainsi les effets sur le stock et les délais.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Le stock a progressé de 14% passant de 29 495 à 33 513 dossiers. Le délai moyen constaté (DMC) global et celui des affaires relevant de la procédure normale se sont allongés d’un mois. Le DMC des affaires relevant de la procédure accélérée s’est pour sa part amélioré de 8 jours.
 
@@ -735,7 +718,6 @@ Mode de calcul :
 - le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les décisions de la Cour nationale du droit d’asile, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -781,7 +763,6 @@ Nombre d’affaires réglées par les cours administratives d’appel au cours d
 Nombre d’affaires réglées par les tribunaux administratifs au cours de l’année (en données nettes des séries) divisé par l’effectif réel moyen des magistrats des tribunaux administratifs.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Nombre d’affaires réglées devant la Cour nationale du droit d’asile au cours de l’année, divisé par le nombre moyen de rapporteurs à la Cour nationale du droit d’asile exprimé en ETPT.
 
@@ -835,7 +816,6 @@ Le premier confinement a également eu des effets sur le nombre d’affaires ré
 Aussi bien dans les cours que dans les tribunaux, le nombre de dossiers traités par magistrat diminue peu par rapport à l’année précédente.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 En effet, l’impact de la crise sanitaire sur l’activité des tribunaux administratifs et des cours administratives d'appel, a pu être limité grâce à une organisation rapidement mise en place pour assurer la continuité du service.
 
@@ -879,7 +859,6 @@ Mode de calcul :
 Nombre de textes examinés par les sections administratives du Conseil d’État en moins de 2 mois divisé par le nombre total de textes examinés durant l’année. Seuls les textes les plus importants sont examinés par l’Assemblée générale du Conseil d’État (art. R 123-20 du Code de justice administrative).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -892,7 +871,6 @@ Les formations administratives ont adapté leur rythme d’activité à l’augm
 L’aridité des chiffres ne doit pas dissimuler la complexité croissante du travail des sections, saisies de textes techniques et sensibles qui traduisent la nature des problématiques auxquelles notre pays fait actuellement face. D’importants projets de texte proposant des évolutions institutionnelles et de politiques publiques majeures ont ainsi été soumis à l’examen du Conseil d’État. Tel est notamment le cas des projets de loi d'urgence pour faire face à l'épidémie de Covid-19 et les autres projets de loi relatifs à l'État d'urgence sanitaire et instituant un régime pérenne de gestion des urgences sanitaires, du projet de loi confortant les principes républicains, du projet de loi organique relatif au conseil économique, social et environnemental, ainsi que des textes intervenus dans les domaines de la recherche, de la communication audiovisuelle et du numérique, de la simplification de l'action publique et de l'environnement. La tendance, qui semble s’ancrer, de l’élargissement du périmètre et de la complexification des dispositions juridiques envisagées, conduit le Conseil d’État à adapter son travail.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -951,7 +929,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -979,7 +956,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 <!-- tableau id=p031-t164 pages=31 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1027,7 +1003,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p032-t176 pages=32 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1071,7 +1046,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1100,7 +1074,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1147,7 +1120,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 Un amendement parlementaire (AN N°II-13) visant à tirer les conséquences du rendez-vous salarial de la fonction publique a conduit à une augmentation de la dotation prévue en PLF de 5 474 € en AE et CP hors titre 2. En LFI 2020, le budget du programme 165 « Conseil d’État et autres juridictions administratives » a donc été fixé, hors fonds de concours et attributions de produits, à 507,09 M€ en AE et 439,67 M€ en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -1183,7 +1155,6 @@ Une mise en réserve de crédits a été appliquée en 2020 au programme 165 (0,
 Au titre de l’exercice 2020, aucune opération de fongibilité asymétrique n’est intervenue. Cependant, des mouvements de fongibilité entre les crédits des titres 3 et 5 ont eu lieu, selon notamment que les opérations de travaux initialement programmées se sont déroulées sur des bâtiments dont l’État est propriétaire (T5) ou locataire (T3).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1233,7 +1204,6 @@ L'écart par rapport au plafond prévu en LFI 2020 (4 224 ETPT) est principaleme
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 Le schéma d’emplois de +93 ETP, initialement prévu pour 2020, a été majoré en gestion de 56 ETP au titre du rattrapage de la sous-exécution du schéma d’emplois 2019. La réalisation 2020, qui s’est établie à +104 ETP, est en léger retrait par rapport à la prévision, Cette sous-exécution s’explique principalement par les difficultés de recrutement rencontrées durant la période de crise sanitaire.
 
@@ -1276,7 +1246,6 @@ Nombre d’apprentis pour l’année scolaire 2019-2020 :  8
 Les apprentis ont été affectés dans les services centraux du Conseil d'État et en juridiction.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1324,7 +1293,6 @@ Les apprentis ont été affectés dans les services centraux du Conseil d'État 
 L'allocation d'aide au retour à l'emploi a concerné 193 personnes en 2020 pour un montant de 0,9 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 <!-- tableau id=p039-t141 pages=39 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1380,7 +1348,6 @@ Le « glissement vieillesse technicité » solde s'est établi en 2020 à 1,03
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les coûts moyens d'entrée et de sortie sont susceptibles de faire apparaître des fluctuations significatives dues au nombre limité d'emplois du programme, aux modalités de recrutement ainsi qu'à l'exigence de mobilité qu'implique la carrière des membres du Conseil d’État et des magistrats administratifs.
 
@@ -1420,7 +1387,6 @@ Le programme « Conseil d’État et autres juridictions administratives » ne
 La ligne « Autres » correspond aux dépenses d'action médicale et sociale (convention pour l'aide à la mobilité, frais de gestion pôle emploi, matériel pour médecin de prévention, produits pharmaceutiques et vaccins, prothèses et matériels pour agents handicapés, honoraires médecin, chèques cadeaux de Noël, bourses d'études, frais de fonctionnement de la Fondation d'Aguesseau).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -1456,7 +1422,6 @@ Les études de pré-programmation pour l'opération de relogement de la cour de 
 S'agissant du relogement de la CNDA et du tribunal de Montreuil, le périmètre global de l'opération a été arrêté et le budget prévisionnel validé par la direction du budget. Les travaux de création de dix nouvelles salles d'audience ont été engagés et les études pour permettre le relogement des personnels actuellement installés dans des locaux dont les prises à bail s'achèveront en 2021 ont été lancées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p042-t156 pages=42 -->
 - **Titre** : RATIO D'EFFICIENCE BUREAUTIQUE
@@ -1470,7 +1435,6 @@ S'agissant du relogement de la CNDA et du tribunal de Montreuil, le périmètre 
 La mise en place d’ordinateurs portables pour faire face à la crise sanitaire a engendré une augmentation du parc et du coût bureautique.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1507,7 +1471,6 @@ La mise en place d’ordinateurs portables pour faire face à la crise sanitaire
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des engagements non soldés au 31/12/2020 s'élève à 121,1 M€. Il correspond :
 
@@ -1522,7 +1485,6 @@ Le montant des engagements non soldés au 31/12/2020 s'élève à 121,1 M€. Il
 - pour les frais de justice, au report des engagements non soldés relatifs aux prestations d'interprétariat, soit 3,6 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1552,7 +1514,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p046-t145 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1596,7 +1557,6 @@ Elles sont présidées par un conseiller d’État et sont composées de présid
 Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 <!-- tableau id=p047-t145 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1636,7 +1596,6 @@ Les tribunaux administratifs sont organisés et se prononcent conformément aux 
 Ils sont composés d’un président, de présidents de chambre, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p048-t145 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1678,7 +1637,6 @@ L’activité consultative du Conseil d’État a été notablement renforcée p
 L’action consultative du Conseil d’État relève de cinq sections administratives : la section de l’intérieur, la section des finances, la section des travaux publics, la section sociale et la section de l’administration, qui a été créée par le décret n°2008-225 du 6 mars 2008. Les affaires sont réparties entre ces cinq sections, conformément aux dispositions d’un arrêté du Premier ministre et du garde des sceaux, ministre de la justice, pris sur proposition du vice-président du Conseil d’État.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
 Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de loi), sont soumis à l’assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente.
 
@@ -1718,7 +1676,6 @@ La fonction « études » est exercée par la section du rapport et des études 
 La fonction « expertise » est exercée par les membres du Conseil d’État et les magistrats des tribunaux administratifs et des cours administratives d’appel qui sont mis à disposition des cabinets ministériels, des institutions européennes, des assemblées parlementaires nationales ou des États étrangers.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La fonction « services rendus aux administrations de l’État et des collectivités » est exercée par :
 
@@ -1760,7 +1717,6 @@ La réalisation est supérieure à la prévision en raison notamment d'un nombre
 L’action 6 comprend les dépenses de personnel non affectées directement à une autre action, ainsi que l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support (fonctionnement courant, immobilier, informatique, formation, etc.). Elle comprend les 2 sous-actions suivantes : 06-01 « frais de justice » et 06-02 « soutien (hors frais de justice) ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 51 -->
 
 <!-- tableau id=p051-t145 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1802,7 +1758,6 @@ Au total, ce sont 344 ETPT d’agents de greffe qui ont été affectés à l’a
 L'écart d'exécution constaté sur cette action en AE est en grande partie lié aux modalités de prises à bail et de renouvellement des baux, différentes en exécution par rapport à la prévision initiale, et plus particulièrement de l’engagement partiel du bail de l’immeuble « Richelieu » budgétisé en PAP pour 9 ans (61,4 M€) et réalisé en gestion pour une période de 3 ans (20,4 M€).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation de CP est très légèrement supérieure à la prévision (+0,37%) en raison de la fongibilité entre le titre 5 et le titre 3 liée aux opérations de travaux menées sur des surfaces locatives.
 
@@ -1839,7 +1794,6 @@ Concernant les dépenses pour immobilisations corporelles, le niveau de consomma
 L’exécution en CP (8 M€) est inférieure à la prévision (11,8 M€ de CP en PAP 2020). Cette sous-consommation est notamment due au décalage sur l’avancée de certains travaux dont notamment les opérations de relogement de la CNDA (2 M€ dans le PAP et 0,4 M€ consommés) et de la création de la CAA de Toulouse (1,9 M€ dans le PAP et 0,7 M€ exécutés). Il est à noter également que l’exécution comprend le financement du relogement du tribunal administratif de Marseille, sur des crédits accordés en loi de finances rectificative de 2017  : en 2020, 4 M€ ont été consommés en CP pour cette opération.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 53 -->
 
 S'agissant des dépenses pour immobilisations incorporelles, le niveau de consommation des crédits constaté en 2020 en AE (2,29 M€) est inférieur à la prévision (3,3 M€ en PAP 2020) en raison d'une diminution des engagements informatiques devant faire l'objet d'une immobilisation.
 
@@ -1885,7 +1839,6 @@ Les enjeux actuels de la Cour sont doubles :
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, 634 ETPT ont été affectés à cette action, dont 1 membre du Conseil d’État au titre de la présidence de la Cour, étant considéré que pour la moitié de son temps le président est affecté à l’action « soutien », 27 magistrats administratifs ainsi que 606 agents (rapporteurs, secrétaires d’audience, etc.).
 
@@ -1900,7 +1853,6 @@ La réalisation est inférieure à la prévision (719 ETPT en PAP 2020) et s'exp
 ## CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique social et environnemental Programme n° 126 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1923,7 +1875,6 @@ Le Conseil poursuivra par ailleurs la conduite de démarches telles que les conv
 En ce qui concerne l’exécution budgétaire de l’année 2020, les impacts de la crise sanitaire sur l’activité du Conseil ont pu générer le cas échéant des écarts par rapport à la prévision initiale. Ainsi, des dépenses d’investissement importantes en matière informatique ont-elles été réalisées afin de doter la très grande majorité du personnel en matériel pour permettre un travail à distance totalement opérationnel. A l’inverse, des économies ont été constatées, notamment en matière de frais de déplacement. Concernant la Convention citoyenne pour le climat, une enveloppe dédiée de 4,2 millions € avait été ouverte en 2019. En LFI 2020, le budget du CESE avait été abondé à nouveau de la même somme dans l’hypothèse de la tenue d’une seconde convention. Une partie de ces crédits a servi à couvrir les dépenses complémentaires liées à la Convention climat dont la durée s’est avérée plus longue qu’initialement prévue, le reste des crédits non utilisés ayant été annulés par lettre du 30 octobre 2021 du cabinet du Premier ministre (à hauteur de 2,5 M€ couplée à l’annulation de la réserve de précaution de 0,5 M€).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Conseil économique social et environnemental BILAN STRATÉGIQUE Programme n° 126 57 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1944,7 +1895,6 @@ En ce qui concerne l’exécution budgétaire de l’année 2020, les impacts de
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1996,7 +1946,6 @@ Source des données :  CESE
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique social et environnemental Programme n° 126 59 -->
 
 Commentaires techniques
 
@@ -2023,7 +1972,6 @@ Le nombre de visiteuses et visiteurs du site internet du Conseil a été tiré v
 Les retombées presse quant à elles ont malgré tout été moins denses, en particulier en raison de la focalisation des médias sur la crise sanitaire. De plus, l’activité du CESE a malgré tout été ralentie pendant plusieurs semaines durant le premier confinement ce qui a diminué le nombre d’événements susceptibles de provoquer de telles retombées.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -2087,7 +2035,6 @@ En raison de difficulté à relever les compteurs en 2020, la consommation élec
 Source des données :  prestataire et CESE
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique social et environnemental Programme n° 126 61 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2106,7 +2053,6 @@ Concernant le pourcentage des recettes de valorisation rapporté au budget du CE
 La crise sanitaire a eu un effet positif sur les indicateurs liés à la politique de développement durable mise en place par le Conseil en diminuant de moitié le bilan carbone des déplacements de membres, en favorisant la tenue des réunions par visioconférence, et en réduisant l’ensemble de la consommation des fluides. En outre, l’activation d’un mode économique pour le gaz pendant les périodes de fermeture du Palais d’Iéna ont permis d’accentuer ces résultats à la baisse.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2149,7 +2095,6 @@ La crise sanitaire a eu un effet positif sur les indicateurs liés à la politiq
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique social et environnemental Programme n° 126 63 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2203,7 +2148,6 @@ La crise sanitaire a eu un effet positif sur les indicateurs liés à la politiq
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p064-t175 pages=64 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2244,7 +2188,6 @@ La crise sanitaire a eu un effet positif sur les indicateurs liés à la politiq
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2287,7 +2230,6 @@ Les opérations d’investissement, compensées en totalité par les recettes de
 Il découle de ces spécificités que le CESE ne dispose pas de Chorus, et qu’ainsi la ventilation des crédits par action présentée dans les tableaux supra (issue du système d’information financier de l’État) ne correspond pas à la réalité.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### La ventilation effective des crédits consommés en 2020 est la suivante (en AE et CP) :
 
@@ -2322,7 +2264,6 @@ Les attributions de produits correspondent à l’organisation au CESE de colloq
 Les recettes de valorisation ou de remboursement de frais techniques se sont élevées à 2  177 780 € pour 2020, dont 57% proviennent d’un contrat pluriannuel signé avec un partenaire.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 67 -->
 
 <!-- tableau id=p067-t136 pages=67 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2369,7 +2310,6 @@ La réserve initiale s’élevait à 592 000 € début 2020. Le 30 octobre 202
 La consommation totale du plafond d’emplois en 2020 s’élève à 152,75 ETPT dont 4,63 ETPT au titre de l’organisation de la convention citoyenne pour le climat. Les corrections techniques se rapportent aux promotions internes organisées en 2019.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2421,7 +2361,6 @@ Pour l’année scolaire 2019-2020, deux apprenties étaient présentes au CESE�
 - une au Cabinet du Président.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 69 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -2474,7 +2413,6 @@ Enfin, l’indicateur ne prend pas en compte :
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits afférents au CAS Pensions ont été consommés à hauteur de 2 814 524€. La légère sous-consommation (-119 571€) est essentiellement due au recours à des agents contractuels dans l’attente du recrutement de titulaires;
 
@@ -2528,7 +2466,6 @@ Les consommations réalisées ont été les suivantes :
 - 14 185 822 € au titre des rémunérations des agents du CESE dont 2 801 524€ pour le CAS pensions.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 71 -->
 
 <!-- tableau id=p071-t136 pages=71 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2568,7 +2505,6 @@ Pour rappel, le montant des mesures catégorielles en LFI 2020 s’élevait à 2
 La ligne «Autres» comprend les dépenses d’action sociale spécifique au CESE dans le cadre de l’accompagnement de ses personnels ou de leurs enfants pour leur scolarité.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2593,7 +2529,6 @@ La ligne «Autres» comprend les dépenses d’action sociale spécifique au CES
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 73 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2630,12 +2565,10 @@ La ligne «Autres» comprend les dépenses d’action sociale spécifique au CES
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 NB : le CESE ne disposant pas de Chorus, les chiffres indiqués dans cet échéancier ne reflètent pas la réalité du caractère pluriannuel de la dépense.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2669,7 +2602,6 @@ Titre 2 : 24 766 545 €
 Titre 3 : 4 133 277 € en AE et 4 416 917 € en CP pour un total de 28 899 823 € en AE et 29 183 463 € en CP.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p076-t145 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2717,7 +2649,6 @@ Titre 5: 741 202 € en AE et 702 074 € en CP pour un total de 13 269 250 
 Sur l’action 2 « Fonctionnement de l’institution », l’exécution 2020 est plus élevée que la LFI avec un écart de 900 529€ en AE et 728 895 € en CP. En raison de la crise sanitaire, des dépenses d’investissement notamment informatiques ont été indispensables pour veiller à la continuité d’activité de l’institution. Certaines dépenses d'investissement ont elles été accélérées en raison de la crise sanitaire. Par ailleurs, les dépenses de fonctionnement sur l’action 2 sont plus élevées que la prévision initiale. En effet, la part des dépenses de titre 3 réaffectée aux investissements a  augmenté en 2020 pour financer des investissements d’équipement informatique, la sécurisation des plafonds Perret, la rénovation de bureaux et le changement des stores de la salle hypostyle. Les dépenses d’investissement sont financées en totalité par des attributions de produits.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 77 -->
 
 <!-- tableau id=p077-t168 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2775,7 +2706,6 @@ Les dépenses sont de 690 996 € de titre 2 et 666 532 € de titre 3 en AE (
 ## COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2804,7 +2734,6 @@ Pour satisfaire ces exigences, les juridictions financières se sont engagées e
 - des juridictions financières davantage au service des citoyens, grâce à des travaux plus diversifiés, plus rapides et plus accessibles ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières BILAN STRATÉGIQUE Programme n° 164 81 -->
 
 - des métiers confortés et modernisés, en avançant vers un régime de responsabilité unifié des gestionnaires publics et un régime de sanctions adapté et en devenant l’acteur majeur dans la conduite de l’évaluation des politiques publiques, économiques, sociales et environnementales en France ;
 
@@ -2833,7 +2762,6 @@ Concernant le volet performance du programme, la réalisation 2020 des quatorze 
 ### INDICATEUR 1.2 Effets sur les comptes des travaux de certification
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2883,7 +2811,6 @@ Mode de calcul : L'indicateur est constitué par la recension des constats d'aud
 L’évolution de l’indicateur, relatif à la part contrôlée des comptes tenus par les comptables publics, est particulièrement impactée par la taille des organismes soumis à contrôle. La masse financière de l’organisme ne constitue pas le seul critère de détermination des programmes de jugement des comptes des juridictions financières. En effet, des critères liés aux enjeux ou aux risques présumés sont également considérés. Par ailleurs, les programmes intègrent la nécessaire rotation des contrôles (tous les 4 à 5 ans). En conséquence, la tendance de l’indicateur (attendue à la hausse) peut présenter des fluctuations significatives.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 83 -->
 
 S’agissant de la Cour des Comptes, après une année 2018 qui a connu une part contrôlée des comptes tenus par les comptables publics particulièrement élevée due au jugement de comptes d’organismes aux masses financières importantes et une année 2019 dans la cible (16 %), l’année 2020 présente, pour sa part, un résultat de 9 %, en deçà de la cible fixée entre 15 et 25 %, résultat dû essentiellement au nombre de décisions rendues (arrêt et ordonnances de décharge) inférieur aux années précédentes.
 
@@ -2913,7 +2840,6 @@ Il est à souligner que les effets de la crise sanitaire et les mesures prises p
 De manière générale, la correction des faiblesses des dispositifs de contrôle interne qui affectent défavorablement le versement à bon droit des prestations sociales et l’exhaustivité de la collecte des prélèvements sociaux dépend de transformations en profondeur des processus informatisés de gestion des prestations et des prélèvements. Ces chantiers sont engagés sur des champs partiels et avec une portée inégale selon les branches du régime général. Leur menée à bien, dans des délais maîtrisés, conditionne l’accélération de la trajectoire de levée de constats d'audits.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Il est par ailleurs à souligner que les prévisions et futures cibles de l'indicateur n’intègrent pas les constats d’audit que la Cour pourrait porter, le cas échéant, sur les comptes de la branche autonomie, créée par la loi du 7  août 2020 relative à la dette sociale et à l’autonomie et dont les comptes seront certifiés par la Cour à compter de l’exercice 2021.
 
@@ -2963,7 +2889,6 @@ Mode de calcul  : Pour la Cour, le délai des procédures d’examen de la gest
 Pour les chambres régionales et territoriales des comptes, l’indicateur mesure le délai moyen des procédures d’examen de la gestion, entendu comme le délai entre la notification de l’ouverture du contrôle et la notification du rapport d’observations définitives (dit ROD1).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 85 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2988,7 +2913,6 @@ S’agissant des chambres régionales et territoriales des comptes, le délai de
 - du report du second tour des élections municipales au 28 juin 2020. Il a eu pour conséquence un allongement automatique de la période de réserve à laquelle sont soumises les chambres régionales et territoriales des comptes pendant laquelle elles ne peuvent notifier leurs contrôles. Cette période de réserve fut ainsi en vigueur du 1er décembre 2019 jusqu’au 28 juin au soir.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -3037,7 +2961,6 @@ La crise sanitaire a eu des conséquences significatives sur les conditions de r
 Comme la prévision actualisée, l’exécution de 2020 est présentée corrigée de l'impact direct de la crise sanitaire. En effet, le taux de rapports remis dans les délais en 2020 s'élève à 55 %, soit 12 rapports sur 22. Sur les 10 rapports remis avec retard, 8 retards sont directement imputables à la crise sanitaire. Ainsi, 20  rapports sur 22 auraient été rendus dans les temps en l’absence de crise (90 %). Ces rapports ont fait l’objet d’un courrier du Premier président au président de l’instance demandeuse imputant explicitement le retard à la crise sanitaire et sollicitant des délais complémentaires. Les « rapports obligatoires » ont tous été transmis dans les délais prévus par les textes. Les délais supplémentaires sollicités sont en moyenne légèrement supérieurs à deux mois.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 87 -->
 
 #### Concernant l'indicateur 3.2 :
 
@@ -3089,7 +3012,6 @@ Mode de calcul  : Nombre de visiteurs uniques sur le site internet des juridict
 Les juridictions financières ont dû faire face en 2020 à deux événements exceptionnels : le départ du Premier président de la Cour des comptes en janvier (qui n’a été remplacé qu’en juin) et la crise sanitaire.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ces deux événements ont entraîné une diminution sensible du nombre de publications de la Cour passé de 82 en 2019 à 50 en 2020, soit -28 %, en raison notamment de la diminution du nombre de référés signés par le Premier président) et rendue plus difficile la possibilité d’obtenir l’écho habituel des travaux, compte tenu de la saturation des médias par la crise et ses conséquences. La diminution de 32 % du nombre de retombées presse de la Cour par rapport à 2019 apparaît comme plutôt limitée dans ces conditions.
 
@@ -3130,7 +3052,6 @@ Pour les chambres régionales et territoriales des comptes le délai moyen de ju
 Pour la Cour de discipline budgétaire et financière, le délai moyen de traitement des affaires en 2020 n’a pas été conforme aux prévisions envisagées et reste au niveau de celui constaté en 2019. Néanmoins, sans la crise sanitaire qui a entraîné le décalage de plusieurs mois des audiences programmées au printemps 2020, ce délai aurait été proche de 38 mois, soit en amélioration par rapport à 2019. Il reste que les efforts conjoints de la Cour de discipline budgétaire et financière et du ministère public devront être accentués afin de maîtriser la durée de chacune des étapes de la procédure et éviter que la dégradation constatée en 2019 et 2020 ne se poursuive.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 89 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -3189,7 +3110,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3217,7 +3137,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 91 -->
 
 <!-- tableau id=p091-t136 pages=91 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -3267,7 +3186,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p092-t152 pages=92 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3307,7 +3225,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 93 -->
 
 <!-- tableau id=p093-t136 pages=93 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -3345,7 +3262,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3392,7 +3308,6 @@ La consommation en AE hors titre 2 présentée dans le tableau ci-dessus intègr
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 L'évolution des crédits inscrits au PLF 2020 et ceux ouverts en LFI 2020 s'explique par le vote de l'amendement n°II-13 par l'Assemblée nationale. Cet amendement vise à tirer les conséquences sur la mission « Conseil et contrôle de l'État » d'une décision annoncée lors du rendez-vous salarial du 2 juillet 2019, à savoir la revalorisation de 2,25 € de l'indemnité des frais de repas métropolitains.
 
@@ -3434,7 +3349,6 @@ Les recettes encaissées en 2020 par voie d’attribution de produits, dont le m
 Conformément aux modalités particulières de gestion des crédits du programme, la réserve de précaution est dégelée au nom de l'indépendance des juridictions financières. La réserve de 1,97 M€ (dont 0,98 M€ sur le titre 2 et 0,99 M€ sur le hors titre 2) a ainsi été intégralement levée dès le début de l’année.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3481,7 +3395,6 @@ Les corrections techniques se rapportent d'une part, aux promotions internes (ch
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 SORTIES RÉALISÉES EN 2020
 
@@ -3522,7 +3435,6 @@ Pour ce qui concerne les catégories B et C, le nombre d’entrées réalisées 
 En l’absence de concours direct organisé pour les catégories A, B et C, les voies du détachement entrant et de l’affectation pour le corps interministériel des attachés d’administration de l’État concentrent l’essentiel des recrutements (91 ETP). Les autres modes d’entrée restent plus limités (13 agents contractuels et 5,3 réintégrations après détachement, disponibilité ou congé parental). A cela s’ajoute une augmentation des quotités de travail à hauteur de 2,8 ETP. Au total, le nombre de recrutements en catégories A, B et C s’établit à 112,1 ETP pour une prévision initiale de 95 ETP.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3572,7 +3484,6 @@ Nombre d’apprentis pour l’année scolaire 2019-2020 :  6
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 <!-- tableau id=p099-t114 pages=99 -->
 | Effectifs inclus dans le plafond d’emplois | + | Effectifs hors plafond d’emplois | Effectifs hors plafond d’emplois |
@@ -3618,7 +3529,6 @@ Le numérateur ainsi retraité porte les effectifs « gérants » à 30,1 ETP.
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les taux de contributions employeurs au compte d'affectation spéciale « Pensions » sont de 74,6 % pour les personnels civils et de 126,07 % pour les personnels militaires. Les prestations relatives aux allocations d'aide au retour à l'emploi (ARE) ont concerné 20 agents pour 0,19 M€.
 
@@ -3662,7 +3572,6 @@ La ligne « débasage des dépenses au profil atypique » correspond, au titre d
 La ligne « rebasage des dépenses au profil atypique – hors GIPA » réintègre, au titre de l’exercice 2020, les dépenses d’indemnisation des jours de CET pour 0,53 M€, les mesures d’accompagnement des restructurations à hauteur de 0,06 M€. La ligne « autres » correspond aux remboursements des agents mis à disposition (-0,69 M€) et aux dépenses réalisées sur fonds de concours au titre des jumelages avec l’Algérie et le Maroc (0,20 M€). Par ailleurs, l’indemnité de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 17 agents pour un montant de 4 326 € et aucun versement n’est intervenu en 2020 concernant les mesures pour les bas salaires.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 Le « glissement vieillesse technicité » (GVT) solde s’est établi en 2020 à 0,23 M€ (0,16 % de la masse salariale hors CAS pensions). Le GVT positif de l’ensemble des personnels des juridictions financières s’élève à 2,07 M€ (1,43 % de la masse salariale hors CAS pensions). La détermination du GVT positif peut connaître des évolutions significatives au regard notamment du nombre restreint d’emplois du programme et de la forte proportion des recrutements par la voie du détachement. Le GVT négatif (ou effet de noria) représente une économie de masse salariale de 1,84 M€ soit 1,27 % de la masse salariale hors CAS.
 
@@ -3698,7 +3607,6 @@ Il convient de noter que les coûts moyens d'entrée et de sortie peuvent conna�
 La seule mesure catégorielle intervenue sur le programme 164 est liée à l'application du protocole d'accord relatif à la modernisation des parcours professionnels, des carrières et des rémunérations (PPCR).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p102-t136 pages=102 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -3752,7 +3660,6 @@ S’agissant des dépenses relatives aux mutuelles et associations, la Cour des 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 Périmètre : : les chiffres mentionnés concernent le périmètre des immeubles, majoritairement de bureaux, de la Cour et des chambres régionales et territoriales des comptes dans le cadre du schéma pluriannuel de stratégie immobilière 2019-2023. Le schéma pluriannuel de stratégie immobilière s’inscrit dans la trajectoire de densification, d’adaptation des espaces et d’amélioration du cadre de travail.
 
@@ -3776,7 +3683,6 @@ Les travaux structurants correspondent aux crédits consommés en titre 5 releva
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le ratio d’efficience bureautique a été établi en prenant en compte :
 
@@ -3789,7 +3695,6 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 Le ratio d'une valeur de 736 €, en augmentation par rapport à 2019, est justifié par l’exécution de travaux planifiés sur le parc informatique nécessaires à son maintien en condition opérationnelle. De plus, le confinement, lié à la Covid19, a nécessité l’acquisition de postes de travail supplémentaires.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 105 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3826,7 +3731,6 @@ Le ratio d'une valeur de 736 €, en augmentation par rapport à 2019, est jus
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les restes à payer au 31 décembre 2020 s'élèvent à 28,1 M€ et sont en augmentation par rapport aux exercices précédents (25,8 M€ en 2019 et 15,7 M€ en 2018). Cette augmentation s’explique essentiellement par le renouvellement en 2020 du bail du siège de la Chambre régionale des comptes Centre-Val de Loire pour 9  ans, pour un montant de 4,9 M€. La seule brique immobilière comprend 83 % des restes à payer. Les autres briques connaissent des décaissements réalisés majoritairement l’année après la constitution du reste à payer.
 
@@ -3845,7 +3749,6 @@ Le volume des restes à payer du programme (28 115 739 €) intègre des engagem
 La couverture des engagements des années 2020 et antérieures nécessitera en 2021 un volume de 9,9 M€ en CP, soit un taux de couverture de 37 % du reste à payer constitué sur cet exercice. Ce taux est conforme à la typologie des dépenses exécutées sur le programme.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 107 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3891,7 +3794,6 @@ Les crédits de fonctionnement exécutés sur cette action (soit 0,49 M€ en CP
 Parmi ces dépenses, l'activité de commissariat aux comptes d’organisations internationales (0,17 M€) a été financée sur les recettes perçues par voie d'attributions de produits au titre des honoraires perçus en 2020 (0,57 M€). Les dépenses ont concerné essentiellement les frais de déplacements temporaires des agents concernés par ces activités.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’écart entre la prévision en loi de finances et la réalisation constatée en 2020 s'explique par :
 
@@ -3937,7 +3839,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 109 -->
 
 ### ACTION
 
@@ -3996,7 +3897,6 @@ L'action n°24 « Évaluation des politiques publiques » a mobilisé 312 ETPT
 - 23 agents de catégorie C.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Cette action a impliqué la consommation de crédits de masse salariale uniquement (dont la présentation est effectuée dans la partie spécifique aux éléments transversaux au programme).
 
@@ -4048,7 +3948,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 111 -->
 
 ### ACTION
 
@@ -4107,7 +4006,6 @@ L'action n°27 « Pilotage et le soutien des juridictions financières » a mo
 - 89 agents de catégorie C.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de titre 2 (dont la présentation est effectuée dans la partie spécifique aux éléments transversaux au programme) correspondent à la masse salariale des personnels de direction (pilotage) et des personnels affectés à la gestion des moyens (soutien) des juridictions financières. Les crédits hors titre 2 sont présentés ci-après.
 
@@ -4153,7 +4051,6 @@ Toutes les dépenses de fonctionnement du programme 164 sont exécutées sur cet
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 113 -->
 
 ### Dépenses immobilières et frais liés aux locaux (8,94 M€ en CP)
 
@@ -4208,7 +4105,6 @@ Dépenses logistiques : 2,50 M€
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Frais de déplacements temporaires : 0,82 M€ en CP
 
@@ -4245,7 +4141,6 @@ L'exécution des crédits de fonctionnement courant se répartit entre les créd
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 115 -->
 
 ### Dépenses informatiques et de télécommunications (6,12 M€ en CP)
 
@@ -4285,7 +4180,6 @@ Ces dépenses recouvrent :
 Toutes les dépenses d'investissement de la Cour des comptes et des autres juridictions financières sont exécutées sur cette action. Le montant total des investissements s’est élevé à 0,64 M€ en AE et 1,56 M€ en CP. La dépense constatée est supérieure en CP à la prévision du fait de restes à payer basculés en 2020 alors qu'il était envisagé de les couvrir en 2019. Contrairement aux prévisions, l'intégralité des dépenses d'investissement ont été imputées en immobilisations corporelles (des dépenses informatiques qu’il était initialement envisagé d’immobiliser ne l'ont pas été).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p116-t140 pages=116 -->
 - **Titre** : La dépense se répartit comme suit :
@@ -4328,7 +4222,6 @@ Les consommations correspondent aux cotisations d'adhésion versées aux organis
 ## HAUT CONSEIL DES FINANCES PUBLIQUES
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Haut Conseil des finances publiques Programme n° 340 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4357,7 +4250,6 @@ Le programme 340 a été créé et placé sous la responsabilité du président 
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 119 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4400,7 +4292,6 @@ Au cours de l’année 2020, le Haut Conseil des finances publiques a rendu sept
 Ces avis ont été transmis au secrétaire général du Gouvernement dans les délais prévus par la loi organique du 17 décembre 2012. L’objectif est donc atteint.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4433,7 +4324,6 @@ Ces avis ont été transmis au secrétaire général du Gouvernement dans les d�
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 121 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4479,7 +4369,6 @@ Ces avis ont été transmis au secrétaire général du Gouvernement dans les d�
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4518,7 +4407,6 @@ L'évolution des crédits inscrits au PLF 2020 et ceux ouverts en LFI 2020 s'exp
 La réserve constituée lors de l'ouverture de la gestion sur les crédits du programme, à hauteur de 2 148 € en AE=CP de crédits de titre 2 (dont 1 653 € sur les crédits hors CAS pensions et 495 € sur les crédits de CAS pensions) et 2 006 € en AE=CP de crédits de hors titre 2, a été levée en fin de gestion, en octobre 2020 dans le cadre de la mise en œuvre du schéma de fin de gestion (non utilisation des crédits).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 123 -->
 
 <!-- tableau id=p123-t136 pages=123 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4563,7 +4451,6 @@ La masse salariale de ces emplois est exécutée selon la procédure de facturat
 Aucune entrée ou sortie de personnel n'est constatée en 2020.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4611,7 +4498,6 @@ Aucune entrée ou sortie de personnel n'est constatée en 2020.
 Le montant de la dépense réalisée au titre de la contribution employeur au compte d'affectation spéciale "Pensions" est de 96 683 € pour un taux de 74,6 %.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 125 -->
 
 <!-- tableau id=p125-t141 pages=125 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4661,7 +4547,6 @@ L'action sociale du programme 340 est financée par le programme 164 "Cour des c
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 " Cour des comptes et autres juridictions financières" : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4698,7 +4583,6 @@ Le Haut Conseil des finances publiques est installé au sein des locaux de la Co
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 127 -->
 
 ### JUSTIFICATION PAR ACTION
 

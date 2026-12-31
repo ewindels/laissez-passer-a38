@@ -62,7 +62,6 @@ b) Le II est ainsi rédigé ;
 1/4
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° 1091 -->
 
 <!-- tableau id=p002-t086 pages=2 -->
 | Quantité de sucre en kg de sucres ajoutés par hL de boisson | Tarif applicable en euros par hL de boisson |
@@ -96,7 +95,6 @@ Ce droit d’accise, au tarif de 7,53 euros par hectolitres, qui s’ajoute au d
 2/4
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 13 N° 1091 -->
 
 Or, la réduction de la consommation de sucres, et notamment de boissons sucrées, constitue un enjeu de santé publique majeur, largement reconnu au plan scientifique. On peut se référer utilement au rapport de l’ANSES de décembre 2016 qui reprend les principales conclusions de la recherche scientifique. Ainsi, le rapport rappelle (p. 12) que « les études épidémiologiques montrent une association entre la consommation de sucres quelle que soit leur forme (solide ou liquide), mais plus particulièrement des boissons sucrées » faisant ainsi référence à 8 études significatives menées entre 2006 et 2012. Il précise ainsi (p. 81) que « les sucres, et plus particulièrement sous forme liquide (sodas, nectars, jus de fruits, à base de concentrés, jus de fruits frais, smoothies, etc.) contribuent à la prise de poids, avec un niveau de preuve convaincant » et que « la contribution des sucres à l’excès d’apport énergétique ne doit pas être négligée notamment pour le diabète de type 2, le cancer de l’endomètre et le cancer du sein. » Le rapport rappelle également les nouvelles lignes directrices de l’Organisation mondiale de la santé [1] qui font état de la nécessité de réduire de l’apport de sucres ajoutés chez l’adulte et l’enfant. Une diminution conduisant à limiter les sucres ajoutés à moins de 10 % de la ration énergétique totale réduit le risque de surpoids, d’obésité et de carie dentaire. L’ANSES en a tiré la conclusion pour la France d’une limite supérieure de 100g de sucre par jour pour une population générale adulte saine. Elle rappelle que 20 % des adultes ont des apports en sucres totaux supérieurs à cette limite mais aussi que cette limite, pourtant déjà élevée pour des populations vulnérables comme les enfants et les adolescents est dépassée par 20 % des 3-10 ans.
 
@@ -115,7 +113,6 @@ Pour les boissons sucrées, la taxation se déclenchera à partir de 1g de sucre
 3/4
 
 <!-- p. 4 -->
-<!-- entete-page: APRÈS ART. 13 N° 1091 -->
 
 La taxe déploiera ainsi deux effets vertueux :
 

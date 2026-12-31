@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -79,7 +78,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Politique des territoires Mission 7 -->
 
 ### MISSION
 
@@ -90,7 +88,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique des territoires Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -107,7 +104,6 @@ Les territoires sont soumis à une forte concurrence économique et sociale et d
 - L’aménagement numérique des territoires Dans le domaine de l’aménagement numérique du territoire, la DATAR pilote et coordonne l’élaboration et la mise en œuvre des schémas numériques pour le développement des infrastructures et des services numériques dans les territoires. La DATAR a également poursuivi la réalisation du plan de résorption des zones blanches en téléphonie mobile et a inscrit son action dans l’objectif stratégique de couverture totale du territoire en très haut débit afin de lutter contre la fracture numérique. Les assises des territoires ruraux menées sous l’égide du ministre de l’espace rural et de l’aménagement du territoire ont confirmé la forte demande des habitants des zones rurales pour l’accès à internet à très haut débit.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Politique des territoires 9 -->
 
 - L’aide au développement et à la reconversion économique des territoires La prime d’aménagement du territoire a pour objectif de favoriser l’implantation et de développement des entreprises sur les zones prioritaires de l’aménagement du territoire et de renforcer la compétitivité de la France dans le domaine de la recherche développement innovation (RDI). En 2009 la Commission Interministérielle d’aide à la localisation des activités, dont la DATAR assure le secrétariat général, a examiné 69 projets d’investissements ou de RDI. 51 projets (dont 10 sur la RDI) qui ont été primés, devraient générer la réalisation de 738 M€ d’investissements et de 146 M€ de frais de RDI ainsi que la création ou le maintien de 5 571 emplois.
 
@@ -118,7 +114,6 @@ Les territoires sont soumis à une forte concurrence économique et sociale et d
 - l’amélioration de la qualité de l’eau en Bretagne concerne l’ensemble des bassins versants (axes 1 à 3 de l’action) et plus particulièrement celle des neuf bassins versants concernés par le contentieux européen, pour lesquels un plan spécifique a été lancé en 2007 (axe 4). Certains objectifs de ce plan, tels que la fermeture de quatre captages d’eau potable ont été atteints mais nécessiteront, au-delà de 2009, un financement pour les travaux d’interconnexion permettant d’assurer la continuité de l’alimentation en eau potable des populations. La souscription d’indemnités compensatoires de contrainte environnementale (ICCE), autre dispositif prévu dans ce plan, fait l’objet d’un engagement sur 5 ans. 2,8 M€ d’AE et 12,9 M€ de CP ont permis de mettre en œuvre cette action en 2009.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique des territoires Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 - la reconquête des zones humides du marais Poitevin et le développement durable de son attractivité a bénéficié en 2009 d’un montant total de 4,8 M€ en AE et de 5,3 M€ en CP. Les mesures agricoles permettant de maintenir ou d’accroître les prairies permanentes font l’objet d’un engagement sur 5 ans.
 
@@ -127,7 +122,6 @@ Les territoires sont soumis à une forte concurrence économique et sociale et d
 - la lutte contre les impacts sanitaires, environnementaux, agricoles, économiques et sociaux de la contamination des sols et eaux en Martinique et Guadeloupe par le chlordécone (pesticide anciennement utilisé dans les bananeraies) s’inscrit sur la période 2008-2010 dans un plan d’action de l’État arrêté par le gouvernement. Ce plan a été financé à partir de 2009 par le PITE pour les actions coordonnées directement par le secrétariat général de la préfecture de Martinique. Cette nouvelle action du PITE a bénéficié en 2009 d’un montant de 3,6 M€ d’AE et de CP.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Politique des territoires 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -159,7 +153,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -195,7 +188,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Politique des territoires 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -242,7 +234,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 112
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 15 -->
 
 ### PROGRAMME 112
 
@@ -263,7 +254,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -280,7 +270,6 @@ Les enjeux d’attractivité et de compétitivité, auxquels notre pays doit ré
 - Le soutien au développement des pôles de compétitivité et aux grappes d’entreprises : La création des pôles de compétitivité a permis le renforcement de la compétitivité et de l’attractivité des territoires en valorisant leurs atouts. Leur développement a permis de faire travailler ensemble entreprises, laboratoires de recherche et structures de formation. Au vu du bilan positif, le Président de la République a décidé de poursuivre cette politique pendant trois ans supplémentaires. La DATAR est chargée de l’animation de ce dispositif, en lien avec le ministère de l’économie, des finances et de l’emploi. Elle a accompagné par ses financements l’animation des pôles, leurs projets collectifs de développement ainsi que les entreprises associées aux pôles par les aides comme la prime d’aménagement du territoire (PAT).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 17 -->
 
 De plus, à travers l’Agence française pour les investissements internationaux (AFII), opérateur du programme, la DATAR a pu également contribuer à valoriser les pôles auprès d’entreprises étrangères prêtes à investir en France pour développer le tissu économique et contribuer à la création de croissance et d’emploi, notamment dans les filières relatives aux nouvelles énergies et à la gestion des ressources naturelles.
 
@@ -293,7 +282,6 @@ De plus, à travers l’Agence française pour les investissements internationau
 - La réflexion prospective et stratégique sur les politiques d’aménagement du territoire : Il s’agit notamment d’assurer une fonction d’étude, d’observation, d’évaluation et de prospective sur les principales problématiques d’aménagement du territoire qui doivent prendre en considération les impératifs de lutte contre le changement climatique et d’utilisation raisonnée des ressources naturelles. En septembre 2009, la Délégation a fait paraître à la Documentation française, un nouveau rapport intitulé « Une nouvelle ambition pour l’aménagement du territoire », destiné à faire progresser le débat public auprès des élus, administrations et acteurs du territoire. Après avoir défini un nouveau cadre théorique pour l’action publique, ce rapport est une première étape d’un travail de refondation de la politique d’aménagement du territoire pour l’adapter au nouveau contexte socio-économique et aux enjeux sociétaux de demain. Dans la continuité de ce rapport, en octobre 2009, la Délégation a engagé la démarche de prospective stratégique : « Territoires 2040, aménager le changement ». En s’appuyant sur un conseil scientifique de haut niveau, plusieurs groupes de travail nationaux rassemblant plus de 150 universitaires et experts, la démarche « Territoires 2040 », projette d’imaginer les avenirs possibles de la France et de ses territoires pour élaborer ensuite les politiques d’aménagement les plus adaptées aux enjeux de long terme, qu’ils soient économiques, technologiques, sociaux ou environnementaux.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 - La coordination du partenariat avec les collectivités locales et avec l’Europe : 2009 est la troisième année de mise en œuvre des contrats de projet État – Régions et des programmes opérationnels des fonds européens, permettant la réalisation de projets structurants pour les territoires. La DATAR est intervenue à un double titre : en soutenant des projets qui s’inscrivent dans les priorités des politiques qu’elle anime d’une part ; en pilotant et coordonnant l’avancement des contrats et des programmes opérationnels d’autre part. En fin d’année 2009, la DATAR a également été chargée de lancer et de coordonner l’opération de révision à mi-parcours des contrats de projets 2007/2013 qui devrait se conclure en 2010. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -315,7 +303,6 @@ De plus, à travers l’Agence française pour les investissements internationau
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -358,7 +345,6 @@ De plus, à travers l’Agence française pour les investissements internationau
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -393,7 +379,6 @@ De plus, à travers l’Agence française pour les investissements internationau
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 21 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -411,7 +396,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p022-t236 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -451,7 +435,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -498,7 +481,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p024-t137 pages=24 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -533,7 +515,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 25 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -643,20 +624,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 27 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 25 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 27 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p028-t150 pages=28 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (8)
@@ -710,7 +687,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 29 -->
 
 <!-- tableau id=p029-t137 pages=29 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
@@ -732,7 +708,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -756,7 +731,6 @@ Action n°02 (54,47%)
 Action n°04 (6,21%)
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 112 31 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -775,7 +749,6 @@ Le programme regroupe les moyens d’intervention et de fonctionnement de la dé
 La poursuite de ces orientations conduit la DATAR à coordonner les réflexions et propositions des différentes administrations de l’Etat dans la préparation des décisions du comité interministériel d’aménagement et de développement du territoire (CIADT) dont elle assure le secrétariat. Dans le cadre de son action interministérielle, la DATAR contribue à la définition et à la mise en œuvre des politiques contractuelles de l’Etat, notamment les contrats de projets, ainsi que des politiques européennes de cohésion économique et sociale. Elle pilote et coordonne l’attribution des crédits relatifs à ces politiques en relation avec les ministères impliqués. La DATAR développe aussi un partenariat étroit avec les collectivités territoriales, en particulier avec les conseils régionaux notamment pour la définition de ces politiques contractuelles. Elle entretient des contacts réguliers avec les élus, directement ou par le biais de leurs associations représentatives. Les institutions communautaires, en particulier la Commission européenne, sont des interlocuteurs réguliers de la DATAR notamment dans la définition et le suivi des politiques européennes de cohésion économique et sociale. L’agence française pour les investissements internationaux (AFII), contribue à renforcer l’attractivité économique de la France auprès des investisseurs étrangers tout en leur offrant un interlocuteur unique. L’AFII est un opérateur du programme, dont la DATAR assure la tutelle avec le Ministère de l’économie, de l’industrie et de l’emploi. La mise en œuvre de ces actions s’appuie également sur des partenaires territoriaux (agences régionales de développement). Le programme contribue aussi à éclairer les choix du Gouvernement  en matière d’aménagement du territoire par la production d’études et d’analyses prospectives menées en relation avec les centres de recherche et instituts spécialisés. De nombreux programmes concourent à la politique d’aménagement du territoire, ce qui justifie que leurs interventions dans ce domaine soient retracées dans Document de Politique Transversale (DPT). L’objet de ce DPT « Aménagement du territoire » est d’offrir un recensement de l’effort budgétaire de l’État en matière d’aménagement du territoire. Cet effort se monte à environ 4,5 milliards d’euros en 2009. Il est porté par 34 programmes relevant de 16 missions. Cette contribution interministérielle en faveur des territoires s’illustre notamment dans le domaine de l’aménagement numérique, de la compétitivité des territoires, des mutations économiques. Elle vise à favoriser le développement durable des territoires et de renforcer la cohésion sociale et territoriale. La DATAR est en charge du pilotage interministériel de ces outils stratégiques. La politique d’aménagement du territoire est également soutenue par des dépenses fiscales ainsi que des exonérations de charges fiscales et sociales, orientées vers des zones précisément délimitées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 La politique de cohésion de l’Union européenne vise à améliorer la compétitivité des régions d’Europe et à réduire les disparités économiques et sociales entre régions (politique européenne de cohésion). La DATAR assure le pilotage de leur mise en œuvre, en liaison avec la Commission européenne, les ministères concernés et les autorités locales de gestion. Enfin, les contrats de projet État - Régions (CPER), qui reposent sur un partenariat stratégique entre l’État et les régions autour des grands projets d’aménagement du territoire, s’inscrivent dans la stratégie nationale de modernisation du pays afin d’améliorer l’attractivité du territoire et la compétitivité des grandes filières régionales porteuses d’emplois, de favoriser le développement durable des territoires et de renforcer la cohésion sociale et territoriale. La DATAR est en charge du pilotage interministériel de cet outil stratégique.
 
@@ -790,7 +763,6 @@ ACTION n° 02 : Développement solidaire et équilibré des territoires
 ACTION n° 04 : Instruments de pilotage et d’étude
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -843,7 +815,6 @@ Commentaires techniques
 Source des données : DATAR et la Direction Générale des Entreprises – MEIE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Les données relatives à l’indicateur de performance ont été recueillies grâce aux informations sur chaque appel à projet produites par la Direction générale des entreprises – MEIE. La DATAR, à travers son rôle de co-animateur du secrétariat du GTI (groupe de travail interministériel), a une mission d’animation nationale des pôles de compétitivité et de structuration des gouvernances (qu’elle finance pour partie). La qualité des projets présentés des pôles est un des témoignages du fonctionnement efficace de ces gouvernances et donc un indicateur de l’efficacité des moyens, tant financiers qu’humains, engagés par la DATAR. En 2009, 184 projets ont été retenus sur 390 projets présentés.
 
@@ -884,7 +855,6 @@ Les résultats constatés sur l’ensemble de l’objectif démontrent que si la
 - pour le quatrième indicateur, la baisse d’un tiers du taux de réalisation 2009 par rapport à 2008 est la traduction directe des conséquences de la crise économique sur le niveau des flux d’investissements directs étrangers dans le monde. Les investissements étrangers en France ont connu le même impact.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 35 -->
 
 ### OBJECTIF n° 2 : Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
@@ -919,7 +889,6 @@ Commentaires techniques
 Source des données : INSEE Explications sur la construction : Écart entre le taux de création de nouvelles entreprises dans les communes métropolitaines (hors DOM) relevant des zonages AFR ou ZRR pour les secteurs de l’industrie, du commerce et des services et le taux de création de nouvelles entreprises en France entière, hors DOM. Lecture et pertinence : L’indicateur est ciblé exclusivement sur deux zonages permettant des exonérations fiscales au titre de l’aménagement du territoire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 2.3 : Nombre d’emplois directs créés et maintenus chez les maîtres d’ouvrage d’un pôle d’excellence rurale (PER)
 
@@ -956,7 +925,6 @@ Commentaires techniques
 Source de données : DATAR – PRESAGE Ce taux est le rapport entre les crédits suivis dans PRESAGE et l’ensemble des crédits CPER engagés dans l’année. L’indicateur est limité aux seuls crédits d’Etat.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 37 -->
 
 ### INDICATEUR 3.2 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires
 
@@ -977,7 +945,6 @@ L’analyse des résultats des deux indicateurs de cet objectif met en exergue l
 - la publication du deuxième rapport de l’Observatoire en janvier, - l’actualisation des indicateurs du recensement en mars et en octobre, - l’actualisation des zonages AFR et ZRR, indicateurs les plus consultés, - la mise en production du Pôle d’observation des territoires de montagne début novembre, - les Assises des territoires ruraux en novembre (nouveaux indicateurs).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1025,7 +992,6 @@ L’analyse des résultats des deux indicateurs de cet objectif met en exergue l
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 39 -->
 
 <!-- tableau id=p039-t149 pages=39 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1048,7 +1014,6 @@ Le plafond du programme s’élève en 2009 à 160 ETPT, dont 12 pour la « Miss
 RENTREES REALISEES EN 2009 (Datar hors mission région capitale) 14 entrées ont été constatées pour la catégorie A, correspondant à 7 recrutements externes de contractuels, 6 recrutements externes de titulaires et 1 agent contractuel en fin de disponibilité,  à la date moyenne du 10/06/2009. Leur coût moyen indiciaire et indemnitaire hors charges sociales et hors catégorie 23 est de 55 717 €. 3 entrées ont été constatées pour la catégorie B, correspondant à 1 recrutement externe de contractuel le cadre du décret n° 95-979 du 25 août 1995 modifié relatif au recrutement des travailleurs handicapés dans la fonction publique et 2 recrutements externes de titulaires,  à la date moyenne du 23/03/2009. Leur coût moyen indiciaire et indemnitaire hors charges sociales et hors catégorie 23 est de 26 934 €. 6 entrées ont été constatées pour la catégorie C, correspondant à 6 recrutements externes de titulaires, à la date moyenne du 07/07/2009. Leur coût moyen indiciaire et indemnitaire hors charges sociales et hors catégorie 23 est de 23 641€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1093,7 +1058,6 @@ La sous-consommation des ETPT autorisés en LFI résulte essentiellement du repo
 Le coût des hausses de la valeur du point fonction publique au 1er mars 2009 (+0,5 %) et au 1er octobre 2009 (+0,3 %) s’élève à 0,02 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 41 -->
 
 ### PRINCIPALES MESURES CATÉGORIELLES
 
@@ -1144,7 +1108,6 @@ Les autres prestations familiales concernent le versement d’allocations famili
 La totalité des AE a été consommée. Les AE FNADT du plan de relance ont permis, à hauteur de 25 M€ et en complément des crédits LFI, d’accélérer l’exécution des contrats de projet et d’améliorer sensiblement le taux d’exécution des engagements du FNADT, qui est passé de 17,8 % fin 2008 à 34 % fin 2009. 25 M€ ont permis de réaliser 98 opérations. Par ailleurs, 5,8 M€ ont été consacrés au titre de la section générale du FNADT à engager 16 opérations individualisées en faveur de l’attractivité et de la cohésion des territoires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Par thématiques les crédits se répartissent de la façon suivante :
 
@@ -1187,7 +1150,6 @@ En 2009, les AE prévues pour les engagements CPER correspondaient à la couvert
 - sur les 85 M€ de CP de crédits relance, 12,5 M€ en CP ont financé des opérations nouvelles et une part des 70 M€ restant a contribué à apurer la dette du FNADT au titre des CPER 2000-2006 et 2007-2013.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 43 -->
 
 <!-- tableau id=p043-t184 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1231,7 +1193,6 @@ Le montant des crédits de paiement consommés en 2009 sur des engagements effec
 - les dépenses de masse salariale (titre 2) pour un montant de 10,2 M€, - des dépenses budgétisées en AE égal CP pour un montant de 30,5 M€ (fonctionnement courant, subventions aux associations …), - la couverture de la première tranche des engagements pluriannuels à hauteur de 15 % pour les dépenses du FNADT et à hauteur de 20% pour les primes d’aménagement du territoire (PAT) allouées à des nouveaux projets. Les crédits de paiement alloués au titre du plan de relance pour la réduction de la dette du FNADT ont fortement contribué à réduire les engagements en cours. Ainsi le niveau des engagements non couverts par des paiements au 31 décembre 2008 a été diminué de près de 100 M€ au 31 décembre 2009.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1271,7 +1232,6 @@ Subvention pour charges de service public : la subvention allouée à l’agence
 Prime d’aménagement du territoire (PAT) : La PAT a pour objectif de favoriser l’implantation et le développement d’entreprises sur les zones prioritaires de l’aménagement du territoire. 51 dossiers relatifs à la PAT ont fait l’objet d’un engagement à hauteur de 42 M€ en AE en 2009. La commission interministérielle d’aide à la localisation des activités (CIALA) a examiné 69 projets d’investissement ou de recherche-développement-innovation. 51 dossiers ont finalement été retenus et primés en 2009. Les projets primés prévoient la réalisation de 738 M€ d’investissements et 146 M€ de frais de RDI et devraient permettre la création ou le maintien de 5 571 emplois. La PAT a été utilisée en 2009 comme un outil contra-cyclique au regard de la crise économique ce qui explique le dépassement des engagements réalisés par rapport à la dotation inscrite dans le PAP 2009 (38,15 M€). Les crédits supplémentaires affectés sur la PAT proviennent d’un redéploiement de crédits interne au programme. 10 dossiers sur les 51 sélectionnés concernent des projets RDI en 2009. 19 régions ont bénéficié de la PAT en 2009. 158 dossiers PAT engagés entre 1999 et 2009 ont donné lieu à des règlements en 2009 pour un montant total de 35,13  M€ en CP. Des avances de 20% du montant total ont été versées sur 50 dossiers, le reste étant concerné par des versements de solde intermédiaires ou définitifs. Le montant total des CP liquidés en 2009 est légèrement supérieur à la dotation initiale (+ 2 M€ qui ont fait l’objet d’un redéploiement de crédits sur le programme). Partenaires et réseau collaboratif de la DATAR : 2,81 M€ en AE et CP ont été consommés pour financer les actions des agences régionales de développement et les autres associations collaborant avec la DATAR sur les objectifs de développement économique. 4 agences régionales de développement et l’ADIMAC ont bénéficié du soutien financier de la DATAR pour un montant total de 1,91 M€. 0,28 M€ ont été alloués aux Parcs naturels régionaux afin de promouvoir l’information touristique action décidée dans le cadre des « ateliers de grenelle ». 0,62 M€ ont été versés à des associations partenaires de la DATAR sur des actions de développement économique. Les engagements du CPER : les contrats régionaux et interrégionaux 2007/2013 ont connu en 2009 une accélération sensible des engagements d’opérations. Ces contrats de projets en sont en effet à leur 3ème année d’exécution et ont en outre bénéficié d’un abondement de crédits de 7 M€ d’AE dans le cadre du Plan de Relance, ce qui explique un taux de réalisation supérieur de 14 % à la LFI. Le montant total des AE mobilisées sur les CPER s’élève à 57,04 M€. Dans le cadre des conventions territoriales signées au titre des CPER, 8,39 M€ d’AE ont été affectés au financement des contrats de pays et de communautés de communes pour des opérations relatives à l’attractivité économique, 4,78 M€ ont financé le soutien à l’investissement des pôles de compétitivité. 13,68 M€ ont été engagés pour la reconversion des anciens bassins miniers dans le Nord Pas de Calais, en région Lorraine et dans le Carmausin. En région PACA, 4,62 M€ d’AE ont été alloués au programme EUROMED dont l’impact sur l’attractivité économique de l’agglomération marseillaise est essentiel. 25,57 M€ en AE ont été consacrés par les BOP régionaux au financement de divers autres opérations liées au développement et aux mutations économiques des territoires. 63,15 M€ de CP ont été consommés sur les CPER en 2009. La consommation a été supérieur de 15,5 M€ par rapport à la prévision initiale grâce à l’apport des CP du plan de relance ; 22,5 % de cette enveloppe ont été affectés au règlement des factures des contrats de plan 2000/2006. 7,22 M€ ont été alloués sur les contrats de pays et de communautés de communes, 7,68 M€ ont été mobilisés sur le soutien aux pôles de compétitivité. 1,92 M€ ont été payés sur EUROMED. 25,74 M€ de CP ont été utilisés au règlement de la dette sur les bassins miniers et 5,68 M€ sur la dette de l’opération de l’aménagement du littoral Languedoc Roussillon. 14,91 M€ de CP ont servi à la couverture des autres opérations de développement économique réalisées dans le cadre des CPER. Les engagements du Gouvernement : 18,95 M€ en AE ont été engagés en 2009 pour honorer les engagements du gouvernement décidés en CIADT ou en réunions interministérielles. L’écart sensible à la prévision inscrite dans le PAP 2009 (50,9 M€) est du pour l’essentiel à la consommation très progressive des crédits relatifs au financement des contrats de restructuration des sites de défense (CRSD) et des plans locaux de redynamisation (PLR). En effet, le déploiement du plan de restructuration des infrastructures militaires prévoit peu de fermeture de sites dès 2009 ce qui génère un nombre restreint de mise en œuvre de CRSD et PLR. En conséquence, 5,63 M€ sur les 30 initialement programmés ont été engagés en 2009. Le besoin de financement a été également moindre sur les pôles de compétitivité : 2,37 M€ ont été engagés pour financer l’animation de ces pôles de compétitivité. Les 6 contrats de site et autres contrats de développement économique ont nécessité l’engagement de 3,86 M€. 7,09 M€ ont été affectés sur les autres opérations d’intérêt économique des années antérieures ou décidées lors des programmations intervenues en 2009. 44,56 M€ en CP ont couvert les engagements pris au titre du CIADT. Le décalage observé (12 M€) par rapport à la dotation inscrite dans le PAP 2009 (32,2 M€) est la conséquence directe de l’abondement de 12 M€ de CP au titre du plan de relance qui a permis de résorber intégralement la dette du FNADT. 17,13 M€ de CP ont été consommés sur les contrats de site. 2,78 M€ ont servi à régler les dépenses effectuées sur les pôles de compétitivité. 5,87 M€ ont été affectés à la dette d’EUROMED inscrite initialement sur la section générale avant d’être intégrée dans la programmation des CPER 2007/2013 (en intégrant le financement des contrats de projet, 4,62 M€ en AE et 7,79 M€ en CP ont été affectés à cette opération phare en 2009).  C’est également le cas pour le littoral Languedoc Roussillon pour lequel 2,86 M€ ont été dépensés en 2009. 15,92 M€ de CP ont été affectés à la couverture des autres opérations anciennement programmées dans les régions ou au règlement des avances effectuées sur les programmations de l’année. ACTION n° 02 : Développement solidaire et équilibré des territoires
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p046-t238 pages=46 -->
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -1314,12 +1274,10 @@ Prime d’aménagement du territoire (PAT) : La PAT a pour objectif de favoriser
 Engagements CPER : 130,76 M€ ont été engagés en 2009 sur l’action 2 au titre des CPER 2007/2013, ce qui représente une consommation d’AE supérieure de 11 % à la prévision initiale. Cette situation est également due à l’abondement de 13 M€ d’AE supplémentaires allouées dans le cadre du plan de relance ainsi qu’à la maturité des opérations des CPER 2007/2013, 2009 étant la 3ème année d’exécution.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 47 -->
 
 26,45 M€ ont été engagés pour des actions en zone rurale. Le développement des agglomérations et des métropoles a mobilisé 25,27 M€, 14,9 M€ ont été engagés sur les nouvelles technologies de l’information et de la communication et 7,07 M€ sur le développement des services publics et services au public. 19,34 M€ ont été affectés aux opérations programmées dans le cadre des conventions interrégionales des cinq massifs montagneux. 3,45 M€ ont été mobilisés sur les conventions interrégionales fluviales et sur l’aménagement du littoral. Par ailleurs 34,28 M€ ont été consacrés à diverses opérations dans les domaines de la modernisation des équipements publics des collectivités territoriales ou de la gestion durable des territoires. 132,89 M€ de CP ont été consommés sur les CPER en 2009 dont 32,20 M€ sur le développement des agglomérations et des métropoles, 36,87 M€ sur le développement des actions en zones rurales, 9,52 M€ sur les NTIC et 3,52 M€ pour les services publics. Les conventions interrégionales des massifs et des fleuves ont mobilisé 26,75 M€ de crédits de paiement. 23,33 M€ ont été réglés sur les autres opérations locales inscrites sur les CPER. 52,3 % des crédits de paiement CPER ont été affectés à la couverture des engagements des contrats de plan 2000/2006. L’exécution 2009 des CP sur les CPER est supérieure de 22 % par rapport aux prévisions initiales. Cette consommation s’explique également par l’abondement des 24 M€ de CP du plan de relance obtenus en 2009 pour résorber la dette du FNADT. Engagements du gouvernement : 39,67 M€ ont été engagés en 2009 pour mettre en œuvre les opérations décidées par le gouvernement lors des CIADT ou des réunions interministérielles. Les engagements prévus sur la première vague des Pôles d’excellence rurale lancée en 2006 ont été clôturés le 30 juin 2009.  6,79 M€ en AE ont été transférés à l’ASP au cours du 1er semestre 2009 pour dernier complément du dispositif actuel. L’opération d’intérêt national du rétablissement du caractère maritime du Mont Saint Michel (RCM) a mobilisé 9,65 M€ d’AE en 2009. 4,4 M€ ont été consacrés aux actions d’auto-développement en montagne sur les cinq massifs métropolitains, la Corse ainsi que la Réunion. 1,4 M€ d’AE ont permis d’accélérer le développement des services publics en zone rurale notamment par la création de relais de services publics. 17,42 M€ ont été engagées sur les diverses autres opérations décidées par le gouvernement pour financer les équipements publics des agglomérations et des métropoles ou dans le cadre du développement solidaire des territoires. La consommation totale des crédits de paiement sur les engagements du gouvernement s’est élevée à 105,47 M€ en 2009. Près de la moitié de ces crédits ont été affectés au financement des pôles d’excellence rurale. 51,46 M€ ont ainsi été payés à l’ASP dont 18,52 M€ proviennent de la contribution des autres ministères participant au fond ministériel mutualisé. Les autres crédits de paiement ont été utilisés pour couvrir les actions en zone rurale et sur les services publics (8,26 M€) l’opération RCM (4,84 M€), pour la résorption des zones blanches en téléphonie mobile et sur les autres NTIC (2,76 M€). Les factures liées à l’ancienne opération ATSR (programme Saône-Rhin) ont été réglées à hauteur de 5,69 M€ en 2009. 2,83 M€ ont couvert les actions d’auto développement en Montagne. 29,60 M€  ont été affectés au règlement des autres opérations dont 10,15 M€ sur les équipements des agglomérations et des métropoles. Partenaires de la DATAR : 2,39 M€ en AE et CP ont été versés aux partenaires de la DATAR dont 1,2 M€ à l’association Entreprises Territoires et Développement (ETD) qui constitue un centre de ressources et d’analyses utile aux acteurs dans les territoires. La DATAR a également financé à hauteur de 1,19 M€ les actions d’autres associations nationales collaborant à la réalisation de programmes ou d’objectifs contribuant à l’aménagement solidaire et équilibré des territoires et de leur développement durable. Assistance technique de programmes européens et coopération interrégionale : 4,73 M€ en AE et 4,66 M€ en CP ont été consommés sur le BOP central pour assurer la contrepartie nationale de l’assistance techniques des programmes européens dont 4,01M€ versés à l’ASP en charge du programme EUROPACT, 0,49 M€ en AE et 0,42 M€ en CP au titre des divers programmes de coopération européenne (URBACT, ESPON, Coopération IVC) et 0,23 M€ en AE et CP ont été alloués pour le pilotage national du réseau rural en contrepartie des crédits FEADER.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Ces crédits d’assistance technique figuraient sur l’action 4 du PAP 2009. Un incident technique survenu sur la nomenclature d’exécution en cours de gestion 2009 a contraint de liquider ces crédits sur l’action 2. 1,2 M€ en AE et 1,86 M€ en CP ont été consommés par les BOP régionaux pour des actes de coopération régionale transfrontalière. ACTION n° 04 : Instruments de pilotage et d’étude
 
@@ -1345,7 +1303,6 @@ Ces crédits d’assistance technique figuraient sur l’action 4 du PAP 2009. U
 Le montant total des dépenses de l’administration centrale de la DATAR et des études et évaluation s’élèvent à 7,90 M€ en AE et 6,70 M€ en CP. 3,75 M€ en AE et 3,8 M€ en CP ont été consommés en 2009 sur le fonctionnement courant de la DATAR. S’agissant du fonctionnement, les postes de dépenses les plus importants sont : le loyer budgétaire (1,38 M€ en AE et CP), les charges locatives (0,22 M€ en AE et CP), l’achat de matériel de prestations informatiques et de maintenance (0,71 M€ et 0,50 M€ en CP) ainsi que le remboursement des personnels mis à disposition et autres prestations de personnel et de formation pour 0,72 M€ en AE et 0,67 M€ en CP. Ce poste a d’ailleurs fait l’objet d’une mesure de fongibilité asymétrique d’un montant de 0,24 M€ pour couvrir les remboursements des rémunérations des personnes mis à disposition de la mission Région Capitale que la DATAR avait en gestion en 2009. En outre, 0,65 M€ en AE et 0,1 M€ en CP ont été consacrés aux dépenses de communication du Ministère de l’Espace rurale et de l’aménagement du territoire en particulier pour l’organisation des assises des territoires ruraux lancés le 7 octobre 2009. Les études et évaluations menées par la DATAR ont été financées à hauteur de 3,34 M€ en AE et 2,67 M€ en CP. 49 études ont été financées portant sur les thématiques ou approches d’ordre économique d’aménagement de l’espace urbain ou encore territorial. 16 de ces 49 études ont été réalisées au titre de la mission Région Capitale pour un montant de 0,68 M€ en AE et 0,27 M€ en CP. Le dépassement des engagements réalisés par rapport à la prévision initiale (+1,5 M€ en AE et +0,2 M€ en CP) s’explique par la mesure de fongibilité asymétrique pour couvrir les MAD de la mission Région Capitale (0,2 M€ en AE=CP), d’un redéploiement de crédits au sein du programme pour financer les études de la mission Région Capitale (0,8 M€ d’AE) et d’un redéploiement de crédits pour couvrir les dépense de communication du MERAT (0,5 M€ d’AE). Les dépenses de fonctionnement et d’étude effectuées dans les BOP locaux s’élèvent à 2,2 M€ en AE et 1,96 M€ en CP. Il s’agit notamment des dépenses de fonctionnement des commissariats de massifs et des chargés de missions « mutations économiques ».
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1369,7 +1326,6 @@ Ces dépenses d’investissement ont été réalisées en administration central
 114 256 € en AE et CP correspondent à des dépenses d’assistance technique qui ont pu être imputées sur cette action en début de gestion comme prévu dans le PAP. Au cours de l’année, à la suite d’un incident technique, la nomenclature comptable a été modifiée et les autres dépenses d’assistance technique ont du être imputées sur l’action 2.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2009 -->
 
 ## OPÉRATEURS
 
@@ -1401,7 +1357,6 @@ Avertissement
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévu en LFI 2009.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire OPÉRATEURS Programme n° 112 51 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -1419,7 +1374,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (3) Selon les informations fournies dans le RAP du programme chef de file. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2009 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1455,7 +1409,6 @@ Avertissement
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2009. (2) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur (134 Développement des entreprises et de l’emploi).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire ANALYSE DES COÛTS Programme n° 112 53 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1545,7 +1498,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 ANALYSE DES COÛTS PLR 2009 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1588,7 +1540,6 @@ Modalités de déversement
 Le programme 112 « Impulsion et coordination de la politique d’aménagement du territoire » reçoit un soutien du programme « Coordination du travail gouvernemental » qui induit le déversement de la masse salariale des 27 secrétariats généraux pour les affaires régionales (SGAR) qui mettent en œuvre les politiques d’aménagement du territoire portées par la DATAR et coordonnent la mise en place des politiques territoriales de l’État sous l’autorité des Préfets de région. Les SGAR gèrent, pour le compte des Préfets de région, les BOP du programme 112.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 Impulsion et coordination de la politique d’aménagement du territoire ANALYSE DES COÛTS Programme n° 112 55 -->
 
 En 2009, le programme « Coordination du travail gouvernemental » déverse des crédits liés à la gestion des personnels de la DATAR qui ont été répartis entre les deux premières actions du programme au prorata des crédits gérés au niveau déconcentré par les BOP du programme. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1618,7 +1569,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 # PROGRAMME 162
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 Interventions territoriales de l’État Programme n° 162 57 -->
 
 ### PROGRAMME 162
 
@@ -1635,7 +1585,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Interventions territoriales de l’État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1648,7 +1597,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Reconduit en 2009 après une expérimentation de 3 ans, le Programme des interventions territoriales de l’Etat (PITE – programme 162) comprend quatre actions adossées à des plans interministériels territorialisés. Le PITE recouvre deux dimensions essentielles : l’aménagement du territoire dont relève l’action 4 (Programme exceptionnel d’investissements pour la Corse), des interventions de nature régalienne dans le cadre d’enjeux européens : action 2 (Eau - Agriculture en Bretagne : problématique des nitrates) et action 6 (Plan gouvernemental sur le marais poitevin : problématique des zones humides). L’action 8 (plan Chlordécone), entrée dans le programme le 1er janvier 2009, regroupe quant à elle une partie des mesures contenues dans le plan d’action chlordécone 2008 – 2010. Initialement prévu sur une durée de deux ans, un ensemble de moyens a été alloué pour lutter contre les effets induits de ce pesticide sur la population des Antilles. L’intérêt principal du PITE est de mettre à disposition des préfets responsables de chaque action une enveloppe unique de crédits fongibilisés, permettant d’accélérer la réalisation de plans gouvernementaux caractérisés par un enjeu territorial important, la nécessité de coordonner une pluralité de programmes et une rapide mise en œuvre de ces actions. La fongibilité, au sens du PITE, permet en effet au préfet de bénéficier de souplesse dans la gestion de l’enveloppe de crédits qui lui est déléguée, puisqu’il n’est pas tenu de se limiter, pour la réalisation d’une opération qui deviendrait prioritaire, au montant affecté à l’origine par le programme contributeur qui a abondé le PITE. Chaque préfet de région se voit déléguer, dès le début de la gestion, la totalité des crédits budgétaires ouverts en loi de finances initiale, à l’exception des crédits mis en réserve. Il a ensuite la possibilité de modifier en cours de gestion l’affectation des crédits prévue initialement pour la porter, le cas échéant, sur les opérations devenant prioritaires. Cette fongibilité a cependant pour contrepartie directe, d’une part, le strict respect des équilibres entre programmes contributeurs à l’échéance du PITE et, d’autre part, la traçabilité des crédits. Chaque responsable de programme contributeur doit pouvoir connaitre l’utilisation exacte qui a été faite des crédits qu’il a mis à la disposition du programme. Cela est rendu possible grâce au suivi des mouvements réalisés par les préfets responsables des BOP au travers du logiciel PRESAGE et retracés dans leur compte-rendu de gestion. Il en ressort clairement que les préfets ont largement utilisé les possibilités offertes par la fongibilité au cours de l’année 2009. Ainsi, le préfet de la région Bretagne a pu accélérer la mise en œuvre de l’axe 1 «  Inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l’environnement ». Cet axe comprend des mesures de recherche-développement, d’encouragement aux initiatives et associations, la mise en œuvre du plan de maîtrise des pollutions d’origine agricole et des mesures agro-environnementales sur l’ensemble des bassins versants agricoles bretons. Concernant l’action 4, le préfet de Corse a utilisé la souplesse du PITE pour accélérer, tant en AE qu’en CP, la mise en œuvre des opérations concernant l’eau brute, l’eau potable, l’assainissement et la lutte contre les inondations. Les mesures inscrites au sein des volets culture-patrimoine et enseignement secondaire du PEI Corse ont été également accélérées. La fongibilité a également permis d’avancer les paiements du volet « routes-fer-ports » du PEI ainsi que les réalisations en matière de haut débit. Les opérations subventionnées dans le cadre du « PEI Corse » sont principalement financées par les opérateurs (Agence de l’Eau, ONEMA, ADEME, ANRU, FACE, CNAM, CNDS), les dotations budgétaires du PITE n’intervenant qu’en complément.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 162 Interventions territoriales de l’État 59 -->
 
 Pour l’action 6, la fongibilité a permis d’honorer tous les engagements de l’Etat, de conduire une politique dynamique et motrice sur les zones humides fragiles, et de réduire de manière significative la dette du plan d’action Marais poitevin. Concernant enfin l’action 8, entrée dans le programme en 2009, le principal poste de dépenses correspond au financement du programme « Jardins familiaux - JAFA » (2,48M€). La fongibilité a permis d’accélérer le financement de cette mesure emblématique grâce à un redéploiement des crédits destinés initialement au financement des plans de contrôle et de surveillance dont les besoins étaient parallèlement revus à la baisse suite aux difficultés de mise en œuvre des prélèvements en milieu marin et au démarrage tardif des opérations du fait des mouvements sociaux. En 2009, les grandes orientations de la performance du programme ont été maintenues. Les modifications ont porté sur l’intégration de l’action 8 au sein du PITE et sur la définition du volet performance de cette action. Un objectif global a ainsi été assigné à cette action (« réduire l’exposition des populations de Martinique et de Guadeloupe au chlordécone »). Dans le cadre de cet objectif global, l’indicateur qui a été retenu correspond à la réalisation du programme de santé concernant les « jardins familiaux ». Celui-ci est décliné en deux sous-indicateurs locaux : Sous-indicateur 1 : Taux cumulé de foyers enquêtés par rapport à la cible tri-annuelle des foyers à risque d’exposition élevée identifiés ; Sous-indicateur 2 : Taux cumulé de foyers en situation de surexposition potentielle confirmée ayant fait l'objet de mesures d'accompagnement. En tant que responsable de programme, le ministère de l’intérieur a en 2009 pleinement joué son rôle d’animation et de gouvernance du programme. La délégation de gestion du programme, document juridico-financier, définissant les relations entre le délégant (le secrétariat général du gouvernement, représentant du Premier ministre) et le délégataire (le secrétaire général du Ministère de l’intérieur), a été  renouvelée pour une durée de trois ans. La charte de gestion a également été révisée dans l’objectif d’y intégrer un certain nombre d’évolutions, résultant notamment de l’expérimentation du PITE 2006-2008 mais également des recommandations émises par le comité d’audit des programmes (CIAP) dans un rapport publié au mois de mars 2008. Le CIAP préconisait notamment de renforcer la participation des ministères référents au dialogue de gestion, de prévoir une déclinaison locale de la charte de gestion et d’ouvrir aux ministères contributeurs des accès au logiciel PRESAGE. La nouvelle charte de gestion du PITE a été adoptée lors du dernier Comité national de suivi (8 février 2010). Le ministère de l’intérieur a lancé en fin d’année un appel à projets afin d’identifier d’autres actions territoriales susceptibles de bénéficier d’une intégration au PITE. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1665,7 +1613,6 @@ Pour l’action 6, la fongibilité a permis d’honorer tous les engagements de 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Interventions territoriales de l’État Programme n° 162 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1712,7 +1659,6 @@ Pour l’action 6, la fongibilité a permis d’honorer tous les engagements de 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 162 Interventions territoriales de l’État 61 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1763,7 +1709,6 @@ Pour l’action 6, la fongibilité a permis d’honorer tous les engagements de 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Interventions territoriales de l’État Programme n° 162 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p062-t236 pages=62 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1799,7 +1744,6 @@ Pour l’action 6, la fongibilité a permis d’honorer tous les engagements de 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 162 Interventions territoriales de l’État 63 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1843,7 +1787,6 @@ Pour l’action 6, la fongibilité a permis d’honorer tous les engagements de 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Interventions territoriales de l’État Programme n° 162 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1870,7 +1813,6 @@ Action n°06 (6,69%)
 Action n°08 (4,90%)
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 162 Interventions territoriales de l’État 65 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1885,7 +1827,6 @@ Le ministère de l’intérieur, de l’Outre-mer et des collectivités territor
 - son pilotage obéit à des règles particulières entre le responsable du programme qui assume la responsabilité de sa gestion et le ministère désigné référent, responsable « politique » de l’action. L’action 2, présentée par le préfet de région Bretagne, “ Eau - Agriculture en Bretagne” s'attache à améliorer la qualité de l'eau en incitant les agriculteurs et les autres acteurs économiques à supprimer les atteintes à l'environnement et à respecter les normes européennes. L’action 4, présentée par le préfet de Corse, met en œuvre le “ Programme exceptionnel d'investissements ” qui vise à combler les retards de développement de l'île à partir d’une mise à niveau des équipements publics structurants de l’île. L'action 6, présentée par le préfet de région Poitou-Charentes, “ Plan d'action gouvernemental pour le marais poitevin ” entend préserver ce patrimoine naturel en combinant la mise en œuvre d’un site “ Natura 2000 ”, d'une opération “ grand site ” et la reconquête du label de parc naturel régional (PNR).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Interventions territoriales de l’État Programme n° 162 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 L’action 8, présentée par le préfet de région Martinique « Plan Chlordécone en Martinique et Guadeloupe » vise à répondre aux risques liés à la contamination des sols par le  pesticide chlordécone, utilisé dans ces deux départements pour lutter contre le charançon du bananier. Les risques liés à cette contamination constituent un enjeu sanitaire, environnemental, agricole, économique et social, inscrits comme une des priorités du plan national santé environnement (PNSE) adopté par le gouvernement en juin 2004. RÉCAPITULATION DES ACTIONS
 
@@ -1898,7 +1839,6 @@ ACTION n° 06 : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 ACTION n° 08 : Plan chlordécone en Martinique et en Guadeloupe
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 67 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1937,7 +1877,6 @@ Mode de calcul : Numérateur : nombres de prises d’eau en situation de conform
 L’objectif de l’action 2 « Eau et agriculture en Bretagne » est d’améliorer la qualité de l'eau en Bretagne en incitant les agriculteurs et les autres acteurs économiques à supprimer les atteintes à l'environnement et à respecter les normes européennes. Cet objectif est assorti de deux indicateurs, l’un portant sur les stations de mesure de l’ensemble de la Bretagne, l’autre s’attachant à mesurer la conformité des prises d’eau concernées par le contentieux européen. Indicateur 1.1 L’indicateur porte sur la qualité des eaux de surface sur l’ensemble de la Bretagne – non nécessairement liée à la présence d’une prise d’eau potable – (rivières, retenues), très sensibles aux conditions hydrologiques fluctuantes en volume et en intensité en cours d’année.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Indicateur 1.2 Le pourcentage des prises d’eau conformes (72%) est en nette amélioration par rapport au résultat obtenu en 2008 (55%). Seules 3 prises d’eau sur les 11 restent encore légèrement au dessus du seuil maximum de concentration en nitrates de 50mg/l. L’objectif, fixé à 100%, n’a donc pas été atteint. Toutefois, la qualité des eaux de ces 3 dernières prises d’eau est en amélioration et traduit l’effet bénéfique des efforts conduits en 2009. OBJECTIF n° 2 : Accélérer la mise en oeuvre des projets d’équipement et de services collectifs  dans le cadre de l’objectif général fixé par l’article 53, relatif au programme exceptionnel d’investissements en faveur de la Corse, de la loi du 22 janvier 2002
 
@@ -1964,7 +1903,6 @@ Le programme exceptionnel d'investissements (PEI) en faveur de la Corse vise à 
 - La création d’une nouvelle route très structurante à deux voies entre Bastia et Furiani sur la RN 93 : cette déviation d’un coût de 65 M€, prioritaire pour le désengorgement de l’agglomération bastiaise, nécessite la construction de plusieurs ouvrages d’art dont sept carrefours giratoires. Sa réalisation est de ce fait très longue : sa mise en service est prévue pour 2015.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 69 -->
 
 - La construction du nouveau pont d’Altiani, d’un coût de 6 M€, nécessite également des délais de réalisation supérieurs à 3 ans. OBJECTIF n° 3 : Préserver la biodiversité, les habitats, et réhabiliter le caractère de zone humide du Marais Poitevin
 
@@ -2002,12 +1940,10 @@ Dénominateur : nombre d’hectares de prairies pouvant faire l’objet d’une 
 L'action 6 “Plan d'action gouvernemental sur le marais poitevin” entend préserver ce patrimoine naturel en combinant la mise en œuvre d’un site “Natura 2000”,  d'une opération “grand site” et la reconquête du label de parc naturel régional (PNR). L’indicateur retenu concerne la surface des prairies dans le secteur du Marais poitevin. Indicateur 3.1.1 Les résultats obtenus en 2009 (41 000 ha) semblent en première analyse dépasser les prévisions établies lors du projet annuel de performance (34 300 ha). Ce résultat est à relativiser dans la mesure où il a été obtenu par une source différente de la source habituelle permettant de renseigner l'indicateur. En effet, les résultats indiqués pour 2009 sont issus d'un inventaire de l’occupation des sols du marais poitevin, réalisé par une interprétation de photo-satellite. Une étude aussi précise n’avait pas été reconduite depuis 1997. Cette donnée est fiable mais ne peut être obtenue annuellement. C'est la raison pour laquelle, annuellement, la source utilisée pour estimer l'évolution des surfaces en prairies est celle des déclarations PAC des agriculteurs. Ces résultats 2009, issus d'un document photo satellite, devront donc être nuancés d'une part par la comparaison avec les données issues des déclarations PAC pour 2009, qui ne sont pas disponibles au moment de la rédaction du RAP, et d'autre part, par le biais d'une analyse qualitative des surfaces en herbes comptabilisées dans ces résultats.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Les 41 000 hectares de surface en herbe issus de cette « photointerprétation » peuvent en effet correspondre à des surfaces de prairies permanentes, de prairies temporaires ou de friches enherbées, ainsi qu'à des surfaces en herbes non agricoles. Aussi, l’appréciation de cette valeur des surfaces en herbe du marais poitevin doit-elle s’accompagner d’une analyse de la qualité des espaces reconquis du point de vue de la fonctionnalité biologique et de la richesse botanique. L'étude révèle en effet que si globalement les surfaces en herbes ont légèrement progressé depuis 1997 dans la zone humide, la surface en prairies permanentes humides a diminué au profit de prairies temporaires banalisées sur le plan botanique. Cette interprétation devra être confirmée à la réception des déclarations PAC. Ce résultat 2009, bien qu'il ne puisse être comparé aux valeurs des années antérieures ni à la cible fixée pour 2013, rend toutefois compte des efforts mis en œuvre en matière de reconquête des prairies remarquables. Les 340 ha de Reconversion des Terres Arables (RTA) de la campagne 2009 s’ajoutent aux espaces en herbe banalisés qui, après de nombreuses années sans retournement, traitement et avec une gestion des niveaux d’eau adéquats, pourraient redevenir des espaces remarquables sur le plan de la biodiversité. Par ailleurs, les 12 673 ha de prairies temporaires n’ont pas fait l’objet d’une protection par contractualisation, les mesures agro-environnementales ne s’appliquant qu’aux prairies permanentes, elles peuvent donc faire l’objet d’un retournement sans information ou demande préalable. Indicateur 3.1.2 L’indicateur « Protection des prairies par le biais d’une contractualisation » est proposé depuis 2009. Il permet de mesurer le taux de prairies protégées grâce aux contrats proposés aux agriculteurs. Cet indicateur a largement atteint son objectif : il est de 90 % alors qu’il avait été fixé à 88 %.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2045,12 +1981,10 @@ Les 41 000 hectares de surface en herbe issus de cette « photointerprétation �
 20 M€ de crédits de paiement du plan de relance de l’économie ont été orientés vers : Les opérations identifiées et inscrites dans le plan de relance sous la thématique « Accélération des travaux dans les domaines de l’assainissement, de l’eau potable, du traitement des déchets » portaient initialement sur une demande de crédits de paiements d’un montant de 15 M€. Finalement, en 2009, ces opérations n’ont eu besoin que de 10,86 M€, soit en raison des délais nécessaires à l’établissement de leur certification technique et financière soit du fait du calendrier du déroulement des travaux engagés. L’ensemble des opérations a fait l’objet d’un suivi continu par les services d’Etat avec une forte insistance pour que l’effet d’accélération demandé soit effectivement constaté. Les deux principales opérations sont : l’installation d’un traitement des déchets à Vigianello pour 2,6M € et des travaux d’aménagements hydrauliques concernant la zone d’activité d’Erbajojo pour un montant de 1,93 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Par ailleurs, des opérations relevant des mêmes mesures relatives à l’eau et à l’assainissement et qui n’avaient pas été identifiées ou retenues en raison de leurs montants plus modestes, ont finalement été incluses dans le plan de relance. 3,29 M€ leur ont été attribués afin de renforcer les effets du plan de relance par l’engagement de plusieurs autres chantiers tels que le renforcement du réseau d’assainissement du chef lieu à la station de Pietrapola (0,05 M€) et l’extension du réseau d’assainissement d’Erbalunga dans le secteur du port (0,02 M€). Se sont également ajoutées deux opérations non inscrites dans le plan de relance initial et relevant d’autres mesures du PEI : la construction du collège de Biguglia (0,64 M€) et la délégation de service public pour le réseau haut-débit de la Corse (5,22 M€). Elles ont bénéficié de la fongibilité autorisée par le PITE. Les crédits correspondants seront réorientés sur le volet « Eau – Assainissement » dès 2010. Grâce à la fongibilité ainsi pratiquée, la totalité des 20 M€  de crédits de paiement du plan de relance attribuée au PEI Corse en 2009 a été dépensée.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 73 -->
 
 <!-- tableau id=p073-t180 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2091,12 +2025,10 @@ Le montant des CP consommés en 2009 sur engagements 2009 (case n°6) se décomp
 - Action 2 = 18 088 501€ - Action 4 = 200 047 311€ - Action 6 = 7 700 933€ - Action 8 = 64 375€
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Total décomposable : 225 901 120€ La différence avec le montant figurant dans l'échéancier du RAP 2009 provient du montant inscrit en case 1 ("engagements sur années antérieures non couverts par des paiements au 31/12/2008") qui est supérieur à l'estimation inscrite dans l'échéancier du PAP 2010 (255,9M€).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2134,7 +2066,6 @@ Les crédits de fonctionnement courant de l’action 2 du PITE visent à donner 
 - La surveillance des cyanobactéries dans les eaux douces causées par la présence de nutriments associés à des températures élevées. Le phénomène est suivi régulièrement en période estivale en raison notamment de ses conséquences sanitaires potentielles (libération de toxines). La retenue d’eaux brutes destinées à la consommation humaine de Belle Île est particulièrement affectée, ce qui pourrait expliquer les mortalités de canards observées ces dernières années. Un suivi renforcé engagé en 2008 a été poursuivi en 2009 pour un montant total de 58 615 €.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Le suivi de la qualité des eaux brutes des bassins versants en contentieux : plusieurs prises d’eaux brutes destinées à l’alimentation humaine, objets du contentieux, ont été suspendues. Le suivi de la qualité des eaux brutes au droit des installations a néanmoins été maintenu à titre patrimonial et dans l’hypothèse d’une éventuelle reprise des pompages en cas d’amélioration de la qualité des eaux brutes (3 714 €).
 
@@ -2163,7 +2094,6 @@ Les crédits de fonctionnement courant de l’action 2 du PITE visent à donner 
 Les crédits d’équipement prévus de cette action (20 000€ en AE et CP) devaient servir à couvrir les acquisitions de matériels d’analyses et d’achats de véhicules, pour le déplacement des agents de l’Etat sur le terrain, dans leurs missions de contrôles et constats de pollution. Toutefois, la fusion récente de la DDE et de la DDAF n’ayant pas permis aux services départementaux d’apprécier leurs besoins en ce domaine, les crédits inscrits sur ce titre de dépenses n’ont pas été consommés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2182,7 +2112,6 @@ L’accompagnement par des crédits d’intervention, des actions de lutte contr
 - d’autre part spécifiquement et sélectivement dans les 9 bassins versants dits en contentieux c’est-à-dire en situation de non – conformité eu égard à la Directive européenne 75-440 relative à la qualité des eaux brutes superficielles destinées à la production d’eau potable (axe 4). Pour cette dernière catégorie, des mesures exceptionnelles dites « Plan d’urgence nitrates » comprenant d’ailleurs outre des mesures agricoles, des dispositions spécifiques pour permettre la fermeture de 4 captages d’eau potable, ont été mises en œuvre depuis 2007 au titre des engagements pris par la France devant la Commission européenne pour restaurer la qualité des eaux dans des délais rapides. Au total, 2 081 436€ d’AE et 12 172 007€ de CP ont permis de couvrir les dépenses de 2009 articulées autour de ces deux orientations : 1. Mise en place de mesures permettant d’atteindre les objectifs fixés par la directive cadre européenne sur l’eau (DCE) sur l’ensemble des bassins versants a/ Inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l’environnement (axe 1- 1 040 895€ d’AE et 5 219 245€ de CP consommés) Dans le cadre de programmes de bassins versants conçus en application du contrat de projet Etat-Région 2007-2013, les mesures prévues visent à encourager le développement de mesures agro-environnementales mais aussi des opérations de recherche expérimentation pour la modification des systèmes de production agricole. Actions de recherche-développement liés aux problématiques du plan d’action : Les changements possibles à opérer dans les systèmes de production agricoles découlent d’innovations issues de programmes de recherche-développement orientés vers la prise en compte des atteintes à l’environnement dans les processus de l’activité agricole. Un montant de crédits de 120 000 € en AE et de 118 560 € en CP était prévu à cet effet. Une étude menée par l’INRA sur 3 ans a été engagée fin décembre 2009 (convention signée le 8 décembre 2009). Cette étude, intitulée « Reconquête de la qualité des eaux sur les bassins versants bretons à enjeu algues vertes », vise à améliorer la connaissance sur ces bassins versants et vient donc en appui au futur Plan Algues vertes » que le Gouvernement lancera en 2010 A cet effet, 138 000 € d’AE et 45 379 € de CP ont été consommés en 2009. Actions d’encouragement des initiatives : Le processus de changement des pratiques agricoles nécessite une mobilisation de l’ensemble des acteurs socio-économiques régionaux, en vue d’obtenir une large adhésion aux efforts d’appropriation de nouvelles techniques et pratiques. Conformément aux prévisions du PAP, 90 000 € d’AE et de CP ont été consommés en 2009 dans l’objectif de soutenir les initiatives concourant à accompagner ce processus de changement.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Actions de bassins versants, MAE à enjeu eau : En vue d’atteindre les objectifs de la directive cadre sur l’eau, des actions de bassin versant ont été réalisées : soutien aux actions collectives d’évolution des pratiques agricoles et mise en œuvre de mesures agro-environnementales territorialisées selon les enjeux de reconquête de la qualité de l’eau. En 2009, 812 895 € en AE et 1 694 454 € en CP ont été consommés sur cette mesure. Les crédits du PITE sont contractualisés dans le cadre du grand projet 5 du CPER Bretagne (10 M€ de 2006 à 2013 soit une tranche annuelle de 1, 66 M€) aux côtés des autres financeurs (conseil régional, agence de l’eau Loire Bretagne et Etat /MAAP). Ces MAE bénéficient également de financements européens à travers le programme FEADER. Pour 2009, un appel à projets a été lancé le 6 octobre 2008 auprès des porteurs potentiels de projet (SAGE, structures portant des actions de bassins versants) avec une date limite de dépôt des candidatures des territoires fixée au 31 octobre 2008. Ainsi, dans le cadre des programmes de bassins versants et après identification claire des enjeux du territoire, les acteurs de terrain ont proposé, sur la base du volontariat, la mise en œuvre de MAE pertinentes à destination des agriculteurs visant à améliorer l’état des masses d’eau au regard des exigences de la directive cadre sur l’eau. Les enjeux nitrate, mais également phosphore et phytosanitaire ont été ciblés. Les bassins versants avec risque de contentieux communautaires élevés ont été prioritaires. Les territoires retenus ont présenté des projets pour un montant financier estimé 14 millions d’euros. Le volume des dossiers individuels déposés par les exploitants agricoles en DDEA (dépôt avant le 15 mai 2009) s’est avéré proche de ces prévisions avec un besoin global de financement de 12 M€ dont 1, 66 M€ apporté par le PITE. De grandes disparités sont cependant observées selon les territoires et les types de mesures : les MAE de réduction des herbicides puis des autres produits phytosanitaires sont attractives (Meu, Haute-Rance, Flora-Islet par exemple), les MAE de gestion des zones humides également ; en revanche, les MAE de réduction de la fertilisation azotée ne trouvent pas écho auprès des exploitants agricoles, sauf lorsqu’elles sont associées à des réductions de l’utilisation des pesticides dans certains bassins versants costarmoricains (Oust amont et Lié, Gouet par exemple). Les demandes de MAE territorialisées se situent majoritairement en Côtes d’Armor (292 dossiers MAE eau) et en Ille-et-Vilaine (178 dossiers MAE eau). Compte-tenu du retard pris dans l’ouverture du nouveau module de gestion MAE dans le logiciel OSIRIS, les dossiers n’ont pas pu être tous engagés en 2009. La procédure se poursuit début 2010, ainsi que les paiements des annuités. Rappel : les engagements sont établis sur 5 ans et les paiements sont effectués par tranche annuelle ; 75 % de l’annuité est versée en fin d’année et 25 % en début d’année suivante, après la période de contrôle. Ainsi 368 609 € ont été versés en 2009 par l’ASP pour les contrats MAE engagés en 2008.
 
@@ -2191,7 +2120,6 @@ Actions de bassins versants, MAE à enjeu eau : En vue d’atteindre les objecti
 La reconquête de la qualité de l’eau dépend de l’amélioration des pratiques agricoles de manière globale, mais plus particulièrement de la mise en œuvre d’une fertilisation raisonnée reposant sur la réduction de l’utilisation de l’azote minéral et une meilleure valorisation des effluents d’élevage. Le PMPOA (programme de maîtrise des pollutions d’origine agricole), en améliorant le stockage et en permettant les épandages au moment opportun, participe à la bonne gestion des effluents d’élevage. La fin du PMPOA 2 était prévue pour fin décembre 2009. Toutefois, un certain nombre de dossiers ont obtenu des prorogations de délais et se poursuivront en 2010 voire 2011. Par ailleurs, certains dossiers engagés ont été abandonnés suite à des cessations d’activités ou à des abandons de projets.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 79 -->
 
 Fin 2008, 2 773 dossiers étaient engagés correspondant à 13 453 472 €. Un taux de désengagement de 5 % a été enregistré en 2009 soit 651 614 €. L ‘état d’avancement des paiements reste faible puisque les paiements enregistrés fin décembre 2009 (5 557 436 €) ne correspondent qu’à 43 % des engagements réalisés (12 801 858 €). La convention passée avec l’ASP et son avenant N° 5 de 2009 (+ 3 389 412 € de CP) porte les crédits délégués à l’ASP à :
 
@@ -2212,7 +2140,6 @@ Cet axe comprend deux catégories de mesures :
 - un accroissement des coûts : le coût de ces opérations a été réévalué à 13 134 892 €, auxquels il faut ajouter des engagements de l’Agence de l’eau d’un montant total de 10,6 M€ ; La réévaluation à la hausse des coûts liés aux fermetures des captages s’explique par la multiplicité et la complexité des opérations à entreprendre pour permettre la continuité de l’alimentation en eau des populations (travaux d’interconnexions des réseaux d’eau, sécurisation des nouvelles installations, solutions alternatives à mettre en place en matière d’approvisionnement en eau de la population) ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - un décalage de calendrier de réalisation, en comparaison au planning initial sur la base duquel les financements ont été prévus. En effet, quatre captages ont été suspendus d’exploitation faute de pouvoir réaliser les objectifs de qualité dans des délais compatibles avec les exigences communautaires. Les travaux lancés depuis 2007 pour assurer différemment l’alimentation en eau des populations (interconnexions de réseau, nouvelle ressource en eau) devaient se terminer en 2009. Un budget de 380 000 € en AE et 5 103 302 € en CP était prévu à cet effet. Des retards pris dans les travaux et des surcoûts pour la fermeture du captage de l’Horn dans le Finistère, liés à des interconnexions à effectuer avec le réseau d’eau potable existant, se sont traduits par des décalages dans la consommation des crédits. Ainsi, 1 004 661 € d’engagement nouveaux ont été réalisés et 4 516 881 € de CP, au lieu des 5 103 302 € initialement prévus, ont été utilisés, causant ainsi un retard significatif de mandatement. ACTION n° 04 : Programme exceptionnel d’investissements en faveur de la Corse
 
@@ -2248,7 +2175,6 @@ Suite à une erreur d’imputation comptable, un montant apparaît indûment dan
 Le budget opérationnel de programme correspondant à l’action n° 4 du Programme des Interventions territoriales de l’Etat (PITE/PEI) représentait en 2009, compte tenu de la taxation résultant des amendements retenus au cours de l’examen du projet de loi de finances et de la régulation budgétaire, une dotation de 26 618 018 € en AE et de 11 618 448 € en CP. Ces crédits budgétaires ont été abondés : -par les reports de crédits de l’exercice 2008 (1 M€ en AE et 7,6 M€ en CP) -par des crédits du plan de relance de l’économie (20 M€ de CP)
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 81 -->
 
 -par la participation financière de l’AFITF (35M€ d’AE et 40M€ de CP) -par un redéploiement de crédits au sein du PITE (2,8 M€ de CP), un montant équivalent devant être redéployé en 2010 à partir de cette action, conformément à l’esprit de la charte de gestion du PITE Il était prévu que le ministère de l’enseignement supérieur et de la recherche (MESR) abonde le « noyau budgétaire » à hauteur de 2 003 925 € en AE et CP. Cette participation n’est pas intervenue en 2009 mais doit être rattachée au PITE en 2010. Un total de 62 618 020€ d’AE et de 82 072 943€ de CP ont donc été délégués sur le BOP de l’action 4 du PITE. Les écarts avec les crédits apparaissant dans le tableau ci-dessus sont dus à des erreurs d’imputations. 60 872 050€ d’AE ont été engagées (1 571 900€ d’AE issues du fonds de concours AFITF n’ont pu être engagées mais seront reportées de plein droit sur l’exercice 2010) et l’intégralité des CP a été mandatée. Ces crédits ont contribué au financement des opérations relevant des deux premières conventions d’application sur les axes suivants :
 
@@ -2259,7 +2185,6 @@ Les crédits d’intervention prévus sur cet axe s’élevaient (hors fonds de 
 - Eau brute (2 375 130€ en AE et 448 482€ en CP) - Eau potable (2 704 046€ en AE et 5 197 179€ en CP) - Assainissement et lutte contre les inondations (5 894 356€ en CP) - NTIC (5 281 034€ en CP) - Routes (32 751 600€ en AE et 25 625 834€ en CP) - Fer (21 253 020€ de CP) - Ports (676 500€ en AE et 981 000€ en CP) - Mise en œuvre du PIEDMA (Plan Interdépartemental d'Elimination des Déchets Ménagers et Assimilés) (3 305 238€ en AE et 2 602 717€ en CP) Principales opérations engagées sur cet axe : -Eau – Assainissement – Inondations Renforcement de la station de pompage de Codole (1 741 152€) Sari-Solenzara : Travaux d’alimentation en eau potable et renforcement des stockages (1 053 900€) Restructuration des ressources et des réseaux d’alimentation en eau potable (772 146€) -Transports / AFITF RD 80 Aménagement et mise en sécurité de la RD 80 [PK 49 050 à 66 620] (5 549 600€) RD 69 Elargissement entre les PR 42.8 et 50.860 – Cantons de Petreto-Bicchisano et de Tallano di Scopamene (4 571 000€) RN 197 Traversée de la zone d’activité de Corbara (1 750 000€) Principaux mandatement intervenus en 2009 sur cet axe : -Eau – Assainissement – Inondations Bastia : Travaux d’aménagement hydrauliques concernant la zone d’activité d’Erbajolo (1 931 260€) Sisco : Restructuration complète du réseau d’assainissement communal (1 159 954€) Ajaccio : Exutoire Sainte Lucie (1 057 027€)
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Ajaccio : Création du bassin de rétention de la Madonuccia (695 432€) -Transports / AFITF Renouvellement des voies ferrées (15 618 289€) Mise à 2x2 voies de la section Borgo-Echangeur aéroport sur la RN 193 (10 399 445€) Création d’une nouvelle route à 2 voies entre Bastia et Furiani (5 335 737€) Mise à 2x2 voies entre Borgo et Vescovato / construction d’un pont sur le Golo (4 673 928€) AXE 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire (7 797 543€ d’AE engagées et 5 237 125€ de CP mandatés) Les crédits d’intervention prévus sur cet axe s’élevaient à 6,93 M€ en AE et 2,1 M€ en CP. Ils devaient être principalement consacrés à la modernisation des abattoirs pour un montant de 1,1 € en AE et CP ; les aéroports pour 2 M € en AE, ainsi que le Groupement d’intérêt public pour la reconstitution des titres de propriété en Corse (GIRTEC) pour 1 M€ en AE et CP. En 2009, ces crédits ont été attribués en priorité à l’agence foncière de Corse (1 336 685 € en AE et 1 102 193 € en CP) et au plan abattoirs et développement agricole (968 088 € en AE et 339 911 € en CP). Ils ont également bénéficié au développement urbain (5 492 770 € en AE et 3 497 885 € CP) et à la santé (297 136 € en CP). Principales opérations engagées en 2009: Ajaccio : Construction d’un groupe scolaire [chemin Candia] (3 301 854€) Bastia : Aménagement d’un mail piétonnier dans les quartiers sud (1 086 285€) Bastia : Aménagement et requalification de la rue St Exupéry et du quartier Sud Aurore (661 582€) Principaux mandatements : Bastia : Aménagement urbain des places d’Armes et Vincenti 1 770 870 € Bastia : Construction d’un groupe scolaire « haute qualité environnementale » et d’un centre de ressources renouvelables (1 187 860€) AXE 3 : Résorber le déficit en services collectifs (11 261 993€ d’AE engagées et 9 552 196€ de CP mandatés) Les crédits dévolus à cet axe représentaient 19,34 M€ en AE et 5,73 M€ en CP. Ils devaient concerner:
 
@@ -2280,7 +2205,6 @@ Ajaccio : Création du bassin de rétention de la Madonuccia (695 432€) -Trans
 - Enseignement supérieur (842 321 € en CP) - Enseignement secondaire (4 055 100 € en AE et 988 935 € en CP) - Formation professionnelle (103 120 € en AE et 669 874 € en CP)
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 83 -->
 
 - Culture (7 103 773 € en AE et 7 004 900 € en CP) - Relations du travail (46 166 € en CP) Principales opérations engagées :
 
@@ -2310,7 +2234,6 @@ Ajaccio : Création du bassin de rétention de la Madonuccia (695 432€) -Trans
 Le plan d’action pour le Marais Poitevin, décidé par le gouvernement le 10 juin 2002, a pour objectif d’une part de préserver, de valoriser cet espace remarquable et d’autre part de réhabiliter les milieux naturels et leurs fonctions biologiques. Il s’agit de l’un des outils mis en place pour répondre aux injonctions de la Cour de justice des communautés européennes. L’action 6 du PITE a bénéficié en 2009 de 4 575 522€ d’AE et de 2 718 303€ (après mesures de régulation). A ces crédits se sont ajoutés 2,2M€ de CP au titre des reports de l’exercice 2008 et un redéploiement interne de crédits à hauteur de 266 978€ en AE et 354 774€ de CP un montant équivalent devant être redéployé à partir de cette action, conformément à l’esprit de la charte de gestion du PITE. Au total le BOP de l’action 6 a ainsi été doté à hauteur de 4 842 500€ en AE et de 5 273 077€ en CP. L’écart constaté entre la prévision élaborée en PLF (répartie par catégories de dépenses) et la réalisation 2009 provient d’une interprétation différente de l’affectation des fonds transférés vers les exploitations agricoles. Les AE et les CP transitant par l’ASP, tous les crédits versés aux agriculteurs entrent en réalité dans la catégorie « Transfert aux autres collectivités » et non dans celle « Transfert aux entreprises ». La répartition réelle est la suivante :
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p084-t177 pages=84 -->
 | Catégorie | Autorisations d'engagement › Prévision LFI | Autorisations d'engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -2328,7 +2251,6 @@ Au total, selon la comptabilisation des gestionnaires, 4 839 405 € en autorisa
 Pour cet axe étaient prévus des crédits d’intervention à hauteur de 3 474 827€ en AE et 1 667 065€ en CP. 3 515 745 AE ont été engagés et 2 821 174 CP ont été mandatés en 2009. Mesures agro-environnementales (3 012 661€ en AE et 2 294 140€ en CP) Comme en 2008, l’essentiel de ces montants ont été utilisés pour la mise en place des mesures agro-environnementales.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 85 -->
 
 <!-- tableau id=p085-t152 pages=85 -->
 - **Titre** : La programmation initiale des MAE porte sur 2,9M€ qui ont été engagées au bénéfice de l’ASP. La contractualisation s’établit comme suit :
@@ -2353,7 +2275,6 @@ Le traitement des MAE a été parfaitement harmonisé sur l’ensemble du territ
 Sur cet axe, étaient prévus des crédits d’intervention à hauteur de 649 986 € en AE et 813 300 € en CP. En 2009, 552 161 € ont été engagés et 458 991 € ont été mandatés comme suit : Pour la mise en œuvre du Document d’objectif (DOCOB) : le comité de pilotage du site Natura 2000 du Marais Poitevin qui s’est tenu le 15 septembre 2009, a permis aux acteurs de faire le point sur les actions menées dans le cadre du DOCOB. 224 379€ en AE et 158 557€ en CP ont été utilisés à cet effet. Pour la gestion des milieux sensibles : les actions menées ont nécessité 257 582 € en AE et 274 580 € en CP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Pour l’acquisition des milieux sensibles (70 200 € en AE et 25 854 € en CP), l’Etat a chargé le conservatoire régional des espaces naturels de Poitou-Charentes d’assurer la protection des parties les plus sensibles du marais par l’acquisition foncière et la gestion. Ainsi, les premiers contrats Natura 2000 vont naitre et compléter les dispositifs de protection déjà existant. La réserve naturelle de la baie de l’Aiguillon, de renommée internationale, est un des secteurs les mieux préservés et conservés du Marais Poitevin, où plus de 85 000 oiseaux séjournent chaque hiver.
 
@@ -2373,7 +2294,6 @@ L’Etat s’est engagé à accompagner le syndicat mixte dans sa démarche de r
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 87 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2388,7 +2308,6 @@ L’Etat s’est engagé à accompagner le syndicat mixte dans sa démarche de r
 Les crédits de fonctionnement prévus en 2009 sur l’action 8 du PITE devaient s’élever à 1 279 000 € en AE et en CP. Au total, selon la comptabilisation des gestionnaires, les crédits effectivement consommés sur ce titre de dépenses s’élèvent à 708 232€ en AE et à 682 455€ en CP. Les écarts avec les crédits apparaissant dans le tableau ci-dessus sont dus à des erreurs d’imputations. 1. Elaboration d’un outil cartographique de connaissance de la contamination des sols (5 000€ en AE et CP) 130 000€ étaient initialement prévus en dépenses de fonctionnement sur cette opération. L’établissement d’une convention avec un opérateur, en l’occurrence le Bureau de recherches géologiques et minières (BRGM), pour élaborer l’outil cartographique a nécessité la mobilisation de crédits d’intervention sur cet objectif. Le BRGM est en effet le maître d’œuvre de cette mesure qui implique aussi la SAFER de Martinique. Les opérations de « reprises » de données géoréférencées restent toutefois financées en dépenses de fonctionnement. En 2009, la première tranche de la collecte des données cartographiques pour la constitution d’un système d’information géographique des parcelles contaminées pour la Martinique et la Guadeloupe a pu être menée à bien. Cependant un retard du lancement de l'opération a été pris suite aux évènements sociaux de février 2009. Ce retard sera aisément rattrapé début 2010 grâce à l'implication des différents partenaires réunis au sein du COPIL GREPHY SIG chlordécone. 2. Equipement des laboratoires et analyses des pesticides par le laboratoire DGCCRF (127 600€ en AE et CP) 122 000€ d’AE et de CP étaient prévus en PAP 2009 pour mener à bien cette opération. La consommation est supérieure aux prévisions (127 600€ d’AE et de CP) en raison de dépenses d’équipement imprévues. Les premières analyses de chlordécone ont pu être effectuées en janvier 2009 au laboratoire de Jarry du Service commun des laboratoires (SCL) du ministère de l’Économie, de l’Industrie et de l’Emploi et du ministère du Budget, des Comptes publics et de la Fonction publique. L’objectif était fixé à 350 analyses pour 2009. Or, des difficultés techniques liées au matériel n’ont pas permis de l’atteindre à 100%. 225 analyses ont toutefois pu être effectuées en 2009. 3. Renforcement de la surveillance des denrées alimentaires, consommés ou mises sur le marché en Martinique et en Guadeloupe. 946 000 € d’AE et de CP étaient prévus lors de l’élaboration du PAP 2009. 563 632 € d’AE et 538 774 € de CP ont été consommés en 2009. Les écarts avec la prévision initiale s’expliquent par la nécessité de mobiliser des crédits d’intervention pour pouvoir conventionner des opérateurs chargés de faire les prélèvements pour le compte de la DAF de Guadeloupe, ainsi que pour le financement de conventions avec l’Ifremer destinées à affiner à terme les mesures de prévention de mise sur le marché d’organismes marins non conformes aux LMR en chlordécone. Les grèves de début d’année et les conditions climatiques n’ont par ailleurs pas permis de faire autant de prélèvements en milieu marin qu’initialement souhaité.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’effort commencé en 2008 avec le soutien scientifique de l’Ifremer pour mieux connaître le potentiel de contamination de la production halieutique dans le cadre des plans de surveillance des DSV a été poursuivi en 2009. Il est en effet indispensable de connaître l’impact de la contamination des écosystèmes côtiers par la chlordécone apportée par les cours d’eau sur les quelque 180 espèces de poissons et crustacés susceptibles d’être mis sur le marché en Guadeloupe et en Martinique. Au total, 2858 analyses ont été réalisées en 2009. 4. Organisation de consultations publiques sur les différentes actions du plan, par les autorités locales avec l’appui et la participation de l’échelon national Les 60 000€ d’AE et de CP prévus en dépenses de fonctionnement ont finalement été consommés en crédits d’intervention : une convention avec le Groupement Régional de Santé Publique (GRSP) de Martinique a été conclue pour la préparation de la mise en œuvre de consultations publiques sur les actions du plan chlordécone en 2010.
 
@@ -2419,7 +2338,6 @@ Suite à une erreur d’imputation, un montant apparaît indûment en CP consomm
 Suite à des erreurs d’imputations, la répartition des crédits par titre de dépenses est erronée.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 89 -->
 
 Selon la comptabilisation du gestionnaire, 2 880 962 € d’AE et 2 842 364 € de CP ont été consommés sur ce titre de dépenses en 2009. Ces crédits ont permis le financement des opérations suivantes :
 
@@ -2438,7 +2356,6 @@ La première tranche de la collecte des données cartographiques pour la constit
 - La DAF/SPV de Martinique avait programmé 80 contrôles d’exploitations agricoles (racines, tubercules, cives, poireaux, salades, cucurbitacées) et 180 prélèvements de surveillance (arboriculture fruitière, solanacées, banane, pois, chou, ananas, passifloracées, gombo, herbes condimentaires, céleri, prairies artificielles ou naturelles…).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Au 31 décembre 2009, 82 parcelles/exploitants ont été contrôlées et 191 prélèvements de surveillance ont été effectués, dépassant ainsi les objectifs fixés. Sur les 82 récoltes contrôlées, 3 se sont révélées non conformes, et ont occasionné des destructions totales. Sur les 150 résultats d’analyses de matrices végétales disponibles à ce jour en plan de surveillance, seuls 3 ont révélé une contamination faible (1 banane jaune traces >LQ, 1 agrume à 12 µg/kg et 1 concombre à 20µg/kg), et aucune non-conformité n’a été relevée. Produits d’origine animale :
 
@@ -2451,12 +2368,10 @@ Au 31 décembre 2009, 82 parcelles/exploitants ont été contrôlées et 191 pr�
 Des conventions avec les GRSP de Guadeloupe et de Martinique ont été établies pour la réalisation de cet objectif, ainsi qu’avec le CIRAD en Martinique pour une étude des conditions de préparation des légumes susceptibles de réduire l’exposition à la chlordécone. Les besoins se sont avérés légèrement supérieurs aux prévisions du programme. En Guadeloupe, le programme est passé au stade du terrain en avril 2009. 9261 bâtiments ont fait l’objet d’une enquête début janvier 2010, soit 58 % de la cible fixée. Près de 50 % des enquêtes n’ont pas donné lieu à des suites :
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 91 -->
 
 logements vides, bâtiments non concernés (hangar, ruine, …), abandon après 3 passages infructueux de l'enquêteur, refus d'enquête. Le dispositif mis en place a permis ainsi la réalisation de 4716 enquêtes en porte à porte et 499 prélèvements de sol pour analyse (env. 11 % des foyers enquêtés). Début janvier, 246 prélèvements ont été analysés. Près de 40 % des prélèvements de 0 à 30 cm de profondeur présentent une teneur en chlordécone supérieure à 100 µg/kg de sol sec. Le lancement de la phase d’accompagnement des foyers ayant un jardin contaminé à plus de 100 µg/kg est intervenu début février 2010. Des réunions de quartier sont programmées avant le passage des enquêteurs sur le terrain. Pour renforcer les connaissances de la population sur la problématique chlordécone et informer sur le programme JAFA. 17 réunions ont été réalisées en 2009, auxquelles 560 personnes ont participé, ce qui représente en moyenne 33 participants par réunion. Quatre opérations de promotion de la consommation des fruits et légumes locaux ont lieu pour limiter le risque de détournement des produits du jardin. En Martinique, Les enquêtes sont terminées sur 17 des 23 communes concernées. 16 463 visites de parcelles cartographiées comme à risque de contamination par la chlordécone et recelant un bâtiment, ont été effectuées au 31 décembre 2009. Les 2/3 des parcelles s’avérant sans résident, ont conduit à la réalisation de 7598 enquêtes au porte à porte et 780 prélèvements de sol pour analyse. Sur 522 résultats d’analyse reçus, 22 % dépassent la valeur de 100 µg/kg de sol sec et 11 % dépassent la valeur de 250 µg/Kg de sol sec. Lors de l’évaluation initiale de la population à enquêter, le nombre de foyers potentiellement concernés se situait aux environs de 5000. Le travail de terrain a affiné ce chiffre qui, en définitive sera supérieur à 8 500 et explique un taux de réalisation supérieur à 100 %. Pour que l’indicateur soit pertinent, il est nécessaire de prendre comme référence pour la nouvelle cible 8500 foyers à enquêter. Les mesures d’accompagnement des foyers surexposés ont consisté en un courrier d’information et seront complétées à partir de février 2010 par l’organisation de visites individuelles de ces foyers par des « conseillers JAFA », un binôme agronome – nutritionniste en cours de recrutement qui va proposer des alternatives de consommation ou de culture pour réduire la surexposition. Le dispositif de soutien se met en place pour les foyers dont les sols dépassent un taux de chlordécone de 100 µg/kg de sol sec : des jardins ouvriers implantés sur des parcelles non contaminées, avec pour objectif d’en créer un par commune. Le premier jardin créole fonctionnant sur le principe des jardins ouvriers et la première épicerie solidaire ont été ouverts fin 2009. Diverses actions de communication visant à faire connaître le programme ou à valoriser les légumes locaux ont été conduites auprès des écoles ou du grand public sur les marchés. Le CIRAD a rendu des résultats intermédiaires relatifs à l’étude des l’impact des modes de préparation des aliments sur l’exposition à la chlordécone des consommateurs qui soulignent la variabilité des comportements de la chlordécone selon les légumes et révèle la sensibilité à la contamination des cucurbitacées. Le rendu du rapport définitif est attendu courant 2010. En décembre 2009 un séminaire a été organisé sur les jardins collectifs. A cette occasion, les premiers résultats des recherches menées dans le cadre du programme JAFA ainsi que sur les pratiques culturales adaptées aux terrains contaminés, ont été présentés. 5. Soutenir les initiatives professionnelles pour la traçabilité des produits et l’information du consommateur (47 339 € d’AE et de CP consommés). Deux conventions de subvention ont été signées avec la plus importante coopérative de maraîchers de Martinique, la SOCOPMA, qui regroupe environ 250 producteurs. Un logiciel de traçabilité interne, et un matériel permettant le conditionnement des légumes racines et autres produits contributeurs, produiront un étiquetage informatif garantissant des produits exempts de chlordécone. Aucune convention n’a pu être établie en Guadeloupe, la DCCRF de Guadeloupe n’ayant pu identifier en 2009 de groupement de producteur susceptible de mettre en œuvre une telle démarche. Les consommations sont donc inférieures aux prévisions.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Informations complémentaires : Intégrée au PITE au cours de l’année 2009, l’action 8 comporte désormais un volet performance dont les premiers résultats peuvent d’ores et déjà être présentés : Les indicateurs nationaux de performance retenus pour l’action 8 du PITE sont relatifs aux programmes de santé « jardins familiaux » :
 

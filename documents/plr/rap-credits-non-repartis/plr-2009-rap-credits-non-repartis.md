@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -68,7 +67,6 @@ Une dotation pour mesures générales en matière de rémunérations dont la ré
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Mission Provisions 7 -->
 
 ### MISSION
 
@@ -77,7 +75,6 @@ Une dotation pour mesures générales en matière de rémunérations dont la ré
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Provisions Mission RÉCAPITULATION DES CRÉDITS PLR 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -107,7 +104,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 551
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 Provision relative aux rémunérations publiques Programme n° 551 11 -->
 
 ### PROGRAMME 551
 
@@ -122,7 +118,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -155,7 +150,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 Provision relative aux rémunérations publiques CRÉDITS DU PROGRAMME Programme n° 551 13 -->
 
 <!-- tableau id=p013-t236 pages=13 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -173,7 +167,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) y.c. FDC et ADP
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -204,7 +197,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 551 Provision relative aux rémunérations publiques 15 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -218,7 +210,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -227,7 +218,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 ACTION n° 01 : Provision relative aux rémunérations publiques
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 551 Provision relative aux rémunérations publiques 17 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -271,7 +261,6 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 # PROGRAMME 552
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 ### PROGRAMME 552
 
@@ -286,7 +275,6 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -319,7 +307,6 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 21 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -348,7 +335,6 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p022-t236 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -365,7 +351,6 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -411,7 +396,6 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Dépenses accidentelles et imprévisibles Programme n° 552 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -425,7 +409,6 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 25 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -434,7 +417,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 ACTION n° 01 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Dépenses accidentelles et imprévisibles Programme n° 552 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -468,7 +450,6 @@ Les besoins constatés sur cette dotation au titre de l’année 2009 se sont é
 - 2,385 millions € (en autorisations d’engagement et crédits de paiement) ont été ouverts par décret n° 2009-1315 du 28 octobre 2009 sur le programme « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » afin de financer le dispositif de consultation des habitants de l’Île-de-France sur le projet du Grand Paris à compter de novembre 2009 ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 552 Dépenses accidentelles et imprévisibles 27 -->
 
 - 0,205 million € (en autorisations d’engagement et crédits de paiement) ont été ouverts par le décret n° 2009-1532 du 9 décembre 2009 précité au profit du programme « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement » afin d’apporter une aide au Vietnam frappé par deux typhons à l’automne 2009 ;
 

@@ -75,7 +75,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - II - UNE STRUCTURE DE LA DÉPENSE MARQUÉE PAR LE RENFORCEMENT DE LA PRIMAUTÉ DES CRÉDITS BUDGÉTAIRES — p. 42
@@ -100,7 +99,6 @@ Quant au programme 379, doté de 1,4 Md€, il apparait comme un simple outil de
 Pour ce qui concerne les dépenses que la mission Santé finance ordinairement, celles relatives à l’aide médicale de l’État (AME), qui s’établissent à un peu plus de 1 Md€, ont progressé en 2022 moins vite que lors de l’exercice précédent (+2 %, contre +7,1 % en 2021), à un rythme inférieur à celui observé sur la période 2014-2019 (+3,5 %). Ces dépenses sont par ailleurs restées inférieures de plus de 6 % au montant des crédits programmés, invalidant ainsi l’hypothèse prudente, faite lors de la prévision, d’un retour à l’évolution tendancielle observée antérieurement à la survenance de la crise sanitaire. Cette prévision et ses déterminants, de même que les facteurs explicatifs des évolutions de la consommation effective de soins dispensés au titre de l’AME, restent toutefois insuffisamment documentés dans le projet annuel de performances, ce qui ne permet pas à la représentation nationale d’apprécier en toute transparence la pertinence des hypothèses retenues ni les efforts consentis pour les objectiver.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Alors que la Cour avait recommandé en 2021 la mise en extinction du fonds de concours Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins, notamment au motif que celui-ci favorisait une confusion des rôles entre Santé publique France et le ministère chargé de la santé, cette procédure a de nouveau été reconduite en 2022 et fait l’objet de demandes de reports de crédits au titre de l’exercice 2023. Le montant des dépenses effectuées à ce titre continue certes de décroitre significativement, en se concentrant toujours sur le développement des systèmes d’information contribuant à la gestion de crise et sur la communication à destination des citoyens. Cependant, il importe d’établir un échéancier clair de budgétisation ou de transfert à Santé publique France des dépenses résiduelles appelées à perdurer, ou d’arrêt progressif des autres dépenses afin de mettre un terme à ce fonds de concours dans la plus prochaine loi de finances.
 
@@ -143,7 +141,6 @@ Ainsi, au terme de l’exercice écoulé, la mission Santé comprend quatre prog
 [^1]: 1 AME dite « humanitaire », aide médicale pour les personnes gardées à vue et pour les personnes placées en centre de rétention administrative.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 De manière marginale, la mission présente, en plus des crédits relevant des titres 3 (dépenses de fonctionnement et subventions pour charges de service public) et 6 (dépenses d’intervention), des crédits relevant du titre 2 (dépenses de personnel) qui participent du processus de délivrance des certifications professionnelles dans le champ sanitaire.
 
@@ -184,7 +181,6 @@ Sur le programme 204 - Prévention, sécurité sanitaire et offre de soins, les 
 [^2]: 2 En l’absence de précision, tous les montants de crédits cités sont des CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 À périmètre constant, les crédits programmés ont augmenté de 2,3 M€ en 2022, soit 1 %. En particulier, la subvention que l’État alloue à l’agence de santé de Wallis et Futuna pour son financement s’établit à 46,8 M€, en augmentation de 3,3 % par rapport à l’exercice précédent (45,3 M€).
 
@@ -199,7 +195,6 @@ Le montant des autorisations d’engagement (AE) de la mission est inférieur à
 [^5]: 5 Les crédits consacrés au remboursement de cette dette ont été engagés en totalité en 2015 à hauteur de 26,6 M€. Un premier versement a été réalisé en 2016 pour 1,44 M€, les annuités versées à compter de 2017 s’élevant à 1,33 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 <!-- tableau id=p013-t138 pages=13 -->
 - **Titre** : Tableau n° 1 : budgétisation initiale 2022 de la mission Santé (CP, en M€)
@@ -238,7 +233,6 @@ Conformément aux dispositions du décret n° 2012-1246 du 7 novembre 2012 relat
 Pour le programme 183 – Protection maladie, le CBCM a émis un avis favorable à la programmation en relevant que le risque budgétaire, établi à 50,2 M€ en raison d’une prévision de dépenses d’AME de droit commun (1 015 M€) finalement supérieure aux crédits disponibles (964,8 M€, après mise en réserve de 43,2 M€ sur les 1 008 M€ ouverts en LFI), présentait un caractère très incertain. En effet, cette évolution serait la conséquence, d’une part, d’un retour à la croissance tendancielle du nombre de bénéficiaires observée avant la survenance de la crise sanitaire, hypothèse que le CBCM estime insuffisamment étayée. Elle repose, d’autre part, sur des hypothèses d’évolution des sous-jacents de la dépense reposant sur des données provisoires fournies par la Cnam (progression de 1,9 % des prestations hospitalières et de 6,5 % des autres soins, les dépenses de médicaments se réduisant de 1,7 %).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant du programme 204 – Prévention, sécurité sanitaire et offre de soin, le CBCM a émis un avis favorable à la programmation. S’agissant des frais de justice, ce dernier relève le risque budgétaire induit par la dynamique importante des dépenses d’indemnisation des victimes de la Dépakine (34,5 M€ versés aux victimes, dont 16,5 M€ au seul titre de 2021). Il relève aussi le risque, estimé par la DGS à 14,4 M€ pour 2022, induit par la requête des laboratoires Servier visant à obtenir le remboursement par l’État des sommes versées dans le cadre de l’indemnisation des victimes du Médiator6.
 
@@ -261,7 +255,6 @@ La méthodologie de prévision retenue par la DSS consiste, comme au titre de l�
 [^6]: 6 Ce risque avait été évalué à 32,6 M€ par la DGS au titre de l’exercice 2021. Par un jugement du tribunal administratif de Paris du 25 mars 2022, l’État a été condamné à verser 56,7 M€ aux laboratoires Servier (dont 1,6 M€ d’intérêts).
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 -pour les prestations hospitalières (585 M€ prévus au titre de l’exercice 2022, contre 514 M€ en 2021, soit +14 %), il s’agit du produit d’un effet volume par un effet prix, le premier étant obtenu par la prolongation de la croissance tendancielle du nombre de consommants entre le premier trimestre 2018 et le troisième trimestre 2019, c’est-à-dire avant la grève de codage de l’APHP, le second correspondant à la dépense moyenne par consommant observée avant la crise depuis 2016. Estimant par ailleurs que ces dépenses seraient supérieures à la garantie de financement des hôpitaux, encore à l’œuvre en 2021 au moment de la prévision, il a été considéré que cette mesure n’aurait aucune incidence sur cette dernière ; - pour les produits de santé (118 M€, contre 121 M€ en 2021, soit -2,5 %), la tendance à la baisse observée depuis fin 2017 et jusqu’à fin 2019 a été prolongée. Elle résulte d’une baisse du prix et de la consommation des antiviraux à usage systémique ; - pour les autres soins (223 M€, contre 210 M€ en 2021, soit +6 %), y compris les actes et les consultations externes, la croissance tendancielle observée entre 2014 et 2019 a été appliquée.
 
@@ -280,7 +273,6 @@ L’arrêté du 6 mai 2020 relatif à la garantie de financement des établissem
 [^7]: 7 Ordonnance n° 2020-309 du 25 mars 2020 relative à la garantie de financement des établissements de santé et aux régimes complémentaires obligatoires de Sécurité sociale. 8 Ordonnance n° 2020-1553 du 9 décembre 2020 prolongeant, rétablissant ou adaptant diverses dispositions sociales pour faire face à l'épidémie de covid 19 ; arrêté du 24 août 2022 relatif à la garantie de financement des établissements de santé pour faire face à l'épidémie de la covid 19 pour l'année 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 2020 et ayant produit leurs effets en année pleine sur les montants facturés par l’assurance maladie en 20219, base de référence pour le calcul de la prévision prévalant pour 2022. Ces éléments de calcul portent ainsi la prévision de dépenses d’AME de droit commun à 1 008 M€ (contre 985 M€ en 2021, soit +2,3 %).
 
@@ -299,7 +291,6 @@ Les crédits ouverts au titre de la mission Santé ont augmenté de façon très
 [^9]: 9 Les « mesures nouvelles » correspondent principalement à l’effet des mesures prévues au titre du volet « ressources humaines » du Ségur de la santé (+40 M€), à l’incidence en année pleine de la réduction à six mois des droits à l’assurance maladie pour les étrangers dont le titre de séjour a expiré (+45 M€) et aux économies liées aux mesures de lutte contre la fraude (-15 M€). Seule la première mesure est applicable exclusivement aux dépenses hospitalières, les autres affectant l’ensemble des trois déterminants de la dépense totale.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ###### Graphique n° 2 : de la LFI 2022 à l’exécution (CP, en Md€)
 
@@ -314,7 +305,6 @@ Le programme 183 – Protection maladie a ainsi fait l’objet d’une mise en r
 La réserve de précaution a été répartie proportionnellement entre les BOP « AME », pour 43,2 M€, et « FIVA », pour 0,3 M€. Au sein du BOP « AME », la participation de l’État au financement des soins urgents a été exemptée de mise en réserve en raison de sa nature forfaitaire, exemption compensée par un surcroît de mise en réserve sur les crédits d’AME de droit commun à hauteur de 2,8 M€. En gestion, les évolutions de la réserve de précaution ont présenté un caractère erratique. En effet, une partie de la réserve de précaution de l’AME de droit commun (22,8 M€) a été annulée par le décret d’avance n° 2022-512 du 7 avril 2022 destiné à financer le plan de résilience économique et sociale, portant le montant de la réserve à 20,7 M€. Ces crédits annulés ont toutefois été rouverts par la loi de finances rectificative du
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 16 août 2022. Après un surgel de 21 M€ portant la réserve à 64,5 M€, celle-ci a été annulée par la loi de finances rectificative du 1er décembre 2022 afin de prévenir une sous-consommation des crédits. La dernière prévision d’exécution pour 2022 s’établissait ainsi à 1 022 M€ pour l’ensemble du programme, contre 1 087 M€ programmés initialement.
 
@@ -350,7 +340,6 @@ Les crédits mis en réserve sur le programme 204 - Prévention, sécurité sani
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 #### B - Des ouvertures de crédits en cours d’année présentant des montants significatifs
 
@@ -367,7 +356,6 @@ Le programme 379 – Compensation à la Sécurité sociale du coût des dons de 
 [^10]: 10 Dont seulement 0,2 M€ en AE et CP au titre du programme 183 – Protection maladie. 11 Article 65 de la LFI pour 2022. 12 Voir amendement n° II-3543 du Gouvernement adopté en première lecture du PLF par l’Assemblée nationale et compte-rendu de la troisième séance du vendredi 12 novembre 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Aux termes de l’article 7 de la LOLF, « une mission comprend un ensemble de programmes concourant à une politique publique définie […]. Un programme regroupe les crédits destinés à mettre en œuvre une action ou un ensemble cohérent d'actions relevant d'un même ministère et auquel sont associés des objectifs précis [...] ainsi que des résultats attendus et faisant l'objet d'une évaluation. »
 
@@ -380,7 +368,6 @@ S’agissant de la compensation à la Sécurité sociale du coût des dons de va
 [^13]: 13 Selon le projet de loi de finances rectificative du 2 novembre 2022 (p. 60), 84,7 millions de doses ont été données par la France en 2021 et 2022, dont 75,5 millions au moyen de l’initiative multilatérale Covax (Covid 19 Vaccines Global Access Facility) et 9,2 millions de doses par des dons bilatéraux directs. Créée en septembre 2020, Covax vise à assurer un accès équitable à la vaccination contre la covid 19. Le programme est dirigé conjointement par l’Alliance globale pour les vaccins et l’immunisation (Gavi), l’Organisation mondiale de la santé (OMS) et la Coalition pour les innovations en matière de préparation aux épidémies (CEPI). 14 En 2021, il s’agit de 600 M€ pour les dons de vaccins et de 778 M€ au titre du reversement des recettes de la Facilité pour la relance et la résilience européenne. 15 Cf. annexe Santé au PLF pour 2023, p. 98. 16 Cf. annexe Aide publique au développement au PLF pour 2022, p. 132.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Pour ce qui concerne le reversement des recettes de la Facilité pour la relance et la résilience européenne, ces dernières correspondent à une partie des mesures annoncées dans le cadre du Ségur de la santé (volet investissement ou « Pilier 2 ») et intégrées au volet Cohésion du plan France Relance présenté en septembre 2020. Il s’agit d’une enveloppe de 6 Md€, sur cinq ans, consacrée au soutien de l’investissement dans le système de santé, financée par l’Union européenne17 et employée par les administrations de Sécurité sociale18. Or la mission budgétaire Plan de relance, qui comprend notamment le programme 364 – Cohésion, a été créée en 2021 afin d’assurer le suivi des crédits financés par l’État au titre du plan France Relance (86 Md€ sur les 100 Md€ prévus au total par le plan). Il parait donc singulier de ne pas y avoir intégré en 2022 l’action du programme 379 portant sur la compensation par l’État à la Sécurité sociale des investissements qu’elle finance au titre de ce même plan.
 
@@ -399,7 +386,6 @@ Cette budgétisation est d’autant plus surprenante qu’elle constitue une exc
 [^17]: 17 Les actions financées par l’Union européenne sont regroupées au sein d’un « Plan national de relance et de résilience » (PNRR), intégré au plan « France Relance ». Le PNNR fait ainsi l’objet d’une présentation et d’un suivi distincts répondant aux exigences de contrôle applicables aux financements européens. 18 Soutien aux projets d’investissement dans les établissements de santé (2,5 Md€) et médico-sociaux (1,5 Md€), ainsi qu’aux projets d’amélioration des outils numériques en santé (2 Md€). 19 En première lecture, le Sénat a adopté un amendement n° 153 rectifié prévoyant un gage de 20 M€ sur les crédits d’aide médicale d’État, gage levé par le Gouvernement. 20 Selon la présentation stratégique de la mission Santé, celle-ci « porte les crédits du budget de l’État destinés à l’élaboration et à la conduite d’une politique globale de santé mettant l’accent sur la prévention, poursuivant l’objectif d’assurer la sécurité sanitaire et organisant une offre de soins de qualité adaptée pour nos concitoyens et dans tous les territoires ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les crédits ouverts en LFR n’ont été exécutés qu’à hauteur de 4,3 M€, versés au GIE Sésam-Vitale au titre des développements informatiques et du déploiement d’ApCV, sous-consommation interrogeant de surcroît la fiabilité de l’évaluation initiale du besoin. Le programme 378 n’a fait l’objet d’aucune demande de report en 2023 des crédits non consommés en 2022.
 
@@ -412,7 +398,6 @@ La surconsommation du programme 204 à hauteur de 180 M€ en CP s’explique pr
 [^21]: 21 Pour que l'application ApCV soit activée et puisse être utilisée ultérieurement chez un professionnel de santé, la concordance entre la prise de vue du visage de l’assuré, faite au moyen de son terminal mobile, et la photographie figurant sur son justificatif d'identité est vérifiée au moyen d’un procédé automatisé puis confirmée par un contrôle humain. 22 Cette carte, dont l’intérêt est débattu, fait actuellement l’objet d’une mission confiée aux inspections générales des finances et des affaires sociales.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Le fonds de concours créé pour les achats de crise
 
@@ -427,7 +412,6 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 [^23]: 23 Il s’agit d’un acte de gestion budgétaire, avalisé par l’arrêté du 27 mars 2020 qui constate le premier versement. 24 Convention relative à certaines modalités de gestion et règles applicables au fonds de concours signée le 14 septembre 2020 entre la DGS et Santé publique France.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t138 pages=24 -->
 - **Titre** : Tableau n° 4 : des crédits initiaux 2022 aux crédits consommés (en M€)
@@ -461,7 +445,6 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 #### G - Une sous-exécution des crédits, anticipée par des annulations en LFR
 
@@ -492,7 +475,6 @@ Concernant le programme 183 – Protection maladie, la prévision des dépenses 
 S’agissant du programme 204, à la budgétisation initiale se sont ajoutés 82,4 M€ de reports de crédits non consommés en 2021, hors fonds de concours. Ils correspondent principalement aux crédits d’investissement consacrés à l’agence de santé de Wallis-et-Futuna (43,5 M€), à ceux ouverts par la loi de finances rectificative de la fin de gestion 2021 pour couvrir le coût du contentieux avec le laboratoire Servier (33,7 M€), et aux crédits destinés au programme Phare visant à améliorer la performance des achats des établissements hospitaliers (3,5 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le programme a par ailleurs fait l’objet de divers transferts dont le solde s’établit à 1,5 M€. En particulier, deux transferts de 0,7 M€ chacun, en provenance des programmes 150 « Formations supérieures et recherches universitaires » et 209 « Solidarité avec les pays en développement », destinés au financement de l’académie de la santé de l’OMS ont été réalisés au profit du programme 204, porteur du projet.
 
@@ -525,7 +507,6 @@ Alors que sa clôture était initialement programmée pour le 31 décembre 2020,
 [^25]: 25 La LFR 2 a annulé par ailleurs la réserve de précaution (7 M€) et les crédits correspondant à la dernière part de la SCSP annuelle de l’Inca (7,8 M€), que la DGS n’a pas jugé utile de verser à l’opérateur compte tenu de son niveau élevé de trésorerie (cf. 1.3.3).
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 ### III - L’évolution de la dépense et de ses composantes : à champ constant, un retour progressif à la trajectoire pré-crise
 
@@ -540,7 +521,6 @@ Les dépenses de la mission Santé se sont élevées en 2022 à 2,8 Md€, soit 
 Au 31 décembre 2022, le fonds de concours Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins est doté de 1 140 M€ en AE et en CP après la mise à disposition, en 2022, de 160 M€ de crédits non programmés (contre 280 en 2021 et 700 M€ en 2020). Le ministère chargé de la santé a rendu compte de la gestion du fonds à Santé Publique France par un rapport de fin de gestion en date du 18 janvier 2023. Au titre de l’année 2022, ce sont ainsi 158 M€ en AE et 159 M€ en CP qui ont été consommés, soit une réduction de 43 % en AE et 44 % en CP par rapport à l’exécution 2021 (279 M€ et 284 M€ respectivement).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : évolution des dépenses du fonds de concours (en M€)
 
@@ -569,7 +549,6 @@ Par ailleurs, l’exécution du marché conclu avec le groupe la Poste pour la d
 Plus marginalement, les dépenses réalisées au titre du fonds de concours comprennent notamment, comme lors des deux exercices précédents, les dotations exceptionnelles versées aux agences de santé de Wallis-et-Futuna (6,2 M€) et de Saint-Pierre-et-Miquelon (0,2 M€) pour leur permettre de supporter les surcoûts induits pas la crise sanitaire26.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### Graphique n° 5 : répartition des dépenses du fonds de concours en 2022
 
@@ -604,7 +583,6 @@ Si le montant des dépenses réalisées au titre du fonds de concours a signific
 [^26]: 26 Ces dépenses couvrent essentiellement le coût de l’hébergement imposé à tout passager souhaitant se rendre sur ce territoire (sas hôtelier en Nouvelle-Calédonie avant le départ et à l’arrivée à Wallis-et-Futuna). 27 Cour des comptes, Les dépenses publiques pendant la crise et le bilan opérationnel de leur utilisation, juillet 2021, La Documentation française, disponible sur www.ccomptes.fr. 28 L’avenant n° 5 du 17 mars 2022 à la convention initiale conclue en septembre 2020 entre Santé publique France et le ministère des solidarités et de la santé prévoyait une nouvelle dotation de 160 M€ et un achèvement de la convention le 31 décembre 2022. L’avenant n° 6 signé le 27 décembre 2022 prévoit une dotation supplémentaire de 40 M€ (à ce stade, l’arrêté d’ouverture de ces crédits n’a pas encore été publié) et un reversement des crédits non utilisés à Santé publique France au plus tard le 31 décembre 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Les dépenses imputées sur le fonds de concours dédié aux actions innovantes s’accroissent mais restent peu significatives
 
@@ -619,7 +597,6 @@ Hors dépenses imputées sur les fonds de concours et sur les programmes 378 et 
 [^29]: 29 Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission Santé, juillet 2022, page 29, disponible sur www.ccomptes.fr. 30 Elles consistent notamment en des dépenses d’actions juridiques et contentieuses, en subventions à des organismes contrôlés par l’État (hors SCSP), et en certains marchés.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t151 pages=31 -->
 - **Titre** : Tableau n° 7 : répartition par type des dépenses de la mission Santé réalisées en 2022 (en M€, et en pourcentage du total), hors fonds de concours et hors P. 378 et P. 379
@@ -660,7 +637,6 @@ En 2022, les dépenses hors fonds de concours du programme 204 ont connu un accr
 En tout état de cause, cette dotation exceptionnelle de 45 M€ avait été intégralement programmée, en AE et en CP, au titre de l’exercice 2021, alors qu’il était admis qu’elle ne pourrait être intégralement consommée sur ce seul exercice, en contradiction avec le principe d’annualité budgétaire. Après les engagements très réduits réalisés en 2021 (1,5 M€)31, l’absence d’exécution de ces crédits en 2022 ainsi que les interrogations entourant encore la nature et le coût des opérations à réaliser renforcent la crainte d’une succession prolongée de reports d’AE32. Comme la Cour l’avait déjà souligné au titre de l’exercice 2021, il importe donc que le rythme d’engagement de cette dotation soit accéléré.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t240 pages=32 -->
 - **Titre** : Tableau n° 9 : évolution des dépenses d’intervention du programme 204 (en M€), hors dépenses imputées sur les fonds de concours
@@ -694,7 +670,6 @@ En tout état de cause, cette dotation exceptionnelle de 45 M€ avait été int
 [^31]: 31 Au 31 décembre 2022, cette dotation n’avait été consommée qu’à hauteur de moins de la moitié par l’agence (0,6 M€), essentiellement pour l’acquisition d’équipements biomédicaux et techniques. 32 Si les conclusions d’une étude de faisabilité, dressant les grandes lignes du projet d’investissement, et la notification d’un marché d’assistance à maîtrise d’ouvrage sont intervenues à la fin de l’année 2022, des choix importants relatifs à la nature de certains travaux et conditionnant le montant des investissements à consentir restent encore en suspens.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 <!-- tableau id=p033-t151 pages=33 -->
 - **Titre** : Tableau n° 11 : évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 (en M€)
@@ -730,7 +705,6 @@ L’accroissement de 20 M€ des dépenses du programme 183 tient exclusivement 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Selon la facturation établie par l’assurance maladie au titre de 2022, la dépense totale réalisée au titre de l’AME de droit commun s’établit à 967,9 M€, légèrement en-deçà des prévisions formulées dans le cadre du PLF 2022 (1 008 M€ programmés, soit -4 %).
 
@@ -767,7 +741,6 @@ Quant à l’évolution des dépenses facturées par la Cnam, elle s’établit 
 [^33]: 33 L’incidence financière de cette mesure ne pourra être connue qu’à l’issue des analyses réalisées par l’ATIH sur la base des données comptables définitivement arrêtées en mars 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 En tout état de cause, dès lors qu’ils sont connus, ces facteurs explicatifs gagneraient à être développés dans le projet annuel de performance à l’appui de la nouvelle prévision, ce qui n’est pas le cas dans le PLF 2023 contrairement à ce que recommandait la Cour au titre de l’exercice précédent.
 
@@ -780,7 +753,6 @@ La créance de l’État à l’égard de l’assurance maladie, qui s’établi
 [^34]: 34 Ex. : condition de séjour irrégulier de trois mois pour bénéficier de l’AME (entrée en vigueur au 1er janvier 2020), obligation de dépôt physique de la primo-demande à la Cpam (mesure suspendue en janvier et février 2022 du fait d’une nouvelle vague de contaminations), vérification du statut irrégulier des demandeurs de l’AME et des bénéficiaires de soins urgents au moyen de la base Visabio (entrée en vigueur au second semestre 2020).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t151 pages=36 -->
 - **Titre** : Tableau n° 15 : évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
@@ -811,7 +783,6 @@ Près de la moitié de ces restes à payer concernent le remboursement du prêt 
 Une part plus réduite, mais néanmoins significative, de restes à payer porte sur le développement des systèmes d’information en santé (6,7 M€), incluant les crédits délégués à la direction du numérique des ministères sociaux (4,5 M€), ainsi que sur le financement de la construction de l’académie de l’organisation mondiale de la santé (OMS) à Lyon et de la formation qui y sera dispensée (6,7 M€ au total).
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 Enfin, les autres restes à payer s’élèvent à 7,2 M€, comprenant notamment le financement du programme Phare, visant à optimiser la politique des achats des établissements de santé (2,9 M€), et divers des engagements pluriannuels contractés par la DGS et la DGOS auprès d’établissements publics et de bureaux d’études et de conseil.
 
@@ -843,7 +814,6 @@ Les dépenses de l’agence de santé de Wallis-et-Futuna, celles liées à l’
 S’agissant de l’agence de Wallis-et-Futuna, touchée par l’irruption du virus sur l’île, l’identification d’une tendance reste malaisée compte tenu du caractère une nouvelle fois atypique de l’année écoulée. Les nouveaux surcoûts auxquels a dû faire face l’agence de santé (6,2 M€, contre 4,3 M€ en 2021) ont été financés au moyen de délégations de gestion sur le fonds de concours Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins. Au-delà de ces dépenses exceptionnelles, aucun redéploiement en gestion n’a été nécessaire pour financer l’agence de santé. La pérennité de cette stabilisation n’est cependant pas encore garantie. En effet, si l’accroissement important du nombre d’évacuations sanitaires (680, contre 397 en 2021) semble correspondre à un effet de rattrapage suite à la réouverture du territoire35 et que le poids de ces évacuations dans les dépenses totales reste stable (35 %), la DGOS souligne l’effet combiné du vieillissement de la population et de la prise en charge plus fréquente de patients affectés de pathologies lourdes, qui engendrent des coûts élevés d’hospitalisation et de rééducation en centre de soins de suite et de réadaptation, pouvant induire à terme un accroissement du coût des soins et des besoins en évacuations.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’indemnisation des victimes de la Dépakine par l’Oniam s’est accrue de nouveau en 2022, passant de 29,5 M€ à 41,5 M€. Cependant, l’impact financier des contentieux opposant l’État à Sanofi en matière d’indemnisation des victimes demeure une source d’incertitude. Par ailleurs, si aucune demande n’est parvenue en 2022 à l’Oniam au titre de sa nouvelle mission d’indemnisation des conséquences dommageables d’une vaccination contre la covid 19, un risque pèse toutefois en la matière sur les exercices futurs, dans une mesure indéterminée.
 
@@ -856,7 +826,6 @@ Lecture : le chiffre 2023 correspond à la dépense prévue au PLF 2023. Source 
 [^35]: 35 Avant la survenance de la crise sanitaire, le nombre annuel d’évacuations sanitaires s’était stabilisé autour de 800 (794 en 2019, 810 en 2018).
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -895,7 +864,6 @@ Pour autant, ces dépenses n’atteignent pas le niveau initialement prévu. En 
 [^36]: 36 Dans un référé du 8 octobre 2013, la Cour des comptes avait recommandé la désignation d’un ministère « chef de file » parmi les cinq ministères qui exercent la cotutelle.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t199 pages=42 -->
 - **Titre** : Tableau n° 17 : évolution des dépenses de l’Inca (en M€)
@@ -974,7 +942,6 @@ Dépense budgétaire
 Source : Chorus, PAP, RAP
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Tableau n° 19 : montant des changements de périmètre de la mission (en CP, en M€)
 
@@ -1023,7 +990,6 @@ AUTRES ÉLÉMENTS D’ANALYSE BUDGÉTAIRE
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t138 pages=46 -->
 - **Titre** : Tableau n° 21 :  dépenses fiscales du programme 183 depuis 2012 (en M€)
@@ -1060,7 +1026,6 @@ Les travaux conduits dans le cadre des conférences fiscales ont conduit à la s
 De même la disposition relative à l’exonération d'IR, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines, critiquée dans le rapport du comité d’évaluation des dépenses fiscales et niches sociales de 2011, mérite toujours d’être examinée, compte tenu du nombre de mesures de divers ordres consenties pour permettre la permanence des soins. En conséquence, une évaluation de ces mesures doit être conduite, afin d’estimer leur pertinence et d’en tirer les conséquences.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 En définitive, la recommandation formulée par la Cour et visant à procéder à la revue des dépenses fiscales de la mission Santé n’a donc pas été suffisamment mise en œuvre.
 
@@ -1108,7 +1073,6 @@ S’agissant du programme 204 – Prévention, sécurité sanitaire et offre de 
 Il apparait toutefois que les responsables de programme de la mission Santé n’ont été que très marginalement associés à ces évaluations, pour la réalisation desquelles, de surcroit, aucune méthodologie précise d’identification et de cotation des actions pouvant présenter une incidence environnementale n’a été mise à leur disposition. De ce fait, ces acteurs peinent à se saisir de ces résultats pour en tirer des conséquences opérationnelles en matière de gestion budgétaire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1125,7 +1089,6 @@ La Cour formule les recommandations suivantes :
 Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB ................................................................................................ 52 Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021 . 53
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

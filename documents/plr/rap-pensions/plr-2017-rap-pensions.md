@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pensions
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PENSIONS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -149,7 +146,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -170,7 +166,6 @@ Le programme 742, « Ouvriers des établissements industriels de l’État », r
 Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2017, la dépense du programme représentait 3,3 % de la dépense totale du CAS « Pensions ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ### Graphique : Répartition entre programmes des dépenses du CAS « Pensions » en 2017 (M€)
 
@@ -195,7 +190,6 @@ Si, en 2017, le rythme de progression des dépenses de pension de +1,2 % demeure
 - une réaugmentation des flux de départs annuels en pension liée à la fin de la montée en charge de l’augmentation de la durée d’âge, avec le départ en 2017 et les années suivantes des affiliés qui avaient retardé leur départ du fait de l’évolution des règles de liquidation des retraites (âge et durée).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 11 -->
 
 ### Graphique : Répartition entre programmes des recettes du CAS « Pensions » en 2017 (M€)
 
@@ -224,7 +218,6 @@ Le programme 741 comporte, en dépenses :
 - les dépenses de compensation démographique prévues par la loi n° 74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoire ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 - depuis 2011, une dépense de remboursement à la CNRACL des dépenses de pensions et de compensations démographiques relatives aux agents de l’État transférés aux collectivités locales et ayant opté pour le statut de fonctionnaire territorial, prévue par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, dans le cadre d’un dispositif de neutralisation financière de l’acte II de la décentralisation ;
 
@@ -251,7 +244,6 @@ Le programme 742 comporte, en dépenses, en vertu du décret n° 2004-1056 du 5 
 - d’autres dépenses spécifiques, comprenant des dépenses d’affiliation rétroactive de titulaires sans droit, des charges financières et des charges techniques.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 13 -->
 
 En 2017, les recettes de cotisations salariales et de contributions des employeurs couvrent 21,7 % de la dépense du programme. S’y ajoutent une contribution du ministère de la Défense pour le financement des RATOCEM, des recettes de compensation démographique (prévues par la loi n° 74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoire) ainsi que des produits financiers, techniques et exceptionnels.
 
@@ -274,7 +266,6 @@ En 2017, les pensions militaires d’invalidité et les retraites du combattant 
 [^3]: 3 Respectivement, dans l'ordre du paragraphe précédent, le programme 198 « Régimes sociaux et de retraite des transports terrestres », le programme 195 « Régime de retraite des mines, de la SEITA et divers », le programme 129 « Coordination du travail gouvernemental », le programme 216 « Conduite et pilotage des politiques de l'intérieur », le programme 161 « Sécurité civile » et, pour les 3 dernières dépenses citées, le programme 169 « Reconnaissance et réparation en faveur du monde combattant ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 La progression tendancielle des dépenses du CAS « Pensions » a nécessité jusqu’en 2014 un réajustement fréquent des recettes, et donc des taux de contribution employeur.
 
@@ -295,7 +286,6 @@ Les dépenses du CAS « Pensions » ont progressé fortement jusqu’en 2013 : e
 Concernant le programme 741, les dépenses de pensions des fonctionnaires civils et militaires de l’État augmentent en moyenne au rythme de 4,1 % par an depuis 1990, soutenu principalement par celui de la pension moyenne (+2,4 % par an). Cette progression des pensions moyennes est notamment due à la revalorisation des pensions et à l’amélioration de la pension moyenne des nouveaux pensionnés qui traduit une hausse régulière de l’indice retenu pour la liquidation des pensions. La croissance des effectifs de pensionnés est en comparaison moins dynamique (+1,7 % par an). Après avoir accéléré entre 1990 et 2004, la croissance de cette population s’est stabilisée autour de +2 % par an puis a nettement ralenti depuis 2012, avec des volumes de départs en retraite atténués par la réforme des retraites de 2010. De fait, après avoir connu une phase d’accélération au début des années 2000, la croissance de la dépense de pension s’est significativement modérée depuis 2012.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 15 -->
 
 Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d'augmentation des dépenses, les taux de contributions ont nettement progressé depuis la création du CAS « Pensions ». Les taux civils ont progressé en effet de 3,05 points de pourcentage par an en moyenne entre 2006 et 2014 et les taux militaires de 3,26 points. Ils n’ont plus évolué depuis 2014.
 
@@ -332,7 +322,6 @@ Outre la subvention, la participation de l’État au financement des dépenses 
 4A noter que 28,1 % des recettes de contribution patronale proviennent d’autres employeurs : établissements publics et entreprises du secteur de la défense.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 <!-- tableau id=p016-t131 pages=16 -->
 - **Titre** : Tableau : Taux de la contribution employeur au FSPOEIE (en %)
@@ -347,7 +336,6 @@ Outre la subvention, la participation de l’État au financement des dépenses 
 Concernant le programme 743, la spécificité de ses dépenses (pensions et allocations non soumises à cotisation) entraîne mécaniquement un ajustement des recettes provenant du budget général.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 17 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -382,7 +370,6 @@ L’équilibre du CAS « Pensions » correspond à un solde cumulé toujours pos
 Le solde cumulé du compte s’élève à 5,1 Md€ à fin 2017, après 3,2 Md€ constaté en fin d’exercice 2016. Le montant correspondant au niveau du solde cumulé ne se traduit pas par une immobilisation de trésorerie sur un compte de l’État (pas d’effet « cagnotte ») et ne peut pas non plus être utilisé pour financer d’autres types de dépenses, dans la mesure où il n’ouvre pas droit à la consommation de crédits budgétaires supplémentaires mais permet seulement d’assurer à chaque instant que toutes les dépenses du CAS Pensions auront été financées par des recettes préalables en lien direct avec la dépense, comme requis par la LOLF (l’objet du CAS Pensions étant de retracer exclusivement les dépenses et les recettes concourant au financement du régime de retraite de la fonction publique d’État et assimilés).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 Son niveau est actuellement situé au-dessus du seuil minimal mentionné dans les recommandations de la Cour des comptes et du Parlement. Ce niveau élevé ne pose pas de difficulté budgétaire ; il n’apparaît donc pas souhaitable de réduire le niveau des taux de contribution au CAS Pensions, en budgétisation ou en cours d’année, dans la mesure où la dynamique spontanée des dépenses de pension fera décroître mécaniquement le niveau du solde cumulé du CAS Pensions à un niveau plus proche du seuil minimal de 1 Md€ à partir de 2020.
 
@@ -395,7 +382,6 @@ Son niveau est actuellement situé au-dessus du seuil minimal mentionné dans le
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 19 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -480,7 +466,6 @@ Son niveau est actuellement situé au-dessus du seuil minimal mentionné dans le
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 21 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1
 
@@ -493,7 +478,6 @@ L’exécution des recettes, à 55 875,69 M€, a été inférieure de 187,41 M�
 Ces lignes correspondent à la cotisation salariale (ou retenue pour pension) versée par l’ensemble des fonctionnaires civils, hors ceux employés par Orange SA et La Poste, calculée sur le traitement indiciaire brut et les primes ouvrant droit à pension.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 En 2017, le taux de cotisation salariale applicable a été de 10,29 %, après 9,94 % en 2016, soit une augmentation de +0,35 point. Deux relèvements de taux se sont additionnés en 2017 : l’augmentation annuelle de +0,27 point prévue par la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites pour la convergence sur le taux de droit commun (+0,27 point au titre de 2017, en application du décret n° 2010-1749 du 30 décembre 2010 portant relèvement du taux de cotisation des fonctionnaires, des militaires et des ouvriers des établissements industriels de l’État), et l’augmentation prévue par le décret n° 2014-1531 du 17 décembre 2014 pris dans le cadre de la réforme des retraites de 2014 (+0,08 point). La convergence progressive vers le taux applicable aux salariés du régime général pour leur rémunération sous le plafond de la sécurité sociale se poursuivra jusqu’en 2020, date à laquelle le taux de cotisation salariale des fonctionnaires atteindra 11,10 %5.
 
@@ -532,7 +516,6 @@ Les sources d’écarts entre les assiettes soumises à cotisations et contribut
 5A compter de 2019, le taux applicable aux salariés du régime général sera pour sa part de 11,31 %, le taux de cotisation salariale Agirc-Arrco applicable sous le plafond de la sécurité sociale ayant été augmenté par les accords de 2013 (+0,10 point), de 2015 (+0,08 point) et de 2017 (+0,03 point).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 23 -->
 
 #### Cotisations salariales des agents et contributions employeur d’Orange SA (lignes 6+26)
 
@@ -575,7 +558,6 @@ Les transferts de cotisations et contributions des fonctionnaires ayant intégr�
 Ces versements en provenance de la CNRACL s'élèvent à 568,25 M€ en 2017. Ils ont été supérieurs de 11,25 M€ aux prévisions budgétaires en raison d'un écart de 6M€ entre le montant final de l’acompte pour l’année 2017 (fixé par l’arrêté du 23 décembre 2016, NOR : ECFB1635737A) et son estimation réalisée lors de la préparation de la loi de finances 2017 et de 5,25 M€ sur la régularisation du montant dû au titre de l’exercice 2016 (l’arrêté du 21 décembre 2017, NOR : CPAB1732783A).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 #### Versements du Fonds de solidarité vieillesse (lignes 63 et 64)
 
@@ -604,7 +586,6 @@ La contribution employeur est assise sur les mêmes éléments que la cotisation
 En 2017, la masse des cotisations salariales et contributions patronales s’est élevée à 413,6 M€ contre 411,6 M€ prévus en LFI.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 25 -->
 
 #### Contribution au FSPOEIE (ligne 72)
 
@@ -639,7 +620,6 @@ Les lignes 81 et 82 correspondent à la sous-action 1 de l’action 1 (retraite 
 Le programme du budget général qui finance ces actions est le programme n°169 « Reconnaissance et réparation en faveur du monde combattant » de la mission « Anciens combattants, mémoire et liens avec la Nation ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 Les versements de ce programme sont comptabilisés sur les lignes de recettes 81, 87 et 91. Les autres recettes (indus de pension) sont inscrites sur les lignes 82 et 88.
 
@@ -682,7 +662,6 @@ Les opérations de recette constatées par la Caisse des dépôts et consignatio
 En exécution, le montant des recettes est inférieur de 1,57 M€ à la prévision LFI, en phase avec l'évolution des dépenses concernées et la volonté d'ajustement à la baisse du solde comptable cumulé du programme 743, par une réduction de la subvention versée à la CDC.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 27 -->
 
 #### Ligne 94 et 98
 
@@ -695,7 +674,6 @@ Les versements de ce programme et les opérations de recettes constatées par l�
 En exécution, le montant des recettes est inférieure à la prévision LFI mais conforme à l'évolution des dépenses.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -724,7 +702,6 @@ En exécution, le montant des recettes est inférieure à la prévision LFI mais
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Pensions Mission 29 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -754,7 +731,6 @@ En exécution, le montant des recettes est inférieure à la prévision LFI mais
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -778,7 +754,6 @@ En exécution, le montant des recettes est inférieure à la prévision LFI mais
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 741 -->
 
 # Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
@@ -794,7 +769,6 @@ En exécution, le montant des recettes est inférieure à la prévision LFI mais
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -826,7 +800,6 @@ La maîtrise des coûts de gestion du régime des pensions civiles et militaires
 Concernant l’optimisation de la prévision, la performance est évaluée au regard de l’écart entre la prévision et l’exécution des dépenses de pensions civiles et militaires de retraite et d’allocations temporaires d’invalidité, avec et sans prise en compte de la revalorisation. L’écart total observé en 2017 s’établit à 0,16 %. Hors effets comportementaux de départ et de revalorisation, l’écart entre la dépense prévue et exécutée est de 0,19 %.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires RAPPORT ANNUEL DE PERFORMANCES Programme n° 741 d'invalidité 33 -->
 
 ### Voies d’amélioration de la stratégie du programme
 
@@ -859,7 +832,6 @@ L'extension de ce parcours usagers rénové est appuyé par un dispositif de com
 ### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -904,7 +876,6 @@ Commentaires techniques
 L’indicateur de coût de gestion des PCMR rapporte le coût global de gestion du régime des PCMR au montant des pensions payées.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 35 -->
 
 Les données de coût du numérateur sont identiques aux montants retenus pour l’indicateur 1.1 « coût de gestion d’un ressortissant du régime des PCMR ». Les données relatives aux montants des PCMR payés par les CGR (y compris la direction spécialisée des finances publiques pour l’étranger) prennent en compte toutes les dépenses de pensions payées (pensions d’ayant droit et pensions d’ayant cause). Les soldes de réserve des officiers généraux de seconde section et les pensions « cristallisées » sont également intégrées dans le champ de la dépense.
 
@@ -943,7 +914,6 @@ Source des données : DGFIP – service des retraites de l’État
 Les dépenses de pensions du programme 741 (pensions civiles et militaires de retraite et allocations temporaires d’invalidité) ont été inférieures aux montants votés en LFI. Elles se sont élevées à 52 765 M€ contre 52 852 M€ votées en LFI, soit un écart de -87 M€ (-0,2 %). Cette sous-exécution des dépenses concerne en premier lieu les dépenses de pensions civiles (-50 M€) et dans une moindre mesure les dépenses de pensions militaires (-36 M€). Elle s’explique principalement par une sous-estimation des sorties de pensions en 2016, induisant une reconduction de dépenses trop importante. Les dépenses d'ATI ont été correctement anticipées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 L’évolution de cet indicateur peut s’analyser au regard de trois indicateurs de contexte apportant des informations complémentaires et permettant de mesurer les effets des réformes des retraites du 21 août 2003 et du 9 novembre 2010 sur les comportements des agents publics et, notamment, d’apprécier comment évolue l’arbitrage entre âge de départ et montant de la retraite :
 
@@ -988,7 +958,6 @@ L’âge moyen de départ à la retraite des cadres civils progresse de plus de 
 Un élargissement du dispositif de retraite anticipée pour carrière longue est intervenu en 2012. En conséquence les départs anticipés pour carrière longue continuent à augmenter : 9 600 départs en 2017 contre 8 600 en 2016. Comme l'âge moyen de retraite hors carrière longue pour les sédentaires est de 61 ans 9 mois en 2017 alors que pour les carrières longues, il est de 60 ans 6 mois, cela ralentit la progression de l’âge moyen de départ à la retraite.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 37 -->
 
 #### Militaires
 
@@ -1044,7 +1013,6 @@ Source des données : DGFiP – service des retraites de l'État, base de flux a
 Pour les fonctionnaires civils, la durée moyenne de services et bonifications retenus progresse de plus 2 mois et atteint 148,2 trimestres. La durée de services et bonifications retenus pour les hommes progresse de plus de 2 mois, cette évolution doit être mise en regard de l’évolution de la durée d’assurance tous régimes, qui progresse de 1 trimestre sur le même périmètre.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 L’évolution de la durée moyenne de services et bonifications retenus pour la catégorie active (+1 trimestre en 2017) est, depuis 2013, légèrement supérieure à l’évolution de la durée moyenne de services et bonifications retenus pour la catégorie sédentaire (+2 mois en 2017).
 
@@ -1087,7 +1055,6 @@ L’article 51 de la loi portant réforme des retraites d’août 2003 a introdu
 Ces deux dispositifs sont une incitation significative dans arbitrage entre l'âge de départ à la retraite et le taux de liquidation de la pension. La surcote encourage la poursuite d’activité des personnes ayant des carrières déjà complètes alors que la décote incite les personnes avec des carrières courtes à reporter leur départ.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 39 -->
 
 <!-- tableau id=p039-t132 pages=39 -->
 - **Titre** : Montants mensuels moyens de la décote et de la surcote pour les agents civils concernés (en euros)
@@ -1111,7 +1078,6 @@ En 2017, 8 400 pensions civiles, soit 14 % de l'ensemble, étaient concernées p
 En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit 16 400 pensions. Cette proportion était de 30 % en 2016 et 31 % en 2014 et 2015. Le montant moyen de la surcote est sur une tendance décroissante pour s'établir en moyenne à 271,22 € par mois en 2017.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1154,7 +1120,6 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 41 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1189,7 +1154,6 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p042-t237 pages=42 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1212,7 +1176,6 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 (*) y.c. FDC et ADP
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 43 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1233,7 +1196,6 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1274,7 +1236,6 @@ Par arrêté du 27 mars 2017 (NOR : ECFB1703050A), le programme 741 a bénéfici
 Le montant des reports de crédits est identique en autorisations d’engagement et crédits de paiement et s’élève à 1 300 031 750 € (dont titre 2 : 1 297 692 380 €).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 45 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1298,7 +1259,6 @@ Les prestations sociales correspondent aux dépenses de pensions des fonctionnai
 Les AE et CP sont détaillés selon la catégorie budgétaire des dépenses : cotisations et contributions sociales, prestations sociales et allocations diverses, dépenses de fonctionnement et dépenses d'intervention.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1334,7 +1294,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1377,7 +1336,6 @@ Les dépenses de l'action comprennent pour l'essentiel les pensions civiles ; el
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L’écart entre l’exécution et la prévision de la LFI 2017 s’explique par les éléments suivants :
 
@@ -1404,7 +1362,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) pour le personnel c
 Les autres dépenses (remboursements de cotisations et contributions acquittées à tort) s’élèvent à 4,4 M€. Elles sont très proches du montant inscrit en LFI (4,5 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 49 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1444,7 +1401,6 @@ Les dépenses de l'action comprennent pour l'essentiel les pensions militaires, 
 Les dépenses de pensions militaires en 2017 (9 611 M€) sont inférieures de 37 M€ au montant prévu en LFI.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p050-t114 pages=50 -->
 | En M€ | LFI 2017 | RAP 2017 | Écart entre le RAP et la LFI 2017 |
@@ -1488,7 +1444,6 @@ Les dépenses de compensation démographique pour le personnel militaire (132 M�
 Les dépenses relatives aux affiliations rétroactives (AFR) pour le personnel militaire (229 M€) sont en sur-exécution de 20 M€ par rapport à la LFI. L’écart provient pour 22 M€ du versement forfaitaire annuel au régime général de l’assurance vieillesse (CNAVTS) pour les militaires ayant quitté l’armée en 2016 sans droits à pension de retraite. Concernant l’affiliation rétroactive des militaires à l’Ircantec (régime complémentaire), le montant des dépenses payées est inférieur de 2 M€ par rapport à la prévision LFI.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 51 -->
 
 Les autres dépenses exécutées sur le titre 2 s’élèvent à 65 K€ et correspondent à des remboursements de cotisations et contributions acquittées à tort.
 
@@ -1532,7 +1487,6 @@ Les dépenses exécutées sur ce titre correspondent aux intérêts moratoires e
 Les crédits ont été prévus au titre des intérêts moratoires et frais de justice à payer suite à des décisions de justice défavorables à l’État. Aucune dépense n'a eu lieu à ce titre en 2017 en l'absence de condamnation.
 
 <!-- p. 53 -->
-<!-- entete-page: PROGRAMME 742 -->
 
 # Ouvriers des établissements industriels de l'État
 
@@ -1548,7 +1502,6 @@ Les crédits ont été prévus au titre des intérêts moratoires et frais de ju
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1581,7 +1534,6 @@ Les cotisations ont été supérieures d'environ 4 M€ en 2017 à la prévision
 Les recettes des compensations démographiques, qui ne sont connues qu’en fin d’année, se sont avérées moins élevées qu’en prévision LFI (-13 M€). En revanche, les « recettes diverses » et « autres financements » avaient été légèrement surestimés dans le PAP 2017 (écart de 0,5 M€) en raison, principalement, des transferts de cotisations vieillesse de la Sécurité sociale et de l’IRCANTEC, suite à la validation des services auxiliaires des agents affiliés au fonds, qui ont été moins importants que prévus.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 Ouvriers des établissements industriels de l'État RAPPORT ANNUEL DE PERFORMANCES Programme n° 742 55 -->
 
 La section 2 du CAS Pensions, qui correspond au périmètre du programme n° 742, présente donc un résultat négatif de 51 M€ au titre de l’exercice 2017.
 
@@ -1604,7 +1556,6 @@ La performance du programme met en évidence globalement une amélioration des i
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1643,7 +1594,6 @@ Commentaires techniques
 Source des données : Caisse des dépôts et consignations (CDC) Mode de calcul : La rémunération de la CDC au titre de sa gestion correspond à la valorisation des moyens humains et matériels (y compris investissements informatiques) mis en œuvre pendant l’année de référence. La maîtrise de cette dépense, sur la durée, est recherchée. Cette dépense est pour partie corrélée aux volumétries à traiter mais recouvre également les dépenses d’investissements, notamment informatiques. Elle intègre aussi des paramètres exogènes (taux d’inflation, taux de cotisation du personnel, revalorisation du point fonction publique au 1er juillet 2016 et au 1 er février 2017 et impact sur les charges employeur de l’accord relatif à la modernisation des parcours professionnels, des carrières et des rémunérations). L’indicateur est établi en droit constaté.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 57 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1682,7 +1632,6 @@ Le taux de récupération des indus et trop-versés 2017, à 87,8 %, augmente pa
 En 2017, 8 créances ont été abandonnées pour les motifs récurrents d’insolvabilité des débiteurs ou de maîtrise des coûts au regard du montant de la créance. Deux dossiers ont fait l’objet d’un effacement des dettes suite à procédure de surendettement (abandon 54,7k€). La prévision retient un taux de 90 % en raison de l’existence de certaines créances dont le recouvrement s’annonce compromis en raison de l’insolvabilité de certains pensionnés auxquels est demandé un remboursement des trop-perçus des pensions versées sous avance. Le niveau des créances abandonnées reste en revanche très incertain.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Il convient de souligner que l’ancien indicateur 2.2 « taux de recouvrement des cotisations » n’est plus présenté à compter de l’exercice 2015, en adéquation avec l’analyse de la Cour des comptes sur l’exécution du budget 2013. En effet, les résultats observables depuis plusieurs années ont révélé les limites de cet indicateur, devenu peu pertinent. Les résultats obtenus sont de 100 % depuis de nombreuses années signifiant qu’il existe une adéquation parfaite entre les cotisations déclarées et perçues pour ce programme, en raison de mécanismes automatisés bien en place chez les employeurs.
 
@@ -1713,7 +1662,6 @@ La prévision actualisée de l’écart entre la prévision de dépenses de pens
 L’actualisation des dépenses de prestations versées aux ouvriers de l’État suit principalement l’effet des évolutions d’hypothèses relatives à la revalorisation des pensions et dans une moindre mesure, d’un nombre de départs à la retraite de droit direct supérieur à la prévision.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1760,7 +1708,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1799,7 +1746,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 61 -->
 
 <!-- tableau id=p061-t237 pages=61 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1820,7 +1766,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 (*) y.c. FDC et ADP
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1841,7 +1786,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1891,7 +1835,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p064-t161 pages=64 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1926,7 +1869,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1967,7 +1909,6 @@ Le titre 2 de cette action regroupe les prestations diverses et les allocations 
 L’exécuté 2017 comptabilise des dépenses inférieures de 1,6 M€ à la LFI en raison, notamment, d’un écart sur les transferts de cotisations au régime général de la Sécurité et à l'Ircantec pour les ouvriers de l’État qui, ayant quitté le régime spécial sans droit à pension, doivent être rétablis dans leurs droits auprès de ces deux régimes.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2012,7 +1953,6 @@ Les crédits consommés au titre de cette action correspondent aux dépenses dé
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 67 -->
 
 <!-- tableau id=p067-t126 pages=67 -->
 - **Titre** : TITRE 2
@@ -2033,7 +1973,6 @@ Les crédits consommés au titre de cette action correspondent aux dépenses dé
 Les crédits consommés correspondent aux frais de gestion engagés par la Caisse des dépôts au titre du régime des rentes accidents du travail des ouvriers civils des établissements militaires.
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 743 -->
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
@@ -2047,7 +1986,6 @@ Les crédits consommés correspondent aux frais de gestion engagés par la Caiss
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2074,7 +2012,6 @@ Le programme 743 fait également intervenir d’autres gestionnaires et comptabl
 - l'Office national des anciens combattants et victimes de guerre (ONAC-VG) qui assure, depuis 2015, la gestion des allocations de reconnaissance des anciens supplétifs de l'armée française pour le compte de l'État ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions RAPPORT ANNUEL DE PERFORMANCES Programme n° 743 71 -->
 
 - la Caisse des dépôts et consignations, qui assure la gestion, pour le compte de l’État, du régime des pensions des anciens agents du chemin de fer franco-éthiopien, ainsi que du régime d’indemnisation des sapeurs-pompiers volontaires et anciens agents de la défense passive victimes d’accidents ;
 
@@ -2083,7 +2020,6 @@ Le programme 743 fait également intervenir d’autres gestionnaires et comptabl
 Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 est très proche de la loi de finances initiale. Le solde budgétaire de l'exercice s'élève à -5 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2116,7 +2052,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 73 -->
 
 <!-- tableau id=p073-t256 pages=73 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -2145,7 +2080,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2196,7 +2130,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 75 -->
 
 <!-- tableau id=p075-t237 pages=75 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2218,7 +2151,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 (*) y.c. FDC et ADP
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2239,7 +2171,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 77 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2286,7 +2217,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 Par arrêté en date du 27 mars 2017 (NOR : ECFB1703050A), le programme 743 a bénéficié du report des crédits disponibles en fin d’année 2016 conformément aux dispositions du II de l’article 21 de la LOLF, applicables aux comptes d’affectation spéciale : « Les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante dans les conditions prévues aux II et IV de l’article 15, pour un montant qui ne peut excéder le solde du compte ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Contrairement aux programmes du budget général de l’État et aux budgets annexes, les reports de crédits de paiement disponibles du CAS Pensions ne sont pas soumis à la limitation des 3 % de la loi de finances initiale.
 
@@ -2306,7 +2236,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 79 -->
 
 <!-- tableau id=p079-t161 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2342,7 +2271,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2384,7 +2312,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 - s’agissant des traitements de la Légion d’honneur et de la médaille militaire : au programme 129 du budget général « Coordination du travail gouvernemental », relevant de la mission « Direction de l’action du Gouvernement ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 81 -->
 
 <!-- tableau id=p081-t162 pages=81 -->
 - **Titre** : ACTION N° 02 Réparation
@@ -2428,7 +2355,6 @@ Pour 2017, ces dépenses représentent 60 % des dépenses totales du programme 7
 La justification des crédits consommés afférents à cette action est développée dans le rapport annuel de performances du programme du budget général 169 « Reconnaissance et réparation en faveur du monde combattant » relevant de la mission « Anciens combattants, mémoire et liens avec la Nation », à l’action 01, sous-action 10.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p082-t162 pages=82 -->
 - **Titre** : ACTION N° 03 Pensions d'Alsace-Lorraine
@@ -2473,7 +2399,6 @@ Les dépenses au titre des allocations de reconnaissance des anciens supplétifs
 Après le transfert en 2015 de la dépense à l’ONAC-VG, les modalités de financement des allocations de reconnaissance des anciens supplétifs ont évolué depuis 2016 avec le passage d’un paiement trimestriel à un paiement mensuel. Cette même année a été instaurée une allocation viagère au bénéfice des veuves et des veufs.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 83 -->
 
 Les dépenses 2017 (16,22 M€) sont supérieures de 7,6 % au montant prévu en LFI pour 2017 (15,07 M€). La justification des crédits consommés afférents à cette action est développée à l’action 07 du rapport annuel de performances du programme n° 169 du budget général « Reconnaissance et réparation en faveur du monde combattant » relevant de la mission « Anciens combattants, mémoire et liens avec la Nation ».
 
@@ -2511,7 +2436,6 @@ Ces dépenses correspondent strictement aux pensions des anciens agents du chemi
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 198 « Régimes sociaux et de retraite des transports terrestres » relevant de la mission interministérielle « Régimes sociaux et de retraite ».
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p084-t162 pages=84 -->
 - **Titre** : ACTION N° 06 Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
@@ -2547,7 +2471,6 @@ Ces dépenses correspondent strictement aux pensions des sapeurs-pompiers volont
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 161 « Sécurité civile » relevant de la mission « Sécurités ».
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 85 -->
 
 <!-- tableau id=p085-t181 pages=85 -->
 - **Titre** : ACTION N° 07 Pensions de l'ORTF

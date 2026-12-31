@@ -9708,7 +9708,6 @@ FO soutient les propositions visant à renforcer la prévention et l’accès au
 ###### Confédération Générale du Travail Force Ouvrière 141 avenue du Maine - 75680 Paris Cedex 14 www.force-ouvriere.fr SIRET : 784 578 247 00040- Code APE 9420 Z
 
 <!-- p. 287 -->
-<!-- entete-page: Confédération Générale du Travail – 3 juin 2026 -->
 
 ### Contribution de la CGT sur les propositions relatives rapport Charges et produits
 
@@ -9729,7 +9728,6 @@ La CGT rejette enfin toute réduction des indemnités journalières de courte du
 1
 
 <!-- p. 288 -->
-<!-- entete-page: Confédération Générale du Travail – 3 juin 2026 -->
 
 ###### pathogènes, une réforme ambitieuse du dispositif de pénibilité et une meilleure connaissance des pathologies d’origine professionnelle. La CGT reste par ailleurs opposée à l’accès du médecin du travail au dossier médical partagé.
 

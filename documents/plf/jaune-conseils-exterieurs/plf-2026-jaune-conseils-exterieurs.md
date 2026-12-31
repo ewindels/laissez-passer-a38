@@ -110,7 +110,6 @@ La fiabilité des informations dépend du niveau de qualité comptable des écri
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 5 -->
 
 # 1. Orientations stratégiques
 
@@ -145,7 +144,6 @@ La circulaire précitée définit un dispositif de contrôle interne à mettre e
 Ce dispositif a pour objectif de s’assurer que le recours à un prestataire externe est bien justifié (en raison de l’absence de disponibilités, de compétences ou de ressources internes permettant de répondre au besoin). Il vérifie la qualité de la transcription des besoins dans le bon de commande et l’adéquation du prix à la prestation demandée. Il s’assure du respect des règles, notamment d’exclusivité, des marchés concernés par le besoin identifié.
 
 <!-- p. 8 -->
-<!-- entete-page: 6 Recours aux conseils extérieurs PLF -->
 
 Des objectifs d’économies ont été assignés aux secrétaires généraux des ministères. Ainsi en 2022, les prestations intellectuelles engagées devaient être réduites de 15 % par rapport aux dépenses constatées en 2021. Pour 2023, l’objectif assigné était de réduire de 35 % les engagements annuels de l’Etat par rapport aux autorisations d’engagement consommées en 2021. Cet objectif de maîtrise de la consommation a été reconduit en 2024.
 
@@ -172,7 +170,6 @@ Compte tenu de la nécessité de conduire plusieurs missions simultanément, un 
 En 2024, la LFI a ouvert 20 ETP complémentaires pour créer l’Agence de conseil interne de l’État, au sein de la délégation interministérielle à la transformation publique avec un effectif de 55 ETPT fin 2024. Au-delà des missions conduites avec ses ressources pour d’autres administrations, l’Agence développe des activités de formation, de partage des connaissances et d’animation de communautés à destination des agents de l’État impliqués dans des activités de transformation publique. Le pôle interministériel d’achat de prestations intellectuelle (voir ci-dessous) conduit les actions d’expertise sur le recours aux prestations intellectuelles de conseil et les actions de capitalisation de la connaissance au sein de l’agence. Création d’un pôle interministériel d’achat de prestations intellectuelles en matière de stratégie et d’organisation (PIAPI)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 7 -->
 
 La circulaire du premier ministre du 19 janvier 2022 relative à l’encadrement du recours par l’État et les établissements publics aux prestations intellectuelles a décidé la création d’un pôle interministériel d’achat de prestations intellectuelles au sein de la DITP. Au début de l’année 2022, par délégation de la DAE, la DITP a donc mis en place un PIAPI concernant le périmètre suivant :
 
@@ -217,7 +214,6 @@ Depuis sa création en janvier 2022 et au 30 juillet 2025, le PIAPI a fait l’o
 Le PIAPI, qui est une composante de l’agence de conseil interne de l’État, a ainsi participé à 46 comités d’engagement ministériels ayant examiné 64 dossiers requérant un avis DITP en application de la circulaire Premier ministre du 19 janvier 2022. Sur ces 64 dossiers, ont été rendus 36 avis favorables et 9 avis défavorables, 4 ont été renvoyés dans la perspective d’une internalisation totale ou partielle, et 15 n’ont au final pas requis d’avis DITP. Les autres sollicitations ont consisté pour 36 % d’entre elles en des demandes d’expertise et de méthode sur des expressions de besoin, des demandes d’orientation sur le support contractuel adapté au besoin et des conseils sur les bonnes pratiques de contractualisation avec un prestataire de conseil ; pour 18 % d’entre elles sur des précisions relatives à l’application de la circulaire Premier ministre du 19 janvier 2022 ; pour 47 % d’entre elles sur des questions relatives à l’utilisation des marchés de prestations intellectuelles de conseil.
 
 <!-- p. 10 -->
-<!-- entete-page: 8 Recours aux conseils extérieurs PLF -->
 
 #### Accord-cadre DITP 2023-2027
 
@@ -248,7 +244,6 @@ De plus, le droit de suite est limité pour les premier et deuxième lots. L’a
 Il reprend le principe de rotation entre prestataires dans l’attribution des commandes (règle dite du « tourniquet » : le titulaire ayant eu le montant de commande le plus faible doit réaliser la prochaine mission). L’attribution des commandes se fait donc selon des règles d’attribution transparentes définies dans l’accord-cadre. Il détaille également les pénalités applicables au regard de ces nouvelles exigences.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 9 -->
 
 #### 2. Déontologie et prévention des conflits d’intérêt
 
@@ -273,7 +268,6 @@ Désormais, tout livrable réalisé entièrement par le prestataire doit être r
 Conformément aux clauses de confidentialité et de secret des affaires, les prestataires ne peuvent se prévaloir des missions menées auprès de l’administration dans le cadre de leurs démarches commerciales – seule la mention de l’administration dans un portefeuille « client » est autorisée.
 
 <!-- p. 12 -->
-<!-- entete-page: 10 Recours aux conseils extérieurs PLF -->
 
 #### 5. Capitalisation des connaissances
 
@@ -360,7 +354,6 @@ Etat (nombre de bons de commande) Etablissements publics (nombre de bons de comm
 [^500]: 500 000 €
 
 <!-- p. 13 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 11 -->
 
 ## 1.3 Synthèse des dépenses réalisées
 
@@ -379,7 +372,6 @@ Etat (nombre de bons de commande) Etablissements publics (nombre de bons de comm
 Le montant des engagements 2024 a augmenté de 31 % par rapport à 2023, mais diminué de 65 % par rapport à 2021.
 
 <!-- p. 14 -->
-<!-- entete-page: 12 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p014-t164 pages=14 -->
 - **Titre** : Répartition des engagements par ministère
@@ -449,7 +441,6 @@ Le montant des engagements 2024 a augmenté de 31 % par rapport à 2023, mais di
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 14 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p016-t419 pages=16-17 -->
 - **Titre** : En 2024, les missions ”Écologie, développement et mobilité durables” (25,1 %) et ”Défense” (24,7 %) représentent à elles seules près de la moitié des dépenses constatées.
@@ -493,12 +484,10 @@ Le montant des engagements 2024 a augmenté de 31 % par rapport à 2023, mais di
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 15 -->
 
 En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € en 2023, 29 618 € en 2022 et 55 930 € en 2021).
 
 <!-- p. 18 -->
-<!-- entete-page: 16 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p018-t162 pages=18-20 -->
 - **Titre** : Part des dépenses dans le total des crédits alloués à la mission
@@ -557,7 +546,6 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 18 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p020-t453 pages=20 -->
 - **Titre** : Part des dépenses dans le total des crédits alloués au programme
@@ -576,7 +564,6 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 19 -->
 
 <!-- tableau id=p021-t116 pages=21 -->
 | Programmes | AE consommées 2023 | AE ouvertes en LFI 2023 Ministère des armées | Part 2023 | AE consommées 2024 | AE ouvertes en LFI 2024 | Part 2024 |
@@ -603,7 +590,6 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 20 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p022-t116 pages=22 -->
 | Programmes P.156 – Gestion fiscale et financière de l’État et du secteur public local | AE consommées 2023 1 500 260 € | AE ouvertes en LFI 2023 8 232 420 521 € | Part 2023 0,018 % | AE consommées 2024 1 131 566 € | AE ouvertes en LFI 2024 8 080 622 306 € | Part 2024 0,014 % |
@@ -632,7 +618,6 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 21 -->
 
 <!-- tableau id=p023-t116 pages=23 -->
 | Programmes | AE consommées 2023 | AE ouvertes en LFI 2023 | Part 2023 | AE consommées 2024 | AE ouvertes en LFI 2024 | Part 2024 |
@@ -660,7 +645,6 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 22 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p024-t116 pages=24 -->
 | Programmes P.825 – Avances à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex › P.826 – Prêts aux exploitants d’aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité › P.827 – Prêts à Ile-de-France Mobilités au titre des pertes de recettes liées à la crise du Covid-19 › P.828 – Prêts aux autorités organisatrices de la mobilité au titre des pertes de recettes liées à la crise du Covid-19 › P.829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence | AE consommées 2023 / › / | AE ouvertes en LFI 2023 15 000 000 € › / | Part 2023 / › / | AE consommées 2024 / › / | AE ouvertes en LFI 2024 15 000 000 € › / | Part 2024 / › / |
@@ -679,7 +663,6 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 23 -->
 
 <!-- tableau id=p025-t116 pages=25 -->
 | Programmes | AE consommées 2023 | AE ouvertes en LFI 2023 | Part 2023 | AE consommées 2024 | AE ouvertes en LFI 2024 | Part 2024 |
@@ -704,7 +687,6 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 24 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p026-t115 pages=26-27 -->
 | Ministère de l’Europe et des affaires étrangères | Ministère de l’Europe et des affaires étrangères | Ministère de l’Europe et des affaires étrangères | Ministère de l’Europe et des affaires étrangères | Ministère de l’Europe et des affaires étrangères | Ministère de l’Europe et des affaires étrangères | Ministère de l’Europe et des affaires étrangères |
@@ -750,10 +732,8 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 25 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 26 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p028-t114 pages=28-30 -->
 | P.421 – Soutien des progrès de l’enseignement et de la recherche › P.422 – Valorisation de la recherche › P.423 – Accélération de la modernisation des entreprises | / | / | / | / | / | / |
@@ -808,10 +788,8 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 28 Recours aux conseils extérieurs PLF -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 29 -->
 
 ### Répartition des commandes de conseils extérieurs par titulaire
 
@@ -870,10 +848,8 @@ En 2024, l’État a passé commande de prestations de conseils en stratégie et
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 30 Recours aux conseils extérieurs PLF -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 31 -->
 
 <!-- tableau id=p033-t141 pages=33 -->
 - **Titre** : Le tableau ci-dessous apporte des précisions sur les prestataires des commandes passées en 2024 auprès de l’Union des groupements d’achats publics (UGAP), supérieures à 100 000 € :
@@ -934,7 +910,6 @@ Cette initiative s’inscrit pleinement dans la stratégie d’achat sur ce segm
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 32 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p034-t382 pages=34 -->
 - **Titre** : 3) DELOITTE CONSEIL
@@ -972,7 +947,6 @@ Cette initiative s’inscrit pleinement dans la stratégie d’achat sur ce segm
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 33 -->
 
 <!-- tableau id=p035-t133 pages=35 -->
 - **Titre** : SOPRA STERIA GROUP a fait l’objet de 8 commandes pour un montant total de 4,4 M€, répartis comme suit :
@@ -1031,7 +1005,6 @@ Cette initiative s’inscrit pleinement dans la stratégie d’achat sur ce segm
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 34 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p036-t145 pages=36 -->
 - **Titre** : 7) ERNST ET YOUNG ADVISORY
@@ -1072,7 +1045,6 @@ Cette initiative s’inscrit pleinement dans la stratégie d’achat sur ce segm
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 35 -->
 
 <!-- tableau id=p037-t132 pages=37 -->
 - **Titre** : 8) ECLECTIC EXPERIENCE
@@ -1138,7 +1110,6 @@ Cette initiative s’inscrit pleinement dans la stratégie d’achat sur ce segm
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 36 Recours aux conseils extérieurs PLF -->
 
 #### 11) PRESTATAIRE ANONYMISÉ
 
@@ -1210,7 +1181,6 @@ Cette initiative s’inscrit pleinement dans la stratégie d’achat sur ce segm
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 37 -->
 
 <!-- tableau id=p039-t145 pages=39 -->
 - **Titre** : EUROGROUP CONSULTING FRANCE a fait l’objet de 12 commandes pour un montant total de 1,2 M€, répartis de la manière suivante :
@@ -1262,7 +1232,6 @@ Le ministère des armées a fait valoir que le détail de ces informations néce
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 38 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p040-t133 pages=40 -->
 - **Titre** : CHAPSVISION a fait l’objet de 2 commandes pour un montant total de 1,0 M€ :
@@ -1313,7 +1282,6 @@ Le ministère des armées a fait valoir que le détail de ces informations néce
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 39 -->
 
 ### Répartition des commandes de conseils extérieurs par nature d’achat
 
@@ -1322,7 +1290,6 @@ Le ministère des armées a fait valoir que le détail de ces informations néce
 Les engagements portant sur la réalisation de prestations de conseil métier et d’études techniques métier expliquent à eux seuls plus de 90 % de la hausse constatée des engagements en 2024 par rapport à 2023.
 
 <!-- p. 42 -->
-<!-- entete-page: 40 Recours aux conseils extérieurs PLF -->
 
 # 2. Politiques ministérielles de recours aux conseils extérieurs
 
@@ -1349,7 +1316,6 @@ La représentation du Conseil Général de l’Alimentation, de l’Agriculture 
 Le choix de recourir à des conseils extérieurs prend en compte la plus-value d’une telle prestation par rapport à une expertise interne. Cette analyse s’appuie sur le contenu de la prestation, la technicité et/ou la complexité des problématiques, les délais impartis et à l’évaluation des compétences disponibles en interne.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 41 -->
 
 ### 2.1.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
@@ -1394,7 +1360,6 @@ Le choix de recourir à des conseils extérieurs prend en compte la plus-value d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 42 Recours aux conseils extérieurs PLF -->
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
@@ -1434,7 +1399,6 @@ Le choix de recourir à des conseils extérieurs prend en compte la plus-value d
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 43 -->
 
 <!-- tableau id=p045-t114 pages=45 -->
 | INFRANEO SIREN n° 411018781 Numéro de commande 1512944618 | INFRANEO SIREN n° 411018781 Numéro de commande 1512944618 |
@@ -1481,7 +1445,6 @@ Le choix de recourir à des conseils extérieurs prend en compte la plus-value d
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 44 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p046-t126 pages=46 -->
 | FREDON ILE-DE-FRANCE SIREN n° 443614177 Numéro de commande 1512915169 | FREDON ILE-DE-FRANCE SIREN n° 443614177 Numéro de commande 1512915169 |
@@ -1517,7 +1480,6 @@ Le choix de recourir à des conseils extérieurs prend en compte la plus-value d
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 45 -->
 
 ## 2.2. Ministère des Armées
 
@@ -1548,7 +1510,6 @@ Des dispositions de contrôle interne sont mises en œuvre tout au long du proce
 - Au moment de la détection des besoins : à compter de septembre 2024, I’AMC devient le point d’entrée unique des besoins de prestations de conseil (hors prestations intellectuelles informatique) et impose une formalisation structurée de l’expression de besoins (contexte du projet, nature des besoins, organisation mise en œuvre, ressources nécessaires, etc.). Elle réalise un premier filtre pour s’assurer que la demande relève bien d’une prestation de conseil et qu’elle en respecte la doctrine. L’AMC détermine la stratégie d’achat relative au besoin exprimé (externalisation ou internalisation, totale ou partielle) ;
 
 <!-- p. 48 -->
-<!-- entete-page: 46 Recours aux conseils extérieurs PLF -->
 
 - Lors de la passation des marchés subséquents : le ministère dispose d’un accord-cadre structuré en plusieurs lots thématiques pour lesquels un panel de fournisseurs a déjà été retenu. Ces fournisseurs sont remis en concurrence sur la base d’un cahier des charges élaboré conjointement par le prescripteur et le bureau des achats de prestations intellectuelles. L’analyse des offres est également conjointe en veillant à distinguer l’analyse technique de l’analyse financière ;
 
@@ -1569,7 +1530,6 @@ La création en 2020 de la DTPM a constitué un premier palier d’internalisati
 L’AMC est un levier de la transformation du ministère et de ses métiers. De dimension ministérielle, I’AMC sert l’ensemble des armées, directions et services du ministère, ainsi que ses opérateurs. Elle permet de conserver en interne les appuis sur les sujets stratégiques du ministère et de mettre à disposition des projets prioritaires de transformation des expertises et des méthodologies à l’état de l’art.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 47 -->
 
 L’Agence Ministérielle de Conseil assure une triple mission :
 
@@ -1636,7 +1596,6 @@ Les missions de l’AMC sont articulées avec le Contrôle général des Armées
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 48 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p050-t218 pages=50 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -1690,7 +1649,6 @@ Les missions de l’AMC sont articulées avec le Contrôle général des Armées
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 49 -->
 
 <!-- tableau id=p051-t289 pages=51 -->
 |  | SETEC IPMC SIREN n° 453837841 |
@@ -1734,7 +1692,6 @@ Les missions de l’AMC sont articulées avec le Contrôle général des Armées
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 50 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p052-t274 pages=52 -->
 | EY EXPERTISES & TRANSACTIONS SIREN n° 499087625 Numéro de commande 1000177052 | EY EXPERTISES & TRANSACTIONS SIREN n° 499087625 Numéro de commande 1000177052 |
@@ -1772,7 +1729,6 @@ Les missions de l’AMC sont articulées avec le Contrôle général des Armées
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 51 -->
 
 ## 2.3. Ministère de la Culture
 
@@ -1803,7 +1759,6 @@ Le ministère de la Culture tente depuis 2024 de solliciter autant que faire se 
 L’IGAC est par ailleurs membre observateur de droit de l’instance décisionnelle examinant les demandes de recours aux prestations intellectuelles.
 
 <!-- p. 54 -->
-<!-- entete-page: 52 Recours aux conseils extérieurs PLF -->
 
 ### 2.3.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
@@ -1849,7 +1804,6 @@ L’IGAC est par ailleurs membre observateur de droit de l’instance décisionn
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 53 -->
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
@@ -1889,7 +1843,6 @@ L’IGAC est par ailleurs membre observateur de droit de l’instance décisionn
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 54 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 | AXIOVAL SIREN n°807450549 Numéro de commande 1200091724 | AXIOVAL SIREN n°807450549 Numéro de commande 1200091724 |
@@ -1936,7 +1889,6 @@ L’IGAC est par ailleurs membre observateur de droit de l’instance décisionn
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 55 -->
 
 <!-- tableau id=p057-t129 pages=57 -->
 | RB-PREV SIREN n°838643807 Numéro de commande 1600075070 | RB-PREV SIREN n°838643807 Numéro de commande 1600075070 |
@@ -1972,7 +1924,6 @@ L’IGAC est par ailleurs membre observateur de droit de l’instance décisionn
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 56 Recours aux conseils extérieurs PLF -->
 
 ## 2.4. Ministère de l’Économie, des Finances et de la Souveraineté Industrielle et Numérique, Ministère de la Transformation et de la Fonction publiques
 
@@ -2021,7 +1972,6 @@ o Le déploiement de la Charte de déontologie des achats et du Passeport achat,
 Achat : un cadre de confiance pour tous les acteurs de la chaîne achat ».
 
 <!-- p. 59 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 57 -->
 
 - Évaluation et capitalisation : o La mise en place d’un dispositif d’évaluation des prestations et de capitalisation des livrables réalisés par les cabinets externes, afin de partager les travaux réalisés et de favoriser la montée en compétence des acteurs internes.
 
@@ -2048,7 +1998,6 @@ o 22 postes dédiés ont été créés : quinze à l’Agence pour l’informati
 o Plusieurs marchés de conseil prévoient la constitution d’équipes dites intégrées ou mixtes. À titre d’illustration, l’accord-cadre interministériel (ACIM) relatif à la réalisation de prestations de conseil en stratégie, en cadrage et conduite de projets et en efficacité opérationnelle (ACIM conseil DITP), notifié le 23 janvier 2023, prévoit la possibilité d’associer aux intervenants désignés par les titulaires des représentants de l’administration afin d’exécuter les missions de transformation ;
 
 <!-- p. 60 -->
-<!-- entete-page: 58 Recours aux conseils extérieurs PLF -->
 
 o Ce modèle favorise le transfert de compétences, l’accompagnement méthodologique et le renforcement des capacités organisationnelles des services ; o Il contribue à la montée en expertise des agents et à la sécurisation des grands projets de transformation publique.
 
@@ -2092,7 +2041,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 59 -->
 
 <!-- tableau id=p061-t138 pages=61 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -2140,7 +2088,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 60 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p062-t114 pages=62 -->
 | ERNST ET YOUNG ADVISORY SIREN n° 348006446 Numéro de commande 1406468602 | ERNST ET YOUNG ADVISORY SIREN n° 348006446 Numéro de commande 1406468602 |
@@ -2176,7 +2123,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 61 -->
 
 <!-- tableau id=p063-t129 pages=63 -->
 | MT PARTENAIRES INGENIERIE SIREN n° 494819683 Numéro de commande 1406766379 | MT PARTENAIRES INGENIERIE SIREN n° 494819683 Numéro de commande 1406766379 |
@@ -2212,7 +2158,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 62 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p064-t114 pages=64 -->
 | UNION DES GROUPEMENTS D’ACHATS PUBLICS (UGAP) SIREN n° 776056467 Numéro de commande 1512671568 | UNION DES GROUPEMENTS D’ACHATS PUBLICS (UGAP) SIREN n° 776056467 Numéro de commande 1512671568 |
@@ -2248,7 +2193,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 63 -->
 
 <!-- tableau id=p065-t149 pages=65 -->
 - **Titre** : Les 10 commandes suivantes représentent 68 % des prestations de conseil engagées par le ministère de la transformation et de la fonction publiques en 2024 sur le périmètre de suivi.
@@ -2286,7 +2230,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 64 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p066-t114 pages=66 -->
 | CABINET HARALD MIQUET SIREN n° 814423992 Numéro de commande 1512497118 | CABINET HARALD MIQUET SIREN n° 814423992 Numéro de commande 1512497118 |
@@ -2322,7 +2265,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 65 -->
 
 <!-- tableau id=p067-t132 pages=67 -->
 | ALENIUM CONSULTANTS SIREN n° 448851303 Numéro de commande 1512577875 | ALENIUM CONSULTANTS SIREN n° 448851303 Numéro de commande 1512577875 |
@@ -2358,7 +2300,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 66 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p068-t132 pages=68 -->
 | ICCORE SIREN n° 895018075 Numéro de commande 1512772725 | ICCORE SIREN n° 895018075 Numéro de commande 1512772725 |
@@ -2372,7 +2313,6 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 67 -->
 
 ## 2.5. Ministère de l’Éducation nationale et de la Jeunesse, Ministère des Sports et des Jeux olympiques et paralympiques, Ministère de l’Enseignement supérieur et de la Recherche
 
@@ -2399,7 +2339,6 @@ L’inspection générale de l’éducation, du sport et de la recherche (IGÉSR
 Par ailleurs, concernant les ressources internes permettant de limiter le recours à des prestataires externes, le ministère dispose depuis 1999 d’une cellule de consultants internes (CCI) rattachée directement au secrétariat général. Composée de quatre consultants, issus de cabinets de conseil privés, la CCI intervient sur trois types de mission : - l’appui au pilotage et à la mise en œuvre des réformes ; - la transformation des organisations et des processus ; - l’innovation dans les méthodes de travail et de management.
 
 <!-- p. 70 -->
-<!-- entete-page: 68 Recours aux conseils extérieurs PLF -->
 
 Cette structure ancienne permet d’internaliser au bénéfice des trois ministères des prestations de conseil en stratégie et organisation notamment. Comme le souligne la Cour des comptes, les missions réalisées par les 4 experts de la CCI annuellement totalisent environ 800 jours-hommes, représentant un coût estimé en cas d’externalisation d’environ 960 000 € HT.
 
@@ -2445,7 +2384,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 69 -->
 
 <!-- tableau id=p071-t142 pages=71 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -2490,7 +2428,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 70 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p072-t129 pages=72 -->
 | SIA PARTNERS SIREN n° 423507730 Numéro de commande 1100060810 | SIA PARTNERS SIREN n° 423507730 Numéro de commande 1100060810 |
@@ -2526,7 +2463,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 71 -->
 
 <!-- tableau id=p073-t130 pages=73 -->
 | JULHIET STERWEN / THEODO SAS SIREN n° 672040896 Numéro de commande 1406663970 | JULHIET STERWEN / THEODO SAS SIREN n° 672040896 Numéro de commande 1406663970 |
@@ -2562,7 +2498,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 72 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p074-t132 pages=74 -->
 | Entrepreneur individuel exerçant une activité juridique SIREN n° 322673997 Numéro de commande 1512356290 | Entrepreneur individuel exerçant une activité juridique SIREN n° 322673997 Numéro de commande 1512356290 |
@@ -2600,7 +2535,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 73 -->
 
 <!-- tableau id=p075-t129 pages=75 -->
 | MOTT MACDONALD FRANCE SIREN n°523138758 Numéro de commande 1000151812 | MOTT MACDONALD FRANCE SIREN n°523138758 Numéro de commande 1000151812 |
@@ -2636,7 +2570,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 74 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p076-t114 pages=76 -->
 | C.D.E.S.- PROGESPORT SIREN n°332836493 Numéro de commande 1512833176 | C.D.E.S.- PROGESPORT SIREN n°332836493 Numéro de commande 1512833176 |
@@ -2683,7 +2616,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 75 -->
 
 <!-- tableau id=p077-t123 pages=77 -->
 | FLOWBOW SIREN n° 852829340 Numéro de commande 1512949880 | FLOWBOW SIREN n° 852829340 Numéro de commande 1512949880 |
@@ -2721,7 +2653,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 76 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p078-t124 pages=78 -->
 | CABINET CLEMENT ET ASSOCIES – PARIS Numéro de commande 1512592609 | SIREN n° 908903354 |
@@ -2764,7 +2695,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 77 -->
 
 <!-- tableau id=p079-t132 pages=79 -->
 | Entrepreneur individuel exerçant une activité d’ingénierie, études techniques SIREN n°510727142 Numéro de commande 1512492303 | Entrepreneur individuel exerçant une activité d’ingénierie, études techniques SIREN n°510727142 Numéro de commande 1512492303 |
@@ -2778,7 +2708,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 78 Recours aux conseils extérieurs PLF -->
 
 ## 2.6. Ministère de l’Europe et des Affaires étrangères
 
@@ -2812,7 +2741,6 @@ A noter que le dispositif mis en place depuis le 20/04/2022 a eu pour conséquen
 (1) Le niveau des retraitements opérés en 2024 représente 80 % des engagements bruts contre 57 % en 2023.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 79 -->
 
 <!-- tableau id=p081-t142 pages=81 -->
 - **Titre** : Détail des AE consommées par programme budgétaire
@@ -2857,7 +2785,6 @@ A noter que le dispositif mis en place depuis le 20/04/2022 a eu pour conséquen
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 80 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p082-t120 pages=82 -->
 | KARDHAM SIREN n° 384407896 Numéro de commande 1512880089 | KARDHAM SIREN n° 384407896 Numéro de commande 1512880089 |
@@ -2904,7 +2831,6 @@ A noter que le dispositif mis en place depuis le 20/04/2022 a eu pour conséquen
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 81 -->
 
 <!-- tableau id=p083-t118 pages=83 -->
 | DEVELOPPEMENT PLUS SIREN n° 339788887 Numéro de commande 1512644225 | DEVELOPPEMENT PLUS SIREN n° 339788887 Numéro de commande 1512644225 |
@@ -2940,7 +2866,6 @@ A noter que le dispositif mis en place depuis le 20/04/2022 a eu pour conséquen
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 82 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p084-t129 pages=84 -->
 | ARBEA CONSEIL SIREN n° 907863740 Numéro de commande 1406442714 | ARBEA CONSEIL SIREN n° 907863740 Numéro de commande 1406442714 |
@@ -2965,7 +2890,6 @@ A noter que le dispositif mis en place depuis le 20/04/2022 a eu pour conséquen
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 83 -->
 
 ## 2.7. Ministère de l’Intérieur et des Outre-mer
 
@@ -3004,7 +2928,6 @@ Le ministère de l’Intérieur a mis en place une gouvernance renforcée qui s�
 Le ministère de l’Intérieur réalise des évaluations ex post en interne. A titre d’exemple, lors de la saisine du comité d’engagement ministériel pour la réalisation de prestations d’évaluation de politiques publiques et d’étude prospective au bénéfice du ministère de l’Intérieur, l’Inspection générale de l’administration (IGA) a proposé de prendre en charge la réalisation de certaines évaluations ex post des actions réalisées dans le cadre des programmes « fonds asile migration intégration » (FAMI), « fonds pour la sécurité intérieure » (FSI) et « instrument de soutien financier à la gestion des frontières et à la politique des visas » (IGFV).
 
 <!-- p. 86 -->
-<!-- entete-page: 84 Recours aux conseils extérieurs PLF -->
 
 La conception, la conduite et l’analyse des évaluations sont, si possible, confiées à l’IGA ou à une cellule interne dédiée. Un appui méthodologique du réseau interministériel comme la DITP ou France Stratégie ainsi que des formations internes à l’évaluation des politiques publiques sont également proposées en fonction des actions à réaliser.
 
@@ -3046,7 +2969,6 @@ Il est également précisé que les missions externalisées ont vocation à term
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 85 -->
 
 <!-- tableau id=p087-t142 pages=87 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -3092,7 +3014,6 @@ Il est également précisé que les missions externalisées ont vocation à term
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 86 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p088-t114 pages=88 -->
 | SOPRA STERIA GROUP SIREN n°326820065 Numéro de commande 1406644679 | SOPRA STERIA GROUP SIREN n°326820065 Numéro de commande 1406644679 |
@@ -3147,7 +3068,6 @@ Il est également précisé que les missions externalisées ont vocation à term
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 87 -->
 
 <!-- tableau id=p089-t289 pages=89 -->
 |  | CHAPSVISION SIREN n°851035329 |
@@ -3185,7 +3105,6 @@ Il est également précisé que les missions externalisées ont vocation à term
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 88 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p090-t176 pages=90 -->
 - **Titre** : Les 10 commandes suivantes représentent 95 % des prestations de conseil engagées par le ministère des Outre-mer en 2024 sur le périmètre de suivi.
@@ -3223,7 +3142,6 @@ Il est également précisé que les missions externalisées ont vocation à term
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 89 -->
 
 <!-- tableau id=p091-t129 pages=91 -->
 | NOVI KOT SIREN n°930985239 Numéro de commande 1512768915 | NOVI KOT SIREN n°930985239 Numéro de commande 1512768915 |
@@ -3270,7 +3188,6 @@ Il est également précisé que les missions externalisées ont vocation à term
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 90 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p092-t114 pages=92 -->
 | FAR CONSEIL SIREN n°408223626 Numéro de commande 1512933969 | FAR CONSEIL SIREN n°408223626 Numéro de commande 1512933969 |
@@ -3306,7 +3223,6 @@ Il est également précisé que les missions externalisées ont vocation à term
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 91 -->
 
 ## 2.8. Ministère de la Justice
 
@@ -3335,7 +3251,6 @@ Le contrôle des dépenses de prestations intellectuelles s’appuie sur plusieu
 - un contrôle a priori est réalisé pour les dépenses engagées d’un montant cumulé supérieur à 200 000 euros TTC. Il est ainsi demandé à chaque responsable de programme de s’assurer de l’opportunité de l’achat et de l’absence de ressources internes à la direction de programme ou de l’inspection générale de la justice permettant de couvrir ce besoin ;
 
 <!-- p. 94 -->
-<!-- entete-page: 92 Recours aux conseils extérieurs PLF -->
 
 - un contrôle a posteriori est également réalisé sur les projets achats relevant de 4 groupes de marchandise en informatique, le service du numérique mettant en œuvre en interne les diligences de contrôle interne nécessaires.
 
@@ -3377,7 +3292,6 @@ Cependant, pour l’essentiel, les besoins exprimés de commandes de prestations
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 93 -->
 
 <!-- tableau id=p095-t143 pages=95 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -3422,7 +3336,6 @@ Cependant, pour l’essentiel, les besoins exprimés de commandes de prestations
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 94 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p096-t114 pages=96 -->
 | DE GAULLE FLEURANCE & ASSOCIES SIREN n°439534835 Numéro de commande 1406433815 | DE GAULLE FLEURANCE & ASSOCIES SIREN n°439534835 Numéro de commande 1406433815 |
@@ -3469,7 +3382,6 @@ Cependant, pour l’essentiel, les besoins exprimés de commandes de prestations
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 95 -->
 
 <!-- tableau id=p097-t114 pages=97 -->
 | GALEA & ASSOCIES SIREN n°492379839 Numéro de commande 1406427014 | GALEA & ASSOCIES SIREN n°492379839 Numéro de commande 1406427014 |
@@ -3516,7 +3428,6 @@ Cependant, pour l’essentiel, les besoins exprimés de commandes de prestations
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 96 Recours aux conseils extérieurs PLF -->
 
 ## 2.9. Services du Premier ministre
 
@@ -3559,7 +3470,6 @@ La direction des services administratifs et financiers (DSAF) du Premier ministr
 - Soutien dans les travaux de conception, de formulation, d’animation de séminaires/ateliers, de restitu-tion et de synthèses.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 97 -->
 
 Cette équipe de consultants internes est actuellement mobilisée pour accompagner les services dans la conception de certains projets structurants, notamment :
 
@@ -3625,7 +3535,6 @@ Cette équipe de consultants internes est actuellement mobilisée pour accompagn
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 98 Recours aux conseils extérieurs PLF -->
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
@@ -3654,7 +3563,6 @@ Cette équipe de consultants internes est actuellement mobilisée pour accompagn
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 99 -->
 
 <!-- tableau id=p101-t114 pages=101 -->
 | USIDE SIREN n° 378989461 Numéro de commande 1406617135 | USIDE SIREN n° 378989461 Numéro de commande 1406617135 |
@@ -3701,7 +3609,6 @@ Cette équipe de consultants internes est actuellement mobilisée pour accompagn
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 100 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p102-t124 pages=102 -->
 | GRANT THORNTON | SIREN n° 632013843 |
@@ -3741,7 +3648,6 @@ Cette équipe de consultants internes est actuellement mobilisée pour accompagn
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 101 -->
 
 ## 2.10 Ministère du Travail, de la Santé, des Solidarités et des Familles
 
@@ -3770,7 +3676,6 @@ En lien avec les différents dispositifs internes cités précédemment, certain
 - Renforcement du dispositif de programmation des achats par la direction des finances, des achats et des services / sous-direction des achats et du développement durable (DFAS/SDADD) notamment sur le recours aux ACIM et/ou aux centrales achats en ayant examiné au préalable si ce support d’achat est le plus opportun et non un choix par défaut, faute d’anticipation. Pour rappel, les dialogues annuels de programmation des achats se tiennent en début de chaque année entre la responsable ministérielle des achats (RMA) et chaque représentant du pouvoir adjudicateur (RPA)
 
 <!-- p. 104 -->
-<!-- entete-page: 102 Recours aux conseils extérieurs PLF -->
 
 pour mieux anticiper la planification des projets achats sur une période quadriennale. Un point dédié est consacré aux achats de prestations intellectuelles. Cette programmation est actualisée deux fois dans l’année ; En dehors des dialogues de programmation achats réalisés par la DFAS, d’autres directions du secrétariat général et les directions statistiques ont mis en place différentes instances ou procédures de programmation des activités qui constituent le cadre du pilotage du recours aux prestations intellectuelles : établissement de la programmation des projets de transformation par le Pôle modernisation du secrétariat général, comité stratégique de la DNUM, programme des actions de communication de la DICOM, comité des études de la DREES et de la DARES. Dans le champ des affaires juridiques, la direction des affaires juridiques donne préalablement son accord pour tout recours à des prestataires juridiques extérieurs et coordonne leur intervention ;
 
@@ -3793,7 +3698,6 @@ pour mieux anticiper la planification des projets achats sur une période quadri
 Des ressources internes sont mobilisables dans les directions de politiques publiques ou au secrétariat général pour répondre à des besoins de prestations intellectuelles (conseil stratégique, accompagnement ou appui pour la conduite d’un projet ou d’évaluation, …).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 103 -->
 
 La mobilisation des équipes de chaque direction doit intervenir en première intention, ainsi que celle des services experts du secrétariat général sur les différents champs (conduite de projet de modernisation, juridique, communication, numérique, RH et management, …). Cette mobilisation peut d’ailleurs se faire de façon complémentaire et coordonnée sur un même projet.
 
@@ -3837,7 +3741,6 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 104 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p106-t171 pages=106 -->
 | Programmes Solidarités, Autonomie et Personnes Handicapées | + | AE 2023 | AE 2024 |
@@ -3880,7 +3783,6 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 105 -->
 
 <!-- tableau id=p107-t129 pages=107 -->
 | C.G. CONSEIL SIREN n° 437614555 Numéro de commande 1406596629 | C.G. CONSEIL SIREN n° 437614555 Numéro de commande 1406596629 |
@@ -3916,7 +3818,6 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 106 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p108-t129 pages=108 -->
 | Entrepreneur individuel exerçant une activité d’agence de presse SIREN n° 429912991 Numéro de commande 1512413653 | Entrepreneur individuel exerçant une activité d’agence de presse SIREN n° 429912991 Numéro de commande 1512413653 |
@@ -3954,7 +3855,6 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 107 -->
 
 <!-- tableau id=p109-t114 pages=109 -->
 | FORVIS MAZARS SAS SIREN n° 377505565 Numéro de commande 1406657960 | FORVIS MAZARS SAS SIREN n° 377505565 Numéro de commande 1406657960 |
@@ -3990,7 +3890,6 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 108 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p110-t129 pages=110 -->
 | CAPGEMINI CONSULTING SIREN n° 479766800 Numéro de commande 1406598461 | CAPGEMINI CONSULTING SIREN n° 479766800 Numéro de commande 1406598461 |
@@ -4026,7 +3925,6 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 109 -->
 
 <!-- tableau id=p111-t124 pages=111 -->
 | CAPGEMINI CONSULTING SIREN n° 479766800 Numéro de commande 1406456249 | CAPGEMINI CONSULTING SIREN n° 479766800 Numéro de commande 1406456249 |
@@ -4064,7 +3962,6 @@ Les 10 commandes suivantes représentent plus de 100 % du montant des prestation
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 110 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p112-t114 pages=112 -->
 | ALTER EGAL ASSOCIATION SIREN n° 384230769 Numéro de commande 1406556676 | ALTER EGAL ASSOCIATION SIREN n° 384230769 Numéro de commande 1406556676 |
@@ -4100,7 +3997,6 @@ Les 10 commandes suivantes représentent plus de 100 % du montant des prestation
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 111 -->
 
 <!-- tableau id=p113-t129 pages=113 -->
 | ALTER EGAL ASSOCIATION SIREN n° 384230769 Numéro de commande 1406261400 | ALTER EGAL ASSOCIATION SIREN n° 384230769 Numéro de commande 1406261400 |
@@ -4136,7 +4032,6 @@ Les 10 commandes suivantes représentent plus de 100 % du montant des prestation
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 112 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p114-t129 pages=114 -->
 | ADDING SIREN n° 392799094 Numéro de commande 1406626287 | ADDING SIREN n° 392799094 Numéro de commande 1406626287 |
@@ -4172,7 +4067,6 @@ Les 10 commandes suivantes représentent plus de 100 % du montant des prestation
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 113 -->
 
 ## 2.11. Ministère de la Transition écologique et de la Cohésion des territoires, Ministère de la Transition énergétique
 
@@ -4195,7 +4089,6 @@ Les notes précitées en date du 9 mai 2022 et du 25 mai 2023 ont introduit :
 -les directions métiers ont partagé, avec le secrétariat général, un bilan de leurs engagements 2024, au regard des politiques publiques et des projets emblématiques portés.
 
 <!-- p. 116 -->
-<!-- entete-page: 114 Recours aux conseils extérieurs PLF -->
 
 ### 2.11.3) Développement et valorisation des compétences de conseil en interne
 
@@ -4245,7 +4138,6 @@ Les directions générales doivent également mettre en place une capitalisation
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 115 -->
 
 <!-- tableau id=p117-t282 pages=117 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -4279,7 +4171,6 @@ Les directions générales doivent également mettre en place une capitalisation
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 116 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p118-t127 pages=118 -->
 | CLIFFORD CHANCE EUROPE LLP SIREN n°483773131 Numéro de commande 1406506278 | CLIFFORD CHANCE EUROPE LLP SIREN n°483773131 Numéro de commande 1406506278 |
@@ -4315,7 +4206,6 @@ Les directions générales doivent également mettre en place une capitalisation
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 117 -->
 
 <!-- tableau id=p119-t128 pages=119 -->
 | VIVERIS TECHNOLOGIES SIREN n°501600761 Numéro de commande 1406552469 | VIVERIS TECHNOLOGIES SIREN n°501600761 Numéro de commande 1406552469 |
@@ -4351,7 +4241,6 @@ Les directions générales doivent également mettre en place une capitalisation
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 118 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p120-t129 pages=120 -->
 | IXO SIREN n°902137074 Numéro de commande 1406689967 | IXO SIREN n°902137074 Numéro de commande 1406689967 |
@@ -4387,7 +4276,6 @@ Les directions générales doivent également mettre en place une capitalisation
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 119 -->
 
 <!-- tableau id=p121-t149 pages=121 -->
 - **Titre** : Les 10 commandes suivantes représentent 77 % des prestations de conseil engagées par le ministère de la transition énergétique en 2024 selon l’architecture gouvernementale de l’époque.
@@ -4436,7 +4324,6 @@ Les directions générales doivent également mettre en place une capitalisation
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 120 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p122-t127 pages=122 -->
 | ERNST ET YOUNG ADVISORY SIREN n°348006446 Numéro de commande 1406641727 | ERNST ET YOUNG ADVISORY SIREN n°348006446 Numéro de commande 1406641727 |
@@ -4483,7 +4370,6 @@ Les directions générales doivent également mettre en place une capitalisation
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 121 -->
 
 <!-- tableau id=p123-t114 pages=123 -->
 | ECLECTIC EXPERIENCE SIREN n°509452660 Numéro de commande 1406521688 | ECLECTIC EXPERIENCE SIREN n°509452660 Numéro de commande 1406521688 |

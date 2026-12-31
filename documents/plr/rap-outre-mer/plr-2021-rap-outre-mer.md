@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Outre-mer
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -168,7 +166,6 @@ Concernant la performance, la mission « Outre-mer » a obtenu pour 2021 des r
 ##### L'intégralité des AE ouvertes par le plan de relance a été engagée au cours de la gestion 2021.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Outre-mer Mission 9 -->
 
 ##### Les crédits ouverts par le plan de relance ont permis de financer quatre dispositifs distincts :
 
@@ -209,7 +206,6 @@ Concernant la performance, la mission « Outre-mer » a obtenu pour 2021 des r
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Outre-mer Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIF 3 : Mieux répondre au besoin de logement social (P123)
 
@@ -225,7 +221,6 @@ Concernant la performance, la mission « Outre-mer » a obtenu pour 2021 des r
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Outre-mer Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -259,7 +254,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -297,7 +291,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Outre-mer Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -351,7 +344,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 138 : Emploi outre-mer
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Emploi outre-mer Programme n° 138 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -386,7 +378,6 @@ Comme en 2020, la crise a également retardé certains chantiers immobiliers du 
 ##### INDICATEUR 2.2 : Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Emploi outre-mer Programme n° 138 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -427,7 +418,6 @@ Si l’indicateur = 0 : le taux de croissance de l’emploi salarié dans les e
 Si l’indicateur est < 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est inférieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Emploi outre-mer Programme n° 138 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -456,7 +446,6 @@ Au regard de la situation en France hexagonale, les mesures d’exonérations de
 L’impact de la crise sanitaire n’apparaît pas dans les données produites par l’ACOSS au titre de l’exercice 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Emploi outre-mer Programme n° 138 19 -->
 
 #### OBJECTIF
 
@@ -499,7 +488,6 @@ Ce sous-indicateur complète l’analyse du précédent en indiquant le taux de 
 Mode de calcul : le taux de sorties anticipées est le rapport entre le nombre de volontaires stagiaires, non insérés et n’ayant pas effectué la totalité de leur parcours au sein du SMA, et le nombre total de volontaires stagiaires incorporés. Il convient néanmoins de noter que sont inclus dans ce calcul les volontaires exclus du dispositif pour raison médicale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -547,7 +535,6 @@ Une insertion maintenue à un haut niveau malgré le prolongement de la crise sa
 En 2021, le taux d’insertion atteint 81,7%. Ainsi, malgré la poursuite de la crise sanitaire, le SMA a maintenu un niveau d’insertion élevé et de qualité avec 60,7% de CDI, CDD supérieurs à 6 mois ou en alternance, donc des emplois durables. Les périodes de confinement ou de couvre-feu ont perturbé les phases de recrutement et d’insertion au SMA mais de manière moins prégnante qu’en 2020.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Emploi outre-mer Programme n° 138 21 -->
 
 ##### Qualité de l’insertion professionnelle
 
@@ -564,7 +551,6 @@ La part de jeunes en situation d’insertion professionnelle dans les six mois s
 La hausse de la performance peut être liée à un marché de l’emploi plus favorable en 2021 ainsi qu’à la mise en place du plan 1 Jeune 1 Solution qui a favorisé l’insertion professionnelle de ces publics. Ce plan initié en 2020, a connu sa première année pleine en 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -611,7 +597,6 @@ La hausse de la performance peut être liée à un marché de l’emploi plus fa
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 23 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -680,7 +665,6 @@ La hausse de la performance peut être liée à un marché de l’emploi plus fa
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p024-t508 pages=24 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -693,7 +677,6 @@ La hausse de la performance peut être liée à un marché de l’emploi plus fa
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 25 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -741,7 +724,6 @@ La hausse de la performance peut être liée à un marché de l’emploi plus fa
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -789,7 +771,6 @@ La hausse de la performance peut être liée à un marché de l’emploi plus fa
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 27 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -821,7 +802,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -862,7 +842,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 Amendement AN n°1253 adopté le 14 décembre 2020: cet amendement permet de tenir compte des votes intervenus dans le cadre de l’examen du projet de loi de finances pour 2021. Il procède à une minoration de 8,51  M€ d'AE et de CP du programme « emploi outre-mer ».
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 29 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -903,7 +882,6 @@ Les fonds de concours et attributions de produits bénéficiant au programme 138
 - concours du Fonds social européen (FSE) et de l’Initiative emploi jeunes (IEJ) au profit du SMA dans les départements d’outre-mer. Dans le cadre de ses opérations conventionnées relatives à « l’insertion socio-professionnelle des jeunes éloignés de l’emploi », le SMA a été crédité en 2021 de 23,23 M€ pour son action en faveur notamment de « l’intégration sur le marché du travail des jeunes, en particulier ceux qui ne travaillent pas, ne font pas d’études ou ne suivent pas de formation, y compris les jeunes exposés à l’exclusion sociale et ceux de groupes marginalisés (...) » ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 - participation des départements et des collectivités d’outre-mer à diverses opérations au profit du SMA. En 2021, les rattachements de crédits ont abondé le SMA de 1,34 M€. Il s’agit principalement de subventions régionales destinées à la formation et à l’acquisition d’équipements à La Réunion, la Martinique et en Nouvelle-Calédonie ;
 
@@ -959,7 +937,6 @@ Sur le hors titre 2, une réserve de 4% des AE et des CP ouverts en LFI 2021 a �
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 31 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -991,7 +968,6 @@ Sur le hors titre 2, une réserve de 4% des AE et des CP ouverts en LFI 2021 a �
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 La colonne "corrections techniques" prend en compte l'ajustement sur les ETPT de la modulation des mois d'entrée rendu nécessaire du fait de la précision de l'outil Tango.
 
@@ -1030,7 +1006,6 @@ Le personnel civil est affecté au SMA par le ministère des armées, en fonctio
 Les militaires sont affectés en outre-mer pour une durée de deux à trois ans sans possibilité de départ à la retraite durant leur mission. Le schéma d'emploi prévisionnel de +35 ETPT de cadres en 2021 a été réalisé à hauteur de +31 ETP en raison des difficultés des directions des ressources humaines des armées et services interarmées à pourvoir certains postes sous tension (médecins et infirmiers par exemple).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 33 -->
 
 La catégorie des volontaires stagiaires (VS) représente près de 57 % des effectifs du SMA et se caractérise par une grande volatilité. En effet, les VS (3 200 ETPT) sont recrutés au titre de contrats courts (de 6 à 12 mois). La gestion  de cette population est complexe en raison des flux importants d'entrées et de sorties tout au long de l'année. Le schéma d'emploi constaté en 2021 (+507 ETP) résulte de la reprise des recrutements en fin d'année 2021 avec un nombre d'entrées supérieur au nombre de sorties et après une année 2020 ayant connu une baisse importante du schéma d'emploi (-657 ETP) en raison de la mise en place du confinement en réponse à la crise sanitaire.
 
@@ -1076,7 +1051,6 @@ La colonne "corrections techniques" prend en compte l'ajustement sur les ETPT de
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 Le plafond d'emploi du programme 138 correspond uniquement à celui du SMA. En 2021, 5 290 ETPT ont été réalisés pour un plafond autorisé de 5 618 ETPT. Les dépenses de personnel, toutes catégories d'emplois confondues, sont intégralement imputées sur l'action n°02 "Aide à l'insertion et à la qualification professionnelle" de ce programme.
 
@@ -1120,7 +1094,6 @@ Cet indicateur permet de singulariser la gestion et l'administration des ressour
 Les ratios sont relativement stables par rapport à l’exercice précédent.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1189,7 +1162,6 @@ Le montant versé au titre des prestations sociales est étroitement lié à la 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 Les déterminants de la masse salariale que sont le schéma d'emplois, les mesures catégorielles ou le GVT ont fortement évolué par rapport à la gestion précédente.
 
@@ -1216,7 +1188,6 @@ Les "autres variations des dépenses de personnel" ont dépassé les montants pr
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 37 -->
 
 Ces coûts moyens ont été déterminés à partir des restitutions de solde et de l'exécution 2021 par compte PCE constatés dans CHORUS. Ils correspondent, pour chaque catégorie d'emploi, au coût moyen annuel hors CAS Pensions et hors prestations sociales.
 
@@ -1247,7 +1218,6 @@ Dans le cadre de la Nouvelle politique de rémunération des militaires (NPRM), 
 Le programme 138 ne supporte pas l'action sociale du SMA. Celle-ci est portée par le programme 212 "Soutien à la politique de défense" de la mission "Défense".
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -1278,7 +1248,6 @@ Le programme 138 ne supporte pas l'action sociale du SMA. Celle-ci est portée p
 Le commandement du SMA en administration centrale, intégré au sein des locaux de la DGOM, est entièrement soutenu par le ministère des outre-mer. Les items inscrits dans la colonne « services déconcentrés » correspondent aux dépenses effectuées au profit des régiments du SMA.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -1297,7 +1266,6 @@ Le commandement du SMA en administration centrale, intégré au sein des locaux 
 Seul le territoire de Wallis et Futuna a contractualisé une partie de ces crédits dans le cadre du contrat de convergence et de transformation sur le programme 138. Cette contractualisation concerne des actions de formation.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p040-t164 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1331,7 +1299,6 @@ Seul le territoire de Wallis et Futuna a contractualisé une partie de ces créd
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 41 -->
 
 La majorité des dépenses du programme 138 « emploi outre-mer » s'exécute sur l'année en cours. Par exception, quelques dépenses du dispositif ont généré des restes à payer.
 
@@ -1356,7 +1323,6 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 En 2021, le travail d’apurement, notamment sur certaines opérations des dispositifs d’aide au fret ainsi que sur les opérations les plus anciennes ouvertes au titre de la formation professionnelle et du SMA, s'est poursuivi et a permis une diminution significative des restes à payer au titre des seuls engagements à clôturer, de près de 22 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1396,7 +1362,6 @@ Les dispositifs des exonérations de cotisations sociales spécifiques aux outre
 Ces exonérations compensées à l'euro par l’État en faveur des très petites entreprises (TPE) concernent 96  % des entreprises des DROM, et elles ont connu des réformes successives jusqu’en 2019. Une réforme de grande ampleur a été mise en œuvre par la loi de financement de la sécurité sociale pour 2019, notamment par un élargissement de l’assiette des cotisations et la compensation des exonérations ciblées d’assurance chômage auprès de l’UNEDIC et de retraite complémentaire dues à l’AGIRC-ARRCO.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 43 -->
 
 En 2021, le dispositif a été légèrement modifié afin d’intégrer le secteur de la production audiovisuelle au régime de compétitivité renforcée.
 
@@ -1434,7 +1399,6 @@ Compte tenu de ces éléments et des dernières prévisions de l’exercice arr�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p044-t146 pages=44 -->
 - **Titre** : Décliné par territoire, le nombre d’entreprises concernées s’établit comme suit :
@@ -1485,7 +1449,6 @@ L’exécution 2021 en AE de l’action 2 comprend les engagements réalisés su
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 45 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -1528,7 +1491,6 @@ Ces dépenses ont permis de financer les prestations d’alimentation au profit 
 Cette catégorie de dépense comprend :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 - l’entretien immobilier : 8,53 M€ en AE et 9,32 M€ en CP
 
@@ -1573,7 +1535,6 @@ Pour mener à bien les missions qui lui sont confiées, L’agence de l’outre-
 Après application de la mise en réserve gouvernementale (0,1 M€), la SCSP de LADOM s’est élevée en 2021 à 7,34 M€ en AE=CP (cf. partie opérateur du programme).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 47 -->
 
 ##### DEPENSES D'INVESTISSEMENT
 
@@ -1610,7 +1571,6 @@ Des crédits ont été affectés pour l’engagement d’un marché avec un maî
 Les crédits en AE ont permis de contractualiser un marché avec un maître d’œuvre privé dont la mission sera la conception puis la construction de 2 bâtiments d’hébergement au profit des stagiaires d’Hiva Oa (Polynésie française). Enfin un investissement important a été consenti pour une première phase de rénovation lourde des voiries et réseaux divers (VRD) du RSMA-R (Quartier Ailleret à St Denis).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 Depuis 2010, afin d’atteindre l’objectif des 6 000 bénéficiaires, la quasi-totalité des crédits d’investissement a été consacrée à l’adaptation capacitaire des fonctions indispensables à l’accueil immédiat des stagiaires (hébergement, alimentation et formation professionnelle). Cet objectif étant atteint, le schéma directeur infrastructure du SMA va permettre d’orienter les efforts sur la maintenance des infrastructures et sur les conditions de vie en internat au profit des stagiaires, mais de nouveaux d’efforts d’investissement vont devoir être consentis pour la réalisation des plans SMA 2025/2025+ et horizon 2030.
 
@@ -1651,7 +1611,6 @@ Trois mesures sont ainsi inscrites au PMFP :
 - l’accompagnement post-mobilité (APM), qui permet également au stagiaire d’assurer les dépenses liées à sa recherche d’emploi pendant une période de 2 mois après sa sortie de formation.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 49 -->
 
 LADOM est chargée de la gestion des aides en application de l’article L.1803-10 du code des transports.
 
@@ -1706,7 +1665,6 @@ Le montant total du financement pour 2021 s’est élevé à 0,28 M€ en AE et
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 L’accompagnement des jeunes constitue l’une des priorités de l’État en Nouvelle-Calédonie. En effet, 40  % des demandeurs d’emploi ont moins de 30 ans selon l’Institut de Développement des Compétences de la Nouvelle-Calédonie et 25% de la délinquance générale relèvent de ces derniers
 
@@ -1750,7 +1708,6 @@ Au 31 décembre 2021, l’exécution des crédits sur cette mesure spécifique s
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 51 -->
 
 - Chantiers de développement locaux
 
@@ -1803,7 +1760,6 @@ Après retraitement des erreurs d'imputation, les montants exécutés s'élèven
 L’institut de formation aux carrières administratives, sanitaires et sociales (IFCASS) prépare un public de jeunes ultramarins à la présentation de divers concours, prioritairement orientés vers les métiers de la santé et de l’accompagnement social. Dans ce cadre, il a pour objet d’assurer en priorité la formation de jeunes originaires d’outremer résidant dans leur département ou territoire d’origine.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 Par convention budgétaire du 28 février 2020, l’IFCASS bénéficie d'une subvention de 2,4 M€ répartis à raison de 1,15 M€ au titre des dépenses de fonctionnement et 1,25 M€ destinés à la remise aux normes « incendie » et « accessibilité » des bâtiments.
 
@@ -1832,7 +1788,6 @@ Le ministère des outre-mer a apporté un soutien financier à plusieurs collect
 En 2021, LADOM a bénéficié d'une dotation en fonds propres affectée à des opérations d’investissement (titre 7 – catégorie 72) à hauteur de 0,71 M€ en CP. Il s'agit de la dernière tranche de financement en vue du développement et de la modernisation des réseaux informatiques et du renouvellement du matériel.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 53 -->
 
 <!-- tableau id=p053-t161 pages=53 -->
 - **Titre** : ACTION 03 – Pilotage des politiques des outre-mer
@@ -1869,7 +1824,6 @@ L'action recouvre les dépenses courantes des trois entités du ministère des o
 Après un ralentissement de la dépense en 2020, l’action 3 a connu un fort rebond en 2021, notamment en raison de la mise en œuvre d’un nouveau référendum en Nouvelle-Calédonie. En outre, en raison de différentes crises sociales, le ministre a augmenté ses déplacements vers les territoires ultramarins au cours du dernier trimestre 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1905,7 +1859,6 @@ Par ailleurs, les consommations imputées par erreur sur l'action 1 de 0,7 M€
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 55 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1943,7 +1896,6 @@ Enfin, à noter que l’année 2021 a été marquée par l’étude commanditée
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 ##### Le Prêt de développement outre-mer (PDOM) AE = CP : 8,94 M€
 
@@ -1982,7 +1934,6 @@ Les actions de Business France, telles que prévues initialement, ont pour parti
 - 55 entreprises projetées ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 57 -->
 
 - 330 nouvelles entreprises qualifiées (répertoriées dans la base d’information) ;
 
@@ -2015,7 +1966,6 @@ L’Association pour le droit à l’initiative économique (ADIE) : en 2021, u
 L’ADIE a également maintenu en 2021 son action d’accompagnement et de financement des publics fragiles et reste ainsi conforme à sa mission : 53 % sont des femmes (contre 44 % au national) ; 25 % sont sans diplôme (contre 21%) et 77 % ont un niveau infra ou égal au baccalauréat ; 27 % ont moins de 30 ans (contre 25 %) ; 24 % étaient demandeurs d’emploi (contre 33 %) ; 54% touchent des revenus sociaux (contre 66 %)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 Par ailleurs, les entrepreneurs ultramarins exercent globalement dans les mêmes secteurs qu’au niveau national, avec une surreprésentation du secteur agricole :
 
@@ -2032,7 +1982,6 @@ France Active, acteur de la finance solidaire, a bénéficié de 0,3 M€ en AE
 Le ministère des outre-mer a soutenu des programmes visant à faire émerger des solutions innovantes pour un développement insulaire davantage autosuffisant, durable, inclusif et résilient, créateur d’activités et d’emplois, via des concours tels que Tech4Islands Awards ou encore dans le cadre d’un partenariat avec Outre-Mer Network.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Emploi outre-mer Programme n° 138 59 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2081,7 +2030,6 @@ Le programme 138 « Emploi outre-mer » vise à soutenir la politique de l'emp
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2100,7 +2048,6 @@ Le programme 138 « Emploi outre-mer » vise à soutenir la politique de l'emp
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Opérateurs Emploi outre-mer Programme n° 138 61 -->
 
 ## Opérateurs
 
@@ -2135,7 +2082,6 @@ Compte tenu de la baisse d’activité, LADOM a souhaité prendre les mesures n�
 \3. Renforcer les partenariats en outre-mer et en Hexagone
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Emploi outre-mer Programme n° 138 Opérateurs PLR 2021 -->
 
 ##### S’agissant du contrat d’objectifs et de performance entre LADOM et l’État 2021-2023
 
@@ -2175,7 +2121,6 @@ Les financements apportés par l’État ont connu les évolutions suivantes par
 - les versements effectués par les P123 et P138 en CP tiennent compte, conformément à la circulaire opérateurs 2021, du niveau de trésorerie prévisionnel à la fin de l’exercice, tel que renseigné par LADOM.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Opérateurs Emploi outre-mer Programme n° 138 63 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -2229,7 +2174,6 @@ Au 31/12/2021, LADOM voit son fonds de roulement augmenter de 1,33 M€ pour s�
 Le transfert du P123 est d’un montant de 13,081 M€, dont 2,043 M€ sont présentés en produits et le reliquat, en opérations pour compte de tiers.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Emploi outre-mer Programme n° 138 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p064-t141 pages=64 -->
 - **Titre** : TRÉSORERIE
@@ -2283,7 +2227,6 @@ L’augmentation de la trésorerie de LADOM s’explique notamment par l’encai
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Opérateurs Emploi outre-mer Programme n° 138 65 -->
 
 <!-- tableau id=p065-t141 pages=65 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2347,7 +2290,6 @@ Dans le cadre du Programme 123 – Opérations pour compte de tiers, LADOM a dé
 1,9 M€ ont été décaissés au titre de l’aide à la continuité territoriale.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Emploi outre-mer Programme n° 138 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p066-t161 pages=66 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2380,7 +2322,6 @@ LADOM s’est engagée dans une démarche volontariste pour respecter son plafon
 # PROGRAMME 123 : Conditions de vie outre-mer
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2407,7 +2348,6 @@ Les efforts d’apurement des restes à payer anciens ont été poursuivis, lib�
 ##### La mobilisation intégrale des moyens du programme 123 aura ainsi contribué, en 2021, à incarner le soutien de l’État au profit des territoires ultramarins et de leurs populations, et ce, malgré un contexte de la crise sanitaire.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Conditions de vie outre-mer Programme n° 123 69 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2420,7 +2360,6 @@ Les efforts d’apurement des restes à payer anciens ont été poursuivis, lib�
 ##### INDICATEUR 2.1 : Taux de réalisation des projets d'investissement du programme 123
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2472,7 +2411,6 @@ L’objectif n°1 « mieux répondre au besoin de logement social » permet de 
 Ce dernier mesure l’efficacité socio-économique de la politique de logement des populations ultramarines les plus modestes et la qualité de service rendu aux administrés. Il se décompose en deux sous-indicateurs.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Conditions de vie outre-mer Programme n° 123 71 -->
 
 Le premier sous-indicateur « nombre de demandeurs en attente d'un logement pour un logement attribué » , cherche à donner une vision de l’adéquation entre l’offre et la demande de logements sociaux, en comparant le stock des demandeurs non relogés par rapport au flux des demandeurs relogés.
 
@@ -2526,7 +2464,6 @@ N1 = CP consommés entre N et N+3
 N2 = AE consommés entre N et N+3 (montant de la subvention)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le sous-indicateur est la moyenne non pondérée de l’état de réalisation de l’ensemble des projets lancés entre N-1 et N-3.
 
@@ -2561,7 +2498,6 @@ Néanmoins, plus de 60% des projets ont été lancés depuis la contractualisati
 En 2021, un nouveau contrat a été mis en œuvre avec la Polynésie française, augmentant de facto le nombre de projets et élargissant le périmètre.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 73 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2624,7 +2560,6 @@ En 2021, un nouveau contrat a été mis en œuvre avec la Polynésie française,
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2654,7 +2589,6 @@ En 2021, un nouveau contrat a été mis en œuvre avec la Polynésie française,
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 75 -->
 
 <!-- tableau id=p075-t136 pages=75 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -2707,7 +2641,6 @@ En 2021, un nouveau contrat a été mis en œuvre avec la Polynésie française,
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p076-t172 pages=76 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2752,7 +2685,6 @@ En 2021, un nouveau contrat a été mis en œuvre avec la Polynésie française,
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 77 -->
 
 <!-- tableau id=p077-t164 pages=77 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -2793,7 +2725,6 @@ En 2021, un nouveau contrat a été mis en œuvre avec la Polynésie française,
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2839,7 +2770,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p080-t620 pages=80-81 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2856,7 +2786,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 81 -->
 
 <!-- tableau id=p081-t411 pages=81 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2873,7 +2802,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2922,7 +2850,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 Le programme 123 « Conditions de vie outre-mer » a fait l'objet d'un amendement ayant modifié le montant des crédits prévus dans le PAP 2021. Il s'agit de l'amendement AN-2222, présenté par le Gouvernement, qui majore de 30 M€ en AE et de 10 M€ en CP les crédits du programme. Cet abondement est destiné à financer les nouveaux contrats de redressement des collectivités territoriales (COROM) conformément aux recommandations du rapport Patient-Cazeneuve.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 83 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -2969,7 +2896,6 @@ Le décret n°2021-831 du 28 juin 2021 ouvrant 5,25 M€ en AE et 0,65 M€ en
 - un transfert de crédits hors titre 2 d'un montant de 0,8 M€ en CP à destination du programme 113 « paysages, eau et biodiversité » de la mission « écologie, développement et mobilité durables » et destiné au financement de la participation du ministère des outre-mer à l'organisation du congrès mondial de la nature (UICN) ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 - un transfert de crédits hors titre 2 d'un montant de 0,11 M€ en AE et CP à destination du programme 162 « interventions territoriales de l'État » de la mission « cohésion des territoires » et destiné au financement de la participation complémentaire du ministère des outre-mer à l'action chlordécone du programme d'interventions territorialisées de l'État ;
 
@@ -3000,7 +2926,6 @@ Le décret n°2021-831 du 28 juin 2021 ouvrant 5,25 M€ en AE et 0,65 M€ en
 - un transfert de crédits hors titre 2 d'un montant de 0,003 M€ en AE et CP en provenance du programme 165 « conseil d'État et autres juridictions administratives » de la mission « conseil et contrôle de l'État » ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 85 -->
 
 - un transfert de crédits hors titre 2 d'un montant de 0,03 M€ en AE et CP en provenance du programme 166 « justice judiciaire » de la mission «justice » ;
 
@@ -3037,7 +2962,6 @@ Le décret n° 2021-1509 du 19 novembre 2021 qui regroupe les mouvements suivant
 La loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 a procédé à l’ouverture de 82  M€ en AE et CP sur le programme 123 «  conditions de vie outre mer »  et a ainsi permis de couvrir les dépenses engagées par la Nouvelle-Calédonie pour la gestion de la crise sanitaire induites par le dispositif exceptionnel de quatorzaine (hors dépenses de santé) qui a été mis en place et de redonner ainsi des marges de manœuvre financière à la collectivité.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 La loi de finances rectificative de fin d’année n° 2021-1549 du 1er décembre 2021 a procédé à l’annulation de 9,35  M€ en AE de réserve de précaution sur le programme 123.
 
@@ -3075,7 +2999,6 @@ En conséquence, un retraitement des données est nécessaire afin de faire appa
 Le résultat du retraitement de ces données, tant en imputation qu’en montant, est recensé dans le tableau ci-après et permet de distinguer, pour l’ensemble du programme, les consommations 2021 au regard des crédits ouverts en loi de finances initiale pour 2021, déclinées par catégories de dépenses :
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 87 -->
 
 <!-- tableau id=p087-t114 pages=87-88 -->
 | Action | Intitulé de l'action | Titre | Compte budgétaire | LFI 2021 › AE | LFI 2021 › CP | Consommation Chorus 31/12/2021 › AE | Consommation Chorus 31/12/2021 › CP | Consommation retraitée des mouvements sur années antérieures - 31/12/2021 › AE | Consommation retraitée des mouvements sur années antérieures - 31/12/2021 › CP |
@@ -3147,10 +3070,8 @@ Le résultat du retraitement de ces données, tant en imputation qu’en montant
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 89 -->
 
 ### Dépenses pluriannuelles
 
@@ -3189,7 +3110,6 @@ Le détail des consommations du CCT sont précisées dans l'action 2 du programm
 Les données de consommation cumulées remontées par les territoires ont fait l'objet d'ajustements.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p090-t164 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3223,7 +3143,6 @@ Les données de consommation cumulées remontées par les territoires ont fait l
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 91 -->
 
 Le montant des engagements non couverts par des paiements au 31 décembre 2021 s'élève à 1,737 Md€. Il progresse de 129,6 M€ par rapport à fin 2020, alors que l'écart d'exécution entre les AE et les CP s'élève à 192  M€ grâce aux efforts menés pour maîtriser l'évolution des restes à payer.
 
@@ -3257,7 +3176,6 @@ Le travail d'apurement des restes à payer s'est également poursuivi avec la cl
 Les restes à payer progressent par rapport à l’exercice précédent de 7 %.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -3302,7 +3220,6 @@ La totalité des AE ouvertes par les décrets de transfert des 28 janvier et du 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 93 -->
 
 Deux types d'opérations ont été financés par le plan de relance :
 
@@ -3343,7 +3260,6 @@ L’activité « amélioration » avait été très fortement pénalisée en 2
 Dans les DROM, l’activité 2021 relative à la relance de l’accession sociale s’est surtout portée sur un travail de fond avec les opérateurs et les partenaires financeurs pour permettre le dépôt de nouveaux dossiers. Enfin, force est de constater que ce dispositif peine aujourd’hui à être mobilisé et nécessite d’être rénové, la demande dans les territoires étant conséquente.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### Amélioration de l’habitat privé : AE : 29,69 M€ - CP : 20,22 M€
 
@@ -3378,7 +3294,6 @@ Les 3 674 logements sociaux financés en 2021 se décomposent ainsi qu’il sui
 - 1 302 Logements locatifs très sociaux (LLTS) (soit 35%).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 95 -->
 
 ###### Tableau comparatif du nombre de logements financés par territoires
 
@@ -3416,7 +3331,6 @@ Cette augmentation de moyens se traduit concrètement dans le domaine de la cons
 A Mayotte, 15,12 M€ ont été engagés en AE, ce qui a permis le financement de 416 logements sociaux et très sociaux, ce qui correspond à un quasi-doublement par rapport à l’année 2020.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### Amélioration du parc locatif social : AE : 61,49 M€ - CP : 11,96 M€, dont 20 M€ en AE et 3,55 M€ en CP au titre du plan de relance
 
@@ -3461,7 +3375,6 @@ Ces crédits ont pu être mobilisés pour soutenir les collectivités dans diff�
 Après correction des erreurs d’imputations, le montant exécuté s’élève à 47,97 M€ en AE et 37,70 M€, réparti entre les dispositifs présentés ci-après.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 97 -->
 
 ##### Résorption de l’habitat insalubre (RHI) et travaux d’office : AE = 15,36 M€ - CP = 21,52 M€
 
@@ -3494,7 +3407,6 @@ En Guyane, la consommation s’est établie à 16,57 M€ en AE et 3,65 M€ e
 A Mayotte, 13,71 M€ d’AE ont été consommés, soit près du double par rapport à l’année précédente et 7,59 M€ en CP. Les opérations d’aménagement dont l’objectif est la production de foncier aménagé pour la réalisation de logements sociaux ont été menées soit par des collectivités en direct, soit par la Société immobilière de Mayotte (SIM), filiale de
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 CDC Habitat, soit enfin par l’Établissement public foncier et d’aménagement de Mayotte (EPFAM). Les crédits ont également permis de financer une partie du fonctionnement de cet établissement à hauteur de 3 M€ conformément la convention qui s’étend de 2017 à 2021 ainsi que celui de la Commission d’urgence foncière (CUF) dont l’objet est de régulariser les titres de propriété (0,7 M€).
 
@@ -3541,7 +3453,6 @@ La totalité des AE ouvertes par le décret de transfert du 28 janvier 2021 a é
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 99 -->
 
 <!-- tableau id=p099-t175 pages=99 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3592,7 +3503,6 @@ Les études suivantes ont été menées par la DGOM en 2021 :
 - l'action « soutien aux entreprises » du programme « emploi outre-mer » : exonérations de charges sociales patronales ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 - le dispositif d’aide au fret ;
 
@@ -3650,7 +3560,6 @@ En titre 3, les dépenses suivantes ont été financées :
 - l’IFRECOR menée au niveau national.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 101 -->
 
 ##### DÉPENSES D'INVESTISSEMENT
 
@@ -3697,7 +3606,6 @@ Les raisons de l’écart à la prévision des montants programmés dans le LFI 
 Au titre du contrat de convergence et de transformation, 475,93 M€ ont été contractualisés sur le programme 123 de l’action 2, pour les 5 DROM et ainsi que pour les 5 collectivités d’outre-mer (Saint-Pierre et Miquelon, Wallis-et-Futuna, Saint-Martin et Polynésie Française).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 Le Contrat de développement territorial (CDT) de la Polynésie française a été signé le 30 mars 2021 pour un montant contractuel de 88,6 M€. Il couvre la période 2021-2023, alors que les CCT des autres territoires couvrent la période 2019-2022.
 
@@ -3750,7 +3658,6 @@ L’exécution 2021 démontre une dynamique de gestion financière malgré la cr
 - la prévention du risque requins (1 ,1 M€).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 103 -->
 
 CCT de la Martinique : AE = 3,14 M€   CP = 0,65 M€
 
@@ -3811,7 +3718,6 @@ Le CDT 2021-2023 comprend 2 volets :
 - volet "communes" pour les investissements communaux (adduction en eau potable, assainissement des eaux usées, gestion des déchets).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ###### 1. Contrat de développement et de transformation – volet Pays
 
@@ -3874,7 +3780,6 @@ Le CDT Communes a été signé à Paris par le premier ministre, le ministre des
 2021 est la première année d’exécution du contrat sur le volet Pays, 7,2 M€ ont été engagés.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 105 -->
 
 En raison de la mise en place tardive du contrat et des délais de traitement de l’appel d’offre, l’engagement de la programmation 2021 du Volet Communes n’a pu avoir lieu avant la fin de l’année, ce qui justifie l’absence de paiements à ce stade.
 
@@ -3922,7 +3827,6 @@ Les derniers engagements sur cette génération de contrats ont été effectués
 Suite à un EJ clôturé avant la fin de l’opération, la Guyane et Mayotte ont dû faire un engagement de rattrapage.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### III - Contrat de développement (CDEV)
 
@@ -3976,7 +3880,6 @@ Malgré un exercice 2021 marqué par un contexte sanitaire et économique peu fa
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 107 -->
 
 En 2021 les opérations engagées concernent :
 
@@ -4027,7 +3930,6 @@ Actions en faveur de l’environnement   AE : 1,14 M€   CP : 1,9 M€
 L’IFRECOR mobilise plusieurs conventions. En administration centrale, 0,17 M€ en AE et 0,23 M€ ont été consommés à ce titre. La Polynésie Française a consommé en 2021, 53 k€ en AE et en CP sur des projets liés au tourisme et loisirs marins, approvisionnement en nourriture et opportunités de pêche lagonaires et côtière, protection littoral et adaptation au changement climatique, bio-prospection et recherche et éducation, assainissement des eaux et lutte contre les pollutions. De même, la Nouvelle-Calédonie a consommé au titre de l’IFRECOR 0,07 M€ en AE et en CP destinée à financer la mise en œuvre de la poursuite de l’étude « Usages-fréquentations » et 0,05 M€ ont été payés pour des dossiers engagés les années antérieures.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 L’Office national des forêts (ONF) : la convention signée en 2021 avec l’Office national des forêts (ONF) a été engagée à hauteur 0,1 M€ dont 0,08 M€ ont été liquidés.
 
@@ -4056,7 +3958,6 @@ La Réunion a passé des conventions pour le dépistage de la leucose bovine enz
 La Guyane a engagé 7 opérations pour un montant de 1,31 M€ et versé 0,66 M€  de CP. La principale opération est l’éclairage de la Matourienne, portée par la CTG, qui a bénéficié d’une subvention de 1 M€.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 109 -->
 
 <!-- tableau id=p109-t161 pages=109 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Continuité territoriale
@@ -4100,7 +4001,6 @@ L'attributaire de la Délégation de service public (DSP) assure le service publ
 A l’occasion du renouvellement de la DSP en 2021, l’imputation a été établie à tort en catégorie 32, subvention pour charge de service public. L’ancienne DSP est imputée en dépenses d’intervention.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### DEPENSES D’INTERVENTION
 
@@ -4134,7 +4034,6 @@ LADOM a émis 14 616 mesures de transport au titre du programme PME, soit une re
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 111 -->
 
 Passeport pour la mobilité de la formation professionnelle
 
@@ -4183,7 +4082,6 @@ L'attributaire de la DSP assure le service public pour les deux lignes maritimes
 Rapporté à la loi de finances initiale, les crédits consommés sur les titres 3 et 6 pour l’exercice connaissent au 31 décembre 2021, une progression de +7,5 % en AE et de 6,5% en CP, qui s’explique essentiellement par les conditions de renouvellement de la DSP maritime et de retards dans la transmission de certaines factures de fioul.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### Desserte aérienne de Wallis-et-Futuna AE = CP : 2, 88 M€
 
@@ -4227,7 +4125,6 @@ A l’instar des autres dispositifs de la continuité territoriale, le FEBECS a 
 L’exécution 2021 en AE de l’action 4 comprend les engagements réalisés sur l’année à hauteur de 13,15  M€ et des retraits d’engagements à hauteur de 0,4 M€ qui réduisent d’autant l’exécution issue de Chorus.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 113 -->
 
 <!-- tableau id=p113-t172 pages=113 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4263,7 +4160,6 @@ L’aide au logement étudiant est un dispositif temporaire et transitoire mis e
 Le ministère des outre-mer finance un programme de soutien à la production audiovisuelle en attribuant des subventions aux sociétés de production. En 2021, 0,22 M€ (en AE) ont ainsi été consacrés au secteur audiovisuel. Ces crédits ont favorisé la production de 33 documentaires et fictions, principalement consacrés aux thématiques culturelle, historique, environnementale et d’actualité des outre-mer.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### CATÉGORIE 63 – TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES AE : 5,88 M€ - CP : 6,26 M€
 
@@ -4306,7 +4202,6 @@ Le ministère des outre-mer a choisi notamment de soutenir les actions de santé
 - la santé sexuelle : actions de prévention contre les infections sexuellement transmissibles (IST) et d’accompagnement des familles, notamment en Guyane. L’infection par le VIH est encore très active dans les départements des Antilles et en Guyane et doit être combattue en poursuivant les actions d’information, de sensibilisation et de promotion de la santé sexuelle ; le ministère des outre-mer contribue également aux actions du planning familial dans les DROM ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 115 -->
 
 - la participation financière aux études menées par l’Observatoire français des drogues et des tendances addictives (OFDT) ;
 
@@ -4349,7 +4244,6 @@ Le ministère des outre-mer réserve par ailleurs une enveloppe financière afin
 Le ministère a également soutenu d’autres projets sociaux-culturels, dont un versement de 0,2 M€ en AE = CP pour la Fondation pour la mémoire de l’esclavage.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### Jeunesse et sports : AE=1,26 M€ ; CP=1,28 M€
 
@@ -4396,7 +4290,6 @@ L’exécution 2021 en AE de l’action 6 comprend les engagements réalisés su
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 117 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -4427,7 +4320,6 @@ Les projets sont organisés autour de trois axes :
 Un effort particulier est consacré au renforcement de l’organisation de la réponse de sécurité civile et des moyens dédiés à Wallis-et-Futuna soumis à de nombreux risques naturels avec des moyens de sécurité civile limités, dont l’emploi est coordonné directement par l’administrateur supérieur.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 Les consommations par territoires ont été les suivantes (tous titres confondus):
 
@@ -4474,7 +4366,6 @@ Les transferts aux ménages recouvrent les situations suivantes :
 La consommation des crédits FSOM en catégorie 61 représente 2,95 M€ en AE et en CP.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 119 -->
 
 ##### CATEGORIE 62 - TRANSFERT AUX ENTREPRISES : AE = 3,05 M€ CP = 3,05 M€
 
@@ -4509,7 +4400,6 @@ Ainsi, au 31 décembre 2021, l’exécution sur cette ligne budgétaire s’éta
 La consommation de CP progresse également d’année en année et s’élève à 12,06 M€ permettant le paiement de 21 dossiers. Enfin, 2 dossiers, se rapportant au groupe scolaire Copaya à Matoury (12 classes) et à la reconstruction du groupe scolaire Maximilien Saba Phase 1 à Kourou) ont été soldés.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### Dotation spéciale de construction et d'équipement des lycées et des collèges en Guyane : 56,96 M€ en AE et 24,20 M€ en CP
 
@@ -4542,7 +4432,6 @@ A la demande du gouvernement de Nouvelle-Calédonie, une subvention exceptionnel
 Le soutien exceptionnel de 122 M€ en AE=CP alloué à la Nouvelle-Calédonie a été financée par la loi de finances rectificative du 17 juillet 2021 à hauteur de 82 M€ en AE=CP, par le dégel de la réserve de précaution pour 25 M€ en AE et 24,1 M€ de CP et par un redéploiement mis en œuvre en gestion pour le reliquat.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 121 -->
 
 0,42 M€ en AE et 0,26 M€ de CP ont été financés sur du titre 3 pour des dépenses de prise en charge d’hébergement, de restauration, de transport et de logistique dans le cadre des renforts sanitaires demandés par le gouvernement de Nouvelle-Calédonie.
 
@@ -4579,7 +4468,6 @@ Créé en 1971, le fonds intercommunal de péréquation (FIP) est actuellement r
 Les contributions de l’État à la reconversion polynésienne demeurent stables ces dernières années ce qui constitue un signal fort de l’engagement de l’État vis-à-vis des communes dans un contexte où la contribution du Pays a fortement diminué pour les exercices 2021 et 2022. Elle se répartit en 2 enveloppes :
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### 1) - Dotation territoriale pour l'investissement des communes (DTIC) : 9, 05 M€ en AE=CP
 
@@ -4620,7 +4508,6 @@ Parmi les chantiers structurants engagés en 2021, on recense :
 - bétonnage de la route territoriale de Rikitea (tranche 2).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 123 -->
 
 ##### Ventilation de la programmation 2021
 
@@ -4640,7 +4527,6 @@ Parmi les chantiers structurants engagés en 2021, on recense :
 L’exécution 2021 en AE de l’action 7 comprend les engagements réalisés sur l’année à hauteur de 0,57 M€ et des retraits d’engagements à hauteur de 0,19 M€ qui réduisent d’autant l’exécution issue de Chorus.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p124-t172 pages=124 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4691,7 +4577,6 @@ La réalisation au 31 décembre 2021 s’établit ainsi à 0,57 M€ en AE et 0
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 125 -->
 
 <!-- tableau id=p125-t318 pages=125 -->
 - **Titre** : ACTION 08 – Fonds exceptionnel d'investissement
@@ -4722,7 +4607,6 @@ L’exécution 2021 en AE de l’action 8 comprend des opérations nouvelles sur
 Créé par l’article 31 de la Loi pour le développement économique des outre-mer du 27 mai 2009 (LODEOM), le Fonds exceptionnel d’investissement (FEI) a pour objet de soutenir l’investissement dans les départements et collectivités d’outre-mer en apportant une aide financière de l’État aux personnes publiques qui réalisent des projets portant sur des équipements publics collectifs. Ces investissements participent de manière déterminante au développement économique, social, environnemental et énergétique local, en complément des contrats de développement, de convergence et de transformation.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 L’écart constaté entre les AE prévues en LFI 2021 à hauteur de 110 M€ et l’exécution sur cette action résulte de :
 
@@ -4762,7 +4646,6 @@ Le FEI est également mobilisé dans le cadre du cofinancement du dernier Contra
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 127 -->
 
 <!-- tableau id=p127-t476 pages=127 -->
 - **Titre** : Le tableau ci-dessous précise les montants engagés pour chacun des territoires (y.c. les constructions scolaires de Mayotte (*)) pour un montant de 85,38 M€.
@@ -4784,7 +4667,6 @@ Le FEI est également mobilisé dans le cadre du cofinancement du dernier Contra
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p128-t399 pages=128-131 -->
 - **Titre** : Projets FEI -  2021
@@ -4909,7 +4791,6 @@ Le FEI est également mobilisé dans le cadre du cofinancement du dernier Contra
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 131 -->
 
 La consommation des crédits de paiement s’élève à 48,63 M€, (tant sur les engagements de l’année 2021 que sur ceux des années antérieures). 45 opérations ont été soldées en 2021.
 
@@ -4918,7 +4799,6 @@ La consommation des crédits de paiement s’élève à 48,63 M€, (tant sur l
 En 2021, les investissements financés sur l’enveloppe FEI ont représenté un montant total de 19,93 M€ en AE et ont concerné les opérations suivantes :
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ##### Contrat de redynamisation des sites de défense (CRSD) et plans locaux de redynamisation (PLR)
 
@@ -4965,7 +4845,6 @@ La totalité des AE ouvertes par le décret de transfert du 28 janvier 2021 a é
 Le plan de relance a financé sur cette action de l'ingénierie au profit des collectivités territoriales ultramarines.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 133 -->
 
 <!-- tableau id=p133-t152 pages=133 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5001,7 +4880,6 @@ L’exécution 2021 comprend :
 S’agissant des bonifications au profit des collectivités territoriales, la lettre de cadrage 2021 entre le ministère des outre-mer et l’AFD prévoyait une enveloppe globale de bonification de 34,7 M€ en AE (contre 33,7 M€ en 2020). Ce montant est en ligne avec celui prévu par le PAP 2021, 36,3 M€. Cette enveloppe était assortie d’une cible de répartition entre la bonification du Prêt secteur public bonifié (PSP-B) à hauteur de 12  M€ et celle du Prêt secteur public-vert (PSP-Vert) à hauteur de 22,47 M€ auquel s'ajoute un montant de 0,23 M€ dédié au dispositif de préfinancement du FCTVA à Mayotte.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 NB : En raison d'insuffisance de CP en fin de gestion, 1 M€ ont été payés en charge à payer début 2022.
 
@@ -5030,7 +4908,6 @@ Le montant global des investissements financés grâce aux prêts continue sa pr
 10,2 M€ de bonification ont été utilisés pour l’activité de prêt en PSP-B classique (hors dispositif FCTVA) qui recouvre essentiellement en 2021 les programmes d’investissements des collectivités de Guyane et de Mayotte, les petites communes de moins de 10 000 habitants, et les projets des collectivités ultramarines liés au traitement des déchets ou à impact social. Le nombre d’octrois en PSP-B (46) est en stable par rapport à l’exercice 2020 (47), mais s’avère légèrement en retrait au regard des exercices précédents (71 en 2019, contre 52 en 2018 et 55 en 2017). Par ailleurs, on observe une contraction des volumes d’engagements au global (-22 %), dans des proportions toutefois variables selon les territoires, liée également à un volume de bonification moins important (-15 %). Le niveau des engagements 2021 s’inscrit ainsi en diminution par rapport aux volumes observés sur les exercices 2020 (216 M€), 2019 (425 M€), 2018 (219 M€) et 2017 (181 M€).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 135 -->
 
 ##### Répartition par type de bénéficiaire
 
@@ -5049,7 +4926,6 @@ Les projets bonifiés financés en 2021 ont majoritairement porté sur le cofina
 Les volumes d’engagement en PSP-Vert ont atteint 219 M€, en progression de 41 % par rapport à l’exercice précédent, qui notait déjà une hausse de 31% par rapport à 2019. Le nombre de concours octroyés est également plus important (41 contre 34 en 2020), et le montant moyen des prêts bonifiés en PSP-Vert est en progression à 5,3 M€ (+0,9 M€). La consommation de bonification augmente de près de 30% par rapport à 2020, pour une hausse du volume d’engagements encore plus importante. Cette amélioration de l’effet levier s’explique principalement par la baisse continue des taux depuis 2019, qui impacte le niveau de bonification nécessaire à l’atteinte du taux plancher de 0% sur les prêts consentis Dans les DROM, La Réunion demeure le territoire avec le plus fort volume d’engagements PSP-Vert, avec 82 M€ octroyés au travers de 19 concours. La Martinique, second DROM en volume d’engagements avec 47,4 M€ de PSP-Vert, connaît une augmentation de 33% de sa consommation d’AE de bonification. La plus forte augmentation des engagements est constatée en Polynésie française, qui concentre 17 M€ d’octrois de PSP-Vert en 2021. La Nouvelle-Calédonie connait également une hausse de 33 % de ses engagements et représente une part de bonification semblable à celle de la Polynésie – les deux territoires comptabilisant près de 19% de la bonification mobilisée.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 La progression des engagements sur ces trois géographies illustre bien le verdissement progressif des investissements d’une part croissante des collectivités dans les Outre-mer. La Guadeloupe passe en troisième position, tout en restant stable par rapport à 2020, avec un volume d’engagements avec 36,8  M€ de PSP-Vert, pour 4 concours. A Mayotte, la situation financière des collectivités locales reste fortement impactée par les effets de la crise sanitaire, et peu compatible avec un endettement soutenable. Les besoins d’emprunt des collectivités locales sont également atténués par le fort subventionnement de l’investissement public sur le territoire. Compte tenu de cette situation, l’AFD n’a pas pu octroyer de PSP-Vert sur la géographie en 2021. En Guyane, les collectivités demeurent impactées par les conséquences économiques et sociales de la crise sanitaire, toutefois un important concours a été accordé à la Collectivité territoriale de Guyane pour le financement de son programme d’investissement, marquant le retour du PSP-Vert sur cette géographie. La hausse globale des engagements en prêts est à mettre en regard de la forte activité des différentes géographies en matière d’accompagnement technique des collectivités sur leurs projets environnementaux et en faveur du climat, au travers notamment des subventions FOM.
 
@@ -5070,7 +4946,6 @@ Dans le cadre de l’initiative outre-mer en commun, et pour lutter contre les e
 Outre le soutien à l’assainissement de la situation financière des collectivités territoriales, financé sur l’action 6 du programme 123, le dispositif COROM, introduit en 2021, prévoit également une enveloppe de 4,5 M€ en AE=CP sur trois ans pour financer une assistance technique de l’AFD auprès des collectivités ayant signé un contrat. Sept communes dans les cinq départements et régions d’outre-mer (Guadeloupe, Guyane, La Réunion, Martinique et Mayotte) en ont ainsi bénéficié en 2021 pour un montant de 1,1 M€ en CP.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 137 -->
 
 ###### 3- Fonds outre-mer (FOM), financé par le plan de relance (30,1 M€ en AE et 4,5 M€ en CP )
 
@@ -5087,7 +4962,6 @@ En termes de répartition géographique, avec un volume total de plus de 3,9 M�
 En termes de secteur d’intervention, plus de 87 % des financements autorisés, soit près de 12 M€, relèvent de la composante prioritaire du FOM, soit l’appui en ingénierie aux maîtrises d’ouvrage publiques, en amont ou la mise en œuvre concrète des projets des collectivités. Sur les 37 demandes ayant reçu un avis favorable du comité de pilotage, les appuis autorisés à titre dérogatoire sont au nombre de 9. Ceux-ci ont ciblé le renforcement des capacités des collectivités locales, comme Saint-Martin, la Collectivité territoriale de Guyane, et plusieurs collectivités de Guadeloupe, de Martinique et de Mayotte pour la mise en œuvre et le suivi des PS2E ; ainsi que la réalisation d’études ciblées, telles que la cartographie de l’aléa submersion marine à Nouméa, et une étude flux-stock et valorisation des déchets à Mayotte. Le ticket moyen des projets autorisés augmente sensiblement par rapport à la première année de mise en œuvre du FOM, atteignant 0,23 M€ en 2021, contre 0,15 M€ en 2020. Les montants financés demeurent néanmoins très hétérogènes, avec des projets compris entre 0,03 M€ et 1,5 M€.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5137,7 +5011,6 @@ En termes de secteur d’intervention, plus de 87 % des financements autorisés
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Conditions de vie outre-mer Programme n° 123 139 -->
 
 Les principaux opérateurs financés par le programme 123 sont :
 

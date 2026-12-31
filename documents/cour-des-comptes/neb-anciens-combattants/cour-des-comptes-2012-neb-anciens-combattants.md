@@ -98,7 +98,6 @@ Le programme 158 est destiné à financer trois dispositifs d’indemnisation en
 - le décret n° 99-778 du 10 septembre 1999 instituant une commission pour l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’Occupation (la LFI 2012 affecte 23,5 M€ de CP à ce dispositif),
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 - le décret n° 2000-657 du 13 juillet 2000 instituant une mesure de réparation pour les orphelins dont les parents ont été victimes de persécutions antisémites (la LFI 2012 affecte 37,04 M€ de CP à ce dispositif),
 
@@ -113,7 +112,6 @@ L’instruction des dossiers de spoliations est réalisée par la Commission pou
 Les masses budgétaires en jeu : la mission représente 3,15 Md€ de crédits de paiement, somme à laquelle il faut ajouter 505 M€ de dépenses fiscales (rattachées au seul programme 169), ce qui porte son montant budgétaire global à 3,655 Md€. Pour les trois programmes, les masses budgétaires en jeu sont détaillées dans le tableau figurant ci-après.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 7 -->
 
 <!-- tableau id=p007-t173 pages=7 -->
 | Md€ programme | Mission Anciens combattants, mémoire et liens avec la nation › Intitulé du programme |  | Mission Anciens combattants, mémoire et liens avec la nation › AE | Mission Anciens combattants, mémoire et liens avec la nation › % de la mission | Mission Anciens combattants, mémoire et liens avec la nation › CP | Mission Anciens combattants, mémoire et liens avec la nation › % de la mission |
@@ -153,7 +151,6 @@ Recommandation n°4 : pour le programme 158, les indemnisations versées aux orp
 - Recommandation n°5 : le montant de la dépense fiscale rattachable aux dispositifs d’indemnisation du programme 158 doit figurer, en tant que tel, dans le projet annuel de performance de ce programme, ce qui devrait être fait pour 2013, selon les services du Premier ministre.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 9 -->
 
 ## I - Les dépenses de l’exercice et la gestion des credits
 
@@ -200,7 +197,6 @@ Programme 167 et 169 : Il s’agit essentiellement d’annulations de crédits e
 - En CP, les reports s'élèvent à 35,72 M€, exclusivement sur le hors titre 2.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 11 -->
 
 Programme 158 : Les écarts entre les crédits de la LFI 2012 et les crédits disponibles s’élèvent à 8 M€ en AE et 8,6 M€ en CP hors titre 2. Cet écart se justifie par la loi de finances rectificative n°3, en date du 29 décembre 2012, qui a annulé 8,84 M€ en AE et 8,87 M€ en CP. Cette annulation a porté sur les seuls crédits hors titre 2 et a conduit à annuler l’intégralité de la réserve, préalablement majorée par un surgel de 2 M€, décidé par la LFR de juillet 2012. C’est cette annulation qui explique un taux de réalisation de la LFI réduit à 83,7%. Elle a porté sur les crédits affectés aux victimes des spoliations dont la réalisation dépend de l’avancement des dossiers instruits par la CIVS. En revanche, les crédits affectés aux rentes ont connu un niveau de réalisation plus important.
 
@@ -221,7 +217,6 @@ Pour le titre 2 :
 Programme 167 : La prévision de la baisse des dépenses de personnel entre 2012 et 2011 avait été prise en compte par la LFI 2012 (86,77 M€ budgétés pour 83,4 M€ de dépenses). L'excédent dégagé en gestion porte sur les crédits destinés au CAS Pensions  qui a fait l'objet, pour partie (1,7 M€), d'un virement vers la mission Défense afin de compléter le financement des dépenses de CAS Pensions.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Programme 169 : La LFI 2012 ne comprend plus de crédits de titre 2 à la suite de la dissolution de la direction des statuts, des pensions et de la réinsertion sociale (DSPRS) décidée par le comité de modernisation des politiques publiques du 12 décembre 2007 et la reprise de ses missions par les autres services du ministère, relevant budgétairement de la mission Défense (programme 212 - Soutien de la politique de la défense), et par l’OANCVG.
 
@@ -238,7 +233,6 @@ Programme 169 : La tendance de l'évolution des dépenses avait été anticipée
 Programme 158 : Les moindres dépenses réalisées sur le dispositif d’indemnisation (titre 6) s’élèvent à de 6,6 M€ d’AE et 10,4 M€ de CP. Cette évolution résulte, d’une part, d’une baisse du coût du dispositif de spoliations (nombre de dossiers moindre et diminution du coût moyen constaté en 2012) et, d’autre part, de l’ajustement de la mensualité de décembre concernant les rentes. En effet, les arrérages mensuels prévus au titre des dispositifs des décrets de 2000 et 2004 font, depuis cette année, l’objet d’une délégation, par convention forfaitaire passée avec l’ONAC-VG, permettant d’engager au moment de sa mise en œuvre, l’intégralité des mensualités à couvrir en AE, calculées forfaitairement à partir des effectifs de crédirentiers identifiés en fin d’année N-1. Les crédits de paiements sont consommés mensuellement selon l’échéancier prévu au titre de la convention. La dernière mensualité de l’année a ainsi fait l’objet d’un ajustement en fonction du nombre de crédirentiers vivants au 30 novembre 2012, expliquant le décalage constaté entre les AE et les CP.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 13 -->
 
 Par application de ces dispositions, les dépenses d’intervention ne couvrent que 11 mois de rentes versées, puisque la mensualité de janvier 2013, budgétée en LFI 2012, n’a pas été versée à l’ONAC-VG, par imputation sur des crédits 2012, mais a été payée, en début de gestion 2013, sur des crédits 2013. Cette modification du calendrier des versements entraine une moindre consommation de 7,3 M€. Ainsi, en 2012 la DSAF et l’ONACVG ont pleinement appliqué les préconisations qui lui ont été faites par la Cour en matière de séparation des exercices.
 
@@ -263,7 +257,6 @@ Programme 167 :
 La journée défense et citoyenneté (action 1) : Les crédits de cette action permettent de financer l’organisation et la mise en œuvre de la journée défense et citoyenneté (JDC) qui sensibilise chaque année environ 750 000 jeunes aux droits et devoirs du citoyen. La dotation inscrite dans la loi de finances initiale (LFI) 2012, hors titre 2, s’élevait à 30,94 M€ en autorisations d’engagement (AE) et 19,94 M€ en crédits de paiements (CP). L’écart entre AE et CP s’explique par le renouvellement et l’engagement en 2012 du marché pluriannuel de secourisme pour les années 2013-2015.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La politique de mémoire (action 2) : Les crédits hors titre 2, s’élèvent à 11,31 M€ en AE et en CP soit une hausse de 2,21 % en AE et de 2,74 % en CP par rapport à la LFI 2011. Cette hausse s'explique par la poursuite d’un programme de rénovation des sépultures en France et à l’étranger, à hauteur de 4,75 M€, s’inscrivant dans l’objectif des commémorations du centenaire de la Première Guerre mondiale ainsi que du soixante-dixième anniversaire de la Résistance intérieure, de la Libération du territoire national et de la victoire contre le nazisme.
 
@@ -288,7 +281,6 @@ Il n’y a aucune évolution dans la méthodologie développée au titre de la r
 - les dépenses de frais de gestion de la CNMSS, qui a repris la totalité de l'activité remboursement des soins médicaux gratuits et d'appareillage hors étranger depuis le 1er janvier 2011, sont identiques à 2011, soit 4,72 M€ ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - les dépenses liées aux frais d'expertise médicale, pour l'instruction des demandes de pensions PMI, suivies depuis le 1er janvier 2011 par la DRH-MD, ont été provisionnées à hauteur de 1 M€ comme en 2011 ;
 
@@ -305,7 +297,6 @@ Il n’y a aucune évolution dans la méthodologie développée au titre de la r
 - La réparation des conséquences sanitaires des essais nucléaires français (action 6) : Le 5 janvier 2010 a été promulguée la loi n° 2010-2 relative à la reconnaissance et à l'indemnisation des victimes des essais nucléaires français. Les conditions d'application de cette loi sont fixées par décret n° 2010-653 du 11 juin 2010, modifié par décret 2012-604 du 30 avril 2012. Les conditions de recevabilité des demandes d’indemnisation des victimes sont étendues tandis que le zonage de référence et la liste des maladies radio induites sont élargis. La dotation 2011 est reconduite en 2012 pour le même montant, soit 10 M€, alors même que le niveau de dépenses de 2011 est très faible. Par ailleurs, le ministère ne fournit pas d’information sur les ayant-droits potentiels, sur le nombre de dossiers déposés et sur les indemnisations versées.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 17 -->
 
 Programme 158 :
 
@@ -330,7 +321,6 @@ Des incertitudes demeurent cependant, des dossiers à forte cote sont susceptibl
 -Nouveaux dossiers (rentes et capitaux) : estimation de 30 nouveaux dossiers attendus pour l’année 2012 dont 12 rentes nouvelles et 18 capitaux nouveaux à mettre en paiement en 2012, pour un coût prévisionnel de 554 513 €.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - Indemnisation des orphelins de parents victimes d’actes de barbarie (action 2) :
 
@@ -347,7 +337,6 @@ De manière plus générale, les nouveaux dossiers pris en compte dans la constr
 - Les crédits affectés à la réparation des conséquences sanitaires des essais nucléaires français s’élèvent à 10 M€, ce qui n’est pas en cohérence avec le niveau des dépenses constatées. Il serait souhaitable que le ministère fasse figurer dans les documents budgétaires des informations sur les demandes formulées et instruites par ses services.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 19 -->
 
 - Pour le programme 158, la pyramide des âges des bénéficiaires ne permet pas de prévoir une sortie massive du dispositif et aucune forclusion n’est annoncée. La stabilité du dispositif et les perspectives démographiques ne vont pas faire évoluer les montants budgétaires dans les années à venir.
 
@@ -368,7 +357,6 @@ Ainsi, le montant total de la réserve de précaution sur les crédits LFI 2012 
 Par ailleurs, la circulaire précitée a prévu, sur les autres titres, en complément de la mise en réserve de précaution, un gel au titre de la mise en place du fonds Etat exemplaire. Ces crédits gelés sont rétrocédés au responsable de programme si celui-ci a rempli ses objectifs environnementaux, à défaut, les crédits abondent le fond. Ce gel a atteint 0,21 M€ pour la mission en AE/CP dont 0,17 M€ sur le programme 167, porté par la direction du service national (DSN), et 0,04 M€ sur le programme 169, porté par le BOP Réparation.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Répartition de la réserve :
 
@@ -399,7 +387,6 @@ Levée de la réserve : Les crédits de titre 2 de la mission étant excédentai
 - Programme 158 : annulation de l’intégralité de la réserve à hauteur des montants gelés
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 21 -->
 
 A la différence des années précédentes au cours desquelles le fonds état exemplaire avait été levé aux mois de juillet-août, le gel pour 2012 des programmes 167 et 169 (0,21 M€ en AE=CP) n'a été levé que le 31 décembre 2012. Les crédits correspondants ont vocation à être reportés sur 2013.
 
@@ -418,7 +405,6 @@ A l’instar des exercices précédents, les dépenses exécutées en 2012 au ti
 Les dépenses obligatoires de 2012 correspondent aux « dépenses pour lesquelles le service fait a été certifié au cours de l’exercice précédent et dont le paiement n’est pas intervenu » au 31 décembre (Article 184 du décret du 7 novembre 2012) c’est à dire les charges à payer qui concernent le montant prévisionnel des majorations payées par les mutuelles en 2012 et prévues d'être remboursées par l'Etat en 2013. Il a été inscrit en LFI 2013 à 263 M€ à ce titre.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - L’exécution ne révèle pas de difficultés particulières. Les divers programmes ne font pas l’objet de mesures de régulation d’importance ni d’ouverture de crédits supplémentaires en gestion. Le niveau d’exécution est élevé ce qui confirme une bonne prévision budgétaire.
 
@@ -437,7 +423,6 @@ Le plafond d'emploi 2012 de la mission s’élève à 1 619 ETPT, soit une évol
 -les emplois rattachés aux programmes 158 concernent les collaborateurs rattachés à la CIVS dont l’activité varie en fonction du nombre de dossiers d’indemnisation. Le plafond d’emplois pour 2012 s’élève à 32 ETPT. Il a subi un abattement technique de 5 ETPT par rapport à 2011 afin de rapprocher le plafond autorisé de la consommation constatée.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 23 -->
 
 En exécution, l’écart entre l’effectif moyen exécuté de 2011 et de 2012 représente – 763 suppressions d’effectifs, soit + 14 ETPT par rapport à l’objectif de la LFI, ce qui traduit la sur-exécution du schéma d’emploi pour le programme 167. Pour le programme 158, on observe une consommation de 23 ETPT en 2012 contre 24 ETPT sur l’année 2011 et 28 ETPT en 2010.
 
@@ -458,7 +443,6 @@ Les effectifs : sur la période 2009-2013, l'ONAC-VG conduit une politique de ra
 De 2009 à 2012, il en résulte la variation suivante :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t173 pages=24 -->
 |  | Total ETP 2008 | 2009 | 2010 | 2011 | 2012 | Total ETP 2012 |
@@ -481,7 +465,6 @@ En 2011, l’Office a repris les trois services de la DSPRS chargés des anciens
 -en 2011, 120 K€ pour la mise à disposition de personnel au sein de la fondation pour la mémoire de la guerre d’Algérie et des événements au Maroc et en Tunisie, ainsi que 13 504 € pour le remboursement des heures supplémentaires défiscalisées ;
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 25 -->
 
 -en 2012, 110 K€ pour la mise à disposition de personnel au profit de la fondation pour la mémoire de la guerre d’Algérie et des événements au Maroc et en Tunisie, ainsi que 257 529 € pour le remboursement des heures supplémentaires défiscalisées.
 
@@ -500,7 +483,6 @@ Crédits de fonctionnement : La SCSP est de 12,63 M€ en 2012 ; elle baissera �
 Programme 169 : Les dépenses fiscales de la mission sont rattachées au seul programme 169. Elles recouvrent cinq mesures :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t187 pages=26-27 -->
 - **Titre** : Les dépenses fiscales du programme 169
@@ -517,7 +499,6 @@ Programme 169 : Les dépenses fiscales de la mission sont rattachées au seul pr
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 27 -->
 
 (NC = Non Chiffré par les services de la direction de la législation fiscale car d'un montant négligeable.)
 
@@ -532,7 +513,6 @@ Programme 158 : le projet annuel de performance pour 2012 ne fait apparaître au
 Selon la directrice de la législation fiscale (lettre à l’agent comptable de l’ONAC-VG en date du 6 octobre 2006), les différents dispositifs précités sont exonérés de déclaration au titre de l’impôt sur le revenu par application de l’article 81 du Code général des impôts qui prévoit que sont affranchis de l'impôt : « 4° a. Les pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre ainsi que la retraite du combattant mentionnée aux articles L.255 et L.257 de ce même code. »
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Pour autant, l’article 81-4 du CGI ne concerne que la retraite du combattant et les pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre ainsi. Or ce code ne traite pas explicitement des rentes et indemnités prévus par les deux dispositifs, en dehors d’une brève mention à l’article R572-2/7 relatif aux attributions du directeur de l’ONACVG dans ce domaine particulier. Il faudrait donc que le SGG :
 
@@ -551,7 +531,6 @@ Programme 167 : Les crédits de titre 6 du programme 167 portent sur une politiq
 -de la subvention versée au GIP « Mission du centenaire de la première guerre mondiale » pour 0,5 M€ ;
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 29 -->
 
 -du versement de subventions à l’ONAC-VG pour 2,53 M€ au titre du plan de rénovation des sépultures (1,38 M€) et des lieux de mémoire (1,15 M€) ;
 
@@ -576,7 +555,6 @@ Concernant l’application des décrets de 2000 et 2004, la situation est identi
 La PBT 2011-2013 a fixé le montant annuel des crédits de paiement (CP) pour la mission « Anciens combattants et liens avec la nation » (hors P158) à 3 054 M€ en structure courante 2012 (après correction des transferts en PLF 2012). La LFI 2012 prévoit une dotation de 3 032,62 M€, soit une différence de -21 M€ correspondant aux amendements en LFI 2012
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La régularité budgétaire n’appelle donc pas de remarque particulière. Il y a une cohérence entre les dépenses de l’exercice et les crédits inscrits en LFI.
 
@@ -602,7 +580,6 @@ Programmes 167 et 169 :
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 31 -->
 
 <!-- tableau id=p031-t173 pages=31 -->
 | Objectif | Indicateur | Indicateur › de vue du contribuable) | Cibles | Cibles | Cibles | Résultats | Résultats | Résultats |
@@ -620,7 +597,6 @@ Il faut relever que ces objectifs ne constituent pas un outil de performance de 
 Programmes 158 : Les objectifs affichés en termes de cibles comparés aux résultats atteints apparaissent sur le tableau ci-après :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t212 pages=32 -->
 - **Titre** : Cibles et résultats du programme
@@ -636,7 +612,6 @@ D’après la DSAF, le délai moyen de traitement des dossiers d’indemnisation
 Le pilotage de l’activité des services reste encore très peu lié au dispositif de performance. Pour le programme 158, un indicateur unique permet d’apprécier l’effectivité de la mise en œuvre des décisions prises par la CIVS et présente un intérêt signalé à ce titre. Il est regrettable qu’il ne couvre que 20% des crédits du programme. Une réflexion destinée à développer des outils de mesure de la performance pour les autres dispositifs d’indemnisation permettrait de mieux rendre compte de l’emploi des moyens financiers affectés à cette politique.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 33 -->
 
 ## IV - Le suivi des recommandations de la cour
 
@@ -659,6 +634,5 @@ En ce qui concerne plus particulièrement le sous-indicateur 3.2 « nombre moyen
 Pour le programme 158, les rentes, pensions et indemnités sont exonérées de l’impôt sur le revenu et, dans certains cas, de celui sur la fortune. Le responsable du programme doit donc faire apparaître les dépenses fiscales correspondantes dans les documents budgétaires.]
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Sur ce point, la présentation des dépenses fiscales n’a pas évolué. Le ministère de la défense souligne qu’il n’est pas un acteur des calculs et prévisions des dépenses fiscales qui sont coordonnées par la direction du budget en liaison avec la direction de la législation fiscale de la direction générale des finances publiques. Quant au programme 158, il ne fait pas figurer les dépenses qui lui sont rattachées mais le SGG annonce que cette demande sera prise en compte en 2013.

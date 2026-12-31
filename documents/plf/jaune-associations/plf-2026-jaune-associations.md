@@ -69,7 +69,6 @@ Le présent document présente les orientations stratégiques de la politique na
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 7 -->
 
 ## Orientations stratégiques
 
@@ -88,7 +87,6 @@ La deuxième série d’axes de travail du Gouvernement portera sur le développ
 Favoriser l’engagement passe enfin par le fait de faciliter le quotidien des associations en permettant la tenue d’instances et de consultations par voie électronique, d’étendre le mécénat de compétence aux entreprises de moins de 5 000 salariés et de le développer dans la fonction publique dans le cadre expérimental fixé par la loi relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ### Analyse statistique de l’effort financier de l’État en faveur des associations
 
@@ -118,7 +116,6 @@ Un peu plus de 114 700 versements aux associations au niveau des programmes cons
 71,4 % des versements aux associations au niveau des programmes sont des subventions et leur montant représente 76,7 % des montants versés, soit 7,3 milliards d’euros. Les prestations de services s’élèvent à 923 millions d’euros, soit 9,7 % du total des montants versés mais correspondent à 23,8 % des versements. Le montant moyen des prestations de service par association est proche de 34 000 euros, mais la moitié des prestations de service sont inférieures à 2 000 euros et 10 % sont supérieures à 33 030 euros.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 9 -->
 
 <!-- tableau id=p009-t147 pages=9 -->
 - **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant versé
@@ -142,14 +139,12 @@ Un peu plus de 114 700 versements aux associations au niveau des programmes cons
 73,7 % de l’ensemble des versements aux associations au niveau des programmes sont constitués de montants inférieurs à 20 k€. Le montant de ces versements compte pour 3,7 % dans le montant total des versements aux associations. À l’opposé, 9,6 % des versements aux associations au niveau des programmes sont constitués de montants supérieurs ou égaux à 100 k€ (2,5 % sont mêmes constitués de montants supérieurs ou égaux à 500 k€) et représentent 87,3 % du montant total des versements aux associations au niveau des programmes (68,7 % pour les versements supérieurs ou égaux à 500 k€). La part des versements de subventions dont le montant est inférieur à 20 k€ est un peu plus faible (70,2 %) et 11,3 % sont supérieurs ou égaux à 100 k€. Le montant moyen des versements de subventions (89 000 €) est ainsi légèrement supérieur à celui de l’ensemble des versements (83 000 €).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ##### Répartition des versements :
 
 ##### Répartition du montant des versements :
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 11 -->
 
 <!-- tableau id=p011-t147 pages=11-12 -->
 - **Titre** : Répartition des montants versés par politique publique
@@ -194,7 +189,6 @@ Un peu plus de 114 700 versements aux associations au niveau des programmes cons
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Source : versements de l’État alloués aux associations sur l’année 2024 ; direction du Budget
 
@@ -205,7 +199,6 @@ La segmentation des versements par mission du budget de l’État, ainsi qu’au
 Comme l’indique le tableau ci-dessus, cinq missions du budget général se détachent en ce qui concerne le montant total versé aux associations par l’État. La mission « Enseignement scolaire », avec 1 286 M€, est celle qui constitue le plus fort soutien au secteur associatif, suivie des missions « Justice » (1 133 M€), « Travail et emploi » (1 100 M€), « Cohésion des territoires » (1 012 M€) et « Solidarité, insertion et égalité des chances » (994 M€). Ces cinq missions représentent respectivement 13,5 %, 11,9 %, 11,5 %, 10,6 % et 10,4 % (soit 58 % du total) de l’effort financier de l’État en faveur des associations.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 13 -->
 
 Les missions « Sport, jeunesse et vie associative », « Cohésion des territoires », « Culture » et « Enseignement scolaire » concentrent quant à elles le plus grand nombre de versements. Ces quatre missions représentent près des deux tiers (60,3 %) des 114 778 versements aux associations au niveau des programmes. Le montant moyen par versement à une association ou à un de ses établissements au niveau des programmes varie considérablement selon les missions, allant de 7 100 € pour la mission « Gestion du patrimoine immobilier de l’État » à 875 M€ pour la mission « Régimes sociaux et de retraite ». Concernant les montants des subventions, cinq missions du budget général se détachent : « Enseignement scolaire », avec 1 162 M€, « Cohésion des territoires » (983 M€), « Solidarité, insertion et égalité des chances » (973 M€), « Régimes sociaux et de retraite » (875 M€) et « Travail et emploi » (797 M€). Ces cinq missions représentent 66 % du total des subventions versées en faveur des associations et 35 % du nombre de versements de subventions.
 
@@ -239,7 +232,6 @@ La localisation géographique est celle du code officiel géographique. Cette lo
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 L’Île-de-France est le territoire qui perçoit le plus, aussi bien en ce qui concerne le nombre de versements aux associations ou à leurs établissements au niveau des programmes (21 645 sur 114 778, soit 18,9 % de l’ensemble) que le montant de ces versements (4 600 M€ sur 9,5 Md€, soit 48,6 % du montant total). Les départements et régions d’outre-mer (DROM) perçoivent 2,5 % du montant total versé aux associations ou à leur établissements et 5,1 % des versements. Toutefois, ces résultats doivent être relativisés car la localisation des subventions est issue des données administratives des associations. Ceci ne présage pas toujours que l’utilisation des fonds y est également localisée. Globalement, les versements sont principalement localisés au lieu du siège social. Elle dépend en réalité du territoire où l’association exerce son activité qui peut être bien plus large que le département ou la région du siège social. Ainsi, certaines associations, notamment parmi les plus subventionnées, disposent de leur siège social en région Île-de-France alors que leurs activités se déroulent sur l’ensemble du territoire national, voire au-delà.
 
@@ -292,10 +284,8 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ## Politiques ministérielles de subventionnement
 
@@ -316,7 +306,6 @@ Le programme 137 « Égalité entre les femmes et les hommes » subventionne pri
 Les subventions versées depuis le programme 162 « Interventions territoriales de l’État » dont la gestion est assurée par le ministère de l’intérieur sont octroyées aux associations intervenant dans les domaines du développement agricole, de la pêche, de la protection de l’environnement, de l’emploi, de la formation, de l’égalité entre les femmes et les hommes, de la lutte contre les violences sexistes et sexuelles, de la culture et du sport.
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 19 -->
 
 Le programme 165 « Conseil d’État et autres juridictions administratives » attribue, dans le cadre de ses missions de soutien aux agents, des subventions à des associations de restauration collective ainsi qu’à des associations promouvant des activités culturelles, sociales et sportives pour le personnel des juridictions administratives.
 
@@ -339,7 +328,6 @@ Programme 182 « Protection judiciaire de la jeunesse » : la direction de la pr
 Programme 310 « Conduite et pilotage politique de la justice » : ce programme participe à la politique du gouvernement en faveur du développement de la vie associative et de l’engagement citoyen, via le versement de subventions, la commande de prestations et plus rarement le règlement des cotisations auprès des associations dont le ministère de la Justice est membre.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Programme 335 « Conseil supérieur de la magistrature »  : Seule une dépense est recensée pour le programme 335. Cette dépense, d’un montant de 1 230 €, correspond à une prestation de formation confiée à la Croix Rouge Française au bénéfice des agents du Conseil supérieur de la magistrature.
 
@@ -366,7 +354,6 @@ Les associations en partenariat avec les services de police nationale concourent
 Des versements sont également effectués à destination d’associations œuvrant pour la société dans son ensemble, en particulier dans les domaines de l’amélioration de la prise en charge des victimes de violence extra ou intrafamiliales, de la santé, du handicap, de l’intergénérationnel, de l’accompagnent et la prévention contre le suicide.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 21 -->
 
 La préfecture de police de Paris a financé en 2024, notamment via le fonds interministériel de prévention de la délinquance et de la radicalisation (FIPD), 14 associations spécialisées (21 en 2023) agissant dans le cadre de la prévention et/ou de l’accompagnement des victimes de violences intrafamiliales par le biais de 20 actions différentes (27 en 2023).
 
@@ -397,7 +384,6 @@ Au niveau national, la délégation à la sécurité routière (DSR) travaille a
 Les versements effectués par le P216 en faveur des associations concernent en majorité le paiement de prestations réalisées par celles-ci pour le fonctionnement courant, des prestations médicales, la formation et une partie de l’action sociale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Direction de la Transformation numérique (DTNUM) Le ministère de l’Intérieur place le numérique au cœur de sa stratégie, pilotée par la direction de la Transformation numérique (DTNUM). Dans le domaine du numérique, le programme 216 a financé un ensemble d’associations autour de thèmes récurrents : formation, transformation numérique, normalisation, innovation et inclusion. Quelques exemples d’associations peuvent être citées :
 
@@ -424,7 +410,6 @@ Dans ce cadre, le FIPD s’adresse à tout type d’opérateurs, à l’exclusio
 En 2024, le soutien aux associations s’est établi à 33, 7 M€ en AE et 33,2 M€ en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 23 -->
 
 Direction des Libertés publiques et des Affaires juridiques (DLPAJ) Pour le BOP-CAJC, les versements effectués correspondent à des règlements au profit d’avocats dans le cadre de l’exécution de jugements qui passent par des comptes CARPA, à des règlements au Fonds de Garantie des Victimes (FGTI, présent dans le fichier même si ce n’est pas une association), à des transactions avec des associations (qui gèrent des logements dans le cadre de refus de concours de la force publique) ou au paiement de condamnation par les juridictions.
 
@@ -463,7 +448,6 @@ Le ministère de l’Éducation nationale (MEN) soutient les associations qui co
 - 140 « Enseignement scolaire public du premier degré » : 4,5 M€, l’augmentation constatée par rapport à 2023 s’explique par une hausse des dépenses exécutées dans le cadre du Fonds d’innovation pédagogique ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 - 141 « Enseignement scolaire public du second degré » : 5,6 M€, une diminution est constatée s’expliquant par un décalage dans le versement de la subvention au COET-MOF en charge de la gestion de l’examen « Un des Meilleurs Ouvriers de France » (1 M€) ;
 
@@ -484,7 +468,6 @@ La majorité de ces versements relève du programme 209 « Solidarité à l’é
 Les associations constituent des partenaires essentiels pour la mise en œuvre des politiques publiques incombant au ministère de la Culture. La souplesse de la loi de 1901 se prête particulièrement à la multiplicité des missions d’intérêt général dont le ministère a la charge : démocratisation, médiation, promotion de la culture de proximité, mise en valeur des patrimoines sous toutes leurs formes, spectacle vivant, promotion des arts plastiques, vitalité du pluralisme, en particulier radiophonique, autant de domaines dans lesquels l’association est une forme répandue, voire majoritaire, d’organisation. L’effort financier du ministère envers les associations se déploie donc sur deux axes complémentaires : aide structurelle de celles qui concourent de manière pérenne aux missions du ministère, aide ponctuelle sur projet à celles qui sont les plus innovantes.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 25 -->
 
 ### Armées et anciens combattants
 
@@ -523,7 +506,6 @@ Cette ambition se concrétise notamment par des politiques :
 En 2024, des subventions ont été versées pour un montant total de 11,1 M€ (9,4 M€ en 2023). L’écart entre l’exécuté de 2024 et 2023 s’explique par un renforcement de la politique d’aide à la recherche stratégique visant une meilleure internationalisation et valorisation de la recherche stratégique française.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ##### Programme 146 « Équipement des forces »
 
@@ -552,7 +534,6 @@ Toutefois, trois opérations ont ramené ce montant à 17,2 M€ en 2024 :
 - une hausse de 0,1 M € liés aux versements consentis aux associations œuvrant dans le cadre du périmètre d’accompagnement des politiques de ressources humaines du MINARM, dont essentiellement l’augmentation concernant la subvention au profit de la Fédération des clubs de la défense (FCD) dans le cadre du Plan « Famille 2 ».
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 27 -->
 
 ### Transition écologique, biodiversité et négociations internationales sur le climat et la nature
 
@@ -581,7 +562,6 @@ Ces subventions couvrent aussi :
 - aux organisations syndicales, à l’association des membres du mérite agricole, au Réseau d’Information Comptable Agricole.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ### Travail et solidarités
 
@@ -618,7 +598,6 @@ Le ministère chargé de la jeunesse se fixe comme priorité d’aider les assoc
 De plus, le programme 163 « Jeunesse et vie associative » soutient les actions de formation organisées par les associations à destination de leurs bénévoles. Il favorise l’émergence de projets ou d’activités créés par les associations au service de la population et répondant aux enjeux territoriaux dans une logique de développement de la vie associative locale. Le fonds pour le développement de la vie associative (FDVA) permet à l’État d’être présent aux côtés des toutes petites associations de tout secteur, en lien avec les priorités déterminées par la gouvernance locale du fonds. Avec près de 23 000 associations soutenues et près de 62,7 M€ en 2024, les crédits sont répartis entre le volet « Formation des bénévoles » à hauteur de 10,5 M€ dont 3 M€ venant du fonds de concours et le volet « Fonctionnement et innovations » à hauteur de 52,2 M€, dont 28,1 M€ sur le fonds de concours.
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 29 -->
 
 En outre, l’État contribue fortement au développement de la vie associative à l’aide de différents dispositifs fiscaux.
 
@@ -639,7 +618,6 @@ Si la majeure partie du soutien au secteur associatif concerne les établissemen
 Les relations partenariales entre le Ministère chargé de l’enseignement supérieur et de la recherche et ces associations s’appuient en général sur des conventions annuelles ou des conventions pluriannuelles d’objectifs. Même si le dispositif de recherche s’appuie principalement sur le financement de ses opérateurs au travers de subventions pour charges de service public, un certain nombre d’opérations sont exécutées par des associations sur l’action Pilotage de la recherche et de l’innovation du programme 172 avec des objectifs divers dont les principaux sont la promotion de la science à tous les âges et à chaque niveau de la société, l’accompagnement des projets de création d’entreprises (incubateurs) ou la mise en œuvre du dispositif des conventions industrielles de formation par la recherche (CIFRE).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ### Action et comptes publics
 
@@ -668,7 +646,6 @@ Les subventions allouées aux associations de consommateurs s’inscrivent dans 
 Sont définies comme relevant du service d’intérêt économique général assuré par les associations de consommateurs les actions visant à l’organisation de l’accueil des consommateurs, l’activité de traitement amiable des réclamations et de participation aux modes alternatifs de règlement amiable des litiges, l’activité de communication externe, à l’exclusion d’une activité commerciale de presse.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 31 -->
 
 Par ailleurs, le dispositif de répartition par les associations nationales des subventions destinées aux associations locales qui leur sont affiliées leur permet de mieux structurer leur fonctionnement et l’animation de leur réseau.
 
@@ -695,7 +672,6 @@ En 2024, le MEFSIN a accordé des subventions à des associations conformément 
 Les subventions attribuées par le Secrétariat général (P218) concernent principalement la restauration collective (AGRAF), l’aide au logement (ASFL) ainsi que les loisirs, les sports et la culture (ASFV, ATSCAF, CSMF, Place des arts).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Le secrétariat général a également contribué au financement d’associations agissant en faveur de la formation, de l’égalité des chances ou de l’environnement.
 
@@ -712,7 +688,6 @@ Cette caisse a été instituée par le décret n° 2005-1635. Le premier alinéa
 En outre, en application de l’article L. 134-3 du code de la sécurité sociale, depuis le 1er janvier 2025, le régime général assure directement l’équilibrage du régime spécial de la RATP. Le régime général est toutefois compensé à ce titre par une subvention de l’État (8° de l’art. L. 241-3 du code de la sécurité sociale).
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 33 -->
 
 ## Description de la liste des crédits attribués
 
@@ -729,7 +704,6 @@ Le document est authentifié par une signature numérique. Sa présence garantit
 La liste des crédits attribués est fondée à partir des paiements effectués, quel que soit leur objet, par les ministères au cours de l'année précédente. Elle contient des subventions, des prestations de services et des paiements d’autres natures, l’association pouvant dans certains cas, ne pas être le bénéficiaire final. La liste ne contient pas les paiements couverts par un secret protégé par la loi. La liste comprend des versements effectués par l’État et, pour le programme 163, par un organisme qui verse des subventions pour le compte de l’État. L’administration utilise le service public des données de référence prévu par l’article R321-5 du code des relations entre le public et l'administration pour identifier les associations. Il s’agit du numéro SIRET (Système d'identification du répertoire des établissements), pour des associations qui disposent d’une immatriculation au répertoire des entreprises et de leurs établissements, mentionné à l'article R.123-220 du code de commerce, produit par l'Institut national de la statistique et des études économiques. Les établissements situés dans les collectivités d'outre-mer et à l’étranger ne sont pas immatriculés avec un SIRET. Il peut toutefois exister des exceptions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p034-t140 pages=34-35 -->
 - **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
@@ -759,4 +733,3 @@ La liste des crédits attribués est fondée à partir des paiements effectués,
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 35 -->

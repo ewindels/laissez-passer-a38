@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 3 -->
 
 ### Administration générale et territoriale de l’État
 
@@ -54,7 +52,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 Source : Cour des comptes – données Chorus
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -69,7 +66,6 @@ Avant de lourds changements à venir en 2020, la mission a connu une année de c
 [^1]: 1 Cour des comptes, rapport public thématique, novembre 2011, La mise en œuvre de la LOLF, un bilan pour de nouvelles perspectives.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 5 -->
 
 La mission AGTE a contribué comme chaque année à la solidarité ministérielle pour abonder notamment les programmes des missions Sécurités et Asile, migration, intégration. Toutefois, la dynamique propre à ces deux missions a également des impacts sur la mission AGTE à travers les fonctions support prises en charge par le programme 216 – Conduite et pilotage des politiques de l’intérieur et notamment sous l’effet du renforcement des effectifs présents en administration centrale. Ces sujets se retrouvent dans des projets d’ampleur portés par la mission comme la prise en charge par le programme 216 – Conduite et pilotage des politiques de l’intérieur de la construction du site unique de la direction générale de la sécurité intérieure (DGSI). L’activité du réseau préfectoral est pour sa part très liée à la dynamique d’activité de la mission Asile, migration, intégration.
 
@@ -80,7 +76,6 @@ Enfin, la démarche de performance de la mission se structure ; mais, pour le pr
 [^2]: 2 Cour des comptes, rapport public thématique, novembre 2011, La mise en œuvre de la LOLF, un bilan pour de nouvelles perspectives.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Recommandations
 
@@ -99,7 +94,6 @@ Enfin, la démarche de performance de la mission se structure ; mais, pour le pr
 \7. Utiliser les résultats des indicateurs de performance en cours de gestion afin d’en faire de réels instruments de pilotage (RPROG 216 – CPPI).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 7 -->
 
 #### Sommaire
 
@@ -124,7 +118,6 @@ Enfin, la démarche de performance de la mission se structure ; mais, pour le pr
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -139,7 +132,6 @@ Si les dépenses de la mission sont globalement stables (2,8 Md€ en 2019 comme
 C’est pourquoi après une analyse de l’exécution budgétaire, certains points d’attention par programme seront soulignés, d’autant que la mission est amenée à connaître des évolutions significatives de sa maquette budgétaire en 2020. La dernière partie de l’analyse sera consacrée aux opérateurs et à l’analyse de la performance de la mission.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 9 -->
 
 ## Chapitre I
 
@@ -160,7 +152,6 @@ Une convention de délégation de gestion signée le 20 décembre 2018 entre le 
 [^3]: 3 96 ETPT et 8 547 398 euros de T2 provenant du programme 307 – AT. 4 537,45 M€ de CP en LFI 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 La fusion de ces deux programmes a été l’occasion de simplifier la cartographie budgétaire d’ensemble, dans le cadre des travaux de préfiguration. Il a été décidé de créer une UO départementale unique en métropole regroupant les emplois et les dépenses de personnel des préfectures et des secrétariats généraux communs (SGC), les moyens de fonctionnement courant des préfectures et des DDI et les dépenses immobilières des préfectures, des DDI et des DR. Cela conduit à une réduction du nombre d’UO de 347 à 107 par rapport à la situation existante sur le programme 333 - Moyens mutualisés des administrations déconcentrés5.
 
@@ -179,7 +170,6 @@ Ainsi, les SGC répondent à trois principes directeurs d’organisation :
 [^5]: 5 Trois à cinq UO par département pour les moyens de fonctionnement courant et une UO par département pour les dépenses immobilières.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 11 -->
 
 - le maintien de la capacité des directeurs à piloter leur service, d’exercer leurs missions en leur conférant une autorité fonctionnelle sur le SGC.
 
@@ -198,7 +188,6 @@ S’ils se font dans un objectif affiché de mutualisation, ces changements de c
 La programmation initiale des crédits de la mission AGTE est habituellement marquée par le poids de l’évolution tendancielle des crédits pour les programmes 216 – Conduite et pilotage des politiques de l’intérieur et 307 – AT. Cela tient à la structure même des programmes dont les dépenses de personnel et de soutien sont assez rigides. La programmation initiale pour le programme 232 – Vie politique, culturelle et associative dépend essentiellement du calendrier électoral et des conditions de financement de la vie politique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le rebasage des crédits de contentieux obtenu en 2018, après plusieurs années de sous-budgétisation, a été maintenu pour l’année 2019. La programmation de ces crédits pour un montant de 80 M€ accompagnée d’un mécanisme clair de répartition des contentieux exceptionnels, permet au responsable de programme de mieux piloter l’exécution de la dépense (cf. 1.3.4).
 
@@ -219,7 +208,6 @@ Si les reports de crédits et rattachement d’AP et FdC ne présentent pas de d
 Le rétablissement de crédits est une procédure comptable d’atténuation d’une dépense venant modifier les crédits disponibles à hauteur des remboursements obtenus. Cette procédure bénéficie d’une grande souplesse et reste totalement à la main des responsables de programme. Pour l’ensemble de la mission, le montant total recouvré au titre des rétablissements de crédits est de 8,38 M€ en 2019 contre 16,5 M€ en 2018 tous crédits confondus. Ce montant est à distinguer du stock de rétablissement de crédits restant à la main du responsable de programme et qu’il peut choisir ou non de mobiliser, étant entendu que ces rétablissements peuvent être reportés d’année en année en T26.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 13 -->
 
 Une requête Chorus7 permet de déterminer le niveau de ce stock pour chaque programme. Le stock de ces rétablissements de crédits n’apparaît pas suffisamment mobilisé par le responsable des programmes de la mission alors que ses marges diminuent. À titre d’exemple, la requête effectuée sur le programme 307 – Administration territoriale indique un « montant restant à recouvrer » de 26,4 M€ pour un montant rétabli de 8,37 M€ tandis que la requête du programme 216 –Conduite et pilotage des politiques de l’intérieur affiche un stock de 13,4 M€ pour un montant rétabli de 5 180 euros. Pour mémoire le responsable de programme a mobilisé 4,56 M€ de rétablissements de crédit en 2018 et 7,51 M€ en 2017 à partir de sommes correspondant à des mises à disposition.
 
@@ -230,7 +218,6 @@ Pour le programme 216 – Conduite et pilotage des politiques de l’intérieur,
 [^6]: 6 Les rétablissements de crédits en HT2 peuvent être mobilisés pendant deux ans. 7 Statut « montant recouvré » dans la requête ZNRF11.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t198 pages=14 -->
 - **Titre** : Tableau n° 1 : stock de rétablissements de crédits de T2 à la main du RPROG du 216 - CPPI
@@ -260,7 +247,6 @@ Le RFFIM a validé, au titre de ses prérogatives confiées par le décret du 7 
 [^8]: 8 Responsable de la fonction financière ministérielle – article 69 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 15 -->
 
 Le CBCM près le ministère de l’intérieur a visé l’ensemble des documents budgétaires et émis un avis favorable pour les trois programmes de la mission. Il a souligné les efforts du responsable des programmes en 2018 pour contribuer à la solidarité ministérielle et indiqué que ces efforts seraient sans doute poursuivis pour l’exercice 2019. Il a pour cela invité le responsable des programmes à considérer la réserve de précaution comme annulable dès la programmation au bénéfice des autres missions du programme et notamment la mission Asile, Migration et Intégration et la mission Sécurités.
 
@@ -271,7 +257,6 @@ Le CBCM près le ministère de l’intérieur a visé l’ensemble des documents
 Pour la seconde année consécutive, l’exécution des crédits est globalement conforme à la programmation. L’exécution des crédits s’est déroulée sans difficultés majeures, avec une absence de décret d’avance et une loi de finances rectificative suffisamment anticipée pour permettre le bon déroulement de la fin de gestion. Sur le périmètre de la mission, la mobilisation de la réserve du programme 307 – Administration territoriale a été compensée par l’annulation de la réserve ministérielle du programme 216 – Conduite et pilotage des politiques de l’intérieur. Et l’exécution des crédits s’établit à 97 et 98 % des crédits disponibles respectivement en AE et CP.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : de la LFI à l’exécution (CP, en M €)
 
@@ -282,7 +267,6 @@ Source : Cour des comptes – données Chorus
 La mission AGTE concourt comme les années précédentes à la solidarité ministérielle par le biais de la réserve de précaution.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 17 -->
 
 ###### Graphique n° 3 : la réserve de précaution et son utilisation pour la mission AGTE en 2019
 
@@ -305,7 +289,6 @@ Comme l’année dernière, la mise en réserve a été appliquée aux trois pro
 Dès le début de l’exercice 2019, le programme 307 – Administration territoriale a connu une tension forte sur les crédits HCAS qui seront exposées ci-après (cf. 2.1). Dès lors, pour faire face à ces dépenses, le responsable de programme a sollicité le dégel des crédits T2 en HCAS de la réserve de précaution.  Dans le cadre du schéma de fin de gestion, la direction du budget a retenu un dégel partiel de la réserve de précaution de 3 068 956 €. Ce mouvement s’est traduit par l’annulation des crédits restants en T2, à hauteur de 2 093 933 € HCAS en LFR.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Finalement, la réserve initiale de 33,7 M€ en CP a été complétée par 11,25 M€ de surgels d’ordre technique, réalisés en vue d’enregistrer dans Chorus les annulations votées en loi de finances rectificative pour 2019.
 
@@ -326,7 +309,6 @@ Dans le cadre de l’analyse de la situation budgétaire du BOP de La Réunion, 
 [^9]: 9 Mission Cohésion des territoires.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 19 -->
 
 Néanmoins, les modalités de prise en charge ont fortement évolué en 2019 en ce qui concerne le suivi des ETP des délégués du préfet. Historiquement, le programme 307 - Administration territoriale a positionné ces délégués du préfet sur des ETP du programme alors que ces emplois pérennes sont intégrés dans la base des emplois du programme 147 – Politique de la ville.
 
@@ -341,7 +323,6 @@ Recommandation n° 2 : ne pas recourir à un décret de transfert lorsque les d�
 Le programme 216 - Conduite et pilotage des politiques de l’intérieur bénéficie d’une attribution de produits dont le but est de couvrir les frais de fonctionnement du comité des finances locales. Ces fonds servent notamment à rémunérer des collaborateurs contractuels qui renforcent les effectifs de la direction générale des collectivités locales. Ils proviennent des prélèvements sur recettes de l’État opérés au bénéfice des collectivités locales.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’article 17 de la LOLF dispose notamment que les règles relatives aux fonds de concours sont applicables aux attributions de produits. Le même article dispose, par ailleurs, que les fonds de concours sont constitués « par des fonds à caractère non fiscal versés par des personnes morales ou physiques ». Or si les produits attribués sont bien la contrepartie des prestations fournies par l’État, en l’espèce la DGCL (qui prépare les travaux et délibérations du Comité des finances locales et en exécute les décision), les fonds ne proviennent pas d’un tiers puisqu’ils ne quittent jamais la caisse de l’État.
 
@@ -358,7 +339,6 @@ Recommandation n° 3 : revoir les modalités de financement du comité des finan
 [^10]: 10 CPG n° 61-169 du 30 mai 2011. 11 754 567 € en 2018 et 692 751 € en 2017.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 21 -->
 
 ### III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -373,7 +353,6 @@ Source : Cour des comptes – données Chorus
 Source : Cour des comptes – données Chorus
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : LFI et exécution 2015-2019 (CP, Mds €)
 
@@ -386,7 +365,6 @@ L’exécution, tant en AE qu’en CP, se déroule, au niveau de la mission, con
 La comparaison entre l’exécution 2019 et la LPFP pour 2018 – 2020 montre une sur-consommation des crédits de 34,67 M€ soit un niveau équivalent à l’année dernière (34,48 M€). Le programme 307 – Administration territoriale sous-exécute de 15,57 M€ tandis que le programme 232 -  Vie politique, culturelle et associative dépasse la norme de 64,4 M€ compte tenu de la programmation 2019 et des reports de l’année 2018. Le programme 216 – Conduite et pilotage des politiques de l’intérieur sous-exécute la norme de 14,16 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 23 -->
 
 <!-- tableau id=p023-t186 pages=23 -->
 - **Titre** : Tableau n° 2 : comparaison LPFP – exécution 2019 – Mission AGTE
@@ -412,7 +390,6 @@ Source : Cour des comptes – données Chorus
 La structure de la mission par titre de dépense reste relativement stable depuis 2015. L’analyse de l’évolution traduit la tendance à la hausse des dépenses de T2 malgré des schémas d’emplois ambitieux pour les deux principaux programmes. L’augmentation des dépenses d’intervention en 2017 est due à une mesure de périmètre rattachant le fonds interministériel de prévention de la délinquance au programme 216 – Conduite et pilotage des politiques de l’intérieur, tandis que l’évolution des dépenses de fonctionnement est à mettre en lien avec le calendrier électoral.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### C - Emplois et dépenses de personnel
 
@@ -425,7 +402,6 @@ Le plafond d’emplois de la mission connaît une baisse régulière depuis 2015
 Le plafond d’emplois des opérateurs tend à augmenter, sous l’effet de l’accroissement des missions du CNAPS et de l’ANTS. Le pic en 2017 est lié au GIP réinsertion et citoyenneté, rattaché à la mission avec le FIPD et liquidé en 2018.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 25 -->
 
 ###### Graphique n° 9 : plafond d’emplois et exécution de 2015 à 2019 (en ETPT pour les opérateurs)
 
@@ -449,7 +425,6 @@ Le schéma d’emplois pour l’année 2019 était encore exigeant cette année 
 La masse salariale de la mission augmente de 18 M€ soit 1.3 %. Cette évolution s’explique par la hausse de la masse salariale du programme 232 – Vie politique, culturelle et associative compte tenu du calendrier électoral (de 4,7 M€ à 7,8 M€), d’une hausse de 8 % pour le programme 216 – Conduite et pilotage des politiques de l’intérieur liée à la prise en charge des personnels de la DMAT situés en administration centrale. Le programme 307 – Administration territoriale pour cette même raison, connait une baisse de sa masse salariale conjuguée à l’effet en année pleine des schémas d’emplois précédents.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Par ailleurs, le programme 216 – Conduite et pilotage des politiques de l’intérieur compte en 2019, 102 personnels mis à disposition d’autres programmes ou ministères dont plus de la moitié le sont à titre gratuit. Au-delà de la question de la régularité de la gratuité de ces mises à disposition et dont le fondement peut faire l’objet d’interrogations (collaborateurs d’anciens présidents de la république, collaborateurs de cabinets ministériels), le manque à gagner pour le programme n’est pas négligeable en masse salariale12 compte tenu des corps d’origine des personnels en question (corps préfectoral et administrateurs civils, attachés d’administration).
 
@@ -475,7 +450,6 @@ Le responsable des programmes a engagé pour toutes ses dépenses de fonctionnem
 [^12]: 12 Voir 1.1.2.2 à propos des rétablissements de crédits.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 27 -->
 
 ###### 1 - La dématérialisation de la propagande électorale
 
@@ -490,7 +464,6 @@ La DGCCRF avec laquelle ont été fixés les tarifs maxima de remboursement de l
 [^13]: 13 Pour ces deux dernières catégories, un format accessible en audio-description et une version adaptée aux normes « facile à lire et à comprendre » (FALC) sont proposées.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le secteur de la mise sous pli pose également des difficultés. Lors de la préparation des opérations électorales, il est laissé à l’appréciation des préfets de confier la mise sous pli de la propagande électorale à des prestataires externes ou de la réaliser en régie, tenant compte à la fois des moyens humains mobilisables en préfecture et de l’offre de routage présente sur leur territoire. Les réductions d’effectifs successives en préfecture ne permettent plus à la majorité d’entre elles de réaliser en régie la mise sous pli. En 2019, près de 84 % des préfectures ont opté pour une externalisation de celle-ci dans le cadre de l’élection des représentants au Parlement européen lors du scrutin du 26 mai 2019. Le coût de cette externalisation a représenté plus de 22 M€.
 
@@ -503,7 +476,6 @@ Pour mémoire, l’économie liée à la dématérialisation de la propagande é
 Le rebasage des dépenses était indispensable pour permettre d’améliorer le pilotage des dépenses et envisager de mettre en œuvre, dans les services, des mesures d’optimisation.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 29 -->
 
 ###### Graphique n° 10 : évolution de la programmation et de l’exécution des dépenses de contentieux de 2011 à 2019
 
@@ -528,7 +500,6 @@ Source : Cour des comptes
 Ces mesures concernent par exemple, la protection fonctionnelle où une réflexion est en cours pour généraliser à tous les SGAMI l’expérimentation menée dans les zones Sud-Ouest et Sud-Est tendant à supprimer le recours systématique aux avocats dans le cas d’outrages simples. En matière de refus de concours à la force publique, deux pôles d’appui juridique ont été mis en place dans le cadre du plan préfecture nouvelle génération pour optimiser les dépenses, d’une part par un octroi plus systématique du concours de la force publique et d’autre part par une meilleure évaluation des montants dus par l’État au titre du refus de concours.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : exécution des dépenses de contentieux par domaine fonctionnel en 2019 (en M€)
 
@@ -574,7 +545,6 @@ La DLPAJ pilote également la création d’une plateforme dédiée au traitemen
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 31 -->
 
 L'écart entre LFI 2018 et LFI 2019 est principalement dû aux mesures nouvelles sur le T5 sur les dépenses SIC et immobilier.
 
@@ -589,7 +559,6 @@ Les crédits immobiliers font l’objet d’un point d’attention au point 2.2.
 1431,6 % en 2019 contre 66,8 % en 2018.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### F - Les dépenses d’intervention
 
@@ -612,7 +581,6 @@ La programmation initiale 2019 pour le BOP FIPD s’élevait à 67,3 M€ en AE/
 [^15]: 15 16,82 M€ de CP réalisés pour 28,37 M€ de CP prévus.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 33 -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -637,7 +605,6 @@ Le mouvement des « gilets jaunes » a en effet généré depuis le mois de nove
 [^16]: 16 21,16 M€ pour une exécution des crédits de la mission de 2 821,58 M€ soit 0,7 % des crédits en 2018.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Selon les données recueillies par la DLPAJ, 75 départements ont été
 
@@ -658,7 +625,6 @@ S’il est trop tôt pour apporter une estimation chiffrée précise de l’impa
 Les restes à payer s’établissaient en fin d’année 2019 à 712,05 M€ en baisse de 46 M€ par rapport à l’année 2018. Ils sont très majoritairement positionnés sur le programme 216 – Conduite et pilotage des politiques de l’intérieur (620,4 M€), notamment du fait des crédits immobiliers (91 % des reste à payer du programme). Ce montant devrait s’alourdir avec la mise en œuvre du schéma pluriannuel de stratégie immobilière pour l’administration centrale du ministère de l’intérieur. Si la courbe ci-dessous montre une baisse des restes à payer du programme, il convient néanmoins de prendre en compte le fait que le projet de cité du renseignement a fait l’objet d’un achat de terrain sous forme d’avance du CAS 723 – Opérations immobilières et entretien des bâtiments de l’État au programme 216 – Conduite et pilotage des politiques de l’intérieur pour un montant de 113,6 M€. Le RPROG souligne que le remboursement de cette avance fera l’objet de recherche de financements, qui n’existent pas dans la trajectoire actuelle. Les restes à payer du programme connaîtront, par ailleurs, en 2020 une forte hausse, due à la création de la DNUM et à l’affectation de plusieurs projets informatiques d’ampleur sur le programme pour un montant de restes à payer estimé par la Cour à plus de 150 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 35 -->
 
 ###### Graphique n° 12 : évolution des restes à payer du programme 216 - CPPI
 
@@ -707,7 +673,6 @@ Les programmes 307 – Administration territoriale et 232 – Vie politique, cul
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le montant des restes à payer présente un risque dès lors qu’il fige une part importante de la programmation. Un effet d’éviction est en effet susceptible de se créer au détriment des dépenses nécessaires au maintien en condition opérationnelle du parc existant, accumulant ainsi une dette informatique ou immobilière.
 
@@ -722,7 +687,6 @@ Les plans de renfort ont eu des coûts immédiats en matière immobilière comme
 [^17]: 17 Annoncé par le président de la république le 18 octobre 2017, le RFF est un réseau radio à très haut débit, destiné aux équipes de secours et aux unités de sécurité intérieure (300 000 utilisateurs au moins), dans une perspective interministérielle et d’ouverture aux collectivités territoriales et opérateurs d’importance vitale (OIV). Il se veut parfaitement résilient, doit permettre l’interopérabilité des forces et répondre à l’obsolescence des réseaux actuels. Sa mise en œuvre doit contribuer à la réforme relative à la police de sécurité du quotidien et sa mise en service doit pouvoir intervenir dans la perspective de sécurisation des Jeux Olympiques de Paris 2024.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 37 -->
 
 ###### 2 - Le futur schéma pluriannuel de stratégie immobilière pour l’administration centrale du ministère de l’intérieur
 
@@ -739,7 +703,6 @@ Trois axes stratégiques sont proposés :
 Le document n’a pas encore fait l’objet d’un avis du conseil immobilier de l’État et de nombreuses incertitudes demeurent quant à sa mise en œuvre (voir 2.2).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## Chapitre II
 
@@ -804,7 +767,6 @@ Cette contrainte a conduit à une forte diminution des marges de manœuvre des B
 [^22]: 22 000
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 39 -->
 
 - la prise sous plafond de certaines dépenses pour près de 4,5 M€ telles le financement de la nouvelle mission d’accueil des mineurs non accompagnés (MNA), le coût de la titularisation des lauréats Sauvadet à Wallis-et-Futuna, le recrutement de contractuels pour faire face au Brexit ou encore la clause de revoyure de l’IFSE ;
 
@@ -825,7 +787,6 @@ Dès lors, pour faire face à ces dépenses, le responsable de programme a solli
 [^18]: 18 Décision du 31 juillet 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La réponse à ces besoins en postes se fait le plus souvent par le recours à des contractuels à travers des plans nationaux pour le recrutement de vacataires.
 
@@ -838,7 +799,6 @@ Les emplois des préfectures sont en constante évolution sous l’effet des pla
 [^19]: 19 En 2010, les contractuels représentaient 28,3 M€ de masse salariale (3/5 pour les contractuels supra-annuels et 2/5 pour les contractuels infra-annuels). La masse salariale des contractuels du programme 307 – AT s’établit en 2018 à 57,9 M€ et 2 121 ETPT répartis entre des contrats infra-annuels pour deux tiers et des contrats supra-annuels pour le tiers restant. 20 3,9 M€ en 2017 et 6,8 M€ en 2018. 21 Sécurité et ordre public, contrôle de légalité et contrôle budgétaire des collectivités territoriales, lutte contre la fraude, coordination territoriale de la mise en œuvre des politiques publiques.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 41 -->
 
 Mais l’incapacité du RPROG à atteindre les objectifs du PPNG est également à rapprocher de la nécessité de gérer la crise migratoire. En effet, depuis 2015, les ETPT du programme 307 –Administration territoriale ont diminué de 1 725,45 (- 7 %) et dans le même temps, les ETPT affectés aux services en charge des étrangers ont augmenté de 863,92 ETPT (+ 30 %). Compte tenu des schémas d’emplois évoqués plus haut, le RPROG ne peut que rediriger ses marges vers ces services.
 
@@ -899,7 +859,6 @@ L’ensemble de ces éléments, retracés sur longue période, fait peser un ris
 La valeur patrimoniale de l’ensemble du parc immobilier, pour la mission AGTE est évaluée à 2,35 Md€. Le parc immobilier de la mission est marqué par une grande hétérogénéité des modes d’occupation. L’immobilier d’administration centrale (programme 216 -  Conduite et pilotage des politiques de l’intérieur) compte 300 000 m² répartis sur 20 sites franciliens (dont 30 % en domanial) et huit sites localisés en régions. Le parc immobilier de l’administration territoriale (programmes 307 -  Administration territoriale et 232 -  Vie politique, culturelle et associative) représente une surface totale d’un peu plus de 1 808 000 m² SHON dont 33 000 m² pour l’administration des cultes en Alsace-Moselle. Près de 70 % du parc relève du régime de mise à disposition, issu des lois de décentralisation de 1982 et 1985.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La question immobilière est intrinsèquement liée aux modalités de déconcentration des missions régaliennes. De ce point de vue, la mission est soumise à deux mouvements ayant un impact en matière immobilière. Pour l’administration territoriale, une recomposition du réseau est à l’œuvre avec d’une part la mise en place d’une nouvelle branche du réseau à travers la création des CERT et d’autre part la nécessité de repenser les besoins d’utilisation de l’espace par le réseau préfectoral du fait de la disparition de certaines missions de guichet. La crise des « gilets jaunes » a également mis en lumière la nécessité de mieux penser la sécurisation des salles de crise22. Enfin, les dernières orientations en matière de déconcentration visent à « privilégier le niveau départemental, voire infra départemental » pour transférer certaines décisions ou actions, mais également à favoriser l’émergence de « points de contact de proximité »23.
 
@@ -910,7 +869,6 @@ Au-delà des décisions affectant les contours du patrimoine immobilier, l’obj
 [^22]: 22 Le « cocktail molotov » envoyé sur la préfecture du Puy-en-Velay le 30 novembre 2018 a atterri directement dans la salle de crise. 23 Déconcentration et organisation des administrations centrales du 24 juillet 2018 n° 6030/SG – Organisation territoriale des services publics du 24 juillet 2018 n° 6029/SG. 24 24,8 M€ pour le bâtiment Optimum sur les exercices 2017 à 2019.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 43 -->
 
 Pour le programme 216 -  Conduite et pilotage des politiques de l’intérieur, les crédits de l’action n°5 – affaires immobilières sont presque totalement rigides du fait du poids des restes à payer, des loyers et charges de fonctionnement. L’exécution des crédits de fonctionnement est contrainte par les obligations de sécurité (diagnostics réglementaires, mises aux normes) et les désordres imprévus. Elle ne permet pas de mettre en œuvre une maintenance préventive à un niveau suffisant, entraînant une dégradation accélérée du parc.
 
@@ -919,7 +877,6 @@ La DEPAFI, sous l’impulsion de la direction de l’immobilier de l’État, s�
 [^25]: 25 Gros entretien et renouvellement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Projet de site unique pour la DGSI
 
@@ -936,7 +893,6 @@ Plus largement, et afin d’assurer la soutenabilité budgétaire et la pérenni
 [^26]: 26 Mission Action et transformation publique.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 45 -->
 
 Recommandation n° 4 : consolider les besoins de financement des différents projets immobiliers et de la stratégie d’entretien du parc immobilier de la mission AGTE et les mettre en regard des crédits disponibles au titre de la loi de programmation des finances publiques (SGMI).
 
@@ -953,7 +909,6 @@ Cette solution n’a pour l’instant pas été retenue et conduit au maintien d
 [^27]: 27 Circulaire 1BE-19-3776 (NOR: CPAB 1903409C) du 15 février 2019 relative à l’organisation des conférences immobilières 2019. 28 Missions relatives à la coordination zonale de la politique d’immigration, la prévention de la radicalisation et de la délinquance, la prévention des crises, le GUDA.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Paris29, de supprimer le budget spécial. La mise en œuvre de cette recommandation aurait pour conséquence de réintégrer ces crédits dans le budget de l’État, et plus particulièrement au sein du futur programme 354 – Administration territoriale de l’État issu de la fusion des programme 307 –Administration territoriale et 333 – Moyens mutualisés des administrations déconcentrés.
 
@@ -972,7 +927,6 @@ Recommandation n° 5: retracer les moyens extrabudgétaires portés par le budge
 [^29]: 29 La préfecture de police de Paris, Réformer pour mieux assurer la sécurité dans l’agglomération parisienne, Rapport public thématique, Cour des comptes, décembre 2019, p. 88. 30 Budget initial 2018 du budget spécial de la Ville de Paris, p. 252. 31 La direction de la police générale (DPG) et la direction des transports et de la protection du public (DTPP).
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 47 -->
 
 ### IV - Bilan d’activité de la commission du contentieux du stationnement payant
 
@@ -985,7 +939,6 @@ Les flux de cette seconde année d’activité confirment le caractère soutenu 
 [^32]: 32 Article 63 de la loi n°2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM). 33 Rapport d’activité 2019 de la CCSP, adressé à madame la garde des Sceaux, ministre de la justice, sous couvert de monsieur le vice-président du Conseil d’État en application de l’article R.2333-120-28 ter du CGCT.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Toutefois, ce mécanisme de renonciation a également été interprété par la juridiction de manière beaucoup plus rigoureuse. En effet, jusqu’au mois de juin 2019, la commission considérait que lorsqu’un requérant auquel une mise en demeure de régulariser sa requête avait été adressée avait répondu, mais sans parvenir à régulariser, il devait être regardé comme contestant implicitement l’irrecevabilité notifiée ; la commission statuait alors par ordonnance en constatant l’irrecevabilité manifeste de la requête. Décision a été prise, à la fin du mois de juin 2019, de constater la renonciation à action même lorsque le requérant a tenté de régulariser sa requête, dès lors qu’il ne conteste pas formellement le motif d’irrecevabilité lui ayant été notifié. Cette pratique a eu pour conséquence un accroissement du nombre de renonciations constatées, de l’ordre de 4 000 par mois.
 
@@ -994,7 +947,6 @@ Dans ses perspectives d’évolution en 2020, la présidente de la commission en
 Recommandation n° 6 : rattacher la commission du contentieux du stationnement payant et les dépenses qui s’y rapportent au programme 165 – Conseil d’État et autres juridiction administratives de la mission Conseil et contrôle de l’État (direction du budget).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 49 -->
 
 ## Chapitre III
 
@@ -1013,7 +965,6 @@ Le financement des deux opérateurs CNAPS et ANTS est très différent. Le CNAPS
 Le Conseil national des activités privées de sécurité (CNAPS) est un établissement public administratif chargé de la régulation de l’ensemble des activités régies par la loi du 12 juillet 1983 (surveillance et gardiennage, transport de fonds, protection physique des personnes, sécurité cynophile, sûreté aéroportuaire, agences de recherche privée, protection armée des navires).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : dépenses de fonctionnement du CNAPS (2012 – 2019)
 
@@ -1054,7 +1005,6 @@ Le CNAPS n’a pas été en mesure de saturer son plafond d’emplois comme les 
 Un nouveau contrat d’objectif et de performance a été signé en 2018 et une lettre de mission en 2019. Articulé autour de trois axes et huit objectifs, le nouveau COP s’appuie sur 22 indicateurs. Si certains résultats d’indicateurs sont satisfaisants comme le taux de contrôle des organismes de formation en sécurité privée, d’autres restent à atteindre comme le taux de réalisation des criblages récurrents34 qui s’établit à 38 % pour les trois premiers trimestres 2019 pour une cible fixée à 100 %. Le taux de recouvrement du produit des sanctions de 15 % en 2018 s’est quant à lui fortement amélioré pour s’établir à 75 % au troisième trimestre 2019.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 51 -->
 
 ##### B - L’ANTS
 
@@ -1083,7 +1033,6 @@ Le budget initial, en hausse par rapport aux années précédentes a fait l’ob
 [^34]: 34 Le criblage récurrent vise à sécuriser dans la durée la moralité des acteurs de la sécurité privée en vérifiant si les conditions de moralité sont toujours remplies. 35https://www.ccomptes.fr/system/files/2020-02/20200225-01-TomeII-gains-de-productivite-qualite-de-services.pdf. 36 Le centre de contact citoyens (CCC) situé à Charleville Mézières est multi-titres (certificat d’immatriculation, passeport, permis de conduire) et multi-canaux (appels, courriels, courriers) et répond pour l’ensemble du territoire national.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Comme chaque année, les flux, nombreux entre le budget de l’État et le budget de l’ANTS, sont reportés en annexe.
 
@@ -1098,7 +1047,6 @@ Les NEB précédentes soulignaient l’effort de l’administration pour complé
 La démarche de performance du programme vise à mesurer les résultats des missions prioritaires définies par le PPNG.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 53 -->
 
 <!-- tableau id=p053-t197 pages=53 -->
 - **Titre** : Tableau n° 9 : résultats 2019 des indicateurs PAP/RAP du programme 307 - AT
@@ -1125,7 +1073,6 @@ Les indicateurs du programme répondent à quatre objectifs que sont l’amélio
 Certains indicateurs sont orientés vers l’efficacité socio-économique pour le citoyen, comme l’indicateur de délai moyen de délivrance des titres, d’autres orientés vers la qualité de service, comme le taux de préfectures certifiées qualité, ou encore vers l’efficience pour le contribuable, comme le taux d’actes télétransmis via le système d’information ACTES. Cette variété des indicateurs permet au responsable de programme de mobiliser utilement les résultats nationaux et territoriaux dans le cadre du dialogue de gestion.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Certains indicateurs non présentés dans la maquette des PAP et RAP sont également intéressants pour apprécier la performance d’ensemble des services, notamment s’agissant de la délivrance des titres.
 
@@ -1150,7 +1097,6 @@ La démarche de performance du programme 216 est normée par la direction du bud
 [^37]: 37 Ce délai ne concerne que les demandes qui sont traitées en CERT et qui représentent 5 à 8 % des demandes totales de certificats d’immatriculation, les autres étant traitées automatiquement ou directement par les professionnels de l’automobile.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 55 -->
 
 En définitive, la démarche de performance du programme ne reflète absolument pas la diversité et la richesse des outils mobilisés par le responsable de programme, secrétaire général du ministère, dans le pilotage de ses missions.
 
@@ -1167,7 +1113,6 @@ S’agissant de l’indicateur spécifique au programme et relatif à l’activi
 - le coût moyen d’un refus de concours de la force publique.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t198 pages=56 -->
 - **Titre** : Tableau n° 11 : résultats 2019 de certains indicateurs PAP du programme 216 - CPPI
@@ -1199,7 +1144,6 @@ La démarche de performance du programme 232 est centrée sur le coût des élec
 [^38]: 38 Ratio du montant des dépenses informatiques et bureautiques ainsi que des frais de télécommunication payées dans l’année pour l’ensemble du ministère sur le nombre de postes fonctionnels.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 57 -->
 
 Toutefois, le coût réel n’est pas encore arrêté. En effet, le règlement de toutes les dépenses n’a pas encore eu lieu, notamment les paiements relatifs aux remboursements forfaitaires aux candidats ainsi que la facture France Télévision de la campagne audiovisuelle. Pour connaître le coût consolidé d’un scrutin, il faut en général compter deux ans après que celui-ci ait eu lieu.
 
@@ -1210,7 +1154,6 @@ Concernant l’élection des représentants au Parlement européen qui s’est d
 L’augmentation du coût moyen par rapport aux élections européennes de 2014 s’explique principalement par le rétablissement de la circonscription unique qui a eu pour conséquence le doublement de la taille du bulletin de vote qui est passé d’un format B5 à un format A4. Cette modification a entraîné une augmentation significative des dépenses liées au remboursement de la propagande et à l’acheminement des plis aux électeurs.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB AGTE
 
@@ -1255,7 +1198,6 @@ MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 59
 Source : rapport d’activité 2018 de la CCSP
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 61 -->
 
 <!-- tableau id=p061-t199 pages=61 -->
 - **Titre** : Annexe n° 4 : évolution des flux croisés entre l’ANTS et la mission AGTE (2018 – 2019)

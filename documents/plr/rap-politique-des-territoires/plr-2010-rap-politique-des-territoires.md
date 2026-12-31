@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -79,7 +78,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Politique des territoires Mission 7 -->
 
 ### MISSION
 
@@ -90,7 +88,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -107,7 +104,6 @@ En redonnant à la Délégation son nom de DATAR, le Gouvernement a voulu adress
 - Le renforcement de l’attractivité des territoires ruraux : En 2010, la DATAR a clôturé le financement de la première génération des pôles d’excellence rurale (PER) initiée en 2006 et a lancé le premier appel à projets de la seconde génération qui a permis de sélectionner 115 nouveaux dossiers ciblant l’accueil des nouvelles populations, la valorisation des bio-ressources, la promotion des richesses naturelles, culturelles et touristiques, le développement des pôles technologiques pour des productions industrielles et artisanales.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Politique des territoires 9 -->
 
 ### Cette valorisation du potentiel des territoires ruraux est aussi favorisée par l’ensemble des mesures qui ont été prises lors du CIADT du 11 mai 2010 : - La DATAR a financé en 2010 dans chaque région l’élaboration des schémas directeurs territoriaux d’aménagement numérique. - Un accord « plus de services au public » a été signé le 28 septembre 2010. Il prévoit l’ouverture de 60 nouveaux
 
@@ -124,7 +120,6 @@ lieux d’accueil partenariaux et le renforcement de l’offre de 300 autres sit
 - La coordination du partenariat avec les collectivités locales et avec l’Europe et la gestion du FNADT affecté aux contrats de projets État-région 2007/2013 : 2010 est la quatrième année de mise en œuvre des contrats de projets État–Région et des programmes opérationnels des fonds européens, permettant la réalisation de projets structurants pour les territoires. La DATAR intervient à un double titre : en soutenant des projets qui s’inscrivent dans les priorités des politiques publiques d’une part ; en pilotant et coordonnant l’avancement des contrats et des programmes opérationnels d’autre part. Elle veille en particulier à assurer une bonne exécution de ces outils contractuels conformément au calendrier prévu. Le programme 112 participe également au financement des CPER. A ce titre, une enveloppe initiale de 1 244 M€ a été affectée sur le FNADT pour le financement des CPER 2007-2013. Au terme de quatre années d’exécution, le taux de réalisation est de 47 %. Dans le cadre du programme 162 « Interventions territoriales de l’État » (PITE), la mise en œuvre de 4 plans gouvernementaux a été poursuivie en 2010. Leur inscription au PITE permet d’optimiser la conduite de ces actions interministérielles territorialisées en mettant à disposition du préfet une enveloppe budgétaire unique « fongibilisée » en provenance de différents programmes contributeurs. La fongibilité au sens du PITE permet ainsi d’ajuster en cours de gestion l’affectation initiale des crédits en fonction des priorités opérationnelles. En ce sens, elle permet au préfet de bénéficier à la fois d’une souplesse dans la gestion de l’enveloppe de crédits, d’une réactivité accrue et assure une mise en œuvre cohérente de l’ensemble des mesures.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ### L’année 2010 a permis de répondre à la planification et aux objectifs propres à chaque action inscrite au PITE : - l’amélioration de la qualité de l’eau en Bretagne par une démarche active d’incitation des agriculteurs et autres
 
@@ -139,7 +134,6 @@ développement de l’île par une mise à niveau des équipements publics struc
 - En Martinique et en Guadeloupe, la lutte contre les effets environnementaux, sanitaires et économiques de la contamination des sols par le chlordécone, pesticide anciennement utilisé dans les bananeraies pour lutter contre le charançon de la banane. Inscrit initialement sur la période 2008-2010, ce plan a été reconduit pour la période 2011 2013 et intègre désormais un volet halieutique (« plan chlordécone II »). Le financement d’un tiers de ce plan par le PITE concerne les mesures par nature interministérielles.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Politique des territoires 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -171,7 +165,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -199,7 +192,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Politique des territoires 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -245,7 +237,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 112
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 15 -->
 
 ### PROGRAMME 112
 
@@ -270,7 +261,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -289,7 +279,6 @@ Parallèlement, sur le terrain, les Assises des territoires ruraux, qui se sont 
 L’État contribue à travers de nombreux programmes et de nombreux départements ministériels à la réalisation de ces objectifs ce qui justifie que leurs interventions dans ce domaine soient retracées dans un Document de Politique Transversale (DPT) regroupant 34 programmes rattachés à 16 missions. La coordination des interventions en matière de politique d’aménagement des territoires est confiée à la DATAR, qui dispose de moyens d’action et de fonctionnement propres regroupés dans le périmètre du programme 112  « Impulsion et coordination de la politique d’aménagement du territoire ». Ce programme traduit les orientations stratégiques du gouvernement tant en faveur des territoires les plus dynamiques qu’en direction des territoires plus fragiles, dans un souci permanent de maintenir l’équilibre entre les territoires et de favoriser leur attractivité.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 17 -->
 
 C’est dans le cadre de ce programme que la DATAR s’est attachée en 2010, à mettre en œuvre les politiques suivantes :
 
@@ -308,7 +297,6 @@ La mise en œuvre d’une politique d’aménagement numérique nationale est in
 De plus, à travers l’Agence française pour les investissements internationaux (AFII), opérateur du programme, la DATAR contribue à valoriser les pôles auprès d’entreprises étrangères prêtes à investir en France pour développer le tissu économique et contribuer à la création de croissance et d’emplois, notamment dans les filières relatives aux nouvelles énergies et à la gestion des ressources naturelles.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 En complémentarité des pôles de compétitivité, il existe des grappes d'entreprises fortement ancrées localement et ayant un important impact sur les activités, l’emploi et la création de richesse. Les PME y sont souvent très représentées. Elles constituent des vecteurs très importants de développement et de compétitivité pour les entreprises et les territoires. Ces « grappes d’entreprises » n’étaient ni reconnues, ni soutenues de manière claire et lisible au niveau national. La DATAR souhaite leur donner une plus grande visibilité et apporter son appui aux initiatives exemplaires, afin de les aider notamment à mettre en place des stratégies de sortie de crise. Cet appui prendra la forme, pour la période 2010-2011 :
 
@@ -327,7 +315,6 @@ En complémentarité des pôles de compétitivité, il existe des grappes d'entr
 - La coordination du partenariat avec les collectivités locales et avec l’Europe et la gestion du FNADT affecté aux contrats de projets Etat-région 2007-2013 : 2010 est la quatrième année de mise en œuvre des contrats de projets État–Région et des programmes opérationnels des fonds européens, permettant la réalisation de projets structurants pour les territoires. La DATAR intervient à un double titre : en soutenant des projets qui s’inscrivent dans les priorités des politiques publiques d’une part ; en pilotant et coordonnant l’avancement des contrats et des programmes opérationnels d’autre part. Elle veille en particulier à assurer une bonne exécution de ces outils contractuels conformément au calendrier prévu. Le programme 112 participe également au financement des CPER. A ce titre, une enveloppe initiale de 1 244 M€ a été affectée sur le FNADT pour le financement des CPER 2007-2013. Au terme de quatre années d’exécution, le taux de réalisation est de 47 %.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 19 -->
 
 <!-- tableau id=p019-t189 pages=19 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -348,7 +335,6 @@ En complémentarité des pôles de compétitivité, il existe des grappes d'entr
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -391,7 +377,6 @@ En complémentarité des pôles de compétitivité, il existe des grappes d'entr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 21 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -426,7 +411,6 @@ En complémentarité des pôles de compétitivité, il existe des grappes d'entr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -444,7 +428,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -485,7 +468,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -534,7 +516,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 25 -->
 
 <!-- tableau id=p025-t218 pages=25 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -569,7 +550,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -680,20 +660,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire CRÉDITS DU PROGRAMME Programme n° 112 29 -->
 
 <!-- tableau id=p029-t150 pages=29 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (6)
@@ -737,7 +713,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p030-t137 pages=30 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -754,7 +729,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 112 31 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -778,7 +752,6 @@ Action n°02 (65,54%)
 Action n°04 (8,30%)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -797,7 +770,6 @@ Le programme regroupe les moyens d’intervention et de fonctionnement de la dé
 Par décret en date du 14 décembre 2009 portant création de la Délégation Interministérielle à l’Aménagement du Territoire et à l’Attractivité Régionale et définissant ses missions, la DATAR est chargée d’assurer la coordination interministérielle dans la mise en œuvre de la politique nationale d’aménagement et de développement du territoire. Elle prépare l’ordre du jour et élabore, en liaison avec les autres ministères concernés, les délibérations du comité interministériel d’aménagement et de développement des territoires (CIADT) dont elle assure le secrétariat. Dans le cadre de son action interministérielle, la DATAR contribue à la définition et à la mise en œuvre des politiques contractuelles de l’État, notamment les contrats de projets État-Région, ainsi que des politiques européennes de cohésion économique et sociale. Elle pilote et coordonne l’attribution des crédits relatifs à ces politiques en relation avec les ministères impliqués. La DATAR développe aussi un partenariat étroit avec les collectivités territoriales, en particulier avec les conseils régionaux notamment pour la définition de ces politiques contractuelles. Elle entretient des contacts réguliers avec les élus, directement ou par le biais de leurs associations représentatives. Les institutions communautaires, en particulier la Commission européenne, sont des interlocuteurs réguliers de la DATAR notamment dans la définition et le suivi des politiques européennes de cohésion économique et sociale. L’agence française pour les investissements internationaux (AFII), contribue à renforcer l’attractivité économique de la France auprès des investisseurs étrangers tout en leur offrant un interlocuteur unique. L’AFII est un opérateur du programme, dont la DATAR assure la tutelle avec le Ministère de l’économie, de l’industrie et de l’emploi. La mise en œuvre de ces actions s’appuie également sur des partenaires territoriaux (agences régionales de développement). Le programme contribue aussi à éclairer les choix du Gouvernement en matière d’aménagement du territoire par la production d’études et d’analyses prospectives menées en relation avec les centres de recherche et instituts spécialisés. De nombreux programmes concourent à la politique d’aménagement du territoire, ce qui justifie que leurs interventions dans ce domaine soient retracées dans un Document de Politique Transversale (DPT). L’objet du DPT « Aménagement du territoire » est d’offrir un recensement de l’effort budgétaire de l’État en matière d’aménagement du territoire. Cet effort se monte à environ 5 milliards d’euros en 2010. Il est porté par 34 programmes relevant de 16 missions. En outre, la DATAR est informée, dans le cadre de la préparation des lois de finances des actions relevant des programmes budgétaires qui contribuent à l’aménagement du territoire.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 112 33 -->
 
 Cette contribution interministérielle en faveur des territoires s’illustre notamment dans le domaine de l’aménagement numérique, de la compétitivité des territoires, des mutations économiques. Elle vise à favoriser le développement durable des territoires et à renforcer la cohésion sociale et territoriale. La DATAR est en charge du pilotage interministériel de ces outils stratégiques. La politique d’aménagement du territoire est également soutenue par des dépenses fiscales ainsi que des exonérations de charges fiscales et sociales, orientées vers des zones précisément délimitées. La politique de cohésion de l’Union européenne vise à améliorer la compétitivité des régions d’Europe et à réduire les disparités économiques et sociales entre régions (politique européenne de cohésion). La DATAR assure le pilotage de leur mise en œuvre, en liaison avec la Commission européenne, les ministères concernés et les autorités locales de gestion. Enfin, les contrats de projets État-Région (CPER), qui reposent sur un partenariat stratégique entre l’État et les régions autour des grands projets d’aménagement du territoire, s’inscrivent dans la stratégie nationale de modernisation du pays afin d’améliorer l’attractivité du territoire et la compétitivité des grandes filières régionales porteuses d’emplois, de favoriser le développement durable des territoires et de renforcer la cohésion sociale et territoriale. La DATAR est en charge du pilotage interministériel de cet outil stratégique.
 
@@ -812,7 +784,6 @@ ACTION n° 02 : Développement solidaire et équilibré des territoires
 ACTION n° 04 : Instruments de pilotage et d’étude
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -865,7 +836,6 @@ Cette phase d’instruction est directement imputable à la DATAR.
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 35 -->
 
 Commentaires techniques
 
@@ -888,7 +858,6 @@ Commentaires techniques
 Source des données : DATAR – Pôle mutations économiques Mode de calcul : L’objectif de la mise en place des contrats de sites ou de territoires est de pallier la détérioration de l’emploi dans un périmètre particulièrement affecté par la fermeture totale ou partielle d’une entité économique. Numérateur : nombre d’emplois créés ou sauvegardés dans le cadre d’un contrat de site ou de territoire. Dénominateur : nombre d’emplois inscrits dans l’objectif de création et de reprise d’emplois prévus au contrat.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### INDICATEUR 2.2 : Comparaison du taux de création d’entreprises dans les zones prioritaires d’aménagement du territoire par rapport à la moyenne nationale
 
@@ -921,7 +890,6 @@ Source des données : Agence de services et de paiements (ASP) Mode de calcul : 
 Les dispositifs mis en place par la DATAR pour accompagner les mutations économiques et renforcer la cohésion sociale et territoriale ont contribué à la redynamisation des territoires confrontés à des difficultés économiques ou géographiques. Les résultats enregistrés confortent leur effet de levier. Le premier indicateur montre que les différents contrats de sites ou de territoires mis en place depuis 2003 et arrivés à échéance ont atteint les objectifs initialement assignés à ces dispositifs, permettant ainsi la sauvegarde et la création d’emplois dans des zones économiquement en difficulté. Le deuxième indicateur atteste qu’entre 2009 et 2010 on a assisté à une baisse du nombre de création d’entreprises dans les zones prioritaires d’aménagement du territoire par rapport à l’ensemble du territoire. Cette baisse, qui serait semble-t-il liée à la crise, ne fait que confirmer le constat déjà fait par ailleurs que la crise accentue les disparités entre les territoires et affaiblit d’autant plus les territoires déjà identifiés comme étant les plus fragiles. Le troisième indicateur témoigne du développement globalement satisfaisant des PER même si la cible 2010 de 13 500 ETP créés ou maintenus chez les maîtres d’ouvrage d’un PER n’a pu être atteinte à cause du contexte économique difficile. La première génération des PER a permis de mener à terme des opérations remarquables de développement de territoires ruraux. Ce succès est conforté par le nombre important de dossiers déposés pour la deuxième vague des PER.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 37 -->
 
 ### OBJECTIF n° 3 : Concevoir et piloter l’action publique en matière d’aménagement du territoire
 
@@ -962,7 +930,6 @@ L’indicateur est la somme du nombre de cartes visualisées sur le site de l’
 Les outils mis en place par la DATAR pour assurer sa mission de prospective au profit du gouvernement et des acteurs de la politique d’aménagement du territoire sont pertinents et rencontrent un succès comme le témoignent les résultats des indicateurs. Le taux satisfaisant du premier indicateur confirme l’efficacité du dispositif PRESAGE piloté par la DATAR pour suivre l’état d’avancement des opérations de CPER financées par l’État. Concernant le deuxième indicateur, la réalisation 2010 est conforme à la prévision, ce qui témoigne d’une réelle fidélisation des internautes connaissant le site de l’observatoire des territoires. Ce site a été refondu en fin d’année 2010 pour accroître son attractivité.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1009,7 +976,6 @@ Les outils mis en place par la DATAR pour assurer sa mission de prospective au p
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 39 -->
 
 <!-- tableau id=p039-t137 pages=39 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1052,7 +1018,6 @@ Le coût moyen indiciaire et indemnitaire (y compris cotisations sociales employ
 9 entrées ont été constatées pour la catégorie C, correspondant à 5 recrutements externes de titulaires et 4 recrutements externes de contractuels, à la date moyenne du 16 juin 2010. Leur coût moyen indiciaire et indemnitaire hors charges sociales et hors catégorie 23 est de 20 734 €.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1107,7 +1072,6 @@ La sous-consommation des ETPT autorisée en LFI résulte essentiellement du repo
 Le coût de la hausse de la valeur du point fonction publique au 1er juillet 2010 (+0,5 %) s’élève à 0,02 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 41 -->
 
 ### PRINCIPALES MESURES CATÉGORIELLES
 
@@ -1163,7 +1127,6 @@ Par ailleurs, sur décision du Premier ministre en date du 12 octobre 2010, une 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1210,7 +1173,6 @@ Pour les CPER 2000-2006, 1.446 M€ ont été contractualisés dont 1.244 M€ s
 Dans le cadre des CPER 2007-2013, l’État s’est engagé à financer sur le FNADT 1.244 M€ dont 1.086 M€ sur les contrats régionaux et 158 M€ sur les projets interrégionaux (plans massifs : Vosges, Jura, Alpes, Massif central, Pyrénées ; plans fleuves : Seine, Loire, Rhône, Garonne, Meuse et vallée du Lot). Le niveau des engagements cumulés à fin 2010 s’élève à 578 M€ soit un taux d’engagement de 46%. Avec les paiements 2010, le niveau de couverture des AE engagées est de 50 % soit 290 M€ de CP mandatés cumulés sur la période.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 43 -->
 
 <!-- tableau id=p043-t184 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1256,7 +1218,6 @@ Le montant des crédits de paiement consommés en 2010 sur des engagements effec
 - la couverture de la première tranche des engagements pluriannuels à hauteur de 15 % pour les dépenses du FNADT et de 2,53 M€ sur les engagements de la PAT. Les restes à payer qui donneront lieu à paiement sont inférieurs au montant recensé dans l’outil INDIA ACCORD LOLF repris dans le schéma ci-dessus.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1300,7 +1261,6 @@ La subvention allouée à l’agence française pour les investisseurs internati
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 45 -->
 
 Les crédits d’intervention de cette action couvrent :
 
@@ -1333,7 +1293,6 @@ La PAT a essentiellement accompagné des activités supports des filières indus
 1,56 M€ en AE et CP ont été consommés pour financer les actions des agences régionales de développement et les autres associations collaborant avec la DATAR sur les objectifs de développement économique. 2 agences régionales de développement et l’ADIMAC ont bénéficié du soutien financier de la DATAR pour un montant total de 1,19 M€. 0,37 M€ ont été versés à des associations partenaires de la DATAR sur des actions de développement économique.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### ENGAGEMENTS DES CPER
 
@@ -1344,7 +1303,6 @@ En 2010, les contrats de projets régionaux et interrégionaux 2007-2013 en sont
 31,95 M€ en AE ont été engagés en 2010 pour honorer les engagements du gouvernement décidés en CIADT ou en réunions interministérielles. L’écart par rapport à la prévision inscrite dans le PAP 2010 est dû à la consommation très progressive des crédits relatifs au financement des contrats de restructuration des sites de défense (CRSD) et des plans locaux de redynamisation (PLR). En effet, le redéploiement des unités territoriales concernées par les restructurations des infrastructures militaires a pris du retard sur le calendrier initial, générant ainsi pour la 2ème année consécutive un nombre restreint de mise en œuvre de CRSD et PLR. En conséquence, 4,66 M€ ont été engagés en 2010 sur une enveloppe initiale de 30 M€ abondée de 22 M€ supplémentaires provenant des reports de crédits non consommés au cours de l’exercice 2009. Le besoin de financement a été également moindre sur les pôles de compétitivité : 3,04 M€ ont été engagés pour financer l’animation de ces pôles de compétitivité. 8,64 M€ ont été affectés à la mise en place des grappes d’entreprises sélectionnées lors du 1er appel à projets. Les contrats de développement économique ont nécessité l’engagement de 4,18 M€. 11,43 M€ ont été affectés aux autres opérations d’intérêt économique des années antérieures ou décidées lors des programmations intervenues en 2010. 32,04 M€ en CP ont couvert les engagements pris au titre du CIADT. Le décalage observé par rapport à la dotation inscrite dans le PAP 2010 est la conséquence de l’abondement de 70 M€ de CP dont a bénéficié le programme 112 en 2009 au titre du plan de relance qui a permis de résorber intégralement la dette du FNADT. 10,74 M€ de CP ont été consommés sur les contrats de site et les contrats de développement économiques. 2,1 M€ ont servi à régler les premières opérations intervenues sur les contrats de restructurations des sites de défense 3,02 M€ ont servi à régler les dépenses effectuées sur les pôles de compétitivité et 2,88 M€ sur le nouveau dispositif des grappes d’entreprises. 1,40 M€ ont été affectés à la dette d’EUROMED inscrite initialement sur la section générale avant d’être intégrée dans la programmation des CPER 2007-2013. 11,9 M€ de CP ont été affectés à la couverture des autres opérations anciennement programmées dans les régions ou au règlement des avances effectuées sur les programmations de l’année. Le programme 112 a également contribué au financement du fonds de garantie du fonds national de revitalisation des territoires (FNRT) à hauteur de 2 M€ en AE et CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 47 -->
 
 <!-- tableau id=p047-t160 pages=47 -->
 - **Titre** : ACTION n° 02 : Développement solidaire et équilibré des territoires
@@ -1391,7 +1349,6 @@ Les crédits d’intervention de cette action couvrent :
 - le soutien aux acteurs partenaires de la DATAR. Ces crédits ont été consommés en 2010 à hauteur de 147,74 M€ en autorisations d’engagement et 169,15 M€ en crédits de paiement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### ENGAGEMENTS CPER
 
@@ -1402,7 +1359,6 @@ Les crédits d’intervention de cette action couvrent :
 31,15 M€ ont été engagés en 2010 pour mettre en œuvre les opérations décidées par le gouvernement lors des CIADT ou des réunions interministérielles. L’écart important observé par rapport aux prévisions initiales (51,2 M€) correspond aux crédits non consommés sur les pôles d’excellence rurale. En effet, la programmation initiale prévoyait d’engager 15 M€ au titre de la 2ème génération des pôles d’excellences rurale, mais des retards dans la procédure d’arbitrage des financements des dossiers n’a pas permis d’engager ces crédits. L’opération d’intérêt national du rétablissement du caractère maritime du Mont Saint Michel (RCM) a mobilisé 12,64 M€ d’AE en 2010. 2,93 M€ ont été consacrés aux actions d’auto-développement en montagne sur les cinq massifs métropolitains, la Corse ainsi que la Réunion. 2,01 M€ d’AE ont permis d’accélérer le développement des services au public en zone rurale notamment par la création de Points d’accueil multiservices. 11,47 M€ ont été engagés sur les diverses autres opérations décidées par le gouvernement pour financer les équipements publics des agglomérations et des métropoles ou dans le cadre du développement solidaire des territoires. Une dotation supplémentaire de 2,1 M€ en AE a été réservée en 2010 pour financer des opérations nouvelles au titre du plan de relance de l’économie. La consommation totale des crédits de paiement sur les engagements du gouvernement s’est élevée à 61,49 M€. 56 % de ces crédits ont été affectés au financement des pôles d’excellence rurale. 34,6 M€ ont ainsi été payés à l’ASP pour solder les engagements de la première génération des pôles d’excellence rurale. Les autres crédits de paiement ont été utilisés pour couvrir les actions en zone rurale (2,18 M€), le développement des services au public (1,26 M€), l’opération de rétablissement du caractère maritime du Mont St Michel (5,61 M€), la résorption des zones blanches en téléphonie mobile et sur les autres NTIC (1,35 M€). Les factures liées à l’ancienne opération « avenir du territoire Saône Rhin » (ATSR) ont été réglées à hauteur de 1 M€ en 2010. 1,07 M€ ont été utilisés pour régler les factures des opérations engagées en 2009 dans le cadre du plan de relance de l’économie. 2,25 M€ ont couvert les actions d’auto développement en Montagne. 12,17 M€ ont été affectés au règlement des autres opérations dont 5,17 M€ sur les équipements des agglomérations et des métropoles.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 49 -->
 
 ### PARTENAIRES DE LA DATAR
 
@@ -1441,7 +1397,6 @@ Le montant total des dépenses de l’administration centrale de la DATAR et des
 - le remboursement des personnels mis à disposition et autres prestations de personnel et de formation pour 0,67 M€ en AE et 0,66 M€ en CP. Ce poste a d’ailleurs fait l’objet d’une mesure de fongibilité asymétrique d’un montant de 0,24 M€ pour couvrir les remboursements des rémunérations des personnes mises à disposition de la mission Région Capitale que la DATAR avait en gestion en 2009.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En outre, 0,86 M€ en AE et 1,13 M€ en CP ont été consacrés aux dépenses de communication du Ministère en charge de l’aménagement du territoire notamment pour la mise en place d’un portail web dédié à l’aménagement du territoire.
 
@@ -1473,7 +1428,6 @@ Ces dépenses d’investissement ont été réalisées en administration central
 53 771 € en AE et 6 284 en CP correspondent à des dépenses d’assistance technique réalisées dans les BOP régionaux. Les autres dépenses d’assistance technique sont en réalité développées sur l’action 2 dans la nomenclature comptable d’exécution du programme 112. C’est en conséquence sur cette action et non sur l’action 4 que sont imputées ces dépenses.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire OPÉRATEURS Programme n° 112 51 -->
 
 ## OPÉRATEURS
 
@@ -1504,7 +1458,6 @@ Le titre 6 versé à des opérateurs depuis le programme 112 correspond aux cré
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010. (4) Selon les informations fournies dans le RAP du programme chef de file
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2010 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1538,7 +1491,6 @@ La subvention pour charges de service public qui a été allouée en 2010 à l�
 (1) Pour la « Prévision 2010 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2010. (2) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur (LIPGM).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire ANALYSE DES COÛTS Programme n° 112 53 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1606,7 +1558,6 @@ Instruments de pilotage et d’étude
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 ANALYSE DES COÛTS PLR 2010 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1637,7 +1588,6 @@ Au sein du programme « impulsion et coordination de la politique d’aménageme
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 Impulsion et coordination de la politique d’aménagement du territoire ANALYSE DES COÛTS Programme n° 112 55 -->
 
 <!-- tableau id=p055-t113 pages=55 -->
 |  |  |
@@ -1675,7 +1625,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 # PROGRAMME 162
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 Interventions territoriales de l’État Programme n° 162 57 -->
 
 ### PROGRAMME 162
 
@@ -1692,7 +1641,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Interventions territoriales de l’État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1719,7 +1667,6 @@ La contrepartie de la fongibilité réside dans la traçabilité des crédits. C
 Un suivi précis de ces mouvements a été effectué depuis 2006 par les préfets responsables des BOP et retracé dans leur compte-rendu de gestion. Ce suivi s’est amélioré depuis l’exercice 2008 par la mise en place dans chacune des régions concernées, d’une gestion du PITE sur le logiciel PRESAGE. Ce système d’information dont l’utilité a été éprouvée dans la gestion des fonds européens, traite également désormais des contrats de projet État-région (CPER) et du suivi de certains BOP du ministère de l’écologie, du développement durable, des transports et du logement. L’utilisation de PRESAGE a pour objectif de faciliter le pilotage local des actions mais également d’améliorer  sa gouvernance nationale, à travers les possibilités de restitution d’informations que cet outil offre aux ministères contributeurs. La consolidation de la gouvernance du programme est un enjeu stratégique du programme. Un audit a d’ailleurs été réalisé en 2008 par le Comité interministériel d’audit des programmes (CIAP). La mission d’audit a souligné dans son rapport la valeur ajoutée de cet outil budgétaire et sa réussite dans les régions, pour lesquelles un pilotage actif a permis d’optimiser les avantages offerts par le PITE. Sa capacité à améliorer la coordination de l’action des services déconcentrés, à offrir une meilleure réactivité pour répondre aux enjeux locaux et à rendre la dépense plus efficiente est également reconnue par la mission d’audit. La prise en compte des observations du CIAP ainsi que du bilan de l’expérimentation 2006-2008 du programme permettent d’améliorer régulièrement la mise en œuvre et la gestion du PITE.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 162 Interventions territoriales de l’État 59 -->
 
 Le PITE est composé de l’adjonction de plans gouvernementaux distincts. Cela complique la fixation d’objectifs et d’indicateurs réellement transversaux. Dès lors, l’option retenue au lancement du programme en 2006 a été de déterminer un objectif associé à un ou plusieurs indicateurs pour chaque action. Ces couples objectif/indicateurs constituent les objectifs et les indicateurs du programme. Les priorités affichées au travers des objectifs et indicateurs traduisent directement les principaux enjeux de chaque action, en 2010 :
 
@@ -1752,7 +1699,6 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 ### INDICATEUR 4.1 Réaliser le programme de santé concernant les jardins familiaux
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Interventions territoriales de l’État Programme n° 162 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1799,7 +1745,6 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 162 Interventions territoriales de l’État 61 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1838,7 +1783,6 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Interventions territoriales de l’État Programme n° 162 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p062-t236 pages=62 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1873,7 +1817,6 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 162 Interventions territoriales de l’État 63 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1920,7 +1863,6 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Interventions territoriales de l’État Programme n° 162 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p064-t137 pages=64 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -1941,7 +1883,6 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 162 Interventions territoriales de l’État 65 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1968,7 +1909,6 @@ Action n°06 (9,00%)
 Action n°08 (5,58%)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Interventions territoriales de l’État Programme n° 162 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1983,7 +1923,6 @@ ACTION n° 06 : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 ACTION n° 08 : Plan chlordécone en Martinique et en Guadeloupe
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 67 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2034,7 +1973,6 @@ Dénominateur : nombre de prises d’eau concernées par l’objectif de conform
 L’objectif de l’action 2 « Eau et agriculture en Bretagne » est d’améliorer la qualité de l'eau en Bretagne en incitant les agriculteurs et les autres acteurs économiques à supprimer l’impact négatif de leur activité sur l’environnement afin de respecter les normes nationales et européennes. Cet objectif est assorti de deux indicateurs, l’un portant sur les stations de mesure de l’ensemble de la Bretagne, l’autre s’attachant à mesurer la conformité des prises d’eau concernées par le contentieux européen. Pour ces deux indicateurs, l’impact des évolutions de pratique agricole sur la qualité de l’eau ne peut être apprécié qu’en analysant les résultats obtenus en termes de tendance (sur longue période). La variation annuelle de l’indicateur n’est donc pas significative.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### Indicateur 1.1
 
@@ -2061,7 +1999,6 @@ Source des données : Préfecture de la région Corse Mode de calcul : L’indic
 - au dénominateur : le montant des engagements de l’État (AE engagées) au titre des dossiers déposés complets en année n-3. Il peut ainsi être lu de la manière suivante : les projets dont le dossier complet a été reçu entre le 1er janvier et le 31 décembre 2007 ont fait l’objet de paiements pour 51,96% du montant total de l’engagement de l’État en 2010.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 69 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2112,7 +2049,6 @@ En revanche, le projet similaire de la gare de Bastia est actuellement bloqué e
 La mise à 2X2 voies entre Borgo et Vescovato est une opération en cours importante, dont la réalisation est découpée en plusieurs tranches : ces travaux sont les derniers de l’opération globale. Le taux d’avancement au regard du type d’opération ne semble pas problématique.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Enfin, les travaux de construction du groupe scolaire du chemin de Candia à Ajaccio, qui sont inclus dans le programme de rénovation urbaine ANRU des Cannes-Salines, n’ont débuté qu’en 2010. Cela est la conséquence, d’une part, du retard de mise en œuvre du projet ANRU et, d’autre part, de problèmes de sols, qui n’avaient pu être prévus à l’origine et qui ont nécessité des études géotechniques complémentaires ainsi que la réalisation de fondations spéciales. Désormais, les travaux avancent correctement, des factures sont en attente de traitement par le service instructeur. La réception des travaux est prévue début 2012. OBJECTIF n° 3 : Préserver la biodiversité, les habitats, et réhabiliter le caractère de zone humide du Marais Poitevin
 
@@ -2156,7 +2092,6 @@ L’indicateur retenu concerne la surface des prairies dans le secteur du Marais
 Pour l’année 2010, la cible a été fixée à 35 000 ha. Les premières données recueillies, croisées avec les données 2009, permettent uniquement d’établir une estimation du nombre d’hectares en prairies dans le Marais poitevin.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 71 -->
 
 Ce nombre s’élèverait à 35 250 ha, soit très légèrement plus que l’objectif fixé, ce qui confirme la progression régulière et durable de la surface en prairies maintenue et conquise sur le territoire du Marais poitevin.
 
@@ -2196,7 +2131,6 @@ Le taux affiché est calculé d’après :
 - au dénominateur, le nombre cumulé de foyers enquêtés s'avérant, après analyse de sol et de leurs habitudes alimentaires, en situation de surexposition potentielle confirmée.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2225,7 +2159,6 @@ L’écart entre la réalisation et la cible provient également du fait qu’un
 Cette décision a eu pour conséquence non seulement d’étendre la cible des foyers devant bénéficier d’un accompagnement et de mesures individuelles de réduction de l’exposition mais elle a également nécessité de revoir les recommandations données aux foyers concernés.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 73 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2252,7 +2185,6 @@ Cette décision a eu pour conséquence non seulement d’étendre la cible des f
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p074-t184 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2294,7 +2226,6 @@ Cette décision a eu pour conséquence non seulement d’étendre la cible des f
 En 2010, le montant des AE consommées s'élève en réalité à 49 715 058 € hors retraits d'engagements sur les années antérieures à 2010.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2335,7 +2266,6 @@ La mise en place de ces mesures spécifiques au plan algues vertes s’est tradu
 Les analyses de reliquats d’azote prévues dans le cadre du plan algues vertes expliquent ainsi l’essentiel de l’écart entre la prévision du PAP 2010 et les dépenses de fonctionnement exécutées.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### AXE 2 : mesurer l’évolution de la situation environnementale des milieux et faire appliquer des solutions collectives par l’action réglementaire
 
@@ -2368,7 +2298,6 @@ sanitaires : Dans le prolongement des travaux menés par la préfecture des Côt
 - Une partie du fonctionnement des services de police des installations classées pour la protection de l’environnement ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 77 -->
 
 - Les actions régionales réalisées par la Direction régionale de l’environnement, de l’aménagement et du logement dont (1) la maintenance des bases de données et des sites d’hébergement régionaux permettant la diffusion de la connaissance et la valorisation des données sur la qualité de l’eau (2) et la mise à jour de l’atlas hydrologique de la Bretagne qui permet aux services de police des eaux de disposer des données quantitatives (dossier en cours mais qui n'a pas fait l'objet de paiement en 2010).
 
@@ -2407,7 +2336,6 @@ La dépense d’investissement de cette action couvre l’acquisition d’un vé
 L’action « Eau – Agriculture en Bretagne » se compose également d’un volet d’accompagnement des actions de lutte contre les pollutions par le biais de dépenses d’intervention. Cette lutte prend la forme soit de modifications des pratiques agricoles à l’aide d’un ensemble de mesures à caractère agro-environnemental soit d’investissements sur les bâtiments agricoles.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Plusieurs échelons géographiques ont été retenus afin d’endiguer ces pollutions :
 
@@ -2434,7 +2362,6 @@ Les crédits du PITE sont contractualisés dans le cadre du CPER Bretagne (10 M�
 Pour 2010, un appel à projets a été lancé le 20 octobre 2009 auprès des porteurs potentiels de projet avec une date limite de dépôt des candidatures des territoires fixée au 15 novembre 2009.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 79 -->
 
 Dans le cadre des programmes de bassins versants et après identification claire des enjeux du territoire, les acteurs de terrain ont proposé, sur la base du volontariat, la mise en œuvre de MAE pertinentes à destination des agriculteurs visant à améliorer l’état des masses d’eau au regard des exigences de la directive cadre sur l’eau. Les enjeux nitrate, mais également phosphore et phytosanitaire ont été ciblés. Les bassins versants présentant un risque de contentieux communautaire élevé ont été prioritaires.
 
@@ -2463,7 +2390,6 @@ Dans le cadre du contentieux européen initié en 2001 pour non respect des dire
 Le coût global des travaux nécessaires à la fermeture des points de captage et à l’interconnexion des réseaux afin d’assurer la continuité de l’alimentation en eau potable des populations s’élève à près de 30M€ dont 13M€ financés par le PITE sous forme de  transferts aux collectivités territoriales.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Sur 5,8M€ de restes à payer fin 2009, 2 943 161 € ont été couverts par des CP consommés sur le PITE. Les principaux travaux à clôturer sur les 2 prochaines années correspondent au périmètre de protection de la nouvelle prise d’eau et aux travaux d’adaptation de l’usine de traitement de l’eau, travaux qui ont pris du retard en 2009. Les travaux seront terminés en 2011 mais le solde (30 %) ne sera versé qu’en 2012, lorsque les essais techniques auront donné satisfaction.
 
@@ -2498,7 +2424,6 @@ De même, dans le cadre du plan de lutte contre les algues vertes, la réalisati
 Le budget opérationnel de programme (BOP) correspondant à l’action n° 4 du Programme des Interventions territoriales de l’État (PITE/PEI) à l’issue du vote de la loi de finances initiale devait représenter en 2010, compte tenu de la taxation résultant des amendements retenus au cours de l’examen du projet de loi de finances et de la régulation budgétaire, une dotation de 26 946 480 € en AE (soit 28 581 402 € LFI - 1 634 922 € de taxations) et de 17 649 463 € en CP (soit 18 775 624 € LFI – 1 126 161 € de taxations).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 81 -->
 
 Pour leur part, les ressources financières provenant d’opérateurs extérieurs de l’État devaient s’établir à 42 213 475 € d’AE et 62 213 475 € de CP dont 21 000 000 € d’AE et 48 000 000 € de CP, provenant de l’AFITF, rattachés au programme 162 par voie de fonds de concours. Il était également prévu que par transfert en gestion que :
 
@@ -2539,7 +2464,6 @@ Le total des AE consommées a atteint  39 302 738  € soit 79,3% de la dotation
 Les opérations dépendant du noyau budgétaire ont été engagées à hauteur de 30 995 487 € pour 26 946 480 € d’AE déléguées. Il y a donc eu une fongibilité sur les AE du fonds de concours AFITF d’un montant de 4 049 007 €.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### Crédits de paiement rattachés sur le programme 162
 
@@ -2584,7 +2508,6 @@ Corse : 1 011 499 € ;
 - La sécurisation des réseaux et amélioration des transferts d’eau en Plaine Orientale Sud : 595 000 €.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 83 -->
 
 #### Les principaux mandatements intervenus en 2010 sur cet axe concernent :
 
@@ -2637,7 +2560,6 @@ La mesure « transport » a connu en 2010 un net ralentissement par rapport au r
 - Les travaux de remise à niveau et de développement de l’aéroport d’Ajaccio : renforcement et extension de la raquette de retournement (1ère tranche, 2ème partie) : 965 000 €.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### Les principaux mandatements intervenus en 2010 sur cet axe concernent :
 
@@ -2685,7 +2607,6 @@ Administration » : 17 965 500 € ;
 - La restructuration et la réhabilitation du Palais des Gouverneurs de la commune de Bastia : 184 170 €.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 85 -->
 
 <!-- tableau id=p085-t147 pages=85 -->
 - **Titre** : ACTION n° 06 : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
@@ -2727,7 +2648,6 @@ Le montant total des CP disponibles a atteint 4 824 623 €, soit un montant sup
 Pour cet axe,  991 726 € en AE et 1 101 033 € en CP ont été consommés. Les crédits consommés sont supérieurs à la prévision initiale du PAP 2010 en raison d’une avancée plus rapide des travaux du fait de conditions météorologiques favorables.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Sur cet objectif, deux types d’action mises en œuvre en 2010 se dégagent :
 
@@ -2760,7 +2680,6 @@ Par ailleurs, les services en charge de l’agriculture doivent mettre en œuvre
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 87 -->
 
 En outre, 1 045 863 € de CP ont aussi été versés pour permettre le paiement des tranches 2007, 2008 et 2009. Un dernier appel de fonds sera fait par l’ASP en toute fin de gestion pour permettre d’actualiser les besoins au plus juste.
 
@@ -2789,7 +2708,6 @@ Enfin, la valorisation touristique du Marais poitevin menée dans le cadre de l�
 Le fonctionnement du Parc naturel régional et du Parc interrégional du Marais poitevin a nécessité également le versement d’une subvention d’un montant de 57 500 € en AE et 28 750 € en CP.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p088-t147 pages=88 -->
 - **Titre** : ACTION n° 08 : Plan chlordécone en Martinique et en Guadeloupe
@@ -2827,7 +2745,6 @@ Ainsi, pour 2010, 2 500 contrôles de denrées alimentaires d’origine terrestr
 Cette mesure recouvre en partie des conventionnements avec des opérateurs chargés de faire les prélèvements de surveillance pour le compte des services de l’État, notamment en milieu marin.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 89 -->
 
 \3. Les actions de soutien des initiatives professionnelles pour la traçabilité des produits et l’information du consommateur, pour un montant total de 28 859 € en AE et CP. Ce montant apparaît en dépense de fonctionnement suite à une erreur d’imputation.
 
@@ -2860,7 +2777,6 @@ Pour autant, le bénéficiaire final de l’action reste les ménages. Les objec
 - rechercher des pratiques culturales et des modes de préparation des aliments susceptibles de réduire l’exposition au risque (volet recherche).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 La situation à la fin de l’année 2010 est la suivante :
 

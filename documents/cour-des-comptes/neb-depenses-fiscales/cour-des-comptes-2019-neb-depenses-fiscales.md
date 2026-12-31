@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Infographies
 
@@ -49,7 +48,6 @@ errata: []
 Source : PLF pour 2019 et 2020 et DLF, retraitement Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: LES DÉPENSES FISCALES 3 -->
 
 ## Synthèse
 
@@ -74,7 +72,6 @@ Le dépassement continu du plafond de dépenses fiscales au cours des exercices 
 Outre la fixation de plafonds, les pouvoirs publics ont cherché, depuis 2013, à contenir le coût des dépenses fiscales par l’organisation de conférences fiscales. La discussion conjointe des crédits budgétaires et des dépenses fiscales devait permettre d’assurer une cohérence entre ces deux leviers d’intervention publique et, dans un souci de rationalisation, de conduire à la suppression d’un certain nombre de dispositifs.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Les résultats des conférences fiscales en 2019 sont à nouveau décevants.
 
@@ -97,14 +94,12 @@ Recommandation n° 1 : À défaut d’autres sources d’information permettant 
 Recommandation n° 2 : mettre en œuvre le programme d’évaluation de l’efficacité et de l’efficience des dépenses fiscales sur la période restant à couvrir d’ici 2022 (recommandation reformulée).
 
 <!-- p. 5 -->
-<!-- entete-page: LES DÉPENSES FISCALES 5 -->
 
 Recommandation n° 3 : compléter les documents budgétaires en précisant les objectifs auxquels concourent les dépenses fiscales rattachées à chaque programme et en les assortissant, pour les plus significatives, d’indicateurs de performance (recommandation maintenue).
 
 Recommandation n° 4 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales soumises au plafond de la LPFP (recommandation maintenue).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -127,7 +122,6 @@ Des mesures de plafonnement et un chiffrage des dépenses fiscales défaillants 
 Les conférences fiscales, un processus encore faiblement opérant pour maîtriser les dépenses fiscales ......................... 36 2.2.1 Une programmation des conférences fiscales à renforcer ......................................................................... 36 2.2.2 Les évaluations restent trop rares pour être utiles au pilotage des dispositifs .................................................... 38
 
 <!-- p. 7 -->
-<!-- entete-page: LES DÉPENSES FISCALES 7 -->
 
 2.2.3 L’articulation entre les dépenses fiscales et les objectifs poursuivis est mal assurée............................................... 46
 
@@ -138,7 +132,6 @@ Le suivi des recommandations formulées par la Cour au titre de 2018 ...........
 Récapitulatif des recommandations formulées au titre de la gestion 2019 ......................................................................... 55
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -153,7 +146,6 @@ Les 468 dispositions fiscales dérogatoires recensées dans l’annexe au PLF po
 [^1]: 1 À l’exception de celles jugées non chiffrables. 2 À compter du 1er janvier 2019, l'impôt devient contemporain de la perception avec la mise en œuvre du prélèvement à la source (PAS) : en 2019, l'impôt est prélevé sur les revenus de 2019, avec une régularisation en 2020. Afin de conserver une présentation du coût de ces dépenses fiscales dans les documents budgétaires permettant de comparer leur évolution d'une année à l'autre, une convention a été retenue lors du PLF 2019 pour présenter le coût des dépenses fiscales ainsi concernées. La convention retenue consiste à présenter un impact budgétaire 2019 qui correspond à l'impact budgétaire sur les revenus 2019 qui font l'objet du prélèvement à la source. Pour celles-ci, l'impact budgétaire en année N ne correspond plus aux revenus N-l mais aux revenus N. Cette convention ne trouve pas à s'appliquer aux réductions et crédits d'impôts qui produisent toujours leurs effets budgétaires l'année suivant celle des revenus auxquels ils correspondent car calculés lors du dépôt de la déclaration de revenus. 3 Elles le seront pour la troisième et dernière fois dans le PLF pour 2021.
 
 <!-- p. 9 -->
-<!-- entete-page: LES DÉPENSES FISCALES 9 -->
 
 \1. Les dépenses fiscales, en progression constante, sont chiffrées à 99,4 Md€ en 2019
 
@@ -176,7 +168,6 @@ Depuis 2016, le chiffrage du coût des dépenses fiscales en année n est systé
 Le chiffrage en n + 2 pour 2019 n’est pas encore connu. En 2017, le chiffrage du coût définitif en PLF pour n + 2 avait encore progressé comparé à celui du PLF pour n + 1 – conduisant à une estimation finale du coût des dépenses fiscales pour 2017 de 4 % supérieure au chiffrage du PLF pour 2017. En revanche, le chiffrage du coût définitif en PLF pour n + 2 du coût des dépenses fiscales pour 2018 a diminué de 1,19 Md€ comparé à l’estimation n +1, soit une estimation finale de 1,2 % inférieure au chiffrage du PLF 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t206 pages=10 -->
 - **Titre** : Le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2017, 2018 et 2019
@@ -207,7 +198,6 @@ La révision à la hausse de 1,2 Md€ du coût global des dépenses fiscales en
 Qu’il s’agisse de l’exercice 2018 ou celui de 2019, des modifications de périmètre liées à des classements ou déclassements de taux réduits de TVA ont joué un rôle majeur dans l’évolution du coût des dépenses fiscales.
 
 <!-- p. 11 -->
-<!-- entete-page: LES DÉPENSES FISCALES 11 -->
 
 ###### Des taux réduits de TVA, non considérés comme des dépenses fiscales
 
@@ -224,7 +214,6 @@ Hors dynamisme spontané des dépenses fiscales, les mesures nouvelles adoptées
 [^4]: 4 La pertinence de certains taux réduits de TVA devrait être révisée. Ainsi, concernant les soins thermaux, la Cour en 2019 a recommandé un réexamen au regard de l’absence d’évaluation du service médical rendu des soins thermaux par la Haute autorité de santé (Cour des comptes, Rapport public annuel 2019, Tome I. Thermalisme et collectivités territoriales, un système fragile : le cas occitan, p. 433-504). 5 Réponse de la DLF à votre rapporteur.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Par ailleurs, la loi n° 2018-1213 du 24 décembre 2018 portant mesures d'urgence économiques et sociales a entraîné une hausse de 1,03 Md€ du coût des dépenses fiscales pour 2019.
 
@@ -237,7 +226,6 @@ Source : PLF pour 2019 et 2020 et DLF, retraitement Cour des comptes
 Depuis la publication du tome II des Voie et moyens annexé au PLF pour 2019, ont été votées 16 nouvelles dépenses fiscales, et 18 suppressions de dépenses fiscales.
 
 <!-- p. 13 -->
-<!-- entete-page: LES DÉPENSES FISCALES 13 -->
 
 L’exercice 2019 est marqué par les mesures prises à la suite des mouvements sociaux de l’automne 2018. Ainsi, les mesures nouvelles adoptées après la publication du projet de loi de finances initiale, par voie d’amendement en loi de finances pour 2019, ont contribué à réévaluer le chiffrage du coût des dépenses fiscales de 1,29 Md€ :
 
@@ -256,7 +244,6 @@ L’estimation du coût de 131 dépenses fiscales a été revue à la hausse en 
 [^6]: 6 Tarif réduit de taxe intérieure de consommation pour le GNR et le GPL par les exploitants agricoles. 7 Elle est évaluée à 1,88 Md€ pour 2020.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 2020, pour un total de 3,42 Md€. Les principales sous-estimations en PLF pour 2019 concernaient :
 
@@ -277,7 +264,6 @@ L’estimation du coût de 131 dépenses fiscales a été revue à la hausse en 
 [^8]: 8 La DLF suppose un mouvement d’accélération d’imputation de la créance qui n’a pu être anticipée. 9 La DLF explique cette augmentation non prévisible par une hausse du recours au dispositif. 10 On peut citer également : - l’exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie (n° 140119), dont l’estimation du coût est passée de 1,52 Md€ dans le PLF pour 2019 à 1,46 Md€ dans le PLF pour 2020, soit une baisse de 0,06 Md€ - à relativiser face à l’évolution en pourcentage (4 %) qu’elle représente. - l’abattement majoré appliqué aux plus-values sur cessions de titres acquis moins de dix ans après la création d'une PME (n°150518) dont le coût en 2019 estimé à 0,19 Md€ a été revu à la baisse de 0,06 Md€ et est estimé à 0,13 Md€ dans le PLF pour 2020, en raison de la forte diminution du nombre de bénéficiaires à la suite des premiers dénombrements réalisés au titre des revenus 2018.
 
 <!-- p. 15 -->
-<!-- entete-page: LES DÉPENSES FISCALES 15 -->
 
 - La réduction d'impôt sur le revenu en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans les zones présentant un déséquilibre entre l'offre et la demande de logements (n°110251) a également connu une évolution spontanée à la baisse, son chiffrage passant de 0,74 Md€ en PLF pour 2019 à 0,70 Md€ en PLF pour 2020, soit une diminution de 0,04 Md€12.
 
@@ -292,7 +278,6 @@ Par ailleurs, des changements de méthode de chiffrage de certaines dépenses fi
 [^11]: 11 La baisse du coût de la dépense fiscale s'explique par une baisse de l'assiette taxable relative aux prestataires de cantines. 12 Selon la DLF, cette amorce de baisse est possiblement due à la fin d'incidence budgétaire des premières générations d'investissements. 13 Selon la DLF ; des hypothèses comportementales ont été faites pour tenir compte de la suppression du CICE en 2019, susceptibles de modifier le rythme d’imputation des créances non consommées. Les prévisions macroéconomiques influencent également les estimations de CICE. En effet, l’évolution prévue de la masse salariale influence fortement le montant total de créance déclarée. 14 L’année 2018 était la première au cours de laquelle les créances déclarées en 2014 qui n’avaient jusqu’alors pas pu être imputées pouvaient être restituées ; or un montant plus important que prévu de créances déclarées en 2014 n’avait toujours pas été consommé à la fin de l’année. Par ailleurs, le taux de consommation en 2018 des créances reposant sur les salaires de l’année 2017 se révèle plus faible que prévu.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ils concernent principalement le chiffrage de dépenses fiscales relatives à la TICPE, amélioré grâce à la dématérialisation des déclarations :
 
@@ -313,7 +298,6 @@ Guadeloupe, de la Martinique et de la Réunion (n° 710103), son coût estimé d
 [^15]: 15 - Il en est de même pour les taux particuliers applicables à divers produits et services consommés ou utilisés en Corse (n°730306), dont le coût est réévalué dans le PLF pour 2020 à 0,21 Md€ en hausse de 0,03 Md€ par rapport au PLF 2019. Par ailleurs, le coût des taux applicables à la fourniture de logements dans les hôtels (n°730205) était estimé à 0,78 Md€ dans le PLF pour 2019, et est réévalué de 0,07 Md€ dans le PLF 2020 (0,85 Md€). 16 Selon la DGFIP, cette hausse provient d’une amélioration de la méthode de chiffrage pour la part des opérations relevant du taux de 2,1 %, et une ventilation plus affinée par la DGFIP des opérations entre celles qui auraient été taxées au taux de 5,5 % ou de 10 % en métropole (norme fiscale de référence).
 
 <!-- p. 17 -->
-<!-- entete-page: LES DÉPENSES FISCALES 17 -->
 
 - Par ailleurs, concernant la non applicabilité provisoire de la TVA en
 
@@ -334,7 +318,6 @@ Ainsi, ont été déclassés six taux réduits de TVA portant sur les produits e
 [^17]: 17 Cette mesure fait partie des cinq classements en dépenses fiscales effectués malgré leur caractère non chiffrable à la suite des échanges avec la Cour dans le cadre des réponses aux relevés d’observations provisoires sur l’exécution budgétaire 2017 de la mission Outre-mer. 18 Conseil des impôts, La fiscalité dérogatoire – pour un réexamen des dépenses fiscales, 21ème rapport au Président de la République, 2003.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - Taux de 5,5 % pour les ventes portant sur certains appareillages, ascenseurs et équipements spéciaux pour les handicapés (0,96 Md€, dépense n°730203) ;
 
@@ -355,7 +338,6 @@ Ainsi, ont été déclassés six taux réduits de TVA portant sur les produits e
 [^19]: 19 La NEB Culture pour 2019 recommande ainsi de reclasser comme dépense fiscale le taux de TVA à 2,1 % applicable à la contribution à l’audiovisuel public. 20 Par ailleurs, le dispositif d’exclusion de l’assiette de la taxe sur les services fournis par les opérateurs de communications électroniques (TOCE) des dotations aux amortissements afférents aux matériels et équipements acquis pour les besoins des infrastructures et des réseaux de communications électroniques (n° 920301) est désormais considéré comme une dépense fiscale, s’agissant d’une mesure dérogatoire au calcul de l’impôt.
 
 <!-- p. 19 -->
-<!-- entete-page: LES DÉPENSES FISCALES 19 -->
 
 - Taux de 5,5 % applicable aux théâtres, cirques, concerts, spectacles de variété, sur les droits d’entrée dans les salles de cinéma et des parcs zoologique (n° 730231), dont le coût atteint 0,49 Md€ en 2019 (PLF 2020) ;
 
@@ -374,7 +356,6 @@ Le coût estimé des dépenses fiscales s’établit à 4,3 % du PIB en 2019, le
 [^21]: 21 Chiffrage PLF pour 2020 déflaté par l’indice des prix à la consommation.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t194 pages=20 -->
 - **Titre** : Coût des dépenses fiscales depuis 2013
@@ -399,7 +380,6 @@ Les lois de finance pour 2018 et 201924 ont supprimé le dispositif du CICE pour
 [^22]: 22 Le montant de créance acquise par les entreprises à la fin de l’année 2019, à imputer sur les impôts des prochains exercices, n’est pas encore connu. 23 Une variation, même faible, d’un dispositif particulièrement couteux peut avoir un impact important. Ainsi, le coût du CICE n’a diminué que de 1 % entre 2018 et 2019, ce qui représente toutefois 236 M€ selon l’estimation du PLF pour 2020. 24 Article 86 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, modifié par l’article 155 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. 25 Par conséquent, le dispositif du CICE au taux de 9 % est maintenu pour les entreprises exploitées à Mayotte (amendements n° II-2204 et II-2283 adoptés le 15 novembre 2018 par l’Assemblée nationale dans le cadre de l’examen du projet de loi de finances pour 2019).
 
 <!-- p. 21 -->
-<!-- entete-page: LES DÉPENSES FISCALES 21 -->
 
 En dépit de sa transformation, le coût prévisionnel du CICE, concernant à la fois l’IR et l’IS, en comptabilité nationale26 est estimé à 20,2 Md€ pour 2019. Il diminuerait sensiblement après : 2,0 Md€ pour 2020, 1,1 Md€ pour 2021 et 1,0 Md€ pour 202227.
 
@@ -414,7 +394,6 @@ Par ailleurs, la loi de finances pour 201828 a abrogé, à compter du 1er janvie
 [^29]: 29 Article 66 de la loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012 relatives à la création des instances nationales et régionales chargées de suivre et d’évaluer le CICE.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 1.2.2. Les dépenses fiscales hors CICE progressent également
 
@@ -442,7 +421,6 @@ Après une relative stabilité en 2014 et 2015, la hausse du coût des dépenses
 [^30]: 30 L’avis publié le 3 octobre 2018 retenait trois principaux éléments concernant le dispositif: - il a permis d’améliorer les marges des entreprises ; - il n’a pas eu d’impact de court terme sur l’investissement, la recherche et développement ou les exportations ; - il a probablement eu un effet positif mais modéré sur l’emploi, de l’ordre de 100 000 emplois sauvegardés 2014 et 2015. 31 Cette variation nominale ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre. 32 Cette évolution ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre.
 
 <!-- p. 23 -->
-<!-- entete-page: LES DÉPENSES FISCALES 23 -->
 
 - Plusieurs dispositifs d’exonération d’impôts sur le revenu ont vu leurs coûts diminuer entre 2018 et 2019 du fait de la mise en place du prélèvement forfaitaire unique (PFU). Il s’agit notamment de l’exonération des intérêts et primes versés dans le cadre de l’épargne logement (n° 140101), en baisse de 417 M€ entre 2018 et 2019 équivalent à 49 % du montant de la dépense. L’exonération des produits des plans d'épargne populaire (n°140123), l’exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie (n° 140119) et l’exonération des intérêts des livrets A (n° 140102) sont également concernées, pour un montant cumulé de – 417 Md€. Par ailleurs, le coût de la dépense n° 150515 relative à l’abattement fixe applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite a diminué de 257 M€.
 
@@ -463,7 +441,6 @@ Après une relative stabilité en 2014 et 2015, la hausse du coût des dépenses
 [^33]: 33 Cette évolution ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre. 34 L'augmentation de la dépense fiscale est consécutive à la hausse du tarif de TICPE qui constitue la norme fiscale de référence. 35 La DLF explique cette progression par un possible mouvement d’accélération de l’imputation de la créance n’ayant pas pu être anticipé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### 1.3. Les dépenses fiscales recouvrent des dispositifs dérogatoires divers et mal appréhendés
 
@@ -508,15 +485,12 @@ Le coût des dépenses fiscales est particulièrement concentré : les 15 premie
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: LES DÉPENSES FISCALES 25 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 [^36]: 36 Pour connaître le nombre précis de dépenses fiscales ayant un impact en année n, il convient de se référer au tome II de l’annexe Voies et moyens du PLF pour l’année n+2.
 
 <!-- p. 25 -->
-<!-- entete-page: LES DÉPENSES FISCALES 25 -->
 
 Source : PLF pour 2020
 
@@ -525,7 +499,6 @@ En 2019, 25 dépenses fiscales38 sur les 468, recensées étaient d’un montant
 [^37]: 37 Cette dépense n°110201, correspondant à la réduction d’impôt sur le revenu au titre des dons, agrège un grand nombre de dispositifs hétérogènes pris sur le fondement de l’article 200 du Code Général des Impôts, nuisant ainsi à la lisibilité comme au pilotage de la dépense. A titre d’exemple, sont compris dans cette dépense la réduction d’impôt au titre des dons aux partis politiques, d’un montant de 43 M€ en 2018 pour 269 937 déclarants. 38 Les 15 principaux dispositifs sont recensés dans le tableau n°6. Les dix dispositifs suivant en montant sont : le taux de 5,5% pour certaines opérations relatives à l’accession sociale à la propriété à usage de résidence principale : livraisons de logements dans le cadre de la location-accession, livraisons d’immeubles et travaux réalisés en application d’un contrat unique de construction de logement dans certains quartiers ciblés par la politique de la ville ou à leur proximité, certaines opérations destinées à la conclusion d’un bail réel solidaire et apports aux sociétés civiles
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : Répartition des dépenses fiscales par coût et nombre
 
@@ -576,7 +549,6 @@ Lecture : les 25 dépenses fiscales de plus d’1 Md€ représentent un coût g
 immobilières d’accession progressive à la propriété ; le tarif réduit de taxe intérieure de consommation du gazole non routier autre que celui utilisé pour les usages agricoles ; l’exonération des organismes d'HLM et des offices publics d'aménagement et de construction (OPAC) ; le crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans ; le taux de 5,5 % pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés ; le crédit d’impôt pour la transition énergétique ; les crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+" ; le tarif réduit de taxe intérieure de consommation pour le gazole non routier (cumul du tarif réduit pour les usages non routiers et d’un remboursement), le fioul lourd (remboursement), le gaz naturel (remboursement) et le gaz de pétrole liquéfié (remboursement) utilisés par les exploitants agricoles ; le tarif réduit pour l’électricité consommée soit sur des sites industriels électro-intensifs où sont exploitées des installations industrielles et pour l’électricité consommée soit par des entreprises industrielles électro-intensives exploitant des installations industrielles ; l’exonération de l’impôt sur le revenu dans une limite annuelle égale à 5 000 € des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019 ; l’exonération de l’impôt sur le revenu dans une limite annuelle égale à 5 000 € des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er  janvier 2019.
 
 <!-- p. 27 -->
-<!-- entete-page: LES DÉPENSES FISCALES 27 -->
 
 De même, l’essentiel des dépenses fiscales se concentre sur quelques missions à forts enjeux financiers39.
 
@@ -591,7 +563,6 @@ La mission Recherche et enseignement supérieur, ne compte que 15 dispositifs, m
 [^39]: 39 Certaines missions ne comportent toutefois aucune mesure. D’autres un nombre réduit au cout faible. Ainsi, la seule dépense fiscale de la mission Direction de l’action du Gouvernement est celle du programme 129 relative à l’exonération de l’impôt sur le revenu du traitement attaché à- la légion d’honneur et à la médaille militaire. Elle a été stable sur l’ensemble de la période 2015-2018 et est estimée à moins de 0,5 M€. Elle n’a donné lieu à aucun rapport d’évaluation en 2019.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t206 pages=28 -->
 - **Titre** : Coût total par mission dont le montant des dépenses fiscales est supérieur à 1 Md€ (PLF pour 2020)
@@ -618,7 +589,6 @@ La mission Recherche et enseignement supérieur, ne compte que 15 dispositifs, m
 Trois impositions concentrent enfin l’essentiel des mesures. Les dispositifs associés à la TVA, à l’IR et à l’IS représentent 87 % du montant de l’ensemble des dépenses fiscales. L’IR et l’IS concentrent à eux seuls 69,2 % du montant de l’ensemble des dépenses fiscales. Les dépenses associées à tous les autres impôts (TICPE, impôts locaux et autres) représentent, pour leur part, 11 % du coût total des dépenses fiscales pour 2019 chiffrées dans le PLF pour 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: LES DÉPENSES FISCALES 29 -->
 
 ###### Graphique n° 4 : Dépenses par impôt (Md€ - PLF 2020 pour 2019)
 
@@ -637,7 +607,6 @@ Il convient cependant de relever qu’un programme de suppression des taxes à f
 [^41]: 41 Ce dernier se traduit par l’intégration de scénarii de suppression de taxes à faible rendement à l’ordre du jour des conférences fiscales ainsi que par la lettre des articles 6 et 7 du PLF pour 2020. L’article 6 du PLF 2020 proposait de poursuivre l'effort de réduction du nombre de taxes à faible rendement débuté en loi de finances pour 2019, en supprimant dix-huit taxes dont le rendement était faible ainsi que plusieurs formalités d'enregistrement obligatoires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les dispositifs chiffrés à moins de 50 M€ peuvent en outre concerner un nombre très réduit de bénéficiaires, du fait notamment de leur ciblage, restreint à un secteur d’activité, une profession ou un territoire spécifique. À l’inverse, certains dispositifs inférieurs à 50 M€ peuvent trouver à s’appliquer à un nombre élevé de ménages ou d’entreprises, pour une réduction moyenne d’impôt par conséquente limité.
 
@@ -652,7 +621,6 @@ En témoigne l’exemple de deux dépenses fiscales du programme 145 Épargne qu
 [^42]: 42 La DLF estime que le coût est en cette hypothèse supérieur à zéro mais inférieur à 0,5 M€. 43 La direction générale du trésor n’envisage pas leur suppression au motif que l’exonération des plus-values réalisées à l'occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions (DF n° 150706) « permet de renforcer la compétitivité des fonds de capital investissement » et l’application d'un abattement d'assiette proportionnel de 20 % aux contrats d'assurance-vie en unités de compte dénommés "vie-génération" dont les actifs sont investis en partie dans le logement social ou intermédiaire, l'économie sociale et solidaire, le capital-risque ou dans des entreprises de taille intermédiaire (DF n°580103) « contribuerait à l'objectif de mobilisation d'une épargne privée vers certains investissements ». 44 N°300201, mesure d’exonération des revenus patrimoniaux des établissements publics scientifiques pour leurs revenus fonciers agricoles et mobiliers.
 
 <!-- p. 31 -->
-<!-- entete-page: LES DÉPENSES FISCALES 31 -->
 
 # 2.Les dépenses fiscales ne sont ni pilotées ni évaluées
 
@@ -673,7 +641,6 @@ La LPFP pour 2014-2019 prévoyait un double plafonnement indicatif, en montants,
 La LPFP 2018-2022 rompt avec cette logique : son article 20 fixe aussi un plafond annuel, mais exprimé en pourcentage : le rapport entre le coût annuel des dépenses fiscales et la somme des recettes fiscales du budget général nettes des remboursements et dégrèvements et des dépenses fiscales, ne pouvant excéder 28 % pour les années 2018 et 2019, 27 % pour 2020, 26 % pour 2021 et 25 % pour 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les recettes fiscales nettes s’élevant à 295,4 Md€, le rapport au titre de 2018 s’établit ainsi à 25,1 %45, ce qui respecte le plafond fixé dans la LPFP.
 
@@ -703,7 +670,6 @@ Il faut relever qu’un bureau des chiffrages et études statistiques a été cr
 [^45]: 45 Chiffrage définitif en PLF 2020.
 
 <!-- p. 33 -->
-<!-- entete-page: LES DÉPENSES FISCALES 33 -->
 
 Selon la DLF, les résultats des chiffrages des dépenses fiscales relatives à l’IR sont plus fiables que ceux des dispositifs portant sur l’IS.
 
@@ -720,7 +686,6 @@ Le caractère approximatif des dépenses fiscales nuit à la qualité de l’inf
 [^46]: 46 Dans son rapport d’août 2019 sur les méthodes de chiffrage des dépenses fiscales, l’IGF note que « peu maîtrisées dans leur dynamisme, les dépenses fiscales font, dans tous les pays, l’objet d’un chiffrage individuel et agrégé de moins bonne qualité que les dépenses budgétaires, et reposent sur des techniques d’estimation plus ou moins sophistiquées. Ainsi le chiffrage individuel est-il généralement restreint à la mesure du coût fiscal immédiat de la mesure, indépendamment des ajustements comportementaux des bénéficiaires ou des interactions entre dispositifs. Le chiffrage agrégé est quant à lui délicat à déterminer, compte tenu des effets de substitution entre dispositifs, ce qui
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Comme l’illustre le graphique suivant, entre 2011 et 2019, la proportion de dépenses fiscales non chiffrées est passé de 8 % à plus de 12 % du total des dispositifs recensés.
 
@@ -735,7 +700,6 @@ Pour expliquer cette évolution, la DLF invoque l’absence de données fiables,
 conduit certains pays, comme les États-Unis, à ne pas présenter de coût agrégé des dépenses fiscales. S'ajoute à cela l’hétérogénéité des données utilisées en appui des exercices de chiffrage, qui peut en moduler la fiabilité selon qu’il s'agit de données fiscales, professionnelles, associatives ou encore d'enquêtes statistiques ».
 
 <!-- p. 35 -->
-<!-- entete-page: LES DÉPENSES FISCALES 35 -->
 
 2017 (sans impact), l’application servant à concevoir le Tome II des voies et moyens ne permettant pas de les distinguer. Un nouvel outil ayant été mis en œuvre cette année, ces deux catégories de dépenses fiscales apparaissent désormais de façon distincte dans le Tome II des Voies et moyens. Ainsi, il apparaît pour la première année chiffrée du PLF 2020 (incidence budgétaire 2018), que le coût n’est pas chiffrable pour 56 dépenses fiscales.
 
@@ -750,7 +714,6 @@ Qu'il s'agisse des droits de succession ou des droits de donation, les déclarat
 [^47]: 47 Ainsi pour la DLF, le caractère non chiffrable d’une dépense pour une prévision n’implique pas la faiblesse ou la nullité du montant de celle-ci, l’administration reprend, lorsqu’il existe, le dernier montant chiffré pour établir sa prévision. 48 Déjà relevé dans le référé de la Cour, La comptabilisation des droits de mutation, octobre 2018. 49 Dans ce contexte, l’administration relève que les montants des patrimoines partiellement exonérés ne font pas l'objet d'acquisitions informatiques, seules des déclarations en format PDF non requêtables étant conservées dans le système d'information.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### Les conférences fiscales, un processus encore faiblement opérant pour maîtriser les dépenses fiscales
 
@@ -771,7 +734,6 @@ Créées en 2013, les conférences fiscales ont pour objet de mener un examen de
 [^50]: 50 À cette occasion le ministère a proposé la création d’un crédit d’impôt pour encourager la pratique sportive au travail au bénéfice des PME pour un coût estimé de 20 M€ à laquelle la DLF s’est opposée. Deux propositions autour des JOP 2024 ont également été faites qui pourraient être mises en œuvre à terme : l’exonération du chronométreur officiel (entreprise OMEGA) et la prévention des situations de double imposition des personnes présentes temporairement en France dans le cadre des jeux.
 
 <!-- p. 37 -->
-<!-- entete-page: LES DÉPENSES FISCALES 37 -->
 
 Pour préparer les conférences fiscales, la DLF adresse ainsi à chaque ministère un dossier comprenant la liste des dépenses fiscales le concernant, leur montant sur les trois dernières années ainsi qu’un tableau des taxes affectées et/ou à faible rendement pour lesquelles la suppression, la fusion, la rebudgétisation ou la transformation pourrait être étudiée. Les ministères complètent le dossier et proposent des mesures, classées par ordre de priorité décroissant. Ils sont également invités à renseigner une fiche d’évaluation simplifiée pour chaque proposition.
 
@@ -790,7 +752,6 @@ L'article 7 avait en premier lieu, pour objectif, dans la continuité des dispos
 - l’exonération de TVA relative à la mise en valeur agricole de terres dans les DOM (non chiffrée en 2019) ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 - l’exonération des résultats provenant d’opérations dans une zone d’aménagement concerté (non chiffrée pour 2019) ;
 
@@ -813,7 +774,6 @@ Si la création des conférences fiscales doit être saluée, l’organisation d
 Au-delà des seuls chiffrages, qui demeurent imparfaits, les dépenses fiscales doivent faire l’objet d’évaluations afin de s’assurer de leur efficacité et de leur efficience. Or celles-ci sont quasi inexistantes et incomplètes ce que les documents budgétaires relèvent d’ailleurs. Ainsi pour la mission Ecologie, « la connaissance des effets précis de chaque dispositif nécessiterait de diligenter des évaluations qui sont, à l’heure actuelle, rarement voire jamais disponibles »51.
 
 <!-- p. 39 -->
-<!-- entete-page: LES DÉPENSES FISCALES 39 -->
 
 Les travaux d’évaluation des dépenses fiscales constituent l'un des premiers outils de maîtrise des coûts. Le Gouvernement missionne régulièrement l’IGF concernant la question de l’évaluation des dépenses fiscales, ce qui marque la nécessité d’une élaboration, voire d’une exécution de celles-ci, conduites au sein des MEF plus que par les RPROG52.
 
@@ -830,7 +790,6 @@ En matière d’évaluation des dépenses fiscales, les trois dernières lois de
 [^51]: 51 Jaune budgétaire annexé au projet de loi de finances pour 2020 intitulé Financement de la transition écologique : les instruments économiques, fiscaux et budgétaires au service de l’environnement et du climat (institué par l’article 206 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019). 52 La LPFP 2009-2012 a conduit à la mise en place d'un « comité d'évaluation » en vue d'évaluer le stock existant avant le 30 juin 2011 (revue de 470 dépenses fiscales et de 68 niches sociales). 72 % des mesures ont ainsi été évaluées et scorées, les deux tiers ayant obtenu des résultats insuffisants. Pour autant, moins de 27 % des mesures jugées insuffisantes (scorées 0 ou 1) en 2011 ont disparu en 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’obligation d’évaluer s'est émoussée avec le temps. Les LPFP successives ont réduit les obligations en matière d’évaluation, passant de l’obligation de réaliser des évaluations par cinquième dans le cadre de la LPFP 2012-2017 à la réalisation de revues de dépenses sans que leur nombre soit fixé dans la LPFP 2014-2019, puis enfin à l'absence de tout objectif dans la LPFP 2018-2022. Les dispositions de la loi de programmation des finances publiques pour les années 2014 à 2019 ayant institué les revues de dépenses ont en effet été abrogées par l’article 36 de la loi de programmation des finances publiques pour les années 2018 à 2022.
 
@@ -847,7 +806,6 @@ De surcroît, l’identification du nombre de bénéficiaires, première étape 
 [^53]: 53 Même si l’article 34 de la LPFP prévoit que le Gouvernement transmettra au Parlement, avant le dépôt du projet de loi de finances de l'année, la liste des huit dépenses fiscales les plus coûteuses parmi celles relatives à l'impôt sur le revenu et qui ne sont pas communes avec celles relatives à l'impôt sur les sociétés. Cette liste précisera, pour chacune de ces dépenses, la distribution par décile de revenu du nombre de contribuables concernés pour les trois années précédentes. Cette liste sera rendue publique dans un format permettant sa réutilisation.
 
 <!-- p. 41 -->
-<!-- entete-page: LES DÉPENSES FISCALES 41 -->
 
 ###### Graphique n° 6 : Nombre de bénéficiaires par dépenses fiscales
 
@@ -864,7 +822,6 @@ Cantonnée, la mise en œuvre de l’impératif d’évaluation s’avère en ou
 Pour la mission Sport, jeunesse et vie associative, il n'y a pas eu de travaux spécifiques d’évaluation en 2019, comme lors des dernières années, des 17 dépenses fiscales rattachées à la mission alors même que pour la grande majorité de celles-ci, le nombre de bénéficiaires n’est même pas estimé.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les dépenses fiscales en faveur de la Corse (mesures n°730306, taux particuliers applicables à divers produits et services consommés ou utilisés en Corse et n°210305, crédit d'impôt pour investissement en Corse), connaissent une augmentation sensible depuis plusieurs années. La mesure n°730306 dont le coût évalué à 210 M€ et le nombre de bénéficiaires à 10 000 pour l’année 2019 par le PLF 2020 n’a jamais fait l’objet d’une évaluation par le ministère de la Cohésion des territoires. La pertinence de ces dépenses fiscales ne fait toujours pas l’objet d’évaluation malgré les recommandations réitérées de la Cour54. La dernière évaluation, toujours évoquée en réponse par l’administration, remonte au rapport du comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 qui avait pourtant mis en doute leur efficacité.
 
@@ -883,7 +840,6 @@ Les dépenses fiscales en faveur de la Corse (mesures n°730306, taux particulie
 [^54]: 54 Cour des comptes, NEB 2018, mission Politiques des territoires 55 Aucune évaluation recensée par l’IGF dans son rapport de juin 2019 précité qu’il s’agisse de travaux des inspections, de la Cour ou du Parlement.
 
 <!-- p. 43 -->
-<!-- entete-page: LES DÉPENSES FISCALES 43 -->
 
 Des dépenses fiscales en faveur des entreprises évaluées à « zéro » en 2011 n’ont jamais fait l’objet d’une évaluation par les ministères responsables. Ainsi, la mesure n°800404 (TICPE : Tarif réduit de taxe intérieure de consommation pour le gazole utilisé comme carburant des véhicules de transport public collectif de voyageurs) dont le coût est évalué à 219 M€ par le PLF 2020 pour l’année 201956 et était décrit par la Cour comme un dispositif à revoir d’autant que le nombre de ses bénéficiaires était inconnu57.
 
@@ -900,7 +856,6 @@ Ces évaluations ont porté sur :
 [^56]: 56 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016. 57 Le PLF 2020 énonce, pour la première fois depuis la création de cette mesure en 2001, un chiffre de 1672 bénéficiaires. 58 Le dispositif est reconduit jusqu’au 31 décembre 2022 en application de l’article 139 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. 59 Le dispositif applicable aux quartiers anciens dégradés définis à l’article 25 de la loi n°2009-323 du 25 mars 2009 et aux quartiers présentant une concentration élevée d’habitat ancien dégradé et faisant l’objet d’une convention pluriannuelle est prorogé jusqu’au 31 décembre 2022 en application de l’article 160 de la loi de finances pour 2020.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t145 pages=44 -->
 |  |
@@ -919,7 +874,6 @@ Pour la mission Économie, peuvent être relevés61 :
 60 Conformément aux conclusions du Livre bleu des outre-mer, l'article 19 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 rénove les dispositifs fiscaux zonés applicables dans les départements d'outre-mer (DOM) en établissant un dispositif unique : les zones franches d'activité nouvelle génération (ZFANG). Ce dispositif s'appuie sur le régime de faveur des zones franches d'activité (ZFA) actuellement en vigueur dans les territoires ultramarins, en créant un régime pérenne, simplifié et renforcé sur certains territoires et pour certaines activités. 61 Le programme d’évaluation tel que présenté en PLF 2020 prévoit notamment, en lien avec la mission Économie : - en 2020, la réalisation d’évaluations sur la déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation industrielles (16 M€ prévus pour 2020), sur l’imposition au taux réduit de 19 % des plus-values de cession sous réserve de transformation en locaux d’habitation (3 M€ en 2020) et sur l’évaluation du taux réduit d’imposition de certains revenus de capitaux mobiliers perçus par les caisses de retraite et de prévoyance ; - en 2022, l’évaluation du crédit d’impôt pour le rachat des entreprises pour les salariés (1 M€ prévus en 2020) ; - en 2023, l’évaluation de l’exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d’entreprises exploitées sous la forme individuelle ou détenues sous forme sociale (500 M€ prévus en 2020).
 
 <!-- p. 45 -->
-<!-- entete-page: LES DÉPENSES FISCALES 45 -->
 
 Si cette démarche marque un progrès certain, il n’en conviendra pas moins de veiller à la mise en œuvre effective de ce programme d’évaluations.
 
@@ -934,7 +888,6 @@ La Cour a remis en mars 2019 à la commission des finances, de l’économie gé
 [^62]: 62 L’évaluation menée s’intéresse à l’impact de l’introduction du CII en 2013 sur ses bénéficiaires, en comparant, au moyen de méthodes économétriques, leur trajectoire à celle d’entreprises similaires. Elle conclut à un effet positif sur l’emploi des bénéficiaires du CII ainsi qu’un effet positif à moyen terme sur le chiffre d’affaires. Un rapport définitif est attendu courant 2020. 63 En mars 2019, la commission nationale d’évaluation des politiques d’innovation (CNEPI) a publié un avis de synthèse sur les quatre études réalisées à son initiative concluant que la réforme du CIR de 2008 a atteint sa première cible : la croissance des dépenses de recherche et de développement de ses bénéficiaires dans une période pourtant marquée par la crise économique et la poursuite du mouvement de désindustrialisation de l’économie française. Toutefois, la CNEPI relève que ces études ne tiennent pas compte des effets indirects du CIR (effets de diffusion du savoir et autres interactions macroéconomiques, y compris en termes de recettes fiscales induites). Par conséquent, la commission a lancé en 2019 une seconde phase d’évaluation du CIR, notamment en commanditant une série d’études ciblées sur ces questions complémentaires et essentielles pour notamment appréhender l’efficacité réelle du dispositif fiscal. Les résultats de ces travaux n’ont pas encore été publiés.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Des missions ont, par ailleurs, été confiées à l’IGF et au CGEDD afin d’examiner le dispositif d’aide à l’investissement locatif dit « dispositif Pinel » ainsi que le dispositif « prêt à taux zéro »65. Ces mesures représentent respectivement en 2019, 784 M€ et 1 062 M€.
 
@@ -951,7 +904,6 @@ Il convient de rappeler que l'article 51 de la LOLF prévoit que sont jointes au
 [^64]: 64 Cour des comptes, La gestion des dépenses fiscales en faveur du logement, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, mars 2019. 65 Les conclusions de ces travaux seront analysées en 2020 par les services du Ministère de l’Économie et des Finances, en vue de l'élaboration du PLF pour 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: LES DÉPENSES FISCALES 47 -->
 
 Pour autant, la Cour relève depuis plusieurs années que la cohérence entre les dépenses fiscales et les objectifs des programmes auxquels elles se rattachent n’est pas toujours assurée66.
 
@@ -966,7 +918,6 @@ De même, les exonérations des droits d'enregistrement pour les actes portant c
 [^66]: 66 Aucun indicateur de performance n’est associé aux dépenses fiscales de la mission Justice. 67 Notes d’exécution budgétaire 2014 à 2018 de la mission Gestion des finances publiques et des ressources humaines. 68 Cette mesure connait la même évaluation à 500 M€ depuis 2010.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Des constats similaires se retrouvent dans de nombreuses missions.
 
@@ -983,7 +934,6 @@ Le rapport sur le Green Budgeting de 2019 recense 2,9 Md€ de dépenses fiscale
 [^69]: 69 IGF-CGEDD, Green Budgeting : proposition de méthode pour une budgétisation environnementale, septembre 2019. 70 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016. 71 Conseil des prélèvements obligatoires, La fiscalité environnementale au service de l’urgence climatique, septembre 2019.
 
 <!-- p. 49 -->
-<!-- entete-page: LES DÉPENSES FISCALES 49 -->
 
 L’empilement des dépenses fiscales relatives au développement durable et à l’environnement, opéré sans cohérence et à l’efficience parfois incertain, pourrait ainsi conduire à cumuler les coûts tout en annulant les résultats de ces dispositifs. Des efforts d’évaluation et de coordination pourraient être effectués dans ce domaine.
 
@@ -998,7 +948,6 @@ Les analyses conduites par ailleurs par la Cour en 2018 ont pu remettre en cause
 Ce manque d’évaluation se double d’un manque de lisibilité du périmètre des dépenses fiscales ainsi que de son évolution ; en conséquence, les modifications de périmètre sont le principal vecteur de stabilité voire de baisse du coût global des dépenses fiscales. Les enjeux de périmètre des dépenses fiscales ne sont, au demeurant, pas récents. Dans son rapport de 2003 consacré à la fiscalité dérogatoire, le Conseil des impôts soulignait que les suppressions de dépenses fiscales « correspondent rarement à l’extinction ou à la suppression effective des dispositifs eux-mêmes : il s’agit dans la plupart des cas de […] retraits du périmètre […]. De telles pratiques, qui sont restées jusqu’à présent non justifiées, fragilisent non seulement les comparaisons d’une année à l’autre, mais font aussi porter l’interrogation sur le contenu de la notion. ».72
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 * *    *
 
@@ -1009,7 +958,6 @@ Certains progrès partiels ont été constatés en 2019 par rapport aux exercice
 [^72]: 72 Conseil des impôts, La fiscalité dérogatoire – Pour un réexamen des dépenses fiscales, XXIe rapport au Président de la République, septembre 2003, pages 14-15.
 
 <!-- p. 51 -->
-<!-- entete-page: LES DÉPENSES FISCALES 51 -->
 
 # 3.Les recommandations de la Cour
 
@@ -1028,7 +976,6 @@ L’administration considère qu’elle met ainsi déjà en œuvre tous les moye
 Les travaux de la Cour sur la dépense fiscale de mécénat des entreprises avaient déjà pointé des difficultés de cet ordre, que le Parlement a ensuite corrigé en prévoyant une obligation déclarative nouvelle pour les entreprises bénéficiaires de la réduction d’impôt sur les sociétés. Il faut en outre signaler que l’Inspection générale des Finances (IGF) a procédé récemment à un audit des méthodes de chiffrage sur la base d'un échantillon représentatif constitué des 50 premières dépenses fiscales en montant. Dans ce rapport confidentiel d’août 2019, il est relevé que « le chiffrage est largement tributaire tant des méthodes que de la disponibilité des données. Il s'agit d'un processus extrêmement technique, sophistiqué et complexe, et globalement bien effectué par les services des ministères économiques et financiers et notamment la direction de la législation fiscale (DLF) ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Pour mieux évaluer et améliorer le suivi, comme le contrôle, des dépenses fiscales, l’administration doit pouvoir disposer de données permettant la connaissance de ces dispositifs. Si la simplification des modalités de déclaration de l’impôt est un objectif de politique fiscale, il importe, pour l’avenir, d’assortir chaque création de dépense fiscale d’une obligation déclarative permettant ensuite leur chiffrage comme leur évaluation afin, in fine, d’assurer l’information du Parlement qui vote ces mesures fiscales dérogatoires (recommandation nouvelle). Dans un souci d’efficacité, il est proposé de limiter le champ de cette recommandation dans un premier temps aux nouvelles dépenses fiscales créées par la Gouvernement concernant l’impôt sur le revenu et l’impôt sur les sociétés (69 % du montant des dépenses fiscales pour l’année 2019).
 
@@ -1045,7 +992,6 @@ La DLF partage toutefois l’avis exprimé par la Cour concernant la faiblesse d
 La DLF souligne que l'article 29 de la loi de finances pour 2020 prévoit un renforcement de l'évaluation des dépenses fiscales et le recours, pour ce faire, au bornage dans le temps de certains dispositifs ainsi que la suppression de dépenses fiscales inefficientes. La DLF rappelle que le Gouvernement a porté des mesures de rationalisation des dépenses fiscales de grande ampleur, en particulier la suppression du tarif réduit de TICPE applicable aux carburants sous conditions d'emploi ("GNR") ou le resserrement de la réduction d'impôt "Mécénat".
 
 <!-- p. 53 -->
-<!-- entete-page: LES DÉPENSES FISCALES 53 -->
 
 L’année 2019 marque une évolution quant à la prise en compte effective de cette recommandation.
 
@@ -1066,7 +1012,6 @@ L’administration indique que l’article 51 de la LOLF ne prévoit pas explici
 Elle rappelle que la direction du budget, en plus de l’estimation du montant des dispositifs, communique à titre indicatif certains éléments, comme la méthode et la fiabilité du chiffrage, les dates de début et de fin d’applicabilité ainsi que la référence au code général des impôts. Elle ajoute enfin qu’une application généralisée de cette recommandation à l’ensemble des dépenses fiscales se heurterait à leur nature particulière, celles-ci contribuant dans de très nombreux cas à des objectifs dont la portée est plus large, ou même différente, des objectifs figurant dans le volet performance des PAP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 De même, la pertinence d’indicateurs de performance pour chaque dépense fiscale doit être examinée au cas par cas. À titre d’exemple, pour certaines dépenses fiscales correspondant à la volonté du législateur d’alléger la charge fiscale de certains redevables en raison de leur situation particulière (par exemple les dispositifs en faveur des anciens combattants ou de certains publics vulnérables) sans poursuivre de finalité incitative particulière, il s’avérera difficile de définir un indicateur à même de traduire l’efficacité du dispositif fiscal.
 
@@ -1081,7 +1026,6 @@ Comme pour les exercices précédents, la DLF indique partager la recommandation
 Pour ces raisons, les règles définies dans la charte de budgétisation s’appliquant aux dépenses budgétaires sous norme ne sauraient être transposées selon l’administration aux dépenses fiscales compte tenu des difficultés existantes pour définir ces dernières.
 
 <!-- p. 55 -->
-<!-- entete-page: LES DÉPENSES FISCALES 55 -->
 
 La recommandation n’a donc pas été mise en œuvre, ce qui conduit la Cour à la réitérer. En toute hypothèse, pour permettre le respect du plafonnement prévu par la LPFP, le chiffrage des dépenses fiscales devrait s’opérer non seulement en comparant l’évolution du coût PLF par PLF mais aussi à périmètre constant dans le cadre d’exercice d’une loi de programmation.
 
@@ -1100,7 +1044,6 @@ Recommandation n° 3 : compléter les documents budgétaires en précisant les o
 Recommandation n° 4 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales soumises au plafond de la LPFP (recommandation maintenue).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t204 pages=56 -->
 - **Titre** : Annexe n° 1 : Extrait du programme d’évaluation présenté lors de l’examen du PLF 2020

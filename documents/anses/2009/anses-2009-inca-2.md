@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Septembre 2009 -->
 
 # Étude Individuelle Nationale des Consommations
 

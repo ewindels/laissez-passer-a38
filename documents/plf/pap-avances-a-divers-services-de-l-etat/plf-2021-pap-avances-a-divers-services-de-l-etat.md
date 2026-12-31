@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -130,7 +129,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -159,7 +157,6 @@ Ce compte de concours financiers retrace:
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Avances à divers services de l'État ou organismes gérant des services PRÉSENTATION STRATÉGIQUE DE LA MISSION publics Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -204,7 +201,6 @@ L’indicateur donne le nombre d’avances ayant donné lieu à :
 - constatation d’une perte probable faisant l’objet d’une disposition particulière en loi de finances.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 L’objectif est le strict respect de la durée initiale de l'avance de trésorerie pour toutes les avances accordées.
 
@@ -249,7 +245,6 @@ Le PAP 2021 prévoit une dérogation à la règle de neutralité budgétaire en 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Avances à divers services de l'État ou organismes gérant des services PRÉSENTATION STRATÉGIQUE DE LA MISSION publics Mission 11 -->
 
 Précisions méthodologiques (a) Sur le programme 824, les avances successivement accordées au BACEA ne constituent pas un renouvellement d’avances. En effet, les avances servent à financer de nouveaux projets ; de plus, le stock d’avances accordées était jusqu'en 2019 sur une trajectoire décroissante, avant la chute massive du trafic aérien en 2020 et une augmentation consécutive de l'endettement du BACEA.
 
@@ -266,7 +261,6 @@ Dans ce contexte, la cible des avances ayant donné lieu, au cours de l’année
 De même, les cibles des avances ayant donné lieu, au cours de l’année, à décision de recouvrement immédiat ou à des poursuites effectives et des avances ayant donné lieu à une constatation de perte probable sont également fixées à zéro.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -290,7 +284,6 @@ De même, les cibles des avances ayant donné lieu, au cours de l’année, à d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES publics Mission 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -338,14 +331,12 @@ Le montant des recettes prévu en 2021 correspond au remboursement par le BACEA 
 Le montant des recettes attendues en 2021 s'élève à 236,9 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 #### Ligne n°5:
 
 Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux remboursements des avances octroyées au titre de l’indemnisation des victimes du Benfluorex sera décaissée et remboursée dans l’année. Cette hypothèse est conventionnelle, à la fois concernant la dépense, qui pourra être inférieure et concernant le remboursement  qui peut intervenir pendant une ou sur plusieurs années.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS publics Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -380,7 +371,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -401,7 +391,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS publics Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -432,7 +421,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -461,7 +449,6 @@ Les conditions de recours à une avance du Trésor tiennent :
 - Les taux d’intérêt des titres d’État de maturité à court et moyen terme sont actuellement négatifs. Or, octroyer une avance à taux négatif aurait un coût pour l’État vis-à-vis du bénéficiaire, et aurait un effet déresponsabilisant pour l’organisme bénéficiaire de l’avance. L’article 24 de la LOLF autorisant l’application d’un taux d’intérêt supérieur à celui des titres d’État de même échéance, l’Agence France Trésor applique un taux d’intérêt plancher de 0%, auquel s’ajoutent un prix du temps et des frais de gestion, voire dans certains cas une prime de risque.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune PRÉSENTATION STRATÉGIQUE Programme n° 821 21 -->
 
 ### Pilotage et acteurs
 
@@ -470,7 +457,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 Le volet performance retrace la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par l'article 24 de la loi organique relative aux lois de finances. Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -495,7 +481,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Avances à l'Agence de services et de paiement au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 23 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -518,7 +503,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p024-t226 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -531,7 +515,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -547,7 +530,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -574,7 +556,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -614,7 +595,6 @@ Compte tenu des besoins constatés en 2020 et de la prévision des besoins estim
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -643,7 +623,6 @@ Les conditions de recours à une avance du Trésor tiennent :
 - au caractère certain de la ressource financière permettant le remboursement de l’avance, qu’il s’agisse de son montant comme de la possibilité juridique et technique de la mobiliser. Cette condition est essentielle pour la qualité de la gestion de trésorerie de l’État. Elle évite que l’octroi d’une avance du Trésor ne se transforme de fait en subvention de l’État.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION STRATÉGIQUE Programme n° 823 31 -->
 
 - à la neutralité financière de l’avance pour l’État, cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance, conformément à la LOLF.
 
@@ -658,7 +637,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 Le volet performance retrace la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (art. 24). Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -683,7 +661,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 33 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -706,7 +683,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p034-t226 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -719,7 +695,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -735,7 +710,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -767,7 +741,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -813,7 +786,6 @@ Il est proposé d’ouvrir des crédits pour un montant plafonné à 254,0 M€
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l'État Programme n° 824 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -848,7 +820,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 Le volet performance retrace la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (art. 24). Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -873,7 +844,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l'État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -896,7 +866,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 43 -->
 
 <!-- tableau id=p043-t226 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -909,7 +878,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -925,7 +893,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 45 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -961,7 +928,6 @@ Totaux 760 575 233 0 0 0
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1007,7 +973,6 @@ Pour 2021, les prévisions du trafic aérien se situent à environ 30 % en deça
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1040,7 +1005,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 Le volet performance retrace la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (art. 24). Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1065,7 +1029,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1088,7 +1051,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 51 -->
 
 <!-- tableau id=p051-t226 pages=51 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1101,7 +1063,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1117,7 +1078,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des JUSTIFICATION AU PREMIER EURO l'indemnisation des victimes du Benfluorex Programme n° 825 53 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1153,7 +1113,6 @@ Totaux 15 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1195,7 +1154,6 @@ Toutefois, en 2017, les Laboratoires Servier ont refusé de payer les indemnisat
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1220,7 +1178,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque
 L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait l’objet d’un vote par le Parlement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titre des dépenses de sûreté-sécurité Programme n° 826 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1245,7 +1202,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1266,7 +1222,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titre des dépenses de sûreté-sécurité Programme n° 826 59 -->
 
 <!-- tableau id=p059-t226 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1277,7 +1232,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1293,7 +1247,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au JUSTIFICATION AU PREMIER EURO titre des dépenses de sûreté-sécurité Programme n° 826 61 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1337,7 +1290,6 @@ sur AE nouvelles en 2021 / AE 2021
 % % % %
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 

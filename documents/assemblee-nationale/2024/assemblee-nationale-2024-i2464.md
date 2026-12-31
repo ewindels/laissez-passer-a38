@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 # N° 2464
 
@@ -51,7 +50,6 @@ MME MATHILDE HIGNET ET M. BASTIEN MARCHIVE
 Députés.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages INTRODUCTION ........................................................................................................... — p. 7
@@ -76,7 +74,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
     - 3. Des précisions sur les modalités de décompte des projets d’envergure régionale . — p. 23
@@ -105,7 +102,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
   - II. LA PRISE EN COMPTE EFFECTIVE DES OPÉRATIONS DE RENATURATION EFFECTUÉES AVANT 2031 (ARTICLE 7) — p. 38
@@ -122,7 +118,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # INTRODUCTION
 
@@ -139,7 +134,6 @@ La loi n° 2023-630 du 20 juillet 2023 visant à faciliter la mise en œuvre des
 (1) France Stratégie, L’artificialisation des sols : un phénomène difficile à maîtriser, n° 128, novembre 2023. (2) Données issues de l’observatoire national de l’artificialisation du Cerema.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 Initialement composée de 13 articles, elle n’en comporte plus que 9 dans sa version définitive. Certaines dispositions de la proposition de loi, introduites par le Sénat, avaient été supprimées à l’Assemblée nationale au motif qu’il s’agissait de mesures devant faire l’objet de dispositions réglementaires plutôt que législatives. Deux décrets d’application de la loi « Climat et résilience », soumis à consultation publique au moment des débats sur la proposition de loi, ont été publiés en novembre 2023 (1). Une circulaire du 31 janvier 2024 (2) fournit également des informations sur la mise en œuvre du ZAN.
 
@@ -158,7 +152,6 @@ Décret n° 2023-1097 du 27 novembre 2023 relatif à la mise en œuvre de la ter
 des sols ».
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Une fois cet arrêté publié, plus aucune mesure réglementaire ne sera attendue pour la bonne mise en œuvre du ZAN. Les rapporteurs appellent dès lors le Gouvernement à maintenir une certaine stabilité normative sur le sujet du ZAN au cours des prochains mois, afin de permettre aux différents échelons de collectivité d’adapter leurs documents d’urbanisme dans les meilleures conditions possibles. Le Gouvernement doit également maintenir l’effort d’accompagnement des différents échelons de collectivités en vue de garantir la mise en œuvre des objectifs de la loi Climat et résilience en matière de réduction d’artificialisation.
 
@@ -177,7 +170,6 @@ Une fois cet arrêté publié, plus aucune mesure réglementaire ne sera attendu
 (1) Ne sont pas prises en compte les mesures d’application déjà prises avant la publication de la loi, celles relatives à des dispositions législatives avec une entrée en vigueur différée, les mesures facultatives ainsi que les mesures prises mais non prévues par la loi. Ont été décomptées pour un seul texte les mesures prévues à différents endroits d’un même dispositif et qui seront logiquement réunies dans un même texte, selon les informations transmises par le Gouvernement (en l’occurrence, les 3 dispositions devant faire l’objet d’un arrêté à l’article 3 de la loi).
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 CHAPITRE IER : FAVORISER LE DIALOGUE TERRITORIAL ET RENFORCER LA
 
@@ -210,7 +202,6 @@ Enfin, l’article 1er prévoit la faculté pour les autorités compétentes de 
 (1) Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale, dite loi « 3DS ». (2) Schéma régional d’aménagement, de développement durable et d’égalité des territoires (Sraddet), schéma d’aménagement régional (SAR), schéma directeur de la région Île-de-France (SDRIF), plan d’aménagement et de développement durable de Corse (Padduc), schéma de cohérence territoriale (SCoT), plan local d’urbanisme (PLU).
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 B.  DES PRÉCISIONS SUR LA TERRITORIALISATION DES OBJECTIFS DU
 
@@ -233,7 +224,6 @@ Les objectifs de lutte contre l’artificialisation des sols contenus dans le ra
 (1) Décret n° 2022-762 du 29 avril 2022 relatif aux objectifs et aux règles générales en matière de gestion économe de l’espace et de lutte contre l’artificialisation des sols du schéma régional d’aménagement, de développement durable et d’égalité des territoires. (2) Décret n° 2023-1097 du 27 novembre 2023 relatif à la mise en œuvre de la territorialisation des objectifs de gestion économe de l’espace et de lutte contre l’artificialisation des sols. (3) Art. R. 4251-3 CGCT. (4) Art. R. 4251-3 du code général des collectivités territoriales (CGCT).
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 - l’adaptation des territoires exposés à des risques naturels ou la recomposition des communes exposées au recul du trait de côte ;
 
@@ -258,7 +248,6 @@ Une circulaire relative à la mise en œuvre de la réforme vers le « zéro art
 (1) Art. R. 4251-8-1 CGCT. (2) Circulaire du 31 janvier 2024 relative à la mise en œuvre de la réforme vers le « zéro artificialisation nette des sols ». (3) https://artificialisation.developpement-durable.gouv.fr/guide-synthetique-zan
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 - le décompte de la consommation d’ENAF pour les zones d’aménagement concerté (ZAC) est explicité (voir infra) ;
 
@@ -279,7 +268,6 @@ Cependant, selon Régions de France, une grande majorité des régions se trouve
 (1) France Stratégie, Objectif ZAN : quelles stratégies régionales ?, n° 129, novembre 2023.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 tardive de la liste des projets d’envergure nationale et européenne (PENE) d’intérêt général majeur et plus généralement des exigences de concertation avec le bloc local ».
 
@@ -300,7 +288,6 @@ De plus, votre rapporteure Mathilde Hignet questionne la méconnaissance par les
 (1)  Données transmises le 5 avril 2024.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 \3.  Un besoin manifeste d’ingénierie et d’accompagnement des territoires
 
@@ -321,7 +308,6 @@ L’amendement du Gouvernement supprimant cette disposition (3) expliquait qu’
 (1) SCET, Objectif ZAN, Le temps de la mise en action(s), décembre 2023. (2) Ces dispositions étaient également rendues applicables aux grandes opérations d’urbanisme et aux opérations d’intérêt national créées avant le 22 août 2021, ainsi qu’aux autorisations d’urbanisme déposées avant la même date. (3) Amendement CE332 du Gouvernement.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 loi Climat et résilience sera ainsi précisée par le biais d’une instruction technique du ministère ».
 
@@ -332,7 +318,6 @@ De nombreux acteurs regrettent un certain flou autour de ces dispositions concer
 Votre rapporteur Bastien Marchive déplore quant à lui une contradiction manifeste avec l’intention de l’article 12 bis de la proposition de loi, qui était de permettre une comptabilisation de la consommation d’ENAF engendrée par une ZAC créée sur la période 2011-2021 non à compter du démarrage effectif des travaux liés à celle-ci, mais dès son acte de création,  compte tenu des délais souvent très longs de réalisation des ZAC et de leur caractère structurant à l’échelle d’un territoire, de tels projets étant ici potentiellement fragilisés dans leur faisabilité.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 II.  LA NOUVELLE GOUVERNANCE DU ZAN À L’ÉCHELLE LOCALE (ARTICLE 2)
 
@@ -364,7 +349,6 @@ COMPOSITION DE LA CONFÉRENCE RÉGIONALE DE GOUVERNANCE DE LA POLITIQUE DE RÉDU
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 S’agissant des compétences de cette commission :
 
@@ -387,7 +371,6 @@ Aucune mesure réglementaire d’application au sens strict n’était attendue 
 Une majorité des régions a retenu la composition « par défaut » proposée par l’article 2 de la loi ZAN. Régions de France souligne que les délais impartis et la nécessité d’obtenir l’aval de la majorité des EPCI pour fixer une composition ad hoc pouvaient contraindre un tel exercice. Toutefois, certaines régions, telles que la Bretagne et la Normandie, ont choisi une composition « à la carte ». En Bretagne, cette conférence réunit 41 membres et a été approuvée favorablement par près de 80 % des communes et EPCI consultés. La région Grand Est souhaitait initialement fixer une composition ad hoc, mais en l’absence de consensus local, elle a finalement adopté la composition prévue par la loi, selon les informations transmises par le ministère de la transition écologique et de la cohésion des territoires.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 La plupart des acteurs ont salué une composition de la nouvelle conférence plus représentative de la diversité des territoires que l’ancienne conférence des ScOT.
 
@@ -396,7 +379,6 @@ Dans un constat plus nuancé, la région Sud regrette que la création de cette 
 D’autres auraient souhaité élargir la composition de cette conférence à d’autres participants : par exemple, la Ligue pour la protection des oiseaux (LPO) aurait souhaité y voir siéger les associations de protection de la nature et les gestionnaires d’espaces naturels ; la Fédération nationale des agences d’urbanisme (FNAU) souhaite que les agences d’urbanisme puissent être systématiquement associées.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 CHAPITRE II : ACCOMPAGNER LES PROJETS STRUCTURANTS DE DEMAIN (ARTICLE 3)
 
@@ -433,7 +415,6 @@ Définition des projets d’envergure nationale ou européenne
 « i) Les opérations de construction ou d’aménagement de postes électriques de tension supérieure ou égale à 220 kilovolts, selon des modalités précisées par arrêté du ministre chargé de l’urbanisme. »
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Surtout, au sein de ces grandes catégories, doit être recensée, par arrêté du ministre chargé de l’urbanisme, une liste de PENE qui présentent un intérêt général majeur. Cette liste est établie selon les modalités suivantes :
 
@@ -460,7 +441,6 @@ L’un des fascicules (2) publiés par le Gouvernement fin 2023 donne des indica
 (1) Les 2 500 ha restants sont consacrés aux régions couvertes par un SAR, le SDRIF et le PADDUC. (2) Zéro artificialisation nette – Fascicule 2 : Planifier la consommation et l’artificialisation des sols, 21/12/203.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 d’intérêt général majeur d’un PENE : « contribution à la création d’emplois locaux ; accueil de populations (logements) ; maillage d’infrastructures d’intérêt national et européen (liaisons internationales ou connexions interrégionales) ; projets contribuant significativement à la sécurité nationale et à la souveraineté nationale voire au rayonnement de la France à l’international… ».
 
@@ -487,7 +467,6 @@ La commission de conciliation se compose :
 (1) Décret n° 2023-1098 du 27 novembre 2023 relatif à la composition et aux modalités de fonctionnement de la commission régionale de conciliation sur l’artificialisation des sols et consultation publique associée : https://www.consultations-publiques.developpement-durable.gouv.fr/projet-de-decret-relatif-a-la-composition-et-aux-a2894.html
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 - d’un magistrat administratif, qui préside la commission, désigné par le président de la cour administrative d’appel compétente.
 
@@ -514,7 +493,6 @@ Comme sur la commission régionale de gouvernance du ZAN, certaines organisation
 (1) Arrêté du 13 février 2024 fixant le montant des indemnités susceptibles d’être allouées au président d’une commission régionale de conciliation sur l’artificialisation des sols.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 protection de l’environnement, comme relevé par France nature environnement (FNE) et la LPO. La Fédération française du bâtiment (FFB) aurait souhaité que les représentants locaux des professionnels siégeant au Conseil supérieur de la construction et de l’efficacité énergétique (CSCEE) puissent également y être associés. Terre de Liens suggère une association des commissions de préservation des espaces naturels, agricoles et forestiers (CDPENAF) soit pour consultation, soit pour avis délibératif.
 
@@ -537,7 +515,6 @@ Le ministère de la transition écologique et de la cohésion des territoires on
 - un projet d’arrêté a été transmis aux présidents de conseil régional le 21 décembre 2023 (celui ayant été diffusé par voie de presse), avec une demande de réponse sur cette liste dans un délai de deux mois, soit avant le 21 février 2024. Ce projet contient deux listes. Une première liste recense les PENE ayant un intérêt général majeur et qui emportent de manière certaine une consommation effective d’ENAF, chiffrée, sur la période 2021-2031. Le ministère précise que « les préfets et la direction de l’habitat, de l’urbanisme et des paysages (DHUP) ont pris en compte les références administratives relatives au projet (décision, autorisation, acte...) permettant d’apprécier la matérialisation du projet, son calendrier et son niveau d’avancement ». L’autre liste, établie à titre indicatif, concerne des projets dont la caractérisation de PENE ou de PENE présentant un intérêt général majeur (1) Contexte, ZAN : ce qu’il faut retenir de la liste des projets les plus artificialisants de France, 19 janvier 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 n’est pas certaine, ou bien pour lesquels des informations manquent encore (consommation d’ENAF sur la période 2021-2031, calendrier ou réalisation effective du projet peu certains, etc.). Le ministère relève qu’elle permet de donner une certaine visibilité et pourra utilement être mobilisée pour la révision de la première liste, comme cela est permis par la loi ;
 
@@ -554,7 +531,6 @@ Faute de liste définitive, ces informations n’ont pas encore pu être mises e
 (1) Selon les informations transmises par le ministère : Bourgogne-Franche-Comté, Bretagne, Centre-Val-de-Loire, Grand Est, Hauts-de-France, Nouvelle-Aquitaine, Normandie, Occitanie, Provence Alpes Côte d'Azur, Pays de la Loire, La Réunion et Mayotte.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 # b. Le contenu de la liste provisoire des PENE présentant un intérêt général majeur
 
@@ -595,7 +571,6 @@ Les régions sont donc très diversement concernées par ces PENE. Ceux situés 
 (1) Dont un projet commun avec la Normandie (576 ha). (2) Dont un projet commun avec l’Occitanie (700 ha). (3) Dont un projet commun avec la Normandie (18 ha) et un projet commun avec les Hauts-de-France (21 ha).
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Les consommations d’ENAF résultant des projets listés sont variables. Il est peu aisé d’établir des statistiques claires par catégorie recensée par la loi en raison de nombreux projets qui relèvent de plusieurs catégories. Les aménagements portuaires (grands ports maritimes de Dunkerque pour 718 ha et de Marseille pour 709 ha), routiers ou du Canal Seine Nord (855 ha) figurent parmi les projets les plus consommateurs d’ENAF.
 
@@ -630,7 +605,6 @@ RÉPARTITION DES PROJETS D’ENVERGURE NATIONALE OU EUROPÉENNE PRÉSENTANT UN I
 S’agissant de la seconde liste indicative, elle ne comprend aucune estimation de la consommation d’ENAF engendrée par les différents projets. Le tableau ci-dessous recense, par région, la ventilation des 220 projets qui y sont mentionnés. Il est à noter que plus d’une centaine de ces projets concerne des postes électriques.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 <!-- tableau id=p029-t090 pages=29 -->
 - **Titre** : PROJETS RECENSÉS À TITRE INDICATIF PAR LE PROJET D’ARRÊTÉ
@@ -667,7 +641,6 @@ La circulaire du 31 janvier 2024 précitée apporte des précisions quant à la 
 Les différents projets recensés dans le projet d’arrêté font inévitablement l’objet de critiques. Des interrogations émergent sur les critères qui ont présidé à leur sélection, voire parfois sur le calcul des emprises foncières associées. Il est donc essentiel que dans la réponse prévue par l’État aux présidents de région sur la liste définitive des PENE présentant un intérêt général majeur, les critères de sélection soient bien explicités et le choix des projets suffisamment motivé.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 La transmission tardive du premier projet de liste recensant les PENE présentant un intérêt général majeur a pu être regrettée par les régions, notamment compte tenu des délais nécessaires à l’organisation du processus de concertation associé. En effet, cette liste a des conséquences importantes pour la territorialisation des objectifs du ZAN :
 
@@ -686,7 +659,6 @@ La présence d’une deuxième liste indicative dans le projet d’arrêté est 
 Si vos rapporteurs ont conscience de la complexité de l’exercice, ils en appellent cependant à une publication de l’arrêté recensant les PENE d’intérêt général majeur dans les meilleurs délais, afin de permettre aux collectivités territoriales de préciser leurs trajectoires de réduction d’artificialisation des sols dans les documents de planification et d’urbanisme en cours de révision.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Votre rapporteure Mathilde Hignet déplore le flou qui entoure les catégories de PENE, établies par la loi ZAN, parmi lesquelles peuvent être identifiés les projets d’intérêt général majeur. Elle s’interroge par ailleurs sur l’impact environnemental et l’opportunité de certains PENE mentionnés dans le projet d’arrêté. Certains projets tels que la réalisation de réacteurs électronucléaires ou d’autoroutes cristallisent particulièrement les critiques des associations de protection de l’environnement.
 
@@ -709,7 +681,6 @@ Le décret n° 2023-1097 précité apporte certaines précisions sur les modalit
 - une part d’artificialisation peut être réservée, au niveau régional, pour une liste de projets de construction ou d’extension de constructions ou installations nécessaires aux exploitations agricoles, lorsqu’ils contribuent aux objectifs et orientations prévus dans le schéma directeur régional des exploitations agricoles. Conjugué à la mention du maintien et du développement des activités agricoles au titre des enjeux à prendre en compte dans le rapport du Sraddet pour décliner les objectifs du ZAN (3), ce point permet de répondre à certaines attentes exprimées lors (1) (i) du 7° du III de l’article 194 de la loi « Climat et résilience ». (2) 3° du II de l’art. R. 4251-8-1 CGCT. (3) 6° du I de l’art. R. 4251-3 CGCT.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 des discussions sur la proposition de loi (1).
 
@@ -734,7 +705,6 @@ L’opportunité et les modalités de constitution d’une liste de projets d’
 CGCT. (2) France Stratégie, « Objectif ZAN : quelles stratégies régionales ? », n° 129, novembre 2023, p. 13.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 CHAPITRE III : MIEUX PRENDRE EN COMPTE LES SPÉCIFICITÉS DES TERRITOIRES
 
@@ -761,7 +731,6 @@ Si aucune mesure réglementaire d’application à proprement parler n’est att
 (1) C’est-à-dire qu’un PLU, un document en tenant lieu ou une carte communale a été prescrit, arrêté ou approuvé avant cette date. Au 31 mars 2024, 22,11 % de la surface du territoire est couverte par des communes soumises au règlement national d’urbanisme (RNU), selon les données du géoportail de l’urbanisme.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 d’objectifs (DOO) du SCoT (1). Or il n’est pas toujours aisé d’intégrer cette contrainte, notamment pour les régions disposant de nombreuses communes concernées.
 
@@ -784,7 +753,6 @@ L’article 5 de la loi ZAN permet de prendre en compte les spécificités des c
 - deuxièmement, pour l’atteinte de ces objectifs, peuvent être considérées comme désartificialisées les surfaces artificialisées, soumises au recul du trait de côte à l’horizon de 30 ans, lorsque ces surfaces ont vocation à être renaturées dans le cadre d’un projet de recomposition spatiale du littoral. Si cette renaturation n’a (1) Article R. 4251-8-1 du CGCT et art. R. 141-6-1 du code de l’urbanisme.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 pas été effectuée au terme de chaque tranche de 10 ans, ces surfaces sont à nouveau considérées comme étant artificialisées ;
 
@@ -807,7 +775,6 @@ Le décret n° 2023-1097 a également permis de répondre aux attentes exprimée
 (1) 5° de l’art. R. 4251-3 CGCT. (2) 2° de l’art. R. 4251-8-1 CGCT. (3) Art. R. 141-6-1 du code de l’urbanisme.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 - que les objectifs de lutte contre l’artificialisation des sols contenus dans le rapport du Sraddet doivent être définis et territorialement déclinés en tenant compte, notamment, des zones de montagne (1) ;
 
@@ -818,7 +785,6 @@ La région Sud regrette que « sur les communes de montagne, les spécificités 
 (1)  5° de l’art. R. 4251-3 CGCT. (2) Art. R. 141-6-1 du code de l’urbanisme.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 CHAPITRE IV : PRÉVOIR LES OUTILS POUR FACILITER LA TRANSITION VERS L’ABSENCE
 
@@ -841,7 +807,6 @@ B.  L’ARTICLE 6 EST D’APPLICATION IMMÉDIATE
 Aucune mesure réglementaire d’application n’était attendue à l’article 6. Le dispositif étant d’application récente, il est par ailleurs prématuré de dresser un bilan exhaustif de sa mise en œuvre. L’article 3 du décret n° 2023-1097 précité précise toutefois qu’une autorisation d’urbanisme ne peut pas être refusée au motif qu’elle pourrait compromettre le respect des objectifs chiffrés de lutte contre l’artificialisation des sols fixés par un document d’urbanisme, dès lors qu’elle est conforme aux prescriptions d’un document d’urbanisme en vigueur. En particulier, « afin de préserver les espaces affectés aux activités agricoles, une autorisation d’urbanisme relative à une construction ou à une installation nécessaire à une exploitation agricole ne saurait être refusée au seul motif que sa délivrance serait de nature à compromettre de tels objectifs ».
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Ces nouveaux outils à la main des collectivités pour lutter contre l’artificialisation des sols suscitent des réserves de la part de la FFB et de la Fédération des promoteurs immobiliers de France (FPI). D’autres acteurs consultés, notamment l’Association nationale des EPFL et Terre de liens, soulignent que le sursis à statuer peut conduire à une mise en demeure de la collectivité ou de l’établissement public pour qu’il achète le terrain. Enfin, France Urbaine relève que des précisions pourraient être apportées concernant les modalités d’application de ces dispositions, notamment concernant « la procédure de détermination des zones potentielles de renaturation et désartificialisation, ainsi que la procédure de fixation des indemnités de préemption » ou encore les modalités de fixation de la valeur vénale du bien préempté.
 
@@ -858,7 +823,6 @@ B.  CET ARTICLE PERMET DE SOULIGNER LE TRAVAIL DE NOMENCLATURE DES SOLS EFFECTU�
 Aucune mesure réglementaire directe n’était attendue et n’a été prise pour l’application de l’article 7.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Cet article est cependant l’occasion d’évoquer la publication du décret n° 2023-1096 du 27 novembre 2023 relatif à l’évaluation et au suivi de l’artificialisation des sols. Celui-ci établit une nomenclature des sols qui s’appliquera à compter de 2031.
 
@@ -875,7 +839,6 @@ Le décret n° 2023-1096 précise effectivement que les surfaces en chantier ou 
 (1) cf. discussions sur l’article 9 de la proposition de loi. (2) Décret n° 2023-1408 du 29 décembre 2023 définissant les modalités de prise en compte des installations de production d’énergie photovoltaïque au sol dans le calcul de la consommation d’espace au titre du 6° du III de l’article 194 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets et arrêté du 29 décembre 2023 définissant les caractéristiques techniques des installations de production d’énergie photovoltaïque exemptées de prise en compte dans le calcul de la consommation d’espace naturels, agricoles et forestiers. (3) C’est-à-dire l’une des catégories des 1° à 4° de l’annexe à l’article R. 101-1 du code de l’urbanisme.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 la fixation des objectifs, englobant potentiellement, selon leur emplacement, les constructions temporaires nécessaires au chantier ».
 
@@ -900,7 +863,6 @@ En application de l’article 8 de la loi ZAN, ce rapport doit désormais dresse
 - les conséquences du ZAN sur la préservation de l’environnement naturel, de la biodiversité et de la disponibilité de la ressource en eau.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 B.  CES DISPOSITIONS, D’APPLICATION DIRECTE, NE SONT PAS SANS LIEN AVEC LES ENJEUX RELATIFS AUX DONNÉES NÉCESSAIRES POUR ÉTABLIR ET SUIVRE L’ARTIFICIALISATION DES SOLS
 
@@ -919,7 +881,6 @@ Actuellement, pour établir ses données, le Cerema se fonde sur les fichiers fo
 (1) https://mondiagartif.beta.gouv.fr/ cadastrées uniquement ou encore ne recensent pas les bâtiments appartenant à un organisme public exonérés de taxe foncière.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 France Stratégie souligne que certaines régions préfèrent travailler avec les données issues de leurs observatoires locaux, qu’elles estiment « plus fiables, et représentatives de la réalité » (1). Il cite l’exemple de la région Bretagne, pour laquelle « l’artificialisation évaluée pour la période 2021-2031 par l’observatoire s’élève à 7 862 hectares contre 8 962 hectares avec les données Cerema », soit un différentiel de 1 100 ha.
 
@@ -934,7 +895,6 @@ Bien que le délai de six mois soit échu, le rapport n’a toujours pas été r
 (1) France Stratégie, Objectif ZAN : quelles stratégies régionales ?, n° 129, novembre 2023, p. 13.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -947,7 +907,6 @@ Ce point de l’ordre du jour n’a pas fait l’objet d’un compte rendu écri
 https://assnat.fr/2AEabX.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 <!-- tableau id=p045-t152 pages=45-47 -->
 - **Titre** : ANNEXE 1 : ÉTAT DE L’APPLICATION DE LA LOI AU 1ER AVRIL 2024
@@ -980,10 +939,8 @@ https://assnat.fr/2AEabX.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 # ANNEXE 2 : LISTE DES PERSONNES AUDITIONNÉES
 
@@ -1016,7 +973,6 @@ M. Jean-Baptiste Butlen, sous-directeur de l’aménagement durable
 M. Ludovic Lamoureux, conseiller juridique de la sous-direction de l’aménagement durable
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 # ANNEXE 3 : LISTE DES CONTRIBUTIONS ÉCRITES REÇUES
 

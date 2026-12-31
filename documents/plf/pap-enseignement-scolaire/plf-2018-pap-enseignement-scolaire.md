@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -112,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Enseignement scolaire
 
@@ -127,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -158,7 +155,6 @@ Cette politique volontariste est la pointe avancée d’une action ambitieuse po
 Au collège, l'autonomie de l'établissement est renforcée par l'arrêté du 16 juin 2017 modifiant l'arrêté du 19 mai 2015 relatif à l'organisation des enseignements dans les classes de collège. Les établissements peuvent librement ajuster l’équilibre entre les enseignements pratiques interdisciplinaires (EPI) et l’aide personnalisée (AP) pour mieux répondre aux besoins des élèves. Les établissements peuvent, par ailleurs, enrichir leurs enseignements grâce aux classes bilangues, aux sections européennes et aux enseignements de langues anciennes.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 9 -->
 
 Au collège, le programme « devoirs faits », appliqué à l'automne 2017, s’adresse aux élèves dont les familles sont volontaires. Les devoirs pèsent souvent sur les familles et sont source d’inégalités entre les élèves. La mesure sera réalisée grâce à la mobilisation de professeurs, d'assistants d’éducation, de volontaires du service civique ou d'associations de soutien scolaire.
 
@@ -181,7 +177,6 @@ Les formations et la programmation des actions de formation professionnelle des 
 Le numérique permet de varier les méthodes d’apprentissage pour répondre aux besoins de chaque élève tout en favorisant leur autonomie. L'État est à ce titre engagé dans le soutien au raccordement des écoles et des établissements scolaires à l’Internet haut débit, notamment en milieu rural, afin de permettre le développement attendu des usages numériques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 Le développement et l’usage du numérique dans tous les établissements scolaires, qui doivent reposer sur un principe de discernement, contribuent à la modernisation du système éducatif et permettent aux élèves de se familiariser avec des outils qui tiennent une place fondamentale dans notre tissu économique. C'est pourquoi une évaluation régulière des compétences numériques des élèves figure dans les livrets scolaires de la scolarité obligatoire à l’école et au collège et dans les bulletins au lycée. En outre, il sera délivré par l’établissement scolaire une véritable certification du niveau de maîtrise des compétences numériques pour les élèves du cycle 4 des collèges et du cycle terminal des lycées. Un enseignement facultatif d’informatique et création numérique est par ailleurs proposé en lycée d’enseignement général et technologique (LEGT).
 
@@ -206,7 +201,6 @@ De son côté, l’enseignement technique agricole approfondit sa démarche de l
 (1) La LFI 2017 est présentée au format de la maquette budgétaire retenue pour la programmation 2018-2020 ; elle est également retraitée des modifications de périmètre et de transferts impactant la mission en PLF 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -243,7 +237,6 @@ Il s’agit d’un objectif majeur du système éducatif, reflétant la priorit�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ### OBJECTIF MEC.2 : Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants
 
@@ -270,7 +263,6 @@ Source des données :MEN – DEPP. Champ :enseignements public et privé, France
 Le DNB, qui inclut le contrôle continu en classe de 3 e, est le premier examen important de la scolarité. Il évalue les connaissances et les compétences acquises à la fin du collège. La progression du « taux d’accès au diplôme national du brevet (DNB) » dépend de la variation des taux de réussite à l’examen, des effectifs, du « décrochage » et des taux de redoublement année après année. On constate une progression qui devrait se poursuivre au regard des résultats des sessions 2016 et 2017 avec 711 800 candidats admis en 2016 et 719 900 en 2017, soit un taux de réussite provisoire de 89,0 %, en hausse de 1,7 point par rapport à 2016. Cet indicateur reflète la performance du collège. L’arrêté du 31 décembre 2015, entré en vigueur à la session 2017, fixe les nouvelles modalités d’attribution du DNB. Elles prennent en compte, le niveau de maîtrise des compétences évalué et inscrit dans la nouvelle version du livret scolaire selon quatre niveaux de maîtrise (insuffisante, fragile, satisfaisante, très bonne). Le DNB est décerné aux candidats ayant obtenu un nombre total de points au moins égal à 350/700. Ainsi, les élèves qui passeront leur DNB à la session 2020, entrés au CP en 2012, auront poursuivi une scolarité marquée par la mise en œuvre progressive des dispositifs de la loi du 8 juillet 2013, et par un assouplissement de l'organisation des enseignements au collège (arrêté du 16 juin 2017 modifiant l'arrêté du 19 mai 2015 relatif à l'organisation des enseignements dans les classes de collège). En CM2 à la rentrée 2016, ils auront connu la mise en place du cycle 3 (CM1-CM2-6e), celle du socle commun des connaissances, des compétences et de culture avec les nouveaux programmes associés, ainsi que les nouvelles modalités d'évaluation du livret scolaire unique (LSU). Les élèves scolarisés en éducation prioritaire auront, quant à eux, bénéficié du déploiement du dispositif « Plus de maîtres que de classes » en CE1, à partir de la rentrée 2013. De plus, l'adéquation plus forte entre la formation reçue et les modalités de passation du nouveau DNB, opérationnelles depuis la session de juin 2017, doit conduire à terme, à améliorer le taux d’accès d’une génération au diplôme (cible 2020 fixée à 89 %). Enfin, cette tendance rend compte du rythme attendu de réduction des écarts entre éducation prioritaire (EP) et hors EP. La prévision 2017 actualisée et la prévision 2018 s'inscrivent également dans cette tendance.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 13 -->
 
 <!-- tableau id=p013-t212 pages=13 -->
 - **Titre** : Indicateur MEC.2.2 : Taux d'accès au baccalauréat (champs public et privé) (du point de vue du citoyen)
@@ -310,7 +302,6 @@ Exemple d’interprétation pour le taux d’accès au baccalauréat de la sessi
 Ce taux couvre l’ensemble des modes d’accès au baccalauréat (enseignement scolaire public, enseignement privé sous contrat ou non, enseignement agricole public ou privé, candidatures libres, etc.). Sa déclinaison rend compte de la diversité des voies de formation empruntées pour accéder au diplôme, ainsi que des évolutions des équilibres entre ces voies.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 Par ailleurs, à partir du PAP 2015, cet indicateur a intégré un sous-indicateur portant sur le taux d’accès au baccalauréat des enfants appartenant aux familles des professions et catégories sociales (PCS) défavorisées, également décliné, pour information, pour les 3 voies du baccalauréat. Ce sous-indicateur permet de mesurer, dans une optique de démocratisation de l’enseignement secondaire, la progression du niveau de formation des jeunes des milieux les moins favorisés. Ce nombre est obtenu en calculant, pour chaque âge et pour la catégorie socioprofessionnelle considérée, le rapport du nombre de lauréats à la population totale de cet âge et de cette catégorie socioprofessionnelle, puis en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais, afin de tenir compte des différences de parcours scolaires, les classes ou regroupements d’âge sont différents selon le type de baccalauréat (général, technologique ou professionnel). On somme ensuite, pour chaque PCS, le taux d’accès au baccalauréat. Les origines sociales sont définies à partir de la nomenclature des PCS de l’INSEE ; la catégorie « défavorisée » comprend principalement les ouvriers, les retraités ouvriers, les employés, les chômeurs n’ayant jamais travaillé, les personnes sans activité professionnelle et les personnes de PCS inconnue. En outre, en l'absence de bases de données démographiques par PCS, les répartitions par PCS sont estimées sur les élèves entrés en 6e à la rentrée précédant la session de baccalauréat (par exemple, rentrée 2016 pour le baccalauréat de la session 2017).
 
@@ -321,7 +312,6 @@ L’évolution de cet indicateur, de loin le plus synthétique de l’ensemble d
 Avec 87,9 % d'admis, la session de juin 2017 a permis à 641 700 candidats de devenir bacheliers. Le taux de réussite global à cette session est en baisse par rapport à celle de 2016 (-0,6 point). Le taux de réussite dans les séries générales s'élève à 90,7 % (-0,7 point par rapport à 2016). Le taux de réussite dans les séries technologiques s'établit à 90,5 %, en très légère baisse par rapport à 2016 (-0,2 point). Enfin, le taux de réussite du baccalauréat professionnel s'établit à 81,5 % ; il perd 0,7 point par rapport à 2016 après avoir augmenté de 1,9 point en 2016. Les prévisions et la cible du « taux d’accès total au baccalauréat » sont très dépendantes de la répartition des effectifs dans les différentes voies et séries. Ainsi, à la session 2017, le nombre de candidats augmente fortement dans la voie générale. L’augmentation conjointe de la hausse du nombre de candidats et de reçus dans cette voie conduit à une proportion de 78,9 % de bacheliers dans une génération en 2017, soit 0,1 point de plus qu’en 2016. En conséquence, la prévision 2017 est actualisée à la valeur provisoire calculée, soit 78,9 %. Les élèves qui passeront le baccalauréat en juin 2020 sont entrés en 6e en 2012 et n'ont connu la mise en œuvre de la réforme du collège qu'en classe de 3e. Seuls les élèves scolarisés en éducation prioritaire auront bénéficié des premières mesures de la loi. Toutefois, au cours de leurs années en lycée, débutées à la rentrée 2017, ils auront pu bénéficier de l'accompagnement personnalisé, progressivement mis en place depuis 2010 et organisé autour de trois activités principales : soutien, approfondissement et aide à l'orientation, ce qui doit permettre de répondre aux besoins spécifiques de chaque élève. Il est raisonnable d'envisager une progression accentuée des taux de réussite de ces élèves entre 2017 et 2020. Par voie de conséquence, ces résultats en progrès seront pris en compte dans le calcul du taux d'accès 2020 d'une génération au baccalauréat, avec les valeurs 2017 et 2018 stabilisées, ce qui justifie le choix d'établir la prévision 2018 à 80,5 % (+ 0,5 point par rapport à la prévision 2017) et de fixer la cible 2020 à 82 % (+ 2 points), cible réaliste au regard de la politique de lutte contre le décrochage. Les réformes prévues du baccalauréat ne sont pas prises en compte,  car leurs effets seront mesurables après 2020. Le ministère fixe des cibles pour le taux d’accès total au baccalauréat, mais pas pour les taux d’accès par voie de baccalauréat. Toutefois, l’enjeu porte également sur l’amélioration du taux d’accès au baccalauréat général et technologique des enfants de familles appartenant aux PCS défavorisées, dans l’optique de la réduction des effets des inégalités sociales sur la performance scolaire. Le taux d’accès global pour ces élèves, qui avait nettement progressé entre 2013 et 2014 (+6,9 points), subit une inversion de la tendance en 2015, marquée par une baisse de 2,2 points, puis à nouveau une amélioration de 1,7 point en 2016. La comparaison des tendances observées dans chaque voie montre une amélioration des taux d'accès dans chacune d'elles, notamment en voie générale, soulignant les progrès en matière d’équité et de lutte contre les effets engendrés par les inégalités sociales sur la réussite scolaire dans cette voie.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 15 -->
 
 Ainsi, l'écart des taux d'accès au baccalauréat des élèves de familles de PCS défavorisées avec celui de l’ensemble des élèves était de 3,6 points en 2015 et de 3,5 points en 2016. Afin de tenir compte de la tendance, la prévision actualisée 2017 portée à 76 % est légèrement dégradée par rapport à la prévision 2017 et prévoit un écart de réussite de 2,9 points au lieu des 3 points prévus au PAP 2017. Elle reste donc volontariste, tout comme la prévision 2018 qui prévoit un écart de 2 points et la cible 2020 un écart d'1 point. On suppose par ailleurs que s’ajoutent les effets des mesures de lutte contre le « décrochage », particulièrement prégnant en voie professionnelle, pour raisonnablement espérer des effets à plus long terme pour atteindre l'équité. Plus généralement, la mise en œuvre des parcours d’excellence, à partir de la rentrée scolaire 2016, dans l’ensemble des collèges des réseaux d’éducation prioritaire renforcée (REP+), doit permettre de se rapprocher encore de la cible 2020 du taux d’accès au baccalauréat des enfants de familles appartenant aux PCS défavorisées.
 
@@ -357,7 +347,6 @@ L’abandon scolaire est un facteur important d’exclusion sociale et professio
 - porter à 40 %, au moins, la proportion de personnes de 30 à 34 ans disposant d’un diplôme de l'enseignement supérieur (ou d’une qualification équivalente). Le premier objectif étant dépassé, il n’en reste pas moins que la proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation ne doit pas cesser de diminuer, compte tenu du renforcement de l’ensemble des dispositifs en faveur de la persévérance scolaire. Le plan de lutte contre le « décrochage » scolaire est articulé autour de trois axes : la mobilisation de tous, le choix de la prévention et une nouvelle chance pour se qualifier. De plus, les moyens financiers sont renforcés, le suivi mis en place est plus efficace grâce à des outils performants et la généralisation de la formation pour tous les acteurs rendent les actions de lutte contre le « décrochage » de plus en plus pertinentes. La gouvernance dédiée au « décrochage » couvre les trois champs (prévention, intervention, remédiation), en regroupant les différentes parties prenantes de la politique publique. Par ailleurs, le pilotage inter-institutionnel coordonnera les actions. Le droit de retour en formation inscrit dans la loi de refondation du 8 juillet 2013 (« nouvelle chance »), précisé par la circulaire n° 2015-041 du 20 mars 2015 « Droit au retour en formation initiale pour les sortants du système éducatif sans diplôme ou qualification professionnelle », est appliqué par les académies. Elles ont en effet pour mission de mettre en place au moins une structure de retour à l’école (SRE). Par ailleurs, l’efficacité des plate-formes de suivi et d’appui aux décrocheurs (PSAD), mises en place en 2011, est renforcée avec la mobilisation des différents partenaires dans le cadre de la coordination des actions par les conseils régionaux. Pour l’heure, la prévision actualisée 2017 est maintenue, la prévision 2018 est portée à 7 % et la cible 2020 à 6 % ce qui reflète la tendance actuelle.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ### OBJECTIF MEC.3 : Favoriser la poursuite d’études des jeunes à l’issue de la scolarité secondaire
 
@@ -379,7 +368,6 @@ Ce troisième objectif permet une vision globale et transversale plus complète 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Enseignement scolaire Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -450,10 +438,8 @@ Ce troisième objectif permet une vision globale et transversale plus complète 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Enseignement scolaire Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -502,10 +488,8 @@ Ce troisième objectif permet une vision globale et transversale plus complète 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Enseignement scolaire Mission 21 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -522,7 +506,6 @@ Ce troisième objectif permet une vision globale et transversale plus complète 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire Mission ANALYSE DES COÛTS PLF 2018 -->
 
 ## ANALYSE DES COÛTS
 
@@ -539,7 +522,6 @@ Au PLF 2018 les crédits complets de la mission sont inférieurs de 4,2 % aux cr
 Les actions de politique publique qui bénéficient des déversements les plus importants (variation supérieure à 10 %) sont celles qui regroupent les moyens destinés à l’enseignement en collège, en lycée et dans les classes du premier degré, dans le secteur public ou privé. Ces déversements proviennent :
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Enseignement scolaire Mission 23 -->
 
 - en majorité, des actions transversales de la mission, telles que le remplacement des enseignants, l’orientation des élèves, le forfait d’externat, l’encadrement pédagogique ;
 
@@ -617,7 +599,6 @@ Les actions de politique publique qui bénéficient des déversements les plus i
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire Mission ANALYSE DES COÛTS PLF 2018 -->
 
 <!-- tableau id=p024-t643 pages=24 -->
 - **Unité** : (en milliers d’euros)
@@ -631,7 +612,6 @@ Les actions de politique publique qui bénéficient des déversements les plus i
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Enseignement scolaire Mission 25 -->
 
 ### COMMENTAIRES MÉTHODOLOGIQUES
 
@@ -660,7 +640,6 @@ Les autres crédits sont ventilés sur les actions d’enseignement et d’appre
 - au prorata du nombre d’établissements et de la dotation moyenne en personnels de ces établissements pour les missions des personnels exerçant des fonctions administratives.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire Mission ANALYSE DES COÛTS PLF 2018 -->
 
 Le programme 214 « Soutien de la politique de l’éducation nationale » est le programme support de la mission. Il regroupe les moyens transversaux qu’il n’est pas possible de ventiler au sein des programmes opérationnels. Les crédits qui concourent à la mission « Recherche et enseignement supérieur » sont isolés :
 
@@ -679,7 +658,6 @@ Les crédits relatifs aux fonctions d’état-major (cabinet du ministre, bureau
 En outre, il est à préciser que le programme 143 « Enseignement technique agricole » sous la responsabilité du ministère de l’agriculture et de l’alimentation bénéficie de deux contributions. D’une part 128 M€ en provenance principalement du programme 215 « Conduite et pilotage des politiques de l’agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales ». Cette contribution correspond aux moyens de personnel et de fonctionnement consacrés au programme. D’autre part, 18 M€ en provenance du programme 142 « Enseignement supérieur et recherche agricole » de la mission « Recherche et enseignement supérieure » correspondant à la formation initiale et continue des enseignants techniques, à la réalisation d’enquêtes, et à la création et la maintenance d'outils informatique.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 140 -->
 
 # Enseignement scolaire public du premier degré
 
@@ -697,7 +675,6 @@ En outre, il est à préciser que le programme 143 « Enseignement technique agr
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -716,7 +693,6 @@ Les efforts pour développer la scolarisation des enfants de moins de trois ans 
 Assurer la réussite de tous les élèves passe également par la mise en œuvre d’un accompagnement adapté à leurs besoins. Le dispositif « stages de réussite », proposé pendant les vacances scolaires de printemps et d’été aux élèves de CM1 et CM2 éprouvant des difficultés d’apprentissage en français et/ou en mathématiques, est relancé et amplifié pour les élèves de CM2 (à l’été 2017, ces stages de remise à niveau ont concerné plus de 80 000 élèves de CM2). Ce sont des enseignants volontaires du premier degré qui les animent et en définissent le contenu en fonction des besoins de chaque élève.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré PROJET ANNUEL DE PERFORMANCES Programme n° 140 29 -->
 
 La réussite de tous les élèves repose, dès le début de leur scolarité, sur une prise en charge pédagogiquement adaptée. De ce fait, l’accompagnement et la formation continue des enseignants constituent un enjeu majeur pour faire évoluer les pratiques pédagogiques : pour tirer tout le profit du dédoublement des classes de CP et de CE1, s’est tenu en juin 2017 un séminaire national réunissant des inspecteurs de l'éducation nationale afin de poser les jalons d'une formation adaptée aux enjeux pour les professeurs exerçant dans ces classes. Par ailleurs, en ce qui concerne l’apprentissage des fondamentaux, le plan de revitalisation de la formation dans le premier degré est marqué en 2017-2018 par la priorité accordée à la formation des professeurs des écoles en mathématiques et en sciences. L’objectif est que, chaque année, tout enseignant bénéficie d’au moins trois jours de formation continue adaptée aux besoins rencontrés dans sa classe.
 
@@ -737,7 +713,6 @@ La réduction des inégalités territoriales constitue également un puissant le
 Le numérique constitue également un moyen privilégié de rompre l'isolement géographique des écoles en secteur très peu dense. Dans le contexte du déploiement du Plan numérique pour l’éducation, dont l’objectif est de réduire la fracture numérique en garantissant aux écoles les moins bien desservies un accès rapide à un haut débit de qualité, le programme « Écoles numériques innovantes et ruralité », lancé en mars 2017 pour soutenir les projets numériques des équipes éducatives des écoles rurales, est mis en œuvre en 2018. En donnant à tous les élèves, quel que soit leur contexte géographique, social ou culturel, un accès à des informations variées et à des ressources pédagogiques de qualité, en permettant d’adapter l’enseignement aux besoins et au rythme de chaque élève, le numérique est un facteur important d’innovation, de réduction des inégalités et d’inclusion scolaire, notamment pour les élèves en situation de handicap auxquels les outils numériques peuvent apporter des réponses personnalisées et efficaces.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 La scolarisation des élèves en situation de handicap et à besoins éducatifs particuliers constitue une priorité renouvelée. L’inclusion des élèves en situation de handicap au sein de l’école s’améliore de manière continue depuis la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Pour accompagner cette progression, le ministère de l’éducation nationale adapte les différents dispositifs de scolarisation aux besoins des élèves tout en promouvant, à chaque fois, leur caractère inclusif. La qualité de l'accompagnement repose sur la spécialisation des enseignants intervenant dans la scolarisation des élèves en situation de handicap : dans ce contexte, la création par le décret n° 2017-169 du 10 février 2017 du certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive (CAPPEI), certification désormais commune aux enseignants du premier et du second degrés, atteste la qualification professionnelle des enseignants pour l'accompagnement des élèves à besoins éducatifs particuliers liés à une situation de handicap, de grande difficulté scolaire ou à une maladie. La certification unique permet de choisir des compléments de formation, ce qui est favorable à une gestion mieux adaptée du vivier des enseignants spécialisés et permet une meilleure prise en compte de la diversité des parcours des élèves en situation de handicap.
 
@@ -754,7 +729,6 @@ Les programmes d’enseignement des cycles 2 et 3, entrés en application à la 
 Pour rendre compte aux parents des acquis et des progrès de leurs enfants, un outil d’évaluation a été mis en place depuis la rentrée 2016 : le livret scolaire unique du CP à la troisième. Il regroupe les bilans périodiques du cycle en cours, les bilans de fin des cycles précédents, les attestations déjà obtenues, permettant ainsi de restituer une évaluation plus complète et exigeante.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré PROJET ANNUEL DE PERFORMANCES Programme n° 140 31 -->
 
 Par l’autonomie qu’elles confèrent aux établissements, ces différentes dispositions ont pour finalité d’encourager les enseignants à exercer pleinement leur liberté pédagogique et à innover encore davantage dans leurs pratiques ; elles visent également à inciter les établissements et les acteurs locaux à se saisir complètement des marges de manœuvre dont ils disposent dans le but d’améliorer les performances des élèves.
 
@@ -809,7 +783,6 @@ Par l’autonomie qu’elles confèrent aux établissements, ces différentes di
 - Décret n° 2005-1014 du 24 août 2005 relatif aux dispositifs d’aide et de soutien pour la réussite des élèves à l’école ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 - Décret n° 90-788 du 6 septembre 1990 modifié par le décret n° 2008-463 du 15 mai 2008 relatif à l’organisation et au fonctionnement des écoles maternelles et élémentaires.
 
@@ -874,7 +847,6 @@ Par l’autonomie qu’elles confèrent aux établissements, ces différentes di
 - Circulaire n° 2013-017 du 06 février 2013 relative à l’organisation du temps scolaire à l’école et des activités pédagogiques complémentaires ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré PROJET ANNUEL DE PERFORMANCES Programme n° 140 33 -->
 
 - Circulaire n° 2013-019 du 04 février 2013 relative aux obligations de service des enseignants du primaire ;
 
@@ -922,7 +894,6 @@ Par l’autonomie qu’elles confèrent aux établissements, ces différentes di
 Le système d'information utilisé pour présenter les effectifs des personnels a changé en 2015-2016. La base 'Bulletins de salaire' a remplacé le fichier de paye précédemment utilisé. Selon cette nouvelle source, l'augmentation des effectifs enseignants du premier degré public entre 2014-2015 (331 921) et 2015-2016 (337 179) est de 5 258 personnes. En 2016-2017, l’augmentation est de 4 479 par rapport à 2015-2016, soit une hausse de 1,3 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 <!-- tableau id=p034-t150 pages=34 -->
 - **Titre** : Évolution des effectifs en pré-élémentaire, élémentaire et en ASH (1) (en milliers, public, France métropolitaine + DOM y compris Mayotte).
@@ -951,7 +922,6 @@ Les communes, propriétaires des locaux, assurent la construction, les réparati
 La mise en œuvre du programme 140, placé sous la responsabilité du directeur général de l’enseignement scolaire, est fortement déconcentrée : sous l’autorité des recteurs d’académie et par délégation (décret n° 2012-16 du 5 janvier 2012), l’enseignement primaire est piloté au niveau départemental par les inspecteurs d’académie directeurs académiques des services de l’éducation nationale (IA-DASEN). Cette déconcentration conduit à la fixation d’objectifs académiques, réunis au sein d’un projet académique pluriannuel qui engage le recteur et son équipe de direction. Aux termes de l’article L.111-1 du code de l’éducation, la répartition des moyens du service public de l’éducation tient compte des différences de situation, en prenant en compte des critères économiques, sociaux, démographiques et territoriaux. Les dotations allouées aux académies font l’objet d’une régulation nationale en fonction de ces critères. Le modèle d’allocation des moyens d’enseignement du premier degré public mis en œuvre à la rentrée 2015 permet d’introduire un traitement continu de ces variables, afin de mieux prendre en compte la difficulté scolaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré PROJET ANNUEL DE PERFORMANCES Programme n° 140 35 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -972,7 +942,6 @@ La mise en œuvre du programme 140, placé sous la responsabilité du directeur 
 ### INDICATEUR 2.2 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -997,7 +966,6 @@ Le dédoublement des classes de CP et de CE1 en REP+ et en REP, progressivement 
 L’effort en faveur de la scolarisation des enfants de moins de 3 ans est maintenu, en particulier lorsque, pour des raisons sociales, culturelles ou linguistiques, les familles sont éloignées de la culture scolaire. Cette scolarisation précoce constitue un levier important pour lutter contre la reproduction des inégalités et favoriser la réussite scolaire des élèves.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 37 -->
 
 L’effort engagé pour le dédoublement des CP en REP+ et en REP vient, par la prévention de la difficulté scolaire, alimenter et conforter le référentiel de l’éducation prioritaire (EP) ainsi que les autres mesures qui y sont déployées. Ces différents leviers contribueront à ramener à moins de 10 % les écarts de réussite entre les élèves scolarisés en éducation prioritaire et ceux scolarisés hors éducation prioritaire (indicateur 1.1) à l’issue de la scolarité obligatoire.
 
@@ -1031,7 +999,6 @@ L’indicateur 1.4 « scolarisation des élèves du premier degré en situation 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -1052,7 +1019,6 @@ La division par deux des effectifs des classes de CP et de CE1 en REP+ et en REP
 Le dispositif « plus de maîtres que de classes » permet de nouvelles organisations pédagogiques au sein de la classe visant à favoriser une amélioration notable des résultats scolaires et il est recentré sur les classes de CP et de CE1 en éducation prioritaire. La présence d’un enseignant supplémentaire au sein de l’école incite à la mise en place d’organisations pédagogiques plus adaptées aux besoins et permet de mieux accompagner les élèves dans les apprentissages fondamentaux indispensables à une scolarité réussie. Ce dispositif fera l’objet d’une évaluation au cours de l’année scolaire 2017-2018 afin d’en mesurer les effets sur les performances des élèves, de façon concomitante à l’évaluation du dédoublement des classes de CP en REP+.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 39 -->
 
 Les cycles d’apprentissage redéfinis, notamment avec le cycle de consolidation CM1 / CM2 / 6 e, ainsi que les programmes d’enseignement en vigueur depuis la rentrée 2016s’articulent au socle commun de connaissances, de compétences et de culture. L’identification des repères de progressivité permet de mieux organiser les apprentissages et de favoriser la réussite des élèves.
 
@@ -1087,7 +1053,6 @@ En application du décret n° 2014-1377 du 18 novembre 2014 relatif au suivi et 
 La fluidité du parcours des élèves constatée justifie, pour certains niveaux (CE1, CE2 et CM2), une actualisation des prévisions 2017 marquée par une dynamique ralentie.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Les nouvelles évaluations diagnostiques passées par tous les élèves de France en début d’année de CP depuis la rentrée 2017 outillent utilement les enseignants pour définir les actions de remédiation alternatives au redoublement. Par ailleurs, la vigilance dans l’application du décret, notamment au regard de l’accompagnement pédagogique des élèves qu’il prévoit, les différents leviers pédagogiques ainsi que les effets de la redéfinition des cycles d’apprentissage, du socle commun et des programmes permettent, à ce stade, de justifier des prévisions 2018 et des cibles 2020 qui confortent la baisse tendancielle du taux de redoublement du CP au CM2.
 
@@ -1134,7 +1099,6 @@ La redéfinition des cycles, notamment le cycle 3 « CM1-CM2-6e », et le renfor
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 41 -->
 
 Précisions méthodologiques
 
@@ -1159,7 +1123,6 @@ Ainsi, depuis 2006, le nombre d’élèves en situation de handicap scolarisés 
 L’augmentation rapide et continue des notifications d’affectation des élèves en situation de handicap en « ULIS écoles » peut entraîner des discontinuités au niveau du taux de couverture des notifications (comme cela fut le cas en 2015 par exemple), même si celui-ci est très important et permet d’améliorer la qualité de la scolarisation des élèves concernés ainsi que de répondre aux attentes des familles. En effet, la réponse en termes de prise en charge dans une ULIS école est par construction postérieure à la notification. Par ailleurs, ces notifications sont prononcées tout au long de l’année scolaire par la commission des droits et de l’autonomie des personnes handicapées (CDAPH), alors que l’ouverture des dispositifs collectifs ne peut être décidée que dans le cadre de la carte scolaire et pour une mise en œuvre effective à la rentrée scolaire suivante.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Les prévisions de 2017 (actualisées), de 2018 et la cible 2020 demeurent volontaristes, afin que les progrès constatés depuis 2015 soient amplifiés et consolidés et ancrent durablement le principe d’une école inclusive.
 
@@ -1190,7 +1153,6 @@ Ce cadre général est complété pour des territoires spécifiques : ainsi, les
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 43 -->
 
 Précisions méthodologiques
 
@@ -1228,7 +1190,6 @@ Cette hausse justifie une prévision 2018 et une cible 2020 volontaristes, en po
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -1251,7 +1212,6 @@ Concernant la « proportion d’enseignants avec 5 ans et plus d’ancienneté d
 La mise en application de ces mesures n’a pas encore produit tous ses effets. À terme, elles doivent renforcer l’attractivité des postes en éducation prioritaire et la stabilité des enseignants, ce qui justifie une nette amélioration de prévision 2018 et de la cible 2020 pour cet indicateur.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1288,7 +1248,6 @@ La mise en application de ces mesures n’a pas encore produit tous ses effets. 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1323,7 +1282,6 @@ La mise en application de ces mesures n’a pas encore produit tous ses effets. 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1344,7 +1302,6 @@ La mise en application de ces mesures n’a pas encore produit tous ses effets. 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1389,7 +1346,6 @@ Les crédits prévus permettent de financer les actions pédagogiques menées da
 - des enseignants qui sont en service partagé sur deux ou plusieurs écoles, – des personnels participant aux réseaux d’aides spécialisées aux élèves en difficulté (RASED) qui exercent dans plusieurs écoles,
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 49 -->
 
 - des enseignants référents chargés de suivre les élèves handicapés tout au long de leur parcours scolaire, – des personnels de direction des établissements d’enseignement spécialisé, – des personnels d’inspection et des conseillers pédagogiques. Compte tenu du nombre prévisionnel d’agents indemnisés et de l’estimation du coût moyen par agent, la dépense prévue pour 2018 s’élève à 11 600 000 €.
 
@@ -1431,7 +1387,6 @@ Transferts entre programmes : - 115 emplois (-115 ETPT) Concernant le titre 2, p
 Ces mesures correspondent à un ajustement des plafonds d’emplois entre les programmes du ministère de l'éducation nationale  dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 2 emplois (+2 ETPT) d’enseignants du premier degré sont transférés en provenance du programme 141 « enseignement public du second degré ».
 
@@ -1472,7 +1427,6 @@ Les sorties dans ce programme sont majoritairement constituées par les départs
 Les sorties d’enseignants stagiaires (14 011 ETP) correspondent à la titularisation des enseignants stagiaires recrutés à la rentrée 2017. Cette mesure est symétrique à celle figurant dans les hypothèses d’entrée d’enseignants du 1 er degré.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 51 -->
 
 ### HYPOTHÈSES D’ENTRÉES
 
@@ -1515,7 +1469,6 @@ Ces moyens permettent la poursuite de la mise en œuvre de la division par deux 
 Les moyens d'enseignement supplémentaires permettent également de poursuivre l’effort en faveur du renforcement des moyens de remplacement, de la scolarisation des enfants en situation de handicap et de l’école en milieu rural.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1571,7 +1524,6 @@ La rubrique « Services régionaux » regroupe les effectifs des services décon
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 53 -->
 
 S’agissant des prestations sociales, le montant correspondant à l’allocation de retour à l’emploi (ARE) de 3,6 M€ recouvre les dépenses relatives à l'aide au retour à l'emploi et à l'aide à la création ou à la reprise d'entreprise. Le nombre de bénéficiaires prévisionnel se rapportant à cette prestation est de 270.
 
@@ -1632,7 +1584,6 @@ Rémunérations principales (traitement indiciaire, indemnité de résidence, bo
 - indemnité de fonction aux enseignants référents pour la scolarisation des élèves handicapés : 1,5 M€. Heures supplémentaires d’enseignement et crédits de vacations et de suppléances : 54,7 M€, non chargés des cotisations employeurs
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Cotisations sociales (part employeur) : 9 878,6 M€ se répartissant ainsi :
 
@@ -1696,7 +1647,6 @@ Le PLF 2018 a été construit sur l’hypothèse d’une valeur de point fonctio
 La ligne "Débasage de dépenses au profil atypique" correspond à la dépense au titre de la GIPA (-2,8 M€), aux retenues pour grèves (9,5 M€) et aux rétablissements de crédits (21,0 M€ hors CAS Pensions) prévus en 2017.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 55 -->
 
 La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond principalement à des atténuations de dépenses. Les montants prévisionnels 2018 inscrits dans ce tableau concernent les retenues pour fait de grève (-9,5 M€) et les rétablissements de crédits (-21,0 M€). La ligne « Autres variations des dépenses de personnels » correspond aux dépenses relatives à la mise en place du dispositif de stage de remise à niveau (16,1 M€), de l’instauration de 3 jours de formation continue (3,9 M€), de l’économie engendrée par la restauration du jour de carence (-25,4 M€) et de moindres dépenses attendues sur certains dispositifs indemnitaires dont l’économie générée par la suppression progressive de l’IECSG en application du décret n°2015-492 du 29 avril 2015 (-0,8 M€). Les montants présentés seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
@@ -1735,7 +1685,6 @@ Les indices retenus pour les coûts d’entrée et les coûts de sortie sont, re
 Une enveloppe de 68,3 M€ est prévue pour l'ensemble des mesures de revalorisation du programme 140.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Elle permettra de financer l’extension en année pleine des mesures mises en œuvre à compter de la rentrée 2017 à l'issue des discussions sur les métiers de l’enseignement et de l’éducation ouvertes en juillet 2013 et la mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations ».
 
@@ -1744,7 +1693,6 @@ Par ailleurs l'enveloppe présentée au titre des mesures catégorielles traduit
 Les mesures présentées seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 57 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1780,7 +1728,6 @@ Totaux 40 736 143 924 495 0 0
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1798,7 +1745,6 @@ ACTION N° 01 24,0 %
 L’enseignement pré-élémentaire (code de l’éducation, article L. 113-1) concerne, en milieu rural comme en milieu urbain, les enfants qui n’ont pas atteint l’âge de la scolarité obligatoire. Tout enfant doit pouvoir être accueilli, à l’âge de trois ans, dans une école maternelle ou une classe enfantine le plus près possible de son domicile, si sa famille en fait la demande. L’accueil des enfants de deux ans est étendu en priorité dans les écoles situées dans un environnement social défavorisé, que ce soit dans les zones urbaines, rurales ou de montagne et dans les régions d’outre-mer. Dans ces classes et ces écoles, les enfants de moins de trois ans sont comptabilisés dans les prévisions d’effectifs d’élèves pour la rentrée. Les missions de l’école maternelle ont été redéfinies par la loi du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République qui donne à l’enseignement pré-élémentaire une unité en créant un cycle unique (cycle 1, cycle des apprentissages premiers), en vigueur depuis la rentrée 2014. La scolarisation pré-élémentaire pose les bases des apprentissages ultérieurs et permet à l’enfant de devenir progressivement un élève. Ses acquisitions langagières recouvrent des enjeux primordiaux, notamment sociaux, avec un déterminisme souvent prédictif de la réussite scolaire. Ainsi, la place primordiale du langage est réaffirmée comme condition essentielle de la réussite des élèves. En stimulant précocement les capacités linguistiques, motrices, sensorielles, relationnelles et intellectuelles des enfants, la scolarisation précoce constitue un facteur important d’égalité des chances et de réduction des inégalités. Elle constitue une première étape fondamentale pour garantir la réussite de tous les élèves et s’avère, par conséquent, décisive. L’école maternelle s’adapte aux jeunes enfants en tenant compte de leur développement ; elle construit également des passerelles entre l’école et les familles, les relations de confiance avec les parents étant une condition indispensable à une intégration réussie à l’école. Depuis septembre 2015, le nouveau programme de maternelle est mis en place, fixant les objectifs à atteindre et les compétences à construire avant le passage à l’école élémentaire. Pour faciliter le travail des enseignants, des ressources d’accompagnement, régulièrement actualisées et enrichies, sont mises en ligne sur « éduscol », le site du ministère de l’éducation nationale destiné à l’information et à l’accompagnement des professionnels de l’éducation. Parce que les inégalités qui apparaissent dès le plus jeune âge peuvent s’installer durablement, la scolarisation des enfants de moins de trois ans constitue un levier essentiel pour la réussite scolaire, notamment pour les enfants issus de milieux défavorisés. Ainsi, l’accueil des tout-petits est progressivement assuré dans les écoles maternelles de l’éducation prioritaire, avec un objectif d’y scolariser 30 % des enfants de moins de 3 ans. Lors du comité interministériel « égalité et citoyenneté » du 6 mars 2015, cet objectif de scolarisation a été porté à 50 % des enfants de moins de trois ans scolarisés dans les réseaux d’éducation prioritaire renforcés (REP+, aujourd’hui au nombre de 364). Par cette mobilisation interministérielle, il s’agit d’améliorer la coordination entre le ministère de l'éducation nationale et les acteurs des politiques sociales et familiales sur les territoires dans le but de mieux informer les parents d’élèves de la possibilité et de l’intérêt d’une scolarisation précoce de leurs enfants.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 59 -->
 
 <!-- tableau id=p059-t123 pages=59 -->
 - **Titre** : L’enseignement pré-élémentaire : 2016-2017
@@ -1846,7 +1792,6 @@ ACTION N° 02 48,9 %
 L’école élémentaire correspond aux cinq premières années de la scolarisation obligatoire et les élèves âgés de 6 à 11 ans qui la fréquentent ont presque tous suivi un cursus d’au moins trois ans à l’école maternelle. La priorité donnée au primaire est amplifiée pour la rentrée 2017 et pour les suivantes. Elle répond à la nécessité d’assurer, à l’issue de l’école élémentaire, la maîtrise des fondamentaux pour tous les élèves. Les nouvelles orientations mises en place depuis la rentrée 2017 trouvent leur fondement dans cette nécessité.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### 100 % de réussite au CP
 
@@ -1869,7 +1814,6 @@ L’objectif de « 100 % de réussite en CP », vise à garantir, pour chaque é
 - Le dispositif « plus de maîtres que de classes » (PDMQC) permet de renforcer l’encadrement des élèves dans les secteurs socialement défavorisés et les territoires ruraux. Il vise à prévenir la difficulté scolaire par la mise en place d’organisations pédagogiques de co-intervention au sein même de la classe pour mieux remédier aux difficultés d’apprentissage. Déployé progressivement depuis la rentrée scolaire 2013, le dispositif PDMQC fera l’objet d’une évaluation au cours de l’année scolaire 2017-2018.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 61 -->
 
 ### Des dispositifs d’accompagnement complètent les enseignements obligatoires
 
@@ -1902,7 +1846,6 @@ L’ensemble des dispositifs d’accompagnement destinés à personnaliser les a
 Les crédits de fonctionnement de l’action « Enseignement élémentaire » couvrent les dépenses pédagogiques et les frais de déplacement.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Crédits pédagogiques : 658 260 €
 
@@ -1921,7 +1864,6 @@ L’utilisation des œuvres de l’esprit à des fins d’illustration des activ
 Ces crédits sont destinés à subventionner des associations ou d’autres organismes qui soutiennent les politiques éducatives développées dans l’enseignement élémentaire. Il s’agit par exemple de l’Académie des sciences pour l’opération « La main à la pâte » en faveur du développement de l’enseignement des sciences. Ces subventions financent également des partenariats avec les écoles dans le cadre de voyages scolaires ou de classes culturelles transplantées permettant la fréquentation de lieux culturels (musées, sites et monuments historiques,…). Enfin, des subventions sont également versées à des associations qui prennent en charge la rémunération d’intervenants dans les domaines artistique et culturel.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 63 -->
 
 ACTION N° 03 8,5 %
 
@@ -1953,7 +1895,6 @@ Scolarisation des allophones dans le premier degré : Organisation de la scolari
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 * Il n’y a pas de chiffres disponibles pour l’année scolaire 2013-2014 en raison de la refonte de l’enquête de la DEPP. L’école est un droit pour tous les enfants résidant sur le territoire national quels que soient leur nationalité, leur statut migratoire ou leur parcours antérieur :
 
@@ -1972,7 +1913,6 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des cha
 Deux décrets sont venus modifier la réglementation en matière de scolarisation des élèves en situation de handicap. Le premier décret (n° 2014-1485 du 11 décembre 2014, portant diverses dispositions relatives à la scolarisation des élèves en situation de handicap) précise la nature du projet personnalisé de scolarisation et les compétences des différents acteurs. Il prévoit que le document de recueil des informations sur la situation de l’élève renseigné en équipe de suivi de la scolarisation (le GEVA-Sco) et le projet personnalisé de scolarisation (PPS) prennent des formes normalisées au plan national. Le second décret (n° 2015-85 du 28 janvier 2015 relatif à la composition et au fonctionnement de l’équipe pluridisciplinaire) prévoit que, lorsqu’elle se prononce sur une question de scolarisation, l’équipe pluridisciplinaire de la maison départementale des personnes handicapées (MDPH) comprend nécessairement un enseignant. Il facilite la présence de personnalités extérieures pouvant apporter une expertise au sein des réunions de l’équipe pluridisciplinaire. Ainsi, la scolarisation des élèves en situation de handicap peut prendre la forme d’une scolarisation dans une classe ordinaire, dans une unité localisée pour l’inclusion scolaire (ULIS école) ou encore d’une scolarisation à temps partagé dans une unité d’enseignement et en milieu ordinaire, avec toutes les mesures et accompagnements préconisés dans le PPS.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 65 -->
 
 La mission des enseignants référents de scolarisation est de s’assurer de l’effectivité de la mise en œuvre du PPS et d’en évaluer les effets. Le nombre de postes (en ETP) d’enseignants référents de scolarisation s’élève à la rentrée 2016 à 1 656,7 (1 580 dans le premier degré et 76,7 dans le second degré), soit une progression de 53 % depuis 2006 (1 082 à la rentrée 2006). Les élèves en situation de handicap peuvent bénéficier d’une aide humaine. La présence d’un accompagnement humain pouvant constituer, dans de nombreux cas, un facteur de réussite du parcours scolaire. L’accompagnement par une aide humaine est confié à des personnels qui relèvent de deux statuts différents : les accompagnants des élèves en situation de handicap (AESH) et les agents engagés par contrats uniques d’insertion-contrats d’accompagnement dans l’emploi (CUI-CAE), recrutés respectivement sous contrat de droit public et de droit privé. La circulaire n° 2017-084 du 3 mai 2017 publiée au B.O. du 4 mai 2017 précise les missions et activités des personnels chargés de l'aide humaine. De manière plus spécifique, le parcours de formation des jeunes sourds a été précisé par la circulaire n° 2017-011 du 3 février 2017 qui décline les conditions d'exercice du choix par les familles du mode de communication (bilinguisme Langue des signes français « LSF »/français écrit ou monolingue français écrit et oral avec ou sans Langage parlé complété « LPC »), les modalités de scolarisation des jeunes sourds ainsi que les différents parcours au sein du pôle d'enseignement pour jeunes sourds (PEJS) qui se substitue au pôle d'accompagnement pour la scolarisation des jeunes sourds (Pass). Les problématiques et pédagogies spécifiques adaptées aux élèves à besoins éducatifs particuliers constituent une des composantes essentielles de la formation initiale et continue des enseignants. Elles font partie du cursus de formation des écoles supérieures du professorat de l’éducation (ESPE). L’arrêté du 27 août 2013 fixant le cadre national des formations dispensées au sein des masters « métiers de l’enseignement, de l’éducation et de la formation » (MEEF) précise dans son article 2 que « la formation aux métiers du professorat et de l’éducation vise l’acquisition des compétences nécessaires à leur exercice ». Elle comprend un tronc commun de formation proposé à tous les étudiants se destinant aux métiers de l’enseignement, de l’éducation et de la formation, portant notamment sur les domaines suivants : gestes professionnels liés aux situations d’apprentissage, dont la conduite de classe et la prévention des violences scolaires, la prise en compte de la diversité des publics et en particulier des élèves en situation de handicap, les méthodes de différenciation pédagogique et de soutien aux élèves en difficulté. La formation et la certification des enseignants spécialisés dans le champ de l’adaptation scolaire et de la scolarisation des élèves handicapés connaissent une évolution très significative à la rentrée 2017 : le certificat d’aptitude professionnelle aux pratiques de l’éducation inclusive et à la formation professionnelle spécialisée (CAPPEI), créé par le décret n° 2017-169 du 10 février 2017, remplace le CAPA-SH pour les enseignants du premier degré et le 2CA-SH pour les enseignants du second degré. Cette nouvelle formation par modules offre un parcours de formation initiale adapté au poste occupé, facilite les approfondissements en formation continue et permet une mobilité professionnelle par complément de formation. Cette modularité permet ainsi de mieux prendre en compte la diversité des parcours des élèves en situation de handicap. Pour les élèves éloignés de l’école, la continuité du cursus scolaire est assurée par un enseignement à domicile ou dans un établissement sanitaire ou médico-éducatif. L’élève peut bénéficier de l’intervention d’un enseignant dans le cadre du service d’assistance pédagogique à domicile (SAPAD). À la rentrée 2016, 5 142 emplois d’enseignants du 1er degré ont été réservés à l’enseignement à l’extérieur de l’école :
 
@@ -1987,7 +1927,6 @@ La mission des enseignants référents de scolarisation est de s’assurer de l�
 - 119 postes affectés à d’autres actions que celles décrites précédemment. En 2016, près de 80 000 jeunes malades ou en situation de handicap ont été accueillis et scolarisés de manière durable dans les établissements hospitaliers et médico-sociaux.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p066-t156 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2023,7 +1962,6 @@ Assurer la réussite de tous les élèves implique de doter les enseignants d’
 La formation aux métiers de l’enseignement, de l’éducation et de la formation se déroule, depuis la rentrée 2013, au sein des écoles supérieures du professorat et de l’éducation (ESPE), créées par la loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République. Les ESPE organisent la formation initiale de l’ensemble des enseignants du 1 er  et du 2nd degrés, des documentalistes et des conseillers principaux d’éducation. Les actions de formation qu’elles proposent comportent des enseignements communs permettant l’acquisition d’une culture professionnelle partagée et des enseignements spécifiques en fonction des métiers, des disciplines ou spécialités, et des niveaux d’enseignement. C’est une formation en alternance intégrative, articulant des temps de formation en ESPE et des temps de formation en école, grâce à l’alternance mise en place en deuxième année de cursus (temps partiel en situation professionnelle), afin de permettre aux étudiants une entrée progressive dans le métier. Pour éviter la juxtaposition de ces deux modalités de formation et s’assurer d’une réelle cohérence, les étudiants sont accompagnés par des équipes pluri-catégorielles composées d’enseignants en ESPE et de formateurs et tuteurs « de terrain ». Pour faciliter l’acquisition progressive des compétences mentionnées dans l’arrêté du 1 er juillet 2013 relatif au référentiel des compétences professionnelles des métiers du professorat et de l’éducation, un outil d’accompagnement à l’entrée dans le métier a été élaboré, permettant aux tuteurs, formateurs et étudiants de partager des attendus communs. La volonté affirmée d’une professionnalisation renforcée et reconnue des formateurs a conduit à l’actualisation du statut de professeur des écoles maître-formateur (PEMF) dans le 1er degré ainsi qu’à la création d’un nouveau statut de formateur académique dans le 2nd degré. Les missions ainsi précisées, les modalités de certification ont été ajustées dans le 1er degré et définies dans le 2nd degré selon une architecture commune (décrets n° 2015-884 et n° 2015-885 du 20 juillet 2015). La formation continue est également une réponse aux questions et aux situations d’enseignement que connaissent les professeurs dans l’exercice quotidien de leur pratique professionnelle. Elle vise à permettre la mise en œuvre des pratiques pédagogiques et éducatives les plus propices à la réussite et au bien-être des élèves. Elle répond aux objectifs d’adaptation immédiate des personnels à leurs fonctions, d’adaptation aux évolutions prévisibles de leur métier et d’acquisition ou de renforcement des compétences professionnelles. L’effort de formation engagé depuis 2015 sera poursuivi pour répondre à l’objectif de réussite de tous les élèves en s’attachant à un accompagnement des enseignants leur permettant de développer les pratiques professionnelles les plus appropriées, appuyées sur les apports de la recherche. Les plans de formation sont élaborés au niveau local dans une perspective d’accompagnement des personnels dans l'exercice quotidien de leur métier, d’adaptation aux nouvelles exigences de leur profession et d’actualisation de leurs connaissances tout au long de la carrière. À compter de la rentrée 2017, un objectif d’au moins 3 jours de formation continue, adaptée aux besoins rencontrés par les enseignants dans la classe, est assigné au dispositif de formation ministériel. Pour la rentrée 2017, la priorité résidera, notamment, dans l’accompagnement des mesures nouvelles. L’ambition étant de combattre la difficulté scolaire dès les premières années de l’école, l’attention sera d’abord ciblée sur les publics les plus fragiles. Par exemple, l’accent sera porté sur la mise en œuvre des CP à effectifs réduits en REP+, première étape de la mesure « 100 % de réussite au CP ». Ainsi, au niveau national, plusieurs séminaires inscrits au PNF permettront aux cadres et formateurs de partager les apports de la recherche quant aux conditions et aux pratiques les plus propices à l’acquisition des fondamentaux dans le cadre de groupes à effectifs réduits. Pour faciliter le déploiement de ces apports auprès des équipes, des parcours M@gistère doivent être élaborés. À l’échelon local, les équipes pourront s’approprier pleinement cette réflexion dans le cadre des 18 demi-journées de décharge de service dont bénéficient les enseignants en REP+  pour participer aux travaux en équipe nécessaires à l’organisation de la prise en charge des besoins particuliers des élèves qui y sont scolarisés, aux actions correspondantes ainsi qu’aux relations avec les parents d’élèves et à la formation. Par ailleurs, depuis 2015, le plan de formation et d’accompagnement pour l’éducation prioritaire prévoit que, dans les écoles classées REP+,  les enseignants bénéficient au moins de trois jours de formation annuels. Au regard du rôle déterminant de la maîtrise des apprentissages fondamentaux dans les premières années de scolarisation, il importe que les professeurs des écoles disposent de tous les apports nécessaires à la construction d’une culture professionnelle solide sur l’acquisition des fondamentaux. Des actions nationales sont programmées pour l’année 2017-2018, telles que « lire écrire et comprendre au cycle 2 », « numération et calcul au cycle 2 », qui pourront être déployées en académie. Pour épauler les professeurs des écoles dans leur enseignement en mathématiques et en sciences et répondre à l’expression dans le cadre des enquêtes TIMMS et PISA, d’un manque de confiance pour accompagner les élèves en difficulté, un plan de « formation action » est déployé dès la rentrée 2017 à l’intention des enseignants de CM1 et CM2, lequel trouvera ensuite son prolongement en cycle 2. Organisé sur une logique d’alternance entre temps de regroupement avec apports théoriques et temps de mise en œuvre au sein des classes, d’analyse des difficultés rencontrées par les élèves entre pairs, l’objectif poursuivi réside dans l’élaboration de stratégies pour y remédier. Une attention particulière est également portée à l’évolution des modalités de la formation. Au-delà des habituels regroupements nationaux ou locaux, l’appui sur les supports et ressources numériques facilite la conversion des actions de formation en de véritables dispositifs d’accompagnement relayés par les académies sur le moyen ou le long terme dans la perspective d’un transfert de la formation au plus près des acteurs (sur site, école(s), circonscription, établissement, bassin, réseau d’établissements).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les actions de formation selon des modalités hybrides (sessions en présence et formations à distance) sont favorisées et s’appuient sur le dispositif M@gistère de formation continue en ligne. Des parcours de formation de formateurs « éducation prioritaire » sont progressivement développés sur M@gistère.
 
@@ -2060,7 +1998,6 @@ L’offre de formation est organisée principalement autour de trois dispositifs
 - le compte personnel de formation (CPF), mis en place au sein des académies, en partie dans le cadre du plan académique de formation. Le CPF permet aux enseignants de disposer de 24 heures de formation par an cumulables sur cinq ans jusqu’à l’acquisition d’un crédit de 120 heures, puis 12 heures maximum par année dans la limitation d’un plafond total de 150 heures pour développer de nouvelles compétences. L’effort entrepris en 2016 sur la formation des personnels enseignants se poursuivra afin de répondre aux priorités, comme l’acquisition des savoirs fondamentaux, la formation au numérique, la mise en œuvre des dispositifs de lutte contre la difficulté scolaire ainsi que la réforme de l’éducation prioritaire qui comporte un volet spécifique sur la formation. Depuis 2015, dans le cadre de la refondation de l’éducation prioritaire, une force de formation au travers notamment d‘un réseau de formateurs académiques a été constituée afin que, dans les écoles classées REP+, les enseignants bénéficient au moins de trois jours de formation annuels supplémentaires.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 69 -->
 
 Les crédits prévus sur cette action intègrent la priorité en matière de formation continue des enseignants avec pour objectif que tout enseignant du premier degré bénéficier dorénavant d’au moins trois jours de formation continue adaptée aux besoins rencontrés dans sa classe.
 
@@ -2082,7 +2019,6 @@ ACTION N° 05 8,4 %
 L’efficacité du remplacement des enseignants constitue une préoccupation majeure du ministère de l’éducation nationale puisqu’elle affecte la continuité et à la qualité du service public. La notion de « remplacement » recouvre à la fois le remplacement de longue durée (notamment en cas de congé de longue maladie – CLM – et de congé de longue durée – CLD), les congés de maladie de courte durée, les stages de formation annuels ou de formation continue, les congés de maternité ou d’adoption. Afin de répondre à l'exigence légitime des parents dans ce domaine et de développer la formation continue en présentiel des enseignants, le plan « remplacement » vise à mieux gérer les absences des enseignants, à mieux organiser leur remplacement et à mieux informer les élèves et leur famille. Le décret n° 2017-856 du 9 mai 2017 permet la création d’un vivier unique de remplaçants par département dans le premier degré. Il décloisonne ainsi la gestion du remplacement et en améliore l'efficacité en permettant aux remplaçants d’exercer dans un périmètre départemental, tout en conservant la possibilité de définir des zones d’intervention réduites selon la spécificité géographique de chaque département. Dans le premier degré, dès la 1ère demi-journée d’absence d’un enseignant, les personnels titulaires remplaçants sont mobilisés. On distingue les remplaçants qui sont affectés sur des remplacements de courte durée (moins de quinze jours) et dans des zones d’intervention localisée (ZIL), et les remplaçants intervenant pour des remplacements d’une durée plus longue (plus de 15 jours) et qui sont appelés à se déplacer dans tout le département dans le cadre des « brigades départementales » (BD). Cependant, afin d’optimiser le taux de remplacement et en cas de besoin, les enseignants affectés sur des postes de « brigades départementales » peuvent être amenés à effectuer des remplacements de courte durée, et inversement, des enseignants remplaçants ayant le statut afférent aux « ZIL » peuvent être affectés sur des absences de plus longue durée.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les personnels affectés au remplacement sont principalement des enseignants titulaires qui bénéficient d’une indemnité de sujétion spéciale de remplacement (ISSR) pendant la durée du remplacement. En 2016, 1 474 postes de remplacement ont été créés. Une large partie de ces postes est destinée à la mise en œuvre de la décharge de 18 demi-journées accordée aux enseignants affectés en REP+. Ces créations se sont poursuivies à la rentrée scolaire 2017 avec près de 1 300 emplois supplémentaires consacrés au remplacement. Les modalités d’organisation du remplacement varient d’une académie à l’autre et d’un département à l’autre afin de répondre au mieux aux besoins et spécificités du terrain. Proportion des emplois affectés au remplacement :
 
@@ -2114,7 +2050,6 @@ L’importance du nombre d’écoles et la nécessité d’un accueil et d’un 
 La diversification des missions des directeurs d’école et l’augmentation de leurs responsabilités ont nécessité une amélioration de leurs conditions d’exercice, avec, notamment, une meilleure reconnaissance du temps nécessaire à l’exercice de ces nouvelles responsabilités en matière de pilotage pédagogique, de fonctionnement de l’école et de relations avec les parents et les partenaires de l’école. Pour ce faire, une majoration du régime indemnitaire des directeurs d’école est effective depuis la rentrée 2014. Un allègement des tâches administratives dans le cadre de protocoles de simplification des tâches des directeurs d’école est également mis en place.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 71 -->
 
 <!-- tableau id=p071-t136 pages=71 -->
 - **Titre** : Décharges des directeurs d’école :
@@ -2143,7 +2078,6 @@ La diversification des missions des directeurs d’école et l’augmentation de
 Les dépenses regroupent les frais de déplacement des personnels d’inspection, des conseillers pédagogiques ainsi que des personnels de direction des établissements d’enseignement spécialisé. Les crédits prévus pour 2018 s’élèvent à 6 470 000 €. Cf. coûts synthétiques transversaux.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 07 0,4 %
 
@@ -2171,7 +2105,6 @@ En fonction de l’état de santé des personnels et de leur projet professionne
 - une affectation sur un poste adapté de longue durée au sein des services et établissements relevant de l’éducation nationale. Poste adapté de longue durée : affectation prononcée pour une durée de 4 ans renouvelable de manière illimitée après examen médical, pour exercer des fonctions exclusivement dans des services et établissements relevant de l’éducation nationale, de l’enseignement supérieur ou d’autres organismes. En 2015-2016, le nombre d’emplois réservés pour les postes adaptés était de 790 ETP pour les PACD et de 320 ETP pour les PALD, soit un total de 1 110 ETP. Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’élaboration, par le fonctionnaire, d’un projet professionnel, avec l’appui des services académiques.
 
 <!-- p. 73 -->
-<!-- entete-page: PROGRAMME 141 -->
 
 # Enseignement scolaire public du second degré
 
@@ -2189,7 +2122,6 @@ En fonction de l’état de santé des personnels et de leur projet professionne
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2212,7 +2144,6 @@ La continuité entre l'école et le collège, favorisée par le cycle des appren
 La réduction des inégalités scolaires constitue un enjeu majeur pour renforcer la performance de notre système éducatif. À cet égard, le travail personnel est important pour la réussite de la scolarité. Les devoirs sont une source d'inégalité entre les enfants et pèsent sur la vie de famille. C'est pourquoi le programme « devoirs faits » est déployé dès l'automne 2017 pour permettre à tous les élèves de collège qui le souhaitent de faire gratuitement leurs devoirs après la classe au sein de l'établissement sur un temps d'étude accompagnée par des enseignants, des assistants d'éducation, des volontaires du service civique, ou des associations de soutien scolaire. Dans les secteurs de l'éducation prioritaire, la lutte contre les inégalités mobilise l'ensemble de la communauté éducative, en s'appuyant sur le référentiel de l'éducation prioritaire, pour impulser et soutenir plus fortement les évolutions pédagogiques souhaitées au sein des classes et des réseaux.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré PROJET ANNUEL DE PERFORMANCES Programme n° 141 75 -->
 
 La formation des professeurs est aussi un enjeu fondamental. L'objectif est que chaque professeur puisse bénéficier d'au moins trois jours de formation continue par an et que les liens avec la recherche, facteurs d'innovation, soient renforcés.
 
@@ -2239,7 +2170,6 @@ La poursuite d'études des élèves des filières professionnelles est par aille
 Toutes les mesures facilitant l'acquisition des pré-requis et la transition vers l'enseignement supérieur sont encouragées pour assurer le continuum Bac-3 / Bac+3. C'est dans cet objectif que le parcours numérique continu de la classe de seconde à la classe de terminale est mis en place à la rentrée 2017 et que le chantier de modernisation du baccalauréat est engagé.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 La France est l’un des pays dans lesquels l’origine sociale pèse le plus sur les destins scolaires. Les formations de l'enseignement supérieur doivent être accessibles à tous les élèves sur l'ensemble du territoire. Les « parcours d'excellence », proposés à des élèves de 3e de REP+, sont renforcés à la rentrée 2017 par un suivi individualisé de ces élèves au lycée, et sont étendus aux élèves de REP. Si la lutte contre les inégalités nécessite des mesures d'accompagnement pédagogique et éducatif plus soutenues en éducation prioritaire, la réduction des inégalités passe également par une allocation équitable des moyens. Guidé par cet objectif général d’équité, l’État se doit de « promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués » (objectif n°3).
 
@@ -2279,7 +2209,6 @@ L'optimisation et l'équité dans l'utilisation des moyens nécessitent que tous
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré PROJET ANNUEL DE PERFORMANCES Programme n° 141 77 -->
 
 Textes législatifs et réglementaires Lois – Loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté, notamment son article 38 ;
 
@@ -2328,7 +2257,6 @@ Textes législatifs et réglementaires Lois – Loi n° 2017-86 du 27 janvier 20
 - Décret n° 2014-1377 du 18 novembre 2014 relatif au suivi et à l'accompagnement pédagogique des élèves – Décret n° 2014-522 du 22 mai 2014 relatif aux procédures disciplinaires dans les établissements d’enseignement du second degré ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 - Décret n° 2014-314 du 13 mars 2014 autorisant la tenue à distance d’épreuves et de réunions de jurys du baccalauréat ;
 
@@ -2385,7 +2313,6 @@ Arrêtés – Arrêté du 16 juin 2017 modifiant l'arrêté du 19 mai 2015 relat
 - Circulaire n°2017-076 du 24 avril 2017 relative aux établissements régionaux d'enseignement adapté ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré PROJET ANNUEL DE PERFORMANCES Programme n° 141 79 -->
 
 - Circulaire n°2017-038 du 20 mars 2017 relative aux conditions de recrutement et d'emploi des agents contractuels recrutés pour exercer des fonctions d'enseignement, d'éducation et de psychologues dans les écoles, les établissements publics d'enseignement du second degré ou les services relevant du ministre chargé de l'éducation nationale ;
 
@@ -2454,7 +2381,6 @@ Arrêtés – Arrêté du 16 juin 2017 modifiant l'arrêté du 19 mai 2015 relat
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### Éléments de contexte
 
@@ -2496,7 +2422,6 @@ Arrêtés – Arrêté du 16 juin 2017 modifiant l'arrêté du 19 mai 2015 relat
 * Personnes physiques et non ETP Source :MEN-DEPP effectifs physiques, Base « Bulletins de salaire », observation en décembre 2016 Champ : Public. France métropolitaine + DOM Mayotte figure dans la dernière colonne : Total 2d degré avec Mayotte.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré PROJET ANNUEL DE PERFORMANCES Programme n° 141 81 -->
 
 <!-- tableau id=p081-t154 pages=81 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2523,7 +2448,6 @@ Arrêtés – Arrêté du 16 juin 2017 modifiant l'arrêté du 19 mai 2015 relat
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2554,7 +2478,6 @@ Le domaine des langages pour penser et communiquer permet l’accès à d’autr
 ### Conduire le maximum de jeunes à l’obtention du diplôme correspondant à leur cycle de formation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 83 -->
 
 Alors que 98 000 jeunes sortaient encore du système scolaire sans qualification à la fin de l'année scolaire 2015/2016, l’accès au diplôme d’un cycle de formation, a minima de niveau V, conditionne la poursuite d’études et l’insertion professionnelle des jeunes.
 
@@ -2590,7 +2513,6 @@ La loi du 11 février 2005 pour l’égalité des droits et des chances, la part
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -2611,7 +2533,6 @@ Les dernières évaluations de fin de cycle 3 ont eu lieu en 2015. Ces évaluati
 Dans le cadre du cycle triennal des évaluations 2017-2019, la première réalisation de l’évaluation de fin de 6 e aura lieu en 2018 et sera renseignée au RAP 2018. En 2018, les nouveaux programmes auront été enseignés aux élèves de 6 e depuis 2 ans. Ces élèves auront vécu leur 1 re année du cycle 3 sous les anciens programmes, et leurs 2 e et 3e années sous les nouveaux programmes. Par ailleurs, le livret scolaire unique, qui contient les bilans périodiques, les bilans de fin de cycle ainsi que les attestations officielles, et les évaluations à l'entrée en 6 e à partir de la rentrée 2017, devraient fournir aux enseignants une base fiable et utile pour mesurer les progrès de chaque élève, et leur permettre de choisir les meilleurs outils pour mieux accompagner les élèves individuellement selon leurs besoins en s'inscrivant dans une démarche de continuité entre l'école et le collège. Enfin, dès l'automne 2017, le programme « devoirs faits » s'ajoutera aux accompagnements pédagogiques et personnalisés, et permettra de proposer aux élèves, sur la base du volontariat, un encadrement et une aide pour faire leurs devoirs dans leur établissement après la classe.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 85 -->
 
 Les prévisions pour 2018 tiennent compte de l'évolution entre les résultats des évaluations conduites annuellement jusqu’en 2013 et celles réalisées en 2015, et anticipent les effets bénéfiques des nouveaux dispositifs d'évaluation et d'accompagnement sur l'année scolaire 2017/2018. Dans la mesure où les évaluations de 2018 concerneront des élèves de fin de 6 e, qui auront reçu une année d'enseignements supplémentaire par rapport aux élèves évalués en 2015, les résultats des évaluations conduites en 2018 devraient progresser. Par ailleurs, en éducation prioritaire, l'ensemble des mesures pédagogiques (référentiel de l'éducation prioritaire) et structurelles (modification de la carte de l'éducation prioritaire, formation des enseignants, renforcement de la mixité sociale, allègement des effectifs des classes) prises dès 2015 pour réduire les inégalités, sont complétées, depuis la rentrée 2017, par le renforcement des mesures de valorisation favorables à la stabilité des équipes. Avec des enseignants mieux formés et valorisés, des effectifs réduits et un soutien personnalisé, les résultats des élèves devraient progresser en éducation prioritaire, contribuant ainsi à l'accélération de la réduction des écarts entre EP et hors EP.
 
@@ -2641,7 +2562,6 @@ Source des données : MEN – DEPP Champ : enseignement public, France métropol
 Afin de mettre en cohérence les évaluations triennales avec la mise en œuvre du « socle commun de connaissances, de compétences et de culture », des programmes et des cycles rénovés,  il a été décidé, à partir du PAP 2017, de supprimer l’indicateur, « Proportion d’élèves maîtrisant, en fin de troisième, les compétences 1 et 3 du socle commun de connaissances, de compétences et de culture » au profit du nouvel indicateur « Proportion d’élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 « les langages pour penser et communiquer du socle commun ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 L’évaluation standardisée de chaque niveau scolaire (CE1, CM2, 3 ème, dans cet ordre), réalisée tous les trois ans (comme pour PISA), est remplacée par une évaluation standardisée à la fin de chaque cycle soit CE2, 6ème, 3ème,  sur un rythme également triennal. Cette évaluation de fin de 3ème est limitée au domaine 1 et porte sur deux composantes du domaine : « comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit » et « comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques ». En conséquence, cette modification entraîne une rupture de série consécutive au changement du contenu de l’évaluation. L’indicateur relatif à l’évaluation de fin de 3 ème (fin de cycle 4) sera renseigné au RAP 2019 puis au RAP 2022.
 
@@ -2666,7 +2586,6 @@ Par ailleurs, dans les secteurs de l’éducation prioritaire, les mesures péda
 Ces nouvelles mesures devraient entraîner une amélioration des résultats des élèves de l'éducation prioritaire et contribuer à accentuer la réduction des écarts entre EP et hors EP dès les évaluations de 2019.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 87 -->
 
 Les résultats des évaluations de fin de 3eseront renseignés au RAP 2019, la cible pour 2019 figurant dans la colonne 2020.
 
@@ -2702,7 +2621,6 @@ L’origine sociale a un impact non négligeable sur la réussite au DNB, comme 
 De nouvelles modalités d’évaluation des élèves en vue de l’obtention du DNB, 1 er examen sanctionnant les acquis de l’élève, sont entrées en vigueur à la session 2017 (arrêté du 31 décembre 2015). Pour l'attribution du DNB, le niveau de maîtrise des compétences (insuffisante, fragile, satisfaisante, très bonne), évalué et inscrit dans la nouvelle version du livret scolaire, sera pris en compte dès la session 2018. Le DNB est décerné aux candidats ayant obtenu un nombre total de points au moins égal à 350/700. Bien qu’il reste des différences de méthode avec les évaluations standardisées sur échantillon de fin de cycle, les nouvelles modalités d’évaluation du DNB devraient entraîner progressivement une plus grande convergence des résultats du DNB et des indicateurs du PAP. Ainsi, en prise directe avec les objectifs du socle commun de connaissances, de compétences et de culture, le nouveau DNB permettra une évaluation plus conforme aux contenus enseignés.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Malgré une accentuation des écarts entre éducation prioritaire et hors éducation prioritaire en 2016 après la révision de la carte de l'éducation prioritaire à la rentrée 2015 (1 095 collèges en éducation prioritaire à la rentrée 2016, 364 REP+ et 731 REP), les effets conjugués des mesures liées à l’accompagnement des élèves dans le 1 er degré et au collège conduisent à une prévision 2018 et à une cible 2020 prudentes mais favorables à une reprise de la réduction des écarts de réussite au DNB.
 
@@ -2734,7 +2652,6 @@ La confiance et la réussite de tous les élèves sont subordonnées à l’inst
 C’est pourquoi le système éducatif se doit d’offrir aux filles et aux garçons non seulement une information complète sur les métiers, mais aussi de contribuer à la construction d’une image professionnelle dénuée d’ a priori. C’est le sens des conclusions d'un rapport d’évaluation des actions publiques en faveur de la mixité des métiers, établi par l’IGAS et l’IGAENR en avril 2017, qui pointe les enjeux de la mixité en termes d’égalité professionnelle, de liberté effective de choix de vie, et en termes économiques dans la mesure où la mixité renforcerait la fluidité du marché de l’emploi. La plate-forme d’actions pour la mixité des métiers, ainsi que les différents plans sectoriels qui lui sont liés et sont en cours de mise en œuvre, y concourent.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 89 -->
 
 La mise en œuvre du « parcours Avenir », l’éducation au respect mutuel, le renforcement du pilotage de la politique d’égalité au niveau académique, la consolidation du travail en réseau des personnes chargées de mission à l’égalité et l’effort engagé en matière de formation de l’ensemble des personnels doivent contribuer à la lutte contre les stéréotypes de genre et aboutir à l’égalité professionnelle, entre les femmes et les hommes, y compris en termes d’accès aux métiers. La convention interministérielle pour l'égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif (2013-2018) traduit la conviction selon laquelle la réussite de tous les élèves est liée à la manière dont l’École porte le message de l'égalité, l'incarne et en assure l'effectivité.
 
@@ -2764,7 +2681,6 @@ Enfin, en filière générale, le maintien d'une proportion conséquente de fill
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -2787,7 +2703,6 @@ Alors que les taux d’accès au diplôme de CAP des élèves de première anné
 Concernant l’apprentissage, l’amélioration de l’offre, tant en qualité qu’en nombre, par le développement de nouvelles formations en complémentarité avec les formations scolaires, est un objectif partagé entre l’État et les collectivités territoriales. Les taux d’accès par la voie de l’apprentissage restent toujours inférieurs aux taux d’accès des élèves sous statut scolaire. En effet, les apprentis doivent faire preuve, à la fois de compétences scolaires avérées, mais aussi de compétences professionnelles, dont l’acquisition doit être accélérée, afin de répondre aux attendus de l’entreprise en termes d’investissement et d’éviter les ruptures de contrat autres qu’économiques. Enfin, les parcours, qui peuvent être diversement organisés (par exemple, pour le baccalauréat professionnel, un an sous statut scolaire suivi de deux ans en apprentissage, ou deux ans sous statut scolaire suivis d’un an en apprentissage), constituent une spécificité des lycées publics, nécessaire pour assurer une continuité des cursus de formation dans les situations de rupture des contrats.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 91 -->
 
 Des actions sont donc conduites pour maintenir tous les élèves en formation jusqu’au diplôme et leur permettre de revenir en formation en cas de sortie précoce sans qualification.
 
@@ -2826,7 +2741,6 @@ Le décret n° 2014-1377 du 18 novembre 2014 relatif au suivi et à l’accompag
 Le livret scolaire unique de l'école au collège et les évaluations à l'entrée en 6 e à partir de l'année scolaire 2017-2018 vont donner aux enseignants la possibilité d'adapter leurs méthodes et leurs outils d'enseignement aux besoins de chaque élève. Pour permettre aux élèves en difficulté de renforcer leurs acquis, des stages de remise à niveau vont se développer.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Plus généralement, toutes les transitions sont désormais mieux accompagnées : entre chaque cycle du collège, entre le collège et les trois voies du lycée et, enfin, entre le lycée et l’enseignement supérieur, en étant attentif aux acquis des élèves, aux méthodes de travail, à la continuité de l’orientation et au repérage des signes précurseurs du « décrochage ».
 
@@ -2868,7 +2782,6 @@ Les différents leviers, déjà évoqués concernant l'évaluation, d'un meilleu
 Une étude conduite par la Direction de l'évaluation, de la prospective et de la performance sur un panel d'élèves entrés en 2007 a montré que les performances des élèves sont inégales selon leur environnement et leur parcours, que le collège ne parvient pas à atténuer les inégalités sociales et que les écarts se renforcent entre la 6 e et la 3e en fonction de l'origine sociale et culturelle. À cet égard, les mesures prises pour renforcer la mixité sociale, comme la création de secteurs multi-collèges et la stabilisation des enseignants exerçant en éducation prioritaire, sont de nature à créer des conditions plus favorables à la réussite des élèves de ces établissements.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 93 -->
 
 ### INDICATEUR 1.8 Scolarisation des élèves du second degré en situation de handicap
 
@@ -2902,7 +2815,6 @@ L'accueil des élèves en situation de handicap est en constante augmentation. L
 Les objectifs d’amélioration de la continuité des parcours des élèves en situation de handicap et d’harmonisation des pratiques de scolarisation entre les premier et second degrés ont conduit à la mise en place d’une nomenclature homogène : « ULIS école », « ULIS collège » et « ULIS lycée ». Dans le second degré, ces dispositifs ont vocation à accompagner les élèves en situation de handicap vers une meilleure insertion professionnelle.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Pour répondre à l’exigence d’une école inclusive, les élèves dont les difficultés scolaires relèvent d’un trouble des apprentissages peuvent bénéficier d’un plan d’accompagnement personnalisé (PAP).
 
@@ -2927,7 +2839,6 @@ Dans ce cadre, le système éducatif français poursuit l’objectif de conduire
 - encourage le continuum de formation entre le lycée et l’enseignement supérieur (Bac-3 / Bac+3), la spécialisation progressive et les passerelles dans l’enseignement supérieur ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 95 -->
 
 - renforce et valorise les filières professionnelles et technologiques, en donnant une priorité d’accès aux bacheliers professionnels en sections de technicien supérieur (STS) et aux bacheliers technologiques en institut universitaire de technologie (IUT) ;
 
@@ -2960,7 +2871,6 @@ C’est dans cet objectif que les relations entre l’école, l’entreprise et 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -3001,7 +2911,6 @@ Source des données : MEN – DEPP, SIES.
 Champ : public, France métropolitaine + DOM, étudiants en première et seconde année de CPGE.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 97 -->
 
 Mode de calcul : il s’agit de la proportion d’étudiants en classes préparatoires et issus de familles appartenant aux PCS défavorisées parmi l'ensemble des étudiants en classes préparatoires. Cette proportion est obtenue en calculant le rapport du nombre d'étudiants de cette catégorie socioprofessionnelle en classes préparatoires sur le nombre d’étudiants en classes préparatoires de ce même champ.
 
@@ -3048,7 +2957,6 @@ Après avoir fortement augmenté au cours des dernières années, les taux de po
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -3077,7 +2985,6 @@ Ces données confortent la politique du ministère, qui s’est fixé deux objec
 Une diminution globale des écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d'emploi est attendue en 2018 et doit être accentuée d'ici 2020. Elle devrait résulter des mesures mises en place et renforcées à la rentrée 2017 pour lutter contre le « décrochage » scolaire et faire en sorte que les élèves sortent du système éducatif avec le diplôme le plus élevé possible :
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 99 -->
 
 - personnalisation du « parcours Avenir », – généralisation des « parcours aménagés de formation initiale » et des alliances éducatives, – transition entre la classe de 3ème et de 2nde, – maintien en formation avec la possibilité de conserver les notes au-dessus de la moyenne en cas d'échec à l'examen, – encouragement de la poursuite d'études dans l’enseignement supérieur, – poursuite du dispositif de retour en formation des jeunes « décrocheurs », – mise en place du certificat de professionnalisation en matière de lutte contre le « décrochage » scolaire, – poursuite du développement des campus des métiers et des qualifications.
 
@@ -3100,7 +3007,6 @@ Les dotations académiques permettent de financer le surcoût de l’éducation 
 Le cadre complexe de l’éducation nationale exige qu’une attention particulièrement rigoureuse soit portée à la pertinence du déploiement des moyens. Le « pourcentage d’heures d’enseignement non assurées (pour indisponibilité des locaux, absence d’enseignants non remplacés)» (indicateur 3.3) et le « pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins » (indicateur 3.4) rendent compte de la mise en œuvre concrète de cette préoccupation dans les établissements du second degré, où l’optimisation du temps scolaire et des structures pédagogiques doit rester une priorité.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 En premier lieu, la question du remplacement des enseignants absents constitue une préoccupation majeure du ministère de l’Éducation nationale, l’enjeu étant la continuité et la qualité du service public. L’indicateur 3.3, qui mesure le « pourcentage d’heures d’enseignement non assurées (pour indisponibilité des locaux, absence d’enseignants non remplacés) », correspond à cette préoccupation.
 
@@ -3133,7 +3039,6 @@ La dotation théorique d’une académie n’est donc pas une donnée uniforme p
 Dans une logique d'équité, la répartition des moyens doit conduire à rapprocher le plus possible les dotations en emplois d'un équilibre théorique. À cet égard, si l'indicateur semble s'être dégradé entre 2015 et 2017, l’écart à l’équilibre des académies « hors équilibre » diminue. En effet, les situations relatives des académies sont désormais comprises dans un intervalle [-2,5 % ; +2,7 %], plus resserré autour de l'équilibre qu'en 2015 [-4,1 % ; +3,2 %]. La cible 2020 à 29 académies bénéficiant d’une dotation équilibrée constitue une prévision de réalisation maximale.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 101 -->
 
 ### INDICATEUR 3.2 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d’ancienneté et plus en EP
 
@@ -3168,7 +3073,6 @@ Les mesures visant à prendre en compte l’engagement des équipes pédagogique
 En conséquence de ces mesures, les prévisions 2018 et la cible 2020 des sous-indicateurs d’écart de taux d’encadrement et de proportion d’enseignants avec 5 ans et plus d’ancienneté dans un collège en éducation prioritaire suivent une trajectoire volontariste.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 3.3 Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés)
 
@@ -3218,7 +3122,6 @@ Les deux prévisions 2018 du « pourcentage d’heures d’enseignement non assu
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 103 -->
 
 Précisions méthodologiques
 
@@ -3239,7 +3142,6 @@ L’évolution constatée témoigne de la volonté des EPLE, dans le cadre de le
 Le principal effort de rationalisation concerne donc les LEGT. Il vise à soutenir le mouvement en faveur de la mutualisation d’options entre établissements (langues vivantes, enseignements d’exploration,…) et de l’optimisation des sections de techniciens supérieurs (STS), qui tirent par ailleurs partie de l’augmentation du taux de poursuite d’études des bacheliers professionnels. La nécessité de poursuivre la tendance à la baisse de cet indicateur doit cependant tenir compte d’un seuil structurel, compte tenu de la nécessité d’assurer la continuité pédagogique des enseignements obligatoires à faibles effectifs, et qui ne peuvent être mutualisés entre EPLE en réseau, par exemple. La prévision actualisée 2017, maintenue à 6,8 %, la prévision 2018 de 6,5 % ainsi que la cible 2020 de 6 %, s’inscrivent dans la tendance orientée à la baisse graduelle.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3267,7 +3169,6 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 105 -->
 
 <!-- tableau id=p105-t256 pages=105 -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -3291,7 +3192,6 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3317,7 +3217,6 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 107 -->
 
 <!-- tableau id=p107-t256 pages=107 -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -3341,7 +3240,6 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p108-t237 pages=108 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3364,7 +3262,6 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 109 -->
 
 ### DÉPENSES FISCALES1
 
@@ -3388,7 +3285,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3428,7 +3324,6 @@ L’État a la charge des dépenses de fonctionnement à caractère directement 
 Dans le cadre de la réforme du collège, de nouveaux programmes d'enseignement sont entrés en vigueur à la rentrée 2016 pour tous les élèves des cycles 3 et 4. À ce titre, l'acquisition des manuels scolaires s'est échelonnée sur deux années, en 2016 et 2017 et a été financée par deux mesures nouvelles.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 111 -->
 
 En 2018, le financement de ces nouveaux manuels est assuré par :
 
@@ -3465,7 +3360,6 @@ Les montants des redevances prévus en 2018 correspondent aux montants versés e
 Par ailleurs, les deux accords couvrant la période 2009-2011 signés le 4 décembre 2009 avec d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et d’autre part, avec la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles, sont reconduits par tacite reconduction pour 2018-2020. Conformément à ces accords, les droits versés à ces deux sociétés sont indexés sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p112-t143 pages=112 -->
 - **Titre** : Le montant de ces contributions au titre du programme 141 pour 2018 est de 606 931 € et se répartit de la façon suivante :
@@ -3517,7 +3411,6 @@ La dépense prévue à ce titre pour 2018 s’élève à 20 000 000 € en augme
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 113 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3552,7 +3445,6 @@ Ces mesures correspondent à des ajustements techniques des plafonds d’emplois
 16 emplois (-16 ETPT) de personnels administratifs sont transférés vers le programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques et des ressources humaines » au titre de la mise en place de la DRH de l’État .
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3596,7 +3488,6 @@ Les sorties dans ce programme sont majoritairement constituées par les départs
 Depuis 2014, la réforme de la formation initiale des enseignants a rétabli une année de formation préalable à la prise de fonction dans les écoles supérieures du professorat et de l’éducation (ESPE) ; les enseignants sont donc désormais recrutés sur des emplois relevant de la catégorie « enseignants stagiaires» et ont le statut de fonctionnaires stagiaires. Le temps de service de ces stagiaires est partagé entre formation à l’ESPE et enseignement en classe, qui correspond à 50 % des obligations de service du corps d’appartenance.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 115 -->
 
 Le nombre de recrutements d’enseignants stagiaires prévu à la rentrée scolaire 2018 est de 10 655 ETP (y compris les psychologues de l’éducation nationale stagiaires), correspondant au nombre de postes offerts prévu à la session de concours 2018. Les entrées (10 895 ETP) figurant dans la catégorie « enseignants du second degré » correspondent à la prise de fonction des fonctionnaires stagiaires qui ont achevé leur année de formation dans les (ESPE) au 31 août 2018 et à un flux de recrutement de non titulaires.
 
@@ -3645,7 +3536,6 @@ Compte tenu de l’évolution des postes ouverts aux concours de recrutement des
 La rubrique « Services régionaux » regroupe les effectifs des services déconcentrés. Par convention, les enseignants du second degré affectés dans des établissements scolaires - qui ne font pas partie des opérateurs de l'État -, sont comptabilisés parmi les effectifs affectés en services déconcentrés. Dans la rubrique « Autres » figurent les enseignants en réadaptation au Centre national d'enseignement à distance (CNED) rémunérés par les rectorats.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p116-t162 pages=116 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -3699,7 +3589,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 32 609,8 M�
 - les mesures catégorielles : + 212,9 M€ dont 192,0 M€ au titre de la mise en œuvre du protocole « Parcours professionnel, carrières et rémunérations » (PPCR) et +8,6 M€ au titre de la revalorisation de l'indemnité en REP+ ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 117 -->
 
 - l'extension en année pleine de l’augmentation de la valeur du point fonction publique en 2017 : +15,5 M€ ;
 
@@ -3726,7 +3615,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 32 609,8 M�
 - le montant de la cotisation au régime de sécurité sociale (titulaires, stagiaires et non titulaires) s’élève à 1 585,1 M€ ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,25 %) est de 788,0 M€ ;
 
@@ -3782,7 +3670,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond
 La ligne « Autres variations de dépenses de personnel» correspond notamment  à l’économie générée à partir de 2018 par la réintroduction du dispositif du jour de carence dans la fonction publique (-34,3 M€). Cette ligne intègre également +2,8 M€ au titre du coût, pour 2018, du dispositif des trois jours de formation continue à destination de tous les enseignants ainsi qu’une économie générée en 2017 par la suppression progressive de l’IECSG en application du décret n° 2015-492 du 29 avril 2015 (-1,89 M€).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 119 -->
 
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2018 est celle d’un GVT solde s’élevant à 118,7 M€ (hors CAS pensions), correspondant à 0,5 % de la masse salariale du programme, « hors CAS pensions ». Le GVT positif (315,9 M€ hors CAS) est compensé pour partie par le GVT négatif d'un montant de -197,3 M€ hors CAS.
 
@@ -3824,7 +3711,6 @@ Les coûts globaux sont calculés, à partir des plafonds d'emplois de chaque ca
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Une enveloppe de 118,1 M€ en 2018 est prévue pour l'ensemble des mesures de revalorisation du programme 141. Elle permettra de financer, d’une part, l’extension en année pleine des mesures mises en œuvre à compter de la rentrée 2017 à l'issue des discussions sur les métiers de l’enseignement et de l’éducation ouvertes en juillet 2013 et, d’autre part, la mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations ».
 
@@ -3835,7 +3721,6 @@ Au cours des trois prochaines années scolaires (années scolaires 2018-2019, 20
 Les mesures présentées seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 121 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3871,7 +3756,6 @@ Totaux 135 031 200 1 214 988
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion. Cela se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3903,7 +3787,6 @@ La liaison entre l'école et le collège, et entre les cycles au collège s'appu
 Des évaluations sont effectuées à l’entrée en 6e  pour aider les enseignants à adapter leur enseignement aux besoins de chacun et à mesurer les progrès de chaque élève.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 123 -->
 
 L’ouverture sur l’Europe et sur le monde est proposée aux collégiens.
 
@@ -3938,7 +3821,6 @@ Des dispositifs spécifiques contribuent à réduire les inégalités.
 L’article L. 311-3-1 du code de l’éducation issu de la loi n° 2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école prévoit qu’un programme personnalisé de réussite éducative (PPRE) peut être mis en place à tout moment de la scolarité obligatoire pour les élèves qui risquent de ne pas maîtriser les connaissances et les compétences indispensables à la fin d'un cycle. Il s’agit d’actions spécifiques d’aide intensive et de courte durée qui, au collège, se concentrent prioritairement sur le français, les mathématiques et la LV1, autour d’objectifs d’apprentissage prioritaires. Dans ce cadre, les « PPRE passerelles » et les « stages de réussite », destinés à consolider les connaissances en mathématiques et en français, facilitent l’entrée au collège des élèves aux acquis les plus fragiles dans une logique de continuité entre premier et second degrés. Le dispositif « Devoirs faits » est entré en vigueur à la rentrée 2017 au collège. Des études dirigées sont proposées gratuitement à tous les élèves volontaires pour faire leurs devoirs au collège après la classe. Le déploiement progressif de ce dispositif mobilise des professeurs, des assistants d’éducation, des volontaires du service civique et des intervenants du secteur associatif de l’éducation.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les classes de troisième préparatoires à l’enseignement professionnel permettent la découverte de différents champs professionnels afin d'accompagner les élèves dans la construction de leur projet de formation et d’orientation, notamment dans le cadre de périodes de stage en milieu professionnel.
 
@@ -3988,7 +3870,6 @@ Enfin, pour renforcer la mixité sociale et territoriale, des secteurs multi-col
 Frais de déplacement (personnels enseignants) : 7 756 000 € Cf. coûts synthétiques transversaux.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 125 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -4024,7 +3905,6 @@ Le lycée d’enseignement général et technologique est organisé autour de de
 La classe de seconde générale et technologique (cycle de détermination) est organisée autour d’enseignements communs à tous les élèves (80 % de l’horaire global) et de deux enseignements d’exploration. C’est à l’issue de la classe de seconde que les élèves choisissent leur série.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le cycle terminal comprend trois séries générales et sept séries technologiques. Il se déroule sur deux ans et correspond aux classes de première et terminale des séries de la voie générale et de la voie technologique. La spécialisation des enseignements est progressive de la première à la terminale. Le cycle terminal s’achève par l’obtention du baccalauréat, sanction des études secondaires et premier grade de l’enseignement supérieur.
 
@@ -4067,7 +3947,6 @@ Une enveloppe horaire globale est laissée à la libre disposition des établiss
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 127 -->
 
 <!-- tableau id=p127-t156 pages=127 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4093,7 +3972,6 @@ Dans le cadre de la politique européenne de diversification linguistique qui pr
 Cf. coûts synthétiques transversaux. Polynésie Française : 1 112 392 € Cf. coûts synthétiques transversaux.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 03 13,5 %
 
@@ -4127,7 +4005,6 @@ Dans ce cadre, 500 nouvelles formations sont  créées à la rentrée 2017 sur l
 Pour que les élèves puissent trouver des stages de qualité, des « pôles de stages » se développent depuis la rentrée 2015. Ces pôles, qui font l'objet d'une coordination académique et qui sont constitués d’agents de l’éducation nationale et de volontaires du service civique, sont chargés d'identifier un vivier d'entreprises au sein d’un bassin d’emploi ou d’une filière professionnelle, mobilisables pour les périodes de formation en milieu professionnel des élèves.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 129 -->
 
 Enfin, l'insertion des jeunes sortants de la voie professionnelle est favorisée en leur permettant de compléter un premier diplôme par une seconde formation de spécialisation ou sur un métier connexe. Les élèves de l’enseignement professionnel bénéficient d’un accompagnement qui favorise leur maintien en formation et leur réussite.
 
@@ -4169,7 +4046,6 @@ Lorsque les élèves ont effectué une partie de leur période de formation dans
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p130-t156 pages=130 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4214,7 +4090,6 @@ L’apprentissage vise à faire acquérir à des jeunes de 15 à 25 ans une qual
 Le jeune en apprentissage suit une formation en CFA d'au moins 400 heures par an (800 heures pour le CAP en deux ans et 1 850 heures pour le baccalauréat professionnel en 3 ans).
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 131 -->
 
 Les jeunes qui ont suivi une formation en apprentissage s’insèrent plus rapidement dans l’emploi que les sortants de lycée, à niveau de formation comparable. Par ailleurs, lorsqu’ils travaillent, ces jeunes ont plus fréquemment un emploi à durée indéterminée que les jeunes sortant de lycée.
 
@@ -4235,7 +4110,6 @@ La possibilité d’offrir des parcours de formation mixtes, combinant statut sc
 Les établissements peuvent également développer la mixité des publics en regroupant des jeunes de statuts différents (élèves, apprentis, stagiaires de la formation professionnelle) dans une même formation. Enfin, la réorganisation de l’offre de formation dans les académies autour des lycées des métiers et des campus des métiers et des qualifications, en favorisant la mixité des parcours et les changements de statut tout au long de la formation, de l’enseignement secondaire à l’enseignement supérieur, est également un facteur qui contribuera au développement de l’apprentissage en EPLE.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Nombre de jeunes suivant une formation dans un centre de formation d’apprentis (CFA, multi-formations), dans une section d’apprentissage (SA, limitée à une seule formation) ou dans une unité de formation par apprentissage (UFA), au 31 décembre 2015 :
 
@@ -4278,7 +4152,6 @@ DEPENSES D’INTERVENTION Apprentissage en EPLE : 770 443 € Ces crédits parti
 L’apprentissage étant décentralisé, l’État n’intervient plus, depuis le 1er janvier 2015, qu’auprès du seul CFA des compagnons du devoir afin de répondre à des besoins que les structures régionales ne sont pas en mesure de satisfaire : formations à faibles effectifs, dispersion des apprentis sur tout le territoire, formations très spécifiques.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 133 -->
 
 ACTION N° 05 6,5 %
 
@@ -4302,7 +4175,6 @@ La lutte contre les inégalités économiques et sociales suppose de démocratis
 La loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche a introduit une nouvelle mesure relative à l’entrée dans l’enseignement supérieur. Sur la base de leurs résultats au baccalauréat, les 10 % de meilleurs élèves de chaque filière de chaque lycée peuvent se voir proposer des places en filières sélectives publiques en 2017 (décret n° 217-788 du 5 mai 2017). Cette mesure donne une deuxième chance à des jeunes qui n’ont pas été retenus précédemment dans une filière sélective.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Effectifs d’étudiants en cursus post-baccalauréat dans les lycées publics
 
@@ -4350,7 +4222,6 @@ ACTION N° 06 3,7 %
 Le droit à l'éducation pour tous les enfants est un droit fondamental consacré par la loi du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. La notion de scolarisation des élèves à « besoins éducatifs particuliers » recouvre les élèves en situation de handicap, malades, en grande difficulté d'apprentissage ou d'adaptation, les élèves intellectuellement précoces, en situation familiale ou sociale difficile, nouvellement arrivés en France, les enfants du voyage, les mineurs en milieu carcéral.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 135 -->
 
 Leur prise en charge par l'institution scolaire nécessite d’adapter l'offre éducative à la diversité de ces élèves et d’individualiser leur parcours scolaire.
 
@@ -4373,7 +4244,6 @@ La mise en réseau d'établissements permet d’améliorer et de diversifier l'o
 Ces dispositifs s’adressent plus particulièrement aux élèves du second degré encore sous obligation scolaire mais rejetant l’institution scolaire et les apprentissages, et qui ont déjà bénéficié de toutes les mesures d’aide et de soutien existant au collège. Ces élèves ne relèvent pas de l’enseignement adapté ou spécialisé, ni des mesures prévues pour l’accueil des élèves non francophones nouvellement arrivés en France, mais sont en risque de marginalisation scolaire.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Ces dispositifs permettent un accueil temporaire adapté et ont pour objectif de favoriser la rescolarisation et la resocialisation de ces élèves. Ils visent à favoriser l’acquisition du socle commun de connaissances, de compétences et de culture mais se différencient par les partenariats sur lesquels ils reposent, notamment avec le ministère chargé de la justice et les collectivités territoriales, ainsi que par la durée du séjour. L’école est un droit pour tous les enfants résidant sur le territoire national quels que soient leur nationalité, leur statut migratoire ou leur parcours antérieur:
 
@@ -4402,7 +4272,6 @@ CLA : classe d’accueil CLA-NSA : classe d’accueil spécifique pour élèves 
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a favorisé le développement rapide de la scolarisation en milieu ordinaire des enfants et des adolescents en situation de handicap.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 137 -->
 
 L’article L.111-1 du code de l’éducation précise que le service public de l’éducation doit veiller à l’inclusion scolaire de tous les enfants, sans aucune distinction. Il consacre ainsi une approche nouvelle : quels que soient les besoins particuliers de l’élève, c’est à l’école de s’assurer que l’environnement est adapté à sa scolarité.
 
@@ -4429,7 +4298,6 @@ La mission des enseignants référents de scolarisation est de s’assurer de l�
 L’arrêté du 27 août 2013 fixant le cadre national des formations dispensées au sein des masters « métiers de l’enseignement, de l’éducation et de la formation » (MEEF) précise dans son article 2 que « la formation aux métiers du professorat et de l’éducation vise l’acquisition des compétences nécessaires à leur exercice. Elle comprend un tronc commun de formation proposé à tous les étudiants se destinant aux métiers de l’enseignement, de l’éducation et de la formation, portant notamment sur les domaines suivants : gestes professionnels liés aux situations d’apprentissage, dont la conduite de classe et la prévention des violences scolaires, la prise en compte de la diversité des publics et en particulier des élèves en situation de handicap, les méthodes de différenciation pédagogique et de soutien aux élèves en difficulté. » Afin d’harmoniser la formation professionnelle des enseignants spécialisés (certificat d’aptitude professionnelle pour les aides spécialisées, les enseignements adaptés et la scolarisation des élèves en situation de handicap (CAPA-SH) et du certificat complémentaire pour les enseignements adaptés et la scolarisation des élèves en situation de handicap (2CA-SH), la certification professionnelle conduit maintenant au certificat d’aptitude professionnelle aux pratiques de l’éducation inclusive (CAPPEI) régi par le décret du 10 février 2017 relatif à la certification d’aptitude professionnelle aux pratiques de l’éducation inclusive et à la formation professionnelle spécialisée.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Pour les élèves malades ou en situation de handicap éloignés de l’école, la continuité du cursus scolaire est assurée par un enseignement à domicile ou dans un établissement sanitaire ou médico-éducatif.
 
@@ -4464,14 +4332,12 @@ ACTION N° 07 0,2 %
 Le taux de chômage des non diplômés est trois fois supérieur à celui des diplômés d’études supérieures. Le diplôme constitue donc un atout majeur pour accéder à l’emploi. En février 2016, sept mois après la fin d’études professionnelles en lycée, le taux d’emploi des diplômés atteint 65 %, soit en moyenne 20 points de plus que les sortants sans diplôme.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 139 -->
 
 C’est pourquoi l’enseignement secondaire public a vocation à offrir à tous les jeunes, avant leur sortie du système éducatif, l’accès au diplôme et à une certification professionnelle destinée à faciliter leur insertion professionnelle. Pour répondre à cet objectif et parvenir à lutter efficacement contre le décrochage scolaire, il faut agir dans deux directions : en amont dans le domaine de la prévention afin d’éviter les sorties prématurées et encourager la « persévérance scolaire » et en sortie de système éducatif pour donner la possibilité à ceux qui ont quitté l’école de réintégrer un parcours de formation. L’article L.122-2 du code de l’éducation prévoit à ce titre un droit au retour vers l’école pour les jeunes « décrochés » ainsi qu’un complément de formation pour les jeunes qui, à l’issue de la scolarité obligatoire, n’ont pas obtenu de diplôme ni un niveau suffisant de qualification.
 
 La lutte contre le « décrochage » scolaire prévient les sorties du système scolaire sans qualification. Les premiers signes de « décrochage » doivent être décelés le plus tôt possible par les enseignants. Au sein des établissements, des applications informatiques, telles que le module « SIECLE - décrochage scolaire », contribuent au bon suivi des élèves. Le repérage des jeunes en risque de « décrochage » scolaire repose ainsi sur la vigilance des équipes éducatives des établissements scolaires et sur une intervention coordonnée de l'ensemble des acteurs du dispositif. Les alliances éducatives, qui développent les regards croisés au sein des équipes pluri professionnelles des établissements, ont été expérimentées durant l’année 2015-2016 et ont été généralisées à toutes les académies. Pour favoriser le maintien en formation, des « parcours aménagés de formation initiale » sont proposés à des jeunes de plus de 15 ans en risque de « décrochage » et scolarisés dans un établissement du second degré. La possibilité est ainsi donnée aux jeunes, repérés comme en risque ou en situation de décrochage, de prendre du recul en sortant temporairement du milieu scolaire et/ou de l'établissement. Les « parcours aménagés de formation initiale » ont été généralisés après une expérimentation durant l’année 2015-2016. La transition entre la classe de 3e et de seconde, un soutien et un approfondissement des apprentissages dans le cadre de l'accompagnement personnalisé au lycée, peuvent prévenir des décrochages avant l'obtention du diplôme. Enfin, le maintien en formation avec la possibilité de conserver les notes au-dessus de la moyenne, un parcours et un accompagnement adapté à la situation de chacun sont proposés aux élèves qui échouent à l'examen (baccalauréat, BT, BTS, ou CAP). La mission de lutte contre le décrochage scolaire (MLDS) participe à la prévention des ruptures de formation en anticipant sur les signes et les causes précurseurs du « décrochage » en lien avec les « référents décrochage scolaire » des établissements et les « groupes de prévention du décrochage scolaire », en développant une activité de conseil et d’expertise en ingénierie de formation auprès des équipes éducatives, dans les réseaux « Formation Qualification Emploi » (FOQUALE) et dans les « plates-formes de suivi et d’appui aux décrocheurs » (PSAD). Les personnels de la MLDS assurent la mise en œuvre d’actions d’information, de remobilisation et de préparation à l’examen déployées dans des établissements scolaires. Les missions et les compétences des personnels impliqués dans la lutte contre le « décrochage » scolaire ont été redéfinies notamment dans le cadre d’un nouveau référentiel national d’activités et de compétences. Depuis la rentrée 2017, un certificat de professionnalisation en matière de lutte contre le « décrochage » scolaire atteste la qualification des personnels appelés à participer aux missions mises en place dans les services académiques et départementaux, dans les établissements scolaires pour prévenir le « décrochage » scolaire et accompagner les jeunes qui bénéficient du droit au retour en formation initiale. Le retour en formation des jeunes « décrocheurs » est facilité par une action coordonnée des acteurs de terrain. L'article L. 122-2 du code de l'éducation prévoit un droit au retour en formation proposé aux jeunes de 16 à 25 ans qui ont quitté le système scolaire sans diplôme ou avec un baccalauréat général ne leur permettant pas de faire valoir une qualification professionnelle reconnue.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Ce dispositif de remédiation s’appuie sur :
 
@@ -4505,7 +4371,6 @@ DEPENSES D’INTERVENTION Mission de lutte contre le décrochage scolaire (MLDS)
 Une convention, renouvelée pour trois ans à compter du 1er mars 2014, formalisait le partenariat entre le ministère de l’éducation nationale et l’association « Ingénieurs pour l’école ». Étant arrivée à échéance, cette convention est en cours de renouvellement. Le montant prévu pour 2018 correspond au montant versé en 2017.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 141 -->
 
 Ce dispositif consiste à détacher de leur entreprise une cinquantaine d’ingénieurs et de cadres dans des établissements scolaires, à titre temporaire, afin qu'ils puissent mettre leur expérience professionnelle au service du système éducatif. L'objectif est de favoriser le rapprochement de l'école et de l'entreprise, de contribuer au renforcement des enseignements technologiques et professionnels et d'accroître les chances d'accès des jeunes à l'emploi. Parmi les entreprises qui contribuent à ce dispositif figurent Air-France, EDF, EADS, Orange, France Télévision, Schneider, Safran, Total.
 
@@ -4529,7 +4394,6 @@ L’orientation est une des grandes priorités du ministère chargé de l’édu
 Sur le terrain, la multiplicité des opérateurs et des procédures a nécessité la mise en place, au 1 er janvier 2015, d’un service public régional d’orientation (SPRO) assuré par l’État et les régions pour animer, organiser et coordonner les actions d’orientation des organismes du territoire (centre d’information et d’orientation, Onisep, missions locales, agences de Pôle Emploi, réseau information jeunesse, organismes collecteurs des fonds de la formation professionnelle…). L’objectif du dispositif d’information et d’orientation vise à ce que chaque élève suive un parcours choisi et qu’aucun élève ne se trouve sans solution à l’issue des procédures d’affectation. Depuis juin 2017, le livret scolaire unique dématérialisé, du CP à la 3e, qui contient les bilans périodiques, les bilans de fin de cycle, les attestations officielles et le certificat du niveau de maîtrise des compétences numériques délivré aux élèves de fin de cycle 4, permet de mieux affecter les élèves en lycée en s'appuyant sur des critères d'affectation plus équitables. Depuis 2016, les vœux des élèves émis sur APB sont désormais plus accessibles aux enseignants, afin de les informer automatiquement des situations susceptibles d’être problématiques : absence de vœux, vœux non cohérents avec le potentiel du jeune, etc. Différents types d’accompagnement et de découverte du monde professionnel sont par ailleurs organisés tout au long de la scolarité du second degré, pour tous mais aussi de manière individualisée, dans le cadre du « parcours Avenir ». Le «parcours Avenir» propose à tous les élèves du second degré de l’enseignement public un accompagnement à la construction d’un projet d’orientation. Le « parcours Avenir » est mis en œuvre depuis la rentrée scolaire 2015 pour tous les élèves de la classe de 6e à la classe de terminale en y permettant la continuité Bac-3/Bac+3.  Ce parcours s’appuie sur un ancrage disciplinaire et sur un rapprochement plus étroit avec le monde économique.  Il s’attache à doter chaque élève d’une compétence à s’orienter et à développer chez lui un esprit d’initiative afin qu’il choisisse en toute connaissance de cause son parcours de formation, de réussite scolaire et d’insertion professionnelle. Ce parcours, individualisé est adapté aux profils et aux aspirations des élèves. Il permet aux élèves de découvrir la diversité des métiers, notamment les métiers de demain, en valorisant toutes les filières y compris les formations professionnelles par la voie scolaire ou l'apprentissage. Les activités de découverte des formations et du monde professionnel sont reliées les unes aux autres dans le cadre d'un projet éducatif intégré au projet d'établissement. Un guide à destination des chefs d’établissement pour la mise en œuvre du « parcours Avenir » a été réalisé et mis en ligne sur le site éduscol. Sur ce site sont diffusées des ressources actualisées pour les équipes éducatives et les acteurs d’encadrement. Dans le cadre du plan national de formation, deux séminaires ont été organisés (fin 2015 et début 2017) pour valoriser les actions entreprises et permettre aux acteurs concernés d’échanger sur les modalités  les plus efficaces pour une pleine mise en œuvre du « parcours Avenir ». Au lycée, l’accompagnement des élèves porte tout particulièrement sur la construction de leur parcours de formation post-baccalauréat. Toutes les mesures facilitant la transition vers le lycée et l'enseignement supérieur sont encouragées. Elles trouvent leur place dans des actions conduites en faveur d'un continuum bac -3/bac +3. Dans le cadre du «parcours Avenir», un temps est dédié à l’accompagnement personnalisé au lycée dès l’année de première (générale, technologique et professionnelle) grâce à un entretien personnalisé avec le professeur principal, et en terminale, après la préinscription des élèves dans l’enseignement supérieur. En seconde ou en première, les réorientations sont facilitées en proposant des stages passerelles aux élèves volontaires pour permettre des réorientations plus faciles d'une série à l'autre, voire d'une voie à l'autre, en cours ou en fin d'année. Afin d'envisager l'orientation de façon sereine et positive, les échanges avec les parents sont organisés au sein des établissements dans les « espaces parents ». Des dispositifs particuliers pour les élèves les plus fragiles. La troisième préparatoire aux formations professionnelles («prépa-pro») est proposée aux élèves qui manifestent dès la classe de quatrième des besoins spécifiques qui les amèneraient à poursuivre dans une filière professionnelle à l’issue de leur scolarité au collège. Elle permet de créer, chez des élèves scolairement fragiles, une dynamique nouvelle en s’appuyant sur des méthodes pédagogiques différentes, en globalisant une partie des horaires et en renforçant les activités relatives à la découverte des métiers et des formations. Par ailleurs, le «dispositif d’initiation aux métiers en alternance» permet à des élèves volontaires de plus de 15 ans, qui ont un projet d’entrée en apprentissage, de découvrir des métiers par une formation en alternance d’un an maximum, sous statut scolaire. L’expérimentation du choix de la voie d’orientation donné à la famille en fin de troisième est reconduite et prolongée. L’expérimentation du choix d’orientation donné à la famille a été mise en place en 2013. Elle consiste à donner le choix de la voie d’orientation aux élèves et à leur famille à l’issue de la classe de troisième afin de les responsabiliser et  de rendre les familles et élèves acteurs de leur orientation. Elle concernait 107 établissements scolaires répartis sur 13 académies. En 2015, elle a été étendue à 445 établissements dans 21 académies. À la rentrée 2016, elle a été reconduite dans ces mêmes académies pour deux nouvelles années scolaires et concerne 556 établissements. Les « cordées de la réussite » et les parcours d’excellence pour les élèves de REP+ de la troisième à la terminale renforcent l’égalité des opportunités de réussite. Dans le cadre du continuum Bac-3/ bac+3, les «cordées de la réussite» visent à accroître l’ambition scolaire des jeunes collégiens et lycéens issus des milieux sociaux modestes et à lever les obstacles psychologiques, sociaux et culturels qui peuvent freiner leur accès aux formations de l’enseignement supérieur, notamment aux filières d’excellence. Avec plus de 375 cordées, ce dispositif bénéficie à près de 80 000 élèves en flux annuel dans 1 600 établissements du second degré, permet à 38 % des bacheliers de s'engager dans des études longues dans le supérieur, à 35 % des élèves d’entamer des études en BTS et à 19 % d’entrer en CPGE. Le parcours d’excellence a été mis en place à la rentrée 2016 pour les élèves volontaires des 352 collèges de REP+ de la troisième à la terminale. Ce dispositif de lutte contre les déterminismes économiques et sociaux s’appuie sur des partenariats avec des universités, des grandes écoles et le monde de l’entreprise, pour informer les élèves issus de milieux modestes sur des univers dont ils n’avaient pas ou peu connaissance. Les parcours d’excellence s’inscrivent dans les projets d’établissement et s’appuient sur le référentiel de l’éducation prioritaire. Ils ont vocation à compléter les « cordées de la réussite » pour créer un cycle d’accompagnement vers le post-baccalauréat et lutter contre l’autocensure dans l’orientation en valorisant le mérite. Depuis la rentrée 2017, un système de tutorat par des étudiants permet un suivi individualisé des élèves de REP+ qui bénéficient du parcours d'excellence. Ce dispositif est par ailleurs étendu aux élèves des établissements en REP. Son financement est prévu sur les crédits pédagogiques des actions 01 et 02 du présent programme.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 143 -->
 
 <!-- tableau id=p143-t280 pages=143 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4557,7 +4421,6 @@ ACTION N° 09 0,4 %
 La loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale prévoit notamment que la région est chargée de la formation professionnelle des adultes à la recherche d'un emploi ou d'une nouvelle orientation professionnelle. Dans ce cadre, les régions élaborent, avec les représentants régionaux de l’État, un contrat de plan régional de développement des formations et de l’orientation professionnelle (CPRDFOP) pour définir les objectifs communs des différents acteurs régionaux. La loi n°2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels facilite l'accès à cette modalité de certification : abaissement de la durée d'expérience exigée à un an, possibilité de prendre en compte dans cette durée des périodes de formation en milieu professionnel et, grâce aux blocs de compétences, d'accéder de façon progressive à la certification, et conservation sans limitation de durée des unités acquises. Le ministère de l’éducation nationale pilote et anime le réseau de la formation continue des adultes pour contribuer au développement de la formation professionnelle continue sur l’ensemble du territoire. Les dispositifs académiques de validation des acquis (DAVA) contribuent à la mise en place de partenariats avec le monde économique. Ils ont pour mission d’informer et de conseiller les candidats à la validation des acquis et de l’expérience (VAE), de recevoir et de traiter toutes leurs demandes. Pour augmenter les chances de réussite, les DAVA proposent également aux candidats de les accompagner tout au long de leur parcours de VAE.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les groupements d’établissements (Greta) organisent des formations pour adultes. Les Greta, qui rassemblent des collèges, lycées et lycées professionnels, sont chargés d’une mission de service public de formation continue d’adultes. Ils accueillent chaque année plus d’un demi-million de stagiaires, salariés, demandeurs d’emploi et personnes à titre individuel. Il est possible d’y préparer un diplôme du CAP au BTS, ou un simple module de formation. L’action des Greta s’inscrit dans le cadre d’orientations et de plans académiques de développement élaborés et animés par les délégués académiques en charge de la formation continue (30 DAFCO ou DAFPIC). Les Greta s’appuient sur les ressources en équipement et en personnel des établissements supports qui mutualisent leurs moyens pour accueillir et orienter le public salarié ou demandeur d’emploi, l’accompagner à définir un projet et un parcours de qualification, et pour mettre en place une offre de formation adaptée à l’économie locale. Les formations proposées sont collectives ou individualisées, conçues sur mesure et de durées variables en fonction des objectifs poursuivis. Elles peuvent se dérouler en alternance avec des périodes de travail en entreprise. Le réseau des Greta est engagé dans le dispositif « cléA » qui vise l'acquisition d'un « socle de connaissances et de compétences professionnelles » et dans le développement d'une offre de formation appuyée sur les blocs de compétences, pour favoriser l'accès progressif à la certification, en lien avec le déploiement du compte personnel de formation. Le décret n°2017-239 du 24 février 2017 a créé le label qualité « Eduform ». L’obtention du label garantit la conformité de l’ensemble des prestations de formation continue et d'évaluation certificative des adultes au référentiel de bonnes pratiques élaboré avec le concours de l’AFNOR : le référentiel BP X50-762. Le label qualité « Eduform » se substitue aux anciens labels qualité GretaPlus et VAE+ et est attribué pour une période de trois ans par décision du ministre chargé de l'éducation nationale sur proposition d'une commission nationale de labellisation.
 
@@ -4579,7 +4442,6 @@ DEPENSES D’INTERVENTION Validation des acquis de l’expérience : 1 865 393 �
 Les établissements participant à la formation tout au long de la vie, fédèrent leurs ressources humaines et matérielles pour organiser des actions de formation continue en direction des adultes. Il est précisé que, pour l’essentiel, ils génèrent leurs propres ressources par la vente de prestations de formation. En outre, il est prévu de financer les trois centres nationaux de ressources, chargés de collecter et de diffuser des données qualitatives et quantitatives sur la formation des adultes.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 145 -->
 
 ACTION N° 10 2,1 %
 
@@ -4603,7 +4465,6 @@ La formation aux métiers de l’enseignement, de l’éducation et de la format
 La formation professionnelle continue des personnels enseignants et d'éducation représente un élément déterminant de la performance du système éducatif.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Elle est également une réponse aux questions et aux situations d'enseignement que connaissent les professeurs dans l'exercice quotidien de leur pratique professionnelle. La formation continue vise à permettre la mise en œuvre des pratiques pédagogiques et éducatives les plus propices à la réussite des élèves. Elle répond aux objectifs d'adaptation immédiate des personnels à leurs fonctions, d'adaptation aux évolutions prévisibles de leur métier et d’acquisition ou de renforcement des compétences professionnelles. Cet effort de formation s’effectue à double niveau :
 
@@ -4632,7 +4493,6 @@ Les crédits de cette action, soit 36 800 000 €, (hors rémunération des inte
 ·à l’organisation de la formation des personnels enseignants, d’éducation et d’orientation (y compris les frais de déplacement liés à ces formations), ·à la mise en œuvre du plan de formation continue et d’accompagnement lié aux nouveaux cadres d’enseignement et d’organisation pédagogique,
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 147 -->
 
 ·à la reconduction du plan de formation continue et d’accompagnement pour l’éducation prioritaire, ·le cas échéant, à la prise en charge de frais de déplacement des enseignants stagiaires. L’offre de formation proposée aux personnels enseignants, d’éducation et d’orientation est organisée principalement autour de trois dispositifs :
 
@@ -4660,7 +4520,6 @@ La question du remplacement des enseignants constitue une préoccupation majeure
 - outre les moyens dédiés habituellement au remplacement des plus longues absences (TZR, CDD), le chef d’établissement est chargé de pourvoir au remplacement de courte durée du professeur absent (moins de 15 jours) par un enseignant de l’établissement dans la même discipline ou dans une discipline connexe, rémunéré en heures supplémentaires effectives (HSE). Dans les collèges et les lycées, qui ont la responsabilité d'assurer les remplacements des absences de courte durée (moins de quinze jours), des protocoles sont élaborés dès le début de l'année scolaire. Ils exposent la manière dont la communauté scolaire compte limiter et prendre en charge les absences de courte durée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les moyens correspondants sont inclus dans les dotations académiques. L’indemnité de sujétion spéciale de remplacement (ISSR) est attribuée aux personnels titulaires sur zone de remplacement. Aux termes de la circulaire n° 2017-050 du 15 mars 2017 sur l'amélioration du dispositif de remplacement, le référent académique remplacement désigné par le recteur est l'interlocuteur privilégié des chefs d'établissement. Les situations d'urgence lui sont signalées. Il s’agit de prévenir et mieux anticiper les absences des enseignants, mieux organiser leur remplacement et mieux informer les élèves et leur famille.
 
@@ -4704,7 +4563,6 @@ Les inspecteurs veillent à la mise en œuvre de la politique éducative dans le
 Ils évaluent le travail des personnels enseignants d’éducation et d’orientation des établissements du second degré et concourent à l’évaluation de l'enseignement des disciplines, des unités d’enseignement, des procédures et des résultats de la politique éducative. Ils inspectent et conseillent les personnels enseignants, d’éducation et d'orientation et s'assurent du respect des objectifs et des programmes nationaux de formation, dans le cadre des cycles d’enseignement. Ils participent à l'animation pédagogique dans les formations initiales, continues et par alternance des personnels de l'éducation nationale, en lien avec l'université.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 149 -->
 
 Par ailleurs, ils peuvent se voir confier des missions particulières ou d’expertise, par le recteur d’académie, pour une durée déterminée, dans le cadre départemental ou académique. Ils peuvent être amenés à conseiller les chefs d’établissement à la demande du recteur. Les IEN chargés de l’information et de l’orientation (IEN-IO) exercent principalement leur fonction sous l’autorité du directeur académique des services de l’éducation nationale (DA-SEN). Les IEN de l’enseignement technique et de l’enseignement général (IEN ET-EG) exercent leur fonction dans le cadre d’une académie sous l’autorité du recteur. Les IA-IPR travaillent en relation fonctionnelle avec l'inspection générale de l'Éducation nationale, ainsi qu'avec l'inspection générale de l'administration de l'Éducation nationale et de la recherche.
 
@@ -4747,7 +4605,6 @@ ACTION N° 13 0,3 %
 Cette action concerne notamment les personnels mis à disposition ou les personnels enseignants titulaires qui, principalement pour des raisons de santé, peuvent solliciter une affectation sur poste adapté. Ils quittent alors leurs fonctions premières pour exercer temporairement ou définitivement de nouvelles activités au sein du système scolaire ou auprès d’organismes avec lesquels l’institution a conclu un partenariat. En fonction de l’état de santé des personnels et de leur projet professionnel, une affectation d’une durée limitée peut leur être proposée sur un poste adapté de courte durée (PACD) ou sur un poste adapté de longue durée (PALD). Dans les deux cas, la décision relève de la compétence du directeur académique des services de l’éducation nationale.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - Poste adapté de courte durée : affectation prononcée pour une durée d’1 an renouvelable dans la limite maximale de 3 ans, pour exercer des fonctions dans un service ou un établissement relevant de l'éducation nationale ou de l'enseignement supérieur. À l’issue de la période d’affectation sur poste adapté de courte durée, plusieurs possibilités sont envisageables, selon les cas :
 
@@ -4770,7 +4627,6 @@ Les décharges d’activité et les autorisations spéciales d’absence pour l�
 Ces partenariats reposent sur des personnels sollicités pour exercer des fonctions diverses au sein du système éducatif et en relation directe avec l’enseignement ou des fonctions liées à l’enseignement auprès d’organismes avec lesquels l’institution entretient des relations. Les personnels exercent ces fonctions en administration centrale, en service déconcentré, en établissement public ou sont mis à disposition d’organismes divers (associations périscolaires, musées, mutuelle générale de l’éducation nationale,…).
 
 <!-- p. 151 -->
-<!-- entete-page: PROGRAMME 230 -->
 
 # Vie de l'élève
 
@@ -4788,7 +4644,6 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 <!-- /sommaire -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie de l'élève Programme n° 230 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4799,12 +4654,10 @@ Lieu d’acquisition de savoirs, l’école constitue un espace de socialisation
 La qualité de la relation entre l’école et les parents contribue à l’amélioration de ce climat. Elle s’appuie notamment sur la qualité et la lisibilité des écrits des équipes pédagogiques transmis dans les bilans périodiques et de fin de cycle du livret scolaire unique de classe, du CP à la 3e, sur la mobilisation des « espaces parents », du dispositif « La mallette des parents » accessible en ligne, et sur l’engagement des représentants des parents d’élèves. La prévention de l’absentéisme et des actes de violences dans les établissements constitue une priorité de premier ordre. L’absentéisme des élèves, dont les causes sont généralement multiples, peut conduire à des sorties de formation initiale sans qualification. L’exigence de respect des personnes, des lois, du règlement intérieur de l’établissement et de la Charte de la laïcité à l’école s’impose à tous pour réduire les actes de violence, verbale ou physique, des élèves. Elle est renforcée par la prévention des discriminations, qui sous-tend l’ensemble de la politique éducative de promotion de l’égalité des droits.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Programme n° 230 Vie de l'élève 153 -->
 
 Le dispositif « devoirs faits », proposé après la classe aux élèves volontaires, contribuera à leur réussite scolaire et favorisera l’amélioration du climat scolaire. Le dispositif, gratuit pour les familles, est mis en place au collège au cours du premier trimestre de l’année scolaire 2017-2018. Des assistants d’éducation, des volontaires du service civique et des intervenants associatifs apporteront leur concours à ce dispositif, en complément des enseignants. La participation active à la vie sociale et démocratique de la classe et de l’établissement, au sein du conseil de vie collégienne (CVC), du conseil de vie lycéenne (CVL) ou de l’association sportive, prépare les élèves aux enjeux d’une société démocratique. Le CVL doit être réuni avant chaque séance ordinaire du conseil d’administration et consulté lors de l’élaboration du règlement intérieur et sur la définition des principes généraux d’organisation des études et du temps scolaire. La représentation paritaire des élus aux conseils académiques et au conseil national de la vie lycéenne soutiendra la dynamique de l’égalité entre les filles et les garçons. Les représentants des collégiens (élus ou désignés) au CVC formulent des propositions, notamment sur la mise en œuvre des parcours éducatifs et sur les actions visant à améliorer le bien-être des élèves et le climat scolaire et à promouvoir les pratiques participatives. Un nouveau livret citoyenneté, remis à l’élève en fin de scolarité obligatoire, met en évidence le sens de ses engagements, à l’école et en dehors de l’école. Le second objectif du programme 230, « promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie », concerne particulièrement la politique éducative, sociale et de santé conduite dans les écoles et les établissements en faveur des élèves.  Elle est menée en cohérence avec les autres volets de l’action gouvernementale, tels que la politique de santé publique, les politiques sociales et familiales, la politique de la ville, la prévention de la radicalisation. Une convention de partenariat avec le ministère chargé de la santé renforce le travail commun entre les rectorats et les agences régionales de santé (ARS). Cet objectif rend compte également des aides aux élèves en situation de handicap visant à favoriser leur inclusion scolaire et à améliorer leur qualité de vie. Tous les élèves bénéficient d’un parcours éducatif de santé, de la maternelle au lycée. Il structure la présentation des dispositifs qui concernent à la fois les activités pédagogiques mises en place dans les enseignements en référence aux programmes scolaires, les activités éducatives liées à la prévention des conduites à risque et la protection de la santé des élèves. Le parcours précise ce qui concerne spécifiquement les élèves à besoins éducatifs particuliers du fait de leur situation sociale, d’une situation de handicap ou de maladie chronique. La visite médicale de la 6 e année de l’enfant, avant le début de la scolarité obligatoire, doit bénéficier à tous les élèves de cet âge, en visant en priorité ceux scolarisés en éducation prioritaire (REP+ et REP) ou ne bénéficiant pas d’un suivi médical suffisant. Le plan interministériel d’actions en faveur du bien-être et de la santé des jeunes permet l’expérimentation du « P@ss santé jeunes » dans trois régions académiques, afin d’organiser la prise en charge de la souffrance psychique des jeunes de 11 à 21 ans, grâce à un accès facilité à des consultations de psychologues libéraux. La volonté d’offrir à tous les élèves les mêmes chances de réussite impose d’aider les familles en situation de précarité économique. Après une revalorisation des bourses de lycée de 10 % à la rentrée 2016, les bourses de collège ont été revalorisées de 25 % à la rentrée scolaire 2017. Les fonds sociaux des établissements scolaires, qui ont augmenté de 85 % en cinq ans, permettent de mieux prendre en charge, en complément des bourses, les difficultés financières des familles dont la situation change en cours d’année scolaire. La création d’emplois d’assistant de service social à la rentrée 2017, s’ajoutant à ceux créés les années précédentes, permet d’intensifier leurs missions et d’étendre leurs interventions dans des écoles en REP+. L’école s’adapte aux besoins spécifiques des élèves en situation de handicap et met en œuvre les décisions des commissions des droits et de l’autonomie des personnes handicapées (CDAPH) au sein des maisons départementales des personnes handicapées (MDPH). Les moyens dédiés à l’aide humaine, individuelle ou mutualisée, et à l’accompagnement collectif de ces élèves, seront renforcés, en termes d’emplois et de professionnalisation, afin de traduire la volonté ministérielle de soutenir fortement l’ambition de l’école inclusive. La reconnaissance des compétences des personnels apportant cette aide sera favorisée par un soutien dans l’accès, par validation des acquis de l’expérience, au nouveau diplôme d’État d’accompagnant éducatif et social, option « accompagnement à l’éducation inclusive et à la vie ordinaire ».
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie de l'élève Programme n° 230 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### Textes législatifs et réglementaires
 
@@ -4867,7 +4720,6 @@ Code de l’éducation (livre V principalement) – Loi n° 98-657 du 29 juillet
 - Circulaire n°2013-144 du 6 novembre 2013 : valeurs et symboles de la République (Charte de la laïcité à l’école) ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Programme n° 230 Vie de l'élève 155 -->
 
 - Circulaire n° 2013-187 du 26 novembre 2013 : prévention et traitement de la cyber-violence entre élèves ;
 
@@ -4936,7 +4788,6 @@ Code de l’éducation (livre V principalement) – Loi n° 98-657 du 29 juillet
 - Associations.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie de l'élève Programme n° 230 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### Acteurs et pilotage du programme
 
@@ -4983,7 +4834,6 @@ Ce programme est placé sous la responsabilité du directeur général de l’en
 ### INDICATEUR 2.3 Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 157 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5004,7 +4854,6 @@ L’école doit accomplir sa mission dans un climat de sérénité, favorable au
 - créer les conditions d’un climat scolaire serein. La prévention ou la réduction des tensions, entre adultes et élèves ou entre élèves, ainsi que la promotion des initiatives et des responsabilités des élèves y contribuent. L’implication de l’ensemble de la communauté éducative est nécessaire pour atteindre cet objectif, dans une relation de coéducation avec les parents et avec l’appui des partenaires de l’école. Les deux premiers indicateurs permettent de mesurer l’évolution de signaux d’alerte particulièrement significatifs : l’absentéisme, mesuré au mois de janvier, et les phénomènes de violence, à partir des signalements des chefs d’établissement d’« actes de violence graves », recueillis dans l’enquête « système d’information et de vigilance sur la sécurité scolaire » (SIVIS). L’indicateur relatif à la participation des lycéens aux élections des conseils des délégués pour la vie lycéenne (CVL) mesure leur implication pour assurer une représentation lycéenne démocratique dans leur établissement scolaire et leur intérêt pour celles du niveau académique (CAVL) et national (CNVL). Les taux de participation traduisent également une mobilisation encore inégale des établissements pour prendre en compte cette dimension de la vie scolaire et citoyenne. Les instances de représentation et d’expression, tels les délégués de classe, les conseils de vie collégienne, ainsi que les instances lycéennes, favorisent l’acquisition de valeurs civiques pour permettre aux élèves de devenir des acteurs responsables de notre démocratie. Elles contribuent à l’amélioration du climat scolaire.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.1 Taux d’absentéisme des élèves
 
@@ -5039,7 +4888,6 @@ Le dispositif de prévention de l’absentéisme scolaire vise à renforcer l’
 Au collège, la prévision pour 2017 est revue à la hausse (3 % au lieu de 2 %), compte tenu de la réalisation de 2016 (3,5 %), mais la prévision pour 2018 (2,8 %) et la cible 2020 (2,6 %) soulignent l’enjeu de l’assiduité des élèves avant la fin de la scolarité obligatoire. Les choix d’orientation en classe de 3 e sont plus ouverts pour les élèves qui maîtrisent le niveau attendu de connaissances et de compétences du socle commun en fin de cycle 4. L’ensemble des collégiens doivent mieux percevoir le sens de leurs apprentissages. La mobilisation par les enseignants de pratiques pédagogiques diversifiées et différenciées, dans le cadre de la nouvelle organisation des enseignements au collège (arrêté du 16 juin 2017) et la mise en œuvre de l’accompagnement pédagogique (décret n° 2014-1377 du 18 novembre 2014) doivent y contribuer. La mesure « devoirs faits », qui propose aux élèves des études accompagnées après la classe, sur la base du volontariat et de la gratuité pour les familles, soutiendra leurs apprentissages et leur persévérance scolaire. Les équipes académiques « climat scolaire » suscitent et soutiennent les démarches des écoles et établissements : leurs membres bénéficient d’actions nationales de formation (PNF) et mettent en place des actions de formation au niveau académique (PAF). Au lycée d’enseignement général et technologique (LEGT), le levier de l’accompagnement personnalisé, mobilisé dans ses trois composantes (soutien, approfondissement des apprentissages et construction de l’apprentissage) participe à la réduction de l’absentéisme. La prévision actualisée pour 2017 (5 %) est minorée (-0,5 point), du fait de la légère baisse (-0,3 point) observée en 2016 (5,6 %), la prévision pour 2018 (4,7 %) et la cible 2020 (4,4 %) prolongeant la baisse observée. Au lycée professionnel (LP), le taux d’absentéisme est plus élevé (15,7 % en 2016). La période d’accueil et d’intégration mise en place au LP depuis la rentrée 2016, de même que la possibilité de changer de voie à l’issue d’une période de consolidation et de confirmation de l’orientation, contribueront à réduire l’absentéisme et le décrochage scolaire. Les référents « décrochage scolaire », nommés dans les établissements du second degré à fort taux d’absentéisme et de « décrochage », poursuivent leur action, en étroite liaison avec les réseaux académiques FOQUALE (Formation qualification emploi), qui s’intègrent dans le travail partenarial constitué autour des plates-formes de suivi et d’appui aux décrocheurs (PSAD), sur les trois champs de la prévention, de l’intervention et de la remédiation. Les hausses du taux d’absentéisme au LP entre 2014 et 2016 (+2,8 points) conduisent à relever la prévision pour 2017 de 13 % à 14 % ; la cible 2020, fixée à 13 %, correspond à la réalisation de 2014 (12,9 %), la prévision pour 2018 s’établissant au niveau intermédiaire de 13,5 %.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 159 -->
 
 ### INDICATEUR 1.2 Proportion d’actes de violence grave signalés
 
@@ -5076,7 +4924,6 @@ Le règlement intérieur et la Charte de la laïcité sont présentés et expliq
 Le parcours citoyen, parcours éducatif de l’école élémentaire à la classe de terminale, prend place dans le projet d’école et le projet d’établissement. Il vise à la construction, par l’élève, d’un jugement moral et civique, à l’acquisition d’un esprit critique et d’une culture de l’engagement dans des projets et actions éducatives à dimension morale et citoyenne. Il engage l’ensemble des enseignements dispensés, en particulier l’enseignement moral et civique, mis en place depuis la rentrée 2015 à tous les niveaux d’enseignement, ainsi que l’éducation aux médias et à l’information. Le parcours citoyen doit permettre à l’élève d’apprendre à accepter la diversité des opinions, ainsi que les désaccords, en privilégiant l’écoute et le débat. Il est explicité aux élèves afin qu’ils en comprennent le sens.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Les autres parcours éducatifs (d’éducation artistique et culturelle, de santé et « avenir ») contribuent également à une dynamique d’inclusion de chacun dans le collectif. Les équipes d’établissement qui s’engagent dans une démarche globale d’amélioration du climat scolaire peuvent fonder leur action sur un diagnostic établi à l’issue d’une enquête locale de climat scolaire. Les équipes académiques dédiées au climat scolaire les accompagnent dans la mise en place de cette enquête. La mission ministérielle chargée de la prévention et de la lutte contre les violences en milieu scolaire, au sein de la direction générale de l’enseignement scolaire (DGESCO), apporte son expertise aux équipes académiques. Les questions de cyber-harcèlement font l’objet d’une attention particulière. Les équipes mobiles de sécurité (EMS), renforcées fin 2016, interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises. La mobilisation de ces leviers contribue à la réduction des actes de violence grave dans les établissements. Au collège, au lycée d’enseignement général et technologique (LEGT) et au lycée professionnel (LP), les prévisions pour 2017, qui concernent l’année scolaire 2016-2017, sont ajustées à la hausse au vu des niveaux des réalisations de 2015 et 2016. Les prévisions pour 2018 et les cibles pour 2020 correspondent aux évolutions attendues du fait des leviers mobilisés.
 
@@ -5107,7 +4954,6 @@ Cet indicateur est établi à partir d’informations remontant directement des 
 Les objectifs assignés à la vie lycéenne concourent à la transmission des valeurs de la République et à l’amélioration du climat scolaire. La première circulaire sur la vie lycéenne a été publiée en 1991. Celle du 16 juillet 2014 a rappelé les droits et libertés des lycéens et incité les chefs d’établissement à en faciliter l’exercice. Au vu d’une réalité contrastée sur le terrain, soulignée par les rapports de l’inspection générale de l’éducation nationale, la circulaire du 9 septembre 2016 « Pour un acte II de la vie lycéenne » a détaillé un ensemble de mesures destinées à favoriser le développement effectif de la vie lycéenne dans les établissements.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 161 -->
 
 La charte des droits des lycéens, élaborée par le CNVL, doit être remise à la rentrée à chaque élève, avec le règlement intérieur de l’établissement. Elle mentionne les droits des élus lycéens pour favoriser leur reconnaissance par l’ensemble des membres de la communauté scolaire, adultes et élèves.
 
@@ -5124,7 +4970,6 @@ Les prévisions actualisées pour 2017, celles de 2018 ainsi que les cibles de 2
 Dans le domaine de la santé et de la qualité de vie, l’école n’est pas seule à agir, mais elle est la seule institution qui connaît et touche chaque génération dans sa quasi-totalité. Son rôle est d’autant plus important que les problématiques de santé sont souvent révélatrices des inégalités entre élèves, en particulier pour les familles les plus démunies. L’objectif de la politique éducative de santé est de contribuer à mettre en place les conditions d’une bonne entrée dans la scolarité pour tous les élèves, afin de favoriser les conditions d’apprentissage et de participer à la réussite scolaire, ainsi que de développer les compétences psycho-sociales des élèves et une éducation aux comportements responsables tout au long de cette scolarité. Le parcours éducatif de santé, défini par l’article L. 541-1 du code de l’éducation, s’intègre dans une politique éducative globale, structurée autour de trois axes : l’éducation à la santé tout au long du cursus scolaire, la prévention et la protection de la santé des élèves. Les projets d’école et d’établissement précisent les dispositifs ou programmes de promotion de la santé mis en place au sein de l’établissement, ainsi que les thématiques traitées par les équipes éducatives, telles que, entre autres, la prévention des conduites addictives, l’éducation à l’alimentation, l’éducation à la sexualité, en prenant appui sur les comités d’éducation à la santé et à la citoyenneté (CESC). Une information aux parents est faite sur les actions prévues au cours de l’année scolaire, si possible au moment de la rentrée. Le suivi de la santé des élèves est notamment assuré par des visites médicales et de dépistage obligatoires. L’action spécifique des personnels de santé de l’éducation nationale, médecins et infirmiers, selon leurs responsabilités propres, vient en complémentarité de celle des personnels enseignants et d’éducation. La promotion de la santé vise celle du bien-être des élèves. La démarche globale et systémique d’amélioration de l’environnement scolaire, mise en œuvre par des équipes d’écoles et d’établissements, contribue à la qualité de vie à l’école. La pause méridienne doit permettre aux élèves, externes, demi-pensionnaires ou internes, de disposer d’un temps de respiration nécessaire pendant leur journée d’école. Les espaces et les temps scolaires peuvent faire l’objet d’une réflexion collective, en lien avec les collectivités territoriales, afin d’améliorer l’immobilier, les équipements, la restauration, les sanitaires. Le premier indicateur mesure la « proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6e année », l’identification rapide par un médecin des troubles de la santé susceptibles d’entraver la scolarité de l’élève dans les classes élémentaires apparaissant particulièrement nécessaire en éducation prioritaire. Les familles sont aussitôt informées des constatations médicales dont il est nécessaire qu’elles aient connaissance pour la préservation de la santé de leurs enfants. Les deux sous-indicateurs mesurent les taux de réalisation des visites médicales de la 6e année, d'une part pour les élèves des réseaux d’éducation prioritaire renforcés (REP+), d'autre part pour ceux des réseaux d’éducation prioritaire (REP). Le deuxième indicateur mesure la qualité de vie perçue des élèves de classes de 3 e, à partir de plusieurs sous-indicateurs. Le premier reflète un niveau global de satisfaction de vie. L’OCDE a choisi cet indicateur parmi les onze critères retenus pour calculer son indice « vivre mieux », qui mesure et compare les conditions de vie dans ses trente-quatre États membres. Les autres sont plus directement liés à l’école : goût pour l’école, perception des exigences scolaires et perception de brimades. Une mesure comparative entre élèves valides et élèves handicapés est présentée sur la satisfaction globale de vie et les brimades déclarées. Le troisième indicateur permet d’apprécier les conditions de prise en charge des élèves en situation de handicap scolarisés, en matière d’aide humaine (individuelle ou mutualisée) et de mise à disposition de matériels pédagogiques adaptés. Il concerne les élèves pour lesquels les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) se sont prononcées en faveur d’un tel accompagnement. Les sous-indicateurs mesurent les taux de couverture des notifications reçues des CDAPH dans ces deux domaines. Les nombres de notifications reçues à la date de calcul des taux sont précisés pour information, afin d’apprécier l’effort de l’institution scolaire pour améliorer la couverture des notifications dont la progression reste soutenue.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 2.1 Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6ème année
 
@@ -5152,7 +4997,6 @@ Cet indicateur est établi en rapportant le nombre d’élèves ayant bénéfici
 La première mission de la politique éducative de santé est de participer à la réussite scolaire des élèves, en cherchant à développer leurs compétences psychosociales, ce que le domaine 3 du socle commun, qui concerne la formation de la personne et du citoyen, et la mise en place du parcours éducatif de santé doivent favoriser. La promotion de la santé contribue au bien-être des élèves et à la réduction des inégalités de santé par le développement des démarches de prévention. La visite médicale dans la 6e année de l’enfant, qui permet notamment de repérer les troubles spécifiques des apprentissages, revêt une importance particulière avant l’entrée dans les classes élémentaires qui marquent le début de la scolarité obligatoire. La gouvernance de la politique éducative sociale et de santé, à tous les échelons du système éducatif, les missions des médecins et des infirmiers et les moyens des personnels de santé alloués aux académies contribuent au développement de la promotion de la santé à l’école.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 163 -->
 
 Les prévisions pour 2018 et les cibles pour 2020 du nouvel indicateur 2.1 sont fixées au vu des réalisations de 2016 et de l’enjeu d’une progression rapide de la proportion d’élèves des écoles en éducation prioritaire devant bénéficier d’une visite médicale dans leur 6e année.
 
@@ -5194,7 +5038,6 @@ Proportion d’élèves déclarant avoir été brimés au moins une fois au coll
 Les valeurs de réalisation de 2015 correspondent aux données de l’enquête HBSC et de l’enquête complémentaire réalisées au printemps 2014. Les valeurs de réalisation de 2016 correspondent aux données de l’enquête spécifique « France » réalisée au printemps 2016, pour la première fois en ligne. Les prévisions actualisées pour 2017 correspondent aux valeurs de réalisation de 2016, qui sont aussi celles de 2017. Les prévisions pour 2018 sont établies en référence à la prochaine enquête quadriennale HBSC et les cibles pour 2020  en référence à la prochaine enquête spécifique « France » de 2020.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5220,7 +5063,6 @@ Les prévisions pour 2018 et les cibles pour 2020 des différents sous-indicateu
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 165 -->
 
 Précisions méthodologiques
 
@@ -5247,7 +5089,6 @@ Dans un contexte d’augmentation soutenue du nombre de prescriptions par les CD
 La mise à disposition de matériel pédagogique adapté, après avis de la CDAPH, contribue également à l’amélioration de la qualité de vie à l’école d’élèves en situation de handicap. La dégradation du taux de couverture en 2016 résulte notamment d’une hausse des prescriptions afférentes (11,7 %) très supérieure à l’augmentation du nombre d’élèves en situation de handicap scolarisés (7,3 %). La prévision pour 2018 fixée à 86 % et la cible pour 2020 à 90 % expriment une ambition forte du ministère pour l’inclusion scolaire des élèves en situation de handicap.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5282,7 +5123,6 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 167 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5315,7 +5155,6 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p168-t237 pages=168 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5339,7 +5178,6 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 169 -->
 
 ### DÉPENSES FISCALES3
 
@@ -5372,7 +5210,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5419,7 +5256,6 @@ Une dotation de 5 100 000 € est prévue en 2018 au titre de la prise en charge
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 171 -->
 
 Concernant le hors titre 2, une mesure de transfert de -130 000 € est intervenue vers le programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » au titre du financement du plan de mobilisation contre la haine et les discriminations anti-LGBT.
 
@@ -5456,7 +5292,6 @@ La mesure de périmètre de 6 400 ETPT  effectuée sur la catégorie « personne
 Les sorties de ce programme sont principalement constituées par les départs des personnels d’accompagnement titulaires comprenant les départs définitifs (retraites, décès, radiations, démissions) et le solde entre les entrées et les sorties provisoires (réintégrations, disponibilités, congés parentaux, congés de longue durée, détachements…). Les sorties d’enseignants stagiaires (345 ETP) correspondent à la titularisation des conseillers principaux d’éducation (CPE) stagiaires recrutés à la rentrée 2017.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### HYPOTHÈSES D’ENTRÉES
 
@@ -5511,7 +5346,6 @@ Les effectifs sont stables à la rentrée scolaire 2018.
 Par convention, la rubrique « Services régionaux » regroupe les effectifs des services déconcentrés.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 173 -->
 
 Par convention, les personnels de ce programme affectés dans les établissements scolaires – qui ne font pas partie des opérateurs de L’État – sont comptabilisés parmi les effectifs affectés en service déconcentré.
 
@@ -5565,7 +5399,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 2 501,7 M�
 - des mesures d’économies générées par la réintroduction du jour de carence dans la fonction publique : -2,4 M€ ;
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - l’extension en année pleine du schéma d’emplois 2017: +34,9 M€ ;
 
@@ -5598,7 +5431,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 2 501,7 M�
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 60,1 M€.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 175 -->
 
 <!-- tableau id=p175-t140 pages=175 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5640,7 +5472,6 @@ Le PLF 2018 a été construit sur l’hypothèse d’une valeur de point fonctio
 La ligne « Autres variations des dépenses de personnel » correspond essentiellement à la réintroduction du jour de carence dans la fonction publique (-1,7 M€), de nouveaux dispositifs de soutien aux élèves tel que le déploiement du dispositif « devoirs faits » au collège (+20.3 M€) et de moindres dépenses attendues sur certains dispositifs indemnitaires dont l’économie générée en 2017 par la suppression progressive de l’IECSG en application du décret n°2015-492 du 29 avril 2015 (- 0,05 M€). L’hypothèse retenue dans le cadre de l’élaboration du PLF 2018 est celle d’un GVT solde s’élevant à 10,0 M€ hors CAS correspondant à 0,5 % de la masse salariale du programme. Le GVT positif (19,5 M€ hors CAS) est compensé pour partie par le différentiel de rémunération entre les personnels sortants et les entrants (GVT négatif pour un montant de -9,5 M€ hors CAS).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les montants présentés seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
@@ -5677,7 +5508,6 @@ Par ailleurs l'enveloppe présentée au titre des mesures catégorielles traduit
 Les mesures présentées seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 177 -->
 
 <!-- tableau id=p177-t168 pages=177 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -5696,7 +5526,6 @@ Les mesures présentées seront susceptibles d'évoluer au regard des décisions
 Les crédits transférés à l’Agence de services et de paiement (ASP), soit 478,1 M€, recouvrent les subventions au titre des engagés de service civique (19,7 M€), des contrats aidés (212,9 M€), de l’aide à la recherche du premier emploi (8,4 M€) et les crédits du fonds de soutien au développement des activités périscolaires dans 1 er degré (237,1 M€).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5730,7 +5559,6 @@ Les crédits transférés à l’Agence de services et de paiement (ASP), soit 4
 L’essentiel des consommations sur ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et en CP de faible proportion.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 179 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5748,7 +5576,6 @@ ACTION N° 01 45,9 %
 Au sein des établissements du second degré, les conseillers principaux d’éducation, avec l’appui de leur équipe de vie scolaire, participent pleinement à l’éducation des élèves à la responsabilité et à la citoyenneté, dans le cadre des actions menées par le service de vie scolaire, en collaboration avec les enseignants. Leur rôle est déterminant dans la prévention de l’absentéisme et de la violence en milieu scolaire, en contribuant au respect du règlement intérieur de l’établissement, notamment par un rappel à la règle dans les cas de manquements. Il leur revient, sous l’autorité du chef d’établissement, d’établir un dialogue avec les parents ou représentants légaux des élèves absentéistes, dans le cadre fixé par la circulaire n° 2014-159 du 24 décembre 2014 relative à la prévention de l’absentéisme scolaire, ainsi qu’avec les parents ou représentants légaux des élèves auteurs ou victimes d’actes de violence. Ils favorisent les processus de concertation et de participation des élèves aux instances représentatives qui permettent aux élèves de prendre une part active à la vie de l’établissement et d’enrichir leur formation de futur citoyen : assemblée générale des délégués élèves, conseil de vie collégienne, conseil des délégués pour la vie lycéenne et maison des lycéens. A la rentrée 2017, 250 emplois supplémentaires de conseiller principal d’éducation sont créés. Les assistants d'éducation (AED), assistants pédagogiques (AP) et personnels recrutés sur contrats aidés contribuent également aux missions de vie scolaire. Ils peuvent bénéficier de formations, correspondant aux fonctions qu’ils exercent et destinées à préparer leur future insertion professionnelle. Les assistants d’éducation participeront au collège au déploiement de la mesure « devoirs faits ». Ce dispositif, gratuit pour les familles, propose aux élèves des études accompagnées après la classe, sur la base du volontariat. Le travail personnel après la classe constitue en effet une source d’inégalités entre les enfants et pèse souvent sur la vie de famille. Le programme est engagé au collège après les vacances d’automne 2017. Les enseignants volontaires seront rémunérés en heures supplémentaires, les assistants d’éducation interviendront sur leur temps de service ou au titre d’heures supplémentaires. Seront également mobilisés des volontaires du service civique et des membres d’associations intervenant dans le champ éducatif. Les conditions d’un climat scolaire serein et confiant doivent être instaurées dans les écoles et les établissements pour favoriser les apprentissages, le bien-être et l’épanouissement des élèves et de bonnes conditions de travail pour tous. Le troisième domaine du socle commun de connaissances, de compétences et de culture (la formation de la personne et du citoyen) comporte des apprentissages comme la capacité à faire preuve de bienveillance et d’empathie et la responsabilité vis-à-vis d’autrui. Les démarches mises en place dans la classe et dans toutes les activités proposées sur les temps hors classe, telle la réalisation d’un projet dans une approche coopérative, peuvent aider les élèves à donner du sens à ce qu’ils étudient dans le cadre des enseignements disciplinaires et de l’enseignement moral et civique. La relation pédagogique et éducative instaurée par les professionnels contribue également à la qualité du climat scolaire. Les équipes des écoles et des établissements qui souhaitent mettre en place une enquête locale de climat scolaire, afin d’établir un diagnostic et de définir une stratégie et un plan d’action partagés sont accompagnées par les groupes académiques « climat scolaire ». La mission ministérielle chargée de la prévention et de la lutte contre les violences en milieu scolaire, au sein de la direction générale de l’enseignement scolaire (DGESCO), apporte son expertise dans la mise en œuvre des objectifs de ces groupes définis par le recteur. L’ensemble des acteurs de l’école associe prévention, éducation et sanction afin de prévenir, détecter et traiter les faits de violence, y compris sous leur forme la plus fréquente, les micro-violences, qui peuvent s’exercer sur les réseaux sociaux. Les équipes d’établissement, renforcées depuis la rentrée scolaire 2012 par des assistants chargés de prévention et de sécurité (au nombre de 500) pour les établissements les plus exposés aux incivilités et aux violences, peuvent s’appuyer, pour prévenir et gérer les situations de crise, sur les équipes mobiles de sécurité académiques, renforcées depuis la rentrée scolaire 2016. Celles-ci sont placées sous la responsabilité directe des recteurs, qui disposent à leurs côtés d’un conseiller technique « sécurité », le plus souvent issu de la police ou de la gendarmerie, exerçant en binôme avec un professionnel de l’éducation nationale, le plus souvent personnel de direction. Les équipes d’établissement peuvent en outre bénéficier de volontaires du service civique. L’éducation nationale participe à des dispositifs et actions de soutien à la parentalité et met en place des actions visant à rapprocher l’école et les familles, surtout les plus éloignées du système éducatif, afin de favoriser leur implication active dans la scolarité de leur enfant : dispositif de la « mallette des parents » généralisé via un site internet dédié (http://mallettedesparents.onisep.fr/), développement des « espaces parents »,…. Au titre de la protection de l’enfance et de la sécurité, l’éducation nationale veille à la prévention de la radicalisation des élèves – en lien avec le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation (CIPDR) – et à celle des phénomènes sectaires. Un partenariat renforcé entre l’autorité judiciaire et les services de l’éducation nationale a été mis en place depuis la rentrée 2015, pour mieux assurer la protection des élèves mineurs à l’encontre de faits portant atteinte à leur intégrité physique ou morale. La transmission d’informations, entre les référents « justice » auprès des recteurs et les magistrats référents « éducation nationale » auprès de chaque parquet, intervient dans le cadre fixé par la loi n° 2016-457 du 14 avril 2016 relative à l’information de l’administration par l’autorité judiciaire et à la protection des mineurs.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p180-t440 pages=180 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5781,7 +5608,6 @@ L’État finance la couverture des accidents de travail des élèves de l’ens
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 181 -->
 
 Frais de déplacement : 200 000 € (CPE, AED et APS) Cf. coûts synthétiques transversaux.
 
@@ -5820,7 +5646,6 @@ Créés par la circulaire n° 98-108 du 1er juillet 1998, les comités d’éduc
 Les crédits consacrés aux CESC permettent notamment de financer des actions d’information, la diffusion de brochures, de supports pédagogiques et des frais de fonctionnement.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Fonds de vie lycéenne : 3 000 000 €
 
@@ -5850,7 +5675,6 @@ ACTION N° 02 9,4 %
 L’école a des responsabilités importantes en matière de santé, considérée dans ses dimensions physique, psychique, sociale et environnementale, pour favoriser la réussite scolaire des élèves et la réduction des inégalités sociales et territoriales en matière de santé. La politique éducative de santé repose sur trois axes : l’éducation à la santé, la prévention et la protection. Ils sont mis en œuvre dans le cadre du parcours éducatif de santé (PES) qui constitue un ensemble continu (de la maternelle à la classe terminale), cohérent et progressif, s’appuyant sur les enseignements disciplinaires et interdisciplinaires, les pratiques éducatives scolaires et extrascolaires, qui permettent à l’élève de construire ses compétences tout au long de sa scolarité et en-dehors du milieu scolaire. Pour veiller à la santé des élèves et à leur bien-être, l’institution scolaire s’appuie plus spécifiquement sur les médecins et les infirmiers de l’éducation nationale, qui participent - tout comme les personnels pédagogiques et éducatifs – à la mise en œuvre du parcours de santé de l’élève dans le système scolaire. Ils assurent notamment les visites médicales (de la 6ème année) et dépistages (de la 12ème année par un infirmier) obligatoires qui permettent d’identifier et de diagnostiquer les troubles susceptibles d’entraver les apprentissages, et de suivre les élèves atteints de maladies chroniques et en situation de handicap. Ils facilitent l’accès aux soins des élèves et assurent une orientation vers les services médico-sociaux après identification des signes de mal-être des jeunes par les enseignants et l’équipe éducative dans son ensemble. La sensibilisation des élèves à un certain nombre de problématiques de santé implique l’ensemble des équipes éducatives (enseignants, conseillers principaux d’éducation, personnels sociaux et de santé) sous le pilotage du chef d’établissement. Dans chaque établissement, le comité d’éducation à la santé et à la citoyenneté (CESC) définit la programmation de ces actions et organise le partenariat éventuel pour sa mise en œuvre, qui peut intervenir dans le cadre des CESC inter-établissements, de bassin ou inter-degrés lorsqu’ils sont créés. La politique éducative sociale et de santé est, en outre, déclinée dans les projets d’école et d’établissement. Les comités départementaux d’éducation à la santé et à la citoyenneté (CDESC) associent à leurs travaux l’ensemble des partenaires pouvant apporter leurs concours aux projets départementaux. Au niveau académique, la politique éducative sociale et de santé est pilotée par le comité académique d’éducation à la santé et à la citoyenneté (CAESC) réunissant l’ensemble des conseillers techniques auprès du recteur, le proviseur vie scolaire (PVS), les corps d’inspection. Cette politique est menée en cohérence avec les autres volets de l’action gouvernementale, en particulier la stratégie nationale de santé. Les conventions signées par les recteurs avec les directeurs généraux des Agences régionales de santé tiennent compte des spécificités territoriales. Le plan interministériel d’actions en faveur du bien-être et de la santé des jeunes permet d’expérimenter, dans trois régions académiques, le P@ss santé jeunes : il vise à améliorer la prise en charge de la souffrance psychique des jeunes de 11 à 21 ans, par un accès facilité à des consultations de psychologues libéraux. Afin de donner des repères indispensables aux élèves comme aux adultes, le ministère en charge de l’éducation nationale diffuse largement des outils informatifs ou méthodologiques élaborés, le cas échéant, en partenariat avec d'autres instances publiques :
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 183 -->
 
 - guide d’accompagnement de la mise en œuvre du parcours éducatif de santé pour les équipes pédagogiques et éducatives ;
 
@@ -5890,7 +5714,6 @@ Lorsque les collectivités prennent en charge cette mission, l’État leur attr
 En 2018, il est prévu de verser une subvention aux collectivités territoriales dites à « régime autonome » ou « semi-autonome » qui continuent de prendre en charge les prestations de santé scolaire, pour un montant total de 2 790 296 € (Amiens, Bordeaux, Grenoble, Lille, Lyon, Nantes, Paris et Strasbourg).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 03 21,5 %
 
@@ -5910,7 +5733,6 @@ Le plan autisme 2013-2017 a permis de construire une nouvelle étape de la polit
 Afin d’accompagner l’augmentation du nombre d’élèves en situation de handicap dans le second degré, et plus particulièrement dans les formations professionnelles, la circulaire n° 2016-186 du 30 novembre 2016 relative à la formation et à l’insertion professionnelle des élèves en situation de handicap précise les modalités de fonctionnement des ULIS dans les lycées professionnels et en apprentissage. Elle définit les caractéristiques de la formation professionnelle et les dispositifs susceptibles d’être mis en œuvre, notamment ceux en lien avec les établissements du secteur médico-social. Un modèle d’attestation de compétences est mis à disposition de toutes les académies. Les personnels chargés d’accompagner des  élèves en situation de handicap ont pour mission de favoriser l’autonomie de l’élève, qu’ils interviennent au titre de l’aide humaine individuelle, de l’aide humaine mutualisée ou de l’accompagnement collectif dans les ULIS. Ils accompagnent les jeunes dans les actes de la vie quotidienne, permettent l’accès aux apprentissages et favorisent leurs relations sociales. La circulaire n° 2017-084 du 3 mai 2017 précise les missions et activités de ces personnels. Le décret n° 2014-1485 du 11 décembre 2014, portant diverses dispositions relatives à la scolarisation des élèves en situation de handicap, et les arrêtés du 6 février 2015, qui définissent d’une part le modèle de document formalisant le projet personnalisé de scolarisation ainsi que les références et nomenclatures applicables, et d’autre part le document de recueil des informations sur la situation de l’élève (le GEVA-Sco) renseigné en équipe de suivi de la scolarisation (ESS) contribuent à un dialogue accru entre les familles, les équipes de suivi de la scolarisation et les maisons départementales des personnes handicapées (MDPH). Ils garantissent aussi l’harmonisation des procédures et des décisions au plan national. Les élèves dont les difficultés scolaires relèvent d’un trouble durable des apprentissages peuvent bénéficier d’un plan d’accompagnement personnalisé (PAP), qui permet la mise en place d’aménagements et adaptations de nature pédagogique lorsque les besoins de ces élèves ne nécessitent pas une réponse incombant à la MDPH (aide humaine, attribution d’un matériel pédagogique adapté, dispense d’enseignement ou maintien en maternelle). Plus de 300 000 élèves en situation de handicap bénéficiant d’un projet personnalisé de scolarisation (PPS) étaient scolarisés dans l’enseignement public et privé sous contrat en 2016-2017, contre 225 563 élèves en 2012-2013, soit une progression de 33 %, plus de 172 000 élèves étant scolarisés dans le premier degré et environ 128 700 élèves dans le second degré (respectivement +  26 % et + 44  % en quatre ans). L’enseignement public accueille plus de 87 % (261 800 élèves) de l’ensemble de ces élèves en 2016-2017 : 90 % de ceux du premier degré (155 000 élèves) et 83  % de ceux du second degré (106 800  élèves). Par ailleurs, sur 83 800 jeunes malades ou en situation de handicap accueillis et scolarisés en 2016 dans des structures médico-sociales ou hospitalières, 81 000 l’ont été de manière durable (25 % à temps plein, 64 % à temps partiel et 11 % bénéficiant aussi d’une scolarité partielle dans une structure de l’éducation nationale). Le nombre d’élèves accompagnés par des personnels chargés de l’aide humaine a augmenté de 63 % depuis 2012-2013 (146 517 en juin 2017 pour 90 049 en juin 2013), suivant la progression des prescriptions d’aide humaine, individuelle ou mutualisée, des commissions des droits et de l’autonomie au sein des MDPH. Le statut d’accompagnant des élèves en situation de handicap (AESH), prévu par les dispositions de l’article L.917-1 du code de l’éducation (article 124 de la loi de finances initiale pour 2014) et de son décret d’application (décret n° 2014-724 du 27 juin 2014), offre aux personnels chargés d’apporter une aide humaine une reconnaissance de leurs compétences et des garanties professionnelles sur le long terme dans ce métier. Les personnels recrutés sur un contrat de droit public à durée déterminée en qualité d’AESH peuvent en effet accéder à un contrat à durée indéterminée (CDI) après six années d’ancienneté, y compris les années d’exercice sous le statut d’assistant d’éducation. Ils peuvent s’engager dans une démarche de validation des acquis de l’expérience (VAE) débouchant sur le diplôme d'État d'accompagnant éducatif et social, créé par le décret n° 2016-74 du 29 janvier 2016. Les personnes ayant acquis de l'expérience dans le domaine de l'inclusion scolaire et parvenues au terme de deux années d'engagement en contrat unique d’insertion (CUI) peuvent être recrutées en qualité d'AESH en étant dispensées de la condition de diplôme (circulaire n° 2014-083 du 8 juillet 2014, en application du décret n° 2014-724 du 27 juin 2014). La professionnalisation des personnels permet au ministère de l’éducation nationale de favoriser la continuité de l’aide humaine auprès des élèves en situation de handicap, tout en conservant les compétences acquises par les personnels. Pour ce qui concerne l’attribution d’équipement, du matériel pédagogique adapté est mis à la disposition des élèves, après avis de la commission des droits et de l’autonomie (CDAPH) au sein des maisons départementales des personnes handicapées. Le ministère de l’éducation nationale soutient le développement de nombreuses ressources numériques adaptées, accessibles aux élèves à besoins spécifiques et couvrant les divers champs du handicap, notamment dans le cadre de l’action « Innovation numérique pour l'excellence éducative » du programme d’investissements d’avenir (PIA).
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 185 -->
 
 <!-- tableau id=p185-t700 pages=185 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5926,7 +5748,6 @@ Afin d’accompagner l’augmentation du nombre d’élèves en situation de han
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -5963,7 +5784,6 @@ La dotation de 52 969 745 €, mise à la disposition des EPLE, correspond à la
 Pour répondre à l’augmentation des prescriptions d’aides humaines mutualisées, 4 500 ETP d’AESH-m sont créés à la rentrée 2018. La dotation de 165 985 511 € permet ainsi de financer 6 085 AESH en moyenne annuelle sur l‘année 2018.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 187 -->
 
 ### Personnels en contrat aidé : 212 866 335 €
 
@@ -5983,7 +5803,6 @@ ACTION N° 04 16,3 %
 L’école a vocation de permettre la réussite de tous les élèves quelles que soient leurs situations sociales et territoriales. Elle doit pouvoir envisager l’enfant ou l’adolescent dans sa globalité et traiter les questions sociales en son sein et en lien avec ses partenaires, pour amorcer des pistes de solutions et le cas échéant proposer un accompagnement social à l’élève et sa famille. Le service social en faveur des élèves (SSFE), service social spécialisé de l’éducation nationale, est assuré par des assistants de service social et des conseillers techniques auprès des autorités académiques (recteur et IA-DASEN), au nombre de 2 773 en décembre 2016 (personnes physiques). Ce service met en œuvre la politique éducative sociale et de santé du ministère. Son action s’exerce en articulation et en cohérence avec l’ensemble des politiques sociales, familiales et de santé, notamment la politique interministérielle de lutte contre la pauvreté et pour l’inclusion sociale dont l’éducation nationale est un acteur essentiel. Elle s’inscrit dans le cadre d’un partenariat étroit avec les services de l’État, les collectivités territoriales et les autres acteurs de l’environnement social des élèves et de leur famille. Le champ d'intervention du service social en faveur des élèves concerne en premier lieu l'ensemble des élèves scolarisés dans les établissements publics d'enseignement. En fonction des priorités nationales et académiques et des moyens alloués, les recteurs d'académie pourront progressivement procéder à une réorganisation des services visant à ce que les personnels sociaux de l'éducation nationale exercent leurs missions dans les écoles situées dans les réseaux d'éducation prioritaire qui rencontrent les plus importantes difficultés sociales (Rep+), prioritairement en cycle 3, sous forme de conseil social ou d'intervention sociale. Les personnels sociaux, affectés à la direction des services départementaux de l’éducation nationale, interviennent sur un secteur comprenant un ou plusieurs établissements du second degré. Les établissements ne bénéficiant pas de la présence régulière d’un assistant de service social peuvent trouver un conseil et une expertise ponctuels auprès du service social en faveur des élèves.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Dans le premier degré en réseau d'éducation prioritaire (Rep+), l'intervention du service social en faveur des élèves vise à favoriser au plus tôt la prévention et le repérage des difficultés, notamment sociales et familiales, susceptibles d'entraver les apprentissages des élèves et de faciliter, si besoin, une intervention précoce des services spécialisés. Les missions du service social en faveur des élèves, déclinées dans les projets académiques, départementaux et d’établissement, s’exercent dans le cadre des priorités nationales suivantes :
 
@@ -6019,7 +5838,6 @@ Deux grands dispositifs d’aides, les bourses et les fonds sociaux, sont destin
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 189 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -6054,7 +5872,6 @@ Parallèlement aux aides sociales à la scolarité attribuées sur critères dé
 - fonds sociaux pour les cantines : ces fonds ont été mis en place pour faciliter l’accès à la restauration scolaire du plus grand nombre de collégiens et de lycéens, et éviter ainsi, que certains enfants se trouvent privés de repas parce que leur famille ne parvient pas à prendre en charge les frais de restauration. L’aide attribuée vient en déduction du tarif dû par la famille pour le règlement des frais de restauration, après déduction de la bourse nationale éventuelle ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - fonds sociaux collégiens et lycéens : les fonds sociaux sont destinés à faire face aux situations difficiles que peuvent connaître certains élèves ou leurs familles pour assurer les dépenses de scolarité ou de vie scolaire. Ces aides exceptionnelles sont soit financières, soit en nature (financement des dépenses relatives aux transports et sorties scolaires, aux soins bucco-dentaires, aux matériels professionnels ou de sport, aux manuels et fournitures scolaires…). La dotation permet également de prendre en charge les changements de situations des familles en cours d’année scolaire, que le calendrier d’examen des demandes des bourses ne permet pas toujours de couvrir. L'effort engagé depuis 2015 dans le cadre du plan de mobilisation de l'école pour les valeurs de la République et par la mise en œuvre des préconisations du rapport « Grande pauvreté et réussite scolaire » est maintenu pour 2018.
 
@@ -6072,7 +5889,6 @@ ACTION N° 05 1,0 %
 L’internat est tout à la fois un lieu d’étude, d’éducation et de socialisation. Il répond à un enjeu social capital en réduisant les facteurs d’inégalité extrascolaires (l’environnement social, la situation familiale) qui peuvent peser sur la trajectoire des élèves, parfois de manière décisive. L’internat est un puissant vecteur de réduction des inégalités sociales et territoriales. Les 1 625 internats publics offrent près de 220 000 places, occupées seulement à 82 % en moyenne sur le territoire national. Il reste donc des marges d’activation de la politique d’internats, encore accrues par les nouvelles places cofinancées par l’État dans le cadre du programme d’investissements d’avenir. L’internat doit accueillir davantage d’élèves résidant dans les territoires ruraux, ultra-marins ou encore scolarisés en éducation prioritaire. Pour devenir plus attractifs, les internats doivent proposer un projet éducatif qui offre un cadre et ouvre les adolescents à la culture, au sport, à la nature et, de façon plus générale, à des opportunités qui n’existent pas toujours dans les familles. Pour les territoires ruraux en particulier, ils ont vocation à s’adosser à des projets pédagogiques (musique, sport, numérique, etc…) leur permettant de rayonner à l’échelle régionale, voire nationale. Dans le contexte des recommandations formulées par la Cour des comptes relatives aux internats d’excellence dans son rapport public annuel 2014, la politique de l’internat de la réussite pour tous a été redéfinie dans le cadre du déploiement du programme investissements d’avenir 2. La convention État-Agence nationale pour la rénovation urbaine (ANRU) du 20 octobre 2010 a ainsi été modifiée par un avenant du 12 décembre 2014 et une convention financière État-ANRU a été signée le 14 janvier 2015. En conséquence, un appel à projets a été établi et lancé le 11 mars 2015. Cette action doit permettre de développer le nombre de places en internat mais doit aussi créer un effet de levier sur les internats existants afin qu’ils améliorent leurs pratiques éducatives et pédagogiques pour tous les élèves qu’ils accueillent. S’agissant de la programmation, il s’agit de répondre aux besoins existant au sein des académies. Des orientations nationales sont ainsi données pour développer les places là où les besoins sont les plus importants. L’effort doit porter plus particulièrement sur les collèges et les lycées professionnels ainsi que sur certains territoires : en zone urbaine dense, en milieu rural isolé et dans les territoires ultra marins. Cet effort doit également permettre d’accueillir davantage de jeunes filles et de jeunes de milieux sociaux défavorisés. S’agissant de la méthode d’association des partenaires de cette politique, la conception et la gestion des projets sont pleinement partagées avec les collectivités territoriales, l’hébergement relevant de la compétence des collectivités. Elles participent à la réalisation des schémas régionaux des internats publics.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 191 -->
 
 Une évaluation, à l’initiative de l’ANRU et du Commissariat général à l’investissement (CGI) en partenariat avec le MEN, dont l’objectif vise à dresser le bilan qualitatif de certains établissements rattachés à l’ancien programme « Internat d’excellence et égalité des chances » et à en capitaliser les enseignements dans le cadre de la réflexion sur l’évolution de la politique des internats, a été réalisée et a permis de réorienter cette politique en fonction des observations de bonnes pratiques. Un référentiel de l’internat de la réussite a été proposé aux académies leur permettant la mise en place d’une évaluation académique et locale, lequel constitue une des annexes de l’appel à projets. Afin d’éclairer et d’orienter la mise en œuvre du programme des internats de la réussite, une étude portant sur l’analyse des besoins en France métropolitaine et en outre-mer a été lancée. Elle a permis de dresser un état des lieux de l’offre existante des places en internat et des perspectives à l’horizon 2020. Cette étude a par ailleurs aidé à estimer l’évolution de la demande sociale par territoire d’ici 2025 et à identifier clairement les territoires prioritaires dans l’appel à projets.
 
@@ -6104,7 +5920,6 @@ La dotation couvre le remboursement à la collectivité départementale de Mayot
 Cette dotation permet de financer les frais de fonctionnement des internats de Sourdun, Montpellier, Marly-le-Roi et Jean Zay (ex foyer des lycéennes), soit quatre établissements publics nationaux à la charge de l’État.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 06 6,0 %
 
@@ -6120,7 +5935,6 @@ ACTION N° 06 6,0 %
 La qualité de la vie scolaire est essentielle pour permettre aux élèves de bénéficier pleinement des enseignements qui leur sont dispensés. Les activités éducatives qui leur sont proposées impliquent, dans un cadre partenarial, un nombre important d’acteurs externes au système éducatif : collectivités territoriales, services déconcentrés de l’État, associations agréées au titre des actions complémentaires. Certains dispositifs sont déployés sur l’ensemble du territoire. Le contrat d’objectifs tripartite (article L. 421-4 du code de l’éducation) peut permettre d’associer les collectivités territoriales de rattachement qui le souhaitent, dans le cadre de leurs compétences, à l’action pédagogique et éducative des établissements. Elles peuvent ainsi favoriser un égal accès de tous les jeunes à l’art et à la culture, par le développement des pratiques artistiques et culturelles dans le cadre du parcours d’éducation artistique et culturelle. Elles peuvent également contribuer au développement des pratiques sportives des élèves. Des conventions pluriannuelles d’objectifs sont passées avec les principales associations complémentaires de l’enseignement public ou réseaux associatifs, impliqués dans ces actions partenariales. D’autres associations à rayonnement national bénéficient d’un soutien visant à déployer des actions éducatives en adéquation avec la politique éducative du ministère. La délivrance de l’agrément, national ou académique, permet de certifier la qualité de l’action des associations qui sollicitent le ministère. Des subventions sont également allouées aux associations qui complètent l’action du ministère dans les priorités éducatives définies, en particulier le programme « devoirs faits » et le dispositif « École ouverte » qui accueille, pendant les congés scolaires ou certains mercredis et samedis, des élèves scolarisés en éducation prioritaire ou dans des zones rurales isolées. Ce dispositif doit s’inscrire dans une politique pédagogique globale, qui tienne compte de la continuité des apprentissages entre les temps scolaires et périscolaires, afin de valoriser les compétences acquises par les élèves participant à l’opération. Le sport scolaire joue un rôle essentiel dans l’accès des jeunes à la pratique volontaire des activités physiques, sportives et artistiques, et à la vie associative. Il permet de mobiliser la communauté éducative autour des valeurs éducatives et citoyennes transmises par le sport. Les rencontres sportives, organisées tant dans le cadre scolaire que dans celui du mouvement sportif, créent une dynamique et une cohésion au sein des établissements et entre eux. Le partenariat noué entre le ministre chargé de l’éducation nationale, le ministre en charge des sports, les fédérations sportives scolaires et l’ensemble du mouvement sportif, ainsi que la définition de son cadre, ont fait l’objet d’une convention signée en septembre 2013. Les conventions cadre nationales signées avec des associations et structures sportives en 2015-2016, « Année du sport de l’école à l’université », font l’objet de déclinaisons au niveau académique (le plan de développement du sport scolaire est intégré au projet académique). L’année 2017-2018 est tournée vers l’Olympisme et ses valeurs dans le cadre de la préparation de l’organisation prochaine à Paris des Jeux olympiques et paralympiques. Les activités sportives, proposées dans le cadre des associations sportives – facultatives dans les écoles, obligatoires dans les collèges et les lycées – à tous les élèves volontaires tout au long de l’année, en complément des heures d’éducation physique et sportive, sont de l’ordre d’une centaine. Elles sont présentées lors de la journée du sport scolaire organisée chaque année en septembre, dans le cadre de la « Semaine européenne du sport ». Les associations sportives sont fédérées et organisées par l’Union sportive de l’enseignement du premier degré (USEP) et l’Union nationale du sport scolaire (UNSS) du second degré, qui est aujourd’hui la troisième fédération sportive nationale. Les deux unions nationales reçoivent des subventions annuelles du ministère chargé de l’éducation nationale et du ministère chargé des sports.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 193 -->
 
 <!-- tableau id=p193-t156 pages=193 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6148,7 +5962,6 @@ L’opération « École ouverte » permet d’accueillir les élèves dans les 
 Le parcours d’éducation artistique et culturelle (PEAC) est rendu obligatoire par la loi d’orientation et de programmation pour la refondation de l’école de la République du 8 juillet 2013. La circulaire du 9 mai 2013 en définit les principes et les modalités de mise en œuvre. Le PEAC permet à chaque élève de rencontrer des artistes et des œuvres, de s’initier à des pratiques artistiques et d’acquérir des connaissances afin de développer une culture artistique personnelle en mettant en cohérence les enseignements et les actions éducatives, et en les reliant aux expériences personnelles. Il est organisé sur les différents temps de l’élève (scolaire, périscolaire, extrascolaire), dans le cadre des enseignements. Pour 2018, il bénéficie d’une dotation supplémentaire d’un million d’euros.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Dispositif « Ouvrir l’école aux parents » : 1 000 000 €
 
@@ -6169,12 +5982,10 @@ Cette enveloppe va permettre de financer :
 Subventions aux associations assurant la mise en œuvre de politiques éducatives : 66 379 339 € – Les conventions pluriannuelles d’objectifs (CPO) : 52 765 000 € Des conventions pluriannuelles d’objectifs (CPO) lient le ministère à certaines associations menant des actions en complémentarité de l’enseignement public. Ces actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère et portent principalement sur les domaines suivants : apprentissage de la citoyenneté, accompagnement éducatif, actions en faveur de publics à besoin éducatif particulier, actions de formation notamment en faveur des enseignants. Ces associations sont des partenaires directs de diverses priorités ministérielles dont la scolarisation des élèves handicapés, la lutte contre le décrochage et la réforme des rythmes scolaires. En 2018, plusieurs projets de conventions pluriannuelles d’objectifs feront l’objet d’un examen pour reconduite ou établissement d’un partenariat (en particulier les deux CPO arrivées à échéance en 2017 : Institut de formation, d’animation et de conseil et Association « SOS Racisme touche pas à mon pote »). En 2017, 10 conventions pluriannuelles d’objectifs ont été renouvelées pour une durée de trois ans : · Ligue de l’enseignement · Fédération générale des associations départementales des pupilles de l’enseignement public · Centre d’entraînement aux méthodes d’éducation active · Fédération nationale des Francas · Office central de coopération de l’école · Fédération des œuvres éducatives et de vacances de l’éducation nationale · Jeunesse au plein air · Éclaireuses et éclaireurs de France · Association de la fondation étudiante pour la ville · Fédération Léo Lagrange Les conventions pluriannuelles d’objectifs signées ou renouvelées en 2016 viendront à échéance fin 2018 : · Fédération des conseils de parents d’élèves des écoles publiques (FCPE) · Fédération des parents d’élèves de l’enseignement public (PEEP) · ATD quart monde · Jet d’encre · Union nationale des Jeunesses musicales de France (UNJMF) · Mouvement du planning familial (MPF) – Les autres associations : 8 763 779 € Cette dotation permet entre autres d’assurer un appui financier plus ponctuel à diverses associations ou établissements dont les actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère. Les subventions attribuées aux associations en 2018 bénéficient d’une enveloppe supplémentaire de 3 M€ afin d’intervenir en appui aux établissements scolaires qui participeront au dispositif « devoirs faits ».
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 195 -->
 
 - Les associations sportives scolaires : 4 850 560 € En complément des subventions attribuées au titre de l’accompagnement éducatif, des subventions sont versées à l’Union sportive de l'enseignement du premier degré (USEP) par l’intermédiaire de la Ligue de l’enseignement et directement à l’Union nationale du sport scolaire (UNSS) pour le 2nd degré public. La convention cadre avec l’Union nationale du sport scolaire qui couvrait la période 2014-2017, en application du décret n° 2014-460 du 7 mai 2014, prévoyait des modalités de prise en charge sur le titre 2 de la rémunération des cadres départementaux et régionaux chargés de la mise en œuvre de la politique de développement du sport scolaire, auparavant détachés auprès de l’UNSS. La nouvelle convention devra faire l’objet d’un réexamen au cours de l’année 2018.
 
 <!-- p. 197 -->
-<!-- entete-page: PROGRAMME 139 -->
 
 # Enseignement privé du premier et du second degrés
 
@@ -6192,7 +6003,6 @@ Subventions aux associations assurant la mise en œuvre de politiques éducative
 <!-- /sommaire -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6207,7 +6017,6 @@ S’agissant de l’objectif n°1 du programme, « Conduire tous les élèves à
 À ce titre, la réussite de tous les élèves passe par la mise en œuvre d’un accompagnement adapté à leurs besoins. Le dispositif « stages réussite », proposé pendant les vacances scolaires de printemps et d’été aux élèves de CM1 et CM2 éprouvant des difficultés d’apprentissage en français et/ou en mathématiques, est relancé et amplifié pour les élèves de CM2. Ce sont des enseignants volontaires du premier degré qui les animent et en définissent le contenu en fonction des besoins de chaque élève.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés PROJET ANNUEL DE PERFORMANCES Programme n° 139 199 -->
 
 La poursuite de l’objectif n° 2 du programme, « Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants », s’inscrit dans le cadre de la réforme du collège déployée à partir de la rentrée 2016 visant à adapter les enseignements afin que les collégiens disposent des fondamentaux nécessaires pour réussir leur scolarité et leur insertion personnelle et professionnelle.
 
@@ -6228,7 +6037,6 @@ Les indicateurs de l’objectif n° 4, « Répondre aux besoins éducatifs de to
 ### La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a favorisé le développement de la scolarisation en milieu ordinaire des enfants en situation de
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 handicap, qui constitue une priorité renouvelée. La réalité d’une école plus inclusive doit permettre d’améliorer la qualité de vie scolaire, et d’une part, des élèves dont les difficultés scolaires relèvent d’un trouble des apprentissages et qui peuvent désormais bénéficier d’aménagements et d’adaptations de nature pédagogique dans le cadre d’un plan d’accompagnement personnalisé, d’autre part, des élèves dont les besoins nécessitent une réponse incombant à la Maison départementale des personnes handicapées (MDPH). La professionnalisation des accompagnants d’élèves (financement sur le programme 230 « Vie de l’élève ») pour lesquels la MDPH a prescrit une aide humaine se poursuit, ainsi que la reconnaissance de leurs compétences, notamment par un soutien dans l’accès, par validation des acquis de l’expérience, au nouveau diplôme d’État d’accompagnant éducatif et social, option « accompagnement à l’éducation inclusive et à la vie ordinaire ». La qualité de l’accompagnement repose également sur la spécialisation des enseignants intervenant dans la scolarisation des élèves en situation de handicap : dans ce contexte, la création par le décret n° 2017-169 du 10 février 2017 du certificat d’aptitude professionnelle aux pratiques de l’école inclusive (CAPPEI), certification désormais commune aux enseignants du premier degré et second degrés dans le secteur public comme dans le privé sous contrat, atteste de la qualification professionnelle des enseignants pour l’accompagnement des élèves à besoins éducatifs particuliers liés à une situation de handicap, de grande difficulté scolaire ou à une maladie.
 
@@ -6253,7 +6061,6 @@ L’aide de l’État représente 7,4 milliards d’euros en 2017, dont 89,2 % c
 5Source : MENESR – DEPP (effectifs physiques, source Bulletins de salaire) Le système d’information utilisé pour présenter les effectifs des personnels a changé en 2015-2016. La base “Bulletins de salaire” a remplacé le fichier de paye précédemment utilisé. Selon cette nouvelle source, les effectifs enseignants du privé sous contrat représentaient 141 416 personnes physiques (hors Mayotte) en 2015-2016, contrairement aux 138 239 personnes physiques (hors Mayotte) inscrites au PAP 2017, données provenant du fichier de paye.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés PROJET ANNUEL DE PERFORMANCES Programme n° 139 201 -->
 
 <!-- tableau id=p201-t152 pages=201 -->
 - **Titre** : Evolution des effectifs d’élèves dans les établissements privés sous contrat, par niveau d’enseignement
@@ -6295,7 +6102,6 @@ Le responsable du programme 139 est le directeur des affaires financières du mi
 - un BOP central qui regroupe les crédits nécessaires aux subventions dues par l’État au niveau national et ceux correspondant aux unités opérationnelles dont les vice-recteurs et le chef de service de Saint-Pierre-et-Miquelon sont responsables.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 Textes législatifs, réglementaires et circulaires Lois – Code de l’éducation dans ses livres IV et IX pour l’enseignement privé ;
 
@@ -6348,7 +6154,6 @@ Arrêtés – Arrêté du 16juin 2017 modifiant l’arrêté du 19 mai 2015 rela
 - Arrêté du 17 novembre 2016 fixant le montant de la contribution de l’État aux dépenses de fonctionnement des classes des établissements du second degré privés placées sous contrat d’association ;
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés PROJET ANNUEL DE PERFORMANCES Programme n° 139 203 -->
 
 - Arrêté du 18 juillet 2016 fixant les taux des heures supplémentaires d’enseignement effectuées par les maîtres délégués des établissements d’enseignement privés ;
 
@@ -6403,7 +6208,6 @@ Circulaires – Circulaire n° 2017-084 du 3 mai 2017 relative aux missions et a
 - Circulaire n° 2015-092 du 12 juin 2015 relative à l’évaluation des maîtres contractuels ou agréés à titre provisoire de l’enseignement privé sous contrat et délivrance d’un contrat ou d’un agrément définitif abrogée et remplacée par la circulaire n° 2016-087 du 10 juin 2016 relative à l’évaluation des maîtres contractuels ou agréés à titre provisoire de l’enseignement privé sous contrat et délivrance d’un contrat ou d’un agrément définitif ;
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 - Circulaire interministérielle n° 2014-159 du 24 décembre 2014 relative à la prévention de l’absentéisme scolaire ;
 
@@ -6439,7 +6243,6 @@ Circulaires – Circulaire n° 2017-084 du 3 mai 2017 relative aux missions et a
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 205 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6472,7 +6275,6 @@ La logique de ce socle commun doit permettre une élévation générale progress
 L’indicateur 1.3, qui mesure les taux de redoublement du CP au CM2 et l’indicateur 1.4, qui mesure la proportion d’élèves en retard à l’entrée en sixième, permettent de mesurer la fluidité des parcours scolaires pour les élèves de l’enseignement privé du premier degré dans leur ensemble. Ils atteignent des seuils structurels et n’évoluent que marginalement dans le contexte réglementaire actuel. Ces éléments conjugués, à la dernière rentrée, avec la mise en œuvre des nouveaux cycles d’apprentissage, notamment avec le cycle de consolidation CM1 / CM2 / 6 e dont le travail inter-degrés doit permettre d’anticiper et de prévenir les difficultés éventuelles des élèves, doivent pouvoir favoriser la continuité des apprentissages et assurer une plus grande fluidité des parcours entre le 1 er et le 2nd degré.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
@@ -6516,7 +6318,6 @@ Depuis 2014, les évaluations sont conduites selon un cycle triennal, chaque ann
 Les prévisions pour 2017 et prévisions actualisées 2017 concernant désormais les CE2 et visent une progression comparable à celle attendue dans l’enseignement public (indicateur 1.1 du programme 140). Cette progression prend en compte les effets attendus, sur les résultats scolaires des élèves, d’une grande partie des différents dispositifs déployés pendant les cinq dernières années et autorise ainsi des cibles volontaristes pour 2020.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 207 -->
 
 ### INDICATEUR 1.2 mission
 
@@ -6562,7 +6363,6 @@ Dans la mesure où les évaluations de 2018 concerneront des élèves de fin d e
 La deuxième réalisation de l’évaluation de fin de sixième aura lieu en 2021. La cible 2020 est donc sans objet.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.3 Taux de redoublement
 
@@ -6617,7 +6417,6 @@ Les résultats amorcés à la suite de la mise en œuvre de ce décret, avec une
 L’accompagnement pédagogique des élèves, les différents leviers pédagogiques ainsi que les effets de la redéfinition des cycles d’apprentissage, du socle commun et des programmes conduisent à des prévisions 2018 et des cibles 2020 intégrant une baisse tendancielle du taux de redoublement du CP au CM2.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 209 -->
 
 ### INDICATEUR 1.4 Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
@@ -6662,7 +6461,6 @@ Depuis la rentrée 2016, le  « socle commun de connaissances, de compétences e
 Dans ce cadre, le collège unique a été réformé et de nouveaux programmes d’enseignement y ont été déployés pour que les élèves puissent acquérir les savoirs fondamentaux et les compétences attendues en fin de formation initiale obligatoire. Les acquis des élèves sont évalués tout au long de la scolarité, à la fin de chaque cycle et lors de l’examen du diplôme national du brevet passé en fin de cycle 4.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Le domaine des langages pour penser et communiquer permet l’accès à d’autres savoirs et à une culture rendant possible l’exercice de l’esprit critique. C’est pourquoi la maîtrise des compétences de ce domaine fait l’objet d’un suivi et d’une évaluation, à chaque fin de cycle, de la « proportion d’élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 « les langages pour penser et communiquer » du nouveau socle commun » (indicateur 2.1).
 
@@ -6702,7 +6500,6 @@ La réalisation 2016 rend compte de l’évaluation standardisée effectuée en 
 Bien qu’il n’y ait pas de correspondance stricte entre les sous indicateurs sur le contenu, l’évaluation va continuer à être réalisée au même niveau, en fin de troisième.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 211 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6750,7 +6547,6 @@ ST2S : sciences et technologies de la santé et du social.
 On constate au vu des résultats que les filles améliorent leur progression concernant leur intégration dans les filières classiquement choisies par les garçons (STI2D, filière professionnelle des spécialités de production), et que la proportion des garçons dans les filières classiquement choisies par les filles continue d’augmenter (+1,4 point entre la réalisation 2015 et 2016 en ST2S, filière professionnelle des spécialités plurivalentes sanitaires et sociales). Le système éducatif se doit d’offrir aux filles et aux garçons non seulement une information complète sur les métiers, mais aussi de contribuer à la construction d’une image professionnelle dénuée d’a priori.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Les cibles fixées pour 2020sont à la fois cohérentes avec celles fixées à l’indicateur 1.4 du programme 141 et volontaristes. Au vu des progrès enregistrés sur les valeurs des sous indicateurs « proportion de garçons en terminale ST2S » et « proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales », il a été choisi d’actualiser à la hausse la prévision 2017 (+1 point) et la prévision 2018 (+1 point par rapport à la prévision actualisée 2017) pour le premier sous-indicateur ; de même, la prévision 2017 a été actualisée à la hausse (+0,4 point), ainsi que la prévision 2018 (+1 point par rapport à la prévision actualisée 2017) pour le second sous-indicateur.
 
@@ -6790,7 +6586,6 @@ Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves
 Ainsi, pour le CAP, l’indicateur se fonde sur les taux d’accès de 1 ère année en 2ème année, et de 2ème année au diplôme du CAP l’année scolaire considérée : dire que le taux d’accès au CAP des élèves de 1ère année de CAP par la voie scolaire est de 72,3 % en 2016 signifie qu’un élève de 1ère année de CAP sous statut scolaire en 2015-2016 a 72,3 % de chances d’obtenir le CAP, s’il rencontre dans sa scolarité au lycée professionnel les mêmes taux de passage en classe supérieure et de réussite à l’examen que ceux constatés en 2016.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 213 -->
 
 En ce qui concerne l’apprentissage, les réalisations de l’année N ne sont connues qu’au 4 ème trimestre de l’année N+1 (4ème trimestre 2017 pour les taux d’accès 2016).
 
@@ -6823,7 +6618,6 @@ Concernant l’apprentissage, l’amélioration de l’offre tant en qualité, q
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -6868,7 +6662,6 @@ La proportion d’élèves entrant en troisième avec au moins un an de retard p
 Les prévisions actualisées pour 2017 et les prévisions pour 2018 ont été calculées dans l’hypothèse d’une baisse continue conduisant à une cible volontariste fixée pour 2020,.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 215 -->
 
 ### OBJECTIF N° 3
 
@@ -6901,7 +6694,6 @@ Le système scolaire doit non seulement permettre à chacun de réussir dans le 
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -6954,7 +6746,6 @@ Champ :public + privé sous contrat, France Métropolitaine + DOM.
 Mode de calcul : ce taux est calculé comme suit : (bacheliers technologiques de la session N inscrits en IUT l'année N / N+1) x 100 / (bacheliers technologiques session N). L’exploitation des différentes sources comporte des risques de double-comptes.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 217 -->
 
 - Taux de poursuite des bacheliers professionnels vers un BTS
 
@@ -6999,7 +6790,6 @@ L’indicateur mesure l’écart entre le taux d’emploi des sortants de lycée
 2) Taux d’emploi des 25-49 ans : Données d’une enquête auprès des ménages ordinaires de France Métropolitaine : l’enquête « Emploi en continu » (résultats du premier trimestre) de l’INSEE. Mode de collecte des données de base : un enquêteur interroge une ou différentes personnes du logement (ménage), en face à face ou par téléphone (enquête emploi). Mode de calcul : nombre de personnes âgées de 25 à 49 ans occupant un emploi rapporté au nombre total de personnes de ce groupe d’âges (emploi défini selon les normes du Bureau international du travail), au 1 er trimestre de l’année considérée.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Limites et biais connus : Taux d’emploi des sortants de lycée : ne sont interrogés que les sortants d’année terminale de formation. À partir de 2014, les sortants de terminales technologiques ne sont plus interrogés. Indicateur : est considéré comme en emploi dans l’enquête IVA toute personne se déclarant comme telle, alors que dans l’enquête « Emploi en continu », il s’agit de toute personne ayant effectué au moins 1 heure de travail rémunéré au cours de la semaine de référence (norme BIT).
 
@@ -7042,7 +6832,6 @@ Par ailleurs, la loi n° 2005-102 du 11 février 2005 pour l’égalité des dro
 L’indicateur 4.1 (« Scolarisation des élèves en situation de handicap dans l’enseignement primaire et secondaire ») permet d’évaluer les effets de l’effort fourni pour accompagner et aider les élèves en situation de handicap dans leur parcours scolaire, afin de développer leur scolarisation en milieu ordinaire. Cet indicateur mesure l’écart entre les besoins exprimés et les inclusions scolaires effectuées dans des classes spécialisées du premier et du second degrés.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 219 -->
 
 Toujours pour atteindre l’objectif général d’équité, l’institution veille à ce que les élèves aient effectivement en face d’eux les enseignants dont ils ont besoin. Cela suppose de :
 
@@ -7088,7 +6877,6 @@ Sous-indicateurs 3, 6, 7 et 8 : les proportions d’élèves en situation de han
 Malgré un taux déjà important de prise en charge des élèves en ULIS école et en ULIS permettant d’améliorer la qualité de la scolarisation des élèves concernés et de répondre aux attentes des familles, on a pu observer une diminution du taux de couverture des notifications pour l’année 2015 dans le 1 er degré, du fait d’une augmentation rapide et continue de ces notifications difficile à anticiper, et pour lesquelles la réponse en termes de prise en charge dans une ULIS école ou une ULIS ne peut être immédiate. On a noté en revanche une amélioration du taux de couverture dans le 2nd degré malgré l’augmentation importante du nombre de notifications d’affectation.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Les prévisions actualisées pour 2017 et les prévisions pour 2018 tiennent compte de ces facteurs tout en poursuivant l’objectif d’une amélioration par rapport à la dernière réalisation connue. Ainsi, la cible 2020 demeure volontariste afin que les progrès constatés depuis 2015 soient amplifiés et consolidés en ancrant durablement le principe d’une école inclusive.
 
@@ -7123,7 +6911,6 @@ Cet indicateur recense le nombre de journées d’absence effectivement remplac�
 La capacité des établissements de l’enseignement privé à remplacer les maîtres absents est mesurée par l’indicateur 4.2, qui n’est pas renseigné du fait d’une refonte de la méthodologie de calcul de cet indicateur, dans un souci de fiabilisation des données et d’amélioration de l’analyse, comme indiqué au PAP 2017 et au RAP 2016.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 221 -->
 
 ### INDICATEUR 4.3 Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
@@ -7164,7 +6951,6 @@ Au moment où elle est effectuée, cette répartition s’appuie très largement
 Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 est actualisée légèrement à la baisse et celle de 2018 établie en cohérence avec la cible 2020.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7211,7 +6997,6 @@ Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 es
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 223 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7256,7 +7041,6 @@ Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 es
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p224-t237 pages=224 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7279,7 +7063,6 @@ Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 es
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 225 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7322,7 +7105,6 @@ Concernant le titre 2, une seule mesure de transfert est réalisée au titre du 
 +1 emploi (+1 ETPT) d’enseignant est transféré en provenance du programme 140 « Enseignement scolaire public du premier degré » au titre du remplacement, par un maître agréé de l’enseignement privé, d’un enseignant de l’enseignement public exerçant en établissement privé d’enseignement spécialisé (institut médico-éducatif).
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7360,7 +7142,6 @@ Les sorties d’enseignants stagiaires (2 622 ETP) correspondent à la prise de 
 Depuis 2014, la réforme de la formation initiale des enseignants a rétabli une année de formation préalable à la prise de fonction. Les enseignants sont désormais recrutés sur des emplois relevant de la catégorie « enseignants stagiaires » et bénéficieront d’un contrat provisoire au titre de leur année de stage. L’emploi du temps de ces stagiaires est partagé entre formation en vue d’obtenir le master « Métiers de l'enseignement, de l’éducation et de la formation » et enseignement en classe, qui correspond à un mi-temps. Les recrutements d’enseignants stagiaires s’élèveront, à la rentrée 2018, à 2 460 ETP pour le 1er et le 2nd degrés. Les entrées figurant respectivement dans les catégories « enseignants du premier degré » (1 459 ETP) et « enseignants du second degré » (2 591 ETP) correspondent à la prise de fonction des enseignants stagiaires recrutés à la rentrée 2017 et à un flux de maîtres délégués.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 227 -->
 
 ### STRUCTURE DU PROGRAMME
 
@@ -7416,7 +7197,6 @@ La rubrique « Services régionaux » regroupe les effectifs pris en charge fina
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p228-t164 pages=228 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -7477,7 +7257,6 @@ La décomposition des crédits de rémunération en 2018 s’établit de la faç
 - indemnité de résidence : 32,7 M€ ;
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 229 -->
 
 - bonification indiciaire et nouvelle bonification indiciaire : 1,0 M€ ;
 
@@ -7551,7 +7330,6 @@ La décomposition des crédits de rémunération en 2018 s’établit de la faç
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le PLF 2018 a été construit sur l’hypothèse d’une valeur de point fonction publique de 56,2323€ (au 1er février 2017).
 
@@ -7576,7 +7354,6 @@ L’hypothèse retenue dans le cadre de l’élaboration du PLF 2018 est celle d
 Les indices retenus sont respectivement, pour les coûts d’entrée, les indices de recrutement et pour les coûts de sortie, les indices que détiennent, en moyenne les personnels partant à la retraite. Pour les indemnités, la méthode de calcul tient compte des indemnités perçues en moyenne par l’ensemble des personnels. Les indemnités qui ne sont versées qu’à une partie des personnels sont donc exclues. Les taux de cotisation en vigueur sont appliqués.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 231 -->
 
 Les coûts globaux sont calculés, à partir des plafonds d’emploi de chaque catégorie, sur l’ensemble des crédits prévus pour 2018 hors prestations sociales et hors régime temporaire de retraite pour les enseignants du privé (RETREP),
 
@@ -7599,7 +7376,6 @@ Une enveloppe de 31,8 M€ est prévue pour l'ensemble des mesures de revalorisa
 Les mesures présentées seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -7635,7 +7411,6 @@ Les mesures présentées seront susceptibles d'évoluer au regard des décisions
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 233 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7674,7 +7449,6 @@ ACTION N° 02 16,9 %
 L’école élémentaire privée sous contrat, qui correspond aux cinq premières années de la scolarisation obligatoire, accueille 585  842 élèves de 6 à 11 ans, ayant presque tous suivi un cursus de trois ans à l’école maternelle. La formation dispensée dans les écoles élémentaires assure l’acquisition des instruments fondamentaux de la connaissance dans le cadre du socle commun de connaissances, de compétences et de culture mis en place à la rentrée 2016.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Ce socle commun, composé de cinq domaines de formation, identifie les connaissances et compétences que doivent acquérir les élèves durant la scolarité obligatoire, leur permettant de s’épanouir personnellement, de développer leur sociabilité, de réussir la suite de leur parcours de formation, de s’insérer dans la société et de participer, comme citoyen, à son évolution.
 
@@ -7699,7 +7473,6 @@ Pour atteindre ces objectifs, l’ensemble des dispositifs d’accompagnement de
 Les classes sont confiées à des maîtres agréés ou des contractuels selon la nature du contrat de la classe. Ce sont 28 998  personnes physiques qui enseignent majoritairement à des élèves d’élémentaire. Ces enseignants peuvent exercer la fonction de directeur d’école, fonction relevant d’un statut de droit privé. Ils bénéficient à ce titre du même régime de décharge de service que les directeurs des écoles publiques (un quart de décharge, soit une journée par semaine, un tiers de décharge, soit une journée et demi par semaine, une demi-décharge ou une décharge complète). Depuis le 1er septembre 2017, les décharges varient désormais selon le nombre de classes placées sous leur responsabilité.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 235 -->
 
 ACTION N° 03 26,0 %
 
@@ -7737,7 +7510,6 @@ L'offre en langues vivantes est ainsi enrichie :
 - dès la classe de 6ème, les établissements peuvent proposer aux élèves, un enseignement de langues et cultures régionales jusqu’à 2 heures par semaine ;
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - à partir de la classe de 5e, un enseignement de langues et cultures européennes, s’appuyant sur l’une des langues vivantes étrangères étudiées, peut-être proposé aux élèves, jusqu’à 2 heures hebdomadaires ;
 
@@ -7766,7 +7538,6 @@ Le « parcours Avenir » est mis en œuvre depuis la rentrée scolaire 2015 pour
 Pour l’enseignement en collège, 45 002 enseignants sont mobilisés.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 237 -->
 
 <!-- tableau id=p237-t124 pages=237 -->
 - **Titre** : Évolution des effectifs (en milliers)
@@ -7820,7 +7591,6 @@ La classe de seconde générale et technologique (cycle de détermination) est o
 Le cycle terminal comprend trois séries générales et sept séries technologiques. Il se déroule sur deux ans et correspond aux classes de première et terminale des séries de la voie générale et de la voie technologique. La spécialisation des enseignements est progressive de la première à la terminale. Le cycle terminal s’achève par l’obtention du baccalauréat, sanction des études secondaires et premier grade de l’enseignement supérieur.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les lycées d’enseignement général et technologique concourent à l’atteinte de cinq grands objectifs :
 
@@ -7875,7 +7645,6 @@ Prévisions Constat rentrée scolaire
 (1) Y compris 1ère BT et 1ère d’adaptation (2) Y compris Terminale BT Source : MENESR-DEPP Champ : Effectifs des divisions sous contrat des établissements privés (France métropolitaine+DOM hors Mayotte)
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 239 -->
 
 ACTION N° 05 10,4 %
 
@@ -7903,7 +7672,6 @@ Le dispositif d’accompagnement personnalisé en bac professionnel permet, à h
 Une ouverture internationale adaptée à la voie professionnelle est également proposée aux élèves qui présentent le baccalauréat professionnel. Lorsque les élèves ont effectué une partie de leur période de formation dans le cadre d'une mobilité dans un État membre de l'Union européenne, de l'Espace économique européen ou de l'Association européenne de libre échange, et qu'ils ont satisfait à l'évaluation de l'unité facultative mobilité, l'attestation EUROMOBIPRO, expérimentée depuis 2015, est jointe au diplôme du baccalauréat professionnel.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Formations de niveau V (CAP)
 
@@ -7963,7 +7731,6 @@ ACTION N° 06 3,8 %
 La stratégie Europe 2020 a fait du développement de l’enseignement supérieur un objectif prioritaire. Elle fixe à au moins 40 % la proportion des jeunes de l’Union européenne âgés de 30 à 34 ans ayant un diplôme de l’enseignement supérieur à l’horizon 2020. La loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche vise à favoriser la réussite étudiante et à permettre à au moins 50 % de chaque classe d’âge d’obtenir un diplôme de l’enseignement supérieur.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 241 -->
 
 Les enseignements post-baccalauréat assurés dans les lycées sont organisés dans les sections de techniciens supérieurs (STS) et assimilés, ainsi que dans les classes préparatoires aux grandes écoles (CPGE). L’accès à ces filières est sélectif et l’admission se fait sur dossier.
 
@@ -8009,7 +7776,6 @@ Cette action présente les aides apportées à des élèves identifiés par leur
 Les élèves intellectuellement précoces (EIP) font partie des élèves à besoins éducatifs particuliers. Il s'agit de leur proposer des aménagements appropriés afin de leur permettre de développer pleinement leurs potentialités et d’éviter l’installation de difficultés passagères ou durables pouvant aller jusqu'à l'échec scolaire. La scolarité peut être accélérée en fonction du rythme d'apprentissage de l'élève. Dans chaque académie, un référent, interlocuteur privilégié pour les familles et la communauté éducative, est chargé du suivi de cette problématique.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Une attention particulière doit être accordée  à ces élèves, pour qu'ils puissent être scolarisés en milieu ordinaire. À cet effet, depuis la rentrée 2013, chaque enseignant ayant en charge un élève intellectuellement précoce dispose sur le portail internet Éduscol des ressources permettant de faciliter la scolarisation de ces élèves.
 
@@ -8040,7 +7806,6 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des cha
 L’article L.111-1 du code de l’éducation précise que le service public d’éducation doit veiller à l’inclusion scolaire de tous les enfants, sans aucune distinction. Il consacre ainsi une approche nouvelle : quels que soient les besoins particuliers de l’élève, c’est à l’école de s’assurer que l’environnement est adapté à sa scolarité.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 243 -->
 
 Deux décrets sont venus modifier la réglementation en matière de scolarisation des élèves en situation de handicap. Le premier (décret n° 2014-1485 du 11 décembre 2014) précise la nature du projet personnalisé de scolarisation (PPS) et les compétences des différents acteurs. Il prévoit que le document de recueil des informations sur la situation de l’élève renseigné en équipe de suivi de la scolarisation (le GEVA-Sco) et le PPS prennent des formes normalisées au plan national. Ce décret a été complété de deux arrêtés définissant respectivement un document unique national de support de rédaction du projet personnalisé de scolarisation et un GEVA-Sco national unique. Le second décret n° 2015-85 du 28 janvier 2015) prévoit que, lorsqu’elle se prononce sur une question de scolarisation, l’équipe pluridisciplinaire de la maison départementale des personnes handicapées (MDPH) comprend nécessairement un enseignant. Il facilite la présence de personnalités extérieures pouvant apporter une expertise au sein des réunions de l’équipe pluridisciplinaire.
 
@@ -8065,7 +7830,6 @@ La mise en ligne de modules de formation destinés aux enseignants non spéciali
 Par ailleurs, le certificat d’aptitude professionnelle aux pratiques de l’école inclusive (CAPPEI) , créé par le décret n° 2017-169 du 10 février 2017 est venu remplacer le CAPA-SH pour les enseignants du premier degré et le 2CA-SH, pour ceux du second degré. Cette certification est désormais commune aux enseignants du premier degré et second degrés dans le secteur public comme dans le privé sous contrat, et atteste de la qualification professionnelle des enseignants pour l’accompagnement des élèves à besoins éducatifs particuliers liés à une situation de handicap, de grande difficulté scolaire ou à une maladie.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p244-t136 pages=244 -->
 - **Titre** : Élèves handicapés scolarisés dans les établissements privés sous contrat
@@ -8108,7 +7872,6 @@ L’aide à la recherche du premier emploi (ARPE), mise en place depuis la rentr
 Les fonds sociaux attribués aux collèges et lycées sont destinés à faire face à des situations difficiles que peuvent connaître certains élèves ou leur famille pour assurer les dépenses de scolarité ou de vie scolaire (par exemple aide à l’achat de matériels pédagogiques, de manuels scolaires dans les lycées, aide au paiement des frais de cantine). Ils permettent également de mieux prendre en charge, en complément des bourses, les difficultés financières des familles dont la situation change en cours d’année scolaire. Il s’agit d’aides exceptionnelles, financières ou en nature.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 245 -->
 
 <!-- tableau id=p245-t156 pages=245 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8149,7 +7912,6 @@ Les crédits de bourses par dispositif se répartissent comme suit sur l’anné
 L’effort engagé depuis 2015 dans le cadre du plan de grande mobilisation de l’École pour les valeurs de la République s’inscrivant en cohérence avec les préconisations du rapport sur « la grande pauvreté et la réussite scolaire », est maintenu pour 2018. La dotation prévue permettra de continuer à faire face à l’accroissement du nombre de familles touchées par des difficultés économiques, notamment en favorisant l’accès à la restauration scolaire des élèves de familles défavorisées. Elle permet également de prendre en charge les changements de situation des familles en cours d’année scolaire, que le calendrier d’examen des demandes des bourses ne permet pas toujours de couvrir.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 09 9,0 %
 
@@ -8194,7 +7956,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 Le forfait d’externat, régi par l’article L.442-9 du code de l’éducation, représente, en 2018, 98  % de la dépense au titre de l’action 09 du programme. Il est versé aux établissements d’enseignement privés pour chacun de leurs élèves inscrits dans une classe sous contrat d’association avec l’État. Le montant alloué pour chaque élève varie en fonction de la formation qu’il suit ; les divers taux sont fixés par un arrêté interministériel annuel.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 247 -->
 
 Pour 2018 , il est prévu d’augmenter le niveau des crédits de  6,9 M€. Il est tenu compte de l’accroissement prévisionnel des effectifs d’élèves à la rentrée scolaire 2017  (+ 1,30 %), de l’évolution de leur répartition entre les diverses formations et de la revalorisation des taux au regard des variations de rémunération et des taux d’encadrement des personnels non enseignants.  Au total, il est prévu de verser 664 099 146€ au titre du forfait d’externat.
 
@@ -8235,7 +7996,6 @@ Dans le cadre de la réforme du collège, de nouveaux programmes d’enseignemen
 Dans le cadre d’une convention entre l’État et le principal réseau d’établissements d’enseignement privés (convention du 1er octobre 2009), ce dernier perçoit une subvention pour coordonner et mettre en œuvre le dispositif auprès de tous les établissements privés sous contrat d’association qui ont élaboré un projet d’accompagnement éducatif.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Cet accompagnement permet de prendre en charge des élèves après les cours. Il regroupe quatre domaines d’intervention : la pratique artistique et culturelle, la pratique sportive, l’aide au travail scolaire et l’apprentissage de l’anglais oral.
 
@@ -8268,7 +8028,6 @@ L’État prend à sa charge le paiement forfaitaire de leurs droits aux auteurs
 - utilisation des œuvres cinématographiques et audiovisuelles : accord signé avec la Société des producteurs de cinéma et de télévision (PROCIREP), dans les mêmes conditions qu’avec la SACEM.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 249 -->
 
 Le champ de ces conventions couvre l’ensemble de l’enseignement scolaire : les écoles, collèges et lycées publics ( cf. programmes 140 et 141), ainsi que tous les établissements privés sous contrat.
 
@@ -8304,7 +8063,6 @@ L'adossement de la formation initiale à la recherche doit trouver son prolongem
 La formation continue des enseignants a vocation à accompagner les évolutions pédagogiques et les orientations ministérielles et à permettre aux personnels de développer leurs compétences professionnelles et d’affiner leurs pratiques en fonctions des évolutions qui affectent l’exercice de leur métier. Depuis le 1 er janvier 2017, le CPF (congé professionnel de formation) remplace le DIF (droit individuel à la formation). Il permet aux enseignants de disposer de 24 heures de formation par an cumulables sur 8 ans, soit 150 heures au total pour développer de nouvelles compétences.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 À partir de la rentrée 2017, les enseignants du premier comme du second degré bénéficieront de sessions de formation continue supplémentaires chaque année afin d’être mieux préparés et accompagnés dans leur métier et durant toute leur carrière, et pour renforcer les liens avec la recherche, facteur d’innovation.
 
@@ -8343,7 +8101,6 @@ Le montant des crédits consacrés à la formation continue dans l’enseignemen
 Le montant de crédits inscrits au PLF 2018 s’élève à  37 027 632 €. Destinée à être versée aux organismes de formation continue (la Fédération des associations pour la formation et la promotion professionnelles dans l’enseignement catholique – FORMIRIS — et 14 autres associations), cette dotation permettra notamment de poursuivre les efforts d’accompagnement de la réforme du collège. Elle comprend également une enveloppe destinée à financer les sessions de formation continue supplémentaires dont bénéficie tout enseignant à partir de la rentrée 2017.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 251 -->
 
 ACTION N° 11 2,4 %
 
@@ -8396,7 +8153,6 @@ Les crédits d’action sociale en faveur des personnels enseignants sont égale
 Les conditions de cessation d’activité de certains maîtres contractuels ou agréés des établissements d’enseignement privé sous contrat sont, conformément au principe de parité posé à l’article L. 914-1 du code de l’éducation, identiques à celles des enseignants du public. Aussi un régime temporaire de retraite des maîtres de l’enseignement privé (RETREP) a-t-il été mis en place, afin de permettre aux maîtres du privé, qui relèvent pour le risque vieillesse du régime général de sécurité sociale, de bénéficier d’une retraite à taux plein aux mêmes conditions d’âge que leurs collègues du public. En 2011, pour satisfaire au principe de parité des conditions de cessation d’activité des maîtres de l’enseignement privé et de leurs collègues du public, le RETREP a été modifié pour prendre en compte deux dispositions de la loi n°2010-1330 du 9 novembre 2010 concernant le relèvement de l’âge légal de départ à la retraite et l’augmentation de la durée de service nécessaire pour pouvoir prétendre à un départ à la retraite anticipé dans le cadre de la réalisation de services actifs.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Au terme de la montée en charge de ces réformes, l’ouverture du RETREP intervient désormais :
 
@@ -8441,7 +8197,6 @@ Une dotation de 1 200 000 € est prévue pour couvrir le financement des politi
 Les visites médicales obligatoires de contrôle, d’expertise et d’embauche des enseignants des établissements privés sous contrat (hors accidents de service et maladies professionnelles), effectuées par un médecin sans lien juridique avec l’État sont assimilées à des prestations de service. La prévision de dépense pour 2018 au titre des contrôles médicaux obligatoires est de 300 000 €.
 
 <!-- p. 253 -->
-<!-- entete-page: PROGRAMME 214 -->
 
 # Soutien de la politique de l'éducation nationale
 
@@ -8460,7 +8215,6 @@ Les visites médicales obligatoires de contrôle, d’expertise et d’embauche 
 <!-- /sommaire -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de l'éducation nationale Programme n° 214 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8497,7 +8251,6 @@ La déclinaison des objectifs par l’ensemble des services en charge de la mise
 Ainsi, les valeurs cibles des indicateurs du programme soutien proposées sur la période 2018-2020, tiennent compte des effets attendus de ces mesures destinées à bâtir l’École de la confiance.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale PROJET ANNUEL DE PERFORMANCES Programme n° 214 255 -->
 
 ### Objectif n°1 : « Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire »
 
@@ -8522,7 +8275,6 @@ L’amélioration du dispositif de remplacement des enseignants constitue une pr
 Le nouveau cadre de gestion des agents contractuels harmonise les conditions de recrutement, d’emploi, de rémunération et d’évaluation professionnelle des agents contractuels du ministère chargés des fonctions d’enseignement, d’éducation et d’orientation en formation initiale. La constitution et la fidélisation de viviers de contractuels favorisent une mobilisation efficace de ces derniers en matière de couverture de postes vacants et concourent ainsi à l’objectif général de réussite de la rentrée.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de l'éducation nationale Programme n° 214 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 La prise en charge des besoins spécifiques des élèves, la mise en œuvre de pratiques pédagogiques adaptées favorisant notamment le travail en équipe dans les écoles relevant de l’éducation prioritaire est un objectif essentiel des mesures ministérielles. Les dispositifs mis en œuvre en matière RH sont de plusieurs natures : d’ordre statutaire, en matière d’organisation du service, indemnitaire, en matière de reconnaissance de sujétions spécifiques et de gestion, en particulier des mobilités, par l’octroi de bonifications liées à la durée d’exercice.
 
@@ -8549,7 +8301,6 @@ Les actions entreprises par les services centraux et déconcentrés portent sur 
 - la généralisation des services facturiers et des centres de services partagés, dans un objectif d’efficience de la chaîne de la dépense (visibilité accrue de la dépense publique, simplification, fluidité et sécurisation des processus de la dépense, professionnalisation des acteurs,…). Ainsi, l’ensemble des académies (hors outre-mer) et l’administration centrale auront rejoint la nouvelle organisation financière partagée avec les directions régionales des finances publiques. Cette nouvelle organisation prolonge la création des plate-formes de mutualisation dans d’autres domaines d’activités (bourses, gestion des ressources humaines pour les enseignants du premier degré, examens et concours, etc.). Cette démarche induit une baisse des coûts fixes et d’exploitation (indicateurs 3.1 et 3.2) ; -la réalisation des schémas pluriannuels de stratégie immobilière des services centraux et les schémas directeurs immobiliers régionaux des services déconcentrés qui visent notamment à accompagner les réorganisations conduites par le MEN. Cette démarche, qui s’inscrit dans les orientations fixées par la direction de l’immobilier de l’État (DIE) comprend à la fois des projets de grande envergure (regroupement « rectorat / DSDEN chef-lieu ») et de nombreuses opérations de moindre ampleur visant à diminuer le nombre d’implantations différentes au sein d’une même ville ; elle contribue à réduire les surfaces occupées et à maîtriser les coûts d’entretien et de fonctionnement du parc immobilier (indicateur 3.3). Les projets les plus importants sont suivis dans le cadre de l’indicateur 3.4 (respect des coûts et délais des grands projets) ; -la maîtrise des coûts par une politique d’achat, en lien avec les orientations de la direction des achats de l’État (DAE), développée aux niveaux national et local, qui répondent, dans le cadre de plans d’actions des achats, à un triple objectif de rationalisation de la fonction et du processus d’achat, de performance économique, et de responsabilité économique, sociale et environnementale. L’organisation centrale et déconcentrée de la fonction achats au MEN ainsi que la professionnalisation des acheteurs contribuent à accroître le potentiel d’économies réalisables (indicateur 3.5), -la construction des grands systèmes d’information (programme SIRH pour la gestion des ressources humaines, Cyclades pour la gestion des examens et des concours, Op@le pour la gestion budgétaire et comptable des établissements,…) et leur interopérabilité constituent un enjeu majeur pour l’efficience des fonctions support du MEN. Dans ce cadre, le renforcement du pilotage stratégique des systèmes d’information, en lien avec les orientations de la direction interministérielle du numérique et du système d’information et de communication de l’État (DINSIC), doit permettre d’améliorer la qualité du service apporté tout en garantissant la soutenabilité budgétaire.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale PROJET ANNUEL DE PERFORMANCES Programme n° 214 257 -->
 
 Au même titre que pour certains projets immobiliers, les coûts et les délais de ces projets informatiques sont suivis dans l’indicateur 3.4.
 
@@ -8581,7 +8332,6 @@ Cette performance illustre la mobilisation de tous les acteurs du programme en v
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8614,7 +8364,6 @@ Source des données : MEN - SG-DGRH Champ : France métropolitaine + DOM (enseig
 L’ambition pédagogique pour la réussite de tous les élèves induit une priorité accordée à la préparation de l’acquisition des savoirs fondamentaux en maternelle et une maîtrise des savoirs fondamentaux en élémentaire, puis à l’accompagnement personnalisé et à l’orientation au collège. Le lycée doit préparer aussi bien à une insertion professionnelle rapide et réussie qu’à la poursuite d’études supérieures. La conduite d’une politique volontariste de recrutement et de formation des personnels enseignants devrait permettre d’accompagner les mesures significatives d’évolution du système éducatif, dont le dédoublement des classes de CP en réseau d’éducation prioritaire (REP+), pour lutter contre les inégalités dès le plus jeune âge.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 259 -->
 
 Pour le premier degré, les prévisions 2017 et 2018 sont maintenues à moins de 750 postes vacants pour près de 46 500 écoles (contre une réalisation en 2016 à 1 008 postes vacants). La cible 2020 est fixée à moins de 500 postes vacants eu égard à l’évolution tendancielle de ces dernières années (cf. données ci-après). La rentrée scolaire 2017 s’inscrit dans un contexte d’augmentation du nombre de postes offerts aux concours (+0,7 % par rapport à 2016) engagé depuis 2014. Ainsi, le ratio admis/présents a pu progresser de plus de 6 points entre 2014 et 2017 (32,5 % à la session 2014, 38,2 % à la session 2015, 38,5 % à la session 2016 et 38,8 % à la session 2017). Ces différents constats se sont traduits par une baisse du nombre de postes non pourvus depuis 2013 passant de 1 390 en 2013 à 1 008 en 2016. Au regard de cette trajectoire, la prévision est ramenée à un nombre d’emplois vacants inférieur à 750 en 2018 et à une cible inférieure à 500 emplois en 2020.
 
@@ -8650,7 +8399,6 @@ Les données relatives aux examens (diplôme national du brevet – DNB, certifi
 - « IMAG’IN » (gestion des examens et des concours) pour les indemnités de jurys et d’aide au déroulement des épreuves (titre 2) et les frais de déplacement (hors titre 2) ;
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - « CHORUS » pour les frais d’organisation (hors titre 2) ;
 
@@ -8687,7 +8435,6 @@ BAC : la prévision du coût 2017 (session 2016) est maintenue à une valeur inf
 - l’harmonisation de l’organisation des baccalauréats général et technologique avec celle du baccalauréat professionnel, à partir de la session 2016 (décret n°2015-1351 du 26 octobre 2015). Ainsi, les candidats qui ont échoué à l’examen peuvent demander le bénéfice des notes égales ou supérieures à 10 pendant les cinq sessions suivantes. En outre, en prévoyant des « épreuves » et non des « sessions » de remplacement, les candidats sont autorisés à passer en septembre les seules épreuves où ils étaient absents, pour cause de force majeure dûment constatée à l’issue de l’année scolaire écoulée.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 261 -->
 
 - la mise en place de l’épreuve facultative d’éducation physique et sportive pour les candidats au baccalauréat professionnel (arrêté du 7 juillet 2015) ;
 
@@ -8710,7 +8457,6 @@ En outre un nombre important d’épreuves d’admission des concours du second 
 Les effectifs dédiés à la mission enseignement scolaire font du MEN le premier employeur public avec plus d’un million d’agents dont plus de 800 000 enseignants du public. La gestion des ressources humaines constitue donc un enjeu majeur. Sa qualité est une condition indispensable à la réalisation d’une politique éducative ambitieuse destinée à 12 millions d’élèves. Les grands axes d’actions retenus pour cet objectif portent sur le recrutement, la formation, l’efficience de la gestion des ressources humaines et l’efficacité du remplacement des personnels enseignants. Le recrutement : l’objectif est de garantir un recrutement adapté quantitativement et qualitativement. Par ailleurs, le MEN a pour objectif de favoriser l’insertion professionnelle des personnes en situation de handicap (indicateur 2.1). La mise en œuvre des plans d’actions depuis 2008 a permis de faire progresser les différents aspects de la politique ministérielle en la matière, notamment à travers une offre de recrutement maintenue (soit 540 postes en moyenne par an au titre du plan 2017-2019).
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Le Président de la République a fait du handicap une priorité. Le ministère de l’Éducation nationale, en lien avec le secrétariat d’État chargé des personnes handicapées, a fait de l’inclusion à l’École des personnes en situation de handicap un axe majeur de son action. Le nouveau plan 2017-2019 s’inscrit dans plusieurs des axes retenus sur le changement de regard de la société et la mobilisation des employeurs. Seront mis en œuvre la consolidation des dispositifs ou l’ouverture du recrutement par la voie contractuelle à d’autres corps, le déploiement des actions de sensibilisation, de formation et d’accompagnement.
 
@@ -8735,7 +8481,6 @@ Précisions méthodologiques
 Source des données : MEN-MESRISG-DGRH (MIPH - Mission à l'intégration des personnels handicapés)
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 263 -->
 
 Champ : Enseignants et non enseignants (y compris enseignement privé et enseignement supérieur pour les établissements qui ne sont pas entrés dans les responsabilités et compétences élargies, les autres effectuant leur propre déclaration auprès du FIPHFP), France métropolitaine + DOM. Mode de calcul : Cet indicateur répond à la définition de la circulaire budgétaire du 31 mars 2017 (guide méthodologique de la performance). Il est précisé que le taux annuel de cet indicateur est celui déclaré au FIPHFP et à la direction générale de l’administration et de la fonction publique. Depuis l’année 2010, le principe d’une campagne annuelle de recensement a été retenu. Tous les agents sont informés des droits accordés aux personnels handicapés et invités à faire connaître leurs besoins particuliers. C’est à partir de leur déclaration que les données permettant de calculer le taux d’emploi sont collectées. À l’éducation nationale, cette collecte s’opère à partir des remontées d’informations des bases de gestion (EPP, AGAPE, POPPEE et AGORA) et d’enquêtes manuelles pour certains personnels,dans l’attente que les SI support de gestion soient modifiés pour recenser les bénéficiaires de l’obligation d’emploi (les agents recrutés sur contrats aidés dans l'enseignement scolaire et lespersonnels d’inspection et de direction gérés depuis 2015 dans SIRHEN). En ce qui concerne les établissements d’enseignement supérieur, les données sont recueillies, à compter de 2016, par voie d’enquêtes automatisées via le portail Galaxie et non plus d’enquêtes manuelles. Il convient de préciser que les personnels relevant des universités et établissements passés en responsabilités et compétences élargies (loi n° 2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités), sont exclus du périmètre de l’indicateur (ces établissements effectuent depuis 2015 leur propre déclaration). Dans un souci d’harmonisation entre l’ensemble des ministères, les taux portés pour chaque année N figurant dans le tableau correspondent bien à la réalisation de l’année N (les données d’une année N ne peuvent être complétées qu’en juillet de l’année N+1).
 
@@ -8768,7 +8513,6 @@ Source des données : MEN - SG-SAAM / SG-DGRH / SG-DAF Champ : France métropoli
 - Les effectifs de gérants sont exprimés en équivalent temps plein travaillé (ETPT) et les effectifs gérés en personnes physiques. Les personnels vacataires ne sont pas pris en compte.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - Les agents considérés comme gérants comprennent l’ensemble des personnels des services centraux et déconcentrés affectés à la gestion des ressources humaines sous tous ses aspects : gestion des carrières, liquidation de la paie, suivi des conditions de travail, pilotage de la politique RH et des compétences, formation et gestion des pensions.
 
@@ -8803,7 +8547,6 @@ La baisse significative des surnombres disciplinaires depuis plusieurs années e
 Compte tenu de la complexité de la répartition disciplinaire des enseignements, la persistance d’un volume frictionnel de surnombres ne peut être écartée. Il est estimé à moins de 850 ETP en 2017 et en 2018 et à moins de 800 en 2020.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 265 -->
 
 Rapporté à l’ensemble de la population enseignante du second degré, ce sureffectif disciplinaire représente une part résiduelle de 0,2 % des enseignants affectés.
 
@@ -8849,7 +8592,6 @@ Les deux sous-indicateurs du second degré mesurent l’efficacité et l’effic
 - numérateur : nombre de jours de remplacement ou de suppléance d’une durée supérieure ou égale à 15 jours assurés pendant une année scolaire par le potentiel de remplacement (titulaire sur zone de remplacement – TZR, maîtres auxiliaires garantis d’emploi – MAGE) et les contractuels (en CDI ou CDD) ;
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - dénominateur : nombre de jours de remplacement ou de suppléance d’une durée supérieure ou égale à 15 jours ayant fait l’objet d’une demande de remplacement pendant une année scolaire. Taux d’optimisation du potentiel de professeurs remplaçants :
 
@@ -8884,7 +8626,6 @@ Le taux d’efficacité du remplacement est maintenu à 97,5 % en 2017 et 2018 e
 Malgré la multiplicité des disciplines enseignées (130 disciplines « principales ») et la répartition géographique des enseignants dans 7 850 lycées et collèges la mobilisation des services académiques en vue de la meilleure utilisation possible du potentiel de remplacement et le recrutement complémentaire d’agents contractuels permettent une optimisation de la couverture des besoins. En effet, les services académiques utilisent efficacement les leviers à leur disposition. D’une part, celui relatif au découpage des zones de remplacement (zonage différent en fonction des disciplines, qui peut être départemental ou académique). D’autre part, l’emploi des titulaires sur zone de remplacement (TZR) dans les disciplines connexes.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 267 -->
 
 ### OBJECTIF N° 3
 
@@ -8928,7 +8669,6 @@ Champ : France métropolitaine (hors SIEC et ESEN) + DOM + COM (hors Nouvelle-Ca
 Les projections de coûts 2017 à 2020 sont élaborées en tenant compte des évolutions du périmètre des dépenses et de la poursuite des efforts de maîtrise des dépenses.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 #### Indicateurs : « fonctionnement courant »
 
@@ -8954,7 +8694,6 @@ Source des données : MEN- SG-DNE (sources : CHORUS, INDIA REMU, SERACA, tableau
 Champ : France métropolitaine + DOM hors Mayotte Mode de calcul : cet indicateur répond à la définition de la circulaire budgétaire n° DF-2PERF-17-3054 du 31 mars 2017 (guide méthodologique de la performance). Depuis le PAP 2017, la méthode de calcul du ratio d’efficience bureautique évolue consécutivement au déploiement d’un nouveau référentiel d’activités informatiques au 1er janvier 2016. En effet, dans le cadre de l’objectif d’optimisation des dépenses du système d’information de l’État, la Direction interministérielle du numérique et des systèmes d'information et de communication de l’État (DINSIC), avec l’appui de la direction du budget, souhaite développer des instruments financiers adaptés au pilotage du système d’information. À ce titre, les dépenses informatiques font l’objet d’un suivi précis et rapproché de la DINSIC, qui en anime l’analyse interministérielle, en lien avec les secrétaires généraux des ministères, afin de dégager des objectifs collectifs et déclinés par ministère. Pour rendre opérant ce suivi renforcé au niveau interministériel, l’ensemble des programmes budgétaires concernés a mis en œuvre un référentiel des activités des systèmes d’information et de communication commun. Dans ce contexte, toutes les réalisations passées ont été recalculées.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 269 -->
 
 Ainsi, l’indicateur comprend :
 
@@ -9003,7 +8742,6 @@ Source des données : MEN - SG-SAAM Champ : France métropolitaine + DOM + COM M
 Les surfaces SUN (surfaces utiles nettes) et SUB (surfaces utiles brutes) sont extraites de l’application RT via l’application OAD pour les services déconcentrés et du SPSI de l’administration centrale (données actualisées au 31/12/2016). Les salles de formation sont comptabilisées en SUB mais ne sont pas prises en compte dans les SUN.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Ratio SUN / Poste de travail Le nombre de postes de travail correspond aux résidents administratifs des locaux retenus pour les calculs de surfaces ci-dessus exerçant une activité régulière, à temps complet ou partiel. Il s’agit des agents, des consultants, des personnels externes, des intérimaires, des stagiaires, exclusion faite des agents techniques des services généraux (agents techniques de maintenance et d’exploitation, agents d’entretien, personnel de restauration, agents de sécurité, hôtesse d’accueil et d’orientation, agents courrier, jardiniers, reprographes, chauffeurs). Depuis janvier 2016, les données utilisées sont extraites de deux nouveaux outils informatiques métiers déployés par France Domaine dans les administrations centrales et les services déconcentrés (et prochainement dans les opérateurs) :
 
@@ -9034,7 +8772,6 @@ Par rapport à l’année précédente, la prévision actualisée 2017 (13,1 m²
 La cible 2020 intègre une diminution des superficies par rapport à la prévision 2018, toutefois masquée par une augmentation des superficies domaniales. Les résultats traduisent une rationalisation immobilière et une politique de regroupement dans des locaux domaniaux avec abandon de surfaces locatives. Les opérations correspondantes concernent principalement le relogement des services du rectorat de Lille/DSDEN du Nord, du rectorat de Nancy-Metz/DSDEN de Meurthe-et-Moselle, des services académiques à Clermont-Ferrand, des services du rectorat de
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 271 -->
 
 Montpellier, de la DSDEN du Loir-et-Cher et des circonscriptions IEN de Dijon. Sur ces bases, le ratio d’occupation devrait rester stable à hauteur de 13,1 m² SUN/poste de travail.
 
@@ -9063,7 +8800,6 @@ Pour les services déconcentrés, le ratio « entretien lourd/SUB » prévu sur 
 Pour l’administration centrale, l’évolution des coûts d’entretien lourd correspond à la cible d’avancement des opérations de travaux programmées en cours de réalisation (livraison de l’opération de restauration des façades sur cours intérieures du 110 rue de Grenelle, reconstruction de la façade du bâtiment Langevin (site Descartes), réfection des installations électriques courant fort – courant faible de l’ensemble du site Descartes, remplacement des ascenseurs des sites MEN), et qui démarrent en 2018 (mise aux normes du poste central de sécurité dont sécurité incendie (PCS SSI) et des étanchéités des toitures du site Descartes…).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 3.4 transversal Respect des coûts et délais des grands projets
 
@@ -9101,7 +8837,6 @@ Le projet SIRH (ex-SIRHEN), système d’information des ressources humaines de 
 La réhabilitation des bâtiments pérennes de l’administration centrale du MEN (hors site « Descartes ») porte sur la mise aux normes et la sécurité des sites. Les travaux visent un triple objectif : respect des normes de performance immobilière (dont ratio 10 m²/ agent), suivi des recommandations issues du Grenelle de l’environnement et amélioration des conditions de travail des personnels. La réhabilitation du site « Descartes » de l’administration centrale du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI), concerne principalement la mise aux normes (sécurité incendie, électrique et ascenseurs), ainsi que la reconstruction de la façade d’un bâtiment (Langevin). Ces travaux s’inscrivent dans le cadre d’un schéma directeur validé par la préfecture de police de Paris qui définit l’ensemble des opérations à conduire. Ce site comprend un bâtiment (Boncourt) classé aux monuments historiques. Le financement de l’opération est essentiellement assuré par le programme 723. Dans les services déconcentrés, l’opération à conduire sur le site de l’ancienne école des mines de Nancy permettra de rapprocher les services du rectorat de Nancy-Metz, de la direction des services départementaux de l’éducation nationale de Meurthe-et-Moselle, de la structure CANOPE et de la délégation régionale de l’ONISEP (DRONISEP), ainsi que les circonscriptions d’inspection du premier degré (IEN) nancéiennes. L’opération de regroupement des services du rectorat de la Martinique consiste à restructurer l’implantation principale du rectorat (site Terreville), afin de pouvoir regrouper sur ce site les agents installés dans deux autres implantations. Elle nécessite, entre autres, d’importants travaux portant sur la climatisation, le renouvellement d’air et les façades vitrées, ainsi que des travaux de densification du site.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 273 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -9134,7 +8869,6 @@ Quant à la durée de l’opération, elle est prolongée du fait du déménagem
 En ce qui concerne le projet de la Martinique, l’opération de regroupement des services académiques en une seule implantation (site Terreville) au lieu de deux (sites Terreville et Tartenson) estimée à 9,7 M€, qui devait être réalisée en 2016 a connu des évolutions. Il était en effet apparu nécessaire de traiter le confortement sismique du bâtiment non prévu initialement. Cette opération ne pouvant pas être réalisée en site occupé compte tenu de la nature des travaux, un relogement provisoire des services doit être envisagé. Dans ces conditions, le coût global de l’opération s’avérant très élevé, sa pertinence économique a été remise en cause et comparée à d’autres solutions, notamment un relogement par voie locative. Ce projet fait l’objet d’une analyse commune entre la direction de l’immobilier de l’État (DIE) et le MEN en vue d’une redéfinition. Au regard de ces éléments le projet conçu à l’origine n’est plus d’actualité.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 3.5 transversal Efficience de la fonction achat
 
@@ -9177,7 +8911,6 @@ Concernant les projets de type « marchés ou assimilés », la méthode de calc
 - la mise à disposition dans CHORUS de restitutions dédiées au pilotage de la gestion et de l’activité.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 275 -->
 
 En 2016, la DAE a mis à disposition des ministères un nouvel outil décisionnel axé sur les problématiques de l’achat (CHORUS ODA). Il permet d’affiner l’analyse et le suivi de la dépense avec une plus grande précision de la valorisation des économies achats et des économies budgétaires.
 
@@ -9218,7 +8951,6 @@ Par ailleurs, les éléments pour la définition des prévisions 2018 et cible 2
 Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 5,8 M€ calculé au prorata temporis sur les achats 2017. Les 10,2 M€ restant correspondent aux économies achats escomptées au regard des éléments de programmation pluriannuelle recueillis en début d’année 2017.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9261,7 +8993,6 @@ Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 277 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9302,7 +9033,6 @@ Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p278-t237 pages=278 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9329,7 +9059,6 @@ Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 279 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9370,7 +9099,6 @@ Transferts entre programmes de la mission : 151 emplois (+ 151 ETPT) 10 emplois 
 1 emploi (+1 ETPT) de personnel d’encadrement est transféré en provenance du programme 140 « Enseignement scolaire public du premier degré » ; Ces mesures correspondent à des ajustements techniques des plafonds d’emplois demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 50 emplois (+50 ETPT) de personnels administratifs sont transférés à partir du programme 141 « Enseignement scolaire public du second degré » au titre de la réalisation du schéma d’emplois 2017, le partage entre les besoins des établissements (EPLE) et des services académiques étant in fine différent de l’hypothèse initiale ;
 
@@ -9405,7 +9133,6 @@ Les données figurant dans la colonne « Effet des mesures de transfert pour 201
 Les données figurant dans la colonne « Effet des corrections techniques  pour 2018» correspondent au transfert de 3 emplois  hors État du réseau Canopé vers le SIEC.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 281 -->
 
 <!-- tableau id=p281-t148 pages=281 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -9445,7 +9172,6 @@ Ces agents appartiennent pour 26 % à un corps de catégorie A, pour 28 % à un 
 La masse salariale intègre les rémunérations principales et accessoires qui leur sont versées ainsi que les cotisations et les prestations sociales afférentes. Elle comprend également une partie des crédits consacrés à la formation et à l’action sociale de ces personnels.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -9504,7 +9230,6 @@ Par convention, la rubrique « Services régionaux » regroupe les effectifs des
 S'agissant des prestations sociales, le montant alloué aux allocations de retour à l'emploi  (ARE) de 4,0 M€ recouvre les dépenses relatives à l'aide au retour à l'emploi et à l'aide à la création ou à la reprise d'entreprise. Le nombre de bénéficiaires prévisionnel est  de 415 agents.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 283 -->
 
 ### EVOLUTION DE LA DEPENSE DE PERSONNEL
 
@@ -9561,7 +9286,6 @@ Cotisations sociales (part employeur) : 601,8 M€ se répartissant ainsi :
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 13,4 M€.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p284-t140 pages=284 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -9613,7 +9337,6 @@ L’hypothèse retenue dans le cadre de l’élaboration du PLF 2018 est celle d
 Les montants présentés seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 285 -->
 
 <!-- tableau id=p285-t162 pages=285 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -9648,7 +9371,6 @@ Une enveloppe destinée à financer  à hauteur de 2,9 M€ la mise en œuvre du
 Afin de pallier les limites réglementaires, techniques et ergonomiques du SI OCEAN (9 applications existantes permettant la gestion des examens des élèves et des concours de recrutement des personnels dont enseignants), le ministère a planifié en 2006 le développement d’une nouvelle application, ayant vocation à répondre durablement aux enjeux de gestion de ses examens et concours, de l’inscription des candidats jusqu’à la publication de leurs résultats en passant par la correction des copies. Le diplôme national du brevet (DNB) pour l’ensemble des académies (plus de 830 000 candidats), les épreuves anticipées du baccalauréat sur huit académies expérimentatrices (environ 115 000 candidats) et les concours administratifs déconcentrés (plus de 108 000 candidats) sont d’ores-et-déjà gérés dans Cyclades. Le prochain palier du projet pour la session 2018 permettra à Cyclades de généraliser la gestion des épreuves anticipées du baccalauréat ainsi que la gestion des concours enseignants du 1er degré. Cyclades couvrira ainsi progressivement l'intégralité des examens et concours à la session 2021. Cyclades est notamment le cadre privilégié pour mettre en œuvre la certification numérique des diplômes pour simplifier le traitement des 80 000 demandes d’attestations par an et pour sécuriser l’utilisation du diplôme. La dématérialisation de la correction des copies est un autre axe désormais envisageable sur le socle technique de Cyclades.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p286-t168 pages=286 -->
 | Année de lancement du projet | 2010 |
@@ -9699,7 +9421,6 @@ Les bénéfices attendus du projet Cyclades sont :
 - Une forte évolutivité vers la dématérialisation. À terminaison (2021), le périmètre de Cyclades portera sur 3 millions de candidats aux examens et concours, conduisant à une mobilisation annuelle de 4 700 centres d'examens et 200 000 correcteurs pour gérer 21 millions de copies et 30 millions de notes par session. La gestion de l'archivage sera alors de l'ordre de 60 millions de documents.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 287 -->
 
 ### REFONTE GFC-RCBC
 
@@ -9741,7 +9462,6 @@ L’application Refonte GFC-RCBC concerne la gestion budgétaire et comptable en
 Le projet Refonte GFC-RCBC offre des gains métiers résultant de l’amélioration de la qualité comptable et de la dématérialisation des pièces des comptes. En outre, ce projet permettra de sécuriser les données comptables dans un environnement technologique moderne.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### OPER@ (SI PAIE DES EPLE)
 
@@ -9796,7 +9516,6 @@ Le coût et la durée du projet OPER@ (ex- SI Paie en EPLE) suivent la méthodol
 L'estimation faite en 2014 portait sur quatre ans. Une seule version « Refonte du SI-Paie en EPLE » était prévue, avec ajout des nouveaux services (infocentre, reporting, modernisation des processus, déclaratif efficient). Dans le prolongement de l’étude Mareva menée lors du premier trimestre 2015, le comité directeur a validé le scénario prévoyant pour OPER@ deux versions successives, la seconde intégrant l’ajout d’un service portail et la dématérialisation.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 289 -->
 
 Aussi, le ministère a décidé de généraliser la solution à l’ensemble des établissements en 2019 et 2020, par vagues successives.
 
@@ -9834,7 +9553,6 @@ Le programme SIRHEN vise à rénover et à faire progresser les systèmes d'info
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -9886,7 +9604,6 @@ La refondation du programme SIRHEN, débutée en 2015, permet le respect du budg
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 291 -->
 
 La construction de SIRHEN s'inscrit dans les travaux de modernisation SIRH / SI PAYE pilotés par la DINSIC et dans la stratégie interministérielle de rationalisation et de modernisation des SI. Les gains qualitatifs peuvent se décliner en gains métier et en gains techniques. Gains métier
 
@@ -9923,7 +9640,6 @@ Outre l’adéquation aux exigences découlant de l’instruction comptable M9-6
 - la conservation et le développement des qualités de l’application informatique : sécurité et performances.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Une étude d’opportunité conduite en 2015 a mis en évidence l’intérêt du recours à un progiciel. Un dialogue compétitif lancé en avril 2016 s’achèvera en septembre 2017 pour une attribution en février 2018, échéance à partir de laquelle sera lancée la phase opérationnelle de construction de la solution, dont le déploiement doit débuter à partir de 2020.
 
@@ -9973,7 +9689,6 @@ Les bénéfices attendus du projet OP@LE sont :
 - une meilleure capacité d’évolution à la réglementation.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 293 -->
 
 <!-- tableau id=p293-t168 pages=293 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -10000,7 +9715,6 @@ Les bénéfices attendus du projet OP@LE sont :
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -10036,7 +9750,6 @@ Les bénéfices attendus du projet OP@LE sont :
 Les engagements non couverts par des CP au 31 décembre 2017 totalisent 410,03 M€. Ces AE non couverts correspondent essentiellement à des dépenses relevant de baux nouveaux et renouvelés (185,45 M€), d’opérations immobilières (notamment 101,56 M€ pour les constructions scolaires) et de dépenses informatiques (61,7 M€ toutes opérations confondues).
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 295 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10068,7 +9781,6 @@ L’action « Pilotage et mise en œuvre des politiques éducatives » rassemble
 - les possibilités d’adaptation et d’aménagement des épreuves pour les candidats présentant un handicap ou un trouble de santé invalidant. Un rapport annuel est remis par le CSP aux ministres chargés de l’éducation nationale et de l’agriculture. Il est transmis au Parlement et au Conseil économique, social et environnemental. Le décret n° 2013-539 du 25 juin 2013 portant création du Conseil national éducation économie (CNEE) prévoit sa mise en place pour cinq ans. Il est chargé d’assurer une réflexion prospective sur l’articulation entre le système éducatif et les besoins du monde économique et sur la relation entre l’éducation, l’économie et l’emploi.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 02 3,4 %
 
@@ -10104,7 +9816,6 @@ Study), enquête internationale sur les enseignants, l’enseignement et l’app
 - PIRLS (programme international de recherche en lecture scolaire) et TIMSS (Trends in International Mathematics and Science Study) qui s’intéresse aux performances scolaires en mathématiques et en sciences, sous l’égide de l’IEA (association internationale pour l’évaluation des compétences scolaires) ;
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 297 -->
 
 - le dispositif CEDRE (cycle des évaluations disciplinaires réalisées sur échantillon), qui établit des bilans nationaux des acquis des élèves en fin d’école et en fin de collège. Il couvre les compétences des élèves dans la plupart des domaines disciplinaires en référence aux programmes. Renouvelées tous les six ans, ces évaluations permettent de répondre à la question de l’évolution du niveau des élèves au fil du temps ;
 
@@ -10139,7 +9850,6 @@ Study), enquête internationale sur les enseignants, l’enseignement et l’app
 La dotation 2016 (1 170 000 €) est majorée de 250 000 € en 2017 afin d’accompagner en 2018 quatre mesures mises en œuvre dès la rentrée 2017 : le dédoublement des classes de CP en REP+, l’adaptation des rythmes scolaires, l’aménagement de la réforme du collège et l’instauration du dispositif « devoirs faits ». Le nombre prévisionnel des missions des 246 membres des inspections générales et des 10 inspecteurs santé et sécurité au travail (ISST) est de 4 700 pour un coût moyen unitaire de 302 €. Cette prévision s’appuie sur le constat 2016.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 03 0,6 %
 
@@ -10183,7 +9893,6 @@ Les crédits dédiés à la communication du ministère s’élèvent à 4 414 1
 - les dépenses de communication réalisées en académie : 34 171 €.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 299 -->
 
 ACTION N° 04 0,7 %
 
@@ -10241,7 +9950,6 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 5 979 908 € en
 - à l’indemnisation des victimes de l’amiante, par le biais de versements au fonds d’indemnisation des victimes de l’amiante (FIVA).
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 05 0,6 %
 
@@ -10290,7 +9998,6 @@ Cette action regroupe :
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 301 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -10323,7 +10030,6 @@ Un montant de2 203 543 € en AE et CP est prévu pour financer les subventions 
 - éducative, linguistique et culturelle avec l’Amérique du Nord et les pays d’Asie dont les pays BRICS : mise en œuvre de partenariats éducatifs entre académies et États américains ; émergence et développement de coopérations franco-canadiennes d’excellence dans les domaines de la gouvernance et du pilotage des établissements scolaires et des structures administratives ; poursuite de la coopération entre la France et le Japon (programme d’échanges de lycéens) ; organisation de l’accueil et du stage en perfectionnement linguistique d’élèves taïwanais admis en CPGE scientifique ; suivi de la filière scientifique d’excellence au lycée français de Pondichéry ; promotion des sections internationales de chinois en France et des sections pilotes de langue française en Chine ; programme d’implantation d’ateliers de découverte de la langue et de la culture coréennes dans les collèges et lycées français.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - dans le domaine de l’enseignement professionnel avec des pays d’Amérique centrale et du Sud (Brésil, Colombie, Mexique) et d’Asie (Indonésie, Thaïlande, Chine, Vietnam). 3) Représentation de la France dans les instances multilatérales et promotion du système éducatif par des contributions aux activités :
 
@@ -10375,7 +10081,6 @@ Cette action regroupe :
 - pilotage de la politique statutaire et indemnitaire ainsi que de la gestion prévisionnelle des emplois, des effectifs, des carrières et des compétences des personnels ;
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 303 -->
 
 - gestion de l’ensemble des personnels (mouvement des personnels enseignants, mobilité des personnels…) ;
 
@@ -10420,7 +10125,6 @@ La direction générale des ressources humaines et les services du secrétariat 
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La prévision de dépense tient compte :
 
@@ -10464,7 +10168,6 @@ Le nombre de candidats inscrits aux concours externes (enseignement public des 1
 Nota bene : la session coïncide avec l’année scolaire, les dépenses afférentes s’exécutent sur deux exercices budgétaires (ex : la session 2016 s’exécute sur les exercices budgétaires 2016 et 2017) Les crédits prévus au titre des honoraires médicaux, qui financent les visites obligatoires de contrôle, d’expertise et d’embauche, effectuées par un médecin agréé sans lien juridique avec l’État, représentent 7 % des dépenses hors titre 2 de concours, soit 1 200 000 €.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 305 -->
 
 ### 3/ La formation : 15 388 800 € en AE et en CP
 
@@ -10512,7 +10215,6 @@ Les crédits d’action sociale inscrits sur le titre 3 représentent 24 500 000
 - à la prise en charge des honoraires médicaux (2 000 000 €) ;
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - à la réservation de logements sociaux (3 300 000 €). 1/ Les aides bénéficiant aux agents (hors titre 2) : 19 200 000 € en AE et CP Les subventions versées aux associations ou mutuelles couvrent les actions suivantes :
 
@@ -10543,7 +10245,6 @@ Les crédits d’action sociale inscrits sur le titre 3 représentent 24 500 000
 (* dont part de fonctionnement et d’équipement des restaurants administratifs)
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 307 -->
 
 #### 2/ Les honoraires médicaux : 2 000 000 € en AE et CP
 
@@ -10566,7 +10267,6 @@ S’agissant du titre 2, la prévision de fonds de concours, à hauteur de 500 0
 - à la participation du FIPHFP, pour un montant de 3 500 000 €, aux dépenses d'intégration, notamment celles relatives à l’aménagement et à l’adaptation des postes de travail, au recours à des prestataires pour la traduction en langue des signes française ou pour des formations. Cette participation s’inscrit dans le cadre d’une convention triennale 2017-2019 signée entre le FIPHFP et le MEN.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 07 6,5 %
 
@@ -10614,7 +10314,6 @@ Une dotation de 156 668 611 € en AE et en CP est destinée à couvrir une part
 - CEREQ : 6 953 787 € ;
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 309 -->
 
 - EPPPD : 2 685 884 €. Ce montant comprend la participation des opérateurs à l’effort d’économie, au titre du schéma d’emploi des établissements de -13 ETPT. En outre, il intègre le rebasage de la subvention du CNED (+3 M€ en 2018) afin de couvrir les pertes sur chiffre d’affaires qui mettent sous tension sa trésorerie, tout en n’obérant pas les capacités de développement de l’établissement.
 
@@ -10658,7 +10357,6 @@ L’action 8 a pour finalités la définition, la mise en œuvre et le pilotage 
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -10704,7 +10402,6 @@ Le fonctionnement courant recouvre les dépenses de fournitures, matériels, mob
 - documentation générale et abonnements (dépense 2016 : 1,30 M€) ;
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 311 -->
 
 - travaux d’impression et copieurs – hors location (dépense 2016 : 0,73 M€) ;
 
@@ -10747,7 +10444,6 @@ Le fonctionnement courant recouvre les dépenses de fournitures, matériels, mob
 - Loyers budgétaires : 72 530 644 € en AE et en CP Les bâtiments à usage de bureaux des administrations, propriété de l’État, sont assujettis aux loyers budgétaires depuis 2010. Le montant de ces loyers est calculé par application d’un taux sur la valeur vénale des bâtiments, défini en fonction des marchés immobiliers locaux par les services de la direction de l’immobilier de l’État, et actualisé chaque année sur la base de l’indice des loyers d'activités tertiaires (ILAT). Pour 2018, le taux d’indexation prévisionnel est de +1,7 %. Le montant des loyers budgétaires s’élève à 72 530 644 € pour un total de surfaces soumises à loyers budgétaires d’environ 451 000 m².
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### 4/ Dépenses informatiques : 147 892 000 €en AE et 135 009 000 €en CP
 
@@ -10791,7 +10487,6 @@ Les grands projets informatiques s’inscrivent dans une démarche de renforceme
 Scolarité du 1er degré La base élèves du 1er degré (BE1D) a été adaptée pour prendre en compte la réforme des rythmes scolaires, améliorer le partage d’information avec les mairies et simplifier les tâches des directeurs d’école ; la maintenance évolutive prévoit l’enrichissement de BE1D à des fins de statistique et de pilotage pour améliorer la connaissance et la performance du système éducatif dans le 1er degré ; une refonte de l’ergonomie et de l’interface utilisateurs permettant aux chefs d’établissement de disposer d’une gestion simplifiée des principaux actes administratifs doit également se poursuivre au travers du projet ONDE.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 313 -->
 
 Scolarité du 2nd degré Le projet SIECLE (refonte de l’application de gestion des élèves SCONET) et le développement des télé-services seront poursuivis, notamment par l’automatisation des échanges de données avec d’autres ministères, par le développement de l’accès au livret scolaire du lycée et par l’enrichissement de la base élèves d’établissement et l’interopérabilité avec les procédures d’affectation des élèves, les espaces numériques de travail (ENT), les logiciels d’emploi du temps et les dispositifs d’aide et d’appui aux élèves décrocheurs. Enseignement supérieur L’évolution de l’ergonomie et des fonctionnalités du portail GALAXIE pour le recrutement des enseignants-chercheurs se poursuivra, ainsi que la prise en compte des nouvelles aides aux étudiants dans l’application AGLAE en lien avec le CNOUS.
 
@@ -10820,7 +10515,6 @@ SI Domaine référentiels transverses Le ministère s’est engagé dans le dév
 L’hébergement informatique des systèmes d’information ministériels et académiques repose historiquement sur 55 centres d’hébergement, centres serveurs et salles machines existants. Les systèmes d’information fonctionnent de façon distribuée et répartie sur les académies. Depuis 2010, un schéma directeur des infrastructures (SDI) a été engagé afin de sécuriser et rationaliser l’hébergement des systèmes d’information nationaux centralisés et de mettre en place une organisation de la production nationale conforme aux bonnes pratiques reconnues en termes de management du système d’information en s’appuyant sur la bibliothèque pour l'infrastructure des technologies de l'information (ITIL). Depuis 2011, les premiers travaux ont conduit à la mise en place d’une plateforme d’hébergement mutualisée (PHM), centralisée, qui accueille notamment les nouveaux grands SI et les nouveaux services transversaux.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La proportion des applications et des services hébergés de façon centralisée reste limitée et est conditionnée au rythme des grands projets informatiques ou à la rénovation de SI intégrant une révision de la politique d’hébergement. L’hébergement en académie constitue encore la part la plus importante.
 
@@ -10845,7 +10539,6 @@ L’éducation nationale s’est inscrite dans la démarche interministérielle 
 Les services d’infrastructures assurent également l’hébergement des sites Internet, des plateformes nationales de formation à distance, de confiance numérique, de fédération d’identités numériques et nécessitent pour leur bon fonctionnement des dépenses liées à la production informatique, aux réseaux de transport de données (LAN et WAN), à l’assistance de premier niveau, aux contrats nationaux avec des fournisseurs d’équipements, à l’acquisition de logiciels, à la maintenance et aux supports associés.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 315 -->
 
 ### Services de Sécurité
 
@@ -10886,7 +10579,6 @@ La formation des informaticiens dans le cadre du plan national de formation (PNF
 Dans le cadre de la recherche de l’amélioration du service à l’usager, le ministère poursuit sa transformation pour se doter d’une capacité à réaliser des projets répondant rapidement à des enjeux forts pour les usagers, en meilleure adéquation avec leurs besoins, à l’instar des travaux menés par le SGMAP sur les « startup d’État ». A ce titre, il met progressivement en place au sein des projets les principes d’agilité et d’intégration continue à l’image des grandes sociétés ouvrant progressivement leur système d’information (interface de programmation applicative, OpenData, applications mobiles) pour le rendre davantage interopérable.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La politique de management par la qualité, qui doit garantir l’adéquation des systèmes d’information aux besoins des différents utilisateurs et la maîtrise fonctionnelle et budgétaire de leur développement puis de leur maintien en condition opérationnelle, sera poursuivie et amplifiée en développant les aspects liés à la gouvernance et à la maîtrise des données dans un contexte d'évolution réglementaire, dont notamment le règlement général sur la protection des données (RGPD) applicable à partir du 25 mai 2018.
 
@@ -10919,7 +10611,6 @@ L’accent mis sur les apprentissages fondamentaux et les ressources à destinat
 Enfin, la mise à disposition des ressources numériques est facilitée par le développement de nouveaux portails disciplinaires et par le déploiement en cours auprès des principales plateformes publiques et privées d’un dispositif unique et partagé de description et d’indexation des ressources numériques (outil ScoLomfr).
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 317 -->
 
 Le pilotage de certaines actions nationales, dans le cadre du PNF, a visé la formation de formateurs dans un grand nombre de domaines (culture numérique, usages des tablettes, usages pédagogiques du numérique, enjeux juridiques, etc.). Par ailleurs, les académies conduisent des actions pour sensibiliser au numérique leurs personnels d’encadrement. La formation au numérique et à ses usages pédagogiques passe souvent par une première étape de sensibilisation et c’est l’une des ambitions du dispositif M@gistère qui, en formant les enseignants par le numérique, leur montre toutes les potentialités des outils, des ressources et des services numériques pour leur propre pratique avec les élèves. Plus de 300 000 enseignants suivent chaque année un parcours hybride de formation avec M@gistère. Le nombre de parcours proposés, sous l’égide de la DGESCO pour les parcours nationaux, comme le nombre d’enseignants inscrits sont aujourd’hui en forte hausse et atteignent 300 parcours en juillet 2017.
 
@@ -10942,7 +10633,6 @@ La formation des enseignants et des personnels d’encadrement est l’un des ax
 La nouvelle plateforme de certification des compétences numériques, PIX, qui ouvrira à l’automne 2017 est destinée à proposer des activités d’auto-évaluation et des tests de certification pour les élèves, les étudiants et plus largement toutes les personnes souhaitant faire valoir des compétences numériques. Pourvu d’un modèle économique pertinent pour les personnels des entreprises et des administrations, le dispositif PIX n’aura pas de recettes propres pour financer la production des ressources destinées à l’évaluation et à la certification des élèves de fin de cycle 4 et de lycée. Les mesures nouvelles visent la production de modules d’évaluation, qui doivent être constamment renouvelés et actualisés (0,6 M€ en 2018).
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Production de nouvelles ressources pédagogiques numériques
 
@@ -10971,7 +10661,6 @@ Ces crédits permettent de financer les travaux d’entretien des établissement
 Les crédits dédiés aux constructions scolaires du second degré à Mayotte et en Nouvelle-Calédonie sont transférés depuis le programme 123 « conditions de vie en outre-mer »  vers le programme 214 au PLF 2018. Les opérations programmées se déclinent comme suit :
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 319 -->
 
 - Mayotte : 87 000 000 € sont budgétés en AE et 55 000 000 € en CP pour tenir compte des besoins d’extension des capacités d’accueil résultant de la très forte croissance démographique de ce département, où l’État conserve l’exercice des compétences en matière d’investissement pour les établissements scolaires du second degré. Au-delà des travaux d’aménagement, de maintenance et d’extension à réaliser sur le parc existant, ces crédits permettront de poursuivre ou lancer la construction de quatre collèges et trois lycées.
 
@@ -11007,7 +10696,6 @@ Cette action regroupe les crédits d’organisation des examens de l’enseignem
 Les crédits (hors rémunérations des personnels affectés dans les services d’examens) prévus au titre des examens des élèves organisés pour l’enseignement scolaire dans le cadre de la scolarité s’élèvent à 85,21 M€ en AE et en CP et sont destinés pour 66 % à couvrir le paiement des indemnités de jury et pour 34 % à assurer les dépenses d’organisation et prendre en charge les frais de déplacement des membres des jurys.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 En ce qui concerne les dépenses indemnitaires relevant du titre 2, 56,11 M€ sont consacrés au règlement des indemnités versées aux membres de jurys. Des vacataires, également rémunérés sur le titre 2, peuvent être recrutés au moment des fortes charges de travail dans l’organisation des examens. Les dépenses au titre des frais de déplacement des membres des jurys et des frais d’organisation (fournitures, locations de salles, matière d’œuvre…) représentent 29 100 000 € dont 3 899 400 € pour le SIEC et 25 200 600 € pour les académies hors Île-de-France. La hausse de la dotation de 1 500 000 € intègre les effets financiers des facteurs d’évolution suivants :
 
@@ -11041,7 +10729,6 @@ En ce qui concerne les dépenses indemnitaires relevant du titre 2, 56,11 M€ s
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 321 -->
 
 ACTION N° 10 0,1 %
 
@@ -11075,7 +10762,6 @@ Elle couvre les subventions allouées aux familles en vue de la prise en charge 
 Les modalités de la participation financière de l’État aux dépenses de transports scolaires terrestres, maritimes et aériens dans ces trois collectivités étaient définies par le décret n° 69-520 du 31 mai 1969, abrogé en 2004. Ce décret prévoyait que l’État était compétent pour les transports scolaires à Wallis-et-Futuna, alors que pour la Polynésie française et Saint-Pierre-et-Miquelon, la compétence était exercée par les territoires. Toutefois, l’État continue de cofinancer les transports scolaires avec les collectivités de Polynésie française et de Saint-Pierre-et-Miquelon sur la base d’une convention.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 ## OPÉRATEURS
 
@@ -11119,7 +10805,6 @@ La diminution des effectifs au titre du schéma d’emplois des établissements 
 - Réseau Canopé : -10 ETP
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 323 -->
 
 Un abattement technique de -25 ETPT correspondant à des postes demeurés vacants lors des exercices précédents est réalisé sur le CNED.
 
@@ -11161,7 +10846,6 @@ Les emplois rémunérés par d’autres programmes correspondent pour l’essent
 Rappel du schéma d’emplois 2018 en ETP -13
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -11198,7 +10882,6 @@ Pour les OMT, le conseil scientifique a défini son programme de travail sur la 
 Le COP sera élaboré dans le cadre du comité des tutelles associant l’établissement et les ministères chargés de l’éducation et de l’emploi.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 325 -->
 
 ### Mise en œuvre de la politique immobilière en 2018
 
@@ -11245,7 +10928,6 @@ En raison de sa double tutelle, le CEREQ reçoit une subvention pour charges de 
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 Le montant de la subvention pour charges de service public inscrit au budget initial intègre une subvention de 0,14 M€ au titre des travaux de réhabilitation énergétique du bâtiment des Docks non prévue en LFI 2017.
 
@@ -11304,7 +10986,6 @@ Les ressources de l’établissement en 2017 sont composées de 87,7 % de subven
 Le plafond d’emplois du CEREQ est stable par rapport à 2017. La rubrique « contrats aidés » correspond au recrutement d’un apprenti.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 327 -->
 
 ### CIEP - Centre international d'études pédagogiques
 
@@ -11343,7 +11024,6 @@ La poursuite de la dématérialisation des procédures va permettre également d
 Les travaux d’isolation thermique des portes et fenêtres permettront par ailleurs de réaliser des économies d’énergie dès 2018.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p328-t172 pages=328 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11393,7 +11073,6 @@ Par ailleurs, les dépenses d’investissement s’accroissent de 0,9 M€ en ra
 Ces travaux génèrent un déficit budgétaire de 0,9 M€.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 329 -->
 
 Les ressources de l’établissement sont composées, en 2017, de 24 % de subventions de l’État, de 1 % d’autres subventions et de 74 % de ressources propres.
 
@@ -11450,7 +11129,6 @@ Les ressources de l’établissement sont composées, en 2017, de 24 % de subven
 Le plafond d’emplois du CIEP est stable par rapport à 2017. Le plafond d’emplois du CEREQ est stable par rapport à 2017. La rubrique « contrats aidés » correspond aux recrutements d’apprentis.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 ### CNED - Centre national d'enseignement à distance
 
@@ -11500,7 +11178,6 @@ Les budgets des opérations immobilières seront construits en priorisant les tr
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 331 -->
 
 La subvention pour charge de service public du CNED est majorée de 3 M€ par rapport à 2017 afin de sécuriser sa trésorerie, suite à des performances commerciales inférieures aux prévisions.
 
@@ -11549,7 +11226,6 @@ Les ressources de l’établissement en 2017 sont composées de 30,4 % de subven
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p332-t148 pages=332 -->
 - **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
@@ -11599,7 +11275,6 @@ Les implantations de l’ONISEP sont les suivantes : un service central implant�
 L’établissement a notamment pour mission d’élaborer et de mettre à la disposition des utilisateurs la documentation nécessaire relative à l’orientation scolaire et professionnelle. En outre, il participe aux études et recherches destinées à faciliter l’information et l’orientation, ainsi qu’à améliorer la connaissance des activités professionnelles.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 333 -->
 
 ### Enjeux pour 2018
 
@@ -11640,7 +11315,6 @@ La poursuite de la mutualisation des marchés contribuera à la maîtrise des d�
 En outre, des actions de rationalisation de l'offre de biens et de services courants seront également renforcées (standardisation des achats de fournitures de bureaux et de papier, regroupement des contrats de maintenance immobilière).
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p334-t158 pages=334 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11688,7 +11362,6 @@ Le solde de l’établissement reste déficitaire (-1,07 M€) en raison du fina
 Les ressources de l’établissement en 2017 sont composées de 71 % de subventions de l’État, de 7 % d’autres subventions, et de 22 % de ressources propres.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 335 -->
 
 <!-- tableau id=p335-t130 pages=335 -->
 - **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
@@ -11743,7 +11416,6 @@ Les ressources de l’établissement en 2017 sont composées de 71 % de subventi
 Le plafond d’emplois de l’ONISEP est diminué de 3 ETPT au titre du schéma d’emplois de l’établissement. La rubrique « contrats aidés » correspond aux recrutements d’apprentis.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 ### Réseau Canopé
 
@@ -11784,7 +11456,6 @@ Cette stratégie permettra d’assurer une égalité d’accès au service offer
 Par ailleurs, l’établissement assurera la mise aux normes des locaux  en matière de sécurité et d'accessibilité. La mise en œuvre de l’agenda d’accessibilité programmé (Ad’AP) a débuté en 2017.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 337 -->
 
 ### Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2018
 
@@ -11838,7 +11509,6 @@ L’écart entre la LFI et le budget initial s’explique par le versement, par 
 Le montant de la subvention pour charges de service public inscrit au budget initial intègre notamment une subvention de 1,9 M€ au titre des projets numériques conduits pour le compte du ministère (M@gistère,Myriae, etc.), non prévue en LFI 2017.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
 Par ailleurs, dans son budget initial 2017, l’établissement prévoit une hausse de ses ressources propres à hauteur de 15 % par rapport au niveau d’exécution 2016, grâce notamment au développement de son offre de services.
 
@@ -11880,7 +11550,6 @@ Les ressources de l’établissement en 2017 sont composées de 77,6 % de subven
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 339 -->
 
 <!-- tableau id=p339-t148 pages=339 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11905,7 +11574,6 @@ Les ressources de l’établissement en 2017 sont composées de 77,6 % de subven
 Le plafond d’emplois de Réseau Canopé est diminué en 2018 de 10 ETPT au titre du schéma d’emplois de l’établissement. L’opérateur compte 15 apprentis au sein de la rubrique « contrats aidés ».
 
 <!-- p. 341 -->
-<!-- entete-page: PROGRAMME 143 -->
 
 # Enseignement technique agricole
 
@@ -11923,7 +11591,6 @@ Le plafond d’emplois de Réseau Canopé est diminué en 2018 de 10 ETPT au tit
 <!-- /sommaire -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Enseignement technique agricole Programme n° 143 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11942,7 +11609,6 @@ L’enseignement agricole s’est doté d’un projet stratégique national, dan
 Dans ce cadre, l’année 2018 sera celle de la mise en œuvre du nouveau référentiel des diplômes du baccalauréat professionnel « conduite et gestion d’entreprise agricole » (CGEA) et du brevet professionnel « responsable d’entreprise agricole » (REA) ; ceux-ci sont les diplômes de référence de la capacité professionnelle agricole pour l’obtention des aides de l’État à l’installation en tant qu’agriculteur ou agricultrice. Cette rénovation inclut l’intégration dans les référentiels de l’agro-écologie et de la prise en compte de la diversité des systèmes de production.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Enseignement technique agricole Programme n° 143 343 -->
 
 L’expérimentation menée auprès de 17 classes de brevet de technicien supérieur agricole (BTSA) pour adapter l’architecture de cette formation aux exigences du système licence, master, doctorat (LMD), a été évaluée et doit être poursuivie selon des modalités à définir, avant une éventuelle extension du dispositif.
 
@@ -11970,7 +11636,6 @@ Enfin, la volonté que l’appareil de formation agricole s’adapte, innove et 
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12013,7 +11678,6 @@ Sources des données :base nationale de données des examens (DéciEA en juin et
 Mode de calcul : le taux de réussite aux examens est le rapport entre le nombre de candidats admis et le nombre de candidats présents aux examens. Les données concernent l’ensemble des candidats scolarisés en établissement (élèves, adultes et apprentis) présents aux examens par épreuves terminales, avec ou sans contrôle en cours de formation (CCF). Le brevet d’études professionnelles agricoles (BEPA), devenant un diplôme délivré en CCF pendant les deux 1ères années du baccalauréat professionnel en 3 ans, n’est plus pris en compte depuis 2013. Les données ne prennent pas en compte les examens par unités capitalisables, relatifs seulement à l’apprentissage et à la formation continue, qui ne sont pas encore intégrés au logiciel de suivi des examens. Les taux de réussite sont calculés par type de diplôme. Un taux de réussite global est ensuite calculé en faisant la moyenne des taux de réussite à chaque examen, pondérée par la part des présents à chaque examen dans l’ensemble des présents.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement technique agricole Programme n° 143 345 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -12053,7 +11717,6 @@ Mode de calcul : le mode de calcul est harmonisé avec celui de l’insertion à
 Les taux d’insertion des différents diplômés issus de l’enseignement agricole ont souffert du contexte du marché de l’emploi encore tendu, et de la situation dégradée des filières agricoles. Les diplômés du CAPA éprouvent davantage de difficultés à s’insérer professionnellement comme en témoigne le taux d’insertion à 7 mois, à son niveau le plus bas à 35,6 %. Ce diplôme a été rénové pour mieux correspondre aux besoins des professionnels, mais l’indicateur ne devrait pas s’améliorer avant 2018, dans la mesure où les nouveaux référentiels de formation et de certification de ce diplôme ont été mis en œuvre à la rentrée de septembre 2015. Deux facteurs pourraient contribuer positivement à l'insertion en 2018 : la rénovation des diplômes, et la fin de la sortie simultanée de diplômés de la filière « production »en quatre ans et de la même filière rénovée en trois ans, qui augmentait le nombre de diplômés de cette filière et compliquait leur insertion. Cependant, l'amélioration de l'insertion suppose surtout une reprise du marché de l’emploi.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -12086,7 +11749,6 @@ La croissance de la population scolaire devrait se poursuivre en 2018.
 L’augmentation annuelle des effectifs d’enseignants depuis 2014 était principalement consacrée à la formation des professeurs stagiaires dans le cadre du nouveau mastère « métiers de l’enseignement, de l’éducation et de la formation » mis en place conformément à la loi n°2010-595 du 8 juillet 2013 d’orientation et de programmation de l’école de la République. Depuis la rentrée 2016 ces nouveaux effectifs participent pleinement à l’enseignement avec un impact sur le CUFE, qu'ils contribuent à augmenter de 65 € entre l'année scolaire 2015-2016 et l'année scolaire 2016-2017. Les progressions catégorielles, principalement la hausse du point d'indice, ont un effet de 42 €. Ces deux éléments sont compensés à hauteur de 58€ par la croissance du nombre d'élèves, limitant la hausse du CUFE d'une année scolaire à l'autre à 48€. Compte tenu de l'importance respective de ces trois principaux facteurs, et de leur évolution prévisible, la prévision pour 2018 est un CUFE à hauteur de 9 620 €.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement technique agricole Programme n° 143 347 -->
 
 ### INDICATEUR 2.2 Taux d'heures d'enseignement devant des groupes de 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
@@ -12111,7 +11773,6 @@ L’indicateur s'améliore de 0,18 point entre 2015 et 2016, à 7,76 %. C'est pr
 L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes entières, 2,5 à 3 % pour celles d’enseignement spécialisé et 2,5 à 3 % pour celles en dédoublement, soit 7,5 % au total à l’horizon 2020. La proportion de classes entière est le principal chantier, dans la mesure où le taux actuel est de 2,19 %, au-delà de la fourchette visée, alors que les deux autres modalités sont dans la fourchette et compatibles avec la cible. Le ministère met en œuvre différents leviers pour y parvenir, notamment une gestion raisonnée de la carte des formations en fonction des débouchés professionnels associée à une meilleure information des élèves et des familles sur l’orientation des jeunes ; par ailleurs les évolutions démographiques positives de la population scolaire devraient y contribuer par une amélioration du remplissage des classes. C’est pourquoi la prévision 2018 se situe entre la réalisation 2016 (7,7) et la cible 2020.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12144,7 +11805,6 @@ L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes enti
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 349 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -12175,7 +11835,6 @@ L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes enti
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p350-t237 pages=350 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -12199,7 +11858,6 @@ L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes enti
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 351 -->
 
 ### DÉPENSES FISCALES6
 
@@ -12222,7 +11880,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12267,7 +11924,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 353 -->
 
 <!-- tableau id=p353-t174 pages=353 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -12322,7 +11978,6 @@ Le plafond d’emplois du programme 143 est imputé uniquement sur la catégorie
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -12386,7 +12041,6 @@ Il est prévu un versement d’allocations d’aide au retour à l’emploi à h
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 355 -->
 
 Les dépenses de personnel du programme 143 sont fixées pour le PLF 2018 à 724,7 M€ (hors contribution au CAS Pensions), soit une évolution de +2,4 % par rapport à la LFI 2017.
 
@@ -12427,7 +12081,6 @@ Les montants présentés seront susceptibles d’évoluer au regard des décisio
 Les mesures catégorielles 2018 s'inscrivent, pour une large part, dans le cadre de la mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations » (PPCR), qui induit une réforme de la politique de rémunération de la fonction publique par une restructuration des grilles indiciaires de tous les corps entre 2017 et 2020. Pour le programme 143, l'impact de la mise en œuvre du protocole PPCR  est estimé à 2,76 M€ (hors contribution au « CAS Pensions »).
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les autres mesures catégorielles sont gérées suivant des orientations ministérielles communes pour l'ensemble des programmes portant des dépenses de personnel (programmes 142, 143, 206 et 215). En 2018, elles représentent, pour le programme 143, une dépense de 0,35 M€ correspondant à :
 
@@ -12458,7 +12111,6 @@ Comme pour l'ensemble des programmes du ministère, l'action sociale du programm
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 357 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -12492,7 +12144,6 @@ Totaux 496 853 491 83 909
 Depuis 2013, les subventions allouées aux établissements privés ont été calibrées afin de couvrir les engagements et les paiements au titre de l’année civile, et non plus de l’année scolaire (passage à une gestion en AE=CP). Cette gestion en année civile explique le faible niveau des engagements non couverts par des CP depuis lors. Au 31 décembre 2017, le montant des engagements non couverts par des paiements devrait être négligeable.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12535,7 +12186,6 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 359 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : AE : 3 934 500 € CP : 3 934 500 €
 
@@ -12570,7 +12220,6 @@ Les crédits concernant les assistants d’éducation sont délégués directeme
 En 2018, la dotation relative aux assistants d’éducation est revalorisée de +3,90 M€ afin de permettre une meilleure couverture de leur rémunération.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Visite médicale des élèves en stage : AE : 1 357 350 € CP : 1 357 350 €
 
@@ -12599,7 +12248,6 @@ Les établissements publics agricoles des COM (Opunohu – Polynésie Française
 ### Fonctionnement des lycées agricoles des Collectivités d’Outre-mer : AE : 696 000 € CP : 696 000 €
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 361 -->
 
 Les établissements publics agricoles des COM dépendent exclusivement du MAA pour leur fonctionnement. La subvention est calculée en tenant compte du coût de la vie dans les COM et du nombre d’élèves par établissement.
 
@@ -12633,7 +12281,6 @@ Ces moyens se répartissent principalement en :
 - Enseignement agricole privé du rythme approprié (215 642 500 € en hors titre 2) Il faut distinguer deux types d’enseignement du rythme approprié, le rythme alternant sous statut scolaire (maisons familiales rurales, MFR) et le rythme dit « autre » (établissements rattachés à l’Union nationale rurale d’éducation et de promotion, UNREP, à dominante médico-sociale). Ce dernier bénéficie de taux d’encadrement différents, sensiblement plus élevés, pour prendre en compte la spécificité des publics accueillis, présentant parfois des difficultés particulières (médicales, sociales ou familiales).
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p362-t156 pages=362 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12664,7 +12311,6 @@ Un protocole d’accord signé le 19 juillet 2013 entre le ministre chargé de l
 Un protocole d’accord, signé le 20 octobre 2014 entre le ministre chargé de l’agriculture et l’UNREP, encadre le montant de l’aide financière versée aux établissements qui lui sont affiliés et qui œuvrent dans le cadre du rythme approprié, en instaurant une enveloppe de crédits de 10,15 M€ par an sur la durée du protocole (2014-2016). Un dispositif de stabilisateur permettant de ne pas dépasser l’enveloppe de crédits est intégré dans ce protocole. Le protocole du 20 octobre 2014 a été prorogé à l'identique jusqu'au 31 décembre 2017. La signature d'un nouveau protocole est prévue d'ici la fin de l'année. Subventions aux fédérations : AE : 584 901 €                        CP : 584 901 €
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 363 -->
 
 L’article L. 813-4 du code rural et de la pêche maritime prévoit qu’une subvention de fonctionnement est versée aux fédérations nationales représentant les établissements privés de l’enseignement technique agricole. Les modalités de calcul de la subvention sont déterminées par des conventions annuelles passées avec chaque fédération. Le montant alloué (0,58 M€) est réparti en fonction du nombre d’élèves par fédération, du nombre d’établissements affiliés à la fédération et du nombre de postes notifiés aux établissements affiliés à chaque fédération.
 
@@ -12690,7 +12336,6 @@ Selon le code de l’éducation (articles L. 531-4 et L. 531-5), des bourses nat
 Cette action permet également la prise en charge des dépenses liées à la scolarisation en milieu ordinaire pour les élèves en situation de handicap qui bénéficient d’aides humaines, techniques, ou organisationnelles, notamment pour l’aménagement des examens, y compris en contrôle continu.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p364-t156 pages=364 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12740,7 +12385,6 @@ L’instruction et le paiement des bourses de l’enseignement supérieur et des
 Le ministère chargé de l’agriculture verse également des aides d’urgence ponctuelles et annuelles aux étudiants rencontrant des difficultés particulières. Cela permet d’apporter rapidement une aide financière personnalisée, ponctuelle ou pour la durée de l’année universitaire.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 365 -->
 
 Dans le cadre des mesures du Premier ministre, un basculement des étudiants boursiers émargeant à « l'échelon 0 » vers « l'échelon 0 bis » a été effectué. Cela permet à ces étudiants de percevoir une bourse sur critères sociaux de 1009 €, ce qui n'était pas le cas à l'échelon 0.
 
@@ -12780,7 +12424,6 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 - la promotion de la formation professionnelle, en particulier par l’apprentissage et la formation professionnelle continue, la poursuite de la mise en place des dispositifs capacitaires, le développement des formations ouvertes et à distance, le développement de la validation des acquis de l’expérience ;
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - l’appui aux établissements d’enseignement et de formation professionnelle agricoles et les actions en faveur du développement et de la valorisation de l’innovation en éducation et en formation, les travaux concernant l'évolution des diplômes et les pratiques pédagogiques ;
 
@@ -12827,7 +12470,6 @@ Ces crédits seront consacrés à des actions favorisant le développement et la
 ### Moyens affectés aux missions spécifiques de l’enseignement agricole : insertion, adaptation pédagogique, animation et développement rural : AE : 772 170 € CP : 772 170 €
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 367 -->
 
 Ces crédits financent notamment la mise en œuvre des conventions qui lient le ministère de l’agriculture et de l'alimentation avec les ministères chargés de la culture, de l’égalité entre les hommes et les femmes, de la justice et de la défense. Ils permettent aussi de mettre en œuvre les programmes d’animation de la mission d’insertion scolaire, sociale et professionnelle au niveau régional, et en particulier des actions de lutte contre le décrochage scolaire et les sorties sans qualification et des actions d'éducation au développement durable. Des projets seront mis en place dans les lycées, en lien notamment avec les conseils régionaux et les services déconcentrés de l’État.
 
@@ -12876,7 +12518,6 @@ Ces crédits financent :
 - le développement du numérique éducatif dans l’enseignement agricole ;
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - la mise en place de dispositifs de professionnalisation des équipes éducatives et d’appui à l’évolution de l’organisation des établissements ;
 
@@ -12924,7 +12565,6 @@ Ces moyens se répartissent comme suit :
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 369 -->
 
 ### FONCTIONNEMENT COURANT : AE : 5 521 995 € CP : 5 521 995 €
 

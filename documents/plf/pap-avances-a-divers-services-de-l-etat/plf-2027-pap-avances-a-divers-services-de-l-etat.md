@@ -147,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts et avances à divers services de l'État ou organismes gérant des services publics
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -182,7 +181,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des prêts et avances accordés et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -225,7 +223,6 @@ L’objectif est le strict respect de la durée initiale pour tous les prêts et
 Enfin, les avances sont accordées à titre principal pour couvrir des besoins de trésorerie de courte durée, (inférieure à un an), ou, pour des besoins d’investissement (pour une durée de deux ans renouvelable une fois) d’organismes divers d’administration centrale ne pouvant s’endetter à plus d’un an. Les prêts et avances ne sont accordés qu’en contrepartie de l’existence d’une ressource certaine qui assurera leur remboursement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -268,12 +265,10 @@ Les prêts accordés entre 2020 et 2022, en complément du financement des inves
 (c) et (d) Des rééchelonnements ont été réalisés en 2024 : 13 prêts accordés aux exploitants d’aéroports (programme 826) ont été rééchelonnés. Des discussions sont en cours pour le rééchelonnement d’autres prêts mais le nombre de décisions devant intervenir dans ce domaine en 2026 n’est pas arrêté.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 Source des données : Direction générale du Trésor.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -314,7 +309,6 @@ Source des données : Direction générale du Trésor.
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -351,7 +345,6 @@ Le montant des recettes attendues en 2027 s’élève à 417,6 M€. Il comprend
 - Il est également fait l’hypothèse que l’enveloppe d’avance de 100 M€ réservée aux besoins de trésorerie signalés par FranceAgriMer, pour répondre aux crises agricoles demandant la mise en place de dispositifs d’urgence, sera décaissée et remboursée dans l’année. Cette hypothèse est conventionnelle, concernant la dépense, qui pourra être inférieure ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Enfin, il est fait l’hypothèse que l’enveloppe d’avance de 150 M€ destinée au profit de la Caisse centrale de Réassurance (CCR), gestionnaire du fonds de mutualisation des risques résultant d’émeutes, sera décaissée et remboursée dans l’année. Cette hypothèse est conventionnelle, concernant la dépense, qui pourra être inférieure.
 
@@ -395,7 +388,6 @@ Ligne n° 4 (P824) : Depuis 2005, le Budget Annexe Contrôle et Exploitation Aé
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 Ligne n° 5 (P825) :
 
@@ -444,7 +436,6 @@ En 2020 et 2021, Île-de-France Mobilités a bénéficié de prêts du Trésor a
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Ligne n° 8 (P828) :
 
@@ -473,7 +464,6 @@ Le montant total de remboursement par FranceAgriMer attendu en 2029 s’élève 
 - 15 M€ correspondant à une échéance du prêt de 10 M€, et 5 M€ qu’il est prévu d’octroyer en 2028 et 2029 dans le cadre du préfinancement du Fonds européen pour les affaires maritimes, la pêche et l’aquaculture (FEAMPA).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -507,7 +497,6 @@ Le montant total de remboursement par FranceAgriMer attendu en 2029 s’élève 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -561,7 +550,6 @@ Le montant total de remboursement par FranceAgriMer attendu en 2029 s’élève 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -597,7 +585,6 @@ Le montant total de remboursement par FranceAgriMer attendu en 2029 s’élève 
 # PROGRAMME 821 : Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -626,7 +613,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -655,7 +641,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p024-t236 pages=24 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -686,7 +671,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Justification au premier euro
 
@@ -702,7 +686,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -740,7 +723,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ### Justification par action
 
@@ -764,7 +746,6 @@ Le montant de crédits ouverts pour l’exercice 2027 pour le préfinancement de
 # PROGRAMME 823 : Avances à des organismes distincts de l'État et gérant des services publics
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -785,7 +766,6 @@ Les avances de moyen terme doivent financer exclusivement des dépenses d’inve
 L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances. Une convention précise les modalités de l’avance. L’Agence France Trésor veille, dans la limite de ses prérogatives, au respect des règles d’utilisation des avances du Trésor, notamment leur remboursement à la date prévue. Cependant, elle n’assure pas la tutelle des organismes bénéficiaires de l’avance. Chaque décision détermine le bénéficiaire, le taux de l’avance, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement de l’avancer. Chaque convention d’avance précise la ressource garantissant le remboursement de l’avance.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -814,7 +794,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p032-t236 pages=32 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -845,7 +824,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ## Justification au premier euro
 
@@ -861,7 +839,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -899,7 +876,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ### Justification par action
 
@@ -935,7 +911,6 @@ Ce montant correspond aux besoins suivants :
 # PROGRAMME 824 : Prêts et avances à des services de l'État
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -960,7 +935,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts et les ava
 Chaque décision détermine le bénéficiaire, le taux de l’avance ou du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement du prêt. Chaque convention de prêt précise la ressource garantissant le remboursement du prêt.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -989,7 +963,6 @@ Chaque décision détermine le bénéficiaire, le taux de l’avance ou du prêt
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p040-t236 pages=40 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1020,7 +993,6 @@ Chaque décision détermine le bénéficiaire, le taux de l’avance ou du prêt
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Justification au premier euro
 
@@ -1036,7 +1008,6 @@ Chaque décision détermine le bénéficiaire, le taux de l’avance ou du prêt
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1074,7 +1045,6 @@ Chaque décision détermine le bénéficiaire, le taux de l’avance ou du prêt
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Justification par action
 
@@ -1102,7 +1072,6 @@ Le profil de remboursement est détaillé au niveau de la mission du compte de c
 # PROGRAMME 825 : Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1129,7 +1098,6 @@ En outre, conformément à l’article 24 de la loi organique relative aux lois 
 Chaque décision détermine la durée maximale et le montant des sommes avancées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1158,7 +1126,6 @@ Chaque décision détermine la durée maximale et le montant des sommes avancée
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p048-t236 pages=48 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1189,7 +1156,6 @@ Chaque décision détermine la durée maximale et le montant des sommes avancée
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ## Justification au premier euro
 
@@ -1205,7 +1171,6 @@ Chaque décision détermine la durée maximale et le montant des sommes avancée
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1243,7 +1208,6 @@ Chaque décision détermine la durée maximale et le montant des sommes avancée
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ### Justification par action
 
@@ -1267,7 +1231,6 @@ Le montant inscrit correspond à une estimation du plafond permettant de finance
 # PROGRAMME 826 : Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1290,7 +1253,6 @@ Les taux d’intérêt des titres d’État de maturité à court et moyen terme
 Les prêts font l’objet de décisions du ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1313,7 +1275,6 @@ FdC et AdP attendus
 LFI 2026 PLF 2027
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 <!-- tableau id=p057-t236 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1339,7 +1300,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1355,7 +1315,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 ### Dépenses pluriannuelles
 
@@ -1395,7 +1354,6 @@ Les avances étant octroyées annuellement, les montants non consommés sont per
 En l’absence d’ouverture de crédit depuis 2023 sur ce programme, il n’y a aucun montant dans les échéanciers de crédits de paiements.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1418,7 +1376,6 @@ Il n’est pas prévu d’ouvrir des crédits en 2027.
 # PROGRAMME 827 : Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1443,14 +1400,12 @@ Les conditions de recours à un prêt du Trésor tiennent :
 - à la neutralité financière du prêt pour l’État ; cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance, conformément à l’article 24 de la LOLF qui prévoit que : « [Les prêts et avances] sont assortis d’un taux d’intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche ». Cet article précise toutefois qu’il peut être dérogé à ce principe de neutralité budgétaire par décret en Conseil d’État. Par exception, le choix d’un taux d’intérêt nul est inscrit dans le protocole liant l’État et IDFM et dans le décret autorisant la dérogation.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ##### Pilotage et acteurs
 
 L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait l’objet d’un vote par le Parlement. Les prêts font l’objet de décisions du ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement du prêt. Un premier remboursement est intervenu en 2023. L’échéancier prévoit des remboursements à un rythme annuel.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1473,7 +1428,6 @@ FdC et AdP attendus
 LFI 2026 PLF 2027
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 <!-- tableau id=p065-t236 pages=65 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1499,7 +1453,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1515,7 +1468,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -1555,7 +1507,6 @@ Les avances étant octroyées annuellement, les montants non consommés sont per
 En l’absence d’ouverture de crédit depuis 2022 sur ce programme, il n’y a aucun montant dans les échéanciers de crédits de paiements
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1576,7 +1527,6 @@ Le profil de remboursement est détaillé au niveau de la mission du compte de c
 # PROGRAMME 828 : Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1595,7 +1545,6 @@ Le programme n° 828 « Prêts destinés à soutenir les autorités organisatric
 ##### INDICATEUR 1.1 : Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu'à la date limite de remboursement du 31/12/2030
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1630,7 +1579,6 @@ Les objectifs de taux d’avancement des remboursements sont établis à partir 
 S’agissant des 17 AOM ayant chacune bénéficié d’un prêt supérieur à 7 M€ (représentant un montant global emprunté de 544,01 M€), le montant total des remboursements réalisés atteint 144,71 M€ à la même date. Par ailleurs, 13 AOM ont intégralement remboursé leurs prêts, pour un montant cumulé de 8,48 M€. Sur la base des échéanciers signés, les prévisions cumulées du nombre d’AOM ayant soldé leur dette sont les suivantes : 14 en 2026, 23 en 2027, 27 en 2028, 31 en 2029, 84 en 2030 et 86 au 1er janvier 2031.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1653,7 +1601,6 @@ FdC et AdP attendus
 LFI 2026 PLF 2027
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p074-t236 pages=74 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1679,7 +1626,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 ## Justification au premier euro
 
@@ -1695,7 +1641,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1731,7 +1676,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 ### Justification par action
 
@@ -1748,7 +1692,6 @@ LFI 2026 PLF 2027
 # PROGRAMME 830 : Prêts à FranceAgriMer au titre des préfinancements de fonds européens
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1777,12 +1720,10 @@ Les conditions de recours à un prêt du Trésor tiennent :
 L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances. Une convention précise les modalités du prêt.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement du prêt. Chaque convention de prêt précise la ressource garantissant le remboursement du prêt.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1811,7 +1752,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 83 -->
 
 <!-- tableau id=p083-t236 pages=83 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1842,7 +1782,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1858,7 +1797,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 85 -->
 
 ### Dépenses pluriannuelles
 
@@ -1896,7 +1834,6 @@ Totaux 10 000 000 0 0 0
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 

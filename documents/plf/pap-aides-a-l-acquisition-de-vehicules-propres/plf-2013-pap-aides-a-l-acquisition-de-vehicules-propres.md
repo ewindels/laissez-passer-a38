@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l’acquisition de véhicules propres
 
@@ -100,7 +98,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -120,7 +117,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Aides à l’acquisition de véhicules propres 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -135,7 +131,6 @@ Le compte retrace :
 L’augmentation de recettes anticipées en 2013 par rapport à 2012 prend en compte l’article de prorogation et durcissement du malus automobile présenté au PLF 2013.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l’acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -151,7 +146,6 @@ L’augmentation de recettes anticipées en 2013 par rapport à 2012 prend en co
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Aides à l’acquisition de véhicules propres 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -165,7 +159,6 @@ L’augmentation de recettes anticipées en 2013 par rapport à 2012 prend en co
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres
 
@@ -183,7 +176,6 @@ L’augmentation de recettes anticipées en 2013 par rapport à 2012 prend en co
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -212,7 +204,6 @@ Pour la mise en œuvre du dispositif de bonus-malus, a été créé le Fonds d�
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 791 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -241,7 +232,6 @@ En 2010, les véhicules neufs passibles du malus émettaient plus de 155 gCO2/km
 Source des données : MEDDE /CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles pour les réalisations et MEDDE/DGEC/SD6 pour les prévisions.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ### INDICATEUR 1.2 : Part des véhicules bénéficiaires du bonus dans les ventes totales
 
@@ -258,7 +248,6 @@ Précisions méthodologiques
 En 2010, les véhicules neufs bénéficiant du bonus émettaient 125 g de CO2/km ou moins. En 2011, les véhicules neufs bénéficiant du bonus émettaient 110 g de CO2/km ou moins. En 2012, les véhicules neufs pouvant bénéficier du bonus émettent 105 g de CO2/km ou moins (sauf pour les véhicules hybrides, devant émettre 110 g de CO2/km ou moins). Sur la base des immatriculations du premier semestre, il est estimé que 406 303 véhicules neufs pouvant bénéficier du bonus seront immatriculés (sur un total de 1 928 557 véhicules neufs immatriculés prévus, soit 21.1 %). Pour 2013, les estimations sont évaluées à 643 958 véhicules bonussés pour 1 850 000 véhicules neufs immatriculés. Source des données : MEDDE /CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles pour les réalisations et MEDDE/DGEC/SD6 pour les prévisions.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 791 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -283,7 +272,6 @@ En 2010, les véhicules neufs bénéficiant du bonus émettaient 125 g de CO2/km
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -306,7 +294,6 @@ En 2010, les véhicules neufs bénéficiant du bonus émettaient 125 g de CO2/km
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 791 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -319,7 +306,6 @@ En 2010, les véhicules neufs bénéficiant du bonus émettaient 125 g de CO2/km
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -339,7 +325,6 @@ Dans la continuité des annonces de juillet 2012, le Gouvernement a décidé de 
 La gestion du dispositif de bonus-malus a été confiée à l’Agence de services et de paiement (ASP) qui s’appuie sur ces deux supports budgétaires.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -412,7 +397,6 @@ Totaux 402 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -462,7 +446,6 @@ La gestion du dispositif de bonus-malus ayant été confiée à l’Agence de se
 - à hauteur de 50 M€ par une subvention d’équilibre provenant du programme 174 « Énergie, Climat et après-mines » de la mission « Écologie, développement et aménagements durables ».
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l’attribution d’aides au retrait de véhicules polluants
 
@@ -480,7 +463,6 @@ La gestion du dispositif de bonus-malus ayant été confiée à l’Agence de se
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -501,7 +483,6 @@ Le mécanisme incitatif du bonus-malus, décidé dans le cadre du Grenelle de l�
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 792 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -524,7 +505,6 @@ Pour les années 2009 et 2010, le nombre de véhicules concernés est nul, le di
 Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -549,7 +529,6 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 27 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -572,7 +551,6 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -585,7 +563,6 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -599,7 +576,6 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p030-t170 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -670,7 +646,6 @@ Totaux 1 600 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 31 -->
 
 ### JUSTIFICATION PAR ACTION
 

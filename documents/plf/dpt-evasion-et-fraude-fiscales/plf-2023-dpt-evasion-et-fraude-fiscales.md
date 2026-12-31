@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -85,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -112,7 +110,6 @@ L’objectif d’amélioration de l’efficacité de la lutte contre la fraude s
 Un des objectifs principaux consiste à détecter plus efficacement les incohérences déclaratives et à exploiter les informations de différentes sources pour mieux cibler les affaires, afin d’opter à bon escient entre contrôles du bureau ou sur place. Si elle continue de mobiliser ses services de recherche pour recueillir des renseignements de terrain (autres que déclaratives), l’administration fiscale utilise de manière pérenne les nouvelles potentialités de l’exploitation des données (analyse de données et datamining) pour améliorer sa programmation. Les projets informatiques du service du contrôle fiscal permettent de faciliter la conception, l’exploitation et le suivi de listes de dossiers de façon massive. Le ciblage ainsi réalisé par le bureau de la programmation des contrôles et de l’analyse des données de la direction générale des finances publiques (DGFiP) s’appuie sur un silo intégrant de façon décloisonnée des données de nature et d’origine différentes et un suivi rapproché de l’exploitation des dossiers sélectionnés. La DGFiP dispose d’un outil d’analyse des données non structurées (analyse de texte et d’images), elle développe l’exploitation des données, toujours enrichies (ex : données des plateformes d’économie collaborative, des réseaux sociaux), ou d’informations acquises auprès d’entreprises privées (dans le respect du règlement général sur la protection des données RGPD), ou a recours à des data-scientists. Par ailleurs, le maintien de services de recherche de renseignement fiscal sur le terrain permet de mutualiser les informations recueillies avec les partenaires du contrôle fiscal (service judiciaire, police, gendarmerie, organismes sociaux…), ce qui facilite leur recoupement et contribue utilement à la détection de la fraude fiscale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes Présentation stratégique de la politique transversale natures et de cotisations sociales DPT 9 -->
 
 ##### B- RENFORCER L’APPROCHE JUDICIAIRE DES FRAUDES LES PLUS GRAVES
 
@@ -145,7 +142,6 @@ Ainsi, les saisies de tabac, qui nuisent à la fois gravement à la politique de
 De même, afin de prendre en compte la part toujours croissante du e-commerce dans le monde ainsi que l’entrée en vigueur, le 1er Juillet 2021, d’une nouvelle réglementation obligeant notamment les opérateurs de fret express et postal à déposer une déclaration en douane électronique dès le premier euro, la priorité sera mise sur ces flux, priorité concrétisée par la mise en place dans le PAP, dès 2022, d’un indicateur spécifique reprenant le nombre de constatations dans le fret express et le fret postal ayant pour but notamment de lutter contre les minorations de valeur à l’importation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 La DGDDI continuera également à renforcer les modalités de sa coopération avec la DGFiP ainsi qu’avec les administrations fiscales étrangères afin de lutter de manière optimale contre les fraudes transfrontalières.
 
@@ -176,7 +172,6 @@ La loi de financement de la sécurité sociale pour 2021 améliore l’exercice 
 La loi de financement de la sécurité sociale pour 2022 aligne les conditions d’exercice du droit de communication des agents de contrôle des organismes sociaux sur les règles fiscales en leur donnant la possibilité de dématérialiser les échanges avec les tiers et notamment avec les banques.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes Présentation stratégique de la politique transversale natures et de cotisations sociales DPT 11 -->
 
 ##### B- LE RENFORCEMENT DU PILOTAGE DE L’ACTIVITÉ DE CONTROLE PAR L’AUTORITE DE TUTELLE
 
@@ -209,7 +204,6 @@ Avec la crise sanitaire, l’activité de contrôle s’est adaptée à la situa
 Les réseaux poursuivent la modernisation et l’amélioration des techniques de détection de la fraude. D’importants travaux ont été conduits pour améliorer la connaissance des phénomènes de fraude et enrichir les données mobilisables, afin de pouvoir renforcer le pilotage de cette activité et se concentrer notamment sur les fraudes organisées. La MICAF a en effet porté les travaux en ce sens dans le cadre du GONAF «  Adaptation des moyens d’enquête aux enjeux du numérique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 L’accès aux bases fiscales BNDP, Patrim et Ficovie est désormais effectif pour le régime général. En application de la loi fraude de 2018, une convention a été conclue en juin 2021 entre la DGFIP et l’ACOSS afin de définir les modalités d’accès à ces bases, les conditions d’utilisation des données fiscales et les cas d’usages associés. Ces accès sont effectifs en métropole depuis septembre 2021 pour les agents du contrôle LCTI et depuis février 2022 pour les agents du recouvrement LCTI.
 
@@ -236,7 +230,6 @@ La coopération s’appuie aussi sur l’autorité européenne du travail (AET) 
 En 2021, le dossier TERRA FECUNDIS qui avait mobilisé de nombreux services d’enquête (sécurité sociale, travail, police judiciaire, gendarmerie) a connu un premier dénouement judiciaire devant le tribunal judiciaire de Marseille. Cette entreprise de travail temporaire espagnole détachait chaque année, près de 6 000 ouvriers originaires d’Amérique latine, bénéficiant de titres de séjour en Espagne. Le préjudice aux organismes sociaux français auxquels elle aurait dû se déclarer et s’affilier était évalué à 112,5 millions d’euros pour la seule période de 2012 à 2015. Le 8 juillet 2021, trois de ses dirigeants ont été condamnés jusqu’à quatre ans de prison avec sursis et à 500  000 euros d’amende pour travail dissimulé, marchandage et opération illégale de fourniture de main-d’œuvre, en bande organisée.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes Présentation stratégique de la politique transversale natures et de cotisations sociales DPT 13 -->
 
 En 2021, le réseau des URSSAF a poursuivi sa collaboration avec le ministère du Travail sur la lutte contre la fraude à l’activité partielle, afin de mieux cibler et contrôler les situations où les employeurs avaient obtenu une indemnisation de l’activité partielle de leurs salariés, alors que ceux-ci avaient en réalité poursuivi leur activité professionnelle sur les périodes indemnisées.
 
@@ -281,7 +274,6 @@ Au-delà, il s’agit aussi de lancer et de suivre dans ce cadre des projets int
 - la mise en place des modalités pratiques d’accès par les services d’enquête à une liste consolidée par la DGFiP des sociétés de domiciliation (GONAF « Lutte contre les sociétés éphémères frauduleuses »);
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 - l’organisation d’échanges sur des cas concrets liés à l’évolution de cette fraude, passée d’une situation de défaillance déclarative à une situation d’insuffisance déclarative manifeste, et de proposer, par exemple, des évolutions législatives telles que la mise en place de la responsabilité solidaire des plateformes de e-commerce avec leurs utilisateurs revendeurs en matière de déclaration et de paiement de la TVA en 2020 ou plus récemment lors de la Loi de finances pour 2022, le renforcement des critères de moralité et de solvabilité des représentants fiscaux de sociétés étrangères;
 
@@ -312,7 +304,6 @@ De tels groupes interministériels ont également été mis en place pour mieux 
 Au travers des échanges mis en place dans le cadre des GONAF et des autres groupes de travail interministériels, la MICAF peut proposer les adaptations juridiques ou techniques qui lui semblent nécessaires pour une plus grande efficacité de la lutte contre la fraude. Elle en assure la mise en œuvre effective et opérationnelle avec ses partenaires.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes Présentation stratégique de la politique transversale natures et de cotisations sociales DPT 15 -->
 
 Elle a ainsi porté dans le cadre de la loi de finances pour 2022 de nouvelles possibilités d’échanges d’informations entre greffiers des tribunaux de commerce et DGFiP en matière de détection des sociétés éphémères frauduleuses (article L 101 A du LPF). L’extension de cette mesure à l’ensemble des autres partenaires en charge de la lutte contre la fraude sociale (OPS, Police, Gendarmerie, Inspection du travail notamment) est prévue dans le cadre de la prochaine loi de financement de la sécurité sociale.
 
@@ -347,7 +338,6 @@ La MICAF est aussi un interlocuteur privilégié du Parquet européen.
 La MICAF a par ailleurs consolidé pour la première fois en 2022 une stratégie nationale anti-fraude aux intérêts financiers de l’UE pour la période 2022-2027, en partenariat avec les institutions nationales et européennes concernées et le Parquet européen, conformément aux recommandations de la Commission. Outre la gestion directe de certaines des 39 mesures prévues, elle assure le suivi de la mise en œuvre de cette stratégie nationale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 [1] La MICAF est composée de 7 agents.
 
@@ -378,7 +368,6 @@ OBJECTIF P302-20129 : Amplifier la lutte contre les trafics et la criminalité o
 marchandises sur l'ensemble de la chaîne logistique
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes Évaluation des crédits consacrés à la politique transversale natures et de cotisations sociales DPT 17 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -407,7 +396,6 @@ marchandises sur l'ensemble de la chaîne logistique
 # AXE 1 : La lutte contre la fraude fiscale
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT La lutte contre la fraude fiscale PLF 2023 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -461,7 +449,6 @@ En donnant une vision plus large de l’état du recouvrement des créances suit
 Source des données : DGFiP
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes La lutte contre la fraude fiscale natures et de cotisations sociales DPT 21 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -496,7 +483,6 @@ Par ailleurs, la crise sanitaire exceptionnelle rencontrée depuis mars 2020 pou
 # AXE 2 : La lutte contre la fraude douanière
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT La lutte contre la fraude douanière PLF 2023 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -533,7 +519,6 @@ Les cibles 2022 et 2023 avaient été arrêtées en se basant sur les résultats
 La cible pour l’année 2023 est fixée à 29 000 constatations, puis les cibles pour 2024 et 2025 à respectivement 29 500 et 30 000 constatations. Ces cibles tiennent compte d’un retour progressif à la situation antérieure à la crise sanitaire, avec l’intensification de la reprise du trafic aérien, tout en demeurant ambitieuses au regard des résultats observés au cours des années passées.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes La lutte contre la fraude douanière natures et de cotisations sociales DPT 25 -->
 
 #### OBJECTIF P302-20133 Faire de la douane une administration moderne et innovante-
 
@@ -568,7 +553,6 @@ Les cibles pour les trois années à venir ont été fixées en se basant sur le
 # Présentation des crédits par programme
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P156 – Gestion fiscale et financière de l'État et du secteur public local
 
@@ -607,7 +591,6 @@ Les missions de la DGFiP sont articulées autour de plusieurs objectifs : simpl
 Le contrat d’objectifs et de moyens, signé en mars 2020 entre la DGFiP, la direction du budget et le secrétariat général des ministères économiques et financiers avait ainsi fixé les grandes orientations stratégiques de la DGFiP jusqu’en 2022. Dans ce cadre et au-delà, la DGFIP a réalisé d’importantes réformes qui lui ont permis de se moderniser et d’améliorer le service rendu à ses usagers, partenaires et agents, tout en améliorant sa performance et en réalisant des gains de productivité très significatifs.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes Présentation des crédits par programme natures et de cotisations sociales DPT 29 -->
 
 Après s’être mobilisée durant la crise sanitaire pour la bonne mise en œuvre de ses missions et pour les nouvelles missions qui lui ont été confiées durant cette période, la DGFiP s’engage pour l’avenir à maintenir un même degré d’exigence, tout en intégrant dans sa stratégie les évolutions de la société et ses attentes : la transformation numérique, la demande de présence de l’État dans les territoires et le besoin croissant d’accompagnement des usagers. La réforme des structures de la DGFIP pouvant être aujourd’hui considérée comme en cours d’achèvement, un nouveau cycle de réformes axé sur la modernisation de l’exercice de ses missions va être engagé. Il passe notamment par un effort d’investissement massif sur des axes majeurs pour la DGFIP tels que la transformation numérique, via le renforcement des moyens informatiques, la simplification et la dématérialisation des procédures, la lutte contre la fraude mais aussi l’amélioration du pilotage des réformes et le renfort des services les plus fragiles, avec un accent fort sur les enjeux de la transition énergétique.
 
@@ -628,7 +611,6 @@ En outre, l’offre de paiement dématérialisé continuera à être étendue. A
 De plus, la réforme du réseau initié dans le cadre du Nouveau Réseau de Proximité (NRP) permettra d’augmenter de 30 % en 2023 par rapport à 2019 le nombre de communes dans lesquelles elle est présente. En 2023, un accueil de proximité à moins de 30 minutes sera ainsi garanti dans l’ensemble des cantons de France, notamment dans le réseau France Services et dans les mairies, avec ou sans rendez-vous, avec une attention particulière accordée à l’accompagnement numérique. Pour accompagner ce déploiement, une carte interactive est d’ores-et-déjà en ligne sur le site impots.gouv.fr (rubrique « vous voulez trouver un point d’accueil de proximité ») avec plus de 15 000 points d’accueil de proximité géolocalisés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation des crédits par programme PLF 2023 -->
 
 Enfin, la relocalisation de services de la DGFIP (2 500 emplois) situés en métropole vers des villes de petites et moyennes taille s’opère progressivement depuis 2021 et se poursuivra jusqu’en 2026. Fin 2022, 47 nouveaux services ont été créés et installés dans les territoires (44 communes d’accueil), près de 1200 emplois ayant ainsi été implantés dans ces nouveaux services. L’achèvement de la création des services relocalisés sera réalisé d’ici 2024 avec l’installation de 17 services en 2023, puis 9 en 2024, le transfert définitif des emplois rattachés étant achevé d’ici 2026 comme mentionné précédemment.
 
@@ -651,7 +633,6 @@ Ainsi, au global, la DGFIP réorientera son processus de transformation avec des
 Le pilotage de cette transformation sera renforcé, notamment s’agissant du dispositif de performance et du contrôle de gestion, afin de garantir l’atteinte des résultats prévus (qualité de service, efficience des services).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes Présentation des crédits par programme natures et de cotisations sociales DPT 31 -->
 
 ##### Pour illustration, présentation du projet de généralisation de la facturation électronique aux assujettis à la TVA
 
@@ -674,7 +655,6 @@ Pour répondre aux objectifs de la politique transversale, la DGFIP intervient d
 La mission de contrôle fiscal mobilise à cet effet des moyens humains importants. Bien que contrainte par un effort budgétaire soutenu ces dernières années, la DGFiP a jusqu’à ce jour fait de la mission de contrôle fiscal une de ses priorités. Cela représente plus de 10 000 agents (programmation, contrôle, recouvrement, contentieux) répartis sur tout le territoire en fonction du tissu fiscal et des enjeux locaux : les trois niveaux de contrôle, national, interrégional et départemental interviennent sur l’ensemble du tissu fiscal, grandes, moyennes et petites entreprises. La stratégie, l’organisation des structures et le renforcement des moyens juridiques et de la coopération avec les partenaires ont connu plusieurs évolutions permettant d’accroître l’efficacité de la lutte contre la fraude.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation des crédits par programme PLF 2023 -->
 
 Par ailleurs, la DGFIP poursuit un effort constant en matière d’équipements de ses agents et d’investissements dans des projets informatiques innovants.
 
@@ -712,7 +692,6 @@ Celle-ci vise à :
 1/ affirmer son rôle d’administration de référence de la frontière et de la marchandise : la douane a pour objectif d’assurer un continuum de contrôle des marchandises sur l’ensemble du circuit logistique des marchandises, dans un souci constant de sécurisation des flux, d’efficacité du service public et de qualité du service rendu à l’usager. Par ailleurs, elle renforce encore la coordination de son action avec les autres services de l’État et les opérateurs économiques. Cette ambition stratégique se traduit par deux objectifs, structurant le projet de performance 2023 de la DGDDI :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes Présentation des crédits par programme natures et de cotisations sociales DPT 33 -->
 
 - amplifier la lutte contre les trafics et la criminalité organisée et garantir la conformité des marchandises sur l’ensemble de la chaîne logistique ;
 
@@ -747,7 +726,6 @@ Ce soutien implique tout d’abord d’offrir aux entreprises un accompagnement 
 Ce soutien passe par ailleurs par la délivrance de rescrits, qui garantissent aux opérateurs un cadre sécurisé pour leurs opérations commerciales. Un effort particulier continuera d’être fourni afin de garantir la délivrance des rescrits dans les délais réglementaires. La DGDDI a créé en mai 2022 un service dédié au Made In France, le SOMIF, chargé de la délivrance des décisions et informations aux opérateurs économiques à des fins de marquage de l’origine ou d’utilisation optimale des accords commerciaux. Cette création vise notamment à répondre à une demande en forte croissance ces dernières années, qu’il s’agisse des renseignements contraignants sur l’origine comme des informations sur le Made In France (660 IMF et 359 RCO délivrés en 2021, contre respectivement 193 et 221 en 2017).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Présentation des crédits par programme PLF 2023 -->
 
 Enfin, afin d’accélérer et de faciliter les opérations commerciales à l’international, la douane travaille au développement du point de contact physique unique pour les formalités en frontière, avec la prise en charge progressive des contrôles sanitaires et phytosanitaires à l’importation et la création du portail numérique portuaire France Sésame, opérationnel depuis la fin de l’année 2021.
 
@@ -776,7 +754,6 @@ L’un des enjeux majeurs de l’année 2023 sera également d’assurer une col
 # Annexes
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ## Lutte contre la fraude fiscale
 
@@ -805,7 +782,6 @@ Si le meilleur accompagnement du contribuable de bonne foi est un objectif, la l
 Le plan pour « Améliorer les relations entre l’administration fiscale et les entreprises » de la DGFiP porte une démarche de prévention et de sécurité juridique fondée sur l’information des contribuables sur les risques encourus lorsqu’ils utilisent certains montages.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 37 -->
 
 À ce jour, les vingt-quatre fiches en ligne1  recensent des montages abusifs en matière d’impôt sur le revenu, d’impôt sur la fortune, de droits de mutation à titre gratuit, d’impôt sur les sociétés et de taxe sur la valeur ajoutée.
 
@@ -840,7 +816,6 @@ Le dispositif de régularisation ayant été clos fin 2017, les nouvelles demand
 Alors que certains comportements fiscaux intentionnels, liés parfois à des problématiques complexes, sont sanctionnés en cas de contrôle fiscal par des pénalités élevées, le gouvernement a également souhaité inciter les entreprises et leurs dirigeants à se mettre spontanément en conformité dans cette situation. La création du SMEC répond à cet objectif. Ce service spécialisé facilite les initiatives des entreprises en leur permettant de demander une mise en conformité de leur situation fiscale, dans les conditions publiques prévues par l’instruction du 28 janvier 2019 2.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 En 2021, 104 dossiers ont été déposés, contre 70 en 2020, dont 53 ont abouti à la mise en recouvrement de plus de 17 M€ de droits et pénalités (contre 4 M€ en 2020).
 
@@ -883,7 +858,6 @@ Le nombre de visites domiciliaires a repris en 2021, tant au niveau des investig
 Sur les 237 contrôles fiscaux externes programmés suite à la mise en œuvre de l’article L. 16 B du LPF et clos en 2021, 104 dossiers ont conduit à des rectifications en matière d’impôts directs à portée internationale. Dans 40 dossiers, les éléments recueillis au cours de la perquisition ont permis de démontrer l’exercice en France par une personne établie hors de France d’une activité professionnelle non déclarée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 39 -->
 
 Le montant total des rappels effectués sur ce chef de rehaussement s’est élevé à plus de 53 M€ en base. Dans 62 dossiers, la perquisition a permis de démontrer une activité occulte ou une opposition à contrôle. Les pénalités appliquées à ces dossiers s’élèvent à près de 65 M€.
 
@@ -918,7 +892,6 @@ Il est apparu utile de donner aux magistrats la possibilité d’orienter certai
 Dans ce cadre, sur réquisition du parquet ou commission rogatoire du juge d’instruction, les OFJ du SEJF sont plus spécialement chargés de la recherche et de la constatation, sur l’ensemble du territoire, du délit de fraude fiscale « complexe » (fraude réalisée dans des paradis fiscaux, fraude recourant au faux ou à la falsification, fraude utilisant les domiciliations fiscales fictives ou artificielles, fraude recourant aux manœuvres destinées à égarer l’administration), afin de permettre l’établissement de l’impôt éludé et la condamnation de leurs auteurs. Ils sont également compétents pour rechercher et constater les délits connexes. Ils mettent en œuvre des prérogatives de police judiciaire à l’occasion de leurs enquêtes.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Depuis sa création, le SEJF a été saisi de 144 affaires relevant de la compétence des OFJ à titre exclusif ou partagé avec les ODJ, soient 27 saisines en 2019, 48 en 2020 et 69 en 2021. Ces saisines ont concerné 87 affaires de présomptions caractérisées de fraude fiscale pour lesquelles l’administration fiscale a porté plainte (18 plaintes en 2019, 28 plaintes en 2020 et 41 plaintes en 2021).Le service enquête également sur des affaires de blanchiment de fraude fiscale complexe, dont il est directement saisi par les parquets.
 
@@ -951,7 +924,6 @@ Enfin, au 31 décembre 2021, 4 CJIP ont été conclues en matière de fraude fis
 Outre l’aggravation des amendes pénales, la loi a instauré une publication systématique des sanctions pénales, sauf décision contraire motivée du juge. Dans la même logique, si aucune poursuite pénale n’est engagée par l’administration, une publication des sanctions administratives peut désormais être appliquée, après avis conforme et motivé de la Commission des infractions fiscales, aux personnes morales à raison de manquements graves caractérisés par un montant de droits fraudés supérieurs à 50 000 € et le recours à une manœuvre frauduleuse.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 41 -->
 
 À ce jour, la mise en œuvre de ce dispositif prévu par l’article 18 de la loi relative à la lutte contre la fraude, codifié à l’article 1729 A bis du code général des impôts (CGI), n’est pas encore effective.
 
@@ -998,7 +970,6 @@ La loi du 23 octobre 2018 relative à la lutte contre la fraude (article 242 bis
 Ces obligations s’appliquent à toutes les plateformes dont les utilisateurs résident en France ou réalisent des ventes ou des prestations de service situées en France au sens des règles de territorialité applicables en matière de taxe sur la valeur ajoutée. Elles s’appliquent, en outre, quel que soit l’État dans lequel la plateforme est établie.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Elles ont une double finalité :
 
@@ -1037,7 +1008,6 @@ Les fraudes à la TVA ont été ciblées en priorité dans le cadre du dispositi
 La DGFiP a également engagé une démarche préventive dynamique visant notamment à suspendre le numéro de TVA intracommunautaire (TVAI) de sociétés frauduleuses. Les sociétés identifiées présentant des niveaux de risque majeur font ainsi l’objet de demandes de suspension de leur numéro de TVAI. Il s’agit le plus souvent de sociétés défaillantes ou cessées (opérateurs « éphémères ») susceptibles de réaliser des opérations frauduleuses. Ces suspensions de numéros de TVAI ont ainsi fortement augmenté ces dernières années.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 43 -->
 
 <!-- tableau id=p043-t158 pages=43 -->
 | Année | Nombre de suspensions |
@@ -1072,7 +1042,6 @@ La tendance à la création ou reprise de structures frauduleuses éphémères r
 Enfin, on observe le développement de fraudes hybrides qui ne se limitent pas au seul domaine fiscal. À titre d’exemple, des sociétés défaillantes à la TVA procèdent à des acquisitions intracommunautaires exonérées de produits (téléphones portables ou boissons sucrées notamment) qui sont alors écoulés via des détaillants qui, en retour, leur versent des espèces. Des factures concernant des prestations fictives sont alors émises à destination de sociétés du secteur du bâtiment. En contrepartie des rémunérations versées par ces sociétés, les sociétés défaillantes leur remettent les espèces obtenues, qui seront utilisées pour financer une partie des dépenses de personnel – lequel n’est pas déclaré – éludant ainsi le versement de cotisations sociales et/ou permettant le développement d’une activité occulte. Ces schémas de fraude sont traités en interministériel dans le cadre des nouveaux groupes opérationnels nationaux anti-fraude (GONAF).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### e) La lutte contre la fraude à la TVA dans le e-commerce
 
@@ -1099,7 +1068,6 @@ Le réseau Task Force TVA de la DGFIP avait ainsi identifié en 2019 une large f
 Plus généralement, en 2021, les travaux de la Task Force TVA de la DGFiP (signalements du réseau et de l’administration centrale) ont conduit à des rejets de remboursement de crédits de TVA d’un montant de 18,9 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 45 -->
 
 ##### g) Les actions menées contre les logiciels de caisse frauduleux
 
@@ -1132,7 +1100,6 @@ Par ailleurs, les échanges automatiques d’information offrent aux services de
 Depuis le 1er janvier 2021, l’administration collecte les informations relatives aux dispositifs transfrontières potentiellement agressifs au sens de la directive DAC6, transposée aux articles 1649 AD à AH du CGI. Une fois collectées, ces données sont transférées vers un répertoire central européen (RCE) pour être mises à disposition des administrations fiscales des États membres de l’UE.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 L’accès au registre et l’exploitation des données par la DGFIP est encadré et a commencé le 1 er janvier 2022. Le travail d’exploitation permet notamment d’alimenter la programmation et la conduite du contrôle fiscal.
 
@@ -1165,7 +1132,6 @@ Enfin, sur la base du volontariat, quelques directions locales contribuent à l�
 Afin de clarifier ou combler des failles de la législation au regard de comportements d’évitement de l’impôt ou d’optimisation fiscale réellement observés par l’administration fiscale, l’article 147 de la loi de finances pour 2022 complète l’article L 169 du LPF afin de préciser la manière dont s’appliquent les règles de prescription fiscale s’agissant des agréments relatifs aux aides fiscales en faveur des investissements outre-mer.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 47 -->
 
 La loi prévoit désormais que les délais de prescription afférents aux agréments relatifs aux aides fiscales en faveur des investissements outre-mer sont déterminés par application du délai triennal décompté à compter de la date de rupture de l’engagement ou du non-respect de la condition qui motive le retrait d’agrément.
 
@@ -1210,7 +1176,6 @@ Dans le contexte de relocalisation des emplois hors des métropoles, le service 
 Ces cinq services contrôleront les dossiers simples des contribuables particuliers situés sur l’ensemble du territoire national. Ces structures seront orientées vers des dossiers présentant des anomalies très ciblées sur des enjeux restreints et mettront en œuvre dès que cela est possible la procédure de régularisation. Les listes de dossiers seront exclusivement adressées par le bureau SJCF-1D.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### 1 - La détection de la fraude
 
@@ -1251,7 +1216,6 @@ Dans la même optique, elle a engagé, au cours du troisième trimestre 2018, un
 L’équipe mise en place au niveau national travaille par ailleurs en liaison étroite avec les pôles de programmation localisés dans les DIRCOFI qui ont accès depuis 2020 aux données relatives aux entreprises réunies par l’équipe nationale. Les travaux communs du service national d’analyse de données et des pôles de programmation ont permis de constituer un socle d’analyses couvrant plus de 220 thématiques fiscales pour les entreprises et une soixantaine pour les particuliers. Ce socle d’analyse, régulièrement mis à jour pour prendre en compte les observations des services et intégrer de nouvelles problématiques de fraude, permet d’identifier, selon une périodicité trimestrielle, les risques fiscaux attachés aux entreprises.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 49 -->
 
 Ces travaux, désormais largement automatisés, se sont traduits, en 2021, pour la quatrième année consécutive, par une augmentation sensible des productions issues de l’analyse de données nationales : elles sont à l’origine de 15 034 propositions de contrôle fiscal externe (10 165 en 2020, 9 919 en 2019, 6 917 en 2018, 3 000 en 2017 et 345 en 2016) et 95 029 contrôles du bureau (59 375 en 2020, 53 297 en 2019, 34 200 en 2018, 22 700 en 2017). Les contrôles issus des analyses de données nationales ont permis de rappeler plus de 1,2 Md€ de droits et pénalités. La centralisation progressive des travaux d’analyse de données permet également, dans le même temps, aux services locaux de repositionner leur activité sur l’exploitation des informations locales ou transmises par les autres administrations, la connaissance du tissu fiscal de leur compétence, ainsi que des taches à plus forte valeur ajoutée fiscale.
 
@@ -1280,7 +1244,6 @@ Sur le plan opérationnel, pour la détection de la fraude, la DNEF dispose :
 Le SIE est en charge du dispositif d’indemnisation des personnes étrangères aux administrations publiques qui portent à la connaissance de l’administration fiscale des informations révélant des manquements graves aux règles et obligations déclaratives, utiles à la lutte contre la fraude fiscale internationale. Le dispositif a été renforcé et pérennisé par la loi fraude de 2018, puis par l’article 175 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Désormais codifié à l’article L. 10-0 AC du livre des procédures fiscales (LPF) il est étendu de manière pérenne à la fraude à la TVA et, à titre expérimental jusqu’au 31 décembre 2023, à l’indemnisation de la révélation de tout manquement grave à la législation fiscale, lorsque le montant estimé des droits éludés est supérieur à 100  000 € (l’expérimentation prévue pour deux ans par la loi de finances pour 2020 a été prolongée jusqu’au 31 décembre 2023 par l’article 144 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 En 2021, 102 demandes ont été traitées par la DNEF, 35 ont été classées sans suite ou sont hors cadre de la loi, 8 ont abouti à l’ouverture d’un contrôle fiscal, 59 étaient au stade des contacts avec l’aviseur ou faisaient l’objet d’une enquête de corroboration pour infirmer ou confirmer les éléments transmis au 31 décembre 2021. Depuis 2017, 6 dossiers ont fait l’objet d’une indemnisation.
 
@@ -1311,7 +1274,6 @@ Les BCR ont en charge la détection des mécanismes de fraude, elles procèdent 
 La mobilisation du renseignement interne repose sur l’exploitation d’informations transmises par les autres services de la DGFiP. Son organisation reste perfectible notamment en raison de nombreuses ruptures applicatives et ce, même si un circuit de transmission des informations événementielles aux fins de programmation et de contrôle est prévu.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 51 -->
 
 ##### 2 - L’activité de contrôle
 
@@ -1352,7 +1314,6 @@ La loi a en outre institué l’obligation pour les organismes concernés de dé
 Enfin, la liste des infractions pénales entraînant la suspension des avantages fiscaux liés aux dons, legs et versements en cas de condamnation définitive de l’organisme bénéficiaire, prévue à l’article 137 8 octies du CGI et auparavant limitée aux seuls cas d’escroquerie et d’abus de confiance, a été étendue à de nouvelles infractions, notamment liées au terrorisme (art. 20).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 \> La procédure spécifique de contrôle du respect des obligations en matière d’épargne réglementée et de paiement en espèces (article L. 80 Q du LPF).
 
@@ -1385,7 +1346,6 @@ Enfin, son service de contrôle des élus (SCE) est chargé depuis 2016 du contr
 - la direction des vérifications nationales et internationales (DVNI) est chargée du contrôle fiscal des grandes entreprises nationales et internationales et de leurs filiales (les entreprises dont l’actif brut est supérieur ou égal à 400 M€ et celles dont le chiffre d’affaires est supérieur à 152,4 M€ pour les ventes ou 76,2 M€ pour les prestations de service). Elle se compose de 25 brigades spécialisées par secteur d’activité économique, d’un service de consultants financiers et internationaux et de 11 brigades de vérification des comptabilités informatisées (BVCI). Elle intervient dans le traitement des montages internationaux et financiers.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 53 -->
 
 - Au niveau interrégional , les directions spécialisées de contrôle fiscal (DIRCOFI) à compétence interrégionale assurent le contrôle fiscal des entreprises de taille moyenne relevant de leur ressort territorial : entreprises dont le chiffre d’affaires est compris entre 1,5 M€ et 152,4 M€ pour les ventes et entre 0,5 M€ et 76,2 M€ pour les services.
 
@@ -1414,7 +1374,6 @@ Le contrôle fiscal des particuliers est exercé principalement par les pôles d
 Le dispositif applicatif du contrôle fiscal de la DGFiP a été conçu au fil du temps pour répondre à des besoins métiers particuliers qui limitent et complexifient aujourd’hui l’exercice de la mission, dont les évolutions nécessitent un accompagnement informatique plus intégré et facilitant davantage le travail de chaque acteur d’un contrôle.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Le projet PILAT poursuit trois objectifs : supprimer les ruptures applicatives sur l’ensemble de la chaîne du contrôle fiscal, moderniser et simplifier le travail de l’agent participant à la chaîne du contrôle et améliorer le pilotage de la mission et la valorisation de l’activité.
 
@@ -1445,7 +1404,6 @@ Compte tenu des difficultés de recouvrement inhérentes aux contrôles des doss
 Compte tenu de l’implication de sociétés éphémères sans patrimoine réel dans les schémas de fraude à la TVA, des mesures conservatoires, préalables à l’engagement du contrôle, sont régulièrement mises en œuvre notamment par la DNEF, Ainsi, en 2021, le nombre de propositions de saisies conservatoires s’est maintenu à un niveau substantiel : 29 propositions contre 18 en 2020 pour des montants garantis de 19 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 55 -->
 
 ##### b) Des évolutions organisationnelles
 
@@ -1480,7 +1438,6 @@ La direction des créances spéciales du Trésor (DCST) est, depuis 2010, le poi
 La DCST est saisie par les cellules dédiées à l’animation et au pilotage du recouvrement forcé à la demande des comptables qui leur sont rattachés. La demande est adressée, selon le canal d’échanges en vigueur, à l’autorité fiscale requise et intégrée dans l’applicatif de suivi de la DCST (CROISIAIR).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Pour l’année 2021, la DCST a traité 3 244 demandes émanant du réseau des comptables de la DGFiP et 2 384 demandes provenant d’autorités fiscales étrangères. Par ailleurs, elle a recouvré 10,2  M€ pour le compte des autorités étrangères et a encaissé 9,4 M€ pour le compte du réseau des comptables français
 
@@ -1521,7 +1478,6 @@ Ce nouveau cadre juridique prévoit :
 - la dématérialisation des saisies pour certains tiers détenteurs : l’envoi et le traitement dématérialisées des SATD sont autorisés pour toutes les catégories de tiers détenteurs et obligatoire pour les établissements de crédit, depuis le 1er janvier 2019, pour les plus grands établissements et, depuis le 1er janvier 2021, pour les autres.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 57 -->
 
 - Le renforcement de la procédure de flagrance fiscale
 
@@ -1574,7 +1530,6 @@ Face à des fraudes toujours plus organisées, complexes et mobiles, le disposit
 Ces groupes réunissent l’ensemble des partenaires concernés par les fraudes à fort enjeux au sein des administrations des ministères de l’économie, des finances et de la relance, de la justice, de l’intérieur, des solidarités et de la santé, du travail, des organismes de protection sociale ainsi que des services d’enquêtes administratifs et judiciaires.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 A visée opérationnelle, ils doivent assurer le décloisonnement des approches par le partage d’informations et d’analyses, l’élaboration de stratégies d’enquêtes coordonnées et l’établissement de cartographies des risques partagées afin notamment de mieux identifier et combattre les fraudes émergentes. Ils doivent enfin permettre une meilleure articulation des moyens administratifs et judiciaires d’actions et de sanctions.
 
@@ -1607,7 +1562,6 @@ Ils exercent deux missions principales : ils apportent un soutien technique à 
 En 2021, ils ont participé à plus de 320 perquisitions et plus de 750 auditions. Grâce aux informations recueillies lors de leurs enquêtes, ils ont été à l’origine de 335 propositions de contrôle fiscal Le résultat des contrôles fiscaux issus de la programmation de la BNEE a donné lieu à des rappels de près de 90 M€ de droits et plus de 61 M€ de pénalités, avec un taux de dossiers à finalité répressive de 71 %.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 59 -->
 
 - Les groupes interministériels de recherches (GIR) :
 
@@ -1644,7 +1598,6 @@ Cette disposition ouvre un nouvel espace de dialogue entre l’administration fi
 En outre, la circulaire interministérielle du 7 mars 2019 a commenté la réforme de la procédure de poursuite pénale pour fraude fiscale en mettant l’accent sur les nouvelles modalités de renforcement de la collaboration entre les deux administrations et en instaurant un suivi commun des échanges d’informations .
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Cette circulaire interministérielle prévoit notamment des rencontres régulières et institutionnalisées entre les services de la DGFiP et les parquets (comités de suivi des échanges ou réunions trimestrielles tenues pour examiner la liste des dénonciations obligatoires transmises). Elles sont l’occasion de déterminer des stratégies communes sur des affaires à enjeux et des dossiers emblématiques.
 
@@ -1667,7 +1620,6 @@ Afin de renforcer leur coopération dans la lutte contre les fraudes aux finance
 En application de la loi relative à la lutte contre la fraude de 2018, des accès directs aux bases de données de la DGFiP relatives à des données bancaires et/ou patrimoniales ont été ouvert auprès de la CCMSA, de la CNAM et de l’ACOSS. Certains accès demeurent en cours de finalisation concernant la CNAF, la CNAV et Pôle Emploi 10 .
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 61 -->
 
 En parallèle, des travaux ont été initiés en 2021 en vue d’ouvrir des accès directs au repertoire national commun de la protection sociale (RNCPS) pour les agents de la DGFiP. Le RNCPS contient l’ensemble des bénéficiaires des prestations et avantages de toute nature accordés par les organismes de sécurité sociale.
 
@@ -1714,7 +1666,6 @@ Enfin, le transfert de certaines taxes à la DGFiP se poursuit en étroite colla
 En 2021, le transfert de l’ensemble des composantes la taxe générale sur les activités polluantes (TGAP) s’est achevé ainsi que celui de la TVA pétrole et de la taxe à l’essieu (dont la recodification dans le code d’imposition des biens et des services est effective depuis le 1er janvier 2022).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 L’année 2022 est marquée par le déploiement d’autres transferts de taxes anciennement recouvrées par la DGDDI dont la TVA à l’importation ainsi que les droits d’accises relatifs à l’électricité, aux gaz naturels et aux charbons mais également par celui de la taxe sur les produits phytopharmaceutiques et des taxes d’urbanismes qui relevaient jusqu’à présent de la compétence respective de l’ANSES et du ministère de transition écologique.
 
@@ -1768,7 +1719,6 @@ La France a participé activement au renforcement de la transparence fiscale au 
 En particulier, la liste des États et territoires non coopératifs (ETNC) encadrée par l’article 238-0 A du CGI a été enrichie à partir de celle adoptée par le Conseil de l’Union européenne le 5 décembre 2017 et mise à jour en dernier lieu le 26 février 2021, en application de la loi du 23 octobre 2018 relative à la lutte contre la fraude fiscale.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 63 -->
 
 Plus généralement, l’échange de renseignements à des fins fiscales permet d’obtenir des informations détenues à l’étranger et constitue à ce titre un outil de premier rang dans la lutte contre la fraude fiscale internationale. Il prend principalement trois formes : l’échange sur demande, l’échange automatique et l’échange spontané (cf. supra paragraphe VIII).
 
@@ -1856,7 +1806,6 @@ a. Nombre d’opérations 83,4 % b. Résultats :
 \2. Pénalités appliquées (tous impôts) 124 %
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p064-t114 pages=64 -->
 |  |  |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | % Évolution 2021/2019 | % Évolution 2021/2020 |
@@ -1899,7 +1848,6 @@ a. Nombre d’opérations 83,4 % b. Résultats :
 Les résultats financiers du contrôle fiscal de 2021 en augmentation de 5,4 Md€ par rapport à ceux de 2020 (soit 15,6 Md€ en 2021 contre 10,2 Md€ en 2020) attestent de la reprise d’activité et retrouvent un niveau supérieur à 2019 (13,9 Md€).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 65 -->
 
 B. LE CONTRÔLE EXTERNE ET ASSIMILÉ 20
 
@@ -1961,7 +1909,6 @@ Le tableau suivant présente la répartition des rectifications en fonction de l
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 (1) Dégrèvement résultant, pour l’essentiel, de compensation entre l’impôt sur le revenu, l’impôt sur les sociétés et la taxe sur la valeur ajoutée.
 
@@ -1980,7 +1927,6 @@ Par ailleurs, le recours à la procédure de régularisation visée à l’artic
 À l’instar du contrôle fiscal externe, le contrôle sur pièces (CSP) évolue vers une démarche davantage fondée sur la sélectivité des dossiers à contrôler à partir d’une analyse des zones d’enjeux et de risques, pour assurer une couverture équilibrée et efficace du tissu fiscal. L’objectif est de mieux détecter les dossiers frauduleux présentant des enjeux importants, prioritairement orientés vers la programmation du contrôle fiscal externe, tout en continuant, à rectifier rapidement du bureau les situations qui le permettent et le justifient. La procédure de régularisation créée par la loi Essoc pour les CSP a donné lieu à plus de 43 440 régularisations en 2021. Dans plus de 96 % des cas, la régularisation concerne un contribuable particulier.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 67 -->
 
 ##### 1. CSP des professionnels
 
@@ -2013,7 +1959,6 @@ Enfin, les résultats financiers du contrôle de l’impôt de solidarité sur l
 Le contrôle fiscal externe est organisé par inter-régions, au sein desquelles les contrôles sont assurés par les directions départementales ou régionales des finances publiques (DDFiP/DRFiP) et les directions spécialisées de contrôle fiscal (DIRCOFI). Au niveau national, les contrôles sont effectués par les brigades de vérification des directions nationales.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p068-t140 pages=68 -->
 (Nombres en unités et montants en M€)
@@ -2090,7 +2035,6 @@ Les tableaux ci-après présentent les résultats 2021 des inter-régions et des
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 69 -->
 
 (1) :Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
@@ -2126,7 +2070,6 @@ Les tableaux ci-après présentent les résultats 2021 des inter-régions et des
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### IV- LES RÉSULTATS DU CONTRÔLE FISCAL INTERNATIONAL
 
@@ -2162,7 +2105,6 @@ Dans 82 % des cas, la documentation est fournie dès le début de contrôle, et
 Cependant, comme l’année dernière, les principaux points faibles restent l’absence de remise de la documentation sous forme dématérialisée permettant le traitement informatique (cet aspect a même connu un recul de 14  % par rapport à 2020) et l’absence de traduction en langue française, qui impose des contraintes supplémentaires aux services de contrôle. La persistance de ce constat devrait remettre au cœur de la réflexion la nécessité d’introduire un dispositif de sanction ad hoc. Une telle mesure pourrait être proposée si ces points ne s’amélioraient pas à l’avenir.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 71 -->
 
 Au surplus, le service de contrôle constate ponctuellement l’absence de mise à jour des comparables, ainsi qu’un manque d’informations suffisamment détaillées pour certaines prestations (notamment financières). Il arrive ainsi que la description des flux et activités relatifs à la R&D reste superficielle, voire que des demandes soient nécessaires afin d’obtenir des d’informations complémentaires sur les éléments de calcul et les ajustements des comparables.
 
@@ -2206,7 +2148,6 @@ En cas de contrôle fiscal portant sur les exercices couverts par l’APP, les i
 L’article 209-I du CGI détermine les règles de territorialité de l’impôt sur les sociétés. C’est sur ce fondement que sont imposés les bénéfices réalisés dans les entreprises exploitées en France, et dans le respect des conventions fiscales, les entreprises étrangères qui disposent sur le territoire français d’un Siège de Direction Effective (SDE) ou d’un établissement stable (ES).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 En 2021, ce dispositif a été mis en œuvre à 164 reprises (79 en 2020, 142 dossiers en 2019) pour un montant total de rectifications de 250 M€ en base (319 M€ en 2020, 191 M€ en 2019). La part principale des rectifications provient de dossiers de la DVNI ayant donné lieu à la domiciliation en France du siège de direction effective de sociétés étrangères. Dans chacun de ces cas, les rectifications ont fait suite à la mise en œuvre du droit de visite et de saisie par la DNEF. Les éléments ainsi recueillis ont permis à la DVNI de démontrer que la société étrangère ne disposait pas, dans son pays de constitution, de la substance nécessaire à l’exercice de son activité et qu’elle était, en fait, gérée et administrée depuis la France.
 
@@ -2241,7 +2182,6 @@ Compte tenu de la volonté manifeste des contribuables d’éluder l’impôt au
 L’article 155 A du CGI permet d’imposer les revenus perçus par une personne domiciliée ou établie hors de France en rémunération de prestations rendues par une personne domiciliée ou établie en France lorsque l’une des conditions suivantes est satisfaite : la personne domiciliée en France contrôle la personne qui reçoit la rémunération  ; la personne domiciliée en France n’établit pas qu’elle exerce de façon prépondérante une activité industrielle ou commerciale, autre que la prestation de services ; la personne qui reçoit la rémunération est domiciliée ou établie dans un État où elle est soumise à un régime fiscal privilégié. Les rectifications peuvent concerner des activités diverses : artistiques, d’agent de joueur, négociant immobilier... et des sociétés interposées situées dans différents États (États-Unis, Émirats Arabes Unis, Royaume-Uni, Suisse, etc.)
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 73 -->
 
 En 2021, ce dispositif a généré des rectifications de 28 M€ en base pour 24 dossiers (contre 13 M€ en 2020 pour 31 dossiers, 41 M€ en 2019 pour 86 dossiers), dont un dossier exceptionnel à fort enjeu (9 M€).
 
@@ -2276,7 +2216,6 @@ Le périmètre de l’indicateur mesurant la part de dossiers répressifs exclua
 En 2021, la part des contrôles sur place réprimant les fraudes les plus caractérisées s’élève à 29,8  %, en progression de près de 4 points par rapport à 2020. Les droits et pénalités relatifs à ces contrôles s’élèvent à 4,1  Md€, soit 51 % du total des droits et pénalités des contrôles sur place.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p074-t140 pages=74 -->
 - **Titre** : Pour illustration, le tableau suivant présente les résultats à iso périmètre :
@@ -2338,7 +2277,6 @@ Par ailleurs, le nombre de plaintes pour présomptions caractérisées de fraude
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 75 -->
 
 * Dénonciations obligatoires transmises aux parquets, plaintes autorisées par la CIF et plaintes pour saisine d’un service d’enquête judiciaire fiscale (police fiscale).
 
@@ -2386,7 +2324,6 @@ Le montant global des sommes recouvrées en 2021 (10,7 Md€) est en hausse et 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### B. RECOUVREMENT DES IMPOSITIONS DE CONTRÔLE FISCAL SUR PLACE
 
@@ -2436,7 +2373,6 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2018-2019
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 77 -->
 
 - Taux de recouvrement constatés au 31 décembre 2021 sur les années 2018 et 2019
 
@@ -2487,7 +2423,6 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre, avec 50 % du montant des cotes restant à recouvrer, représentant 34,1 % du nombre des émissions. Pour l’impôt sur le revenu et les prélèvements sociaux, 51,2 % du montant des cotes restent à recouvrer, ce qui représente 35 % du nombre des émissions. Pour les autres impôts, 2,4 % du montant des cotes restent à recouvrer, ce qui représente 6,9 % du nombre des émissions.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2020 ET 2021
 
@@ -2525,7 +2460,6 @@ Les suspensions légales de poursuites représentent 29,5 % du montant total de
 En écartant les suspensions légales de paiements des émissions 2020, sur lesquelles aucune action en recouvrement ne peut être engagée par l’administration, le taux de recouvrement net au 31 décembre 2021 se situe à 50,93  %.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 79 -->
 
 - Les émissions de 2021
 
@@ -2590,7 +2524,6 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### COMPLÉMENTS II
 
@@ -2622,7 +2555,6 @@ Proportion en nombre des impositions entièrement soldées (en % des articles �
 Les résultats en matière de mise en recouvrement des créances issues du contrôle fiscal comprennent les droits simples et les pénalités. Les créances concernées sont globales (brutes), elles comprennent les créances faisant l’objet de procédures collectives (redressement ou liquidation judiciaires) et contestées.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 81 -->
 
 RECOUVREMENT SELON L’ANNÉE DE MISE EN RECOUVREMENT DES RAPPELS DE TAXES SUR LE CHIFFRE D’AFFAIRES FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS).
 
@@ -2665,7 +2597,6 @@ RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DR
 (*) les montants portés colonnes 4, 9 et 11 sont arrondis en millions d’euros après avoir procédé aux additions/soustractions de montants en euros. Ils peuvent donc présenter des discordances avec un calcul effectué directement avec les chiffres arrondis en millions mentionnés dans le tableau.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### VII- EXPLOITATION FISCALE DES ARTICLES L. 82 C ET L. 101 DU LPF
 
@@ -2704,7 +2635,6 @@ Suite à la loi relative à la lutte contre la fraude de 2018, la garde des scea
 - la levée du secret fiscal à l’égard du procureur de la République indépendamment de l’existence d’une plainte ou d’une dénonciation déposée en application de l’article L. 228 du LPF (nouvel article L. 142 A du LPF) ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 83 -->
 
 - la systématisation de la transmission d’informations à l’administration fiscale en application des articles L. 82 C et L. 101 du LPF ;
 
@@ -2754,7 +2684,6 @@ Par conséquent, lorsque des enjeux fiscaux sont identifiés34 , les contrôles 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Les contrôles achevés en 2021, ayant pour origine des informations transmises par l’autorité judiciaire, ont permis d’effectuer des rehaussements à hauteur de 258,2 M€ en droits et pénalités, tout impôt confondu.
 
@@ -2781,7 +2710,6 @@ La tendance globale en 2021 se caractérise par :
 Le vaste réseau conventionnel dont dispose la France en matière fiscale lui permet d’échanger des renseignements avec plus de 160 pays. La Convention multilatérale de l’OCDE concernant l’assistance administrative mutuelle en matière fiscale est entrée en vigueur en 2016 à l’égard des juridictions avec lesquelles la France ne disposait jusque-là d’aucun instrument juridique aux fins de l’assistance administrative internationale (AAI).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 85 -->
 
 La France est particulièrement active dans le domaine de l’échange de renseignements sur demande. Par rapport à l’année précédente, le total des demandes envoyées en 2021 a ainsi augmenté de 55 %, retrouvant un niveau antérieur à celui de la pandémie de 2020.
 
@@ -2832,7 +2760,6 @@ Le délai de réponse de la France est de 130 jours (145 jours en 2020). L’obj
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### 2 - En matière d’impôts directs
 
@@ -2883,7 +2810,6 @@ L’échange automatique de renseignements consiste en la transmission périodiq
 La directive 2011/16/UE (DAC1) prévoit que les États membres européens échangent automatiquement les informations disponibles correspondant aux cinq catégories de revenus et de capital suivantes  : les revenus d’emploi, les jetons de présence, les produits d’assurance-vie, les pensions, la propriété et les revenus des biens immobiliers. La France reçoit chaque année plus de 1,5 millions informations concernant des résidents fiscaux français avec un taux de recoupement de 74 % en moyenne.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 87 -->
 
 - Comptes financiers : comptes bancaires et contrats d’assurance-vie (FATCA – DAC 2 - CRS)
 
@@ -2936,7 +2862,6 @@ L’action 5 du Plan d’action concernant l’érosion de la base d’impositio
 Dans le cadre des échanges automatiques internationaux et de l’action 13 du plan BEPS de l’OCDE, l’administration fiscale française reçoit les informations contenues dans les déclarations pays par pays déposées par les grandes multinationales (CBCR)36 . Celles-ci comprennent, pour un groupe donné, la répartition du chiffre d’affaires et des capitaux par pays d’implantation, et indiquent pour chacun la liste des entreprises faisant partie du groupe et précise les indicateurs relatifs à leurs fonctions (recherche et développement, production, etc.). Les obligations sont encadrées par l’article 223 quinquies C du CGI (télédéclaration via le formulaire n° 2258-SD) et visent les groupes établis en France qui ont réalisé un chiffre d’affaires annuel hors taxes consolidé supérieur à 750 millions d’euros lors de l’exercice qui précède celui faisant l’objet du dépôt de la déclaration.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Les déclarations pays-par-pays des groupes français et étrangers peuvent être utilisées soit en amont des contrôles à des fins de programmation, soit en cours de vérification pour avoir une vision plus globale de l’organisation fiscale de l’entreprise multinationale concernée.
 
@@ -2980,7 +2905,6 @@ La France a reçu 515 renseignements en matière de TVA en 2021, soit une baisse
 Les renseignements spontanés reçus par la France font suite, dans une très grande majorité, à des erreurs de déclaration d’échange de biens (DEB) remplies par des sociétés françaises en matière de négoce de véhicules d’occasion. L’Allemagne et la Pologne sont des fournisseurs importants de véhicules d’occasion sur le marché européen.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 89 -->
 
 ##### 2 - En matière d’impôts directs
 
@@ -3248,7 +3172,6 @@ Ci-dessous le détail des échanges spontanés.
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p094-t584 pages=94-98 -->
 - **Titre** : DETAILS – DEMANDES DE L’ÉTRANGER VERS LA FRANCE
@@ -3426,7 +3349,6 @@ Ci-dessous le détail des échanges spontanés.
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p098-t463 pages=98-99 -->
 - **Titre** : DETAILS – ÉCHANGES SPONTANÉS
@@ -3473,7 +3395,6 @@ Ci-dessous le détail des échanges spontanés.
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes DPT 99 -->
 
 ***
 
@@ -3518,7 +3439,6 @@ Ci-dessous le détail des échanges spontanés.
 [^20]: 20 Vérifications de comptabilité, ESFP, examens sommaires, examens de comptabilité, CSP suite à 3909
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 21 Chiffre d’affaires supérieur à 152,4 M€ pour les entreprises de vente ou 76,6 M€ pour les prestataires de service
 
@@ -3553,7 +3473,6 @@ Ci-dessous le détail des échanges spontanés.
 36 CBCR : Country by country reporting, norme reprise dans la directive DAC4 (directive 2011/16/UE modifiée par la directive 2016/881/UE du 25 mai 2016)
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 101 DPT -->
 
 ## Lutte contre la fraude douanière
 
@@ -3584,7 +3503,6 @@ Depuis 2020, la coopération avec les services de la DGFiP s’est considérable
 Les directeurs généraux des douanes et des finances publiques se sont également entendus pour refondre le protocole de coopération entre les deux directions afin de prendre en considération les évolutions législatives récentes et les changements opérationnels nécessaires pour améliorer encore cette coopération entre les deux administrations.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Ces travaux devraient se matérialiser par la modernisation des modalités d’échanges et de transmissions d’informations entre les deux administrations. L’objectif est de parvenir à une communication automatisée des données intéressant chaque administration.
 
@@ -3615,7 +3533,6 @@ Le contrôle multilatéral poursuit des objectifs particuliers. Il s’agit d’
 A l’initiative de la DGDDI, un groupe de travail communautaire de 18 États membres s’est réuni en mai 2022 à Anvers (BE) afin d’étudier les derniers circuits de fraudes identifiés ces dernières années dans le domaine des accises (notamment les effets post-brexit) et de présenter les résultats très positifs en matière de coopération administrative et de MLC.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 103 DPT -->
 
 ##### II – LES MOYENS DE LUTTE CONTRE L’ÉVASION ET LA FRAUDE FISCALES
 
@@ -3652,7 +3569,6 @@ Une campagne annuelle de ciblage de ces flux intracommunautaires illégaux a ét
 Depuis la loi de finances initiale de 2020, la compétence juridique de la DGDDI en matière de détaxe a évolué pour se concentrer uniquement sur les contrôles opérés lors de la validation du bordereau de vente (BVE) en détaxe en frontière. La douane concentre donc son action sur des campagnes régulières de ciblage des individus résidents fiscaux en France, bénéficiant à tort des achats en détaxe à l’exportation, en coopération étroite avec les services de la DGFIP. Ce travail d’identification vise à empêcher le remboursement indu de la TVA au profit de l’individu ciblé, par le blocage de la validation automatique de son bordereau de vente en détaxe à la borne.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 En 2021, la loi de finances pour 2022 du 30 décembre 2021 a rétabli pour les agents des douanes la possibilité de sanctionner, au moyen du code des douanes, les fraudes reposant sur des exportations fictives, alors qu’une déclaration en douane, telle que prévue par le code des douanes de l’Union (CDU), a été déposée.
 
@@ -3691,7 +3607,6 @@ Les contrôles liés à la protection des intérêts financiers européens et na
 Dans ce domaine, la coordination et la complémentarité des contrôles de la DGDDI et de la DGFiP sont fondamentaux, notamment pour sécuriser et appliquer le paquet TVA e-commerce.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 105 DPT -->
 
 La redéfinition de la politique des contrôles e-commerce permet d’intégrer les évolutions légales et réglementaires entrées en vigueur est prévue en 2022, telle que la généralisation du dispositif de l’autoliquidation de la TVA à l’importation.
 
@@ -3724,7 +3639,6 @@ La position de la DGDDI en matière de lutte contre les infractions financières
 L’analyse nationale des risques LCB-FT publiée, en 2019, par le Conseil d’orientation de lutte contre le blanchiment et le financement du terrorisme (COLB)[1], à laquelle la DGDDI a largement contribué par ses propres analyses de la menace, a pointé le risque majeur que constitue le blanchiment d’argent issu du trafic de stupéfiants. Ce trafic générant des masses de liquidités devant nécessairement être transportées, la douane dans sa capacité de contrôle des mouvements de fonds à l’entrée et à la sortie de France, mais aussi à la circulation sur le territoire national, constitue l’administration la plus à même d’intercepter ces flux financiers illicites. Ces contrôles permettent, dans le cadre de la suspicion du flagrant délit de blanchiment douanier, non seulement d’intercepter les fonds et de les saisir, mais aussi d’interpeller les personnes et les placer en retenue douanière. Ainsi, de nombreux collecteurs et passeurs de fonds illicites peuvent faire l’objet d’enquêtes judiciaires d’envergure confiées par le Procureur de la République à des services spécialisés, tel que le service d’enquêtes judiciaires des finances (SEJF). Ces enquêtes, conduites parfois avec l’appui d’analystes d’Europol et de son bureau mobile, permettent d’identifier des réseaux criminels transnationaux très structurés, et d’identifier puis saisir les avoirs criminels issus de ces trafics. Cette stratégie offensive de la DGDDI permet d’intercepter des fonds issus de diverses autres infractions pénales et/ou provenant de fraudes fiscales, douanières ou sociales.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Outre le traitement en flagrant délit, décrit ci-dessus, les services d’enquête de la DGDDI, dont en premier lieu la Direction nationale du renseignement et des enquêtes douanières (DNRED), ont développé une compétence pour enquêter d’initiative sur des infractions financières. C’est le cas à la suite d’analyses et de recoupement d’informations (exploitations des déclarations de mouvements internationaux de capitaux, par exemple), ou de recueil d’informations. Des enquêtes sont également initiées suite à des constatations de manquement à l’obligation déclarative. L’objectif de ces enquêtes est de parvenir à démontrer l’existence d’un blanchiment douanier ou d’une infraction permettant, a minima, la confiscation des fonds illicites. Dans le cas contraire, l’enquête devient alors un renseignement judiciaire ou fiscal, national ou international, transmis à l’autorité compétente pour permettre les développements nécessaires. Les services d’enquêtes douaniers exercent ainsi une vigilance accrue dans le cadre de l’ensemble de leurs actions LCF concernant le blanchiment d’argent, à titre général.
 
@@ -3753,7 +3667,6 @@ La compétence légale d’attribution des ODJ et des OFJ n’a pas été modifi
 - par le partage du savoir-faire reconnu des ODJ en matière de démantèlement d’organisations structurées et de blanchiment de fraudes financières complexes (escroqueries à la TVA, fraude aux accises, blanchiment de fraude fiscale).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 107 DPT -->
 
 Depuis sa création et au 30 décembre 2021, le SEJF s’est déjà vu confier 144 affaires relevant de sa branche fiscale (art. 28-2 CPP), confirmant ainsi la volonté des magistrats de saisir le SEJF sur les affaires de présomption de fraudes fiscales complexes et le blanchiment de ces fraudes.
 
@@ -3777,12 +3690,10 @@ En 2021, les services douaniers ont réalisé 16 071 constatations, contre 12 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 En 2021, l’activité se situe dans le cadre des années normales et le montant du préjudice aux finances publiques retrouve son niveau d’avant la crise avec plus de 107 millions d’euros identifié pour le SEJF au 31 décembre 2021 .
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 1 Le régime 42 est un régime d’exonération de la TVA due sur les importations. Il équivaut à la mise en libre pratique et mise en circulation des marchandises tierces.
 
@@ -3793,7 +3704,6 @@ En 2021, l’activité se situe dans le cadre des années normales et le montant
 4 Base nationale des données patrimoniales.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 111 DPT -->
 
 ## Lutte contre la fraude aux cotisations sociales
 
@@ -3830,7 +3740,6 @@ Ainsi, lorsqu’une infraction de travail dissimulé est constatée par procès-
 - une annulation du bénéfice des exonérations et réductions de cotisations sociales dont a pu bénéficier l’auteur du travail dissimulé sur la période durant laquelle il était en infraction, dans la limite de la prescription applicable (art. L.133-4-2 du Code de la sécurité sociale)
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 - une majoration de 25 % du montant du redressement des cotisations et contributions sociales ou de 40 % lorsque la dissimulation porte sur plusieurs salariés, des salariés mineurs soumis à l’obligation scolaire, des personnes vulnérables ou en état de dépendance, ou lorsqu’elle est commise en bande organisée (art. L.243-7-7 du Code de la sécurité sociale)
 
@@ -3886,7 +3795,6 @@ Les acteurs du contrôle, qui sont réunis sous l’autorité du directeur régi
 A la fin de l’année 2021, les activités du recouvrement comptent 1550 postes d’inspecteurs et 220 de contrôleurs du recouvrement (y compris ceux en formation). 89 postes sont à pourvoir en 2021.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 113 DPT -->
 
 Les métiers du contrôle étant règlementés, leur accès repose sur un processus national de recrutement et une formation nationale spécifique d’une durée de 12 à 19 mois. Pour exercer leurs missions, les agents de contrôle du recouvrement sont nécessairement agréés et assermentés (délivrance par le directeur de la Caisse nationale) et possèdent une carte professionnelle spécifique. La lutte contre le travail dissimulé s’inscrit dans une approche spécialisée des organisations et des équipes se traduisant par un management et des moyens dédiés. En 2021, le temps consacré par les URSSAF à la lutte contre le travail dissimulé s’établit à 20 % du temps effectif de contrôle (23,67 % l’an passé).
 
@@ -3923,7 +3831,6 @@ Cette stratégie est déclinée auprès de l’ensemble des organismes du résea
 La Direction de l’Audit et de la Maîtrise des Risques (DAMR) est directement rattachée au Directeur général de la CCMSA. Elle a en charge le cadrage et l’animation de la maîtrise des risques et du contrôle interne institutionnels. En matière de lutte contre la fraude, elle assure la définition des priorités institutionnelles, l’analyse des nouveaux textes (diffusion d’instructions aux caisses), l’animation du réseau MSA, le suivi et le pilotage des engagements pris dans le cadre de la COG. Les problématiques afférentes à la lutte contre la fraude et le travail dissimulé font aussi l’objet de présentations devant le comité national de la maîtrise des risques et le comité directeur de la certification.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 L’établissement d’une typologie spécifique des risques de fraudes. Dans la suite de sa proposition portée dans le cadre du PNLF 2016-2018, la CCMSA a diffusé au réseau, le 3 décembre 2021, la typologie nationale des fraudes 2020. Cette cartographie valorise l’estimation des risques pour chaque mécanisme frauduleux, tant du point de vue de son occurrence que de son impact financier.
 
@@ -3962,7 +3869,6 @@ En 2021, les actions de prévention ont porté sur 30 451 entreprises ou établ
 En 2021, 5 569 actions ciblées ont été initiées. 84 % de ces actions ont abouti à un redressement de cotisations et contributions sociales, témoignant de la pertinence de la détection du risque de fraude. A l’instar des années précédentes, les contrôles ciblés se sont majoritairement concentrés sur les entreprises relevant du régime général employant du personnel (3 715 actions) pour lesquelles il paraît plus nécessaire de s’assurer du respect des obligations déclaratives. Les actions engagées à l’encontre des travailleurs indépendants ont représenté 33 % des contrôles ciblés (1 854 actions), ce qui confirme la présence plus affirmée sur cette population.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 115 DPT -->
 
 ###### L’exploitation directe des procès-verbaux des partenaires sans contrôle complémentaire
 
@@ -4003,7 +3909,6 @@ La verbalisation du travail dissimulé par les URSSAF diminue (-41 %). Toutefoi
 La coopération avec les caisses prestataires a été significativement renforcée. Les URSSAF ont transmis plus de 4 200 signalements à la suite de constats de situations de travail dissimulé (-15 % en un an). Ces signalements permettent le paiement à bon droit, soit en rétablissant les droits des salariés (DAS rectificatives pour les CARSAT), soit en sanctionnant l’assuré social ou l’allocataire qui dissimule une partie de sa rémunération (contrôle de l’exactitude des déclarations par les organismes prestataires).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ###### Les redressements par type d’actions
 
@@ -4054,7 +3959,6 @@ L’enjeu financier de la dissimulation et de la minoration de l’emploi salari
 Les redressements forfaitaires mis en œuvre lorsque les rémunérations dissimulées et la durée de l’infraction ne sont pas connues, représentent une part importante en nombre des redressements (1 928 situations) mais une part limitée en montant : 30,5 millions euros (4 % de la somme globale redressée).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 117 DPT -->
 
 ###### Les sanctions et la solidarité financières
 
@@ -4089,7 +3993,6 @@ La dissimulation d’activité ou d’emploi salarié par défaut de déclaratio
 La fraude aux cotisations par détournement d’un dispositif légal ou réglementaire  : ce type de détournement peut résulter de la production intentionnelle de fausses déclarations par le cotisant en vue de s’assurer l’ouverture / le maintien d’un dispositif d’exonération ou de l’abus volontaire d’une qualité erronée (cotisant de solidarité, cotisant résidant à l’étranger) afin de minorer indument le montant des cotisations et contributions exigibles. Les priorités de contrôle pour 2021 ont porté sur la vérification des situations d’emploi salarié des cotisants solidaires (en dépassement manifeste des 1200 heures) et des pratiques déclaratives des exploitants sous le régime du micro-BA (afin de ne pas sortir du seuil du micro-BA).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### 2- Les résultats du plan de contrôle de l’année 2021
 
@@ -4136,7 +4039,6 @@ La répartition des actions de contrôle : En 2021, les 293 actions de contrôl
 - 1,3 % après réception de procès-verbaux (PV) d’autres organismes : 59 PV de travail dissimulé établis par d’autres corps de contrôle ont été transmis à la MSA. Le montant des redressements de cotisations s’élève à 1,99 millions d’euros, soit 10,4 % du total des redressements (2,2 % l’année précédente).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 119 DPT -->
 
 Le montant total des redressements est de 19,1 millions d’euros en 2021 (soit une hausse de +52,6  % par rapport à l’année précédente) : Le redressement de cotisations pour les non-salariés agricoles est de 2,3 millions d’euros et de 16,8 millions d’euros pour les cotisations sur salaires (soit +55 %). Sur les 2 319 entreprises ayant fait l’objet d’une action de contrôle, 215 redressements ont été opérés, dont 153 redressements forfaitaires pour 3,87 millions d’euros. Sur les 1 119 non-salariés contrôlés, 78 redressements ont été opérés. Enfin, 126 mesures de majorations de cotisations ou annulation d’exonérations de cotisations ont été prises pour un montant de 2,84 millions d’euros. La solidarité financière a été actionnée à 5 reprises.
 
@@ -4145,7 +4047,6 @@ La dynamique partenariale et inter-régimes : En 2021, les caisses de MSA ont p
 L’action pénale des caisses de la MSA sur le champ du travail dissimulé  : 161 procès-verbaux de travail dissimulé ont été dressés en 2021. La constatation de situations de travail dissimulé par dissimulation totale ou partielle d’activité et/ou de salariés donne lieu à l’établissement d’un procès-verbal directement transmis au Procureur de la République afin que l’auteur de l’infraction soit poursuivi. Lors de contrôles réalisés en collaboration avec d’autres corps de contrôle, les contrôleurs MSA n’établissent pas systématiquement le procès-verbal. Ainsi, 107 PV sont signés par les seuls agents MSA, 28 PV sont co-signés entre la MSA et un autre corps de contrôle, 26 PV sont exclusivement établis par le ou les corps de contrôle habilités avec participation des agents MSA à l’opération. Enfin, 68 plaintes ont été déposées (46 pour des salariés, 22 pour des non-salariés).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ## L'action des ministères de l'intérieur et de la justice dans ces trois champs de fraude
 
@@ -4194,7 +4095,6 @@ Depuis la création de la brigade, quatre promotions d’officiers fiscaux judic
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 121 DPT -->
 
 Les OFJ sont mis à disposition du ministère de l’Intérieur pour une première période de 3 ans, renouvelable par tranche de 1, 2 ou 3 ans. Ils dépendent hiérarchiquement du service dans lequel ils sont affectés. En tant qu’OFJ, ils disposent des mêmes pouvoirs qu’un officier de police judiciaire et sont soumis au code de procédure pénale.
 
@@ -4244,7 +4144,6 @@ Quelques éléments chiffrés permettent de mesurer l’activité de la BNRDF :
 - 133 affaires en cours
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 De 2010 à 2017, la DGFIP a impulsé une politique active afin de constituer des plaintes en suspicion de fraude fiscale. Elle s’était fixée un objectif annuel ambitieux de 100 plaintes. A compter de 2017, il est noté une baisse significative des saisines de la BNRDF, passant de 42 plaintes DGFIP en 2017 à 9 au total pour les années 2020 et 2021.
 
@@ -4289,7 +4188,6 @@ En ce qui concerne les saisines :
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 123 DPT -->
 
 En ce qui concerne les dossiers traités et transmis :
 
@@ -4332,7 +4230,6 @@ Elle comporte notamment deux offices centraux :
 A travers ses services centraux et territoriaux, la DCPJ compte environ 620 effectifs spécialisés dans la lutte contre la criminalité économique et financière. A l’exception de la BNRDF, ses services sont peu impactés par ces fraudes qui ne représentent que 5 à 10 % de leur portefeuille.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 La SDLCF comporte également la Brigade nationale d’Enquêtes Économiques (BNEE), composée de 51 agents de la DGFIP, implantée dans les services centraux et territoriaux de la DCPJ et de la direction régionale de la police judiciaire de la préfecture de police de Paris.
 
@@ -4379,7 +4276,6 @@ Dans les 85 directions départementales de sécurité publique, 8 directions dé
 Les services d’enquêtes ne disposent pas d’unités financières spécialisées dans le traitement des affaires économiques et financières. Les unités d’enquête peuvent être déclinées en différents groupes en fonction de la taille des services et pour être adaptées à la délinquance locale :
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 125 DPT -->
 
 - au sein de l’unité des enquêtes générales (UEG), le groupe « enquêtes administratives et fraudes » est en charge notamment de la délinquance astucieuse qui regroupe les abus de confiance, les escroqueries, les usages de fausse qualité et les infractions économiques et financières du quotidien ;
 
@@ -4430,7 +4326,6 @@ Le nombre cumulé des faits constatés des index 93 à 95, 102 et 105 comptabili
 - fraude fiscale, blanchiment, non justification de ressources,
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 - fraude douanière, fiscale, et sociale liée au commerce illégal du tabac et de l’alcool,
 
@@ -4473,7 +4368,6 @@ Les services de la PAF interviennent à titre principal en matière de lutte con
 Si le travail dissimulé dans le bâtiment a longtemps été le principal objectif de la DCPAF, son activité avec l’assistance de la MSA (Mutualité sociale agricole) et de l’URSSAF dans le domaine de l’agriculture a explosé ces dernières années, notamment dans la zone Sud.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 127 DPT -->
 
 En effet, dans l’agriculture, le prêt de main d’œuvre pour les sociétés de prestation de service n’a cessé d’augmenter. Il ressort des enquêtes menées que de nombreuses entreprises évoluant dans ce domaine pratiquent la dissimulation d’heures ou de salariés afin d’augmenter la marge et ainsi le bénéfice qui est frauduleusement et discrètement encaissé sur des comptes tiers.
 
@@ -4511,7 +4405,6 @@ Sur un effectif théorique de 467, les GIR comptent au 31 décembre 2021, 418 pe
 La lutte contre les fraudes aux finances publiques reste une action majeure des GIR dans le combat contre l’économie souterraine. Ces actions se concentrent sur la fraude fiscale, la fraude sociale, la fraude en lien avec le travail dissimulé et les trafics de stupéfiants.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 En 2021, ces trois types de fraudes aux finances publiques ont représenté respectivement 3,43 % ; 3,81 % et 12,26 % des infractions constatées par les GIR, soit 19,5 % de leur activité totale.
 
@@ -4540,7 +4433,6 @@ En 2021, les GIR ont contribué à la saisie de 266 392 804 €. Les fraudes 
 Il est à noter que les avoirs criminels générés par les infractions à la législation sur les stupéfiants sont également en augmentation (31 347 377 € contre 24 750 784 € en 2020).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 129 DPT -->
 
 ##### e) Les services de la Direction Régionale de la Police Judiciaire (DRPJ) de Paris
 
@@ -4577,7 +4469,6 @@ En parallèle, un mode opératoire rationalisé a été élaboré avec les impô
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 En 2021, malgré une activité toujours impactée par la pandémie de Covid-19, les saisines du service sont en argumentation par rapport à 2020 (+43 %).
 
@@ -4617,7 +4508,6 @@ Les escroqueries dites « au chômage partiel » commises au préjudice de l�
 Les dossiers de fraudes sociales classiques (hors chômage partiel et test antigénique) sont quant à eux restés stable passant de 31 procédures en 2020 à 35 en 2021.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 131 DPT -->
 
 La Brigade de Répression de la Délinquance Économique (BRDE)  est le seul service parisien à traiter la fraude fiscale. Elle est saisie par les parquets de Paris et de la petite couronne suite aux plaintes et dénonciations fiscales obligatoires de la DGFIP.
 
@@ -4638,7 +4528,6 @@ Dans le cadre de la stratégie de la gendarmerie GEND 20.24, la gendarmerie met 
 La compréhension des phénomènes est facilitée par les analyses, la cartographie des risques et l’évaluation de la menace, conduites par le service central de renseignement criminel de la gendarmerie nationale (SCRC) situé à Pontoise. Le SCRC diffuse des fiches thématiques (par exemple sur la fraude aux dispositifs exceptionnels mis en place dans le cadre de la crise COVID) et publie bisannuellement le RACO, rapport d’analyse sur la criminalité organisée.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 L’action de la gendarmerie nationale en matière de lutte contre la fraude sociale et fiscale est organisée à différents échelons dans un principe de complémentarité ou de subsidiarité des unités. Concrètement, en fonction du degré de gravité, de complexité, de sensibilité, ou de sérialité d’une affaire ou d’un phénomène, les investigations seront prises en compte par le niveau local (unité territoriale généraliste) ou au niveau départemental, régional voire nationale avec des unités d’enquête spécialisées, ces moyens pouvant se combiner pour une meilleure efficience.
 
@@ -4663,7 +4552,6 @@ L’effectif de l’OCLTI a connu une croissance régulière, passant de 25 à s
 Le réseau partenarial de l’office est particulièrement dense dans l’ensemble de ses activités, qui, outre ses partenaires naturels au ministère de l’Intérieur et de la Justice l’amènent à travailler en lien avec un nombre significatif de ministères : ministère du Travail, du Plein emploi et de l’Insertion, ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, ministère de la Transition écologique et de la Cohésion des territoires, ministère de l’Agriculture et de la Souveraineté alimentaire, ministère de la Santé et de la Prévention, ministère de l’Europe et des Affaires étrangères, pour ne citer que les plus habituels.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 133 DPT -->
 
 Parmi les interlocuteurs les plus significatifs peuvent être cités la MICAF, la direction générale du travail, le Groupe National de Veille, d’Appui et de Contrôle (GNVAC), l’Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales (URSSAF), les divers organismes de protection sociale (CNAM, CAF, CNAV…), Pôle Emploi, la division nationale des enquêtes financières (DNEF), etc. L’OCLTI travaille en particulier à développer ses relations avec les services de lutte anti-fraude des organismes de protection sociale afin d’accompagner leur montée en puissance, leur structuration et l’optimisation de leurs outils, dans une logique d’amélioration qualitative des signalements à la justice et de la judiciarisation de ces informations.
 
@@ -4696,7 +4584,6 @@ Ainsi, en matière de formations complémentaires des personnels officiers de po
 L’ensemble des personnels ainsi formés sont placés dans les différentes unités de la fonction «  investigations », qu’il s’agisse d’unités de sécurité publique dans le cadre de la police judiciaire du quotidien ou des unités spécialement dédiées à ce contentieux : unités de recherches départementales et régionales, GIR, gendarmeries spécialisées (transports aériens et gendarmerie maritime), etc.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p134-t126 pages=134 -->
 - **Titre** : Personnels formés ETIF/ESTIF
@@ -4737,7 +4624,6 @@ Au sein de la DGGN, une cellule nationale des avoirs criminels a pour missions, 
 Son action est relayée par 19 cellules régionales des avoirs criminels (CeRAC) et au sein des compagnies et EDSR, par les 900 « référents avoirs criminels », ayant suivi la formation « enquêteur patrimonial ».
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 135 DPT -->
 
 ##### 2 - Le niveau régional
 
@@ -4770,7 +4656,6 @@ L’échelon départemental est un maillon essentiel de la chaîne fonctionnelle
 Le groupement de gendarmerie départementale, ou le commandement de la gendarmerie dans les départements et les collectivités territoriales d’outre-mer (COMGEND), est l’un des maillons essentiels de la chaîne fonctionnelle de lutte contre le travail illégal et les fraudes.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 À ce titre, le commandant de groupement ou le COMGEND est membre de droit du comités départementaux antifraude (CODAF) et participe, ou peut se faire représenter par son officier adjoint de police judiciaire (OAPJ) départemental (D), lors des réunions organisées par cette structure.
 
@@ -4807,7 +4692,6 @@ Ces CeLTIF ont démontré leur grande efficacité, à la fois par leur ancrage t
 1Enquêteurs travail illégal et fraude – Enquêteurs spécialisés travail illégal et fraude
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 137 DPT -->
 
 ##### II- L’ORGANSATION, LES MOYENS ET LES EFFECTFS ALLOUÉS À LA LUTTE CONTRE L’ÉVASON FSCALE ET LA FRAUDE EN MATÈRE D’MPOSITIONS DE TOUTES NATURES ET DE COTSATIONS SOCALES AU MNISTÈRE DE LA JUSTCE
 
@@ -4848,7 +4732,6 @@ Depuis 2020, la direction des services judiciaires organise chaque année un dia
 Les chiffres cités ci-après sont tirés des tableaux d’effectifs transmis par les cours d’appel à l’occasion du dialogue de gestion JIRS 2022[7].
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Au niveau national : 66 magistrats du parquet en première instance sont affectés au contentieux JIRS dont 35 traitent pour tout ou partie du contentieux économique et financier. A ce chiffre, doivent être ajoutés les 19 magistrats du PNF.
 
@@ -4931,7 +4814,6 @@ Nombre de magistrats siège correctionnel JIRS Marseille : 10.
 Nombre de magistrats siège JLD JIRS Marseille : 5.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 139 DPT -->
 
 ###### 6- Les effectifs de la JIRS de Nancy
 
@@ -4976,7 +4858,6 @@ Par ailleurs, un assistant spécialisé est recruté depuis le 1er septembre 202
 Dans le cadre des détachements offerts aux magistrats de l’ordre judiciaire, plusieurs organismes accueillent ceux-ci afin d’occuper des fonctions au cœur de la lutte contre la fraude et l’évasion fiscale.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p140-t146 pages=140 -->
 - **Titre** : Ainsi, le tableau ci-dessous met en évidence les magistrats actuellement détachés sur ce type de postes :
@@ -5021,7 +4902,6 @@ Les effectifs du parquet européen sont des fonctionnaires des services judiciai
 Il a été créé, pour accompagner la création du PED, quatre emplois de greffiers, en 2020 (2 emplois) et en 2021 (2 emplois). Ces 4 emplois sont tous pourvus au mois de mai 2022. Cependant, ces créations d’emplois n’ont pas été prévues en loi de finances et ont été financées sur les plafonds d’emploi crédités sur le quinquennal 2018-2022.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 141 DPT -->
 
 ##### c) JIRS
 
@@ -5065,7 +4945,6 @@ Dans ce cadre, les chefs de cour ont été invités à renseigner des tableaux r
 La source « système d’information décisionnelle (SID) » produite par la sous-direction des statistiques et des études (SDSE) du secrétariat général du ministère de la justice à partir des données présentes dans le logiciel Cassiopée de traitement des affaires pénales permet de décrire l’activité pénale et notamment les flux d’affaires enregistrées puis orientées par les parquets par type de contentieux.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### 1- Les réponses pénales en matière fiscale
 
@@ -5117,7 +4996,6 @@ Le champ infractionnel retenu pour l’analyse de la structure de la réponse p�
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 143 DPT -->
 
 ##### c) Les condamnations prononcées pour fraude fiscale
 
@@ -5194,7 +5072,6 @@ Les chiffres relatifs aux condamnations selon la procédure de CRPC pour fraude 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -5231,7 +5108,6 @@ Pour l’année 2017, les juridictions pénales ont déclaré avoir transmis 96 
 Pour l’année 2018, les juridictions pénales ont déclaré avoir transmis 171 DEPI / DEE portant sur l’infraction de fraude fiscale. Les pays vers lesquels le plus de demandes ont été adressées sont : le Canada (13), la Bosnie-Herzégovine (11), le Royaume-Uni (11), l’Allemagne (9), la Belgique (9) et le Luxembourg (9).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 145 DPT -->
 
 Pour l’année 2019, les juridictions pénales ont déclaré avoir transmis 154 DEPI / DEE portant sur l’infraction de fraude fiscale. Les pays vers lesquels le plus de demandes ont été adressées sont : l’Espagne (20), l’Allemagne (17), la Belgique (16), les États-Unis (12) et la Suisse (11).
 
@@ -5303,7 +5179,6 @@ Si le taux de réponse pénale a toujours été très élevé, 94,5 % en 2012, 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -5328,7 +5203,6 @@ Depuis 2015, les infractions douanières sanctionnées sont en hausse, passant d
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 147 DPT -->
 
 Pour les peines, l’unité de compte sélectionnée correspond aux condamnations «  infraction principale » définies comme l’infraction la plus grave visée par la condamnation, lorsque celle-ci vise plusieurs incriminations. [11] Elles ne prennent donc pas en compte les condamnations pour lesquelles l’infraction concernée est connexe ou apparaît à un rang inférieur. Le volume de condamnation est donc inférieur à celui du nombre d’infractions douanières ayant fait l’objet d’une condamnation, illustrant le fait que dans ce contentieux, les infractions sont fréquemment connexes à d’autres.
 
@@ -5369,7 +5243,6 @@ S’agissant des infractions douanières, les peines d’emprisonnement des pers
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 ##### 3- Les réponses pénales en matière de cotisations sociales (travail illégal)
 
@@ -5438,7 +5311,6 @@ Le volume et la structure de la réponse pénale peuvent être estimés à l’e
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 149 DPT -->
 
 Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
 
@@ -5467,7 +5339,6 @@ S’agissant des contraventions de 5e classe, le quantum moyen annuel ferme des 
 S’agissant des infractions délictuelles, les peines d’emprisonnement représentent 47,7 % des peines prononcées en 2021, ce taux de prononcé d’une peine privative de liberté augmente sur la période. Le taux d’emprisonnement ferme varie entre 6,3 % et 8,2 % entre 2015 et 2021. Le quantum d’emprisonnement ferme varie entre 5,9 mois et 7,4 mois. Des peines d’amendes sont prononcées dans plus de 72 % des cas en 2021, avec un quantum moyen d’amende ferme de 3 264 €.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p150-t138 pages=150 -->
 - **Titre** : Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions délictuelles de travail illégal de 2015 à 2021 pour des personnes physiques
@@ -5506,7 +5377,6 @@ Hormis l’année 2020 qui était atypique en raison des conditions sanitaires q
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 151 DPT -->
 
 [1] La table NATAFF (NATure d’AFFaire) est une nomenclature de regroupement d’affaires selon leur nature, elle couvre l’intégralité du droit pénal général et spécial.
 

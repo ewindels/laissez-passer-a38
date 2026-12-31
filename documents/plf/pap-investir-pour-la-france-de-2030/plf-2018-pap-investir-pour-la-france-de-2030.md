@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Investissements d'avenir
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Investissements d'avenir Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -138,7 +135,6 @@ Le PIA a pour objectif d’augmenter la croissance potentielle de la France, en 
 \2. Une sélection des projets professionnelle et objective. La gouvernance de chaque action, décrite dans les conventions entre l’État et l’opérateur, est soumise préalablement pour avis au Parlement, et les critères de sélection des projets sont publiés. Sauf en cas d’impossibilité, les projets sont soumis à concurrence. Ils sont systématiquement évalués, dans leur potentiel comme dans leurs risques, par des jurys ou experts indépendants. Les décisions individuelles sont motivées sur le fondement de cette évaluation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Investissements d'avenir Mission 9 -->
 
 \3. Des critères de sélection fondés sur l’excellence, les effets de structuration et la démonstration. L’excellence scientifique comme le potentiel de marché des innovations sont systématiquement recherchés. En outre, les projets doivent montrer une capacité d’entraînement, en contribuant à structurer la coopération entre acteurs tout au long de la chaîne de valeur enseignement-recherche-innovation. Dans cette logique, le PIA peut financer des expérimentations ou des démonstrateurs, ayant vocation à être déployés ensuite dans le cadre des politiques ministérielles ou des activités normales des associations et entreprises, hors soutien du PIA.
 
@@ -171,7 +167,6 @@ Lorsque la constitution d’actifs tangibles n’est pas envisageable, la péren
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Investissements d'avenir Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2018-2020
 
@@ -196,7 +191,6 @@ Le GPI intègre pleinement le PIA 3, doté de 10 milliards d’euros, et assure 
 En cohérence avec le principe général de réallocation des crédits du GPI, la programmation pluriannuelle présentée pourra être modifiée annuellement notamment dans le cas de réallocations vers ou depuis d’autres actions du GPI. Un suivi transversal sera effectué afin d’évaluer l’atteinte des objectifs et de soutenir les ministères dans la mise en œuvre des actions de transformation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Investissements d'avenir Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -232,7 +226,6 @@ En cohérence avec le principe général de réallocation des crédits du GPI, l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Investissements d'avenir Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -257,7 +250,6 @@ En cohérence avec le principe général de réallocation des crédits du GPI, l
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 421 -->
 
 # Soutien des progrès de l'enseignement et de la recherche
 
@@ -275,7 +267,6 @@ En cohérence avec le principe général de réallocation des crédits du GPI, l
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -299,7 +290,6 @@ Le PIA 3 interviendra également en faveur des innovations pédagogiques afin de
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 Soutien des progrès de l'enseignement et de la recherche PROJET ANNUEL DE PERFORMANCES Programme n° 421 15 -->
 
 Outre les objectifs stratégiques du programme, les conventions qui lieront l’État à l’Agence nationale de la recherche et à la Caisse des dépôts préciseront :
 
@@ -328,7 +318,6 @@ Les données relatives aux indicateurs du programme seront actualisées dans l'a
 ### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -368,7 +357,6 @@ Nombre d'élèves de cinquième équipés rapporté au nombre total d'élèves e
 Source des données : ministère (DEPP et DNE)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 Soutien des progrès de l'enseignement et de la recherche OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 421 17 -->
 
 ### OBJECTIF N° 2
 
@@ -424,7 +412,6 @@ Source des données : Observatoire des sciences et des techniques (OST) et ANR
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Par ailleurs, les publications issues des Labex (9 100 ont été déclarées par les Labex en 2014) représenteraient 20% des publications françaises (source : ANR rapport de synthèse de suivi  des Labex 2011-2015).
 
@@ -453,7 +440,6 @@ Source des données : SISE
 La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté à leur financement total (montant contractualisé au titre des équipements + cofinancements).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -490,7 +476,6 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -525,7 +510,6 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -541,7 +525,6 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -575,7 +558,6 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 23 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -609,7 +591,6 @@ Totaux 142 500 000 212 500 000 355 000 000 2 190 000 000
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -635,7 +616,6 @@ L'action « Nouveaux cursus à l'université » est encadrée par la convention 
 Les projets doivent concerner des programmes de grande ampleur et permettre d’expérimenter des modèles de formation innovants qui tirent le meilleur parti des possibilités offertes par le système LMD en matière de modularisation des enseignements comme de gestion des rythmes et des modalités de certification. Ils contribueront à renforcer l’autonomie des établissements et leur capacité à maîtriser les dynamiques de transformation pédagogique. Ils devront être assortis d’un protocole d’évaluation permettant de mesurer l’efficacité des actions menées et prévoir d’emblée les conditions de leur transposition au-delà du périmètre initial de l’expérimentation, dans le cadre d’une politique d’établissement ou de site ou encore dans le cadre du développement d’un réseau thématique d’innovation. Près de 60 projets ont été déposés dans le cadre de l'appel à projets lancé au premier semestre 2017, en vue d'une première vague de sélection d'ici la fin de cette année. Les projets sélectionnés seront financés pour une durée maximale de 10 ans sur la période 2018-2027. Le décaissement annuel des dotations décennales est plafonné à 10% du montant affecté. Des évaluations seront conduites périodiquement. Leurs résultats conditionneront la poursuite des projets.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 25 -->
 
 <!-- tableau id=p025-t168 pages=25 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -667,7 +647,6 @@ Le PIA3, dans la lignée des PIA depuis leur création, met en avant les princip
 Ces programmes prioritaires pourront concerner des thématiques scientifiques identifiées, ou être génériques mais innovants dans leur mode d’intervention. Ils devront répondre à plusieurs caractéristiques : nécessiter une action structurante dans la durée, traiter de défis aux frontières de la connaissance, favoriser des partenariats entre acteurs de la recherche publique et acteurs économiques et sociaux, permettre de développer des effets-levier et de mobiliser des cofinancements. Ils pourront faire intervenir plusieurs établissements en réseau sur la base d’une masse critique scientifique avérée. Ils pourront également favoriser l’émergence et la structuration de thématiques ou de communautés de recherche qui seraient stratégiques pour la France et pour lesquels un potentiel d’excellence serait démultiplié par l’action du PIA.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 L’opérateur de cette action est l’Agence nationale de la recherche. Le premier appel à projets lancé dans ce cadre à l'automne 2017 porte sur la thématique « Make our planet great again » qui s'inscrit dans la lignée de l'accord de Paris de décembre 2015 sur le climat. Il s'adresse à des chercheurs qui ne résident pas sur le territoire national mais qui souhaitent développer en France et au sein de laboratoires français des projets de recherche de haut niveau pour faire face aux changements climatiques et planétaires. L'Accord de Paris pose des défis singuliers à la science, car les acteurs ont constaté « la nécessité d'une riposte efficace et progressive à la menace pressante des changements climatiques en se fondant sur les meilleures connaissances scientifiques disponibles ». L'Allemagne et la France, qui soutiennent conjointement la mise en œuvre de l'Accord de Paris, ouvrent la voie grâce à leur programme coordonné de financements visant à promouvoir la recherche dans les domaines du climat, de l'énergie et des sciences de la Terre et de l’environnement. Le ministère de l’enseignement supérieur, de la recherche et de l’innovation, et le Commissariat général à l’investissement ont mandaté le CNRS pour piloter scientifiquement le programme « Make our planet great again » et présélectionner les candidats sur la base de leurs réalisations scientifiques : juniors (doctorat obtenu il y a 12 ans au plus) et séniors (doctorat obtenu il y a plus de 12 ans) peuvent ainsi proposer un projet d'une durée comprise entre 3 et 5 ans qui sera mené avec un laboratoire français pour un financement total de 1 à 1 ,5 M€, financé pour moitié par le PIA et pour moitié par les laboratoires et institutions qui accueilleront chacun des candidats.
 
@@ -694,7 +673,6 @@ Le financement d’équipements structurants pour la recherche répond aux défi
 Ces équipements structurants répondront ainsi à une double condition : servir la recherche publique (et si possible privée) et développer un modèle de gestion novateur. De nombreux secteurs applicatifs seront ainsi concernés par l’action du PIA.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 27 -->
 
 L’opérateur de cette action est l’Agence nationale de la recherche. Il est prévu que la convention entre l’État et l'ANR soit publiée au second semestre 2017.
 
@@ -728,7 +706,6 @@ Le PIA a permis de faire émerger 9 IDEX et 9 ISITE, universités de recherche p
 Les moyens consacrés à cette action soutiendront donc des projets visant à amplifier cette démarche intégrative et porteront une attention particulière au renforcement de notre attractivité internationale. Ils pourront notamment comprendre le soutien aux « Écoles universitaires de recherche » ou aux « Nouveaux cursus à l’université » au sein des IDEX et ISITE.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Dotée de 700 M€ au total, l’action « Grandes universités de recherche » vise à soutenir un nombre limité de projets émanant des 18 IDEX et ISITE sélectionnées dans le cadre des PIA. Les projets seront évalués par un jury international. La liste des projets sélectionnés sera publiée à chaque vague d’évaluation.
 
@@ -766,7 +743,6 @@ Cette action accorde une importance au renforcement du lien formation-recherche 
 L’action EUR permet à tous les établissements ou regroupements d’établissements de valoriser leurs points forts thématiques, de les soutenir dans la durée et d’en renforcer l’attractivité, tant en recherche qu’en formation. Elle poursuit principalement 3 objectifs : lier fortement au meilleur niveau formation et recherche ; valoriser les points forts thématiques des établissements et des sites sur l’ensemble du territoire, quelles que soient leur taille et les disciplines concernées ; concourir au rayonnement international et à l’attractivité du pays en mobilisant un instrument internationalement reconnu (Graduate Schools), en construisant des partenariats internationaux stratégiques et en attirant les meilleurs étudiants et post-doctorants.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 29 -->
 
 L’action EUR vise à financer en France le modèle reconnu internationalement des Graduate Schools, en veillant à ce que les projets associent pleinement les organismes de recherche, comportent une forte dimension internationale et entretiennent dans la mesure du possible des liens étroits avec les acteurs économiques.
 
@@ -804,7 +780,6 @@ La capacité des établissements d’enseignement et de recherche à valoriser l
 La capacité à générer des ressources propres constitue l’un des principaux leviers dont disposent les établissements pour consolider leur situation financière, assurer le développement de leurs activités de formation et de recherche et contribuer ainsi à faire face au défi que représentent l’entretien et la rénovation de leur parc immobilier pour leur équilibre financier à long terme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Cette nouvelle action du GPI répond à ces deux enjeux en amplifiant la dynamique en cours sur les campus universitaires amorcée par l’Opération campus et le PIA. Ces derniers ont à la fois favorisé la rénovation et la création de nouveaux bâtiments, ainsi que la montée en puissance d’universités de recherche cohérentes et la montée en puissance des partenariats entre les secteurs public et privé. La formation continue constitue un gisement important de ressources propres. Son développement nécessite toutefois un investissement initial (en crédits et en emplois) et la création de structures plus souples et plus réactives. La présente action pourrait favoriser un tel développement. C’est en explorant de nouveaux modes d’intervention que l’on peut accélérer ces différentes évolutions. L’Etat intervient ici en capital, c’est-à-dire dans les mêmes conditions qu’un investisseur privé auprès de sociétés universitaires et de recherche.
 
@@ -840,7 +815,6 @@ Il s'agit, par différents moyens, de renforcer la capacité du système éducat
 Les « Territoires d’innovation pédagogique » relèvent d’une démarche expérimentale, à l'instar de l’appel à projets e-FRAN (« Espaces de formation, de recherche et d’animation numérique ») afin de soutenir, dans le système scolaire, des initiatives de terrain, concernant par exemple l’éducation au numérique et par le numérique, la formation des enseignants, l'enseignement professionnel.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 31 -->
 
 Ces initiatives prendront en compte les enjeux liés au numérique, comme levier de transformation de l'école, et s’appuieront sur des leviers divers et complémentaires (pédagogie innovante, nouveaux partenariats, expérimentations, actions éducatives en complément de l’école). Elles pourront concerner de nombreux champs tels que par exemple l’orientation, la lutte contre le décrochage scolaire, l’apprentissage des fondamentaux, des langues ou des sciences, l’interdisciplinarité, les relations école-entreprises et formation-emploi, l’organisation innovante dans les territoires ruraux à tous les niveaux du parcours éducatif, les actions en faveur de la jeunesse.
 
@@ -866,7 +840,6 @@ Il est prévu que la convention entre l’État et la Caisse des dépôts soit p
 Cette action est dotée de 10 M€ de dotations décennales et de 20 M€ de subventions.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 422 -->
 
 # Valorisation de la recherche
 
@@ -884,7 +857,6 @@ Cette action est dotée de 10 M€ de dotations décennales et de 20 M€ de sub
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Valorisation de la recherche Programme n° 422 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -917,7 +889,6 @@ Comme dans les PIA précédents, les fonds d'investissement auront un fonctionne
 Les données relatives aux indicateurs du programme seront actualisées dans l'annexe au projet de loi de règlement.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Valorisation de la recherche Programme n° 422 35 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -934,7 +905,6 @@ Les données relatives aux indicateurs du programme seront actualisées dans l'a
 ### INDICATEUR 2.1 Progression de l'investissement privé dans les investissements "verts" des entreprises soutenues
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Valorisation de la recherche Programme n° 422 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -980,7 +950,6 @@ Ecart entre le taux de croissance de la valeur ajoutée des entreprises soutenue
 Source des données : SISE et INSEE
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Valorisation de la recherche Programme n° 422 37 -->
 
 ### INDICATEUR 1.3 Progression de la valeur ajoutée des sociétés d'accélération du transfert de technologies (SATT)
 
@@ -1023,7 +992,6 @@ Source des données : SISE (PIA) et Institute for climate economics (I4CE) ou IN
 Pour information, en 2014, ce ratio était de 7 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Valorisation de la recherche Programme n° 422 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1056,7 +1024,6 @@ Pour information, en 2014, ce ratio était de 7 %.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 39 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1087,7 +1054,6 @@ Pour information, en 2014, ce ratio était de 7 %.
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Valorisation de la recherche Programme n° 422 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1105,7 +1071,6 @@ Pour information, en 2014, ce ratio était de 7 %.
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1139,7 +1104,6 @@ Pour information, en 2014, ce ratio était de 7 %.
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1167,7 +1131,6 @@ Pour information, en 2014, ce ratio était de 7 %.
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1207,7 +1170,6 @@ L’opérateur de cette action est la Caisse des dépôts et consignations. Il e
 Cette action est dotée de 10 M€ de subventions.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 02 100 %
 
@@ -1231,7 +1193,6 @@ Il est notamment proposé de constituer Frontier venture qui doit donner à ces 
 Frontier venture sélectionnera les écosystèmes de valorisation qui souhaitent obtenir une labellisation en fonction de leur potentiel de projets, de leur expertise technologique et des liens tissés avec les financeurs privés. Cette labellisation d’apporteur d’affaires permettra à ces entités de décider d’une prise de participation minoritaire par Frontier venture aux côtés des premiers financeurs privés comme les Business angels pour faciliter la couverture des coûts initiaux de l’entreprise en création.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 45 -->
 
 L’opérateur de cette action est la Caisse des dépôts et consignations. Il est prévu que la convention entre l’État et la Caisse des dépôts soit publiée au second semestre 2017.
 
@@ -1269,7 +1230,6 @@ En partant des spécificités des territoires ciblés (urbains, périurbains et 
 Un appel à projets de ce type permettra de maintenir une exigence sélective, d’associer les collectivités territoriales et d’en faire bénéficier les habitants. Ces territoires seront également des lieux de formation dans lesquels les innovations non technologiques pourront s’exprimer sans pour autant nécessiter de subventions dédiées. Les secteurs de l’urbanisme, de l’agriculture, du tourisme, du social (santé, jeunesse, sport), de la culture, ou encore de l’énergie sont particulièrement ciblés. Les projets d’expérimentation pourront inclure des ateliers de fabrication numérique (fab labs) afin de favoriser les rencontres, diffuser une nouvelle culture de l’innovation et stimuler l’initiative.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Ces projets capitaliseront en partie les dynamiques d’innovation urbaine, impulsées par les actions PIA en faveur de la ville durable et de la transition énergétique des territoires, en transformant les écosystèmes de production urbaine par la coopération d’acteurs publics et privés (investisseurs, opérateurs, habitants) et le renouvellement de ces formes de coopération (marchés publics innovants, structures adaptées à la nature et aux différentes phases du projet urbain) et des modèles économiques de la ville durable.
 
@@ -1302,7 +1262,6 @@ Dans le domaine du développement durable, l’action des démonstrateurs de rec
 Tant dans le domaine de la transition énergétique que dans le domaine des opportunités que la transition écologique ouvre, l’accent sera mis sur la perspective marché (tant nationale qu’internationale) à court et moyen terme. En conséquence, seules les technologies ayant une vision marché précise de leur déploiement seront accompagnées.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 47 -->
 
 Dans le cadre du PIA 3, deux priorités opérationnelles seront privilégiées :
 
@@ -1331,7 +1290,6 @@ Cette action s’inscrit dans la continuité de l’action « Nucléaire de dema
 L’ANR est l’opérateur de ce volet de l’action. Il est prévu que la convention entre l’État et l'ANR soit publiée au second semestre 2017.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p048-t156 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1369,7 +1327,6 @@ Les 14 SATT créées dans le cadre du PIA 1 apportent à leurs actionnaires univ
 L’ANR est l’opérateur de cette action.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 49 -->
 
 La convention du 21 mars 2017 entre l’État et l'ANR prévoit 200 M€ au titre des IHU (150 M€ de dotations décennales et 50 M€ de subventions).
 
@@ -1405,7 +1362,6 @@ Le premier volet de cette action consiste à asseoir dans la durée, au-delà de
 Le deuxième volet repose non pas sur les structures mais sur le soutien de projets ambitieux portés par les équipes de recherche publique et privée. Il faut soutenir ces projets, plus risqués par nature à leur stade développement, qui ne sont pas jugés assez matures mais possèdent néanmoins un fort potentiel de valorisation intéressant les entrepreneurs. Ces projets doivent donc inclure dès leur conception cette étape de valorisation économique, vecteur de créations d’emplois. Les projets de R&D dans le domaine de la nanoélectronique et des supercalculateurs présentent de tels enjeux. Exigeant de mener, en coopération entre laboratoires publics et industriels, des développements scientifiques et technologiques poussés, les composants électroniques développés jouent un rôle clé pour la mise au point de produits innovants dans des domaines applicatifs extrêmement variés.  Sur la base des actifs que les programmes de recherche des instituts et laboratoires publics de recherche auront permis de générer, des développements de grande ampleur pourront être soutenus. L’enjeu est de permettre aux instituts et laboratoires publics de recherche de trouver rapidement des relais industriels et privés pour accélérer la mise sur le marché de leurs innovations.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les opérateurs de cette action sont la Caisse des dépôts chargée de 150 M€ de subventions,  l'ANR pour 320 M€ de subventions et l’ADEME pour 100 M€ en subventions et 50 M€ en avances remboursables.
 
@@ -1428,7 +1384,6 @@ Il est prévu que les conventions entre l’État et, respectivement, la Caisse 
 Cette action est dotée de 37 M€ de subventions.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 423 -->
 
 # Accélération de la modernisation des entreprises
 
@@ -1446,7 +1401,6 @@ Cette action est dotée de 37 M€ de subventions.
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accélération de la modernisation des entreprises Programme n° 423 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1473,7 +1427,6 @@ Le PIA 3 dans le domaine de l’industrie et des services se propose d’accompa
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 Accélération de la modernisation des entreprises PROJET ANNUEL DE PERFORMANCES Programme n° 423 53 -->
 
 Outre les objectifs stratégiques du programme, les conventions qui lieront l’État à la Caisse des dépôts et consignations, à Bpifrance et l’ADEME préciseront :
 
@@ -1504,7 +1457,6 @@ Les données relatives aux indicateurs du programme seront actualisées dans l'a
 ### INDICATEUR 2.2 Taux de croissance de la valeur ajoutée des éco-activités soutenues par le PIA par rapport au taux de croissance de la valeur ajoutée des éco-activités en France
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accélération de la modernisation des entreprises Programme n° 423 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1547,7 +1499,6 @@ Montant du chiffre d'affaires à l'export des entreprises soutenues rapporté au
 Source des données : SISE et INSEE
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accélération de la modernisation des entreprises Programme n° 423 55 -->
 
 ### INDICATEUR 1.3 Pour information : investissements en capital innovation en proportion du PIB
 
@@ -1590,7 +1541,6 @@ Source des données : enquête communautaire innovation (publiée par l'INSEE)
 Pour information 48 % des entreprises étaient considérées comme innovantes entre 2012 et 2014.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accélération de la modernisation des entreprises Programme n° 423 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -1629,7 +1579,6 @@ Ecart entre le taux de croissance de la valeur ajoutée des "éco-activités" so
 Source des données : SISE et SOeS (ministère chargé de l'écologie)
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1670,7 +1619,6 @@ Source des données : SISE et SOeS (ministère chargé de l'écologie)
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1709,7 +1657,6 @@ Source des données : SISE et SOeS (ministère chargé de l'écologie)
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1726,7 +1673,6 @@ Source des données : SISE et SOeS (ministère chargé de l'écologie)
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1762,7 +1708,6 @@ Source des données : SISE et SOeS (ministère chargé de l'écologie)
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 61 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1796,7 +1741,6 @@ Totaux 710 000 000 404 000 000 870 000 000 2 116 000 000
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1818,7 +1762,6 @@ Le développement de la croissance suppose un effort considérable et continu po
 La décision n°2017-PSPC-06 du Premier ministre en date du 2 mars 2017 a affecté les crédits de l'action « Soutien à l'innovation collaborative » à l'action « Projets de recherche et développement  structurants des pôles de compétitivité » (PSPC) qui poursuit les mêmes objectifs et qui est encadrée par la convention du 13 octobre 2010 modifiée entre l’État et l'EPIC Bpifrance.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 63 -->
 
 <!-- tableau id=p063-t156 pages=63 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1854,7 +1797,6 @@ L’accompagnement issu des PIA 1 et 2, notamment dans le cadre de l’action Fi
 Cet accompagnement paraît devoir être pérennisé dans le cadre du PIA 3 et étendu à de nouveaux secteurs industriels ou de services, y compris ceux dont la structuration est émergente (par exemple autour du sport ou de la culture). Les pôles de compétitivité, dont la réforme à venir vise à accroître l’impact sur l’écosystème d’innovation, seront aussi une source de détection de ces projets. En parallèle, le PIA 3 pourra contribuer à structurer une demande, notamment en termes de commande publique, qui s’adapte et qui valorise ces sources d’innovations continues.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les champions du numérique ont démontré la prégnance des principes de la nouvelle économie numérique (le « passage à l’échelle » (scalability), la « longue traîne », la « puissance de la multitude ») et défini de nouvelles approches de l’innovation : priorité donnée à l’expérience utilisateur, aux processus itératifs par apprentissage, au levier des réseaux sociaux, etc. Le PIA 3 doit encourager l’adoption de ces nouvelles approches. Des actions structurantes en soutien aux entreprises, notamment ETI et grosses PME, qui cherchent à transformer leur métier seront mises en place à travers cette action pour favoriser l’atteinte de cet objectif. La coopération entre entreprises de tailles différentes sera recherchée, afin de permettre aux plus petites de bénéficier de la mutualisation des pratiques sur la définition et la mise en œuvre de formation par exemple.
 
@@ -1881,7 +1823,6 @@ L’action du fonds SPI pourra notamment être complétée par des activités da
 Cette action est dotée de 15 M€ de subventions et 10 M€ d' avances remboursables.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 65 -->
 
 ### ACTION N° 03
 
@@ -1906,7 +1847,6 @@ Les résultats d’évaluation de la politique de distribution des prêts de dé
 L’opérateur de cette action est Bpifrance. Il est prévu que la convention entre l’État et Bpifrance relative au volet « développement de l'offre » de l'action soit publiée au second semestre 2017.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p066-t156 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1944,7 +1884,6 @@ Les besoins sont triples :
 Il s’agit de favoriser le lancement de formations professionnelles innovantes portées en particulier par les structures soutenues dans le cadre du PIA 1 (IRT, ITE, voire IHU), à l’instar de l’académie Jules Verne du Manufacturing mise en place par l’IRT éponyme, afin de favoriser le transfert des compétences et techniques de la recherche vers les salariés. Ces formations pourraient être vectrices elle-même d’innovations grâce aux compétences développées chez les professionnels qui en bénéficieraient et donc porter des perspectives intéressantes en terme de développement économique à plus long terme. Notamment en lien avec les régions, des initiatives relatives à la modernisation de l’offre de formation en alternance pourront être développées. Elles seront l’occasion d’améliorer la mixité des parcours et de mieux mutualiser les ressources (pédagogiques ou d’accompagnement) en faveur des salariés.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 67 -->
 
 - Volet 2 : développer les compétences pour l’industrie, les services et l’urbanisme durable
 
@@ -1975,7 +1914,6 @@ La démarche de soutien au développement de la culture et de l’écosystème e
 Cette action est dotée de 25 M€ de subventions.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 05 100 %
 
@@ -2003,7 +1941,6 @@ Les opérateurs de cette action sont Bpifrance, à hauteur de 100 M€ en subven
 Les conventions du 7 avril 2017 entre l’État et Bpifrance et du 4 mai 2017 entre l’État et l'ADEME encadrent la mise en œuvre de l'action « Concours d'innovation ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 69 -->
 
 <!-- tableau id=p069-t156 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2041,7 +1978,6 @@ En consolidant la dynamique du FNA 1, le FNA 2 permettra le changement d’éche
 L’opérateur de cette action est Bpifrance. Il est prévu que la convention entre l’État et Bpifrance soit publiée au second semestre 2017.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p070-t156 pages=70 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2079,7 +2015,6 @@ L’intervention de ce fonds permet de concrétiser des investissements viables 
 L’opérateur de cette action est la Caisse des dépôts et consignations. Il est prévu que a convention entre l’État et la Caisse des dépôts soit publiée au second semestre 2017.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 71 -->
 
 <!-- tableau id=p071-t156 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2115,7 +2050,6 @@ La poursuite de l’action du PIA en fonds de fonds via l’action MC2 ne vise p
 L’opérateur de cette action est Bpifrance. Il est prévu que la convention entre l’État et Bpifrance soit publiée au second semestre 2017.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p072-t156 pages=72 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2148,7 +2082,6 @@ L’action « Grands défis » pourra également poursuivre l’intervention du 
 L’opérateur de cette action est la Caisse des dépôts et consignations. Il est prévu que la convention entre l’État et la Caisse des dépôts soit publiée au second semestre 2017.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 73 -->
 
 <!-- tableau id=p073-t156 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

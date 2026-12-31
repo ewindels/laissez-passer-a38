@@ -71,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - France Travail : un poids budgétaire qui continue de croitre avec la création du nouvel opérateur — p. 66
@@ -102,7 +101,6 @@ Le coût brut de l’alternance pour la seule mission Travail et emploi devrait 
 Les montants de CP exécutés en 2024 confirment, comme en 2023, la tendance haussière des dernières années, malgré une légère baisse des AE exécutées. Ils reflètent un « soclage » des dépenses à un niveau proche de celui qui devait répondre uniquement aux conséquences sur le marché de l’emploi de la crise sanitaire de 2020. En six ans, la mission Travail et emploi a vu ses AE progresser de 10 Md€ (+ 77 %) et ses CP de 8 Md€ (+ 65 %). Alors que les années 2023 et 2024 devaient permettre une extinction des dispositifs dits de crise, au regard d’une amélioration de la conjoncture économique, ces dispositifs ont été pérennisés dans le temps. Il s’agit essentiellement des dépenses liées au plan « 1 jeune, 1 solution », dont la fin a été suivie par le lancement du contrat d’engagement jeune qui amplifie les dispositifs d’accompagnement intensif des jeunes fortement soutenus pendant la crise.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Il en est de même pour le niveau très élevé des dépenses fiscales : 10,84 Md€ sont prévus pour l’année 2024, soit une hausse de 13 % par rapport à 2022 et une hausse de 9% par rapport à 2023.
 
@@ -143,7 +141,6 @@ Jusqu’en 2023 une partie des crédits gérés par le ministère chargé du tra
 [^1]: 1 La loi pour le plein emploi du 18 décembre 2023 prévoit la création au 1er janvier 2024 de l’opérateur « France travail », reprenant et élargissant les missions de Pôle emploi. Dans un souci de clarté, l’appellation « France Travail » sera systématiquement employée dans la présente note pour désigner l’opérateur nouvellement créé ainsi que l’ex-Pôle emploi. 2 Parcours contractualisé d’accompagnement vers l’emploi et l’autonomie, créé par la loi du 8 août 2016 : parcours d’insertion professionnelle pour les jeunes de 16 à 25 ans suivis par les missions locales. 3 Agence nationale pour la formation professionnelle des adultes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Contrairement aux années 2021, 2022 et 2023, la mission Travail et emploi a connu en 2024 une sous-exécution de ses crédits au regard de la LFI, avec des crédits consommés s’élevant à 20 758,8 M€ en AE, soit une diminution de 9,6 % par rapport à la LFI, et 21 432 M€ en CP, soit une diminution de 5,4 % par rapport aux crédits votés. Une sous-exécution essentiellement liée au décret du 21 février 2024 portant annulation de crédits qui a annulé, sur le périmètre de la mission, 1,1 Md€. Au regard du total des crédits disponibles, la sous-exécution est moindre, de 3,7% en AE et 3,6% en CP.
 
@@ -214,7 +211,6 @@ La LFI 2024 prévoit une hausse des crédits de 1 784 M€ en CP par rapport à 
 [^5]: 5 La Cour constate des différences importantes dans l’analyse des déterminants de la programmation initiale de la LFI 2024 entre la DGEFP et la direction du budget, essentiellement sur le programme 103. Ces différences s’expliquent principalement par des acceptions différentes de la notion de dépense
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Tableau n° 1 : la programmation initiale des crédits (CP en M€)
 
@@ -255,7 +251,6 @@ S’agissant du programme 103, l’évolution tendancielle reflète l’évoluti
 [^6]: 6 Les contrats de professionnalisation sont amenés à disparaitre, en conséquence du décret du 27 avril 2024 portant suppression de l'aide exceptionnelle aux employeurs de salariés en contrat de professionnalisation.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 29 décembre 20237, ce qui constitue une mesure nouvelle. De même, la baisse des financements des structures de la formation professionnelle et de l’emploi (- 1,6 Md€) correspond à la dotation exceptionnelle versée à France compétences en 2023, qui donne cependant lieu à l’inscription d’une subvention pour charge de service public de 2,5 Md€ en LFI 2024. A l’inverse, les exonérations liées à l’apprentissage voient leur coût progresser à nouveau (+ 310 M€, soit une hausse de 22,4 % par rapport à la LFI 2023, passant de 1,39 Md€ à 1,7 Md€). La dépense relative aux formations des demandeurs d’emploi aux métiers en tensions est aussi en progression sur son tendanciel, passant de 1,21 Md€ à 1,39 Md€.
 
@@ -304,7 +299,6 @@ La DGEFP a entrepris en 2022 des travaux visant à rationaliser et accroître le
 Le nombre total d’activités passe de 165 à 172, améliorant ainsi la lisibilité des politiques publiques de l’emploi. Cependant, chaque dispositif peut générer un effet cliquet, contribuant à une rigidification de la dépense globale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le CBCM confirme que la nomenclature mise en place à compter de 2023 a atteint son objectif,
 
@@ -361,7 +355,6 @@ La DGEFP précise que ces crédits ont permis de prévoir le conventionnement de
 [^8]: 8 Ce rattachement, critiqué par la Cour dans son rapport de 2023 sur les entreprises adaptées ; Cour des comptes, Les entreprises adaptées, observations définitives, août 2023. 9 L’article 4 du décret n° 2018-1331 du 28 décembre 2018 relatif à l'organisation et au fonctionnement de France compétences fixe le montant pour les années 2019 à 2022 : le montant de cette dotation est fixé à 1,632 Md€ pour 2021 et 1,684 Md€ pour 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour rappel, en 2023, le décret n° 2023-535 du 28 juin 2023 relatif à la dotation annuelle versée par France compétences pour la formation des demandeurs d’emploi est venu répondre à une critique formulée à de nombreuses reprises par la Cour, à la fois dans cinq notes d’analyse de l’exécution budgétaire successives et dans son référé du 2 avril 2021 sur la conception et les conditions de mise en œuvre du Plan d’investissement dans les compétences. Ce décret, en son article 1, a modifié l’article R. 6123-4 du code du travail et a donné au conseil d’administration de l’opérateur la compétence pour fixer le montant de la dotation annuelle pour la formation des demandeurs d’emploi.
 
@@ -418,14 +411,12 @@ Des transferts entrants importants sur le programme 155 ont également eu lieu e
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- p. 21 -->
 
 [^10]: 10 Il a existé jusqu’en 2019 un CAS Fonds national de développement et de modernisation de l’apprentissage (FNDMA) alimenté par une fraction de la taxe d’apprentissage ; une partie des crédits a financé des conventions d’objectifs et de moyens avec les régions sur le développement de l’apprentissage jusqu’en 2014.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t240 pages=22 -->
 | P111 › Transfert de crédits sortant au profit | AE | CP | Référence du décret | Objet › Financement de la littre contre la |
@@ -486,7 +477,6 @@ L’année 2024 a été marquée par des annulations de crédits importantes, qu
 Dans ses observations du 21 mai 2024, le CBCM relève que « les éléments fournis en programmation initiale étant devenus caducs », la répartition des crédits et la prévision d’exécution des programmes a dû être revue à l’occasion du CRG1. Le début d’année a en effet été marqué par le décret du 21 février 2024 portant annulation de 1 100 M€ de crédits en AE et en CP sur l’ensemble de la mission. Un second décret d’annulation du 5 juillet 2024 est venu annuler 250 M€ en AE comme en CP sur le fonds du concours du PIC, imputés intégralement sur le programme 103 de la mission. Au total, pour l’ensemble de la mission, 1 350,02 M€ de crédits ont été annulés, ce qui représente 5,9 % des crédits inscrits en LFI en AE (22 967 M€) et 6% des crédits en CP (22 661 M€). D’autre part, une fermeture temporaire inédite de Chorus est intervenue du 26 avril au 13 mai 2024 afin de permettre la migration technique du logiciel et des données vers la solution S/4Hana. Le CBCM indique que cette indisponibilité n’a pas perturbé la gestion 2024, mais a nécessité d’identifier les anticipations ou reports d’engagement et de paiement pouvant être effectués pour en tenir compte.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t134 pages=24 -->
 - **Titre** : Tableau n° 3 :  annulations de crédits sur le champ de la mission Travail et emploi 2024
@@ -533,7 +523,6 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 Source : Cour des comptes d’après données budgétaires
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Tableau n° 4 : les principaux éléments de la gestion en 2024
 
@@ -566,7 +555,6 @@ Sur le programme 103, 55,2 % de la réserve a été annulée (soit 863,5 M€ su
 La DGEFP a transmis des chiffres différents en ce qui concerne les montants relatifs aux crédits mis en réserve, dégelés en gestion ou annulés. La Cour a retenu les chiffres, identiques, de la direction du budget et du CBCM.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### C - Une exécution marquée par les conséquences des annulations de crédits et une sous-consommation due au plan d’investissement dans les compétences
 
@@ -619,7 +607,6 @@ Selon la direction du budget, au total, 0,98 Md€ en AE et 0,67 Md€ en CP d�
 [^12]: 12 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits ; décret n° 2024-685 du 5 juillet 2024 portant annulation de crédits. 13 La DGEFP a transmis le détail chiffré des mesures d’économies après la clôture de l’instruction de la présente note d’analyse de l’exécution budgétaire, ce qui n’a pas permis leur analyse.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t129 pages=30 -->
 - **Titre** : Tableau n° 5 :  mesures d’économies prises en gestion sur le champ du programme 103 en 2024.
@@ -686,7 +673,6 @@ Les crédits consommés sur le programme 102 s’établissent à 7 062 M€ en A
 La sous-exécution correspond aux mesures d’économies prises à la suite des annulations de crédits intervenues par décret du 21 février 2024 (- 228 M€ en AE et en CP) dont la déclinaison a été formalisée à l’occasion du CRG1 de mai 2024. En l’absence de LFR, seules des mesures relevant des champs règlementaires ou infra-règlementaires ont été prises. Sur le champ du programme 102, au terme de l’exercice, les économies réalisées ont été inférieures à la cible. Comme indiqué supra, la direction du budget retient un périmètre et une méthode différents du CBCM et de la DGEFP dans le calcul des économies réalisées pour les programmes 102 et 103, notamment en neutralisant certaines baisses tendancielles de dépenses (voir annexe n° 7).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t171 pages=32 -->
 - **Titre** : Tableau n° 6 :  mesures d’économies prises en gestion sur le champ du programme 102 en 2024.
@@ -746,7 +732,6 @@ Les annulations intervenues en cours d’exercice sur le programme 155 se sont �
 Source : direction du budget
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### III - Une dépense toujours à un niveau élevé
 
@@ -830,7 +815,6 @@ Source : Cour des comptes d’après données budgétaires
 Les évolutions susmentionnées avaient fortement altéré les composantes de la dépense portée par la mission Travail et emploi sur la période 2018-2022. Alors que les dépenses d’intervention dominaient historiquement fortement la mission (84 % en 2020), leur part a continûment baissé, atteignant 76 % en 2021 puis 70 % en 2022, du fait du nouveau canal de financement vers France compétences qui a fait presque tripler les dépenses de fonctionnement (comme sont catégorisées les subventions aux opérateurs). Les fonds transférés par l’État à France compétences ne servent en aucun cas à assurer les frais de fonctionnement très modérés de l’opérateur, mais ont financé les frais de formation associés aux contrats d’alternance.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 2024 confirme la reprise à la hausse de la part des dépenses d’intervention observée en 2023 (81% des dépenses de la mission), liée notamment à la prise en charge presque complète par le programme 103 de l’aide exceptionnelle aux employeurs d’apprentis.
 
@@ -927,7 +911,6 @@ Source : Cour des comptes d’après données budgétaires
 [^16]: 16 Les niveaux d’AE des années 2018 et 2020 sont faussés par le retrait ces années-là d’un montant très important d’AE (2 Md€ et 2,4 Md€, soit autour de 1,5 Md€ de plus que les autres millésimes).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En 2024, l’inversion de cette tendance, observée en 2023, se confirme. Les restes à payer sont en baisse par rapport à 2023, notamment à la suite de la réforme des modalités de facturation de l’ASP intervenue au cours de l’exercice 2023 et de la reprise du suivi des conventions nationales du PIC et des PRIC. Au 31 décembre 2024, ils représentent ainsi 9 Md€, contre 9,7 Md€ en 2023 et 10,8 Md€ en 2022, essentiellement sur les programmes 102 et 103 :
 
@@ -974,7 +957,6 @@ Source : Cour des comptes d’après données DGEFP
 [^17]: 17 Note d’analyse de l’exécution budgétaire 2023 de la mission Travail et emploi.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 1 - L’indemnisation des demandeurs d’emploi
 
@@ -1019,7 +1001,6 @@ L’année 2024 a marqué une nouvelle baisse de cette enveloppe, avec un niveau
 Hormis le taux de prise en charge par rapport au SMIC, la durée de prise en charge et la durée hebdomadaire des contrats ont par ailleurs été ajustées, pour tenir compte de la sous-exécution observée en 2023.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t116 pages=42 -->
 - **Titre** : Tableau n° 9 :  modalités de prise en charge des contrats PEC et CIE en 2024
@@ -1070,7 +1051,6 @@ Depuis 2020, l’accroissement du nombre de postes devait être facilité par de
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t096 pages=44 -->
 |  | réalisé | 2018 réalisé | réalisé | 2019 réalisé | réalisé | 2020 réalisé | réalisé | 2021 réalisé | LFI | 2022 | 2022 › réalisé | LFI | 2023 › LFI | 2023 › réalisé | LFI | 2024 | 2024 › réalisé* |
@@ -1124,7 +1104,6 @@ Au total, les dépenses en faveur de l’emploi des jeunes mise en œuvre par le
 Les dépenses de fonctionnement sur le programme 102 s’établissent en 2024 à 1 446,36 M€ en CP, en hausse importante de 62,6 M€ par rapport à 2023 (après une hausse de 143 M€ entre 2023 et 2022 et de 124 M€ entre 2022 et 2021). Cette hausse s’explique intégralement par celle de la subvention pour charges de service public (SCSP) versée à France Travail, en progression de 94,5 M€ par rapport à l’année passée après une hausse de 129,4 M€ entre 2022 et 2023 (voir Chapitre III, partie II relative aux opérateurs).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### C - Les indicateurs du programme 102
 
@@ -1179,7 +1158,6 @@ En 2023, la Cour avait recommandé à la direction du budget, à la DGEFP et à 
 [^19]: 19 Aide à la création et à la reprise d’entreprise. 20 Exonérations générales portant sur les heures supplémentaires et complémentaires créées par la loi du 21 août 2007 en faveur du travail, de l’emploi, et du pouvoir d’achat (dite Tepa).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La DGEFP indique également que les contrats d’apprentissage ont fait l’objet d’un suivi renforcé avec la DSS et l’Urssaf, mais qu’une difficulté spécifique demeure à propos des données sous-jacentes aux prévisions des montants de l’Acre. En effet, seules les données comptables sont disponibles pour les cotisations des travailleurs indépendants. De même, l’Urssaf caisse nationale ne dispose pas de données mensuelles pour les auto-entrepreneurs. Dès lors, les prévisions mensuelles pour l’année en cours se fondent sur les chiffres d’affaires déclarés pour l’exercice précédent. Au regard des enjeux, la Cour recommande que des travaux conjoints à la DGEFP, la direction du budget et la direction de la sécurité sociale soient menés afin d’améliorer la méthodologie de prévision.
 
@@ -1243,14 +1221,12 @@ D’autre part, la clôture au 31 décembre 2024 du programme budgétaire 364 Co
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- p. 49 -->
 
 [^22]: 22 Décret n° 2024-392 du 27 avril 2024 portant suppression de l'aide exceptionnelle aux employeurs de salariés en contrat de professionnalisation.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Source : Cour des comptes, sur la base des données DGEFP et DB.
 
@@ -1311,7 +1287,6 @@ Au moment de la rédaction du PAP 2024, le PIC 2018-2023 entrait dans sa derniè
 Le suivi de l’ensemble des dépenses d’apprentissage et la trajectoire pluriannuelle des dépenses afférentes devraient faire l’objet d’un suivi plus précis, en projet annuel de performance, et d’indicateurs au regard des montants engagés. La Cour réitère ainsi recommandation en ce sens. La direction du budget considère que le jaune budgétaire sur la formation professionnelle annexé au PLF est suffisant. Cependant, la Cour relève qu’il ne présente ni l’entièreté des dépenses, ni de chiffres consolidés et ni la dimension pluriannuelle.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### III - Programme 111
 
@@ -1364,7 +1339,6 @@ lieux de travail »,
 La Cour avait relevé dans ses notes d’exécution budgétaire depuis 2019 que quatre des sept indicateurs de ce programme étaient relatifs à l’activité de l’inspection du travail, alors que ce programme ne finance pas cette activité. La direction générale du travail avait néanmoins insisté sur la nécessité, compte tenu du rôle et des missions qui incombent à l’inspection du travail, de rendre compte de l’action de celle-ci et de son efficience au citoyen et à la représentation nationale, au travers d’indicateurs pertinents et quantifiables. Le changement de l’objectif 4 en 2024 va dans le sens d’une réduction de la place des indicateurs liés à l’inspection du travail.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### IV - Programme 155
 
@@ -1446,7 +1420,6 @@ La confirmation des tensions sur les dépenses de personnel hors CAS et les aler
 Ainsi, les recrutements externes ont été fortement réduits lors du second semestre en priorisant les entrées, dans le cadre d’un dialogue de gestion renforcé avec les services. Dans ce contexte, les recrutements de courte durée ont été moins nombreux que prévu (28 ETPT en 2024 contre 60 ETPT prévus en CRG 1). La campagne de recrutement des inspecteurs du travail par voie de détachement, initialement prévue à hauteur de 100 ETP en 2024, a été ramenée à 11 ETP pour une économie de 1,3 M€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les données relatives à l’exécution du schéma d’emplois26 2024 permettent de constater l’effort important de maitrise de l’évolution des effectifs qui a été opéré en cours d’année 2024. En effet, alors que l’exécution du schéma d’emploi s’était établie à + 190 ETP en 2023 (contre + 60 ETP prévus en LFI pour 2023), l’exécution du schéma d’emploi s’est établie en 2024 à – 123 ETP (contre + 7 ETP prévus en LFI pour 2024). Cela représente un écart de – 130 ETP par rapport à la LFI. Cet écart s’explique par les mesures prises pour garantir la soutenabilité des dépenses de personnel, le ministère ayant priorisé les entrées et certains services ayant renoncé à des recrutements. La baisse du nombre de départs à la retraite constatée l’an passé se poursuit.
 
@@ -1533,7 +1506,6 @@ Le nombre de dépenses fiscales rattachées à la mission Travail et emploi affi
 [^28]: 28 La dépense n° 120507 relatives à l’étalement sur quatre ans de l'imposition du montant des droits transférés d'un compte épargne-temps vers un plan d'épargne pour la retraite collective ou d'un plan d'épargne entreprise investi en titres de l'entreprise (art. 163 A CGI), bien que désormais supprimée (art. 29 de la LFI pour 2020), a encore une incidence fiscale jusqu’en 2024 et demeure donc inscrite au projet annuel de performance. 29 Dépense n° 120146 relatives à l’exonération de l’impôt sur le revenu, sous certaines conditions et limites, des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019. La dépense n° 300109 relatives à l’exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent, supprimée en 2019, a été rétablie en 2020.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t120 pages=60 -->
 - **Titre** : Tableau n° 17 :  dépenses fiscales supprimées (2018-2024)
@@ -1628,7 +1600,6 @@ Source : Cour des comptes, d’après données budgétaires.
 Leur coût est relativement stable par rapport à 2023 (+1,1 %), et en hausse de 5,5 % par rapport à 2022 (9 475 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 La dépense fiscale relative aux services à la personne représente 60 % de l’ensemble des dépenses fiscales de la mission Travail et emploi. L’évolution de son coût s’explique par différentes raisons en fonction des années. Dans les années passées, la forte augmentation entre 2019 et 2022 était liée à la mise en place en 2021 de l’avance immédiate du crédit d’impôt des aides à domicile30, effective depuis juin 2022. Le montant du crédit d’impôt n’est plus versé l’année suivante, mais pour partie par le biais d’une avance immédiate, le bénéficiaire déduisant directement le montant du crédit d’impôt du paiement dû à l’autoentrepreneur ou à l’organisme concerné. En conséquence, le coût pour 2022 correspondait à celui de l’année 2021 majoré des avances immédiates des frais réalisées en 2022. Ainsi, la hausse de 4,7 Md€ en 2021 à 5,7 Md€ en 2022 s’expliquait d’une part par un recours plus important au dispositif (+ 0,6 Md€) et d’autre part par la mise en place de l’avance immédiate (+ 0,4 Md€).
 
@@ -1675,7 +1646,6 @@ De 2019 à 2023, la Cour a recommandé de façon constante de clarifier les obje
 [^32]: 32 Le soutien de l’État aux services à la personne, Rapport public thématique, mars 2024, https://www.ccomptes.fr/fr/publications/le-soutien-de-letat-aux-services-la-personne
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 La DLF considère en 2024, comme en 2023, et dans les mêmes termes, que la recommandation est satisfaite. Sa doctrine repose sur quatre arguments :
 
@@ -1716,7 +1686,6 @@ Sur le plan des moyens alloués par l’État, l’exercice 2024 se caractérise
 Au total, les subventions pour charges de service public (SCSP) s’élèvent, en exécution, à 1 802 M€ en CP, soit une augmentation de près de 100 M€ en un an concentrée sur France Travail et sur l’Afpa. Cette tendance constitue un nouveau motif d’alerte dans le contexte du déploiement des nouvelles missions de l’opérateur France Travail en 2025.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : plafond d’emplois des opérateurs de la mission Travail et emploi et exécution, 2020-2024 (en ETPT)
 
@@ -1783,7 +1752,6 @@ Pour mémoire, le programme 102 porte la subvention pour charges de service publ
 Comme en 2023 et pour la deuxième fois depuis 2017, la SCSP a fait l’objet d’une augmentation de son montant inscrit en LFI, soit 1 350 M€ contre 1 250 M€ en 2023 (1 114 M€ dans la LFI 2022). Cette programmation correspond au montant de la SCSP que l’État s’est engagé à verser chaque année de 2024 à 2027 dans le cadre de la nouvelle convention tripartie. En 2024, la SCSP inscrite en LFI est en hausse de 8 % par rapport à 2023 et de plus de 21 % par rapport à 2022, après plusieurs années de réduction de la subvention de l’État. Avant 2022, cette trajectoire à la baisse s’expliquait en partie par la possibilité pour l’opérateur de compter sur l’augmentation des moyens alloués par l’Unedic depuis 2019, et sur celle des transferts opérés depuis les programmes 102 et 103 du budget de l’État pour la mise en œuvre de dispositifs créés par l’État dans le cadre de sa politique d’emploi ou de formation des demandeurs d’emploi, ou des divers plans qui se sont succédés depuis 2016.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Les crédits inscrits en LFI 2024 traduisent une hausse du montant des transferts, à hauteur de 2,6 Md€ après 2,2 Md€ en LFI 2023 et 2,5 Md€ en LFI pour 2022. L’exécution s’établit cependant à 2,6 Md€, contre 2,8 Md€ en 2023.
 
@@ -1820,7 +1788,6 @@ La nouvelle hausse de la subvention pour charges de service public observée en 
 [^37]: 37 Recovery Assistance for Cohesion and the Territories of Europe : aide à la relance en faveur de la cohésion et des territoires de l’Europe. 38 Voir Cour des comptes, Analyse de l’exécution budgétaire de la mission Travail et emploi, 2023.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Tableau n° 18 : effectifs prévisionnels de France Travail (2023-2024)
 
@@ -1878,7 +1845,6 @@ Créé par la loi du 5 septembre 2018 pour la liberté de choisir son avenir pro
 En 2023, le déficit de France compétences s’est élevé à 1,7 Md€, après un déficit de 546 M€ en 2022, largement porté par la dotation exceptionnelle de l’État de 4 Md€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 En 2024, l’État a maintenu son soutien à France compétences et a prévu une dotation de 2,36 Md€ après mise en réserve (2,5 Md€ en loi de finances 2024). Cette somme a été calculée pour permettre à l’opérateur d’assurer ses missions avec un recours limité à l’emprunt. Dans le cadre du décret n° 2024-124 du 21 février 2024 portant annulation de crédits, une série de mesures d’économies a été arbitrée sur le champ d’action de l’opérateur France compétences, conduisant à une réduction de 312 M€ de la dotation de l’État.
 
@@ -1940,7 +1906,6 @@ La Cour regrette qu’aucune mesure corrective structurelle n’ait été appliq
 [^39]: 39 Le compte financier pour 2024 de France compétences, publié après l’instruction de cette analyse de l’exécution budgétaire, affiche un déficit pour l’opérateur à 1,25 Md€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Tableau n° 21 : prévisions d’exécution du budget 2024 de France compétences
 
@@ -1965,7 +1930,6 @@ Source : France compétences, novembre 2024
 Cette situation financière déséquilibrée résulte d’abord de causes structurelles et conjoncturelles en dépenses : reprise par les opérateurs de compétences des engagements antérieurs au 1er janvier 2020 au titre des contrats d’apprentissage pour 3,6 Md€, conduisant à solliciter fortement le mécanisme de péréquation interbranches financé par France compétences, dynamique du recours à l’apprentissage40 et au compte personnel de formation depuis 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Parmi ces facteurs explicatifs, le développement continu et structurel de l’apprentissage a particulièrement contribué à dégrader structurellement la situation financière de l’établissement, malgré une stabilisation relative du nombre de contrats autour de 840 000. Le maintien des efforts de développement des entrées en apprentissage explique que la trajectoire reste croissante, et ce malgré la révision des recommandations des niveaux de prise en charge (NPEC) des contrats d’apprentissage par France compétences, par rapport aux coûts réels des formations réalisées par les CFA, qui a permis de dégager des marges de manœuvre :
 
@@ -2008,7 +1972,6 @@ Enfin, la programmation budgétaire tient compte des dernières évolutions de l
 [^42]: 42 Dares, L’emploi salarié au 4ème trimestre, 7 février 2025
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Dans ce contexte incertain, alors que les dotations de l’État continuent à être intégralement consommées pour permettre à l’opérateur de couvrir ses dépenses, la Cour constate que l’État n’a pas encore suivi sa recommandation qu’elle réitère pour cette année. Si l’inscription des crédits de soutien de l’État à l’opérateur dès la LFI est un progrès notable pour la lisibilité budgétaire annuelle, l’introduction d’une subvention pour charges de service public en bonne et due forme serait préférable car elle correspondrait au fait que l’apprentissage est progressivement devenu, depuis 2020, le principal outil de la politique de l’emploi de l’État. Celui-ci doit définir, avec son opérateur, une trajectoire financière pluriannuelle adaptée aux choix stratégiques et fondée sur des mesures de rétablissement de sa situation budgétaire et financière, ce qui permettra de freiner le recours aux emprunts annuels. Un autre point d’incertitude concerne le calibrage du fonds de concours par lequel France compétences soutient la formation des demandeurs d’emploi et la pérennisation, ou non, en 2025, des 800 M€ d’AE inscrites au budget 2024.
 
@@ -2051,7 +2014,6 @@ Le soutien budgétaire de l’État à l’Afpa prend d’abord la forme d’une
 Comme les années précédentes, le montant inscrit en LFI au titre de la SCSP s’est avéré insuffisant pour faire face aux besoins de l’opérateur, et dans des proportions à nouveau inédites. Les tutelles soulignent le contexte d’évolution du marché du travail, qui a réduit la demande de formation des demandeurs d’emplois et la baisse des financements régionaux. Le montant finalement versé à l’opérateur en 2024 atteint 321,9 M€, soit un quasi triplement du montant inscrit en LFI. Ce montant est supérieur de 6,4 % à celui versé en 2023 (302,5 M€) et de 38,2 % par rapport à 2022 (233 M€). Le soutien de l’État est même supérieur au montant versé à l’opérateur en pleine crise sanitaire en 2020, soit 321,5 M€, alors que son activité était frappée de plein fouet par le ralentissement de l’activité, en particulier sur le champ de la formation.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : subvention pour charge de service public attribuée à l’Afpa, LFI et exécution, 2019-2024 (CP, en M€)
 
@@ -2150,7 +2112,6 @@ D’autres opérateurs sont rattachés à la mission, dont les volumes financier
 - le GIP « Plateforme de l’inclusion » : créé par la convention constitutive du 4 avril 2022 entre l’État et Pôle emploi pour construire et déployer des services numériques pour l’inclusion dans l’emploi, dans l’objectif de faciliter le pilotage des politiques publiques
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 (« communs numériques »). Ses résultats sont attendus au service de la fluidification des parcours d’insertion, de formation (« sans couture »), de l’identification des Neets dits « invisibles », et plus largement à la numérisation et à l’innovation en matière d’emploi et de formation. Rattaché au programme 102, il bénéficie d’une SCSP de 8,8 M€ et de 35 ETPT sous plafond.
 
@@ -2177,7 +2138,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques du travail et de l’emploi
 
@@ -2278,7 +2238,6 @@ ANNEXES
 - L’insertion des chômeurs par l’activité économique, une politique à conforter, rapport public thématique, janvier 2019.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p086-t143 pages=86 -->
 - **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
@@ -2303,7 +2262,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 <!-- tableau id=p088-t096 pages=88 -->
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
@@ -2346,7 +2304,6 @@ Concrètement, l’article 16 de la LFSS pour 2024 modifie le code de la sécuri
 [^46]: 46 L’annexe n° 8 au PLFSS 2024, Perspectives financières du régime d’assurance chômage et des régimes de retraite complémentaire, présente cette mobilisation des ressources de l’Unédic comme un effort supplémentaire « pour financer l’investissement en faveur du développement des compétences et de l’accès à l’emploi ». 47 Les dernières prévisions, publiées le 19 février 2025, indiquent que les contraintes sur les recettes, conjuguées à la conjoncture dégradée, paralyseraient le désendettement de l’Unédic engagé depuis la fin des mesures d’urgence contre la crise Covid-19. En 2024, 2025 et 2026, le solde financier serait proche de l’équilibre. En conséquence, le niveau d’endettement serait stable : 59,3 Md€ fin 2024, 59,5 Md€ fin 2025 et 59,3 Md€ fin 2026. Hors prélèvements État, l’endettement aurait pu être réduit à 46,7 Md€ fin 2026.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t184 pages=92 -->
 - **Titre** : Tableau n° 23 :  montants de la minoration de la fraction de TVA versée à l’Acoss au titre des pertes de recettes liées aux exonérations de cotisation sociales, fixés par l’arrêté du 27 décembre 2023 (en Md€)
@@ -2406,7 +2363,6 @@ Travail) et de les accompagner vers l’emploi : France Travail, les missions lo
 [^49]: 49 Les « Cap emploi », portés par des structures locales, sont membres du service public de l’emploi, et largement intégrés à l’offre de France travail, au titre de leur mission d’accompagnement des personnes en situation de handicap sur le marché du travail, et des employeurs. 50 Ex : Plie (Plan locaux pour l’insertion et l’emploi), Maison de l’emploi.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 - les moyens alloués aux missions locales pour l’accompagnement des jeunes ont été renforcés à l’occasion de la généralisation de la Garantie jeunes en 2017, puis du plan ♯1jeune1solution à partir de 2020 et depuis le 1er mars 2022 du déploiement du contrat d’engagement jeune (CEJ) qui a remplacé la Garantie jeunes pour les nouveaux entrants, avec l’objectif d’accompagner 300 000 jeunes éloignés de l’emploi ; depuis 2019, les moyens alloués par l’État pour le fonctionnement et l’accompagnement des jeunes dans les dispositifs précités sont globalisés (une partie relève du Plan d’investissement dans les compétences) ;
 
@@ -2463,7 +2419,6 @@ Dans le cadre du plan de relance, des mesures supplémentaires ont été mises e
 [^51]: 51 Notamment aux opérateurs de compétences (Opco) et à la Caisse des dépôts et consignations.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 À la marge, des financements européens au titre du Fonds social européen (FSE) sont également mobilisés pour cofinancer les actions de formation mises en œuvre par l’État, Pôle emploi et les régions, ainsi que France compétences.
 
@@ -2531,7 +2486,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : le bilan des moyens des politiques d’emploi et de formation professionnelle
 
@@ -2564,7 +2518,6 @@ On constate plusieurs effets de périmètre budgétaire au cours des dernières 
 - pour les autres dépenses budgétaires, on constate notamment au travers de leur baisse, la décrue du recours à l’activité partielle et le transfert sur le programme 103 des crédits du plan de relance (en 2022 et en 2023).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### Annexe n° 6 : propositions d’économies sur le budget de l’État issues des travaux de la Cour et des revues de dépenses (Igas-IGF)
 
@@ -2598,7 +2551,6 @@ ANNEXES
 [^53]: 53 Décret n° 2025-174 du 22 février 2025 relatif à l'aide unique aux employeurs d'apprentis et à l'aide exceptionnelle aux employeurs d'apprentis.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 <!-- tableau id=p102-t096 pages=102 -->
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 et rapport sur les modalités de financement des centres de formation des apprentis juillet 2023 | Budget Mission Travail Emploi Exécution 2024 | Budget Mission Travail Emploi Exécution 2025 en cours |
@@ -2627,7 +2579,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ##### Annexe n° 7 : économies réalisées sur le champ des programmes 102 et 103 d’après les calculs de la direction du budget (en M€)
 
@@ -2656,7 +2607,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 <!-- tableau id=p106-t143 pages=106 -->
 - **Titre** : Annexe n° 9 :  exécution du plafond d'emplois des opérateurs de la mission Travail et emploi, 2017-2024 (en ETPT)

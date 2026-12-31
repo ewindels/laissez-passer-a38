@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -80,7 +79,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Mission Sécurité 7 -->
 
 ### MISSION
 
@@ -91,7 +89,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 12
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -100,12 +97,10 @@ Récapitulation des crédits et des emplois 12
 Au premier rang des préoccupations des Français et des priorités gouvernementales, l’amélioration de la sécurité s’est poursuivie en 2011, permettant de consolider les résultats acquis depuis 2002. L’insécurité a reculé pour la neuvième année consécutive : les atteintes aux biens ont diminué de 1,74 %, les escroqueries et infractions économiques et financières de 1,3 %. La tendance à l’augmentation des atteintes volontaires à l’intégrité physique a été enrayée, avec une hausse limitée à 0,14 % contre +2,5 % en 2010. Dans ce total, les violences crapuleuses, qui constituent l’une des formes de délinquance les plus préoccupantes et les plus créatrices de sentiment d'insécurité, ont diminué de 0,1 %. L’engagement des policiers et des gendarmes s’est traduit par une forte hausse des infractions révélées par l’action des services : +6,4 %, soit 23 000 faits supplémentaires. Cette augmentation témoigne notamment de l’effort consenti contre l’économie souterraine et le trafic des stupéfiants, facteurs de déstabilisation des quartiers sensibles et de diffusion de la délinquance. Elle met en exergue l'investissement réalisé dans la lutte contre l'immigration illégale. Le taux d’élucidation - qui mesure l’efficacité des services dans la lutte contre la criminalité - a augmenté de 1,17 point : c’est un signal adressé aux délinquants dans un contexte de réforme de la garde à vue, à laquelle se sont adaptés les enquêteurs malgré les fortes contraintes. La sécurité routière s'est également améliorée malgré un début d'année 2011 difficile : en métropole, le nombre des tués sur les routes a baissé de 0,6 % et le nombre des blessés hospitalisés a diminué de 6,1 %. Les résultats obtenus en 2011 en matière de lutte contre l’insécurité routière (3 970 tués contre 3 992 en 2010) ont ainsi confirmé le passage en dessous de la barre des 4 000 morts sur les routes, franchi pour la première fois en 2010. Dans le cadre du plan ministériel de mobilisation des forces, la police et la gendarmerie nationales ont privilégié leur présence sur la voie publique afin de promouvoir un climat de sécurité par une visibilité accrue. Le dispositif d’optimisation opérationnelle mis en place par la police nationale en juillet 2011 (800 adjoints de sécurité et 35 000 vacations de réservistes supplémentaires, paiement d’heures supplémentaires représentant l’équivalent de 220 ETP) et le renforcement des unités de la gendarmerie nationale connaissant les plus fortes charges opérationnelles (200 gendarmes adjoints volontaires et 100 000 jours-réserve supplémentaires) ont permis d’accroître sensiblement le nombre des patrouilles et les missions de lutte contre la délinquance. Ces mesures ont contribué à augmenter la visibilité des policiers et des gendarmes et à renforcer le sentiment de sécurité de la population. Le dispositif de patrouilleurs de la police nationale, généralisé le 1er juillet 2011, et celui de prévention de proximité de la gendarmerie nationale, avec en particulier une surveillance ciblée des zones d'affluence saisonnière, ont permis de développer une présence de terrain plus massive et plus visible selon une posture renforcée de réponse aux attentes de la population. Les forces de sécurité intérieure ont poursuivi leur effort d’adaptation aux enjeux de la délinquance et aux évolutions de la population. Une réforme d’envergure, permettant de réaliser l’unité de commandement à l’échelle des bassins de délinquance, et de mieux prendre en compte la problématique des flux, s’est accompagnée de redéploiements permettant d’adapter la présence des forces de police et de gendarmerie aux évolutions de la population et de la délinquance et de renforcer la cohérence et la continuité de leurs zones de compétence respectives.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurité 9 -->
 
 La police d’agglomération, mise en place avec succès à Paris et dans les trois départements de la petite couronne, a été déclinée à Lille, Lyon, Marseille et Bordeaux. Le concept de police des territoires a bénéficié en zone gendarmerie du renforcement des effectifs dans les 20 groupements de gendarmerie départementale les plus sollicités. En outre, la police et la gendarmerie nationales ont poursuivi leur effort de rationalisation et de mutualisation de leurs fonctions support et de réduction des missions périphériques afin de libérer des ressources au profit des missions de lutte contre la délinquance. Une coordination opérationnelle renforcée des agglomérations et des territoires a été instaurée par les deux forces afin de mieux identifier les phénomènes délinquants et d’améliorer leur coopération dans les situations urgentes, exceptionnelles ou à enjeux partagés. Elle s’est traduite par la signature de protocoles de coopération opérationnelle dans chaque département. Le ministère a engagé lors de la présidence française des G8 et G20 les capacités de planification et de gestion de crise des trois directions opérationnelles (police, gendarmerie, sécurité civile), conformément à sa méthode de préparation et de gestion des grands évènements, ce qui a contribué à la réussite de ces sommets. L’unité de coordination de l’état major projetable et le Centre de planification et de gestion de crise ont montré leur utilité à cette occasion. De nouvelles ressources ont été mobilisées contre la délinquance. Les moyens juridiques et techniques supplémentaires apportés par la loi d’orientation et de programmation pour la performance de la sécurité intérieure (LOPPSI 2) du 14 mars 2011 ont permis de renforcer l’efficacité de la lutte contre la délinquance en modernisant les moyens des forces de sécurité (fichiers de rapprochement judiciaire, déploiement de la vidéo-protection, etc.) et en améliorant l’effectivité de la réponse pénale. Le recours accru aux nouvelles technologies a amélioré la lutte contre la criminalité sérielle, la cybercriminalité, la pédopornographie, les usurpations d’identité, etc. Le déploiement de nouveaux outils, comme le dispositif de lecture automatisée des plaques d’immatriculation, a renforcé l’efficacité opérationnelle des services de police et des unités de gendarmerie dans la lutte contre la délinquance. L’identification et la saisie des avoirs criminels ont été facilitées et sont utilisées de manière systématique dans la lutte contre la criminalité organisée et les réseaux d’économie souterraine : 245 millions d’euros ont été saisis en 2011, soit une augmentation de 58 % par rapport à 2010. Les moyens juridiques apportés par la LOPPSI 2 ont par ailleurs permis de renforcer les dépistages de stupéfiants et d’étendre les possibilités de rétention du permis de conduire par les forces de l’ordre. La suppression de toute signalisation des radars fixes et l’installation concomitante de radars pédagogiques, le développement du procès verbal électronique et la création d’un pouvoir d’immobilisation et de mise en fourrière par le préfet ainsi que l’institution d’une peine complémentaire de confiscation obligatoire du véhicule pour les infractions les plus graves ont également renforcé la lutte contre l’insécurité routière. La réserve de la police nationale a été ouverte aux volontaires de la société civile. D’ores et déjà, plus de 400 candidatures ont été examinées et les premiers volontaires ont été formés et mis à la disposition des services. Parallèlement, l'activité des 25 000 hommes et femmes de la réserve opérationnelle de la gendarmerie s'est accrue de 20 %. Enfin, de nouvelles synergies ont été développées avec les polices municipales, les bailleurs sociaux, les sociétés de transport et les entreprises de sécurité privée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -158,7 +153,6 @@ La police d’agglomération, mise en place avec succès à Paris et dans les tr
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurité 11 -->
 
 ### OBJECTIF : Réduire l’insécurité
 
@@ -209,7 +203,6 @@ La police d’agglomération, mise en place avec succès à Paris et dans les tr
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -245,7 +238,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Sécurité 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -287,7 +279,6 @@ Pour restituer une information fidèle à la réalité de l'activité des servic
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -338,14 +329,12 @@ Pour restituer une information fidèle à la réalité de l'activité des servic
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Sécurité 15 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 176
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Programme n° 176 Police nationale 17 -->
 
 ### PROGRAMME 176
 
@@ -366,7 +355,6 @@ Pour restituer une information fidèle à la réalité de l'activité des servic
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -401,7 +389,6 @@ Sa montée en puissance s’est appuyée sur le dispositif d’optimisation opé
 La direction des ressources et des compétences a engagé une ambitieuse réforme des structures de formation, consistant en la mise en place dans chaque SGAP d’une délégation interrégionale au recrutement et à la formation (DIRF) chargée d’assurer un pilotage unique des formations au plan local. Cette réforme s’est déjà traduite par le regroupement des directions régionales au recrutement et à la formation, la rationalisation du réseau des formateurs et la fermeture de l’école nationale de police de Châtel-Guyon en décembre 2011.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 176 Police nationale 19 -->
 
 La mutualisation des garages de maintenance automobile et des plates-formes logistiques et techniques des deux forces a été poursuivie, portant le nombre des sites mutualisés à 58. Plus de 4 000 véhicules de la police et de la gendarmerie sont désormais soutenus dans des structures mutualisées. 43 opérations supplémentaires sont à l’étude, dont 12 ont été engagées.
 
@@ -437,7 +424,6 @@ Enfin, la police nationale s’est attachée à mobiliser les nouvelles ressourc
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -492,7 +478,6 @@ Enfin, la police nationale s’est attachée à mobiliser les nouvelles ressourc
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 176 Police nationale 21 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -541,7 +526,6 @@ Avertissement Les deux tableaux ci-dessous présentent la restitution comptable 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -562,7 +546,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 176 Police nationale 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -605,7 +588,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -652,7 +634,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 176 Police nationale 25 -->
 
 <!-- tableau id=p025-t137 pages=25 -->
 - **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -759,10 +740,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 176 Police nationale 27 -->
 
 <!-- tableau id=p027-t137 pages=27 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -784,7 +763,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -809,7 +787,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 176 Police nationale 29 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -842,7 +819,6 @@ Action n°05 (27,14 %)
 Action n°06 (13,26 %)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -865,7 +841,6 @@ Le programme « Police nationale » est placé sous la responsabilité du direct
 -« Action extérieure de l’État », dont le pilotage est assuré par le ministère des affaires étrangères ; - « Politique de la ville » dont la coordination est assurée par la délégation interministérielle à la ville ; - « Prévention de la délinquance » piloté par le comité interministériel de prévention de la délinquance (CIPD) ; - «Drogues et toxicomanie » piloté par la mission interministérielle lutte contre les drogues et toxicomanie ; - « Égalité hommes-femmes » dont le chef de file est le service des droits des femmes et de l’égalité ; - « Action de l'État outre-mer » ; - « Défense et sécurité nationale ».
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 176 Police nationale 31 -->
 
 ### Objectifs et indicateurs
 
@@ -884,7 +859,6 @@ ACTION n° 05 : Missions de police judiciaire et concours à la justice
 ACTION n° 06 : Commandement, ressources humaines et logistique
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -927,7 +901,6 @@ Les données concernent la métropole (hors outre-mer).
 Les données relatives à la population métropolitaine en zone police sont obtenues par addition des populations municipales de chaque commune située en zone sécurité publique, données communiquées par l'INSEE. Le total ainsi obtenu est considéré comme total de la population en zone police, soit en 2011, le total de la population municipale (31 421 756 habitants).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 33 -->
 
 ### INDICATEUR 1.2 : Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
@@ -982,7 +955,6 @@ Les escroqueries et infractions économiques et financières sont un indicateur 
 Les données sont collectées auprès des circonscriptions et directions départementales de la sécurité publique (DDSP), puis agrégées par la direction centrale de la sécurité publique (DCSP) avant transmission à la direction centrale de la police judiciaire qui les agrège à son tour avec les données des autres directions (DCPAF, DCCRS et PP).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Mode de calcul :
 
@@ -1034,7 +1006,6 @@ Les données concernent la métropole (hors outre-mer).
 L’augmentation de cette activité reflète très directement la mobilisation des services de police pour garantir à nos concitoyens une meilleure sécurité dans leur cadre de vie.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 35 -->
 
 ### INDICATEUR 1.5 : Indice d’évolution de l’efficacité de la surveillance générale sur les atteintes aux biens
 
@@ -1091,14 +1062,12 @@ Dans la mesure où le système d’information ne permet pas de distinguer le ty
 En raison des différences des modes d’organisation des services et des systèmes d’information qui les soutiennent, le mode de calcul de cet indicateur n’est pas similaire à celui du programme 152 « gendarmerie nationale » malgré un libellé identique.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La présentation des résultats de la police nationale en matière de lutte contre l’insécurité utilisée depuis 2010 permet de présenter l’efficacité des forces de police dans la lutte contre la délinquance mais aussi de mesurer l’efficience des moyens employés par les services dans l’atteinte de cet objectif. Les six indicateurs rattachés à cet objectif permettent ainsi d’évaluer la qualité du service de la police nationale en matière de lutte contre l’insécurité et rendent compte de la mobilisation des policiers et de leur adaptation constante aux évolutions des formes de la délinquance. L’année 2011 est ainsi marquée par une baisse globale de l’insécurité en zone police nationale. Indicateur n°1.1 Le nombre de crimes et délits en matière d’atteintes aux biens diminue de 2,6 % par rapport à 2010 (soit -39 970 faits) et reflète très directement la mobilisation des services de police pour garantir à la population une meilleure sécurité dans son cadre de vie. Ce résultat témoigne de la forte implication des forces de police : présence de terrain dissuasive renforcée en mode patrouilleur, développement de nouveaux partenariats avec les représentants du monde économique et les collectivités territoriales, investissement en matière de prévention situationnelle. Ainsi, des infractions particulièrement créatrices de sentiment d’insécurité, telles que les vols à main armée (- 7,31 %), les vols à l’arme blanche (-6,09 %), les vols liés à l’automobile et aux deux roues à moteur (-7,48 %) ainsi que les destructions ou dégradations de biens (-10,03 %), sont en forte baisse. Indicateur n°1.2 Le nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes est également en baisse (-0,16 %). Véritable retournement statistique d’une courbe à la hausse depuis plusieurs années, cette baisse est le fruit de l’action menée par les forces de police, notamment en matière de viols (-1,38 %), menaces de violences (-1,47 %) et violences physiques crapuleuses (-0,26 %). Indicateur n°1.3 Le nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières (EIEF) diminue de 3,4 %, soit 8 150 faits constatés de moins en zone police, traduisant la forte mobilisation des services de police. En 2011, malgré l’introduction du nouveau délit de vente à la sauvette, le nombre des escroqueries, faux, contrefaçons, abus de confiance et usage de chèques volés diminue. Indicateur n°1.4 L’évolution du nombre d’infractions révélées par l’action des services (IRAS) rend compte de l’efficacité de l’action engagée par l’ensemble de la chaîne policière et pénale. Les infractions ainsi révélées augmentent de 5,4%. Cet excellent résultat, très largement supérieur à la valeur cible, est gage de l’efficacité de l’action des services de police. De même, le nombre de personnes mises en cause pour des IRAS croit de 3,26 %. Indicateur n°1.5 L’indice d’évolution de l’efficacité de la surveillance générale sur les atteintes aux biens, qui permet de mesurer l’impact de la présence policière sur la voie publique en matière de délinquance et d’évaluer l’efficacité des opérations de prévention et de répression, progresse également. Cette efficacité accrue est due à une présence policière aux heures et dans les lieux où les faits de délinquance sont les plus nombreux. Indicateur n°1.6 Le taux d’engagement des effectifs sur le terrain augmente en 2011 (39,30 % contre 38,93 % en 2010) mais reste inférieur à la prévision actualisée (41 %). Ce résultat à la hausse de l’engagement des forces de l’ordre hors des locaux est une des conséquences du dispositif « patrouilleurs » et du plan de mobilisation engagés à l’été 2011.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 37 -->
 
 Cet indicateur rapporte l'ensemble des activités réalisées hors des locaux à l'activité totale. Les activités réalisées à l'extérieur des locaux sont susceptibles d'augmenter l'effet dissuasif de la présence policière sur le terrain et peuvent contribuer à l'amélioration des délais d'intervention. Il convient néanmoins de préciser que la constatation des infractions, réalisée lors des opérations de surveillance à l'extérieur des locaux de service, s'accompagne d'une augmentation du travail procédural réalisé à l'intérieur des locaux. OBJECTIF n° 2 : Optimiser l’emploi des forces mobiles
 
@@ -1150,7 +1119,6 @@ Précisions méthodologiques :
 Cet indicateur rend compte de la capacité des CRS à améliorer la gestion des ressources humaines pour assurer, dans chaque compagnie de service général, une disponibilité supérieure, ou au moins égale, au minimum compatible avec la sécurité d'une intervention. Pour maintenir un niveau de technicité optimal en matière de maintien de l'ordre et de lutte contre les violences urbaines, chaque compagnie de service général doit effectuer 3 journées de formation en unités constituées (PRU) par an. Les résultats doivent être examinés au regard du niveau d'emploi opérationnel des unités qui conditionne le temps disponible pour effectuer ces formations collectives.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1184,7 +1152,6 @@ Mode de calcul :
 Depuis le 1er janvier 2005, le décompte des personnes accidentées, tuées ou blessées, qui s’effectue à compter de la date de l’accident, est de 30 jours pour les personnes tuées et de 6 jours pour les personnes blessées.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 39 -->
 
 Précisions méthodologiques :
 
@@ -1235,7 +1202,6 @@ Précisions méthodologiques :
 Cet indicateur permet de mesurer l’évolution de l’efficacité des contrôles de produits stupéfiants sur les accidents mortels. Plus le résultat de l’indice est supérieur à 1, plus les dépistages de produits stupéfiants sont effectués de manière pertinente.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 3.4 : Indice d’efficacité des opérations de contrôle de vitesse relevées dans les zones accidentogènes
 
@@ -1273,7 +1239,6 @@ La police et la gendarmerie nationales se sont donc attachées à étendre leur 
 Les deux indicateurs d’efficacité des dépistages d’alcoolémie sur les accidents corporels dus à l’alcool et des dépistages de stupéfiants sur les accidents mortels impliquant l’usage de stupéfiants permettent de mesurer l’efficacité du dispositif mis en place et d’évaluer la performance des unités dans la lutte contre les infractions les plus génératrices d’accidents. L’indice d’efficacité du dépistage d’alcoolémie (1,08) dépasse la valeur cible, ce qui indique une bonne adéquation des dépistages. En revanche, l’indice d’efficacité du dépistage des stupéfiants sur les accidents mortels est en-deçà de la valeur cible, à 0,71. Ce résultat doit toutefois être relativisé au regard de la légère augmentation du nombre d’accidents mortels et de la diminution du nombre de dépistages positifs aux stupéfiants.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 41 -->
 
 #### Indicateur n°3.4
 
@@ -1330,7 +1295,6 @@ Le taux d'identification des traces papillaires exploitables recueillies sur les
 Il renseigne sur un résultat opérationnel ayant un réel impact sur l’élucidation des crimes et délits. Il est directement lié à tous les maillons de la chaîne criminalistique et exige que les efforts du plan d’action PTS interviennent conjointement sur tous ces maillons (capacité de recueil des traces, qualité des traces recueillies, alimentation en signalisations de la base de référence du FAED, performances techniques du FAED et de ses spécialistes).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 4.3 : Taux de signalisation au Fichier National d’Analyse des Empreintes Génétiques (FNAEG) des individus mis en cause
 
@@ -1371,7 +1335,6 @@ Le taux d'identification des traces papillaires exploitables recueillies sur les
 Le taux de signalisation au fichier national des empreintes génétiques des individus mis en cause reste stable cette année (24,25 %), traduisant l’effort (organisation, ressources humaines, moyens matériels) consacré par les services territoriaux à une alimentation  exhaustive des grands fichiers criminalistiques à partir des mis en cause.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 43 -->
 
 ### OBJECTIF n° 5 : Optimiser l’emploi des ressources
 
@@ -1429,7 +1392,6 @@ Précisions méthodologiques :
 L'indicateur mesure la performance de la sous-direction de la formation et du développement des compétences (SDFDC) de la direction des ressources et des compétences de la police nationale (DRCPN) dans la préparation et l'organisation des formations prioritaires (formation des formateurs, élaboration du calendrier des formations) mais repose également sur la capacité des directions d'emploi à suivre le plan de formation de leurs personnels et à s'assurer de leur participation effective aux stages. Les actions de formation continue prioritaires sont désormais programmées en début d'année par la SDFDC/DRCPN.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1452,7 +1414,6 @@ Certaines formations n’ont pu être dispensées conformément à la programmat
 Compte tenu de la forte variabilité des besoins des services opérationnels et des contraintes inhérentes à l’activité opérationnelle, ce résultat reflète à la fois la bonne capacité de programmation des formations et d’adaptation des services de formation de la police nationale.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1495,7 +1456,6 @@ Le PLF hors titre 2, d’un montant de 1 021 331 921 € en AE et 966 994 192 �
 - un abondement au titre de la réserve parlementaire de 31 000 € en AE et CP. Le montant ouvert en LFI hors titre 2 s’élève à 1 019 645 949 € en AE et 965 280 147 € en CP. Pour le titre 2, le montant initial du PLF de 8 121 272 564 € (en AE = CP) a été amendé en LFI par un transfert de 3 205 300 € (en AE = CP) correspondant à 70 ETPT au profit du ministère de la justice et des libertés pour assurer les transfèrements judiciaires. Le montant ouvert en LFI pour le titre 2 s’est élevé à 8 118 067 264 € (en AE = CP).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1530,7 +1490,6 @@ VISABIO, Schengen) ;
 - 0,7 M€ de fonds de concours ont par ailleurs été annulés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 47 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -1562,7 +1521,6 @@ En hors titre 2, le programme « Police nationale » a bénéficié en début de
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p048-t137 pages=48 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1603,7 +1561,6 @@ En hors titre 2, le programme « Police nationale » a bénéficié en début de
 La consommation de l’année s’élève à 145 061 ETPT, pour un plafond établi à 145 434 ETPT.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 49 -->
 
 La ligne « Autres » comprend principalement les directions zonales des compagnies républicaines de sécurité, la sous-direction de la lutte contre la criminalité organisée et la délinquance de la direction centrale de la police judiciaire, les délégations interrégionales de formation, l’École nationale supérieure des officiers de police (ENSOP), les centres de préparation aux concours et de formations de la sous-direction de la formation et du développement des compétences, le RAID, l’unité de coordination de la lutte antiterroriste (UCLAT) et le service de protection des hautes personnalités (SPHP).
 
@@ -1654,7 +1611,6 @@ L’indicateur gérant-géré est présenté pour l’ensemble du ministère de 
 En 2011, la consommation de masse salariale du programme s’est élevée à 8 076,7 M€. L’écart par rapport aux crédits ouverts en LFI (-41,4 M€, dont 27,3 M€ hors CAS Pensions) s’explique essentiellement par le rebasage des crédits opérés au printemps 2010 lors de la construction du PLF 2011, qui avait anticipé une consommation supérieure en 2010, consécutivement à l’augmentation constatée en 2009 mais qui a pu être maitrisée. Une partie des crédits restants a ainsi fait l’objet d’une fongibilité asymétrique vers le hors titre 2 (10 M€). En gestion, un plan de mobilisation (optimisation opérationnelle) a permis de majorer les crédits consacrés aux heures supplémentaires (+ 10 M€) et à la réserve civile (+ 3 M€), tout en restant dans l’enveloppe de crédits fixée initialement. Dans ce même cadre, 800 adjoints de sécurité (ADS) ont par ailleurs été recrutés. La catégorie « Autres » comprend les dépenses non reconductibles qui sont retraitées annuellement. A ce titre, sont prises en compte :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - les dépenses liées au paiement de jours de CET (15,7 M€) - l’impact du plan de mobilisation décidé au printemps 2011 (13 M€ dont 10 M€ d’heures supplémentaires et 3 M€ de réserve civile). Cette catégorie comprend par ailleurs le solde en évolution par rapport à 2010 de certains événements de gestion. Ce solde résulte notamment :
 
@@ -1689,7 +1645,6 @@ Les coûts moyens d’entrée estimés pour 2011 sont globalement conformes aux 
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 51 -->
 
 ### MESURES GÉNÉRALES
 
@@ -1723,7 +1678,6 @@ Il n’y a pas eu d’augmentation de la valeur du point d’indice de la foncti
 Les mesures statutaires mises en œuvre en 2011 s’inscrivent pour partie dans la suite des protocoles d’accord relatifs aux corps et carrières : protocole initial du 17 juin 2004 et protocoles additionnels du 5 décembre 2007 pour le corps de commandement, des 14 et 22 octobre 2008 pour le corps d’encadrement et d’application et du 8 avril 2009 pour le corps de conception et de direction.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Par ailleurs, la première tranche de revalorisation indiciaire prévue par le relevé de conclusions relatif à l’adaptation de la nouvelle grille de la catégorie B au corps d’encadrement et d’application signé en octobre 2010, a été mise en œuvre en juillet 2011. Les mesures statutaires ont consisté à mettre en œuvre :
 
@@ -1779,7 +1733,6 @@ En 2011, les versements au fond national d’aide au logement (FNAL) se sont él
 - contribution employeur ouvrier d’État : 24 %.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 53 -->
 
 <!-- tableau id=p053-t150 pages=53 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1827,7 +1780,6 @@ Dotée de 24,7 M€ en AE et 27 M€ en CP, la fonction « action sociale » com
 La fonction « logement » correspond à la politique de réservation de logements, en particulier en région Ile-de-France. Elle a pour objet d'accroître l'offre de logements au bénéfice de l’ensemble des personnels du ministère de l’intérieur, de l'outre-mer, des collectivités territoriales et de l’immigration. La compétence « logement » au sein du ministère est entièrement dévolue à la sous-direction de l’action sociale de la direction des ressources et des compétences de la police nationale. La politique innovante de prêts bonifiés d’accession à la propriété en Ile-de-France constitue le deuxième volet de cette fonction. En 2011, 725 agents (ETP) ont bénéficié de cette politique, 322 logements nouveaux ont été réservés et 403 prêts à taux zéro ont été financés.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1852,7 +1804,6 @@ Le premier loyer du contrat de partenariat public privé (PPP) pour les 1 000 ca
 Les travaux sur le fichier des antécédents judiciaires (TPJ) issu de la fusion des fichiers STIC de la police et JUDEX de la gendarmerie se poursuivent pour une mise en essais au printemps 2012. En parallèle, le logiciel de rédaction de procédure LRPPN et le fichier des objets volés FOVES poursuivent leur développement. Au total, cette vaste modernisation des systèmes d’investigation représente un investissement de 2 M€ en AE et en CP. Ces projets sont complétés par CORAIL, qui est un outil de traitement des télégrammes émis lors d’enquêtes, développé pour la préfecture de police. Sa généralisation permettra de mieux lutter contre les crimes sériels.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 55 -->
 
 ### L’aide à l’investigation technique: 3,4 M€ en AE et 3,3 M€ en CP
 
@@ -1875,7 +1826,6 @@ Le dispositif de lecture automatique des plaques d’immatriculation (LAPI) perm
 Le projet DIALOGUE 2 consiste à mettre en conformité le système d'information des ressources humaines (SIRH) unique du ministère de l’intérieur (DIALOGUE 1) avec le modèle de SIRH interministériel afin de permettre son raccordement au futur système d'information de la paye dont l'Opérateur national de paye (ONP) a la charge. Ce projet, pour lequel le MIOMCTI est désigné comme pilote, nécessite l'acquisition et la maintenance des logiciels et des matériels nécessaires à la montée de version progicielle de DIALOGUE 1, ainsi que des besoins en matière de tierce maintenance applicative et d'assistance à maîtrise d'ouvrage. Tous ces projets transversaux sont rattachés à l’action 6 « Commandement, ressources humaines et logistique ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### PARTENARIATS PUBLIC-PRIVÉ
 
@@ -1919,7 +1869,6 @@ Comme pour Mulhouse, la programmation sur les lignes fonctionnement et financeme
 L’opération de Saint-Louis correspond à la construction d’un hôtel de police pour 65 agents. Cette construction d’une surface de 1 700 m2 de surface hors œuvre nette, pour un montant total de 11,6 M€, a été livrée le 11 février 2011. La convention-cadre a été signée en 2007.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 57 -->
 
 <!-- tableau id=p057-t120 pages=57 -->
 - **Unité** : (en millions d’euros)
@@ -1966,7 +1915,6 @@ La rénovation de la plateforme de traitement des données d’interception, pr�
 Le marché de réalisation du nouveau fichier des passagers aériens, susceptible de prendre en compte les données d’enregistrement des passagers aériens a été notifié en fin d'année 2011. De plus, certains matériels spécifiques ont été acquis.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - L’équipement en moyens d’investigation technique et de lutte contre la cybercriminalité. 21,4 M€ en AE et 14,13 M€ en CP
 
@@ -2005,7 +1953,6 @@ En outre, la dématérialisation du courrier administratif constitue un objectif
 Un budget global de 24,8 M€ en AE et en CP a été consacré en 2011 au renouvellement du parc de véhicules. 15,95 M€ ont été consacrés au renouvellement du parc léger, ce qui correspond à l’acquisition de près de 1 000 véhicules. S’agissant du parc lourd, un budget de 8,8 M€ a été consacré à l’achat de 153 véhicules, dont
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 59 -->
 
 100 fourgons de reconnaissance CRS, 15 camions de transport de matériels CRS et 12 fourgons de reconnaissance de la préfecture de police de Paris.
 
@@ -2038,7 +1985,6 @@ Certaines dépenses du programme « Police nationale » présentent un caractèr
 Les frais de changement de résidence sont alloués aux agents mutés, changeant de résidence administrative, dont la nouvelle résidence familiale se rapproche de leur nouvelle résidence administrative. Plusieurs facteurs sont pris en compte pour le calcul de leur indemnité dont le kilométrage, la situation familiale, etc. Les dépenses exécutées en administration centrale concernent toutes les personnes quittant la région parisienne à destination de la province, des DOM-COM ou de l’étranger. Les crédits exécutés par les SGAP ou SATPN concernent les agents arrivant en région parisienne ou les mouvements province-province. Les congés bonifiés bénéficient aux fonctionnaires d’origine ultra-marine. Une fois tous les trois ans, leurs frais de voyage et ceux de leur famille sont pris en charge par l’administration. Les cartes RATP sont attribuées aux fonctionnaires de police actifs, dans le cadre de leur déplacement dans les zones 1 à 5 en Ile-de-France. Ces crédits sont gérés par l’administration centrale pour les services centraux, à hauteur de 3,8 M€. Une enveloppe supplémentaire de 20,5 M€ est allouée à la préfecture de police de Paris au titre de ses personnels.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Marché externalisé d’habillement (25,4 M€ en AE et 28 M€ en CP)
 
@@ -2053,7 +1999,6 @@ Ce poste de dépenses découle de l’organisation territoriale de la police nat
 En raison du périmètre élargi en 2010 et de la requalification de surfaces par France Domaine des emprises de la police nationale prises en compte pour le calcul des loyers budgétaires, le montant de ces derniers a été exécuté à hauteur de 58,7 M€.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 61 -->
 
 <!-- tableau id=p061-t170 pages=61 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2089,14 +2034,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements non couverts par des paiements en fin de gestion 2011 s’élève à 632,9 M€. Les engagements restant à couvrir au-delà de 2011 concernent essentiellement le paiement des baux engagés sur des AE pluriannuelles, les dépenses d’investissements immobiliers et les dépenses d’investissements informatiques (redevance Acropol en 2012, PVPP, etc.).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2140,7 +2083,6 @@ Les fonds de concours enregistrés sur l’action 1 sont relatifs au rembourseme
 Les crédits de fonctionnement de l’action 1 couvrent les dépenses de fonctionnement et d’équipement liées à l’activité des agents concourant à l’action (loyers, fluides, véhicules, carburants, déplacements, travaux d’aménagement et travaux d’entretien, informatique, etc.).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les dépenses de catégorie 32 (subventions pour charges de service public), 3,4 M€ en AE et en CP correspondent à la part imputée sur l’action 1 de la contribution du programme « Police nationale » au budget spécial de la préfecture de police. Cette contribution couvre, à titre principal, un forfait correspondant au remboursement des salaires des agents de la ville de Paris effectuant des missions au profit de la préfecture de police. Cette contribution, inscrite en LFI 2011 sur l’action 6 « Commandement, ressources humaines et logistique », a été imputée en exécution sur les différentes actions du programme, en fonction de clés de répartition liées à l’activité des services.
 
@@ -2185,7 +2127,6 @@ L’action 2 « Sécurité et paix publiques » regroupe 51 484 ETPT sur des fon
 Cette répartition indicative des effectifs est issue des données restituées par la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et sur la base de données du système WinSG s’agissant des CRS.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 65 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2221,7 +2162,6 @@ Les crédits de l’action 2 ont été consommés à hauteur de 13,5 M€ en CP 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p066-t160 pages=66 -->
 - **Titre** : ACTION n° 03 : Sécurité routière
@@ -2271,7 +2211,6 @@ Les dépenses de catégorie 32 (1,9 M€ en CP) correspondent à la part imputé
 Les crédits d’investissement de l’action 3 ont été consommés à hauteur de 2,2 M€ en AE et 2,3 M€ en CP. Ces dépenses sont consacrées quasi exclusivement à l’acquisition du parc roulant affecté aux missions de sécurité routière.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 67 -->
 
 <!-- tableau id=p067-t173 pages=67 -->
 - **Titre** : ACTION n° 04 : Police des étrangers et sûreté des transports internationaux
@@ -2298,7 +2237,6 @@ L’action 4 « Police des étrangers et sûreté des transports internationaux 
 Pour ce qui concerne les dépenses de fonctionnement, les crédits de l’action 4 du programme « Police nationale » ont été consommés à hauteur de 33,2 M€ en AE et de 32,4 M€ en CP. Ces crédits recouvrent exclusivement les dépenses de fonctionnement et d’équipement liées à l’activité des agents des services de police concourant à l’action (loyers, fluides, véhicules, carburants, déplacements, travaux d’aménagement et travaux d’entretien, informatique, etc.), c'est-à-dire les fonctionnaires de la police aux frontières, de la sécurité publique, de la préfecture de police et des CRS (pour ces trois derniers services, il s’agit de la part du budget correspondant à la clé de répartition par activité). L’exécution est conforme à la programmation en CP. Les dépenses de catégorie 32 (0,57 M€ en CP) correspondent à la part imputée sur l’action 4 de la contribution du programme « Police nationale » au budget spécial de la préfecture de police.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2342,7 +2280,6 @@ La part des dépenses de fonctionnement représente 167,4 M€ en AE et 122 M€
 Les crédits de fonctionnement de l’action 5 recouvrent les dépenses de fonctionnement et d’équipement liées à l’activité des agents (DCPJ, DCSP, PP) concourant à l’action (loyers, fluides, véhicules, carburants, déplacements, travaux d’aménagement et travaux d’entretien, informatique), ainsi que la subvention de l’Institut national de la police scientifique (INPS).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 69 -->
 
 Les dépenses de catégorie 32 (subventions pour charges de service public), 19,2 M€ en CP, correspondent :
 
@@ -2391,7 +2328,6 @@ Par convention, ces effectifs comprennent principalement ceux :
 - de l’inspection générale de la police nationale, y compris l’inspection générale des services à Paris ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - de la direction des ressources et des compétences de la police nationale, ainsi que des secrétariats généraux pour l’administration de la police et des services administratifs et techniques de la police (SATP outre-mer) ;
 
@@ -2428,7 +2364,6 @@ Les autres crédits ont été utilisés pour le renouvellement des munitions (ca
 - les loyers budgétaires et une partie des loyers simples imputés sur les budgets des SGAP. La généralisation de la mise en place d’AE de couverture pluriannuelles pour les baux renouvelés ou signés en 2011 a nécessité plus d’AE qu’initialement prévu.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 71 -->
 
 ### Dépenses de formation (30,3 M€ en AE et 30,8 M€ en CP)
 
@@ -2463,7 +2398,6 @@ Elle comprend à titre principal :
 Elle comprend les crédits consacrés à la petite enfance pour un montant de 6,5 M€ en AE et 6,3 M€ en CP (réservations de berceaux en crèches collectives), les crédits consacrés à l'arbre de Noël, l'aide à l'insertion des personnes handicapées, la communication sociale et les études (2,6 M€ en AE et 3 M€ en CP), et les dépenses de réservations de logement (15,5 M€ en AE et 17,7 M€ en CP).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La fonction « logement » correspond à la politique de réservation de logements, en particulier en région Ile-de-France.
 
@@ -2502,7 +2436,6 @@ La totalité des dépenses de soutien sont programmées en dépenses de fonction
 Conformément au souhait du ministre de l’intérieur d’améliorer la visibilité de la police sur le terrain, une dotation supplémentaire a été consacrée en 2011 à l’achat de véhicules sérigraphiés (8,7 M€).
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 73 -->
 
 ### DÉPENSES D’INFORMATIQUE
 
@@ -2547,7 +2480,6 @@ Cette contribution prévisionnelle au budget spécial de la préfecture de polic
 Les subventions versées au budget spécial de la préfecture de police couvrent principalement des charges de personnel, ce qui induit une progression inéluctable de ces dépenses (0,3 M€ en plus par rapport à 2010).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p074-t149 pages=74 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -2560,7 +2492,6 @@ Les subventions versées au budget spécial de la préfecture de police couvrent
 Il s’agit de dépenses de frais de consignes et de caution.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 176 Police nationale 75 -->
 
 ## OPÉRATEURS
 
@@ -2600,7 +2531,6 @@ Aussi, il convient de se reporter aux tableaux financiers de chacun des deux op�
 - depuis 2011, d’un agent contractuel affecté au laboratoire de Lyon dont la rémunération est prise en charge par le contrôleur européen de la protection des données (CEPD).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 OPÉRATEURS PLR 2011 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2643,7 +2573,6 @@ Les formations partenariales
 Les actions de formation partenariale menées en direction des entreprises du secteur public comme la Poste et la SNCF, mais aussi en direction des élus locaux, de la police municipale et de l’INPS ont représenté, en 2011, 368 journées stagiaires. Une convention de partenariat entre l’École et le club des directeurs de sécurité des entreprises (CDSE) a en outre été signée le 6 décembre 2011. Enfin, à l’initiative de la délégation interministérielle à la sécurité privée, l’école participe, depuis février 2011 à l’élaboration d’une formation des dirigeants d’entreprises de sécurité privée. Une démarche est en cours en vue du dépôt d'un titre de dirigeant d'entreprise de sécurité privée auprès de la commission nationale de certification professionnelle.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 176 Police nationale 77 -->
 
 Les formations internationales
 
@@ -2670,7 +2599,6 @@ Par ailleurs, un centre de capitalisation des retours d'expérience a été cré
 Au titre des relations internationales, l’ENSP a accueilli 510 visiteurs et stagiaires et enregistre un volume de 2 373 journées stagiaires, soit une baisse quantitative de production de formation de 25 % par rapport à l’exercice précédent, dans un volume d’activité comparable à celui de 2009, avec trente actions hébergées sur le site. Ces chiffres résultent en partie de la conjoncture économique défavorable, mais aussi du choix de privilégier l’innovation. Les chiffres exceptionnels des exercices 2009 et 2010 avaient été atteints grâce à des activités internationales orientées vers des publics très divers. L’exercice 2011 reflète un rééquilibrage vers des activités de haut niveau et une implication plus forte dans des projets à long terme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 OPÉRATEURS PLR 2011 -->
 
 a) La contribution aux politiques nationales
 
@@ -2697,7 +2625,6 @@ Conformément aux instructions interministérielles, l’ENSP s’est également
 L’ENSP a poursuivi en 2011 la rationalisation de ses dépenses de fonctionnement engagée depuis plusieurs années, qui s’est traduite par une diminution des dépenses de fonctionnement de 11,6 % entre 2009 et 2011 conformément aux objectifs fixés par le Gouvernement aux opérateurs.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 176 Police nationale 79 -->
 
 <!-- tableau id=p079-t159 pages=79 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2747,7 +2674,6 @@ Le montant de la subvention pour charges de service public issu de la LFI 2011 e
 (1) soumis à l’approbation du conseil d’administration En termes de recettes, outre la subvention pour charges de service public, l’ENSP dispose de ressources propres. Elles se composent pour moitié du produit des activités annexes (prestations d’hébergement et de restauration) et pour l’autre moitié des actions de formations payantes. L’ENSP développe tout particulièrement ces dernières, et plus précisément les formations à vocation internationale et/ou partenariale favorisant à la fois le rayonnement de l’école et lui permettant de développer ses recettes propres.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 OPÉRATEURS PLR 2011 -->
 
 Les dépenses de l’ENSP se caractérisent par la part importante de la masse salariale (plus de 85 %). Alors que le plafond d’emploi de l’établissement et les effectifs affectés à l’école ont diminué entre 2008 et 2011, la masse salariale augmente structurellement en raison des facteurs habituels de croissance de la masse salariale (GVT, évolution des charges patronales…), ce qui explique l’augmentation de la subvention allouée en 2011 à l’opérateur. Les chiffres présentés sont des estimations, le conseil d’administration n’ayant pas encore voté le compte financier de l’établissement.
 
@@ -2787,7 +2713,6 @@ La hausse d'activité résulte d’une plus forte sollicitation de l’ensemble 
 - 1 449 ordonnances ou réquisition "Parquet" traitées, soit 17 % de plus qu'en 2010.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 176 Police nationale 81 -->
 
 La prédominance des services en charge de la lutte contre l'insécurité du quotidien (sécurité publique et gendarmerie nationale) qui totalisent 87,3 % des réponses rendues par l'institut, démontre clairement le glissement de la police scientifique « criminelle » vers la police scientifique "de masse", ainsi que la pleine implication de l'INPS dans cette stratégie. Les autres traces : une progression privilégiant les priorités stratégiques
 
@@ -2818,7 +2743,6 @@ En matière de coopération internationale, l’INPS, membre de l'European Netwo
 L'INPS a par ailleurs accompagné 29 actions de coopération internationale en relation avec 32 pays. Elles se sont déclinées en 6 missions à l'étranger, 4 stages accueillant 7 personnes, et 16 visites par des professionnels de la sécurité intérieure ou de laboratoires publics.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 OPÉRATEURS PLR 2011 -->
 
 ### GOUVERNANCE ET PILOTAGE STRATÉGIQUE DE L’INPS
 
@@ -2850,7 +2774,6 @@ Le montant de la subvention versée à l’INPS en 2011 a été de 8,75 M€. El
 - et 0,30 M€ de dotation complémentaire pour l’acquisition de divers matériels à la fin de l’année 2011 (entretien et investissement en toxicologie et biologie).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 176 Police nationale 83 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -2897,7 +2820,6 @@ Le montant de la subvention versée à l’INPS en 2011 a été de 8,75 M€. El
 - les autres ressources sont constituées des ressources propres de l’établissement (produits financiers…). L’achat de consommables reste le premier poste de dépenses (6 M€) de l’INPS, soit une hausse de 10 % par rapport à 2010. En 2011, l’investissement a représenté 1,5 M€, permettant de financer notamment les dépenses en équipements dédiés au renouvellement du parc analytique qui se sont poursuivies. Ainsi, les investissements en toxicologie ont représenté 0,581 M€ et ceux dédiés à la biologie 0,550 M€. Au total, ces deux activités ont été soutenues à hauteur de 1,13 M€, soit 75 % des dépenses en équipements de l’année. Enfin, chaque discipline a bénéficié d’un accompagnement en matériels et licences informatiques. Le reste des crédits a servi à financer des investissements en matière d’infrastructures.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Police nationale Programme n° 176 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p084-t137 pages=84 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2917,7 +2839,6 @@ Le montant de la subvention versée à l’INPS en 2011 a été de 8,75 M€. El
 - un agent contractuel affecté au laboratoire de Lyon, et dont la rémunération est prise en charge à 100 % par le contrôleur européen de la protection des données (CEPD), organisme indépendant européen.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 176 Police nationale 85 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2934,7 +2855,6 @@ Après un rappel de la cartographie des déversements concernant le programme et
 Ce schéma représente les liens entre les actions du programme et avec des actions d’autres programmes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Police nationale Programme n° 176 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p086-t171 pages=86 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2985,7 +2905,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 - crédits relatifs aux systèmes d’information et de communication de la police nationale (y compris ACROPOL) répartis en fonction des clefs d’activité de la police nationale.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 176 Police nationale 87 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3024,7 +2943,6 @@ Modalités de déversement
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du PAP 2011 ont été conservées. Le programme « Police nationale » bénéficie de huit déversements « externes » de crédits.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Police nationale Programme n° 176 ANALYSE DES COÛTS PLR 2011 -->
 
 Un déversement est issu du programme « Entretien immobilier de l’État » dont les crédits sont répartis au prorata du nombre d’ETPT par action. Les six autres déversements « externes » proviennent du programme « Conduite et pilotage des politiques de l’Intérieur » et correspondent à :
 
@@ -3053,7 +2971,6 @@ Les transferts de crédits d’un montant significatif intervenus en cours de ge
 - le transfert de crédits à hauteur de 0,9 M€ du programme 124 « Conduite et pilotage des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » vers le programme 176 au titre du remboursement des délégués du préfet mis à disposition dans le cadre du plan Espoir Banlieues porté par le programme 124 (décret de transfert n° 2011-1106 du 14/09/2011). Il convient d’indiquer qu’en cours de gestion 2011, le programme « Police nationale » a été à l’origine de deux transferts de crédits, respectivement de 0,4 M€ vers le programme « Politique de la ville et Grand Paris » (décret de transfert n° 2011-639 du 8 juin 2011) et de 0,2 M€ vers le programme « Coordination du travail gouvernemental » (décret de transfert n° 2011-1581 du 17/11/2011). Le programme 176 a été bénéficiaire de deux transferts de crédits, respectivement à hauteur de 0,4 M€ en provenance du programme « Administration pénitentiaire » (décret de transfert n° 2011-1075 du 8 septembre 2011) et de 0,03 M€ en provenance du programme 124 « Conduite et pilotage des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (décret de transfert n° 2011-1884 du 14/12/2011). En accord avec les programmes concernés, ces transferts en cours de gestion n’ont pas fait l’objet de déversements en comptabilité d’analyse des coûts. Le montant du programme « Police nationale » en dépenses complètes s’établit à 9 341,3 M€ après prise en compte de l’ensemble des déversements et transferts au titre de l’exécution 2011.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 176 Police nationale 89 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3094,7 +3011,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Police nationale Programme n° 176 ANALYSE DES COÛTS PLR 2011 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -3105,7 +3021,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 # PROGRAMME 152
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2011 Gendarmerie nationale Programme n° 152 93 -->
 
 ### PROGRAMME 152
 
@@ -3125,7 +3040,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3148,7 +3062,6 @@ conjonction de modes d’action éprouvés et de l’utilisation des technologie
 - le taux de disponibilité élevé des militaires et un emploi plus ciblé de la ressource ont conforté la présence des gendarmes sur le terrain, démontrant une efficience accrue.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 152 Gendarmerie nationale 95 -->
 
 Afin d’optimiser son action de sécurité sur les territoires, la gendarmerie a poursuivi en 2011 l’adaptation de sa réponse opérationnelle aux réalités de la délinquance et aux attentes de la population.
 
@@ -3159,7 +3072,6 @@ Les ajustements du dispositif ont aussi permis de redistribuer des effectifs dan
 Les objectifs en matière d’effectifs réalisés ont été atteints. Les dépenses de rémunération ont permis de financer les mesures catégorielles suivantes : plan d’adaptation des grades aux responsabilités exercées, nouvelle grille indiciaire des militaires, rénovation de statuts particuliers, première annuité du nouvel espace statutaire, diverses mesures pour les personnels civils. Le surcoût des opérations extérieures a été couvert en fin d’année. Pour les dépenses de fonctionnement et d’investissement, la bonne appropriation de CHORUS et de la nouvelle organisation budgétaire, alliée au pilotage fin de la gestion, ont permis la consommation de la totalité des crédits de paiement disponibles. Le budget de fonctionnement des unités opérationnelles a été préservé au mieux. Les mutualisations gendarmerie / police (achats, entretien automobile, systèmes d’information et de communication, etc.) ont autorisé la satisfaction des besoins communs de soutien avec la meilleure efficience. La logique de « pôle d’excellence » et de complémentarité a permis de respecter l’identité de chaque force en valorisant ses compétences propres. En dépit d’un nouveau recul de l’investissement, de nombreux matériels ont été livrés sur la gestion 2011 : 2 456 véhicules, dont 683 motocyclettes, 67 véhicules rapides d’intervention et 40 véhicules équipés de lecteur automatisé des plaques d’immatriculation ; nouvelle tenue motocycliste ; nouvelle tenue de maintien de l’ordre. S’agissant des infrastructures immobilières, 995 équivalents unité-logement ont été commandés et 1 524 livrés. De plus, la réforme de la garde à vue a généré des contraintes qui ont conduit à mettre en place de nouveaux équipements pour faciliter le travail des enquêteurs. Les efforts engagés en 2011 seront reconduits afin d’utiliser au mieux la ressource disponible dans un contexte budgétaire de plus en plus contraint. La conciliation indispensable d’une démarche de performance opérationnelle avec le souci d’une gestion budgétaire tendue et juste constituera le fil directeur du pilotage des unités au cours des prochains exercices.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 <!-- tableau id=p096-t151 pages=96 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -3197,7 +3109,6 @@ Les objectifs en matière d’effectifs réalisés ont été atteints. Les dépe
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 152 Gendarmerie nationale 97 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3248,7 +3159,6 @@ Les objectifs en matière d’effectifs réalisés ont été atteints. Les dépe
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3295,7 +3205,6 @@ Consommations sur le titre 4 : 89 116
 Consommations sur le titre 4 : 89 204
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 152 Gendarmerie nationale 99 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3315,7 +3224,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p100-t236 pages=100 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3357,7 +3265,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 152 Gendarmerie nationale 101 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3400,7 +3307,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p102-t137 pages=102-103 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -3499,7 +3405,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 152 Gendarmerie nationale 103 -->
 
 <!-- tableau id=p103-t649 pages=103 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -3512,7 +3417,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p104-t137 pages=104 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3523,7 +3427,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 152 Gendarmerie nationale 105 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3552,7 +3455,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3582,7 +3484,6 @@ Action n°04 (28,58 %)
 Action n°05 (1,96 %)
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 152 Gendarmerie nationale 107 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3601,7 +3502,6 @@ correspondent aux missions de la gendarmerie départementale (sécurité publiqu
 - la cinquième et dernière action « Exercice des missions militaires » englobe les missions militaires accomplies par la gendarmerie (hors missions réalisées par les 2 728 ETPT des gendarmeries spécialisées rattachées à la mission « Défense »), tant sur le territoire national qu’à l’étranger dans son engagement en opérations extérieures (OPEX). Sept objectifs et vingt-et-un indicateurs développent l’ambition générale du programme qui est de poursuivre l’accroissement de la sécurité, d'améliorer la qualité du service des unités de gendarmerie auprès de la population et des élus et de conforter ses capacités d’intervention dans les situations de crise. Certains de ces objectifs et indicateurs ont été retenus dans une logique de convergence avec la police nationale pour représenter de manière synthétique et transversale la mise en œuvre de la politique ministérielle menée dans le domaine de la sécurité. Par ailleurs, le programme « Gendarmerie nationale » a été associé en 2011, en qualité de partenaire, à douze documents de politique transversale : action extérieure de l’État, aide publique au développement, défense et sécurité nationale, égalité entre les hommes et les femmes, justice des mineurs, lutte contre les drogues et les toxicomanies, outre-mer, politique de la ville, politique en faveur de la jeunesse, politique française de l’immigration et de l’intégration, prévention de la délinquance, sécurité routière. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ACTION n° 01 : Ordre et sécurité publics
 
@@ -3614,7 +3514,6 @@ ACTION n° 04 : Commandement, ressources humaines et logistique
 ACTION n° 05 : Exercice des missions militaires
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 109 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3652,7 +3551,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -3678,7 +3576,6 @@ Le premier sous-indicateur permet de mesurer l’évolution annuelle du volume d
 Ces données incluent également les faits enregistrés par la gendarmerie maritime et la gendarmerie de l’air. Elles ne concernent que la métropole.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 111 -->
 
 ### INDICATEUR 1.4 : Évolution du nombre d’infractions révélées par l’action des services
 
@@ -3714,7 +3611,6 @@ Commentaires techniques
 Cet indicateur met en relation l’évolution de la part de la surveillance générale (prévention de proximité) dans l’activité totale de sécurité produite par les unités de la gendarmerie départementale et l’évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés par la gendarmerie. Il permet de mesurer l’efficacité de la réactivité opérationnelle des unités au travers de l’impact dissuasif de la présence de la gendarmerie sur le terrain et au contact des populations sur la commission de faits en matière d’atteintes aux biens. L’indice doit être légèrement supérieur à 1 : à part de surveillance générale constante d'une année sur l'autre, il s’agit de faire diminuer le nombre de faits d’atteintes aux biens. Un indice proche de zéro traduirait une inadéquation des moyens engagés (en termes de répartition de l’activité) pour prévenir les atteintes aux biens. A l’inverse, un indice qui tendrait vers l’infini traduirait une réponse non efficiente à cette forme de délinquance.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Mode de calcul : Numérateur : rapport entre la part de surveillance générale dans l’activité totale des unités de gendarmerie départementale de l’année A et celle de l’année A-1. Dénominateur : rapport entre le nombre de faits d’atteintes aux biens enregistrés au cours de l’année A et celui de l’année A-1. L’activité est mesurée en heures-gendarme (heures-gendarme = durée du service exécuté x nombre de gendarmes désignés pour accomplir le service). Sources des données : les données sont alimentées par les unités territoriales (brigades et pelotons de gendarmerie départementale) qui génèrent à chaque crime ou délit constaté un message d’information statistique (MIS) à l’aide de l’application BB2000 de la gendarmerie. Les MIS sont collectés et contrôlés par la brigade départementale de renseignements et d’investigations judiciaires (BDRIJ) de chaque groupement de gendarmerie départementale (GGD) et intégrés dans les bases départementales des statistiques de la délinquance (BDSD). L'activité produite par la gendarmerie départementale est directement intégrée dans les bases départementales des statistiques d'activité (BDSA). Chaque mois M, les données intégrées durant le mois M-1 sont extraites des bases départementales vers les bases nationales (BNSD et BNSA) puis validées par la direction générale avant d’être diffusées et disponibles dans un infocentre gendarmerie. Ces données incluent les faits enregistrés par la gendarmerie maritime et la gendarmerie de l’air. Elles ne concernent que la métropole.
 
@@ -3747,7 +3643,6 @@ Commentaires techniques
 Délais entre la saisine de nuit (réception de l’appel téléphonique entre 19H et 7H) et l’arrivée sur les lieux des personnels d’intervention. Une intervention correspond à l’engagement d’au moins un moyen de la gendarmerie pour apporter une réponse à un événement ou à une situation, suite à la sollicitation d’un usager, d’un service ou d’une autorité. Les interventions prises en compte par cet indicateur ne concernent que celles déclenchées à la suite d’un appel (17 ou 112). Cet indicateur mesure la cohérence du maillage territorial de la gendarmerie via les temps d’intervention nocturnes. Il illustre la pertinence du dispositif d’engagement opérationnel nocturne au regard du contrat fixé aux unités (30 minutes) pour apporter une réponse à chaque événement ou situation. Mode de calcul : Numérateur : somme du nombre d’interventions nocturnes supérieures à 2 fois le délai moyen (soit 2 fois 15 mn). Dénominateur : nombre d’interventions nocturnes.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 113 -->
 
 Source des données : Au premier semestre 2011, les informations sont extraites de la base ARAMIS du centre opérationnel et de renseignement de la gendarmerie (CORG) implanté dans chaque groupement de gendarmerie départementale. Il s’agit d’un décompte horaire effectué par les CORG suite aux appels 17 ou 112. A compter du second semestre 2011, la base de données de sécurité publique (BDSP) s’est substituée à la base ARAMIS qui permettait le calcul et le suivi des seuls délais des interventions engagées par les CORG. Les délais calculés via la BDSP sont désormais calculés à partir de l’ensemble des interventions, quel que soit le donneur d’ordre et son origine (plus forcément un appel d’urgence) et l’unité qui les déclenche (CORG ou unité territoriale). Ces données concernent la métropole. Aussi, la réalisation 2011 repose sur les seules données du premier semestre 2011, collectée via la base ARAMIS, pour assurer une homogénéité des données de base et garantir une cohérence avec les résultats antérieurs. ANALYSE DES RÉSULTATS
 
@@ -3760,7 +3655,6 @@ Ce premier objectif consiste à réduire l’insécurité, sous toutes ses forme
 - développement du dispositif « voisin vigilant », des référents sûreté, de la protection technique de la malveillance. Cette mobilisation s’est traduite en 2011 par une augmentation de 3,70 % de mises en cause de personnes, soit de 3 604 auteurs présumés supplémentaires par rapport à 2010. Le taux de délinquance en matière d’atteintes aux biens pour 1 000 habitants connait une stabilité (+ 0,01 point), malgré la légère augmentation des atteintes aux biens. Ce résultat est principalement dû au fait que 291 570 habitants supplémentaires résident en zone gendarmerie en métropole en 2011 par rapport à 2010 (données INSEE). Indicateur n°1.2 Les atteintes volontaires à l’intégrité physique des personnes augmentent de 1,3 %, soit 1 274 faits, alors que l’objectif fixé en 2011 était de - 0,5 %. Ce résultat doit toutefois être mis en perspective avec les hausses affichées ces dernières années (+ 5,9 % en 2006, + 4,3 % en 2007, + 8,2 % en 2008, + 1 % en 2009). En 2011, les violences physiques non crapuleuses demeurent contenues (+ 0,2 %), alors que le phénomène des violences crapuleuses augmente légèrement (+ 2,5 %). Cet indicateur reflète le degré de violence individuelle d’une société. Cette violence s’exerce notamment envers les personnes les plus vulnérables ou dans la sphère familiale (40 152 faits de violences intra-familiales en 2011, soit une augmentation annuelle de 11,6 %). Tout au long de l’année, la gendarmerie intervient pour empêcher ou faire cesser la commission de ce type d’infractions : en 2011, le nombre d’interventions pour différend ou violence dans la sphère familiale a augmenté de 14,5 % par rapport à 2010 et celui pour trouble à la tranquillité publique ou problème de voisinage a progressé de 4,8 %. Indicateur n°1.3 Les escroqueries et infractions économiques et financières progressent de 3,1 % (soit + 3 534 faits) pour un objectif fixé à - 1,5 % pour 2011. Le bilan détaillé révèle une légère hausse des escroqueries de 2,9 % (+ 2 062 faits), des infractions économiques et financières de 3,1 % (+ 132 faits) et des infractions relatives à la législation sur les chèques et les cartes de crédit de 2,2 % (+ 630 faits). Le développement des escroqueries sur internet (pour lesquelles il est difficile d’interpeler les auteurs qui opèrent souvent depuis l’étranger) participe à cette tendance à la hausse de l’indicateur. Indicateur n°1.4 En 2011, le bilan des infractions révélées par l’action des services (IRAS) est très favorable, avec une hausse de 7 886 faits (+ 10 % par rapport en 2010). Les infractions à la législation sur les stupéfiants, qui constituent 55,4 % des IRAS, connaissent la même évolution (+ 10 %, soit + 4 550 faits), démontrant l’engagement des militaires de la gendarmerie contre ce type de délinquance. Le nombre de personnes mises en cause dans ces affaires progresse de 15,1 % par rapport à 2010, ce qui représente 12 206 personnes supplémentaires. Ces résultats permettent de mesurer l’évolution du niveau de l’activité judiciaire à l’initiative des unités de gendarmerie (sans plainte préalable de la part d’une présumée victime). Ils témoignent de la mobilisation des unités et de l’investissement des personnels dans la lutte contre l’insécurité, sous une forme qui n’impose pas que les faits délictueux soient portés à leur connaissance mais qui nécessite une volonté d’agir et de constater des infractions particulières. Le bilan 2011 en matière de réduction de l’insécurité doit aussi s’inscrire dans la perspective des différentes actions développées tout au long de l’année :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 - la mise en œuvre et le suivi de plans d’action thématiques (cambriolages, trafics et reventes de stupéfiants, violences scolaires, sécurisation des transports en commun, sécurité des personnes âgées, tranquillité vacances…) par le ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration ;
 
@@ -3775,7 +3669,6 @@ Renforcée des Agglomérations et des Territoires (CORAT), ou encore avec les po
 - l’optimisation des moyens disponibles et la répartition des renforts (réservistes de la gendarmerie, forces mobiles), dans une logique, d’une part, de pilotage de la performance opérationnelle au profit des groupements de gendarmerie départementale les plus touchés par les phénomènes de délinquance et, d’autre part, de concentration des efforts humains dans les zones de très forte affluence saisonnière. Indicateur n°1.5 L’indicateur d’évolution de l’efficacité de la surveillance générale sur les atteintes aux biens traduit la manière dont la gendarmerie concentre ses efforts et oriente l’action de prévention de proximité en cohérence avec l’évaluation des risques. A cette fin, il mesure l’impact de la présence sur la voie publique de la gendarmerie sur l’évolution des atteintes aux biens. Une présence accrue et mieux ciblée des gendarmes, fondée sur une analyse précise des menaces et privilégiant des modes d’action adaptés, permet de mieux prévenir la commission des faits délictueux. Le résultat de cet indicateur, égal à 0,99 en 2011, démontre que l’action de prévention de proximité de la gendarmerie n’a pas évolué selon la même proportion que les atteintes aux biens. Cet indicateur ne progresse pas en raison d’une augmentation plus rapide des atteintes aux biens (+ 0,3 %) que celle de la part des heures- gendarme consacrées à la surveillance générale (prévention de proximité) qui reste stable pour la gendarmerie départementale. Pour des raisons techniques, les heures des renforts de la gendarmerie mobile ne peuvent être intégrées au calcul de cet indicateur, même si elles représentent plus de 94 000 heures supplémentaires en 2011. La cible 2011 n’est pas atteinte, principalement en raison de l’élasticité de l’indicateur aux évolutions des atteintes aux biens, et ce malgré les efforts consentis (+ 0,95 % d’activité de prévention de proximité supplémentaires en 2011). Indicateur n°1.6 Le taux d’engagement des effectifs sur le terrain progresse à un niveau jamais atteint (68,78 %) depuis son adoption lors du premier projet annuel de performances. Cet indicateur mesure la présence, préventive et dissuasive, des unités sur la voie publique et au contact de la population, y compris dans les quartiers urbains ou périurbains. Les résultats enregistrés en 2011 témoignent des gains d’efficience obtenus. A ce titre, ce résultat favorable est à mettre en perspective avec les mesures de modernisation et de réformes initiées par la révision générale des politiques publiques (réorganisations territoriales et administratives, ajustements locaux des effectifs). Indicateur n°1.7 Ce dernier indicateur traduit la pertinence des dispositifs mis en place pour faire face aux nécessités d’intervention sur le terrain. Il évalue l’efficacité du dispositif opérationnel nocturne en termes de rapidité de la réponse apportée à un événement ou à une situation, suite à la sollicitation d’un usager, d’un service ou d’une autorité. En 2011, 3,7 % des interventions effectuées de nuit par les unités de gendarmerie ont été réalisées dans un délai supérieur à trente minutes. Ce résultat est en augmentation de 0,6 point par rapport à 2010 et ne permet pas d’atteindre la valeur-cible attendue (< 3 %). L’augmentation du nombre de sollicitations (+ 3 % au cours du premier semestre), et par conséquent le nombre des interventions à gérer, fragilise la rapidité de la réponse apportée. Pour des raisons techniques (changement de système d’information en cours d’année 2011) et en vue de garantir une cohérence avec les résultats antérieurs, la réalisation 2011 a été calculée sur le premier semestre 2011. Toutefois, dans le cadre du projet annuel de performances pour 2013, une amélioration des procédures internes et/ou la création d’un nouvel indicateur relatif aux délais seront envisagées. OBJECTIF n° 2 : Optimiser l’emploi des forces mobiles
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 115 -->
 
 ### INDICATEUR 2.1 : Indice d’efficacité de l’emploi de la gendarmerie mobile en sécurité générale
 
@@ -3792,7 +3685,6 @@ Commentaires techniques
 Cet indicateur mesure l'efficacité de l'action de la gendarmerie mobile en sécurité générale, à partir du nombre de personnes interpellées et remises à un officier de police judiciaire par les militaires des escadrons de gendarmerie mobile (EGM) agissant en renfort pour la sécurité générale. Il tient compte du volume des heures-gendarme consacrées à cette mission (heures-gendarme = durée du service exécuté x nombre de gendarmes désignés pour accomplir le service). Depuis 2009, en raison de leur disponibilité, les résultats intègrent l’activité des EGM produite dans les départements et collectivités d’outre-mer. En raison des différences des modes d’organisation du service entre un escadron de gendarmerie mobile et une compagnie républicaine de sécurité, ainsi que les systèmes d’information qui les soutiennent, le mode de calcul de cet indicateur n’est pas similaire à celui du programme 176 « Police nationale » malgré un libellé identique. Mode de calcul : Numérateur : nombre de personnes remises à un officier de police judiciaire. Dénominateur : nombre d’heures-gendarme mobile réalisées en sécurité générale /10 000.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Source des données : l’activité produite par les EGM est directement saisie par les unités dans le système d’information des statistiques de service de la gendarmerie via l’application "SEDNA GM". Une fois par mois, les données du mois écoulé sont extraites, contrôlées, validées, intégrées et mises à disposition dans un infocentre gendarmerie.
 
@@ -3813,7 +3705,6 @@ Cet indicateur rend compte de la capacité des escadrons de gendarmerie mobile �
 Cet objectif concerne les deux missions principales des escadrons de gendarmerie mobile : d’une part, le maintien et le rétablissement de l’ordre public ; d’autre part, le renforcement des groupements de gendarmerie départementale en sécurité publique générale. La réalisation de l’objectif (optimiser l’emploi des forces mobiles) s’analyse donc au regard de ces deux missions. Les escadrons de gendarmerie mobile (EGM) concourent à la sécurité publique et leur présence contribue à la baisse de la délinquance dans les territoires les plus sensibles et en zone d’affluence saisonnière. Afin d’optimiser l’emploi des EGM en mission de sécurité générale, l’unité de gendarmerie mobile est régulièrement déployée en détachements de surveillance et d’intervention (DSI). Ce mode d’articulation permet de porter un effort significatif dans des secteurs et pendant des périodes durant lesquelles l’insécurité se développe pour mettre fin aux agissements délictuels. Indicateur n°2.1 En 2011, l’efficacité de l’action des EGM en sécurité générale a atteint la cible fixée (56,48 points pour une cible supérieure à 50 points). L’engagement de la gendarmerie mobile aux côtés de la gendarmerie départementale s’est traduit par une hausse de 4,30 % de son volume d’heures d’activité en 2011 par rapport à 2010 (+ 128 796 heures réalisées en sécurité générale par les EGM). Ce résultat démontre qu’en dépit de la gestion de grands événements (G8, G20, Jeux du Pacifique), de troubles à l’ordre public à Mayotte et de la dissolution de sept EGM au cours de l’année 2011, la gendarmerie mobile a conforté sa contribution dans sa mission de sécurité générale. Cet engagement a permis l’interpellation de 17 610 personnes, contre 19 131 en 2010, expliquant l’évolution à la baisse de l’indice. Cette baisse provient essentiellement de la mobilisation des EGM dans la lutte contre les atteintes aux biens dans les départements les plus exposés, qui se traduit par un engagement en missions dissuasives moins génératrices d’interpellations. Force disposant de moyens et de compétences particulières pour intervenir dans des contextes dégradés, la gendarmerie mobile dispose d’une capacité à agir dans des situations difficiles de maintien et de rétablissement de l’ordre public. Son emploi est un gage d’efficacité de l’action de la gendarmerie lors des grands rassemblements festifs et d’événements sportifs à risque ou culturels d’ampleur ou sensibles.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 117 -->
 
 Dans cette perspective, les EGM sont dimensionnés (en effectifs et en moyens) pour pouvoir être engagés en unité constituée les deux tiers de l’année (entraînement et formation compris), le reliquat servant à l’octroi des droits des personnels (permissions – repos). La capacité des escadrons de gendarmerie mobile à remplir l’ensemble du spectre de leurs missions dépend ainsi de leur niveau de compétence collective. Ce dernier fait l’objet d’une évaluation lors du stage dispensé au centre national d’entraînement des forces de gendarmerie (CNEFG) de Saint-Astier. Ces stages garantissent l’adaptation permanente des unités aux nouvelles conditions d’engagement et le maintien en leur sein d’un haut niveau de compétence. Le renouvellement continu des personnels servant en EGM, conjugué aux évolutions des modes d’action des délinquants et des formes d’expression de la population, impose de maintenir un haut niveau de qualification et de compétence collectives, synonyme de capacité à être engagé en opérations. Indicateur n°2.2 En 2011, le taux de capacité opérationnelle des EGM en ordre public s’élève à 89 %, pour une cible fixée à 100 %, consacrant une amélioration de 1 point par rapport à 2010. En raison de la réduction du format de la gendarmerie mobile (123 EGM en 2009 pour 108 EGM fin 2011), et d’un emploi toujours aussi soutenu, la programmation et la planification des stages de perfectionnement des unités deviennent plus aléatoires. En outre, l’annulation inopinée de deux stages à l’occasion de la prise en compte par le CNEFG de Saint-Astier de la formation internationale des POMLT (police operational mentor and liaison team) projetées en Afghanistan a décalé d’autant le recyclage de certaines unités, dégradant l’indicateur.
 
@@ -3841,7 +3732,6 @@ Commentaires techniques
 Cet indicateur, partagé avec la police nationale dans le document de politique transversale "Sécurité Routière", mesure l’évolution, d’une année sur l’autre, du nombre des accidents corporels de la circulation routière, des tués et des blessés constatés par la gendarmerie. Les chiffres indiqués sont ceux publiés par l’Observatoire national interministériel de la sécurité routière (ONISR) après consolidation. Nature des données : nombre des accidents corporels de la circulation routière, des tués et des blessés constatés par les unités de gendarmerie, conformément aux définitions fournies par l’arrêté du 27 mars 2007 relatif aux conditions d’élaboration des statistiques relatives aux accidents corporels de la circulation (JO du 14/04/2007). Selon cet arrêté, le nombre de tués est comptabilisé à 30 jours, car il concerne toute personne qui décède sur le coup ou dans les trente jours qui suivent l’accident. Les données concernent la métropole et les 4 départements d’outre-mer (Guadeloupe, Guyane, La Réunion, Martinique). Mayotte intégrera le bilan de l’année 2012. Source des données : les bulletins d’analyse des accidents de la circulation (BAAC) sont renseignés et transmis par les unités opérationnelles à partir du 31ème jour suivant l’accident. Ils sont collectés dans la Base départementale de la Sécurité routière (BDSR). Ils sont ensuite intégrés et consolidés en début de chaque mois M (pour les accidents survenus en M-2) dans une base nationale (BNSR). Au final, ils sont consultables via un infocentre gendarmerie à 31 jours + délais de traitement après l’accident.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 3.2 : Indice d’efficacité du dépistage d’alcoolémie sur les accidents corporels dus à l’alcool
 
@@ -3872,7 +3762,6 @@ Commentaires techniques
 Cet indicateur met en relation l’évolution du nombre d’infractions relevées en matière de conduite sous influence de produits stupéfiants et l’évolution du nombre d’accidents mortels impliquant l’usage de stupéfiants. Il permet de mesurer l’efficacité de l’engagement des unités et celle de leur réactivité opérationnelle au travers de l’impact dissuasif de la répression des conduites sous influence de produits stupéfiants sur les accidents mortels. Lorsque le résultat de l’indice est supérieur à 1, les dépistages de la consommation de stupéfiants opérés par les unités de gendarmerie sont alors effectués de manière pertinente au regard de l’accidentologie observée. A l'inverse, lorsque le résultat est proche de zéro, cette pertinence est moins avérée. En outre, un indice qui tendrait vers l’infini traduirait une réponse non efficiente par rapport aux enjeux de sécurité routière eu égard aux tendances d’accidentologie observées. Mode de calcul : Numérateur : rapport entre le nombre d’infractions de conduite sous influence de produits stupéfiants relevées en année A et celui en année A-1. Dénominateur : rapport entre le nombre d’accidents mortels impliquant l'usage de stupéfiants de l’année A et celui de l’année A –1. Sources des données : les données sont alimentées par les unités élémentaires (brigades et pelotons), via les bulletins d’analyse des accidents de la circulation (BAAC) et les registres PV pour les infractions relevées. Ces données sont collationnées au niveau central dans la Base Nationale des Statistiques Routières (BNSR) et la Base Nationale des Statistiques des Infractions (BNSI). Chaque base est renseignée en début de mois par l'intégration des données des bases départementales (BDSR et BDSI) après validation par la direction générale avant d’être diffusées et disponibles dans un infocentre gendarmerie. Les données sont nationales (métropole et outre-mer).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 119 -->
 
 ### INDICATEUR 3.4 : Indice d’efficacité des opérations de contrôle de vitesse relevées dans les zones accidentogènes
 
@@ -3892,7 +3781,6 @@ Sous indicateur 1 : Cet indicateur permet de mesurer, sur une année donnée et 
 L’objectif de renforcement de l’efficacité dans la lutte contre l’insécurité routière consiste à réduire le nombre d’accidents, de tués et de blessés en combattant les comportements à risques et en sensibilisant les usagers aux dangers de la route. Il repose sur une utilisation optimale des moyens dédiés en fonction des comportements connus et prévisibles des usagers de la route. Pour atteindre cet objectif, la gendarmerie mène en permanence des actions qui visent à prévenir et à réprimer les infractions les plus accidentogènes, liées notamment à la vitesse, à l'alcool et aux stupéfiants. Pour ce faire, elle s'appuie, d'une part sur ses compétences et son expertise, d'autre part sur son maillage territorial et sa mission de surveillance de contrôle et de gestion des flux, ce qui se traduit notamment par une présence importante sur le réseau autoroutier et renforcée sur le réseau secondaire, plus meurtrier. Indicateur n°3.1 Le premier indicateur traduit l’évolution de l’insécurité routière constatée par la gendarmerie. Il permet de connaître le nombre de vies épargnées d’une année sur l’autre. Il reflète la pertinence et l’efficacité de l'action menée par la gendarmerie en liaison avec ses partenaires, aussi bien dans le domaine de la prévention que dans le domaine de la répression. En 2011, le bilan de l’accidentalité est globalement positif. Le nombre de tués sur la route diminue de 0,5 % sur un an en métropole et dans les quatre départements ultramarins. Malgré 15 vies épargnées en 2011, la cible (- 7 %) n’est pas atteinte. Celle-ci correspond à la tendance moyenne recherchée sur 5 ans pour atteindre l’objectif de moins de 3 000 tués fin 2012. Le bilan des victimes mortellement blessées s’établit à 3 070 en 2011 en zone gendarmerie. Parallèlement, le nombre d’accidents et de blessés diminue respectivement de 4,4 % et de 5,6 %, résultats qui permettent d’atteindre les cibles fixées à - 4 % et - 5 %. L’engagement déterminé des unités (+ 102 000 heures-gendarme consacrées à la sécurité routière entre 2010 et 2011) mais également l’évolution des comportements de la majorité des usagers permettent d’inscrire cette évolution favorable dans la durée. En 2011, les unités de gendarmerie ont maintenu à un niveau élevé le volume horaire consacré à la sécurité routière. A l’instar de 2010, celui-ci se stabilise à 14,1 % sur le territoire national. La gendarmerie a maintenu ses efforts sur certaines thématiques : conduites addictives, pilotes de deux-roues motorisés, conducteurs de 14-24 ans, périodes de flux importants (migrations saisonnières, week-end) ou à risques (conditions hivernales de circulation, festivités, établissements de nuit). Enfin, le déploiement d’éthylomètres embarqués supplémentaires, de 67 nouveaux véhicules rapides d’intervention (Renault Mégane RS) et 683 motocyclettes, ont conforté la capacité opérationnelle des unités. Les trois indices d’efficacité enregistrent des résultats globalement favorables en 2011. Indicateur n°3.2 L’indice d’efficacité du dépistage de l’alcoolémie sur les accidents corporels dus à l’alcool s’établit à 1,07 point (soit -0,09 point par rapport à 2010). La cible est toutefois atteinte : en effet, le nombre d’infractions relevées en matière d’alcoolémie positive progresse de 9,22 % entre 2010 et 2011 et parallèlement, le nombre d’accidents liés à l’alcool augmente de 2 %. La constatation en hausse des infractions à l’alcoolémie a permis de limiter l’augmentation des accidents liés à l’alcool. Indicateur n°3.3 L’indice d’efficacité du dépistage de stupéfiants sur les accidents mortels impliquant l’usage de stupéfiants diminue de 0,3 point. La détérioration de cet indice trouve son origine dans la progression plus importante des accidents mortels impliquant l’usage de stupéfiants (100 accidents mortels en 2011 contre 88 en 2010, soit + 13,64 %) que celle des infractions relevées (+ 9,49 % de conduites sous influence de produits stupéfiants entre 2010 et 2011). La cible de l’indicateur n’est pas atteinte, mais la gendarmerie est restée active dans ce domaine avec la constatation de 20 096 infractions en 2011 contre 18 354 en 2010. Pourtant, la procédure actuelle reste lourde (prise de sang et examen médical imposent la présence d’un médecin) et coûteuse (le prix unitaire d’un test de dépistage salivaire est d’environ 12 euros). En raison de la plus grande sensibilité de l’indicateur à l’accidentologie qu’à l’action répressive (échelles de valeur différentes entre le nombre d’accidents mortels impliquant des stupéfiants, où l’ordre de grandeur est la dizaine, et le nombre d’infractions relevées en la matière où l’ordre de grandeur est le millier), conjuguée aux évolutions législatives apportées par la LOPPSI rendant obligatoire le dépistage pour tout accident corporel, il peut être envisagé d’étendre le calcul de cet indicateur à l’ensemble des accidents corporels. Indicateur n°3.4 L’indice d’efficacité des opérations de contrôle de vitesse relevées dans les zones accidentogènes enregistre un résultat quasi stable en 2011 s’agissant de l’ensemble des contrôles vitesse, y compris les équipements du contrôle automatisé. Pour le premier, un plafond situé autour de 0,40 se dessine depuis ces dernières années. La cible n’est pas atteinte en 2011 malgré un volume d’infractions à la vitesse (hors contrôle automatisé) relevées par les unités de gendarmerie en hausse de 8,36 %. Pour le second, la cible actualisée (> 6) n’est pas atteinte malgré un résultat très proche (5,90) et une amélioration de 0,02 point depuis 2010. La mise à jour et le renouvellement par la délégation à la sécurité et à la circulation routières du parc d’équipements embarqués, ainsi que le redéploiement de certains radars dans les compagnies de gendarmerie départementale, permettent de développer une capacité de contrôle de « masse » dans les zones accidentogènes. A l’occasion de l’élaboration des projets annuels de performance pour 2012, le mode de calcul des autres indices d’efficacité de sécurité routière (conduites addictives) a été appliqué à cet indicateur relatif à la vitesse. Cette homogénéisation des modes de calcul entre indices répond au souhait du programme de passer d’un indicateur d’activité à un indicateur d’efficacité.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 121 -->
 
 ### OBJECTIF n° 4 : Améliorer le taux d’élucidation des crimes et délits
 
@@ -3929,7 +3817,6 @@ Commentaires techniques
 Cet indicateur donne une vision quantitative et qualitative du recours à la criminalistique dans les affaires judiciaires. Il renseigne sur un résultat opérationnel ayant un réel impact sur l’élucidation des crimes et délits. Mode de calcul : Numérateur : nombre d’identifications de traces réalisées grâce au FAED (fichier automatisé des empreintes digitales). Dénominateur : nombre de traces papillaires recueillies par les unités de gendarmerie et exploitées par le FAED. Une identification correspond à une identité connue au FAED ou un rapprochement avec une trace enregistrée dans une autre affaire. Source des données : les données sont collectées par le STRJD (service technique de rapprochement judiciaire et de documentation) du pôle Judiciaire de la gendarmerie nationale. Ces données concernent toutes les unités de la gendarmerie.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 4.3 : Taux de signalisation au Fichier National d’Analyse des Empreintes Génétiques (FNAEG) des individus mis en cause
 
@@ -3952,7 +3839,6 @@ En 2011, le taux détaillé d’élucidation affiche des résultats encourageant
 -les atteintes aux biens (AAB) : le taux d’élucidation atteint 17,13 %, soit une progression de 0,28 point ; - les atteintes volontaires à l'intégrité physique (AVIP) : le taux d’élucidation atteint 84,74 %, soit un gain de 5,24 points entre 2010 et 2011 ; - les escroqueries et infractions économiques et financières (EIEF) : en dépit de l’émergence de phénomènes nouveaux et d’une délinquance sur internet difficilement maîtrisable, les campagnes de prévention semblent démontrer leur efficacité car le taux d’élucidation progresse de 7,43 points entre 2010 et 2011 pour se situer à 72,63 % en 2011. Trois leviers d’action importants permettent aux unités de gendarmerie d'être plus efficaces pour confondre les auteurs d'actes criminels ou délictuels : l’exploitation et la coopération en matière de renseignement (police et gendarmerie) ; la qualité de la formation des enquêteurs ; le développement de la police technique et scientifique (PTS) et la pertinence du dispositif mis en place (chaîne criminalistique). La dynamique engendrée par le développement de la chaîne criminalistique est incontestable. Contribuant à la lutte contre la délinquance sur toute l’étendue du spectre (petite et moyenne délinquance, criminalité organisée, etc.), cette chaîne repose sur différents acteurs : 5 340 techniciens en identification criminelle de proximité (TICP) affectés en brigades sur l’ensemble du territoire national (métropole et outre-mer), 450 techniciens en identification criminelle (TIC) regroupés au niveau départemental et 300 techniciens et experts du pôle judiciaire de la gendarmerie nationale (PJGN) de Rosny-sous-Bois.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 123 -->
 
 En 2011, les TIC ont vu leurs plateaux techniques dotés de matériels et d’équipements nouveaux. Prenant en compte les contraintes imposées par les réformes de la procédure pénale, ces plateaux techniques s’inscrivent désormais dans une logique irréversible de démarche qualité. Cette démarche est déjà concrétisée au sein de l’Institut de recherche criminelle de la gendarmerie nationale du PJGN. Indicateur n°4.2
 
@@ -3979,7 +3865,6 @@ Commentaires techniques
 Cet indicateur permet de connaître le pourcentage de véhicules (non réformés) dont l’immobilisation est restée inférieure à 7 jours (norme interarmées relative aux positions des matériels) dans le mois considéré. Chaque véhicule est déclaré indisponible (accidents, difficulté d’approvisionnement en pièces de réparation, disponibilité des ateliers) dès confirmation par l'atelier de réparation dont il dépend. L'indisponibilité est levée dès remise à disposition par les centres de soutien automobile gendarmerie (CSAG). Cette mesure révèle le niveau de performance de la fonction soutien automobile. En raison des différences de référencement des informations contenues dans les systèmes d’information, le mode de calcul de cet indicateur n’est pas similaire à celui du programme 176 « Police nationale » malgré un libellé identique. Une convergence des modes de calcul sera toutefois recherchée à l’occasion des prochains rapports et projets annuels de performances. Mode de calcul : Numérateur : nombre de véhicules dont l'indisponibilité a été égale ou supérieure à 7 jours dans le mois considéré. Dénominateur : nombre de véhicules existants dans les formations administratives de la gendarmerie au 1er janvier de l'année en cours. Source des données : l’information est extraite de la base VULCAIN (application de gestion des ateliers automobile et du carburant). Le résultat exprime les taux de disponibilité des véhicules de la gendarmerie.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 5.2 : Taux de vacance moyen des logements
 
@@ -4016,7 +3901,6 @@ Dans la logique de performance instituée par la loi organique relative aux lois
 La réalisation de cet objectif repose notamment sur une rationalisation de la flotte automobile, une réduction de son accidentalité et un pilotage des dépenses relatives aux moyens de mobilité. Elle s’appuie également sur une optimisation de la gestion du parc immobilier par un dimensionnement au juste besoin et une réduction des coûts de gestion, tout en améliorant les conditions générales d’accueil des usagers, des personnels et de leurs familles.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 125 -->
 
 Par ailleurs, l’optimisation de la gestion et de l’allocation des moyens fait également appel :
 
@@ -4041,7 +3925,6 @@ Pour optimiser la gestion de son parc locatif, l’indicateur de taux de vacance
 -la suppression, la transformation ou le transfert en 2011 de 153 postes d’officiers de gendarmerie et de 1088 postes de sous-officiers de gendarmerie, éligibles à une CNLAS. L’impact de la dissolution en 2011 de sept escadrons de gendarmerie mobile en casernes domaniales n’a pas encore été absorbé ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 -l’existence fin 2011 de 1 480 postes non honorés pour la seule gendarmerie départementale de métropole ; ce phénomène est significatif et représente 1,94 % de la vacance structurelle, soit 31 % de la vacance totale. Cette vacance de postes est la conséquence d’une intégration tardive des nouvelles recrues dans les écoles de gendarmerie sur l’année 2011 et une affectation en unité d’emploi revue à l’horizon du deuxième semestre 2012 ; - l’accélération des ajustements d’effectifs et des réorganisations d’unités rendus nécessaires pour répondre aux évolutions de la délinquance. L'Ile-de-France, soumise à des contraintes particulières (réorganisations dans le cadre de la police d’agglomération parisienne, nouvelle DGGN...) représente 20 % de la vacance totale ; - les suppressions ponctuelles de postes dans de petites casernes isolées, lors des opérations de réorganisation, qui entraînent mécaniquement des vacances durables et éparses.
 
@@ -4070,7 +3953,6 @@ Cet indicateur mesure la part de l’activité consacrée à la "défense (milit
 - surveillance et sécurisation statiques et dynamiques dans le cadre du contrôle gouvernemental de l'armement nucléaire (hors gendarmerie de la sécurité des armements nucléaires qui relève du programme 212 géré par le ministère de la Défense) ; Dénominateur : somme annuelle des heures d’activité opérationnelle (hors gendarmeries spécialisées). L’activité est mesurée en heures-gendarme (heures-gendarme = durée du service exécuté x nombre de gendarmes désignés pour accomplir le service).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 127 -->
 
 Source des données : les données sont alimentées par les unités de la gendarmerie via les applications de saisie de l'activité produite, à partir des natures de service renseignées par les militaires de la gendarmerie départementale, de la gendarmerie mobile et de la garde républicaine. Les résultats sont disponibles dans l’Infocentre gendarmerie qui intègre les données du système d'information des statistiques de service de la gendarmerie (BB2000, SEDNA-GM, SEDNA-GR). ANALYSE DES RÉSULTATS
 
@@ -4101,14 +3983,12 @@ Commentaires techniques
 Cet indicateur est calculé sur la base d'un recensement journalier des effectifs participant à une mission exécutée dans le cadre des opérations extérieures (OPEX). Il concerne les effectifs de la gendarmerie mobile, de la Garde Républicaine et de la gendarmerie départementale, ainsi que du groupe d’intervention de la gendarmerie nationale (GIGN), participant aux opérations onusiennes, sous engagement international hors ONU et sous commandement national. Cet indicateur recense également les personnels déployés, à la demande du ministère des affaires étrangères, en mission de renfort de sécurité des autorités et des ambassades implantées dans un pays comptant une OPEX. Mode de calcul : le résultat représente en nombre de jours-gendarme (durée de la mission en jours x le nombre de gendarmes déployés) l’engagement de la gendarmerie aux côtés des autres forces armées dans les missions extérieures.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Source des données: recensement réalisé par le Commandement de la Gendarmerie Outre-mer (CGOM) en charge du suivi des OPEX, en liaison avec la Direction des Opérations et de l’Emploi (DOE) – Sous-direction de la Défense et de l'Ordre Public (SDDOP) en charge de la planification des OPEX. ANALYSE DES RÉSULTATS
 
 La gendarmerie participe activement à l’efficacité de l’action civile et militaire de la France à l’étranger. En effet, force militaire appelée par nature à être engagée sur un large éventail de situations de crise ou de guerre, elle assure également de nombreuses missions civiles à caractère policier ou judiciaire sur divers théâtres d’opérations extérieures. Son action internationale est dense et multiforme. Elle contribue à promouvoir la France à l'étranger, à élargir son influence, à veiller à la sécurité des Français à l'étranger et à la prévention ou à la résolution des conflits. La gendarmerie met également en œuvre une coopération bilatérale active, avec le souci de produire un bon retour en sécurité intérieure. Enfin, la gendarmerie prend toute sa place dans le processus normatif et opérationnel du développement de la politique européenne de sécurité et de défense et d'un espace de liberté et de sécurité en Europe. Sur le plan international, son action est significative et porte notamment sur un engagement sur les théâtres d'opérations extérieures (OPEX) principalement dans un cadre ONU (République démocratique du Congo, Haïti, Côte d'Ivoire, Liban, Guinée-Bissau), OTAN (Kosovo, Afghanistan), Union européenne (EUFOR Bosnie-Herzégovine, EUFOR Tchad et République centrafricaine) ou sous commandement national. La gendarmerie nationale est engagée dans la force de gendarmerie européenne, créée pour compléter la palette des moyens militaires disponibles pour la gestion militaire et civile de crises. L’indicateur agrégeant les jours-gendarme déployés en opérations extérieures affiche en 2011 un résultat inférieur à celui de 2010 (-12 697 jours-gendarme, soit une diminution de 4,71 %) mais au dessus de la cible fixée à 250 000 jours-gendarme. Plusieurs théâtres d’opération extérieure ont connu une réduction de leur format en 2011 : Haïti (- 15 012 jours-gendarme), Côte d’ivoire (- 7 890 jours-gendarme), Kosovo (- 3 118 jours-gendarme) et Géorgie (- 2 630 jours-gendarme). Malgré le désengagement de certains territoires, l’année 2011 aura également été marquée par de nombreuses tensions internationales, confirmant la capacité de la DGGN à intervenir aux côté des armées.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 129 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4155,7 +4035,6 @@ Pour le titre 2, le montant initial du PLF de 6 500 565 711 € (en AE = CP) a �
 Le montant ouvert en LFI pour le titre 2 s’est élevé à 6 494 165 941 € (en AE = CP).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4196,7 +4075,6 @@ En hors titre 2, le programme 152 a obtenu en début de gestion le dégel de l�
 Par ailleurs, une fongibilité asymétrique de 10 M€ en AE et CP a permis de mettre en œuvre le plan de mobilisation de la gendarmerie nationale en finançant l’amélioration des équipements et des conditions de travail (acquisition de véhicules sérigraphiés, développement des « bulles tactiques », etc.). Ainsi, les crédits ouverts en hors titre 2 s’élèvent au total à 1 285 015 034 € en CP pour une consommation de 1 285 007 325 €.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 131 -->
 
 En titre 2, le montant des crédits mis en réserve (32,5 M€) a été transféré au programme 195 en fin de gestion. Il est intégré au montant cité dans le paragraphe relatif aux mouvements règlementaires en gestion. Ainsi, les crédits ouverts en titre 2 s’élèvent au total à 6 440,3 M€ en CP pour une consommation de 6 435,6 M€. DÉPENSES DE PERSONNEL
 
@@ -4245,7 +4123,6 @@ Remarques :
 - le tableau ci-dessus retrace l’ensemble des flux d’entrées et de sorties sur les différentes catégories d’emplois du programme, y compris les flux d’une catégorie d’emplois à une autre (promotions de sous-officiers en officiers) - les personnels de statut « Berkani » sont comptabilisés avec les personnels « techniques » (personnels civils). L’évolution des emplois présents entre le 31 décembre 2010 et le 31 décembre 2011 sur le programme « Gendarmerie nationale » est de + 132 ETP hors mesures de transferts (- 31 ETP en intégrant les transferts au profit d’autres programmes, qui représentent - 163 ETP). L’écart avec le schéma d’emplois prévu en LFI 2011 (- 96 ETP) reflète le plan de mobilisation 2011, comprenant le recrutement complémentaire de 200 gendarmes-adjoints volontaires.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les départs à la retraite ont été plus importants que prévus initialement en LFI (3 269 contre 2 654) Le PAP 2011 avait été élaboré en escomptant un effet immédiat de la réforme des retraites, tablant sur de moindres départs ouvrant droit à pension. Or c’est le phénomène inverse qui s’est produit. En effet, un grand nombre de militaires ont choisi d’anticiper leur départ en juin 2011, préférant faire valoir leurs droits à retraite avant l’entrée en vigueur de la réforme. Dans le cadre du recentrage des militaires de la gendarmerie sur leur cœur de métier, la montée en puissance progressive du corps des personnels civils pour occuper les fonctions de soutien non opérationnel s’est poursuivie en 2011 au rythme prévu. Sorties réalisées en 2011 Les sorties constatées en 2011 ont été supérieures aux prévisions indiquées dans le PAP 2011. Deux éléments permettent de l’expliquer :
 
@@ -4274,7 +4151,6 @@ Dans la ligne « Autres » figurent les emplois des groupements et des escadrons
 Les services à l’étranger correspondent à la gendarmerie prévôtale permanente et aux attachés de sécurité intérieure (ASI et ASI adjoints).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 133 -->
 
 <!-- tableau id=p133-t135 pages=133 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -4324,7 +4200,6 @@ L’indicateur gérant-géré est présenté pour l’ensemble du ministère de 
 Le montant affiché des changements de périmètre du programme 2010/2011 (- 5,2 M€) correspond aux transferts budgétaires 2011. L’impact de la variation du schéma d’emplois 2011, compte tenu des coûts de réalisation, s’élève à - 28,3 M€. La valorisation de l’extension en année pleine (EAP) du schéma d’emplois de l’année 2010 s’élève à - 8,9 M€. Le GVT positif est de + 48,8 M€, le GVT négatif de - 69,3 M€, soit un GVT solde de - 20,5 M€. Le GVT positif est déterminé par comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point et aux mesures catégorielles.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La catégorie « Autres » comprend notamment une mesure technique correctrice correspondant à une erreur d’imputation d’une dépense hors CAS Pensions en 2010 (17,3 M€), le surcoût des OPEX en 2011 (7,1 M€) et le plan de mobilisation 2011 (9,5 M€).
 
@@ -4362,7 +4237,6 @@ Les coûts moyens sont les suivants :
 L’indemnité dite de garantie individuelle de pouvoir d’achat (GIPA), prévue par le décret n° 2009-539 du 6 juin 2009, a représenté 1,9 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 135 -->
 
 <!-- tableau id=p135-t135 pages=135 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -4409,7 +4283,6 @@ Les taux appliqués en 2011 ont été les suivants :
 La subvention d’équilibre au Fond spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est positionnée sur le programme 212 « Soutien de la politique de défense » (action 6). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non-titulaires du programme a été de 195,47 M€ (taux de 5,4 %). Le montant de la cotisation au Fonds national d’aide au logement (FNAL) a été de 10 M€.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p136-t150 pages=136 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -4437,7 +4310,6 @@ Les mesures d’action sociale sont présentées dans la partie «  Police natio
 ARCHIVAGE ELECTRONIQUE (ressource prévue : 1,2 M€ AE et 0,5 M€ CP) La gendarmerie dispose désormais d'un ensemble de briques techniques (infrastructure de gestion de clés, cartes à puce électroniques, etc.) sur lesquelles elle peut s'appuyer pour mettre en place un dispositif de dématérialisation des documents administratifs et des procédures judiciaires. Au cours de la gestion 2011, la gendarmerie a consommé 0,7 M€ AE et CP pour réaliser la mise en place d’un système d'archivage et de signature électroniques des documents en vue d'améliorer l'efficience dans la gestion et l'archivage des documents, de favoriser les échanges avec les partenaires de la gendarmerie, tout en s'inscrivant dans une démarche de développement durable. L'archivage électronique a pour objectif, dans un premier temps, de dématérialiser le courrier et des actes administratifs. Il vise également, dans un second temps, à dématérialiser les procédures judiciaires tout en conservant leur valeur probante. CARTES A PUCE D’IDENTIFICATION AVEC LECTEURS DE CARTES (ressource prévue : 1 M€ AE/CP) Au cours de la gestion 2011, 26 971 cartes à puce et 20 000 lecteurs ont été acquises pour 0,5 M€ AE et CP. Ce projet s'inscrit dans le cadre du remplacement de la carte professionnelle du gendarme par une carte à puce multifonctions. Cette carte, utilisée avec les lecteurs idoines, permettra aux militaires de s'authentifier avec un fort niveau de sécurité lors de la consultation des fichiers judiciaires. Elle est dans un premier temps utilisée pour accéder aux applications sensibles judiciaires ou administratives et renforce ainsi l'authentification souhaitée par la CNIL.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 137 -->
 
 VISIOCONFERENCE (ressource prévue : 0,3 M€ AE et 0,1 M€ CP) Au cours de la gestion 2011, 50 équipements de visioconférence ont été acquis pour 0,3 M€ AE et CP, afin d’équiper les principaux sites de commandement en terminaux de visioconférence (micros, caméras, haut-parleurs et écrans intégrés) en vue d’améliorer le travail collaboratif et de réduire les coûts induits de déplacements. En outre, la loi de finances rectificatives a ouvert 4,5 M€ en AE et en CP pour la mise en œuvre de la loi sur les gardes à vue. 1,9 M€ en AE et en CP ont servi à l’achat de 383 équipements supplémentaires.
 
@@ -4470,7 +4342,6 @@ Le budget de la gendarmerie est adossé à loi d’orientation et de programmati
 Libellé du contrat : conception, financement, construction, entretien et maintenance d’un ensemble immobilier à usage de logements (194 logements et 30 hébergements pour les gendarmes-adjoints volontaires) au profit du groupement de gendarmerie départementale, de ses unités subordonnées et d’un escadron de gendarmerie mobile à Châteauroux (Indre). Date de signature des documents contractuels : 19 décembre 2007. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 90,83 M€ courants. Mise à disposition du bien immobilier : 19 janvier 2010.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p138-t120 pages=138 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -4520,7 +4391,6 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 139 -->
 
 ### AOT-LOA / AOT DGGN – TRANSFERT DU SIÈGE DE LA DGGN A ISSY-LES-MOULINEAUX
 
@@ -4565,7 +4435,6 @@ La cristallisation en 2011 du taux relatif aux frais financiers permet une écon
 Cette opération porte sur le financement, la conception, la construction, l’entretien et la maintenance d’une caserne de gendarmerie nationale comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes-adjoints volontaires), une zone de bureaux et une zone de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil). Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 55,01 M€ courants. Mise à disposition du bien immobilier : 2 avril 2012.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p140-t236 pages=140 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -4589,7 +4458,6 @@ Cette opération porte sur le financement, la conception, la construction, l’e
 En loi de finances 2011, le Parlement a accordé à la gendarmerie un budget de 15 M€ destinés au financement des opérations extérieures (OPEX), soit 11 M€ de ressources pour les rémunérations de ses personnels (titre 2) et 4 M€ pour leur fonctionnement et leurs investissements (titre 3 et titre 5). En 2011, les dépenses de titre 2 se sont élevées à 18 117 935 € pour un total de 341 militaires de la gendarmerie déployés, soit un dépassement de 7 117 935 € par rapport à la ressource initiale. De même, les dépenses des titres 3 et 5 ont excédé la budgétisation pour atteindre 12 352 102 €. La majeure partie des dépassements est imputable à l’Afghanistan. En gestion, un décret d’avance, publié le 30 novembre 2011, a permis d’abonder le programme de 5 M€ pour le financement des dépenses de personnels liées aux OPEX. Le solde, soit 2 117 935 €, a été supporté par le programme sur les crédits du titre 2 mis en réserve. Pour le hors titre 2, la totalité du surcoût de fonctionnement et d’investissement, soit 8 352 102 €, a été financée par report asymétrique de crédits en début de gestion.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 141 -->
 
 <!-- tableau id=p141-t170 pages=141 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4625,7 +4493,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4644,7 +4511,6 @@ Le montant des engagements non couverts par des crédits de paiement au 31 déce
 - 299 M€ jusqu’en 2044 au titre des opérations immobilières conduites en mode de financement AOT/LOA.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 143 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4700,7 +4566,6 @@ Le montant des engagements non couverts par des crédits de paiement au 31 déce
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -4740,7 +4605,6 @@ La dotation LFI représente 966,8 M€ AE et 966,7 M€ CP. L’intégralité de
 -+ 9,3 M€ AE et 1,3 M€ CP de mouvements de fongibilité au sein du hors titre 2 ; - + 3,6 M€ AE/CP au titre du plan gouvernemental de réforme de la garde à vue et du plan de mobilisation ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 145 -->
 
 -+ 12,7 M€ AE/CP de fonds de concours et attributions de produit ; - + 4,4 M€ AE et 11,3 M€ CP de reports de crédit. La dépense représente 995,2 M€ AE et 995,6 M€ CP. L’AIFE a procédé au blocage de 1,5 M€ AE « techniques » liées aux travaux de reprise de l’exercice 2010 ; les 0,1 M€ AE, issus de l’ouverture tardive de fonds de concours, sont reportés sur l’exercice 2012.
 
@@ -4753,7 +4617,6 @@ Les dépenses identifiées en titre 3 HFC couvrent les flux d’équipements don
 Fonctionnement courant des SIC (FC) Ce poste de dépense comprend essentiellement les liaisons et abonnements téléphoniques, les liaisons informatiques de l’ensemble des unités de la gendarmerie, avec un accès à l’intranet par plus de 80 000 abonnés, les liaisons internet, les dépenses de formation. La dépense de fonctionnement SIC s'élève à 38,2 M€ AE et 40,8 M€ CP pour une prévision à 38,1 M€ AE/CP, contribuant à la diminution de 2,6 M€ de reste à payer. MCO des SIC (titre 3 HFC) Le MCO des SIC recouvre principalement la maintenance du réseau RUBIS (en particulier des pylônes), mais également la maintenance des logiciels et progiciels, des serveurs centraux et départementaux, ainsi que la contribution de la gendarmerie au maintien des fichiers centraux communs avec la police nationale (exemple : Fichier Automatisé des Empreintes Digitales [FAED]). En 2011, 10,5 M€ AE ont été engagées et 12,0 M€ CP consommés. L’écart entre la prévision et l’exécution s’explique par un retard dans la mise en œuvre de certains projets (plan global de secours, renouvellement du marché PABX GC) ainsi que le manque de maturité de certains supports juridiques. Bureautique – Terminaux informatiques (titre 3 HFC) En 2011, la gendarmerie a engagé 14,5 M€ AE et consommé 15,4 M€ CP pour les équipements informatiques (ordinateurs et périphériques).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Système d’information et moyens de télécommunications – dépenses non immobilisables (titre 3 HFC) La gendarmerie a engagé 21,3 M€ AE et consommé 27,9 M€ CP dont 1,5 M€ AE/CP dans le cadre du plan de mobilisation et 1,9 M€ AE/CP dans le cadre de la réforme de la garde à vue, pour l’acquisition de systèmes d’information et de moyens de télécommunication non immobilisables. 341 dispositifs d’analyse des données informatiques et des téléphones portables ont été commandés pour 1,1 M€ AE sur crédits LOPPSI.
 
@@ -4766,7 +4629,6 @@ Alimentation La dépense d’alimentation représente 65,6 M€ AE et 66,1 M€ 
 La dépense SNCF s'élève à 2 M€ AE (en plus des 52,9 M€ AE/CP transférés au ministère de la défense en 2009) alors que le montant de la facture d'apurement de la compensatrice avait été évalué à 0 €. La facture non parvenue en 2011 a été payée en 2012, d'où une dépense en CP quasiment inexistante en 2011. Fournitures de bureau 10,6 M€ AE et 10,5 M€ CP ont été consacrés aux dépenses de fournitures de bureau pour une dotation de 9,9 M€. Changement de résidence Jusqu'en 2010, les dossiers de changements de résidence étaient liquidés par l'armée de terre. Lors de la reprise des dossiers en 2011, il a été constaté un retard dans les traitements. L'évolution importante de la dépense, 53,2 M€ AE et 54,8 M€ CP en 2011 pour une prévision de 46,6 M€, est liée pour partie au rattrapage de ce retard. Transport et déplacement La prise en charge directe d’une grande partie des dépenses des gendarmes lors des grands sommets a contribué à la diminution des dépenses de frais de déplacements. Par ailleurs, l'interfaçage du progiciel de réservation de transport aérien des armées ayant été effectué tardivement en 2011, certains déplacements n'ont pu être déversés dans Chorus en fin d'année et seront imputés sur la gestion 2012. La dépense est par conséquent de 60,3 M€ AE et 62,4 M€ CP pour une prévision de 68,6 M€. Soutien du service 39,3 M€ AE et 36,2 M€ CP ont été consacrés au soutien du service. Les AE rendus disponibles en transports et déplacements, du fait de l'interfaçage tardif évoqué supra, ont permis d'engager des dépenses de prestations réalisées en 2011 mais ne feront l'objet d'un paiement qu'en 2012. Ces prestations étaient, les années précédentes, engagées au moment du paiement (facturation interne du service de santé des armées et du secrétariat général pour l’administration notamment). Ce poste de dépense a par ailleurs bénéficié d’attributions de produit et d’abondements pour couvrir le surcoût des opérations extérieures (OPEX), non pris en compte dans la prévision (33,5 M€).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 147 -->
 
 ### MOBILITÉ
 
@@ -4777,7 +4639,6 @@ En 2011, la dépense totale de carburant représente 66,7 M€ CP et correspond 
 Carnet d’habillement (FC) La dépense (25,6 M€ AE, 25,5 M€ CP) est en adéquation avec la dotation initiale (25,2 M€). Achat et location de matériel (FC) Ce poste de dépense a été abondé dans le cadre de l'accompagnement de la réforme de la garde à vue et a fait l’objet de redéploiement. Il affiche une dépense de 19,8 M€ AE et 19,1 M€ CP. Habillement (titre 3 HFC) En 2011, la gendarmerie a consacré 30,3 M€ AE et 22,4 M€ CP à l’acquisition d’habillement. Ces crédits ont notamment permis de notifier le marché d’externalisation de la fonction habillement à compter du 1er janvier 2012 (16,5 M€ AE et 2,2 M€ CP). Dans le cadre de la LOPPSI 2, 2,4 M€ AE ont été investis pour l’achat de nouvelles tenues motocyclistes et de nouvelles tenues de maintien de l’ordre. En outre, 11,4 M€ AE ont été dédiés à l’acquisition des paquetages pour les personnels entrant en école de formation, pour les effets militaires en mission en Afghanistan et pour les tenues des spécialistes (GIGN, garde républicaine…).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Armement, munitions et matériels non-immobilisables (titre 3 HFC) 22,0 M€ AE et 31,3 M€ CP ont été consommés sur les postes de dépense suivants :
 
@@ -4806,7 +4667,6 @@ Armement, munitions et matériels non-immobilisables (titre 3 HFC) 22,0 M€ AE 
 Loyers (FC) La gestion des loyers 2011 a souffert des difficultés techniques entre le progiciel gendarmerie et Chorus. L'incapacité de débloquer les paiements avant la fin de l'année a conduit à un arbitrage sur l'utilisation des CP (diminution du reste à payer sur d'autres activités). La dépense s'élève à 442,5 M€ AE et 429,1 M€ CP pour une prévision de 435,6 M€. Loyers budgétaires (FC) La dépense de loyers budgétaires (23 M€) est conforme à la prévision. Entretien courant et réparations (FC) Ce poste a bénéficié d'abondements pour la maintenance de l'infrastructure des unités de gendarmerie ainsi que pour l'accompagnement de la réforme de la garde à vue. La dépense représente 52,1 M€ AE et 49,7 M€ CP pour une dotation de 36,9 M€. Énergie (FC) Jusqu'en 2010, les dépenses d'énergie ont fait l'objet d'un engagement prévisionnel en fin d'année. En 2011, le passage de ces dépenses en flux 4 dans Chorus (engagement à réception de la facture) a eu pour conséquence un engagement correspondant à moins de 11 mois au lieu de 12 (62,7 M€ AE). La dépense élevée de CP (79,9 M€) résulte du paiement des restes à payer importants de 2010 (plus de 3 mois). Par ailleurs, 5 M€ de dépenses sont financés sur attribution de produit et non pris en compte dans la prévision (72,6 M€). Maintenance courante (titre 3 HFC) La maintenance courante immobilière recouvre des prestations de réparations et de rénovation sur les composants essentiels des bâtiments (chauffage, sécurité…). Ce sont des opérations dont le niveau technique est assimilable à celles de gros entretien budgétées en titre 5 (maintenance lourde immobilière). En 2011, la gendarmerie a consommé 0,4 M€ CP sur des engagements 2010.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 149 -->
 
 Loyers AOT (part exécutée en titre 3 HFC) Les parts « financement » (intérêts financiers) et « fonctionnement » (entretien courant et gestion) des opérations immobilières en AOT/LOA sont exécutées en titre 3. En 2011, la gendarmerie a consommé 4,8 M€ AE et CP en titre 3 HFC pour couvrir les loyers des opérations en AOT/LOA de Châteauroux (Indre), Laval (Mayenne), Caen (Calvados) et Issy-les-Moulineaux (Hauts de Seine).
 
@@ -4844,7 +4704,6 @@ Loyers AOT (part exécutée en titre 3 HFC) Les parts « financement » (intér�
 Systèmes d’information et moyens de télécommunications – dépenses immobilisables 5,0 M€ AE ont été engagées et 27,2 M€ CP ont été consommés pour l’acquisition de systèmes d’information et moyens de télécommunications immobilisables.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En 2011, 100 nouveaux lecteurs automatiques des plaques d’immatriculation (LAPI) ont été commandés pour 2,0 M€ AE et CP, portant à 220 le nombre d’appareils en service dans les unités de gendarmerie départementale. 14 dispositifs d’interception des communications ont été livrés (3 M€ CP). 30 brouilleurs de fréquences destinés à équiper les véhicules de l’avant blindés (VAB) et les véhicules civils blindés (VCB) sur le théâtre afghan ont été livrés pour 2,2 M€ CP. Ces dispositifs permettent d'opérer une bulle de protection autour des véhicules en brouillant les ondes radios des IED (Improvised Explosive Device) qui pourraient être déclenchées par les insurgés. En complément :
 
@@ -4877,7 +4736,6 @@ Les crédits d’investissement consacrés aux dépenses immobilières de la gen
 - les travaux de maintenance des casernes domaniales existantes, revêtant la forme d’opérations lourdes de réhabilitation ou de gros entretien.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 151 -->
 
 En 2011, la gendarmerie a engagé 110,8 M€ AE et consommé 78,1 M€ CP pour les opérations immobilières en titre 5 :
 
@@ -4914,7 +4772,6 @@ Cette aide en capital représente 20 % du montant des coûts plafonds pour les o
 Le coût de référence utilisé pour le calcul de la subvention est le coût-plafond de l’EUL. Cet EUL correspond à un logement nu pour 75 % et à une quote-part de locaux de service et techniques pour 25 %. Il est compté un EUL par gendarme d'active et un EUL par fraction de 3 gendarmes-adjoints volontaires. Revalorisé trimestriellement selon l’indice INSEE du coût de la construction (ICC), ce coût-plafond est fixé depuis le 11 avril 2011 à 176 900 € pour le cas général et à 193 100 € pour l’Ile-de-France, les îles et les départements, régions et collectivités d’outre-mer.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 L'autorisation d'engagement correspond au montant de subvention attribué à la collectivité territoriale, sur demande de celle-ci, avant le début des travaux. L’autorisation revêt un caractère définitif. Les crédits de paiement correspondent pour l’essentiel au paiement des engagements antérieurs à 2012. Les modalités de paiement peuvent prendre deux formes. La première est un paiement en deux fractions : les deux tiers sont réglés à la mise hors d’eau des bâtiments et le tiers restant à la livraison. La seconde est un paiement global à la livraison.
 
@@ -4946,7 +4803,6 @@ Le bilan des constructions immobilières sous ce régime est le suivant :
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 153 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5047,7 +4903,6 @@ L’INTÉRIEUR
 L’INTÉRIEUR
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Gendarmerie nationale Programme n° 152 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p154-t171 pages=154 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5088,7 +4943,6 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 L’exécution globale du programme « Gendarmerie nationale » s’élève à 7 720,6 M€ en 2011, soit un écart inférieur à 0,5 % par rapport à la LFI.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 155 -->
 
 <!-- tableau id=p155-t169 pages=155 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5134,7 +4988,6 @@ Les résultats obtenus après déversements externes sont, pour l’ensemble du 
 - le transfert de crédits du programme 152 à hauteur de 10,1 M€ vers le programme 178 « Préparation et emploi des forces » au titre notamment du paiement des opérations de maintien en condition opérationnelle des moyens aériens de la gendarmerie nationale et à hauteur de 7,1 M€ vers le programme 146 « Équipement des forces » au titre de la contribution à diverses opérations relatives aux systèmes de télécommunication menées par le ministère de la défense (décret de transfert n° 2011-1579 du 17/11/2011) ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Gendarmerie nationale Programme n° 152 ANALYSE DES COÛTS PLR 2011 -->
 
 - le transfert de crédits à hauteur de 0,2 M€ du programme 124 « Conduite et pilotage des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » vers le programme 152 au titre du remboursement des délégués du préfet mis à disposition dans le cadre du plan Espoir Banlieues porté par le programme 124 (décret de transfert n° 2011-1106 du 14/09/2011). Il convient d’indiquer qu’en cours de gestion 2011, le programme « Gendarmerie nationale » a été à l’origine d’un transfert de crédits de 0,4 M€ vers le programme « Politique de la ville et Grand Paris » (décret de transfert n° 2011-639 du 8/06/2011) et a été bénéficiaire d’un transfert de crédits à hauteur de 0,8 M€ en provenance du programme « Administration pénitentiaire » (décret de transfert n° 2011-1075 du 8/09/2011). En accord avec les programmes concernés, ces transferts en cours de gestion n’ont pas fait l’objet de déversements en comptabilité d’analyse des coûts. Le montant du programme « Gendarmerie nationale » en dépenses complètes s’établit à 7 953,2 M€ après prise en compte de l’ensemble des déversements et transferts en gestion au titre de l’exécution 2011. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5169,7 +5022,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 157 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

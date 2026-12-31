@@ -43,7 +43,6 @@ L’importance des associations dans la vie de la société française, mais ég
 À l’issue de ses travaux, la Cour m’a demandé, en application des dispositions de l’article R. 143-11 du même code, d'appeler votre attention sur les observations et recommandations suivantes relatives au régime fiscal du mécénat et à son application par l’administration.
 
 <!-- p. 2 -->
-<!-- entete-page: Cour des comptes – Référé S2020-1998 2./.5 -->
 
 # 1. UN REGIME FISCAL DU MÉCÉNAT FAVORABLE
 
@@ -70,7 +69,6 @@ Comme tous les contribuables, les associations peuvent interroger l’administra
 [^4]: 4 Articles 200-1-b et 238 bis-1-a du CGI. 5 En application de l’article L. 80 alinéa 1 du Livre des procédures fiscales (LPF). 6 Sur le fondement de l’article L. 80. B-1° du LPF. 7 Sur la base des dispositions prévues par l’article L. 80C du LPF.
 
 <!-- p. 3 -->
-<!-- entete-page: Cour des comptes – Référé S2020-1998 3./.5 -->
 
 À la suite des discussions engagées en 1998 entre le mouvement associatif et l’administration fiscale, il a été convenu d’accroître le recours à cette procédure de rescrit. Le nombre de « rescrits mécénat » est en progression : 5 405 « rescrits mécénat » ont ainsi été traités en 2019, contre 4 672 en 2017 ; ils représentent chaque année environ le tiers de l’ensemble des rescrits délivrés par les services fiscaux.
 
@@ -89,7 +87,6 @@ Enfin, cette note sur les associations à contenu idéologique, tout comme les a
 [^8]: 8 L’article 1740 A du CGI dispose que le fait de délivrer sciemment des documents (tels que certificats, reçus, états, factures ou attestations), permettant à un contribuable d'obtenir indûment une déduction du revenu ou du bénéfice imposable, un crédit d'impôt ou une réduction d'impôt entraîne l'application d'une amende égale à 25 % des sommes indument déclarées ou à la réduction d’impôts indûment obtenue.
 
 <!-- p. 4 -->
-<!-- entete-page: Cour des comptes – Référé S2020-1998 4./.5 -->
 
 # 3. UN CONTRÔLE INSUFFISANT DES DONS DÉFISCALISÉS FAITS AUX ASSOCIATIONS
 
@@ -114,7 +111,6 @@ Recommandation n° 3 (DGFiP, DLF) : rétablir l’annexe à la déclaration de r
 [^9]: 9 Cour des comptes, Le soutien public au mécénat d’entreprise, novembre 2018 10 Article L14 A 11 Article 17 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 5 -->
-<!-- entete-page: Cour des comptes – Référé S2020-1998 5./.5 -->
 
 Je vous serais obligé de me faire connaître, dans le délai de deux mois prévu à l’article L. 143-4 du code des juridictions financières, la réponse, sous votre signature, que vous aurez donnée à la présente communication12.
 

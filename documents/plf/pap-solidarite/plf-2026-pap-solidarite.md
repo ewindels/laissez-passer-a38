@@ -131,7 +131,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Solidarité, insertion et égalité des chances
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -152,7 +151,6 @@ Dans ce cadre, plusieurs dispositifs visent à assurer à tous un accès à une 
 Les contractualisations de l’État avec les départements seront poursuivies aussi bien dans le cadre de la stratégie nationale de prévention et de protection de l’enfance que de celui du Pacte des solidarités (également avec les Métropoles).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Sur le champ de la protection de l’enfance, outre la participation de l’État à la mise à l’abri, l’évaluation de minorité et la prise en charge financière des mineurs non accompagnés, plusieurs chantiers prioritaires sont poursuivis pour améliorer l’accompagnement des enfants en danger, comme les professionnels qui les encadrent : le plan de lutte contre les violences faites aux enfants 2023-2027, le plan de lutte contre la prostitution des mineurs, la politique interministérielle des L 1 000 premiers jours M ainsi que les actions de la CIIVISE. La stratégie nationale de prévention et de protection de l’enfance (SNPPE), visant à conforter le dispositif de protection de l’enfance en lien étroit avec les acteurs concernés, en particulier les départements, a bénéficié d’une nouvelle impulsion en 2025 et sera renforcée en 2026. Elle porte pour ambition de favoriser les interventions précoces et à domicile ainsi que l’accueil à dimension familiale. Par ailleurs, la coordination et le suivi de l’ensemble des acteurs et des actions à l’échelle nationale et territoriale relèvent désormais d’un comité interministériel pour l’enfance.
 
@@ -173,7 +171,6 @@ La politique de l’égalité entre les femmes et les hommes s’inscrit dans un
 Le plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027 affirme une nouvelle ambition pour amplifier la lutte contre les violences faites aux femmes, réduire les inégalités de santé, développer l’égalité professionnelle et économique et diffuser la culture de l’égalité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 La prévention et la lutte contre les violences faites aux femmes est une priorité nationale, notamment concrétisée ces dernières années par la loi du 3 août 2018 relative à la lutte contre les violences sexistes et sexuelles, et par les mesures adoptées à la suite du Grenelle contre les violences conjugales et dans le cadre du Plan L Toutes et tous égaux M.
 
@@ -221,7 +218,6 @@ Pour l’indicateur 2.1.3 :
 Au numérateur : nombre de foyers bénéficiaires de la prime d’activité au trimestre T, bonifiée ou non, dont le responsable du dossier est une personne monoparentale, qui étaient allocataires du RSA sans revenu d’activité au trimestre T-1 ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Au dénominateur : nombre de familles monoparentales bénéficiaires du RSA sans revenu d’activité dans la DTR au trimestre T-1.
 
@@ -246,7 +242,6 @@ Pour le sous-indicateur 2.1.3 (Part des familles monoparentales, allocataires du
 Cet objectif vise à apprécier l’adéquation entre les moyens alloués et l’activité des services mandataires à la protection juridique des majeurs. Cette appréciation se fait en mesurant la dispersion des services par rapport à un indicateur de référence du secteur, la valeur du point service. Cet indicateur d’allocation de ressources est fixé en tenant compte de l’évolution de leurs coûts (principalement salariaux) et de leur activité, mesurée en points. Cet objectif vise donc à allouer la ressource publique de la manière la plus équitable possible afin de réduire les disparités de financement entre les services. Les évolutions constatées ainsi que les cibles proposées s’inscrivent pleinement dans une politique volontariste de convergence tarifaire
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p012-t145 pages=12 -->
 - **Titre** : Indicateur 2.1 : Coût moyen des mesures de protection exercées par les services tutélaires (P304)
@@ -280,7 +275,6 @@ La loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi a consacré les e
 Ainsi le travailleur handicapé qui L sort M définitivement de son ESAT pour rejoindre le milieu ordinaire de travail bénéficie obligatoirement, sans nouvelle décision de la Commission des droits et de l’autonomie des personnes handicapées (CDAPH), d’un parcours renforcé en emploi. Le parcours renforcé en emploi permet à la fois de faciliter des évolutions professionnelles et des changements de statut, tout en sécurisant les changements de trajectoires professionnelles (convention d’appui entre l’ESAT et l’employeur, reconnaissance d’un droit à réintégration ou au L retour M en ESAT pendant la durée de validité de la décision de la CDAPH l’orientant en ESAT ou de la convention d’appui). Par ailleurs, depuis le 1er janvier 2023, le travailleur orienté et accueilli en ESAT peut, pendant toute la durée de validité de la décision d’orientation, exercer simultanément et à temps partiel, une activité au sein de l’ESAT et une activité professionnelle en milieu ordinaire de travail. Le calcul de l’AAH a été adapté pour ces situations, afin que les travailleurs en ESAT qui le souhaiteraient puissent et soient encouragés à évoluer vers une activité en milieu ordinaire ou une activité mixte. Le dispositif est ainsi construit de sorte que, pour une même quotité de travail, les ressources globales (rémunération et AAH) de la personne soient plus élevées que celles qu’elle percevrait si elle ne travaillait qu’en ESAT (rémunération versée en ESAT et AAH). La mesure est entrée en vigueur au 1er janvier 2023. La croissance des revenus d’activité des bénéficiaires de l’AAH est le signe, pour les personnes en situation de handicap, soit d’une amélioration de l’insertion professionnelle et du maintien dans l’emploi des titulaires d’un emploi, soit d’un meilleur accès à l’emploi de celles et ceux qui en étaient exclus.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 En l’absence de données agrégées disponibles sur le niveau de revenu des bénéficiaires de l’AAH, les indicateurs retenus portent sur la proportion de bénéficiaires de l’AAH qui perçoivent des revenus d’activité, en distinguant l’activité en milieu ordinaire et l’activité en milieu protégé (établissements et services d’accompagnement par le travail - ESAT).
 
@@ -321,12 +315,10 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activit
 3.1.2 milieu ordinaire : Ce sous-indicateur est sensible à la conjoncture économique. Le Gouvernement a par ailleurs une politique de l’emploi volontariste pour les personnes handicapées, dont font partie les bénéficiaires de l’AAH. Compte tenu de ces mesures, des hypothèses macroéconomiques, et des prévisions d’évolution du nombre de bénéficiaires de l’AAH établies par la CNAF (+1,9 % en 2026 et en 2027), le sous-indicateur de bénéficiaires de l’AAH percevant une rémunération d’activité en milieu ordinaire est revu légèrement à la hausse pour atteindre 13,4 % en 2026, 13,6 % en 2027 et 13,8 % en 2028.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 3.1.3 total  : Il s’agit de l’addition des deux indicateurs précédents.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -376,7 +368,6 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activit
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -430,7 +421,6 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activit
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -458,7 +448,6 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activit
 # PROGRAMME 304 : Inclusion sociale et protection des personnes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -485,7 +474,6 @@ Le programme porte pour 10,8 Md€ les crédits dédiés à la prime d’activit
 Le contexte inflationniste des dernières années a particulièrement touché les produits alimentaires. Les prix à la consommation se maintiennent à des valeurs élevées et peuvent mettre les ménages les plus modestes en difficulté compte tenu de la part des dépenses d’alimentation dans leur budget. Le Gouvernement poursuit en 2026 son engagement en matière de lutte contre la précarité alimentaire et d’accès de tous à une alimentation équilibrée grâce au déploiement du Programme Mieux Manger Pour Tous et à la mobilisation de crédits en complément des financements européens de l’aide alimentaire issus du Fonds social européen (FSE+) volet L soutien européen à l’aide alimentaire M. L’Europe finance à hauteur de 90 % les marchés centralisés d’achat de denrées passés chaque année par l’établissement FranceAgrimer (FAM) pour alimenter les réseaux associatifs (total de 647 M€ sur 2022-2027, réhaussé à 727 M€ en optimisant la programmation d’achats de denrées, dont 582 M€ de crédits FSE+). Le comité national de coordination de la lutte contre la précarité alimentaire (Cocolupa) œuvre pour renforcer la coordination des acteurs publics et privés impliqués dans la lutte contre la précarité alimentaire, à toutes les échelles territoriales, pour assurer la réponse la plus adaptée, cohérente, rapide aux besoins. Le Cocolupa s’est doté à l’été 2024 d’un deuxième programme de travail organisé autour de 4 nouveaux groupes de travail consacrés aux sujets suivants :
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 - Les L coopérations et mutualisations entre les acteurs M pour mener un état des lieux des formes de coopération dans la lutte contre la précarité alimentaire en capitalisant sur les expériences acquises et les facteurs de réussite ;
 
@@ -512,7 +500,6 @@ La politique de prévention et de protection de l’enfance vise à garantir la 
 - Stratégie nationale de prévention et de protection de l’enfance (SNPPE) visant à conforter le dispositif de protection de l’enfance en lien étroit avec les acteurs concernés et plus particulièrement les départements, dans un souci de renforcement de la gouvernance territoriale. Il s’agit d’apporter aux enfants la protection qui leur est due et leur offrir un parcours de vie serein. Son volet opérationnel prend plus particulièrement appui sur la contractualisation dont une nouvelle impulsion a été engagée en 2025 et sera renforcée en 2026 ; elle porte pour ambition de renforcer les interventions précoces et à domicile ainsi que l’accueil à dimension familiale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 - Plan de lutte contre les violences faites aux enfants 2023-2027, qui prévoit le financement d’actions pour le renforcement des données sur les maltraitances subies dans l’enfance, l’amélioration de la connaissance du phénomène d’emprise sectaire au regard de l’environnement numérique, l’élaboration d’outils de prévention, de repérage et d’alerte sur les maltraitances dans les établissements sociaux et médico-sociaux prenant en charge des mineurs ;
 
@@ -555,7 +542,6 @@ La politique de prévention et de protection de l’enfance vise à garantir la 
 ##### INDICATEUR 4.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -578,7 +564,6 @@ Depuis le 1er avril 2019, l’État a mis en place une aide financière pour les
 Les collectivités qui étaient déjà inscrites peuvent prolonger leur engagement jusqu’au 31.12.2027 et demander, jusqu’à cette échéance, le bénéfice du L Bonus EGAlim M. L’indicateur mesure le nombre d’élèves bénéficiaires de repas servis en cantines scolaires à 1 € ou moins, pour lesquels l’État verse une aide financière
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -628,7 +613,6 @@ La cible 2025 est revue à la baisse et la cible des années suivantes ne dépas
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Précisions méthodologiques
 
@@ -675,7 +659,6 @@ Pour le sous-indicateur 2.1.3 (Part des familles monoparentales, allocataires du
 Le sous-indicateur 2.1.4 (Taux de maintien dans l’emploi des travailleurs bénéficiaires de la prime d’activité) vise à mesurer le maintien dans l’emploi : plus l’indicateur est élevé, plus la prime joue un rôle dans le maintien dans l’emploi. L’augmentation de la cible de cet indicateur est toutefois modérée, du fait de la réduction de l’abattement sur les revenus d’activité mise en œuvre en 2025 et poursuivie en 2026, ainsi que la diffusion sur l’échelle des salaires des revalorisations du SMIC. À horizon 2027, il est proposé une légère augmentation de ce sous-indicateur.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -726,7 +709,6 @@ Le sous-indicateur 2.2.1 correspond à la part des foyers bénéficiaires dont a
 Le sous-indicateur 2.2.2, inférieur au premier par construction nous renseigne sur la part des foyers bénéficiaires dont deux des membres adultes perçoivent une bonification. Au regard des premières années de mise en œuvre de la prestation, les objectifs fixés pour chaque sous-indicateur se veulent ambitieux sans être irréalistes. Pour le premier, il est fixé à 92,7 % en 2026. La prime d’activité étant versée dès le premier euro d’activité, une part non négligeable de bénéficiaires pourrait n’avoir travaillé que quelques heures au cours du trimestre de référence et ne pas prétendre à la bonification individuelle. La cible était fixée à 40,0 % pour les conjoints de personnes déjà bénéficiaires de la bonification pour 2024 : cet indicateur traduisait l’objectif d’accroissement de la bi-activité qui augmente les chances de sortir du dispositif pour dépassement de ressources. La reprise économique observée en 2022 et début 2023 expliquait la prévision à la hausse de cette cible. Néanmoins, compte-tenu de la situation atone de l’économie française fin 2023, cet indicateur n’a pas autant progressé qu’espéré. La reprise économique attendue en 2024 a été plus faible que prévue, ce qui n’a pas permis une progression des indicateurs. Les sous-indicateurs sont donc revus à la baisse tout en conservant une progression de ceux-ci à horizon 2027 et un maintien en 2028.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 Le sous-indicateur 2.2.3 (Part des femmes bénéficiaires de la prime d’activité qui ouvre droit à une bonification), se veut également ambitieux puisqu’il cible 78,5 % de femmes bénéficiaires de la prime d’activité ouvrant droit à une bonification en 2025. Cet objectif s’inscrit en effet dans le cadre plus large des politiques menées en faveur de l’égalité professionnelle entre les femmes et les hommes et s’inscrit dans la volonté politique de favoriser le maintien dans l’emploi des femmes.
 
@@ -765,7 +747,6 @@ Source des données  : fichiers de la Caisse nationale d’allocations familiale
 Il s’agit de développer le dispositif national d’alerte sur les situations de danger ou de risque de danger auxquelles peuvent être exposés les enfants. Ce dispositif, mis en œuvre par le biais du Service national téléphonique de l’enfance en danger (SNATED), vise également à conseiller et orienter les professionnels et toute personne confrontée à de telles situations.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -803,7 +784,6 @@ Un plan d’action du SNATED 2025-2026 vise à diminuer ce nombre d’invitation
 Toute information préoccupante relative à un mineur en danger ou en risque de l’être reçue par le 119 est transmise aux conseils départementaux ; La cellule de Recueil des informations préoccupantes (CRIP) évalue et analyse ces situations pour déclencher des mesures de protection et, selon la gravité, transmettre un signalement auprès du Procureur de la République. L’évolution de cet indicateur dépend de plusieurs leviers : la notoriété du 119 auprès du grand public, la capacité à repérer les situations préoccupantes, et le fait d’oser appeler, même en cas de doute.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 #### OBJECTIF mission
 
@@ -839,7 +819,6 @@ La valeur du point service (ou coût unitaire du point) a augmenté depuis 2022 
 Reste toutefois poursuivi l’objectif de réduction des écarts de dotation entre les services mandataires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -900,10 +879,8 @@ Reste toutefois poursuivi l’objectif de réduction des écarts de dotation ent
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t236 pages=32 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -958,10 +935,8 @@ Reste toutefois poursuivi l’objectif de réduction des écarts de dotation ent
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -999,7 +974,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t503 pages=35-36 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1016,10 +990,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ## Justification au premier euro
 
@@ -1062,14 +1034,12 @@ Deux transferts sont inscrits en PLF 2026 :
 - Un transfert de 160 000 € depuis le programme 204 de la mission L Santé M correspondant au financement de la fédération représentative des appartements de coordination thérapeutique (ACT), la Fédération
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 Santé et Habitat, en cohérence avec le transfert du pilotage des ACT de la Direction générale de la santé vers la DGCS.
 
 - Un transfert de 56 000 € depuis le programme 177 correspondant au financement d’Emmaüs France au titre de ses activités d’organisme d’accueil communautaire et d’activités solidaires (OACAS), en cohérence avec les missions de pilotage de la DGCS des organismes ayant le statut d’OACAS
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -1099,7 +1069,6 @@ Santé et Habitat, en cohérence avec le transfert du pilotage des ACT de la Dir
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1136,7 +1105,6 @@ Généralisé en mars 2025, le pré-remplissage des revenus d’activité salari
 - la dérogation à la revalorisation automatique du montant forfaitaire de la prime d’activité en 2026 ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 - la suppression de la prise en compte de l’allocation adulte handicapé (AAH) en tant que revenu professionnel dans le calcul de la prime d’activité afin de garantir la hausse des revenus disponibles des bénéficiaires de l’allocation adultes handicapés avec l’augmentation de la quotité de travail.
 
@@ -1163,7 +1131,6 @@ La compétence relative à l’attribution et au financement du RSA a été déf
 En métropole, les départements de la Seine-Saint-Denis et des Pyrénées-Orientales se sont portés volontaires pour participer à une expérimentation de recentralisation du RSA dès 2022, rejoints le 1er janvier 2023 par le département de l’Ariège.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits inscrits en PLF 2026 pour le RSA recentralisé augmentent de +27,8 M€ par rapport à la LFI 2025, pour tenir compte des sous-jacents suivants :
 
@@ -1201,7 +1168,6 @@ Les crédits inscrits en PLF 2026 sur l’action 13 s’élèvent à 24,9 M€ e
 Plusieurs rapports et études ont démontré l’importance de la mise à disposition gratuite de produits d’hygiène intime auprès des jeunes filles et des femmes menstruées ainsi que d’actions de formations et de sensibilisation à l’importance de l’hygiène intime. C’est pourquoi la lutte contre la précarité menstruelle a été inscrite dans l’axe 3 du Pacte des solidarités avec la mise en œuvre d’un plan d’action L femmes précaires M, en complémentarité des actions financées dans le cadre du PLFSS et des autres programmes de l’État.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ##### 3. Les points conseil budget (PCB) et l’expérimentation 8 aide-budget 9 (10,5 M€)
 
@@ -1237,7 +1203,6 @@ La lutte contre la précarité alimentaire menée par l’État a pour objectif 
 Outre les crédits inscrits sur l’action 14 du programme 304, le financement de l’aide alimentaire bénéficie de l’apport des crédits européens. Le Fonds social européen + (FSE+), depuis 2022 (précédemment FEAD), cofinance les marchés d’achat de denrées passés par FranceAgriMer (total de 727 M€ sur 2022-2027, dont 582 M€ de crédits FSE+ et 145 M€ de crédits correspondants à la quote-part de cofinancement national obligatoire portée par le P304 sur la période).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 Les travaux conduits dans le cadre du Comité national de coordination de lutte contre la précarité alimentaire (COCOLUPA) visent à mobiliser la totalité des acteurs impliqués dans la lutte contre la précarité alimentaire autour de la réalisation d’actions concrètes identifiées collectivement, à mener en tout point du territoire dans un objectif de transformation de la lutte contre la précarité alimentaire.
 
@@ -1274,7 +1239,6 @@ c. La subvention pour charges de service public (SCSP) versée FAM (3,52 M€)
 Le versement d’une SCSP est prévu à l’article 10 de la convention cadre relative à l’organisme intermédiaire gestionnaire de crédits du FSE+ L Soutien européen à l’aide alimentaire (SEAA) M - Programmation 2021-2027 signée entre la DGCS et FAM. La SCSP doit permettre de couvrir toutes les dépenses de personnel et de fonctionnement engagées par FAM pour la bonne mise en place des missions confiées en matière de gestion des crédits européens précités.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ##### 2. Les dépenses d’aide alimentaire nationale (133,56 M€)
 
@@ -1303,7 +1267,6 @@ Ces crédits augmentent de +10 M€ en PLF 2026 par rapport à la LFI 2025. Ils 
 Elles sont gérées par les associations d’aide alimentaire et permettant aux personnes concernées d’acheter à des tarifs très avantageux les denrées et produits de première nécessité dont elles ont besoin. Ce dispositif promeut un modèle d’alimentation des personnes en situation de précarité favorisant un accueil de qualité, un accompagnement et des produits diversifiés. Les épiceries sociales sont exclues d’office du dispositif d’approvisionnement par les denrées financées par les crédits européens, du fait de l’obligation imposée par l’Union européenne de gratuité des denrées. Depuis 2014, les associations nationales têtes de réseau des épiceries sociales et solidaires perçoivent un financement provenant de l’action 14 intitulé L crédits nationaux aux épiceries sociales M (CNES) leur permettant d’acheter des denrées alimentaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,1 %)
 
@@ -1340,7 +1303,6 @@ Les crédits inscrits au PLF 2026 sur l’action 15 s’élèvent à 7,5 M€ en
 - Les frais de gestion de l’ASP au titre de la gestion du dispositif.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 - la gestion du certificat d’aptitude aux fonctions de directeur d’établissement ou de service d’intervention sociale (CAFDES) par l’École des hautes études en santé publique (EHESP) ;
 
@@ -1377,7 +1339,6 @@ Les mesures de PJM sont mises en place dans l’intérêt de la personne et sont
 Ces mesures de PJM sont financées par prélèvement sur les revenus des majeurs protégés selon les modalités fixées par le décret n° 2018-767 du 31 août 2018 et le décret n° 2020-1684 du 23 décembre 2020. A titre subsidiaire, lorsque la participation financière de la personne protégée est inférieure au coût de sa mesure, le solde est couvert par financement public. Ce financement public se répartit entre l’État pour 99,7 % et les départements pour 0,3 %.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits inscrits au PLF 2026 sur l’action 16 s’élèvent à 911,2 M€.
 
@@ -1422,7 +1383,6 @@ Les crédits inscrits en PLF 2026 à ce titre sont stables par rapport à la LFI
 Le financement est stable.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 #### ACTION (3,2 %)
 
@@ -1463,7 +1423,6 @@ Elles recouvrent diverses problématiques et populations : le soutien à la pare
 La DGCS assure depuis mi-2024 la coordination interministérielle du programme des 1000 premiers jours de l’enfant, qui regroupe des interventions des domaines sanitaire, social et éducatif, durant cette période clé du développement qui va du 4e mois de grossesse aux 2 ans de l’enfant. De 2021 à 2024 cette politique a permis de renforcer les interventions en périnatalité (entretien prénatal précoce, expérimentation de l’entretien postnatal précoce, interventions à domicile des services de PMI, expérimentation et déploiement du dispositif des sage-femmes référentes, repérage et accompagnement de la dépression post-partum), de renforcer des équipes mobiles de pédopsychiatrie, de développer des ressources fiables à destination des parents (site Internet, application mobile, livret), de réformer le congé paternité, de déployer le programme des 1000 premiers jours dans les territoires (400 projets locaux financés et mise en place des L maisons des 1000 premiers jours M en outre-mer). La nouvelle feuille de route ministérielle pour 2025–2027 s’articule autour de six axes :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 - Accompagner le parcours des futurs et nouveaux parents (renforcement de la place des seconds parents aux étapes du parcours, sensibilisation des parents aux enjeux de santé environnementale et promotion de l’allaitement, soutien d’actions favorisant l’éveil culturel de l’enfant et la parentalité) ;
 
@@ -1494,7 +1453,6 @@ Parallèlement, l’association Koutcha a été retenue dans le cadre d’un 3e 
 Les crédits inscrits en PLF 2026 à ce titre sont stables par rapport à la LFI 2025.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 d. Les frais de justice (0,1 M€)
 
@@ -1523,7 +1481,6 @@ L’accompagnement de refonte de l’accueil en pouponnière à caractère socia
 Face à un encadrement ancien datant de 1974, critiqué et obsolète, une actualisation des conditions d’accueil notamment en termes de taux d’encadrement, et des missions des pouponnières a été engagée en 2025. Elle prévoit entre autres une limitation de la capacité d’accueil à 30 places et de la durée d’accueil, une révision des taux d’encadrement par les auxiliaires de puériculture et les éducateurs de jeunes enfants ainsi que l’inscription des missions socio-éducatives de ces structures au profit des mineurs accueillis et de leur famille. Elle induit une compensation des charges résultant pour les départements dans la mise en œuvre de ce nouveau cadre réglementaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits destinés à cet accompagnement n’étaient pas inscrits en LFI 2025.
 
@@ -1554,7 +1511,6 @@ Les personnes se présentant comme mineurs non accompagnés (MNA) font l’objet
 Elles doivent se présenter auprès des services des conseils départementaux afin que leur minorité et leur isolement sur le territoire puissent être évalués selon les modalités définies à l’article L.221-2-4 du code de l’action sociale et des familles issu de la loi du 7 février 2022 relative à la protection des enfants. En application de l’article susmentionné, le conseil départemental organise, sauf minorité manifeste, en lien avec le préfet, la présentation de la personne en préfecture en vue de son enrôlement dans le traitement automatisé L Appui à l’évaluation de la minorité M (AEM) et informe ce dernier mensuellement du sens et de la date de ses décisions.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 En vertu des dispositions de l’arrêté du 1er janvier 20241, l’État apporte une contribution forfaitaire à hauteur de :
 
@@ -1591,7 +1547,6 @@ relatif à la participation forfaitaire de l’État à la phase de mise à l’
 [^1]: 1 Arrêté du 1er janvier 2024 modifiant l’arrêté du 28 juin 2019 pris en application de l’article R. 221-12 du code de l’action sociale et des familles et
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 Il s’agit d’une enveloppe destinée à cofinancer des projets associatifs dans les domaines précités. Il est à noter la mise en œuvre d’une nouvelle stratégie nationale du soutien à la parentalité sous l’égide du Haut-Commissariat à l’Enfance nécessite un renforcement des crédits affectés à cet objectif ; il s’agira de soutenir des actions innovantes au plan national contribuant aux priorités définies, notamment sur le soutien aux familles monoparentales, le développement d’une offre de services pour les parents d’adolescents, en complémentarité des interventions financées par la branche famille.
 
@@ -1618,7 +1573,6 @@ En PLF 2026, l’enveloppe de 0,7 M€ inscrite en LFI 2025 est reconduite. Elle
 Total 1 508 461 1 508 461 0 0
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 L’aide à la vie familiale et sociale (AVFS) a succédé à l’aide à la réinsertion familiale et sociale (ARFS). Cette aide financière est destinée à accompagner le rapprochement familial des travailleurs migrants âgés et, plus spécifiquement, de la population des L Chibanis M, qui partagent leur vie entre leur pays d’origine et des foyers de travailleurs migrants ou résidences sociales en France. Elle répond au besoin de sécuriser leurs droits sociaux lorsqu’ils effectuent des séjours de longue durée dans leur pays d’origine (plus de 6 mois par an). Depuis sa création, cette aide a connu plusieurs évolutions afin de mieux l’adapter à la situation des personnes concernées et ainsi favoriser l’accès des bénéficiaires ; le dispositif a été profondément remanié par l’article 269 de la loi de finances initiale pour 2020 :
 
@@ -1653,7 +1607,6 @@ La stratégie nationale de prévention et de lutte contre la pauvreté a été c
 Total 37 088 064 37 088 064 0 0
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les crédits de l’action 21 sont destinés au financement de :
 
@@ -1690,7 +1643,6 @@ Les crédits inscrits au PLF 2026 sur l’action 21 s’élèvent à 37,1 M€. 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 #### ACTION (2,0 %)
 
@@ -1738,7 +1690,6 @@ En 2026, l’action 23 du P304 financera notamment les mesures suivantes :
 - Un plan d’action adapté aux spécificités Outre-Mer (5 M€) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 A ces mesures, s’ajoutent deux autres qui s’imputeront sur deux autres actions du P304 :
 
@@ -1767,7 +1718,6 @@ Le programme 304 porte, pour 2026, une part significative des mesures du Pacte d
 Dans le cadre des contrats locaux des solidarités, les conseils départementaux et les métropoles sont soutenues pour des actions visant à lutte contre la grande exclusion grâce à l’accès aux droits.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1805,7 +1755,6 @@ Dans le cadre des contrats locaux des solidarités, les conseils départementaux
 # PROGRAMME 157 : Handicap et dépendance
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1830,7 +1779,6 @@ Entre 2017 et 2022, en sus des revalorisations légales annuelles, plusieurs rev
 L’article 10 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat est venu modifier en profondeur les modalités de calcul de l’AAH en prévoyant sa L déconjugalisation M, mesure qui est entrée en vigueur le 1er octobre 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 Depuis le 1er janvier 2023, les bénéficiaires de l’AAH peuvent travailler simultanément et à temps partiel en établissements ou services d’aide par le travail (ESAT) et en milieu ordinaire de travail. Le calcul de l’AAH a été adapté pour ces situations, afin que les travailleurs en ESAT qui le souhaitent soient encouragés à évoluer vers une activité en milieu ordinaire ou une activité mixte. L’article 254 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 permet aux travailleurs en situation de handicap de continuer à percevoir l’AAH-1 s’ils décident de poursuivre leur activité professionnelle après leur âge légal de départ à la retraite, sous réserve du respect des critères d’éligibilité en vigueur. La mesure est entrée en vigueur le 1er décembre 2024. L’article 255 de la loi de finances pour 2024 vise à éviter que les bénéficiaires de l’AAH perdent en ressources globales du fait de la revalorisation des petites pensions, en maintenant le versement des compléments de l’AAH pour les personnes qui perdent le bénéfice de leur AAH du fait de cette revalorisation. Le décret qui précise les conditions dans lesquelles ces compléments sont maintenus a été publié le 1er août 2025. Il était prévu pour 2025 une mesure d’harmonisation de la temporalité de la base ressources prise en compte pour le calcul de l’AAH des personnes qui travaillent en ESAT. Cette mesure n’est toutefois pas encore entrée en vigueur, notamment compte tenu des délais nécessaires aux développements informatiques. Sa mise en œuvre est prévue à l’été 2026.
 
@@ -1855,7 +1803,6 @@ Cette aide bénéficie à quelque 120 000 personnes accueillies en ESAT. Les cr�
 La politique mise en place par l’État entend protéger les personnes vulnérables en raison de leur âge ou de leur handicap en facilitant le signalement et le traitement des faits de maltraitance, et en renforçant les contrôles opérés au sein des établissements sociaux ou médico-sociaux. Elle vise également à prévenir et à repérer les risques de maltraitance en accompagnant les institutions et les professionnels dans la mise en œuvre d’une politique active de bientraitance.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 Afin d’offrir un dispositif d’écoute téléphonique adapté aux victimes (personnes âgées et adultes handicapés) et aux témoins de faits de maltraitance, le programme 157 finance une plateforme nationale téléphonique mise en place à l’issue d’une procédure de marché public (actuellement en cours) ainsi que la création d’un nouveau numéro de téléphone national. Cette plateforme succédera en 2026 au service téléphonique national actuellement géré par la Fédération 3977 contre les maltraitances. Ce service, qui fonctionnera 7j/7, sera gratuit et non-traçable sur les factures téléphoniques. Il sera doté d’un dispositif d’accès spécifique aux personnes sourdes et malentendantes.
 
@@ -1890,14 +1837,12 @@ Enfin, il contribue au soutien du portail national de l’édition adaptée, qui
 ##### INDICATEUR 2.1 : Qualité de l'accueil, de la formation et de l'accompagnement en ESAT
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ##### OBJECTIF 3 : Accompagner le retour vers l'emploi pour développer la part du revenu du travail dans les ressources des allocataires de l'allocation aux adultes handicapés (AAH)
 
 ##### INDICATEUR 3.1 : Part des allocataires de l'AAH percevant une rémunération d'activité
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1930,7 +1875,6 @@ La MCIC vise à renforcer la qualité du service, la maîtrise des risques et l�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 Précisions méthodologiques
 
@@ -1983,7 +1927,6 @@ Sous-indicateur 1.2.2
 Source des données : enquête annuelle de la CNSA auprès des MDPH.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul : application de la formule de l’écart type.
 
@@ -2022,7 +1965,6 @@ L’insertion professionnelle des personnes en situation de handicap est un él�
 - La mobilisation et la modernisation des structures de travail en milieu protégé pour diversifier les parcours professionnels et favoriser les sorties vers le milieu ordinaire et offrir ainsi une souplesse d’insertion liée à un accompagnement adapté ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 - Le service public de l’emploi soutient l’insertion par des dispositifs dédiés, mesurables notamment par la part des travailleurs handicapés dans les politiques d’emploi et de formation ;
 
@@ -2071,7 +2013,6 @@ Sous-indicateur 2.1.3
 Source : extranet ESAT de l’Agence de services et de paiement
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul : nombre de travailleurs handicapés en double activité (en ESAT et en milieu ordinaire de travail) / nombre total de travailleurs handicapés présents dans l’ESAT au 31/12 de l’année considérée.
 
@@ -2106,7 +2047,6 @@ La loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi a consacré les e
 Ainsi le travailleur handicapé qui L sort M définitivement de son ESAT pour rejoindre le milieu ordinaire de travail bénéficie obligatoirement, sans nouvelle décision de la Commission des droits et de l’autonomie des personnes handicapées (CDAPH), d’un parcours renforcé en emploi. Le parcours renforcé en emploi permet à la fois de faciliter des évolutions professionnelles et des changements de statut, tout en sécurisant les changements de trajectoires professionnelles (convention d’appui entre l’ESAT et l’employeur, reconnaissance d’un droit à réintégration ou au L retour M en ESAT pendant la durée de validité de la décision de la CDAPH l’orientant en ESAT ou de la convention d’appui). Par ailleurs, depuis le 1er janvier 2023, le travailleur orienté et accueilli en ESAT peut, pendant toute la durée de validité de la décision d’orientation, exercer simultanément et à temps partiel, une activité au sein de l’ESAT et une activité professionnelle en milieu ordinaire de travail. Le calcul de l’AAH a été adapté pour ces situations, afin que les travailleurs en ESAT qui le souhaiteraient puissent et soient encouragés à évoluer vers une activité en milieu ordinaire ou une activité mixte. Le dispositif est ainsi construit de sorte que, pour une même quotité de travail, les ressources globales (rémunération et AAH) de la personne soient plus élevées que celles qu’elle percevrait si elle ne travaillait qu’en ESAT (rémunération versée en ESAT et AAH). La mesure est entrée en vigueur au 1er janvier 2023. La croissance des revenus d’activité des bénéficiaires de l’AAH est le signe, pour les personnes en situation de handicap, soit d’une amélioration de l’insertion professionnelle et du maintien dans l’emploi des titulaires d’un emploi, soit d’un meilleur accès à l’emploi de celles et ceux qui en étaient exclus.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 En l’absence de données agrégées disponibles sur le niveau de revenu des bénéficiaires de l’AAH, les indicateurs retenus portent sur la proportion de bénéficiaires de l’AAH qui perçoivent des revenus d’activité, en distinguant l’activité en milieu ordinaire et l’activité en milieu protégé (établissements et services d’accompagnement par le travail - ESAT).
 
@@ -2147,12 +2087,10 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activit
 3.1.1 milieu protégé  : Dans un contexte de moratoire sur les créations de nouvelles places en ESAT depuis 2013, cet indicateur peut évoluer à la baisse du fait de l’augmentation du nombre global de bénéficiaires de l’AAH, et à la hausse si la part de travailleurs en ESAT bénéficiaires de l’AAH augmente, certains travailleurs en ESAT pouvant ne pas en bénéficier du fait de ressources trop importantes (ressources personnelles ou de leurs conjoints jusqu’en octobre 2023, ressources personnelles depuis l’entrée en vigueur de la déconjugalisation de l’AAH en octobre 2023). La déconjugalisation de l’AAH devrait avoir pour effet d’augmenter la part des travailleurs en ESAT bénéficiaires de l’AAH, les ressources du conjoint n’étant plus prises en compte. Toutefois, l’augmentation du nombre de bénéficiaires de l’AAH prévue en 2026 et 2027 (+1,9 % par an) devrait être proportionnellement supérieure à la hausse du nombre de nouveaux bénéficiaires de l’AAH travailleurs en ESAT, ce qui conduit à prévoir des valeurs cibles en baisse.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 3.1.2 milieu ordinaire : Ce sous-indicateur est sensible à la conjoncture économique. Le Gouvernement a par ailleurs une politique de l’emploi volontariste pour les personnes handicapées, dont font partie les bénéficiaires de l’AAH. Compte tenu de ces mesures, des hypothèses macroéconomiques, et des prévisions d’évolution du nombre de bénéficiaires de l’AAH établies par la CNAF (+1,9 % en 2026 et en 2027), le sous-indicateur de bénéficiaires de l’AAH percevant une rémunération d’activité en milieu ordinaire est revu légèrement à la hausse pour atteindre 13,4 % en 2026, 13,6 % en 2027 et 13,8 % en 2028. 3.1.3 total  : Il s’agit de l’addition des deux indicateurs précédents.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2185,7 +2123,6 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activit
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t236 pages=74 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2226,7 +2163,6 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activit
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2270,10 +2206,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t151 pages=77 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -2303,7 +2237,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t289 pages=78 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -2318,7 +2251,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ## Justification au premier euro
 
@@ -2347,7 +2279,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2383,7 +2314,6 @@ Totaux 16 265 317 136 1 069 976 75 576 0
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ### Justification par action
 
@@ -2421,7 +2351,6 @@ Les conditions administratives vérifiées par les organismes payeurs pour la li
 Les dépenses d’AAH comprennent le financement de l’allocation dans son ensemble ainsi que de ses compléments : la majoration pour la vie autonome (MVA) et le complément de ressources (CR). Ces compléments sont exclusifs l’un de l’autre et sont attribués sur la base de conditions proches mais qui ne se recouvrent pas totalement, et qui ont notamment trait au logement, à la perception de l’AAH à taux plein ou en complément de certaines prestations, et au taux d’incapacité (80 % au minimum).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis le 1er décembre 2019, le complément de ressources a été supprimé pour les nouveaux bénéficiaires au profit de la majoration pour la vie autonome. Les anciens bénéficiaires du complément continuent d’en disposer pendant une durée de dix ans à compter de cette date, y compris à l’occasion d’une demande de renouvellement du droit à l’AAH.
 
@@ -2440,7 +2369,6 @@ L’article 255 de la loi de finances pour 2024 vise à éviter que les bénéfi
 - Harmonisation de la temporalité de la base ressources Il était prévu pour 2025 une mesure d’harmonisation de la temporalité de la base ressources prise en compte pour le calcul de l’AAH des personnes qui travaillent en ESAT. Il s’agit, d’aligner les modalités de calcul de l’AAH des travailleurs en ESAT sur celles des travailleurs en milieu ordinaire, en prenant en compte les ressources du dernier trimestre plutôt que les ressources de l’avant-dernière année précédant la période de paiement. Cette mesure d’harmonisation de la base ressources des travailleurs en ESAT permet de simplifier le mode de calcul de l’AAH dans son ensemble. Les transitions du milieu protégé vers le milieu ordinaire ou vers l’activité simultanée en ESAT et en milieu ordinaire (activité simultanée possible depuis le 1er janvier 2023) pourraient s’en trouver facilitées. Enfin, cette mesure permet surtout de tenir compte, pour le calcul du montant de l’AAH, de ressources plus représentatives de la situation financière de la personne (contemporanéisation). La mise en œuvre de cette mesure ne devrait toutefois intervenir qu’à l’été 2026 compte tenu des délais nécessaires aux développements informatiques.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 c- Évolution des crédits et de la dépense Les crédits destinés au financement de l’AAH (14,7 Md€ en PLF 2026) ont augmenté de +62 % depuis la loi de finances pour 2017 (+5,6 Md€). La dynamique de la dépense pour cette prestation s’explique principalement par :
 
@@ -2473,7 +2401,6 @@ Ces crédits portent le financement par l’État de l’aide au poste, à haute
 a- La garantie de rémunération des travailleurs handicapés en ESAT La rémunération garantie varie en fonction de la quotité de travail. Elle est comprise entre 55,7 % et 110,7 % du SMIC et est d’autant plus importante que le niveau de participation financière de la structure est élevé afin d’inciter le secteur à contribuer plus fortement au financement de la rémunération des travailleurs en ESAT. Le montant de l’aide au poste qui s’élève à 50,7 % du SMIC lorsque la part de la rémunération financée par l’ESAT est comprise entre 5 % (le minimum légal) et 20 % du SMIC, est réduit de 0,5 point pour chaque hausse de 1 point de la part de rémunération financée par l’ESAT, lorsque cette part dépasse le seuil de 20 % du SMIC.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 b- L’aide au poste versée aux ESAT
 
@@ -2492,7 +2419,6 @@ L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la diffé
 - Par ailleurs, la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat incite les ESAT à renforcer leur politique d’intéressement à leurs excédents d’exploitation de l’ESAT, en versant à leurs travailleurs la prime de partage de la valeur (PPV). La PPV des travailleurs d’ESAT est exonérée de toutes charges sociales et fiscales dans la limite de 6 000 € par bénéficiaire et par année civile pour les ESAT qui la mettent en œuvre. La question de l’incitation, notamment financière, à des sorties complètes du milieu protégé implique de poursuivre les travaux, évoqués lors des concertations préparatoires au plan ESAT, portant sur les déterminants des différents revenus des travailleurs handicapés d’ESAT.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 Sur un plan plus général, la Conférence nationale du handicap d’avril 2023 a acté la nécessité de maintenir le statut protecteur dont bénéficie le travailleur d’ESAT, dont l’admission en ESAT ne peut être interrompue que par la seule CDAPH, notamment en ne renouvelant pas l’orientation en milieu protégé, si le travailleur handicapé n’en remplit plus les conditions.
 
@@ -2522,7 +2448,6 @@ Ce projet aura un coût 2026 de 1,2 M€. La refonte du SI ESAT devrait être op
 En PLF 2026, 24,0 M€ en AE et 26,6 M€ en CP sont inscrits sur l’action 13. Il est à noter qu’une mesure de transfert du pilotage du dispositif de l’emploi accompagné (-38,7 M€) des personnes en situation de handicap vers le programme 102 8 Accès et retour à l’emploi 9 piloté par la Délégation générale à l’emploi et à la formation (DGEFP) au sein de la mission L Travail, emploi et administration des ministères sociaux M est inscrite en PLF 2026.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les crédits inscrits sur l’action 13 concourent au financement de diverses dépenses :
 
@@ -2543,7 +2468,6 @@ Le centre national d’information sur la surdité (CNIS) a ouvert fin 2013. Dot
 Les CREAI, institués en 1964 pour jouer un rôle d’appui à l’État et à tous les acteurs impliqués dans la prise en charge et l’accompagnement de l’enfance inadaptée, ont vu leurs missions et leurs activités évoluer pour devenir progressivement des organismes-ressources au niveau régional en matière d’observation et d’analyse des besoins des personnes en situation de perte d’autonomie ou d’exclusion, ainsi qu’en matière de réponses à apporter à ces situations. Cette activité bénéficie à l’État (ARS, DREETS, administration centrale et ses agences), aux collectivités territoriales, aux établissements sociaux et médico-sociaux et aux associations. Les CREAI interviennent aujourd’hui dans chacune des régions, dans le domaine du handicap, qui reste le cœur de leurs activités, mais aussi dans le champ de l’accompagnement des personnes âgées, de la protection de l’enfance et des majeurs de l’exclusion. Ils exercent des fonctions de conseil et d’appui aux acteurs, d’observation, d’étude, d’évaluation et de formation. La loi n° 2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement par son article 78 modifiant l’article L.312-4 du CASF reconnaît le rôle et la contribution des CREAI à l’élaboration et à la mise en œuvre des politiques sociales, en indiquant qu’ils L contribuent, en réponse à la demande des autorités compétentes pour l’élaboration des schémas d’organisation sociale et médico-sociale, à l’analyse des besoins et de l’offre, ainsi qu’à toute action liée à la mise en œuvre des schémas M.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 La dotation de soutien au fonctionnement des CREAI s’élèvera à 700 000 € en 2026, soit une enveloppe identique à 2025.
 
@@ -2572,7 +2496,6 @@ Les grands axes de développement de la politique de bientraitance envers les pe
 Ce financement est délégué aux DDETS-PP qui subventionnent le réseau territorial de la Fédération 3977 composé de centres départementaux et interdépartementaux d’écoute et d’accompagnement de proximité : 49 centres gérés par des associations ALMA et autres adhérentes à la Fédérations dont les missions sont amenées à évoluer Ces différents volets s’inscrivent dans le cadre de la stratégie de prévention et de lutte contre les maltraitances.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 6. Les frais de justice (1,7 M€)
 
@@ -2599,7 +2522,6 @@ En 2026, cette enveloppe permettra principalement de soutenir l’action d’ass
 # PROGRAMME 137 : Égalité entre les femmes et les hommes
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2620,7 +2542,6 @@ La prévention et la lutte contre les violences faites aux femmes est une priori
 En 2026, le P137 apportera un soutien aux associations dans le cadre du L Ségur pour tous M. Expérimenté déjà dans cinq départements et élargi à sept nouveaux territoires à partir de septembre 2025, le 8 Pack nouveau départ 9, a pour objectifs de lever les obstacles à la séparation d’un conjoint violent et sécuriser le parcours de sortie des violences. Il sera progressivement étendu à sept nouveaux départements. L’aide universelle d’urgence pour les victimes de violences conjugales a bénéficié à plus de 55 000 personnes depuis son entrée en vigueur fin
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 2023 jusqu’en juillet 2025. La prévision de dépenses pour 2026 (26,4 M€) tient compte de la dynamique de cette prestation.
 
@@ -2643,7 +2564,6 @@ Plus largement, la diffusion de la culture de l’égalité entre femmes et homm
 ##### PILOTAGE
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 Le ministère chargé de l’Égalité entre les femmes et les hommes s’appuie sur la Direction générale de la cohésion sociale, dont le directeur général est le délégué interministériel aux droits des femmes et à l’égalité entre les femmes et les hommes, et en son sein plus particulièrement sur le Service des droits des femmes et de l’égalité, ainsi que sur le réseau territorial des droits des femmes, placé sous l’autorité des préfets, dont les effectifs ont été renforcés en 2024. Ces services coordonnent et pilotent la déclinaison territoriale des politiques nationales, en les adaptant aux spécificités locales. Pour ce faire, ils mobilisent des leviers budgétaires et partenariaux avec les collectivités territoriales et les réseaux associatifs. Le réseau des hautes et hauts fonctionnaires à l’égalité des droits constitue également un relais efficace dans tous les ministères pour la mise en œuvre des politiques d’égalité. Les enjeux d’égalité femmes-hommes sont désormais pleinement inscrits parmi les objectifs de l’État et des collectivités territoriales, tant en Métropole (Contrats de plan État-Région- CPER 2021-2027) que dans les Outre-mer (Contrats de convergence et de transformation - CCT).
 
@@ -2668,7 +2588,6 @@ Enfin, les orientations de la diplomatie féministe répondent aux priorités d�
 ##### INDICATEUR 3.1 : Déploiement des parcours de sortie de prostitution (PSP)
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2705,7 +2624,6 @@ Appels traitables : Les appels traitables correspondent à l’ensemble des appe
 Source des données : rapport annuel d’activité FNSF.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2744,7 +2662,6 @@ En 2024, bien que le nombre d’entretiens réalisés et de personnes informées
 - 782 887 demandes ont été formulées, soit une augmentation de 1,7 % par rapport à 2023.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 A partir de 2026, il est prévu une stabilisation des cibles au regard des résultats enregistrés en 2024, qui s’explique par une évolution de l’activité des CIDFF.
 
@@ -2763,7 +2680,6 @@ L’égalité professionnelle s’inscrit dans les priorités du Plan interminis
 Sur les territoires, cette politique est mise en œuvre par le réseau régional des droits des femmes (DRDFE et DREETS). Au regard des compétences en matière de développement économique confiées aux conseils régionaux, les actions en faveur de l’égalité professionnelle et de l’autonomie économique des femmes s’inscrivent logiquement dans des partenariats avec les régions, tels que les plans d’actions régionaux en faveur de l’entrepreneuriat des femmes (PAREF). Les crédits du programme 137 permettent d’impulser des projets, en partenariat avec des collectivités territoriales et des acteurs locaux, pour développer l’entrepreneuriat des femmes, soutenir l’insertion professionnelle des femmes les plus éloignées de l’emploi ou encore promouvoir la mixité des filières, en particulier dans les secteurs professionnels en tension ou d’avenir comme le secteur du numérique. Ainsi, l’accord-cadre national entre l’État et Bpifrance 2021-2024, décliné à travers les PAREF, a permis la mise en place de mesures visant à développer le mentorat, l’accompagnement et les réseaux de femmes entrepreneures, à organiser des rencontres entre professionnels et femmes entrepreneures au niveau territorial, à sensibiliser les acteurs bancaires aux outils financiers spécifiques à l’entrepreneuriat des femmes, à faciliter le passage à l’entrepreneuriat des femmes dans les territoires fragiles, à développer la sensibilisation des jeunes sur la création et la reprise d’entreprise par les femmes, à sensibiliser les prescripteurs en contact avec le public. L’engagement financier de l’État a un véritable effet levier. La dynamique partenariale impulsée avec les collectivités territoriales et Bpifrance a ainsi permis de plus que tripler l’enveloppe mobilisée dans le cadre des PAREF sur la période 2021-2023 (3,6 millions d’euros mobilisés dans 10 régions). Sur le champ de l’insertion professionnelle, la convention pluriannuelle d’objectifs conclue avec la FNCIDFF prévoit le déploiement de services emploi au sein des CIDFF sur l’ensemble du territoire. Ce dispositif propose un accompagnement individuel et/ou collectif des femmes les plus éloignées de l’emploi dans leurs démarches d’insertion professionnelle Enfin, concernant la mixité des métiers et des orientations professionnelles, la déclinaison territoriale de la Convention interministérielle pour l’égalité entre les femmes et les hommes, les filles et les garçons, dans 10 régions, a permis de soutenir des actions en faveur de l’orientation des jeunes filles et de lutte contre les stéréotypes dès le plus jeune âge. Les travaux de renouvellement de cette Convention devraient aboutir fin 2025 avec les ministères concernés afin d’assurer une déclinaison territoriale en 2026. Plus globalement, ce programme permet de soutenir les projets structurants à fort impact d’une trentaine d’associations nationales.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2801,7 +2717,6 @@ Les premiers résultats attendus sur cet indicateur pour l’année 2025 permett
 La loi du 13 avril 2016 prévoit la mise en place de parcours de sortie de la prostitution (PSP) accordés par le préfet de département sur avis de la commission départementale de lutte contre la prostitution, le proxénétisme et la traite des êtres humains à des fins d’exploitation sexuelle. A la suite de l’instruction interministérielle publiée le 13 avril 2022, tous les départements ont désormais installé une commission départementale sous l’autorité des préfets. 67 départements ont déjà accordé des PSP (délivrés pour une période de 6 mois renouvelable 3 fois, soit 24 mois au total). Le nombre de PSP accordés est en constante progression : +6,9 % en 2024.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 Les moyens financiers alloués aux associations, à travers les conventions pluriannuelles d’objectifs et les fonds de l’AGRASC, visent à soutenir la montée en charge de leur activité liée à cette augmentation du nombre de personnes en PSP et à améliorer l’accompagnement qui leur est prodigué. En 2025, l’appel à projets régional de 3,4 M€ financé par les crédits du fonds AGRASC permet de soutenir 48 projets associatifs dans les territoires et 3 projets d’ampleur nationale.
 
@@ -2836,7 +2751,6 @@ Les cibles pour 2026 et les années suivantes sont fixées à la hausse afin de 
 La mise en œuvre de la première stratégie nationale de lutte contre la prostitution et l’exploitation sexuelle devrait amplifier cette dynamique.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2877,7 +2791,6 @@ La mise en œuvre de la première stratégie nationale de lutte contre la prosti
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 <!-- tableau id=p099-t236 pages=99 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2920,7 +2833,6 @@ La mise en œuvre de la première stratégie nationale de lutte contre la prosti
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2952,7 +2864,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ## Justification au premier euro
 
@@ -2981,7 +2892,6 @@ Pour rappel, en LFI 2024 une action 26 a été créée afin de porter les crédi
 Aucun transfert de crédits affectant les crédits du programme 137 n’est inscrit en PLF 2026.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3017,7 +2927,6 @@ Totaux 95 647 590 272 846 0 0
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 ### Justification par action
 
@@ -3059,7 +2968,6 @@ Sont notamment concernées les initiatives contribuant à développer la culture
 En 2026, l’action 24 poursuit l’ambition forte de renforcer l’accès des femmes à leurs droits. Ainsi, l’effort budgétaire de 2025 en faveur des centres d’information sur les droits des femmes et des familles (CIDFF) dans l’objectif de renforcer ce réseau, sera consolidé en 2026. Ces crédits soutiennent également des actions en matière d’éducation à la vie affective, relationnelle et sexuelle, de conseil conjugal et familial ainsi qu’en faveur de l’accès effectif des femmes à la santé et à la maîtrise de leur santé reproductive (contraception et interruption volontaire de grossesse). En 2026, le soutien des espaces de la vie affective, relationnelle et sexuelle (EVARS), augmenté en 2025, sera poursuivi afin de consolider leur maillage territorial, en lien avec la coordination nationale, concernant l’animation de ce réseau et la visibilité de ces structures.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 En 2026, le ministère chargé de l’Égalité entre les femmes et les hommes continuera enfin de soutenir les CIDFF et les EVARS dans la mise en œuvre des revalorisations salariales induites par l’extension de la prime Ségur.
 
@@ -3076,7 +2984,6 @@ Une enveloppe dotée de 5,4 M€ en AE et en CP, stable par rapport à la LFI 20
 L’enveloppe dédiée à ce dispositif sera reconduite en 2026, afin de permettre de consolider et de renforcer encore son maillage territorial et soutenir leurs interventions dans les établissements scolaires qui contribuent à la mise en œuvre du programme d’éducation à la vie affective et sexuelle et à la sexualité que le ministère en charge de l’Éducation nationale a mis en place à partir de la rentrée 2025. Depuis 2023, une mission de coordination nationale des EVARS, avec des moyens dédiés, a été confiée au MFPF, afin d’animer le réseau des EVARS, leur apporter une aide administrative et améliorer leur visibilité. Celle-ci sera également poursuivie en 2026.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 On comptabilise à ce jour 154 EVARS (agréés ou en préfiguration) sur le territoire hexagonal et ultramarin. Plus de 160 000 personnes sont reçues chaque année par les EVARS. Ceux-ci déploient près de 15 000 interventions liées à l’éducation à la vie affective, relationnelle et sexuelle, réalisées auprès de 230 000 élèves et étudiants. 16 000 entretiens pré ou post IVG ont par ailleurs été menés annuellement. Des actions locales favorisant l’accès des femmes à la santé sont également conduites, notamment en matière de prévention, de santé menstruelle, d’éducation à la sexualité, d’accès à la contraception, de sensibilisation au dépistage des cancers dans les territoires ruraux ou les quartiers prioritaires de la ville (ateliers, groupes de paroles, formations…). Les expérimentations en milieu scolaire seront poursuivies dans 8 territoires afin de mettre à disposition des produits menstruels et mener des actions d’éducation et de santé menstruelle dans des établissements du second degré.
 
@@ -3105,7 +3012,6 @@ Les femmes et les hommes se répartissent encore très inégalement dans les mé
 ###### Encourager l’entrepreneuriat féminin
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 En 2023, 4 entreprises sur 10 ont été créées par des femmes, une part qui ne cesse d’augmenter (25 % en 2018). Ce constat s’inscrit dans la dynamique nationale de soutien à l’entrepreneuriat féminin lancée dès 2007 dans le cadre d’accords successifs associant à partir de 2018 deux réseaux bancaires, BNP Paribas et les Caisses d’Épargne. Ces accords sont déclinés dans les territoires en plans d’action régionaux en faveur de l’entrepreneuriat des femmes (PAREF) signés avec les Conseils régionaux et cofinancés à minima par l’État, Bpifrance, et la région. Ainsi, dans les 10 régions ayant signé un PAREF et sur la période 2021 et 2023, près de 80 000 femmes ont bénéficié d’actions d’accompagnement pour un budget total de 3,6 M€ (dont 1,3 M€ par Bpifrance, 1,08 M€ par l’État, 1 M€ par les régions). Dans ce cadre, les crédits du programme 137 soutiennent l’accompagnement des femmes dans la création ou la reprise d’entreprises et d’activités, notamment en zone rurale et dans les quartiers prioritaires de la ville. L’année 2026 marquera le renouvellement de l’accord-cadre national pour l’entrepreneuriat des femmes entre l’État et Bpifrance afin de mobiliser des sources de financements plus diverses et cibler davantage certains territoires, comme les zones de revitalisation rurale.
 
@@ -3126,7 +3032,6 @@ Ces crédits sont déployés au profit d’expérimentations en faveur de l’é
 - Partenariats territoriaux en faveur d’une culture de l’égalité et de prévention des stéréotypes sexistes et sexuelles et autres actions d’accès aux droits et d’égalité professionnelle (0,8 M€ en AE et en CP) Ces crédits concourent au déploiement de la culture de l’égalité, notamment en matière de responsabilités électives, sociales et professionnelles, par des partenariats menés avec des associations et structures déployant des actions et des outils pédagogiques (concours, plateformes numériques, vidéos) visant à lutter et à déconstruire les stéréotypes sexistes et à diffuser une culture de l’égalité dès le plus jeune âge.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 Ces actions concourent notamment à renforcer les conventions régionales issues de la déclinaison de la Convention interministérielle pour l’égalité filles-garçons, femmes-hommes dans le système éducatif.
 
@@ -3157,7 +3062,6 @@ En PLF 2026, les crédits inscrits sur l’action 25 s’élèvent à 44,8 M€.
 ##### 1) LUTTE CONTRE LES VIOLENCES FAITES AUX FEMMES (37,2 M€) • Les accueils de jour (AJ) et lieux d’écoute, d’accueil et d’orientation (LEAO) (13,4 M€)
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 En matière d’accueil et d’accompagnement des victimes, les efforts en faveur des accueils de jour (AJ) et des lieux d’écoute, d’accueil et d’orientation (LEAO) seront poursuivis afin de mieux répondre aux besoins en termes de maillage territorial, d’extension des horaires et de modalités d’accompagnement. Piliers de cette politique, les 128 AJ déployés sur le territoire offrent un primo-accueil inconditionnel, en individuel et en collectif, et permettent notamment de préparer, d’éviter ou d’anticiper le départ du domicile pour les femmes victimes de violences et, le cas échéant, leurs enfants. Les 166 LEAO offrent un accompagnement spécialisé de ces femmes dans la durée et le suivi de leur parcours afin de les aider à rompre le cycle de la violence et parvenir à leur autonomie. Afin de renforcer le pilotage de ce dispositif, un chantier de refonte des AJ et des LEAO a été mené en 2025 dans l’objectif de clarifier les missions de ces deux dispositifs complémentaires, afin de les faire évoluer vers un dispositif commun, dans un souci de meilleure visibilité de l’offre, de lisibilité des interventions et de qualité de la prise en charge.
 
@@ -3180,7 +3084,6 @@ Des actions de lutte contre les mutilations sexuelles féminines, ainsi que des 
 Dans l’objectif de mieux répondre aux besoins de premier accueil des femmes victimes de violences sexistes et sexuelles, l’État s’est engagé, dans le cadre du Grenelle contre les violences conjugales, puis dans le Plan interministériel à l’égalité entre les femmes et les hommes 2023-2027, à conforter l’évolution de l’offre nationale d’écoute, d’information et d’orientation. À cet effet, une nouvelle convention pluriannuelle d’objectifs (CPO) 2024-2026 a été conclue avec la Fédération nationale solidarités femmes (FNSF), gestionnaire de la plateforme téléphonique 3919 d’écoute, d’information et d’orientation à destination des victimes de violences et de leur entourage. Le soutien financier de l’État à la FNSF a été porté à 5,4 M€ en 2025. Cet effort sera poursuivi en 2026 afin notamment de soutenir le fonctionnement de la plateforme téléphonique 3919 depuis l’extension de ses horaires en H24, 7J/7 et son accessibilité. Par ailleurs, plusieurs CPO ont été signées avec les associations nationales qui interviennent dans la lutte contre toutes les formes de violences faites aux femmes (Collectif féministe contre le viol, Amicale du Nid, Mouvement du Nid, Voix de femmes, GAMS, Excisions, parlons-en !, Femmes Solidaires...) sur la période 2023-2025 afin de renforcer leur partenariat avec l’État, de sécuriser leur financement et de développer des outils de suivi et de bilan de leur action, tant au niveau national que local lorsqu’il s’agit d’un réseau territorialisé. Ces CPO seront renouvelées pour la période 2026-2028. L’offre à destination des auteurs de violences conjugales, au-delà des centres de prise en charge, se compose également d’un dispositif exceptionnel de recherche de solutions d’hébergement pour ce public ayant fait l’objet d’une décision d’éviction du domicile conjugal et d’un numéro national d’écoute et d’orientation dédié aux auteurs, aux potentiels auteurs et à leur entourage.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ##### 2) LUTTE CONTRE LE SYSTÈME PROSTITUTIONNEL (7,6 M€)
 
@@ -3210,7 +3113,6 @@ Dans l’objectif de mieux répondre aux besoins de premier accueil des femmes v
 En PLF 2026, les crédits inscrits sur l’action 26 s’élèvent à 26,4 M€. Ils tiennent compte d’une augmentation prévisionnelle tendancielle de la dépense de +5,9 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 Créée par la loi n° 2023-140 du 28 février 2023 et entrée en vigueur le 28 novembre 2023, l’aide universelle d’urgence pour les victimes de violences conjugales est destinée aux personnes victimes de violences commises par leur conjoint, leur concubin ou partenaire lié à elle par un pacte civil de solidarité. Elle a pour objet de lever les obstacles financiers afin qu’elles puissent quitter rapidement leur domicile, se mettre à l’abri et faire face à leurs dépenses immédiates en attendant de trouver des solutions durables.
 

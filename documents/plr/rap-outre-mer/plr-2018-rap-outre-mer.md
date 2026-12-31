@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Outre-mer
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -133,7 +130,6 @@ Son action s’est en particulier traduite :
 - par la poursuite de la mise en œuvre du plan d’urgence Guyane, qui s’est traduite notamment par un effort d’accompagnement de la collectivité territoriale de Guyane en matière de constructions scolaires par inscription en loi de finances initiale de 5M € supplémentaires pour le premier degré et de 50M € pour le second degré ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Outre-mer Mission 9 -->
 
 - par la poursuite de l’effort en matière de construction et la résorption de l’habitat insalubre outre-mer, en dépit de quelques difficultés à réaliser des opérations pourtant planifiées, et notamment en raison de la suppression de l’aide à l’accession locative (allocation logement accession). La ligne budgétaire unique a financé la réhabilitation de 3 252 logements, soit 144 de plus qu’en 2017 (+4,6%).
 
@@ -159,7 +155,6 @@ Le taux d’exécution du budget en autorisation d’engagement a atteint 93 %. 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Outre-mer Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### OBJECTIF MOA.2 (P138.2) : Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
@@ -184,7 +179,6 @@ Le taux d’exécution du budget en autorisation d’engagement a atteint 93 %. 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Outre-mer Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -218,7 +212,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -254,7 +247,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Outre-mer Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -296,7 +288,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 138 -->
 
 # Emploi outre-mer
 
@@ -313,7 +304,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Emploi outre-mer Programme n° 138 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -340,7 +330,6 @@ Cet accompagnement est assuré par des dispositifs de formation professionnelle 
 Le Service militaire adapté (SMA) est un dispositif original s’adressant aux jeunes ultramarins âgés de 18 à 26 ans en difficulté scolaire ou professionnelle, qui allie développement citoyen et formation professionnelle dans un environnement militaire. Il s’agit d’un outil majeur dans la réalisation des actions en faveur des jeunes, qui a accueilli, en 2018 5 970 jeunes, en très léger recul par rapport à 2017 (6 010 volontaires), mais en améliorant encore son taux d’insertion à 82 % des volontaires stagiaires en fin de contrat (77,03 % en 2017). Il a ainsi de nouveau atteint et même dépassé les objectifs de performance fixés. Cette phase de stabilisation s’accompagne du renforcement de l'encadrement des volontaires. A cet effet, 20 emplois ont été réalisés en 2018, sur 127 inscrits à ce titre sur le quinquennat pour un montant de plus de 10 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Emploi outre-mer Programme n° 138 17 -->
 
 Par ailleurs, l’État finance les dispositifs de formation en mobilité que met en œuvre l’Agence de l’outre-mer pour la mobilité (LADOM). Ces dispositifs offrent aux jeunes ultramarins la possibilité d’accéder à une offre de formation non présente ou saturée sur leur territoire et en adéquation avec leur projet professionnel.
 
@@ -363,7 +352,6 @@ Après une année 2017 très favorable (en raison notamment de la fin du program
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -397,7 +385,6 @@ Période de référence : les données prises en compte pour le calcul de cet in
 L’indicateur n°1.1, « Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM », vise à rendre compte des dispositifs mis en œuvre dans le cadre de l’objectif n° 1 « Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand ».
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Emploi outre-mer Programme n° 138 19 -->
 
 Les dispositifs en vigueur ont été modifiés par la loi pour le développement économique des outre-mer (LODEOM) du 27 mai 2009. La LODEOM a pour objectif principal de renforcer la compétitivité de ces territoires, de favoriser la création d’emplois et l’amélioration du pouvoir d’achat, notamment par la création des zones franches d’activité et la définition de nouvelles modalités d’exonération de charges sociales patronales ciblées sur les bas salaires, les très petites entreprises (TPE) et les entreprises des secteurs prioritaires porteurs en termes de développement endogène (tourisme, énergies renouvelables, environnement, agro-nutrition, recherche-développement, technologies de l’information et de la communication).
 
@@ -426,7 +413,6 @@ La comparaison des taux de croissance de l’emploi salarié constatés, respect
 Au regard de la situation en France hexagonale les mesures d’exonérations de cotisations patronales de sécurité sociale outre-mer continuent de participer au soutien de l’emploi salarié dans les DOM, en particulier dans les très petites entreprises et les secteurs aidés. Le ministère des outre-mer demeure néanmoins attentif à ce que ces mesures bénéficient aux secteurs potentiellement porteurs d’emplois ou à ceux auxquels elles sont nécessaires pour préserver l’emploi.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -468,7 +454,6 @@ Sous-indicateur 2.1.2 « taux de sorties anticipées du dispositif sans insertio
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Emploi outre-mer Programme n° 138 21 -->
 
 Commentaires techniques
 
@@ -503,7 +488,6 @@ Une attrition contenue mais sous tension
 Le taux d’attrition négative, c’est-à-dire le taux de sorties anticipées du dispositif sans insertion professionnelle, en 2018 est de 11,4 % soit un résultat stable par rapport à l’année passée (11,3 % en 2017). L’attrition négative reste contenue mais sous forte tension, dans un contexte de concurrence des dispositifs proposés aux jeunes dans les départements d’outre-mer.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 #### Sur le périmètre de l’Agence de l’Outre-mer pour la mobilité (LADOM)
 
@@ -522,7 +506,6 @@ Dans l’objectif d’amélioration de la qualité de l’accompagnement vers l�
 Pour 2019, l’orientation stratégique prioritaire portera sur le renforcement de la coordination avec Pôle Emploi et avec les collectivités territoriales, en particulier l’identification des demandeurs selon les besoins en emploi identifiés par collectivité, ainsi que la mise en relation entre le candidat et les entreprises au terme du parcours en mobilité.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -565,7 +548,6 @@ Pour 2019, l’orientation stratégique prioritaire portera sur le renforcement 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -600,7 +582,6 @@ Pour 2019, l’orientation stratégique prioritaire portera sur le renforcement 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -640,7 +621,6 @@ Pour 2019, l’orientation stratégique prioritaire portera sur le renforcement 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -682,7 +662,6 @@ Pour 2019, l’orientation stratégique prioritaire portera sur le renforcement 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 27 -->
 
 <!-- tableau id=p027-t138 pages=27 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -739,7 +718,6 @@ Pour 2019, l’orientation stratégique prioritaire portera sur le renforcement 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -762,20 +740,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 29 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 29 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -818,7 +792,6 @@ Le projet de loi de finances pour 2018 prévoyait une enveloppe de crédits de 1
 - qui s’est traduit par une majoration de 14 000 € afin de tirer les conséquences sur la mission « outre-mer » des décisions annoncées lors du rendez-vous salarial du 16 octobre 2017, concernant d’une part le décalage de 12 mois des revalorisations PPCR « Parcours professionnels, carrières et rémunérations », et d’autre part la création d’une indemnité compensatrice de la hausse de la contribution sociale généralisée (CSG) prévue au 1er janvier 2018, Ces crédits ont été imputés sur les dépenses de titre 2 du BOP « service militaire adapté (SMA) » ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 31 -->
 
 - qui a conduit à la minoration de 339 008€ en AE/CP des crédits du programme. Cette réfaction a été imputée sur l’action 1 « soutien aux entreprises » - dispositif de « compensation des exonérations de charges » afin de gager par des économies supplémentaires toutes les dépenses nouvelles
 
@@ -861,7 +834,6 @@ Les mouvements réglementaires intervenus en gestion sur le programme 138 repré
 Enfin, un mouvement de fongibilité asymétrique d’un montant de 1,17 M€ en AE/CP, réalisé depuis le titre 2 du service militaire adapté est également venu abonder les crédits ouverts en loi de finances rectificative afin de couvrir le dépassement des compensations d’exonérations de charges sociales et patronales spécifiques outre-mer.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p032-t120 pages=32 -->
 | Programme | Type de mouvements | AE | CP |
@@ -903,7 +875,6 @@ Les fonds de concours et attributions de produits bénéficiant au programme 138
 -concours du Fonds Social Européen (FSE) et de l’Initiative Emploi Jeunes (IEJ) au profit du Service militaire adapté dans les départements d’outre-mer. Dans le cadre de ses opérations conventionnées relatives à « l’insertion socio-professionnelle des jeunes éloignés de l’emploi », le SMA a été crédité en 2018 de 29 017 345 € pour son action en faveur notamment de « l’intégration sur le marché du travail des jeunes, en particulier ceux qui ne travaillent pas, ne font pas d’études ou ne suivent pas de formation, y compris les jeunes exposés à l’exclusion sociale et ceux de groupes marginalisés (...) » ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 33 -->
 
 -participation des départements et des collectivités d’outre-mer à diverses opérations au profit du SMA. En 2018, les rattachements de crédits ont abondé le Service militaire adapté de 1 707 684 €. Il s’agit principalement de subventions régionales destinées à la formation et à l’acquisition d’équipements à la Réunion, en Nouvelle-Calédonie et en Martinique ;
 
@@ -943,7 +914,6 @@ Il a été procédé le 13 novembre 2018 au dégel intégral de la réserve gouv
 Ce dégel est venu compléter les crédits ouverts en loi de finances rectificative et autres mouvements (décret de virement depuis le programme 123, fongibilité asymétrique depuis le titre 2 du service militaire adapté) destinés à financer le dépassement des compensations d’exonérations de charges sociales patronales pour un montant de 145 538 694,54 € en AE/CP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Avertissement La répartition des engagements et mandatements entre actions, titres et catégories doit être appréhendée avec réserve : des erreurs de saisie sont en effet constatées dans les imputations des opérations, corrigées a posteriori dans le tableau supra. Par ailleurs, il convient de noter que, s’agissant de l’exécution des autorisations d’engagement, les restitutions issues du progiciel Chorus intègrent les retraits d’engagements sur années antérieures dans le montant total des consommations, susceptibles de venir minorer la consommation des AE ( pour mémoire, les AE résultant de retraits sur années antérieures ne sont pas recyclables, sauf exception validée par les services du CBCM). En conséquence, une décomposition de la consommation des AE est nécessaire afin de faire apparaître la seule consommation des AE de l’exercice qui, pour l’année 2018, s’élève à 1 440,04 M€ au lieu de 1 433,33 M€ en tenant compte des retraits d’AE, dont 1 290,38 M€  hors dépenses de personnel, contre 1 283,67 M€.
 
@@ -952,7 +922,6 @@ Le résultat du retraitement de ces données, tant en imputation qu’en montant
 #### Ventilation par actions et catégories
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 35 -->
 
 <!-- tableau id=p035-t196 pages=35 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -990,7 +959,6 @@ La gestion 2018 est une année de stabilisation qui vise à installer le plan SM
 Le plafond d'emplois a été consommé à 99,1%, soit un taux correspondant à un volume de 5 474 ETPT annuels. Cette légère sous-consommation s’explique principalement par des difficultés de recrutement de volontaires en cours d’année dans les deux régiments antillais pour des raisons structurelle d’une part (vieillissement de la population) et conjoncturelle d’autre part (concurrence avec d’autres dispositifs d’insertion tels que la garantie jeunes).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p036-t150 pages=36 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1035,7 +1003,6 @@ Le personnel civil est mis en place par le ministère des armées, en fonction d
 Les emplois de l’administration centrale correspondent aux postes de l’état-major du commandement du SMA localisé à Paris. Les emplois des services régionaux correspondent à l’encadrement civil et militaire des organismes du SMA. Les emplois classés dans la catégorie « Autres » correspondent aux volontaires bénéficiant du dispositif SMA. Cette catégorie d’emplois implique un rythme atypique de recrutement pour tenir compte d’un taux d’attrition fluctuant et difficilement maîtrisable. En l’espèce, la différence entre les ETPT et les ETP réalisés au 31 décembre 2018 s’explique par le fait que les effectifs présents à un instant « T » étaient supérieurs à ceux du plafond d’emplois, la cible annuelle ayant, par ailleurs, été atteinte.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 37 -->
 
 <!-- tableau id=p037-t136 pages=37 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1078,7 +1045,6 @@ Il est à noter que s’agissant du personnel « organisant la formation », cet
 Cet indicateur permet de singulariser la gestion et l’administration RH directement effectuées en régie par le SMA (engagés volontaires et volontaires du SMA) de celles partiellement et indirectement partagées avec le ministère des armées (cadres militaires et personnel civil). Les ratios, conformes aux prévisions, sont relativement stables par rapport à la gestion précédente.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1138,7 +1104,6 @@ Les ressources ouvertes en LFI 2018 ont été suffisantes pour couvrir les besoi
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 39 -->
 
 La gestion 2018 est marquée par la stabilisation du recrutement par le SMA de 6000 volontaires chaque année. Les déterminants habituels de la masse salariale n'ont pas été des facteurs d'évolution significatifs par rapport à la gestion précédente. S'agissant des facteurs d'évolution de la gestion 2018, l'impact du schéma d’emplois de personnel s'est élevé à 0,77 M€ pour une prévision de 1,2 M€ en LFI. Les mesures catégorielles prévues à hauteur de 0,8 M€ en LFI se sont élevées à 0,2 M€ consécutivement à la mise en œuvre décalée du PPCR. La typologie des mesures mises en œuvre est précisée dans le paragraphe relatif aux mesures catégorielles. Les mesures générales, prévues à hauteur de 0,9 M€, se sont élevées à 0,18 M€ et ont porté sur les mesures bas salaires et dans une bien moindre mesure, sur la garantie individuelle du pouvoir d’achat (GIPA). S'agissant du facteur « glissement-vieillesse-technicité » (GVT), le personnel militaire qui constitue l'essentiel des ETPT de l'encadrement du SMA étant affecté pour 3 ans, le taux de progression de leur masse salariale est peu élevé. Ainsi, le GVT positif a généré une variation de masse salariale de 0,281M€ ce qui représente 0,28 % de la masse salariale exécutée hors CAS Pensions. Compte tenu du faible flux d'entrée-sortie du personnel civil, de l'important mouvement de l'encadrement militaire remplacé par du personnel de grade et d'ancienneté équivalente et du type de rémunération des volontaires, le GVT négatif est nul.
 
@@ -1170,7 +1135,6 @@ Compte tenu de la mission spécifique du SMA et pour des raisons d’emplois fon
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ACTION SOCIALE – HORS TITRE 2
 
@@ -1214,7 +1178,6 @@ Le commandement du SMA en administration centrale, intégré au sein des locaux 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1250,7 +1213,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1267,7 +1229,6 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 Le travail d’apurement entrepris ces dernières années notamment sur certaines opérations des dispositifs du fret ainsi que sur les opérations les plus anciennes ouvertes au titre de la formation professionnelle et du SMA doit permettre une diminution significative des restes à payer au titre des seuls engagements à clôturer, pour près de 10 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1305,7 +1266,6 @@ Alors que la LFI 2018 ne prévoyait pas de dépenses de fonctionnement, il est o
 En ne considérant que les engagements d’AE de l’année, les subventions effectivement engagées sur l’action 1 s’élèvent à 1 170 339 032 €. Les montants exécutés, supérieurs aux crédits initialement alloués (respectivement de +10,77 % en AE et +8,67 % en CP) témoignent des abondements réalisés – par ouverture en LFR, redéploiements effectués entre actions, fongibilité – afin de répondre aux besoins supplémentaires au regard des crédits votés en LFI au bénéfice des mesures de compensations d’exonérations de cotisations.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 
@@ -1340,7 +1300,6 @@ Le financement complémentaire du dépassement a été obtenu par :
 3Elle vise à instaurer une condition de ressources pour pouvoir prétendre aux exonérations de charges sociales patronales dont bénéficient les travailleurs indépendants et une dégressivité du montant de l'exonération en fonction du revenu.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 45 -->
 
 Les versements effectués auprès des différentes caisses de sécurité sociale se répartissent comme suit :
 
@@ -1375,7 +1334,6 @@ répartition des versements 2018 par caisses (source ACOSS)
 Les écarts avec les crédits inscrits en LFI restent faibles, tant en AE qu’en CP et s’établissent à – 0,61 M€ en AE et +0,59 M€ en CP. Ils tiennent notamment aux redéploiements effectués dans le cadre du schéma de fin de gestion en faveur de la compensation des exonérations de cotisations, ainsi qu’aux quelques retards dans la mise en œuvre en 2018 des nouvelles modalités d’attribution des subventions d’aide au fret.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### A – Abaissement du coût du fret AE = 3 647 131 € CP = 4 858 697 €
 
@@ -1388,7 +1346,6 @@ L’article 71 de la loi n° 2017-256 du 28 février 2017 de programmation relat
 Avec 119 subventions attribuées pour 107 entreprises bénéficiaires, la subvention moyenne s’est établie à  31 571 €, montant en retrait de 6 % par rapport à 2017. Les consommations ainsi que le nombre d’entreprises subventionnées, déclinées par territoires sont les suivantes :
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 47 -->
 
 Nota : à ces montants en AE/CP, il convient d’ajouter la somme de 1 310 705,66 € versée par la Martinique au titre d’un contentieux. En effet, par décision en date du 25 octobre 2017, le Conseil d’État a enjoint l’État de réexaminer la demande de subvention accordée à la société requérante. A l’issue de la nouvelle instruction réalisée, il a été procédé au règlement de la somme qu’aurait effectivement dû percevoir le requérant au titre des années examinées.
 
@@ -1414,7 +1371,6 @@ Ainsi, pour la seule année 2018, les subventions octroyées aux entreprises de 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ce seul secteur de l’industrie manufacturière regroupe 13 sous-secteurs dont sont issues les 91 entreprises bénéficiaires pour 2018 :
 
@@ -1427,7 +1383,6 @@ Le travail d’apurement des stocks effectué périodiquement dans les DOM perme
 L'article 103 de la loi de finances pour 2015 a supprimé cette aide et aucune dotation n’a été inscrite sur cette ligne en LFI 2018. Le financement des opérations restant à couvrir a été réalisé à partir des crédits obtenus en reports. 2018 constitue la dernière année de versement de CP sur ce dispositif, avec notamment le règlement du solde des travaux de rénovation du Beach Plaza à Marigot (Saint-Martin), dont les travaux et de facto le calendrier d'exécution de CP avaient été retardés en raison du passage de l'ouragan particulièrement destructeur IRMA en 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 49 -->
 
 ### Développement à l'export AE = 775 000 € CP = 754 729 €
 
@@ -1458,7 +1413,6 @@ AE = 54 229 € CP = 703 524 €
 - Économie sociale et solidaire (E.S.S.) AE = 3 407 € CP = 623 524 €
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Deux appels à projets ont été conduits successivement en 2016 et 2017 dans le cadre de l’Économie Sociale et Solidaire dans les territoires de Guadeloupe, de Saint-Martin et Saint-Barthélemy, de Saint-Pierre-et-Miquelon, de Martinique, de Guyane, de La Réunion et de Mayotte afin de soutenir la créativité locale et répondre aux besoins sociaux et économiques. Au total, plus de 4,4 M€ avait initialement été mobilisés en AE afin de contribuer à la réalisation de 95 projets, qui s’inscrivent dans l’un des neuf axes sectoriels suivants : l'auto-construction et l'habitat coopératif, la santé et les services sociaux, la mobilité durable, le numérique, l'économie circulaire, l'environnement et les économies d'énergie, les innovations touristiques, les circuits courts de l'agro-alimentaire et enfin l'intégration des territoires d'Outre-mer dans leur environnement régional.
 
@@ -1486,7 +1440,6 @@ Si l’ensemble des outre-mers représente 31 % de l’activité nationale de l�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 51 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1521,7 +1474,6 @@ Elles représentent 40,1 M€ en AE et 36,8 M€ en CP, soit respectivement 72% 
 - de dépenses de formation directe : 17,9 M€ en AE et 14,8 M€ en CP ; Le SMA met en œuvre 98 formations réparties dans 12 familles professionnelles (métiers de la terre et de la mer, du bâtiment et travaux publics, de la mécanique et travail des métaux, de la maintenance, des transports et de la logistique, de la gestion administrative des entreprises, de la sécurité, du commerce, de l’hôtellerie-restauration, des services, de l’action culturelle et sportive ou encore de la remobilisation vers l’emploi). Pour 2018, ces formations regroupent 198 filières, dont 6 ont été mises en place au cours de l’année et 13 ont fait l’objet d’une adaptation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - de dépenses d’alimentation : 8,6 M€ en AE et 8,5 M€ en CP ; Ces dépenses ont permis de financer les prestations d’alimentation au profit des 5 474 ETPT du SMA (cadres et volontaires).
 
@@ -1554,7 +1506,6 @@ CATÉGORIE 32 :Subventions pour charges de service public
 ### AE = CP : 7 375 104 €
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 53 -->
 
 L’Agence de l’outre-mer pour la mobilité (LADOM), unique opérateur du ministère des outre-mer, assure, pour les crédits inscrits sur le programme 123  « Conditions de vie outre-mer », les missions se rapportant à l’aide à la continuité territoriale (ACT), le passeport mobilité études (PME) et le volet transport du passeport mobilité formation professionnelle (PMFP), ainsi que la continuité en cas de deuil (continuité «  funéraire ») et le passeport pour la mobilité des stages professionnels (PMSP). Sur le programme 138 « Emploi outre-mer », les crédits inscrits visent à organiser et accompagner des projets de formation qualifiante en mobilité, dans une perspective d’inclusion dans l’emploi au profit des jeunes ultramarins dès lors qu’ils ne peuvent y accéder dans leur région d’origine.
 
@@ -1591,7 +1542,6 @@ Les AE ont été engagées à hauteur de 19,2 M€ et les CP ont été consommé
 - constructions : 8,4 M€ en AE et 5,2 M€ en CP ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits en AE ont notamment permis de lancer la construction d’un restaurant pédagogique et d’un ordinaire au RSMA de Cayenne. L’effort a été marqué sur les conditions de vie et de travail se traduisant par la construction d’un terrain multisports pour les stagiaires et de bâtiments d’hébergement pour les familles en Martinique, par la construction d’un autre terrain multisports à La Réunion et par l’extension des capacités d’accueil d’une compagnie à Mayotte.
 
@@ -1625,7 +1575,6 @@ AE = 31 379 213 € CP = 30 641 525 €
 L’écart constaté entre les données Chorus déversées dans le RAP et l’exécution effectivement réalisée s’explique notamment par les retraits d'engagement opérés pour un total de 5 668 934 € sur des opérations portées par LADOM de 2012 à 2015 et aujourd’hui soldées. Les crédits engagés en 2018 au bénéfice de LADOM pour la mise en œuvre du PMFP s’élèvent bien à 22,4 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 55 -->
 
 L’opérateur LADOM (AE =  22 400 700 €   / CP = 22 232 912 €)
 
@@ -1652,7 +1601,6 @@ Rapportés à l’année 2018, les financements État pour l’exercice 2018 ont
 4L’opérateur est amené à financer certaines aides complémentaires. En 2018, celles-ci ont représenté 36 mesures qui n’apparaissent pas dans le tableau ci-dessus.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 S’agissant du bilan de la consommation au 31 décembre 2018 de l’opérateur, il s’est élevé en définitive à 22 221 284 € en AE et 21 656 022 € en CP. L’écart constaté entre la réalisation et les crédits votés en LFI, pour l’exercice 2018, sur les dispositifs de formation professionnelle en mobilité, s’explique par  :
 
@@ -1683,7 +1631,6 @@ A Saint-Pierre-et-Miquelon (AE = CP : 13 200 €) Enfin, deux apprentis, résida
 Avec un taux de réalisation nettement supérieur à 90 %, l’exécution des crédits d’intervention relatifs aux dispositifs spécifiques, pour l’exercice 2018, apparaît globalement conforme à la prévision initiale.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 57 -->
 
 #### Cadres Avenir
 
@@ -1718,7 +1665,6 @@ En 2018, 407 964,46 € ont été consommés en AE/CP sur ces deux dispositifs. 
 - JSD : 213 141,40 € Ces sommes ont respectivement permis d’attribuer 143 mois CDL et 295 mois JSD aux structures d’accueil. La consommation sur les crédits délégués pour les CDL est de 77,93 %, et de 81,25 % pour les JSD.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Bourses des îles Loyautés
 
@@ -1751,7 +1697,6 @@ Au titre de l’année 2018, la subvention attribuée aux entreprises éligibles
 Le delta, soit 419 € se rapporte à des dépenses en lien avec le comité de pilotage.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 59 -->
 
 CATÉGORIE 63 – TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
@@ -1789,7 +1734,6 @@ Au cours de l’exercice budgétaire 2018, le ministère des outre-mer a apport�
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1832,7 +1776,6 @@ Ces dépenses ont concerné l’achat par le bureau du cabinet de deux véhicule
 5Décret n° 2017-1335  du 12 septembre 2017.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 61 -->
 
 <!-- tableau id=p061-t151 pages=61 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1853,7 +1796,6 @@ Par ailleurs, dans le cadre des Assises des outre-mer un concours d’innovation
 [^6]: 6 Arrêté du 8 octobre 2018 portant approbation du règlement du prix « innovation des Assises des outre-mer »
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -1894,7 +1836,6 @@ Sur le périmètre des dispositifs de formation professionnelle en mobilité (22
 En 2018, le montant des dotations versées par l’État s’est élevé à 52,9 M€ en AE et 52,8 M€ en CP, soit une diminution de -7,1 % en AE et -5,0 % en CP, par rapport à l’exercice précédent.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Emploi outre-mer Programme n° 138 63 -->
 
 #### Tableau des versements du ministère des outre-mer au bénéfice de l’opérateur LADOM- année 2018
 
@@ -1912,7 +1853,6 @@ En 2018, le montant des dotations versées par l’État s’est élevé à 52,9
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p064-t138 pages=64 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1949,7 +1889,6 @@ L’exécution 2018 apparaît toutefois en diminution par rapport au niveau atte
 Pour cela, l’Agence s’est engagée dans une démarche volontaire afin de contenir du mieux que possible son plafond d’emploi. LADOM a notamment réussi à maîtriser ses ressources humaines au cours du second semestre, en priorisant les recrutements au regard des enjeux et fonctions stratégiques de l’établissement.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Emploi outre-mer Programme n° 138 65 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1972,7 +1911,6 @@ La formation professionnelle relève pour l’essentiel de la compétence des r�
 - la conséquence de la non prise en charge (rejet des demandes) de stagiaires ne remplissant plus les conditions d’éligibilité pour prétendre à être indemnisés au titre des métiers en tension, suite à la modification de la liste des métiers retenus ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2018 -->
 
 - le déploiement annoncé du plan d’investissement dans les compétences (PIC) par les collectivités territoriales, qui peut générer un attentisme de la part des candidats potentiels à l’offre de formation proposée par LADOM.
 
@@ -1995,7 +1933,6 @@ A la fin de l’exercice 2018, 41 356 mesures ont été financées par l’Agenc
 Au 31 décembre 2018, l’Agence présentait un solde de trésorerie de 25,6 M€, soit une variation de +1,4 M€ par rapport à 2017 Cette situation excédentaire masque les difficultés de paiement par l’Agence de ses fournisseurs  vis-à-vis desquels elle a accumulé une dette de 65,7 M€. En effet, depuis son passage au 1er janvier 2017, à la gestion budgétaire et comptabilité publique, l’Agence n’a pas trouvé un rythme fluide de paiement de ses fournisseurs. Par ailleurs, certains décaissements opérés n’ont pas été régularisés en comptabilité budgétaire. Néanmoins, rapporté à l’exercice précédent, des améliorations sont observées et le niveau de trésorerie, hors dette, apparaît à la hausse. L’action de l’Agence, en faveur d'une meilleure maîtrise des risques budgétaires et l'atteinte des objectifs, revêt une importance déterminante. Cette action a abouti à l’attribution d’un accord-cadre, validé en Conseil d’administration le 29 novembre 2018, auprès du prestataire « Ernst & Young », chargé de procéder au diagnostic et d’établir une cartographie des risques budgétaires et comptables. Le prestataire devra au préalable conduire un suivi du plan d’actions pour la mise en place du contrôle budgétaire et comptable. Le déploiement d’un contrôle interne formalisé et progressif sera effectif en 2019.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Emploi outre-mer Programme n° 138 67 -->
 
 ### 4) Pilotage stratégique de l’opérateur
 
@@ -2033,7 +1970,6 @@ L’Agence de l’outre-mer pour la Mobilité est financée par les programmes d
 Le montant de la SCSP pour l’exercice 2018 s’est ainsi élevé à 7 375 104 €.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2018 -->
 
 ### 2) sur le périmètre des dispositifs de formation professionnelle en mobilité :
 
@@ -2082,7 +2018,6 @@ Cette baisse se rapporte essentiellement sur les dispositifs ci-après :
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Emploi outre-mer Programme n° 138 69 -->
 
 <!-- tableau id=p069-t131 pages=69 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2129,7 +2064,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2175,7 +2109,6 @@ Les écarts observés entre les autorisations budgétaires initiales et la réal
 - Pour l’enveloppe « Investissements » : La quasi-totalité de l’enveloppe du budget initial 2018 a été reportée à l’année 2019. Le budget 2019 intègre ainsi les enjeux du renouvellement de l’applicatif métier SIAM pour un budget de 3 M€, estimation fondée sur une analyse et un audit produits par un prestataire externe. Le financement de ces investissements devrait participer à la sécurisation des interventions de LADOM, l’applicatif en vigueur à ce jour étant obsolète, non maintenu et non sécurisé. Ce nouvel applicatif doit également permettre de disposer d’un système d’information susceptible de produire les données attendues par les autorités de gestion des fonds européens. Par ailleurs, il n’existe plus de maîtrise technique sur cet outil, ce qui fait peser un risque très important de blocage de l’activité en cas de difficultés. Enfin l’Agence, sur les recommandations de la Cour des comptes, a initié les premières démarches visant à accroître l’interopérabilité de ses outils de gestion avec ceux de Pôle emploi.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Emploi outre-mer Programme n° 138 71 -->
 
 - Pour l’enveloppe « Intervention » : Concernant les crédits d’intervention, le compte financier 2018 est présenté en cohérence avec le décret GBCP. Ainsi, les opérations dites « pour compte de tiers - dispositifs du fonds de continuité territoriale » : Aide à la Continuité Territoriale (ACT), Passeport Mobilité Études (PME) et Aide à la continuité funéraire (ACT funéraire) - n'ont qu'un impact sur la trésorerie
 
@@ -2217,7 +2150,6 @@ NOTA BENE : La certification des comptes ainsi que le vote en Conseil d’Admini
 En conséquence, aucun commentaire ne peut être produit à ce stade sur les tableaux « Équilibre budgétaire, Compte de résultat, Tableau de financement abrégé, Situation financière et Endettements et engagements hors bilan ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p072-t149 pages=72 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2245,7 +2177,6 @@ Cependant, comparé au niveau atteint fin 2017 (131,9 ETPT), l’écart entre le
 En effet, comme indiqué supra, l’Agence s’est engagée au cours de l’année 2018, dans une démarche volontaire, pour contenir son plafond d’emploi. Ainsi, elle est parvenue à maîtriser ses ressources humaines au cours du second semestre, en priorisant les recrutements au regard des enjeux et fonctions stratégiques de l’établissement.
 
 <!-- p. 73 -->
-<!-- entete-page: PROGRAMME 123 -->
 
 # Conditions de vie outre-mer
 
@@ -2261,7 +2192,6 @@ En effet, comme indiqué supra, l’Agence s’est engagée au cours de l’ann�
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2272,7 +2202,6 @@ La politique conduite par le ministère des outre-mer à travers le programme 12
 L’écart constaté entre les montants programmés en LFI (225 M€ en AE et 227 M€ en CP) et l’exécution reflète deux problématiques différentes. D’une part, elle traduit la difficulté de certaines collectivités – dans le cas d’espèce à La Réunion et en Guadeloupe – à produire les dossiers dans le calendrier prévu. D’autre part, cette baisse résulte  en partie de la suppression de l’allocation logement accession logement, versée par les caisses d’allocations familiales, pour les prêts permettant d’accéder à la propriété de l’habitation ou de procéder à des travaux d’amélioration d’un logement privé. Dans les DOM, cette allocation bénéficiait à des ménages modestes, propriétaires d’un logement dans la majorité des cas indigne, insalubre ou situé dans une zone à risques naturels, afin de changer le logement en faisant l’acquisition de logements évolutifs ou d’engager des travaux d’amélioration de leur habitation. Le versement de cette allocation garantissait à ces familles une solvabilité vis-à-vis des banques lorsqu’elles devaient recourir à un éventuel emprunt complémentaire pour mener à bien leur projet. La suppression de cette allocation a donc eu pour conséquence, en 2018, une diminution du nombre de projets subventionnés en accession sociale à la propriété (logements évolutifs sociaux) et en amélioration de l'habitat. Une mission d’inspection est en cours afin d’étudier de nouvelles mesures permettant de préserver l’objectif de l’ex-allocation logement accession, une fois achevée la période provisoire d’un an de restauration de ce dispositif dans les outre-mer exclusivement afin de permettre l’apurement des opérations qui avaient fait l'objet de subvention au titre de la ligne budgétaire unique. Ces éléments se conjuguent, en 2018, pour aboutir à une baisse du nombre de logements financés (neufs et réhabilités) à 7 712 contre 8 439 en 2017 (soit -8,6%). En revanche, et conformément aux engagements pris dans le cadre de plans d’urgence de Guyane et Mayotte, les crédits alloués au logement dans ces territoires ont fortement progressé : ils ont été accrus de 9,7 M€ par rapport à la programmation initiale de 2017 en Guyane (de 37,3 M€ à 46 M€), et de 10,2 M€ à Mayotte (de 17 M€ à 27,2 M€)
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Conditions de vie outre-mer Programme n° 123 75 -->
 
 Le ministère a également poursuivi son action en faveur des collectivités sur plusieurs axes :
 
@@ -2295,7 +2224,6 @@ Le ministère a également poursuivi son action en faveur des collectivités sur
 ### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2331,7 +2259,6 @@ L’objectif n°1 « Mieux répondre au besoin de logement social », se rattach
 L’indicateur n°1.1 mesure l’efficacité socio-économique de la politique de logement des populations ultra-marines les plus modestes et la qualité de service rendu dans le cadre de cette politique aux administrés. Il se décompose en deux sous-indicateurs.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conditions de vie outre-mer Programme n° 123 77 -->
 
 Le premier sous-indicateur n°1.1.1 « Ratio du nombre de demandeurs de logements sociaux en fin d’année, rapporté au nombre de relogements de demandeurs au cours de cette même année », cherche à donner une vision de l’adéquation entre l’offre et la demande de logements sociaux, en comparant le stock des demandeurs non relogés par rapport au flux des demandeurs relogés.
 
@@ -2364,7 +2291,6 @@ Les départements d’outre-mer connaissent une situation contrastée de leur ta
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -2397,7 +2323,6 @@ Avec 39,4 M€ d’engagements sur un montant total d’opérations de 115,4 M�
 Enfin, l’aide à la reconversion de l’économie polynésienne a permis de lever 1,4 € d’investissement pour 1 € investi par le ministère des outre-mer.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 79 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2432,7 +2357,6 @@ Enfin, l’aide à la reconversion de l’économie polynésienne a permis de le
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p080-t256 pages=80 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -2463,7 +2387,6 @@ Enfin, l’aide à la reconversion de l’économie polynésienne a permis de le
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 81 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2518,7 +2441,6 @@ Enfin, l’aide à la reconversion de l’économie polynésienne a permis de le
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p082-t237 pages=82 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2553,7 +2475,6 @@ Enfin, l’aide à la reconversion de l’économie polynésienne a permis de le
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 83 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2595,7 +2516,6 @@ Enfin, l’aide à la reconversion de l’économie polynésienne a permis de le
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p084-t138 pages=84 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -2628,7 +2548,6 @@ Enfin, l’aide à la reconversion de l’économie polynésienne a permis de le
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 85 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -2661,15 +2580,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 87 -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 85 -->
 
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 87 -->
 
 <!-- tableau id=p087-t310 pages=87 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2688,7 +2604,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^8]: 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2737,7 +2652,6 @@ Le projet de loi de finances pour 2018 prévoyait une enveloppe de crédits de 7
 - l’amendement parlementaire l n°II-908, qui a majoré la dotation en AE de 22 123 254 €. Les autorisations d’engagement ont été transférées depuis l’action 1 « soutien aux entreprises » vers l’action 9 « appui aux financements bancaires » du programme 123 « conditions de vie outre-mer », afin de rétablir le montant en autorisations d’engagement 2017 et poursuivre le financement du mécanisme de l’équivalent fonds vert pour le climat au bénéfice des collectivités françaises du Pacifique.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 89 -->
 
 - l’amendement gouvernemental AN n° II-20 qui a conduit à la minoration de 1 307 342 € en AE/CP des crédits du programme. Cette réfaction a été imputée selon la répartition suivante :
 
@@ -2776,7 +2690,6 @@ Les mouvements réglementaires intervenus en gestion sur le programme 123 repré
 - 60,45 % en AE et 69,3 % en CP de rattachements de fonds de concours dont 45 % en AE et 51,7 % en CP au titre du fonds de solidarité de l’Union européenne (FSUE) destiné à financer les actions d'urgence et de remise en état à la suite du passage en 2017 des ouragans Irma dans les régions ultrapériphériques françaises de Saint-Martin et de la Guadeloupe ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - 30,95 % en AE et 35,33 % en CP de crédits ouverts en loi de finances rectificatives afin de procéder :
 
@@ -2805,7 +2718,6 @@ Les mouvements réglementaires intervenus en gestion sur le programme 123 repré
 - l’acquisition de masques, cartouches, capteurs et autres équipements individuels à la suite de la recrudescence de l’échouage sur le littoral antillais des algues Sargasses. Ce transfert a été établi au profit du programme 161 « Sécurité civile ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 91 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2828,7 +2740,6 @@ Ces contributions diverses représentent  74,55 %  en AE / CP des fonds de conco
 - 0,3 M€ en AE/CP correspondant à la collecte des redevances des navires seychellois liées au régime d’accès UE/Seychelles pour les eaux de Mayotte (redevance thonières).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ces actions exceptionnelles constituent  25,45 %  en AE / CP des fonds de concours rattachés.
 
@@ -2857,7 +2768,6 @@ Ces dégels ont permis de financer pour partie deux dépenses non budgétées, �
 Parallèlement, il a été procédé à plusieurs mouvements de fongibilité sur le programme afin de répondre aux besoins et d’optimiser la dépense en fonction du calendrier et des rythmes de consommation constatés.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 93 -->
 
 ### Avertissement :
 
@@ -2872,7 +2782,6 @@ Ainsi, le BOP Guadeloupe a procédé en 2018 à 20,4 M€ de retraits d’engage
 Le résultat du retraitement de ces données, tant en imputation qu’en montant, est recensé dans le tableau ci-après et permet de distinguer, pour l’ensemble du programme, les consommations 2018 au regard des crédits ouverts en loi de finances initiale pour 2018, déclinées par catégories de dépenses :
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 95 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -2907,7 +2816,6 @@ Le résultat du retraitement de ces données, tant en imputation qu’en montant
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p096-t161 pages=96 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2943,7 +2851,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 97 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2974,7 +2881,6 @@ Les restes à payer progressent par rapport à l’exercice précédent de 6,63 
 - Action 8 « Fonds exceptionnel d’investissement » : + 5,9 %.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3009,7 +2915,6 @@ Ces consommations résultent d’imputations erronées.
 D’une part seul l’opérateur LADOM (L’Agence de l’outre-mer pour la mobilité) se voit allouer une subvention pour charges de service public, imputée sur l’action 2 du programme 138 de la mission outre-mer, d’autre part, seuls des crédits d’intervention sont versés au titre de la ligne budgétaire unique.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 99 -->
 
 <!-- tableau id=p099-t151 pages=99 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3047,7 +2952,6 @@ La Martinique  a quant à elle connu une amélioration de sa consommation de plu
 Par ailleurs, au sein de cette enveloppe, 0,31 M€ en AE et 0,28 M€ en CP ont été consacrés à la politique en faveur du logement menée par la collectivité territoriale de Saint-Pierre-et-Miquelon, compétente juridiquement en la matière. Cette dotation a essentiellement permis le financement d’actions d’aides en matière d’amélioration de l’habitat.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Aide aux ménages de Guadeloupe et de Martinique pour l’acquisition de terrains dans la zone des cinquante pas géométriques 0,01 M€ en AE= CP
 
@@ -3092,7 +2996,6 @@ Parmi les raisons principales de cette baisse du nombre de logements financés, 
 - le report en 2019 de 3 opérations programmées en Guyane pour 310 logements locatifs
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 101 -->
 
 Ainsi, le nombre de logements neufs financés diminue en Guadeloupe (488 en 2018 contre 841 en 2017), en Martinique (564 en 2018 contre 816 en 2017) et en Guyane (1033 en 2018 contre 1247 en 2017), pour les raisons évoqué supra.
 
@@ -3126,7 +3029,6 @@ La Guyane concentre l’essentiel  de la hausse des crédits consommés en AE, p
 Afin de réaliser la rénovation du patrimoine de l'ex SAHLM qui connaissait depuis plusieurs années un déficit d'entretien pouvant conduire à mettre en cause la sécurité des locataires, le représentant de l’État dans le département a accepté, à titre exceptionnel, de porter le taux de subvention à 40 % du coût prévisionnel des travaux pour des opérations réalisées sur des immeubles anciens ou très dégradés par la signature d'un protocole entre l’État, les bailleurs et les différents partenaires en 2010.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La SEMSAMAR, qui a récupéré les immeubles les plus dégradés issus du parc de la SA HLM, a entrepris en 2018 de très importants travaux de réhabilitation sur ces immeubles, ce qui explique également que le coût moyen par logement augmente fortement.
 
@@ -3168,7 +3070,6 @@ Les seuls mouvements réalisés au titre de 2018 font apparaître une exécution
 En Martinique, qui connaît la plus forte progression en AE, les crédits ont été consacrés à une opération au Lorrain (Crochemort-Redoute) et une au Schoelcher (Batelière).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 103 -->
 
 A Mayotte, 7,7 M€ ont été engagées afin de financer 14 études pré-opérationnelles, cinq opérations en phase travaux et un appui à la mise en œuvre d’un Plan communal de lutte contre l’habitat indigne.
 
@@ -3209,7 +3110,6 @@ En Guyane, l’accélération du rythme de consommation des AE s’explique par 
 Bien que le niveau des engagements ait progressé à la Réunion en 2018  (+17%), seuls 3 M€ ont pu être engagés sur les 11 M€ programmés, du fait de l’impossibilité juridique d’engager la subvention de 8 M€ au titre de l’opération « Quadrilatère Océan », visant à aménager et équiper des terrains, en vue de la réalisation d’un programme de commerce, de bureaux de logements d’hôtels et de parkings dans le centre-ville de Saint-Denis. Une demande de dérogation est à l’étude afin de permettre le report de cette opération pour 2019.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 A Mayotte, 3,2 M€  en AE ont été consommées en 2018, soit une progression de 42 % par rapport à 2017. Ces crédits ont permis de financer onze études pré-opérationnelles (dont quatre pour l’Établissement public foncier et d’aménagement de Mayotte ou EPFAM) et trois opérations en phase de travaux.
 
@@ -3257,7 +3157,6 @@ L’écart constaté entre les montants programmés en LFI et l’exécution de 
 Le montant consacré aux dépenses de fonctionnement s’élève à 25 527 647 € en AE et 25 401 010 € en CP, après retraitement des imputations du fait d’erreur dans le choix des catégories.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 105 -->
 
 L’écriture corrective d’un montant de 1 773 797 € s’explique par le fait qu’aucune subvention pour charges de service public (catégorie 32) n’est portée par le programme 123. Cette dépense a été réimputée à la catégorie 63 « transferts aux collectivités » au titre des opérations contractualisées.
 
@@ -3296,7 +3195,6 @@ Il s’agit notamment de dépenses liées à diverses manifestations ainsi que d
 Il s’agit en réalité de dépenses réalisées au titre des opérations contractualisées et donc d’une erreur dans le choix de la catégorie. Ces dépenses ont été réintégrées à la catégorie 63 – opérations contractualisées – contrat dans les collectivités d’outre-mer.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p106-t151 pages=106 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3330,7 +3228,6 @@ Le montant des dépenses consacrées aux contrats de projets État / Région s�
 - La Réunion : 0,8 M€
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 107 -->
 
 Le montant cumulé des engagements s’élève à 142,2 M€, soit un taux d’engagement de 41,6 %. Le montant cumulé des mandatements est de 56,9 M€ en CP, soit un taux de couverture des engagements de  40 % :
 
@@ -3359,7 +3256,6 @@ Les seuls mouvements réalisés au titre de 2018 font apparaître une exécution
 Les engagements 2018 ont essentiellement porté sur le secteur agricole (2,2 M€) et notamment le renouvellement du potentiel de production de la canne à sucre, le soutien à la recherche, l’innovation et les filières d’excellence (1,9 M€), l’observatoire des requins (0,7 M€).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Des redéploiements de crédits ont été opérés entre actions depuis les crédits CPER, notamment au profit de l’action 1, ce qui a conduit à reporter certaines opérations CPER de 2018 à 2019 (0,9 M€). La consommation est toutefois en hausse par rapport à 2017.
 
@@ -3384,7 +3280,6 @@ Le montant des dépenses consacrées aux contrats dans les collectivités d’ou
 [^9]: 9 Pour rappel : le conseil interministériel outre-mer (CIOM) 6 novembre 2009 avait acté la mise en place d’un transfert de crédits des programmes 150, 113, 102, 103 et 112 vers le programme 123 pour un montant global débasé de 53,6 M€ en AE de (2011 à 2013) et de 53,6 ME en CP de (2011 à 2016). A la fin de l’année 2013, date de la dernière prise en compte au titre de ces transferts de crédits, 42,4 M€ avaient été engagés, soit un taux d’exécution de 79 %. Enfin, il convient d’indiquer que deux opérations de l’ancien contrat de développement Saint-Martin ont été soldées pour un montant de 1,14 M€ depuis l’UO préfecture de la Guadeloupe.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 109 -->
 
 <!-- tableau id=p109-t140 pages=109 -->
 - **Titre** : Les engagements et mandatements relevant du P123 ont été effectués selon la répartition suivante :
@@ -3428,7 +3323,6 @@ Les seuls mouvements réalisés au titre de 2018 font apparaître une exécution
 Le taux d’engagement du contrat de développement est de 96% au 31 décembre 2018, date à laquelle il est arrivé à échéance. Le taux de mandatement s’élève à 98% des montants engagés. 2018 était la dernière année de ce contrat.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Au total, les  secteurs essentiels que sont la santé, le social et les infrastructures auront bénéficié de  de plus des trois-quarts (77 %) du montant total alloué au contrat de développement sur une période de 7 ans,  comme suit :
 
@@ -3481,7 +3375,6 @@ Depuis 2015, 32 opérations ont été engagées sur cette version du contrat de 
 En 2018, 9 nouvelles opérations ont été engagées pour une participation État de 5,4 millions d’euros.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 111 -->
 
 Le montant cumulé des crédits engagés au titre des deux contrats de projets s’élève au total à 79,9 M€, soit un taux d’engagement de 45%. Le montant cumulé des crédits mandatés sur cette période s’élève à 28,4 M€, soit un taux de mandatement de 36% sur le montant des AE engagées.
 
@@ -3502,7 +3395,6 @@ Polynésie française : 5,5 M€ ont été mandatés dans le cadre du précéden
 Nouvelle-Calédonie : 10,6 M€ de CP ont été consommés sur les anciens contrats de développement 2011-2016. Les mandatements concernent principalement l’accès au logement (2,6 M€), l’aménagement des routes et des ouvrages d’art (2,7 M€), des infrastructures d’eau et d’assainissement (2 M€), les actions en faveur de la jeunesse l’éducation (1,4 M€).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### OPÉRATIONS NON CONTRACTUALISÉES (AE = 28 M€ / CP = 13 M€)
 
@@ -3515,7 +3407,6 @@ La consommation de ces crédits en 2018 est retracée dans le tableau ci-dessous
 - la mise en place de crédits sur des fonds de concours pour les nouveaux dispositifs d’aide à la filière bois en Guyane (cf. infra) et les opérations de désenclavement numérique dans les COM ; (cf. infra).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 113 -->
 
 #### Plan séisme Antilles (PSA) :
 
@@ -3550,7 +3441,6 @@ Après retraitement des données afin de faire apparaître de manière distincte
 - Guadeloupe : 20 0000 € pour la « modélisation conceptuelle de la réactivation du système hydrothermal de la soufrière » ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Guyane : 14 820,61 € dont le solde dû à l’institut Pasteur dans le cadre du projet « impact climat dengue » ;
 
@@ -3601,7 +3491,6 @@ L’Initiative Française pour les Récifs Coralliens (IFRECOR) mobilise plusieu
 - le marché (à bons de commande) 2018-2021 relatif à la mission d’assistance technique et en communication auprès du secrétariat de l’IFRECOR (80 863 € AE / 68 554,90 € CP) ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 115 -->
 
 - au titre du programme d’action 2016-2020 de l’IFRECOR, des conventions de subvention sont en cours avec l’École Pratique des Hautes Études -EPHE (55 000 € AE / 40 000 € CP), le Muséum national d'histoire naturelle -MNHN (13 125 € AE / 13 125 € CP), le Comité français de l’Union internationale pour la conservation de la nature -UICN (94 125 € AE / 75 450 € CP), l’Université de Bretagne occidentale (20 800 € AE et 10 000 € en CP) ;
 
@@ -3632,7 +3521,6 @@ Dans le cadre du Plan eau, dont les actions sont destinées à garantir des serv
 Enfin, le programme Ecophytodom , qui vise à la collecte, au traitement et à l’élimination des produits phytosanitaires interdits et non utilisables et emballages vides de produits phytosanitaires (PPNU - EVPP), se poursuit. La Guyane a engagé  13 480 € en AE et mandaté 11 647 € en CP destinée à solder la subvention accordée en 2017 à la chambre d’agriculture de Guyane pour la campagne PPNU. Par ailleurs, la Martinique a engagé 15 000 € en AE au titre de la convention APROMAR pour la mise en œuvre d’un dispositif de collecte pérenne des déchets d’origine agricole en Martinique et mandaté 13 062,91 € afin de solder la convention  APROMAR 2017. La Guadeloupe a mandaté 20 204,17 € pour solder l’opération EVPP engagée en 2017 et portée par la chambre d’agriculture.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Actions en faveur du développement économique AE = 1 938 992 € CP = 3 441 221 €
 
@@ -3673,7 +3561,6 @@ Une convention a par ailleurs été conclue avec Atout France destinée à mettr
 Enfin, 24 000  € en AE/CP ont été consommés pour une étude sur la valorisation de la gastronomie et des arts culinaires en outre-mer.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 117 -->
 
 <!-- tableau id=p117-t162 pages=117 -->
 - **Titre** : ACTION N° 03 Continuité territoriale
@@ -3717,7 +3604,6 @@ CATÉGORIE 61 – TRANSFERTS AUX MÉNAGES
 Les crédits de l'action 03 « Continuité territoriale » du programme 123 « Conditions de vie outre-mer » sont principalement destinés à financer le fonds de continuité territoriale (FCT). Aux termes de l'article L. 1803-1 du code des transports, la politique nationale de continuité territoriale doit en effet tendre « à rapprocher les conditions d'accès de la population aux services publics de transport, de formation, de santé et de communication de celles de la métropole, en tenant compte de la situation géographique, économique et sociale particulière de chaque collectivité territoriale d'outre-mer ».
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Elle se traduit par le versement d'aides aux particuliers résidents des outre-mer pour le financement des déplacements vers la métropole et, pour les personnes en formation professionnelle en mobilité, par la prise en charge de leurs frais d’acheminement vers les lieux de formation. Les aides de continuité territoriale sont précisées dans la loi n°2009-594 du 27 mai 2009 pour le développement économique des outre-mer (LODEOM) et codifiées aux articles L 1803-1 à L 1803-9 du code des transports.
 
@@ -3746,7 +3632,6 @@ Il a été observé  un retour à la hausse du dispositif ACT, lié notamment, c
 En Nouvelle-Calédonie :   En 2018, le bilan de l’activité s’est élevé à 3 099 873 € en AE=CP, contre 2 864 172 € en AE et 2 863 044 € en CP en 2017, soit une augmentation de 8,2 %. Le taux d’exécution 2018 rapporté aux crédits inscrits en programmation budgétaire initiale (3 101 000 €) est de 99,9 %.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 119 -->
 
 - sur l’ACT – Bureau d’aide au passage aérien (BAPA) : En 2018, 723 744,51 € ont été mobilisés en AE et en CP pour le financement d’une partie des titres de transport des personnes résidant en Nouvelle-Calédonie pour rejoindre le territoire métropolitain. Ce montant correspond à 1 689 bons émis et « réalisés », c’’est à dire utilisés. Pour rappel, 1 640 bons avaient été émis en 2017, ce qui confirme une inversion à la hausse de ce dispositif ;
 
@@ -3769,7 +3654,6 @@ Le nombre de bénéficiaires a augmenté de 11% (+ 69 bénéficiaires). Cela s�
 Le nombre de bénéficiaires de ce dispositif a augmenté de près de 41% (+ 50 bénéficiaires) par rapport à l’année 2017 et ce, pour les deux volets : formation professionnelle (+48%) et concours (+34%). Compte tenu de la baisse des tarifs aériens, cette hausse se traduit un peu moins en terme budgétaire (+27%). L’information médiatique liée à la mise en place des dispositions de la loi égalité réelle explique cette augmentation. S’agissant du volet concours, l’ouverture de la possibilité pour les personnes éligibles d’être remboursé (10 bénéficiaires en 2018) a contribué à l’augmentation. Le volet formation a été marqué par la mise en place des premières mesures prises dans le cadre de la convention de partenariat entre l’État, LADOM et la Polynésie française (12 mesures 2018).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Passeport pour la mobilité en stage professionnel
 
@@ -3815,7 +3699,6 @@ Au total, sur le périmètre COM, la consommation s’est élevée, au total à 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 121 -->
 
 Ces crédits ont permis de financer 41 816 mesures de déplacement dans les départements d’outre-mer, réparties comme suit :
 
@@ -3843,7 +3726,6 @@ Le désenclavement de certaines collectivités d’outre-mer est soutenu par l�
 Cette dépense à été imputée par erreur à la catégorie 32, subvention pour charges de service publique, sur laquelle ne peuvent s’imputer que les subventions versées aux opérateurs de l’État.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Concernant la desserte maritime de Saint-Pierre-et-Miquelon, dans le cadre de la délégation de service public (DSP) relative au transport international (lot 1) et inter-îles (lot 2) de fret conclue le 7 novembre 2016, pour une période courant de 2017 à 2020 et couvrant la liaison Halifax-Saint-Pierre pour un volume minimal de 50 rotations par an, et la liaison St Pierre -Miquelon pour 70 rotations maximum, une dotation de 6 425 183,97 € en AE=CP a été déléguée à la collectivité territoriale.
 
@@ -3878,7 +3760,6 @@ CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITÉS
 - 4 692,80 € pour la ligue calédonienne de surf.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 123 -->
 
 ### Dotation de crédits spécifiques en Polynésie Française AE =CP : 50 000 €
 
@@ -3905,7 +3786,6 @@ L’ensemble des secteurs culturels est éligible (théâtre, cinéma, danse, mu
 Au 31 décembre 2018, l’enveloppe budgétaire réalisée s’est élevée à 1 404 460 € en AE et 1 325 123 € en CP qui témoigne, à l’instar de l’exercice 2017, de l’utilité et de l’attractivité suscités par ce dispositif dans les territoires d’outre-mer.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits engagés et mandatés pour ces dispositifs en 2018 se répartissent comme suit :
 
@@ -3960,7 +3840,6 @@ Ces déplacements ont concerné l’hexagone pour 26 % et la zone régionale pou
 Après retraitement des données du fait d’erreur d’imputation, le montant des engagements s’élèvent à 120 831 € et celui des mandatements à 77 159 €.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 125 -->
 
 Ces dépenses correspondent notamment aux engagements et mandatements réalisés au profit  :
 
@@ -4000,7 +3879,6 @@ En application de l’Accord de l’Élysée du 17 mars 2017, texte en faveur du
 #### Allocations aux personnes âgées et handicapées (1 700 000€)
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Jusqu’en 2011, les allocations d’aide aux personnes âgées et handicapées faisaient l’objet d’un traitement pluriannuel dans le cadre des contrats de développement signés entre l’État et le Territoire. Lors de la négociation du contrat de développement 2012-2016, il a été décidé de ne plus les y intégrer, mais de créer un pacte social. Ce dernier, qui regroupe les aides aux personnes âgées et handicapées, a fait l’objet de deux conventions annuelles pour 2013 et 2014, puis d’une convention pluriannuelle pour 2015-2017, prorogé par avenant pour une durée de 2 ans. Le financement du Pacte social est assuré à 80 % par l’État et 20 % par le Territoire. Ces aides concernent les personnes âgées bénéficiaires d’une aide vieillesse (absence de revenus ou sous conditions, revenus inférieur à 60 000 Francs Pacifique soit 502,81 €)
 
@@ -4037,7 +3915,6 @@ Un dernier versement est prévu à la notification du marché.
 La contribution financière de l’État au budget du régime de solidarité de la Polynésie française est encadrée par une convention du 16 avril 2015, signée par le Premier Ministre et le Président de la Polynésie française. En application de cette convention, le Pays s’est engagé à poursuivre les réformes structurelles nécessaires au redressement des comptes sociaux du Territoire. En contrepartie, l’État verse une dotation annuelle de 12 M€ pendant 3 ans. La convention a été prolongée par avenant d’une année dans les mêmes termes financiers qui ont prévalu précédemment pour couvrir 2018. Ce financement s’effectue en deux versements de 6 M€, actés par un comité de pilotage co-présidé par le Haut Commissaire de Polynésie française et le Président du Pays et associant notamment les services des ministères des affaires sociales, des outre-mer et du budget. Au titre de 2018, 12 000 000 € en AE/CP ont été délégués et intégralement consommés.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 127 -->
 
 CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -4074,7 +3951,6 @@ Par ailleurs, d’autres actions ont été financées directement notamment dans
 Fonds d’aide aux échanges artistiques et culturels pour l’outre-mer (FEAC) Créé par protocole d’accord interministériel (Outre-mer / Culture) en 1999, le FEAC favorise les échanges et la circulation des œuvres et des artistes et de fait leur visibilité. Ce fonds est doté à parité par le ministère chargé de l’outre-mer et par le ministère chargé de la culture. Les décisions sont prises en commission sur avis des directions des affaires culturelles des départements, des directions centrales spécialisées (musique, théâtre, danse, musées notamment) et du ministère des outre-mer.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le protocole initial a été revu en 2017 et signé le 13 février par les deux ministères afin de l’adapter à l’évolution des pratiques culturelles et répondre aux demandes récurrentes des associations. Ainsi, les subventions attribuées dans le cadre des échanges culturels sont désormais calculées sur les frais de transport des personnes et des matériels. De même, le périmètre du fonds est élargi, les échanges avec les pays étrangers (autres que les pays d’Europe et les pays de l’environnement régional) peuvent désormais donner lieu à subvention. Enfin, la liste des projets qui peuvent faire l’objet de l’aide, intègre la formation des artistes, les projets audiovisuels et les projets relatifs au patrimoine matériel et immatériel. Le fonds global a été abondé de 200 K€ en 2018 par les 2 ministères portant à 400 K€ le niveau d’engagement en vue de réaliser plusieurs projets artistiques et culturels.
 
@@ -4100,7 +3976,6 @@ Le ministère des outre-mer accorde des subventions pour la réalisation de proj
 Après retraitement des erreurs d’imputation des engagements et des paiements, le total des dépenses sur l’action n°6 s’élève en AE à 323 395 812 € et 267 564 872 € en CP.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 129 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4141,7 +4016,6 @@ Les dotations ont notamment permis de financer les programmes suivants  :
 - Saint-Pierre-et-Miquelon : 18 168 € en AE et9 165 € en CP pour l’acquisition de divers matériels, dont la moitié pour l’acquisition d’une tente de secours ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Wallis-et-Futuna : 105 764 € en AE et 108 183 € en CP pour financer des équipements et du matériel à destination des deux centres de secours. Une dotation exceptionnelle de 20 000 € a été allouée dans le cadre de la sortie de crise qui opposait l’Administration supérieure aux sapeurs pompiers ;
 
@@ -4179,7 +4053,6 @@ Le montant des dépenses consacrées au fonds de secours s’élève 20 074 362 
 Le fonds de secours pour l’outre-mer est un dispositif de soutien aux sinistrés de catastrophes naturelles, porté financièrement par le ministère des outre-mer. Il permet à l’État de mobiliser une aide d’urgence et de prendre en charge l’indemnisation partielle des biens mobiliers des particuliers non assurés, des dégâts causés à l’agriculture et aux infrastructures et équipements des collectivités territoriales.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 131 -->
 
 L’objet du fonds de secours est double :
 
@@ -4212,7 +4085,6 @@ Le fonds de solidarité de l’Union européenne (FSUE) a été mis en place en 
 La commission européenne a octroyé au ministère des outre-mer une contribution financière de 48 906 075 € en AE = CP à la suite du passage des ouragans Irma et Maria sur la Guadeloupe et Saint Martin en 2017. La consommation sur ce fonds de solidarité au titre de l’exercice 2018 s’élève à 14 890 603 € en AE et 12 968 405 € en CP.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 TRANSFERT AUX COLLECTIVITÉS TERRITORIALES AE =  288 003 495 €     CP =  240 312 701 €
 
@@ -4251,7 +4123,6 @@ Dotation spéciale de construction et d’équipement des lycées et collèges e
 Dans ce cadre, 45,6 M€ ont été engagés au titre de la construction du collège de Saint Laurent du Maroni VI (13,6 M€) et le lycée de Maripasoula (32 M€), alors que 9,12 M€ ont été mandatés.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 133 -->
 
 Dotation globale de construction et d'équipement des collèges de Nouvelle-Calédonie (DGCEC) : AE/ CP = 11 618 581 €
 
@@ -4284,7 +4155,6 @@ Cette contribution de l’État a été décidée par la loi n° 94-99 du 5 janv
 6 737 648 € ont été consommés au titre de ce dispositif.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Aide à la reconversion de l’économie polynésienne (ex-DGDE) : AE = 146 957 908 € CP = 149 330 319 €
 
@@ -4343,7 +4213,6 @@ Parmi les chantiers structurants engagés en 2018, on recense :
 - Depuis sa création, 610 opérations ont été engagées sur ce dispositif pour un montant total de participation État de 391,5 millions d’euros.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 135 -->
 
 <!-- tableau id=p135-t162 pages=135 -->
 - **Titre** : ACTION N° 07 Insertion économique et coopération régionales
@@ -4392,7 +4261,6 @@ Ces crédits ont, entre autres, permis  de financer :
 - les dépenses dédiées à l’organisation de la conférence de coopération régionale Antilles-Guyane(CCRAG) organisée en Martinique du 3 au 5 octobre 2018. (135 143 € )
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Les dépenses liées à l’organisation de trois réunions internationales en Guyane :
 
@@ -4440,7 +4308,6 @@ En 2018, le montant des crédits d’intervention consommés par les Fonds de co
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 137 -->
 
 Les projets financés en 2018 portent sur des domaines très diversifiés, tels que le développement économique, l’environnement, la santé, la culture, la sécurité, la biologie, ou les transports. Parmi les projets financés, peuvent être cités :
 
@@ -4481,7 +4348,6 @@ Les projets financés en 2018 portent sur des domaines très diversifiés, tels 
 - l’organisation d’un concours culinaire régional à Saint-Pierre-et Miquelon, ouvert aux chefs des Provinces de l’Atlantique. À ce titre, une subvention de 10 135 € a été accordée au Foyer Socio-éducatif du lycée Émile Letournel.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p138-t162 pages=138 -->
 - **Titre** : ACTION N° 08 Fonds exceptionnel d'investissement
@@ -4519,7 +4385,6 @@ L’écart constaté entre la LFI 2018 et l’exécution sur cette action résul
 - pour les CP : de retard pris dans la passation de marchés (mises en concurrence réalisées en novembre ou décembre impactant de fait la possibilité de verser des avances), des mouvements sociaux mentionnés supra qui ont lourdement perturbé le fonctionnement des services instructeurs, du référendum en Nouvelle-Calédonie qui a mobilisé les services d’une partie des collectivités.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 139 -->
 
 Son intervention est également requise dans le cadre du cofinancement des différents contrats de redynamisation des sites de défense (CRSD Martinique, Polynésie française) ou des plans locaux de redynamisation (PLR Guadeloupe, Réunion) conclus ou en cours de négociation. Ces contrats ou plans locaux ont pour ambition de doter les territoires concernés de nouveaux atouts économiques et touristiques en compensation de la déprise territoriale des sites de défense.
 
@@ -4552,7 +4417,6 @@ Au titre du plan de rattrapage « stricto sensu », 42 opérations ont bénéfic
 En 2018, l’exécution des engagements est répartie de la manière suivante, par territoire puis par thématique :
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 À titre d’exemple, les autorisations d’engagement consommées en 2018 ont concerné notamment :
 
@@ -4597,7 +4461,6 @@ Le FEI est intervenu également dans le cadre du contrat de redynamisation des s
 - création de zones d’activités économiques (ZAE);
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 141 -->
 
 - requalification de zones et aménagements urbains ;
 
@@ -4640,7 +4503,6 @@ CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 Depuis 2011, la bonification est réservée exclusivement au secteur public via le prêt conventionné locatif (PCL, prêt bonifié), conformément aux orientations adoptées par le conseil d’administration de l’agence du 3 février 2011. Un redéploiement des crédits a donc été opéré vers l’intervention de l’Agence française de développement (AFD) auprès des collectivités locales. Les prêts aux entreprises et au secteur privé (PAI) ont ainsi été supprimés et remplacés par des prêts aux conditions de marché pour les entreprises et les banques. En conséquence, seule une consommation de CP a été enregistrée en 2018, à hauteur de 0,045 M€ correspondant aux prêts octroyés en 2010.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 CATÉGORIE 63 – TRANSFERTS AUX COLLECTIVITÉS
 
@@ -4661,7 +4523,6 @@ Tous prêts bonifiés confondus, il est observée une augmentation du nombre d�
 Au global, pour 1 € de bonification utilisée pour les interventions en prêts, l’AFD a octroyé près de 10 € de financements, pour 23 € d’investissements réalisés par ses contreparties. Par ailleurs, sur les 4 M€ de subvention délégués en 2018, les autorisations d’imputation atteignaient 3,1 M€ au 31/12/ 2018, et la programmation de l’AFD 3,2 M€. L’Agence poursuit également le déploiement de l’assistance technique au syndicat intercommunal des eaux et d’assainissement de Mayotte (SIEAM) (2,5 M€ de subvention octroyés en 2017), et la mobilisation des fonds du comité interministériel des outre-mer (CIOM) pour l’AMO Fonds vert Pacifique, et l’AMO aux collectivités locales en difficultés (3,3 M€ délégués en 2017).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 143 -->
 
 ### Répartition des prêts secteurs publics bonifiés (hors PSP-Vert)
 
@@ -4683,7 +4544,6 @@ A l’inverse, la Réunion et la Nouvelle-Calédonie continuent de concentrer de
 Les communes ont été les premières bénéficiaires des octrois en PSPB en nombre de projets (33 concours, soit 64% des octrois), et en volume d’engagements (84 M€).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Sur ces 33 projets, l’Agence a octroyé 24 concours à des communes de moins de 10 000 habitants, pour près de 29 M€ de prêts bonifiés (montant moyen de 1,2 M€), mobilisant 3,8 M€ de bonification. Les grandes communes ont bénéficié de 9 prêts bonifiés (contre 4 en 2017), pour plus de 54 M€ d’engagements (24 M€ en 2017), et grâce à 3,3 M€ de bonification (0,2 M€ en 2017). Ce segment de l’activité est en forte croissance en 2018, et porté par les financements des communes du Tampon (19 M€) et de Saint-Pierre (15 M€) à la Réunion, ainsi que de Mamoudzou (10 M€) à Mayotte.
 
@@ -4700,7 +4560,6 @@ Les projets financés par l’AFD en 2018 ont majoritairement porté sur le cofi
 Enfin, les projets eau et assainissement ont représenté plus de 15% des engagements bonifiés en 2018 (34 M€) et ont mobilisé 12% de l’enveloppe de bonification, soit 1,7 M€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 145 -->
 
 ### Bonification des Prêts Secteur Public Verts (PSP-Vert)
 
@@ -4740,7 +4599,6 @@ Enfin la TEP, société publique assurant le transport de l’électricité en P
 Un peu plus de 60% des projets financés en PSP-Vert ont porté sur des investissements contribuant à l’atténuation du changement climatique : petites centrales hybrides en Polynésie, structures de production d’énergie renouvelable (éoliennes et photovoltaïques) en Guadeloupe, rénovation de réseaux de transport d’énergie, éclairage public, en Guadeloupe et à Mayotte, mobilités propres à la Réunion, aménagement urbain durable en Calédonie, etc.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 40% des projets ont permis de financer des investissements d’adaptation, ou des projets mixtes cumulant adaptation, biodiversité, atténuation. A Schœlcher en Martinique, la commune a pu financer les travaux de protection contre les crues de la rivière Case-Navire, celles-ci constituant un risque majeur pour les populations et infrastructures à proximité lors du passage de cyclones. De même, la commune du Tampon à la Réunion a financé la remise en état des équipements communaux à la suite  du passage du cyclone Berguitta grâce au PSP-Vert.
 
@@ -4770,7 +4628,6 @@ L’affectation d’une partie importante de l’enveloppe sur l’appui St-Mart
 Au 31 décembre 2018, les trois quarts de l'enveloppe sont programmés, soit 1,5 M€. L’essentiel des appuis sont programmés au bénéfice de collectivités mahoraises, au vu de l’ampleur des besoins identifiés (retards sur les plans climat-air-énergie territoriaux (PCAET), maîtrises d'ouvrages faibles, enjeux financiers liés aux économies d’énergie, etc.). Ces appuis représentent 1,3 M€, et sont mis en œuvre en partenariat avec l’Agence de l’environnement et de la maîtrise de ‘l’énergie (ADEME), et en dialogue étroit avec la direction de l’environnement, de l’aménagement et du logement (DEAL). Deux projets à la Réunion ont également été programmés fin 2018, à hauteur de 73 k€. A Mayotte, une phase complémentaire de 400 k€a été programmée début 2019 et est en cours de validation par la préfecture. Au total, avec ce premier exercice 2018, on constate un rythme d’écoulement de 15 à 18 mois sur cette enveloppe Fonds vert DOM.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 147 -->
 
 - Utilisation des fonds CIOM
 

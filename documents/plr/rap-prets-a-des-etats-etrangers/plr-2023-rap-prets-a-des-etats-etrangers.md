@@ -112,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts à des États étrangers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -151,7 +150,6 @@ La quatrième section est :
 Nature des crédits inscrits : les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -196,7 +194,6 @@ L’écart entre le solde prévu et le solde réalisé provient du niveau de dé
 - un protocole en Serbie finançait un projet dont la réalisation intégrait un aléa politique en 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La sous consommation en crédits de paiement s’explique par les aléas sous-jacents aux prévisions initiales. Les prévisions des décaissements de crédits de paiement se fondent sur des hypothèses de rythme de mise en œuvre des projets qui peuvent être difficiles à prévoir, notamment dans le cas de très gros projets soumis à une part d’aléas et en particulier dans le contexte actuel.
 
@@ -213,7 +210,6 @@ Les recettes liées au remboursement anticipé de ressources à condition spéci
 L’écart entre le solde prévu et le solde réalisé provient, en l’absence de dépenses sur le programme 854, de l’encaissement anticipé en 2023 des recettes dont les échéances étaient prévues en 2024, conformément à la décision de l’Eurogroupe.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -246,14 +242,12 @@ L’écart entre la prévision (69,04 M€) et l’exécution (66,74 M€) a deu
 Les recettes liées au remboursement anticipé de ressources à condition spéciale (RCS) sont conformes à la prévision.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### Justification de l’écart entre le montant des recettes constatées et le montant des recettes prévues au titre de la section n° 4
 
 Les recettes perçues en 2023 correspondent à l’encaissement anticipé des échéances prévues pour 2024 (1 140,5 M€), sur la demande de la Grèce et avec l’accord de l’Eurogroupe.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -294,7 +288,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -318,7 +311,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -351,7 +343,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 851 : Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -378,7 +369,6 @@ Ces interventions répondent aux orientations de l’aide française, avec un ac
 La trajectoire dynamique a été revue en 2023 avec une capacité d’engagement de 1 Md€ inscrite en loi de finances. Compte tenu de la multiplicité des secteurs d’intervention, de la grande variabilité des budgets octroyés et des spécificités des pays aidés, il est difficile de définir des indicateurs représentatifs de la performance intrinsèque des projets. L’indicateur retenu intègre une évaluation de la performance dans la sélection des dossiers en amont. Il mesure la conversion de protocoles de prêts en contrats signés et par conséquent le niveau de décaissement des crédits engagés, chaque décaissement étant soumis au respect de critères prédéfinis lors de l’engagement des crédits (part française, adaptation du projet au besoin exprimé). Les services économiques se mobilisent pour faciliter la conclusion des contrats et la concrétisation des projets.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -391,7 +381,6 @@ La trajectoire dynamique a été revue en 2023 avec une capacité d’engagement
 ##### INDICATEUR 2.1 : Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -434,7 +423,6 @@ L’indicateur rend compte de la mobilisation effective des fonds correspondant 
 Différents facteurs exogènes, indépendants de l’activité du programme (diligence de l’administration étrangère, évolution de la conjoncture économique ou sécuritaire dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.) conditionnent pour une large part la concrétisation de ces décisions d’imputation, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets concernés. Le levier d’action du responsable de programme réside dans la sélection, l’instruction et le suivi des projets.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 55 % des onze protocoles de prêts signés au cours de l’année 2021 ont donné lieu à l’imputation d’un contrat avant fin 2023. Six protocoles ont fait l’objet d’une imputation deux ans après l’année de leur signature. Parmi les cinq protocoles signés en 2021 qui n’avaient toujours pas donné lieu à l’imputation d’un contrat dans les deux ans après la signature, quatre sont des protocoles d’accord de prêt entre la France et l’Ukraine pour lesquels les négociations des contrats commerciaux ont été mises en suspens depuis le début de la guerre en Ukraine, qui a affecté à la fois la capacité d’endettement de l’Ukraine et les capacités d’exécution des projets par les entreprises.
 
@@ -465,7 +453,6 @@ Ratio : numérateur : nombre d’engagements liés au climat sur l’année n-1 
 Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 43 % du montant total des engagements octroyés répondant à un objectif climatique : atténuation et/ou adaptation au changement climatique (au sens des marqueurs de Rio).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -500,7 +487,6 @@ Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 4
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -540,7 +526,6 @@ Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 4
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -573,7 +558,6 @@ Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 4
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 <!-- tableau id=p025-t171 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -607,7 +591,6 @@ Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 4
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p026-t153 pages=26 -->
 - **Titre** : Échéancier prévisionnel des crédits de paiement (CP) sur les autorisations d’engagement (AE) restant à couvrir au 31 décembre 2023 :
@@ -620,7 +603,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le volume des AE sur années antérieures non couvertes par des CP au 31 décembre 2023 correspond à la totalité des protocoles signés ; il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement ne se concrétiseront pas, soit dans le cadre d’un financement lié parce que le contrat commercial aura été remporté par des industriels non français, soit de manière générale parce que l’État receveur aura choisi d’autres formes de financement (y compris banques de développement). De plus, après entrée en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit. Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volant d’AE non couvertes par des CP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ### Justification par action
 
@@ -652,7 +634,6 @@ Le montant d’engagement présenté (224,9 M€ d’AE) résulte des engagement
 La consommation de CP représente 387,7 M€. La consommation en CP s’explique principalement par un décaissement important sur le projet Égypte (métro du Caire) à hauteur de 206 M€. Les écarts constatés entre la prévision et l’exécution s’expliquent par le fait que la concrétisation des intentions de financement liées à des opérations dans les États étrangers dépend de multiples facteurs exogènes (calendrier et priorités politiques du pays bénéficiaire, durée de la négociation, procédures de désignation des prestataires conformément aux règles locales, déroulement du projet lui-même, changement de la situation politique du pays) qui se répercutent sur les calendriers d’engagement et/ou de tirages. En 2023, la part de l’encours des prêts présentant des retards de paiement dans l’ensemble de l’encours des prêts aux États étrangers est de 132,8 M€ sur environ 3,730 M€ d’encours global, soit 3,56 %. Ce ratio est en baisse par rapport à celui de 2022 (4,2 %).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Enfin, en 2023, deux évaluations sur la part française ont été réalisées ou sont en cours de réalisation pour les projets suivants :
 
@@ -665,7 +646,6 @@ Enfin, en 2023, deux évaluations sur la part française ont été réalisées o
 # PROGRAMME 852 : Prêts à des États étrangers pour consolidation de dettes envers la France
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -690,7 +670,6 @@ Depuis plus de 20 ans, la majorité des restructurations de dette octroyées par
 Depuis 2003, les pays dont la dette n’est pas viable mais qui ne sont pas éligibles à l’initiative PPTE, sont traités conformément à l’approche d’Évian. Cette dernière consiste à accorder un traitement au cas par cas, en fonction du besoin du pays, sur la base de l’analyse de la soutenabilité de la dette du FMI et de la Banque mondiale. Ce traitement peut comporter une partie d’annulation si nécessaire. Il peut consister soit en un traitement de flux (traitement du service de la dette sur une période donnée pour les pays rencontrant des problèmes de liquidité), soit en un traitement en deux temps (pour les pays rencontrant des problèmes de solvabilité) : flux puis stock. Le dernier traitement de dette accordé par le Club de Paris selon les termes d’Évian l’a été en faveur du Suriname, au titre d’un accord conclu en juin 2022. La France a signé l’accord bilatéral formalisant cette restructuration en octobre 2022. Dans le contexte de la crise de la Covid-19, les membres du G20 et du Club de Paris ont décidé conjointement, en avril 2020, de proposer à 73 PFR éligibles, une suspension de leur service de la dette pour les aider à faire face à d’éventuels problèmes de liquidité (court terme). Prolongée à deux reprises, en janvier et en avril 2021, l’Initiative de suspension du service de la dette (ISSD) a été mise en œuvre entre le 1er mai 2020 et le 31 décembre 2021. Le Cadre commun pour les traitements de dette au-delà de l’ISSD (ou Cadre commun) a été adopté par les membres du Club de Paris et du G20 en novembre 2020, afin de répondre aux problèmes de soutenabilité de la dette de ces pays. Le Cadre commun vise à instaurer un nouveau modèle de restructuration des dettes, en incluant les pays du G20 non membres du Club de Paris et les créanciers privés, qui détiennent une part croissante des créances des PFR. À ce stade, quatre pays ont émis une demande officielle pour bénéficier d’une restructuration au titre du Cadre commun : l’Éthiopie, le Ghana, le Tchad et la Zambie.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 - S’agissant du Tchad, l’amélioration temporaire de la situation économique et financière du pays ne nécessite plus d’effort à court terme de la part des créanciers du Club de Paris ;
 
@@ -709,7 +688,6 @@ L’enjeu pour le Club de Paris et les créanciers du G20 va désormais consiste
 ##### INDICATEUR 1.1 : Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -744,12 +722,10 @@ Les DSA classent les PFR en trois catégories de risque de surendettement : éle
 Fin 2023 (analyses de viabilité de la dette mise à jour au 30 novembre), l’indicateur a atteint 50 %. Cette amélioration s’explique par le passage de la Mauritanie d’une situation de risque élevé de surendettement à une situation de risque modéré. Par ailleurs, le Ghana est désormais en situation de surendettement (auparavant en risque élevé), tandis que le Mozambique et le Tchad ont fait le chemin inverse. À court terme, le principal facteur à l’origine de cette situation difficile est l’environnement économique international, avec la succession de chocs multiples (crise sanitaire, guerre en Ukraine, ainsi que pour certains, des évènements climatiques extrêmes). Ces derniers ont occasionné une forte inflation, et en réponse une augmentation des taux d’intérêt, conduisant à une augmentation des besoins de financement publics (augmentation du service de la dette) et externe (pour les pays importateurs nets) et une appréciation du dollar vis-à-vis des monnaies moins fortes, dans un contexte de croissance molle.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 D’un point de vue général, parmi la trentaine de pays ayant bénéficié de l’initiative PPTE, la moitié sont aujourd’hui retombés en risque élevé ou en situation de surendettement. Ceci signifie que le FMI considère que ces pays ont entre 15 et 25 % de chance d’être confronté à un problème de liquidité ou de solvabilité dans les cinq prochaines années. À plus long terme, cette dégradation de l’endettement souverain des pays à faible revenu est due à des facteurs conjoncturels (telle que la crise financière de 2007-2008), à des événements climatiques et sécuritaires, ou encore à des dérapages budgétaires internes — des événements et évolutions sur lesquels notre politique de financement n’a que peu ou pas de prise. Par ailleurs, la vague d’endettement post-PPTE est principalement le fait de créanciers privés (vague de sorties des pays en développement sur les marchés financiers internationaux dans un contexte de taux très faible et d’appétit pour le risque sur la dernière décennie) et de créanciers bilatéraux émergents non membres du Club de Paris (Chine en tête), qui n’ont pas participé à l’initiative PPTE. Dans le même temps, depuis la mise en œuvre de l’initiative PPTE, les pays du G7 (et au-delà les créanciers du Club de Paris) et les institutions financières internationales ont pris des mesures pour éviter un réendettement démesuré des pays ayant bénéficié de l’initiative PPTE — à l’image par exemple de la règle implicite dite « doctrine Lagarde ». L’environnement économique international reste difficile et incertain, mais il est possible que les vulnérabilités sur la dette souveraine des pays les plus pauvres s’estompent à court terme. D’une part, le cycle d’augmentation des taux d’intérêt pour combattre l’inflation semble avoir atteint son point haut — ce qui a permis à des pays d’Afrique subsaharienne de procéder de nouveau à des émissions obligataires qui s’étaient arrêtées depuis début 2022 : Côte d’Ivoire, Bénin et Kenya. D’autre part, les traitements de la Zambie et du Ghana devraient être reflétés dans les prochaines analyses de viabilité de la dette du FMI et de la Banque mondiale, qui est la source pour calculer l’indicateur.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -784,7 +760,6 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -825,7 +800,6 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -847,7 +821,6 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ## Justification au premier euro
 
@@ -884,7 +857,6 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 La prévision des dépenses ayant été revue à la baisse, la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 a annulé 116,2 M€ en AE et CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p038-t171 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -918,7 +890,6 @@ La prévision des dépenses ayant été revue à la baisse, la loi n° 2023-1114
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ### Justification par action
 
@@ -952,7 +923,6 @@ L’écart entre le montant des dépenses prévu dans la LFI 2023 et le solde ex
 # PROGRAMME 853 : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -983,7 +953,6 @@ Outre les programmes du présent compte de concours financiers, plusieurs autres
 Dans la mesure où le programme 853 participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme 110, voire dans certains cas cofinancés par le programme 110, ses performances ne peuvent être isolées. De ce fait les objectifs structurants définis dans le cadre du programme 110, ainsi que les indicateurs de performance correspondants, sont communs aux deux programmes et intégrés en totalité dans les projets et rapports annuels de performances du programme 110.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ## Présentation des crédits
 
@@ -1018,7 +987,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1058,7 +1026,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ## Justification au premier euro
 
@@ -1091,7 +1058,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p046-t171 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1125,7 +1091,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ### Justification par action
 
@@ -1159,7 +1124,6 @@ Les dépenses d’opérations financières prévues en LFI (150 M€ en CP) perm
 # PROGRAMME 854 : Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1178,7 +1142,6 @@ Ce programme, créé par la loi n° 2010-463 du 7 mai 2010 de finances rectifica
 Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi en 2021, 2022, et 2023 pour un montant cumulé de 2 875 M€. 1 140,5 M€ ont été remboursés sur l’année 2023, correspondant au remboursement par anticipation des échéances dues au titre de l’année 2024, conformément à la décision de l’Eurogroupe. Un mouvement correspondant en recettes a donc été enregistré en 2023.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ## Présentation des crédits
 
@@ -1211,7 +1174,6 @@ Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1238,7 +1200,6 @@ Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 ## Justification au premier euro
 
@@ -1261,7 +1222,6 @@ Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p054-t171 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1295,7 +1255,6 @@ Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ### Justification par action
 

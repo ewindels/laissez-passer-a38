@@ -104,7 +104,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ANNEXES ............................................................................................................. 47
 
@@ -133,7 +132,6 @@ Les mesures en faveur de la fonction publique, notamment la revalorisation de 3,
 Les dépenses de fonctionnement ont été surconsommées à hauteur de 61 M€ sur la mission, principalement sur les fonds spéciaux et sur la MILDECA, du fait de reports de 2021 sur 2022 financés par fonds de concours.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le montant des restes à payer a diminué de 8,5 % entre 2021 et 2022. Ils concernent essentiellement l’opération immobilière Ségur-Fontenoy (248 M€ fin 2021) et le SGDSN, à hauteur de 102,3 M€ fin 2021.
 
@@ -178,7 +176,6 @@ En termes budgétaires, les trois programmes sont très différents : le program
 [^1]: 1 Il s’agit du Défenseur des droits (DDD), autorité administrative dont l’indépendance est garantie par la Constitution, de la Commission nationale de l’informatique et des libertés (CNIL), du Contrôleur général des lieux de privation de liberté (CGLPL), de la Commission d’accès aux documents administratifs (CADA), de la Commission nationale de contrôle des techniques de renseignement (CNCTR), de la Commission du secret de la défense nationale (CSDN) et de la Haute autorité pour la transparence de la vie publique (HATVP).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 En 2022, le périmètre du programme 129 Coordination du travail gouvernemental a été modifié avec la création du secrétariat général à la planification écologique (SGPE)2 et la création de la délégation interministérielle à l’encadrement supérieur de l’État (DIESE)3.
 
@@ -272,7 +269,6 @@ En 2022, seul le programme 308 a connu une évolution dans son périmètre. La l
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t130 pages=14 -->
 - **Titre** : Tableau n° 2 : de la LFI 2021 à la LFI 2022 par catégorie de dépenses (CP en M€)
@@ -317,7 +313,6 @@ Les crédits votés en loi de finances initiale (LFI) 2022 pour le programme 129
 Concernant le titre 2, à périmètre constant, la LFI prévoyait une ressource de 249,8 M€, dont 214,2 M€ hors CAS « Pensions », en hausse de 14,4 M€ par rapport à la LFI 2021 (236,5 M€ de crédits de titre 2).
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Cette hausse des crédits de personnels s’explique principalement par l’impact du schéma d’emplois de l’année 2022 à +8,5 M€, dont +2,1 M€ provenant des entrées et sorties intervenues en 2021, et +6,4 M€ correspondant aux créations d'emplois 2022. Le GVT solde est estimé à +1,9 M€, dont +2,5 M€ de GVT positif et -0,6 M€ de GVT négatif.
 
@@ -348,7 +343,6 @@ Ainsi, en LFI 2022, les crédits hors titre 2 ont fait l'objet d’un transfert 
 Les crédits hors titre 2 ont également fait l'objet de transferts entrants à hauteur de 0,36 M€ en AE et 0,79 M€ en CP en provenance du programme 623 « Édition et diffusion », correspondant à la contribution de la DILA au financement du nouveau hub d’échange piloté par la DINUM et des programmes 152 « Gendarmerie nationale » et 176 « Police nationale », afin d’augmenter la contribution des ministères au financement de la Fondation du Camp des milles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Au total, le solde des transferts hors titre 2 entrants et sortants sur le programme 129 s'est élevé à 287 831 € en AE et 711 831 € en CP.
 
@@ -387,7 +381,6 @@ La budgétisation du programme 359 s’inscrivait dans la continuité de la budg
 Le 9 mars 2022, la CBCM a émis un avis favorable sur la programmation initiale des crédits du programme 129 Coordination du travail gouvernemental, assorti de réserves « résultant des aléas budgétaires pesant sur la gestion 2022 ».
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Ces aléas concernent essentiellement le BOP du service d’information du Gouvernement (SIG) en raison du changement du Gouvernement.
 
@@ -412,7 +405,6 @@ Les crédits de titre 2 votés en loi de finances initiale pour 2022 s’élève
 - la réserve de précaution : les crédits initialement gelés au titre de la réserve de précaution (1,3 M€ dont 0,2 M€ de CAS Pensions) ont été intégralement rendus disponibles en fin de gestion ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - les reports de fonds de concours : 1,1 M€ au bénéfice de la DINUM ; 0,2 M€ au bénéfice du SGMER ; 0,7 M€ au bénéfice du SGPI ;
 
@@ -455,7 +447,6 @@ Ainsi, les crédits hors titre 2 disponibles sur le programme 129 en fin d’exe
 L’écart entre la consommation (52,8 M€ dont 3,9 M€ de CAS « Pensions ») et les crédits disponibles au 31 décembre 2022 (53,8 M€ dont 4,7 M€ de CAS « Pensions ») s’élève à 1 M€ (dont 0,7 M€ de CAS « Pensions »). Le taux de consommation des crédits s’établit à 98 %.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 ###### 2 - Crédits hors titre 2
 
@@ -494,7 +485,6 @@ La consommation des crédits hors titre 2 hors fonds de concours s’élève à 
 Afin de couvrir un dernier engagement et les restes à payer, 13 k€ en AE et 497 k€ en CP seront demandés en reports vers le programme 129.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les ministères étaient censés engager les crédits correspondants.
 
@@ -568,7 +558,6 @@ LFI (AE) Exécution (AE)
 Source : Cour des comptes
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### Graphique n° 5 : LFI et exécution 2018-2022 (CP, Md€)
 
@@ -606,7 +595,6 @@ En 2021, la mission intègre le nouveau programme 359 Présidence française du 
 Si l’on neutralise les effets de périmètre dus à la suppression du programme 333, l’évolution des dépenses en AE et en CP augmente légèrement en 2020. De même, l’augmentation des dépenses de la mission observée en 2022 s’explique principalement par celles portées par le programme 359.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : dépenses 2018-2022 de la mission par titre (CP, en M€)
 
@@ -648,7 +636,6 @@ Source : Cour des comptes.
 L’augmentation des dépenses de la mission constatée en 2021 et 2022 en CP trouve son origine dans celle des dépenses de fonctionnement et de personnel. En 2021, l’augmentation en AE provient essentiellement de la dotation en LFI du programme 359 (+ 126 M€), crédits essentiellement exécutés ensuite en 2022 en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 #### B - Emplois et dépenses de personnel
 
@@ -698,7 +685,6 @@ Durant l’exercice 2022, les transferts entrants ont eu pour conséquence d’a
 - 1 ETPT en compensation par le programme 147 (Politique de la ville) de la mise à disposition d’un délégué du préfet à la politique de la ville.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Par ailleurs, les conséquences du changement de Gouvernement se sont traduites par la prise en charge par le programme 129 de deux cabinets ministériels supplémentaires (un ministre délégué et un secrétaire d’État) dès l’exercice 2022, à laquelle s’est ajouté le renfort de plusieurs entités. Ainsi, le plafond d’emplois 2022 a été augmenté de 52,5 ETPT (arrondis à 53) en LFR2.
 
@@ -729,7 +715,6 @@ La consommation du plafond d’emplois constatée en 2022 est de 645 ETPT, pour 
 Le taux de consommation d’ETPT du programme est élevé (96 %), notamment pour les deux principales autorités administratives indépendantes : le DDD et la CNIL. Les dépassements de plafond d’emplois constatés sur des entités de taille plus réduite résultent des effets de gestion (remplacement de congés maternité ou recrutement d’agents occasionnels sur des contrats à durée infra-annuelle). Ils sont compensés par des sous-consommations liées principalement aux délais de recrutement.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Le programme 359 ne portait pas d’emplois, mais des crédits de titre 2 avaient été prévus pour permettre le remboursement de mises à disposition d’agents par d’autres ministères.
 
@@ -772,7 +757,6 @@ Le schéma d’emplois du programme 129 arbitré en LFI 2022 était de +134 ETP,
 - -6 ETP au SGAE. L’équipe créée en 2021 pour la communication de la présidence française du Conseil de l’Union européenne a été supprimée au second semestre 2022 (-10 ETP) mais le SGAE a bénéficié de 4 créations d’emplois pour renforcer ses effectifs sur les dossiers liés à la crise sanitaire et au Brexit ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - -2 ETP à la direction des services administratifs et financiers (DSAF) ;
 
@@ -803,7 +787,6 @@ Le schéma d’emplois initialement arbitré au niveau du programme 308 était d
 - +1 ETP au Comité national consultatif d’éthique pour renforcer ses effectifs dans le cadre de l’adoption et de la mise en œuvre de la nouvelle loi de bioéthique du 2 août 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Ce schéma d’emplois a été augmenté de 3 ETP par la lettre plafond du 08 août 2022 :
 
@@ -851,7 +834,6 @@ L’écart entre la prévision de la LFI 2022 et l’exécution, de -11,3 M€ (
 La sous-consommation de la masse salariale du SGDSN s’explique par les nombreux départs intervenus au cours de l’été qui sont essentiellement le fait de personnels ayant démissionné pour valoriser leur savoir-faire dans le secteur industriel. Par ailleurs, compte tenu des tensions que connaît le marché du travail, de nombreux recrutements ont concerné de jeunes cadres en sortie de cursus universitaire ou ayant une faible expérience professionnelle, ce qui a minoré le coût moyen des rémunérations à l’embauche par rapport aux coûts moyens utilisés pour la valorisation du schéma d’emplois.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La sous-consommation sur le BOP Soutien s’explique par une surestimation du CAS Pensions en budgétisation et par la sous-exécution du schéma d’emplois des commissions.
 
@@ -877,7 +859,6 @@ Elles prévoient la revalorisation générale de la valeur du point indiciaire d
 La réforme de l’encadrement supérieur s’est traduite en 2022 par la création, au 1er janvier 2022, du corps des administrateurs de l’État (décret n° 2021-1550 du 1er décembre 2021), à grille indiciaire inchangée par rapport aux administrateurs civils (décret n° 2021-1648 du 13 décembre 2021), donc sans surcoût indiciaire, mais avec une harmonisation partielle des régimes indemnitaires (harmonisation interministérielle des minima indemnitaires par grade), pour un coût estimé pour les services du Premier ministre à 0,4 M€ en 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 En plus de ces mesures interministérielles, l’année 2022 a également été marquée par la refonte du dispositif ministériel de gestion du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) à compter du 1er juillet 2022, se traduisant notamment par une revalorisation des montants indemnitaires de référence et le repositionnement automatique des agents dont l’IFSE est située sous ce montant. Le coût de ces mesures est estimé à 0,75 M€.
 
@@ -901,7 +882,6 @@ Le titre 3 est en augmentation depuis 2020 pour l’ensemble de la mission. Il r
 Mais la situation est très différente entre les programmes 129 et 308. Le titre 3 représente 52,4 % des AE et 51,7 % des CP du programme 129, 94 % des AE et 95 % des CP du programme 359, mais seulement 13,7 % des AE et 14,1 % des CP du programme 308.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t110 pages=30 -->
 - **Titre** : Tableau n° 8 : exécution des dépenses de fonctionnement
@@ -937,7 +917,6 @@ L’analyse des écarts entre l’exécution des crédits de titre 3 et les cré
 - la DINUM présente une surconsommation de +11,27 M€ en AE et +1,63 M€ en CP principalement due au démarrage du projet de résilience du réseau interministériel de l’État (RIE). La DINUM a obtenu pour cet objet des crédits reportés depuis 2021, ainsi que des crédits transférés en cours de gestion 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### 2 - Programme 308 Protection des droits et libertés
 
@@ -958,7 +937,6 @@ Bien qu’il soit difficile d’en mesurer précisément l’incidence financiè
 - une politique des achats plus efficiente. Le plan des achats de l’Etat piloté par la DAE avait assigné un objectif de 3,2 M€ d’économies à la mission pour 2022. La prise en compte de ce potentiel d’économies a permis l’annulation dès le débat budgétaire sur le PLF 2022 de 1,7 M€. Le montant des dépenses enregistrées sur les segments ciblés s’élève, en 2022, à 35 M€, soit 1,2 M€ d’économies réalisées en plus de l’objectif de 3,2 M€. Par ailleurs, les services chargés de la commande publique ont encore amélioré leur performance économique : les « gains d’achat » sur les marchés passés en 2022 sont estimés, à ce stade, à plus de 8,2 M€. En outre, les services cherchent à assurer en régie toutes les prestations qui peuvent l’être. Ainsi, par exemple, dans le cadre de la présidence française du Conseil de l’Union européenne (programme 359), les prestations suivantes ont été internalisées à des fins d’économies : réalisation et hébergement du site internet de la présidence par le secrétariat général du Conseil et recours aux réservistes des ministères des armées et de l’intérieur pour le transport des délégations.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - un engagement en faveur de la préservation des ressources et de la sobriété énergétique.
 
@@ -994,7 +972,6 @@ En isolant les transferts du SGDSN, le solde des écarts (-9,19 M€ en AE et -1
 - pour l’action 15 (MILDECA) : d’une surconsommation de la MILDECA (15,59 M€ en AE et 8,25 M€ en CP), faisant suite aux importants rattachements de crédits sur le fonds de concours de la MILDECA en 2021, puis reportés sur 2022.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 #### E - Les dépenses d’intervention
 
@@ -1022,7 +999,6 @@ La surconsommation de 11,54 M€ en AE et de 11,41 M€ en CP par rapport à la 
 Sur le programme 308, les dépenses d’intervention représentent 40 % des dépenses en AE et CP. L’augmentation des dépenses d’intervention entre l’exécution 2021 et 2022 s’explique principalement par la fusion au 1er janvier 2022 du CSA et de la HADOPI pour créer l’ARCOM, dotée en titre 6 du programme 308. Les crédits de la HADOPI étaient précédemment portés par le ministère de la culture.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -1060,7 +1036,6 @@ Les restes à payer de la MILDECA ont particulièrement évolué en raison du fi
 Sur le programme 308, le montant des restes à payer au 31 décembre 2022 est de 3,1 M€, en diminution par rapport au 31 décembre 2021 (- 0,5 M€). Cette diminution s’explique pour l’essentiel par le paiement en 2022 des loyers des locaux du Contrôleur général des lieux de privation de liberté et de ceux de la CNIL.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Sur le programme 359, le stock d’EJ 2021 et les EJ créés en 2022 ont été en très grande partie soldés fin 2022. Le reliquat concerne quelques EJ dont la finalisation se heurte à des problèmes de facturation par les fournisseurs (à l’exception d’une convention avec l’ONF qui court jusqu’en 2027).
 
@@ -1108,7 +1083,6 @@ L’indicateur porté par le SGDSN via l’ANSSI s’inscrit dans l’objectif g
 Les trois indicateurs mentionnés ci-dessus ont été retenus car ils sont emblématiques de l’action de l’État et privilégient le point de vue du citoyen et de l’usager. Ils mesurent les résultats obtenus pour la transposition des directives, l’exécution des lois et le niveau de maturité globale en sécurité des systèmes d’information de l’État. Ils ne rendent pas compte des moyens engagés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Enfin, compte tenu de la présidence du Conseil de l’Union européenne assurée par la France au cours du premier semestre 2022, deux objectifs de performance ont été déterminés dans le cadre du PAP 2022 : « Exercer une présidence durable » et « Réussir l’organisation de la présidence française de l’Union européenne » déclinés respectivement à travers l’indicateur « Émissions de gaz à effet de serre » (cible fixée de ne pas dépasser de 75 tonnes équivalent carbone) et les deux indicateurs « Taux de satisfaction des participants » (cible fixée d’une note de 4,5/5) et « Coût par participant » (cible fixée à 1 913 €).
 
@@ -1127,7 +1101,6 @@ Le déficit français de transposition s’établit à 0,6% en 2021. Il respecte
 La transposition de 59 directives a néanmoins pu être achevée en 2021 contre 41 en 2020. 16 ont été transposées avant l’échéance, soit 27 % des directives (un taux équivalent à celui de 2020) et 35 l’ont été avec moins de six mois de retard, soit 59% en 2021 (contre 51% en 2020). Enfin, 1 directive a été transposée avec plus d’un an de retard, soit 2% contre 7% en 2020. Aucune directive n’est en retard de transposition de plus de deux ans. Ces résultats figurent parmi les meilleurs obtenus par les États membres en 2021.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 ANALYSE DE LA PERFORMANCE PAR PROGRAMME
 
@@ -1172,7 +1145,6 @@ La dépense fiscale 120104 relative à l’exonération de l’impôt sur le rev
 Aucune taxe n’est affectée aux opérateurs des services du Premier ministre.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### II - Les opérateurs et les taxes affectées
 
@@ -1204,7 +1176,6 @@ Les dépenses de fonctionnement des opérateurs rattachés au programme 129 sont
 La trajectoire d’exécution en augmentation de l’IHEDN est due au fait que son enveloppe de fonctionnement comptabilise, pour une large part, les prestations de déplacements (France, Europe et Monde) des auditeurs de la session nationale de l’Institut. Ces déplacements ont été fortement réduits durant la crise, au regard des restrictions imposées par le contexte sanitaire. Il convient par ailleurs de signaler que, contrairement aux années précédentes (2021 et 2020), les mises à disposition de personnels sont désormais comptabilisées dans l’enveloppe de fonctionnement (pour 1 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX OBJECTIFS DE LA MISSION DAG
 
@@ -1253,7 +1224,6 @@ Les subventions notifiées sont nettes de la réserve. La SCSP versée aux opér
 Le plafond d’emplois des opérateurs de la mission, à périmètre 2022, est en baisse depuis 2020 de 11 ETPT, du fait d’une réduction technique du plafond d’emplois de l’IHEDN qui était surévalué.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### III - Les différents plans de relance
 
@@ -1284,7 +1254,6 @@ Les autres fonds de concours concernent la DINUM :
 [^7]: 7 Suite aux lettres de mission rédigées par les Premiers ministres J. Castex et E. Borne (le 03 avril 2021 et le 28 avril 2022 respectivement).
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX OBJECTIFS DE LA MISSION DAG
 
@@ -1309,7 +1278,6 @@ ANNEXE
 ## Annexes
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1328,7 +1296,6 @@ ANNEXE
 Sans objet
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Annexe n° 3 : du PLF aux crédits consommés
 

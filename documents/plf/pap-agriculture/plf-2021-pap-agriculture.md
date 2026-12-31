@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -157,7 +156,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Agriculture alimentation forêt et affaires rurales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -182,7 +180,6 @@ Le programme 149 contribue à la « Compétitivité et à la durabilité de l'a
 Les politiques portées par le programme 149 amélioreront la réponse de ces acteurs aux attentes du consommateur et du citoyen, ce qui nécessite une évolution des pratiques, des modes de production et de l’offre de produits. Elles favorisent également la création de valeur et sa répartition équilibrée entre les différents maillons des filières et contribuent à l’amélioration des revenus des producteurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Agriculture alimentation forêt et affaires rurales Mission 9 -->
 
 La politique menée en faveur de l'agriculture s’appuie sur la PAC. Le programme 149 porte les cofinancements nationaux des mesures du second pilier de la PAC (FEADER), et notamment : l'appui au renouvellement et à la modernisation des exploitations, le soutien au secteur agricole dans les zones soumises à des contraintes naturelles et les mesures en faveur de pratiques agricoles respectueuses de l'environnement et de la biodiversité. Les négociations budgétaires de la future PAC post-2020, qui devrait entrer en vigueur en 2023 après deux années de transition, ont abouti, à l’issue du Conseil européen du 21 juillet 2020, à une stabilisation en valeur des aides pour la France, à hauteur de 66,2 Md€ sur la période 2021-27, ce qui permettra de poursuivre le financement des dispositifs mis en œuvre.
 
@@ -207,7 +204,6 @@ Les effectifs du ministère permettront de couvrir les besoins pour faire à une
 Le ministère porte la création d’un pôle immobilier à Maisons-Alfort afin de rationaliser ses implantations en Île-de-France et regrouper ses opérateurs (ENVA, ANSES, ONF). Cette réorganisation de l’emprise territoriale doit par ailleurs réduire les dépenses de l’occupant supportées par le ministère.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Agriculture alimentation forêt et affaires rurales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### IMPACT DU PLAN DE RELANCE
 
@@ -256,7 +252,6 @@ La crise sanitaire a montré la nécessité d’accélérer la transformation in
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Agriculture alimentation forêt et affaires rurales Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -296,7 +291,6 @@ La crise sanitaire a montré la nécessité d’accélérer la transformation in
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Agriculture alimentation forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -329,7 +323,6 @@ La crise sanitaire a montré la nécessité d’accélérer la transformation in
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Agriculture alimentation forêt et affaires rurales Mission 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -360,7 +353,6 @@ La crise sanitaire a montré la nécessité d’accélérer la transformation in
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Agriculture alimentation forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -395,7 +387,6 @@ La crise sanitaire a montré la nécessité d’accélérer la transformation in
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Agriculture alimentation forêt et affaires rurales Mission 15 -->
 
 <!-- tableau id=p015-t114 pages=15 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -438,7 +429,6 @@ La crise sanitaire a montré la nécessité d’accélérer la transformation in
 ### MINISTRE CONCERNÉ : JULIEN DENORMANDIE, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -469,7 +459,6 @@ Au total, le programme 149 s'articule autour des huit actions suivantes :
 \3. l’appui au renouvellement et à la modernisation des exploitations agricoles, en renforçant la politique de l'installation des jeunes agriculteurs et la mise en place du plan de compétitivité et d’adaptation des exploitations agricoles ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de PRÉSENTATION STRATÉGIQUE la pêche et de l'aquaculture Programme n° 149 19 -->
 
 \4. la gestion équilibrée et durable des territoires, notamment par la promotion de pratiques respectueuses de l’environnement et le soutien accru au maintien de l’activité dans les zones difficiles ;
 
@@ -524,7 +513,6 @@ En 2021, ces secteurs seront essentiels pour relancer l'activité économique et
 ### INDICATEUR 3.2 Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### OBJECTIF 4 Mieux contrôler les activités de pêche
 
@@ -535,7 +523,6 @@ En 2021, ces secteurs seront essentiels pour relancer l'activité économique et
 ### INDICATEUR 4.3 Réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -570,7 +557,6 @@ Le programme « Ambition bio 2022 » mis en œuvre depuis 2018 donne un nouvel
 Cet enjeu est évalué par l'indicateur « Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR mission 1.1 – Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles
 
@@ -625,7 +611,6 @@ En 2019, pour la première fois en cinq ans, le sens d'évolution de l’indicat
 Pour 2020, l'indicateur devrait continuer d'augmenter, sous l'effet des aléas climatiques mais surtout de l'impact négatif de la crise économique liée à la pandémie de la COVID-19. En effet, la contraction de l'activité économique observée depuis le mois de mars, la perspective d'une baisse de la rentabilité économique des entreprises tous secteurs confondus et le déploiement massif des aides de crise par les pouvoirs publics en faveur des secteurs agricole et forestier, sont autant d’éléments qui devraient contribuer à la hausse du résultat de l'indicateur en fin d'année. Ce résultat est estimé a minima à 28% en 2020 contre 26,63 % en 2019 et 27,76 % en 2018.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 23 -->
 
 Si la conjoncture économique s’améliorait, la part des concours publics à l’agriculture sur la rentabilité brute des exploitations agricoles pourrait redescendre à 25 % à horizon 2023. Cette cible est définie dans une perspective de sortie de crise et pourrait être révisée dans les années futures au regard des données économiques de la branche agricole.
 
@@ -666,7 +651,6 @@ Le « programme ambition bio 2022 » aura ainsi mobilisé 1,1 Md€ de crédit
 - une prolongation du crédit d’impôt bio, revalorisé de 2 500 à 3 500 €.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.3 – Evolution des parts de marché françaises à l'international pour les produits agricoles et agro-alimentaires, forêt-bois, bio-sources et le machinisme agricole
 
@@ -704,7 +688,6 @@ Pour y contribuer, le MAA pilote depuis 2018 la mise en œuvre du « plan strat�
 D'importants moyens financiers et techniques sont mobilisés par les pouvoirs publics. Le MAA affecte chaque année près de 11 M€ aux actions internationales, dont plus de 8 M€ pour des actions de promotion et des études de marchés. À ces moyens s’ajoute le dispositif européen de financement de la promotion des produits agricoles, doté de 200  M€ depuis 2019, pour lequel le MAA est l’interlocuteur de la Commission européenne.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 25 -->
 
 ### INDICATEUR 1.4 – Récolte de bois rapportée à la production naturelle
 
@@ -742,7 +725,6 @@ Les résultats prévisionnels de l'indicateur sont définis par projections lin�
 Des moyens financiers conséquents provenant du Fonds Stratégique de la Forêt et du Bois (FSFB), du Fonds Européen Agricole pour le Développement Rural (FEADER) et du Fonds Chaleur de l’Agence de l’Environnement et de la Maîtrise de l’Énergie (ADEME) favorisent ainsi le bon fonctionnement économique de la filière en France. .
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -808,7 +790,6 @@ Mode calcul : taux de maintien des installations aidées -taux de maintien des 
 Mode de calcul : l'indicateur rapporte le nombre total d’installations aidées de moins de 5 ans, auquel il est soustrait le nombre de cessations d'activité au cours des 5 premières années des installations aidées au nombre d'installations aidées de moins de 5 ans.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 27 -->
 
 Construction de l’indicateur : le numérateur correspond à la différence entre le nombre total des installations aidées de moins de 5 ans et le nombre de cessations d'activité au cours des 5 premières années des installations aidées (c.a.d certificat de conformité de moins de 5 ans). Le dénominateur correspond au nombre d'installations aidées de moins de 5 ans (correspondant au nombre de certificats de conformité de moins de 5 ans). L'augmentation de ce ratio permet de suivre l'amélioration de la politique d'accompagnement des installés aidés.
 
@@ -847,7 +828,6 @@ Par ailleurs, l'écart visé entre le « taux de maintien des installations aid
 A ce stade, les résultats prévisionnels ne tiennent pas compte de l'impact économique et social de la crise sanitaire de la COVID 19, ni des futures réformes à envisager dans le cadre de la prochaine programmation de la PAC. Néanmoins les aides de crises additionnelles versées par l’État aux agriculteurs combinées aux mesures de soutien à l'installation existantes devraient favoriser le retour à l’investissement à court terme. Ces prévisions seront ajustées prochainement en fonction des réalisations des indicateurs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.2 – Part des bénéficiaires d'ICHN dans l'ensemble des demandeurs des aides PAC
 
@@ -886,7 +866,6 @@ Par ailleurs, le manque de visibilité au regard des conséquences de la crise s
 Les résultats prévisionnels de l'indicateur sont établis dans l’hypothèse d’une érosion plus faible du nombre de bénéficiaires ICHN par rapport au nombre de bénéficiaires PAC, en cohérence avec les orientations des politiques publiques en faveur des zones défavorisées.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 29 -->
 
 ### INDICATEUR 2.3 – Part des bénéficiaires du PCAE dans l'ensemble des demandeurs des aides PAC
 
@@ -932,7 +911,6 @@ L'atteinte de la cible repose sur des leviers d'action multiples relatifs aux m
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -971,7 +949,6 @@ Les objectifs pour l’année 2023 demeurent inconnus. La définition de la nouv
 - la marge à conquérir: celle ci est soumise aux variations interannuelles de caducité des aménagements. Ainsi la valeur de l’indicateur pourra fluctuer, y compris à la baisse, malgré une production annuelle d’aménagements croissante.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 31 -->
 
 Cependant, l’extension du domaine d’emploi de l’aménagement synthétique, à la suite des modifications successives des orientations nationales d'aménagement et de gestion (ONAG), la mise en place par l'ONF depuis 2017 des règlements types de gestion (RTG) en forêts des collectivités, la formation des personnels à la mise en œuvre de nouveaux outils informatiques pour les inventaires et les descriptions de peuplements, sont autant de leviers qui contribuent à faciliter la production des documents de gestion durable.
 
@@ -1010,7 +987,6 @@ L'indicateur permet de suivre l'évolution de la part des volumes de bois issus 
 Le « taux de bois façonnés » atteint 50% en 2019, soit un niveau supérieur à la cible de 50% fixée par le COP État-ONF 2016-2020. Cela permet par projection linéaire d'envisager un résultat actualisé de 52,1 % en 2020 également supérieur de 2 points à la cible du COP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Ces dépassements en 2019 et 2020 s’expliquent par les difficultés sur les résineux blancs qui ont conduit à une substitution de bois vendus habituellement en bois sur pied par des bois vendus façonnés en contrat. En effet, les attaques de scolytes ont entraîné la mort massive d'arbres qu'il convient d'extraire rapidement des parcelles pour éviter la propagation du ravageur.
 
@@ -1054,7 +1030,6 @@ Précisions méthodologiques
 Mode de calcul : l’indicateur rapporte le coût de mise en œuvre des aides du 1er ou du 2nd pilier au montant des soutiens communautaires reçus pour le 1er pilier ou des soutiens nationaux et communautaires reçus pour le 2nd pilier. En 2018, l'indicateur évolue avec un rattachement des aides surfaciques du 2nd pilier (MAEC, aides à l'agriculture biologique, ICHN) au 1 er pilier de la PAC, qui prend en compte leur mise en œuvre commune (même outil informatique, instruction et contrôles liés). Le sous-indicateur du 2nd pilier de la PAC se limite dorénavant aux dispositifs non surfaciques (DJA, modernisation des exploitations, assurance récolte, pastoralisme, mesures forestières).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 33 -->
 
 Construction de l’indicateur : les données du numérateur sont issues de l’analyse des coûts par action. Elles correspondent à la somme des coûts (salaires, charges sociales des fonctionnaires ou contractuels, locaux, matériels, informatique, déplacements, vacations, etc.) supportés par le MAA et les organismes payeurs concernés par ces mesures, au titre des activités liées au paiement des aides. Ces données intègrent les frais financiers engendrés par le délai entre la date de versement des aides aux agriculteurs et celle de leur remboursement par le budget communautaire. Les données du dénominateur correspondent au montant des soutiens communautaires reçus pour le 1 er pilier et aux dépenses d’intervention agricoles nationales et communautaires pour le 2nd pilier. Cet indicateur permet ainsi d’apprécier l’évolution du coût de gestion supporté par l’État pour la mise en œuvre de la PAC, au regard du soutien direct apporté aux opérateurs économiques au travers du budget communautaire qui leur est consacré. Compte tenu de difficultés techniques de disponibilité de l’information, cet indicateur n’intègre pas les coûts des structures interministérielles ou relevant d’autres départements ministériels impliquées dans l’élaboration des aides (négociation communautaire) et le contrôle externe de la gestion. des mesures (Commission interministérielle de coordination des contrôles, Douanes, direction générale de la concurrence, de la consommation et de la répression des fraudes, etc.).
 
@@ -1095,7 +1070,6 @@ L'indicateur « Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les d�
 Pour mettre fin aux retards de paiements de la PAC accumulés depuis 2015, le Gouvernement a mis en place en 2017 un dispositif d’apport de trésorerie remboursable (ATR) au bénéfice des agriculteurs pour compenser le non-paiement des avances versées habituellement en septembre et en octobre.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Pour les aides du premier pilier, le retour à un calendrier normal a été atteint lors de la campagne 2018. Seul le paiement vert a fait l'objet d'un léger décalage, avec un taux de réalisation de l'ordre de 96 %. Il est prévu le même calendrier de paiement pour les campagnes 2020 et 2021, avec une amélioration progressive de la part de dossiers paiement vert faisant l’objet d’un paiement avant le 31 décembre. Cette progression pourrait toutefois être freinée par l'épidémie de la COVID-19 en raison du décalage consécutif au confinement du dépôt des demandes et du risque que les délais pour obtenir les pièces requises pour l'instruction des aides soient rallongés.
 
@@ -1132,7 +1106,6 @@ Source des données  : Les inspections sont réalisées par les services du min
 Cet indicateur est dépendant de la bonne alimentation de la base SATI par les unités de contrôle. En effet, si elle n’est pas correctement alimentée, le taux peut être artificiellement augmenté. Le principal levier d’action est la tenue régulière de réunions du comité national de pilotage du contrôle des pêches (CNPCP).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 35 -->
 
 ### INDICATEUR 4.2 – Contrôles menés dans le cadre de la politique commune des pêches
 
@@ -1176,7 +1149,6 @@ Construction de l’indicateur : Chaque PIRC/PRC est réalisé par la direction 
 Source des données : Le mode de collecte des données de base est manuel. La Direction des pêches maritimes et de l’aquaculture, sous-direction des ressources halieutiques, bureau du contrôle des pêches (DPMA/SDRH/BCP) et le centre national de surveillance des pêches sont responsables de la collecte de ces données.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1185,7 +1157,6 @@ Cet indicateur est fortement dépendant des moyens mis à disposition par les mi
 L’indicateur disponible est en augmentation depuis 2018 mais demeure en-deçà de l’objectif fixé. En effet, les unités de contrôle doivent passer d’une logique d’inspection « d’opportunité » à une logique d’analyse de risque et de ciblage. Pour ce faire, la DPMA dispose d’une instance de pilotage dédiée, le CNPCP, ainsi que du CNSP, qui assurent la coordination des moyens de contrôle. Ils fixent les orientations et directives de leurs missions et assurent le ciblage des inspections.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la pêche et de l'aquaculture Programme n° 149 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1224,7 +1195,6 @@ L’indicateur disponible est en augmentation depuis 2018 mais demeure en-deçà
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1261,7 +1231,6 @@ L’indicateur disponible est en augmentation depuis 2018 mais demeure en-deçà
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la pêche et de l'aquaculture Programme n° 149 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1284,7 +1253,6 @@ L’indicateur disponible est en augmentation depuis 2018 mais demeure en-deçà
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1338,10 +1306,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la pêche et de l'aquaculture Programme n° 149 43 -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1359,7 +1325,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la pêche et de l'aquaculture Programme n° 149 45 -->
 
 <!-- tableau id=p045-t150 pages=45 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1377,7 +1342,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1413,7 +1377,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 47 -->
 
 <!-- tableau id=p047-t136 pages=47 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1429,7 +1392,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Ces transferts viennent ajouter 369 k€ en provenance du programme 215 et destinés au financement par FranceAgriMer des missions qui relevaient du GIP ADECIA et de la mission génétique de la DGPE.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1462,7 +1424,6 @@ Ces transferts viennent ajouter 369 k€ en provenance du programme 215 et desti
 L'évolution entre les restes à payer constatés au 31 décembre 2019 et le prévisionnel au 31 décembre 2020 (+52  M€) s'explique notamment par la dynamique d'engagements de contrats au titre des dispositifs « mesures agro-environnementales et climatiques » et « agriculture biologique »
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1516,7 +1477,6 @@ La mise en œuvre de ce volet est assurée par FranceAgriMer.
 Le cas échéant, des dispositifs répondant aux diverses crises traversées par les filières sont mis en place plus particulièrement par FranceAgriMer.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1563,7 +1523,6 @@ Pour accompagner le plan « Ambition Bio 2022 » dont l'objectif est d'atteind
 L'enjeu majeur pour l'avenir est d'accompagner la structuration des filières pour que la production, certifiée bio après la phase de conversion, puisse être transformée et mise sur le marché pour satisfaire la demande des consommateurs en produits locaux, tout en maintenant des prix satisfaisants aux différents stades. L'Agence Bio et les Régions ont un rôle majeur à jouer dans le développement de cette politique publique.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 51 -->
 
 Depuis sa création en 2008, le fonds a soutenu une centaine de projets de structuration de filières, associant plus de 500 partenaires de l'amont à l'aval sur l'ensemble du territoire et représentant un montant total d'investissement de 130 M€, dont 30 M€ par le Fonds Avenir Bio.
 
@@ -1606,7 +1565,6 @@ FranceAgriMer  : AE = 23 284 012 € CP = 23 284 012 €
 FranceAgriMer met en œuvre des crédits en provenance du compte d'affection spéciale «Développement agricole et rural» (CAS DAR) pour financer des actions de recherche et d’expérimentation, de génétique animale et d’appui technique.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le montant des crédits nationaux dédiés à l’opérateur, en tenant compte de l’ensemble des programmes budgétaires concernés (P149, P775 et P776), s’établit à 139,6M€ en 2020. Ces crédits d'intervention permettent à l’opérateur le financement de ses actions en faveur des filières avec notamment :
 
@@ -1653,7 +1611,6 @@ L'ensemble de ces crédits est mis en œuvre par FranceAgriMer.
 Ces crédits financent des contributions obligatoires de la France aux organisations suivantes : Association internationale d’essai de semences (ISTA), Union internationale pour la protection des obtentions végétales (UPOV), Organisation pour la coopération et le développement économique (OCDE), Office international de la vigne et du vin (OIV), Droit de paissance en Pays de Quint, ainsi que des contributions volontaires portant sur des thèmes particuliers auprès de la Banque mondiale et de l’Organisation des Nations Unies pour l'alimentation et l'agriculture (FAO).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 53 -->
 
 ### ACTION 0,3 %
 
@@ -1705,7 +1662,6 @@ Le Fonds d’allègement des charges des agriculteurs vise à aider les exploita
 Ce dispositif est payé par FranceAgriMer.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 6,7 %
 
@@ -1746,7 +1702,6 @@ Ce dispositif est complété depuis 2018 par la mise en place des nouveaux instr
 Ces crédits financent les indemnités et compléments de retraites souscrits avant 1990. L’IVD est payée par la Caisse Centrale de la Mutualité Sociale Agricole via l’ASP. Elle ne compte plus de nouveaux bénéficiaires depuis 1991. Pour les anciens affiliés à la Caisse mutuelle agricole de retraite d’Alger, le complément de retraite est payé par la Caisse mutuelle autonome de retraites complémentaires agricoles (CAMARCA) pour le régime ARRCO et la Caisse de retraite complémentaire des cadres de l’agriculture (CRCCA) pour le régime AGIRC.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 55 -->
 
 ### TRANSFERT AUX ENTREPRISES AE = 99 053 718€ CP = 121 822 857 €
 
@@ -1789,7 +1744,6 @@ L'ensemble de ces dispositifs est payé par l'ASP.
 Les crédits alloués en CP permettent aussi le financement des restes à payer au titre des charges de bonification des prêts à moyen terme spéciaux aux coopératives pour l'utilisation de matériels agricoles (MTS-CUMA), des prêts «fonciers» dans les DOM et des prêts spéciaux de modernisation (PSM).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Modernisation des exploitations : AE = 56 574 773 € CP = 66 999 569 €
 
@@ -1827,7 +1781,6 @@ D’autres mesures à caractère environnemental permettent de répondre à des 
 Ces interventions prennent la forme d’une contribution financière au réseau rural français, au niveau national et régional, contribution cofinancée par le FEADER. Ce réseau vise à décloisonner les relations entre acteurs du monde rural, à faciliter la conception de projets intégrés et à améliorer la qualité des projets et leur valorisation.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 57 -->
 
 #### Gestion durable de l’eau et des sols
 
@@ -1863,7 +1816,6 @@ Ces crédits financent des actions d'expertise en appui opérationnel aux politi
 En fonction des modalités pratiques de mise en œuvre de ces études, une partie des crédits sera exécutée en dépenses d’intervention.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### IMMOBILISATIONS CORPORELLES DE L’ÉTAT AE = 900 000 € CP = 900 000 €
 
@@ -1898,7 +1850,6 @@ Cette sous-action participe également au financement des travaux de l'Observato
 Enfin, une subvention est attribuée à l'ADRAF de Nouvelle-Calédonie et qui est chargée du soutien aux opérations foncières (achats de terres, rétrocessions de terres, opérations de développement rural). Constituée en 1988 après les accords de Matignon, l'agence a pour rôle essentiel de répondre aux revendications foncières des clans mélanésiens, par le biais de rétrocessions gratuites de terres acquises auprès de particuliers.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 59 -->
 
 ### Indemnités compensatoires de handicaps naturels (ICHN) : AE = 277 000 000 € CP = 277 000 000 €
 
@@ -1939,7 +1890,6 @@ Ces crédits financent plusieurs dispositifs :
 - la mesure « grands prédateurs » est destinée à accompagner les éleveurs en les aidant à protéger leurs troupeaux dans les zones de prédation du loup et de l'ours, et cofinancée par le FEADER à hauteur de 51 % en moyenne. Les crédits du MAA financent les actions de gardiennage des troupeaux, et l'accompagnement technique des éleveurs. Le montant moyen versé aux éleveurs est de 9860 € par an. Le coût de la mesure de protection des troupeaux suit la zone d'extension de la population du loup, qui est en constante augmentation : de la zone alpine initiale (Auvergne Rhônes Alpes et Provence Alpes Côte d'Azur) les dommages s'étendent maintenant aux régions la Bourgogne Franche-Comté, Grand Est), Occitanie, Nouvelle Aquitaine et récemment Normandie. 31 départements ont été concernés par les attaques de loups en 2019. Les attaques progressent malgré le développement des mesures de protection dont l'efficacité est pourtant démontrée. L'augmentation de la population lupine, qui demeure forte malgré un ralentissement en 2019 (+9 % en 2019 contre 20 % en 2018), et son extension géographique nécessitent un renforcement des besoins en moyens de protection;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - le soutien à l'animation des groupements d’intérêt économiques et environnementaux (GIEE), en agriculture biologique et à l’animation des « territoires MAEC », destinés à encourager les initiatives visant à l'animation de projets impulsant un changement dans les modes de production ;
 
@@ -1976,7 +1926,6 @@ En fonction des modalités pratiques de mise en œuvre de ces études, une parti
 Ces crédits sont destinés au fonctionnement des syndicats agricoles conformément aux dispositions de la loi n°2001-1275 (article 124). Les crédits sont répartis chaque année entre les syndicats, selon une clef de répartition révisée par le décret n°2013-306 du 11 avril 2013, modifiant le décret n° 2002-451 du 2 avril 2002 relatif au financement des organisations syndicales d'exploitants agricoles.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 61 -->
 
 ### ACTION 7,4 %
 
@@ -2022,7 +1971,6 @@ Ces crédits correspondent à la compensation, par l’État, des moindres recet
 Ce dispositif prévoit que les employeurs relevant du régime agricole et employant des travailleurs occasionnels pour des tâches temporaires liées au cycle de la production animale et végétale, et aux activités de transformation, de conditionnement et de commercialisation de produits agricoles, lorsque ces activités, accomplies sous l’autorité d’un exploitant agricole, constituent le prolongement direct de l’acte de production, bénéficient d’une exonération dégressive de charges sociales patronales.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L'exonération est limitée à une durée maximum de 119 jours ouvrés consécutifs ou non par année civile pour un même salarié, que ce soit en qualité d’employeur ou en qualité d’adhérent à un groupement d’employeurs.
 
@@ -2060,7 +2008,6 @@ Quatre acteurs majeurs contribuent à la mise en œuvre effective de la politiqu
 - L'office national des forêts (ONF), établissement public à caractère industriel et commercial (EPIC), est le gestionnaire des forêts publiques (État et collectivités territoriales) et joue un rôle central en matière d'application de la politique forestière de l'État par le biais d'un régime spécifique - le régime forestier - qui assure à la fois la protection et la valorisation des forêts publiques, selon des principes de gestion durable. Il vise également à assurer, selon les enjeux et les potentialités de chaque forêt, les fonctions économiques, sociales et environnementales de ces espaces. L'ONF est chargé de la gestion foncière, de l'établissement des documents de gestion (les documents d'aménagement), de la réalisation des programmes de travaux et de coupes, et de la surveillance. Il assure également, pour le compte de l'État, l'entretien et les travaux en forêt domaniale et certaines missions d'intérêt général (MIG). Il fournit en outre des prestations dans le domaine concurrentiel (travaux pour les collectivités, prestations pour les grands comptes, études écologiques entre autres). L'Office national des forêts fait l'objet d'un financement lui permettant d'assurer ses missions dans un cadre pérenne ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 63 -->
 
 - Les forêts privées représentent la grande majorité des forêts françaises métropolitaines, avec 75% des surfaces mais seulement 60 % de l'approvisionnement en bois de la filière. La forêt privée, qui appartient à plus de trois millions de propriétaires, est très morcelée et la filière forêt-bois doit se doter d'un nouveau modèle économique lui permettant d'améliorer sa compétitivité. Dans ce contexte, les missions du centre national de la propriété forestière (CNPF), établissement public administratif (EPA) sont primordiales. Elles consistent à développer, orienter et améliorer la gestion des forêts privées pour dynamiser la mobilisation du bois dans le respect des conditions de gestion durable et adapter les forêts au changement climatique. L’établissement fait l'objet d'un financement lui permettant d'assurer ses missions ;
 
@@ -2087,7 +2034,6 @@ Au-delà des soutiens financiers aux activités des établissements cités ci-de
 - la préservation de la santé des forêts (actions préventives vis-à-vis des risques sanitaires ) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - l'appui à l'exploitation et à la transformation des bois, notamment par le fonds de prêts participatifs de développement spécifiquement adaptés au secteur et le nouveau fonds de prêts sans garantie en faveur de l'aval forestier mis en place par Bpifrance ;
 
@@ -2123,7 +2069,6 @@ Ces crédits financent les frais occasionnés (frais d’enquêtes publiques et 
 Cette enveloppe finance également des aides pour la mise en œuvre d'opérations de lutte phytosanitaire (traitements phytosanitaires ou luttes sylvicoles). Les besoins en matière de lutte phytosanitaire sont très variables d'une année sur l'autre, corrélés à l'actualité sanitaire en forêt, et donc difficilement prévisibles. Les crédits sont délégués aux Directions régionales de l'agriculture et de l’alimentation, de l’agriculture et de la forêt en cours d'année, à mesure des demandes et après avis du Département de la santé des forêts.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 65 -->
 
 ### SUBVENTION POUR CHARGES DE SERVICE PUBLIC AE = 167 803 561 € CP = 167 803 561 €
 
@@ -2154,7 +2099,6 @@ L'établissement a pour mission le développement de la gestion forestière des 
 Ces crédits permettent le financement, par appels d’offres, de travaux de restauration des terrains de montagne (RTM) par l'État sur les terrains domaniaux, notamment la création de nouveaux ouvrages de génie-civil (pare-avalanches, barrages pour la prévention des coulées boueuses dans le lit des torrents, etc) ou de nouvelles pistes d’accès, dont la finalité est d'assurer la sécurité des personnes et des biens face aux risques naturels en montagne (glissements de terrains, crues torrentielles, avalanches, érosion des sols, chutes de blocs rocheux, etc.).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES AE = 42 607 660 € CP = 43 523 250
 
@@ -2191,7 +2135,6 @@ Les crédits de DFCI subventionnent également des porteurs de projets pour des 
 L'institut technologique Forêt cellulose bois construction (FCBA) est le centre technique de la filière forêt-bois placé sous la double tutelle des ministères chargés des forêts et de l'industrie. Il conjugue des actions de recherche, d'assistance technique, d'essai, de formation et de conseil dans le domaine du bois et de sa mise en valeur. Issu de la fusion du Centre technique du bois et de l'ameublement (CTBA) et de l'Association forêt cellulose (AFOCEL), cet institut technologique a une activité stratégique pour la filière forêt-bois française. Il permet la mise en œuvre de synergies entre les acteurs de la forêt, de l'industrie et des territoires. Les actions aidées sont collectives et concernent la recherche, le développement, la normalisation, la veille et la diffusion de l'information.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 67 -->
 
 -Évaluation, prospectives forestières et appuis aux démarches collectives :  AE = 1 222 261 €         CP = 1 253 279 €
 
@@ -2228,7 +2171,6 @@ Enfin, ces crédits permettent de financer des études et des actions destinées
 Les actions menées au niveau local par les services déconcentrés de l’État et les autres acteurs, notamment les implantations régionales du Centre national de la propriété forestière, les organismes locaux à caractère interprofessionnel et les entreprises, facilitent la mise en place d’initiatives concertées.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 29,3 %
 
@@ -2279,7 +2221,6 @@ L’IFCE, l’INAO, l’Agence BIO, FranceAgriMer, l’ODEADOM et l’ASP étant
 L'IFCE, établissement public administratif placé sous les tutelles des ministres chargés de l'agriculture et des sports, est l'opérateur unique de L’État pour la filière équine. Issu de la fusion des Haras nationaux avec l'École nationale d'équitation (ENE) en 2010, l’IFCE a vocation à procéder au recentrage des activités issues des Haras nationaux sur les seules missions régaliennes. Ces crédits sont destinés à assurer le financement des dépenses de personnel et de fonctionnement de l’institut.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 69 -->
 
 ### INAO : AE = 17 643 687 € CP = 17 643 687 €
 
@@ -2320,7 +2261,6 @@ En 2021, une dotation de 26 M€ est prévue en vue de couvrir pour l’essenti
 En 2020, une dotation de 7,5 M€ est prévue en vue de couvrir les investissements courants de l'établissement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT AE = 204 000 000 € CP = 204 000 000 €
 
@@ -2356,7 +2296,6 @@ La Commission a proposé un nouveau règlement relatif au FEAMP pour le prochain
 Enfin la mise en œuvre de la PCP s’appuie, dans le cadre de la politique maritime, sur des services locaux, directions interrégionales de la mer (DIRM), directions de la mer (DM) et délégations à la mer et au littoral (DML) des directions départementales des territoires et de la mer (DDTM) dont les moyens sont portés par le programme Sécurité et affaires maritimes (205).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 71 -->
 
 <!-- tableau id=p071-t150 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2394,7 +2333,6 @@ La DPMA en assure le pilotage. Il est un outil essentiel de mise en œuvre de la
 Les systèmes d’information de gestion des pêches et de l’aquaculture doivent être particulièrement innovants et performants pour répondre aux obligations réglementaires : à la croisée entre information de consommation des quotas, suivi des contrôles alimentant la connaissance scientifique des stocks, ils sont soumis à des exigences d’interopérabilité entre opérateurs nationaux et européens, de fiabilité et d’accès continu pour les services. Depuis
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 2015, un plan d’action sur la qualité des données déclaratives est mis en place à la demande de la Commission européenne à la suite d’un audit sur le contrôle des pêches en 2010 et 2011.
 
@@ -2437,7 +2375,6 @@ Le nouveau FEAMP s'inscrit dans le cadre financier pluriannuel 2021-2027, le nou
 Cette sous-action intègre également une enveloppe correspondant à la budgétisation de l’ex-TFA pêche à verser à FranceAgrimer.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 73 -->
 
 ### TRANSFERT AUX AUTRES COLLECTIVITÉS AE = 3 886 257 € CP = 3 886 257 €
 
@@ -2448,7 +2385,6 @@ Ces crédits sont consacrés à la mise en place de conventions pour le versemen
 Cette dotation couvre la part investissement de la convention cadre frais de gestion ASP FEAMP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2503,7 +2439,6 @@ Cette dotation couvre la part investissement de la convention cadre frais de ges
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 75 -->
 
 Les SCSP attribuées aux opérateurs du programme progressent de 1 M€ pour atteindre 435 M€ en 2021 contre 434 M€ en 2020 à périmètre constant.
 
@@ -2540,7 +2475,6 @@ Les dotations en fond propres versées par le programme sont en diminution de 4�
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -2572,7 +2506,6 @@ En 2021, un schéma d'emplois de -190 ETP sera appliqué aux opérateurs du prog
 Le transfert de 4 ETPT concerne FranceAgriMer : 3 ETPT suite à la dissolution du GIP ADECIA et 1 ETPT suite à la reprise de la mission « génétique animale ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 77 -->
 
 ## OPÉRATEURS
 
@@ -2668,10 +2601,8 @@ L’Agence est dans une période charnière marquée par la préparation de la n
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OPÉRATEURS PLF 2021 -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 79 -->
 
 Au titre de 2021, le montant brut de subvention pour charges de service public prévu par le ministère en charge de l'agriculture pour l'ASP s'élève à 107,8 M€, en hausse de 1 M€ afin de couvrir les charges de fonctionnement afférentes au système informatique, et celui de la subvention d'investissement à 26,1 M€, en diminution de 4 M€ comparativement à 2020. Cette dernière évolution découle de la participation du Fonds de transformation de l’action publique (FTAP) au financement de la refonte des systèmes d’information de la politique agricole commune pour un montant de 14,8 M€ en 2021.
 
@@ -2712,7 +2643,6 @@ Pour 2021, les emplois rémunérés par l'ASP s'élèvent à 1 725 ETPT sous-pla
 Le CNPF est un établissement public de l’État à caractère administratif, placé sous la tutelle du ministre chargé des forêts. Son siège est à Paris.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OPÉRATEURS PLF 2021 -->
 
 Il est compétent, dans le cadre de la politique forestière définie par les lois et règlements, pour développer, orienter et améliorer la gestion forestière des bois, forêts et terrains privés autres que ceux mentionnés à l’article L. 321-1 du code forestier, en particulier pour :
 
@@ -2745,7 +2675,6 @@ Un plan d’actions impliquant chaque agent du CNPF est mis en place pour permet
 La modernisation de l’établissement et de son fonctionnement sera l’un des enjeux du futur COP qui devra être renégocié d'ici 2022. Elle permettra tout d’abord de prendre en compte les évolutions demandées par le programme national de la forêt et du bois (PNFB) en termes de simplification et de facilité d’accès des usagers aux document de gestion en forêt privée, car seuls 30% de la surface de la forêt privée est sous documents de gestion durable (PSG, CBPS ou RTG). Elle s’appuiera ensuite sur un volet numérique, notamment par le déploiement de la télé-déclaration et par une fluidité et interopérabilité des relations avec les services de l’État permettant d’améliorer, à un moindre coût, le service rendu aux usagers du service public de l’agrément des documents de gestion en forêt privée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 81 -->
 
 <!-- tableau id=p081-t150 pages=81 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2795,7 +2724,6 @@ L’écart entre les subventions octroyées dans le cadre de la LFI 2020 et les 
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OPÉRATEURS PLF 2021 -->
 
 Le plafond d’emplois du CNPF est fixé à 338 ETPT pour 2021, associé à un schéma d’emplois de –3 ETP.
 
@@ -2865,7 +2793,6 @@ L’année 2021 sera pour FranceAgriMer à la fois celle :
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 83 -->
 
 Au titre de 2021, le montant brut de subvention pour charges de service public prévu par le Ministère en charge de l'agriculture pour FranceAgriMer s'élève à 96 M€ et celui de la subvention d'investissement à 7 M€, soit une baisse globale de 2 M€ comparativement à 2020. Comme en 2020, ce montant intègre une enveloppe de 16  M€ au titre de la budgétisation de la taxe due par les exploitants agricoles producteurs de céréales, supprimée en 2019.
 
@@ -2876,7 +2803,6 @@ Depuis 2017, une partie des crédits d'intervention, notamment ceux dédiés aux
 - le financement du budget d'influence de FranceAgriMer et la mise en œuvre par l'établissement de nouvelles actions dédiées à l'export : 600 K€ en AE=CP (21-04).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2920,7 +2846,6 @@ La gouvernance générale de l'établissement repose sur un contrat d'objectifs 
 - poursuivre la modernisation et l'optimisation de l'organisation interne et des moyens afin d'améliorer l'efficience et la qualité de l'action publique.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 85 -->
 
 ### Perspectives 2021
 
@@ -2948,7 +2873,6 @@ En 2021, le montant brut de subvention pour charges de service public prévu pou
 Le transfert du MAA d'un montant de 8 M€ en AE=CP alimente le fonds Avenir Bio qui a vocation à financer la structuration des filières issues de l'agriculture biologique auxquels s’ajouteront des crédits du plan de relance. Ce montant a été revalorisé depuis 2018 dans le cadre du grand plan d'investissement et du nouveau programme ambition bio à horizon 2022. Il permet d'accompagner financièrement des acteurs économiques via des projets pluriannuels impliquant des partenaires à divers stades de la filière.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2981,7 +2905,6 @@ L’institut, qui a pour vocation d'être l'opérateur unique de l'État pour la
 L'IFCE gère également une école située à Saumur, dont les professeurs d'équitation sont les écuyers du Cadre noir, chargée du rayonnement de l’équitation de tradition française. Elle a été inscrite en 2011 au patrimoine culturel immatériel de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 87 -->
 
 Enfin, l’IFCE a reçu le 8 février 2018 la qualification d’Institut technique agricole (ITA) par arrêté du ministère de l’agriculture et de l’alimentation. Cette reconnaissance conforte l’établissement dans ses activités de recherche, de développement, d’appui technique, de formation au profit de tous les acteurs de la filière équine, pour participer efficacement à son développement. L’IFCE rejoint ainsi le réseau de l’Association de coordination technique agricole (ACTA), qui regroupe l’ensemble des 18 instituts techniques dédiés aux différentes productions agricoles.
 
@@ -3027,7 +2950,6 @@ Dans l'ensemble, les subventions allouées par l'État à l'IFCE sont stables :
 - la recherche ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OPÉRATEURS PLF 2021 -->
 
 - les circuits de concours pour jeunes équidés et reproducteurs, organisés par la Société Hippique Française (SHF) et la Société Française des Équidés de Travail (SFET) qui permettent dans la filière équine, la transformation, la qualification et la sélection des animaux ;
 
@@ -3067,7 +2989,6 @@ L’établissement se caractérise par une gouvernance mixte qui associe les pou
 L'INAO est doté d'un conseil permanent chargé de définir la politique de l'institut et de voter le budget. Par ailleurs, cinq comités nationaux ont pour mission de proposer la reconnaissance d’un produit sous signe de qualité et d’origine, d'examiner le contenu des cahiers des charges, la conformité à la définition du signe, la définition des points à contrôler et leurs méthodes d'évaluation. Ils étudient et proposent toute mesure de nature à favoriser l'amélioration de la qualité et des caractéristiques des produits.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 89 -->
 
 L’Institut, dont le siège est situé à Montreuil (93), s’appuie sur 20 sites et 3 antennes dans 8 délégations territoriales réparties sur le territoire métropolitain.
 
@@ -3112,7 +3033,6 @@ Office aux compétences régionales et multisectorielles créé en 1984, l'ODEAD
 Lieu d'échanges et de réflexion sur les filières agricoles et agroalimentaires, l'ODEADOM exerce des missions d'intervention, d'orientation économique et de paiement des aides européennes. Par ailleurs, il doit favoriser la concertation entre les professionnels et l'administration. Il offre un lieu de discussion permettant de confronter les expériences des acteurs du monde agricole ultramarin au niveau régional et d'adapter les soutiens nationaux et européens aux contextes technique, commercial et économique des producteurs locaux.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OPÉRATEURS PLF 2021 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -3148,7 +3068,6 @@ Au titre de 2021, le montant brut de subvention pour charges de service public p
 Les crédits de transferts d'un montant total de 84,1 M€ intègrent les interventions classiques (3,1 M€ en AE=CP) et les crédits relevant du Conseil Interministériel pour l'Outre-Mer de 2009 (CIOM) et destinés à financer les dispositifs favorisant le développement endogène agricole dans les départements d'outre-mer (43 M€ en AE=CP). Ces derniers sont mobilisés essentiellement pour compléter le financement européen des mesures d'aide à la diversification intégrées dans le programme POSEI. Ces crédits sont en hausse de +3 M€ par rapport à 2019 dans le cadre de la mise en œuvre du fonds d’actions pour la stratégie agricole et l’agro-transformation. L'ODEADOM gère également des crédits au titre du dispositif d'aide à l'adaptation des entreprises sucrières des Antilles et de la Réunion à la fin des quotas sucriers (38 M€ en AE=CP). Une partie des crédits de transferts (crédits CIOM et crédits du dispositif d’aide à l’adaptation à la fin des quotas sucriers) est gérée en « compte de tiers » et ne figure donc pas dans la comptabilité budgétaire de l'établissement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 91 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3197,7 +3116,6 @@ L’année 2020 est marquée par la poursuite de la crise sanitaire dans les for
 Afin d’assurer la pérennité de l’établissement, un contrat d’objectifs et de performance (COP) pour la période 2016-2020, adopté par le conseil d’administration du 17 décembre 2015, a été signé le 7 mars 2016 entre l’ONF, l’État et la Fédération nationale des communes forestières (FNCoFor). Ce COP fixe une série d’objectifs ambitieux à la hauteur des attentes des pouvoirs publics pour la forêt publique. Deux engagements importants sont pris par la FNCoFor dans le COP : l’un sur l’accroissement de la mobilisation du bois en forêt des collectivités, l’autre sur le regroupement de la gestion des forêts.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OPÉRATEURS PLF 2021 -->
 
 Le COP 2016-2020 de l’ONF s’articule autour des six axes suivants :
 
@@ -3251,7 +3169,6 @@ En 2021, l’ONF contribuera également à la mise en œuvre du volet agricole d
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 93 -->
 
 Le total des subventions de l’État est de 198 M€ en AE et 198,6 M€ en CP, dont 181,6 M€ apportés par le ministère de l’agriculture et de l’alimentation.
 
@@ -3299,7 +3216,6 @@ Le total des emplois pouvant être rémunérés par l’établissement en 2021 s
 ### MINISTRE CONCERNÉ : JULIEN DENORMANDIE, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3324,7 +3240,6 @@ La DGAL se veut porteuse d’une ambition intégrative de la sécurité sanitair
 Les menaces sanitaires ont mis en évidence la nécessité de renforcer la préparation à la gestion des crises et la DGAL renforcera sa capacité d'anticipation dans l'appréhension des risques et de leur gestion. Les services vétérinaires reprendront ainsi en 2021 la réalisation d'exercices de gestion de crises sanitaires intégrés au plan ORSEC, qui visent à s'assurer de la réactivité des différents acteurs en cas d’apparition d’un danger sanitaire majeur sur le territoire national. Par ailleurs, la refonte du système d’information de l'alimentation RESYTAL se poursuivra, avec notamment le développement d'applications de suivi de la surveillance, des alertes et de gestion des foyers.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation PRÉSENTATION STRATÉGIQUE Programme n° 206 97 -->
 
 Le service d'inspection vétérinaire et phytosanitaire aux frontières de la DGAL continue de se préparer aux conséquences du retrait du Royaume-Uni de l’Union européenne. En effet, de par sa position géographique, la France serait, dans l'hypothèse de Brexit sans accord, un des pays de l'Union européenne les plus impactés pour ce qui concerne les contrôles sanitaires et phytosanitaires à l’importation.
 
@@ -3353,7 +3268,6 @@ Le nouveau plan stratégique de la DGAL sera publié d'ici la fin de l'année 20
 ### INDICATEUR 3.2 Efficacité des services de contrôle sanitaire
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3374,7 +3288,6 @@ Le second indicateur porte sur le plan de sortie du glyphosate dont l'objectif 
 Le troisième indicateur porte sur le plan Ecoantibio qui est un plan de réduction des risques d’antibiorésistance en médecine vétérinaire. Au cours du triennal précédent, l'indicateur Ecoantibio portait sur le niveau de traitement des animaux aux antibiotiques critiques. La cible a été largement atteinte. L’indicateur est donc remplacé par un indicateur de suivi du niveau de traitement des animaux à la colistine, qui s'appuie sur les conclusions d'un avis de l'ANSES recommandant de fixer un objectif de réduction de son utilisation compte-tenu de la ré-évaluation du risque d'antibiorésistance. La colistine est un antibiotique de première intention en médecine vétérinaire qui est très largement utilisé pour le traitement des infections gastro-intestinales. La recommandation de l'ANSES est transcrite dans le plan Ecoantibio 2 sous la forme d'un objectif de réduction de son usage de 50 % d'ici fin 2021 pour les filières bovine, porcine et avicole qui concentrent 95 % du poids vif animal traité à la colistine.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 99 -->
 
 Enfin, le dernier indicateur rend compte de la couverture géographique des projets alimentaires territoriaux (PAT). Ces projets collectifs visent à rapprocher les acteurs locaux liés à l'alimentation : producteurs, transformateurs, distributeurs, collectivités territoriales, acteurs de la société civile et consommateurs. Ils permettent de  développer l’agriculture ainsi que la qualité de l'alimentation sur un territoire donné. Les PAT sont élaborés par les acteurs locaux, à l'appui d'un diagnostic partagé portant sur la production agricole et alimentaire locales, le besoin alimentaire du bassin de vie, ainsi que les atouts et contraintes socio-économiques et environnementales du territoire.
 
@@ -3411,7 +3324,6 @@ Le périmètre des produits intégrés au calcul du NODU usage agricole ne conce
 Nombre d'autorisations de mise sur le marché pour l'ensemble des usages des produits contenant du glyphosate :
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Pour le calcul des années antérieures, la base de données a été reconstituée avec les autorisations de mise sur le marché (AMM) en vigueur au 1 er janvier de l'année n+1 considérée.
 
@@ -3452,7 +3364,6 @@ Après le retrait fin 2019 par l'Anses de 36 autorisations de mise sur le march�
 En 2021, en l'absence d'éléments nouveaux, il n'y aura pas d'autres retraits d'usage ou d'AMM par l'ANSES concernant les dossiers de renouvellement pour lesquels la France est l’État membre rapporteur, l'instruction ayant été finalisée en 2020. Des retraits d'AMM ou d'usages pourraient intervenir pour les dossiers de renouvellement pour lesquels un autre État membre est rapporteur, soit une dizaine de dossiers. Cependant, les autorités françaises n'ont pas de visibilité pour le moment sur ces dossiers. Ainsi, la cible 2021 est similaire à la prévision 2020 de 55 AMM en vigueur.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 101 -->
 
 Le plan d'action pour la sortie du glyphosate fixe à la fin de l'année 2022 l'arrêt total des usages du glyphosate. La cible 2023 est donc arrêtée à 0 autorisation de mise sur le marché en vigueur.
 
@@ -3499,7 +3410,6 @@ L'indicateur suit la part des départements français comprenant au moins un pro
 Alors qu'une moindre augmentation de la couverture départementale des PAT à partir de 2020 était anticipée, certains départements en comptant déjà plusieurs, la dynamique de progression a été plus forte que prévue. Par ailleurs, les remontées d'information indiquent que les territoires dotés de projets alimentaires territoriaux se sont montrés plus résilients durant la période de confinement lié à l'épidémie de Covid-19, notamment grâce à la constitution de réseaux d'acteurs locaux.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les PAT rencontrent ainsi un succès croissant et l'expérience acquise depuis leur création en 2014 fournit aux nouveaux porteurs de projet des retours d'expérience leur permettant d'entrer plus rapidement dans cette démarche. La dotation du ministère de l'agriculture et de l'alimentation consacrée à l'édition 2019-2020 de l'appel à projet national du PNA a été augmentée de 300 000 € pour renforcer le soutien aux nouveaux projets. Par ailleurs, de nombreux projets plus anciens acquièrent une dimension et une maturité suffisante leur permettant d'accéder à la labellisation du ministère.
 
@@ -3531,7 +3441,6 @@ Le taux d'inspections non conformes ayant donné lieu à une suite administrati
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 103 -->
 
 Précisions méthodologiques
 
@@ -3578,7 +3487,6 @@ Une nouvelle version de la procédure des saisines en situation d’urgence a é
 En conséquence, une cible à 95% est maintenue pour les années 2020 et 2021.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.2 – Suivi des non-conformités constatées lors des inspections
 
@@ -3623,7 +3531,6 @@ L’objectif n°3 du programme 206 vise à s’assurer de la réactivité et de 
 Le premier indicateur, relatif au « taux de réalisation des exercices interministériels de préparation à la gestion de crise sanitaire », vise à s'assurer de la réactivité des différents acteurs en cas d’apparition d’un danger sanitaire majeur sur le territoire national. L'indicateur du précédent triennal relatif au taux de réalisation des exercices de gestion d'épizooties majeures a ainsi été reconduit dans le cadre d'un nouveau cycle (2018-2021) d'exercices interministériels de préparation à la gestion de crise sanitaire, qui s'inscrit dans la composante « épizootie » du dispositif ORSEC (Organisation de la Réponse de Sécurité Civile). L'objectif est la réalisation d'au moins un exercice interministériel par département au cours du cycle 2018-2021. Ces opérations renforcent la compétence et la coordination de tous les acteurs, publics ou privés, susceptibles d’intervenir dans le cadre du dispositif ORSEC pour les dispositions spécifiques aux épizooties.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 105 -->
 
 Par ailleurs, le deuxième indicateur mesure le délai moyen de transmission des rapports d'inspection aux professionnels. Ce suivi constitue un indicateur de qualité du service de la DGAL vis-à-vis des professionnels inspectés. L'indicateur couvre l'ensemble des domaines de compétence de la DGAL, soit la protection des végétaux,  la sécurité sanitaire des denrées alimentaires et la santé et protection animales. Il s'applique aussi bien aux inspections réalisées en propre par les services déconcentrés qu'aux inspections déléguées à un organisme tiers.
 
@@ -3666,7 +3573,6 @@ Pour ces raisons, la prévision actualisée 2020 est en deçà des objectifs ini
 Cependant, il est important de préciser que les services départementaux ont maintenu leur compétence en participant à des mises en situation notamment dans le cadre des exercices de sécurité civile autre qu'épizooties (350 sur la période 2018-2020).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.2 – Efficacité des services de contrôle sanitaire
 
@@ -3722,7 +3628,6 @@ Cet indicateur mesure le taux de prélèvements officiels réalisés par les ser
 Dans cet objectif, la DGAL a initié en 2016 un projet transversal d'application informatique à l’ensemble des plans de surveillance et des plans de contrôle des contaminants de la chaîne alimentaire. L'application dénommée Qualiplan vise à identifier et améliorer l'efficience du dispositif par la mise en lumière des défauts de qualité des données auprès des services déconcentrés de l’État et des laboratoires de référence.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 107 -->
 
 Ces informations essentielles portent notamment sur l'identification de l'échantillon prélevé, l'établissement de sa traçabilité tout au long du processus et l'expression du résultat de l'analyse. La qualité de l'information nécessite des procédures et des référentiels adaptés, ainsi qu'une saisie des données et leur retranscription en base de données, tant pour les agents de l’État qui réalisent les prélèvements que pour le personnel des laboratoires agréés chargés de les analyser et de les enregistrer dans la base de données.
 
@@ -3733,7 +3638,6 @@ L'utilisation de Qualiplan s'est intensifiée en 2020 avec l'ajout de nouveaux p
 La poursuite de l'amélioration dans la qualité des résultats est ainsi attendue pour 2020, avec une prévision maintenue à 82 % et une progression régulière vers une cible 2023 fixée à 85 %.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3770,7 +3674,6 @@ La poursuite de l'amélioration dans la qualité des résultats est ainsi attend
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 109 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3805,7 +3708,6 @@ La poursuite de l'amélioration dans la qualité des résultats est ainsi attend
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p110-t226 pages=110 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3832,7 +3734,6 @@ La poursuite de l'amélioration dans la qualité des résultats est ainsi attend
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 111 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3876,7 +3777,6 @@ La poursuite de l'amélioration dans la qualité des résultats est ainsi attend
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le PLF 2021 prévoit sur le programme 206 un transfert sortant de 489 570 €, dont 332 372 € HCAS pensions et de 8 ETPT vers le programme 354 au titre du renforcement des secrétariats généraux communs (SGC) en métropole, en complément des moyens alloués en LFI 2020.
 
@@ -3919,7 +3819,6 @@ HYPOTHÈSES DE SORTIES
 564 sorties sont prévues, dont 107 au titre des prévisions de départs en retraite. Les autres mouvements correspondent à des mobilités, des fins de contrats ou des départs en détachement, en disponibilité, en congé parental, en congé longue durée, etc.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 113 -->
 
 HYPOTHÈSES D’ENTRÉES
 
@@ -3964,7 +3863,6 @@ Les effectifs du programme sont regroupés dans l'action 06 « Mise en œuvre d
 Nombre d'apprentis pour l'année scolaire 2020-2021 :  10
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -4028,7 +3926,6 @@ Il est prévu un versement d'allocations d'aide au retour à l'emploi à hauteur
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 115 -->
 
 Les dépenses de personnel du programme 206 sont fixées pour le PLF 2021 à 242,7 M€ (hors contribution au CAS Pensions) contre 232,2 M€ inscrits en LFI 2020, soit une évolution de 4,5%.
 
@@ -4068,7 +3965,6 @@ La ligne "Autres" de la rubrique "Rebasage de dépenses au profil atypique" comp
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les mesures catégorielles 2021 correspondent à :
 
@@ -4085,7 +3981,6 @@ Les mesures catégorielles 2021 correspondent à :
 L'action sociale hors titre 2 de ce programme est portée par le programme 215 « Conduite et pilotage des politiques de l'agriculture ».
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 117 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4123,7 +4018,6 @@ Totaux 266 808 466 55 065 950 0 0
 Les engagements non couverts portent principalement sur des factures émises par les laboratoires d'analyse dans le cadre de la surveillance et de la lutte contre les maladies animales et les organismes nuisibles aux végétaux (dont les tests de dépistage de l'ESB en abattoir et en équarissange et certaines analyses des plans de surveillance et de contrôle) ainsi que sur le paiement des visites sanitaires compte tenu de leur calendrier de réalisation et de saisie dans le système d'information de l'alimentation.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Certains dossiers d'indemnisation portant sur des foyers de maladies animales (tuberculose, salmonelles) font également l'objet d'engagements en fin de gestion, avec report des paiements sur l'année suivante. Ce paramètre est cependant difficilement prévisible car il dépend fortement de l'importance des foyers et du délai de traitement des dossiers.
 
@@ -4132,7 +4026,6 @@ Les marchés ou dispositifs pluriannuels en administration centrale (conventions
 Dans les services déconcentrés, le caractère pluriannuel des conventions est moins marqué. Cependant, l'appel à projet du programme national de l'alimentation (PNA) devrait générer environ 0,7 M€ de restes à payer à l'horizon 2022.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 119 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4178,7 +4071,6 @@ Pour garantir la santé des végétaux, à l’échelon national, des convention
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE FONCTIONNEMENT :
 
@@ -4211,7 +4103,6 @@ Pour 2021, le coût est estimé à 2,5 M€ au titre de la gestion des différe
 Enfin, d’autres organismes nuisibles, présents sur le territoire national, nécessitent des mesures de gestion et de surveillance, par exemple le Tomato brown rugose fruit virus (ToBRFV), ou virus du fruit rugueux brun de la tomate, détecté pour la première fois en France en 2020 (Finistère), le Plum pox virus (sharka), maladie virale dévastatrice pour les arbres fruitiers du genre Prunus, la flavescence dorée (maladie de la vigne), ou encore l’ambroisie trifide, espèce envahissante particulièrement présente en Auvergne-Rhône-Alpes et en Occitanie.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 121 -->
 
 ### Délégations et missions confiées aux OVS des végétaux
 
@@ -4254,7 +4145,6 @@ AE = 24 747 700 € CP = 24 829 300  €
 ### 670 000 € en AE et en CP
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ces dépenses correspondent, d’une part à un partenariat entre la DGAL et le Centre de coopération internationale en recherche agronomique pour le développement (CIRAD) en matière de santé végétale dans le cadre de la plate-forme d'épidémiosurveillance (130 000 €) ; d’autre part, à une convention avec le Centre technique interprofessionnel des fruits et légumes (CTIFL) relative au financement des tâches réalisées dans le cadre de l'exécution de missions liées au contrôle du matériel fruitier certifié soumis au passeport phytosanitaire européen (340  000 €). Enfin, une enveloppe de 200 000 € est prévue au titre d’une provision dans le cadre de contentieux entre le ministère chargé de l’agriculture et des exploitants agricoles relatifs à la gestion de la sharka, une maladie affectant les végétaux du genre Prunus contaminé par le Plum pox virus. En effet, ces contentieux portent sur la contestation de décisions d’arrachages de parcelles infectées par la sharka, ces décisions de l’autorité administrative n'ayant pas été correctement fondées sur le plan juridique (notamment, le juge administratif a jugé illégales des délégations de compétence opérées en la matière par le ministre chargé de l’agriculture à des préfets).
 
@@ -4279,7 +4169,6 @@ In fine, cela s’est traduit par l’augmentation de la charge de travail pour 
 Ces crédits permettront de financer pour 100 000 € le nouveau laboratoire national de référence en santé des végétaux du Groupe d'étude et de contrôle des variétés et des semences (GEVES) ; pour le GEVES également, 75 000 € seront consacrés au financement d’une convention relative à la recherche d'organismes génétiquement modifiés dans le cadre du plan de contrôle des semences à l'importation.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 123 -->
 
 ### Promotion des modes de production respectueux de l'environnement et de la santé
 
@@ -4319,7 +4208,6 @@ La plate-forme nationale d’épidémiosurveillance en santé animale, créée f
 Pour surveiller l’utilisation des substances administrées à l’animal (substances interdites, résidus de médicaments vétérinaires, contaminants et résidus dans l’alimentation animale), des prélèvements et analyses sont réalisés dans le cadre de plans de surveillance et de contrôle. Le plan Ecoantibio, plan ministériel de lutte contre l'antibiorésistance dans le domaine vétérinaire (animaux de rente et de compagnie) qui vise un usage raisonné des antibiotiques et une diminution du recours aux antibiotiques d’importance critique en médecine vétérinaire, est également supporté par cette action.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour contrôler les règles de bientraitance des animaux, des inspections inopinées sont réalisées dans les lieux de détention ou lors des transports d’animaux, ainsi que dans le cadre de l’instruction des plaintes déposées par des particuliers et des associations. En outre, des procédures d’agrément préalable de certaines installations ou de certaines personnes pour l’exercice d’activités particulières contribuent à cet objectif (expérimentation animale, transport, etc.).
 
@@ -4357,7 +4245,6 @@ En 2021, les crédits de cette action sont en hausse de 8 M€ en AE et en CP p
 Ces mesures visent à prévenir et à surveiller l’apparition des maladies animales réglementées non présentes sur le territoire national, à prévoir des interventions rapides en cas de découverte de foyers (notamment par la mise en œuvre de plans d’intervention sanitaire préétablis), mais aussi à surveiller et éliminer des maladies enzootiques comme la tuberculose bovine ou, comme c’est le cas à La Réunion, la leucose bovine. Ces actions visent à préserver la qualification sanitaire « indemne » de l'élevage français (tuberculose des bovinés, brucellose bovine, ovine et caprine, maladie d’Aujeszky pour le porc, etc.), qui présente un intérêt à la fois sanitaire et économique, notamment pour faciliter les échanges vers d’autres États membres de l’UE ou l’exportation vers les pays tiers.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 125 -->
 
 Exécutées en services déconcentrés pour la plupart, les dépenses concernent principalement le suivi des suspicions de foyers et la gestion des foyers (visites de vétérinaires sanitaires, prélèvements, analyses de laboratoire) pour les maladies animales réglementées.
 
@@ -4400,7 +4287,6 @@ Aussi, pour 2021, il est prévu de poursuivre une stratégie en trois volets :
 Sur le plan budgétaire, un budget de 3 M€ en AE et en CP est reconduit au titre de la gestion de la PPA pour l’ensemble des opérations nécessaires : prévention, respect des mesures de biosécurité dans les élevages de suidés, surveillance dans les élevages et de la faune sauvage, maintien d’un réseau de laboratoires de dépistage, révision du plan d’intervention sanitaire d’urgence, mesures complémentaires en zones réglementées, entretien des clôtures installées dans les trois départements du Grand-Est précités, etc.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Concernant la tuberculose bovine, la France en est "officiellement indemne" depuis 2001 ; ce statut constitue un avantage pour le commerce, au niveau international pour les exportations, au niveau européen pour les échanges et au niveau national pour les mouvements de bovins sur le territoire. Comme pour la PPA, les enjeux sont donc extrêmement importants pour le tissu socio-économique, en particulier au niveau de la filière bovine, dans la mesure où le statut indemne est une condition préalable dans le cadre de la certification sanitaire à l’export.
 
@@ -4443,7 +4329,6 @@ La refonte des plans d’intervention sanitaire d’urgence (PISU) contre les é
 La maîtrise d’une épizootie sur le territoire national nécessite une très grande réactivité, non seulement de la part des services vétérinaires des directions départementales en charge de la protection des populations et de tous les services de l’État, mais également des éleveurs, des OVS et des vétérinaires sanitaires, par la mise en œuvre d’un plan d’actions préétabli dénommé « plan d’urgence ». Le dispositif de formation des vétérinaires sanitaires participe de cette réactivité.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 127 -->
 
 La mise en place de banques d'antigènes permettant l'élaboration rapide de vaccins contre la fièvre aphteuse et certains sérotypes de la fièvre catarrhale ovine (FCO) constitue un élément essentiel de ce dispositif de préparation à la gestion de crises sanitaires.
 
@@ -4488,7 +4373,6 @@ Les crédits de fonctionnement courant concernent essentiellement des frais lié
 Pour assurer la sécurité des aliments, la réglementation européenne prescrit pour les États membres la mise en place de plans de contrôle (PC) pour la recherche de résidus de substances interdites (activateurs de croissance, certains antibiotiques) ou de résidus de médicaments vétérinaires chez l’animal et dans les denrées d’origine animale (viandes, lait, œufs). Des plans de surveillance (PS) des substances indésirables (résidus de médicaments, résidus chimiques) sont également réalisés dans les aliments pour animaux.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Au total, ce sont plus de 45 000 prélèvements qui sont effectués chaque année dans ce cadre.
 
@@ -4529,7 +4413,6 @@ Il s’agit de compensations des abattages totaux ou partiels de troupeaux ordon
 Les crédits associés à cette action sont en hausse de 9 M€ en AE et 8 M€ en CP en raison de la recrudescence des foyers de tuberculose bovine.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 129 -->
 
 La répartition des indemnisations par maladie animale est la suivante :
 
@@ -4572,7 +4455,6 @@ Les dépenses d'intervention liées à cette activité couvrent essentiellement 
 - La dématérialisation des documents de circulation des animaux (« passeports bovins ») : 0,9 M€ en AE et 0,675 M€ en CP.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Plans d’urgence contre les épizooties et les visites sanitaires
 
@@ -4616,7 +4498,6 @@ En effet, les bases de données des organisations professionnelles délégataire
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 131 -->
 
 Cette action vise à assurer une protection sanitaire optimale des consommateurs grâce aux contrôles officiels des conditions sanitaires de production et de commercialisation des aliments d’origine animale et à la détection précoce des risques sanitaires alimentaires.
 
@@ -4654,7 +4535,6 @@ Les crédits dédiés à cette action sont en hausse de 2 M€ par rapport à 2
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE FONCTIONNEMENT :
 
@@ -4693,7 +4573,6 @@ Entre autres, l’activité d’inspection (abattoirs et autres établissements)
 Les zoonoses concernées sont les maladies animales transmissibles à l’homme par voie alimentaire. À ce titre, les toxi-infections alimentaires collectives (TIAC) dues à la contamination par Salmonella enteritidis et Salmonella typhimurium de produits alimentaires à base d’œufs de consommation sont un phénomène préoccupant en santé humaine. C’est la raison pour laquelle la prophylaxie sanitaire des salmonelles dans les élevages avicoles par dépistage et élimination des troupeaux infectés constitue une priorité s’inscrivant dans les objectifs du règlement européen « zoonoses » qui prévoit une généralisation ainsi qu'une extension progressive de ces mesures.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 133 -->
 
 Les dépenses de fonctionnement concernant les salmonelloses sont des dépenses de surveillance, via le dépistage officiel des salmonelles en élevage, et les aides au dépistage réglementaire des salmonelles pour les adhérents à la charte sanitaire. Les dépenses de fonctionnement couvrent aussi les frais de prélèvements et d’analyses exécutés par les services déconcentrés en cas de suspicion de foyer de salmonellose aviaire.
 
@@ -4730,7 +4609,6 @@ Cette ligne comprend notamment les dépenses suivantes : la réalisation d’an
 Le règlement (CE) n°854/2004 prévoit un classement des zones de production conchylicole et un suivi régulier des zones classées. L’IFREMER était chargé, pour le compte de l’État, de l’organisation et du suivi du dispositif national de surveillance littorale de la qualité sanitaire des ressources conchylicoles. Depuis 2018, les services déconcentrés prennent directement en charge cette surveillance. Le budget associé à cette mission est en hausse de 700 k€ en 2021.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES D’INTERVENTION :
 
@@ -4768,7 +4646,6 @@ Pour 2021, une enveloppe de 630 000 € en AE et 210 000 € en CP sera dédi�
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 135 -->
 
 Cette action s’articule autour des activités définies ci-dessous.
 
@@ -4803,7 +4680,6 @@ Les contrôles sanitaires et phytosanitaires à l’importation en provenance de
 Le versement de cotisations annuelles à des organisations internationales opérant dans le domaine sanitaire :  cela concerne principalement l'Organisation mondiale de la santé animale (OIE), l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) et l'Organisation européenne et méditerranéenne pour la protection des plantes (OEPP).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p136-t150 pages=136 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4848,7 +4724,6 @@ Ces dépenses sont affectées à deux principales dépenses :
 Le cycle 1 du programme Resytal, projet de refonte et de modernisation du système d'information de la DGAL, est maintenant achevé. Il a permis de mettre en place les socles techniques et fonctionnels (gestion des habilitations / portail d’accès / gestion des référentiels), de construire le système de gestion des usagers (établissements – exploitations – activités), d'outiller le processus de gestion des inspections, de gérer les approbations (agréments / certificats) et de mettre en place un système de valorisation des données à des fins de pilotage.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 137 -->
 
 Le cycle 2, démarré sur ses projets prioritaires en 2019, doit permettre le développement de la chaîne de traitement des prélèvements et des analyses réalisées par les laboratoires, l’outillage des processus de surveillance et de gestion des signalements et alertes, la refonte des bases d’identification des animaux et le suivi des mouvements d’animaux, la gestion des qualifications sanitaires des élevages et l’automatisation du paiement de certaines prestations.
 
@@ -4885,7 +4760,6 @@ Lorsqu'ils agissent en matière de police administrative, ils le font en collabo
 Enfin, la BNEVP gère en continu une centaine d’affaires. Tous les ans, elle prend en charge en moyenne 50 nouvelles affaires, dont 80 % font l'objet de poursuites judiciaires.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Inspection vétérinaire et phytosanitaire aux frontières
 
@@ -4916,7 +4790,6 @@ Chaque jour, de nouveaux résultats sont ajoutés et restent visibles pendant un
 L'application Alim'confiance fait également l'objet de travaux d'évolution et de maintenance.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 139 -->
 
 ### DÉPENSES D’INTERVENTION AE = 4 444 378 € CP = 4 495 878 €
 
@@ -4957,7 +4830,6 @@ Enfin, la DGAL prévoit de de verser en 2021 une contribution à :
 La contribution de la DGAL à l’INFOMA a pour objet l’amélioration des portails, l’intégration, la mise à jour et le développement du fond législatif et réglementaire Intranet « Galatée » et de son site miroir Internet « GalatéePro ».
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES AE = 3 000 000 € CP = 3 000 000 €
 
@@ -4995,7 +4867,6 @@ La loi du 30 octobre 2018 pour l'équilibre des relations commerciales dans le s
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 141 -->
 
 ### DÉPENSES D’INTERVENTION AE = 4 000 000 € CP = 4 000 000 €
 
@@ -5027,7 +4898,6 @@ Le service public de l’équarrissage (SPE), financé par le programme 206, se 
 Les effectifs du programme sont regroupés dans l'action 06 "Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation". Les agents concernés sont affectés dans les services chargés de la mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation au sein des directions régionales de l'alimentation, de l'agriculture et de la forêt (DRAAF) et dans les directions départementales en charge de la protection des populations (DDCSPP et DDPP).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p142-t150 pages=142 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5075,7 +4945,6 @@ Cette action vise à promouvoir l’accès de la population à une alimentation 
 La loi du 30 octobre 2018 pour l'équilibre des relations commerciales dans le secteur agricole et alimentaire et une alimentation saine, durable et accessible à tous, dite loi EGALIM, a renforcé le cadre législatif de la politique publique de l’alimentation. La coordination avec le programme national nutrition-santé (PNNS) a également été pleinement assurée avec la présentation des actions des deux plans dans le programme national de l'alimentation et de la nutrition (PNAN). L’année 2020 verra la poursuite du PNA, dans une nouvelle version 2019-2023, avec notamment le renouvellement de l’appel à projet national, la poursuite du développement des projets alimentaires territoriaux et un accent fort sur la restauration collective pour la mise en œuvre de l'article 24 de la loi EGALIM. Le PNA est décliné au niveau local par les directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), ainsi que les directions de l’alimentation, de l’agriculture et de la forêt (DAAF) en outre-mer, en concertation avec l’ensemble des parties prenantes publiques, privées ou associatives.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 143 -->
 
 Les crédits de cette action sont en hausse de 300 k€ par rapport à 2020, au titre du lancement d’une plateforme permettant la remontée statistique des données de produits durables et de qualité en restauration collective. Dans le cadre du plan de relance, des moyens supplémentaires sont également dédiés au sein de la Mission « relance » au développement d’une alimentation de qualité et locale, à travers un soutien ciblé aux cantines scolaires des petites communes et une dotation complémentaire pour les programmes alimentaires territoriaux.
 
@@ -5111,7 +4980,6 @@ Le nouveau programme national pour l’alimentation (PNA) établi pour 5 ans dé
 Il conserve les axes fondamentaux définis dans la loi n° 2014-1170 du 13 octobre 2014 d’avenir pour l'agriculture, l'alimentation et la forêt du PNA et tient compte de nouvelles orientations.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Il est ainsi structuré par trois axes thématiques (la justice sociale, la lutte contre le gaspillage alimentaire, l'éducation alimentaire) et deux axes transversaux, en résonance avec les attentes exprimées lors des États généraux de l'alimentation (les projets alimentaires territoriaux et la restauration collective).
 
@@ -5144,7 +5012,6 @@ En 2021, une partie des crédits du PNA sera toujours mobilisée en faveur des P
 Enfin, il convient de noter le financement de l’Observatoire de la qualité de l’alimentation (Oqali) afin de suivre les évolutions qualitatives de la qualité nutritionnelle de l’offre alimentaire, de disposer de paramètres socio-économiques dans un contexte de lutte contre les inégalités sociales, ainsi que d’évaluer l’impact des engagements contractuels pris par le secteur agroalimentaire en matière d’amélioration de la qualité de l’offre alimentaire et l’impact de la mise en œuvre de l’étiquetage nutritionnel (Nutri-Score). Un budget de 450 K€ en AE et 225 K€ en CP est prévu pour la mise en œuvre de l'Oqali par l'INRA.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 145 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5188,7 +5055,6 @@ Enfin, il convient de noter le financement de l’Observatoire de la qualité de
 Concernant les ressources allouées aux opérateurs, une part importante des subventions pour charges de service public inscrites en LFI 2020 est désormais imputée en transferts, à la suite de la révision du Recueil des règles de comptabilité budgétaire de l’État.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -5227,7 +5093,6 @@ Les emplois rémunérés par l'ANSES progressent de 15 ETPT par rapport à la LF
 - d’une réintégration sous-plafond d’emploi de 2 ETPT comptabilisés auparavant en hors plafond à la suite d’une pérennisation de la mise en œuvre de la de comptabilité analytique.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 147 -->
 
 ## OPÉRATEURS
 
@@ -5266,7 +5131,6 @@ Outre une activité toujours soutenue en matière d'expertise, de recherche, d'a
 Plusieurs projets immobiliers d'ampleurs ainsi que des grandes études qui ont été décalés dans le temps seront conduits (projet de laboratoire de Lyon, projets Elephans à Ploufragan et Monod à Maisons-Alfort, projets EAT 3, EAT Antilles et de séquençage du génome entier (WGS) pour les études).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p148-t150 pages=148 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5308,7 +5172,6 @@ Une subvention de 64,7 M€ avant mis en réserve est attribuée par le minist�
 L'ANSES pourra percevoir des versements complémentaires en cours de gestion par le biais de conventions. Ces moyens sont accordés lorsque des projets spécifiques sont confiés à l'Agence au titre de ses missions.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 149 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5348,7 +5211,6 @@ L'effectif prévisionnel en hors plafond d'emplois est de 70 ETPT. Une large par
 ### MINISTRE CONCERNÉ : JULIEN DENORMANDIE, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5391,7 +5253,6 @@ Le recensement général de l'agriculture, qui sera opéré à partir de l’aut
 S'agissant de la politique des ressources humaines, l'année 2021 sera marquée par l'extension du système d'information de gestion des ressources humaines (SIRH) RenoiRh à de nouveaux domaines (formation, mobilité, évaluation, etc.). Un audit de la fonction RH sera conduit. Il devrait mener, à terme, à une refonte profonde des modalités de pilotage et de gestion RH afin de conjuguer l'enjeu de continuité et de soutenabilité de la gestion quotidienne des agents à celui du développement d'une approche stratégique des politiques RH au niveau national.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture PRÉSENTATION STRATÉGIQUE Programme n° 215 153 -->
 
 Parallèlement, seront mises en œuvre les dispositions de la loi n°2019-828 du 6 août 2019 de transformation de la fonction publique concernant notamment l'établissement des tableaux d'avancement et listes d'aptitude pour l'accès des fonctionnaires au grade ou au corps supérieur, le télétravail ou les évolutions applicables aux travailleurs en situation de handicap.
 
@@ -5436,7 +5297,6 @@ Le ministère poursuit ses efforts et ses investissements, conformément aux ori
 ### INDICATEUR 3.3 Efficience de la fonction informatique
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5482,7 +5342,6 @@ Ce premier indicateur est composite puisqu’il mesure l’utilisation des diff�
 La moyenne des taux individuels d’utilisation des procédures est utilisée pour éviter l’effet induit par l’hétérogénéité des volumes correspondant aux différentes procédures.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 155 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5509,7 +5368,6 @@ Cette prévision n’est pas modifiée pour les années suivantes.
 - La télédéclaration des visites sanitaires par les vétérinaires a été élargie aux visites de la filière équine en 2019. Aucune modification des estimations prévues pour les années suivantes n'est envisagée.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Taux de dématérialisation des enquêtes statistiques régulières
 
@@ -5549,7 +5407,6 @@ Dans un contexte d’évolution des missions et de l’organisation des structur
 Par ailleurs, s’agissant des personnels gérants, les efforts importants sont maintenus pour permettre la mise à disposition d’un outil de gestion des ressources humaines performant et de définir une politique de mise en qualité des données. Des fonctionnalités permettront également un suivi facilité et fiable des personnes en situation de handicap.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 157 -->
 
 ### INDICATEUR transversal *
 
@@ -5601,7 +5458,6 @@ Mode de calcul : Le mode de calcul retenu est celui utilisé dans le cadre de l
 Taux d’emploi légal = [(bénéficiaires de l’obligation d’emploi au 1 er janvier de l’année écoulée + nombre d’unités déductibles) / effectif total au 1 er janvier de l’année écoulée) x 100.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5640,7 +5496,6 @@ La politique achat et les fonctions immobilière et informatique répondent à u
 - suivre les orientations de la Direction de l’immobilier de l'État (DIE), de la Direction des achats de l’État (DAE) et de la direction interministérielle du numérique (DINUM).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 159 -->
 
 ### INDICATEUR transversal *
 
@@ -5697,7 +5552,6 @@ L'indicateur est en légère baisse du fait de la densification des locaux indui
 La variation de l’indicateur en 2021 s’explique par la comptabilisation du site de Maine dans son intégralité et la réintégration du bâtiment D. Le bâtiment E n’est, lui, plus comptabilisé dans la surface utile nette compte tenu des travaux prévus sur ce dernier, en 2021.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 #### Concernant le ratio entretien lourd/SUB :
 
@@ -5751,7 +5605,6 @@ Mode de calcul : Il met en perspective les gains « achats » au regard du p�
 Les gains relatifs aux actions achats et le taux de performance sont le fruit du travail de programmation effectué fin 2019 et en début d’année 2020. Il a permis d’identifier soixante procédures à notifier en 2021 pour un montant estimatif de dépense sur la durée totale de ces marchés de 97,98 M€. Les gains estimés s’élèvent à 1,38 M€ et reposent principalement sur dix projets en informatique et en travaux. Ces dix projets occasionneraient à eux seuls 1,07  M€ de gains. Parmi eux, trois projets portent 0,64 M€ de gains. La prévision 2021 apparaît donc comme une prévision comprenant une variance significative.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 161 -->
 
 La visibilité sur l’ensemble des opérations de marchés à notifier en 2023 est très limitée. En effet, à ce jour, le ministère n’a identifié que trente-quatre procédures pour un montant d’environ 21 M€. La cible 2023 a donc été calculée sur la base des dépenses moyennes sur la durée totale des marchés notifiés ou qui devront être notifiés en 2019, 2020 et 2021. Il ressort de ce calcul une dépense de 72,3 M€. Il a également été fait une moyenne des taux de performance achat des mêmes années. Ce taux est de 2.06 %. Appliqué à l’assiette, cela donnerait un gain d’environ 1,49 M€ pour 2023.
 
@@ -5797,7 +5650,6 @@ Ce ratio devrait être en constante augmentation et notamment dans sa cible 2023
 La prévision 2020 a été revue à la hausse compte tenu du retard important pris le déploiement de la plateforme par Expadon 2 et de la fin du cycle 1 de Resytal et de Sirena. Ce retard ne sera que difficilement rattrapable mais la cible 2023 a néanmoins été fixée en estimant que la situation des travaux sur les SI devraient se stabiliser sur le triennal.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 #### Expadon2
 
@@ -5818,7 +5670,6 @@ L'objectif fixé est d'avoir migré la totalité des SI métier (environ 250) à
 Par ailleurs, l'ouverture en 2021 du portail agents (self-service RenoiRH) puis les chantiers de bascule des modules Formation, Mobilité et Primes dans l'univers RenoiRH permettront de ne plus utiliser à terme les applications Agorha et Epicea.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 163 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5849,7 +5700,6 @@ Par ailleurs, l'ouverture en 2021 du portail agents (self-service RenoiRH) puis 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5878,7 +5728,6 @@ Par ailleurs, l'ouverture en 2021 du portail agents (self-service RenoiRH) puis 
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 165 -->
 
 <!-- tableau id=p165-t226 pages=165 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5901,7 +5750,6 @@ Par ailleurs, l'ouverture en 2021 du portail agents (self-service RenoiRH) puis 
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5938,7 +5786,6 @@ Par ailleurs, l'ouverture en 2021 du portail agents (self-service RenoiRH) puis 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 167 -->
 
 <!-- tableau id=p167-t136 pages=167 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -5991,7 +5838,6 @@ Les mesures de transfert T2 comprennent :
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Plafond d'emplois du ministère de l'agriculture et de l'alimentation
 
@@ -6034,7 +5880,6 @@ HYPOTHÈSES D’ENTRÉES
 Le nombre de primo recrutements ne peut être déterminé a priori. Il sera ajusté en cours d'exécution en fonction, d'une part, de la réalisation des sorties, et, d'autre part, des volumes des autres types d'entrées (détachements et positions normales d'activité entrants, retours de congés, de disponibilité, etc).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 169 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6080,7 +5925,6 @@ La catégorie "Services à l'étranger" comprend les agents des représentations
 L'action 01 concerne l'administration centrale : le secrétariat général, le bureau du cabinet, le Conseil général de l'alimentation, de l'agriculture et des espaces ruraux (CGAAER), le contrôle budgétaire et comptable ministériel, les services des hauts-fonctionnaires, la brigade nationale d'enquête vétérinaire, la direction générale de l'alimentation, la direction générale de l'enseignement et de la recherche, la direction générale de la performance économique et environnementale des entreprises et la direction des pêches maritimes et de l'aquaculture.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L'action 02 comprend les personnels de l'Institut national de la statistique et des études économiques (INSEE) affectés dans les services du ministère de l'agriculture et de l'alimentation. Un peu moins de la moitié de ces agents est affectée en administration centrale, l'autre partie étant affectée dans les services déconcentrés.
 
@@ -6150,7 +5994,6 @@ Il est prévu un versement d'allocations d'aide au retour à l'emploi à hauteur
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 171 -->
 
 Les dépenses de personnel du programme 215 sont fixées pour le PLF 2021 à 396,9 M€ (hors contribution au CAS Pensions) contre 395,3 M€ inscrits en LFI 2020, soit une évolution de +0,4 %.
 
@@ -6171,7 +6014,6 @@ La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypi
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p172-t136 pages=172 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -6221,7 +6063,6 @@ L’action sociale ministérielle vise à :
 - répondre aux situations sociales d’urgence ou les plus difficiles.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 173 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6276,7 +6117,6 @@ En septembre 2017, le MAA a choisi de rejoindre le SIRH interministériel RenoiR
 La priorité donnée sur la mise au point du flux SocleRH, qui prend plus de temps que prévu, a mis en suspend les flux poste et structure.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 De plus, l'appropriation du fonctionnement de RenoiRH retarde l'implication dans la suite du programme de basculement.
 
@@ -6323,7 +6163,6 @@ De plus, début janvier 2020, le programme a mis en production les évolutions a
 Enfin, en parallèle du déploiement progressif sur l’ensemble de la filière laitière, l’objectif est désormais l’extension du service à la filière des produits carnés qui représente une majorité des exports sanitaires. Cette nouvelle version du service Certificats portera par ailleurs deux nouveaux services majeurs : la Plateforme d’échange numérique Expadon 2 (EDI), outil très attendu des exportateurs majeurs des filières, et le serveur gouvernemental, service permettant aux pays tiers importateurs de contrôler en ligne la qualité des certificats circulant avec les marchandises.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 175 -->
 
 ### OSHIMAE
 
@@ -6374,7 +6213,6 @@ Les principaux objectifs poursuivis sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le pilotage du programme est toujours optimal avec une comitologie organisée, des livrables et des indicateurs parfaitement tenus par tous les acteurs du programme.
 
@@ -6419,7 +6257,6 @@ Après une étude de la stratégie métier et des périmètres cibles du cycle 2
 Au-delà de la poursuite des projets entamés du cycle 2, l’année 2021 verra le lancement du grand chantier de refonte du système de traçabilité animale, tout en maintenant une part nécessairement importante de maintenance et de sécurisation des systèmes en place.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 177 -->
 
 <!-- tableau id=p177-t153 pages=177 -->
 - **Titre** : SIRENA CYCLE 1
@@ -6452,7 +6289,6 @@ Au-delà de la poursuite des projets entamés du cycle 2, l’année 2021 verra 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6497,7 +6333,6 @@ Le montant des engagements non couverts au 31 décembre 2020 devrait s'établir 
 - les conventions RICA en services déconcentrés (3,3 M€).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 179 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6545,7 +6380,6 @@ L’action regroupe les sous actions suivantes :
 - « Action sanitaire et sociale » et « Formation continue » individualisant certains moyens propres à la mise en œuvre de la gestion des ressources humaines, tels que l’amélioration de l’environnement professionnel des agents de l’ensemble du ministère, le financement d’équipements sociaux ou la réponse aux situations sociales d’urgence, l’adaptation à l’emploi des personnels, le développement des compétences techniques et administratives et la promotion interne par les formations aux concours et examens.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits HT2 de cette action sont en hausse par rapport à la LFI 2020 de 3,1  M€ en AE et 3,6 M€ en CP en raison du relogement, dans le parc privé, de plusieurs centaines d’agents (+ 3 M€ en AE et en CP). Cette augmentation est légèrement compensée en AE du fait de la notification pour deux ans, en 2020, du marché de fluides.
 
@@ -6590,7 +6424,6 @@ Par ailleurs, le poste de la restauration collective, dans son ensemble, devra t
 La participation financière du ministère en charge de l’agriculture dans la convention passée avec le FIPHFP (fonds pour l'insertion des personnes handicapées dans la fonction publique) pour trois ans (2020 – 2022) est en hausse (40 k€ par an) en raison d’une baisse de la participation du FIPHPF et ce, malgré une répartition des dépenses favorable au ministère.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 181 -->
 
 Afin de rationaliser les dépenses de soutien psychologique, un marché intégrera à compter du 1 er janvier 2021 sous la forme de 3 lots, les prestations de soutien psychologique individuelles, collectives ainsi que la cellule de signalement des discriminations pérennisée depuis septembre 2019.
 
@@ -6637,7 +6470,6 @@ La répartition budgétaire s'effectue selon les 9 axes principaux suivants :
 - axe 9 : Préparation aux examens et concours : 4%.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Gestion Immobilière  AE : 5 524 378 €  CP : 10 644 202 €
 
@@ -6690,7 +6522,6 @@ Les postes de dépenses en AE = CP se décomposent de la façon suivante :
 Il s'agit d'une part des subventions versées aux établissements d’enseignement supérieur dans le cadre du programme national de formation continue des personnels du ministère (950 000 € en AE = CP) et d'autre part de subventions versées à l’Académie d’agriculture de France et à l’Académie vétérinaire de France et autres organismes d'actions sociales (150 000 € en AE = CP).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 183 -->
 
 ### ACTION 3,8 %
 
@@ -6732,7 +6563,6 @@ L’élaboration des politiques agricoles nécessite un recours accru aux exerci
 Le programme d’études est établi chaque année par le comité de programmation des études du ministère. Ces études ont pour but d’approfondir les problématiques liées à la mise en œuvre des politiques agricoles et de mettre au point les outils d’intervention adaptés. Certaines d’entre elles consistent en des évaluations ex-ante ou ex-post des effets des décisions en matière de politique agricole. Les études, une fois inscrites au programme, sont confiées à des maîtres d’œuvre externes sélectionnés par le biais d’appels d’offres. Elles font souvent l’objet de cofinancements par les partenaires du ministère (organisations professionnelles, offices, autres ministères).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les interventions, menées dans le cadre des règlements européens, sont soumises périodiquement à évaluation conformément aux instructions de la Commission européenne. Ces évaluations sont cofinancées par l’Union européenne et en général confiées à des maîtres d’œuvre externes sélectionnés par le biais d’appels d’offres sous la conduite de comités d’évaluation composés en majorité de responsables de l’administration, mais ouverts à des personnalités extérieures.
 
@@ -6775,7 +6605,6 @@ Au total, environ 700 variables seront à collecter, traiter, contrôler, redres
 Les études servent à fonder le rôle stratégique et politique que l'État doit exercer dans le pilotage de l'économie nationale. Ceci est renforcé, dans le cas du MAA, par la dimension européenne et internationale des politiques soutenues par le ministère. Dans ce contexte, le centre d’études et de prospective du ministère, positionné au sein du service de la statistique et de la prospective, a vocation à animer et rendre plus visible l'ensemble des travaux d’évaluation, d'expertise et de prospective réalisés ou commandités par le ministère et à peser davantage dans le débat d’idées sur les questions agricoles (évolution de la PAC, projet agro-écologie, modernisation de l’enseignement agricole, emploi dans le secteur agricole, compétitivité des filières, revenu des agriculteurs, etc.).
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 185 -->
 
 Une dizaine d'études d’un coût moyen de 50 k€ sont financées chaque année, répondant au besoin d'éclairage des directions d'administration centrale et du cabinet du ministre sur les politiques relevant du champ de compétence du ministère.
 
@@ -6815,7 +6644,6 @@ Dans les régions ultramarines :
 - Les directions de l’alimentation, de l’agriculture, et de la forêt (DAAF) : elles assurent l’ensemble des missions relevant des politiques publiques conduites par le MAA, qu’elles relèvent en métropole du niveau régional ou du niveau départemental.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les moyens en personnels et en fonctionnement de ces différents services affectés aux politiques publiques conduites par le MAA sont répartis entre les programmes 215, 206 et 354.
 
@@ -6866,7 +6694,6 @@ Au niveau national, le secrétariat général du ministère assure le pilotage s
 Le budget d’action sociale constitue un élément de la politique de gestion des ressources humaines. Il permet d’améliorer les conditions de vie des agents dans leur environnement personnel, familial et professionnel. Les dépenses prises en charge sur l’action 3 du programme 215 concernent la contribution du ministère au coût de la restauration collective et la prise en charge de la surveillance médicale des agents relevant du programme 215 affectés dans les DRAAF, les DAAF et les DDT(M) ainsi que les agents des programmes 142 et 143 dans les établissements d'enseignements.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 187 -->
 
 La répartition prévisionnelle est la suivante : 61 % pour la restauration collective et 39 % pour la médecine de prévention.
 
@@ -6918,7 +6745,6 @@ Cette action regroupe les moyens communs à l’ensemble des services du minist�
 - défendre l’intérêt de l’État devant les juridictions.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Acteurs
 
@@ -6966,7 +6792,6 @@ Les crédits HT2 de cette action en 2021 sont en hausse de 16 M€ en AE et 7,1
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 189 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -7007,7 +6832,6 @@ Une mission d'accompagnement sur l’organisation de la fonction numérique au M
 Un retour d'expérience sur les modalités de fonctionnement du ministère pendant la crise sanitaire va par ailleurs être opéré dans le double objectif d’améliorer la préparation de son organisation et de la gestion de son activité en temps de crise et de tirer les enseignements pérennes sur son organisation et son fonctionnement quotidien, sur la base des impacts durables de cette crise sur les processus et les communautés de travail.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les projets soutenus visent à mobiliser les agents dans la définition et la mise en œuvre des transformations. A cette fin les projets devront s’inscrire dans un des axes prioritaires suivants :
 
@@ -7056,7 +6880,6 @@ Le programme 215 regroupe les dépenses permettant d’assurer le fonctionnement
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 191 -->
 
 ### Services bureautiques
 
@@ -7097,7 +6920,6 @@ Les dépenses prévues au titre des SI supports concernent soit des projets sens
 Les dépenses sur les services mutualisés concernent principalement la finalisation de la mise en place de l'écosystème de sortie de SECOIA (plateforme d'échange de données entre le MAA et ses partenaires) et l’accompagnement à son utilisation, la création d'une offre de service autour des applications de gestion nouvelle génération (Apys/Melys) et la création d'une offre de service autour de la mobilisation de la donnée (stockage et traitement) afin de répondre aux enjeux de volumétries conséquentes des projets SINEMA / CERISE V3.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSE D'INTERVENTION
 
@@ -7148,7 +6970,6 @@ En 2015, le MAA a terminé le regroupement sur un site unique de l’ensemble de
 Par ailleurs, le MAA prévoit chaque année des crédits permettant de faire face aux besoins urgents que rencontrent régulièrement les DAAF.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 193 -->
 
 ### Politique immobilière - projet Maisons-Alfort AE : 12 219 360 € CP : 3 072 632 €
 
@@ -7159,7 +6980,6 @@ Le MAA est moteur dans le projet de relocalisation de ses opérateurs sur le sit
 Les dépenses d’informatiques ont été détaillées dans la rubrique relative au fonctionnement. Elles concernent principalement les développements informatiques des différents systèmes d'information ainsi que l'acquisition de matériel informatique.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7199,7 +7019,6 @@ La subvention pour charges de service public attribuée à l'INFOMA est stable p
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 195 -->
 
 <!-- tableau id=p195-t140 pages=195 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -7220,7 +7039,6 @@ La subvention pour charges de service public attribuée à l'INFOMA est stable p
 Le plafond d'emplois de l'INFOMA, unique opérateur du programme 215, est stable et s'établit à 6 ETPT. Le schéma d'emplois associé est nul.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -7245,7 +7063,6 @@ Depuis l’année scolaire 2017-2018, l’INFOMA propose une préparation au con
 L’INFOMA a également mis en place fin 2018, dans le cadre de la préparation au Brexit, une formation délocalisée à Dunkerque d’une durée de 2 à 3 semaines (1 590 jours stagiaires en 2019).
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'agriculture OPÉRATEURS Programme n° 215 197 -->
 
 L'organisation de la formation, qui fait appel très largement à des intervenants extérieurs (plus de 500 intervenants chaque année) et à la formation ouverte à distance, permet à l'établissement de s'adapter à l'hétérogénéité des profils des stagiaires et à la variation des flux, liés notamment aux concours de déprécarisation et à certaines difficultés de recrutement.
 
@@ -7287,7 +7104,6 @@ Avec la crise sanitaire, l'adaptation des formations sera par ailleurs poursuivi
 Pour 2021, la subvention pour charges de service public allouée par le programme 215 à l'INFOMA est maintenue par rapport à 2020, au niveau de 1,392 M€ avant mise en réserve.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

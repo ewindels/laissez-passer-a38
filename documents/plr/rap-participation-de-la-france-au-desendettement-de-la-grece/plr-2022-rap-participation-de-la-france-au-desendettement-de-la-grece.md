@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participation de la France au désendettement de la Grèce
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -116,7 +114,6 @@ Le programme 795 retrace les versements de la France au compte intermédiaire du
 Le programme 796 est le support à l’éventuelle rétrocession à la Banque de France des revenus tirés de la détention de titres grecs, dans l’hypothèse où la Grèce ne remplirait pas les conditions posées par les programmes d’aide financière. Aucun mouvement, ni en AE ni en CP, n’a été mis en œuvre sur ce programme.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Participation de la France au désendettement de la Grèce Équilibre du compte et recettes Mission 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -143,7 +140,6 @@ Le programme 796 est le support à l’éventuelle rétrocession à la Banque de
 En 2022, le solde réalisé (-132,77 M€) est inférieur au solde prévu (-98,9 M€) sur la base des crédits inscrits en loi de finances initiale. Aucune recette n’ayant été encaissée conformément à la prévision, les dépenses ont été supérieures à la prévision en LFI, compte tenu de la décision agréée au sein de l’Eurogroupe de reporter à 2022 le versement de la tranche de profits SMP prévu en juillet 2021, d’un montant de 33,87 M€. Ce surcroît de dépenses a été financé par le report en 2022 de crédits de paiement ouverts antérieurement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -176,7 +172,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Participation de la France au désendettement de la Grèce Récapitulation des crédits et des emplois Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -219,7 +214,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -246,7 +240,6 @@ Ce dispositif a été réactivé par l’accord de l’Eurogroupe du 22 juin 201
 Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, depuis décembre 2018 et jusqu’en juin 2022. Les versements sont effectués depuis le compte dédié du MES par tranches d’égal montant, sous réserve que la Grèce remplisse les conditions fixées sur la période post-programme. La mise en œuvre de ces conditions est vérifiée dans le cadre du régime de surveillance renforcée qui s’applique depuis le 31 août 2018. L’Eurogroupe a autorisé le déboursement des huit tranches de rétrocession entre 2019 et 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Versement de la France à la Grèce au titre de la restitution à cet État des Présentation des crédits et des dépenses fiscales revenus perçus sur les titres grecs Programme n° 795 15 -->
 
 ## Présentation des crédits
 
@@ -284,7 +277,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -329,7 +321,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Versement de la France à la Grèce au titre de la restitution à cet État des Présentation des crédits et des dépenses fiscales revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -351,7 +342,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -390,7 +380,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 Le programme a bénéficié en 2022 de 33,87 M€ de reports de crédits de paiement pour financer les dépenses engagées antérieurement sur l’action 02.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Versement de la France à la Grèce au titre de la restitution à cet État des Justification au premier euro revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 <!-- tableau id=p019-t164 pages=19 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -424,12 +413,10 @@ Le programme a bénéficié en 2022 de 33,87 M€ de reports de crédits de pai
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Justification au premier euro PLR 2022 -->
 
 Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, sur les 480,6 M€ engagés en 2020 et correspondant à l’ensemble des revenus restant à restituer, 333,8 M€ restaient à payer fin 2020 : 201,0 M€ ont été versés en 2021, le solde de 132,8 M€ a été versé en 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Versement de la France à la Grèce au titre de la restitution à cet État des Justification au premier euro revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 ### Justification par action
 
@@ -462,7 +449,6 @@ Concernant la restitution des revenus sur les titres grecs détenus en compte pr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p022-t152 pages=22 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -489,7 +475,6 @@ Au titre de l’action 02, les revenus perçus sur les titres grecs détenus au 
 # PROGRAMME 796 : Rétrocessions de trop-perçus à la Banque de France
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -510,7 +495,6 @@ Les conventions du 3 mai 2012 et du 26 juin 2013 ont été révisées par un ave
 Aucun mouvement en AE ni en CP n’a été constaté sur ce programme depuis sa création.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Rétrocessions de trop-perçus à la Banque de France Programme n° 796 25 -->
 
 ## Présentation des crédits
 
@@ -543,7 +527,6 @@ Aucun mouvement en AE ni en CP n’a été constaté sur ce programme depuis s
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -564,7 +547,6 @@ Aucun mouvement en AE ni en CP n’a été constaté sur ce programme depuis s
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Rétrocessions de trop-perçus à la Banque de France Justification au premier euro Programme n° 796 27 -->
 
 ## Justification au premier euro
 
@@ -597,7 +579,6 @@ Aucun mouvement en AE ni en CP n’a été constaté sur ce programme depuis s
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p028-t164 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -631,7 +612,6 @@ Aucun mouvement en AE ni en CP n’a été constaté sur ce programme depuis s
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Rétrocessions de trop-perçus à la Banque de France Justification au premier euro Programme n° 796 29 -->
 
 ### Justification par action
 

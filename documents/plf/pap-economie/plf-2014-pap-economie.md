@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Économie
 
@@ -122,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -157,7 +154,6 @@ L’aide au développement international des PME est favorisée par les interven
 Les interventions en matière de régulation des marchés, qui relèvent de la DGCCRF, au niveau déconcentré des DIRECCTE et des directions départementales interministérielles, ainsi que de plusieurs autorités administratives indépendantes (Commission de régulation de l'énergie, Autorité de régulation des communications électroniques et des postes, Autorité de la concurrence), contribuent également au développement économique en visant à garantir une concurrence saine entre les acteurs ainsi que la protection économique et la sécurité des consommateurs. Les procédures d’attribution des fréquences permettent enfin, de concilier développement de l’internet mobile, aménagement du territoire, lutte contre la fracture numérique et optimisation des ressources budgétaires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Économie 9 -->
 
 Enfin, s'appuyant notamment sur l'opérateur Atout France, le programme vise à renforcer la promotion de la destination France à l’étranger et à stimuler la consommation touristique par l'adaptation de l'offre à la demande. Il s'appuie également sur l'Agence nationale des chèques vacances (ANCV) pour renforcer l'accès aux vacances pour tous. Les programmes « Statistiques et études économiques » et « Stratégie économique et fiscale » concourent à la conception et à la mise en œuvre des politiques menées en matière économique et financière.
 
@@ -184,7 +180,6 @@ Les dispositifs qui seront financés par ces programmes répondent ressortissent
 - développer spécifiquement la filière numérique, dans ses technologies et ses usages, et catalyser son déploiement dans l'ensemble de l'économie. Nombre de projets soutenus dans le cadre des programmes dédiés à l'économie contribueront directement ou indirectement à relever les défis posés par la transition énergétique et écologique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2014
 
@@ -230,7 +225,6 @@ La masse salariale de la mission (hors cotisations au titre des pensions de l’
 Les crédits hors personnel s’élèvent à 2,70 Md€, en réduction de 24,6 M€ comparé à la LFI 2013 retraitée. Ces économies s’inscrivent dans la poursuite des efforts engagés en 2013 et résultent notamment de l’optimisation des dispositifs et de la maîtrise des coûts.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Économie 11 -->
 
 ### PRINCIPALES RÉFORMES
 
@@ -269,7 +263,6 @@ République le 29 avril 2013 en clôture des Assises de l’entrepreneuriat, d�
 Les modalités d’instruction des opérations territoriales conduites dans le cadre du Fonds d’intervention, de soutien de l’artisanat et du commerce (FISAC) seront également adaptées aux besoins fondamentaux du secteur. Les procédures seront revues dans le sens d’une fluidité accrue (généralisation d’une application informatique permettant le pilotage de la procédure de façon partenariale entre les niveaux national et déconcentré).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ### - Responsabiliser les administrations en lançant, dans les directions dotées de réseaux déconcentrés, l'élaboration de projets stratégiques à moyen terme
 
@@ -300,7 +293,6 @@ Le recensement de la population a deux principaux objectifs : la détermination 
 La réalisation de la collecte, puis du traitement des données dans les délais prévus représente un enjeu annuel particulier lié au nombre de communes recensées chaque année (plus de 8 000). Le respect de ces délais est un des éléments majeurs pour garantir la publication des données relatives aux populations légales et aux caractéristiques démographiques et sociales de la population.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Économie 13 -->
 
 ### OBJECTIF : Renforcer l’efficacité des aides aux entreprises
 
@@ -323,7 +315,6 @@ La réalisation de la collecte, puis du traitement des données dans les délais
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -372,10 +363,8 @@ La réalisation de la collecte, puis du traitement des données dans les délais
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Économie 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -422,7 +411,6 @@ La réalisation de la collecte, puis du traitement des données dans les délais
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 134 -->
 
 # Développement des entreprises et du tourisme
 
@@ -446,7 +434,6 @@ La réalisation de la collecte, puis du traitement des données dans les délais
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement des entreprises et du tourisme Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -461,12 +448,10 @@ Dans un contexte économique marqué par la réduction des déficits publics, le
 [^1]: 1 Les opérateurs du programme sont : le Laboratoire national de métrologie et d'essais (LNE), l'Institut national de propriété industrielle (INPI), l'Agence nationale des fréquences (ANFr), l'Agence française pour le développement international des entreprises (Ubifrance), l'Agence française pour les investissements internationaux (AFII), l'Agence pour la création d'entreprises (APCE), l'Etablissement public d'aménagement et de restructuration des espaces commerciaux et artisanaux (EPARECA), le Fonds national de promotion du commerce et de l'artisanat (FNPCA), Atout France.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 134 Développement des entreprises et du tourisme 19 -->
 
 Le programme contribue également à améliorer le soutien des entreprises à l’exportation (objectif 2). L’aide au développement international des PME se renforce grâce aux interventions d’Ubifrance, l’agence française pour le développement international des entreprises, qui bénéficie de la dévolution des moyens issus du réseau international de la direction générale du Trésor. Ubifrance est désormais le principal interlocuteur des PME françaises partout dans le monde, via ses implantations locales ou ses partenariats locaux, ce qui leur permet de mieux tirer parti des opportunités associées à la croissance observée notamment dans les pays émergents.  Il a en outre été décidé à l’occasion du CIMAP du 17 juillet 2013 de rendre plus cohérent et plus lisible le dispositif français de soutien à l’internationalisation de l’économie française. Le programme promeut également la modernisation et la simplification des démarches entrepreneuriales (objectif 3) pour accroître la compétitivité des PME et des entreprises de taille intermédiaire (ETI). Le Pacte national pour la croissance, la compétitivité et l’emploi prévoit la rationalisation des sites internet consacrés à l’information sur les aides publiques et à la création d’entreprises. En 2013, le site recensant les aides publiques aux entreprises a été intégré au portail unique de la création d’entreprises « guichet-entreprises.fr », qui a fait l’objet d’une rénovation. Ce portail devrait couvrir en 2014 l’ensemble des formalités prises en charge par les centres de formalités des entreprises (CFE), de la création à la cessation ou radiation. L’effort de simplification portera également sur la lutte contre la sur-transposition du droit communautaire en droit français, avec la poursuite des travaux du Conseil national de l’industrie (CNI), et sur une meilleure prise en compte de l’impact des réglementations sur les entreprises. L’enjeu de compétitivité des entreprises françaises requiert par ailleurs la garantie d’une concurrence saine et loyale entre les acteurs économiques ainsi qu’une régulation efficace des marchés au bénéfice de la protection et de l’intérêt des consommateurs (objectif 4). La direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) et les trois autorités administratives indépendantes (l’Autorité de la concurrence, la Commission de régulation de l’énergie et l’Autorité de régulation des communications électroniques et des postes) participent dans leurs domaines de compétence respectifs à la mise en œuvre de ce double objectif. En faussant le fonctionnement des marchés, les comportements anticoncurrentiels et les déséquilibres dans les relations commerciales sont préjudiciables aux entreprises victimes de ces pratiques et aux consommateurs, du fait de leur impact sur les prix. Ainsi, la DGCCRF participera à la défense de l’ordre public économique en assurant une veille active sur le fonctionnement concurrentiel des marchés, en détectant les pratiques anticoncurrentielles et en surveillant l’équilibre des relations commerciales entre entreprises. Elle poursuivra ses actions de contrôle visant à s’assurer de la loyauté, de la qualité, de la sécurité et de la conformité des produits et des services commercialisés, de manière à conforter la confiance des consommateurs, à garantir le respect de leurs droits et à favoriser, ce faisant, une consommation sûre. Elle accompagnera les travaux législatifs relatifs à la protection des consommateurs et veillera à la bonne application des évolutions législatives et réglementaires. L’objectif 5 concerne trois autorités administratives indépendantes. L’Autorité de la concurrence poursuivra en 2014 ses actions de contrôle, de sanction et d’expertise en privilégiant les secteurs économiques importants et diversifiés. Elle fera également preuve de pédagogie et d’initiative pour expliquer et diffuser les bénéfices de la concurrence. Parallèlement, la Commission de régulation de l’énergie (CRE), qui veille au bon fonctionnement des marchés de l’énergie, se verra confier la mise en œuvre de nouveaux appels d’offres dans le domaine des énergies renouvelables, ainsi que de nouvelles compétences concernant la proposition du montant de l’accès régulé à l'électricité nucléaire historique (ARENH) et la mise en place des marchés de capacité et du nouveau régime des effacements de consommation. Enfin, l’Autorité de régulation des communications électroniques et des postes (ARCEP) qui, après l’attribution de fréquences des réseaux à très haut débit mobile (4G), poursuit son action en vue du déploiement des réseaux à très haut débit fixe (FTTH) et mobile (THDM), en liaison notamment avec le plan très haut débit du gouvernement, continuera à encourager l’innovation et l’investissement dans le secteur au travers d’une concurrence équilibrée, gage d’efficacité économique, de compétitivité des entreprises et d’innovation des secteurs postal et des communications électroniques. Ces différents acteurs seront également attentifs à la protection des intérêts des consommateurs en rejetant les pratiques illicites qui leur sont préjudiciables (garantie aux réseaux, lutte contre les cartels et abus de position dominante, recherche des clauses abusives) et en renforçant les dispositifs d’information à leur intention (baromètre des réclamations, comparateur d’offres, sites internet).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et du tourisme Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 De plus, le programme contribuera au développement du tourisme (objectif 6), afin de retrouver la première place européenne en matière de recettes touristiques, en particulier par l’allongement de la durée des séjours et l’amélioration de la qualité des prestations proposées. Des interventions sont mises en œuvre par la DGCIS, ses services déconcentrés et l’opérateur Atout France pour promouvoir la destination France et diversifier l’offre touristique. Enfin, le programme contribuera également au financement de la participation française à l’exposition universelle de Milan (Italie) en 2015. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -493,7 +478,6 @@ De plus, le programme contribuera au développement du tourisme (objectif 6), af
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -520,7 +504,6 @@ Source des données : DG Trésor / Bpifrance financement Mode de calcul : Périm
 L’évolution des indicateurs relatifs aux dispositifs de garantie mis en œuvre par Bpifrance financement reflète l’impact persistant de la crise économique. L’objectif relatif à l’écart de taux de croissance est respecté puisque l’indicateur affiche en 2012 un écart de performance de 6,2 en faveur des entreprises soutenues (pour mémoire, la prévision du PAP 2013 était ≥=5). Cela signifie qu’entre 2009 et 2011, la valeur ajouté (VA) des entreprises aidées en 2009 a augmenté en moyenne de 20,30 % contre 14,1 % pour les entreprises similaires. La dynamique de croissance de la VA des entreprises aidées ou non est revenue au niveau d’avant la crise. Au plus fort de la crise 2008-2010, la VA des entreprises aidées en 2008 avait en effet progressé en moyenne de 11,4 %, dans le même temps celui des entreprises similaires de 2,6 %. Toutefois, l’indicateur affiche un écart de performance en baisse par rapport à 2011 (6,2 vs 8,8) en raison d’une dynamique de croissance différenciée selon les secteurs d’activité et selon l’ampleur de la baisse enregistrée pendant la crise. Par exemple, les entreprises du secteur du commerce non soutenues affichent un taux de croissance exceptionnellement élevé du fait d’un effet base favorable. Elles enregistrent une progression de 14 % de leur VA entre 2009 et 2011 après une croissance de seulement 4 % entre 2008 et 2010.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Les perspectives de croissance pour 2014 et 2015 laissent entière la VA des dispositifs d’aide aux entreprises en vue d’intervenir de manière proactive. L’ambition du niveau d’écart de croissance cible recherché vise à favoriser l’intervention de Bpifrance financement en priorité sur les défaillances de marché et à accroître le soutien et l’accompagnement des entreprises.
 
@@ -549,7 +532,6 @@ Source des données : DG Trésor / Bpifrance financement Mode de calcul : Afin d
 Le taux de survie à trois ans des entreprises créées et soutenues par Bpifrance financement en 2007 ressort en 2012 à 10,2 points au-dessus de celui des entreprises similaires. Ainsi 82 % des entreprises aidées par Oséo, aujourd’hui par Bpifrance financement, sont encore actives à leur 3ème anniversaire, alors que ce n’est le cas que de 71,8 % des entreprises françaises similaires estimé sur la base de l’étude SINE 2006-2009. (L’INSEE n’a pas à ce jour publié de nouvelle étude sur la survie à 3 ans des entreprises en création). En période de crise économique on observe un resserrement des taux de survie entre la population aidée et la population de comparaison. Le résultat de 2012 est marqué par la hausse des défaillances observées depuis l’année 2009 car il porte sur la génération d’entreprises créées en 2007 en activité fin 2010. Les perspectives de croissance pour 2014 et 2015 risquent d’avoir un impact sur la survie des entreprises. La valeur ajoutée des mécanismes Bpifrance financement est de favoriser la pérennité des entreprises. Le maintien d’une telle cible sur 2014 et 2015 représente un plancher en dessous duquel il demeure essentiel de ne pas descendre.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 23 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité et l’efficacité du soutien aux entreprises à l’exportation
 
@@ -590,7 +572,6 @@ L’indicateur 2.1 vise à mesurer l’efficience du service fourni par Ubifranc
 L'ensemble des objectifs d'Ubifrance a été fixé par le contrat d'objectifs et de performance (COP) 2012-2014 dont les cibles relèvent des décisions des ministres de tutelle. Il maintient l'indicateur d'efficience du dispositif du développement international des entreprises françaises, inscrit dans la convention d'objectifs et de moyens pour la période précédente (2009-2011). Toutefois, pour répondre aux objectifs plus qualitatifs impartis à Ubifrance, le périmètre du numérateur a été modifié en excluant les accompagnements des SIDEX (dispositif supprimé en 2012) et opérations labellisées (soit 14 000 accompagnements en 2012 contre 20 000 en 2011) et en prenant en compte des flux de VIE et non plus le nombre de VIE en poste (soit 4 800 départs en 2012 au lieu de 7 403 en poste à fin 2012). La prévision actualisée est calculée sur 14 000 accompagnements et 5 000 départs de VIE en 2013 et sur un nombre de salariés de 1 393. La prévision pour 2014 est calculée sur 14 000 accompagnements et 5 200 départs de VIE et sur un nombre de salariés de 1 385. La cible pour 2015 ne pourra être déterminée que par le prochain COP. Par ailleurs, le changement de périmètre du numérateur dans le calcul de l’indicateur d’efficience, en recentrant la mesure de l’activité d’Ubifrance sur son cœur de métier, explique la baisse du ratio depuis 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 <!-- tableau id=p024-t143 pages=24 -->
 - **Titre** : Tableau de suivi des procédures
@@ -628,7 +609,6 @@ Mode de calcul : l’évaluation de l’indicateur est réalisée à travers le 
 Dans un environnement international particulièrement concurrentiel, le maintien de la France dans les 14 % (26 sur près de 180 pays) de pays les plus compétitifs en matière de réglementation favorisant la création d’entreprise constitue une performance appréciable, obtenue grâce à des efforts importants et continus d’adaptation et de simplification. Ces efforts de simplification et d’adaptation seront amplifiés dans le cadre de la modernisation de l’action publique (MAP) et devraient permettre à la France de maintenir son rang. Toutefois, un certain nombre d'autres pays ont d’ores et déjà engagé des mesures qui pourraient porter leurs fruits dans les années qui viennent et impacter le classement réalisé par la Banque mondiale.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 25 -->
 
 ### OBJECTIF n° 4 : Assurer le fonctionnement loyal et sécurisé des marchés
 
@@ -655,7 +635,6 @@ Source des données : système d'information de la DGCCRF.
 Le taux de suite opérationnelle témoigne de la qualité des indices détectés par les enquêteurs et de la capacité des services spécialisés à les traiter. Cet indicateur a continué à progresser de manière régulière. Le développement des perquisitions avec saisies informatiques lors des enquêtes de concurrence qui font suite à certains des indices génère des travaux d’analyse et d’exploitation d’une ampleur nouvelle en raison du volume de données concernées. La cible 2014 de 41 %, est stable par rapport aux prévisions 2013, et celle de 2015 opère une évolution prudente à 41,5 % afin de laisser aux BIEC un temps suffisant pour s’adapter à ces nouvelles méthodologies d’enquête susmentionnées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 4.2 : Pourcentage d’enquêtes suite à plainte traitées dans le délai de 2 mois
 
@@ -702,7 +681,6 @@ Les trois autorités administratives indépendantes (Autorité de régulation de
 Les deux indicateurs mesurent les délais moyens de réponse des trois autorités administratives indépendantes. Pour l’Autorité de la concurrence, le but est d’améliorer l’efficacité du service rendu, qui dépend de l’aptitude à agir dans le temps économique des entreprises dans un contexte d’augmentation de l’activité de l’Autorité. Pour la CRE et l’ARCEP, le respect des délais légaux de traitement des avis et des règlements de différends représente un enjeu majeur.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 27 -->
 
 ### INDICATEUR 5.1 : Délai moyen de réponse aux demandes d’avis
 
@@ -752,7 +730,6 @@ Autorité de régulation des communications électroniques et des postes (ARCEP)
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Précisions méthodologiques
 
@@ -771,7 +748,6 @@ Autorité de régulation des communications électroniques et des postes (ARCEP)
 La politique de promotion et de développement du tourisme mise en œuvre  dans le cadre du programme s’appuie sur un double objectif social et économique. Dans ce cadre, le volet social de cette politique poursuit l’ambition de favoriser l’accès aux vacances pour tous, y compris les publics les plus vulnérables (personnes handicapées, personnes âgées, jeunes ou familles en situation de difficulté sociale ou d’exclusion). L’Agence nationale pour les chèques vacances (ANCV) contribue à la réalisation de cet objectif en développant une action spécifique en faveur de ces publics généralement peu informés sur l’existence d’aides leur permettant de bénéficier d’un accès aux loisirs et aux vacances. Ce dispositif permet dans le même temps d’apporter un surplus de fréquentation touristique, y compris hors saison. L’indicateur 6.1 vise ainsi à évaluer la diffusion de ce dispositif en termes de nombre cumulé de bénéficiaires. Par ailleurs, le ministère chargé du tourisme s’attache à mettre en œuvre sa politique touristique en partenariat avec l’opérateur Atout France, lequel utilise notamment les fonds publics accordés par l’État pour mobiliser d’autres partenaires, démultipliant ainsi la masse financière consacrée à cette politique. Cet effet de levier est recherché et développé afin d’accroître l’efficience de l’action de l’État dans le secteur du tourisme. Afin de mesurer les effets de cet effort de démultiplication des financements, l’indicateur 6.2 traduit la capacité d’Atout France, opérateur unique de l’État dans le domaine du tourisme, à susciter des partenariats financiers lui permettant de décupler son action.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 29 -->
 
 ### INDICATEUR 6.1 : Impact des politiques sociales de l’ANCV
 
@@ -816,7 +792,6 @@ Source des données : calculs basés sur le budget consolidé d’Atout France.
 L’indicateur traduit la capacité de l’opérateur à susciter des partenariats financiers, permettant de démultiplier son action. Malgré les contraintes liées à une situation économique toujours difficile expliquant la légère baisse des partenariats financiers observée en 2012, il est prévu que l'opérateur et ses partenaires amplifient leurs efforts vers des territoires et des publics nouveaux. Les opérations partenariales sur ces thématiques redéfinies permettront d'optimiser les financements mis en œuvre par l'opérateur ce qui devrait permettre d'équilibrer la part budgétaire du GIE en 2014 et de dépasser en 2015 les 50 % de financement par partenariats financiers.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -846,7 +821,6 @@ L’indicateur traduit la capacité de l’opérateur à susciter des partenaria
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 31 -->
 
 <!-- tableau id=p031-t254 pages=31 -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -872,7 +846,6 @@ L’indicateur traduit la capacité de l’opérateur à susciter des partenaria
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -900,7 +873,6 @@ L’indicateur traduit la capacité de l’opérateur à susciter des partenaria
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 33 -->
 
 <!-- tableau id=p033-t254 pages=33 -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -926,7 +898,6 @@ L’indicateur traduit la capacité de l’opérateur à susciter des partenaria
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -950,7 +921,6 @@ L’indicateur traduit la capacité de l’opérateur à susciter des partenaria
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 35 -->
 
 ### DÉPENSES FISCALES2
 
@@ -1350,15 +1320,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 43 -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 35 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p044-t124 pages=44 -->
 - **Unité** : (En millions d’euros)
@@ -1403,7 +1370,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1437,7 +1403,6 @@ Par rapport à la loi de finances pour 2013, les crédits du programme sont modi
 -La création en 2013 d’une structure de pilotage de déploiement du très haut débit à hauteur de cinq ETPT. Quatre ETPT sont octroyés à cette mission très haut débit par redéploiement interne au programme. Cette mission étant portée par l’ANFR, un transfert du titre 2 vers le titre 3 est réalisé à hauteur de 370 000 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 -Le transfert vers le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » de 4 561 126 € pour le financement du fonctionnement des DIRECCTE (y compris les frais de fonctionnement pour les agents des Services à compétence nationale de la DGCCRF hébergés par les DIRECCTE) et de la Délégation générale au pilotage des DIRECCTE. Jusqu’à présent, ces crédits étaient transférés chaque année, en cours de gestion, du programme 134 vers le programme 155.
 
@@ -1461,7 +1426,6 @@ Précisions méthodologiques
 Pour 2014, le plafond d’emplois du programme est fixé à 5 339 ETPT, dont 12,4 % de catégorie A+, 49,6 % de catégorie A, 30,5 % de catégorie B et 7,5 % de catégorie C. Par rapport à la LFI 2013, l’évolution à la hausse du poids des catégories A+ et A s’explique par le maintien d’une capacité d’expertise technique, économique et juridique de haut niveau dans tous les domaines touchant aux entreprises, à leurs mutations  et au renouvellement du tissu industriel. Par ailleurs, l’écart entre la prévision de dépenses de personnel pour 2014 (414 394 917 €) et les crédits demandés pour 2014 (410 647 020 €) correspond aux dépenses non liées au plafond d’autorisation des emplois (PAE) comme les indemnités d’enseignement, les frais de jurys et de concours, ainsi qu’aux prestations sociales. La méthode de construction du plafond d’autorisation des emplois a été modifiée pour le PLF 2014. Jusqu’à présent, les suppressions d’emplois étaient calculées de façon théorique, à mi-année. Désormais, le PAE et l’impact en crédits des ETPT 2014 (hors EAP) sont calculés à partir des prévisions de flux d’entrées et de sorties, réalisées à la date de détermination des crédits de rémunération. Cette différence de méthode dans le calcul explique l’écart important entre 2013 et 2014. Dans la rubrique corrections techniques figurent les promotions inter-catégorielles en ETPT, qui modifient la répartition des catégories au sein du plafond d’emplois ; les écarts constatés en gestion avec la répartition prévisionnelle du PAE 2013 sont également pris en compte.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 47 -->
 
 <!-- tableau id=p047-t137 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -1517,7 +1481,6 @@ Pour l’année 2014, l’évolution des effectifs est retracée dans les tablea
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Toutes catégories confondues, 494 départs sont prévus, dont 165 au titre des départs en retraite et 205 au titre des autres départs définitifs.
 
@@ -1559,7 +1522,6 @@ Toutes catégories confondues, 472 entrées sont prévues, dont 206 par voie de 
 La majorité des effectifs du programme 134 se trouve dans les services déconcentrés : principalement des agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), présents dans les directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) et dans les directions départementales interministérielles (DDI) et les agents de la DGCIS dans les DIRECCTE et les
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 49 -->
 
 DIECTE pour les activités relatives à la métrologie, au développement industriel intégrant notamment les missions relatives au tourisme, au commerce et à l’artisanat. Les emplois répertoriés dans la rubrique Opérateurs correspondent aux agents contractuels de la DGCIS chargés de la promotion et du développement économique du tourisme à l’international. Ces personnels exercent le plus souvent leurs missions auprès des ambassades et constituent le plus souvent des mises à disposition auprès de l’opérateur Atout France. Ces effectifs sont en diminution régulière en raison de l’application d’une politique de non-remplacement de ces agents. La catégorie « Autres » est composée des agents des autorités administratives indépendantes ainsi que des élèves ingénieurs de l’industrie et des mines en formation à l’école nationale supérieure des techniques industrielles et des mines de Douai. Ces élèves fonctionnaires constituent un agrégat spécifique ne relevant ni de l’administration centrale ni des services déconcentrés. Cette population fait l’objet d’une baisse graduelle de recrutements, l’objectif poursuivi étant la suppression progressive de l’Ecole de Douai comme voie de recrutement de cette population d’ingénieurs.
 
@@ -1583,7 +1545,6 @@ DIECTE pour les activités relatives à la métrologie, au développement indust
 Le plafond d’emplois du programme est fixé à 5 339 ETPT. Les effectifs des actions n°02 et n°03 constituent les emplois de la DGCIS et de son réseau déconcentré réparti dans les DIRECCTE. Ils représentent 1 582 ETPT, soit 29,7 % de l’ensemble des ETPT du programme, répartis selon leurs missions entre les deux actions. L’évolution par rapport au plafond d’emplois 2013 (1 600 ETPT soit - 18 ETPT) résulte du contexte global de diminution des effectifs. L’action n° 02 « Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales » comporte 425 ETPT, soit 8 % des ETPT du programme. Cette action regroupe les personnels chargés de concevoir, de proposer et d’évaluer les réglementations relatives aux secteurs du tourisme, du commerce, de l’artisanat et des professions libérales. Ces agents contribuent en outre à la mise en œuvre au niveau local de la politique nationale du tourisme et des procédures relatives à l’aménagement commercial. Ils définissent par ailleurs les orientations de la tutelle de l’État sur les chambres de métiers et de l’artisanat et sur les chambres de commerce et d’industrie ; L’action n° 03 « Actions en faveur des entreprises industrielles » comporte 1 157 ETPT qui correspondent à 21,7 % de l’ensemble des ETPT du programme. Cette action regroupe les personnels qui ont pour mission de développer la compétitivité et la croissance des entreprises de l’industrie et des services, de créer, sur le territoire national, un environnement favorable à la création des entreprises, tout en assurant le développement des technologies de l’information, des communications électroniques et de nouveaux secteurs (services aux entreprises et à la personne), mais aussi le soutien et la diffusion de l’innovation et l’accompagnement des mutations économiques, dans un objectif de croissance durable et d’emploi. Le pilotage, l’animation et l’activité du réseau des DIRECCTE et des DIECCTE, principalement dans les domaines du développement industriel et de la métrologie, relèvent également de cette action ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 L’action n° 08 « Expertise, conseil et inspection » comporte 162 ETPT (soit 3 % de l’ensemble des ETPT du programme) correspondant aux emplois du Conseil général de l’économie, de l’industrie, de l’énergie et des technologies (CGEIET). L’évolution par rapport au plafond d’emplois 2013 (165 ETPT soit - 2 ETPT) est liée à la diminution des effectifs ; L’action n° 13 « Régulation des communications électroniques et des postes » comporte 171 ETPT (soit 3,2 % des ETPT du programme) correspondant  aux emplois de l’Autorité de régulation des communications électroniques et des postes (ARCEP). Le plafond d’emplois diminue de -2 ETPT par rapport à celui de 2013 ; L’action n° 14 « Régulation et contrôle des marchés de l’énergie » comporte 130 ETPT (soit 2,4 % des ETPT du programme) correspondant aux emplois de la Commission de régulation de l’énergie (CRE). Ce plafond d’emploi diminue de -1 ETPT par rapport à celui de 2013 ; L’action n° 15 « Mise en œuvre du droit de la concurrence » comporte 185 ETPT (soit 3,5 % des ETPT du programme) correspondant aux emplois de l’Autorité de la concurrence. Le plafond d’emplois de 2014 diminue de -1 ETPT par rapport à celui de 2013 ; Les actions n°16, 17 et 18 (« Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur ») correspondent aux activités d’enquête sur les opérateurs économiques menées par la DGCCRF. Elles comportent au total 3 109 ETPT, soit 58,3 % de l’ensemble des ETPT du programme et enregistrent une augmentation de 108 ETPT par rapport à 2013. Cette augmentation importante résulte principalement du changement de méthode de construction du plafond d’emplois autorisés en 2014 (expliquée plus haut), l’augmentation en ETP étant plus faible (+15).
 
@@ -1634,7 +1595,6 @@ L’action n° 08 « Expertise, conseil et inspection » comporte 162 ETPT (soit
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 51 -->
 
 Le poste « rebasage de dépenses au profil atypique – hors GIPA » regroupe les principales dépenses suivantes, étant précisé que les dépenses 2013 ont été intégrées dans le montant des débasages :
 
@@ -1668,7 +1628,6 @@ Le poste « rebasage de dépenses au profil atypique – hors GIPA » regroupe l
 Le PLF 2014 a été construit avec l’hypothèse d’une valeur du point fonction publique de 55,5635 € au 1er janvier 2014.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Par ailleurs, la mise en œuvre du dispositif de garantie individuelle du pouvoir d’achat (GIPA) prévue par le décret n°2008-539 du 6 juin 2008 s’élève à 462 931 euros.
 
@@ -1708,7 +1667,6 @@ Un glissement vieillesse technicité (GVT) négatif de - 4,9 M€ est prévu au 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) est de 9,1 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,9 M€.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 53 -->
 
 Le montant de la contribution employeur au compte d’affectation spéciale « pensions » est estimée à 113,2 M€ au titre des pensions des personnels civils (taux de 74,28 %), des personnels militaires (taux de 126,07 %) et de l’allocation temporaire d’invalidité (taux de 0,32 %). La contribution versée au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est estimée à 0,7 M€.
 
@@ -1753,7 +1711,6 @@ L’action sociale ministérielle et interministérielle (aide aux familles, log
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Action 21 : Développement du tourisme
 
@@ -1766,7 +1723,6 @@ Des politiques nationales en matière de tourisme ont donné lieu, dans dix-sept
 - l’accessibilité : cet axe économico-social, centré sur les actions en faveur de l’adaptation de l’offre touristique aux publics plus fragiles, avait pour objectif d’améliorer l’offre touristique et de favoriser l’accès du plus grand nombre aux vacances. Le lancement de la future contractualisation 2014-2020 a fait l’objet de décisions du cabinet du Premier Ministre en juillet 2013 qui confirment l'engagement des contrats de plans État-Régions sur 5 thématiques (enseignement supérieur et recherche, innovation et filières, mobilités, numérique et transition écologique) et sur 5 volets transversaux (politique ville, fleuves, montagne, territoires en restructuration et vallée de la Seine). Chaque thématique sera portée par un ministère chef de file. En ce qui concerne le financement, il a été arbitré que le programme 134 ne sera pas sollicité pour cette future contractualisation, compte tenu des thématiques retenues et du budget disponible. Ainsi, aucun crédit ne sera contractualisé pour le tourisme pour cette nouvelle génération de contrat de plan.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 55 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1845,7 +1801,6 @@ Les clés d'ouverture des crédits de paiements sur AE 2014 sont déterminées �
 Les autorisations d'engagement demandées pour 2014 seront ainsi couvertes à 93,1 % par des CP demandés en 2014, à 3,1 % par des CP demandés en 2015, à 1,8 % par des CP demandés en 2016 et enfin à 2 % par des CP au-delà de 2016.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1884,7 +1839,6 @@ Suite à la suppression de l’ANSP au 31 décembre 2013, la DGCIS reprend à co
 Le Fonds d’intervention pour les services, l’artisanat et le commerce (FISAC) a été créé par la loi n° 89-1008 du 31 décembre 1989 complétée par la loi de modernisation de l’économie n° 2008-776 du 4 août 2008 pour permettre l’adaptation d’une offre commerciale et artisanale de proximité dans des zones fragilisées par les évolutions économiques et sociales. Ses interventions sont de deux types :
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 57 -->
 
 Les actions territoriales : Les subventions versées aux collectivités locales et aux entreprises bénéficient à des actions de fonctionnement (par exemple animation, communication et promotion commerciale) et d’investissement (par exemple, signalétique commerciale, halles et marchés, équipements et locaux professionnels, restructuration de centres commerciaux de proximité). Ces interventions prennent la forme d’un cofinancement notamment avec les collectivités territoriales, le réseau consulaire et les fonds européens. Une réforme du dispositif est prévue et devrait se traduire par :
 
@@ -1901,7 +1855,6 @@ Le Comité professionnel de la distribution des carburants (CPDC) engage des act
 Suite à la suppression de l’ANSP au 31 décembre 2013, la DGCIS reprend à compter du 1er janvier 2014 les missions de l’agence. La DGCIS continuera à porter l’action publique en faveur du secteur, grâce à des crédits d’intervention. Une politique d’accompagnement ciblée sur des thèmes porteurs (la qualité, la professionnalisation, la diversification de l’offre, le CESU, le développement de l’emploi - emplois d’avenir et contrats de génération - et la mise en place de parcours professionnels en faveur des jeunes), doit être développée dans le cadre de partenariats avec les organisations professionnelles et les grands acteurs du secteur. En outre, certaines actions lancées par l’agence en 2012 et 2013 (mise en place d’une charte nationale de qualité, développement d’actions et d’un pilotage communs en faveur de la création d’entreprise avec les réseaux d’aide et d’accompagnement) seront poursuivies et développées.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Transfert aux autres collectivités (catégorie 64) : 8,96 M€ en AE et CP 1. Actions des réseaux consulaires en faveur de la promotion des métiers de l’artisanat
 
@@ -1930,7 +1883,6 @@ Un soutien particulier est apporté au secteur des métiers d'art pour répondre
 - d’explorer de nouveaux champs de développement culturel dans les domaines des arts plastiques, du design et des arts de la mode.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 59 -->
 
 ### ACTION n° 03 Actions en faveur des entreprises industrielles
 
@@ -1964,7 +1916,6 @@ DEPENSES DE FONCTIONNEMENT 1 - Les dépenses de fonctionnement autres que de per
 Il s’agit de renforcer la capacité d’expertise de l’administration en recourant à des prestataires de services extérieurs. Ces crédits permettent de financer des études sur les filières industrielles ou sur l’environnement économique des entreprises et des études d’évaluation de politiques publiques. L’accent est mis sur la réindustrialisation de la France, le développement des filières stratégiques et les adjuvants à la compétitivité des entreprises, notamment le numérique et l’innovation. Sont également réalisées des analyses ou des expertises technico-économiques, ainsi que des diagnostics d’entreprises au niveau régional.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### 1-2 - Surveillance des marchés (1 116 219 € en AE = CP)
 
@@ -1995,7 +1946,6 @@ Les dépenses d’intervention regroupent les dépenses de transfert aux entrepr
 Des contributions sont versées aux organismes internationaux suivants : le Comité européen de normalisation (CEN), le Bureau international des poids et mesures (BIPM), l’Office international de métrologie légale (OIML), la Commission pour l’épreuve des armes à feu portatives, l’Institut international du froid, l’organisation internationale de normalisation (ISO) et le programme européen Eurêka.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 61 -->
 
 La participation de l’État au financement des organismes européens et internationaux de normalisation s’explique par les enjeux que représente la normalisation pour le rayonnement de la France et sa capacité d'influence. Le positionnement français dans ces instances permet la prise en compte des intérêts de la France et de ses valeurs dans les normes de portées européenne et internationale. À compter de 2014, l’État participera au financement de deux instances de normalisation dans le domaine de l’électricité. Il s’agit du comité européen de normalisation dans le domaine de l’électricité (CENELEC) et de la Commission électrotechnique internationale (CEI).
 
@@ -2018,7 +1968,6 @@ L’AFNOR est une association régie par la loi de 1901 et reconnue d'utilité p
 Les subventions attribuées aux centres techniques industriels (CTI) et aux organismes assimilés leur permettent de mettre en œuvre, au profit des entreprises de leur ressort, notamment des PME qui constituent leur population-cible, des actions visant à promouvoir l’industrie, à contribuer à l’évolution des structures productives et à la diffusion des progrès techniques, à favoriser l’adaptation des entreprises aux besoins du marché et à encourager les progrès de la normalisation et de la qualité des produits.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les organismes qui bénéficient d’une dotation budgétaire sont le Centre technique des industries de la fonderie (CTIF), l’Institut français du textile-habillement (IFTH), le Centre technique de la teinture et du nettoyage (CTTN), l’Institut technologique Forêt-Cellulose-Bois-Construction-Ameublement (FCBA), l’Institut des corps gras (ITERG), le Centre technique du papier (CTP). De plus, cette enveloppe budgétaire comprend la dotation annuelle de l’Institut français de la mode (IFM), organisme dont la subvention est gérée selon les mêmes modalités que celle des CTI, même si l’IFM n’a pas le statut de CTI et n’en exerce pas les missions habituelles : c’est essentiellement un centre de ressources et un organisme de formation supérieure.
 
@@ -2033,7 +1982,6 @@ Les contrats de performances pour la période 2012-2015 sont signés dans la plu
 - des actions de soutien à la structuration de filières ou de secteurs en émergence (par exemple, l’accompagnement pour la structuration d’une filière française de recyclage des matériaux composites). Chaque projet est conduit par un intermédiaire, appelé « porteur » (souvent une association de professionnels), co-financé par l’État (le porteur participe toujours au moins à parité), et qui mène les actions au bénéfice des entreprises.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 63 -->
 
 Ces actions comportent souvent une phase collective d’information et de sensibilisation des PME participantes, suivie d’un diagnostic individualisé de chaque entreprise, débouchant sur la définition d’un plan d’action et de formations. Les diagnostics, formations et la définition des plans d’action sont généralement effectués par des consultants. À chaque fois que cela est possible, une coordination étroite est établie avec les DIRECCTE. Les actions initiées en administration centrale peuvent être ensuite déclinées au niveau déconcentré pour une large diffusion des bonnes pratiques. Les actions financées ont une durée moyenne de 24 à 36 mois. Les engagements réalisés peuvent donner lieu à des décaissements sur une période allant de un à cinq ans. Sont également versées des subventions aux organismes tels que l’Agence pour la promotion de la création industrielle (APCI) et des subventions non récurrentes à des organismes en général à but non lucratif, afin qu’ils contribuent à la mise en œuvre de politiques complétant l’action du ministère en faveur de la compétitivité des entreprises.
 
@@ -2066,7 +2014,6 @@ Par ailleurs, le ministère du redressement productif apporte un soutien aux ré
 Le budget prévu pour l’année 2014 est de 27,9 M€ en AE. Dans ce cadre, le réseau déconcentré pilote au niveau local des plans d’actions qui découlent des orientations stratégiques nationales en matière de développement économique, pour favoriser le développement des entreprises françaises, depuis leur création jusqu’à leur transmission, en les aidant dans leur croissance. Ces actions concernent notamment le soutien aux pôles de compétitivité et la mise en œuvre de plans spécifiques de soutien aux filières et au « fabriqué en France ». Ces actions associent d’autres partenaires financiers, afin de rechercher un effet de levier pertinent.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### a) Le soutien aux pôles de compétitivité
 
@@ -2092,7 +2039,6 @@ Ces crédits sont destinés à couvrir les engagements antérieurs, notamment ce
 Cette action, mise en œuvre par la DGCIS, a pour objet, d’une part, de favoriser le développement des services de communications électroniques par une politique d’ouverture à la concurrence et à l'innovation, ainsi que par le maintien d'un service public de qualité, d’autre part, de permettre l’essor des technologies de l’information qui sont au cœur de la croissance et de la compétitivité.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 65 -->
 
 <!-- tableau id=p065-t149 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2136,7 +2082,6 @@ Ces dépenses recouvrent :
 Le ministère du redressement productif anime des réflexions sur les travaux de normalisation et joue un rôle actif au niveau multilatéral en participant à des instances comme l’Union internationale des télécommunications (UIT), l’Union postale universelle (UPU), la Conférence européenne des postes et télécommunications (CEPT), les organisations internationales de satellites, ou encore les structures assurant la gouvernance d'Internet. Il participe au financement de ces instances, dont certaines relèvent des Nations Unies, selon des modalités de contribution négociées au niveau des États, sur une base annuelle ou pluriannuelle selon les organismes. 2-2 - Des subventions annuelles (60 000 € en AE = CP) à des associations qui accompagnent le développement des télécommunications et de la société de l’information, aussi bien en tant que relais ou complément de l’action des pouvoirs publics qu’au titre de la défense des intérêts des consommateurs ou des utilisateurs.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Sont concernées :
 
@@ -2166,7 +2111,6 @@ Sont concernées :
 Le fonds de soutien aux collectivités territoriales ayant souscrit des emprunts structurés vise à accompagner les collectivités face aux charges financières liées à de tels emprunts. Sa création a été prévue par le Pacte de confiance et de responsabilité entre l'État et les collectivités conclu le 16 juillet 2013. Le fonds intervient selon deux modalités : soit il prend en charge une partie des indemnités de remboursement anticipé des collectivités qui sortent de leurs emprunts toxiques ; soit, dans une phase initiale et pour une durée limitée, il prend en charge une partie des intérêts des emprunts considérés. Toutes les collectivités peuvent accéder au fonds, à condition qu'elles aient conclu avec l'établissement de crédit détenteur du prêt sensible au titre duquel elles sollicitent le fonds, une transaction au sens de l'article 2044 du code civil sur l'ensemble de leurs prêts détenus par cet établissement éligibles au fonds. Les collectivités peuvent déposer une demande d'aide du fonds jusqu'au 15 mars 2015. Le montant de l'aide est déterminé par arrêté conjoint des ministres chargés du budget, des collectivités locales et de l'outre mer et est calculé sur la base des indemnités de remboursement anticipé dues. Le fonds est abondé à hauteur de 100 M€ pendant 15 ans. En 2014, 50 M€ proviendront du programme 134, 25 M€ du programme 122 par report des crédits qui avaient été budgétés pour financer les fonds prévus à l'article 4 de la loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, et 25 M€ d'une ré-allocation des crédits déjà délégués à l'Agence nationale de services et de paiement (ASP).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 67 -->
 
 ### ACTION n° 07 Développement international des entreprises
 
@@ -2199,7 +2143,6 @@ Ubifrance a pour mission de favoriser le développement des entreprises françai
 L’action est mise en œuvre par la direction générale du Trésor et Ubifrance, en liaison avec le réseau des services économiques (SE) de la direction générale du Trésor, relevant du programme 305 « Stratégie économique et fiscale » (action 2 « Développement international de l’économie française »). L’action a pour objet d’informer et de soutenir les entreprises françaises, notamment les PME et ETI, afin de favoriser leur internationalisation et leur développement sur les marchés extérieurs. Elle recouvre le soutien au développement international des entreprises françaises et la définition de priorités géographiques ou sectorielles, impliquant notamment l’identification des attentes des entreprises et la connaissance du tissu économique des pays dans lesquels Ubifrance intervient. Ubifrance a pour mission de favoriser le développement des entreprises françaises à l’international en réalisant ou en coordonnant des actions d’information, de promotion individuelle ou collective de l’offre française, de coopération technologique industrielle et de volontariat international. L’établissement public propose, essentiellement à titre payant, des produits d’information et des services d’accompagnement commercial répondant aux besoins des entreprises sur les marchés extérieurs. Le transfert à Ubifrance de l’activité d’appui commercial aux entreprises qui relevait auparavant du réseau international de la DG Trésor a été initié en 2009 et s’est achevé en 2012. Ubifrance s’appuie désormais sur un réseau en propre de 80 bureaux, répartis dans 60 pays. En 2012, l’EPIC s’est engagé dans un contrat d’objectifs et de performances (COP) triennal qui fixait, au-delà des objectifs quantitatifs, davantage d’objectifs qualitatifs visant à mesurer et renforcer l’impact des activités de l’agence sur le développement de la présence française à l’international. Un nouveau COP entrera en vigueur en 2014, prenant notamment en compte les nouvelles missions de l’établissement, esquissées dans le cadre du « Pacte national pour la compétitivité, la croissance et l’emploi » du 6 novembre 2012. ACTION n° 08 Expertise, conseil et inspection
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p068-t268 pages=68 -->
 - **Titre** : 1,8 %
@@ -2232,7 +2175,6 @@ L’action de l’ARCEP est au cœur de trois grandes politiques publiques :
 - l’exercice au bénéfice du consommateur d’une concurrence effective et loyale. L’ARCEP veille au développement d’une concurrence équilibrée fondée sur l’innovation et l’investissement des opérateurs notamment dans les réseaux de nouvelle génération à très haut débit, fixe et mobile (vecteurs du développement économique, de la compétitivité des entreprises et de l’attractivité des territoires), et ce notamment dans ses décisions relatives aux conditions de déploiement des réseaux FTTH (fiber to the home /fibre optique dans le logement) et mobile 4G, ainsi que dans le suivi des obligations de couverture du territoire des opérateurs. L’ARCEP veille à la mise en œuvre du service universel postal et télécom, en assurant un suivi actif des indicateurs de qualité de service et en en déterminant les conditions économiques.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 69 -->
 
 <!-- tableau id=p069-t149 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2269,7 +2211,6 @@ De par sa nature incompressible c’est le seul poste en hausse en 2014, il comp
 Ces dépenses intègrent les coûts de fonctionnement des systèmes, postes et applications internes, ainsi que les réseaux externes (internet, réseaux interministériels) et l’hébergement des sites www.arcep.fr, www.telecom-infoconso.fr, www.fratel.org, www.appel118.fr. Les serveurs internes sont utilisés pour les applications métiers (référentiels internes, applications de gestion des ressources…), la messagerie, les services SIG (systèmes d’information géographique). Après le schéma directeur 2011-2013 qui a permis la rationalisation des applications, les projets portent sur le renforcement de la sécurité interne et externe, en particulier les accès distants et mobiles, et la rationalisation des moyens pour continuer à baisser les dépenses de fonctionnement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 DEPENSES LOGISTIQUES (AU SENS LARGE, Y COMPRIS MATERIEL, ET FOURNITURES) : 423 603 € (AE = CP) Les dépenses de logistique concernent les achats de mobiliers et fournitures, les coûts de télécommunications et de reprographie, les frais postaux et divers. Les efforts de maîtrise de ces dépenses se poursuivent en 2014 dans un souci de prise en compte du développement durable. ACTION n° 14 Régulation et contrôle des marchés de l’énergie (CRE)
 
@@ -2297,7 +2238,6 @@ L’action de la Commission de régulation de l’énergie s’établit autour d
 En 2014, dans un contexte d’accroissement des missions de la CRE, les dépenses directement liées à son activité représenteront 33,7 % des crédits du budget de fonctionnement (y compris la quote-part des activités partagées avec le médiateur national de l’énergie). Elles concerneront en particulier les crédits qui lui permettent de développer l’expertise externe nécessaire dans des domaines où elle ne dispose pas des moyens techniques suffisants pour exercer les missions de contrôle et d’audit prévues par la loi, ainsi que pour faire réaliser les études et les enquêtes liées à la surveillance des marchés de l’électricité et du gaz, les études communes réalisées avec les autres régulateurs européens. Ces dépenses concerneront également les crédits destinés au financement des diverses publications et à des actions de communication dont le fonctionnement du site internet (365 k€ en AE et CP). Ce poste est en baisse grâce à l’action d’optimisation des dépenses (nouveaux marchés, nouveaux choix de mode de publication). Le reste des crédits se répartit entre les frais de déplacements, la documentation, la formation des personnels et le paiement des honoraires de conseils. La CRE partage des services d’information du public avec le médiateur national de l’énergie (MNE) : centre d’appel dédié au consommateur et site internet. La quote-part pour 2014 à rembourser par la CRE au MNE est estimée à 700 000 €.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 71 -->
 
 ### Dépenses liées à l’immobilier : 2 990 094 € (AE = CP)
 
@@ -2325,7 +2265,6 @@ Les dépenses informatiques de la CRE représenteront en 2014 comme en 2013 envi
 Cette action est réalisée par l’Autorité de la concurrence, autorité administrative indépendante spécialisée dans le contrôle des pratiques anticoncurrentielles, l’expertise du fonctionnement des marchés et le contrôle des opérations de concentration. Elle a pour objectif de veiller au libre jeu de la concurrence et d’apporter son concours au fonctionnement concurrentiel des marchés aux échelons européen et international.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p072-t149 pages=72 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2354,7 +2293,6 @@ Les frais de déplacement (transport et indemnités) sont liés à l’activité
 Ce poste regroupe les dépenses de fonctionnement courant (achats de mobilier, de fournitures, et de matériels), les prestations de service externalisées (frais de correspondance, travaux d’impression) et les recrutements temporaires destinés à faire face à des augmentations ponctuelles d’activité.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 73 -->
 
 ### ACTION n° 16 Régulation concurrentielle des marchés
 
@@ -2382,7 +2320,6 @@ La régulation concurrentielle des marchés a pour finalité de faire respecter 
 La structuration budgétaire étant inchangée par rapport à 2013, les crédits inscrits au programme 134 sur les actions 16, 17 et 18 conduites par la DGCCRF concernent le fonctionnement de l’administration centrale, des services à compétence nationale qui lui sont rattachés (service informatique, école nationale et service national d’enquêtes), ainsi que certains frais de déplacement et les dépenses métiers des agents affectés dans les services régionaux et départementaux. Ces crédits, d’un montant total de 8 413 693 M€ en AE et en CP sont en baisse de 652 522 € par rapport à la loi de finances initiale pour 2013 en raison, notamment, du transfert vers le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » de 777 114 € pour le financement du fonctionnement des agents de la DGCCRF en DIRECCTE (y compris les frais de fonctionnement pour les agents des services à compétence nationale de la DGCCRF hébergés par les DIRECCTE) et de la Délégation générale au pilotage des DIRECCTE. Jusqu’à présent, ces crédits étaient transférés en gestion, chaque année, du programme 134 vers le programme 155. Ils participent à la mise en œuvre des trois actions 16 « Régulation concurrentielle des marchés », 17 « Protection économique du consommateur » et 18 « Sécurité du consommateur » et ont donc été répartis sur la base des effectifs affectés à chacune des actions. C’est ainsi que les montants présentés sur l’action 16 sont de 2,67 M€ en AE et en CP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 17 Protection économique du consommateur
 
@@ -2410,7 +2347,6 @@ La protection économique du consommateur vise à lui donner l'assurance d’une
 Fonctionnement : Les crédits de fonctionnement sont répartis entre les trois actions « Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur ». Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions. La présentation est détaillée dans l’action 16. Intervention : L’action 17 comporte des dépenses d’intervention en faveur de l’Institut national de la consommation qui inclut, depuis 2013, la dotation au profit de la Commission de la sécurité des consommateurs auparavant inscrite dans l’action 18, des organisations de consommateurs et du centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC). L’Institut national de la consommation (INC). Les missions de l’INC définies par le livre V du code de la consommation (dans sa dernière rédaction issue du décret n° 2010-801 du 13 juillet 2010 relatif à la représentation des associations de défense des consommateurs et aux institutions de la consommation et du décret n° 2010-1221 du 18 octobre 2010 relatif à l'organisation et au fonctionnement de l’INC et des commissions placées auprès de cet institut) incluent la réalisation de campagnes d’information des consommateurs et de prévention des risques liés à la consommation. Ses travaux participent à l’accroissement de la qualité des produits et des services. Il conduit des études économiques, juridiques et techniques et met en œuvre des actions d’information sur tous supports (audiovisuel, internet) concernant la consommation des produits et services. Il effectue également des actions de formation sur les questions de consommation. Pour assurer l’ensemble de ces missions, l’INC développe des partenariats avec les associations de consommateurs, les pouvoirs publics, des organismes publics ou parapublics et l’Union européenne. Les deux décrets précités de 2010 ont modifié sa gouvernance et facilité le développement de synergies avec la Commission de sécurité des consommateurs, la Commission des clauses abusives, ainsi que la Commission de la médiation de la consommation.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 75 -->
 
 Les subventions au mouvement consommateur. Les subventions aux associations de consommateurs s’inscrivent dans le cadre de conventions annuelles passées entre ces associations et la DGCCRF dans les conditions prévues par la circulaire du 18 janvier 2010 du Premier ministre sur les relations entre les collectivités publiques et les associations. Ces conventions de financement distinguent, au sein du projet associatif, les activités des associations qui ne relèvent pas du champ économique et les actions qui sont considérées comme relevant de la sphère économique, et s’analysant comme des missions d’intérêt économique général. Sont définies comme relevant du service d’intérêt économique général assuré par les associations de consommateurs les actions visant l’organisation de l’accueil des consommateurs, l’activité de traitement amiable des réclamations et de participation aux modes alternatifs de règlement amiable des litiges, l’activité de communication externe, à l’exclusion d’une activité commerciale de presse. Par ailleurs, le dispositif de répartition par les associations nationales des subventions destinées aux associations locales qui leur sont affiliées, généralisé depuis 2008 à l’ensemble des associations, leur permet de mieux structurer leur fonctionnement et l’animation de leur réseau. Enfin, le décret n°2010-801 du 13 juillet 2010 institue un dispositif de « reconnaissance spécifique » des associations de consommateurs les plus représentatives et fixe ses modalités d’attribution. Le Centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC). Le CREDOC, association régie par la loi de 1901, est un organisme de recherche appliquée au service des acteurs de la vie économique et sociale qui analyse et anticipe le comportement des individus dans leurs multiples dimensions (consommateurs, agents de l’entreprise, acteurs de la vie sociale). Le CREDOC compte parmi ses membres les ministères chargé de l’économie et des finances, le ministère chargé des affaires sociales, le ministère chargé du travail, le ministère chargé de l’alimentation, le ministère chargé de la santé, le ministère chargé de l’environnement et le ministère chargé de l’équipement. La contribution financière de l’État au programme d’actions du CREDOC s’effectue dans le cadre d’une convention d’objectifs triennale, signée avec la DGCCRF. La convention conclue en 2011 parvenant à échéance le 31 décembre 2013, les autorisations d’engagement prévues pour 2014 sont destinées à son renouvellement pour la période allant de 2014 à 2016. ACTION n° 18 Sécurité du consommateur
 
@@ -2434,7 +2370,6 @@ La sécurité recouvre la sécurité physique et la santé des consommateurs. Po
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Fonctionnement
 
@@ -2462,7 +2397,6 @@ Cette action contribue au développement des PME et des ETI grâce à des interv
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 77 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -2484,7 +2418,6 @@ Le financement des bonifications accordées à des prêts en faveur des petites 
 Cette action vise à promouvoir l’image touristique de la France et de ses savoir-faire, structurer l’offre touristique, soutenir les filières et métiers dans leurs actions d’amélioration de la qualité et faciliter le départ en vacances de tous les publics, notamment des personnes handicapées, des seniors et des personnes démunies.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p078-t149 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2514,7 +2447,6 @@ La subvention pour charges de service public au GIE Atout France s’élèvera e
 - des actions pour diversifier et faire monter en gamme l’offre touristique française, afin de consolider les destinations existantes et en faire émerger de nouvelles, structurées et à visibilité internationale. Les missions d’ingénierie concourent à cet objectif. C’est aussi dans cette perspective que des « contrats de destination » sont mis en place. Ils doivent contribuer à la création d’une filière de l’industrie touristique et à l’association systématique des collectivités locales à la définition des projets. Ils permettront l’indispensable structuration de la politique touristique et offriront une contribution à un meilleur équilibre territorial entre les destinations françaises. Atout France fait l’objet d’une présentation plus détaillée dans la partie « Opérateurs » du PAP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 79 -->
 
 ### Les enquêtes statistiques et les études (0,92 M€ en AE et 2,27 M€ en CP)
 
@@ -2541,7 +2473,6 @@ Ces crédits d’intervention seront consacrés aux interventions au niveau cent
 - les contributions au titre de partenariats internationaux, onusiens ou européens pour la promotion des nouveaux secteurs porteurs du tourisme, notamment dans le domaine du tourisme durable, avec un double objectif d’identification des enjeux économiques en France du développement de nouvelles formes du tourisme et d’échanges d’expériences internationales ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - la contribution au Conseil national des villes et villages fleuris (CNVVF) qui participe à la promotion et à la défense du label touristique « Ville fleurie » et « Village fleuri », à l’amélioration du cadre de vie et à la promotion de l’accueil dans les villes et villages labellisés.
 
@@ -2564,7 +2495,6 @@ Ces crédits permettront d’aider au départ en vacances de publics cibles. Il 
 Ces crédits concernent les restes à payer au titre des CPER 2007-2013 dans dix-sept régions et au titre des dispositifs contractuels spécifiques dans les autres régions en matière d’observation économique régionale, de développement durable et d’accessibilité. Les éléments de justification de ces dépenses d’intervention figurent dans la partie « Grands projets transversaux et crédits contractualisés » (voir supra).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 81 -->
 
 ## OPÉRATEURS
 
@@ -2610,7 +2540,6 @@ Les transferts versés en 2014 sont destinés à l’Établissement public natio
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p082-t154 pages=82 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2630,7 +2559,6 @@ Les transferts versés en 2014 sont destinés à l’Établissement public natio
 Le plafond d’emploi autorisé en PLF 2014 (3 272 ETP) intègre le transfert de 5 ETP supplémentaires pour l’ANFR désignée structure de pilotage de la mission très haut débit (THD) dont 4 par transfert interne au programme 134 (2 ETP de l’ARCEP, 1 du CGIET et 1 de la DGCIS) et 1 par réintégration d’un agent mis à disposition en 2013. Il faut également prendre en compte une mesure d’abattement technique appliquée à l’INPI (-17 ETP) à laquelle s’ajoute un schéma d’emploi à -22 ETP. Ce schéma d’emploi a été réduit de 8 ETP par rapport à la lettre plafond 2014 pour tenir compte de la sortie du périmètre des opérateurs de l’ANSP (+1 ETP) dont la suppression entraîne la réintégration des effectifs au sein de la DGCIS (transfert dans le schéma d’emploi du programme 134), et de l’APCE (-9 ETP) qui n’est plus majoritairement financée par l’État.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 83 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2639,7 +2567,6 @@ Le plafond d’emploi autorisé en PLF 2014 (3 272 ETP) intègre le transfert de
 L’Agence française pour les investissements internationaux (AFII) est un établissement public industriel et commercial créé par la loi sur les nouvelles régulations économiques du 15 mai 2001. L’opérateur est placé sous la double tutelle des ministres chargés de l’économie et de l’aménagement du territoire. La mission de l’AFII consiste à prospecter les investisseurs à l’étranger et à les accompagner en France, avec l’aide de ses partenaires territoriaux, mais aussi à valoriser l’image économique de la France à l’étranger. Elle coordonne, à cette fin, l’action de l’État, des collectivités territoriales et agences locales de développement, des prestataires de services et des entreprises. L’AFII propose par ailleurs au Gouvernement des mesures visant à renforcer l’attractivité du pays. Les orientations stratégiques fixées à l’AFII pour la période 2012-2014 font l’objet d’un contrat d’objectifs et de performance (COP) qui détaille les missions, objectifs et indicateurs de performance de l’opérateur. Il définit quatre priorités : promouvoir l’image économique et les atouts de la France auprès des investisseurs étrangers et des cercles d’influence ; mobiliser expertises et partenaires pour gagner en efficience dans la prospection et l’accompagnement des investisseurs étrangers ; animer les réseaux de partenaires publics et privés pour démultiplier la portée de la politique d’attractivité économique de la France ; approfondir l’analyse de l’environnement concurrentiel et celle de l’investissement étranger. Le COP en vigueur depuis 2012 s’inscrit dans la continuité du précédent contrat d’objectifs et de moyens (COM) qui fixait deux objectifs principaux : développer l’implantation en France d’investissements internationaux et améliorer l’image économique de la France à l’étranger. La priorité est donnée au développement sur le territoire français de projets à haute valeur ajoutée et à fort contenu d’innovation, notamment dans le domaine du développement durable, au développement des pôles de compétitivité et aux mutations économiques. Le plan de communication 2011-2013, lancé en collaboration avec l’Institut national de la propriété industrielle (INPI), centré sur l’innovation, prendra fin en 2013. Il a pour cible prioritaire les États-Unis, et le maintien d’une présence significative sur la Chine, l’Inde et le Brésil, dans le prolongement de la campagne conduite sur ces pays en 2010 par l’AFII. La subvention à l’AFII au titre du programme 134 pour 2014 s’élève à 13,9 M€. Elle est complétée par une dotation de 6,6 M€ versée au titre du programme 112 « Impulsion et coordination de la politique d’aménagement du territoire ». La subvention totale à l’AFII inscrite dans le PLF 2014 s’élève à 20,5 M€. L’indicateur de performance associé à l’Agence « Nombre de projets d’investissement internationaux aboutis par une contribution significative de l’AFII rapporté aux ETP de l’AFII » est rattaché au programme 112. L’Agence a mis en place des instruments de pilotage stratégique, ainsi que des outils de contrôle de gestion et de valorisation des ressources humaines qui lui permettent d’évaluer son efficacité globale, la qualité de ses services et l’efficience de son fonctionnement. Les fonctions support sont mutualisées avec Ubifrance et les services économiques, en France et à l’étranger. La stratégie immobilière a fait l’objet d’un schéma pluriannuel ; un contrôle de gestion avec des tableaux de bord mensuels et annuels permet de suivre l’activité et de prendre les mesures correctives nécessaires pour atteindre les objectifs du COP ; une cartographie des risques financiers et comptables a été élaborée suivant la démarche méthodologique et les référentiels préconisés par la direction générale des finances publiques (l’AFII est pilote pour la qualité comptable au sein de la mission audit et contrôle interne du secrétariat général des ministères économiques et financiers) ; depuis 2008, l’AFII est certifiée Iso 9001-2008.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p084-t144 pages=84 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2689,7 +2616,6 @@ L’Agence française pour les investissements internationaux (AFII) est un éta
 (1) voté Tableau Compte de résultat : Les ressources de l’État en 2012 comprennent en fonctionnement 20 797 k€, augmentées du report des crédits affectés de 2011 relatifs à la campagne sur l’innovation, d’un montant de 876 k€ ; en 2013, elles comprennent respectivement 20 304 k€ et 541 k€. La ressource de 2 726 k€ inscrite à la rubrique « autres subventions» en résultat 2012 (161 k€ en 2013) représente les ressources affectées de l’INPI au financement de la campagne sur l’innovation. Cette campagne pluriannuelle, d’un montant total de 7 M€, est financée, sur la période 2011-2013, par une subvention de l’État versée en 2011 de 2 M€, par une contribution de 3 M€ de l’INPI et par le budget de l’AFII à hauteur de 2 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 85 -->
 
 Budget 2013 : La nouvelle présentation du budget comprend les autorisations budgétaires et un état prévisionnel de l’évolution de la situation patrimoniale en droits constatés, qui viennent compléter le compte de résultat prévisionnel et les tableaux habituels présentant l’équilibre financier et le plafond des effectifs exprimé en ETP (équivalent temps plein). S’agissant du traitement comptable de certaines opérations, deux changements de méthode comptable sont introduits dans le budget 2013 de l’AFII :
 
@@ -2728,7 +2654,6 @@ La différence de 622 k€ entre les dépenses de fonctionnement du budget prév
 L’Agence nationale des fréquences (ANFR) est un établissement public administratif créé par la loi du 26 juillet 1996 portant réglementation des télécommunications qui a pour mission de gérer les ressources domaniales rares que constituent les fréquences radioélectriques.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 À cette fin, l’Agence :
 
@@ -2754,7 +2679,6 @@ L’Agence nationale des fréquences (ANFR) est un établissement public adminis
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 87 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -2816,7 +2740,6 @@ L’Agence nationale des fréquences (ANFR) est un établissement public adminis
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. PLF 2014 = 315 ETP dont 4 emplois en provenance de l’ARCEP (2) ; du CGEIET (1) et de la DGCIS (1) pour la Mission du Très Haut Débit.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 ### ATOUT-FRANCE
 
@@ -2827,7 +2750,6 @@ Atout France, agence de développement touristique de la France, a été créé 
 - de l’immatriculation des opérateurs de voyage et des exploitants de voitures de tourisme avec chauffeur.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 89 -->
 
 Les bureaux du réseau international d’Atout France doivent être en mesure de promouvoir la destination France, d’approfondir les capacités de l’agence à accompagner ses partenaires pour la conduite de leurs projets sur le plan de l'ingénierie et de l’assistance à maîtrise d’ouvrage, mais aussi d’apporter une assistance à l’export du savoir-faire des opérateurs du tourisme français, dans une démarche partenariale. Il est aussi important que l'agence continue d’apporter une attention particulière à la promotion de projets structurants et innovants pour le maillage de notre territoire en équipements touristiques. Les missions et les objectifs d’Atout France ont d’abord été fixés par une convention signée en 2010. Un nouveau contrat d’objectifs et de performance (COP) entre l’État et Atout France définit le cadre dans lequel l’opérateur développe ses actions sur la période 2013-2016 pour la mise en œuvre de la politique du tourisme. Il a été élaboré en coordination avec les différentes directions de l’opérateur. Dans le cadre du dispositif de maîtrise des risques financiers et comptables que doivent réaliser les opérateurs, Atout France a élaboré un organigramme fonctionnel, une cartographie des risques et un plan d’action pluriannuel de maîtrise des risques de l’établissement. Ce système de contrôle interne des risques a été présenté au Conseil d’administration du 26 juin 2013. En outre, Atout France a adressé à France Domaine son schéma pluriannuel de stratégie immobilière dans le cadre du suivi de la politique immobilière de l'État amorcé en 2010.
 
@@ -2864,7 +2786,6 @@ Les bureaux du réseau international d’Atout France doivent être en mesure de
 (1) voté
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p090-t131 pages=90 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2908,7 +2829,6 @@ Les bureaux du réseau international d’Atout France doivent être en mesure de
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. Le personnel mis à disposition d'Atout France est rémunéré à partir du programme 134. Jusqu'en 2012, les crédits relatifs au tourisme étant imputés sur le programme 223, il était mentionné dans les rapports et projets annuels de performance du programme 223 que ces mises à disposition étaient rémunérées sur un autre programme (le programme 134). Depuis l'intégration de l'action 21 "Développement du tourisme" dans le programme 134, les mises à disposition et les crédits tourisme sont imputés sur le même programme.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 91 -->
 
 ### EPARECA - ETABLISSEMENT PUBLIC NATIONAL POUR L’AMÉNAGEMENT ET LA RESTRUCTURATION DES ESPACES COMMERCIAUX ET ARTISANAUX
 
@@ -2926,7 +2846,6 @@ Créé par la loi du 14 novembre 1996 relative à la mise en œuvre du pacte de 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -2974,7 +2893,6 @@ Créé par la loi du 14 novembre 1996 relative à la mise en œuvre du pacte de 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 93 -->
 
 <!-- tableau id=p093-t137 pages=93 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2992,7 +2910,6 @@ Créé par la loi du 14 novembre 1996 relative à la mise en œuvre du pacte de 
 Créé par décret du 13 novembre 1997, le Fonds national de promotion et de communication de l’artisanat (FNPCA), est un établissement public administratif qui a pour objet de contribuer au financement d’actions de promotion et de communication à caractère national en faveur de l’artisanat. Missions et objectifs Les actions et les campagnes conduites par le FNPCA visent à favoriser le développement de l’activité des entreprises artisanales. La rénovation de son image doit ainsi permettre à l’artisanat d’accroitre sa performance face à la concurrence des grandes entreprises et des grands circuits de distribution. De même, la revalorisation de ses métiers et la mise en exergue d’une offre réelle d’avenir professionnel ont pour objectifs d’attirer de nouvelles compétences dans ce secteur, d’inciter les jeunes à emprunter les filières de formation et de faciliter la transmission des entreprises artisanales, en mettant en valeur les possibilités de reprises d’entreprises. L’activité du FNPCA s’articule autour de deux principaux axes : la mise en œuvre d’opérations de promotions via les médias traditionnels (presse, télévision, radio) ou issus des nouvelles technologies (web, réseaux sociaux) et le développement de la communication événementielle, à travers son programme ARTIMOBILES de promotion des métiers de l’artisanat auprès des collégiens et lycéens et sa participation à des salons professionnels. Dans le cadre également de la promotion des métiers de l’artisanat, le FNPCA participe financièrement à l’organisation des Journées européennes des métiers d’art avec l’Institut national des métiers d’art (INMA) et aux Olympiades des métiers avec Worldskills France (COFOM). Gouvernance et pilotage stratégique Son mode de gouvernance associe étroitement les représentants des artisans. Des élus des chambres de métiers et de l’artisanat ainsi que des organisations professionnelles de l’Union professionnelle artisanale (UPA) siègent au conseil d’administration du Fonds. Le FNPCA a adopté un schéma pluriannuel de stratégie immobilière (SPSI) qui a reçu de France Domaine un avis favorable. Le FNPCA est exclusivement financé par une majoration de 10 % du montant du droit fixe payé par les ressortissants des chambres régionales de métiers et de l'artisanat ou aux chambres de métiers et de l'artisanat de région, dont le montant plafonné est voté chaque année dans le cadre de la loi de finances (article 1601 A du code général des impôts, modifié récemment par la loi n°2010-853 du 23 juillet 2010). Le budget du Fonds s’est élevé à 9,9 M€ en 2013.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -3044,7 +2961,6 @@ Créé par décret du 13 novembre 1997, le Fonds national de promotion et de com
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 95 -->
 
 ### INPI - INSTITUT NATIONAL DE LA PROPRIÉTÉ INDUSTRIELLE
 
@@ -3065,7 +2981,6 @@ L'Institut national de la propriété industrielle (INPI) est un établissement 
 - Axe 4 : garantir des services fiables et de qualité, tout en inscrivant l’INPI dans une démarche de RSE. Le nouveau COP correspond à la première étape (2013-2016) de la mise en œuvre du plan stratégique de l’Institut. En formalisant ces objectifs, l’INPI s’inscrit pleinement dans le « Pacte national pour la croissance, la compétitivité et l’emploi » décidé par le gouvernement en novembre 2012. La mise en œuvre du schéma pluriannuel de stratégie immobilière a structuré la rationalisation des implantations régionales, qui s’est illustrée par le déménagement de la délégation INPI Aquitaine (Bordeaux), la décision prise pour le déménagement de la délégation de PACA (Marseille) et le lancement du projet de réaménagement des locaux lillois.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 Les ressources de l'INPI sont constituées par des taxes affectées de nature différente :
 
@@ -3114,7 +3029,6 @@ Les dépenses de fonctionnement et d’investissement 2012 se répartissent de l
 (1) voté Pour 2012, le niveau de Fonds de roulement de gestion doit être corrigé  du versement à l’État d’un dividende au titre de 2012 d’un montant de 8,3 M€ soit un Fonds de roulement comptable de 42,112 millions d’€.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 97 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3147,7 +3061,6 @@ Depuis le 1er janvier 2005, le LNE s’est vu confier par décret la mission de 
 L’activité du LNE s’inscrit au sein de l’action 3 « Actions en faveur des entreprises industrielles » du programme 134 « Développement des entreprises et du tourisme ». Depuis 2012, le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » participe au financement des activités de recherche du LNE (travaux de R&D relatifs à la mesure, recherches scientifiques, études et travaux visant au développement de moyens et méthodes d’essais et d’analyse, métrologie légale).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 Gouvernance et pilotage stratégique Les orientations stratégiques fixées au LNE font l’objet d’un nouveau contrat d’objectifs couvrant la période 2013-2016. Ce contrat inscrit le développement des activités à caractère concurrentiel dans les domaines où le LNE dispose d’une compétence pointue comme une des priorités de l’établissement, afin de lui permettre de développer une offre à haute valeur ajoutée. Le contrat 2013-2016 repose sur les cinq axes majeurs suivants : - axe 1 :  conforter le réseau national de la métrologie française et le faire progresser dans un contexte européen renforcé ; - axe 2 :  orienter les travaux scientifiques du LNE pour la métrologie et les essais sur les domaines prioritaires et développer les activités de transfert vers les industriels ; - axe 3 :  assister les pouvoirs publics dans les domaines de la métrologie légale, la surveillance du marché et la normalisation, la santé, l’énergie, l’environnement et le développement durable ; - axe 4 :  optimiser les prestations commerciales afin de mieux répondre aux attentes du marché et dégager une rentabilité suffisante au profit des missions de service public ; - axe 5 :  améliorer encore la gouvernance du LNE. Au sein de chaque axe, les priorités du contrat sont définies en fonction des évolutions budgétaires, les priorités de niveau 1 restant incontournables, tandis que les priorités de niveau 3 peuvent être mises en sommeil si les dotations budgétaires ne permettent pas de les mettre en œuvre. La rationalisation des achats se poursuit, par un suivi strict des engagements et l’identification des postes de charges générateurs d’économies, ainsi que par la renégociation de certains contrats. La stratégie de développement immobilier du LNE est particulièrement suivie par la DGCIS. Le schéma prévisionnel de stratégie immobilière (SPSI) du LNE, validé par France Domaine depuis 2011, a été approuvé par le conseil d’administration qui par ailleurs a voté les projets immobiliers d’extension sur le site de Trappes, portant sur l’acquisition d’une surface de 5 hectares. En contrepartie, le LNE a libéré des surfaces sur son site parisien, les revenus locatifs devant permettre de financer une partie de l’acquisition (remboursement d’emprunt notamment).
 
@@ -3167,7 +3080,6 @@ Gouvernance et pilotage stratégique Les orientations stratégiques fixées au L
 L’écart constaté entre la subvention pour charges de service public en LFI 2013 dans le tableau de financement de l’État et les subventions de l’État inscrites au BP 2013 du compte de résultat résulte d’une présentation ventilée de la subvention entre fonctionnement et investissement. L’écart est inscrit dans les ressources de l’État du tableau de financement abrégé.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 99 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -3219,7 +3131,6 @@ Pour 2013, le montant de subvention inscrit dans le compte de résultat n’incl
 Les dépenses de fonctionnement ne tiennent pas compte des dotations aux amortissements (6 400 k€) mais incluent la quote-part des subventions d’équipement virée au compte de résultat (4 500 k€) qui n’apparaît pas dans le fonctionnement du compte de résultat.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p100-t137 pages=100 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3252,7 +3163,6 @@ En 2014, le réseau Ubifrance à l’étranger assurera une présence dans 60 pa
 Les moyens d’Ubifrance sont constitués de la subvention pour charges de service public (SCSP) comprenant les transferts des moyens (personnels et fonctionnement) des équipes dévolues du réseau international de la DG Trésor. La subvention prévue pour 2014 s’élève à 97,8 M€ en AE et CP. Ce montant consolide l’ensemble des crédits transférés depuis le début de la dévolution. Il intègre également l’effort de rigueur budgétaire demandé à l’ensemble des opérateurs de l’État, qui doit de surcroit intégrer l’aléa pesant sur l’établissement en matière d’évolution du taux de change.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 101 -->
 
 Ubifrance s’est engagé avec sa tutelle dans une réflexion sur la réforme de son modèle économique, qui se traduit pour 2014 par la suppression des crédits d’intervention et le rebasage des crédits de fonctionnement. L’Agence poursuivra son action de soutien aux entreprises à l’export. Compte tenu des engagements pris en 2013 une partie de ces crédits sera ainsi directement allouée aux entreprises pour soutenir leur participation aux opérations collectives de promotion de début d’année. Les travaux sur le nouveau modèle économique seront intégrés dans le prochain COP, en cours de rédaction. La performance d’Ubifrance est évaluée par les indicateurs définis dans le COP, notamment l’indicateur mesurant l’efficience du dispositif d’accompagnement international des entreprises françaises. Pour y répondre, Ubifrance inscrit son activité dans le cadre de la circulaire du Premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs. Ubifrance continue la rationalisation de sa gestion dans plusieurs directions. L’ensemble des implantations en France et à l’étranger est optimisée dans le cadre de son schéma pluriannuel de stratégie immobilière (SPSI) approuvé par France Domaine et validé par le conseil d’administration (recherche d’implantations communes avec l’AFII). La renégociation des principaux contrats de fournisseurs stratégiques de l’établissement sera finalisée en 2013. La mise en place d’un nouveau schéma informatique est axée sur la consolidation des applications développées depuis 2009 et l’amélioration des services au client interne. Le développement de la fonction de contrôle interne est en cohérence avec la préparation à la certification des comptes de 2013 en 2014 (conformément aux directives impactant les grands opérateurs de l’État). Le déploiement de la gestion prévisionnelle des effectifs, des emplois et des compétences (GPEEC) est effectif en 2013.
 
@@ -3292,7 +3202,6 @@ Ubifrance s’est engagé avec sa tutelle dans une réflexion sur la réforme de
 (1) voté
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p102-t157 pages=102 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3329,7 +3238,6 @@ Ubifrance s’est engagé avec sa tutelle dans une réflexion sur la réforme de
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 103 -->
 
 <!-- tableau id=p103-t137 pages=103 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3343,7 +3251,6 @@ Ubifrance s’est engagé avec sa tutelle dans une réflexion sur la réforme de
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. En 2012, le plafond d’emplois d’Ubifrance a été réduit de 15 ETP au titre de l’effort de maîtrise des dépenses de personnel des opérateurs. Cet effort est porté à 25 ETP en 2013. Pour 2014, l’effort se porte sur une réduction moindre de 8 ETP, qui prend en compte une partie (à hauteur de 15 ETP sur les 40 ETP) du déploiement des chargés d’affaires internationaux (CAI) dans les antennes régionales de bpifrance. Les 25 CAI qui ont pris leur poste en 2013 ont été redéployés à partir des effectifs préexistants.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3448,7 +3355,6 @@ AMÉNAGEMENT DURABLES
 P205 Sécurité et affaires maritimes, pêche et aquaculture
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme ANALYSE DES COÛTS Programme n° 134 105 -->
 
 <!-- tableau id=p105-t194 pages=105 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3497,7 +3403,6 @@ P205 Sécurité et affaires maritimes, pêche et aquaculture
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLF 2014 -->
 
 ### OBSERVATIONS
 
@@ -3536,7 +3441,6 @@ En incluant les ventilations du programme 305 « Stratégie économique et fisca
 La direction générale de la compétitivité, de l'industrie et des services (DGCIS) met en œuvre différentes politiques publiques, tant au niveau national qu'au niveau régional au sein des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (DIRECCTE). Ses agents mettent ainsi en synergie les activités relevant des programmes 134 « Développement des entreprises et du tourisme » et 192 « Recherche et enseignement supérieur en matière économique et industrielle ». C'est pourquoi l'ensemble des effectifs afférents à ces deux programmes a été conventionnellement rattaché au programme 134. La plupart des agents de la DGCIS exercent des activités qui relèvent de plusieurs actions, voire de plusieurs programmes, ce qui explique la nécessité de ventiler prorata temporis les dépenses selon les résultats d'une enquête unités d’œuvre permettant d’identifier les temps passés par les agents à la réalisation de chaque action. Les moyens humains participant à la mise en œuvre de ces programmes sont donc inscrits sur le programme 134 et la part des crédits de personnel de la DGCIS contribuant à la mise en œuvre de ces deux programmes est ventilée en conséquence sur la base de la dernière enquête réalisée.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2014 Développement des entreprises et du tourisme ANALYSE DES COÛTS Programme n° 134 107 -->
 
 ### Présentation des crédits ventilés vers d’autres programmes et modalités de ventilation
 
@@ -3555,7 +3459,6 @@ La direction générale de la compétitivité, de l'industrie et des services (D
 Conventionnellement, et dans la mesure où la plupart des agents de la DGCIS exercent des activités contribuant à plusieurs actions au sein des deux programmes 134 et 192, le programme 134 abrite budgétairement les effectifs du programme 192. Au PLF 2014, près de 7,9 M€ sont ainsi reventilés depuis l’action 3 du programme 134 sur les actions 2 et 3 du programme 192, conformément aux résultats de l’enquête temps réalisée annuellement par la DGCIS.
 
 <!-- p. 109 -->
-<!-- entete-page: PROGRAMME 220 -->
 
 # Statistiques et études économiques
 
@@ -3574,7 +3477,6 @@ Conventionnellement, et dans la mesure où la plupart des agents de la DGCIS exe
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3597,7 +3499,6 @@ Face à ces enjeux, l’Insee continue à mettre en œuvre son projet de moyen t
 - la décision, annoncée par le Ministre en avril 2013, de poursuivre le développement du Centre statistique de Metz, qui devrait compter un total de 400 agents issus de l'Insee et des services statistiques ministériels, d’ici fin 2016. Ce développement se fera sans remettre en cause le réseau des directions régionales de l’Insee.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 220 Statistiques et études économiques 111 -->
 
 En cohérence avec les ambitions du projet de l’Insee, la décision relative au Centre de Metz va conduire à préciser les cibles d’effectifs détaillées et le calendrier des transferts d’activité pour les trois ans à venir. En ce qui concerne les opérations statistiques, l’Institut s’engage dans de nouveaux chantiers pour mettre en œuvre les recommandations du rapport Stiglitz-Sen-Fitoussi sur la mesure des performances économiques et du progrès social. Par ailleurs, afin de parfaire la connaissance du monde des entreprises, l’Insee poursuit des investissements novateurs pour mieux rendre compte de la notion de groupe d’entreprises. Cette notion demeure en effet encore marginale dans la statistique d’entreprise alors qu’elle joue un rôle majeur dans l’économie. Une expérimentation a été conduite en 2013 auprès d’un nombre restreint de communes. En 2014, dans le cadre du projet dénommé « Homère », l’Insee va élargir à plus de 400 communes la possibilité de répondre aux enquêtes de recensement par Internet, pour les citoyens qui le souhaitent, avant un déploiement total en 2015. Ce mode de collecte est de nature à répondre aux souhaits d’un certain nombre de citoyens et à améliorer la qualité des enquêtes de recensement en tenant compte des difficultés croissantes rencontrées par les agents recenseurs pour accéder aux logements des personnes à recenser et entrer en contact avec elles. Plus largement, l’Institut engage des réflexions méthodologiques et des expérimentations pour développer, dans ses enquêtes, la collecte multimode, en particulier par Internet.
 
@@ -3614,7 +3515,6 @@ L’action mise en œuvre par le programme pour répondre aux enjeux auxquels il
 - Effectué en partenariat avec les communes, le recensement de la population est l’une des opérations majeures de l’Insee et constitue une source très riche, régulièrement mobilisée pour répondre aux demandes d’information. L’Insee publie chaque année la population légale des communes ainsi que des résultats statistiques détaillés au niveau du pays, des régions, des départements, des communes et des quartiers. Le respect des délais de collecte et de traitement de l’information est un enjeu majeur pour assurer annuellement ces publications et mettre à disposition une information récente et pertinente.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 - Soucieux de maintenir une relation de partenariat avec les entreprises, fournisseurs essentiels d’informations économiques et sociales, l’Insee a modifié en profondeur ces dernières années le dispositif de collecte d’informations structurelles auprès des entreprises en privilégiant l’utilisation des sources administratives disponibles et en développant la collecte par Internet. Ceci a permis de diminuer fortement la demande d’information économique adressée aux entreprises et d’accélérer la disponibilité des données. Le nouveau répertoire Sirus (Système d’identification au répertoire des unités statistiques) va permettre de mesurer la charge que représentent ces enquêtes pour les répondants. L’allégement de la charge d’enquête statistique pesant sur les entreprises reste en effet une préoccupation permanente de l’Insee.
 
@@ -3638,7 +3538,6 @@ L’action mise en œuvre par le programme pour répondre aux enjeux auxquels il
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 113 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3678,7 +3577,6 @@ Sources des données :
 L'objectif est de stabiliser de façon durable la ponctualité de l'Insee, avec une diffusion de l’ensemble de ces données pérennisée sans aucun retard. Les valeurs des indicateurs correspondent aux nombres de jours de retard cumulés entre les dates de diffusion effectives et les dates définies dans les engagements européens. Concernant le sous-indicateur sur la diffusion des comptes trimestriels, l’Insee s’organise maintenant pour prendre en compte la réduction par Eurostat des délais de transmission de certains tableaux à l’horizon 2014, consécutive à la mise en place du nouveau règlement européen concernant les comptes nationaux.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Chaque année, 60 transmissions d’indices économiques conjoncturels sont effectuées vers Eurostat. De multiples incidents sont susceptibles d’impacter les délais de transmission, qu’ils soient relatifs à l’application informatique, à la chaîne de calcul des indices ou à la disponibilité des serveurs, mais aussi à l'évolution des sources externes. Les prévisions 2013-2014 et la cible fixée pour 2015 se basent sur les réalisations de 2011 et 2012, en visant à reproduire ces mêmes bons résultats de façon pérenne. Alors que plusieurs chaînes sont fortement révisées, notamment pour gagner en efficience, maintenir ce résultat à zéro jour de retard dans un contexte très évolutif constitue un véritable enjeu. OBJECTIF n° 2 : Traiter l’enquête de recensement dans les délais qui assurent la qualité
 
@@ -3711,7 +3609,6 @@ Sur la période, l’Insee va procéder à de profondes modifications de ses cha
 L'allègement de la charge de réponse des entreprises est une préoccupation depuis longtemps affirmée par l'Insee. Cette préoccupation est largement reprise au plan européen. Pour autant, cet allègement ne doit se faire au détriment ni de la mise à disposition des décideurs des informations qui leur sont nécessaires, ni de la qualité de celles-ci. L'allègement de la charge de réponse pour les entreprises est donc prioritairement recherché par une utilisation accrue de technologies plus économes en ressources : méthodologie statistique, technologie de l'information, recours aux sources administratives.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 115 -->
 
 ### INDICATEUR 3.1 : Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA)
 
@@ -3748,7 +3645,6 @@ Précisions méthodologiques
 La construction de l’indicateur s’appuie sur les données collectées depuis 2006 dans le cadre de la LOLF. L’année 2006 sert ainsi d’année de référence, l’indicateur étant calculé en euros constants pour les années suivantes. Le numérateur reflète les coûts totaux pour la collecte. Ces coûts observés comprennent les rémunérations des personnels Insee (concepteurs, informaticiens, enquêteurs, autres agents des directions régionales). Ils incluent également les coûts de fonctionnement (frais d’affranchissement, de téléphone, de transmission des données et de déplacements). Le calcul du dénominateur revient à calculer la durée totale d’interview. C’est la somme des nombres d’entretiens réussis, par type de questionnaire, pondérés par la durée forfaitaire d’un entretien. Cette durée forfaitaire est déterminée à partir des tests conduits lors des phases de préparation de l’enquête. Elle varie selon le rang d’interrogation (1ère interrogation et suivante) et le mode de passation du questionnaire (visite ou téléphone).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Le principe revient donc à comptabiliser le nombre d’informations collectées, chaque réponse étant pondérée par un facteur reflétant la difficulté de la question, difficulté que l’on estime proportionnelle au temps passé pour formuler la réponse. Source des données : Insee – fichiers de gestion.
 
@@ -3771,7 +3667,6 @@ Ce rapport ne marque pas une rupture avec les travaux actuels des statisticiens,
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 117 -->
 
 Précisions méthodologiques
 
@@ -3784,7 +3679,6 @@ L’indicateur est basé sur la réalisation d’actions en termes de production
 L’indicateur présenté à compter du PLF 2012 permet de donner un éclairage sur les investissements et les productions statistiques qui ont été réalisés par l’Insee pour atteindre les recommandations du rapport Stiglitz-Sen-Fitoussi. Ces investissements peuvent consister à adapter une enquête existante pour mieux cerner un sujet particulier, à réaliser une enquête nouvelle ou entreprendre des travaux innovants. Un certain nombre des pistes sont aujourd’hui expérimentales. Les publications retenues dans l’indicateur traduisent l’aboutissement de lourds travaux statistiques et méthodologiques. En 2012, deux productions statistiques nationales ont été réalisées dans le cadre de la mise en œuvre du rapport Stiglitz-Sen-Fitoussi : un dossier sur les revenus et le patrimoine des ménages est paru dans la collection Insee Références, de même qu’un Insee Première sur le travail domestique. Mi-juin 2013, un dossier dans la collection Insee Références a permis d’aller plus loin dans l’analyse de la production domestique en examinant comment l’équivalent monétaire pourrait être intégré dans la comptabilité nationale. À ce stade, deux autres études ont été publiées dans la collection Insee Première, l’une en janvier 2013 sur les déterminants du bien-être, l’autre en juillet 2013 sur les sans domicile.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3817,7 +3711,6 @@ L’indicateur présenté à compter du PLF 2012 permet de donner un éclairage 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 220 Statistiques et études économiques 119 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3848,7 +3741,6 @@ L’indicateur présenté à compter du PLF 2012 permet de donner un éclairage 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p120-t237 pages=120 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3872,7 +3764,6 @@ L’indicateur présenté à compter du PLF 2012 permet de donner un éclairage 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 121 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3911,7 +3802,6 @@ Les enquêteurs, autrefois vacataires payés à la pige, bénéficient depuis le
 L’écart entre les dépenses de personnel autorisées pour 2014 (382 803 368 €) et les crédits nécessaires à la rémunération des personnels (380 905 138 €) correspond aux prestations sociales et aux congés longue durée (CLD).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p122-t137 pages=122 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -3964,7 +3854,6 @@ Toutes catégories confondues, 336 départs sont prévus, dont 255 au titre des 
 Les autres départs définitifs comportent les radiations, les décès, les départs d’agents d’autres ministères ou d’autres administrations accueillis en détachement ou en mobilité, les démissions d’agents titulaires, les démissions d’agents contractuels et les fins de contrat supérieurs à un an non suivies d’un renouvellement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 123 -->
 
 Les 59 autres départs sont relatifs aux départs en détachement d’agents du ministère, aux départs effectués dans le cadre d’une mobilité interne au ministère impliquant un changement de programme, aux départs en congé de longue durée (CLD), en congé formation non rémunéré, en congé parental et enfin en disponibilité.
 
@@ -4017,7 +3906,6 @@ Les dates moyennes d’entrée sont estimées au 30 juin pour les agents de cat�
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le programme comprend 5 707 ETPT.
 
@@ -4084,7 +3972,6 @@ Les effectifs sont exprimés en ETP et non en effectifs physiques.
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 125 -->
 
 La masse salariale hors CAS pension diminue de 0,8 M€ entre 2013 et 2014.
 
@@ -4128,7 +4015,6 @@ La mise œuvre du dispositif de garantie individuelle du pouvoir d’achat (GIPA
 Une enveloppe de 1,4 M€ a été prévue pour le programme au titre des mesures catégorielles (hors CAS). Cette enveloppe vise à financer diverses mesures statutaires et indemnitaires, notamment en faveur des agents de la catégorie C. Cette liste sera susceptible d’évoluer en gestion en fonction des priorités transversales fixées par le Gouvernement en faveur des fonctionnaires de catégorie C.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -4178,7 +4064,6 @@ L’ensemble des prestations sociales est estimé à 1,70 M€. La part la plus 
 L’action sociale ministérielle et interministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général du ministère ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économique et financière » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 127 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4241,7 +4126,6 @@ Totaux 88 727 512 6 977 635 3 362 635 10 545 547
 Les autorisations d’engagement non couvertes par des crédits de paiement à fin 2013, sont estimées à 16,5 M€, qui se répartissent entre les charges à payer et restes à payer lesquels correspondent essentiellement à des engagements sur des marchés informatiques et sur des baux privés.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4278,7 +4162,6 @@ A cette action, il est prévu de rattacher 6 M€ en AE et en CP de fonds de con
 Le recensement de la population, aspect essentiel de l’action 01 « Infrastructure statistique », donne lieu chaque année à des dépenses d’intervention à destination des communes.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 129 -->
 
 Il s’agit de la dotation forfaitaire versée chaque année aux communes concernées par le recensement et qui représente en 2014, 73 % du montant des dépenses hors T2 de l’action 01 en AE et en CP. Elle est régie par un décret en Conseil d’État et est établie en tenant compte du volume de la collecte de chaque commune. Les collectivités locales, employeurs des agents recenseurs, fixent librement leur rémunération.
 
@@ -4317,7 +4200,6 @@ Les autres dépenses de fonctionnement hors recensement couvrent :
 - les frais de déplacement des enquêteurs en charge des relevés de prix et des enquêtes liées au recensement dans les communautés, à hauteur de 0,8 M€ en AE et en CP.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 02 Information sur les entreprises et synthèses économiques
 
@@ -4365,7 +4247,6 @@ La réalisation des enquêtes auprès des entreprises pour la collecte des donn�
 À ces dépenses, s’ajoutent des dépenses diverses (traduction, impression hors enquêtes, colloques, prestations diverses) pour un montant prévu à hauteur de 0,7 M€ en AE et en CP.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 131 -->
 
 ### ACTION n° 03 Information démographique et sociale
 
@@ -4415,7 +4296,6 @@ Par ailleurs, la réalisation d’enquêtes auprès des ménages représente un 
 - de frais de déplacement des enquêteurs en charge de la collecte des enquêtes auprès des ménages et des gestionnaires contribuant à la réalisation de ces travaux à hauteur de 2,7 M€ en AE et en CP .
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Enfin, 0,4 M€ sont prévus, en AE comme en CP, pour financer des dépenses diverses de traduction, d’abonnement à des banques de données et à des publications, d’organisation ou de participation à des séminaires, d’achats spécifiques liés aux enquêtes (matériel, fournitures pour les enquêteurs…). ACTION n° 05 Soutien
 
@@ -4459,7 +4339,6 @@ Les autres dépenses de fonctionnement courant (6,9 M€ en AE et 6,3 M€ en CP
 - 1,7 M€ en AE et en CP de dépenses de téléphonie, hors téléphonie mobile pour les enquêteurs qui est rattachée aux actions 02 et 03, mais y compris le coût du réseau ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 133 -->
 
 - 1,4 M€ en AE et 1 M€ en CP pour les dépenses de mobilier et de fournitures, comprenant notamment les dépenses liées à la montée en charge du centre statistique de Metz ;
 
@@ -4507,7 +4386,6 @@ Les dépenses de fonctionnement de cette action sont financées à parts quasi-�
 Les dépenses de cette action couvrent les frais engendrés par la réalisation et la publication d’études en partenariat avec les acteurs publics en région ainsi que par la réalisation d’extensions d’enquêtes nationales permettant de satisfaire les besoins d’informations régionales, en particulier en matière de tourisme. Ces frais portent essentiellement sur des dépenses d’impression et de documentation pour 0,4 M€ et de frais de déplacement à hauteur de 0,3 M€. S’y ajoutent les dépenses liées à la promotion (participation à des salons, organisation de conférences de presse) et à la communication externe dans le but de faire connaître les réalisations de l’Insee.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 135 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4580,7 +4458,6 @@ P309 Entretiens des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLF 2014 -->
 
 ### OBSERVATIONS
 
@@ -4635,7 +4512,6 @@ Les crédits de soutien ont été ventilés à l’aide de clés de répartition
 - 19,3 % pour l’action « Action régionale ».
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 137 -->
 
 ### Crédits de soutien en provenance d’autres programmes
 
@@ -4648,7 +4524,6 @@ Comme les années précédentes, la part des crédits de soutien représente pr�
 Ce résultat s’explique par l’importance des moyens indivis qui couvrent pour l’essentiel le fonctionnement lié aux activités transversales.
 
 <!-- p. 139 -->
-<!-- entete-page: PROGRAMME 305 -->
 
 # Stratégie économique et fiscale
 
@@ -4667,7 +4542,6 @@ Ce résultat s’explique par l’importance des moyens indivis qui couvrent pou
 <!-- /sommaire -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4690,7 +4564,6 @@ Le programme 305 « Stratégie économique et fiscale » concourt à la concepti
 - la DG Trésor qui propose et conduit, sous l’autorité du ministre de l’économie et des finances et du ministre du commerce extérieur, les actions de politique économique et défend les intérêts économiques nationaux en Europe et dans le monde. En vue d’en faciliter le pilotage et la gestion, l’ensemble des moyens de fonctionnement et d’intervention des services centraux de la DG Trésor (notamment la rémunération des prestations réalisées par la Banque de France et les Instituts d’émission ultra-marins pour le compte de l’État) et des moyens de fonctionnement des services économiques du réseau régional et international, sont, depuis 2008, regroupés au sein d’un seul et même programme. La DG Trésor exerce la tutelle ou le contrôle de 14 entités, notamment l’Agence française de développement (AFD), l’Agence française pour les investissements internationaux (AFII), l’Agence française pour le développement international des entreprises (UBIFRANCE), BPI Financement (ex OSEO), la Mission interministérielle d’inspection du logement social (MIILOS) et assure la gestion des moyens et des personnels de l’Agence des participations de l’État (APE), service à compétence nationale sous l’autorité conjointe du ministre de l’économie et des finances et du ministre du redressement productif ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 305 Stratégie économique et fiscale 141 -->
 
 - la direction de la législation fiscale (DLF), qui concourt au sein du MINEF à la définition d’une stratégie économique et fiscale. La DLF met au service de la politique économique ses compétences en matière, d’une part, d’évaluation du droit fiscal en vigueur et, d’autre part, de conception des dispositions législatives et réglementaires et de leurs mesures d’application. Elle participe à l’élaboration des règlements et directives communautaires et représente la France au sein des instances multilatérales compétentes en matière fiscale. Elle négocie les conventions fiscales bilatérales avec les partenaires de la France. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4714,7 +4587,6 @@ Le programme 305 « Stratégie économique et fiscale » concourt à la concepti
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4750,7 +4622,6 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 143 -->
 
 Précisions méthodologiques
 
@@ -4801,7 +4672,6 @@ Source des données : DLF
 Mode de calcul : Le tableau fait apparaître les écarts (en points de pourcentage) entre les prévisions de dépenses fiscales en PLF et la réalisation constatée.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4836,7 +4706,6 @@ L’écart entre la prévision actualisée et la cible initiale s’explique not
 Les normes européennes contribuent à renforcer l’harmonisation des règles économiques et sociales dans lesquelles évoluent les citoyens et les entreprises de l’Union européenne. La participation de la France à ce processus, à la fois en amont et en aval, permet d’asseoir sa position dans la négociation européenne. Le degré de transposition de la norme européenne dans le droit français est en particulier un facteur de crédibilité du pays. L’objectif porte en conséquence sur l’amélioration de la qualité de cette production, en accroissant le nombre de textes qui sont élaborés en conformité avec le calendrier initialement prévu par chaque directive.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 145 -->
 
 ### INDICATEUR 3.1 : Performance des services pour la transposition des directives sous la responsabilité de la Direction générale du Trésor
 
@@ -4881,7 +4750,6 @@ L’objectif est de rendre plus efficace le réseau régional et international d
 - la promotion de l’offre territoriale française auprès des sociétés étrangères souhaitant s’implanter en France, en synergie avec l’Agence française pour les investissements internationaux (AFII). Cet objectif est évalué à travers un indicateur qualitatif mesurant le taux de satisfaction des administrations clientes sur les études comparatives internationales réalisées par le réseau international de la direction générale du Trésor.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 4.1 : Taux de satisfaction sur les demandes de veilles sectorielles et d’analyses comparatives internationales
 
@@ -4912,7 +4780,6 @@ La cible retenue est constante sur la période 2013-2015 : il s’agit de mainte
 Conformément à l’article L.331-1 du code de la consommation, la Banque de France assure, pour le compte de l’État, le secrétariat des commissions de surendettement. La loi n°2010-737 du 1er juillet 2010 portant réforme du crédit à la consommation a modifié en profondeur les dispositions du code de la consommation relatives à la procédure de traitement des situations de surendettement. L’objectif de la réforme est, en particulier, de renforcer la protection des débiteurs en accélérant la procédure de traitement des dossiers et en privilégiant l’adoption de solutions pérennes. Le dispositif de performance a été initié dans le PAP 2012 avec un premier indicateur visant à mesurer la capacité de la Banque de France et des commissions de surendettement à traiter les dossiers de surendettement dans les délais fixés dans le cadre de cette réforme. Il a été enrichi de deux nouveaux indicateurs dans le PAP 2013, l’un permettant de mesurer l’efficacité de la Banque de France et des commissions de surendettement dans la recherche de solutions pérennes, et l’autre faisant apparaître les efforts de la Banque pour maîtriser le coût de son activité.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 147 -->
 
 ### INDICATEUR 5.1 : Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
@@ -4955,7 +4822,6 @@ Source des données : Banque de France
 Mode de calcul : Sous-indicateur 1 : le nombre de dossiers ayant fait l’objet d’une décision permettant l’apurement total et définitif de l’endettement est rapporté à l’ensemble des mesures mises en place ou recommandées au juge (plans conventionnels, mesures imposées et recommandées [rééchelonnement de dettes, remises de dettes, effacement partiel de créances, etc.], mesures de rétablissement personnel avec ou sans liquidation judicaire). Sous-indicateur 2 : il indique le nombre de plans conventionnels, de mesures imposées ou de mesures recommandées prévoyant le remboursement complet de l’endettement ou son remboursement partiel complété par l’effacement du solde, ainsi que les mesures de rétablissement personnel avec ou sans liquidation judiciaire, au cours des 12 derniers mois. Sous-indicateur 3 : il indique le nombre total des plans, mesures imposées, mesures recommandées et mesures de rétablissement personnel, avec ou sans liquidation judiciaire, prononcées au cours des 12 derniers mois.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4984,7 +4850,6 @@ Mode de calcul : Le coût est calculé sur la base du rapport entre d’une part
 La réduction des délais de traitement des dossiers, la simplification de la procédure de surendettement et l’accroissement des mesures pérennes par rapport aux mesures provisoires permettront une baisse sensible et continue du coût complet de traitement d’un dossier de surendettement. Cette baisse résulte également des efforts de modernisation engagés par la Banque de France, notamment par le recours à des procédures dématérialisées.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 305 Stratégie économique et fiscale 149 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5013,7 +4878,6 @@ La réduction des délais de traitement des dossiers, la simplification de la pr
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5040,7 +4904,6 @@ La réduction des délais de traitement des dossiers, la simplification de la pr
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 305 Stratégie économique et fiscale 151 -->
 
 <!-- tableau id=p151-t237 pages=151 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5063,7 +4926,6 @@ La réduction des délais de traitement des dossiers, la simplification de la pr
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### DÉPENSES FISCALES4
 
@@ -5125,20 +4987,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 305 Stratégie économique et fiscale 153 -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 305 Stratégie économique et fiscale 153 -->
 
 [^5]: 5 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5171,7 +5029,6 @@ Précisions méthodologiques
 Pour 2014, le plafond d’emplois du programme est fixé à 1 730 ETPT, dont 24,7 % de catégorie A+, 27,6 % de catégorie A, 13 % de catégorie B et 34,7 % de catégorie C. Direction d’état-major, la DG Trésor présente un fort taux d’encadrement supérieur. La comptabilisation des agents de droit local (ADL) du réseau à l’étranger au sein des agents de catégorie C explique l’importance de cette dernière dans l’effectif total. Le plafond d’emplois du programme intègre une correction technique de -150 ETPT portant sur les agents de droit local du réseau de la DG Trésor à l’étranger (action 02), opérée en loi de règlement 2012. La DG Trésor a procédé en fin de gestion 2012 à un contrôle exhaustif de la totalité des données disponibles concernant les ADL (comptabilisés en catégorie C). Ce contrôle s’est fondé, d’une part, sur l’analyse détaillée et le recoupement systématique de toutes les informations issues des postes à l’étranger (contrats/avenants des ADL et données saisies dans la base VIRTUALIA) et, d’autre part, sur l’obtention d’une restitution CHORUS permettant un suivi mensuel des crédits consommés par poste. Ce travail a permis d’identifier un écart de 150 ETP entre les effectifs réels d’ADL au 31 décembre 2012 et les emplois budgétaires inscrits sur l’action 2 du programme 305 en LFI 2012. L’écart entre les dépenses de personnel autorisées pour 2014 et les crédits demandés correspond aux prestations sociales et allocations diverses ainsi qu’aux dépenses non liées au plafond d’emplois.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 155 -->
 
 <!-- tableau id=p155-t149 pages=155 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -5220,7 +5077,6 @@ Le programme connaît une réduction de son plafond d’emplois par rapport à 2
 Toutes catégories confondues, 215 départs sont prévus, dont 36 au titre des départs en retraite et 121 au titre des autres départs définitifs. Les autres départs définitifs comportent les radiations, les décès, les départs à l’extérieur du programme d’agents d’autres ministères ou d’autres administrations accueillis en détachement ou en mobilité, les démissions d’agents titulaires, les démissions d’agents contractuels et les fins de contrats supérieurs à un an non suivies d’un renouvellement. Les 58 autres départs sont relatifs aux départs en détachement d’agents du programme, aux départs effectués dans le cadre d’une mobilité interne au ministère impliquant un changement de programme, aux départs en congé de longue durée (CLD), en congé formation non rémunéré, en congé parental et enfin en disponibilité. Les dates moyennes de sortie sont estimées au 30 juin pour toutes les catégories.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p156-t137 pages=156 -->
 - **Titre** : HYPOTHÈSES D’ENTRÉES
@@ -5267,7 +5123,6 @@ Les 101 ETPT inscrits sur la ligne « Autres » correspondent aux effectifs de l
 Le plafond d’emplois du programme est fixé pour 2014 à 1 730 ETPT. L’action n°01 comporte 709 ETPT qui correspondent à 41 % de l’ensemble des ETPT du programme. Les effectifs se répartissent de la façon suivante : 38 % en catégorie A+, 24,9 % en catégorie A, 18,2 % en catégorie B et 18,9 % en catégorie C.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 157 -->
 
 La prédominance des catégories A et A+ s’explique par la nature des missions d’état-major exercées par l’administration centrale de la direction générale du Trésor et les services à compétence nationale rattachés à cette action. L’action n°02 « Développement international de l’économie française », mise en œuvre par le réseau de la DG Trésor, comporte 829 ETPT qui correspondent à 47,9 % du plafond d’emplois du programme. Les effectifs se répartissent de la façon suivante : 16,3 % en catégorie A+, 21 % en catégorie A, 10 % en catégorie B et 52,7 % en catégorie C, catégorie qui regroupe les agents de catégorie C à proprement parler (7,1 %), les volontaires internationaux en administration (22,4 %) et les agents de droit local (70,5 %). L’action n°03 « Élaboration de la législation fiscale », mise en œuvre par la direction de la législation fiscale, comporte 192 ETPT qui correspondent à 11,1 % du plafond d’emplois du programme. Les effectifs se répartissent de la façon suivante : 12 % en catégorie A+, 66,1 % en catégorie A, 6,3 % en catégorie B et 15,6 % en catégorie C.
 
@@ -5318,7 +5173,6 @@ La prédominance des catégories A et A+ s’explique par la nature des missions
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le poste « rebasage de dépenses au profil atypique – hors GIPA » regroupe principalement les dépenses suivantes, étant précisé que les dépenses 2013 ont été intégrées dans le montant des débasages :
 
@@ -5362,7 +5216,6 @@ Le PLF 2014 a été construit avec l’hypothèse d’une valeur du point d’in
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 159 -->
 
 Une enveloppe de 0,58 M€ a été prévue pour le programme au titre des mesures catégorielles (hors CAS). Cette enveloppe vise à financer diverses mesures statutaires et indemnitaires, notamment en faveur des agents de la catégorie C. Cette liste sera susceptible d’évoluer en gestion en fonction des priorités transversales fixées par le Gouvernement en faveur des fonctionnaires de catégorie C.
 
@@ -5404,7 +5257,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 L’action sociale ministérielle et interministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général du ministère ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p160-t170 pages=160 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5439,7 +5291,6 @@ L’action sociale ministérielle et interministérielle (aide aux familles, log
 En principe, la consommation des crédits sur le programme 305 se fait en AE=CP. Un différé, généralement d’un exercice budgétaire, peut néanmoins survenir dans le règlement notamment de certains marchés et introduire un décalage dans la consommation des crédits du programme. C’est le cas pour les marchés passés par l’Agence des participations de l’État et l’Agence France Trésor, ainsi que pour certains marchés de la DG Trésor et ceux liés à la mission d’appui aux partenariats public-privé (MAPPP). Le solde relève pour l’essentiel de raisons structurelles de période de fin de gestion : frais de gestion de la Compagnie française d’assurance pour le commerce extérieur (COFACE), audits des comités départementaux d’examen des difficultés de financement des entreprises et du comité interministériel de restructuration industrielle (CODEFI/CIRI), remboursement d’agents mis à disposition, reconstitution des régies du réseau, investissements immobiliers du réseau.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 161 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5477,7 +5328,6 @@ L’action 01 « Définition et mise en œuvre de la politique économique et fi
 Les moyens de fonctionnement courant de la DG Trésor, y compris les dépenses immobilières et logistiques, sont imputées sur le programme 218 « Conduite et pilotage des politiques économiques et financières ». Les crédits portés par l’action 01 du programme 305 correspondent aux dépenses suivantes : Rémunérations des prestations réalisées par la Banque de France et les instituts d’émission d’outre-mer pour le compte de l’Etat (313,15 M€ en AE et CP). Prestations réalisées pour le compte de l’Etat par la Banque de France (302 M€ en AE et CP) Aux termes de l'article L. 141-7 du code monétaire et financier, l'État doit rembourser à la Banque de France les coûts qu'elle engage dans l'exercice des missions d'intérêt général qui lui sont confiées.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les crédits demandés à ce titre pour 2014, en baisse sensible par rapport à 2013, traduisent un effort global de maitrise des coûts sur l’ensemble des missions et prennent en compte différentes économies au titre de la gestion de la procédure de surendettement. Ces missions, qui font chacune l'objet d'une convention spécifique entre l'État et la Banque de France, et s’inscrivent dans le cadre du contrat de performance signé en décembre 2011, concernent :
 
@@ -5494,7 +5344,6 @@ Les crédits demandés à ce titre pour 2014, en baisse sensible par rapport à 
 - le secrétariat du Comité monétaire de la zone franc ; la Banque rédige et publie le rapport annuel de la zone franc, organise les réunions semestrielles des ministres de la zone franc et en rédige les compte rendus ; elle effectue à la demande de la direction générale du Trésor toutes études sur les pays de cette zone. Les crédits demandés en 2014 au titre de cette mission s’élèvent à 0,8 M€. Prestations réalisées pour le compte de l’Etat par les instituts d’émission d’outre-mer (11,2 M€ en AE et CP) Les contrats de performance signés le 12 décembre 2012 avec l’IEDOM et l’IEOM prévoient que les prestations fournies par l'IEDOM et l’IEOM à l'État dans le cadre des articles L.711-3, L.712-4, L.712-5 et L.712-5-2 du Code monétaire et financier sont remboursées par l'État à leur coût complet. Ce dispositif s’inscrit dans une démarche coordonnée visant à mettre en œuvre un service de qualité avec des coûts maîtrisés. Il prévoit, par ailleurs, les conditions de pilotage de la relation entre l’Etat et les instituts au titre des prestations réalisées. Ces prestations, sont détaillées dans des conventions techniques qui fixent également des objectifs qualitatifs et quantitatifs, assortis le cas échéant d’indicateurs de mesure relatifs à l’efficience de la gestion, à la maîtrise des coûts, à la qualité du service rendu et à l’efficacité des actions menées. Il s’agit des prestations suivantes :
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 163 -->
 
 - les secrétariats des commissions de surendettement dans les DOM, en Nouvelle-Calédonie et à Wallis-et-Futuna ;
 
@@ -5517,7 +5366,6 @@ Les dépenses d’intervention (titre 6) portées par le programme 305 recouvren
 - L’Institut Louis Bachelier (ILB), créé en 2008, est un centre de recherche en réseau de dimension internationale qui a pour objet de soutenir, promouvoir et diffuser la recherche et l'enseignement français en finance. L’Institut Européen de régulation financière (EIFR) est un centre de recherche dont les objectifs sont de nourrir la réflexion sur la régulation financière européenne et de former à la mise en œuvre de cette régulation.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Attribution de fonds de concours
 
@@ -5549,7 +5397,6 @@ Le réseau international de la direction générale du Trésor comprend les serv
 Les dépenses de fonctionnement courant, dont le montant est estimé à 8 M€ pour 2014, couvrent les dépenses des services économiques effectués à l’étranger après mise à disposition des crédits, ainsi que des dépenses dédiées au réseau et gérées par l’UO centrale. Elles concernent principalement les déplacements des agents du réseau (2 M€), les frais de changement de résidence des agents (1,7 M€), la reconstitution des régies d’avances des services économiques (1,2 M€), les frais de prestations de service (1,1 M€), les dépenses de télécommunications (0,5 M€) et de documentation et abonnements (0,4 M€), les gratifications des stagiaires (0,3 M€), les achats de copieurs et fournitures de bureau (0,3 M€), les dépenses liées aux véhicules de services - carburants et entretien (0,2 M€) et diverses dépenses (0,3 M€).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 165 -->
 
 Les crédits précédemment portés par le programme pour assurer le fonctionnement courant des ex-directions régionales du commerce extérieur (DRCE) intégrées dans les DIRECCTE et les DIECCTE font l’objet d’un transfert sur le programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » du ministère chargé du travail (0,56 M€ en AE et CP).
 
@@ -5582,7 +5429,6 @@ La DG Trésor poursuivra en 2014 la réduction de ses dépenses informatiques, e
 - Déplacements des correspondants informatiques régionaux.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Dépenses d’investissement (1,5 M€ en AE=CP)
 
@@ -5602,7 +5448,6 @@ Le décret n°2006-1004 du 10 août 2006 portant attribution du produit des cess
 L’action 03 « Élaboration de la législation fiscale » ne porte que les dépenses de personnel de la direction de la législation fiscale (DLF), qui s’élèvent à 15,74 M€. La finalité de cette action est en effet d’aider le Gouvernement à définir sa politique fiscale, à concevoir et à rédiger des normes fiscales. Cette action de conception et d’études est essentiellement réalisée par la DLF, composée d’environ 192 agents, qui fournit au Gouvernement une expertise juridique (constitutionnelle, communautaire et fiscale) et budgétaire lui permettant de déterminer et de mettre en œuvre sa politique fiscale. 1) La DLF intervient à toutes les étapes du processus d’élaboration de la législation fiscale. Elle propose au ministre des adaptations de la fiscalité en fonction des évolutions du contexte économique et social, de leur impact, de leur incidence budgétaire, des réformes conduites par nos principaux partenaires, des engagements internationaux de notre pays ou des difficultés d’application de la législation. Elle contribue aux travaux interministériels et instruit les projets de dispositions fiscales qui lui sont soumis. Elle participe également à l’examen des projets de textes par le Conseil d’État et aux réunions préparatoires aux débats parlementaires avec les services des deux assemblées. Elle assiste en outre le Gouvernement au cours des débats parlementaires, en particulier ceux portant sur les lois de finances. Elle concourt enfin à la préparation des observations formulées par le Gouvernement en cas de saisine du Conseil constitutionnel sur des dispositions fiscales. En 2012, cinq lois (une loi de finances, trois lois de finances rectificatives et une loi de financement de la sécurité sociale) comprenant 173 articles fiscaux ont été adoptées et 3 520 amendements à caractère fiscal ont été traités. La DLF est en outre chargée de la rédaction des textes d’application de la loi fiscale, sous la forme de textes réglementaires et de commentaires publiés au bulletin officiel des finances publiques - impôts. Elle assure également la codification annuelle des dispositions fiscales au sein du code général des impôts et concourt ainsi à l’objectif d’accessibilité du droit.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 167 -->
 
 2) Au niveau national, la DLF a une mission d’information à destination :
 
@@ -5613,7 +5458,6 @@ L’action 03 « Élaboration de la législation fiscale » ne porte que les dé
 - des services territoriaux de la direction générale des finances publiques. Afin de garantir une application uniforme du droit, la DLF les assiste dans l’interprétation de questions juridiques complexes. 3) Concernant la contribution de la DLF à l’élaboration de la norme fiscale au niveau international, elle assure le suivi des projets communautaires et participe à l’élaboration des règlements et directives qui concourent à l’harmonisation des législations nationales en matière de fiscalité directe et indirecte. Elle éclaire le Gouvernement sur les aspects fiscaux des évolutions institutionnelles de la construction européenne. En outre, elle représente la France dans les négociations fiscales au sein des différentes enceintes multilatérales compétentes, en particulier à l’OCDE. Elle négocie les conventions fiscales bilatérales et assure le suivi de leur application. La France est liée en effet, par plus d’une centaine de conventions fiscales, ce qui constitue l’un des réseaux conventionnels les plus importants au monde. Elle participe enfin à l’assistance administrative internationale.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5670,7 +5514,6 @@ public local
 P309 Entretien des bâtiments de l’Etat
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 305 Stratégie économique et fiscale 169 -->
 
 <!-- tableau id=p169-t180 pages=169 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5730,7 +5573,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLF 2014 -->
 
 ### ÉVOLUTION DU MODÈLE
 
@@ -5749,7 +5591,6 @@ Les effectifs de la DG Trésor participent à la mise en œuvre de huit programm
 La répartition des coûts salariaux des effectifs de la DG Trésor inscrits dans le programme 305 « Stratégie économique et fiscale » et contribuant à la mise en œuvre des programmes 110 « Aide économique et financière au développement », 117 « Charge de la dette et trésorerie de l’État », 114 « Appels en garantie de l’État », 145 « Épargne » ou 134 « Développement des entreprises et du tourisme » est effectuée au prorata des ETPT inscrits sur les actions concernées.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 305 Stratégie économique et fiscale 171 -->
 
 ### Présentation des couts en provenance d’autres programmes et modalités de ventilation
 
@@ -5774,7 +5615,6 @@ Avec la généralisation de la CAC dans Chorus à compter du PLF 2014, la ventil
 L’ensemble des déversements externes de ces deux programmes s’élèvent à 26,8 M€ au PLF 2014.
 
 <!-- p. 173 -->
-<!-- entete-page: PROGRAMME 405 -->
 
 # Projets industriels
 
@@ -5793,7 +5633,6 @@ L’ensemble des déversements externes de ces deux programmes s’élèvent à 
 <!-- /sommaire -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projets industriels Programme n° 405 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5818,7 +5657,6 @@ Ce programme vise à accompagner l’investissement des filières industrielles 
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 405 Projets industriels 175 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5851,7 +5689,6 @@ Les investissements publics de soutien aux projets industriels d’avenir ont vo
 Le redressement productif de la France suppose non seulement que la recherche, le développement et l’innovation soient encouragés dans les entreprises, mais surtout que les résultats de celles-ci soient industrialisés sur le territoire national.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projets industriels Programme n° 405 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 2.1 : Volume du chiffre d’affaires développé grâce aux industrialisations soutenues dans le programme
 
@@ -5892,7 +5729,6 @@ Précisions méthodologiques
 Les prévisions pourront être ajustées dans la convention passée avec l’opérateur, qui définira notamment les critères de sélection des projets et les secteurs d’intervention prioritaires.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 405 Projets industriels 177 -->
 
 ### INDICATEUR 3.2 : Volume du chiffre d’affaires développé grâce au déploiement des robots soutenus dans le programme
 
@@ -5917,7 +5753,6 @@ Mode de calcul : Les valeurs cibles sont calculées sur la base des données his
 Les prévisions pourront être ajustées dans la convention passée avec l’opérateur, qui définira notamment les critères de sélection des projets et les secteurs d’intervention prioritaires.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projets industriels Programme n° 405 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5952,7 +5787,6 @@ Les prévisions pourront être ajustées dans la convention passée avec l’op�
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 405 Projets industriels 179 -->
 
 <!-- tableau id=p179-t237 pages=179 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5969,7 +5803,6 @@ Les prévisions pourront être ajustées dans la convention passée avec l’op�
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projets industriels Programme n° 405 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6001,7 +5834,6 @@ Le soutien public élargi aux plans industriels permettra de garantir la pérenn
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 405 Projets industriels 181 -->
 
 Les 330 M€ se divisent en 80 M€ de subventions, 50 M€ d’avances remboursables et 200 M€ de prises de participations. Les 200 M€ de prises de participations pourront être versés par le programme sur le compte d’affectation spéciale « Participations financières de l’État ». ACTION n° 02 Prêts pour l’industrialisation
 
@@ -6038,7 +5870,6 @@ De nombreux projets de R&D, souvent soutenus par les pouvoirs publics, arrivent 
 La modernisation des processus de production demeure insuffisante en France : le taux d’investissement en machines et équipements des entreprises (rapporté à leur valeur ajoutée) était de 3,7 % en France en 2008 quand il atteignait 5,9 % en Allemagne. Cela se traduit en matière de robotisation : 34 500 robots industriels, avec une moyenne d’âge élevée, sont en service en France, contre 62 000 en Italie et 150 000 en Allemagne. Des besoins importants de robotisation existent en matière d’applications spécifiques, conditionnement ou robotisation de lignes de production. La filière automobile, par exemple, fait de la robotisation l’une des voies d’amélioration de la consolidation de la sous-traitance du secteur, ainsi que le moyen de garantir aux grands clients la compétitivité de leurs fournisseurs grâce à une meilleure efficacité opérationnelle. Enfin, par le plan « France Robots Initiatives », la France se fixe comme objectif de figurer parmi les cinq nations leaders de la robotique dans le monde à l’horizon 2020 : les investissements en robots des entreprises pourront soutenir l’essor de cette filière.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projets industriels Programme n° 405 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Cette action permettra de distribuer 300 M€ de prêts pour l’action « Usine du futur (robotisation) », afin de financer des investissements de robotisation de PME et ETI industrielles. Les prêts seront ouverts sur le compte de concours financiers 866 « Prêts aux petites et moyennes entreprises »,, bonifiés et garantis par les 60 M€ ouverts sur le présent programme. La bonification sera à hauteur de 200 points de base L’EPIC BPI-Groupe est l’opérateur de cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6051,7 +5882,6 @@ Cette action permettra de distribuer 300 M€ de prêts pour l’action « Usine
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 405 Projets industriels 183 -->
 
 ## OPÉRATEURS
 
@@ -6094,7 +5924,6 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 - le suivi de la mise en œuvre, d’une part, de l’action avec l’opérateur, et, d’autre part, des projets avec les bénéficiaires finaux.
 
 <!-- p. 185 -->
-<!-- entete-page: PROGRAMME 406 -->
 
 # Innovation
 
@@ -6113,7 +5942,6 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 <!-- /sommaire -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Innovation Programme n° 406 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6126,7 +5954,6 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 Par sa capacité à transformer des idées et des technologies en résultats économiques, l’innovation constitue l’un des leviers majeurs de renforcement de la compétitivité des entreprises, donc de croissance à long terme. En l’absence de matières premières abondantes, le niveau d’innovation est ainsi un déterminant fort de la balance commerciale de l’économie. La France peine cependant à augmenter la part d’entreprises innovantes dans son économie et à faire émerger de nouveaux leaders industriels mondiaux. Alors que l’économie américaine représente 6,5 fois l’économie française en taille, elle a fait émerger 20 fois plus d’entreprises dépassant 100 M€ de R&D depuis 1970 (82 contre 4), en prenant ce critère comme un indicateur d’innovation. Cette tendance s’est accélérée depuis 25 ans : aucune entreprise française créée après 1990 ne dépasse les 100 M€ de R&D, contre 23 aux États-Unis. La France doit devenir capable de faire émerger les champions de demain. Alors que les dépenses publiques de R&D y sont parmi les plus élevées de l’OCDE, l’investissement privé en R&D est faible en France (1,4 % du PIB en 2011 contre 1,9 % en Allemagne, 1,9 % aux États-Unis et 2,5 % au Japon en 2010, ces pourcentages variant peu d'une année à l'autre). Cette faiblesse provient non pas d’un sous-investissement individuel des entreprises, mais d’un effet de spécialisation sectorielle défavorable : les activités intensives en R&D, principalement l’industrie et les services associés, occupent une faible part de notre économie. Cette spécialisation doit être améliorée. Surtout, au-delà de la seule R&D industrielle, la France parvient mal à transformer sa R&D en résultat économique : la France n’est qu’au 16ème rang mondial dans le classement composite d’innovation de l’Union européenne « Innovation Union Scoreboard », ce qui traduit notamment un faible soutien à l’innovation non technologique dans toutes ses composantes. Les actions conduites dans le cadre de ce programme visent à renforcer la compétitivité de notre économie, en favorisant la croissance des entreprises innovantes, jusqu’à l’émergence de nouveaux leaders industriels mondiaux, selon trois axes portés par les trois actions du programme. Les indicateurs de performance du programme seront déclinés, le cas échéant ajustés et complétés par d’autres indicateurs dans les conventions qui lieront l’Etat et les opérateurs.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 406 Innovation 187 -->
 
 <!-- tableau id=p187-t190 pages=187 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -6147,7 +5974,6 @@ Par sa capacité à transformer des idées et des technologies en résultats éc
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Innovation Programme n° 406 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6186,7 +6012,6 @@ La recherche et développement, ainsi que l’innovation sont très soutenues en
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 406 Innovation 189 -->
 
 Précisions méthodologiques
 
@@ -6219,7 +6044,6 @@ La simulation de création d’entreprises s’effectue au travers de diverses a
 La création de France Brevets dans le cadre du premier programme d’investissements d’avenir doit désormais s’accompagner d’une réelle stratégie souveraine de propriété industrielle, orientée vers un petit nombre de filières stratégiques.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Innovation Programme n° 406 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 4.1 : Chiffre d’affaires associé à l’exploitation de la PI licencié par le fonds souverain de brevets
 
@@ -6260,7 +6084,6 @@ Précisions méthodologiques
 Les premiers projets devant être soutenus à partir de 2015, et compte tenu de la durée moyenne des projets structurants des pôles de compétitivité, aucune avance n’aura été remboursée en 2017.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 406 Innovation 191 -->
 
 ### INDICATEUR 5.2 : Ratio des investissements privés générés par les investissements publics
 
@@ -6281,7 +6104,6 @@ Précisions méthodologiques
 La cible est calculée sur la base du retour d’expérience du premier programme d’investissements d’avenir.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Innovation Programme n° 406 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6316,7 +6138,6 @@ La cible est calculée sur la base du retour d’expérience du premier programm
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 406 Innovation 193 -->
 
 <!-- tableau id=p193-t237 pages=193 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6333,7 +6154,6 @@ La cible est calculée sur la base du retour d’expérience du premier programm
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Innovation Programme n° 406 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6376,7 +6196,6 @@ Cette action comportera trois sous-actions :
 - Le soutien à un fonds souverain de la propriété intellectuelle (100 M€ en prises de participations)
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 406 Innovation 195 -->
 
 La mission de ce fonds sera d’acquérir et de sécuriser les brevets essentiels au développement industriel de filières émergentes. Ces acquisitions permettront d’éviter les situations où la perte d’un brevet nuit à la construction d’une capacité industrielle et décourage l’innovation ultérieure. Pour mener cette mission, le fonds mènera des études stratégiques poussées pour identifier les brevets essentiels en vue d’acquérir des actifs de propriété industrielle, notamment dans plusieurs filières émergentes d’intérêt stratégique (numérique, biotechnologies, écotechnologies…). Le fonds souverain de la propriété industrielle sera créé et géré par France Brevets, en complément et indépendamment de son activité de gestion de licences, aujourd’hui centrée sur la valorisation d’un petit nombre de brevets spécialisés à fort potentiel et sur quelques entreprises. Cette nouvelle activité élargira le positionnement de France Brevets et permettra de développer son impact en touchant davantage de PME. L’opérateur de cette sous-action sera la Caisse des dépôts et consignations, qui dotera France Brevets.
 
@@ -6399,7 +6218,6 @@ La mission de ce fonds sera d’acquérir et de sécuriser les brevets essentiel
 Les crédits financent 20 M€ de subventions, 120 M€ d’avances remboursables et 100 M€ de prises de participations. Les crédits correspondant aux participations pourront être versés par le programme sur le compte d’affectation spéciale « Participations financières de l’État ».
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Innovation Programme n° 406 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 03 Projets structurants des pôles de compétitivité
 
@@ -6431,7 +6249,6 @@ L’intervention de l’État permettra de poursuivre la réalisation de projets
 Ces crédits financent 145 M€ de subventions et 155 M€ d’avances remboursables.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 406 Innovation 197 -->
 
 ## OPÉRATEURS
 
@@ -6472,7 +6289,6 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 - le suivi de la mise en œuvre de l’action avec l’opérateur d’une part, et des projets avec les bénéficiaires finaux d’autre part.
 
 <!-- p. 199 -->
-<!-- entete-page: PROGRAMME 407 -->
 
 # Économie numérique
 
@@ -6492,7 +6308,6 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Économie numérique Programme n° 407 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6530,7 +6345,6 @@ Le développement des usages et technologies numériques concourt à relever les
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 407 Économie numérique 201 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6567,7 +6381,6 @@ Lorsque les projets soutenus sont portés par des acteurs privés, l’engagemen
 La part des aides bénéficiant à des PME dépend, dans une large mesure, de la thématique retenue pour chaque appel à projets (AAP). Sur la base des ratios constatés dans le cadre des précédents AAP du PIA, un taux minium de 60 % sur l’ensemble des opérations qui seront engagés paraît à la fois ambitieux et réaliste.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Économie numérique Programme n° 407 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 2 : Créer un environnement stimulant le développement des écosystèmes d’entreprises du secteur numérique et la croissance de champions français du numérique
 
@@ -6603,7 +6416,6 @@ Le nombre de personnes concernées pourra être précisé au regard des contours
 Le nombre de personnes concernées pourra être précisé au regard des contours détaillés de l’initiative « Quartiers numériques » qui seront prochainement présentés.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 407 Économie numérique 203 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6630,7 +6442,6 @@ Le nombre de personnes concernées pourra être précisé au regard des contours
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Économie numérique Programme n° 407 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p204-t237 pages=204 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6647,7 +6458,6 @@ Le nombre de personnes concernées pourra être précisé au regard des contours
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 407 Économie numérique 205 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6667,7 +6477,6 @@ Le nombre de personnes concernées pourra être précisé au regard des contours
 L’État, s’appuyant sur l’action des collectivités, souhaite stimuler la mise en réseau et la concentration d’acteurs et d’entreprises du monde numérique dans les métropoles développant des « Quartiers numériques » de référence. Il souhaite également se doter d’une vitrine à l’international pour renforcer l’attractivité de la France sur le plan économique. Les enjeux de cette action, déclinée en deux axes, sont de créer un environnement d’excellence reconnu à l’international et d’accompagner les start-ups du numérique à fort potentiel pour en faire des champions mondiaux, à même de créer de la valeur et des emplois en France. Axe « attractivité » : La mise en œuvre de l’action passera par l’identification et la distinction sous la forme d’un label, au terme d’un ou plusieurs appels à projets, des aires urbaines développant au moins un écosystème d’acteurs du numérique. Les « Quartiers numériques » ainsi distingués seront portés par des associations ou des collectivités locales et associeront un réseau régional d’acteurs, un bâtiment emblématique, un portefeuille de programmes d’accompagnement, un ensemble conséquent d’entreprises de croissance et, éventuellement, un espace urbain d’expérimentations numériques. Les quartiers numériques et leurs écosystèmes métropolitains respectifs bénéficieront d’une mise en réseau coordonnée au niveau national. Afin d’assurer la visibilité internationale et l’attractivité des « Quartiers numériques » et de leurs écosystèmes, l’enveloppe de subventions pourra notamment être utilisée dans le cadre de démarches structurantes au soutien de l’attractivité de ces quartiers, afin d’attirer les talents, entrepreneurs et investisseurs étrangers. Elle permettra également, le cas échéant, de soutenir la création de « fabLabs ». Axe « accélération » : L’action investira dans un ensemble de programmes déployant des actions spécifiques de soutien à la croissance des entreprises numériques (talents, mentorat, technologies, marché). Ces initiatives seront portées majoritairement par l’initiative privée (entrepreneurs, associations, pôles de compétitivité, grandes entreprises françaises ou étrangères, écoles et instituts de formation, réseaux d’incubateurs, business angels ou investisseurs, etc.) ou, de façon subsidiaire, par les collectivités territoriales ou leurs agences. La Banque publique d’investissement sera également mobilisée pour l’accompagnement de parcours de croissance des entreprises numériques. Des programmes de formation, d’accès aux technologies de pointe, d’aide à la commercialisation ou à l’internationalisation pourront également accélérer le développement des entreprises en mobilisant les écosystèmes locaux. L’action comprend également un volet international consistant à investir, en fonds propres et de façon minoritaire, dans la mise en place de quelques « maisons de l’international » dans un nombre limité de lieux mondiaux de l’innovation, dans le but d’accompagner et d’accélérer les opérations des PME numériques françaises en phase de développement sur les marchés concernés. L’opérateur de cette action sera la Caisse des dépôts et consignations.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Économie numérique Programme n° 407 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p206-t149 pages=206 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6703,7 +6512,6 @@ Cette enveloppe de 15 M€ pourra être utilisée pour permettre le développeme
 L’action « Usages et technologies numériques » mobilisera globalement 400 M€, dont 350 M€ inscrits sur le présent programme et 50 M€ apportés sous formes de prêts ouverts sur le programme « Prêts aux petites et moyennes entreprises » du compte de concours financiers « Prêts et avances à des particuliers ou à des organismes privés », autour de deux axes :
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 407 Économie numérique 207 -->
 
 ### Développement des usages du numérique
 
@@ -6730,7 +6538,6 @@ Les technologies du numérique (logiciel embarqué et objets connectés, cloud c
 - la mutualisation d’infrastructures ou de briques technologiques en soutien aux écosystèmes de l’innovation.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Économie numérique Programme n° 407 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les appels à projets qui seront lancés permettront de financer des partenariats public-privé de R&D autour des technologies numériques, ainsi que des actions de diffusion de ces technologies auprès des secteurs utilisateurs. L’effet de levier de l'investissement public sur l’investissement privé recherché sera supérieur à un. Par ailleurs, le Fonds pour la société numérique pourra prendre des participations dans des entreprises, notamment des start-ups et des PME, porteuses de technologies numériques particulièrement innovantes et présentant un fort potentiel de croissance. Des dotations en capital pourront également bénéficier à des sociétés de projets regroupant différentes parties prenantes ou à des organismes autour d’un projet précis. De façon subsidiaire, des fonds d’investissements pourront être abondés ou créés autour des problématiques numériques. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6749,7 +6556,6 @@ Les appels à projets qui seront lancés permettront de financer des partenariat
 Les 350 M€ alloués au total aux deux volets (usages et technologies) se répartissent entre 100 M€ de subventions, 75 M€ d’avances remboursables et 175 M€ de prises de participation avisées. Les crédits destinés aux prises de participations pourront être versés par le programme sur le compte d’affectation spéciale « participations financières de l’État ». 50 M€ de crédits seront, par ailleurs, ouverts sur le programme « Prêts aux PME » du compte de concours financiers « Prêts et avances à des particuliers ou à des organismes privés », afin de pouvoir accorder des prêts aux projets relevant de cette action. Les enjeux de la transition énergétique et écologique seront pris en compte dans les appels d’offres.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 407 Économie numérique 209 -->
 
 ## OPÉRATEURS
 
@@ -6780,7 +6586,6 @@ Les 350 M€ alloués au total aux deux volets (usages et technologies) se répa
 La gestion de l’action sera confiée à la Caisse des dépôts et consignations  via un contrat qui sera signé avec  l’État. Cette convention pourra prévoir, en fonction des compétences à mobiliser pour la mise en place de l’action, d’associer Bpi-Groupe à la réalisation de l’action. Cette convention précisera notamment les modalités de sélection et de suivi des projets, ainsi que les dispositions financières et comptables, et notamment l’organisation des retours financiers pour l’État (dividendes, redevances, intérêts…).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Économie numérique Programme n° 407 OPÉRATEURS PLF 2014 -->
 
 En particulier, les fonds confiés à la Caisse des dépôts et consignations pour la mise en place de la présente action seront gérés en respectant les principes suivants :
 

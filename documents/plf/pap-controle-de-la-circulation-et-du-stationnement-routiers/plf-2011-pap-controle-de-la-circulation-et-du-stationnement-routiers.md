@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -101,7 +100,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Contrôle de la circulation et du stationnement routiers Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -130,7 +128,6 @@ La contribution au financement par les collectivités territoriales d’opérati
 Enfin, tel que prévu dans les dispositions du présent projet de loi de finances, une partie du produit des amendes est reversé au budget général, en cohérence avec l’article 21 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances. Cette disposition s’inscrit bien dans la poursuite des modalités de répartition actuelles des amendes, l’État bénéficiant d’une fraction de ce produit avant la mise en place du présent compte.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2011 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -158,7 +155,6 @@ Enfin, tel que prévu dans les dispositions du présent projet de loi de finance
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Contrôle de la circulation et du stationnement routiers 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -188,7 +184,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 089 M€, co
 - le produit de l’ensemble des amendes forfaitaires majorées de la police de la circulation et du stationnement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -214,7 +209,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 089 M€, co
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -241,7 +235,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 089 M€, co
 # PROGRAMME 751
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 Programme n° 751 Radars 13 -->
 
 ### PROGRAMME 751
 
@@ -258,7 +251,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 089 M€, co
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -289,7 +281,6 @@ En 2011, cet effort de diversification des infractions relevées par des disposi
 Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générations, dits « Radars discriminants », vont progressivement être mis en service. Ces dispositifs permettent de contrôler plusieurs voies de circulation mais aussi de différencier les catégories de véhicules, et notamment les poids lourds.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 751 Radars 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -304,7 +295,6 @@ Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générati
 ### INDICATEUR 1.4 Disponibilité des radars
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -333,7 +323,6 @@ Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générati
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 17 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -360,7 +349,6 @@ Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générati
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -376,7 +364,6 @@ Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générati
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 19 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -400,7 +387,6 @@ Action n°02 (40,51%)
 Action n°03 (2,69%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -435,7 +421,6 @@ ACTION n° 02 : Centre National de Traitement
 ACTION n° 03 : Soutien au programme
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 21 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -464,7 +449,6 @@ L'action « Centre national de traitement » a pour finalité de retracer l'ense
 L'action « Soutien au programme » a pour finalité de retracer l'ensemble des dépenses d'études, de communication et de fonctionnement courant relatif au programme de contrôle automatisé.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -501,7 +485,6 @@ Si tous les automobilistes respectaient les limitations de vitesse, la vitesse m
 Source des données : ONISR.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 23 -->
 
 Remarque : Le graphique, ci-dessous, présente l’évolution de la vitesse moyenne des véhicules légers (tous réseaux confondus). On constate qu’à partir de 2002, année de la mise en œuvre du contrôle automatisé des infractions au code de la route, la courbe baisse ; ce qui démontre bien l’impact des dispositifs de contrôle sur la vitesse. 77 Km/h correspond à la vitesse moyenne si toutes les limites de vitesse étaient respectées.
 
@@ -532,7 +515,6 @@ véhicules de tourisme
 70
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### INDICATEUR 1.2 : Évolution des excès de vitesse de plus de 30 km/h et de plus de 40 km/h
 
@@ -572,7 +554,6 @@ Source des données : ONISR
 0%
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 25 -->
 
 ### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des radars
 
@@ -617,7 +598,6 @@ Pour autant, les perspectives pour les années à venir ne permettent pas d’en
 Source des données : DPICA.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -633,7 +613,6 @@ Source des données : DPICA.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 27 -->
 
 <!-- tableau id=p027-t173 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -665,12 +644,10 @@ Source des données : DPICA.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Case 1 : le montant des AE indiqué de l’échéancier prend en compte les AE ouvertes en LFI 2010 mais également les AE reportées de 2009 vers 2010. En effet, un désengagement d’AE d’années antérieures à 2009 a été opéré lors de cet exercice pour près de 7 M€. Ce désengagement correspond dans sa quasi-totalité à des engagements devenus sans objet. Ces crédits n’ont pas fait l’objet de réengagement en 2009 mais ont fait l’objet d’un report sur la gestion 2010. Case 6 : le montant des CP demandés en 2011 permet de couvrir intégralement les engagements nouveaux prévus en PLF 2011. Par ailleurs, le solde des engagements non couverts par des CP au 31/12/2011 est nul. En effet, dans la cadre du CAS « Contrôle de la circulation et du stationnement routiers », l’intégralité des CP est ouverte à la même date que les AE.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Case 8 : l’intégralité du solde des engagements non soldés au 31/12 de l’année N sont couverts par les reports de CP de l’année N vers l’année N+1. Par conséquent, le solde des engagements non couverts par des CP au 31/12/2011 est nul.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -716,7 +693,6 @@ Une enveloppe de 10,20 M€, dont 0,54 M€ concerne les dispositifs installés 
 Une enveloppe de 8,43 M€, dont 0,45 M€ concerne les dispositifs installés en 2011, est consacrée au traitement du vandalisme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### Dispositifs de contrôle aux passages à niveaux : 0,28 M€ en AE=CP
 
@@ -761,7 +737,6 @@ Une enveloppe de 1,02 M€ est prévue en fonctionnement pour l’installation d
 La mise en place des dispositifs de contrôle des vitesses nécessite un pilotage des différents industriels. Ce pilotage comprend aussi bien la partie déploiement que la partie maintenance. Pour cette dernière, elle consiste également en l’installation de personnels des entreprises au sein du Centre National de Traitement de Rennes afin de mettre en place une télémaintenance des dispositifs de contrôle.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 #### Dispositifs de contrôle du respect des feux rouges : 5,04 M€ en AE=CP
 
@@ -802,7 +777,6 @@ Le coût, en investissement, d'installation de ces dispositifs s'élève à  2,1
 Le coût d’investissement relatif à l’installation de ces dispositifs s'élève à 3,07 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -847,7 +821,6 @@ Ces dépenses sont étroitement liées au programme de déploiement des disposit
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 ### 1. Maintien en condition opérationnelle des dispositifs de contrôle : 59,82 M€ en AE=CP
 
@@ -888,7 +861,6 @@ Sur les 59,82 M€ nécessaires au maintien en condition opérationnelle des dis
 Le coût d'installation d'un radar fixe comprend l'équipement de contrôle (radar, cabine, etc.) ainsi que les coûts relatifs au génie civil (y compris raccordement aux différents réseaux). Si le coût de l'équipement est globalement stable (sauf en cas de blindage de la cabine) celui relatif aux travaux de génie civil varie sensiblement en fonction du site retenu.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le coût d'installation d'un dispositif de contrôle du respect des feux rouges comprend l'équipement de contrôle (dispositif, cabine) ainsi que les coûts relatifs au génie civil (y compris raccordement aux différents réseaux).
 
@@ -905,7 +877,6 @@ La mise en place des dispositifs de contrôle des vitesses nécessite un pilotag
 La mise en place des dispositifs de contrôle du respect des feux rouges nécessite un pilotage des différents industriels. Ce pilotage comprend aussi bien la partie déploiement que la partie maintenance. Pour cette dernière, elle consiste également en l’installation de personnels des entreprises au sein du Centre National de Traitement de Rennes afin de mettre en place une télémaintenance des dispositifs de contrôle.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 <!-- tableau id=p035-t182 pages=35 -->
 - **Titre** : ACTION n° 02 : Centre National de Traitement
@@ -957,7 +928,6 @@ Les dépenses relatives à l'exploitation de WinA se décomposent de la manière
 - 0,54 M€ sont uniquement consacrés à l'aide fournie aux utilisateurs à la suite des adaptations apportées à WinA (élaboration d’une de notice d'utilisation et mise en place d’une assistance téléphonique) ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - 0,44 M€ sont prévus pour l'hébergement et l'exploitation de l'application.
 
@@ -1014,7 +984,6 @@ Dans le cadre du suivi du marché relatif à l'exploitation et au développement
 Une enveloppe de 0,11 M€ est prévue pour financer les études d’impact liées aux évolutions des applications dédiées à la chaîne du contrôle automatisé.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 #### Développement des applications dédiées au CNT : 1,32 M€
 
@@ -1063,7 +1032,6 @@ En 2011, le nombre d'AFM émises devrait être de l'ordre de 1,58 millions, soit
 - affranchissement : 5,53 M€ (1,58 millions d'envois à 3,50 €).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 En 2011, près de 4,76 millions de courriers devraient être reçus par le CNT. La majorité de ces courriers est relative à la déclaration, à la suite de l’envoi d’un premier avis de contravention, d’un conducteur différent de celui indiqué sur le certificat d'immatriculation. Les dépenses relatives à ce traitement s'élèvent à 12,44 M€ et se décomposent de la manière suivante :
 
@@ -1104,7 +1072,6 @@ Les dépenses relatives à cette exploitation se décomposent de la manière sui
 - hébergement et exploitation : 25,35 M€ ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 39 -->
 
 - maintenance : 2,71 M€ ;
 
@@ -1143,7 +1110,6 @@ Ces dépenses se décomposent de la manière suivante :
 - traitement des courriers (numérisation) : 12,44 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p040-t182 pages=40 -->
 - **Titre** : ACTION n° 03 : Soutien au programme
@@ -1183,7 +1149,6 @@ Une enveloppe de 0,35 M€ est destinée à couvrir les dépenses des services a
 # PROGRAMME 752
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 Fichier national du permis de conduire Programme n° 752 43 -->
 
 ### PROGRAMME 752
 
@@ -1200,7 +1165,6 @@ Une enveloppe de 0,35 M€ est destinée à couvrir les dépenses des services a
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1217,7 +1181,6 @@ La première section du CAS comprend un programme intitulé « fichier national 
 ### INDICATEUR 1.1 Evolution du nombre de lettres de restitution de points
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1242,7 +1205,6 @@ La première section du CAS comprend un programme intitulé « fichier national 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1265,7 +1227,6 @@ La première section du CAS comprend un programme intitulé « fichier national 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1278,7 +1239,6 @@ La première section du CAS comprend un programme intitulé « fichier national 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1292,7 +1252,6 @@ La première section du CAS comprend un programme intitulé « fichier national 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 752 Fichier national du permis de conduire 49 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1311,7 +1270,6 @@ Le responsable du programme dispose, pour l’exercice de sa mission, des servic
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1328,7 +1286,6 @@ Dans l’attente de sa refonte, cette application, élaborée en 1989 et déploy
 L’action « Fichier national du permis de conduire » doit permettre d’assurer l’information des titulaires de permis de conduire quant à leur solde de points et de procéder aux adaptations et évolutions de l’application « Système national des permis de conduire ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1363,7 +1320,6 @@ L’indicateur correspond donc au nombre de lettres de cette nature (référenc�
 Le chiffre mentionné pour 2009 correspond donc à cette comptabilisation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1377,7 +1333,6 @@ Le chiffre mentionné pour 2009 correspond donc à cette comptabilisation.
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 53 -->
 
 <!-- tableau id=p053-t173 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1411,7 +1366,6 @@ Le chiffre mentionné pour 2009 correspond donc à cette comptabilisation.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1445,7 +1399,6 @@ La demande de crédits en 2011 relative à ce programme ne porte que sur les cr�
 # PROGRAMME 753
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 57 -->
 
 ### PROGRAMME 753
 
@@ -1464,7 +1417,6 @@ CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1501,7 +1453,6 @@ Dans la continuité du système de traitement des radars automatisés, le budget
 ### INDICATEUR 1.1 Part des procès-verbaux électroniques dans les contraventions de police de la circulation
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 753 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1526,7 +1477,6 @@ Dans la continuité du système de traitement des radars automatisés, le budget
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p060-t237 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1539,7 +1489,6 @@ Dans la continuité du système de traitement des radars automatisés, le budget
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 753 61 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1553,7 +1502,6 @@ Dans la continuité du système de traitement des radars automatisés, le budget
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1588,7 +1536,6 @@ Il a vocation à s’appuyer sur un établissement public administratif de l’�
 ACTION n° 01 : Déploiement du procès-verbal électronique
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 753 63 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1625,7 +1572,6 @@ Au terme de cette expérimentation, la généralisation du PVé à l’ensemble 
 Le programme 753 finance l’équipement des services de police et de gendarmerie nationales relevant de l’État, ainsi que les dépenses de fonctionnement afférentes. Le programme porte également les dépenses d’éditique et d’affranchissement concernant les infractions relevées par PVé par l’ensemble des forces de sécurité, qu’elles relèvent de l’État ou des collectivités territoriales.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1660,7 +1606,6 @@ Le dénominateur correspond à l’ensemble des avis de contraventions de la pol
 Source des données : Direction générale des collectivités territoriales (DGCL) et Direction de projet interministérielle de contrôle automatisé (DPICA).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers JUSTIFICATION AU PREMIER EURO Programme n° 753 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1674,7 +1619,6 @@ Source des données : Direction générale des collectivités territoriales (DGC
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p066-t173 pages=66 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1702,7 +1646,6 @@ Source des données : Direction générale des collectivités territoriales (DGC
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers JUSTIFICATION AU PREMIER EURO Programme n° 753 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1742,7 +1685,6 @@ Ces dépenses sont estimées à 1,50 M€ en 2011.
 C. Le renouvellement du matériel est estimé à 1,10 M€ en 2011.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 \2.  Les dépenses de fonctionnement relatives au PVé, sont prévues en 2011 à 10,51 M€ ; elles comprennent :
 
@@ -1769,7 +1711,6 @@ Enfin, il est projeté la création d’un établissement public administratif c
 # PROGRAMME 754
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 71 -->
 
 ### PROGRAMME 754
 
@@ -1787,7 +1728,6 @@ CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLI
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1810,7 +1750,6 @@ La liste des opérations susceptibles d’êtres financées par le produit des a
 La mise en place d’une politique efficiente en matière de sécurité routière est ainsi obtenue grâce aux projets innovants liés aux infrastructures routières et aux modes de transport financés par un grand nombre de collectivités territoriales.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la circulation routières Programme n° 754 73 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1835,7 +1774,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p074-t237 pages=74 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1848,7 +1786,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DU PROGRAMME ET DES ACTIONS la circulation routières Programme n° 754 75 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1862,7 +1799,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1881,7 +1817,6 @@ Le programme 754 comprend une seule action dont l’intitulé est identique à c
 ACTION n° 01 : Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DU PROGRAMME ET DES ACTIONS la circulation routières Programme n° 754 77 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1898,7 +1833,6 @@ Les attributions revenant aux communes et groupements de communes de plus de 10 
 Par ailleurs, une fraction d’un montant de 130 M€ du produit des amendes « radars » est attribuée à hauteur de 100 M€ aux communes et aux groupements précités et, pour 30 M€, aux départements, à la collectivité territoriale de Corse, et aux régions d’outre-mer selon la longueur de leur voirie départementale au 1er janvier de l’année au titre de laquelle la répartition est effectuée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1912,7 +1846,6 @@ Par ailleurs, une fraction d’un montant de 130 M€ du produit des amendes « 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 79 -->
 
 <!-- tableau id=p079-t173 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1936,7 +1869,6 @@ Par ailleurs, une fraction d’un montant de 130 M€ du produit des amendes « 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1970,7 +1902,6 @@ En 2011, ces dépenses, d’un montant de 627,09 M€, se décomposent comme sui
 # PROGRAMME 755
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2011 Désendettement de l’État Programme n° 755 83 -->
 
 ### PROGRAMME 755
 
@@ -1986,7 +1917,6 @@ En 2011, ces dépenses, d’un montant de 627,09 M€, se décomposent comme sui
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Désendettement de l’État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2011,7 +1941,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 1 À l’exception des fractions affectées au FIPD et à l’AFITF.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 755 Désendettement de l’État 85 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2036,7 +1965,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Désendettement de l’État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p086-t237 pages=86 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2049,7 +1977,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 755 Désendettement de l’État 87 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2063,7 +1990,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Désendettement de l’État Programme n° 755 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2074,7 +2000,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 ACTION n° 01 : Désendettement de l’État
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 755 Désendettement de l’État 89 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2083,7 +2008,6 @@ ACTION n° 01 : Désendettement de l’État
 La présentation du programme vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Désendettement de l’État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2097,7 +2021,6 @@ La présentation du programme vaut pour l’unique action qui lui est attachée.
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 755 Désendettement de l’État 91 -->
 
 <!-- tableau id=p091-t173 pages=91 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2121,7 +2044,6 @@ La présentation du programme vaut pour l’unique action qui lui est attachée.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Désendettement de l’État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 

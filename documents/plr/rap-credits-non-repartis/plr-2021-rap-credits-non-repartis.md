@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -80,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Crédits non répartis
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Récapitulation des crédits
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Crédits non répartis Mission 9 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -150,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # PROGRAMME 551 : Provision relative aux rémunérations publiques
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -167,7 +163,6 @@ Les crédits budgétés sur ce programme sont en forte augmentation, de 16 M€
 La consommation des crédits s'est établie à 83,5 M€ .
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 ## Présentation des crédits
 
@@ -202,7 +197,6 @@ La consommation des crédits s'est établie à 83,5 M€ .
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 #### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -243,7 +237,6 @@ Total des CP prévus en LFI 16 000 000 16 000 000 16 000 000
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Provision relative aux rémunérations publiques Programme n° 551 15 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -274,7 +267,6 @@ Total des CP prévus en LFI 16 000 000 16 000 000 16 000 000
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -323,7 +315,6 @@ Par arrêté de répartition de crédits en date du 3 novembre 2021, 83 544 893 
 - forfait mobilité durable (7,6 M€)
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Provision relative aux rémunérations publiques Justification au premier euro Programme n° 551 17 -->
 
 Par ailleurs, cet arrêté de répartition permet le financement de la modification des modalités de calcul du capital décès intervenue trop tardivement pour être prise en compte lors de l'élaboration du PLF 2021 ( décret 2021-176 du 17 février 2021) à hauteur de 13,9 M€.
 
@@ -336,7 +327,6 @@ Enfin, cet arrêté inclut également un financement de 3,5 M€ (2,2 M€ hor
 # PROGRAMME 552 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -345,7 +335,6 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 En 2021, aucune opération de répartition de crédits ne sera intervenue sur le programme, malgré l'ouverture en cours de gestion (loi n° 2021-953 du du 19 juillet 2021 de finances rectificative pour 2021) d'un montant provisionnel de 1,5 Md€ de crédits sur le programme, qui se sera finalement révélée sans emploi, ce qui a justifié l'annulation de ces crédits par la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## Présentation des crédits
 
@@ -378,7 +367,6 @@ En 2021, aucune opération de répartition de crédits ne sera intervenue sur le
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 #### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -418,7 +406,6 @@ Total des CP prévus en LFI 124 000 000 124 000 000 124 000 000
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Dépenses accidentelles et imprévisibles Programme n° 552 23 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -441,7 +428,6 @@ Total des CP prévus en LFI 124 000 000 124 000 000 124 000 000
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Dépenses accidentelles et imprévisibles Programme n° 552 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 

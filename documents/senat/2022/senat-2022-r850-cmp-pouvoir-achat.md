@@ -72,7 +72,6 @@ Voir les numéros :
 Assemblée nationale : 1re lecture : 19, 144 et T.A. 3. 176. Commission mixte paritaire : 177. Sénat : 1re lecture : 817, 822, 825, 826, 827, 828 et T.A. 142 (2021-2022). Commission mixte paritaire : 850 et 851 (2021-2022).
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 SOMMAIRE
 
@@ -87,7 +86,6 @@ ___
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # TRAVAUX DE LA COMMISSION MIXTE PARITAIRE
 
@@ -116,7 +114,6 @@ L’Assemblée nationale a été saisie d’un texte de vingt articles, auxquels
 Nous sommes réunis vingt-cinq jours seulement après la présentation du texte en Conseil des ministres. Ce projet de loi a été débattu très rapidement, ce dont on ne saurait s’étonner dès lors qu’il prévoit des mesures d’urgence, attendues avec beaucoup d’impatience par les Français. En outre, compte tenu de la situation internationale, les dispositions relatives à notre souveraineté énergétique doivent être prises sans attendre.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 Fort heureusement, les débats ont été efficaces et constructifs dans nos deux assemblées. La perspective d’un accord au sein de cette CMP me semble très réaliste, ce dont je me réjouis.
 
@@ -135,7 +132,6 @@ S’agissant des dispositions examinées au fond par la commission des affaires 
 En ce qui concerne l’article 1er, relatif à la prime de partage de la valeur (PPV), le Sénat a adopté plusieurs amendements qui modifient de façon assez substantielle le régime de la prime. Il s’agissait de préciser des détails, parfois importants, comme le nombre maximal de versements de la PPV au cours d’une année, l’application du dispositif aux entreprises de travail temporaire et la date d’entrée en vigueur, que nous avons choisi d’avancer au 1er juillet afin d’inclure les entreprises ayant déjà procédé au versement d’une prime, mais aussi, plus fondamentalement, de mettre fin au dispositif au 31 décembre 2023, compte tenu du risque de substitution de la PPV à d’autres éléments de rémunération.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 Dans le texte du Sénat, seules les entreprises de moins de cinquante salariés, qui ne versent presque pas d’intéressement, auraient pu utiliser la PPV dans le cadre du régime fiscal et social de l’intéressement. En conséquence, nous avons renommé la PPV « prime de pouvoir d’achat ».
 
@@ -152,7 +148,6 @@ Par ailleurs, le texte que nous vous soumettons conserve l’article 4 bis, intr
 Le Sénat a approuvé, à l’article 5, la revalorisation anticipée de 4 %, au 1er juillet, de nombreuses prestations, allocations et aides sociales. Toutefois, nous avons veillé à préciser le mécanisme d’imputation de ce taux sur le coefficient de droit commun applicable lors des prochaines revalorisations annuelles, au 1er janvier ou au 1er avril, ainsi que les modalités de la revalorisation des bourses de l’enseignement secondaire. Ces précisions figurent dans le texte que nous vous proposons d’adopter.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 S’agissant de l’article 2, qui prévoit un renforcement de la réduction des cotisations maladie et maternité des travailleurs indépendants, nous vous soumettons une rédaction commune reprenant les clarifications apportées par le Sénat dans un souci de sécurité juridique. Il s’agit notamment d’inscrire dans la loi la possibilité, pour les jeunes agriculteurs, d’exercer un droit d’option entre cette réduction et l’exonération partielle de cotisations sociales dont ils bénéficient pendant leurs cinq premières années d’activité, afin qu’un agriculteur en cours d’installation ne cotise jamais davantage qu’un agriculteur installé de longue date.
 
@@ -167,7 +162,6 @@ Je me réjouis que l’article 3 ter, qui tend à assouplir temporairement les r
 L’article 5 ter, inséré par l’Assemblée nationale en vue de régulariser la lettre interministérielle du 25 mars 2022, permettra aux retraités exerçant un mandat local et ouvrant, à ce titre, des droits à pension auprès de l’Ircantec, de bénéficier des minima de pension sans devoir renoncer à leur engagement public pour liquider l’ensemble de leurs pensions. Le Sénat a souhaité en profiter pour donner une base légale à une autre lettre interministérielle, datée du 8 juillet 1996, aux termes de laquelle ces mêmes retraités exerçant un mandat local cotisent auprès de l’Ircantec et ouvrent des droits à pension en contrepartie. Nous vous proposons de retenir la rédaction adoptée par le Sénat afin de sécuriser, sur le plan juridique, le cumul emploi-retraite des élus locaux.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Enfin, pour assurer la reprise temporaire d’activité de centrales à charbon face aux risques d’approvisionnement en électricité, le Sénat a adopté l’article 15, qui permettra à l’exploitant concerné de recruter des salariés et d’anciens salariés à titre temporaire, selon des règles dérogatoires adaptées et sécurisées. Nous proposerons de retenir la formulation du Sénat, qui n’a apporté à cet article que de simples modifications rédactionnelles.
 
@@ -180,7 +174,6 @@ Plus encore, notre commission a souhaité combler certains angles morts du texte
 Concernant le volet « Énergie », je me réjouis que nous ayons obtenu le gel du plafond de l’accès régulé à l’électricité nucléaire historique (Arenh) à 120 térawattheures par an et le relèvement de son prix à 49,50 euros par mégawattheure, dans le respect naturellement du cadre européen. Je suis aussi très satisfait du succès rencontré par d’autres apports sénatoriaux : les projets de biogaz bénéficieront de simplifications très substantielles ; les consommateurs d’électricité et de gaz seront mieux informés des hausses de prix ; les coupures d’électricité seront interdites en l’absence de réduction de puissance ; enfin, les conséquences du « bouclier tarifaire » sur les collectivités seront précisément évaluées.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 S’agissant des autres domaines, je me félicite que les apports sénatoriaux aient été maintenus. Sur le volet « Consommation », le plafonnement des frais de résiliation des offres groupées, la nouvelle possibilité de résiliation des services de télévision et de vidéo à la demande, le renforcement des dispositions relatives à la résiliation des contrats d’assurance emprunteur ou encore la pénalisation des banques, à mesure des retards de remboursement, sont autant d’avancées qui doivent être saluées.
 
@@ -197,7 +190,6 @@ Au titre de mes fonctions de rapporteure pour l’Assemblée nationale sur les a
 S’agissant de l’article 1er, nous avons travaillé, à l’Assemblée nationale comme au Sénat, au renforcement du dispositif de prime de partage de la valeur en l’encadrant par des règles claires. Nous garantissons en parallèle que le dispositif reste le plus simple possible afin qu’il soit largement utilisé, au profit du pouvoir d’achat des salariés. Un rapport devra notamment être présenté au Parlement par le Gouvernement, au plus tard le 31 décembre 2024, sur l’efficacité de la prime. En outre, les entreprises qui ont versé une prime dès le mois de juillet ne seront pas pénalisées.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 L’article 1er bis est issu d’une initiative de son rapporteur au Sénat, en commission des affaires sociales. Mme Puissat vous la présentera. Il s’agissait de l’un de nos points de divergence les plus importants puisque cette disposition me paraissait plutôt porter sur la question de la compétitivité des entreprises. Nous sommes convenues d’adopter un dispositif plus encadré, ce qui me semble de bon aloi.
 
@@ -210,7 +202,6 @@ L’article 3 bis, introduit dans le projet de loi par la commission des affaire
 L’article 4, que nous vous proposons de rétablir, vise à donner au ministre du travail un levier d’action supplémentaire en faveur de l’augmentation des salaires les moins élevés. Il permettra, dans un contexte de revalorisations fréquentes du SMIC, de contraindre les branches à assurer un rehaussement régulier de leurs minima, à défaut de quoi leur restructuration pourra être envisagée. Enrichi à l’Assemblée nationale par l’adoption en commission, à l’unanimité, d’un amendement proposé par MM. Viry et Colombani, cet article vise également à réduire de moitié le délai de trois mois dans lequel les branches doivent ouvrir des négociations lorsque leurs minima se retrouvent inférieurs au niveau du SMIC. Ce dispositif envoie un message clair à l’attention des partenaires sociaux, qui doivent intensifier le dialogue social dans le contexte de la hausse des prix.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 L’article 4 bis, introduit par la commission des affaires sociales du Sénat à l’initiative de sa rapporteure, complète utilement l’article 4 puisqu’il permet d’accélérer le processus d’extension d’avenants sur les salaires à l’ensemble des entreprises d’une branche en période de forte inflation. Cet article vise, lorsque le SMIC augmente plusieurs fois au cours d’une année, à limiter à une durée maximale de deux mois la procédure accélérée d’extension d’un avenant sur les salaires. Compte tenu des discussions que nous avons eues avec Mme Puissat, nous proposerons à la CMP d’écarter la réduction, retenue par le Sénat, des délais d’opposition des organisations syndicales et patronales à l’entrée en vigueur et à l’extension de l’avenant, jugée trop restrictive.
 
@@ -225,7 +216,6 @@ L’article 20, qui étend le mécanisme d’indexation dit gazole aux énergies
 L’article 20 bis, issu des travaux du Sénat en commission, instaure un prêt à taux zéro pour l’achat de véhicules lourds peu polluants affectés au transport routier de marchandises. L’introduction de ce dispositif a semblé prématurée, une feuille de route sur la décarbonation du transport routier de marchandises, prévue par la loi « climat et résilience », étant en cours d’élaboration. C’est pourquoi je vous proposerai plutôt de demander au Gouvernement d’évaluer l’opportunité du dispositif de prêt à taux zéro avec l’ensemble des parties prenantes du secteur dans le cadre de l’élaboration de la feuille de route, attendue pour janvier 2023.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 L’article 21, issu d’un amendement adopté par l’Assemblée nationale en séance publique, dans des délais contraints, visait à légaliser le recours à l’huile alimentaire usagée (HAU) comme carburant. Il a fait l’objet d’une réécriture au Sénat pour demander un rapport au Gouvernement sur les conséquences d’une telle utilisation. Si l’idée me semble toujours aussi prometteuse, je souscris à la demande d’une évaluation préalable compte tenu des incertitudes quant aux risques sanitaires, techniques et environnementaux du recours à l’HAU, qu’il nous faut lever avant d’envisager toute légalisation à grande échelle. Nous avions d’ailleurs déposé des sous-amendements dans ce but.
 
@@ -242,7 +232,6 @@ Nous pouvons également nous réjouir du compromis trouvé à propos du titre II
 Nous pouvons aussi porter au crédit des rapporteurs en première lecture les droits nouveaux reconnus aux consommateurs pour l’exécution de contrats de services importants au quotidien : les abonnements de téléphonie et d’internet, la fourniture de services de télévision et de médias audiovisuels à la demande ou encore les prestations des établissements bancaires et des services de paiement.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Abstraction faite des quatre propositions de rédaction que je vous soumettrai, il vous est proposé de reprendre, pour l’essentiel, la rédaction des articles avalisée par le Sénat en séance publique. Cette position reflète le sens aigu du compromis qui a animé les rapporteurs. Je gage que nous saurons faire preuve du même esprit constructif.
 
@@ -265,7 +254,6 @@ Enfin, l’article 14 bis permet au ministre chargé de l’énergie d’interdi
 De même, nous avons conservé une large partie des améliorations apportées par le Sénat dans les deux chapitres suivants, notamment aux articles 15, 17 et 18 ter. Dans ce dernier article, le Sénat a lié, à bon escient, l’application du nouveau tarif minimum pour les livraisons d’électricité dans le cadre de l’Arenh à la vérification de la conformité du tarif proposé aux règles de droit européen. Il ne faudrait pas, en effet, que cela amène EDF, ou l’État, à rembourser un trop-perçu de près de 2 milliards d’euros par an.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Nous vous proposerons de rendre certains dispositifs encore plus efficaces.
 
@@ -284,7 +272,6 @@ En effet, nous savons que l’élargissement de l’accès des collectivités te
 Proposition de rédaction n° 1 de Mme Charlotte Parmentier-Lecocq, rapporteure pour l’Assemblée nationale, et de Mme Frédérique Puissat, rapporteur pour le Sénat.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 Mme Charlotte Parmentier-Lecocq, députée, rapporteure pour l’Assemblée nationale. Il s’agit de permettre aux entreprises qui auraient déjà versé une prime durant le mois de juillet, par anticipation, de bénéficier du régime prévu par le projet de loi, afin de ne pas les pénaliser.
 
@@ -313,7 +300,6 @@ Proposition de rédaction n° 4 de Mme Charlotte Parmentier-Lecocq, rapporteure 
 Mme Frédérique Puissat, sénateur, rapporteur pour le Sénat. Cette proposition de rédaction vise à reprendre le dispositif de réduction de cotisations sociales patronales introduit par le Sénat, tout en le recentrant sur les entreprises dont l’effectif est compris entre 20 et 249 salariés.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 M. Nicolas Turquois, député. En tant qu’employeur, je tiens à dire que les heures supplémentaires sont déjà très avantageuses pour les employeurs. Lorsqu’il y a un surcroît de travail, on a déjà tendance à faire faire des heures supplémentaires à des salariés qui connaissent parfaitement l’entreprise et en qui on a confiance plutôt que d’embaucher des gens qui, dans le contexte actuel, sont souvent éloignés de l’emploi.
 
@@ -334,7 +320,6 @@ M. Pierre Dharréville, député. Je renouvelle notre opposition très ferme à 
 Mme Sandrine Rousseau, députée. En privilégiant le recours aux heures supplémentaires, vous réduisez la capacité des entreprises à recruter de nouveaux salariés. Si c’est vraiment la valeur travail qui vous inspire, alors faisons en sorte qu’il y ait moins de chômeurs, au lieu d’augmenter le temps de travail de ceux qui ont déjà un emploi.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Par ailleurs, ce dispositif était destiné aux entreprises de moins de 20 salariés, pour lesquelles un nouvel employé peut coûter très cher. C’est moins vrai pour les entreprises comptant entre 20 et 249 salariés : nous nous opposerons donc à la mesure qui nous est proposée.
 
@@ -357,7 +342,6 @@ La proposition de rédaction n° 5 est adoptée.
 L’article 2 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 # Article 3
 
@@ -392,7 +376,6 @@ L’article 4 est adopté dans la rédaction issue de l’Assemblée nationale.
 Proposition de rédaction n° 8 de Mme Charlotte Parmentier-Lecocq, rapporteure pour l’Assemblée nationale, et de Mme Frédérique Puissat, rapporteur pour le Sénat.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Mme Frédérique Puissat, sénateur, rapporteur pour le Sénat. Cet article vise à accélérer l’extension des avenants salariaux lorsque plusieurs hausses du SMIC interviennent dans l’année. Il est proposé de maintenir la limitation de la durée totale de cette procédure à un délai fixé par voie réglementaire et qui ne pourra excéder deux mois. En revanche, nous proposons de ne pas réduire les délais dans lesquels les organisations syndicales et les organisations d’employeurs peuvent formuler leur opposition à l’entrée en application ou à l’extension d’un accord.
 
@@ -423,7 +406,6 @@ L’article 6 est adopté dans la rédaction issue du Sénat, moyennant des amé
 L’article 6 bis est adopté dans la rédaction issue du Sénat, moyennant des améliorations rédactionnelles.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 # Article 6 ter
 
@@ -454,7 +436,6 @@ La proposition de rédaction n° 10 est adoptée.
 L’article 8 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 # Article 8 bis
 
@@ -495,7 +476,6 @@ Proposition de rédaction n° 13 de Mme Maud Bregeon, rapporteure pour l’Assem
 Mme Maud Bregeon, députée, rapporteure pour l’Assemblée nationale. S’agissant de la trajectoire de remplissage des stocks, nous proposons de renvoyer les conditions d’application à un décret simple, plutôt qu’à un décret en Conseil d’État.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 La proposition de rédaction n° 13 est adoptée.
 
@@ -532,7 +512,6 @@ Proposition de rédaction n° 16 de Mme Maud Bregeon, rapporteure pour l’Assem
 M. Daniel Gremillet, sénateur, rapporteur pour le Sénat. Cette proposition de rédaction demande un rapport sur l’opportunité d’étendre la prise en compte du bilan carbone aux dispositifs de soutien à la production de biogaz faisant l’objet d’une attribution en guichet ouvert.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 La proposition de rédaction n° 16 est adoptée.
 
@@ -565,7 +544,6 @@ L’article 13 est adopté dans la rédaction issue du Sénat, moyennant des am�
 Proposition de rédaction n° 19 de Mme Maud Bregeon, rapporteure pour l’Assemblée nationale, et de M. Daniel Gremillet, rapporteur pour le Sénat.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Mme Maud Bregeon, députée, rapporteure pour l’Assemblée nationale. Nous proposons de supprimer la demande d’avis à la commission de suivi de site sur la dispense d’évaluation environnementale, dans la mesure où cela n’entre pas dans la compétence de cette instance.
 
@@ -598,7 +576,6 @@ Proposition de rédaction n° 21 de Mme Maud Bregeon, rapporteure pour l’Assem
 Mme Maud Bregeon, députée, rapporteure pour l’Assemblée nationale. Nous préférons, pour gagner en rapidité, un décret simple à un décret en Conseil d’État.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 La proposition de rédaction n° 21 est adoptée.
 
@@ -635,7 +612,6 @@ M. Bruno Belin, sénateur. Cette proposition de rédaction vise à clarifier l�
 La proposition de rédaction n° 24 est adoptée.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 L’article 16 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
@@ -668,7 +644,6 @@ M. Franck Montaugé, sénateur. Dans une décision du 12 juin 2012, la Commissio
 L’article 18 ter présente un risque pour notre pays et plus encore pour les finances d’EDF dans l’hypothèse où la Commission serait défavorable au tarif de 49,50 euros par mégawattheure, que nous approuvons par ailleurs – notre proposition de rédaction a pour but de minimiser le risque.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 De deux choses l’une, soit l’aval européen est nécessaire, et cela vaut tant pour le prix que pour le volume ; dans ce cas, le décret du mois de mars qui a rehaussé le volume de l’Arenh de 20 térawattheures est illégal faute de saisine de la Commission européenne ; soit l’aval européen n’est pas nécessaire, et le II du présent article est dès lors sans objet.
 
@@ -701,7 +676,6 @@ Proposition de rédaction n° 29 de Mme Charlotte Parmentier-Lecocq, rapporteure
 Mme Charlotte Parmentier-Lecocq, députée, rapporteure pour l’Assemblée nationale. Cette proposition de rédaction oblige le Gouvernement à étudier, dans le cadre de l’élaboration de la feuille de route du transport routier, la pertinence et l’opportunité d’un prêt à taux zéro pour l’achat de véhicules lourds peu polluants affectés au transport de marchandises, dispositif proposé par le Sénat afin de soutenir le verdissement de la flotte.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 M. Bruno Belin, sénateur. Je regrette que la proposition sénatoriale, qui visait à soutenir la modernisation des modes de propulsion des poids lourds affectés au transport routier de marchandises, à l’initiative de M. Philippe Tabarot, ne soit pas conservée. Je me range néanmoins à cette proposition de rédaction.
 
@@ -736,7 +710,6 @@ La commission mixte paritaire adopte, ainsi rédigées, l’ensemble des disposi
 M. Jean-Marie Vanlerenberghe, sénateur. Au nom du groupe Union Centriste du Sénat, je me réjouis de cet accord. Par le passé, nous avons trop souvent regretté de ne pas pouvoir aboutir, alors ne boudons pas notre plaisir aujourd’hui.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 La nouvelle donne à l’Assemblée nationale devrait, en tout cas je l’espère, favoriser des échanges fructueux entre nos deux chambres, qui permettent aussi de valoriser le travail parlementaire.
 
@@ -751,7 +724,6 @@ Mme Fadila Khattabi, députée, présidente. Je félicite les rapporteurs pour l
 En conséquence, la commission mixte paritaire vous demande d’adopter le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat dans le texte figurant dans le document annexé au présent rapport.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 # TABLEAU COMPARATIF
 
@@ -804,7 +776,6 @@ L’entreprise utilisatrice mentionnée au 1° de l’article L. 1251-1 du code 
 (Alinéa sans modification)
 
 <!-- p. 32 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 32 — Texte adopté par le Sénat en première lecture -->
 
 et relevant des établissements et services d’aide par le travail mentionnés à l’article L. 344-2 du même code.
 
@@ -833,7 +804,6 @@ Les salariés mis à disposition d’une entreprise utilisatrice bénéficient d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 33 — Texte adopté par le Sénat en première lecture -->
 
 Le versement de la prime peut être réalisé en une ou plusieurs fois au cours de l’année civile, à condition qu’elle ne soit pas versée mensuellement.
 
@@ -868,7 +838,6 @@ La limite prévue au premier alinéa du présent V est portée à 6 000 € par 
 (Alinéa sans modification)
 
 <!-- p. 34 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 34 — Texte adopté par le Sénat en première lecture -->
 
 des impôts, ni aux établissements ou services d’aide par le travail mentionnés à l’article L. 344-2 du code de l’action sociale et des familles, pour les primes versées aux travailleurs handicapés mentionnés au 1° du III du présent article.
 
@@ -897,7 +866,6 @@ VIII. – Avant le 31 décembre 2024, le Gouvernement remet au Parlement un rapp
 IX. – (Non modifié)
 
 <!-- p. 35 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 35 — Texte adopté par le Sénat en première lecture -->
 
 Article 1er bis (nouveau)
 
@@ -910,7 +878,6 @@ I. – Dans les entreprises d’au moins vingt salariés, toute heure supplémen
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 36 — Texte adopté par le Sénat en première lecture -->
 
 et 108 du traité sur le fonctionnement de l’Union
 
@@ -939,7 +906,6 @@ b) La première phrase du second alinéa du II est ainsi modifiée : b) (Non mod
 - les mots : « ils appartiennent à la première catégorie mentionnée au » sont remplacés par les mots : « elles relèvent du 1° du » ;
 
 <!-- p. 37 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 37 — Texte adopté par le Sénat en première lecture -->
 
 - après le mot : « impôts », la fin est ainsi rédigée : « , de 50 % lorsqu’elles relèvent du 2° du même 1 et de 34 % lorsqu’elles relèvent de l’article 102 ter du même code. » ;
 
@@ -990,7 +956,6 @@ a) À la première phrase, les mots : « les revenus d’activité mentionnés a
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 38 — Texte adopté par le Sénat en première lecture -->
 
 b) À la fin de la deuxième phrase, les mots : « ne relevant pas de l’article L. 613-7, cette cotisation
 
@@ -1035,7 +1000,6 @@ a) Au premier alinéa et à la première phrase de l’avant-dernier alinéa, le
 a) (Non modifié)
 
 <!-- p. 39 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 39 — Texte adopté par le Sénat en première lecture -->
 
 b) Le cinquième alinéa est remplacé par trois alinéas ainsi rédigés : b) (Alinéa sans modification)
 
@@ -1082,7 +1046,6 @@ II. – L’article L. 3312-5 du code du travail est ainsi modifié : II. – (A
 a) Au premier alinéa, le mot : « trois » est remplacé par le mot : « cinq » ;
 
 <!-- p. 40 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 40 — Texte adopté par le Sénat en première lecture -->
 
 b) Le dernier alinéa est complété par une phrase ainsi rédigée : « Le renouvellement par tacite reconduction peut intervenir plusieurs fois. » ;
 
@@ -1123,7 +1086,6 @@ IV. – L’article L. 3313-3 du code du travail est ainsi modifié : IV. – (A
 IV bis (nouveau). – Au 1° de l’article L. 3314-5 du code du travail, après la référence : « L. 1225-17, », sont insérés les mots : « de congé de paternité et d’accueil de l’enfant prévu à l’article L. 1225-35, ».
 
 <!-- p. 41 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 41 — Texte adopté par le Sénat en première lecture -->
 
 V. – L’article L. 3345-2 du code du travail est ainsi rédigé : V. – (Alinéa sans modification)
 
@@ -1149,7 +1111,6 @@ V ter (nouveau). – L’article L. 3345-4 du code du travail est ainsi modifié
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 42 — Texte adopté par le Sénat en première lecture -->
 
 Article 3 bis (nouveau)
 
@@ -1163,7 +1124,6 @@ I. – Les droits au titre de la participation aux résultats de l’entreprise 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 43 — Texte adopté par le Sénat en première lecture -->
 
 actions, le cas échéant pour une partie des avoirs en cause,
 
@@ -1175,7 +1135,6 @@ actions, le cas échéant pour une partie des avoirs en cause,
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 44 — Texte adopté par le Sénat en première lecture -->
 
 <!-- tableau id=p044-t104 pages=44 -->
 |  | Article 3 ter (nouveau) |
@@ -1193,7 +1152,6 @@ actions, le cas échéant pour une partie des avoirs en cause,
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 45 — Texte adopté par le Sénat en première lecture -->
 
 Article 5 Article 5
 
@@ -1226,7 +1184,6 @@ I (nouveau). – Le premier alinéa de l’article L. 161-22-1 A du code de la s
 II. – Les droits en cours de constitution auprès du régime mentionné à l’article L. 921-2-1 du code de la sécurité sociale au titre des indemnités mentionnées à l’article L. 382-31 du même code ne sont pas pris en compte pour l’application de l’article L. 351-10-1 et du second alinéa de l’article L. 353-6 dudit code, du second alinéa de l’article L. 732-51-1 du code rural et de la pêche maritime, du dernier alinéa de l’article L. 732-54-1 du même code et du dernier alinéa du I de l’article L. 732-63 dudit code.
 
 <!-- p. 46 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 46 — Texte adopté par le Sénat en première lecture -->
 
 Article 6 Article 6
 
@@ -1262,7 +1219,6 @@ II bis. – (Supprimé)
 II ter et II quater. – (Non modifiés)
 
 <!-- p. 47 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 47 — Texte adopté par le Sénat en première lecture -->
 
 de l’année 2023, le représentant de l’État peut, par arrêté, moduler, dans la limite de 1,5 %, la variation mentionnée au II du présent article.
 
@@ -1299,7 +1255,6 @@ III. – Les II et II ter sont applicables à la fixation de l’indice de réf�
 7° Le premier alinéa de l’article L. 353-9-3 du même code ;
 
 <!-- p. 48 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 48 — Texte adopté par le Sénat en première lecture -->
 
 8° L’avant-dernier de l’article L. 442-1 dudit code ;
 
@@ -1327,7 +1282,6 @@ Après le quatrième alinéa du B du III de l’article 140 de la loi n° 2018-1
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 <!-- tableau id=p049-t070 pages=49 -->
 | Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par le Sénat en première lecture |
@@ -1349,7 +1303,6 @@ Après le quatrième alinéa du B du III de l’article 140 de la loi n° 2018-1
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 50 — Texte adopté par le Sénat en première lecture -->
 
 b) Sont ajoutés des II à IV ainsi rédigés :
 
@@ -1382,7 +1335,6 @@ b) Sont ajoutés des II à IV ainsi rédigés :
 « En application du premier alinéa du présent article, ne peuvent être imputées au consommateur aucune indemnité correspondant aux montants dus au titre de la fraction non échue de la période courant jusqu’à la fin de l’engagement contractuel, ni les sommes dues au titre de la résiliation anticipée. Les dettes éventuellement contractées auprès des fournisseurs d’accès à l’internet ou à un service de communications vocales font partie de plein droit du passif dressé par la commission de surendettement des particuliers dans les conditions fixées aux articles L. 723-1 à L. 723-4.
 
 <!-- p. 51 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 51 — Texte adopté par le Sénat en première lecture -->
 
 résiliation anticipée. Les dettes éventuellement contractées auprès des fournisseurs d’accès à internet ou à un service de communications vocales font partie de plein droit du passif dressé par la commission de surendettement des particuliers dans les conditions fixées aux articles L. 723-1 à L. 723-4.
 
@@ -1426,7 +1378,6 @@ L’article L. 215-1 du code de la consommation est complété par un alinéa ai
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 52 — Texte adopté par le Sénat en première lecture -->
 
 Article 8 Article 8
 
@@ -1456,7 +1407,6 @@ I. – L’article L. 113-14 du code des assurances est ainsi modifié :
 I bis. – Le code de la sécurité sociale est ainsi modifié :
 
 <!-- p. 53 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 53 — Texte adopté par le Sénat en première lecture -->
 
 1° L’article L. 932-12-2 est ainsi modifié :
 
@@ -1474,7 +1424,6 @@ b) Il est ajouté un II ainsi rédigé :
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 54 — Texte adopté par le Sénat en première lecture -->
 
 permettant d’accomplir, par voie électronique, la
 
@@ -1485,7 +1434,6 @@ permettant d’accomplir, par voie électronique, la
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 55 — Texte adopté par le Sénat en première lecture -->
 
 III. – Les I, I bis et II entrent en vigueur à une date fixée par décret, qui ne peut être postérieure au 1er août 2023. Ils s’appliquent aux contrats en cours d’exécution à la même date.
 
@@ -1518,7 +1466,6 @@ I bis (nouveau). – L’article L. 194-1 du code des assurances est ainsi modif
 II. – Le I entre en vigueur le 1er janvier 2023.
 
 <!-- p. 56 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 56 — Texte adopté par le Sénat en première lecture -->
 
 CHAPITRE II CHAPITRE II Lutte contre les pratiques commerciales illicites Lutte contre les pratiques commerciales illicites ………………………………………………………………………………………………………………………
 
@@ -1559,7 +1506,6 @@ Après le deuxième alinéa de l’article L. 133-18 du code monétaire et finan
 « 2° Au delà de trente jours, ces pénalités sont majorées de 20 % par mois de retard. »
 
 <!-- p. 57 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 57 — Texte adopté par le Sénat en première lecture -->
 
 TITRE III TITRE III SOUVERAINETÉ ÉNERGÉTIQUE SOUVERAINETÉ ÉNERGÉTIQUE
 
@@ -1596,7 +1542,6 @@ Le code de l’énergie est ainsi modifié : (Alinéa sans modification)
 « La Commission de régulation de l’énergie assure le suivi de l’atteinte des objectifs de la trajectoire de remplissage et en contrôle le respect. Elle définit par délibération les modalités de constitution des stocks de sécurité par les opérateurs des infrastructures de stockage et les modalités de cession de ces stocks. En particulier, elle élabore les outils de prévision d’un risque de non-atteinte des objectifs de remplissage fixés par la trajectoire de remplissage.
 
 <!-- p. 58 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 58 — Texte adopté par le Sénat en première lecture -->
 
 « Un décret, pris après avis de la Commission de régulation de l’énergie, précise les modalités et les conditions d’application du présent article, en particulier les principes de constitution des stocks de sécurité par les opérateurs des infrastructures de stockage et de cession de ces stocks.
 
@@ -1625,7 +1570,6 @@ Le code de l’énergie est ainsi modifié : (Alinéa sans modification)
 3° (Supprimé) 3° (Suppression maintenue)
 
 <!-- p. 59 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 59 — Texte adopté par le Sénat en première lecture -->
 
 Article 11 Article 11
 
@@ -1666,7 +1610,6 @@ I. – (Alinéa sans modification)
 « Les mesures prévues aux 1° et 2° s’appliquent pendant la durée strictement nécessaire au maintien de la sécurité de l’approvisionnement. Elles sont proportionnées à la gravité de la menace pesant sur la sécurité d’approvisionnement en gaz naturel ou en électricité. Elles sont appliquées en priorité, compte tenu des contraintes liées à la sécurité d’approvisionnement, aux installations qui ne produisent pas en cogénération de l’électricité et de la chaleur valorisée. Les mesures prévues aux 1° et 2° ne s’appliquent pas aux installations de cogénération pour lesquelles un contrat d’obligation d’achat de l’électricité est en vigueur ou qui alimentent en énergie thermique un réseau de distribution de chaleur ou de froid répondant à la qualification de service public industriel et commercial au sens de l’article L. 2224-38 du code général des collectivités territoriales.
 
 <!-- p. 60 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 60 — Texte adopté par le Sénat en première lecture -->
 
 « Dans tous les cas, les indemnités dues à l’exploitant de l’installation compensent uniquement la perte matérielle, directe et certaine que la restriction ou la suspension d’activité ou la réquisition lui impose. Elles tiennent compte exclusivement de toutes les dépenses qui ont été exposées d’une façon effective et nécessaire par l’exploitant, de la rémunération du travail, de l’amortissement et de la rémunération du capital, appréciés sur des bases normales. Aucune indemnité n’est due pour la privation du profit qu’aurait pu procurer à l’exploitant la libre exploitation de son installation. En cas de réquisition, les dispositions des articles L. 2234-17 et L. 2234-19 du code de la défense relatives aux réquisitions de services sont applicables.
 
@@ -1703,7 +1646,6 @@ II. – (Supprimé)
 III. – L’article L. 143-6-1 du code de l’énergie est abrogé cinq ans après la promulgation de la présente loi. III. – (Non modifié)
 
 <!-- p. 61 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 61 — Texte adopté par le Sénat en première lecture -->
 
 Article 12 bis (nouveau)
 
@@ -1717,7 +1659,6 @@ I. – A. – Après la troisième phrase du 1° de l’article L. 141-2 du code
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 62 — Texte adopté par le Sénat en première lecture -->
 
 une phrase ainsi rédigée : « Sont inclus des objectifs relatifs
 
@@ -1730,7 +1671,6 @@ une phrase ainsi rédigée : « Sont inclus des objectifs relatifs
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 63 — Texte adopté par le Sénat en première lecture -->
 
 climat, de l’air et de l’énergie mentionnés à
 
@@ -1741,7 +1681,6 @@ climat, de l’air et de l’énergie mentionnés à
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 64 — Texte adopté par le Sénat en première lecture -->
 
 modification des relations contractuelles communiquées par le fournisseur au consommateur à compter de cette date.
 
@@ -1774,7 +1713,6 @@ IV. – Sans préjudice de l’article L. 452-1 du code de l’énergie, les tar
 IV. – Sans préjudice de l’article L. 452-1 du code de l’énergie, les tarifs d’utilisation des réseaux de transport de gaz naturel sont établis, de manière transparente et non discriminatoire, afin de couvrir l’ensemble des coûts supportés par l’opérateur du terminal méthanier flottant dans la mesure où ces coûts correspondent à ceux d’un notamment, parmi ces coûts, une rémunération normale des capitaux investis.
 
 <!-- p. 65 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 65 — Texte adopté par le Sénat en première lecture -->
 
 Les gestionnaires de réseaux de transport de gaz naturel reversent à l’opérateur du terminal une part du montant des tarifs d’utilisation des réseaux de transport de gaz naturel qu’ils recouvrent, selon des modalités fixées par la Commission de régulation de l’énergie.
 
@@ -1809,7 +1747,6 @@ I. – Les dérogations procédurales prévues au présent article s’appliquen
 (Alinéa sans modification)
 
 <!-- p. 66 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 66 — Texte adopté par le Sénat en première lecture -->
 
 La durée d’exploitation du terminal méthanier flottant mentionné au même premier alinéa ne peut dépasser cinq ans.
 
@@ -1850,7 +1787,6 @@ II. – (Alinéa sans modification)
 III. – (Alinéa sans modification)
 
 <!-- p. 67 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 67 — Texte adopté par le Sénat en première lecture -->
 
 en œuvre est nécessaire pour compenser les atteintes prévues ou prévisibles à des espèces protégées et à leurs habitats, sous réserve de respecter les conditions suivantes :
 
@@ -1877,7 +1813,6 @@ III bis. – Une étude sur les impacts environnementaux associés à l’exploi
 IV. – (Non modifié)
 
 <!-- p. 68 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 68 — Texte adopté par le Sénat en première lecture -->
 
 V. – Pour l’application de l’article L. 555-10 du code de l’environnement, l’autorisation de construction et d’exploitation de la canalisation de transport de gaz naturel et de ses installations annexes peut être délivrée, par l’autorité compétente, au gestionnaire de réseau de transport concerné au vu des seuls éléments suivants :
 
@@ -1917,7 +1852,6 @@ VII. – (Supprimé)
 VIII. – (Non modifié)
 
 <!-- p. 69 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 69 — Texte adopté par le Sénat en première lecture -->
 
 à l’urgence d’assurer la sécurité énergétique nationale la justifient.
 
@@ -1933,7 +1867,6 @@ IX. – Le représentant de l’État dans le département communique régulièr
 IX. – (Supprimé)
 
 <!-- p. 70 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 70 — Texte adopté par le Sénat en première lecture -->
 
 publicités situées à l’intérieur d’un local lorsque leur emplacement les rend visibles depuis la voie publique. »
 
@@ -1968,7 +1901,6 @@ Le chapitre VI du titre Ier de l’ordonnance n° 2020-921 du 29 juillet 2020 po
 « II. – Lorsque le contrat de travail à durée déterminée ou le contrat de mission est conclu avec un salarié mentionné au 1° du I du présent article, et par dérogation aux articles L. 1242-8-1 et L. 1251-12-1 du code du travail, sa durée totale peut aller jusqu’à trente-six mois, compte tenu, le cas échéant, du ou des renouvellements intervenant dans les conditions prévues aux articles L. 1243-13-1 et L. 1251-35-1 du même code.
 
 <!-- p. 71 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 71 — Texte adopté par le Sénat en première lecture -->
 
 « III. – Lorsque le contrat est conclu en application du I du présent article, le délai de carence prévu aux articles L. 1244-3 et L. 1251-36 du même code n’est pas applicable, sans que la durée totale des contrats passés pour pourvoir un même poste puisse excéder trente-six mois.
 
@@ -2007,7 +1939,6 @@ La section 2 du chapitre Ier du titre II du livre III du code de l’énergie es
 « Les modalités d’application du présent article, notamment les pénalités financières associées, sont précisées par décret en Conseil d’État. »
 
 <!-- p. 72 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 72 — Texte adopté par le Sénat en première lecture -->
 
 Article 15 ter Article 15 ter
 
@@ -2085,7 +2016,6 @@ Les exploitants des installations concernées compensent, sous peine de sanction
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 74 — Texte adopté par le Sénat en première lecture -->
 
 L’obligation de compensation des émissions ne dispense pas l’exploitant de ces installations, le cas échéant, du respect des obligations qui lui incombent en application de l’article L. 229-7 du même code.
 
@@ -2158,7 +2088,6 @@ I. – L’article L. 337-16 du code de l’énergie est complété par une phra
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 76 — Texte adopté par le Sénat en première lecture -->
 
 troisième alinéa de l’article L. 3221-4, le mot : « carburant » est remplacé par les mots : « produits énergétiques » ;
 
@@ -2207,7 +2136,6 @@ b) La deuxième phrase du même I est ainsi modifiée : b) (Non modifié)
 - à la fin, les mots : « de la commande de l’opération de transport à sa date de réalisation » sont remplacés par les mots : « du contrat à la date de réalisation de l’opération de transport » ;
 
 <!-- p. 77 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 77 — Texte adopté par le Sénat en première lecture -->
 
 c) À la dernière phrase du même I, le mot : « carburant » est remplacé par les mots : « produits énergétiques de propulsion » ;
 
@@ -2266,7 +2194,6 @@ e bis) (nouveau) Après la même deuxième phrase, est insérée une phrase ains
 f) À la dernière phrase dudit II, le mot : « carburant » est remplacé par les mots : « produits énergétiques ».
 
 <!-- p. 78 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 78 — Texte adopté par le Sénat en première lecture -->
 
 II. – Les articles L. 3222-1 et L. 3222-2 du code des transports, dans leur rédaction résultant du présent article, s’appliquent aux contrats de transport conclus à compter du 1er janvier 2023.
 
@@ -2286,7 +2213,6 @@ I. – La section 6 du chapitre IV du titre II du livre II du code de la consomm
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 79 — Texte adopté par le Sénat en première lecture -->
 
 « Aucuns frais de dossier, frais d’expertise, intérêt ou intérêt intercalaire ne peuvent être perçus sur ces prêts. Il
 
@@ -2300,7 +2226,6 @@ I. – La section 6 du chapitre IV du titre II du livre II du code de la consomm
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 80 — Texte adopté par le Sénat en première lecture -->
 
 prévue au chapitre IV du titre Ier du livre III du code des impositions sur les biens et services.
 
@@ -2333,7 +2258,6 @@ Après le mot : « conséquences », la fin de l’article 76 de la loi n° 2022
 (Alinéa sans modification)
 
 <!-- p. 81 -->
-<!-- entete-page: Texte adopté par l’Assemblée nationale en première lecture — 81 — Texte adopté par le Sénat en première lecture -->
 
 publication de la loi n°     du      portant mesures d’urgence pour la protection du pouvoir d’achat. Ce rapport évalue :
 

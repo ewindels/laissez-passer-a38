@@ -136,7 +136,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts et avances à des particuliers ou à des organismes privés
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -173,7 +172,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 (+ : excédent ; - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -197,7 +195,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -248,7 +245,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -280,7 +276,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -320,7 +315,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 861 : Prêts et avances pour le logement des agents de l'État
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -335,7 +329,6 @@ Le programme 861 permet le financement des prêts et avances aux agents de l’�
 Le dispositif « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (action n° 04) vise à faciliter et accélérer la prise de fonction des agents servant à l’étranger par l’attribution d’une aide financière. Aucun prêt n’a été accordé en 2024.
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ## Présentation des crédits
 
@@ -381,7 +374,6 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la prise 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p016-t164 pages=16 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -408,7 +400,6 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la prise 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ## Justification au premier euro
 
@@ -441,7 +432,6 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la prise 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -477,7 +467,6 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la prise 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ### Justification par action
 
@@ -521,7 +510,6 @@ Aucun prêt n’a été octroyé en 2024.
 # PROGRAMME 862 : Prêts pour le développement économique et social
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -546,7 +534,6 @@ Les dispositifs mis en place dans le contexte de crise économique liée à la C
 ##### INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -577,7 +564,6 @@ L’effet de levier est apprécié hors prêts participatifs pour le développem
 Sur l’exercice 2024, l’effet de levier s’établit à 4,95, en nette amélioration par rapport aux deux exercices précédents (1,1 en 202 et 1,22 en 2023). Cette amélioration reflète un retour à un effet de levier conforme à la doctrine d’intervention du FDES et un retour aux pratiques antérieures à la crise sanitaire et à la crise inflationniste ayant suivi le déclenchement de la guerre en Ukraine – et ce, malgré la persistance d’un contexte économique très incertain et les difficultés d’accès au crédit pour certaines entreprises suivies par le CIRI ou les CODEFI. Il convient de noter que ce résultat n’intègre pas le prêt de 140 M€ octroyé à l’entreprise Prony Resources New Caledonia début 2024, dans le contexte très particulier du soutien à la filière nickel en Nouvelle Calédonie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -609,7 +595,6 @@ Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiem
 Le premier sous-indicateur ressort à 78 % pour l’exercice 2024, en nette amélioration par rapport à l’exercice 2023 et au-dessus de la cible de 50 % et ce, malgré la persistance d’un contexte économique très incertain. Le second sous-indicateur ressort à 64 % pour l’exercice 2024, au-dessus de la cible de 50 %.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Présentation des crédits
 
@@ -657,7 +642,6 @@ Le premier sous-indicateur ressort à 78 % pour l’exercice 2024, en nette amé
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p026-t136 pages=26 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -696,7 +680,6 @@ Le premier sous-indicateur ressort à 78 % pour l’exercice 2024, en nette amé
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 <!-- tableau id=p027-t136 pages=27 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -707,7 +690,6 @@ Le premier sous-indicateur ressort à 78 % pour l’exercice 2024, en nette amé
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -744,7 +726,6 @@ Le premier sous-indicateur ressort à 78 % pour l’exercice 2024, en nette amé
 En 2024, le programme 862 a bénéficié de reports à hauteur de 405 263 552 € en AE et 466 463 552 € en CP (arrêté du 1er mars 2024 portant report de crédits).
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ### Dépenses pluriannuelles
 
@@ -780,12 +761,10 @@ En 2024, le programme 862 a bénéficié de reports à hauteur de 405 263 55
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les prêts du FDES peuvent être constitués de plusieurs tranches dont le paiement peut être prévu sur plusieurs années et par ailleurs conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut également être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées. Le montant d’AE engagées en 2024 s’élève à 287 750 000 €. Le montant des engagements 2024 non couverts par des paiements au 31/12/2024 (R5) et (P5) s’élève à 12 750 000 €. La montant estimé en (P6) de 39 100 000 € fera l’objet d’un retrait d’engagement juridique et ne sera pas couvert par des CP après 2025.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ### Justification par action
 
@@ -823,7 +802,6 @@ Cette action a pour finalité d’autoriser une participation publique ponctuell
 Ces prêts s’intègrent dans un plan de financement comprenant, pour l’essentiel, des capitaux privés. Dans une situation où la confiance des tiers a été altérée, les prêts du FDES peuvent restaurer une dynamique collective de soutien à l’entreprise, en complétant un tour de table financier après des négociations menées sous l’égide du CIRI et des CODEFI avec l’ensemble des partenaires privés de l’entreprise. Ils nécessitent des efforts concomitants des actionnaires ou des créanciers de l’entreprise. Ils sont donc subsidiaires mais déterminants pour l’obtention d’un accord collectif et visent à engendrer un fort effet de levier sur les financements privés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le prêt du FDES est rémunéré à un taux égal ou supérieur à celui du marché (hors doctrine autorisée par l’encadrement temporaire aux aides d’État de la Commission européenne). Ce taux ne peut être inférieur au taux de référence publié par la Commission européenne. Il s’agit d’exclure tout effet de substitution par rapport aux financements bancaires et de répondre à une problématique qui n’est pas celle du coût du crédit mais de l’accès au crédit. Les conditions du prêt ne doivent pas exposer l’État à des risques supérieurs à ceux supportés par les autres apporteurs de financements privés. Ce cadre d’intervention a été réaffirmé par la circulaire du 9 janvier 2015 relative aux modalités d’accueil et de traitement des dossiers des entreprises confrontées à des problèmes de financement.
 
@@ -834,7 +812,6 @@ Le recours à des prêts du FDES permet d’éviter des situations de sinistre i
 # PROGRAMME 878 : Soutien à la filière nickel en Nouvelle Calédonie
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -853,7 +830,6 @@ La société PRNC est une entreprise d’extraction de minerai (latérites et sa
 Cette mesure de soutien financier témoigne de l’importance accordée par l’État à la pérennisation de l’activité de ce site industriel, indispensable à l’activité locale d’extraction minière et de transformation du nickel, et son intérêt dans la préservation des retombées associées à cette activité pour l’économie de Nouvelle-Calédonie.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Présentation des crédits
 
@@ -899,7 +875,6 @@ Cette mesure de soutien financier témoigne de l’importance accordée par l’
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p036-t136 pages=36 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -924,7 +899,6 @@ Cette mesure de soutien financier témoigne de l’importance accordée par l’
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ## Justification au premier euro
 
@@ -957,7 +931,6 @@ Cette mesure de soutien financier témoigne de l’importance accordée par l’
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -993,7 +966,6 @@ Cette mesure de soutien financier témoigne de l’importance accordée par l’
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ### Justification par action
 
@@ -1035,7 +1007,6 @@ Aucun prêt n’a été octroyé en 2024.
 # PROGRAMME 876 : Prêts octroyés dans le cadre des programmes des investissements d'avenir
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1062,7 +1033,6 @@ Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie 
 - le soutien à l’innovation et à la compétitivité des filières situées en aval, ainsi que la sécurisation de leur approvisionnement en composants.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ## Présentation des crédits
 
@@ -1108,7 +1078,6 @@ Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p044-t164 pages=44 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -1136,7 +1105,6 @@ Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ## Justification au premier euro
 
@@ -1169,7 +1137,6 @@ Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1205,7 +1172,6 @@ Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ### Justification par action
 
@@ -1249,7 +1215,6 @@ Les retours se poursuivront à hauteur de 18 M€ par an en moyenne en capital �
 # PROGRAMME 869 : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1272,7 +1237,6 @@ Les négociations engagées dès 2021 avec le concessionnaire pour tirer les con
 Dans son prolongement, un deuxième avenant au contrat de prêt a été signé le 5 décembre 2024 afin de couvrir les surcoûts dus par l’État au concessionnaire du fait de ce deuxième report. Les 500 M€ d’autorisations d’engagement disponibles en 2024 ont ainsi été intégralement engagés pour relever le plafond du prêt de 1,8 Md€ à 2,3 Md€ et permettre au concessionnaire de tirer à bon niveau sur le prêt pour couvrir en paiement (353,3 M€) les dépenses engagées afin de respecter la mise en service du projet désormais fixée au 28 mars 2027.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 Les coûts d’investissement, correspondant au coût de construction de l’infrastructure, sont désormais estimés à 2,2 Md€, auxquels s’ajoutent 0,4 Md€ de frais financiers et de gestion de la société. Une part substantielle des investissements, pour environ 530 M€, contribue directement à l’amélioration de l’infrastructure existante, notamment parcourue par le RER B, la ligne K du Transilien et les trains express régionaux Paris-Laon. Le RER B verra par ailleurs sa fréquentation allégée d’une partie de sa clientèle, notamment aux heures de pointe, grâce à la création de la liaison CDG Express.
 
@@ -1289,7 +1253,6 @@ Le besoin de financement total de 2,6 Md€ est couvert de la manière suivante 
 - le produit de la taxe aéroportuaire prévue à l’article L. 422-26-1 du code des impositions des biens et des services. Cette taxe s’appliquera aux passagers de l’aéroport Paris-Charles-de-Gaulle hors correspondance, dans la limite de 1,4 € par passager.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1337,7 +1300,6 @@ Le besoin de financement total de 2,6 Md€ est couvert de la manière suivante 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 <!-- tableau id=p053-t136 pages=53 -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -1376,7 +1338,6 @@ Le besoin de financement total de 2,6 Md€ est couvert de la manière suivante 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -1396,7 +1357,6 @@ Le besoin de financement total de 2,6 Md€ est couvert de la manière suivante 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ## Justification au premier euro
 
@@ -1429,7 +1389,6 @@ Le besoin de financement total de 2,6 Md€ est couvert de la manière suivante 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1465,7 +1424,6 @@ Le besoin de financement total de 2,6 Md€ est couvert de la manière suivante 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 ### Justification par action
 
@@ -1507,7 +1465,6 @@ La consommation des crédits de paiement (353,3 M€) est très proche du montan
 # PROGRAMME 877 : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1560,7 +1517,6 @@ Le décret n° 2022-1601 du 21 décembre 2022 d’application du dispositif de p
 ##### INDICATEUR 2.3 : Nombre d’emplois soutenus
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1597,7 +1553,6 @@ A 36 %, le taux de défaillance (hors procédure amiable) est relativement proch
 Cependant, ce taux de 35 % passe à 44 % en intégrant l’ensemble des procédures judiciaires. Ce pourcentage vient confirmer une accélération du décrochage des entreprises les plus fragilisées par les crises successives. Cela coïncide également avec la montée en puissance des remboursements des prêts à taux bonifié alloués, qui bénéficient d’une année de différé de remboursement (les avances remboursables comportant pour leur part un différé de remboursement de 3 ans). Par ailleurs, il convient d’observer que le taux de défaillance prévisionnel a été établi en N-1, avec une faible visibilité sur l’étendue des conséquences géopolitique et inflationniste (prix de l’énergie, matières premières, etc.) ainsi que sur le niveau de la consommation – phénomènes conjoncturels qui ont substantiellement réduit les marges de manœuvre des entreprises bénéficiaires d’avances remboursables et de prêts à taux bonifié.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -1646,7 +1601,6 @@ Précisions méthodologiques Périmètre : Principal et intérêts des avances e
 Les données disponibles à date pour le calcul du taux de recouvrement 2024 sont incomplètes par conséquent le résultat de la cible 2024 est partiel. Le taux de recouvrement a été inférieur aux prévisions initiales. Les aides octroyées bénéficient le plus souvent d’un différé de remboursement du capital de 1 à 3 ans, de sorte qu’une partie des entreprises bénéficiaires ne rembourse encore trimestriellement que des intérêts. Il est attendu que cet indicateur continuera probablement de régresser dans les années à venir, en répercussion du contexte inflationniste, de la hausse des défaillances d’entreprises et de leurs difficultés pour rembourser les sommes dues.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 #### INDICATEUR
 
@@ -1701,7 +1655,6 @@ Source des données : Reporting interne de la mission de restructuration des ent
 Mode de calcul : Nombre d’entreprises soutenues.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1750,14 +1703,12 @@ Source des données : Reporting interne de la mission de restructuration des ent
 Mode de calcul : Nombre de salariés employés dans les entreprises bénéficiaires, emplois liés inclus (ex. pigistes).
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 ##### ANALYSE DES RESULTATS
 
 La cible 2024 renseignée dans le cadre du PAP 2024 était « sans objet ». Le dispositif prenant fin le 31 décembre 2023, la cible de cet indicateur, lié au nombre d’emplois maintenus devient sans objet à partir de 2024. L’indicateur est conforme à la prévision dans la mesure où aucun prêt n’a été octroyé en 2024. A titre de précision, si les octrois n’étaient plus possibles post 2023, les décaissements l’étaient jusqu’à décembre 2024 ; ainsi, quatre versements sont intervenus en 2024, permettant de maintenir 388 emplois.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1805,7 +1756,6 @@ La cible 2024 renseignée dans le cadre du PAP 2024 était « sans objet ». Le 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 <!-- tableau id=p067-t136 pages=67 -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -1844,7 +1794,6 @@ La cible 2024 renseignée dans le cadre du PAP 2024 était « sans objet ». Le 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p068-t136 pages=68 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -1864,7 +1813,6 @@ La cible 2024 renseignée dans le cadre du PAP 2024 était « sans objet ». Le 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 ## Justification au premier euro
 
@@ -1904,7 +1852,6 @@ Aucun crédit n’a été ouvert sur le programme 877 en LFI 2024, le programme 
 Aucune modification de maquette n’est intervenue en 2024.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1915,7 +1862,6 @@ Ce programme qui devait prendre fin le 31 décembre 2020 (décret n° 2020-712 d
 En 2024, une annulation de 1,3 M€ en AE et en CP est intervenue dans le cadre de la loi de finances de fin de gestion pour 2024 (loi n° 2024-1167 du 6 décembre 2024).
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 ### Dépenses pluriannuelles
 
@@ -1951,14 +1897,12 @@ En 2024, une annulation de 1,3 M€ en AE et en CP est intervenue dans le cadre 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les dépenses du programme sont en AE=CP et correspondent aux versements à l’opérateur du dispositif.
 
 Aucun reste à payer n’est donc à constater au 31 décembre de chaque année.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ### Justification par action
 
@@ -1996,7 +1940,6 @@ Le programme 877, au sein de la mission « Prêts et avances à des particuliers
 Covid-19 ou par le conflit en Ukraine », créé en 2020 par la loi n° 2020-473 du 25 avril 2020 de finances rectificative, a permis le versement d’avances remboursables et de prêts bonifiés aux entreprises rencontrant des difficultés de liquidités suite à la crise sanitaire. Le dispositif d’avances remboursables et de prêts bonifiés destiné aux entreprises touchées par la crise de la Covid-19 a pris fin le 30 juin 2022.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Néanmoins, le champ d’application du dispositif a été élargi en 2022 dans le cadre du plan de résilience économique et sociale qui prévoit la possibilité pour l’État d’accorder des prêts à taux bonifié afin d’apporter des liquidités à des entreprises stratégiques et fragilisées par le conflit en Ukraine. Le décret n° 2022-1601 du 21 décembre 2022, d’application du dispositif de prêts bonifiés, a permis d’allouer uniquement des prêts bonifiés aux entreprises touchées par les conséquences du conflit en Ukraine jusqu’au 31 décembre 2023.
 

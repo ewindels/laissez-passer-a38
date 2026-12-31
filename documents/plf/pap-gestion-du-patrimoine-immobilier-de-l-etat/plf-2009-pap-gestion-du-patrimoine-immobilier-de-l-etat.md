@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -86,7 +85,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Gestion du patrimoine immobilier de l’État Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -123,7 +121,6 @@ Le service France Domaine de la Direction générale des finances publiques (DGF
 Plusieurs décisions prises dans le cadre de la révision générale des politiques publiques (RGPP) auront des incidences immobilières. Il en est ainsi, entre autres, de la réorganisation des services déconcentrés au niveau régional et départemental, de la constitution d’agences régionales de la santé, de la constitution de la DGFiP, du plan de stationnement des forces ou encore du redéploiement de la carte judiciaire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PLF 2009 -->
 
 Ces réorganisations ont vocation à être prises en compte dans les schémas pluriannuels de stratégie immobilière (SPSI) préparés par les services de l’État. Étendus aux immeubles de bureaux de l’administration centrale et de 25 départements (dont les 10 plus grandes agglomérations et tous les départements de la région parisienne), ces schémas reposent sur un recueil de données relatives aux bâtiments et se traduiront par une programmation des travaux, cessions et acquisitions immobilières sur cinq ans. Ils portent sur plus de 3 300 immeubles.
 
@@ -158,7 +155,6 @@ C’est pourquoi il a été décidé de créer en 2009, au budget général, un 
 En liaison avec l’ensemble des acteurs concernés (ministères en charge de la tutelle technique sur ces opérateurs notamment), France Domaine a lancé un vaste travail d’inventaire pour compléter l’information dont ce service dispose sur le parc de l’État remis aux opérateurs, notamment aux établissements publics. L’objectif est de pouvoir ensuite optimiser l’utilisation de ce patrimoine.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 Gestion du patrimoine immobilier de l’État Mission 9 -->
 
 ### 2. La rationalisation du parc des administrations :
 
@@ -177,7 +173,6 @@ Ce service s’est attaché à accroître son professionnalisme, par la voie d�
 Le recours de France Domaine à des professionnels a été développé depuis 2006 et s’est concrétisé en 2007 par des marchés d’assistance et de conseil à la cession d’immeubles domaniaux, la signature d’une convention de partenariat entre l’Ordre des géomètres-experts et le service, le recours à des notaires privés pour la rédaction d’actes authentiques de vente, la réalisation d’évaluations d’immeubles domaniaux par des professionnels privés, la réalisation par un prestataire privé d’outils d’aide à la décision stratégique permettant d’élaborer le volet diagnostic des schémas pluriannuels de stratégie immobilière (SPSI).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2009 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -197,7 +192,6 @@ Le recours de France Domaine à des professionnels a été développé depuis 20
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -217,7 +211,6 @@ Ces prévisions correspondent à des cessions à réaliser grâce à la poursuit
 Une première étape des opérations immobilières propres aux emprises occupées par le ministère de la défense fera en effet l’objet en 2009 d’un mode opératoire spécifique, rendu nécessaire par l’ampleur et la complexité des opérations d’infrastructure programmées dans le cadre de la restructuration des sites militaires. Le montant du produit des ventes d’actifs est évalué pour 2009 à 1 milliard d’euros. Compte tenu de la spécificité de ce chantier de restructuration du parc immobilier du ministère de la défense, pendant la mise en œuvre de la loi de programmation militaire, les produits de ces cessions seront intégralement réemployés pour financer les opérations immobilières et d’infrastructure programmées par ce ministère.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -233,7 +226,6 @@ Une première étape des opérations immobilières propres aux emprises occupée
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -251,7 +243,6 @@ Une première étape des opérations immobilières propres aux emprises occupée
 # PROGRAMME 721
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 Contribution au désendettement de l’État Programme n° 721 15 -->
 
 ### PROGRAMME 721
 
@@ -267,7 +258,6 @@ Une première étape des opérations immobilières propres aux emprises occupée
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -284,7 +274,6 @@ Les mécanismes de mise en œuvre de cette contribution sont fixés dans la char
 Le programme 721 étant alimenté par une partie du produit des cessions (15 %, en règle générale), sa performance est mécaniquement liée au volume des ventes réalisées dans l’année.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -309,7 +298,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions (15 %, 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -332,7 +320,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions (15 %, 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -345,7 +332,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions (15 %, 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -359,7 +345,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions (15 %, 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -380,7 +365,6 @@ Après avoir constaté l’encaissement, en recettes du compte d’affectation s
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -389,7 +373,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 Les finalités de cette action recoupent intégralement l’objet du programme 721 décrit ci-dessus.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -403,7 +386,6 @@ Les finalités de cette action recoupent intégralement l’objet du programme 7
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p024-t173 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -426,7 +408,6 @@ Les finalités de cette action recoupent intégralement l’objet du programme 7
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -458,7 +439,6 @@ A ce stade des évaluations, il est fixé à 15 % du montant des produits des ce
 # PROGRAMME 722
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 Dépenses immobilières Programme n° 722 27 -->
 
 ### PROGRAMME 722
 
@@ -475,7 +455,6 @@ A ce stade des évaluations, il est fixé à 15 % du montant des produits des ce
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Dépenses immobilières Programme n° 722 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -512,7 +491,6 @@ Les objectifs du programme 722 visent à rendre compte de la performance du serv
 ### INDICATEUR 2.1 Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 722 Dépenses immobilières 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -537,7 +515,6 @@ Les objectifs du programme 722 visent à rendre compte de la performance du serv
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Dépenses immobilières Programme n° 722 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -560,7 +537,6 @@ Les objectifs du programme 722 visent à rendre compte de la performance du serv
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 722 Dépenses immobilières 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -575,7 +551,6 @@ Les objectifs du programme 722 visent à rendre compte de la performance du serv
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Dépenses immobilières Programme n° 722 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -589,7 +564,6 @@ Les objectifs du programme 722 visent à rendre compte de la performance du serv
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 722 Dépenses immobilières 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -610,7 +584,6 @@ Il constate l’encaissement des recettes résultant de la vente des immeubles e
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Dépenses immobilières Programme n° 722 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -619,7 +592,6 @@ ACTION n° 01 : Dépenses immobilières
 La présentation du programme, à la page précédente, vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 722 Dépenses immobilières 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -658,7 +630,6 @@ Source des données : France Domaine (Mission chargée de la politique immobili�
 France Domaine demande aux ministères présentant une demande de remploi de lui préciser le rendement d’occupation dans l’opération projetée ainsi que celui constaté dans la situation antérieure. Ce service s’assure que cet indicateur évolue bien à la baisse à l’occasion de ces opérations vers 12 m2 de SUN par agent, cible observée dans le secteur privé de bureaux (cf. étude INEUM-IPD sur la détermination de normes de performance immobilière).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Dépenses immobilières Programme n° 722 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité des évaluations domaniales
 
@@ -675,7 +646,6 @@ France Domaine demande aux ministères présentant une demande de remploi de lui
 Source de données : France Domaine. Mode de calcul : moyenne des rapports prix de vente (sur cessions de plus de 2 millions d’euros) / montant de l’évaluation correspondante. L’objectif d’amélioration de la qualité des évaluations domaniales correspond au souci de renforcer la pertinence de l’évaluation et donc le service rendu aux collectivités locales, qui sont les consultants les plus nombreux. Il porte aussi sur le cœur de métier du Domaine. Les estimations de biens permettent en effet une parfaite connaissance du marché local de l’immobilier, élément indispensable aux autres activités du service. L’indicateur 2.1 vise à mesurer la qualité des évaluations domaniales sur les cessions de plus de 2 millions d’euros, celles qui concentrent les plus forts enjeux et celles qui sont les plus sensibles aux évolutions du marché immobilier.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -689,7 +659,6 @@ Source de données : France Domaine. Mode de calcul : moyenne des rapports prix 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p038-t173 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -712,7 +681,6 @@ Source de données : France Domaine. Mode de calcul : moyenne des rapports prix 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 39 -->
 
 ### JUSTIFICATION PAR ACTION
 

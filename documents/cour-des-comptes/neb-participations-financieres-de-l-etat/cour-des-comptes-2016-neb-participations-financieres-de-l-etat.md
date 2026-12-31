@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Compte d’affectation spéciale « Participations financières de l’État » (CAS PFE)
 
@@ -39,7 +38,6 @@ Programme  731 – Opérations en capital intéressant les participations financ
 ###### Programme 732 – Désendettement de l’État et d’établissements publics de l’État
 
 <!-- p. 5 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 5 -->
 
 ## Synthèse
 
@@ -60,7 +58,6 @@ Dans son rapport sur l’État actionnaire3, la Cour a considéré que le cadre 
 [^1]: 1 Cour des comptes, L’État actionnaire, Janvier 2017, 271 p., disponible sur www.ccomptes.fr 2 L’article 48 de la loi de finances n° 2005-1719 du 30 décembre 2005. 3 Idem.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Une programmation très conventionnelle
 
@@ -81,7 +78,6 @@ Des dépenses principalement hors du champ de l’APE
 Au sein du périmètre de l’APE, les dépenses principales ont été l’avance de trésorerie au CEA (376 M€) et l’acquisition de l’intégralité du capital FSI Equation (245 M€). En dehors du champ de l’APE, les dépenses principales ont été le renforcement des fonds propres de l’AFD (2 408 M€) et les redéploiements de crédits liés au programme d’investissements d’avenir (PIA).
 
 <!-- p. 7 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 7 -->
 
 #### La qualité de la gestion
 
@@ -106,7 +102,6 @@ La pertinence des indicateurs de performance du CAS, qui ne permettent qu’une 
 [^4]: 4 Par exemple, sous la forme de société publique de gestion des participations, intégralement détenue par l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Des besoins de financement élevés en 2017, un compte prévu en déficit pour la première fois depuis la création du CAS
 
@@ -131,7 +126,6 @@ Cette situation exceptionnelle nécessitera de mobiliser le solde cumulé du CAS
 Recommandation unique : compléter l’information budgétaire relative au CAS PFE par une information sur l’ensemble des opérations financières réalisées par les sociétés dans lesquelles l’APE détient des participations et dont l’objet principal est la détention de titres. Soumettre ces opérations aux mêmes indicateurs que ceux retenus pour l’objectif 2 du programme 731 (recommandation reconduite et modifiée).
 
 <!-- p. 9 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 9 -->
 
 L’ensemble des opérations réalisées via les holdings est désormais intégré dans le volet performance du CAS PFE. La recommandation est donc satisfaite.
 
@@ -144,7 +138,6 @@ Recommandation n° 2 : distinguer dans deux sections au sein du CAS, en recettes
 Recommandation n° 3 : Remplacer à terme rapproché les indicateurs actuels par les trois indicateurs suivants : évolution de la valeur économique des entreprises, plus-values et moins-values de cessions, et dividendes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -167,7 +160,6 @@ Introduction ...................................................................
 [^4]: 4 Les recommandations de la Cour............................................. 41
 
 <!-- p. 11 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 11 -->
 
 ## Introduction
 
@@ -182,14 +174,12 @@ Le responsable de la mission constituée du CAS PFE est le commissaire aux parti
 [^5]: 5 Article 21 I. LOLF « Les opérations de nature patrimoniale liées à la gestion des participations financières de l'État, à l'exclusion de toute opération de gestion courante, sont, de droit, retracées sur un unique compte d'affectation spéciale ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En 2016, les règles applicables à l’État actionnaire en général et à son cadre budgétaire en particulier n’ont pas été modifiées. La Cour des comptes a publié, en janvier 2017, un rapport public thématique relatif à l’État actionnaire portant sur les exercices 2010 à 20166. La présente note d’analyse de l’exécution budgétaire tient compte de l’évaluation du CAS PFE présentée dans ce rapport et des recommandations qui en résultent.
 
 [^6]: 6 Cour des comptes, L’État actionnaire, Janvier 2017, 271 p., disponible sur www.ccomptes.fr
 
 <!-- p. 13 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 13 -->
 
 # 1. Une programmation conventionnelle dans un cadre de gestion fragilisé par le recours aux holdings
 
@@ -206,7 +196,6 @@ Le CAS PFE retrace, conformément aux dispositions de la loi de finances pour 20
 [^7]: 7 L’État a perçu 3,5 Md€ de dividendes en 2016, dont 1,8 en numéraire et 1,7 en actions. 8 La jurisprudence constitutionnelle, précisément dégagée à l’occasion de l’examen du CAS PFE, dispose qu’une mission ne peut être constituée d’un seul programme. Le programme 732 du compte a ainsi été créé dans un second temps. 9 Cette situation peut être différente, en exécution notamment via les rétablissements de crédits pour les programmes d’investissement d’avenir (PIA). 10 L’article 48 de la loi n° 2005-1719.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Ce compte est limité aux opérations intéressant des participations financières et aux financements de nature patrimoniale, c’est-à-dire ceux offrant une contrepartie en titres ou en créances détenues par l’État, qui doit être pérenne et avoir une traduction directe et positive sur son bilan11. Sont ainsi éligibles les opérations qui augmentent ses actifs (augmentation de capital ou avances d’actionnaires) ou qui diminuent son passif (opérations de désendettement de l’État et de ses établissements publics).
 
@@ -221,7 +210,6 @@ La loi organique de 2001, précisée par la loi de finances pour 2006, exclut ex
 [^11]: 11 Dans les documents budgétaires, les participations financières de l’État sont définies comme « les droits qu’il détient sur d’autres entités, matérialisés ou non par des titres, qui créent un lien durable avec celles-ci et comportent une contrepartie figurant au bilan de l’État ». Une liste indicative de ces entités figure en annexe du décret n° 2004-963 du 9 septembre 2004 modifié. 12 Décision n° 2005-530 DC du 29 décembre 2005.
 
 <!-- p. 15 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 15 -->
 
 Doctrine d’éligibilité au CAS PFE
 
@@ -238,7 +226,6 @@ Outre les opérations liées au désendettement de l’État, toute dotation ver
 [^13]: 13 Les montants inscrits sur le programme 305 au titre des « marchés de prestations intellectuelles de l’APE » pour 2016 s’élèvent à 4,35 M€ en LFI 2016 et ont été exécutés à hauteur de 3,87 M€. Le montant inscrit en LFI 2017 s’élève à 4,25 M€. Dans la mesure où les recettes sont inscrites de façon conventionnelle sur le CAS, les crédits du programme 305 au profit de l’APE conservent, chaque année, le même ordre de grandeur. 14 Le montant exact s’élève à 2 497 738 €. Il s’agit des frais liés à la cession des titres Adit en 2015, à l'achat des titres FSI Equation en 2016, à la cession de la société Aéroports de la Côte d'Azur, à la cession de la société des Aéroports de Lyon, au prêt accordé à la société Le Nickel SLN, à l'avance en compte courant accordé à la société FSI Equation et à la cession de titres SAFRAN.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Enfin, l’article 21 de la LOLF précise que « sauf dérogation expresse prévue par une loi de finances, aucun versement au profit du budget général […] ne peut être effectué à partir d'un compte d'affectation spéciale ». En revanche, en recettes, ce compte peut, par exception prévue à l’article 21 de la LOLF, être alimenté sans limite par des versements du budget général. À titre d’exemple, ils se sont élevés à 2,5 Md€ en 2016, soit un peu moins de la moitié des recettes constatées sur le compte.
 
@@ -255,7 +242,6 @@ En 2016, la part des dépenses ne relevant pas du champ de l’APE s’élève �
 [^15]: 15 En 2010, le directeur général de l’APE est devenu « commissaire aux participations de l’État », placé directement auprès du ministre chargé de l’économie. L’APE était jusqu’alors placée auprès du directeur général du Trésor. 16 Le décret n° 2004-963 du 9 septembre 2004 portant création du service à compétence nationale « Agence des participations de l’État » (APE) dresse, dans son annexe, la liste de 77 entreprises et organismes relevant de son périmètre, qu’ils soient contrôlés ou détenus, majoritairement ou non, directement ou indirectement, par l’État. Cette liste n’est pas exhaustive et doit être actualisée.
 
 <!-- p. 17 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 17 -->
 
 <!-- tableau id=p017-t202 pages=17 -->
 - **Titre** : Tableau n° 1 : Part des dépenses du CAS ne relevant pas de l’APE
@@ -282,7 +268,6 @@ Si l’on considère que Giat Industrie faisait déjà partie du périmètre de 
 [^17]: 17 Une holding est une société non financière qui détient des participations dans d’autres sociétés et dont la fonction est d’en assurer l’unité de direction. 18 Suite au rapprochement de Nexter et KNW pour former le groupe KNDS, Giat Industries, détenue à 100 % par l’État, détient 100 % de la SNPE et 50 % de KNDS.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La plupart de ces holdings ont un objet social fixé large19 ou progressivement élargis20. Aucune cession de titres détenus par ces holdings n’a été réalisée en 2016.
 
@@ -297,7 +282,6 @@ En outre, cette dichotomie empêche une bonne appréciation de la performance d�
 [^19]: 19 À titre d’exemple, l’article 3 des statuts de Holding SP, adoptés fin 2015, précise que : « La Société a pour objet, tant en France qu’à l’étranger, pour elle-même ou en participation avec des tiers, la détention directe ou indirecte de participations dans toutes sociétés ainsi que l’animation et la gestion de telles sociétés […]. ». 20 Les statuts de SOGEPA ont été modifiés en avril 2014 pour accroître son objet social.
 
 <!-- p. 19 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 19 -->
 
 ### 1.2 Une programmation conventionnelle, en recettes comme en dépenses
 
@@ -322,7 +306,6 @@ En recettes, le montant inscrit en LFI pour 2016 de 5 Md€ se composait presque
 [^21]: 21 Le 23 décembre 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le montant des cessions envisagées pour 2016 représentait 8,4 % de la valeur totale du portefeuille coté fin 2016 contre 7,4 % pour les cessions envisagées dans la programmation de l’exercice 2015. Cette hausse résulte de la diminution de la valeur cotée du portefeuille de l’APE entre 2015 (67,5 Md€) et 2016 (59,8 Md€)24, le montant prévisionnel des cessions restant fixé à 5 Md€ en LFI.
 
@@ -349,7 +332,6 @@ En dépenses, les crédits votés en LFI pour 2016 (4 679 M€) étaient consacr
 [^22]: 22 Il s’agit des remboursements en principal des avances d’actionnaire. 23 Il s’agit des retours sur investissement pour l’État de plusieurs fonds de capital-risque. 24 Au 31 décembre.
 
 <!-- p. 21 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 21 -->
 
 # 2. Une exécution erratique, sans contribution au désendettement
 
@@ -374,7 +356,6 @@ Sur l’exercice 2016, le CAS PFE affiche un solde positif de 1 276 M€, soit l
 [^25]: 25 Conformément aux articles 15 et 21 de la LOLF qui disposent que les autorisations d'engagement et les crédits de paiement disponibles en fin d'année sur le solde du CAS PFE sont reportés sur l'année suivante pour un montant qui ne peut excéder le solde du compte.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t195 pages=22 -->
 - **Titre** : Tableau n° 5 : Programmation et exécution des crédits en 2016
@@ -416,7 +397,6 @@ L’exécution 2016 du CAS PFE a été largement affectée par les besoins qui s
 [^26]: 26 Le CAS Participations financières de l’État a porté à lui seul 58 % des annulations en AE du décret d’octobre 2016. La commission des finances du Sénat a déploré le caractère « conventionnel » de ces annulations.
 
 <!-- p. 23 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 23 -->
 
 Afin de permettre au CAS PFE de faire face, même partiellement, aux besoins de l’État actionnaire en 2017, une ouverture de crédits sur le programme 731, à hauteur de 2 Md€, a été réalisée par la loi n° 2016-1918 de finances rectificative pour 2016. Cette ouverture a été gagée sur une annulation de crédits équivalente sur le programme 73227.
 
@@ -435,7 +415,6 @@ En 2016, le montant des produits de cessions (2 742 M€) est comparable au nive
 [^27]: 27 Des opérations analogues avait déjà eu lieu en LFR de fin de gestion 2015, 2013 ou encore 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 (4,7 Md€). Les produits des cessions représentent 4,6 % de la valeur des participations cotées de l’État.
 
@@ -452,7 +431,6 @@ La cession des participations majoritaires détenues par l’État au capital de
 [^28]: 28 La Commission intervient dans certaines opérations de cession, afin de garantir la transparence des processus de privatisation et leurs conditions financières. Sa saisine est de droit pour les cessions transférant la majorité du capital d’une entreprise publique au secteur privé ou pour celles transférant au moins 0,5 % du capital d’une entreprise dont les effectifs sont supérieurs à 500 personnes ou dont le chiffre d’affaires consolidé dépasse 75 M€. 29 EDF a été autorisé à participer à cette acquisition, bien que l’entreprise doive faire par ailleurs l’objet d’une recapitalisation de 4 Md€ en 2017, dont 3 Md€ souscrits par l’État.
 
 <!-- p. 25 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 25 -->
 
 Conformément à l’arrêté du 3 novembre 2016, l’État a cédé, le 9 novembre 2016, les 88 799 actions qu’il détenait de la société Aéroports de la Côte d’Azur à la société Azzurra Aeroporti pour un montant de 1 221 607 843,00 €. Conformément à l’arrêté du 3 novembre 2016, l’État a cédé, le 9 novembre 2016, les 88 799 actions qu’il détenait de la société Aéroports de Lyon à la société ADL Participations pour un montant de 534 928 727,96 €.
 
@@ -473,7 +451,6 @@ L’État a perçu 146 M€ le 8 décembre 2016 de la Caisse des dépôts et con
 Le versement principal en provenance du budget général s’élève à 2 408 M€ afin de financer, à due concurrence, la dotation en capital de l’AFD. En outre, plusieurs versements ont été effectués dans le cadre de redéploiement de crédits du programme d’investissement d’avenir (PIA), pour un montant total de 130 M€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### 2.2 Les dépenses ont principalement porté sur un champ ne relevant pas de l’APE
 
@@ -496,7 +473,6 @@ Cette avance reflète une interprétation extensive de la doctrine d’éligibil
 Elle ne devrait toutefois pas se reproduire en 2017. Il a en effet été décidé de financer intégralement à partir de 2016 les charges du CEA liées au démantèlement des installations nucléaires par des crédits du budget général. Si cette budgétisation constitue une évolution positive, son traitement du point de vue du calcul de la norme de dépenses 2016 est inadéquat : le Gouvernement a en effet considéré qu’il s’agissait d’une mesure de périmètre, alors que les dépenses nouvelles du budget général n’ont pas de contrepartie à l’actif de l’État, contrairement aux versements précédemment effectués par le CAS Participations financières de l’État.
 
 <!-- p. 27 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 27 -->
 
 - Achat de l’intégralité du capital FSI Equation (245,6 M€)
 
@@ -517,7 +493,6 @@ Cette opération est intervenue le 30 décembre 2016. D’un point de vue budgé
 [^30]: 30 L’AFD a en effet le statut d’établissement de crédit spécialisé et est, à ce titre, soumis à la réglementation bancaire. 31 Cette opération recouvre trois étapes : ouverture de 2,4 Md€ d’AE et de CP sur un programme ad hoc du budget général, ouverture de 2,4 Md€ d’AE et de CP sur le programme 731 du CAS PFE ; augmentation de la prévision de recettes pour 2016 du CAS PFE de 2,4 Md€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Lancé en 2010 et géré par le Commissariat général à l'investissement, le PIA investit dans la recherche partenariale et co-investit, avec le secteur privé et les collectivités locales, sur des projets de long terme dont la caractéristique commune est l’innovation. Les PIA 1 et 2 sont dotés de 47 Md€. Dans le choix des projets, la constitution d’actifs est recherchée avec un retour sur investissement qui peut prendre des formes variées : subventions, avances remboursables, prêts, prises de participation. Les participations s’élèvent à 5,7 Md€ pour les PIA 1 et 2 (soit 12 % des montants mobilisés).
 
@@ -532,7 +507,6 @@ Lorsque la finalité de ces crédits est la dotation de fonds d’investissement
 Dans le cadre du redéploiement des programmes d’investissements d’avenir, 265 M€ ont été prélevés sur différentes enveloppes et ont fait l’objet de rétablissements de crédits puis ont été versés sur le programme 731, afin de réaliser des interventions en fonds propres.
 
 <!-- p. 29 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 29 -->
 
 \1. Prélèvement sur l’enveloppe de prêts de l’action « Projets territoriaux intégrés pour la transition énergétique » (CDC) pour faire l’objet d’un rétablissement de crédits sur le programme 135 « Urbanisme, territoires et amélioration de l’habitat », puis versés sur le programme 731 conformément à 1a décision du Premier ministre du 22 novembre 2016 n°2016-PTI-03. Versement de 20 M€ à la CDC vers l’action « Capital Risque - Fonds capital risque capital développement technologique » ;
 
@@ -547,7 +521,6 @@ Dans le cadre du redéploiement des programmes d’investissements d’avenir, 2
 \6. Redéploiement sous forme de fonds propres de l’action « Usages et technologies du numérique » (Bpifrance) vers l’action « Développement de l’économie numérique » mises en œuvre par la Caisse des dépôts et consignations pour un montant de 125 M€, conformément à la décision du Premier ministre du 22 novembre n°2016-ENUMBPI-02.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 D’autre part, en vertu de la décision du Premier ministre du 23 septembre 2016 et dans le cadre de la convention du 12 décembre 2014 entre l’État et l’ANRU relative au Programme d’Investissements d’avenir (action « Ville durable et solidaire, excellence environnementale du renouvellement urbain »), le CAS PFE a fait l’objet directement d’un rétablissement de crédits de 50 M€ en provenance de l’ANRU. Ces crédits ont été redéployés vers le compte « Fonds de fonds – quartiers prioritaires » dont le titulaire est la Caisse des dépôts et consignations.
 
@@ -558,7 +531,6 @@ Compte tenu des besoins de financement identifiés pour 2017, les dépenses init
 Cette décision confirme la contribution limitée du CAS PFE au désendettement de l’État. Durant la période 2010-2015, le compte a contribué pour 2,3 Md€ entre 2010 et 2015 au désendettement de l’État, soit moins de 400 M€ par an en moyenne.
 
 <!-- p. 31 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 31 -->
 
 # 3. La qualité de la gestion
 
@@ -573,7 +545,6 @@ Deuxièmement, « ces annulations avaient un caractère largement fictif, compte
 [^32]: 32 Rapport sur les crédits du budget de l’État ouverts par décret d’avance, pp. 45-46. 33 Idem. 34 À titre d’exemple, 894 M€ en AE ont été annulés par le décret d’avance d’octobre. Leur réouverture a été demandée dans le PLFR, déposé six semaines plus tard.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Troisièmement, elle a conduit, pendant quelques mois, à une exécution du CAS PFE avec des crédits d’engagement (AE) qui n’étaient au même niveau que les crédits de paiement (CP). Or la gestion du CAS PFE s’effectue, de manière constante, en AE = CP. Cette modalité a été précisée en 2015 dans le recueil des règles de comptabilité budgétaire pour l’État qui dispose que « par exception, les dépenses retracées sur le compte d’affectation spéciale « Participations financières de l’État » sont exécutées en AE=CP, chaque engagement intervenant au moment de l’appel de fonds ou de la libération des tranches35. ».
 
@@ -588,7 +559,6 @@ Cette recommandation reste d’actualité. Elle n’est cependant pas reprise da
 [^35]: 35 Paragraphe 4.1 du recueil actualisé par l’arrêté du 11 décembre 2015 modifiant l'arrêté du 16 juillet 2014. 36 Par exemple, sous la forme de société publique de gestion des participations, intégralement détenue par l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 33 -->
 
 ### 3.3 Les indicateurs ne permettent pas d’apprécier la performance du CAS
 
@@ -617,7 +587,6 @@ Concernant l’objectif 1- Veiller à l’augmentation de la valeur des particip
 Le taux de rendement de l’actionnaire est négatif. Ce rendement total du portefeuille reflète les évolutions du secteur énergie, en particulier la baisse tendancielle des cours de bourse (effet prix) d’EDF, Engie et
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Areva. Hors énergie, en 2016 comme en 2015, le rendement total pour l’actionnaire serait légèrement positif :
 
@@ -635,7 +604,6 @@ Source : APE
 Cet indicateur vise à apprécier les conditions d’exécution des opérations ainsi que leur caractère opportun. Il est fixé en valeur et en pourcentage en rapportant les produits de cessions effectifs à ceux qui résulteraient si les opérations avaient été effectuées au cours moyen constaté sur les 6 mois précédents et les 6 mois suivants. - pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct et concernant les titres GDF Suez (Engie) ; la seconde a été effectuée par Sogepa et concernait les titres Airbus ; - pour 2015, il s'agit des cessions de titres Safran effectuées en mars et en novembre, ainsi que d’Engie (juin à août) ; - pour 2016, une cession Safran en novembre. La valorisation définitive de l’indicateur ne pourra être effectuée que le 22 mai 2017, soit 6 mois après la cession.
 
 <!-- p. 35 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 35 -->
 
 ##### 3.3.2 La valeur du portefeuille de l’APE n’est pas suffisamment mesurée
 
@@ -654,7 +622,6 @@ Ces informations permettraient de reconstituer ce que seraient les résultats d�
 [^37]: 37 Cour des comptes, L’État actionnaire, Janvier 2017, 271 p., disponible sur www.ccomptes.fr 38 Idem.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 3.4 Des besoins de financement sans précédent qui engendrent un déficit prévisionnel en 2017
 
@@ -677,7 +644,6 @@ En avril 2016, EDF a présenté une trajectoire financière révisée et confirm
 [^39]: 39 La publication de ces comptes combinés reste anormalement tardive. Pour les comptes 2015, celle-ci n’a eu lieu qu’en novembre 2016.
 
 <!-- p. 37 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 37 -->
 
 Les opérations relatives aux recapitalisations dans le secteur de l’énergie sont détaillées en annexe.
 
@@ -696,7 +662,6 @@ De nombreux engagements ont été pris sur le CAS PFE.
 [^40]: 40 231 149 195 droits préférentiels de souscription de la société EDF ont été cédés. Cette opération rapportera à l’État environ 92 millions d’euros.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
  Société pour le Logement Intermédiaire (SLI) : l’État a souscrit en 2015 au capital de la SLI pour un montant de 750 M€ dont 7,11 M€ ont été libérés en 2015 et 16,28 M€ en 2016. Le CAS PFE poursuivra cette année la dotation progressive du fonds. Sur la base de l’exécution 2016, les prochaines libérations interviendront en fonction des besoins.  Société Le Nickel-SLN : afin de permettre le retour à la compétitivité de la SLN au cours du premier semestre 2018 via la réalisation de son plan de performance et de compétitivité, il lui a été accordé un prêt de 200 M€ en juillet 2016 - Hors périmètre APE  Agence française de développement (AFD) : le CAS PFE est mobilisé pour contribuer au renforcement des fonds propres de l’AFD sur la période 2015-2017 à hauteur de 840 M€. L’opération a commencé en 2015 un dernier versement de 280 M€ est prévu en 2017.
 
@@ -707,7 +672,6 @@ De nombreux engagements ont été pris sur le CAS PFE.
  Banque Ouest Africaine de Développement (BOAD) : en 2011, l’État a souscrit à l’augmentation de capital de la BOAD. Les premiers versements ont eu lieu en 2015 et 2016. Les huit derniers versements, d’un montant annuel de 487 836,86 €, auront lieu de 2017 à 2024.
 
 <!-- p. 39 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 39 -->
 
  Société Interaméricaine d'Investissement (SII) : l’État souscrira à l’augmentation en capital de la SII pour un montant total de 11,4 M$. Le premier versement aura lieu en 2017 pour un montant de 5 M$. Les versements suivants s’élèveront à 2 M$ en 2018, 2 M$ en 2019, 1,3 M$ en 2020 puis 0,4 M$ en 2021 et 2022.
 
@@ -726,7 +690,6 @@ En dépenses, il est prévu l’ouverture de 6,5 Md€ de crédits, intégraleme
 [^41]: 41 Au 31 décembre 2016, la valeur du portefeuille coté des entreprises relevant de l’APE s’élevait à 59,8 Md€ (contre 87,6 Md€ au 31 décembre 2010). 42 La valeur des participations de l’État juridiquement cessibles au 31 décembre 2016 est de 30,6 Md€ compte tenu du seuil légal de 70 % de détention pour EDF, 50 % pour ADP et de 33 % pour Engie, même si dans ce dernier cas ce seuil peut –être estimé en droits de vote. 43 Ce montant comprend les opérations relatives à Engie (janvier 2017 pour 1,1 Md€) et PSA (mars 2017 pour 1,9 Md€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Il s’agit donc de la première fois depuis la création du compte :
 
@@ -739,7 +702,6 @@ Cette situation exceptionnelle nécessitera de mobiliser le solde du CAS PFE (cf
 En cas de besoin supérieur aux recettes envisagées, il sera nécessaire de procéder à des cessions plus importantes qu’envisagé –alors que celles-ci sont déjà ambitieuses - ou de solliciter un abondement du budget général, à ce stade non prévu.
 
 <!-- p. 41 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 41 -->
 
 # 4. Les recommandations de la Cour
 
@@ -758,7 +720,6 @@ Recommandation n° 2 : distinguer, dans deux sections au sein du CAS PFE, en rec
 Recommandation n° 3 : Remplacer à terme rapproché les indicateurs actuels par les trois indicateurs suivants : évolution de la valeur économique des entreprises, plus-values et moins-values de cessions, et dividendes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Annexe
 
@@ -775,7 +736,6 @@ L’État, ainsi que Commissariat à l'énergie atomique et aux énergies altern
 L’État a enfin l’intention, conformément aux dispositions de l’article 236-6 du règlement général de l’AMF, de déposer un projet d’offre publique de retrait avec intention de retrait obligatoire visant les actions d’AREVA SA. Sous réserve de l’avis de l’expert indépendant désigné par le conseil d’administration d’AREVA SA dans le cadre de cette offre et de la décision de conformité de l’AMF, le prix de cette offre publique et, le cas échéant, du retrait obligatoire, sera de 4,5€ par action AREVA SA, conformément au prix retenu dans le cadre de l’augmentation de capital. Cette opération peut être évaluée à ce stade à un montant de 290 M€ suite au prix par action annoncé par Areva dans sa communication du 11 janvier 2017 et interviendra postérieurement à l’augmentation de capital.
 
 <!-- p. 43 -->
-<!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 43 -->
 
 Le 22 avril 2016, EDF a présenté une trajectoire financière révisée et confirmé la stratégie de long terme, CAP 2030, validée par le conseil d’administration du groupe en 2015. L’entreprise a en outre décidé de mettre en œuvre un plan d’économies importantes, qui permettra de préserver sa rentabilité et sa capacité d’autofinancement face à la baisse des prix de marché, ainsi qu’un plan de cession conséquent qui contribuera au financement de ses investissements. Dans ce contexte, EDF a en outre estimé nécessaire de prendre des mesures de renforcement de son bilan pour lui permettre de continuer à financer ses investissements dans de bonnes conditions, y compris si les conditions de marché se dégradaient. L’État a ainsi annoncé le 22 avril 2016 qu’il souscrirait à hauteur de 3 Md€ à l’augmentation de capital d’un montant de 4 Md€ annoncée par EDF. Cette annonce a été confirmée le 13 février 2017 suite à la décision prise par le conseil d’administration d’EDF d’engager cette augmentation de capital avant la fin du premier trimestre 2017.
 

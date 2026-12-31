@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 1 -->
 
 # Mission Administration générale et territoriale de l’État
 
@@ -31,14 +30,12 @@ errata: []
 # 2020
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 3 -->
 
 # Avant-propos
 
 En application des dispositions des articles L. 143-1 et L. 143-4 du code des juridictions financières, la Cour rend publiques ses observations et ses recommandations, au terme d’une procédure contradictoire qui permet aux représentants des organismes et des administrations contrôlées, aux autorités directement concernées, notamment si elles exercent une tutelle, ainsi qu’aux personnes éventuellement mises en cause de faire connaître leur analyse.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Administration générale et territoriale de l’État
 
@@ -53,7 +50,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 Source : Cour des comptes
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 5 -->
 
 # Synthèse
 
@@ -64,7 +60,6 @@ La particularité de la mission AGTE réside dans son rôle de fonction support 
 [^1]: 1 Cour des comptes, rapport public thématique, novembre 2011, La mise en œuvre de la LOLF, un bilan pour de nouvelles perspectives.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’ensemble de ces mouvements explique la quasi-totalité de la hausse des crédits de paiement de la mission AGTE qui s’élèvent en LFI 2020 à 3 970,36 M€ en CP, en hausse de 40 % par rapport à la LFI précédente (2 835,99 M€ en CP). Les dépenses traduisent cette hausse dans une moindre mesure (+ 37 % par rapport à 2019) et s’établissent à 3 873,5 M€ en CP.
 
@@ -73,7 +68,6 @@ L’exécution 2020 a été marquée par ces changements mais également par la 
 La mission AGTE a réussi, malgré la crise à tenir le cadre d’exécution qui lui était fixé, des crédits ont été rendus en LFR, correspondant essentiellement aux mises en réserve effectuées en début d’exercice. Le programme 216 – CPPI a utilisé la fongibilité asymétrique pour faire face aux dépenses imprévues et la consommation des crédits a été particulièrement soutenue. La soutenabilité de court terme, c’est-à-dire celle qui s’envisage sur l’année suivante, est maîtrisée mais une attention doit être portée aux années qui suivent comme en témoigne la forte hausse des restes à payer de la mission. Cette hausse, si elle s’explique par les changements de périmètre, doit être mise en regard de la capacité à faire des directions en charge de ces projets immobiliers et informatiques notamment. Plusieurs projets d’ampleur portés par la mission comme la construction du site unique de la direction générale de la sécurité intérieure (DGSI) ou le réseau radio du futur apparaissent particulièrement critiques.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 7 -->
 
 Plusieurs points d’attention soulignés sont en lien avec la question de la soutenabilité. L’évolution des emplois et des dépenses de personnel des préfectures est marquée par des dynamiques multiples (plan préfecture nouvelle génération, organisation territoriale de l’État, création des espaces France Services, annonces récentes par le Premier ministre de création de 2 500 emplois pour « réarmer l’État dans les territoires »). La consolidation des besoins en matière de crédits immobiliers devient urgente pour la mission dont les besoins et les risques associés, exprimés à travers un nouveau SPSI, ne sont pas encore finement estimés. De la même manière, et dans l’hypothèse d’une mise en œuvre de la recommandation formulée par la Cour2 de supprimer le budget spécial de la préfecture de police porté par la Ville de Paris, les conséquences sur les programmes 354 – AT et 216 - CPPI d’une telle suppression ne sont pas anticipées. Enfin, après trois années d’activité, la commission du contentieux du stationnement payant aurait vocation à rejoindre le programme 165 – Conseil d’État et autres juridictions administratives dédié aux juridictions administratives., même si cette année, la Cour ne reconduit pas formellement cette recommandation.
 
@@ -82,7 +76,6 @@ La démarche de performance de la mission se structure mais, pour le programme 2
 [^2]: 2 Cour des comptes, rapport public thématique, décembre 2019, La Préfecture de police de Paris, réformer pour mieux assurer la sécurité de l’agglomération parisienne.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -99,7 +92,6 @@ Recommandation n°  4 (secrétaire général du ministère de l’intérieur) : 
 #### Recommandation n° 6 (RPROG 216 – CPPI) : Utiliser les résultats des indicateurs de performance en cours de gestion afin d’en faire de réels instruments de pilotage.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 9 -->
 
 # Sommaire
 
@@ -118,7 +110,6 @@ Recommandation n°  4 (secrétaire général du ministère de l’intérieur) : 
 #### 3.1 Les opérateurs et les taxes affectées ............... 57 3.2 L’analyse de la performance ........................... 60
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 11 -->
 
 # Introduction
 
@@ -135,7 +126,6 @@ L’estimation du surcoût net de la crise pour la mission est de 49,92 M€ ce 
 Après une analyse de l’exécution budgétaire, certains points d’attention par programme sont soulignés. La dernière partie de l’analyse est consacrée aux opérateurs et à l’analyse de la performance de la mission.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 13 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -154,7 +144,6 @@ Ce nouveau programme doit offrir un cadre budgétaire unique pour l’État terr
 [^3]: 3 Circulaire n°6104-SG du 2 août 2019 relative à la constitution de secrétariats généraux communs aux préfectures et aux directions départementales interministérielles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 C’est pourquoi, au-delà de la fusion des deux programmes, des transferts étaient prévus au stade de la LFI. Pour un montant total de 126,46 M€ de crédits entrants et 8,87 M€ de crédits sortant et 1 816 ETPT entrants et 38 ETPT sortants, ils concernent essentiellement les transferts nécessaires à la création des SGC4 (104,45 M€ et 1 803 ETPT). La mise en œuvre de ces SGC, initialement prévue à partir de juin 2020 ayant été décalée, un rétro-transfert5 est intervenu en gestion. Les autres transferts entrants concernent notamment l’extension des crédits de fonctionnement de l’ancien programme 333 – Moyens mutualisés des administrations déconcentrées aux territoires ultra-marins, tandis que les transferts sortants principaux concernent le rattachement au programme 216 – CPPI des médecins de prévention, infirmiers et secrétaires médicaux et les projets informatiques dans le cadre de la création de la direction du numérique (DNUM).
 
@@ -165,7 +154,6 @@ Une trentaine de transferts entrants sont intervenus en LFI s’agissant du prog
 [^4]: 4 Ces transferts proviennent des programmes 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables (Mission Écologie, développement et mobilité durables), 215 – Conduite et pilotage des politiques de l’agriculture, 206 – Sécurité et qualité sanitaires de l’alimentation (Mission Agriculture, alimentation, forêt et affaires rurales), 134 – Développement des entreprises et régulations (Mission Économie) et 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative (Mission Solidarité, insertion et égalité des chances). 5 Décret n°2020-1015 du 7 août 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 15 -->
 
 Ces trois mouvements appellent les observations suivantes :
 
@@ -178,7 +166,6 @@ Rapportés à la LFI précédente de la mission Administration générale et ter
 [^6]: 6 537,45 M€ correspondant aux CP de la LFI 2019 des programmes 333 et 560, 37 M€ de mesures de périmètre sur l’ensemble de la mission.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### 1.1.2 Les sous-jacents de la programmation initiale des crédits
 
@@ -193,7 +180,6 @@ L’exercice de programmation du T2 du programme 354 – Administration territor
 [^7]: 7 L’année 2020 était concernée par l’organisation de trois scrutins : les élections municipales prévues initialement les 15 et 22 mars, les élections sénatoriales en septembre et la seconde consultation sur l’accession de la Nouvelle-Calédonie à la pleine souveraineté le 6 septembre.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 17 -->
 
 ### 1.1.2.2 Les ressources attendues
 
@@ -214,7 +200,6 @@ Le rétablissement de crédits est une procédure comptable d’atténuation d�
 Les responsables de programme font néanmoins état de leur difficulté à rétablir les crédits liés aux indus de paye. En effet, chaque indu de paye est nominatif et il est nécessaire de le retrouver dans Chorus via un numéro de pièce. Afin de reconstituer une somme à rétablir dont le montant peut-être significatif au niveau du responsable de programme, il convient de réunir des dossiers de plusieurs milliers de lignes car les indus de paye font souvent l’objet d’une procédure de paiement étalée dans le temps. Ainsi, un montant à rétablir correspondant à un indu de paye peut générer dans l’outil des dizaines de lignes comptables. Ces recherches sont particulièrement chronophages et nécessitent des agents parfaitement formés sur l’outil. Le gain budgétaire est faible par rapport au temps de travail mobilisé.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le CBCM a proposé à la direction du budget de mettre en place une procédure d’automatisation des rétablissements de crédits dès lors que ceux-ci sont parvenus sur le compte d’attente et que le programme concerné est déjà identifié. Cette automatisation nécessite, selon le CBCM l’évolution des outils financiers pour laquelle seule l’agence pour l'informatique financière de l'État (AIFE) semble disposer de l’expertise technique nécessaire. Il apparaît nécessaire, de poursuivre ce travail de réflexion en lien avec les acteurs concernés pour permettre la simplification des manipulations techniques liées à la procédure de rétablissement de crédits.
 
@@ -229,7 +214,6 @@ La CBCM près le ministère de l’intérieur a émis un avis favorable pour les
 [^8]: 8 Responsable de la fonction financière ministérielle – article 69 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 19 -->
 
 ## 1.2 La gestion des crédits et sa régularité
 
@@ -240,7 +224,6 @@ L’exécution des crédits a été marquée par la crise dont les impacts sont 
 Source : Cour des comptes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 1.2.1 L’exécution des crédits de la mission
 
@@ -275,7 +258,6 @@ Les crédits non consommés de 100,3 M€ par rapport aux crédits disponibles s
 La mise en réserve a été réalisée conformément aux instructions de la direction du budget, à hauteur de 0,5 % pour les dépenses de personnel et 4 % pour les autres titres, et les responsables des programmes 216 – CPPI et 354 – ATE y ont ajouté une réserve ministérielle sur les crédits HT2. La crise sanitaire et les attentats terroristes de la fin d’année ont eu des conséquences sur le dégel de cette réserve.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 21 -->
 
 ##### Graphique n° 3 : La réserve de précaution et son utilisation pour la mission AGTE en 2020
 
@@ -300,7 +282,6 @@ La réserve totale de la mission, tous titres confondus s’établit à 70 M€ 
 Le programme 354 – ATE n’a pas sollicité de dégel en titre 2. En hors titre 2, la loi de finances rectificative n° 2020-1473 du 30 novembre 2020 a procédé à l’annulation des crédits à hauteur de 21,19 M€ en AE et 15,93 M€ en CP. Ces crédits ne constituent pas l’intégralité de la réserve initiale puisque le programme a bénéficié d’un dégel partiel (6 M€) validé par le tamponné n° 27 du 16 novembre 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### 1.2.3 L’utilisation de la fongibilité asymétrique dans les programmes 232 – VPCA et 216 - CPPI
 
@@ -319,7 +300,6 @@ Les surcoûts engendrés par la crise sanitaire ont nécessité l’ouverture de
 Le responsable du programme n’est donc pas en mesure d’estimer le surcoût ou les économies éventuellement constatées du fait de la crise. Il indique toutefois dans sa réponse que deux dépenses supplémentaires, inscrites au plan de relance, concernent le programme pour un montant total de 1,71 M€ (0,84 M€ pour des travaux liés au déménagement de la commission nationale des comptes de campagne et des financements politiques et 0,87 M€ pour le projet de système d’information relatif aux élections). Ces dépenses qui étaient déjà prévues ont surtout bénéficié du véhicule budgétaire du plan de relance (cf. 1.4.4).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 23 -->
 
 ### 1.2.4.2 Programme 354 – Administration territoriale de l’État
 
@@ -338,7 +318,6 @@ Pour ce programme, la gestion budgétaire 2020 a été fortement marquée par la
 Ces surcoûts concernent essentiellement le fonctionnement courant pour un surcoût net de 28,9 M€ en AE et de 29 M€ en CP. Il s’agit d’abord de l’acquisition de matériel de protection individuelle (gel hydro-alcoolique, masques, plexiglas…) pour un montant de 13,8 M€. Il s’agit ensuite des investissements centraux pour répondre à l’accélération des besoins en matière de travail à distance révélés par la crise sanitaire. Cela a concerné, d’une part, l’acquisition de 18 000 PC portables pour favoriser le télétravail (20 M€) et, d’autre part, l’acquisition de 370 terminaux de visioconférence pour faciliter les échanges à distance dans les DDI (4 M€). S’y ajoutent les surcoûts informatiques supportés par les BOP déconcentrés qui ont pu prendre sous plafond un certain nombre d’acquisitions de postes informatiques notamment. Il s’agit enfin de la prise en charge des frais de restauration forfaitaires au bénéfice des agents travaillant sur site en l’absence de dispositif de restauration collective pour la période de confinement conformément au décret du 7 avril 2020. Celui-ci prévoit une prise en charge à hauteur de 17,5 € par jour et par agent éligible. Le coût de cette prise en charge s’élève à 2,5 M€ en AE et en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ces surcoûts sont compensés par la sous-consommation constatée sur plusieurs postes de dépenses du fait des confinements successifs (l’affranchissement ; les fournitures de bureaux et de papier ; les solutions d’impression et de reprographie ; la restauration collective ; l’organisation des formations et des concours et les frais de formation et de concours; les frais de changement de résidence; les transports de personne ; les frais de représentation et de communication des services et des membres du corps préfectoral ; l’acquisition de véhicules et les frais liés aux véhicules ; les frais de péage et de parking) pour 11,3 M€ environ.
 
@@ -353,7 +332,6 @@ Pour les 28,6 M€ de surcoûts constatés en HT2, 22 M€ ont été pris en cha
 -de la reprogrammation des prévisions de la consommation des BOP déconcentrés au cours du dernier quadrimestre de la gestion 2020. La sous-consommation des BOP déconcentrés en raison des périodes de confinement a permis au responsable de programme (RPROG) de faire remonter des crédits qu’il a réalloués pour financer les surcoûts liés à la crise sanitaire, et portés par le BOP central ; - de la dotation revue à la baisse sur le BOP du programme national d’équipement qui a permis de dégager des marges de manœuvre d’environ 4 M€. Ces crédits ont été réorientés par le RPROG afin de prendre en charge une partie des surcoûts de fonctionnement courant financés par le BOP central ; - des ressources dégagées par le RPROG au cours de la gestion en affectant les crédits libres d’emploi issus des attributions de produit vers le financement des surcoûts de la crise sanitaire.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 25 -->
 
 Le dégel de la réserve de précaution accordé au programme 354 - ATE en fin d’année 2020, à hauteur de 6 M€, a permis de financer l’intégralité des surcoûts restant liés à la crise sanitaire. L’impact de la crise reste mesuré au regard des crédits du programme (1,5 % des crédits exécutés).
 
@@ -374,7 +352,6 @@ Les surcoûts constatés ont trait aux achats informatiques (achats de postes po
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### 1.2.5 La récurrence de mouvements inadaptés
 
@@ -395,7 +372,6 @@ Le programme 216 - Conduite et pilotage des politiques de l’intérieur bénéf
 [^9]: 9 Mission Cohésion des territoires.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 27 -->
 
 L’article 17 de la LOLF dispose notamment que les règles relatives aux fonds de concours sont applicables aux attributions de produits. Le même article dispose, par ailleurs, que les fonds de concours sont constitués « par des fonds à caractère non fiscal versés par des personnes morales ou physiques ». Or si les produits attribués sont bien la contrepartie des prestations fournies par l’État, en l’espèce la DGCL (qui prépare les travaux et délibérations du Comité des finances locales et en exécute les décision), les fonds ne proviennent pas d’un tiers puisqu’ils ne quittent jamais la caisse de l’État.
 
@@ -410,7 +386,6 @@ En 2020, les modalités de perception de l’attribution de produit relative au 
 [^10]: 10 Communication du Procureur général près la Cour des comptes n° 61-169 du 30 mai 2011. 11 860 359 en 2019, 754 567 € en 2018 et 692 751 € en 2017.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Recommandation n° 3. (RPROG 122 – Concours spécifiques et administration, RPROG 216 - CPPI et Direction du budget) Revoir les modalités de financement du comité des finances locales et de l’observatoire des finances et de la gestion locale, afin de les mettre en adéquation avec les dispositions de la LOLF
 
@@ -423,7 +398,6 @@ Les changements de périmètres et de maquette déjà exposés et qui concernent
 Source : Cour des comptes – données Chorus
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 29 -->
 
 ### 1.3.1 Comparaison entre la loi de programmation des finances publiques et l’exécution 2020
 
@@ -445,7 +419,6 @@ La comparaison entre l’exécution 2020 et la loi de programmation des finances
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### 1.3.2 L’évolution des dépenses par titre
 
@@ -456,7 +429,6 @@ Source : Cour des comptes – données Chorus
 La structure de la mission, restée relativement stable depuis 2015 par titre de dépense, connaît des changements liés à l’évolution des périmètres des programmes. La part des dépenses de personnel diminue et passe de 70 % des crédits de la mission à 62 % tandis que celle des crédits de fonctionnement augmente de 10 points de 21 à 31 % des dépenses. Les crédits d’investissement et d’intervention représentant respectivement 2 et 6 % des dépenses en 2019 passent à 3 et 4 % des crédits en 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 31 -->
 
 ### 1.3.3 Emplois et dépenses de personnel
 
@@ -473,7 +445,6 @@ Le plafond d’emplois des opérateurs et son exécution sont stables depuis 201
 [^12]: 12 Pour l’année 2020, seul le programme 216 – CPPI a été soumis à l’application de l’article 11 avec la baisse du plafond de 146 ETPT sur ce motif.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### Graphique n° 7 : Plafond d’emplois et exécution de 2019 à 2020 pour les opérateurs (en ETPT)
 
@@ -486,7 +457,6 @@ Le programme 216 – CPPI réalise quant à lui le schéma prévu à la baisse d
 [^13]: 13 Le ministère de l’intérieur a été doté de 100 postes dédiés à la lutte contre la radicalisation dont 50 pour la mission AGTE, 10 sur le programme 354 – ATE dont 5 en gestion 2020. Ces décisions sont intervenues à la suite des attentats de Nice et Conflans-Sainte-Honorine.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 33 -->
 
 <!-- tableau id=p033-t199 pages=33 -->
 - **Titre** : Graphique n° 8 : Schéma d’emplois de la mission de 2017 à 2020 (en ETP)
@@ -523,7 +493,6 @@ Par ailleurs, le programme 216 – Conduite et pilotage des politiques de l’in
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’évolution des dépenses de fonctionnement doit s’apprécier à l’aune des modifications de périmètre intervenues au sein de la mission et du calendrier électoral d’une part, mais également, en exécution, à travers les ressources attendues en gestion qu’il s’agisse des reports pour le programme 232 –Vie politique, culturelle et associative ou des fonds de concours et attributions de produit pour le programme 354 – Administration territoriale de l’État essentiellement. Enfin, la crise a eu un impact sur les dépenses de fonctionnement qui a déjà été évoqué (cf. 1.2.4).
 
@@ -536,7 +505,6 @@ L’évaluation des économies générées s’appuie actuellement sur les gains
 Au 30 juin 2020, le ministère affiche 51,5 M€ d’économies budgétaires. Le détail par programme et par domaine d’achat figure dans le tableau infra. Pour le programme 216 - CPPI, le montant des économies s’élève 15,8 M€, il est de 0,5 M€ pour le programme 354 – ATE pour 4,8 M€ espérés et de 0,1 M€ pour le programme 232 – VPCA.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 35 -->
 
 <!-- tableau id=p035-t200 pages=35 -->
 - **Titre** : Tableau n° 6 : Économies budgétaires liées à la mise en œuvre du SAILMI au 30 juin 2020
@@ -571,7 +539,6 @@ Elle serait également facteur d’économies (frais d’impression et d’affic
 Pour les élections européennes de 2019, comme pour tous les scrutins généraux depuis 2015, le ministère de l'intérieur a proposé, parallèlement à la diffusion de la propagande par voie postale et pour les candidats volontaires, un dispositif de mise en ligne de leurs circulaires sur le site du ministère de l’intérieur. Cette possibilité a également été offerte aux candidats au second tour des élections municipales de 2020 dans les communes de 2500 habitants et plus.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 La mise en ligne des circulaires offre aux candidats la possibilité
 
@@ -597,7 +564,6 @@ Le programme 354 – ATE concentre 34 % des CP d’investissement de la mission 
 Une attention particulière doit être attachée à l’exécution des crédits d’investissement du programme 216 – CPPI qui exécute 55 % des AE et CP d’investissements après une année 2019 marquée par la sous-exécution des CP (31,6 %). Cette sous-exécution a des conséquences sur la gestion future, tant en terme de soutenabilité que de capacité à faire des directions en charge des crédits.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 37 -->
 
 ### 1.3.6 Les dépenses d’intervention
 
@@ -618,7 +584,6 @@ Les dépenses d’intervention relèvent des programmes 232 –Vie politique, cu
 La programmation initiale 2020 pour le BOP FIPD s’élevait après réserve à 66,09 M€ en AE - CP, complétée par un report de crédits de 4,64 M€ en CP pour l’apurement des restes à payer. En fin de gestion, une allocation exceptionnelle sur le BOP de 10 M€ au titre de la sécurisation des établissements scolaires et des sites sensibles à la suite des attentats de Conflans-Sainte-Honorine et de Nice a donné lieu le 25 novembre à la délégation de crédits à destination des préfectures de département. Une seconde allocation de 0,3 M€ en AE a également été attribuée en décembre pour l’activité de l’unité de « contre-discours ». La consommation 2020 est de 70,75 M€ en AE et 64,45 M€ en CP. L’augmentation des restes à payer au 1er janvier 2021 s’élève à 34 M€ contre 27,7 M€ en 2019 et résulte pour partie de l’allocation exceptionnelle de 10 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -637,7 +602,6 @@ Les programmes 354 – Administration territoriale de l’État connait des rest
 S’agissant du programme 216 – Conduite et pilotage des politiques de l’intérieur (736,97 M€ contre 620,4 M€ en 2019), la part des crédits immobiliers recule (70 % contre 91 % en 2019) au profit des crédits informatiques. Ils expliquent la hausse des restes à payer cette année puisque les transferts se sont accompagnés du transfert des engagements sur les années suivantes. Au 1er janvier 2020, les restes à payer informatique s’élevaient à 209,03 M€ dont 181,94 M€ issus des transferts. À la fin de l’année, le BOP SIC compte 156,37 M€ de restes à payer.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 39 -->
 
 ##### Graphique n° 9 : Évolution des restes à payer du programme 216 - CPPI
 
@@ -684,7 +648,6 @@ La prise à bail de surfaces supplémentaires à Lumière correspond notamment :
 - en ce qui concerne l’avenant n° 7 : à l’installation des équipes du réseau radio du futur (RRF), chargées de mettre en place un réseau radio de haut débit, commun aux services de police, de gendarmerie et à la sécurité civile, et, dans le cadre du développement des missions du SCRT (service central du renseignement territorial), à l’implantation sur ce site de la direction centrale de sécurité publique (DCSP) ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - s’agissant de l’avenant 8 : à l’installation du service statistique ministériel de la sécurité intérieure (SSMSI), de la médiation du crédit et du service dit « Circassiens » (en charge des problématiques liées aux activités foraines) ; le départ de ces deux services du site d’Oudinot est en effet rendu nécessaire par l’agrandissement des surfaces hébergeant la mission interministérielle de vigilance et de lutte contre les dérives sectaires ;
 
@@ -705,7 +668,6 @@ Le montant des restes à payer présente un risque dès lors qu’il fige une pa
 À la fin de l’année 2017, le ministère de l’intérieur a finalisé un nouveau schéma pluriannuel de stratégie immobilière (SPSI) couvrant la période 2017-2023, avec certaines actions à l’horizon de 2030, sous la forme des trois axes stratégiques suivants :
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 41 -->
 
 - recentrer à Beauvau les seules fonctions stratégiques et d’état-major du ministère,
 
@@ -724,7 +686,6 @@ Cette forte progression est liée à la création de la direction du numérique 
 L’exercice de programmation 2020 s’est avéré complexe car les crédits ont été transférés en masse par chaque responsable de programme budgétaire sans répartition préalable des crédits par nature. Dès lors, la programmation des crédits a été construite sur la base de l’ancienne nomenclature du BOP SIC du programme 216 - CPPI. Aux briques techniques déjà existantes (infrastructures, réseaux et télécoms, postes de travail et licences, hébergement, applications, soutien et pilotage, réseau radio du Futur) ont été intégrées à la programmation les activités budgétaires suivantes : sac à dos numérique, vidéoprotection, réseau INPT et innovation et transformation numérique. Ces nouvelles catégories de dépenses représentent 24 % en AE et 29 % de la programmation budgétaire 2020.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En outre, la prévision était volontariste en limitant la part des dépenses de fonctionnement (65 % des AE et 66 % des CP) pour préserver les dépenses d’investissement avec 35 % des AE et 34 % des CP en raison des nombreux travaux de refonte d’applications majeures, notamment le SI élection. Mais en exécution la part des dépenses de titre 3 est nettement supérieure à la projection puisqu’elle représente 74 % des AE et 73 % des CP. L’écart s’explique notamment par l’acquisition des postes de travail et licences. Le montant programmé (6 M€ en AE et 5,8 M€ en CP) a été multiplié par 2 en cours d’exécution (13,62 M€ en AE et 13,75 M€) pour équiper les agents dans le contexte de crise sanitaire.
 
@@ -739,7 +700,6 @@ En matière informatique, le budget 2021 programmé sur le 216 - CPPI est infér
 Par ailleurs, sont inscrits dans ce même programme, au titre des projets de modernisation des emprises immobilières du ministère de l’intérieur, 180,4 M€ en AE et 180,6 M€ en CP en 2021 comprenant des projets divers concernant pour une large part la mission AGTE. Ils sont détaillés au point 2.2 mais ne permettent pas de détourer précisément les crédits qui relèvent de la mission AGTE. Ce travail est en cours entre le responsable de programme et la direction du budget.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 45 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -754,7 +714,6 @@ Les emplois des préfectures sont en constante évolution sous l’effet des pla
 [^14]: 14 Sécurité et ordre public, contrôle de légalité et contrôle budgétaire des collectivités territoriales, lutte contre la fraude, coordination territoriale de la mise en œuvre des politiques publiques.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les redéploiements d’effectifs sont sous la responsabilité des préfets de région en tant que responsables de BOP. Ils disposaient déjà d’une réserve régionale d’emplois et à compter de 2021, est créé le mécanisme de « rétribution départementale d’emplois » pour renforcer les moyens consacrés aux fonctions « métiers » des services déconcentrés départementaux15.
 
@@ -767,7 +726,6 @@ Les espaces France Services ont pour mission de donner une information de premie
 [^15]: 15 Circulaire du 23 décembre 2020 de la directrice générale de l’administration et de la fonction publique et de la directrice du budget, création de la rétribution départementale d’emplois et reconduction en 2021 de la réserve régionale d’emplois. 16 Création des SGC et transfert des missions relatives à la jeunesse, à la vie associative, à l’engagement et aux sports au 1er janvier 2021, création des directions régionales de l’économie, de l’emploi, du travail et des solidarités et des directions départementales de l’emploi, du travail, des solidarités et de la protection des populations ainsi que la mise en place des plateformes « services de main d’œuvre étrangère » au 1er avril 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 47 -->
 
 Ces missions s’exercent a minima pour les services relevant de
 
@@ -792,7 +750,6 @@ Outre l’investissement du corps préfectoral, le déploiement du dispositif Fr
 Les préfectures organisent la formation métier des agents France Services. Le coût de fonctionnement des structures France Services accueillies en sous-préfecture est assuré par le ministère de l’intérieur.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ## 2.2 La nécessité de connaître et de consolider les besoins en matière de crédits immobiliers
 
@@ -805,7 +762,6 @@ Du côté de l’administration centrale, le renforcement des services spéciali
 [^17]: 17 Ainsi, une mesure nouvelle pluriannuelle a été décidée pour un montant de 7,6 M€, dont 2,5 M€ en 2020, 2,5 M€ en 2021 et 2,6 M€ en 2022. En mai 2020, la DMAT a recensé 10,5 M€ de besoins en la matière, dont 6,6 M€ considérées par les SGAR comme prioritaires.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 49 -->
 
 Au-delà des décisions affectant les contours du patrimoine immobilier, l’objectif du responsable de programme est d’assurer la pérennité et la sécurité du patrimoine existant, voire d’en améliorer les performances énergétiques et la fonctionnalité. Or, les crédits immobiliers dédiés à l’existant font l’objet d’un double mécanisme d’éviction. Le premier tient à l’augmentation progressive de la masse salariale qui engendre un effet d’éviction général sur les crédits HT2. Le second se manifeste par la prééminence des grands projets laissant peu de marges pour le socle nécessaire à la maintenance appréciée au sens large (GER19 et entretien).
 
@@ -816,7 +772,6 @@ La DEPAFI, sous l’impulsion de la direction de l’immobilier de l’État, s�
 [^18]: 18 24,9 M€ pour le bâtiment Optimum sur les exercices 2017 à 2020, 11 M€ pour les locaux d’Asnières répartis sur les programmes 216 – CPPI et 176 – Police nationale. 19 Gros entretien et renouvellement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Projet de site unique pour la DGSI
 
@@ -833,7 +788,6 @@ La consolidation des besoins budgétaires en matière immobilière pour la missi
 [^20]: 20 Mission Action et transformation publique.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 51 -->
 
 En 2021, sont en effet inscrits au titre des projets de modernisation des emprises immobilières du ministère de l’intérieur, 180,4 M€ en AE et 180,6 M€ en CP en 2021 comprenant les projets suivants :
 
@@ -846,7 +800,6 @@ Il s’agit de la rénovation de l’immobilier des secrétariats généraux pou
 En 2019, la Cour recommandait au secrétaire général du ministère de l’intérieur de procéder à cette consolidation des besoins de financement s’agissant à la fois des projets structurants et de l’entretien du parc immobilier. Dans sa réponse à la présente note, le secrétaire général regrette cette « fragmentation des financements immobiliers » qui perturbe le pilotage des dépenses. Elle peut même être à l’origine d’une sous-budgétisation puisque le responsable du programme 216 – CPPI indique dans sa réponse que le montant prévu pour l’immobilier des SGAMI en 2021 ne permet pas de couvrir l’ensemble des restes à payer. La programmation pour 2022 identifie des mesures nouvelles mais le responsable de programme n’indique pas si celles-ci seront de nature à répondre au besoin du parc. C’est pourquoi la Cour maintient sa recommandation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### Recommandation n° 4. (SGMI) : Consolider les besoins de financement des différents projets immobiliers et de la stratégie d’entretien du parc immobilier de la mission AGTE et les mettre en regard des crédits disponibles au titre de la loi de programmation des finances publiques.
 
@@ -861,7 +814,6 @@ Cette solution n’a pour l’instant pas été retenue et conduit au maintien d
 [^21]: 21 Missions relatives à la coordination zonale de la politique d’immigration, la prévention de la radicalisation et de la délinquance, la prévention des crises, le GUDA. 22 « La préfecture de police de Paris, réformer pour mieux assurer la sécurité dans l’agglomération parisienne », rapport public thématique, Cour des comptes, décembre 2019, p. 88.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 53 -->
 
 Une difficulté supplémentaire tient à la méconnaissance par le responsable de programme des montants consacrés à ces missions par la Ville de Paris et par conséquent, le manque de transparence de ces moyens pour la représentation nationale.
 
@@ -878,7 +830,6 @@ La proposition de loi relative à la sécurité globale contient une disposition
 [^23]: 23 Budget initial 2018 du budget spécial de la Ville de Paris, p. 252. 24 La direction de la police générale (DPG) et la direction des transports et de la protection du public (DTPP).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### Recommandation n° 5. (RPROG 307 – ATE – RPROG 216 - CPPI) : Retracer les moyens extrabudgétaires portés par le budget spécial de la préfecture de police (Ville de Paris) relevant des actions du programme 354 – ATE et 216 – CPPI.
 
@@ -895,7 +846,6 @@ De l’analyse des chiffres ci-dessus, il ressort que le nombre de requêtes enr
 [^25]: 25 Article 63 de la loi n°2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM).
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 55 -->
 
 La Cour avait formulé au titre de l’exercice 2019, une recommandation visant à rattacher la CCSP et les dépenses qui s’y rapportent au programme 165 – Conseil d’État et autres juridictions administratives de la mission Conseil et contrôle de l’État. En réponse à cette recommandation, le Conseil d’État a fait valoir cette année d’une part que les juridictions administratives spécialisées gagnaient à être rattachées au programme portant la politique publique à laquelle elles se rapportent et d’autre part, que la mise en œuvre de cette recommandation se heurtait à des difficultés pratiques accrues par la récente décision du Conseil constitutionnel26 jugeant contraire à la Constitution l’obligation de paiement préalable à la contestation des forfaits post-stationnement.
 
@@ -904,7 +854,6 @@ La Cour, peu convaincue par l’argument relatif à la doctrine d’affectation 
 [^26]: 26 Décision n°2020-855 QPC du 9 septembre 2020.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 57 -->
 
 # 3 AUTRES ÉLÉMENTS EN VUE DE L’ÉVALUATION BUDGÉTAIRE D’ENSEMBLE
 
@@ -925,7 +874,6 @@ S’agissant de la mission de police administrative, les agents en télétravail
 [^27]: 27 Le bulletin B2 contient les condamnations sensibles et sa transmission n’est possible que pour les personnes autorisées.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 25 mars au 28 avril ce qui a empêché l’établissement de procéder aux enquêtes de moralité nécessaires à la délivrance et au renouvellement des titres.
 
@@ -942,7 +890,6 @@ L’agence nationale des titres sécurisés (ANTS) est un établissement public 
 Cependant, les sommes perçues au titre de la redevance destinée à couvrir en partie les frais d’acheminement des certificats d’immatriculation des véhicules (décret n° 2008-850 du 26 août 2008) ne lui sont pas versées directement. Elles transitent par une attribution de produits (décret n°2008-1535 du 22 décembre 2008) et sont reversées, depuis le programme 354 - ATE, à l’ANTS. En 2020, cette dernière a perçu également, au titre du programme 349 - Fonds pour la transformation de l’action publique (FTAP), 1,25 M€ pour le projet « France Identité Numérique » éligible au FTAP.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 59 -->
 
 <!-- tableau id=p059-t187 pages=59 -->
 - **Titre** : Tableau n° 9 : Évolution des dépenses de l’ANTS (2016 – 2020)
@@ -975,7 +922,6 @@ Le tableau ci-dessous retrace l’évolution des emplois entre 2019 et 2020 :
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Quant à la relation avec les usagers, après une phase de transformation en 2018, le centre de contact citoyen fonctionne sous la forme d’un centre d’appels téléphoniques. Ses effectifs sont passés de 47 téléconseillers en août 2016 à plus de 250 à décembre 2020.
 
@@ -998,7 +944,6 @@ La crise sanitaire liée à la covid-19 a perturbé significativement le fonctio
 Les NEB précédentes soulignaient l’effort de l’administration pour compléter la démarche de performance tout en insistant sur la nécessité de renforcer le lien entre cette dernière et les hypothèses de budgétisation. Les résultats des indicateurs des programmes 354 - Administration territoriale de l’État et 216 -  Conduite et pilotage des politiques de l’intérieur sont reportés ci-après. Le programme 232 - Vie politique, cultuelle et associative n’a pas encore consolidé le coût des dernières élections.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 61 -->
 
 ### 3.2.1 Programme 354 – Administration territoriale de l’État
 
@@ -1015,7 +960,6 @@ L’objectif « Optimiser les conditions de délivrance de titres fiables et l�
 - la mesure de la performance relative aux délais de délivrance des titres (pour les passeports biométriques, les cartes nationales d’identité et les permis de conduire) a été modifiée afin de tendre vers l’indicateur de délai du programme « Transparence » (mesure en jours), tout en se concentrant sur la seule performance imputable aux effectifs métier concernés du programme 354 - ATE, c'est-à-dire sur l’instruction.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t193 pages=62 -->
 - **Titre** : Tableau n° 11 : Résultats 2020 des indicateurs PAP/RAP du programme 354 - ATE
@@ -1043,7 +987,6 @@ Pour les titres d’identité, en dépit d’un début d’année rendu difficil
 [^28]: 28 Données rapport annuel de performance 2019. 29 Résultats provisoires pour le premier semestre ou les trois premiers trimestres.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 63 -->
 
 Certains indicateurs non présentés dans la maquette des PAP et RAP sont également intéressants pour apprécier la performance d’ensemble des services, notamment s’agissant de la délivrance des titres.
 
@@ -1064,7 +1007,6 @@ Avec la mise en œuvre du plan préfectures nouvelle génération, les demandes 
 [^30]: 30 Ce délai ne concerne que les demandes qui sont traitées en CERT et qui représentent 5 à 8 % des demandes totales de certificats d’immatriculation, les autres étant traitées automatiquement ou directement par les professionnels de l’automobile.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Les délais de délivrance pour les télé-procédures traitées automatiquement (sans passage en CERT) et les opérations réalisées directement par les professionnels de l’automobile correspondent uniquement au délai de production et d'acheminement, soit 3 jours.
 
@@ -1081,7 +1023,6 @@ Pour l’année 2021, deux modifications de la démarche de performance intervie
 - création d’un indicateur portant sur l'objectif d'amélioration de l'efficience de l'administration territoriale de l'État, en relation avec la création des secrétariats généraux communs départementaux en 2021 : le ratio soutenants - soutenus sur le volet des ressources humaines.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 65 -->
 
 ### 3.2.2 Programme 216 – Conduite et pilotage des politiques de l’intérieur
 
@@ -1094,7 +1035,6 @@ Les indicateurs ne sont pas mobilisés en cours de gestion comme l’indique l�
 S’agissant de l’indicateur spécifique au programme et relatif à l’activité contentieuse du ministère, « taux de réussite de l’État devant les juridictions administratives et judiciaires », ses résultats ne permettent pas de faire le lien avec l’enjeu de maîtrise des dépenses de contentieux. La DLPAJ y a ajouté de nouveaux indicateurs de suivi à partir de l’exercice 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t193 pages=66 -->
 - **Titre** : Tableau n° 13 : Résultats de certains indicateurs PAP du programme 216 - CPPI
@@ -1117,7 +1057,6 @@ S’agissant de l’indicateur spécifique au programme et relatif à l’activi
 Les prévisions pour 2020 et 2021 sont en baisse par rapport à 2019 s’agissant du coût moyen de la protection auto-assurancielle qui apparaît maîtrisé grâce à une stabilisation globale de la dépense. Afin de poursuivre cet effort de maîtrise, la DLPAJ pilote la création d’un service à compétence nationale dédié au traitement des dossiers d’accidents de la circulation qui a été mis en place à compter du 1er septembre 2020 et qui devra permettre une gestion uniformisée et optimisée de ces dossiers.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 67 -->
 
 La dégradation de l’indicateur de formation à la prise de poste s’explique par l’impact de la crise sanitaire dans un contexte de hausse des besoins du fait des réformes attendues (création des SGC notamment) et induit un report de cette activité sur 2021.
 
@@ -1136,7 +1075,6 @@ Les limites de la démarche de performance du programme 216 -  Conduite et pilot
 La démarche de performance du programme 232 - VPCA est centrée sur le coût des élections. Les résultats de l’indicateur « coût moyen de l’élection par électeur inscrit sur les listes électorales » dépendent du calendrier électoral. Le coût réel d’une élection n’est arrêté que deux ans après le scrutin. Il est donc encore trop tôt pour mesurer les résultats des élections 2019 et 2020.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB AGTE
 
@@ -1159,7 +1097,6 @@ https://www.ccomptes.fr/fr/publications/la-regulation-des-jeux-dargent-et-de-has
 - Gains de productivité et qualité de services : la dématérialisation de la délivrance de titres par les préfectures, insertion au rapport public annuel 2020 :https://www.ccomptes.fr/system/files/2020-02/20200225-01-TomeII-gains-de-productivite-qualite-de-services.pdf
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 69 -->
 
 <!-- tableau id=p069-t212 pages=69 -->
 - **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
@@ -1176,7 +1113,6 @@ https://www.ccomptes.fr/fr/publications/la-regulation-des-jeux-dargent-et-de-has
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 #### Annexe n° 3 : Transferts prévus en LFI 2020 concernant le programme 216 – CPPI
 
@@ -1226,7 +1162,6 @@ Annexe n° 3 :  Transferts prévus en LFI 2020 concernant le programme 216 – C
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 71 -->
 
 <!-- tableau id=p071-t209 pages=71 -->
 - **Titre** : Annexe n° 4 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2019 – 2020)
@@ -1249,7 +1184,6 @@ Annexe n° 3 :  Transferts prévus en LFI 2020 concernant le programme 216 – C
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t189 pages=72 -->
 - **Titre** : Annexe n° 5 :  Évolution des plafonds et produits des taxes affectées à l’ANTS

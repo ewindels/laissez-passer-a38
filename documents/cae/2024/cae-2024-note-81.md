@@ -48,7 +48,6 @@ La Note propose des pistes d’amélioration des poli-tiques publiques actuelles
 #### a université Paris Dauphine et CAE, b École des Ponts ParisTech et Cired.
 
 <!-- p. 2 -->
-<!-- entete-page: 2 Efficacité énergétique des logements : rénover l’action publique -->
 
 Avec une part de 20 % des émissions nationales, le secteur du bâtiment est l’un des plus importants contributeurs de gaz à effet de serre en France. Près des deux tiers des émissions proviennent des bâtiments résidentiels et sont essentielle-ment dues au chauffage, ce qui fait de ce poste une priorité pour la décarbonation1. À ce titre, la Stratégie nationale bas carbone (SNBC) fixe des objectifs spécifiques pour la rénova-tion énergétique des logements : 370 000 rénovations perfor-mantes par an, puis 700 000 à partir de 2030 afin de géné-raliser le niveau « bâtiments basse consommation » (BBC) en 20502. Ces objectifs sont ambitieux au regard du rythme actuel d’environ 66 000 rénovations performantes, rapporté en 2022 par l’Agence nationale de l’habitat (Anah).
 
@@ -71,7 +70,6 @@ Nous avons choisi de viser un objectif de rénovation ambi-tieux, qui associe is
 Les auteurs remercient l’équipe permanente du CAE pour le suivi de cette Note, en particulier Claudine Desrieux, conseillère scientifique, Madeleine Péron et Ariane Salem, économistes, et Shakila Boyer, Lyna Ouadi du CAE, Pille-Riin Aja, Ilya Eryzhenskiy et Lucas Vivier du Cired. Ils remercient également les membres du CAE pour leurs précieux conseils. 1 SDES (2023) : Chiffres clés du climat France, Europe et Monde, Édition 2023. 2 Stratégie nationale bas carbone révisée, mars 2020. 3 Fack G., Fournel J., Maisonneuve F., Paris H., Salem A. (juin 2024) : « Performance énergétique du logement et consommation d’énergie », Analyses complémentaires au Focus n° 103 : Astier et al. (2024) : « Performance énergétique du logement et consommation d’énergie : les enseignements des données bancaires », janvier ; Aja P.-R., Ouadi L., Péron M. (2024) : « Améliorer la fiabilité du DPE :une évaluation des réformes de 2021 », Focus n° 105, juin ; Giraudet L.-G., Vivier L. (2024) : « Analyse socio-économique des gains à la rénovation », CAE, Focus n° 106, juin ; Giraudet L.-G. (2024) : « Efficacité et effets distributifs des politiques publiques de rénovation énergétique », CAE, Focus n° 107, juin. 4 Pour une explication détaillée du modèle, voir Giraudet L.-G., Vivier L. (2024) : « Analyse socio-économique des gains à la rénovation » CAE, Focus n° 106. 5 Des simulations complémentaires détaillées dans le Focus n° 106 révèlent en effet que l’atteinte du niveau du niveau BBC à l’aide de la seule isolation génère des réductions d’émission nettement plus faibles, à un coût plus élevé.
 
 <!-- p. 3 -->
-<!-- entete-page: Juin 2024 3 -->
 
 ment important de la rénovation des logements, inciter les ménages à faire cet unique geste conduirait non seulement à des économies d’énergie plus limitées pour les ménages, mais poserait également des risques spécifiques :
 
@@ -108,7 +106,6 @@ Loin d’être constant comme supposé dans les modèles de simulation thermique
 6 Ademe (2024) : « Décarboner le chauffage : quelle place pour les pompes à chaleur ? », Avis technique, mars ; RTE (2020) : Réduction des émissions de CO2, impact sur le système électrique : quelle contribution du chauffage dans les bâtiments à l’horizon 2035 ? 7 Pour la France, voir Allibe B. (2012) : Modélisation des consommations d’énergie du secteur résidentiel français à long terme-Amélioration du réalisme comportemental et scénarios volontaristes, Thèse, École des Hautes Études en Sciences Sociales (EHESS) ; Charlier D. (2021) : « Explaining the energy performance gap in buildings with a latent profile analysis », Energy Policy 156, 112480  ; Blaise G. et Glachant M. (2019) : « Quel est l’impact des travaux de rénovation énergétique des logements sur la consommation d’énergie », La Revue de l’énergie n° 646, septembre-octobre. 8 Astier et al. (2024) : op. cit. ; Fack G., Fournel J., Maisonneuve F., Paris H., Salem A. (2024) : op.cit. 9 Sorrell S. et al (2007) : The Rebound Effect : An Assessment of the Evidence for Economy-Wide Energy Savings from Improved Energy Efficiency, janvier.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Efficacité énergétique des logements : rénover l’action publique -->
 
 #### sous les 19 °C recommandés, les exposant ainsi à des pro-blèmes de santé.
 
@@ -167,7 +164,6 @@ Dans cette note, nous faisons le choix de valoriser les bé-néfices privés des
 10 Aja P.-R., Ouadi L., Péron M. (2024) : op.cit. 11 Enertech-Perf in Mind (2021) : Analyse multicritère de rénovations performantes de maisons individuelles. 12 Laprie V., Voia A., Giraudet L.-G. (2024) : Moral hazard in the quality of building energyefficiency: Evidence from post-retrofit audits. 13 Christensen P., Francisco P., Myers E. et Souza M. (2023) : « Decomposing the wedge between projected and realized returns in energy efficiency programs », The Review of Economics and Statistics n° 105 (4), p. 798-817. 14 Voir Commission européenne, Directorate-General for Energy (2013) : Energy performance certificates in buildings and their impact on transaction prices and rents in selected EU countries, 19 avril ; Civel E. (2020) : Capitalization of energy labels versus Techno-economic assessment of energy renovations in the French housing market. 15 Giraudet L.-G. (2020) : « Energy efficiency as a credence good: A review of informational barriers to energy savings in the building sector », Energy Economics 87, 104698.
 
 <!-- p. 5 -->
-<!-- entete-page: Juin 2024 5 -->
 
 ## Encadré 1. Modéliser les rénovations énergétiques des logements
 
@@ -214,7 +210,6 @@ On observe qu’en l’absence de toute aide publique, les réno-vations BBC son
 16 Notons que les contraintes juridiques qui s’opposent à la généralisation des pompes à chaleur, en particulier les règles architecturales et les problèmes de nuisance sonore en copropriété ne sont pas prises en compte dans la modélisation.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Efficacité énergétique des logements : rénover l’action publique -->
 
 #### Figure 2. Rentabilité privée et sociale de la rénovation sur l’ensemble du parc (valeur actualisée nette)
 
@@ -261,7 +256,6 @@ En prenant en compte ces différentes barrières, la part des rénovations réal
 17 En cours de bail, une révision à la hausse après travaux n’est possible qu’en cas d’accord préalable entre le locataire et le bailleur. Lors du renouvellement de bail, la révision des loyers est réglementée dans les zones tendues, et les possibilités de hausses de loyers suite à des travaux de rénovation sont limitées. Dans les zones tendues, la hausse des loyers ne peut dépasser 15 % du coût des travaux ou 50 % de la différence entre l’ancien loyer et les loyers comparables dans la zone géographique. De plus, dans les zones soumises au contrôle des loyers, les loyers ne peuvent dépasser un certain montant de loyer majoré (+20 % du loyer de référence à Paris). Le loyer d’un logement qui serait déjà au plafond ne peut donc théoriquement pas être augmenté après une rénovation dans une ville comme Paris.
 
 <!-- p. 7 -->
-<!-- entete-page: Juin 2024 7 -->
 
 Constat 1. Dans un marché de la rénovation parfait, la part des rénovations rentables de façon privée s’élève à 26 % du parc. En prenant en compte les nombreuses barrières à la rénovation, cette part tombe à 5 %.
 
@@ -294,7 +288,6 @@ Ces estimations appellent trois remarques. D’abord, ce chif-frage suppose que 
 18 Les travaux induisent cependant des émissions dites « grises », qui peuvent représenter jusqu’à un tiers des émissions évitées. 19 Dervaux et al. (2022) : L’évaluation socio-économique des effets de santé des projets d’investissement public, rapport pour France Stratégie. 20 Ces estimations, les meilleures disponibles actuellement, sont limitées sur le plan méthodologique par l’absence de suivi longitudinal des conditions de logement et de santé des ménages. Par ailleurs, d’autres effets de santé, moins bien documentés, comme la pollution liée au mode de chauffage (au bois notamment) et l’exposition aux vagues de chaleur, sont susceptibles d’être évités par une meilleure performance énergétique, . 21 Giraudet L.-G., Vivier L. (2024) : Focus n° 106, op. cit.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Efficacité énergétique des logements : rénover l’action publique -->
 
 <!-- tableau id=p008-t094 pages=8 -->
 - **Titre** : Tableau 1. Logements dont la rénovation est rentable socialement mais pas d’un point de vue privé
@@ -336,7 +329,6 @@ Les évaluations disponibles révèlent un effet positif des dis-positifs d’ai
 22 Pour une présentation détaillée des dispositifs d’intervention publique, une discussion de leur justification théorique et des études sur leur efficacité, voir Giraudet L.-G. (2024) : « Efficacité et effets distributifs des politiques de rénovation énergétique », CAE, Focus n° 107, juin.
 
 <!-- p. 9 -->
-<!-- entete-page: Juin 2024 9 -->
 
 ment privé additionnel supérieur à un euro23, soit un effet levier supérieur à 124. L’éco-prêt à taux zéro (EPTZ) présentait même un effet levier de 1,5 à ses débuts, notamment grâce à un impact particulièrement prononcé sur les décisions d’in-vestissement des propriétaires modestes. Face à la réticence des banques à accorder ce type de prêts, son efficacité a néanmoins diminué25.
 
@@ -363,7 +355,6 @@ De manière générale, les instruments incitatifs offrent une visibilité sur l
 23 Chlond B., Gavard C. et Jeuck L. (2023) : « How to support residential energy conservation cost-effectively ? An analysis of public financial schemes in France », Environmental and Resource Economics, 85(1), p. 29-63 ; Giraudet L.-G., Bourgeois C., Quirion P. (2021) : « Policies for low-carbon and affordable home heating: A French outlook», Energy Policy 151, 112140. 24 Nauleau M. L. (2014) : « Free-riding on tax credits for home insulation in France : An econometric assessment using panel data », Energy Economics, 46, p. 78-92 ; Risch A. (2020) : « Are environmental fiscal incentives effective in inducing energy-saving renovations? An econometric evaluation of the French energy tax credit », Energy Economics 90, 104831. 25 Eryzhenskiy I., Giraudet L. G. et Segu, M. (2023) : Success and Failure of a Zero-Interest Green Loan Program : Evidence from France. 26 Cour des comptes (2023) : Le soutien aux logements face aux évolutions climatiques et au vieillissement de la population. 27 Cohen F., Khan V., Wald G (2024) : « Making Jobs Out of the Energy Transition: Evidence from the French Energy Efficiency Obligations Scheme », Working Papers 2024/01, Institut d’Economia de Barcelona (IEB)  ; Darmais A., Glachant M., Kahn V. (2022) : Evaluation des effets distributifs des certificats d’économies d’énergie dans le secteur résidentiel. 28 Wald G., Glachant M. (2023) :. « The Effect of Energy Efficiency Obligations on Residential Energy Use: Empirical Evidence from France ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Efficacité énergétique des logements : rénover l’action publique -->
 
 L’interdiction de mise en location des passoires thermiques répond ainsi à l’incapacité des programmes d’aide à lever les barrières spécifiques au parc locatif. Elle s’applique aux loge-ments classés G+ depuis le 1er janvier 2023 et sera étendue à l’ensemble de la classe G en 2025, puis à la classe F en 2028 et à la classe E en 2034. L’annonce anticipée de cet échéancier est censée encourager les bailleurs à rénover leur logement pour le mettre en conformité. L’efficacité d’une telle mesure dépend néanmoins de la dynamique des mar-chés immobiliers, les propriétaires bailleurs pouvant préférer mettre en vente leur bien plutôt que le rénover, contribuant ainsi à réduire l’offre locative. Ces effets méritent d’être éva-lués rigoureusement à mesure que le dispositif se déploie.
 
@@ -392,7 +383,6 @@ Dans un contexte budgétaire tendu, sanctuariser un tel ef-fort nécessite d’a
 29 Au niveau mondial, les valeurs sociales du carbone ne cessent d’être revues à la hausse (Tol, R.S.J. (2023) : « Social cost of carbon estimates have increased over time », Nat. Clim. Chang. 13, p. 532–536). Une estimation récente, qui prend mieux en compte les effets géographiquement hétérogènes des hausses de température, l’évalue même à 1 056 dollars par tonne de CO2 : Bilal A., Känzig D.R., (2024) : « The Macroeconomic Impact of Climate Change: Global vs. Local Temperature », Working Paper Series. 30 cf. « Effort financier de l’État en faveur de la rénovation énergétique des bâtiments », annexe au PLF 2024. 31 L’Anil met à disposition un recensement des aides locales qui sera mis à jour fin 2024.
 
 <!-- p. 11 -->
-<!-- entete-page: Juin 2024 11 -->
 
 viser en priorité la rénovation au niveau BBC des 5 millions de logements classés F et G. Cibler les logements les plus dégradés, en modulant les aides en fonction du revenu des occupants, permet d’améliorer l’efficacité de la dépense pu-blique tout en réduisant la précarité énergétique et les effets de santé associés. À ce titre, la différenciation des aides par niveau de revenu dans le cadre de MPR et des CEE est à saluer. L’accent doit encore être mis sur les rénovations per-formantes, comme le prévoyait la nouvelle mouture de MPR, avant d’être abandonnée en mars 2024.
 
@@ -417,7 +407,6 @@ La faible disponibilité d’une offre de qualité certifiée constitue égaleme
 #### De plus, elle n’offre qu’une garantie ex-ante sur la qualité des travaux. En l’absence de contrôles intensifs, elle ne prémunit guère les ménages contre les défauts de qualité qui n’appa-
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Efficacité énergétique des logements : rénover l’action publique -->
 
 raissent généralement qu’à l’issue du projet. Les annonces faites en mars 2024 visant à simplifier l’octroi du label RGE vont dans le bon sens, notamment l’extension de la durée de leur validité de 4 à 8 ans et l’accès au label par validation des acquis de l’expérience en s’appuyant sur le contrôle d’un chantier réalisé. Il importe qu’elles soient mises en œuvre rapidement voire qu’elles soient approfondies en permettant, par exemple, l’octroi du label à une entreprise où un salarié dispose de la formation requise validée par un diplôme obtenu dans le cadre de sa formation initiale. Dans le même temps, pour améliorer la qualité des rénovations et apporter des garanties aux ménages, nous préconisons de renforcer les contrôles ex-post qui seraient conduits de manière intensive et pris en charge par un service public plutôt que par les entre-prises comme c’est le cas actuellement. Même si les audits énergétiques ex-ante et les contrôles ex-post renchérissent les coûts d’une rénovation, la simplification des procédures de labellisation RGE réduirait les barrières à l’entrée dans le secteur de la rénovation et pourrait avoir un effet modérateur sur les prix tout en renforçant les incitations à la qualité. Un renforcement des contrôles permettrait également de limiter les coûts de remise en état en cas de malfaçon et de lutter contre les pratiques frauduleuses. Enfin, dans la mesure où les défauts de qualité ne résultent pas uniquement de com-portements opportunistes mais plus fondamentalement d’un défaut de compétences, il est indispensable de consolider l’effort de formation professionnelle et d’assurer le suivi d’un open data avec toutes les informations certifiées concernant les professionnels de la rénovation : garantie décennale, MonAccompagnateurRénov.
 

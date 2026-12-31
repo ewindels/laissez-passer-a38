@@ -1135,7 +1135,6 @@ Précisions méthodologiques sur l’indicateur n°9 : Les valeurs de point des 
 # PARTIE II « OBJECTIFS / RÉSULTATS »
 
 <!-- p. 54 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°1 : Garantir la viabilité financière des régimes de base Indicateur n°1-1 : Taux d'adéquation des dépenses avec les recettes…
 
@@ -1180,7 +1179,6 @@ Les résultats de l’année 2007 peuvent s’interpréter à l’aune de l’in
 Construction des sous-indicateurs : fondé sur les comptes consolidés du régime général (maladie, vieillesse, famille, accidents du travail et maladies professionnelles), le premier sous-indicateur rapproche, année après année, le total des charges supportées au total des produits et apprécie l’écart éventuel entre ces deux grandeurs. Le second sous-indicateur est construit de manière similaire, mais sur le champ de l’ensemble des régimes de base. Dans les deux cas, l’équilibre est apprécié sous les hypothèses du scénario macroéconomique sous-jacent à celui retenu pour la loi de financement de la Sécurité sociale LFSS et pour la loi de finances initiale (LFI). Par construction, ce scénario inclut les mesures nouvelles et peut de ce fait différer des prévisions publiées dans le rapport de la Commission des comptes de la Sécurité sociale. Précisions méthodologiques : les sous-indicateurs sont exprimés en milliards d’euros courants et portent sur le champ du régime général de la sécurité sociale (1er sous-indicateur) ou de l’ensemble des régimes de base (2ème sous-indicateur). Dans les deux cas, les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges nettes sont diminuées des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et ANV sur actifs circulants (admissions en non-valeur de dettes qui n’ont plus de chances raisonnables d’être recouvrées). Les produits nets ne prennent pas en compte les reprises de provisions sur prestations et sont diminués des dotations aux provisions et ANV sur actifs circulants. Il est à noter que si les soldes globaux du régime général et des régimes de base s’obtiennent par une simple addition des soldes des différentes branches, ce n’est pas le cas pour le total des charges et des produits car il s’agit de comptes consolidés (les transferts entre branches y sont donc neutralisés).
 
 <!-- p. 56 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°1 : Garantir la viabilité financière des régimes de base
 
@@ -1206,7 +1204,6 @@ La dernière reprise de « dette » par la CADES, au sens de l’ensemble des so
 Précisions méthodologiques : Pour le régime général, afin de tenir compte, d’une part, des précédentes reprises de dette, et, d’autre part, des transferts d’excédents de la CNAV vers le FRR, la dette non reprise est constituée des déficits cumulés de la CNAM depuis 2007, et des déficits des autres branches depuis 2005. Cette évaluation est conforme aux préconisations de la MECSS du Sénat de mai 2006, qui avait relevé l’absence de parfaite cohérence entre la somme des soldes cumulés depuis 1998 et le report à nouveau des branches.
 
 <!-- p. 58 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°1 : Garantir la viabilité financière des régimes de base Indicateur n°1-3 : Suivi de la dette sociale portée par la CADES.
 
@@ -1279,7 +1276,6 @@ Celui-ci procède en deux étapes : - il modélise les facteurs principaux qui g
 Le bilan peut ainsi être projeté sur un horizon suffisamment long par la méthode de simulation évoquée, afin de déterminer la vitesse d’amortissement de la dette, et en particulier l’intervalle de confiance de la durée d’amortissement.
 
 <!-- p. 61 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°1 : Garantir la viabilité financière des régimes de base Indicateur n°1-4 : Dette de l’Etat vis-à-vis des organismes de sécurité sociale.
 
@@ -1351,7 +1347,6 @@ Les prélèvements sociaux croissent avec le revenu disponible par UC en raison 
 Construction de l’indicateur : les prélèvements sociaux ont été estimés à l’aide du modèle de microsimulation INES, géré conjointement par la DREES et l’INSEE. Les barèmes de la législation 2007 ont été appliqués à une population représentative, à cette date, des ménages ordinaires en France métropolitaine, dont la personne de référence n’est pas étudiante. Les prélèvements sociaux sont présentés en montant annuel et en proportion du revenu disponible par UC, par décile de revenu disponible par UC de l’ensemble des personnes. On distingue les prélèvements sociaux acquittés par les entreprises (cotisations patronales) de ceux qui sont à la charge des ménages (cotisations salariales et contributions sociales composées de la CSG et de la CRDS). On présente également les résultats en fonction du statut de la personne de référence du ménage, car la structure des prélèvements diffère fortement entre les personnes qui travaillent et les autres. Notamment, les cotisations sociales pèsent presque exclusivement sur les revenus du travail. Précisions méthodologiques : le modèle INES est adossé aux enquêtes Revenus fiscaux (ERF) de l’INSEE et de la DGI qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales. Les enquêtes ERF paraissant généralement dans un délai de 2 ans, il est nécessaire de faire appel à d’autres sources plus rapidement disponibles. On utilise ici l’ERF 2005 actualisée jusqu’en 2007. L’actualisation pour l’année 2007 s’est effectuée en deux temps : d’abord les pondérations des individus sont calées en fonction du recensement de la population et de la structure socio-économique de l’échantillon représentatif de l’enquête Emploi observé au quatrième trimestre 2007 (types de ménage, activité au sens du BIT, catégories socioprofessionnelles, etc.) ; ensuite, les revenus déclarés au fisc sont actualisés suivant les taux d’évolution extraits de diverses sources : états fiscaux de la DGI, enquêtes ACEMO, ASSEDIC, INSEE et DREES. Le revenu disponible d'un ménage comprend les revenus d'activité, les revenus du patrimoine, les transferts en provenance d'autres ménages et les prestations sociales (y compris les pensions de retraite et les indemnités de chômage), nets des impôts directs. Quatre impôts directs sont pris en compte : l'impôt sur le revenu, la taxe d'habitation et les contributions sociales généralisées (CSG) et contribution à la réduction de la dette sociale (CRDS). Le revenu disponible est rapporté au nombre d’unités de consommation afin de le rendre comparable entre des ménages de taille différentes.
 
 <!-- p. 64 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°2 : Veiller à l’équité du prélèvement social
 
@@ -1398,7 +1393,6 @@ Afin de sécuriser les recettes de la sécurité sociale sans remettre en cause 
 L’estimation de la perte d’assiette relative à la protection sociale complémentaire en entreprises a été calculée à partir des montants versés par les employeurs et les salariés au titre des contrats de prévoyance complémentaire. L’abondement de l’employeur a été estimé en supposant qu’il représente environ 58 % du montant total des cotisations (cette hypothèse est conforme à celle retenue par la Cour des Comptes dans son relevé de constatations sur l’assiette des cotisations sociales et fiscales, et est par ailleurs confirmée par une enquête de l’IRDES sur la participation des employeurs au financement de la prévoyance complémentaire – voir questions d’économie de la santé n°83). De même, l’évaluation de l’assiette liée aux dispositifs de retraite supplémentaire est déduite du montant des cotisations versées par les employeurs au titre des contrats de retraite supplémentaire. Pour 2005, les données relatives au montant des cotisations versées ont été collectées par la DREES dans le cadre du suivi statistique de l’épargne retraite. Il a été supposé que l’abondement de l’employeur à ces dispositifs représente environ 60 % du montant total des cotisations versées. L’estimation de la perte d’assiette relative aux indemnités de licenciement et de mise à la retraite a été réalisée en rapprochant les données de l’enquête sur la structure des salaires de 2002 de l’INSEE des données fournies par la DARES concernant les licenciements, et aux effectifs potentiellement concernés par une dérogation conventionnelle de branche permettant une mise à la retraite d’office avant 65 ans estimés par la CNAV. Il convient de souligner que ces estimations des montants dérogeant à l’assiette des cotisations aux titres des indemnités de rupture sont très fragiles en raison d’une part de l’ancienneté des données relatives aux indemnités versées (2002), et d’autre part du taux élevé de non-réponses à cet item de l’enquête structure des salaires de l’INSEE en 2002. Par ailleurs, des corrections ont été apportées par rapport aux précédentes publications (PLFSS 2008 et rapport du Gouvernement au Parlement). En termes méthodologiques, l’approche en termes d’écart entre l’assiette des cotisations sociales et l’assiette de la CSG/CRDS est remplacée par une approche en termes de niche (assiette exclue des cotisations sociales, quelle que soit l’assujettissement à la CSG). En termes statistiques, les données de l’ANPE, qui étaient utilisées jusqu’ici pour estimer le nombre de licenciements, ont été abandonnées au profit des données issues de la DARES. Les données de l’ANPE conduisaient vraisemblablement à surestimer le nombre des licenciements, et donc le manque à gagner provenant des indemnités de licenciement.
 
 <!-- p. 68 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°3 : Concilier le financement de la sécurité sociale et la politique de l’emploi
 
@@ -1499,7 +1493,6 @@ Construction de l’indicateur : cet indicateur rapproche les montants versés p
 Précisions méthodologiques : Les versements de l’Etat indiqués au regard de chaque année sont les montants versés au cours de l’année considérée ou pendant la période complémentaire. Ils comprennent d’une part les acomptes versés dans le cadre de la convention financière conclue entre l’Etat et l’ACOSS (prévus dans l’échéancier annexé à la dite convention qui ne concerne que les mesures dont le coût pour l’Etat, en LFI est supérieur à 150 millions d’euros), ainsi que les montants versés dans le cadre des opérations de régularisations des versements de l’Etat effectuées sur la base des factures adressées par l’ACOSS. Les montants d’exonération mentionnés pour un exercice donné représentent les pertes de cotis ations par l’ACOSS au titre du régime général du 1er janvier au 31 décembre de cet exercice.
 
 <!-- p. 74 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-1 : Usage de procédures facilitant l'embauche.
 
@@ -1531,7 +1524,6 @@ Construction de l’indicateur : l’indicateur est égal aux effectifs d’util
 -le CEA est ouvert aux associations qui emploient au plus cinq salariés en équivalent temps plein (plafond en vigueur depuis 2008, trois salariés auparavant) ; - le TEE OCCA est ouvert aux entreprises relevant du régime général, quel que soit leur effectif, qui emploient des salariés dont l’activité dans la même entreprise n’excède pas cent jours, consécutifs ou non, cette limite étant atteinte lorsque le salarié a cumulé 700 heures de travail dans l’entreprise au cours de l’année civile ; - le CETPE est ouvert aux entreprises relevant du régime général dont l’effectif n’excède pas cinq salariés ; - le chéquier PAJE est ouvert aux employeurs d’une garde à domicile ou d’une assistante maternelle dès lors qu’un enfant gardé est né après le 1er janvier 2004 ; - le CESU est ouvert aux particuliers employant un salarié effectuant des activités à domicile, ou hors du domicile à condition que la prestation fasse partie d’un ensemble d’activités effectuées à domicile (par exemple livraisons de repas à domicile, de courses à domicile…). Le CESU peut faire cofinancer l’embauche du salarié à domicile (notamment par l’entreprise dans laquelle le particulier employeur est embauché…). A partir de 2009, un Titre emploi service entreprise remplacera le TEE OCCA et le CETPE. Il sera ouvert aux entreprises de 9 salariés au plus. Précisions méthodologiques : le nombre d’employeurs correspondent au nombre de comptes actifs au cours du dernier trimestre de l’année N. Pour le CESU et la PAJE, un ACOSS STAT (numéros 6, 19, 31, 48, 63 pour les années 2002 à 2006) est réalisé chaque année (disponibilité en septembre n+1 pour l’année n). Un compte est considéré comme actif au titre d'une période si la date de début d'emploi du volet social fourni fait partie de cette période (comptes actifs au cours d'un mois). Les données d’effectifs de particuliers employeurs sont issues de la branche du recouvrement.
 
 <!-- p. 76 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-1 : Usage de procédures facilitant l'embauche.
 
@@ -1574,7 +1566,6 @@ Les entreprises peuvent enfin effectuer le paiement de leurs cotisations et cont
 Précisions méthodologiques : Le premier tableau mesure la montée en charge de la dématérialisation pour la PAJE et le CES. Il s’agit du nombre de volets sociaux dématérialisés en période d’emploi, c'est-à-dire comptabilisés pour la période au cours de laquelle les heures de travail ont été effectuées. Les données viennent des centres CESU et PAJE. Le deuxième tableau mesure la montée en charge de la dématérialisation des déclarations. Il s’agit du nombre de comptes ayant fait au moins une fois une déclaration dématérialisée dans l’année. Le troisième tableau mesure la montée en charge de la dématérialisation du paiement (en montant). Il s’agit du montant des encaissements sur supports dématérialisés rapporté au total des encaissements. Les objectifs 2009 sont identiques aux cibles fixées par la COG ACOSS.
 
 <!-- p. 78 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-2 : Indicateurs permettant de mesurer la complexité…
 
@@ -1642,7 +1633,6 @@ Résultats : en 2007, chaque BRC compte en moyenne 4,5 codes-types, dont 1,43 co
 Source : ACOSS/URSSAF- données arrêtées à fin mai 2008.
 
 <!-- p. 80 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-2 : Indicateurs permettant de mesurer la complexité…
 
@@ -1668,7 +1658,6 @@ Finalité : les questions relatives à la complexité du financement de la sécu
 Précisions méthodologiques : la principale limite de cet indicateur tient au fait, que, par construction, il ne retrace la complexité du financement de la sécurité sociale qu’au travers des comptes de la branche du recouvrement (de ce fait, il ne retrace ni la complexité du financement du seul régime général, ni celle de l’ensemble de la sécurité sociale). En effet, les comptes comptables (75XXX) reflètent à la fois la provenance du financement (qui a payé) et sa destination (l’attributaire). Ces comptes (qui distinguent par exemple les produits issus de majoration et pénalités) décrivent les modalités du financement de la sécurité sociale (pour les opérations transitant par la branche du recouvrement).
 
 <!-- p. 82 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Améliorer l'efficience de la gestion financière et du recouvrement
 
@@ -1701,7 +1690,6 @@ En 2007, les retards de paiement de l’Etat ont entraîné une « surmobilisati
 -L’indicateur JDE est le nombre moyen de jours entre les dates de référence et les dates de paiement par le partenaire. Il est négatif quand le paiement a lieu en retard et positif quand le paiement est anticipé. - Le coût pour l’Acoss correspond aux intérêts facturés par la CDC du fait de la « surmobilisation » de fonds. Il est indiqué en millions d’euros. - L’impact sur le profil annuel traduit le montant moyen quotidien des besoins de financement en plus ou en moins induits par le non respect de la neutralité financière par le tiers. Il est indiqué en milliards d’euros.
 
 <!-- p. 84 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement Indicateur n°5-2 : Ecart entre le taux d’intérêt des emprunts de l’ACOSS et le taux du marché.
 
@@ -1723,7 +1711,6 @@ Finalité : l’indicateur permet de rendre compte du coût du financement des b
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement Indicateur n°5-3 : Taux de reste à recouvrer de l'année n au 31 mars n + 1.
 
@@ -1863,7 +1850,6 @@ Construction de l’indicateur : il rapporte les charges de fonctionnement de ge
 -le numérateur recouvre l’ensemble des charges de la branche du recouvrement (classe 6 du plan comptable unique des organismes de Sécurité sociale), à l’exception des charges financières (charges d’intérêts, perte sur créance…), des charges exceptionnelles, ainsi que de certaines charges liées aux pertes sur créances irrécouvrables. Toutes les dépenses pour le compte du régime général sont également exclues du numérateur, ainsi que les frais d’actes et de contentieux (dépenses de fonctionnement et de personnels des tribunaux des affaires de Sécurité sociale, et des tribunaux de contentieux de l’incapacité) ; - le dénominateur correspond à la totalité des encaissements de cotisations et contributions des URSSAF, de l’ACOSS et des caisses générales de Sécurité sociale. Les reversements de la CADES en sont exclus. Pour en faciliter la lecture, le coût de l’euro recouvré ainsi obtenu est ensuite multiplié par 100 afin d’aboutir au coût du recouvrement pour 100 euros.
 
 <!-- p. 90 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement. Indicateur n° 5-5 : Indicateur permettant d’évaluer l’assiette fraudée.
 
@@ -1872,7 +1858,6 @@ Finalité : disposer d’une évaluation non biaisée de l’assiette des cotisa
 Résultats : à titre d’illustration, le Conseil des prélèvements obligatoires (CPO) a évalué la fraude au paiement des cotisations de Sécurité sociale liée au travail au noir à un montant compris entre 5,1 et 10,2 milliards d’euros. Si l’on ajoute les cotisations éludées d’assurance chômage et celles de retraite complémentaire, cela correspond à une fourchette de 6,2 à 12,4 milliards d’euros. Cette estimation a été obtenue à partir d’une méthode corrigeant une partie du biais de sélection (cf. infra). Précisions méthodologiques sur l’indicateur retenu : L’évaluation peut être obtenue à partir de deux méthodologies. Une première méthodologie consiste à exploiter les résultats des contrôles traditionnels ciblés enregistrés par les Urssaf, en corrigeant ensuite statistiquement le biais de sélection inhérent à ce type de contrôles. C’est la méthode qui a été retenue par le CPO, une partie du biais de sélection (lié au secteur et à la taille d’entreprise) étant neutralisé. L’évaluation peut également être obtenue de manière novatrice à partir de contrôles aléatoires. Ce dernier type de contrôle permet de s’affranchir, en amont, du biais de sélection, et ainsi d’extrapoler les résultats observés sur l’échantillon des établissements contrôlés à l’ensemble des établissements. Pour estimer les cotisations éludées du fait du recours au travail dissimulé, l’Acoss et les Urssaf ont choisi de réaliser, à côté des contrôles ciblés habituels, des contrôles aléatoires sans aucune recherche préalable sur le fichier des établissements immatriculés. Cette démarche constitue une voie innovante dans les travaux d’évaluation, tant en France qu’ailleurs. Initiée en 2005 sur un secteur d’activité, la démarche de contrôle aléatoire des Urssaf sera reconduite à compter de 2008 et portera chaque année sur un secteur particulier. Les résultats de l’indicateur seront présentés dans le programme de qualité et d’efficience « Financement » qui sera annexé au projet de loi de financement de la sécurité sociale pour 2010, lorsque seront disponibles des données portant sur plusieurs secteurs d’activité.
 
 <!-- p. 91 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement Indicateur n°5-6 : Taux de couverture du fichier des URSSAF par l'activité de contrôle.
 
@@ -1892,7 +1877,6 @@ Finalité : le taux de couverture du fichier permet de mesurer l'activité dépl
 En 2007, le taux de couverture du fichier exprimé en personnes s’est établi au plan national à 8,83 %, et le taux de contrôle des cotisations à 15,55 %. Jusqu’en 2006, la progression de ces 2 indicateurs montre que les URSSAF parvenaient, à moyens constants, à accroître le nombre d’actions de contrôle tout en ciblant de grandes structures représentant d’importants enjeux financiers. Dans le contexte de la mise en place de la réforme des Très Grandes Entreprises (TGE), l’année 2007 a connu une baisse du taux de contrôle des cotisations liquidées. En revanche, le taux de couverture du fichier continue de progresser. Le taux de couverture du fichier devrait progresser au cours des prochaines années grâce au développement des contrôles sur pièces (réalisés dans les locaux de l’Urssaf à partir des éléments transmis par les entreprises) pour les petites entreprises, qui seront effectués par des contrôleurs du recouvrement. Les premiers contrôleurs du recouvrement formés (une soixantaine sur les 220 prévus) seront opérationnels à partir de septembre 2008. Construction : le taux de couverture du fichier rapporte l'ensemble des actions de contrôle sur l'ensemble des personnes contrôlables du fichier ; le taux de contrôle des cotisations rapporte le montant des cotisations contrôlées sur l’ensemble des cotisations liquidées. Précisions méthodologiques : les indicateurs sont calculés pour l’ensemble des personnes contrôlables figurant dans les fichiers des Urssaf. Les données sont issues de la « V2 Contrôle » (application informatique nationale de la fonction contrôle au sein duquel l'ensemble des résultats du contrôle sont comptabilisés).
 
 <!-- p. 92 -->
-<!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement
 

@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Engagements financiers de l’État
 
@@ -51,7 +50,6 @@ errata: []
 ##### Graphique n° 1 : Mission Engagements financiers de l’État - exécution 2018 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 ## Synthèse
 
@@ -70,19 +68,16 @@ Le programme 168 – Majoration de rentes a été exécuté à hauteur de 143 M�
 Le programme 336 – Dotation au mécanisme européen de stabilité a été abondé dans les derniers jours de l’année, de manière discutable, à hauteur de 100 M€, depuis la dotation « dépenses accidentelles et imprévisibles ».
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Le programme 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque n’a pas donné lieu à l’engagement budgétaire de nouvelles aides au cours de l’année 2018, l’instruction des demandes d’aides étant terminées depuis 2016. 190 M€ de CP ont été versés par le budget de l’État à l’Agence des services de paiement, en charge de la gestion matérielle des aides.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 # Recommandation
 
 Recommandation n°1 : Inscrire en loi de finances initiale une dotation au titre de la rétrocession au mécanisme européen de stabilité des intérêts perçus par la Banque de France sur le capital placé auprès d’elle.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -105,7 +100,6 @@ Introduction ...................................................................
 [^4]: 4 LES RECOMMANDATIONS DE LA COUR ........................ 48
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 ## Introduction
 
@@ -138,7 +132,6 @@ Ce capital appelable n’entraîne cependant pas, par définition, de versement 
 La présente note examine (1) l’analyse de l’exécution budgétaire, (2) les points d’attention par programme et (3) l’évaluation budgétaire d’ensemble.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -161,7 +154,6 @@ De plus, la mission a bénéficié, dans les derniers jours de l’année, d’u
 [^1]: 1 Dont 11 M€ et 16 M€ de CP de crédits gelés.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 Enfin, un retrait de 250 M€ d’AE a été réalisé sur le programme 344 (emprunts à risques des collectivités locales), correspondant à des AE engagées, mais devenues inutiles au regard des conventions signées.
 
@@ -192,7 +184,6 @@ Des crédits ont été gelés à hauteur de 15 M€ d’AE et 20 M€ de CP sur 
 Un dégel de 4 M€ a eu lieu pour le permettre le paiement des majorations de rentes (programme 168). Le solde, soit 11 M€ d’AE et 16 M€ de CP, a été annulé dans le cadre de la loi de finances rectificative pour 2018.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t177 pages=10 -->
 | Programme 114 Programme 117 Programme 145 Programme 168 Programme 336 Programme 344 Total mission En M€ AE CP AE CP AE CP AE CP AE CP AE CP AE CP |
@@ -212,7 +203,6 @@ Un dégel de 4 M€ a eu lieu pour le permettre le paiement des majorations de r
 ##### Graphique n° 2 : LFI et exécution 2018 (M€)
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 Les mouvements de crédits ont concerné tous les programmes de la mission, à l’exception du programme 338 – Augmentation de capital de la BEI et du programme 114 – Appels en garantie de l’État :
 
@@ -227,7 +217,6 @@ De nouveau, les dépenses de l’action dette qui finance les intérêts de la d
 -le programme 336 – Dotation du mécanisme européen de stabilité, non doté en LFI a fait l’objet d’un abondement de 100 M€ depuis le programme « dépenses accidentelles et catastrophes naturelles » de la mission « crédits non répartis », afin de compenser au MES le taux négatif appliqué à la facilité de dépôt (-0,4 %) sur les fonds déposés auprès de la Banque de France. Le rapport accompagnant le décret expose que l’absence d’inscription de crédits en lois de finances s’explique par le fait qu’aucun engagement de rétrocession n’avait été pris par l’Allemagne au moment de l’élaboration de ces lois.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Cette utilisation des crédits non répartis paraît toutefois abusive. En effet, ainsi que le précise le PAP de la mission « crédits non répartis », « l'article 7-I-1° de la LOLF prévoit, une dotation pour dépenses accidentelles, destinée à faire face à des calamités, et pour dépenses imprévisibles. Cette provision permet le financement, en cours de gestion, de dépenses urgentes, par exemple des catastrophes naturelles en France ou touchant des intérêts français (comme le rapatriement de Français d'un pays étranger) ». Or, il ne s’agit, en l’espèce, nullement d’une dépense accidentelle ou imprévisible. D’une part, depuis 2017, le ministère savait, en effet, qu’il était susceptible de devoir y faire face et qu’il s’agissait d’ailleurs de l’hypothèse la plus probable, compte tenu des engagements pris (cf. infra). D’autre part, au vue des informations disponibles lors de l’élaboration des documents budgétaires (deuxième semestre 2017), il était probable que le taux de facilité bancaire demeurerait négatif en 2018. Une inscription en loi de finances initiale aurait permis de couvrir cette dépense. À défaut, les crédits n’auraient pas été consommés. Aucune dotation n’a été inscrite dans la loi de finances 2019 à ce titre, or l’engagement pris par la France est toujours valable. Il conviendrait donc désormais de prévoir l’inscription des crédits nécessaires, en loi de finances initiale ;
 
@@ -236,14 +225,12 @@ Cette utilisation des crédits non répartis paraît toutefois abusive. En effet
 Au total, les deux risques de budgétisation anticipés dans le RBDE 2017 ont donc été pleinement confirmés (sous-budgétisation de 100 M€ du remboursement au MES et économie de constatation de 50 M€ sur le programme « épargne »).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 #### Recommandation n°1 : Inscrire en loi de finances initiale une dotation au titre de la rétrocession au mécanisme européen de stabilité des intérêts perçus par la Banque de France sur le capital placé auprès d’elle.
 
 ##### Graphique n° 3 : de la LFI à l’exécution (CP, en M€)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### 1.3 L’évolution de la dépense : une exécution 2018 légèrement inférieure à celle de l’année précédente
 
@@ -256,7 +243,6 @@ L’exécution 2018 est inférieure à celle de l’année précédente de 232 M
 À l’inverse, les autres programmes ont vu leurs dépenses marginalement augmenter (cf. tableau 2)
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 <!-- tableau id=p015-t193 pages=15 -->
 - **Titre** : Tableau n° 2 :  Exécution 2017 et 2018 de la mission en CP
@@ -298,7 +284,6 @@ La dépense a globalement diminué de 14 Md€ entre 2012 (point haut de la pér
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t145 pages=16 -->
 |  |
@@ -340,7 +325,6 @@ Le montant de l’enveloppe (hors dette) devrait ainsi passer de 0,58 Md€ en 2
 Il n’y a pas eu de reports de crédits sur la mission. La totalité des crédits disponibles a été consommée en 2018 sur les programmes 145 – Épargne et, 336- Mécanisme européen de stabilité et 344 – Fonds de soutien des emprunts à risques. Les autres programmes sont dotés de crédits évaluatifs.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 #### 1.4.2 Restes à payer
 
@@ -372,7 +356,6 @@ La loi de finances pour 2019 a doté la mission de 410 M€ (hors charges de la 
 Une éventuelle dotation au titre du MES en 2019 (pour un montant équivalent de 100 M€, toutes choses égales par ailleurs) pourrait ainsi entraîner un dépassement de l’objectif fixé par la loi de programmation des finances publiques (430 M€).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -389,7 +372,6 @@ L’encours sur lequel portent les garanties de l’État s’élevait, fin 2018
 [^2]: 2 En contrepartie des garanties et des assurances qu’il accorde l’Etat perçoit par ailleurs des recettes qui se sont élevées à 1,25 Md€ en 2018 (ligne 2602 à 2604 du budget général). 3 Source : CGE 2018 (périmètre dette garantie + garanties liées à des missions d’intérêt général + garanties de passif). En 2018, la comptabilisation des garanties à l’export a été fortement modifiée. Les données ci-dessus ne sont ainsi pas exactement comparables avec celles mentionnées dans la note d’exécution budgétaire pour l’année 2017. Au-delà des engagements hors bilan retracés ci-dessus, une partie des encours fait désormais l’objet de provisions inscrites au bilan (3,5 Md€ en 2018, 3,2 Md€ en 2017). De même, les promesses de garantie sont retracées dans un autre agrégat (6,6 Md€ en 2018, 5,2 Md€ en 2017). (Cf. CGE 2018, notes 13 et 30).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t176 pages=20 -->
 | Catégories d’engagements | Exemples | 31/12/2017 | 31/12/2018 |
@@ -409,7 +391,6 @@ Du point de vue budgétaire, les dépenses du programme 114 concernent général
 [^4]: 4 La dette garantie englobe les engagements de sociétés françaises, entreprises nationales, collectivités, établissements publics, organismes bancaires qui bénéficient de la garantie de l’État c’est-à-dire ceux pour lesquels l’État s’est engagé, dans l’hypothèse d’une éventuelle défaillance du débiteur véritable, à effectuer lui-même le règlement des intérêts ou le remboursement des échéances d’amortissements périodiques prévues au contrat. La garantie peut porter sur des emprunts ou autres engagements souscrits tant en France qu’à l’étranger. 5 L’article 11 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique dispose que « les ordonnateurs constatent les droits et les obligations, (…). Ils établissent les documents nécessaires à la tenue, par les comptables publics, des comptabilités dont la charge incombe à ces derniers ». La direction générale du Trésor n’assure toutefois pas nécessairement la gestion quotidienne de toutes les garanties. Les garanties en faveur de l’équipement, des transports, de l’aménagement du territoire, du tourisme, de la culture, de l’agriculture ou la pêche sont ainsi gérées directement les ministères compétents. 6 à l’exception de l’année 2017 toutefois (cf. infra).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 ###### 2.1.1.2 Les garanties mises en œuvre en 2018
 
@@ -429,7 +410,6 @@ Du point de vue budgétaire, les dépenses du programme 114 concernent général
 [^7]: 7 Art. 81 de la LFR pour 2017. 8 Art. 81 de la LFR pour 2017. 9 Deux arrêtés du 29 mars 2018 accordant la garantie de l’État à deux emprunts respectivement de 39 et 15 M€ et deux arrêtés du 19 décembre 2018 pour 19,5 M€ chacun. 10 Art. 82 de la LFR pour 2017. 11 Arrêtés des 10 avril et 10 juillet 2018. Seul un volume d’emprunt de 2,25 Md€ a finalement été émis par l’Unédic. 12 Art. 83 de la LFR pour 2017. 13 Convention tripartite État-ALS-Caisse des dépôts et consignation du 5 juin 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Par ailleurs, le dispositif Nacre, instauré en 2009 pour garantir les avances remboursables sans intérêt accordées aux personnes sans emploi ou rencontrant des difficultés pour s'insérer durablement dans l'emploi et qui créent ou reprennent une entreprise à partir des ressources du fonds d'épargne, qui était échu fin 2017, avait été prolongé d’un an14 dans la limite globale de 0,5 Md€15.
 
@@ -448,7 +428,6 @@ Quatre actions rassemblent des dispositifs de garantie sur la base de leur final
 [^14]: 14 Il a de nouveau été prolongé pour l’année 2019 (art. 214 de la LFI pour 2019). 15 Art. 85 de la LFR pour 2017. 16 Art.29 de la LFR du 3 aout 1981. 17 Notamment pour le désendettement des agriculteurs installés en Corse, les emprunts destinés à financer des compléments de primes à l’arrachage des vignes et les emprunts destinés à soutenir la filière bois à la suite de la tempête Klaus en 2009. 18 Notamment les prêts à l’accession sociale et les prêts à taux zéro (PTZ, NPTZ, PTZ+, éco prêt) gérés par le SGFGAS, le fonds d’épargne (livrets règlementés) et le financement des régimes d’assurance chômage gérés par l’Unédic. 19 Notamment la garantie du financement de la LGV Sud Europe Atlantique, le régime de garanties à la construction navale, les garanties liées au secteur bancaire (Dexia et FRU) et au crédit immobilier de France ou encore aux passifs environnementaux (dépollution de terrains ayant appartenus à la SNPE).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 Les dépenses étaient évaluées à 104 M€ en AE et CP en LFI pour 2018. Seuls 45 M€ ont finalement été consommés.
 
@@ -478,7 +457,6 @@ Elle s’est cependant ponctuellement tassée en 2018, du fait d’un repli des 
 [^20]: 20 Conformément à l’article 98 de la loi de finances rectificative n° 2010-1658 du 29 décembre 2010, l’État a accordé une garantie à SNPE dans le cadre de la cession de SME à Safran. Cette garantie couvre dans la limite d’un plafond de 216 M€ les risques environnementaux attachés aux sites transférés par SNPE, en parallèle d’une garantie similaire accordée par SNPE à Safran.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t193 pages=24 -->
 - **Titre** : Tableau n° 6 :  Sinistres sur les prêts garantis dans le cadre du FGAS
@@ -514,7 +492,6 @@ Ceux-ci ont cependant été très inférieurs à ce qui était anticipé (63 M�
 [^21]: 21 La procédure d’assurance-crédit est quant à elle généralement bénéficiaire et donne lieu à un reversement au budget général au travers d’une recette non fiscale. Cette recette est étudiée dans la note d’exécution budgétaire consacrée au compte de commerce de « soutien financier au commerce extérieur ». 22 En 2017, exceptionnellement, l’action n’avait pas généré de dépenses budgétaires.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 Globalement, la dépense, notamment l’assurance prospection, s’est fortement réduite par rapport aux années précédentes.
 
@@ -531,7 +508,6 @@ En 2018, la charge de la dette et de la trésorerie de l’État a atteint 41,5 
 [^23]: 23 Chiffres d’inflation de mai à mai sur laquelle repose l’essentiel de la charge budgétaire d’indexation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t206 pages=26 -->
 - **Titre** : Tableau n° 8 : Aperçu général de l’exécution 2018 du programme 117 (AE=CP) en M€
@@ -559,7 +535,6 @@ Il porte également les dépenses fiscales liées à l’épargne réglementée 
 Le programme comporte des dépenses d’intervention (titre 6) et, dans une moindre mesure, des dépenses de fonctionnement (titre 3). Les crédits sont répartis en deux actions, 99,5 % étant portés par l’action n° 1 « Épargne-logement » et correspondant au financement des primes d’épargne logement versées par l’État lors de la mobilisation des CEL ou à la clôture des PEL. Le reliquat correspond à l’action n° 2 « Instruments de financement du logement » orientée vers des publics spécifiques.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 La dépense budgétaire s’est stabilisée en 2018, après la diminution rapide engagée en 201024. L’exécution s’établit comme suit (AE=CP) :
 
@@ -602,7 +577,6 @@ Le versement de la prime est conditionné à la souscription d’un prêt éparg
 [^24]: 24 En 2010, la dépense budgétaire s’élevait à 1,3 Md€ sur le programme. Elle a constamment diminué depuis. 25 La prime d’État est comprise entre 1000 et 1525 € selon la date d’ouverture du PEL. Elle est de 1144 € maximum pour les CEL ouverts avant 2018.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La faiblesse de la dépense par rapport aux prévisions de loi de finances initiale s’explique par le comportement des épargnants. Compte tenu des taux d’intérêt attractifs de ce produit, ceux-ci préfèrent conserver leur épargne sur PEL plutôt que de procéder à la clôture du plan.
 
@@ -619,7 +593,6 @@ Les frais de gestion et de contrôle représentent à peu près le même montant
 [^26]: 26 Par exemple, le taux de prêts d’épargne-logement pour les PEL ouverts entre le 1er mars 2011 et le 31 janvier 2015 est de 4,2 % ; celui des PEL ouverts entre le 1er février 2015 et le 31 janvier 2016 est de 3,2 %. Il est de 2,70 % pour les PEL ouverts entre le 1er février 2016 et le 31 juillet 2016 et de 2,20 % pour les plans ouverts à compter du 1er août 2016. 27 Il s’agit des « prêts spéciaux du Crédit Foncier », constitués de prêts des régimes antérieurs à 1977 et de prêts accordés en outre-mer, bénéficiant de bonifications d’intérêts et de l’activité de contrôle des prêts d’accession à la propriété par le SGFGAS.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 <!-- tableau id=p029-t206 pages=29 -->
 - **Titre** : Tableau n° 11 :  Exécution de l’action n°2 du programme 145 – Épargne, par titre
@@ -646,7 +619,6 @@ Ainsi, aucun PEL ou CEL ouvert à compter du 1er janvier 2018 n’aurait en tout
 Le dispositif de versement des primes d’État s’éteindra lorsque les PEL ouverts avant le 1er mars 2011 seront clos. En effet, avant cette date, la durée de détention d’un PEL était illimitée, et les détenteurs conservent leur droit à prime (automatiquement pour les PEL antérieurs au
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 12 décembre 2002, sous condition ensuite). Pour les CEL, qui ont également une durée illimitée, il faudra attendre la clôture des CEL ouverts jusqu’au 31 décembre 2017.
 
@@ -669,7 +641,6 @@ L’article 142 de la loi de finances pour 2018 a supprimé la quote-part de l'�
 Lors de la gestion 2016, un report de charges de 117,4 M€ sur l’exercice 2017 avait eu lieu, correspondant au non-paiement des sommes dû à cinq compagnies d’assurance. Les crédits correspondants ont fait l’objet d’un report. En 2017, l’État avait résorbé ses arriérés et payé 260,9 M€ sur l’exercice 2017 correspondant à 117,4 M€ au titre des reports de charges de 2016 et 143,5 M€ pour les remboursements dus au titre de 2017.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 L’exécution 2018, qui ne correspond donc qu’au seul exercice 2018, retrouve donc une tendance habituelle et s’élève à 142,5 M€.
 
@@ -698,7 +669,6 @@ Par courrier du 10 mai 2017, le ministre des finances s’était cependant engag
 [^28]: 28 6,5 Md€ en 2012, 6,5 Md€ en 2013 et 3,3 Md€ en 2014. 29 La BCE a adopté pour la première fois en juin 2014 un taux de dépôt négatif. Elle l’a encore abaissé en mars 2016, le taux passant de - 0,3 % à - 0,4 %.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Il ne s’agit pas d’une décision prise au niveau européen, mais l’engagement de la France était seulement conditionné au fait que d’autres États membres prennent un engagement similaire.
 
@@ -721,7 +691,6 @@ La Cour a procédé à l’analyse de la création de ce dispositif dans le cadr
 [^30]: 30 Initialement doté de 50 M€ d’AE en LFI 2014 puis de 1,4 Md€ d’AE supplémentaires en LFI 2015, le fonds a été porté à 3 Md€ d’AE par la loi de finances rectificative pour 2015. 31 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », rapport public annuel, février 2018 p.93 et suivantes.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 #### 2.6.1 Les dépenses budgétaires du programme 344
 
@@ -777,7 +746,6 @@ La quasi-totalité des 3 Md€ d’autorisations d’engagement ouvertes en 2015
 La consommation atypique de -250 M€ constatée en 2018 résulte de plusieurs éléments :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 -l’engagement et le désengagement des 11,5 M€ de recettes des fonds de concours des contributions de l’année 2018 de Dexia et de la SFIL (cf. encadré) ; - le désengagement, puis l’annulation de 250 M€ d’AE32 qui ne nécessiteront finalement pas de couverture en CP (écart entre les 3 Md€ engagés et les 2,56 Md€ d’aides décidés).
 
@@ -810,7 +778,6 @@ Elle correspond à une participation au montant global de 3 Md€ prévu pour l�
 [^32]: 32 Après 50 M€ en 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 L’État a procédé fin 2015 à l’engagement de la totalité des 3 Md€ de dépenses prévisionnelles du fonds, y compris donc les contributions futures de Dexia et de la SFIL.
 
@@ -847,7 +814,6 @@ L’Agence des services de paiement disposait d’un reliquat de trésorerie de 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’augmentation des décaissements entre 2017 et 201833 (+20,1 M€) provient du fait que certaines collectivités ont pu bénéficier du versement anticipé du solde d’aides (199 prêts) pour une dépense de 11,1 M€34.
 
@@ -866,7 +832,6 @@ De manière dérogatoire, il peut prendre en charge une partie des intérêts du
 [^33]: 33 La diminution des décaissements entre 2016 et 2017 (-36,5 M€) était due au fait que la totalité des dossiers déposés en 2014 (hors versement en une fois) avaient bénéficié de deux versements en 2016, l’un au titre de l’aide de l’exercice 2015, le second au titre de 2016, ce qui avait majoré la consommation de crédits en 2016. 34 78 autres prêts (4,5 M€) ont été soldés en début d’année 2019. 35 113 M€ d’aides (27 prêts) ont ainsi basculé du régime dérogatoire (sur 266 M€ fin 2017) vers le régime normal. Il ne reste que 153M€ de plafond d’aide sous régime dérogatoire fin 2018.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 Cette aide peut être par période de trois ans reconductibles jusqu’au terme des contrats. La collectivité peut cependant demander à tout moment l’aide au titre d’un remboursement par anticipation36.
 
@@ -885,7 +850,6 @@ Aucun contentieux nouveau n’est apparu au cours de l’année 2018.
 [^36]: 36 L'article 6 du décret n°2014-444 du 29 avril 2014 modifié, prévoit que le dispositif dérogatoire permet à tout moment aux collectivités de refinancer leurs prêts et de bénéficier ainsi de l'aide définitive évoquée ci-dessus dès réception d'un avenant signé à la convention.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 # 3 AUTRES ÉLÉMENTS EN VUE DE L’ÉVALUATION BUDGÉTAIRE D’ENSEMBLE
 
@@ -896,7 +860,6 @@ Cette partie analysera successivement les dépenses fiscales de la mission (3.1)
 ##### Graphique n° 7 : Dépenses fiscales et budgétaires de la mission (Md€)
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 ##### Graphique n° 8 : Dépenses budgétaires et fiscales par programme (en M €)
 
@@ -911,7 +874,6 @@ Seule la dépense fiscale concernant l’exonération des sommes versées au tit
 [^37]: 37 La modification effectuée en 2015 a consisté à ajouter à l’intitulé de la dépense fiscale les mots « volontaire ou par défaut » afin de tenir compte de l’adoption de l’article 150 de la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances. Cet article a prévu l’affectation par défaut de l’intéressement sur le plan d’épargne entreprise
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La DGT indique que l’ensemble des dépenses est discuté dans le cadre des conférences fiscales et qu’elle les évalue, elle n’a toutefois pu fournir à la Cour aucun document présentant le résultat de ces conférences et de ces évaluations des dépenses fiscales.
 
@@ -933,14 +895,12 @@ Après avoir fortement progressé entre 2009 et 2014 (+33 %), le niveau global d
 (PEE) lorsque le salarié n’en demande pas le versement. Les sommes ainsi versées sur un PEE bénéficient également de l’exonération d’impôt sur le revenu prévue pour les versements volontaires. 38 Le montant des dépenses fiscales pour 2009 est de 4 314 M€ au RAP 2010.  Pour obtenir une série homogène deux retraitements ont été effectués sur l’année 2009. D’une part, la DF n° 100112 "déduction des cotisations versées au titre de l'épargne individuelle et facultative PERP, PREFON etc" a été retirée pour 390 M€ car la DF a été déclassée en 2011 au motif qu'elle est regardée comme modalité de calcul de l'impôt. D’autre part, DF n°140101 était inscrite en 2009 sur la mission « ville et logement » programme 135 pour 440 M€. Elle est réintroduite ici. 39 Le montant des dépenses fiscales pour 2010 est de 3474 M€ au RAP 2011. Il est augmenté de 560 M€ au titre de la DF n°140101 qui était inscrite en 2010 sur la mission « ville et logement » programme 135. 40 Le montant des dépenses fiscales pour 2011 est de 3303 M€ au RAP 2012. Il est augmenté de 660 M€ au titre de la DF n°140101 était inscrite en 2011 sur la mission « ville et logement » programme 135.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 totales. Cette forte augmentation est due principalement à un changement de périmètre41 ; - enfin, les exonérations des intérêts et primes versés dans le cadre de l’épargne logement ont progressé de plus de 20 % depuis 2014, en lien avec l’évolution des encours de PEL résultant de taux de rémunération attractifs42 et du maintien d’un stock élevé d’anciens plans très rémunérateurs43.
 
 [^41]: 41 La dépense fiscale n°300210 a été chiffrée en PLF pour 2016 sur la base de la dernière liste de sociétés agréées en 2010, transmise par l'AMF en 2012. L’actualisation de cette liste en PLF pour 2017 a permis de fiabiliser le chiffrage. La réévaluation de 321 M€ de son coût se décompose ainsi en 65 M€ dus à l'actualisation de la liste des sociétés agréées et 256 M€ auparavant comptabilisés sur la dépense n°300206 relative aux société d'investissement immobilier cotée (SIIC) alors qu’elles sont agréées SPPICAV. L’impact global sur les dépenses fiscales de l’Etat est donc nul dès lors qu’il s’agit d’un transfert entre deux dépenses fiscales (source : Cour des comptes NEB dépenses fiscales 2016). 42 L’encours des PEL est passé de 197 Md€ fin 2013 à 270 Md€ fin 2017 (source : Observatoire de l’épargne réglementée, juin 2018). 43 Fin décembre 2017, on dénombrait 15,1 millions de PEL ouverts, dont près des deux tiers (9,6 millions) sont rémunérés à 2,50 % (hors prime d’État), i.e. ouverts entre le 1er août 2003 et le 31 janvier 2015. Les PEL ouverts avant juillet 2000 ne représentent que 5 % des plans mais concentrent 13 % des encours, en lien avec leur rémunération très élevée (source : Observatoire de l’épargne réglementée, juin 2018).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### Graphique n° 9 : Dépenses fiscales en faveur de l’épargne, par type de dépenses
 
@@ -985,7 +945,6 @@ Sur une période de dix ans, les dépenses totales de mission ont fortement vari
 Des dotations en capital, ponctuelles et étroitement liées au contexte économique et financier post crise financière ont, durant les années 2012 à 2014 fortement augmenté les dépenses de la mission. Elles ont trait à des engagements européens (mécanisme européen de stabilité, recapitalisation de la banque européenne d'’investissement dans le cadre du pacte européen pour la croissance et l’emploi de 2012) ou bilatéraux (recapitalisation de Dexia conjointement avec la Belgique).
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 L’évolution des charges de la dette, ensuite, qui constitue le socle de la mission, explique la plus grande part des évolutions de la dépense de la mission.
 
@@ -1027,7 +986,6 @@ Les dépenses fiscales, dont le périmètre a très peu évolué, ont fortement 
 Autres dépenses budgétaires Dotations en capital
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### 3.3 L’analyse de la performance : une démarche qui ne sert ni à la budgétisation ni au pilotage des dépenses
 
@@ -1050,7 +1008,6 @@ Les indicateurs de performance de ce programme portent sur :
 [^44]: 44 Le risque de crédit des différents États est évalué par l’OCDE sur une échelle de 0 à 7. Plus le risque financier lié au pays est important, plus la catégorie à laquelle appartient ce pays est élevée. Par exemple : 0 pour l’Allemagne, l’Autriche ou l’Australie, 3 pour l’Inde, 4 pour l’Algérie ou la Russie, 6 pour l’Egypte, 7 pour l’Afghanistan ou l’Ethiopie.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 - le contrôle des risques avec en particulier un indicateur qui recense le nombre d’incidents d’exécution.
 
@@ -1073,7 +1030,6 @@ L’objectif de « favoriser l’investissement dans le logement en préservant 
 - le montant de l’exonération d’impôt sur le revenu et de prélèvements sociaux du livret A et du livret de développement durable et solidaire fait globalement apparaître une baisse du coût fiscal de l’existence des livrets réglementés depuis 2013 en lien avec la baisse des taux de rémunération des livrets. Le montant a diminué en 2018 en raison de la mise en place du taux de prélèvement forfaitaire qui a réduit le taux de prélèvement global ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - le montant de l’avantage de taux consenti au secteur du logement social et de la politique de la ville par le fonds d’épargne reflète essentiellement l’écart entre le taux des prêts du fonds d’épargne (livret A + une marge) et les taux de prêts à long terme servis par les banques. Cet avantage est nul depuis 2012.
 
@@ -1090,14 +1046,12 @@ Des politiques dépassent largement le champ de certaines missions, ce qui rend 
 En outre, les objectifs et les indicateurs de la mission n’influent pas sur la budgétisation des crédits. Ils ne servent pas non plus d’outils de pilotage à l’administration.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 Aucun indicateur n’a fait l’objet, à la connaissance de celle-ci, d’une reprise dans la presse ou d’autres publications.
 
 Enfin, le ministère n’est pas en mesure d’estimer les moyens humains consacrés au dispositif de performance.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1112,7 +1066,6 @@ La Cour formule une recommandation au titre de l’exercice 2018 :
 Recommandation n°1 : Inscrire en loi de finances initiale une dotation au titre de la rétrocession au mécanisme européen de stabilité des intérêts perçus par la Banque de France sur le capital placé auprès d’elle
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1125,7 +1078,6 @@ Recommandation n°1 : Inscrire en loi de finances initiale une dotation au titre
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### Annexe n° 2 : Principales données liées au programme 344
 
@@ -1164,7 +1116,6 @@ Recommandation n°1 : Inscrire en loi de finances initiale une dotation au titre
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 <!-- tableau id=p051-t194 pages=51 -->
 - **Titre** : Tableau n° 17 : Type d’aides obtenus et versement au 31/12/2018
@@ -1185,7 +1136,6 @@ Recommandation n°1 : Inscrire en loi de finances initiale une dotation au titre
 [^45]: 45 Somme des flux actualisés au taux zéro.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### Annexe n° 3 : Principaux indicateurs liés à la garantie des taux d’intérêt
 
@@ -1214,7 +1164,6 @@ Recommandation n°1 : Inscrire en loi de finances initiale une dotation au titre
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
 <!-- tableau id=p053-t216 pages=53 -->
 - **Titre** : Annexe n° 4 :  Indicateurs de performance du programme 114 « Appels en garantie de l’État »
@@ -1293,7 +1242,6 @@ COUR DES COMPTES
 n.s.* : l’indicateur n’est pas significatif lorsque le nombre de journées où une cible a pu être définie est faible.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t233 pages=56 -->
 - **Titre** : Annexe n° 6 :  Indicateurs de performance du programme 145 « Épargne »

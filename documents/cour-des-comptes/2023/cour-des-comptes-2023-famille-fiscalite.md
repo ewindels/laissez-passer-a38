@@ -34,7 +34,6 @@ Le présent document, qui a fait l’objet d’une contradiction avec les destin
 a été délibéré par la Cour des comptes, le 5 juin 2023.
 
 <!-- p. 2 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 # TABLE DES MATIÈRES
 
@@ -65,7 +64,6 @@ a été délibéré par la Cour des comptes, le 5 juin 2023.
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- sommaire -->
     - 1.2.3 Des droits de succession et de donation établis en fonction de la proximité familiale du bénéficiaire — p. 35
@@ -101,7 +99,6 @@ a été délibéré par la Cour des comptes, le 5 juin 2023.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- sommaire -->
     - 3.2.1 Un gain non systématique au mariage ou au Pacs — p. 76
@@ -125,7 +122,6 @@ a été délibéré par la Cour des comptes, le 5 juin 2023.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 # SYNTHÈSE
 
@@ -144,7 +140,6 @@ L’objet du présent rapport est d’examiner le fondement de ces dispositions 
 À partir de ce panorama, la Cour propose, à travers ses recommandations, plusieurs mesures de simplification et de rationalisation de la prise en compte de la composante familiale par le système fiscal, sans modification substantielle des mécanismes de quotient conjugal et familial et sans infléchissement significatif de la part du produit fiscal qui en dépend.
 
 <!-- p. 6 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 #### 1) Différents impôts modulés selon la composition familiale, pour un coût global de 28 Md€
 
@@ -157,7 +152,6 @@ Si l’impôt sur le revenu est celui qui présente le plus haut degré de prise
 [^1]: 1 Celui-ci s’est élevé, en 2021, à 17,6 millions de foyers imposés sur un total de 39,9 millions de foyers fiscaux, soit une proportion de 44,2 % (cf. cahier statistique du rapport d’activité 2021 de la Direction générale des finances publiques).
 
 <!-- p. 7 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 La prise en compte du conjoint et des enfants diffère sensiblement selon les impôts. Les couples en union libre sont imposés séparément à l’impôt sur le revenu mais conjointement au titre de l’IFI. L’âge de prise en compte des enfants diffère également : possibilité de rattachement jusqu’à 21 ou 25 ans pour l’impôt sur le revenu, rattachement des seuls enfants mineurs pour l’IFI ou bien prise en compte jusqu’à 20 ans sous certaines conditions pour le remboursement aux familles nombreuses de deux taxes à l’immatriculation.
 
@@ -174,7 +168,6 @@ Par ailleurs, la complexité de la législation fiscale peut favoriser des irré
 La gestion, par les DDFiP et les DRFiP des demandes de remboursement de deux taxes à l’immatriculation des véhicules au profit des parents d’au moins trois enfants fait quant à elle apparaître des insuffisances. La DGFiP gagnerait à développer un outil de gestion de ces remboursements qui permettrait d’automatiser certains contrôles dont l’effectivité n’apparaît pas aujourd’hui garantie.
 
 <!-- p. 8 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 #### 3) Des effets redistributifs discutés qui devraient être étudiés et quantifiés de manière plus approfondie
 
@@ -189,7 +182,6 @@ Le nombre et la répartition des parts fiscales attachées aux quotient conjugal
 Le système fiscal français est plutôt généreux en termes de traitement du conjoint, les couples avec enfants étant ainsi les principaux gagnants des quotients conjugal et familial. La demi-part supplémentaire attribuée aux familles monoparentales, qui vise à compenser les plus faibles économies d’échelles liées à l’isolement, apparaît cohérente avec les analyses des niveaux de vie des familles. Le plafonnement de l’avantage en impôt découlant du quotient familial, enfin, a été abaissé fortement en 2013 et 2014 ; il est étayé par les approches
 
 <!-- p. 9 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 « subjectives » qui suggèrent qu’au-delà d’un certain niveau de revenu, la charge financière relative à l’éducation d’un enfant s’apparente à un coût fixe, justifiant son plafonnement.
 
@@ -202,7 +194,6 @@ En tout état de cause, une réforme, quelle qu’elle soit, nécessite au préa
 [^2]: 2 Direction de la sécurité sociale, « Dossier statistique des prestations familiales », édition 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 # RECOMMANDATIONS
 
@@ -227,7 +218,6 @@ Recommandation n° 9. (DGFiP, DSS) : Redresser, le cas échéant, les droits él
 Recommandation n° 10. (DGFiP) : Mettre à disposition des services gestionnaires un applicatif de gestion des remboursements de malus CO2 et de la taxe sur la masse en ordre de marche.
 
 <!-- p. 11 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 # INTRODUCTION
 
@@ -246,7 +236,6 @@ La troisième partie analyse les effets redistributifs de l’imposition conjoin
 [^3]: 3 Le crédit d’impôt famille n’est pas abordé : s’il vise à inciter les entreprises à effectuer des dépenses permettant à leur personnel de mieux concilier vie familiale et vie professionnelle, il ne contribue pas à une modulation de l’impôt selon la composition familiale des redevables.
 
 <!-- p. 13 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ## 1 UNE PRISE EN COMPTE DE LA STRUCTURE FAMILIALE DIFFERENTE SELON LES IMPOTS
 
@@ -273,7 +262,6 @@ Créé en 1914, l’impôt sur le revenu présente un haut degré de familialisa
 Les foyers fiscaux comprennent les enfants à charge, mineurs ou, quel que soit leur âge, handicapés s’ils ne sont pas en état de subvenir à leurs besoins. Les personnes invalides autres que les enfants peuvent être également comptées à charge quel que soit leur âge si elles vivent sous le toit du contribuable et sont titulaires de la carte d’invalidité ou de la carte mobilité inclusion mention « invalidité ». Sur option, peuvent également être rattachés au foyer fiscal les enfants majeurs jusqu’à 21 ans ou jusqu’à 25 ans s’ils poursuivent des études.
 
 <!-- p. 14 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Au titre de l’impôt sur les revenus de 2021, la France comptait 40,3 millions de foyers fiscaux soit 1,7 personne en moyenne par foyer fiscal.
 
@@ -304,7 +292,6 @@ Le barème de l’impôt sur le revenu est progressif, ce qui signifie que le ta
 Pour prendre en compte la composition familiale des foyers fiscaux et répondre à l’exigence constitutionnelle des facultés contributives, le système de quotient familial a été mis en place au lendemain de la seconde guerre mondiale. À chaque foyer fiscal est associé un nombre de parts fiscales fonction de sa composition. Le premier membre du foyer vaut une part, l’éventuel second adulte une part de plus, chaque enfant représente une demi-part supplémentaire et une part entière à partir du troisième. D’autres majorations du quotient familial existent pour prendre en compte des situations particulières (veuvage, invalidité, parent isolé, ancien combattant).
 
 <!-- p. 15 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Le barème progressif de l’IR s’applique au revenu imposable par part. Le résultat ainsi obtenu est ensuite multiplié par le nombre de parts du foyer fiscal pour déterminer l’impôt dû. Par exemple, pour un même revenu de 50 000 €, le taux moyen d’imposition d’un célibataire sera de 17,2 %, d’un couple sans enfant de 12,5 % et d’un couple avec deux enfants de 11,7 %. Ces règles permettent d’appliquer, à revenu du foyer égal, un taux marginal plus faible au foyer fiscal qui a les charges de famille les plus élevées. Selon les décisions n°2012-662 et 2013-685 du Conseil constitutionnel relatives aux lois de finances pour 2013 et 2014, « il résulte de l’objet même du mécanisme du quotient familial et de son plafonnement que les contribuables ayant des enfants à charge sont traités différemment, d’une part, des contribuables sans enfant à charge et, d’autre part, selon le nombre d’enfants à charge ».
 
@@ -328,7 +315,6 @@ Tableau n° 1 : Cas types de calcul d’impôt sur le revenu dû pour trois foye
 Toutefois, si le mécanisme du quotient familial permet de répondre à l’exigence constitutionnelle de prise en compte de la composition familiale dans la détermination de l’impôt, celle-ci peut être atteinte par d’autres moyens. En effet, dans la décision n° 2012-662, le Conseil a jugé, au sujet de l’abaissement du plafond du quotient familial, que la nature du mécanisme permettant la prise en compte des charges de famille n’était pas définie : « l’article 13 de la Déclaration de 1789 n’impose pas que la prise en compte des charges de famille pour apprécier les facultés contributives ne puisse résulter que d’un mécanisme de quotient familial ».
 
 <!-- p. 16 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### 1.1.2.2 De nombreuses majorations du quotient familial répondant à des finalités diverses
 
@@ -349,7 +335,6 @@ L’attribution de cette demi-part supplémentaire est une dépense fiscale dont
 [^5]: 5 Ce chiffrage ainsi que tous les autres mentionnés dans ce rapport est issu du tome II du rapport sur les Voies et moyens annexé au PLF pour 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### Une demi-part supplémentaire pour les parents isolés
 
@@ -374,7 +359,6 @@ En pratique, seuls étaient éligibles au dispositif les conjoints survivants de
 Désormais, les conjoints survivants d’anciens combattants, peuvent, pourvu qu’ils aient plus de 74 ans, bénéficier de la majoration de quotient familial quel que soit l’âge de décès de leur conjoint s’il était titulaire de la carte du combattant au moment de son décès. Le coût de cette extension est évalué à environ 100 M€ par an.
 
 <!-- p. 18 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Cette dépense fiscale coûte 520 M€ par an pour un peu plus de 850 000 ménages bénéficiaires, soit un gain moyen d’environ 600 € par ménage. Après avoir fortement crû durant la première moitié des années 2010 en raison de l’atteinte de l’âge de 74 ans, âge d’éligibilité de la demi-part de nombreux combattants de la guerre d’Algérie, le coût de cette demi-part est stabilisé.
 
@@ -439,7 +423,6 @@ Les veufs et veuves qui ont une personne à charge bénéficient d’une majorat
 Une personne sans enfant au moment de son veuvage, mais vivant en union libre avec un enfant issu de cette nouvelle union bénéficiera donc de cet avantage fiscal. Cette dépense fiscale apparaît ainsi insuffisamment ciblée et pourrait constituer par ailleurs une incitation au
 
 <!-- p. 19 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 « non remariage » en dépit de son plafonnement alors que la fiscalité est réputée devoir être la plus neutre possible vis-à-vis des comportements matrimoniaux. Elle conduit à traiter de manière plus favorable les veufs que les autres parents isolés ayant un enfant à charge, ce qui ne paraît pas justifié par des différences de charges ni de facultés contributives sauf durant la période qui suit immédiatement le veuvage, qui peut être marquée par une baisse brutale des revenus du foyer. Une fois passée la période d’adaptation à la nouvelle situation financière, un alignement sur le régime fiscal applicable aux parents isolés pourrait être envisagé pour les personnes veuves vivant seules avec un enfant à charge qui conserveraient ainsi le bénéfice d’une demi-part supplémentaire (elles ne perdraient qu’une demi-part).
 
@@ -460,7 +443,6 @@ Cette disposition n’apparaît pas justifiée par des différences de facultés
 [^6]: 6 Ou mineur imposé en son nom propre ou décédé après l’âge de 16 ans ou par suite de faits de guerre. 7 Ou ayant eu un enfant décédé après l’âge de 16 ans ou par suite de faits de guerre.
 
 <!-- p. 20 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Cet avantage présente également l’inconvénient de ne pas être neutre par rapport à la situation matrimoniale des contribuables. En effet, un contribuable ayant élevé seul pendant au moins cinq ans un enfant aujourd’hui majeur pourrait retirer un gain financier à une séparation s’il s’est depuis remarié ou pacsé.
 
@@ -481,7 +463,6 @@ Le niveau du plafonnement est différent selon les demi-parts considérées.
 [^8]: 8 Décisions n° 2012-662 du 29 décembre 2012 (loi de finances pour 2013) et 2013-685 du 29 décembre 2013 (loi de finances pour 2014).
 
 <!-- p. 21 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p021-t107 pages=21 -->
 - **Titre** : Tableau n° 2 :  Plafonds des avantages procurés par les demi-parts de quotient familial
@@ -519,7 +500,6 @@ L’avantage accordé aux veufs avec une personne à charge est encore plus éle
 Cette réduction complémentaire pour les veufs ne se justifie pas par une moindre capacité contributive. Les avantages fiscaux qui leur bénéficient (notamment l’attribution d’une part de quotient familial) étant déjà importants, la justification d’avoir sanctuarisé le montant maximum en impôt qu’ils peuvent retirer de cette demi-part additionnelle n’apparaît pas clairement (cf. recommandation n° 1 ci-dessus).
 
 <!-- p. 22 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 De même, le plafond attaché à la demi-part pour les personnes invalides et anciens combattants a été relevé à due concurrence des deux baisses de plafond de 2013 et 2014, de sorte que l’avantage maximal en impôt procuré par un enfant invalide reste inchangé. Curieusement, le plafond de l’avantage en impôt procuré par la demi-part pour parents isolés n’a pas varié à l’occasion de la baisse du plafond du quotient familial de 2013 mais a été réduit du même montant (500 €) que le plafond de la demi-part l’année suivante.
 
@@ -542,7 +522,6 @@ Les raisons pour lesquelles l’avantage en impôt prend la forme d’un abattem
 [^9]: 9 Cela n’est pas conditionné au fait que les enfants majeurs vivent sous le toit de leurs parents.
 
 <!-- p. 23 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Il est par ailleurs discutable que cette mesure soit considérée comme une dépense fiscale alors que l’avantage fiscal dans le cas de rattachement d’un enfant majeur non marié ou chargé de famille n’en est pas une. Cette mesure fiscale dérogatoire ne concerne toutefois qu’un nombre très restreint de contribuables (2 500 ménages pour un coût de 2 M€) et est en forte diminution depuis 2008 : le nombre de bénéficiaires a été divisé par plus de deux en dix ans pour ne représenter aujourd’hui que moins de 0,01 % des foyers fiscaux.
 
@@ -605,7 +584,6 @@ Recommandation n° 4.  (DLF) : Remplacer l’abattement en faveur des contribuab
 Les articles 205 à 207 du code civil imposent une obligation alimentaire réciproque entre ascendants et descendants et entre beaux-enfants et beaux-parents (sauf lorsque l’époux qui produisait l’affinité et les enfants issus du mariage sont décédés). Le principe fiscal général du versement de ces pensions alimentaires est leur déductibilité pour leur verseur et leur caractère imposable pour le receveur. Cela est valable à la double condition que le verseur de la pension ne bénéficie pas d’une majoration de quotient familial pour l’enfant qui la reçoit et que le montant de la pension versée tienne compte des besoins du bénéficiaire et de l’état de fortune de celui qui la verse.
 
 <!-- p. 24 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### 1.1.3.1 Une déductibilité ouverte aux pensions alimentaires versées aux ascendants
 
@@ -624,7 +602,6 @@ Pour un enfant majeur de moins de 25 ans, la possibilité de déduction d’une 
 [^10]: 10 Lorsque l’enfant n’est hébergé qu’une fraction de l’année, cette somme doit être réduite au prorata du nombre de mois concernés, tout mois commencé devant être retenu.
 
 <!-- p. 25 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### 1.1.3.3 Une déductibilité possible pour les enfants dont le contribuable n’a pas la charge d’entretien
 
@@ -647,7 +624,6 @@ S’il est adopté par le Sénat, le texte conduira à une baisse du revenu fisc
 [^11]: 11 Depuis la décision du 20 décembre 2017 du Conseil d’État (n° 397650), lorsqu’aucun des deux parents ne justifie avoir la charge principale de l’enfant la majoration de quotient familial peut être partagée entre les deux parents comme c’est le cas en garde alternée. Dans cette situation, aucune pension alimentaire ne peut être déduite par les parents.
 
 <!-- p. 26 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Une telle réforme irait à l’encontre de la conception du RFR qui s’interprète comme le revenu imposable élargi permettant de prendre en compte des revenus non imposés pour juger de la situation financière des ménages réelle des ménages indépendamment de leur imposition finale. L’exclusion du RFR de revenus effectivement imposés n’a pas de précédent.
 
@@ -668,7 +644,6 @@ Le régime fiscal des prestations compensatoires12 diffère de celui des pension
 [^12]: 12 La prestation compensatoire est prévue en cas de rupture de mariage mais pas de Pacs.
 
 <!-- p. 27 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Issu d’une loi du 30 juin 200014, le régime fiscal des prestations compensatoires s’explique par la volonté du législateur d’inciter au règlement rapide des conséquences financières du divorce. Cet objectif apparaît atteint puisqu’alors qu’en 1994, un peu plus de six prestations compensatoires sur dix étaient versées sous forme de rente, elles n’en représentaient plus que 7,9 % en 2013. Qui plus est, en 2013, pour les près de 90 % de prestations compensatoires versées sous forme de capital, un peu plus de sept fois sur dix, le versement du capital en numéraire est immédiat pour l’intégralité de la somme15.
 
@@ -694,7 +669,6 @@ La prise en compte du conjoint dans la dépense fiscale peut être opérée par 
 [^13]: 13 Elles donnent toutefois lieu au paiement d’un droit d’enregistrement de 125 €. 14 Loi n° 2000-596 du 30 juin 2000 relative à la prestation compensatoire en matière de divorce. 15 Ces chiffres sont issus d’une publication du ministère de la justice (Infostat Justice n°144 – septembre 2016 « En 2013, neuf prestations compensatoires sur dix sous forme de capital »).
 
 <!-- p. 28 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 L’existence du conjoint peut être prise en compte d’une autre manière, par exemple par la définition d’un plafond à l’échelle du foyer (par exemple un pourcentage du revenu imposable du foyer fiscal dans le cas où un conjoint dispose de revenus propres16). La liste des différents crédits et réductions d’impôts figure en annexes 1 et 2.
 
@@ -713,7 +687,6 @@ La prise en compte d’enfants dans la détermination des dépenses fiscales est
 [^18]: 18 Par an et foyer fiscal, les limites sont de 500 € pour les dépenses relatives de travaux de petits bricolage dits « homme toutes mains », 3 000 € pour les dépenses relatives à l’assistance informatiques et internet à domicile et 5 000 € pour les dépenses de petits travaux de jardinage des particuliers.
 
 <!-- p. 29 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Cette dernière dépense fiscale est la seule dont le plafond soit entièrement conjugalisé (il prend en compte le conjoint) et familialisé (il tient également compte des personnes à charge). Les autres dispositifs ne tiennent compte que des personnes à charge. Si la modulation du plafond des dépenses fiscales relatives à l’emploi à domicile et à la garde d’enfants à l’extérieur du domicile peut se justifier en raison du lien entre les dépenses qu’elles compensent et la composition du foyer, le lien des deux autres dispositifs (équipements pour le logement des personnes âgées ou handicapées et primes des contrats de rente-survie et épargne handicap) avec le nombre d’enfants du foyer apparaît peu évident.
 
@@ -728,7 +701,6 @@ Le montant du plafond global des avantages fiscaux, aujourd’hui indépendant d
 Avant 2013, la composition familiale était indirectement et partiellement prise en compte par un plafond défini par un montant forfaitaire unique majoré d’une fraction de l’ensemble des revenus du foyer. Le plafond pour 2012 valait en effet 18 000 € majoré de 4 % du revenu imposable. Cela permettait, à défaut de prendre en compte la présence d’enfants mineurs, de proportionner l’avantage au revenu du foyer, plus élevé dans le cas d’un couple bi actif.
 
 <!-- p. 30 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### 1.1.4.3 La décote : un mécanisme de lissage de l’entrée dans l’impôt partiellement conjugalisé
 
@@ -759,7 +731,6 @@ Source : calculs Cour des comptes
 Les paramètres de la décote, pour un couple, ne valent pas le double de ceux d’un célibataire.
 
 <!-- p. 31 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p031-t107 pages=31 -->
 - **Titre** : Tableau n° 5 : Exemple de calcul des effets de la décote
@@ -790,7 +761,6 @@ L’exonération d’impôt sur le revenu des prestations familiales constitue �
 [^20]: 20 Source : Tome II du rapport Voies et moyens annexé au PLF pour 2023.
 
 <!-- p. 32 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Par ailleurs, les contribuables dont les enfants à charge poursuivent des études secondaires ou supérieures bénéficient d’une réduction d’impôt d’un montant de :
 
@@ -820,15 +790,12 @@ Mise en place par la loi de finances pour 2012, la contribution exceptionnelle s
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- p. 32 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 [^21]: 21 À l’origine définis en francs, ils ont été convertis en euros. 22 Un assistant familial accueille habituellement et de façon permanente des mineurs et des jeunes majeurs de moins de 21 ans à son domicile.
 
 <!-- p. 33 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Source : législation
 
@@ -867,7 +834,6 @@ Source : DGFiP
 [^23]: 23 Ces arguments figurent dans le Tome II du rapport de Gilles Carrez fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le PLF pour 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### 1.2.2 Des taux réduits de CSG fonction des revenus et du nombre de parts fiscales
 
@@ -894,7 +860,6 @@ Tableau n° 7 : Seuils d’assujettissement à la CSG, la CRDS et la CASA applic
 [^24]: 24 Il n’existe pas de taux réduit ou de possibilité d’exonération pour les indemnités journalières. 25 L’article 3 de la LFSS pour 2001 instituait une « réduction dégressive » de CSG et de CRDS au bénéfice des seuls revenus d’activité, dès lors que ceux-ci étaient mensuellement inférieurs, une fois convertis en équivalent temps plein, à 169 fois le taux horaire du salaire minimum de croissance augmenté de 40 %. Dans la décision n° 2000-437 DC du 19 décembre 2000, le Conseil constitutionnel a jugé cette mesure non conforme à la Constitution au motif que « la disposition contestée ne tient compte ni des revenus du contribuable autres que ceux tirés d’une activité, ni des revenus des autres membres du foyer, ni des personnes à charge au sein de celui-ci ; que le choix ainsi effectué par le législateur de ne pas prendre en considération l’ensemble des facultés contributives crée, entre les contribuables concernés, une disparité manifeste contraire à l’article 13 de la déclaration de 1789 ».
 
 <!-- p. 35 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p035-t086 pages=35 -->
 | Allocations chômage | + | CRDS 0,5% | Taux réduit › CSG 3,8% › CRDS 0,5% | CRDS 0,5% | Taux médian › CSG 6,2% › CRDS 0,5% | Taux normal › CSG 6,2% › CRDS 0,5% |
@@ -930,7 +895,6 @@ La détermination des droits de succession et de donation dépend de la proximit
 [^26]: 26 11 614 € pour la première part + 4 (nombre de demi-parts supplémentaires) * 3 101 (majoration du seuil pour une demi-part supplémentaire).
 
 <!-- p. 36 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Si le défunt a rédigé un testament, il peut répartir son patrimoine mais aussi choisir ses légataires, modifiant ainsi l’ordre des héritiers fixé par la loi. Il ne peut toutefois pas déshériter ses enfants, ceux-ci disposant d’une part minimale dans la succession.
 
@@ -964,7 +928,6 @@ Toute mesure spécifique portant sur les seuls droits dus par l’enfant non ado
 [^29]: 29 Le conjoint n’est en revanche pas exonéré des droits de donation.
 
 <!-- p. 37 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Les droits de donation s’appliquent de façon similaire aux droits de succession et sont d’autant plus réduits que le lien de parenté est proche entre donateur et donataire. Ils prévoient néanmoins des dispositions plus favorables que celles en vigueur pour les droits de succession afin d’encourager les transmissions intergénérationnelles. L’abattement applicable aux donations aux petits-enfants (31 865 €) et arrières petits-enfants (5 310 €) est en effet supérieur à celui applicable pour le calcul des droits de succession (1 594 € dans les deux cas).
 
@@ -983,7 +946,6 @@ Contrairement à l’ancien ISF, l’IFI ne porte pas sur l’ensemble du patrim
 [^32]: 32 Source : Tome II des Voies et moyens annexé au PLF pour 2018. 33 « L’impôt sur la fortune immobilière en 2022 », DGFiP Statistiques n°15, avril 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p038-t108 pages=38 -->
 - **Titre** : Tableau n° 10 :  Barème d’imposition à l’IFI
@@ -1017,7 +979,6 @@ Il en résulte que deux personnes célibataires seront toujours imposées à un 
 [^35]: 35 La notion de concubinage est définie par les dispositions de l’article 515-8 du code civil comme une union de fait, caractérisée par une vie commune présentant un caractère de stabilité et de continuité, entre deux personnes, de sexe différent ou de même sexe, qui vivent en couple. Ce n’est qu’en 2006 que la Cour de cassation définira le concubinage notoire comme « la vie en commun avec un tiers impliquant une mise en commun des moyens matériels » (Cass. 1re civ., 28 févr. 2006, n° 04-13786 : RTD civ. 2006, p.285-286, Hauser J.)
 
 <!-- p. 39 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 S’il apparaît logique que la définition du foyer fiscal s’étende aux concubins, contrairement à l’IR, l’application du même barème aussi bien aux célibataires qu’aux couples pose un problème d’équité. Parmi les scénarios d’évolution, la conjugalisation de l’impôt pourrait être envisagée. Cela consisterait, pour les couples, à diviser par deux l’assiette du foyer avant d’appliquer le barème36 et de multiplier ensuite par deux pour obtenir le montant d’impôt. Cela rétablirait une forme d’équité vis-à-vis des « couples de célibataires » et permettrait de diminuer le caractère potentiellement fraudogène du dispositif pour les couples en union libre. Actuellement, ces derniers peuvent déclarer ignorer leur obligation de déclaration commune, d’autant qu’ils ne sont pas soumis à une déclaration commune à l’IR. Avec la conjugalisation, la fraude serait nécessairement intentionnelle puisqu’elle viendrait de personnes se déclarant faussement en concubinage notoire.
 
@@ -1036,7 +997,6 @@ Des exonérations au bénéfice des titulaires de l’allocation de solidarité 
 [^36]: 36 Un nouveau barème pourrait être institué pour que cela soit neutre pour les finances publiques.
 
 <!-- p. 40 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Cette condition de ressources s’applique également pour l’obtention du dégrèvement d’office de 100 € en faveur des personnes de condition modeste et âgées de plus de 65 ans et de moins de 75 ans. La dépense fiscale concerne un peu plus de 350 000 ménages en 2021 pour un total de 37 M€39.
 
@@ -1059,10 +1019,8 @@ Tableau n° 11 : Seuils de RFR de l’année 2023 sur les revenus de 2022 relati
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- p. 40 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 [^37]: 37 Cette exonération pour les contribuables de plus de 75 ans s’applique également aux contribuables de plus de 75 ans qui ont bénéficié de l’exonération de taxe d’habitation prévue au I de l’article 28 de la LFR pour 2014, mais avec des plafonds de ressources plus avantageux (voir exonérations de « droit acquis » du tableau de l’annexe 3)
 
@@ -1071,7 +1029,6 @@ Tableau n° 11 : Seuils de RFR de l’année 2023 sur les revenus de 2022 relati
 [^39]: 39 Tome II du rapport sur les Voies et moyens annexé au PLF pour 2023. 40 Le décret n°2022-1694 supprime la prise en compte des revenus du conjoint pour le calcul de l'AAH.
 
 <!-- p. 41 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Source : législation
 
@@ -1086,7 +1043,6 @@ Recommandation n° 6.  (DLF, DSS) Uniformiser les majorations de revenu fiscal d
 La taxe sur les émissions de dioxyde de carbone des véhicules de tourisme (« malus CO2 ») a été instituée par la loi de finances rectificative pour 2007 avec, en parallèle, un « bonus » visant à inciter à l’acquisition des véhicules plus propres. Aussi, les familles comportant trois enfants et plus étant obligées d’acquérir des véhicules de cinq places et plus ne pouvaient souvent pas bénéficier du bonus – réservé en pratique aux plus petits véhicules – et se voyaient souvent contraintes d’acquitter un malus élevé. C’est dans ce contexte qu’un mécanisme d’abattement a été mis en place par la loi de finances pour 2009 à compter du 3ème enfant.
 
 <!-- p. 42 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Initiée par la Convention Citoyenne du climat, la taxe sur la masse en ordre de marche des véhicules de tourisme (TMOM) s’applique, quant à elle, depuis le 1er janvier 2022. Elle a pour objectif de contenir l’alourdissement du parc automobile et ainsi réduire son empreinte écologique. Pour des raisons similaires à celles ayant conduit à l’abattement sur le malus CO2, un abattement sur cette taxe est prévu à compter du 3ème enfant.
 
@@ -1103,7 +1059,6 @@ Si la définition retenue pour la notion d’enfants à charge est empruntée à
 [^42]: 42 Article L421-81 du code des impositions sur les biens et services. 43 Décision n°2017-629 QPC du 19 mai 2017, sur le fait que l’éligibilité à un dégrèvement de cotisation sur la valeur ajoutée des entreprises était conditionnée au fait d’appartenir à un groupe fiscalement intégré au sens de l’impôt sur les sociétés.
 
 <!-- p. 43 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Pour le malus CO2, le montant de l’abattement est de 20 grammes par kilomètre par enfant pour les émissions de dioxyde de carbone et de 1 cheval administratif par enfant pour la puissance administrative. Pour la TMOM, le montant de l’abattement s’élève à 200 kg par enfant. Comme en témoigne les graphiques ci-dessous illustrant le cas d’un véhicule neuf acheté en France en 2022, les deux taxes affichent un profil progressif jusqu’à un plafond. Ce dernier dépend, pour le malus CO2, du barème appliqué – fonction des émissions de CO2 ou de la puissance administrative – et donc du véhicule concerné. Le montant de la TMOM est quant à lui plafonné en fonction du malus CO2 (voir supra).
 
@@ -1142,7 +1097,6 @@ Taxe due avant abattement Taxe due après abattement
 Source : Cour des comptes
 
 <!-- p. 44 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Graphique n° 6 :  Profil de la taxe sur la masse en ordre de marche pour un foyer avec trois enfants à
 
@@ -1187,7 +1141,6 @@ La notion de foyer fiscal, et plus particulièrement la notion de couple, varie 
 [^44]: 44 Source : Tome II de l’annexe Voies et moyens au PLF pour 2023. 45 https://carlabelling.ademe.fr/chiffrescles/r/evolutionMasseMoyenne
 
 <!-- p. 45 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Alors que la différence de traitement au sens de l’IR entre couples mariés et pacsés d’une part et couples en concubinage notoire d’autre part peut se comprendre du point de vue de la gestion de l’impôt en raison de la difficulté à repérer les situations de concubinage notoire et du fait de l’absence de solidarité face à une dette fiscale pour les couples en union libre, elle est plus difficilement justifiable d’un point de vue conceptuel, en raison de la définition même du concubinage notoire qui se caractérise par une communauté de vie et une mutualisation des moyens. C’est d’ailleurs bien sur cette définition que se fonde le droit fiscal pour définir le foyer fiscal au sens de l’IFI, ce qui ajoute à la confusion.
 
@@ -1211,7 +1164,6 @@ Tableau n° 12 :  Nombre de déclarations d’un couple soumis à l’impôt sur
 Concernant les allègements de taxe foncière, avec la suppression de la condition de cohabitation décidée en LFI 2023 (cf. 1.2.5), certaines exonérations et dégrèvements avantagent désormais les couples en union libre. Pour ce qui est des droits de succession, seuls les conjoints ou partenaires de PACS bénéficient d’un statut particulier permettant l’exonération des droits.
 
 <!-- p. 46 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 En revanche, les remboursements pour les familles nombreuses des taxes sur l’immatriculation s’appliquent de la même manière, que le contribuable soit marié, pacsé ou en union libre.
 
@@ -1232,7 +1184,6 @@ En revanche, depuis 1996, les membres d’un couple en union libre ne peuvent pl
 La prise en compte des enfants en fonction de leur âge ou de leur statut n’est pas non plus homogène entre les dispositifs. En matière d’IR, peuvent être comptés comme enfants à charge du foyer les enfants mineurs, les enfants majeurs jusqu’à 21 ans46 ou 25 ans s'ils sont étudiants, les enfants handicapés quel que soit leur âge. Il en est de même pour la CSG qui repose sur les règles définies pour l’IR. Concernant la CEHR, les enfants ne sont pris en compte qu’au travers des dispositions de l’IR affectant le RFR (prises en compte du revenu des enfants, abattement pour enfants à charge ayant fondé un foyer distinct, etc.), ce dernier constituant l’assiette de la CEHR.
 
 <!-- p. 47 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Pour l’IFI en revanche, seul le patrimoine des enfants mineurs est ajouté au patrimoine du ou des parents, même lorsque les enfants majeurs sont déclarés à charge au sens de l’IR.
 
@@ -1251,12 +1202,10 @@ Une subtilité concerne enfin la prise en compte d’un enfant à naître. Ce de
 [^46]: 46 Ce seuil de 21 ans provient du fait que la majorité civile était fixée à 21 ans jusqu’en 1974. 47 N-3 dans certains cas pour les contributions sociales.
 
 <!-- p. 48 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 [^48]: 48 Article R. 531-1 du code de la sécurité sociale.
 
 <!-- p. 49 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p049-t132 pages=49-50 -->
 - **Titre** : Tableau n° 13 :  Tableau récapitulatif des différences entre les dispositifs quant à la prise en compte de la situation familiale
@@ -1271,12 +1220,10 @@ Une subtilité concerne enfin la prise en compte d’un enfant à naître. Ce de
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Source : Cour des comptes
 
 <!-- p. 51 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ### 1.4 Un impact important sur les finances publiques
 
@@ -1295,7 +1242,6 @@ Concernant la familialisation, on observe à l’inverse une tendance consistant
 [^51]: 51 Chiffre évalué sur les revenus de 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Graphique n° 7 :  Plafond de quotient familial (en €)
 
@@ -1334,7 +1280,6 @@ Tout d’abord, concernant les droits de succession et de donation, il n’exist
 [^52]: 52 Observatoire des finances et de la gestion locale (2018) : Les allègements de fiscalité directe locale et leurs compensations, Cap sur… n°2.
 
 <!-- p. 53 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Ensuite, alors que les dépenses fiscales issues des majorations du QF correspondant à des situations particulières est facilement chiffrable à l’aide du tome II du rapport sur les Voies et moyens annexé au PLF chaque année, l’impact sur les recettes fiscales imputable au QF dans le cas général, tout comme celui imputable au QC, ne sont pas retracés dans les documents budgétaires et sont plus difficiles à évaluer dans la mesure où la conjugalisation et la familialisation passent à la fois par l’attribution de parts fiscales mais également par la modulation des plafonds de certaines dépenses fiscales. L’Insee a cependant estimé l’impact du QC à 11,1 Md€ et celui du QF à 16,6 Md€ en 201753.
 
@@ -1349,7 +1294,6 @@ L’impact sur les finances publiques de ces différents dispositifs atteindrait
 [^54]: 54 Au titre de la politique familiale, les dépenses sociales et fiscales liées aux enfants atteignent 4,7 % du PIB en 2017 compte de l’enfance. Les dossiers de la DREES n°50 février 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Tableau n° 14 :  Recettes fiscales perdues du fait de la prise en compte de la composante familiale
 
@@ -1382,7 +1326,6 @@ Tableau n° 14 :  Recettes fiscales perdues du fait de la prise en compte de la 
 La prise en compte de la composante familiale, obligation constitutionnelle, est très variable selon les impôts. Si l’impôt sur le revenu présente un haut degré de prise en compte du conjoint et des enfants, d’autres impôts prennent en compte le couple avec une notion parfois différente de celle de l’impôt sur le revenu (cas de l’IFI). Deux taxes à l’immatriculation (malus CO2 et taxe sur le poids des véhicules) proposent un abattement pour familles nombreuses.
 
 <!-- p. 55 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 D’autres impôts (CSG sur les revenus de remplacement, taxe foncière) sont modulés selon des seuils de revenu fiscal de référence (RFR) majorés en fonction du nombre de parts fiscales.
 
@@ -1405,7 +1348,6 @@ Peu de vérifications du bénéfice à bon droit de ces avantages étaient jusqu
 La mise en place du prélèvement à la source de l’impôt sur le revenu en 2019 n’a pas fait disparaître l’obligation de déclarer ses revenus chaque année au moyen du formulaire dédié (déclaration dite « 2042 »). Outre leurs revenus, les contribuables sont tenus d’y déclarer, au début du formulaire, les paramètres familiaux d’imposition. La complexité de la législation en matière de prise en compte de la situation familiale peut faire naître des irrégularités, qu’elles soient volontaires ou non.
 
 <!-- p. 56 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 La déclaration de situation du foyer fiscal nécessite ainsi une interprétation du sens des cinq cases proposées.
 
@@ -1426,7 +1368,6 @@ Si la notice de remplissage du formulaire explicite bien les cas où un événem
 L’arrivée à la majorité des enfants du foyer fiscal peut susciter des difficultés de compréhension. À l’atteinte de leur majorité, les personnes deviennent contribuables de plein droit et ne restent pas automatiquement membres du foyer fiscal de leurs parents. Elles reçoivent ainsi une information de la DGFiP leur demandant de créer leur espace personnel.
 
 <!-- p. 57 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Toutefois, jusqu’à 21 ans (ou 25 ans s’ils sont étudiants), ils peuvent demander à être rattachés au foyer fiscal de leurs parents, ou de l’un des parents en cas de séparation.
 
@@ -1445,7 +1386,6 @@ La complexité de la législation fiscale peut conduire au non recours à certai
 [^55]: 55 Si l‘enfant travaille, sa rémunération ne doit pas dépasser 55 % du Smic.
 
 <!-- p. 58 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Schéma n° 2 : Case à cocher pour demander la demi-part « parents isolés » (déclaration de revenus
 
@@ -1466,7 +1406,6 @@ Les possibilités de réduction des deux taxes relatives à l’achat d’automo
 [^56]: 56 Réponse écrite à la question n° 27130 de Mme Émilie Cariou publiée au JO le 23 novembre 2021.
 
 <!-- p. 59 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### 2.1.2 Peu de travaux menés par l’administration fiscale pour prévenir et détecter les irrégularités liées à la composition familiale
 
@@ -1483,7 +1422,6 @@ En règle générale, les contribuables sollicitant l’attribution de demi-part
 [^57]: 57 Depuis 2021, l’attribution d’un numéro fiscal pour les enfants est systématique sauf dans le cas où l’enfant a uniquement fait l’objet d’une déclaration via un formulaire papier sans l’indication de son état civil complet.
 
 <!-- p. 60 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Cette nouvelle obligation constituerait en tout état de cause une contrainte moindre que celle prévalant à l’époque de la transmission des justificatifs papier puisque leur stockage sur l’espace personnel du contribuable lui éviterait de les transmettre chaque année. Cela présenterait l’avantage pour les contribuables de ne pas avoir à conserver un justificatif jusqu’à une éventuelle demande de l’administration fiscale. Cette perspective nécessite toutefois une refonte de la déclaration en ligne pour pouvoir stocker les justificatifs du redevable sur son espace personnel.
 
@@ -1513,7 +1451,6 @@ Par ailleurs, le nombre de foyers fiscaux déduisant une pension alimentaire ver
 Ces écarts ont certainement plusieurs origines qu’il n’est pas possible de quantifier précisément. Une partie de l’écart afférent au nombre de foyers fiscaux peut s’expliquer par le fait que deux parents séparés peuvent déduire chacun une pension alimentaire versée à un même enfant majeur, soit deux déductions pour une seule déclaration de perception. On peut aussi supposer que des sommes déduites n’aient pas été effectivement versées et donc pas déclarées ni imposées. Enfin, le cas de versement de pensions alimentaires à l’étranger a été mentionné par les services rencontrés lors de l’enquête de la Cour. Il semblerait en effet que des sommes parfois conséquentes sont versées à l’étranger avec les difficultés de vérification que cela peut occasionner (état de besoin du bénéficiaire, matérialité du versement). À l’inverse, le flux de pensions alimentaires versées par un débiteur étranger à un bénéficiaire français serait beaucoup plus limité.
 
 <!-- p. 61 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Surtout, il est vraisemblable qu’une partie des pensions reçues ne sont pas déclarées, de manière volontaire ou non, alors qu’elles ont bien été déduites du revenu imposable de celui qui les verse.
 
@@ -1534,7 +1471,6 @@ Le système d’information de la DGFiP ne permet d’avoir une connaissance qu�
 [^59]: 59 À l’exception de la déduction des pensions alimentaires versées qui ne sont pas plafonnées, sauf dans le cas de versements à des enfants majeurs.
 
 <!-- p. 62 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Il semble par ailleurs que des redressements en matière d’IR conduisant à majorer le RFR ou à réduire le nombre de parts fiscales ne débouchent pas, ou alors rarement, sur des redressements en matière de taxe foncière ou de CSG lorsque les nouveaux éléments d’imposition conduisent à ne plus rendre éligible le redevable à une exonération ou à un taux réduit, alors que ce devrait logiquement être le cas. De tels redressements devraient également avoir des conséquences sur les prestations sociales versées sous condition de ressources lorsque celle-ci sont attribuées sur la base d’un RFR irrégulièrement minoré.
 
@@ -1553,7 +1489,6 @@ L’appréciation de cette notion de concubinage a également un impact sur l’
 [^60]: 60 En cas de garde alternée, l’avantage fiscal est partagé entre les deux parents.
 
 <!-- p. 63 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Dans le cas de la demi-part attribuée aux personnes vivant seules ayant élevé pendant au moins cinq ans durant lesquels elles vivaient seules un enfant désormais majeur et non rattaché à leur foyer fiscal62, la difficulté de de vérifier rétrospectivement la condition de vie seule est renforcée par le fait que celle-ci doit avoir été respectée pendant cinq années (continues ou non) potentiellement éloignées dans le temps. La question du décompte des cinq années a donné lieu à des précisions de la DGFiP qui a défini les périodes à retenir (cf. encadré).
 
@@ -1574,7 +1509,6 @@ Pour illustrer son propos, la DGFiP donne l’exemple suivant qui traduit bien l
 [^62]: 62 Ou un enfant décédé après l’âge de 16 ans ou par suite de faits de guerre. 63 La documentation précise que « Toutefois, il est admis de ne pas remettre en cause le bénéfice de la demi-part supplémentaire pour non-respect de cette condition pour les contribuables ayant été considérés, pour l’imposition des revenus des années antérieures à l’année 2014, comme assumant la charge effective du ou des enfants pendant cinq années au cours desquelles ils vivaient seuls du fait d’une appréciation au 1er janvier de la condition de vivre seul l’année d’un changement de situation familiale. ».
 
 <!-- p. 64 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 L’application de cette règle pose de grande difficultés pratiques. S’agissant de périodes discontinues, les services fiscaux n’ont pas toujours les moyens de mobiliser des informations probantes. Les contribuables peuvent démontrer la réalité d’avoir vécu seul par la production d’avis d’imposition mentionnant la situation de parent isolé, la production de documents attestant qu’ils ont été bénéficiaires de majoration de prestations sociales au titre de la qualité de parent isolé ou bien encore la copie de l’éventuel jugement de divorce démontrant que l’enfant était à leur charge exclusive ou principale. S’agissant de documents parfois anciens, il ne peut être reproché aux demandeurs de ne plus en disposer étant donné que la charge de la preuve contraire appartient à l’administration, qui doit démontrer que le contribuable ne respecte pas les conditions requises64.
 
@@ -1593,7 +1527,6 @@ Trois listes ont été constituées à ce titre, recensant de potentielles anoma
 [^64]: 64 Les difficultés de caractérisation de l’éducation seule pendant cinq ans d’un enfant avaient bien été relevées par la ministre de l’économie lors des débats relatifs à l’introduction de cette condition (PLF 2009) : « dans les faits, il sera très difficile, voire impossible, d’appréhender la condition du parent ayant élevé seul un enfant. Comment Mme Dupont – déjà évoquée le 22 octobre – pourra-t-elle prouver qu’elle a élevé seule son enfant entre 1973 et 1978, par exemple ? En aura-t-elle conservé la preuve pendant des années ? Je n’en suis pas certaine. À un moment où l’on souhaite renforcer la sécurité juridique et la prévisibilité pour les usagers, je crains que cette proposition ne réponde pas à nos objectifs de sécurité et de simplicité de la preuve à apporter ».
 
 <!-- p. 65 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 En second lieu, une liste a répertorié les cas de déclarations présentant une même personne à charge dans au moins deux foyers fiscaux distincts. Cette liste était décomposée en deux sous listes : la première (liste 2.1) présentait des cas de personnes déclarées en garde alternée dans un foyer et à charge exclusive dans l’autre foyer et la seconde (liste 2.2) des personnes à charge exclusive dans plusieurs foyers.
 
@@ -1616,7 +1549,6 @@ L’exploitation de ces trois listes n’a pour l’heure débouché que sur des
 [^66]: 66 Loi du 10 août 2018 pour un État au service d’une société de confiance.
 
 <!-- p. 66 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Tableau n° 16 : Contrôles réalisés par data mining sur la composante familiale à l’IR (en novembre
 
@@ -1642,7 +1574,6 @@ La mobilisation de telles données croisées pourrait par exemple conduire à d�
 [^67]: 67 Des entretiens menés, il apparaît vraisemblable que des personnes bénéficiaires de la carte mobilité inclusion mais ne portant pas la mention « invalidité » (il existe la CMI mention « stationnement » qui permet de se garer gratuitement et la CMI mention « priorité » qui permet d’éviter les files d’attente ou d’avoir une place assise), donc inéligibles à l’avantage fiscal, déclarent respecter les conditions d’attribution de la majoration de quotient familial.
 
 <!-- p. 67 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ### 2.3 Une gestion des remboursements de malus CO2 et de taxe sur la masse en ordre de marche sur les véhicules à mieux sécuriser
 
@@ -1665,7 +1596,6 @@ Les masses de remboursements, si elles sont restées relativement modestes en 20
 [^68]: 68 Décret n°2021-1914 du 30 décembre 2021 portant diverses mesures d’application de l’ordonnance no 2021-1843 du 22 décembre 2021 portant partie législative du code des impositions sur les biens et services et transposant diverses normes du droit de l’Union européenne.
 
 <!-- p. 68 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Tableau n° 17 : Distribution des remboursements des malus CO2 et TMOM en Eure-et-Loir et dans
 
@@ -1711,15 +1641,12 @@ Les services gestionnaires n’ont pas nécessairement conscience de la nécessi
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- p. 68 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 [^69]: 69 L’article L421-74 du code des impositions sur les biens et services prévoit une minoration de la TMOM de sorte que la somme des deux taxes ne peut excéder le niveau maximum du malus CO2.
 
 <!-- p. 69 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Source : DGFiP
 
@@ -1734,14 +1661,12 @@ Recommandation n° 10. (DGFiP) : Mettre à disposition des services gestionnaire
 Les règles définissant la notion de couple et de personnes à charge en matière d’impôt sur le revenu peuvent conduire à des incompréhensions de la part des contribuables. Il est d’ailleurs possible que la méconnaissance de certains dispositifs se traduise par des phénomènes de non recours, privant les contribuables d’avantages dont ils pourraient pourtant bénéficier.
 
 <!-- p. 70 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Traditionnellement, pas ou peu de contrôles fiscaux étaient déclenchés pour vérifier la correcte déclaration des paramètres familiaux d’imposition à l’impôt sur le revenu. C’était à l’occasion de contrôles diligentés pour d’autres motifs que ces éléments pouvaient être vérifiés. Depuis quelques années, la DGFiP a développé la détection automatique de potentielles irrégularités par l’exploitation en masse des données déclaratives. Cela a conduit à des vérifications et des contrôles fondés sur les paramètres familiaux d’imposition, menés notamment par les nouveaux services en charge des contrôles sur pièces, les pôles nationaux de contrôle à distance (PNCD).
 
 La gestion des remboursements du malus CO2 et de la taxe sur la masse en ordre de marche des véhicules de tourismes (TMOM) par les services de la DGFiP aux familles d’au moins trois enfants fait apparaître des risques d’irrégularités. Les services de gestion ne disposent pas en effet d’outils garantissant une bonne sécurisation des remboursements.
 
 <!-- p. 71 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ## 3 LES EFFETS DISCUTÉS DES QUOTIENTS CONJUGAL ET FAMILIAL
 
@@ -1760,7 +1685,6 @@ Pourtant, la neutralité fiscale, c’est-à-dire le fait que l’impôt ne doiv
 [^70]: 70 Le niveau de vie est appréhendé en rapportant le revenu disponible, après redistribution socio-fiscale, au nombre d’unités de consommation (UC) du ménage.
 
 <!-- p. 72 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Tout d’abord, la capacité contributive peut être définie comme le revenu après prise en compte des besoins du ménage, étant entendu que, toutes choses égales par ailleurs, un ménage avec enfants a davantage de besoins qu’un ménage sans enfant. Dès lors, il s’agit de tenir compte des différences de besoins.
 
@@ -1777,7 +1701,6 @@ S’il y a, à la fois, des perdants et des gagnants à la familialisation et à
 [^71]: 71 Allègre, G. (2012) « Faut-il défendre le quotient familial ? », revue de l’OFCE, n°122(3), p.187. 72 André et Sireyjol (2021), op. cit., p.53
 
 <!-- p. 73 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Tableau n° 19 :  Répartition du coût du QF par décile de RFR des foyers éligibles (imposition des
 
@@ -1804,7 +1727,6 @@ Tableau n° 19 :  Répartition du coût du QF par décile de RFR des foyers éli
 [^73]: 73 Le coût total du QF est plus faible que celui estimé par l’Insee du fait d’un périmètre retenu plus restreint. Le périmètre retenu comporte les demi-parts attribuées au titre des enfants mineurs à charge exclusive ou partagée, et celles au titre des enfants célibataires majeurs rattachés, y compris la majoration supplémentaire à compter du 3ème enfant et la majoration de 0,5 part dont bénéficie le parent isolé. Il n'inclut pas la majoration de QF au titre des personnes à charge autres que les enfants (personnes vivant sous le toit du contribuable et titulaires d’une carte d’invalidité d’au moins 80 %). En outre, l'incidence des demi-parts plus spécifiques, notamment au titre de l'invalidité des enfants, n'est pas prise en compte, de même que les déductions, crédits et réductions d’impôt associés à la présence d’enfants ou de personnes à charge dans le foyer, comme par exemple le crédit d’impôt pour frais de garde ou les réductions ou les pensions alimentaires déduites.
 
 <!-- p. 74 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Graphique n° 8 :  Effets de la conjugalisation et de la familialisation par décile de niveau de vie74
 
@@ -1821,7 +1743,6 @@ Assez logiquement, les gains sont concentrés sur les couples, et en particulier
 [^76]: 76 Enquête revenus fiscaux et sociaux.
 
 <!-- p. 75 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p075-t108 pages=75 -->
 - **Titre** : Tableau n° 20 :  Impôt annuel, gain/perte moyen et gain/perte total, par configuration familiale
@@ -1850,7 +1771,6 @@ Source : calculs DG Trésor de l’imposition sur le revenu au titre de l’ann�
 [^78]: 78 Les ménages complexes, au sens statistique du terme, sont ceux qui comptent plus d'une famille ou plusieurs personnes isolées partageant habituellement le même domicile, ou toute autre combinaison de familles et personnes isolées.
 
 <!-- p. 76 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Si seulement 12,5 % des couples sans enfant sont perdants aux dispositifs, ils représentent cependant 88,1% des perdants et concentrent 85,2% de la perte globale, la conjugalisation leur étant défavorable en raison du mécanisme de décote.
 
@@ -1875,7 +1795,6 @@ S’il existe donc des perdants à la conjugalisation, la majorité des couples 
 [^81]: 81 Cela consisterait à multiplier par deux les seuils appliqués aux célibataires, la conjugalisation partielle consistant actuellement en une hausse des seuils de 65 % par rapport à ceux des célibataires.
 
 <!-- p. 77 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### 3.2.2 Une conjugalisation fondée sur une mutualisation intégrale des ressources au sein du couple qui n’est pas conforme à la réalité
 
@@ -1904,7 +1823,6 @@ Tableau n° 21 : Proportion de mise en commun des ressources dans les couples do
 [^82]: 82 En fait, le gain maximum occasionné par le QC atteint environ 22 000 €.
 
 <!-- p. 78 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Conformément à la définition du concubinage notoire qui suppose la « mise en commun des moyens matériels », 69 % des couples en union libre partagent au moins partiellement leurs revenus, soit presque autant que les couples pacsés. Dès lors, au regard de l’hypothèse de mutualisation des ressources, il apparaît moins justifié que l’imposition commune soit réservée aux couples mariés ou pacsés (cf. section 1.3.1). C’est d’ailleurs bien cette mise en commun des ressources, adossée à des considérations morales83, qui avait motivé la suppression de la demi-part parent isolé pour les concubins puisqu’il est supposé une solidarité familiale dans le cadre de l’union libre vis-à-vis des charges liées aux enfants. Cette neutralité à l’égard de la forme d’union prévaut déjà dans le champ des prestations sociales, qui s’appuient sur l’ensemble des revenus d’un couple quel que soit sa forme.
 
@@ -1930,7 +1848,6 @@ La conjugalisation et la familialisation bénéficient davantage aux ménages le
 [^83]: 83 Amendement « de Courson » au projet de loi de finances pour 1996.
 
 <!-- p. 79 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Par ailleurs, si l’un des membres d’un couple est considéré comme inactif, il exerce cependant souvent un travail domestique dont la valeur n’est pas prise en compte et qui peut conduire à mésestimer le niveau de vie du couple, en particulier en présence d’enfants. Par exemple, alors qu’un couple bi-actif avec des enfants en bas âge doit généralement recourir à des modes de garde à l’extérieur du foyer, cette dépense est évitée dans un couple mono-actif si la garde est assurée par le parent inactif.
 
@@ -1949,7 +1866,6 @@ Dans le cas de ménages imposables caractérisés par un écart de revenus impor
 [^85]: 85 HCFEA, Conseil de la famille, rapport « Panorama des familles d’aujourd’hui », 2021. 86 Le premier apporteur de ressources est celui qui perçoit les revenus du travail les plus importants et est le moins enclin à interrompre sa vie professionnelle pour privilégier sa vie familiale.
 
 <!-- p. 80 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 L’avantage fiscal de la spécialisation domestique est donc maximal pour les couples mono-actifs, bien qu’il puisse être atténué, pour les couples avec enfants, par l’existence de dépenses fiscales favorisant des modes de garde non parentaux.
 
@@ -1974,7 +1890,6 @@ S’il est incontestable que l’imposition commune réduit l’avantage financi
 [^88]: 88 Par exemple, Jaumotte, F. (2003) Les femmes sur le marché du travail : évidence empirique sur le rôle des politiques économiques et autres déterminants dans les pays de l’OCDE. Revue économique de l’OCDE, 2, 57–123 ; LaLumia S. (2008) The Effects of Joint Taxation of Married Couples on Labor Supply and Non-Wage Income, Journal of Public Economics, 92 (7), p. 1698-1719 ; Selin (2014) The Rise in Female Employment and the Role of Tax Incentives : An Empirical Analysis of the Swedish Individual Tax Reform of 1971, International Tax and Public Finance, 21 (5), p. 894-922 ; Kaliskova (2014) Labor Supply Consequences of Family Taxation : Evidence from the Czech Republic», Labour Economics, 30 (C), p. 234-244. Bick et Fuchs-Schündeln (2018).
 
 <!-- p. 81 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Graphique n° 10 :  Second apporteur de ressources par sexe dans les pays de l’Union Européenne en
 
@@ -2003,7 +1918,6 @@ Hommes Femmes
 Source : Statistiques de l'OCDE sur l'emploi et le marché du travail
 
 <!-- p. 82 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Cependant, comme le rappelle un rapport particulier du Conseil des prélèvements obligatoires de 201489, il est difficile de trouver un cadre empirique permettant d’estimer un tel effet, et il n’est pas certain qu’il soit possible de tirer de ces travaux des conclusions sur la situation française actuelle dans la mesure où ces derniers reposent sur des données anciennes, correspondant à une époque où le taux d’activité des femmes était encore faible et donc la réponse aux incitations fiscales plus fortes. La récente étude de Clément Carbonnier90 sur le cas français estime cependant un impact négatif de la fiscalité sur la participation des femmes au marché du travail, en particulier pour les ménages aux extrémités de la distribution et pour les mères de familles nombreuses. Ainsi, l’imposition sur l’ensemble du foyer fiscal avec l’application du QC, en modifiant le taux d’imposition auquel est exposé le second apporteur de ressources, est susceptible de créer une désincitation au travail des femmes.
 
@@ -2020,7 +1934,6 @@ D’une façon générale, la part des couples ne cesse de diminuer du fait de l
 [^90]: 90 Carbonnier (2021), op. cit., p. 80 91 Insee.
 
 <!-- p. 83 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 La plus grande homogamie des couples est quant à elle particulièrement marquée aux extrémités de la distribution des revenus, avec plus d’un quart des couples dont les membres appartiennent au même quintile de revenu en 2015, contre un cinquième en 1996. Aussi, comme le montre une étude réalisée par France Stratégie92, alors que les inégalités entre les sexes et au sein des couples diminuent, l’homogamie des couples vient renforcer les inégalités de niveau de vie entre ménages, également accentuées par l’augmentation du nombre de familles monoparentales et de personnes seules.
 
@@ -2041,7 +1954,6 @@ La difficulté à élaborer des échelles d’équivalence réside dans l’esti
 [^92]: 92 Grégoire-Marchand et Frémeaux (2018), op. cit., p.79
 
 <!-- p. 84 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Histoire des échelles d’équivalence
 
@@ -2060,7 +1972,6 @@ Quatre échelles sont aujourd’hui couramment utilisées dans le champ des stat
 [^96]: 96 Il est nécessaire de définir de manière ad hoc des indicateurs de bien-être. Ainsi, les premières échelles d’équivalence s’appuyaient sur les besoins alimentaires.
 
 <!-- p. 85 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p085-t107 pages=85 -->
 - **Titre** : Tableau n° 24 :  Échelles d’équivalence couramment utilisées
@@ -2087,7 +1998,6 @@ Plusieurs travaux, notamment français99, ont alors tenté de confronter ces éc
 [^98]: 98 Cour des comptes, « Les prestations monétaires destinées aux ménages modestes », 2017. 99 Dans le cas de la France : Bloch et Glaude (1983) Une approche du coût de l’enfant, Économie et Statistique, 155 (1), p. 51-67 ; Glaude et Moutardier (1991) Une évaluation du coût direct de l’enfant de 1979 à 1989, Économie et Statistique, 248, p. 33-49 ; Hourriez et Olier (1997), op. cit., p.84 ; Martin et Périvier (2018), op. cit., p.84 ; Pinel, Schweitzer et Virot (2023) Comment mieux prendre en compte la diversité des familles dans les échelles d’équivalence ?, Les dossiers de la DREES, 108.
 
 <!-- p. 86 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Le rapprochement de ces échelles d’équivalence avec les parts de QC ou QF au sein du système fiscal serait-il pertinent ?
 
@@ -2106,7 +2016,6 @@ Signe du traitement avantageux du conjoint par le QC, le coût budgétaire de l�
 [^101]: 101 Source DGFiP. Il est supposé que, parmi ces couples, tous ceux tirant un avantage en IR d’une imposition commune et uniquement ceux-là optent pour cette modalité d’imposition. Il s’agit d’une estimation, sachant qu’il est difficile d’identifier l’ensemble des couples en union libre et qu’il est fait l’hypothèse que ces couples sont suffisamment informés pour optimiser leur choix.
 
 <!-- p. 87 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Concernant le cas des familles monoparentales, les différentes études fondées sur une approche subjective concordent pour montrer que leur niveau de vie est surestimé par les échelles d’équivalence usuelles qui ne leur réservent pas de traitement particulier. Or, à revenu équivalent, un couple sans enfant déclare un niveau de vie ressenti plus élevé qu’un parent seul avec enfant. Alors qu’un second adulte dans le foyer permet de réaliser des économies d’échelle, un enfant intensifie les charges domestiques tandis la situation d’isolement induit des coûts supplémentaires, directs ou indirects (frais de garde supplémentaire ou moindre investissement dans la vie professionnelle), en particulier pour le premier enfant. Il conviendrait par conséquent d’avoir une échelle d’équivalence spécifique aux familles monoparentales dont le nombre est en constante augmentation.
 
@@ -2123,7 +2032,6 @@ Comme il a été indiqué, les échelles d’équivalence statistiques comme les
 [^102]: 102 Pinel, Schweitzer et Virot (2023), op. cit., p.85.
 
 <!-- p. 88 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Les études montrent en revanche une modulation du « coût » de l’enfant avec l’âge de ce dernier, bien qu’il n’y ait pas de consensus sur l’existence d’un âge pivot. Ainsi, les postes de dépenses d’un ménage sont affectés différemment en fonction de l’âge de l’enfant dont les besoins augmentent et évoluent pour se rapprocher de ceux d’un adulte. Une partie des prestations sociales s’alignent ainsi sur les échelles d’équivalence usuelles avec une majoration à partir de 14 ans. En revanche les échelles d’équivalence ne permettent pas de documenter l’âge limite de 21 ou 25 ans auquel les enfants majeurs poursuivant des études peuvent rester rattachés au foyer fiscal de leurs parents.
 
@@ -2146,17 +2054,14 @@ Tableau n° 25 :  Seuils de revenus à partir duquel le plafond de QF est attein
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- p. 88 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 [^103]: 103 Par exemple : Citro et Michael (1995) Measuring Poverty: A New Approach. Panel on Poverty and Family Assistance, Committee on National Statistics, National Research Council, National Academy Press, Washington, D.C. ; De Vos et Zaidi (1998) Poverty Measurement in the European Union: Country-Specific or Unionwide Poverty Lines? Journal of Income Distribution, vol. 8, pp. 77-92 ; Bichop, Grodner, Liu et Ahamdanech-Zarco (2014) Subjective Poverty Equivalence Scales for Euro Zone Countries, Journal of Economic Inequality, vol. 12, n°2, pp. 265-278.
 
 [^104]: 104 Par exemple : Allègre (2012) Faut-il défendre le quotient familial ?, Revue de l’OFCE, vol. 122, pp. 187-220 ; Koulovatianos, Schröder et Schmidt (2005) On the Income Dependence of Equivalence Scales, Journal of Public Economics, vol. 89, n°5-6, pp. 967-996. ; Forsé et Parodie (2009) Les Français et la justice fiscale, Revue de l’OFCE, n°137, pp. 97-132.
 
 <!-- p. 89 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Source : Dossier complémentaire 1 de la décision n°2012-662 DC du 29 décembre 2012 du Conseil constitutionnel à partir des données DGFiP ; DGFiP.
 
@@ -2169,7 +2074,6 @@ Si l’instauration du plafonnement atténue le caractère régressif du QF, les
 [^105]: 105 La part décroissante jusqu’à un smic du second parent correspond à la dégressivité des aides au logement.
 
 <!-- p. 90 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Graphique n° 12 : Décomposition du supplément de revenu disponible permis par la présence de 3
 
@@ -2188,7 +2092,6 @@ En d’autres termes, les familles seraient aidées pour des montants proches qu
 Au cours des trente dernières années, la tendance générale dans les pays de l’Union européenne est allée dans le sens de l’abandon d’une taxation commune au niveau du ménage au profit d’une imposition individualisée. Les modèles d’imposition sont toutefois nombreux et il existe peu de pays comme la Grèce ou la Suède disposant d’un mode d’imposition totalement individualisé. À l’autre bout du spectre, la France fait figure d’exception avec une imposition commune assortie de mécanismes de conjugalisation et de familialisation directement intégrés au calcul de l’impôt. Certains pays, comme récemment le Luxembourg et le Portugal ont donné la possibilité aux contribuables de choisir entre imposition commune ou séparée, mais le modèle le plus répandu reste un système d’imposition séparée conjuguée à des abattements, réductions ou crédits d’impôt pour tenir compte des revenus du conjoint et des charges de famille.
 
 <!-- p. 91 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Malgré une imposition séparée, la plupart des pays reconnaissent une forme de solidarité au sein des couples. En Italie, lorsque l’un des membres du couple ne perçoit pas ou peu de revenus, l’autre membre peut bénéficier d’une réduction d’impôt. Aux Pays-Bas, les contribuables mariés sont imposés séparément à raison de leurs seuls revenus professionnels, tandis que les autres revenus sont imposés entre les mains de l’un ou l’autre des conjoints, ou des deux, la répartition se faisant librement au choix du couple. De même, certaines déductions (déduction de frais médicaux, d’éducation, de garde d’enfants, les dons aux organismes charitables, etc.) peuvent être réparties librement. Hors de l’Europe, le Canada prévoit qu’un contribuable puisse bénéficier d’une réduction d’impôt complémentaire lorsque son conjoint perçoit peu (ou pas) de revenus.
 
@@ -2209,7 +2112,6 @@ Au Royaume-Uni, les enfants fiscalement à charge n’ouvrent droit à aucun ava
 Enfin, la composition du foyer peut être prise en compte par le biais de la modulation de la tranche du barème de l’impôt taxé au taux zéro, comme c’est par exemple le cas en Espagne ou en Belgique. Dans le système belge, chaque enfant fiscalement à charge ouvre droit à un montant d’exonération bénéficiant au conjoint ayant le revenu professionnel le plus élevé.
 
 <!-- p. 92 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ###### 3.4.2.2 L’individualisation et le crédit d’impôt régulièrement discutés
 
@@ -2230,7 +2132,6 @@ siècle. Paris: Seuil.
 [^107]: 107 Landais, C., Piketty, T. et Saez, E. (2011). Pour une révolution fiscale : un impôt sur le revenu pour le XXI
 
 <!-- p. 93 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Graphique n° 13 : Transferts moyen liés au remplacement du quotient familial par un crédit d’impôt
 
@@ -2249,7 +2150,6 @@ Le système d’imposition français des revenus fait figure d’exception par r
 Le quotient familial est le vecteur d’une redistribution horizontale des foyers sans enfant vers les familles avec enfants mais, associé au quotient conjugal, il atténue la redistribution verticale opérée par la progressivité de l’impôt en favorisant les familles les plus aisées. Au- delà d’un certain niveau de revenus, l’avantage en impôt procuré par le quotient familial est cependant plafonné.
 
 <!-- p. 94 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Le quotient conjugal a pour effet de minorer, par rapport à une imposition individuelle, l’impôt des couples mono-actifs ou biactifs aux forts écarts de revenus. Le système de la décote et l’existence de plafonds de dépenses fiscales non conjugalisés rendent toutefois l’imposition conjointe parfois défavorable pour les couples. Le système de quotient conjugal ayant pour effet mécanique de diminuer le taux marginal d’imposition du premier apporteur de ressources et d’augmenter celui du second, il est parfois dénoncé comme étant désincitatif au travail des femmes sans que cela soit réellement démontré.
 
@@ -2258,14 +2158,12 @@ Les poids accordés au conjoint et aux enfants par le système fiscal ne sont pa
 Malgré sa complexité, le système fiscal français, assure, par son articulation avec les prestations sociales, l’objectif de redistribution assigné au système socio-fiscal dans son ensemble. Des réformes d’imposition des familles sont néanmoins régulièrement proposées, qu’il s’agisse de l’individualisation de l’imposition ou de l’ouverture optionnelle de l’imposition conjointe aux couples non mariés et pacsés. Sous réserve de leur constitutionnalité, elles emporteraient des coûts de mise en œuvre significatifs et des transferts de charge importants et ne pourraient être envisagées que dans le cadre d’une réforme globale de la prise en compte des charges de famille par les systèmes sociaux et fiscaux.
 
 <!-- p. 95 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 # ANNEXES
 
 Annexe n° 1. Réductions et crédits d’impôts au titre de l’IR non conjugalisés ...... 96 Annexe n° 2. Réductions et crédits d’impôts au titre de l’IR conjugalisés ............. 97 Annexe n° 3. Seuils de RFR de l’année 2023 sur les revenus de 2022 pour les allègements de la taxe foncière (en €) ...................................................... 100 Annexe n° 4. Seuils d’assujettissement à la CSG et à la CRDS pour les pensions de retraite et d’invalidité pour l’année 2023 (en €) ................... 102
 
 <!-- p. 96 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ##### Annexe n° 1. Réductions et crédits d’impôts au titre de l’IR non conjugalisés
 
@@ -2300,7 +2198,6 @@ Annexe n° 1. Réductions et crédits d’impôts au titre de l’IR non conjuga
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 ##### Annexe n° 2. Réductions et crédits d’impôts au titre de l’IR conjugalisés
 
@@ -2333,7 +2230,6 @@ Annexe n° 1. Réductions et crédits d’impôts au titre de l’IR non conjuga
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p098-t086 pages=98 -->
 - **Titre** : Réductions conjugalisées
@@ -2367,12 +2263,10 @@ Annexe n° 1. Réductions et crédits d’impôts au titre de l’IR non conjuga
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 (1) Les chiffres figurant dans le tableau sont relatifs aux dépenses d’équipements conçus pour les personnes âgées ou handicapées (et à compter de 2018, équipements permettant l’adaptation des logements à la perte d’autonomie ou au handicap). Le plafond est pluriannuel, applicable pour une période de cinq années consécutives. Ces plafonds sont majorés de 400 € par personne à charge (200 € pour un enfant en résidence alternée). Les dépenses de travaux de prévention des risques technologiques ouvrent droit à un crédit d’impôt de 40 % pour des dépenses plafonnées à 20 000 €, plafond pluriannuel applicable pour une période de cinq années consécutives
 
 <!-- p. 100 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p100-t133 pages=100-101 -->
 - **Titre** : Annexe n° 3. Seuils de RFR de l’année 2023 sur les revenus de 2022 pour les allègements de la taxe foncière (en €)
@@ -2395,12 +2289,10 @@ Annexe n° 1. Réductions et crédits d’impôts au titre de l’IR non conjuga
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 Source : législation
 
 <!-- p. 102 -->
-<!-- entete-page: LA PRISE EN COMPTE DE LA FAMILLE DANS LA FISCALITÉ -->
 
 <!-- tableau id=p102-t128 pages=102 -->
 - **Titre** : Annexe n° 4. Seuils d’assujettissement à la CSG et à la CRDS pour les pensions de retraite et d’invalidité pour l’année 2023 (en €)

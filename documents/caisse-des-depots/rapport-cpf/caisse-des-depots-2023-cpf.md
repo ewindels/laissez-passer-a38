@@ -1161,7 +1161,6 @@ PRIC : Pactes régionaux d’investissement dans les compétences Qualiopi : ré
 [^47]: 47 sur 70
 
 <!-- p. 49 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 61, quai de Paludate 33800 Bordeaux
 
@@ -1174,7 +1173,6 @@ PRIC : Pactes régionaux d’investissement dans les compétences Qualiopi : ré
 Forvis Mazars Société anonyme d'expertise comptable et de commissariat aux comptes à directoire et conseil de surveillance Siège social : 61, rue Henri Regnault 92075 Paris La Défense Cedex Capital de 8 320 000 euros - RCS Nanterre 784 824 153
 
 <!-- p. 50 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 COMPTE PERSONNEL DE FORMATION (CPF)
 
@@ -1207,7 +1205,6 @@ Nous avons réalisé notre audit dans le respect des règles d’indépendance p
 Rapport d’audit du commissaire aux comptes sur les comptes du fonds CPF Exercice clos le 31 décembre 2023
 
 <!-- p. 51 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 ## Responsabilités de la direction et des personnes constituant le gouvernement d’entreprise relatives aux comptes
 
@@ -1234,7 +1231,6 @@ Dans le cadre d’un audit réalisé conformément aux normes d’exercice profe
 2 Rapport d’audit du commissaire aux comptes sur les comptes du fonds CPF Exercice clos le 31 décembre 2023
 
 <!-- p. 52 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 - il apprécie le caractère approprié des méthodes comptables retenues et le caractère raisonnable des estimations comptables faites par la direction, ainsi que les informations les concernant fournies dans les comptes ;
 
@@ -1259,14 +1255,12 @@ Associée
 3 Rapport d’audit du commissaire aux comptes sur les comptes du fonds CPF Exercice clos le 31 décembre 2023
 
 <!-- p. 53 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 # Compte Personnel de Formation Comptes annuels 2023
 
 ## Exercice du 1er janvier 2023 au 31 décembre 2023
 
 <!-- p. 54 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 # Sommaire
 
@@ -1295,7 +1289,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 1
 
 <!-- p. 55 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 # ETATS FINANCIERS
 
@@ -1359,7 +1352,6 @@ BILAN (en euros)
 Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 56 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 <!-- tableau id=p056-t179 pages=56 -->
 - **Titre** : COMPTE DE RESULTAT (en euros)
@@ -1445,7 +1437,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 [^183]: 183 030 980 -103,2%
 
 <!-- p. 57 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 # ANNEXE AUX COMPTES
 
@@ -1472,7 +1463,6 @@ La tendance baissière de validation du nombre des dossiers MCF enclenchée en 2
 Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 58 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 Des contrôles au sein du dispositif ont permis de vérifier, au fil de l’eau, les offres de formation (1065 organismes de formation déréférencés en 2023) et les conditions d’éligibilité (450 contrôles lancés fin 2023). La vérification de 1,3 million de dossiers a permis de réaliser des contrôles de service fait et du recouvrement amiable avec, en perspective pour 2024, le lancement des procédures de recouvrement forcé.
 
@@ -1503,7 +1493,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 5
 
 <!-- p. 59 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 La prise en compte des opérations comptables au titre de l’exercice auquel elles se rattachent se fait donc indépendamment de leur date de paiement ou d’encaissement.
 
@@ -1522,7 +1511,6 @@ Les créances : Les créances sont valorisées à leur valeur nominale. Une dép
 Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 60 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 #### NOTE DE L’ANNEXE RELATIVE AUX COMPTES
 
@@ -1571,7 +1559,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 7
 
 <!-- p. 61 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 Note 2.4 : Autres créances
 
@@ -1626,7 +1613,6 @@ Note 2.6 : Disponibilités
 Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 62 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 Note 3 : Fonds propres
 
@@ -1711,7 +1697,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 [^32]: 32 335 154 175 019 961 846 581 852
 
 <!-- p. 63 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 Note 5.4 : Dettes fournisseurs et comptes rattachés
 
@@ -1761,7 +1746,6 @@ Ces dettes sont relatives à des encaissements en attente d’affectation à la 
 Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 64 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 Note 6.1 : Concours de France Compétences
 
@@ -1809,7 +1793,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 11
 
 <!-- p. 65 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 Note 7.1 : Charges de formation
 
@@ -1858,7 +1841,6 @@ Ces charges correspondent essentiellement aux charges de prestations administrat
 Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 66 -->
-<!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
 
 #### EVENEMENTS POSTERIEURS A LA CLOTURE
 

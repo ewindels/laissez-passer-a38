@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -110,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à l'audiovisuel public
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À L'AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -146,7 +143,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Avances à l'audiovisuel public Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -183,7 +179,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -220,7 +215,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS Avances à l'audiovisuel public Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -258,7 +252,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -299,7 +292,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 841 -->
 
 # France Télévisions
 
@@ -317,7 +309,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -344,7 +335,6 @@ Par ailleurs, dans un contexte marqué par une concurrence accrue et par le recu
 Les développements numériques se sont largement poursuivis en 2015. L’application francetv zoom qui permet de réaliser une chaîne mobile sur mesure et s’adapte aux contraintes temporelles de chacun a été lancée en 2015. Les résultats enregistrés sur l’année soulignent la progression continue de la fréquentation des sites du groupe.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES France Télévisions Programme n° 841 15 -->
 
 Enfin, conformément à l’article 53-I de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, à la suite de la prise de fonction de la nouvelle Présidente-directrice générale de France Télévisions, Mme Delphine Ernotte Cunci le 22 août 2015, la société a entamé avec l’État les négociations du prochain COM 2016-2020. Celui-ci devra définir, dans un cadre prospectif et pluriannuel :
 
@@ -381,7 +371,6 @@ Il convient de noter que les données des indicateurs de gestion pour 2015 sont 
 ### INDICATEUR 3.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -426,7 +415,6 @@ L’indicateur mesure la part des programmes mis à disposition du public gratui
 Source des données : France Télévisions.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 17 -->
 
 ### INDICATEUR 1.3 Nombre de programmes audiodécrits diffusés
 
@@ -459,7 +447,6 @@ Hors coûts de grille, les autres dépenses du diffuseur augmentent légèrement
 Note : dans le contexte de progression des ressources publiques et publicitaires qui formait le cadre économique du contrat d’objectifs et de moyens (COM) 2011-2015, signé en novembre 2011, le coût des programmes devait connaître sur la période un taux de croissance annuel moyen de 2,8 %, plus rapide que les recettes nettes disponibles (+2 %). Le COM fixait ainsi pour cet indicateur une cible supérieure à 85 % à partir de 2012. À compter de l’exercice 2013, la révision à la baisse de la trajectoire des ressources de l’entreprise et la contraction des charges importante qu’elle a imposé à tous les secteurs de l’entreprise, y compris les programmes, ont conduit à revoir à la baisse la cible pour cet indicateur dans l’avenant au COM (supérieur à 81 %). Cette évolution traduit deux mouvements concomitants : d’une part l’effort de réduction du coût unitaire des programmes, résultant notamment de la généralisation des audits de production, de la diminution des coûts de grille aux heures de très faible écoute ou de l’intensification de la circulation des œuvres entre les différentes chaînes ; d’autre part la contrainte qui pèse sur des charges hors programmes largement soumises à l’inflation (loyers et baux, contrats de service et de maintenance techniques et informatiques pluriannuels, progression des amortissements liés aux investissements engagés dans le COM 2011-2015, salaires, impôts et taxes, etc.).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### Part de l'offre proposée en délinéarisé
 
@@ -480,7 +467,6 @@ Depuis 2014, l’offre de programmes audio-décrits s’est progressivement ouve
 Il est à noter également que la disponibilité de l’audiodescription sur les supports numériques est un axe de développement important pour France Télévisions. Dès à présent, sur les applications pour Smartphones sous iOS et sur l’Internet fixe, l’écoute conjointe d’un même programme dans un foyer dont l’un des membres est malvoyant est possible en direct, et devrait l’être en rattrapage sur ces mêmes plateformes au premier semestre 2016.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 19 -->
 
 ### OBJECTIF N° 2
 
@@ -552,7 +538,6 @@ Mode de calcul :
 Nombre moyen mensuel de visites sur les sites internet du groupe (en millions). L’agrégat « sites internet du groupe FTV » est composé des sites web suivants : francetv.fr, francetelevisions.fr, france2.fr, france3.fr, france4.fr, france5.fr, franceo.fr, la1ere.fr, pluzz.francetv.fr, francetvinfo.fr, francetvsport.fr, culturebox.francetvinfo.fr, education.francetv.fr, ludo.fr, zouzous.fr, leclub.francetv.fr, nouvelles-ecritures.francetv.fr, zoom.francetv.fr, meta-media.fr, allodocteurs.fr, telethon.fr, francetvpub.fr.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Par souci d’homogénéité méthodologique, cet indicateur continue de présenter les résultats issus de l’outil AT internet, outil utilisé au moment de la fixation des cibles, qui comptabilise les visites non dédupliquées. Depuis février 2012, le nombre de visites dédupliquées est également suivi et certifié par l’Alliance pour les Chiffres de la Presse et des Médias. Sur la base de cet indicateur, le nombre de visites s’élevait à 40 millions de visites mensuelles en 2013, à 47 millions en 2014 et à 52 millions en 2015.
 
@@ -585,7 +570,6 @@ Il convient de souligner la bonne dynamique engagée depuis la rentrée 2014 du 
 En outre, les programmes de création continuent à obtenir de très bons résultats. Sur la saison 2014-2015, les fictions françaises de première partie de soirée de France 2, comme celles de France 3, sont à leur plus haut niveau d’audience depuis sept saisons, confirmant et amplifiant le renouveau du genre observée depuis 2012-2013. Ainsi retiendra-on notamment le succès, à l’antenne comme en consommation délinéarisée, des séries Disparue
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 21 -->
 
 (5,4 millions de téléspectateurs en moyenne), Chefs (près de 4 millions de téléspectateurs en moyenne) ou Dix pour cent (4,4 millions de téléspectateurs en moyenne) sur France 2, de la collection Meurtres à…, des séries événementielles avec La loi de… et La stagiaire, et d’une nouvelle série historique prestigieuse La vie devant elles sur France 3. France Télévisions a également rencontré de très bons résultats d’audience pour ses documentaires événementiels, à l’image du deuxième volet du Plus beau pays du monde (19,8 % d’audience) ou du Dernier Gaulois (13,2 %) sur France 2, de Un temps de président (meilleure audience pour un documentaire politique depuis mars 2013) sur France 3, ou de Violences conjugales, au nom des femmes, dans la case du Monde en face sur France 5.
 
@@ -612,7 +596,6 @@ En définitive, l’indice d’attractivité du groupe auprès des 4-49 ans rest
 Le déploiement d'une stratégie numérique complète constituait un axe central du COM 2011-2015, confirmé et renforcé dans l’avenant 2013-2015. Il s'agit à la fois d'étendre l'offre délinéarisée (gratuite et payante), mais également de faciliter son accès et d'éditorialiser son contenu, à travers le lancement d’un bouquet complet de plateformes thématiques transversales reflétant les missions cardinales du service public. Cette présence dans l’univers numérique, et sa performance, font l’objet d’un ensemble d’objectifs et d’indicateurs dans l’avenant au COM 2013-2015, et des avancées substantielles ont été enregistrées dans ce cadre avec :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 - la mise en place de plateformes thématiques : lancement des plateformes francetv info, francetv sport, francetv éducation, Culturebox et Ludo, refonte et développement de l’offre et des dispositifs permettant de relayer l’information et les événements régionaux et ultramarins, dans une logique de proximité toujours croissante ;
 
@@ -653,7 +636,6 @@ Mode de calcul : Au numérateur, seule est prise en compte la masse salariale au
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 Commentaires techniques
 
@@ -714,7 +696,6 @@ Les ressources propres hors publicité sont constituées du parrainage, des rece
 Source des données : France Télévisions
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -743,7 +724,6 @@ L’indicateur retraçant la part des charges de fonctionnement hors programmes 
 L’évolution des dépenses de fonctionnement hors programmes et hors personnel doit s’analyser à l’aune de la forte rigidité de certains postes de charges liés au fonctionnement quotidien de l’entreprise et des antennes, soumis à l’inflation ou à des glissements naturels (loyers et baux, sécurité, contrats pluriannuels de service et de maintenance technique et informatique, impôts et taxes).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 25 -->
 
 ### PART DES RESSOURCES PROPRES RAPPORTÉES AUX RESSOURCES TOTALES
 
@@ -762,7 +742,6 @@ Depuis le PAP 2009, un indicateur de suivi, retraçant le montant des ressources
 Les ressources propres hors publicité et parrainage s’élèvent à 9,6 M€ en 2015, en retrait de 1 M€ par rapport à 2014, principalement en raison d’un résultat net moins élevé qu’attendu de France Télévisions Éditions Numériques (FT - VEN). Ce résultat s’explique par une quasi stabilité des recettes qui n’absorbe pas entièrement la progression générale des charges portées par les amortissements d’investissements.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -795,7 +774,6 @@ Les ressources propres hors publicité et parrainage s’élèvent à 9,6 M€ e
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 27 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -822,7 +800,6 @@ Les ressources propres hors publicité et parrainage s’élèvent à 9,6 M€ e
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -840,7 +817,6 @@ Les ressources propres hors publicité et parrainage s’élèvent à 9,6 M€ e
 (*) y.c. FDC et ADP
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 29 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -865,7 +841,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -896,7 +871,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 31 -->
 
 <!-- tableau id=p031-t161 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -931,7 +905,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -967,7 +940,6 @@ Les échanges conduits entre France Télévisions et l’État dès l’été 20
 Les objectifs portent en particulier sur la diversité de l’offre d’information, la préservation d’une offre gratuite de sport de référence, la poursuite des développements numériques, un niveau élevé de soutien à la création accompagné d’une évolution des relations entre diffuseurs et producteurs, la présence territoriale en régions métropolitaines comme en Outre-mer, la réorientation de France 4 vers la jeunesse et les nouvelles écritures, l’accessibilité des programmes aux personnes handicapées ou encore l’égalité entre les femmes et les hommes, dans les programmes comme dans la politique de ressources humaines. Les aménagements apportés à l’organisation des différentes activités, dans un objectif d’économie, se sont appuyés prioritairement sur des gains d’efficacité et de productivité, qu’il s’agisse des charges de structure ou du coût unitaire des programmes, dans le cadre de la politique d’audits de production et de renégociation des contrats de grille progressivement généralisée depuis 2010. France Télévisions s’est ainsi attachée à préserver à moindre coût tout à la fois son volume d’activité et la qualité de ses contenus.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 33 -->
 
 Dans ce contexte de maintien des grands objectifs assignés au service public, certains axes de développement du COM 2011-2015 ont toutefois connu une dynamique moins forte que prévu, tout en conservant des niveaux très substantiels. Cela a notamment été le cas du volume de diffusion des programmes régionaux, du montant plancher d'investissement dans la création audiovisuelle et cinématographique (en valeur absolue) ou du volume d’acquisition des droits sportifs.
 
@@ -1002,7 +974,6 @@ En 2015, les ressources propres de la société atteignent 323,7 M€, en progre
 Les prélèvements (commission de régies, versement au compte de soutien, versement aux sociétés d’auteurs et taxe sur les salaires) sont stables à 322,9 M€ par rapport à 2014. Ils sont en retrait de 7,2 M€ par rapport au budget du fait de la progression moins importante que prévu des ressources brutes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les recettes nettes disponibles s’établissent donc à 2 482,2 M€, en diminution de 12,6 M€ (-0,5 %) par rapport au budget, et en retrait de 1,7 M€ par rapport à 2014.
 
@@ -1029,7 +1000,6 @@ Le résultat d’exploitation s’établit à -30,1 M€, en baisse de 23 M€ p
 Avec un résultat net de 0,2 M€, contre -4 M€ prévu à l’avenant au COM, l’exercice 2015 marque un retour à l’équilibre, dans un contexte de forte contrainte sur les ressources, à la faveur d’un résultat exceptionnel positif de 19,9 M€ dont une reprise de 15,2 M€ de provisions en raison de la réalisation partielle du plan de départ volontaire et d’un remboursement d’impôt de 12,3M€ correspondant à un trop payé de France Télévisions sur les exercices précédents.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 35 -->
 
 <!-- tableau id=p035-t221 pages=35 -->
 - **Titre** : COMPTE DE RÉSULTAT MÉTIER 2012-2015
@@ -1064,12 +1034,10 @@ Avec un résultat net de 0,2 M€, contre -4 M€ prévu à l’avenant au COM, 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 COMPTE DE RÉSULTAT PAR NATURE 2012-2015
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 842 -->
 
 # ARTE France
 
@@ -1087,7 +1055,6 @@ COMPTE DE RÉSULTAT PAR NATURE 2012-2015
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1128,7 +1095,6 @@ Un nouveau COM sera négocié en 2016 pour la période 2017-2021.
 Note : Vous sont présentées ci-dessous les données prévisionnelles d’arrêté des comptes 2015, la clôture des comptes d'ARTE France n’étant pas définitive à la date de rédaction de ce RAP 2015, les chiffres présentés ci-dessous n'ont pas encore été approuvés par les instances de gouvernance de la société.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Programme n° 842 ARTE France 39 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1151,7 +1117,6 @@ Note : Vous sont présentées ci-dessous les données prévisionnelles d’arrê
 ### INDICATEUR 3.2 Part des frais généraux dans les charges d'exploitation
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1197,7 +1162,6 @@ Précisions méthodologiques : montant des engagements de production d’œuvres
 Sources des données : ARTE France et COM 2012-2016.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 41 -->
 
 ### INDICATEUR 1.2 Part des films de la filiale ARTE France Cinéma pourvus d'une version en audiodescription
 
@@ -1237,7 +1201,6 @@ Depuis 2012, ARTE France demande de manière systématique à ses coproducteurs 
 Avec le recul, il apparaît que l’exploitation de la version audio-décrite est variable selon les besoins du distributeur et la disponibilité des équipements adaptés dans les salles. ARTE France s’efforce malgré tout de convaincre les distributeurs d’élargir le périmètre de sortie des films à des salles de cinéma équipées pour diffuser ces versions audio-décrites.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 2
 
@@ -1297,7 +1260,6 @@ Les résultats d’audience obtenus ces quatre dernières années attestent de l
 Les audiences d’ARTE continuent leur progression sur l’ensemble des tranches horaires et pour tous les genres, atteignant 20,9 % d’audience cumulée. La part d’audience en France en 2015 atteint 2,2 % (+10 % par rapport à 2014) et se stabilise à son niveau record en Allemagne (1 %). Depuis quatre ans, la part d’audience d’ARTE a augmenté de
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 43 -->
 
 +47 % (de 1,5 % à 2,2 %) en France. L’image de la chaîne auprès des téléspectateurs s’améliore et ARTE est distinguée pour la qualité de ses productions dans les festivals du monde entier. En revanche, l’audience cumulée en Europe recule légèrement en 2015 (85,4 millions de téléspectateurs contre 86,8 millions l’année précédente).
 
@@ -1349,7 +1311,6 @@ Commentaires techniques
 Il s’agit des dépenses des services communs et des dépenses d’administration générale, rapportées aux charges d’exploitation (soit hors charges financières exceptionnelles, impôts sur les sociétés et intéressement). Sources des données : ARTE France, données prévisionnelles d’arrêté des comptes.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1364,7 +1325,6 @@ La part des charges de personnel dans les charges d’exploitation s’établit 
 Les dépenses de structure sont maîtrisées grâce à un effort d’optimisation des dépenses, bénéficiant de l’effet en année pleine des appels d’offre lancés en 2014 (assistance informatique, copieurs multifonctions) ou des économies liées aux appels d’offre 2015 (prestations informatiques, téléphonie mobile et agence de voyage). La part des frais de structure dans les charges d’exploitation affiche un niveau plus basque les années précédentes (2,1 %) à la faveur de reprises exceptionnelles de provisions pour litiges. Hors effet reprises, la part des frais généraux dans les charges d’exploitation est de 2,2 %, stable par rapport à 2014 et 2013.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1397,7 +1357,6 @@ Les dépenses de structure sont maîtrisées grâce à un effort d’optimisatio
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1424,7 +1383,6 @@ Les dépenses de structure sont maîtrisées grâce à un effort d’optimisatio
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1442,7 +1400,6 @@ Les dépenses de structure sont maîtrisées grâce à un effort d’optimisatio
 (*) y.c. FDC et ADP
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1473,7 +1430,6 @@ Les dépenses de structure sont maîtrisées grâce à un effort d’optimisatio
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 49 -->
 
 <!-- tableau id=p049-t161 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1508,7 +1464,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1548,7 +1503,6 @@ Avec une moyenne de 14,7 millions de visites mensuelles sur 2015 (le double du n
 Le numérique représente un relais de croissance important pour la chaîne notamment grâce à la télévision de rattrapage (11,6 millions de vidéos ARTE+7 vues en moyenne mensuelle sur l’année 2015, soit le triple du niveau de 2011) et aux contenus web, domaine dans lequel ARTE confirme ses compétences et son image forte.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 51 -->
 
 #### Une forte identité européenne et une meilleure exposition en Europe
 
@@ -1583,7 +1537,6 @@ ARTE France a pu atteindre ses objectifs éditoriaux en épuisant son fonds de r
 Les comptes sociaux seront définitivement approuvés par l’Assemblée générale des actionnaires en juin 2016. Ils sont fournis dans leur version provisoire. Est également présenté le tableau budgétaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p052-t138 pages=52 -->
 | En millions d'euros hors taxes | 2014 | 2015 | 2015 | Ecart | Evolution | Ecart | Evolution |
@@ -1617,7 +1570,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 <!-- tableau id=p053-t127 pages=53 -->
 | A C T I F 2015 | + | A C T I F 2015 › BRUT | A C T I F 2015 › AMORT. ET PROV. | A C T I F 2015 › NET | 2014 › NET |
@@ -1683,7 +1635,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p054-t126 pages=54 -->
 | P A S S I F | + | 2015 | 2014 |
@@ -1725,7 +1676,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 55 -->
 
 <!-- tableau id=p055-t113 pages=55 -->
 |  |  |  |  |  |  |
@@ -1783,7 +1733,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p056-t139 pages=56 -->
 |  |  |  |  |
@@ -1809,7 +1758,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME 843 -->
 
 # Radio France
 
@@ -1827,7 +1775,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1868,7 +1815,6 @@ Selon les données prévisionnelles d’arrêté des comptes, le résultat net d
 Note : la clôture des comptes 2015 de Radio France n’est pas effective. Ces éléments n’ont pas encore été présentés ni approuvés par les organes sociaux de Radio France, et doivent donc être considérés comme provisoires. Le contrat d’objectifs et de moyens de Radio France pour les années 2015 à 2019 n’ayant pas encore été signé au moment de la détermination des objectifs de performance du PAP 2015, les indicateurs de performance des documents budgétaires n’ont pas encore été mis en cohérence avec le nouveau COM.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Programme n° 843 Radio France 59 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1895,7 +1841,6 @@ Note : la clôture des comptes 2015 de Radio France n’est pas effective. Ces �
 ### INDICATEUR 3.3 Part des ressources propres dans les ressources totales
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1942,7 +1887,6 @@ Source des données : Radio France.
 Mode de calcul : la méthodologie de calcul du volume d’heures produites et diffusées inscrite dans le COM 2010-2014 et retenue pour le PAP 2015 évite de comptabiliser plusieurs fois une même heure si elle était diffusée sur des réseaux différents (FM ou en ondes moyennes) ou à l’intention de publics différents (programmes de la tête de réseau de France Bleu diffusés sur les 44 locales).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 61 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1995,7 +1939,6 @@ Les négociations du COM 2015-2019 étant toujours en cours au moment de la réd
 Source des données : Médiamétrie (étude 126 000 radio pour France Inter, France Bleu, France Info et Le Mouv’, Médialocales 126 000 pour FIP et panel de Médiamétrie pour France Culture et France Musique), Radio France
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Mode de calcul : en raison des différents formats radiophoniques et des environnements concurrentiels, trois modalités différentes de calcul des données sont proposées :
 
@@ -2050,7 +1993,6 @@ Source des données : Médiamétrie e-stat
 Mode de calcul : le nombre de téléchargements comptabilise le nombre de fois où l’appel à un téléchargement d’une émission en podcast a été mesuré par Médiamétrie e-stat.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 63 -->
 
 ### INDICATEUR 2.3 Fréquentation des concerts des formations musicales
 
@@ -2099,7 +2041,6 @@ Radio France a rassemblé 13,5 millions d'auditeurs en moyenne par jour, soit 25
 Le nombre de téléchargements de podcasts depuis la France pour l'ensemble du groupe Radio France atteint 16,1 millions en 2015, soit une progression de 29,5 % (contre 12,4 millions de téléchargements en 2014).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### Analyse des résultats de l’indicateur 2.3
 
@@ -2153,7 +2094,6 @@ Mode de calcul : la méthodologie de calcul du volume d’heures produites et di
 Le chiffre retenu pour la prévision 2015 actualisée, ainsi que pour la réalisation, ne tient compte que du volume de production pour les antennes de Radio France, qui représentent le cœur d’activité de l’entreprise et mobilisent l’essentiel des effectifs. Un proforma a été effectué sur la période 2013-2014 afin de faire apparaître les évolutions pluriannuelles sur le périmètre ainsi redéfini.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 65 -->
 
 ### INDICATEUR 3.3 Part des ressources propres dans les ressources totales
 
@@ -2198,7 +2138,6 @@ La légère baisse de cet indicateur, malgré une diminution de 22 ETP des effec
 La part des ressources propres est en diminution, en raison notamment de la baisse des recettes publicitaires liée à la grève.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2231,7 +2170,6 @@ La part des ressources propres est en diminution, en raison notamment de la bais
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 67 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2258,7 +2196,6 @@ La part des ressources propres est en diminution, en raison notamment de la bais
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p068-t237 pages=68 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2276,7 +2213,6 @@ La part des ressources propres est en diminution, en raison notamment de la bais
 (*) y.c. FDC et ADP
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 69 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2299,7 +2235,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2330,7 +2265,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
 <!-- tableau id=p071-t161 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2365,7 +2299,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2411,7 +2344,6 @@ Le nouveau site de France Bleu a été entièrement refondu en septembre 2015 et
 - Le nombre de visites de Radio France tous supports confondus (site, application et tablette) est en augmentation de 31 % avec 27,4 millions de visites en moyenne mensuelle.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 73 -->
 
 ### Les comptes de Radio France en 2015 : un exercice déficitaire pour la deuxième année consécutive (-13,9 M€ de résultat net) et une trésorerie négative au 31 décembre 2015 (-5,5 M€)
 
@@ -2444,7 +2376,6 @@ Cette hausse porte pour +7,5 M€ sur les dotations aux amortissements, en raiso
 Le résultat financier 2015 s’élève à 0,6 M€, en baisse par rapport à 2014 (-0,9 M€).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le résultat exceptionnel (déduction faite des subventions virées au compte de résultat réintégrées dans les produits d’exploitation) s’élève à -2,6 M€, en raison principalement de mises au rebut et de dépréciations exceptionnelles d’immobilisations.
 
@@ -2487,7 +2418,6 @@ La trésorerie nette au 31 décembre 2015 s'établit à -5,5 M€, contre 8,4 M�
 Les investissements hors réhabilitation (moyens techniques, développements multimédias, patrimoine mobilier et immobilier) se sont élevés à 19,8 M€ en 2015.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 75 -->
 
 <!-- tableau id=p075-t152 pages=75 -->
 - **Titre** : S’agissant du financement de l’investissement nécessaire à la réhabilitation de la Maison de la radio, le tableau ci-dessous présente le budget et le réalisé 2015 :
@@ -2504,7 +2434,6 @@ Les investissements hors réhabilitation (moyens techniques, développements mul
 Les dépenses liées aux nouvelles opérations de la Maison de la radio (qui concernent la rénovation et la mise en sécurité des studios moyens ainsi que les travaux de façades, clos et couverts) se sont élevées à 0,5 M€ pour l’année 2015.
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME 844 -->
 
 # France Médias Monde
 
@@ -2522,7 +2451,6 @@ Les dépenses liées aux nouvelles opérations de la Maison de la radio (qui con
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2569,7 +2497,6 @@ Enfin, en décembre 2015, la direction de la société a signé avec les organis
 ### INDICATEUR 3.3 Part des frais généraux dans les charges d'exploitation
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 79 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2612,7 +2539,6 @@ L’augmentation des dépenses de programmes prend en compte la consolidation de
 - Le glissement de la masse salariale et la hausse des effectifs.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 2
 
@@ -2658,7 +2584,6 @@ C’est pourquoi, afin de ne pas fausser l’appréciation des résultats de la 
 ** les résultats 2015 n’incluent pas la mesure post-réforme de l’anglais pour RFI, le lancement officiel au Ghana ayant eu lieu en fin d’année.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 81 -->
 
 Mode de calcul :
 
@@ -2709,7 +2634,6 @@ Sources des données :
 - pour le Proche et le Moyen-Orient Ipsos-., baromètre Leaders d'opinion en Égypte, Liban, Arabie Saoudite, Jordanie et Émirats Arabes Unis (300 individus par pays).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 2.2 Audience des offres numériques
 
@@ -2763,7 +2687,6 @@ Sources des données : Digital Analytix de ComScore.
 Chaque semaine, France 24 rassemble plus de 50 millions de téléspectateurs (+11 % par rapport à 2014), RFI compte 40 millions d’auditeurs (+7 %) et Monte Carlo Doualiya 7,3 millions. Les trois chaînes du groupe cumulent en moyenne mensuelle 29,4 millions de visites dans leurs univers nouveaux médias chaque mois (23,5 millions en 2013).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 83 -->
 
 ### Analyse des résultats de l’indicateur 2.1 : audience réelle
 
@@ -2792,7 +2715,6 @@ En 2015, MCD a été privée d’une partie de sa diffusion en raison de la dest
 [^5]: 5 Il est à noter qu'en 2016, FMM devrait disposer de données à jour pour 7 pays d'Afrique non francophone.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### Analyse des résultats des indicateurs 2.2 et 2.2.1 : nombre de visites du ou des sites Internet et consommation de l’offre de programmes délinéarisés
 
@@ -2819,7 +2741,6 @@ RFI enregistre une fréquentation mensuelle de près de 12 millions de visites s
 Au sujet des langues étrangères, quelques faits remarquables : la version en haoussa voit sa fréquentation presque doubler par rapport à l’année dernière en atteignant près de 700 000 visites en moyenne par mois. Ou bien la version en vietnamien qui en 2015 dépasse le million de visites en moyenne chaque mois. Ou encore la version en chinois qui génère près de 400 000 visites en moyenne sur son site, ce à quoi s’ajoutent plus de 600 000 pages vues via des apports externes comme Apple Daily.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 85 -->
 
 C’est aussi l’ensemble de RFI qui profite d’accords de syndication et de diffusion externe de ses contenus qui sont repris par différents services tels que Flipboard ou MSN Actualités et qui permet d’atteindre un vaste public ; ce qui génère en moyenne par mois de plus de 6,6 millions de pages vues soit une multiplication par plus de 6 par rapport à l’année dernière et donc une bien meilleure exposition des contenus de RFI.
 
@@ -2858,7 +2779,6 @@ Mode de calcul
 Les ressources propres sont constituées des recettes publicitaires et de parrainage, des abonnements auprès de câblo-opérateurs, des subventions européennes et des ressources liées aux activités de coproduction, syndications de contenus, partenariats, éditions musicales, prestations de services et techniques, droit d’auteurs, etc (hors échanges marchandises). Afin de mesurer l’évolution de cet indicateur sur la base de l’activité récurrente de la société, les produits d’exploitation ne prennent pas en compte les reprises de provisions, celles-ci étant « nettées » des dotations aux provisions dans les charges.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Source des données : France Médias Monde
 
@@ -2921,7 +2841,6 @@ Commentaires techniques
 Mode de calcul : Afin de mieux refléter la réalité et dans un souci d’exhaustivité, le montant des frais généraux est calculé sur la base d’un périmètre élargi prenant en compte les charges suivantes : loyers et charges locatives, communication institutionnelle et marketing, frais de gestion, taxes et contributions, coûts des fonctions supports / transverses (y compris les coûts de fonctionnement de la direction de la communication et de la direction de la stratégie/distribution/diffusion) et  de la direction générale, etc.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 87 -->
 
 Le ratio présenté par l’indicateur est égal au montant des frais généraux rapporté aux charges d’exploitation (hors échanges de marchandises). Cet indicateur correspond à l’indicateur 14 du COM 2013-2015, nommé « évolution des autres charges d’exploitation (hors cœur de métier) dans les charges d’exploitation totales ».
 
@@ -2962,7 +2881,6 @@ Plus généralement, l’évolution de la masse salariale et des effectifs de Fr
 - les glissements de la masse salariale dans le cadre de la négociation annuelle obligatoire ;les conséquences de l’accord d’entreprise avec les premiers effets de la mise en place de certaines mesures ayant entraîné sur France 24 dès 2014 un renfort des effectifs pour compenser la réduction du temps de travail (2 nde semaine fractionnable de congés, passage des chroniqueurs du soir de France 24 de 5 à 4 jours par semaine).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 En matière de charges de personnel, celles-ci ont augmenté en 2015 de 4,5 M€, passant de 132,7 M€ en 2014 à 137,2 M€, soit une hausse de +3,4 %. Par rapport au budget 2015 (133,2 M€), le dépassement est de 4 M€.
 
@@ -2989,7 +2907,6 @@ La part des frais généraux dans les charges d’exploitation de France Médias
 Cette évolution des frais généraux est cependant à relativiser car elle est caractérisée par des éléments exceptionnels (économies importantes réalisées à titre exceptionnel en 2014 par l’entreprise sur ses charges sociales liées à la récupération de certaines cotisations sociales trop payées sur la période 2011 – 2013) et des changements de périmètre (internalisations, redéploiement de l’économie sur les ondes courtes vers les dépenses de personnel).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 89 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3022,7 +2939,6 @@ Cette évolution des frais généraux est cependant à relativiser car elle est 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3049,7 +2965,6 @@ Cette évolution des frais généraux est cependant à relativiser car elle est 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 91 -->
 
 <!-- tableau id=p091-t237 pages=91 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3067,7 +2982,6 @@ Cette évolution des frais généraux est cependant à relativiser car elle est 
 (*) y.c. FDC et ADP
 
 <!-- p. 92 -->
-<!-- entete-page: 92 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3098,7 +3012,6 @@ Cette évolution des frais généraux est cependant à relativiser car elle est 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 93 -->
 
 <!-- tableau id=p093-t161 pages=93 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3133,7 +3046,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 94 -->
-<!-- entete-page: 94 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3171,7 +3083,6 @@ En 2015, dernière année de l’actuel contrat d’objectifs et de moyens (COM)
 Au terme de son Contrat d’Objectifs et de Moyens 2013 – 2015, France Médias Monde aura réalisé tous les objectifs dépendant de sa seule action tout en maintenant un équilibre financier.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 95 -->
 
 Dans ce cadre, les principaux faits marquants de l’année 2015 sont les suivants :
 
@@ -3192,7 +3103,6 @@ Dans ce cadre, les principaux faits marquants de l’année 2015 sont les suivan
 - Le renforcement des collaborations de FMM avec les services audiovisuels publics et les organismes de presse comme en témoigne la signature en mars 2015 d’un contrat avec l’AFP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### LES COMPTES EN 2015
 
@@ -3232,7 +3142,6 @@ Les produits d’exploitation de France Médias Monde s’élèvent à 252,4 M�
 Les autres produits d'exploitation prennent en compte uniquement les reprises de subvention d’investissement  (avec en contrepartie des dotations aux amortissements à due concurrence) relatives à la quote-part des investissements de France 24 financés jusqu’en 2012 selon cette méthode.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 97 -->
 
 En 2015, les charges d’exploitation s’élèvent à 252,9 M€, en augmentation de +2,9 M€ par rapport à 2014 (+1,2 %).
 
@@ -3259,7 +3168,6 @@ En matière de charges de personnel, celles-ci ont augmenté en 2015 de 4,5 M€
 Les effectifs de France Médias Monde en 2015 s’élèvent à 1808 équivalent temps plein (dont 1310 ETP permanents et 498 ETP non permanents) versus 1762 ETP en 2014 (dont 1275 permanents et 487 non permanents), soit une augmentation globale de 46 ETP, les effectifs prévus dans le COM pour l’année 2015 étant de 1714 ETP et ceux prévus dans le budget 2015 de 1772 ETP.
 
 <!-- p. 99 -->
-<!-- entete-page: PROGRAMME 845 -->
 
 # Institut national de l'audiovisuel
 
@@ -3277,7 +3185,6 @@ Les effectifs de France Médias Monde en 2015 s’élèvent à 1808 équivalent 
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l'audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3306,7 +3213,6 @@ En 2015, l’INA s’est attaché à poursuivre les objectifs qui ont été ent�
 Les objectifs du COM 2015-2019 seront traduits dans les indicateurs du rapport annuel de performance 2016. Pour cet exercice, il a été conservé les mêmes indicateurs que ceux du projet annuel de performance 2015.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Institut national de l'audiovisuel Programme n° 845 101 -->
 
 En ce qui concerne la conservation et la valorisation du patrimoine audiovisuel, l'INA avance de façon satisfaisante dans le projet de sauvegarde numérique (PSN) intégrale des fonds menacés, initié en 1999 et qui doit se continuer lors du COM 2015-2019. Selon les dernières estimations (et après révision du périmètre du PSN), 61 % des fonds de l'INA menacés de dégradation ont déjà été numérisés. L’effort de mise à disposition des fonds auprès du grand public se poursuit également, avec une progression du volume horaire mis en ligne sur le site ina.fr en ligne avec les prévisions.
 
@@ -3337,7 +3243,6 @@ Note : Sont présentées ci-dessous les données prévisionnelles d’arrêté d
 ### INDICATEUR 3.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3382,7 +3287,6 @@ Le présent objectif, dont l’intitulé reprend précisément celui de la missi
 Fin 2002, une cartographie des fonds en danger avait été élaborée par le cabinet Veritas, qui a servi de base à l’élaboration des COM 1 et 2 tout en fixant la fin du PSN à l’horizon 2015. Le « périmètre initial » de ce plan de sauvegarde couvrait les fonds télévisuels des archives sur pellicule film, sur supports vidéo 2 pouces, 1 pouce et Umatic (¾ de pouce), ainsi que les fonds radiophoniques sur bandes 6,25 mm, DAT et disques 78 tours.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 103 -->
 
 En 2009, une étude effectuée a précisé les volumes restant à traiter sur ce périmètre dans le cadre du COM 3, étant entendu que le traitement massif des fonds vidéo sur 2 pouces, 1 pouce et Umatic devait s’achever cette même année. Ces travaux ont permis de réévaluer le volume total des fonds restant à sauvegarder dans le cadre du périmètre initialement défini à 759 400 heures.
 
@@ -3434,7 +3338,6 @@ Fin 2015, les volumes cumulés sauvegardés représentent un total cumulé de 1 
 - 91 188 heures de migration.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### Analyse de l’indicateur 2.2.
 
@@ -3473,7 +3376,6 @@ Dans le cadre de la préparation du COM 2015-2019, le mode de calcul de l’Indi
 Source des données : INA rapport d’exécution du COM4 (2015-2019). Mode de calcul : Le taux est obtenu en rapportant le nombre de diplômés bénéficiant d’un contrat de travail quel qu’il soit (y compris l’intermittence) en lien avec la formation au nombre d’étudiants ayant reçu un diplôme. Le chiffrage comprend les formations INA et les formations en partenariat. Le chiffre de l’année n, mesuré au mois de décembre, porte sur les diplômés de juillet et de décembre de l’année n-1.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 105 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3526,7 +3428,6 @@ Source des données : INA rapport d’exécution du COM4 (2015-2019). Mode de ca
 - Les frais généraux correspondent aux dépenses d’énergie, charges locatives et de copropriété, locations mobilières, frais de mission, frais de réception, transport collectif du personnel, téléphonie, fournitures administratives, documentations et photocopies.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 <!-- tableau id=p106-t124 pages=106 -->
 - **Titre** : Indicateur de suivi 3-1-1 : Nombre d’ETP permanents et non-permanents.
@@ -3586,7 +3487,6 @@ L’objectif est double : maîtriser l’évolution des charges et maintenir l�
 - Part des charges de personnels dans les charges d’exploitation L’Institut s’est engagé à poursuivre l’effort de maîtrise salariale réalisé lors des trois premiers COM et repris dans le COM 4 signé le 21 décembre 2015. Ces charges constituent en effet le poste principal parmi les dépenses de l’Ina. L’objectif est de limiter le poids des charges salariales dans la structure des dépenses, sans que cette évolution ne soit obtenue au détriment de la maîtrise des autres charges d’exploitation ou du développement des activités et ressources propres de l’institut. Ce volet est complété par le suivi des effectifs permanents et non-permanents exprimés en équivalents temps plein (ETP) (indicateur de suivi 3-1-1).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 107 -->
 
 - Frais généraux rapportés aux charges d’exploitation : L’objectif est de limiter le poids des frais généraux. L’effort de maîtrise affirmé dans les précédents COM doit être poursuivi et consolidé comme indiqué dans le COM actuel.
 
@@ -3629,7 +3529,6 @@ Pour 2015, la part de la contribution à l’audiovisuel public affecté en LFI 
 - 13 M€ en investissement.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3662,7 +3561,6 @@ Pour 2015, la part de la contribution à l’audiovisuel public affecté en LFI 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 109 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3689,7 +3587,6 @@ Pour 2015, la part de la contribution à l’audiovisuel public affecté en LFI 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p110-t237 pages=110 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3707,7 +3604,6 @@ Pour 2015, la part de la contribution à l’audiovisuel public affecté en LFI 
 (*) y.c. FDC et ADP
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 111 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES6
 
@@ -3730,7 +3626,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3761,7 +3656,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 113 -->
 
 <!-- tableau id=p113-t161 pages=113 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3796,7 +3690,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3834,7 +3727,6 @@ Depuis 1995, le fonds initial s’est enrichi, à destination des publics scient
 8La différence entre les fonds numériques disponibles et les fonds numérisés dans le cadre du PSN consistant en des fonds reçus déjà sous forme numérique de la part des tiers (mandataires, institutions culturelles,…)
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 115 -->
 
 ### Avancement du PSN à fin 2015
 
@@ -3845,7 +3737,6 @@ Le tableau suivant synthétise l’avancement des différentes actions de numér
 Celui-ci a été légèrement dépassé (61,3 % pour un objectif prévisionnel de 61 %) et ce malgré le retard pris par quelques opérations en 2015.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### La valorisation des fonds audiovisuels
 
@@ -3884,7 +3775,6 @@ En 2015, quatre lieux ont été équipés en PCM :
 Par ailleurs, une nouvelle convention « cadre » entre l’INA et Radio France a été signée le 16 janvier 2014. Elle assure à l’INA la pérennité de 27 % du chiffre d’affaires de sa direction des collections, offre à Radio France des droits élargis aux archives et renforce le catalogue de l’INA.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 117 -->
 
 Sur le plan de la production, l’INA a produit ou coproduit, en 2015, des documentaires représentant un volume horaire de 71,5 heures de nouveaux programmes pour de nombreux diffuseurs tant publics que privés. Cette production a donné lieu à 56 premières diffusions en 2015 dont 66 % sur des chaînes historiques. Près de 90 % de nos productions de 2015 auront été diffusées sur des chaînes de télévision ainsi que sur les services de catch-up, de VOD et SVOD, confirmant ainsi la prise en compte des nouveaux usages en matière de consommation audiovisuelle.
 
@@ -3913,7 +3803,6 @@ Ce schéma prévoit une installation sur le site de Bry, avec le réaménagement
 Dans le cadre des relations sociales, l’INA veille à valoriser les qualifications et les compétences de ses collaborateurs et à maintenir la souplesse et la réactivité de son organisation interne. Un accord de déprécarisation a également été signé avec les représentants des personnels permettant la transformation de 30 contrats à durée déterminée en contrats à durée indéterminée pour l’année 2015.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### LES COMPTES DE L’INA
 
@@ -3946,7 +3835,6 @@ Les activités d’expertises et de recherche sont en baisse par rapport à 2014
 9Cette diminution du chiffre d’affaires lié aux actions culturelles et éducatives résulte de l’arrêt de partenariats d’une part, et d’un reclassement comptable des échanges de marchandises gérés par le Service de l'action Culturelle et Educative (SACE) en produits et charges d’autre part.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 119 -->
 
 ### La contribution à l’audiovisuel public (CAP)
 
@@ -3981,7 +3869,6 @@ La durée de 10 ans correspond à la durée d’amortissement de la numérisatio
 Au final, le résultat de l’INA avant impôt et intéressement s’élève à 0,854 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Compte de résultat
 
@@ -3994,7 +3881,6 @@ Les investissements de l’INA s’élèvent à 23,939 M€ en 2015 en augmentat
 Les investissements de la direction déléguée aux collections s’élèvent à 5,9 M€ et présentent une baisse de 1,933 M€ par rapport à 2014, liée à la fin des prestations de numérisation du PSN Film initial ainsi qu’à l’anticipation en 2014 de dépenses techniques de serveurs et de robotique.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 121 -->
 
 #### Direction déléguée à l’enseignement, la recherche et la formation
 
@@ -4013,7 +3899,6 @@ L’augmentation des investissements en projets métiers est essentiellement por
 La hausse des investissements de cette ligne est liée au premier appel de fonds de l’OPPIC destiné au financement du projet immobilier : un premier versement de 8,5 M€ a été effectué en décembre 2015.
 
 <!-- p. 123 -->
-<!-- entete-page: PROGRAMME 847 -->
 
 # TV5 Monde
 
@@ -4031,7 +3916,6 @@ La hausse des investissements de cette ligne est liée au premier appel de fonds
 <!-- /sommaire -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 TV5 Monde Programme n° 847 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4058,7 +3942,6 @@ TV5 Monde a pu toutefois engager des développements et s’inscrire dans une st
 Note : sont présentées ci-dessous les données prévisionnelles d’arrêté des comptes 2015, les chiffres présentés ci-dessous n'ont pas encore été approuvés par les instances de gouvernance de la société.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Programme n° 847 TV5 Monde 125 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4081,7 +3964,6 @@ Note : sont présentées ci-dessous les données prévisionnelles d’arrêté d
 ### INDICATEUR 3.3 Part des frais généraux dans les charges d'exploitation
 
 <!-- p. 126 -->
-<!-- entete-page: 126 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4114,7 +3996,6 @@ Ce plan d’économie a particulièrement affecté les budgets d’acquisition d
 Ceci explique la baisse de la part des dépenses de programmes dans les charges d’exploitation de 67,8 % en 2014 à 66,7 % en 2015, pour une prévision initiale 2015 à 69 %.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 127 -->
 
 ### OBJECTIF N° 2
 
@@ -4160,7 +4041,6 @@ Sur les 200 pays et territoires où TV5 Monde est distribuée, la chaîne ne mes
 Précisions méthodologiques : Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque TV5 Monde, ne serait-ce que de nom, par le nombre total de personnes interrogées. En 2015, la notoriété de TV5 Monde sur la cible cadres et dirigeants atteint 100 % au Cameroun, en Côte d’Ivoire, au Mali et en République Démocratique du Congo. Sources des données : Afrique : TNS Sofres/Africascope. Cible : 15 ans et + Maghreb : TNS Sofres/Maghreboscope. Cible : cadres et dirigeants Europe : Ipsos Affluent (anciennement EMS). Cible : cadres et dirigeants
 
 <!-- p. 128 -->
-<!-- entete-page: 128 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 2.2 Audience des offres numériques
 
@@ -4204,7 +4084,6 @@ En 2015, l’audience de TV5 Monde en Afrique francophone s’est renforcée, gr
 En RDC, TV5MONDE se hisse à la 2 e place des chaînes les plus regardées en audience hebdomadaire et prend la 1re place en part d’audience. Elle devance très largement les autres chaînes internationales et talonne la chaîne locale Molière TV en rassemblant chaque semaine 83,2 % de la population en RDC âgée de 15 ans et +. En isolant la capitale Kinshasa, TV5MONDE atteint un niveau de 84,2 % d’audience hebdomadaire, soit +5,8 pts par rapport à 2014. Sur l’indicateur de part d’audience, TV5MONDE atteint un niveau record de 19,7 % en RDC et de 20,4 % uniquement dans la capitale congolaise. La durée d’écoute par téléspectateur en RDC s’élève à 1 h 12 min, et augmente de +32 min à Kinshasa pour atteindre 1 h 25.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 129 -->
 
 En Côte d’Ivoire (mesure à Abidjan et Bouaké), TV5MONDE rassemble chaque semaine 50,5 % de la cible 15 ans et +, un niveau qui atteint 53,1 % à Abidjan, soit un score identique à 2014. Sur l’indicateur de part d’audience, elle progresse de +0,5 pt à 4,3 % à Abidjan, et atteint 4,4 % au niveau national. En durée d’écoute par téléspectateur, elle progresse à Abidjan de +8 min pour atteindre 1 h par jour.
 
@@ -4229,7 +4108,6 @@ Par ailleurs, l’étude TNS Sofres Maghreboscope 2015 s’est également intér
 En Europe l’audience de la chaîne généraliste sur la cible des cadres et dirigeants progresse de 7,8 % à 8,0 % selon l’étude Ipsos Affluent (ex EMS), suivie d’une notoriété qui progresse de +2 pts à 40 %.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### Analyse des résultats des indicateurs 2.2 et 2.2.1 : nombre de visites du ou des sites Internet et consommation de l’offre de programmes délinéarisés
 
@@ -4274,7 +4152,6 @@ Source des données : TV5 Monde.
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 131 -->
 
 Précisions méthodologiques : Le PAP se plaçant du point de vue du contribuable français, l’indicateur de contexte des “ ressources propres élargies ” ci-dessus a pour objectif de prendre en compte le mode de financement spécifique de TV5 Monde qui bénéficie de financements complémentaires provenant de ses partenaires francophones. Ce ratio permet de suivre l’évolution des ressources provenant des financements belges, suisses, canadiens et québécois qui sont pris en compte en complément des ressources propres puis rapportés aux ressources totales. La part de financement de TV5 Monde ne faisant pas appel à la contribution publique française a connu, jusqu’en 2012, une progression pour se porter à 31,4 % des ressources totales de la chaîne. En 2013, les contributions des partenaires francophones ont de nouveau progressé de 2,6 %. L’inflexion du ratio est liée, en 2013, à la baisse des ressources publicitaires, à l’issue de la période de minimum garanti, et en 2014, au rattrapage partiel par la France de son retard vis-à-vis des partenaires francophones dans l’équilibre des financements. Depuis 2014, ne sont plus pris en compte les échanges de marchandises et les échanges médias. La réalisation 2013 inscrite au RAP 2013 a été modifiée dans ce document en fonction du nouveau périmètre en vigueur.
 
@@ -4330,7 +4207,6 @@ Sources des données : TV5 Monde.
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 En 2012, l’effectif cible de 257,6 ETP permanents n’était toujours pas atteint (recrutements en cours). En 2013, l’effectif-cible, ramené à 254,1 permanents, les départs n’étant, dans la mesure du possible, pas remplacés, n’a pas non plus été atteint. En 2014, les effectifs permanents sont stables par rapport au réalisé 2013. S’agissant des non-permanents, le niveau exceptionnel atteint en 2012 du fait du remplacement des personnels impliqués dans le processus de négociation de la nouvelle convention collective, est demeuré encore relativement élevé en 2013, du fait des formations et de la double-activité dans le cadre du changement de dispositif technique.
 
@@ -4365,7 +4241,6 @@ Cependant, la cyber-attaque subie par TV5MONDE le 8 avril 2015 a remis en cause 
 Le total des produits d’exploitation est demeuré relativement stable entre 2014 et 2015 (+0,1 %). La ressource française est demeurée inchangée ; toutefois, pour faire face aux investissements consécutifs à la cyber-attaque, un montant correspondant à environ 1 % de celle-ci a été alloué en subvention d’investissement étaient donc en diminution des produits d’exploitation de l’année. De plus, TV 5 Monde a bénéficié de 1,7 M€ d’économie sur la taxe sur les salaires, du fait que son financement est depuis 2015 assis intégralement sur la contribution à l’audiovisuel public. Les contributions des partenaires non français ont globalement progressé de 1,6 %.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 133 -->
 
 La progression la plus importante (+5 % globalement) est enregistrée sur les ressources propres : la baisse des recettes publicitaires de 10 %, notamment sur les supports numériques (conséquence de la cyber-attaque), est largement compensée par une progression de 11,6 % des recettes de distribution qui constituent la part prépondérante des ressources propres (74 %). Cette progression a pour origine les remontées d’abonnements en Amérique Latine, et en Asie (Chine, notamment via la distribution dans des chaînes d’hôtels). Ainsi, la part des ressources propres dans les produits d’exploitation a progressé de 8,8 % en 2014 à 9,2 % en 2015. De même, l’indicateur de suivi sur la part de financement de TV5MONDE ne faisant pas appel à la ressource publique française progresse de 30,8 % à 31,5 %.
 
@@ -4384,7 +4259,6 @@ En effet, ce plan a été engagé sur 3 ans au sein de TV5 Monde, sur la base de
 En 2015, la part des frais généraux rapportés aux charges d’exploitation a baissé de façon significative, passant de 11,4 % à 10,1 %. Les frais généraux diminuent en effet de 11,1 %, tandis que les charges globales d’exploitation augmentent de 0,5 %. La renégociation du bail des locaux de l’avenue de Wagram s’est concrétisée par un accord intervenu début 2015, impliquant des économies substantielles à compter de 2015. Par ailleurs, le retour de France Télévisions comme actionnaire principal et l’association de TV5 Monde aux appels d’offres du groupe ont ouvert, dans ce domaine, d’intéressantes perspectives de synergies, dont certaines ont déjà permis de réduire les frais de fonctionnement de l’entreprise et de compenser l’augmentation mécanique de certains postes de dépenses, comme les impôts et taxes.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4417,7 +4291,6 @@ En 2015, la part des frais généraux rapportés aux charges d’exploitation a 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 847 TV5 Monde 135 -->
 
 <!-- tableau id=p135-t237 pages=135 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4435,7 +4308,6 @@ En 2015, la part des frais généraux rapportés aux charges d’exploitation a 
 (*) y.c. FDC et ADP
 
 <!-- p. 136 -->
-<!-- entete-page: 136 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4466,7 +4338,6 @@ En 2015, la part des frais généraux rapportés aux charges d’exploitation a 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 137 -->
 
 <!-- tableau id=p137-t161 pages=137 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4501,7 +4372,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 138 -->
-<!-- entete-page: 138 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4539,7 +4409,6 @@ L’ensemble des équipes de TV5MONDE a dû travailler en mode dégradé tout au
 Les nouveaux développements, particulièrement dans le domaine du numérique, ont été gelés.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 139 -->
 
 #### La mise en œuvre du plan stratégique 2014-2016
 
@@ -4568,7 +4437,6 @@ TV5MONDE a également été partenaire de Paris Climat 2015, avec un traitement 
 Distribution : malgré les difficultés auxquelles la chaîne a été confrontée en 2015, tant opérationnelles que budgétaires, et dans un contexte de concurrence et d’enjeux de sécurité toujours plus forts, sa distribution (mesurée traditionnellement à la mi-année) a augmenté de 15 %. Au 30 juin 2015, TV5MONDE, au travers de l’une de ses 9 chaînes généralistes, était diffusée dans 198 pays et territoires, et disponible dans près de 291 millions de foyers, auxquels s’ajoutent 6 millions de foyers pour TV5 Québec Canada (chaîne diffusée depuis Montréal, dont la programmation provient à 85 % d’émissions européennes, approvisionnées par TV5MONDE). Le tableau ci-après récapitule les principaux résultats par grandes zones géographiques de distribution, leur évolution depuis 2009, la part de chaque zone dans la distribution mondiale de TV5MONDE et le taux de pénétration de TV5MONDE dans l’ensemble des foyers équipés de téléviseur de la zone, hors réception hertzienne et hors Chine où, bien que TV5MONDE dispose d’une licence de diffusion, celle- ci n’autorise pas la distribution dans les réseaux locaux câbles et satellites.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Toutefois, TV5MONDE est confrontée, dans certaines régions du monde à un durcissement des codes de censure, qui peut, comme cela vient d’être le cas en Indonésie, entraîner la suspension de la distribution de la chaîne qui était accessible à 1,5M de foyers indonésiens.
 
@@ -4587,7 +4455,6 @@ Un plan de réduction des emplois non-permanents a été engagé sur 3 ans au se
 [^11]: 11 Chiffres issus de l’étude Africascope
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 141 -->
 
 ### 2. LES COMPTES EN 2015 :
 
@@ -4616,7 +4483,6 @@ En matière de programmes, les postes les plus sévèrement affectés sont les a
 Les coûts de diffusion, distribution, promotion et marketing mondiaux ont été limités à 20,2 M€ en 2015 (contre 22 M€ en 2014), malgré les effets en année pleine du lancement de la HD sur différents signaux, du satellite pour le Brésil et des nouvelles capacités satellitaires, sur une partie de l’année, nécessaires à la diffusion de la chaîne
 
 <!-- p. 142 -->
-<!-- entete-page: 142 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 TV5MONDE Style HD. La diminution globale de 7,9 % par rapport à 2014 (et de 8,6 % par rapport au budget 2015), affecte donc très lourdement toutes les dépenses liées à la distribution et à la promotion des chaînes de TV5MONDE.
 
@@ -4655,7 +4521,6 @@ NB : Suite au changement, intervenu en 2012, de méthode de comptabilisation des
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 143 -->
 
 <!-- tableau id=p143-t113 pages=143 -->
 | Compte de résultat par nature de TV5MONDE SA (en millions d'euros Hors Taxes) | Réalisé 2014 | Réalisé 2015 | Evolution 2015/2014 › Écart | Evolution 2015/2014 › Evolution |

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -184,7 +183,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -217,7 +215,6 @@ Dans le cadre de la protection et de l’accompagnement des enfants, des jeunes 
 ### Enfin, le programme 304 finance l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine, dispositif qui a été réformé afin d’en accroître l’attractivité.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Solidarité insertion et égalité des chances Mission 9 -->
 
 Le programme 157 « Handicap et dépendance » a quant à lui pour objectif de permettre aux personnes en situation de handicap et aux personnes âgées en perte d’autonomie de choisir librement leur mode de vie en leur facilitant l’accès au droit commun et en leur offrant des dispositifs adaptés à leurs besoins. Il s’inscrit également dans le cadre de la stratégie gouvernementale de prise en compte du handicap afin de mettre en place une réelle société inclusive et relever ainsi les défis de demain liés à la perte d’autonomie.
 
@@ -244,7 +241,6 @@ Ainsi, sur le programme 304, dans le cadre du recours massif au chômage partiel
 [^1]: [1] La prévention et la lutte contre tous les agissements et toutes les violences sexistes et sexuelles, y compris au travail - la promotion de l’égalité professionnelle dans toutes ses dimensions et la réduction drastique de l’inégalité salariale - la diffusion de la culture de l’égalité, l’exemplarité de l’État et des collectivités publiques et l’implication de la France dans une diplomatie internationale « féministe » active.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Par ailleurs, la crise sanitaire ayant fragilisé les personnes les plus précaires, afin de soutenir le pouvoir d’achat des familles et des jeunes les plus modestes, des aides exceptionnelles de solidarité ont été versées aux bénéficiaires des minimas sociaux et aux jeunes non étudiants bénéficiaires des APL ; ainsi une première aide a été accordée au printemps 2020 aux bénéficiaires notamment du RSA et de l’ASS (150 € par bénéficiaire plus 100€ par enfant à charge), ainsi qu’aux jeunes précaires non étudiants percevant les APL (200 €). Un second versement est intervenu à l’automne pour ces mêmes publics (150 € par bénéficiaires plus 100 € par enfant à charge). Le total de ces aides exceptionnelles de solidarité s’est élevé à plus de 2 Md€, sur le programme 304 uniquement ;
 
@@ -265,7 +261,6 @@ Sur le programme 137, dans le cadre de la gestion de la crise sanitaire et plus 
 Dans le domaine du soutien aux politiques publiques, le programme 124 a, en 2020, financé les surcoûts exceptionnels générés par l’appui à la gestion de la crise sanitaire, tant sur le plan des dépenses de fonctionnement, en particulier dans le champ numérique, que sur le plan des besoins de renforts en effectifs. Les agents de l’administration centrale et des services territoriaux (au sein des ARS mais aussi dans le réseau des DRJSCS) ont été en première ligne dans la gestion de la crise sanitaire. La cellule de crise (ou centre de crise sanitaire), activée au sein du ministère des solidarités et de la santé dès février 2020, a été amplifiée fortement lors de la 2 ème vague de l’automne pour faire face à la surcharge de travail induite par la crise qui a finalement perduré toute l’année. Au niveau territorial, les agences régionales de santé ont été et sont toujours particulièrement mobilisées par l’ampleur de cette crise. Elles ont dû faire face à des dépenses non prévues pour des montants très élevés, notamment au titre de leur masse salariale (renforts temporaires, astreintes et heures supplémentaires) et ont obtenu un renfort en emplois à hauteur de 500 ETP lors de la deuxième vague de la crise à l’automne.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Solidarité insertion et égalité des chances Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -321,7 +316,6 @@ Le second sous-indicateur permet de mesurer la part des foyers allocataires du R
 Le troisième sous-indicateur permet de mesure le taux de maintien dans l’emploi. Ce taux a fortement augmenté entre 2018 et 2019 (+3 point).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIF 2 : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins (P304)
 
@@ -355,7 +349,6 @@ S’agissant des services bénéficiant d’un ratio inférieur à 10 % de la v
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Solidarité insertion et égalité des chances Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -400,7 +393,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -472,10 +464,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Solidarité insertion et égalité des chances Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Solidarité insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- tableau id=p016-t192 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -543,7 +533,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -590,7 +579,6 @@ Ainsi, le programme 304 a financé en 2020, notamment les mesures suivantes :
 D’après les évaluations de l’INSEE dans le Portrait social de la France de 2020, en 2018, 9,3 millions de personnes vivaient au-dessous du seuil de pauvreté monétaire qui s’élève à 1 063 euros par mois (60 % du revenu médian). La pauvreté touche 14,8 % de la population française en 2018, proportion qui était stable depuis 2014 mais qui a augmenté entre 2017 et 2018. Celle-ci est liée au statut d’activité. En 2018, 37,8 % des chômeurs vivaient au-dessous du seuil de pauvreté contre 8,4 % des salariés. Pour les actifs, occupés ou au chômage, le taux de pauvreté varie fortement selon la catégorie socioprofessionnelle. En 2018, les retraités enregistrent le taux de pauvreté le plus bas, quoiqu’en augmentation (8,7 %, en hausse d’1,1 point sur une année). Pour les autres inactifs, dont les étudiants, le taux de pauvreté est non seulement plus élevé (32,7 %) mais en augmentation encore plus forte (+1,4 point). Les familles monoparentales sont particulièrement touchées par la pauvreté. En 2018, 35,3 % des personnes vivant dans une famille monoparentale sont pauvres, soit une proportion 2,4 fois plus élevée que dans l’ensemble de la population. Il est à souligner que dans ses estimations avancées sur l’année 2019 (publiées en novembre 2020), l’INSEE souligne la baisse du taux de pauvreté de 0,3 point, de 14,8 % à 14,5 %, et ce principalement sous l’effet de la prime d’activité revalorisée début 2019. Cette revalorisation a également contribué à faire reculer les inégalités, mesurées par l’indice de Gini : à elle seule elle le fait de diminuer de 0,002 point.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes BILAN STRATÉGIQUE Programme n° 304 19 -->
 
 La stratégie nationale de prévention et de lutte contre la pauvreté a été lancée par le président de la république le 13 septembre 2018. Elle est déployée sur le territoire depuis 2019. Les mesures de la Stratégie pauvreté portées au sein de l’action 19 du programme 304 se déclinent en deux volets : le premier constitué par la contractualisation avec les collectivités locales (notamment les conseils départementaux), le second portant diverses mesures en faveur de la lutte contre la pauvreté et l’investissement social (infra pour des éléments plus détaillés).
 
@@ -609,7 +597,6 @@ La lutte contre la précarité alimentaire est menée selon une approche intermi
 Hors P304, le CNOUS qui a une mission de service public sur l’aide aux étudiants a été conduit, pendant la crise, à prendre des mesures complémentaires de celles des associations de ce secteur. Il s’agit de mesures en matière de restauration (extension repas à 1€ pour les étudiants boursier mis en œuvre en 2020 et étendus à tous les étudiants et non uniquement les boursiers à compter de 2021); des aides directes (aides d’urgences spécifiques après évaluation sociale réalisées par les services sociaux : elles ont doublé début 2021 par rapport à début 2020 à cause des difficultés de paiement des loyers et de la précarité alimentaire) ;  un renforcement des liens avec le secteur associatif (tous les CROUS ont des partenariats avec les 4 grandes associations d’aide alimentaire et peuvent leur prêter des locaux, financer directement certaines actions ou faire des dons).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Inclusion sociale et protection des personnes Programme n° 304 BILAN STRATÉGIQUE PLR 2020 -->
 
 Le rapport de l’IGAS portant sur l’évolution du soutien public à la lutte contre la précarité alimentaire, publié en décembre 2019, met en évidence la nécessité de mettre en œuvre une politique systémique en la matière, en s’appuyant notamment sur les territoires. Le programme national de l’alimentation prévoit quant à lui que soient identifiées les priorités de chaque région sur cette politique - en s'appuyant sur les comités régionaux de l’alimentation - et que soient soutenues les initiatives incluant la lutte contre la précarité alimentaire dans le cadre des projets alimentaires territoriaux.
 
@@ -632,7 +619,6 @@ La DGCS soutient l’ANSA (Agence Nationale des Solidarités Actives) sur un pro
 Par ailleurs, dans le cadre de la lutte contre les fractures territoriales, sociales et numériques, la DGCS poursuit, en partenariat avec d’autres acteurs tels que la délégation interministérielle à la transformation publique (DITP), la Direction Interministérielle du Numérique (DINUM) et l’ANCT (Agence Nationale des Territoires) une stratégie d’innovation visant à mieux répondre aux besoins sociaux en adaptant l’action sociale aux évolutions de la société (numérique) et en adoptant un changement dans les méthodes et les outils dans une logique d’inclusion, de prévention, qui s’appuie sur les initiatives à l’œuvre dans les territoires.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes BILAN STRATÉGIQUE Programme n° 304 21 -->
 
 En 2020, l’expérimentation visant à lutter contre la précarité menstruelle en mettant à disposition gratuitement des protections périodiques en faveur des femmes précaires a pu être engagée (enveloppe de 700 k€ fléchée sur le programme 304).
 
@@ -659,7 +645,6 @@ Dans le prolongement des travaux sur l’éthique des MJPM (2018-2019), les mini
 De plus, un programme de transformation numérique (2019-2021) est mis en œuvre afin de dématérialiser les procédures administratives et financières du dispositif de protection juridique des majeurs. Ce programme va permettre de favoriser l’échange d’informations entre les acteurs de la PJM et de renforcer le pilotage de cette politique publique.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 BILAN STRATÉGIQUE PLR 2020 -->
 
 Enfin, malgré la crise sanitaire, le déploiement du dispositif d’information et de soutien aux tuteurs familiaux sur l’ensemble du territoire s’est poursuivi, afin de répondre aux objectifs de prise en charge accrue des mesures de protection par les familles.
 
@@ -692,7 +677,6 @@ Par ailleurs, depuis 2019, un abondement des crédits destinés aux PAEJ est op�
 Concernant les mineurs non accompagnés (MNA), la loi n°2016-297 du 14 mars 2016 relative à la protection de l’enfant a donné une base légale au dispositif mis en place en 2013. Ses textes d’application définissent les conditions d’évaluation de la situation de ces jeunes par les départements quant à leur minorité et leur isolement, et précisent les modalités de calcul de la clé de répartition de ces mineurs entre les départements. De plus, comme il s’y était engagé, l’État a renforcé depuis 2019 son appui opérationnel et financier à la mise en œuvre, par les conseils départementaux, de leurs compétences pour l’accueil, l’évaluation et la prise en charge des jeunes concernés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes BILAN STRATÉGIQUE Programme n° 304 23 -->
 
 Ainsi :
 
@@ -719,7 +703,6 @@ Les décrets d’application de la réforme (décrets du 30 décembre 2020, publ
 [^1]: [1] L’Anses a publié l’ensemble des données issues de sa troisième étude nationale sur les consommations et les habitudes alimentaires des français, dite INCA 3 en 2017. Elles renseignent sur les consommations d’aliments, de boissons et de compléments alimentaires ainsi que sur les apports nutritionnels des populations de 0 à 79 ans en France métropolitaine. Elles portent également sur les habitudes de préparation et de conservation des aliments, d’activité physique et de sédentarité ainsi que les données anthropométriques.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -740,7 +723,6 @@ Les décrets d’application de la réforme (décrets du 30 décembre 2020, publ
 ### INDICATEUR 3.1 Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -788,7 +770,6 @@ Au dénominateur : nombre de travailleurs (allocataires, conjoints, enfants à c
 Source des données : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.2 – Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié
 
@@ -851,7 +832,6 @@ La prime d’activité est versée sous la forme d’un complément de revenus m
 Combinant familialisation et individualisation, le calcul de la prime d’activité prend en compte les ressources perçues par le foyer ainsi que les revenus d’activité du demandeur, sur lesquels est appliqué un abattement incitatif de 39 %.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 27 -->
 
 Ainsi, pour 100 € d’augmentation du revenu professionnel, la prime d’activité diminue de 39 € et le revenu global augmente donc de 61 €. Un bonus individuel est également versé à chaque membre du foyer qui a des revenus d’activité supérieurs ou égaux à 0,5 SMIC.
 
@@ -882,7 +862,6 @@ Le second sous-indicateur permet de mesurer la part des foyers allocataires du R
 Le troisième sous-indicateur permet de mesure le taux de maintien dans l’emploi. Ce taux est de 83,65  % pour une prévision actualisée de 85 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Indicateur 1.2
 
@@ -928,7 +907,6 @@ Second sous-indicateur : nombre d’appels transmis aux conseils départementau
 S’agissant du premier sous-indicateur, le taux d’appels traités par un écoutant en 2020 (14,6 %) est conforme à la prévision retenue dans le PAP 2020 (14,7 %).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 29 -->
 
 Le taux d’appels transmis aux conseils départementaux (deuxième sous-indicateur) qui s’établit à 54,7 % est en hausse par rapport à la prévision fixée initialement à 50 %. Cette augmentation continue s'explique par une hausse croissante et permanente depuis 2012 du nombre de qualifications d'informations préoccupantes réalisées par le SNATED. L’augmentation par rapport à la prévision initiale peut s’expliquer par la situation de crise sanitaire qui a amené sur l’année 2020 à renforcer le partenariat avec des associations de lutte contre les violences permettant de concentrer les appels à contenu et risque de danger sur les écoutants du 119.
 
@@ -970,7 +948,6 @@ S’agissant des services bénéficiant d’un ratio inférieur à 10 % de la v
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1037,7 +1014,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 31 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1061,7 +1037,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p032-t136 pages=32 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1108,7 +1083,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 33 -->
 
 <!-- tableau id=p033-t175 pages=33 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1151,7 +1125,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1191,7 +1164,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 35 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1226,7 +1198,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p036-t506 pages=36-37 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1243,10 +1214,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1295,7 +1264,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 39 -->
 
 <!-- tableau id=p039-t164 pages=39 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1309,7 +1277,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1346,7 +1313,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1387,7 +1353,6 @@ La catégorie « Transfert aux autres collectivités » comprend quant à elle
 Créée en janvier 2016 en remplacement de la prime pour l’emploi et du volet « activité » du RSA, la prime d’activité est un complément de revenu mensuel versé, sous conditions de ressources, aux travailleurs modestes dès 18 ans. Par dérogation, elle est également ouverte aux élèves, étudiants et apprentis qui perçoivent des revenus supérieurs à 0,78 SMIC.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La prime d’activité constitue un complément de revenus pour les travailleurs à faibles revenus et comporte une part d’intéressement. Les revenus d’activité professionnelle sont ainsi pris en compte dans son calcul et un bonus individuel, dont le montant est progressif entre 0,5 et 1 Smic, est versé à partir de 0,5 Smic et jusqu’à 1,5 Smic pour une personne célibataire. Les règles de calcul de la prime d’activité intègrent ainsi les variations de revenus des bénéficiaires, ce qui lui permet de s’adapter aux évolutions, à la hausse ou à la baisse, des revenus. La prime d’activité joue ainsi un rôle tant d’incitation à l’activité que d’amortisseur en cas de baisse de revenus.
 
@@ -1424,7 +1389,6 @@ Depuis la mise en place, le 1er janvier 2016, de la prime d’activité en rempl
 Le coût de gestion de ce dispositif est fixé à 2 % du montant des prestations versées par les caisses de Sécurité sociale. D’après les données de la CNAF, le nombre d’allocataires du RSA socle jeunes en 2020 devait être en moyenne annuelle de l’ordre 600 foyers.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 43 -->
 
 Le montant des crédits versés en 2020 au titre du RSA jeunes s’élève à 4,9  M€, soit 0,4 M€ au-dessus des crédits ouverts en LFI. Une augmentation du nombre de bénéficiaires est constatée en conséquence de la crise.
 
@@ -1467,7 +1431,6 @@ Les crédits de l’action 13 soutiennent les pratiques innovantes dans le champ
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Lutte contre la précarité menstruelle
 
@@ -1506,7 +1469,6 @@ Les actions de l’expérimentation sont localisées dans l’Essonne, l’Yonn
 [^2]: 2 Rapport des députées LRM Laëtitia Romeiro-Dias et LFI Bénédicte Taurine, présenté devant la délégation aux droits des femmes de l’Assemblée Nationale le mardi 11 février 2020
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 45 -->
 
 - Les ateliers de sensibilisation à l’hygiène menstruelle (12) : des ateliers sont organisés au sein des établissements en présence d’un médecin et/ou d’un travailleur social ou bénévole formé (présentation du cycle et de ses impacts sur le corps, des problèmes qui peuvent survenir pendant ce cycle ainsi que les différentes protections périodiques existantes). Des formations ont été mises en place en partenariat avec des médecins généralistes et/ou des infirmières, sages-femmes pour que la distribution et l’échange avec les bénévoles et salariés de la Croix-Rouge française reposent sur une posture et un discours adapté.
 
@@ -1557,7 +1519,6 @@ Le projet consiste à :
 - Communiquer sur cette distribution auprès des entreprises mettant sur le marché des produits d’hygiène menstruelle.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Projet à destination des femmes détenues :
 
@@ -1592,7 +1553,6 @@ En vue de mieux préparer et accompagner la mise en œuvre des politiques décen
 140 825 € ont été versés au titre du programme d’accompagnement au service de l’innovation et de l’expérimentation sociales pour l’évolution des politiques et des pratiques en complément des crédits des programmes 157 et 177. Plus particulièrement ont été développées en 2020 des actions d’appui au déploiement de l’emploi accompagné et de la démarche évaluative du dispositif, de soutien à l’animation du Haut Conseil du Travail Social et du club des territoires regroupant des conseils départementaux et aux travaux sur la participation des familles les plus fragiles visant à accompagner la mise en œuvre concrète de démarches de participation sur trois territoires.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 47 -->
 
 ### PLAN 1 000 jours (uniquement AE= 199 398 €)
 
@@ -1634,7 +1594,6 @@ L’association SIEL Bleu, qui accompagne les publics les plus fragiles, a propo
 Le programme 304 « inclusion sociale et protection des personnes » est l’un des outils financiers permettant de déployer la politique de lutte contre la précarité alimentaire au plus près des territoires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces crédits financent pour l’essentiel l’achat de denrées destinées à être distribuées par les associations habilitées, soit au titre du marché centralisé cofinancé par le Fonds Européen d’aide aux plus démunis (FEAD), soit au titre des crédits nationaux aux épiceries sociales, soit au niveau déconcentré via le financement des associations qui interviennent dans les territoires. Le solde permet de subventionner au niveau national le travail d’animation des têtes de réseau ainsi que des projets d’approvisionnement spécifiques (fruits et légumes, produits de la mer), et au niveau déconcentré le fonctionnement des acteurs locaux.
 
@@ -1684,7 +1643,6 @@ Ces crédits financent l’achat, le stockage et le transport de denrées alimen
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 49 -->
 
 En 2020, la crise a eu un impact très fort sur la précarité alimentaire, et a rendu visible la diversité des publics concernés : la situation des personnes inscrites à l’aide alimentaire s’est dégradée et la crise a également entraîné l’arrivée de nouveaux publics jusqu’alors inconnus des associations et qui ne disposaient que de peu de sécurités (actifs ayant subi une perte de revenus, étudiants, familles fragilisées par la prise en charge des repas pendant la fermeture des cantines scolaires, chômeurs en fin de droit,…). Elle a également révélé les besoins des personnes hébergées à l’hôtel notamment, dont les besoins sont considérables.
 
@@ -1707,7 +1665,6 @@ A Saint-Martin, le dispositif exceptionnel d’urgence alimentaire (162 500 �
 - Enfin, 10 M€ fléchés vers l’achat de chèques d’urgence alimentaire ont été distribués, pour pallier à l’urgence de la situation de territoires en tension, principalement en direction des habitants des QPV (quartiers prioritaires de la politique de la ville) de 18 départements. Au total, ce sont 8 754 900 € qui ont été engagés pour acquérir 2 501 400 chèques d’une valeur faciale de 3,50 €. Le financement par le P304 de ces chèques d’accompagnement personnalisé à compter de l’été 2020 a pris le relai de la distribution de 50 M€ de chèques alimentation-hygiène au printemps 2020 financés sur le programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » à destination des personnes hébergées ou à la rue sans ressources et sans accès à une distribution d’aide alimentaire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Le second plan d’urgence
 
@@ -1748,7 +1705,6 @@ Pour la contribution du P304 aux achats de denrées de FranceAgrimer et aux forf
 Les achats de denrées dans le cadre du FEAD sont réalisés par FranceAgriMer (FAM), établissement public sous tutelle du ministère de l’agriculture et de l’alimentation. FAM réalise les appels d’offres et prépare les dossiers de remboursements européens. Les denrées ainsi achetées sont mises à disposition des têtes de réseaux associatives œuvrant dans le champ de l’aide alimentaire, habilitées et sélectionnées pour être organisations partenaires directes du FEAD par la DGCS en tant qu’autorité de gestion. La contribution nationale au titre des achats de denrées est de 12 551 605,41€ en AE et en CP.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 51 -->
 
 FAM verse également un forfait logistique aux associations du FEAD représentant 5 % des dépenses d’achat de denrées et destiné à compenser les coûts supportés pour la gestion administrative, le transport et le stockage des denrées financées par le FEAD. La contribution nationale au titre des forfaits logistiques en 2020 est de 660 610,81 € en AE et en CP.
 
@@ -1795,7 +1751,6 @@ Dans la perspective de l’évaluation finale du programme FEAD à conduire par 
 En préparation de la programmation 2022-2027 du FSE+, la DGCS a fait appel au marché interministériel de la DITP pour être accompagné par le cabinet de consultant Wavestone. Cette opération est financée à 15  % par des crédits nationaux et 85 % par des crédits européens.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Achat « Lait demi-écrémé » pour les Restos du cœur : 267 840 € en AE = CP
 
@@ -1842,7 +1797,6 @@ Le montant des crédits exécutés sur l’action 15 en 2019 s’élève à 3 7
 [^1]: [1] Les foyers bénéficiaires sont avec enfants à charge
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 53 -->
 
 ### Certification professionnelle : 2 822 178 € en AE et en CP (T2 et HT2)
 
@@ -1873,7 +1827,6 @@ Les crédits exécutés ont permis le financement d’actions locales d’appui 
 - Les actions de professionnalisation, destinées prioritairement aux membres des jurys de certification ainsi qu’aux formations de tuteurs référents de sites qualifiants pour l’accueil des étudiants en travail social en parcours d’alternance.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1916,7 +1869,6 @@ Les dépenses inscrites en fonctionnement correspondent à des erreurs d’imput
 Les dépenses au titre de la protection juridique des majeurs s’élèvent donc au total, en 2020, à 700 886 319 € en AE et 701 609 599 € en CP en tenant compte du retraitement des erreurs d’imputation signalées ci-dessus. L’écart avec le montant des crédits inscrits en LFI, soit 12,4 M€ en AE, s’explique par les nouvelles modalités de financement fixées dans le cadre de la réforme du barème intervenue fin 2018. La révision du barème de la participation des majeurs au financement de leur mesure intervenue en 2018 devait générer en 2020 une économie de 31 M€. Mais la décision du Conseil d’État du 12 février 2020 d’annuler la 1ère tranche du barème de participation a remis en cause les prévisions pour 2020. Ainsi, l’impact avait été estimé à 15,9 M€ en année pleine (13,2 M€ pour les services et 2,7 M€ pour les MI).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 55 -->
 
 Par ailleurs, la gestion de la crise sanitaire a induit des charges supplémentaires pour les mandataires judiciaires à la protection des majeurs, notamment en matière d’acquisition d’équipements de protection individuels (masques, gel, plexiglas), de prestations supplémentaires en matière de nettoyage renforcé, d’équipements informatiques pour la mise en œuvre du télétravail, etc. En 2020, une première enveloppe de 1 M€ destinée à la prise en charge des masques acquis par les opérateurs a été financée. Les autres surcoûts seront pris en charge financièrement par l’État en 2021.
 
@@ -1947,7 +1899,6 @@ Concernant la « valeur du point service », elle diminuait depuis 2016 du fai
 La qualité de la prise en charge est relativement stable.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 S’agissant des mandataires individuels , le montant des crédits alloués s’élève à 91 934 669 € en AE et 91 960 252 € en CP.
 
@@ -1974,7 +1925,6 @@ La mise en œuvre de l’ISTF au niveau local se fait selon différents modes et
 Le tableau suivant montre la part des intervenants mettant en œuvre ces différentes actions en 2020.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 57 -->
 
 ### ACTION
 
@@ -2030,7 +1980,6 @@ En raison de la crise sanitaire, des dispositifs spécifiques ont été financé
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits de fonctionnement comprennent principalement, hors contexte de crise, des dépenses de contentieux et d’ingénierie ainsi que le financement de l’agence française de l’adoption, à hauteur de 2,751 M€ en AE et 2,736 M€ en CP.
 
@@ -2065,7 +2014,6 @@ Enfin, 145 060 € en AE et en CP ont été affectés au paiement des frais de
 Les dépenses d’intervention recouvrent à titre principal les contributions de l’État aux dispositifs de prise en charge des personnes se présentant comme mineurs non accompagnés (évaluation et mise à l’abri, ainsi que contribution exceptionnelle de l’État aux dépenses d’aide sociale à l’enfance des départements pour ces publics). Elles comprennent également les montants mobilisés pour la mise en œuvre de la Stratégie nationale de prévention et de protection de l’enfance, notamment dans le cadre de la contractualisation État / conseil départemental déployée dans 29 départements dès 2020. S’y ajoutent le financement local des points d’accueil et d’écoute jeune. Des subventions attribuées aux associations intervenant au niveau national en faveur de la famille et de l’enfance ainsi que des études portant sur l’évaluation des dispositifs sont aussi imputées dans cette catégorie de dépenses.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 59 -->
 
 Le montant total des dépenses d’intervention sur cette action en 2020 s’élève à 187 374 742 € en AE et 187 061 392 en CP, soit un taux d’exécution de 96,2 %. La différence par rapport à la LFI est liée principalement à une exécution moindre des crédits alloués au second dispositif MNA de prise en charge partielle par l’État des dépenses d’aide sociale à l'enfance (ASE) des départements compte-tenu du fort ralentissement des flux d’arrivées à compter du milieu d’année 2019, accentué par le contexte sanitaire en 2020.
 
@@ -2096,7 +2044,6 @@ Au titre des autres actions nationales liées à la mise en œuvre de la Straté
 La loi n°2016-297 du 14 mars 2016 relative à la protection de l’enfant a pérennisé le dispositif de mise à l’abri, d’évaluation et d’orientation mis en place en 2013.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Une réforme des modalités de participation financière forfaitaire de l’État à la phase de mise à l’abri et d’évaluation des personnes se présentant comme MNA a été adoptée en 2019. Ainsi, pour les mises à l’abri et les évaluations réalisées à compter du 1er janvier 2019, conformément au décret n° 2019-670 du 27 juin 2019 et à l’arrêté du 28 juin 2019 pris pour son application, la participation forfaitaire financière de l’État à la phase de mise à l’abri et d’évaluation des personnes se présentant comme MNA est fixée à :
 
@@ -2135,7 +2082,6 @@ En raison de la crise sanitaire, le démarrage des travaux relatifs à la mise e
 Les points accueil écoute jeunes (PAEJ) sont des lieux de proximité, inconditionnels et réactifs qui permettent de maintenir une réponse inconditionnelle, immédiate et de proximité aux besoins des jeunes vulnérables âgés de 12 à 25 ans et de leur entourage. Ils ont pour objectif de prévenir les situations à risques pour éviter les décrochages et les ruptures des adolescents et jeunes adultes, de rétablir le dialogue et restaurer des liens de confiance entre ces jeunes et leur famille, les adultes, les institutions et la société dans son ensemble et participer à leur « mieux être ». Situés au carrefour des récents enjeux sociaux et de santé pour les jeunes, les PAEJ sont des maillons essentiels de la chaîne préventive entre repérage et accompagnement vers la prise en charge. Les missions socles des PAEJ sont définies par le cahier des charges rénové en 2017.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 61 -->
 
 En 2020, l’État a financé l’ouverture de 13 nouveaux lieux d’accueil (PAEJ, antennes ou permanences) dans sept régions différentes.
 
@@ -2173,7 +2119,6 @@ L’aide à la réinsertion familiale et sociale des anciens migrants dans leur 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de fonctionnement correspondent au coût de traitement prévisionnel des dossiers par la Caisse des dépôts.
 
@@ -2220,7 +2165,6 @@ La stratégie comporte deux volets : un volet national et un volet territorial,
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 63 -->
 
 L’exécution 2020 se caractérise par :
 
@@ -2255,7 +2199,6 @@ Au titre des principaux acquis peuvent être mentionnés :
 - de nombreuses autres mesures de la Stratégie ont poursuivi leur déploiement tels que les points conseil budget ou les points d’accueil et d’écoutes jeunes (exécutés sur l’action 17).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les marges de fongibilité ont été largement utilisées, aux niveaux national comme territorial, pour adapter au contexte les modes de prévention et de lutte contre la pauvreté :
 
@@ -2295,7 +2238,6 @@ Enfin, dans le cadre du programme 304 comme dans d’autres programmes budgétai
 La crise sanitaire a eu des conséquences significatives sur le pouvoir d’achat des personnes les plus précaires. Des aides exceptionnelles de solidarité (AES) ont été versées suite aux mesures de confinement (printemps et fin d’année) afin notamment de soutenir les personnes privées des réseaux d’entraide habituels, formels et informels, et de compenser pour partie l’augmentation des frais des familles (nourriture, énergie) liés à la fermeture des écoles et des cantines. Ces crédits ont été votés en lois de finances rectificatives.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 65 -->
 
 <!-- tableau id=p065-t145 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2334,7 +2276,6 @@ L’aide de 150 € et de 100 € par enfant à charge a par la suite été é
 Cette seconde AES a bénéficié à près de 4,3 millions de foyers et près de 0,6 million de jeunes pour un coût de 1 Md€.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2381,7 +2322,6 @@ Cette seconde AES a bénéficié à près de 4,3 millions de foyers et près de 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 67 -->
 
 <!-- tableau id=p067-t136 pages=67 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2400,7 +2340,6 @@ Cette seconde AES a bénéficié à près de 4,3 millions de foyers et près de 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Inclusion sociale et protection des personnes Programme n° 304 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -2432,7 +2371,6 @@ Par ailleurs, les travaux se sont poursuivis relativement à l’évolution de l
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes OPÉRATEURS Programme n° 304 69 -->
 
 Un taux de mise en réserve réduit sur la part des dépenses de personnel inscrites au budget initial 2020 de l’Agence française de l’adoption a été appliqué à la subvention pour charge de service public qui lui a été versée. La réserve de précaution représentait ainsi, au total, 0,5 %.
 
@@ -2482,7 +2420,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le budget initial 2020 validé par le conseil d’administration du 14 novembre 2019 était déficitaire. Il prévoyait le lancement de plusieurs projets structurants en vue de la création du nouvel organisme national de gouvernance de la protection de l’enfance financés sur le fonds de roulement (crédits d’intervention). Du fait du ralentissement de l’activité, conséquence de la crise sanitaire, il n’a pas été possible de lancer l’ensemble des projets prévus. Un budget rectificatif avait donc été préparé, validé par le conseil d’administration du 3 novembre 2020 pour acter le report des projets n’ayant pas démarré et acter certaines économies résultant de la crise sanitaire.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Inclusion sociale et protection des personnes Programme n° 304 OPÉRATEURS PLR 2020 -->
 
 L’AFA présente en fin d’exercice un taux d’exécution des recettes de 100  % et des taux d’exécution des dépenses de 97 % en AE et de 96 % en CP. Malgré la crise, les dépenses ont augmenté entre 2019 et 2020 en raison des investissements liés aux projets. Les dépenses de fonctionnement courant et d’activité (personnel et fonctionnement) ont par contre diminué.
 
@@ -2545,7 +2482,6 @@ Les encaissements et décaissements non budgétaires sont restés très mesurés
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Inclusion sociale et protection des personnes OPÉRATEURS Programme n° 304 71 -->
 
 <!-- tableau id=p071-t165 pages=71 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2612,7 +2548,6 @@ La sous-exécution du plafond d’emplois résulte notamment de vacances de post
 ## HANDICAP ET DÉPENDANCE
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Handicap et dépendance Programme n° 157 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2647,7 +2582,6 @@ Le dernier comité interministériel du 16 novembre 2020 a permis de dresser un 
 Le Comité Interministériel du Handicap a aussi permis de réaffirmer le cap du Gouvernement : changer le quotidien des personnes en situation de handicap.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Handicap et dépendance Programme n° 157 75 -->
 
 Ce travail s’est appuyé sur les propositions du rapport « Plus simple la vie » du député Adrien Taquet et du conseiller économique, social et environnemental Jean-François Serres.
 
@@ -2666,7 +2600,6 @@ Les collectivités territoriales, en premier lieu les conseils départementaux d
 Au total, l’État, l’assurance maladie, la CNSA et les collectivités territoriales mobilisent des moyens financiers considérables pour apporter à nos concitoyens les plus fragiles toute l’aide nécessaire à leur autonomie. Les dépenses de protection sociale liées à la compensation de la perte d’autonomie des personnes âgées et handicapées (hors dépenses de santé) se sont élevées à 73,1 milliards d’euros (Md€) en 2019 dont environ 21,7  Md€ en faveur des personnes âgées dépendantes et 51,3 Md€ pour les personnes handicapées (source : Annexe 1 du Rapport d’évaluation des politiques de sécurité sociale annexé au projet de loi de financement de la sécurité sociale pour 2021).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### La politique en faveur des personnes handicapées
 
@@ -2693,7 +2626,6 @@ Le programme 157 retrace en outre les dépenses liées à l’allocation supplé
 S’agissant des crédits dédiés à l’emploi accompagné, ils ont augmenté de 43 % (+3 millions d’euros) entre la LFI 2019 et la LFI 2020 afin de mettre en œuvre les mesures s’inscrivant dans le cadre de la stratégie nationale pour l’autisme, notamment son axe 4 « Promouvoir l’inclusion sociale des adultes » qui prescrit l’amélioration de l’insertion et du maintien en emploi en milieu ordinaire des personnes handicapées souffrant de troubles autistique et ce quel que soit leur lieu de résidence. L’Agefiph et le FIPHFP contribuent également au financement et au suivi effectif de ces mesures. L’année 2020 a été marquée par un abondement supplémentaire de 5 M€ pour faire suite aux besoins complémentaires d’accompagnement dans le contexte de crise économique et sociale et pour tirer les conséquences de l’article 74 de la LFR3 pour 2020 élargissant la prescription d’emploi accompagné aux services de Pôle emploi. A la fin de l’année 2018, on dénombrait plus de 1 200 personnes accompagnées dans l’emploi. Le nombre de bénéficiaires est passé à près de 2 000 personnes accompagnées au 30 juin 2019, confirmant la montée en charge des dispositifs. Les dernières données de l’Ansa font État de 2 987 personnes accompagnées au 30 juin 2020. Parmi les personnes entrées entre le 1er janvier 2018 et le 30 juin 2019, 54 % des personnes sans emploi ont trouvé un emploi dans les 6 mois suite à leur entrée dans le dispositif.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Handicap et dépendance Programme n° 157 77 -->
 
 En 2020, le programme 157 a enfin porté la mise en œuvre de la plateforme 360 dont le déploiement a été accéléré dans le cadre de la gestion de la crise sanitaire (2 M€). Son objectif est de renforcer le soutien à domicile, lutter contre l’isolement et les ruptures de parcours et affirmer le soutien aux aidants. De la même manière, suite aux recommandations du rapport Guedj, un partenariat entre l’État et la Croix-rouge a été mise en œuvre (0,5 M€). L’État a ainsi contribué au numéro vert mis en place par la Croix-Rouge spécialement dédié à l’enjeu de l’isolement des personnes âgées et fragiles.
 
@@ -2722,7 +2654,6 @@ Au titre du pilotage, le programme « Handicap et dépendance » finance notamme
 Enfin, le programme 157 attribue des subventions aux associations et fédérations nationales des secteurs concernés.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2743,7 +2674,6 @@ Enfin, le programme 157 attribue des subventions aux associations et fédératio
 INDICATEUR 4.1 Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 79 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2783,7 +2713,6 @@ Pour atteindre les cibles et réduire les disparités d’attribution de l’AAH
 Par lettre de mission d’avril 2019, la secrétaire d’État chargée des personnes handicapées a chargé l’IGAS d’une mission relative à l’élaboration de scénarios de création de cette mission nationale de contrôle et d’audit. Le rapport de fin de mission a été publié en février 2020 mais la mise en œuvre des propositions formulées a été retardée du fait de la crise. Cette mission nationale aura pour objet d’assurer l’égalité de traitement entre les bénéficiaires, l’équité territoriale dans l’attribution de ces droits et l’efficience de la gestion des demandes par les MDPH. Elle sera particulièrement attentive à la juste attribution des prestations attribuées par les MDPH et financées par le budget de l’État, comme l’AAH.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 De plus, conformément aux annonces du Président de la République lors de la Conférence nationale du handicap du 11 février 2020, les critères et les conditions d’attribution de l’AAH – en particulier du critère complexe et composite de la Restriction Substantielle et Durable d’Accès à l’Emploi (RSDAE) -  devront faire l’objet d’une revue courant 2021, notamment afin de favoriser l’accès et le maintien en emploi, la sécurisation des parcours et la prévisibilité des ressources pour les personnes en situation de handicap.
 
@@ -2832,7 +2761,6 @@ Sous-indicateur 2.1.3
 Source  : extranet Esat de l’Agence de services et de paiement
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 81 -->
 
 Mode de calcul  : nombre de travailleurs handicapés ayant bénéficié d’un accompagnement en milieu ordinaire de travail  / nombre total de travailleurs handicapés présents dans l’ESAT au 31/12 de l’année considérée.
 
@@ -2861,7 +2789,6 @@ Il s’agit d’un indicateur créé en 2019. La cible a été décidée afin d�
 En 2020, la double crise sanitaire et économique est à l’origine d’une dégradation de ce sous-indicateur du nombre de travailleurs handicapés d’ESAT accompagnés en emploi en application des différents dispositifs existants (notamment mise à disposition, et convention d’appui) ; des projets, voire certains marchés, permettant de telles mises à disposition accompagnées ont en effet été reportés ou annulés.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -2909,7 +2836,6 @@ En 2021, les ESAT sont au cœur d’une réflexion plus large visant à transfor
 Ce sous-indicateur mesure le taux d’emploi en milieu ordinaire de travail et le développement de la part des revenus d’activité dans les ressources des allocataires de l’AAH, l’un des objectifs de l’AAH et de l’emploi accompagné étant de permettre l’inclusion des personnes handicapées dans l’emploi notamment pour accroître l’autonomie des personnes quel que soit le degré du handicap. Il ne peut à lui seul mesurer l’efficacité de cette politique publique car il dépend également de la conjoncture économique et de l’adéquation des compétences des personnes concernées à celles attendues sur le marché du travail.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 83 -->
 
 Après une baisse continue observée de cet indicateur depuis 2015, il a été proposé de rehausser de manière volontariste les prévisions 2018-2020 compte tenu des efforts engagés pour faire progresser l’insertion professionnelle des personnes en situation de handicap.
 
@@ -2940,7 +2866,6 @@ Commentaires techniques
 Source des données  : système d’information du dispositif national d’écoute.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul : nombre d’appels traités dans l'année de référence / nombre d’appels reçus dans l'année de référence. Nombre d’appels traités  : appels décrochés et ayant donné lieu à une information ou à une orientation de l’appelant, notamment vers le centre d’écoute et de suivi de proximité associé.
 
@@ -2955,7 +2880,6 @@ Ainsi, l’ensemble de ces données n’est à ce jour pas totalement comptabili
 La Fédération est en train de finaliser son rapport d’activité 2020 pour pouvoir indiquer le taux d’appels traités sur le nombre d’appels reçus mais aussi pour établir les raisons de cette légère baisse d’appels traités, principalement lié à la crise sanitaire en cours et ses modalités de gestion.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 85 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2994,7 +2918,6 @@ La Fédération est en train de finaliser son rapport d’activité 2020 pour po
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3044,7 +2967,6 @@ La Fédération est en train de finaliser son rapport d’activité 2020 pour po
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 87 -->
 
 <!-- tableau id=p087-t172 pages=87 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3086,7 +3008,6 @@ La Fédération est en train de finaliser son rapport d’activité 2020 pour po
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p088-t136 pages=88 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -3106,7 +3027,6 @@ La Fédération est en train de finaliser son rapport d’activité 2020 pour po
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 89 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3147,7 +3067,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 91 -->
 
 <!-- tableau id=p091-t329 pages=91 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -3163,7 +3082,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p092-t150 pages=92 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
@@ -3181,7 +3099,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 93 -->
 
 <!-- tableau id=p093-t150 pages=93 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -3197,7 +3114,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3236,7 +3152,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 La CNSA a versé en 2020 sur fonds de concours rattaché au programme 157 un montant de 5  M€ afin de financer les fonds départementaux de compensation du handicap. Cette contribution est prévue par l’article 8 de la loi du 28 décembre 2015 relative à l’adaptation de la société au vieillissement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 95 -->
 
 <!-- tableau id=p095-t136 pages=95 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3250,7 +3165,6 @@ La CNSA a versé en 2020 sur fonds de concours rattaché au programme 157 un mon
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3287,7 +3201,6 @@ La CNSA a versé en 2020 sur fonds de concours rattaché au programme 157 un mon
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 97 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3327,7 +3240,6 @@ Les crédits de l’action 12 financent très majoritairement l’allocation aux
 Les dépenses d’AAH ici retracées comprennent le financement de l’allocation dans son ensemble ainsi que de ses compléments associés, à savoir, la majoration pour la vie autonome et le complément de ressources des personnes handicapées. Depuis le 1er décembre 2019, le complément de ressources a été supprimé pour les nouveaux demandeurs. Il continue néanmoins d’être versé, y compris à l’occasion d’une demande de renouvellement, pendant une durée maximale de dix ans, pour les personnes qui en bénéficiaient avant cette date, tant qu’elles continuent d’en remplir les conditions.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La dotation en LFI 2020 au titre de l’AAH s'élevait à 10 863 M€ en AE = CP. L’exécution des crédits de l’allocation aux adultes handicapés, qui correspond au versement effectivement réalisé aux régimes de sécurité sociale et non aux droits constatés,  s’est élevée à 11 241 M€ en AE = CP, en progression de 8,9 % par rapport à 2019.
 
@@ -3360,7 +3272,6 @@ Le nombre de bénéficiaires, au 30 juin 2020, est recensé par la CNAF et la CC
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 99 -->
 
 <!-- tableau id=p099-t152 pages=99 -->
 - **Titre** : Le tableau ci-dessous détaille l’évolution du nombre d’allocataires en moyenne annuelle, ainsi que le montant moyen d’AAH versée :
@@ -3406,7 +3317,6 @@ L’évolution territoriale du nombre de bénéficiaires de l’AAH-1 entre juin
 A ce titre, la Cour des comptes a souligné dans un rapport de 2019 portant sur l’AAH la disparité du taux de bénéficiaires de l’AAH-2 par département, y compris entre départements proches par leurs caractéristiques sociodémographiques.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Les axes d’amélioration du pilotage de l’AAH
 
@@ -3441,7 +3351,6 @@ Parmi ces dépenses, plus de 98 % des crédits ont été consacrées au verseme
 En s’appuyant sur les données relatives aux effectifs (au 30/06/20) de la CNAM et de la CNAV, on observe une légère baisse du nombre de bénéficiaires de -0,8 % par rapport à l’année précédente. Cependant l’impact des mesures n’était pas visible au 30 juin 2020, le décret d’application ayant été publié en octobre 2020.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 101 -->
 
 L’évolution du nombre de bénéficiaires se décompose par régime de la manière suivante :
 
@@ -3474,7 +3383,6 @@ Cette consommation intègre également le coût de la mesure mise en œuvre par 
 Les établissements confrontés à des réductions ou fermetures d’activités pendant la période de crise sanitaire ont par ailleurs bénéficié du maintien de l’intégralité de la dotation de fonctionnement financée par l’ONDAM.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -3512,7 +3420,6 @@ L’action 13 vise enfin à assurer l’accompagnement de l’ensemble des actio
 [^2]: [2] Décret n° 2020-1251 du 13 octobre 2020 portant modification du mode de calcul et revalorisation de l'allocation supplémentaire d'invalidité
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 103 -->
 
 <!-- tableau id=p103-t145 pages=103 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3550,7 +3457,6 @@ Une circulaire interministérielle n° DGCS/3B/5A/DGEFP/METH/2017/125 du 14 avri
 L’année 2017 a constitué, sur la base du cahier des charges définies par décret du 27 décembre 2016, la phase de lancement de ces dispositifs avec la publication des appels à candidatures par les agences régionales de santé et la sélection des gestionnaires des dispositifs, progressivement mis en place en 2018. Outre la construction des méthodes, des outils et des éléments de communication, cette mise en œuvre a demandé une articulation des acteurs autour des dispositifs d’Emploi accompagné et en particulier les structures porteuses, les partenaires du service public de l’emploi (Pôle Emploi, Cap Emploi, Missions locales) et les MDPH en charge de l’instruction des demandes d’entrées dans les dispositifs et des prises de décision afférentes en CDAPH.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La montée en charge du dispositif s’est faite de manière progressive au cours de l’année 2018, 40  % des entrées intervenant au dernier trimestre. Le déploiement du dispositif d’emploi accompagné sur l’ensemble du territoire s’est poursuivi en 2019 et 2020 bénéficiant de crédits supplémentaires au titre de la stratégie nationale pour l’autisme au sein des troubles du neuro-développement. De la même manière, la contribution des co-financeurs a progressé pour atteindre 7 100 000€ en 2020.
 
@@ -3573,7 +3479,6 @@ Le suivi des dispositifs est piloté par l’ANSA avec deux remontées d’enqu�
 La subvention aux instituts nationaux pour enfants et adolescents déficients sensoriels couvre la rémunération des personnels enseignants des cinq instituts : institut national des jeunes aveugles (INJA) de Paris, instituts nationaux de jeunes sourds (INJS) de Bordeaux, Chambéry, Metz et Paris. Les personnels enseignants concernés sont des professeurs d’enseignement général, des professeurs d’enseignement technique et des élèves professeurs. Le solde du fonctionnement des instituts est couvert par un financement de l’assurance maladie et des ressources propres.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 105 -->
 
 Pour 2020, 14 421 198 € en AE = CP, au titre des transferts aux autres collectivités, ont servi à financer ces dépenses de personnel des professeurs des instituts nationaux pour jeunes déficients sensoriels. Ce montant est réparti entre l’institut national pour jeunes aveugles de Paris (INJA) pour 2 774 766€ et les quatre instituts nationaux pour jeunes sourds (Chambéry : 3 909 360 € ; Paris : 3 453 181 €; Bordeaux : 2 191 757 € ; Metz : 2 092 134 €).
 
@@ -3608,7 +3513,6 @@ Un montant de 1 202 300 € en AE = CP a été alloué à la Fédération 3977 
 Ce montant inclut 38 000 € alloués par avenant au cours de l’année 2020 pour soutenir la Fédération dans la continuité de son activité pendant la crise sanitaire et dans son projet de renforcement du dispositif. En effet, la Fédération a souhaité améliorer l’accessibilité de 3977  par la mise en place de permanences d’écoute le week-end d’une part et l’installation d’un dispositif d’accès pour les personnes sourdes et malentendantes (disponible sur le site internet de la Fédération). Le 3977 est désormais accessible 7j/7 pour tous.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2019, la plateforme a reçu 25 457 appels soit environ 7 000 de plus qu’en 2018. 18 651 appels ont été traités directement conduisant à un taux d’appels traités de 73 % en 2019. Toutefois, une situation fait l’objet d’une analyse et d’un suivi approfondi et implique donc plusieurs temps d’écoute. Un appelant peut rappeler avec un numéro différent pour traiter d’une même situation  La Fédération apporte donc un éclairage complémentaire sur cet indicateur en précisant que les appels de 14 280 appelants ont été traités parmi les 14 880 appelants recensés (96 %).
 
@@ -3638,7 +3542,6 @@ Les crédits alloués au financement des centres départementaux et interdépart
 Le rapport annuel comporte également sur le plan qualitatif, une enquête de satisfaction des appelants. En 2019, 78 % des appelants étaient satisfaits de la qualité de l’écoute, 68 % étaient satisfaits de la réactivité des centres et 55 % de l’aide apportée par ces derniers. Le rapport d’activité comporte en outre une analyse qualitative de l’accompagnement apporté à une situation jusqu’à sa résolution, en s’appuyant sur un échantillon de situations anonymisées et traitées par les centres. Ces données ne sont pas disponibles pour l’année 2020, le rapport d’activité annuelle de la Fédération étant en cours de finalisation. La Fédération recense 966 dossiers directement par les centres (sur 5  401 dossiers ouverts pour situation de maltraitance à la suite d’appels, en 2020). Les centres ont effectué 20  293 actions de suivis en 2020 (orientation ou mise en lien avec les dispositifs adaptés pour faire cesser la situation de maltraitance). Ces chiffres sont stables par rapport à 2019.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 107 -->
 
 Depuis 2017, il a été décidé de réviser le montant des subventions locales selon la règle suivante :
 
@@ -3667,7 +3570,6 @@ Un montant de 1 068 709 € en AE = CP a permis de soutenir des associations j
 En 2020, cette ligne a porté le financement du partenariat entre l’État et la Croix-Rouge issu du rapport Guedj dans le cadre de la gestion de la crise sanitaire à hauteur de 0,5 M€.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Contentieux et études ( 2,95 M€ en AE et 1,43 M€ en CP)
 
@@ -3682,7 +3584,6 @@ Il s’agit de permettre de répondre rapidement aux condamnations de l’État 
 Ces crédits financent des dépenses d’ingénierie et d’évaluation des politiques publiques relatives au P157 (« Observation et recherche »). Il s’agit de marchés et d’études notamment. En 2020, cette ligne a porté le financement de la plateforme « 360 »  mise en œuvre dans le cadre de la gestion de la crise sanitaire et visant à renforcer le soutien à domicile, lutter contre l’isolement et les ruptures de parcours et affirmer le soutien aux aidants.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 109 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3711,7 +3612,6 @@ Ces crédits financent des dépenses d’ingénierie et d’évaluation des poli
 ## ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3734,7 +3634,6 @@ L’année 2020 ayant été marquée par la crise sanitaire de la Covid-19, une 
 Ces crédits ont ainsi permis d’accentuer le soutien aux associations locales ainsi que la poursuite du nouveau dispositif d’information et d’accueil des femmes victimes de violences dans 40 centres commerciaux. Dans la suite du « Grenelle des violences conjugales », ils ont également aidé à la prise en charge et à l’hébergement en urgence d’ auteurs de violences conjugales en situation de précarité ayant fait l’objet d’une décision judiciaire d’éviction   de leur domicile, à la pérennisation de la permanence téléphonique qui leur est destinée «Ne frappez pas » et à l’ouverture des premiers 18 centres de prise en charge des auteurs de violences conjugales (dont 3 en outre-mer) sur les 30 prévus lors du Grenelle.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 Égalité entre les femmes et les hommes BILAN STRATÉGIQUE Programme n° 137 113 -->
 
 Le ministère chargé de l’égalité entre les femmes et les hommes inscrit son action dans un périmètre interministériel marqué par les engagements de chaque ministère autour des trois champs d’intervention prioritaires :
 
@@ -3771,7 +3670,6 @@ Le Service des droits des femmes et de l’égalité entre les femmes et les hom
 Parallèlement, la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice comporte un titre IV relatif aux dispositions portant simplification et renforcement de la procédure pénale (plainte en ligne pour les faits de violences, extension des possibilités de placement sous surveillance électronique mobile des condamnés pour violences conjugales, possibilité de l’éviction de l’auteur de violences conjugales du domicile conjugal, création d’une cour criminelle départementale en première instance),
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 BILAN STRATÉGIQUE PLR 2020 -->
 
 De même la loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences au sein de la famille renforce le dispositif législatif en matière de lutte contre les violences sexistes et sexuelles (renforcement de l'ordonnance de protection des victimes de violences, retrait de l’autorité parentale ou de son exercice, élargissement du port du bracelet anti-rapprochement, retrait de la pension de réversion, à titre expérimental, pour 3 ans, instauration d’un dispositif d’accompagnement financier d’accès au logement, extension des conditions d’octroi du téléphone grave danger).
 
@@ -3796,7 +3694,6 @@ Les actions nécessitant des mesures législatives ont été reprises par la loi
 La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique est également venue renforcer les engagements et les obligations des employeurs publics. Il s’agit, notamment, de l’obligation pour les employeurs publics d’élaborer et de mettre en œuvre un plan d’action égalité professionnelle d’ici le 31 décembre 2020 assortie de la possibilité d’une pénalité ne pouvant excéder 1 % de la rémunération brute annuelle de l’ensemble des personnels, de l’obligation de mettre en place un dispositif de signalement des violences sexuelles et sexistes, de la suppression du jour de carence pour les congés maladie des femmes en État de grossesse, de l’extension du dispositif des nominations équilibrées, de la conservation des droits à avancement en cas de congé parental ou de la disponibilité pour élever un enfant dans la limite d’une durée de cinq ans, ainsi que 1 000 places en crèches supplémentaires sur trois ans, dont un tiers déployé dès 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 Égalité entre les femmes et les hommes BILAN STRATÉGIQUE Programme n° 137 115 -->
 
 Sur le champ de l’entrepreneuriat, pour 2020, l’objectif est que les femmes représentent 40  % des créateurs d’entreprises. En effet, les enjeux pour l’État sont d’augmenter le nombre d’entreprises créées par des femmes, de valoriser la contribution des femmes au développement économique, et de leur permettre d’acquérir une autonomie financière. Pour cela, un « accord-cadre en faveur de l’entrepreneuriat des femmes 2018-2020 » a été contractualisé entre le Secrétariat d’État chargé de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations, Bpifrance, BNP Paribas et les Caisses d’Épargne.
 
@@ -3819,7 +3716,6 @@ Dans le champ du sport, de nombreux ateliers du Tour de France de l’égalité 
 Cette culture de l’égalité a vocation à s’inclure désormais dans le Service National Universel (SNU). Le séjour de cohésion prévu à ce titre concerne 30 000 jeunes filles et garçons, il a vocation à s’étendre progressivement à toute la classe d’âge. Le SDFE a activement contribué au travail interministériel mené conjointement par le ministère de l’Éducation nationale et de la Jeunesse et la mission de préfiguration du SNU, à la fois pour le cadrage des thématiques abordées lors de la phase de cohésion et pour la formation des encadrantes et encadrants. Parmi les thématiques proposées (ex : défense, développement durable et transition écologique et solidaire, culture et patrimoine, etc.) l’égalité femmes-hommes sera traitée dans le module « citoyenneté et institutions nationales et européennes » et déclinée par des actions concrètes en faveur du vivre ensemble.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 BILAN STRATÉGIQUE PLR 2020 -->
 
 Le CIEFH du 8 mars 2018 a répondu à la volonté d’une part de replacer l’État au cœur des initiatives en faveur de la politique d’égalité entre les femmes et les hommes et d’autre part, de parvenir à une mobilisation du droit commun, aboutissant à terme à une approche intégrée de cette problématique. Cela se traduit par une série de mesures portées notamment en interministériel visant à transmettre et diffuser la culture de l'égalité pour faire vivre l'égalité au quotidien en garantissant l'accès aux droits et pour garantir un service public exemplaire en France et à l'international. Certaines actions sont particulièrement structurantes :
 
@@ -3848,7 +3744,6 @@ La mise en œuvre active d’une « diplomatie des droits des femmes » : dan
 Un nouvel élan a été donné à l’Initiative pour favoriser l’accès des femmes au financement en Afrique (AFAWA) lancée par la Banque Africaine de Développement lors de la présidence française. La France s’est engagée à financer à hauteur de 135 millions d’euros l’initiative.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 Égalité entre les femmes et les hommes BILAN STRATÉGIQUE Programme n° 137 117 -->
 
 Un fonds de 120 millions d’euros a été créé, auprès de l’Agence française de développement (AFD), pour soutenir les mouvements féministes et les organisations non gouvernementales (ONG), en particulier dans l’hémisphère sud.
 
@@ -3889,7 +3784,6 @@ Les déclinaisons locales du programme relèvent des directrices régionales et 
 ### INDICATEUR 3.1 Développement de la culture de l'égalité
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3944,7 +3838,6 @@ Si le taux de réponse n’est pas conforme à la cible définie pour 2020 (80 
 - ’une part, une forte augmentation des appels traitables en 2020 reçus sur la plateforme téléphonique (+70,41 % de trafic en plus par rapport à 2019, soit 164.957 appels reçus contre 96.799 appels en 2019) ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 119 -->
 
 - et d’autre part, le contexte sanitaire ayant conduit à la mise en place d’un fonctionnement particulier de la plateforme téléphonique pendant les 2 périodes de confinement et de couvre-feu, soit un fonctionnement en télétravail par renvoi d’appels, sans possibilité de disposer d’un pré-accueil et de guides vocaux. Ce fonctionnement exceptionnel n’a pas permis de fluidifier le traitement des appels reçus et a de fait entraîné une chute du taux de réponse pendant ces périodes (soit 45,3 % en moyenne au lieu de 90,3 % en présentiel).
 
@@ -3986,7 +3879,6 @@ Ratio ( %) = crédits du programme 137 mobilisés par les DRDFE pour les action
 Source : Enquête DGCS EGACTIV
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4027,7 +3919,6 @@ La cible envisagée a été doublée au regard de l’État des lieux 2018. Ceci
 La réalisation 2020 est inférieure à la cible, malgré la bonne implication du réseau des DRDFE dans la politique de formation et de sensibilisation du public à la culture de l’Égalité. En effet, cette dernière a malheureusement pâti des conséquences de la crise sanitaire de la Covid-19, comme d’autres politiques publiques comparables. Ainsi, de nombreuses sessions ont dû être annulées ou reportées à 2021.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 121 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4070,7 +3961,6 @@ La réalisation 2020 est inférieure à la cible, malgré la bonne implication d
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4105,7 +3995,6 @@ La réalisation 2020 est inférieure à la cible, malgré la bonne implication d
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 123 -->
 
 <!-- tableau id=p123-t226 pages=123 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4138,7 +4027,6 @@ La réalisation 2020 est inférieure à la cible, malgré la bonne implication d
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4179,7 +4067,6 @@ La réalisation 2020 est inférieure à la cible, malgré la bonne implication d
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -4208,7 +4095,6 @@ La réalisation 2020 est inférieure à la cible, malgré la bonne implication d
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4238,7 +4124,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 127 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4281,7 +4166,6 @@ Les ouvertures de fonds de concours s'établissent au total à 1 990 961 € e
 1 990 961 € en AE et en CP ont été ouverts en 2020 et correspondent à une contribution l’agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) au financement d’un appel à projets pour la mise en œuvre d’actions de prévention et de lutte contre la prostitution.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4295,7 +4179,6 @@ Les ouvertures de fonds de concours s'établissent au total à 1 990 961 € e
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 129 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4332,7 +4215,6 @@ Les ouvertures de fonds de concours s'établissent au total à 1 990 961 € e
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4369,7 +4251,6 @@ L’exécution au 31 décembre 2020 sur l’action 21 s’élève à 30 481 470
 L’écart avec la LFI de 7,8 M€ en AE et 8,1 M€ en CP s’explique principalement par l’ouverture de 4 M€ en LFR 3 et de crédits de fonds de concours à hauteur de 2 M€ ainsi que par des reports (1 M€) et mouvements internes réalisés en gestion.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 131 -->
 
 Au niveau central, la consommation des crédits s’élève à 10 037 967 € en AE et 10 309 017 € en CP correspondant notamment :
 
@@ -4412,7 +4293,6 @@ Les crédits alloués aux Établissements d’information, de consultation et de
 Les EICCF-EVARS, sont des services spécifiques contribuant, au côté des centres de planification et d’éducation familiale (CPEF), placés sous la compétence des conseils départementaux, à informer et à accompagner les personnes en matière de vie affective, relationnelle et sexuelle. Une réforme a été menée par la DGCS, en consultation avec les têtes de réseaux des établissements concernés, qui a abouti à un décret (7 mars 2018) et une instruction (23 août 2018) dans l’objectif de rééquilibrer la répartition territoriale de ces acteurs. Une enquête menée au niveau national permet de recenser 136 structures agréées EICCF ainsi que leur financement. Son exploitation permet de disposer de données chiffrées plus fines pour les financements octroyés ainsi que d’une cartographie des associations agréées et d’un diagnostic en matière de maillage territorial. Par ailleurs, le partenariat avec la principale tête de réseau sur ce champ, le Mouvement français pour le planning familial (MFPF), en matière de gouvernance des EICCF-EVARS au regard des besoins territoriaux identifiés est renforcé dans le cadre de la CPO signée avec le MFPF ainsi qu’au niveau régional.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses relatives à l’accompagnement des femmes victimes violences se sont élevées en 2020 à 6 643 262  € en AE = CP :
 
@@ -4435,7 +4315,6 @@ L’utilisation de ces crédits a été la suivante :
 - 3 M€ afin de poursuivre le soutien aux associations locales et de pérenniser le nouveau dispositif d’information et d’accueil des femmes victimes de violences dans 40 centres commerciaux pour un montant de 0,7 M€ en 2020 ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 133 -->
 
 - 2,2 M€ (dont la levée de la réserve de précaution de 1,2 M€ du programme 137) répartis comme suit :
 
@@ -4482,7 +4361,6 @@ Les dépenses de l’action 22 s’élèvent à 4 664 517 € en AE et 5 139 36
 Un montant de 1 079 601 € en AE et 1 041 568 € en CP a été consacré à la mixité et l’entreprenariat des femmes en 2020.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces crédits contribuent au financement d’associations favorisant l’égalité professionnelle entre les femmes et les hommes, en termes d’insertion sur le marché de l’emploi, d’accès à la formation, de déroulement de carrière ou encore d’articulation entre les temps de vie professionnelle et personnelle. Ces crédits visent également à soutenir des actions de lutte contre les stéréotypes de sexe à l’école, dans l’enseignement supérieur et sur le marché du travail, à favoriser la mixité femmes-hommes dans les métiers à prédominance féminine ou masculine et à accroître le nombre de femmes créatrices d’entreprise.
 
@@ -4525,7 +4403,6 @@ Par ailleurs, dans l’objectif de faire progresser le nombre de femmes entrepre
 - Le développement d’outils financiers : mise en place de la « Garantie égalité femmes » en remplacement du Fonds de garantie pour la création, la reprise ou le développement d’entreprises à l’Initiative des femmes
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 135 -->
 
 (FGIF) qui permet une augmentation des plafonds octroyés par les banques, tant sur les garanties que sur les montants de prêts ;
 
@@ -4570,7 +4447,6 @@ Des actions variées sont mises en œuvre telles que :
 - l’expérimentation de valorisation de l’émancipation des femmes au travers d’un renforcement de la confiance en soi par le sport et la culture.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Au niveau national, dans le domaine de la culture et des médias, des subventions ont été allouées à des associations et structures qui mettent en place des actions pédagogiques et des outils déclinables sur le territoire national (concours, plateformes numériques, vidéos) visant à lutter contre les stéréotypes sexistes, à développer une culture de l’égalité et à valoriser des œuvres de femmes. Parmi ces dernières figurent le Centre audiovisuel Simone de Beauvoir (site Genrimages, interventions scolaires, formation pour enseignants), V-idéaux (site Matilda et concours Buzzons contre le sexisme), Femmes et cinéma (réalisation de courts-métrages par des lycéens et lycéennes sur le thème des violences faites aux femmes), Femmes solidaires (campagne de communication contre les violences sexistes et sexuelles pendant les festivals, accompagnement de femmes sur des événements culturels). Le festival international de films très courts reçoit également un soutien pour sa sélection de films «  Paroles de femmes » et sa plateforme de films thématisée.
 
@@ -4599,7 +4475,6 @@ Des actions en faveur de la santé des femmes sont mises en œuvre, notamment :
 - Pour des actions liées aux cancers dits féminins (Rose up, Nouvelle-Aquitaine).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 137 -->
 
 Dans le domaine sportif :
 
@@ -4628,7 +4503,6 @@ Dans le domaine des responsabilités partagées :
 - des actions de formation-action autour de l’approche budgétaire intégrée de l'égalité, en partenariat avec les services « politique de la ville ».
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -4672,7 +4546,6 @@ Les dépenses recouvrent :
 - 84 051 € en AE et 85 572 € en CP au titre des dépenses de fonctionnement courant des délégations régionales aux droits des femmes et à l’égalité (DRDFE).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 139 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4712,7 +4585,6 @@ Les dépenses recouvrent :
 ## CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4745,7 +4617,6 @@ Les dépenses de fonctionnement des administrations centrales ont également ét
 En effet, sur le plan informatique, la crise est intervenue alors que l’infrastructure informatique des ministères sociaux (qui couvre le périmètre du MSS mais aussi du MTEI en centrale comme en déconcentré et en ARS) était dans une situation très préoccupante de fragilité. Il a donc été nécessaire de financer en 2020 les mesures les plus urgentes pour garantir la totale continuité et résilience des services.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la BILAN STRATÉGIQUE jeunesse et de la vie associative Programme n° 124 143 -->
 
 Par ailleurs, le déploiement du travail à distance de la grande majorité des agents d’administration centrale (téléphonie, audio et web conférences, achat de matériel nomade, renforcement des capacités d’accès distants etc.) a généré un surcroît de dépenses considérable, permettant de doter chaque agent en équipement nomade pour garantir une totale continuité d’activité des services.
 
@@ -4776,7 +4647,6 @@ La consommation finale des crédits en hors titre 2 s’est élevée à 804,61 
 [^1]: [1] Pour la dernière année en 2020 en raison du transfert au 1er janvier 2021 des missions « jeunesse et sport » au ministère de l’éducation nationale, de la jeunesse et des sports.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4801,7 +4671,6 @@ La consommation finale des crédits en hors titre 2 s’est élevée à 804,61 
 ### INDICATEUR 3.1 Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 145 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4847,7 +4716,6 @@ Commentaires techniques
 Source des données : Direction des ressources humaines (DRH) / Département de la qualité de vie au travail, santé sécurité au travail et médecine de prévention / Mission accidents, maladies et instances médicales
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul :
 
@@ -4880,7 +4748,6 @@ Les ministères sociaux poursuivent depuis plusieurs années une politique volon
 Le taux d’emploi (uniquement les effectifs hors effort financier) provisoire est supérieur à 6 % en 2020. Pour mémoire, il était de 6,9 % en 2018 et 6,1 % en 2019. Le taux provisoire 2020 présenté n’intègre pas l’effort financier réalisé en faveur des personnes en situation de handicap (c’est-à-dire les dépenses dites déductibles). Ainsi, les résultats provisoires de la mesure du taux d’emploi légal, sur la base de la comptabilisation des seuls effectifs sont conformes aux prévisions, sur l’ensemble du périmètre santé et solidarité, sport, jeunesse et vie associative, travail et emploi.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 147 -->
 
 La part des agents de catégorie A parmi les agents en situation de handicap augmente de manière constante depuis 2017 (18,7 % en 2017, 21 % en 2018, et 25 % en 2019), tandis que 53 % des agents des ministères sociaux sont des agents de catégorie A.
 
@@ -4922,7 +4789,6 @@ Le numérateur couvre également les coûts internes (titre 2) de support et de 
 Conformément à la méthodologie interministérielle, le dénominateur est établi à partir de l’inventaire des comptes nominatifs de messagerie.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.2 – Efficience de la gestion immobilière
 
@@ -4977,7 +4843,6 @@ Source des données : Direction des achats, des finances et des services (DFAS),
 Mode de calcul : La méthode interministérielle de calcul des économies achats est définie dans la note de la direction des achats de l’État (DAE) du 19 juillet 2016. Le périmètre de cet indicateur comprend les marchés des programmes de la mission « solidarité, insertion et égalité des chances » et de la mission « travail et emploi » et ce pour les services d’administration centrale et les services déconcentrés (les directions régionales de la jeunesse, des sports et de la cohésion sociale – DRJSCS – et les directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi – DIRECCTE). Il agrège ainsi les données des deux programmes support des ministères sociaux (programmes 124 et 155) dont les achats sont très largement mutualisés. Ces modalités ont été ajustées en 2019, la conférence des achats de l’État du 19 novembre 2018 a validé de nouvelles modalités d’imputation des résultats d’efficience économique des achats publics. Le principe mis en œuvre depuis consiste, selon une logique de valorisation de la performance de l’acheteur à imputer l’économie constatée au service porteur de la démarche achat concernée et non plus au profit du service effectuant la dépense. Ainsi, une économie achat réalisée sur un marché interministériel de la Direction des achats de l’État (DAE) sera enregistrée sur le compte de la DAE et non plus sur les comptes des ministères utilisant le dit marché.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 149 -->
 
 ### INDICATEUR 2.4 – Respect des coûts et délais des grands projets
 
@@ -5033,7 +4898,6 @@ Le ratio s’établit à 2466 € dont 965 € de dépenses liées à la crise
 Hors crise sanitaire le ratio s’établit à 1501 € soit légèrement supérieur à la cible, en raison de l’impact en 2020 de restes à payer de 2019 sur la téléphonie mobile suite à un litige avec le fournisseur.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Une étude lancée en 2020 a permis de proposer une trajectoire de transformation de l’environnement bureautique, s’appuyant sur les technologies « cloud » qui sera mise en œuvre à compter de 2021. Celle-ci permettra d’améliorer substantiellement le service rendu mais nécessite un investissement en phase de transition pour le déploiement, l’investissement sur la bureautique générant par ailleurs des gains très substantiels d’efficacité dans les services.
 
@@ -5062,7 +4926,6 @@ Par ailleurs, la situation de pandémie Covid-19 a très largement touché les A
 Les services acheteurs ont pour mission essentielle de satisfaire le juste besoin au juste prix. Le présent indicateur permet de mesurer la performance économique liée à l’intervention de l’acheteur sur les procédures notifiées durant l’année budgétaire. Il ne se trouve donc pas directement corrélé à la dépense finale, laquelle dépend de décisions et de contraintes intervenant en aval de l’action de l’acheteur et de la notification du marché.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 151 -->
 
 Les objectifs d’économie achat étaient usuellement fixés sur trois ans. Or, lors de la rédaction du PAP 2019, les objectifs 2019-2021 n’ont pas été fixés par la DAE, ce qui n’avait pas permis de renseigner une prévision pour 2019, ni une cible pour 2020. Si les ministères sociaux ont légèrement dépassé les objectifs du triennal 2016-2018 (réalisés à 103,7 %), on a pu noter un certain fléchissement du résultat en 2018 corrélé à une baisse significative de l’assiette achats. Celle-ci était passée de 345 M€ en 2015 (référence ayant servi à fixer les objectifs de ce triennal) à 213 M€ en 2018, soit une baisse de 38 % sous l’effet d’une part de la réorganisation territoriale et du transfert des crédits de fonctionnement courant des DRDJSCS et des DIRECCTE de métropole vers le programme 333 « Moyens mutualisés des administrations », et d’autre part d’un effort continu de maîtrise de la dépense.
 
@@ -5099,7 +4962,6 @@ Source des données  : Direction de la recherche, des études, de l’évaluati
 Mode de calcul  : Une liste d’opérations est établie sur laquelle figurent les principales opérations statistiques régulières de la DREES, comme la réponse au questionnaire « system of health accounts » (SHA) commun à Eurostat, l’OCDE et l’OMS à échéance du 31 mai, la mise en ligne annuelle des données sur l’effectif des médecins, sous data.drees, ainsi que les données annuelles sur la retraite supplémentaire au 30 janvier ou encore le bilan annuel sur les étudiants inscrits en formations sociales au 30 décembre.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Chacune des opérations figurant sur cette liste est assortie d’un engagement précis sur une date de mise à disposition (et sur un produit disponible). À échéance, on observe, pour chacune d’entre elles, l’écart entre la date prévue et la date réelle de mise à disposition.
 
@@ -5112,7 +4974,6 @@ En 2020, la cible de 0 jour entre la date prévue et la date réelle de mise à 
 Faute de données consolidées à l’échéance prévue, certaines publications ont par exemple dû se faire ultérieurement sur la base de données provisoires. Par ailleurs, le calendrier des parutions a été impacté par l'ajout d'études liées à la crise sanitaire, qui a pu générer des retards pour d’autres publications.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 153 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -5157,7 +5018,6 @@ Faute de données consolidées à l’échéance prévue, certaines publications
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p154-t192 pages=154 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -5198,7 +5058,6 @@ Faute de données consolidées à l’échéance prévue, certaines publications
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 155 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5273,7 +5132,6 @@ Faute de données consolidées à l’échéance prévue, certaines publications
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p156-t462 pages=156 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5304,7 +5162,6 @@ Faute de données consolidées à l’échéance prévue, certaines publications
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 157 -->
 
 <!-- tableau id=p157-t175 pages=157 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5350,7 +5207,6 @@ Faute de données consolidées à l’échéance prévue, certaines publications
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p158-t164 pages=158 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -5398,7 +5254,6 @@ Faute de données consolidées à l’échéance prévue, certaines publications
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 159 -->
 
 <!-- tableau id=p159-t136 pages=159 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -5438,7 +5293,6 @@ Faute de données consolidées à l’échéance prévue, certaines publications
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5485,7 +5339,6 @@ Faute de données consolidées à l’échéance prévue, certaines publications
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 161 -->
 
 <!-- tableau id=p161-t136 pages=161 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5532,7 +5385,6 @@ Le solde des mouvements intervenus au titre de l’exercice 2020 s’élève à 
 - du programme 219, pour un montant de - 2 000 000€ pour abonder le CAS pension.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - un transfert sortant (décret n°2020-1448 du 24 novembre 2020) pour un montant de - 1 437 092€ en AE et CP à destination :
 
@@ -5573,7 +5425,6 @@ Ils s’inscrivent tous dans le cadre des refacturations de prestations informat
 - 1 000 € en AE et CP à destination du programme 156 « Gestion fiscale et financière de l'État et du service public local » au titre du marché de support Logiciels Libres.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 163 -->
 
 2.  Les mouvements entrants sont les suivants :
 
@@ -5617,7 +5468,6 @@ Les crédits de fonds de concours non consommés en 2019 ont été reportés en 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le programme 124 a bénéficié en 2020 du report de crédits budgétaires 2019 non consommés, pour un montant total de 33 246 217 € en AE et à 11 944 699 € en CP :
 
@@ -5661,7 +5511,6 @@ La loi n° 2020-1473 du 30 novembre 2020 de finances rectificatives pour 2020 a
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 165 -->
 
 #### Hors Titre 2
 
@@ -5699,7 +5548,6 @@ Pour les crédits hors titre 2, la mise en réserve s’est élevée en début d
 Dans le cadre du schéma de fin de gestion, la réserve de précaution a fait l’objet d’un dégel intégral, soit 13 039 539 € en AE et 11 908 530 € en CP.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5751,7 +5599,6 @@ Cet écart, équivalent à 0,98 % du plafond autorisé, s’explique principale
 - la réserve de précaution qui, de fait, empêche le recrutement d’environ 37 ETPT.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 167 -->
 
 La correction technique de 139,7 ETPT correspond notamment  à l’écart entre l’incidence en ETPT du schéma d’emplois 2020 (intégrant l’effet année pleine 2019) et la variation de la consommation d’ETPT, hors transferts, entre 2019 et 2020, ainsi qu’aux renforts recrutés pour la cellule de crise sanitaire. Elle réajuste également une répartition entre catégorie des transferts prévus en PLF. Pour mémoire, la majorité des transferts inscrits en PLF 2020 concernaient les CTS, relevant des catégories A administratifs et A technique.
 
@@ -5802,7 +5649,6 @@ Plusieurs facteurs expliquent cette sur exécution du schéma d'emplois :
 - un nombre de sorties supérieur à ce qui avait été prévu malgré un moindre nombre de départs en retraite.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5844,7 +5690,6 @@ La répartition par action de cette consommation 2020 est établie sur la base 
 Enfin, concernant les personnels transversaux et de soutien, la consommation d’ETPT supérieure par rapport à la prévision s’explique par le rétro-transfert des agents des SGC en gestion pour 246 ETPT, alors qu’ils étaient déduits du chiffre de LFI. Ces agents sont tous en activité sur des missions « support ».
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 169 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -5910,7 +5755,6 @@ Les prestations sociales et allocations diverses versées en 2020 s'élèvent à
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Socle Exécution 2019 retraitée
 
@@ -5935,7 +5779,6 @@ En outre, 0,35 M€ correspondent à la variation par rapport à 2019 de la ré
 Les 15,12 M€ inscrits sur ce poste correspondent à un montant exceptionnellement élevé qui s’explique par les raisons suivantes : ont été intégrées à ce poste la rémunération des agents dans le cadre du rétro-transfert lié au report de la mise en œuvre des SGC (9,8 M€), ainsi qu'une mesure de correction technique (3,24 M€) du débasage des CET (-6,13 M€), afin d’éviter un double compte car ces 3,24 M€ étaient déjà compris dans le montant total des transferts (-98 M€).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 171 -->
 
 <!-- tableau id=p171-t164 pages=171 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5986,7 +5829,6 @@ Les mesures catégorielles exécutées en 2020 comprennent :
 - la mise en œuvre d’une mesure d’alignement indemnitaire pour les stagiaires PTP, pour un montant de 0,16 M€ hors CAS Pensions.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p172-t136 pages=172 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -6016,7 +5858,6 @@ Elles se décomposent autour des cinq postes suivants :
 - 834 725 € pour le poste Autres qui correspond majoritairement à l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés (par exemple frais de transport et aménagement des postes de travail).
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 173 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6053,7 +5894,6 @@ Elles se décomposent autour des cinq postes suivants :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6106,7 +5946,6 @@ Les dépenses de fonctionnement des services portées par l’action n°10 recou
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 175 -->
 
 ### 1. Administration centrale
 
@@ -6143,7 +5982,6 @@ En effet, l’essentiel des crédits de fonctionnement courant des services déc
 - En second lieu, les crédits de fonctionnement courant des DJSCS de la Martinique, de la Guadeloupe, de Mayotte et de la Réunion ont été transférés en base en LFI 2020 au nouveau programme 354 « Administration territoriale de l’État » (fusionné avec l’ex programme 333).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Pour les services déconcentrés, la consommation constatée comprend notamment 1,2 M€ en AE et 1,1 M€ en CP au titre des dépenses liées à l’organisation logistique des sessions de concours VAE et hors VAE.
 
@@ -6188,7 +6026,6 @@ En administration centrale, en 2020, les frais de justice exécutés s’élève
 - Pour 70 880 € euros de l’indemnisation des préjudices subis par les agents des services de l’administration sanitaire, sociale, de la jeunesse et des sports (contentieux de personnels).
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 177 -->
 
 <!-- tableau id=p177-t147 pages=177 -->
 - **Titre** : PILOTAGE DE LA SÉCURITÉ SOCIALE
@@ -6241,7 +6078,6 @@ L’action n°11 regroupe les crédits dédiés aux systèmes d’information de
 - les charges d’infrastructures, sur l’ensemble du périmètre des ministères sociaux (y compris secteur travail), pour l’administration centrale et déconcentrée ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - les dépenses de bureautique, pour l’administration centrale, sur l’ensemble du périmètre des ministères sociaux (y compris secteur travail), ainsi que celles effectuées par les DJSCS situées en Outre-mer (hors Martinique) ;
 
@@ -6291,7 +6127,6 @@ Le niveau de consommation des AE se situe à un niveau supérieur à celui des C
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 179 -->
 
 La majeure partie de ces dépenses (66 773 634€ en AE et 59 895 344€ en CP) est exécutée en administration centrale par la direction du numérique (DNUM). Le solde correspond d’une part à des dépenses exécutées par les services dont le fonctionnement est toujours en 2020 porté par le programme 155, soit la Direction de la cohésion sociale, du travail, de l’emploi et de la population (DCSTEP de Saint-Pierre-et-Miquelon) et les services de la jeunesse et des sports (SJS) de Polynésie, Nouvelle-Calédonie et Wallis-et-Futuna et, d’autre part, à des erreurs d’imputation.
 
@@ -6334,7 +6169,6 @@ Les dépenses d’investissement sur l’action n° 11 s’élèvent à 2 674 6
 Les dépenses d’intervention sur l’action n° 11 s’élèvent en 2020 à 2 256 298 € en AE et CP. Il s’agit d’une subvention allouée à l’agence nationale des systèmes d’information partagés de santé (ASIP Santé) destinée au déploiement du moteur de recherche Santé.fr dans le cadre du projet « Service public d’information en santé » (SPIS). Son montant est supérieur de 1 M€ à celui indiqué en LFI, car en gestion 2020, des développements complémentaires dans le cadre de la crise sanitaire ont été financés.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -6379,7 +6213,6 @@ L’action n°12 porte l’ensemble des dépenses immobilières de l’administr
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 181 -->
 
 Ces crédits couvrent les dépenses de loyers et de charges locatives prévues dans le cadre de baux privés. En 2020 elles concernent exclusivement l’administration centrale.
 
@@ -6413,7 +6246,6 @@ Les dépenses d’acquisition et construction s’inscrivent dans le cadre du sc
 Les nouvelles dépenses engagées en 2020 dans ce cadre (1,4 M€ en AE) correspondent à des dépenses d’assistance à maîtrise d’ouvrage (accompagnement technique, juridique et contractuel) et de diverses phases d’études (environnementales, du sol, pollution etc.).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -6463,7 +6295,6 @@ Les dépenses de fonctionnement sur l’action n°14 se sont élevées en 2020 �
 Les dépenses de communication effectuées en 2020 se sont élevées 6 M€ en AE et 7,1 M€ en CP.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 183 -->
 
 L’écart (+0,5 M€ en AE et +1,6 M€ en CP) entre les crédits ouverts en LFI et la consommation s’explique par deux éléments. D’une part, par l’obtention de reports, sur l’exercice 2020, de crédits budgétaires non consommés en 2019 et, d’autre part, des redéploiements au sein du programme effectués pour financer une partie des dépenses supplémentaires résultant de la crise sanitaire.
 
@@ -6504,7 +6335,6 @@ Une étude sur les préoccupations et besoins des familles dans le cadre de la c
 - 0,07 M€ en AE et 0,03 M€ en CP pour la communication Autonomie : lancement en décembre, dans le cadre de la préparation de la réforme sur le grand âge et l'autonomie, d’une consultation citoyenne en ligne, afin recueillir les propositions du grand public sur l'amélioration de la place des personnes âgées dans la société et réalisation d’une vidéo sur les gestes barrières en Ehpad pour les résidents et leur famille.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 2 – Politiques de la jeunesse et des sports à hauteur de 0,4 M€ en AE et 0,5 M€ en CP :
 
@@ -6548,7 +6378,6 @@ Ces crédits sont portés exclusivement par la Délégation aux affaires europé
 Durant l’exercice 2020, la DAEI a travaillé presque exclusivement sur les enjeux / les effets / les impacts de cette crise à l’international à la demande notamment des deux cabinets ministériels (travail – santé), de la Task-Force benchmark et de la direction de crise.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 185 -->
 
 <!-- tableau id=p185-t145 pages=185 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6597,7 +6426,6 @@ Ces moindres dépenses ont également permis, par redéploiement au sein du prog
 S’agissant des autres dépenses d’intervention exécutées sur l’action n°15, pour un montant de 2 740 000 € en CP, la consommation des crédits se situe à un niveau très proche des montants inscrits en LFI 2020, réserve de précaution déduite. Elles correspondent au financement de contributions volontaires à différents programmes de coopération prévus par des conventions pluriannuelles, à savoir :
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - contributions entre la France et l’Organisation internationale du travail (OIT), à hauteur de 2,44 M€, dans le cadre d’un nouvel accord de partenariat signé en mars 2020 pour une période de cinq ans (2020-2024) ;
 
@@ -6645,7 +6473,6 @@ L’écart constaté (+1,3 M€ en AE) entre la prévision inscrite en LFI et l
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 187 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6692,7 +6519,6 @@ Enfin, des subventions ont été allouées à des laboratoires de recherche pour
 La valorisation de l’ensemble de ces travaux (publications, diffusion, colloques, séminaires) mais aussi l’administration du site internet ont été financées à hauteur de 0,4 M€ en AE et en CP en administration centrale et 0,05 M€ en AE et en CP en services déconcentrés.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La DREES diffuse gratuitement toutes ses publications et ses données sur son site internet. Pour améliorer l’accès à ses productions dans une optique open data, la DREES a développé en 2020 un nouveau site internet financé sur son budget informatique (cf. infra).
 
@@ -6736,7 +6562,6 @@ Cette action recouvre la subvention pour charges de service public versée aux a
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 189 -->
 
 L’écart de 12,8 M€ constaté entre les crédits inscrits en LFI et les crédits notifiés aux ARS s’explique principalement par :
 
@@ -6770,7 +6595,6 @@ L’écart de 12,8 M€ constaté entre les crédits inscrits en LFI et les cr�
 Constitués des personnels mettant en œuvre les politiques sociales et de santé, les effectifs de l’action 18 s’élèvent à 2 877 ETPT annuels, soit 37,6 % des emplois consommés en 2020.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -6821,7 +6645,6 @@ Constitués des personnels mettant en œuvre les politiques du sport, de la jeun
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 191 -->
 
 Constitués des personnels mettant en œuvre les politiques pour les droits des femmes, les effectifs de l’action 20 s’élèvent à 178 ETPT annuels, soit 2,3 % des emplois consommés en 2020.
 
@@ -6862,7 +6685,6 @@ Constitués des personnels mettant en œuvre les politiques de la ville, du loge
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p192-t145 pages=192 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6913,7 +6735,6 @@ Cette action regroupe l’ensemble des dépenses de personnel, hors masse salari
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 193 -->
 
 ### DÉPENSES DE PERSONNEL
 
@@ -6962,7 +6783,6 @@ Ils ont permis :
 Les dépenses destinées à l’accompagnement du management et des organisations se sont élevées en 2020 à 1,3  M€ en AE et 0,2 M€ en CP.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Un dispositif d’appui aux réorganisations et aux évolutions managériales en administration centrale et en services déconcentrés a été mis en place piloté par un pôle d’accompagnement du management et des organisations au sein des ministères sociaux. Il propose des accompagnements collectifs (CODIR, nouvelles structures…) ou des accompagnements individuels (bilan compétence, formations managériales, coaching). En 2020, l’action prioritaire fut essentiellement l’accompagnement de la préfiguation des nouvelles structures à venir à partir du printemps 2021. Il a pu être initié un premier accompagnement collectif auprès de 15 DRJSCS / DIRECCTE qui va être poursuivi et complété en 2021 en fonction des diagnostics réalisés.
 
@@ -6973,7 +6793,6 @@ Les écarts constatés en AE (-3,3 M €) et en CP (-6,1 M €) entre la prév
 Les dépenses d’intervention s’élèvent en 2020 à 106 205 € en AE et 112 952 € en CP et correspondent à des subventions versées à diverses associations culturelles et sportives au titre de l’action sociale, par les services déconcentrés.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 195 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -7018,7 +6837,6 @@ Sur le programme 124, des crédits ont été alloués en 2020 à des opérateurs
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L'exercice 2020 a été marqué par la crise sanitaire qui a fortement mobilisé les ARS (depuis les rapatriements de janvier 2020, jusqu'à la gestion des deux pics épidémiques au printemps et à l'automne, ainsi que la mise en œuvre de la stratégie Tester, Alerter, Protéger). Le gouvernement a décidé de renforcer temporairement les moyens des ARS afin qu'elles puissent faire face à ette mobilisation importante, en plus de leurs missions habituelles. Ainsi, un renfort de 500 ETP a été attribué aux ARS pour 10 mois (3 mois en 2020 et 7 mois en 2021). Sur 2020, ce renfort s'est traduit par une augmentation du plafond d'emploi de 125 ETPT en loi de finance rectificative de fin d'année.
 
@@ -7043,7 +6861,6 @@ En exécution, il est constaté que les ARS ont bien dépassé leur plafond init
 La réalisation du schéma d’emplois tient compte des 500 ETP en renforts sur la crise sanitaire, arbitrés par le Premier ministre à l’automne 2020.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 197 -->
 
 ## OPÉRATEURS
 
@@ -7068,7 +6885,6 @@ En 2020, du fait de la nature de leurs missions et en lien avec les préfectures
 Pour le financement de leurs dépenses de fonctionnement, les ARS perçoivent une subvention de l’État inscrite à l’action 17 du programme 124 ainsi que des contributions des régimes obligatoires d’assurance maladie déterminées par arrêté des ministres chargés de la santé, de la sécurité sociale et de l’agriculture. Ces recettes permettent de couvrir les dépenses de personnel (85 % des dépenses), ainsi que celle de fonctionnement et d’investissement (15 %). Le personnel des ARS est diversifié : il rassemble des fonctionnaires, des contractuels de droit public et des agents de droit privé régis par les conventions collectives applicables au personnel des organismes de sécurité sociale. En 2018, ces derniers représentaient 20 % des effectifs sous-plafond du groupe ARS, tandis que les contractuels de droit public et les fonctionnaires représentaient 80 % des effectifs. Concernant les fonctionnaires, 38 % sont des agents de catégorie A, 35 % de catégorie B et 26 % de catégorie C. Les effectifs comprennent des agents administratifs, mais aussi des agents relevant de corps techniques, médicaux, paramédicaux et sociaux.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2020 -->
 
 Les dépenses d’intervention des ARS sont quant à elles principalement financées soit par l’Assurance-Maladie, soit par la CNSA et sont portées par les budgets annexes des agences, via notamment le fonds d’intervention régional (FIR) et le plan d’aide à l’investissement en direction des établissements médico-sociaux (PAI).
 
@@ -7099,7 +6915,6 @@ Par ailleurs, un dialogue budgétaire semestriel avec les ARS a été mis en œu
 Le renforcement du niveau départemental des agences, afin de permettre un meilleur maillage de leur action et une plus grande proximité avec les citoyens, a été traduit en objectif stratégique dans le cadre de la nouvelle génération de contrats pluriannuels d’objectifs et de moyens (CPOM) et par des mesures visant à valoriser fonctionnellement le positionnement des directeurs des délégations départementales des ARS.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 199 -->
 
 ### Politique immobilière
 
@@ -7156,7 +6971,6 @@ Cette mutualisation de la commande publique s’inscrit dans une coopération pl
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2020 -->
 
 Le programme 162 finance des actions menées par les ARS :
 
@@ -7169,7 +6983,6 @@ Le programme 349 permet de financer des projets dans le cadre du fonds de la tra
 Le programme 157 finance deux dispositifs d’intervention (le dispositif « emplois accompagnés » et une partie des Centres Régionaux pour l’enfance et l’adolescence -CREAI) qui étaient inscrits, jusqu’au 1er janvier 2019, dans les budgets principaux des ARS. Désormais ces crédits sont intégrés au Fonds d’intervention régionale et donc pilotés via le budget annexe des ARS.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 201 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -7223,7 +7036,6 @@ L’exécution 2020 retracée en comptabilité générale conduit, sur la base d
 - par les écritures comptables concernant les provisions et les amortissements avec des dotations supérieures aux reprises.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2020 -->
 
 En dehors de la subvention pour charge de service public versée par le programme 124, les ARS perçoivent :
 
@@ -7286,7 +7098,6 @@ En dehors de la subvention pour charge de service public versée par le programm
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 203 -->
 
 <!-- tableau id=p203-t163 pages=203 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7332,7 +7143,6 @@ Le solde budgétaire corrigé passe ainsi de -24 M€ en budgétisation initial
 Il est à noter que les montants des dépenses de personnel et de fonctionnement mentionnés dans le tableau des autorisations budgétaires sont différents de ceux indiqués dans le tableau du compte de résultat. En effet, les dépenses fiscales sur rémunération sont comptées dans les dépenses de personnel en comptabilité budgétaire, tandis qu’elles font partie des charges de fonctionnement en comptabilité générale.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p204-t161 pages=204 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

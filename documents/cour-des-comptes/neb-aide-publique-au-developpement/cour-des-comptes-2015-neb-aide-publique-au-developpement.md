@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Aide publique au développement
 
@@ -81,7 +80,6 @@ Passage de la LFI à l'exécution budgétaire (en Md€ de CP) :
 2,80
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 3 -->
 
 Les dépenses de la mission par nature (en % des CP) :
 
@@ -132,7 +130,6 @@ Plafond d’emplois de la mission emplois de la mission exécutés
 [^1]: 1 800
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Synthèse
 
@@ -153,7 +150,6 @@ L’exercice de programmation, tel que rappelé par le ministère des affaires �
 Aucune sous-budgétisation n’a été constatée par les gestionnaires des deux programmes, à l’exception, notable, de subventions d’équilibre versées à l’agence Expertise France en raison du déficit de son budget initial. La gestion a toutefois été marquée par de conséquents mouvements budgétaires et le financement de dépenses exceptionnelles liées à la situation internationale. Ces dépenses ont été financées par le biais de redéploiements à partir d’économies constatées, alors que les aides budgétaires globales (ABG) ont à nouveau été réduites en 2015.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 5 -->
 
 ##### Appréciation d’ensemble
 
@@ -172,7 +168,6 @@ La mission continue de présenter un montant important de reports, tandis que le
 La tendance d’évolution des dépenses de la mission dépend par ailleurs de deux facteurs qui ont des incidences contradictoires à court terme : le respect des engagements  internationaux en matière d’APD (notamment l’objectif d’une contribution à hauteur de 0,7 % du RNB) et les contraintes budgétaires qui pèsent sur les finances publiques.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Performance
 
@@ -193,7 +188,6 @@ Recommandation n°1 : Dans le cadre d’un réaménagement de l’architecture b
 Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture budgétaire de la mission Action extérieure de l’État, créer un programme consacré aux contributions internationales obligatoires et volontaires.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 7 -->
 
 ### Sommaire
 
@@ -220,7 +214,6 @@ Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture b
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -235,7 +228,6 @@ La mission interministérielle APD ne représente toutefois qu’une partie de l
 [^1]: 1 Une activité a été créée, en cours d’exercice, au sein de l’action 2 - Coopération hors gouvernance du programme 209, afin d’intégrer les fonds dédiés à la lutte contre Ebola (40 M€ affectés par redéploiement). 2 Ces dépenses budgétaires correspondent à l’APD au sens du Comité d’aide au développement (CAD) de l’OCDE résultant des crédits budgétaires : il s’agit de l’ensemble des dépenses budgétaires, tous ministères confondus, qui peuvent être comptabilisées en APD mais aussi de tous les instruments mis en œuvre à partir d’une source budgétaire (notamment les prêts concessionnels qui seront réalisés grâce à des bonifications de prêts du programme 110).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 9 -->
 
 Les orientations de la politique d’APD sont décidées par le Comité interministériel de la coopération internationale et du développement (CICID) qui a redéfini, à l’occasion de sa réunion du 31 juillet 2013, les priorités de l’aide française. Ces orientations sont confirmées par la loi n°2014-773 du 7 juillet 2014 d’orientation et de programmation relative à la politique de développement et de solidarité internationale (LOPPDSI), qui a précisé les objectifs stratégiques de la France en matière d’APD.
 
@@ -264,7 +256,6 @@ La rigidité des dépenses de la mission, correspondant pour l’essentiel à de
 [^3]: 3 Ce plafond correspond à une part du produit de la taxe sur les transactions financières (25 % dans la limite d’un montant de 140 M€ en 2015) et au produit de la taxe de solidarité sur les billets d’avion (plafonné à 210 M€ à partir de 2015). La part des produits des taxes excédant leurs plafonds respectifs est affectée au budget général de l'État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les marges de manœuvre du programme 110 sont réduites, dans la mesure où une très grande partie des dépenses peut être considérée comme obligatoire (924,5 M€ correspondant à des engagements internationaux, soit 93,5 % du programme en exécution)4. Pour autant et pour la même raison, les risques de dérapage peuvent être considérés comme d’autant plus faibles puisque le niveau de la majorité des dépenses est fixé par des engagements antérieurs. Le faible volet de dépenses « pilotables » est notamment constitué d’aides à destination des partenaires africains de la France (aides budgétaires globales – ABG, 32 M€ en LFI contre 20 M€ en exécution 2015). Par ailleurs, la gestion du programme a été marquée par un engagement non prévu pour couvrir les bonifications du prêt de l’AFD pour le compte de l’État au Fonds vert pour le climat (115 M€). Il traduit l’engagement de la France dans le cadre des objectifs affichés lors de la COP21, mais les attentes en termes de résultat de ce fonds, qui ne se substitue pas à d’autres dispositifs, multilatéraux5 comme bilatéraux6, dont les finalités semblent équivalentes, devront être précisées. La DG Trésor précise qu’une réflexion sur la complémentarité des fonds doit être menée, même s’ils ont déjà, selon elle, des rôles différenciés, le Fonds vert ayant pour sa part vocation à devenir le principal fonds consacré au financement de la transition des pays en développement vers des économies sobres en carbone. Le souci de rationalisation constituerait à ce titre une préoccupation constante de la DG Trésor, notamment lors des négociations de reconstitution des fonds multilatéraux7.
 
@@ -273,7 +264,6 @@ La programmation du programme 209 est également contrainte par la nature de ses
 [^4]: 4 La notion de rigidité des dépenses doit être relativisée, ces dépenses n’étant pas toutes obligatoires, stricto sensu, au sens budgétaire. Certaines ne sont que contraintes politiquement, et pourraient être revues à la baisse dans le cadre de renégociations des contributions de la France (programme 110 – 130 M€ d’AE renégociables en 2015) ou d’arbitrages sur certaines lignes de dépenses discrétionnaires (programme 209 – 828,4 M€). 5 Fonds pour l’environnement mondial (FEM), Fonds français pour l’environnement mondial (FFEM), Protocole de Montréal. 6 Notamment dans le cadre du co-bénéfice climat de l’AFD et du FFEM. 7 Dans ce cadre, la part de financement dédiée au climat au sein du FEM a été sensiblement réduite à l’occasion de sa reconstitution (négociée en 2014, avec un engagement budgétaire intervenu en 2015 pour la période 2015-2018) et son action recentrée sur une catégorie plus limitée d’actions, afin que celles-ci soient bien complémentaires à celles du Fonds vert. Cette question se posera à nouveau dans le cadre de la préparation de la prochaine reconstitution du FEM (engagement budgétaire en 2019) ou de celle du Fonds vert qui pourrait intervenir en 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 11 -->
 
 La gestion 2015 a toutefois été marquée par un versement au FED réduit par rapport à la LFI (-105,7 M€), en raison, d’une part, de la révision du montant appelé par la Commission européenne compte tenu du ralentissement des décaissements des projets (39,1 M€) et, d’autre part, de l’utilisation d’une facilité transitoire (66,6 M€)8. Cette économie de constatation a permis d’honorer l’engagement de 50 M€ en faveur des réfugiés9 et de diminuer le besoin de dégel nécessaire en fin de gestion.
 
@@ -282,7 +272,6 @@ La Cour, lors de l’examen des exercices 2013 et 2014, souhaitait connaître le
 [^8]: 8 Lors du Conseil européen du 14 décembre 2015, les contributions engagées dans le cadre des 8ème, 9ème et 10ème FED non consommées au moment de l’entrée en vigueur du 11ème FED ont été comptabilisées. La France a décidé d’utiliser le solde constaté (66,6 M€) dans le cadre de sa contribution au FED de 2015. 9 Engagement du président de la République de verser une aide de 100 M€ sur deux ans, pris lors de l’Assemblée générale des Nations-unies le 28 septembre 2015. 10 En 2014, des actions ont notamment été engagées au Mali, au Sénégal et aux Comores, dans le cadre de conventions signées avec ces États (sources : PAP / RAP 2014). Ces accords relatifs à la gestion concertée des flux migratoires et au développement solidaire ont permis d’intervenir dans trois directions : soutenir le potentiel de solidarité et d’investissement des migrants ; renforcer les capacités des pays du Sud à intégrer la mobilité et la migration dans leurs stratégies de développement ; contribuer aux dialogues internationaux et à la production de connaissances en matière de mobilité, migration et développement. 11 La lettre plafond du Premier ministre du 24 juillet 2014 a décidé la suppression de dépenses nouvelles relevant du co-développement dans le cadre de la rationalisation des dispositifs d’intervention. Les engagements au titre des conventions antérieures ont été couverts par redéploiement à hauteur de 0,6 M€ en AE et 1,3 M€ en CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La cohérence entre les deux programmes 110 et 209 doit être assurée par la coordination entre la DG Trésor et le MAEDI, principalement au sein du co-secrétariat du CICID qui se réunit pour échanger sur les orientations stratégiques et leurs modalités de mise en œuvre. Cette coordination stratégique n’a pas de traduction budgétaire majeure puisque les instruments sont gérés de manière indépendante par les deux administrations12. Les relations budgétaires se matérialisent toutefois dans la gestion commune du FSD.
 
@@ -291,7 +280,6 @@ Enfin, il convient de signaler que la mission a une nouvelle fois financé des d
 [^12]: 12 La spécialité de chacun explique la répartition des outils (notamment : DG Trésor sur les aspects économiques et financiers, les entreprises et le secteur climat/environnement ; MAEDI sur la politique étrangère, les dons-projets, la santé et le FED).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 13 -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -320,14 +308,12 @@ La mission a été exécutée à hauteur de 98,9 % (AE) et 94,9 % (CP) des créd
 92,7 % des crédits ouverts en LFI ont été consommés en AE sur le programme 209, 94,0 % en CP. Cette sous-exécution résulte de la mise en réserve et des mouvements intervenus en gestion. Le MAEDI a rencontré plusieurs aléas politiques et événements extérieurs qui ont eu des conséquences sur l’exécution : 50 M€ ont été versés à des organismes internationaux au titre de contributions volontaires en faveur des réfugiés et 40 M€ en faveur de la lutte contre Ebola ; 30 M€ de crédits ont été ouverts en LFR pour un versement à UnitAid13. Dans le cadre de la phase de contradiction de la présente note d’analyse de l’exécution budgétaire, la Cour a demandé au ministère de lui préciser les raisons de l’ouverture de ces crédits sur le budget de la mission, ainsi que le caractère exceptionnel ou non de ce financement qui s’ajoute aux financements existants et issus du FSD. Le MAEDI n’a pas répondu sur ce point.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La consommation des AE du programme 11014 est supérieure aux crédits inscrits en LFI, en raison d’un engagement à hauteur de 115 M€ pour couvrir les bonifications du prêt de l’AFD pour le compte de l’État au Fonds vert pour le climat15. 96,3 % des crédits disponibles en CP ont par ailleurs été consommés sur le programme. Cette sous-consommation s’explique, d’une part, par le report de la dépense relative au traitement de la dette de la Somalie (55,8 M€)16. Elle trouve aussi son origine, d’autre part, dans des bonifications relatives aux prêts de l’AFD aux États étrangers qui n’ont pas pu être versées en fin d’année (21,2 M€)17. Des reports vers 2016 sont demandés (63 M€ en AE et 81 M€ en CP).
 
 13 Ces crédits s’ajoutent à ceux versés depuis le FSD, portant la contribution au titre de l’année 2015 à 100 M€, conformément à l’engagement présidentiel de rétablir la contribution française après une diminution en 2014 en raison de l’épidémie Ebola. 14 La DG Trésor souligne un problème récurrent résultant de la consommation présentée dans Chorus : ce dernier retranche systématiquement les apurements d’AE au titre d’années antérieures à la consommation de l’année n, ce qui fait apparaître des différences avec la consommation réelle d’AE (0,25 M€ en 2015, 7M€ en 2014). 15 Le président de la République s’est engagé, lors de l’Assemblée générale des Nations unies de septembre 2014, à contribuer à hauteur d’1 Md$ au Fonds vert entre 2015 et 2018 (774 M€), composé de 432 M€ sous forme de dons et d’un prêt concessionnel de 285 M€ avec un "coussin" associé de 57 M€ de dons. L’engagement de ce prêt, qui sera réalisé en 2017, a été effectué fin 2015 en lien avec la COP21 (grâce au report de 95 M€ de 2014 à 2015 et 20 M€ d’AE prévues en LFI). 16 Cette dépense est à l’origine des principales AE affectées non engagées du programme. Compte-tenu de la situation dans ce pays, la dépense n’a pas pu être exécutée et les crédits ont été reportés à 2016. 17 La prévision exacte de consommation de ces dépenses ne peut pas être connue à l’avance et dépend du rythme d’avancement des projets. Afin de respecter la norme de dépense, le paiement d’une facture de 4,5 M€ a par ailleurs été rejeté en fin d’année.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 15 -->
 
 #### 1.2 L’évolution des dépenses de la mission
 
@@ -352,7 +338,6 @@ Les crédits du programme 209 marquent un certain recul, en raison notamment de 
 [^18]: 18 Passage de 1 109,9 M€ de CP en LFI 2014 à 1 026,6 M€ de CP en LFI 2015, résultant notamment de la modification des modalités de versement de la contribution à l’AID (-77 M€) et de la contraction des ABG (-28 M€), en partie compensées par ailleurs. 19 La baisse de 1,2 Md€ en 2015 est essentiellement due à la baisse enregistrée par l’Association internationale de développement (AID) et par le Fonds africain de développement (FAD) : 1 014,6 M€ et 380,9 M€ engagés en 2014 pour 3 ans. 20 En raison principalement de la reconstitution du Fonds pour l’environnement mondial (+200,7 M€), du Fonds français pour l’environnement mondial (+90 M€) et des bonifications du Fonds vert pour le climat (+115 M€). 21 Notamment : économie de constatation au titre des C2D ; baisse des crédits versés aux fonds fiduciaires et à l’AFPAK.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour l’ensemble de la mission, les crédits prévus en LFI 2015 hors CAS Pensions (2,774 Md€) sont légèrement supérieurs au plafond prévu par la LPFP pour les années 2014 à 2019 (2,77 Md€) mais inférieurs en exécution (2,634 Md€). La mise en œuvre de la norme de dépense conduit nécessairement à un arbitrage entre l’engagement d’une contribution française à l’APD de 0,7 % du RNB, encore jamais atteinte22, et la mise en œuvre des mesures d’économie générale en faveur du redressement des finances publiques.
 
@@ -367,7 +352,6 @@ Dans ce cadre contraint, les ministères indiquent que la programmation intègre
 [^22]: 22 La contribution prévisionnelle totale de la France à l’APD s’élève à hauteur de 8,05 Md€ en 2015, soit 0,37% du RNB (source : document de politique transversale annexé au projet de loi de finances pour 2016). Le chiffre préliminaire d’APD 2015 sera rendu public par le CAD de l’OCDE en avril 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 17 -->
 
 Les indicateurs de performance ne jouent qu’un rôle indirect dans la programmation dans la mesure où ils traduisent des priorités stratégiques de la politique d’APD telles que décrites dans la LOPPDSI.
 
@@ -378,7 +362,6 @@ Concernant les contributions volontaires du programme 209, il peut être envisag
 [^23]: 23 Les reconstitutions de fonds multilatéraux et les engagements juridiques associés sont pluriannuels et négociés souvent avant même l’année d’engagement budgétaire. Ainsi, les premières reconstitutions post-adoption de la LOPPDSI n’ont pas encore eu lieu. À titre d’exemple, la première est prévue en 2016 pour le Fonds asiatique de développement, dont la contribution sera réduite de moitié (46 M€ d’AE prévues en LFI 2016) conformément aux orientations stratégiques qui donnent la priorité à l’Afrique et à la Méditerranée. 24 Avis du CBCM sur le programme 209, 17 mars 2015. 25 La problématique de la couverture du risque de change doit être rapprochée de celle rencontrée par la mission Action extérieure de l’État, également mise en œuvre par le MAEDI.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Comme à l’occasion de son contrôle récent des contributions internationales de la France27, la Cour recommande également la création d’un programme consacré aux contributions obligatoires et volontaires pour en améliorer la programmation et la visibilité (cf. 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2015). La création de ce programme s’intégrerait dans le cadre d’un réaménagement de l’architecture budgétaire de la mission Action extérieure de l’État qui regrouperait l’ensemble des contributions versées par le MAEDI28.
 
@@ -393,7 +376,6 @@ En comptabilité générale de l’État, la partie non versée de la contributi
 [^26]: 26 Les contributions internationales de la France 2007-2014, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, octobre 2015. 27 Les contributions internationales de la France 2007-2014, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, octobre 2015. 28 Note d’analyse de l’exécution budgétaire de la mission Action extérieure de l’État.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 19 -->
 
 #### 1.4 La gestion infra-annuelle des crédits
 
@@ -410,7 +392,6 @@ Ces mouvements ont été suivis d’une annulation par décret d’avance du 27 
 [^29]: 29 30 M€ (AE=CP) ont été mis en réserve en cours de gestion, correspondant à une économie de constatation sur la ligne des C2D (décret du 17 avril 2015). 30 Il n’y a pas eu de gel sur les FSP "Muskoka", le gel ayant porté sur la totalité de l’enveloppe FSP dont ils relèvent et ayant impacté les projets hors "Muskoka". 31 La DG Trésor relève que l’application de la réserve légale sur les crédits votés en LFI demeure problématique compte-tenu de la part élevée de dépenses obligatoires.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 1.4.2 Les mouvements budgétaires
 
@@ -429,7 +410,6 @@ Si le programme 110 n’a pas été affecté par la LFR du 29 décembre 2015, ce
 [^32]: 32 D’autres dispositifs sont susceptibles de faire l’objet d’une régulation en cours de gestion : le Fonds d’étude et d’aide au secteur privé (FASEP) ou encore les crédits pour les évaluations préalables ou relevant de l’aide au développement. 33 Il s’agit du total des transferts du programme 209, y compris le titre 2, le montant des transferts exclusivement au titre des crédits Ebola s’étant élevé à 10,01 M€. 34 Au total, le programme a fait l’objet d’un rétablissement de 5,2 M€ de crédits non utilisés et reversés par divers organismes dans le cadre de la lutte contre Ebola. Le solde a permis de renforcer les actions menées par la « Task Force Ebola ».
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 21 -->
 
 Des dépenses imprévisibles ont également été réalisées grâce à des redéploiements (en faveur des réfugiés grâce à un moindre versement au FED ; contributions exceptionnelles pour les Territoires palestiniens35 et le Centre pour l’intégration en Méditerranée ; subvention à l’association « Énergies pour l’Afrique »).
 
@@ -446,7 +426,6 @@ La régulation budgétaire intervenue en 2015 n’a pas eu d’effet sur le pilo
 [^35]: 35 En contrepartie du financement de cette dépense par le programme 110, le programme 209 a contribué à hauteur de 8 M€ à la contribution française au FFEM.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les cibles d’exécution du programme ont été fixées à 1 470 M€ en AE et 1 437 M€ en CP (hors titre 2), auxquels s’ajoutent 25,96 M€ de reports36. L’écart constaté en CP de 1,6 M€ par rapport à la cible s’explique principalement par une sous-exécution sur les FSP en raison, en partie, de la tenue tardive du comité de sélection des projets.
 
@@ -457,7 +436,6 @@ Les cibles d’exécution du programme 110 en fin de gestion ont été fixées �
 [^36]: 36 Le montant des reports négociés en fin de gestion incluait 12,4 M€ de transfert destiné au ministère de la défense, au titre de la lutte contre Ebola. Le ministère de la défense ayant finalement bénéficié d’une ouverture de crédits en fin de gestion, les crédits bloqués au programme 209 ne font plus l’objet d’une demande de reports et devraient être annulés par la loi de règlement.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 23 -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -482,7 +460,6 @@ En 2013, le rebasage des crédits avait conduit à une meilleure programmation d
 Le plafond d’emplois de la mission s’établit à 2 065 ETPT  prévus en 2015 contre 2 162 en 2014, soit une baisse de 97 ETPT. Cette évolution résulte de la diminution de 49 ETPT au titre du schéma d’emplois, d’une correction technique du plafond à hauteur de -50 ETPT et d’un transfert de 2 ETPT prévu en gestion. Pour 2015, l’effort de réduction s’est porté essentiellement sur la catégorie G3 (CDD en administration centrale et à l’étranger).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’exécution s’établit à 1 927 ETPT. Cette année encore, il ne serait pas possible de chiffrer le montant de masse salariale économisée correspondant à ces suppressions37.
 
@@ -516,7 +493,6 @@ L’exécution s’établit à 1 927 ETPT. Cette année encore, il ne serait pas
 [^37]: 37 Note d’analyse de l’exécution budgétaire de la mission Action extérieure de l’État. 38 A l’occasion de son rapport annuel 2015, la Cour avait recommandé la suppression du coûteux réseau des trésoreries auprès des ambassades de France. Pour mémoire, le ministère des finances et des comptes publics disposait alors d’un réseau de 16 trésoreries à l’étranger, principalement situées en Afrique, dans quelques capitales européennes, aux États-Unis et en Chine. À côté de ce réseau, l’essentiel des dépenses de l’État à l’étranger était pris en charge par 193 régies, placées directement auprès des ambassades.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 25 -->
 
 Pour le programme 110, on constate un écart entre les crédits ouverts en LFI et les dépenses exécutées (-12 %). Cette sous-consommation est due principalement à une moindre rémunération de l’AFD (liée au montant plus faible des ABG dont la mise en œuvre lui est confiée par l’État), ainsi qu’à une moindre consommation de crédits au titre des évaluations relevant des projets d’aide. Cette baisse des dépenses de fonctionnement résulte donc mécaniquement d’une baisse des dépenses d’intervention, alors que des mesures volontaristes d’économies ne pourraient avoir, selon la DG Trésor, qu’un effet mineur sur le programme, dont les dépenses de fonctionnement ne représentent que 0,6 % des dépenses.
 
@@ -540,7 +516,6 @@ Les dépenses d’intervention représentent 90 % de la mission. Les principaux 
 [^39]: 39 La sur-exécution s’explique selon le MAEDI par : la subvention d’équilibre de 0,9 M€ versée à Expertise France, non programmée en LFI ; le dégel obtenu au titre de la rémunération de l’AFD (2,16 M€) et du loyer de la Maison de la Francophonie (0,44 M€) ; erreurs d’imputation dans la saisie des dépenses par les postes (1,5 M€). 40 Crédits destinés à des institutions multilatérales de développement. En 2015, participation au groupe de la Banque mondiale et au Fonds monétaire international (322,7 M€ en CP), aux groupes des Banques régionales (177,3 M€ en CP) ; contribution aux fonds sectoriels (35,00 M€ en AE et 11,60 M€ en CP).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Sur le programme 209, la différence entre la consommation et les prévisions de la LFI s’explique par la combinaison de plusieurs facteurs : l’utilisation de la facilité transitoire (66,6 M€) pour minorer le dernier appel au FED compensée par des charges nouvelles (50 M€ en faveur des réfugiés et redéploiement pour couvrir les dépenses programmées), le dégel de 17,8 M€ en AE et 41,5 M€ en CP, l’ouverture de 30 M€ de crédits dans le cadre de la contribution à UnitAid.
 
@@ -561,7 +536,6 @@ La trajectoire à la baisse des dépenses pour le programme 209 s’explique par
 Dans son avis sur la programmation 2015 du programme 209, le CBCM constatait toutefois que, malgré l’importance des dépenses discrétionnaires, « le responsable de programme n’envisage aucune économie sur ses crédits d’intervention pouvant constituer une alternative à un dégel de la réserve  » pour assurer le financement du programme. Il constate néanmoins « un certain effort de priorisation sur les contributions volontaires » dont l’impact est toutefois annulé par la hausse des taux de change.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 27 -->
 
 <!-- tableau id=p027-t187 pages=27 -->
 | Programme 110 (M€) | Exéc. 2013 | Exéc. 2014 | LFI 2015 | Exéc.2015 |
@@ -588,14 +562,12 @@ L’AFD et Expertise France ne sont pas considérées juridiquement comme des op
 [^41]: 41 Groupement d’intérêt public « Ensemble pour une solidarité thérapeutique hospitalière en réseau » qui intervient dans le domaine de la santé.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### 2.5 Les dépenses fiscales
 
 La mission comporte une seule dépense fiscale dont le coût budgétaire est imputé au programme 110 (Art.125 A du CGI) et est estimé à 0,88 M€ en 2014, 2015 et 2016. D’après la DG Trésor, cette dépense ne fait pas l’objet d’une revue ou d’une stratégie de réduction.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 29 -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -612,7 +584,6 @@ La tendance à moyen et long termes des dépenses de la mission dépend des enga
 Sur le programme 110, les reports demandés s’élèvent à 63 M€ en AE et 81 M€ en CP. Les restes à payer au 31 décembre 2015 sont estimés à 5,7 Md€. Au titre des AE restant à couvrir, les échéanciers de CP s’élèvent à 990,8 M€ pour 2016 (dont 4,6 M€ de charges à payer), 818,4 M€ pour 2017, 447,0 M€ pour 2018. Pour le programme 209, le montant des reports demandés s’élèvent à 54,1 M€ en AE et 19,6 M€ en CP. Les restes à payer au 31 décembre 2015 s’établissent quant à eux à 981,3 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le DG Trésor rappelle que, par construction, les mécanismes de reconstitution des fonds internationaux fonctionnent sur la base d’engagements pluriannuels, avec des échéanciers établis à l’avance42. Par ailleurs, les prêts aux États étrangers sont réalisés sur une durée allant jusqu’à 25 ans, avec parfois un délai de grâce de 10 ans. Les décaissements de CP peuvent débuter bien après l’engagement des AE accordées à l’AFD pour octroyer ses projets qui s’étalent sur une très longue période43. Par conséquent, l’existence de restes à payer très importants sur le programme 110 ne reflète pas tant une difficulté à maîtriser les dépenses que la nature pluriannuelle de certains dispositifs du programme qui financent des engagements de développement sur le long terme.
 
@@ -625,14 +596,12 @@ En 2015, la revue des indicateurs a conduit à la suppression de deux indicateur
 [^42]: 42 C’est le cas des deux postes les plus importants du programme en CP qui représentent plus de 30 % des AE restant à couvrir (dotations à l’AID et au Fonds africain de développement – FAD). 43 Cela concerne les bonifications de prêts aux États étrangers de l’AFD qui représentent près de 43 % des AE restant à couvrir. 441.2 – Répartition des engagements multilatéraux selon les priorités sectorielles françaises et 2.2.3 – Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec participation d'au moins une entreprise française. 45 Par exemple, pour le programme 110 : la détermination de cibles pour l’indicateur 1.1 – Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires est rendue délicate par le fait que son évolution est déterminée par les décisions des différentes institutions que la France, par définition, ne maîtrise pas.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 31 -->
 
 Comme la Cour avait à nouveau pu l’observer en 2014, l’utilisation des objectifs et indicateurs reste limitée et n’intervient pas directement dans les choix budgétaires. Ceux-ci contribuent plus à l’information du respect de certains objectifs de l’APD, au sein du cadre stratégique déclinant les objectifs généraux du CICID et de la LOPPDSI, qu’à la budgétisation qui reste déterminée par les négociations politiques et diplomatiques internationales.
 
 On peut toutefois relever, comme en 2014, que la réalité de la performance a pu être appréciée dans le détail de certains projets et opérations financés. À ce titre, le MAEDI a à nouveau conduit plusieurs évaluations sur les instruments du programme 209 (FSP, contribution à l’OIF, revue politique du C2D en partenariat avec l’AFD et la DG Trésor), tout comme la DG Trésor pour les instruments du programme 110 (contribution au FAD, évaluation de l’aide budgétaire au Burundi, projets FASEP). La Cour souligne l’intérêt de systématiser les évaluations des contributions relevant de la mission, afin de pouvoir les prendre en compte dans le cadre de la définition des allocations prioritaires de ressources, notamment au moment du réengagement des contributions internationales et de la reconstitution des fonds multilatéraux.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ## 4 Les recommandations de la Cour
 
@@ -647,7 +616,6 @@ Recommandation n°1 : Dans le cadre d’un réaménagement de l’architecture b
 Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture budgétaire de la mission Action extérieure de l’État, créer un programme consacré aux contributions internationales obligatoires et volontaires.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 33 -->
 
 ###### Annexe n° 1 : Exécution de la mission
 
@@ -688,7 +656,6 @@ Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture b
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t194 pages=34 -->
 - **Titre** : 3. Exécution par action et sous-action
@@ -725,7 +692,6 @@ Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture b
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 35 -->
 
 <!-- tableau id=p035-t208 pages=35 -->
 - **Titre** : 4. Exécution du titre 2 CAS et hors CAS
@@ -746,7 +712,6 @@ Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture b
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Annexe n° 2 : Les dépenses d’interventions
 
@@ -795,7 +760,6 @@ Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture b
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 37 -->
 
 <!-- tableau id=p037-t222 pages=37 -->
 - **Titre** : 2. Les dépenses d’intervention du programme 209

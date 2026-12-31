@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -114,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances aux collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -165,7 +163,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46.
 Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, article 25.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Avances aux collectivités territoriales Présentation du compte Mission 9 -->
 
 ##### OBJET
 
@@ -178,7 +175,6 @@ Ce compte de concours financiers est composé de trois sections :
 - la troisième section retrace, en dépenses et en recettes, les versements et les remboursements d’avances remboursables au titre des droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités territoriales ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -193,7 +189,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 - les avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 (programme 834).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Avances aux collectivités territoriales Mission 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -224,7 +219,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -260,7 +254,6 @@ Depuis 2021, la nomenclature des recettes du programme 833 est modifiée. Elle s
 - 05 – cette ligne regroupe certaines recettes telles que la taxe sur les surfaces commerciales (TASCOM), la taxe intérieure sur la consommation des produits énergétiques (TICPE) relative à la compensation des dépenses de RMI/RSA et les frais de gestion de la fiscalité locale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Avances aux collectivités territoriales Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -288,7 +281,6 @@ Depuis 2021, la nomenclature des recettes du programme 833 est modifiée. Elle s
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités territoriales Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -318,7 +310,6 @@ Depuis 2021, la nomenclature des recettes du programme 833 est modifiée. Elle s
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Avances aux collectivités territoriales Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -345,7 +336,6 @@ Depuis 2021, la nomenclature des recettes du programme 833 est modifiée. Elle s
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -358,7 +348,6 @@ Responsable du programme n° 832 : Avances aux collectivités et établissement
 Ce programme permet à l’État d’aider diverses collectivités qui connaissent des difficultés momentanées de trésorerie. Le programme retrace l’ensemble des opérations entrant, sous certaines conditions, dans le cadre des avances aux collectivités territoriales et établissements publics locaux.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Avances aux collectivités et établissements publics, et à la Nouvelle-Présentation des crédits et des dépenses fiscales Programme n° 832 Calédonie 19 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -387,7 +376,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p020-t226 pages=20 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -418,7 +406,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Avances aux collectivités et établissements publics, et à la Nouvelle-Justification au premier euro Programme n° 832 Calédonie 21 -->
 
 ## Justification au premier euro
 
@@ -437,7 +424,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -473,7 +459,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Avances aux collectivités et établissements publics, et à la Nouvelle-Justification au premier euro Programme n° 832 Calédonie 23 -->
 
 ### Justification par action
 
@@ -513,7 +498,6 @@ La durée de ces avances ne peut pas excéder deux ans, renouvelable une fois, s
 Le taux d’intérêt des avances est généralement le taux moyen des emprunts d’État (TME) publié par la Caisse des dépôts et consignations pour les prêts à court terme, majoré de deux points en cas de renouvellement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Justification au premier euro PLF 2023 -->
 
 #### ACTION
 
@@ -552,7 +536,6 @@ L’article 34 de la loi n° 53-1336 du 31 décembre 1953 habilite le ministre 
 Aucun crédit n’est ouvert en 2023 au titre de cette action.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Avances aux collectivités et établissements publics, et à la Nouvelle-Justification au premier euro Programme n° 832 Calédonie 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : ACTION 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
@@ -578,7 +561,6 @@ Aucun crédit n’est ouvert en 2023 au titre de cette action.
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -615,7 +597,6 @@ En 2014, deux actions nouvelles ont été créées pour retracer les décisions 
 Enfin, ce programme, dont le directeur général des finances publiques est responsable, est mis en œuvre à l’échelon local, les avances attribuées étant mises à disposition des bénéficiaires par les responsables des directions régionales et départementales des finances publiques.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Présentation stratégique Programme n° 833 29 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -628,7 +609,6 @@ Enfin, ce programme, dont le directeur général des finances publiques est resp
 ##### INDICATEUR 2.1 : Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -667,7 +647,6 @@ Par ailleurs, depuis le mois de juin 2022, un processus automatisé permet d’a
 Enfin, le dernier taux observé en 2021 étant supérieur à 93 %, l’objectif pour 2022 et le années suivantes est de 100 %.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Objectifs et indicateurs de performance Programme n° 833 31 -->
 
 #### OBJECTIF
 
@@ -704,7 +683,6 @@ Par ailleurs, depuis juin 2022, un processus automatisé permet d’assurer à u
 Enfin, le dernier taux observé (2021) étant supérieur à 98 %, l’objectif pour 2022 et les années suivantes est de 100 %.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -745,7 +723,6 @@ Enfin, le dernier taux observé (2021) étant supérieur à 98 %, l’objectif 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Présentation des crédits et des dépenses fiscales Programme n° 833 33 -->
 
 <!-- tableau id=p033-t226 pages=33 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -776,7 +753,6 @@ Enfin, le dernier taux observé (2021) étant supérieur à 98 %, l’objectif 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -795,7 +771,6 @@ Enfin, le dernier taux observé (2021) étant supérieur à 98 %, l’objectif 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 35 -->
 
 ### Dépenses pluriannuelles
 
@@ -831,7 +806,6 @@ Totaux 124 824 461 557 0 0 0
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -867,7 +841,6 @@ Ces prélèvements, représentant un montant global de 7 Md€ environ, sont sa
 Une description des principaux prélèvements sur fiscalité est présentée au sein du jaune budgétaire « Transferts financiers de l’État aux collectivités territoriales » annexé au projet de loi de finances pour 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 37 -->
 
 <!-- tableau id=p037-t156 pages=37 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -907,7 +880,6 @@ Le montant prévu à l’action 1 est la traduction de l’ensemble de ces diver
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p038-t156 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -949,7 +921,6 @@ Le montant des crédits à verser au titre de cette action, incluant la TICPE ve
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 39 -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, la loi de finances pour 2014 a mis en place un dispositif de compensation péréquée (DCP) visant à contribuer au financement par les conseils départementaux des allocations individuelles de solidarité (AIS). Alimenté chaque année par le transfert aux départements du montant correspondant aux frais de gestion de la taxe foncière sur les propriétés bâties (TFPB) perçu l’année précédente par l’État, le DCP comprend une part «  compensation » (70 %), répartie en fonction des restes à charges des départements en matière d’AIS, et une part «  péréquation » (30 %), répartie en fonction d’un indice synthétique calculé sur la base de la proportion des bénéficiaires des AIS et du revenu par habitant de chaque département.
 
@@ -985,7 +956,6 @@ Ces ressources sont réparties entre les régions au prorata de ce que chacune d
 Jusqu’en 2020, les ressources fiscales dynamiques correspondaient aux frais de gestion perçus par l’État au titre de la taxe d’habitation (TH), de la cotisation foncière des entreprises (CFE) et de la cotisation sur la valeur ajoutée des entreprises (CVAE).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLF 2023 -->
 
 A compter de 2021, dans le cadre de la suppression de la TH sur les résidences principales prévue par la loi de finances pour 2020, les frais de gestion perçus au titre de cette taxe et revenant aux régions sont remplacés par une dotation de l’État au profit de ces collectivités. Le montant de cette dotation (300  M€ environ) est égal au montant des frais de gestion de TH perçu en 2020 par chaque région.
 
@@ -1000,7 +970,6 @@ A compter de 2023, dans le cadre de la suppression de la CVAE prévue par le pro
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1029,7 +998,6 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Objectifs et indicateurs de performance Programme n° 834 43 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1078,7 +1046,6 @@ La loi prévoit que les avances font l’objet d’un remboursement par chaque c
 Néanmoins, en raison de la baisse très limitée des DMTO en 2020, il s’avère que certains départements ont remboursé spontanément leurs avances dès fin 2020 / début 2021.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Objectifs et indicateurs de performance PLF 2023 -->
 
 Par ailleurs, compte tenu des données définitives de 2020, il s’avère que la majorité des départements n’étaient pas éligibles à ce dispositif d’avances remboursables et, de fait, les avances indues ont été remboursées au cours de 2021. In fine, seules 4 collectivités sont réellement éligibles au dispositif de l’article 25 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificatives de 2020 pour un total de 54,9  M€. Le remboursement des avances de DMTO constatées au 31/12/2021 pour ces collectivités sera mis en œuvre dès 2022 sous réserve des conditions posées à l’article de l’article 4 du décret n° 2020-1190 du 29 septembre 2020 pris pour l’application de,l’article 25 précité.
 
@@ -1087,7 +1054,6 @@ Par ailleurs, compte tenu des données définitives de 2020, il s’avère que l
 Compte tenu du faible montant restant à rembourser (54,9 M€), le taux de remboursement est estimé à 100 % dès 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les Présentation des crédits et des dépenses fiscales conséquences économiques de l'épidémie de covid-19 Programme n° 834 45 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1112,7 +1078,6 @@ Compte tenu du faible montant restant à rembourser (54,9 M€), le taux de rem
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p046-t226 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1133,7 +1098,6 @@ Compte tenu du faible montant restant à rembourser (54,9 M€), le taux de rem
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Justification au premier euro Programme n° 834 47 -->
 
 ## Justification au premier euro
 
@@ -1149,7 +1113,6 @@ Compte tenu du faible montant restant à rembourser (54,9 M€), le taux de rem
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1185,7 +1148,6 @@ Compte tenu du faible montant restant à rembourser (54,9 M€), le taux de rem
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Justification au premier euro Programme n° 834 49 -->
 
 ### Justification par action
 

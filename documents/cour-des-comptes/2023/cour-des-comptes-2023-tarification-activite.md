@@ -34,7 +34,6 @@ Le présent document, qui a fait l’objet d’une contradiction avec les destin
 a été délibéré par la Cour des comptes, le 30 juin 2023
 
 <!-- p. 2 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 # TABLE DES MATIÈRES
 
@@ -74,7 +73,6 @@ a été délibéré par la Cour des comptes, le 30 juin 2023
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 <!-- sommaire -->
     - 2.2 L’impossible comparaison des coûts et des tarifs — p. 39
@@ -114,7 +112,6 @@ a été délibéré par la Cour des comptes, le 30 juin 2023
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 <!-- sommaire -->
 - Annexe n° 3. Le poids de la tarification à l’activité dans l’Ondam — p. 75
@@ -126,7 +123,6 @@ a été délibéré par la Cour des comptes, le 30 juin 2023
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 # SYNTHÈSE
 
@@ -145,7 +141,6 @@ La tarification à l’activité prévoit, pour chaque séjour correspondant à 
 Les établissements de santé publics et privés ont été incités à développer des outils de pilotage budgétaire et de mesure des coûts, de manière à adapter leur organisation aux recettes d’activité tirées des séjours. Progressivement, dans chaque secteur, public et privé, les coopérations entre établissements ont été renforcées et des fusions ont été opérées. Le nombre d’établissements de santé a ainsi diminué de 4,3 % entre 2013 et 2020, passant de 1 420 à 1 347 dans le public, de 683 à 670 dans le secteur privé non lucratif et de 1 019 à 972 dans le secteur privé lucratif.
 
 <!-- p. 6 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 La transformation de l’offre de soins résulte aussi de distorsions volontaires de certains tarifs, opérées dans un objectif de santé publique (lutte contre le cancer, soins palliatifs, pathologies lourdes, accidents vasculaires cérébraux), d’organisation (développement de la chirurgie ambulatoire1) ou d’évolution des pratiques (par exemple, privilégier l’accouchement par voie basse –plutôt que la césarienne), consistant à augmenter la tarification de certains types de séjours par rapport à d’autres.
 
@@ -166,7 +161,6 @@ L’impossibilité de rapprocher les tarifs et les coûts qui résulte de ces ob
 1 Entre 2014 et 2020, le nombre de lits en médecine, chirurgie et obstétrique a baissé de 8,53 %.
 
 <!-- p. 7 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 coûts ». Cependant, la complexité et le manque de transparence de la méthode utilisée pour élaborer les tarifs issus des coûts est dénoncée par les acteurs. En outre, les tarifs issus de coûts ne permettent pas d’identifier où se situent les marges bénéficiaires des établissements, c’est-à-dire les situations de sur ou de sous-financements par rapport à un tarif réputé neutre.
 
@@ -187,7 +181,6 @@ Le maintien d’une part significative de tarification à l’activité permettr
 Les tarifs ont été pendant près de dix ans le principal mécanisme de respect de l’objectif national annuel de dépenses d’assurance maladie, fixé chaque année par le Parlement dans la loi de financement de la sécurité sociale, transformant ainsi un outil de tarification en instrument quasi-budgétaire. Cet ajustement homothétique des tarifs en-deçà du coût moyen a permis de contenir la dépense hospitalière et, parfois, de compenser les dépassements de l’enveloppe des soins de ville. Par ailleurs, des mises en réserve ont été effectuées à titre prudentiel et n’ont pas fait l’objet de restitution, jusqu’en 2016 inclus.
 
 <!-- p. 8 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Dans les établissements, les pratiques des départements d’information médicale, sur lesquels reposent la complétude et la qualité du codage de l’activité, devraient être unifiées, autant que possible, à l’échelle des groupements hospitaliers de territoire. Les erreurs de codage qui, dans certains cas, induisent des paiements injustifiés ou surévalués, sont insuffisamment contrôlées par l’assurance maladie.
 
@@ -196,7 +189,6 @@ Autre chantier connexe, la comptabilité analytique des établissements présent
 La tarification à l’activité devrait rester l’un des vecteurs importants de financement des établissements de santé. Ceci impose de trouver d’autres modalités que les seuls tarifs pour faire respecter l’Ondam, qu’il s’agisse par exemple de l’ajustement des dotations ou d’une réserve prudentielle accrue.
 
 <!-- p. 9 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 # RECOMMANDATIONS
 
@@ -211,7 +203,6 @@ Recommandation n° 4. (DGOS, ATIH) : Rendre publics les programmes, les algorith
 Recommandation n° 5. (DGOS, ATIH) : Éliminer les écarts de tarifs non justifiés par les coûts des différents GHS ou par des décisions correspondant à des objectifs de santé publique.
 
 <!-- p. 10 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 # INTRODUCTION
 
@@ -232,7 +223,6 @@ Depuis la création de la T2A et le premier rapport de la Cour des comptes7, plu
 [^8]: 8 Pour la période récente, sans prétendre à l'exhaustivité et en laissant de côté les rapports annuels produits par le gouvernement, notamment : M. J. Le Menn et M. A. Milon, Rapport d'information au nom de la mission d'évaluation et de contrôle de la sécurité sociale de la commission des affaires sociales du Sénat sur le financement
 
 <!-- p. 11 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Certains constats critiques sur le rôle de la T2A dans la régulation budgétaire, sur la construction des tarifs10 et sur la neutralité tarifaire11 demeurent d’actualité. Plusieurs de ces rapports proposent non pas d’abandonner la tarification à l’activité, mais d’aller vers des modèles de paiement différenciés et combinés, davantage orientés vers une prise en charge globale du patient, et tenant compte des évolutions démographiques.
 
@@ -251,7 +241,6 @@ des établissements de santé, n° 703, 25 juill. 2012 ; P. Pascal et al., Éval
 [^10]: 10 Op. cit., IGF, 2012. 11 Op. cit., IGAS, 2012.
 
 <!-- p. 12 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 santé (2). En outre, la T2A s’est avéré un facteur efficace de la régulation des dépenses d’assurance maladie dans le cadre de l’Objectif nationale de dépenses d’assurance maladie (Ondam) (3).
 
@@ -284,7 +273,6 @@ La tarification à l’activité, instaurée pour remédier aux défauts des anc
 [^12]: 12 Ministère chargé de la santé, Rapport au Parlement relatif à la T2A, 2010.
 
 <!-- p. 13 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 1.1.1.1 Les limites de la dotation globale de financement
 
@@ -303,7 +291,6 @@ L’objectif principal est d’inciter les établissements les moins efficients 
 [^14]: 14 B. Dormont, « la tarification (T2A) à la française », revue française d’administration publique, février 2020, pages 487 à 497.
 
 <!-- p. 14 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 1.1.1.3 Une régulation via la fixation du tarif
 
@@ -326,7 +313,6 @@ Or, le modèle français s’inscrit dans un contexte de forte régulation écon
 [^16]: 16 Florence Naegelen, Michel Mougeot, « régulation et tarification des hôpitaux », Economica, mai 2011.
 
 <!-- p. 15 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ### 1.2 La T2A a contribué à l’efficience du système de santé
 
@@ -345,7 +331,6 @@ Les résumés de sortie standardisés sont en premier lieu classés dans des cat
 Les résumés de sortie standardisés sont ensuite regroupés dans des catégories homogènes (groupes homogènes de malades ou GHM) par l’application d’un algorithme déterminé par l’Agence technique de l’information sur l’hospitalisation17 (ATIH) utilisant les données médico-administratives contenues dans chaque résumé de sortie.
 
 <!-- p. 16 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Le classement de chaque séjour hospitalier dans un GHM est associé à un ou plusieurs groupes homogènes de séjour (GHS). Les GHS conditionnent le tarif de prise en charge du séjour par les régimes d’assurance maladie. Les tarifs sont calculés pour une durée moyenne d’hospitalisation. Le respect de cette durée moyenne influe directement sur le financement du séjour, le coût de la prise en charge étant considéré par le financeur comme largement corrélé au temps de présence dans l’établissement. Est ainsi prévu le paiement de journées supplémentaires lorsque le séjour se prolonge au-delà d’un seuil, dit « borne haute », ou bien à l’inverse une réduction du tarif lorsque le séjour est de durée inférieure à la « borne basse ».  Ce processus est détaillé dans l’annexe n° 2.
 
@@ -362,7 +347,6 @@ Depuis la création de la T2A, des tarifs présentant d’importants écarts aux
 [^17]: 17 L’ATIH est un établissement public de l’État à caractère administratif placé sous la tutelle des ministres chargés de la santé, des affaires sociales et de la sécurité sociale. Cette agence est notamment chargée du pilotage et de la mise en œuvre de l’échelle nationale de coûts et de l’appui aux pouvoirs publics pour la construction des tarifs.
 
 <!-- p. 17 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 La distorsion du tarif ne doit pas, pour autant, générer des effets d’aubaine. Modifier le signal - prix par la progression du tarif de certaines pratiques, pour favoriser ou inciter à leur développement, nécessite d’en pénaliser d’autres, afin de respecter l’Ondam. En réalité, c’est un ensemble de tarifs qu’il convient d’ajuster. Ainsi, a été adoptée une survalorisation du tarif de l’accouchement naturel par voie basse, dont les coûts moyens étaient plus faibles que ceux d’une césarienne. Dès lors, pour ne pas trop pénaliser la réalisation de césariennes médicalement justifiées, cette sur-tarification des accouchements par voie basse a été conçue pour équilibrer en moyenne la sous- tarification des accouchements par césarienne, lorsque le ratio moyen de césariennes n’est pas dépassé au sein d’un établissement.
 
@@ -379,7 +363,6 @@ La tarification à l’activité a contribué aux évolutions du système de san
 [^19]: 19 L'économie attendue peut être chiffrée à 90 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 1.2.3.1 L’activité hospitalière a évolué en fonction des besoins
 
@@ -424,7 +407,6 @@ La T2A a posé les conditions d’une recherche accrue de l’efficience : la fa
 [^20]: 20 En raison des déprogrammations réalisée en chirurgie et de la concentration de l’activité de médecine sur le traitement de patients concernés par la Covid.
 
 <!-- p. 19 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Les établissements publics représentent en 2021 près des trois quarts (73,5 %) des séjours de médecine, soit 0,6 point de plus qu’en 2005. Dans le même temps, les établissements privés non lucratifs et les cliniques ont perdu des parts de marché, respectivement – 1 point et – 0,4 point, avant que leur activité se stabilise autour de 7 % de l’activité totale pour les privés non lucratifs, et de 19 % pour les cliniques.
 
@@ -458,7 +440,6 @@ Tableau n° 1 : Répartition des séjours en médecine, chirurgie et obstétriqu
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 1.2.3.2 La part de l’ambulatoire a progressé
 
@@ -499,7 +480,6 @@ La monté en charge de l’ambulatoire, associée à la réduction du nombre de 
 Le corollaire de la diminution des prises en charge en hospitalisation complète en médecine, chirurgie et obstétrique entre 2014 et 2020 a été la progression de 22 % du nombre de places en hospitalisation partielle (+34 346 places). Cette progression du nombre de places en ambulatoire est de 17,9 % pour les établissements publics, 21,7 % pour le secteur privé non lucratif et 23,3 % pour le secteur public lucratif.
 
 <!-- p. 21 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 1.2.3.4 Le nombre de séjours à faible sévérité a baissé
 
@@ -550,7 +530,6 @@ Sévérité 1 (faible) Sévérité 2 (modérée)
 [^21]: 21 Cour des comptes, « La lutte contre les maladies cardio-neurovasculaires : une priorité à donner à la prévention et à la qualité des soins », in La sécurité sociale - Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 <!-- tableau id=p022-t085 pages=22 -->
 |  |
@@ -623,7 +602,6 @@ L’EPRD est utilisé comme un outil de pilotage budgétaire et fait dépendre l
 La construction et le suivi du budget des établissements ont ainsi été modernisés afin de construire des prévisions de dépenses qui tiennent compte des recettes prévisionnelles attendues de la tarification à l’activité.
 
 <!-- p. 23 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 1.2.4.2 Une gouvernance hospitalière plus participative
 
@@ -644,7 +622,6 @@ De même, une plus grande participation du corps médical à la gestion des éta
 [^25]: 25 En application de l’article L. 6146-1 alinéa 7 du code de la santé publique « Le directeur signe avec le chef de pôle un contrat de pôle précisant les objectifs et les moyens du pôle. ».
 
 <!-- p. 24 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Le suivi des recettes, des ressources consommées et des coûts de production par service/pôle ont progressivement conduit à des logiques de concurrence ou de complémentarité plus transparente entre les pôles des établissements.
 
@@ -659,7 +636,6 @@ Dans ces établissements, les projets nouveaux font l’objet d’une étude pr�
 Ce type d’étude médico-économique préalable au développement des nouvelles activités permet à la direction de l’établissement d’estimer à l’avance les ressources à mobiliser et leur rentabilité. Ces études favorisent surtout, pour la communauté médicale et soignante, la possibilité de se projeter dans des activités nouvelles. Elles sont parfois un préalable au recrutement d’un médecin et de l’équipe soignante.
 
 <!-- p. 25 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ### 1.3 La T2A, vecteur de maîtrise des dépenses d’assurance maladie
 
@@ -692,7 +668,6 @@ Le sous-objectif « établissements de santé » de l’Ondam contient plusieurs
 [^26]: 26 Le fonds d’intervention régional (FIR) a été créé par la loi de financement de la sécurité sociale pour 2012, pour doter les ARS, créées deux ans plus tôt, d’un instrument financier d’intervention pour favoriser des actions, des expérimentations et le cas échéant, des structures concourant à cinq types de missions différentes.
 
 <!-- p. 26 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L’objectif des dépenses en médecine, chirurgie et obstétrique représentait près des deux tiers du sous-objectif établissements de santé entre 2017 et 2021 et les dotations pour les missions d’intérêt général et d’aide à la contractualisation (Migac), entre 8 % et 9 %.
 
@@ -713,7 +688,6 @@ Depuis une dizaine d’années, certaines MIG ont fait l’objet d’une modéli
 [^33]: 33 Arrêté du 17 juin 2022 fixant la liste des structures, des programmes, des actions, des actes et des produits financés au titre des missions d'intérêt général mentionnées aux articles D. 162-6 et D. 162-7 du code de
 
 <!-- p. 27 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L’enveloppe du compartiment médecine-chirurgie-obstétrique est elle-même constituée de plusieurs sous-compartiments dont le détail est présenté au tableau n° 1 de l’annexe n° 3. La part des dépenses résultant de la tarification représentait en moyenne 77 % de cette enveloppe, soit un montant de 47,38 Md€ en 2019. Ce montant inclut -pour 10% du total environ- les prestations faisant l’objet d’une tarification spécifique, qui regroupent notamment les actes et consultations externes et les forfaits d’accueil et de traitement des urgences. La Cour a relevé en 201934 la hausse rapide des dépenses relatives aux actes et consultations externes (4,80 % d’évolution annuelle entre 2013 et 2017).  Dès lors, le montant strictement consacré à la T2A, c’est-à-dire au paiement des tarifs de séjours en 2019, s’établit à 42,47 Md€.
 
@@ -734,7 +708,6 @@ la sécurité sociale, ainsi que la liste des missions d'intérêt général fin
 [^36]: 36 Cette feuille de route a été établie à la suite du rapport relatif à la « réforme des modes de financement et de régulation » de la Task-Force Financement au 1er trimestre 2019.
 
 <!-- p. 28 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Ainsi, la mise en place des dotations « populationnelles et qualité » des urgences depuis 2021 (2,62 Md€) et l’augmentation de l’enveloppe consacrée à l’incitation du financement à la qualité de soins (40 M€ en 2017 et 378 M€ en 2021) ont abouti à faire baisser à 71% en 2021 (contre 77% en 2019) la part de l’objectif de dépenses de médecine, chirurgie et obstétrique issues des tarifs (51,84 Md€).
 
@@ -766,7 +739,6 @@ Dès sa création, la part « tarifs » a d’emblée contribué à la recherche
 [^37]: 37 Discours du 30 janvier 2023 du ministre chargé de la santé : « Notre objectif est clair : sortir du « tout T2A », en posant les fondements de cette évolution dès la prochaine loi de financement de la Sécurité sociale ».
 
 <!-- p. 29 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 1.3.2.1 La T2A, un outil efficace au service du respect de l’Ondam
 
@@ -785,7 +757,6 @@ En fin d’année, lorsqu’est intervenue, après avis du comité économique d
 [^38]: 38 Entre 2020 et 2022, le processus de construction de l’objectif de dépenses en médecine chirurgie et obstétrique a également reposé sur l’application d’un protocole de pluriannualité conclu entre le ministère chargé de la santé et les fédérations hospitalières, qui a en partie fixé le cadre d’évolution de l’Ondam établissements de santé ainsi que le taux d’évolution plancher de la part tarif notamment. Ce protocole a guidé pour une part le processus de construction budgétaire et tarifaire, encadré les concertations avec les représentants des fédérations nationales, en lien avec la direction de la sécurité sociale, garante de la construction de l’Ondam et avec la DGOS. En cas d’incompatibilité entre les engagements prévus au protocole de pluriannualité et le montant prévisionnel des mesures nouvelles, celles-ci sont ramenées à un niveau compatible avec le cadrage budgétaire global, notamment avec les taux d’évolution plancher par champ d’activité.
 
 <!-- p. 30 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 La participation de l’outil tarifaire à la maîtrise des dépenses a donc une influence très forte sur la construction des tarifs comme en témoigne le taux négatif d’évolution des tarifs durant plusieurs années, exposé ci-dessous.
 
@@ -806,7 +777,6 @@ Pour les activités de médecine-chirurgie-obstétrique, les tarifs sont ajusté
 [^40]: 40 Les comptes de la sécurité sociale, partie 3.5 les prescriptions hospitalières exécutées en ville, septembre 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 À partir de 2020, un protocole d’accord a été signé avec les fédérations d’établissements de santé publics et privés afin de donner aux établissements une visibilité sur l’évolution de leurs ressources sur la période 2020-2022. Il prévoyait que le taux d’évolution minimal du sous-objectif établissements de santé serait de 2,4 % par an jusqu’en 2022. L’État a aussi mis en place un dispositif de « garantie de financement des établissements », qui leur garantissait le maintien du montant de leurs recettes d’activité au niveau de 2019, majoré de la progression prévue par le protocole, indépendamment de l’évolution constatée de l’activité. Pour la période 2020-2022, le protocole d’accord prévoyait, pour les activités médecine, chirurgie et obstétrique, une progression minimale des tarifs et du financement à la qualité de 0,2 % par an jusqu’en 2022 pour une hausse en volume de 1,6 % par an.
 
@@ -836,7 +806,6 @@ Le sous-objectif des établissements de santé a présenté un écart important 
 [^42]: 42 ATIH, note relative à la campagne tarifaire 2021, 4 mai 2021. 43 Cour des comptes, « Les dépenses d’assurance maladie entre 2010 et 2019 : des progrès dans la maîtrise globale des dépenses, des réformes à intensifier », ibid.
 
 <!-- p. 32 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Toutefois, le respect par les établissements de santé, dans leur ensemble, de l’objectif les concernant, s’est accompagné de déficits importants pour certains d’entre eux et d’une progression globale de la dette des hôpitaux ».
 
@@ -866,7 +835,6 @@ Ainsi, en 2015 et 2016, le secteur de l’hospitalisation a subi plus fortement 
 [^45]: 45 Sur ce point, Cour des comptes, « L’objectif national des dépenses d’assurance maladie : une construction et une exécution fragiles », in La sécurité sociale - Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, p.83-84 : « Comme les années précédentes, des baisses de tarifs visaient à contenir la progression des dépenses de l’Ondam hospitalier en compensant une partie de l’incidence de la hausse du volume des séjours en établissement de santé. Cependant, les séjours ont été moins nombreux que prévu. L’augmentation du nombre de séjours (séances comprises) a en effet atteint 1,2 % en 2017, contre 3,2 % en 2016 (et 2 % en moyenne annuelle de 2013 à 2015) ».
 
 <!-- p. 33 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### CONCLUSION INTERMEDIAIRE
 
@@ -875,7 +843,6 @@ La tarification à l’activité a été utilisée par les pouvoirs publics comm
 Le montant des tarifs représentait 21,6 % de l’Ondam en 2021. La tarification à l’activité a été utilisée comme un vecteur de la régulation des dépenses d’assurance maladie. De 2015 à 2017, le sous-objectif des établissements de santé de l’Ondam a ainsi présenté un écart important entre son vote initial et son exécution (- 0,6 Md€).
 
 <!-- p. 34 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ## 2 DES LIMITES RESULTANT DES MODALITES DE LA MISE EN ŒUVRE ET DU PILOTAGE DE LA T2A
 
@@ -898,7 +865,6 @@ Le tarif moyen de chaque groupe homogène de séjours correspond à une durée m
 [^46]: 46 Frédéric Kletz et Jean-Claude Moisdon, métabolisation d'un incitatif économique : effets attendus et inattendus des nouveaux modes de financement du système hospitalier, ISEOR, recherches en sciences de gestion, numéro 106, 2015.
 
 <!-- p. 35 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Entre 2009 et 2022, le nombre de GHM a progressé de 15 % pour le secteur public et de 15,2 % pour le secteur privé lucratif. Au cours de la même période, le nombre de GHS a augmenté de 58,6 % pour le secteur public et de 60,1 % pour le secteur privé.
 
@@ -935,7 +901,6 @@ Les établissements publics et les Espic ont concentré leur activité sur un no
 Cette tendance à la répartition de l’activité sur un faible nombre de GHM est également observée dans les établissements privés lucratifs. Dans ces établissements, les dix GHM les plus fréquemment codés (tableau n° 6 en annexe n° 6) représentaient en moyenne plus de 33 % de l’activité. Sans surprise, la concentration est donc plus prononcée dans l’activité des cliniques privées que dans les autres établissements.
 
 <!-- p. 36 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Dans un souci de clarification, de lisibilité comme de cohérence de la nomenclature médicale, ceci devrait inciter à revoir le périmètre des GHM les moins utilisés.
 
@@ -967,7 +932,6 @@ La multiplication du nombre de GHS a pour conséquence de ne prendre en compte, 
 [^48]: 48 La réforme a introduit un tarif de prise en charge d’une hospitalisation de courte durée des patients passés par ce service. A partir de 2021, la réforme des urgences a entraîné la création de GHS dédiés.
 
 <!-- p. 37 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L’un des enjeux de la classification est au contraire de construire des GHS garantissant l’homogénéité des prises en charge, en préservant une base suffisamment large pour que le calcul d’un coût moyen du séjour conserve une signification ainsi qu’une incitation à l’efficience. La multiplication des tarifs, notamment celle qui résulte de la durée des séjours, est contraire au principe de la tarification à l’activité qui suppose qu’à chaque GHM soit associé un coût moyen issu de l’étude nationale des coûts.
 
@@ -986,7 +950,6 @@ Des coefficients géographiques s’appliquent à une large part des tarifs vers
 [^49]: 49 Article L. 6113-7 alinéa 3 du code de la santé publique « Les praticiens exerçant dans les établissements de santé publics et privés transmettent les données médicales nominatives nécessaires à l'analyse de l'activité et à la facturation de celle-ci au médecin responsable de l'information médicale pour l'établissement. »
 
 <!-- p. 38 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Les derniers travaux d’actualisation des niveaux des coefficients géographiques (à l’exception de celui relatif à l’Ile de France) ont été conduits par la DGOS en 2016 à partir des coûts de l’année 2013 : ils varient de 11 % pour la Corse à 31 % pour la Réunion et Mayotte50. Sur le territoire métropolitain, une majoration de 7 % est appliquée en Ile de France. Ces coefficients ont été fixés à partir d’études de la Drees sur les écarts salariaux liés à la zone géographique, d’études de l’INSEE sur les différentiels de prix, d’une enquête sur le prix des médicaments et d’études spécifiques par type de coût (personnels, médicaments, hôtellerie, …) issus de la comptabilité des établissements.
 
@@ -1005,7 +968,6 @@ La Cour observe cependant que les travaux en cours se fondent sur les coûts 201
 [^50]: 50 Les coefficients sont fixés à 11 % pour la Corse, 27 % pour la Martinique et la Guadeloupe, 29 % pour la Guyane et 31 % pour la Réunion et Mayotte.
 
 <!-- p. 39 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ### 2.2 L’impossible comparaison des coûts et des tarifs
 
@@ -1026,7 +988,6 @@ Par conséquent, les tarifs n’étant pas construits selon un périmètre de ch
 [^51]: 51 Lorsque l’étude nationale de coûts a intégré les établissements privés lucratifs, elle est devenue l’étude nationale de coûts à méthodologie commune, mais elle a retrouvé depuis son nom originel d’étude nationale des coûts.
 
 <!-- p. 40 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Cette comparaison est d’autant plus complexe qu’une partie des recettes des établissements ne repose pas sur les tarifs des GHS publiés mais sur le reste à charge facturé aux organismes complémentaires ou aux patients.
 
@@ -1047,7 +1008,6 @@ Le calcul des tarifs issus des coûts se décline ainsi en trois étapes : un aj
 Le tarif issu des coûts étant élaboré à partir de données de coûts estimés avec au surplus un décalage temporel, l’ATIH a élaboré un algorithme pour créer un indicateur de fiabilité des tarifs issus des coûts52 (bon, correct, mauvais). En 2019, 2179 GHS soit 80,8 % d’entre eux avaient pu être inclus dans l’étude (plus de 30 séjours) et parmi eux 74,3 % soit 2003 GHS présentaient un score « bon » ou « correct ».
 
 <!-- p. 41 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 2.2.2.2 Les limites de l’utilisation des tarifs issus des coûts
 
@@ -1064,7 +1024,6 @@ L’utilisation de la moyenne comme estimateur représentatif des coûts support
 [^52]: 52 Cet indicateur est basé sur trois axes : qualité de l'échantillon (nombre de séjours, nombre d'établissements, taux de sondage précision de l'estimation) ; méthodologie (notamment l'affectation des consommables) ; évolution des pratiques (pour anticiper les évolutions de pratiques qui n'ont pas pu être captées dans l'étude nationale de coûts).
 
 <!-- p. 42 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Une clarification de la méthode utilisée est en tout état de cause indispensable pour que les médecins chargés de l’information médicale dans les établissements de santé puissent disposer d’une définition claire du périmètre des tarifs issus des coûts.
 
@@ -1087,7 +1046,6 @@ Concrètement cela s’est traduit par l’application en 2021 d’un taux unifo
 [^53]: 53 Jusqu’ici, du moins, cette modalité ne sera pas appliquée en 2023 et sans doute ultérieurement, la direction de la sécurité sociale considérant qu'il appartient aux établissements de santé d'opérer les économies d'achat leur permettant d'absorber la perte de recettes correspondantes.
 
 <!-- p. 43 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Depuis la campagne 2019, la référence aux tarifs issus des coûts n’offre plus qu’une fiabilité dégradée dans la mesure où, en raison de la pandémie de covid 19, le casemix54 de référence a été perdu et une large partie des mesures salariales issues des accords du Ségur de la santé a été financée par le truchement des tarifs et ou par des dotations.
 
@@ -1108,7 +1066,6 @@ En 2019, que pour le secteur public, les écarts avec la neutralité tarifaire d
 [^55]: 55 IGAS, Évaluation de la tarification des soins hospitaliers et des actes médicaux, mars 2012 : « L’absence d’affirmation forte du principe de neutralité tarifaire, au moins comme cible à une échéance claire, risque de discréditer la T2A ». L’IGAS observait une situation « d’opacité générale dans le processus d’élaboration tarifaire », en constatant que « en n’allouant pas les ressources de façon équitable en fonction de l’activité, cette T2A distordue envoie des signaux économiques faussés ». Elle réaffirmait alors que « la neutralité
 
 <!-- p. 44 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Dans le secteur privé lucratif, les écarts atteignaient 448 M€ (11 % de sur-financement comme de sous-financement). Par rapport à la masse tarifaire concernée, (54,4 Md€ de l’Ondam consacré aux établissements qui exercent en médecine, chirurgie et obstétrique en 2019), ce sont 2,8 % des crédits qui sont « mal répartis entre GHS ».
 
@@ -1131,7 +1088,6 @@ tarifaire devait être retenue comme principe de base de l’élaboration de la 
 [^60]: 60 L’obstétrique, nettement pénalisée dans les deux secteurs, l’est plus lourdement dans le secteur privé lucratif (- 14 % contre - 8,1 %).
 
 <!-- p. 45 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 l’autre61. Les montants concernés, en sur ou en sous-financement, sont parfois élevés, et concernent, selon les activités, soit le secteur public62, soit le secteur privé63.
 
@@ -1154,7 +1110,6 @@ L'objectif est de savoir si, d'une année à l'autre, les tarifs s'éloignent ou
 [^65]: 65 L’ATIH simule l’activité de l’année à venir à partir de l’activité réalisée durant l’année écoulée. Ce faisant, elle tient compte de la durée des séjours réalisés afin d’intégrer les forfaits journaliers de décote ou de surcote, qui s’appliquent à la tarification des séjours dépassant les bornes basses et hautes de durées prescrites. Cela permet de calculer un tarif moyen effectif par GHS. Ce tarif moyen au séjour est multiplié par le nombre de séjours réalisés l’année précédente.
 
 <!-- p. 46 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L'analyse de l'évolution des écarts entre les tarifs et les tarifs issus des coûts entre 2014 et 2020 (cf. annexe n° 7) permet d'observer une progression du niveau moyen de financement des activités de médecine tant pour les établissements publics et privés non lucratifs que pour les établissements privés. Inversement, elle permet de confirmer, pour l'ensemble des établissements, un éloignement progressif de la neutralité tarifaire en obstétrique et en néonatologie.
 
@@ -1171,7 +1126,6 @@ Ainsi, dans le secteur public, l’ambulatoire en médecine, la chirurgie ambula
 [^67]: 67 Il ne peut s'agir ici d'une comparaison entre les secteurs public et privé, mais bien d'une analyse intra sectorielle.
 
 <!-- p. 47 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Tableau n° 8 : Situation globale de financement des établissements publics en 2020
 
@@ -1188,7 +1142,6 @@ Une partie de ces écarts s’explique, selon l’ATIH, par la fixation historiq
 Ainsi, sans l’avoir ni décidé ni planifié, au moins de manière explicite, l’inadéquation des tarifs par rapport aux coûts aura contribué à modeler le paysage des établissements de santé dans notre pays.
 
 <!-- p. 48 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 En conclusion, sans qu’il soit nécessaire de multiplier les exemples, il était particulièrement difficile en période de baisse des tarifs que la neutralité tarifaire demeure un objectif prioritaire. En découlent des distorsions flagrantes du signal-prix, qu’illustrent les montants tarifaires mal ajustés. Malgré les indéniables progrès par rapport au système des dotations globales, la tarification à l’activité n’offre que partiellement aux établissements de santé la fiabilité, l’équité et la neutralité qui étaient à l’origine de la création de la T2A.
 
@@ -1209,7 +1162,6 @@ La T2A conduit à définir une tarification au forfait très homogène, dont les
 [^68]: 68 En France, en application du décret n° 2015-186 du 17 février 2015 relatif aux modalités dérogatoires de financement des activités de soins des établissements de santé répondant à des critères d’isolement géographique, un forfait est versé aux établissements placés en situation d’isolement géographique pour corriger en partie ce phénomène. Le montant annuel cumulé des forfaits et dotations dont bénéficie l’établissement ne peut cependant excéder un plafond fixé 25 % des produits de l’activité hospitalière financés par l’assurance maladie perçus par l’établissement, après déduction du montant de la dotation de financement des missions d’intérêt général et d’aide à la contractualisation.
 
 <!-- p. 49 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 La tarification à l’activité pousse, par ailleurs, les établissements de santé à réduire leur volume d’activité dans les domaines où le forfait est inférieur à leurs coûts et incite, à l’opposé, les établissements qui le peuvent à se spécialiser dans le traitement des pathologies pour lesquels ils bénéficient d’un avantage comparatif. Ces ajustements micro-économiques n’offrent aucune garantie macro-économique que la somme des spécialisations induites participe, sur un bassin de vie, à une couverture de l’ensemble des soins ou à une capacité suffisante de prise en charge.
 
@@ -1238,7 +1190,6 @@ Les autres financements reposent sur :
 - les forfaits et dotations annuels pour certaines activités qui nécessitent la mobilisation de moyens importants, quel que soit le volume d’activité réalisé : dotation populationnelle de l’activité de médecine d’urgence, transplantation d’organes et greffes de moelle osseuse, forfait incitation financière à la qualité, dotation qualité à l’activité de médecine d’urgence, forfait pathologies chroniques ;
 
 <!-- p. 50 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 - les missions d’intérêt général et d’aide à la contractualisation (Migac).
 
@@ -1271,7 +1222,6 @@ Tableau n° 10 :  Répartition des produits versés par l’assurance maladie po
 La tarification des séjours en médecine-chirurgie-obstétrique représente plus de la moitié des produits versées par l’assurance maladie aux établissements en 2019, devant les financements alloués au titre de la psychiatrie et des soins de suite et de réadaptation (devenus soins médicaux et de réadaptation) (13 %) et les missions d’intérêt général (12 %).
 
 <!-- p. 51 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Graphique n° 4 :  Répartition des produits versés par l’assurance maladie aux établissements publics
 
@@ -1328,7 +1278,6 @@ La part de la tarification des séjours dans les produits versés par l’assura
 [^70]: 70 En 2021, sous garantie de financement, les produits de la tarification des séjours représentent 30,87 Md€ et le total des produits de l’assurance maladie 62,44 Md€
 
 <!-- p. 52 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 En 2021, rapportée à l’ensemble des produits, les produits de la tarification des séjours représentent 27,91 Md€, soit 42 % de l’ensemble des produits (52,69 Md€)71 des établissements publics qui en perçoivent72 (cf. annexe n° 4).
 
@@ -1357,7 +1306,6 @@ Selon les données de la Drees76, le résultat net des cliniques privées s’es
 [^76]: 76 DREES, les établissements de santé, éditions 2016 à 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 2.4.3.2 Des modalités de versement des recettes qui affectent la capacité de prévision budgétaire des établissements
 
@@ -1384,7 +1332,6 @@ Dans les éléments communiqués au cours de l’instruction, l’ATIH a indiqu�
 [^78]: 78 IGAS-IGF, Evaluation du financement et du pilotage de l'investissement hospitalier, mars 2013.
 
 <!-- p. 54 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Les tarifs permettent, en principe, de prendre en compte les investissements courants des établissements – qui représentent en moyenne 3 % à 4 % des recettes annuelles d’activité, mais n’ont pas vocation à couvrir les investissements liés aux opérations les plus importantes. Les investissements courants s’entendent comme « ceux qui sont indispensables au renouvellement régulier des moyens de production immobiliers et mobiliers »79, tels que les équipements médicaux (par exemple, les tables d’examens, matériels de laboratoires, instruments chirurgicaux, appareils de stérilisation), les équipements dits « hôteliers » (lits médicalisés, appareils de cuisine, etc) et administratifs (ordinateurs, bureaux, tables chaises, etc).
 
@@ -1401,7 +1348,6 @@ L’ingénierie de la T2A est devenue de plus en plus complexe avec, notamment, 
 [^79]: 79 Instruction interministérielle du 4 mars 2016 de la DGOS, la DSS et la DGFiP, relative à la procédure budgétaire des établissements de santé.
 
 <!-- p. 55 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 3 LES EVOLUTIONS NECESSAIRES AU MAINTIEN SOUHAITABLE D’UNE PART DE TARIFICATION À L’ACTIVITE
 
@@ -1422,7 +1368,6 @@ Il faut en revanche souligner les risques que ferait encourir la restriction du 
 Il est donc souhaitable de conserver le principe d’une tarification à l’activité sur un volume de séjours et un périmètre budgétaire suffisamment importants pour en préserver les acquis en termes d’objectivité et d’équité et inciter les établissements à poursuivre leurs efforts d’efficience.
 
 <!-- p. 56 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Cela implique que la tarification soit désormais fondée sur les principes de transparence des hypothèses et des procédures de décision, de tarifs neutres par rapport aux coûts, enfin de signal-prix fiable et clair permettant une meilleure allocation des ressources.
 
@@ -1447,7 +1392,6 @@ La suppression de la régulation prix-volume (ou une forte révision de son poid
 Comme cela est décrit ci-dessus, l’outil tarifaire a été tout particulièrement sollicité pour assurer le respect de l’Ondam, en ajustant à la baisse les tarifs en fonction du volume d’activité prévisionnelle. À cette régulation annuelle s’est ajoutée, à partir de 2006, une régulation infra- annuelle, par la mise en réserve prudentielle d’une part des enveloppes prévues. Si les conditions budgétaires le permettaient, un dégel était opéré en fin d’année et le montant de l’Ondam mis en réserve était alors distribué en fonction du volume d’activité des établissements. La régulation pluriannuelle étant quant à elle assurée par un protocole d’accord signé avec les fédérations pour la période 2020-2022.
 
 <!-- p. 57 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Il est nécessaire que soit définie une trajectoire pluriannuelle d’exécution de l’Ondam, indispensable pour donner à tous les acteurs une visibilité à moyen terme. Idéalement, la régulation pluriannuelle de l’Ondam pourrait accompagner les prochaines évolutions de l’organisation des soins qui seront décidées par les pouvoirs publics.
 
@@ -1466,7 +1410,6 @@ Le financement par dotation globale des établissements publics rendait peu néc
 [^80]: 80 Le taux de mise en réserve des dotations devra être déterminé en amont de l’exercice comptable des établissements afin de leur permettre de tenir compte ce paramètre dans la construction de leurs budgets annuels. En cours d’année, si l’exécution de l’Ondam le permet, la part des dotations mise en réserve pourra être distribué aux établissements de santé.
 
 <!-- p. 58 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Les établissements publics et privés sont conduits à suivre les variables « recettes » et « coûts » de chaque service.  Seul le tableau de retraitement comptable, désigné sous le vocable « retraitement comptable », présente un caractère contraignant pour les établissements publics et privés à but non lucratif81. Il a vocation à identifier les coûts par unité de production82 alors que la tarification à l’activité est, quant à elle, bâtie sur des tarifs par séjour. Dans ces conditions, les établissements ne peuvent ni mesurer ni interpréter le signal-prix. Cet écart d’objectifs entre la comptabilité analytique des établissements et la détermination des tarifs sur la base de coûts de référence par séjour crée une incompatibilité entre les deux systèmes.
 
@@ -1481,7 +1424,6 @@ L’ATIH a réalisé en 2020 une enquête auprès de 347 établissements de sant
 [^82]: 82 Guide d'utilisation des données RTC et ENC | Publication ATIH (sante.fr) 83 https://www.atih.sante.fr/utilisation-des-donnees-enc-rtc/presentation-de-la-demarche
 
 <!-- p. 59 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 avaient établi un compte de résultat analytique et que moins du quart (22,5 %) utilisaient la base d’Angers. 57 % des établissements ne disposaient pas de logiciel de comptabilité analytique. En outre, près de 40 % des établissements interrogés par l’ATIH déclarent ne pas utiliser la restitution nationale du retraitement comptable, par méconnaissance de l’outil ou par manque de temps ou de ressources nécessaires à son exploitation.
 
@@ -1498,7 +1440,6 @@ Recommandation n° 2.  (DGOS) : Harmoniser dès 2024, pour l’ensemble des
 [^84]: 84 Cour des comptes, référé n° S2019-0885 « Constats issus des premiers contrôles des cliniques privées », 26 mars 2019.
 
 <!-- p. 60 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ##### 3.2.2 Conserver les bénéfices du codage médico-économique de l’activité hospitalière
 
@@ -1539,7 +1480,6 @@ Privés lucratifs
 Source : Cour des comptes, d’après les données de l’assurance maladie
 
 <!-- p. 61 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 De 2008 à 2018, les 2 490 contrôles ont donné lieu à 2 450 notifications d’indus pour un montant de 297,68 M€ (dont 240,14 M€ pour le secteur public et 57,54 M€ pour le secteur privé lucratif). En complément des indus prononcés à l’encontre des établissements, l’article L. 162-23-13 du code de la sécurités sociale instaure un système de pénalités qui s’ajoute aux sommes à rembourser. Les directeurs généraux des ARS peuvent alléger les sanctions proposées par les unités contrôle régionales, notamment pour ne pas aggraver la situation financière des établissements les plus fragiles. Le montant cumulé des sanctions notifiées entre 2008 et 2018 s’élève à 118,76 M€. Si les directeurs généraux des ARS avaient systématiquement mis en œuvre les 1 354 sanctions proposées par les unités de contrôles régionales qui leur sont rattachés, le montant des sommes récupérées par l’assurance maladie se serait élevé à 457,56 M€.
 
@@ -1562,7 +1502,6 @@ L’objectif de la mise en place du DIM de territoire est de provoquer une trans
 [^85]: 85 Article L. 6132-3-I du code de la santé publique. 86 DGOS, guide d’organisation d’un DIM de territoire, 2017.
 
 <!-- p. 62 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 À ce jour, la fonction de DIM de territoire est le plus souvent limitée au suivi macroéconomique de l’activité du groupement. En tout état de cause, aucun établissement rencontré n’a fait état d’un DIM de groupement qui soit doté d’une autorité fonctionnelle sur les départements des établissements membres.
 
@@ -1583,7 +1522,6 @@ La gouvernance de l’activité médico-économique et de la tarification des é
 L’ATIH a été créée par le décret du 26 décembre 2000 afin d’unifier les structures chargées de mettre en place et de gérer le programme de médicalisation des systèmes d’information. Le décret du 22 mai 2008 lui ensuite a confié la mission de mettre en œuvre la tarification à l’activité et de préparer sa généralisation à l’ensemble des établissements de santé. Le contrat d’objectifs et de performance en cours prévoit notamment que l’ATIH a pour orientation de travailler sur la réforme du financement des établissements, de réaliser l’outillage technique pour mesurer et restituer la qualité et la sécurité des soins, de collecter des informations « orientées » patients et de poursuivre l’amélioration de l’accès aux données.
 
 <!-- p. 63 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L’ATIH détient aujourd’hui le monopole de l’expertise technique sur l’ensemble des questions tarifaires, qu’il s’agisse de la gestion des outils de tarification ou de l’information des multiples acteurs intentionnels (DGOS, DSS) ou opérationnels (établissements, fédérations…).
 
@@ -1602,7 +1540,6 @@ La participation à l’étude nationale des coûts implique un engagement de l�
 [^87]: 87 La rétribution financière versée aux établissements qui pratiquent la médecine, la chirurgie et l’obstétrique qui ont participé à l’étude nationale des coûts s’établissait à 5,4 M€ en 2019.Le marché de supervision s’élève à 558 520 € ; le coût du temps de travail ATIH87 (interne et prestataire) consacré à une campagne peut être évalué à environ 300 000 €.
 
 <!-- p. 64 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 La supervision dont font l’objet les établissements a été externalisée entre 2012 et 2013 à des entreprises prestataires, qui ont pour mission d’accompagner les établissements participant aux études nationales de coûts, d’identifier les valeurs atypiques et de leur faire réaliser les corrections éventuellement nécessaires.
 
@@ -1621,7 +1558,6 @@ C’est pour cette raison que, dans le ciblage des établissements à intégrer 
 [^89]: 89 Décret n° 2016-1273 du 28 septembre 2016 qui précise les modalités de sélection des établissements de l’étude nationale des coûts sur le champ hospitalier.
 
 <!-- p. 65 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 En dépit de ces efforts, il ne semble pas possible de considérer que la répartition territoriale des établissements ne constitue pas une variable déterminante de bonne construction de l’échantillon. En effet, la variable d’implantation territoriale embarque un certain nombre de caractéristiques qui contribuent à la bonne représentativité de l’échantillon : attractivité pour les soignants, densité de l’offre médicale, caractéristiques de la patientèle… très difficiles à compenser par les opérations de redressement.
 
@@ -1638,7 +1574,6 @@ Enfin, même si l’ATIH dit ne pas faire de la représentativité géographique
 [^90]: 90 Voir la carte portée en annexe n° 6.
 
 <!-- p. 66 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ##### 3.3.3 Réduire le délai entre la collecte des données et la construction des tarifs
 
@@ -1659,7 +1594,6 @@ Dans la mesure où le progrès médical et technique ne se diffusent pas au mêm
 La DGOS comme l’ATIH attendent des différents acteurs et notamment des fédérations qu’ils les alertent, notamment lors des réunions de concertation, sur d’éventuelles évolutions des techniques ou des pratiques médicales.
 
 <!-- p. 67 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Cette modalité de révision des tarifs est insuffisamment formalisée et ne concerne qu’un nombre très réduit de groupes parmi ceux qu’il semblerait nécessaire de revoir. De plus, elle n’approche que de très loin le chantier de l’actualisation de nombre de GHM et des tarifs, dont de nombreux acteurs réclament depuis longtemps la remise à plat.
 
@@ -1682,7 +1616,6 @@ L’ATIH estime que les méthodes statistiques qu’elle met en œuvre garantiss
 [^92]: 92 En 2019, par exemple, la revalorisation des tarifs de six GHS relatifs à la maternité (+ 2,5 %) a été financée par une baisse de 0,11 % sur l’ensemble de la masse tarifaire des établissements privés lucratifs.
 
 <!-- p. 68 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Une simple moyenne des coûts par GHM à partir des données de l’échantillon de l’étude nationale des coûts n’est cependant pas suffisamment précise car cette donnée est trop dépendante de la structure de l’échantillon.
 
@@ -1707,7 +1640,6 @@ La notion de neutralité tarifaire peut recouvrir différentes significations :
 - la seconde est de parvenir à des niveaux de financements qui soient comparables d’un GHS à l’autre, à l’exception des GHS faisant l’objet de mesures spécifiques d’incitation ou de désincitation. Dès lors que l’enveloppe de l’Ondam ne permet pas de couvrir l’ensemble des coûts, il n’est plus possible de prétendre obtenir une adéquation entre coût efficient et tarif. Néanmoins l’effort de convergence des niveaux de financements des GHS vers un même niveau moyen de financement reste un enjeu important car il permet de stabiliser une partie des revenus des établissements en les rendant indépendants de leur casemix.
 
 <!-- p. 69 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 La réussite et l’efficacité de la tarification à l’activité reposent notamment sur la neutralité des tarifs, avec comme corollaire la transparence et la lisibilité, conditions de la confiance des acteurs dans la neutralité du régulateur.
 
@@ -1732,7 +1664,6 @@ Alors que la régulation de l’Ondam s’est longtemps faite par les tarifs, la
 En outre, il est nécessaire d’améliorer la représentativité de l’échantillon d’établissements participant à l’étude nationale de coûts, de réduire le délai qui s’écoule entre la collecte des données et la détermination des tarifs fixés par arrêté et d’évoluer résolument vers la neutralité tarifaire.
 
 <!-- p. 70 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ## CONCLUSION
 
@@ -1743,7 +1674,6 @@ Pour autant, dans un souci de lisibilité et de retour de la confiance en ce mod
 A ces conditions et paradoxalement aussi parce que la part des tarifs dans le financement des établissements de santé est appelée à se réduire, la réforme pourrait être l’occasion de redonner à la T2A son rôle d’outil de tarification et d’incitation à l’efficience.
 
 <!-- p. 71 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 # ANNEXES
 
@@ -1759,7 +1689,6 @@ A ces conditions et paradoxalement aussi parce que la part des tarifs dans le fi
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 #### Annexe n° 1. Liste des sigles utilisés
 
@@ -1830,7 +1759,6 @@ FMIS : fonds de modernisation pour l’investissement en santé
 GHM : groupe homogène de malades
 
 <!-- p. 73 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 GHS : groupe homogène de séjour
 
@@ -1877,7 +1805,6 @@ T2A : tarification à l’activité
 USLD : unité de soins de longue durée
 
 <!-- p. 74 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 #### Annexe n° 2. La classification médico économique des séjours
 
@@ -1896,7 +1823,6 @@ La plupart des racines de GHM possèdent différents niveaux de sévérité (de 
 Un résumé d'unité médicale (RUM), produit à la fin de chaque séjour de malade dans une unité médicale, contient un nombre limité d'informations d'ordre administratif et médical, qui doivent être systématiquement renseignées et codées selon des nomenclatures et des classifications standardisées, afin de bénéficier d'un traitement automatisé. La production des résumés de sortie standardisés (RSS), constitués de l'ensemble des RUM relatifs au même séjour hospitalier d'un malade, est assurée sous le contrôle du médecin DIM. Un fichier de résumé de sortie anonyme (RSA), effectué à partir d’un fichier de résumé de sortie standardisé (RSS), lui-même constitué d'un ou plusieurs résumés d'unité médicale (RUM), est validé par l’ARS puis communiqué à l’ATIH.
 
 <!-- p. 75 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 #### Annexe n° 3. Le poids de la tarification à l’activité dans l’Ondam
 
@@ -1919,7 +1845,6 @@ Depuis 2010, le sous-objectif établissements de santé est ainsi le deuxième p
 [^95]: 95 Cour des comptes, Les dépenses d’assurance maladie : une régulation à renforcer, in La sécurité sociale - Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Schéma n° 1 : Schéma des compartiments du sous objectif « établissements de santé »
 
@@ -1959,7 +1884,6 @@ DMI : dispositifs médicaux implantables
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 #### Annexe n° 4. Poids de la tarification à l’activité dans les recettes d’assurance maladie des établissements de santé
 
@@ -1999,7 +1923,6 @@ Tableau n° 2 : Répartition des versements aux ESPIC par l’assurance maladie 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Tableau n° 3 : Répartition des versements aux établissements privés à but lucratifs par
 
@@ -2021,7 +1944,6 @@ Tableau n° 3 : Répartition des versements aux établissements privés à but l
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 <!-- tableau id=p079-t125 pages=79 -->
 - **Titre** : Tableau n° 4 : Évolution de la répartition des produits versés par l’assurance maladie (titre 1)
@@ -2052,7 +1974,6 @@ Tableau n° 5 : Répartition des produits versés par l’assurance maladie (tit
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Tableau n° 6 :  Part des produits de la tarification des séjours dans le budget des
 
@@ -2092,7 +2013,6 @@ Tableau n° 7 :  Financements des activités de MCO par l’assurance maladie au
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 #### Annexe n° 5. Etude de la variabilité des coûts96
 
@@ -2113,7 +2033,6 @@ Pour chaque grande catégorie de diagnostic, les groupes de sévérité (de 1 à
 [^98]: 98 Ceci est en grande partie dû à l'utilisation du séjour comme clé de répartition des charges de personnel dans la comptabilité analytique de l'ENC, ce qui donne un poids particulier à la durée des séjours dans les coûts des GHM. Poids relativisé dans le secteur ex - OQN puisque les honoraires des médecins ne sont pas imputés dans les sections d'activité.
 
 <!-- p. 82 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Par construction, sur une échelle croissante de coûts, les intervalles de coûts se succèdent par ordre croissant de niveaux de sévérité. Ce schéma de distribution théorique des coûts doit s’observer quelle que soit l’amplitude de l’écart type.
 
@@ -2122,7 +2041,6 @@ Il s’agit d’un idéal théorique qui n’exclut bien évidemment pas que, en
 Source : Cour des comptes
 
 <!-- p. 83 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 1. La prothèse totale de hanche
 
@@ -2137,7 +2055,6 @@ et par secteur
 [^99]: 99 Plus l'amplitude de l'intervalle défini par l'écart -type est importante et plus le coût présente une grande variance, plus cela signifie une grande amplitude de dépenses pour soigner le patient. On peut alors craindre des comportements de sélection des patients. Plus l'amplitude est faible et plus la prise en charge standardisée, plus les établissements engagent les mêmes dépenses quels que soient les patients, plus la prise en charge devient indépendante des caractéristiques des patients et les coûts spécifiques relatifs aux caractéristiques des patients n'apparaissent pas dans la prise en charge.
 
 <!-- p. 84 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 2. La cataracte
 
@@ -2160,7 +2077,6 @@ On observe toutefois une tendance nette à la hausse des coûts avec le niveau d
 [^102]: 102 Entre 2013 et 2020, la proportion de patients de sexe féminin augmente, l'âge moyen des patients progresse de 68 à 70 ans, ces derniers reviennent plus rapidement à leur domicile.
 
 <!-- p. 85 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Graphique n° 3 : Infarctus aigu du myocarde - Année 2020 : Moyenne et Ecart-type du coût des
 
@@ -2177,7 +2093,6 @@ séjours par GHM et par secteur
 [^103]: 103 01M 30 et 01M 31. S'agissant d'une racine de prise en charge cliniques, il ne peut pas y avoir de groupe de chirurgies ambulatoires de séjours de moins de 12 heures.
 
 <!-- p. 86 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 5. Conclusion
 
@@ -2198,12 +2113,10 @@ Ce constat conduit à s’interroger sur l’opportunité du raffinement des GHM
 [^105]: 105 Même si la construction des groupes s'est modifiée au cours du temps, la théorie veut que ce soit pour aller dans le sens d'une plus grande homogénéité des coûts.
 
 <!-- p. 87 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L’ATIH devrait mobiliser ses propres experts ou des chercheurs en économie de la santé pour affiner le diagnostic, déjà probant et décrit ci-dessus, de GHM qui ne s’approchent pas, même de très loin, du modèle théorique qui devrait être le leur.
 
 <!-- p. 88 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 #### Annexe n° 6. Représentativité de l’étude nationale des coûts et création des tarifs issus des coûts
 
@@ -2226,7 +2139,6 @@ Les écarts entre les catégories majeures de diagnostic (CMD) sont révélateur
 Si l’on s’intéresse à la représentativité des champs médical, chirurgical, obstétrique, interventionnel, le médical est nettement sur-représenté dans le secteur privé à but lucratif, tandis que l’interventionnel y est tout aussi nettement sous-représenté, alors même que cette activité se développe fortement.
 
 <!-- p. 89 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L’analyse par niveaux de sévérité, quel que soit le niveau considéré, atteste d’une sous - représentativité des centres hospitaliers et des établissements privés non lucratifs, d’une constante sur - représentativité des CHU.
 
@@ -2245,7 +2157,6 @@ Un décret précise que, si l’échantillon des établissements retenus est ins
 Pour renforcer le processus de recrutement des établissements de l’échantillon ENC, il serait nécessaire de donner les moyens à l’ATIH de contraindre les établissements complémentaires, qui auraient été identifiés deux années consécutives, à entrer dans le dispositif d’accompagnement (rémunéré et supervisé).
 
 <!-- p. 90 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 4. Données relatives à la représentativité de l’étude nationale des coûts
 
@@ -2274,7 +2185,6 @@ Tableau n° 1 : Echantillon d’établissements MCO participants à l’étude n
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Tableau n° 2 :  Comparaison de la répartition par types d’établissement du nombre de
 
@@ -2305,7 +2215,6 @@ Tableau n° 3 : Comparaison de la répartition des établissements entre le PMSI
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 <!-- tableau id=p092-t108 pages=92 -->
 - **Titre** : Tableau n° 4 : Répartition des sévérités par type d’établissements
@@ -2329,7 +2238,6 @@ Tableau n° 3 : Comparaison de la répartition des établissements entre le PMSI
 Carte :  Représentativité géographique de l’ENC par catégorie d’établissements
 
 <!-- p. 93 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Graphique n° 1 :  Nombre séjours inclus dans l’ENC par GHS (hors séances)
 
@@ -2386,7 +2294,6 @@ Graphique n° 2 :  Nombre de séjours inclus dans l’ENC par GHM (hors séances
 Source : Cour des comptes, d’après les données ATIH
 
 <!-- p. 94 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Tableau n° 5 : Distribution des dix premiers GHM dans l’activité des établissements
 
@@ -2414,7 +2321,6 @@ Tableau n° 5 : Distribution des dix premiers GHM dans l’activité des établi
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Tableau n° 6 : Distribution des dix premiers GHM dans l’activité des établissements privés
 
@@ -2449,7 +2355,6 @@ L’ATIH estime que les méthodes statistiques qu’elle met en œuvre garantiss
 Dans ses notes de fin de campagne, l’ATIH décrit le processus du calcul des coûts qui se divise en plusieurs étapes : corrections des surcoûts estimés, contrôles qualité, redressement et ajout d’un indicateur de qualité. Il semblerait que cette procédure soit réalisée une fois par GHM puis une fois par GHS, mais la documentation reste floue sur ce point.
 
 <!-- p. 96 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L’ATIH estime que les méthodes statistiques qu’elle met en œuvre garantissent la fiabilité des estimations de coût assises sur les résultats de l’ENC, qui demeure une enquête par sondage auprès d’un échantillon d’établissements volontaires dont les coûts moyens par GHS ou par GHM ne sont que des estimations des valeurs réelles. Une simple moyenne des coûts par GHM à partir des données de l’échantillon ENC n’est pas suffisamment précise car cet estimateur est trop dépendant de la structure de l’échantillon.
 
@@ -2474,7 +2379,6 @@ L’agence précise que la distribution du coût des séjours est approximée se
 [^108]: 108 ATIH, Notes de fin de campagne 2019. La détection des valeurs extrêmes est fondée sur la modélisation de la distribution des coûts, correspondant souvent en l’occurrence à une loi de Burr (ou Singh-Maddala), puis sur la détection des séjours dont les valeurs ont une faible probabilité de survenir au regard de cette distribution. Cette méthodologie remplace l’utilisation de tests des étendues de Tukey.
 
 <!-- p. 97 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### Le redressement des coûts par calage sur marge
 
@@ -2491,7 +2395,6 @@ Malgré tout, la question du choix des variables de calage se pose. L’échanti
 [^109]: 109 La documentation op. cit. faisant référence aux GHM et aux GHS, il est compris que la méthode est appliquée à la fois GHM par GHM, et GHS par GHS.
 
 <!-- p. 98 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Afin de tenir compte de ces éventuelles différences de gestion entre les établissements inclus et non inclus dans l’ENC, il pourrait être pertinent de caler les séjours également sur des variables de gestion et financières, telles que le taux de vacance du personnel médical, le déficit pluriannuel, la part de l’intérim... Cela suppose que soient prises des précautions méthodologiques ou de mise en œuvre technique. Il faudrait vérifier que ces variables sont exogènes et explicatives des coûts. Pour la prise en compte du déficit, peut se poser la question de l'endogénéité par rapport au coût. D'autre part, les variables prises en compte au niveau établissement ont tendance à être peu explicatives au niveau du séjour. Un établissement peut en effet être efficient sur une part de son activité et pas sur l'autre. Enfin, il faudrait s'assurer que ces variables ont un effet significatif sur le coût, étant donné que le calage a tendance à échouer si le nombre de variables est trop important.
 
@@ -2512,7 +2415,6 @@ Une fois le redressement réalisé, par calage ou petits domaines, l’ATIH proc
 L’ERE consiste à mesurer la dispersion des coûts autour du coût moyen estimé. Une dispersion de moins de 10 % est considérée bonne, entre 10 et 20 % sera jugée correcte, et, au-delà, elle est considérée comme mauvaise. Pour les GHM avec un nombre insuffisant de séjours, l’ERE n’est pas calculée.
 
 <!-- p. 99 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 L’intervalle de confiance est construit à partir de l’ERE. Il ajoute au coût moyen estimé une borne haute et une borne basse entre lesquels le véritable coût moyen national a 95 % de chance d’être compris.
 
@@ -2537,12 +2439,10 @@ Enfin, certaines différences de périmètre persistent et ne peuvent pas être 
 [^110]: 110 IGF, Évaluation de la tarification des soins hospitaliers et des actes médicaux, IGF n° 2011-M-056-01, avril 2012. 111 Les médicaments et les DMI facturables en sus, les suppléments journaliers et au séjour, les médicaments sous autorisation temporaire, les charges inhérentes au fonctionnement des SMUR, les charges de laboratoire hors nomenclature, les séances de radiothérapie et dialyse en sus, les honoraires libéraux des médecins du secteur privé lucratif et ceux des praticiens hospitaliers dans le secteur public. Il s’agit ensuite de réintégrer les médicaments et DMI radiés de la liste en sus entre la campagne ENC et la publication du décret tarifaire, soit sur trois ans. Les dépenses liées aux suppléments journaliers et suppléments au séjour, qui font l’objet de remboursements distincts des tarifs, sont également déduites des coûts. Cette déduction est faite globalement sur tous les séjours au prorata du volume total des dépenses qui relèvent de ces suppléments.
 
 <!-- p. 100 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Pour intégrer ces différences résiduelles de périmètre entre l’estimateur en construction et les tarifs, l’ATIH réalise, en troisième étape, l’ajustement à la masse tarifaire totale des recettes T2A versées sur l’année, par secteur. Cette opération permet de passer de la notion de coût moyen à la notion de « tarif issu des coûts ». Cet ajustement consiste à multiplier tous les TIC d’un même secteur par un même coefficient, de sorte que la valorisation totale de l’activité par les TIC soit égale à la valorisation totale de l’activité par les tarifs. L’ATIH précise que ce coefficient multiplicateur n’est porteur d’aucune information économique et qu’il ne pourrait être interprété comme une mesure de l’écart à un niveau de recettes équivalents aux coûts sur l’ensemble du secteur. Cette opération permet de mesurer la distorsion entre l’échelle de tarifs et l’échelle de tarifs issus des coûts, sans qu’il soit pour autant possible de comparer une charge à un financement ni d’évaluer un taux de marge ou une perte moyenne pour un établissement.
 
 <!-- p. 101 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 #### Annexe n° 7. Dynamique de la distorsion tarifaire
 
@@ -2559,7 +2459,6 @@ Graphique n° 1 :   Evolution des écarts par rapport à la neutralité tarifair
 en proportion du coût de chaque secteur
 
 <!-- p. 102 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Source : ATIH, Méthodologie – Méthode alternative à la comparaison des coûts et des tarifs, 2019, traitements Cour des comptes. Note de lecture : le niveau de financement du champ de la médecine était en 2014 de -16,2 % pour le secteur privé lucratif et de -12,7 % en 2020. La flèche traduit la dynamique d’évolution des écarts sur la période, soit l’éloignement ou le rapprochement à la neutralité tarifaire.
 
@@ -2578,7 +2477,6 @@ Les graphiques n°3A et n°3B ci-dessous représentent les écarts de financemen
 La transplantation d’organe (CMD 27), uniquement représentée dans le secteur public, est toujours la catégorie la plus soutenue financièrement en 2020, avec un écart relatif entre tarif et tarif issus des coûts ayant peu évolué depuis 2014 ; mais elle ne représente pas l’écart en valeur monétaire le plus conséquent. Il s’agît des séances (CMD 28), ayant fait l’objet d’une progression des niveaux de financement dans le secteur public et d’un recul important dans le secteur privé lucratif.
 
 <!-- p. 103 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Graphique n° 3A : Evolution des écarts par rapport à la neutralité tarifaire par CMD dans le secteur ex-DG
 
@@ -2591,7 +2489,6 @@ Graphique n° 3B : Evolution des écarts par rapport à la neutralité tarifaire
 Source : ATIH, Méthodologie – Méthode alternative à la comparaison des coûts et des tarifs, 2019, traitements Cour des comptes.
 
 <!-- p. 104 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 Les tableaux suivants présentent l’évolution de ces écarts relatifs (tarif/tarifs issus des coûts) pour différentes CMD et permettent d’apprécier les écarts de financement spécifiques sur les GHS qui sont communs aux deux secteurs.
 
@@ -2623,7 +2520,6 @@ A titre illustratif, l’étude des distorsions tarifaires constatées entre 201
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### 3. Analyse de la CMD 13 : Affections de l’appareil génital féminin
 
@@ -2651,7 +2547,6 @@ L’analyse des distorsions tarifaires de la CMD n°13 présentée dans le table
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 #### Annexe n° 8. Comparaisons internationales
 
@@ -2662,7 +2557,6 @@ Au niveau international, des systèmes très divers de financement du système d
 - les financements à caractère rétrospectif : les financements sont attribués a postériori en fonction de l’année écoulée. Il en existe également deux grands groupes : le paiement par procédure (fee for service) et le financement forfaitaire par cas (Activity Based Funding). Dans le premier cas, l'établissement est rémunéré pour chaque journée d'hospitalisation, pour chaque médicament ou dispositif médical et pour chaque acte médical faisant l'objet d’une nomenclature d'acte. A chaque acte sont associés un libellé et un tarif, soit fixé unilatéralement par les autorités, soit négocié avec les payeurs. Dans le second cas, le financement est effectué par patient admis en fonction de sa pathologie plutôt que par acte. Chaque patient admis est assigné à un groupe cliniquement et économiquement homogène (Diagnosis Related groups), auquel est assigné un tarif. Les établissements reçoivent après le traitement un montant fixe par séjour, indépendamment des coûts qu'il a effectivement supportés.
 
 <!-- p. 107 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 <!-- tableau id=p107-t119 pages=107 -->
 - **Titre** : Tableau n° 1 : avantages et inconvénients des différents modèles de financement
@@ -2675,7 +2569,6 @@ Au niveau international, des systèmes très divers de financement du système d
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 <!-- tableau id=p108-t085 pages=108 -->
 | Financement à caractère rétrospectif : paiement après que les soins sont donnés - l'argent suit le patient, mais les tarifs (ou prix, ou remboursements) sont fixés et connus à l'avance, revêtant un caractère prospectif | Financement à caractère rétrospectif : paiement après que les soins sont donnés - l'argent suit le patient, mais les tarifs (ou prix, ou remboursements) sont fixés et connus à l'avance, revêtant un caractère prospectif | Financement à caractère rétrospectif : paiement après que les soins sont donnés - l'argent suit le patient, mais les tarifs (ou prix, ou remboursements) sont fixés et connus à l'avance, revêtant un caractère prospectif |
@@ -2687,7 +2580,6 @@ Au niveau international, des systèmes très divers de financement du système d
 Sur les 26 pays de l’OCDE étudié par l’ouvrage, 19 possèdent un système mixte combinant des aspects de financement forfaitaires prospectifs (comme les MIGAC) et des aspects de financement à caractère rétrospectif (comme la T2A).
 
 <!-- p. 109 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 De nouveaux types de financement expérimentés dans les pays de l’OCDE. Des nouveaux types de financement visant à améliorer la qualité des soins et favoriser une approche globale du patient tout au long de la chaine de soins ont été développées dans différents pays. Ils peuvent être divisés en deux groupes : - les financements à la qualité ; - les modèles alternatifs de financement. Les modèles sont les suivants :
 
@@ -2704,7 +2596,6 @@ De nouveaux types de financement expérimentés dans les pays de l’OCDE. Des n
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: LA TARIFICATION A L’ACTIVITE -->
 
 ###### Un exemple de paiement groupé avec des résultats significatifs « le bundled payment for care improvement initiative »
 

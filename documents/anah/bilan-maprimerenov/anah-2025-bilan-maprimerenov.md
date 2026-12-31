@@ -559,7 +559,8 @@ ISOLATION DES MURS PAR L’EXTÉRIEUR
 9 005
 
 <!-- p. 20 -->
-<!-- entete-page: Détail des gestes de travaux -->
+
+## Détail des gestes de travaux
 
 ###### parmi les dossiers Ma Prime Rénov’ accordés en 2025
 

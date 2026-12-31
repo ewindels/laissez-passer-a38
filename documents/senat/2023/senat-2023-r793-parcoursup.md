@@ -42,7 +42,6 @@ Sénateur
 (1) Cette commission est composée de : M. Laurent Lafon, président ; M. Max Brisson, Mme Laure Darcos, MM. Stéphane Piednoir, Michel Savin, Mme Sylvie Robert, MM. David Assouline, Julien Bargeton, Pierre Ouzoulias, Bernard Fialaire, Jean-Pierre Decool, Mme Monique de Marco, vice-présidents ; Mmes Céline Boulay-Espéronnier, Else Joseph, Marie-Pierre Monier, Sonia de La Provôté, secrétaires ; MM. Maurice Antiste, Jérémy Bacchi, Mmes Annick Billon, Alexandra Borchio Fontimp, Toine Bourrat, Céline Brulin, Samantha Cazebonne, M. Yan Chantrel, Mmes Nathalie Delattre, Véronique Del Fabro, M. Thomas Dossus, Mmes Sabine Drexler, Laurence Garnier, Béatrice Gosselin, MM. Jacques Grosperrin, Jean Hingray, Jean-Raymond Hugonet, Claude Kern, Mikaele Kulimoetoke, Michel Laugier, Pierre-Antoine Levi, Jean-Jacques Lozach, Jacques-Bernard Magner, Jean Louis Masson, Mme Catherine Morin-Desailly, MM. Olivier Paccaud, Damien Regnard, Bruno Retailleau, Mme Elsa Schalck, M. Lucien Stanzione, Mmes Sabine Van Heghe, Anne Ventalon, M. Cédric Vial.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -66,7 +65,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - EXAMEN EN COMMISSION — p. 21
@@ -75,7 +73,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # LISTE DES RECOMMANDATIONS DE LA MISSION D’INFORMATION
 
@@ -100,7 +97,6 @@ Recommandation n° 8 : Assurer un service public d’accompagnement à l’orien
 - Sanctuariser les 54 heures annuelles dédiées à l’accompagnement à l’orientation au lycée ;
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 - Reconsidérer, au regard des besoins, les effectifs des autres professionnels intervenant dans l’orientation (conseillers d’orientation, psychologues de l’éducation nationale, personnels des centres d’information et d’orientation …) ;
 
@@ -109,7 +105,6 @@ Recommandation n° 8 : Assurer un service public d’accompagnement à l’orien
 - Mettre à profit la période de latence de trois mois entre les épreuves de spécialité du baccalauréat et les épreuves finales pour préparer les lycéens à leur arrivée dans l’enseignement supérieur.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # AVANT-PROPOS
 
@@ -122,7 +117,6 @@ Afin de poursuivre l’amélioration de Parcoursup et surtout de gagner la confi
 [^1]: 1 Ce chiffre comprend les vœux et les sous-vœux.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 ## I. UN CONSTAT GÉNÉRAL PARADOXAL : UNE PLATE-FORME QUI
 
@@ -141,7 +135,6 @@ Le site Parcoursup et la procédure d’affectation associée ont indéniablemen
 [^1]: 1 En 2023, les lycéens pourront hiérarchiser leurs vœux placés sur liste d’attente du 30 juin au 3 juillet, en lieu et place du 15 au 18 juillet, en 2022. En outre, la phase principale prendra fin le 7 juillet 2023, en même temps que la fin de l’année scolaire, soit une semaine plus tôt que l’an dernier.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 # Sorbonne Université – Lettres, Arts, Langues, Sciences Humaines et Sociales (Paris 5e Arrondissement – 75)
 
@@ -154,7 +147,6 @@ AMÉLIORATION GÉNÉRALE
 Alors que les améliorations informationnelles et procédurales apportées à Parcoursup sont largement reconnues, il est paradoxal de constater que l’appréciation portée par ses usagers se dégrade. L’enquête d’opinion annuelle, commandée par le ministère de l’enseignement supérieur depuis 2020 et réalisée par l’institut de sondages Ipsos, fait ainsi état, en 2022, d’une angoisse croissante et d’une érosion du sentiment de clarté, de fiabilité, de transparence, de justice, de rapidité. Nombre de témoignages de lycéens et de leurs familles, largement relayés dans les médias à chaque nouvelle session de la procédure, corroborent ce constat.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 83%
 
@@ -173,7 +165,6 @@ Comme le précise toutefois le Comité éthique et scientifique de Parcoursup da
 [^2]: 2 Comité ethnique et scientifique de Parcoursup, 5ème rapport annuel au Parlement, février 2023.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 - le caractère encore trop opaque des modalités de classement utilisées par les commissions d’examen des vœux, qui sont à la discrétion de chaque formation et qui donnent lieu à des pratiques très diverses (emploi ou non d’une formule mathématique de pré-classement, prise en compte ou non du lycée d’origine…) : ce manque de transparence – notamment en comparaison de certaines pratiques étrangères1 –, couplée à une grande hétérogénéité des méthodes de classement, suscite toujours une forte suspicion et ne permet pas aux candidats de bien estimer leurs chances d’admission. Or sans confiance des jeunes et de leurs familles dans la façon dont les dossiers sont examinés et classés, le système ne peut susciter l’adhésion.
 
@@ -192,7 +183,6 @@ Recommandation n° 1 : Pour faciliter le travail de présentation des formations
 [^1]: 1 En Allemagne, Finlande, Suède, Danemark, Norvège, la pondération des critères utilisés par les formations est généralement rendue publique et explicitée. Cette approche facilite l’acceptation des décisions d’affectation, en limitant les soupçons d’arbitraire.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Le rapporteur estime, en outre, qu’une méthodologie commune de présentation et d’évaluation par filière de formation permettrait de gagner en lisibilité et en équité. L’exemple de la licence « sciences et techniques des activités physiques et sportives » (Staps) est, à cet égard, particulièrement intéressant. À ce jour, il s’agit de la seule filière ayant pris l’initiative de mettre au point une procédure nationale de classement des candidatures, basée sur des attendus et un barème communs.
 
@@ -213,7 +203,6 @@ Plus globalement, sur la hiérarchisation des vœux – sujet sur lequel la comm
 [^1]: 1 Cf. rapport annuel 2021 du Comité éthique et scientifique de Parcoursup.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 C. APPROFONDIR LA TRANSPARENCE DES CRITÈRES D’EXAMEN DES VŒUX
 
@@ -226,7 +215,6 @@ Pour le rapporteur, l’enjeu n’est pas de quantifier et de rendre publique l�
 [^1]: 1 Résultats académiques ; compétences académiques ; acquis méthodologiques, savoir-faire, savoir-être ; motivation, connaissance de la formation et cohérence du projet ; engagements, activités et centres d’intérêt. 2 « Essentiel », « très important », « important », « complémentaire ».
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Des améliorations complémentaires à celles déjà réalisées sont, selon lui, possibles. Par exemple, pourquoi ne pas publier le coefficient affecté à telle matière dans une formule de pré-classement ? Pourquoi ne pas préciser quantitativement, et plus seulement qualitativement, certains éléments composant les cinq grandes catégories de critères généraux d’examen des vœux lorsque cette quantification existe ?
 
@@ -245,7 +233,6 @@ Afin de favoriser l’accès à l’enseignement supérieur des élèves des cat
 [^1]: 1 Cour des comptes, « Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants », février 2020. 2 Décision n° 2019-021.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Pour améliorer la part des boursiers admis dans l’enseignement supérieur, plusieurs pistes d’évolution pourraient être envisagées : un changement de définition de la catégorie de boursiers en retenant celle en vigueur dans l’enseignement supérieur (ce qui permettrait de diversifier davantage les profils)3, une refonte des modalités de fixation des quotas de boursiers (par exemple, en relevant le plancher défini pour certaines filières sélectives), un renforcement de la lutte contre l’autocensure…
 
@@ -258,7 +245,6 @@ Le rapporteur a également été sensibilisé par le président du Comité éthi
 [^1]: 1 Quotas de boursiers dans Parcoursup : le plancher a été fixé à 5 % pour toutes les formations dont la part de lycéens boursiers parmi les candidats était inférieure à ce chiffre. Pour les autres formations, le taux minimum est égal à la part de candidats bénéficiaires d’une bourse nationale de lycée, chiffre auquel s’ajoute systématiquement deux points. 2 Rapport précité. 3 Jusqu’à présent, la définition retenue est celle des bénéficiaires d’une bourse nationale de lycée. 4 Il n’existe pas de définition formelle de la catégorie des étudiants en reprise d’études. La notion de « reprise d’études » est toutefois associée à celle de formation tout au long de la vie. Sous le terme « candidats en reprises d’études », le service de statistiques et d’analyses (Sies) du ministère de l’enseignement supérieur retient la définition, très large, de candidats qui « n’étaient pas scolarisés l’année précédente ».
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Comme le note le comité dans son dernier rapport, les candidats en reprise d’études, contrairement aux néo-bacheliers voire aux candidats en réorientation, ne disposent pas, compte tenu de leur trajectoire particulière, du même « environnement de conseil et d’orientation organisé », ni de « toutes les informations collectées classiquement par la plateforme et attendus des formations ».
 
@@ -281,7 +267,6 @@ Des travaux de recherche sur Parcoursup et, plus globalement, sur l’orientatio
 [^1]: 1 Mmes Marie-Paule Couto et Marion Valarcher, sociologues, autrices de l’étude « La motivation au pied de la lettre. Construction et expression des aspirations scolaires sur Parcoursup » ; Mme Agnès Van Zanten, sociologue de l’éducation, directrice de recherche CNRS/Sciences Po/Centre de recherche sur les inégalités sociales (CRIS) ; Mme Anne-Claudine Oller, sociologue, autrice du livre « Le coaching scolaire. Un marché de la réalisation de soi ».
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 - au niveau de la précocité du service délivré : certains établissements, notamment ceux situés dans un environnement social favorisé, mettent en place un accompagnement à l’orientation dès la dernière année de collège ou dès la seconde, alors que d’autres, généralement moins favorisés socialement, attendent l’année de première voire de terminale ;
 
@@ -294,7 +279,6 @@ Les raisons à cette hétérogénéité sont multiples : caractéristiques de l�
 Le rapporteur alerte sur le fait que les lacunes et l’hétérogénéité du service public de l’accompagnement à l’orientation au lycée alimentent l’essor d’un marché privé. Même si celui-ci est, à ce jour, difficilement quantifiable, plusieurs études font état de signaux très dynamiques comme l’augmentation du nombre de structures privées proposant des services de coaching scolaire ou la présence de plus en plus importante de ces entreprises dans les salons d’orientation. Or le développement de ce secteur privé de l’accompagnement à l’orientation contribue à aggraver les inégalités sociales entre lycéens, puisqu’y ont majoritairement recours ceux issus de milieux favorisés, compte tenu des tarifs pratiqués.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 B. DES INÉGALITÉS DANS L’ACCOMPAGNEMENT À L’ORIENTATION QUI
 
@@ -317,7 +301,6 @@ Recommandation n° 8 : Assurer un service public d’accompagnement à l’orien
 - Sanctuariser les 54 heures annuelles dédiées à l’accompagnement à l’orientation au lycée ;
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 - Reconsidérer, au regard des besoins, les effectifs des autres professionnels intervenant dans l’orientation (conseillers d’orientation, psychologues de l’éducation nationale, personnels des centres d’information et d’orientation …) ;
 
@@ -326,7 +309,6 @@ Recommandation n° 8 : Assurer un service public d’accompagnement à l’orien
 - Mettre à profit la période de latence de trois mois entre les épreuves de spécialité du baccalauréat et les épreuves finales pour préparer les lycéens à leur arrivée dans l’enseignement supérieur.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -351,7 +333,6 @@ J’identifie trois améliorations principales :
 - un calendrier plus cohérent et accéléré : l’année 2023 voit converger les calendriers du baccalauréat et de Parcoursup, avec la prise en compte, dans le dossier de candidature, des notes obtenues aux épreuves des enseignements de spécialité qui se sont tenues en mars. Cette année marque aussi une accélération de la procédure, avec l’avancement de la période à laquelle les candidats ayant conservé des vœux en attente devront les ordonner (du 30 juin au 3 juillet, en lieu et place du 15 au 18 juillet l’année dernière) et de la date à laquelle la phase principale d’admission prendra fin (le 7 juillet, contre une semaine plus tard l’année dernière).
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Malgré ces améliorations, l’appréciation portée par les usagers de Parcoursup se dégrade. La dernière enquête d’opinion annuelle, commandée par le ministère de l’enseignement supérieur et réalisée par l’institut de sondages Ipsos, fait ainsi état d’une angoisse croissante et d’une érosion du sentiment de clarté, de fiabilité, de transparence, de justice, de rapidité.
 
@@ -366,7 +347,6 @@ Ensuite, la longueur de la procédure. Même si, en 2022, 88 % des néo-bachelie
 Enfin et surtout, le caractère encore trop opaque des modalités de classement utilisées par les commissions d’examen des vœux. Celles-ci étant à la discrétion de chaque formation, elles donnent lieu à des pratiques très diverses : emploi ou non d’une formule mathématique de pré classement, prise en compte ou non du lycée d’origine… Ce manque de transparence
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 - notamment en comparaison de certaines pratiques étrangères (Allemagne, pays scandinaves) –, couplée à une grande hétérogénéité des méthodes de classement, suscite toujours une forte suspicion et ne permet pas aux candidats de bien estimer leurs chances d’admission. Or il est évident que, sans confiance des jeunes et de leurs familles dans la façon dont les dossiers sont examinés et classés, le système ne peut susciter l’adhésion.
 
@@ -381,7 +361,6 @@ Deuxième axe d’amélioration : avancer la date de hiérarchisation des vœux 
 J’en profite pour vous livrer quelques éléments d’analyse sur la hiérarchisation des vœux – sujet sur lequel notre commission s’était largement penchée lors de la création de Parcoursup. Au cours de mes auditions, il nous a été rapporté par plusieurs interlocuteurs un dilemme. Certes, la hiérarchisation des vœux – a fortiori plus celle-ci est précoce dans le calendrier – présente des avantages certains en termes de réduction des délais, d’efficacité de la procédure, de diminution de l’anxiété des candidats, mais elle est aussi génératrice d’une aggravation des inégalités entre lycéens. En effet, savoir hiérarchiser ses vœux suppose une démarche stratégique, qui n’est pas à la portée de tous, en particulier pour les lycéens les moins informés et les moins accompagnés dans l’élaboration de leur projet d’orientation. La hiérarchisation accroît également le phénomène d’autocensure, dont font généralement preuve les élèves les moins bien dotés socialement. Ces constats posent donc avec acuité la question de l’accompagnement à l’orientation au lycée, qui fera l’objet de mon dernier développement.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Troisième axe d’amélioration, sans doute le plus important : approfondir la transparence des critères d’examen des vœux. Je crois qu’il faut saluer les nouvelles modalités d’information sur les critères de classement dans les fiches des formations en 2023, en particulier l’introduction d’une pondération quantitative des cinq grandes familles de critères généraux d’examen des vœux et d’une pondération qualitative des sous-critères utilisés au sein de chacune d’entre elles.
 
@@ -398,7 +377,6 @@ Je remarque cependant, après avoir échangé avec les représentants de plusieu
 À mes yeux, l’enjeu n’est pas de quantifier et de rendre publique l’intégralité des éléments de notation utilisés par les commissions d’examen des vœux. Cette approche un peu excessive pourrait générer des effets pervers, comme une course à l’évaluation quantitative au détriment de l’appréciation humaine et une rigidification du système alors que des ajustements sont parfois nécessaires d’une année sur l’autre.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Je suis toutefois convaincu que la demande d’une plus grande transparence, largement exprimée par les usagers de Parcoursup, est légitime : la transparence est, en effet, la matrice de la confiance dans le dispositif, donc de sa réussite. Ne pas y répondre, c’est alimenter l’anxiété, créer de la frustration, nuire à l’efficience de l’orientation, pénaliser certaines catégories de jeunes.
 
@@ -417,7 +395,6 @@ La première catégorie que j’identifie est celle des boursiers. Vous le savez
 Pour améliorer la part des boursiers admis dans l’enseignement supérieur, plusieurs pistes d’évolution pourraient être envisagées : un changement de définition de la catégorie de boursiers en retenant celle en vigueur dans l’enseignement supérieur - ce qui permettrait de diversifier davantage les profils ; une refonte des modalités de fixation des quotas de boursiers - par exemple, en relevant le plancher défini pour certaines filières sélectives ; un renforcement de la lutte contre l’autocensure…
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Ces différentes options doivent être travaillées et concertées, d’où ma sixième recommandation, appelant le ministère à revoir les modalités d’accès facilité des boursiers à l’enseignement supérieur, pour les rendre plus opérantes.
 
@@ -438,7 +415,6 @@ Les travaux de recherche disponibles, dont plusieurs m’ont été présentés e
 - au niveau de la précocité du service délivré : certains établissements, notamment ceux situés dans un environnement social favorisé, mettent en place un accompagnement à l’orientation dès la dernière année de collège ou dès la seconde, alors que d’autres, généralement moins favorisés socialement, attendent l’année de première voire de terminale ;
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 - au niveau de l’intensité de l’accompagnement : c’est également dans les établissements considérés comme favorisés que le suivi des élèves apparaît beaucoup plus serré et régulier que dans les établissements qui le sont moins ;
 
@@ -459,7 +435,6 @@ Pour toutes ces raisons, il est urgent que l’État revoie les modalités et le
 - une réduction des inégalités entre lycéens dans l’accès à un accompagnement de qualité ;
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 - une maîtrise de Parcoursup par tous ;
 
@@ -486,7 +461,6 @@ M. Pierre Ouzoulias. – Merci beaucoup pour la qualité de votre travail. Grâc
 Je partage intégralement vos observations. J’aimerais revenir sur la question des algorithmes locaux, sur laquelle je travaille depuis six ans. Cette mécanique cachée permet à certaines filières de sélectionner plus rapidement les dossiers. Il faut rappeler que cela est contraire à la loi. Le règlement général sur la protection des données (RGPD) interdit totalement de faire de la sélection de dossiers sur des critères seulement algorithmiques. Nous discutons en ce moment du projet de loi visant à sécuriser et réguler l’espace numérique, dans lequel nous tentons d’imposer aux GAFAM le respect du RGPD. Il serait quand même invraisemblable que nous n’arrivions pas à l’imposer aux administrations publiques. Le ministère de l’enseignement supérieur et de la recherche doit mener un véritable contrôle de légalité en la matière, pour s’assurer que tous les établissements gèrent la sélection de ces dossiers en conformité avec le RGPD. Aujourd’hui, ce n’est pas le cas.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Je partage complètement votre sentiment en ce qui concerne les lycées d’origine. J’ajoute qu’on observe une certaine conjonction avec le « Parcoursup » du master, dont c’est la première année. Cela a conduit à une tendance à la métropolisation des filières. Il est très difficile pour des étudiants ayant fait leur licence ou leur master 1 dans des universités de province de rejoindre des universités des métropoles. Des filières se créent sur des bases géographiques. Comme vous l’aviez montré, monsieur le Président, dans votre rapport d’information sur la condition de la vie étudiante, il y a une diminution de la mobilité étudiante. La réforme d’accès aux masters a encore accentué cette tendance.
 
@@ -499,7 +473,6 @@ Mme Annick Billon. – J’adresse également mes félicitations au rapporteur p
 Nous partageons les recommandations sur la lutte contre les inégalités. Le lycée d’origine ne peut pas être déterminant pour l’orientation. Cela défavorise notamment les territoires ruraux. Certains élèves, malgré des notes tout à fait correctes, n’ont aucune chance d’accéder à certaines filières. Je voudrais en profiter pour soulever la question des places pour jeunes filles en internat, qui m’a été signalée. Certaines filières dans l’enseignement supérieur obligent à l’internat. Or, le nombre de places pour jeunes filles en internat est souvent bien inférieur à celui des places pour garçons. Il y a donc une discrimination et cela rend encore plus difficile l’augmentation de la proportion de jeunes filles dans ces filières, notamment scientifiques. Je songe notamment à des filières en région parisienne, non loin du secteur géographique de notre collègue Laure Darcos…
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Je suis également sensible aux propositions sur l’accès des boursiers, ainsi que des personnes en reprise d’études. Les carrières et les parcours professionnels sont amenés à évoluer et un certain nombre de personnes sont dès lors conduites à devoir se former à nouveau.
 
@@ -514,7 +487,6 @@ Je voudrais revenir sur la recommandation n° 5 relative au lycée d’origine. 
 Je trouve également intéressante la recommandation n° 7 s’agissant des candidats en reprise d’études. Je ne pensais pas qu’ils étaient si nombreux. C’est une catégorie en développement et il est important que Parcoursup s’adapte à cette population. S’agissant du calendrier, il faudra voir comment celui-ci pourra s’adapter aux récentes annonces qui ont été faites.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 M. Max Brisson. – Sylvie Robert ayant dressé une couronne de laurier sur la tête de Jacques Grosperrin, j’en suis donc dispensé. J’ai aussi beaucoup apprécié l’écho de l’intervention de Pierre Ouzoulias ; il y a bien eu un binôme dans l’analyse.
 
@@ -527,7 +499,6 @@ Je veux saluer les recommandations de ce rapport concernant l’information, l�
 Cette recommandation n° 5 interroge par ailleurs la pratique de l’évaluation dans les lycées. S’il avait été conçu dans une réforme globale, Parcoursup aurait pu être l’occasion d’interroger les distorsions d’évaluation. Les commissions savaient lisser ces distorsions, ce que ne sait pas faire la plateforme. Se pose donc le sujet d’une harmonisation globale des évaluations. En la matière, l’origine des lycées crée de très fortes distorsions.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Par nature girondine et par esprit décentralisateur et régionaliste, j’ai quelques réticences à l’idée d’un service public national d’orientation. Cela ne m’a pas empêché de proposer un service public national de soutien scolaire ; on n’est pas à une contradiction près… Je serais plutôt favorable à ce que l’on confie la politique d’orientation aux régions. Mais c’est un débat à mener et chaque position est légitime. La réalité est que dans les lycées de petite taille, les heures qui devraient être consacrées à l’orientation sont dédiées à l’enseignement des spécialités. Les proviseurs font ce choix pour permettre à leur lycée de conserver la palette la plus large possible de spécialités, dans un système de concurrence entre les établissements.
 
@@ -540,7 +511,6 @@ Je rappelle que la seconde de détermination date des années 1980. Le fait que 
 Je suis favorable au système des spécialités, mais cela officialise le fait que l’orientation s’effectue dès la première. Faudrait-il encore qu’il y ait bien un consensus sur le sujet dans le pays. Nous ne l’avons jamais vérifié.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Or, quand on ne vérifie pas les consensus et qu’il n’y a pas de débat, les rancœurs et les non-dits se cristallisent dans un seul lieu : en l’occurrence ici Parcoursup. On fait porter à la pauvre plateforme bien des responsabilités qui sont d’ordre politique. Cela n’enlève rien au débat sur les algorithmes, dont je ne suis pas spécialiste et que je laisse à Pierre Ouzoulias.
 
@@ -555,7 +525,6 @@ Par ailleurs, il faut faire une pause dans les réformes et s’assurer que cell
 J’ai appris à l’occasion de Parcoursup que les écoles d’ingénieurs ont un critère supplémentaire, en faisant payer la participation aux concours. Il faut donc débourser de l’argent pour donner plus de chances à son enfant, ce qui n’est pas acceptable. On voit bien qu’il y a ainsi des inégalités, qu’il faut arriver à corriger le plus vite possible.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 La recommandation n° 7 est l’occasion d’évoquer ces élèves qui ont été pris sur Parcoursup, mais sur des choix par défaut. Le nombre de jeunes réorientés est en augmentation. Cette réorientation prend aujourd’hui des proportions trop importantes, dues à la mauvaise orientation au premier choix.
 
@@ -572,7 +541,6 @@ En 2021, on estimait à 48 % le nombre de bacheliers français de l’étranger 
 Mme Elsa Schalck. – À mon tour, je salue le rapport de notre collègue Jacques Grosperrin, qui travaille de longue date sur Parcoursup. Nous voyons bien à quel point l’orientation continue à être une période anxiogène pour les jeunes et leurs parents. Depuis le lancement de Parcoursup en 2018, cette procédure est toujours aussi stressante et opaque.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 L’outil a connu des améliorations techniques et procédurales ; c’est un point positif. Mais cet outil doit en rester un. Les algorithmes ne doivent pas remplacer l’humain. Les décisions d’orientation, pour le parcours et pour le choix géographique, sont des choix humains.
 
@@ -589,7 +557,6 @@ Nous avions demandé une transparence sur les critères d’évaluation. Il est 
 Mme Alexandra Borchio Fontimp. – Je voudrais, avec sincérité, féliciter les travaux du rapporteur. Ce rapport est au cœur de l’actualité puisque le Président de la République a reconnu à Marseille que Parcoursup avait des failles. Le Gouvernement a certes l’habitude de le répéter chaque année, mais on peut espérer de nouvelles améliorations pour cette année. Le travail de Jacques Grosperrin permettra de documenter les projets du Gouvernement en la matière.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Aujourd’hui, c’est un fait : plus de la moitié des étudiants de première année de licence échouent. Il y a plus que des ajustements à proposer s’agissant de Parcoursup ; il faut initier une réforme, avec un focus nécessaire sur l’orientation. J’ai eu récemment le témoignage d’un lycéen d’Antibes en classe de première ayant pris comme options mathématiques et sciences économiques. Il a fait ce choix pour disposer, dans le cadre de Parcoursup, d’une matière scientifique et d’une matière économique. Il a décidé par la suite de candidater à la filière Staps. Parcoursup lui a alors demandé d’avoir l’option SVT. Il était prêt à redoubler sa première afin d’avoir cette option SVT. N’étant pas en échec scolaire, le lycée lui a refusé le redoublement, l’empêchant ainsi de pouvoir accéder à son projet…
 
@@ -604,7 +571,6 @@ Vous êtes plusieurs à avoir insisté sur la métropolisation des filières. Ce
 Je note par ailleurs la remarque d’Annick Billon sur l’insuffisance de places pour les jeunes filles en internat. Cela est simplement inacceptable.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 S’agissant de la recommandation n° 5, qui appelle à retenir un critère plus objectif que celui du lycée d’origine ; vous avez raison de pointer ses difficultés de mise en œuvre. Nous avons formulé cette proposition pour que le ministère de l’enseignement supérieur s’empare de ce sujet. Il est aujourd’hui dans une forme d’hypocrisie, en laissant les établissements faire ce qu’ils veulent ; il faut qu’il se positionne. Notre proposition s’inspire notamment de celle formulée par l’économiste Julien Grenet, que nous avons auditionné. Il doit y avoir des services compétents au ministère pour se pencher sur les modalités techniques permettant de mettre en œuvre cette recommandation !
 
@@ -627,7 +593,6 @@ M. Jacques Grosperrin, rapporteur. – Je crois qu’il serait utile de l’insc
 Il est vrai que certains élèves échappent à Parcoursup. Dans ma région, qui est limitrophe de la Suisse, les élèves du lycée horloger de
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Morteau ne s’inscrivent même pas sur la plateforme. Lors des journées portes ouvertes, des entreprises comme Cartier ou Jaeger-LeCoultre viennent les débaucher, avec des propositions de salaire de 7 à 8 000 euros à 18 ans. Cela pose cependant un problème pour leur progression de carrière. Ils progresseraient davantage s’ils faisaient un BTS par exemple. Nous connaissons aussi tous les cas d’élèves allant faire à l’étranger leurs écoles vétérinaires ou leurs études de médecine. Or, tout le monde ne peut pas se permettre de le faire. Je note que ce sont d’ailleurs souvent des enfants d’enseignants, qui disposent en la matière d’informations…
 
@@ -656,7 +621,6 @@ Les recommandations sont adoptées à l’unanimité.
 La commission adopte le rapport d’information et en autorise la publication.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -683,7 +647,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 - Mme Agnès VAN ZANTEN, sociologue de l’éducation, directrice de recherche CNRS/Sciences Po/Centre de recherche sur les inégalités sociales (CRIS).
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 ### Mardi 28 mars 2023
 
@@ -710,7 +673,6 @@ Comité éthique et scientifique de Parcoursup (CESP) : M. Gilles ROUSSEL, prés
 Université de Franche-Comté : Mme Laurence RICQ, vice-présidente en charge de la formation.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 <!-- tableau id=p041-t151 pages=41 -->
 - **Titre** : TABLEAU DE MISE EN ŒUVRE ET DE SUIVI DES RECOMMANDATIONS

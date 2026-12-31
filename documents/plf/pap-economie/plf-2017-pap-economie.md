@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Économie
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -149,7 +146,6 @@ Les interventions en matière de régulation des marchés, qui relèvent de la d
 Les procédures d’attribution des fréquences permettent enfin, de concilier développement de l’Internet mobile, aménagement du territoire, lutte contre la fracture numérique et optimisation des ressources budgétaires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 9 -->
 
 Enfin, s'appuyant notamment sur l'Agence nationale des chèques vacances (ANCV), le programme vise à renforcer l'accès de tous aux vacances.
 
@@ -185,7 +181,6 @@ La masse salariale de la mission s’élève à 693,1 M€, en progression de 0,
 Les crédits hors personnel sont estimés à 945,4 M€ pour 2017 et enregistrent une augmentation de 23,1 % par rapport à 2016. Cette évolution s’explique par des transferts venus abonder  les crédits de la mission (programme 134) notamment le transfert depuis le ministère de l’environnement, de l’énergie et de la mer au titre de la « Compensation carbone » en faveur des entreprises électro-intensives à hauteur de 116,6 M€ et le transfert de la rémunération des frais de gestion des dispositifs de soutien au commerce extérieur dans le cadre de la reprise de cette activité par de la COFACE vers Bpifrance pour 72,6 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 Après neutralisation des transferts, les crédits de la mission hors titre 2 diminuent de 0,7 % par rapport à la LFI 2016, compte tenu des efforts de rationalisation des besoins réalisés au niveau du fonctionnement courant et des dispositifs d’intervention.
 
@@ -216,7 +211,6 @@ consommateurs et des professionnels, afin de permettre au grand public d’accé
 - la simplification des démarches des entreprises du numérique dans le cadre du programme « French Tech », dont les points de contact simplifiés constituent une illustration.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 11 -->
 
 ### 2. Contribuer aux chantiers de simplification engagés par le gouvernement, notamment en direction des entreprises
 
@@ -253,7 +247,6 @@ Il convient de noter que pour les indicateurs de programme, sauf exception menti
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ### OBJECTIF MDB.2 : Développer un environnement juridique et administratif favorable à la création et à la croissance des entreprises
 
@@ -284,7 +277,6 @@ L’évolution du classement de la France, selon cette analyse multicritères fa
 Dans un environnement international particulièrement concurrentiel, plusieurs pays de la zone OCDE ont d’ores et déjà engagé des mesures de simplification réglementaires ou administratives susceptibles d’améliorer à plus ou moins brève échéance leur classement au sein de l’étude de la Banque mondiale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Économie Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -324,7 +316,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 <!-- tableau id=p014-t225 pages=14 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -360,7 +351,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Économie Mission 15 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -374,7 +364,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ## ANALYSE DES COÛTS
 
@@ -397,7 +386,6 @@ Au PLF 2017, les crédits complets de la mission « Économie » sont en hausse 
 - le programme 305 « Stratégie économique et fiscale » à hauteur de 22,4 M€ (dont 74 % pour l’action 01 « Définition et mise en œuvre de la politique de la France »).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Économie Mission 17 -->
 
 Cette hausse s’explique par le fait que la mission bénéficie de deux importants déversements :
 
@@ -455,7 +443,6 @@ pour 3,4 M€ (au bénéfice du programme 117 « Charge de la dette et trésorer
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie Mission ANALYSE DES COÛTS PLF 2017 -->
 
 <!-- tableau id=p018-t411 pages=18 -->
 - **Unité** : (en milliers d’euros)
@@ -479,7 +466,6 @@ pour 3,4 M€ (au bénéfice du programme 117 « Charge de la dette et trésorer
 Le programme 309 « Entretien des bâtiments de l’État » , qui regroupait depuis 2009 une partie des crédits consacrés aux travaux d’entretien lourd des bâtiments administratifs qui incombent à l’État-propriétaire , est supprimé au PLF 2017.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Économie Mission 19 -->
 
 ### MODALITÉS DE DÉVERSEMENT AU SEIN DES PROGRAMMES DE POLITIQUE PUBLIQUE DE LA MISSION « ECONOMIE » ET DE LA MISSION « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 
@@ -515,7 +501,6 @@ En provenance du programme de soutien 218 : les crédits des actions 01 « État
 En provenance du programme 156 : le fonctionnement de la direction de la législation fiscale, qui participe au programme 305 « Stratégie économique et fiscale », est pris en charge par la direction générale des finances publiques (gestion des ressources, logistique, etc.). Les crédits correspondants sont déversés sur l’action 03 « Élaboration de la législation fiscale » du programme 305, au prorata des ETPT (part des ETPT contribuant aux activités de la DLF sur le total des ETPT du programme 156).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Économie Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ### En provenance de la mission « Travail et emploi » :
 
@@ -530,7 +515,6 @@ Les crédits de soutien en provenance du programme 333 « Moyens mutualisés des
 Le montant de ce déversement du programme 134 vers le programme 205 « Sécurité et affaires maritimes, pêche et aquaculture » découle du dénombrement des agents qui participent au contrôle des pêches via l’outil de suivi de l’activité des agents de la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). Les estimations budgétaires résultent pour le personnel de l’application de coûts moyens budgétaires. Le même principe a été retenu pour les crédits hors crédits de personnel, où un taux moyen budgétaire a été retenu.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 134 -->
 
 # Développement des entreprises et du tourisme
 
@@ -549,7 +533,6 @@ Le montant de ce déversement du programme 134 vers le programme 205 « Sécurit
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et du tourisme Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -592,7 +575,6 @@ Levier opérationnel au service de la compétitivité de la croissance et de l�
 Cet opérateur accompagne les entreprises françaises et internationales tout au long de leurs projets d’exportations à l’international ou d’investissements en France, dans une démarche d’efficacité et de résultats. Ses activités s’organisent autour de trois grands axes, l’aide à l’export via notamment l’organisation de salons, la gestion du dispositif du volontariat international en entreprise (VIE) et l’accompagnement individualisé d’entreprises souhaitant se projeter à l’international, la recherche d’investissements étrangers en France et la communication destinée à améliorer l’image de la France à l’international.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme PROJET ANNUEL DE PERFORMANCES Programme n° 134 23 -->
 
 L’accompagnement à l’international des PME et des ETI se traduit également par un renforcement des dispositifs de soutien à l’export par le biais de Bpifrance (crédits export de petits montants en faveur de PME et ETI). En outre, le transfert à Bpifrance, au nom et pour le compte de l’État, de la gestion des garanties publiques à l’exportation, jusque-là assurée par Coface, permettra notamment un accès facilité des PME aux financements export.
 
@@ -613,7 +595,6 @@ Par ailleurs, la création et la transmission des entreprises représentant des 
 En outre, le guichet unique électronique « Guichet Entreprises » mis en place en 2015 en application de la directive européenne dite « directive services » de décembre 2006, permettra la réalisation des formalités de création, de modification, d’exercice (autorisations d’activités réglementées) et de cessation d’activité des entreprises.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et du tourisme Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ### 4- Offrir un environnement réglementaire adapté et contribuer à la diffusion de l’innovation
 
@@ -638,7 +619,6 @@ qui a pour principale mission de veiller à la régulation et au bon fonctionnem
 exercer de nouvelles missions, en application de la loi pour la croissance, l’activité et l’égalité des chances économiques et du projet de loi pour une République numérique : accompagner le plan France Très haut débit, accroître la couverture mobile du territoire, garantir la neutralité d’internet, assurer la qualité du service universel en zone rurale, s’engager dans les travaux sur le nouveau projet de règlement européen sur les colis transfrontières dans le cadre du développement du e-commerce et apporter des expertises indépendantes au Gouvernement. En assurant en 2017 la présidence de l’organe des régulateurs européens des communications électroniques
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme PROJET ANNUEL DE PERFORMANCES Programme n° 134 25 -->
 
 (ORECE), l’ARCEP jouera un rôle actif, aux côtés des autorités françaises, dans l’élaboration de la stratégie numérique européenne.
 
@@ -667,7 +647,6 @@ La Commission de régulation de l’énergie sera rattachée à compter de 2017 
 ### INDICATEUR 4.1 Impact des politiques sociales de l'ANCV
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -704,7 +683,6 @@ La méthodologie de calcul est fondée sur la création d’une population de co
 Cet indicateur tend à mesurer l’écart d’augmentation de la valeur ajoutée (VA) des entreprises aidées par rapport aux entreprises similaires afin d’apprécier l’impact de l’aide apportée à Bpifrance Financement sur la croissance de la VA des entreprises aidées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 27 -->
 
 En 2015, l’indicateur affiche un écart de performance de 8,7 points en faveur des entreprises bénéficiaires d’un prêt garanti en 2012. Ainsi entre 2012 et 2014, la VA des entreprises bénéficiaires augmente de 15,4 %, à comparer à un taux de croissance des entreprises similaires de 6,7 %.
 
@@ -741,7 +719,6 @@ Le taux de survie des entreprises similaires est estimé sur la base de la derni
 Les perspectives de croissance pour 2017 risquent d’avoir un impact sur la survie des entreprises. La valeur ajoutée des dispositifs de soutien de  Bpifrance Financement est de favoriser la pérennité des entreprises. Le maintien d’une telle cible à au moins 10 points en 2016 et 2017 représente un plancher en dessous duquel il demeure essentiel de ne pas descendre.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 2
 
@@ -778,7 +755,6 @@ Pour la première année, la performance de l’opérateur en 2015 a été très
 Les cibles fixées pour la période 2015-2017 sont maintenues et traduisent la volonté des tutelles de poursuivre l’effort d’efficience dans l’accompagnement des entreprises à l’exportation et d’optimiser la subvention accordée à Business France.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 29 -->
 
 ### OBJECTIF N° 3
 
@@ -813,7 +789,6 @@ Source des données : système d'information de la DGCCRF.
 Le taux de suite opérationnelle témoigne de la qualité des indices détectés par les enquêteurs et de la capacité des services spécialisés à les traiter. Cet indicateur a continué à progresser de manière régulière. Le développement des perquisitions avec saisies informatiques lors des enquêtes de concurrence qui font suite à certains indices détectés génère des travaux d’analyse et d’exploitation d’une ampleur nouvelle en raison du volume de données concernées. L’évolution des résultats et des cibles marque la volonté de poursuivre la détection d’indices de qualité, tout en prenant en compte les effets de la réforme territoriale de l’État sur la réorganisation des services déconcentrés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 3.2 Part des suites correctives et répressives dans les suites aux contrôles d'établissements
 
@@ -860,7 +835,6 @@ L’indicateur 4.1 vise à mesurer la progression de cet objectif en évaluant l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 31 -->
 
 Précisions méthodologiques
 
@@ -873,7 +847,6 @@ Les objectifs relatifs au nombre de bénéficiaires de ce programme sont fixés 
 Dans l’attente du prochain Contrat d’objectifs et de performance de l’ANCV (COP 2017-2020) qui définira les cibles pour les prochaines années, il n’y a pas de prévision pour 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -901,7 +874,6 @@ Dans l’attente du prochain Contrat d’objectifs et de performance de l’ANCV
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 33 -->
 
 <!-- tableau id=p033-t256 pages=33 -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -925,7 +897,6 @@ Dans l’attente du prochain Contrat d’objectifs et de performance de l’ANCV
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -952,7 +923,6 @@ Dans l’attente du prochain Contrat d’objectifs et de performance de l’ANCV
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 35 -->
 
 <!-- tableau id=p035-t256 pages=35 -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -977,7 +947,6 @@ Dans l’attente du prochain Contrat d’objectifs et de performance de l’ANCV
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1004,7 +973,6 @@ Dans l’attente du prochain Contrat d’objectifs et de performance de l’ANCV
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 37 -->
 
 ### DÉPENSES FISCALES1
 
@@ -1090,20 +1058,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 45 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 37 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 45 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p046-t147 pages=46 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -1119,7 +1083,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1157,7 +1120,6 @@ Les principales évolutions modifiant le périmètre du programme 134 dans le PL
 - la loi de finances rectificative pour 2015 prévoit le transfert des garanties publiques au commerce extérieur de Coface à un nouvel organisme, Bpifrance Assurance Export, filiale du groupe Bpifrance. À compter de 2017, la rémunération du nouvel opérateur en charge de cette mission sera financée sur le programme 134.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p048-t164 pages=48 -->
 - **Titre** : MESURES DE TRANSFERTS
@@ -1210,7 +1172,6 @@ Pour 2017, le plafond d’emplois du programme s’élève à 5 079 ETPT, dont 1
 - -1 ETPT à destination du programme 129 « Coordination du travail gouvernemental » ayant pour objet le renforcement de la coordination interministérielle des politiques du handicap ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 49 -->
 
 - -1 ETPT transféré sur le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » au profit du comité économique des produits de santé (CEPS).
 
@@ -1251,7 +1212,6 @@ Toutes catégories confondues, 524 départs définitifs sont prévus, dont 219 a
 Toutes catégories confondues, 502 entrées sont prévues, dont 253 par voie de concours ou de recrutement initial. Les autres entrées prévues au nombre de 249 sont constituées des détachements entrants en provenance d’autres ministères ou administrations, des recrutements de contractuels supérieurs à un an, des recrutements ponctuels de vacataires ou de saisonniers, d’accueil d’agents du ministère dans le cadre de la mobilité impliquant un changement de programme, des retours de détachements, des réintégrations de congé de longue durée (CLD), des retours de congé formation, de congé parental et de disponibilité. Les dates moyennes d’entrée sont estimées à juin pour les agents de catégories A+ et C, juillet pour les agents de catégorie A , et septembre pour les agents de catégorie B.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1300,7 +1260,6 @@ Le programme porte les emplois de différentes directions et organismes réparti
 - l’action n° 03 (Actions en faveur des entreprises industrielles) comporte 1 142 ETPT qui correspondent à 22,5 % de l’ensemble des ETPT du programme.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 - l’action n° 08 (Expertise, conseil et inspection) comporte 158 ETPT qui correspondent à 3,1 % de l’ensemble des ETPT du programme ;
 
@@ -1352,7 +1311,6 @@ Le programme porte les emplois de différentes directions et organismes réparti
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les fonctionnaires et agents contractuels du ministère (taux de 5,25 %) est de 8,4 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,77 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le montant de la contribution employeur au compte d’affectation spéciale « Pensions » est estimée à 113,4 M€ au titre des pensions des personnels civils (taux de 74,28 %) et des personnels militaires (taux de 126,07 %) et au titre de l’allocation temporaire d’invalidité (taux de 0,32 %). La contribution versée au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est estimée à 0,77 M€.
 
@@ -1413,7 +1371,6 @@ En cohérence, les dépenses (-2,3 M€) au titre de l’année 2016 ont été d
 - la neutralisation du transfert en gestion 2016 du CGEIET (-0,5 M€)
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 53 -->
 
 Les dépenses prévisionnelles inscrites dans la ligne « Autres » de la rubrique « Autres variations des dépenses de personnels » retracent l’ensemble des éléments de dépenses hors plafond d’emplois (tels que le capital-décès, l’allocation de retour à l’emploi, le portage des congés longue durée…) ainsi que la prise en compte de l’économie liée à la suppression de l’indemnité exceptionnelle compensatrice de CSG en application du décret n° 2015-492 du 29 avril 2015 (-0,26 M€).
 
@@ -1452,7 +1409,6 @@ Le PLF 2017 a été construit avec l’hypothèse d’une valeur du point foncti
 L’enveloppe de 3 M€ permet le financement des mesures catégorielles (hors CAS « Pensions ») au titre notamment de la revalorisation indemnitaire des agents de la DGCCRF et de la mise en œuvre du protocole « parcours professionnels, carrière, rémunération » dont l’impact est estimé à 2 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -1499,7 +1455,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 55 -->
 
 Pour les CPER 2007-2013, les crédits de paiement ouverts servent à couvrir les restes à payer.
 
@@ -1528,7 +1483,6 @@ S’agissant de la génération de CPER 2014-2020, en l’absence de crédits, l
 L’écart entre le montant de subventions pour charges de service public inscrits au titre 3 page 16 pour la LFI pour 2016 de la « Présentation des crédits »et le montant inscrit en page 65 au sein de la partie « Opérateur » est dû à une erreur d’imputation au sein du titre 3 de la « présentation des crédits par titre et catégorie ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1574,7 +1528,6 @@ Au 31 décembre 2016, les engagements non couverts par des CP correspondent esse
 Les autorisations d'engagement demandées pour 2017 seront ainsi couvertes à 96,3% par des CP demandés en 2017, à 2,4 % par des CP demandés en 2018, à 1,3 % par des CP demandés en 2019.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1618,7 +1571,6 @@ Les dépenses de fonctionnement autres que celles de personnel s’élèvent à 
 La directive 2006/123/CE du 12 décembre 2006 relative aux services dans le marché intérieur (dite « directive services ») impose la mise en place d’un guichet unique électronique permettant de s’informer et de réaliser les formalités nécessaires à la création et à l’exercice d’une activité dans le secteur des services. Créé en 2015, le service à compétence nationale Guichet Entreprises rattaché à la direction générale des entreprises (DGE) a pour mission de continuer les travaux de développement du portail www.guichet-entreprises.fr entrepris par le Groupement d’intérêt public « GIP Guichet Entreprises ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Il bénéficie de 2015 à 2019 d’une contribution annuelle de l’Institut national de la propriété intellectuelle (INPI) sous la forme d’un fond de concours de 4 M€ rattaché au programme 134. Ces dépenses portent essentiellement sur des prestations informatiques.
 
@@ -1649,7 +1601,6 @@ Les dépenses d’intervention financées sur l’action s’établissent à 21,
 Les conditions d’intervention du fonds d’intervention pour les services, l’artisanat et le commerce (FISAC) ont été profondément réformées par la loi du 18 juin 2014 relative à l’artisanat, au commerce et aux très petites entreprises qui vise à faire évoluer le FISAC d’une logique de guichet à une logique d’appel à projets. Ainsi les collectivités territoriales sont incitées à s’inscrire dans une politique de développement économique de long terme en proposant des projets correspondant à des objectifs de politiques publiques prioritaires et qui sont examinés sur la base de critères de sélection fixés ex ante. Cette réforme a trouvé son aboutissement avec la publication, d’une part, du décret du 15 mai 2015, complété par le décret n° 2015-1112 du 2 septembre 2015, et, d’autre part, du règlement de l’appel à projets le 28 mai 2015. Le dispositif rénové permet de recentrer l’action du FISAC sur le commerce et l’artisanat des zones rurales et des quartiers prioritaires de la politique de la ville pour les aider à maintenir et à développer leurs activités.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 59 -->
 
 Cette réforme se concrétise par une utilisation plus efficace de la ressource publique disponible, notamment en ciblant les projets à plus fort effet de levier.
 
@@ -1674,7 +1625,6 @@ Les actions concernées visent au développement d’une offre de formation adap
 - l’Institut supérieur des métiers (ISM), qui assure la formation des élus des chambres de métiers et de l’artisanat et exerce la mission de centre de ressources, d’études, de recherche et de développement de l’artisanat. Par ailleurs, pour le compte de l’État, il assure le secrétariat de la commission nationale du label « Entreprise du patrimoine vivant » (EPV) et l’animation et la communication des Pôles d’innovation de l’artisanat (PIA) ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - l’Institut de formation commerciale permanente (IFOCOP), qui organise des formations de longue durée à destination des demandeurs d’emploi dans les métiers du commerce et de la distribution. Environ 2 000 stagiaires par an bénéficient de ce dispositif ;
 
@@ -1707,7 +1657,6 @@ Dans le secteur de la restauration, la TVA est perçue au taux réduit de 10% de
 Ce taux réduit de TVA a pour objectif de favoriser la consommation et l’emploi dans le secteur de la restauration. Le coût de la mesure s‘élève à 2 434 M€ en 2016 (dépense fiscale 730 221).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 61 -->
 
 ACTION N° 03 26,7 %
 
@@ -1750,7 +1699,6 @@ Il s’agit de renforcer la capacité d’expertise de l’administration en rec
 Les contrôles et essais sur les produits librement commercialisés au sein de la zone Europe permettent de lutter contre la contrefaçon et la concurrence déloyale. Le principe de reconnaissance mutuelle permettant à une entreprise la libre commercialisation dans l’Union européenne renforce la charge de la preuve incombant aux États membres et a conduit à l’augmentation des prélèvements. Plus du tiers des produits prélevés se révèle non-conforme. Les produits concernés sont retirés du marché ou mis en conformité. Les intérêts économiques des entreprises françaises, fortement concurrencées par une production étrangère déloyale, peuvent être ainsi préservés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### 3- Remboursement des personnels mis à disposition (0,63 M€ en AE et en CP)
 
@@ -1787,7 +1735,6 @@ L’AFNOR est une association régie par la loi de 1901 et reconnue d'utilité p
 L’AFNOR est un acteur clé du système français de normalisation. A la suite de l’intégration, au 1 er janvier 2014 des activités de normalisation du domaine électrotechnique, l’AFNOR est devenue l’unique représentant français au sein des organisations de normalisation non gouvernementales européennes (CEN et CENELEC) et internationales (ISO et
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 63 -->
 
 IEC). Au regard de l’importance de la normalisation comme vecteur d’influence et de levier de compétitivité, le rôle confié à l’AFNOR est majeur.
 
@@ -1820,7 +1767,6 @@ L’AFE a également pour mission de coordonner la programmation des financement
 6- Politiques industrielles – action de soutien à la compétitivité hors prix des PME (17,3 M€ en AE et 20,1 M€ en CP) : Les actions collectives visent à améliorer la performance et la compétitivité des filières professionnelles, grâce à des actions de soutien au renforcement des compétences ou d’aide à l’organisation. Une action collective incite les entreprises à travailler en groupe, avec des partenaires (relais, consultants, formateurs), dans le cadre d’un programme défini conjointement ou sur une thématique donnée (la réflexion stratégique, les technologies de l’information et de la communication (TIC), l’export, les ressources humaines, la relation donneur d’ordre / sous-traitant, la participation aux travaux des instances de normalisation…) et animée par un maître d’œuvre (organisation professionnelle, chambre de commerce et d’industrie).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Ces dispositifs ne visent pas à apporter une aide directe aux entreprises concernées, mais à agir sur leur capacité d’anticipation, afin de créer les conditions favorables à leur développement économique ou technologique. Ces actions sont pilotées en centrale pour le réseau déconcentré :
 
@@ -1855,7 +1801,6 @@ A la suite de l’évaluation individuelle qui a été menée au premier semestr
 Cette dépense correspond au dispositif de « Compensation carbone », financé par des crédits transférés à partir du programme 345 « Service public de l'énergie » du ministère de l’environnement de l’énergie et de la mer (MEEM). Il bénéficie aux entreprises électro-intensives exposées à la concurrence internationale et vise à compenser en partie le coût du carbone (lié au système européen d’échange de quotas d’émission de gaz à effet de serre) répercuté dans le prix de l’électricité.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 65 -->
 
 Cette mesure, prévue par le droit européen, s’inscrit dans le cadre des mesures engagées par le Gouvernement pour soutenir la compétitivité des sites industriels électro-intensifs exposés à la concurrence internationale qui représentent en France environ 80 000 emplois directs.
 
@@ -1893,7 +1838,6 @@ Cette action, mise en œuvre par la direction générale des entreprises (DGE), 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -1938,7 +1882,6 @@ Le ministère de l’économie et des finances anime des réflexions sur les tra
 Il participe au financement de ces instances, dont certaines relèvent des Nations Unies, selon des modalités de contribution négociées au niveau des États, sur une base annuelle ou pluriannuelle selon les organismes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 67 -->
 
 3-2 – la subvention (0,16 M€ en AE et en CP) correspondant aux dépenses d’intervention de l’Agence du numérique – Mission Société Numérique, relatives aux. « Pôles de ressources interrégionaux de la médiation numérique », regroupant les structures publiques et associatives locales désireuses de contribuer à consolider et généraliser les actions de médiation numérique dans les territoires.
 
@@ -1981,7 +1924,6 @@ Par ailleurs, Business France facture les prestations d’accompagnement à l’
 Business France reçoit également une subvention pour charges de service public provenant du programme 112 « Aménagement du territoire » piloté par le Commissariat général à l’égalité des territoires (CGET).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’établissement public s’appuie sur un réseau en propre de 92 sites, répartis dans 70 pays.
 
@@ -2015,7 +1957,6 @@ L’action a pour finalité d’éclairer les décideurs publics au moyen d’av
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 69 -->
 
 Une dotation HT2 de 60 000 € est prévue en 2017 afin de financer la contribution du CGEIET au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
@@ -2057,7 +1998,6 @@ La dotation de fonctionnement de l’ARCEP pour 2017 s’inscrit dans une séque
 Ce poste comprend, outre le loyer (indexé sur l’ILAT), les charges locatives, les dépenses de fluides et les charges de nettoyage.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Dépenses d’acquisition de connaissances : 1,43 M€ en AE et en CP
 
@@ -2099,7 +2039,6 @@ Elle a pour objectif de veiller au libre jeu de la concurrence et d’apporter s
 L’Autorité de la concurrence a été investie de nouvelles compétences par la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques en matière de régulation de certaines professions du droit (avis sur la fixation des tarifs, établissement d’une cartographie des implantations).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 71 -->
 
 <!-- tableau id=p071-t156 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2139,7 +2078,6 @@ Deux projets nouveaux sont prévus en 2017 : la création d’une plateforme d�
 Les frais de déplacement (transport, hébergement et indemnités) sont liés à l’activité nationale, communautaire et internationale de l’Autorité, notamment à la réalisation d’enquêtes et d’opérations de visites et saisies, sur l’ensemble du territoire national. Ce poste recouvre également les frais de réception liés à l’organisation des nombreuses réunions de travail et séminaires.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Dépenses de fournitures et de prestations générales (0,26 M€ en AE et en CP)
 
@@ -2191,7 +2129,6 @@ La régulation concurrentielle des marchés a pour finalité de faire respecter 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 73 -->
 
 ### DEPENSES DE FONCTIONNEMENT (2,61 M€ en AE et 2,58 M€ en CP)
 
@@ -2227,7 +2164,6 @@ Les contrôles de la DGCCRF, mis en œuvre par les directions départementales c
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### DEPENSES DE FONCTIONNEMENT (3,90 M€ en AE et 3,86 M€ en CP)
 
@@ -2256,7 +2192,6 @@ Par ailleurs, le dispositif de répartition par les associations nationales des 
 Le CREDOC, association régie par la loi de 1901, est un organisme de recherche appliquée au service des acteurs de la vie économique et sociale qui analyse et anticipe le comportement des individus dans leurs multiples dimensions (consommateurs, agents de l’entreprise, acteurs de la vie sociale). Le CREDOC compte parmi ses membres les ministères chargé de l’économie et des finances, le ministère chargé des affaires sociales, le ministère chargé du travail, le ministère chargé de l’alimentation, le ministère chargé de la santé, le ministère chargé de l’environnement et le ministère chargé de l’équipement. La contribution financière de l’État au programme d’actions du CREDOC s’effectue depuis 2014 dans le cadre d’une convention d’objectifs annuelle, signée avec la DGCCRF.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 75 -->
 
 ACTION N° 18 4,5 %
 
@@ -2301,7 +2236,6 @@ ACTION N° 20 2,5 %
 Cette action contribue au développement des PME et des ETI grâce à des interventions de Bpifrance Financement en garantie et cofinancement permettant de soutenir leur financement, aux côtés des dispositifs régionaux, locaux, européens, ainsi que les dispositifs du Programme d’investissement d’avenir (PIA).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Les interventions financières de l’État visent à :
 
@@ -2334,7 +2268,6 @@ Les interventions de Bpifrance Financement consistent à garantir des prêts ban
 2- Les bonifications accordées à des prêts en faveur des PME en application de conventions passées par l’État avec des organismes prêteurs (principalement la Caisse française de développement industriel) se chiffrent à 0,1 M€ pour 2015. Ces crédits correspondent à d’anciens prêts bonifiés non encore éteints. Aucun nouveau prêt n’est accordé dans le cadre de ce dispositif arrêté depuis plusieurs années.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 77 -->
 
 ACTION N° 21 0,2 %
 
@@ -2380,7 +2313,6 @@ En 2017, la Direction Générale des Entreprises (DGE) concentrera les ressource
 - le renforcement des partenariats avec les grandes fédérations touristiques sur des actions structurantes telles que l’innovation, le tourisme de mémoire ou le tourisme fluvial. Il s’agira aussi d’appuyer les fédérations dans leur transition numérique. La DGE souhaite en outre encourager la mutualisation d’actions avec les ministères partenaires de la défense, de la culture ou de l’outre-mer pour soutenir l’émergence d’actions structurantes favorables à l’attractivité du territoire ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - des actions en faveur de la formation, de l’emploi des saisonniers ou de la gestion prévisionnelle des emplois dans le secteur de l’hôtellerie pour aider les secteurs à trouver, à travers des ressources humaines formées et efficaces, les leviers de leur croissance.
 
@@ -2421,7 +2353,6 @@ L’aide publique aux vacances vise deux objectifs :
 La mesure a bénéficié à près de 3,7 millions de salariés en 2013 et son coût est évalué à 73 M€ en 2016 (dépense fiscale 120 112).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 79 -->
 
 ### Taux de TVA de 10 % applicable à la fourniture de logements dans les hôtels
 
@@ -2455,7 +2386,6 @@ L’action 22 finance les actions prioritaires décidées par le Gouvernement po
 Elle soutient l’ensemble des acteurs du secteur (les centres de ressources, les organismes de recherche, les chambres régionales de l’ESS (CRESS), les têtes de réseaux et les organismes fédérateurs et, notamment la Chambre française de l’ESS et le Conseil national des chambres régionales de l’ESS dont le rôle a été conforté par la loi relative à l’économie sociale et solidaire du 31 juillet 2014) dans leurs actions de promotion de l’ESS, de co-financement d’études spécifiques destinées à mieux connaître les forces et faiblesses du secteur et de ses leviers de développement (notamment dans le cadre du Conseil supérieur de l’économie sociale et solidaire), de structuration des acteurs de l’ESS et d’accompagnement des entreprises et des porteurs de projet tant au niveau national que territorial.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p080-t156 pages=80 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2492,7 +2422,6 @@ Ce soutien crée un effet de levier important qui encourage l’engagement finan
 - des subventions aux chambres régionales de l’économie sociale et solidaire (CRESS) et le soutien à des initiatives régionales (crédits déconcentrés) : 1,4 M€ en AE et en CP. Ces subventions visent à soutenir le rôle central des CRESS dans le développement territorial de l’ESS et leur permettront de mener les missions qui leurs sont confiées par la loi du 31 juillet 2014 relative à l'économie sociale et solidaire, notamment la mise en ligne et la tenue à jour de la liste des entreprises de l’ESS.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 81 -->
 
 ## OPÉRATEURS
 
@@ -2530,7 +2459,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 Il est rappelé que Business France a été constitué en LFI 2016 en se substituant à l’agence française pour les investissements internationaux (AFII) et à Ubifrance dont les effectifs s’élevaient en LFI 2015 à respectivement 149 ETPT et 1375 ETPT.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p082-t162 pages=82 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
@@ -2562,7 +2490,6 @@ Il est rappelé que Business France a été constitué en LFI 2016 en se substit
 Rappel du schéma d’emplois 2017 en ETP -16
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 83 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2596,7 +2523,6 @@ Le contrat d’objectifs et de performance pour 2015-2017 fixe les orientations 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
@@ -2654,7 +2580,6 @@ Pour la première fois, le budget initial 2016 a été voté dans la présentati
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 85 -->
 
 <!-- tableau id=p085-t144 pages=85 -->
 - **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
@@ -2708,7 +2633,6 @@ Pour la première fois, le budget initial 2016 a été voté dans la présentati
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 ### EPARECA - Etablissement public national pour l'aménagement et la restructuration des espaces commerciaux et artisanaux
 
@@ -2738,7 +2662,6 @@ Instrument du volet économique de la politique de la ville, l’EPARECA constit
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 87 -->
 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
@@ -2789,7 +2712,6 @@ La progression des autres ressources de près de 7,4 M€ est liée à :
 - des remboursements des consignations ou/et de dépôt de garantie à hauteur de 2,0 M€.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p088-t130 pages=88 -->
 - **Titre** : Autorisations budgétaires (en milliers d’euros)
@@ -2852,7 +2774,6 @@ La progression des autres ressources de près de 7,4 M€ est liée à :
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 89 -->
 
 Le niveau des emplois est stabilisé.
 
@@ -2885,7 +2806,6 @@ Son mode de gouvernance associe étroitement les représentants des artisans. Si
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p090-t130 pages=90 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2929,7 +2849,6 @@ Le fonds de roulement est constitué par les ressources non consommées ou écon
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 91 -->
 
 <!-- tableau id=p091-t130 pages=91 -->
 - **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
@@ -2981,7 +2900,6 @@ L'Institut national de la propriété industrielle est un établissement public 
 - d'appliquer les lois et règlements en matière de propriété industrielle, de registre du commerce et des sociétés, de répertoire des métiers ; à cet effet, l'Institut procède, notamment, à la réception des dépôts de demandes des titres de propriété industrielle (ou annexes à la propriété industrielle), à leur examen, à leur délivrance ou à leur enregistrement, à la surveillance de leur maintien ; il centralise le registre du commerce et des sociétés, ainsi que le répertoire des métiers ; il assure la diffusion des informations techniques, commerciales et financières contenues dans les titres de propriété industrielle et instruments centralisés de publication légale ; il prend toute initiative en vue d'une adaptation permanente du droit national et international aux besoins des innovateurs et des entreprises. À ce titre, il propose aux pouvoirs publics toute réforme utile ; il participe à l'élaboration des accords internationaux ainsi qu'à la représentation de la France dans les organisations internationales.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 L’INPI a signé en 2013, un contrat d’objectifs et de performance (COP) pour la période 2013-2016. Donnant une vision à long terme,(jusqu’à 2022), ce plan élaboré suite à une démarche participative, est structuré autour de quatre axes.
 
@@ -3022,7 +2940,6 @@ L’INPI poursuit également ses actions de rationalisation des surfaces et d’
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 93 -->
 
 <!-- tableau id=p093-t130 pages=93 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3077,7 +2994,6 @@ La totalité des dépenses d’investissement est financée par les ressources d
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p094-t148 pages=94 -->
 - **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
@@ -3127,7 +3043,6 @@ Le contrat d’objectifs et de performance (COP) reflète de façon opérationne
 - favoriser les projets d’investissement étrangers en France, en concertation avec les territoires, par la détection de projets et la prospection d’investisseurs étrangers ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 95 -->
 
 - développer une stratégie globale d’influence au service de l’attractivité économique de la France et de promotion de l’image de la France et de ses territoires à l’international.
 
@@ -3146,7 +3061,6 @@ Le réseau Business France à l’étranger assure une présence dans 70 pays ac
 Les moyens de Business France sont constitués de la subvention pour charges de service public (SCSP) prévue pour 2017 à 98,1 M€ en AE et en CP. Business France reçoit également une subvention pour charges de service public de 6 M€ en provenance du programme 112 « Aménagement du territoire » piloté par le Commissariat général à l’égalité des territoires (CGET), comme l’AFII la percevait jusqu’en 2014. La performance de Business France est évaluée par les indicateurs définis dans le COP, notamment l’indicateur mesurant l’efficience du dispositif d’accompagnement international des entreprises françaises. Business France poursuit la rationalisation de sa gestion dans plusieurs directions. L’ensemble des implantations en France et à l’étranger est optimisée dans le cadre de son schéma pluriannuel de stratégie immobilière (SPSI) : révision des implantations des bureaux de l’ex-AFII et d’ex-UBIFRANCE à l’étranger. Dans le cadre de la fusion, les deux agences ont mis en place des procédures de gestion communes en France et à l’étranger en vue de réaliser des économies d’échelle. La mise en place d’un nouveau schéma informatique est en cours d’élaboration pour la période 2015-2017. Il intègre notamment un volet sur la fusion des deux agences afin de rapprocher les différents systèmes d’information (budget, comptabilité, RH).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p096-t196 pages=96 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3196,7 +3110,6 @@ Il est rappelé que Business France a été constitué en LFI 2016 en se substit
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 97 -->
 
 Pour 2016, Business France a présenté pour la première fois son budget initial selon le format s’appliquant dans le cadre de la mise en place de la comptabilité budgétaire. Le solde budgétaire déficitaire de 4,7 M€ est notamment impacté par le résultat prévisionnel de l’exercice et par le financement des investissements (projets informatiques). Il a été ramené à 3,3 M€ dans le budget rectificatif voté le 7 juillet 2016.
 
@@ -3250,7 +3163,6 @@ Les crédits d’Intervention du tableau du Compte de résultat sont intégrés 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p098-t148 pages=98 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3273,7 +3185,6 @@ En ce qui concerne l’exercice 2017, le plafond d’emplois s’élève à 1523
 Ce solde de -9 ETPT s’explique par l’effort de -12 ETPT au titre du schéma d’emplois tel que prévu dans le triennal 2015-2017 et par un allègement du schéma d’emplois de 3 ETP pour la mise en place d’un centre de ressource permettant d’optimiser l’accueil des investisseurs en France.
 
 <!-- p. 99 -->
-<!-- entete-page: PROGRAMME 343 -->
 
 # Plan 'France Très haut débit'
 
@@ -3291,7 +3202,6 @@ Ce solde de -9 ETPT s’explique par l’effort de -12 ETPT au titre du schéma 
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Plan 'France Très haut débit' Programme n° 343 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3316,7 +3226,6 @@ Sur le reste du territoire français, les réseaux fixes à très haut débit se
 En 2013, le gouvernement a ouvert le guichet « réseaux d’initiative publique » du Plan « France Très Haut Débit » afin d’examiner les demandes de financement émanant des collectivités territoriales pour le financement de leurs réseaux à très haut débit. Ce guichet s’appuie sur le fonds national pour la société numérique (FSN), géré par la Caisse des dépôts et consignations (CDC) pour le compte de l’État et doté de 900 M€ du programme des investissements d’avenir pour soutenir les réseaux d’initiative publique (RIP) des collectivités territoriales, et sur le présent programme du budget général, qui apporte les ressources complémentaires nécessaires pour assurer le financement des RIP au-delà des 900 M€ du FSN.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Plan 'France Très haut débit' Programme n° 343 101 -->
 
 Le processus d’attribution des financements s’effectue en deux phases successives, pour permettre aux collectivités de savoir au plus tôt si elles peuvent bénéficier du soutien de l’État :
 
@@ -3333,7 +3242,6 @@ Le guichet « réseaux d’initiative publique » a ainsi pour objet de cofinanc
 ### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Plan 'France Très haut débit' Programme n° 343 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3376,12 +3284,10 @@ La part des logements et locaux professionnels de la zone d’intervention des c
 Au 1er juillet 2016, 66 projets de collectivités territoriales, recouvrant 79 départements, avaient reçu un accord préalable de principe de l’État. Parmi ces projets, 18 ont reçu une décision de financement dont 12 sont en phase d’exécution de la convention.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Plan 'France Très haut débit' Programme n° 343 103 -->
 
 Ces projets prévoient le déploiement de 5,9 millions de prises FttH (fibre optique jusqu’à l’abonné). D’ici la fin d’année 2016, des accords préalables de principe devraient être notifiés pour 12 projets supplémentaires (soit 15 départements), représentant 1 million de prises FttH supplémentaires et 0,2 million de prises FttN/VDL2. L’accélération du Plan France THD permet de délivrer, au cours de l’année 2016, un accord préalable de principe à 36 projets contre 23 projets initialement prévus dans le PAP 2016. Cela représente 500 000 prises FttH supplémentaires par rapport à la prévision initiale du PAP 2016. La prévision 2016 est donc actualisée à 54 % (40 % par le FttH et 14 % par le FttN/VDSL2). Les projets qui feront l’objet d’un accord préalable de principe en 2017 ne sont pas tous déposés à ce jour. Du fait de l’accélération du Plan France THD, l’ensemble des départements bénéficieront d’un accord préalable de principe d’ici fin 2017. Plusieurs porteurs de projets vont également déposer une nouvelle demande de subvention pour le 2 e volet de leurs déploiements FttH. Ainsi, la prévision 2017 de l’indicateur est revue à la hausse et estimée à 63 %.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Plan 'France Très haut débit' Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3406,7 +3312,6 @@ Ces projets prévoient le déploiement de 5,9 millions de prises FttH (fibre opt
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan 'France Très haut débit' Programme n° 343 105 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3429,7 +3334,6 @@ Ces projets prévoient le déploiement de 5,9 millions de prises FttH (fibre opt
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Plan 'France Très haut débit' Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p106-t237 pages=106 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3442,7 +3346,6 @@ Ces projets prévoient le déploiement de 5,9 millions de prises FttH (fibre opt
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Plan 'France Très haut débit' Programme n° 343 107 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3456,7 +3359,6 @@ Ces projets prévoient le déploiement de 5,9 millions de prises FttH (fibre opt
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Plan 'France Très haut débit' Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3492,7 +3394,6 @@ Ces projets prévoient le déploiement de 5,9 millions de prises FttH (fibre opt
 Aucune ouverture de crédits de paiement (CP) n’est prévue pour 2017, du fait d’une part de la disponibilité des crédits du fonds national pour la société numérique (FSN), et d’autre part des délais importants entre la consommation des autorisations d’engagement(AE) et les besoins de CP (pluriannualité des projets, décalage de 1 à 2 ans entre l’accord préalable de principe de l’État et l’accord final de financement). Les premiers besoins de CP au titre des AE ouvertes sur ce programme devraient intervenir en 2018.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Plan 'France Très haut débit' Programme n° 343 109 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3536,7 +3437,6 @@ o    une réévaluation des crédits disponibles sur le FSN afin de tenir compte
 réalisées sur le FSN au titre des différents frais de fonctionnement liés à la mise en œuvre du PFTHD (frais de fonctionnement de la Caisse des dépôts, frais d’évaluation, expérimentations FttH et études externes)..
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Plan 'France Très haut débit' Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Ces dépenses supplémentaires minorent à due concurrence les AE qui pourront être consacrées aux RIP sur le FSN. Il convient donc d’augmenter d’autant les AE sur le programme pour garantir sa soutenabilité.
 
@@ -3545,7 +3445,6 @@ Le montant total des AE devrait s’élever à environ 2,4 Md€ à horizon 2022
 S’agissant des crédits de paiement, aucune ouverture n’est prévue pour 2017, du fait d’une part de la disponibilité des crédits du FSN, et d’autre part des délais importants entre la consommation des AE et les besoins de CP (pluriannualité des projets, décalage de 1 à 2 ans entre l’accord préalable de principe de l’État et l’accord final de financement). Les premiers besoins de CP au titre des AE ouvertes sur ce programme devraient intervenir en 2018.
 
 <!-- p. 111 -->
-<!-- entete-page: PROGRAMME 220 -->
 
 # Statistiques et études économiques
 
@@ -3563,7 +3462,6 @@ S’agissant des crédits de paiement, aucune ouverture n’est prévue pour 201
 <!-- /sommaire -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3590,7 +3488,6 @@ La réorganisation des établissements régionaux dans le cadre de la réforme t
 En parallèle, l’Insee poursuit ses évolutions organisationnelles et opérationnelles visant à optimiser l’utilisation de ses ressources : le regroupement des traitements des statistiques sociales et locales au Centre statistique de Metz sera achevé au premier trimestre 2017 ; le transfert de l’exploitation des applications informatiques vers ce même centre se poursuit et devrait être effectif pour la grande majorité d’entre elles en fin d’année 2017 ; enfin la mutualisation des fonctions financières, achats et frais de déplacement sur cinq sites, quatre en région et un à la direction générale, se réalisera à partir du début de 2017.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Statistiques et études économiques Programme n° 220 113 -->
 
 Plusieurs actions engagées dans le cadre de la modernisation de l’action publique se poursuivent :
 
@@ -3619,7 +3516,6 @@ Comme chaque année, l’Insee réalisera des opérations apériodiques au cours
 L’enquête Patrimoine sera menée d’octobre 2017 à janvier 2018. Un panel sera constitué à partir de cette enquête, respectant ainsi une obligation européenne, ce qui signifie que certains ménages seront de nouveau interrogés lors de l’édition suivante.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Mayotte est devenu un département français en 2011. La construction d’un système statistique convergent avec celui des autres Dom et de la métropole étant une opération de long terme, le recensement à Mayotte se déroule actuellement à un rythme quinquennal ; le prochain aura ainsi lieu à l’été 2017. Les calculs des populations légales de ce département débuteront dès la fin de la collecte.
 
@@ -3636,7 +3532,6 @@ Les objectifs suivis pour 2017 sont ceux qui ont été définis dans le cadre du
 - Assurer l’efficience de la collecte régulière de l’enquête Emploi en Continu : l’enquête emploi est un élément central de l’observation structurelle et conjoncturelle du marché du travail. C’est la seule source donnant directement une mesure du chômage au sens du Bureau international du travail. Si l’Insee s’attache à produire des estimations fiables et précises du taux de chômage, il souhaite également s’assurer de l’efficience de l’enquête, c’est-à-dire que les coûts unitaires de la collecte sont maîtrisés. Pour améliorer la qualité des collectes, diverses actions sont mises en œuvre dans les établissements régionaux dans l’objectif de renforcer le collectif de travail en associant davantage les enquêteurs à l’organisation du travail et des équipes ; d’autre part, les innovations méthodologiques se poursuivent : il est en particulier crucial pour l’Institut de disposer de solutions et de méthodes pour mieux gérer les remplacements des enquêteurs indisponibles.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Statistiques et études économiques Programme n° 220 115 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3657,7 +3552,6 @@ Les objectifs suivis pour 2017 sont ceux qui ont été définis dans le cadre du
 ### INDICATEUR 4.1 Indice d'évolution du coût unitaire de la collecte régulière de l'Enquête Emploi en Continu depuis 2006 (base 100 en 2006)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3699,7 +3593,6 @@ Sources des données :
 - publication des Press-release d’Eurostat. Délais dans les règlements et plan d’action de l’Union économique et monétaire (UEM).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 117 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3734,7 +3627,6 @@ Source des données : Insee – fichiers de résultats.
 L’indicateur mesure, à la date d’échéance prévue chaque année, le taux d’achèvement de chacune des trois phases du processus de recensement - collecte, préparation de la saisie et saisie. Depuis 2013, la cible est fixée à 100 %, soit aucun échec dans le recensement de l’ensemble des 8 000 communes concernées pour l’année. Cette cible doit être atteinte en métropole ainsi qu’en Guadeloupe, Martinique, Guyane et à La Réunion. L’indicateur ne concerne actuellement pas le département de Mayotte : en effet, un recensement général de la population y est effectué tous les cinq ans et cette opération sera réalisée en 2017 selon une méthodologie et un calendrier spécifiques.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Pour la troisième année consécutive, la possibilité de répondre par Internet sera offerte en 2017 à l'ensemble des résidents métropolitains et ultramarins (hors Mayotte). Ainsi, plus de 7000 petites communes (de moins de 10 000 habitants) vont utiliser pour la première fois ce mode de collecte ainsi que les outils rénovés de suivi de la collecte. Il est donc important de développer la communication directe vers les habitants pour les inciter à répondre par internet ; l’enjeu est la réduction des coûts pour l'Insee comme pour les communes, sans dégradation des objectifs de performance. La phase de saisie a été complètement modernisée en 2016 avec le prestataire de saisie et le nouveau centre informatique de Metz. L'exercice 2017 sera le deuxième avec ce nouveau processus et tirera bénéfice de la première expérience de 2016.
 
@@ -3765,7 +3657,6 @@ L’indicateur suit l'évolution du temps consacré par les entreprises à répo
 Des appariements avec d'autres sources de données permettent de ne plus demander certaines informations déjà disponibles dans des fichiers administratifs. Il est de ce fait envisageable d’approfondir la connaissance du monde des entreprises sans incidence sur le temps que celles-ci consacrent à répondre aux enquêtes, ni sur la qualité de leurs réponses.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 119 -->
 
 ### OBJECTIF N° 4
 
@@ -3802,7 +3693,6 @@ Le module ad hoc2017 portera sur les non salariés. Les données supplémentaire
 Un ambitieux plan d'actions pluriannuel sur la qualité des enquêtes menées auprès des ménages a été élaboré. Une première série d'actions identifiées comme prioritaires seront mises en œuvre dès 2017. Ces actions concernent principalement l'organisation des équipes en région, le management et la formation des enquêteurs et, au niveau national, une meilleure coordination du suivi de l'ensemble des opérations de collecte avec, en cas de difficultés spécifiques, une priorisation entre les opérations. Ces mesures devraient permettre d'améliorer les taux de réponses aux enquêtes et avoir à moyen terme un impact bénéfique sur l'indicateur.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3837,7 +3727,6 @@ Un ambitieux plan d'actions pluriannuel sur la qualité des enquêtes menées au
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 121 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3868,7 +3757,6 @@ Un ambitieux plan d'actions pluriannuel sur la qualité des enquêtes menées au
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p122-t237 pages=122 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3891,7 +3779,6 @@ Un ambitieux plan d'actions pluriannuel sur la qualité des enquêtes menées au
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 123 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3934,7 +3821,6 @@ Les transferts d’emplois et de masse salariale concernent :
 - la rémunération et les emplois des élèves administrateurs et attachés statisticiens du Groupe national des écoles d’économie et statistique (GENES), en provenance du programme 192 « Recherche et enseignement supérieur en matière économie et industrielle » de la mission « Recherche et enseignement supérieur », pour 4,7 M€ et 113 ETPT.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p124-t158 pages=124 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -3972,7 +3858,6 @@ Le plafond d’emplois a été construit sur la base des éléments suivants :
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 125 -->
 
 <!-- tableau id=p125-t148 pages=125 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4023,7 +3908,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de juill
 Le schéma d’emplois de l’Insee (-97 ETP) prend en compte l’achèvement de la montée en charge du centre statistique de Metz (CSM). Il intègre des suppressions complémentaires au titre des allègements temporaires qui avaient été né - cessaires pour accompagner cette montée en puissance.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’évolution de la structure des emplois du programme est marquée par une diminution du nombre des agents de caté - gorie B et de catégorie C, résultant pour partie d’un nombre de départs proportionnellement plus élevé sur ces catégo - ries, et par une augmentation du nombre d’agents de catégorie A et A+, conséquence du transfert des élèves fonction - naires antérieurement pris en charge sur le programme 192 « Recherche et enseignement supérieur en matière écono-mique et industrielle ». Elle traduit également l’évolution de la technicité des postes de travail induite par les nombreux chantiers de réingénierie favorisant l’automatisation de la collecte et des traitements.
 
@@ -4074,7 +3958,6 @@ Le programme comprend 5 454 ETPT.
 Les enquêteurs de l’Insee relèvent de l’action 01 (relevés de prix et enquêtes de recensement auprès des personnes vivant en communautés) et de l’action 03 (enquêtes auprès des ménages). Les enquêteurs représentent 150 ETPT au sein de l’action 01 et 531 ETPT au sein de l’action 03 soit un total de 681 ETPT.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 127 -->
 
 <!-- tableau id=p127-t150 pages=127 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -4122,7 +4005,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,76 M€. Le montant de la contribution employeur au compte d’affectation spéciale « pensions » est estimé à 104,1 M€ au titre des pensions des personnels civils (taux de 74,28 %), des personnels militaires (taux de 126,07 %) et de l’allocation temporaire d’invalidité (taux de 0,32 %).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p128-t140 pages=128 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4183,7 +4065,6 @@ En cohérence, les dépenses exceptionnelles au titre de l’année 2016 ont ét
 Les principales dépenses de la ligne « Autres » de la rubrique « Autres variations des dépenses de personnels » correspondent à des mesures non liées au plafond d’emplois (dépenses exceptionnelles liées aux transferts à la CAF des prestations des agents des DOM pour +0,3 M€) et à l’économie générée en 2017 par la suppression progressive de l’indemnité exceptionnelle de compensation de la contribution sociale généralisée en application du décret n° 2015-492 du 29 avril 2015 (-0,5 M€).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 129 -->
 
 <!-- tableau id=p129-t136 pages=129 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4222,7 +4103,6 @@ Le PLF 2017 a été construit avec l’hypothèse d’une valeur du point foncti
 Une enveloppe de 2,6 M€ a été prévue pour le programme au titre des mesures catégorielles (hors CAS « Pensions »). Elle permet le financement des mesures relatives au parcours professionnel, carrière et rémunérations (protocole PPCR) en faveur des agents de catégorie A, B et C pour un montant de 2,3 M€ ainsi que la revalorisation des conditions d’emploi des enquêteurs de l’Insee en cohérence avec les mesures relatives au protocole PPCR pour les titulaires.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -4262,7 +4142,6 @@ Le projet vise d’une part la mise en œuvre de la collecte par internet afin d
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 131 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -4310,7 +4189,6 @@ Le retour sur investissement du projet est estimé à 1,5 an sur la base de l’
 Les gains du projet correspondent à une diminution du coût annuel de fonctionnement (diminution des frais d’impression ainsi que des coûts de saisie et de traitement par le prestataire externe, réduction de la dotation forfaitaire de recensement (DFR). Le coût de fonctionnement pérenne est obtenu principalement dès la mise en production de l’application, correspondant au socle de fonctionnement. Il est à noter qu’une partie des coûts de fonctionnement est indexée sur la valeur du point de la fonction publique.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4348,7 +4226,6 @@ Les autorisations d’engagement non couvertes par des crédits de paiement à f
 Les hypothèses des clés d’ouvertures des crédits de paiement sur les AE 2017 s’appuient sur l’échéancier prévisionnel, d’une part, des baux privés qui seront signés au cours de l’année 2017, d’autre part, des marchés dont l’échéance de paiement est postérieure au 31 décembre 2017 et, enfin, sur le montant structurel des charges à payer.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 133 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4380,7 +4257,6 @@ Avec la mise en place du projet Homere (Harmonisation des Outils et ModErnisatio
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 À cette action, il est prévu de rattacher 2,7 M€ en AE et en CP de fonds de concours et d’attributions de produits, portant le total des ressources qui permettront de couvrir les dépenses de fonctionnement de l’action à 11 M€ en AE et 10,8 M€ en CP. Le recensement de la population, opération essentielle de l’action 01 « Infrastructure statistique », donne lieu chaque année à des dépenses d’intervention à destination des communes. En application de l’article 156 de la loi n° 2002-276 du 27 février 2002 relative à la démocratie de proximité, une dotation forfaitaire est en effet versée chaque année aux communes concernées par le recensement. Elle s’établit en 2017 à 24,3 M€ en AE et en CP, dont 2,7 M€ pour le recensement de la Polynésie Française et 1,3 M€ pour le recensement de Mayotte. Cette dotation représente 70 % du montant des dépenses hors titre 2 de l’action 01 en AE et en CP. Elle est régie par les dispositions de l’article 30 du décret n° 2003-485 du 5 juin 2003 relatif au recensement de la population et est établie en tenant compte du volume de la collecte de chaque commune. Les collectivités locales, employeurs des agents recenseurs, fixent librement leur rémunération. Afin de prendre en compte les économies liées à la généralisation de la collecte par internet, ce décret a été modifié en 2015 (décret n° 2015-1678 du 15 décembre 2015). Le calcul de la dotation forfaitaire demeure cependant fondé sur des critères simples et objectifs, qui garantissent l’égalité de traitement des communes dans la répartition de la dotation. Ces critères sont désormais : la population, le nombre de logements, le mode de collecte (exhaustive ou par sondage) et le taux national de réponse par internet. Les dépenses de fonctionnement pour la réalisation du recensement concernent principalement :
 
@@ -4407,7 +4283,6 @@ Avec la mise en place du projet Homere (Harmonisation des Outils et ModErnisatio
 - les frais de déplacement des enquêteurs en charge des relevés de prix et des enquêtes liées au recensement dans les communautés, à hauteur de 0,7 M€ en AE et en CP.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 135 -->
 
 ACTION N° 02 11,9 %
 
@@ -4457,7 +4332,6 @@ La réalisation des enquêtes auprès des entreprises pour la collecte des donn�
 - de paiement de redevance à la « Global Legal Entity Identifier Foundation » (GLEIF) dans le cadre de la gestion du LEI (Legal Entity Identifier) à hauteur de 0,5 M€ en AE et en CP. À ces dépenses, s’ajoutent des dépenses diverses (traduction, impression hors enquêtes, colloques, prestations diverses) pour un montant prévu à hauteur de 0,2 M€ en AE et en CP.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 03 15,6 %
 
@@ -4501,7 +4375,6 @@ Par ailleurs, la réalisation d’enquêtes auprès des ménages représente un 
 - de téléphonie mobile pour 0,4 M€ en AE et en CP ;
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 137 -->
 
 - de développement informatique pour les applications de traitement de données, pour un montant prévu à hauteur de 1,1 M€ en AE et en CP ;
 
@@ -4549,7 +4422,6 @@ Les dépenses liées aux déménagements de différents établissements de l’I
 - 4,6 M€ en AE et 1,2 M€ en CP pour le déménagement de la direction générale, actuellement installée Porte de Vanves, à Montrouge au tournant de l’hiver 2017 – 2018, dont 0,7 M€ pour l'achat de mobilier et 0,5 M€ d’investissement informatique ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - 0,1 M€ en AE et CP pour le déménagement du service régional de la Martinique ;
 
@@ -4597,7 +4469,6 @@ Cette action comprend deux types d’activités à destination des décideurs r�
 - les études et collaborations réalisées en partenariat avec les acteurs publics en région.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 139 -->
 
 Seuls les « Acteurs publics en région » (APR) bénéficient d’un service spécifique auprès des directions régionales. L’action régionale comporte une part faible de fonction diffusion (principalement la production d’une « offre de base » : bilan économique et social, tableaux économiques régionaux, alimentation de sites Internet régionaux…) et une part importante de collaborations notamment (dans le cadre de conventions) avec les APR et avec les activités de support correspondantes (management, formation, réalisation des produits finals).
 
@@ -4628,7 +4499,6 @@ ACTION N° 07 1,0 %
 Cette nouvelle action créée en 2017 correspond à la formation des élèves fonctionnaires qui suivent leur scolarité initiale au sein d’une des deux écoles du Groupe des Écoles nationales d’Économie et statistique (GENES) : l’École nationale de la statistique et de l’administration économique (Ensae) et l’École nationale de la statistique et de l’analyse de l’information (Ensai). Jusqu’en 2016, les crédits correspondants relevaient principalement de l’action 01 « Organisme de formation supérieure et de recherche » du programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » au sein de la mission interministérielle « Recherche et enseignement supérieur ». La formation de statisticiens-économistes pour l’administration et le secteur public est une mission de l’Insee : elle contribue à la diffusion et au développement des connaissances dans les domaines de la statistique, de l’économie, de la finance, de la sociologie quantitative et du traitement de l’information.
 
 <!-- p. 141 -->
-<!-- entete-page: PROGRAMME 305 -->
 
 # Stratégie économique et fiscale
 
@@ -4646,7 +4516,6 @@ Cette nouvelle action créée en 2017 correspond à la formation des élèves fo
 <!-- /sommaire -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4671,7 +4540,6 @@ Piloté par la directrice générale du Trésor, le programme s’appuie sur l�
 La DG Trésor exerce la tutelle ou le contrôle de douze entités, notamment l’Agence française de développement (AFD), BPI Financement, Business France et Expertise France et assure la gestion des moyens et des personnels de l’Agence des participations de l’État (APE), service à compétence nationale sous l’autorité du ministre de l’économie et des finances. Lui est également rattachée la mission d’appui au financement des infrastructures, service à compétence nationale créé par le décret n° 2016-522 du 27 avril 2016, qui reprend et élargit les prérogatives de la mission d'appui aux partenariats public-privé (MAPPP) et fournit une expertise juridique et financière sur les projets d’investissement dans les infrastructures d’intérêt général, notamment de ceux nécessitant la mise en place de financements privés. En 2017, la DG Trésor poursuivra son travail d’adaptation de l’économie française aux nouveaux enjeux économiques et financiers. Elle apportera par ailleurs son expertise à la mise en œuvre de la loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement : elle est en effet chargée de la rédaction du décret d’application qui doit permettre d’encadrer davantage l’utilisation des cartes prépayées qui peuvent être alimentées par des moyens de paiement non traçable comme les espèces, afin de réduire l’anonymat dans l’économie et de mieux suivre les transactions financières.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Stratégie économique et fiscale Programme n° 305 143 -->
 
 Elle continuera également à concourir au redressement des finances publiques et agira en faveur du développement international des entreprises françaises. Elle contribuera à la définition de politiques de croissance aux niveaux national et européen et à la consolidation de l’Union bancaire afin de garantir la stabilité et la transparence globales des systèmes financiers de la zone euro et à soutenir la croissance de l’économie de l’UE. La DG Trésor est également un acteur de la consolidation de l’administration de l’économie sociale et solidaire.
 
@@ -4697,7 +4565,6 @@ La DLF s’attachera également à la mise en œuvre de l’échange automatique
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ### OBJECTIF 3 Assurer l'efficacité du réseau international de la Direction générale du Trésor
 
@@ -4712,7 +4579,6 @@ La DLF s’attachera également à la mise en œuvre de l’échange automatique
 ### INDICATEUR 4.3 Efficience du traitement des dossiers de surendettement
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 145 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4752,7 +4618,6 @@ Cet objectif est évalué à l’aide de trois indicateurs :
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Précisions méthodologiques
 
@@ -4790,7 +4655,6 @@ La prévision initiale pour l’année 2015 s’élevait à 278,9 milliards d’
 La prévision initiale pour l’année 2016 s’élève à 286,0 milliards d’euros (PLF 2016) et a été portée à 287,9 milliards d’euros en LFI pour 2016.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 147 -->
 
 ### INDICATEUR 1.3 Fiabilité des prévisions de dépenses fiscales
 
@@ -4822,7 +4686,6 @@ Le délai de production de la doctrine expliquant la législation fiscale permet
 L'indicateur utilisé retient le pourcentage d’instructions fiscales publiées au Bulletin officiel des finances publiques (BOFIP) dans le délai de six mois après l’entrée en vigueur du texte nécessitant un commentaire. Il traduit ainsi les efforts réalisés par l’administration pour assurer, dans les meilleurs délais, la mise en œuvre des dispositions fiscales adoptées par le Parlement.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.1 Délais de production de la doctrine fiscale opposable à l'administration
 
@@ -4853,7 +4716,6 @@ Les services économiques de la direction générale du Trésor (DG Trésor) à 
 Cette mise à la disposition du public d’une information économique pertinente fait partie intégrante des missions des services économiques. Elle vise en particulier les entreprises et les organismes de soutien à l’export partenaires de la DG Trésor. Elle reflète la capacité du réseau des services économiques à recueillir des données de qualité sur leur pays de résidence et à y promouvoir l’attractivité de la France.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 149 -->
 
 ### INDICATEUR 3.1 Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée
 
@@ -4888,7 +4750,6 @@ La loi n° 2010-737 du 1er juillet 2010 portant réforme du crédit à la consom
 Le dispositif de performance a été initié dans le PAP 2012 avec un premier indicateur visant à mesurer la capacité de la Banque de France et des commissions de surendettement à traiter les dossiers de surendettement dans les délais fixés dans le cadre de la réforme de 2010. Il a été enrichi de deux nouveaux indicateurs dans le PAP 2013, l’un permettant de mesurer l’efficacité de la Banque de France et des commissions de surendettement dans la recherche de solutions pérennes, et l’autre faisant apparaître les efforts de la Banque de France pour maîtriser le coût de son activité. Ce dernier indicateur a été précisé dans le PAP 2016 par un sous-indicateur visant à mesurer l’évolution de la productivité des agents affectés au traitement du surendettement.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 4.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
@@ -4933,7 +4794,6 @@ Sous-indicateur 2 : il indique le nombre de plans conventionnels, de mesures imp
 Sous-indicateur 3 : il indique le nombre total des plans, mesures imposées, mesures recommandées et mesures de rétablissement personnel, avec ou sans liquidation judiciaire, prononcées au cours des 12 derniers mois (hors décisions de clôture ou d’irrecevabilité).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 151 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4971,7 +4831,6 @@ Le coût moyen de traitement d’un dossier de surendettement a augmenté en 201
 Un nouveau sous-indicateur a par ailleurs été introduit dans le PAP 2016 afin d’apprécier les efforts de productivité de la Banque de France en matière de procédure de surendettement. Malgré une nouvelle baisse de la volumétrie en 2016, la productivité devrait augmenter en 2016 (149 dossiers traités par agent) ainsi qu’en 2017 (154 dossiers), dans le cadre notamment de la mise en œuvre de la réorganisation territoriale de la Banque de France.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5000,7 +4859,6 @@ Un nouveau sous-indicateur a par ailleurs été introduit dans le PAP 2016 afin 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 153 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5027,7 +4885,6 @@ Un nouveau sous-indicateur a par ailleurs été introduit dans le PAP 2016 afin 
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p154-t237 pages=154 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5050,7 +4907,6 @@ Un nouveau sous-indicateur a par ailleurs été introduit dans le PAP 2016 afin 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 155 -->
 
 ### DÉPENSES FISCALES3
 
@@ -5077,20 +4933,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 155 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 157 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5122,7 +4974,6 @@ Le plafond d’emplois du programme s’élève pour 2017 à 1 629 ETPT, dont 26
 Direction d’état-major, la direction générale du Trésor présente un fort taux d’encadrement supérieur. La comptabilisation des agents de droit local (ADL) du réseau à l’étranger au sein de la catégorie C explique l’importance de cette dernière dans l’effectif total. Le plafond d’emplois est passé de 1 644 ETPT à 1 629 ETPT entre 2016 et 2017. Cette évolution de -15 ETPT résulte de : -la suppression de –9 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, aux –17 suppressions en ETP au titre de 2017 ; -l’extension en année pleine de l’impact du schéma d’emplois 2016 (–15 ETP). L’effet année courante 2016 de ces suppressions étant estimé à –8 ETPT, l’extension année pleine s’établit donc à –7 ETPT ; -des corrections techniques qui tiennent compte de la reventilation par catégorie liée aux promotions inter-catégorielles réalisées au sein du programme. En outre, une correction technique de +1 ETPT correspond au recrutement d’un apprenti.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p158-t153 pages=158 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -5158,7 +5009,6 @@ Toutes catégories confondues, 325 départs sont prévus, dont 33 au titre des d
 Toutes catégories confondues, 308 entrées sont prévues, dont 115 primo-recrutements par voie de concours, d’examen ou de contrat de plus d’un an. Les autres entrées prévues, au nombre de 193, sont constituées des détachements entrants en provenance d’une autre administration, collectivité ou établissement public ou de l’accueil d’agents du ministère dans le cadre d’une mobilité impliquant un changement de programme, des retours de détachements, des réintégrations de CLD, des retours de congé de formation professionnelle, de congé parental et de disponibilité.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 159 -->
 
 Les dates moyennes d’entrée sont estimées comme intervenant entre juin et juillet selon les catégories.
 
@@ -5207,7 +5057,6 @@ La réduction du plafond d’emplois s’explique par le schéma d’emplois sup
 Périmètre retenu pour les effectifs gérés : Le périmètre recouvre les agents intégralement gérés du réseau (action n° 02). Les agents de l’administration centrale (action n° 01) ne sont en revanche pas comptabilisés. La gestion de carrière et la pré-liquidation de la paie sont, en effet, assurées par la DRH du ministère de l’économie et des finances.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p160-t114 pages=160 -->
 | Effectifs inclus dans le plafond d’emplois › intégralement gérés | Effectifs inclus dans le plafond d’emplois › partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › intégralement gérés (CLD, disponibilité, etc.) | Effectifs hors plafond d’emplois › partiellement gérés (agents en détachement sortant et en MAD entrante) |
@@ -5272,7 +5121,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 161 -->
 
 La rubrique « Débasage de dépenses au profil atypique » regroupe les retraitements suivants :
 
@@ -5310,7 +5158,6 @@ Les coûts moyens d’entrées et de sorties en année pleine s’entendent hors
 Le PLF 2017 a été construit avec l’hypothèse d’une valeur du point fonction publique de 55,8968 € au 1 er janvier 2017 et d’une augmentation de 0,6 % au 1er février 2017, portant à cette même date la valeur du point fonction publique à 56,2323 €. Sur l’ensemble de l’année, la dépense liée à la revalorisation de la valeur du point fonction publique est évaluée à 0,63 M€. Par ailleurs, la mise en œuvre du dispositif de garantie individuelle du pouvoir d’achat (GIPA) prévue par le décret n° 2008-539 du 6 juin 2008 devrait s’élever à 4 977 €.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p162-t136 pages=162 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5359,12 +5206,10 @@ La ligne « Autres » recouvre des prestations sociales versées à des agents d
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le Secrétariat général du ministère de l’économie et des finances ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 163 -->
 
 JPE du programme 218 « Conduite et pilotage des politiques économique et financière » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5400,7 +5245,6 @@ JPE du programme 218 « Conduite et pilotage des politiques économique et finan
 En principe, la consommation des crédits du programme 305 se fait en AE=CP. Un différé, généralement d’un exercice budgétaire, peut néanmoins survenir dans le règlement notamment de certains marchés et introduire un décalage dans la consommation des crédits du programme.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 165 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5444,7 +5288,6 @@ Les dépenses afférentes à cette action sont des dépenses de l’administrati
 Aux termes de l'article L. 141-7 du code monétaire et financier, l'État doit rembourser à la Banque de France les coûts qu'elle engage dans l'exercice des missions d'intérêt général qui lui sont confiées. Les crédits prévus à ce titre pour 2017 se répartissent entre les différentes missions qui font chacune l'objet d'une convention spécifique entre l'État et la Banque de France et s’inscrivent dans le cadre du contrat de performance signé en décembre 2011 :
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - le secrétariat des commissions de surendettement, que la Banque de France assure depuis la création du dispositif par la loi n° 89-1010 du 31 décembre 1989. En 2016, le nombre de dossiers de surendettement déposés poursuit sa baisse, amorcée en 2014 et confirmée en 2015 (-6 % en 2015 et de l’ordre de -8 % sur les six premiers mois de l’année 2016 par rapport à la même période en 2015). Cette baisse devrait se poursuivre en 2017. Par ailleurs, la Banque de France, appuyée par l’État, a entrepris une démarche de modernisation de son réseau à horizon 2020 (avec réductions d’effectifs) et de rationalisation de la procédure de surendettement (mise en œuvre des mesures de la loi du 26 juillet 2013 et dématérialisation de la procédure de surendettement), dans laquelle toutes les évolutions sont conduites conjointement afin de réaliser des gains de productivité en améliorant les modalités de traitement des dossiers. Ces efforts produiront leurs effets de façon progressive et n’auront, en 2017, qu’une répercussion limitée sur les coûts fixes de la Banque de France. L’enveloppe de crédits prévue pour 2017 au titre de cette mission s’élève à 157,0 M€ ;
 
@@ -5469,7 +5312,6 @@ Les contrats de performance signés le 12 décembre 2012 avec l’IEDOM et l’I
 - la mise en circulation des monnaies métalliques dans les DOM, dans les collectivités territoriales de Guyane et de Martinique, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 167 -->
 
 Les crédits prévus pour 2017 s’élèvent à 5,19 M€ (en AE et CP).
 
@@ -5504,7 +5346,6 @@ Les dépenses d’intervention (titre 6) portées par le programme 305 recouvren
 - l’Institut Européen de régulation financière (EIFR) est un centre de recherche dont les objectifs sont de nourrir la réflexion sur la régulation financière européenne et de former à la mise en œuvre de cette régulation.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Fonds de concours
 
@@ -5548,7 +5389,6 @@ Ces services peuvent également être sollicités, en tant que de besoin, par le
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 169 -->
 
 ### Dépenses de fonctionnement courant (7,2 M€ en AE et CP)
 
@@ -5583,7 +5423,6 @@ Les crédits alloués seront consacrés aux dépenses suivantes :
 - déplacements des correspondants informatiques régionaux.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Plusieurs actions visant à contenir les dépenses tout en maintenant les moyens informatiques des services économiques seront poursuivies en 2017. Ces actions porteront sur :
 
@@ -5623,7 +5462,6 @@ Cette action de conception et d’études est réalisée par la Direction de la 
 En 2015, la DLF a principalement contribué à l’élaboration de trois lois financières (une loi de finances, une loi de finances rectificative, une loi de financement de la sécurité sociale initiale). Au total, 170 articles fiscaux ont été adoptés et 3 342 amendements à caractère fiscal ont été traités. Elle a également dessiné le contenu de la réforme du prélèvement à la source qui entrera en vigueur en 2018. Ce travail d’élaboration s’amplifiera en 2017.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 171 -->
 
 La DLF est en outre chargée de la rédaction des textes d’application de la loi fiscale, sous la forme de textes réglementaires et de commentaires publiés au Bulletin officiel des finances publiques – impôts. Elle assure également la codification annuelle des dispositions fiscales au sein du code général des impôts et concourt ainsi à l’objectif d’accessibilité du droit.
 

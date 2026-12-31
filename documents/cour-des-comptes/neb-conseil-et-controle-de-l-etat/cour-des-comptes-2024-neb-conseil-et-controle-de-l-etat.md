@@ -81,7 +81,6 @@ Les prévisions budgétaires apparaissent adaptées, sans sous-budgétisation lo
 S’agissant de la mesure de la performance, les juridictions administratives ont poursuivi leurs efforts de réduction des délais de jugement et des stocks d’affaires en attente de jugement, malgré une hausse de l’activité contentieuse. Dans le cadre de la réforme intitulée JF2025, le Premier président de la Cour des comptes, pour sa part, a fixé l’objectif de réduire d’un tiers les délais des travaux d’examen de la gestion, en s’appuyant notamment sur un plan interne qualité et délai des travaux
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 (QDT) qui fait l’objet d’un comité de suivi trimestriel associant les différents métiers du contrôle. L’année 2024 a confirmé la baisse régulière de ces délais, aussi bien pour la Cour que pour les chambres régionales et territoriales des comptes (CRTC). Les objectifs et les indicateurs du programme 126 – CESE ont été modifiés après la réforme de l’institution et sont désormais plus qualitatifs, permettant de mieux mesurer l’activité consultative et de suivre l’engagement du CESE en matière de transition écologique.
 
@@ -118,7 +117,6 @@ Programme 165 – Conseil d’État et autres juridictions administratives
 [^1]: 1 Renommée Tribunal du stationnement payant (TSP) depuis le 1er janvier 2025.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : les dépenses de la mission par programme - exécution 2024 (CP, en M€)
 
@@ -193,7 +191,6 @@ Le programme 126 – CESE n’a pas connu de modification de périmètre depuis 
 [^2]: 2 Décret n°2024-602 du 26 juin 2024.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le CESE bénéficie d’une large autonomie budgétaire et financière (décret n°2017-934 du 10 mai 2017 relatif au régime administratif et financier du CESE). Ce régime se caractérise notamment par l’absence de comptable public - ce sont le trésorier et les questeurs qui remplissent ce rôle - et de contrôle budgétaire et financier. Chaque année, les crédits du programme sont réputés intégralement consommés, au sens de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances, dès lors qu’ils ont été virés en intégralité sur le compte au Trésor détenu par le CESE dès le début de l’exercice, puis sur un autre compte bancaire, de manière dérogatoire au regard de l’obligation de dépôt de fonds au Trésor.
 
@@ -220,15 +217,12 @@ Toutefois, la non intégration du CESE dans Chorus et de ses agents dans le disp
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 [^3]: 3 L’article 12 du décret du 10 mai 2017 relatif au régime administratif et financier du CESE prévoit l’établissement d’un compte annuel et sa transmission à la Cour des comptes. Il dispose par ailleurs que « les comptes du Conseil économique, social et environnemental sont soumis à une certification annuelle », sans désigner l’instance chargée de cette mission. Par un échange de lettres du 27 mai et du 20 juillet 2021, le Premier président de la Cour des comptes a accepté la demande du président du CESE qu’un magistrat de la Cour se charge de superviser cet audit annuel.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 Source : Cour des comptes
 
@@ -237,7 +231,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t118 pages=14 -->
 - **Titre** : Tableau n° 2 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
@@ -275,7 +268,6 @@ L’évolution entre la LFI 2023 et la LFI 2024 présente donc une augmentation 
 - le financement de la mesure catégorielle indiciaire de reclassement des magistrats financiers (0,9 M€), conformément aux trois décrets indiciaires et statutaires du 21 juin 2023 dans le cadre de la réforme de la haute fonction publique ;
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 - les effets du schéma d’emploi et du GVT (Glissement Vieillesse Technicité)
 
@@ -302,7 +294,6 @@ Malgré un contexte de progression régulière de l’activité contentieuse, le
 Les mesures nouvelles actées en LFI 2024 pour le programme 165 sont de 11,8 M€ en CP. En titre 2, elles concernent la budgétisation de 41 créations d’emplois et intègrent l’impact des mesures du rendez-vous salarial de juin 2023 pour un montant de 8,8 M€. Hors titre 2, les nouvelles dépenses autorisées en LFI 2024 à hauteur de 3,1 M€ concernent principalement l’informatique pour 2,7 M€ (refonte du système d’information des sections administratives et du site intranet, mise en place de « visio audiences », revalorisation du renouvellement du parc informatique et coût du transfert des applications de la commission du contentieux du stationnement payant).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -321,7 +312,6 @@ Le programme 164 – Cour des comptes et juridictions financières a bénéfici�
 Les attributions de produits et fonds de concours ont connu une légère diminution, atteignant 4,7 M€ (contre 5 M€ en 2023 et 2,5 M€ en 2022). Les produits correspondent essentiellement à la rémunération de prestations de commissariat aux comptes réalisées par la Cour des comptes au profit d’organisations internationales, l’ONU et le Conseil de l’Europe, à hauteur de 4,5 M€. Le mode d’utilisation des produits issus des mandats internationaux a été négocié avec la direction du budget. Les attributions de produit permettent de financer les frais de fonctionnement hors T2 liés directement à la mission (frais de mission, loyers correspondants). Le solde apparaissant en fin d’année, constaté en sous-exécution de crédits, est reporté l’année suivante afin de financer le schéma immobilier du programme.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Les fonds de concours (0,1 M€) correspondent au financement du jumelage à la Cour des comptes algérienne ainsi qu’au financement de travaux immobilier et d’amélioration énergétique.
 
@@ -336,7 +326,6 @@ Dans cette attente, ce nouveau mode de comptabilisation accentue le particularis
 [^4]: 4 Les titres de recettes ont été constatés dès l’émission de la facture, en ventilant distinctement suivant le type de recettes (redevances, frais annexes, mécénat, autres recettes) et en identifiant le tiers. Le CESE souligne qu’ainsi son système d’information comptable et financier du retranscrira à tout moment l’état de ses recettes propres. L’impact budgétaire sera réalisé lors de la perception de la recette
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### B - La réserve de précaution asséchée par les annulations de crédits
 
@@ -361,7 +350,6 @@ Les crédits exécutés de la mission s’établissent à 816,8 M€ en AE et à
 [^5]: 5 Décret n° 2024-124. 6 Ce montant a été déterminé par la direction du budget au regard des besoins d’annulation au sein du budget général et des consommations habituellement constatées sur le programme.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 Le taux d’exécution des crédits en 2024 (99, 8 % des AE et 97,4 % des CP) est en hausse par rapport à l’année précédente (90 % des AE et 96,5% des CP) et demeure supérieur aux taux d’exécution constatés en 2022 (95% et 96,7 %).
 
@@ -393,7 +381,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t087 pages=20 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -433,7 +420,6 @@ Le taux d’exécution des crédits de paiement s’est également amélioré (9
 [^7]: 7 Elles concernent essentiellement les opérations de mise à niveau fonctionnelle du palais des juridictions administratives de Lyon, de relogement des services du Conseil d’État quai Voltaire et de restructuration du tribunal administratif de Nîmes.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Le programme 126 – CESE présente, selon l’institution, un taux d’exécution de 96 % en AE et en CP (94% hors ressources propres), qui ne reflète pas la réalité de l’activité de l’institution. En effet, les crédits inscrits au programme sont transférés sur le compte spécifique de l’institution et ne sont pas suivis sur le système d’information financière de l’État8.Comme le relève la direction du budget, cette spécificité l’empêche d’avoir une vision exacte de la réalité des dépenses exécutées, l’analyse de la situation du CESE dépendant de la transmission, par l’institution, de documents ad hoc avec, parfois, plusieurs mois de retard. L’exécution réelle des crédits serait, selon le CESE, de 44,7 M€ en AE et de 46,3 M€ en CP contre respectivement 48,4 M€ et 46,3 M€ en 2023 et en 2022, 40 M€ et 39 M€. L’écart entre la dotation reçue et l’exécution s’élève à 2,5 M€. Il correspond principalement à une sous-exécution du budget de la parole citoyenne. L’enveloppe dédié à cette activité se montait à 4,2 M€ dans la lettre plafond 2024, comme en 2023, et n’a été consommée qu’en faible partie en l’absence d’organisation d’une convention citoyenne en 2024. Le CESE a indiqué procéder à une recette constatée d’avance dans les comptes 2024, qui sera disponible pour financer les dispositifs de participation citoyenne en 2025.
 
@@ -444,7 +430,6 @@ L’écart entre crédits T2 disponibles et crédits exécutés atteint 2,1 M€
 [^8]: 8 Le CESE ne dispose pas de Chorus et mobilise les services du Premier ministre pour effectuer ses opérations dans Chorus : en début d’année, le versement en deux opérations (T2 et HT2) de la dotation annuelle du CESE sur un compte ouvert au Trésor ; jusqu’en 2024, en cours d’année, une ou deux demandes de reversement des attributions de produits résultant de la mise à disposition du Palais d’Iéna. 9 Article 148 de la LFI 2025.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : LFI et exécution 2019-2024 (périmètre courant, en Md€)
 
@@ -515,7 +500,6 @@ Dépenses d'investissement (T5) Dépenses d'intervention (T6)
 Source : Cour des comptes
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 #### B - Les dépenses de personnel et les emplois en progression continue
 
@@ -536,7 +520,6 @@ Les contributions au profit de la caisse de retraite sont passées de 7,7 M€ �
 [^10]: 10 Elles comprennent les dépenses de personnel pour les agents et les membres du CESE, les rémunérations des citoyens mobilisés dans le cadre des démarches de participation citoyenne ainsi que la subvention versée à la caisse de retraite des membres du CESE.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 2 - Évolution du plafond d’emplois de la mission
 
@@ -597,7 +580,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 S’agissant du programme 165 – Conseil d’État et autres juridictions administratives, le schéma d’emploi était de 46 ETP (41 en LFI et 5 autorisés en gestion pour combler les postes transférés mais vacants à la CCSP) destinés à renforcer les cours d’appel et les tribunaux administratifs. Il a été réalisé à hauteur de 45 ETP. Le plafond d’emplois a augmenté de 173 ETPT, atteignant 4 503 ETPT en LFI 2024. Il a été exécuté à hauteur de 4 447 ETPT, soit un écart inférieur à ceux de 2023 (70 ETPT) et de 2022 (67 ETPT).
 
@@ -622,15 +604,12 @@ En loi de finances initiale pour 2024, les crédits de fonctionnement programmé
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 [^11]: 11 Lettre du 8 août 2022 de la Première ministre à l’attention de Mme la secrétaire générale du Gouvernement, annexe 1 Quater.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après responsables de programme et Chorus
 
@@ -645,7 +624,6 @@ Les dépenses de fonctionnement du programme 164 – Cour des comptes et autres 
 Les dépenses s’expliquent principalement par les coûts liés aux applications métier et à la bureautique (+ 0,4 M€ en T3) ainsi que par la hausse des loyers (+ 0,5 M€). Le coût des services aux bâtiments est pour sa part en baisse du fait, d’une part, de la renégociation de marchés et, d’autre part, de la fermeture de ponctuelle des locaux de la Cour durant la période des Jeux olympiques et paralympiques.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Après avoir enregistrée une forte hausse en 2023, les dépenses de fonctionnement du programme 126 – CESE sont en forte baisse en 2024, passant de 12,1 M€ à 9,4 M€ (- 23 %). Elles restent toutefois supérieures à celles enregistrées en 2022 (7,3M€). Le responsable de programme précise que les économies les plus substantielles concernent le recours à des cabinets de conseil pour l’animation d’opérations de participation citoyenne. En effet, le CESE a choisi de réinternaliser largement cette animation en créant un vivier de formateurs internes, ce qui diminue le recours aux prestataires extérieurs. En 2024, le CESE était en mesure de mobiliser a minima 50 % d’animateurs internes (notamment pour les états généraux de l’information), voire 100 % pour des sessions plus courtes. Selon le CESE, cette internalisation a permis de diviser par quatre le coût moyen par participant d’une journée délibérative : il était ainsi de 358 € en 2024 contre 1543 € en recourant auparavant à des prestataires extérieurs.
 
@@ -672,15 +650,12 @@ Enfin, les dépenses relatives à la restauration, également en hausse en 2023,
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 [^12]: 12 Cette augmentation s’explique par une hausse du nombre d’enquêtes spécifiques engagées dans le cadre des missions qui incombent aux JF (0,3M€) et par une dépense supplémentaire d’étude générale (0,1M€) dans le cadre d’une convention de partenariat entre le Conseil des prélèvements obligatoires et Paris school of economics.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après responsables de programme et Chorus
 
@@ -712,7 +687,6 @@ En revanche, tant pour le programme 164 que pour le programme 165, les dépenses
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t096 pages=29 -->
 | Nature des dépenses | AE | Exécution 2023 CP | Exécution 2024 AE | CP | AE | Écart 2023/2024 CP |
@@ -754,7 +728,6 @@ En loi de finances initiales pour 2024, les crédits d’investissement programm
 [^13]: 13 Les montants sont sensiblement différents des montants globaux retracés dans Chorus et utilisés pour l’analyse générale de l’exécution des crédits du fait des dépenses d’investissement du CESE qui n'y sont pas retranscrites.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En 2024, les dépenses d’investissement de la mission ont représenté 32,9 M€ en AE et 60,53 M€ en CP, des montants deux fois plus élevés qu’en 2023. Cette évolution est toutefois hétérogène en fonction des programmes. En effet, alors que la hausse enregistrée est particulièrement élevée au sein du programme 165 – Conseil d’État et autres juridictions administratives, elle est moindre pour le programme 126 – CESE. Le programme 164 – Cour des comptes et autres juridictions financières enregistre quant à lui une forte baisse de ses dépenses d’investissement.
 
@@ -765,7 +738,6 @@ La quasi-totalité des dépenses du programme 164 – Cour des comptes et autres
 [^14]: 14 Les recettes obtenues grâce à ces mandats internationaux sont mobilisées chaque année pour la réalisation du schéma immobilier qui fait l’objet d’un financement sur ressources propres.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Les dépenses d’investissement du programme 126 – CESE qui, en raison des conditions d’exécution du programme ne sont pas incluses dans les montants apparaissant dans le système d’information de l’État, ont atteint 2,8 M€ en AE et 4,8 M€ en CP, contre 4,5 M€ et 1,8 M€ en 2023. Les recettes issues de la location des espaces du Palais d’Iéna ont permis de couvrir les besoins budgétaires en titre 5 générés par les projets immobiliers ainsi que par les projets informatiques (sécurisation du cœur de réseau avec le remplacement des logiciels de cloud ; assistance à maîtrise d’ouvrage sur un audit de sécurité informatique ; renouvellement de matériels informatiques obsolètes). En 2024, ces recettes ont notamment été mobilisées pour financer les travaux d’aménagement de la terrasse ainsi que de réfection de l’étanchéité (2,9 M€), rénover des équipements audiovisuels (0,3 M€) et améliorer de la performance énergétique (0,38 M€).
 
@@ -793,7 +765,6 @@ Pour l’ensemble des programmes, les charges à payer concernent des factures �
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les restes à payer sont, pour leur part, en nette régression pour l’ensemble de la mission (- 17,9 % par rapport à 2023 et – 12,6 % par rapport à 2022).
 
@@ -821,7 +792,6 @@ Le programme 126 n’a pas d’AENE. Par ailleurs, si les membres du CESE désig
 [^15]: 15 Dont 3,2 M€ d’engagements juridiques dont la couverture ne sera pas assurée en CP (prestations sans objet). 16 L’article 148 de loi de finances pour 2025 relatif à la majoration des plafonds de report de crédits de paiement autorise une dérogation au plafond de l’article 15 de la LOLF pour les programmes 164 et 165. 17 Contre 52,3 M€ fin 2023, auxquels s’ajoutaient 12,5 M€ de reports généraux (correspondant à des opérations immobilières, des dépenses informatiques et des dépenses de fonctionnement). 18 Articles VI-4e et IX de la loi 2023-270 du 14 avril 2023.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Par ailleurs, la loi de finances pour 2025 prévoit une augmentation de crédits de titre 2 pour la Cour des comptes et le Conseil d’état, notamment au titre des incidences de la réforme des administrateurs de l’État sur le régime indemnitaire des magistrats financiers et administratifs ainsi que des membres du Conseil d’État.
 
@@ -856,7 +826,6 @@ Le programme 165 dispose d’objectifs de délais de jugement, de qualité des d
 Le délai moyen constaté de jugement des affaires en 2024 est de 7 mois et 8 jours pour le Conseil d’État (égal à celui de 2023), de 9 mois et 29 jours pour les tribunaux administratifs (soit une augmentation de 9 jours par rapport à 2023) et de 11 mois et 12 jours pour les cours administratives d’appel (- 4 jours). Pour le Conseil d’État, la réduction du délai en deçà de la cible reste liée à la progression des référés, pour lesquels le CE doit statuer dans des délais contraints. Le délai est supérieur à la cible pour les CAA (+ 12 jours) et les TA (+ 14 jours).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 La proportion d’affaires enregistrées depuis plus de deux ans est de 1,9 % au Conseil d’État, inférieur à la cible de 0,4 point.
 
@@ -875,6 +844,5 @@ La mise en place de la réforme de la responsabilité unifiée des gestionnaires
 [^19]: 19 Le stock est constitué en chambre, pour plus de la moitié de dossiers de moins de six mois, et les délais d’instruction sont incompressibles. 20 Un amendement parlementaire a été retenu lors de l’examen du PLF 2024 afin de faire figurer les informations relatives à la CCSP ; les indicateurs ont ensuite été intégrés au PAP du PLF 2025. 21 Les délais de jugement sont calculés en prenant un compte l’ensemble des sorties (ordonnances, décisions et renonciation à action automatique). 22 Son ambition est triple : renforcer les compétences ainsi que l’attractivité des métiers des juridictions financières, optimiser le fonctionnement et la gouvernance, se rapprocher des citoyens.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 S’agissant des délais moyens des travaux d’examen de la gestion, les cibles de 2023 à 2025 ont été fixées à 12, 10 et 8 mois pour la Cour des comptes et à 13, 12 et 8 mois pour les chambres régionales et territoriales des comptes. Cet objectif de réduire d’un tiers des délais s’appuie notamment sur un plan interne qualité et délai des travaux (QDT) qui fait l’objet d’un comité de suivi trimestriel associant les différents métiers du contrôle. Le délai, qui avait déjà baissé en 2023, se réduit encore en 2024, tant pour la Cour que pour les chambres régionales et territoriales des comptes. Pour la Cour, le résultat s’établit à 10,3 mois, au lieu des 10 mois prévus par la cible, mais confirme la tendance à la baisse progressive et régulière (il s’élevait à 13,1 mois en 2021), conformément aux engagements de la Cour de réaliser ses travaux dans un délai réduit. Avec une durée de 9,7 mois, la cible est largement atteinte pour les CRTC. Pour sa part, le résultat de l’indicateur relatif aux suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes est en très légère baisse (74 % contre 75 % en 2023), très proche de la cible (75 %). La baisse constante depuis 2021 (77 %) s’explique essentiellement par des recommandations stratégiques qui appellent parfois des changements de fond des politiques publiques concernées et des processus décisionnels plus longs et plus difficiles à mettre en œuvre. Le niveau atteint reste toutefois satisfaisant au regard de la diversité des recommandations.

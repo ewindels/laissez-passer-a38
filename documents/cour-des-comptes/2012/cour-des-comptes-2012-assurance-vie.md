@@ -57,7 +57,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### III - Une efficacité et une efficience de l’incitation fiscale difficiles à
 
@@ -99,7 +98,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 L’indépendance institutionnelle des juridictions financières et statutaire de leurs membres garantit que les travaux effectués et les conclusions tirées le sont en toute liberté d’appréciation.
 
 <!-- p. 5 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La contradiction implique que toutes les constatations et appréciations
 
@@ -132,7 +130,6 @@ Les réponses sont publiées à la suite du rapport. Elles engagent la seule res
 Ont participé au délibéré : M. Didier Migaud, Premier président, MM. Christian Babusiaux, Christian Descheemaeker, Jean-Pierre Bayle, Mme Anne Froment-Meurice, MM. Antoine Durrleman, Gilles-Pierre Lévy, Patrick Lefas, présidents de chambre, M. Jean-Marie Bertrand, président de chambre, rapporteur général, M. Alain Pichon, Mme Marie-Thérèse Cornette, M. Alain Hespel, présidents de chambre maintenus en activité, MM. Jean-Michel de Mourgues, Pierre-Yves Richard, Bruno Rémond, Alain Gillette, Emmanuel Duret, Gérard Ganser, François Monier, Jacques-André Troesch, Jean-Louis Beaud de Brive, Raoul Briet, Mme Marianne Lévy-Rosenwald, MM. Pascal Duchadeuil, Jean-Luc Lebuy, Francis Brun-Buisson, François-Roger Cazala, Mme Hélène Morell, MM. Denis Morin, Michel Braunstein, Mme Michèle Dayries, M. Christian Phéline, Mme Evelyne Ratte, MM. Jean Gautier, Jacques Tournier, Mmes Jeanne Seyvet, Sophie Moati, M. Michel Davy de Virville, Mme Marie-Louise Aubin-Saulière, MM. Christian Sabbe, Yann Petel, Michel Valdiguié, Jacques Ténier, Jean-Michel Lair, Mme Claude Trupin, M. Patrice Corbin, Mme Michèle Froment-Védrine, MM. Jacques Rigaudiat, Paul-Henri Ravier, Alain Doyelle, Jean de Gaulle, Mme Monique Saliou, MM. Guy Piolé,  Michel-Pierre Prat, Didier Guédon, Mme Hélène Gadriot-Renard, MM. Claude Martin, Jean-Louis Bourlanges,  Jean-Marie Le Méné, Philippe Baccou,  Jean-Marie Sépulchre, Gilbert-Henri Arnauld d’Andilly, Dominique Antoine, Olivier Mousson, Mmes Bernadette Malgorn, Françoise Bouygard, MM. Jean-Christophe Chouvet, Michel Clément, Mme Marie-Pierre Cordier, MM. Arnold Migus, Jean-Pierre Laboureix, Mme Sylvie Esparre, M. François de la Guéronnière, Mme Marie Pittet, MM. Pierre-Yves Duwoye, Pierre Jamet, conseillers maîtres, MM. Cyrille Schott, Thierry Klinger, Dominique Dubois, Philippe Gros, Jean-Baptiste Carpentier,
 
 <!-- p. 7 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Pierrick Blairon, Philippe Marland, Dominique Schmitt, conseillers maîtres en service extraordinaire.
 
@@ -175,7 +172,6 @@ Le souci des pouvoirs publics de développer l’épargne en assurance-vie est a
 [^1]: 1 Les contrats d’assurance-vie regroupent les contrats d’assurance en cas de vie et les contrats d’assurance en cas de décès.
 
 <!-- p. 10 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le Vème plan quinquennal de novembre 1965 a jeté les bases d’une politique en faveur de l’assurance-vie qui s’insère aujourd’hui dans l’ensemble des nombreuses interventions publiques en faveur de l’épargne financière ou non financière.
 
@@ -216,7 +212,6 @@ Des universitaires et d’autres personnalités ont été entendus sur des thèm
 Enfin, la Cour a procédé, dans le cadre de sa procédure habituelle de contradiction, à quatorze auditions de professionnels, d’associations de consommateurs, de représentants du monde de l’entreprise, d’investisseurs et de gestionnaires d’actifs. Elles ont permis de compléter les enseignements tirés des travaux du groupe (annexe 2).
 
 <!-- p. 12 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Des simulations de l’impact de la fiscalité de l’assurance-vie pour différents cas-types de ménages et une analyse comparative des prélèvements obligatoires sur différents produits d’épargne ont été réalisées par la Cour et soumises à la validation de l’administration fiscale.
 
@@ -301,7 +296,6 @@ L’assurance-vie s’inscrit dans un cadre juridique précis, mais qui englobe 
 L’histoire institutionnelle de l’assurance remonte à Louis XIV lorsqu’il crée en 1686 la Compagnie générale des assurances. Cette création est rapidement suivie par l’installation de la Lloyd’s de Londres dans le quartier parisien des Lombards en 1692 et la première compagnie d’assurance-vie est créée en 1787 par Louis XVI. Elle est rapidement supprimée par un décret du 24 août 1793, mais après l’autorisation donnée par le Conseil d’Etat en 1818, plusieurs compagnies d’assurance voient le jour au cours du XIXe siècle, notamment la Caisse nationale d’assurance en cas de décès en 1848, qui deviendra la CNP en 1959.
 
 <!-- p. 16 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Au lendemain de la seconde guerre mondiale, l’assurance-vie est un produit très réglementé : les frais, les modalités de distribution ou de souscription sont fixés par voie réglementaire. Le 13 mars 1947, la signature de la convention collective des cadres oblige les grandes entreprises à souscrire des contrats de protection collectifs : cette évolution introduit la possibilité de négocier les tarifs d’un contrat d’assurance alors que les contrats individuels demeurent très réglementés.
 
@@ -340,7 +334,6 @@ b) Des formes contractuelles multiples
 La formation d’un capital, qui dans les contrats les plus courants est à versement différé, s’apparente financièrement à la constitution d’une épargne, augmentée de la rémunération versée par l’assureur. Toutefois, du fait de la nature civile de l’assurance-vie décrite plus haut, les souscripteurs n’ont pas nécessairement conscience que les primes qu’ils 2 Arrêts du 23 novembre 2004 (Cass. ch. mixte, 23 novembre 2004 : nos 01-13592, 02-11352, 02-17507 et 03-13673). 3 Le contrat de capitalisation est un pur produit d’épargne financière. 4 Cass. civ., 16 janvier, 6 février, 8 février, 22 février, 27 mars  et 7 août 1888. 5 Cette position est constante dans la jurisprudence : Cass, ch. civ. 1, 28 avril 1998, n° 96-10333 et Cass, ch. Civ. 1, 2 juillet 2002, n° 99-14819. 6 La transmission des capitaux est possible lorsque le contrat d’assurance sur la vie est assorti d’une contre-assurance en cas de décès. Cette formule est la plus répandue pour les particuliers.
 
 <!-- p. 18 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 versent appartiennent à l’assureur et qu’ils ont en contrepartie de ce « dessaisissement » de patrimoine, un droit à une prestation consistant à recevoir un capital ou une rente. Ainsi, si les contrats d’assurance en cas de décès gardent un lien conditionnel avec le risque qu’ils couvrent et relèvent bien de la philosophie de l’assurance, il n’en est plus tout à fait de même pour certaines formes d’assurance en cas de vie assorties désormais systématiquement d’une contre-assurance en cas de décès ou d’assurance-vie dite « mixte ».
 
@@ -379,7 +372,6 @@ Assurance-vie mixte. Les contrats d’assurance-vie mixtes tendent à la fois à
 - l’assurance « dotale » : à l’échéance du contrat, l’assureur est tenu, que l’assuré soit ou non vivant, de verser un capital ou une rente au bénéficiaire dans l’hypothèse où celui-ci est toujours en vie. A défaut et sauf souscription d’une contre-assurance, l’assureur est dégagé de toute obligation.
 
 <!-- p. 20 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Distinction entre les contrats d’assurance-vie mixte et les contrats d’assurance en cas de vie assortis d’une contre-assurance
 
@@ -433,7 +425,6 @@ un contrat en euros ou en unités de compte avec une sortie en rente différée 
 dans le cadre de l’entreprise (contrats dénommés article 39, article 82 ou article 83 du code général des impôts, plan d’épargne retraite entreprise) ou bien à titre individuel (contrats Madelin, Madelin agricole, plan d’épargne retraite populaire (PERP) et assimilés de type PREFON etc.).
 
 <!-- p. 22 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 3 - Les différents supports d’investissement des contrats d’assurance-vie
 
@@ -474,7 +465,6 @@ Dans l’histoire de l’assurance-vie, ces améliorations ont été accompagné
 Enfin, pour répondre à la demande des épargnants qui utilisent de moins en moins l’assurance-vie comme un produit d’assurance et de plus en plus comme un produit d’épargne, des facultés nouvelles ont été introduites. Il est progressivement devenu possible d’ouvrir un contrat avec 500 € de versement minimum ou 10 000 €, de procéder à des versements réguliers ou exceptionnels, de modifier le couple rendement/risque en diversifiant les unités de compte qui offrent aujourd’hui un éventail presque infini de placements financiers. Certains contrats d’assurance-vie proposent désormais des services associés, comme un accès préférentiel à un service d’aide à la personne ou à un conseil médical.
 
 <!-- p. 24 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 b) Une préférence pour la sécurité et la liquidité
 
@@ -523,7 +513,6 @@ Dépôts et actifs monétaires (monnaie fiducière, comptes courants et comptes 
 Cette croissance s’est réalisée au détriment, d’une part, des dépôts non monétaires (PEP, PEL) dont la proportion dans le patrimoine financier des ménages est passée de 11,5 % en 1997 à 5,1 % en 2010, et, d’autre part, des produits de taux (obligations, OPVCM obligataires, titres de créance) qui ne représentent plus que 8,5 % du patrimoine des ménages contre 14,8 % en 1997.
 
 <!-- p. 26 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 L’assurance-vie a également bénéficié, par un phénomène de report, de la diminution de l’épargne sur les supports monétaires dont le rendement a été pénalisé par les faibles taux d’intérêt pratiqués au cours de la dernière décennie, et du recul de l’épargne en actions après chaque crise boursière. Si la proportion des actions dans le patrimoine financier des ménages est supérieure en 2010 à celle de 1997 (respectivement 19 % et 16 %), elle avait atteint 22 % en 2000 et 200710.
 
@@ -588,7 +577,6 @@ Les contrats multi-supports comportent à la fois des fonds en euros et des supp
 différent (comptabilisation des institutions de retraite professionnelle (IRP) et mutuelles). 14 Dont 3,5 millions en assurance en cas de vie et capitalisation proprement dits.
 
 <!-- p. 28 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique 3 : Provisions mathématiques par type de support
 
@@ -695,7 +683,6 @@ Le taux de détention élevé s’observe pour toutes les catégories d’éparg
 [^15]: 15 INSEE Première n° 1361, juillet 2011.
 
 <!-- p. 30 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 De même, l’analyse par niveau de patrimoine montre qu’entre 2004 et 2010, la détention d’assurance-vie a progressé pour toutes les catégories.
 
@@ -764,7 +751,6 @@ Selon l’enquête Patrimoine 2010 de l’INSEE, l’encours moyen détenu en as
 − plus de 600 000 € pour le dernier centile. Les deux tiers des encours d’assurance-vie seraient détenus par des ménages appartenant au dernier décile de patrimoine et 1 % des ménages les plus aisés en détiendraient plus d’un quart. Les professionnels de la gestion du patrimoine ont indiqué que le montant de certains contrats pouvaient dépasser, dans un nombre de cas très limité, plusieurs dizaines voire plusieurs centaines de millions d’euros.
 
 <!-- p. 32 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 c) Une place particulière dans l’allocation du patrimoine
 
@@ -831,7 +817,6 @@ Ainsi, dans l’enquête Patrimoine de l’INSEE, la motivation de financer un c
 [^18]: 18 Enquête Patrimoine 2010, INSEE (échantillon de 21 000 ménages) ; Baromètre Epargne, TNS Sofrès pour La Banque Postale/Les Echos, mai 2011 (échantillon de 2 000 personnes) ; Les jeunes actifs et la retraite, TNS Sofrès pour Amundi, juillet 2011 (échantillon de 800 jeunes actifs) ; Les Français, la réforme fiscale et l’assurance-vie, Ipsos pour la Fédération française des sociétés d’assurances, mars 2011 (échantillon de 958 personnes) ; Assurés-vie, caractéristiques et motivations de leur souscription, CSA pour la Fédération française des sociétés d’assurances et le GEMA, mai 2010 (échantillon de 4 000 personnes). Ces sondages ont été réalisés selon la méthode des quotas et redressés après collecte des résultats par téléphone.
 
 <!-- p. 34 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Les principaux résultats des enquêtes par sondage
 
@@ -884,7 +869,6 @@ Pour tous les autres groupes de population, l’ouverture d’un contrat d’ass
 Cette constatation invite à s’interroger sur les incitations mises en place par les pouvoirs publics. En particulier, la durée moyenne de détention constatée sur les contrats dénoués, légèrement supérieure à dix ans, ne coïncide pas avec l’idée d’une détention en vue de financer la période d’inactivité.
 
 <!-- p. 36 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 b) Des profils d’assurés très différents
 
@@ -959,7 +943,6 @@ Les caractéristiques de la distribution ne sont pas complètement une spécific
 20Il s’agit de l’activité dénommée « bancassurance ».
 
 <!-- p. 38 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 distribution dominant dans la plupart des pays européens, avec une part de marché de 81 % au Portugal, de 72 % en Espagne, de 62 % en Italie et de 44 % en Belgique. D’autres pays se caractérisent par des répartitions différentes entre les modes de distribution. Ainsi, en Allemagne, où la part de marché de la bancassurance est inférieure à 20 %, le mode de distribution principal est celui des agents (55 % de parts de marché), tout comme aux Pays-Bas. Au Royaume-Uni, les courtiers assurent plus de 60 % de la distribution, comme en Irlande où ils représentent 45 %21.
 
@@ -990,7 +973,6 @@ L’influence des conseillers en vente dans le choix des épargnants a sans dout
 De même, la distribution du plan d’épargne retraite populaire (PERP) n’a pas connu jusqu’ici le succès escompté. Ceci peut s’expliquer par les contraintes du produit, mais aussi par la faible mobilisation des réseaux de vente liée à la politique d’incitation financière des compagnies d’assurance.
 
 <!-- p. 40 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Par ailleurs, l’incitation à la souscription d’unités de compte dans les contrats d’assurance-vie a été certes soutenue par le contexte boursier haussier des années 2000 et le vote de l’amendement Fourgous22. Elle doit aussi beaucoup à la rentabilité retirée par les réseaux : la marge réalisée sur la vente d’unités de compte atteint plus du double de celle réalisée sur les contrats en euros et le risque est, en outre, porté par l’assuré. Dans ce contexte, les réseaux de distribution ont tous mis en place des dispositifs visant à vendre des contrats en unités de compte.
 
@@ -1031,7 +1013,6 @@ La dépense fiscale liée à l’exonération ou à l’imposition réduite des 
 [^23]: 23 Loi n° 65-1001 du 30 novembre 1965 portant approbation du plan de développement économique et social Vème plan (période 1966-1970).
 
 <!-- p. 42 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En revanche, les avantages fiscaux consentis en matière successorale, qui ne sont pas classés en dépenses fiscales ni même considérés comme une modalité particulière du calcul de l’impôt (cf. infra), n’y sont pas mentionnés.
 
@@ -1072,7 +1053,6 @@ Enfin, les pouvoirs publics ont visé dans le passé explicitement le financemen
 [^26]: 26 Ces sigles font référence aux noms des ministres de l’économie de l’époque ; les dispositions législatives ont été présentées au Parlement par M. Dominique Strauss-Kahn (loi de finances pour 1998) et par M. Nicolas Sarkozy (loi de finances pour 2005).
 
 <!-- p. 44 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’autre modalité de financement de l’économie que constitue la participation des assureurs au financement de la dette de l’Etat a évolué avec le temps. Elle n’était pas encore d’actualité dans le contexte d’excédents budgétaires des années soixante et du début des années soixante-dix.
 
@@ -1111,7 +1091,6 @@ Avec la mondialisation du marché des capitaux et l’intégration croissante de
 [^29]: 29 Dans les plans d’épargne salariale par exemple, les épargnants ont tendance à investir de manière excessive dans les titres de leur entreprise (40 % des encours d’épargne salariale d’après l’association française de gestion (AFG)), ce qui conduit à concentrer les risques plutôt qu’à les diversifier.
 
 <!-- p. 46 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Dans ce contexte, l’évaluation a fait ressortir qu’il n’est plus aussi pertinent que par le passé de chercher à orienter l’épargne nationale vers le financement des entreprises résidentes.
 
@@ -1150,7 +1129,6 @@ Le régime fiscal de l’assurance-vie est d’une grande complexité. Il compor
 [^31]: 31 Cette possibilité de diversification constitue d’ailleurs pour les ménages l’un des avantages de la capitalisation par rapport à la répartition en matière de retraite.
 
 <!-- p. 48 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### 1 - La fiscalité des revenus comme incitation à la détention longue
 
@@ -1197,7 +1175,6 @@ Les produits des contrats d’assurance-vie sont imposés comme des revenus tir�
 [^33]: 33 Le rapporteur général de la commission des finances de l’Assemblée nationale indiquait ainsi en séance publique : « Le dispositif de l’article 17 prévoit une fiscalisation modérée qui permettra encore à de nombreux titulaires de contrats d’assurance-vie de rester exonérés. » (JOCR AN – 3ème séance du 17 octobre 1997, p. 37). De même, le secrétaire d’Etat chargé du budget indiquait alors : « Je suis convaincu qu’avec l’abattement à la base et un prélèvement libératoire modéré − à 7,5 %, plus la contribution sociale généralisée (CSG) −, les contrats d’assurance-vie resteront un excellent instrument d’épargne à long terme, et assureront aux épargnants français et la sécurité et le rendement qu’ils sont en droit d’attendre. » (JOCR AN – 3ème séance du 17 octobre 1997, p. 37).
 
 <!-- p. 50 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 b) … à une fiscalité structurée pour servir une politique publique
 
@@ -1240,7 +1217,6 @@ La méthode retenue par l’administration fiscale pour procéder au chiffrage a
 [^36]: 36 Le crédit d’impôt est égal à 7,5 % des produits soumis au prélèvement forfaitaire libératoire, retenus dans la limite de 4 600 € pour une personne seule et de 9 200 € pour un couple.
 
 <!-- p. 52 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique 7 : Coût estimé de la dépense fiscale n° 140119 (M€)
 
@@ -1277,7 +1253,6 @@ des générations les plus anciennes de contrats. Les produits taxables aujourd�
 [^38]: 38 L’allongement continu de la maturité du stock de contrats introduit un écart entre la dynamique de l’encours et celle des prestations. Ainsi, l’encours a crû en moyenne de 27 % par an de 1992 à 2002 tandis que les prestations versées en cas de vie ont augmenté de 11,5 % par an de 1999 à 2009. 39 Cependant, l’abattement n’efface pas la totalité de l’imposition des produits de plus de 8 ans. Les données 2009 montrent qu’il a effacé environ 53 % du prélèvement forfaitaire libératoire à 7,5 % et près de 82 % de l’imposition au barème des produits de plus de 8 ans.
 
 <!-- p. 54 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### 3 - L’ambiguïté du statut de l’assurance-vie au regard de l’impôt de solidarité sur la fortune et des droits de succession
 
@@ -1320,7 +1295,6 @@ L’exception : les primes versées après l’âge de 70 ans ne sont pas inclus
 [^41]: 41 La documentation fiscale du ministère du budget, des comptes publics et de la fonction publique (DB 7 S 3212) § 5. 42 Extrait de l’exposé sommaire de l’amendement n° 539 rectifié rédigeant globalement l’article 24 du projet de loi de finances pour 1999, devenu l’article 37 de la loi promulguée. Devant l’Assemblée nationale, le Gouvernement précisait qu’il s’agissait de « fermer une possibilité d’évasion fiscale qui n’intéresse qu’une poignée de contribuables, alors que l’immense majorité des titulaires de contrats d’assurance-vie n’est pas concernée. » (JOCR AN, 3ème séance du 16 octobre 1998, p. 6882).
 
 <!-- p. 56 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Il était apparu, en même temps que croissait l’encours en assurance-vie, que l’exclusion de la succession permettait trop aisément un contournement des règles fiscales par une conversion du patrimoine sous forme d’assurance-vie en vue de la transmission44. Un garde-fou est donc prévu par l’article 757 B du code général des impôts, qui prévoit que la fraction du capital versé au bénéficiaire correspondant aux primes versées par le défunt après l’âge de 70 ans est assujettie aux droits de mutation à titre gratuit sous le bénéfice d’un abattement de 30 500 €.
 
@@ -1365,7 +1339,6 @@ a) Un contexte nouveau
 L’assurance-vie s’est développée dans un contexte particulièrement favorable au cours des trente dernières années. L’alourdissement progressif des prélèvements obligatoires (prélèvements fiscaux et sociaux) n’a pas freiné la croissance des encours pendant cette période.
 
 <!-- p. 58 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Elle est confrontée aujourd’hui à un changement de contexte majeur. L’attractivité des rendements est menacée en raison, de manière au moins conjoncturelle, du tassement des marchés actions et, à plus long terme, de la hausse des taux d’intérêt. L’application des nouvelles règles comptables (IFRS) et prudentielles (Solvabilité 2) va impacter négativement le modèle des entreprises d’assurance et limiter leur capacité à investir dans les actifs risqués comme les actions, ce qui contribuera à peser sur les rendements servis. Enfin, une concurrence s’installe avec le secteur bancaire pour la collecte des dépôts. Ce secteur qui va être soumis aux nouvelles règles prudentielles de Bâle 3, est le premier distributeur de contrats d’assurance-vie dans le cadre de la bancassurance avec une part de marché de 61 %.
 
@@ -1414,7 +1387,6 @@ Cette analyse suit l’approche thématique retenue pour l’évaluation : finan
 Pour les pouvoirs publics, l’objectif assigné à la fiscalité de l’assurance-vie est de permettre aux assureurs, par un accroissement et une stabilisation des encours collectés, « d’investir dans des placements potentiellement volatils et notamment dans ceux nécessaires au financement des entreprises (actions, obligations et immobilier) »45. Dans les faits, les entreprises d’assurance réalisent une grande partie de leurs placements dans des actifs d’entreprise. Cependant, l’examen minutieux de la structure de leurs investissements qui n’est en elle-même pas contestable, montre un écart avec la volonté des pouvoirs publics de contribuer à financer les entreprises participant au dynamisme de l’économie française.
 
 <!-- p. 62 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### A - La gestion financière des assureurs
 
@@ -1451,7 +1423,6 @@ C’est pour développer les placements en actions qu’a été introduite dans 
 [^46]: 46 Duration : durée moyenne actualisée de tous les flux (intérêts et capital). La duration d’une obligation est la période après laquelle sa rentabilité n’est plus affectée par les variations de taux d’intérêt. 47 Certains contrats peuvent proposer des garanties plancher qui limitent le risque de pertes. 48 Source Banque de France et Autorité de contrôle prudentiel. Pour sa part, la Fédération française des sociétés d’assurances indique des proportions respectivement d’environ 50 % et 12 %.
 
 <!-- p. 64 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### B - La structure des placements
 
@@ -1502,7 +1473,6 @@ En outre, il est contestable par principe que le secteur professionnel qui met e
 [^51]: 51 L’opération de mise en transparence des organisme de placement collectif en valeurs mobilières (OPCVM) permet de ventiler les actifs gérés en leur sein selon le bénéficiaire ultime.
 
 <!-- p. 66 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### 2 - La contribution décroissante des assureurs au financement de la dette de l’Etat
 
@@ -1564,7 +1534,6 @@ Compte tenu du principe de congruence monétaire, les investissements des entrep
 [^54]: 54 Bulletin de la Banque de France n° 185, 3ème trimestre 2011.
 
 <!-- p. 68 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Dans la répartition des placements des assureurs, la part des entreprises résidentes est de 68,1 % pour les actions55 et de 39,7 % pour les obligations d’entreprise.
 
@@ -1614,7 +1583,6 @@ Les placements dans l’immobilier résidentiel ont pâti, d’après les profes
 La part des portefeuilles investie en actions a également sensiblement baissé depuis le début des années 2000. La stagnation des marchés actions depuis 10 ans a conduit les gérants à privilégier progressivement les obligations, notamment d’entreprise, devenues plus rentables. Par ailleurs, la forte volatilité des cours entraîne celle des résultats difficile à gérer par les assureurs, en raison des normes comptables qui privilégient l’inscription en valeur de marché57. Enfin, la perspective de la mise en œuvre des règles de Solvabilité 2 qui chargent en mobilisation de fonds propres le risque action davantage que le risque obligataire, a contribué à accentuer ce phénomène au cours des dernières années. Cette évolution n’est pas propre à la France. D’après Business 56 Dont 4,6 % en actions et 2,3 % en titres de créance. 57 L’application de la valeur de marché peut notamment avoir pour effet de cristalliser dans les résultats des moins-values temporaires.
 
 <!-- p. 70 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Europe58, la part des actions dans le bilan des assureurs européens est passée, au cours de la décennie 2000, de 25 % à 5 % en moyenne, ce qui correspondrait à un désinvestissement d’environ 400 Md€.
 
@@ -1651,7 +1619,6 @@ Tout d’abord, la décennie qui s’achève, pénalisée par les crises boursi�
 [^59]: 59 Un maximum de 65 % en actions par exemple. 60 50 % d’actions ou d’organisme de placement collectif en valeurs mobilières (OPCVM) actions dont 5 % de placements à risques (titres de sociétés non cotées, part de fonds communs de placement à risques, actions de société de capital risque, etc.) pour les contrats DSK ; 30 % d’actions ou d’organisme de placement collectif en valeurs mobilières (OPCVM) actions dont 10 % de placements à risques parmi lesquels les titres de sociétés non cotées doivent représenter au moins 5 %, pour les contrats NSK. 61 L’ouverture de nouveaux contrats n’est plus possible depuis la création des contrats NSK en 2005.
 
 <!-- p. 72 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Compte tenu de l’échec de leur commercialisation, il pourrait être mis fin désormais à l’ouverture des contrats NSK.
 
@@ -1678,7 +1645,6 @@ Au cours des travaux, des points de vue divergents ont été exprimés par la pr
 La difficulté à trouver des dossiers de petites et moyennes entreprises (PME) dans lesquels investir et l’absence de moyens en interne pour les sélectionner et les suivre conduit les entreprises d’assurance à s’en remettre aux acteurs du capital investissement. Plusieurs facteurs freinent leur participation : coûts d’intermédiation élevés ; faible rentabilité combinée à une grande volatilité ; liquidité insuffisante. D’après la Fédération française des sociétés d’assurances, le segment du capital risque/capital développement aurait offert des rendements presque toujours négatifs entre 2004 et 2010. Les fonds levés non appelés (6 Md€ fin 2010) supportent la même commission que les fonds investis66, pesant ainsi sur leur rentabilité. De son côté, l’Association française des investisseurs en capital (AFIC) estime que la proportion de fonds appelés mais non affectés, de 25 %, est tout à fait normale. Un fonds de capital investissement qui investit sur un cycle de 4 à 5 ans doit conserver une part non investie significative pour saisir les meilleures opportunités d’investissement.
 
 <!-- p. 74 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 En définitive, la profession de l’assurance exprime le souhait de ne plus s’engager dans des schémas d’investissements rigides, peu diversifiés et qui correspondent peu à leur stratégie de gestion. Du côté des entreprises, la CGPME considère qu’un objectif quantitatif d’investissement dans les sociétés non cotées n’est plus adapté à la réalité des besoins. En revanche, l’augmentation de la contribution des assureurs au financement des petites et moyennes entreprises (PME) lui paraît primordial afin notamment de compenser la désintermédiation bancaire. La CGPME souhaiterait qu’une orientation globale de l’investissement en faveur des PME soit définie.
 
@@ -1719,7 +1685,6 @@ Le code des assurances impose des règles strictes aux compagnies d’assurance,
 Sur les fonds en euros, le capital placé est garanti : seule l’inflation est susceptible d’entamer la valeur réelle du capital investi.
 
 <!-- p. 76 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Des dispositions préservent également le rendement du capital. Depuis la loi du 17 décembre 1966, qui a créé la participation aux excédents, la compagnie d’assurance-vie est tenue de reverser à ses assurés un minimum de 90 % des bénéfices techniques et 85 % des bénéfices financiers. Pour 2011, les entreprises avaient annoncé un taux annuel garanti67, net des frais de gestion mais pas des prélèvements obligatoires, entre 2,5 % et 3 %, soit significativement en deçà des taux servis en 2010 (autour de 3,5-4 %). Dans le but de limiter la ponction sur les rendements consentis aux anciens contrats qui pourrait servir à mieux rémunérer les contrats nouvellement souscrits, il a été fait obligation à l’assureur, depuis 201068, d’augmenter l’enveloppe minimale réglementaire de la participation aux bénéfices lorsqu’il octroie des revalorisations à un taux garanti supérieur à la revalorisation moyenne offerte à la communauté des assurés. Ainsi, l’assureur doit financer sur ses ressources propres les revalorisations garanties qui excèdent la revalorisation moyenne.
 
@@ -1748,7 +1713,6 @@ Un élément fondamental de la protection financière des assurés est donc l’
 Face à un évènement de dimension systémique, la meilleure protection contre la défaillance d’une société d’assurance demeure l'application de la réglementation prudentielle et des dispositions prévues par le code des assurances. Ainsi, celui-ci fixe les exigences minimales en matière de fonds propres, les règles de diversification des investissements, les limites de placement par catégorie d'actifs et l'obligation de constituer des réserves (provisions techniques) suffisantes pour faire face à tout moment aux engagements envers les assurés. L’Autorité de contrôle prudentiel, qui exerce à l’égard des entreprises d’assurance la surveillance prudentielle, dispose de pouvoirs de police administrative pouvant aller de la mise sous surveillance spéciale au transfert d’office de tout ou partie du portefeuille des contrats72.
 
 <!-- p. 78 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ### B - Le contrôle des pratiques commerciales et la
 
@@ -1791,7 +1755,6 @@ Depuis 1993, avec l’élaboration de la charte de la médiation, tout souscript
 [^74]: 74 Position de l’Autorité des marchés financiers et recommandation de l’Autorité de contrôle prudentiel du 15 octobre 2010.
 
 <!-- p. 80 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Les avis rendus par les médiateurs n’ont pas de force contraignante, mais ils sont suivis dans la très grande majorité des cas. Par exemple, le médiateur de la Fédération française des sociétés d’assurances a indiqué que la médiation de l’assurance traite environ 5 000 dossiers par an, dont la moitié concerne des contrats d’assurance-vie. Ses avis sont suivis dans 98 % des cas.
 
@@ -1836,7 +1799,6 @@ Les frais prélevés sur unités de compte sont différenciés selon la nature d
 Il arrive que les frais soient différenciés entre deux épargnants, alors que le contrat est identique. La négociation entre un client et le vendeur est fréquente, et il s’agit d’un élément de concurrence commerciale entre assureurs. Ainsi il n’est pas rare que les compagnies proposent des frais de versement abaissés à 1 % ou 2 %, voire leur suppression, et des frais de gestion préférentiels autour de 0,3 % pour les contrats d’un montant significatif, par exemple supérieur à 100 000 €. Pour les plus gros contrats, de plusieurs millions d’euros, la négociation sur les frais aboutit en général à un plafonnement de ces derniers et se double d’une négociation sur un rendement garanti.
 
 <!-- p. 82 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ### D - Une obligation d’information formaliste
 
@@ -1863,7 +1825,6 @@ Deux textes ont apporté des innovations importantes ces dernières années. La 
 Les dispositions réglementaires foisonnantes, dont il n’est donné ici qu’un aperçu, créent une situation paradoxale. Selon le point de vue du groupe de travail, ces obligations formelles sont d’autant plus difficiles à gérer que la jurisprudence les a renforcées en développant une conception très extensive du défaut d’information. De fait, la simplification de l’information que reçoit l’assuré serait plus protectrice pour ce dernier.
 
 <!-- p. 84 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### Exemples de cas ayant conduit le juge à constater un défaut d’information et à proroger la faculté de renonciation de l’assuré
 
@@ -1902,7 +1863,6 @@ La Cour a tenu compte des prélèvements sociaux et de la hausse de leur taux da
 [^77]: 77 L’efficience rapporte les résultats obtenus aux moyens engagés.
 
 <!-- p. 86 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ### A - Un régime fiscal qui comporte de nombreuses
 
@@ -1945,7 +1905,6 @@ Par rapport au versement d’un capital, le dénouement sous forme de rente offr
 [^79]: 79 Annexe B au rapport de juin 2011, p. 29.
 
 <!-- p. 88 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Ces rentes sont réintégrées pour la détermination du revenu imposable. Toutefois, les produits acquis jusqu’à la conversion en rente sont exonérés d’impôt sur le revenu en totalité quels que soient la durée de vie du contrat et le montant des produits (article 125-0 A du code général des impôts).
 
@@ -2008,7 +1967,6 @@ D’autre part, le fait de taxer la rente au barème de l’impôt sur le revenu
 La fiscalité des rentes viagères n’incite donc pas à opter pour un dénouement en rente des contrats d’assurance-vie. C’est à l’évidence un élément de fragilité pour la gestion sur le long terme de l’encours par les assureurs.
 
 <!-- p. 90 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 c) Une incitation imperceptible pour les épargnants modestes
 
@@ -2060,7 +2018,6 @@ plus fortuné des assurés-vie choisirait massivement les fonds en euros afin de
 applicable aux transmissions d’assurance-vie, qui leur permet de minorer la fiscalité successorale.
 
 <!-- p. 92 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Dès lors, le cumul des avantages permis par la fiscalité ne paraît pas pleinement justifié. Ces ménages s’étant déjà inscrits dans une stratégie de conservation longue de leur patrimoine, la nécessité de les y inciter davantage par la fiscalité des revenus ne va pas de soi.
 
@@ -2106,7 +2063,6 @@ De nombreux professionnels de l’assurance et les notaires entendus par la Cour
 Ces arguments sont aujourd’hui renouvelés en raison des difficultés rencontrées par les familles recomposées : l’assurance-vie constituerait le pendant indispensable d’un droit civil et fiscal qui ne tient pas compte des évolutions de la famille dans la société française.
 
 <!-- p. 94 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Les arguments de ces professionnels en faveur d’une nécessaire dérogation trouvent également un écho dans la comparaison internationale des fiscalités successorales qui fait apparaître une taxation de droit commun plus lourde en France que dans la plupart des autres pays européens. Ainsi, la comparaison entre la France et l’Allemagne montre que la différenciation de la fiscalité successorale s’opère principalement pour les transmissions en ligne indirecte ou pour des montants de patrimoine importants.
 
@@ -2189,7 +2145,6 @@ Les professionnels du secteur de l’assurance comme la direction générale du 
 Toutefois, la Cour considère que, dans le contexte des trois dernières décennies où l’assurance-vie a été de plus en plus commercialisée comme un produit d’épargne a priori concurrent ou complémentaire des autres produits, l’écart de rendement fiscal entre son régime spécifique et la fiscalité successorale applicable aux autres produits d’épargne ne doit pas être occulté dans l’analyse.
 
 <!-- p. 96 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 La méconnaissance du coût fiscal du régime propre aux transmissions d’assurance-vie s’accompagne de la perspective d’une croissance de ce coût. En effet, les capitaux versés en cas de décès de l’assuré-vie (« sinistres ») augmentent à un rythme de plus de 11 % par an depuis 2003. L’écart de rendement entre le régime fiscal applicable à ces capitaux et le droit commun des mutations en cas de décès devrait donc s’accentuer.
 
@@ -2243,7 +2198,6 @@ Quant aux droits de mutation à titre gratuit relatifs aux primes versées aprè
 [^86]: 86 Les chiffres 2010 ne sont pas disponibles. 87 Pour les primes versées avant et après 70 ans. 88 Les informations déclarées, notamment sur le formulaire 2705 A, sont saisies par la DGFIP dans l’application MOOREA et certaines sont remontées dans la base nationale des données patrimoniales (BNDP). Cependant, la DGFIP indique que les bases de MOOREA ne permettent pas, en l’état, de centraliser et rapprocher les données en matière d’assurance-vie. 89 Grâce aux données sur la composition des actifs des ménages issues de l’enquête Patrimoine de 2004 de l’INSEE, la direction de la législation fiscale a estimé la recette fiscale autour de 350 M€. Cependant, la fragilité de cette estimation doit être soulignée.
 
 <!-- p. 98 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Au total, les données statistiques actuellement disponibles ne permettent pas un audit rigoureux de la fiscalité de l’assurance-vie. Les contribuables ne sont pas bien identifiés, en particulier ceux qui acquittent un prélèvement forfaitaire libératoire sur des produits de moins de 8 ans ainsi que ceux acquittant le prélèvement spécial de 20 %. L’assiette des prélèvements n’est pas parfaitement connue que ce soient les produits exonérés en raison de leur antériorité, ceux de moins de 8 ans déclarés pour être imposés au barème ou les primes versées après 70 ans et soumises aux droits de mutation à titre gratuit (article 757 B du code général des impôts).
 
@@ -2334,7 +2288,6 @@ Si la fiscalité s’est constamment alourdie sur les produits d’assurance-vie
 [^1]: 1 000
 
 <!-- p. 100 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 b) Un allongement de la durée de détention cohérent avec la fiscalité
 
@@ -2385,7 +2338,6 @@ Les réseaux de distribution de l’assurance-vie ont largement intégré la fis
 Pourtant, les caractéristiques de concentration de l’avantage fiscal, détaillées ci-dessus, font que la plupart de ces ménages ne retirent qu’un bénéfice marginal du régime fiscal de l’assurance-vie. Néanmoins, ces assurés sont animés par la conviction de bénéficier d’une fiscalité avantageuse, alors même que la réalité est souvent contraire.
 
 <!-- p. 102 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 L’analyse des données concernant l’imposition des produits d’assurance-vie perçus en 2009 montre ainsi que :
 
@@ -2420,7 +2372,6 @@ Le caractère avantageux de la fiscalité de l’assurance-vie par comparaison �
 [^96]: 96 Rapport 2010 de l’inspection générale des finances relatif à l’évaluation des niches fiscales et sociales.
 
 <!-- p. 104 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Les deux graphiques suivants illustrent deux cas de la simulation de la Cour.
 
@@ -2521,7 +2472,6 @@ Cette réduction aboutit à ce que l’imposition des plus-values immobilières 
 Ces constats révélés par les simulations effectuées par la Cour doivent être relativisés au regard des dispositions de la deuxième loi de finances rectificative pour 2011, qui ont durci le régime fiscal des plus-values immobilières en allongeant la durée de détention permettant d’obtenir une exonération. Ce faisant, cette loi a renforcé l’attractivité fiscale comparative de l’assurance-vie pour une détention de moyen-long terme.
 
 <!-- p. 106 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 c) La question de la substituabilité des produits d’épargne
 
@@ -2570,7 +2520,6 @@ L’ensemble des acteurs et experts consultés a livré une analyse commune du c
 Les produits d’épargne longue, dont les contrats d’assurance-vie représentent en France une composante majeure, permettent de remplir deux objectifs : fournir une source de financement pérenne pour l’économie et permettre aux ménages de se constituer une épargne pour subvenir à leurs besoins de long terme, notamment la préparation de la retraite et une assurance contre des risques nouveaux liés au vieillissement.
 
 <!-- p. 110 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ##### 1 - Les besoins nouveaux des ménages
 
@@ -2601,7 +2550,6 @@ L’investissement long étant impératif pour la croissance et l’innovation f
 [^97]: 97 1,6 million auprès des sociétés d’assurance, 3,6 auprès des mutuelles et 300 000 auprès des institutions de prévoyance. 98 Un investisseur de long terme se caractérise par un horizon d’investissement qui dépasse le cycle conjoncturel. Cette capacité à se projeter sur un horizon de long terme repose sur l’existence d’un passif suffisamment long et libre pour pouvoir s’affranchir, au moins en partie, des contraintes de liquidité ou de la volatilité des prix d’actifs. 99 S’appuyant sur la stabilité de leurs passifs à laquelle contribue la fiscalité, elles peuvent décider d’investir dans des actifs relativement moins liquides ou plus risqués et bénéficier en contrepartie d’un rendement plus élevé. 100 Les entreprises d’assurance peuvent reporter le risque financier vers les assurés dans le cadre des contrats en unités de compte. Un partage du risque est également opéré à travers le mécanisme de participation aux bénéfices, sous réserve de l’ensemble des garanties inscrites au contrat.
 
 <!-- p. 112 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Le groupe de travail considère en particulier que le secteur des assurances pourrait intervenir en tant qu’investisseurs de long terme sur trois segments spécifiques qui ont ou vont avoir des besoins : les PME, les projets d’infrastructure et les collectivités territoriales.
 
@@ -2634,7 +2582,6 @@ c) Les collectivités territoriales
 Le président de la Fédération bancaire française ainsi que le directeur général de la Caisse des dépôts et consignations ont confirmé le retrait progressif des banques du marché du crédit aux collectivités 103 Le rehaussement de crédit consiste à apporter la garantie d’un organisme à la dette d’un autre organisme.
 
 <!-- p. 114 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 locales en raison notamment de la révision des normes prudentielles par Bâle 3.
 
@@ -2673,7 +2620,6 @@ Or, le nouveau contexte auquel les banques sont soumises de leur côté, intensi
 [^105]: 105 Investissements et investisseurs de long terme, rapport du Conseil d’analyse économique n° 91, juillet 2010. 106 Quand les taux d’intérêt montent, les anciennes obligations perdent de leur valeur sur le marché. Si l’entreprise d’assurance est conduite à vendre avant terme ces obligations anciennes, elle enregistre des moins-values qui se matérialisent dans le rendement servi aux assurés. 107 L’assurance-vie, au contraire, étant une gestion pour compte de tiers n’apporte pas de dépôts.
 
 <!-- p. 116 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Les bancassureurs doivent à la fois renforcer les fonds propres de leurs filiales d’assurance captives pour satisfaire aux exigences de Solvabilité 2 et améliorer leurs propres ratios dans le cadre de Bâle 3. Dès lors, le désengagement dans la distribution d’assurance-vie pourrait à terme se concrétiser.
 
@@ -2700,7 +2646,6 @@ De manière générale, les risques longs vont être fortement pénalisés en te
 Concrètement, le régime de Solvabilité 2 conduira à privilégier les produits réputés sûrs et liquides comme les produits de taux, les titres de crédit de bonne qualité ou les obligations collatéralisées113 dont la 110 La directive Solvabilité 2 est structurée en trois piliers. Le pilier 1 définit la valorisation économique du bilan au passif et à l’actif et fixe les exigences en capital ; le pilier 2 vise le renforcement de la gouvernance des risques au sein de l’entreprise ; le pilier 3 fixe de nouvelles exigences en matière d’informations prudentielles et de publication à l’attention du marché et des autorités de contrôle. 111 Dans le régime Solvabilité 1, le niveau de fonds propres ne dépendait pas de la nature des actifs. 112 Les fonds de pension européens placés sous le régime de la directive institutions de retraite professionnelle (IRP) relèveront des exigences de Solvabilité 1. Les entreprises d’assurance françaises pourraient ainsi être désavantagées sur le marché de l’épargne retraite. 113 Une obligation est dite « collatéralisée » lorsqu’elle est accompagnée d’une garantie de revenus assurée par un autre actif, par exemple une créance ou un prêt (le volatilité à un an est faible, au détriment des actions, du capital investissement ou des fonds de gestion alternative. Solvabilité 2 exigera, par exemple, de détenir 39 € de fonds propres pour 100 € investis en actions alors que les obligations d’Etat de l’Union européenne auront une pondération nulle.
 
 <!-- p. 118 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 La réglementation prudentielle cherche à garantir la solvabilité des entreprises d’assurance afin de protéger les assurés et, le cas échéant, les contribuables qui pourraient être appelés à assumer les pertes subies. En encadrant de manière très stricte les risques portés par l’assureur, Solvabilité 2 réduit leur capacité à investir sur le long terme et pénalise les rendements servis.
 
@@ -2741,7 +2686,6 @@ Les livrets de l’épargne réglementée défiscalisés drainent l’épargne l
 [^114]: 114 Sont concernés notamment les contrats en euros diversifiés, les contrats à annuités variables et les produits d’épargne retraite comme le PERP.
 
 <!-- p. 120 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### Tableau 12 : Fiscalité de différents produits d’épargne
 
@@ -2806,7 +2750,6 @@ L’analyse des multiples régimes fiscaux dérogatoires permet de relever, pour
 Il apparaît nécessaire d’établir un cadre plus cohérent pour l’ensemble de la politique fiscale de l’épargne. Les dépenses fiscales poursuivent de multiples objectifs qui sont divergents, sinon concurrents. Leur efficience n’en est que plus limitée. Dans un contexte de rationalisation de la dépense fiscale, les pouvoirs publics devraient prioritairement limiter et hiérarchiser les objectifs dans le domaine de l’épargne. Les acteurs qui ont participé à l’évaluation ont partagé ce constat de dispersion.
 
 <!-- p. 122 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ### B - Les réaménagements souhaitables de la politique
 
@@ -2883,7 +2826,6 @@ Année de rachat du contrat
 Source : calculs Cour des comptes (hypothèse de point de départ : PFL de 19 % des valeurs mobilières)
 
 <!-- p. 124 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 c) Promouvoir une rémunération des contrats différenciée selon la
 
@@ -2922,7 +2864,6 @@ Sur le plan fiscal, le plan d'épargne retraite populaire (PERP) applique un mod
 [^116]: 116 Sociétés d’assurances, mutuelles relevant du code de la mutualité, institutions de prévoyance et organismes gestionnaires de plan d’épargne retraite collectif (PERCO), hors indemnités de fin de carrière et hors sortie en capital (contrats article 83, PERP, PERE, PERCO). 117 La loi du 9 novembre 2010 portant réforme des retraites a prévu la possibilité d’une sortie en capital dans la limite de 20 % de la valeur de rachat.
 
 <!-- p. 126 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Enfin, en dehors de sa période de lancement, le plan d'épargne retraite populaire (PERP) n’a pas fait l’objet d’une promotion très active de la part des réseaux commerciaux, ceux-ci étant davantage incités à distribuer d’autres produits d’assurance-vie.
 
@@ -2953,7 +2894,6 @@ Les ménages suédois qui doivent consacrer depuis 2000 2,5 % de leur salaire à
 En Allemagne, l’attractivité de l’assurance-vie a été sensiblement réduite. Parallèlement, les pouvoirs publics ont mis en place un dispositif facultatif d’épargne retraite, le « contrat RIESTER ». Depuis le 1er janvier 2002, les ménages sont encouragés par le biais d’une aide de l’Etat121à cotiser sur le contrat d’épargne retraite certifié « RIESTER ». Ces 120 La contribution sera d’au minimum 8 % des revenus dont 3 % seront à la charge de l’employeur, 4 % à celle du salarié et 1 % versées par l’Etat sous forme de déductions fiscales. Les frais de gestion seront réduits : 1,8 % sur chaque versement et 0,3 % de l’encours chaque année. Ces frais sont sensiblement inférieurs prélèvements pratiqués dans le cadre du plan d'épargne retraite populaire (PERP) de l’ordre de 2,5 à 5 % sur les versements et de 0,7 à 1 % sur les encours. 121 Cette aide qui associe déduction d’assiette du revenu imposable et prime forfaitaire, est proportionnellement plus élevée pour les ménages modestes et les jeunes.
 
 <!-- p. 128 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 dispositions ont induit une réorientation de l’épargne des produits d’assurance-vie classiques vers ce nouveau contrat.
 
@@ -2994,7 +2934,6 @@ Selon le groupe de travail réuni par la Cour, les frais de gestion des organism
 Toutefois, selon l’Autorité de contrôle prudentiel, l’encadré mis en place dans les contrats en France ne personnalise pas les unités de compte qui sont choisies. Compte tenu de la variété de ces unités de compte qui peuvent être différentes d’un contrat à l’autre et de la possibilité de réaliser des arbitrages en cours de vie du contrat, de fréquentes mises à jour de l’encadré seraient nécessaires. Si une telle exigence se révélait difficile à mettre en place, a minima un récapitulatif des frais une fois l’an pourrait être remis au souscripteur.
 
 <!-- p. 130 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION _____________________
 
@@ -3027,7 +2966,6 @@ l’économie nationale : les assureurs-vie ont vocation à investir au mieux de
 publique devrait être axée prioritairement sur l’intérêt des ménages à la détention longue de leur épargne, notamment en épargne retraite. Cette reformulation de la politique publique est compatible avec une contribution du secteur de l’assurance-vie au financement de l’économie ; − sur l’efficience de la dépense fiscale : la fiscalité de
 
 <!-- p. 132 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 l’assurance-vie comporte de nombreuses faiblesses qui affectent la cohérence de la dépense fiscale au regard de l’objectif de développement de l’épargne longue. En outre, et de manière plus globale, les règles fiscales applicables aux nombreux produits d’épargne financière n’ont pas fait l’objet d’un examen d’ensemble et leur foisonnement nuit à l’optimisation de la dépense fiscale ;
 
@@ -3048,7 +2986,6 @@ protection des épargnants fonctionnent de façon globalement satisfaisante. Des
 \5. repréciser les objectifs poursuivis par l’ensemble de la fiscalité des produits d’épargne financière afin de disposer d’une stratégie cohérente et efficace en matière de dépense fiscale ; 6. mettre fin à l’ouverture des contrats dits « NSK » issus de la loi de finances pour 2005 ; 7. redéfinir la durée fiscale des contrats en fonction de l’historique des versements ; 8. moderniser le régime fiscal des rentes viagères constituées à titre onéreux ; 9. réaménager le profil des taux de prélèvements forfaitaires libératoires s’appliquant aux revenus de l’assurance-vie de façon à encourager plus efficacement la détention longue ; 10. promouvoir une rémunération des contrats d’assurance-vie différenciée selon la durée de détention ; 11. améliorer la lisibilité et l’attractivité des produits offerts dans le cadre d’un plan d’épargne retraite populaire (PERP) et aménager leur régime fiscal en redéployant l’incitation fiscale vers les ménages à revenus moyens et modestes ;
 
 <!-- p. 134 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 \12. privilégier financièrement la sortie en rente des produits d’épargne destinés à la retraite par rapport à la sortie en capital tout en laissant le choix entre les deux modes de sortie. Poursuivre les améliorations de la protection des épargnants
 
@@ -3109,7 +3046,6 @@ d’assurances
 − Antoine Mantel, commissaire contrôleur général des assurances, membre de la mission retraite du contrôle général économique et financier
 
 <!-- p. 137 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 − Hubert Marck, directeur juridique assurance-vie AXA,
 
@@ -3208,7 +3144,6 @@ Mondiale
 Université Paris Dauphine
 
 <!-- p. 139 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 − Claude Fath, Président de l’AGIPI
 
@@ -3289,7 +3224,6 @@ prudentiel
 IPSOS Public Affairs
 
 <!-- p. 141 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ## Annexe 3 Le régime fiscal et social de l’assurance-vie
 
@@ -3340,7 +3274,6 @@ exprimés en euros ou en devises dans les bons ou contrats en unités de compte 
 capitalisation sont soumis aux prélèvements sociaux lors de leur dénouement ou lors du décès de l’assuré. L’assiette de la contribution est alors calculée déduction faite des produits ayant déjà supporté les prélèvements sociaux lors de leur inscription au bon ou contrat. Les produits déduits sont retenus nets de prélèvements sociaux. Cependant, on observera que la contribution sociale généralisée (CSG) assise sur les revenus du patrimoine est admise en déduction du revenu imposable de l’année de son paiement à hauteur de 5,8 % pour le calcul de l’impôt sur le revenu. Ainsi, les produits de l’assurance-vie qui sont déclarés pour être imposés au barème progressif de l’impôt sur le revenu, donnent lieu à déductibilité d’une fraction de la contribution sociale généralisée (CSG). En revanche, lorsque les produits concernés ont été soumis au prélèvement forfaitaire libératoire l’année de leur perception, la CSG qui les a frappés ne peut être déduite.
 
 <!-- p. 143 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ##### 2 - L’intégration de l’assurance-vie à l’assiette de l’ISF
 
@@ -3391,7 +3324,6 @@ Dans un premier temps, il est considéré que les trois assurés-vie ont stricte
 Le taux du prélèvement forfaitaire libératoire applicable aux impositions avant quatre ans de détention est indifférent pour les deux contribuables les plus modestes3. La somme des prélèvements sociaux nets (après déductibilité) et du taux marginal d’imposition leur rend le barème plus attractif que la somme du prélèvement forfaitaire libératoire et des prélèvements sociaux. Dans le cas d’une détention courte, le 2 Cette simulation repose sur les règles fiscales et sociales applicables aux revenus de 2010. 3 Il ne s’agit ici que de cas type optimaux. En pratique, un volume substantiel de produits sont taxés chaque année au prélèvement forfaitaire libératoire à 35 % (+ prélèvements sociaux), sans qu’aucune explication rationnelle de ce comportement puisse être apportée, notamment par l’administration fiscale.
 
 <!-- p. 145 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 prélèvement forfaitaire libératoire n’est donc avantageux que pour la contribuable la plus imposée et de façon très modeste (1,2 points).
 
@@ -3466,7 +3398,6 @@ euros de produits ;
 Le résultat des simulations montre que l’incitation fiscale la plus forte se situe à la quatrième année pour l’assurée la plus aisée et, dans une moindre mesure, au seuil de la huitième année. Les deux autres contribuables n’ont aucun avantage fiscal particulier avant la huitième année.
 
 <!-- p. 147 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Le mécanisme de l’abattement à partir la huitième année a plusieurs incidences :
 
@@ -3503,7 +3434,6 @@ a) Le choix des types d’épargne à comparer
 L’objectif de la méthode retenue consiste à mesurer ex-post l’impact des prélèvements obligatoires sur les produits d’épargne concernés selon différents cas de figures, et à fournir une comparaison des rendements nets dans les cas où les rendements bruts sont considérés comme une constante. A cet objectif restreint, il convient d’ajouter la difficulté de comparer la fiscalité de l’assurance-vie avec celles de tous les produits d’épargne. Certains sont totalement exonérés (livret A), d’autres sont de création trop récente. C’est pourquoi, afin d’avoir la profondeur historique permettant de juger de l’évolution des prélèvements obligatoires, la comparaison porte seulement entre l’assurance-vie et deux régimes de plus-values : les plus-values immobilières (PVI), et les plus-values sur titre mobilier (détention directe, PVM). La question à laquelle répond la simulation est la suivante : « Pour trois ménages ayant décidé de réaliser leur placement au cours de l’année N et  étant taxés  à cette occasion, quel a été le poids des prélèvements obligatoires sur le placement, selon qu’il s’agit de PVI de PVM ou d’assurance-vie ? »
 
 <!-- p. 149 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 b) La construction des calculs présentés
 
@@ -3552,7 +3482,6 @@ b) Les six foyers fiscaux construits pour les besoins des calculs
 Pour les besoins de la simulation, six foyers fiscaux ont été construits. Chacun est constitué d’un couple. Ces foyers fiscaux se distinguent selon leur revenu net global imposable (RNGI). Il n’a pas été choisi de retenir des cas de revenus faibles, dans la mesure où les simulations déjà réalisées par la Cour montrent que les contribuables imposés dans les trois premières tranches de l’impôt sur le revenu (0, 5,5 % et 14 %) sont presque insensibles au régime fiscal de l’assurance-vie puisque le barème leur est plus favorable que le prélèvement forfaitaire libératoire. Retenir de tels cas aurait conduit à des résultats linéaires en fonction du revenu net global imposable du foyer fiscal. En outre, la simulation aurait reposé sur une hypothèse d’épargne artificielle, car il eût fallu considérer qu’un ménage très  modeste puisse acquérir des revenus d’épargne disproportionnés par rapport aux revenus d’activité (à fin de comparaison avec les autres cas types).
 
 <!-- p. 151 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 C’est pourquoi les revenus nets globaux imposables retenus sont les suivants : 35 000 € ; 50 000 € ; 200 000 € et 250 000 €. Ces deux derniers cas ont été subdivisés en deux sous hypothèses en fonction de l’effort d’épargne du ménage : effort modeste (revenus modestes), effort puissant (revenus très importants). Cette subdivision permet de rendre compte, quoique de façon nécessairement imparfaite, de l’impact des règles fiscalo-sociales en fonction du patrimoine et non pas seulement en fonction du revenu d’activité.
 
@@ -3581,7 +3510,6 @@ La distinction de chacune des hypothèses conduit donc à présenter 144 cas dis
 [^6]: 6 En effet, l’abattement est fixe en valeur (9 200 euros pour un couple). Dans le cas d’un foyer fiscal réalisant des revenus très importants sur un contrat d’assurance-vie, la méthode des rachats partiels peut nécessiter un étalement trop long (x fois 9 200 euros) avant de parvenir à une exonération totale que le régime des plus values immobilières octroyait jusqu’en 2011 à la 15ème année, quel que soit le montant de la plus-value.
 
 <!-- p. 153 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 <!-- tableau id=p153-t191 pages=153 -->
 | Référence dans les graphiques et tables de restitution | Revenu net global imposable (RNGI) | Durée de détention | revenus de l’épargne (€) |
@@ -3645,7 +3573,6 @@ Législation 93 - Produit 92 Législation 98 - Produit 97 Législation 2005 - Pr
 Source : simulation Cour des comptes
 
 <!-- p. 155 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ###### Graphique 2 : Evolution des prélèvements obligatoires dans les
 
@@ -3786,7 +3713,6 @@ L'importance des encours de l'assurance-vie et son utilisation par les ménages 
 La Cour propose que le financement de l'économie devienne un objectif secondaire, naturellement assuré par la gestion des assureurs, et qui découlerait du premier objectif d'incitation à la détention longue de l'épargne. Je ne partage pas entièrement cette recommandation.
 
 <!-- p. 162 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 Le soutien à l'épargne longue est certes un objectif majeur de politique publique. Pour autant, deux écueils restent à éviter.
 
@@ -3833,7 +3759,6 @@ REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI  ET DE LA SANTE
 Le rapport Evaluation d’une politique publique – La politique en faveur de l’assurance-vie n’appelle pas d’observation de ma part.
 
 <!-- p. 166 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DE L’AUTORITE DES MARCHES
 
@@ -3866,7 +3791,6 @@ Cette situation est d'autant plus préoccupante lorsque le mandataire intervient
 C'est la raison pour laquelle l'Autorité des marchés financiers a évoqué ce sujet avec l'Autorité de contrôle prudentiel dans le cadre du pôle commun. Les deux autorités travaillent ensemble afin de dégager les réponses qui pourraient être apportées à cette situation.
 
 <!-- p. 168 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DE L’AUTORITE DE
 
@@ -3885,7 +3809,6 @@ SOCIETES D’ASSURANCES
 Le rapport de la Cour « Evaluation d’une politique publique - La politique en faveur de l’assurance-vie» n’appelle pas d’observations de ma part.
 
 <!-- p. 170 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DE LA CONFEDERATION GENERALE DES
 
@@ -3920,6 +3843,5 @@ Ces sociétés de financement PME seraient ainsi des établissements de crédits
 Proposition : Il est proposé de développer le crédit aux entreprises par la création d’obligations sécurisées, à l’image de ce qui existe pour les obligations foncières. A cet effet, le code monétaire et financier doit être adapté. Une section instituant des sociétés de financement des PME et précisant leur fonctionnement devrait être ajoutée au chapitre V du titre Ier du livre V du code monétaire et financier.
 
 <!-- p. 172 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Egalement destinataire du projet de rapport de la Cour, la ministre du budget, des comptes publics et de la réforme de l’Etat ne lui a pas adressé de réponse.

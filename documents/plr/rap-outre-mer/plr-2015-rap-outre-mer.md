@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Outre-mer
 
@@ -104,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -143,7 +140,6 @@ Ces priorités ont trouvé leur traduction budgétaire en 2015, ainsi qu’en t�
 - sur le programme 123 « Conditions de vie outre-mer », les priorités accordées au logement social et au programme de rattrapage des investissements structurants ont constitué les axes d’intervention prioritaires du ministère des outre-mer et ont permis de lancer de nombreuses opérations d’investissement marquant ainsi le soutien à l’activité économique. L’appui aux collectivités publiques s’est également poursuivi par la mise en place de dispositifs spécifiques, comme en Polynésie française, et le financement de bonification d’intérêts pour leurs investissements structurants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Outre-mer Mission 9 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -183,7 +179,6 @@ Ces priorités ont trouvé leur traduction budgétaire en 2015, ainsi qu’en t�
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Outre-mer Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -217,7 +212,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Outre-mer Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -253,7 +247,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -294,7 +287,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Outre-mer Mission 13 -->
 
 ## ANALYSE DES COÛTS
 
@@ -315,7 +307,6 @@ Les crédits de soutien de la mission « Outre-mer » sont, à l’exception de 
 - l’action 03 du P138 « Pilotage des politiques des outre-mer », pour ce qui concerne les dépenses courantes de fonctionnement (hors personnel) des trois entités de l’outre-mer (cabinet du ministre chargé des outre-mer, délégué interministériel pour l'égalité des chances des Français d'outre-mer – DIECFOM, direction générale des outre-mer – DGOM) ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Outre-mer Mission ANALYSE DES COÛTS PLR 2015 -->
 
 - le programme 216 « Conduite et pilotage des politiques de l’Intérieur », qui regroupe les fonctions transversales de pilotage du ministère de l’Intérieur et les domaines non transférés au ministère des outre-mer lors de sa création. Il intègre les personnels d’administration centrale des missions « Administration générale et territoriale de l’État », « Outre-mer » et « Relations avec les collectivités territoriales ». À partir de ce programme de soutien, la mission « Outre-mer » bénéficie d’un déversement spécifique, représentatif de la masse salariale des effectifs de la direction générale des outre-mer (DGOM), auquel s’ajoute la part des crédits de fonctionnement du programme « Conduite et pilotage des politiques de l’Intérieur » liée aux effectifs de la DGOM et déversée au titre de l’action sociale, de la formation, de la gestion des ressources humaines et des affaires financières et immobilières.
 
@@ -330,7 +321,6 @@ S’agissant du programme 138, la dépense complète s’établit à 1 373 M€.
 S’agissant du programme 123, la dépense complète s’élève à 633,4 M€. Les dépenses indirectes augmentent les dépenses directes de 13,9 M€ (+2,2 %), dont 2,1 M€ en provenance du l’action 03 du programme 138 et 11,8 M€ en provenance du programme 216.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Outre-mer Mission 15 -->
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -347,7 +337,6 @@ Le programme 138 enregistre une variation de -1,3 % et le programme 123 une vari
 - des mesures de redéploiements en gestion sur les crédits de paiement au sein de la mission « Outre-mer ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Outre-mer Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p016-t163 pages=16 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -402,7 +391,6 @@ Ces coûts directs résultent donc des données de la comptabilité générale a
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Outre-mer Mission 17 -->
 
 La baisse des coûts directs entre 2015 et 2014 s’explique notamment par les compensations pour exonérations de charges sociales versées en 2015 qui se sont élevées à 1 093 M€ (en baisse de 32 M€ par rapport à 2014) sur le programme 138, mais également par un apurement exceptionnel de 196 M€ représentant les dettes nettes vis-à-vis des régimes obligatoires de base de sécurité sociale au titre des exercices 2014 et antérieurs, tel que prévu dans la loi n°2015-1786 du 29 décembre 2015 de finances rectificative pour 2015. Cet apurement a concerné les dispositifs suivants :
 
@@ -416,7 +404,6 @@ Enfin, les charges à payer varient à la baisse de 106 M€. S’élevant à 17
 L’écart de près de 11 M€ entre les dépenses directes et les coûts directs du programme 123 provient de charges à payer essentiellement de dépenses de fonctionnement à hauteur de 12 M€.
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 138 -->
 
 # Emploi outre-mer
 
@@ -435,7 +422,6 @@ L’écart de près de 11 M€ entre les dépenses directes et les coûts direct
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -464,7 +450,6 @@ Dispositif original s’adressant aux jeunes ultramarins âgés de 18 à 26 ans 
 Avec un taux de 76,3 % d’insertion des volontaires en fin de contrat, ce dispositif a permis d’insérer près de 3 000 volontaires stagiaires, soit le double du millésime 2009. Pour cette raison, et en vue de répondre aux besoins d’insertion des jeunes en difficulté, l’objectif de doubler à terme le nombre de jeunes stagiaires formés dans le cadre du service militaire adapté a été confirmé.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Emploi outre-mer Programme n° 138 21 -->
 
 La nécessaire diversification des parcours d’offres de formation dans les départements d’outre-mer justifie l’intervention financière de l’État dans l’accompagnement de la mobilité, pour assurer une indispensable mutualisation des moyens et l’expression de la solidarité nationale. Pour la mise en œuvre de cette politique, l’État s’appuie sur l’agence de l’outre-mer pour la mobilité (LADOM), qui assure notamment la gestion du passeport-mobilité formation professionnelle instauré par la LODEOM.
 
@@ -487,7 +472,6 @@ En 2015, LADOM a maintenu la performance de ses interventions, puisque ce sont p
 ### INDICATEUR 2.2 Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -519,7 +503,6 @@ La période de référence des données prises en compte pour le calcul de cet i
 Nouvelle segmentation des cotisants Depuis fin 2013, la segmentation des cotisants selon qu'ils sont ou non éligibles à la LODEOM est déterminée à partir de la nomenclature d’activité des communautés européennes (NACE 2008).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Emploi outre-mer Programme n° 138 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -548,7 +531,6 @@ En effet, tandis que l’emploi augmente dans les entreprises exonérées outre-
 Au regard de la situation en métropole, les mesures d’exonérations de cotisations patronales de sécurité sociale outre-mer continuent de participer au soutien de l’emploi salarié dans les DOM, en particulier dans les très petites entreprises et les secteurs aidés. Le ministère des outre-mer demeure néanmoins attentif à ce que ces mesures bénéficient aux secteurs potentiellement porteurs d’emplois ou à ceux auxquels elles sont nécessaires pour préserver l’emploi.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 2
 
@@ -590,7 +572,6 @@ Source des données : Source externe : LADOM LADOM réalise des enquêtes auprè
 Explications sur la construction de l’indicateur : L’insertion professionnelle à laquelle l’indicateur fait référence est une solution durable au regard de l’emploi, et se comprend donc au sens large car il peut s’agir d’un CDI, d’un CDD de plus de 6 mois ou d’une action de formation qualifiante. L’indicateur est calculé pour les jeunes ayant bénéficié du dispositif de formation professionnelle en mobilité, 6 mois après la sortie de la mesure.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Emploi outre-mer Programme n° 138 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -627,7 +608,6 @@ Le taux d’attrition négative, c’est-à-dire le taux de sorties anticipées 
 Bien que supérieure aux prévisions initiales, l’attrition négative reste néanmoins contenue, en dépit de la concurrence des dispositifs d’emploi aidé et de la réduction du taux d’encadrement consécutive au recrutement plus large de volontaires (+98 volontaires par rapport à 2014) constitués de publics plus fragiles nécessitant une attention renforcée.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### Sur le périmètre LADOM
 
@@ -652,7 +632,6 @@ Les actions relevant du champ de l’alternance (67 % d’insertion) et de la fi
 Au bilan, le travail mené par LADOM pour rapprocher son offre de service des besoins identifiés auprès des partenaires socio-économiques a permis une amélioration qualitative de l’insertion professionnelle de ses publics. Cette insertion reste toutefois plus forte dans le cadre d’une mobilité géographique que dans le territoire d’origine, l’acquisition d’une première expérience étant souvent un préalable à une possibilité de retour en outre-mer vers un emploi stable.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -695,7 +674,6 @@ Au bilan, le travail mené par LADOM pour rapprocher son offre de service des be
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -730,7 +708,6 @@ Au bilan, le travail mené par LADOM pour rapprocher son offre de service des be
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -771,7 +748,6 @@ Au bilan, le travail mené par LADOM pour rapprocher son offre de service des be
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -813,7 +789,6 @@ Au bilan, le travail mené par LADOM pour rapprocher son offre de service des be
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 31 -->
 
 <!-- tableau id=p031-t138 pages=31 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -860,7 +835,6 @@ Au bilan, le travail mené par LADOM pour rapprocher son offre de service des be
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -884,20 +858,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 33 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 33 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -944,7 +914,6 @@ Le PLF 2015 du programme 138 était de 1 392 923 517 € en AE et 1 379 673 517 
 Le périmètre de la mission « outre-mer » est aujourd’hui stabilisé ; la maquette budgétaire n’a ainsi connu aucune évolution en termes de structures des programmes entre 2014 et 2015.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 35 -->
 
 Le programme 138 est dédié aux crédits destinés aux dispositifs d’aide spécifiques aux entreprises d’outre-mer (aide au fret, aide à la rénovation hôtelière et compensation des exonérations de charges sociales issues de la loi pour le développement économique des outre-mer) ainsi qu’à ceux destinés aux actions en faveur de l’inclusion dans l’emploi et de la formation professionnelle (formation en mobilité, service militaire adapté, actions de formation et d’insertion dans les collectivités françaises du Pacifique).
 
@@ -983,7 +952,6 @@ Les fonds de concours et attributions de produits bénéficiant au programme 138
 -concours du Fonds européen de développement régional (FEDER) à des travaux d’équipement du service militaire adapté dans les départements d’outre-mer. En 2015, les régiments de la Martinique (acquisition d’engins de travaux publics pour les formations du bâtiment et des travaux publics), de la Guyane (réhabilitation d’un bâtiment destiné à la formation professionnelle) et de la Guadeloupe (mise aux normes du réseau Internet, acquisition d’engins de travaux publics, construction d’un ensemble d’alimentation-loisirs) ont obtenu 1 208 133,33 € au titre de ce fonds de concours par cinq abondements successifs ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 -concours du Fonds social européen (FSE) et de l’Initiative Emploi Jeunes (IEJ) au profit du service militaire adapté dans les départements d’outre-mer ; Par deux abondements successifs, le SMA a été crédité de 6 458 492,74 € en 2015 ;
 
@@ -1023,7 +991,6 @@ Aucune opération de fongibilité asymétrique entre titre 2 et hors titre 2 n�
 S’agissant des crédits hors titre 2, des redéploiements au sein de l’action n°01 « Soutien aux entreprises » ont été réalisés. En effet, compte tenu des besoins exprimés par les caisses de sécurité sociale au titre des compensations des exonérations de cotisations patronales, les marges dégagées en gestion sur le programme, ajoutées au dégel de la réserve de précaution, ont permis d’assurer le dernier versement en toute fin d’exercice 2015 au profit des caisses de sécurité sociale.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 37 -->
 
 ### Synthèse de l’exécution
 
@@ -1057,7 +1024,6 @@ Le tableau ci-après permet de distinguer, pour l’ensemble du programme, les c
 Total Programme 138  Hors T2 1 265 022 584 1 251 772 584 1 222 804 878 1 229 026 589 1 216 909 120 1 229 026 589
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p038-t145 pages=38 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -1096,7 +1062,6 @@ S’agissant de la catégorie d’emplois des volontaires, le plafond d’emploi
 Une correction technique de +30 ETPT est appliquée afin de neutraliser pour 2015, une erreur de saisie figurant en RAP 2014 pour ce qui concerne le schéma d'emplois 2014 qui a généré un effet « extension année pleine » sur 2015 qui ne devrait pas exister, les dates d'entrées-sorties de personnel étant fixées par convention au 1 er janvier.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1147,7 +1112,6 @@ Les emplois de l’administration centrale correspondent aux postes de l’état
 Les emplois classés dans la catégorie « Autres » correspondent aux volontaires bénéficiaires du dispositif SMA. Cette catégorie d’emplois implique un rythme atypique de recrutement pour tenir compte d’un taux d’attrition fluctuant. En l’espèce, la différence entre les ETPT et les ETP réalisés au 31 décembre 2015 s’explique par le fait que les effectifs présents à un instant « T » étaient inférieurs à ceux du plafond d’emplois, la cible annuelle ayant été atteinte.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1194,7 +1158,6 @@ Au total, les effectifs consacrés à la gestion des ressources humaines enregis
 Cet indicateur permet de singulariser la gestion et l’administration RH directement effectuées en régie par le SMA (engagés volontaires et volontaires du SMA) de celles partiellement et indirectement partagées avec le ministère de la défense (cadres militaires et personnel civil).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 41 -->
 
 <!-- tableau id=p041-t138 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1264,7 +1227,6 @@ S’agissant des autres cotisations sociales hors CAS Pensions et du fonds spéc
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Par rapport aux exercices précédents, les déterminants usuels de la masse salariale n’ont pas été des facteurs d’évolution significatifs en 2015 : l’impact du flux de personnel n’est pas déterminant et le GVT positif a généré une variation de 0,27 M€ de masse salariale, pour un taux fixé à 0,52 %.
 
@@ -1291,7 +1253,6 @@ De par la mission spécifique du SMA, les coûts d’entrées et de sorties du p
 Les mesures générales appliquées en 2015 ont porté sur la GIPA et les bas salaires. L'indemnité dite de garantie individuelle de pouvoir d'achat (GIPA), prévue par le décret n°2008-539 du 6 juin 2008, a été versée à 220 agents du ministère, pour un coût total de 135 136 €. S’agissant des mesures générales bas salaires, leur montant s’est élevé à 63 026 € et a concerné 231 agents.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 43 -->
 
 <!-- tableau id=p043-t135 pages=43 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1344,7 +1305,6 @@ Ces prestations, catégorisées dans la rubrique « Autres », sont versées pou
 Le niveau des prestations sociales dépend directement de la composition familiale du personnel militaire affecté dans le cadre du plan annuel de mutation (PAM). Une même personne peut en effet bénéficier de plusieurs prestations familiales (allocations familiales, compléments familiaux, allocation de rentrée scolaire…).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ACTION SOCIALE – HORS TITRE 2
 
@@ -1366,7 +1326,6 @@ Aucun crédit destiné à l'action sociale n'est prévu sur ce programme. L'acti
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 45 -->
 
 <!-- tableau id=p045-t161 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1402,7 +1361,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1419,7 +1377,6 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 La diminution significative des restes à payer (50,5 M€ fin 2015 contre 63,2 M€ au 31 décembre 2014, soit -20 %) tient pour partie au travail d’apurement effectué sur certaines opérations relevant des dispositifs d’aide au fret et de rénovation hôtelière, ainsi que sur les opérations les plus anciennes du SMA. Ce travail de clôture et retrait d’engagement, sur les opérations qui ne donneront plus lieu à versement de CP, sera poursuivi en 2016.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1460,7 +1417,6 @@ Le règlement du solde de l’évaluation initiée en 2013 aux fins de mieux app
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 
@@ -1493,7 +1449,6 @@ Cette réforme a connu son plein effet en 2015, permettant la rationalisation de
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 49 -->
 
 <!-- tableau id=p049-t148 pages=49 -->
 - **Titre** : Au titre de 2015, les entreprises et effectifs salariés ciblés par les exonérations spécifiques outre-mer se répartissent comme suit :
@@ -1535,7 +1490,6 @@ Issue de la loi 2009-594 du 27 mai 2009 (article 24 de la LODEOM), cette aide bu
 L’arc antillais (Guadeloupe, Guyane et Martinique) représente à lui seul près de 87 % des entreprises bénéficiaires de ce dispositif et 86 % des montants alloués au titre de l’aide au fret ont été engagés dans ces trois DOM. À l’instar des exercices budgétaires antérieurs, les entreprises de l’industrie manufacturière restent nettement prédominantes (tout comme en 2014, 85 % des entreprises bénéficiaires sont issues de ce secteur).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Majoritairement déployé en Guadeloupe et en Guyane (88 entreprises à elles seules), ce secteur a pesé 4,2 M€ d’AE, soit près de 92 % des engagements totaux initiés en 2015. Il est réparti entre treize sous-secteurs et dominé par la fabrication de produits métalliques, la fabrication de boissons et les industries alimentaires.
 
@@ -1579,7 +1533,6 @@ La prise en charge des surcoûts liés au fret sur les cinq premières années d
 ### Saint-Martin 0,86%
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 51 -->
 
 ### C – Autres mesures de soutien aux entreprises AE = 1 562 000 € CP = 4 869 437 €
 
@@ -1610,7 +1563,6 @@ Un premier bilan des cinq années d’application de ce dispositif dans les DOM 
 À compter de 2016, seuls des CP seront mobilisés, jusqu’à extinction du dispositif.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Économie sociale et solidaire CP = 2 500 000 €
 
@@ -1635,7 +1587,6 @@ Dans le cadre du développement endogène des territoires, l’État soutient le
 Dans la poursuite des actions engagées en faveur des entreprises ultra-marines dans le cadre du développement à l’export, un partenariat renouvelé avec Business France permet à celles-ci de bénéficier d’un appui professionnel et financier dans leurs démarches de prospection à l’export, particulièrement dans les filières de l’agro-alimentaire, des énergies renouvelables, de l’environnement, de la recherche et des technologies de l’information et de la communication (TIC). À ce titre, il a été procédé au versement du solde en CP de la convention 2012-2014 de partenariat signée le 3 décembre 2012 à hauteur de 438 950 €.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 53 -->
 
 Les nouvelles mesures d’accompagnement prises dans le cadre de la convention du 12 décembre 2014 avec l’Agence française de développement (AFD) et la Banque publique d’investissement (BPI) ont permis d’intégrer de nouveaux territoires (Saint-Martin et Mayotte).
 
@@ -1672,7 +1623,6 @@ Afin de favoriser l’initiative économique outre-mer, l’État a confié à l
 L’objectif poursuivi est de favoriser la création de petites entreprises, qui correspondent au tissu polynésien (80 % des entreprises polynésiennes ont entre un et deux salariés). Des besoins importants ont été identifiés dans les îles éloignées, au regard notamment de la jeunesse de la population, d’un déficit d’infrastructures scolaires du second degré et du fort taux de chômage. Dans ces archipels, l’installation d’un réseau de relais locaux a été initiée en 2011 et 2012.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Une nouvelle convention avait été conclue avec l’ADIE le 25 septembre 2014, afin de répondre à la nécessité d’une présence pérenne de l’association dans les îles éloignées, par la poursuite de la couverture géographique des Tuamotu (ouverture d’une agence à Rangiroa) et Australes (recrutement d’un conseiller) et en mettant en place des permanences mensuelles sur Makeno, Rikitea, Rimatara et Raivavae. Ces actions ont permis en 2015 le financement de 270 porteurs de projet et l'accompagnement de 277 entreprises.
 
@@ -1708,7 +1658,6 @@ Après retraitement des données CHORUS, prenant en compte les annulations sur A
 L’analyse ci-après décline par BOP (SMA, hors SMA) les dépenses de l’action n° 02 :
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 55 -->
 
 ### DÉPENSES DE FONCTIONNEMENT DU SMA (SERVICE MILITAIRE ADAPTÉ)
 
@@ -1741,7 +1690,6 @@ Elles représentent 31,2 M€ en AE et 35,3 M€ en CP, soit environ 70 % des d�
 - l’ameublement : 1,3 M€ en AE et 1,9 M€ en CP. Il s’agit des dépenses de première dotation (suite à la construction de bâtiments) et de renouvellement de l’ameublement. En 2015, la construction de bâtiments destinés à l’accueil des stagiaires a nécessité l’acquisition de 577 collections pour l’ameublement des chambres et des salles de formation.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Les dépenses de fonctionnement courant et de soutien général
 
@@ -1776,7 +1724,6 @@ En fin de gestion 2015 et en vue de son passage en établissement public à cara
 Le ministère des outre-mer a entrepris en 2015 une évaluation portant sur les politiques de formation et d’insertion professionnelle mises en œuvre depuis une dizaine d’années, en Guyane, à la Guadeloupe, à la Martinique et à La Réunion.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 57 -->
 
 Cette étude, qui concerne, d’une part, les jeunes de 16 à 25 ans et, d’autre part, la population active dans son ensemble - et tout particulièrement les jeunes de 26 à 35 ans - vise à :
 
@@ -1825,7 +1772,6 @@ Pour ces trois opérations, seules les études préalables ont été engagées e
 Pour 2015, les dépenses d'investissement ont généré des restes à payer d'un montant de 17 287 245 €.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Les dépenses d’infrastructure
 
@@ -1867,7 +1813,6 @@ Périmètre LADOM (AE = 30 584 688 €    CP = 24 519 000 €)
 L’Agence de l’outre-mer pour la mobilité (LADOM) gère depuis 2011 le passeport mobilité formation professionnelle dans les DOM et a repris en 2015 la gestion du marché public de formation professionnelle de la délégation générale à l’emploi et à la formation professionnelle (DGEFP). Couvrant les DOM, la Nouvelle-Calédonie, Wallis-et-Futuna et Saint-Pierre-et-Miquelon, ce marché a été transféré en base des programmes 102 « Accès et retour à l’emploi » et 103 « Accompagnement des mutations économiques et développement de l'emploi » sur les crédits du programme 138 « Emploi outre-mer » en LFI 2015.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 59 -->
 
 L’année 2015 a constitué la troisième et dernière année du marché public de formation professionnelle en mobilité, mis en place au deuxième semestre 2012. Les opérateurs AFPA et GRETA étaient attributaires de ce marché. Ce marché a été renouvelé en fin d’exercice 2015 pour une période d’un an renouvelable trois fois, jusqu’au 31 décembre 2019. Il fond désormais les marchés PMFP et DGEFP-AFPA.
 
@@ -1915,7 +1860,6 @@ En 2016, les deux marchés feront place à un marché unique de formation profes
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 A Wallis-et-Futuna (AE = CP : 150 779 €)
 
@@ -1944,7 +1888,6 @@ Les secteurs d’activités éligibles aux CDL sont multiples : entretien en bâ
 -En Nouvelle-Calédonie : ce dispositif est principalement mobilisé pour les adultes en raison de l’existence du dispositif jeunes stagiaires pour le développement (JSD). Les organismes publics constituent les principaux attributaires : sont donc présents les communes, les services publics de l’État ou à compétences partagées avec la Nouvelle-Calédonie et les établissements scolaires. À l’instar des exercices précédents, les travaux d’entretien et de remise en état ont représenté le principal secteur d’activité, suivi des secteurs administratifs et des activités scolaires et périscolaires. L’enveloppe budgétaire allouée a permis de rémunérer 58 stagiaires sur 130 mois, soit une durée moyenne de chantier de 2,24 mois.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 61 -->
 
 -En Polynésie française : le nombre de mesures CDL mises en place en 2015 est resté constant avec 373 mesures, répartis à raison de 52 % en contrats jeunes et 48 % de bénéficiaires adultes. En complément de l’action de l’État, le Pays finance au sein des associations, via le service de l’emploi de l’insertion et de la formation professionnelle (Sefi), des actions complémentaires de formation et d’accompagnement au bénéfice des jeunes en CDL. Sa participation représente au minimum 20 % du coût total du dispositif. Un effort particulier est réalisé en faveur des archipels éloignés. Les stages suivis par les jeunes en 2015 ont portés notamment sur la sensibilisation aux métiers du bâtiment (métiers du second œuvre : maçonnerie, plomberie, carrelage, etc.), la transformation de produits locaux, la sensibilisation à l’environnement et l’entretien des espaces, des mises en situation de travail dans les écoles…
 
@@ -1974,7 +1917,6 @@ Les stagiaires se voient confier des activités variées, principalement des act
 127 stagiaires ont bénéficié de ce programme en 2015 pour un total de 375 mois JSD, soit une durée moyenne de stage de 2,95 mois.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Les mesures spécifiques en Nouvelle-Calédonie AE = CP : 6 538 000 €
 
@@ -1995,7 +1937,6 @@ Onze stagiaires ont suivi cette formation en 2015, dont quatre nouveaux entrants
 95 % d’entre eux ont trouvé un emploi dès leur retour, dont 43 % dans le secteur privé.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 63 -->
 
 ### B - ACCOMPAGNEMENT DES MESURES D’AIDE À L’EMPLOI
 
@@ -2034,7 +1975,6 @@ Deux enveloppes de réserves parlementaires ont fait l’objet d’engagements e
 - 9 000 € au bénéfice de jeunes majeurs réunionnais en difficulté d’insertion. Par ailleurs, ce montant intègre une dépense à hauteur de 1 283 € en AE et CP, relevant du BOP SMA et prise en charge sur les crédits inscrits à l’action n°02 hors SMA.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p064-t175 pages=64 -->
 - **Titre** : ACTION N° 03 Pilotage des politiques des outre-mer
@@ -2074,7 +2014,6 @@ Les subventions accordées par la DIECFOM ont permis d’accompagner des actions
 Cette enveloppe de 41 500 € a ainsi permis de soutenir divers projets et manifestations (quinze subventions ont été accordées à des associations) à caractère économique, culturel, sanitaire, en faveur de la jeunesse.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Emploi outre-mer Programme n° 138 65 -->
 
 ## OPÉRATEURS
 
@@ -2112,7 +2051,6 @@ LADOM dispose, par ailleurs, d’autres crédits d’intervention imputés sur l
 3Aide à la continuité territoriale (ACT), Passeport mobilité formation professionnelle (PMFP), Passeport mobilité études (PME)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p066-t138 pages=66 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2138,7 +2076,6 @@ En LFI 2015, conformément à l’objectif de redressement des comptes publics e
 Les 11 ETPT hors plafond sont constitués de contrats aidés relevant du dispositif Emplois d’avenir. LADOM a, par ailleurs, employé 11 volontaires du service civique (VSC) en 2015. Les VSC ne consommant pas d’emplois dans la structure, ils n’apparaissent pas dans le hors plafond réalisé.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Emploi outre-mer Programme n° 138 67 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2163,7 +2100,6 @@ S’agissant du nombre d’actions mises en œuvre par LADOM, les données se ra
 - pour les dispositifs de continuité territoriale (relevant du programme 123), 18 415 personnes ont bénéficié d’une aide à la continuité territoriale « tout public » contre 93 294 personnes en 2014. S’agissant du passeport mobilité études, 19 701 billets ont été délivrés, pour 11 048 bénéficiaires. Enfin, s’agissant du passeport mobilité Formation Professionnelle, 8 816 billets ont été délivrés, correspondant à 4 886 bénéficiaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p068-t157 pages=68 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2218,7 +2154,6 @@ Les écarts entre les montants inscrits en LFI 2015 et la réalisation 2015 prov
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Emploi outre-mer Programme n° 138 69 -->
 
 Les subventions de l’État présentées dans le compte financier de LADOM, d’un montant de 58,940 M€, sont différentes des montants récapitulés dans le tableau de financement de l’État (cf. tableau supra), lesquels s’élèvent à 65,604 M€. En effet, le compte de résultat établi par LADOM selon les règles de la comptabilité privée ne retrace que les charges et produits rattachés à l’exercice 2015 et non uniquement les montants versés par ses bailleurs au cours de l’exercice. Par conséquent, il existe un écart provisoire de 6,964 M€ entre les montants versés par le ministère des outre-mer et leur imputation au titre de l’année 2015. Cet écart provient de la non-consommation de plusieurs lignes budgétaires dont celle relative à la subvention exceptionnelle d’équilibre (9M€) versée début décembre et consommée pour partie fin 2015 et début 2016 par l’opérateur afin de désintéresser une partie de ses créanciers, principalement les agences de voyages et compagnies aériennes.
 
@@ -2265,7 +2200,6 @@ Les subventions de l’État présentées dans le compte financier de LADOM, d�
 Les données relatives au compte financier 2015 restent provisoires et susceptibles d’évoluer d’ici leur approbation par le nouveau Conseil d’administration de l’établissement. Les prévisions de dépenses de fonctionnement issues des BI 2015 et 2016 ainsi que la consommation de ces mêmes dépenses, issue des comptes financiers 2015, sont artificiellement surévaluées dans la mesure où elles intègrent, outre les charges pures de fonctionnement (frais généraux, amortissements et provisions), les charges financières et exceptionnelles.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Emploi outre-mer Programme n° 138 OPÉRATEURS PLR 2015 -->
 
 L’évolution des crédits d’intervention entre le budget initial 2015 et le compte financier 2015 provient essentiellement du retrait de la Région Réunion, intervenu début 2015, des dispositifs de formation professionnelle en mobilité et de continuité territoriale gérés par LADOM suite à la mise en place, par la collectivité, de dispositifs locaux similaires. Cette évolution s’explique, dans une moindre mesure, par l’impact de la réforme de l’aide à la continuité territoriale plus important qu’escompté.
 
@@ -2319,7 +2253,6 @@ Avertissement
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015 ainsi que, pour les ETP/ETPT hors plafond, au document prévisionnel de gestion (DPG) 2015 de LADOM.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Emploi outre-mer Programme n° 138 71 -->
 
 Les personnels employés par LADOM sont rémunérés par l’agence. Aucun personnel de l’agence n’est mis à disposition par le ministère des outre-mer. Seul le Conseil régional de La Guadeloupe et le Conseil départemental de Mayotte mettent à disposition de LADOM des ETPT au titre de la gestion des dispositifs de formation professionnelle (5 ETPT dont 4 en Guadeloupe et 1 à Mayotte) et de continuité territoriale (4 ETPT à Mayotte). La Réunion ayant mis en place son propre dispositif de continuité territoriale en 2015, elle ne met plus d’effectif à disposition de LADOM en 2015. L’agence ne met pas de personnel à disposition de tiers.
 
@@ -2330,7 +2263,6 @@ En LFI 2015, conformément à l’objectif de redressement des comptes publics, 
 Le sous-plafond est en deçà du plafond ouvert en loi de finances en raison de la restructuration initiée au second semestre 2014 et de départs de cadres fin 2014 non immédiatement renouvelés au début de l’exercice 2015. À titre d’exemple, le contrôleur de gestion est arrivé en février et le responsable des ressources humaines en juin. L’agence n’a pas eu de directeur financier en 2015, le poste a été pourvu début janvier 2016 dans le cadre de la mise en place du nouvel établissement public administratif.
 
 <!-- p. 73 -->
-<!-- entete-page: PROGRAMME 123 -->
 
 # Conditions de vie outre-mer
 
@@ -2348,7 +2280,6 @@ Le sous-plafond est en deçà du plafond ouvert en loi de finances en raison de 
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2369,7 +2300,6 @@ En 2015, le fonds de continuité territoriale a été mis en œuvre notamment pa
 En 2015, près de 18 500 jeunes ressortissants d’outre-mer ont bénéficié du passeport-mobilité pour poursuivre en métropole leurs études ou une formation professionnelle. Dans le même temps, le dispositif de l’aide à la continuité territoriale a été réformé en 2015 afin d’assurer sa soutenabilité budgétaire tout en garantissant sa portée sociale, ramenant ainsi à 20 620 personnes le nombre de bénéficiaires.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Conditions de vie outre-mer Programme n° 123 75 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2384,7 +2314,6 @@ En 2015, près de 18 500 jeunes ressortissants d’outre-mer ont bénéficié du
 ### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2414,7 +2343,6 @@ Sous-indicateur 1.1.2 : l’indicateur est calculé pour les départements d’o
 NB : concernant le premier-sous indicateur, les données issues du système d’information géré par le ministère du logement doivent être appréhendées avec réserve. Le logiciel du numéro unique n’a commencé à être opérationnel que dans le courant de l’année 2011 et il n’est utilisé que de manière partielle par les bailleurs sociaux.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conditions de vie outre-mer Programme n° 123 77 -->
 
 ### INDICATEUR 1.2 Durée moyenne de réalisation des opérations locatives
 
@@ -2447,7 +2375,6 @@ Excédant l’objectif initialement retenu dans le projet annuel de performance 
 Le second sous-indicateur n°1.1.2 « Taux de mobilité dans le parc social » vise à mesurer les situations de tension et de captation des occupants dans le parc social, comparé aux caractéristiques de qualité et de coût du parc privé sachant que les premières mises en location ne sont pas comptabilisées. En 2015, le taux de mobilité global dans le parc social en outre-mer connaît une progression par rapport à l’année 2014, passant de 8,5 % à 8,7 %. Cette évolution s’inscrit dans la tendance positive amorcée depuis 2012, par rapport à l’année 2011 qui avait connu un taux de mobilité dans le parc social de 6,4 %. Ce taux de mobilité dans le parc social demeure cependant encore légèrement inférieur, en outre-mer, à la moyenne métropolitaine (8,7 % dans les DOM en 2015 contre 9,6 % pour la France métropolitaine en 2015) mettant ainsi en exergue la persistance de tensions dans le secteur du parc social, plus ou moins marquées selon les territoires.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Tous les départements d’outre-mer ne sont pas dans une situation comparable. Ainsi, alors que la Martinique et la Guyane enregistrent un taux de mobilité respectivement de 5,7 % et 10,6 %, en légère baisse par rapport à 2014, les taux de mobilité constatés en Guadeloupe et à la Réunion progressent respectivement de 0,8 et 0,5 point pour s’établir à 9,4 %. La mobilité dans le parc social d’outre-mer est donc comparable à celle de métropole (9,6 %) pour la Guadeloupe et la Réunion, supérieure pour la Guyane et sensiblement inférieure pour la Martinique.
 
@@ -2478,7 +2405,6 @@ Modalités de calcul et source des données :
 - Action 02 – Contrats de projet État-Région / contrats de projets et contrats de développement (CPER / CDEV) Source des données pour les CPER : extractions PRESAGE fournies par l’Agence de services et de paiement (ASP) Source des données pour les CDEV : remontées des préfectures, des hauts-commissariats et des administrations supérieures Numérateur : AE programmées sur les opérations subventionnées par le programme 123, tous partenaires confondus Dénominateur: AE programmées sur le programme 123 Les données retenues sont les montants programmés lors des comités de programmation de l’année.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conditions de vie outre-mer Programme n° 123 79 -->
 
 - Action 06 – Dotation globale de développement économique (DGDE) – 3 ème instrument Source des données : Haut-commissariat pour la Polynésie Française Numérateur : montant total des opérations subventionnées par le 3ème instrument Dénominateur : montant de l’intervention État sur le 3ème instrument
 
@@ -2503,7 +2429,6 @@ Avec 29,3 M€ d’engagements sur un montant total d’opérations de 87,8 M€
 L’aide à la reconversion de l’économie polynésienne a permis de lever 1,2 € d’investissement pour 1 € investi par le ministère des outre-mer, à l’instar de l’année 2014.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2538,7 +2463,6 @@ L’aide à la reconversion de l’économie polynésienne a permis de lever 1,2
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 81 -->
 
 <!-- tableau id=p081-t256 pages=81 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -2569,7 +2493,6 @@ L’aide à la reconversion de l’économie polynésienne a permis de lever 1,2
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2624,7 +2547,6 @@ L’aide à la reconversion de l’économie polynésienne a permis de lever 1,2
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 83 -->
 
 <!-- tableau id=p083-t237 pages=83 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2659,7 +2581,6 @@ L’aide à la reconversion de l’économie polynésienne a permis de lever 1,2
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2702,7 +2623,6 @@ L’aide à la reconversion de l’économie polynésienne a permis de lever 1,2
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 85 -->
 
 <!-- tableau id=p085-t138 pages=85 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -2734,7 +2654,6 @@ L’aide à la reconversion de l’économie polynésienne a permis de lever 1,2
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES4
 
@@ -2767,15 +2686,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p088-t302 pages=88 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2794,7 +2710,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2841,7 +2756,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Le PLF 2015 du programme 123 était de 702 019 782 € en AE et 684 611 283 € en CP. Après amendement, la LFI s’élevait à 700 955 731 en AE et 683 447 232 € en CP.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les amendements ayant impacté le PLF sont les suivants :
 
@@ -2856,7 +2770,6 @@ Les amendements ayant impacté le PLF sont les suivants :
 Le périmètre de la mission « outre-mer » est aujourd’hui stabilisé ; la maquette budgétaire n’a connu aucune évolution. Le programme 123 recouvre plusieurs dispositifs d’intervention spécifiques à l’outre-mer (aides au logement, continuité territoriale, coopération régionale, dispositifs sanitaires, culturels et sociaux), ainsi que les crédits destinés à l’accompagnement des collectivités territoriales dans leur effort en termes d’investissement (aménagement du territoire et politiques contractuelles, dotations d’investissement aux collectivités, fonds exceptionnel d’investissement et appui à l’accès au financement bancaire au travers des prêts octroyés aux collectivités locales).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 91 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2899,7 +2812,6 @@ Les fonds de concours bénéficiant au programme 123 émanent pour l’essentiel
 - fonds de concours au profit de la filière pêche de Mayotte :145 000 € ont fait l’objet d’un rattachement en 2015, liés à l’acquittement de licences de pêche des TAAF et des armateurs seychellois.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p092-t138 pages=92 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2942,7 +2854,6 @@ En 2015, cette situation a été accentuée par les conséquences du changement 
 Le montant des retraits effectués en 2015 sur les AE engagées lors des années antérieures est de 50,5 M€ (pour mémoire, l’ampleur des retraitements liés aux retraits d’AE était de 20 M€ en 2012, 39 M€ en 2013 et 46 M€ en 2014). Ainsi, après retraitement des données et neutralisation des recyclages autorisés, la consommation d’AE du programme 123 « Conditions de vie Outre-mer » au titre de l’année 2015 se monte à 649,4 M€ au lieu des 579,7 M€ affichés par le progiciel CHORUS.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 93 -->
 
 <!-- tableau id=p093-t132 pages=93 -->
 - **Titre** : Le résultat du retraitement des données, tant en imputation qu’en montant, est recensé dans le tableau ci-après :
@@ -3002,7 +2913,6 @@ Le montant des retraits effectués en 2015 sur les AE engagées lors des années
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -3051,7 +2961,6 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 95 -->
 
 <!-- tableau id=p095-t161 pages=95 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3087,7 +2996,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3098,7 +3006,6 @@ Le solde des engagements non couverts au 31 décembre 2015 recouvre encore des o
 Les restes à payer (RAP) progressent principalement sur l’action n° 06 « collectivités territoriales », avec les dotations scolaires de Guyane et de Mayotte et le troisième instrument financier de l’aide à la reconversion de l’économie polynésienne ; il en va de même sur le fonds exceptionnel d’investissement, en lien avec la mise en place du plan de rattrapage en matière d’équipements structurants outre-mer porté par l’action n° 08, ainsi que sur l’action n° 09, relative aux bonifications d’intérêts accordées par l’AFD.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 97 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3136,7 +3043,6 @@ Plusieurs mesures visent, d’une part, à accroître l’offre de logements soc
 Afin de pallier la rareté du foncier dans les départements d’outre-mer, qui est un frein à l’accroissement de la production de logements sociaux, il est prévu un meilleur financement de la surcharge foncière par les fonds régionaux d’aménagement foncier et urbain (FRAFU), ainsi que la cession par l’État de ses terrains inemployés.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Accompagnement des politiques urbaines d’aménagement et de rénovation
 
@@ -3183,7 +3089,6 @@ L’écart constaté, sur les autorisations d’engagement et sur les crédits d
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 99 -->
 
 ### TRANSFERTS AUX MÉNAGES : AE = 49,5 M€ ; CP = 51,4 M€
 
@@ -3216,7 +3121,6 @@ Par ailleurs, la mise en œuvre des opérations s’est heurtée à un certain a
 L’année 2015 a connu également une diminution du nombre de logements mis en chantier (-2,7 %) et livrés (-23 %) qui s’explique, outre les raisons sus-évoquées, par des retards dus à des appels d’offres infructueux et les aléas météorologiques.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Parallèlement, la contribution moyenne de la LBU au financement du coût moyen de construction passe de 20 270 € en 2014 à 24 853 €, soit une augmentation de 22,6 %.
 
@@ -3251,7 +3155,6 @@ En 2015, 0,63 M€ de CP ont été consommés au titre d’opérations engagées
 En 2015, 2 362 logements, contre 2 894 en 2014, ont été subventionnés dans le cadre de la politique de rénovation du parc locatif social, pour un coût global de 17,5 M€ en AE et de 11,6 M€ en CP. Le coût moyen par logement de la rénovation passe de 4 094 € en 2014 à 7 426 € en 2015 (soit +81%), cette augmentation s’expliquant par la vétusté et le coût de la mise aux normes du parc de logements.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 101 -->
 
 Le nombre de logements ayant bénéficié d’une subvention à ce titre se répartit comme suit :
 
@@ -3306,7 +3209,6 @@ Les engagements au titre de l’aménagement urbain imputés sur l’action n° 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p102-t162 pages=102 -->
 - **Titre** : ACTION N° 02 Aménagement du territoire
@@ -3340,7 +3242,6 @@ L’écart constaté entre les montants programmés en LFI et l’exécution de 
 - et de mouvements de fongibilité réalisés entre actions du programme afin de faire face à des dépenses nouvelles ou prioritaires localement en raison de la clôture du programme opérationnel FEADER appelant les contreparties nationales.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 103 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3396,7 +3297,6 @@ Ce montant est en augmentation de 17,4 % par rapport à la génération de contr
 Conséquence de la signature en cours d’année des contrats, le montant total des engagements s’élève à 36,7 M€, soit un taux d’engagement de 12 %, et le montant des mandatements à 1,2 M€.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Ces montants se répartissent de la manière suivante :
 
@@ -3456,7 +3356,6 @@ Les engagements ont essentiellement porté sur l’aménagement de l’aéroport
 Le taux d’engagement du CPER 2015-2020 est de 8% en fin d’année.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 105 -->
 
 CPER Mayotte  : AE = 11,7 M€  CP = 0,2 M€
 
@@ -3503,7 +3402,6 @@ Le Conseil interministériel de l’Outre-Mer du 6 novembre 2009 a acté la mise
 En 2015, 2,3 M€ de CP ont été mandatés sur les engagements des années antérieures, portant ainsi le montant cumulé des paiements à 24,7M€, soit un taux de mandatement de 58 %.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p106-t114 pages=106 -->
 | Crédits débasés CPER 2007-2013/2014 (en M€) | Montants crédits transférés 2011-2013 décision du CIOM | 2015 crédits transférés CIOM › Engagements (*) | 2015 crédits transférés CIOM › Mandatements(*) | 2007-2013/2014 crédits transférés CIOM › Engagements | 2007-2013/2014 crédits transférés CIOM › Tx d’exécution | 2007-2013/2014 crédits transférés CIOM › Mandatements | 2007-2013/2014 crédits transférés CIOM › Tx de couverture des engagements |
@@ -3549,7 +3447,6 @@ Le dernier contrat État-Inter-collectivités a été signé le 13 juin 2013. L�
 De plus, 4,2 M€ sont inscrits sur le BOP 138 pour le financement des bourses de l’enseignement supérieur des Îles Loyauté, ce qui porte l’engagement du ministère des outre-mer au titre des contrats à 376,7 M€.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 107 -->
 
 <!-- tableau id=p107-t152 pages=107 -->
 - **Titre** : Conformément aux décisions du 8e comité des signataires, le montant de cette génération de contrat est légèrement supérieur à celui de la génération 2006-2010 :
@@ -3614,7 +3511,6 @@ L’exécution des contrats s’améliore progressivement avec un taux d’engag
 Constatant l’état d’avancement du contrat de développement 2012-2016, l’impossibilité de réaliser certaines opérations, la nécessité de poursuivre les actions de viabilisation par l’extension des réseaux routiers, d’électrification et d’adduction en eau potable, de renforcer le service des travaux publics, l’État et le Territoire des Îles Wallis et Futuna ont signé en 2015 un avenant au contrat pour prolonger la durée de sa mise en œuvre d’un an, soit de 2012 à 2017, et redéployer des actions du contrat à enveloppe constante.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En 2015, 4,5 M€ en AE et 5 M€ en CP ont été consommés sur l’action n° 02 au titre du contrat de développement 2012-2016, dont 0,3 M€ AE/CP au titre des aides à l’enfance.
 
@@ -3667,7 +3563,6 @@ Le taux d’exécution à la fin de la première année est de 10 %.
 3,6 M€ ont été mandatés en 2015 pour couvrir les opérations engagées sur l’ancien contrat 2011-2013 de Saint-Martin, notamment la construction de la nouvelle cité scolaire (2,4 M€) et le traitement des eaux usées et l’éclairage public (1,2 M€).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 109 -->
 
 16,6 M€ de CP ont été consommées sur l’ancien contrat 2008-2014 de la Polynésie Française dont 5,5 M€ pour le logement social, 3,2 M€ pour des travaux d’adduction d’eau potable et d’assainissement, 1,2 M€ pour les abris de survie et 1 M€ pour l’offre de soins de proximité.
 
@@ -3716,7 +3611,6 @@ AUTRES OPERATIONS NON CONTRACTUALISEES       (AE = 5,2 M€ / CP =  11,5 M€)
 Une enveloppe de 279 000 € en AE a été engagée en 2015 au profit de projets de recherche intégrant les problématiques spécifiques de l’outre-mer et présentant un appui concret dans le développement territorial.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p110-t139 pages=110 -->
 - **Titre** : Cette programmation s’est effectuée selon la répartition suivante :
@@ -3756,7 +3650,6 @@ Les études engagées sur les années antérieures ont fait l’objet de paiemen
 Enfin, la Polynésie française a engagé 307 230 € sur une étude sanitaire d’imprégnation de la population de HAO, atoll qui a accueilli une base arrière du Centre d’expérimentation du Pacifique (CEP), ainsi qu’un marché d’expertise relatif au traitement de dépollution de 150 000 mètres cubes de terres polluées sur cet atoll, suite à l’activité du CEP.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 111 -->
 
 ### Actions en faveur de l’environnement AE = 2,18 M€ CP = 1,01 M€
 
@@ -3804,7 +3697,6 @@ Subventions aux établissements de Nouvelle-Calédonie : La subvention à hauteu
 Fonds mahorais de développement économique social et culturel (FMDESC) : La crise sociale qu’a connue Mayotte au cours de l’année 2011 a conduit à la mise en place, en 2012, d’un plan de relance de l’économie mahoraise par redéploiement de crédits au sein du programme. C’est ainsi que le FMDESC a constitué le vecteur de mise en œuvre de ce plan qui, outre l’engagement de nouveaux projets au titre du FMDESC au sens strict, visait à accélérer les actions du contrat de développement et des projets prévus au titre du FEI. Ce fond étant parvenu à échéance, il n’est plus doté qu’en CP depuis 2015.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les opérations engagées sur années antérieures, notamment en 2012 dans le cadre du plan de relance de l’économie à Mayotte, ont fait l’objet en 2015 de paiements à hauteur de 7 567 349 €.
 
@@ -3844,7 +3736,6 @@ En outre, au titre de la convention Atout-France « Cluster 2014 » (ex-Club Out
 Enfin, la Polynésie française a procédé aux derniers paiements relatifs à une action visant à la promotion du tourisme nautique dans les Îles sous le Vent, par mandatements de 11 561,27 €.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 113 -->
 
 <!-- tableau id=p113-t162 pages=113 -->
 - **Titre** : ACTION N° 03 Continuité territoriale
@@ -3887,7 +3778,6 @@ L’écart constaté entre les montants programmés en LFI et l’exécution de 
 Après correction, les AE et CP de cette catégorie de dépenses s’élèvent à 0 €, aucune subvention pour charge de service public ou dépense de fonctionnement n’ayant été versée au titre de cette action.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p114-t150 pages=114 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3928,7 +3818,6 @@ La consommation finale des trois dispositifs du fonds a atteint 32,8 M€ en AE 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 115 -->
 
 <!-- tableau id=p115-t144 pages=115 -->
 - **Titre** : Ces crédits ont permis de faciliter les déplacements de 39 105 ressortissants des outre-mer, répartis comme suit :
@@ -3979,7 +3868,6 @@ La première année d’activité post-réforme de l’ACT a donc eu une inciden
 En outre, 3 069 127 € ont été engagés et payés au conseil régional de Guadeloupe au titre des arriérés de l’ancien dispositif de continuité territoriale.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 CATEGORIE 62 - TRANSFERTS AUX ENTREPRISES
 
@@ -4012,7 +3900,6 @@ CATEGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITES
 Le FEBECS, créé par la loi n° 2000-1207 du13 décembre 2000 (article 40) d’orientation pour l’outre-mer, est destiné à promouvoir les échanges éducatifs, culturels ou sportifs des habitants ultra-marins vers la métropole ou les pays situés dans leur environnement régional. Il permet de participer à la prise en charge financière de dépenses liées aux frais de transport dans le cadre d’échanges éducatifs, culturels ou sportifs.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 117 -->
 
 Un doublement des moyens dédiés à la mobilité des jeunes ultramarins dans le domaine associatif, culturel et sportif a été décidé, en 2013, dans le cadre de l’action 34 du comité interministériel pour la jeunesse intitulée « lutter contre les inégalités liées à la discontinuité territoriale pour les jeunes ultramarins », se traduisant par un abondement des crédits du ministère des outre-mer de 500 000 € en provenance des contributions ultramarines au fonds d’expérimentation pour la jeunesse (FEJ).
 
@@ -4065,7 +3952,6 @@ L’écart constaté entre les montants programmés en LFI et l’exécution de 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p118-t164 pages=118 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4099,7 +3985,6 @@ L’État, sollicité par le Pays pour un retour au financement de la solidarit�
 Dans ce cadre, une convention a été signée le 16 avril 2015 entre l’État et le Pays pour la période 2015-2017, par laquelle l’État s’est engagé à contribuer temporairement au financement du régime de solidarité territorial de Polynésie française (RST) à hauteur de 12 M€ par an.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 119 -->
 
 CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -4136,7 +4021,6 @@ Par ailleurs, le ministère des outre-mer a contribué au financement du projet 
 Cette catégorie regroupe les subventions versées aux différents organismes et associations intervenant dans le champ culturel.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 #### Fonds d’aide aux échanges artistiques et culturels pour l’outre-mer (FEAC)
 
@@ -4185,7 +4069,6 @@ Dans le secteur de la jeunesse, deux actions structurantes ont été financées 
 En 2015, la Papouasie Nouvelle-Guinée a accueilli les jeux du Pacifique : le ministère des outre-mer a soutenu les mouvements sportifs de Wallis-et-Futuna (40 000 €) et de Polynésie française (40 000 €) afin d’assurer leur participation à cette compétition. Ces subventions ont également permis de développer et de structurer la pratique sportive sur ces territoires à moyen terme.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 121 -->
 
 Dans le domaine éducatif et sportif, le ministère a soutenu à hauteur de 30 000 € les centres d’entraînement aux méthodes d’éducation active.
 
@@ -4235,7 +4118,6 @@ L’écart constaté sur les autorisations d’engagement entre les montants pro
 - d’un abondement en fin de gestion en CP au profit du 3ᵉ instrument financier de la Polynésie Française.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4278,7 +4160,6 @@ Dans le détail, les dotations ont permis de financer les équipements et servic
 - Service hydrographique et océanographique de la marine : 40 456 € pour l’entretien du réseau de marégraphes du Pacifique sud.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 123 -->
 
 Il est rappelé que le transfert de la compétence « sécurité civile » à la Nouvelle-Calédonie, est effectif depuis 2014, en vertu de la loi de pays n°2012-1 du 20 janvier 2012.
 
@@ -4332,7 +4213,6 @@ Les CP consommés en 2015 concernent à la fois des projets initiés en 2015 mai
 Après retraitements des erreurs d’imputation et des retraits d’AE opérés sur les années antérieures, la consommation au titre des dépenses d’intervention s’élève à 186,5 M€ en AE et 166,4 M€ en CP.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Fonds de secours AE = 7,8 M€ ; CP = 3,3 M€
 
@@ -4379,7 +4259,6 @@ Depuis 2014, cette dotation a permis de programmer la construction de 424 salles
 Cette subvention permet d’accompagner les communes dans leurs investissements en matière d’équipement, d’extension ou de réhabilitation de bâtiments du premier degré. S’agissant des AE,8 380 000 € ont été consommés : l’engagement de la dernière tranche des 2 collèges d’Apatou et de Kourou a été réalisé pour un total de 7 500 000 €. Une opération de construction du groupe scolaire Soula 2 a également été financée pour un montant de 880 000 €.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 125 -->
 
 S’agissant des CP, un montant de 6 642 101 € a été versé  pour les opérations suivantes :
 
@@ -4436,7 +4315,6 @@ L’exécution des crédits au titre ces trois dispositifs s’est élevée aux 
 - S’agissant du troisième instrument financier relatif au concours contractualisé de l’État au profit des investissements de la Polynésie française, l’exécution des crédits alloués s’est établie à 51,3 M€ en AE et 45,5 M€ en CP. Il a permis l’engagement de 92 projets en 2015 dont 11 de plus de 2 M€.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Synthèse des opérations engagées et démarrées sur le troisième instrument financier depuis 2011 :
 
@@ -4455,7 +4333,6 @@ Concernant les CP, les 45,50 M € consommés sont répartis comme suit :
 - 1 565 370 € au titre de la programmation 2015 représentant 32 mandatements.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 127 -->
 
 <!-- tableau id=p127-t162 pages=127 -->
 - **Titre** : ACTION N° 07 Insertion économique et coopération régionales
@@ -4499,7 +4376,6 @@ L’écart constaté entre les montants programmés en LFI et l’exécution de 
 Ces crédits ont permis le financement de comités de gestion et l’organisation ou la participation à des réunions internationales.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p128-t150 pages=128 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4545,7 +4421,6 @@ Dans le cadre de ces trois thématiques, peuvent être cités les projets suivan
 - dans le domaine relatif à la protection de l’environnement et au changement climatique, ont été financées une étude relative à l’impact du changement climatique dans l’Océan Indien (8 000 euros) ainsi qu’une étude préalable pour la mise en œuvre d’une filière de tri et de valorisation des déchets dans la ville de Victoria, aux Seychelles (5 437 euros).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 129 -->
 
 ### Mayotte
 
@@ -4586,7 +4461,6 @@ Parmi les projets cofinancés par le Fonds de coopération régionale, peuvent �
 - dans le domaine de la protection de l’environnement et de la gestion des risques, le financement du projet « 72h d’autonomie » en cas de risques naturels pour mieux préparer les populations de la Désirade, de la Dominique et de Sainte-Lucie à faire face à une situation de catastrophe naturelle (67 000 euros), une étude de faisabilité pour la réhabilitation de sept fermes agricoles dans le département de Grande Anse et identifier les activités créatrices d'emploi pour la population haïtienne (6 573 euros) ainsi que l’identification et la production de matériaux innovants issus de la biomasse pour la dépollution des eaux usées en Haïti (27 668 euros) ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - dans le domaine de la santé, le financement de la première phase d’un projet visant à dynamiser les actions de coopération régionale dans le domaine de la santé et à permettre aux pays caribéens voisins de profiter du savoir-faire et de l’équipement en matière de santé des départements français des Antilles. Cette première phase consiste à réaliser une étude de faisabilité pour identifier les secteurs qui pourraient être concernés par la mise en place de partenariats, les contenus et les modes opératoires du projet global de coopération (15 000 euros) ;
 
@@ -4625,7 +4499,6 @@ En 2015, la consommation de la Polynésie française au titre du Fonds de coopé
 Le FCR a financé des frais de participation au comité directeur du fonds Pacifique, des frais de déplacement ainsi que des actions de communication.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 131 -->
 
 ### Wallis-et-Futuna
 
@@ -4672,7 +4545,6 @@ CATEGORIE 63 – TRANSFERTS AUX COLLECTIVITES TERRITORIALES
 Le fonds exceptionnel d’investissement a été crée en 2009 par la LODEOM. Son objectif est d’accélérer la réalisation de projets non déjà programmés ou ne pouvant prospérer faute de financements « de droit commun ». La pertinence de ce dispositif a été réaffirmée par le Président de la République dès 2012 et permet désormais d’assurer le financement du plan de rattrapage en matière d’équipements structurants outre-mer dont la mise en œuvre a démarré en 2013. Sur la base d’un diagnostic territorial préalable partagé avec les élus, en privilégiant le caractère structurant des opérations envisagées un appel à projets a été lancé sur la base de critères d’éligibilité favorisant la concentration de la dépense publique sur les investissements à fort impact territorial et tenant compte des critères de population, d’indice de développement humain et de PIB par habitant afin d’assurer une mise en œuvre territorialement équilibrée.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Son intervention est également requise dans le cadre du cofinancement des différents contrats de redynamisation des sites de défense (CRSD Martinique, Polynésie) ou plans locaux de redynamisation (PLR Guadeloupe, Réunion) conclus ou en cours de négociation. Ces contrats ou plans locaux ont pour ambition de doter les territoires concernés de nouveaux atouts économiques et touristiques en compensation des la déprise territoriale des sites de défense.
 
@@ -4722,7 +4594,6 @@ En 2015, l’exécution des engagements, par territoire et par thématique, est 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 133 -->
 
 6,10% 1,70% 4,60% 4,40%
 
@@ -4773,7 +4644,6 @@ Guadeloupe Guyane Martinique Mayotte La Réunion Nouvelle-Calédonie Polynésie 
 1,0% 34,4%
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 À noter que deux opérations initialement retenues et programmées sur l’exercice 2015 ont bénéficié d’un report en 2016 à la demande des maîtres d’ouvrage. Il s’agit de :
 
@@ -4820,7 +4690,6 @@ Au 31 décembre 2015, les restes à payer s’élèvent à 1,8 M€ pour un mont
 Le FEI est intervenu également dans le cadre du CRSD (contrat de redynamisation des sites de défense) de la Martinique et du PLR (plan local de redynamisation) de la Guadeloupe.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 135 -->
 
 Le contrat de redynamisation de site de défense (CRSD) de la Martinique, signé en 2011, a été prolongé en 2014 pour une durée supplémentaire de deux ans. Ce contrat, doté par l’État de 6,4 M€ (ministère des outre-mer et ministère de la défense), s’élève à 28,5 M€. Il prévoit la création de plus de 570 emplois.
 
@@ -4863,7 +4732,6 @@ L’écart constaté entre les montants programmés en LFI et l’exécution de 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 
@@ -4907,7 +4775,6 @@ Avec 26 prêts bonifiés, La Réunion concentre les montants d’engagement et d
 Dans la continuité des tendances observées ces dernières années, les communes et les intercommunalités ont été en 2015 les premières bénéficiaires des octrois bonifiés de l’AFD, en nombre de projets et en volume de bonification. L’Agence a ainsi octroyé 70 concours (77 % des octrois totaux) à des communes et intercommunalités ultramarines pour près de 242 M€ de prêts bonifiés (39 % des montants globaux), mobilisant un peu moins de 12 M€ de bonification (56 % de l’enveloppe de bonification), principalement sur des petits projets (montant moyen de 2,2 M€).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 137 -->
 
 49 % des octrois (en nombre) ont été concentrés sur les petites communes de moins de 10 000 habitants et sur les communes présentant des difficultés d’emprunt (indicateur 8 du contrat d’objectifs et de moyens 2014-2016).
 

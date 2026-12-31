@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -121,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Direction de l'action du Gouvernement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -156,7 +154,6 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s’
 - Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Direction de l'action du Gouvernement Mission 9 -->
 
 Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité du Premier ministre, à l’organisation du travail interministériel ainsi qu’à la programmation de l’activité normative, à sa qualité et à sa cohérence. Il consacre ainsi un soin particulier, dès le stade de la rédaction des projets de lois, à la préparation et au suivi des mesures réglementaires d’application des textes adoptés par le Parlement.
 
@@ -185,7 +182,6 @@ Le Conseil supérieur de l’audiovisuel (CSA) a engagé la préfiguration de sa
 Un renforcement des moyens et effectifs de la Commission nationale de l’informatique et des libertés (CNIL) lui a permis de faire face à l’accroissement de son activité résultant de l’entrée en vigueur de la loi pour une république numérique (loi n° 2016-1321 du 7 octobre 2016) et du règlement général européen sur la protection des données personnelles (entré en vigueur le 25 mai 2018).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Les moyens du Défenseur des droits ont été relevés pour accompagner le développement du réseau de délégués territoriaux. L’année a été marquée par la création, en février, d’une plateforme anti-discriminations rattachée au Défenseur des droits, service téléphonique et en ligne de signalement et d’accompagnement des victimes de discriminations.
 
@@ -194,7 +190,6 @@ Les moyens du Défenseur des droits ont été relevés pour accompagner le déve
 L’année 2021 a été une année de préparation de la présidence française du Conseil de l’Union européenne, axée sur quatre grandes priorités : labelliser et programmer près de 400 événements pour les différents ministères et plus de 430 événements pour des organismes tiers, coordonner et appuyer les ministères dans la préparation de ces événements, mettre en place des outils d’organisation mutualisés à échelle interministérielle, concevoir et produire la communication relative à la PFUE.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Direction de l'action du Gouvernement Mission 11 -->
 
 <!-- tableau id=p011-t149 pages=11 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU PLAN FRANCE RELANCE
@@ -248,7 +243,6 @@ Ces crédits ont été exécutés à hauteur de 20,9 M€ en AE et 20,9 M€ en 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIF 2 : Améliorer la sécurité et la performance des systèmes d'information de l'État (P129)
 
@@ -264,7 +258,6 @@ Ces crédits ont été exécutés à hauteur de 20,9 M€ en AE et 20,9 M€ en 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Direction de l'action du Gouvernement Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -305,7 +298,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -359,7 +351,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Direction de l'action du Gouvernement Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -421,7 +412,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 129 : Coordination du travail gouvernemental
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -466,7 +456,6 @@ Enfin, du point de vue du contribuable, les efforts de rationalisation se sont p
 ##### INDICATEUR 1.2 : Taux de déficit de transposition des directives européennes
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Bilan stratégique Programme n° 129 19 -->
 
 ##### OBJECTIF 2 : Améliorer l'information du citoyen sur les actions du Gouvernement
 
@@ -513,7 +502,6 @@ Enfin, du point de vue du contribuable, les efforts de rationalisation se sont p
 ##### INDICATEUR 8.1 : Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -584,7 +572,6 @@ Décomposition par ministère
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 21 -->
 
 Sous-indicateurs « Délai d’application inférieur ou égal à 6 mois », « Délai d’application entre 6 mois et 12 mois » et « Délai d’application supérieur à 12 mois »
 
@@ -629,7 +616,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 Directives européennes transposées en 2021 selon le ministère concerné
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 <!-- tableau id=p022-t114 pages=22 -->
 | Ministères | Avant échéanc e | Retard compris entre 0 et 6 mois | Retard compris entre 6 et 12 mois | Retard supérieur à 12 mois | Total |
@@ -660,7 +646,6 @@ Le processus de publication des textes d’application des lois de la XVème lé
 Néanmoins, l’application des lois est restée un chantier prioritaire. Au vu des circonstances sanitaires, le processus de suivi des décrets d’application des lois de la XVème législature a été adapté au moyen de RIM dématérialisées. En outre, le ministre délégué auprès du Premier ministre, chargé des relations avec le Parlement et de la participation citoyenne, et la Secrétaire générale du Gouvernement ont réuni un comité interministériel de l’application des lois en septembre 2021. Sous leur co-présidence, les directeurs de cabinet des ministres ont été invités à faire un point de situation global sur les mesures d’application des lois en attente de décret, à échanger sur les difficultés éventuelles et à identifier les solutions permettant d’y remédier, afin de garantir la publication d’un maximum de décrets d’application avant le 31 décembre 2021 et de rattraper le retard pris au cours de l’année 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 23 -->
 
 Ainsi, le dispositif de suivi de l’application des lois a une nouvelle fois prouvé son efficacité en 2021 en permettant d’atteindre un taux d’application des lois de 92 %, soit 2 056 mesures d’application des lois de plus de six mois prises sur les 2 227 attendues.
 
@@ -706,7 +691,6 @@ Sources des données :
 Les données sont fournies trimestriellement par le département Analyse du SIG à partir d’une enquête réalisée par un institut de sondages en mars, juin, septembre et décembre de chaque année. Chaque enquête est réalisée en ligne auprès d’un échantillon national de 1000 individus représentatif de la population âgée de 18 ans et plus. La représentativité de l’échantillon est assurée selon la méthode des quotas (sexe, âge, profession du chef de ménage) après stratification par régions et catégories d’agglomération. La question est formulée de la façon suivante : « D’une manière générale, vous sentez-vous très bien, assez bien, assez mal ou très mal informé sur l’action du Gouvernement ? »
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 Modalités de calcul :
 
@@ -751,7 +735,6 @@ Modalités de calcul  :
 La valeur de l’indicateur correspond au nombre de personnes interrogées qui ont un bon niveau de connaissances des risques divisé par le nombre total de personnes interrogées, exprimé en pourcentage.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 25 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -796,7 +779,6 @@ La MILDECA entend ainsi poursuivre la mobilisation de l’ensemble de ses parten
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -817,7 +799,6 @@ Le réseau des chefs de projet est lui-même animé par la MILDECA. Une instruct
 Les résultats constatés dans le présent rapport de performance attestent de la pertinence et de l’efficacité des actions ainsi entreprises par la MILDECA et son réseau : le niveau de mobilisation des partenaires locaux dans la lutte contre les drogues se situe à 69 % soit plus de 18,2 millions d’euros. Plus de 43 % de ces cofinancements sont apportés par les ARS et 23 % par les collectivités locales. Le léger infléchissement du niveau de co-financement remonté dans les rapports d’activité 2020 des préfectures tient à la difficulté de susciter et d’animer de nouveaux partenariats pendant la période de crise sanitaire.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 27 -->
 
 #### OBJECTIF 4 – Eclairer la décision politique en offrant une expertise reconnue
 
@@ -867,7 +848,6 @@ Ce sous-indicateur rend compte, pour une année donnée, du nombre de référenc
 Le niveau très élevé du nombre de visites sur les sites en 2021 concerne France Stratégie et tous les organismes de son réseau, tout particulièrement le Conseil d'analyse économique (CAE). Cette performance exceptionnelle s’explique par un effort important des institutions et de leurs agents en temps de télétravail massif, qui a permis la production de travaux lourds, mais aussi par l’intérêt majeur suscité par ces travaux auprès du public. En particulier, la publication sur le site de France Stratégie du rapport « Les grands défis économiques » issu des travaux de la commission présidée par Olivier Blanchard et Jean Tirole, de rapports d’évaluation en lien avec la crise sanitaire (soutiens aux entreprises, France Relance) ainsi que d’évaluations de politiques publiques (réformes de la fiscalité du capital, crédit impôt recherche, plan Pauvreté, ordonnances Travail, Loi Pacte, etc.) a entrainé un trafic important. Des notes d’analyse sur la cartographie des compétences, sur l’approvisionnement électrique à l’horizon de 2030 ou sur les dépenses pré-engagées des ménages ont également attiré une audience élevée, tout comme les nombreuses webconférences organisées tout en long de l’année 2021 et retransmises sur le site de France Stratégie, en particulier dans le cadre du séminaire Soutenabilités.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 En 2022, la période de réserve électorale, s’accompagnant d’une suspension de publications durant plusieurs semaines, devrait entrainer également un recul des visites sur les sites.
 
@@ -901,7 +881,6 @@ Source des données :
 Les données sont fournies par l'Agence nationale de la sécurité des systèmes d'information (ANSSI).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 29 -->
 
 Les données de base sont les niveaux de maturité effectifs (réels) des départements ministériels et les niveaux adéquats à atteindre pour chaque département ministériel, communiqués par les fonctionnaires de sécurité des systèmes d’information.
 
@@ -966,7 +945,6 @@ Système automatisé de gestion et d’information GLPi utilisé par le pôle Hy
 Mode de calcul:
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 N1 représente le nombre de sites sensibles RIE (voir définition N2) ayant subi, durant l’année de référence, au moins un incident technique dont la durée (éventuellement cumulée) a dépassé 4 heures. N2 représente le nombre de sites sensibles de collecte RIE, c’est à dire pour lesquels le ministère bénéficiaire :
 
@@ -999,7 +977,6 @@ Le taux de sites sensibles ayant subi un incident dont la durée globale est sup
 Ce taux est conforme à la cible 2021 établie lors du PAP 2021 (2,8 %) mais supérieur à la prévision actualisée fixée dans le cadre du PAP 2022 (2,5 %).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 31 -->
 
 En 2021 :
 
@@ -1053,7 +1030,6 @@ Il est calculé à partir des réponses des usagers à la question « Comment s�
 Les données sont en opendata et n’ont aucun caractère personnel. Elles sont donc conservées dans la durée. (https://www.data.gouv.fr/fr/datasets/observatoire-de-la-dematerialisation-de-qualite-tableau-de-bord-des-demarches-phares-de-letat/#_). L’outil de remontée du nombre d’utilisateurs identifie automatiquement le nombre de comptes ayant été ouverts sur le site. Il est visible dans la rubrique « tableau de bord».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1101,7 +1077,6 @@ Pour les coûts indirects, l’unité de calcul est l’homme-jour, avec l’hyp
 - Dénominateur : il correspond à la moyenne du nombre de postes fonctionnels de l’année N-1 et de l’année N gérés par la DSI et le SGDSN (ANSSI, OSIIC et GIC inclus).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 33 -->
 
 Le nombre de postes physiques étant supérieur au nombre d'agents au SGDSN (source du bureau des systèmes d’information et de la communication), il a été retenu pour ce calcul le nombre d'agents exprimés en ETP correspondant au nombre d'agents disposant d'au moins un poste de travail informatique.
 
@@ -1156,7 +1131,6 @@ Sous-indicateur : « Ratio entretien lourd / SUB »
 - dénominateur : surface utile brute (SUB) en m².
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -1208,7 +1182,6 @@ Enfin, afin de tenir compte de la non prise en compte, dans le dénominateur, de
 -Hors SGDSN : les effectifs sont décomptés en effectif physique au 31 décembre et se composent de ceux inclus dans le plafond d’emplois (intégralement ou partiellement gérés par la DSAF) et présents dans l’outil RENOIRH, dans lequel figurent tous les agents gérés par la DSAF, donc des agents des programmes 129, 158 et 308.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 35 -->
 
 #### INDICATEUR
 
@@ -1272,7 +1245,6 @@ Glissement calendaire = (SOMME (estimé du nombre de mois tous les projets du To
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -1321,7 +1293,6 @@ Le ratio 2021 d’efficience bureautique de la Division des Systèmes d'Informa
 Les coûts directs concernant les dépenses bureautiques et les dépenses RH, de même que les coûts indirects, sont restés stables au regard des prévisions établies lors du PAP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 37 -->
 
 ##### SGDSN :
 
@@ -1358,7 +1329,6 @@ Le ratio obtenu en 2021 de 59,89 €/m² est en baisse par rapport à la prévis
 Le ratio réalisé en 2021 (41,73 €/m²) est inférieur à la prévision actualisée 2021 (50,24 €/m²) et stable par rapport à celui de 2020 (41,67 €/m²). L'écart entre la prévision et le réalisé est lié à l’annulation d’opérations ou à leur report pour raison budgétaire et/ou changement d’Architecte en chef des monuments historiques (ACMH) (ex : création d'un poste de sécurité au 58 rue de Varenne, restauration et amélioration du clos et couvert de l'Hôtel de Castries, restauration de menuiseries au 56 et 58 rue de Varenne).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### INDICATEUR 7.3 : RATIO D'EFFICIENCE DE LA GESTION DES RESSOURCES HUMAINES
 
@@ -1391,7 +1361,6 @@ Cette évolution est pour l’essentiel le fruit des efforts collectifs entrepri
 L’exercice 2021 a permis de réaliser 2,94 millions d’économies achat sur le périmètre ministériel. 0,93 M € ont été générés à partir de marchés notifiés en 2020 et 2,01 M € sont issus de marchés notifiés en 2021.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 39 -->
 
 Cette performance économique a été obtenue essentiellement par les marchés passés au titre du réseau interministériel de l’État. A ce titre, les six marchés relatifs au service de collecte des IP VPN ont dégagé 1,78 M € d’économies achat.
 
@@ -1425,7 +1394,6 @@ Sources des données  :
 Les données sont fournies par les services du CIVEN.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLR 2021 -->
 
 Modalités de calcu l :
 
@@ -1464,7 +1432,6 @@ La réalisation est conforme à la prévision actualisée. Il est à noter égal
 Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un recours plus important aux moyens de communication électronique, en particulier lors des échanges avec des demandeurs résidant en Polynésie française.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 41 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1527,7 +1494,6 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1557,7 +1523,6 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 43 -->
 
 <!-- tableau id=p043-t136 pages=43 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1617,7 +1582,6 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p044-t325 pages=44 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1646,7 +1610,6 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1696,7 +1659,6 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1747,7 +1709,6 @@ Ce délai pourra être réduit à 2 mois pour les exercices à venir avec un rec
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 47 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1774,7 +1735,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1813,7 +1773,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Total des autorisations de fongibilité asymétrique délivrées au programme : 3 500 000 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p050-t597 pages=50 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1830,7 +1789,6 @@ Les crédits du programme 129 inscrits dans le projet de loi de finances (PLF) p
 Le montant total de crédits inscrits en loi de finances initiale (LFI) pour 2021 s’élève ainsi à 720,88 M€ en AE et 707,36 M€ en CP, dont 236,55 M€ en AE et CP de titre 2.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 51 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -1881,7 +1839,6 @@ Les crédits de titre 2 votés en loi de finances initiale 2021 s’élèvent à
 - un mouvement de fongibilité asymétrique de 3,5 M€ vers les crédits HT2 afin de faire face aux besoins exprimés en fin de gestion et de couvrir la hausse des dépenses d’indemnisation du CIVEN.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 - la loi de finances rectificatives n° 2021-1549 du 1er décembre 2021 minorant les ressources ouvertes en LFI pour un montant de 2,4 M€ en AE et CP.
 
@@ -1934,7 +1891,6 @@ Le programme 129 comprend onze fonds de concours :
 - n° 12-1-2-388 « Investissements d’avenir : Transition numérique de l’État et modernisation de l’action publique » (hors titre 2), pour lequel aucun rattachement n'est intervenu en 2021 ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 53 -->
 
 - n° 12-1-2-523 « Participation du FIPHFP » (hors titre 2), abondé de 0,35 M€ en 2021 ;
 
@@ -1980,7 +1936,6 @@ Au cours de la gestion 2021, les mouvements ci-après sont intervenus sur la ré
 - annulation de crédits mis en réserve par la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 (4 M€ en AE et CP) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 - annulation de l'intégralité de la réserve en AE (14,4 M€) et d’une partie des crédits en CP (10,2 M€) mis en réserve par la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 ;
 
@@ -2026,7 +1981,6 @@ Durant l’exercice 2021, un transfert entrant de 5 ETPT est intervenu depuis le
 Pour l’année 2021, la consommation du plafond d’emplois constatée est de 2748 ETPT, pour un plafond de 2759 ETPT (après transferts) soit une sous-consommation de 11 ETPT.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 55 -->
 
 Les corrections techniques correspondent quasi-exclusivement à la compensation du transfert sortant en LFI 2021 des agents mis à disposition du SGDSN par le ministère des Armées jusqu’en 2020. Ce transfert minore la consommation d’emplois dans le tableau ci-dessus alors que celle-ci est exacte, les agents transférés n’ayant pas consommé d’emplois en 2020 du fait de leur position. La correction technique compense cette minoration indue.
 
@@ -2063,7 +2017,6 @@ Cette sous-exécution de 10,6 ETP par rapport à la LFI 2021, s’explique princ
 Ces sous-réalisations ont été partiellement compensées par une surexécution du schéma d'emplois : +10,5 ETP dans les cabinets ministériels du fait du remplacement d'agents mis à disposition (MAD) par des agents décomptant le plafond d'emplois, +1,9 ETP au Sécrétariat général des affaires européennes (SGAE) (anticipation des 2 transferts de la LFI 2022), +1,6 ETP à la MILDECA, +1 ETP au Comité interministériel du handicap.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2105,7 +2058,6 @@ Ces sous-réalisations ont été partiellement compensées par une surexécution
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 57 -->
 
 L'effectif rémunéré par le programme comporte une majorité de personnels contractuels (56 %). Ces derniers exercent leurs fonctions en majorité dans les métiers pour lesquels il n'existe pas de filière spécifique au sein de la fonction publique, notamment pour les métiers de la communication, de la publication et de l'informatique de haut niveau.
 
@@ -2122,7 +2074,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 : 77
 La dépense de titre 2 pour les apprentis en 2021 est de 1 001 342 € pour le programme 129. La dépense hors titre 2 est estimée à 6 500€ par apprenti, soit un total de 0,5 M€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -2188,7 +2139,6 @@ Le montant des allocations de retour à l'emploi versées en 2021 est de 2,44 M�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 59 -->
 
 Les précisions suivantes peuvent être apportées :
 
@@ -2225,7 +2175,6 @@ Les précisions suivantes peuvent être apportées :
 Les coûts moyens globaux par catégorie ventilés ci-dessus ne comprennent que les agents payés sans ordonnancement préalable (PSOP).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2262,7 +2211,6 @@ Le montant exécuté en 2021 pour l'action sociale hors titre 2 s'élève à 2,3
 La rubrique "Autres" correspond notamment aux dépenses consacrées aux dépenses de crèche, à l'arbre de Noël, ainsi qu'aux dépenses de prêts sociaux et de conseils juridiques.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 61 -->
 
 ### Dépenses pluriannuelles
 
@@ -2298,7 +2246,6 @@ Au-delà de ce premier projet « FranceConnect », un projet « FranceConnect ph
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -2347,7 +2294,6 @@ Ces gains sont répartis entre toutes les administrations (FranceConnect est uti
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 63 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -2371,7 +2317,6 @@ Ces gains sont répartis entre toutes les administrations (FranceConnect est uti
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2407,7 +2352,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le suivi des crédits de paiement associés à la consommation des autorisations d'engagement est détaillé ci-dessous :
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 65 -->
 
 ##### Consommation sur engagements antérieurs
 
@@ -2440,7 +2384,6 @@ Secrétariat général de la défense et de la sécurité nationale, 104,3 M€ 
 - différents engagements pluriannuels de type convention de recherche, maintenance programmée et corrective d’équipements, principalement dans le domaine des installations techniques, des réseaux et des systèmes d’information et de communication sécurisés interministériels ou gouvernementaux, dont la couverture se poursuivra en 2022.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2480,7 +2423,6 @@ Par ailleurs, à l’occasion du Comité interministériel du handicap du 16 nov
 Les crédits de titre 2 inscrits sur l'action 01 permettent le financement de structures de taille plus modeste, dont :
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 67 -->
 
 - le secrétariat général de la mer (créé par le décret n° 95-1232 du 22 novembre 1995) ;
 
@@ -2535,7 +2477,6 @@ En cours de gestion 2021, le SIG a perçu 10,7 M€ en AE et CP par décret de t
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 Les dépenses hors titre 2 de l'action 01 se répartissent comme suit :
 
@@ -2562,7 +2503,6 @@ Ainsi, outre les crédits propres au fonctionnement du SIG, sont venus s’ajout
 CIVEN (1,1 M€ en AE et en CP)
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 69 -->
 
 Les crédits de fonctionnement consommés par le CIVEN s'élèvent à 1,11 M€. L'écart à la LFI (+1,1 M€ en AE et CP) s'explique principalement par une augmentation des frais de justice (0,09 M€) et des intérêts moratoires (0,83 M€).
 
@@ -2595,7 +2535,6 @@ La trajectoire des dépenses d’intervention est en augmentation constante. Les
 Au cours de l’exercice 2021, le CIVEN a ainsi pu indemniser 217 dossiers pour un montant de 15,5 M€ en AE et en CP. À ces indemnisations, il convient également d’ajouter le paiement de 178 expertises médicales (0,2 M€).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p070-t178 pages=70 -->
 - **Titre** : ACTION 02 – Coordination de la sécurité et de la défense
@@ -2635,7 +2574,6 @@ Les fonds spéciaux sont consacrés au financement de diverses actions liées à
 ##### Groupement interministériel de contrôle
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 71 -->
 
 Le groupement interministériel de contrôle (GIC), rattaché au Premier ministre, est un service à compétence nationale chargé de centraliser les demandes d'autorisations pour la mise en œuvre de techniques de renseignement émises par les services. Il les présente au Premier ministre après les avoir soumises à l'avis de la Commission nationale de contrôle des techniques de renseignement, autorité indépendante chargée de vérifier que celles-ci sont employées dans le respect du cadre légal.
 
@@ -2670,7 +2608,6 @@ Les crédits hors titre 2 programmés en LFI pour l'action 02 ont été diminué
 Les dépenses de fonctionnement de l'action 02 s'élèvent à 152,4 M€ en AE et 144,8 M€ en CP, ainsi réparties :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ##### Secrétariat général de la défense et de la sécurité nationale
 
@@ -2697,7 +2634,6 @@ La consommation des crédits de fonctionnement destinés aux services et directi
 Ces dépenses correspondent à des subventions et au financement de programmes interministériels de lutte contre la menace nucléaire, radiologique, biologique, chimique ou explosive (NRBC-E), ainsi que d’autres programmes liés à la lutte contre le terrorisme, la sécurité dans les transports (terre, air et mer), au réseau gouvernemental d’alerte ou encore à la préparation des Jeux Olympiques et Paralympiques 2024 (études, développement de technologies de sécurité…). Ces crédits couvrent également les dépenses de professionnalisation des acteurs de la gestion de crise et d’organisation d’exercices nationaux de simulation de crise destinés à renforcer la capacité de l’État, au plus haut niveau, à gérer les crises majeures.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 73 -->
 
 ###### Fonctionnement courant immobilier (23,4 M€ en AE et 13,9 M€ en CP) :
 
@@ -2732,7 +2668,6 @@ Les dépenses de fonctionnement du Groupement interministériel de contrôle s�
 ##### DÉPENSES D'INVESTISSEMENT
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ##### Secrétariat général de la défense et de la sécurité nationale
 
@@ -2769,7 +2704,6 @@ Les dépenses d’investissement du GIC en 2021 s’élèvent à 14,3 M€ en A
 - des dépenses pour immobilisations incorporelles pour 1,9 M€ en AE et 1,8 M€ en CP. Ces dernières se rattachent notamment aux projets de sécurisation des systèmes d’information.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 75 -->
 
 ##### DÉPENSES D'INTERVENTION
 
@@ -2807,7 +2741,6 @@ Conformément au décret n° 2005-1283 du 17 octobre 2005, le Secrétariat gén�
 - coordonne le dispositif interministériel de suivi de la présence française au sein des institutions européennes.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 Sa mission de coordination interministérielle sur les dossiers européens s’étend à tous les domaines couverts par le traité sur l’Union européenne, le traité sur le fonctionnement de l’Union européenne et le traité Euratom, à l’exception de la politique étrangère et de sécurité commune (PESC) qui est suivie par le ministère de l’Europe et des Affaires étrangères, pour autant que cette politique ne fasse pas appel à des instruments communautaires.
 
@@ -2846,7 +2779,6 @@ Cette sous-consommation s’explique principalement par :
 Les dépenses d’intervention correspondent au versement de la subvention au groupement d’intérêt économique « Toute l’Europe » (0,63 M€ en AE et CP).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 77 -->
 
 <!-- tableau id=p077-t178 pages=77 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Soutien
@@ -2900,7 +2832,6 @@ Cette direction peut se voir confier l'animation, la coordination et le pilotage
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2927,7 +2858,6 @@ Fonctionnement courant : 3,9 M€ en AE et 4,3 M€ en CP
 Les principaux postes de dépense sont les dépenses automobiles (1,3 M€ en AE et 1,4 M€ en CP), les fournitures de bureau et travaux d'impression (0,8 M€ en AE et 0,7 M€ en CP) et les autres prestations de services (1,5 M€ en AE et 1,9 M€ en CP).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 79 -->
 
 Les dépenses de fonctionnement courant affichent une augmentation de 1,3 M€ en AE et de 1,7 M€ en CP par rapport au PAP 2021 notamment justifiée par :
 
@@ -2964,7 +2894,6 @@ Formation  : 0,9 M€ en AE et en CP
 Les formations ont concerné principalement quatre domaines : la préparation aux examens, les formations bureautiques et informatiques, les parcours individualisés (notamment la formation des apprentis) et les formations au management. Ont aussi été mises en œuvre des formations liées à l’égalité entre les femmes et les hommes et à la diversité, dispensées dans le cadre de la démarche de double labellisation « égalité – diversité ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 Activités juridiques et expertises : 0,7 M€ en AE et en CP
 
@@ -3007,7 +2936,6 @@ Ces dépenses correspondent principalement à des marchés de prestations intell
 Séminaires, événementiel, actions de communication et autres dépenses de soutien : 0,8 M€ en AE et 0,9 M€ en CP.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 81 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3056,7 +2984,6 @@ En 2021, on observe la consommation suivante :
 - Attributions de produits (fonds 2-2-00258 "Valorisation du patrimoine immatériel des Services du Premier ministre" et 2-2-00719 "Produit de cessions des biens mobiliers bénéficiant aux Services du Premier ministre") : 0,2 M€ en AE et en CP
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p082-t161 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 11 – Stratégie et prospective
@@ -3093,7 +3020,6 @@ Depuis 2019, France Stratégie assure le soutien logistique, la gestion financi�
 Dans le cadre du suivi du plan France Relance, France Stratégie a été désigné pour apporter son concours au comité chargé de l’évaluation du plan. À ce titre, 0,5 M€ ont été versés en AE et en CP à France Stratégie depuis le programme 129 à la suite d’un transfert en cours de gestion 2021 à partir de la mission « Plan de relance ». Ces fonds ont été utilisés comme suit :
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 83 -->
 
 - 0,47 M€ pour une prestation d’évaluation (évaluation in itinere de cinq dispositifs ou ensembles de dispositifs engagés : MaPrimeRénov', rénovation énergétique des bâtiments publics, soutien à l’investissement et à la modernisation de l’industrie, dispositif « Industrie du futur » et le plan « 1 jeune, 1 solution ») ;
 
@@ -3140,7 +3066,6 @@ Ces dépenses correspondent à la réalisation des études, expertises et analys
 ##### Pilotage et gestion des ressources humaines (0,9 M€ en AE et 1,1 M€ en CP)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 Ces dépenses couvrent :
 
@@ -3189,7 +3114,6 @@ Les dépenses d’intervention de France Stratégie et des organismes associés 
 La différence entre la prévision et les sommes effectivement perçues s’explique par le fait que plusieurs dossiers ont été mis en attente jusqu'à la réalisation du transfert du CEPII à la FNSP. Le projet ayant été abandonné, ces dossiers devraient pouvoir à nouveau être instruits et les recettes attendues versées à France Stratégie dans le courant de l'année 2022.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 85 -->
 
 <!-- tableau id=p085-t227 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Ordre de la Légion d'honneur
@@ -3228,7 +3152,6 @@ Cette action regroupe les crédits de la mission interministérielle de lutte co
 Placée sous l’autorité du Premier ministre, la MILDECA est chargée de coordonner l’action publique au niveau central et territorial en matière de lutte contre les drogues et les conduites addictives en veillant à la cohérence des différentes approches. Ses crédits interministériels permettent d’impulser et de coordonner l’action des ministères et de leurs services déconcentrés et d’accompagner les projets innovants sur l’ensemble du champ de la lutte contre les drogues et les conduites addictives.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 Pour la mise en œuvre de cette action, la MILDECA s’appuie sur l’observatoire français des drogues et des tendances addictives (OFDT), groupement d’intérêt public (GIP) auquel elle verse une subvention pour charges de service public qui le finance en quasi-totalité, et qui est administré par un conseil d’administration interministériel. L’OFDT a pour rôle l’observation des évolutions des consommations et des comportements, la diffusion des données et l’évaluation des actions menées dans le champ de la lutte contre les drogues et conduites addictives.
 
@@ -3264,7 +3187,6 @@ La MILDECA a consommé 32,2 M€ en AE et 33,4 M€ en CP de crédits hors tit
 Les dépenses de fonctionnement de la MILDECA s'établissent à 15,2 M€ en AE et 15,6 M€ en CP. Celles-ci tiennent compte, d'une part, des crédits inhérents au fonctionnement propre de la MILDECA (400 k€ en AE et CP) et des subventions qu'elle verse à son opérateur (2,5 M€ en AE et CP), et d'autre part, des engagements et liquidations effectués par les ministères de la justice, de l’intérieur et des douanes sur leur part du fonds de concours « Drogues ».
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 87 -->
 
 Les dépenses de fonctionnement autres que celles de personnels réalisées en 2021 pour 12,3 M€ en AE et 12,7 M€ en CP correspondent aux achats effectués par les ministères régaliens à partir de leur part du fonds de concours. Ces projets proposés par les ministères au mois de février de l’année de gestion sont ensuite validés par le président de la MILDECA en mars pour mise en œuvre dès la parution de l’arrêté de report des crédits.
 
@@ -3295,7 +3217,6 @@ La MILDECA veille ainsi tout au long de l’exercice budgétaire à l’exécuti
 Le montant des crédits du fonds de concours « drogues » rattachés en 2020 pour la gestion 2021 s’élève à 19,8 M€. Au-delà de ces rattachements reportés en totalité sur l'exercice 2021, 1,2 M€ en AE et 17,1 M€ en CP de crédits de fonds de concours non consommés ont également fait l'objet de reports. Au total, le montant de crédits mis à disposition du BOP MILDECA en 2021 est de 21 M€ en AE et 36,9 M€ en CP. Le taux de consommation en AE est de 91% en 2021
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 Les actions soutenues par le fonds de concours « drogues » s’inscrivent dans les orientations du plan national de mobilisation contre les addictions 2018-2022. Ces crédits permettent aux ministères bénéficiaires, ainsi qu’à la MILDECA :
 
@@ -3329,7 +3250,6 @@ La direction interministérielle du numérique (DINUM) créée par le décret du
 La DINUM accompagne donc les ministères dans leur transformation numérique, conseille le Gouvernement et développe des services et ressources partagés comme le réseau interministériel de l’État, FranceConnect, data.gouv.fr ou api.gouv.fr.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 89 -->
 
 Enfin, elle pilote, avec l’appui des ministères, le programme TECH.GOUV d’accélération de la transformation numérique du service public.
 
@@ -3376,7 +3296,6 @@ Les dépenses de fonctionnement de la DINUM s'élèvent à 32,4 M€ en AE et 6
 L'important écart entre les AE et les CP consommés provient du paiement du stock stratégique de 50 000 PC portables pour les administrations d’État qui a eu un fort impact sur la consommation en CP. La constitution de ce stock stratégique a été lancée par la DINUM en 2020 (consommation de 37,6 M€ en AE et 2,5 M€ en CP) et s'est poursuivie en 2021 (consommation de 0,9 M€ en AE et 36 M€ en CP). Cette opération a été financée par transferts de crédits.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ###### Dépenses de fonctionnement hors fonds de concours (32 M€ en AE et 64,7 M€ en CP)
 
@@ -3423,7 +3342,6 @@ La consommation pour les missions continues de la DINUM (20,2 M€ en AE et 53,
 - au réseau interministériel de l'État (accès et matériels ou prestations) : 3,6 M€ en AE et 2,7 M€ en CP auquel il convient d’ajouter le coût du marché de collecte du réseau interministériel de l'État (RIE) contractualisé en fin d’année (1 M€ en AE) ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 91 -->
 
 - à la participation au GIP RENATER (1,8 M€ en AE et 1,5 M€ en CP) ;
 
@@ -3462,7 +3380,6 @@ Les dépenses d’intervention hors fonds de concours s’élèvent à 45 k€ e
 Les dépenses d’intervention sur le fonds de concours « Investissement d'avenir : Transition numérique de l’État et modernisation de l’action publique » (PIA hors titre 2) s’élèvent à 0,6 M€ en AE et 0,1 M€ en CP et concernent le laboratoire d’intelligence artificielle.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3518,7 +3435,6 @@ Les dépenses d’intervention sur le fonds de concours « Investissement d'ave
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 93 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3562,7 +3478,6 @@ Les dépenses d’intervention sur le fonds de concours « Investissement d'ave
 Le schéma d'emplois (-64,7 ETP) résulte de la suppression de l'INHESJ au 31 décembre 2020 (-63 ETP) et des schémas d'emplois de la GCLH (-2 ETP), de l'OFDT (+0,8 ETP) et de l'IHEDN (-0,5 ETP).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p094-t172 pages=94 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -3576,7 +3491,6 @@ Le schéma d'emplois (-64,7 ETP) résulte de la suppression de l'INHESJ au 31 d�
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -3599,7 +3513,6 @@ La grande chancellerie de la Légion d’honneur (GCLH) a atteint les objectifs 
 Le déploiement du nouveau système d’information des ressources humaines a été finalisé en 2021. Outre la mise en place d’une gestion intégrée carrière/paye bénéfique à la gestion des agents, l’interfaçage intégral avec le logiciel de gestion financier et comptable de la grande chancellerie facilite le suivi de la masse salariale et permet d’en anticiper le coût.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Opérateurs Programme n° 129 97 -->
 
 <!-- tableau id=p097-t149 pages=97 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3620,7 +3533,6 @@ La subvention pour charges de service public versée par le programme à la gran
 Le programme 175 « Patrimoines » (ministère de la culture) a aussi versé une dotation en fonds propres pour l’acquisition par le musée de la première tranche d’une partie du fonds de la collection Spada.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3670,7 +3582,6 @@ Au titre de l’année 2021, on note que le compte de résultat affiche un défi
 Parallèlement, la grande chancellerie de la Légion d’honneur poursuit ses recherches de recettes supplémentaires notamment en augmentant régulièrement le montant de la pension des élèves des maisons d’éducation et en ayant une politique active en matière de collecte de la taxe d’apprentissage et de locations d’espaces (privatisations et tournages de cinéma). En outre, la politique de mécénat se poursuit et est soutenue par des actions du Grand chancelier.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Opérateurs Programme n° 129 99 -->
 
 Pour mémoire, les principales ressources propres de la grande chancellerie sont constituées notamment des recettes suivantes : les droits de chancellerie, les frais de pensions et de trousseaux des élèves des maisons d’éducation, les locations et privatisations d’espaces. Les autres ressources correspondent à des produits de gestion courante, dont notamment la participation des familles des élèves au titre des voyages scolaires, les loyers et prestations accessoires versés par les personnels logés ainsi que le remboursement des frais de nourriture des personnels prenant leurs repas dans les maisons d’éducation.
 
@@ -3706,7 +3617,6 @@ L'important niveau de trésorerie (15,4 M€) au 31/12/2021 se justifie notamme
 Ces éléments ramènent le niveau de trésorerie immédiatement disponible à 7,5 M€, soit un montant correspondant à 101 jours de fonctionnement (dépenses de fonctionnement et charges de personnel incluses). Ce niveau de trésorerie raisonnable est essentiel dans l’attente des versements des subventions de l’État, afin d’assurer la continuité de service de l’établissement.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2021 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -3745,7 +3655,6 @@ Les dépenses d’investissement ont été moindres que la dotation en fonds pro
 - du retard de la mise en œuvre des opérations immobilières en raison de la crise sanitaire ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Opérateurs Programme n° 129 101 -->
 
 - des contraintes liées aux procédures d'achat public, de la nécessité de procéder à des diagnostics préalables, de l’obligation de réaliser diverses études et à la constitution des équipes de maîtrise d’œuvre nécessaires à la conduite et à l’encadrement de ces opérations.
 
@@ -3800,7 +3709,6 @@ Le nombre d’ETPT a légèrement augmenté (+0,67 ETPT) pour les raisons suivan
 - la grande chancellerie a créé deux emplois (1 poste de chef de projet et 1 poste de technicien) au bureau de l’informatique et un emploi d’adjoint à la chargée de mission « archives » afin de pouvoir d’une part s’adapter au contexte sanitaire (télé-enseignement, télétravail, numérisation) et d’autre part à pouvoir venir en soutien à de nouveaux projets (base de données des archives, refonte de l’application de proposition et de gestion des décorations, paiement en ligne…). Ces créations en cours d’année auront leur plein effet en 2022 sur le décompte des emplois ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2021 -->
 
 - outre les deux départs à la retraite non remplacés sur 6, un certain nombre de postes vacants n’ont pas pu être pourvus en 2021 en raison des difficultés de recrutement.
 
@@ -3838,7 +3746,6 @@ L'exécution budgétaire 2021 a été cette année encore fortement touchée par
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Opérateurs Programme n° 129 103 -->
 
 Pour l’année 2021, le montant total de la subvention pour charges de service public (SCSP) s’est élevé à 5,9  M€, soit une réduction de 1 M€ par rapport au montant voté au BI 2021 (6,9 M€, après mises en réserve). Cette diminution de la subvention s’explique par la contribution de l’Institut, compte-tenu de son niveau de trésorerie, à l’équilibre financier du SGDSN qui est tutelle administrative.
 
@@ -3869,7 +3776,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p104-t141 pages=104 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3918,7 +3824,6 @@ Le niveau de trésorerie est de 3 543 490 €.
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Opérateurs Programme n° 129 105 -->
 
 <!-- tableau id=p105-t130 pages=105 -->
 - **Unité** : (en milliers d'euros)
@@ -3982,7 +3887,6 @@ Le niveau de trésorerie est de 3 543 490 €.
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p106-t127 pages=106 -->
 - **Unité** : (en milliers d'euros)
@@ -4036,7 +3940,6 @@ Le schéma d'emplois est quasiment nul (-0,5 ETP).
 Les effectifs s'établissent à 78 ETP au 31/12/2021 contre 78,5 ETP au 31/12/2020.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Opérateurs Programme n° 129 107 -->
 
 #### OPÉRATEUR OFDT - Observatoire Français des Drogues et des Toxicomanies
 
@@ -4080,7 +3983,6 @@ L’année 2021 a représenté la 25ème année d’observations du champ des ad
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2021 -->
 
 Les ressources de l’organisme en 2021 ont été conformes à celles votées en budget initial en décembre 2020. Le ministère des sports ayant annoncé en juillet 2020 sa volonté de quitter le GIP, l’AG a autorisé le non versement de sa contribution annuelle en 2021 (10 k€). Le ministère de la ville a versé en 2021 ses contributions pour les années 2020 et 2021 (deux fois 10 k€).
 
@@ -4111,7 +4013,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Opérateurs Programme n° 129 109 -->
 
 <!-- tableau id=p109-t141 pages=109 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4157,7 +4058,6 @@ L’AG du 11 mars 2022 a approuvé le compte financier 2021 de l'OFDT ainsi que 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p110-t130 pages=110 -->
 - **Unité** : (en milliers d'euros)
@@ -4219,7 +4119,6 @@ L’AG du 11 mars 2022 a approuvé le compte financier 2021 de l'OFDT ainsi que 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Coordination du travail gouvernemental Opérateurs Programme n° 129 111 -->
 
 <!-- tableau id=p111-t127 pages=111 -->
 - **Unité** : (en milliers d'euros)
@@ -4273,7 +4172,6 @@ Les effectifs s'établissent à 25,8 ETP sous plafond et 5 ETP hors plafond au 3
 # PROGRAMME 308 : Protection des droits et libertés
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4316,7 +4214,6 @@ L’optimisation des fonctions support demeure une préoccupation constante, afi
 ##### INDICATEUR 1.4 : Taux d'effectivité du suivi des prises de position des AAI
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Protection des droits et libertés Bilan stratégique Programme n° 308 115 -->
 
 ##### OBJECTIF 2 : Éclairer la décision politique en offrant une expertise reconnue
 
@@ -4333,7 +4230,6 @@ L’optimisation des fonctions support demeure une préoccupation constante, afi
 ##### INDICATEUR 3.4 : Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4391,7 +4287,6 @@ Les résultats (estimation) sont obtenus à partir du quotient suivant :
 Commission d'accès aux documents administratifs (CADA)
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 117 -->
 
 Sources des données  :
 
@@ -4458,7 +4353,6 @@ Les données sont issues de l’application métier utilisée par les services g
 Modalités de calcul : Les résultats, exprimés en jours calendaires, sont obtenus à partir du quotient suivant :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 - numérateur : somme des délais de première instruction (différence entre la date d’arrivée de la saisine et la date du 1er acte d’instruction[1]) des saisines ayant fait l’objet d’un premier acte d’instruction sur l’année considérée ;
 
@@ -4513,7 +4407,6 @@ Les données s’appuient sur l’utilisation d’un système automatisé de ges
 [^1]: [1] Un acte d’instruction est un envoi postal ou électronique adressé à l’auteur de la plainte, au mis en cause ou à un tiers par les services gestionnaires des plaintes (hors accusé de réception) en vue de la résolution du manquement ou de la difficulté alléguée par le plaignant.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 119 -->
 
 #### INDICATEUR
 
@@ -4562,7 +4455,6 @@ Modalités de calcul :
 Somme des vérifications conduites sur l’année considérée.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -4617,7 +4509,6 @@ les résultats, exprimés sous forme de pourcentage, sont obtenus à partir du q
 - dénominateur : somme des mises en demeure clôturées par le (la) président(e) de la CNIL sur l’année considérée (pour conformité de l’organisme à la mise en demeure reçue ou, à l’inverse, après engagement d’une procédure de sanction pour absence de conformité à la mise en demeure).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 121 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4656,7 +4547,6 @@ Il est à noter que le nombre de dossiers reçus comme celui des dossiers instru
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 entrants)
 
@@ -4695,7 +4585,6 @@ Ces résultats permettent de retrouver la trajectoire de 2019 en dépit de l’a
 Il convient de souligner le rapprochement des délais d’instruction des réclamations entre le siège et le réseau tandis que la mise en place de la plateforme anti-discriminations s’est accompagnée du déploiement de nouvelles méthodes d’intervention, plus rapides que celles précédemment utilisées, qui n’ont donc pas dégradé le niveau de l’indicateur.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 123 -->
 
 ##### Commission nationale de l'informatique et des libertés (CNIL)
 
@@ -4728,7 +4617,6 @@ En 2021, la crise sanitaire et la modalité de traitement des courriers à dista
 De plus, le pôle composé des contrôleurs en charge du traitement des saisines des personnes privées de liberté a connu une vacance de ses effectifs sous l’effet de départs et de mobilités internes au CGLPL. Ce pôle est, en outre, insuffisamment armé pour le traitement des courriers dans un contexte qui a vu évoluer la diversification de ses tâches. En effet, les contrôleurs en charge des saisines et enquêtes, juristes junior ou confirmés, qui composent le pôle en charge des réponses aux saisines des personnes privées de liberté, contribuent plus souvent, et largement, aux travaux de formation, d’interventions extérieures, de réflexion et de rédaction destinés à alimenter les publications du CGLPL. Certaines de ces dernières sont désormais encadrées et pilotées par ces contrôleurs qui sont donc contraints de différer les réponses aux saisines. Les retards de traitement sont imparfaitement maîtrisés par l’aide de personnel occasionnel ou de stagiaires, qui doivent faire l’objet d’un encadrement lui-même exigeant. La création d’un emploi supplémentaire en fin d’année 2021 de contrôleur en charge des enquêtes permettra de contribuer à la réduction des délais de traitement. Par ailleurs, une démarche d’analyse des process de traitement des saisines dans le cadre d’un projet de service a également pour objectif de réduire les délais de traitement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 En dernier lieu, on soulignera en 2021 le nombre des opérations de vérifications sur place menées par le pôle en charge du traitement des saisines, en augmentation. Six vérifications sur places ont été réalisées  : l’une sur une situation au CRA de Vincennes et cinq vérifications sur place réalisées sur la situation de personnes transgenres à Fleury-Mérogis (maisons d’arrêt des hommes et des femmes), au Centre pénitentiaire de Caen, à la maison Centrale de Saint-Martin-de-Ré, au centre pénitentiaire de Toulouse-Seysses et au commissariat central de Toulouse. Ces vérifications sur place étaient destinées à alimenter l’avis sur la situation des personnes transgenres dans les lieux de privation de liberté parue en juillet 2021, rédigé en totalité par deux contrôleurs en charge des enquêtes et saisines. Elles ont également fait l’objet de rapports sur chacune des situations personnelles des personnes visitées.
 
@@ -4751,7 +4639,6 @@ D’une part, la Haute Autorité rend, sur le fondement de l’article 23 de la 
 D’autre part, et surtout, la Haute Autorité a endossé, depuis le 1 er février 2020, de nouvelles missions concernant les mobilités public-privé des agents publics. À ce titre, elle a rendu 295 avis en 2021. Aucune saisine n’a donné lieu à un avis tacite. Pour les contrôles préalables à la nomination, le délai moyen d’instruction est inférieur à 8 jours sur l’année
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 125 -->
 
 2021, alors que la loi prévoit un délai de 15 jours. Il est de 30 jours pour les reconversions professionnelles et les cumuls d’activités, bien en deçà du délai de deux mois prévu par la loi.
 
@@ -4784,7 +4671,6 @@ Le délai moyen annuel de traitement des dossiers, comparable à celui de 2020, 
 Le résultat de cet indicateur est calculé pour la dernière année selon la règle d’une unité par lieu de privation de liberté visité. En loi de finances pour 2022, le calcul de l’indicateur comporte des règles de pondération selon la taille et, pour les gros établissements, le nombre de personnes privées de liberté hébergées. Ce mode de calcul est de nature à rendre compte de manière plus réaliste de l’action de l’institution.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le résultat cet indicateur est un peu en régression en 2021 (124) par rapport à la cible actualisée et au résultat de 2019 (le résultat ne 2020 n’est pas significatif compte tenu de la crise sanitaire et de la vacance du poste de Contrôleur général des lieux de privation de liberté qui ont empêché la réalisation des contrôles sur sites des lieux de privation de liberté).
 
@@ -4817,7 +4703,6 @@ La CNCTR précise par ailleurs que la démarche, entreprise dès le début de la
 En 2021, le respect des règles sanitaires a entraîné, comme l’année précédente, des perturbations dans l’accomplissement des missions de vérification lorsqu’elles devaient se dérouler dans les locaux des services de l’État concernés.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 127 -->
 
 Pour autant, le service du droit d’accès indirect, devenu le service de l’exercice des droits et des plaintes 1, a conduit un nombre important de vérifications en 2021. La prévision actualisée a ainsi été nettement dépassée avec près de 4 000 vérifications conduites en raison, en particulier, d’un important volume de missions conduites à distance en lien avec le fichier des comptes bancaires et assimilés (FICOBA).
 
@@ -4838,7 +4723,6 @@ Dans le cadre des procédures de mise en demeure closes durant l’année 2021, 
 Cette effectivité doit être considérée au regard, d’une part, de la qualité de l’analyse juridique conduite par le service des sanctions de la CNIL, et, d’autre part, du niveau accru de sanction encourue depuis l’entrée en application du règlement général sur la protection des données (RGPD), l’absence de mise en conformité à la mise en demeure pouvant conduire à l’engagement d’une procédure de sanction, notamment financière pouvant aller jusqu’à 4 % du chiffre d’affaires mondial annuel de l’exercice précédent.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Éclairer la décision politique en offrant une expertise reconnue
 
@@ -4896,7 +4780,6 @@ L’audition par les commissions parlementaires ;
 La publication d’une étude de fond assortie de recommandations sur un thème général.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 129 -->
 
 Modalités de calcul  :
 
@@ -4945,7 +4828,6 @@ La réalisation 2021 (85 jours) peut s’expliquer par les facteurs suivants :
 - il convient également de préciser que les délais d’instruction des demandes d’avis sont tributaires de la complétude du dossier reçu, ainsi que de la qualité des réponses apportées par ses interlocuteurs à ses éventuelles demandes complémentaires.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 A cet égard, certains dossiers très anciens (datant de 2015 à 2019), pour lesquels la CNIL n’avait reçu aucune réponse de la part des ministères concernés, ont été clôturés en l’état après échanges avec le Secrétariat général du Gouvernement et le Commissaire du Gouvernement de la CNIL.
 
@@ -4972,7 +4854,6 @@ Elle a par ailleurs adopté des avis sur des sujets aussi variés que « droits
 Au plan international, l’activité de la CNCDH a également été riche. Aux Nations unies, en août 2021, a eu lieu le premier examen de la France devant le comité pour les droits des personnes en situation de handicap. La CNCDH a activement participé à cet examen en intervenant à deux reprises devant le Comité et en rencontrant directement les experts afin de leur faire part de ses observations quant à la mise en œuvre de la CIDPH en France. Plusieurs comités - le Comité des droits de l’homme, le Comité des droits de l’enfant, le Comité sur les disparitions forcées et le Comité pour l’élimination de la discrimination à l’égard des femmes - préparent le prochain examen de la France. Dans ce cadre, la CNCDH a envoyé une contribution écrite aux Comités qui l’ont sollicitée. Elle est également intervenue en tant que conseil auprès du gouvernement dans la préparation de ces examens, notamment en faisant part de ses remarques sur les projets de rapports adressés aux Comités. La CNCDH est par ailleurs intervenue oralement devant le Conseil des droits de l’homme pour soutenir l’adoption d’une résolution sur le droit à un environnement sain.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 131 -->
 
 La CNCDH a par ailleurs été sollicitée par les instances internationales - Rapporteurs spéciaux des Nations unies et Commissaire aux droits de l’homme du Conseil de l’Europe, service de l’exécution des arrêts de la Cour EDH notamment - afin de participer au contrôle des engagements internationaux de la France en matière de respect effectif des droits et libertés fondamentaux.
 
@@ -5015,7 +4896,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 - Dénominateur : nombre de postes de travail bureautique (prise en compte des postes de travail du siège, en région ainsi que ceux attribués de manière permanente aux stagiaires et désormais les postes de travail de délégués concernés par la mise à disposition d’un bureau virtuel)
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 Conseil supérieur de l’audiovisuel (CSA)
 
@@ -5087,7 +4967,6 @@ Modalités de calcul :
 - numérateur : ratio surface utile nette SUN ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 133 -->
 
 - dénominateur : postes de travail.
 
@@ -5152,7 +5031,6 @@ numérateur : effectif gérant (ETPE) ;
 dénominateur : effectif géré (personnes physiques).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -5219,7 +5097,6 @@ dénominateur : ETPT totaux.
 ##### Défenseur des droits
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 135 -->
 
 La plupart des dépenses informatiques sont mutualisées avec la Direction des services administratifs et financiers du Premier ministre depuis 2017, ce qui a entraîné une baisse importante et régulière du ratio d’efficience bureautique du Défenseur des droits (baisse du coût par poste pesant sur le budget du programme 308).
 
@@ -5248,7 +5125,6 @@ D’autre part, les dépenses annexes liées aux licences nécessaires aux poste
 Par opposition, les investissements réalisés pour les serveurs, sur les exercices précédents, ont entrainé une économie sur ce segment d’achat en 2021, puisque seulement 3 277 € ont été dépensés.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 Dans ce contexte, le ratio d’efficience bureautique pour l’année 2021 s’élève à 1 403 € par poste de travail (contre 1824 € en 2020), soit un niveau de réalisation meilleur qu’attendu et quasi équivalent à la cible 2023.
 
@@ -5281,7 +5157,6 @@ Les effectifs gérants du Conseil correspondent aux ETPT affectés au départeme
 Les effectifs du Conseil avaient vocation à augmenter en 2020 et 2021 pour arriver à saturation du plafond d’emplois désormais fixé à 290 ETPT en raison de l’évolution des missions de l’institution. Cependant, la crise sanitaire a entraîné un report temporaire de la mise en œuvre d’une partie des recrutements envisagés. Par ailleurs, dans le cadre des travaux de préfiguration de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom)[1], menés en 2021, il s’est avéré indispensable d’apprécier dans leur globalité les missions historiques et nouvelles dont la nouvelle Autorité serait chargée et les créations de poste afférentes nécessaires. Cet examen réalisé au cours du dernier trimestre 2021 a donc aussi conduit au décalage temporaire de certains recrutements.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 137 -->
 
 [1] Autorité issue de la fusion du Conseil supérieur de l’audiovisuel et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur Internet
 
@@ -5314,7 +5189,6 @@ Comme les années précédentes, le Conseil a multiplié les initiatives visant 
 Pour l’année 2021, l’objectif de compter dans les équipes 14 personnes en situation de handicap a été atteint grâce aux actions de sensibilisation et d’accompagnement individualisé, notamment concernant les démarches administratives liées à la reconnaissance de la qualité de travailleur handicapé (RQTH), conduites auprès des agents par le « référent handicap » du Conseil.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le ratio de 5,05 % atteint en 2021 est sensiblement supérieur à celui de 2020 (4,35 %) et revient au niveau de 2019.
 
@@ -5325,7 +5199,6 @@ L’embauche de personnel en situation de handicap demeure un axe prioritaire po
 La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents en 2021 (7 femmes et 3 hommes), a dépassé la prévision 2021 (3 %) avec une part des bénéficiaires de l’obligation d’emploi s’établissant à 4,29 %. Cette part est en constante augmentation ces dernières années dans un contexte de hausse continue des effectifs.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 139 -->
 
 ## Présentation des crédits
 
@@ -5388,7 +5261,6 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5443,7 +5315,6 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 141 -->
 
 <!-- tableau id=p141-t440 pages=141 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5470,7 +5341,6 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p142-t152 pages=142 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5512,7 +5382,6 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 143 -->
 
 <!-- tableau id=p143-t136 pages=143 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -5532,7 +5401,6 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -5569,7 +5437,6 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p146-t164 pages=146 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5608,7 +5475,6 @@ Les crédits hors titre 2 ont été augmentés par :
 Ces crédits ont été diminués par décret du 28 juin 2021 portant transfert de crédits de 8  114 € en AE et en CP, répartis comme suit :
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 147 -->
 
 - 3 245 € à destination du programme 156 « Gestion fiscale et financière de l'État et du secteur public local » (ministère de l'économie, des finances et de la relance) pour le financement de prestations de services informatiques interministériels (HATVP) ;
 
@@ -5636,7 +5502,6 @@ En fin de gestion, la réserve de précaution sur les crédits de titre 2 a ét�
 Concernant les crédits hors titre 2, 0,95 M€ en AE et 0,59 M€ en CP ont été dégelés de la réserve de précaution afin d’assurer la soutenabilité du programme, notamment suite à la création de la plateforme anti-discriminations portée par le Défenseur des droits. Le solde des crédits a été annulé en loi de finances rectificative (0,32 M€ en AE et 0,65 M€ en CP).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5684,7 +5549,6 @@ L'écart entre le plafond d'emplois autorisé et la consommation d'emplois const
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 149 -->
 
 Le schéma d’emplois initialement arbitré au niveau du programme 308 était de +27  ETP. Il a été augmenté de +18 ETP par la lettre plafond du 29 juillet 2021 pour être porté à +45 ETP. Les 18 ETP supplémentaires visent à doter la nouvelle plate-forme anti-discriminations du Défenseur des droits, créée au début de l’exercice 2021 (+15 ETP), et à renforcer les moyens du Contrôleur général des lieux de privation de liberté (+3 ETP).
 
@@ -5730,7 +5594,6 @@ L'effectif comporte une majorité de contractuels (78 %). Dans les autorités a
 Les sous-consommations des plafonds d’emplois de la CNCTR et de la CSDN sont liées à des effets de structure : remplacement d’agent par des mises à disposition ne décomptant pas du plafond d’emplois.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p150-t521 pages=150 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5749,7 +5612,6 @@ La dépense de titre 2 pour les 3 apprentis en 2021 est de 48 343 € pour le pr
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance ».
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 151 -->
 
 <!-- tableau id=p151-t136 pages=151 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5811,7 +5673,6 @@ Le montant de l'allocation de retour à l'emploi est de 0,2 M€ en 2021.
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 S'agissant des principaux facteurs d'évolution de la masse salariale, le détail de certains montants est le suivant :
 
@@ -5858,7 +5719,6 @@ Le recrutement de profils spécialisés et plus expérimentés explique notammen
 Le montant exécuté en 2021 des mesures catégorielles s'élève à 0,10 M€ et se compose principalement de la mise en œuvre du protocole "Parcours professionnels, carrières et rémunérations".
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 153 -->
 
 <!-- tableau id=p153-t184 pages=153 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -5875,7 +5735,6 @@ Le montant exécuté en 2021 des mesures catégorielles s'élève à 0,10 M€ e
 Les dépenses d'action sociale hors titre 2 se sont élevées à 0,18 M€ en AE et CP. La rubrique prévention/secours concerne notamment des actions de prévention liées à la qualité de vie au travail réalisées à l'initiative de la CNIL.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -5911,7 +5770,6 @@ Les dépenses d'action sociale hors titre 2 se sont élevées à 0,18 M€ en AE
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 155 -->
 
 \1. Consommation sur engagements antérieurs
 
@@ -5926,7 +5784,6 @@ En 2021, la consommation totale des CP hors titre 2 du programme 308 s'est élev
 Les engagements non couverts par des paiements au 31 décembre 2021 s'élèvent à 3,53 M€. La CNIL (1,19 M€), le Contrôleur général des lieux de privation de liberté (1,06 M€) et le Défenseur des droits (0,91 M€) représentent 89 % de ce montant de restes à payer.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -5967,7 +5824,6 @@ Concernant les dépenses hors titre 2, l’exécution atteint 3,75 M€ en AE (l
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 157 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6000,7 +5856,6 @@ Les dépenses d’investissement de la CNIL se sont élevées à 0,14 M€ en A
 Les dépenses d’intervention de la CNIL se sont élevées à 6 000 € en AE et en CP et correspondent au versement de la subvention à l’Association francophone des autorités de protection des données personnelles (AFAPDP) en tant que partenaire privilégié pour la promotion des données personnelles dans l’espace francophone.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p158-t161 pages=158 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Conseil supérieur de l'audiovisuel
@@ -6036,7 +5891,6 @@ A ces quatre missions s’est récemment ajoutée celle de superviser les platef
 - la loi n° 2021-1109 du 24 août 2021 confortant le respect des principes de la République, qui impose aux plateformes de contenus en ligne des obligations procédurales et de moyens de lutte contre les contenus haineux en ligne, dont elle confie la supervision au régulateur.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 159 -->
 
 <!-- tableau id=p159-t152 pages=159 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6073,7 +5927,6 @@ Le Conseil veille à l’optimisation de son organisation et de ses procédures 
 Toutefois, son budget de fonctionnement est contraint par les dépenses immobilières (loyers et charges du siège à Paris et des comités territoriaux de l’audiovisuel de métropole et d’outre-mer, travaux et services aux bâtiments), qui représentent près de 50 % des dépenses de fonctionnement en 2021.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 A cela, s’ajoutent les dépenses liées au pilotage et à la gestion de la logistique (fonctionnement courant, déplacements du personnel, équipement, etc.), aux ressources humaines (remboursement d’emplois mis à disposition, formation professionnelle, etc.) et à la communication, information et relations publiques. Ces dépenses, en baisse depuis plusieurs années, représentent désormais moins de 25 % du total des dépenses de fonctionnement. Cette baisse est notamment liée à la mise en œuvre d’une politique d’optimisation et de rationalisation de l’achat, qui se traduit, entre autres, par un taux de rattachement aux marchés mutualisés de 69 % en 2021 contre 66 % en 2020.
 
@@ -6107,7 +5960,6 @@ Le CGLPL a pour mission de s’assurer du respect des droits fondamentaux des pe
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 161 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6139,7 +5991,6 @@ L’action 06 retrace les moyens de trois autorités indépendantes : la Commiss
 ##### 1. Commission d’accès aux documents administratifs
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 La Commission d’accès aux documents administratifs (CADA), créée par la loi n° 78-753 du 17 juillet 1978, est une autorité administrative indépendante qui a pour mission de veiller au respect de la liberté d’accès aux documents administratifs et aux archives publiques, ainsi qu’à l’application du chapitre II de la loi du 28 décembre 2015 relative à la réutilisation des informations publiques.
 
@@ -6180,7 +6031,6 @@ L’action de la CNCDH s’inscrit dans une quadruple mission :
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 163 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6199,7 +6049,6 @@ Le montant des dépenses de fonctionnement de la CADA est légèrement supérieu
 ##### Comité consultatif national d'éthique pour les sciences de la vie et de la santé (CCNE)
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 La consommation du CCNE est légèrement supérieure aux crédits ouverts en LFI en raison notamment du financement du Comité national pilote d'éthique du numérique. Elle a été couverte par la réserve pour aléas de gestion constituée au niveau du programme.
 
@@ -6225,7 +6074,6 @@ Le Défenseur des droits a pour mission la défense des droits des usagers des s
 Le Défenseur des droits est assisté de trois adjoints désignés, sur sa proposition, par le Premier ministre. L’un reprend le titre de « Défenseur des enfants », le deuxième est chargé de la déontologie dans le domaine de la sécurité, le troisième de la lutte contre les discriminations. Il s’appuie sur trois collèges qu’il préside.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 165 -->
 
 <!-- tableau id=p165-t183 pages=165 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6262,7 +6110,6 @@ Les dépenses de fonctionnement de l’institution, de 7,1 M€ en AE et en CP e
 - Accueil du public : dépenses de fonctionnement courant non mutualisées avec les services du Premier ministre, notamment la gestion de la plateforme téléphonique de l’institution (numéro 09 69 39 00 00) et du service courrier ; celles des locaux occupés par les agents de l’institution affectés en région ainsi que celles de la nouvelle plateforme anti-discriminations (39 28), pour un montant global de 1,1 M€ en AE et 1 M € en CP ;
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 - Ressources humaines : remboursements des mises à disposition d’agents de droit privé par des caisses d’assurance et de retraite, au financement du programme « Jeunes ambassadeurs des droits de l’enfant – JADE » assuré par une centaine de jeunes en service civique, et au versement des gratifications des stagiaires (0,6 M€ en AE et 0,7 M€ en CP) ;
 
@@ -6304,7 +6151,6 @@ La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique a 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 167 -->
 
 La dotation 2021 effectivement déléguée en HT2 est de 2,53 M€ en AE et de 2,39 M€ en CP, compte tenu de la réserve de précaution (-0,1 M€ en AE et -0,1 M€ en CP) et d’une réserve additionnelle pour aléas de gestion opérée par le responsable de programme (-0,05 M€ en AE et -0,05 M€ en CP), non déléguée à la HATVP.
 
@@ -6329,7 +6175,6 @@ Le montant de 45 240 € inscrit en LFI correspond à une licence informatique 
 Le montant de 282 € exécuté en dépenses d'intervention (soit 400 dollars canadiens) concerne le paiement de la cotisation annuelle de la HATVP au réseau francophone d’éthique et de déontologie parlementaires, dont le siège social est situé au Canada.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection des droits et libertés Programme n° 308 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p168-t161 pages=168 -->
 - **Titre** : ACTION 12 – Commission nationale de contrôle des techniques de renseignement
@@ -6365,7 +6210,6 @@ Le poste de dépenses dédié à la prise en charge des déplacements des membre
 L’activité de contrôle a priori, à laquelle la priorité est donnée durant les épisodes de reprise épidémique, s’est poursuivie normalement de sorte qu’aucune réduction des dépenses courantes n’est à signaler.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Protection des droits et libertés Programme n° 308 169 -->
 
 <!-- tableau id=p169-t188 pages=169 -->
 - **Titre** : ACTION 13 – Commission du secret de la Défense nationale
@@ -6403,7 +6247,6 @@ L’essentiel des dépenses de fonctionnement consiste en un remboursement aux s
 # PROGRAMME 359 : Présidence française du Conseil de l'Union européenne en 2022
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6434,7 +6277,6 @@ L’année 2021 a été une année de préparation centrée sur quatre grandes p
 ##### 1° Labelliser et programmer les événements
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Présidence française du Conseil de l'Union européenne en 2022 Bilan stratégique Programme n° 359 173 -->
 
 - Le SGPFUE a instruit et labellisé près de 400 événements au titre des activités obligatoires de la Présidence ou des activités à l’initiative propre de la Présidence. Les budgets ont été répartis par ministère en février dernier puis ajustés lors des comptes rendus de gestion de mai et septembre 2021.
 
@@ -6469,7 +6311,6 @@ L’année 2021 a été une année de préparation centrée sur quatre grandes p
 - La conception et la mise en production du site Internet ainsi que la validation et la traduction des contenus sont également prises en charge par le SGPFUE.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6516,7 +6357,6 @@ La cible est d’atteindre un taux de satisfaction de 4,5/5. Ce taux est légèr
 Les crédits du Programme 359 sont majoritairement programmés – hormis les dépenses de l’action 3 – par événement sous forme d’un axe « projets analytiques ministériels » (PAM), créé dans Chorus. Cette structuration permet de suivre les dépenses événement par événement.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Présidence française du Conseil de l'Union européenne en 2022 Objectifs et indicateurs de performance Programme n° 359 175 -->
 
 Le nombre de participants est évalué à partir du nombre de délégués et journalistes accrédités. Les autres personnes accréditées (organisation, etc.) ne sont pas prises en compte.
 
@@ -6525,7 +6365,6 @@ La cible est de ne pas dépasser un coût moyen par participant de 2000 €. Le
 Le nombre de participants n’est pas connu avec précision pour tous les événements mais est estimé à 20  750.  Pour un budget de 39,7 M€, le coût moyen par participant s’élève à 1 913 €.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -6568,7 +6407,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Présidence française du Conseil de l'Union européenne en 2022 Présentation des crédits et des dépenses fiscales Programme n° 359 177 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6621,7 +6459,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p178-t261 pages=178 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -6654,7 +6491,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Présidence française du Conseil de l'Union européenne en 2022 Présentation des crédits et des dépenses fiscales Programme n° 359 179 -->
 
 <!-- tableau id=p179-t136 pages=179 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -6683,7 +6519,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -6712,7 +6547,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 L’exécution par ministère se répartit comme suit :
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 181 -->
 
 <!-- tableau id=p181-t494 pages=181 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -6733,7 +6567,6 @@ La loi de finances rectificative n° 2021-953 du 19 juillet 2021 a minoré de 0,
 Le programme a bénéficié d’un virement entrant du SGAE de 0,6 M€ destiné à couvrir les dépenses du pôle communication. Un montant de 2,4 M€ a été transféré au programme 105 du MEAE pour le financement d’une partie des travaux et des dépenses d’équipement engagés des locaux de la Représentation permanente de la France à Bruxelles, dans le cadre de la Présidence française du Conseil de l’Union européenne.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2021 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -6753,7 +6586,6 @@ Un fonds de concours de 35 000 euros au profit du ministère de l'Enseignement s
 Les crédits mis en réserve ont été minorés en gestion par une annulation de 0,7 M€ en AE et CP par la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 183 -->
 
 <!-- tableau id=p183-t176 pages=183 -->
 - **Titre** : Dépenses pluriannuelles Suivi des crédits de paiement associés à la consommation des autorisations d'engagement (hors titre 2)
@@ -6787,7 +6619,6 @@ Les crédits mis en réserve ont été minorés en gestion par une annulation de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -6824,7 +6655,6 @@ Cette action regroupe les crédits destinés aux manifestations imposées par le
 Cette action regroupe les crédits destinés au financement des manifestations correspondant à des initiatives particulières de la présidence de la République et des différents ministères pendant le semestre de la présidence française.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 185 -->
 
 <!-- tableau id=p185-t152 pages=185 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6868,10 +6698,8 @@ Les consommations de 2021 ont permis la mise en place des principaux outils inte
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 Justification au premier euro PLR 2021 -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Présidence française du Conseil de l'Union européenne en 2022 Justification au premier euro Programme n° 359 187 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

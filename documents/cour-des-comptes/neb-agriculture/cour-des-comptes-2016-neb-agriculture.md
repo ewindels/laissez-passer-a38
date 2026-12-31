@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Agriculture, alimentation, forêt et affaires rurales
 
@@ -45,7 +44,6 @@ errata: []
 ###### 1 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 37
 
@@ -60,7 +58,6 @@ errata: []
 - Anses
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 5 -->
 
 ## Synthèse
 
@@ -77,7 +74,6 @@ La mission rémunère 12 606 ETPT sous plafond (LFI 2016) et finance 10 opérate
 Comme en 2015, l’exécution 2016 de la mission AAFAR a été particulièrement tendue : les crédits consommés ont en effet été très supérieurs aux crédits ouverts en LFI (+ 19 % en ce qui concerne les AE et + 16 % en ce qui concerne les CP) ce qui a nécessité l’ouverture de 886 M€ d’AE et 688 M€ de CP en LFR de fin d’année. Cette sur-exécution massive s’explique par une programmation initiale peu sincère et d’autant plus insoutenable que les crédits ouverts en LFI sont en forte diminution par rapport à 2015. Cette baisse s’explique notamment par l’absence de budgétisation de certaines lignes (FNGRA, refus d’apurement, fonds d’allègement des charges) ou par des sous-budgétisations importantes sur d’autres lignes (dépenses sanitaires, TO-DE, intervention des offices). Le programme 154 à lui seul a dépassé la LFI de 459 M€ en AE et 399 M€ en CP. Des difficultés de trésorerie ont en outre conduit au report de certaines dépenses en fin d’exercice, voire sur 2017.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’exécution 2016 diminue très sensiblement par rapport à 2015 (-19,3 % en AE et – 21 % en CP) mais ces évolutions sont artificielles. Elles s’expliquent en effet par le paiement anticipé, fin 2015, de la tranche 2016 des refus d’apurement (300 M€) et par le report sur 2017 de plusieurs dépenses d’intervention (dont 256 M€ pour l’ICHN). Ces différents éléments remettent à la fois en cause le principe d’annualité et de sincérité. La soutenabilité de la mission est donc à retrouver.
 
@@ -92,7 +88,6 @@ Ces montants sont en augmentation sensible depuis 2014, même si les décisions 
 Les dépenses d’intervention de la mission s’élèvent à 1 218,2 Md€ en AE et à 1 065,6 M€ en CP, soit 34 % de l’ensemble des crédits. Si ces dépenses sont en diminution de près de 27 % par rapport à 2015, cette baisse s’explique en grande partie par des reports sur 2017 de plusieurs dépenses. Le programme 154 connaît tout de même une exécution tendue, avec un dépassement de la LFI de 33 % en AE et 32 % en CP. Elle s’explique notamment par la poursuite et le renforcement du plan de soutien à l’élevage et du pacte de consolidation et de refinancement des exploitations agricoles, qui n’avaient pas fait l’objet d’ouvertures de crédits en LFI. Comme en 2015, le FNGRA n’a pas non plus fait l’objet d’ouvertures de crédits en LFI, et a été sollicité à hauteur de 81 M€. Enfin, le dispositif d’allègements de charges pour les travailleurs occasionnels – demandeurs d’emploi (TO-DE) poursuit son dérapage, avec une consommation de 470 M€ contre 391 M€ ouverts en LFI. Les difficultés de pilotage du TO-DE pèsent lourdement sur la mission
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 7 -->
 
 ##### Une hausse des dépenses de fonctionnement des opérateurs
 
@@ -113,14 +108,12 @@ Recommandation n°1 : Inscrire en lois de finances initiales les décisions de r
 Recommandation n°2 : Réviser les modalités d’évaluation des dispositifs d’allègements de charge et procéder à un rebasage du dispositif TO-DE.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Recommandation n° 3 : Généraliser l’évaluation des dépenses fiscales et tirer les conséquences de ces évaluations (recommandation réitérée).
 
 Recommandation n°4 : Adopter une programmation budgétaire qui n’anticipe pas la levée de la réserve de précaution (recommandation réitérée).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 9 -->
 
 ## Sommaire
 
@@ -145,7 +138,6 @@ A. Le suivi des recommandations formulées au titre de 2015... 38 B. Récapitula
 gestion 2016 ......................................................................... 38
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t144 pages=10 -->
 |  |
@@ -168,7 +160,6 @@ Les crédits de la mission ne représentent qu’une part minoritaire des concou
 La réforme de la politique agricole commune a permis à la mission de réaliser des économies, par la prise en charge par le budget européen de certains dispositifs et une amélioration des taux de cofinancement communautaire pour d’autres. La mission reste toutefois marquée par l’occurrence de crises, qui continuent de peser sur son exécution : crise de l’élevage (renforcement du plan de soutien à l’élevage en janvier 2016), crises sanitaires (influenza aviaire, FCO) ou crise climatique (sécheresse, inondations). L’équilibre de la mission est également lourdement impacté par les refus d’apurement, en particulier par la décision ad hoc 47 qui a contraint la France à rembourser 1 078 M€ entre 2015 et 2017.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 11 -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -198,7 +189,6 @@ La baisse des ouvertures de crédits est plus notable sur le programme 154, qui 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Cette tendance ne s’explique que très marginalement par une évolution dans le périmètre de la mission (2,5 M€ d’AE et de CP en 2016). Par ailleurs, seule une très faible part de cette baisse s’explique par des économies structurelles et pérennes : si c’est le cas de la diminution des moyens alloués aux opérateurs (-16 M€ pour le programme 154 et -1,2 M€ sur le 206) ou de l’économie réalisée sur les aides à l’assurance récolte en raison du rehaussement des taux de cofinancement européens (-24,3 M€), le solde s’explique majoritairement par des économies non reconductibles ou des sous-budgétisations manifestes (cf infra).
 
@@ -215,7 +205,6 @@ C’est également le cas du FNGRA, qui depuis plusieurs années n’est pas abo
 [^1]: 1 La majorité des contrats devaient être engagée dès 2015 en première année de la programmation 2015-2020 du développement rural, après une fin en 2014 de tous les contrats MAE (dernière année de la programmation précédente).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 13 -->
 
 D’autres dépenses ont en outre fait l’objet d’une budgétisation initiale contestable, avec des enveloppes en AE et CP manifestement sous estimées. C’est principalement le cas sur le programme 154, pour lequel le contrôleur budgétaire et comptable ministériel (CBCM) avait émis un avis défavorable en raison de son caractère non soutenable. Sur ce programme, et avant même les annonces relatives au plan de soutien à l’élevage de janvier 2016, les impasses identifiées se montaient à 732 M€ d’AE et 794 M€ de CP.
 
@@ -224,7 +213,6 @@ La programmation du 206 a également reçu un avis défavorable, les impasses bu
 [^2]: 2 Voir rapport décret d’avance 2016.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### 1.2 Une gestion infra-annuelle très tendue
 
@@ -256,7 +244,6 @@ Les points de tension concernent en particulier le programme 154, dont la progra
 [^3]: 3 Cette baisse a été compensée à la CNAM par un relèvement du taux de TVA affecté à cette caisse (passé de 7,19 à 7,49 % en LFR pour 2016). Cette compensation sera rattachée à la mission AAFAR (nouveau programme 149, qui fusionnera les programmes 149 et 154 actuels) en 2017.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 15 -->
 
 Les annonces intervenues en cours de gestion, notamment la poursuite du plan de soutien à l’élevage (janvier 2016), le pacte de consolidation et de refinancement des exploitations agricoles (octobre 2016), les mesures d’indemnisation de la FCO ou de l’influenza aviaire (automne 2016) ainsi que le règlement des refus d’apurement ont contribué à une sur-exécution de 458,8 M€ d’AE et 399,1 M€ de CP. Les risques de dérapage se sont matérialisés sur les dispositifs sous-budgétisés, notamment le TO-DE (+79 M€ en AE et CP) et, a fortiori, sur ceux qui n’avaient pas été budgétisés (mesures contre l’influenza aviaire, FNGRA, fonds d’allègement des charges et refus d’apurement, y compris les nouvelles décisions notifiées en 2016).
 
@@ -271,7 +258,6 @@ La mise en réserve a été calculée en appliquant les taux de droit commun. Qu
 [^4]: 4 Programme 154 : actions internationales, politique de la qualité, formation et information des syndicats agricoles, autres soutiens aux syndicats et PMPOA (en AE) et exonération partielle de gel pour les Offices intervention ; programme 215 : gestion immobilière de l’administration centrale et des services déconcentrés, actions sanitaires et sociales, formation continue des services déconcentrés et frais judiciaires, exonération partielle pour l’INFOMA.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 \154. Le programme 215 a quant à lui bénéficié d’une levée de la réserve de précaution, à hauteur de 0,73 M€ et de 2,87 M€ pour les crédits de titre 2 (soit 100 %).
 
@@ -296,7 +282,6 @@ Le programme 206 a bénéficié de plusieurs ouvertures de crédits en décret d
 Le schéma de fin de gestion a également été caractérisé par des difficultés de trésorerie du programme 154. Le financement des impasses les plus urgentes (FAC, dépenses d’intervention au titre de l’influenza aviaire, FNGRA et apurements communautaires) n’a pu être assuré que grâce au surgel d’autres dispositifs en début d’exercice, et dont les lignes n’ont été reconstituées qu’en LFR (TO-DE et ICHN)5.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 17 -->
 
 ### 1.3 Une diminution artificielle de la dépense
 
@@ -315,7 +300,6 @@ La trajectoire fixée par la loi de programmation des finances publiques (LPFP) 
 [^5]: 5 La totalité des crédits TO/DE a ainsi été bloquée de facto et consommée pour payer les dépenses liées à la crise aviaire, au FNGRA sécheresse ou au FAC. Une partie des crédits ICHN a été mobilisée pour le financement des mesures agro-environnementales et la 1ère tranche des refus d’apurements communautaires. Ces deux lignes de crédits ont été reconstituées par la LFR de fin d’année, dont une partie des ouvertures (197,7 M€ en AE) ont été maintenues sur le programme en fin de gestion et reportées sur 2017 au titre du paiement de l’ICHN.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 0,24 Md€ au titre du CAS pension et 0,02 Md€ au titre des fonds de concours et attributions de produit, soit 2,90 Md€) dépasse donc la norme de dépense de 3,6 %. Cette exécution ne tient toutefois pas compte des reports de charges sur 2017 ou des charges payées par anticipation en 2015.
 
@@ -341,7 +325,6 @@ La soutenabilité de la mission AAFAR est très largement obérée par les impas
 À court terme, les reports de charge de 2016 sur 2017 apparaissent les plus importants sur les programmes 154 et 206. Ils font peser un risque d’insoutenabilité immédiat sur ces programmes pour l’exercice 2017. En ce qui concerne le 154, à des reports de charges devenus récurrents (Indemnité viagère de départ pour 25,1 M€6 ; TO-DE pour 79,4 M€7) s’ajoutent de nouveaux reports qui sont la conséquence de l’exécution 2016 tendue. Ces nouveaux reports s’établissent à 152,9 M€ d’AE (36 M€ au 6 Le paiement de l’IVD entraîne un report de charge devenu structurel : en 2016, un montant de 27.38 M€ a été versé par l’ASP à la CCMSA. Au vu des dépenses estimées pour 2016 par la MSA (soit 24,89 M€) et du report de charges 2015 sur 2016 (soit, 27,6 M€), le report estimé de 2016 sur 2017 s’élève à 27,5 M€. 7 Dette du MAAF envers la MSA au 31/12/2016. Le montant au titre de 2015 était de 74,3 M€.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 19 -->
 
 titre de l’influenza aviaire, 49,9 M€ au titre de la crise laitière, 48 M€ au titre des MAEC ou 15 M€ au titre de la FCO). Ces AE ouvertes en 2016 n’avaient pas fait l’objet d’ouvertures de CP : ce report transfère donc les impasses sur 2017. Il faut enfin noter le report de charge concernant l’ICHN (256 M€ en AE et CP) mais dont les crédits ont été surgelés en 2016 et reportés sur 2017. Concernant le programme 206, les reports de charge s’établissent à 14,8 M€ en AE et 17,6 M€ en CP. Ils sont principalement la conséquence de l’évolution des estimations de dépenses liées aux mesures sanitaires au cours du dernier trimestre 2016.
 
@@ -364,7 +347,6 @@ titre de l’influenza aviaire, 49,9 M€ au titre de la crise laitière, 48 M�
 Le montant des charges à payer concerne particulièrement, quant à lui, les programmes 149 et 154 :
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t193 pages=20 -->
 - **Titre** : Tableau n° 5 : État des charges à payer au 31/12/2016
@@ -379,7 +361,6 @@ Le montant des charges à payer concerne particulièrement, quant à lui, les pr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 21 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -394,7 +375,6 @@ L’enveloppe de crédits de titre 2 n’a pas non plus été respectée, puisqu
 [^8]: 8 Plan initié à la suite du refus d’apurement communautaire, qui visait notamment à revoir les modalités d’attribution des aides surfaciques (révision du registre parcellaire graphique, etc.). 9 Soit 28 ETPT, auxquels s’ajoutent 480 ETPT pour le plan FEAGA et 45 ETPT pour la lutte contre l’épizootie d’influenza aviaire, soit un total de 553 ETPT en 2016. En 2015, 46 ETPT ont été transférés d’autres programmes, auxquels s’ajoutent 340 ETPT ouverts en LFR au titre du plan FEAGA, soit un total de + 386 ETPT.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La seule masse salariale s’établit à 647 M€, soit une hausse de 23,6 M€. Celle-ci s’explique notamment par un GVT positif (8,2 M€) et par des mesures diverses (24,6 M€) dont le financement des retraites vétérinaires (14,2 M€) ou les moyens complémentaires pour le traitement des dossiers PAC (11 M€). Les mesures générales ont concerné la hausse du point d’indice pour 1,5 M€ et la garantie individuelle du pouvoir d'achat (GIPA) pour 0,4 M€.
 
@@ -417,7 +397,6 @@ Les dépenses de fonctionnement sont en augmentation sensible par rapport à 201
 [^10]: 10 Hors refus d’apurement, les dépenses de fonctionnement représentent respectivement 2,2 et 1,1 % des crédits ouverts en LFI sur les programmes 149 et 154.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 23 -->
 
 Sur le programme 215, les dépenses de fonctionnement s’élèvent à 80,5 M€ en AE et 84 M€ en CP (soit 91 % des crédits). Si les crédits de fonctionnement sont en diminution depuis 2013, les AE augmentent légèrement en 2016 (+2,8 %) même si les CP baissent de 1 %11.
 
@@ -430,7 +409,6 @@ Les dépenses d’intervention se montent à 1 218,2 M€ AE et 1 065,6 M€ en 
 [^11]: 11 Cette augmentation des AE et moindre diminution des CP s’explique principalement par le versement d’une SCSP à INFOMA, qui n’avait pas été effectué en 2015 (1,3 M€ en AE et CP). À périmètre constant, les AE augmentent de 1,2 % et les CP diminuent de 2,4 % par rapport à 2015.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t193 pages=24 -->
 - **Titre** : Tableau n° 7 :  Dépenses d’intervention par catégorie (en M€)
@@ -453,7 +431,6 @@ A l’inverse, plusieurs sous-actions présentent une augmentation très importa
 [^12]: 12 Les crédits ont été engagés et payés en 2015, cf. partie I. 13 Annonces de juillet 2015 puis janvier 2016 pour le plan de soutien à l’élevage et annonces du 4 octobre 2016 pour le pacte de consolidation et de refinancement.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 25 -->
 
 Les autres dépenses discrétionnaires sont en baisse de 22 % par rapport à 2015.
 
@@ -468,7 +445,6 @@ Si ces dépassements s’expliquent par les mesures annoncées en janvier puis e
 [^14]: 14 Il s’agit uniquement des mesures d’intervention au sein des foyers d’influenza aviaire ou de FCO, l’indemnisation économique des filières hors foyer étant prise en charge par le 154. 15 Exclusion des entreprises de travaux agricoles et des entreprises de travaux forestiers, impact du CICE.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les autres programmes de la mission présentent une exécution plus favorable, malgré le contexte sanitaire dégradé. Les dépenses d’intervention du programme 149 baissent significativement17. Celles du programme 206 passent de 65,1 M€ en 2013 à 51,2 M€ en 2015. Ces dépenses restent marginales sur le programme 215 (3,1 M€).
 
@@ -491,7 +467,6 @@ Au niveau de la mission, l’exécution est marquée par des écarts importants 
 [^16]: 16 79,4 M€ au 31/12/2016. 17 Baisse des crédits liés au plan chablis Klaus et de l’investissement forestier.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 27 -->
 
 ### 2.5 Le financement des opérateurs
 
@@ -521,7 +496,6 @@ Sur le programme 154, les versements de SCSP diminuent de 4 % par rapport à 201
 [^18]: 18 Consécutive à la situation moins défavorable du marché du bois en 2016.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La SCSP de l’ASP, plus gros opérateur du programme 154, est stable entre 2015 et 2016 à 104,6 M€. L’opérateur a en effet pu mobiliser un reliquat de trésorerie (2,2 M€) pour le financement des besoins relatifs à la campagne de contrôles 2016, ce qui n’a pas nécessité le versement d’une subvention exceptionnelle à ce titre. L’ASP est fortement mobilisée par la mise en œuvre du plan FEAGA et avait reçu un versement complémentaire de 2,1 M€ en 2015. En 2016, une subvention d’investissement de 10,2 M€ a été versée, dont 2,6 M€ au titre de la mise en œuvre de la nouvelle PAC et 7,6 M€ pour la mise en œuvre de la nouvelle programmation 2014-2020 du FEADER.
 
@@ -536,7 +510,6 @@ Le plafond d’emploi des opérateurs de la mission est fixé à 14 635 ETPT en 
 [^19]: 19 La baisse de la SCSP versée à FAM est toutefois à nuancer : elle est principalement liée au transfert des crédits FEAD du programme 154 vers le programme 304. Un montant de 3,6 M€ hors fonctionnement global a en outre été versé à l’opérateur au titre du service de l’équarrissage. La diminution de la SCSP de l’IFCE s’explique quant à elle par une annulation de 6 M€ de crédits en gestion. 20 Dont -27 de restitution de CDD rénovation thermique. Les effectifs de l’ASP augmenteront toutefois de 177 ETPT hors plafond pour cause de report de la campagne de contrôles 2015 sur 2016.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 29 -->
 
 <!-- tableau id=p029-t203 pages=29 -->
 - **Titre** : Tableau n° 10 :  Plafond d’emploi des opérateurs de la mission
@@ -565,7 +538,6 @@ Après s’être stabilisées en 2015, les dépenses de fonctionnement des opér
 [^21]: 21 Réintégration dans les charges de l’établissement des indemnités journalières de sécurité sociale (compensé par une recette supplémentaire de 1 M€). 22 Forte hausse de 13 % pour l’ASP, hausse de 3 à 6 % pour l’Anses, l’IFCE, l’INAO, l’ODEADOM, l’Agence Bio et l’ASP voient leurs dépenses de fonctionnement progresser entre 2014 et 2015. A l’inverse, les dépenses de fonctionnement du CNPF diminuent de 12 %, et celles de l’IFCE de 6 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 2.5.3 Des opérateurs bien suivis mais des points de vigilance qui demeurent
 
@@ -586,7 +558,6 @@ Par ailleurs, les difficultés de trésorerie du programme 154 (cf. supra) se so
 [^23]: 23 Organisation de pré-conseil d’administration, transmission par les opérateurs de leur balance comptable à la fin de chaque mois.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 31 -->
 
 ### 2.6 Les programmes d’investissement d’avenir
 
@@ -603,7 +574,6 @@ Les dépenses fiscales de la mission AAFAR représentent 8,6 % du nombre de disp
 [^24]: 24 Cette convention détermine notamment les dispositions financières et comptables qui portent sur les informations de l’Etat relativement aux prévisions de décaissement des fonds par FAM, l’organisation comptable de FAM pour ces fonds ainsi que les processus d’évaluation. 25 PAP 2017. 26 « Amortissement exceptionnel des bâtiments d’élevage ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les différents dispositifs présentent des dynamiques hétérogènes. Sur le programme 154, la dépense fiscale « biocarburants » est en cours d’extinction : elle était passée de 260 M€ en 2013 à 100 M€ en 2015 et qui disparaît en 2016. De même, la déduction spécifique à l’investissement, réformée en LFI 2012 et qui était passée de 150 à 100 M€ entre 2014 et 2015 devrait à nouveau fortement diminuer (chiffrage encore non connu). A l’inverse, les dépenses fiscales liées aux taux réduits ou remboursements de TICPE ou de TIC demeurent dynamiques27 : ces deux dépenses représentent 1 985 M€ en 2016, le remboursement partiel de TIC passant de 103 à 150 M€ entre 2015 et 201628. L’exonération de certaines coopératives du paiement de l’IS augmente tendanciellement depuis 2011 mais se stabilise désormais (40 M€ jusqu’en 2011, 210 M€ en 2016).
 
@@ -616,7 +586,6 @@ Il en va de même pour plusieurs dépenses fiscales rattachées au programme 149
 [^27]: 27 Taux réduit de taxe intérieure de consommation sur le gazole sous condition d’emploi : 1 835 M€ ; Remboursement partiel en faveur des agriculteurs de la taxe intérieure de consommation sur les produits énergétiques : 150 M€. 28 Augmentation du taux de remboursement afin de compenser la montée en puissance de la contribution énergie-climat depuis 2015.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 33 -->
 
 ##### 2.7.2 Des évaluations partielles et peu suivies d’effets
 
@@ -629,7 +598,6 @@ Trois dispositifs ont donc fait l’objet d’évaluations en 2016 contre sept e
 [^29]: 29 Dans les PAP ou le tome II du rapport sur l’évaluation des voies et moyens. 30 Notamment suppression pour les propriétaires forestiers de l’obligation de fournir annuellement une attestation d’assurance tempête ou possibilité d’affecter une partie des fonds au financement d’un document de gestion durable dans la limite de 30 % des sommes déposées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -648,7 +616,6 @@ Ceci renforce en outre son insoutenabilité structurelle, relevée par le CBCM e
 Entre fin 2015 et fin 2016, la gestion des crédits de la mission a remis en cause le principe d’annualité.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 35 -->
 
 D’une part, des dépenses conséquentes relatives à la tranche 2016 des refus d’apurement (soit 300 M€) ont été anticipées en 2015 et payées en LFR de fin d’année, évitant qu’elles ne soient inscrites en LFI pour 2016.
 
@@ -665,7 +632,6 @@ L’évolution des crédits ouverts et exécutés entre 2015 et 2016 entraîne u
 Au-delà du taux de couverture des crédits, la maquette de performance de la mission AAFAR demeure perfectible. En dépit des évolutions intervenues en 2015, certains indicateurs apparaissent en effet trop peu élastiques aux actions et aux crédits de la mission. C’est principalement le cas des indicateurs relatifs au plan Ecophyto : au niveau de la mission, seulement 3,9 M€ du programme 206 sont consacrés au financement du plan. Si la mission rémunère une vingtaine d’ETPT en charge de ce programme, l’essentiel de son financement n’est en effet pas rattaché à la mission AAFAR mais provient de la redevance sur les pollutions diffuses, perçue par les agences de l’eau. La pertinence du rattachement de l’indicateur « Nombre de doses unités de pesticides » à la mission, et en particulier au programme 206, est donc discutable.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Par ailleurs, si plusieurs indicateurs devenus sans objet ou dont la cible était atteinte de manière structurelle ont été supprimés au cours des années précédentes, ce n’est pas le cas de l’indicateur « Coût de gestion des aides PAC » alors que sa cible est atteinte depuis plusieurs exercices, et notamment en 2015 et en 201631.
 
@@ -680,12 +646,10 @@ Cette évolution est nettement moins favorable, sur le programme 206, pour l’i
 Il n’existe en outre pas de lien systématique entre la démarche de performance et la programmation budgétaire, notamment sur le programme 154 dont la répartition des crédits présente peu de marges de redéploiement. En 2016 comme au cours des exercices précédents, l’exploitation de la mesure de la performance (RAP) consiste essentiellement à réviser les objectifs et les évolutions en matière de 31 Cible de 5,5 %, atteinte depuis 2012 au moins.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 37 -->
 
 budgétisation demeurent à la marge. Une exception concerne toutefois le programme 206, puisque le renforcement de 60 ETPT pour les activités d’inspection et de contrôle s’articule avec les indicateurs relatifs aux taux de suivi des établissements agréés ou aux taux de « re-contrôles suite à mise en demeure ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -708,12 +672,10 @@ Recommandation n°2 : Réviser les modalités d’évaluation des dispositifs d�
 Recommandation n° 3 : Généraliser l’évaluation des dépenses fiscales et tirer les conséquences de ces évaluations (recommandation réitérée).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 39 -->
 
 Recommandation n°4 : Adopter une programmation budgétaire qui n’anticipe pas la levée de la réserve de précaution (recommandation réitérée).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Les refus d’apurement communautaires
 
@@ -728,7 +690,6 @@ Lorsque, à l’issue de ses contrôles, la Commission estime que les paiements 
 La plupart du temps, les services de la Commission se rendent sur place afin de vérifier le fonctionnement des systèmes de gestion et de contrôle. La Commission fait ensuite part de ses observations à l’État membre en cause. Un échange d’informations, suivi d’une réunion bilatérale, intervient alors entre cet État et la Commission. Un État membre peut, avant l’adoption de la décision d’apurement de conformité, soumettre toute correction importante à un organe de conciliation, qui tente de rapprocher les positions de la Commission et de l’État membre. La Commission peut accepter ou rejeter les propositions de l’organe de conciliation. La dernière étape de la procédure consiste en l’adoption d’une décision de la Commission, à laquelle les États membres peuvent s’opposer en formant un recours devant le Tribunal de première instance de l’Union européenne.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 41 -->
 
 Les organismes payeurs font l’avance des dépenses. Les dépenses réalisées par les organismes payeurs sont ensuite remboursées aux États membres par la Commission, tous les mois dans le cas du FEAGA, tous les trimestres dans celui du FEADER. Les corrections financières résultant de l’apurement de conformité sont imputées sur ces remboursements plusieurs années après l’irrégularité détectée, et elles sont imputées sur l’ensemble des dépenses remboursées à l’État-membre.
 
@@ -751,7 +712,6 @@ La tranche 2015 a été payée en LFR pour 2015, ainsi que la majeure partie (30
 Le montant du refus d’apurement communautaire engagé et payé en 2016 est de 357,55 M€ : ce montant intègre le reliquat de la tranche 2016 de la décision ad hoc 47 (59,4 M€) ainsi que trois nouvelles décisions notifiées en cours d’année et devenues exécutoires :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t194 pages=42 -->
 - **Titre** : Tableau n° 13 :  Refus d’apurement réglés en 2016

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -92,7 +91,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Avances aux collectivités territoriales 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -105,7 +103,6 @@ l’ordonnateur principal en est le ministre chargé de l’économie ;
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -141,7 +138,6 @@ l’ordonnateur principal en est le ministre chargé de l’économie ;
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Avances aux collectivités territoriales 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -167,7 +163,6 @@ L'équilibre du compte constaté en exécution diffère de celui prévu en LFI 2
 L'écart des recettes en exécution par rapport à celui prévu en LFI 2010 résulte d'un moindre niveau de recouvrement sur les titres courants d'impôts directs locaux dont le niveau des émissions s'est révélé plus faible en exécution, et d'un niveau de recouvrement plus important au niveau des recettes sur titres précédents d'impôts directs locaux. Ce surcroît de recouvrements est principalement lié au décalage de recouvrement en matière de taxe professionnelle 2009.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -189,7 +184,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Avances aux collectivités territoriales 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -209,7 +203,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -230,7 +223,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 832
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 15 -->
 
 ### PROGRAMME 832
 
@@ -246,7 +238,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -263,7 +254,6 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 En 2010, aucune avance n’a été octroyée au titre du programme 832.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie CRÉDITS DU PROGRAMME Programme n° 832 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -316,7 +306,6 @@ En 2010, aucune avance n’a été octroyée au titre du programme 832.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -353,7 +342,6 @@ En 2010, aucune avance n’a été octroyée au titre du programme 832.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie CRÉDITS DU PROGRAMME Programme n° 832 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -371,7 +359,6 @@ En 2010, aucune avance n’a été octroyée au titre du programme 832.
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -398,7 +385,6 @@ En 2010, aucune avance n’a été octroyée au titre du programme 832.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 832 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -415,7 +401,6 @@ En 2010, aucune avance n’a été octroyée au titre du programme 832.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -448,7 +433,6 @@ ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 
 ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -473,7 +457,6 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 Aucune avance n’a été octroyée au titre de l’année 2010. Aucune dépense n’a donc été réalisée en 2010 sur ce programme.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p024-t184 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -508,7 +491,6 @@ Aucune avance n’a été octroyée au titre de l’année 2010. Aucune dépense
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -559,7 +541,6 @@ Aucune avance n’a été octroyée au titre de l’année 2010. Aucune dépense
 # PROGRAMME 833
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 27 -->
 
 ### PROGRAMME 833
 
@@ -576,7 +557,6 @@ Aucune avance n’a été octroyée au titre de l’année 2010. Aucune dépense
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -615,7 +595,6 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 ### INDICATEUR 3.1 Écart entre le montant des avances versées par l’État aux collectivités et le montant des émissions sur rôles
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers CRÉDITS DU PROGRAMME Programme n° 833 organismes 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -652,7 +631,6 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -683,7 +661,6 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers CRÉDITS DU PROGRAMME Programme n° 833 organismes 31 -->
 
 <!-- tableau id=p031-t236 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -705,7 +682,6 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -732,7 +708,6 @@ Ce programme poursuit donc à la fois des objectifs de qualité de service et de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 833 organismes 33 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -753,7 +728,6 @@ Action n°01 (90,18%)
 Action n°02 (9,82%)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -772,7 +746,6 @@ ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, d�
 ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -805,7 +778,6 @@ Il convient d’observer qu’au titre d’un mois donné les versements d’ava
 Sur les dernières années, cet indicateur est relativement stable et se maintient à un bon niveau. En 2010, seuls 6 comptables sur les 100 concernés par le dispositif chaque mois ont connu un retard.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 2 : Mettre les avances sur TIPP à disposition des départements à une date certaine
 
@@ -836,7 +808,6 @@ Il convient d’observer, qu’au titre d’un mois donné, les versements d’a
 Sur les trois dernières années, cet indicateur est relativement stable. Quelques difficultés ont cependant été rencontrées en début de gestion 2010, ce qui n’a pas permis d’atteindre l’objectif visé. En effet, en janvier 2010, 9 départements sur 101 n’avaient pas reçu les avances de TIPP à la date prévue.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 37 -->
 
 ### OBJECTIF n° 3 : Assurer aux collectivités une recette certaine correspondant à la totalité des taxes et impositions directes locales émises au titre d’une année donnée
 
@@ -875,7 +846,6 @@ En conséquence, il existe un écart entre le montant des avances versées au 31
 Les résultats 2010 aboutissent à un écart de 7 924 997 €, en très nette amélioration par rapport à l’année précédente : les mandatements complémentaires à effectuer en 2011 au titre de l’exécution 2010 sont très nettement inférieurs à ceux qui demeuraient à réaliser début 2010 au titre de l’exercice 2009. Cette situation s’explique par un moindre niveau d’émissions de rôles à la fin de l’année 2010.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR 2010 -->
 
 <!-- tableau id=p038-t053 pages=38 -->
 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers |
@@ -905,7 +875,6 @@ Les résultats 2010 aboutissent à un écart de 7 924 997 €, en très nette am
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 39 -->
 
 <!-- tableau id=p039-t184 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -945,7 +914,6 @@ Les résultats 2010 aboutissent à un écart de 7 924 997 €, en très nette am
 Les décalages entre les AE engagés et les CP consommés, occasionnés notamment par les opérations de fin de gestion dues aux trop versés, ont été légèrement réduits par rapport à l’exercice précédent.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR 2010 -->
 
 <!-- tableau id=p040-t053 pages=40 -->
 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers |
@@ -990,7 +958,6 @@ Les crédits inscrits pour 2010 sur cette action constituent le support budgéta
 Les éléments de prévision des émissions d’impôts directs locaux pour 2010 sont fournis dans le cadre de l’évaluation des recettes de la section de compte ; la part des crédits correspondants aux remboursements et dégrèvements se trouve justifiée au programme 201 du budget général intitulé : « Remboursements et dégrèvements d’impôts locaux ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 41 -->
 
 <!-- tableau id=p041-t159 pages=41 -->
 - **Titre** : ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers

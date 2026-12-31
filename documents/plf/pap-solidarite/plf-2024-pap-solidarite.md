@@ -174,7 +174,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Solidarité, insertion et égalité des chances
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -195,7 +194,6 @@ Par ailleurs, le programme 304 porte une partie des crédits finançant le Pacte
 Dans ce cadre, le Gouvernement poursuit et accentue notamment son engagement en matière de lutte contre la précarité alimentaire et d’accès de tous à l’alimentation, par un renforcement des crédits du Programme « Mieux manger pour tous » dont le financement augmente de 10 M€ par an afin d’améliorer la qualité de l’offre d’aide alimentaire, de l’enrichir en fruits, légumes et légumineuses et produits sous label de qualité, et de réduire l’impact environnemental du système d’aide alimentaire en cohérence avec la loi Égalim.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Solidarité, insertion et égalité des chances Mission 9 -->
 
 Les contractualisations de l’État avec les départements seront poursuivies aussi bien dans le cadre de la stratégie nationale de prévention et de protection de l’enfance que de celui du Pacte des solidarités (également avec les Métropoles).
 
@@ -222,7 +220,6 @@ et qui entrera en vigueur au 1er décembre 2023, en sera l’une des composantes
 Le programme 124 « Conduite et soutien des politiques sanitaires et sociales » apporte aux services mettant en œuvre ces politiques publiques l’appui et les ressources humaines et matérielles nécessaires, qu’il s’agisse d’emplois, de moyens de fonctionnement courant, de systèmes d’information, de moyens immobiliers, de conseil juridique, de logistique, de documentation, ou encore d’études, de recherche et de statistiques, de communication, d’affaires internationales et européennes. Il centralise notamment l’ensemble des emplois et la masse salariale du ministère des solidarités, de l’autonomie et des personnes handicapées ainsi que du ministère de la santé et de la prévention.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité, insertion et égalité des chances Mission Présentation stratégique de la mission PLF 2024 -->
 
 Il porte aussi l’ensemble des moyens de fonctionnement et de soutien des administrations centrales et des cabinets ministériels du champ des affaires sociales et de la santé mais aussi, pour une part importante, du champ du travail de l’emploi et de l’insertion. Il porte également la subvention pour charges de service public versée aux 18 Agences régionales de santé, qui permet de financer (avec l’assurance maladie) les emplois, la masse salariale et le fonctionnement courant de ces opérateurs.
 
@@ -250,7 +247,6 @@ En outre, hors dépenses de personnel, le programme bénéficie d’une mesure n
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Solidarité, insertion et égalité des chances Mission 11 -->
 
 ##### OBJECTIF 2 : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins (P304)
 
@@ -278,7 +274,6 @@ En outre, hors dépenses de personnel, le programme bénéficie d’une mesure n
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -358,10 +353,8 @@ En outre, hors dépenses de personnel, le programme bénéficie d’une mesure n
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -435,10 +428,8 @@ En outre, hors dépenses de personnel, le programme bénéficie d’une mesure n
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -488,7 +479,6 @@ En outre, hors dépenses de personnel, le programme bénéficie d’une mesure n
 ##### MINISTRE CONCERNÉE : AURORE BERGÉ, MINISTRE DES SOLIDARITÉS ET DES FAMILLES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -523,7 +513,6 @@ Le Pacte se décline ainsi en cinq axes auxquels le programme 304 contribuera de
 Enfin, le Pacte inclura un plan spécifique à destination des territoires ultramarins.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Présentation stratégique Programme n° 304 19 -->
 
 ##### LA POLITIQUE D’AIDE ALIMENTAIRE
 
@@ -548,7 +537,6 @@ Le dispositif de protection juridique des majeurs vise à garantir aux 900 000 
 Pour outiller les acteurs, en complément du réseau d’information et de soutien aux tuteurs familiaux et de la mallette pédagogique existante, un site internet « protéger un proche » sera mis en ligne en octobre 2023. Pour les mandataires judiciaires à la protection des majeurs (MJPM), 2024 est la dernière année de déploiement du programme de transformation numérique (Mandoline) pour la dématérialisation des procédures administratives et financières et l’amélioration du pilotage. Enfin, suite à la création d’un diplôme national de licence professionnelle spécifique pour l’accès à l’exercice de mesures judiciaires de protection juridique, l’ouverture des premières sessions de formation aura lieu dès septembre 2024.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Inclusion sociale et protection des personnes Programme n° 304 Présentation stratégique PLF 2024 -->
 
 ##### PROTECTION ET ACCOMPAGNEMENT DES ENFANTS, DES JEUNES ET DES FAMILLES VULNÉRABLES
 
@@ -579,7 +567,6 @@ Enfin, identifiée comme politique prioritaire du gouvernement, déploiement des
 Face au vieillissement des travailleurs migrants, et en particulier des « Chibanis », dont certains résident en foyers de travailleurs migrants ou en résidences sociales, le législateur a souhaité sécuriser les droits sociaux des intéressés lorsqu’ils effectuent des séjours prolongés dans leur pays d’origine et faciliter les rapprochements familiaux. Modifiée plusieurs fois depuis sa création, cette aide a bénéficié d’une campagne d’information auprès des principaux intéressés et des acteurs du secteur en 2022 ; cela a permis une augmentation du nombre de bénéficiaires qui est amenée à se poursuivre au cours de l’année 2024.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Présentation stratégique Programme n° 304 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -604,7 +591,6 @@ Face au vieillissement des travailleurs migrants, et en particulier des « Chib
 ##### INDICATEUR 4.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -629,7 +615,6 @@ A partir du 1er janvier 2024, dans le cadre du Pacte des Solidarités, les commu
 Cet indicateur mesure le nombre d’élèves bénéficiaires de repas servis en cantines scolaires à 1 € ou moins, pour lesquels l’État verse une aide financière.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 23 -->
 
 #### INDICATEUR
 
@@ -668,7 +653,6 @@ La possibilité pour les communes de bénéficier d’une aide de 4 € par rep
 Compte tenu du dynamisme observé, les cibles des PAP 2024, 2025 et 2026 sont ainsi revues à la hausse, dans la mesure où ce dispositif, initialement porté par la stratégie de prévention et de lutte contre la pauvreté, est reconduit dans le cadre du pacte des solidarités.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF mission 2 – Inciter à l'activité et au maintien dans l'emploi
 
@@ -726,7 +710,6 @@ Source des données : fichiers de la Caisse nationale des allocations familiale
 S’agissant du premier sous-indicateur 2.1.1 (Part des foyers bénéficiaires du RSA sans emploi dont au moins l’un des membres reprend une activité et accède à la prime d’activité), l’amélioration de la situation du marché de l’emploi observée depuis 2021, avec un taux de chômage revenu à son niveau d’avant la crise sanitaire a conduit à fixer la cible à la hausse en 2022 et 2023.le, L’objectif de reprise d’activité des bénéficiaires du RSA est prolongé à la hausse sur les années 2024, 2025 et 2026, au regard des hypothèses et prévisions macroéconomiques.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 25 -->
 
 Pour le sous-indicateur 2.1.2 (Part des couples bénéficiaires du RSA sans emploi dont au moins un des membres accédant à la prime d’activité est une femme), la cible est fixée sur une trajectoire ascendante. Il s’agit de viser une augmentation continue car la bonification individuelle doit en effet favoriser un meilleur retour vers l’emploi et encourager la bi-activité puisque l’activité de chacun des membres du foyer est valorisée de manière distincte.
 
@@ -775,7 +758,6 @@ Au numérateur : nombre de femmes bénéficiaires de la prime d’activité qui
 Au dénominateur : nombre de femmes bénéficiaires de la prime d’activité au trimestre T.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLF 2024 -->
 
 Source des données  : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
@@ -816,7 +798,6 @@ Source des données  : fichiers de la Caisse nationale d’allocations familial
 Suite au recul du « point de sortie » de la prime d’activité en lien avec la revalorisation exceptionnelle mise en œuvre en 2019 (de 1,3 à 1,5 Smic pour une personne célibataire sans enfant), le taux de sortie pour dépassement de ressources a diminué. La reprise économique observée en 2021 et l’effet mesure liée à la réforme Ségur (revalorisation des salaires du personnel soignant) a conduit à fixer un objectif élevé afin de viser un nombre important de sorties de la prime d’activité pour dépassement de ressources en 2022. L’objectif de plein emploi du Gouvernement, combiné à une amélioration du marché de l’emploi sur le quinquennat, est traduit par un indicateur de taux de sortie de la prime d’activité pour dépassement de ressources volontariste et revu à la hausse pour arriver à 7,8 % en 2026.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 27 -->
 
 #### OBJECTIF 3 – Améliorer le repérage des enfants en danger ou en risque de danger
 
@@ -850,7 +831,6 @@ Second sous-indicateur : nombre d’appels transmis aux conseils départementau
 C’est le service qui, suite à un appel, qualifie la situation traitée en aides immédiates (conseil, soutien, orientation apportée à l’appelant) ou en informations préoccupantes. Ces dernières correspondent à des appels plus longs mais aussi des restitutions écrites plus longues pouvant affecter le nombre d’appels traités par écoutant. La progression de la cible du taux d’appels transmis aux conseils départementaux traduit la poursuite du renforcement du partenariat avec des associations de lutte contre les violences engagé durant la période de crise sanitaire, permettant de concentrer les appels à contenu et risque de danger sur les écoutants du 119.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF mission 4 – Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
@@ -884,7 +864,6 @@ La valeur du point service (ou coût unitaire du point) a augmenté entre 2021 e
 Malgré cela, la politique de réduction des écarts de dotation entre les services, engagée depuis 2009, se poursuivra en 2024.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 29 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -949,7 +928,6 @@ Malgré cela, la politique de réduction des écarts de dotation entre les servi
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p030-t345 pages=30 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -975,7 +953,6 @@ Malgré cela, la politique de réduction des écarts de dotation entre les servi
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 31 -->
 
 <!-- tableau id=p031-t225 pages=31 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1005,7 +982,6 @@ Malgré cela, la politique de réduction des écarts de dotation entre les servi
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1041,7 +1017,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 33 -->
 
 <!-- tableau id=p033-t569 pages=33-34 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1058,10 +1033,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 35 -->
 
 ## Justification au premier euro
 
@@ -1099,7 +1072,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1124,7 +1096,6 @@ Le transfert en crédits entrants en provenance du programme 124 correspond à l
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 37 -->
 
 ### Dépenses pluriannuelles
 
@@ -1160,7 +1131,6 @@ Le transfert en crédits entrants en provenance du programme 124 correspond à l
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1212,7 +1182,6 @@ Un total de 12,5 milliards d’euros est inscrit pour 2024 sur l’action 11 du 
 - l’expérimentation en métropole du RSA recentralisé, pour 724,1 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 39 -->
 
 ##### PRIME D’ACTIVITÉ
 
@@ -1253,7 +1222,6 @@ La prévision du montant des dépenses pour 2024 repose sur une diminution du no
 - Bénéficiaires de l’ASS, de l’AER ou de la PFRA (financement via Pôle Emploi) : 50,2 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 ##### RSA JEUNES
 
@@ -1286,7 +1254,6 @@ En outre, l’article 132 de la loi du 21 février 2022 relative à la différen
 .
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 41 -->
 
 #### ACTION (0,1 %)
 
@@ -1334,7 +1301,6 @@ En PLF 2024, l’enveloppe dédiée inscrite sur le programme 304 est portée à
 Les crédits supplémentaires visent à renforcer notamment la distribution gratuite ou à coût symbolique au sein des épiceries sociales, le renforcement de l’intervention auprès des femmes à la rue et hébergées, l’amplification des actions d’accompagnement et de communication à l’hygiène corporelle et menstruelle et le soutien aux actions de proximité menées par les associations.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 Cette action viendra compléter le remboursement par la Sécurité sociale des protections périodiques réutilisables à partir de 2024, pour toutes les jeunes femmes de moins de 25 ans (environ 5 millions de jeunes filles de 13 à 25 ans), annoncé par la Première Ministre le 8 mars.
 
@@ -1370,7 +1336,6 @@ Les travaux conduits dans le cadre du Comité national de coordination de lutte 
 Si la réponse aux besoins essentiels de se nourrir et de nourrir les siens reste le cœur de l’intervention dans un contexte d’inflation qui touche particulièrement l’alimentation, les actions permettant l’amélioration de la qualité nutritionnelle de l’alimentation et le respect de l’environnement sont essentielles. C’est dans ce cadre que s’inscrit la mise en place en 2023 du programme « Mieux manger pour tous » dans la suite des travaux de la convention citoyenne pour le climat et de la loi Égalim.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 43 -->
 
 Ce programme, doté de 60 M€ en 2023, est pluriannuel et a vocation à se déployer tout au long du quinquennat. En 2024, l’enveloppe est portée à 70 M€, en augmentation de 10 M€.
 
@@ -1425,7 +1390,6 @@ Au titre du programme « soutien européen à l’aide alimentaire » dont la 
 - les dépenses d’assistance technique (5 % du programme précité).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 En 2024, FranceAgriMer mobilisera 112,3 M€ pour acheter des denrées, dont 11,2 M€ financés par le programme 304 (quote-part du financement national de 10 %). De la même façon, le programme 304 financera l’assistance technique à hauteur de 10 % des dépenses, soit 0,5 M€ inscrit au PLF 2024.
 
@@ -1452,7 +1416,6 @@ Ce programme, rattaché au Pacte des solidarités, est doté d’une enveloppe d
 - Un volet local pour développer des alliances locales de solidarité alimentaire « producteurs-associations-collectivité » qui permettront notamment de soutenir des expérimentations de chèques portées par les collectivités territoriales, le financement des projets alimentaires territoriaux, la couverture des zones blanches de l’aide alimentaire.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 45 -->
 
 #### ACTION (0,1 %)
 
@@ -1492,7 +1455,6 @@ La valorisation du secteur du travail social se poursuit via la mobilisation des
 En 2024, une enveloppe de crédits de titre 2 de 3,4 M€ est inscrite sur l’action 15 pour financer le défraiement des membres de jury de VAE pour les métiers du travail social, selon le nouveau barème en vigueur ainsi que le remboursement des frais annexes éventuels (restauration collective, hébergement, frais de transport).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 Pour faire face aux difficultés récurrentes de constitution des jurys, le ministère a conduit une réforme de ce barème (Arrêté du 1er août 2023 fixant la rémunération des personnes participant à des activités de certification exercées à titre accessoire dans le champ de diplômes de santé et de travail social) comprenant d’une part une simplification des grilles de remboursement et d’autre part, une augmentation des tarifs horaires qui n’avaient pas été réévalués depuis 2011 avec un alignement sur ceux pratiqués par d’autres ministères.
 
@@ -1525,7 +1487,6 @@ La valorisation du secteur du travail social se poursuit via la mobilisation des
 En 2024, une enveloppe de crédits de titre 2 de 3,4 M€ est inscrite sur l’action 15 pour financer le défraiement des membres de jury de VAE pour les métiers du travail social, selon le nouveau barème en vigueur ainsi que le remboursement des frais annexes éventuels (restauration collective, hébergement, frais de transport).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 47 -->
 
 Pour faire face aux difficultés récurrentes de constitution des jurys, le ministère a conduit une réforme de ce barème (Arrêté du 1er août 2023 fixant la rémunération des personnes participant à des activités de certification exercées à titre accessoire dans le champ de diplômes de santé et de travail social) comprenant d’une part une simplification des grilles de remboursement et d’autre part, une augmentation des tarifs horaires qui n’avaient pas été réévalués depuis 2011 avec un alignement sur ceux pratiqués par d’autres ministères.
 
@@ -1569,7 +1530,6 @@ Ils sont destinés au financement :
 La dotation destinée au financement des services mandataires s’élève à 743,7 M€, en hausse de 4 % par rapport à la LFI 2023.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 La détermination de cette dotation tient compte de l’évolution retenue, au niveau national, de la valeur du point service. Ce dernier est calculé en divisant le total des budgets des services mandataires par le total de points associés à la charge de travail de ces services. Celle-ci fait l’objet d’une cotation en points déterminée selon trois critères : la nature de la mesure, le lieu de vie de la personne (domicile ou établissement) et la période d’exercice de la mesure (ouverture, fermeture et gestion courante). Plus la charge de travail correspondant à une situation est importante, plus le nombre de points alloués est élevé. La maîtrise, au niveau national, de l’évolution de la valeur du point service permet de répondre à l’objectif de réduction des écarts entre les services les plus dotés et les moins dotés.
 
@@ -1611,7 +1571,6 @@ Les crédits de l’action 17 du programme 304 financent principalement :
 - Pour 14,7 M€ les politiques de l’enfance au travers du déploiement des différents plans (1 000 premiers jours, plan de lutte contre les violences faites aux enfants …), du financement de structures dédiées (numéro « 116 000 enfants disparus », UAPED …) et du soutien de projets portés par des associations partenaires dans ces domaines ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 49 -->
 
 - une subvention de charge de service publique destinée à cofinancer, avec les départements, le fonctionnement du GIP « France enfance Protégée » créé par la loi du 7 février 2022 ;
 
@@ -1646,7 +1605,6 @@ En 2024, la contractualisation s’inscrira dans un cadre renouvelé visant plus
 Les personnes se présentant comme mineurs non accompagnés (MNA) font l’objet d’une procédure spécifique en amont de leur prise en charge par l’aide sociale à l’enfance (ASE). Elles doivent se présenter auprès des services des conseils départementaux afin que leur minorité et leur isolement sur le territoire puissent être évalués selon les modalités définies à l’article L.221-2-4 du code de l’action sociale et des familles issu de la loi du 7 février 2022 relative à la protection des enfants. En application de l’article susmentionné, le conseil départemental organise, sauf minorité manifeste, en lien avec le préfet, la présentation de la personne en préfecture en vue de son enrôlement dans le traitement automatisé « Appui à l’évaluation de la minorité » (AEM) et informe ce dernier mensuellement du sens et de la date de ses décisions.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 La participation financière de l’État pour cette période se décompose selon les modalités suivantes :
 
@@ -1683,7 +1641,6 @@ Il sera à nouveau proposé aux DREETS de lancer, de concert avec les ARS, des a
 - la conciliation des temps entre vie professionnelle et parentalité ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 51 -->
 
 - la place du père ou du second parent dans le parcours des 1000 premiers jours.
 
@@ -1720,7 +1677,6 @@ Le Groupement d’intérêt public (GIP) France Enfance Protégée (FEP) a été
 A compter de l’exercice 2024, le GIP FEP devient également opérateur de l’État. Conformément aux dispositions de l’article L. 147-15 du CASF, l’État finance le GIP FEP à hauteur de 50 % (co-financement par les départements).Un montant de 5,3 M€ est inscrit au PLF 2024 à ce titre, comprenant un transfert en provenance du P124 de 0,5 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 ##### Les autres remboursements aux départements (84,0 M€)
 
@@ -1758,7 +1714,6 @@ L’aide à la vie familiale et sociale (AVFS) a succédé à l’aide à la ré
 Initialement assurée par un fonds dédié relevant de la Caisse des dépôts et consignations, sa gestion est assurée depuis le 1er janvier 2021 par la Caisse centrale de la mutualité sociale agricole.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 53 -->
 
 <!-- tableau id=p053-t157 pages=53 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1794,7 +1749,6 @@ A l’issue de la stratégie quinquennale précitée, un Pacte des solidarités 
 L’action 19 ne portera, à compter de 2024, que les charges à payer d’engagements pris avant le 31 décembre 2023 dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,3 %)
 
@@ -1842,7 +1796,6 @@ L’action 21 porte également les moyens de gestion de l’aide sociale et les 
 Après une revalorisation de 2 M€ intervenue en loi de finances initiales 2023, l’enveloppe de cette action reste stable pour l’année 2024 (36 M€).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 55 -->
 
 <!-- tableau id=p055-t181 pages=55 -->
 - **Titre** : ACTION 22 – Aide exceptionnelle de solidarité 3
@@ -1894,7 +1847,6 @@ A l’instar de la Stratégie nationale de prévention et de lutte contre la pau
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 En 2024, le P304 financera, au titre de l’action 23, les mesures suivantes :
 
@@ -1939,7 +1891,6 @@ Le programme 304 porte, pour 2024, une part significative des mesures du Pacte d
 - Poursuivre la mise en œuvre de l’expérimentation dénommée « Territoires zéro non recours », prévue par la loi relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale, dite loi « 3DS ». 39 projets aux caractéristiques variées ont été sélectionnés en juillet 2023 et commenceront d’être mis en œuvre à l’automne 2023 ou début 2024, pour une durée de 3 ans. L’évaluation qui en sera réalisée, sous l’égide d’un comité scientifique, permettra de mieux documenter le non recours, d’évaluer les actions les plus pertinentes pour lutter contre le non recours aux droits sociaux, et de formuler des préconisations sur les suites pouvant en être tirées par les différents acteurs pour favoriser un meilleur accès de tous à ces droits.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 57 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1972,7 +1923,6 @@ Le programme 304 porte, pour 2024, une part significative des mesures du Pacte d
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p058-t140 pages=58 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1992,7 +1942,6 @@ Le programme 304 porte, pour 2024, une part significative des mesures du Pacte d
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Inclusion sociale et protection des personnes Opérateurs Programme n° 304 59 -->
 
 ## Opérateurs
 
@@ -2033,7 +1982,6 @@ A compter de l’exercice 2024, le GIP FEP devient également opérateur de l’
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale et protection des personnes Programme n° 304 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2063,7 +2011,6 @@ Les emplois présentés ci-dessus ne concernent que le GIP France enfance proté
 ##### MINISTRE CONCERNÉE : AURORE BERGÉ, MINISTRE DES SOLIDARITÉS ET DES FAMILLES
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Handicap et dépendance Programme n° 157 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2086,7 +2033,6 @@ La nouvelle feuille de route du Gouvernement participe à la construction d’un
 Le niveau des crédits inscrits en PLF 2024 sur le programme 157 confirme cette ambition et porte notamment les moyens nécessaires pour atteindre l’objectif d’accompagner 21 000 personnes vers l’emploi en milieu ordinaire via le dispositif emploi accompagné.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Handicap et dépendance Programme n° 157 63 -->
 
 ##### La politique en faveur des personnes en situation de handicap
 
@@ -2119,7 +2065,6 @@ Le projet de loi de finances pour 2024 s’inscrit dans la même dynamique avec�
 - La convergence des droits des travailleurs en ESAT vers ceux reconnus aux salariés, avec notamment la prise en compte et la compensation par l’État via le programme 157 de la majoration de la rémunération des travailleurs en ESAT lors du travail dominical et le 1er mai.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Handicap et dépendance Programme n° 157 Présentation stratégique PLF 2024 -->
 
 ##### 3. Le programme porte également les financements dédiés à l’emploi accompagné, qui s’élèvent pour 2024 à un total de 38,7 M€, en augmentation de 56 % par rapport au montant mis en œuvre en 2023 sur le programme.
 
@@ -2146,7 +2091,6 @@ Parallèlement, un chantier national sera engagé pour consolider et dynamiser l
 Au titre des actions de pilotage national de la DGCS, les crédits du programme 157 financent notamment une participation de l’État au fonctionnement des instituts nationaux de jeunes sourds et aveugles, des centres régionaux d’étude, d’actions et d’informations en faveur des personnes en situation de vulnérabilité (CREAI) et du centre national d’information sur la surdité (CNIS).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Handicap et dépendance Programme n° 157 65 -->
 
 Il porte également les moyens destinés aux subventions versées aux associations et fédérations nationales œuvrant en faveur des personnes handicapées ou âgées dépendantes.
 
@@ -2169,7 +2113,6 @@ Enfin, il contribue au soutien du portail national de l’édition accessible, q
 ##### INDICATEUR 3.1 : Part des allocataires de l'AAH percevant une rémunération d'activité
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2186,7 +2129,6 @@ Pour un meilleur service aux usagers, un téléservice complète le SI afin de p
 L’ajout en 2022 de deux sous-indicateurs permettant de distinguer les taux départementaux des accords sur décision de renouvellement de l’AAH-1 et de l’AAH-2 est un levier pour objectiver plus précisément les constats et s’assurer de l’égalité de traitement des usagers sur l’ensemble du territoire national.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 67 -->
 
 #### INDICATEUR
 
@@ -2235,7 +2177,6 @@ L’objectif est d’orienter cet indicateur à la baisse. Pour les années 2025
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -2280,7 +2221,6 @@ Ils présentent deux limites :
 A partir du PAP 2022, sont introduits deux sous-indicateurs visant à distinguer les écarts de renouvellements entre AAH-1 et AAH-2, l’objectif étant de comprendre si les disparités sont accrues selon le type d’AAH.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 69 -->
 
 #### OBJECTIF 2 – Développer l'insertion professionnelle des travailleurs handicapés
 
@@ -2313,7 +2253,6 @@ L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la diff�
 Par ailleurs, depuis 2021, afin d’accompagner la montée en charge du dispositif, les structures d’emploi accompagné ont progressivement évolué en plateformes départementales de services intégrés mutualisant les moyens et savoir-faire des acteurs du médico-social et de l’emploi, sur un même territoire, pour l’accompagnement des personnes handicapées vers et dans l’emploi ordinaire. En parallèle, la prescription a été étendue au service public de l’emploi.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLF 2024 -->
 
 Pris en application de l’article 136 de la loi du 21 février 2022 précitée, le décret du 13 décembre 2022 relatif au parcours professionnel et aux droits des travailleurs handicapés admis en ESAT prévoit que la décision par laquelle la commission des droits et de l’autonomie des personnes handicapées (CDAPH) oriente vers un ESAT permet, pendant toute sa durée de validité, au travailleur concerné d’exercer depuis le 1er janvier 2023, simultanément et à temps partiel, une activité au sein de l’ESAT et une activité professionnelle en milieu ordinaire de travail. Un décret complémentaire en date du 22 décembre 2022 comporte une mesure d’incitation financière au travail à temps partagé en permettant au travailleur de bénéficier d’abattements sur l’ensemble de ses revenus d’activité professionnelle pour le calcul de son AAH.
 
@@ -2334,7 +2273,6 @@ En termes de rémunération et de pouvoir d’achat, l’article R 243-11-1 du C
 Plus largement, la Conférence nationale du handicap d’avril 2023 a acté la nécessité de maintenir le statut protecteur dont bénéficie le travailleur en ESAT, pour lequel seule la CDAPH doit pouvoir mettre fin à son admission en ESAT, notamment en ne renouvelant pas l’orientation en milieu protégé, si le travailleur handicapé n’en remplit plus les conditions.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 71 -->
 
 Le projet de loi relatif au plein emploi, en cours d’examen par le Parlement, qui fait converger les droits des travailleurs en ESAT vers ceux des salariés en leur ouvrant de nouveaux droits individuels et collectifs, a entendu maintenir cette protection propre au statut d’usager d’une structure médico-sociale.
 
@@ -2375,7 +2313,6 @@ Les 5 indicateurs sont les suivants :
 [^2]: [2] AGEFIPH : Association de Gestion du Fonds pour l’Insertion Professionnelle des personnes Handicapées
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -2420,7 +2357,6 @@ La croissance des revenus d’activité des bénéficiaires de l’AAH est le si
 L’objectif consiste principalement à mettre en cohérence les mesures d’aide au revenu d’existence, à savoir le minimum social qu’est l’AAH, avec l’incitation à l’activité professionnelle, et de favoriser l’inclusion des personnes en situation de handicap sur le marché du travail.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 73 -->
 
 #### INDICATEUR mission
 
@@ -2469,7 +2405,6 @@ L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la diff�
 3.1.3  : Sous indicateur sensible à la conjoncture économique et au nombre de places nouvellement créées chaque année en ESAT. Si le nombre de places en ESAT reste stable et en conséquence l’indicateur 3.1.1, le sous-indicateur sur le milieu ordinaire est revu à la hausse. Aussi, ce sous-indicateur agrégé des deux précédents est revu à la hausse proportionnellement aux poids de chacun des sous-indicateurs 3.1.1 et 3.1.2.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2502,7 +2437,6 @@ L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la diff�
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 75 -->
 
 <!-- tableau id=p075-t227 pages=75 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2543,7 +2477,6 @@ L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la diff�
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2585,7 +2518,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p078-t314 pages=78 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -2615,7 +2547,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 79 -->
 
 <!-- tableau id=p079-t515 pages=79 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -2630,7 +2561,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -2647,7 +2577,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Handicap et dépendance Programme n° 157 81 -->
 
 ### Dépenses pluriannuelles
 
@@ -2683,7 +2612,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2725,7 +2653,6 @@ Une personne dont le taux d’incapacité est égal ou supérieur à 80 % est 
 Les conditions administratives vérifiées par les organismes payeurs pour la liquidation de la prestation portent sur la régularité du séjour et la résidence en France, l’âge et les ressources du bénéficiaire. A compter du 1er octobre 2023, la déconjugalisation de l’AAH est mise en œuvre pour l’ensemble des personnes qui deviennent bénéficiaires à partir de cette date. Pour les personnes qui sont déjà bénéficiaires de la prestation au 1er octobre
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Handicap et dépendance Programme n° 157 83 -->
 
 2023, leur AAH ne sera déconjugalisée que si cette modalité de calcul les avantage. Il est à noter que toute déconjugalisation est définitive.
 
@@ -2755,7 +2682,6 @@ Conformément aux engagements du président de la République, l’AAH a en effe
 La loi de finances rectificative du 16 août 2022 a ouvert les crédits nécessaires à une revalorisation exceptionnelle de 4 % de l’AAH, au même titre que les autres prestations sociales, afin d’anticiper, au regard des prévisions d’inflation connues à l’été 2022, la revalorisation légale du 1er avril 2023. Cette revalorisation anticipée, dont le coût (0,4 Md€) s’est réparti à parts égales entre l’exercice 2022 et l’exercice 2023, a porté le montant maximum de l’AAH à 956,65 € au 1er juillet 2022. Au 1er avril 2023, l’AAH a été revalorisée de sorte d’atteindre +5,6 % par rapport au montant applicable au 1er avril 2022. Le montant maximum de l’allocation aux adultes handicapés s’élève ainsi à 971,37 € depuis le 1er avril 2023.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2024 -->
 
 Par ailleurs, la hausse du nombre de bénéficiaires de l’AAH s’est établie, en moyenne annuelle entre +2 à +3 % sur la dernière décennie, les effets de la hausse tendancielle du nombre de bénéficiaires se voyant reconnaître une restriction substantielle et durable pour l’accès à l’emploi s’ajoutant à l’effet du relèvement du montant maximum sur l’entrée de nouveaux bénéficiaires dans la prestation (effet-champ).
 
@@ -2774,7 +2700,6 @@ L’article 10 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urg
 L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale a prévu la possibilité pour les personnes en situation de handicap de travailler simultanément et à temps partiel en établissement ou services d’aide par le travail (ESAT) et en milieu ordinaire de travail. Le calcul de l’AAH a été adapté pour ces situations, afin que les travailleurs en ESAT qui le souhaiteraient puissent et soient encouragés à évoluer vers une activité en milieu ordinaire ou une activité mixte. Le dispositif est ainsi construit de sorte que, pour une même quotité de travail, les ressources globales (rémunération et AAH) de la personne soient plus élevées que celles qu’elle percevrait si elle ne travaillait qu’en ESAT (rémunération versée en ESAT et AAH). La mesure est entrée en vigueur au 1er janvier 2023.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Handicap et dépendance Programme n° 157 85 -->
 
 <!-- tableau id=p085-t154 pages=85 -->
 - **Titre** : Le tableau ci-dessous détaille l’évolution du nombre de bénéficiaires (en moyenne annuelle) et du montant moyen mensuel de l’allocation (hors complément) [sources : CNAF et CCMSA] :
@@ -2804,7 +2729,6 @@ Outre l’AAH, les crédits de l’action 12 portent également le financement p
 Cette aide au poste, versée aux ESAT, correspond à la compensation par l’État des charges, des cotisations sociales, des contributions au compte personnel de formation (CPF), de la formation professionnelle continue et de la prévoyance des travailleurs handicapés admis dans ces établissements et services médico-sociaux, dans les conditions définies par les articles L. 243-4 et suivants du code de l’action sociale et des familles (articles R243-5 à
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2024 -->
 
 R243-10 de la partie réglementaire). Cette aide vient compléter la part directement financée par l’ESAT de la GRTH qui doit être au moins égale à 5 % du SMIC.
 
@@ -2827,7 +2751,6 @@ Il est à noter que la sortie d’ESAT et le droit au retour prévu par le CASF 
 L’annualisation du calcul de l’aide au poste est en vigueur depuis le 1er janvier 2022. Demandée par le secteur lors des travaux préparatoires au plan ESAT, elle est mise en œuvre par l’ASP pour le compte de l’État dans le cadre de la nouvelle convention de mandat entre l’État (DGCS) et l’ASP (2023-2025). Elle est financée depuis 2022 par 10 M€ par an de crédits dédiés inscrits sur le programme 157. Elle constitue un outil d’optimisation de la gestion des effectifs de l’ESAT en lui permettant de lisser des fluctuations ponctuelles d’effectifs par rapport à sa capacité d’accueil autorisée par l’ARS et en lui garantissant le paiement des aides au poste auxquelles il a droit, y compris en cas de dépassement ponctuel, pour intégrer des travailleurs exerçant leur droit au retour ou remplacer des travailleurs temporairement absents, en faisant appel le cas échéant pendant quelques mois, pour maintenir sa capacité de production, à des personnes orientées en ESAT mais demeurant par exemple en liste d’attente.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Handicap et dépendance Programme n° 157 87 -->
 
 Les questions de l’évolution professionnelle des travailleurs handicapés en ESAT, de leur pouvoir d’achat ou encore leur statut protecteur sont centrales dans la gestion du dispositif.
 
@@ -2861,7 +2784,6 @@ Ce projet vise à alléger la charge déclarative des employeurs en appliquant l
 L’action 13 « Pilotage du programme et animation des politiques inclusives » porte en premier lieu les crédits dédiés à l’emploi accompagné (38,7 M€), qui constitue un enjeu majeur pour l’insertion durable des personnes handicapées dans le milieu de travail ordinaire. Compte tenu de l’évolution des profils accueillis et de l’inclusion scolaire en milieu ordinaire de plus en plus forte depuis la loi du 11 février 2005, les besoins des personnes handicapées évoluent. Un tel dispositif a pour objet d’apporter une réponse, sur décision d’orientation de la CDAPH ou de Pôle emploi, aux personnes ayant un projet d’insertion en milieu ordinaire de travail, nécessitant néanmoins un accompagnement médico-social et professionnel du binôme « employeur – employé ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2024 -->
 
 L’action 13 finance par ailleurs le développement de la politique de bientraitance envers les personnes âgées et les personnes handicapées dont les grands axes sont constitués par :
 
@@ -2900,7 +2822,6 @@ Le pilotage et l’animation de ce réseau d’acteurs reposent ainsi sur trois 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Handicap et dépendance Programme n° 157 89 -->
 
 ##### L’accompagnement dans l’emploi des personnes en situation de handicap (38,7 M€)
 
@@ -2931,7 +2852,6 @@ Pour 2024, des crédits supplémentaires à hauteur de 14,9 M€ (soit 38,7 M�
 Par ailleurs, les contributions 2024 du FIPHFP et de l’AGEFIPH envisagées seront au moins égales à ce qu’elles étaient en 2023 (soit 15,7 M€), toute augmentation étant soumise au vote de leurs conseils nationaux conformément à la convention nationale de cadrage du dispositif d’emploi accompagné liant les deux fonds et l’État et signée le 21 mars 2017.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2024 -->
 
 ##### Les instituts nationaux pour jeunes aveugles et pour jeunes sourds (INJA/S) (15,9 M€)
 
@@ -2960,7 +2880,6 @@ Les CREAI, institués en 1964 pour jouer un rôle d’appui à l’État et à t
 Les CREAI interviennent aujourd’hui dans chacune des régions, dans le domaine du handicap, qui reste le cœur de leurs activités, mais aussi dans le champ de l’accompagnement des personnes âgées, de la protection de l’enfance et des majeurs de l’exclusion. Ils exercent des fonctions de conseil et d’appui aux acteurs, d’observation, d’étude, d’évaluation et de formation.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Handicap et dépendance Programme n° 157 91 -->
 
 La loi n° 2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement par son article 78 modifiant l’article L.312-4 du CASF reconnaît le rôle et la contribution des CREAI à l’élaboration et à la mise en œuvre des politiques sociales, en indiquant qu’ils « contribuent, en réponse à la demande des autorités compétentes pour l’élaboration des schémas d’organisation sociale et médico-sociale, à l’analyse des besoins et de l’offre, ainsi qu’à toute action liée à la mise en œuvre des schémas ».
 
@@ -2989,7 +2908,6 @@ Un montant de 1 390 000 € en AE=CP correspondant à la convention 2024 pour
 - La contribution à une meilleure connaissance des situations de maltraitance : analyse quantitative et qualitative des appels et alertes reçues par la Fédération et ses partenaires, analyses ciblées sur des situations de maltraitance spécifiques, publication d’un rapport d’activité annuel, d’un suivi d’activité trimestriel et de travaux d’études spécifiques ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2024 -->
 
 - Une activité de représentation auprès d’instances locales, nationales ou internationales et le développement de partenariat avec des acteurs engagés dans la prévention et la lutte contre les maltraitances.
 
@@ -3024,7 +2942,6 @@ Cette mesure permettra d’augmenter la production de documents adaptés de mani
 En outre, un montant de 2,5 M€ est destiné au développement d’un système d’information national qui aura pour fonction de recueillir l’ensemble des signalements de maltraitance à destination des futures instances départementales de recueil et de suivi des situations de maltraitance, de les orienter vers les autorités de traitement (ARS, conseils départementaux) et d’assurer leur suivi.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Handicap et dépendance Programme n° 157 93 -->
 
 Une dotation de 0,5 M€ est destinée également au développement de systèmes d’information (ex : SI-RAMSES permettant l’exploitation des données issues de la Déclaration sociale nominative (DSN)).
 
@@ -3045,7 +2962,6 @@ En 2024, l’enveloppe de crédits permettra principalement de soutenir l’acti
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Égalité entre les femmes et les hommes Programme n° 137 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3080,7 +2996,6 @@ La prévention et la lutte contre les violences faites aux femmes constitue une 
 En 2021, les conséquences de la crise sanitaire Covid-19 et des confinements successifs, avec un risque accru de violences conjugales, ont donné lieu à plusieurs initiatives (déploiement 24 heures sur 24 et 7 jours sur 7 de la plateforme nationale d’écoute téléphonique pour les femmes victimes de violences « 3919 » etc..). En 2022 puis en 2023, des crédits supplémentaires sont venus renforcer plusieurs dispositifs, notamment dans la lutte contre les violences faites aux femmes, pour l’accueil et l’orientation des victimes et leur mise en sécurité (+9 M€ en 2022 et +14,8 M€ en 2023).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Égalité entre les femmes et les hommes Programme n° 137 97 -->
 
 Le « pack nouveau départ », préfiguré dans le Val d’Oise en 2023 pour faciliter le parcours des victimes de violences conjugales et lever les obstacles à la séparation du conjoint violent, sera expérimenté dans 5 départements pilotes en 2024 puis déployé. L’aide financière d’urgence pour les personnes victimes de violence conjugale, créée par la loi du 28 février 2023 et qui entrera en vigueur au 1er décembre 2023, en sera l’une des composantes.
 
@@ -3107,7 +3022,6 @@ Pour faciliter la consolidation des actions, 20 conventions pluriannuelles d’o
 De 2024 à 2025, ce soutien sera accru grâce au financement de permanences d’information itinérantes et de dispositifs d’accompagnement des femmes les plus fragiles. De même, l’accès effectif des femmes à leurs droits en matière de contraception et d’avortement sera facilité grâce à des crédits supplémentaires alloués aux Espaces de vie affective, relationnelle et sexuelle (EVARS), ainsi que pour rendre plus efficientes et plus visibles ces structures sur l’ensemble du territoire. Une attention particulière sera d’ailleurs portée à la santé.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Égalité entre les femmes et les hommes Programme n° 137 Présentation stratégique PLF 2024 -->
 
 Plus largement, la diffusion de la culture de l’égalité entre femmes et hommes sera réaffirmée, dès le plus jeune âge et auprès de l’ensemble de la société française, au travers de multiples actions de sensibilisation, en particulier à l’école afin de lutter notamment contre le cyber harcèlement.
 
@@ -3122,7 +3036,6 @@ La construction budgétaire doit également devenir un levier d’égalité et d
 Pour le pilotage de la politique de l’égalité, le ministère en charge de l’Égalité entre les femmes et les hommes s’appuie principalement sur la Direction générale de la cohésion sociale, dont le directeur général est le délégué interministériel aux droits des femmes, et en son sein plus particulièrement sur le Service des droits des femmes et de l’égalité ainsi que sur le réseau territorial des droits des femmes, placé sous l’autorité des préfets. Ces services coordonnent et animent la déclinaison territoriale des politiques nationales et mettent en place des mesures adaptées aux besoins locaux. Pour ce faire, ils mobilisent différents leviers, budgétaires (près de 75 % des crédits du programme 137 sont déconcentrés), partenariaux avec les collectivités locales et les réseaux associatifs. Le réseau des hautes et hauts fonctionnaires à l’égalité des droits constitue également un relai efficace dans tous les ministères pour la mise en œuvre des politiques d’égalité.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Égalité entre les femmes et les hommes Programme n° 137 99 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3141,7 +3054,6 @@ Pour le pilotage de la politique de l’égalité, le ministère en charge de l�
 ##### INDICATEUR 3.1 : Déploiement des parcours de sortie de prostitution (PSP)
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3162,7 +3074,6 @@ Dans ce cadre, un indicateur permet de suivre les engagements contractuels défi
 S’agissant des CIDFF, leur action s’inscrit dans l’objectif de favoriser notamment l’autonomie des femmes à travers la lutte contre les violences sexistes et sexuelles, leur émancipation économique et la diplomatie féministe, priorités gouvernementales en vue d’atteindre l’égalité entre les femmes et les hommes. Dans cette lignée, l’information des femmes sur leurs droits est un vecteur essentiel de la réduction des inégalités entre les femmes et les hommes contribuant à la politique publique interministérielle pilotée par le ministère chargé de l’égalité entre les femmes et les hommes, de la diversité et de l’égalité des chances.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 101 -->
 
 Il s’agit de veiller à la qualité du service rendu par les CIDFF par la délivrance d’une information juridique spécifique adaptée aux besoins du public reçu sur l’ensemble du territoire avec notamment l’organisation efficiente de permanences.
 
@@ -3199,7 +3110,6 @@ L’augmentation des moyens de la FNSF, compte tenu de l’évolution du fonctio
 Faisant suite aux travaux engagés depuis 2022 par la FNSF pour stabiliser l’équipe d’écoutantes et la dimensionner au mieux au trafic d’appels, cet objectif est désormais rehaussé pour 2024 (85 % contre 75 %). Concomitamment aux moyens supplémentaires qui ont été attribués dès 2023 à la FNSF, dans le cadre de son projet de renforcement du fonctionnement de la plateforme, une plus grande progression de l’objectif de qualité de service est en outre visée sur la période 2024-2025 (95 %).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3238,7 +3148,6 @@ L’égalité professionnelle s’inscrit dans les priorités du Plan interminis
 Sur les territoires, cette politique est mise en œuvre sous l’égide des préfets de région par les délégations régionales aux droits des femmes (DRDFE) et les Directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS). Compte tenu des compétences en matière de développement économique confiées aux présidents de région, les actions en faveur de l’égalité professionnelle et de l’autonomie économique des femmes s’inscrivent logiquement dans des partenariats avec les régions avec par exemple la conclusion de plans d’actions régionaux en faveur de l’entrepreneuriat des femmes (PAREF).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 103 -->
 
 Les crédits du programme 137 permettent d’impulser des projets, en partenariat avec des collectivités et des acteurs sociaux locaux, notamment en matière de développement de l’entrepreneuriat des femmes, d’insertion professionnelle notamment des femmes les plus éloignées de l’emploi ou encore d’accroissement de la mixité des filières, en particulier, dans les secteurs professionnels en tension et/ou d’avenir comme le secteur du numérique.
 
@@ -3270,7 +3179,6 @@ Les crédits du programme 137 favorisent et accroissent la mobilisation des acte
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -3305,7 +3213,6 @@ Une instruction interministérielle incitant les départements n’ayant pas de 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 105 -->
 
 Précisions méthodologiques
 
@@ -3326,7 +3233,6 @@ La progression du nombre de parcours de sortie de prostitution se justifie à la
 - la diffusion en mai 2022 d’une instruction interministérielle des ministères de l’Intérieur et du ministère en charge de l’égalité entre les femmes et les hommes rappelant aux préfets la nécessité, de favoriser le dispositif d’entrée en PSP, qui devrait être suivie d’effets positifs dans la prise en charge des victimes.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Égalité entre les femmes et les hommes Programme n° 137 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3367,7 +3273,6 @@ La progression du nombre de parcours de sortie de prostitution se justifie à la
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 107 -->
 
 <!-- tableau id=p107-t227 pages=107 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3408,7 +3313,6 @@ La progression du nombre de parcours de sortie de prostitution se justifie à la
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Égalité entre les femmes et les hommes Programme n° 137 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3438,7 +3342,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 109 -->
 
 ## Justification au premier euro
 
@@ -3467,7 +3370,6 @@ En PLF 2024, une action 26 est créée pour porter les crédits destinés à l�
 Aucun transfert de crédits affectant les crédits du programme 137 n’est inscrit en PLF 2024 .
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -3499,7 +3401,6 @@ Aucun transfert de crédits affectant les crédits du programme 137 n’est insc
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 111 -->
 
 ### Justification par action
 
@@ -3544,7 +3445,6 @@ Les financements inscrits au titre de l’action 24 visent prioritairement à s
 Sont notamment concernées les initiatives contribuant à développer la culture de l’égalité et l’égal accès des femmes à la vie économique et sociale sous toutes ses formes, ainsi que des actions opérationnelles d’amélioration des trajectoires professionnelles des femmes.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2024 -->
 
 Dans le champ de l’emploi et de l’insertion sociale et professionnelle des femmes, la recherche de partenariats et l’inscription de ces actions dans des programmations stratégiques à l’échelle régionale ont été systématisées pour amplifier l’effet de levier des crédits du programme 137.
 
@@ -3577,7 +3477,6 @@ Près de 8 M€ seront consacrés au financement des CIDFF, principal réseau 
 Dans le domaine de l’accès aux droits principalement mais aussi de la lutte contre les violences sexistes et sexuelles, du soutien à la parentalité, de l’emploi et de la formation professionnelle, le ministère en charge de l’égalité entre les femmes et les hommes a développé un partenariat étroit avec la Fédération nationale des CIDFF (FNCIDFF), association tête de réseau de 98 CIDFF agréés dont 4 en Outre-Mer, avec un ressort principalement départemental. En 2022, le maillage territorial a été renforcé via 2378 permanences implantées dont 554 dans des quartiers prioritaires de la politique de la ville et 501 en zone rurale. En 2022, tous domaines confondus, 718 100 demandes d’informations individuelles ont été formulées (une même personne pouvant formuler plusieurs demandes d’information de natures différentes), 445 123 personnes informées dont 296 890 femmes pour des informations individuelles. Il est précisé que dans le cadre de ce partenariat, 75 CIDFF sur 98 existants étaient dotés en 2022 d’un service emploi proposant aux femmes les plus éloignées de l’emploi un accompagnement individuel et/ou collectif dans leurs démarches d’insertion professionnelle. L’objectif partagé avec la FN CIDFF est d’atteindre 83 structures dotées d’un service emploi en 2023 et 98, soit la totalité des CIDFF en activité, d’ici 2027.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 113 -->
 
 ##### Les établissements d’information, de consultation et de conseil familial (EICCF) désormais dénommés « Espaces de vie affective, relationnelle et sexuelle (EVARS) »
 
@@ -3596,7 +3495,6 @@ Le soutien financier apporté aux deux grandes associations nationales œuvrant
 L’accès aux droits concerne également la participation des femmes à la vie sociale, sportive et culturelle. Des actions ponctuelles et partenariales sont soutenues par des subventions nationales pour défendre la place des femmes et lutter contre les violences sexistes et sexuelles, dans les secteurs de la culture et du sport notamment dans la perspective des JOP Paris 2024.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2024 -->
 
 ##### MIXITÉ DES MÉTIERS, ENTREPRENEURIAT DES FEMMES, INSERTION PROFESSIONNELLE ET CULTURE DE L’ÉGALITÉ : 11,3 M€
 
@@ -3627,7 +3525,6 @@ Accompagner l’insertion professionnelle des femmes les plus éloignées de l�
 Ces services interviennent pour favoriser l’autonomie économique des femmes et promouvoir l’égalité professionnelle. Ils informent, orientent et accompagnent les femmes dans leurs démarches d’insertion professionnelle. Ils proposent des accompagnements individuels ou collectifs reposant sur l’approche globale de la personne, c’est à dire prenant en compte tous les aspects de la situation de cette dernière pouvant avoir une influence ou être un frein à sa reprise d’activité. Ils se situent dans une perspective de développement local et permettent ainsi d’apporter une solution et suivi au plus près des femmes suivies.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 115 -->
 
 En 2022, 75 CIDFF sur 98 existants étaient dotés d’un service emploi ou BAIE. Ce nombre devrait passer à 83 en 2023 pour atteindre 98, soit la totalité des CIDFF en activité, d’ici 2027. En 2024, les crédits attribués à ce volet de l’action 24 permettront ainsi de poursuivre leur renforcement : optimiser les outils et modalités d’intervention, renforcer la formation des intervenants, soutenir des actions de benchmark entre Services/BAIE, optimiser le maillage territorial.
 
@@ -3655,7 +3552,6 @@ Elle participe aussi à la prévention et à la lutte contre la prostitution et 
 Ainsi, 0,8 M€ supplémentaires par rapport à la LFI 2023 seront consacrés en 2024 à la montée en charge des mesures de prévention et de lutte contre les violences faites aux femmes : le soutien aux dispositifs d’accueil et d’aide à la mobilité pour mettre en sécurité les victimes, le renforcement significatif ainsi que l’évolution structurelle et organisationnelle du réseau des LEAO et des accueils de jour, le déploiement à partir de cinq sites pilotes de l’expérimentation « pack nouveau départ » à destination d’un public cible de femmes victimes de violences et la poursuite du dispositif expérimental « d’aller vers » mobilisant des moyens itinérants.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2024 -->
 
 La consolidation de la plateforme téléphonique 3919 (24H/24) d’écoute, d’information et d’orientation à destination des victimes de violences et de leur entourage sera poursuivie.
 
@@ -3689,7 +3585,6 @@ Seront également mobilisés des dispositifs d’aide à la mobilité et de mise
 En outre, des moyens seront affectés aux associations de terrain menant des actions d’ « aller vers » en direction de femmes aujourd’hui insuffisamment approchées et dans des « zones blanches » (zones rurales, QPV et zones périurbaines). Le déploiement du dispositif « d’aller-vers » via les « Vans » sera amplifié dans l’objectif d’un meilleur maillage territorial (+0,4 M€).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 117 -->
 
 Sur certains territoires, des référents départementaux pour les femmes victimes de violences au sein du couple assurent un rôle de coordination au plus près des victimes. L’enveloppe dédiée à ce dispositif est reconduite conformément aux besoins constatés.
 
@@ -3708,7 +3603,6 @@ L’offre à destination des auteurs de violences conjugales, au-delà des centr
 En matière de lutte contre la prostitution et de soutien aux parcours de sortie, près de 1,8 M€ seront consacrés au financement de l’allocation financière d’insertion sociale et professionnelle (AFIS) soit 0,2 M€ supplémentaires par rapport à 2023, afin de répondre à la montée du nombre de personnes accompagnées. Cette allocation est versée aux personnes s’engageant dans le parcours de sortie de la prostitution et ne pouvant prétendre au bénéfice des minimas sociaux.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2024 -->
 
 #### ACTION (17,1 %)
 
@@ -3756,7 +3650,6 @@ Cette aide a vocation à s’inscrire dans le cadre du « pack nouveau départ�
 ##### MINISTRE CONCERNÉE : AURORE BERGÉ, MINISTRE DES SOLIDARITÉS ET DES FAMILLES
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3787,7 +3680,6 @@ Ainsi, deux ans après la mise en œuvre de la réforme de l’organisation terr
 En 2024, les crédits de masse salariale prévoient par ailleurs 2 M€ de mesures catégorielles, principalement destinées à accroître l’attractivité ministérielle.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Présentation stratégique Programme n° 124 121 -->
 
 Poursuivant le mouvement engagé en 2021 de renforcement de leurs moyens humains pérennes, le plafond d’emplois du groupe ARS augmente de 44 ETPT en 2024 comparativement à 2023 pour s’établir à 8 342 ETPT. Cette augmentation est liée à plusieurs facteurs : un schéma d’emplois en 2024 de 10 ETP destiné aux contrôles dans le champ du handicap, les effets du schéma d’emplois positif de 2023 sur 2024 ainsi qu’une correction technique permettant de renforcer les moyens humains dans certaines ARS dans le cadre de la préparation de l’organisation des jeux olympiques 2024.
 
@@ -3816,7 +3708,6 @@ Enfin, le ministère et les Agences régionales de santé (ARS), pleinement mobi
 ##### INDICATEUR 3.1 : Écart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3841,7 +3732,6 @@ Le deuxième indicateur présenté concerne la part des bénéficiaires de l’o
 Il est piloté par la Direction des ressources humaines du Secrétariat général des ministères sociaux et porte sur l’ensemble du périmètre des personnels des ministères sociaux, qu’ils soient rémunérés sur l’un ou l’autre des programmes soutien 124 ou 155.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 123 -->
 
 #### INDICATEUR transversal *
 
@@ -3883,7 +3773,6 @@ Compte tenu des transferts précités intervenus au 1er janvier 2021 (création 
 La cible actualisée pour 2024 assignée au ratio d’efficience de la GRH est fixée à 3,07 % soit une légère diminution par rapport au ratio prévu en PAP pour l’année 2023 compte tenu du dénominateur des effectifs gérés. En effet, il est à noter pour la cible 2024 une augmentation tendancielle de +172 des effectifs gérés due principalement au doublement des nominations dans le corps des inspecteurs du travail par voie de concours et de détachement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR transversal *
 
@@ -3926,7 +3815,6 @@ La DRH prévoit de conduire des actions de sensibilisation sur la reconnaissance
 Les ministères sociaux s’attachent à garantir au moins le respect du seuil des 6 % des personnes en situation de handicap au sein de ses effectifs et souhaitent, en lien avec les services, que ce taux soit atteint dans chaque direction d’ici 2024.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 125 -->
 
 #### OBJECTIF 2 – Accroître l'efficience de la gestion des moyens
 
@@ -3959,7 +3847,6 @@ Les projets dont il est rendu compte dans le cadre de cet indicateur de suivi co
 - être en situation de dépassement budgétaire et/ou calendaire.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR transversal *
 
@@ -4008,7 +3895,6 @@ La cible du ratio d’entretien courant en administration centrale est fixée à
 Pour les locaux du parc privatif, les coûts d’entretien des surfaces communes sont inclus dans les charges locatives récupérées par les propriétaires, et sur lesquelles il est possible d’avoir un contrôle a posteriori, mais sans une vraie maîtrise de ces dépenses. De ce fait, la maîtrise de l’évolution de cet indicateur est partiellement limitée par les règles régissant le parc locatif.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 127 -->
 
 ##### 2. Ratio SUB / Poste de travail en administration centrale
 
@@ -4053,7 +3939,6 @@ La comptabilisation des gains et pertes achat est renseignée dans l’applicati
 Lors du comité interministériel des achats de juillet dernier la DAE a annoncé la production d’une nouvelle fiche méthodologique sur les indicateurs de performance des achats publics (accès aux PME, innovation, dispositions sociales et environnementales, et performance économique).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4076,7 +3961,6 @@ De plus, pour optimiser la performance économique des achats, une démarche de 
 Enfin, jusqu’à présent, la collecte des gains achats faisait l’objet d’une campagne annuelle en fin d’exercice. Le changement de méthode de saisie au fil de l’eau des gains achat dans l’application des achats de l’État (APPACH) réalisé en 2022, est toujours en cours d’appropriation par les acteurs ministériels. A noter que ce SI est en cours de stabilisation. L’interface PLACE CHORUS, particulièrement attendue par les services, reste par ailleurs à consolider.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 129 -->
 
 #### INDICATEUR
 
@@ -4118,7 +4002,6 @@ L’indicateur 3.1 est piloté par la Direction de la recherche, des études, de
 L’axe privilégié pour cet indicateur, dans un contexte de demande croissante de connaissance et d’évaluations de la part des citoyens, décideurs publics et collectivités est de mesurer la conformité des délais de production annoncés dans le calendrier des publications (publié en début d’année) avec les délais effectifs de mise à disposition de ces publications, mobilisées pour le pilotage des politiques publiques.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -4149,7 +4032,6 @@ Les prévisions sont établies par les bureaux métiers de la DREES, chargés d�
 En prévision, la cible vise à respecter ce calendrier annuel des publications, soit une cible de 0.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 131 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4226,7 +4108,6 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p132-t504 pages=132 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -4256,7 +4137,6 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 133 -->
 
 <!-- tableau id=p133-t225 pages=133 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -4294,7 +4174,6 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -4336,7 +4215,6 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4378,7 +4256,6 @@ Concernant les crédits de titre 2 et les effectifs du programme 124, deux trans
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 Le plafond d’emplois de la mission « Solidarité, insertion et Égalité des chances » pour 2024 est en hausse de 41 ETPT par rapport à 2023 ; il est fixé à 5040 ETPT.
 
@@ -4427,7 +4304,6 @@ Les entrées prévues en 2024 (hors promotions vers la catégorie d’emplois su
 -785 autres entrées (réintégrations, détachements entrants, etc.).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 137 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4467,7 +4343,6 @@ La catégorie Services à l’étranger correspond aux agents en poste à l’é
 La catégorie « Autres » correspond aux élèves des métiers sanitaires et sociaux en formation initiale à l’école des hautes études en santé publique (EHESP).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p138-t136 pages=138 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4507,7 +4382,6 @@ Les emplois relatifs aux agents affectés dans les agences régionales de santé
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4565,7 +4439,6 @@ Les emplois relatifs aux agents affectés dans les agences régionales de santé
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 ##### Socle Exécution 2023 retraitée
 
@@ -4606,7 +4479,6 @@ La ligne « prestations sociales » correspond à l’extension en année plei
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 141 -->
 
 <!-- tableau id=p141-t136 pages=141 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4653,14 +4525,12 @@ Les mesures catégorielles prévues en 2024 s’élèvent à 4,8 M€. Elles co
 - Le poste « mutuelles et associations » concerne la participation du ministère à la protection sociale complémentaire des personnels ainsi que l’ensemble des subventions versées aux associations du personnel pour les activités culturelles et sportives proposées aux agents affectés aussi bien en administration centrale qu’en services déconcentrés.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 - Le poste « prévention et secours » couvre les dépenses qui ne sont pas des dépenses d’action sociale au sens strict, mais qui accompagnent des objectifs conduits par la Direction des ressources humaines, comme les mesures de prévention des risques psycho-sociaux, la lutte contre les discriminations, la mise en place de cellule d’écoute ou la médecine de prévention.
 
 - Le poste « autres » correspond majoritairement aux prestations d’action sociale liées à l’insertion professionnelle des agents en situation de handicap.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 143 -->
 
 ### Dépenses pluriannuelles
 
@@ -4696,7 +4566,6 @@ Les mesures catégorielles prévues en 2024 s’élèvent à 4,8 M€. Elles co
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -4750,7 +4619,6 @@ Les crédits sont à la baisse par rapport à la LFI 2023 de -2,6 M€ en AE et
 - une mesure de tendanciel au titre du débasage des crédits obtenus en LFI 2023 au titre des aménagements sur le site de TODS et du site qui accueillera la DNUM (-2,6 M€ en AE et – 3,1 M€ en CP) ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 145 -->
 
 - un transfert sortant au titre du sac à dos de fonctionnement courant des agents du Conseil national d’accès aux origines personnelles (CNAOP) transférés au Groupement d’intérêt public France Enfance Protégée (FEP) : -20 100 € en AE et CP.
 
@@ -4793,7 +4661,6 @@ Les frais de contentieux, et de manière générale les réparations civiles, co
 - les préjudices subis par les agents des services de l’administration sanitaire et sociale (contentieux de personnels).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 ##### Pilotage de la sécurité sociale : 0,6 M€ en AE et CP
 
@@ -4841,7 +4708,6 @@ Ils permettent de financer les dépenses suivantes :
 - infrastructures : réseaux, téléphonie, messagerie, visioconférence et webconférence, sécurité informatique dont la prévention des risques cyber, accès distants, hébergement et exploitation des applications ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 147 -->
 
 - achats de matériels et logiciels pour l’environnement de travail numérique des agents, support utilisateurs (pour l’administration centrale) ;
 
@@ -4883,7 +4749,6 @@ Le solde est consacré à l’accélération de la poursuite des chantiers de mo
 - et de la modernisation, la fiabilisation et la sécurisation de l’environnement de travail numérique des agents dans le cadre d’une infrastructure cloud sécurisé, en lien avec l’ANSSI. L’extension au champ santé/solidarité va permettre de rentabiliser les investissements qui ont été opérés depuis 2021 en la matière.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 ##### Services applicatifs (23 M€ en AE et CP)
 
@@ -4922,7 +4787,6 @@ Enfin, comme en 2023, 1,4 M€ sont prévus pour le financement de projets info
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 149 -->
 
 #### ACTION (3,3 %)
 
@@ -4968,7 +4832,6 @@ Un second site est recherché pour héberger la Direction du numérique des mini
 Pour 2024, les crédits d’exploitation et d’entretien de l’administration centrale s’établissent à 28 M€ en AE et 26,1 M€ en CP. Ces crédits portent d’une part les dépenses de fluides, de nettoyage et de gardiennage, de maintenance et de taxes et d’autre part des crédits alloués spécifiquement à certaines opérations de travaux de maintenance.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 Ce poste évolue globalement de +1,5 M€ en AE et -5,5 M€ en CP par rapport à la LFI 2023 au titre des éléments suivants :
 
@@ -5001,7 +4864,6 @@ Les besoins sont estimés à 3 568 421 € en AE et 35 694 737 € en CP p
 La quasi-totalité des crédits immobiliers des services déconcentrés des ministères sociaux a été transférée au programme 354 « Administration territoriale de l’État ». Les crédits restants (57 832 € en AE et 57 822 € en CP)
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 151 -->
 
 couvrent les dépenses effectuées par la Direction de la cohésion sociale, du travail, de l’emploi et de la population (DCSTEP) de Saint-Pierre et Miquelon.
 
@@ -5045,7 +4907,6 @@ Les dépenses de communication peuvent être réparties en deux catégories :
 Elles sont récurrentes et recouvrent la production et la diffusion de documents imprimés ou en ligne (tels le projet annuel de loi de financement de la sécurité sociale, les dossiers de presse thématiques), la fourniture de services audiovisuels et photographiques, les abonnements à des services d’agence de presse ou de veille média, les dépenses de communication interne des ministères sociaux, la gestion des sites internet et des comptes des ministères sur les réseaux sociaux (maintenance, évolutions techniques, production de contenus), les dépenses relatives à l’organisation de colloques ou à la participation à des salons professionnels. En 2024, des dépenses nouvelles de marquage des sites internet et de mise en accessibilité des outils de communication viendront augmenter la part des dépenses transversales. Enfin, dans la continuité du chantier lancé en 2022, les sites internet des ministères sociaux feront l’objet d’une refonte. Cette refonte motivée à la fois par des raisons techniques (accessibilité, obsolescence de l’outil de gestion de contenus) et éditoriale (optimisation du parcours utilisateur, du traitement éditorial et du référencement) prendra également en compte la redéfinition des périmètres ministériels.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 \1. Les dépenses de communication destinées à accompagner les réformes et faire connaître les politiques publiques des domaines sanitaire et social
 
@@ -5078,7 +4939,6 @@ Les actions porteront en 2024 notamment sur le soutien au dispositif de financem
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 153 -->
 
 #### ACTION (0,3 %)
 
@@ -5120,7 +4980,6 @@ Les crédits d’intervention de l’action 15 couvrent le financement d’actio
 - les programmes de coopération complémentaires entre la France et l’OCDE ou d’autres organisations internationales (dans le cadre par exemple d’actions spécifiques G7/G20) en fonction des priorités politiques identifiées en 2024, pour un montant de 200 000 € ;
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 - les contributions versées à Expertise France dans le cadre de projets « santé » dûment identifiés, pour un montant maximum de 500 000 € en AE et en CP. Pour mémoire, Expertise France est l’agence de coopération technique internationale regroupant les acteurs français de l’expertise technique internationale.
 
@@ -5164,7 +5023,6 @@ Outre les activités récurrentes annuelles, sont notamment prévues en 2024 :
 - le financement du fonctionnement du comité d’audit SNDS (système national des données de santé), destiné à réaliser des audits en sous-traitance pour s’assurer de l’utilisation des données de santé dans le cadre règlementaire fixé (300 k€). La Drees est chargée de la gouvernance des données de santé et le comité d’audit présidé par le HFDS ne dispose pas d’un budget propre ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 155 -->
 
 - la cinquième édition du panel d’observation des pratiques et des conditions d’exercice en médecine générale ;
 
@@ -5199,7 +5057,6 @@ Informatique liée à la production statistique
 La DREES assume également des dépenses informatiques directement liées à ses missions. Le développement des opérations informatiques statistiques comporte l’utilisation renforcée des technologies Web, ainsi que la mise à disposition d’outils de lancement, de gestion et de suivi des enquêtes. Les crédits se répartissent entre assistance à maîtrise d’ouvrage et maîtrise d’œuvre informatiques, maintenance des systèmes d’information, acquisition et droit d’usage de logiciels informatiques.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 En 2024, ces crédits permettront notamment de financer les actions en lien avec la nouvelle responsabilité d’administrateur ministériel des données, des algorithmes et des codes (AMDAC) confiée à la DREES. Ces actions visent à développer la mise à disposition de jeux de données en open data et de datavisualisations, pour permettre aux spécialistes (chercheurs, acteurs de l’innovation…) de s’en saisir et de mener des travaux de recherche complémentaires. La DREES poursuivra par ailleurs sa politique d’ouverture de codes et les activités autour du Big Data en santé.
 
@@ -5226,7 +5083,6 @@ Elle financera également des projets de recherche pour éclairer les thématiqu
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 157 -->
 
 #### ACTION (50,2 %)
 
@@ -5270,7 +5126,6 @@ Le montant de la subvention pour charges de service public (SCSP) du programme 1
 - l’extension en année pleine des 45 ETP issus du schéma d’emploi 2023 des ARS (soit 22,5 ETPT en 2024), pour un montant de 1,7 M€ en AE et en CP (dont 1,4 M€ financés par l’État) afin de renforcer les missions autonomie, veille et sécurité sanitaire des agences ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 - l’attribution de moyens humains supplémentaires dans plusieurs ARS pour un montant de 0,9 M€ en AE et en CP (dont 0,7 M€ financés par l’État), dans le cadre de l’organisation des Jeux Olympiques et paralympiques 2024 en France.
 
@@ -5306,7 +5161,6 @@ Leur nombre est estimé à 3 124,14 ETPT, soit 62 % du plafond d’emplois au
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 159 -->
 
 #### ACTION (1,2 %)
 
@@ -5361,7 +5215,6 @@ Leur nombre est estimé à 678,92 ETPT, soit 13,5 % du plafond d’emplois au
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 #### ACTION (7,5 %)
 
@@ -5414,7 +5267,6 @@ Cette action regroupe les moyens destinés à financer l’ensemble des dépense
 Ces dépenses sont réalisées en administration centrale par la Direction des ressources humaines (DRH) ou en administration déconcentrée par les D(R)EETS.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 161 -->
 
 Les crédits inscrits sur l’action 23 diminuent de --5 002 € en AE et en CP par rapport à la LFI 2023 sous l’effet des transferts suivants :
 
@@ -5455,7 +5307,6 @@ Les ministères sociaux contribuent également au financement du programme inter
 L’essentiel de cette dépense porte sur le remboursement à leur employeur d’origine de la rémunération des personnels mis à disposition du ministère par d’autres administrations ou venant du secteur privé. Cette dépense permet d’accueillir des personnels dont les compétences techniques ou métiers sur les politiques publiques conduites par les directions d’administration centrale sont particulièrement recherchées, notamment dans les domaines de la sécurité sociale, de la politique hospitalière et de la sécurité sanitaire.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 De façon résiduelle ce poste intègre également les dépenses relatives au versement à l’Agence de services et de paiement (ASP) de la subvention au titre de la prise en charge de la prestation de subsistance des volontaires du service civique recrutés dans les services déconcentrés des ministères sociaux.
 
@@ -5483,7 +5334,6 @@ Pour 2024, 39 M€ en CP sont inscrits sur l’action 26 « Formations à des 
 Ces crédits sont placés sous la responsabilité de la DFAS du secrétariat général des ministères sociaux qui les exécute dans le cadre d’un pilotage renforcé avec la Direction générale de l’offre de soins (DGOS).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 163 -->
 
 <!-- tableau id=p163-t175 pages=163 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5502,7 +5352,6 @@ Les dépenses d’intervention s’élèvent en 2024 à 38 963 000 € en CP.
 La durée de formation dans les instituts de formation sanitaire et sociale étant de trois ans, ces crédits permettent aux régions de continuer à financer les places ouvertes en IFSI, au titre du plan de relance, des rentrées 2021 et 2022.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5550,7 +5399,6 @@ La durée de formation dans les instituts de formation sanitaire et sociale éta
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 165 -->
 
 Les ARS emploient du personnel aux statuts divers : fonctionnaires, contractuels de droit public et agents de droit privé régis par les conventions collectives applicables au personnel des organismes de sécurité sociale. En 2021, ces derniers représentaient environ 19 % des effectifs sous-plafond du groupe ARS, tandis que les contractuels de droit public et les fonctionnaires représentaient environ 81 % des effectifs. Concernant les fonctionnaires, 43 % sont des agents de catégorie A, 35 % de catégorie B et 22 % de catégorie C. Les effectifs comprennent des agents administratifs, mais aussi des agents relevant de corps techniques, médicaux, paramédicaux et sociaux.
 
@@ -5563,7 +5411,6 @@ Le plafond d’emplois des ARS augmente de 44 ETPT entre la LFI 2023 et la LFI 
 - +15 ETPT au titre d’une correction technique du plafond d’emplois 2024, notamment pour un renfort complémentaire dédié aux JOP (+11,5 ETPT).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -5592,7 +5439,6 @@ Par ailleurs, les ARS mettent en œuvre les mesures régionales du Ségur de la 
 Dans le secteur médico-social, le Ségur de la santé se traduit par un plan d’aide massif pour la transformation, la rénovation, l’équipement et le rattrapage numérique des établissements médico-sociaux. Les ARS poursuivent également la mise en œuvre du plan de contrôle exceptionnel des EHPAD, déployé depuis le premier semestre 2022, qui vise au contrôle de l’ensemble des EHPAD en 2 ans.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 167 -->
 
 Elles sont également pleinement mobilisées pour renforcer la démocratie en santé dans les territoires, notamment en appui des Conférences régionales de la santé et de l’autonomie (CRSA) dont le mandat a été renouvelé sur la base de missions élargies.
 
@@ -5613,7 +5459,6 @@ Cependant, le contexte de crise depuis 3 ans a impacté fortement le suivi des C
 L’anticipation de la signature des CPOM de 4e génération, dont la signature est prévue début 2024, permettra de profiter de cette opportunité d’aligner les différents niveaux de pilotage afin de revenir à l’esprit de la loi.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLF 2024 -->
 
 La finalité du CPOM doit être tournée vers l’identification des freins et des leviers pour le déploiement des politiques publiques et participer à leur valorisation via des résultats probants significatifs. Une réflexion est en cours afin de préparer une nouvelle génération de CPOM tirant les enseignements des contrats actuels :
 
@@ -5652,7 +5497,6 @@ Enfin, les jeux olympiques et paralympiques 2024 mettront à contribution les sy
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 169 -->
 
 Le montant de la subvention pour charges de service public (SCSP) du programme 124 inscrit en projet de loi de finances pour 2024 s’établit à 621 781 144 € et intègre notamment au titre du schéma d’emplois 2024 une autorisation de recrutements à hauteur de 10 ETP (soit 5 ETPT en 2024) pour le renforcement des contrôles dans le champ du handicap ; l’extension en année pleine du schéma d’emplois 2023 des ARS de 45 ETP pour renforcer l’échelon départemental et les missions autonomie et veille et sécurité sanitaire des agences, et 17 ETP pour la préparation des JOP, ainsi que les crédits permettant de financer les renforts complémentaires alloués aux ARS durant la période des Jeux Olympiques 2024 (+11,5 ETPT en 2024).
 

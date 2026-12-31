@@ -24,7 +24,6 @@ errata: []
 ## Décembre 2025
 
 <!-- p. 3 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
 
 PATRIMOINE I
 
@@ -61,7 +60,6 @@ Chaque rapport est réalisé par un ou deux rapporteurs généraux, qui s’appu
 Le rapport général comme les rapports particuliers, sont rendus publics et sont consultables sur le site internet www.ccomptes.fr/CPO. Seul le rapport général engage le CPO.
 
 <!-- p. 5 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
 
 PATRIMOINE III
 
@@ -119,7 +117,6 @@ PATRIMOINE III
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
 
 PATRIMOINE V
 
@@ -191,7 +188,6 @@ VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
 
 <!-- tableau id=p009-t182 pages=9 -->
 - **Titre** : PATRIMOINE VII
@@ -241,7 +237,6 @@ VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 Ont participé à la première phase des travaux sur ce rapport en tant que membres du CPO jusqu’à leur démission,
 
 <!-- p. 11 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
 
 PATRIMOINE IX
 
@@ -294,7 +289,6 @@ X CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 Les rapports particuliers sont des documents de travail n’engageant pas en tant que tels le Conseil des prélèvements obligatoires. Ces rapports particuliers sont consultables sur le site internet www.ccomptes.fr/CPO
 
 <!-- p. 13 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 1 -->
 
 # Sommaire
 
@@ -325,7 +319,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
     - 4.3. Des incitations fiscales peu adaptées aux besoins à venir de l’économie — p. 93
@@ -355,7 +348,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 3 -->
 
 <!-- sommaire -->
   - 3.3. Mettre fin à la dégressivité de l’imposition des plus hauts patrimoines — p. 192
@@ -363,7 +355,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 17 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 5 -->
 
 # Synthèse du rapport
 
@@ -380,7 +371,6 @@ L’imposition des revenus du patrimoine a fait l’objet d’une réforme impor
 L’imposition de la détention, recentrée sur l’immobilier, demeure très inégalitaire dans son expression la plus large, la taxe foncière, et contribue peu, pour ce qui concerne l’impôt sur la fortune immobilière, à assurer une contribution progressive des ménages à très hauts patrimoines aux charges publiques. Les droits de mutation à titre onéreux pèsent quant à eux sur les transactions immobilières.
 
 <!-- p. 18 -->
-<!-- entete-page: 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La taxation des donations et successions reste contrainte par des taux élevés et une assiette fortement réduite par différents dispositifs dérogatoires dont l’impact est croissant, surtout lorsqu’il se cumule : assurance-vie, démembrement de propriété, pacte Dutreil notamment.
 
@@ -395,7 +385,6 @@ Le cadre économique est l’objet d’un débat scientifique très riche, qui s
 Les données disponibles sur l’imposition de la détention et de la transmission du patrimoine apparaissent, plus que dans d’autres domaines fiscaux, insuffisamment précises. Pour certaines réformes, il est donc nécessaire de progresser dans la mise à disposition de données de qualité.
 
 <!-- p. 19 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 7 -->
 
 Le contexte démographique, juridique et économique justifie cependant pleinement de ne pas retarder d’autres réformes visant à corriger les principales distorsions d’imposition qui nuisent à l’efficacité économique, créent un sentiment d’injustice et fragilisent l’acceptation de l’impôt. En l’absence d’un consensus sur le bon niveau des prélèvements obligatoires sur le patrimoine, le présent rapport présente des recommandations dont l’impact serait globalement neutre pour les finances publiques.
 
@@ -408,7 +397,6 @@ Cette première orientation se décline notamment dans le domaine des prélèvem
 La deuxième exigence est d’accompagner les évolutions démographiques et sociétales, en simplifiant les transferts entre générations et les transmissions en ligne indirecte.
 
 <!-- p. 20 -->
-<!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cela permettrait de répondre aux enjeux démographiques du vieillissement de la population, notamment lors des successions, mais aussi d’adapter la fiscalité aux enjeux de familles où les enfants sont moins nombreux ou totalement absents, et où les testateurs souhaitent transmettre leur patrimoine dans un cercle plus large. L’adaptation des modalités de paiement des droits de mutation à titre gratuit, la limitation des droits sur les partages, une évolution mesurée de la réserve héréditaire, un nouvel abattement pour la transmission à l’enfant du conjoint, enfin une réduction des taux de DMTG (droits de mutation à titre gratuit) en ligne indirecte constituent des réponses utiles à ces défis.
 
@@ -421,7 +409,6 @@ Une imposition de la détention mieux conçue est également souhaitable afin de
 ##### Mais ces deux réformes se heurtent aux défis juridiques et économiques posés par les biens professionnels, particulièrement présents au sein des plus hauts patrimoines. Le Conseil constitutionnel
 
 <!-- p. 21 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 9 -->
 
 n’interdit pas d’intégrer les biens professionnels dans l’assiette d’une imposition sur le patrimoine, mais s’assure que ces biens sont, dans les faits, à la disposition du contribuable et que celle-ci n’est pas confiscatoire au regard des revenus réellement perçus par le contribuable. Sa jurisprudence rend l’intervention d’un plafonnement obligatoire, au moins au-delà d’un taux marginal de 1,8 % : ce plafonnement réduit mécaniquement la progressivité de l’impôt. Au plan économique, une imposition récurrente des biens professionnels est de nature à peser sur les décisions d’investissement et la compétitivité de l’économie française. Une imposition de ces biens à la transmission présente des effets économiques plus limités, dans un cadre constitutionnel beaucoup plus ouvert.
 
@@ -434,7 +421,6 @@ Le second, plus ambitieux et permettant une réduction plus marquée des barème
 Ces deux scénarios chiffrés diffèrent en termes d’ambition des mesures d’élargissement de l’assiette et d’accroissement de l’imposition des très hauts patrimoines, mais aussi de diminution du barème pour la majorité des contribuables. Tous deux permettent de réduire les distorsions liées à la fiscalité du patrimoine, tout en assurant une répartition plus équilibrée de la charge fiscale au sein de la population.
 
 <!-- p. 22 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 10 -->
 
 # Synthèse des recommandations
 
@@ -453,7 +439,6 @@ Recommandation n° 4 : continuer à rapprocher l’imposition des revenus tirés
 ##### Recommandation n°5 : diminuer le taux des droits d’enregistrement pour la reprise d’une entreprise individuelle ou d’une société.
 
 <!-- p. 23 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 11 -->
 
 Recommandation n° 6 : rapprocher le traitement fiscal des sommes transmises au titre de l’assurance-vie de celui de l’ensemble des transmissions en appliquant le barème des droits de mutation à titre gratuit (DMTG) en ligne directe à partir de la tranche marginale à 20 %.
 
@@ -476,7 +461,6 @@ Recommandation n° 11 : pour renforcer la liberté de tester tout en préservant
 ##### Recommandation n° 13 : alléger les taux des DMTG en révisant les barèmes pour les transmissions en ligne directe et indirecte dans le cadre d’une réforme équilibrée pour les finances publiques.
 
 <!-- p. 24 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Recommandation n° 14 : engager une réflexion sur le traitement fiscal des donations en nue-propriété.
 
@@ -495,7 +479,6 @@ Recommandation n° 17.1 : plafonner les possibilités d’optimisation de l’im
 Recommandation n° 17.2 : restreindre le champ du pacte Dutreil aux seuls actifs professionnels, allonger de deux ans la durée d’engagement nécessaire pour bénéficier de l’exonération partielle et rabaisser le taux d’exonération partielle de 75 à 50 %.
 
 <!-- p. 25 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 13 -->
 
 # Introduction
 
@@ -508,7 +491,6 @@ Après 1945, alors que la progressivité atteint l’ensemble des revenus, capit
 [^1]: 1 Bastien Lignereux, Les impôts sur le patrimoine de 1789 à nos jours , 2022, LGDJ. 2 Jusqu’en 1965, les revenus des propriétaires occupants de leur logement étaient majorés d’un montant représentatif du loyer du logement qu’ils occupaient gratuitement, appelé « loyer imputé » ou « loyer implicite ».
 
 <!-- p. 26 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 À partir du milieu des années 1970, le retour du débat sur la création d’un impôt sur le patrimoine va précipiter l’imposition des plus-values à l’IR en 1976, avec un taux de 15 % moyennant un abattement très élevé. En 1981, l’imposition sur la détention du patrimoine voit le jour, avec un débat marqué dès l’origine par la tension entre des taux élevés et des abattements massifs, notamment sur les biens professionnels, débat encadré par les nombreuses décisions du Conseil constitutionnel conduisant au plafonnement de l’impôt sur la fortune par rapport au revenu. Les taux augmentent sur l’imposition des successions et donations, alors que les abattements sont rognés par l’inflation.
 
@@ -523,7 +505,6 @@ L’ensemble de la fiscalité sur le patrimoine des ménages représente en 2024
 [^3]: 3 Ci-après également appelé « revenus du patrimoine ».
 
 <!-- p. 27 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 15 -->
 
 <!-- tableau id=p027-t212 pages=27 -->
 - **Titre** : Tableau n° 1 : Prélèvements obligatoires sur le patrimoine des ménages en 2024
@@ -548,7 +529,6 @@ Ces recettes sont amputées de 10,8 Md€ de dépenses fiscales classées comme 
 [^4]: 4 Les recettes sur les revenus du capital ont été calculées par la DG Trésor en appliquant la proportion de la fiscalité portant sur les revenus du capital des ménages dans l’ensemble des prélèvements sur les revenus des ménages (13,3 % en moyenne en 2022, source : National Tax List, Eurostat) aux prélèvements obligatoires (impôt sur le revenu, CEHR, CSG et CRDS) à partir des comptes nationaux de l’Insee. 5 Les dépenses fiscales s’analysent comme « des dispositions législatives ou réglementaires dont la mise en œuvre entraîne pour l’État une perte de recettes et donc, pour les contribuables, un allégement de leur charge fiscale par rapport à ce qui serait résulté de l’application de la norme, c’est-à-dire des principes généraux du droit fiscal français ».Toute mesure impliquant une perte de recettes pour le budget de l’État n’est donc pas une dépense fiscale ; qualifier une mesure de « dépense fiscale » suppose de se référer à une législation de base à laquelle elle dérogerait.
 
 <!-- p. 28 -->
-<!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le précédent rapport du Conseil des prélèvements obligatoires6 relevait en 2018 quatre séries de défauts principaux du système d’imposition du capital des ménages : son excessive complexité et sa faible lisibilité, sa difficulté à atténuer la dynamique déjà forte de concentration du capital, les insuffisantes adaptations aux évolutions économiques et démographiques, enfin l’inadaptation de l’imposition des non-résidents dans un contexte de mobilité internationale croissante.
 
@@ -559,7 +539,6 @@ Le rapport se compose de trois chapitres. L’imposition du patrimoine demeure e
 [^6]: 6 Les prélèvements obligatoires sur le capital des ménages, Conseil des prélèvements obligatoires, 2018
 
 <!-- p. 29 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 17 -->
 
 # Chapitre I – Une imposition complexe, inégalitaire et source de distorsions économiques
 
@@ -576,7 +555,6 @@ En France, la valeur du patrimoine des ménages a presque triplé en euros coura
 [^7]: 7 Source : Insee, Comptes nationaux 2024, base 2020.
 
 <!-- p. 30 -->
-<!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette évolution s’est cependant fortement infléchie depuis la crise financière. Depuis 2010, le patrimoine net des ménages n’a progressé que de 2,3% en moyenne en euros courants, contre 2,0% pour le revenu disponible net.
 
@@ -621,7 +599,6 @@ Suède Royaume-Uni États-Unis
 Source : CPO, à partir des données de l’OCDE
 
 <!-- p. 31 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 19 -->
 
 De récents travaux de recherche du World inequality lab8 confirment l’augmentation extrêmement forte, à l’échelle mondiale du ratio richesse/revenu, passant d'environ 391 % du produit intérieur net mondial en 1980 à plus de 627 % en 2025, une augmentation sans précédent dans l'histoire. Les rendements moyens du capital ont légèrement diminué, passant de 7,5 % à 5,6 %, mais sont restés bien supérieurs aux taux de croissance des revenus. Pour la France, l’étude du WID montre que la richesse privée nette est passée de 200 % à 300 % entre 1950 et 1995, puis a fortement augmenté dans les trente dernières années pour atteindre 600%.
 
@@ -634,7 +611,6 @@ Les dettes représentent une part limitée du patrimoine brut des ménages. La F
 [^8]: 8 L. Bauluz, P. Brassac, J. Dietrich, C Martinez-Toledano, G. Nievas, M. Odersky, T. Piketty, A. Sodano, A ; Somanchi, Global wealth accumulation and ownership patterns, 1800 – 2025 , 09/2025
 
 <!-- p. 32 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 3 : dette et patrimoine moyen des ménages en 2022
 
@@ -679,7 +655,6 @@ Au sein de l’OCDE, le patrimoine des ménages est majoritairement composé de 
 En France, le patrimoine financier représente seulement 30 % du patrimoine des ménages, en dessous de l’Allemagne (34 %), du Danemark (45 %) et surtout des États-Unis (59 %). Toutes catégories socio-professionnelles (CSP) confondues, les actifs les plus couramment détenus sont le livret d’épargne, la résidence principale (57 % des ménages sont propriétaires de leur résidence principale) et l’assurance-vie, qui progresse le plus rapidement. En revanche, la détention d’épargne retraite, de valeurs mobilières, d’épargne salariale ou de patrimoine professionnel concerne moins de 20 % des ménages.
 
 <!-- p. 33 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 21 -->
 
 ##### Graphique n° 4 : taux de détention par grand type d'actifs et endettement en France, entre 2010 et 2024
 
@@ -688,7 +663,6 @@ Note de lecture : Le taux de détention d’une résidence principale inclut les
 La détention d’une assurance-vie est corrélée à l’âge. 26% des moins de 30 ans et 51% des plus de 70 ans y ont investi une partie de leur épargne. La détention de valeurs mobilières et d’épargne salariale est corrélée à la CSP. L’épargne salariale est très fréquente chez les cadres (44%) et les valeurs mobilières chez les professions libérales (43%).
 
 <!-- p. 34 -->
-<!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 5 : taux de détention de certains produits financiers en 2024
 
@@ -725,7 +699,6 @@ La détention de la résidence principale augmente aussi avec l’âge : 17% pou
 L’importance du patrimoine immobilier est commune à l’ensemble des pays membres de l’OCDE, États Unis exceptés. Mais le taux de propriétaires varie fortement d’un pays à l’autre : 45 % des ménages sont propriétaires de leur résidence principale en Allemagne contre 78 % en Italie et 56 % en France (en moyenne en zone euro ce taux est de 61 % en 2020-2021). Ces variations semblent s’expliquer surtout par des différences d’accès à la propriété des ménages les moins dotés en patrimoine : en Allemagne, au sein des 50 % de ménages les moins riches, seuls 7 % sont propriétaires de leur résidence principale contre 21 % en
 
 <!-- p. 35 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 23 -->
 
 France et 58 % en Italie9. Le recours à l’emprunt pour financer l’acquisition de la résidence principale dépend également des pays considérés10.
 
@@ -738,7 +711,6 @@ Source : Insee Références, Revenus et patrimoine des ménages, édition 2024, 
 [^9]: 9 Insee Références, Revenus et patrimoine des ménages, « 2.10 Patrimoine immobilier des ménages de la zone euro », 2024. 10 OCDE, La fiscalité immobilière dans les pays de l’OCDE, 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La courbe de Lorenz11 ,qui reprend les données de l’enquête Histoire de vie et patrimoine réalisée par l’Insee, montre encore plus clairement ces différences dans la composition des patrimoines : en 2021, les 10 % les plus aisés détenaient environ 50 % du patrimoine brut hors reste12 en France (courbe rouge), tandis que les 50 % les plus pauvres n’en détenaient que 8 %. Ces même 10 % les plus aisés détenaient 99 % du patrimoine professionnel total en France.
 
@@ -751,7 +723,6 @@ Note : Les ménages sont classés par ordre croissant de patrimoine (brut hors r
 [^11]: 11 La courbe de Lorenz est une représentation graphique permettant de visualiser la distribution d’une série statistique au sein d’une population, par rapport à une ligne droite de référence représentant une situation d’égalité parfaite. Elle a été développée par Max O. Lorenz en vue d'une représentation graphique des inégalités de revenu. 12 Patrimoine brut hors véhicules, biens durables et objets de valeur. 13 Voir RP 4 « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine »- Pauline Callac, Alexandre Jehan
 
 <!-- p. 37 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 25 -->
 
 A contrario, les individus les plus jeunes et ceux exerçant des professions d’ouvriers ou d’employés détiennent en moyenne un patrimoine plus faible et moins diversifié que la population décrite précédemment, avec une concentration du patrimoine sur les livrets.
 
@@ -764,7 +735,6 @@ Ces différences de richesse peuvent aussi refléter des effets de cohorte : la 
 [^14]: 14 Hood, A. et R. Joyce (2017), Inheritances and Inequality across and within Generations, Institute for Fiscal Studies. 15 Fundacion Afi (2024), Demografía, vivienda y brechas de riqueza. En 2022, seuls 32% des ménages espagnols de moins de 35 ans (nés après 1987) possédaient leur résidence principale, contre plus de 65% des jeunes en 2002 (nés entre 1967 et 1980).
 
 <!-- p. 38 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En France, en moyenne, la tranche d’âge 60-69 ans, en 2021, détient le plus haut montant de patrimoine net (361 400 €16). Cette agrégation du patrimoine brut cache des disparités selon la catégorie de patrimoine. La courbe de patrimoine détenu est ainsi, pour les actifs financiers, constamment croissante avec l’âge jusqu’à 75 ans, puis stable. Elle est, pour le patrimoine professionnel, croissante jusqu’à 50 ans, puis résolument décroissante au-delà et, pour le patrimoine immobilier, croissante jusqu’à 53 ans, stable jusqu’à 75 ans, et décroissante au-delà.
 
@@ -787,7 +757,6 @@ Note : Les courbes sont lissées pour rendre les tendances plus visibles. Champ 
 [^16]: 16 Insee Références, Les revenus et le patrimoine des ménages, fiche 2.4 Patrimoine des ménages, 17 octobre 2024
 
 <!-- p. 39 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 27 -->
 
 ##### 1.2.3. Les écarts de patrimoine s’accroissent en fonction du genre
 
@@ -804,7 +773,6 @@ Arrondel et Masson19 rappelaient en 2016 les trois facteurs importants influant 
 [^17]: 17 Nicolas Frémeaux et Marion Leturcq, « Inequalities and the individualization of wealth », Journal of Public Economics, 2020, cite par le RP 4 « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine »- Pauline Callac, Alexandre Jehan 18 Céline Bessière et Sibylle Gollac, Le genre du capital. Comment la famille reproduit les inégalités, La Découverte, 2020. 19 Les épargnants français dans la « grande récession » : préférences, anticipations et choix de portefeuille, Luc Arrondel et André Masson, Institut CDC pour la recherche, PSE, 2016
 
 <!-- p. 40 -->
-<!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ils montraient, suite à la crise de 2008, un changement important de pratiques, avec une diminution de 50 % du nombre d’actionnaires entre 2008 et 2015, et une progression concomitante des dépôts sur les livrets réglementés. Plutôt que les ressources disponibles, l’aversion au risque ou la préférence temporelle, l’enquête réalisée mettait en lumière le poids déterminant de la perception de l’avenir dégradée, après la crise des dettes souveraines de 2011, qui avait pour conséquence des anticipations négatives sur la rentabilité des actions.
 
@@ -817,7 +785,6 @@ La hiérarchie n’est pas la même sur le placement de l’épargne dans ces di
 [^20]: 20 Baromètre annuel « Les français, l’épargne et la retraite », Ipsos pour le cercle des épargnants, janvier 2025 21 Les français, l’épargne et la retraite, IFOP CECOP, printemps 2025
 
 <!-- p. 41 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 29 -->
 
 L’approche est radicalement différente chez les épargnants américains qui, selon une enquête récente22, mettent au premier rang le marché boursier (27 %), devant l’immobilier (24 %), l’épargne liquide et les certificats de dépôt (21 %).
 
@@ -830,7 +797,6 @@ En termes de placements, la préférence va par ailleurs à des produits peu ren
 [^22]: 22 Bankrate survey, January 17-19, 2025 23 Baromètre annuel « Les français, l’épargne et la retraite », IPSOS pour le cercle des épargnants, janvier 2025 24 Cette préférence affichée ne correspond pas nécessairement aux comportements réels marqués par un taux d’épargne élevé des ménages depuis 2020. 25 Dohmen, T, A Falk, B Golsteyn, D Huffman and U Sunde (2017), “Risk attitudes across the life course”, Economic Journal 127(605): F95-F116. Les deux pays étudiés se caractérisent, à la différence de la France, par un poids important de l’épargne-retraite.
 
 <!-- p. 42 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 1.4. Le patrimoine se concentre et la part de la richesse héritée croît
 
@@ -843,7 +809,6 @@ Selon les données du World Inequality Lab, en 2023, 10 % de la population adult
 [^26]: 26 78 % trouvent « pas normal » que les pouvoirs publics cherchent à orienter l’épargne des ménages sur certains produits plutôt que sur d’autres en faisant varier le taux d’imposition sur les rendements financiers obtenus 27 Le patrimoine personnel net est la somme de tous les actifs financiers (obligations ou capitaux propres) et non financiers (immobilier et foncier) détenus par les individus, nette de leurs dettes.
 
 <!-- p. 43 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 31 -->
 
 ##### Graphique n° 9 : distribution du patrimoine personnel dans une sélection de pays de l’OCDE
 
@@ -896,7 +861,6 @@ Source : CPO d’après Insee Focus n°287, 25 janvier 2023, et Histoire de vie 
 [^500]: 500 000
 
 <!-- p. 44 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 1.3.2. Une concentration croissante en France depuis 2009
 
@@ -939,7 +903,6 @@ L’inégale répartition des revenus du patrimoine s’est également renforcé
 [^28]: 28 Les foyers « riches » au sens de l’Observatoire des inégalités sont ceux dont le patrimoine représente le triple du patrimoine brut médian, ce qui représente 5 millions de personnes. La notion de foyers les plus aisés, portée notamment par la direction générale des finances publiques, concerne les 0,1 % des foyers avec les revenus ou les patrimoines les plus élevés en France, soit environ 40 700 foyers. Cette définition différencie les foyers à très hauts revenus (THR) qui percevaient au moins 463 000 €
 
 <!-- p. 45 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 33 -->
 
 ##### 1.3.3. Des écarts de niveau de richesse amplifiés par les différences de composition
 
@@ -958,7 +921,6 @@ Les transmissions intergénérationnelles jouent un rôle crucial dans l’accum
 de revenus par an en 2022 et les foyers à très haut patrimoine (THP) qui possédaient au moins 2,7 M€ de patrimoine la même année. 29 Indicateurs de l’OCDE, prix des logements et prix des actions.
 
 <!-- p. 46 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 détenu est en forte croissance depuis les années 1990 dans les pays étudiés à l’exception de la Suède30.
 
@@ -1009,7 +971,6 @@ En France, la part d’héritages d’une valeur au moins égale à 100 000 € 
 [^30]: 30 André Masson (L'Héritage au XXIe siècle, Odile Jacob, 2025) rappelle cependant que les modalités d’évaluation de la part du patrimoine transmis par héritage dans le patrimoine privé font l’objet de vives controverses académiques 31 Alvaredo, F., B. Garbinti et T. Piketty (2017), « On the Share of Inheritance in Aggregate Wealth: Europe and the USA, 1900–2010 », Economica, vol. 84/334, pp. 239-260, 32 Henry Ohlsson & Jesper Roine & Daniel Waldenström, 2020. "Inherited Wealth over the Path of Development: Sweden, 1810–2016," Journal of the European Economic Association, European Economic Association, vol. 18(3), pages 1123-1157.
 
 <!-- p. 47 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 35 -->
 
 ##### Graphique n° 13 : répartition des héritages selon leur montant et le revenu disponible du ménage des héritiers
 
@@ -1024,7 +985,6 @@ Plusieurs tendances démographiques vont amplifier ces phénomènes dans un proc
 [^33]: 33 Enquête HVP, Insee 34 Piketty, T. (2011), « On The Long-Run Evolution of Inheritance: France 1820-2050 », The Quaterly Journal of Economics. 35 Clément Dherbécourt, Peut-on éviter une société d’héritiers ?, France Stratégie, note d’analyse n° 51, janvier 2017
 
 <!-- p. 48 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En outre, l’allongement de la durée de vie va reporter les transmissions patrimoniales, accentuant le rythme de diminution du patrimoine relatif des jeunes générations. Les projections de l’Insee sur l'âge moyen auquel on hérite (par donation ou succession) sont de 55 ans en 2035 et 60 ans en 2070, alors que cet âge était de 42 ans en 198037. La facilitation des donations, notamment la loi TEPA de 2007, ne semble pas avoir limité la concentration patrimoniale par âge.
 
@@ -1035,7 +995,6 @@ Le patrimoine des ménages est imposé à plusieurs étapes : lors de sa détent
 [^36]: 36 Alexandre Ouizille, Théo Iberrakene, Boris Julien-Vauzelle, Face à la « grande transmission », l’impôt sur les grandes successions, novembre 2024. 37 Conseil des prélèvements obligatoires. (2018). Les prélèvements obligatoires sur le capital des ménages.
 
 <!-- p. 49 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 37 -->
 
 <!-- tableau id=p049-t224 pages=49 -->
 - **Titre** : Tableau n° 2 :  schéma simplifié de l’architecture des prélèvements obligatoires sur le patrimoine des ménages
@@ -1060,7 +1019,6 @@ Le patrimoine des ménages est imposé à plusieurs étapes : lors de sa détent
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le rendement de ces prélèvements représente 113,2 Md€ en 2024, soit 3,9 % du PIB, qui se répartissent comme suit : 64,3 Md€ sur la détention et la transmission, soit 0,4 % du patrimoine net des ménages ; 48,9 Md€ sur les revenus du patrimoine, soit 11,6 % des revenus du patrimoine des ménages.
 
@@ -1081,7 +1039,6 @@ Ensemble des prélèvements obligatoires PIB
 Note : Les prélèvements obligatoires sur les revenus du capital et plus-values des ménages ont été calculées par la DG Trésor pour 2023. Source : A. Eupherte, B. Pfeiffer, CPO, 2025, d’après Insee, comptes nationaux 2023, base 2020, et Commission européenne, Taxation Trends.
 
 <!-- p. 51 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 39 -->
 
 La part des prélèvements sur les revenus du patrimoine dans le PIB qui avait diminué après l’imposition des revenus mobiliers au barème en 2014 est d’abord remontée depuis l’instauration du prélèvement forfaitaire unique (PFU) en 2018, mais est retombée à 1,5 % du PIB en 2023.
 
@@ -1096,7 +1053,6 @@ L’analyse rétrospective par grand type d’imposition montre une certaine sta
 La France se caractérise au sein de l’OCDE par une imposition du patrimoine forte tant sur la détention et les mutations que sur les revenus du patrimoine. Ce niveau d’imposition reflète le niveau globalement élevé des prélèvements obligatoires en France, mais aussi une structure de prélèvements dans laquelle le capital est plus imposé que dans les pays de puissance économique comparable.
 
 <!-- p. 52 -->
-<!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’imposition de la détention et des mutations du patrimoine représente, en 2022, en moyenne 1,8 % du PIB des pays membres de l’OCDE. La France arrive en quatrième position à 3,7 % du PIB, juste derrière Israël, le Royaume-Uni (4,0 %) et la Corée (3,8%), et nettement au-dessus de la Belgique (3,3 %), de l’Espagne (2,6 %), de l’Italie (2,5 %), de la Suisse (2,2 %) ou de l’Allemagne (1,1 %). En parts relatives de l’ensemble des prélèvements obligatoires, la France ne se classe qu’au huitième rang, avec 8,1 %, loin derrière le Royaume-Uni (11,3 %) et les États-Unis (10,6 %), mais significativement au-dessus de la moyenne de l’OCDE (5,3 %).
 
@@ -1107,7 +1063,6 @@ Sur la période plus récente, les niveaux de prélèvements ont légèrement au
 Par rapport à ses voisins européens, la France continue cependant à se distinguer par un niveau élevé d’imposition du stock de capital, comme cela ressort du graphique ci-dessous (données de la Commission européenne).
 
 <!-- p. 53 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 41 -->
 
 ##### Graphique n° 16 : impôts sur le stock de capital en % du PIB (impôts sur propriété immobilière, successions, donations, transactions immobilières, …)
 
@@ -1124,7 +1079,6 @@ Pour l’imposition sur les donations et les successions, la France se distingue
 Pour l’imposition des revenus du capital, les données de l’Union européenne sont plus précises que celles de l’OCDE sur ce champ (qui excluent les plus-values), même si elles ne prennent pas en compte les loyers perçus et intègrent les gains des jeux d’argent. Les recettes fiscales des revenus du patrimoine des ménages38 représentent, en 2023, 0,9 % du PIB de l’Union. Elles croissent sur le long terme, mais stagnent depuis 2019. En France, les recettes tirées des revenus du capital des ménages sont les plus élevées de l’Union européenne (1,7 % du PIB).
 
 <!-- p. 54 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 17 : impôts sur les revenus du capital des ménages (en % du PIB)
 
@@ -1149,7 +1103,6 @@ Depuis la suppression de l’impôt de solidarité sur la fortune (ISF) en 2018,
 [^38]: 38 Dans les rapports préparatoires au présent rapport, le choix a été fait de ne pas retenir dans leur définition les données relatives aux travailleurs indépendants, qui intègrent des éléments liés à leur activité professionnelle.
 
 <!-- p. 55 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 43 -->
 
 ##### Graphique n° 18 : rendement des PO sur la détention de patrimoine depuis 2012
 
@@ -1164,7 +1117,6 @@ Le rendement des taxes foncières croît en euros constants de 15,9 Md€ en 201
 [^39]: 39 DGCL (2024), « La fiscalité directe locale en 2023 ». 40 La détention d’un logement peut également donner lieu à d’autres taxes, selon le statut du logement et sa localisation, telle que la taxe pour l’enlèvement des ordures
 
 <!-- p. 56 -->
-<!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les montants de la TFPB et de la TFPNB correspondent à la valeur locative cadastrale (VLC)41 fixée par l’administration fiscale multiplié par le taux fixé par les collectivités locales. La loi de finances pour 2020 a prévu une révision des VLC pour mieux prendre en compte la réalité économique. La réforme a été reportée pour les locaux particuliers au 1er janvier 2028 par la loi de finances pour 2023. Un nouveau report au 1er janvier 2031 est envisagé dans le PLF 2026.
 
@@ -1177,7 +1129,6 @@ En France, la taxe foncière est un impôt régressif qui pèse davantage sur le
 ménagère. Les logements vacants ou les résidences secondaires font l’objet d’une fiscalité spécifique ? 41 La VLC correspond au loyer annuel théorique que le propriétaire pourrait tirer du bien s’il était loué. Les VLC ont été calculées sur la base des conditions du marché locatif au 1er janvier 1970 pour les propriétés bâties et de celui de 1961 pour les propriétés non bâties. Elles sont revalorisées chaque année sur la base d’un indice, correspondant depuis 2018 au glissement annuel de l’inflation. 42 Les ménages au patrimoine immobilier le plus élevé paient relativement moins de taxe foncière que les ménages les moins dotés, Mathias André, Olivier Meslin, Insee analyses, n°91, décembre 2023 bénéficient d’exonération de TF) s’acquittent d’un montant de TF représentant 0,67% du montant de leur patrimoine immobilier brut, tandis que le dernier centième de la distribution s’acquitte d’un montant de TF représentant seulement 0,22% de la valeur brute de son patrimoine immobilier. Entre ces deux extrêmes, la courbe décroît continument.
 
 <!-- p. 57 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 45 -->
 
 ##### Graphique n° 19 : taxe foncière nette en pourcentage du patrimoine immobilier brut, en 2017
 
@@ -1198,7 +1149,6 @@ Depuis la loi de finances pour 2018, l’impôt sur la fortune immobilière (IFI
 [^43]: 43 Ce sont des dettes exigibles au 1er janvier de l’année d’imposition. Elles sont afférentes à des dépenses d’acquisition de biens ou droits immobiliers, de réparation et d’entretien de ces biens, d’amélioration, de construction, de reconstruction ou d’agrandissement ainsi que celles incombant normalement à l’occupant, dues à raison desdites propriétés (taxe foncière hors ordures ménagères, IFI théorique dû au 1er janvier de l’année d’imposition.
 
 <!-- p. 58 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 C’est un impôt progressif doté de six tranches d’imposition, avec un taux marginal maximal de 1,5 % (au-dessus de 10 M€). Un abattement de 30% est prévu sur la résidence principale, tandis que le redevable peut imputer sur son imposition 75% du montant de dons effectués au profit de certains organismes d’intérêt général44, dans la limite de 50 000 €. Le montant d’IFI est plafonné à hauteur de 75% des revenus.
 
@@ -1211,7 +1161,6 @@ La littérature scientifique avait relevé des effets importants des dernières 
 [^44]: 44 Tels que des établissements de recherche ou d’enseignement supérieur, des fondations reconnues d’utilité publique, de structures d’insertion par l’activité économique, des fondations partenariales, etc. 45 Source : Comité d’évaluation des réformes de la fiscalité du capital, Rapport final, octobre 2023. 46 Bach, L., Bozio, L., Guillouzouic, A., Leroy C. & Malgouyres, C. (2024) « Follow the money! Why dividends overreact to flat-tax reforms." 47 Bach L., Bozio A., Guillouzouic A. et Malgouyres C. (2021), Évaluer les effets de l’impôt sur la fortune et de sa suppression sur le tissu productif, rapport IPP n° 36,
 
 <!-- p. 59 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 47 -->
 
 ### 2.3. Une simplification inachevée des prélèvements sur les revenus du patrimoine
 
@@ -1250,7 +1199,6 @@ Source : A. Descours, P. Hodille, P. Livet, CPO, 2025, d’après data on taxati
 Institut des politiques publiques, octobre. Bach L., Bozio A., Fize É., Guillouzouic A. et Malgouyres C. (2023c), Évaluation des réformes de la fiscalité du capital – Effets sur la création d’entreprises, l’expatriation et la circulation de l’épargne, rapport IPP n° 47, Institut des politiques publiques, octobre.
 
 <!-- p. 60 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Avant la réforme de 2018, la principale évolution de cette imposition était l’augmentation particulièrement forte du taux global des prélèvements sociaux sur les revenus du capital et les plus-values de cession, passé en plusieurs étapes de 2,9 % en 1996 à 17,2 % en 201848. De ce fait, la part de ces prélèvements dans le PIB a augmenté de 0,68 % en 2010 à 1,2 % en 2024.
 
@@ -1267,7 +1215,6 @@ Les réformes de la fiscalité des revenus du capital de 2013 et 2018 ont entra�
 [^48]: 48 Lors de la discussion du PLFSS 2026 en novembre 2025, une éventuelle augmentation supplémentaire de ce taux a été discutée. 49 Dans ce cas, un abattement forfaitaire de 40 % s’applique sur les dividendes avant imposition au barème. Cela n’est intéressant que si le contribuable se situe dans les deux premières tranches du barème (pour 2024, un revenu inférieur à 29 315 euros).
 
 <!-- p. 61 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 49 -->
 
 Il ressort des analyses conduites par le CPO comme par le comité d’évaluation des réformes de la fiscalité du capital piloté par France Stratégie51 , que les taux marginaux et moyens d’imposition des revenus du capital en France se sont rapprochés de ceux des autres pays membres de l’OCDE, que la mise en place du PFU a encouragé la distribution de dividendes (les dividendes déclarés par les ménages sont passés d’environ 14 Md€ de 2013 à 2017 à 23 Md€ entre 2018 et 2020) et les cessions de valeurs mobilières, avec des recettes fiscales supérieures aux anticipations. Les données fiscales disponibles confirment ces effets.
 
@@ -1306,7 +1253,6 @@ Contrairement au remplacement de l’ISF par l’IFI, la mise en place du PFU, c
 [^50]: 50 Bach, L., Bozio, L., Guillouzouic, A., Leroy C. & Malgouyres, C. (2024) « Follow the money! Why dividends overreact to flat-tax reforms." 51 Comité d’évaluation des réformes de la fiscalité du capital, octobre 2023, France stratégie.
 
 <!-- p. 62 -->
-<!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Des mouvements opposés des flux de dividendes en réponse aux réformes, il peut être tiré la conclusion que la réforme du PFU s’est auto-financée à court terme, comme le CPO l’a observé dans son rapport d’octobre 2025 sur l’imposition des revenus. Ces mouvements illustrent aussi l’importance, d’une part, d’évaluer l’efficacité des réformes sur la fiscalité du patrimoine à l’aune des effets de comportement qu’elles induisent et, d’autre part, d’apporter une certaine stabilité dans la fiscalité du capital afin d’orienter les anticipations des agents économiques et d’éviter des comportements de thésaurisation dans l’attente d’une fiscalité future espérée plus avantageuse.
 
@@ -1321,7 +1267,6 @@ Pour les revenus issus de la location nue, le régime micro-foncier s’applique
 [^52]: 52 Les propriétaires résidents ne sont plus imposés pour le « loyer implicite » que représente l’occupation de leur logement depuis 1965.
 
 <!-- p. 63 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 51 -->
 
 Pour les revenus issus de la location meublée, si les revenus locatifs annuels du foyer fiscal sont inférieurs à 23 000 € ou si les revenus locatifs sont inférieurs au montant total des autres revenus d’activité du foyer, le statut de loueur en meublé non professionnel (LMNP) s’applique. Le régime micro-BIC s’applique53 d’une part, avec un abattement forfaitaire de 50 %, aux revenus locatifs tirés des locations meublées de longue durée, des chambres d’hôtes et des meublés de tourisme classés lorsque ces revenus sont inférieurs à 77 700 €, d’autre part, avec un abattement forfaitaire de 30% aux revenus locatifs tirés des meublés de tourisme non classés lorsqu’ils sont inférieurs à 15 000 €. Au-delà de ces deux seuils, le régime réel s’applique : les revenus sont soumis au barème de l’IR après déduction des charges réelles et de l’amortissement (logement et meubles).
 
@@ -1332,7 +1277,6 @@ Les revenus fonciers déclarés ont fortement augmenté de 2012 à 201854. À co
 [^53]: 53 Depuis la loi Le Meur du 19 novembre 2024 visant à encadrer la location des meublées de tourisme, pour les revenus locatifs perçus à partir de 2024. 54 Comme pour les revenus de capitaux mobiliers et les plus-values mobilières, il n’est pas possible d’isoler au sein du rendement de l’IR la part attribuable aux revenus immobiliers, mais il est possible d’observer les montants de revenus déclarés.
 
 <!-- p. 64 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 22 : montant total de revenus fonciers (régime réel + micro) déclarés depuis 2012
 
@@ -1361,7 +1305,6 @@ Dans son rapport Pour une fiscalité du logement plus cohérente, publié en dé
 [^55]: 55 En 2023, Eurostat relevait en France 152 millions de nuitées d’hébergements touristiques proposés par les particuliers via ces plateformes. 56 Les modalités possibles de ce rapprochement ont été précisées par le CPO dans une note d’octobre 2024, Conseil des prélèvements obligatoires, Vers un rapprochement des régimes fiscaux de la location meublée et de la location nue, octobre 2024
 
 <!-- p. 65 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 53 -->
 
 ##### 2.3.3. Un traitement spécifique des plus-values immobilières
 
@@ -1372,7 +1315,6 @@ Le régime de droit commun des plus-values immobilières prévoit une imposition
 [^57]: 57 Loi n° 2024-1039 du 19 novembre 2024 visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale 58 Loi de finances pour 2025, article 84. 59 Ce taux est augmenté d’une surtaxe en cas de plus-value imposable supérieure à 50 000€, allant de 2 % à 6 % en fonction du montant de la plus-value réalisée.
 
 <!-- p. 66 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2.3.4. Des régimes dérogatoires nombreux et coûteux
 
@@ -1399,7 +1341,6 @@ Les principales dépenses fiscales portent sur l’immobilier et l’épargne r�
 [^60]: 60 Cf. « L'imposition des plus-values immobilières des particuliers » – Cour des comptes -novembre 2025.
 
 <!-- p. 67 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 55 -->
 
 <!-- tableau id=p067-t176 pages=67 -->
 |  |  |  |
@@ -1426,7 +1367,6 @@ Les principales dépenses fiscales portent sur l’immobilier et l’épargne r�
 Les revenus fonciers et les réductions ou crédits d’impôts (RI/CI) afférents aux investissements locatifs constituent la part la plus importante des dépenses fiscales liées à l’imposition des revenus du patrimoine. Ce sont notamment la déduction des dépenses de réparations et d'amélioration, les réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel) ou le dispositif Scellier intermédiaire d’investissement locatif. Deux éléments déclassés s’y ajoutent : l’abattement par année de détention pour la cession de biens ou droits immobiliers et l’exonération pour la cession de la résidence principale. Le coût de l’absence de taxation des loyers implicites n’est pas évalué dans le cadre des annexes au projet de loi de finances. Botey et Chapelle (2024) l’estiment entre 9 et 11 Md€ en 201061.
 
 <!-- p. 68 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré 1 : le traitement fiscal dérogatoire des bois et forêts et des
 
@@ -1441,7 +1381,6 @@ Les exonérations de revenus de capitaux mobiliers représentent un total de 2,8
 [^61]: 61 Botey M. et Chapelle G., La non-imposition des loyers imputés : un cadeau pour Harpagon ? une estimation dans le cas de la France, Économie et statistique, décembre 2023.
 
 <!-- p. 69 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 57 -->
 
 Parmi les différents produits faisant l’objet d’un traitement dérogatoire, on peut mettre en avant :
 
@@ -1456,7 +1395,6 @@ Le traitement fiscal de l’épargne retraite mérite une attention particulièr
 [^62]: 62 En cas de sortie en capital ou de retrait partiel du capital, les produits des primes versées sur les contrats d’assurance-vie ouverts à compter du 27 septembre 2017 sont imposés à l’impôt sur le revenu via un prélèvement forfaitaire libératoire de 7,5 % après application d’un abattement annuel de 4 600 € pour les personnes seules (9 200 € pour les couples), si la durée de détention du contrat est supérieure à 8 ans et que l’encours total est inférieur à 150 000€. Si ces deux dernières conditions ne sont pas respectées, le PFU de 12,8 % s’applique. Les produits d’assurance-vie sont également soumis aux prélèvements sociaux au taux de 17,2 % depuis 2018 (contre 15,5 % au cours des cinq années ayant précédé la réforme de 2018), quelle que soit la nature du contrat. 63 Cour des comptes, L’épargne retraite, entre produit financier et complément de retraite, un dispositif coûteux aux objectifs à clarifier, rapport public thématique, novembre 2024.
 
 <!-- p. 70 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ces dispositifs dérogatoires peuvent nuire aux objectifs globaux assignés à la politique fiscale. La multiplicité des objectifs de la politique fiscale risque de mener à des effets non souhaités, en particulier une faible incitation à la diversification patrimoniale. Entre le cinquième et le neuvième décile de patrimoine, les ménages possèdent plus de 70 % de leur patrimoine sous forme immobilière (Cheloudko et al., 202464). Les dispositifs fiscaux de soutien à l’investissement locatif ont notamment contribué à orienter l’épargne des ménages de cette catégorie vers une allocation de l’épargne très peu diversifiée (Levy, 202265). Les ménages les plus aisés ont, en revanche, un patrimoine plus diversifié.
 
@@ -1471,7 +1409,6 @@ Les droits de mutation à titre onéreux (DMTO) portent sur les transactions imm
 [^64]: 64 Cheloudko P. et al. (2024), « En vingt ans, les inégalités de patrimoine se sont accrues, en lien avec la hausse des prix de l’immobilier », Insee Références. 65 Levy, A. (2022) « Housing policy with home-biased landlords: Evidence from french rental markets ». Working paper.
 
 <!-- p. 71 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 59 -->
 
 -la taxe de publicité foncière (TPF) ou droit d’enregistrement, perçue par le département, à un taux maximal de 4,5 % pour les primo-accédants et 5 % pour les autres acquéreurs66 ;
 
@@ -1486,7 +1423,6 @@ Les DMTO représentent, en 2024, un montant de 14,8 Md€, soit 0,15% des actifs
 [^66]: 66 L’article 11 de la loi du 14 février 2025 de finances pour 2025 prévoit que les départements peuvent relever ce taux jusqu’à 5% pour les actes conclus entre le 1er avril 2025 et le 31 mars 2028, sauf pour les primo-accédants. 83 départements sur 100 ont voté dès la première année l’augmentation des taux autorisée par la loi de finances pour 2025. Avant cette augmentation, seuls deux départements n’avaient pas porté leur taux à l’ancien maximum légal (4,5%).
 
 <!-- p. 72 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 23 : rendement des PO sur les mutations du patrimoine depuis 2012
 
@@ -1497,7 +1433,6 @@ Du fait de son assiette, le rendement des DMTO est directement lié au volume de
 Avant la hausse de 2025, la France se situait au quatrième rang de l’OCDE (en points de PIB) pour les impôts sur les transactions immobilières, derrière la Corée du sud, l’Italie et la Belgique. Ce type d’impôt reste très limité dans les pays scandinaves ou aux États-Unis.
 
 <!-- p. 73 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 61 -->
 
 ##### Graphique n° 24 : recettes des taxes sur les transactions immobilières en 2022
 
@@ -1518,7 +1453,6 @@ En raison de rigidités structurelles, le marché immobilier français s’ajust
 La rigidité des prix tient au maintien d’un rendement locatif élevé en l’absence d’une offre locative suffisante, mais aussi aux comportements de rétention des propriétaires. Elle trouve en outre sa source dans la fiscalité du logement. Outre les biais afférents au régime de la location meublée mentionnés ci-dessus, le niveau élevé des DMTO et les abattements sur les plus-values immobilières pour durée de détention peuvent contribuer à réduire la rotation des biens.
 
 <!-- p. 74 -->
-<!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 2.5. Des droits de mutation à titre gratuit caractérisés par une assiette étroite et des taux élevés
 
@@ -1555,7 +1489,6 @@ Le barème des DMTG a été modifié en dernier lieu par la loi de finances rect
 [^67]: 67 Loi de finances n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014, article 61.
 
 <!-- p. 75 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 63 -->
 
 2014 reflète l’augmentation des patrimoines transmis et, après 2020, la hausse du taux de mortalité.
 
@@ -1570,7 +1503,6 @@ Au sein de l’OCDE, la France se caractérise par les droits de succession et d
 [^68]: 68 Insee Références, revenus et patrimoine des ménages, édition 2024, d’après enquête Histoire de vie et Patrimoine, 2020-2021
 
 <!-- p. 76 -->
-<!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 26 : recettes des droits de succession et donation en 2022, OCDE
 
@@ -1593,7 +1525,6 @@ Pour les héritiers en ligne directe, le taux varie entre 5 % et 45 %. Les frèr
 [^69]: 69 Au total, 62 % des successions portent sur un montant inférieur à 30 000 €.
 
 <!-- p. 77 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 65 -->
 
 <!-- tableau id=p077-t249 pages=77 -->
 - **Titre** : Tableau n° 5 :  abattements sur l’assiette des droits de succession selon le lien de parenté
@@ -1621,7 +1552,6 @@ Pour les héritiers en ligne directe, le taux varie entre 5 % et 45 %. Les frèr
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les mutations sont soumises à la règle dite du « rappel fiscal », qui prend en compte au moment de la succession ou de la donation les libéralités déjà consenties entre un même transmettant et un même bénéficiaire. Depuis la LFR pour 2012, le délai de déclaration et de rappel des donations antérieures est passé de dix à quinze ans. Le don familial de somme d’argent permet, en outre, des donations exonérées d’impôt dans le cadre familial70 dans la limite de 31 865 € tous les 15 ans, cumulable avec l’abattement de droit commun.
 
@@ -1636,7 +1566,6 @@ Des dispositifs dérogatoires puissants permettent de compenser les taux élevé
 [^70]: 70 Pour être éligible, le donateur doit faire le don à son enfant, son petit-enfant ou son arrière-petit-enfant. S’il n’a pas de descendants, il peut faire un tel don à son neveu ou sa nièce, et en cas de décès, son petit-neveu ou sa petite-nièce. 71 Notamment un engagement individuel d’un des dirigeants bénéficiaires d’être dirigeant de la société pendant au moins trois ans et un engagement des bénéficiaires à conserver leurs parts jusqu’à la fin d’une période d’engagement.
 
 <!-- p. 79 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 67 -->
 
 -les capitaux issus d’un contrat d’assurance-vie : versés au décès de l’assuré ils bénéficient d’une fiscalité favorable par rapport au droit commun, avec, dans le cas général, un abattement de 152 500 €, puis l’application d’un taux de 20 %, sans contrainte sur le lien de parenté72.
 
@@ -1645,7 +1574,6 @@ Selon les estimations faites par le Conseil d’analyse économique (CAE) en 202
 72 De manière plus précise, pour les contrats souscrits avant le 20 novembre 1991, les versements faits avant le 13 octobre 1998 ne sont pas taxés quel que soit l’âge, ceux faits postérieurement bénéficient quel que soit l’âge du versement d’un abattement de 152 500 € par bénéficiaire, puis sont taxés au taux de 20 % jusqu’à un montant de 700 000 € et à 31,25 % au-delà. Pour les contrats souscrits après le 20 novembre 1991, les versements faits avant le 13 octobre 1998 ne sont pas taxés si la personne a moins de 70 ans et bénéficient au-delà d’un abattement global de 30 500 € avant que ne s’applique le barème de droit commun des DMTG. Pour les versements postérieurs au 13 octobre 1998 l’abattement de 152 500 € par bénéficiaire s’applique si l’épargnant a moins de 70 ans, après le taux de taxation est de 20 % jusqu’à un montant de 700 000 € et à 31,25 % au-delà. S’il a 70 ans ou plus, l’abattement global de 30 500 € avant que ne s’applique le barème de droit commun des DMTG. 73 Dherbécourt, C., Fack, G., Landais, C., & Stantcheva, S. (2021). Repenser l’héritage. Notes du conseil d’analyse économique, 2021/9(69), 1–12. Ces estimations, construites à partir de bases de données de 2006 vieillies et non exhaustives et reposant sur un ensemble d’hypothèses économiques doivent être appréhendées avec précaution. 74 Eupherte A., Pfeiffer B. (2025). L’efficacité économique des prélèvements obligatoires sur le patrimoine des ménages. CPO. 75 Travaux en cours, données fournies dans le cadre des entretiens réalisés pour le présent rapport
 
 <!-- p. 80 -->
-<!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans une évaluation de politique publique, la Cour des comptes a chiffré le coût du dispositif Dutreil à 5,3 Md€ en 202476, année marquée par certaines grosses opérations. Le PLF 2026 estime pour sa part le coût du dispositif à 4 Md€.
 
@@ -1660,7 +1588,6 @@ Les différences de fiscalité entre différentes catégories de revenus du patr
 [^76]: 76 Cour des comptes, Le pacte Dutreil, novembre 2025 77 Piketty, T., Saez, E., & Zucman, G. (2018). Distributional national accounts: methods and estimates for the United States. The Quarterly Journal of Economics, 133(2), 553-609. 78 André, M., Germain, J. M., & Sicsic, M. (2023). Comptes nationaux distribués: une nouvelle manière de distribuer la croissance. Une expérience innovante au service du débat public, Courrier des statistiques, (9). 79 OCDE, Inégalités et fiscalité, 2024.
 
 <!-- p. 81 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 69 -->
 
 ## 3.1. Une imposition plus faible des revenus du capital, à rebours des objectifs de redistribution
 
@@ -1671,7 +1598,6 @@ La concentration des revenus sur les 1 % les plus aisés découle de manière tr
 [^80]: 80 Le pouvoir de marché d’une entreprise est la capacité d’une entreprise à relever ou maintenir ses prix au-dessus du niveau de concurrence (entreprises « faiseuse de prix »). Il se mesure notamment par les marges ou la profitabilité d’une entreprise. Pour plus de détails, cf. notamment Bauer A. et Boussard J., « Market Power and Labor Share », Économie et Statistique, 2020, (520-521), 125-146. 81 Pour plus de détails sur la méthodologie utilisée, cf. Auray S., Eyquem A., Garbinti B. & Goupille-Lebret J., Inégalités de revenus et de patrimoine : modèles, données et perspectives croisées, Sciences Po – OFCE Working Paper n° 10/2024
 
 <!-- p. 82 -->
-<!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 27 : scénarios contrefactuels relatifs à l’évolution de la part de revenu total détenue par les 1 % les plus aisés, de 1984 à 2019
 
@@ -1684,7 +1610,6 @@ Outre les effets résultant des performances boursières des entreprises, les ch
 Le suivi des réformes de politiques fiscales menées par l’OCDE montre néanmoins une tendance à l’augmentation des taux pour les tranches supérieures de redevables de l’impôt sur le revenu afin d’accroître les recettes publiques et de renforcer la progressivité du système sur la période la plus récente. Ainsi, en 2022 et 2023, plusieurs pays ont augmenté leurs taux d’impôt sur le revenu au sommet et introduit des tranches d’imposition supplémentaires pour les personnes à hauts revenus82. .
 
 <!-- p. 83 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 71 -->
 
 La France illustre cette tendance avec une imposition renforcée des revenus du patrimoine dans le haut de la distribution. Cela concerne la contribution exceptionnelle sur les hauts revenus (CEHR), impôt progressif intégré à l’impôt sur le revenu net : une personne seule devra payer 3 % pour la fraction de revenu fiscal de référence (RFR) comprise entre 250 001 € et 500 000 €, puis 4 % au-delà.
 
@@ -1699,7 +1624,6 @@ L’impôt sur la détention du patrimoine représente en théorie un levier pui
 [^82]: 82 OCDE, Inégalités et fiscalité, 2024. 83 Au sens des contribuables assujettis à la CEHR. 84 Diminué de certains abattements, bénéfices exonérés et plus-values pour lesquelles le report d’imposition expire. 85 Cette somme est majorée de 1 500 € par personne à charge et 12 500 € pour les contribuables soumis à une imposition commune. 86 Se décomposant en 17,2 % de prélèvements sociaux et 20 % d’impôt sur le revenu, dont 12,8 % au titre du PFU, 4 % au titre de la CEHR, et 3,2 % au titre de la CDHR.
 
 <!-- p. 84 -->
-<!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 FMI de 202187 estime ainsi que l’imposition de la fortune en Norvège améliore l’égalité des chances dans la génération suivante, une richesse parentale de 1 million de dollars étant associée, toutes choses égales par ailleurs, à un gain de 14 000 dollars en salaire annuel chez les enfants. La taxation de la richesse des parents permet ainsi de rendre la distribution de revenus avant imposition des enfants plus égalitaire et d’augmenter la mobilité intergénérationnelle de revenus.
 
@@ -1712,7 +1636,6 @@ Au total, les recettes tirées de ces impôts restent faibles. En 2022, selon l�
 [^87]: 87 Berg, K., & Hebous, M. S. (2021, March). Does a wealth tax improve equality of opportunity? evidence from Norway. 88 Cabré, J. M. D., & Moré, A. E. (2020). The redistributive effects of wealth tax. Social Observatory of la Caixa Fondation.
 
 <!-- p. 85 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 73 -->
 
 ##### Graphique n° 28 : évolution des recettes tirées de l’impôt sur le patrimoine global dans une sélection de pays de l’OCDE
 
@@ -1737,7 +1660,6 @@ Dans les pays qui ont maintenu leur impôt sur le patrimoine global, les simulat
 [^89]: 89 Jakobsen, K., Kleven, H., & Zucman, G. (2020). Wealth taxation and wealth accumulation: Theory and evidence from Denmark. Quarterly Journal of Economics, 135(1), 329–388. 90 Paquier, F., Schmitt, K., & Sicsic, M. (2019). Simulation des effets redistributifs de la transformation de l’ISF en IFI à l’aide du Modèle Ines. Document de travail Insee NF1908.
 
 <!-- p. 86 -->
-<!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 3.2.2. Une imposition de la transmission plus prometteuse en termes de redistribution que les impôts fonciers et les taxes sur les transactions immobilières
 
@@ -1750,7 +1672,6 @@ Plusieurs travaux empiriques rappellent que les héritages en eux-mêmes peuvent
 [^91]: 91 Insee (2023), « Les ménages au patrimoine immobilier le plus élevé paient relativement moins de taxe foncière que les ménages les moins dotés ». 92 OCDE (2021), Impôt sur les successions dans les pays de l’OCDE, Études de politique fiscale de l'OCDE, N° 28, Éditions OCDE, Paris 93 Karagiannaki, E. (2017). The Impact of Inheritance on the Distribution of Wealth: Evidence from Great Britain. Review of Income and Wealth, 63(2), 394-408.
 
 <!-- p. 87 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 75 -->
 
 En Suède, Elinder, Erixson et Waldenström (2018)95 révèlent, à l’appui de simulations intergénérationnelles, qu’un impôt successoral progressif influence les comportements d’épargne dans un sens qui limite l’accumulation de patrimoine sur plusieurs générations : anticipant de recevoir mais aussi de transmettre des legs plus petits, les individus ajustent à la hausse leur offre de travail et leur consommation de loisirs, ce qui réduit la capitalisation et finit par entraîner une baisse de la concentration des richesses96. L’effet redistributif dépend cependant de la conception de l’impôt et de son caractère suffisamment progressif pour les grosses successions. Morelli et al. (2025)97 simulent l’impact que différents seuils d’exonération pourraient avoir sur les inégalités. Un seuil trop bas pénalise davantage les héritiers défavorisés, ce qui accroît les inégalités. Selon les auteurs, les abattements actuellement appliqués en Grande-Bretagne et en Allemagne seraient assez proches de l’optimum. En revanche, les seuils d’exonération seraient trop bas en France et en Espagne.
 
@@ -1761,7 +1682,6 @@ Différentes techniques d’optimisation fiscale conduisent à une dégressivit�
 [^94]: 94 Nekoei, A., & Seim, D. (2023). How do inheritances shape wealth inequality? Theory and evidence from Sweden. The Review of Economic Studies, 90(1), 463-498. 95 Elinder, M., Erixson, O., & Waldenström, D. (2018). Inheritance and wealth inequality: Evidence from population registers. Journal of Public Economics, 165, 17-30. 96 Cowell, F. A., Van De Gaer, D., & He, C. (2018). Inheritance taxation: Redistribution and predistribution. In Inequality, Taxation and Intergenerational Transmission (pp. 1-13). Emerald Publishing Limited. 97 Morelli, S., Nolan, B., Palomino, J. C., & Van Kerm, P. (2025). The influence of inheritances on wealth inequality in rich countries. Journal of Public Economics, 247, 105398.
 
 <!-- p. 88 -->
-<!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 3.3.1. Une frontière brouillée entre revenus et patrimoines pour les ménages très fortunés
 
@@ -1774,7 +1694,6 @@ Le taux d’imposition total sur le revenu économique est croissant jusqu’au 
 [^98]: 98 Bach L., Bozio A., Guillouzouic A. & Malgouyres C., Quels impôts les milliardaires paient-ils ? Note de l’Institut des politiques publiques n° 92, juin 2023. 99 Institut des politiques publiques, Quels impôts les milliardaires paient-ils ? Note n° 92, juin 2023, p.2.
 
 <!-- p. 89 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 77 -->
 
 ##### Graphique n° 29 : taux d’imposition total rapporté au revenu économique, en 2016
 
@@ -1785,7 +1704,6 @@ Le profil de la courbe est encore plus régressif si l’on ne retient que les i
 Cette situation n’est pas propre à la France. En tenant compte de l’ensemble des prélèvements obligatoires (impôts sur la consommation, impôts sur les sociétés, cotisations sociales, etc.), Alstadsaeter et al. (2024) établissent que les taux d’imposition effectifs des milliardaires dans des pays comme la France, les Pays-Bas et les États-Unis sont nettement plus bas que tous les autres groupes de la population.
 
 <!-- p. 90 -->
-<!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 30 : taux effectifs d’imposition en % du revenu avant impôts aux États-Unis, en France et aux Pays-Bas
 
@@ -1798,7 +1716,6 @@ Le profil d’imposition sur le revenu économique évoqué ci-dessus ne reprend
 [^100]: 100 Décision n°2015-483 QPC du 17 septembre 2015, point 5
 
 <!-- p. 91 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 79 -->
 
 La dégressivité du taux moyen d’imposition au sein des 0,01 % les plus fortunés (soit environ 3 780 foyers fiscaux), mesurée par l’IPP (voir supra), s’explique en grande partie par la capacité de ces contribuables de piloter leurs revenus imposables.
 
@@ -1811,7 +1728,6 @@ Le fort développement des volumes de rachats d’actions (32,3 Md€ en 2023) a
 [^101]: 101 CPO, Conforter l’égalité des citoyens devant l’imposition des revenus, octobre 2024, p. 86 et suivantes. 102 Article 95 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025. L’assiette est le montant de la réduction de capital. Plusieurs opérations sont cependant exclues, notamment les réductions effectuées pour compenser des hausses de capital destinées à attribuer des stock-options et des actions gratuites, celles faites au profit des adhérents à un plan d’épargne d’entreprises et celles visant à faciliter une fusion ou une scission par rachat et annulation d’action, pour au plus 0,25 % du montant du capital social, ou
 
 <!-- p. 92 -->
-<!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour les sociétés cotées de grande taille, les distributions immédiates de dividendes sont souvent la norme pour garantir l’attractivité de l’entreprise pour les investisseurs externes Les dirigeants d’entreprises peuvent alors, au lieu de se verser des dividendes soumis au PFU, remonter les dividendes de l’entreprise dans une société-mère, dite « holding », qu’ils contrôlent directement et qui s’interposent entre leur société opérationnelle et leur foyer fiscal.
 
@@ -1822,7 +1738,6 @@ D’une part, les actifs placés dans cette « cash box » (qui ont vocation à 
 si le rachat et l’annulation d’actions est réalisée en raison d’une règlementation étrangère. De même, la taxe ne s’applique pas aux salariés et aux FCPE détenant les titres rentrant dans l’assiette de la taxe au titre de dispositifs d’actionnariat salarié. 103 En incluant la contribution sociale de solidarité des sociétés prévue à l’article 235 ter ZC du CGI, dont sont redevables les sociétés réalisant au moins 7,63 M€ de chiffre d’affaires. 104 Directive 2011/96/UE du Conseil du 30 novembre 2011 concernant le régime fiscal commun applicable aux sociétés mères et filiales d’États membres différents. 105 Et 1 % en cas d’option pour le régime de l’intégration fiscale, ce qui nécessite une détention d’au moins 95 % de la société fille par la société mère.
 
 <!-- p. 93 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 81 -->
 
 net de la société. Cette quote-part étant soumise à l’impôt sur les sociétés, le transfert de la fille vers la holding est ainsi imposé à un taux effectif de 1,25 % au maximum106.
 
@@ -1837,7 +1752,6 @@ Pour garantir la neutralité fiscale des opérations de restructuration du capit
 [^106]: 106 Soit 5 % de QPFC multiplié par 25 % d’impôt sur les sociétés. En cas d’intégration fiscale, ce taux effectif est plus faible, à 0,25 % (soit 1% de QPFC multiplié par 25 % d’IS). 107 Un projet de taxation du patrimoine financier des holdings patrimoniales a néanmoins été introduit à l’article 3 du projet de loi de finances pour 2026 et était en cours de discussion au Parlement lors de l’adoption du présent rapport. 108 Arnal O., Loiseau R. & Vicaire V., Revenus et patrimoine des foyers les plus aisés en France, DGFiP, janvier 2025.
 
 <!-- p. 94 -->
-<!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Aucune exception n’était cependant prévue pour les opérations d’apport à des sociétés contrôlées par les apporteurs, ce qui a favorisé l’élaboration de montages patrimoniaux à des fins d’optimisation fiscale. Dans ces montages, un chef d’entreprise détenteur de son entreprise (« société A ») apporte des titres dans une holding qu’il contrôle (« société B ») contre des titres de la société B. Il peut alors bénéficier d’un sursis d’imposition automatique des plus-values induites par l’opération, alors que cette dernière n’avait pas toujours un réel intérêt économique.
 
@@ -1848,7 +1762,6 @@ Bien qu’ayant été adopté comme un dispositif anti-abus, ce report condition
 [^109]: 109 Directive 2009/133/CE du Conseil du 19 octobre 2009 concernant le régime fiscal commun applicable aux fusions, scissions, scissions partielles, apports d’actifs et échanges d’actions intéressant des sociétés d’États membres différents, ainsi qu’au transfert du siège statutaire d’une SE ou d’une SCE d’un État membre à un autre. 110 Belkhir F. & Garrigue M., La progressivité de l’imposition des revenus des personnes physiques, rapport particulier n° 2 du CPO relatif à l’imposition des personnes physiques, p. 127 et suivantes.
 
 <!-- p. 95 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 83 -->
 
 Le régime de l’apport-cession peut également être utilisé pour optimiser le règlement des droits de succession. En effet, en cas de succession (transmission des titres de la holding à l’occasion du décès de l’apporteur), les plus-values transmises ne sont pas imposées, en conformité avec l’article 150-0 A du CGI. Le régime est certes plus strict en cas de donation – car la plus-value mise en report demeure imposable dans un délai de 5 à 10 ans à compter de leur acquisition – mais l’effacement de ces plus-values reste acquis au-delà de ce délai.
 
@@ -1859,7 +1772,6 @@ L’imposition récurrente du patrimoine net global, tel que l’a connue la Fra
 Surtout, l’existence d’un plafonnement de l’impôt dû en fonction du revenu, outre qu’elle encourage les mécanismes permettant de réduire l’imposition du revenu décrits ci-dessus, conduit in fine à une imposition dégressive en fonction du niveau de patrimoine.
 
 <!-- p. 96 -->
-<!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 31 : taux d’imposition du patrimoine ISF en 2017, par quantile de patrimoine ISF
 
@@ -1872,7 +1784,6 @@ La suppression du plafonnement de l’ISF incluse dans la loi de finances rectif
 Lors de l’examen de la loi de finances rectificative pour 2012 qui réaugmentait le taux de l’ISF après le changement de majorité gouvernementale, le Conseil constitutionnel a estimé : « Le législateur ne saurait rétablir un barème de l’impôt sur la fortune tel que celui qui était en vigueur avant l’année 2012 sans l’assortir d’un dispositif de plafonnement ou produisant des effets équivalents destinés à éviter une rupture caractérisée de l’égalité devant les charges publiques »111.
 
 <!-- p. 97 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 85 -->
 
 Par ailleurs, le Conseil constitutionnel a censuré les dispositions du projet de loi de finances pour 2013112 incluant les revenus « latents » dans les revenus pris en compte dans le calcul du plafonnement, en estimant que le critère de la disposition effective des biens et droits en cause constituait un critère déterminant de leur inclusion dans l’assiette du plafonnement.
 
@@ -1887,7 +1798,6 @@ L’analyse comparative du flux successoral total et des recettes fiscales perme
 [^111]: 111 Cf. décision 2012-654 DC 112 Cf. décision 2012-662 DC 113 Dherbécourt, C., Fack, G., Landais, C., & Stantcheva, S. (2021). Repenser l’héritage. Notes du conseil d’analyse économique, 2021/9(69), 1–12. 114 Piketty T. (2011) : « On the Long-Run Evolution of Inheritance : France 1820-2050 », The Quarterly Journal of Economics, vol. 126, n° 3, pp. 1071-1131.
 
 <!-- p. 98 -->
-<!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Comme l’ont montré les travaux du CPO, si les taux effectifs d’imposition sur l’héritage économique total115 et l’héritage fiscal déclaré sont similaires jusqu’au cinquième dixième de la distribution, l’écart se creuse de manière exponentielle dans les tranches supérieures. Cet écart atteint environ 20 points de pourcentage au niveau du 0,01 % des héritages les plus élevés, révélant ainsi une fraction croissante de l’héritage des ménages les plus fortunés échappant à l’imposition.
 
@@ -1902,7 +1812,6 @@ Faute de données exhaustives sur la fiscalité du patrimoine, il est nécessair
 [^115]: 115 Le taux effectif correspond aux droits totaux payés sur les transmissions (successions et donations) rapportés au patrimoine économique total hérité au cours du cycle de vie.
 
 <!-- p. 99 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 87 -->
 
 L’enquête réalisée par le CPO118 avec le Conseil supérieur du notariat auprès de l’ensemble des notaires de France sur la perception de la fiscalité applicable au patrimoine par leur clientèle confirme cette analyse. En effet 53 % de l’ensemble des offices interrogés considèrent que leur clientèle est, en moyenne, peu voire très peu, informée sur le fonctionnement des droits de successions et seuls 2,1 % d’entre eux relèvent à l’inverse que leur clientèle est, en moyenne, très bien informée. Surtout, le degré de connaissance est très variable selon le type économique des offices. Ceux situés dans l’aire urbaine de Paris, avec une clientèle plus aisée, sont très bien informés, contrairement aux offices en zone rurale, ou dans des villes plus petites.
 
@@ -1911,7 +1820,6 @@ Ce niveau d’information supérieur des ménages urbains et plus aisés corresp
 [^116]: 116 Enquête réalisée en juin 2017 par le Crédoc sur les « Conditions de vie et aspirations » auprès de 2004 personnes âgées de 18 ans et plus, selon la méthode des quotas (région, taille d’agglomération, âge, sexe, catégorie socioprofessionnelle). 117 Grégoire-Marchand, La fiscalité des héritages : connaissances et opinions des Français, document de travail de France Stratégie n° 2018-02, janvier 2018. 118 RP 4 « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine »- Pauline Callac, Alexandre Jehan 119 Baromètre annuel « Les français, l’épargne et la retraite », IPSOS pour le cercle des épargnants, janvier 2025 120 Supporting the new generation of retail investors in France.
 
 <!-- p. 100 -->
-<!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il n’en reste pas moins que même si certaines dépenses fiscales ne sont pas explicitement pensées pour bénéficier aux catégories les plus aisées, elles tendent majoritairement à leur bénéficier, tant en raison de la composition de leur patrimoine que de l’asymétrie d’information qui peut exister sur la connaissance de ces leviers fiscaux. Les family offices constituent un cas extrême121, avec des retours sur investissement plus élevés que le reste de la population. D’après une étude de HSBC et de Campden Wealth, sur 360 familles bénéficiant des services de ces family offices en Europe en 2024, 89 % disposaient d’au moins 100 M$ de patrimoine et 39 % d’au moins 1 Md$ de patrimoine122. 89 % des ménages ayant recours aux services d’un family office ont connu une hausse de leur patrimoine total en 2023, dont 39 % une hausse supérieure à 10 %. Ces chiffres sont à mettre à perspective avec la baisse de 4,2 % du patrimoine économique national en France sur cette même année 2023, en lien avec la baisse des prix immobiliers123.
 
@@ -1928,7 +1836,6 @@ Les prélèvements obligatoires portant sur le patrimoine s’inscrivent dans la
 [^121]: 121 Pauline Callec, Alexandre Jehan, CPO, 2025, « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine » 122 HSBC, Campden Wealth (2024). The European Family Office.. 123 Bonomo A., Devineau J. & Ravary A., Le patrimoine économique national en 2023 – Une baisse due au repli des prix du foncier, Insee et Banque de France, 11 décembre 2024.
 
 <!-- p. 101 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 89 -->
 
 -contribuer à la correction des inégalités par la redistribution,
 
@@ -1943,7 +1850,6 @@ Au-delà de tous les débats pesant sur l’équité et l’efficacité économi
 [^124]: 124 Conforter l’égalité des citoyens devant l’imposition des revenus, CPO, 2024 125 Rapports du Conseil des impôts puis du CPO sur l’imposition du patrimoine de 1999, 2009 et 2018
 
 <!-- p. 102 -->
-<!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 32 : rendement des PO sur le patrimoine, €2023, 1999- 2023
 
@@ -1978,7 +1884,6 @@ Pour ce qui concerne l’objectif de stabilisation de l’activité économique 
 En termes d’incitation aux comportements économiques, le dispositif fiscal dans son ensemble peine à donner une ligne suffisamment claire.
 
 <!-- p. 103 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 91 -->
 
 ### 4.2. Des incitations fiscales prioritairement orientées vers le soutien de politiques publiques de plus en plus diversifiées
 
@@ -1991,7 +1896,6 @@ Cela s’opère d’une part via la Caisse des dépôts et consignations (CDC) q
 126Jusqu’en 1965, les loyers « implicites » des propriétaires occupants étaient taxés, au motif qu’ils constituaient des revenus locatifs que les propriétaires auraient pu obtenir s’ils avaient mis leur logement en location. Voir Pour une fiscalité du logement plus cohérente, CPO, décembre 2023 127 L’épargne réglementée, rapport annuel 2024, juillet 2025, Banque de France 128  Pour les livrets A et LDDS
 
 <!-- p. 104 -->
-<!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Parmi ces prêts, 35 % financent des investissements liés à la transition énergétique et écologique129.
 
@@ -2004,7 +1908,6 @@ Enfin, les besoins de financement liés à la dépendance ont amené plusieurs r
 [^129]: 129 Banque de France, rapport annuel 2024 sur l’épargne réglementée. 130 Les incidences économiques de l’action pour le climat, Jean Pisani-Ferry et Selma Mahfouz, mai 2023, 2023-incidences-economiques-rapport-pisani-5juin.pdf (strategie.gouv.fr) 131 Libault D., Concertation grand âge et autonomie, mars 2019. 132 Haut conseil pour l’avenir de l’assurance maladie, Haut conseil de la famille, de l’enfance et de l’âge, Haut conseil du financement de l’assurance maladie, Pour un redressement durable de la sécurité sociale, 3 juillet 2025.
 
 <!-- p. 105 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 93 -->
 
 ### 4.3. Des incitations fiscales peu adaptées aux besoins à venir de l’économie
 
@@ -2017,14 +1920,12 @@ Dans les exemples français et suédois cependant, les montants mobilisés demeu
 [^133]: 133 Cf. Arrêté du 4 décembre 2008 relatif aux règles d'emploi des fonds collectés au titre du livret A et du livret de développement durable et solidaire et non centralisés par la Caisse des dépôts et consignations, ainsi qu'aux informations permettant le suivi de ces emplois. 134 Banque de France, rapport annuel 2024 sur l’épargne réglementée. 135 Commission européenne, The future of European competitiveness, part A – A competitiveness strategy for Europe, 2024.
 
 <!-- p. 106 -->
-<!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La problématique semble cependant moins être ici l’invention de nouveaux produits attractifs dont la montée en régime serait freinée par l’ampleur des dispositifs existants que le retour à une plus grande neutralité fiscale qui permette aux épargnants un arbitrage éclairé entre risque et rendement, dans lequel un biais fiscal ne favoriserait pas systématiquement les produits les moins risqués qui contribuent le moins au financement de l’économie.
 
 Au total, l’imposition du patrimoine en France est à la fois complexe, inégalitaire et source de distorsions économiques.
 
 <!-- p. 107 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 95 -->
 
 # Chapitre II – Un cadre politique, économique et juridique contraint qui laisse un espace à la réforme
 
@@ -2041,7 +1942,6 @@ La connaissance fine du patrimoine et de son imposition est un enjeu particuliè
 Au niveau international, l’OCDE et l’Union européenne publient des données sur le montant du capital détenu par ménage, mais peu de données agrégées récentes présentent le poids du capital des ménages en tant que composante de la richesse nationale. En outre, l’exactitude des constats tirés de la comparaison des recettes fiscales est limitée par les difficultés à isoler, en particulier pour les taxes foncières, la part des prélèvements obligatoires supportée par les ménages et celle supportée par les entreprises. Dans les bases de données de l’OCDE, cette distinction n’est possible que pour 16 pays sur 37.
 
 <!-- p. 108 -->
-<!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Quatre sources statistiques principales permettent d’évaluer le stock patrimonial en France :
 
@@ -2056,7 +1956,6 @@ Quatre sources statistiques principales permettent d’évaluer le stock patrimo
 S’y ajoutent les autres données administratives principalement produites par la DGFiP. Le fichier POTE rassemble les informations recensées à l’occasion de la déclaration des revenus. Les autres données sur le sujet incluent les fichiers fonciers, les fichiers de demandes de valeurs foncières (DVF) , ainsi que les données relatives à l’IFI. Peuvent également être exploités les fichiers démographiques sur les logements et les individus (Fidéli) de l’Insee.
 
 <!-- p. 109 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 97 -->
 
 Des progrès substantiels ont été faits au cours des dernières années : numérisation des déclarations fiscales, démarches d’échanges de données entre administrations (notamment de la direction générale des finances publiques (DGFiP) vers l’Insee et les services statistiques ministériels), mise en place du centre d’accès sécurisé aux données (CASD), qui permet un accès sécurisé aux données confidentielles à des fins de recherche et d'évaluation de politiques publiques.
 
@@ -2067,7 +1966,6 @@ Les informations sur les donations et les successions se distinguent par leur ca
 [^136]: 136 Cf. Repenser l’héritage - Clément Dherbécourt , Gabrielle Fack , Camille Landais et Stefanie Stantcheva – Note du CAE n°21 – décembre 2021.
 
 <!-- p. 110 -->
-<!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Afin de remédier à ce manque de données, un groupe de travail porté par la DGFiP a été mis en place en 2023 avec les notaires pour faciliter la prévision économique et améliorer les bases de données existantes. Par ailleurs, le Département des études et statistiques fiscales (DESF) de la DGFiP a lancé une mission de numérisation visant à extraire les actes notariaux de la Base nationale des données patrimoniales (BNDP), afin de les rendre statistiquement traitables.
 
@@ -2082,7 +1980,6 @@ La théorie économique a traditionnellement défendu l’intérêt de limiter l
 [^137]: 137 Agathe Eupherte, Basile Pfeiffer, CPO, 2025, « Efficacité économique des prélèvements obligatoires sur le patrimoine des ménages »-138 Atkinson, A., & Stiglitz, J. (1976). The design of tax structure: Direct versus indirect taxation. Journal of Public Economics.
 
 <!-- p. 111 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 99 -->
 
 1985139 et Chamley, 1986140), l’imposition des revenus capital limite à terme le stock de capital productif accumulé, et il est nécessaire de l’éviter pour ne pas pénaliser l’investissement et la croissance141.
 
@@ -2093,7 +1990,6 @@ Mais la littérature économique récente relativise ces résultats, tant du poi
 [^139]: 139 Judd, K. (1985). Redistributive taxation in a simple perfect foresight model. Journal of Public Economics. 140 Chamley, C. (1986). Optimal Taxation of Capital Income in General Equilibrium with Infinite Lives. Econometrica. 141 RP 2 « Prélèvements obligatoires sur le patrimoine des ménages en comparaison internationale »- Marie-Apolline Barbara, Jeanne Mazières 142 Conesa, J., S. Kitao and D. Kreuger (2009), “Taxing Capital? Not a Bad Idea after All!”, American Economic Review, Vol. 99/1, pp. 25–48 ; Gerritsen, A. et al. (2020), “Optimal Taxation of Capital Income with Heterogeneous Rates of Return”, CESifo Working Paper Series, No. 8395, CESifo
 
 <!-- p. 112 -->
-<!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Différents travaux exposent la frontière floue entre revenus du capital et revenus du travail, qui peut inciter à se rémunérer en dividendes plutôt qu’en salaires, avec un impact en cas de différentiel d’imposition trop important entre différentes sources de revenus, tant en termes d’allocation optimale du capital que de réduction de l’assiette fiscale. D’autre part, la fiscalité du capital peut corriger les externalités négatives, si la régulation ou les normes n’ont pas permis d’éviter les phénomènes de rentes telles que les situations de monopoles, de positions dominantes et de marchés imparfaitement compétitifs143. Enfin, en cas de revenus du capital insuffisamment taxés, la charge fiscale repose sur les revenus du travail, et peut dissuader l’accumulation de capital humain144 et nuire à l’offre de travail, l’investissement et la croissance économique, en renforçant les phénomènes de rentes et en freinant l’innovation145.
 
@@ -2108,7 +2004,6 @@ Source : Direction générale du Trésor, La fiscalité duale en vigueur en Suè
 [^143]: 143 Rothschild, C., & Scheuer, F. (2016). « Optimal Taxation with Rent-Seeking », The Review of Economic Studies. 144 Jacobs, B. and A. Bovenberg (2010), “Human capital and optimal positive taxation of capital income”, International Tax and Public Finance, Vol. 17/5. 145 Aghion, P., Akcigit, U., & Fernández-Villaverde, J. (2013). « Optimal Capital Versus Labor Taxation with Innovation-Led Growth », NBER Working paper ; Akcigit U. & Stantcheva S. (2020), Taxation and Innovation: What Do We Know? », NBER working paper. 146 Sur la base d’analyses portant sur le crédit d’impôt sur l’emploi, Miao D., Selin H. et Söderström M. (2022), "Earnings responses to even higher taxes", IFAU Working Paper Series 2022
 
 <!-- p. 113 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 101 -->
 
 S’agissant de la fiscalité des dividendes, la littérature économique classique distingue deux principales théories quant à l’impact de la fiscalité sur l’investissement des entreprises :
 
@@ -2123,7 +2018,6 @@ L’imposition des transactions fait l’objet de critiques unanimes. Elle crée
 [^147]: 147 Harberger, Arnold C. (1962), « The incidence of the corporation income tax », Journal of Political economy ; McLure, C. E. (1979). « Must Corporate Income Be Taxed Twice? », Brookings Institution Press 148 Auerbach, A. J. (1979). « Wealth maximization and the cost of capital », The Quarterly Journal of Economics ; Bradford, D. (1981) « The incidence and allocation effects of a tax on corporate distributions », Journal of Public Economics 149 Diamond, P. et J. Mirrlees (1971), « Optimal Taxation and Public Production I: Production Efficiency », The American Economic Review.
 
 <!-- p. 114 -->
-<!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il ressort des travaux préparatoires au présent rapport qu’en France, la hausse du taux départemental des DMTO de 3,80 % à 4,50 %, possible à compter de 2014, aurait entraîné un effet net (effet de rétention diminué de l’effet d’anticipation) négatif d’environ 6 % sur le volume de transactions immobilières les trois premiers mois suivant la réforme (Bérard et Trannoy, 2018150). Des coûts de transactions élevés pourraient également avoir un effet négatif sur la mobilité professionnelle et la qualité de l’appariement sur le marché du travail151.
 
@@ -2136,7 +2030,6 @@ La littérature économique est partagée sur l’arbitrage entre la taxation du
 [^150]: 150 Bérard, G. &Trannoy, A. (2018). « The impact of the 2014 increase in the real estate transfer taxes on the French housing market », Économie et Statistique, Insee. Aux Pays-Bas, une baisse des coûts de transactions d’un point de pourcentage augmenterait le taux de rotation des logements de 8 %. Source : Van Ommeren, J. and Van Leuvensteijn, M. (2005), « New Evidence of the Effect of Transaction Costs on Residential Mobility ». 151 Costes, N. & El Kasmi, S. (2013), « Les freins à la mobilité résidentielle pénalisent-ils la qualité de l'appariement sur le marché du travail ? », Trésor Eco n°116
 
 <!-- p. 115 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 103 -->
 
 Mais les rendements du capital varient selon les années et selon les actifs. Une taxe à taux fixe portant sur les revenus du capital pénalise dès lors moins le patrimoine à plus faible rendement et peut se justifier au regard de l’objectif d’équité (Rotschild & Scheuer, 2016 ; Gerritsen et al., 2024152), voire d’efficacité, si elle corrige les avantages liés à des situations de rente, à un meilleur accès aux informations financières ou à de la chance. Elle tend cependant à renforcer l’aversion au risque des agents économiques. Une taxe annuelle sur le stock pénalise, quant à elle, davantage le patrimoine à faible rendement et peut inciter à une meilleure allocation du patrimoine, plus efficiente économiquement.
 
@@ -2147,7 +2040,6 @@ Au-delà, des raisons d’efficacité fiscale peuvent conduire à privilégier l
 [^152]: 152 Rothschild, C., & Scheuer, F. (2016). « Optimal Taxation with Rent-Seeking. » The Review of Economic Studies ; Gerritsen, A., Jacobs, B., Spiritus, K., & Rusu, A. (2024). « Optimal Taxation of Capital Income with Heterogeneous Rates of Return. » The Economic Journal. 153 Bastani, S., & Waldenström, D. (2020). « How should capital be taxed? », Journal of Economic Surveys. 154 Dans le cas de la fiscalité du patrimoine, un impôt sur la fortune des ménages peut mener à des comportements de mobilité fiscale, mais les études empiriques récentes montrent des effets limités. 155 Saez, E., Landais, C., & Piketty, T. (2020). “A progressive European wealth tax to fund the European COVID response”. Vox-Eu CEPR.
 
 <!-- p. 116 -->
-<!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Une attention particulière mérite d’être portée à la coordination des deux taxations. De forts taux d’imposition sur le revenu du capital pèsent sur la valeur actuelle nette des actifs et la base imposable de l’impôt sur la fortune nette. Des mécanismes de coordination sont par ailleurs nécessaires pour éviter une double imposition d’un même rendement, d’abord sur le flux de revenus, puis sur la valeur accrue du stock.
 
@@ -2158,7 +2050,6 @@ L’idée d’un impôt annuel sur la fortune ciblant les plus hauts patrimoines
 [^156]: 156 Pisani-Ferry, J., & Mahfouz, S. (2023). « Les incidences économiques de l'action pour le climat. » Rapport à la Première ministre. 157 Hebous, S. et al. (2024), How to Tax Wealth. 158 Piketty, T. (2014). Capital in the Twenty-first Century, Harvard University Press. 159 Saez, E., & Zucman, G. (2019). Progressive wealth taxation. Brookings Papers on Economic Activity, 2019(2), 437-533. 160 Advani, A., E. Chamberlain & A. Summers (2020), A wealth tax for the UK: Wealth Tax Commission Final Report.
 
 <!-- p. 117 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 105 -->
 
 Le sujet de la taxation des plus-values latentes fait l’objet d’une attention spécifique. Bastani et Waldenström (2023)162 estiment que celles-ci sont le principal angle mort de la fiscalité des plus fortunés, mais considèrent que ni l’imposition des revenus du capital ni l’imposition du stock de patrimoine n’offrent de solution satisfaisante, eu égard aux difficultés de définition d’assiette et de liquidité posées.
 
@@ -2169,7 +2060,6 @@ Les effets sur la concentration patrimoniale apparaissent toutefois modestes dan
 [^161]: 161 Jakobsen, K., Jakobsen, K., Kleven, H. & Zucman, G. (2020), « Wealth Taxation and Wealth Accumulation: Theory and Evidence From Denmark », The Quarterly Journal of Economics. 162 Bastani, S. & D. Waldenström (2023), Taxing the wealthy: the choice between wealth and capital income taxation, Oxford Review of Economic Policy, vol. 39/3, pp. 604-616. 163 OCDE (2021), L’impôt sur les successions dans les pays de l’OCDE. 164 Bastani, S. et D. Waldenström (2023), ibid.
 
 <!-- p. 118 -->
-<!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 1.4. L’apport de la littérature scientifique sur les successions patrimoniales
 
@@ -2186,7 +2076,6 @@ Les impôts sur les successions, prélevés au moment du décès du donateur, co
 [^165]: 165 Poterba, J. M. (2001). Taxation and portfolio structure: issues and implications.
 
 <!-- p. 119 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 107 -->
 
 La littérature économique dans son ensemble relativise toutefois l’ampleur des réactions comportementales, mesurées en termes d’élasticité des donations. Ohlsson (2007)166 montre, à partir de l’exemple d’un allègement spécifique mis en place en Suède en 2004, que seul un quart des héritiers éligibles a cherché à bénéficier du dispositif. Les réticences peuvent être expliquées en partie par une méconnaissance des stratégies de minimisation possibles (surtout pour les ménages ne disposant pas d’un très gros patrimoine) et par un certain aveuglement à la perspective de sa propre mort.
 
@@ -2197,7 +2086,6 @@ Dans son livre sur l’héritage au XXIème siècle168, il souligne l’abondanc
 [^166]: 166 Ohlsson, H. (2007). Tax Avoidance—A Natural Experiment. Uppsala Economics Working Paper, No. 2007:13. 167 L’impôt sur l’héritage, André Masson, Revue de l’OFCE, 156 (2018). Masson distingue quatre courants philosophiques : un courant, remontant à Locke et Smith, est favorable à un droit de propriété absolu et libre de disposer de ses biens comme il l’entend ; un courant libertarien de l’héritier libre-agent qui est favorable à l’abolition de l’héritage afin de favoriser un fonctionnement libre et efficace du marché ; un courant familialiste où l’impôt successoral constitue une menace contre les solidarités intrafamiliales ; enfin un courant de l’égalité citoyenne qui remonte à Rousseau et plaide pour redistribuer la fortune à chaque génération. 168 Masson A. L’héritage au XXIème siècle, Editions Odile Jacob – mai 2025 169 Nozick, R., 1989, The Examined Life, Simon & Schuster, 1989 170 Durkheim E., 1900, Leçons de sociologie, PUF (1950), Paris : « Tant qu’il y aura des riches et des pauvres de naissance, il ne saurait y avoir de contrat juste ».
 
 <!-- p. 120 -->
-<!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Plus récemment, Dherbécourt171 et Atkinson172 proposent une taxation progressive portant, à l’exemple du dispositif irlandais de Capital Acquisitions Tax, sur le patrimoine total reçu au cours de la vie (voir ChIII.2), avec un objectif de redistribution intragénérationnelle (égalité des chances) et intergénérationnelle, en faveur des plus jeunes (encouragée par un système d’exonération forfaitaire en fonction de l’âge de l’héritier).
 
@@ -2216,7 +2104,6 @@ Selon l’article 6 de la Déclaration des droits de l’homme et du citoyen de 
 [^171]: 171 Dherbécourt C « Peut-on éviter une société d’héritiers ? », La note d’analyse, n° 51, France Stratégie (2017) et « Comment réformer la fiscalité des successions ? », Actions critiques, n° 9, France Stratégie 172 Atkinson A., 2015, Inequality, What Can Be Done?, Harvard University Press
 
 <!-- p. 121 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 109 -->
 
 Selon l’article 13 de la Déclaration de 1789 : « Pour l’entretien de la force publique, et pour les dépenses d’administration, une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés ». Le Conseil constitutionnel juge que pour assurer le respect du principe d’égalité, le législateur doit fonder son appréciation sur des critères objectifs et rationnels en fonction des buts qu’il se propose. Cette appréciation ne doit cependant pas entraîner de rupture caractérisée de l’égalité devant les charges publiques : l’impôt ne doit pas revêtir un caractère confiscatoire ni faire peser sur les contribuables une charge excessive au regard de leurs facultés contributives173.
 
@@ -2229,7 +2116,6 @@ Le Conseil a développé, depuis sa décision du 29 décembre 2012 sur la loi de
 [^173]: 173 Cf. par exemple pour une décision récente : décision n° 2022-845 DC du 20 décembre 2022, point 43 174 Décision n°2012-662 DC
 
 <!-- p. 122 -->
-<!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La jurisprudence du Conseil constitutionnel, notamment par sa décision du 29 décembre 2012 précitée, a également donné un cadre précis au caractère confiscatoire du taux marginal, qui ne peut excéder 72 %. Le Conseil a ainsi censuré l’application aux rentes issues des régimes de « retraite chapeau » d’un taux marginal maximal de 75,04 %. Pour sa part, le Conseil d’État176, saisi pour avis par le Gouvernement le 21 mars 2013 sur la contribution sur les très hauts revenus, a retenu un taux maximal de 2/3 comme seuil au-delà duquel une mesure fiscale risquait d’être censurée comme étant confiscatoire.
 
@@ -2242,7 +2128,6 @@ En revanche, l’approche de la disponibilité fiscale retenue par le Conseil co
 [^175]: 175 L’appréciation du caractère non confiscatoire du barème de l’IR s’apprécie dès lors en sommant le taux marginal maximal de 45% avec le taux proportionnel de 17,2% de contributions sociales, soit un taux de 62,2% 176 CE, avis, 21 mars 2013, n°387402 177 Décision n° 2013-684 DC du 29 décembre 2013, point 29 178 Décision n°2016-744 DC du 29 décembre 2016, points 21 et 22
 
 <!-- p. 123 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 111 -->
 
 La jurisprudence du Conseil exclut l’imposition à l’IR des revenus latents ou de tout bénéfice d’une société contrôlée par le contribuable. Les seules exceptions concernent le cas des mécanismes de remboursement de l’impôt prévus si le revenu imposé n’a finalement pas été effectivement perçu, ou les motifs de lutte contre la fraude ou l’évasion fiscales. Le Conseil constitutionnel a ainsi validé la constitutionnalité de l’exit tax, remise en vigueur en 2012, qui vise à imposer les plus-values latentes lors du transfert par les contribuables de leur domicile fiscal hors de France, jugeant que le législateur avait « entendu favoriser la lutte contre l’évasion fiscale qui constitue un objectif de valeur constitutionnelle »179.
 
@@ -2253,7 +2138,6 @@ Le Conseil juge depuis 2010 que la seule détention des biens, au-delà des reve
 [^179]: 179 Décision n°2011-638 DC du 28 juillet 2011, point 29 180 Décision n°2010-44 QPC du 29 septembre 2010 181 Décision n°2012-662 DC du 29 décembre 2012, point 90
 
 <!-- p. 124 -->
-<!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans sa décision de 2012184 il a considéré que le plafonnement de l’ISF devait permettre au contribuable d’acquitter l’impôt au moyen de son revenu disponible, sans le contraindre à aliéner une partie de son patrimoine. Il a ainsi jugé que « si dans la loi du 29 juillet 2011 susvisée, le législateur a pu abroger, à compter de l’année 2012, l’article 885 V bis du code général des impôts relatif au plafonnement de l’impôt de solidarité sur la fortune sans méconnaître la Constitution, c’est en raison de la forte baisse concomitante des taux de cet impôt ; que le législateur ne saurait établir un barème de l’impôt de solidarité sur la fortune tel que celui qui était en vigueur avant l’année 2012 sans l’assortir d’un dispositif de plafonnement ou produisant des effets équivalents destiné à éviter une rupture caractérisée de l’égalité devant les charges publiques ». Il en résulte que le législateur a l’obligation d’assortir l’ISF/IFI d’un plafonnement en fonction des revenus, sauf si les taux appliqués sont si faibles qu’ils suffisent par eux-mêmes à prévenir le risque de donner à cet impôt un caractère confiscatoire.
 
@@ -2262,7 +2146,6 @@ Jusqu’en 2012, l’article 885 U du CGI prévoyait un barème de l’ISF à 6 
 [^182]: 182 Décision n°2017-758 DC du 28 décembre 2017, point 62 183 Décision n°83-164 DC du 29 décembre 1983, point 7 184 Cf commentaire de la décision n°2012-654 DC du 9 août 2012
 
 <!-- p. 125 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 113 -->
 
 On peut aussi envisager que le Conseil constitutionnel apprécierait différemment le caractère confiscatoire du taux sans plafonnement selon la tranche de patrimoine à laquelle il s’appliquerait. Il n’a pour l’heure pas eu l’occasion de clarifier les liens entre le taux, le nombre et le niveau des tranches.
 
@@ -2273,7 +2156,6 @@ Dans la prise en compte des revenus à la disposition du contribuable et permett
 [^185]: 185 Décision n°2012-654 DC du 9 août 2012 186 Décision n°2012-662 DC du 29 décembre 2012, point 93 187 Cf commentaire aux cahiers de la décision n°2012-654 DC du 9 aout 2012 188 En application de l’article 885 V bis du code général des impôts, la réduction de l’ISF résultant du plafonnement de cet impôt à hauteur de 85% des revenus ne pouvait excéder 50% du montant de cotisation due avant le plafonnement, ou si elle est supérieure à cette somme, au montant de l’impôt correspondant à un patrimoine égal à la limite supérieure de la troisième tranche du barème 189 Décision n°2010-99 QPC du 11 février 2011, point 5 190 Décision n°2012-662 DC du 29 décembre 2012, point 95
 
 <!-- p. 126 -->
-<!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, si le législateur souhaitait mettre en place un impôt sur les très hauts patrimoines, il lui serait loisible d’inclure les biens professionnels dans l’assiette, mais dans un cadre contraint. Un taux faible (0,5% et peut-être au-delà en fonction du seuil d’entrée dans l’imposition) lui permettrait de s’affranchir du mécanisme du plafonnement. En cas de taux plus élevé (et en tout état de cause à partir de 1,8 % pour un seuil fixé à 17 millions d’euros), la mise en place d’un plafonnement (jusqu’à 85 % des revenus) assurerait la constitutionnalité de l’imposition mais en limiterait très significativement la portée, dès lors que les revenus pris en compte pour le calcul du plafonnement se limiteraient aux seuls revenus considérés comme « disponibles ». Dans une telle hypothèse, il n’est pas certain que sous l’empire de sa jurisprudence établie en 2012, le Conseil constitutionnel validerait à nouveau le mécanisme de « plafonnement du plafonnement », comme il a pu le faire en 2011191.
 
@@ -2282,7 +2164,6 @@ Il importe aussi de rappeler que la prise en compte des biens professionnels est
 [^191]: 191 Cf. RP 1 « Panorama général des prélèvements obligatoires sur le patrimoine des ménages et évaluation de la transformation de l’ISF en IFI »- Pauline Hodille, Alianore Descours, Pierre Livet. 192 Directive 2011/96/UE du Conseil du 30 novembre 2011 concernant le régime fiscal commun applicable aux sociétés mères et filiales d’États membres différents. 193 Directive 2009/133/CE du Conseil du 19 octobre 2009 concernant le régime fiscal commun applicable aux fusions, scissions, scissions partielles, apports d’actifs et échanges d’actions intéressant des sociétés d’États membres différents, ainsi qu’au transfert du siège statutaire d’une SE ou d’une SCE d’un État membre à un autre.
 
 <!-- p. 127 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 115 -->
 
 ### 2.2. Une application encadrée dans le temps de la loi fiscale
 
@@ -2295,7 +2176,6 @@ La Cour européenne des droits de l’homme a quant à elle développé une juri
 [^194]: 194 Article 16 de la Déclaration de 1789 : « Toute société dans laquelle la garantie des droits n'est pas assurée, ni la séparation des pouvoirs déterminée, n'a point de Constitution ». 195 Décision n°2013-366 QPC du 14 février 2014, point 3 196 Rédaction issue de la décision n°2005-530 DC du 29 décembre 2005, point 45 197 Complément ajouté par la décision n°2013-682 DC du 19 décembre 2013, point 14, relative à la loi de financement de la sécurité sociale pour 2014 198 CJUE, 25 janvier 1979, C-98/78 199 CJUE, 26 avril 2005, Goed Wonen, C-376/02
 
 <!-- p. 128 -->
-<!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce cadre permet cependant une certaine marge d’action pour les décideurs publics. Ainsi, le Conseil constitutionnel, face au principe d’égalité dans le temps, admet que « la différence de traitement qui résulte de la succession de deux régimes juridiques dans le temps n’est pas, en elle-même, contraire au principe d’égalité »203, même s’il en résulte que deux contribuables placés dans des situations identiques soient traités différemment selon la date à laquelle ils réalisent l’opération taxable. En matière de fiscalité comportementale, dès lors que la règle fiscale nouvelle poursuit un objectif incitatif, elle ne peut s’appliquer qu’aux contribuables qui adoptent à compter de son entrée en vigueur le comportement souhaité ou réprouvé.
 
@@ -2304,7 +2184,6 @@ Pour les autres mesures fiscales poursuivant un simple objectif de rendement, le
 [^200]: 200 Toute personne physique ou morale a droit au respect de ses biens. Nul ne peut être privé de sa propriété que pour cause d’utilité publique et dans les conditions prévues par la loi et les principes généraux du droit international. / Les dispositions précédentes ne portent pas atteinte au droit que possèdent les Etats de mettre en vigueur les lois qu’ils jugent nécessaires pour (...) assurer le paiement des impôts (...). 201 Cour EDH [GC], 12 juillet 2001, Prince Hans-Adam II de Liechtenstein c/ Allemagne, point 83 ; 27 novembre 2007, Hamer c/ Belgique, n° 21861/03, point 75 202 CE, 8/3, 18 septembre 2023, min c/ Altobelli, n°471851, B 203 Cf par exemple en matière fiscale : décision n°2012-654 DC du 9août 2012, point 23
 
 <!-- p. 129 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 117 -->
 
 La loi fiscale ne peut être rétroactive que si elle poursuit un « motif impérieux d’intérêt général »205 : conséquences sur la continuité du service public d’un afflux de contestations des contribuables206 ; motif financier à condition que l’enjeu soit suffisamment important ou associé à d’autres motifs d’intérêt général ; objectif de lutte contre l’évasion et la fraude fiscales207.
 
@@ -2315,7 +2194,6 @@ La jurisprudence sur les situations légalement acquises rejoint celle qui encad
 [^204]: 204 Décision n°2017-758 DC du 28 décembre 2017, point 59 205 Décision n°2013-366 QPC du 14 février 2014, point 3 206 Décision n°2013-366 QPC du 14 février 2014, point 6 207 Décision n°2011-166 QPC du 23 septembre 2011, point 5 208 N’est pas rétroactive la création d’un impôt dont l’assiette dépend d’une situation passée, dès lors que le fait générateur n’intervient qu’après l’adoption de la mesure. On peut citer à cet égard la création, en juillet 2012, d’un impôt portant sur le patrimoine détenu par les particuliers au 1er janvier 2012 (la contribution exceptionnelle sur la fortune), dès lors que la qualité de redevable s’appréciait à la date du fait générateur en juillet 2012, date d’entrée en vigueur de la loi. On appelle cette situation « petite rétroactivité » ou encore « rétrospectivité » fiscale. 209 Décision n°2014-435 QPC du 5 décembre 2014, point 8 210 Décision n°2025-874 DC du 13 février 2025.
 
 <!-- p. 130 -->
-<!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Seule la protection des « attentes légitimes », issue de la CEDH, encadre la modification de la loi pour l’avenir. Le Conseil constitutionnel prend acte de la jurisprudence de la CEDH et de la CJUE sur ce point. Il estime désormais que les modifications pour l’avenir ne doivent pas porter atteinte aux attentes légitimes sans motif d'intérêt général suffisant. Par une décision du 15 novembre 2019, il juge ainsi que le législateur ne saurait, sans motif d’intérêt général suffisant, ni porter atteinte aux situations légalement acquises ni remettre en cause « les effets qui pouvaient légitimement être attendus de situations nées sous l’empire de textes antérieurs »212. Il avait en 2013 censuré le législateur qui avait voulu relever le taux de prélèvements sociaux applicable aux contribuables titulaires d’un contrat d’assurance-vie ayant respecté la durée de conservation de six ou huit ans de leur contrat, au-delà de laquelle les rachats faisaient jusqu’alors l’objet d’un régime fiscal favorable. Le Conseil a jugé que le motif de la mesure, exclusivement financier, ne constituait pas un objectif d’intérêt général suffisant213 .
 
@@ -2324,7 +2202,6 @@ Cette jurisprudence, dans son ensemble, rend ainsi possible la modification de r
 [^211]: 211 Décision n°2005-530 DC du 29 décembre 2005, points 44 à 46 212 Décision n°2019-812 QPC du 15 novembre 2019, point 5 213 Décision n°2013-682 DC du 19 décembre 2013, point 17
 
 <!-- p. 131 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 119 -->
 
 ### 2.3. Une nécessaire articulation de la fiscalité des donations et successions avec le droit civil
 
@@ -2337,7 +2214,6 @@ Les droits de succession sont assis sur la part de l’actif successoral net re�
 [^214]: 214 Décision n°2003-477 DC du 31 juillet 2003, point 2 215 Cass. Com. 6 mai 2014, nos13-13.301 et 13-13.302, Inédit, RJF 10/14 n° 950 216 Cass. com. 15 décembre 2009, n° 08-19.406 et n° 08-19.407, RJF 4/10 n° 434 217 Passée de 5 % en 1985 à 8 % en 1999 puis 11 % en 2011, chiffre depuis lors stabilisé, avec 1,5 million d’enfants vivant dans ces familles, contre 3,1 M dans les familles monoparentales et 9,5 M dans les familles traditionnelles (INSEE, 21/11/2024, Ménages, couples et familles − France, portrait social | Insee)
 
 <!-- p. 132 -->
-<!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Lorsque le défunt a rédigé un testament, celui-ci est appliqué dans la mesure compatible avec la réserve héréditaire (articles 912 et suivants), qui alloue une quotité minimale de la succession au conjoint et à ses enfants, empêchant ainsi à un défunt de les « déshériter ». La réserve héréditaire, qui date de l’instauration du code civil, varie en fonction de l’existence d’un conjoint survivant et du nombre d’enfants.
 
@@ -2360,7 +2236,6 @@ Dans le cas particulier de l’adoption simple, les adoptés simples bénéficie
 [^218]: 218 Dans le cas où l'adoptant ou son conjoint a contracté plusieurs mariages, l'expression « premier mariage » doit s'entendre au sens de « précédent mariage » (BOI-ENR-
 
 <!-- p. 133 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 121 -->
 
 ## 3. Des enjeux d’acceptation et de contrôle forts
 
@@ -2377,7 +2252,6 @@ Les impôts sur le patrimoine peuvent susciter des comportements de fuite devant
 DMTG-10-50-80 n° 60, 24-8-2017). Il n’existe pas de jurisprudence sur le cas de l’enfant qui serait né hors mariage mais on peut raisonnablement penser que la disposition s’appliquerait de la même manière (principe d’égalité).
 
 <!-- p. 134 -->
-<!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 particulièrement intéressant d’examiner ce sujet dans une perspective internationale.
 
@@ -2390,7 +2264,6 @@ Au vu des études disponibles pour les États-Unis ou la Suisse, l’impact de l
 [^219]: 219 Le CPO n’a pas étudié les implications fiscales des fiducies introduites par la loi du 19 février 2007 à l’article 2011 du code civil. Il note cependant que l’article 668 ter du CGI dispose que pour l'application des droits d'enregistrement, les droits du constituant résultant du contrat de fiducie sont réputés porter sur les biens formant le patrimoine fiduciaire. Lors de la transmission de ces droits, les droits de mutation sont exigibles selon la nature des biens et droits transmis. 220 Marie-Apolline Barbara, Jeanne Mazières (2025). « Prélèvements obligatoires sur le patrimoine des ménages en comparaison internationale ». CPO.-
 
 <!-- p. 135 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 123 -->
 
 L’imposition du stock de patrimoine est, en revanche, un champ très important d’évitement. Les travaux préparatoires du CPO au présent rapport identifient une littérature empirique très riche dans ce domaine, avec une évaluation de l’érosion de la base imposable très variable, du fait des contextes différents dans lesquels ces taxes s’inscrivent. La recomposition du patrimoine est par exemple mise en avant en Espagne, en faveur d’actifs professionnels exonérés221.
 
@@ -2401,7 +2274,6 @@ Dans les juridictions où l’impôt est décentralisé, comme en Suisse ou en E
 [^221]: 221 Ibid. 222 Source : Comité d’évaluation des réformes de la fiscalité du capital, Rapport final, Octobre 2023. 223 Des études menées dans d’autres pays pourront venir confirmer ce constat. Ainsi, au Royaume-Uni, une réforme de l’assiette de la fiscalité nationale, touchant principalement les ménages à plus hauts revenus, n’a eu que des effets limités en termes d’émigration. Source : Advani, A. & Burgherr, D. & Summers, A. (2023), « Taxation and Migration by the Super-Rich », IZA Discussion Paper. 224 Agrawal, D. R., Foremny, D., & Martínez-Toledano, C. (2020, January). Paraísos fiscales, wealth taxation, and mobility. In Proceedings. Annual Conference on Taxation and Minutes of the Annual Meeting of the National Tax Association (Vol. 113, pp. 1-79). National Tax Association. 225 Iacono, R., & Smedsvik, B. (2024). Behavioral responses to wealth taxation: evidence from a Norwegian reform.
 
 <!-- p. 136 -->
-<!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Une étude récente du Conseil d’analyse économique 226 analyse l’évolution des départs et des retours en France durant les « chocs » fiscaux de 2013 (barémisation des revenus du capital) et 2017 (création de l’IFI et du PFU). Il en ressort qu’une augmentation d’un point de pourcentage du taux effectif d'imposition sur les revenus entrainerait à long terme l’expatriation supplémentaire de 0,02 à 0,23% des hauts patrimoines soumis à cette hausse d’impôt (soit entre 90 et 900 foyers environ pour un impôt ciblant le top 1%).
 
@@ -2414,7 +2286,6 @@ La libre circulation des capitaux offre la possibilité de délocaliser un porte
 [^226]: 226 Laurent Bach, Antoine Bozio, Nicolas Grimprel, Arthur Guillouzouic, Camille Landais et Clément Malgouyres, Fiscalité du capital : quels sont les effets de l'exil fiscal sur l'économie ? Focus du Conseil d’analyse économique, juillet 2025 227 Source : Jakobsen et al. (2024), « Taxing Top Wealth: Migration Responses and their Aggregate Economic Implications », National Bureau of Economic Research Working Paper.
 
 <!-- p. 137 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 125 -->
 
 D’une manière générale, l’absence de déclaration de donations, la dissimulation d’actifs détenus, la sous-évaluation du patrimoine, l’abus des déductions au titre des charges et des dettes peuvent alimenter la fraude. Un rapport de l’OCDE de 2007229 qualifie le secteur de l’immobilier comme l’un des plus touchés par la fraude fiscale et le blanchiment d’argent. Dans le cas des transactions immobilières, le contournement le plus classique est la manipulation du prix de vente, acquéreur et vendeur s’entendant pour déclarer un montant inférieur au prix réel et régler la différence en espèces, permettant de réduire les droits de mutation de l’un et l’éventuelle plus-value imposable de l’autre. Différentes études ont mis en évidence la fréquence de ces comportements portant sur ces comportements en Espagne, en Israël et au Royaume-Uni 230.
 
@@ -2425,14 +2296,12 @@ Concernant l’imposition de la détention du patrimoine, une stratégie répand
 [^228]: 228 IRS (2024). Tax Gap Projections for Tax Year 2022. 229 OECD Centre for Tax Policy and Administration (2007). Report on Tax Fraud and Money Laundering Vulnerabilities Involving the real-estate Sector. 230 Barbara M.A., Mazières J., (2025). Prélèvements obligatoires sur le patrimoine des ménages en comparaison internationale. CPO. 231 Eller, M. B., Erard, B., & Ho, C. C. (2000). The Magnitude and Determinants of Federal Estate Tax Noncompliance. Office of Tax Policy Research, University of Michigan Business School. 232 Kopczuk, W. (2013). Taxation of intergenerational transfers and wealth. Handbook of Public Economics, Elsevier B.V.
 
 <!-- p. 138 -->
-<!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’évasion dans des paradis fiscaux, à la frontière de la légalité en fonction de la déclaration des montants concernés, est potentiellement l’une des principales réponses à la taxation du patrimoine chez les plus fortunés. Alstadsæter et al. (2019)234  calculent qu’environ 8 % de la richesse financière mondiale se trouverait dans les paradis fiscaux, échappant ainsi tant à l’impôt sur le revenu que sur le patrimoine. Les variations entre régions sont très marquées : la proportion s’élève à environ 15 % en Europe continentale et à plus de 50 % en Russie, dans certains pays d’Amérique latine et dans les pays du Golfe. À partir de fuites de données d’établissements financiers « offshore » et de fichiers d’amnistie fiscale, croisés avec des registres administratifs, les auteurs constatent qu’en Norvège, en Suède et au Danemark, le top 0,01 % place l’équivalent de la moitié de sa fortune enregistrée à l’étranger, ne s’acquittant qu’à hauteur d’environ 75 % de leurs impôts dus en dissimulant ainsi à l’étranger des actifs et des revenus de placements. Ces résultats reposent toutefois sur des données antérieures à la mise en œuvre de l’échange automatique de renseignements.
 
 [^233]: 233 Garbinti, B., Goupille-Lebret, J., Munoz, M., Stantcheva, S., & Zucman, G. (2023). Tax design, information, and elasticities: evidence from the French wealth tax (No. w31333). National Bureau of Economic Research. 234 Alstadsaeter, Johannesen & Zucman (2018). Who Owns the Wealth in Tax Havens? Journal of Public Economics 162
 
 <!-- p. 139 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 127 -->
 
 ### 3.2. Des progrès dans le contrôle mais de nouveaux défis, notamment les actifs numériques
 
@@ -2447,7 +2316,6 @@ Selon les évaluations de l’OCDE235, l’AEOI a permis de recouvrer 130 millia
 [^235]: 235 OCDE (2024), Peer review of the automatic exchange of financial account information 2024. 236 Casi, E., Spengel, C., & Stage, B. M. (2020). Cross-border tax evasion after the common reporting standard: Game over?. Journal of Public Economics, 190, 104240. 237 Beer, S., Coelho, M. D., & Leduc, S. (2019). Hidden treasure: The impact of automatic exchange of information on cross-border tax evasion. International Monetary Fund. 238 Alstadsæter, A., Godar, S., Nicolaides, P., & Zucman, G. (2023). Global tax evasion report 2024 (Doctoral dissertation, Eu-Tax Observatory).
 
 <!-- p. 140 -->
-<!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### années. La détention de patrimoine dans des paradis fiscaux reste massive, mais seulement un quart de cette richesse échapperait désormais à l’impôt, selon les auteurs.
 
@@ -2462,7 +2330,6 @@ Les enjeux financiers couverts par la fiscalité du patrimoine imposent de dépl
 [^239]: 239 Bomare, J., & Herry, S. L. G. (2022). Will we ever be able to track offshore wealth? Evidence from the offshore real estate market in the UK.
 
 <!-- p. 141 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 129 -->
 
 La stratégie de contrôle de la DGFiP a évolué, passant d’un examen exhaustif des dossiers à fort enjeux financier, à une approche par les risques de fraude à partir des années 2010. Cela permet de mieux cibler les contrôles ; mais cette stratégie n’a pas intégré de contrôles aléatoires, conduisant parfois à un taux de couverture de l’ensemble du portefeuille de contribuables assez faible : la Cour des comptes relevait en 2024 qu’il était de moins de 2% pour l’IFI241. Cette nouvelle approche s’appuie sur de nouvelles technologies (intelligence artificielle par exemple) et le croisement de données en masse détenues par la DGFiP ou communiquées par d’autres administrations ou des tiers, afin de relever les incohérences avec les déclarations déposées par les particuliers.
 
@@ -2475,7 +2342,6 @@ Une brigade spécialisée dans le contrôle des successions et des donations sur
 [^240]: 240 Rapport d’activité DGFiP 241 Cour des comptes, L’impôt sur la fortune immobilière, 2024.
 
 <!-- p. 142 -->
-<!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 3.2.3. L’exit tax, un impôt complexe dont l’efficacité n’est pas prouvée
 
@@ -2488,7 +2354,6 @@ Le recouvrement des sommes soumises à l’exit tax, confié à une cellule déd
 [^242]: 242 Cour des comptes, 2023, op. cit. ; Cour des comptes (2024), L’impôt sur la fortune immobilière 243 L’assiette recouvre les plus-values latentes, les créances trouvant leur origine dans une clause de complément de prix et les plus-values en report d’imposition. 244 1 000 dossiers seraient d’ores et déjà clos selon la DINR.
 
 <!-- p. 143 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 131 -->
 
 Les opérations de contrôle, peu nombreuses, sont conditionnées à la capacité de l’administration fiscale à recueillir des données en provenance de pays tiers. S’agissant d’un impôt déclaratif, le champ des contribuables soumis à l’exit tax qui ne déclareraient pas leur départ de France ni leur portefeuille de titres est très peu investigué. Cela rend difficile l’évaluation de l’efficacité du mécanisme en termes de dissuasion de comportements relevant de l’évasion fiscale.
 
@@ -2501,7 +2366,6 @@ Ces actifs numériques génèrent, sous forme de plus-values, de rémunération,
 [^245]: 245 Cour des comptes, La direction des impôts des non-résidents, 2022 246 Banque de France, Crypto-actifs et stablecoins, février 2024.
 
 <!-- p. 144 -->
-<!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 33 : plus-values des actifs numériques en fonction du RFR
 
@@ -2562,7 +2426,6 @@ Source : CPO à partir des données fiscales, base POTE
 [^0]: 0 €
 
 <!-- p. 145 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 133 -->
 
 L’enjeu fiscal associé à l’utilisation de ces actifs est encore faiblement estimé : les données sur le nombre et la valeur des actifs numériques détenus par les Français restent fragmentaires. Une enquête de Chainalysis a estimé la valeur des plus-values réalisées en France par des détenteurs d’actifs numériques à 3,5 Md€ en 2021, en ne prenant en compte que les transactions réalisées via les plateformes de services (PSAN)247. Or, la DGFiP indiquait à la Cour des comptes que 20 000 contribuables avaient déclaré 400 M€ de plus-values imposables aux services fiscaux au titre de l’année 2021248. Cet écart significatif semble indiquer, comme la Cour le constatait en 2023, qu’une part non évaluée des plus-values de cessions d’actifs numériques n’est pas déclarée à l’administration fiscale.
 
@@ -2573,7 +2436,6 @@ Les particuliers, qui bénéficient d’un régime simplifié, doivent déclarer
 [^247]: 247 Chainanalysis Cryptocurrency gains by country : ethereum leads as gains skyrocket around the world, 2021 248 Cour des comptes, 2023, Les crypto-actifs : une régulation à renforcer. 249 Pour qualifier ces situations, l’administration fiscale considère le temps et l’effort déployé pour chercher des cibles d’investissement, l’utilisation de logiciels spécifiques et le développement d’un savoir-faire propre à cette activité.
 
 <!-- p. 146 -->
-<!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il subsiste par ailleurs des angles morts dans la réglementation : les transactions effectuées via des comptes auto-hébergés (l’administration fiscale ne dispose alors d’aucun tiers pour confirmer l’existence d’un portefeuille d’actifs numériques non déclaré et appréhender sa valeur) et les transactions effectuées via des PSAN extra-européens (hébergés à Singapour ou à Hong-Kong par exemple, et qui ne répondent pas aux sollicitations de l’administration fiscale). Au regard de la faiblesse des informations détenues par l’administration fiscale, il paraît nécessaire, comme la Cour des comptes l’avait formulé dans son rapport en 2023, de créer une obligation pour les particuliers de déclarer la détention d’actifs numériques dépassant un certain seuil lorsque ces derniers sont détenus sur des comptes auto-hébergés.
 
@@ -2582,7 +2444,6 @@ Recommandation n° 1 : compléter les mesures de détection et le contrôle des 
 Les actifs numériques ne constituent pas encore un axe à proprement parler du contrôle fiscal. Seule la DNEF (direction des enquêtes fiscales) est chargée, via une brigade spécialisée, de détecter les cas de fraude, le cas échéant en lien avec Tracfin et la DGDDI. Cette direction détient quelques licences pour utiliser un outil lui permettant d’effectuer des recherches sur la blockchain. À la suite de la loi de finances pour 2020, elle mène également une expérimentation lui permettant d’utiliser les données non publiques issues des réseaux sociaux pour détecter les transactions d’actifs numériques qui ne seraient pas déclarées, c’est-à-dire accessibles après identification par un compte personnel. Si ces initiatives semblent aller dans le bon sens, la compétence acquise reste circonscrite à quelques experts de l’administration fiscale, alors que les enjeux financiers sont massifs. Un premier déploiement des outils de détection (licences notamment) dans les DIRCOFI est à l’étude, mais devrait être accéléré, notamment en préparation de l’entrée en vigueur de la DAC 8. L’efficacité de celle-ci ne pourra être garantie que si l’administration réussit à exploiter pleinement les données qui lui seront transférées par les PSAN.
 
 <!-- p. 147 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 135 -->
 
 ### 3.3. Un comportement ambivalent des Français vis-à-vis de la fiscalité du patrimoine
 
@@ -2591,7 +2452,6 @@ Les différentes enquêtes et sondages conduits sur la fiscalité des succession
 [^250]: 250 CPO, Baromètre des prélèvements sociaux et fiscaux – troisième édition, novembre 2025.
 
 <!-- p. 148 -->
-<!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 35 : réponses des personnes interrogées par Toluna Harris interactive (2025) sur leurs opinions concernant l’impôt sur les successions
 
@@ -2604,7 +2464,6 @@ Les enquêtes d’opinion disponibles au niveau international montrent la même 
 [^251]: 251 Dherbécourt C., Fack G., Landais C. & Stantcheva S., « Repenser l’héritage », Les notes du CAE, n° 69, décembre 2021.
 
 <!-- p. 149 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 137 -->
 
 Dans une enquête Ifop254 portant sur les perspectives des Français par rapport aux hausses potentielles d’impôt réalisée en 2024, 64 % estimaient que les hauts revenus sont avantagés au regard de leur niveau d’impôt. Ils sont à 77 % favorables à une surtaxe sur les revenus pour les plus gros contribuables, tout en rejetant une imposition supplémentaire des plans d’épargne type PEA ou PER (à 66 %), de l’assurance-vie (à 63 %) et des revenus issus de donations ou successions (à 61 %). La réticence est moindre pour taxer actions et obligations (35 %) ou crypto monnaies (25 %).Enfin, la taxation récurrente des hauts patrimoines (plus de 100 M€), très présente dans le débat public au cours des dernières semaines, reçoit un assez large soutien (68% des personnes interrogées)255.
 
@@ -2613,7 +2472,6 @@ Au total, l’information sur l’épargne et sa fiscalité est très inégaleme
 252 https://www.ilfattoquotidiano.it/2023/11/21/sondaggio-swg-3-italiani-su-4-vogliono-piu-tasse-di-successione-su-grandi-eredita-per-i-giovani-vanno-alzate-a-partire-da-100mila-euro/7360345/ 253 https://www.fes.de/finanzpolitik/finanzpolitische-umfrage-mehr-umverteilung-wage 254 Étude Ifop pour Yomoni réalisée par questionnaire auto-administré en ligne du 1er au 2 octobre 2024 auprès d'un échantillon de 1 000 personnes, représentatif de la population française âgée de 18 ans et plus 255 Sondage Cluster17 pour Le Point, réalisé sur internet du 19 au 21 septembre 2025 auprès d’un échantillon représentatif de 1 331 individus âgés de  18 ans et plus.
 
 <!-- p. 151 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 139 -->
 
 # Chapitre III – Vers un impôt plus neutre, plus simple et mieux accepté
 
@@ -2630,7 +2488,6 @@ La deuxième exigence est d’accompagner les évolutions démographiques et soc
 La troisième exigence est de renforcer l’acceptabilité de l’impôt, en particulier par une contribution des plus hauts patrimoines destinée à corriger la régressivité de l’imposition de leurs revenus économiques et par une réforme de l’imposition des successions qui privilégie une logique de taux bas, d’assiette large et de refroidissement des dispositifs d’optimisation (3).
 
 <!-- p. 152 -->
-<!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 1. Une imposition plus neutre, permettant des investissements efficients
 
@@ -2649,7 +2506,6 @@ Dans son rapport sur la fiscalité du logement (2023)256, le CPO observait que c
 [^256]: 256 Ibid.
 
 <!-- p. 153 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 141 -->
 
 Dans son rapport récent sur l’imposition des plus-values immobilières257, la Cour des comptes notait toutefois que, pendant la période d’imposition (jusqu’à la 30ème année d’imposition), les effets de seuil ne concernent que la cinquième année (début des abattements) et à la 22ème année (dernière année d’application de la surtaxe sur les plus-values élevées). Elle constate en revanche que l’exploitation des bases de données notariales sur les transactions fait apparaître une augmentation des plus-values moyennes après la 30ème année de détention qui pourrait refléter une stratégie d’évitement de l’impôt de certains propriétaires mais pourrait aussi correspondre aux répercussions de la baisse des prix immobiliers observée au début des années 1990. La Cour note par ailleurs que l’effacement des plus-values à la succession pourrait être un facteur plus important de rétention que le système des abattements.
 
@@ -2662,7 +2518,6 @@ L’impact financier du remplacement du système d’abattements par la prise en
 [^257]: 257 Cour des comptes (2025). L’imposition des plus-values immobilières 258 Belkir F., Garrigue M. (2024). La progressivité de l’imposition des revenus des personnes physiques », CPO (2024). 259 Eupherte A., Pfeiffer B. (2025). Efficacité économique des prélèvements obligatoires sur le patrimoine des ménages, CPO.
 
 <!-- p. 154 -->
-<!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans le cas où la valorisation des biens augmente à hauteur de l’inflation, les plus-values réelles sont nulles et la réforme aurait un rendement négatif à hauteur des recettes actuelles, soit 2,8 Md€ en 2024. Dans le cas où la valorisation des bien est largement supérieure au coefficient d’érosion monétaire (entre 5 et 10 %), le rendement de la réforme devient positif, entre 1,8 et 4,2 Md€ selon les paramètres retenus. La Cour des comptes a ainsi estimé la différence de rendement entre le dispositif actuel et un dispositif intégrant l’érosion monétaire mesurée par référence à l’indice des prix à la consommation à 1,9 Md€ sur la base des transactions 2022, année précédant le retournement du marché immobilier.
 
@@ -2688,7 +2543,6 @@ Avec une valorisation des biens de 3 % par an, ce qui est conforme à l’évolu
 Il est cependant nécessaire de prendre en compte l’état du marché de l’immobilier avant d’engager une telle mesure, mais le remplacement des abattements pour durée de détention par un coefficient d’érosion monétaire demeure un objectif souhaitable, comme l’avait rappelé le CPO dans son rapport de 2023 sur la fiscalité du logement260. Une mise en œuvre différée d’un an permettrait aux ménages qui le souhaitent d’effectuer la cession de leur bien sous l’ancien régime fiscal.
 
 <!-- p. 155 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 143 -->
 
 Recommandation n° 2 : remplacer les abattements pour durée de détention sur les plus-values immobilières par un coefficient destiné à rendre compte de l’érosion monétaire, en prévoyant une application différée d’un an.
 
@@ -2703,7 +2557,6 @@ Dans son rapport sur la fiscalité du logement (2023)262, le CPO recommandait de
 [^260]: 260 CPO (2023), Pour une fiscalité du logement plus cohérente, recommandation n°9 261 Cf. DGCL (2024), op. cit. 262 CPO (2023), « Pour une fiscalité du logement plus cohérente ».
 
 <!-- p. 156 -->
-<!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Une autre possibilité, étant donné le caractère régressif de la taxe foncière sous sa forme actuelle, serait de compenser une diminution des DMTO par un élargissement de l’assiette de la fiscalité sur les plus-values pour y inclure, dans la limite d’un plafond, les résidences principales.
 
@@ -2716,7 +2569,6 @@ Dans son étude sur la fiscalité immobilière publiée en 2022, l’OCDE266 sug
 [^263]: 263 Eupherte A., Pfeiffer B. (2025). Efficacité économique des prélèvements obligatoires sur le patrimoine des ménages. 264 Ibid. 265 OCDE, La fiscalité immobilière dans les pays de l’OCDE, 2022. 266 OCDE (2022). La fiscalité immobilière dans les pays de l’OCDE, Études de politique fiscale de l'OCDE.
 
 <!-- p. 157 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 145 -->
 
 Ses conséquences -probablement temporaires mais significatives-sur certains segments du marché immobilier, demanderaient à être étudiées attentivement. Dans ces conditions, le CPO ne recommande pas cette mesure à court terme.
 
@@ -2733,7 +2585,6 @@ Si le taux plafond des DMTO des départements baissait de 0,5 point, revenant à
 Suite à la mise en place du prélèvement forfaitaire unique en 2018, qui a unifié la fiscalité des revenus du capital mobilier, les revenus locatifs constituent le principal pan des revenus du patrimoine des ménages encore soumis à un régime spécifique, partagé entre forfait et barème. Au sein des revenus immobiliers, une différence importante demeure cependant entre location meublée et location nue, au détriment de cette dernière, comme l’a rappelé la note récente du CPO sur le sujet267.
 
 <!-- p. 158 -->
-<!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Deux textes de 2024 ont certes effectué un premier rapprochement entre le régime de la location nue et celui de la location meublée, mais des écarts substantiels demeurent. L’activité des loueurs en meublés non professionnels (LMNP) reste rattachée au régime des bénéfices industriels et commerciaux (BIC) et permet toujours de déduire l’amortissement du bâti, tandis que l’activité de location nue est rattachée aux revenus fonciers. Enfin, en régime micro-BIC, les meublés ordinaires et de tourisme classés bénéficient encore d’un abattement plus avantageux que le régime micro-foncier (50 % contre 30 %), et les seuils de revenus pour bénéficier du régime micro diffèrent.
 
@@ -2744,7 +2595,6 @@ Recommandation n° 4 : continuer à rapprocher l’imposition des revenus tirés
 [^267]: 267 Note du CPO n°9, Septembre 2024 « Vers un rapprochement des régimes fiscaux de la location meublée et de la location nue » 268 Source : Modèle de micro-simulation de l’impôt sur le revenu de la DG Trésor.
 
 <!-- p. 159 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 147 -->
 
 ### 1.2. Limiter les distorsions fiscales
 
@@ -2759,7 +2609,6 @@ Sur ce sujet particulièrement sensible pour la reprise de petites et moyennes e
 [^269]: 269 Après application sur la valeur de chaque part d’un abattement égale au rapport en 23 000 € et le nombre total de parts sociales de la société. Pour un repreneur acquérant pour 150 000 € 250 parts sociales d’une SARL dont le capital est divisé en 400 parts, le montant des droits est de 4 069 €, soit 2,7 %.
 
 <!-- p. 160 -->
-<!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les recettes sur les droits dus au titre des cessions d’actions, de parts de fondateur et parts sociales sont estimées à 470 M€ pour 2025. La baisse proposée pourrait représenter environ les deux tiers de la recette.
 
@@ -2776,7 +2625,6 @@ Elle bénéficie d’un régime fiscal avantageux à l’impôt sur le revenu, c
 [^270]: 270 Aurélien Mesnard, De nouvelles statistiques sur la distribution du patrimoine des ménages dans la comptabilité nationale, Banque de France, bulletin n°250, février 2023. 271 Calculée par la différence entre, d’une part, les primes versées durant l’année et, d’autre part, les prestations (rachats et sinistres) retirées durant l’année, hors épargne retraite. 272 Source : ACPR, Le marché de l’assurance-vie en 2024, Analyses et synthèses n° 170, 2025.
 
 <!-- p. 161 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 149 -->
 
 Pour assurer plus de neutralité dans l’orientation vers les produits d’épargne, plusieurs rapports récents ont proposé, soit de taxer provisoirement l’assurance-vie en s’appuyant sur le constat d’un niveau élevé d’épargne274, soit de  soumettre l’assurance-vie au droit commun des successions et libéralités (rapport du groupe de travail sur la réserve héréditaire de 2019), ou encore de déterminer la fiscalité applicable aux revenus d’assurance-vie en fonction de l’ancienneté réelle des versements et non de la date d’ouverture du contrat et d’aligner le taux marginal supérieur sur celui des DMTG en ligne directe (rapport parlementaire275 de 2023, reprenant une recommandation formulée par le CPO en 2018).
 
@@ -2787,7 +2635,6 @@ Le barème spécifique combiné à l’abattement par bénéficiaire contribue �
 [^273]: 273 Hors cas particulier des versements réalisés après les 70 ans de l’épargnant sur les contrats souscrits après le 20/11/1991. 274 Rapport conjoint du Haut conseil pour l’avenir de l’assurance maladie (HCAAM), du Haut conseil de la famille, de l’enfance et l’âge (HCFEA) et du Haut conseil du financement de la protection sociale (HCFiPS) 275 Rapport d’information n° 1678 relatif à la fiscalité du patrimoine, Jean-Paul Mattei, Nicolas Sansu, 27 septembre 2023. 276 Callec, P., Jehan A (2025). Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine
 
 <!-- p. 162 -->
-<!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le maintien d’un tel avantage lors de la transmission de contrats d’assurance-vie semble peu justifié d’un point de vue économique.
 
@@ -2811,7 +2658,6 @@ Cette réforme paramétrique ne s’appliquerait qu’aux transmissions d’assu
 À partir du modèle de micro-simulation de la DG Trésor, il est possible d’appréhender le coût du régime fiscal actuel, en supposant que tous les versements sur les contrats d’assurance-vie ont été effectués après 1998 et avant les 70 ans de l’épargnant, avec donc un abattement de 152 500 € dans la situation de référence. Le coût statique du régime de l’assurance-vie est estimé à environ 5 Md€ en 2024. Ce chiffrage est cohérent avec celui du CAE compris entre 4 et 5 Md€ en 2021277.
 
 <!-- p. 163 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 151 -->
 
 Le rendement théorique à terme, à comportement inchangé, de la réforme proposée du barème est estimé à 1,25 Md€. La mesure serait concentrée sur environ 2 000 défunts dont l’encours moyen d’assurance-vie transmis s’élève à 7 M€. Cela impacterait ainsi environ 3 500 héritiers, qui verraient leur taux moyen d’imposition augmenter de 3 points, passant de 22 % à 25 %.
 
@@ -2828,7 +2674,6 @@ Un autre produit particulièrement utilisé lors de la transmission est le plan 
 [^277]: 277 Source : Repenser l’héritage, CAE, décembre 2021.
 
 <!-- p. 164 -->
-<!-- entete-page: 152 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il est ainsi possible de cumuler, à la fois, le bénéfice de la déduction des versements du revenu imposable à l’entrée et l’exonération totale d’impôt sur le revenu sur le capital du PER à la sortie en cas de décès. Les travaux préparatoires au présent rapport évaluent, pour un contribuable ayant versé 300 000 € sur un PER au cours de sa vie, et qui réalise au total une plus-value de 200 000 € sur ce capital, une économie d’impôt de 183 000 € en cas de non-liquidation préalablement à la transmission (ou de 60 000 € s’il n’a pas choisi la déduction des versements de son revenu imposable à l’entrée).
 
@@ -2841,7 +2686,6 @@ Une autre option pourrait être de placer la borne d’âge à 75 ans afin de te
 [^278]: 278 Gerard F. et De Courson C. (2024), « Rapport d’information en conclusion des travaux d’une mission d’information sur la fiscalité de l’épargne retraite par capitalisation », Commission des Finances, de l‘économie générale et du contrôle budgétaire de l’Assemblée Nationale.
 
 <!-- p. 165 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 153 -->
 
 Le CPO avait déjà recommandé, dans son rapport d’octobre 2024 sur l’imposition des revenus, de recentrer le plan d’épargne retraite sur sa fonction d’épargne retraite en encadrant son âge de liquidation279.
 
@@ -2856,7 +2700,6 @@ La comparaison du rendement de l’épargne réglementée par rapport à d’aut
 [^279]: 279 CPO, Conforter l’égalité des citoyens devant l’imposition des revenus, 2024, recommandation n°7 280 Le taux d’épargne financière des ménages est de 9,0 % du revenu disponible brut en 2024, contre 4,1 % en moyenne sur la période 2015-2019. Source : Insee, comptes nationaux, base 2020. 281 RP 3 « Efficacité économique des prélèvements obligatoires sur le patrimoine des ménages »- Agathe Eupherte, Basile Pfeiffer (2025) 282 Source : IEIF (2024), « 40 ans de performances comparées – 1983-2023 ».
 
 <!-- p. 166 -->
-<!-- entete-page: 154 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### a) Les besoins de financement des politiques publiques concernées ne sont pas détachables du coût du dispositif de l’épargne réglementée
 
@@ -2871,7 +2714,6 @@ L’évaluation des besoins et une analyse en termes de coût social et d’exis
 [^283]: 283 Banque des territoires (2024), « Perspectives - L’étude sur le logement social ». 284 Pisani-Ferry, J., & Mahfouz, S. (2023). « Les incidences économiques de l'action pour le climat. » Rapport à la Première ministre.
 
 <!-- p. 167 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 155 -->
 
 ##### b) Une exonération qui favorise l’épargne de précaution, mais qui conduit également à faire de cette épargne un produit de placement
 
@@ -2920,7 +2762,6 @@ Au vu du caractère préjudiciable pour les petits épargnants, la Cour des comp
 [^285]: 285 Cour des Comptes (2022), « L’épargne réglementée (2016 2021) ». Rapport d’observations définitives.
 
 <!-- p. 168 -->
-<!-- entete-page: 156 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’exonération fiscale des livret réglementés, qui permet de constituer une épargne de précaution de premier niveau, tout en la faisant fructifier, est justifiée au vu du profil des épargnants et des fréquents mouvements qui affectent ces livrets. Cela vaut notamment pour le livret A, certes détenu par 83 % de la population, mais qui ne représente que 7 % du montant du patrimoine financier des ménages, car son encours moyen est faible (7 482 € en 2024). Cela vaut également pour le LDDS (24 % des livrets ont un encours inférieur à 150 €) ou pour le livret d’épargne populaire, avec un taux de rémunération supérieur à celui du livret A286 qui offre un meilleur rendement pour les ménages sous plafonds de revenus.
 
@@ -2929,7 +2770,6 @@ Le cumul possible des livrets au sein d’un foyer fiscal permet d’atteindre d
 [^286]: 286 2.7 % à compter du 1er août 2025 (auparavant 3.5 % depuis le 1er février 2025) contre 1,7% et 2,4 % pour le livret A. 287 Pauline Callec, Alexandre Jehan (2025). « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine », CPO.-
 
 <!-- p. 169 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 157 -->
 
 <!-- tableau id=p169-t224 pages=169 -->
 - **Titre** : Tableau n° 10 :  plafonds de dépôts du livret A, LDDS et livrets jeunes pour le foyer selon la configuration familiale
@@ -2949,7 +2789,6 @@ Le cumul possible des livrets au sein d’un foyer fiscal permet d’atteindre d
 Le niveau des plafonds a un effet sur les flux vers l’épargne réglementée. En 2024, 15 % des livrets A ont des encours supérieurs au plafond de dépôts, représentant 47 % de l’encours total sur ces livrets. Cette proportion est plus importante pour le LDDS (63 %) ou le LEP (62 %). Cet effet de placement est attesté par les réactions aux relèvements des plafonds de ces trois livrets, qui ont conduit à des flux positifs trimestriels élevés, en particulier en 2013 et 2023.
 
 <!-- p. 170 -->
-<!-- entete-page: 158 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans son rapport de 2022288 sur l’épargne réglementée, la Cour des comptes présente plusieurs options de révision des plafonds du livret A et du LDDS, notamment la fusion des deux livrets et la mise en œuvre d’un plafonnement global, tout en soulignant les potentielles difficultés de mise en œuvre. Le CPO préconise d’harmoniser les plafonds du livret A et du LDDS à 19 125 € et de soumettre à l’imposition de droit commun les dépôts excédant ce plafond. La direction générale du Trésor estime à 150 M€, hors effet de comportement, une harmonisation des plafonds à 19 125 € et la soumission à l’imposition de droit commun, et à 80 M€ une simple fiscalisation au-delà des plafonds actuels.
 
@@ -2964,7 +2803,6 @@ Depuis lors l’utilisation du RFR s’est élargie. Il sert désormais à appr�
 [^288]: 288 Cour des comptes (2022), op. cit. 289 Mazeau V. & Suard E. (2024), Les dépenses fiscales et autres avantages fiscaux, CPO.
 
 <!-- p. 171 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 159 -->
 
 Le RFR ne retranscrit pourtant pas l’ensemble des revenus effectivement perçus290 : 222 dispositifs exonérés d’impôt sur le revenu n’étaient ainsi pas réintégrés en 2023 dans le revenu fiscal de référence, dont 31 dispositifs relatifs aux revenus sur le patrimoine291. Ces lacunes peuvent amener à traiter de manière différente deux contribuables ayant pourtant un même revenu global pour l’accès aux aides ou prestations. L’accès au livret d’épargne populaire (LEP) nécessite un RFR inférieur à 22 823 € pour un célibataire : celui qui touchera une partie de son revenu en intérêts d’un LDDS et en cession de crypto-actifs, qui ne rentrent pas dans le RFR, pourra avoir accès au LEP, alors que celui qui touche le même revenu en salaires n’y aura pas accès.
 
@@ -2975,7 +2813,6 @@ Le CPO avait recommandé, dans son rapport d’octobre 2024 sur l’imposition d
 [^290]: 290 Callec P, Jehan A. (2025).« Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine », CPO. 291 Ibid 292 CPO, Conforter l’égalité des citoyens devant l’imposition des revenus, 2024, recommandation n°9
 
 <!-- p. 172 -->
-<!-- entete-page: 160 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Recommandation n° 8 : réintégrer l’ensemble des revenus du patrimoine dans le revenu fiscal de référence afin de mieux refléter les revenus patrimoniaux réels des ménages.
 
@@ -2992,7 +2829,6 @@ Après 65 ans, les ménages français détiennent près de 42 % du patrimoine im
 [^293]: 293 Insee, Enquête Histoire de vie et Patrimoine 2020-2021.
 
 <!-- p. 173 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 161 -->
 
 Le Conseil d’analyse économique a proposé dans sa note sur la réforme des donations et successions294, la mise en place d’une politique de taxation sur le flux successoral total perçu par l’individu tout au long de sa vie. Cela se traduirait par le rappel fiscal illimité et élargi des donations pour le calcul de l’imposition des suivantes, que le donateur soit ou non le même. Le CAE s’inspirait de l’Irlande qui met en œuvre un impôt sur l’ensemble des donations et héritages reçus à l’échelle d’une vie (la Capital Acquisitions Tax) que l’OCDE avait distingué dans un rapport de 2021295. Cette réforme systémique présente l’intérêt de mieux prendre en compte, dans une perspective d’équité verticale, l’ensemble des transmission reçues. Mais elle supposerait la mise en place d’un suivi administratif complexe des transmissions patrimoniales, compliqué dans le cas de la France par la progressivité de l’imposition et des abattements plus bas qu’en Irlande296. Même avec un barème favorable aux donataires et héritiers les plus jeunes, cette réforme ne favoriserait pas la transmission anticipée puisque les abattements ne seraient plus « régénérés » au bout d’un certain temps.
 
@@ -3005,7 +2841,6 @@ Face à des obstacles administratifs non négligeables, il serait utile de fluid
 [^294]: 294 Conseil d’analyse économique, Repenser l’héritage, notes du CAE n°69, décembre 2021 295 OCDE (2021), L’impôt sur les successions dans les pays de l’OCDE. 296 L’Irlande applique un taux proportionnel de 33%, avec un abattement en ligne directe de 400 000 €.
 
 <!-- p. 174 -->
-<!-- entete-page: 162 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### a) Fluidifier les mutations et en améliorer l’acceptabilité
 
@@ -3018,7 +2853,6 @@ Une proposition de loi déposée par l’Assemblée nationale en juin 2025 vise 
 [^297]: 297 Cour des comptes, Les droits de succession, septembre 2024. 298 Ibid.. 299 Assemblée nationale, Proposition de loi visant à unifier les délais de dépôt des déclarations fiscales de succession, n°1622 enregistrée à la Présidence de l’Assemblée nationale le 24 juin 2025.
 
 <!-- p. 175 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 163 -->
 
 D’autres leviers existent.
 
@@ -3031,7 +2865,6 @@ Une autre mesure viserait à mieux accompagner les successions où l’actif suc
 [^300]: 300 Cour des comptes (2024), Les droits de succession
 
 <!-- p. 176 -->
-<!-- entete-page: 164 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les demandes de paiements fractionnés et/ou différés acceptées par l’administration fiscale ne représentent cependant qu’une proportion très faible du nombre total de successions : de 3 000 à 4 000 pour les mutations par décès et de 20 à 40 pour les transmissions d’entreprises entre 2015 et 2024. Les données de l’enquête du Conseil supérieur du notariat menée pour le CPO montrent que les offices, majoritairement, ne mettent en œuvre qu’« assez rarement » le paiement fractionné, à l’exception des offices majoritairement situés en région parisienne et ayant la clientèle la plus aisée. Ce recours aux solutions de paiements fractionnés et/ou différés n’est pas accessible aux ménages ne disposant d’aucune garantie à fournir à l’administration, la priorité étant de garantir le recouvrement. Pour les transmissions d’entreprises, ces solutions sont peu attractives face à l’avantage proposé notamment pas le « pacte Dutreil ».
 
@@ -3044,7 +2877,6 @@ Allonger de 1 à 3 ans le délai de fractionnement ne serait pas assez ciblé su
 La donation-partage permet de répartir tout ou partie de son patrimoine de son vivant et de fluidifier les transmissions précoces. Ce cadre comporte cependant deux limites importantes. La première est un droit de partage dû en cas de donation-partage, à un taux relevé à 1,1 % puis à 2,5 %, en 2006 et 2012, pour compenser la suppression du droit de timbre à dimension, puis le lissage du relèvement à 10 ans du délai de rappel fiscal des donations antérieures. Alors même que ce relèvement a été abrogé dès 2012 pour revenir à 15 ans, ce taux élevé renchérit le coût de l’ensemble des opérations assujetties au droit de partage (biens indivis, réincorporation de donations antérieures, etc.). Alors que ce droit de partage concerne également les donations-partages consécutives à un divorce ou à une rupture de PACS, le législateur a fait un pas lors de la discussion du PLF 2018 en ramenant le droit à 1,1 % dans ce seul cas des séparations.
 
 <!-- p. 177 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 165 -->
 
 Étendre cette décision aux autres opérations assujetties au droit de partage permettrait de les fluidifier. Le coût de l’application d’un droit de 1,1 % à tous les partages est évalué à 0,3 Md€301.
 
@@ -3059,7 +2891,6 @@ La diminution continue de l’indice de fécondité (l’indicateur conjoncturel
 [^301]: 301 Callec P, Jehan A. (2025) « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine », CPO.
 
 <!-- p. 178 -->
-<!-- entete-page: 166 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette évolution contribue à une augmentation du montant moyen de patrimoine hérité, car les baby-boomers ont eu moins d’enfants que la génération de leurs parents. À l’horizon 2050, selon l’Insee, plus du tiers de la population sera âgée de plus de 60 ans, contre une sur cinq en 2000. La part des plus de 60 ans dans la population totale sera plus élevée que celle des moins de 20 ans dans tous les cas.
 
@@ -3074,7 +2905,6 @@ Plusieurs intervenants, et en particulier le CSN, proposent pour répondre à ce
 [^302]: 302 Conseil des prélèvements obligatoires. (2018). Les prélèvements obligatoires sur le capital des ménages. 303 Pennec, La place des familles à quatre générations en France, Population, 1996. 304 Callec P. , Jehan A. (2025). « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine », CPO. – Annexe 2 : méthodologie de l’enquête conduite avec les notaires.
 
 <!-- p. 179 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 167 -->
 
 Ces propositions renforceraient les transmissions intergénérationnelles. Elles ont un coût potentiellement important, croissant avec les perspectives liées à la démographie de transmissions massives dans les décennies à venir. Elles bénéficieraient à des ménages aisés, plus enclins que les donataires à avoir un comportement d’épargnant plus orienté vers le risque, et le financement d’investissements plus risqués et innovants. Le bénéfice d’une mesure portant sur les abattements serait par ailleurs moins concentré sur les très hauts patrimoines.  Mais elles auraient pour effet immédiat de renforcer les inégalités verticales dans les jeunes générations de donataires, en bénéficiant majoritairement aux ménages les mieux dotés en patrimoine.
 
@@ -3087,7 +2917,6 @@ Plusieurs évolutions des modèles familiaux amènent à reconsidérer le dispos
 [^305]: 305 Il est à noter que cette proposition figure également parmi celles d’André Masson (André Masson, L’héritage au XXIe siècle, 2025. 306 Cette réduction d’impôt a été restreint aux transmissions d’entreprises (article 790 du code général des impôts). 307 En 1996, les divorces impliquant un homme de plus de 50 ans représentaient 17 % du total. Cette part s’élevait à 38 % en 2016. La part de divorces impliquant un époux de plus de 60 ans a triplé (3 %).
 
 <!-- p. 180 -->
-<!-- entete-page: 168 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En conséquence, en 2023, 10 % des enfants vivent en famille recomposée (dans laquelle au moins un enfant n’est pas issu du couple).
 
@@ -3104,7 +2933,6 @@ La réserve héréditaire réserve une partie de la succession d’un défunt à
 [^308]: 308 Ined, Population et Sociétés n°635, Les Français·es veulent moins d’enfants, juillet-août 2025. 309 Voir ChII.2.3.
 
 <!-- p. 181 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 169 -->
 
 La réserve héréditaire limite en France, davantage que dans d’autres pays, les marges de manœuvre des familles souhaitant transmettre leurs biens à d’autres personnes : la réserve est de la moitié du patrimoine en Suède, d’un tiers en Espagne et n’existe pas aux États-Unis ou au Danemark, ce qui permet de léguer l’intégralité de ses biens à des fondations. L’attachement à la réserve héréditaire semble décliner. Selon une enquête Odoxa de 2024311, 45 % des français sont favorables à ce que l’on puisse déshériter ses enfants, plus 14 pts depuis 2012. Dans un cadre marqué par une baisse constante de la part des fondations créées par legs312, ce mécanisme de réserve héréditaire, qui, comme le rappelle le ChII.2.3, ne bénéficie pas d’une protection constitutionnelle ou conventionnelle, a fait l’objet de plusieurs propositions de réforme, notamment dans un rapport de l’IGF de 2017 et dans un rapport remis à la Garde des sceaux, Mme Beloubet, en 2019313.
 
@@ -3113,7 +2941,6 @@ Ce dernier rapport rappelle plusieurs vertus protectrices de la réserve. Celle-
 [^310]: 310 Dherbécourt, C., Fack, G., Landais, C., & Stantcheva, S. (2021). Repenser l’héritage. Notes du conseil d’analyse économique, 2021/9(69), 1–12. Ces estimations ont été réalisées sur la base de l’enquête DMTG de 2006, p. 2. 311 Les Français, l’héritage et les droits de succession, Odoxa, avril 2024, Enquête réalisée auprès d’un échantillon de 1005 Français, représentatif de la population française âgée de 18 ans et plus, interrogés par Internet les 11 et 12 avril 2024 312 5 % de 2010 à 2017 contre 9 % de 2000 à 2009, 16 % de 1980 à 1999 et 19 % de 1960 à 1979. 313 Direction des affaires civiles et du sceau, rapport du groupe de travail sur la réserve héréditaire, 13 décembre 2019 : https://www.justice.gouv.fr/sites/default/files/2023-03/Rapport_reserve_hereditaire.pdf. 314 L'exhérédation consiste, pour un testateur, à exclure de sa succession tout ou partie des personnes qui seraient normalement appelées à la recueillir en raison d'un lien de parenté ou d'alliance. Celle-ci ne peut résulter que d'une disposition testamentaire et doit être constatée expressément.
 
 <!-- p. 182 -->
-<!-- entete-page: 170 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ces éléments conduisent à privilégier le maintien de la réserve héréditaire pour son caractère protecteur. La part des libéralités pourrait cependant être augmentée pour limiter la concentration de patrimoine hérité et favoriser les legs aux fondations, sans garantie toutefois qu’une suppression de la réserve héréditaire se traduise nécessairement par des vocations philanthropiques. Le rapport de 2019 proposait ainsi « d’envisager l’éventualité d’une limitation à deux branches du montant de la réserve héréditaire de manière à ce qu’elle soit de la moitié de la succession en présence d’un enfant et des deux tiers en présence de deux enfants ou plus ». Il résulterait d’une telle modification un renforcement de la liberté de disposer pour ceux qui ont trois enfants et plus, puisque la réserve ne pourrait représenter plus des deux tiers de la succession315.
 
@@ -3126,7 +2953,6 @@ Les évolutions sociétales évoquées plus haut amènent à examiner le cas des
 [^315]: 315 Le rapport propose également un régime fiscal spécifique pour les familles recomposées, ainsi qu’une inclusion des donations entre vifs dans le calcul de la réserve héréditaire, afin de tenir compte des donations reçus au long de la vie de l’héritier. 316 Le taux pour les transmissions aux frères et sœurs est de 35 % pour les sommes en-dessous de 24 430 € et 45 % au-delà, et un taux unique de 55 % s’applique aujourd’hui pour les neveux et nièces. En comparaison internationale, ces taux sont en moyenne bien plus élevés que dans les autres pays de l’OCDE, à l’exception de la Belgique
 
 <!-- p. 183 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 171 -->
 
 En droit civil, le ministère de la justice ne paraît pas favorable à un statut spécifique des beaux-parents, qui pourrait emporter des risques d’exacerbation de conflits entre parents ou amplifier le désintérêt d’un parent pour son enfant issu d’une précédente union. En droit fiscal, les familles recomposées ne se voient pas appliquer de régime spécifique : le barème des DMTG prévoit une imposition à 60 % sur le patrimoine transmis au-delà du 4e degré de parenté. Près de 69 % des offices notariaux ayant répondu à l’enquête transmise par le CSN pour le CPO ont ainsi indiqué que ce barème a déjà conduit certaines familles de leur clientèle à renoncer ou à revoir à la baisse des transmissions au profit de leurs beaux-enfants.
 
@@ -3135,7 +2961,6 @@ Le dispositif de l’adoption simple offre certes la possibilité de conférer d
 [^317]: 317 Ministère de la justice, L’adoption et le délaissement parental en 2018, novembre 2020.
 
 <!-- p. 184 -->
-<!-- entete-page: 172 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 38 : taux d’imposition des héritages reçus, par montant reçu et selon le degré de parenté
 
@@ -3146,7 +2971,6 @@ La volonté de transmettre du patrimoine à ses beaux-enfants semble trouver auj
 Certaines hypothèses portent sur une révision profonde du barème des DMTG. L’association Oxfam propose en ce sens un barème unique sans différenciation en fonction des liens de parenté : les enfants resteraient, dans ce contexte, protégés par l’existence de la réserve héréditaire mais ne seraient plus favorisés par le barème fiscal. La fin des différences de traitement fiscal selon le lien de parenté aurait alors pour contrepartie la disparition des bénéfices pour les transmissions en ligne directe.
 
 <!-- p. 185 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 173 -->
 
 Compte tenu de la tradition juridique française plus favorable à la transmission directe, il peut paraître préférable, s’agissant du poids croissant des recompositions familiales, de privilégier la création d’un abattement spécifique pour l’enfant du conjoint, placé au même niveau que celui des neveux et nièces.
 
@@ -3161,7 +2985,6 @@ Le plus grand défi posé à l’imposition du patrimoine est d’améliorer son
 Le recours systématique aux régimes dérogatoires, qu’il s’agisse de la détention ou de la transmission du patrimoine, pose en outre de délicates questions d’égalité verticale, face à l’accumulation du patrimoine chez les personnes déjà particulièrement aisées. Resserrer significativement le cadre des principaux dispositifs d’optimisation (apport-cession, pacte Dutreil), tout en baissant les taux de droit commun, permettrait ainsi à la fois de renforcer l’équité de l’imposition et d’améliorer son acceptation.
 
 <!-- p. 186 -->
-<!-- entete-page: 174 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La fiscalité des revenus et des mutations de patrimoine ne permet pas d’imposer les revenus latents, qui constituent un facteur déterminant de la concentration croissante du patrimoine. Un impôt minimum effectif sur le stock de patrimoine peut alors contribuer à capter ces revenus non distribués. La littérature économique n’est pas univoque pour conclure sur l’opportunité d’appliquer une fiscalité sur l’ensemble du patrimoine des plus riches. Mais elle s’accorde pour relever le potentiel d’un tel impôt pour limiter les inégalités en matière d’imposition du patrimoine des plus fortunés.
 
@@ -3178,7 +3001,6 @@ Le niveau d’information des épargnants reste aujourd’hui limité. L’enqu�
 L’amélioration de l’information de ces derniers, quels que soient leur formation ou leur niveau de richesse, est donc un premier préalable à l’application optimale d’une fiscalité du patrimoine. Au-delà des campagnes régulières d’information effectuées par les professionnels (banques, sociétés d’assurance, notaires, sociétés de conseil en patrimoine), dont l’action n’est pas toujours exempte de biais de promotion de tel ou tel produit d’épargne, la puissance publique porte une double responsabilité.
 
 <!-- p. 187 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 175 -->
 
 La première est de ne pas négliger l’épargne dans les apprentissages scolaires. La notion d’épargne n’est présente qu’en une occurrence dans le programme du lycée général et technologique (seconde, première, terminale), pour les élèves de première ayant choisi la spécialité de sciences économiques et sociales318, mais reste absente en seconde, où cette matière est proposée à tous. À titre de comparaison, la notion de salaire est présente à sept reprises dans les programmes de ces trois années.
 
@@ -3189,7 +3011,6 @@ Un cadre d’information accru doit également s’accompagner d’un principe, 
 [^318]: 318 Dans l’item « Comment les agents économiques se financent-ils ? (...) Savoir que le revenu disponible des ménages se répartit entre consommation et épargne et qu’ils peuvent dégager des besoins ou des capacités de financement » in Programmes et ressources en sciences économiques et sociales - voie GT | éduscol | Ministère de l'Éducation Nationale, de l'Enseignement supérieur et de la Recherche | Dgesco 319 Gérer mon budget et mon épargne | Ministère de l’Économie des Finances et de la Souveraineté industrielle et numérique 320 Les prélèvements obligatoires sur le capital des ménages, CPO, 2018
 
 <!-- p. 188 -->
-<!-- entete-page: 176 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’orientation proposée alors n’a en rien perdu de sa validité. Il est toujours pertinent de renforcer la prévisibilité des prélèvements obligatoires sur le patrimoine des ménages, notamment par le recours aux clauses dites « de grand-père » permettant de maintenir, de manière définitive ou pour une durée déterminée suffisante, le régime fiscal existant pour les situations en cours. Les modifications de régime doivent être limitées aux opérations effectivement nouvelles. Enfin leur mise en œuvre doit se faire avec une période de transition suffisante afin de permettre aux ménages de s’adapter.
 
@@ -3206,7 +3027,6 @@ La question de son rendement est débattue : entre 1995 et 2023, la valeur des t
 [^321]: 321 DGFiP Statistiques | Les taxes foncières en 2023 | impots.gouv.fr 322 Eupherte A., Pfeiffer B. (2025). « Efficacité économique des prélèvements obligatoires sur le patrimoine des ménages », CPO 323 CPO (2023), « Pour une fiscalité du logement plus cohérente ».
 
 <!-- p. 189 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 177 -->
 
 -de nombreux dispositifs de réduction contribuent à diminuer les recettes fiscales324 ou à en transférer la charge à l’État.
 
@@ -3219,7 +3039,6 @@ Une deuxième option de valorisation de l’assiette consisterait à substituer 
 [^324]: 324 Ibid. 325 La loi de finances pour 2023 a reporté à 2028 la réforme des valeurs locatives cadastrales des locaux d’habitation. 326 Cour des comptes, « Gérer mes biens immobiliers, une campagne 2023 chaotique aux très lourdes conséquences financières pour l’État » (2025). 327 Cette réforme est notamment suggérée dans le rapport du CPO sur les prélèvements obligatoires sur le capital des ménages (2018). 328 La méthode des prix hédoniques qui est très utilisée en matière immobilière part du principe simple que le prix d'un bien ou d'un service dépend de ses caractéristiques.
 
 <!-- p. 190 -->
-<!-- entete-page: 178 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En outre, dans les zones où le marché immobilier est peu dynamique, la rareté des transactions nécessiterait une estimation adaptée.
 
@@ -3234,7 +3053,6 @@ Cette réforme permettrait de répondre à des évolutions démographiques et so
 [^329]: 329 Wasmer, E. & Trannoy, A. (2023), “La grande réforme fiscale foncière”, Institut des politiques publiques.
 
 <!-- p. 191 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 179 -->
 
 En ligne indirecte la première hypothèse aboutit à un coût de 0,2 Md€, la seconde, plus ambitieuse, à un coût de 0,5  Md€.
 
@@ -3258,7 +3076,6 @@ En ligne indirecte la première hypothèse aboutit à un coût de 0,2 Md€, la 
 En ligne directe, la première hypothèse propose une diminution répartie sur l’ensemble du barème, pour un coût de 1,3Md€. La deuxième, plus ambitieuse, propose une réduction de 5 à 10 points en fonction des tranches, pour un coût de 2 Md€.
 
 <!-- p. 192 -->
-<!-- entete-page: 180 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p192-t212 pages=192 -->
 - **Titre** : Tableau n° 12 :  tarif des droits applicables en ligne directe
@@ -3284,7 +3101,6 @@ L’allègement du barème et des abattements des DMTG en ligne directe et indir
 Ce coût global serait financé par un élargissement de l’assiette, réalisé au titre de l’assurance-vie et, comme indiqué ci-après, par la réduction des dispositifs dérogatoires, notamment le pacte Dutreil.
 
 <!-- p. 193 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 181 -->
 
 ##### Recommandation n° 13 : Alléger les taux des DMTG en révisant les barèmes pour les transmissions en ligne directe et indirecte dans le cadre d’une réforme équilibrée pour les finances publiques.
 
@@ -3301,7 +3117,6 @@ En revanche, l’optimisation des revenus stockés dans des entreprises ad hoc, 
 En droit français, lors des transmissions de patrimoine, si le bien est revendu ultérieurement par le légataire, seules sont imposées à l’impôt sur le revenu les plus-values réalisées entre la date de la succession et la date de la vente : c’est « l’effacement des plus-values latentes ». L’économie d’impôt est significative. Dans le cas d’un contribuable achetant des titres d’une valeur de 1 M€, les cédant à son décès à son seul héritier, la valeur de marché étant à cette date de 1,25 M€, les DMTG payés sur la valeur des titres à date, seront d’environ 350 000 €. Si le contribuable vend ses titres avant son décès, il est alors imposé au PFU (75 000 €) puis son héritier aux
 
 <!-- p. 194 -->
-<!-- entete-page: 182 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 DMTG sur le numéraire reçu en contrepartie de la vente (350 000 €) : les prélèvements totaux sont alors de 425 000 €. Cette économie d’impôts est d’autant plus importante que les actifs ont enregistré une forte appréciation préalablement à la transmission, et peut ainsi inciter à la rétention au détriment de la fluidité du capital.
 
@@ -3314,7 +3129,6 @@ Une imposition des plus-values latentes à l’impôt sur le revenu aurait plusi
 [^330]: 330 CE, 8e et 3e ss-section, 20 déc. 2011, n° 330940, Motte-Sauvaigne ; CE, 9e et 10e ss-section, 9 avr. 2014 n° 35822, Pérès. 331 Hannezo G., « Mettons fin à l’effacement des plus-values au moment de la transmission ! », 9 février 2022.
 
 <!-- p. 195 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 183 -->
 
 En France, taxer les plus-values latentes à l’impôt sur le revenu au décès, comme dans le cas danois, irait à l’encontre du principe de prise en compte des capacités contributives auquel le Conseil constitutionnel est très attentif334. Ce dernier a par ailleurs écarté l’option de calculer différemment les DMTG dus pour les transmissions à titre gratuit qui sont rapidement suivies par les cessions à titre onéreux. Le critère de la durée entre donation et cession à titre onéreux est insuffisant pour présumer d’une opération s’apparentant à une simple optimisation fiscale335. Certes, 15 pays membres de l’OCDE336 pratiquent une réévaluation du montant imposé à la succession lorsque la cession à titre onéreux suit la transmission à titre gratuit dans un délai court (18 mois ou moins, en général). Une telle solution pourrait être compatible avec la jurisprudence constitutionnelle.
 
@@ -3323,7 +3137,6 @@ En tout état de cause, la taxation des plus-values latentes alourdirait les pr�
 [^332]: 332 OECD (2021), Tax Policy Studies, Inheritance Taxation in OECD countries. 333 RP 2 « Prélèvements obligatoires sur le patrimoine des ménages en comparaison internationale »- Marie-Apolline Barbara, Jeanne Mazières 334 Conseil constitutionnel, décision n° 2012-661 DC du 29 décembre 2012, cons n° 24. 335 Conseil constitutionnel, décision n° 2012-661 DC du 29 décembre 2012, cons. 24. 336 Ce chiffrage a été réalisé en 2021. La liste des 15 pays est la suivante : Allemagne, Australie, Autriche, Danemark, Estonie, Finlande, Irlande, Israël, Italie, Japon, Luxembourg, Mexique, Norvège, Suède et Suisse.
 
 <!-- p. 196 -->
-<!-- entete-page: 184 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 3.2.2. Le défi de la révision du régime fiscal du démembrement de propriété
 
@@ -3348,7 +3161,6 @@ Le code civil prévoit depuis 1804 la possibilité de démembrer la propriété 
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 185 -->
 
 Le démembrement permet ainsi d’anticiper la transmission, tout en conservant le droit de disposer de son bien, et donne la possibilité de protéger un conjoint survivant. Il est largement répandu : à 55 ans, près d’un quart des ménages sont nus-propriétaires d’un logement occupé à titre de résidence principale par un autre ménage en ayant l’usufruit.
 
@@ -3369,7 +3181,6 @@ Les travaux préparatoires au présent rapport illustrent l’avantage fiscal de
 Plus la donation avec réserve d’usufruit sera précoce, plus les DMTG seront faibles ; l’avantage fiscal lié à la donation anticipée est renforcé par l’augmentation du prix du bien immobilier transmis, cette revalorisation de l’usufruit n’étant pas imposée. Entre une transmission intégrale à 90 ans et une donation en démembrement à 55 ans, le taux moyen implicite d’imposition (droits de mutation rapportés à la valeur du bien au décès, en euros constants) est réduit de 15 à 1 % pour un bien valant 500 000 €, et de 19 à 6 % pour un bien valant 1 M€.
 
 <!-- p. 198 -->
-<!-- entete-page: 186 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les résultats préliminaires de Lei et Planterose (2024)337 montrent que le flux de transmission en démembrement de propriété a été particulièrement élevé (près de six fois son rythme moyen) suite à l’annonce en 2012 d’un durcissement des droits de donations et succession, ce qui accrédite l’idée de l’utilisation du dispositif en tant qu’outil d’optimisation338. Les travaux préparatoires au présent rapport339 estiment, à partir du croisement des bases sur les transactions immobilières et des fichiers fonciers réalisé par Lei et Planterose (2025)340, le coût du démembrement de propriété immobilière : il varie entre 2013 et 2020 en moyenne de 0,9 à 3,2 Md€, en fonction des hypothèses contrefactuelles341. Ces chiffrages portent exclusivement sur le démembrement de propriété appliqué à des biens immobiliers : le coût total du dispositif est certainement supérieur.
 
@@ -3380,7 +3191,6 @@ Compte tenu de l’absence de justification économique probante du démembremen
 [^337]: 337 Lei, R. & Planterose, B. (2024), “Homeowners responses to inheritance tax reform: Evidence from France”. Présentation lors de la 10ème Conférence sur l'évaluation des politiques publiques le 11 décembre 2024. 338 Contre 159 325 € avant l’entrée en vigueur de la réforme en loi de finances rectificative de 2012. La réforme a également mis fin à la revalorisation des abattements et des tranches du barème sur l’inflation. 339 Eupherte A., Pfeiifer B.. (2025). « Efficacité économique des prélèvements obligatoires sur le patrimoine des ménages », CPO 340 Travaux en cours, données fournies dans le cadre des entretiens réalisés pour le présent rapport. 341 Comparaison avec une donation en pleine propriété du bien immobilier, une succession portant sur ce bien, une succession sur l’ensemble du patrimoine immobilier, enfin une succession sur l’ensemble du patrimoine immobilier et financier. 342 Cf par exemple la question écrite n°09524 du sénateur Claude Malhuret du 21 mars 2019, page 1497
 
 <!-- p. 199 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 187 -->
 
 L’article 1133 du CGI, qui prévoit cette exonération de droits au moment de la récupération de la pleine propriété, est issu de l’article 13 de la loi du 25 février 1901 relative aux successions. Le droit fiscal mentionne, depuis la loi de 1901, la « réunion de l’usufruit à la nue-propriété ». Le droit civil considère cependant que l’usufruit s’éteint par la mort de l’usufruitier (article 617 du code civil). C’est probablement pour s’aligner sur cette construction juridique que le droit fiscal a prévu une non taxation de l’usufruit lors de sa « réunion » à la nue-propriété : il n’y a rien à taxer au décès, dès lors que l’usufruit n’est pas un bien qui se transmet.
 
@@ -3391,7 +3201,6 @@ Une taxation  lors de la réunion de l’usufruit et de la nue-propriété, calc
 Une option pourrait être de mettre fin au délai de répétition de 15 ans pour les seules donations avec réserve d’usufruit, pour recentrer les donations avec réserve d’usufruit sur l’objectif de préparation de la succession, tout en encourageant les donateurs souhaitant maximiser sur un plan fiscal leur stratégie successorale à réaliser plus tôt des donations en pleine propriété. Une piste complémentaire serait d’exclure les transmissions en nue-propriété du bénéfice de l’abattement de 100 000 € sur les donations. Ces deux propositions ne posent pas de problème juridique majeur, mais affecteraient cependant en proportion moindre les très hauts patrimoines.
 
 <!-- p. 200 -->
-<!-- entete-page: 188 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Enfin, réintégrer l’usufruit dans le calcul des droits de succession lors du décès, en s’inspirant du traitement désormais prévu pour les quasi-usufruits sur sommes d’argent, réduirait l’intérêt fiscal du démembrement. Les droits de mutation s’appliqueraient sur la pleine propriété : d’abord via les droits de donation sur la nue-propriété lors du démembrement, puis via les droits de succession sur la valeur de la créance diminuée des droits déjà acquittés.
 
@@ -3408,7 +3217,6 @@ La réforme de 2018 et la création du PFU conduisent à appliquer un taux unifo
 [^344]: 344 Sur ce point, cf. Hodille P., Descours A. & Livet P., Panorama général des prélèvements obligatoires sur le patrimoine des ménages et évaluation de la transformation de l’ISF en IFI, rapport particulier n° 1 du CPO, 2025.
 
 <!-- p. 201 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 189 -->
 
 Plus de 16 Md€ de plus-values ont ainsi été placées en report d’imposition en 2021 au titre de l’article 150-0 B ter (dont 13 Md€ pour le dernier dix-millième de revenus), alors que seuls 0,5 Md€ de plus-values ont vu leur report d’imposition expirer cette même année. La dérive s’est depuis lors accentuée :  les données POTE suggèrent un quasi-doublement des montants entre 2022 et 2023, avec 34 Md€ en 2023. Les plus-values dont le report a expiré (« sortant » du dispositif) restent marginales. Au total, le stock de plus-values dont l’imposition est reportée- soit le montant total de plus-values toujours placées en report d’imposition depuis 2012346 - représente 127 Md€ en 2023.
 
@@ -3441,7 +3249,6 @@ D’autre part, les plus-values déclarées sont de plus en plus concentrées da
 [^345]: 345 CPO, Conforter l’égalité des citoyens devant l’imposition des revenus, octobre 2024, p. 86 et suivantes. 346 Pour estimer le stock total entre 2012 et 2023, nous avons déduit des plus-values placées en report les plus-values dont le report a pris fin sur la période.
 
 <!-- p. 202 -->
-<!-- entete-page: 190 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique n° 40 : distribution des plus-values placées en report d'imposition au titre du 150-0-B-ter par centile du montant des plus-
 
@@ -3472,7 +3279,6 @@ Le doublement du montant des plus-values placées en report d’imposition en 20
 [^347]: 347 CPO, Conforter l’égalité des citoyens devant l’imposition des revenus, octobre 2024
 
 <!-- p. 203 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 191 -->
 
 Sur un plan économique, un tel durcissement pourrait pénaliser la France par rapport à ses partenaires européens, les sociétés holdings contribuant à soutenir la compétitivité des groupes d’entreprises. Afin de faciliter une meilleure coordination européenne sur ce sujet, une piste pourrait être de clarifier les dispositions de la directive « Fusions » pour préciser qu’elles ne s’opposent pas à un mécanisme d’imposition, avec report, de la cession ultérieure des titres apportés dans le cadre de l’opération d’apport-cession, en s’appuyant sur la jurisprudence de la Cour de justice de l’Union européenne348, qui « n’empêche pas les États membres d’imposer le profit résultant de la cession ultérieure des titres reçus de la même manière que le profit qui résulte de la cession des titres existant avant l’acquisition »349.
 
@@ -3483,7 +3289,6 @@ Plusieurs options sont également possibles : soit renforcer les conditions actu
 [^348]: 348 RP 4 « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine »- Pauline Callac, Alexandre Jehan 349 Affaires liées « Jacob » et « Lassus », CJUE, aff. C-327/16 et C-421/16, 22 mars 2018
 
 <!-- p. 204 -->
-<!-- entete-page: 192 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette seconde solution apparaît préférable pour encadrer les stratégies d’optimisation en matière de fiscalité patrimoniale, car elle mettrait un terme aux possibilités d’effacer définitivement la plus-value mise en report après la transmission.
 
@@ -3498,7 +3303,6 @@ L’optimisation de la détention et de la transmission des très hauts patrimoi
 Les débats autour du PLF 2026 ont abordé à la fois la question d’une taxe différentielle sur la détention portant pour partie sur les biens professionnels, une taxe sur les holdings, un élargissement de l’assiette de l’IFI et une modification de son taux. Au moment de l’approbation du présent rapport, l’état définitif de ces discussions n’est pas connu. Pour la détention, mais aussi pour la transmission, des pistes de nature à assurer une équité plus forte du système fiscal sans être disruptives économiquement existent. Elles peuvent, en fonction des choix politiques, porter sur un élargissement de l’assiette, faiblesse traditionnelle des dispositifs français, mais aussi sur des dispositifs d’impôt minimal.
 
 <!-- p. 205 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 193 -->
 
 ##### 3.3.1. L’enjeu de l’imposition de la détention des très hauts patrimoines
 
@@ -3515,14 +3319,12 @@ La taxation des très grandes fortunes a été mise à l’ordre du jour du somm
 [^350]: 350 Source : Comité d’évaluation des réformes de la fiscalité du capital, Rapport final, octobre 2023.
 
 <!-- p. 206 -->
-<!-- entete-page: 194 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 2024351, le rapport propose d’établir une taxe différentielle sur les particuliers ayant un patrimoine supérieur à 1 Md$ qui ne serait payée que si l’ensemble des impôts qu’ils versent à titre individuel est inférieur à 2 % de leur patrimoine total. Les impôts pris en compte dans l’assiette de cette taxe de 2 % incluraient les impositions sur le revenu (y compris les prélèvements sociaux) et celles sur la fortune, mais excluraient les impôts sur les salaires et sur les sociétés et les impositions indirectes. De même, le patrimoine pris en compte correspondrait à l’intégralité des actifs détenus par ces particuliers fortunés, y compris les plus-values latentes. Cette taxe permettrait selon les calculs de l’économiste de corriger la baisse observée du taux effectif d’imposition sur les plus fortunés, selon le graphique suivant.
 
 [^351]: 351 Zucman G., A blueprint for a coordinated minimum effective taxation standard for ultra-high-net-worth individuals, rapport à la présidence brésilienne du G20, juin 2024.
 
 <!-- p. 207 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 195 -->
 
 ##### Graphique n° 31 : taux moyen d’imposition par groupes de revenus, avec la création d’un impôt minimum de 2 % sur les milliardaires et les centimillionaires (% du revenu avant impôt)
 
@@ -3533,7 +3335,6 @@ Cette proposition a rencontré un fort soutien de plusieurs organisations non go
 Ce projet s’inscrit dans un débat économique très vif. L’imposition du patrimoine s’appuie sur des considérations d’équité mais aussi d’efficience d’allocation du capital, portées par la littérature économique : réduire les inégalités de situation économique liées à l’héritage, encourager les entrepreneurs à investir dans le capital productif plutôt que dans la rente, contrer les stratégies d’optimisation fondées sur la mise en réserve des plus-values. Mais les critiques portent sur une potentielle double taxation : le patrimoine taxé est issu d’une accumulation d’épargne, qui est en théorie déjà taxée. Cet argument est cependant contesté pour le patrimoine issu d’un héritage, ou si la valeur de l’actif ne provient pas d’un revenu taxable comme dans le cas des plus-values latentes. La critique porte également, en cas de mise en œuvre unilatérale, sur les risques d’exil fiscal des plus fortunés, avec une réduction de l’assiette taxable, mais également des effets négatifs sur l’emploi ou l’investissement, dont l’ampleur fait elle-même l’objet de débats récurrents.
 
 <!-- p. 208 -->
-<!-- entete-page: 196 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Seuls quatre pays membres de l’OCDE disposent encore d’un impôt récurrent sur le patrimoine net global, pour un rendement faible, Suisse exceptée. Plusieurs travaux théoriques et empiriques ont porté sur ces exemples : la transposition des résultats obtenus pour inférer les effets futurs d’une taxe sur les patrimoines reste cependant délicate, tant ces effets sont dépendants des modalités d’application de cette taxe ou encore de la composition du patrimoine des ménages imposés. Ces résultats suggèrent néanmoins que les effets de la mobilité internationale sont quantitativement plus limités que les comportements d’optimisation et de restructuration de l’assiette, en réponse à la fiscalité du patrimoine. Dans les différents pays concernés, le recouvrement de ces impôts présente enfin des enjeux importants : liquidité du patrimoine disponible, modalités de valorisation des actifs détenus (titres non cotés par exemple).
 
@@ -3542,7 +3343,6 @@ L’évolution de la situation géopolitique, en particulier la politique menée
 [^352]: 352 Ainsi, la proposition de loi instaurant un « impôt plancher de 2 % sur le patrimoine des ultrariches », déposée le 12 juin 2025 à l’Assemblée nationale, finalement rejetée par le Sénat, prévoyait que soient imposées y compris « les personnes physiques domiciliées en France depuis plus de dix ans et pendant au moins l’une des cinq dernières années, sur leurs biens situés en France ou hors de France ». Le Conseil constitutionnel considère en ce sens « qu'il est loisible au législateur de modifier les règles de territorialité en matière de droits de mutation à titre gratuit, d'impôt sur la
 
 <!-- p. 209 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 197 -->
 
 ##### b) Un impôt confronté à la prise en compte de l’assiette professionnelle
 
@@ -3553,7 +3353,6 @@ Si les biens professionnels ont toujours été exonérés d’ISF/IFI, le Consei
 fortune et d'imposition de certaines plus-values, afin d'éviter que certains biens ou revenus n'échappent à l'impôt » (Décision n° 98-405 DC du 29 décembre 1998). 353 Voir par exemple : « ‘Avec l’impôt sur les ultrariches, la France peut montrer la voie au reste du monde’ : le plaidoyer de sept Prix Nobel d’économie pour la taxe Zucman », Le Monde, tribune collective, publiée le 7 juillet 2025. 354 Dans le cas de l’ISF, le rapport d’évaluation des réformes de la fiscalité montre que, du fait du plafonnement, le taux d’imposition du patrimoine soumis à l’ISF était divisé par plus de deux pour les 1 % des ménages avec les plus hauts patrimoines. Source : Comité d’évaluation des réformes de la fiscalité du capital, Rapport final, octobre 2023. 355 Décision n°83-164 DC du 29 décembre 1983, point 7, voir également RP 1 « Panorama général des prélèvements obligatoires sur le patrimoine des ménages et évaluation de la transformation de l’ISF en IFI »- Pauline Hodille, Alianore Descours, Pierre Livet 356 Décision n° 2012-662 DC du 29 décembre 2012, point 90
 
 <!-- p. 210 -->
-<!-- entete-page: 198 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Néanmoins, le Conseil constitutionnel s’assure que les biens inclus dans l’assiette de l’impôt sont, dans les faits, à la disposition du contribuable et que l’imposition sur le stock de patrimoine n’est pas confiscatoire au regard des revenus réellement perçus par le contribuable, afin de garantir le respect du principe d’égalité devant les charges publiques. Il a ainsi porté une attention constante au rapport entre taux marginal, composition de l’assiette, existence d’un plafonnement et poids sur les revenus (voir ChII.2.1.).
 
@@ -3564,7 +3363,6 @@ Au-delà du cadre constitutionnel, les effets de la taxe sur le départ possible
 [^357]: 357 Conseil constitutionnel, décision n° 2012-662 DC du 29 décembre 2012, cons. 95. : intégrer des revenus latents dans l’assiette de l’ancien ISF revient à imposer des gains non-réalisés, l’exigence constitutionnelle de prise en compte des facultés contributives n’est alors pas respectée en l’absence de revenu 358 Bach L., Bozio A., Grimpel N., Guillouzouic A., Landais C. & Malgouyres C. (2025), Fiscalité du capital : quels sont les effets de l’exil fiscal sur l’économie ?, focus du CAE n°118 359 Cf. Ch. Blandhol – November 11, 2025 Curbing Tax Flight ? Agregate Effects of Taxing Entrepreneur Migration.
 
 <!-- p. 211 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 199 -->
 
 D’autres pistes peuvent être explorées pour augmenter la contribution fiscale des plus hauts patrimoines, dans un cadre constitutionnellement et économiquement moins risqué.
 
@@ -3581,7 +3379,6 @@ Le montant relativement faible de la CDHR a suscité des critiques, portant nota
 Le débat sur l’appréhension fiscale des très hauts patrimoines, destinée à corriger la dégressivité constatée pour ces catégories de contribuables, porte, s’agissant de la détention du patrimoine, sur l’outil permettant de concilier efficacité économique et prise en compte effective des très hauts patrimoines. Deux pistes peuvent apporter une réponse utile, s’agissant de la détention du patrimoine.
 
 <!-- p. 212 -->
-<!-- entete-page: 200 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La première est d’intégrer les modalités d’appréhension du patrimoine professionnel, stocké sous forme de revenus non distribués, qui caractérise ces plus hauts patrimoines. Ce débat se décline au niveau international comme en France, mais sa concrétisation suppose un cadre extrêmement précis.
 
@@ -3596,7 +3393,6 @@ Un projet de taxe sur les actifs « non affectés à une activité opérationnel
 Une alternative à une taxe sur les holdings permettant d’appréhender les actifs non affectés à l’activité professionnelle serait la création d’un impôt différentiel sur la fortune personnelle, n’incluant pas les biens professionnels dans son assiette et à un taux suffisamment faible pour garantir sa conformité à la Constitution, mais qui ne serait pas amoindri par un mécanisme de plafonnement, lui permettant ainsi d’appréhender les hauts patrimoines non professionnels. L’IFI serait déductible de l’impôt dû.
 
 <!-- p. 213 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 201 -->
 
 La suppression de l’ISF en 2017 a en effet participé à la baisse des taux effectifs d’imposition des patrimoines supérieurs à 10 millions d’euros, selon des travaux de l’IPP360. La réintégration des placements mobiliers et des liquidités des holdings dans un tel impôt différentiel permettrait de limiter en partie la dégressivité de la fiscalité sur les  hauts patrimoines. L’absence de plafonnement permettrait de prolonger ses effets sur les très hauts patrimoines malgré l’exclusion des biens professionnels.
 
@@ -3605,7 +3401,6 @@ Le patrimoine déclaré qui est l’objet du graphique n°36 correspond à la va
 [^360]: 360 Bach L., Bozio A., Guillouzouic A. & Malgouyres C., Quels impôts les milliardaires paient-ils ?, note de l’Institut des politiques publiques n° 92, juin 2023.
 
 <!-- p. 214 -->
-<!-- entete-page: 202 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 41 : taux effectifs d’imposition du patrimoine déclaré parmi les contribuables déclarant plus de 10 millions d’euros de patrimoine à l’ISF
 
@@ -3616,7 +3411,6 @@ Le taux de cet impôt devrait être déterminé de manière à ce qu’un plafon
 [^361]: 361 Cf. décision n° 2012-654 DC du 9 aout 2012, Loi de finances rectificative pour 2012 (II), cons. 33 et, pour l’interprétation de cette décision, Hodille P., Descours A. & Livet
 
 <!-- p. 215 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 203 -->
 
 Un dispositif différentiel permettrait de limiter le caractère dégressif pour les plus hauts patrimoines, en l’absence de plafonnement, tout en restant dans des taux très limités et en n’appliquant pas d’impôt sur la détention sur les biens professionnels.
 
@@ -3631,7 +3425,6 @@ Reste que, comme le montrent les travaux de l’IPP mentionnés ci-dessus, le re
 P., Panorama général des prélèvements obligatoires sur le patrimoine des ménages et évaluation de la transformation de l’ISF en IFI, rapport particulier n° 1 du CPO, 2025.
 
 <!-- p. 216 -->
-<!-- entete-page: 204 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 biens professionnels, est cependant plus réaliste au moment de la transmission.
 
@@ -3646,7 +3439,6 @@ Pour sortir de l’angle mort de l’appréhension des biens professionnels, dé
 Le risque de voir censurer un impôt différentiel sur le patrimoine transmis au titre d’un taux considéré comme confiscatoire apparaît plus limité que pour les impôts sur le patrimoine détenu. La Cour de cassation considère en effet que le caractère confiscatoire du taux de 60 % n’est pas établi dans le cas d’une transmission à un enfant sans lien de parenté avec les donateurs (« les demandeurs ne justifiaient pas s'être trouvés dans l'obligation de céder une partie de leur patrimoine pour s'acquitter de l'imposition litigieuse et que leur seule affirmation de la perte quasi-totale de leur héritage et de leur impossibilité de payer ne saurait suffire »362). De même, le risque d’une censure constitutionnelle au titre de l’intégration dans l’assiette d’un tel impôt différentiel de biens n’étant pas, dans les faits, à la disposition du contribuable (à l’exemple des biens professionnels), semble faible363.
 
 <!-- p. 217 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 205 -->
 
 Il serait cependant logique que cet impôt différentiel qui vise à limiter les effets des dispositifs d’optimisation sur la concentration du patrimoine (plus-values latentes, démembrement), concerne seulement les plus hauts patrimoines, au-dessus de 2,667 M€, seuil des foyers à très hauts patrimoines immobiliers au sens de la DGFiP.
 
@@ -3659,7 +3451,6 @@ Pour éviter de porter atteinte aux situations légalement acquises, cet impôt 
 [^362]: 362 Cass. Com. 6 mai 2014, nos13-13.301 et 13-13.302, Inédit, RJF 10/14 n° 950. 363 Décision n° 2023-1051 QPC du 1er juin 2023, Mme Catherine R et autres, cons. 14. 364 Callec P. Jehan A.,(2025). « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine », CPO.
 
 <!-- p. 218 -->
-<!-- entete-page: 206 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Recommandation n° 17.1 : Plafonner les possibilités d’optimisation de l’imposition des transmissions de patrimoine en établissant une contribution différentielle sur les hauts patrimoines pour les successions et les donations, hors transmissions au conjoint survivant
 
@@ -3674,7 +3465,6 @@ Plusieurs conditions sont posées à l’application du dispositif Dutreil : dé
 [^365]: 365 Cela exclut les activités de gestion de son propre patrimoine mobilier ou immobilier, par exemple les sociétés civiles immobilières.
 
 <!-- p. 219 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 207 -->
 
 La Cour des comptes366 a estimé la dépense fiscale à 5,3 Md€ en 2024. Le PLF 2026 retient une estimation de 4 Md€.
 
@@ -3689,7 +3479,6 @@ Dans son évaluation avec le soutien de l’IPP, la Cour compare les trajectoire
 [^366]: 366 Ibid 367 Le pacte Dutreil, Cour des comptes, novembre 2025 368 Selon la Cour des comptes, le coût de la réduction additionnelle de 50 % pour donation en pleine propriété avant 70 ans ne représentant qu’environ 100 M€ au sein de ce montant.
 
 <!-- p. 220 -->
-<!-- entete-page: 208 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Une partie des critiques portant sur le pacte tient à son approche très large : il permet la transmission d’actifs familiaux, d’immobilier ou d’œuvres d’art. La totalité de la valeur de la société est en effet éligible à l’abattement, dès lors que l’activité qu’elle exerce est éligible, y compris si cette société exerce également, de manière accessoire, des activités non professionnelles. La doctrine fiscale371 s’est d’ailleurs assouplie en 2021 pour les bénéficiaires, l’administration fiscale devant désormais démontrer pour remettre en cause l’application du pacte que les actifs patrimoniaux non professionnels sont d’une importance telle qu’ils changent la nature de l’activité, alors qu’auparavant, un seuil de 50 % de l’actif concerné était applicable.
 
@@ -3700,7 +3489,6 @@ Il semble ainsi difficile de conclure à des retombées économiques du pacte à
 [^371]: 371 Callec P., Jehan A. (2025). « Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine ».
 
 <!-- p. 221 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 209 -->
 
 L’abaissement du taux d’exonération partielle prévu par le pacte Dutreil de 75 % à 50 % (taux applicable à la création du dispositif en 2003) réduirait la dépense fiscale d’un montant estimé à 1,3 Md€.
 
@@ -3723,14 +3511,12 @@ Le tableau ci-dessous récapitule différents cas-types de transmission de biens
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 210 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Source : CPO.
 
 Recommandation n° 17.2 : restreindre le champ du pacte Dutreil aux seuls actifs professionnels et allonger de deux ans la durée d’engagement nécessaire pour bénéficier de l’exonération partielle ; rabaisser le taux d’exonération partielle du Dutreil de 75 % à 50 %.
 
 <!-- p. 223 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 211 -->
 
 # Conclusion
 
@@ -3751,7 +3537,6 @@ Les défis posés par les évolutions démographiques et sociétales posent des 
 Une réforme de l’imposition du patrimoine devrait avoir comme souci premier de rétablir l’acceptabilité de cette dernière, ce qui implique d’agir pour améliorer l’information d’épargnants en moyenne très peu formés sur le sujet, mais aussi de faire évoluer le seul impôt qu’ils paient pour le grand nombre d’entre eux, la taxe foncière.
 
 <!-- p. 224 -->
-<!-- entete-page: 212 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au-delà, l’imposition de la transmission du patrimoine serait mieux comprise si ses taux apparents, les plus élevés de l’OCDE, se rapprochaient de ses taux effectifs, ce qui implique une diminution du barème mais aussi, de manière concomitante et équilibrée pour les finances publiques, un élargissement des assiettes, mitées par des dispositifs dérogatoires comme l’assurance-vie déjà évoquée, mais aussi les différentes modalités de transmission des biens professionnels.
 
@@ -3766,7 +3551,6 @@ Le second, plus ambitieux et permettant une réduction plus marquée des barème
 Ces deux scénarios chiffrés diffèrent en termes d’ambition des mesures d’élargissement de l’assiette et d’accroissement de l’imposition des très hauts patrimoines, mais aussi de diminution du barème pour la majorité des contribuables. Tous deux permettent de réduire les distorsions liées à la fiscalité du patrimoine, tout en assurant une répartition plus équilibrée de la charge fiscale au sein de la population.
 
 <!-- p. 225 -->
-<!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 213 -->
 
 <!-- tableau id=p225-t176 pages=225-226 -->
 |  | Scénario 1 | Scénario 2 |
@@ -3817,4 +3601,3 @@ Ces deux scénarios chiffrés diffèrent en termes d’ambition des mesures d’
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 214 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->

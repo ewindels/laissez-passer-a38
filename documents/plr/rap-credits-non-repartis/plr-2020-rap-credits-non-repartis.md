@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -82,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## CRÉDITS NON RÉPARTIS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Crédits non répartis Mission 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -124,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Crédits non répartis Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -158,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -191,7 +186,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -230,7 +224,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -261,7 +254,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Provision relative aux rémunérations publiques JUSTIFICATION AU PREMIER EURO Programme n° 551 15 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -293,7 +285,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -324,7 +315,6 @@ La  loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a
 ## DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -357,7 +347,6 @@ La  loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -396,7 +385,6 @@ La  loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -432,7 +420,6 @@ La  loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -472,7 +459,6 @@ Afin d'anticiper d'éventuelles dépenses liées à la crise, la dotation pour d
 Le décret n° 2020-443 du 17 avril 2020 a ouvert 100 M€ en AE et en CP sur le programme 357 « Fonds de solidarité pour les entreprises à la suite de la crise sanitaire », rattaché à la mission « Plan d’urgence face à la crise sanitaire ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces crédits ont été nécessités par la hausse du nombre de demandes adressées au fonds de solidarité, dont les crédits ont été ouverts par la loi de finances rectificative du 23 mars 2020. En effet, le nombre de demandes est passé de 80 750 à près de 800 000 entre le 31 mars et le 15 avril 2020. L’utilisation de la dotation pour dépenses accidentelles et imprévisibles a été mobilisée, sans attendre la publication de la deuxième loi de finances rectificative alors en cours d’examen, afin de ne pas entraîner de rupture de paiements.
 

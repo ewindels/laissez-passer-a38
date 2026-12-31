@@ -66,7 +66,6 @@ Assemblée nationale (17ème législ.) : 324, 459, 462, 468, 471, 472, 486, 524,
 Sénat : 143 et 144 à 150 (2024-2025)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -90,7 +89,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - EXAMEN PAR L’ASSEMBLÉE NATIONALE — p. 37
@@ -100,7 +98,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -127,7 +124,6 @@ Cette baisse de 3,1 % en volume répond à l’effort de redressement des financ
 [^1]: 1 Estimée par l’Insee à 1,8 % pour 2025.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 - le programme 129 « Coordination du travail gouvernemental » concentre l’essentiel de la baisse des dotations en CP, avec - 2,3 % en euros courants et - 4,0 % en euros constants ;
 
@@ -169,7 +165,6 @@ Cette baisse de 3,1 % en volume répond à l’effort de redressement des financ
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 Les efforts de maîtrise des crédits sur le programme 129 se traduisent par un schéma d’emplois négatif de - 20 ETP en 2025, qui contraste très fortement avec celui de + 127 de la LFI 2024. Inversement, le schéma d’emplois du programme 308 demeure positif, avec + 18 ETP en 2025, même s’il est en retrait par rapport à celui pour 2024, qui s’élevait à + 29 ETP.
 
@@ -203,7 +198,6 @@ Au total, le schéma d’emplois de la mission est légèrement négatif en 2025
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ## II. LES PRINCIPALES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -222,7 +216,6 @@ De même, le PLF 2025 marque une inflexion pour les effectifs du Secrétariat g�
 Le rôle du SGPE a fait l’objet d’une évolution importante avec la nomination du nouveau Gouvernement en septembre dernier. Alors que le Secrétaire général assumait également la responsabilité de chef du pôle écologie du cabinet du Premier ministre, la nouvelle organisation gouvernementale s’est traduite par le retrait de cette dernière fonction. Pour le rapporteur spécial, il s’agit d’une évolution opportune permettant de distinguer plus clairement les responsabilités administratives et les responsabilités politiques en matière environnementale.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 B. ALORS QUE LES AAI DU PROGRAMME 308 BÉNÉFICIENT DE MOYENS BUDGÉTAIRES ÉLEVÉS, LEURS MISSIONS CROISSANTES APPELLENT UNE RATIONALISATION DE LEUR GESTION
 
@@ -239,12 +232,10 @@ Alors que le financement du déménagement de la Haute autorité pour la transpa
 - le non-respect des cibles de mètres carrés par poste de travail, fixées, par la direction de l’immobilier de l’État, pour les bâtiments de bureaux à 12 mètres carrés en zone non tendue et à 10 mètres carrés en zone tendue.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Dans ce contexte, et afin d’assurer la participation des AAI du programme 308 au redressement des finances publiques, l’amendement présenté par le rapporteur spécial propose de geler en valeur, à périmètre constant, la dotation budgétaire globale du programme, en cohérence avec l’effort supporté par le programme 129 et avec la mesure de gel similaire annoncée pour la mission « Pouvoirs publics ».
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 # BUDGET ANNEXE « PUBLICATIONS OFFICIELLES
 
@@ -269,7 +260,6 @@ A. LA POURSUITE DE LA MODÉRATION DES DÉPENSES DE PERSONNEL EN DÉPIT D’UN CO
 Alors que la DILA a consenti des efforts significatifs de réduction de ses emplois depuis de nombreuses années, avec un schéma d’emplois négatif de - 158 ETP entre 2018 et 2023, sa gestion a été restreinte par une évolution de la jurisprudence administrative. En effet, dans une décision du 6 février 2024, le Conseil d’État a remis en cause le statut de droit privé des agents issus de l’ancienne direction des Journaux officiels, qualifiant l’ensemble du personnel d’agents de droit public. Cette décision a ainsi conduit à l’arrêt à la fin de l’année 2024 du plan de départs volontaires. En revanche, les suppressions d’emplois prévues en LFI 2024, de - 15 ETP, sont portées à - 20 ETP (en anticipant des départs initialement prévus pour 2025).
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 <!-- tableau id=p012-t269 pages=12 -->
 - **Titre** : Schéma d’emplois de la DILA entre 2018 et 2025
@@ -291,7 +281,6 @@ De même, le site de renseignement administratif service-public.fr, qui célèbr
 Quant au site « entreprendre.service-public.fr », référence pour les entrepreneurs et les créateurs d’entreprise, il fait également l’objet d’évolutions continues.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 <!-- tableau id=p013-t138 pages=13 -->
 - **Titre** : Accès aux informations et aux démarches administratives
@@ -313,7 +302,6 @@ Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude R
 À la date du 10 octobre, date limite prévue par la loi organique relative aux lois de finances (LOLF) pour l’envoi des réponses au questionnaire budgétaire, le rapporteur spécial avait reçu 91 % des réponses s’agissant de la mission « Direction de l’action du Gouvernement » et 100 % des réponses s’agissant du budget annexe « Publications officielles et information administrative ».
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # PREMIÈRE PARTIE LA MISSION « DIRECTION DE L’ACTION
 
@@ -340,7 +328,6 @@ Cette fusion se traduit par le transfert, au profit du programme 129 et plus par
 [^1]: 1 Dépenses de personnel.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Cette évolution était soutenue de longue date par les rapporteurs spéciaux de la mission « Transformation et fonction publiques » de la commission des finances du Sénat. Créé par la loi de finances pour 2019 sous l’intitulé de « Fonds pour l’accélération du financement des start-up d’État », avant d’être renommé « Innovation et transformation numériques » en loi de finances initiale pour 20211, le programme 352 « répond[ait] davantage à une volonté d’affichage qu’à un réel besoin de gestion »2. C’est ainsi que son intégration au sein de l’action 16 « Coordination de la politique numérique » du programme 129 était régulièrement recommandée dans les rapports de la commission des finances du Sénat portant sur l’exécution budgétaire depuis 20203.
 
@@ -353,7 +340,6 @@ Du fait du transfert en « base » de 22 millions d’euros de crédits (en AE e
 [^1]: 1 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. 2 Contribution de MM. Thierry CARCENAC et Claude NOUGEIN, mission « Gestion des finances publiques et des ressources humaines », mission « Crédits non répartis », mission « Action et transformation publiques » et CAS « Gestion du patrimoine immobilier de l’État » – Rapport n° 528 (2019-2020) de M. Albéric DE MONTGOLFIER, au nom de la commission des finances du Sénat, sur le projet de loi de règlement du budget et d’approbation des comptes de l’année 2019 – Tome II « Contributions des rapporteurs spéciaux », juin 2020. 3 Voir, pour le premier rapport présentant expressément cette recommandation, le rapport de MM. Albéric de MONTGOLFIER et Claude NOUGEIN, au nom de la commission des finances du Sénat, sur le projet de loi de règlement du budget et d’approbation des comptes de l’année 2020, mission « Gestion des finances publiques », mission « Crédits non répartis » et mission « Action et transformation publiques » - Rapport n° 743 (2020-2021), tome II, annexe 15, volume 1, juillet 2021. 4 Rapport de M. Claude NOUGEIN, au nom de la commission des finances du Sénat, sur le projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l’année 2023 – Rapport n° 34 (2024-2025), tome II, annexe 15, volume 1, octobre 2024. 5 Note d’exécution budgétaire 2023 de la Cour des comptes, mission « Transformation et fonction publiques », avril 2024.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Le financement des missions de la DINUM par l’action 16 « Coordination de la politique numérique » du programme 129
 
@@ -392,7 +378,6 @@ Pour 2025, les crédits de la mission « Direction de l’action du Gouvernement
 [^1]: 1 Estimée par l’Insee à 1,8 % pour 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Cette baisse de - 3,1 % en volume répond à l’effort de redressement des finances publiques mis en avant par le Gouvernement dans le cadre du PLF 2025. Cependant, cette diminution est inégalement répartie entre les deux programmes de la mission :
 
@@ -409,7 +394,6 @@ Inversement, parmi les autorités administratives indépendantes (AAI) du progra
 - celle de la CNIL augmente également de 1,9 million d’euros, soit + 4,9 % en volume, pour atteindre 30,6 millions d’euros.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 <!-- tableau id=p019-t150 pages=19 -->
 - **Titre** : Évolution 2024-2025 des crédits de la mission « Direction de l’action du Gouvernement »
@@ -448,7 +432,6 @@ Les efforts de maîtrise des crédits sur le programme 129 se traduisent par un 
 Si cette évolution correspond principalement et logiquement à la fin de l’activité de la Délégation interministérielle aux Jeux olympiques et paralympiques de Paris (- 10 ETP), 10 ETP sont également supprimés dans
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 ## les autres services au titre de la participation à l’effort de maîtrise des dépenses publiques.
 
@@ -484,7 +467,6 @@ Au total, le schéma d’emploi de la mission est légèrement négatif en 2025,
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Effectifs des programmes 129 et 308 de la mission « Direction de l’action
 
@@ -516,7 +498,6 @@ Ainsi, pour le rapporteur spécial, seule la poursuite, sur les prochains exerci
 En incluant les autorités administratives indépendantes (AAI) rattachées à la mission, les effectifs s’élèvent à environ 4 300 ETP (incluant 380 ETP pour l’ARCOM).
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## II. LES PRINCIPALES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -541,7 +522,6 @@ Le Commissariat général apporte son concours au Gouvernement pour la détermin
 [^1]: 1 Déclaration de politique générale de M. Michel Barnier, Premier ministre, sur la feuille de route gouvernementale en matière de niveau de vie, de logement, de sécurité et d’immigration, ainsi que sur la réduction des dettes budgétaire et écologique, à l’Assemblée nationale le 1er octobre 2024. 2 Décret n° 2013-333 du 22 avril 2013 portant création du Commissariat général à la stratégie et à la prospective.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 2° Conduit des études stratégiques permettant d’éclairer l’action du Gouvernement et la préparation des réformes, notamment par une analyse du contexte de la décision et de son impact prévisible à court et moyen terme ;
 
@@ -562,7 +542,6 @@ Avec 14 ETPT en 2023 et un budget de 1,9 million d’euros en 2024, le HCP dispo
 [^1]: 1 Décret n° 2020-1101 du 1er septembre 2020 instituant un Haut-commissaire au Plan. 2 À noter que le HCP disposait, en vertu du décret du 1er septembre 2023, du concours de France Stratégie.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Missions du HCP aux termes de l’article 1er du décret du 1er septembre 2020
 
@@ -593,7 +572,6 @@ Pour autant, si le rapporteur reconnaît la valeur d’exemple de cette mesure d
 [^1]: 1 Rapport d’information n° 764 (2023-2024) de M. Christopher SZCZUREK, au nom de la commission des finances du Sénat, sur le Haut-Commissariat au Plan, septembre 2024.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 ## devraient demeurer très limitées, compte tenu des dimensions modestes du HCP.
 
@@ -614,7 +592,6 @@ En deux ans de travaux, l’activité du SGPE s’est traduite par les contribut
 [^1]: 1 Voir Libération du 2 octobre 2024, « Le Haut-Commissariat au plan fusionné avec France Stratégie… mais toujours avec François Bayrou ? » ; Le Figaro du 3 octobre 2024, « Pour François Bayrou, une promotion surprise à la tête d’un « super » haut-commissariat au Plan ». 2 Rapport d’information n° 764 (2023-2024) de M. Christopher SZCZUREK, précité. 3 Décret n° 2022-990 du 7 juillet 2022 relatif au secrétariat général à la planification écologique. 4 Loi n° 2023-973 du 23 octobre 2023 relative à l’industrie verte.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 - sur le volet de la préservation des ressources, la Stratégie nationale pour la biodiversité a été mise en consultation puis adoptée en novembre 2023 ;
 
@@ -635,7 +612,6 @@ Dans ce contexte, la capacité d’impulsion et d’arbitrage interministériel 
 [^1]: 1 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits. 2 Voir le projet annuel de performances de la mission « Écologie, développement et mobilité durables », annexé au projet de loi de finances pour 2025.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Cependant, le rapporteur spécial considère ce détachement du SGPE du cabinet du Premier ministre comme une évolution opportune, permettant de distinguer plus clairement les responsabilités administratives et les responsabilités politiques en matière environnementale.
 
@@ -656,7 +632,6 @@ Désignée coordinateur pour les services numériques (CSN) français au titre d
 [^1]: 1 Règlement (UE) 2022/2065 du Parlement européen et du Conseil du 19 octobre 2022 relatif à un marché unique des services numériques et modifiant la directive 2000/31/CE (règlement sur les services numériques), ou « Digital Services Act » (DSA) en anglais. 2 Le RSN était déjà applicable depuis août 2023 aux très grandes plateformes en ligne et très grands moteurs de recherche en ligne, désignés et régulés par la Commission européenne.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 ## - la régulation des fournisseurs de services intermédiaires établis en France.
 
@@ -671,7 +646,6 @@ Par ailleurs, la compétence de la CNIL est étendue par la loi SREN au titre de
 Alors que le nombre potentiel de sites cyber malveillants à surveiller serait de l’ordre de 300 000 par an, le contrôle de ces sites constituera un véritable défi pour la CNIL, justifiant le recrutement de 8 ETP supplémentaires dans le cadre du PLF 2025.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ## 2. La rationalisation de la gestion des AAI du programme 308 pourrait passer par des efforts de mutualisation immobilière
 
@@ -692,12 +666,10 @@ L’administration précise que « l’objectif est ici d’écarter toutes pris
 [^1]: 1 Réponse de la DSAF au questionnaire budgétaire du rapporteur spécial. 2 Pour un coût d’occupation estimé à 1,5 million d’euros par an. 3 Sénat, Avis n° 134 sur le projet de loi de finances pour 2024, Tome IX, par Mme Nathalie Delattre. 4 Inauguré en 2016 pour la partie Fontenoy et en 2017 pour la partie Ségur. 5 Cour des comptes, Analyse de l’exécution budgétaire 2022, Mission « Direction de l’action du Gouvernement », avril 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Aussi, le rapporteur spécial sera attentif à l’évolution des dépenses immobilières des AAI du programme 308.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 # DEUXIÈME PARTIE LE BUDGET ANNEXE « PUBLICATIONS OFFICIELLES
 
@@ -734,7 +706,6 @@ A. DES PRÉVISIONS DE RECETTES EN CROISSANCE
 La prévision des recettes du budget annexe afficherait un pic ponctuel en 2025, à 181 millions d’euros, avant de se maintenir à 176,2 millions d’euros les années suivantes, contre 167,3 millions d’euros en LFI 2024 (+ 8,19 %).
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 En effet, l’année 2025 précédant les élections municipales de 2026, une hausse des investissements des communes est attendue, conformément au cycle d’investissement classique de ces collectivités En conséquence, cette hausse des investissements devrait entraîner un rebond des recettes issues des annonces publiées au bulletin officiel des annonces des marchés publics (BOAMP), estimé à + 7,24 % par rapport à la LFI 2024, pour atteindre 71,1 millions d’euros.
 
@@ -765,7 +736,6 @@ De même, le dynamisme des recettes du budget annexe bénéficie d’une révisi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 B. UNE DIMINUTION DES DÉPENSES QUI PERMETTRAIT DE DÉGAGER
 
@@ -808,7 +778,6 @@ Ainsi, compte tenu de l’augmentation prévisionnelle de ses recettes et de la 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 ## II. LES PRINCIPALES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -844,7 +813,6 @@ Le plafond d’emplois a diminué de 277 ETPT par rapport à celui de 2017, soit
 [^1]: 1 Conseil d’État, 4ème - 1ère chambres réunies, 6 février 2024, n° 464184.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 B. LE DÉPLOIEMENT DES ACTIONS DE MODERNISATION NUMÉRIQUE
 
@@ -868,7 +836,6 @@ Quant au site « entreprendre.service-public.fr », référence pour les entrepr
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 La relation aux usagers de la DILA
 
@@ -879,7 +846,6 @@ Dans le cadre de la relation aux usagers, les services de la DILA répondent aux
 Source : commission des finances, d’après la documentation budgétaire
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 # EXAMEN PAR L’ASSEMBLÉE NATIONALE
 
@@ -888,7 +854,6 @@ En première lecture, l’Assemblée nationale n’ayant pas adopté la premièr
 En conséquence, sont considérés comme rejetés les crédits de la mission « Direction de l’action du Gouvernement » et du budget annexe « Publications officielles et information administrative ».
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -909,7 +874,6 @@ Il convient de noter que cette évolution était soutenue de longue date par les
 Comme me l’ont confirmé en audition les représentants de la direction des services administratifs et financiers (DSAF) du Premier ministre, cette baisse de 3,1 % en euros constants, autrement dit en volume, s’inscrit dans l’effort de redressement des finances publiques mis en avant par le Gouvernement dans le cadre du projet de loi de finances (PLF) pour 2025.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Pour autant, cette diminution des crédits pour 2025 connaît une répartition inégale entre les deux programmes de la mission « Direction de l’action du Gouvernement ».
 
@@ -926,7 +890,6 @@ Au total, le schéma d’emplois de la mission sera légèrement négatif en 202
 Après cette présentation générale des crédits et des emplois, j’en viens à mes principales observations concernant les évolutions prévues pour les administrations rattachées à la mission en 2025.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 En premier lieu, dans la continuité des enseignements de mon récent rapport de contrôle sur le Haut-commissariat au Plan (HCP), je tiens à souligner les effets très incertains de la réorganisation des instances de conseil et d’évaluation, qui devrait intervenir dans les prochains mois. En effet, dans sa déclaration de politique générale, le Premier ministre a annoncé, comme exemple de rationalisation, la prochaine fusion du HCP et de France Stratégie.
 
@@ -943,7 +906,6 @@ Par ailleurs, s’agissant du Secrétariat général à la planification écolog
 En second lieu, j’observe que les autorités administratives indépendantes du programme 308 « Protection des droits et libertés » continuent de bénéficier de moyens budgétaires élevés, qui reflètent en partie des missions croissantes, mais également une gestion qui pourrait être rationalisée.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Certes, la mise en œuvre du règlement européen sur les services numériques (RSN) implique de nouvelles missions pour l’ARCOM comme pour la CNIL, qui ont été consacrées par la loi du 21 mai 2024 visant à sécuriser et réguler l’espace numérique.
 
@@ -962,7 +924,6 @@ Avant de conclure, je dirai quelques mots sur le budget annexe « Publications o
 Cette évolution s’explique, d’une part, par l’effet du cycle des investissements des communes l’année précédant les élections municipales, qui devrait se traduire par un rebond des recettes issues des annonces de marchés publics, pour un montant de 71,1 millions d’euros, et, d’autre part, par la révision à la hausse de la trajectoire concernant les recettes d’annonces publiées au Bulletin officiel des annonces civiles et commerciales (BODACC), pour un montant de 100 millions d’euros, compte tenu de l’exécution plus élevée constatée chaque année.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Ainsi, alors que les dépenses du budget annexe devraient s’élever à 150,6 millions d’euros en CP, en légère baisse par rapport à 2024, celui-ci devrait dégager en 2025 un excédent important, à hauteur de 30,4 millions d’euros, soit le double du niveau de 2024.
 
@@ -979,7 +940,6 @@ Je retiens en second lieu la clarification à l’endroit du secrétariat géné
 M. Grégory Blanc. – Dans cet océan de baisses se trouve une augmentation de 1,5 % pour l’ordre de la Légion d’honneur, dont le budget global s’élèverait à 31,5 millions d’euros. Quelle est la justification d’une telle hausse ? Au regard du budget de cette action, supérieur à celui de l’action 11 « Stratégie et prospective » du programme 129 « Coordination du travail gouvernemental », je ne me retrouve pas dans l’amendement qui est proposé, lequel vise une baisse supplémentaire de la protection des droits et des libertés.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Mme Isabelle Briquet. –Les crédits de la mission apparaissent en hausse du simple fait du rattachement du programme « Innovation et transformation numériques », sans quoi ils seraient en baisse de 10 millions d’euros environ. Cette diminution concerne pour l’essentiel les crédits alloués à l’action 01 « Coordination du travail gouvernemental » et à l’action 02 « Coordination de la sécurité et de la défense » du programme 129. Il existe donc des répercussions sur les moyens accordés à l’Agence nationale de la sécurité des systèmes d’information (ANSSI), ce qui pose question dans un contexte d’accroissement de la menace cyber. Des précisions ont-elles été apportées dans le cadre des auditions sur les missions de cette agence et sur les moyens qui lui sont affectés ?
 
@@ -998,7 +958,6 @@ Concernant le budget annexe de la DILA, pourquoi les recettes se portent-elles a
 Mme Nathalie Goulet. – Un peu comme dans une publicité pour les frites – c’est ceux qui en parlent plus qui en mangent moins –, plus il y a de coordination, plus il y a de cafouillages, et réciproquement ! Je m’inquiète toutefois de la diminution des moyens accordés à l’action « Coordination de la politique numérique » étant donné les enjeux de cybercriminalité, d’autant que, dans le même temps, la direction interministérielle du numérique perd un ETP. Pouvons-nous essayer de coordonner nos remarques sur le dysfonctionnement de l’administration numérique, exprimées au sujet de la mission « Immigration, asile et intégration » et de la présente mission, pour obtenir des réponses à nos questions avant la discussion budgétaire en séance ?
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Même si beaucoup d’entre eux relèvent du domaine réglementaire, est-il possible de faire le ménage dans les comités Théodule autour du Premier ministre, qui passent de 313 à 316, quelques-uns n’ayant pas connu la moindre réunion ? Rentrent-ils dans le cadre de cette mission ? On finit par évaluer l’évaluation des politiques d’évaluation…
 
@@ -1015,7 +974,6 @@ M. Grégory Blanc. – Pourquoi donc ne pas le faire pour la Légion d’honneur
 M. Christopher Szczurek, rapporteur spécial. – Les volumes ne sont pas les mêmes. Le gel de la hausse des moyens alloués aux autorités du programme 308 concerne des montants sans commune mesure avec l’augmentation des crédits de la Légion d’honneur : 14,28 millions d’euros en AE et 6,06 millions d’euros en CP pour les premières, contre 460 000 euros pour la seconde. À cet égard, la hausse des crédits de la Légion d’honneur doit être replacée dans l’évolution générale des crédits du programme 129, qui sont en baisse à périmètre constant.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Le schéma d’emplois de la mission comprend une baisse de vingt ETP sur le programme 129 et une hausse de dix-huit sur le programme 308. La diminution des moyens accordés à l’action 02 « Coordination de la sécurité et de la défense » du programme 129, qui comprend notamment l’ANSSI, le Groupement interministériel de contrôle (GIC) et l’Opérateur des systèmes d’information interministériels classifiés (OSIIC), sous la supervision du Secrétariat général de la défense et de la sécurité nationale (SGDSN), est justifiée par leur forte croissance durant les années précédentes. En audition, la direction des services administratifs et financiers du Premier ministre nous a indiqué considérer les moyens comme suffisants en l’état. En particulier, aucune suppression de poste prévue pour 2025 au titre du programme 129 ne porte sur l’ANSSI, le GIC ou l’OSIIC.
 
@@ -1036,7 +994,6 @@ La commission a décidé de proposer au Sénat d’adopter les crédits de la mi
 La commission a décidé de proposer au Sénat d’adopter, sans modification, les crédits du budget annexe « Publications officielles et information administrative ».
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 ## *
 
@@ -1057,7 +1014,6 @@ L’amendement II-34 (FINC.2) est adopté.
 La commission a décidé de proposer au Sénat d’adopter les crédits de la mission « Direction de l’action du Gouvernement » tels que modifiés par ses amendements. Elle confirme sa décision de proposer au Sénat d’adopter, sans modification, les crédits du budget annexe.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1070,7 +1026,6 @@ La commission a décidé de proposer au Sénat d’adopter les crédits de la mi
 - Mme Nora MANSOUR, cheffe du bureau du budget.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 # LA LOI EN CONSTRUCTION
 

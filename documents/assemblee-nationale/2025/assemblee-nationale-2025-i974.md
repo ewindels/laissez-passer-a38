@@ -60,7 +60,6 @@ ____
 La mission d’information visant à évaluer l'efficacité de la politique de lutte contre les trafics de stupéfiants est composée de MM. Antoine Léaument et Ludovic Mendes, rapporteurs.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
   - SOMMAIRE ___ PAGES INTRODUCTION ........................................................................................................... — p. 9
@@ -85,7 +84,6 @@ La mission d’information visant à évaluer l'efficacité de la politique de l
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
 - II. LE CONTRÔLE DE L’IMPORTATION : ADOPTER UNE STRATÉGIE GLOBALE POUR MIEUX LIMITER LES FLUX — p. 50
@@ -115,7 +113,6 @@ La mission d’information visant à évaluer l'efficacité de la politique de l
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
         - b. Une diversification inquiétante de la consommation de l’ensemble des autres drogues — p. 134
@@ -144,7 +141,6 @@ La mission d’information visant à évaluer l'efficacité de la politique de l
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 <!-- sommaire -->
       - b. La présomption de blanchiment, un outil efficace — p. 205
@@ -176,7 +172,6 @@ La mission d’information visant à évaluer l'efficacité de la politique de l
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 <!-- sommaire -->
     - a. La révolution de moins en moins « silencieuse » des politiques de libéralisation de l’usage des stupéfiants — p. 258
@@ -206,7 +201,6 @@ La mission d’information visant à évaluer l'efficacité de la politique de l
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 <!-- sommaire -->
     - g. Une vente au détail, monopolisée ou ouverte à des commerçants autorisés, respectant de nombreuses restrictions — p. 293
@@ -219,7 +213,6 @@ La mission d’information visant à évaluer l'efficacité de la politique de l
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 MESDAMES, MESSIEURS,
 
@@ -238,7 +231,6 @@ Par ailleurs, l’infiltration de ces groupements au cœur même de l’administ
 Devant ce déséquilibre manifeste entre les moyens des grandes organisations criminelles et ceux mis en œuvre à l’échelle étatique pour lutter contre leur expansion, la tentation est celle de mettre en œuvre des méthodes exceptionnelles adaptées à la « guerre » menée contre le narcotrafic.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Pour traiter le développement du trafic de stupéfiants, c’est bien souvent cette logique combative qui l’emporte, ouvrant la voie à toutes les hostilités juridiques : la « guerre » contre le trafic, la « menace » que ce phénomène criminel caractérise, pousse à « armer le pays » en le dotant d’un « arsenal » juridique démultiplié, à la hauteur de cet affrontement.
 
@@ -257,7 +249,6 @@ Vos Rapporteurs ont également tenu à réserver une place particulière aux enj
 Le présent rapport présente l’ensemble de ces constats qui reposent sur 19 auditions conduites par vos Rapporteurs, deux déplacements et l’éclairage de 43 contributions écrites.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Il clôture les travaux d’une mission d’information conduits sur plus de dix-sept mois et deux législatures.
 
@@ -282,7 +273,6 @@ Ils souhaitent que ces travaux puissent utilement éclairer le débat qui s’an
 Les 63 recommandations que vos Rapporteurs formulent à l’issue de cet important travail doivent permettre d’aiguiller les initiatives publiques pour lutter efficacement contre le trafic de stupéfiants en dessinant les contours d’une approche globale qu’ils appellent de leurs vœux pour appréhender chaque aspect de cette lutte.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # PREMIÈRE PARTIE – DE LA PRODUCTION À LA REVENTE :
 
@@ -313,7 +303,6 @@ Les évolutions en matière de trafic et de consommation de stupéfiants sont su
 - à l’échelle nationale, c’est l’Observatoire français des drogues et des tendances addictives (OFDT), chargé d’éclairer les pouvoirs publics sur le phénomène des drogues licites et illicites, et des tendances addictives.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Les saisies réalisées par les forces de sûreté (à l’échelle nationale, la police nationale, la gendarmerie nationale, les douanes et la Marine nationale), que ce soit par leur volume ou leur répartition géographique, constituent des indices utilisés par ces organismes pour déterminer l’évolution des routes du trafic et du marché des stupéfiants. Un total élevé de saisies, s’il peut refléter l’accent mis par les forces de sûreté sur une zone, est surtout un indice quant à la disponibilité du produit.
 
@@ -344,7 +333,6 @@ La cocaïne est un alcaloïde extrait de la feuille de coca et transformé en po
 À l’échelle mondiale, les saisies de cocaïne (dont le degré de pureté varie) représentaient 2 026 tonnes en 2022, soit un niveau stable par rapport à 2021. Cela
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 # représente néanmoins une augmentation de 220 % du volume de cocaïne saisi par rapport à 2010.
 
@@ -363,7 +351,6 @@ L’analyse de la répartition des saisies au niveau mondial permet d’établir
 Bruno Retailleau » - article Franceinfo et AFP daté du 13 janvier 2025. (3)  « Rapport mondial sur les drogues 2024 », publié par l’Office des Nations unies contre la drogue et le crime. (4)  Ibid.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 CARTE DES PRINCIPALES ROUTES DE CIRCULATION DE COCAÏNE ÉTABLIE GRÂCE AUX
 
@@ -386,7 +373,6 @@ En Europe, la répartition géographique des saisies tend à désigner le port d
 (1)  Contribution du secrétariat général de la mer aux travaux des rapporteurs. (2) Contribution de l’OFDT aux travaux des rapporteurs.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 10,6 tonnes de cocaïne saisies au 30 septembre 2024 (1). Les territoires ultramarins, notamment les ports guyanais et antillais, constituent également des zones de rebond pour les trafiquants.
 
@@ -407,7 +393,6 @@ La majorité des personnes entendues par la mission d’information a insisté s
 (1) Contribution de l’OFAST aux travaux des rapporteurs. (2)  Contribution de la direction générale de la gendarmerie nationale aux travaux des rapporteurs. (3) Contribution de l’OFDT aux travaux des rapporteurs. (4) Ibid.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 # b. Le cannabis reste la substance principale produite et consommée
 
@@ -434,7 +419,6 @@ Les chiffres au niveau européen illustrent cette prévalence forte du cannabis.
 (1) Site de l’Observatoire français des drogues et des tendances addictives – Synthèse des connaissances sur le cannabis (résine, herbe, huile, CBD). (2) Rapport mondial sur les drogues 2024 publié par l’ONUDC, précité. (3) « European Drug Report 2024 – Cannabis, the current situation in Europe », publié en juin 2024 par l’EUDA.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Enfin, au niveau français, les saisies ont été multipliées par deux en dix ans et s’établissaient en 2023 à 124,7 tonnes de cannabis – dont 37,7 tonnes d’herbe et 87 tonnes de résine (1). La part de l’herbe dans les saisies a sensiblement augmenté depuis dix ans : elle représentait seulement 6 % des saisies en 2012, contre 30 % en 2023. Cette hausse s’expliquerait par une préférence de plus en plus marquée des consommateurs pour l’herbe, au détriment de la résine : selon la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA), entre deux tiers et trois quarts du marché français seraient occupés par l’herbe.
 
@@ -457,7 +441,6 @@ Comme pour la cocaïne, le cannabis qui circule présente un taux de principe ac
 (1) Contribution de l’OFDT aux travaux des rapporteurs. (2) Le delta-9-tetrahydricannabunil, principe actif du cannabis.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 en 2000 à 14 % en 2022 (1), une tendance similaire à celle observée à l’échelle européenne.
 
@@ -488,7 +471,6 @@ Au niveau mondial, 76 tonnes d’héroïne avaient été saisies en 2022, soit u
 (1)  Contribution de la MILDECA aux travaux des rapporteurs. (2)  « EU Drug Markets Analysis 2024 – Key insights for policy and practice » - publié par l’EUDA et Europol en 2024. (3)  Rapport mondial sur les drogues 2023, ONUDC, Principaux points d’intérêt.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 36 % par rapport à 2021 (572 tonnes). Si ces diminutions importantes en 2022 doivent être mises en perspective avec la situation en Afghanistan abordée infra, la tendance était déjà à la baisse depuis plusieurs années (1).
 
@@ -509,7 +491,6 @@ Elle peut également emprunter le vecteur maritime : l’héroïne pénètre alo
 (1) Rapport mondial sur les drogues 2024, ONUDC, précité. (2)  Contribution de l’OFAST aux travaux des rapporteurs. (3)  « Tendances – Substances psychoactives, usagers et marchés : tendances en 2023 » - publication de l’OFDT datée de décembre 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 africains (notamment Nigeria, Afrique du Sud, Sénégal, Cameroun) utilisés comme zone de rebond pour les pays producteurs (1).
 
@@ -546,7 +527,6 @@ L’amphétamine, la méthamphétamine et la MDMA (dérivé amphétaminique) son
 (1)  Contribution de Monsieur Yves Le Clair, magistrat de liaison en Italie, aux travaux des rapporteurs.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 - 46 tonnes d’autres stimulants de type amphétaminique.
 
@@ -575,7 +555,6 @@ En Europe, 108 laboratoires de production d’amphétamine ont été démantelé
 (1) Rapport mondial sur les drogues 2024, ONUDC, précité. (2)  Ibid. (3)  Compte rendu de la commission des lois du Sénat de l’audition de M. Louis Laugier, directeur général de la police nationale, le mercredi 20 novembre 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Le trafic de méthamphétamine est majoritairement intrarégional plutôt qu’interrégional : sur la période 2018-2022, selon l’ONUDC, « au moins 80 % des pays d’origine ou de départ connus se trouvaient dans la même région que le pays dans lequel la méthamphétamine a été saisie », même si des flux de trafics interrégionaux auraient été récemment détectés (1) .
 
@@ -596,7 +575,6 @@ Les Pays-Bas sont également un fournisseur important de MDMA. À l’échelle e
 (1) Rapport de l’ONUDC 2024 sur les drogues – Principales constatations et conclusions. (2)  Rapport conjoint de l’EUDA et d’Europol précité.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 de la production européenne (1). Le trafic d’ecstasy reste concentré en Europe et dans les pays d’Amérique du Nord, qui représentent respectivement 43 % et 30 % des quantités d’ecstasy saisies (2).
 
@@ -617,7 +595,6 @@ Le rapport d’Europol et de l’EUDA constate que l’amphétamine est généra
 (1)  Rapport annuel de l’EUDA sur les drogues, précité. (2) Rapport mondial sur les drogues 2024, ONUDC, précité. (3) Rapport conjoint de l’EUDA et d’Europol précité. (4) SIMON Alice, VALIERGUE Alice, 2021, « L’ice (méthamphétamine) en Polynésie française : une enquête de terrain sur le trafic, la consommation et les politiques publiques », Maison des Sciences de l'Homme du Pacifique (Université de la Polynésie française), rapport remis au Ministère de la Santé en charge de la prévention de la Polynésie française. (5) Publication de l’OFDT – « La méthamphétamine en Polynésie française, du problème social au problème public », publié en juin 2022 par Alice Simon et Alice Valiergue.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 - Nouveaux produits de synthèse ou New Psychoactive Substances (NPS)
 
@@ -630,7 +607,6 @@ Le terme NPS recouvre une douzaine de familles chimiques : au-delà des cannabin
 Ces nouveaux produits présentent souvent une teneur en principe plus élevée que les drogues dont ils imitent les effets, et présentent donc plus de risques pour les consommateurs. L’OFDT indique qu’en ce sens, ils répondent aux attentes de certains consommateurs qui sont à la recherche d’effets toujours plus forts.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 La crise des opioïdes aux États-Unis
 
@@ -657,7 +633,6 @@ L’OFDT rappelle, elle, que « depuis le début des années 2000, plus de 950 N
 \2022. (3)  Site du gouvernement américain Get smart about drugs. (4)  Contribution de l’OFDT aux travaux des rapporteurs. (5) Contribution aux travaux des rapporteurs.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 produits de type phencyclidine (PCP) et 14 % des cathinones de synthèse et des cannabinoïdes synthétiques.
 
@@ -678,7 +653,6 @@ Enfin, l’ONUDC alerte, dans son rapport de 2024, sur cette catégorie d’opio
 (1) Rapport conjoint de l’EUDA et d’Europol, précité. (2)  « Tendances – Substances psychoactives, usagers et marchés : tendances en 2023 » - publication de l’OFDT datée de décembre 2024, précité.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Les NPS posent de réels risques sanitaires. Il est complexe d’établir un traitement de substitution car leur composition ne cesse d’évoluer. De plus, les consommateurs n’ont pas forcément conscience des produits utilisés pour couper les NPS qu’ils consomment, ou peuvent même être trompés sur la composition des substances qu’ils achètent. Enfin, la grande variabilité des dosages entre les différents NPS signifie que les effets varient d’un produit à l’autre, favorisant les effets indésirables.
 
@@ -705,7 +679,6 @@ Publié en 2024, le rapport conjoint d’Europol et de l’EUDA estime qu’en 2
 (1) Contribution de l’OFDT aux travaux des rapporteurs.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 LE MARCHÉ DES PRODUITS STUPÉFIANTS EN EUROPE
 
@@ -724,7 +697,6 @@ Comme l’a indiqué la direction des affaires criminelles et des grâces (DACG)
 \2018. (2) Tome II du rapport « Un nécessaire sursaut : sortir du piège du narcotrafic » - Comptes rendus de la commission d’enquête du Sénat sur l’impact du narcotrafic en France et les mesures à prendre pour y remédier. (3)  Contribution écrite de l’OFAST à la suite de son audition du 4 décembre 2024.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 facilitent les capacités de dissimulation et d’adaptation » et « permettent l’extension à tous les territoires de leurs ramifications »  (1).
 
@@ -747,7 +719,6 @@ La crise ukrainienne, qui a débuté en février 2022 suite à l’agression mil
 (1)  Contribution de la DACG aux travaux des rapporteurs. (2)  Contribution du groupe Pompidou aux travaux des rapporteurs. (3) Le groupe Pompidou (Groupe de coopération internationale du Conseil de l’Europe sur les drogues et les addictions) est la plateforme de coopération sur les politiques en matière de drogues du Conseil de l’Europe.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 constate que le conflit ukrainien – ainsi que la situation au Moyen-Orient (1) – entraîne des perturbations sur les routes traditionnellement utilisées par les trafiquants pour approvisionner l’Europe et un report vers d’autres routes (2) .
 
@@ -772,7 +743,6 @@ L’ONUDC constate enfin une hausse de la production de méthamphétamine en Afg
 (1)  Notamment, les conflits en Syrie, au Liban et à Gaza. (2) « European Drug Report 2023 : Trends and Developments », rapport de l’EUDA publié en juin 2023. (3)  « Afghanistan : la culture de l’opium en chute libre après son interdiction (ONUDC) » - communiqué de l’Organisation des Nations Unies en ligne daté du 6 novembre 2023.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 partie être expliqué, selon l’EUDA, par une hausse du trafic de méthamphétamine en provenance d’Afghanistan et circulant sur les routes habituellement utilisées pour le trafic d’héroïne. Cette réutilisation des routes de l’héroïne est l’une des menaces identifiées par Europol et l’EUDA dans leur rapport conjoint de 2024.
 
@@ -791,7 +761,6 @@ Aussi, si vos Rapporteurs déplorent le détournement d’une production légale
 Clément Gérome.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 # b. Et face aux stratégies des forces de sûreté pour entraver leur trafic
 
@@ -814,7 +783,6 @@ Les trafiquants modifient également l’aspect des produits pour mieux les diss
 (1)  Rapport de l’OFAST « État de la menace 2023 » précité. (2)  « European Drug Report 2024 - Synthetic stimulants, the current situation in Europe », publication de l’EUDA. (3)  Rapport conjoint de l’EUDA et d’Europol, précité.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 transformée, est aujourd’hui transportée sous une forme intermédiaire (pâte de coca, cocaine base) voire même chimiquement camouflée, c’est-à-dire incorporée à d’autres matières (par exemple, le sucre, le café, le charbon…). Les dernières étapes de fabrication (purification, cristallisation) ou l’extraction secondaire en cas de camouflage chimique sont réalisées en Europe, au plus proche du marché de consommateurs, pour réduire les risques d’interception. Cette nouvelle pratique se traduit par une collaboration plus étroite entre les réseaux criminels d’Amérique Latine et d’Europe.
 
@@ -833,7 +801,6 @@ Ainsi, l’EUDA, dans son rapport annuel 2024, fait l’hypothèse que la diminu
 (1)  « Arnaques, covid et cocaïne – La chute du cartel du sucre » - Article paru dans Le Monde le 30 avril 2024, par Liselotte Mas, Simon Piel et Thomas Saintourens. (2)  Contribution de la direction générale de la gendarmerie nationale aux travaux des rapporteurs. (3) « Eu Drug Markets report », précité.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 L’OFDT note, elle, une restructuration du trafic de cocaïne depuis 2010, avec trois phénomènes distincts.
 
@@ -852,7 +819,6 @@ Selon un rapport d’Europol, la moitié des réseaux criminels les plus menaça
 (1) « La cocaïne : un marché en essor – évolutions et tendances en France (2000-2022) » - publication de l’OFDT datée de mars 2023. (2) « Decoding the EU’s most threatening criminal networks » - rapport d’Europol publié en avril 2024.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 identifiés comme les plus menaçants, 68 % utilisent la violence et l’intimidation comme modalités de gestion de leurs trafics.
 
@@ -877,7 +843,6 @@ De plus, si le nombre d’homicides diminue, plusieurs fusillades ont particuli�
 (1)  Contribution d’Europol aux travaux des rapporteurs. (2)  Comme la DACG l’a rappelé dans sa contribution écrite, les assassinats entre délinquants et leurs tentatives sont recensés à partir des critères cumulatifs suivants : la victime ou l’auteur ou le commanditaire est connu au traitement des antécédents judiciaires ou connu localement pour leur implication dans une activité criminelle organisée ; les faits doivent caractériser une intention de donner la mort à la victime ; la préméditation des faits peut être présumée ; les faits sont commis avec l’usage d’une arme à feu ou d’explosifs ; le mobile des faits n’est pas lié à un motif d’ordre privé.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 victimes collatérales comme un chauffeur de VTC à Marseille (1) ou un enfant de cinq ans près de Rennes en octobre dernier (2).
 
@@ -898,7 +863,6 @@ La violence est également utilisée comme méthode de représailles entre rivau
 (1)  Franceinfo avec AFP – « Un ado « brûlé vif », un chauffeur VTC abattu et un suspect de 14 ans : à Marseille, deux nouveaux morts sur fond de narcotrafic », publié le 6 octobre 2024. (2)  Francebleu – « Ille-et-Vilaine : un enfant de 5 ans blessé par balle à la tête dans une course-poursuite, son pronostic vital engagé », article publié le 27 octobre 2024 par Denis Souilla et Martin Duffaut. (3)  Franceinfo avec AFP – « Les homicides volontaires liés au trafic de drogue ont presque quadruplé en 2024 en Seine-Saint-Denis, selon le parquet de Bobigny », publié le 24 janvier 2025. (4)  Contribution écrite de l’OFAST aux travaux des rapporteurs. (5)  Contribution écrite de la DACG aux travaux des rapporteurs.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Une guerre de clans sanglante à Marseille
 
@@ -921,7 +885,6 @@ Une autre source d’inquiétude réside dans l’extension du phénomène à de
 (1)  Contribution écrite de la JIRS de Marseille aux travaux des rapporteurs. (2)  Contribution écrite de la MILDECA aux travaux des rapporteurs. (3)  Article Le Monde et AFP – « Narcotrafic : le présumé chef du clan Yoda, Félix Bingui, a été mis en examen », publié le 25 janvier 2025. (4)  Article Le Monde – « Derrière l’affaire SCH, l’ombre de la DZ Mafia : « Une ou plusieurs personnes m’en veulent en ce moment car je ne veux pas payer », publié le 25 janvier 2025 par Luc Leroux. (5)  Contribution écrite de la DGPN aux travaux des rapporteurs.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 ii.  L’implication des mineurs dans le trafic de stupéfiants, un phénomène inquiétant
 
@@ -940,7 +903,6 @@ En miroir, le procureur de Marseille évoquait en octobre « un ultra rajeunisse
 (1) Contribution écrite de la MILDECA aux travaux des rapporteurs. (2)  Contribution écrite de la DGPN aux travaux des rapporteurs. (3)  Franceinfo avec Radio France – « Narchomicides : « 42 victimes sont mortes » sur les six premiers mois de l’année 2024, annonce l’Office central de lutte contre le crime organisé », publié le 7 octobre 2024. (4)  Franceinfo avec AFP – « Un ado « brûlé vif », un chauffeur VTC abattu et un suspect de 4 ans : à Marseille, deux nouveaux morts sur fond de narcotrafic », publié le 6 octobre 2024.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 jeunes tueurs à gages à Valence et à Grenoble en 2024 (1). Ils présentent l’avantage pour les commanditaires d’êtres malléables, moins chers et surtout de risquer des sanctions pénales moindres en raison de leur âge et de l’absence d’antécédents judiciaires.
 
@@ -965,7 +927,6 @@ Si cette coopération peut prendre la forme de dispositifs spécifiques, tels qu
 (1) Table ronde des représentants des JIRS de Lille, Lyon et Marseille. (2)  Estimation donnée par M. Yann Sourisseau, chef de l’OCLCO, lors de son audition par vos rapporteurs.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 # a. Une coopération qui repose sur l’ONUDC au niveau international
 
@@ -986,7 +947,6 @@ Convention de 1971 sur les substances psychotropes comprennent des dispositions 
 pour prévenir les surdoses de drogue et y répondre par des mesures de prévention, de traitement, de soins et de guérison, ainsi que par d’autres interventions de santé publique, visant à faire face aux effets néfastes de l’usage de drogues illicites, dans le cadre d’une approche équilibrée, globale et fondée sur des preuves scientifiques.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Un exemple de coopération internationale : la coalition mondiale contre les
 
@@ -1017,7 +977,6 @@ La France portera également, dans le cadre de la prochaine commission des stup�
 (1)  Contribution du MEAE aux travaux des rapporteurs.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 dans la continuité du soutien financier apporté par la MILDECA aux recherches thématiques sur ce sujet dans le cadre des rapports mondiaux de l’ONUDC.
 
@@ -1042,7 +1001,6 @@ Mme Floriana Sipala, directrice pour la sécurité intérieure de l’Union (l�
 (1) Proposition de décision du Conseil relative à la signature, au nom de l’Union européenne, de l’accord entre l’Union européenne et la République fédérative du Brésil sur la coopération avec l’Agence de l’Union européenne pour la coopération des services répressifs (Europol) et la police fédérale brésilienne et par l’intermédiaire de celles-ci, datée du 18 décembre 2024, 2024/0320.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 [DG Home]), a indiqué à vos rapporteurs lors de son audition qu’un dialogue était engagé avec la Chine sur la question de la production des précurseurs des drogues.
 
@@ -1061,7 +1019,6 @@ Eurojust met en place les équipes communes d’enquête (ECE), un outil de coop
 (1) Rapport annuel 2023 d’Eurojust, publié le 26 septembre 2024.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 L’Agence de l’Union européenne pour les drogues (EUDA) appuie les institutions européennes grâce au travail de recherche scientifique sur les drogues et les toxicomanies. Elle est également chargée de surveiller les menaces émergentes, notamment grâce au système d’alerte précoce sur les NPS, qui vise à identifier rapidement les nouvelles substances psychoactives et les risques qu’elles posent, afin d’y apporter une réponse adéquate. Ses capacités en matière de coopération internationale ont également été récemment renforcées.
 
@@ -1080,7 +1037,6 @@ La MILDECA joue un rôle central dans le dispositif diplomatique français de lu
 (1)  Contribution de la MILDECA aux travaux des rapporteurs.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 La France travaille, par ailleurs, à améliorer la coopération judiciaire avec les pays identifiés comme stratégiques. Les différences de législation et d’approche peuvent parfois contrarier la coopération entre les pays.
 
@@ -1099,7 +1055,6 @@ Vos rapporteurs déplorent que la position de la France dans les instances inter
 (1)  Article dans Le Monde – « Dubaï, la prison dorée des « narcos » », publié le 7 mai 2024 par Luc Leroux. (2)  Contribution du membre national pour la France à Eurojust, Baudoin Thouvenot, inspecteur général des services judiciaires, aux travaux des rapporteurs. (3) Article de Franceinfo – « Narcotrafic : Gérald Darmanin s’est déplacé à Dubaï en début de semaine, avec une liste de 27 suspects à extrader vers la France », publié le 22 janvier 2025.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 prévention de la consommation et les facteurs d’entrée dans les trafics devraient être des points centraux de notre position internationale. Des méthodes alternatives à la seule répression existent et font leurs preuves, notamment au sujet de la production (voir infra).
 
@@ -1120,7 +1075,6 @@ Ces actions de développement alternatif et durable visent à garantir aux commu
 L’ONUDC relève que désormais les projets ne se limitent plus au simple remplacement des cultures et des revenus, mais qu’ils envisagent aussi d’autres types de moyens de subsistance tels que l’artisanat, l’écotourisme, ou encore le textile. Les projets cherchent en outre à travailler sur les causes profondes de la dépendance des communautés locales à l’égard de l’économie illicite (pauvreté, existence de conflits, etc.).
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Les projets ont principalement été menés en Afghanistan, en Birmanie, en Bolivie, en Colombie, au Laos, au Pérou et en Thaïlande. Si la Colombie est le pays qui a mené le plus de projets en ce sens, l’ONUDC souligne que l’Afghanistan est devenu une préoccupation majeure dans la mesure où les communautés agricoles sont confrontées aux conséquences de l’interdiction de la culture et du commerce des drogues, énoncée par le régime taliban en avril 2022.
 
@@ -1143,7 +1097,6 @@ La France, par l’intermédiaire de la MILDECA et du Ministère de l’Europe e
 Source : Contributions écrites de l’ONUDC et du MEAE.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 L’ONUDC souligne l’intérêt de cette approche, qui a prouvé son efficacité en Colombie, où le taux de replantage des cultures illicites est inférieur à moins de 5 % dans les zones bénéficiant des programmes de développement alternatif.
 
@@ -1168,7 +1121,6 @@ L’identification et la présentation des principaux pays producteurs de produi
 De ce point de vue, la mondialisation des échanges commerciaux a facilité les stratégies d’importation criminelles des produits stupéfiants qui reposent sur l’utilisation des routes commerciales internationales et utilisent les mêmes vecteurs d’acheminement. La dissimulation des produits stupéfiants parmi les flux de marchandises licites limite en effet le risque de détection et de saisie.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Face à l’expansion du marché des produits stupéfiants et à l’augmentation des flux de stupéfiants, le renforcement des stratégies déployées par les forces de sécurité intérieure est nécessaire pour contrôler l’entrée et la circulation sur le territoire de ces produits illicites.
 
@@ -1193,7 +1145,6 @@ L’adaptation des routes d’importation des produits stupéfiants, par le dév
 (1) Selon les informations communiquées par l’OFDT dans sa contribution écrite.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Dans ce contexte, les possibilités d’action et d’expansion du marché offertes à la criminalité organisée sont démultipliées, les grands groupes criminels n’hésitant pas à développer de nouvelles techniques et à perfectionner leur stratégie d’importation, en usant notamment de leur puissance d’influence financière pour contourner le filtrage des marchandises.
 
@@ -1216,7 +1167,6 @@ La stratégie de contrôle des flux aux frontières repose sur une coopération 
 L’augmentation du nombre des saisies de produits stupéfiants retracée précédemment (voir infra) est le reflet de l’activité de l’ensemble des services concernés par le contrôle de l’entrée et de la circulation sur le territoire national des produits stupéfiants. Ces services sont notamment ceux des forces de sécurité intérieure et de contrôle que sont la Direction générale de la police nationale (DGPN), la Direction générale de la gendarmerie nationale (DGGN), la Direction générale des douanes et droits indirects (DGDDI), et la marine nationale.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Cette tendance à la hausse traduit l’efficacité de l’ensemble de ces services mais elle trahit également l’évolution du trafic de stupéfiants en France et en Europe et met en évidence l’abondance de l’offre de ces produits illicites. Cet indicateur permet ainsi de démontrer la présence en quantité importante des produits stupéfiants sur le territoire national et le territoire européen.
 
@@ -1235,7 +1185,6 @@ Les modes d’acheminement des produits stupéfiants sur ces vecteurs évoluent 
 Le vecteur routier demeure encore fréquemment utilisé pour introduire du cannabis sur notre territoire. Comme vos Rapporteurs l’ont déjà exposé, l’herbe de cannabis est acheminée depuis l’Espagne, premier producteur de cannabis dans l’Union européenne, tandis que la résine provient principalement du Maroc. Les axes routiers reliant l’Espagne à la France demeurent particulièrement sensibles car ce sont ceux qui sont empruntés par les trafiquants d’herbe espagnole et de résine marocaine pour alimenter le marché français et européen.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Le vecteur routier est aussi employé comme voie d’importation de l’héroïne, notamment par la route des Balkans occidentaux qui constitue la principale route d’acheminement de l’héroïne à partir de l’Afghanistan. Avant d’entrer sur le territoire national, principalement dans les régions Grand-Est et Auvergne-Rhône-Alpes, l’héroïne est souvent stockée en Belgique et aux Pays-Bas.
 
@@ -1256,7 +1205,6 @@ L’envoi postal de produits stupéfiants permet également l’importation de c
 (1) Cette méthode d’acheminement par le vecteur routier consiste pour les trafiquants à rouler à très vive allure pour transporter les produits stupéfiants afin d’éviter les contrôles de forces de sûreté.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 auparavant envoyés massivement dans des conteneurs, sont aujourd’hui souvent envoyés dans des colis postaux, en plus petite quantité (1).
 
@@ -1277,7 +1225,6 @@ Cette tendance est significative pour la cocaïne dont l’accès a été facili
 (1) Comme le relève Denis Huber, secrétaire exécutif du Groupe de coopération internationale du Conseil de l’Europe sur les drogues et les addictions (Groupe Pompidou) lors de son audition du 29 novembre 2024. (2) Il s’agit des points de revente des produits stupéfiants.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Le tableau ci-dessous présente les différents modes d’approvisionnement de la cocaïne pour les consommateurs et permet de mettre en évidence la préférence de ces derniers pour la livraison à domicile.
 
@@ -1294,7 +1241,6 @@ En outre, les trafiquants n’hésitent pas à utiliser les réseaux sociaux pou
 (1) « Ensemble des réseaux (darknets) permettant de partager de manière anonyme des données cryptées inaccessibles aux moteurs de recherche traditionnels », définition du Larousse.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 marché des stupéfiants. Afin de rester compétitifs dans un contexte de concurrence accrue entre réseaux, les trafiquants utilisent des comptes et profils dédiés sur lesquels ils font la publicité de leurs produits. Ils y publient des vidéos et des photos promotionnelles présentant notamment les variétés de cocaïne ou de cannabis proposées à la vente, les prix, les modalités de livraison, et vantant la qualité des produits stupéfiants vendus. Des campagnes publicitaires sont également menées sur les réseaux sociaux pour proposer des promotions pour le « Black Friday », des échantillons gratuits ou des cadeaux pour récompenser la fidélité ou l’achat de quantité supérieure au gramme par exemple, et ainsi faire découvrir aux consommateurs des produits générant une plus forte dépendance leur permettant d’assurer davantage de revenus sur le long terme.
 
@@ -1305,7 +1251,6 @@ Auparavant, le « darknet » était le lieu privilégié de ces transactions de 
 Les nouvelles technologies sont également utilisées par les trafiquants pour mieux dissimuler leurs activités illégales. Les organisations criminelles ont recours à des moyens de communication cryptée pour leurs échanges en se mettant à l’abri de l’intervention des forces de sûreté, comme l’illustrent les affaires emblématiques de décryptages des messages échangés sur les réseaux « Encrochat » et « SkyECC ».
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Les affaires « EncroChat » et « Sky ECC » : des exemples de coopération internationale ayant permis de mettre au jour les nouvelles méthodes des
 
@@ -1334,7 +1279,6 @@ Source : audition de M. Quentin Mugg, officier de liaison à Europol du 21 novem
 La complexification des circuits de vente des produits stupéfiants, le recours accru aux plateformes en ligne, aux réseaux sociaux et aux applications de messagerie chiffrée et le développement de méthodes de dissimulation de plus en plus sophistiquées nécessitent une adaptation des techniques de contrôle notamment pour mieux sécuriser le cyberespace.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Pour tenir compte de ces évolutions, un Commandement du ministère de l’intérieur dans le cyberespace, dénommé le COMCYBER-MI, a été créé en décembre 2023 et regroupe l’ensemble des services du ministère traitant de la lutte contre les cybermenaces. Il est composé de personnels issus de la gendarmerie, de la police nationale, de la Direction générale de la sécurité intérieure, de la préfecture de police de Paris, ainsi que de personnels civils.
 
@@ -1367,7 +1311,6 @@ La zone « Antilles » demeure une zone de trafic majeure pour les flux de coca�
 Source : contribution écrite du secrétariat général de la mer, chiffres issus du « Bilan 2023 – Lutte contre le trafic de stupéfiants en mer – CoFGC ».
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Comme le démontre l’augmentation des quantités saisies, la circulation de la cocaïne en France et en Europe est devenue un sujet d’importance majeur. Les saisies de cocaïne ont ainsi augmenté de 189 % entre janvier et septembre 2024 par rapport à la même période l’an passé.
 
@@ -1384,7 +1327,6 @@ Comme le révèle la carte ci-dessous (2), trois routes sont principalement util
 (1) Contribution écrite de l’OFDT. (2) Communiqué par le secrétariat général de la mer (SG Mer) dans sa contribution écrite.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 PRÉSENTATION DES ROUTES MARITIMES DU TRAFIC DE STUPÉFIANTS DANS LE MONDE
 
@@ -1399,7 +1341,6 @@ Plus généralement, c’est l’Europe dans son ensemble qui doit faire face à
 (1) Contribution écrite du secrétariat général de la mer.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 au port d'Anvers-Bruges, ce qui représente une augmentation de 10 % par rapport à l'année précédente. C’est ainsi que le port d’Anvers est devenu la principale porte d’entrée de la cocaïne en Europe, devant celui de Rotterdam. De manière générale, la grande majorité des drogues illicites qui entrent dans l’Union européenne font l’objet d’un trafic par voie maritime et 70 % des saisies de drogues ont lieu dans les ports de l’Union Européenne (UE) (1).
 
@@ -1418,7 +1359,6 @@ La quantité importante de cocaïne saisie chaque année dans les ports de Belgi
 (1) Selon la Commission européenne dans le cadre de sa communication au Parlement européen sur la feuille de route de l’UE en matière de lutte contre le trafic de drogue et la criminalité organisée du 18 octobre 2023. (2) Ibid. (3) Voir le I de la première partie de ce rapport. (4) Contribution écrite de l’OFAST.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Comme le relève le rapport conjoint élaboré par Europol et le comité de pilotage de la sécurité des ports d’Anvers, de Hambourg/Bremerhaven et de Rotterdam sur les réseaux criminels dans les ports de l’UE (1), les ports sont particulièrement vulnérables à l’infiltration des réseaux criminels en raison de leurs caractéristiques intrinsèques : il s’agit de structures ouvertes, nécessairement accessibles, parfois automatisées, qui traitent de gros volumes d’importation, qui sont connectées à d’autres plateformes de transport et de logistique, et qui comprennent en leur sein un grand nombre d’entreprises et de personnels.
 
@@ -1439,7 +1379,6 @@ Hambourg/Bremerhaven et de Rotterdam sur les réseaux criminels dans les ports d
 10,4 en 2022. À Marseille, 291 kg étaient saisis en 2020, contre 1, 720 tonnes en 2022. À Dunkerque en revanche, si 2, 139 tonnes ont été saisies en 2021, les saisies sont passées à 300 kg en 2022. (3)  « La cocaïne : un marché en essor. Évolutions et tendances en France (2000-2022) », OFDT, mars 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 10,4 tonnes de cocaïne dans le port du Havre. Selon l’OFAST, en 2023, ce sont 5,2 tonnes de cocaïne qui ont été saisies au port du Havre et 10,6 tonnes au total ont déjà été saisies au 30 septembre 2024.
 
@@ -1458,7 +1397,6 @@ Hambourg/Bremerhaven et de Rotterdam sur les réseaux criminels dans les ports d
 transportés jusqu’au port de Brest depuis l’Amérique du Sud (« 350 kg de cocaïne à Guipavas : la piste menait au port de Brest », article paru dans Le Télégramme, le 15 juin 2023).
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 L’acheminement par conteneur : la technique du « rip off » encore largement utilisée par les trafiquants pour importer des stupéfiants sur le vecteur maritime
 
@@ -1483,7 +1421,6 @@ De même, profitant du progrès des moyens technologiques, les trafiquants utili
 (1) Selon le secrétariat général de la mer, les ports particulièrement concernés par le transbordement de la cocaïne avant un acheminement en Europe sont notamment ceux de Mersin (Turquie) et en Afrique, ceux de Tanger Med (Maroc), Lagos (Nigéria), Durban (Afrique du Sud) et Dakar (Sénégal). (2)  Essentiellement le dispositif d’« Air Tag » commercialisé par Apple qui permet de localiser des objets en étant couplé à une application de localisation de l’objet sur une carte depuis un téléphone iPhone.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 géolocalisation des stupéfiants. De tels équipements placés dans des conteneurs facilitent également la détection par les trafiquants de la présence de moyens de communication parasites et de dispositifs de captation aux abords de la cargaison et sont ainsi de nature à déjouer les interventions des forces de l’ordre visant à surveiller la cargaison.
 
@@ -1510,7 +1447,6 @@ Les organisations criminelles impliquées dans le trafic de produits stupéfiant
 Source : contribution écrite du secrétariat général de la mer.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 Face au perfectionnement des méthodes de transport des produits stupéfiants sur le vecteur maritime, la sécurisation des infrastructures portuaires apparaît essentielle.
 
@@ -1533,7 +1469,6 @@ Les différents moyens techniques employés pour assurer le contrôle des marcha
 (1) Selon l’instruction interministérielle n° 230/SGDSN/PSE/PSN/NP du 28 juin 2022 relative à l’organisation et à la coordination de la sûreté maritime et portuaire : « conformément au décret n° 95-1232 du 22 novembre 1995, le comité interministériel de la mer (CIMer) fixe les orientations de l’action gouvernementale dans tous les domaines de l’activité maritime. Il est présidé par le Premier ministre et réunit les ministères concernés qui, à l’issue, mettent en œuvre les actions retenues. […] Pour ce qui relève de la sûreté maritime et portuaire, ces actions font plus particulièrement l’objet d’un suivi et d’une coordination par la commission interministérielle de sûreté maritime et portuaire (CISMaP). Cette commission, présidée par le cabinet du Premier ministre, réunit les ministères concernés. Son secrétariat est assuré par le SGMer, avec un ordre du jour proposé en coordination avec le SGDSN [Secrétariat général de la défense et de la sécurité nationale]. Elle se réunit au moins une fois par an, selon un calendrier défini par le cabinet du Premier ministre. » (2)  L’utilisateur du scanner doit, en particulier, disposer d’une certification CAMARI qui atteste de l’aptitude au traitement de ce type d’appareil à rayon X.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 systématiquement installés des scanners mobiles (1) destinés à faciliter les contrôles mis en œuvre par la Direction générale des douanes et des droits indirects (DGDDI) au sein de dix ports prioritaires (2). La mise en place de ce dispositif est prévue de manière progressive d’octobre 2024 à mars 2025 (3).
 
@@ -1560,7 +1495,6 @@ De manière plus récente, une Alliance des ports de l’Union européenne, a é
 Martinique (terminal de la pointe des Grives), Guyane et La Réunion. (3) Contribution écrite du secrétariat général de la mer.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 route de l'Union européenne pour la lutte contre le trafic de drogue et la criminalité organisée, publiée en octobre 2023 (1).
 
@@ -1589,7 +1523,6 @@ Vos Rapporteurs soulignent l’intérêt de ces dispositifs de coopération, qui
 (1)  Communication de la commission au Parlement européen et au Conseil sur la feuille de route de l’UE en matière de lutte contre le trafic de drogue et la criminalité organisée, 18 octobre 2023.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 suffisant non seulement pour contrôler les marchandises, mais aussi pour mieux sécuriser les ports.
 
@@ -1602,7 +1535,6 @@ Aux côtés des grands ports commerciaux européens, d’autres ports métropoli
 Comme le montre la carte ci-dessous, qui matérialise les différentes routes d’importation vers l’Europe de la cocaïne en distinguant les vecteurs d’acheminement utilisés, il existe une grande diversité dans les modes de transport de la cocaïne employés sur le vecteur maritime. L’étude des modes d’acheminement de la cocaïne sur ce vecteur révèle une utilisation accrue des petits navires de pêche ou des voiliers, au lieu des porte-conteneurs, qui sont destinés à transiter par des ports de plaisance plus petits.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 ROUTES DU TRAFIC ET MODES D’ACHEMINEMENT DE LA COCAÏNE VERS L’EUROPE
 
@@ -1621,7 +1553,6 @@ Pour faire face au développement du trafic de stupéfiants dans le secteur de l
 (1) Contribution écrite de la DGPN.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 procéder au contrôle systématique de tous les navires de plaisance et bateaux de pêche.
 
@@ -1650,7 +1581,6 @@ Enfin, une cellule de renseignement opérationnel sur les stupéfiants (CROSS) n
 (1) Contribution écrite du secrétariat général de la mer.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 services territoriaux concernés, elle a vocation à recueillir, traiter, enrichir et diffuser les renseignements relatifs au trafic de stupéfiants via les ports commerciaux. Ce travail de renseignement favorise l’identification des groupes criminels impliqués dans le trafic ainsi que des personnels privés et publics susceptibles d’être compromis, tout en apportant un éclairage sur les nouvelles routes et modes opératoires employés. Ces informations permettent aux services d’adapter les stratégies de contrôle pour les rendre plus efficaces.
 
@@ -1673,7 +1603,6 @@ Martinique (terminal de la pointe des Grives), Guyane et La Réunion. (3) Contri
 [^19]: 19 décembre 2024.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 Ils soulignent également l’intérêt des opérations de sécurisation et de contrôle de la circulation sur le fleuve Maroni, à la frontière entre le Suriname et la Guyane. L’opération dite « ATIPA » coordonnée par la police aux frontières avec l’appui de la gendarmerie nationale, des douanes, de la police militaire surinamaise et de la police municipale de la commune de Saint-Laurent-du-Maroni, vise notamment à effectuer des contrôles de pirogue renforcés sur les dégrades pour empêcher les marchandises illégales d’arriver sur notre sol (drogues, armes, matériel d’orpaillage illégal) tout en sécurisant la traversée pour les personnes.
 
@@ -1692,7 +1621,6 @@ Ce plan de sécurisation devrait également être décliné dans d’autres port
 (1) Articles R. 5332-2 à R. 5332-4 du code des transports.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 Vos Rapporteurs saluent ces initiatives de sécurisation mais souhaitent insister sur la nécessité de généraliser et pérenniser ces plans et de les adapter aux vulnérabilités particulières de chaque port dans lequel ils sont destinés à être appliqués.
 
@@ -1715,7 +1643,6 @@ Les contrôles en mer des navires étrangers sont effectués dans le respect de 
 (1) Contribution écrite de la direction générale de la gendarmerie nationale (DGGN). (2) Notamment de la marine nationale et des douanes.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 États parties doivent désigner une autorité nationale compétente qui est tenue de répondre « sans retard » à toute demande (1).
 
@@ -1734,7 +1661,6 @@ Ils déplorent que l’action de contrôle des navires soit limitée par l’imp
 (1) Conformément au 7 de l’article 17 de la Convention de Vienne. (2) Article 11 de la loi n° 94-589 du 15 juillet 1994 relative à l'exercice par l'État de ses pouvoirs de police en mer pour la lutte contre certaines infractions relevant de conventions internationales. (3) Contribution écrite du secrétariat général de la mer.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 mesure de désigner une autorité compétente pour donner son accord à l’opération d’arraisonnement ou qui ne répondrait pas dans des délais utiles. Il leur paraît donc essentiel de repenser la procédure applicable en prévoyant la possibilité d’arraisonner et de visiter le navire suspect étranger en l’absence de réponse de l’État étranger dans un délai raisonnable.
 
@@ -1759,7 +1685,6 @@ Le fret express et le fret postal sont des modes d’acheminement des produits s
 (1) Contribution écrite d’Eurojust. (2) Contribution écrite de la DGGN.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 de synthèse. Le fret aérien est particulièrement attractif en raison de la rapidité du transport.
 
@@ -1782,7 +1707,6 @@ L’importation par la voie aérienne se fait également par l’intermédiaire 
 (1) Contribution écrite de la DGPN. (2) Contribution écrite de la DGGN.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 transport est dit « extra corpore »), ou bien qu’ils ingèrent (transport « in corpore »).
 
@@ -1805,7 +1729,6 @@ Le travail des forces de sécurité intérieure est également compliqué par le
 Rapporteurs en Guyane. (4) Ibid.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 la population vit au sein d’habitats dit « spontanés » ou « informels ». Dans ces zones, il est impossible de circuler en véhicule et il est très difficile de localiser précisément un individu soupçonné. Par ailleurs, les perquisitions n’étant possibles que dans les heures légales, entre 6 heures et 21 heures (1), il est fréquent que ces opérations échouent en raison des habitudes de vie locales dues aux heures de lever et de coucher du soleil au niveau de l’Équateur : à 6 heures, la majorité de la population est déjà réveillée, si bien que l’effet de surprise recherchée par une interpellation ou une visite domiciliaire à l’aube est manqué.
 
@@ -1824,7 +1747,6 @@ Ce trafic est particulièrement lucratif puisque la cocaïne produite en Amériq
 (1) Article 59 du code de procédure pénale. (2) Selon Mme Sophie Charles, maire de Saint-Laurent-du-Maroni et le lieutenant-colonel Stéphane Babel, commandant de la compagnie de gendarmerie départementale de Saint-Laurent-du-Maroni. (3) Contribution écrite de la DGGN.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 en Guyane, avant passage de frontière, n’atteint au kilo que 3 000 à 3 500 euros. À la revente sur l’Hexagone, la cocaïne est vendue à 35 000 euros le kilo, avant même d’être coupée. La valeur de la cocaïne est donc multipliée par dix à son arrivée dans l’Hexagone par le seul effet du passage au sein de l’espace Schengen. En tenant compte du fait que la cocaïne est coupée environ cinq fois et vendue à 60 euros le gramme, le transport d’un kilo de cocaïne par passeur est une opération particulièrement lucrative pour les trafiquants, le kilo ainsi coupé et vendu au gramme pouvant rapporter jusqu’à 300 000 euros, soit 100 fois plus que le coût initial d’achat (1).
 
@@ -1847,7 +1769,6 @@ L’OFAST a indiqué à vos Rapporteurs que plusieurs mesures avaient été pris
 Guyane, recueillies notamment auprès de la Direction territoriale de la police nationale, la Direction régionale des douanes et la compagnie de gendarmerie de Guyane. (2)  Contribution écrite de la DGPN. (3) Contribution écrite de la DGGN. (4) Contribution écrite de l’OFAST.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 Vos Rapporteurs ont visité le PCR d’Iracoubo lors de leur déplacement en Guyane. Ce PCR auparavant situé à Margot a récemment été déplacé pour éviter les stratégies de contournement. Néanmoins, il a été indiqué à vos Rapporteurs que le point de contrôle pouvait aisément être évité en empruntant la forêt amazonienne encore très difficile d’accès pour les forces de sécurité intérieure et dépourvue de voie de passage, hormis en pirogue ou en hélicoptère.
 
@@ -1856,7 +1777,6 @@ ii.  Le renforcement des contrôles à l’aéroport de Guyane : l’exemple du 
 Face à l’ampleur de ce phénomène, un dispositif dit « 100 % contrôle » a été mis en place à l’aéroport de Cayenne à la fin de l’année 2022. Lors de leur déplacement en Guyane, vos Rapporteurs ont pu assister à ces opérations de contrôle visant à renforcer les dispositifs de filtrage pour améliorer la détection des « mules » et limiter le transport de produits stupéfiants par ces passeurs.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Le dispositif « 100 % contrôle » mis en œuvre à l’aéroport de Cayenne : un dispositif efficace de gestion des flux en direction de l’Europe mais juridiquement
 
@@ -1887,7 +1807,6 @@ Elle est interrogée plus précisément sur les motifs de son voyage et les cond
 (1)  Les vols à destination des Antilles sont en effet peu concernés par ce dispositif. (2)  Selon les informations communiquées sur place à vos Rapporteurs.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Les bagages sont passés aux rayons X dès le départ et des contrôles approfondis sont menés avec des fouilles des bagages. Un chien détecteur de produits stupéfiants contrôle également chaque bagage envoyé en soute. Si un passager est soupçonné de transporter des produits stupéfiants, un arrêté préfectoral d’interdiction de vol pour une durée de cinq jours est délivré par le préfet (1). Depuis la mise en place de ces opérations de contrôle, plus de 14 900 arrêtés d’interdiction de vol ont ainsi été adoptés par le préfet. Entre le 31 octobre 2022 et le 31 octobre 2024, ces opérations ont permis d’interpeller 1 391 passeurs (dont 802 passeurs « in corpore »). Par ailleurs, ces opérations ont fait grimper le nombre de « no show » sur chaque vol. Il s’agit de passagers ayant acheté leurs billets mais ne se présentant pas à l’embarquement. Sur la période de référence, on dénombre ainsi plus de 19 500 « no show ». Selon la préfecture, il peut se déduire de cette augmentation que davantage de « mules » ont été dissuadées d’embarquer en raison de l’adoption de ces mesures de contrôle renforcées. Le succès de ces opérations peut également se mesurer à l’importante diminution du nombre de « mules » arrêtées à leur arrivée en Hexagone. Ainsi, alors qu’en 2022 il était dénombré environ 289 « mules » en provenance de Guyane, seules 48 « mules » ont été interpellées en 2024. Avant la mise en œuvre du dispositif « 100 % contrôle », on estimait qu’il y avait entre 40 à 50 « mules » par avion en provenance de Cayenne.
 
@@ -1904,7 +1823,6 @@ En effet, les « mules », plus fréquemment originaires de Saint-Laurent-du-Mar
 (1) Le dispositif « 100 % contrôle » repose en effet sur une compétence préfectorale et sur la mise en œuvre des pouvoirs de police administrative. (2) Même si vos Rapporteurs ont été sensibilisés, notamment par Mme Sophie Charles, maire de Saint-Laurent- du-Maroni, et les magistrats rencontrés au tribunal judiciaire de Cayenne, sur le fait qu’il y avait de plus en plus fréquemment des « mules » non touchées par la pauvreté mais décidées à s’engager en tant que passeurs de produits stupéfiants par appât du gain.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 de femmes enceintes, dont la situation de vulnérabilité est exploitée par les trafiquants qui présupposent qu’ils bénéficieront de mesures de contrôle plus souples.
 
@@ -1923,7 +1841,6 @@ Ce phénomène de déport avait déjà pu être observé au détriment de l’a�
 (1) « « Je suis un petit, pas une tête » : au tribunal du Mans, les convoyeurs de cocaïne à la barre », article publié dans Ouest France le 20 novembre 2023.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 passeurs transportant de la cocaïne jusqu’en Europe utilisaient des liaisons aériennes pour se rendre à Amsterdam. Lorsque les mesures de contrôle à l’arrivée ont été renforcées au sein de l’aéroport de Schiphol, les organisations de trafiquants ont concentré leurs méthodes d’importation de produits stupéfiants vers l’Hexagone, en ayant davantage recours à des passeurs en provenance de Cayenne.
 
@@ -1942,7 +1859,6 @@ Vos Rapporteurs s’interrogent sur la solidité juridique de ce dispositif admi
 (1) « En Guyane, saisie record de 1,8 tonne de cocaïne au port de commerce de Dégrad des Cannes », article paru dans Le Monde le 29 avril 2024. (2)  « Interdit d'embarquer à Félix-Eboué, un chanteur de Trinidad-et-Tobago obtient gain de cause », article paru dans France Guyane le 8 décembre 2024. (3) Par exemple l’absence de tout bagage alors que la durée de séjour en Hexagone est de plusieurs jours, des réponses floues ou incohérentes sur les raisons du déplacement en Hexagone.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 guyanaise est particulièrement visée par les arrêtés d’interdiction de vol, notamment les jeunes issus de l’Ouest guyanais (1).
 
@@ -1961,7 +1877,6 @@ Lors de leur déplacement en Guyane, vos Rapporteurs se sont rendus au centre ho
 (1)  Selon ce qu’a notamment indiqué M. Davy Rimane lors de son audition du 21 janvier 2025. (2) Les « mules » in corpore transportent principalement de la cocaïne. (3) Chaque boulette contient généralement entre 8 à 10 g de cocaïne. (4) Audition du personnel médical de l’Unité médico-légale de l’hôpital de Cayenne durant le déplacement de vos Rapporteurs en Guyane.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Sous la précédente législature, les rapporteurs de la mission d’information de même objet s’étaient également rendus à l’UML de l’Hôtel-Dieu à Paris au mois de mars 2024.
 
@@ -1980,7 +1895,6 @@ Un tel dispositif intégré permettrait d’empêcher la saturation des services
 Vos Rapporteurs ont en effet eu un aperçu de l’ingéniosité dont sont capables les « mules » hospitalisées en chambres sécurisées au sein de l’UML pour dissimuler les ovules de cocaïne expulsés : ils ont eux-mêmes découvert, à l’occasion de leur visite de ces chambres, une dizaine d’ovules de cocaïne qui avaient été dissimulés sous un matelas et n’avaient donc pas été saisis.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 PHOTOGRAPHIE DES CO-RAPPORTEURS DÉCOUVRANT DES OVULES DE COCAÏNE À
 
@@ -1991,7 +1905,6 @@ Source : commission des Lois.
 Une telle découverte est de nature à interroger sur l’efficacité des dispositifs de surveillance mis en œuvre pour sécuriser ces chambres. La présence de produits stupéfiants au sein de l’établissement hospitalier est de nature à mettre en danger les personnels et les usagers, compte tenu des risques qui peuvent être pris pour essayer de récupérer la marchandise par la violence. Par ailleurs, cette situation engendre un fort risque de compromission ou de corruption du personnel médical, dépositaire de fait de ces produits illicites.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 La mise en place et l’utilisation d’un scanner ionisant, dit « scanner in corpore », au sein des aéroports guyanais et parisiens, est également présentée comme un outil supplémentaire capable d’améliorer la prise en charge des « mules in corpore ». L’utilisation de ce scanner est de nature à faciliter la détection de ces passeurs au moment des opérations de contrôle à l’aéroport. Le recours à d’autres matériels d’imagerie médicale, tels qu’un amplificateur de brillance, moins précis cependant qu’un scanner, permettrait également d’accélérer la « levée de doute » en facilitant la caractérisation d’un transport de cocaïne « in corpore ». Ces scanners et matériels d’imagerie ne peuvent toutefois être maniés que par des médecins, s’agissant d’actes médicaux, ce qui plaide là encore en faveur de l’instauration d’unités médicales dédiées intégrées au sein des aéroports.
 
@@ -2008,7 +1921,6 @@ Sur ce sujet, les médecins de l’UML de Cayenne ont souhaité attirer l’atte
 Si le personnel médical a soulevé cette difficulté, estimant qu’il était alors dangereux de laisser repartir les mules interpellées transportant toujours « in corpore » des produits stupéfiants, vos Rapporteurs constatent que ni les services des forces de sécurité intérieure, ni les services judiciaires, ne leur ont fait part du besoin de faire évoluer les dispositions de procédure pénale sur ce point. En particulier, la DGPN s’est exprimée en défaveur de la prolongation de la durée de la garde à vue pour des motifs médicaux envisagée par une proposition de loi déposée devant le Sénat (1), estimant que cette mesure ne répondait pas à un besoin opérationnel (2).
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 Vos Rapporteurs considèrent également qu’une telle prolongation serait contraire aux finalités de la mesure de garde à vue puisqu’elle apparaît sans lien avec les nécessités de l’enquête.
 
@@ -2025,7 +1937,6 @@ En second lieu, la mobilisation systématique de l’OFAST, service dédié à l
 parag. 514.101 à 514.103.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 Contrairement à la pratique retenue dans l’Hexagone, l’antenne OFAST de Cayenne n’a pas vocation à traiter l’ensemble des « mules in corpore ». Il a en effet été fait le choix de diviser la charge de ces passeurs de manière pragmatique et en fonction des capacités : seules 30 % des « mules in corpore » sont gérées par l’antenne de l’OFAST de Cayenne, tandis que les autres sont réparties entre les services de la police aux frontières (PAF) et de la police judiciaire (STPJ).
 
@@ -2048,7 +1959,6 @@ Comme les magistrats que vos Rapporteurs ont entendus lors de leur déplacement 
 Les capacités judiciaires à Cayenne apparaissent particulièrement insuffisantes face aux enjeux posés par la criminalité organisée sur ce territoire.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 C’est ainsi que vos Rapporteurs ont pu constater que le tribunal pénal était abrité au sein de locaux appartenant à Air France (le logo de l’entreprise étant encore affiché sur le bâtiment). Cette situation est peu adaptée à l’activité qui s’y tient. Les accès au tribunal et ses salles d’audience sont ainsi insuffisamment sécurisés. Les forces de sécurité intérieure comme les magistrats déplorent le manque d’avocats sur le territoire, avec seulement deux avocats de permanence pour l’ensemble de la Guyane, ce qui soulève d’importantes difficultés, notamment pour assurer le respect du droit à l’assistance d’un avocat pendant la mesure de garde à vue.
 
@@ -2065,7 +1975,6 @@ Si la création d’une nouvelle JIRS à Cayenne permettrait sans doute d’amé
 (1) Il y a environ dix dossiers impliquant des passeurs de produits stupéfiants par audience. (2) Le centre pénitentiaire de Cayenne accueille actuellement 1 100 détenus pour une capacité de 616 places. Il est annoncé la construction d’un nouvel établissement pénitentiaire à Saint-Laurent-du-Maroni d’ici deux ans, cette construction ayant déjà été repoussée.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 efficacement les juridictions face au développement massif de la criminalité organisée.
 
@@ -2090,7 +1999,6 @@ L’un des constats partagés par l’ensemble des personnes entendues par vos R
 (1) Prévu à l’article 350 du code des douanes.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Autrefois réservées à la matière économique et financière ou à quelques groupes criminels spécifiques pour des besoins ponctuels (1), les atteintes à la probité, et notamment la corruption, semblent avoir aujourd’hui pleinement intégré la stratégie criminelle des réseaux de trafiquants de produits stupéfiants, au point que la DACG du ministère de la Justice évoque un « nouvel usage décomplexé de la corruption » par ces organisations (2).
 
@@ -2109,7 +2017,6 @@ En effet, l’infraction de corruption est difficile à caractériser. Ses élé
 (1) Notamment la criminalité corse ou mafieuse. (2) Contribution écrite de la Direction des affaires criminelles et des grâces (DACG) du Ministère de la justice. (3)  Aux Pays-Bas et en Belgique, ces tentatives de déstabilisation ont notamment conduit à l’assassinat en pleine rue d’un journaliste qui enquêtait sur un réseau, de l’avocat d’un repenti, du frère d’un repenti, outre des menaces sérieuses sur un premier ministre, un membre de la famille royale et la tentative d’enlèvement du ministre de la justice belge. (4) Audition de M. Christian de Rocquigny, chef adjoint de l’OFAST du 4 décembre 2024.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 Les infractions de corruption et la procédure qui leur est applicable Le code pénal appréhende les faits de corruption en distinguant la corruption dite « active » de la corruption « passive ». La corruption active consiste en la proposition à une personne d’accomplir ou de s’abstenir d’accomplir un acte de sa fonction, de sa mission ou de son mandat ou facilité par sa fonction, sa mission ou son mandat, en échange d’un avantage. Cette infraction a ainsi vocation à réprimer le corrupteur. La corruption passive se définit comme la sollicitation ou l’acceptation d’un avantage (offre, promesse, don, présent) pour soi-même ou pour autrui en échange d’un acte favorable ou d’une abstention entrant dans le cadre de ses fonctions ou facilité par ses fonctions ou son activité. Cette infraction vise ainsi à sanctionner le corrompu, y compris quand il a provoqué le corrupteur. Cette distinction permet de contourner les règles applicables à la complicité en matière pénale : en réprimant de manière autonome le corrupteur, et non pas en tant que complice du corrompu, il est possible de le sanctionner alors même qu’il ne parviendrait pas effectivement à corrompre sa cible (1). Il existe plusieurs infractions de corruption en fonction de la qualité de l’agent qui commet les faits ou qui en est la cible :
 
@@ -2120,7 +2027,6 @@ Les infractions de corruption et la procédure qui leur est applicable Le code p
 (1)  « Corruption et trafic d'influence », Répertoire de droit pénal et de procédure pénale, Wilfrid Jeandidier, janvier 2018 (actualisation : mai 2024), parag. 9. (2)  Il s’agit de personnes dépositaires de l’autorité publique, chargée de mission de service public ou investies d’un mandat électif public (1° de l’article 432-11 du code pénal).
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 Pour pallier les difficultés de caractérisation de l’infraction de corruption, les poursuites sont exercées sur le fondement de la complicité aux faits principaux de trafic de stupéfiants. Bien plus simple à caractériser, la notion de complicité est en effet suffisamment englobante pour couvrir les actes commis par la personne corrompue.
 
@@ -2139,7 +2045,6 @@ L’AFA souligne toutefois que si certaines de ces décisions reflètent le risq
 AFA, 2024.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 prison, policiers, douaniers…), elles n’appréhendent que marginalement le phénomène corruptif dans ses liens avec la criminalité organisée.
 
@@ -2162,7 +2067,6 @@ Le co-rapporteur M. Antoine Léaument souhaite souligner la nécessité de ratta
 [^22]: 22 novembre 2024.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 Les statistiques actuelles, fondées sur les qualifications retenues par les juridictions et les condamnations inscrites au casier judiciaire sous cette qualification, ne permettent donc pas d’appréhender correctement le phénomène de corruption et contribuent à sa mauvaise estimation. Par ailleurs, les données statistiques recueillies ne permettent pas d’isoler précisément la corruption en lien avec le trafic de stupéfiants.
 
@@ -2179,7 +2083,6 @@ Alors que les infractions de corruption étaient autrefois associées à la dél
 (1) Contribution écrite de la DACG. (2) La direction des affaires criminelles et des grâces évoque ainsi, à titre d’exemple, le fait que la preuve du pacte de corruption est souvent exigée par les juges alors même qu’elle n’est pas un élément constitutif de l’infraction.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 Vos Rapporteurs considèrent que cette évolution nécessite une meilleure sensibilisation des magistrats à l’ampleur du phénomène corruptif : tous doivent aujourd’hui bénéficier d’une formation solide leur permettant de se familiariser aux enjeux liés au développement de la corruption, en garantissant leur capacité à prendre en compte ces infractions et à caractériser les faits.
 
@@ -2202,7 +2105,6 @@ Une telle circonstance aggravante est déjà prévue en matière de corruption a
 (1) Contribution écrite de l’AFA. (2) Contribution écrite de la DACG. (3)  Voir supra l’encadré présentant les infractions de corruption et leur régime procédural.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 Or, en matière de criminalité organisée liée au trafic de stupéfiants, les faits de corruption peuvent aussi bien concerner des agents publics que des personnes privées, à l’instar par exemple de dockers, de livreurs ou de personnels travaillant dans des entreprises de fret express ou postal.
 
@@ -2225,7 +2127,6 @@ En second lieu, l’attention de vos Rapporteurs a été appelée sur l’imposs
 En effet, si l’article 706-1-1 du code de procédure pénale (CPP) prévoit la possibilité de recourir à ces techniques pour la recherche et la constatation des infractions de corruption active et passive d’agents publics, elles sont exclues en matière de corruption d’agents privés.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 Comme il a déjà été évoqué, la corruption est aujourd’hui l’un des outils employés par les organisations criminelles pour asseoir leur influence et infiltrer les domaines d’activité qui présentent un intérêt pour faciliter le trafic. De ce point de vue, la sphère privée n’est pas épargnée par le risque corruptif (voir infra).
 
@@ -2238,7 +2139,6 @@ Par ailleurs, comme il a déjà été indiqué, le recours aux techniques spéci
 (1) Comme cela est prévu au 3° de l’article 706-73 du CPP. (2) Décision du Conseil constitutionnel n° 2004-492 DC du 2 mars 2004 qui a fixé le cadre constitutionnel applicable à ces techniques spéciales d’enquête : « […] si le législateur peut prévoir des mesures d’investigation spéciales en vue de constater des crimes et délits d’une gravité et d’une complexité particulières, d’en rassembler les preuves et d’en rechercher les auteurs, c’est sous réserve que ces mesures soient conduites dans le respect des prérogatives de l’autorité judiciaire, gardienne de la liberté individuelle, et que les restrictions qu’elles apportent aux droits constitutionnellement garantis soient nécessaires à la manifestation de la vérité, proportionnées à la gravité et à la complexité des infractions commises et n’introduisent pas de discriminations injustifiées » (cons. 6). (3) Ces critères sont notamment ceux retenues par le Conseil constitutionnel pour apprécier le caractère proportionné des atteintes au respect de la vie privée et au droit de propriété résultant de la mise en œuvre des TSE au regard du but légitime poursuivi. Dans sa décision n° 2019-778 DC du 21 mars 2019, le Conseil a ainsi précisé que « si une infraction d’une particulière gravité et complexité est de nature à justifier le recours [aux TSE], tel n’est pas nécessairement le cas d’infractions ne présentant pas ces caractères » (parag. 143).
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 corruption d’agents publics. Il se limite à prévoir le recours aux pouvoirs spéciaux d’enquête suivants :
 
@@ -2263,7 +2163,6 @@ Pour mémoire, le Conseil constitutionnel a censuré les dispositions de la loi 
 1-1, de corruption et de trafic d'influence ainsi que de fraude fiscale et douanière, constituent des délits qui ne sont pas susceptibles de porter atteinte en eux-mêmes à la sécurité, à la dignité ou à la vie des personnes ; qu'en permettant de recourir à la garde à vue selon les modalités fixées par l'article 706-88 du code de procédure pénale au cours des enquêtes ou des instructions portant sur ces délits, le législateur a permis qu'il soit porté à la liberté individuelle et aux droits de la défense une atteinte qui ne peut être regardée comme proportionnée au but poursuivi […] ».
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 À la lumière de ces éléments, votre co-Rapporteur perçoit l’intérêt d’étendre le recours aux techniques spéciales d’enquête pour les infractions de corruption privée. Ils estiment en effet que ces infractions revêtent un caractère de complexité qui justifie une adaptation des moyens d’investigation pour faciliter leur caractérisation.
 
@@ -2284,7 +2183,6 @@ En effet, le phénomène corruptif prend des formes diverses, de la plus visible
 La puissance financière des organisations criminelles et leur capacité d’emprise sont les principaux leviers de la corruption des agents publics et privés. Les sommes considérables générées par le narcotrafic augmentent ainsi fortement le risque de compromission auquel sont confrontés, en particulier, les services régaliens (et singulièrement la police, la gendarmerie, la justice, les douanes et l’administration pénitentiaire), en raison des fonctions stratégiques et des prérogatives particulièrement convoitées par les organisations criminelles qu’ils exercent.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 Au cours de leurs auditions, l’AFA (1) et l’OFAST (2) ont également insisté sur le phénomène d’engrenage (ou de « pente glissante ») à l’œuvre dans les stratégies de corruption adoptées par les organisations criminelles.
 
@@ -2301,7 +2199,6 @@ La corruption de basse intensité, aussi dénommée corruption administrative ou
 (1) Audition de Mme Isabelle Jegouzo, directrice de l’AFA, du 27 novembre 2024. (2) Audition de M. Christian de Rocquiny, chef adjoint de l’OFAST du 4 décembre 2024. (3) Voir infra. (4) Contribution écrite de l’OFAST.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 L’AFA souligne que ce type de corruption est globalement très peu prise en compte et peu objectivée sur le plan pénal. De ce fait, les agents privés comme public y sont particulièrement vulnérables.
 
@@ -2326,7 +2223,6 @@ En dépit de ces incontestables fragilités, l’AFA relève que le niveau de pr
 (1) Contribution écrite de l’AFA. (2) Ibid.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 Pour prévenir et lutter contre la corruption au sein des zones portuaires, l’AFA préconise ainsi de renforcer les actions de formation et de sensibilisation auprès des acteurs mais également d’améliorer les mesures de sécurisation et de contrôle des accès.
 
@@ -2347,7 +2243,6 @@ Intégrer au sein des plans de sûreté des ports des dispositifs efficaces de l
 (1)  Ce service étant rémunéré à hauteur de 100 000 euros (audition de M. Christian de Rocquigny, chef adjoint de l’OFAST du 4 décembre 2024.) (2) Contribution écrite de l’AFA.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 Le plan de sûreté du port : une cartographie incomplète des risques qui ne prend
 
@@ -2372,7 +2267,6 @@ Chaque gestionnaire de port devrait également être soumis à des obligations e
 (1)  Article L.5332-9 du code des transports. (2)  Article L. 5332-7 du code des transports. (3)  Article R. 5332-19 du code des transports. (4) Article R. 5332-22 du code des transports. (5) Contribution écrite de l’AFA.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 En effet, les prescriptions de l’article 17 de la loi du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique, dite « Sapin 2 », qui imposent aux grandes entreprises et à certaines entreprises de taille intermédiaire, déterminées en fonction de seuils (1), la mise en place de mesures visant à lutter contre la corruption, ne s’appliquent notamment pas aux acteurs de la manutention portuaire et aux entreprises responsables des systèmes d’information portuaire, qui sont pourtant très exposées au risque de corruption.
 
@@ -2393,7 +2287,6 @@ Par ailleurs, l’attention de vos Rapporteurs a été appelée sur la nécessit
 (1) L‘article 17 de la loi « Sapin 2 » s’applique aux sociétés ou groupes ayant leur siège social en France comprenant au moins 500 salariés et dont le chiffre d'affaires est supérieur à 100 millions d'euros. Voir sur ce point le rapport n° 3785 fait au nom de la commission des Lois par M. Sébastien Denaja (XIVème législature).
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 Certaines zones portuaires stratégiques pour l’entrée, la circulation et le contrôle des marchandises, sont soumises à des restrictions d’accès et ne sont rendues accessibles qu’à certains agents bénéficiant d’une habilitation spécifique.
 
@@ -2414,7 +2307,6 @@ Ce dispositif renforcé est toutefois limité aux enquêtes administratives de s
 (1)  Articles R. 5332-30 et suivants du code des transports. (2) Articles L. 5332-16 à L. 5332-18 du code des transports. (3) Contribution écrite du Secrétariat général de la mer.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 Vos Rapporteurs considèrent qu’il est impératif, pour limiter le risque corruptif, de systématiser les enquêtes administratives à l’égard des agents portuaires autorisés à accéder aux installations portuaires sensibles. Ils saluent à cet égard la généralisation du protocole renforçant la conduite de ces enquêtes en matière d’accès permanent à ces installations.
 
@@ -2433,7 +2325,6 @@ iii.  La prévention de la corruption : un enjeu de sensibilisation et de format
 Comme cela a déjà été souligné, le phénomène de la corruption n’est pas suffisamment appréhendé par les opérateurs des plateformes portuaires, dont les pratiques en matière de déploiement de mécanismes de détection et de prévention du risque corruptif sont encore trop disparates.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Pourtant, le personnel portuaire est le mieux placé pour détecter ce phénomène et révéler les failles au sein de la sécurité des installations portuaires qui facilitent la compromission.
 
@@ -2452,7 +2343,6 @@ Toutefois, et contrairement au dispositif envisagé par une proposition de loi a
 Étienne Blanc et Jérôme Durain, enregistrée à la présidence du Sénat le 12 juillet 2024.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 Recommandation n° 10 : créer une plateforme de signalement centralisée permettant à toute personne d’alerter sur une situation suspecte au sein d’un port
 
@@ -2481,7 +2371,6 @@ Or, le phénomène de la corruption n’épargne personne ni aucune profession e
 Plus généralement, ce sont tous les corps de métier dont les réseaux de trafiquants pourraient tirer profit pour faciliter la gestion des flux et des échanges qui sont vulnérables au risque corruptif.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 Dans le secteur privé, les organisations criminelles cherchent essentiellement à infiltrer les professions qui exercent des fonctions de logistiques et de transport. C’est ainsi par exemple que le personnel des entreprises de fret express, comme FEDEX, DHL ou Amazon, apparaît particulièrement exposé à ce risque, qui s’est semble-t-il amplifié avec la crise de la Covid-19 en raison de l’augmentation rapide des recrutements (1).
 
@@ -2506,7 +2395,6 @@ Les traitements de données contiennent en effet des informations précieuses qu
 AFA, 2024.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 Pourtant, ces traitements de données sont très faiblement protégés, comme le souligne l’AFA (1) : leur accès n’est pas suffisamment sécurisé et la traçabilité des connexions n’est pas garantie.
 
@@ -2529,7 +2417,6 @@ Si ces incidents ont permis d’identifier un point de compromission et de rév�
 (1) Contribution écrite de l’AFA. (2) Audition de M. Olivier Leurent, président du tribunal judiciaire de Marseille, du 27 novembre 2024.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 La Direction de l’administration pénitentiaire a commencé à s’emparer de ces problématiques et a diffusé, le 23 octobre 2023, une note visant à une meilleure connaissance des règles déontologiques, une orientation toujours plus vertueuse des pratiques professionnelles et une plus grande protection de ses agents. Par ailleurs, elle a communiqué à l’AFA, en novembre 2023, un plan d’action spécifique pour la prévention du risque corruptif.
 
@@ -2550,7 +2437,6 @@ Dotées de capacités financières et humaines considérables, les organisations
 (1) Contribution écrite de l’AFA.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 criminelles : au renforcement de la surveillance sur un vecteur répond une réorganisation du trafic.
 
@@ -2571,7 +2457,6 @@ La loi n° 70-1320 du 31 décembre 1970 relative aux mesures sanitaires de lutte
 [^548]: 548 du 15 juin 2000 relative à la partie législative du code de la santé publique. (3) « Droit de drogue », Francis Caballero et Yann Bisiou, Dalloz, 2000.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 Le contexte d’adoption de la loi du 31 décembre 1970
 
@@ -2594,7 +2479,6 @@ Déviance et Société, vol. 22, n° 4, 1998, p. 371. (3)  « De la morphinée �
 parag. 17.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 notamment le cannabis et la résine de cannabis, la cocaïne, l’héroïne ou encore la morphine (1).
 
@@ -2615,7 +2499,6 @@ Ce dispositif permet d’éteindre l’action publique en contrepartie du versem
 (1) L’article R. 5132-74 du CSP interdit, à moins d’autorisation expresse, la production, y compris la culture, la fabrication, le transport, l’importation, l’exportation, la détention, l’offre, la cession, l’acquisition ou l’emploi et, d’une manière générale, les opérations agricoles, artisanales, commerciales et industrielles relatifs aux substances ou préparations, et plantes ou parties de plantes classées comme stupéfiants en application de l’arrêté du 20 février 1990. (2) Dernier alinéa de l’article L. 3421-1 du CSP. (3) Article 495-17 du code de procédure pénale (CPP).
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 Les différents usages de l’AFD
 
@@ -2644,7 +2527,6 @@ Outil d’allègement des stocks de procédures, tant pour les services d’enqu
 (1) Voir Conseil d'État, 5ème et 6ème chambres réunies, 21 décembre 2023, n° 470350. (2) Notamment parce que le délit a été commis par un mineur ou qu’il est aggravé par la qualité de son auteur, comme le prévoit l’article L. 3421-1 du CSP. (3) « Lumière sur la procédure d’amende forfaitaire délictuelle », Angéline Coste, Dalloz (4) À titre d’exemple, il est évoqué le cas de l'organisation de rave party, nécessitant de délivrer rapidement un grand nombre de réponses pénales. (5) Contribution écrite de la DACG.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 Selon la DACG, l’AFD présenterait également une dimension pédagogique en sensibilisant les consommateurs « sur l’impact direct de leur comportement sur le développement des formes graves de criminalité qui s’agrègent autour des trafics. » (1)
 
@@ -2661,7 +2543,6 @@ La généralisation de l’AFD a ainsi contribué à transformer la réponse pé
 (1) Ibid. (2) Contribution écrite de la DGPN. (3)  La DGGN indique dans sa contribution écrite qu’en 2023, 46 339 AFD en matière d’usage de stupéfiants ont été dressées par les gendarmes. Au premier semestre 2024, ce chiffre s’élevait à 35 500 AFD. (4) Contribution écrite de la MILDECA. (5) Contribution écrite de l’OFAST. (6) Contribution écrite de la DGPN.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 ÉVOLUTION DU NOMBRE DES AMENDES FORFAITAIRES DÉLICTUELLES PRONONCÉES
 
@@ -2680,7 +2561,6 @@ En premier lieu, il apparaît en effet que la création de l’AFD en matière d
 (1) Contribution écrite de l’ANTAI.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 ÉVOLUTION DE LA RÉPONSE PÉNALE POUR USAGE ILLICITE DE STUPÉFIANTS AVANT ET
 
@@ -2697,7 +2577,6 @@ Il est donc difficile de déduire de ces données que l’AFD a permis d’amél
 En second lieu, si le recours à l’AFD a en effet permis de traiter plus d’affaires, et donc de poursuivre davantage les usagers de produits stupéfiants, il s’est accompagné d’une diminution notable des décisions alternatives aux poursuites qui offraient la possibilité aux procureurs d’orienter les consommateurs vers des structures de soins.
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 ÉVOLUTION DE LA RÉPONSE PÉNALE POUR LES FAITS D’USAGE ILLICITE DE
 
@@ -2720,7 +2599,6 @@ Le graphique ci-dessus met ainsi en évidence l’évolution du traitement péna
 (1) La notion de « réponse pénale » inclut ici les poursuites exercées et les alternatives aux poursuites prononcées. (2) Cette procédure étant inapplicable aux mineurs.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 réponse pénale est aujourd’hui dans sa grande majorité axée sur la répression à travers le recours massif à l’AFD, au détriment du prononcé des alternatives aux poursuites. Ces alternatives permettent pourtant d’imposer à l’usager le respect de mesures adaptées à une problématique d’addiction au travers de stage de sensibilisation dans un organisme sanitaire ou d’injonctions de soins.
 
@@ -2743,7 +2621,6 @@ Si le ministère de la Justice insiste sur la nécessité, aux côtés du recour
 (1) Article 41-2 17° du code de procédure pénale. (2) Contribution écrite de la MILDECA. (3) Article 41-1 2° du code de procédure pénale. (4) Contribution écrite de la DACG. (5) Ibid.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 Or, la politique adoptée aujourd’hui est bien davantage une politique de gestion de la masse des usagers de produits stupéfiants illicites plutôt qu’une politique de prévention de la consommation.
 
@@ -2766,7 +2643,6 @@ Le graphique ci-dessous, communiqué par l’OFDT qui a actualisé ses données,
 (1) Contribution écrite de l’association Addictions France. (2) Contribution écrite de la DGPN. (3) « Cinquante ans de réponse pénale à l'usage de stupéfiants (1970-2020) », Ivana Obradovic, Tendances n° 144, OFDT, 2021. (4) Contribution écrite de l’OFDT.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 ÉVOLUTION DU NOMBRE DE PERSONNES MISES EN CAUSE POUR INFRACTIONS À LA
 
@@ -2787,7 +2663,6 @@ Supprimer la possibilité de recourir aux AFD pour l’usage de produits stupéf
 (1) Voir supra.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 # Le bilan contrasté du recouvrement de l’AFD
 
@@ -2802,7 +2677,6 @@ Le taux de paiement des AFD (hors amendes majorées) s’élève à 36,3 % (2). 
 (1) Le montant forfaitaire pour l’AFD en matière d’usage de stupéfiants est de 200 euros, réduit à 150 euros au tarif minoré (lorsque l’AFD est payée dans un délai de 15 jours porté à 30 jours en cas de paiement par carte bancaire ou auprès d’un buraliste ou d’un partenaire agrée). Au-delà de ces délais, l’AFD est majorée au montant de 450 euros réduit à 360 euros si l’AFD majorée est payée dans les 30 jours suivants sa majoration. (2) Contribution écrite de la DGGN. (3) La méthode de calcul n’est cependant pas expliquée dans la contribution écrite de l’ANTAI.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 En excluant du calcul les AFD qui n’ont pas pu être recouvrées en raison d’un pli non adressé, l’ANTAI indique que le taux de recouvrement (hors amendes majorées) s’élève à 46,2 % (1).
 
@@ -2827,7 +2701,6 @@ Vos Rapporteurs souhaitent souligner l’initiative de certaines juridictions qu
 (1) Les données chiffrées ont été communiquées en janvier 2024. (2)  Contribution écrite de la DACG citant le Rapport relatif à l’amélioration du recouvrement des amendes forfaitaires délictuelles réalisé conjointement par l’IGF, l’IGA et l’IGJ rendu en mars 2022. (3) Contribution écrite de la DGFIP.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 C’est ainsi, par exemple, que le tribunal judiciaire de Marseille a développé de nouvelles actions pédagogiques pour favoriser les mesures d’accompagnement de l’auteur d’une infraction d’usage de stupéfiants en lien avec une problématique d’addiction (1).
 
@@ -2850,7 +2723,6 @@ Malgré la politique pénale répressive mise en œuvre et le nombre toujours pl
 États-Unis à la fin des années 1980. Il s’agit de cibler l’action sur les vulnérabilités des personnes, afin de prévenir la récidive en garantissant une procédure judiciaire humaine et accompagnante.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 ressort des dernières données communiquées à vos Rapporteurs par l’OFDT (1) que le nombre de consommateurs de produits stupéfiants ne cesse d’augmenter.
 
@@ -2877,7 +2749,6 @@ En 2023, les différents consommateurs de stupéfiants dans l’année parmi la 
 (1) Contribution écrite de l’OFDT.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 Le graphique ci-dessous compare le nombre d’expérimentateurs (1) de chaque drogue parmi la population des 11 à 75 ans avec ceux de l’alcool et du tabac.
 
@@ -2892,7 +2763,6 @@ Au-delà des enjeux sanitaires que l’augmentation constante de cette consommat
 (1) L’expérimentation correspond à un usage au moins de la substance concernée au cours de la vie, cet indicateur servant principalement à mesurer la diffusion d’un produit dans la population. (2) Le coût social des drogues mesure le coût monétaire des conséquences de la consommation et du trafic des drogues durant une année moyenne de la décennie. Il est composé du coût externe (valeur des vies humaines perdues, perte de la qualité de vie, pertes de production) et du coût pour les finances publiques (dépenses de prévention, répression et soins, économie de retraites non versées, et recettes des taxes prélevées sur l’alcool et le tabac). « Le coût social des drogues : estimation en France en 2019 », OFDT, 2023.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 Source : « Le coût social des drogues : estimation en France en 2019 », OFDT, 2023. de répression (ou pas)
 
@@ -2911,7 +2781,6 @@ La proportion d’usagers de cannabis en population générale s’est néanmoin
 (1) Contribution écrite de l’OFDT, les données datent de décembre 2024. (2) L’expérimentation correspond à au moins un usage au cours de la vie.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 La France, qui se situait auparavant au premier rang européen pour l’usage du cannabis dans l’année chez les jeunes âgés de 15 à 24 ans, occupe désormais le troisième rang, derrière la République tchèque et l’Italie (1).
 
@@ -2936,7 +2805,6 @@ Le nombre de consommateurs de cocaïne a ainsi quasiment doublé en six ans et l
 (2) Pour la consommation des 15 à 64 ans, la France se situant derrière les Pays-Bas, l’Espagne, l’Irlande, le Danemark et la Croatie (classée ex aequo avec la Finlande et l’Allemagne), contribution écrite de l’OFDT.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 Ces données mettent en évidence l’essor sans précédent de la consommation de cocaïne en France, témoignant d’une accessibilité accrue de ce produit.
 
@@ -2961,7 +2829,6 @@ L’expérimentation de MDMA/ecstasy est également en forte hausse : en à pein
 (1) « Substances psychoactives, usagers et marchés : tendances en 2023 », Tendances n° 166, OFDT, décembre 2024. (2) « Il s’agit de la forme solide et fumable du produit obtenue à l’issue d’une transformation (basage) de la cocaïne chlorhydrate, par l’adjonction d’un composé basique, le bicarbonate de sodium ou de l’ammoniaque. La cocaïne basée peut prendre les appellations de « free base », de « base » ou encore de « crack ». » ibid.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 L’OFDT dénombre aujourd’hui 3,2 millions d’expérimentateurs de MDMA/ecstasy, dont 750 000 usagers dans l’année (contre 400 000 en 2017). En matière de consommation de ces drogues, la France se classe au 16e rang parmi les pays de l’Union européenne (1)
 
@@ -2990,7 +2857,6 @@ Les catégories de NPS les plus représentées sont les cannabinoïdes de synth�
 (1)  Elle se situe dans ce classement loin derrière les Pays-Bas, la République tchèque ou la Belgique (contribution écrite de l’OFDT). (2) Contribution écrite de l’OFDT.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 # Le mésusage de substances à des fins psychoactives
 
@@ -2999,7 +2865,6 @@ La tendance à la diversification de l’offre s’observe également à travers
 Le développement du mésusage de ces substances donne lieu à de nouvelles formes de trafic. Il en est ainsi par exemple pour le protoxyde d’azote, un gaz initialement utilisé dans le milieu médical pour ses propriétés analgésiques, et industriel en tant que gaz de compression dans les cartouches pour siphon à chantilly, a été détourné de son usage à des fins « récréatives » au cours des années 2017. Le protoxyde d’azote a progressivement fait l’objet d’un trafic structuré, avec des trafiquants qui achètent d’importantes quantités sur internet avant de le revendre au détail.
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 Un exemple d’usage détourné de produit licite : le développement de l’usage du
 
@@ -3028,7 +2893,6 @@ Cette tendance s’observe particulièrement pour la cocaïne et ce depuis 2018.
 (2) Système d’identification national des toxiques et des substances qui procède à des analyses toxicologiques des produits.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 quart présentaient une teneur en principe actif comprise entre 80 et 90 %, situation rare il y a encore dix ans (1).
 
@@ -3055,7 +2919,6 @@ L’expérimentation du cannabis parmi les collégiens a ainsi diminué par rapp
 (2) Contribution écrite de la MILDECA.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 6,7 % à 5,3 % et de 4,5 % à 2,8 %. Les consommations régulière et quotidienne de cannabis demeurent marginales et concernent moins de 1 % des collégiens (1) .
 
@@ -3076,7 +2939,6 @@ D’une façon générale, les disparités en termes de disponibilité de l’en
 (1)  « Les usages de substances psychoactives chez les collégiens et lycéens résultats ENCLASS 2022 », OFDT, janvier 2024. (2) Contribution écrite de l’OFDT. (3) En particulier dans les années 1990.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 en moins visibles. La diffusion des produits stupéfiants demeure néanmoins un peu plus répandue dans les petites et moyennes villes (1)
 
@@ -3108,7 +2970,6 @@ PRIX COURANT DES PRINCIPAUX PRODUITS STUPÉFIANTS SUR LES MARCHÉS DE DÉTAIL
 (1)  Les unités urbaines regroupant entre 2 000 et 200 000 habitants. Il est également observé une consommation plus fréquente des drogues illicites dans ces petites et moyennes villes parmi les jeunes : 4,5 % des jeunes résidant dans une agglomération de 20 000 à 199 999 habitants, et 4,3 % de ceux qui résident dans une agglomération de 2 000 à 19 999 habitants ont expérimenté au moins un produit stupéfiant, tandis que ces niveaux sont respectivement de 3,2 % parmi les jeunes en milieu rural et 3,5 % parmi ceux qui résident dans une agglomération d’au moins 200 000 habitants (« Les drogues à 17 ans, analyses régionales, enquête ESCAPAD 2022 », OFDT, février 2024. (2) Contribution écrite de l’OFDT.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 <!-- tableau id=p142-t071 pages=142 -->
 |  |  | Prix haut : 40-50 |
@@ -3132,7 +2993,6 @@ ENTRE 2011 ET 2022
 Source : contribution écrite de l’OFDT.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 # e. Une consommation de stupéfiants particulièrement importante dans les prisons
 
@@ -3155,7 +3015,6 @@ Ponctuelles et sectorielles, ces actions ne s’inscrivent pas dans une véritab
 (1) « Les consommations de drogues en prison : résultats de l’enquête ESSPRI 2023 », Tendances, OFDT, mai 2024.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 \1.  Des initiatives de prévention trop peu structurées et souvent inadaptées qui ne permettent pas de répondre aux besoins
 
@@ -3174,7 +3033,6 @@ La DGPN mène des actions similaires qui s’appuient, dans le cadre scolaire, e
 (1) Contribution écrite de l’OFDT. (2) Contribution écrite de la DGGN. (3) Il en existe 101 sur le territoire. (4) Selon la DGGN, plus de 620 gendarmes sont formateurs anti-drogue (FRAD) et aident à mieux dialoguer avec les toxicomanes, forment leurs homologues à la connaissance des produits stupéfiants et les appuient en matière d’établissement de procédures judiciaires afférentes (contribution écrite de la DGGN). (5) Il en existe 581 (contribution écrite de la DGPN). (6) Ils sont 269.
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 Dans le cadre extrascolaire, ces actions sont menées au sein des centres de loisirs jeunes (CLJ) (1), principalement implantés dans les quartiers prioritaires de la politique de la ville. Il s’agit de structures associatives qui accueillent des mineurs afin de prévenir la délinquance juvénile.
 
@@ -3195,7 +3053,6 @@ Les « salles de consommation à moindre risque » (SCMR), encore trop souvent s
 (1) Il y en a 31. (2) Audition de professionnels de la santé et d’associations spécialisés dans la prise en charge des addictions au cours d’une table ronde le 5 décembre 2024. (3) Voir infra, audition de professionnels de la santé et d’associations spécialisés dans la prise en charge des addictions au cours d’une table ronde le 5 décembre 2024. (4) Contribution écrite de l’OFAST.
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 Ces salles permettent aux personnes qui s’y rendent de pouvoir consommer des produits stupéfiants illicites sous la supervision de professionnels. Cette consommation supervisée permet de réduire les risques sanitaires qui peuvent y être associés. En contrepartie, les usagers des HSA bénéficient d’une immunité pénale pour les faits d’usage de stupéfiants et de détention de ces produits illicites lorsqu’ils sont commis dans l’enceinte des salles.
 
@@ -3222,7 +3079,6 @@ Le Monde le 18 novembre 2024
 [^16]: 16 décembre 2024. (3) Voir l’article publié par l’association Addictions France commentant le rapport rendu par l’IGA et l’IGAS
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 Comme l’enquête sur la santé et les substances en prison (ESSPRI) l’a confirmé en 2023 (1), la prison est particulièrement concernée par les problématiques liées aux addictions. Elle est donc un lieu au sein duquel les actions de sensibilisation et de prévention doivent se développer.
 
@@ -3237,7 +3093,6 @@ Cette unité, ouverte en 2017, accueille les condamnés volontaires (4) usagers 
 (1) « Les consommations de drogues en prison : résultats de l’enquête ESSPRI 2023 », Tendances, OFDT, mai 2024. (2) Contribution écrite de la DAP. Au total, sept actions sur 34 sont consacrées aux addictions. (3) Contribution écrite de la MILDECA. (4) Jusqu’à 16 détenus peuvent être pris en charge. (5) « L’unité de réhabilitation pour usagers de drogues du Centre de détention de Neuvic : bilan de fonctionnement septembre 2017-juin 2018 », OFDT, 2018.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 Un exemple de dispositif de prise en charge de l’addiction en milieu carcéral innovant : l’unité de réhabilitation pour usagers de drogues (URUD) du centre de
 
@@ -3274,7 +3129,6 @@ L’extension de l’expérimentation à trois nouveaux sites a été décidée 
 Sources : contributions écrites de la DAP et de la MILDECA et rapport d’évaluation de l’OFDT (« L’unité de réhabilitation pour usagers de drogues du Centre de détention de Neuvic : bilan de fonctionnement septembre 2017-juin 2018 : », OFDT, 2018).
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 - L’insuffisance globale de la politique de prévention en matière d’usage de produits stupéfiants
 
@@ -3297,7 +3151,6 @@ Comme le Groupe Pompidou le préconise à l’échelle du Conseil de l’Europe,
 (1) « Substances psychoactives, usagers et marchés : tendances en 2023 », Tendances n° 166, OFDT, décembre 2024. (2) Ibid.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 sur l’accès aux traitements et aux soins et la réduction des risques et des dommages (1).
 
@@ -3324,7 +3177,6 @@ Par ailleurs, l’environnement dans lequel la personne évolue est l’un des f
 (Groupe Pompidou) du 29 novembre 2024. (2) Contribution écrite de la MILDECA et audition de professionnels de la santé et d’associations spécialisés dans la prise en charge des addictions au cours d’une table ronde le 5 décembre 2024. (3) Notamment durant les cent premiers jours de vie du nourrisson.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 # la sécurité publique contribue donc également à prévenir efficacement l’entrée dans une dépendance.
 
@@ -3339,7 +3191,6 @@ Ces programmes, qui se développent à l’attention des plus jeunes, reposent s
 (1) Contribution écrite de la MILDECA.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 Les programmes de renforcement des compétences psychosociales : l’exemple du
 
@@ -3360,7 +3211,6 @@ Si l’efficacité de ces programmes a été soulignée par l’ensemble des pro
 (1) Cette feuille de route a été publiée en novembre 2023. (2) Audition de professionnels de la santé et d’associations spécialisés dans la prise en charge des addictions au cours d’une table ronde le 5 décembre 2024.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 Recommandation n° 14 : encourager le développement des programmes de renforcement des compétences psychosociales et investir dans ces initiatives
 
@@ -3369,7 +3219,6 @@ Dans le cadre de la politique de prévention de la consommation de produits stup
 Vos Rapporteurs souhaitent également saluer les initiatives se développant autour de la prévention de l’implication des mineurs dans le trafic de stupéfiants, qui sont, sous l’impulsion de la MILDECA, en cours d’expérimentation, dans plusieurs communes. S’il est encore trop tôt pour évaluer les effets de ces programmes sur le parcours délinquant des mineurs, ces initiatives novatrices vont dans le bon sens en favorisant une approche globale des enjeux liés à l’entrée dans un réseau de trafiquants et en y associant les collectivités territoriales et l’ensemble des partenaires locaux.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 Prévenir la consommation mais aussi l’implication dans le trafic de stupéfiants :
 
@@ -3406,7 +3255,6 @@ La politique de prévention de la consommation de stupéfiants doit ainsi se fon
 (45), Metz (57), Communauté d’Agglomération Creil Sud Oise (60), Villeurbanne (69), Albertville (73), Communauté de Communes Haut-Val-de-Sèvre (79), Communauté d’Agglomération Lubéron Mont du Vaucluse (84), Communauté d’Agglomération Ventoux Comtat Venaissin (84), Communauté d’Agglomération Centre Littoral (973).
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 coordination des acteurs pour une prise en charge globale du consommateur et facilitant l’accès aux soins.
 
@@ -3415,7 +3263,6 @@ Recommandation n° 15 : construire une politique de prévention de l’usage des
 Renforcer la politique de prévention de l’usage des produits stupéfiants en développant les mesures de réduction des risques et des dommages et en favorisant la prise en charge sanitaire du consommateur.
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 # DEUXIÈME PARTIE – DE L’IDENTIFICATION AU DÉMANTÈLEMENT
 
@@ -3438,7 +3285,6 @@ Si l’appât du gain apparaît, bien souvent, comme la source de motivation ini
 2024.
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 Signe d’un usage décomplexé, voire revendiqué, de la violence extrême par les organisations criminelles (1), l’augmentation des règlements de compte sur fond de lutte entre bandes rivales, dont l’enjeu est la maîtrise d’un territoire et d’un marché, met en lumière la menace que ces réseaux font peser sur l’ordre public. C’est ainsi que 90 % des règlements de compte entre malfaiteurs sont liés au trafic de stupéfiants et 65 % des enlèvements-séquestrations. De plus, 25 % à 30 % des armes saisies le sont dans le cadre  (2).
 
@@ -3453,7 +3299,6 @@ Tandis que les techniques d’investigation doivent s’adapter aux nouveaux enj
 (1) Comme l’a souligné la DGPN notamment dans sa contribution écrite, les organisations criminelles n’hésitent pas à mettre en scène l’usage de la violence. C’est ainsi que « des sévices, accompagnés de simulacres d’exécution, sont parfois filmés et transmis aux contacts de la victime par les auteurs participant d’une politique de terreur et d’intimidation. » (2) Contribution écrite de l’OFAST, citant les chiffres de l’OCLCO. (3) Relayés par la DACG dans la contribution écrite remise à vos Rapporteurs. (4)  Les assassinats entre délinquants et leurs tentatives sont recensés par la DNPJ depuis 2021 à partir des critères cumulatifs suivants : la victime ou l’auteur ou le commanditaire est connu au traitement des antécédents judiciaires ou connu localement (à titre de renseignement) pour leur implication dans une activité criminelle organisée ; les faits doivent caractériser une intention de donner la mort à la victime ; la préméditation des faits peut être présumée ; les faits sont commis avec l’usage d’une arme à feu ou d’explosifs ; le mobile des faits n’est pas lié à un motif d’ordre privé. (5)  Chiffre communiqué par le parquet général d’Aix-en-Provence à la DACG le 15 mars 2024 dans le cadre du dialogue de gestion dédié aux juridictions interrégionales spécialisées (JIRS) (contribution écrite de la DACG). (6) Contribution écrite de la DACG.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 L’approche globale que préconisent vos Rapporteurs s’appuie sur le redéploiement des moyens d’enquête en concentrant la stratégie répressive autour des « têtes de réseau » pour déstabiliser durablement les organisations criminelles. Les efforts des forces de sécurité intérieure et des services judiciaires ne devraient pas être prioritairement dirigés contre les « petites mains » du trafic, dont l’interpellation ne gêne en rien les organisations criminelles qui disposent de ressources humaines suffisantes pour les remplacer et de ressources financières considérables pour essuyer les maigres pertes que les saisies de produits stupéfiants occasionnent. La stratégie d’enquête devrait être principalement axée sur le démantèlement méthodique du réseau et s’attaquer à la structure de son organisation en ciblant en priorité la chaîne de commandement de celui-ci.
 
@@ -3474,7 +3319,6 @@ Cette tendance à la professionnalisation en « bulles de spécialité » est d�
 (1)  « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », rapport d’observations définitives de la Cour des comptes, 27 novembre 2024. (2) Voir infra. (3)  Pour un exemple de la diffusion de procédés violents, voir supra (au 3 du A du II de la première partie de ce rapport) la présentation de l’influence des factions criminelles d’origine brésilienne dans la structuration des groupes se livrant au trafic de stupéfiants en Guyane. (4) Audition de M. Yann Sourisseau, chef de l’OCLCO, du 5 décembre 2024.
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 identifie cinq types d’acteurs spécialisés contribuant au réseau de trafic de stupéfiants, désignés ci-après selon leur activité :
 
@@ -3505,7 +3349,6 @@ Ces cibles opèrent souvent depuis l’étranger pour éviter l’interpellation
 (1) Contribution écrite de la DACG.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 souvent titulaires d’une double nationalité et propriétaires d’un patrimoine mobilier et immobilier de plus de 10 millions d’euros (1).
 
@@ -3530,7 +3373,6 @@ Pour tirer les enseignements de l’échec de l’OCRTIS, la création de l’OF
 Office anti-stupéfiants. (4) Comme l’OFAST l’indique dans sa contribution écrite, un projet de plan remanié est en cours de validation.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 L’échec de l’Office central pour la répression du trafic illicite de stupéfiants
 
@@ -3557,7 +3399,6 @@ Source : « L’OFAST et les forces de sécurité intérieure affectées à la l
 (1)  L’ancien responsable a été acquitté dans l’un des dossiers dans lesquels il était mis en cause (poursuivi pour faux et destruction de preuves) et en attente de jugement pour un autre (pour lequel il est poursuivi de complicité de trafic de stupéfiants) : « Accusé d’avoir favorisé un informateur, l’ancien patron des stups […] acquitté », article paru dans le journal Le Monde, 27 septembre 2024.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 L’OFAST est un service à compétence nationale, placé sous l’autorité du Directeur national de la police judiciaire (DNPJ). Il est dirigé par un membre du corps de conception et de direction (CCD) de la police nationale, détaché dans un emploi fonctionnel de contrôleur général, secondé par un adjoint, magistrat de l’ordre judiciaire, également détaché dans un emploi fonctionnel de contrôleur général.
 
@@ -3578,7 +3419,6 @@ Appartenant au second cercle des services de renseignement (1), l’OFAST contri
 (1)  Le premier cercle regroupe la Direction générale de la sécurité intérieure, la Direction générale de la sécurité extérieure, la Direction du renseignement militaire, la Direction du renseignement et de la sécurité de la défense, TRACFIN et la Direction nationale du renseignement et des enquêtes douanières. Les services relevant du second cercle disposent d’un recours aux techniques de renseignement restreint et strictement proportionnel aux finalités qu’ils poursuivent. Ces techniques de renseignements sont prévues aux articles L. 811-2 et L. 811-4 du code de la sécurité intérieure (CSI) : accès aux données de connexion en temps différé, géolocalisation en temps réel, balisage, recueil de données de connexion par IMSI catcher, interception de sécurité et à la captation de paroles et d’images.
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 maillage territorial formé par les 104 cellules du renseignement opérationnel sur les stupéfiants (CROSS) présentes dans chaque département métropolitain et ultramarin et des unités permanentes de renseignement : 41 de ces CROSS sont permanentes et 63 non permanentes (1). En septembre 2021, deux CROSS thématiques ont été créées : une CROSS portuaire et une CROSS aéroportuaire et postale, non permanentes, co-pilotées par l’OFAST et la Direction nationale du renseignement et des enquêtes douanières (DNRED).
 
@@ -3605,7 +3445,6 @@ Source : contribution écrite de l’OFAST.
 (1) Déployées au plus près des territoires, les CROSS permettent de faire travailler de concert les acteurs locaux de la lutte contre les trafics (contribution écrite de l’OFAST). (2) Une première version de ce document a été diffusée par l’OFAST en 2021. La version actualisée de l’état de la menace pour 2023 a été publiée au début de l’année 2024 (contribution écrite de l’OFAST).
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 - Le « pôle opérationnel » est dédié aux investigations sur les dossiers confiés à l’OFAST en tant que service enquêteur par l’autorité judiciaire.
 
@@ -3620,7 +3459,6 @@ L’OFAST se compose d’un service central, basé à Nanterre, et de 15 antenne
 VII Sécurités, par M. Thomas Rudigoz, 17 octobre 2022 et « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », rapport d’observations définitives de la Cour des comptes, 27 novembre 2024. (2) Cette vacance de postes concerne notamment 20 postes de policiers et 8 de gendarmes. (3) Contribution écrite de l’OFAST.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 Source : « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », observations définitives de la Cour des comptes, 27 novembre 2024.
 
@@ -3633,7 +3471,6 @@ Le fichier antistupéfiants (FAST) permet l'inscription d'individus constituant 
 (lui-même créé par l’arrêté du 11 juillet 2012 portant autorisation d'un traitement automatisé de données à caractère personnel dénommé « Fichier national des objectifs en matière de stupéfiants » (FNOS)).
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 permet aux services d’enquête de vérifier que la personne faisant l’objet d’investigations n’est pas la cible d’une autre enquête en cours.
 
@@ -3652,7 +3489,6 @@ Vos Rapporteurs considèrent eux aussi que cette mise en conformité serait oppo
 [^11]: 11 juillet 2012, il n’a pas été modifié à la suite de l’entrée en vigueur de la réglementation européenne relative au droit des données à caractère personnel. Quant au FAST, il semble ne disposer d’aucune existence légale. » (« L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », observations définitives de la Cour des comptes, 27 novembre 2024, p. 61). (3) Ibid.
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 Recommandation n° 16 : procéder à la mise en conformité du FAST
 
@@ -3677,7 +3513,6 @@ En effet, l’OFAST a renforcé son action à l’encontre des organisations cri
 (1) Entre 20 et 25 % du contentieux relatif au trafic de stupéfiants revient à la gendarmerie (contribution écrite de la DGGN). (2) Contribution écrite de la DGPN. Par comparaison, en 2021, seules 12 cibles prioritaires étaient visées par les investigations menées par l’OFAST. (3) Audition de M. Christian de Rocquigny, chef adjoint de l’OFAST, du 4 décembre 2024.
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 L’internationalisation des réseaux criminels se livrant au trafic de stupéfiants sur
 
@@ -3706,7 +3541,6 @@ L’intervention des différents acteurs mobilisés dans la lutte contre le traf
 (1) Ce terme tiré du wolof, la langue nigéro-congolaise communément parlée au Sénégal, désigne ces revendeurs de rue (voir notamment « Usages et ventes de crack à Paris, un état des lieux 2012-201 », OFDT, Grégory Pfau et Agnès Cadet-Taïrou, mars 2018). (2) Ces trafiquants, qui font partie des cibles d’intérêt prioritaire, dirigent d‘ailleurs bien souvent leurs réseaux depuis leur lieu de résidence à l’étranger, notamment Dubaï (contribution écrite de la DGPN). (3) Il s’agit d’une organisation mafieuse marocaine dont l’activité est principalement le trafic de cocaïne et de drogues de synthèse, qui serait majoritairement implantée aux Pays-Bas et en Belgique. (4) Il s’agit d’une organisation mafieuse originaire de la région de Calabre en Italie.
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 la Cour des comptes, l’OFAST n’a pas connaissance de l’ensemble des enquêtes menées localement sur des faits de trafic ce qui peut créer une étanchéité entre la circulation des informations sur le terrain et celles remontant à l’office central qui n’a accès qu’aux informations de plus haut niveau (1).
 
@@ -3727,7 +3561,6 @@ Cette culture de la coopération entre les services permet une adaptation des m�
 (1)  « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », observations définitives de la Cour des comptes, 27 novembre 2024. (2)  « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », observations définitives de la Cour des comptes, 27 novembre 2024. (3) Contribution écrite de l’OFAST : contre 5 dossiers en co-saisine avec la gendarmerie pour les années 2021 et 2022.
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 La coordination entre les différents services d’enquête s’avère d’autant plus nécessaire que la réforme de la police judiciaire suscite encore des inquiétudes pour certaines des personnes entendues par vos Rapporteurs. Ainsi, plusieurs organisations syndicales de magistrats (1) estiment que l’échelon départemental qui est désormais celui autour duquel se structure l’organisation des services de la police nationale est moins adapté que l’échelon régional antérieurement retenu (2). Selon elles, cette structuration contribue à une priorisation des missions de maintien de l’ordre au détriment de la conduite des investigations, dès lors que les anciens services de police judiciaire ont été intégrés au sein de ces services départementaux. Une inquiétude partagée par votre co-rapporteur M. Antoine Léaument, qui salue la création à venir d’une mission d’information de la commission des Lois de l’Assemblée nationale sur cette réforme de la police judiciaire.
 
@@ -3746,7 +3579,6 @@ Ce manque global de coordination se ressent également dans le partage du rensei
 (1) C’est notamment le cas de l’Union syndicale des magistrats, du Syndicat de la magistrature ou encore d’Unité magistrats, qui tous évoquent ces craintes dans leurs contributions écrites. (2) La réforme de la police nationale a conduit au replacement des directions spécialisées par de nouvelles directions départementales au sein desquelles cohabitent les anciennes sécurité publique, police judiciaire, police aux frontières et renseignement territorial. Tous ces services sont désormais placés sous un commandement unique, exercé par le Directeur départemental de la police nationale. (3) « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », observations définitives de la Cour des comptes, 27 novembre 2024.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 Ainsi, comme l’a souligné l’OFAST, si, au cours de l'année 2023, l’Office a transmis à la DNRED quatre-vingt-treize notes de renseignements opérationnels ayant permis à cette Direction de réaliser d’importantes saisies de produits stupéfiants et d’interpeller des mis en cause (1), l'OFAST n'a été rendu destinataire d'aucun renseignement émanant de la douane durant la même période.
 
@@ -3773,7 +3605,6 @@ par Étienne Blanc et Jérôme Durain, enregistrée à la présidence du Sénat 
 [^284]: 284 kg d’herbe de cannabis, et l’interpellation de 11 mis en cause (contribution écrite de l’OFAST). (2) Article 1er de la proposition de loi n° 753 rect. visant à sortir la France du piège du narcotrafic présentée
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 Même si, comme le souligne la Cour des comptes, l’ensemble des acteurs conviennent du rôle de chef de file assuré de facto par l’OFAST, vos Rapporteurs considèrent que cette mission essentielle mérite d’être expressément rappelée dans le décret du 26 décembre 2019.
 
@@ -3796,7 +3627,6 @@ Les méthodes d’enquête doivent s’adapter aux évolutions de la criminalit�
 (1) Article 1er de la proposition de loi n° 753 rect visant à sortir la France du piège du narcotrafic présentée par Étienne Blanc et Jérôme Durain, enregistrée à la présidence du Sénat le 12 juillet 2024. (2) Comme ils l’ont souligné dans leurs contributions écrites respectives. (3) Voir infra sur la JUNALCO.
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 Les techniques d’enquête, parmi lesquelles les techniques spéciales d’enquête (TSE) constituent des moyens d’investigation particulièrement utiles pour démanteler un réseau criminel et en identifier les auteurs. Le recours à ces méthodes d’enquête apparaît toutefois insuffisant, en particulier parce que les organisations criminelles parviennent à s’adapter aux stratégies déployées par les services enquêteurs.
 
@@ -3817,7 +3647,6 @@ Ainsi, des techniques plus sophistiquées doivent être mises en œuvre dans le 
 (1) Les crimes et délits de trafic de stupéfiants sont en effet mentionnés parmi les infractions figurant dans la liste prévue à l’article 706-73 du code de procédure pénale (CPP) et bénéficient donc d’un régime procédural particulier appliqué à la criminalité organisée et prévu au titre XXV du livre IV du CPP.
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 - la sonorisation et la fixation d’images de certains lieux ou de véhicules (1) : ces techniques sont notamment mises en œuvre pour faciliter l’identification des trafiquants en organisant une surveillance à distance ;
 
@@ -3836,7 +3665,6 @@ Parmi les personnes entendues par vos Rapporteurs, certaines ont souligné le be
 (1) Prévue par les articles 706-96 à 706-98 du CPP. (2) Article 706-95-20 du CPP. (3) Articles 706-102-1 à 706-102-5 du CPP. (4) Articles 706-80 à 706-80-1 du CPP. (5) Article 706-80-2 du CPP. (6) Article 230-46 du CPP. (7) Article 706-32 du CPP. (8) Notamment l’OFAST, la DGPN, la DGGN et la DLPAJ par le biais de leurs contributions écrites.
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 # distance des appareils électroniques pour permettre la captation du son et de l’image.
 
@@ -3853,7 +3681,6 @@ M. Ludovic Mendes prend pleinement la mesure des difficultés auxquelles sont co
 (1) Décision n° 2023-855 DC du 16 novembre 2023, parag. 68. (2) Article 230-34-1 du CPP.
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 Au regard de la récente décision du Conseil constitutionnel précédemment évoqué, M. Antoine Léaument estime de son côté qu’il serait risqué au plan juridique d’introduire une nouvelle technique d’activation à distance des appareils électroniques aux fins de captation du son et des images. Pour lui, cette technique fait en particulier peser un risque sur les libertés individuelles des personnes n’étant pas impliquées dans les trafics mais pouvant se retrouver sur écoute simplement parce qu’elles seraient à proximité d’un appareil électronique activé à distance. M. Antoine Léaument constate par ailleurs l’évolution récente de ces moyens d’investigations, renforcés par la loi du 20 novembre 2023 qui a notamment prévu une possibilité d’activation à distance des appareils aux fins de géolocalisation. Dès lors, il lui paraît préférable d’évaluer en premier lieu les effets de ces nouvelles techniques avant d’envisager leur renforcement.
 
@@ -3874,7 +3701,6 @@ portées à sept ans d'emprisonnement et à 100 000 euros d'amende lorsque cette
 [^82]: 82 du CPP. (3) Conformément à l’article D. 15-1-1 du CPP. (4) Article D. 15-1-3 du CPP. (5) Les faits sont sanctionnés par les articles 706-84 du CPP et 67 bis V. du code des douanes. Les peines sont
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 Présentation du service interministériel d’assistance technique (SIAT)
 
@@ -3903,7 +3729,6 @@ Selon le SIAT, pour l’ensemble des contentieux, ce sont seulement environ 21 o
 (1) Contribution écrite du SIAT. (2) Ces opérations ont permis l’interpellation de 15 personnes suspectes d’être impliquées dans le trafic (contribution écrite du SIAT).
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 Selon le SIAT, le recul du recours à l’infiltration en matière de lutte contre les trafics de stupéfiants peut notamment s’expliquer par l’absence de garantie que ces opérations aboutissent. En effet, des évènements imprévisibles (1) peuvent parfois conduire à mettre prématurément un terme à l’infiltration pour « extraire » un agent compromis.
 
@@ -3922,7 +3747,6 @@ Si vos Rapporteurs comprennent l’intérêt d’une telle extension, qui serait
 (1) Le SIAT fournit dans sa contribution écrite des exemples de ces évènements qui peuvent aller de l’interpellation fortuite des individus visés, au changement de projet criminel ou de mode opératoire. (2) Voir infra à propos des informateurs. (3) Voir infra au sujet du dossier coffre.
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 En particulier, le « civil » infiltré au sein d’un réseau de trafiquants est particulièrement exposé au danger et ne dispose pas de la formation dont bénéficient les agents du SIAT leur permettant d’être préparés à la gestion d’une telle opération.
 
@@ -3941,7 +3765,6 @@ Des règles de gestion des informateurs ont été édictées par le SIAT et sont
 (1) L’article 15-1 de la loi n° 95-73 du 21 janvier 1995 d’orientation et de programmation relative à la sécurité dispose ainsi que « les services de police et de gendarmerie ainsi que les agents des douanes habilités à effectuer des enquêtes judiciaires en application de l’article 28-1 du code de procédure pénale peuvent rétribuer toute personne étrangère aux administrations publiques qui leur a fourni des renseignements ayant amené directement soit la découverte de crimes ou de délits, soit l’identification des auteurs de crimes ou de délits. » (2) Contribution écrite de la préfecture de police de Paris.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 piloté par le SIAT, est également en cours, associant les services concernés, dont l’OFAST (1).
 
@@ -3960,7 +3783,6 @@ Vos Rapporteurs constatent cependant que l’inscription du statut de l’inform
 Étienne Blanc et Jérôme Durain, enregistrée à la présidence du Sénat le 12 juillet 2024.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 L’OFAST, en particulier, s’est montré défavorable à cette initiative, craignant les effets de bord d’une telle mesure (1). Un statut unique légal de l’informateur ne permettrait pas de pouvoir adapter le dispositif aux contraintes et aux particularités de chaque service d’enquête, ce qui serait de nature à nuire à l’efficacité de ces services. Par ailleurs l’introduction des informateurs au sein du CPP, alors même qu’il ne s’agit pas réellement de mettre en œuvre une technique d’enquête, crée de nouvelles opportunités de contestation de la procédure, dans le contexte du développement du contentieux des nullités dans les affaires de trafic de stupéfiants (2).
 
@@ -3975,7 +3797,6 @@ Vos Rapporteurs sont toutefois favorables à un meilleur encadrement de la gesti
 (1) Contribution écrite de l’OFAST. (2) Voir infra sur le contentieux des nullités. (3) Contribution écrite de la DACG.
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 Recommandation n° 19 : renforcer les dispositifs de contrôle dans la gestion des sources par les services enquêteurs
 
@@ -3998,7 +3819,6 @@ L’OFAST a également indiqué à vos Rapporteurs que le détachement d’un pe
 (1) Contribution écrite de TRACFIN.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 de l’office, avait contribué à améliorer le suivi des individus condamnés pour trafic de stupéfiants et à faciliter l’élaboration de stratégies communes visant des objectifs d’intérêts prioritaires (1).
 
@@ -4017,7 +3837,6 @@ Enfin, le renseignement peut également émaner des citoyens eux-mêmes qui peuv
 (1) Contribution écrite de l’OFAST. (2)  « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », rapport d’observations définitives de la Cour des comptes, 27 novembre 2024. (3) Contribution écrite du SIRASCO.
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 Le portail de signalement des faits relatifs au trafic de stupéfiant
 
@@ -4040,7 +3859,6 @@ Ils souhaitent souligner que le bon recoupement de ces informations implique ég
 (1)  Chiffre consolidé au 31 octobre 2024. (2) Contribution écrite du SIRASCO.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 Recommandation n° 20 : développer des outils informatiques d’analyse stratégique du renseignement criminel à la disposition des services concourant à la lutte contre le trafic de stupéfiants
 
@@ -4065,7 +3883,6 @@ Le « point de deal » se définit comme un lieu habituel de revente de produits
 (1) Contribution écrite de la DGPN. (2) Voir infra.
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 au public, comme un hall d’immeuble ou un parking par exemple, permettant d’organiser l’échange physique entre un revendeur et un acquéreur de stupéfiants.
 
@@ -4084,7 +3901,6 @@ La préfecture de police de Paris a constaté une diminution du nombre de points
 (1) Contribution écrite de l’OFAST. (2)  « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », rapport d’observations définitives de la Cour des comptes, 27 novembre 2024. (3)  Selon la préfecture de police de Paris la revente de produits stupéfiants depuis un point de deal est un phénomène qui concerne principalement le nord-est parisien (notamment les 10ème, 18ème, 19ème et 20ème arrondissements). L’opération « place nette XXL » concernait principalement ces arrondissements et plusieurs communes des départements de Seine-Saint-Denis et de Hauts-de-Seine.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 concerné 358 opérations judiciaires et de voie publique ayant mobilisé 11 888 effectifs. Elle a permis l’interpellation de 1 033 individus, dont 931 ont été placés en garde à vue (1) et la saisie de près de 92 kg de cannabis, de 6,4 kg de cocaïne, de 433 g de crack et de plus de 728 g de drogues de synthèse. Ces chiffres interrogent vos Rapporteurs sur l’efficacité de ces opérations lorsqu’on rapporte ces quantités au nombre d’agents mobilisés (2).
 
@@ -4101,7 +3917,6 @@ Ces opérations de harcèlement des points de deal permettent l’interpellation
 (1)  277 de ces interpellations ont été conduites dans le cadre d’enquêtes judiciaires et 756 à la suite de flagrants délits constatés dans le cadre des opérations de voie publique. (2)  Ainsi, ces opérations ont permis de saisir 7 grammes de cannabis par agent mobilisé, 0,5 gramme de cocaïne, 0,03 gramme de crack et 0,06 gramme de drogues de synthèse. (3) Contribution écrite du tribunal judiciaire de Marseille, données mises à jour au 25 novembre 2024. (4) Le tribunal judiciaire de Marseille relève dans sa contribution écrite que la plupart de ces points de deal sont implantés dans les « quartiers nord » de l’agglomération ou de la ville de Marseille. (5) « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », rapport d’observations définitives de la Cour des comptes, 27 novembre 2024. (6)  Audition de M. Christian de Rocquigny, chef adjoint de l’OFAST, du 4 décembre 2024. Ce chiffre peut être mis en comparaison avec le nombre de points de deal recensés sur le territoire en 2020 qui s’élevait alors à 4 034. (7)  Audition de M. Louis Laugier, direction générale de la police nationale, du 27 novembre 2024. (8) Contribution écrite de la DGGN. (9)  Audition de M. Christian de Rocquigny, chef adjoint de l’OFAST, du 4 décembre 2024.
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 # modérées de produits stupéfiants. Ces résultats ne suffisent donc pas à déstabiliser durablement les réseaux de trafiquants en eux-mêmes.
 
@@ -4120,7 +3935,6 @@ Selon la Cour des comptes, ce phénomène s’explique notamment en raison du ma
 (2) Contribution écrite de la DGPN. (3) Contribution écrite du tribunal judiciaire de Marseille.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 démantelés ou encore par la réduction du temps affecté à la surveillance de la voie publique et à la lutte anti-délinquance au profit du contact avec la population (1).
 
@@ -4141,7 +3955,6 @@ M. Ludovic Mendes souligne ainsi l’intérêt de ces opérations pour restaurer
 (1) « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », observations définitives de la Cour des comptes, 27 novembre 2024. (2) Ibid.
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 bénéficient en priorité de la stratégie de harcèlement des points de vente. Comme le relève M. Christian de Rocquigny, chef adjoint de l’OFAST, ces opérations sont « relativement ingrate[s] [et sont aussi des opérations] de communication, mais [elles sont également] l’occasion de montrer aux populations qu’on pense à elle et qu’on ne les délaisse pas […] […] Il serait désespérant pour les habitants de ne rien faire » (1).
 
@@ -4158,7 +3971,6 @@ Aux yeux de votre co-rapporteur M. Antoine Léaument, l’utilité de ces opéra
 (1)  Audition de M. Christian de Rocquigny, chef adjoint de l’OFAST, du 4 décembre 2024. (2) Contribution écrite de la préfecture de police de Paris.
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 En dépit de leurs vues divergentes sur le sujet, vos Rapporteurs estiment toutefois que l’investissement du quartier ne doit pas être uniquement conçu sous l’angle d’une présence renforcée des forces de l’ordre, qui plus est limitée aux quelques jours qui suivent l’opération. Quelle que soit leur position sur les opérations « place nette », ils estiment qu’une réflexion globale doit être menée sur la vie dans les quartiers.
 
@@ -4183,7 +3995,6 @@ Au regard du bilan qui peut être dressé de la stratégie de harcèlement des p
 Étienne Blanc et Jérôme Durain, enregistrée à la présidence du Sénat le 12 juillet 2024.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 M. Antoine Léaument considère en effet que la possibilité de prononcer une telle interdiction de paraître ne constitue par une mesure efficace pour lutter contre le trafic de stupéfiants
 
@@ -4200,7 +4011,6 @@ Comme mentionné précédemment, les réseaux de trafiquants de stupéfiants ont
 (1) Voir supra et notamment au sein de la première partie de ce rapport les développements relatifs aux mutations des routes d’importation et des méthodes de revente (1 du A du II).
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 L’essor de la livraison à distance de produits stupéfiants durant la période de l’épidémie de Covid-19 a favorisé le développement de nouvelles méthodes discrètes de vente, facilitant leur accessibilité.
 
@@ -4223,7 +4033,6 @@ L’« ubérisation » du trafic a également contribué au développement de st
 (1) Contribution écrite de la DGPN qui estime que cette pénurie est intervenue après environ dix jours de confinement. (2) Ibid. (3)  Contribution écrite du tribunal judiciaire de Marseille.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 « vitrine numérique » pour le trafic de stupéfiants qu’en tant que vecteur de communication pour les organisations criminelles, en leur permettant notamment de recruter de la main-d’œuvre.
 
@@ -4248,7 +4057,6 @@ L’OFAC a indiqué à vos Rapporteurs que des faits de trafic de stupéfiants �
 (1)  Contribution écrite de la DGPN. (2) Le signalement s’effectue depuis le portail en ligne sur le site www.internet-signalement.gouv.fr (contribution écrite de l’OFAC). (3) Plus précisément le pôle de détection des menaces cyber qui est composé de PHAROS.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 - 100 signalements relatifs à de la publicité pour l’usage ou le trafic de stupéfiants (qualifiée de présentation de stupéfiants sous un jour favorable) (contre 41 en 2023).
 
@@ -4269,7 +4077,6 @@ Or, ces effectifs sont encore trop peu nombreux, ce que déplorent d’ailleurs 
 (1) Contribution écrite de l’OFAST. (2) Il s’agit d’un « réseau privé qui assure l’anonymat, la confidentialité et la sécurité des informations échangées en ligne, par leur circulation chiffrée à l’intérieur d’un réseau public » (définition du Larousse). L’utilisation d’un VPN a concrètement pour effet d’empêcher la traçabilité de l’adresse IP. (3) Voir supra pour la présentation de cette technique d’enquête.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 Toutefois, au départ de ces enquêteurs, leur savoir-faire a été abandonné et aucun effectif n’a pu reprendre les actions qui avaient été mises en œuvre sous l’égide de l’autorité judiciaire (1).
 
@@ -4300,7 +4107,6 @@ Pour répondre efficacement à l’augmentation du nombre de plateformes en lign
 (1) Contribution écrite du tribunal judiciaire de Marseille. (2) Recommandation n° 6, « L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants », rapport d’observations définitives de la Cour des comptes, 27 novembre 2024. (3) Contribution écrite de l’OFAC. (4) Article 4 de la loi n° 2023-22 du 24 janvier 2023 d'orientation et de programmation du ministère de l'intérieur.
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 créé un nouveau délit offrant la possibilité de réprimer des comportements relevant d’une activité d’administration de plateformes de transactions de produits illicites, dont des stupéfiants.
 
@@ -4323,7 +4129,6 @@ De récentes décisions, rendues par les juridictions du fond ayant appliqué ce
 judiciaire de Paris qui, par jugement du 16 septembre 2024, a requalifié l’infraction, en estimant que les éléments de la procédure ne démontraient pas que le prévenu avait fourni un service intermédiaire mettant en relation un acheteur et un vendeur, ou qu’il ait restreint l’accès à son groupe par des mécanismes d’anonymisation ; l’autre rendue par la 15ème chambre correctionnelle du tribunal judiciaire de Paris qui a retenu l’application de ce délit dans une décision du 25 novembre 2024, alors que les prévenus étaient considérés comme étant les administrateurs d’une poignée de groupes « Telegram » diffusant du contenu illicite.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 Comme le souligne la DACG, au-delà des places de marché (ou « market places ») administrées sur le « darknet », la vente de produits stupéfiants se développe également sur les réseaux sociaux, notamment via des comptes privés sur « Snapchat », « Tiktok » ou « Instagram ». Les canaux de discussion créés sur des applications de messagerie chiffrée, à l’instar de « Telegram », sont également utilisés par les trafiquants comme de nouvelles places de marché pour la revente de produits stupéfiants.
 
@@ -4338,7 +4143,6 @@ Dès lors, pour faciliter la répression de ces faits et faire face au développ
 (1)  « Cybercriminalité : baptême du feu judiciaire pour le délit d'administration illicite d’une plateforme en ligne », Dalloz actualité, Gabriel Thierry, 24 juin 2024.
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 Recommandation n° 23 : préciser le champ d’application du délit d’administration d’une plateforme en ligne pour permettre la cession de produits illicites
 
@@ -4359,7 +4163,6 @@ Les profits réalisés par les organisations criminelles sont réinvestis dans l
 (1) OFAST, rapport sur l’état de la menace 2023, précité. (2)  Rapport du Conseil d’orientation de la lutte contre le blanchiment de capitaux et le financement du terrorisme (COLB) – « Analyse nationale des risques de blanchiment de capitaux et de financement du terrorisme en France », publié en janvier 2023. (3)  Ibid.
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 Ils peuvent aussi être réinvestis directement sur le territoire français, soit via des investissements immobiliers et le rachat de sociétés commerciales, soit en alimentant l’économie souterraine – notamment des sociétés employant des salariés non déclarés et donc payés en espèces (secteurs du bâtiment ou de la sécurité privée par exemple).
 
@@ -4384,7 +4187,6 @@ Comme l’indique Tracfin, « les méthodes de blanchiment utilisées par les na
 (1)  Contribution écrite de Tracfin aux travaux des rapporteurs.
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 La compensation
 
@@ -4409,7 +4211,6 @@ L’objectif de la lutte contre le blanchiment est de priver les organisations c
 (1) Communiqué de la gendarmerie nationale daté du 20 janvier 2023 – « Démantèlement d’une plateforme de crypto monnaies servant au blanchiment ». (2)  Site de l’ONU – boîte à outils de l’ONU sur les drogues synthétiques, page sur le blanchiment d’argent par le biais de cryptomonnaies.
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 Tracfin joue un rôle majeur dans cette identification. C’est un service d’investigation à vocation opérationnelle. Il est à la fois une cellule de renseignement financier et l’un des six services de la communauté du renseignement (depuis 2008).
 
@@ -4428,7 +4229,6 @@ Le travail à partir des flux financiers permet la détection d’opérations su
 (1)  Contribution écrite de Tracfin aux travaux des rapporteurs. (2)  Rapport de Tracfin – « LCB-FT : état de la menace 2023-2024 », publié le 30 juillet 2024.
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 Les trafiquants réinvestissent, dans les autres pays dont ils ont la nationalité pour les binationaux, mais aussi dans les pays refuges (identifiés par l’OFAST, la Commission européenne et le GAFI : les Émirats Arabes Unis et la Turquie), avec lesquels la coopération judiciaire comme policière est difficile (1). Les montages de compensation impliquent ainsi souvent le rapatriement de fonds vers Dubaï, où le système bancaire facilite l’anonymat et le paiement en espèces.
 
@@ -4449,7 +4249,6 @@ La Cour des comptes, dans un rapport publié en novembre 2024, constate que le n
 (1) Contribution écrite de Tracfin. (2)  Cour des comptes – « Observations définitives – L’OFAST et les forces de sécurité intérieure affectées à la lutte contre les trafics de stupéfiants, exercices 2018 à 2023 », mis en ligne le 27 novembre 2024. (3) Les groupes d’intervention et de recherche, créés en mai 2022, sont des structures opérationnelles composées de personnels issus de différentes administrations. L’une de leurs priorités est la lutte contre le trafic de stupéfiants, et plus spécifiquement le blanchiment des trafics, le blanchiment présumé et la non-justification des ressources.
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 (DCOS) qui ne peut mener qu’une enquête par an, les possibilités de mener des enquêtes financières restent très limitées (1).
 
@@ -4474,7 +4273,6 @@ Cet article opère un renversement de la charge de la preuve : dès lors que l�
 (COLBAC) en activité à Marseille depuis mai 2018. (3)  Contribution écrite de la DACG aux travaux des rapporteurs.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 Par exemple, lorsque des espèces sont trouvées dans une cache aménagée d’un véhicule lors d’un contrôle aux frontières, la personne doit pouvoir en justifier l’origine. La présomption peut également être appliquée à des sociétés ayant un important chiffre d’affaires mais incapables de justifier d’une activité réelle.
 
@@ -4505,7 +4303,6 @@ La proposition de loi déposée par les sénateurs Muriel Jourda et Jérôme Dur
 France, rapport d’évaluation mutuelle », publié en mai 2022.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 L’article 3 issu des travaux du Sénat en commission puis en séance comporte des mesures supplémentaires :
 
@@ -4536,7 +4333,6 @@ Ils ne portent pas la même appréciation sur le bien-fondé de la fermeture adm
 Enfin, si le co-rapporteur Antoine Léaument est tout à fait favorable au renforcement des outils de lutte contre le blanchiment, il reste persuadé qu’un empilement de mesures d’accès aux fichiers et d’interdictions supplémentaires ne peut pas remplacer des enquêteurs formés et spécialisés en délinquance économique et financière.
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 \2.  Systématiser l’identification et la saisie des avoirs criminels
 
@@ -4557,7 +4353,6 @@ Depuis 2014, 186 crypto-actifs ont été saisis, pour un montant de près de 90 
 (1)  Rapport du député Jean-Luc Warsmann sur la proposition de loi améliorant l’efficacité des dispositifs de saisie et de confiscation des avoirs criminels (n° 1162), examinée en première lecture à l’Assemblée nationale, déposé le mercredi 22 novembre 2023. (2) Rapport du GAFI précité.
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 l’AGRASC pour familiariser les enquêteurs aux spécificités de ces avoirs. L’AGRASC a indiqué qu’il serait souhaitable, au regard de la forte volatilité des cours de crypto-actifs, de pouvoir les convertir au moment de la saisie pour figer dans le temps la valeur du bien.
 
@@ -4576,7 +4371,6 @@ La systématisation des enquêtes patrimoniales, présente dans la version initi
 (1)  Contribution écrite d’Éric Figlioglia, président de chambre de l’instruction de la cour d’appel de Paris, aux travaux des rapporteurs. (2)  La loi Rognoni La Torre n° 646/82, votée en septembre 1982, a ainsi introduit un mécanisme de saisie et confiscation préventives. (3)  Contribution de Monsieur Yves Le Clair, magistrat de liaison en Italie, aux travaux des rapporteurs.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 Vos Rapporteurs ne retiennent pas le dispositif d’injonction pour richesse inexpliquée, qui leur semble disproportionné : ce mécanisme de renversement de charge de la preuve ne semble pas présenter des garanties procédurales suffisantes, même après son aménagement en commission.
 
@@ -4599,7 +4393,6 @@ Si la spécialisation de l’organisation judiciaire en matière de criminalité
 (1) Rapport de la commission d’enquête du Sénat sur le narcotrafic précité, tome II, comptes rendus.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 \1.  Tirer parti de la spécialisation en matière judiciaire
 
@@ -4622,7 +4415,6 @@ L’articulation entre les différentes juridictions est explicitée par une cir
 (1)  Bordeaux, Fort-de-France, Lille, Lyon, Marseille, Nancy, Paris et Rennes. (2)  Dossier de presse du ministère de la Justice – « 20 ans des juridictions interrégionales spécialisées (JIRS) », publié le 21 novembre 2024. (3)  Circulaire du 17 décembre 2019 relative à la compétence nationale concurrente du tribunal de grande instance et de la cour d’assises de Paris dans la lutte contre la criminalité organisée de très grande complexité, et à l’articulation du rôle des acteurs judiciaires en matière de lutte contre la criminalité organisée.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 complexité. Celui-ci peut ainsi être entendu lorsqu’un dossier concerne le ressort de plusieurs JIRS ou qu’un dossier d’ampleur ne présente pas d’enracinement territorial déterminé. La JUNALCO peut également être saisie lorsque les enjeux de procédure et l’envergure nationale ou internationale du dossier le justifient (nombre d’auteurs ou de victimes, extrême complexité, envergure internationale nécessitant un recours à l’entraide pénale internationale multidirectionnelle…).
 
@@ -4643,7 +4435,6 @@ Les rapporteurs du Sénat justifient cette création par deux impératifs majeur
 (1) Dossier de presse réalisé à l’occasion des 20 ans des JIRS, précité. (2)  Rapport de la commission d’enquête du Sénat précité.
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 MM. Dupond-Moretti (1), Migaud (2) et Darmanin (3), les trois ministres qui se sont succédé à la tête de la Chancellerie en 2024, se sont tous prononcés en faveur d’un parquet spécialisé.
 
@@ -4660,7 +4451,6 @@ L’article 2 a fait l’objet d’une refonte complète lors de son examen par 
 et à des cours d’assises spéciales pour la criminalité organisée », publié le 8 novembre 2024. (3)  Article Franceinfo – « On vous résume le plan de Gérald Darmanin pour lutter contre le narcotrafic et la criminalité organisée », publié le 3 janvier 2025. (4)  Article Le Monde – « Les contours du projet de Parquet national anticriminalité organisée pour lutter contre le narcotrafic et le blanchiment », publié le 12 septembre 2024 par Abel Mestre et Thomas Saintourens. (5)  Proposition de loi visant à sortir la France du piège du narcotrafic, précitée.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 étroits […] entre le narcotrafic et les autres formes de délinquance et de criminalité organisées » (1).
 
@@ -4679,7 +4469,6 @@ La procureure de Paris, Laure Beccuau s’est exprimée sur les réflexions en c
 (1)  Rapport du Sénat sur la proposition de loi visant à sortir la France du piège du narcotrafic, précité. (2) Site du Conseil national des barreaux – communiqué daté du 14 octobre 2024, « Narcotrafic : le CNB dénonce une proposition de loi qui menace les droits de la défense et l’accès à la justice ». (3) Contribution écrite de l’Union syndicale des magistrats aux travaux des rapporteurs.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 « La forme qu’elle prendra, notamment dans l’autonomisation ou non d’un parquet dédié, est une décision politique qui ne nous appartient pas. Soyons vigilants toutefois au fait que cet objet ne relève de la pensée magique. […] Il faut veiller à ce que cette réforme, quelle qu’elle soit, renforce les moyens et l’efficacité sans abîmer les acquis » (1).
 
@@ -4700,7 +4489,6 @@ Vos rapporteurs, au terme de leurs travaux, demeurent ainsi peu convaincus de l�
 « la pensée magique » et « le miroir aux alouettes » », publié le 23 janvier 2025 par Gabriel Thierry. (3) Rapport de la commission d’enquête précité, tome II, Comptes rendus.
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 Recommandation n° 27 : renoncer à créer un parquet spécialisé chargé de lutter contre la criminalité organisée et renforcer la JUNALCO.
 
@@ -4731,7 +4519,6 @@ Cela se traduit, pour les trafiquants, par des peines prononcées moins importan
 (1)  Une note conjointe de l’institut de relations internationales et stratégiques et de l’observatoire des criminalités internationales, intitulé « Lutte contre le trafic de stupéfiants et la criminalité organisée en France : des annonces suivies d’effets ? », publié en novembre 2024, souligne que la cour d’assises spéciale de Paris ne s’est réunie qu’une fois en dix ans.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 Ce constat a été nuancé par la DACG, selon laquelle, « les procédures jugées par les cours d’assises spécialement composées, en matière de crimes de trafics de stupéfiants, ont été l’occasion de constater l’efficacité de cette justice et la capacité de ces formations de jugement professionnelles à lutter contre les réseaux criminels » (1).
 
@@ -4750,7 +4537,6 @@ La création d’un nouveau parquet national n’est qu’une solution en trompe
 (1)  Contribution écrite de la DACG aux travaux des rapporteurs. (2)  Le Monde avec AFP – « Narcotrafic : Didier Migaud favorable à un « véritable parquet national » et à des cours d’assises spéciales pour la criminalité organisée », publié le 8 novembre 2024. (3)  Contribution écrite du syndicat de la magistrature aux travaux des rapporteurs.
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 # a. Avoir des effectifs à la hauteur des besoins
 
@@ -4769,7 +4555,6 @@ Cela se traduit très concrètement par des délais de traitement très longs : 
 (1)  Audition du Président du tribunal judiciaire de Paris par les rapporteurs. (2) Contribution écrite de la Conférence nationale des premiers présidents aux travaux des rapporteurs. (3) Contribution écrite de l’Union syndicale des magistrats aux travaux des rapporteurs. (4) Contribution de la Conférence nationale des procureurs de la République aux travaux des rapporteurs.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 Au tribunal judiciaire de Paris, les dossiers JIRS sont priorisés dans l’audiencement. Pour autant, 12 dossiers JIRS et JUNALCO attendaient encore d’être jugés mi-novembre 2024, chacun représentant une ou deux semaines d’audience. Pour les dossiers de droit commun, c’est-à-dire qui concernent des trafics à l’échelle de la plaque parisienne ou de moindre envergure, ce sont entre 70 et 80 dossiers qui attendaient d’être audiencés (1).
 
@@ -4794,7 +4579,6 @@ Si vos Rapporteurs ne peuvent qu’être favorables au renforcement des effectif
 (1)  Audition des représentants du siège du tribunal judiciaire de Paris. (2) Contribution écrite de la direction des affaires criminelles et des grâces aux travaux des rapporteurs. (3)  Le Parisien – « Justice des mineurs et narcotrafic : Gérald Darmanin annonce la création de 150 postes de magistrats », publié le 27 janvier.
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 Recommandation n° 30 : renforcer les effectifs alloués aux JIRS et à la JUNALCO.
 
@@ -4825,7 +4609,6 @@ Recommandation n° 32 : sécuriser les salles d’audiences et les bâtiments ju
 Les rapports se suivent et se ressemblent pour dénoncer l’état déplorable des systèmes d’information du ministère de la Justice, et les coupes budgétaires décidées au cours de l’année 2024 n’ont rien arrangé.
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 Le plan de transformation du numérique (PTN), lancé en 2018, a fait l’objet d’un rapport de la Cour des comptes publié en janvier 2022. Elle évoque un « plan de rattrapage témoignant d’une insuffisance du renforcement de la fonction informatique du ministère, de choix contestables dans les priorités du projet et d’un manque de suivi budgétaire » (1).
 
@@ -4840,7 +4623,6 @@ La conférence nationale des présidents de tribunaux judiciaires évoque ainsi 
 (1)  Communication de la Cour des comptes à la commission des finances du Sénat – « Améliorer le fonctionnement de la Justice – point d’étape du plan de transformation numérique du ministère de la Justice », janvier 2022. (2)  « Rendre justice aux citoyens », Rapport du comité des États généraux de la justice, avril 2022. (3)  Projet annuel de performances de la mission Justice, projet de loi de finances pour 2025. (4) Contribution écrite de la conférence nationale des présidents de tribunaux judiciaires aux travaux des rapporteurs.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 Des magistrats ont également signalé, au cours des auditions, que le logiciel Cassiopée, censé compiler les informations issues des procédures judiciaires, n’était pas fiable, ses trames contenant des erreurs procédurales.
 
@@ -4865,7 +4647,6 @@ Outre l’organisation judiciaire, plusieurs dispositifs ou règles de procédur
 Les règles procédurales, qui régissent les différents cadres d’enquête, peuvent être sources de difficultés dans certains dossiers de criminalité organisée.
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 L’information judiciaire est un cadre procédural d’enquête conduite par un juge d’instruction, c’est-à-dire par un juge du siège. Elle est obligatoire en matière criminelle. Les informations judiciaires sont généralement des procédures d’une grande complexité, notamment les dossiers relatifs à la criminalité organisée.
 
@@ -4888,7 +4669,6 @@ Le régime procédural des nullités est devenu un enjeu pour les magistrats qui
 Cousquer, cité dans la contribution écrite du président de la chambre criminelle de la Cour de cassation.
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 # a. La multiplication des requêtes en nullité dans les dossiers de criminalité organisée influe sur les délais de traitement des informations judiciaires
 
@@ -4919,7 +4699,6 @@ Selon M. Nicolas Bonnal, président de la chambre criminelle de la Cour de cassa
 (1) Contribution écrite de M. Nicolas Bonnal, président de la chambre criminelle de la Cour de cassation, aux travaux des rapporteurs. (2)  Chambre criminelle de la Cour de cassation – pourvoi n° 23-84.864, 5 mars 2024.
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 Au-delà du volume, les différents magistrats soulignent aussi la complexité de plus en plus grande des moyens soulevés : le président de la chambre de l’instruction de la cour d’appel de Paris relève ainsi qu’en moyenne, ce ne sont pas moins de huit moyens qui sont soulevés, avec des mémoires en réplique qui peuvent atteindre 80 pages.
 
@@ -4942,7 +4721,6 @@ Ainsi, entre le moment où le juge d’instruction prend un acte et celui où la
 (1)  Contribution écrite du syndicat de la magistrature aux travaux des rapporteurs.
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 Or, même si la requête en nullité ne prospère pas, le temps nécessaire pour la traiter peut entraîner l’arrivée à expiration des mesures de sûreté (détention provisoire, assignation à résidence avec surveillance électronique).
 
@@ -4965,7 +4743,6 @@ Plusieurs pistes ont été évoquées par les interlocuteurs de vos Rapporteurs 
 - exiger la démonstration d’un grief à l’appui d’une requête en nullité, sauf pour les nullités d’ordre public (réforme de l’article 802 du CPP).
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 Sur la nécessité pour une nullité de faire grief
 
@@ -4996,7 +4773,6 @@ Les rapporteurs de la commission d’enquête souhaitaient également que soit i
 (1)  Rapport de la commission d’enquête du Sénat sur le narcotrafic, précité.
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 dans une résolution adoptée par l’assemblée générale le 11 octobre 2024, s’était déjà opposé « à toute réforme limitant la capacité des avocats à invoquer des nullités, lesquelles sont des garanties procédurales indispensables correspondant à la protection des libertés fondamentales » (1). Il a réitéré son opposition à toute modification dans une résolution du 17 janvier 2025, adoptée par l’assemblée générale : le CNB « rappelle que la procédure pénale est la garantie de la protection des libertés individuelles et qu’en la matière il n’existe pas de nullité " fabriquée " mais des nullités constatées par les juridictions comme autant de violations de la loi » (2).
 
@@ -5025,7 +4801,6 @@ CNB du 11 octobre 2024. (2)  Résolution du CNB dénonçant des attaques inaccep
 articles 706-73, 706-73-1 et 706-94 du code de procédure pénale.
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 N’a pas été retenue, suite à la suppression proposée par M. Szpiner, la disposition selon laquelle les nullités concernant des actes relatifs à des moyens de communication frauduleux ne sont pas des nullités substantielles. Le garde des Sceaux a par ailleurs exprimé de fortes réserves quant à la constitutionnalité des dispositions prévoyant d’interdire l’envoi, par lettre recommandée, du choix d’un avocat « chef de file » (1).
 
@@ -5052,7 +4827,6 @@ Ils recommandent néanmoins, à moyen terme, de réécrire le régime relatif au
 (1)  Compte rendu de la séance du 29 janvier 2025, site du Sénat.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 Recommandation n° 36 : à moyen terme, réécrire le régime de nullités pour garantir une meilleure sécurité juridique dans le respect des droits des parties.
 
@@ -5081,7 +4855,6 @@ S’agissant plus spécifiquement du trafic de stupéfiants, l’article 222-43-
 [^2]: 2 et 706-63-1 du code de procédure pénale.
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 L’article 222-43 du code pénal prévoit que la peine encourue en cas de trafic de stupéfiants est réduite de moitié si l’auteur ou le complice de l’infraction a permis de faire cesser les agissements incriminés et d’identifier les autres coupables. Lorsque la réclusion criminelle est encourue (comme prévu à l’article 222-34 du code pénal pour direction ou organisation d’un groupement ayant pour objet le trafic de stupéfiants), la peine peut être ramenée à vingt ans de réclusion criminelle.
 
@@ -5096,7 +4869,6 @@ Le quatrième alinéa du même article prévoit que ces mesures de protection et
 C’est le bureau de protection des repentis (BPR), rattaché au SIAT, qui assure la mise en œuvre des programmes de protection des repentis, témoins menacés et victimes de traite des êtres humains, dès lors qu’ils ont été validés par la CNPR.
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 Fonctionnement et activité de la CNPR
 
@@ -5123,7 +4895,6 @@ Source : contribution de M. Sommerer, président de la CNPR
 Le fait de se voir accorder le statut de repenti ne supprime pas la responsabilité pénale de celui-ci. La juridiction de jugement n’est pas liée par l’attribution du statut de repenti en cours de procédure. Elle peut faire bénéficier un prévenu d’une exemption ou d’une réduction de peine même si celui-ci n’a pas le statut de repenti. Lorsqu’il bénéficie d’une exemption de peine, le repenti est déclaré coupable, mais n’a aucune sanction. Les réductions de peine sont possibles dans la limite de la moitié de la peine encourue, à l’exception de la perpétuité (réduite à 20 ans).
 
 <!-- p. 233 -->
-<!-- entete-page: — 233 — -->
 
 Parmi la grande diversité de mesures de protection et de réinsertion pouvant être mises en œuvre se trouvent l’exfiltration en urgence, la fourniture d’un emploi mais aussi la protection physique, la fabrication d’une légende et le choix du lieu d’incarcération pour les personnes incarcérées.
 
@@ -5142,7 +4913,6 @@ Le manque d’attractivité du dispositif serait aussi lié au fait que la rédu
 (1) Contribution écrite de M. Marc Sommerer, président de la commission nationale de réinsertion et de protection aux travaux des rapporteurs. (2)  Article Le Monde – « Crime organisé : la commission de protection des « repentis » en état de « crise existentielle », selon son président sortant », publié le 11 février. (3)  Contribution de Baudoin Thouvenot, membre national d’Eurojust, précitée.
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 Le président de la commission, dans sa contribution, a fait plusieurs propositions pour renforcer ce dispositif : une garantie plus forte d’obtenir l’exemption ou la réduction de peine, la possibilité d’exercer un recours contre les décisions de la CNPR relatives aux mesures de protection et de réinsertion, mais aussi un élargissement très important du champ infractionnel. Il suggère notamment qu’une étude soit conduite sur l’opportunité d’étendre le dispositif à l’ensemble des infractions relevant de la criminalité organisée.
 
@@ -5165,7 +4935,6 @@ Vos Rapporteurs, convaincus de l’importance du dispositif des repentis pour d�
 (1) Rapport du Sénat sur la proposition de loi visant à sortir la France du piège du narcotrafic, précité.
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 Vos Rapporteurs soutiennent l’élargissement du champ infractionnel ainsi que le principe d’une clarification des modalités d’octroi d’une exemption ou d’une réduction de peine.
 
@@ -5194,7 +4963,6 @@ M. Frédéric Veaux, directeur général de la police nationale lors de son audi
 (1)  Rapport n° 588 de la commission d’enquête sur l’impact du narcotrafic en France et les mesures à prendre pour y remédier, tome II.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 des rapporteurs de la commission d’enquête, M. Marc Perrot, commissionnaire divisionnaire, directeur territorial de la police judiciaire de Nantes, considérait que ce dispositif serait « essentiel » pour permettre aux forces de sécurité de lutter contre les trafiquants de stupéfiants.
 
@@ -5219,7 +4987,6 @@ Dans sa version initiale, l’article 16 prévoit donc la possibilité de ne pas
 (1)  Les techniques spéciales d’enquêtes visées aux sections V et VI du chapitre II du titre XXV du livre IV du code de procédure pénale, soit l’accès à distance aux correspondances stockées par la voie de communications électroniques, le recueil des données de connexion, les sonorisations de certains lieux ou véhicules, et la captation de données informatiques.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 # d’enquête sans que cela n’empêche d’utiliser en procédure les éléments recueillis au moyen de cette technique.
 
@@ -5234,7 +5001,6 @@ L’article 16 a fait l’objet d’une rédaction globale par les rapporteurs d
 - un deuxième critère est introduit pour rendre possible la mise en place d’un procès-verbal distinct : l’emploi de la technique spéciale d’enquête devra être nécessaire à la manifestation de la vérité. Ce nouveau critère se cumule avec les deux critères alternatifs déjà prévus dans la version initiale (mise en danger ou impossibilité d’utiliser la technique à l’avenir) ;
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 - il est précisé que les informations inscrites au procès-verbal distinct ne constituent pas une preuve ;
 
@@ -5259,7 +5025,6 @@ Cependant, cette interdiction n’est pas absolue. À titre exceptionnel, lorsqu
 L’amendement prévoit un recours pour la personne concernée devant le président de la chambre de l’instruction.
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 Le schéma ci-dessous illustre cette nouvelle procédure.
 
@@ -5274,7 +5039,6 @@ L’amendement du Gouvernement propose ainsi d’inverser la logique. Là où le
 Le Gouvernement a finalement retiré son amendement n° 244 au profit d’un amendement n° 270, adopté par le Sénat. L’article 16 dans la version transmise par le Sénat prévoit un mécanisme similaire à celui prévu par la version initiale (procès-verbal distinct et versement en procédure des éléments indispensables à la manifestation de la vérité, sous le contrôle de la chambre de l’instruction). Il y ajoute la possibilité pour l’officier de police judiciaire qui souhaite procéder à un acte d’enquête sur le fondement des éléments recueillis grâce à la TSE dont les modalités sont dissimulées, d’inscrire dans un procès-verbal versé au dossier pénal les informations qui doivent être corroborées par cet acte d’enquête.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 Vos Rapporteurs ont constaté que le dispositif présenté par le Sénat faisait l’objet d’avis mitigés parmi ses interlocuteurs.
 
@@ -5293,7 +5057,6 @@ La DACG, interrogée sur le dispositif prévu dans la PPL du Sénat, a mis en av
 (1)  Contribution écrite de la DGPN aux travaux des rapporteurs. (2) Contributions écrites des magistrats de la JIRS de Lyon et de la JIRS de Marseille aux travaux des rapporteurs. (3)  Contribution écrite du syndicat de la magistrature aux travaux des rapporteurs. (4)  Rapport n° 588 de la commission d’enquête sur l’impact du narcotrafic en France et les mesures à prendre pour y remédier, tome II. (5)  Résolution du 11 octobre 2024 du CNB précitée. (6)  Contribution écrite de la DACG aux travaux des rapporteurs.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 La décision n° 2014-693 DC du 25 mars 2014 porte sur l’article 1er de la loi relative à la géolocalisation, qui crée un nouvel article 230-40 au sein du code de procédure pénale permettant au juge des libertés et de la détention d’autoriser que certaines informations relatives à la mise en œuvre d’un dispositif de géolocalisation n’apparaissent pas dans le dossier de la procédure d’instruction.
 
@@ -5316,7 +5079,6 @@ S’agissant du dispositif du Sénat, ils considèrent qu’il n’est pas envis
 (1) Considérant 25 de la décision n° 2014-693. (2) Contribution écrite de la DACG, précitée.
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 technique d’enquête spéciale tout en versant en procédure les éléments qui en sont issus. Cela prive les parties de la possibilité de formuler des critiques quant à la légalité de ces actes et constitue une atteinte grave aux droits de la défense. Par ailleurs, la possibilité ouverte à l’officier de police judiciaire de verser certains éléments en procédure sans que la chambre de l’instruction n’ait son mot à dire l’inquiète.
 
@@ -5333,7 +5095,6 @@ Il est également à craindre que les deux critères qui justifient de faire une
 (1) Commentaire de la décision n° 2014-693 DC du 25 mars 2014 sur la loi relative à la géolocalisation. (2)  Article préliminaire du code de procédure pénale.
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 Le schéma de fonctionnement de cette nouvelle procédure est une parfaite illustration de sa complexité. Cette nouvelle procédure ajoute une nouvelle mission au JLD, déjà débordé, et implique une nouvelle fois le président de la chambre d’instruction, déjà trop sollicité. Comment, dans ces conditions, garantir un examen approfondi et une analyse rigoureuse des dossiers ?
 
@@ -5354,7 +5115,6 @@ La mise en détention provisoire est une mesure attentatoire à la liberté de l
 Les motifs qui justifient d’ordonner ou de prolonger une détention provisoire sont énumérés à l’article 144 du CPP.
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 Article 144 du CPP
 
@@ -5385,7 +5145,6 @@ Une fois la personne placée en détention provisoire, elle peut, à tout moment
 Lorsqu’une instruction est clôturée, en matière correctionnelle, l’ordonnance de renvoi devant le tribunal correctionnel met fin à la détention provisoire, sauf si le juge d’instruction décide, par ordonnance spécialement motivée, de maintenir le détenu en détention (article 179 du CPP). En matière criminelle en revanche, le mandat de dépôt continue à produire ses effets après l’ordonnance de mise en accusation, jusqu’au jugement de l’accusé par la cour d’assises.
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 Une demande de mise en liberté peut aussi être formulée hors du cadre de l’instruction : une juridiction peut ainsi être appelée à statuer sur une demande de mise en liberté.
 
@@ -5404,7 +5163,6 @@ Lorsqu’une personne mise en examen formule une demande de mise en liberté, el
 Le juge d’instruction communique immédiatement la demande de mise en liberté au procureur de la République pour qu’il prenne ses réquisitions (article 148 du CPP). Sauf s’il envisage de faire droit à la demande, le juge d’instruction doit la transmettre au juge des libertés et de la détention dans un délai de cinq jours. Le juge des libertés et de la détention doit ensuite statuer dans un délai de trois jours ouvrables. Si le délai de trois jours ouvrables n’est pas respecté, la personne mise en examen, son avocat ou le procureur de la République peut saisir directement la chambre de l’instruction, qui doit se prononcer dans un délai de vingt jours à compter de la saisine, conformément à l’article 148 du CPP, faute de quoi la personne est remise en liberté d’office.
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 De même, si le procureur de la République souhaite suspendre l’exécution d’une ordonnance de mise en liberté d’une personne placée en détention provisoire prise contrairement à ses réquisitions, il doit le faire dans un délai de quatre heures (1), et saisir dans le même temps le premier président de la cour d’appel d’un référé-détention (procédure prévue à l’article 148-1-1 du CPP). Sans préjudice de la décision du président sur ce référé (2), la chambre de l’instruction doit se prononcer au plus tard dans un délai de dix jours.
 
@@ -5421,7 +5179,6 @@ L’article 187-1 du CPP prévoit également un mécanisme de « référé-liber
 (1)  Pendant ce délai, la personne mise en examen ne peut pas être libérée. (2)  Le premier président de la cour d’appel statue sur ce référé au plus tard le deuxième jour ouvrable suivant la demande.
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 - Le non-respect de ces délais entraîne la mise en liberté d’office de la personne mise en examen.
 
@@ -5444,7 +5201,6 @@ Le contentieux de la détention représente ainsi 75 % des dossiers examinés pa
 (1)  Sous réserve qu’elle ne soit pas détenue pour une autre cause. (2) Contribution écrite du président de la chambre d’instruction de la cour d’appel de Paris, précitée.
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 rapport à leur précédente demande ne peut justifier qu’une décision différente de celle prise antérieurement soit rendue » (1).
 
@@ -5463,7 +5219,6 @@ La multiplication des demandes de mise en liberté génère également des diffi
 (1) Ibid. (2) Contribution écrite du président de la chambre criminelle de la Cour de cassation, précitée. (3)  Site Actu-Juridique – « Rentrée de la cour d’appel de Paris : les magistrats réclament une réforme des nullités en matière pénale », article publié le 15 janvier 2025 par Mme Olivia Duour. (4)  Ibid.
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 examen puisse comparaître personnellement. Si le président de la chambre de l’instruction peut refuser la comparution personnelle des détenus ayant comparu devant la chambre depuis moins de quatre mois – notamment en raison du manque de disponibilité d’escortes – certains débats ou audiences doivent être reportés pour des raisons purement logistiques. Les présidents des chambres de l’instruction ayant contribué aux travaux de la mission d’information ont ainsi souligné l’insuffisance des moyens d’escorte au regard des besoins.
 
@@ -5486,7 +5241,6 @@ Alors qu’aucun formalisme n’est exigé aujourd’hui s’agissant des demand
 (1)  Article publié sur Actu-Juridique le 15 janvier 2025, précité.
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 Il a été également estimé souhaitable que cette demande soit obligatoirement adressée à la juridiction et au service compétent. Enfin, l’obligation de recourir à un avocat appartenant au ressort de la juridiction est également une piste soulevée pendant les auditions de la mission d’information.
 
@@ -5515,7 +5269,6 @@ La simplification de l’organisation des débats de prolongation de détention 
 Alors que la durée initiale du mandat de dépôt décerné pour détenir provisoirement une personne mise en examen pour des faits délictuels de trafics de stupéfiants est aujourd’hui fixée à quatre mois, cette durée pourrait être allongée à six mois (1). La possibilité de renouveler la détention provisoire pour des faits délictuels de trafic de stupéfiants jusqu’à un maximum de quatre ans (2), comme ce qui existe aujourd’hui en matière criminelle, a été également envisagée.
 
 <!-- p. 251 -->
-<!-- entete-page: — 251 — -->
 
 - Pouvoir d’évocation pour la CHINS en matière de détention provisoire
 
@@ -5538,7 +5291,6 @@ L’article 23 a été largement remanié lors de l’examen en commission, puis
 - le rallongement à six mois de la durée du mandat de dépôt initial décerné dans le cadre d’une détention provisoire pour l’instruction des délits commis en (1) En matière de trafic de stupéfiants criminel, cette durée initiale est d’un an, conformément à l’article 145-2 du CPP. (2) Au lieu de deux ans aujourd’hui. (3) Contribution écrite du président de la chambre criminelle de la Cour de cassation aux travaux des rapporteurs.
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 bande organisée, en limitant toutefois la durée maximale de cette détention à deux ans ;
 
@@ -5567,7 +5319,6 @@ Le Conseil constitutionnel a déjà été amené à se prononcer sur le recours 
 (1)  Décision n° 2019-778 DC du 21 mars 2019 sur la loi de programmation 2018-2022 et de réforme pour la justice.
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 un recours à la visioconférence qui ne soit pas justifié par des risques graves de troubles à l’ordre public ou d’évasion :
 
@@ -5586,7 +5337,6 @@ Le co-rapporteur Ludovic Mendes, s’il entend la nécessité d’allonger les d
 (1)  Décision n° 2011-168 QPC du 30 septembre 2011, M. Samir A. [Maintien en détention lors de la correctionnalisation en cours d’instruction].
 
 <!-- p. 254 -->
-<!-- entete-page: — 254 — -->
 
 Recommandation n° 5 de M. Ludovic Mendes : allonger les délais dans lesquels se prononcent les chambres de l’instruction en matière de détention provisoire.
 
@@ -5605,7 +5355,6 @@ Recommandation n° 6 de M. Ludovic Mendes : prévoir qu’une demande de mise en
 Le co-rapporteur Antoine Léaument alerte néanmoins sur l’importance que cette plateforme automatisée, qui vise à simplifier l’accès au droit et la qualité du traitement des demandes de mise en liberté, soit réellement rendue accessible aux personnes détenues. Pour le garantir, il suggère que ces dernières soient systématiquement accompagnées d’agents publics pour formuler ces demandes, pour préserver l’accès aux droits et prévenir les difficultés associées à la dématérialisation.
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 Recommandation n° 42 : créer une plateforme dédiée au traitement de demandes de mise en liberté.
 
@@ -5624,7 +5373,6 @@ Le garde des Sceaux a lui annoncé en janvier 2024 sa volonté de regrouper au s
 (1) Contribution écrite des magistrats de la JIRS de Marseille aux travaux des rapporteurs. (2)  Le Monde – « Quand les assassinats liés aux trafics de drogue sont commandités de la prison », article publié le 23 février 2024 par Luc Leroux. (3)  Le Monde – « En prison, la bataille perdue contre les téléphones portables : « ça rentre de partout ! » », article publié le 27 janvier 2025 par Grégoire Biseau et Thomas Saintourens. (4)  Le Monde avec AFP – « Prison de Réau : six surveillants en garde à vue, notamment pour trafic de drogue au sein du centre pénitentiaire », publié le 14 mars 2024. (5)  Rapport de la commission d’enquête du Sénat précité, p439.
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 imposer un régime particulièrement restrictif, sans moyens de contacter l’extérieur de poursuivre la gestion de leurs trafics.
 
@@ -5649,7 +5397,6 @@ Vos Rapporteurs sont divisés sur la question. Le co-rapporteur Antoine Léaumen
 (1) Bulletin quotidien daté du 4 février 2025. (2) Rapport d’information sur les alternatives à la détention et l’éventuelle création d’un mécanisme de régulation carcérale, présenté par Mmes Caroline Abadie et Elsa Faucillon, enregistré le 19 juillet 2023
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 Recommandation n° 7 de M. Antoine Léaument : mettre en place un mécanisme de régulation pour empêcher la surpopulation carcérale et garantir la bonne application des règles au sein des établissements pénitentiaires.
 
@@ -5668,7 +5415,6 @@ A.  TIRER LES LEÇONS DES EXPÉRIENCES ÉTRANGÈRES
 Malgré la persistance de régimes prohibitionnistes aux échelons nationaux et international, un cercle grandissant d’États innovent en instaurant des cadres normatifs qui ne pénalisent plus l’usage et la détention de stupéfiants à des fins personnelles, à tout le moins en ce qui concerne le cannabis. Ces modèles de réforme, variés dans leur conception, reflètent les priorités distinctes des législateurs, qui découlent des contextes nationaux. Les résultats et les évaluations de ces initiatives encouragent à repenser l’encadrement des stupéfiants au-delà du tandem répression-abstinence.
 
 <!-- p. 258 -->
-<!-- entete-page: — 258 — -->
 
 \1.  Une diversité des modèles d’encadrement selon les objectifs poursuivis
 
@@ -5685,7 +5431,6 @@ Comme indiqué supra, la Convention de 1961 distingue les drogues illicites en q
 (1)  The Rise and decline of cannabis ProhibiTion. (2014). Available at : https://www.tni.org/files/download/rise_and_decline_ch1.pdf. (2)  Convention unique sur les stupéfiants, 1961, article 4 (c). (3)  Spillane, J. and McAllister, W.B. (2003). Keeping the lid on a century of drug regulation and control. Drug and Alcohol Dependence, [online] 70(3), pp. S5–S12. doi : https://doi.org/10.1016/s0376-8716(03)00096-6.
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 utilité pour la recherche médicale. Initialement classé parmi les drogues les plus addictives et dangereuses (à l’annexe 4 de la Convention Unique), le cannabis est partiellement déclassifié par un vote de la commission des Nations unies sur les drogues, le 2 décembre 2020 (1), qui ouvre la voie à la reconnaissance de ses bienfaits thérapeutiques dans les ordres juridiques nationaux.
 
@@ -5704,7 +5449,6 @@ Minnesota (1976), le Mississippi en 1978, etc. (6)  La Commission globale sur la
 chefs d’État et de gouvernement depuis 2011 dans la défense d’une approche globale des politiques relatives aux drogues. L’édition 2021 de leur rapport annuel s’intitule En finir avec la prohibition.
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 général, le monde se tourne vers le droit international pour soutenir la réalisation des aspirations fondamentales de l’humanité […]. Pourtant, s’agissant de politique en matière de drogues, le droit international lui-même porte une grande part de responsabilité dans l’incapacité du monde à traiter la consommation de drogues de manière rationnelle et humaine. En décidant arbitrairement de ce qui est légal et de ce qui ne l’est pas, sans procéder à une évaluation scientifique solide, et en imposant un modèle répressif universel, le droit international relatif aux drogues fait obstacle à une réforme indispensable ».
 
@@ -5721,7 +5465,6 @@ Entre 1996 et 1998, 12,8 personnes pour 1 000 habitants étaient des usagers pro
 Goulão - Zendo Project. [online] Zendo Project. Available at : https://zendoproject.org/bulletin/decriminalization-and-harm-reduction-in-portugal-an-interview-with-dr-joao-goulao/ [Accessed 8 Jan. 2025]. / https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3399-doc_num--explnum_id-32021-.pdf (4)  Rapport annuel sur l’état du phénomène de la drogue dans l’Union européenne, EMCDDA (2001).
 
 <!-- p. 261 -->
-<!-- entete-page: — 261 — -->
 
 particulièrement visible du fait des conséquences directes de « l’épidémie » d’héroïne (comme les décès par surdose dans l’espace public) qui touchait environ 1 % des 10 millions de Portugais (soit 100 000 personnes dépendantes à l’héroïne).
 
@@ -5740,7 +5483,6 @@ doi : https://doi.org/10.3917/psyt.281.0011. (4)  Gandilhon, M. (2017). Colorado
 Drogues, santé et société. Available at : https://drogues-sante-societe.ca/colorado-vs-uruguay-deux-modes-opposes-de-legalisation-du-cannabis
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 L’objectif affiché de la réforme consiste, d’une part, à consolider l’autorité de l’État (1) par l’éradication du « marché noir », la réduction de la violence et des trafics liés aux stupéfiants. D’autre part, il s’agit d’améliorer la situation sanitaire, par la réduction des risques associés à la consommation (du fait notamment de la popularité grandissante de la « pâte base », dérivée de la cocaïne) et grâce à un contrôle qualitatif et quantitatif des ventes de cannabis. Dans le processus uruguayen, l’enjeu démocratique de crédibilité de l’action des pouvoirs publics apparaît au moins aussi important que l’enjeu de santé publique. Dans une moindre mesure, la réforme emportait également la promotion d’un soft power normatif à destination des pays d’Amérique du Sud et du reste de la communauté internationale. L’Uruguay voulait donner l’exemple d’un contrôle efficace du cannabis par la légalisation, à rebours de la stratégie de « guerre contre la drogue » et de « militarisation de la lutte contre les trafics » (2) en vigueur dans les pays voisins.
 
@@ -5761,7 +5503,6 @@ doi : https://doi.org/10.3917/psyt.281.0011. (5)  ibid. (6)  Au 20 janvier 2025,
 [^11]: 11 679 autocultivateurs et 15 162 membres de 436 clubs.
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 La production, comme la distribution et les conditions du marché, sont strictement régulées par l’État qui s’appuie sur des structures de contrôle de l’application de la loi créées ex nihilo (des autorités autonomes ou rattachées au gouvernement). La plus importante de ces structures est l’IRRCA (Institut de régulation et de contrôle du cannabis), chargée de superviser le marché légal, tenir le registre national des consommateurs et de délivrer les licences de production et les semences autorisées. L’offre est ainsi limitée à quatre variétés de cannabis à teneur limitée en THC (au maximum 15 % (1)) et le prix du cannabis s’établit à 6,40 euros les 5 grammes (2).
 
@@ -5782,7 +5523,6 @@ https://www.radiofrance.fr/franceinter/podcasts/sous-les-radars/sous-les-radars-
 https://www.lemonde.fr/international/article/2020/02/07/l-uruguay-laboratoire-du-cannabis-libre_6028785_3210.html (3)  TIME (2016). A Brief History of Marijuana Law in America. [online] Available at : https://time.com/4298038/marijuana-history-in-america/.
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 Longtemps opposée à ces réformes, l’opinion publique américaine bascule en faveur de la légalisation entre 2010 et 2012 (1), au moment des premières légalisations, qui ne font pas l’objet de représailles fédérales, et d’un débat nourri sur l’efficacité de la « guerre contre la drogue » et ses implications sociales. La majorité des États ayant légalisé le cannabis ont adopté la réforme au moyen d’un référendum d’initiative populaire ou d’une loi soumise à référendum (pour 15 États) et les autres sous la forme d’un acte législatif voté par les Chambres des États (9 États).
 
@@ -5803,7 +5543,6 @@ Washington, de l’Oregon et de Californie. (5) OFDT (2023). La légalisation du
 https://www.ofdt.fr/sites/ofdt/files/2024-07/ofdt_tend159.pdf.
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 de santé publique et un modèle promouvant le développement économique, dont les logiques et les besoins entrent souvent en conflit.
 
@@ -5824,7 +5563,6 @@ Les municipalités disposent également de certaines prérogatives dans l’auto
 Washington, de l’Oregon et de Californie.
 
 <!-- p. 266 -->
-<!-- entete-page: — 266 — -->
 
 peut se traduire par un fort effet de concentration des points de vente dans certaines zones souvent plus pauvres et habitées par des « minorités » (1) (en Californie, 61 % des villes et comtés interdisent la vente sur leur territoire). La vente interpersonnelle est toujours interdite dans tous les États.
 
@@ -5843,7 +5581,6 @@ ASTRACAN sur la légalisation du cannabis dans les juridictions des États de Wa
 Los Angeles Times. Available at : https://www.latimes.com/politics/story/2024-09-30/california-cannabis-cafes-food-drink-consumption-lounges-law-ab1775-newsom-secondhand-smoke.
 
 <!-- p. 267 -->
-<!-- entete-page: — 267 — -->
 
 Le régime fiscal appliqué au cannabis est complexe et éclaté entre les taxes sur la production et la vente, les taxes locales et droits d’accise. La taxe d’accise est ainsi comprise entre 10 %, pour le Maine, et 37 % pour l’État de Washington (45,4 % de taxation cumulée), en passant par 15 % en Californie ou 17 % dans l’Oregon. Les recettes fiscales sont majoritairement fléchées vers des programmes d’intérêt public : d’abord vers le secteur éducatif (Californie, Colorado, Oregon, Nevada, Massachussetts), et dans une moindre mesure vers le financement de la régulation, l’entretien des bâtiments publics, le budget général et la santé publique (1).
 
@@ -5862,7 +5599,6 @@ Si le gouvernement fédéral est constitutionnellement compétent pour détermin
 (1)  OFDT (2021). La légalisation du cannabis aux États-Unis. [online] Available at : https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-6033-eisxio2b1.pdf (2) En vertu de la loi sur l’opium et les drogues narcotiques. (3) OFDT and UQAM (2020). La légalisation du cannabis au Canada. [online] Available at : https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-1731-ASTRACAN_UQAM_201015.pdf. (4)  Loi concernant le cannabis et modifiant la Loi réglementant certaines drogues et autres substances, le Code criminel et d’autres lois, sanctionnée le 21 juin 2018 (L.C. 2018, chapitre 16).
 
 <!-- p. 268 -->
-<!-- entete-page: — 268 — -->
 
 le plus restrictif du Canada (1), reposant sur un encadrement sévère des conditions de production et de distribution, et un monopole public de vente. L’objectif de la réforme est à la fois de protéger la santé des consommateurs, de prévenir l’initiation au cannabis et de stimuler le transfert des consommateurs vers le marché licite. Ce modèle québécois repose sur :
 
@@ -5889,7 +5625,6 @@ https://www.lapresse.ca/affaires/2024-11-14/la-sqdc-augmente-ses-benefices-et-se
 https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-1736-Rapport-Astracan-Colombie-Britannique.pdf.
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 à la plus forte prévalence d’usage de cannabis, caractérisée par une politique de tolérance des autorités et l’omniprésence de l’offre (sur les marchés « noir » et « gris »), l’objectif central de la réforme était d’engager la transition des usagers vers le marché légal. La stratégie de réforme sur le mode du « start low and go slow » (une approche pas à pas), guidée par un principe de précaution et une évaluation constante de la réforme, avait pour but de favoriser une restructuration complète du marché.
 
@@ -5904,7 +5639,6 @@ Le coût total de la licence de distribution la première année est de 9 000 do
 (1) OFDT - Observatoire français des drogues et des tendances addictives en France. (2023). La régulation du cannabis au Canada : études de cas. Bilan de la mise en œuvre de la légalisation du cannabis au Québec (2018-2022). (2)OFDT - Observatoire français des drogues et des tendances addictives en France. (2023). La régulation du cannabis au Canada : études de cas. La légalisation du cannabis en Colombie-Britannique : genèse, mise en œuvre et bilan (2018-2022). (3)  Gov.bc.ca. (2024). Cannabis - Province of British Columbia. [online] Available at : https://www2.gov.bc.ca/gov/content/safety/public-safety/cannabis [Accessed 20 Jan. 2025]. (4)  https://cannawholesalers.to/about-us/ du cannabis est circonscrite aux fleurs, joints, « edibles » et huiles. La promotion du cannabis est très encadrée, pour une meilleure protection des mineurs.
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 L’un des objectifs (non explicite) de la loi était aussi l’augmentation des recettes fiscales par le biais de trois sources : la taxe perçue sur les ventes de la Liquor Distribution Branch (distribution et vente au détail), la taxe provinciale sur les ventes et une part provinciale de la taxe d’accise fédérale. Les recettes fiscales pour les trois années suivant la légalisation étaient estimées à 200 millions de dollars canadiens en 2018, mais elles ont été réévaluées à 68 millions (soit trois fois de moins) (1).
 
@@ -5925,7 +5659,6 @@ Nytimes.com. Available at : https://www.nytimes.com/1994/05/03/world/german-cour
 [online] Süddeutsche.de. Available at : https://www.sueddeutsche.de/politik/cannabis-legalisierung-lauterbach-gesetz-erlaubt-1.6134047 commerciale (1). Deux modes d’approvisionnement sont en effet prévus par la loi (2) :  soit par l’« autoculture » de cannabis pouvant aller jusqu’à 3 plants et 50 grammes par personne, soit via l’adhésion à une communauté de cultivateurs (les « cannabis social clubs » ou clubs cannabiques). Ces derniers sont des coopératives et non des espaces de consommation. La deuxième phase de la légalisation a démarré le 1er juillet 2024, avec le lancement de la procédure d’autorisation des clubs cannabiques sur demande auprès des autorités. Ce lancement a rencontré des difficultés du fait de l’impréparation de l’administration (3).
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 Le modèle de légalisation allemand est dit partiel, car il confine la consommation et l’approvisionnement à la sphère privée (quoique le cannabis puisse être fumé dans certains espaces publics délimités (4)). La légalisation allemande n’implique donc pas l’instauration d’un marché légal de production, distribution et vente du cannabis « récréatif ». Les clubs cannabiques ne peuvent produire qu’à destination de leurs adhérents, dans la limite de 500 adhérents, ayant leur résidence habituelle en Allemagne, pour des quantités ne dépassant pas 25 grammes par jour et 50 grammes par mois par personne, en échange d’une cotisation, sans but lucratif. Ils sont aussi le lieu de vente des graines de cannabis à destination des autocultivateurs (qui n’ont pas besoin d’adhérer à un club pour en acheter) dans la limite de 7 graines par mois. L’adhésion d’une même personne à plus d’un club est interdite.
 
@@ -5942,7 +5675,6 @@ https://www.dw.com/en/german-cannabis-clubs-face-jungle-of-bureaucracy/a-6954676
 1er avril 2024, par Emmanuel Grasland. (6) Bundestag, FAQ (2024). https://www.bundesgesundheitsministerium.de/themen/cannabis/faq-cannabisgesetz
 
 <!-- p. 272 -->
-<!-- entete-page: — 272 — -->
 
 Le projet initialement envisagé, annoncé dans un document officiel du ministre fédéral de la Santé en 2022, visait à créer des boutiques spécialisées (1). Cette disposition n’a pas été retenue à la suite d’une évaluation volontaire de la législation réalisée par la Commission européenne à la demande du gouvernement allemand. Celle-ci a estimé que les droits international et européen interdisaient le commerce de la drogue (2).
 
@@ -5963,7 +5695,6 @@ Touteleurope.eu. Available at  : https://www.touteleurope.eu/societe/les-legisla
 European Law. [online] Available at : https://eucrim.eu/articles/legalize-it-opportunities-and-challenges-for-the-regulation-of-cannabis-under-european-law/#docx-to-html-fnref77  [Accessed 13 Jan. 2025].
 
 <!-- p. 273 -->
-<!-- entete-page: — 273 — -->
 
 particulier chez les jeunes, est par ailleurs restée à un niveau nettement inférieur à la moyenne européenne, voire décroît depuis 2001.
 
@@ -5986,7 +5717,6 @@ Cible de la réforme de 2001, la population des usagers problématiques des opio
 Available at : https://www.euda.europa.eu/publications/country-drug-reports/2019/portugal_en (4) Ibid.
 
 <!-- p. 274 -->
-<!-- entete-page: — 274 — -->
 
 Au-delà de ses résultats sanitaires, la réforme portugaise a conduit à un désengorgement immédiat des tribunaux et des prisons : les infractions à la législation sur les stupéfiants avaient justifié 3 829 incarcérations en 2000 mais seulement 1 862 en 2019 (soit une diminution de 51 %). En dépit du constat d’une diminution du nombre annuel de saisies (à l’exception du cannabis), et d’un accroissement de leur volume, il est difficile d’estimer l’effet de la dépénalisation sur le marché illégal.
 
@@ -6011,7 +5741,6 @@ https://www.statista.com/outlook/hmo/cannabis/recreational-cannabis/uruguay [Acc
 Available at : https://www.forbes.com/sites/dariosabaghi/2023/07/28/uruguay-marks-6-years-of-marijuana-sales-with-107-million-grams-sold/.
 
 <!-- p. 275 -->
-<!-- entete-page: — 275 — -->
 
 une capacité de production légale d’environ 7 tonnes, dont 5 tonnes à destination des pharmacies (1)). La difficulté à porter atteinte au marché noir s’explique, d’une part, par la capacité limitée de production d’un marché légal sous dimensionné (la pénurie d’approvisionnement détourne les usagers vers le marché illicite) et, d’autre part, par les difficultés de mise en œuvre du commerce légal de cannabis qui n’a pu opérer qu’à partir du 19 juillet 2017 (soit trois ans et demi après l’instauration de la loi) du fait de rigidités bureaucratiques et de réticences des pharmacies (2). En 2018, l’IRCCA estimait qu’un tiers seulement des consommateurs se fournissaient par des voies légales.
 
@@ -6032,7 +5761,6 @@ N° 12(4), pp.35–44. doi : https://doi.org/10.3917/secug.174.0035 . (2)  Les �
 https://www.forbes.com/sites/willyakowicz/2022/08/19/why-the-legal-cannabis-industry-needs-the-black-market/ . (4 )OFDT (2021). La légalisation du cannabis aux États-Unis. [online] Available at: https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3536-doc_num--explnum_id-31302-.pdf pour le tabac et 110 milliards pour la bière (1). En 2019, le secteur entretenait également 300 000 emplois à temps plein aux États-Unis selon l’OFDT.
 
 <!-- p. 276 -->
-<!-- entete-page: — 276 — -->
 
 En termes de recettes fiscales, les données disponibles ne permettent pas de dresser un tableau homogène des situations. Si certains États ont généré des revenus fiscaux importants après la réforme comme le Colorado (313 millions de dollars en 2022), l’Illinois (284 millions en 2022) ou l’État de Washington (484 millions en 2022), d’autres, à l’image de la Californie (712 millions en 2022, contre 1 milliard espéré annuellement), se situent en dessous des niveaux de revenus escomptés. En cumulé, le think tank américain Tax Foundation estime les revenus fiscaux du cannabis des États ayant légalisé à 3 milliards de dollars (2,9 milliards) en 2022 (2).
 
@@ -6051,7 +5779,6 @@ https://www.latimes.com/california/story/2022-09-22/california-legal-pot-measure
 at : https://www.lesechos.fr/industrie-services/conso-distribution/en-californie-la-legalisation-du-cannabis-est-un-echec-994342 [Accessed 13 Jan. 2025].
 
 <!-- p. 277 -->
-<!-- entete-page: — 277 — -->
 
 durable, quoique déclinante, de la part du marché noir qui captait 74 % de la demande en valeur en 2019 (1), et toujours 47 % en 2024.
 
@@ -6066,7 +5793,6 @@ Un autre effet de la légalisation, constaté dans l’État de Washington, a é
 (1)  Los Angeles Times (2019). California has the biggest legal marijuana market in the world. Its black market is even bigger. [online] Los Angeles Times. Available at : https://www.latimes.com/california/story/2019-08-14/californias-biggest-legal-marijuana-market (2)  En particulier ceux de l’enquête Astracan (2019-2023) coordonnée par l’OFDT2, une enquête en deux volets qui étudie les modalités et effets de la légalisation dans trois États américains et trois provinces canadiennes : https://ofdt.fr/pour-une-analyse-strategique-des-politiques-de-regulation-du-cannabis-astracan-1745 (3) OFDT (2021). La légalisation du cannabis aux États-Unis. [online] Available at : https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3536-doc_num--explnum_id-31302-.pdf (4)Aletraris L., Graves B.D., Ndung’u J.J. (2023) Assessing the impact of recreational cannabis legalization on cannabis use disorder and admissions to treatment in the United States. Current Addiction Reports, Vol. 10, n° 2, p. 198-209 (5) OFDT (2024). La légalisation du cannabis aux États-Unis résultats de l’enquête astracan [online] Available at : https://www.ofdt.fr/sites/ofdt/files/2024-12/rapport_astracan_washington_oregon_californie_2024.pdf
 
 <!-- p. 278 -->
-<!-- entete-page: — 278 — -->
 
 # d. Au Canada, des résultats qui divergent en fonction du modèle de légalisation retenu au niveau provincial
 
@@ -6089,7 +5815,6 @@ En termes de santé publique, la réforme de légalisation du cannabis a eu pour
 augmente-ses-benefices-et-ses-revenus.php [Accessed 13 Jan. 2025].
 
 <!-- p. 279 -->
-<!-- entete-page: — 279 — -->
 
 crû de 14 % entre 2018 et 2021 pour atteindre 32 % chez les personnes âgées de 19 ans et plus. La prévalence de l’usage chez les mineurs a fortement diminué : la part des 16-19 ans ayant consommé dans le mois écoulé a perdu 20 points entre 2019 et 2021 (de 53 % à 33 %). À la fin de l’année 2020, si le nombre de personnes ayant consommé du cannabis dans les trois derniers mois était d’une personne sur cinq dans la population autorisée au Canada, elle était d’une personne sur quatre en Colombie-Britannique (1).
 
@@ -6112,7 +5837,6 @@ https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-1736-Rapport-A
 Legalisierung. FAZ.NET. [online] doi : https://doi.org/10054938/1900x850/juni-2024-ein-polizist.jpg.webp%201000w.
 
 <!-- p. 280 -->
-<!-- entete-page: — 280 — -->
 
 en 2017, qui a déjà conduit à une augmentation très nette des prescriptions. En effet, les importations de cannabis médical ont crû de près de 50 % entre le premier et le second semestre 2024 (de 8 à 12 tonnes), après avoir augmenté de 40 % par rapport à 2023 (1), pour répondre à une demande en forte croissance soutenue par le développement de la prescription via télémédecine. Le profil moyen des patients – des hommes (à 87,7 %) relativement jeunes (36 ans) – laisse ainsi craindre un dévoiement de la procédure de prescription de cannabis médical pour approvisionner les usagers « récréatifs » (2).
 
@@ -6135,7 +5859,6 @@ Apotheker Zeitung. [online] Deutsche-apotheker-zeitung.de. Available at : https:
 Legalisierung. FAZ.NET. [online] doi : https://doi.org/10054938/1900x850/juni-2024-ein-polizist.jpg.webp%201000w
 
 <!-- p. 281 -->
-<!-- entete-page: — 281 — -->
 
 # a. Prendre acte de l’échec du tout répressif et des avancées scientifiques sur la nocivité des stupéfiants
 
@@ -6152,7 +5875,6 @@ Le discours de certains responsables politiques nationaux actuels, défenseurs d
 [online] Vol. 128(6), pp.1101–1122.
 
 <!-- p. 282 -->
-<!-- entete-page: — 282 — -->
 
 publique française, désormais majoritairement favorable à l’autorisation régulée de l’usage du cannabis (1).
 
@@ -6173,7 +5895,6 @@ Santé. (3)  Roques, B. « La Dangerosité des drogues : Mécanismes neurobiolog
 https://iris.who.int/handle/10665/251056 commencée jeune, poursuivie sur le long-terme, à haute fréquence ou à haute dose du cannabis. À court-terme, le risque principal de la consommation est l’intoxication (souvent liée à une surdose à l’initiation). Les consommateurs dépendants représentent entre 1 % et 2 % des usagers de cannabis dans les pays développés, et 0,5 % des consommateurs dans le monde.
 
 <!-- p. 283 -->
-<!-- entete-page: — 283 — -->
 
 Par ailleurs, une étude, publiée en 2023 dans la revue Psychological medecine, identifie, en dépit d’une hausse de la consommation générale, un impact très limité de la légalisation du cannabis « récréatif » aux États-Unis sur une série de résultats psychiatriques et psychosociaux, comme la dépendance aux stupéfiants ou le développement de troubles de la personnalité (1).
 
@@ -6192,7 +5913,6 @@ American Journal of Psychiatry, [online] 179(5), pp.362–374. doi : https://doi
 et environnemental.
 
 <!-- p. 284 -->
-<!-- entete-page: — 284 — -->
 
 « acculturation large et dépassionnée [de la population aux] enjeux soulevés par un nouvel encadrement du cannabis » (1).
 
@@ -6235,7 +5955,6 @@ Finalement, dans l’éventualité d’un abandon de la prohibition à l’égar
 (1)  Ibid.
 
 <!-- p. 285 -->
-<!-- entete-page: — 285 — -->
 
 etc.), ce qui aidera au calibrage le plus fin des paramètres d’une telle réforme, indispensable prérequis de sa réussite.
 
@@ -6254,7 +5973,6 @@ Il s’agit donc d’aligner la réflexion politique avec l’opinion publique e
 IFOPhttps://www.ifop.com/publication/les-francais-et-le-cannabis-la-longue-marche-de-lopinion-vers-la-depenalisation-2/.
 
 <!-- p. 286 -->
-<!-- entete-page: — 286 — -->
 
 Si la parole de personnalités issues de la société civile favorables à la légalisation du cannabis est ancienne – par exemple, l’« Appel du 18 joint » le 18 juin 1976 en Une de Libération (1) – elle est secondée, depuis quelques années, par l’expression de responsables politiques locaux. La question des drogues est centrale dans de nombreuses problématiques locales, relatives à la sécurité et la violence urbaines ou au devenir des zones de trafics. Quelques années après la tribune de trois maires appartenant au parti Les Républicains (Gil Avérous, Boris Ravignon et Arnaud Robinet) pour légaliser la consommation de cannabis parue le 26 septembre 2020 (2) dans la presse, le maire Écologiste de Grenoble (3) (Éric Piolle) a appelé à un référendum national portant sur la légalisation du cannabis et les maires écologistes de Bègles (4) (Clément Rossignol-Puech) et Strasbourg (5) (Jeanne Barseghian) ont manifesté leur souhait respectif de mettre en place une expérimentation locale de production et commerce de cannabis à destination des résidents locaux.
 
@@ -6275,7 +5993,6 @@ réglementation et à l’impact des différents usages du cannabis, déposé le
 [^15]: 15 octobre 2023 par Eva Fonteneau.. (5) Libération et AFP. « Strasbourg aimerait légaliser la consommation du cannabis, comme en Allemagne »,
 
 <!-- p. 287 -->
-<!-- entete-page: — 287 — -->
 
 publiques : les think tanks Terra Nova (1) et Génération Libre (2) ou encore le Conseil d’analyse économique (CAE) (3), qui proposent de mettre en place un marché légal et régulé du cannabis.
 
@@ -6294,7 +6011,6 @@ Comme indiqué supra, la France appartient aux pays à la plus forte prévalence
 (1)  Terra Nova (2014). Cannabis : Réguler le marché pour sortir de l’impasse https://tnova.fr/economie- social/finances-macro-economie/cannabis-reguler-le-marche-pour-sortir-de-limpasse/. (2)  Generation Libre. (2021). Pour un marché libre du cannabis en France – GenerationLibre https://www.generationlibre.eu/pour-un-marche-libre-du-cannabis-en-france/ (3)  CAE (2019). Cannabis : comment reprendre le contrôle ? https://www.cae-eco.fr/staticfiles/pdf/cae- note052.pdf. (4)  EUDA (2024). Cannabis – the current situation in Europe (European Drug Report 2024) | www.euda.europa.eu. [online] European Drug Report 2024. Available at : https://www.euda.europa.eu/publications/european-drug-report/2024/cannabis_en#edr24-cannabis-figure-2.2.
 
 <!-- p. 288 -->
-<!-- entete-page: — 288 — -->
 
 Les jeunes Français comptent aussi parmi les plus grands usagers de cannabis, puisque 19,2 % des 15-34 ans en avaient consommé en 2021 et que, à l’âge de 17 ans, trois jeunes sur dix l’ont déjà expérimenté (1). Parmi les tendances les plus notables, on peut relever qu’en dépit de l’augmentation du nombre d’expérimentateurs dans la population depuis dix ans, la part des usagers annuels est stable quoique située à un niveau élevé (entre 10,5 % et 11 %). Traditionnellement plus élevée que chez les consommateurs adultes, la part des usagers problématiques parmi les consommateurs âgés de 17 ans est, elle, en net recul depuis 2014 (avec une diminution de 44 % entre 2014 et 2023).
 
@@ -6309,7 +6025,6 @@ Face au double objectif de santé et d’ordre publics, la création d’un sect
 https://www.ofdt.fr/sites/ofdt/files/2025-01/dacc_2024.pdf
 
 <!-- p. 289 -->
-<!-- entete-page: — 289 — -->
 
 Recommandation n° 44 : donner comme priorités à la réforme la réduction des risques pour les consommateurs et le transfert des usagers du marché illégal vers le marché légal.
 
@@ -6332,7 +6047,6 @@ Nytimes.com. Available at : https://www.nytimes.com/2016/07/15/science/how-much-
 Économie & prévision, [online] n° 213(1), pp.19–39. doi : https://doi.org/10.3917/ecop.213.0019.
 
 <!-- p. 290 -->
-<!-- entete-page: — 290 — -->
 
 champignons hallucinogènes, l’héroïne et autres amphétamines a plus que doublé dans la population entre 2014 et 2023 (1). Vos Rapporteurs suggèrent une dépénalisation simple de leur usage et leur détention afin de concentrer l’action répressive sur les trafiquants. Ils suggèrent de fixer un seuil de 3 grammes autorisés pour l’ensemble de ces substances.
 
@@ -6357,7 +6071,6 @@ Afin d’assurer le pilotage de la réforme et une régulation centralisée de l
 2014 à 3,9 % en 2023.
 
 <!-- p. 291 -->
-<!-- entete-page: — 291 — -->
 
 Rapporteurs suggèrent la création d’une autorité administrative indépendante ad hoc. Suivant une proposition du think tank Terra Nova (1), cette autorité pourrait être créée sur le modèle de l’actuelle Autorité nationale des Jeux, ANJ (ex-ARJEL, Autorité de régulation des jeux en ligne), chargée de la régulation des paris sportifs, des jeux d’argent et de hasard par la loi n° 2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne qui a ouvert à la concurrence – en même temps qu’elle a légalisé – le secteur des jeux en ligne. Le pari du législateur était d’assécher l’offre illégale, en faisant venir une majorité des joueurs vers les sites légaux, et de réduire les pratiques problématiques par le biais de cette offre légale. Une logique identique, axée sur la santé publique, doit prévaloir lors de la légalisation du cannabis.
 
@@ -6372,7 +6085,6 @@ Son conseil de direction pourrait être constitué de neuf membres nommés pour 
 https://tnova.fr/site/assets/files/11796/04102016_controler_le_march_l_galis_du_cannabis_en_france.pdf? 10xug
 
 <!-- p. 292 -->
-<!-- entete-page: — 292 — -->
 
 # e. La production confiée à des exploitants certifiés : la création d’une « filière française » du cannabis
 
@@ -6389,7 +6101,6 @@ Au regard des expériences étrangères, notamment du scénario uruguayen, vos d
 Afin de diversifier les modes d’approvisionnement, la culture privée pourra être autorisée. Les rapporteurs divergent toutefois sur l’étendue de cette autorisation. Si pour le co-rapporteur Ludovic Mendes elle doit être largement ouverte, autorisée tant sous la forme des coopératives agricoles à adhésion restreinte – les « clubs cannabiques » qui existent déjà illégalement en France, mais pourraient se diffuser comme en Allemagne, en Uruguay, ou en Espagne – que sur le mode de l’autoculture domestique, le co-rapporteur Antoine Léaument ne retient que le second mode de production privée.
 
 <!-- p. 293 -->
-<!-- entete-page: — 293 — -->
 
 Les « clubs cannabiques », parce qu’ils rassemblent des cultivateurs et non de simples consommateurs, présentent l’avantage de responsabiliser leurs membres en intégrant une dimension d’éducation et de prévention par les pairs. Si cette option est retenue, ils devront présenter un but non lucratif, recevoir une autorisation des pouvoirs publics et leurs membres devront être inscrits sur un registre national tenu par l’ARCAN. De même, les autocultivateurs seront limités dans le nombre de plants qu’ils pourront entretenir (4 plants par personne, par an), inscrits dans un registre national et ne pourront pas destiner leur production à la vente ou à toute autre personne qu’eux-mêmes. Il est notable que, selon l’OFDT, 7,2 % des usagers produisent déjà leur propre consommation en France (1).
 
@@ -6408,7 +6119,6 @@ Dans un souci de compétitivité et d’accessibilité de l’offre légale, le 
 (1)  https://www.ofdt.fr/cannabis-resine-herbe-huile-cbd-synthese-des-connaissances-1724 commerçants détenant une licence professionnelle. Le modèle des pharmacies est celui mis en place en Uruguay où, depuis 2017, un réseau de 40 pharmacies adhérentes (1) assure l’écoulement de la production légale.
 
 <!-- p. 294 -->
-<!-- entete-page: — 294 — -->
 
 Vos Rapporteurs considèrent qu’une licence professionnelle dont l’attribution n’est pas limitée à des boutiques autonomes spécialisées mais peut être ouverte à des commerces réglementés (comme les débitants de tabac) favorise l’accessibilité de l’offre et la consommation croisée : à ce titre, ce n’est donc pas souhaitable.
 
@@ -6421,7 +6131,6 @@ Dans le modèle de légalisation confiée au secteur privé proposé par le co-r
 (1)  IRCCA (2025). https://ircca.gub.uy/.
 
 <!-- p. 295 -->
-<!-- entete-page: — 295 — -->
 
 comportementale en calquant la fiscalité applicable au tabac (1) sur le cannabis. Dans le modèle de légalisation reposant sur un monopole public du co-rapporteur Antoine Léaument, le prix du gramme d’herbe de cannabis sera déterminé par les pouvoirs publics. Il ne devra pas être moins élevé que le prix d’une cigarette ou d’un gramme de tabac à rouler, tout en s’alignant sur le prix du marché illégal. Ce doit être un prix d’éviction, viable pour les acteurs du nouveau marché, qui peut se situer entre un plafond correspondant à l’actuel prix du gramme de cannabis sur le marché illégal (environ 10 euros en 2025 (2)) et un prix plancher correspondant au coût estimé de production d’un gramme de cannabis (inférieur à 1 euro (3)). Vos Rapporteurs suggèrent de prévoir, dans un premier temps, un prix inférieur à 5 euros le gramme, pour concurrencer efficacement le marché illégal. En conciliant taxes, impositions et rémunération du producteur, le gramme de cannabis pourra se situer, à terme, entre 7 euros (proposition du CESE en janvier 2023) et 9 euros (proposition du CAE en juin 2019).
 
@@ -6440,7 +6149,6 @@ https://www.ofdt.fr/actualite/l-offre-de-stupefiants-en-france-en-2023-2485. (3)
 at : https://www.generationlibre.eu/pour-un-marche-libre-du-cannabis-en-france/ fiscales et entre 250 et 530 millions de cotisations sociales annuelles (pour un marché de 500 tonnes). Cette dernière évaluation semble toutefois difficilement compatible avec une valorisation du marché illégal de cannabis située à environ 1,2 milliard d’euros en France (1).
 
 <!-- p. 296 -->
-<!-- entete-page: — 296 — -->
 
 En sus des politiques de prévention de la consommation et de traitement des personnes dépendantes, l’affectation d’une partie des recettes fiscales devra avoir pour objectif de ne pas paupériser la population dans les actuelles zones de trafic, dont une partie vit des subsides du marché illégal du cannabis. Il est estimé que le marché du cannabis emploierait environ 200 000 personnes en France (2).
 
@@ -6475,7 +6183,6 @@ Ils se rejoignent sur la nécessité de ne pas faire de la rentabilité économi
 Louise Couvelaire.
 
 <!-- p. 297 -->
-<!-- entete-page: — 297 — -->
 
 - en interdisant la publicité autour des produits à base de cannabis ;
 
@@ -6498,7 +6205,6 @@ Ils divergent cependant :
 - sur les restrictions à la consommation dans l’espace public : Ludovic Mendes souhaite restreindre la consommation à l’espace privé, quand Antoine Léaument propose d’interdire la consommation dans certains espaces publics spécifiques, en appliquant au cannabis les règles en vigueur pour le tabac.
 
 <!-- p. 299 -->
-<!-- entete-page: — 299 — -->
 
 # CONCLUSION
 
@@ -6519,7 +6225,6 @@ Trop souvent oubliée dans le débat public, la prévention de la consommation d
 Le courage politique commande de traiter enfin le sujet de la consommation, sans complaisance ni démagogie, en s’appuyant sur la réalité : les politiques stigmatisantes à l’égard des consommateurs ont fait la preuve de leur inefficacité dès lors qu’elles n’ont pas empêché l’augmentation de la consommation ni mis un terme à l’accentuation de la menace que le trafic fait peser sur la sécurité et l’ordre public.
 
 <!-- p. 300 -->
-<!-- entete-page: — 300 — -->
 
 Vos Rapporteurs ont souhaité explorer l’ensemble des pistes de réflexion qui leur ont été soumises et comparer toutes les politiques publiques pouvant avoir un réel effet sur l’ampleur du trafic pour en mesurer l’efficacité, sans préjugés ni opinions préconçues.
 
@@ -6528,7 +6233,6 @@ Les recommandations qu’ils formulent sont le reflet de la stratégie globale q
 Ils formulent le vœu que ce rapport marquera un tournant dans l’approche de la lutte contre le trafic et permettra de guider les réflexions à venir sur les initiatives législatives qui s’annoncent en la matière.
 
 <!-- p. 301 -->
-<!-- entete-page: — 301 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -6539,7 +6243,6 @@ Ces débats ne font pas l’objet d’un compte rendu. Ils sont accessibles sur 
 # https://assnat.fr/IXNwrR.
 
 <!-- p. 303 -->
-<!-- entete-page: — 303 — -->
 
 # LISTE DES RECOMMANDATIONS DE LA MISSION
 
@@ -6557,7 +6260,6 @@ Recommandation n° 1 : adapter la position de la France dans les instances inter
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: — 304 — -->
 
 # Recommandation n° 5 : décharger l’OFAST du traitement des « mules in corpore »
 
@@ -6581,7 +6283,6 @@ Au sein des aéroports particulièrement concernés par l’importation in corpo
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: — 305 — -->
 
 # Recommandation n° 2 de M. Ludovic Mendes : étendre l’application des pouvoirs spéciaux d’enquête et de surveillance aux infractions de corruption d’agents privés
 
@@ -6600,7 +6301,6 @@ Définir le contenu obligatoire des plans de sûreté des ports en prévoyant d�
 Créer un système d’alerte centralisé à l’échelle nationale offrant la possibilité à toute personne de signaler des activités suspectes au sein des ports, y compris les concernant eux-mêmes directement ou indirectement.
 
 <!-- p. 306 -->
-<!-- entete-page: — 306 — -->
 
 # Recommandation n° 11 : concevoir un plan ambitieux de formation et de sensibilisation au risque de corruption à destination de l’ensemble des acteurs
 
@@ -6616,7 +6316,6 @@ Renforcer les actions de formation et de sensibilisation au risque de corruption
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: — 307 — -->
 
 # Recommandation n° 14 : encourager le développement des programmes de renforcement des compétences psychosociales et investir dans ces initiatives
 
@@ -6632,7 +6331,6 @@ Dans le cadre de la politique de prévention de la consommation de produits stup
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: — 308 — -->
 
 # - Sur la gestion des sources et le renseignement criminel
 
@@ -6649,7 +6347,6 @@ Dans le cadre de la politique de prévention de la consommation de produits stup
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: — 309 — -->
 
 # Recommandation n° 23 : préciser le champ d’application du délit d’administration d’une plateforme en ligne pour permettre la cession de produits illicites
 
@@ -6667,7 +6364,6 @@ Clarifier le champ d’application du délit d’administration illicite d’une
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: — 310 — -->
 
 <!-- tableau id=p310-t088 pages=310 -->
 - **Titre** : Recommandation n° 30 : renforcer les effectifs alloués aux JIRS et à la
@@ -6684,7 +6380,6 @@ Clarifier le champ d’application du délit d’administration illicite d’une
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: — 311 — -->
 
 <!-- tableau id=p311-t088 pages=311 -->
 - **Titre** : Recommandation n° 5 de M. Antoine Léaument : renforcer les effectifs des
@@ -6706,7 +6401,6 @@ Recommandation n° 6 de M. Ludovic Mendes : prévoir qu’une demande de mise en
 Recommandation n° 7 de M. Ludovic Mendes : prévoir une seule voie d’entrée possible pour que les avocats déposent une demande de mise en liberté, par déclaration au greffe, et imposer un formulaire unique à compléter sous peine d’irrecevabilité.
 
 <!-- p. 312 -->
-<!-- entete-page: — 312 — -->
 
 <!-- tableau id=p312-t088 pages=312 -->
 - **Titre** : Recommandation n° 41 : recruter des magistrats pour renforcer les effectifs des
@@ -6722,7 +6416,6 @@ Recommandation n° 7 de M. Ludovic Mendes : prévoir une seule voie d’entrée 
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: — 313 — -->
 
 Recommandation n° 45 : s’inspirer de la réforme portugaise et dépénaliser l’usage simple de stupéfiants en y associant une politique ambitieuse de prévention de la consommation et de soin de la dépendance.
 
@@ -6731,7 +6424,6 @@ Recommandation n° 10 de M. Mendes : appliquer l’amende forfaitaire délictuel
 Recommandation n° 46 : légaliser l’usage et la détention du cannabis à des fins personnelles selon un modèle étroitement régulé par l’État ou une agence spécialisée.
 
 <!-- p. 315 -->
-<!-- entete-page: — 315 — -->
 
 # PERSONNES ENTENDUES ET CONTRIBUTIONS ÉCRITES
 
@@ -6782,7 +6474,6 @@ d’instruction JIRS/JUNALCO
  Mme Vanessa Bousardo, vice-bâtonnière
 
 <!-- p. 316 -->
-<!-- entete-page: — 316 — -->
 
 # Jeudi 21 novembre 2024
 
@@ -6845,7 +6536,6 @@ criminalité organisée
  M. Samuel Afchain, premier vice-procureur chef de la section JIRS éco-fi
 
 <!-- p. 317 -->
-<!-- entete-page: — 317 — -->
 
  M. Gaël Candela, vice-président en charge de l’instruction
 
@@ -6902,7 +6592,6 @@ organisée
 coordination
 
 <!-- p. 318 -->
-<!-- entete-page: — 318 — -->
 
 # Jeudi 5 décembre 2024
 
@@ -6949,7 +6638,6 @@ Commission européenne en France
 - Général de corps d’armée Olivier Kim, commandant de la région de gendarmerie Grand Est
 
 <!-- p. 319 -->
-<!-- entete-page: — 319 — -->
 
 # CONTRIBUTIONS ÉCRITES
 
@@ -6996,7 +6684,6 @@ Commission européenne en France
 - Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA)
 
 <!-- p. 320 -->
-<!-- entete-page: — 320 — -->
 
 - Observatoire français des drogues et des tendances addictives (OFDT)
 
@@ -7043,7 +6730,6 @@ Commission européenne en France
 - Syndicat des cadres de la sécurité intérieure (SCSI)
 
 <!-- p. 321 -->
-<!-- entete-page: — 321 — -->
 
 # DÉPLACEMENTS
 
@@ -7104,7 +6790,6 @@ frontières
  Mme Sophie Charles, maire de Saint-Laurent-du-Maroni
 
 <!-- p. 322 -->
-<!-- entete-page: — 322 — -->
 
  M. Antoine Poussier, préfet de Guyane
 

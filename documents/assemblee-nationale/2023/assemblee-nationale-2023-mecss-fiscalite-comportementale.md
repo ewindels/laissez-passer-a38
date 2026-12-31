@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 Mission d’évaluation et de contrôle des lois de financement de la sécurité sociale
 
@@ -43,7 +42,6 @@ Préalablement à l’audition des administrations centrales en commission, les 
 (2) CJUE, arrêt du 13 mars 2019, C-195/18. En France, s’y ajoutent les jus de fruits et de légumes (article L. 114-4 du code des impositions sur les biens et services).
 
 <!-- p. 2 -->
-<!-- entete-page: — 2 — -->
 
 volumique acquis excède 1,2 % en volume ou 0,5 % pour les bières de malt (1) et mélanges de bières de malt et de boissons non alcooliques. La fiscalité appliquée aux boissons est également très encadrée par le droit de l’Union européenne (2).
 
@@ -78,7 +76,6 @@ Exemptées d’accise, les boissons ne contenant pas d’alcool sont soumises à
 (8) Article 1613 quater II 1° du code général des impôts.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 de laboratoire) et l’autre frappant les boissons ou jus de fruits ou de légumes contenant des édulcorants de synthèse ;
 
@@ -103,7 +100,6 @@ Ces rendements importants sont portés par des assiettes fiscales particulièrem
 (2) Article 1582 du code général des impôts.
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 VARIATION DES ASSIETTES FISCALES DES DIFFÉRENTES TAXES APPLIQUÉES AUX BOISSONS
 
@@ -128,7 +124,6 @@ En 2021, 6 millions d’hectolitres d’alcool pur avaient été mis en vente en
 (2) https://www.ofdt.fr/BDD/publications/docs/TabAlcool2021.pdf
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 On constate toutefois une baisse continue de la consommation d’alcool chez les adolescents de 17 ans : en 2022, 59 % des jeunes de 17 ans déclarent un usage de l’alcool au cours du mois, contre 66 % en 2017 et 79 % en 2000. L’âge de première expérimentation tend également à baisser, tout comme la proportion de jeunes en ayant une consommation quotidienne.
 
@@ -153,7 +148,6 @@ Quarante-cinq États, villes ou régions dans le monde ont mis en place une « t
 0cdb-4ccb-95ec-0a01434e1f34
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 # une consommation des boissons sucrées inférieure à 250 millilitres par jour (1). Or, les rapporteurs constatent une augmentation continue de la proportion de sodas et autres boissons non alcoolisées dans la structure de la dépense de consommation des ménages.
 
@@ -174,7 +168,6 @@ Au total, selon l’UFC-Que Choisir (3), pour un soda à 100 grammes de sucre pa
 [^54]: 54 ans vivant en France », étude Esteban 2014-2016, volet nutrition – surveillance épidémiologique, janvier 2019.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # III. LES PISTES D’AMÉLIORATION : RENFORCER ET RÉVISER LA TAXATION SUR LES BOISSONS
 
@@ -199,7 +192,6 @@ La France se caractérise par des droits d’accise sur l’alcool dont les taux
 (6) La France a le plus faible niveau de taxation du vin en 2019 dans l’Union européenne.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 DROITS D’ACCISE AJUSTÉS SUR LA PARITÉ DES POUVOIRS D’ACHAT, PAR UNITÉ STANDARD
 
@@ -222,7 +214,6 @@ En outre, la contribution fiscale de chaque type de boisson alcoolique ne reflè
 (4) Fabrice Etilé, « Effets économiques et épidémiologiques de politiques de prix des boissons alcoolisées », août 2022.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 <!-- tableau id=p009-t110 pages=9 -->
 - **Titre** : particulièrement régressive, les ménages aisés achetant relativement plus de vin et des produits de meilleure qualité, moins taxés.
@@ -259,7 +250,6 @@ Jugée potentiellement compatible avec le droit de l’Union européenne (6), ce
 [^23]: 23 décembre 2015.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 En France, le rapport remis à la Mildeca montre les multiples avantages d’une telle politique. Pour un prix minimal de 0,5 euro par verre standard, on constaterait une diminution de 15 % des volumes achetés par les ménages (contre 10 % en cas d’augmentation de la fiscalité), une concentration du bénéfice pour les plus gros consommateurs, une augmentation du profit des producteurs indépendants de vins tranquilles (+ 39 %) au détriment des industriels et distributeurs (– 39%) et une réduction de 22 % de la mortalité par cancer attribuable à l’alcool (contre 16 % en cas d’augmentation de la fiscalité). Au total, la stratégie interministérielle 2023-2027 fait clairement état du fait que « la politique de prix minimum a une meilleure efficacité que les scénarios de réformes des droits spécifiques (...) Une telle mesure est la plus à même à réaliser les objectifs de santé publique poursuivis ».
 
@@ -282,7 +272,6 @@ Adams, Steven Cummins, Tarra Penney, Martin White, « Impact of the announcement
 (4) Jean Adams, David Pell, Tarra L Penney, David Hammond, Lana Vanderlee, Martin White, « Public acceptability of the UK Soft Drinks Industry Levy : repeat cross-sectional analysis of the International Food Policy Study (2017-2019) », BMJ Open, 24 septembre 2021.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 COMPARAISON DES TAXES SUR LES BOISSONS SUCRÉES EN FRANCE ET AU ROYAUME-UNI
 

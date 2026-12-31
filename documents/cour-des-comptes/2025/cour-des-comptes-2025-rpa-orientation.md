@@ -26,14 +26,12 @@ L’orientation au collège et au lycée s’inscrit au cœur du système éduca
 Le présent chapitre s’est appuyé sur les nombreux travaux de recherche et rapports existants, des entretiens avec les divers acteurs publics et privés, une enquête de terrain dans les Hauts-de-France, en Nouvelle Aquitaine et dans le canton de Berne (Suisse). Il a bénéficié des résultats d’une enquête d’opinion lancée en mai 2024 par la Cour auprès d’un échantillon représentatif de jeunes âgés de 15 à 25 ans. Il examine dans un premier temps les enjeux et résultats (I), puis l’organisation et les conditions de mise en œuvre de l’orientation. La Cour estime à 8 000 équivalents-temps-plein et 400 M€ les moyens publics mobilisés pour cette politique (II).
 
 <!-- p. 3 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Les enjeux, individuels et collectifs, de l’orientation sont majeurs. Ils portent non seulement sur l’équité, afin de dépasser différents déterminismes, sociaux, de genre, de territoires, mais aussi, au plan économique, sur la réponse aux besoins de compétences du marché de l’emploi et de la société en général.
 
 La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a établi une compétence partagée sur l’information à l’orientation entre les régions académiques et les régions, et conduit à une réorganisation de l’Office national d’information sur les enseignements et les professions (Onisep). Mais le texte de la loi ne permet pas d’aboutir à une situation claire. De multiples acteurs, publics et privés, ont émergé et jouent un rôle croissant. Les jeunes et leurs parents sont parfois en manque de repères face à une offre de formation foisonnante, aux règles du jeu opaques et instables.
 
 <!-- p. 4 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 # Chiffres clés
 
@@ -62,7 +60,6 @@ des bacheliers qui poursuivent leurs études regrettent leur choix d’inscripti
 # 1 147 élèves par psychologue de l’Éducation nationale
 
 <!-- p. 5 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 ## I. Des enjeux importants puissamment
 
@@ -77,7 +74,6 @@ Le processus d’orientation comprend deux grandes phases, l’information et l�
 \1.  Sondage Credoc 2018 : 80 % des jeunes ont évoqué la question avec leurs parents et, pour 52 %, ces derniers ont été leur principal interlocuteur. Baromètre annuel Parcoursup 2023 : 75 % des candidats ont travaillé leur projet d’orientation avec leurs proches.
 
 <!-- p. 6 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 ##### SCHÉMA N° 1 | Processus d’orientation
 
@@ -120,7 +116,6 @@ De nombreuses études attestent d’une forte segmentation sociale et genrée lo
 \2.  L’indice de position sociale (IPS) est de 110,3 en lycée général et technologique contre 84,5 en lycée professionnel dans le secteur public et de 121,6 contre 95,7 dans le secteur privé.
 
 <!-- p. 7 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 niveau scolaire, lui-même fortement corrélé à l’origine sociale. En 2022, 45 % des enfants d’inactifs et 26 % des enfants de ménages ouvriers étaient en difficulté, contre 5 % des enfants de cadres supérieurs ; le constat est le même en mathéma-tiques. La forte corrélation entre les résultats des élèves et leur milieu social, mise en évidence par les enquêtes PISA (programme international de mesure des acquis des élèves à quinze ans) commence dès l’enseignement primaire3. Le niveau des acquis en sixième, mesuré par les résultats aux évaluations, se révèle prédictif du devenir des élèves. L’orientation est ainsi largement déterminée à la fin de l’école primaire. La qualité de l’enseignement constitue donc une condition première pour accroître les chances de chacun de choisir son orientation.
 
@@ -135,7 +130,6 @@ Pour les élèves orientés vers la seconde générale et technologique, la hié
 \3.  Rapport de la Cour sur l’enseignement primaire (publication début 2025). 4.  France Stratégie, Poids du destin : force des héritages et parcours-scolaires, septembre 2023. 5.  En 2022 : 34,2% de demandes, 36,7% de décisions pour la voie professionnelle, bac pro et CAP.
 
 <!-- p. 8 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 ##### GRAPHIQUE N° 1 | Part des jeunes issus de milieux favorisés ou très favorisés dans la voie générale et technologique (en %)
 
@@ -216,7 +210,6 @@ Seconde GT Seconde Professionnelle CAP
 Source : DEPP, NI 23-40
 
 <!-- p. 9 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Ainsi, le choix fréquent de la voie professionnelle par les élèves du « monde rural éloigné et des bourgs » est en partie lié au fait que la population défavorisée y est proportionnellement plus importante et aux difficultés de mobilité qu’elle rencontre. Cependant ces choix semblent aussi traduire un attachement et une volonté d’insertion sur le marché local du travail. En effet, le niveau de satisfaction des jeunes concernant leur affectation au lycée (85 %) est similaire quelle que soit la taille de l’agglomération dans laquelle ils résident (inférieure ou supérieure à 20 000 habitants)6.
 
@@ -237,7 +230,6 @@ Il n’existe pas à ce jour d’évaluation de ce dispositif. Un effet a cepend
 \8.  Source : projet annuel de performances (PAP) 2024 du programme 231 Vie étudiante. Un appel à projets doté de 195 000 € a été lancé en mai 2024 pour observer les pratiques des acteurs et les mesures mises en œuvre.
 
 <!-- p. 10 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 ### B. Favoriser la mixité de genre
 
@@ -284,7 +276,6 @@ De nombreuses actions sont mises en place au niveau national et académique pou
 \10.  Baromètre Jeunesse DJEPVA-CREDOC 2018. 11.  Cf. Clémence Péronnet, La bosse des maths n’existe pas, 2021. 12.  DEPP NI 24-06.
 
 <!-- p. 11 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 ### C. Présenter la diversité des métiers et valoriser
 
@@ -336,7 +327,6 @@ Source : état de l’école 2024 ; DEPP, systèmes d’information des minist
 \13.  IGESR, La découverte des métiers au collège, mai 2024.
 
 <!-- p. 12 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 La part des élèves inscrits en voie professionnelle a diminué, passant de 38 % en 2007 à 32 % en 202214. En revanche, les demandes des familles pour une formation professionnelle après la troisième ont augmenté, passant de 32,5 % de l’ensemble des demandes en 2020 à 36,2 % en 2024. Cette évolution semble témoigner de réels progrès dans la valorisation de la voie professionnelle.
 
@@ -351,7 +341,6 @@ Par ailleurs, la différence de vocation qui existait initialement entre la voie
 \14.  27 % en lycée et 5 % en apprentissage. 15.  Cour des comptes, Référé sur le lycée professionnel, 10 janvier 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 ##### En Suisse, une formation professionnelle valorisée socialement
 
@@ -366,7 +355,6 @@ La proportion d’élèves sortis du secondaire sans diplôme autre que le dipl�
 Leur taux d’emploi, un à quatre ans après la sortie de formation initiale, n’est que de 33 %.
 
 <!-- p. 14 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 ##### GRAPHIQUE N° 5 | Situation d’activité des jeunes sortis de formation initiale depuis un à quatre ans, selon le diplôme, en 2023 (en %)
 
@@ -439,7 +427,6 @@ Plusieurs études récentes16 ont mis en lumière la diversité des profils des 
 \16. Réussir l’inclusion économique des NEETS 2021, CESER Pays de la Loire, décrochage 2023. Enquête réalisée par la fondation AlphaOmega auprès de 2 100 jeunes de 16 à 18 ans (janvier 2023) qui ont rompu leur parcours scolaire ; Pierre Cahuc « Quelles politiques pour l’emploi des jeunes ? », 2023. 17. Cour des comptes, La formation en alternance, rapport public thématique, juin 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Il convient par ailleurs de noter qu’une sortie du système scolaire avec le seul bac général ou technologique conduit à un taux d’emploi un à quatre ans après la sortie de 58 %, très inférieur à celui des diplômés du bac professionnel (74 %), et traduit une réflexion inaboutie des intéressés sur leur orientation.
 
@@ -460,7 +447,6 @@ Pourtant, l’information est aujourd’hui largement disponible et les lycéens
 \18.  Enquête réalisée pour la Cour des comptes auprès de 1 011 jeunes Français de 15 à 25 ans, mai 2024. 19.  Résultats convergents avec l’étude réalisée par la région académique de Nouvelle Aquitaine auprès des étudiants : « avec le recul, 21 % choisiraient une orientation différente, pour 65 % d’entre eux un cursus dans un autre domaine et pour 12 % en apprentissage ». Cf. également le chapitre sur la prévention de l’échec au premier cycle universitaire.
 
 <!-- p. 16 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 <!-- tableau id=p016-t058 pages=16 -->
 |  |  |
@@ -507,7 +493,6 @@ Ainsi, l’émergence d’un marché privé du conseil répond au besoin d’acc
 \20.  Enquête du centre de recherche pour l’étude et l’observation des conditions de vie (Credoc), octobre 2018. 21.  Baromètre-parcoursup-2023. 22.  Estimation Cour des comptes : 18 % du nombre de candidats au baccalauréat et prix moyen de prestation de 300 €.
 
 <!-- p. 17 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 ##### SCHÉMA N° 3 | Une profusion de sites d’information et d’orientation
 
@@ -538,7 +523,6 @@ Le corps des conseillers d’orientation-psychologues qui existait depuis 1991 a
 \25.  Le taux de postes non pourvus est de 7 % au niveau national.
 
 <!-- p. 18 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 ratio de 1 147 élèves du second degré public par psyEN ne permet pas une action individualisée. Plusieurs rapports26 ont recommandé d’entériner le recentrage de leur action sur le suivi psychologique des élèves. L’évolution des missions des psyEn rend peu praticable, à l’heure actuelle, leur transfert, parfois recommandé ou revendiqué, vers les régions.
 
@@ -561,7 +545,6 @@ Pour autant, les maquettes de formation ne comportent pas de formation obligatoi
 \28.  Dispositif permettant de rémunérer des missions complémentaires que les agents réalisent sur la base du volontariat. Les missions sont quantifiées en heures ou de manière forfaitaire.
 
 <!-- p. 19 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 sujets d’orientation ne permettent pas de combler cette lacune29. La mission d’orientation doit être mieux accompagnée et prise en compte lors des évaluations par les inspecteurs pédagogiques disciplinaires30. La participation d’un inspecteur de l’éducation nationale chargé de l’information et de l’orientation pourrait y contribuer.
 
@@ -580,7 +563,6 @@ De son côté, le ministère de l’enseignement supérieur a annoncé le dével
 \31.  Cour des comptes, Communication à la commission des affaires sociales du Sénat, 2024. 32.  Voir par exemple : https://www.myworldofwork.co.uk/; https://www.orientation.ch/; Los geht’s– Berufswahlpass NRW (bwp-nrw.de) ; https://gouvernement.lu 33.  Cour des comptes, L’Office national d’information sur les enseignements et les professions (Onisep), mars 2024.
 
 <!-- p. 20 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 #### 2. Des établissements à la peine
 
@@ -601,7 +583,6 @@ Dans sa communication au Parlement de février 2020 dressant un premier bilan de
 \34. Arrêté du 22 janvier 2024 : 91 heures de soutien au parcours sur trois ans auxquelles s’ajoutent deux parcours différenciés de six semaines en terminale en vue de l’insertion professionnelle ou de la poursuite d’études.
 
 <!-- p. 21 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 principal de l’orientation, s’ajoutant aux heures d’enseignement, en contrepartie d’une augmentation de leur rémunération. Le besoin de financement complémentaire qui permettrait de financer l’horaire spécifique pour l’orientation au collège et dans les lycées généraux et technologiques, est estimé à 185 M€ ou 309 M€ selon le dispositif de rémunération retenu pour être attractif35.
 
@@ -616,7 +597,6 @@ La création, dans la gouvernance des collèges et lycées, d’une instance con
 \35.  Le dispositif des heures supplémentaires annuelles prévoit une rémunération de 1 500 € par an pour 36 heures, soit 41,7 € par heure. Il pourrait être insuffisamment attractif par rapport au dispositif du Pacte équivalent à un remplacement de courte durée (1 250 € pour 18 heures, soit 69,4 € par heure). 36.  Par exemple au collège : 12 heures par an en 5ème et en 4ème, 36 heures en 3ème ; au LGT : 18 heures par an en 2nde et en 1ère ; 36 heures en Terminale.
 
 <!-- p. 22 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 ##### En Finlande, l’orientation au cœur des programmes scolaires
 
@@ -637,7 +617,6 @@ Depuis la loi du 5 mars 2014 sur la sécurisation des parcours professionnels, l
 En outre, la loi prévoit que « la région organise des actions d’information », et non « les actions d’information ». Le transfert de compétence n’est donc pas « plein et entier ». Cette limitation est aujourd’hui mise en avant pour expliquer les difficultés rencontrées par certaines régions pour travailler avec les établissements scolaires.
 
 <!-- p. 23 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 ##### Un croisement des compétences entre orientation et information, public adulte et publics scolaires
 
@@ -658,7 +637,6 @@ Chaque région a progressivement mis en place une organisation et défini une st
 \37.  Cf. rapport à paraître de la chambre régionale des comptes (CRC) de Normandie sur cet établissement. 38.  « Après la troisième », « Après le bac », « Après la troisième Segpa » (section d’enseignement général et professionnel adapté), « Apprentissage », « Métiers de la santé », etc. 39.  Compétition internationale visant à promouvoir la formation professionnelle et les compétences techniques et manuelles des jeunes afin de valoriser les différents métiers.
 
 <!-- p. 24 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 Par exemple, l’Agence régionale d’orientation de Normandie a intégré les plateformes de stages des départements de la Manche et de Seine-Maritime et a enrichi de 700 stages d’observation les plateformes « 1 jeune 1 solution » et Destination métier.
 
@@ -681,7 +659,6 @@ Au total, en plus des 10 600 collèges et lycées, un nombre très important d
 \40.  Enquête Dgesco.
 
 <!-- p. 25 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Le bassin d’éducation et de formation apparaît comme le niveau pertinent pour que les acteurs se connaissent et travaillent de manière harmonisée. Un trinôme constitué par l’inspecteur de l’éducation nationale chargé de l’information et de l’orientation, le chef d’établissement coordonnateur du bassin et l’animateur ter-ritorial de la collectivité régionale41 pourrait articuler au plan local les actions et le calendrier à partir d’objectifs définis par les deux autorités régionales, et faire le lien avec le comité local école-entreprise, coanimé par un chef d’établissement et un responsable d’entreprise.
 
@@ -702,7 +679,6 @@ Cette dépense n’inclut pas les moyens, qu’il n’a pas été possible de ch
 \41.  Six référents territoriaux dans les Hauts-de-France, soit un par département et deux pour le Nord, 10 en Normandie, soit un par bassin, 17 chargés d’animation territoriale par projet en Nouvelle-Aquitaine.
 
 <!-- p. 26 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 ### D. Une transformation indispensable de l’offre
 
@@ -727,7 +703,6 @@ En dépit du regroupement de certains diplômes par familles de spécialités, l
 \47.  Cf. IGESR, Les compétences psychosociales en lycée professionnel, juin 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Enfin, l’affectation dépend des capacités disponibles. Ainsi, 25 % à 30 % des élèves n’obtiennent pas leur premier vœu48, ce qui peut renforcer le sentiment d’orientation subie. Ils peuvent aussi rester non affectés49. Ils sont affectés après la rentrée en fonction des places libérées (abandons), ou en seconde générale et technologique (GT), ou pris en charge par la mission de lutte contre le décrochage scolaire (MLDS), voire placés en redoublement en troisième. L’apprentissage, à partir de 16 ans, représente une solution pour de nombreux jeunes. La proportion d’apprentis est de 17 % de l’effectif en formations professionnelles après la 3ème mais double à 35% pour l’ensemble de niveau lycée.
 
@@ -744,7 +719,6 @@ Créé sous forme d’association avec un investissement initial de 25 M€, A�
 \49.  11 807 élèves ne pouvaient être admis en première année de voie professionnelle le jour de la rentrée 2023, dont 47 % dans quatre académies (Aix-Marseille, Versailles, Lyon, Créteil).
 
 <!-- p. 28 -->
-<!-- entete-page: L’ORIENTATION AU COLLÈGE ET AU LYCÉE -->
 
 # Conclusion et recommandations
 
@@ -761,7 +735,6 @@ Enfin, l’orientation ne peut être dissociée de l’offre de formation, qui d
 #### Une organisation renouvelée des parcours pourrait être expérimentée, rapprochant les voies générale, technologique et professionnelle, et intégrant la réflexion sur l’apprentissage, sans gommer les spécificités des enseignements à caractère plus académique et des enseignements à caractère plus concret.
 
 <!-- p. 29 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 #### Dans ce contexte, la Cour formule les recommandations suivantes :
 
@@ -772,7 +745,6 @@ Enfin, l’orientation ne peut être dissociée de l’offre de formation, qui d
 #### 3. expérimenter avec une ou plusieurs régions volontaires un rapprochement entre les voies du lycée, professionnelle, technologique et générale (ministère de l’éducation nationale, régions).
 
 <!-- p. 30 -->
-<!-- entete-page: RÉPONSES REÇUES À LA DATE DE LA PUBLICATION -->
 
 # Réponses reçues à la date de la publication
 
@@ -795,7 +767,6 @@ Je rappelle également l’importance du programme « Avenir(s) », coordonné p
 -un outil de développement des compétences du 21ème siècle, permettant de prendre conscience de leur importance dans une trajectoire d’orientation réussie.
 
 <!-- p. 31 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Avenir(s) doit permettre de déployer un service public national, gratuit, exhaustif et égalitaire de l’orientation à destination des élèves, des étudiants et de leurs familles. La plate-forme sera le portail permettant de réaliser cette ambition : l’accès à une information qualitative complète (intégrant les informations portées par les régions) pour assurer l’orientation de chaque élève vers les formations adaptées à son projet professionnel, dans le cadre d’un parcours usager fluide.
 
@@ -816,7 +787,6 @@ Si la Cour insiste, avec raison, sur la coordination perfectible des acteurs, il
 Il y a lieu de souligner également que la réforme des lycées professionnels, engagée depuis la rentrée 2023, porte l’ambition d’un pilotage à la fois régional et national de l’offre de formation, avec des objectifs pluriannuels tournés vers la réussite, et des outils partagés d’analyse et d’aide à la décision entre acteurs.
 
 <!-- p. 32 -->
-<!-- entete-page: RÉPONSES REÇUES À LA DATE DE LA PUBLICATION -->
 
 À ce titre, la direction générale de l’enseignement scolaire anime les réseaux des délégations régionales académiques de la formation professionnelle, initiale et continue et des délégués de région académique à l’information et à l’orientation, dans la perspective de renforcer le rapprochement de l’orientation et de la carte des formations.
 
@@ -839,7 +809,6 @@ Par ailleurs, je souhaite rappeler l’effort du ministère de l’éducation na
 La recommandation n° 2 invite à « adapter l’emploi du temps des professeurs principaux ou référents pour assurer leur mission d’orientation ».
 
 <!-- p. 33 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Il n’est pas envisagé de quantifier le volume horaire des activités liées au service d’enseignement ou les missions des professeurs principaux ou référents, qui varient selon le public concerné et la période de l’année au cours de l’année scolaire. Une telle quantification pourrait être source de rigidité.
 
@@ -858,7 +827,6 @@ En écho aux analyses de la Cour soulignant l’importance de lutter contre les 
 MonProjetSup est un module développé par mon ministère et l’Onisep pour la plateforme Avenir(s). L’enjeu de ce module est de permettre aux lycéens d’exprimer leurs envies, leur projet, pour leur apporter en retour des suggestions personnalisées (élaborées grâce à la valorisation des données statistiques de Parcoursup), dans le souci d’élargir le champ des possibles et d’apporter aux enseignants des éléments objectifs pour leur dialogue avec l’élève. Ce dialogue est primordial pour donner confiance aux élèves, éviter les effets d’autocensure et ajuster au mieux leurs attentes à leur situation personnelle. Ces nouveaux services sont proposés aux lycéens et aux enseignants du lycée depuis le premier trimestre 2024-2025, via la plateforme Avenir(s) de l’Onisep.
 
 <!-- p. 34 -->
-<!-- entete-page: RÉPONSES REÇUES À LA DATE DE LA PUBLICATION -->
 
 S’agissant des personnels chargés d’une mission d’éducation à l’orientation (point II.B), les dispositions statutaires (décret n° 2017-120 du 1er février 2017) prévoient un rôle important en matière d’orientation pour les psychologues de l’éducation nationale de la spécialité éducation, développement et conseil en orientation scolaire et professionnelle (EDO). Toutefois, compte tenu des rendements des concours ces dernières années, du développement de l’école inclusive, de la dégradation de la santé mentale des élèves depuis la crise sanitaire et de la lutte contre le harcèlement scolaire, la charge de travail des psychologues de l’éducation nationale s’est accrue. Ils consacrent ainsi une part croissante de leur temps pour accompagner et participer au développement des élèves présentant des signes de souffrance psychique et des élèves en situation de handicap, en complément de leurs autres missions et en lien avec les équipes éducatives.
 
@@ -871,7 +839,6 @@ S’agissant de la répartition des compétences entre l’État et les régions
 Par ailleurs, le cadre national de référence pour l’orientation du 28 mai 2019, qui prévoit la mise en œuvre des compétences de l’État et des régions en matière d’information et d’orientation pour les publics (scolaire, étudiant et apprenti), prévoit que « L’État et les régions s’accordent pour garantir (…) leur rôle conjoint d’information auprès de tous les publics ».
 
 <!-- p. 35 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 ##### Réponse de la présidente de l’Association Régions de France
 
@@ -892,7 +859,6 @@ La compétence pleine et entière qu’elles appellent de leurs vœux sur l’or
 Une première clarification très simple pourrait déjà intervenir dans le code du travail et son article L6111-3 selon lequel la région organise « des actions d’information sur les métiers et les formations aux niveaux régional, national et européen ainsi que sur la mixité des métiers et l’égalité professionnelle entre les femmes et les hommes en direction des élèves et de leurs familles, des apprentis ainsi que des étudiants, notamment dans les établissements scolaires et universitaires ». Il suffirait de remplacer « des actions » par « les actions » pour lever une ambiguïté et ainsi commencer à clarifier les responsabilités des régions et de l’État en la matière.
 
 <!-- p. 36 -->
-<!-- entete-page: RÉPONSES REÇUES À LA DATE DE LA PUBLICATION -->
 
 Illustration de la confusion des compétences entre l’État et les régions, la plateforme Avenir(s) développée par l’ONISEP que vous évoquez fait doublon avec la compétence régionale sur l’information métiers. Elle rendra invisibles les sites que toutes les régions ont développés dans le cadre de leur compétence depuis 2018. Après avoir demandé en vain pendant un an aux ministres de tutelle de l’ONISEP de coconstruire cette plateforme, les régions viennent seulement d’entamer il y a quelques jours un travail de fond avec l’État pour rechercher des solutions techniques et permettre l’interaction des plateformes. Dans l’attente de la conclusion de ce travail, elles ont demandé aux ministres de suspendre le déploiement d’Avenir(s) dans les collèges et lycées.
 
@@ -907,7 +873,6 @@ L’enveloppe de 8 M€ transférée aux 18 régions au titre de la loi de 2018 
 Plusieurs facteurs expliquent cet écart. La loi conduit à calculer le montant du transfert sur la base du coût du « pieds de corps », soit le montant équivalent au salaire d’agents de catégories équivalentes, mais sans tenir compte de leur ancienneté. Cela a conduit à estimer à la baisse les moyens financiers à transférer. Les régions ont dû compenser avec leurs fonds propres pour assurer la mission puisque le transfert correspond en moyenne à un tiers des effectifs réellement mobilisés pour assurer la mission qui leur a été confiée.
 
 <!-- p. 37 -->
-<!-- entete-page: COUR DES COMPTES | RAPPORT PUBLIC ANNUEL -->
 
 Par ailleurs, certaines conventions de transfert de compétences ne semblent pas avoir été respectées. À titre d’exemple, en Nouvelle-Aquitaine, si la convention régionale de déclinaison de la compétence prévoyait 30 % du temps de travail des directeurs de CIO consacrés aux travaux des régions sous leur autorité fonctionnelle, cela ne semble pas avoir été mis en œuvre par l’État à date.
 

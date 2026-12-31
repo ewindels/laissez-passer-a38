@@ -116,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts à des États étrangers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -161,7 +160,6 @@ La quatrième section est débitée du montant des prêts consentis aux États m
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -174,7 +172,6 @@ Ces prêts s’inscrivent dans les orientations de la politique française d’a
 Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi des prêts bilatéraux qui ont été accordés à la Grèce en 2010 afin d’assurer la stabilité financière de la zone euro, avant la mise en place du Fonds européen de stabilité financière (FESF) dès 2010, auquel a succédé le Mécanisme européen de stabilité (MES) en 2012. Ces deux dispositifs se sont substitués aux prêts bilatéraux du programme 854. Si aucun nouveau décaissement de prêt n’est plus mis en œuvre depuis 2012, la mission retrace désormais et jusqu’en 2041, les recettes en remboursement du capital des prêts antérieurement accordés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -215,7 +212,6 @@ Par ailleurs, la mission « Prêts à des États étrangers » retrace le suivi 
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -246,7 +242,6 @@ Les recettes prévues pour 2025 correspondent au remboursement en capital pour u
 Le montant des recettes attendu est conforme à l’échéancier complet de remboursement en capital fourni par la Commission européenne. Le montant attendu en 2025 est de 0 M€. Le montant total de recettes restant à recouvrer fin 2025 sera donc de 8,4 Md€. La dernière échéance de remboursement est prévue en septembre 2041.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -272,7 +267,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -310,7 +304,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -338,7 +331,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -371,7 +363,6 @@ Le programme, doté de crédits évaluatifs, maintient en 2025 ses capacités d�
 ##### INDICATEUR 2.1 : Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -410,7 +401,6 @@ La période de deux ans a été choisie en référence au délai de validité de
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -451,14 +441,12 @@ Au dénominateur : nombre d’engagements totaux sur l’année n-1
 Les prêts du Trésor engagés sur le programme 851 visent à financer des projets d’infrastructures dans des États étrangers relevant de secteurs variés (transport, énergie, eau et assainissement, etc.). Dans le cadre des engagements environnementaux pris par la France, l’accent est mis désormais sur le financement de projets ayant des objectifs climatiques, au sens de l’atténuation et/ou de l’adaptation au changement climatique (selon la méthodologie des marqueurs de Rio). Cet indicateur vise à identifier la part des engagements octroyés pour de tels projets.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 L’indicateur rend compte de la mobilisation effective des fonds correspondant aux engagements de financement signés.
 
 La prévision actualisée pour 2024 est de 71 %. La prévision 2025 est fixée à 55 %.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -502,7 +490,6 @@ La prévision actualisée pour 2024 est de 71 %. La prévision 2025 est fixée �
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 <!-- tableau id=p021-t152 pages=21 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -518,7 +505,6 @@ La prévision actualisée pour 2024 est de 71 %. La prévision 2025 est fixée �
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -534,7 +520,6 @@ La prévision actualisée pour 2024 est de 71 %. La prévision 2025 est fixée �
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ### Dépenses pluriannuelles
 
@@ -574,14 +559,12 @@ La clé prévisionnelle de décaissement des CP est de : 0,5 % la première ann�
 Le montant des autorisations d’engagement sur années antérieures non couvertes par des crédits de paiement au 31 décembre 2024 correspond au montant des prêts à décaisser sur la totalité des protocoles engagés ; il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement ne se concrétiseront pas, soit, dans le cadre d’un appel d’offres avec financement lié, parce que le contrat commercial aura été remporté par des industriels non français, soit, de manière générale, parce que l’État receveur aura choisi d’autres formes de financement (y compris par des banques de développement). De plus, après mise en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volume d’autorisations d’engagement non couvertes la première année par des crédits de paiement.
 
 Enfin, un travail d’apurement des autorisations d’engagement est effectué annuellement afin de ne conserver que des protocoles « vivants », l’objectif étant, ainsi, de fiabiliser le montant des restes à payer.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ### Justification par action
 
@@ -613,7 +596,6 @@ Pour 2025, 1 Md€ est prévu. Ce montant se justifie par des besoins de finance
 Par ailleurs, l’opportunité de recourir aux prêts, concessionnels ou non, comme instrument de politique industrielle à l’export, permet à nos entreprises d’acquérir des références sur les marchés porteurs grâce à son caractère lié et contribue à la compétitivité de l’offre française à l’international.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les projets concernent principalement les secteurs du transport (ferroviaire, métro aérien), de l’environnement (secteur de l’eau), de l’énergie et du numérique.
 
@@ -628,7 +610,6 @@ Pour 2025, le montant de CP prévu (758,3 M€) prend en compte les besoins de f
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -645,7 +626,6 @@ Depuis plus de 20 ans, la majorité des restructurations de dette octroyées par
 Depuis 2003, les pays dont la dette n’est pas viable mais qui ne sont pas éligibles à l’initiative PPTE, sont traités conformément à l’approche dite d’Évian. Cette dernière consiste à accorder un traitement au cas par cas, en fonction du besoin du pays, sur la base de l’analyse de la viabilité de la dette du FMI et de la Banque mondiale. Ce traitement peut comporter une partie d’annulation si nécessaire. Il peut consister soit en un traitement de flux (traitement du service de la dette sur une période donnée pour les pays rencontrant des problèmes de liquidité), soit en un traitement de stock (traitement du stock de dette pré-date butoir pour les pays rencontrant des problèmes de solvabilité), éventuellement précédé par un traitement de flux. Le dernier traitement de dette accordé par le Club de Paris selon les termes d’Évian a été en faveur du Suriname, au titre d’un accord conclu en juin 2022. La France a signé l’accord bilatéral formalisant cette restructuration en octobre 2022. Elle consiste en un rééchelonnement des arriérés et de toutes les échéances arrivant à maturité pendant la période du programme FMI. Les créances d’APD seront remboursées sur une période de 20 ans (dont 7 ans de grâce) et les créances non APD sur 15 ans (dont 8 ans de grâce). Les arriérés doivent être remboursés en deux versements en 2022 et 2024. Si le
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 Suriname respecte tous les engagements pris au titre de l’accord de restructuration, en particulier la comparabilité de traitement et la poursuite de politiques macroéconomiques compatibles avec la viabilité de la dette du pays à long terme, les créanciers du Club de Paris se sont engagés à rééchelonner toutes les échéances en capital arrivant à maturité à partir de janvier 2025. Si cette clause venait à être activée, la nouvelle maturité proposée serait de 17 ans (y compris un délai de grâce de 4 ans) pour les créances APD et de 12 ans (y compris un délai de grâce de 5 ans) pour les créances non APD. Dans le contexte de la crise de la Covid-19, les membres du G20 et du Club de Paris ont décidé conjointement, en avril 2020, de proposer à 73 PFR éligibles, une suspension de leur service de la dette pour les aider à faire face à d’éventuels problèmes de liquidité (court terme). Prolongée à deux reprises, en janvier et en avril 2021, l’Initiative de suspension du service de la dette (ISSD) a été mise en œuvre entre le 1er mai 2020 et le 31 décembre 2021. Dans le prolongement de cette initiative temporaire, le « Cadre commun pour les traitements de dette au-delà de l’ISSD » (dit « Cadre commun ») a été adopté par les membres du Club de Paris et du G20 en novembre 2020, afin de répondre aux problèmes de viabilité de la dette de ces pays. Le Cadre commun vise à instaurer un modèle de restructuration des dettes élargi aux pays du G20 non membres du Club de Paris. À ce stade, 4 pays ont émis une demande officielle pour bénéficier d’une restructuration au titre du Cadre commun : l’Éthiopie, le Ghana, le Tchad et la Zambie. S’agissant du Tchad, l’amélioration temporaire de la situation économique et financière du pays ne nécessite plus d’effort à court terme de la part des créanciers du Club de Paris. Un accord a été conclu avec engagement de traiter la dette à l’avenir si nécessaire. Les paramètres principaux d’un accord de restructuration pour la Zambie ont été agréés en juin 2023, et la négociation de l’accord multilatéral définitif s’est conclue en octobre 2023. Pour le Ghana, un accord de principe sur les grands paramètres du traitement a été trouvé en janvier 2024 et l’accord multilatéral a été conclu le 11 juin 2024. S’agissant de l’Éthiopie, une suspension des paiements a été octroyée en amont de l’accord technique avec le FMI pour la mise en œuvre d’un programme de financement pluriannuel (Staff level agreement, non publié à la date de la rédaction - juillet 2024). Les créanciers publics bilatéraux se tiennent prêts à négocier le traitement (principe de conditionnalité du traitement au programme FMI, principe du Club de Paris repris par le Cadre commun). L’enjeu plus généralement est désormais de capitaliser sur les premiers succès du cadre commun et d’accélérer sa mise en œuvre. Il va aussi consister, pour ces mêmes créanciers, à trouver un mode de coordination original pour les pays qui ne sont pas éligibles au Cadre commun, comme ce fut le cas pour le Sri Lanka. L’accord technique est intervenu au mois d’octobre 2023 pour un traitement de stock et a été finalisé entre les autorités sri lankaises avec le groupe des créanciers publics (Club de Paris, Hongrie et Inde) d’une part et la Chine d’autre part en marge du Forum de Paris en juin 2024. L’opération de refinancement liée à cette restructuration devrait potentiellement pouvoir être réalisée d’ici la fin de l’année 2024, comme celle pour le traitement de flux du Ghana qui interviendra en 2025.
 
@@ -656,7 +636,6 @@ Suriname respecte tous les engagements pris au titre de l’accord de restructur
 ##### INDICATEUR 1.1 : Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -691,7 +670,6 @@ Pourcentage de pays qui présentent un risque faible ou modéré de surendetteme
 Les DSA classent les PFR en trois catégories de risque de surendettement : élevé, moyen ou faible. Dans une vision prospective, on considère que le critère de soutenabilité est rempli pour les pays classés dans les catégories à risque faible de surendettement (aucun dépassement des plafonds d’endettement sur les 20 ans à venir) ou à risque moyen (dépassement des plafonds uniquement en cas de chocs exogènes). En revanche, un pays présentant aujourd’hui des ratios satisfaisants mais étant considéré comme à fort risque de surendettement (dépassement des seuils plafonds dans tous les scénarios étudiés) est considéré comme ne remplissant pas le critère de soutenabilité.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -700,7 +678,6 @@ Parmi la trentaine de pays ayant bénéficié de l’initiative PPTE, la moitié
 L’environnement économique international reste difficile et incertain, mais il est possible que les vulnérabilités sur la dette souveraine des pays les plus pauvres s’estompent à court terme. D’une part, le cycle d’augmentation des taux d’intérêt pour combattre l’inflation semble avoir atteint son point haut -- ce qui a permis à des pays d’Afrique subsaharienne de procéder de nouveau à des émissions obligataires en devises qui s’étaient arrêtées depuis début 2022 – Côte d’Ivoire, Bénin et Kenya. Le Sénégal a aussi pu se refinancer sur le marché extérieur. D’autre part, les traitements de la Zambie et du Ghana devraient être reflétés dans les prochaines analyses de viabilité de la dette du FMI et de la Banque mondiale, qui est la source pour calculer l’indicateur.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -744,7 +721,6 @@ L’environnement économique international reste difficile et incertain, mais i
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 <!-- tableau id=p033-t152 pages=33 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -760,7 +736,6 @@ L’environnement économique international reste difficile et incertain, mais i
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -784,7 +759,6 @@ Les recettes associées au programme sont constituées des remboursements en cap
 Lorsque le traitement conduit à des annulations de créances, (i) soit des crédits budgétaires sont inscrits au programme 110 pour indemniser l’AFD de ses créances, (ii) soit la créance est apurée en loi de règlement, pour les prêts du Trésor (programme 851) ou les créances déjà refinancées sur le programme 852.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ### Dépenses pluriannuelles
 
@@ -820,7 +794,6 @@ Totaux 64 884 785 0 0 0
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -852,7 +825,6 @@ La prévision pour 2025 comprend la poursuite du refinancement au titre du Cadre
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -871,7 +843,6 @@ Depuis 2021, l’opération de renforcement des fonds propres de l’AFD, porté
 Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement par le comptable national des prêts réalisés comme déficit public au sens du traité de Maastricht, à l’exception des opérations de soutien exceptionnel à l’Ukraine et à la Moldavie en 2022 réalisées sur crédits évaluatifs du programme. D’autres programmes du compte de concours financiers (programmes 851 et 852), ainsi que deux autres programmes du ministère de l’économie, des finances et de la souveraineté industrielle et numérique, relevant du budget général, participent à l’aide économique et financière au développement : le programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » et, le cas échéant, le programme 114 « Appels en garantie de l’État » de la mission « Engagements financiers de l’État ». Dans la mesure où les crédits du présent programme complètent les crédits de bonification versés via le programme 110 pour le financement de l’activité de prêts bonifiés de l’AFD, les objectifs structurants et les indicateurs de performance correspondants sont communs aux programmes 110 et 853. Ils sont intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -915,7 +886,6 @@ Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement pa
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p040-t152 pages=40 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -931,7 +901,6 @@ Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement pa
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Justification au premier euro
 
@@ -947,7 +916,6 @@ Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement pa
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -985,7 +953,6 @@ Totaux 145 000 000 125 000 000 85 000 000 1 149 965 822
 À la suite du reclassement par l’INSEE des dépenses de RCS en dépense publique maastrichtienne, effectué dans le cadre de son examen du compte provisoire 2017, il a été décidé de ne pas apporter d’autorisations d’engagement supplémentaires à l’exception des opérations de soutien exceptionnel à l’Ukraine et à la Moldavie réalisées en 2022 sur le programme. Les crédits de paiement viennent couvrir des autorisations d’engagement des années antérieures
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Justification par action
 
@@ -1013,7 +980,6 @@ Aucune autorisation d’engagement n’est inscrite dans le projet de loi de fin
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1032,7 +998,6 @@ Le programme de prêts bilatéraux a par conséquent été interrompu en décemb
 Conformément à l’accord instituant le « Greek Loan Facility » signé le 8 mai 2010, à son troisième avenant signé le 19 décembre 2012, et à l’échéancier modifié de la Commission européenne, aucun mouvement en recettes n’est attendu pour 2023 sur ce compte au titre des remboursements en capital effectués par la Grèce, le pays ayant remboursé par anticipation en décembre 2022 la totalité des échéances initialement prévues pour 2023 (570,2 M€). Similairement, aucun mouvement en recettes n’est attendu pour 2024 et 2025 sur ce compte au titre des remboursements en capital effectués par la Grèce, le pays ayant remboursé par anticipation en décembre 2023 la totalité des échéances initialement prévues pour 2024 et 2025 (1 140,5 M€). Pour les années 2026 et 2027, le mouvement en recettes attendu est de 570,2 M€ chaque année.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1071,7 +1036,6 @@ Conformément à l’accord instituant le « Greek Loan Facility » signé le 8 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1083,7 +1047,6 @@ Conformément à l’accord instituant le « Greek Loan Facility » signé le 8 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ## Justification au premier euro
 
@@ -1099,7 +1062,6 @@ Conformément à l’accord instituant le « Greek Loan Facility » signé le 8 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1129,7 +1091,6 @@ Conformément à l’accord instituant le « Greek Loan Facility » signé le 8 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ### Justification par action
 

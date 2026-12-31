@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -124,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Justice
 
@@ -138,7 +136,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -165,7 +162,6 @@ Sur les 1 300 créations nettes d’emplois (en ETP) arbitrées en loi de finan
 La gestion 2019 a accompagné l’entrée en vigueur progressive de la loi de programmation 2018-2022 et de réforme pour la justice (LPJ), promulguée le 23 mars 2019. Cette loi réforme en profondeur notre justice dans tous les domaines : la procédure civile et pénale, l’exécution des peines, la justice des mineurs et l’organisation judiciaire  ; elle prévoit également des moyens à hauteur de ces ambitions, avec une augmentation du budget sur cinq ans de près de 25 %, soit 1,6 milliard d’euros, et la création de 6 500 emplois.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 9 -->
 
 ### 1. Améliorer le fonctionnement quotidien de la justice
 
@@ -190,7 +186,6 @@ L’année 2019 a également été marquée par le renforcement de la sécurité
 A la suite du relevé de conclusion du 29 janvier 2018, la direction de l’administration pénitentiaire (DAP) a fortement renforcé les moyens matériels et techniques mis à disposition des personnels pénitentiaires  dès 2018. Une première vague de dotations individuelles et d’équipements de sécurité a permis d’équiper en priorité les agents exerçant dans les quartiers les plus sensibles (quartiers d’isolement et disciplinaires notamment). L’installation de passe-menottes sur les grilles et les portes des cellules de ces quartiers sensibles avait également été financée pour sécuriser le travail des agents au quotidien. Le renouvellement des émetteurs-récepteurs et la dotation pour les agents affectés en quartiers spécifiques de gilets pare-lames, de casques d’intervention et de gants adaptés ont également été commandés et progressivement livrés au cours de l’année 2019. Au total, ces équipements auront coûté 6 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Le renforcement de la sécurité pénitentiaire s’est poursuivi en 2019, notamment en ce qui concerne la gestion des détenus terroristes et radicalisés. En complément des trois quartiers d’évaluation de la radicalité (QER) déjà existants en région parisienne (Fleury-Mérogis, Fresnes et Osny) et d’un quatrième ouvert le 14 mai 2018, un nouveau QER a été ouvert le 7 janvier 2019 au centre pénitentiaire de Vendin-le-Vieil. L’ouverture d’un QER supplémentaire est prévue en 2020.
 
@@ -215,7 +210,6 @@ Les crédits consommés en 2019 pour l’accès au droit et à la justice ont au
 Essentiellement du fait de l'effet progressif des réformes passées, et notamment la revalorisation de l’unité de valeur servant au calcul de la rétribution des avocats, les dépenses d'aide juridictionnelle ont atteint 492 millions d'euros, dont 83 millions ont été financés par des ressources extra-budgétaires.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 11 -->
 
 En 2019 la 147ème maison de justice et du droit (MJD) a été créée à Étampes (Essonne) et les travaux d'aménagement de celle de Marseille ont été poursuivis. Les subventions versées par l’État aux conseils départementaux d’accès au droit (CDAD) ont continué à croître en 2019. Elles ont contribué à financer des consultations juridiques dispensées par les professionnels du droit et des permanences d'informations juridiques dans divers lieux de proximité et dans les établissements pénitentiaires, à organiser des actions de formation et de communication et à soutenir environ 1 600 structures partenariales.
 
@@ -251,7 +245,6 @@ S’agissant des CP, le taux de consommation s'élève à 108%. La mobilisation 
 La mise en œuvre du plan de transformation numérique du ministère (PTN) s’articule autour de trois axes : l’adaptation du socle technique et des outils de travail (axe 1), les évolutions applicatives (axe 2) et le soutien aux utilisateurs (axe 3).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Au titre de l’axe 1, la modernisation des infrastructures est un pré-requis indispensable pour améliorer la qualité et la fiabilité des services existants et notamment augmenter les débits réseaux pour fluidifier l’accès aux applications informatiques, améliorer le niveau de résilience en cas d’incident technique et renforcer les capacités des infrastructures d’hébergement.  L’effort engagé contribue aussi à la sécurisation des données, enjeu majeur de la participation du ministère à l’effort de protection des citoyens par une stratégie de cyberdéfense de ses systèmes d’information, de ses données et de ses télécommunications. Cet effort s’est porté également, concernant l’environnement de travail numérique des agents, sur la fiabilisation des outils quotidiens (réseau, téléphonie, poste de travail), la mise à disposition de nouveaux matériels et la modernisation du réseau de visioconférence, afin de répondre aux attentes des agents, et de favoriser la mobilité intelligente, le travail agile et les économies d’énergie.
 
@@ -278,7 +271,6 @@ Les 14 propositions détaillées dans le rapport produit par le groupe de travai
 Depuis 2019, le programme de transformation de la chaîne de soutien s’inscrit dans un ensemble cohérent de réformes majeures, notamment le renforcement du centre de services informatiques (CSI). Une direction de projet dédiée est effective au dernier trimestre 2019, associant les trois directions à réseau (DSJ, DAP et DPJJ).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 13 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -318,7 +310,6 @@ Depuis 2019, le programme de transformation de la chaîne de soutien s’inscrit
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIF 3 : Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de travail des personnels pénitentiaires (P107)
 
@@ -346,7 +337,6 @@ Depuis 2019, le programme de transformation de la chaîne de soutien s’inscrit
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -403,10 +393,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -476,10 +464,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -579,10 +565,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 166 -->
 
 # Justice judiciaire
 
@@ -599,7 +583,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice judiciaire Programme n° 166 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -626,7 +609,6 @@ Elle a prévu aussi le transfert, au plus tard à la même date, du contentieux 
 Cette réforme d’ampleur de l’organisation judiciaire de la protection sociale porte sur 243 juridictions (115 TASS, 26 TCI, 100 CDAS, 1 CNITAAT et 1 CCAS), près de 200 000 affaires par an, en hausse constante ces dernières années, et a concerné près de 700 agents qui étaient en fonctions au sein de ces juridictions.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Justice judiciaire Programme n° 166 23 -->
 
 Par cette réforme, le législateur a entendu mettre fin à plusieurs décennies de critiques tenant :
 
@@ -661,7 +643,6 @@ Outre l’amélioration attendue du service rendu aux justiciables dans un conte
 Si les différents textes publiés en 2018 viennent parachever une réforme engagée sous le précédent quinquennat, ils s’inscrivent également dans un objectif plus vaste de renforcement de l’efficacité de l’organisation judiciaire et d’unification de la juridiction de première instance porté dans le cadre du projet de loi de programmation 2018-2022 et de réforme pour la justice (LPJ). A ce titre, la réussite de la réforme des juridictions sociales et l’inscription de ce nouveau contentieux au sein des tribunaux judiciaires constitue une importante première étape vers un tribunal judiciaire unifié. C’est aussi un signal fort à l’égard des plus vulnérables de nos concitoyens, qui ont droit à une justice de qualité rendue dans des délais raisonnables.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 BILAN STRATÉGIQUE PLR 2019 -->
 
 L’accessibilité des justiciables à la justice passe également par les nouveaux services offerts pour les accompagner. Ainsi, l’année 2019 a vu la poursuite du déploiement des SAUJ et l’enrichissement du portail du justiciable. La LPJ et ses décrets d’applications ont encore renforcé le rôle des SAUJ, point d’entrée de référence au sein du tribunal judiciaire, en étendant le nombre d’actes pouvant être réceptionnés pour le compte de son ressort. Depuis le 1 er janvier 2020, il est ainsi prévu la présence d’un SAUJ au siège de chaque tribunal judiciaire et de chaque chambre de proximité, outre leur maintien dans 31 CPH et 6 MJD, soit une cible de 330 SAUJ. Il ne reste ainsi plus que 27 SAUJ à ouvrir au 1er janvier 2020 démontrant ainsi la bonne avancée du déploiement des SAUJ sur le territoire national grâce aux actions d’accompagnement mises en œuvre par le ministère de la justice. Enfin, les agents du SAUJ bénéficient en outre aujourd’hui d’un accès au portail du SAUJ (déployé dans toutes les juridictions entre le 3 décembre 2018 et le 11 avril 2019) qui les met en mesure d’informer les justiciables se présentant à l’accueil, sur toutes les procédures civiles en cours les concernant sur l’ensemble du territoire national.
 
@@ -680,7 +661,6 @@ Enfin, la seconde moitié de l’année 2019 a vu la mise en œuvre des premièr
 En matière civile, la simplification de la procédure s’est manifestée, en particulier, par le développement progressif des modes de règlement amiable des différends (conciliation, médiation, procédure participative par avocats), par l’extension de la représentation obligatoire, par l’accélération de la procédure de divorce (suppression de la phase de conciliation obligatoire), par le recentrage des contrôles du juge sur des points de vigilance en matière des majeurs protégés (allègement des contrôles pour des actes faisant déjà intervenir un professionnel du droit ou de la finance, adaptation des contrôles en matière de comptes de gestion), par le transfert de tâches non contentieuses (comme l’attribution aux notaires d’une compétence exclusive pour recueillir le consentement à une procréation médicalement assistée).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Justice judiciaire Programme n° 166 25 -->
 
 ### Accompagner la transformation numérique de la justice judiciaire, adapter la justice pénale et civile à l’ère du numérique et enfin utiliser le levier numérique pour libérer du temps de fonctionnaires et optimiser les moyens disponibles
 
@@ -709,7 +689,6 @@ En 2019, les créations d’emplois au titre de la LPJ (100 emplois de magistrat
 Ainsi, alors que le taux de vacances était de 5,77 % au 1er septembre 2017, de 3,15% au 1er septembre 2018 et de 3,33% au 1er janvier 2019, il était inférieur à 1% au 3 septembre 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 BILAN STRATÉGIQUE PLR 2019 -->
 
 La direction des services judiciaires s’attache à résorber la vacance des magistrats depuis plusieurs années. Depuis 2015, deux leviers sont actionnés pour la réduire : la limitation du nombre de création de postes en localisation et l’augmentation du volume des recrutements. Ainsi, les entrées en juridiction sont supérieures aux sorties, permettant d’afficher un solde juridiction en hausse continue depuis 2015.
 
@@ -754,7 +733,6 @@ Les actions mises en place pour maîtriser les dépenses de frais de justice, en
 ### INDICATEUR 3.2 Nombre d'échanges dématérialisés des juridictions avec leurs partenaires
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -799,7 +777,6 @@ Pour les tribunaux d’instance, les données provisoires sont disponibles en ma
 Pour le juge des enfants, il n’y a pas de mesure évaluative en février n+1, les données provisoires sont disponibles en mai n+1 et les définitives vers fin juillet n+1.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 1.2 Pourcentage des juridictions dépassant de 15% le délai moyen de traitement (cible) des procédures civiles
 
@@ -866,7 +843,6 @@ Il s’agit, pour les délits, du délai écoulé entre la date de commission de
 Les sources des données n’étant pas homogènes, le point de départ du délai pour les crimes, d’une part, et les délits, d’autre part, ne peuvent être harmonisés. Les données de l’année n sont disponibles fin septembre n+1 en version provisoire et en septembre n+2 en version définitive.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 29 -->
 
 ### INDICATEUR 1.4 Nombre d'affaires civiles traitées par magistrat du siège
 
@@ -911,7 +887,6 @@ La valeur du ratio des juges des enfants sur les années antérieures peut parfo
 Concernant les tribunaux d’instance, le mode de calcul reste encore à définir.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 1.5 Nombre d'affaires pénales traitées par magistrat du siège et du parquet
 
@@ -952,7 +927,6 @@ Pour l’ensemble des juridictions hors Cour de cassation, le dénominateur est 
 L'infocentre IRHIS ne peut pas encore fournir une mesure fiable des ETPT. Cet outil est en cours de développement pour traiter les données du système d'information des ressources humaines ministériel Harmonie. Pendant cette période transitoire les ETPT proviennent des déclaratifs demandés aux juridictions du programme dans le cadre des dialogues de gestion annuels. Les ETPT pour l’année N sont disponibles au mois de juin de l’année N+1. Dès lors, la valeur des sous-indicateurs n’est disponible que pour le PAP N+1.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 31 -->
 
 ### INDICATEUR 1.6 Nombre d'affaires civiles et pénales traitées par fonctionnaire
 
@@ -998,7 +972,6 @@ Concernant les données d’activité pénale, la mise en place d’un nouvel ou
 S’agissant des tribunaux d’instance, il n’est pas encore possible de renseigner l’indicateur. La diversité des actes effectués par les fonctionnaires, à laquelle s’ajoute la taille parfois réduite des structures, rend très difficiles la construction d’un outil statistique et l’exploitation des données actuellement recueillies.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 1.7 Taux de cassation (affaires civiles et pénales)
 
@@ -1042,7 +1015,6 @@ La baisse du stock a continué à se porter principalement sur le contentieux so
 Cette situation de réduction des stocks n’est cependant pas favorable à la présentation d’un délai de traitement à la baisse dans la mesure où, parmi les affaires de contentieux social déstockées, figure une part importante d’affaires anciennes, qui impactent significativement le calcul du délai moyen de traitement. Ainsi, celui-ci poursuit sa progression pour atteindre 15,8 mois, soit +0,6 mois par rapport à 2018. Plus précisément, cette hausse est pour moitié portée par le contentieux social (+0,3 mois dans le délai moyen global) et par les contentieux en matière de droit des contrats (+0,1 mois) et des biens (+0,1 mois).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 33 -->
 
 De même, l’âge moyen du stock poursuit sa hausse, passant de 14,3 mois en 2018 à 14,9 mois fin 2019, les cours d’appel réduisant de façon significative leurs stocks, le poids des affaires anciennes représente dès lors une proportion importante malgré un volume moindre. L’action des cours d’appel sur les stocks se poursuivant, il est dès lors peu envisageable d’attendre une amélioration du délai de traitement à court terme.
 
@@ -1073,7 +1045,6 @@ Cependant, la mise en œuvre de cette réforme impacte les tribunaux de grande i
 Aussi, le poids des contentieux sociaux dans le délai de traitement global des tribunaux de grande instance, qui était de 0,1 mois, est passé à 3,4 mois en 2019. Cette part prise dans le délai global n’a pas été compensée par les améliorations générées sur les autres contentieux du fait de leur moindre poids dans la structure des affaires traitées (gains sur les autres contentieux équivalant à -2 mois environ).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Outre la mise en œuvre de la réforme des juridictions sociales, un autre facteur continue à peser dans la hausse du délai de traitement moyen. Il s’agit de la déjudiciarisation des divorces par consentement mutuel à compter de 1 er janvier 2017. Si cette réforme a permis de réduire, de façon importante, les flux d’affaires portées devant les juges des affaires familiales, le délai de traitement des divorces en général a augmenté en raison des délais de traitement plus longs des divorces contentieux. Ainsi, précédemment les affaires de divorces par consentement mutuel se traitaient en moyenne en 3,5 mois et représentaient plus de 40% des affaires traitées, alors que, désormais, les divorces contentieux constituent 97% des affaires et se traitent en 23 mois environ. Le délai de traitement des divorces est ainsi passé de 13,5 mois entre 2014 et 2016, à plus de 20 mois après la déjudiciarisation des divorces par consentement mutuel.
 
@@ -1113,7 +1084,6 @@ Les éléments du tableau suivant mettent en avant la forte augmentation de l’
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 35 -->
 
 L’activité en assistance éducative connaît une forte augmentation depuis 2010, avec +45 % d’affaires nouvelles et +37% de mineurs vus par les juges des enfants, avec une hausse significative sur les deux dernières années (2017 et 2018).
 
@@ -1142,7 +1112,6 @@ Les autres champs de compétences devraient voir leur périmètre encore se modi
 Le transfert de la gestion des sommes saisies sur rémunérations vers la Caisse des dépôts et consignations est également envisagé.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 L’ensemble de ces évolutions préfigurent le socle du tribunal de proximité, mis en place par la loi de programmation pour la justice (LPJ) à compter du 1er janvier 2020, et dont le périmètre de compétence de ces tribunaux est fixé autour de deux axes principaux : le contentieux civil général ayant un enjeu financier inférieur à 10 000 € et les contentieux de la protection de la personne (le statut de juge du contentieux de la protection est créé à cet effet).
 
@@ -1175,7 +1144,6 @@ On notera que seules 11 cours d’appel affichent un délai égal ou inférieur 
 Les cours d’appels sont entrées, depuis trois ans, dans une dynamique de réduction de leurs stocks. Or, cette action entraîne le traitement d’affaires anciennes (entre 18 et 24 mois), voire très anciennes (au-delà de 24 mois). Une telle action rend donc mécaniquement presque impossible l’affichage d’un délai moyen de traitement en baisse, si ce n’est à donner la priorité de traitement aux flux entrant, stratégie favorable à court terme, mais qui ne ferait que déplacer dans le temps le traitement des affaires les plus anciennes, complexifiant d’autant leurs examens. Cette stratégie serait par ailleurs en contradiction avec l’objectif d’un traitement dans un délai raisonnable des affaires dans l’intérêt du justiciable.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 37 -->
 
 ### 1.2.2. Tribunaux de grande instance (TGI)
 
@@ -1218,7 +1186,6 @@ Ces données devraient toutefois être à nouveau disponibles, y compris pour l�
 Données non communiquées.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### 1.3.2. et 1.3.3 Autres juridictions : crimes
 
@@ -1259,7 +1226,6 @@ A l’inverse, on relève une stabilité des délais de traitement pour les proc
 Si l’on prend l’ensemble des décisions analysées (qui excluent l’instruction), le délai de traitement global est de 7,2 mois pour 7,0 mois en 2018, ce qui reste relativement stable.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 39 -->
 
 ### 1.3.5. Autres juridictions : délits (mineurs uniquement)
 
@@ -1296,7 +1262,6 @@ Ainsi la chambre sociale a traité 7 879 affaires en 2018 contre 6 198 affai
 La répartition des décisions de la chambre sociale a également été profondément modifiée en 2018, cette dernière ayant vu son nombre d’arrêts de cassation avec renvoi chuter de 37 % (2 434 en 2017 contre 1 525 en 2018), tandis que dans le même temps le nombre d’arrêts de cassation sans renvoi a augmenté de façon exponentielle de 2  219 %, en raison du traitement d’un contentieux sériel de 1 817 arrêts selon cette voie (108 en 2017 contre 2 505 en 2018). Au global le nombre de cassation en 2018 au civil a donc augmenté de 58% (4 030 pour 2 542 en 2017).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Il en résulte donc une forte augmentation, conjoncturelle, des arrêts de cassation qui a impacté à la hausse le taux affiché, d’autant plus accentuée que le nombre d’affaires traitées par les cours d’appels en 2018, qui constitue le dénominateur du ratio, a connu une baisse 4,5%.
 
@@ -1348,7 +1313,6 @@ La mesure de l’indicateur est annuelle : une mesure provisoire en avril n+1 et
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 41 -->
 
 Commentaires techniques
 
@@ -1402,7 +1366,6 @@ Dénominateur à 5 ans année N : Nombre de peines devenues exécutoires en N-5
 Le taux de mise à exécution à 60 mois ne sera disponible qu'à compter du PAP 2020 car le jeu de données actuellement disponibles ne couvre pas une période de cinq ans permettant d'afficher une valeur.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1437,7 +1400,6 @@ Concernant les cours d’appel : on note que le délai moyen et le délai médi
 Cela est dû à la diminution du nombre de cours d’appel qui affichent un délai très élevé : il y avait 11 cours d’appel dont le délai de transmission en 2018 était supérieur ou égal à 5 mois, pour seulement 5 en 2019.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 43 -->
 
 Pour les tribunaux de grande instance : la baisse du délai de transmission est moins importante, toutefois on dresse un constat similaire à celui qui a été fait pour les cours d’appel, avec un nombre de tribunaux dont le délai est très élevé (supérieur ou égal à 6 mois) qui est en baisse (26 tribunaux pour 31 en 2018).
 
@@ -1474,7 +1436,6 @@ L’effectivité et le rythme de la mise à exécution dépend de plusieurs fact
 - enregistrement des événements et mesures dans les logiciels informatiques.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Qu’il s’agisse des peines contradictoires ou contradictoires à signifier, et quel que soit le stade du processus d’exécution auquel on se situe, le principal levier de variation de l’indicateur réside dans la disponibilité et la stabilité des effectifs de magistrats et de greffe dédiés au traitement de cette phase du procès pénal.
 
@@ -1519,7 +1480,6 @@ En l’état, il s’avère impossible de déterminer la part de ces dépenses d
 Pour rester à périmètre identique, le calcul de ce ratio n’intègre pas le paiement des cotisations sociales salariales et patronales lié au statut des collaborateurs occasionnels du service public (COSP) intervenu à la fin de l’année 2016.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 45 -->
 
 ### INDICATEUR 3.2 Nombre d'échanges dématérialisés des juridictions avec leurs partenaires
 
@@ -1569,7 +1529,6 @@ La modernisation des techniques d’enquêtes peut justifier d’un recours accr
 Plus largement, l’augmentation de la délinquance constatée en 2019 et notamment des violences sexuelles de +12% et des « coups et blessures sur personnes de 15 ans et plus » de +8%, ont contribué à un recours accru aux examens médicaux. Ce constat conjugué au mouvement des « gilets jaunes » amorcé à la fin de l’année 2018, à la multiplication des manifestations et aux actes de vandalisme répétés ont conduit les services enquêteurs à requérir de multiples expertises et investigations.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Enfin, d’autres facteurs haussiers tels que l'augmentation du volume d'affaires traitées par les forces de sécurité intérieure rendue possible par la simplification des procédures pénales, une intensification de la lutte anti-terroriste (interceptions judiciaires, géolocalisations, expertises, examens de garde à vue, etc.) ou encore la transposition des dernières directives européennes relatives au droit à l'information, au soutien et à la protection des victimes ont entraîné une évolution de la dépense de frais d'interprétariat et de traduction, principalement sur la cour d'appel de Paris.
 
@@ -1592,7 +1551,6 @@ Dans une période où l’activité reste importante, notamment en matière de c
 Les données ne sont disponibles à l’heure actuelle.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 47 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1651,7 +1609,6 @@ Les données ne sont disponibles à l’heure actuelle.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1702,7 +1659,6 @@ Les données ne sont disponibles à l’heure actuelle.
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 49 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1732,7 +1688,6 @@ Les données ne sont disponibles à l’heure actuelle.
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p050-t152 pages=50 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1767,7 +1722,6 @@ Les données ne sont disponibles à l’heure actuelle.
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
@@ -1815,7 +1769,6 @@ Les données ne sont disponibles à l’heure actuelle.
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
@@ -1862,7 +1815,6 @@ Les données ne sont disponibles à l’heure actuelle.
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1917,7 +1869,6 @@ Compte-tenu d’une consommation de 2 358,34 M€ (dont 698,3 M€ CAS Pensions
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Éléments notables
 
@@ -1954,7 +1905,6 @@ La consommation d'AE engagées se décompose comme suit :
 - 36,8 M€ au titre des contrats de partenariat de Paris et de Caen.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 55 -->
 
 Il convient de préciser que dans le cadre d'opérations pluriannuelles d'investissement, des AE ont   fait l'objet d'une affectation au cours de l'année 2019 sans être engagées.
 
@@ -1997,7 +1947,6 @@ Entre le PLF et la LFI, les ressources du programme 166 ont été majorées. Cet
 - l'amendement AN N°II-10 du 16/11/2018, pour un montant total de 0,4 M€ en AE et en CP, correspondant à une dotation complémentaire liée au décret modificatif relatif aux frais de déplacement.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2044,7 +1993,6 @@ L'arrêté de report du 6 février 2019 a permis le report des autorisations d'e
 L'arrêté de report du 7 mars 2019 a autorisé le report de 1,7 M€ en AE et 3,2 M€ en CP de crédits de fonds de concours 2018 non consommés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 57 -->
 
 L'arrêté de report du 13 mars 2019 a autorisé les reports généraux suivants :
 
@@ -2074,7 +2022,6 @@ Le tableau suivant présente les rattachements prévus dans le projet annuel de 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p058-t161 pages=58 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2122,7 +2069,6 @@ La modification de la réserve initiale résulte de deux mouvements de dégels 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 59 -->
 
 <!-- tableau id=p059-t127 pages=59 -->
 - **Unité** : (en ETPT)
@@ -2176,7 +2122,6 @@ Leur répartition selon les catégories d’emplois est la suivante :
 - 960 ETPT d'agents contractuels de catégorie C (11,7 % des agents administratifs et techniques de catégorie C).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p060-t175 pages=60 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2225,7 +2170,6 @@ La consommation du plafond d’autorisation d’emplois est également en deçà
 - Et enfin de la prise en compte des magistrats honoraires exerçant des fonctions juridictionnelles en LFI (99 ETPT) alors même qu’ils ne décomptent pas techniquement d’ETPT.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 61 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2266,7 +2210,6 @@ Nombre d’apprentis pour l’année scolaire 2018-2019 :  62
 Pour l'année 2018-2019, 62 apprentis ont été employés au sein des juridictions du programme, des services administratifs régionaux et à l'École nationale des greffes. Ces ressources ont consommé sur la période l'équivalent de 50,08 ETPT pour une masse salariale cumulée de 658 993 € hors CAS pensions.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -2295,7 +2238,6 @@ Seuls les effectifs décomptés au titre du plafond autorisé d’emplois ont é
 Cependant, ont été exclus de ce décompte les personnels faisant l’objet d’une gestion partagée avec une autre administration : agents détachés entrants ou sortants, agents mis à disposition entrants ou sortants. Il est précisé que les agents non titulaires décomptant du plafond autorisé d’emplois (juges de proximité, assistants de justice, agents contractuels dits vacataires) sont intégrés dans l’assiette des effectifs gérés. Le chiffre retenu d’effectifs gérés au titre de l’année 2019 s’élève à 32 089.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 63 -->
 
 Ont, en outre, été exclus les auditeurs de justice qui, bien que rémunérés sur le budget de l’État, sont gérés par des personnels de l’École nationale de la magistrature, établissement public dont le plafond d’emplois est distinct de celui du programme.
 
@@ -2363,7 +2305,6 @@ Parmi les dépenses de prestations sociales (10 M€), le versement de l'allocat
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le socle d'exécution est inférieur aux prévisions LFI, en raison notamment d'une sous exécution des dépenses globales en 2018 de 3,59 M€. Aussi, tant le socle que les débasages sont inférieurs aux prévisions.
 
@@ -2394,7 +2335,6 @@ L’écart de +0,26 M€ se décline :
 - en un impact du schéma d’emploi 2019 de 9,93 M€ correspondant aux 163 entrées nettes, soit une sur-exécution de 0,34 M€ M€ par rapport à la LFI. Outre l’impact des actualisations mentionnées supra, ce différentiel s’explique principalement par un coût du SE des personnels de catégorie C inférieur de 3,05 M€ aux prévisions malgré l’impact du dépassement du SE sur les autres catégories, notamment en ce qui concerne les greffiers (+2,7 M€).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 65 -->
 
 ### Les mesures générales (0,06 M€) correspondent :
 
@@ -2445,7 +2385,6 @@ Comme évoqué plus haut, le taux de GVT sur lequel était fondée la LFI 2019 �
 - le tribunal foncier en Polynésie pour 0,06 M€ (conforme à la LFI).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p066-t164 pages=66 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2482,7 +2421,6 @@ La mesure NBI non prévue en LFI correspond au report, avec effet rétroactif, d
 Les mesures d'extension de la prime antiterroriste aux agents du greffe de la cour d'appel de Paris et une partie des mesures statutaires en faveur des greffiers n'ont pas pu être mises en œuvre au titre de l'année 2019. Toutefois, il est prévu de les mettre en œuvre en 2020.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 67 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2524,7 +2462,6 @@ Les indicateurs immobiliers des bâtiments abritant l'administration centrale de
 Cette année, les surfaces occupées par l’ENM à Bordeaux et Paris, l’ENG à Dijon, ainsi que le CJN à Nantes ont été dissociées de celles comptabilisées au titre des services déconcentrés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### COMMENTAIRES
 
@@ -2541,7 +2478,6 @@ L'entretien courant intègre les petits travaux de réparation conduits au nivea
 Les dépenses relatives à l’entretien lourd traduisent l’effort réalisé afin d’assurer la pérennité du patrimoine. Ces dépenses intègrent, outre l’entretien normal des bâtiments, des opérations de mise en sécurité et de mise aux normes réglementaires y compris celles liées au Grenelle de l’environnement et à la mise en accessibilité, auxquelles est soumis le patrimoine judiciaire, ainsi que la mise en œuvre, sous l’angle immobilier, du plan de transformation numérique ministériel. En 2019, elles s’établissent à 66,94 M€ en AE et à 65,32 M€ en CP, en hausse sensible par rapport à l’exécution 2018 en AE (52,6 M€) et en CP (53,3M€).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 69 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2565,7 +2501,6 @@ Construit sur la presqu'île de Caen, le nouveau palais de justice de Caen regro
 S'agissant des coûts d'investissement, à la signature du contrat de partenariat intervenue le 18 décembre 2012, une somme de 43 076 711 € d’AE a été engagée au titre de la part investissement. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 21 janvier 2014, un retrait de 2  971 936 M€ d’AE a été effectué, soit un montant engagé ajusté de 40 104 775 € en AE. La prise de possession du bâtiment est intervenue comme prévu le 16 juillet 2015 et les premiers loyers ont été réglés en 2015. La partie des AE engagées correspondant aux indemnités de dédit (4 114 437 €) prévues au contrat, est retraitée au fur et à mesure de l’exécution du contrat et ne fera donc pas l’objet, en principe, d’une couverture en CP (cf. la partie « suivi des crédits de paiement associés à la consommation des autorisations d’engagements (hors titre 2) ». Ainsi, après retraitement, le montant du solde cumulé des engagements avant 2019 s’élevait à hauteur de 39 590 470 €. En 2019, un montant de 1 900 817 € en AE a été engagé au titre de la part financement ainsi qu’un montant de 1 303 545 € au titre de la part fonctionnement des loyers du contrat de partenariat. S’agissant des crédits de paiement, le montant des paiements intervenus en 2019 s'élève à 706 748 € pour la part investissement, conformément à l’échéancier du contrat de partenariat. S'agissant de la part financement des loyers, 1 900 818 € ont été consommés en AE et CP conformément à l'échéancier prévisionnel du contrat de partenariat.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p070-t150 pages=70 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
@@ -2597,7 +2532,6 @@ En 2019, en accord avec les partenaires au contrat et au regard de conditions de
 Dans le cadre du contrat de partenariat du Tribunal de Paris, des travaux complémentaires sont apparus nécessaires, en particulier relatifs au renforcement des dispositifs de sûreté et de sécurité ainsi qu’à des adaptations fonctionnelles des juridictions. L’ampleur de ces modifications induit un coût supérieur au montant du compte de réserve prévu à cet effet dans le cadre du contrat (9 M€). En conséquence, une première enveloppe budgétaire de 25 M€ a été ouverte, dès 2016, en complément du compte de réserve. En 2019, cette enveloppe a été abondée d’un montant supplémentaire de 3 M€. Ces travaux complémentaires font l’objet de fiches modificatives (FM) au contrat de partenariat et les paiements correspondants sont effectués mensuellement en fonction de l’avancement des travaux.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 71 -->
 
 En 2019, le montant des CP consommés au titre des fiches modificatives s’élève à 1,17  M€. Ce montant, en deçà de la prévision initiale (évaluée à 3 M€ en LFI 2019), s’explique par la complexité des études lancées en 2019, relatives aux travaux à réaliser à compter de 2020 en vue de la sécurisation des coursives du Tribunal de Paris, l’amélioration de la sûreté des étages sensibles ainsi que l'aménagement des services du parquet national anti-terroriste (PNAT).
 
@@ -2609,7 +2543,6 @@ En 2019, le montant des CP consommés au titre des fiches modificatives s’él�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p072-t157 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2643,7 +2576,6 @@ En 2019, le montant des CP consommés au titre des fiches modificatives s’él�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 73 -->
 
 ### ANALYSE DES CP DEMANDÉS EN 2019 SUR DES ENGAGEMENTS ANTÉRIEURS À 2019
 
@@ -2676,7 +2608,6 @@ Le montant des restes à payer est évalué à 34,8 M€ contre 45,1 M€ lors d
 Il convient de préciser que les restes à payer en matière de frais de justice résultent quasi-exclusivement de charges à payer. En fin d'année, les BOP ont été incités à procéder au pré-enregistrement dans Chorus des demandes de paiement des mémoires de frais de justice. Ce pré-enregistrement consomme des AE mais pas de CP, générant des restes à payer.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’ensemble des restes à payer seront payés l’année qui suit l’engagement.
 
@@ -2719,12 +2650,10 @@ S’agissant des opérations immobilières en PPP, ces opérations concernent, d
 Dans le cadre de l’exécution des contrats de partenariat, la personne publique a la charge du paiement de la part « investissement » correspondant au remboursement de l’investissement initial effectué par le partenaire et de la part « financement » correspondant au remboursement des intérêts de l’emprunt contracté par le partenaire pour financer l’investissement. Ces deux parts font l’objet d’une facturation trimestrielle tout au long du contrat de partenariat dont le montant cumulé est fixe (à la différence de la part fonctionnement), les montants respectifs des deux composantes variant tout au long du contrat.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 75 -->
 
 Il convient de souligner qu’une partie de ces AE, évaluée à 229 M€ (4 M€ pour le contrat de partenariat du palais de justice de Caen, 225 M€ pour celui du Tribunal de Paris) n’ont pas vocation, en principe, à faire l’objet d’une couverture effective en CP. En effet, en raison des caractéristiques spécifiques des contrats de partenariat, l’engagement ferme initial en AE comprend une indemnité de dédit qui diminue au fur et à mesure de l’exécution du contrat. S’agissant du palais de justice de Caen, la prise de possession est intervenue le 15 juillet 2015. Dans le cadre de ce contrat de partenariat, les retraitements effectués annuellement, au titre de l’indemnité de dédit, depuis la prise de possession représentent un montant cumulé de -0,67 M€ en AE, portant le solde engagé au titre de la part « investissement » à 39,4 M€. S’agissant du contrat de partenariat du Tribunal de Paris, dont la prise de possession est intervenue le 11 août 2017, le retraitement au titre de l’indemnité de dédit, actualisée dans le cadre du refinancement du contrat réalisée en 2019, sera mis en œuvre à compter de l’année 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2766,7 +2695,6 @@ Les frais de justice commerciale concernent essentiellement les frais avancés p
 Faisant suite à une nette diminution de 21,5 % entre 2017 (37 M€) et 2018 (29 M€), la dépense en frais de justice commerciale s’avère fluctuante et est en augmentation de 8,1 % à 31,4 M€ en 2019. Ce sont essentiellement les taxes, redevances ou émoluments des greffiers de commerce (69 % des frais de justice commerciale) qui justifient la majeure partie de la hausse avec une dépense en évolution de +11,7 % (21,8 M€ en 2019, 19,5 M€ en 2018).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 77 -->
 
 Ce constat peut être expliqué d’une part en raison des dépôts aléatoires des mémoires par les greffiers de commerce sur le portail Chorus Pro durant l’année écoulée, et d’autre part aussi par une reprise de l’activité commerciale sur certaines cours ; celle-ci faisant d’ailleurs suite à plusieurs années de baisse. Par ailleurs, les échanges en dialogue de gestion ont permis de mettre en exergue un retard significatif pris sur les paiements 2018 induisant un report de la dépense sur 2019, sans pour autant qu’il s’agisse d’un règlement de charges à payer.
 
@@ -2796,7 +2724,6 @@ Par ailleurs, le montant des honoraires d’enquêtes sociales au civil diminue 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p078-t145 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2839,7 +2766,6 @@ Ces évolutions sont à rapprocher des évènements suivants :
 Enfin, la modernisation des techniques d’enquêtes peut justifier d’un recours accru aux analyses génétiques.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 79 -->
 
 ### Autres services et prestations de service (74,0 M€, +4,5 % par rapport à 2018)
 
@@ -2866,7 +2792,6 @@ D’autre part, les frais de transport de corps connaissent une évolution de +9
 En complément des actions menées, un comité achat formule des propositions ou des orientations sur les segments d’achats étudiés. Il agit à la fois comme prescripteur, en qualifiant et en exprimant le besoin, mais aussi comme «valideur» de solutions ou d’actions proposées par l’administration centrale. L’objectif est de recueillir les besoins des acteurs de terrain pour adapter au mieux les actions en intégrant pleinement les spécificités des métiers des services judiciaires.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Enfin, la cellule d’enquêtes judiciaires intervient au cas par cas sur demande des magistrats pour identifier les entreprises ou les experts susceptibles de répondre à une réquisition (analyses génétiques, accidentologie, etc.). Une mise en concurrence s’opère alors entre les différents acteurs, notamment sur les tarifs proposés en regard de la prestation réalisée.
 
@@ -2897,7 +2822,6 @@ Les frais d’enquêtes sociales rapides, d’enquêtes de personnalité et de c
 Cette évolution devrait se confirmer en 2020, compte tenu de la systématisation des enquêtes sociales rapides (ESR) dans le cadre « du bloc peines » de la LPJ. Cette mesure devrait, par conséquent, aboutir à une augmentation du volume des enquêtes, soit 80 000 supplémentaires et impacter de manière conséquente la dépense.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 81 -->
 
 ### L’indemnisation de la détention provisoire (9,8 M€)
 
@@ -2941,7 +2865,6 @@ L'action couvre l'ensemble des moyens humains permettant à la Cour de cassation
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 05
 
@@ -2992,7 +2915,6 @@ Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune 
 - les dépenses d’intervention, c’est-à-dire les subventions allouées au Conseil national des barreaux (CNB) et à la Fédération des conciliateurs de France.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 83 -->
 
 <!-- tableau id=p083-t168 pages=83 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3035,7 +2957,6 @@ La hausse de l'exécution en AE s'explique principalement par le ré-engagement 
 Le retrait de la consommation en CP porte particulièrement sur les dépenses de pilotage du BOP central (- 5,5 M€ entre 2018 et 2019) qui prend notamment en charge les réparations civiles et décisions de justice pour dysfonctionnement du service public de la justice. L'année 2018 avait effectivement été impactée par des contentieux exceptionnels à fort enjeu (3,3 M€ et 1,9 M€ pour les deux affaires les plus importantes) alors que 2019 est retombée à un régime plus stable (0,29 M€ en moyenne pour les indemnisations exceptionnelles).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Immobilier occupant
 
@@ -3073,7 +2994,6 @@ Les dépenses d'investissement concernent également les investissements autres 
 Les dépenses d'investissement concernent également les investissements, autres qu'immobiliers au profit du propriétaire, réalisés par les cours d'appel comme les rénovations de locaux par exemple.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 85 -->
 
 ### Immobilier propriétaire
 
@@ -3098,7 +3018,6 @@ Le montant total engagé en 2019 en dépenses de titre 5 s’est élevé à 160,
 S’agissant des opérations menées par l’APIJ, un montant de 93 M€ hors quitus ont été engagés, conformément aux délibérations votées en conseil d’administration de l’opérateur. En raison de retraits d’engagement consécutifs à des quitus d’opérations anciennes confiées à l’APIJ effectués en 2019 pour un montant total de -9 M€, le solde exécuté en AE au titres des opérations à l’APIJ s’est élevé à 84 M€. Parmi les principaux engagements réalisés, il convient de citer la réhabilitation et extension du palais de justice de Perpignan (68,2 M€ engagés, pour un budget de 70,2 M€) et la construction du palais de justice de Lille (engagement d’un complément de 21 M€, pour un budget actualisé de 119 M€). Le solde correspond à des engagements réalisés au titre des études préalables menées par l’opérateur sur les opérations inscrites dans la nouvelle programmation judiciaire.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 S’agissant des opérations déconcentrées, la consommation d’AE en titre 5 s’est élevée à 75,3 M€. Peuvent être cités, parmi les engagements réalisés les plus importants, ceux portant sur les opérations préalables dans le cadre de la remise aux normes du TGI de Créteil, la réfection du clos et couvert du TGI de Bobigny, la  création du centre d’archivage des juridictions du ressort de la cour d’appel de Poitiers ainsi que l’opération de regroupement sur un site unique des juridictions paloises.
 
@@ -3137,7 +3056,6 @@ Les dépenses d'intervention (1,72 M€) correspondent aux subventions attribué
 - à la Fédération des conciliateurs de France (0,05 M€).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 87 -->
 
 ### Action 07
 
@@ -3186,7 +3104,6 @@ L’École nationale des greffes est un service à compétence nationale qui ass
 La hausse des dépenses de fonctionnement courant liées à la formation est sous-tendue par le plan de charge de l'école lié à l'exécution du schéma d'emplois, en constante augmentation depuis 2016. La succession et le chevauchement des promotions à forte volumétrie conduisent notamment l'ENG à recourir à l'hébergement extérieur. Le poste des frais d'hôtel et d'hébergement, majoritaire au sein des dépenses de l'école sur cette action, connaît ainsi une augmentation de 25% entre 2018 et 2019.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - Formation régionalisée
 
@@ -3230,7 +3147,6 @@ L'action porte sur la mise en œuvre de la politique de l'accès au droit et à 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 89 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3281,7 +3197,6 @@ L'action porte sur la mise en œuvre de la politique de l'accès au droit et à 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p090-t114 pages=90 -->
 |  | Prévision ETP | Réalisation ETP |
@@ -3292,7 +3207,6 @@ L'action porte sur la mise en œuvre de la politique de l'accès au droit et à 
 La sous-consommation des emplois sous plafond est essentiellement liée au cumul des temps partiels qui représente au 31 décembre 2019 près de 4 ETPT et à une forte mobilité des effectifs ayant pour effet de créer des vacances d’emplois plus ou moins longues.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Justice judiciaire Programme n° 166 91 -->
 
 ## OPÉRATEURS
 
@@ -3324,7 +3238,6 @@ Dans le cadre de la responsabilité des opérateurs à la maîtrise des dépense
 Le montant de la SCSP pour 2019 voté par le conseil d’administration de l’ENM s'élevait à 32,285 M€. Moyennant un pilotage budgétaire affiné, il a été estimé que le montant de la subvention pouvait être minoré sans induire de risque budgétaire tout en permettant la mise en œuvre du plan de charge de l’École. Ainsi, la subvention versée à l’opérateur s’est élevée in fine à 31,785 M€ (-0,5 M€).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2019 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -3376,7 +3289,6 @@ D'une part, les recettes propres avaient été sous-estimées en budget initial 
 D'autre part, des moindres dépenses ont également été constatées suite à l'abandon de certaines actions internes à l'école.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Justice judiciaire Programme n° 166 93 -->
 
 Le fonds de roulement n'a ainsi été minoré que de 0,7 M€, alors qu'initialement il était prévu une diminution de l'ordre de 4 M€. In fine, le fonds de roulement de l'école s'établit à 7,5 M€ représentant 2,51 mois de fonctionnement et sa trésorerie à 9,2 M€.
 
@@ -3443,7 +3355,6 @@ Le fonds de roulement n'a ainsi été minoré que de 0,7 M€, alors qu'initiale
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p094-t362 pages=94 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3483,7 +3394,6 @@ Le fonds de roulement n'a ainsi été minoré que de 0,7 M€, alors qu'initiale
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Justice judiciaire Programme n° 166 95 -->
 
 <!-- tableau id=p095-t136 pages=95 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -3508,7 +3418,6 @@ Le fonds de roulement n'a ainsi été minoré que de 0,7 M€, alors qu'initiale
 La sous consommation des emplois sous plafond est essentiellement liée au cumul des temps partiels qui représente au 31 décembre 2019 près de 4 ETPT et à une forte mobilité des effectifs ayant pour effet de créer des vacances d’emplois plus ou moins longues.
 
 <!-- p. 97 -->
-<!-- entete-page: PROGRAMME 107 -->
 
 # Administration pénitentiaire
 
@@ -3525,7 +3434,6 @@ La sous consommation des emplois sous plafond est essentiellement liée au cumul
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3552,7 +3460,6 @@ La LFI 2019 prévoyait la création de 959 emplois. La réalisation globale du s
 Enfin, l’année 2019 a également été marquée par la réorganisation des services centraux de la direction de l’administration pénitentiaire, entrée en vigueur le 15 juin 2019. L’organisation de la direction de l’administration pénitentiaire autour d’un directeur, d’un directeur-adjoint et de deux services répond à des exigences de lisibilité et d’opérationnalité. Le service des métiers, comprend la sous-direction de l’insertion et de la probation et la sous-direction de la sécurité. Le service de l’administration comprend trois sous-directions support : une nouvelle sous-direction dédiée à l’expertise (des besoins exprimés par les services déconcentrés sur les questions opérationnelles complexes), la sous-direction ressources humaines et des relations sociales, et une sous-direction chargée de la synthèse budgétaire du programme 107 et de l’ensemble des fonctions soutien (achats, immobilier, systèmes d’information, PPP et gestion déléguée...).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 99 -->
 
 Cette réorganisation vise entre autres à porter efficacement la réforme pénale de la loi du 23 mars 2019  : elle permet une concentration des leviers susceptibles de faire prospérer les mesures propres à la nouvelle échelle des peines, au sein d’une sous-direction de l’insertion et de la probation, ce qui renforce d’une part l’efficacité des échanges entre les deux départements chargés de l’application de la loi et donne à cette structure une réelle capacité de coordination interministérielle. En matière de sécurité, la rationalisation des moyens dans une seule sous-direction autorise une approche des dossiers de sécurité par les risques plus équitable, qui a notamment permis de lancer les travaux de classification des établissements pénitentiaires et d’évaluation des personnes détenues pour favoriser l’émergence de nouveaux régimes de détention, comme les régimes de responsabilité ou les structures d’accompagnement vers la sortie.
 
@@ -3583,7 +3490,6 @@ S’agissant des QER, en complément des trois quartiers déjà existants en ré
 En milieu ouvert, la direction de l’administration pénitentiaire a expérimenté, pendant deux ans à partir du mois d’octobre 2016, un dispositif de prise en charge intensive des radicalisés (RIVE) dans le cadre d’un marché public. L’objectif était de mettre en place, en complément de la prise en charge par un service pénitentiaire d’insertion et de probation qui demeure titulaire du mandat judiciaire, un suivi renforcé et pluridisciplinaire de personnes faisant l’objet d’une procédure ou exécutant une peine en lien avec une infraction terroriste. L’évaluation de ce dispositif a mis en exergue l’efficacité d’un accompagnement intensif dans le processus de désengagement de l’idéologie violente. Aussi, le plan national de prévention de la radicalisation a-t-il étendu et rénové ce dispositif à Marseille, Lyon et Lille en 2019. Ce dispositif a par ailleurs été étendu aux personnes radicalisées, condamnés ou prévenues pour des faits de droit commun.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2019 -->
 
 Depuis le 15 juin 2019, le renseignement pénitentiaire est structuré sous la forme d’un service à compétence nationale, le service national du renseignement pénitentiaire (SNRP), placé sous l’autorité directe du directeur de l’administration pénitentiaire. Il est désormais organisé en un réseau réparti selon trois échelons : un échelon central, dix cellules interrégionales du renseignement pénitentiaire (CIRP) et des délégations locales du renseignement pénitentiaire en établissement. Le SNRP compte 294 agents fin 2019 (329 d’ici fin 2020) auxquels s’ajoutent 143 correspondants locaux du renseignement pénitentiaire en établissement et en services d’insertion et probation (SPIP). Ce service a poursuivi en 2019 sa montée en charge par la professionnalisation des agents du renseignement pénitentiaire  ; ainsi, le SNRP et l’Ecole nationale d’administration pénitentiaire (ENAP) se sont vus confier une mission de préfiguration d’un département de formation dédié au sein de l’ENAP. Le département de formation du renseignement pénitentiaire (DFRP) a ainsi vu le jour le 1er février 2020. Il répond aux orientations du plan de formation du SNRP  en concevant et en mettant en œuvre des actions de formation continue et d’adaptation à l’emploi pour les personnels du SNRP. Il apporte également sa contribution à la formation initiale des agents de l’administration pénitentiaire ainsi qu’à leur sensibilisation à la thématique du renseignement pénitentiaire.
 
@@ -3600,7 +3506,6 @@ En application de la circulaire interministérielle du 28 septembre 2017 relativ
 Enfin, dans la suite du relevé de conclusion du 29 janvier 2018, la direction de l’administration pénitentiaire a fortement renforcé les moyens matériels et techniques mis à disposition des personnels pénitentiaires : une première enveloppe budgétaire de 3 millions d’euros a permis l’acquisition d’une première vague de dotations individuelles et d’équipements de sécurité à destination en priorité des agents exerçant dans les quartiers les plus sensibles (isolement et quartier disciplinaire notamment). L’installation de passe-menottes sur les grilles et les portes des cellules de ces quartiers sensibles a également été financée pour sécuriser le travail des agents au quotidien. Le renouvellement des émetteurs-récepteurs, la dotation pour les agents affectés en quartiers spécifiques de gilets pare-lames, de casques d’intervention et de gants adaptés ont également été commandés et progressivement livrés au cours de l’année 2019.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 101 -->
 
 Parallèlement, l’administration pénitentiaire continue d’œuvrer pour la lutte contre les phénomènes de violences. L’année 2019 a vu la refonte du régime disciplinaire pour réprimer plus sévèrement les auteurs de violences, mais aussi la mise en service des unités pour détenus violents (UDV) afin de créer un nouveau régime de détention, au service d’une prise en charge spécifique des auteurs de violence. En effet, ces unités offrent les conditions d’une gestion sécurisée des publics difficiles, soit parce qu’ils sont susceptibles d’effectuer un passage à l’acte, soit parce qu’ils en ont déjà commis.  En outre, la prise en charge, qui repose sur les principes d’individualisation et de progressivité, tant au regard des mesures de sécurité que du contenu du programme, doit se donner pour objectif de travailler sur le désengagement de la violence. Le déploiement de ces unités s’inscrit plus largement dans la politique globale de lutte contre les violences en détention, lancée par la DAP dès 2014.
 
@@ -3617,7 +3522,6 @@ La part de personnes condamnées bénéficiant d’un aménagement de peine sous
 En matière de prévention de la récidive et de promotion de la réinsertion, l’action des SPIP auprès des personnes détenues, dès leur entrée en détention avec l’élaboration de parcours d’exécution de peine construits, individualisés et progressifs jusqu’à une prise en charge en milieu ouvert, est essentielle. Les outils mis à disposition des services pénitentiaires d’insertion et de probation ont été renforcés avec le déploiement du référentiel des pratiques opérationnelles (RPO), qui a débuté en 2018 dans l’ensemble des SPIP, le début de l’année ayant été consacré à la formation des cadres. Cette doctrine, qui clarifie les modalités d’intervention notamment sur le plan de l’évaluation du public, s’appuie sur les règles européennes de probation (REP), qui garantissent les obligations et droits fondamentaux de la personne prise en charge. L’enjeu en 2019 a été d’accompagner les services pour une appropriation progressive et pérenne par l’ensemble des professionnels des SPIP de ces méthodes d’intervention rénovées auprès des PPSMJ, notamment par le biais de la formation adaptée, mais également la sensibilisation des autorités judiciaires et des chefs d’établissement. Un comité national de suivi, associant les services centraux et déconcentrés de l’administration pénitentiaire, ainsi que les acteurs de terrain, veille aux bonnes conditions de  ce déploiement.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2019 -->
 
 Les activités sont fondamentales dans un parcours de détention pour préparer la réinsertion et prévenir la récidive. L’effort consacré à leur développement sera amplifié grâce aux moyens supplémentaires dédiés à cet objectif prioritaire dans le cadre du budget pluriannuel, pour proposer 5 heures d’activité par jour et par personne détenue. L’augmentation et la pérennisation des activités et actions proposées aux personnes détenues rejoint la finalité de les impliquer de manière active et utile dans leur parcours de réinsertion. En développant une offre d’activités pluridisciplinaire, ce n’est pas l’offre de « loisirs » ou la finalité « occupationnelle » qui est visée, mais bien la construction, par tous les leviers mobilisables, de projets de sortie et donc de retour à la vie en société.
 
@@ -3642,7 +3546,6 @@ Cette plateforme permettra, en outre, à l’ensemble des acteurs de la chaîne 
 Le premier palier, offrant une géolocalisation de l’ensemble de l’offre de postes de TIG et proposant un outil de prospection à destination des référents territoriaux, a été déployé dès le mois de décembre 2019 à tous les SPIP et services territoriaux de la PJJ. Elle est accessible dans l’ensemble des juridictions depuis début février 2020. La connexion au profit des avocats via le RPVA est techniquement opérationnelle et pourra être mise en œuvre dès la formalisation de l’accord du Conseil national des barreaux (CNB). Les structures d’accueil y auront accès à compter de la fin du mois d’avril prochain.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 103 -->
 
 Le deuxième palier, permettant la gestion en ligne de la mesure de TIG, est programmé pour l’automne 2020. Un troisième palier, au 1er semestre 2021, offrira notamment des possibilités de e-learning et d’accompagnement à destination des tuteurs et structures d’accueil.
 
@@ -3673,7 +3576,6 @@ Le Président de la République a pris l’engagement de créer 7 000 places su
 Le programme immobilier, adossé à la loi de programmation pour la Justice, prévoit la construction de 49 établissements ; ces structures seront construites sur les territoires où les besoins sont les plus importants au regard du nombre actuel de places de détention et de la projection à dix ans de la population pénale. Il a également été tenu compte de l’impact de la réforme pénale, qui promeut les alternatives à l’incarcération pour les peines de moins d’un an en particulier.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2019 -->
 
 A fin 2019, 90 % des 7 000 places de détention devant être livrées en 2022 étaient d’ores et déjà en phase opérationnelle. Au 1er janvier 2020, la situation se décline comme suit :
 
@@ -3700,7 +3602,6 @@ L’administration pénitentiaire a également maintenu son engagement contre le
 En matière d’amélioration des conditions de travail et de reconnaissance professionnelle, l’administration pénitentiaire a poursuivi en 2019 une politique de ressources humaines à même de répondre aux objectifs ambitieux de recrutements fixés pour le quinquennal. Outre la poursuite des actions de communication et de modernisation des concours recentrées sur des publics plus ciblés, le concours de surveillants pénitentiaires a été modernisé afin notamment de raccourcir les délais de sélection. A cet égard, cette réforme permet également de rendre beaucoup plus régulier le flux de stagiaires sortant d’école et ainsi de réduire les pics de vacances infra-annuels de moitié sur l’année. Par ailleurs, elle permet de réduire les délais entre les résultats du concours et l’entrée à l’école qui créaient des délais d’attente propices aux renoncements.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 105 -->
 
 Pour renforcer l’attractivité de ses carrières et fidéliser les personnels, l’administration pénitentiaire a mis en œuvre plusieurs revalorisations indemnitaires : l’indemnité pour charges pénitentiaires des surveillants pénitentiaires a augmenté de 40 % au 1er janvier 2018 pour être portée à 1400 €, l’indemnité dimanches et jours fériés a augmenté de 10 € au 1er mars 2018 et la prime de sujétions spéciales aura augmenté de 2 points (soit 28 % à terme) pour l’ensemble des personnels de surveillance d’ici à 2021, à raison de 0,5 point d’augmentation chaque année.
 
@@ -3733,7 +3634,6 @@ Enfin, les travaux relatifs aux réformes statutaires concernant les corps propr
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3781,7 +3681,6 @@ LC : libération conditionnelle
 PPSMJ: personnes placées sous main de justice
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 107 -->
 
 Sources de données : statistiques DAP, sous-direction de l’expertise /bureau de la donnée
 
@@ -3836,7 +3735,6 @@ Mode de calcul : le pourcentage de personnes détenues stagiaires de la formatio
 Le nombre d’heures stagiaires de la formation professionnelle (heures stagiaires) cumule le nombre d’heures réalisées par les personnes détenues au titre de la formation professionnelle sur l’année considérée.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Le nombre moyen d’heures professeurs de l’éducation nationale pour 100 détenus comporte au numérateur le nombre d’heure professeurs de l’Éducation nationale au cours de l’année multiplié par cent. Le dénominateur comptabilise le nombre moyen de personnes détenues au cours de l’année.
 
@@ -3895,7 +3793,6 @@ Source des données : les données sont extraites de l’application APPI (le lo
 Fréquence : annuelle
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 109 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3928,7 +3825,6 @@ INDICATEUR 1.3 : POURCENTAGE DE DÉTENUS BÉNÉFICIANT D’UNE FORMATION GÉNÉR
 Depuis la décentralisation de la formation professionnelle, cette compétence a été reprise par les régions. Par ailleurs, la création de l’Agence du travail d'intérêt général et de l'insertion professionnelle des personnes placées sous main de justice (ATIGIP) en décembre 2018, vise, en complément des autres missions assignées, au développement de la formation professionnelle et de l’apprentissage. L’année 2019 est donc une année de transition, et les résultats n’ont pu être consolidés pour cet exercice.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Néanmoins, la convention nationale signée entre la direction de l’administration pénitentiaire et Régions de France le 20 avril 2018 fixe un cadre opérationnel pour l’élaboration et la mise en œuvre de cette politique publique  : l’enjeu consiste désormais, pour les régions, à proposer des formations adaptées aux publics pénitentiaires.
 
@@ -3953,7 +3849,6 @@ Les remontées de données manuelles liées à cet indicateur n’ont pu être c
 En effet, malgré une meilleure prise en considération des victimes au sein des pratiques professionnelles des SPIP (intégration de la justice restaurative par l’article 18 de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales), l’évolution des résultats reste fonction de la capacité des PPSMJ à rembourser l’intégralité des sommes prévues par l’échéancier. Or, une part conséquente de ces publics se trouve dans une situation de grande précarité économique.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 111 -->
 
 ### OBJECTIF 2
 
@@ -4007,7 +3902,6 @@ Fréquence : mensuelle
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -4059,7 +3953,6 @@ Sources de données : Analyse statistiques de la sous-direction de la sécurité
 Fréquence : Annuelle.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 113 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4104,7 +3997,6 @@ Le taux d’occupation 2019 des parloirs familiaux (PF) s’établit pour sa par
 De la même manière que pour les UVF, il convient de noter que plusieurs établissements ont été dotés, courant 2019, de ces dispositifs : 9 PF à la MA de Paris-la-Santé, 3 PF au CP de Saint-Quentin-Fallavier, 2 PF au CP de Varennes-Le-Grand et 2 PF au CD Ecrouves.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 De plus, le taux d’accessibilité des parloirs familiaux a augmenté entre 2018 et 2019, passant de 58% à 63%. Cette augmentation améliore l’offre faite aux bénéficiaires, qui disposent davantage de créneaux de réservation possible, mais elle implique une diminution du taux d’occupation des dispositifs si elle n’est pas accompagnée d’un afflux de demandes de visite en PF. La non atteinte de la cible peut donc s’expliquer par ces éléments et ne peut être assimilée à une désaffection de ce dispositif.
 
@@ -4141,7 +4033,6 @@ Mode de calcul : nombre d’évasions au cours de l’année considérée pour 1
 Sources de données : agrégation de données de la sous-direction de la sécurité pénitentiaire / bureau de la prévention des risques
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 115 -->
 
 ### INDICATEUR 3.2 Nombre d'actes de violence pour 1000 personnes détenues
 
@@ -4189,7 +4080,6 @@ L’année 2019 compte 10 évasions à partir de la détention, auxquelles s’a
 Courant 2019, l’administration centrale a fait l’objet d’une réorganisation avec, notamment, la création d’un bureau de la prévention des risques. L’évasion a clairement été identifiée avec la violence et l’influence négative comme l’une des grandes familles de risque. À ce titre, un travail sur la classification des établissements est actuellement en cours pour intégrer une analyse plus fine de l’exposition à ce risque dans les établissements et en tirer les conséquences à terme, soit sur les mesures à mener pour renforcer la sécurité des lieux, soit pour orienter les détenus en fonction de leur exposition à ce risque.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Par ailleurs, plusieurs dispositifs ont été déployés au niveau national afin de compléter les actions menées en 2018. C’est notamment le cas de la pose de nouveaux filins anti-hélicoptères sur les zones non couvertes, de l’installation de deux dispositifs de lutte anti drones et du déploiement de la solution dédiée à la détection et la neutralisation des communications illicites (brouillage).
 
@@ -4212,7 +4102,6 @@ Les mesures du plan national de prévention de la radicalisation (PNPR) du 23 f�
 L’écart constaté entre le résultat et le prévisionnel est lié au périmètre des PPRV. En 2019, ces derniers étaient en effet uniquement prévus dans les 79 établissements susceptibles d’accueillir des personnes poursuivis ou condamnés pour faits de terrorisme. Or, les détenus radicalisés de droit commun sont incarcérés au sein de l’ensemble des établissements pénitentiaires, ce qui élargirait mécaniquement l’assiette.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 117 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4255,7 +4144,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4322,7 +4210,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 119 -->
 
 <!-- tableau id=p119-t554 pages=119 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4335,7 +4222,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4380,7 +4266,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 121 -->
 
 <!-- tableau id=p121-t136 pages=121 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -4428,7 +4313,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p122-t136 pages=122 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4448,7 +4332,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 123 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4489,7 +4372,6 @@ L’exécution 2019 en crédits de paiement hors titre 2 du programme s’élèv
 Le programme 107 a fait l’objet d'un amendement à l’occasion de l’examen du PLF 2019. Cet amendement concerne d’une part la revalorisation des indemnités kilométriques et d’autre part de la revalorisation des barèmes des frais de nuitée. À cette fin, les crédits du programme ont été majorés de 0,5 M€ en AE et en CP.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4528,7 +4410,6 @@ Les attributions de produits ont concerné :
 - le produit des cessions de biens mobiliers bénéficiant aux services pénitentiaires, pour 144 706 €.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4577,7 +4458,6 @@ Dans le cadre du schéma de fin de gestion, la totalité de la réserve sur le t
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le plafond d'emplois est sous-consommé de 658 ETPT si l'on tient compte des 10 transferts en gestion.
 
@@ -4621,7 +4501,6 @@ La réalisation du schéma d'emplois de la direction de l'administration pénite
 L'essentiel de la sous-exécution porte sur la catégorie "C Personnels de surveillance" (-171 ETP) et plus particulièrement sur les surveillants (corps d'encadrement et d'application des personnels de surveillance).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 127 -->
 
 Le facteur déterminant de la sous-exécution est le moindre niveau de recrutement de surveillants : 1 504 élèves surveillants sont entrés à l'ENAP en 2019 alors que 1 789 recrutements avaient été autorisés, soit un écart de 185 ETP. Cette situation illustre les difficultés de recrutement que rencontre l’administration pénitentiaire. Toutefois, plusieurs mesures sont mises en œuvre afin d’y remédier. La réforme de la formation des surveillants, la mise en œuvre depuis 2019 d’une prime de fidélisation et à compter de 2020 d’un concours national à affectation locale doivent en effet permettre de maximiser la capacité de l’administration pénitentiaire à recruter et à réduire les départs prématurés de personnel.
 
@@ -4660,7 +4539,6 @@ Nombre d’apprentis pour l’année scolaire 2018-2019 :  101
 En décembre 2019, 114 apprentis effectuaient leur formation dans les services déconcentrés et centraux de l'administration pénitentiaire.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p128-t161 pages=128 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -4702,7 +4580,6 @@ En décembre 2019, 114 apprentis effectuaient leur formation dans les services d
 L'administration pénitentiaire a dépensé 3,5 M€ au titre de l'allocation d'aide au retour à l'emploi, soit une augmentation de 25 % par rapport à 2018. Le nombre de bénéficiaires est passé de 896 à 1 113.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 129 -->
 
 <!-- tableau id=p129-t141 pages=129 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4756,7 +4633,6 @@ La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique
 - au paiement d'un contentieux lié à l'absence de versement de l’indemnité logement à Mayotte (0,3 M€).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La ligne « Autres » de la rubrique « Autres variations des dépenses de personnel » (11,35 M€) recouvre :
 
@@ -4808,7 +4684,6 @@ Au total, la consommation des crédits du titre 2 s’est élevée à 1 672,9 M�
 Les coûts d'entrée et de sortie sont issus de l'infocentre INDIA-Remu et ne prennent pas en compte le coût des agents contractuels ventilés dans les catégories d'emplois. Le coût d'entrée chargé des agents contractuels hors aumôniers est estimé à 28 820 €. Le coût de sortie chargé des agents contractuels hors aumôniers est estimé à 27 610 €.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 131 -->
 
 <!-- tableau id=p131-t136 pages=131 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4841,7 +4716,6 @@ Le protocole PPCR initialement prévu en 2018 a été mis en œuvre en 2019 : i
 L'action sociale de la mission Justice est financée par le programme 310 « Conduite et pilotage de la politique de la justice » .
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -4877,7 +4751,6 @@ Explications suivant les repères du tableau ci-dessus :
 7) Les dépenses d’entretien courant et d’entretien lourd ont été estimées sur la base du périmètre du document de politique transversale relatif à la politique immobilière de l’État.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 133 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4926,7 +4799,6 @@ Les établissements du NPI ont atteint leur rythme normal de consommation en 201
 Les loyers consommés au titre de ces quatre établissements ont représenté en 2019 45,7 M€ en CP pour le titre 3 (fonctionnement et financement) et 30,4 M€ en CP pour le titre 5.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La direction de l'administration pénitentiaire (DAP) a engagé une démarche volontariste pour profiter des conditions favorables proposées par les marchés financiers afin de refinancer les emprunts bancaires privés initiaux adossés à deux contrats de partenariat (PPP), dont les maturités sont alignées sur la durée de la phase d’exploitation des sites (25 ans, soit jusqu’en 2040). Le principal enjeu de ces opérations consiste à optimiser les loyers « investissement-financement » payés par l’État, en réduisant les marges bancaires. Le refinancement permet également d’améliorer la structure financière issue de la période de construction. Les négociations menées par la DAP ont permis d’augmenter significativement les réductions de loyers revenant à l’État, pour les porter plus de 30 M€ d’économies cumulées entre 2019 et 2040.
 
@@ -4974,7 +4846,6 @@ Le lot 2 de construction en AOT-LOA, lancé en octobre 2006, a permis la réalis
 - maison d’arrêt de 400 places au Mans (site de Coulaines), livré en janvier 2010.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 135 -->
 
 Le lot 3, réalisé dans le cadre d'un contrat de partenariat conclu en application de l’ordonnance n° 2004-559 du 17 juin 2004 et signé en février 2008, a permis la création de 1 996 places supplémentaires réparties sur les trois établissements suivants :
 
@@ -5016,7 +4887,6 @@ En 2019, les loyers versés représentent 90,8 M€ en CP pour le titre 3 (fonct
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p136-t167 pages=136 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5050,7 +4920,6 @@ En 2019, les loyers versés représentent 90,8 M€ en CP pour le titre 3 (fonct
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 137 -->
 
 Le montant prévisionnel des AE qui restent à couvrir par des CP au 31 décembre 2019 est de 4 574 M€ contre 4     597 M€ en 2018.
 
@@ -5086,7 +4955,6 @@ Les autres AE immobilières non couvertes par des CP au 31 décembre 2019 ont é
 Enfin, il convient de rajouter à ces montants 24 M€ d'AE sur la gestion publique de titre 3 (charges à payer, marchés pluriannuels notamment de maintenance ou de fluides) et 112 M€ sur les autres moyens de fonctionnement (charges à payer ou baux pluriannuels des SPIP).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5133,7 +5001,6 @@ DÉPENSES DE FONCTIONNEMENT
 La consommation négative sur la ligne subvention pour charges de service public (catégorie 32) résulte d’une erreur d’imputation d'un désengagement d'une subvention (catégorie 64), soit - 14 940 € en AE et en CP.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 139 -->
 
 #### CONTRÔLE DES PERSONNES PLACÉES SOUS MAIN DE JUSTICE : LES AMÉNAGEMENTS DE PEINE, ALTERNATIVES À L’INCARCÉRATION (25,1 M€ EN AE ET 27,2 M€ EN CP)
 
@@ -5170,7 +5037,6 @@ La consommation de crédits au titre de la sécurisation et de la maintenance de
 Ces crédits ont permis le financement de la sécurisation passive (caillebotis, concertina, etc.), de la sécurisation active (armes, munitions, équipements de protection individuelle, etc.) et de la maintenance des établissements en gestion publique.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 S’agissant du marché d’équipements de brouillage des communications illicites, le montant des dépenses s'élève pour l'exercice 2019 à 21,2 M€ en AE et 14,5 M€ en CP. Le déploiement du marché concerne le centre pénitentiaire de Vendin-le-Vieil pour la DISP de Lille, les établissements de Paris-La-Santé et d'Osny pour la DISP de Paris, les centres pénitentiaires de Rennes-Vezin et Condé-sur-Sarthe pour la DISP de Rennes, le centre de détention Montmédy pour la DISP de Strasbourg et le centre pénitentiaire de Seysses pour la DISP de Toulouse.
 
@@ -5217,7 +5083,6 @@ Les crédits immobiliers AOT-LOA et PPP consommés au titre des investissements 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 141 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -5250,7 +5115,6 @@ En 2019, ces crédits ont permis la réalisation des opérations suivantes :
 - la poursuite de l’agenda d’accessibilité des établissements (0,9 M€ en AE et 0,7 M€ en CP) ;
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - le financement des travaux liés à la requalification de quartiers actuels en structures d’accompagnement vers la sortie (SAS) (3,5 M€ en AE et 2,4 M€ en CP) ;
 
@@ -5305,7 +5169,6 @@ Cette enveloppe de crédits a permis de régler des factures anciennes impayées
 Les crédits de paiement correspondant à la part des loyers relative aux coûts d’investissement et aux intérêts intercalaires s’élèvent, pour les 14 établissements pénitentiaires concernés en service en 2019, à 61,1 M€.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 143 -->
 
 <!-- tableau id=p143-t120 pages=143 -->
 | En CP | Loyer du T5 |
@@ -5348,7 +5211,6 @@ La consommation négative de crédits de paiement des subventions d’équipemen
 Les dépenses réelles d’intervention pour la santé s’élèvent à 0,09 M€ en AE et en CP. Une circulaire interministérielle DAP/DGOS du 13 mars 2006 a prévu la réalisation par les centres hospitaliers de chambres sécurisées. La réalisation des travaux est subventionnée par l’administration pénitentiaire, à raison de 15 245 € par chambre, pour un total de 237 chambres. En 2019, 6 chambres ont été financées pour 0,09 M€ en AE et en CP. En exécution, la programmation budgétaire initiale a été ajustée pour tenir compte des aléas (retard sur les opérations, délais liés à la transmission des demandes de subvention à la direction de l’administration pénitentiaire…).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -5394,7 +5256,6 @@ DÉPENSES DE FONCTIONNEMENT
 La consommation en gestion déléguée s’élève à 49,5 M€ en AE et 303,4 M€ en CP, pour une dotation initiale de 58,3 M€ en AE et 313,5 M€ en CP (montants LFI).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 145 -->
 
 ### L’exécution des crédits par marché se répartit ainsi :
 
@@ -5460,7 +5321,6 @@ Le marché 2015-B est un marché multi-services qui concerne 7 établissements e
 - lot 3 : le CD de Roanne, la MA de Lyon-Corbas et le CP de Nancy.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pour 2019, l’exécution des crédits destinés à assurer le fonctionnement de ce marché s’est élevée à 32,7 M€ en CP, pour une budgétisation de 38,8 M€.
 
@@ -5505,7 +5365,6 @@ Le coût des prestations réalisées au titre de l'exercice 2019 s'élève à 0,
 En 2019, la consommation des crédits d’ouverture et d’accompagnement s’établit à 25,2 M€ en AE et 23  M€ en CP. Ces crédits permettent de financer les dépenses non couvertes par les contrats de GD (uniformes, dégradations individuelles volontaires, dépenses des services administratifs non prises en charge par le prestataire), ainsi que le primo-équipement des établissements récemment ouverts.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 147 -->
 
 #### ÉTABLISSEMENTS EN GESTION PUBLIQUE (220,2 M€ EN AE ET 159,4 M€ EN CP)
 
@@ -5540,7 +5399,6 @@ La création, à compter du 10 décembre 2018, de l’agence du travail d’int�
 28,65% de la population pénale a travaillé entre le 1er janvier et le 31 décembre 2019 (28,18% en 2018), soit une moyenne mensuelle d’environ 20 387 personnes (19 824 en 2018). Cette amélioration légère marque un arrêt d’une dégradation continue, depuis le début des années 2000, du pourcentage de personnes détenues travaillant.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La répartition, par régime de travail, s’établit comme suit :
 
@@ -5579,7 +5437,6 @@ Plusieurs chantiers ont été initiés en 2019, dont les effets ne peuvent encor
 La dynamisation du réseau des responsables de formation. Comme les référents territoriaux pour le travail d’intérêt général (TIG), les collaborateurs en charge de la formation professionnelle sont progressivement dotés d’outils et de méthodes de travail renouvelés.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 149 -->
 
 En 2019, la consommation des crédits au titre de la formation professionnelle s’élève à 7 M€ en AE et 6,2 M€ en CP.
 
@@ -5616,7 +5473,6 @@ Pour permettre la réalisation effective de ce principe, l’administration pén
 Ces aides directes participent à la lutte contre la pauvreté en permettant aux détenus qui le nécessitent de bénéficier de titres de transport (à l’occasion d’une permission de sortie ou d’une libération) ou de vêtements.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 #### Les subventions aux associations (6,6 M€ en AE et en CP)
 
@@ -5658,7 +5514,6 @@ Le montant global des subventions versées aux associations en 2019 s’élève 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 151 -->
 
 DÉPENSES HORS TITRE 2
 
@@ -5703,14 +5558,12 @@ DÉPENSES D’INTERVENTION
 Ces dépenses correspondent aux subventions nationales versées au niveau central à des associations. Les dépenses s’élèvent à 0,9 M€ en AE et en CP.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Ces dépenses correspondent au versement complémentaire de 1,2 M€ en CP réalisé au profit de l'ENAP pour la réalisation de travaux structurants : l’installation d’une clôture périmétrique, l’extension de la salle de musculation et l’extension du stand de tir.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 153 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5764,7 +5617,6 @@ En sus de la subvention pour charges de service public versée à l'Ecole nation
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p154-t164 pages=154 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5793,7 +5645,6 @@ En sus de la subvention pour charges de service public versée à l'Ecole nation
 La création des 20 postes supplémentaires en LFI a permis le recrutement effectif de 14,46 ETPT. Cette sous-exécution est notamment liée aux difficultés de recrutement de titulaires dans le cadre des campagnes de mobilité, notamment des personnels administratifs.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Administration pénitentiaire Programme n° 107 155 -->
 
 ## OPÉRATEURS
 
@@ -5834,7 +5685,6 @@ Au cours de l’année 2019, l’ENAP a pris en charge (retours de stages et arr
 Sur la période 2016-2020, le coût du schéma pluriannuel de stratégie immobilière (SPSI) est estimé à 2 M€.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p156-t149 pages=156 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5881,7 +5731,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Administration pénitentiaire Programme n° 107 157 -->
 
 <!-- tableau id=p157-t141 pages=157 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -5921,7 +5770,6 @@ Par ailleurs, le montant de subvention pour charges de service public inclue non
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p158-t130 pages=158 -->
 - **Unité** : (en milliers d'euros)
@@ -5985,7 +5833,6 @@ Par ailleurs, le montant de subvention pour charges de service public inclue non
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Administration pénitentiaire Programme n° 107 159 -->
 
 <!-- tableau id=p159-t140 pages=159 -->
 - **Unité** : (en milliers d'euros)
@@ -6025,7 +5872,6 @@ L'abondement de la trésorerie non fléchée de 0,3 M€ en fin d'année s'expli
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2019.
 
 <!-- p. 161 -->
-<!-- entete-page: PROGRAMME 182 -->
 
 # Protection judiciaire de la jeunesse
 
@@ -6041,7 +5887,6 @@ L'abondement de la trésorerie non fléchée de 0,3 M€ en fin d'année s'expli
 <!-- /sommaire -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection judiciaire de la jeunesse Programme n° 182 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6082,7 +5927,6 @@ Les services chargés de la mise en œuvre du programme 182 coordonnent leurs in
 Dans ce cadre, la DPJJ concourt également à la politique publique transversale «  Justice des mineurs » et dans le champ de l’interministérialité, à la bonne exécution des politiques publiques en faveur de la jeunesse. Pour ce faire, elle intervient au titre des politiques transversales de l’inclusion sociale, de la ville, de la prévention de la délinquance, du logement, et de celles dédiées à la jeunesse, dont les objectifs sont tous étroitement liés.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2019 Protection judiciaire de la jeunesse BILAN STRATÉGIQUE Programme n° 182 163 -->
 
 Durant l’année 2019, la DPJJ a notamment contribué à la mise en place des modalités de déploiement du service national universel (SNU) initié par le gouvernement. Une phase de préfiguration de ce dispositif a été déployée en juin 2019. L’analyse de cette préfiguration permet aujourd’hui d’ajuster les modalités de mise en œuvre et de déploiement du SNU pour l’année 2020.
 
@@ -6107,7 +5951,6 @@ En 2019, la DPJJ a poursuivi son objectif d’organisation de la concertation en
 La loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice (LPJ) a autorisé le Gouvernement à réformer l’ordonnance du 2 février 1945 par voie d’ordonnance dans les conditions de l’article 38 de la Constitution. Les dispositions législatives spécifiques à la justice pénale des mineurs ont été regroupées dans un code de la justice pénale des mineurs (CJPM) annexées à l’ordonnance n° 2019-950 du 11 septembre 2019. Elles seront complétées par des dispositions réglementaires actuellement en cours d’élaboration.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection judiciaire de la jeunesse Programme n° 182 BILAN STRATÉGIQUE PLR 2019 -->
 
 Au niveau organisationnel, dans le cadre de la LPJ et de la préparation à la mise en œuvre du CJPM, la DPJJ a engagé une réflexion autour de l’évolution de ses dispositifs de prise en charge afin de développer les alternatives à l’incarcération, de répondre aux attentes des magistrats et de diversifier les modalités de prise en charge.
 
@@ -6128,7 +5971,6 @@ Concernant la conduite de l’action éducative, la DPJJ réaffirme son engageme
 Cela s’est traduit en 2019 par une volonté de renforcer l’accompagnement des jeunes les plus en difficulté suivis en milieu ouvert en travaillant à l’amélioration de la pluridisciplinarité et des spécificités de chaque corps professionnel au sein des services de la PJJ. De plus, une attention particulière a été portée sur la qualité de la mise en œuvre de la mesure d’investigation judiciaire au civil et au pénal dans le respect des besoins fondamentaux de l’enfant et de l’adolescent (état des lieux des pratiques à partir des rapports d’audit des services déconcentrés, lancement d’une mission thématique conduite par l’inspection générale de la justice). Pour ce faire, les marges de manœuvre des responsables de BOP ont été renforcées et une expérimentation nationale de mise en œuvre de projets de justice restaurative complémentaire et autonome de la procédure judiciaire a été engagée. Ces réponses doivent tendre vers des objectifs protéiformes, de prévention de la récidive ou de la réitération et plus largement, vers un objectif d’insertion ou de réinsertion, de réduction des risques et d’un mieux-être en matière de santé des adolescents confiés à la PJJ.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2019 Protection judiciaire de la jeunesse BILAN STRATÉGIQUE Programme n° 182 165 -->
 
 L’individualisation de la prise en charge suppose également de diversifier ses modalités et de s’assurer de la continuité des parcours au sein des différents dispositifs institutionnels, dont le territoire doit être garant, y compris lors du passage de la minorité à la majorité afin d’éviter toutes ruptures qui pourraient nuire à la situation du jeune majeur. Ces réponses doivent tendre vers un objectif de prévention de la récidive ou de la réitération et plus largement vers un objectif de réinsertion.
 
@@ -6147,7 +5989,6 @@ Enfin, le travail autour de la prise en charge de mineurs ayant des problématiq
 L’ambition de la direction est de consolider une gouvernance tournée vers l’amélioration continue de l’action conduite par l’ensemble des professionnels et de s’assurer d’une déclinaison effective des orientations, chaque niveau étant conforté dans son périmètre de compétences. L’objectif est de pouvoir renforcer la capacité de pilotage des échelons déconcentrés afin de faciliter les initiatives et d’aborder les sujets de manière globale et transversale. Le pendant de cette plus grande capacité d’agir est nécessairement lié au renforcement du dispositif de contrôle interne et de la capacité à évaluer les effets de l’action menée afin de mieux maîtriser les risques inhérents à l’activité de la direction.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 BILAN STRATÉGIQUE PLR 2019 -->
 
 En 2019, la direction a structuré l’exploitation de certaines données telles que les incidents signalés via la chaîne de permanence nationale dont les modalités de fonctionnement ont été précisées, les données issues des rapports des différentes autorités de contrôle ou encore les analyses produites par son dispositif de maîtrise des risques créé en 2016.
 
@@ -6168,7 +6009,6 @@ En 2019, la direction a structuré l’exploitation de certaines données telles
 ### INDICATEUR 2.2 Prix des mesures judiciaires par journée
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 167 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6207,7 +6047,6 @@ Un amendement a été introduit dans la loi n° 2019-222 du 23 mars 2019 de prog
 Sources des données  : Le panel des mineurs suivi en justice qui exploite les données des fichiers issus des applications informatiques utilisées par les tribunaux pour enfants (échantillon au 1/24ème). L’indicateur est tributaire des limites intrinsèques de cette source. Les mineurs « sortent » du panel à leur majorité. En conséquence, le délai d’un an « d’observation » après la fin de la dernière mesure exercée par la PJJ impose de réduire dans le panel l’observation aux jeunes qui ne dépassent pas 17 ans à cette date.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 1.2 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
@@ -6257,7 +6096,6 @@ Source des données  : GAME 2010.
 La prévention de la récidive et de la réitération est un des objectifs majeurs fixés à la DPJJ et sous-tend toute son action. Elle passe par des pratiques s’appuyant sur le milieu ouvert garant de la cohérence de l’intervention éducative et de la continuité des parcours des jeunes. L’objectif est d’assurer une capacité de diversification et d’adaptation de la réponse éducative à la problématique singulière de chaque jeune, tant pendant sa prise en charge qu’en sortie de dispositif.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 169 -->
 
 Les résultats de l’indicateur 1.1 ne peuvent toutefois plus être mesurés depuis le passage des juridictions au logiciel de gestion CASSIOPÉE. L’alimentation de la partie pénale du panel mineurs, à partir de CASSIOPÉE, supposerait de disposer de données identifiants, ce qui n’est pas le cas à ce jour.
 
@@ -6282,7 +6120,6 @@ Il convient de noter que les données de parcours du jeune ne sont pas systémat
 La perspective de la mise en place du logiciel PARCOURS, plus ergonomique et offrant des fonctionnalités nouvelles aux personnels éducatifs, devrait permettre des saisies plus nombreuses notamment sur les sujets liés à l’insertion et une plus grande fiabilité des données.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -6331,7 +6168,6 @@ NB : le périmètre du sous indicateur 1 a été étendu aux établissements du
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 171 -->
 
 Commentaires techniques
 
@@ -6372,7 +6208,6 @@ Cela s’explique par les difficultés conjoncturelles, mais aussi structurelles
 Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ, que ce soit dans le secteur public ou dans le secteur associatif habilité, est confrontée à un fort taux de rotation des équipes éducatives et à des difficultés de recrutement, tant des éducateurs que des cadres (directeurs, responsables d’unité, chefs de service) qui peuvent entraîner d’importants problèmes d’organisation et de fonctionnement. L’écart par rapport à la cible est notamment dû à quelques établissements qui ont connu des dysfonctionnements dans l’année. Cependant plus de la moitié des CEF affiche tout de même un taux d’occupation moyen supérieur à 80 % sur les 51 établissements ouverts en 2019 : ils sont 12 entre 80 % et 85 % et 14 au-delà de 85 %.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Face aux difficultés récurrentes qui pèsent fortement sur la performance globale des dispositifs de placement, la DPJJ engage en 2020 (projet lancé en 2019) les états généraux du placement qui se tiendront sur une durée d'un an et demi. Cette démarche impliquant les niveaux de pilotage et opérationnels associe l’ensemble des acteurs (secteur public, secteur associatif habilité, magistrats et partenaires) aux évolutions qualitatives attendues. À partir d’un diagnostic partagé, la réflexion sur le placement judiciaire sera conduite dans le cadre posé par la loi de programmation pour la justice et la réforme de l’ordonnance de 1945. Elle associera largement les professionnels de terrain, et abordera de manière transversale tous les aspects de cette problématique : recrutement et formation, méthodes éducatives et diversification des modes d’accueil, organisation du temps de travail, management et pilotage, politique de contrôle, aspects immobiliers, critères d’allocation des moyens. La réflexion menée permettra de dégager des pistes d’amélioration du dispositif de placement, notamment quant à la continuité des parcours et la durée des placements.
 
@@ -6381,7 +6216,6 @@ Les prix de journée connaissent une augmentation plus ou moins sensible selon l
 Dans la mesure où les taux d’occupation n’ont pas atteint les valeurs prévues notamment en UEHC et en CEF, les cibles en termes de prix de journées n’ont pas pu mécaniquement être atteintes.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 173 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -6424,7 +6258,6 @@ Dans la mesure où les taux d’occupation n’ont pas atteint les valeurs prév
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6489,7 +6322,6 @@ Dans la mesure où les taux d’occupation n’ont pas atteint les valeurs prév
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 175 -->
 
 <!-- tableau id=p175-t498 pages=175 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -6502,7 +6334,6 @@ Dans la mesure où les taux d’occupation n’ont pas atteint les valeurs prév
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6554,7 +6385,6 @@ Dans la mesure où les taux d’occupation n’ont pas atteint les valeurs prév
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 177 -->
 
 <!-- tableau id=p177-t164 pages=177 -->
 - **Titre** : ARRÊTÉS DE REPORT DE TRANCHES FONCTIONNELLES
@@ -6602,7 +6432,6 @@ Dans la mesure où les taux d’occupation n’ont pas atteint les valeurs prév
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p178-t136 pages=178 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -6613,7 +6442,6 @@ Dans la mesure où les taux d’occupation n’ont pas atteint les valeurs prév
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 179 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6656,7 +6484,6 @@ Ces crédits ont fait l'objet d'un amendement AN n° II-10 du 16 novembre 2019 v
 En LFI, les crédits sont donc portés à 903,8 M€ en AE et 875,5 M€ en CP.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6696,7 +6523,6 @@ Au titre des fonds de concours, 2 620 € en AE et CP ont été ouverts. Il s�
 Dans le cadre du schéma de fin de gestion, la totalité de la réserve sur le titre 2 a été dégelée.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 181 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6748,7 +6574,6 @@ Leur répartition selon les catégories d'emplois est la suivante :
 - 285 pour la catégorie C administratifs et techniques (24 %).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p182-t177 pages=182 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -6785,7 +6610,6 @@ ENTREES REALISEES EN 2019
 Toutes catégories d'emplois et tous statuts confondus, 1 689 entrées sont intervenues en 2019, dont 189 recrutements de titulaires par concours. Ces données sont établies hors contrats infra annuels.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 183 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6835,7 +6659,6 @@ Ces apprentis, dont l’âge moyen est de 23 ans, préparent pour la grande majo
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les ETP dédiés à la gestion des ressources humaines ont été identifiés pour 2019 et répartis selon les différents items des "effectifs gérants" en fonction des informations communiquées par les directions interrégionales et directions territoriales.
 
@@ -6890,7 +6713,6 @@ La consommation de la masse salariale s'élève à 516,4 M€ dont :
 La sous-exécution sur les crédits hors CAS pensions s'explique par la mise en œuvre tardive de la réforme de la filière sociale (report de la création du corps des cadres éducatifs).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 185 -->
 
 <!-- tableau id=p185-t175 pages=185 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -6944,7 +6766,6 @@ Le GVT négatif (ou effet de noria) représente une économie sur la dépense de
 La ligne « Autres » de la rubrique «Rebasage des dépenses au profil atypique» correspond à la rémunération des apprentis (+0,75 M€) et aux rétablissements de crédits (-0,96 M€).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La ligne « Autres » de la rubrique «Autres variations des dépenses de personnel» prend en compte le coût de la revalorisation et du resoclage des agents contractuels (+0,86 M€), la poursuite de la mesure de régularisation de la NBI (+0,46 M€), la variation constatée sur l’exécution des indemnités hors travaux supplémentaires et des astreintes (-0,1 M€), le montant des CIA pour les corps communs de catégorie B et C (+0,18 M€) et pour les corps spécifiques de la PJJ (1,6 M€) ainsi que le coût du RIFSEEP pour les corps spécifiques (+0,085 M€) .
 
@@ -6980,7 +6801,6 @@ La mesure « Parcours professionnels, carrières et rémunérations » relative 
 Un réajustement du coût des mesures PPCR explique les autres écarts.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 187 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -7024,14 +6844,12 @@ La PJJ consacre une part importante de sa ressource à continuer à mettre son i
 La mission de la PJJ nécessite des moyens immobiliers de natures très variées : immeubles de bureau pour les directions déconcentrées ; bureaux et salles utilisés pour recevoir, aider et orienter les mineurs et leurs familles dans les services de milieu ouvert (accueil, attente, entretien) ; ateliers et salles de classe pour les activités de jour et d’insertion ; locaux à sommeil, salles d’activité et de restauration pour les établissements de placement ; salles de cours pour l’École nationale de protection judiciaire de la jeunesse. Environ 80 % des surfaces utiles brutes (SUB) dont dispose la PJJ sont utilisées par les unités éducatives, 10 % par les directions déconcentrées et 10 % pour d’autres usages tels que la formation (ENPJJ, pôles territoriaux de formation) et les logements de fonction.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La DPJJ s’inscrit également dans l’objectif d’amélioration constante de la connaissance de l’état du patrimoine. C’est pourquoi, sur proposition du service de l’immobilier ministériel du secrétariat général du ministère de la justice, la direction de la protection judiciaire de la jeunesse a déployé, en septembre 2019, sur l’ensemble du territoire un système d’information PATRIMMO, outil d’aide à la gestion de patrimoine immobilier, utilisé depuis 2002 pour le parc immobilier de la direction des services judiciaires.
 
 Enfin, la DPJJ veille à ce que les nouvelles normes, liées à l’évolution de la réglementation, notamment en matière d’isolation thermique, soient intégrées dans la définition du besoin et la réalisation de l’ensemble des opérations de réhabilitation et de construction. La DPJJ prescrit en outre dans ses programmes-cadres des dispositions fonctionnelles et techniques visant à respecter les principes de développement durable (récupération des eaux de pluie, chantiers propres…). Enfin, dans le cadre de son agenda d’accessibilité programmés (Ad’AP), la DPJJ poursuit la mise aux normes d’accessibilité de son parc immobilier.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 189 -->
 
 <!-- tableau id=p189-t157 pages=189 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7065,7 +6883,6 @@ Enfin, la DPJJ veille à ce que les nouvelles normes, liées à l’évolution d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les engagements non couverts par les CP au 31 décembre 2019 s'élèvent à 101,1 M€ dont :
 
@@ -7084,7 +6901,6 @@ Les 58,3 M€ de restes à payer qui devraient être couverts par des CP en 2021
 - 43,2 M€ sur la brique de budgétisation "immobilier dépenses de l'occupant".
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 191 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7130,7 +6946,6 @@ SECTEUR PUBLIC HORS IMMOBILIER (27,9 M€ EN AE ET 25,2 M€ EN CP)
 Ces dépenses correspondent au financement direct de la prise en charge des jeunes, notamment ceux placés en hébergement (alimentation, vêture, formation, loisirs, etc.) et au financement des dépenses indirectes qui sont assimilables à des charges de structure (charges de déplacement du personnel, charges de télécommunication et informatique, etc.). Elles comprennent également les dépenses liées aux actions de formation autres que celles organisées par l’École nationale de protection judiciaire de la jeunesse (ENPJJ). En revanche, elles ne prennent pas en compte les charges salariales et les frais de gestion des directions interrégionales ou territoriales et de l’administration centrale.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les dépenses directes liées à la prise en charge des jeunes s’élèvent à 9,2 M€ et sont constituées par :
 
@@ -7161,7 +6976,6 @@ Ces dépenses sont liées aux locaux des établissements et services prenant en 
 Cette brique de budgétisation intègre les loyers privés, les charges et impôts, les dépenses relatives aux travaux d’entretien courant et de maintenance (TEC), les énergies et les fluides, le nettoyage et le gardiennage.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 193 -->
 
 Les dépenses liées aux baux se sont élevées à 14,9 M€ en AE et à 11,1 M€ en CP. Cette consommation évolue et reste néanmoins dépendante des aléas et des reports de prise à bail en raison des difficultés pour trouver des biens adaptés, tant sur le plan réglementaire qu’éducatif, mais aussi de l’allongement des procédures (labellisation) et des négociations longues et parfois infructueuses avec les propriétaires. On peut ainsi mentionner le report du relogement des UEMO de Val-de-Reuil, de Melun et de Chambéry ou l’UEHDR de Toulouse Mercadier. L’impact en AE est lié au caractère pluriannuel de ces engagements. La consommation augmente par rapport à 2018 (hors loyers budgétaires), mais est légèrement inférieure aux prévisions, notamment en raison de ces reports.
 
@@ -7192,7 +7006,6 @@ Les dépenses sur cette brique budgétaire recouvrent l’acquisition de 119 vé
 Le parc automobile de la PJJ représente plus de la moitié du parc du ministère de la justice. Cela s’explique par la nature des missions confiées à la PJJ qui nécessitent des déplacements fréquents (visites à domicile, transport de jeunes, audiences...) mais également par la dispersion des services implantés sur l’ensemble du territoire national. Les véhicules représentent pour l’essentiel des outils « cœur de métier » nécessaires au transport des jeunes.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ces dépenses sont inférieures à l’exécution 2018 (3,6 M€). Les annulations de crédits intervenues en avril et juillet 2017 ont conduit à différer le renouvellement du parc automobile sur l'année 2018. Les renouvellements nécessaires en 2019 ont donc été moindres.
 
@@ -7227,7 +7040,6 @@ Le code de l'action sociale et des familles prévoit différents modes de tarifi
 À cet égard, il convient de rappeler qu’environ trois quarts des charges de ces établissements et services sont des dépenses de personnel dont l’évolution est encadrée par des conventions collectives agréées par l’État et opposables au tarificateur.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 195 -->
 
 Afin de rendre compte de façon objective de la dépense relative au SAH, les tableaux ci-dessous présentent pour chaque type d’activité la charge rattachée à l’exercice (cf. colonne « coût ») ainsi que l’activité correspondante. Cela permet de mieux appréhender la charge opérationnelle des établissements et services pour chaque année considérée. Cette approche neutralise en effet l’impact des reports de charges N-1 qui sont compris dans la consommation de crédits de l’année N considérée et, réciproquement, intègre la prévision des reports de charges sur l’année N+1. Cette estimation est établie au regard des ordonnances de placement reçues par les directions interrégionales ainsi que des factures de l’année N et qui n’ont pas encore été mises en paiement.
 
@@ -7272,7 +7084,6 @@ Cette évolution est plus marquée au sein de l’hébergement non spécialisé 
 L’activité de l’hébergement spécialisé, aux capacités d’accueil plus importantes par établissement, est tributaire d’aléas de gestion de la vie de chaque établissement. L’augmentation d’activité des centres éducatifs renforcés (CER) est principalement due à une hausse de la prescription judiciaire, et à une optimisation du fonctionnement de ces structures. L’augmentation des dépenses sur ce dispositif, donc du coût unitaire, est liée à une politique volontariste de financement des investissements pour travaux (2 M€). Quant aux CEF, l’activité se stabilise en 2019.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En ce qui concerne les dispositifs de milieu ouvert, les données de facturation sont caractérisées par une stabilisation du niveau d’activité en 2018, après un exercice 2017 en baisse. Le nombre de mesures judiciaires d’investigation éducatives (MJIE) facturées augmente ainsi de 1 % environ, tandis que le volume de réparations pénales diminue légèrement (-1,6 %). L’augmentation du coût des MJIE est liée à la mesure nouvelle votée en loi de finances initiale relative au renforcement de la pluridisciplinarité de ces services.
 
@@ -7301,7 +7112,6 @@ Les crédits non consommés au 31 décembre de l’année N-1 constituent une av
 1 456 jeunes stagiaires PJJ ont pu bénéficier de ce dispositif. Le coût moyen de la rémunération d’un stagiaire est estimé à 1 067 €, coût moyen inférieur à l'année 2018 en raison d'une prise en compte dans la moyenne des mois stagiaires non rémunérés pour 2019.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 197 -->
 
 Autres dépenses :  0,4 M€ en AE et 0,2 M€ en CP, ces montants relèvent du titre 3.
 
@@ -7349,7 +7159,6 @@ Les dépenses imputées sur cette action sont relatives à la fonction support d
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (26,8 M€ EN AE ET 21 M€ EN CP)
 
@@ -7390,7 +7199,6 @@ IMMOBILIER - DÉPENSES DU PROPRIETAIRE (0,3 M€ EN AE ET CP)
 Elles correspondent essentiellement à des dépenses d’assistance à maîtrise d’ouvrage.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 199 -->
 
 ### TITRE 5 : DÉPENSES D’INVESTISSEMENT (1,4 M€ EN AE ET 1,3 M€ EN CP)
 
@@ -7439,7 +7247,6 @@ Cette action regroupe les dépenses liées à la formation assurée par l’Éco
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (11,3 M€ EN AE ET 9,8 M€ EN CP)
 
@@ -7472,7 +7279,6 @@ Ces dépenses correspondent à des travaux d’aménagement des pôles territori
 Cette dépense correspond à la subvention dédiée au financement du festival du film de l’éducation.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 201 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7490,7 +7296,6 @@ Cette dépense correspond à la subvention dédiée au financement du festival d
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PROGRAMME 101 -->
 
 # Accès au droit et à la justice
 
@@ -7506,7 +7311,6 @@ Cette dépense correspond à la subvention dédiée au financement du festival d
 <!-- /sommaire -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7531,7 +7335,6 @@ Essentiellement du fait de l'effet progressif des réformes passées (tant en te
 L’accès à la connaissance de ses droits, élément fondamental du pacte social, est mis en œuvre par le réseau judiciaire de proximité constitué par les maisons de justice et du droit (MJD), qui en 2018 ont reçu 757 000 personnes (les chiffres 2019 ne sont pas encore connus au moment de la production du RAP, comme pour le réseau des CDAD et celui des bureaux d'aide aux victimes cf.infra) , convoquées ou visiteuses, et par les conseils départementaux de l’accès au droit (CDAD).
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 205 -->
 
 En 2019, la 147e MJD a été créée à Étampes (Essonne) et les travaux d'aménagement de celle de Marseille ont été poursuivis.
 
@@ -7558,7 +7361,6 @@ En cohérence avec les grandes orientations qui ont émergé du Grenelle de la l
 - a encouragé à effectuer davantage d’évaluations personnalisées (EVVI) des victimes les plus vulnérables afin que les parquets soient en mesure d'adopter les mesures de protection les plus appropriées ;
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - a accru le nombre de téléphones grave danger déployés (+50 % en un an et +130 % en deux ans) et a assoupli les conditions d'emploi ;
 
@@ -7587,7 +7389,6 @@ Les subventions versées aux associations locales gérant un espace de rencontre
 ### INDICATEUR 3.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 207 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7620,7 +7421,6 @@ En 2019, le délai moyen de traitement des demandes d’aide juridictionnelle au
 En 2019, 22 BAJ ont dépassé la valeur-plafond de 60 jours contre 16 en 2017 : 13 BAJ qui présentaient un délai de traitement inférieur à la valeur-plafond en 2018 l'ont dépassée en 2019 (principalement en raison de vacances de postes) ; 7 BAJ qui présentaient un délai de traitement supérieur à la valeur-plafond en 2018 sont passés en-dessous en 2019.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -7679,7 +7479,6 @@ Le premier indicateur mesure le coût du traitement d’un dossier d’aide juri
 En 2019, le coût de traitement moyen d’une décision a été de 11,14 €. Ce coût, inférieur de 8,7 % à celui mesuré en 2018, découle essentiellement d'une baisse de la masse salariale due à des vacances de poste. Cette tendance baissière n’est donc pas satisfaisante car elle ne résulte pas d’une amélioration de la performance mais se traduit dans les faits par des délais de traitement plus longs.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 209 -->
 
 Le second indicateur porte sur la mise en recouvrement des sommes avancées par l’État au titre de l’aide juridictionnelle. Il répond au souci d’une bonne gestion des deniers publics et d'un traitement équitable des justiciables. L’indicateur mesure le taux des dépenses mises en recouvrement (contre la partie condamnée aux dépens ou qui perd son procès dès lors que celle-ci n’est pas bénéficiaire de l’aide juridictionnelle, ou contre le bénéficiaire de l’aide juridictionnelle lorsque cette aide lui a été retirée par décision du BAJ ou de la juridiction saisie) rapportées aux dépenses totales.
 
@@ -7719,7 +7518,6 @@ Premier sous-indicateur : rapport du nombre de victimes reçues dans les BAV au
 Second sous-indicateur : rapport du nombre de BAV ayant atteint la cible du premier sous-indicateur au nombre total de BAV.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7734,7 +7532,6 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 La remontée d'information en provenance des tribunaux judiciaires et des 125 associations ayant tenu des permanences dans les bureaux d'aide aux victimes en 2019 est en cours. Les données susceptibles d’être communiquées au moment de la rédaction du RAP ne sont pas suffisamment consolidées et statistiquement significatives. Les réalisations précises et définitives des deux sous-indicateurs pour 2019 seront connues en mai 2020 au plus tard.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 211 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7783,7 +7580,6 @@ La remontée d'information en provenance des tribunaux judiciaires et des 125 as
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7824,7 +7620,6 @@ La remontée d'information en provenance des tribunaux judiciaires et des 125 as
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 213 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -7870,7 +7665,6 @@ La remontée d'information en provenance des tribunaux judiciaires et des 125 as
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p214-t164 pages=214 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -7899,7 +7693,6 @@ La remontée d'information en provenance des tribunaux judiciaires et des 125 as
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 215 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7929,7 +7722,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p216-t149 pages=216 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -7954,7 +7746,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Le décalage important des chiffrages initiaux et finaux 2019 pour la franchise en base s'explique par un changement de méthode comptable effectué par la direction générale des finances publiques (également appliqué au chiffre définitif 2018).
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 217 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7998,7 +7789,6 @@ Le décalage important des chiffrages initiaux et finaux 2019 pour la franchise 
 Par arrêté du 4 mars 2019, 62 117 € d'AE et de CP ont été reportés de 2018 sur 2019. Ces crédits avaient été ouverts en 2018 à la suite de versements effectués sur le fonds de concours 1-2-00-343 "participation de collectivités au dispositif téléphone grave danger". Ces crédits ont été intégralement consommés en 2019.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les annulations de crédits, 966 814 € d'AE et de CP, inscrites dans la loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019 ont été suivies par un blocage de 13 037 509 € d'AE et de CP (crédits issus du dégel de la réserve de précaution). Ce blocage a ouvert la possibilité de reporter ces crédits de 2019 sur 2020 afin de faire face à la dynamique des dépenses sur droits constatés observée en matière d'aide juridictionnelle (cf. justification au premier euro de l'action n°01).
 
@@ -8020,7 +7810,6 @@ En 2019, 25 832 € d'AE et de CP ont été ouverts sur le programme 101 à part
 La réserve de précaution a été répartie entre l'action 01 "aide juridictionnelle" (13 664 429 € en AE et en CP) et l'action 03 "aide aux victimes" (339 894 € en AE et en CP) : elle a été dégelée en fin de gestion (tamponné du 2 décembre 2019) à hauteur de 13 037 509 € en AE et en CP afin de reporter ces crédits sur la gestion 2020.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 219 -->
 
 <!-- tableau id=p219-t157 pages=219 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8054,12 +7843,10 @@ La réserve de précaution a été répartie entre l'action 01 "aide juridiction
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les CP 2020 sur des engagements antérieurs à l'année 2020 concernent les travaux d'aménagement de la MJD de Marseille, le numéro d'appel téléphonique 116 006 ouvert aux victimes et le dispositif de téléassistance grave danger (TGD).
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 221 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8114,7 +7901,6 @@ République ;
 4 – les subventions versées aux barreaux ayant conclu des conventions relatives à l’organisation matérielle des gardes à vue ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 5 – la subvention versée à l'UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) pour sa contribution à la fourniture de données concernant la rétribution des avocats.
 
@@ -8164,7 +7950,6 @@ Afin de rétribuer les avocats pour les missions qu’ils effectuent au titre de
 - a fixé à 38 millions d'euros le plafond de la ressource prélevée sur le produit d’une partie de certaines amendes pénales.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 223 -->
 
 Fin 2018, le CNB disposait de 14 € qu'il n'avait pas encore reversés.
 
@@ -8208,7 +7993,6 @@ L'augmentation du coût moyen d'une mission observée depuis 2015 résulte des 
 L'augmentation du nombre de missions entre 2018 et 2019 tient pour une part importante à la dynamique, d'une part, du contentieux des divorces (après un recul les deux années précédentes marquées par la création du divorce par consentement mutuel sous seing privé) et, d'autre part, du contentieux impliquant une personne étrangère.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le montant des provisions versées aux avocats (hors Nouvelle-Calédonie) pour des missions en cours le 31 décembre 2019 était de 854 268 € contre 866 194 € pour des missions en cours le 31 décembre 2018, soit une diminution de 11 927 €.
 
@@ -8250,7 +8034,6 @@ Le montant total des rétributions reçues par les avocats de Nouvelle-Calédoni
 Les avocats ont ainsi reçu 75 763 084 € pour rétribution de leurs interventions lors de gardes à vue, de rétentions ou d'auditions libres.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 225 -->
 
 ### 1.2.3 – Rétributions des avocats pour leurs interventions en matière de médiation et de composition pénales ou lors de présentation devant le procureur de la République (2,10 M€)
 
@@ -8301,7 +8084,6 @@ Ainsi, en 2019, les avocats ont reçu 4 853 279 € pour rétribution de leur
 En 2019, les CARPA ont versé au total aux avocats 462 392 584 € (= 379 666 293 +75 763 084 +2 109 928 + 4 853 279). Cette somme est inférieure de 2 074 871 € aux 464 467 455 € reçus par les barreaux. Par conséquent, les disponibilités des CARPA pour le paiement des avocats, qui étaient de 29 518 860 € le 31 décembre 2018, ont atteint 31 593 731 € le 31 décembre 2019, valeur correspondant à 25 jours moyens de rétribution des avocats en 2018.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### 2 – RÉTRIBUTIONS DES AUTRES AUXILIAIRES DE JUSTICE (20,20 M€)
 
@@ -8353,7 +8135,6 @@ Pour sa contribution à la remontée d'information sur le coût et la nature des
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 227 -->
 
 <!-- tableau id=p227-t308 pages=227 -->
 - **Titre** : COMPARAISON 2019 / 2018
@@ -8382,7 +8163,6 @@ Entre 2018 et 2019, les versements aux acteurs de l'aide juridique ont crû de 2
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p228-t145 pages=228 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8432,7 +8212,6 @@ Sur les 8 255 000 € de crédits en AE et CP ouverts en loi de finances initial
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 229 -->
 
 <!-- tableau id=p229-t144 pages=229 -->
 - **Titre** : Le montant versé en 2019 traduit les progressions suivantes par rapport aux années antérieures :
@@ -8483,7 +8262,6 @@ En 2019, 135 500 € (contre 133 000 € en 2018) ont été dépensés en AE e
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -8538,7 +8316,6 @@ Sur les 1 622 543 € d'AE et 1 673 785 € de CP consommés :
 - 25 832 € d'AE et de CP sont des crédits ouverts en 2019 au titre du fonds de concours TGD.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 231 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -8585,7 +8362,6 @@ En 2019, 24 262 295 € en AE et en CP ont été consommés. La destination des 
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La décomposition de dépenses pour les actions menées hors des BAV est la suivante :
 
@@ -8620,7 +8396,6 @@ En 2019, ont été consommés 2 177 091 € en AE et en CP (contre 2 087 500 
 Sur le total versé, 373 500 € (contre 435 500 € en 2018, soit une diminution de 14,2 %) l'ont été au titre de l'aide spécifique aux victimes d'acte de terrorisme.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 233 -->
 
 <!-- tableau id=p233-t147 pages=233 -->
 - **Titre** : À périmètre constant, l'évolution des subventions versées aux associations est la suivante :
@@ -8669,7 +8444,6 @@ Sur le total versé, 373 500 € (contre 435 500 € en 2018, soit une diminutio
 Afin de faire face à la croissance des médiations familiales et des rencontres entre parents et enfants dans un lieu neutre décidées par le juge, après une forte augmentation de 2017 à 2018 (+43 %), les crédits ouverts dans la LFI pour 2019 ont continué de croître (+4,2 %) par rapport à la LFI pour 2018.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Sur les 6 516 448 € en AE et en CP ouverts par la loi de finances initiale pour 2019, étaient prévus :
 
@@ -8721,7 +8495,6 @@ Le montant versé en 2019 traduit les progressions suivantes par rapport aux ann
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 235 -->
 
 ### Soutien des associations nationales (0,15 M€)
 
@@ -8746,7 +8519,6 @@ La croissance des dépenses (+ 5,7 %) tient à la participation d'une fédéra
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -8762,7 +8534,6 @@ La croissance des dépenses (+ 5,7 %) tient à la participation d'une fédéra
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PROGRAMME 310 -->
 
 # Conduite et pilotage de la politique de la justice
 
@@ -8779,7 +8550,6 @@ La croissance des dépenses (+ 5,7 %) tient à la participation d'une fédéra
 <!-- /sommaire -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8802,7 +8572,6 @@ L’année 2019 est la deuxième année de mise en œuvre du plan de transformat
 La définition initiale du PTN a eu lieu au printemps 2017 et les travaux se sont poursuivis ensuite dans le cadre de plusieurs chantiers ministériels ou interministériels : les chantiers de la justice et la préparation de la LPRJ (loi de programmation 2018-2022 et de réforme pour la justice),  ainsi que le chantier transverse transformation numérique d’action publique 2022. Des points de situation réguliers auprès de la ministre et de son cabinet de la justice accompagnent cette démarche et sept comités stratégiques de la transformation numérique ont d’ores et déjà eu lieu, présidés par la Garde des sceaux (3 en 2019). Des points d’avancement ont également lieu au profit des cabinets du Président de la République, du Premier ministre et du secrétaire d’Etat chargé du numérique, compte tenu de l’importance du plan.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 239 -->
 
 Sur le plan technique, l’année 2019 s’est caractérisée par un très fort investissement sur des sujets transverses prérequis à la bonne réalisation du PTN : l’augmentation de débits réseau (en 2019, 813 sites disposent du haut débit contre 267 en 2018), le renouvellement des serveurs et de certains actifs tel que la licence Microsoft, ainsi que l’achat de 250 bornes Wifi. L’actualité juridique a aussi impacté le PTN. En effet, l’adoption du règlement n° 2016/679, dit règlement général sur la protection des données (RGPD), a eu un impact sur le coût de gestion des projets informatiques (Portalis, Cassiopée, Harmonie etc.) dont les bases de données sont principalement alimentées par des données personnelles.
 
@@ -8825,7 +8594,6 @@ S’agissant de la politique immobilière de l’administration centrale, une ma
 Le ministère de la justice a engagé un nouveau bail pour l’occupation des locaux de l’agence régionale de santé (ARS) d’Île-de-France, prévue au nouveau schéma pluriannuel de stratégie immobilière 2019-2023. Ces surfaces complémentaires au sein du Millénaire 2 permettront notamment d’absorber, à compter du 1er septembre 2020, les recrutements issus des créations d’emplois prévus en LPRJ.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -8846,7 +8614,6 @@ Le ministère de la justice a engagé un nouveau bail pour l’occupation des lo
 ### INDICATEUR 1.7 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 241 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8904,7 +8671,6 @@ Commentaires techniques
 Mode de calcul  : Les effectifs 2019 pris en compte pour le calcul de l’indicateur s’élèvent à 4 173 agents (en administration centrale et en délégations interrégionales du secrétariat général).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Pour la base de calcul de l’indicateur sont prises en compte les dépenses liées au fonctionnement courant et immobilier de l’administration centrale et des délégations interrégionales du secrétariat général pour un montant de 43,1 M€.
 
@@ -8956,7 +8722,6 @@ Mode de calcul : Les projets informatiques concernés par cet indicateur s'éche
 Source des données : secrétariat général, service du numérique (SNum)
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 243 -->
 
 ### INDICATEUR 1.5 Performance des SIC
 
@@ -9010,7 +8775,6 @@ Sont donc inclus les agents détachés entrants et les agents mis à disposition
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -9041,7 +8805,6 @@ Les principales opérations en dépassement de délais sont : Douai (modificati
 L’indicateur est en baisse par rapport à la prévision 2019 actualisée du fait du passage en phase opérationnelle en 2019 des opérations de Saint-Laurent-du-Maroni, de la SAS de Colmar et de la SAS de Ducos. L’intégration de ces opérations a pour effet d’élargir l’assiette concernée pour le calcul et de réduire le taux. Cette tendance devrait se poursuivre à la baisse du fait de l’intégration de nouvelles opérations à venir.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 245 -->
 
 Les principales opérations en dépassement de coûts sont : Baumettes 3 (modification du périmètre de l’opération), Bordeaux-Gradignan (sous-estimation du budget et contexte économique du BTP), le Centre Francilien de Sécurité (sous-estimation du budget et contexte économique du BTP), Fleury-Mérogis ex-CJD (modification du périmètre de l’opération et contexte économique du BTP), Lille-Loos (modification du périmètre de l’opération), Nîmes (sous-estimation du budget) et les SAS de Caen, Coulaines, Montpellier, Noisy, Orléans, Osny, Meaux, Toulon, Valence, Avignon (évolution du programme et contexte économique du BTP).
 
@@ -9074,7 +8837,6 @@ PROJAE accuse un glissement de planning. Le retard pris s’explique par le temp
 Enfin, les versions du périmètre suivi de CASSIOPEE et d'HARMONIE arrivent en fin de cycle de développement et sont stables. La version "Cassiopée - Cour d'appel" devra être complètement clôturée fin 2020, ainsi qu'Harmonie par la mise en œuvre du dernier module (pré-liquidation de la paye) du périmètre initial suivi.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 1.5 Performance des SIC
 
@@ -9113,7 +8875,6 @@ Le ministère de la justice mène depuis de nombreuses années une politique vol
 Pour ce faire, à compter de 2017, le ministère a organisé de façon plus efficiente la prise en charge des personnels en situation de handicap avec la mise en place des 9 référents hygiène, sécurité, conditions de travail et handicap (HSCTH) dans les départements des ressources humaines et de l’action sociale (DRHAS) au sein des délégations interrégionales du secrétariat général (DIR-SG).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 247 -->
 
 En 2018-2019, le pilotage ministériel a ensuite été renforcé notamment par la mise en place d’une mission handicap dédiée, au sein du secrétariat général. La mission a ainsi pu piloter au plus près des attentes la mise en place de marchés publics sur les sujets du handicap (transport en cours d’achèvement ; auxiliariat en cours de constitution) tout en consolidant la mise en œuvre des actions de la politique handicap, en coordination avec les DRHAS.
 
@@ -9140,7 +8901,6 @@ Il convient de noter que la prévision 2019 actualisée montre une évaluation j
 Les prévisions pour l’année 2020 viseront à conserver les acquis obtenus voir de les améliorer au vu des efforts fournis par chacune des directions.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -9195,7 +8955,6 @@ Les prévisions pour l’année 2020 viseront à conserver les acquis obtenus vo
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 249 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9242,7 +9001,6 @@ Les prévisions pour l’année 2020 viseront à conserver les acquis obtenus vo
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -9272,7 +9030,6 @@ Les prévisions pour l’année 2020 viseront à conserver les acquis obtenus vo
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 251 -->
 
 <!-- tableau id=p251-t152 pages=251 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -9320,7 +9077,6 @@ Les prévisions pour l’année 2020 viseront à conserver les acquis obtenus vo
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p252-t117 pages=252 -->
 |  | Ouvertures |  |  | Annulations |  |  |
@@ -9376,7 +9132,6 @@ Les prévisions pour l’année 2020 viseront à conserver les acquis obtenus vo
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 253 -->
 
 <!-- tableau id=p253-t255 pages=253 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -9405,7 +9160,6 @@ Les prévisions pour l’année 2020 viseront à conserver les acquis obtenus vo
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9452,7 +9206,6 @@ Cette sous-exécution de 2,86 M€ hors CAS pensions par rapport aux crédits di
 - des rétablissements de crédits plus importants que prévu.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 255 -->
 
 ### 2. Les crédits hors titre 2
 
@@ -9499,7 +9252,6 @@ La loi n°2019-1270 du 2 décembre 2019 de finances rectificative pour 2019 a an
 - 3,04 M€ en AE et 7,11 M€ en CP au titre de l’action 9 (informatique).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ARRETE PORTANT REPARTITION DE CREDITS
 
@@ -9539,7 +9291,6 @@ Dans le cadre du schéma de fin de gestion, la totalité de la réserve sur le t
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 257 -->
 
 <!-- tableau id=p257-t127 pages=257 -->
 - **Unité** : (en ETPT)
@@ -9583,7 +9334,6 @@ Les mesures de transfert en LFI (-15 ETPT) se composent comme suit :
 - -2 ETPT pour la montée en puissance du service technique national de captation judiciaire (programme 176 « Police nationale »).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p258-t149 pages=258 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -9636,7 +9386,6 @@ La répartition des 2 335 ETPT s'établit comme suit :
 - 23% de personnels de catégorie C administratifs et techniques;
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 259 -->
 
 <!-- tableau id=p259-t136 pages=259 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -9686,7 +9435,6 @@ Suite à la réorganisation du secrétariat général, la fonction des ressource
 - un gestionnaire RH pour chaque délégation interrégionale du secrétariat général (DIR-SG)
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Administrant et gérants: les effectifs "administrant et gérant" sont proratisés pour tenir compte du poids respectif des effectifs gérés administrativement et/ou financièrement par le SRH.
 
@@ -9752,7 +9500,6 @@ Parmi les dépenses de prestations sociales (3,02 M€), l'allocation d'aide au 
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 261 -->
 
 Le taux de GVT positif est de 2,54 %, ce qui représente une progression de la masse salariale de 1,72 M€, soit 1,3 % de la masse salariale.
 
@@ -9785,7 +9532,6 @@ Les coûts d'entrées et de sorties du tableau ci-dessus ne prennent pas en comp
 Les mouvements d'entrées concernant le programme 310 se caractérisent par le nombre limité de personnels en sortie d'école. Les agents entrants se situent souvent en milieu de carrière, ce qui expliquent des coûts d'entrées proches voir supérieurs aux coûts de sorties.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p262-t136 pages=262 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -9835,7 +9581,6 @@ Enfin la ligne « famille, vacances » comprend les dépenses liées aux séjo
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 263 -->
 
 ### Méthode de calcul :
 
@@ -9848,7 +9593,6 @@ Le coût de l'entretien courant correspond aux dépenses d'exploitation et de ma
 Le coût de l'entretien lourd comprend les travaux de rénovation, de réhabilitation ou de sécurisation prévus pour les sites domaniaux ou en quasi-propriété (site Olympe de Gouges financé par crédit-bail immobilier). L’augmentation du coût en CP par rapport au PLF s’explique par la prise en compte l’engagement de plusieurs marchés de travaux significatifs (ravalement de la façade Vendôme, aménagement du site d’archivage de Russy-Bémont)
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -9891,7 +9635,6 @@ La dématérialisation du bulletin n°3 a effectivement été mise en service fi
 Les coûts et délais de la colonne « Actualisation » intègrent des modifications de périmètre expliquant les écarts avec les données de la colonne « Au lancement ». En effet, ASTREA a fait l'objet d'une réévaluation des charges grâce aux leçons tirées du premier palier de mise en œuvre. D'autre part, le passage à un mode de développement agile - qui a pour objectif une sensible amélioration de la qualité de l'application - a fait monter l'effectif de l'équipe à une dizaine de personnes.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 265 -->
 
 La livraison du palier 1 (dématérialisation du B3) depuis le 26 septembre 2018 génère sur les crédits HT2 du casier judiciaire (SNMJ) un gain sur l’exercice 2019 compris entre 1 M€ et 1,1 M€, essentiellement les frais d’affranchissement. Il n'est pas escompté de gain à court terme sur les crédits T2.
 
@@ -9936,7 +9679,6 @@ S’agissant de la mise en œuvre applicative de la réorganisation judiciaire e
 Il n'y a pas de gains constatables pendant la période d'investissement (projet en cours de développement, non encore opérationnel).
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### ENRICHISSEMENT DU SI H@RMONIE ET FUSION DES MÉTIERS RH
 
@@ -9976,7 +9718,6 @@ Après une expérimentation de la solution sur une population de 10 000 agents 
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 267 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -10020,12 +9761,10 @@ Ce portail a été mis en service le 6 mai 2019 dans les arrondissements judicia
 Fin 2019, le module de saisine en ligne des juridictions pénales  destiné au justiciable (personne physique non représentée par un avocat) est en production et en attente de mise en service (procédure CNIL en cours)  : saisine des juridictions pénales (constitutions de partie civile) et des juridictions civiles  (requêtes dans le cadre de la protection des majeurs hors ouverture de mesure).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Portalis n’a pas intégré l’ensemble des impacts de la LPJ (replanifiés pour les années ultérieures), pris en charge par des mesures organisationnelles et/ou par l’évolution d’applications existantes.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 269 -->
 
 <!-- tableau id=p269-t117 pages=269 -->
 | Année de lancement du projet | 2014 |
@@ -10068,14 +9807,12 @@ Dans ce contexte, il est nécessaire de mettre en œuvre les mécanismes qui per
 L’archivage de ces données numériques doit aller au-delà de leur seule conservation, puisqu’il est également nécessaire de mettre en œuvre des dispositifs permettant de garantir leur authenticité, leur intégrité et leur fiabilité, à chaque étape de leur cycle de vie. De cette manière, l'administration pourra garantir la valeur de preuve de ces données numériques.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ce très grand nombre de données est également soumis à une gestion fine de la confidentialité tout en proposant un point d'accès unique aux données et documents numériques et physiques archivés.
 
 PROJAE (PROgramme de la Justice pour l’Archivage Électronique), a débuté en juin 2017 et a été validé début juillet 2018 par la DINUM (Art. 3). C’est donc la deuxième année que ce projet est pris en compte dans le calcul de l’indicateur 1.4. La notification du marché est prévue en mai 2020, le déploiement de juillet 2021 à juin 2023. Le retard pris s’explique par le temps supplémentaire nécessaire pour la réalisation de la procédure concurrentielle négociée.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 271 -->
 
 <!-- tableau id=p271-t117 pages=271 -->
 | Année de lancement du projet | 2017 |
@@ -10123,7 +9860,6 @@ L’évolution entre la prévision et la réalisation de l'usage de la ressource
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -10162,7 +9898,6 @@ Concernant les autorisations d’engagement, l’écart entre la prévision et l
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 273 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -10211,14 +9946,12 @@ Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose com
 En 2018, un engagement complémentaire de 7,6 M€ en AE a été réalisé afin de couvrir l’intégralité des échéances du crédit-bail immobilier jusqu'en 2031 :
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - 21 M€ correspondant à une avance preneur suite à la vente du bâtiment « Halévy » du ministère de la justice ;
 
 - 5 M€ correspondant à un complément d'avance preneur.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 275 -->
 
 <!-- tableau id=p275-t157 pages=275 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -10252,7 +9985,6 @@ En 2018, un engagement complémentaire de 7,6 M€ en AE a été réalisé afin 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les restes à payer au 31/12/2019 s'élèvent à 405 138 888 € et sont constitués principalement par :
 
@@ -10265,7 +9997,6 @@ Les restes à payer au 31/12/2019 s'élèvent à 405 138 888 € et sont const
 - le fonctionnement interne hors-immobilier (0,5 %).
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 277 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10308,7 +10039,6 @@ En 2019, les dépenses globales de fonctionnement, le titre 3, sont quasiment co
 Concernant les dépenses d’intervention, le titre 6, l’activité dédiée au soutien de la garde des sceaux aux associations présente une légère sous-consommation par rapport à la programmation initiale qui s'explique par le calendrier des demandes de subventions et les délais d’instruction des dossiers.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -10357,7 +10087,6 @@ Outre la direction des affaires civiles et du sceau et la direction des affaires
 - le service de l'expertise et de la modernisation (sous-direction de la statistique et des études).
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 279 -->
 
 L'activité de recherche est menée, en liaison avec le Centre national de la recherche scientifique (CNRS), par plusieurs organismes attributaires de subventions dont le groupement d'intérêt public « Mission de recherche droit et justice » (MRDJ), opérateur de l’État à ce titre.
 
@@ -10400,7 +10129,6 @@ Pour le titre 6, ce poste de dépenses correspond aux crédits alloués aux orga
 - le versement au titre de l’année 2019 de la subvention accordée à la Mission de recherche droit et justice (GIP-MRDJ), pour un montant de 0,56 M€ destinés au soutien de son programme de recherche scientifique sur le droit et la justice. Une moindre allocation des crédits d'intervention au GIP en 2019, explique la sous-consommation des crédits.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 04
 
@@ -10447,7 +10175,6 @@ Les personnels de l’action 04 représentent 1 068 ETPT et se répartissent en
 Les dépenses de fonctionnement inscrites au titre 3 comprennent les dépenses de fonctionnement courant et les dépenses immobilières (hors travaux lourds) des services de l’administration centrale et des délégations interrégionales du secrétariat général (DIR-SG). Les subventions pour charges de service public concernent la subvention versée à l’Agence publique pour l’immobilier de la justice (APIJ) d’un montant de 13 M€. Concernant l’exercice 2019, le taux d’exécution budgétaire, respectivement de 94% en autorisations d’engagement et de 90% en crédits de paiement par rapport au prévisionnel, est dû à une programmation qui incluait la subvention destinée à l’Etablissement public du palais de justice de Paris (EPPJP) dans la programmation de la loi de finances.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 281 -->
 
 Les dépenses inscrites au titre 6 (0,16 M€ en AE et CP) correspondent aux subventions versées par le ministère de la justice aux organisations syndicales.
 
@@ -10476,7 +10203,6 @@ Les subventions pour charges de service public concernent la subvention versée 
 Les dépenses d’investissement de l’action 4 s’élèvent à 6,5 M€ en AE et 3,3 M€ en CP pour l’exercice 2019. Ces dépenses couvrent principalement des opérations de travaux ainsi que l’achat ou le renouvellement des véhicules de l’administration centrale du ministère et des délégations interrégionales du secrétariat général.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En 2019, le ministère avait prévu d’engager plusieurs opérations de travaux structurants sur les sites de l’administration centrale et des délégations interrégionales. Un effort important de rénovation, de réhabilitation et sécurisation sur le site historique de la Chancellerie, place Vendôme à Paris, et de sécurisation sur le site «  Olympe de Gouges » (Paris 19e), avait été planifié. Les opérations prévues ont été lancées mais le calendrier de leur mise en œuvre a été décalé pour partie, en 2020 (ex : sécurisation des sites Vendôme et Olympe de Gouges, les rénovations architecturales et des installations techniques Vendôme, les travaux de réhabilitation et de réaménagement des locaux de la DIR-SG Ile-de-France). Le site Rivery à proximité d'Amiens a été acquis par le ministère de la justice en 2019 pour y installer des équipes informatiques.
 
@@ -10510,7 +10236,6 @@ D'un point de vue budgétaire, deux modifications substantielles sont intervenue
 - une bascule d’une partie des crédits d’investissement de l’axe 1 vers des crédits de fonctionnement compte tenu du passage en mode locatif pour certaines licences logicielles.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 283 -->
 
 S’agissant du HT2, la consommation des crédits de paiement de l'informatique s’élève à 192 M€ :
 
@@ -10554,7 +10279,6 @@ Les personnels de l’action n° 09 « action informatique ministérielle » exe
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DOMAINE INFORMATIQUE FONCTIONNEMENT
 
@@ -10594,7 +10318,6 @@ Concernant la téléphonie mobile, le ministère a réussi une migration excepti
 Enfin, le parc existant de visioconférence va continuer à être renouvelé.mais aussi à augmenter. En effet, Les besoins en visio vont croissant entre autres comme solution alternative aux extractions judiciaires. Depuis le 1 er janvier 2018, le parc est en croissance de 20 %, et fin 2019, plus de 2000 équipements sont opérationnels.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 285 -->
 
 ### 2 – Les services d’infrastructures
 
@@ -10631,7 +10354,6 @@ Les prestations de maintenance applicative correspondent au maintien en conditio
 Elles comprennent notamment la correction des anomalies, la prise en compte des améliorations technologiques, et les évolutions diverses, qu'il s'agisse de la réglementation, des métiers ou des outils.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ce poste inclut donc la part de maintenance corrective des grandes applications informatiques ainsi que les prestations de support, qui représentent ensemble un volume important au sein des dépenses de fonctionnement en titre 3.
 
@@ -10672,7 +10394,6 @@ Ces marchés visent à garantir le bon fonctionnement en exploitation de la PNIJ
 Dans ce cadre, une nouvelle version de la plateforme a été livrée en fin d’année 2019, incluant des nouvelles fonctionnalités attendues par les utilisateurs de la plateforme, notamment la possibilité de scellement par dossiers, la modernisation des outils d’écoute des communications, l’évolution du module de procès-verbal de retranscription, la facilitation du signalement d’incidents et de nombreuses autres évolutions ergonomiques ou fonctionnelles. Par ailleurs les premières fonctions de géolocalisation sont en cours de développement pour une mise à disposition prochaine aux utilisateurs.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 287 -->
 
 La livraison de cette nouvelle version a mobilisée les équipes de l’industriel, induisant un retard de livraison d’autres commandes et a entraîné la réfaction d’une centaine de FTE (fait technique équivalent) sur le poste 1-7 de 1,2M€, Pour garantir l’équilibre économique du marché et proposer des améliorations de la sécurité et des nouveaux modes d’exploitation de la preuve pour les utilisateurs, l’ANTENJ a fait avancer d’autres évolutions qui ne dépendent pas des versions. Cela s’est traduit par des commandes en poste 3 et 4 du marché.
 
@@ -10714,7 +10435,6 @@ Les dépenses d’investissement concernent principalement les dépenses pour im
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### 1 – Les services applicatifs
 
@@ -10759,7 +10479,6 @@ d) le domaine du casier judiciaire
 Outre le projet ASTREA présenté dans la partie consacrée aux grands projets informatiques, les services du Casier judiciaire national gèrent des fichiers spécialisés tels que FIJAIS, FIJAIT, REDEX. Enfin cet ensemble intègre également les applications NCJ-v2 et ECRIS-TCN.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 289 -->
 
 Pour le programme ECRIS-TCN, 2019 a été une année d’étude qui a permis la poursuite du cadrage technique et fonctionnel et la définition de la comitologie interministérielle et européenne. Le lancement ayant été décalé à fin 2022, les travaux de cadrage se poursuivront en 2020, principalement consacrés à la mise en place d’un marché de traitement automatique des empreintes digitales, dispositif nécessaire à la réalisation qui devrait, quant à elle, démarrer en 2021.
 
@@ -10800,7 +10519,6 @@ Le projet SYREJUS rencontre actuellement des difficultés. Il a été suspendu e
 Enfin, l’ensemble des projets de numérisation du ministère aura besoin de briques communes permettant de garantir un haut niveau de confiance, notamment pour les procédures totalement dématérialisées. Il s’agit notamment de travaux dans le domaine de l’archivage électronique, de la signature électronique ou de la gestion des identités et des accès. Ces travaux font l’objet d’une grande accélération, plus particulièrement dans le contexte de la justice civile et de la justice pénale.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### 2 – Les services mutualisés
 
@@ -10844,7 +10562,6 @@ Dans la préparation de l’ensemble de ces comités, le département en charge 
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 291 -->
 
 Le taux élevé de consommation des AE en 2019 (262 %) sur le domaine investissement, s'explique par l'engagement d'AE affectées non engagées sur tranches fonctionnelles les années antérieures.
 
@@ -10877,7 +10594,6 @@ Les 14 propositions détaillées dans le rapport produit par le groupe de travai
 Depuis 2019, le programme de transformation de la chaîne de soutien s’inscrit dans un ensemble cohérent de réformes majeures, notamment le renforcement du centre de services informatiques (CSI). Une direction de projet dédiée est effective au dernier trimestre 2019, associant les trois directions à réseau (DSJ, DAP et DPJJ).
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 10
 
@@ -10925,7 +10641,6 @@ La consommation d’emplois en 2019 s’élève à 231 ETPT.
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 293 -->
 
 Les différents postes de dépenses pour les activités de solidarité au bénéfice des agents ont été les suivants :
 
@@ -10956,7 +10671,6 @@ Pour répondre au mieux aux besoins croissants des agents du ministère de la ju
 Les ressources initialement attribuées au financement du dispositif « mutuelle » du ministère avaient été établies à 0,9 M€. Or, après communication du montant consolidé des transferts de solidarité (TS) pour l’année 2018 par l’actuaire, il est apparu que les ressources programmées en LFI n’étaient pas suffisantes, puisque le montant de la participation annuelle du ministère de la justice s’élevait à 1,72 M€. La ressource sur cette activité a donc été abondée en cours de gestion pour permettre d’atteindre le nouvel objectif défini en schéma de fin de gestion.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Médecine de prévention (services médico-sociaux)
 
@@ -10987,7 +10701,6 @@ On constate une moindre consommation en AE et CP par rapport aux cibles définie
 Cette activité regroupe, selon les postes de dépense concernés, des consommations disparates : les ressources prévues pour les postes de dépense « auxiliaire de vie » et « autres services » ont été entièrement consommées, contrairement au poste de dépense « transport » impacté par la mise en place tardive du marché afférent et qui n’a pas permis aux DIR-SG de consommer l’intégralité des AE prévues en dotation.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 295 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -11036,7 +10749,6 @@ La subvention versée par le ministère de la justice au Centre national pour la
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Alors que le GIP MRDJ a réalisé la totalité de sa prévision, la gestion 2019 est marquée par une sous-consommation des emplois pour l'APIJ en raison d'un contexte de forte mobilité et de durée moyenne d'occupation des postes en diminution dans un marché du travail très concurrentiel. Au final, la consommation de l'APIJ s'élève à 120 ETPT sous plafond pour une prévision initiale de 131.
 
@@ -11065,7 +10777,6 @@ Alors que le GIP MRDJ a réalisé la totalité de sa prévision, la gestion 2019
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 297 -->
 
 ## OPÉRATEURS
 
@@ -11128,7 +10839,6 @@ L’APIJ a également mené d’autres projets judiciaires comme :
 De plus, l’APIJ mène pour le compte du Conseil d’État la réhabilitation de la Cour nationale du droit d’asile et du tribunal administratif de Montreuil, pour un budget estimé à 60 millions d’euros.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p298-t149 pages=298 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -11168,7 +10878,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 299 -->
 
 <!-- tableau id=p299-t141 pages=299 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -11210,7 +10919,6 @@ Enfin, concernant les crédits d'investissement, un écart entre la comptabilit�
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p300-t130 pages=300 -->
 - **Unité** : (en milliers d'euros)
@@ -11272,7 +10980,6 @@ Enfin, concernant les crédits d'investissement, un écart entre la comptabilit�
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 301 -->
 
 <!-- tableau id=p301-t127 pages=301 -->
 - **Unité** : (en milliers d'euros)
@@ -11316,7 +11023,6 @@ Dans le tableau d'équilibre financier, ces opérations pour compte de tiers rep
 La gestion 2019 est marquée par une sous-consommation des emplois en raison d'un contexte de forte mobilité et de durée moyenne d'occupation des postes en diminution dans un marché du travail très concurrentiel.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2019 -->
 
 ### MISSION DE RECHERCHE "DROIT ET JUSTICE"
 
@@ -11341,7 +11047,6 @@ En 2019, le GIP MRDJ a continué à engager de nouvelles dépenses qui se répar
 En sus de la dotation versée par le programme 310 sous forme de subvention pour charges de service public (titre 3) et de transfert (titre 6), le GIP MRDJ a reçu un versement de 13 k€ du programme 101, dans le cadre d'une convention de recherche avec le Service de l'accès au droit et à la justice et de l'aide aux victimes (SADJAV) relative à l'expérimentation de la tentative de médiation familiale obligatoire (TMFPO).
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2019 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 303 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -11394,7 +11099,6 @@ Enfin, concernant les crédits d'intervention, il est habituel que les conventio
 Concernant les recettes, les crédits d'intervention versés au GIP MRDJ durant l'exercice 2019 proviennent principalement du P310, pour 508 k€, et du P101, pour 13 k€.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p304-t162 pages=304 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -11438,7 +11142,6 @@ Concernant les recettes, les crédits d'intervention versés au GIP MRDJ durant 
 Pour la première fois en 2019, le GIP MRDJ a fait usage de la possibilité de recruter un agent sous plafond en la personne du responsable administratif et financier.
 
 <!-- p. 305 -->
-<!-- entete-page: PROGRAMME 335 -->
 
 # Conseil supérieur de la magistrature
 
@@ -11454,7 +11157,6 @@ Pour la première fois en 2019, le GIP MRDJ a fait usage de la possibilité de r
 <!-- /sommaire -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Conseil supérieur de la magistrature Programme n° 335 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11489,7 +11191,6 @@ La formation compétente à l’égard des magistrats du siège dispose, en ce d
 Le Conseil peut être saisi d’une procédure par le garde des Sceaux ou par un chef de cour. Dans certains cas, la saisine peut avoir été précédée d’une mesure d’interdiction temporaire d'exercice frappant le magistrat poursuivi.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2019 Conseil supérieur de la magistrature BILAN STRATÉGIQUE Programme n° 335 307 -->
 
 En 2019, le Conseil supérieur de la magistrature a rendu quatre décisions au fond concernant des magistrats du siège. Il a également fait droit à trois demandes d’interdictions temporaires d’exercice à l’encontre de magistrats du siège.
 
@@ -11516,7 +11217,6 @@ Le Conseil poursuit par ailleurs une intense activité internationale. Il partic
 La mandature qui a pris ses fonctions en février 2019 entend mener une véritable politique européenne et internationale, fondée sur deux piliers : sa contribution au dialogue des juges, notamment relatif à l’indépendance de la justice, et sa présence institutionnelle en Europe et dans le monde. Le nombre de délégations étrangères reçues au cours de l’année 2019 a significativement augmenté par rapport aux années précédentes avec onze délégations et cinq personnalités étrangères accueillies, contre dix en moyenne sur la mandature précédente. Les membres ont ainsi participé à quatre réunions du réseau européen des conseils de justice et à un colloque international à Beyrouth.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Conseil supérieur de la magistrature Programme n° 335 BILAN STRATÉGIQUE PLR 2019 -->
 
 Le Conseil supérieur veille, enfin, à communiquer sur l'exercice de ses missions et donner au public les éléments d’information que celui-ci est en droit d'attendre sur les nominations, la discipline et la déontologie des magistrats, comme sur le fonctionnement et l’indépendance de l’autorité judiciaire. Suite à la refonte des sites internet et intranet du conseil, le Conseil travaille sur un plan de communication de son action, au plus près des attentes du corps judiciaire.
 
@@ -11533,7 +11233,6 @@ Le plafond d’emplois autorisés en loi de finances, qui s’élevait à 22 éq
 ### INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil supérieur de la magistrature Programme n° 335 309 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11569,14 +11268,12 @@ A cet égard, la mise en œuvre de la réforme de l'article 65 de la Constitutio
 Des contraintes demeurent cependant, tenant à la gestion du calendrier des nominations, dont le Conseil supérieur n'a pas l'initiative, ainsi qu'aux moyens dont il dispose pour l'examen des propositions soumises à son appréciation, le caractère incomplet de certains des dossiers qui lui sont communiqués pouvant justifier un temps d'instruction plus long.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Conseil supérieur de la magistrature Programme n° 335 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Pour la formation compétente à l’égard des magistrats du siège, les chiffres pour 2019 connaissent une légère hausse de sept points. Pour la formation compétente à l’égard des magistrats du parquet, la hausse est de trois points. Cette hausse conjoncturelle est liée à l’installation d’une nouvelle mandature en février 2019 en même temps que la diffusion par le garde des Sceaux du projet annuel de nomination des magistrats. Les nouveaux membres du Conseil ont ainsi dû se former très rapidement aux règles de nomination des magistrats, ce qui a conduit à augmenter légèrement le temps de traitement des transparences (NB : les prévisions 2019, très élevées, avaient été établies en fonction des réalisations constatées en 2015 correspondant à la première année d’exercice de la précédente mandature). La seconde raison trouve son origine dans le nombre de projets de nomination soumis à son examen, qui a connu une hausse sensible de 23% entre 2018 et 2019 .
 
 Cela posé, que ce soit la formation compétente à l’égard des magistrats du siège ou celle compétente à l’égard des magistrats du parquet, la réalisation est inférieure au seuil de prévision. Le délai utile d’examen par le Conseil supérieur des propositions de nomination de magistrats formulées par le garde des Sceaux s’est ainsi maintenu, en 2019, à un niveau particulièrement attractif. Ces résultats trouvent leur explication dans la forte mobilisation des membres et du secrétariat général du Conseil. Par ailleurs, les nouvelles méthodes de travail développées cette année devraient conduire à une baisse du délai d’examen des propositions de nomination en 2020.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 311 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -11611,7 +11308,6 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -11638,7 +11334,6 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 313 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -11674,7 +11369,6 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p314-t136 pages=314 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -11694,7 +11388,6 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 315 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11741,7 +11434,6 @@ Celles-ci portent principalement sur les postes suivants :
 - à la marge, dépenses de formation.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p316-t161 pages=316 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -11792,7 +11484,6 @@ Dans le cadre du schéma de fin de gestion, la totalité de la réserve sur le t
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 317 -->
 
 Selon la LFI 2019, le plafond d’emploi pour le secrétariat général du Conseil supérieur de la magistrature s’établit à 22 ETPT.
 
@@ -11826,7 +11517,6 @@ Les écarts relatifs aux ETPT et ETP s’expliquent par les mouvements suivants 
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -11876,7 +11566,6 @@ L’exécution 2019 a été de 1 990 712 euros hors CAS pensions et 373 608 e
 Au regard de la LFI 2019, et hors réserve de précaution, la consommation 2019 présente un écart de -330  297 euros hors CAS pensions et -32 469 euros au titre du CAS pensions, soit un total de -362 766 euros.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 319 -->
 
 Cet écart est dû, en partie, aux éléments suivants :
 
@@ -11928,14 +11617,12 @@ Cet écart est dû, en partie, aux éléments suivants :
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### ACTION SOCIALE - HORS TITRE 2
 
 L’action sociale de la mission « Justice » est entièrement financée par le programme 310 « Conduite et pilotage de la politique de la justice ».
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 321 -->
 
 <!-- tableau id=p321-t157 pages=321 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -11969,7 +11656,6 @@ L’action sociale de la mission « Justice » est entièrement financée par le
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les crédits de paiement nécessaires pour couvrir les engagements non couverts au 31 décembre 2019 (444 426 €) correspondent :
 
@@ -12018,7 +11704,6 @@ Les crédits de paiement nécessaires pour couvrir les engagements non couverts 
 - à des engagements devant faire l’objet d’un nettoyage pour un montant de 19 200 €.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 323 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12058,7 +11743,6 @@ L’action couvre les moyens humains et budgétaires permettant au Conseil supé
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 S'agissant des dépenses de fonctionnement, l’écart constaté entre la LFI et l’exécution est de -357 913,65 € en AE et de -411 605,20 € en CP.
 

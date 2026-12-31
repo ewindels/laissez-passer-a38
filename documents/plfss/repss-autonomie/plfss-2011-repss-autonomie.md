@@ -792,7 +792,6 @@ Le pilotage du Plan national Alzheimer et maladies apparentées est confié à u
 ## PARTIE II « OBJECTIFS / RÉSULTATS »
 
 <!-- p. 38 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats » -->
 
 #### Objectif n° 1 : Assurer un niveau de vie adapté aux personnes invalides
 
@@ -820,7 +819,6 @@ En moyenne, 14 % des pensionnés d’invalidité du régime général bénéfici
 -inférieure à un montant correspondant à celui de l’allocation aux vieux travailleurs salariés (265,14 € par mois au 1er avril 2010) ; - supérieure à 30 % du plafond de la Sécurité sociale pour les invalides de catégorie 1 ; - supérieure à 50 % du plafond de la Sécurité sociale pour les invalides de catégories 2 ou 3. La pension d’invalidité n’est pas un droit définitif, mais peut être réduite, suspendue ou supprimée ; en tout état de cause, elle est remplacée à 60 ans par une pension de vieillesse qui lui est substituée.
 
 <!-- p. 40 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats » -->
 
 #### Objectif n° 2 : Répondre au besoin d’autonomie des personnes handicapées
 
@@ -853,7 +851,6 @@ Précisions sur le dispositif : la mise en place des PRrogrammes Interdéparteme
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n° 2 : Répondre au besoin d’autonomie des personnes handicapées
 
@@ -890,7 +887,6 @@ Résultats : les disparités d’efforts financiers concernant les établissemen
 Sur le secteur des adultes handicapés, la diminution des écarts inter-régionaux se poursuit, aussi bien en termes de capacité d’accueil (cf. indicateur précédent) qu’en termes de coût constaté, avec une baisse continue des écarts en €/habitant depuis 2006. La mesure des disparités inter-départementales montre une relative hétérogénéité, sur l’ensemble de la période 2006 - 2009, de la dispersion des valeurs de l’euro par habitant sur le territoire sur le secteur des personnes handicapées. La baisse importante observée entre 2008 et 2009 peut être imputée à une politique de coûts de fonctionnement moins disparate que par le passé. Construction de l’indicateur : la dépense en euro par habitant est calculée en rapportant les versements aux établissements et services médico-sociaux en faveur des personnes handicapées à la population par tranche d’âge, multiplié par 1 000 habitants : 0 - 19 ans pour les enfants handicapés ; 20 - 59 ans pour les adultes handicapés. Les écarts inter-départementaux et inter-régionaux sont calculés en écart inter-quartile relatif (cf. 1er sous-indicateur). Précisions méthodologiques : les dépenses d’assurance maladie, fournies par la CNAMTS, concernent le même périmètre que celui retenu dans l’indicateur de cadrage n° 6, c’est à dire les établissements et services médico-sociaux pour enfants et adultes handicapés financés par la CNSA.
 
 <!-- p. 44 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / Résultats » -->
 
 Objectif n° 2 : Répondre au besoin d’autonomie des personnes handicapées Indicateur n° 2-2 : Mode de prise en charge des personnes handicapées
 
@@ -924,7 +920,6 @@ L’objectif de diversification de l’offre de services inscrit dans les plans 
 Pour le secteur des adultes, le poids relatif des SAMSAH-SSIAD dans l’offre globale, devenu réellement significatif en 2007 avec une moyenne de 11,5 %, connaît depuis une vraie progression avec 15,9 % en 2008 et 17,3 % en 2009. Mais cette part moyenne en nette progression recouvre toujours une hétérogénéité importante, bien qu’en forte diminution depuis 2006, dans les capacités d’offre de services à domicile entre régions et départements imputable à la montée en charge relativement récente et hétérogène de ce type de service sur le territoire. Construction de l’indicateur : les écarts inter-départementaux et inter-régionaux sont calculés en écart inter-quartile relatif (cf. indicateur « objectifs/résultats » n° 2-1). Précisions méthodologiques: les structures accueillant des enfants et adultes handicapés sont les mêmes que celles définies à l’indicateur de cadrage n° 6 (voir les précisions méthodologiques).
 
 <!-- p. 46 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats » -->
 
 #### Objectif n° 2 : répondre au besoin d’autonomie des personnes handicapées
 
@@ -939,7 +934,6 @@ Actuellement, le suivi des décisions consiste essentiellement à assurer une ge
 -d’une part, un recensement des initiatives développées dans les MDPH, qui a débuté par une réunion d’échange de pratiques en mai 2008 et s’est poursuivi en 2009 par un partage d’expériences, l’objectif étant de faire connaître à l’ensemble des MDPH les actions et projets développés pour le suivi des décisions dans certains départements. - d’autre part, le soutien à la mise en place d’une action locale structurée dans le cadre de la politique de soutien aux études et actions innovantes de la Caisse, qui s’est déjà traduite par un financement à un département sur ce sujet.
 
 <!-- p. 48 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats » -->
 
 Objectif n° 2 : répondre au besoin d’autonomie des personnes handicapées Indicateur n° 2-3 : Suivi de la prestation de compensation du handicap (PCH)
 
@@ -964,7 +958,6 @@ En 2009, la prestation de compensation qui représentait 5,0 % en 2007 et 5,8 % 
 Construction de l’indicateur : tous les mois, depuis 2006, date de l’entrée en vigueur de la prestation de compensation et de la mise en place des MDPH, un questionnaire relatif à l’activité et au fonctionnement des Maisons départementales des personnes handicapées est envoyé par la CNSA à chacune d’entre elles (100 MDPH) pour, en phase transitoire de construction des systèmes d’information, recueillir des éléments de fonctionnement et de suivi d’activité des MDPH. La collecte des données permet notamment de suivre la montée en charge de la prestation de compensation, en termes de demandes reçues, de décisions prises par la Commission des droits et de l’autonomie des personnes handicapées (CDAPH) et son contenu en termes de répartition des différents éléments attribués. En 2006, chaque mois entre 72 et 84 MDPH ont répondu au questionnaire. En 2007, elles ont été entre 77 et 94 à répondre. En 2008, entre 81 et 95 MDPH ont participé à l’enquête. En 2009, entre 80 et 94 MDPH ont répondu au questionnaire. Le questionnaire devrait disparaître en 2010 ou 2011 pour être remplacé par les remontées de données automatisées contenues dans le système d’information pour l’autonomie des personnes handicapées (SipaPH). Le suivi de la PCH s’effectuera donc par interrogation du SipaPH. Précisions méthodologiques : les résultats d’activité sont déclaratifs et redressés par la CNSA des données de population des départements, France entière.
 
 <!-- p. 50 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats » -->
 
 #### Objectif n° 2 : répondre au besoin d’autonomie des personnes handicapées
 
@@ -1000,7 +993,6 @@ En termes de montant, la répartition des éléments diffère de celle observée
 Source CNSA – Chiffres arrondis - Données de l’année 2009. *Les aides liées à l’aménagement du logement et du véhicule contiennent également les surcoûts dus aux frais de transport et les frais de déménagement. Les aides animalières concernent par exemple les chiens guides d’aveugle. Précisions méthodologiques : cf. indicateur « objectifs/résultats » n° 2-3, 1er sous-indicateur.
 
 <!-- p. 52 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats » -->
 
 #### Objectif n° 2 : répondre au besoin d’autonomie des personnes handicapées
 
@@ -1092,7 +1084,6 @@ Processus sur le dispositif : la mise en place des PRogrammes Interdépartementa
 Le calcul des écarts inter-régionaux fait apparaître une forte diminution des disparités de taux d’équipement en 2009, disparités qui se concentrent toujours sur l’offre en institution. A contrario, la rapidité d’installation des places de SSIAD a un effet favorable sur la réduction des écarts. L’évolution démographique des personnes âgées, la saisonnalité des installations de capacités nouvelles dans certaines régions où l’offre de création (nombre de promoteurs) est tendue, les délais de création de places nouvelles en EHPAD et en AJ-HT sont autant de facteurs pouvant contribuer à améliorer ou détériorer la situation de certaines régions, et impacter en conséquence la mesure des écarts. En revanche les écarts inter-départementaux restent relativement stables en 2009 aussi bien sur le secteur des services médicalisés à domicile, que des établissements, ce qui peut s’interpréter comme un succès de la démarche poursuivie au travers des PRIAC. Construction de l’indicateur : les taux de dispersion entre les régions et/ou les départements sont mesurés par les écarts inter-quartiles. Il s’agit de la différence entre le troisième quartile – valeur au-dessus de laquelle se situe le quart des régions et/ou départements les mieux équipés – et le premier quartile, valeur au-dessous de laquelle se situe le quart des régions et/ou départements les moins bien équipés. Cet indicateur est à considérer en termes relatifs, rapporté à la moyenne des taux d’équipement au niveau national. Précisions méthodologiques : les taux d’équipement pour personnes âgées retenus pour bâtir cet indicateur se réfèrent aux mêmes structures que celles définies à l’indicateur de cadrage n° 7, 1er sous-indicateur (cf. Précisions méthodologiques).
 
 <!-- p. 57 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n° 3: Répondre au besoin d’autonomie des personnes handicapées
 
@@ -1141,7 +1132,6 @@ Finalité : cet indicateur vise à mesurer la diversification des prises en char
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n° 3 : Répondre au besoin d’autonomie des personnes âgées
 
@@ -1160,7 +1150,6 @@ Indicateur n° 3-3 : Proportion de bénéficiaires de l’APA vivant à domicile
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / Résultats » -->
 
 #### Objectif n° 3 : Répondre au besoin d’autonomie des personnes âgées
 

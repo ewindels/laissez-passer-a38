@@ -68,7 +68,6 @@ En France, l’obésité est en hausse, notamment chez les jeunes.
 1/2
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 9 N° AS125 -->
 
 Près d’un Français sur deux est en situation de surpoids selon l’Inserm.
 

@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Remboursements et dégrèvements
 
@@ -43,7 +42,6 @@ errata: []
 -
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 3 -->
 
 ## Synthèse
 
@@ -62,7 +60,6 @@ L’entrée en vigueur du prélèvement à la source de l’impôt sur le revenu
 Portés par la mise en place du prélèvement à la source, les crédits de la mission ont progressé d’un peu plus de 14 Md€ en 2019 par rapport à 2018. Ils ont également été soutenus par la croissance très vive des remboursements de crédits de TVA (+ 4,5 Md€) et par la deuxième étape de la suppression de la taxe d’habitation pour les ménages les plus modestes.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### Une consommation de crédits sensiblement plus élevée qu’attendue en LFI
 
@@ -85,7 +82,6 @@ La Cour a déjà eu l’occasion, à plusieurs reprises, de critiquer la manièr
 -la nomenclature du programme 201 qui retrace les remboursements et dégrèvements d’impôts locaux ne permet actuellement pas de distinguer les mesures de politique économique des événements de gestion. Elle devrait évoluer pour se rapprocher de celle adoptée pour le programme 200 ;
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 5 -->
 
 -les admissions en non-valeur (ANV) des créances fiscales devraient faire l’objet d’une meilleure information dans les PAP ou dans les RAP. Elles devraient être complétées des ANV sur les amendes et produits divers actuellement non comptabilisées par la mission.
 
@@ -104,7 +100,6 @@ Seule cette dernière recommandation a été mise en œuvre.
 Les trois premières recommandations ci-dessus formulées au titre de 2018 sont reconduites tandis qu’une nouvelle recommandation relative aux admissions en non-valeur sur les amendes et produits divers est ajoutée.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -117,7 +112,6 @@ Les trois premières recommandations ci-dessus formulées au titre de 2018 sont 
 #### Recommandation n°4 (Direction du Budget, DGFiP): modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes (recommandation reconduite).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 7 -->
 
 ## Sommaire
 
@@ -142,7 +136,6 @@ Introduction ...................................................................
 [^5]: 5 LES RECOMMANDATIONS DE LA COUR ........................ 42
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 9 -->
 
 ## Introduction
 
@@ -161,7 +154,6 @@ Les raisons pour lesquelles l’État peut être amené à restituer des sommes 
 - des raisons liées à la gestion de l’impôt : corrections apportées au calcul initial de l’impôt à l’avantage du contribuable (suite à la constatation d’une erreur matérielle par exemple) ; remboursements de sommes à la suite d’une décision judiciaire, éventuellement accompagnés du paiement d’intérêts moratoires ; reversements d’impôts perçus dans le cadre de conventions fiscales avec des pays étrangers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Cette dernière catégorie « gestion de l’impôt » rassemble également les situations dans lesquelles l’État opère « l’apurement comptable » d’une créance sans l’avoir recouvrée. Cet apurement conduit à enregistrer une recette comme si la créance était recouvrée. Cette recette « pour ordre » est compensée par l’enregistrement d’une dépense « pour ordre » du même montant. Cette procédure s’applique à trois types d’opérations :
 
@@ -182,14 +174,12 @@ Les prévisions sont donc difficiles à réaliser. En général, les services du
 En conséquence de la difficulté de prévoir les dépenses et de les piloter en cours de gestion, les crédits de la mission Remboursements et dégrèvements sont des crédits évaluatifs (article 10 de la LOLF du 1er août
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 11 -->
 
 2001). En cours d’année, les plafonds de crédits des deux programmes peuvent être ajustés, parfois significativement, à l’occasion des lois de finances rectificatives, en fonction des dépenses constatées.
 
 Les remboursements et dégrèvements ont augmenté sur longue période passant de 69,4 Md€ en 2005 à 140,1 Md€ en 2019. Ce doublement est très supérieur à l’évolution du produit intérieur brut qui a progressé de 37,0 % dans le même temps. Sur cette période, ils ont connu une forte croissance depuis 2005 avec un pic en 2009, une phase de décrue jusqu’en 2013, et augmentent de nouveau depuis. Ils s’établissent en 2019 à 5,8 % du PIB.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -210,7 +200,6 @@ La sous-action 12-08 « Acomptes de crédits et de réductions d’impôt sur le
 [^1]: 1 Réduction d’impôt (RI) pour les dépenses d’accueil des personnes âgées en structure médicalisée, RI sur les investissements locatifs, RI sur les investissements outre-mer dans le logement, RI dons aux œuvres et aux personnes en difficulté, crédits d’impôt (CI) frais de garde des jeunes enfants, CI emploi à domicile, CI cotisation syndicale.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 13 -->
 
 La sous-action 13-09 « Prélèvement à la source (PAS) : dégrèvements et restitutions » comptabilise les remboursements d’acomptes suite à un contentieux avant émission des rôles (taux personnalisé non transmis ou erroné, modulation à la baisse du taux non prise en compte). En 2019, ces remboursements se sont établis à 0,3 Md€.
 
@@ -238,7 +227,6 @@ Entre 2018, année précédant la mise en place du PAS et 2020 première année 
 Après la réforme, les remboursements et dégrèvements représenteront environ 20 % de l’impôt contre environ 8 % auparavant. Cette forte croissance provient de la mise en place d’acomptes et de solde ainsi que de la non prise en compte des réductions et crédits d’impôt dans le calcul des acomptes ce qui conduit généralement à leur restitution.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### 1.2 Les crédits consommés par la mission ont excédé de 4,2 Md€ l’inscription de la LFI
 
@@ -264,7 +252,6 @@ Les crédits consommés par la mission ont atteint 140,1 Md€ en 2019 soit 4,2 
 Attendues à 115,9 Md€ en LFI pour 2019, les remboursements et dégrèvements d’impôts d’État ont atteint 121,2 Md€ soit une révision à la hausse de 5,3 Md€. Les actions « mécanique de l’impôt » et « gestion des produits de l’État » ont en effet été exécutées à un niveau très supérieur à celui inscrit en LFI (respectivement + 6,2 % et + 12,1 %).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 15 -->
 
 <!-- tableau id=p015-t206 pages=15 -->
 - **Titre** : Tableau n° 3 : Remboursements et dégrèvements d’impôts d’État (Md€)
@@ -297,7 +284,6 @@ La sur-exécution de l’action « mécanique de l’impôt » s’explique par 
 Le niveau élevé des remboursements de crédit de TVA émane aussi bien du volume important de dossiers traités (en hausse de 2,6 % par rapport à 2018) que du montant moyen de remboursement par dossier.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ils dépendent notamment de la conjoncture économique (les exportations et l’investissement donnent plus souvent lieu à constitution de créance de TVA). En particulier, la forte croissance de l’investissement des entreprises non financières en 2019 (+ 5,7 %) peut expliquer en partie leur niveau.
 
@@ -320,7 +306,6 @@ Les modalités de ce « cinquième acompte » ont été modifiés depuis sa cré
 [^2]: 2 Depuis 2010, les entreprises demandent majoritairement (entre 75 % et 80 %) le remboursement de leur créance.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 17 -->
 
 Si l’écart à la LFI des remboursements de crédit de TVA (3,5 Md€) est très supérieur aux chiffres habituellement constatés, celui des remboursements d’excédents d’impôts sur les sociétés (REIS) n’apparaît pas exceptionnel.
 
@@ -355,7 +340,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 -sept écritures de taxe générale sur les activités polluantes (TGAP) pour 984 M€ ont été passées pour annuler des erreurs déclaratives en recettes portant principalement sur les quantités déclarées par les opérateurs.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Si ces écritures sont neutres sur les recettes nettes, il serait souhaitable, pour les écritures erronées de montant élevé, de pouvoir procéder à une annulation de l’écriture erronée en recette plutôt que de la maintenir et la compenser en grevant le programme 200. Cela éviterait les forts ressauts sur les remboursements et dégrèvements d’une part et sur les recettes brutes d’autre part
 
@@ -382,7 +366,6 @@ Cette forte révision s’explique principalement par une surestimation des cré
 Le coût de la suppression progressive de la taxe d’habitation pour 80 % des foyers a ainsi été fortement surestimé en LFI (0,5 Md€ soit 7,3 %).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 19 -->
 
 Le dégrèvement en faveur des personnes bénéficiant de la « sortie en sifflet » de l’exonération de taxe d’habitation3 attendu à 0,4 Md€ en LFI a été finalement nul en 2019. En effet, le dégrèvement dont devaient bénéficier ces ménages a été transformé en exonération par la LFI pour 2020 si bien que son coût n’apparaît plus dans ce programme mais apparaîtra en 20204 au sein du prélèvement sur recettes à destination des collectivités locales qui comptabilise la compensation des exonérations de fiscalité locale versée par l’État.
 
@@ -408,7 +391,6 @@ Les dépenses de la mission ont fortement (+11,5 %) progressé en 2019 pour atte
 [^3]: 3 Dispositif dans lequel les contribuables qui perdent leur exonération de taxe d’habitation conservent le bénéfice de l’exonération pendant deux ans avant de bénéficier d’un abattement de deux tiers de leur base d’imposition puis d’un tiers la quatrième année complété par un dégrèvement sous condition de revenus. 4 La compensation des exonérations de fiscalité locale relatives à une année est versée l’année suivante.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t194 pages=20 -->
 - **Titre** : Tableau n° 7 : Croissance des crédits exécutés (en Md€)
@@ -447,7 +429,6 @@ Les dépenses du programme 200 se sont établies à 121,2 Md€ en 2019 soit 11,
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 21 -->
 
 Majorant les dépenses de 10,0 Md€, les changements induits par le passage au prélèvement de l’impôt sur le revenu à la source (cf. supra) expliquent en grande partie cet écart. La progression très élevée des remboursements de crédit de TVA (+ 8,6 %) a également sensiblement pesé sur l’évolution des remboursements et dégrèvements.
 
@@ -476,7 +457,6 @@ De manière plus modeste, la hausse des tarifs de TICPE en 2018 a tiré les remb
 Enfin, la correction des déclarations erronées en matière de fiscalité douanière (cf. supra) a majoré artificiellement (1,1Md€) la croissance des remboursements et dégrèvements.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 À l’inverse, le fort repli (- 3,7 Md€) des montants remboursés de la taxe de 3 % sur les dividendes5 explique aussi bien le recul des remboursements sur les autres impôts directs (-3,5 Md€) que celui du versement des intérêts moratoires (- 0,5 Md€).
 
@@ -497,7 +477,6 @@ Enfin, après avoir continument progressé durant les dernières années, les re
 [^5]: 5 Cette taxe a été censurée par une décision du Conseil constitutionnel du 6 octobre 2017 puisqu’elle aboutissait à une différence de traitement entre les sociétés mères selon que les dividendes qu’elles redistribuaient provenaient ou non de filiales établies dans un État membre de l’Union européenne autre que la France.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 23 -->
 
 ###### Restitutions d’impôts sur les sociétés indûment perçus (en Md€)
 
@@ -534,7 +513,6 @@ Ils restent toutefois sensiblement supérieurs à la moyenne des restitutions de
 Même si elles restent très difficilement prévisibles, autant en raison de l’incertitude des décisions de justice que de leur calendrier, ces restitutions requièrent la plus grande vigilance en raison de leur coût croissant.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Quinze plus grosses restitutions de sommes indues en matière d’IS (en M€)
 
@@ -567,7 +545,6 @@ Source : DGFiP Note de lecture : en 2019, l’entreprise qui a reçu la plus for
 En 2019, les remboursements et dégrèvements d’impôts locaux ont progressé de 20,2 % par rapport à 2018 en raison de la seconde étape de suppression de la taxe d’habitation pour les 80 % de ménages les plus modestes.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 25 -->
 
 <!-- tableau id=p025-t206 pages=25 -->
 - **Titre** : Tableau n° 11 : Remboursements et dégrèvements d’impôts locaux (en Md€)
@@ -599,7 +576,6 @@ En effet, dans le cadre de la suppression progressive de la taxe d’habitation 
 Cette réforme fera peser une charge très élevée (18 Md€ en 2023) sur le budget de l’État qui assure aux collectivités territoriales la compensation des recettes perdues.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t206 pages=26 -->
 - **Titre** : Tableau n° 13 : Coût budgétaire associé à la suppression de la taxe d’habitation sur les résidences principales (Md€)
@@ -620,7 +596,6 @@ Enfin, les remboursements et dégrèvements de taxe foncière sont restés élev
 [^6]: 6 Ce dégrèvement correspond à la différence entre la CVAE calculée au taux de 1,5 % et celle calculée avec le taux effectif d’imposition. 7 Article 15 de la loi de finances initiale pour 2018. 8 En raison du barème progressif de cet impôt.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 27 -->
 
 ###### Remboursements et dégrèvement de taxe foncière (Md€)
 
@@ -669,7 +644,6 @@ La mise à jour tardive du fichier immobilier est certes neutre sur le budget de
 [^9]: 9 Cour des comptes, Rapport public thématique, La DGFiP, dix ans après la fusion, une transformation à accélérer, juin 2018, 143 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 29 -->
 
 # 2 CONSTATS RELEVÉS SUR PLUS LONGUE PÉRIODE ET PERSPECTIVES POUR 2020
 
@@ -710,7 +684,6 @@ Source : documents budgétaires
 Les dynamiques des trois actions du programme sont sensiblement différentes. Les remboursements liés à la mécanique de l’impôt sont particulièrement erratiques. Ils progressent ou reculent suivant les années dans des proportions importantes (- 18,7 % en 2010 mais + 8,8 % en 2012) selon la position de l’économie dans le cycle et le comportement des entreprises. Les remboursements liés à la mécanique de l’impôt progresseront très fortement dès 2020, première année de restitution des excédents d’acomptes d’impôt sur le revenu.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Contribution à la croissance des remboursements et restitutions liés à la mécanique de l’impôt
 
@@ -745,7 +718,6 @@ Note de lecture : en 2012, sur les 8,8 % de croissance des restitutions liées �
 Les dépenses liées aux politiques publiques ont globalement progressé depuis une dizaine d’années, les restitutions d’IS émanant de la mise en place en 2014 du CICE et du renforcement de son taux ayant plus que compensé la disparition de la prime pour l’emploi (PPE). Les dépenses de l’action vont peu à peu reculer, l’extinction progressive du CICE excédant les dépenses supplémentaires attendues au titre de l’avance de 60 % des crédits d’impôts récurrents à l’impôt sur le revenu.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 31 -->
 
 ###### Remboursements et dégrèvements liés à des politiques publiques (en Md€)
 
@@ -782,7 +754,6 @@ La première hausse résulte d’une meilleure prise en compte par Chorus des AN
 La hausse constatée en 2017 provient de l’augmentation des contentieux individuels à l’IS mais également d’une forte charge des contentieux de série (plus particulièrement de la taxe de 3 % sur les dividendes).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Remboursements et dégrèvements liés à la gestion de l’impôt (en Md€)
 
@@ -811,7 +782,6 @@ Source : documents budgétaires.
 Après avoir baissé lors de la création de la contribution économique territoriale (CET), les remboursements et dégrèvements d’impôts locaux se sont stabilisées entre 2011 et 2017 avant de croître fortement sous l’effet du dégrèvement de taxe d’habitation au profit de 80 % des ménages et plus marginalement de la progression des dégrèvements de taxe foncière.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 33 -->
 
 ###### Remboursements et dégrèvements d’impôts locaux (en Md€)
 
@@ -910,7 +880,6 @@ La consommation de crédits de cette mission ne devrait que peu varier en 2020. 
 -la dernière tranche de la suppression de la taxe d’habitation pour 80 % des revenus.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t194 pages=34 -->
 - **Titre** : Tableau n° 15 : Prévisions budgétaires pour la mission en 2020
@@ -931,7 +900,6 @@ L’analyse prospective des crédits de la mission ne peut être menée isoléme
 [^10]: 10 Loi n°2018-32 du 22 janvier 2018.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 35 -->
 
 # 3 DES INDICATEURS DE PERFORMANCE GLOBALEMENT ATTEINTS MAIS QUI SE DÉGRADENT
 
@@ -954,7 +922,6 @@ La réalisation de l’indicateur reste toutefois sensiblement au-delà de l’o
 Par ailleurs, il serait souhaitable, après la mise en place du prélèvement à la source de l’impôt sur le revenu, qu’un indicateur prenne désormais en compte les délais de remboursement à la suite des demandes des contribuables. Le délai de remboursement des versements excédant l’impôt dû après émission du rôle pourrait faire l’objet d’un suivi particulier. L’indicateur actuel ne retraçant les restitutions qu’aux seules entreprises, il serait préférable de créer un nouvel indicateur.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » est resté au-dessus de la cible de 60 jours et a même progressé de deux jours et demi pour atteindre 63,9 jours.
 
@@ -985,7 +952,6 @@ L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et 
 De même, le seul indicateur du programme 201, le « Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux », s’est dégradé (95,8 % après 97,1 %) mais est resté un peu supérieur à la cible (95,5 %).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 37 -->
 
 <!-- tableau id=p037-t206 pages=37 -->
 - **Titre** : Tableau n° 19 : Objectifs et réalisations de l’indicateur du programme 201
@@ -998,7 +964,6 @@ De même, le seul indicateur du programme 201, le « Taux net de réclamations c
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 # 4 LA PRÉSENTATION BUDGÉTAIRE DE LA MISSION DEVRAIT GAGNER EN CLARTÉ ET ÊTRE ENRICHIE EN INFORMATIONS
 
@@ -1017,7 +982,6 @@ Outre ce défaut d’exhaustivité, les admissions en non-valeur sont très peu 
 La Cour recommande donc de rendre la comptabilisation des ANV exhaustive et de mieux les documenter.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 39 -->
 
 ### 4.2 Les règles de comptabilisation pourraient être revues
 
@@ -1038,7 +1002,6 @@ En effet, les remboursements et dégrèvements qui relèvent de la mécanique de
 [^11]: 11 En comptabilité générale les « admissions en non valeurs sur créances d’impôts locaux » et les « autres dégrèvements sur créances d’impôts locaux » sont enregistrés dans des comptes de charge (classe 6).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 De même, les crédits d’impôts sont comptabilisés différemment selon qu’ils sont imputés sur l’impôt dû ou bien restitués au contribuable. Ainsi, la retranscription budgétaire d’une politique publique est contingente à la possibilité d’imputer un crédit d’impôt. Il pourrait être envisagé, pour la détermination des recettes brutes, que l’ensemble du coût des crédits d’impôts, qu’ils soient imputés ou remboursés, soit pris en compte. Cela ne dispenserait pas l’administration de produire par ailleurs une évaluation des différentes dépenses fiscales pour que le législateur ne perde pas d’information.
 
@@ -1051,12 +1014,10 @@ Dans l’article d’équilibre des lois de finances, les remboursements et dég
 Source : Cour des comptes
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 41 -->
 
 Cette double comptabilisation des recettes et des dépenses, en brut et en net, complexifie inutilement la lecture des agrégats de l’article d’équilibre des lois de finances. Dans une perspective de moyen terme, il pourrait être mis fin à cette présentation et les masses financières rattachées à cette mission pourraient être seulement soustraites des recettes brutes pour définir les recettes nettes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 # 5 LES RECOMMANDATIONS DE LA COUR
 
@@ -1079,7 +1040,6 @@ Sans en contester le bien-fondé, la DGFiP indique qu’elle ne peut s’engager
 Recommandation n°3 : retracer dans le PAP et dans le RAP les admissions en non-valeur par année de prise en charge comptable de la créance et par impôt, pour chacun des deux programmes (recommandation reconduite).
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 43 -->
 
 Cette recommandation avait fait l’objet d’une mention dans le référé du Premier président de la Cour des comptes du 19 juillet 2017, adressé au ministre de l’action et des comptes publics, relatif aux 50 recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances.
 
@@ -1104,7 +1064,6 @@ Alors qu’elle refusait nettement cette recommandation les années précédente
 [^12]: 12 Rien ne fait obstacle à ce qu’une créance passée en non-valeur puisse faire l’objet d’un recouvrement ultérieur.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### 5.2 Récapitulatif des recommandations formulées au titre de la gestion 2019
 
@@ -1117,7 +1076,6 @@ Recommandation n°3 : (Direction du Budget, DGFiP) retracer, comme pour les prod
 Recommandation n°4 : (Direction du Budget, DGFiP) modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes (recommandation reconduite).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 45 -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

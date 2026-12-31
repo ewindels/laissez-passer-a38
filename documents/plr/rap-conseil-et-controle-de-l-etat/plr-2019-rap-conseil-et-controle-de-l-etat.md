@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -111,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l'État
 
@@ -125,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -152,7 +149,6 @@ Le programme a pour finalité de garantir le respect du droit par l’administra
 Par sa double fonction, juridictionnelle et consultative, le programme assure la conformité de l’administration française au droit : il est ainsi l’un des rouages essentiels de l’État de droit dans notre pays.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 9 -->
 
 ### PROGRAMME 340 « HAUT CONSEIL DES FINANCES PUBLIQUES »
 
@@ -179,7 +175,6 @@ Par ailleurs, afin de poursuivre et de renforcer la réduction des délais de ju
 Enfin, le Conseil d’État veille au maintien de la qualité de son activité consultative. Face à un volume de normes qui a doublé en 15 ans, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ces mesures ont permis aux sections administratives de dépasser les objectifs cibles pour 2019 (100 % des lois et ordonnances et 99,4 % des décrets examinés en moins de deux mois), alors même que la complexité et le volume des textes soumis à l’examen du Conseil d’État se sont accrus.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### PROGRAMME 164 "COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES"
 
@@ -211,7 +206,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 11 -->
 
 ### OBJECTIF 2 : Contribuer à l'amélioration de la gestion publique et des politiques publiques (P164)
 
@@ -250,7 +244,6 @@ Ainsi, en dépit du changement de périmètre de suivi des recommandations de la
 Toutefois, au-delà de cet indicateur, il convient de rappeler que toutes les recommandations suivies ne sont pas de même nature, ni de même importance.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIF 3 : Réduire les délais de jugement (P165)
 
@@ -291,7 +284,6 @@ Mode de calcul: somme des délais de jugement des dossiers de l’année (y comp
 1.2. Aussi bien dans les cours administratives d’appel que dans les tribunaux administratifs, le stock des dossiers enregistrés depuis plus de 2 ans est inférieur aux prévisions réalisées lors de l’élaboration du PAP 2018, malgré la forte augmentation du contentieux.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 13 -->
 
 #### Devant la Cour nationale du droit d’asile :
 
@@ -312,7 +304,6 @@ Les nouvelles créations d’emplois prévues en 2020 (59 emplois dont 32 rappor
 1.2. La proportion d’affaires enregistrées depuis plus d’un an, qui s’élevait à 14,6% en 2018, est passée à 16,3% en 2019. Cette proportion n’est pas conforme à l’objectif bien que la Cour apporte toute l’attention nécessaire au traitement des affaires les plus anciennes. Les années marquées par les mouvements de grève ont en effet toujours un effet délétère sur la proportion de vieux dossiers. En effet la Cour, au-delà des contraintes fortes qui pèsent sur l’enrôlement (système d’indisponibilité des avocats, interprètes, contraintes géographiques…), ne maîtrise pas le flux des dossiers renvoyés du fait de ces mouvements.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -356,7 +347,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -410,7 +400,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -472,10 +461,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 17 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d'État et autres juridictions administratives
 
@@ -491,7 +478,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -522,7 +508,6 @@ En effet, malgré une augmentation importante du nombre de dossiers traités par
 Par ailleurs, après la mise en place de la réforme de l’asile de 2015, qui a instauré un délai de jugement de 5 mois pour les procédures normales et de 5 semaines pour celles traitées en procédure accélérée, la Cour nationale du droit d’asile (CNDA) doit faire face à un défi supplémentaire, celui de devoir gérer un accroissement régulier et important du nombre des entrées (près de 48% ces trois dernières années).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives BILAN STRATÉGIQUE Programme n° 165 21 -->
 
 La hausse des recours déposés devant la CNDA devrait continuer en 2020. En effet, l’Office français de protection des réfugiés et apatrides (OFPRA), qui a obtenu une augmentation sensible de ses effectifs, devrait être en mesure de poursuivre l’opération de déstockage de ses dossiers en instance, ce qui aura pour conséquence une augmentation du nombre de ses décisions contestables devant la CNDA (taux de recours de 84.9% en 2018).
 
@@ -557,7 +542,6 @@ INDICATEUR 3.1 Nombre d'affaires réglées par membre du Conseil d'État, par ma
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -607,7 +591,6 @@ Pour le Conseil d’État, les cours administratives d’appel et les tribunaux 
 Pour la Cour nationale du droit d’asile, les données statistiques sont établies par le secrétariat Général de la Cour nationale du droit d’asile, avec l’assistance des services du secrétariat général du Conseil d’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 23 -->
 
 Mode de calcul :
 
@@ -646,7 +629,6 @@ L’effet de ces renforcements est notoire sur le stock et sur le délai prévis
 Les nouvelles créations d’emplois prévues en 2020 (59 emplois dont 32 rapporteurs), devraient permettre de se rapprocher encore des objectifs de délais, tels qu’ils ont été fixés par la loi. La performance de la Cour en la matière dépendra de sa mobilisation mais aussi de la progression des recours en 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 1.2. La proportion d’affaires enregistrées depuis plus d’un an, qui s’élevait à 14,6% en 2018, est passée à 16,3% en 2019. Cette proportion n’est pas conforme à l’objectif bien que la Cour apporte toute l’attention nécessaire au traitement des affaires les plus anciennes. Les années marquées par les mouvements de grève ont en effet toujours un effet délétère sur la proportion de vieux dossiers. En effet la Cour, au-delà des contraintes fortes qui pèsent sur l’enrôlement (système d’indisponibilité des avocats, interprètes, contraintes géographiques…), ne maîtrise pas le flux des dossiers renvoyés du fait de ces mouvements.
 
@@ -690,7 +672,6 @@ Mode de calcul :
 L’évolution des taux d’annulation doit être interprétée avec précaution. En effet, les variations ne sont pas uniquement liées à la qualité des décisions, mais peuvent dépendre de la nature du contentieux (certains contentieux étant davantage susceptibles d'appel ou de recours en cassation) ou de revirements de jurisprudence. Sous ces réserves, l'indicateur constitue un moyen de s’assurer que l’augmentation du nombre de décisions rendues par les juridictions ne se traduit pas par une dégradation de la qualité des jugements.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 25 -->
 
 Le taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs est stable pour la quatrième année consécutive. Son niveau est conforme à l’objectif fixé.
 
@@ -738,7 +719,6 @@ Les données brutes désignent l’ensemble des requêtes enregistrées et trait
 Les données nettes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période hormis celles référencées comme appartenant aux séries (affaires relatives à une question ayant déjà fait l’objet d’une décision juridictionnelle et n’appelant pas de nouvelle appréciation ou qualification de faits).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 3.2 Nombre d'affaires réglées par agent de greffe
 
@@ -790,7 +770,6 @@ Dans les cours administratives d’appel, le nombre de dossiers traités par mag
 Le nombre de dossiers traités par agents de greffe est directement corrélé à l’activité des juridictions. En 2019 cet indicateur a progressé par rapport à 2018. Les résultats de 2019 sont supérieurs aux objectifs fixés lors de l’élaboration du PAP 2019.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 #### Devant la Cour nationale du droit d’asile :
 
@@ -834,7 +813,6 @@ Les formations administratives ont adapté leur rythme d’activité à l’augm
 L’aridité des chiffres ne doit pas dissimuler la complexité croissante du travail des sections, saisies de textes techniques et sensibles qui traduisent la nature des problématiques auxquelles notre pays fait actuellement face. D’importants projets de texte proposant des évolutions institutionnelles et de politiques publiques majeures ont ainsi été soumis à l’examen du Conseil d’État. Tel est notamment le cas du projet de loi constitutionnelle pour un renouveau de la vie démocratique, du projet de loi de transformation de la fonction publique, et des textes intervenus dans les domaines de l’environnement et de la bioéthique. La tendance, qui semble s’ancrer, de l’élargissement du périmètre et de la complexification des dispositions juridiques envisagées, conduit le Conseil d’État à adapter son travail.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -867,7 +845,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 <!-- tableau id=p029-t164 pages=29 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -896,7 +873,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -947,7 +923,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -982,7 +957,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1034,7 +1008,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 33 -->
 
 <!-- tableau id=p033-t164 pages=33 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1054,7 +1027,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1101,7 +1073,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 Les crédits du PLF 2019 s’élevaient à 483,44 M€ en AE et 420,05 M€ en CP. Un amendement parlementaire (AN N°II-26) visant à tirer les conséquences du rendez-vous salarial de la fonction publique a conduit à une augmentation de la dotation initiale (+0,16 M€ de crédits hors titre 2 en AE et CP). En LFI 2019, le budget du programme 165 « Conseil d’État et autres juridictions administratives » a donc été fixé, hors fonds de concours et attributions de produits, à 483,59 M€ en AE et 420,20 M€ en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -1137,7 +1108,6 @@ En 2019, le Conseil d’État n’a perçu aucune contribution financière au ti
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Une mise en réserve de crédits en début de gestion 2019 a été appliquée au programme 165 «  Conseil d’État et autres juridictions administratives » (0,5% sur le titre 2, soit 1,75 M€ et 3% sur le hors-titre 2, soit 3,97 M€ en AE et 2,08 M€ en CP). En cours de gestion, deux dégels de crédits ont eu lieu : le premier a porté sur les crédits de hors-titre 2 à hauteur de 3,97 M€ en AE et 1,00 M€ en CP, le second d’un montant de 1,75 M€ en AE et CP est intervenu sur les crédits de titre 2, afin de garantir la soutenabilité budgétaire du programme, la prévision de consommation du titre II étant très proche de la dotation LFI.
 
@@ -1177,7 +1147,6 @@ La consommation 2019 du plafond d'emplois s'élève à 4 079 ETPT soit une augme
 L'écart, relativement faible, par rapport au plafond prévu en LFI 2019 (4 125 ETPT) est principalement dû à l'impact négatif du schéma d'emplois 2018.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t149 pages=37 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1228,7 +1197,6 @@ Les emplois répartis en « Administration centrale » correspondent aux membr
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -1282,7 +1250,6 @@ Les agents de greffe (hors assistants de justice) sont gérés conjointement par
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 L'allocation d'aide au retour à l'emploi a concerné 177 personnes en 2019 pour un montant de 0,78 M€.
 
@@ -1330,7 +1297,6 @@ L’indemnité de garantie individuelle de pouvoir d'achat, prévue par le décr
 Le « glissement vieillesse technicité » solde s'est établi en 2019 à 1,19 M€ (0,46 % de la masse salariale), soit  3,01 M€ au titre du GVT positif (1,17 % de la masse salariale) et -1,82 M€ au titre du GVT négatif ou effet de noria (-0,71 % de la masse salariale).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p040-t164 pages=40 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1377,7 +1343,6 @@ Les entrées pour les catégories d'emplois B et C se rapportent en partie à de
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 Les crédits de l'action sociale en faveur des membres et agents du Conseil d’État, des agents de la Cour nationale du droit d'asile et des membres du corps des tribunaux administratifs et des cours administratives d'appel se sont élevés, pour 2019 à 1 540 030 €.
 
@@ -1411,7 +1376,6 @@ L'année 2019 a été marquée par la réception et le lancement de plusieurs op
 Pour l'administration centrale : lancement des études de maîtrise d’œuvre de la phase 2 de l'opération de mise en sécurité du Palais-Royal, comportant notamment l'aménagement du poste central de sécurité au rez-de-chaussée de l'aile Colette. Les études préalables aux travaux de réhabilitation de la cour de l'Horloge et du portique donnant sur la place du Palais-Royal ont également été engagées. Enfin les travaux de réorganisation des espaces de travail sur le site de Richelieu ont été menés.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pour les services déconcentrés  : réception de la deuxième tranche de réhabilitation du tribunal de Paris et lancement des études de la troisième tranche, les travaux de réhabilitation des tribunaux de Bordeaux, Caen, Clermont-Ferrand et Toulouse ont également été réceptionnés et le tribunal de Lille a pu s'étendre dans la nouvelle aile du bâtiment rénovée. Les marchés de travaux pour la réhabilitation du tribunal de Châlons-en-Champagne ont été notifés, les études de maîtrise d’œuvre pour le relogement du tribunal de Guadeloupe, l'extension du tribunal de Limoges ou encore pour le remplacement des ouvrant de la cour administrative d'appel de Nantes ont été achevées. Les opérations de réhabilitation des tribunaux de Amiens, Cergy-Pontoise ou Montpellier ont été lancées en études. Les études de faisabilité pour la création de la cour administrative d'appel d’Occitanie ont été conduites, permettant le choix de la localisation à Toulouse.
 
@@ -1429,7 +1393,6 @@ En collaboration avec l'APIJ, les études de préprogrammation pour le relogemen
 L’augmentation de ratio est due à la mise en place du télétravail et à l’augmentation des effectifs de la CNDA
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 <!-- tableau id=p043-t157 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1463,7 +1426,6 @@ L’augmentation de ratio est due à la mise en place du télétravail et à l�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le montant des engagements non soldés au 31/12/2019 s'élève à 94 M€. Il correspond :
 
@@ -1472,7 +1434,6 @@ Le montant des engagements non soldés au 31/12/2019 s'élève à 94 M€. Il co
 - en investissement : aux marchés pluriannuels passés dans le cadre des opérations immobilières relatives au Palais Royal et aux bâtiments occupés par les juridictions administratives et aux projets de modernisation informatique, soit 31,2 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1502,7 +1463,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p046-t145 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1544,7 +1504,6 @@ Elles sont présidées par un conseiller d’État et sont composées de présid
 Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 <!-- tableau id=p047-t145 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1588,7 +1547,6 @@ Les tribunaux administratifs sont organisés et se prononcent conformément aux 
 Ils sont composés d’un président, de présidents de chambre, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p048-t145 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1632,7 +1590,6 @@ L’activité consultative du Conseil d’État a été notablement renforcée p
 L’action consultative du Conseil d’État relève de cinq sections administratives : la section de l’intérieur, la section des finances, la section des travaux publics, la section sociale et la section de l’administration, qui a été créée par le décret n°2008-225 du 6 mars 2008. Les affaires sont réparties entre ces cinq sections, conformément aux dispositions d’un arrêté du Premier ministre et du garde des sceaux, ministre de la justice, pris sur proposition du vice-président du Conseil d’État.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
 Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de loi), sont soumis à l’assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente.
 
@@ -1682,7 +1639,6 @@ La fonction « services rendus aux administrations de l’État et des collectiv
 Cette action comprend également les tribunaux interrégionaux de la tarification sanitaire et sociale et la Cour nationale de la tarification sanitaire et sociale rattachés à la gestion de la juridiction administrative depuis le 1 er avril 2012.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p050-t158 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1731,7 +1687,6 @@ L’action 6 comprend les dépenses de personnel non affectées directement à u
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 51 -->
 
 En 2019, 661 ETPT ont été affectés à l’action soutien, soit 13 membres du Conseil d’État, 33 magistrats administratifs, 307 agents du Conseil d’Etat et de la CNDA ainsi que 309 agents de greffe, répartis comme suit :
 
@@ -1758,7 +1713,6 @@ Les frais de justice, exclusivement imputés sur la sous-action 06-01, sont esse
 Les dépenses de fonctionnement courant (hors frais de justice) sont imputées sur la sous-action 06-02. Elles résultent, d’une part, des frais directement engagés par chaque juridiction pour assurer son propre fonctionnement, et d’autre part, des crédits consommés par les services du secrétariat général du Conseil d’État pour l’ensemble du périmètre de la juridiction administrative (notamment dans les domaines des travaux d’entretien courant, de la documentation, des frais de déplacement, de la formation et de l’action sociale).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p052-t159 pages=52 -->
 - **Titre** : En 2019, ces dernières dépenses représentent 44,10 M€ en AE et 52,65 M€ en CP. Les postes les plus importants concernent les activités suivantes :
@@ -1793,7 +1747,6 @@ S'agissant des dépenses pour immobilisations incorporelles, le niveau de consom
 La consommation en CP (0,45 M€) inférieure à la prévision (0,95 M€ en CP en PAP 2019) résulte d'un décalage des paiements.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 53 -->
 
 ### Action 07
 
@@ -1837,14 +1790,12 @@ Pour lui permettre de faire face à la hausse importante et régulière du conte
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En 2019, 600 ETPT ont été affectés à cette action, dont 1 membre du Conseil d’État au titre de la présidence de la Cour, étant considéré que pour la moitié de son temps le président est affecté à l’action « soutien », 26 magistrats administratifs qui occupent des fonctions de président permanent de formation de jugement, ainsi que 574 agents (rapporteurs, secrétaires d’audience, etc.).
 
 La réalisation est inférieure à la prévision (648 ETPT en PAP 2019) et s'explique par l'impact des entrées et des sorties au sein des agents de la CNDA. la consommation des crédits est par ailleurs inférieure à la prévision en raison essentiellement de l'impact des coûts moyens d'entrée.
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique social et environnemental
 
@@ -1860,7 +1811,6 @@ La réalisation est inférieure à la prévision (648 ETPT en PAP 2019) et s'exp
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique social et environnemental Programme n° 126 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1885,7 +1835,6 @@ Comme l’a dit le Chef de l’Etat, le Conseil conduira les conventions citoyen
 Depuis le début de la mandature, la stratégie du Conseil a été d’expérimenter différentes modalités d’association de la participation citoyenne à ses propres travaux comme une veille active sur les pétitions citoyennes entraînant des auto saisines sur des sujets de société majeurs ou, à deux reprises, celle d’un groupe de citoyennes et de citoyens tirés au sort qui travaillent en lien avec une commission temporaire composée de membres du Conseil, comme par exemple le groupe qui a fonctionné en début d’année 2019 en appui de la saisine « fractures et transitions : réconcilier la France ». S’y ajoutent, le recours dans le cadre de l’instruction de certaines saisines à une plate-forme participative, outil qui permet de co-construire avec les internautes les propositions envisagées par les formations de travail dans le cadre de l’élaboration d’un avis du Conseil, comme par exemple celui de mars 2019 sur les jeunes et l’avenir du travail.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Conseil économique social et environnemental BILAN STRATÉGIQUE Programme n° 126 57 -->
 
 En ce qui concerne l’exécution budgétaire 2019, outre les économies réalisées sur les indemnités des membres en raison de l’application des règles du présentéisme ainsi que celles réalisées sur la masse salariale des personnels du CESE du fait des remplacements frictionnels (très faibles puisque inférieures à 2% du montant de la dotation), la principale information est l’ouverture en loi de finances rectificative au mois de novembre des crédits destinés à financer la Convention citoyenne à hauteur de 4,2 M€.
 
@@ -1912,7 +1861,6 @@ En ce qui concerne la performance, on doit noter que les résultats 2019 sont po
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1962,7 +1910,6 @@ Source des données: CESE (pour le nombre d'événements sur la base de son prop
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique social et environnemental Programme n° 126 59 -->
 
 Commentaires techniques
 
@@ -2004,7 +1951,6 @@ Mode de calcul  : Les taux de présence en section sont calculés depuis le dé
 Source des données   : CESE
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 2.2 Fonctionnement
 
@@ -2057,12 +2003,10 @@ La hausse de la part des dépenses de fonctionnement par membres est directement
 Au bilan carbone des déplacements des membres s'ajoute cette année le bilan carbone des déplacements relatifs à la Convention citoyenne pour le climat qui s'élève à 53 tonnes de CO2 ; par ailleurs cet indicateur est très sensible au nombre de déplacements des membres des DOM-COM dont la présence s’est accrue en 2019.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique social et environnemental Programme n° 126 61 -->
 
 La consommation d’électricité a baissé légèrement en 2019, en raison de nombreux remplacements d’éclairages classiques par des ampoules de nouvelle technologie moins énergivores et ce malgré des températures élevées pendant l'été 2019. La consommation d’eau est en hausse du fait notamment (comme pour le gaz) de l’évolution de la fréquentation du Palais, notamment pendant les week-ends (Convention citoyenne pour le climat) ce qui est une nouveauté pour le CESE et qui rend d’autant plus nécessaire la continuité du plan de maîtrise engagé depuis le début de la mandature. Ce plan comprend notamment, outre le changement des ampoules, la mise en place de robinets automatiques par détecteur dans les sanitaires, la réflexion sur l’installation de filtres anti-UV et la modification du mode d’éclairage de l’hémicycle, très consommatrice d’énergie dans sa configuration actuelle.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2103,7 +2047,6 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique social et environnemental Programme n° 126 63 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2136,7 +2079,6 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -2168,7 +2110,6 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique social et environnemental Programme n° 126 65 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2200,7 +2141,6 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2240,7 +2180,6 @@ Le programme ne comprend qu’un seul budget opérationnel de programme, piloté
 3°Au fonds de réserve de la caisse de retraite.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 67 -->
 
 Les opérations d’investissement - pour l’essentiel financées grâce aux recettes de  valorisation  -  sont  désormais définies et gérées dans un cadre pluriannuel. Le plan comptable du CESE est appelé à évoluer par l’adoption de procédures garantissant l’intégration des opérations de dépenses et de recettes dans la comptabilité de  l’État ; à cette fin, le décret du 10 mai 2017 précité a rénové le régime administratif et financier du CESE en mettant celui-ci en cohérence avec la loi organique n° 2001-692 du 1er août 2001 modifiée  relative aux  lois de  finances  (LOLF) et  le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP). Certaines spécificités de l'institution ont toutefois été préservées, en particulier le rôle des questeurs dans l'exécution budgétaire ainsi que celui du trésorier.
 
@@ -2277,7 +2216,6 @@ Le passage du PLF à la LFI s'explique par la hausse des crédits de fonctionnem
 En loi de finances rectificative a été prévu le financement de la convention citoyenne pour le climat à hauteur de 4 200 000 €.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2321,7 +2259,6 @@ La somme de 159 169€ a été affectée au financement de la Convention citoyen
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 69 -->
 
 <!-- tableau id=p069-t127 pages=69 -->
 - **Unité** : (en ETPT)
@@ -2376,7 +2313,6 @@ L’évolution par catégorie d’emploi est fortement liée en 2020 à l’orga
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -2438,7 +2374,6 @@ Pour l'année scolaire 2018/2019, deux apprentis étaient présents au CESE:
 Parmi les dépenses de prestations sociales, les allocations d’aide au retour à l’emploi ont représenté un montant de 132 439 € au bénéfice de six agents.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 71 -->
 
 <!-- tableau id=p071-t141 pages=71 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2500,7 +2435,6 @@ Les consommations réalisées ont été les suivantes :
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p072-t136 pages=72 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2554,7 +2488,6 @@ La ligne «Autres» comprend les dépenses d’action sociale spécifique au CES
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 73 -->
 
 <!-- tableau id=p073-t167 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2590,7 +2523,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 NB : le CESE ne disposant pas de Chorus, les chiffres indiqués dans cet échéancier ne reflètent pas la réalité du caractère pluriannuel de la dépense.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2626,7 +2558,6 @@ Titre II : 24 278 074€
 Titre III :  2 908 023€ pour un total de 27 186 097€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 75 -->
 
 <!-- tableau id=p075-t145 pages=75 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2674,7 +2605,6 @@ Titre V : 379 927€ pour un total de 14 442 427€.
 L'augmentation de la partie T III correspond à la fin du financement du projet "base de données des préconisations" et à une augmentation du coût de l'entretien du bâtiment.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p076-t145 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2724,7 +2654,6 @@ Les dépenses sont de 749 442 € de titre 2 et 707 000 € de titre 3, pour un�
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Conseil économique social et environnemental
 
@@ -2740,7 +2669,6 @@ Les dépenses sont de 749 442 € de titre 2 et 707 000 € de titre 3, pour un�
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2765,7 +2693,6 @@ La stratégie de contrôle 2019 des juridictions financières (Cour et CRTC) s�
 La programmation pluriannuelle a pour ambition d’identifier les thèmes sur lesquels les juridictions entendent faire porter leurs efforts afin de mobiliser de façon optimale les ressources sur les questions les plus stratégiques au regard des risques, des enjeux budgétaires et des attentes du citoyen. Dans ce cadre,11 rapports publics thématiques ont été publiés en 2019 dont par exemple ceux portant sur l’insertion des chômeurs par l’activité économique, le service public numérique pour l’éducation, l’aval du cycle du combustible nucléaire, l’école et le sport, la mobilité internationale des étudiants, les transports express régionaux, l’allocation aux adultes handicapés ou encore l’ordre des médecins. Les travaux menés en 2019 ont également eu pour objet de répondre aux demandes du Parlement et du Gouvernement, qui ont conduit à la transmission de 16 rapports publics dont, à titre d’illustration, ceux portant sur la dette des entités publiques (périmètres et risques) ou encore sur la fraude aux prélèvements obligatoires.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières BILAN STRATÉGIQUE Programme n° 164 79 -->
 
 Au-delà des missions fondamentales de régularité du maniement des fonds publics, des priorités transversales ont pu ainsi émerger s’agissant de la programmation pluriannuelle 2019-2021, notamment :
 
@@ -2796,7 +2723,6 @@ Concernant le volet performance du programme, la réalisation 2019 des quatorze 
 Ces résultats démontrent l’engagement des juridictions financières sur des objectifs ambitieux.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2829,7 +2755,6 @@ Ces résultats démontrent l’engagement des juridictions financières sur des 
 ### INDICATEUR 5.1 Délais de jugement
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 81 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2879,7 +2804,6 @@ Mode de calcul : L'indicateur est constitué par la recension des constats d'aud
 L’évolution de l’indicateur, relatif à la part contrôlée des comptes tenus par les comptables publics, est particulièrement impactée par la taille des organismes soumis à contrôle. La masse financière de l’organisme ne constitue pas le seul critère de détermination des programmes de jugement des comptes des juridictions financières. En effet, des critères liés aux enjeux ou aux risques présumés sont également considérés. Par ailleurs, les programmes intègrent la nécessaire rotation des contrôles (tous les 4 à 5 ans). En conséquence, la tendance de l’indicateur (attendue à la hausse) peut présenter des fluctuations significatives.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 S’agissant de la Cour des Comptes, le résultat 2019 de 16 % intègre la cible de 15-25 %. La comparaison au résultat 2018 (33 %) traduit le caractère particulier des contrôles effectués en 2018.   En effet, le taux était exceptionnellement élevé (au-delà de la cible) puisque six organismes contrôlés représentaient à eux seuls 21 % du total des produits de fonctionnement figurant dans l’ensemble des comptes soumis au contrôle.
 
@@ -2914,7 +2838,6 @@ Commentaires techniques
 Source des données  : Cour (Service du Rapport Public et des Programmes) et chambres régionales et territoriales des comptes
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 83 -->
 
 Mode de calcul :  Le taux est constitué par le rapport entre :
 
@@ -2952,7 +2875,6 @@ En 2019, les modalités de calcul du suivi des recommandations de la Cour ont é
 L’indicateur de suivi des recommandations fléchit légèrement, après une légère augmentation en 2018, mais respecte la cible fixée à 75 % des recommandations suivies par la Cour et les CRTC totalement ou partiellement mises en œuvre. Le suivi des recommandations en 2019 a porté sur 626 recommandations de la Cour (contre 1  647 en 2017 et 1 571 en 2018 du fait de la réduction du périmètre) et 2 182 pour les CRTC (contre 1 951 en 2018, sans chagement de périmètre au vu de la nature des recommandations). Cet exercice a permis de vérifier l’application des recommandations dans leur état « quasi définitif » de mise en œuvre à un horizon temporel qui laisse un temps raisonnable à leurs destinataires pour les appliquer ou, tout du moins, pour engager les réformes qu’elles induisent. Sur un total de 2 808 recommandations suivies, 2 108 sont considérées comme totalement ou partiellement mises en œuvre. La mise en œuvre partielle peut correspondre à une mise en œuvre en cours de réalisation ou à une mise en œuvre incomplète.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Ainsi, en dépit du changement de périmètre de suivi des recommandations de la Cour, l’indicateur reste conforme à la cible fixée. Toutefois, il convient de rappeler que toutes les recommandations suivies ne sont pas de même nature, ni de même importance.
 
@@ -3001,7 +2923,6 @@ Source des données  : Cour des comptes (Service du Rapport Public et des Progr
 Mode de calcul  : Nombre d'auditions durant l'année civile de membres de la Cour ou des chambres régionales et territoriales des comptes devant les commissions parlementaires permanentes du Parlement, les groupes de travail et les parlementaires dans le cadre de leurs missions. Les membres des chambres régionales et territoriales des comptes peuvent notamment être entendus par le Parlement dans le cadre de leurs travaux au sein des formations inter-juridictions.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 85 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3051,7 +2972,6 @@ Source des données  : Cour des comptes (Dir. Communication)
 Mode de calcul  : Nombre de visiteurs uniques sur le site internet des juridictions financières durant l’année civile. Cet indicateur est composé à partir des statistiques disponibles dans le cadre de l’exploitation technique du site Internet.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3090,7 +3010,6 @@ Source des données  : Cour des comptes (greffe), chambres régionales et terri
 Mode de calcul  : Pour la Cour et les chambres régionales et territoriales des comptes, le délai est calculé entre la notification du réquisitoire (acte par lequel la procédure de mise en jeu de la responsabilité est lancée par le Parquet) et la lecture de l’arrêt (Cour des comptes) ou du jugement (chambres régionales et territoriales des comptes). Pour la Cour de discipline budgétaire et financière, le délai est calculé entre la date de saisine par la Cour des comptes, par le Parquet ou par un ministre, et la date de notification de l’arrêt.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 87 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3101,7 +3020,6 @@ Pour les chambres régionales et territoriales des comptes le délai moyen des t
 Pour la Cour de discipline budgétaire et financière le délai moyen de traitement des affaires en 2019 n’a pas été conforme aux prévisions envisagées et se dégrade significativement par raport à 2018. Compte tenu du faible nombre d’affaires jugées chaque année par la Cour de discipline (6,8 en moyenne sur 10 ans), l’indicateur est particulièrement sensible (chaque affaire influe fortement sur le résultat global). Les efforts conjoints de la Cour et du ministère public devront toutefois être accentués en 2020 afin de maîtriser ce délai et de se rapprocher de la cible.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -3160,7 +3078,6 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 89 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3211,7 +3128,6 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -3238,7 +3154,6 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 91 -->
 
 <!-- tableau id=p091-t152 pages=91 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3282,7 +3197,6 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p092-t136 pages=92 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -3329,7 +3243,6 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3376,7 +3289,6 @@ La consommation en AE hors titre 2 présentée dans le tableau ci-dessus intègr
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les crédits du programme 164 ont évolué à la hausse entre le dépôt du projet de loi de finances et son adoption définitive pour un montant de 67 576 € en AE et CP. Cette évolution est la conséquence du vote de l'amendement n°II-26 par l'Assemblée nationale relatif à la revalorisation des indemnités kilométriques et des barèmes des frais de nuitée au titre des déplacements temporaires des agents. Ces augmentations se conforment aux annonces du 18 juin 2018 dans le cadre du « rendez-vous salarial ».
 
@@ -3416,7 +3328,6 @@ En 2019, des recettes ont été versées par l’Union européenne dans le cadre
 Le programme disposait également, pour financer ses activités de jumelage avec la Cour des comptes du Royaume du Maroc, du report de 399 271 € en 2019 de crédits non-consommés en 2018 (dont 123 774 € en titre 2 et 275 497€ en hors titre 2). Initialement prévue pour 2019, la clôture du jumelage a été finalement repoussée à 2020 du fait d’un report d’une partie des travaux engagés.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 Pour ce qui concerne les recettes encaissées en 2019 par voie d’attribution de produits, dont le montant s'élève à 869 935 € en hors titre 2, elles correspondent :
 
@@ -3465,7 +3376,6 @@ En ouverture de gestion 2019, le programme s’est vu appliquer une réserve de 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La consommation 2019 du plafond d'emplois, qui s'élève à 1 772 ETPT, a fait l'objet d'un retraitement de 4 ETPT par rapport à la consommation dans Chorus (1 768 ETPT) pour tenir compte des acomptes versés à certains agents pour leur premier mois d'activité qui ne donnent pas lieu à décompte d'emplois dans Chorus (0,5 ETPT) , des agents en demi-traitement maladie qui sont décomptés pour 0,5 ETPT quelle que soit leur quotité de travail (2,5 ETPT) et de la correction de la valeur moyenne ETPT hors paye sans ordonnancement préalable des personnels des collectivités d'outre-mer calculée dans Chorus (1 ETPT).
 
@@ -3501,7 +3411,6 @@ Enfin, la catégorie C a enregistré 16 sorties (dont 7 à la retraite, 5 fins d
 Le nombre total des entrées s’établit à 241,8 ETP pour 205 initialement prévues. Le solde des entrées et des sorties s’établit à 17,2 ETP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 Pour ce qui concerne la catégorie A+, les entrées réalisées (116,9 ETP) sont conformes à la réalisation prévue (117 ETP).
 
@@ -3544,7 +3453,6 @@ En l’absence de concours direct organisé pour les catégories A, B et C, les 
 Les effectifs de la Cour des comptes relèvent de la catégorie « administration centrale ». Les effectifs des chambres régionales et territoriales des comptes (CRTC) sont recensés dans la catégorie « services régionaux ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -3593,7 +3501,6 @@ L’indicateur est calculé sur la base du ratio entre le nombre de personnels g
 - au numérateur, sont comptabilisés les effectifs « gérants » (45,9 ETP avant retraitement) de l’ensemble des personnels des juridictions financières (Cour des comptes et chambres régionales et territoriales des comptes), sous et hors plafond d’emplois, intégralement ou partiellement gérés.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 Pour rendre compte dans le calcul du ratio des spécificités de la gestion des ressources humaines des juridictions financières, un coefficient de 64,89 % correspondant aux seuls effectifs gérés inclus dans le plafond d’emplois a été appliqué aux effectifs « gérants », afin de tenir compte du volume important :
 
@@ -3661,7 +3568,6 @@ Les taux de contributions employeurs au compte d'affectation spéciale « Pensi
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La ligne « débasage des dépenses au profil atypique » correspond, au titre de l’exercice 2018, aux dépenses d’indemnisation des jours de congés non pris via les comptes « épargne-temps » (CET), aux dépenses liées à la garantie individuelle du pouvoir d’achat (GIPA), aux mesures d’accompagnements des restructurations assurées en 2012 et 2013 (décret n°2012-255 du 23 février 2012 relatif au siège et au ressort des CRTC) et de 2015 (loi n°2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral) ainsi qu’aux remboursements, au profit du programme 164, des rémunérations des agents mis à disposition à l’extérieur des juridictions financières (1,40 M€) .
 
@@ -3683,7 +3589,6 @@ La ligne « autres variations » inscrite à la rubrique « autres variations 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 Il convient de noter que les coûts moyens d'entrée et de sortie peuvent connaître des évolutions significatives au regard notamment du nombre d'emplois restreint du programme et du mode de recrutement (par la voie du détachement notamment). Parmi les personnels de catégorie A+, il peut être précisé :
 
@@ -3721,7 +3626,6 @@ La restauration est le principal poste de dépenses au titre de l’action socia
 La hausse des dépenses de prévention et de secours, par rapport à la prévision présentée initialement, est liée au recours accru à des prestations de suivi médical au bénéfice des agents des juridictions financières.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -3763,7 +3667,6 @@ Périmètre : les chiffres mentionnés concernent le périmètre des immeubles,
 (8) L’entretien courant est de la responsabilité de l’administration occupante. Il recouvre l’exploitation-maintenance (préventive et corrective), la sécurisation, la modernisation et la rénovation des équipements des bâtiments relevant de l’occupant, hors travaux d’aménagement des espaces, pour l’ensemble des bâtiments domaniaux et locatifs gérés par l’administration.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 La consommation afférente à la Cour des comptes est principalement due aux travaux d’aménagement des bureaux ainsi qu’aux travaux d’entretien courant en matière de menuiserie, chauffage, climatisation et plomberie. S’agissant des chambres régionales et territoriales des comptes, la consommation est principalement due à la réalisation de travaux de menu entretien ou de plusieurs opérations notamment avec les travaux d’accessibilité et de rénovation des coursives sur en Bourgogne-Franche-Comté ou les travaux de sécurisation réalisés pour le compte de la CRC Provence-Alpes-Côte d’Azur.
 
@@ -3789,7 +3692,6 @@ Le ratio d’efficience bureautique 2019 diminue par rapport au ratio constaté 
 - le renouvellement des baies de stockage à la Cour.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p104-t157 pages=104 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3823,7 +3725,6 @@ Le ratio d’efficience bureautique 2019 diminue par rapport au ratio constaté 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 105 -->
 
 Les restes à payer au 31 décembre 2019 s'élèvent à 25,8 M€ et sont en augmentation par rapport aux exercices précédents (15,7 M€ en 2018 et 18,4 M€ en 2017). Cette augmentation résulte essentiellement de l’engagement en 2019 de baux pluriannuels longs (sièges des CRTC Auvergne-Rhône-Alpes, Antilles-Guyane et Corse) et de marchés pluriannuels (marchés interministériels de distribution d’électricité et de gaz et marché d’exploitation et maintenance des installations de génie climatique des bâtiments de la Cour des comptes). La seule brique immobilière représente 89 % des restes à payer (baux et marchés pluriannuels de services aux bâtiments). Les autres briques connaissent des décaissements réalisés majoritairement l’année après la constitution du reste à payer.
 
@@ -3842,7 +3743,6 @@ Le volume des restes à payer du programme (25 836 255 €) intègre des engagem
 La couverture des engagements de l'année 2019 et des années antérieures nécessitera en 2020 un volume de 8,98 M€ en CP, soit un taux de couverture de 36 % du reste à payer constitué sur cet exercice. Ce taux est conforme à la typologie des dépenses exécutées sur le programme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3888,7 +3788,6 @@ Les crédits de fonctionnement exécutés sur cette action (soit 0,77 M€ en CP
 Parmi ces dépenses, l'activité de commissariat aux comptes d’organisations internationales (0,45 M€) a été financée sur les recettes perçues par voie d'attributions de produits au titre des honoraires perçus en 2019 (0,70 M€). Les dépenses ont concerné essentiellement les frais de déplacements temporaires des agents concernés par ces activités.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 107 -->
 
 L’écart entre la prévision en loi de finances et la réalisation constatée en 2019 s'explique :
 
@@ -3934,7 +3833,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 23
 
@@ -3993,7 +3891,6 @@ L'action 24 « Évaluation des politiques publiques » a mobilisé 314 ETPT en
 - 26 agents de catégorie C.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 109 -->
 
 Cette action a impliqué la consommation de crédits de masse salariale uniquement (dont la présentation est effectuée dans la partie spécifique aux éléments transversaux au programme).
 
@@ -4045,7 +3942,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 26
 
@@ -4104,7 +4000,6 @@ L'action 27 « Pilotage et le soutien des juridictions financières » a mobil
 - 87 agents de catégorie C.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 111 -->
 
 Les dépenses de titre 2 (dont la présentation est effectuée dans la partie spécifique aux éléments transversaux au programme) correspondent à la masse salariale des personnels de direction (pilotage) et des personnels affectés à la gestion des moyens (soutien) des juridictions financières. Les crédits hors titre 2 sont présentés ci-après.
 
@@ -4150,7 +4045,6 @@ Toutes les dépenses de fonctionnement du programme 164 sont exécutées sur cet
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Dépenses immobilières et frais liés aux locaux (9,71 M€ en CP) :
 
@@ -4204,7 +4098,6 @@ Ces crédits se rapportent :
 - à des frais de logistique et d'entretien divers : 0,16 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 113 -->
 
 Frais de déplacements temporaires : 2,15 M€
 
@@ -4241,7 +4134,6 @@ L'exécution des crédits de fonctionnement courant se répartit entre les créd
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Dépenses informatiques et de télécommunications (6,42 M€ en CP) :
 
@@ -4290,7 +4182,6 @@ L'ensemble des dépenses d'investissement de la Cour des comptes et des autres 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 115 -->
 
 Le poste « Immobilier », comprend des immobilisations corporelles uniquement. Il correspond à des travaux réalisés au titre du schéma immobilier des juridictions financières dont l’aménagement de l’accueil, la restructuration d’une colonne sanitaire ou la rénovation d’un monte-charge au sein de l’emprise Cambon.
 
@@ -4315,7 +4206,6 @@ Ces consommations correspondent aux cotisations d'adhésion versées aux organis
 - l'Organisation des institutions supérieures de contrôle des finances publiques d’Europe, « European Organisation of Supreme Audit Institutions » (EUROSAI).
 
 <!-- p. 117 -->
-<!-- entete-page: PROGRAMME 340 -->
 
 # Haut Conseil des finances publiques
 
@@ -4331,7 +4221,6 @@ Ces consommations correspondent aux cotisations d'adhésion versées aux organis
 <!-- /sommaire -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Haut Conseil des finances publiques Programme n° 340 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4360,7 +4249,6 @@ Le programme 340 a été créé et placé sous la responsabilité du président 
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 119 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4397,7 +4285,6 @@ Au cours de l’année 2019, le Haut Conseil des finances publiques a rendu quat
 Ces avis ont été transmis au Secrétaire Général du Gouvernement dans les délais prévus par la loi organique du 17 décembre 2012.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4432,7 +4319,6 @@ Ces avis ont été transmis au Secrétaire Général du Gouvernement dans les d�
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 121 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4478,7 +4364,6 @@ Ces avis ont été transmis au Secrétaire Général du Gouvernement dans les d�
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4500,7 +4385,6 @@ Ces avis ont été transmis au Secrétaire Général du Gouvernement dans les d�
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 123 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4541,7 +4425,6 @@ La réserve constituée lors de l'ouverture de la gestion sur les crédits du pr
 Cette annulation opérée en loi de finances rectificative à hauteur de 1 455 € sur le titre 2 hors CAS pensions et de 1 503 € sur le hors titre 2 a été permise par l’exécution constatées des crédits du programme.a été permise par l’exécution constatées des crédits du programme.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p124-t161 pages=124 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4584,7 +4467,6 @@ La rémunération du rapporteur général sortant au 1er octobre était imputée
 En revanche, la masse salariale de son successeur, du rapporteur général adjoint et du rapporteur est exécutée selon la procédure de facturation interne (rétablissement des crédits par atténuation des dépenses) entre le programme 164 et le programme 340.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 125 -->
 
 <!-- tableau id=p125-t149 pages=125 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4644,7 +4526,6 @@ Les entrées correspondent à l'arrivée d'un nouveau rapporteur général et d'
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le montant de la dépense réalisée au titre de la contribution employeur au compte d'affectation spéciale "Pensions" est de 74 284 € pour un taux de 74,6 %.
 
@@ -4692,7 +4573,6 @@ Le GVT positif s'élève à 5 033 €, soit 1,5 % de la masse salariale totale e
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 " Cour des comptes et autres juridictions financières" : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 127 -->
 
 <!-- tableau id=p127-t157 pages=127 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4726,7 +4606,6 @@ Le Haut Conseil des finances publiques est installé au sein des locaux de la Co
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

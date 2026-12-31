@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNEA.doc 30/09/05 08:57 -->
 
 # Projet de loi de finances
 
@@ -105,12 +104,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Écologie et développement durable -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Écologie et développement durable -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -125,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Écologie et développement durable -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -160,7 +156,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Écologie et développement durable -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -195,14 +190,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 # Programme 181 :
 
 # Prévention des risques et lutte contre les pollutions
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -237,7 +230,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -270,7 +262,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -296,7 +287,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -330,15 +320,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -371,7 +358,6 @@ Action n°05 (6,15%)
 Action n°06 (5,86%)
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ### Présentation du programme
 
@@ -438,7 +424,6 @@ Le programme est structuré en 6 actions :
 AASQA : Association agréée de surveillance de la qualité de l'air ; ADEME : Agence de l'environnement et de la maîtrise de l'énergie ; AFPCN : Association française pour la prévention des catastrophes naturelles ; AFPS : Association française du génie parasismique ; AFSSET : Agence française de sécurité sanitaire environnementale et du travail ; ANENA : Association nationale pour l'étude de la neige et des avalanches ; BRGM : Bureau de recherches géologiques et minières ; CEDRE : Centre de documentation de recherche et d'expérimentations sur les pollutions accidentelles de l'eau ; CIDB : Centre d’information et de documentation sur le bruit ; CITEPA : Centre interprofessionnel technique d'études de la pollution atmosphérique ; CME Vaucluse : Centre méditerranéen européen ; DDAF : Directions départementales de l’agriculture et de la forêt ; DDASS : Directions départementales de l'action sanitaire et sociale ; DDE : Directions départementales de l’équipement ; DDSV : Directions départementales des services vétérinaires ; DE : Direction de l'eau ; DIREN : directions régionales de l’environnement ; DPPR : Direction de la prévention des pollutions et des risques ; DRIRE : Direction régionale de l'industrie de la recherche et de l'environnement ; Eco-Maires : Associations des maires pour l’environnement et le développement durable ; FNCAUE : Fédération nationale des conseils en architecture, urbanisme et environnement ; IFFORME : Institut français des formateurs risques majeurs et protection de l'environnement ; IFREMER : Institut français de recherche pour l'exploitation de la mer ; INERIS : Institut national de l’environnement industriel et des risques ; IPGR :
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 Institut de prévention et de gestion des risques urbains ; MEDD : Ministère de l’écologie et du développement durable ; MIES : Mission interministérielle de l'effet de serre ; ONF : Office national des forêts ; PPRN : Plans de prévention des risques naturels ; SN : Services de navigation ; UNALCI : Union nationale des associations de lutte contre les inondations
 
@@ -471,7 +456,6 @@ Elle instaure, par ailleurs, de nouvelles obligations en matière de garanties f
 \2. Le pilotage de l’action est assuré par la DPPR, qui mobilise les DRIRE, les DDSV, et le service technique interdépartemental d’inspection des installations classées de la Préfecture de police de Paris (STIIIC) et s’appuie également sur les DIREN, les DDAF, les DDE, les DDASS et les préfectures.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 \3. Opérateurs participant à la mise en œuvre de l’action
 
@@ -526,7 +510,6 @@ Les différents types de contrôles, tous justifiés mais avec des objectifs dif
 -contrôle inopiné des rejets par un laboratoire, diligenté par l'inspection = coefficient 0,25
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p019-t097 pages=19 -->
 - **Titre** : Indicateur n° 2 : Nombre de sanctions administratives sur nombre de mises en demeure prononcées
@@ -575,7 +558,6 @@ Nota: indicateur d'efficacité de gestion : un indicateur de ce type est prévu 
 Cet indicateur mesure la réactivité de l'ADEME aux demandes d'intervention des Préfets. La limite de l'indicateur tient à la variété des situations rencontrées qui demandent des procédures de mise en œuvre plus ou moins longues ainsi qu'au nombre limité de sites, qui peuvent entraîner une grande variation de l'indicateur d'une année sur l'autre. En 2000 et 2001, cet indicateur atteignait 5,3 mois et 6,7 mois respectivement. La valeur de la cible traduit le délai maximum à ne pas dépasser, son niveau peut difficilement être diminué, notamment compte tenu des procédures à respecter pour la passation des marchés.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ##### Action n° 02 : Prévention des risques naturels
 
@@ -622,7 +604,6 @@ La mise en œuvre de l’action mobilise les établissements suivants, sous tute
 AASQA : Association agréée de surveillance de la qualité de l'air ; ADEME : Agence de l'environnement et de la maîtrise de l'énergie ; AFPCN : Association française pour la prévention des catastrophes naturelles ; AFPS : Association française du génie parasismique ; AFSSET : Agence française de sécurité sanitaire environnementale et du travail; ANENA : Association nationale pour l'étude de la neige et des avalanches ; BRGM : Bureau de recherches géologiques et minières ; CEDRE : Centre de documentation de recherche et d'expérimentations sur les pollutions accidentelles de   l'eau ; CIDB : Centre d’information et de documentation sur le bruit ; CITEPA : Centre interprofessionnel technique d'études de la pollution atmosphérique ; CME Vaucluse : Centre méditerranéen européen ; DDAF : Directions départementales de l’agriculture et de la forêt ; DDASS : Directions départementales de l'action sanitaire et sociale ; DDE : Directions départementales de l’équipement ; DDSV : Directions départementales des services vétérinaires ; DE : Direction de l'eau ; DIREN : directions régionales de l’environnement ; DPPR : Direction de la prévention des pollutions et des risques ; DRIRE : Direction régionale de l'industrie de la recherche et de l'environnement ; Eco-Maires : Associations des maires pour l’environnement et le développement durable ; FNCAUE : Fédération nationale des conseils en architecture, urbanisme et environnement ; IFFORME : Institut français des formateurs risques majeurs et protection de l'environnement ; IFREMER : Institut français de recherche pour l'exploitation de la mer ; INERIS : Institut national de l’environnement industriel et des risques ; IPGR : Institut de prévention et de gestion des risques urbains ; MEDD : Ministère de l’écologie et du développement durable ; MIES : Mission interministérielle contre l'effet de serre ; ONF : Office national des forêts ; PPRN : Plans de prévention des risques naturels ; SDPRM : Sous-direction de la prévention des risques majeurs ; SN : Services de navigation ; UNALCI : Union nationale des associations de lutte contre les inondations
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p021-t078 pages=21 -->
 |  |
@@ -671,7 +652,6 @@ En ce qui concerne les dotations budgétaires aux services déconcentrés, leur 
 - Mode de calcul : L’indicateur est construit en 2005, année de référence. A partir de 2006, l’indicateur portera sur l’évolution d’une année sur l’autre de ces mêmes chiffres.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ##### Action n° 03 : Gestion des crues
 
@@ -724,7 +704,6 @@ La mise en œuvre de l’action mobilise principalement l’opérateur Météo-F
 Cet indicateur est en cours de construction et les données seront disponibles pour le PLF 2007.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 Les atlas des zones inondables assurent la connaissance des phénomènes auxquels sont soumises les populations résidant en zone inondable. La politique actuelle du MEDD vise à généraliser l’accès Internet aux atlas des zones inondables.
 
@@ -769,7 +748,6 @@ Le sous-indicateur n°1 est en cours de construction. Les premières données, r
 Le sous-indicateur n°2 est en cours de construction. Les premières données, relatives à l’année 2007, seront disponibles dans le projet annuel de performances joint au PLF 2008.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ###### Objectif n° 4 (du point de vue du citoyen / de l’usager / du contribuable) : Réduire les dommages par l’amélioration des ouvrages et dispositifs de prévention.
 
@@ -806,7 +784,6 @@ Le coût moyen des projets de prévention des inondations est estimé à 1000 �
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ###### Précisions méthodologiques :
 
@@ -853,7 +830,6 @@ La valeur de l’indicateur en 2003 n’est pas significative car la base de don
 Baisse d’aléa significative : passage d’une situation d’aléa fort (hauteur d’eau supérieure à 1 m ou vitesse du courant supérieure à 0,5 m/s) à une situation d’aléa plus faible.
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ##### Action n° 04 : Gestion des déchets et évaluation des produits
 
@@ -892,7 +868,6 @@ Il est assuré par la DPPR, qui mobilise les DRIRE, le service technique interd�
 La mise en œuvre de l’action mobilise les établissements suivants, sous tutelle ou co-tutelle du MEDD : ADEME, AFSSET, BRGM et INERIS. L’AFNOR joue un rôle important pour l’éco-conception.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p027-t078 pages=27 -->
 |  |
@@ -950,7 +925,6 @@ L'ADEME intervient financièrement dans le cadre de contractualisations avec des
 - Sources des données : ADEME (suivi des opérations aidées par l'ADEME et ses partenaires en contractualisation) après adaptation du Logiciel Interne de Suivi des activités de l'ADEME, LISA. Les résultats 2005 devraient être disponibles au
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 1° trimestre 2006. Une évaluation sur les années antérieures est prévue au 2ème semestre 2005 pour des résultats attendus fin 2006. La fourchette observée sur un échantillon d'opérations va de 8,6 €/m² à 100 €/m².
 
@@ -1009,7 +983,6 @@ Les principaux textes par domaines qui s’appliquent  sont les suivants :
 - Contrat de Plan État-Région.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p029-t078 pages=29 -->
 |  |
@@ -1059,7 +1032,6 @@ Cependant, afin d’assurer la résorption des retards constatés dans les meill
 -Dénominateur = nombre de stations d’épuration.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ###### Source des données :
 
@@ -1122,7 +1094,6 @@ Les activités correspondant à l’action ont pour finalité la maîtrise de l�
 -l’utilisation rationnelle de l’énergie en fonction des caractéristiques de chacun des grands secteurs économiques (transports, habitat-tertiaire, agriculture, industrie) ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 -le développement des énergies renouvelables (EnR) ;
 
@@ -1151,7 +1122,6 @@ Pour favoriser la modification des comportements individuels, un effort soutenu 
 Pour la production d'électricité de source EnR, compte tenu de la réglementation et des tarifs d'achat, l'ADEME concentre ses activités sur la concertation, la mise en place des schémas  éoliens et sur la R&D pour réduire les coûts du photovoltaïque et optimiser la conception des parcs éoliens et leur insertion sur le réseau. Par ailleurs, les actions dans les DOM TOM et en métropole portent sur l'électrification de sites isolés et sur le photovoltaïque connecté au réseau. Pour les usages thermiques, les actions portent sur le solaire thermique, le bois et la géothermie. Elles portent sur la certification, la diffusion des chauffe-eau solaires  dans le secteur de l'habitat collectif et du tertiaire. Dans le secteur des particuliers, compte tenu de la mise en place d'un crédit d'impôt à 40 %, le rôle de l'ADEME est d'accompagner la diffusion par la communication et le travail sur la qualité des matériels, chauffe-eau solaires et systèmes solaires combinés, services (Qualisol) et R&D sur le rafraîchissement solaire. Dans le domaine du bois énergie, elles visent à l'organisation de la mobilisation de la ressource forestière, la poursuite de Plan bois énergie dans les régions (aide à la décision et à l'investissement en chaufferies collectives, tertiaires et industrielles). Pour la géothermie,  elles visent au soutien à l'extension des réseaux géothermiques existants et au développement des pompes à chaleur géothermales (label qualité sur les équipements, formation, opérations exemplaires). La R&D en géothermie est focalisée sur le pilote scientifique de Soultz en géothermie profonde. Dans le domaine des biocarburants et des biomatériaux, le programme Agrice vise à soutenir la R&D sur les biocarburants et la chimie verte.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -1195,14 +1165,12 @@ Source : Ademe.
 - Sources des données : ADEME / base "contact".
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 - Les Espaces Information Énergie (EIE) renseignent une base d'information, la base "contact " en fonction des types de contacts tenus. Les contacts approfondis qui traduisent leur activité de conseil sont ceux proposés au titre de l'indicateur 1. Cependant, ils ne représentent qu'une partie de leur activité qui inclut aussi une part importante d'animation.
 
 Les réalisations 2004 reflètent la montée en puissance du réseau des EIE fortement mobilisé dans la campagne "Faisons vite ça chauffe". Le nombre de contacts assurés en 2004 a cru au-delà des prévisions établies lors de la révision du contrat de plan État-ADEME (CPEA) en 2003, sous l'impact de la campagne de communication
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ## Projet annuel de performances :
 
@@ -1240,7 +1208,6 @@ Les réalisations 2004 reflètent la montée en puissance du réseau des EIE for
 ##### DÉPENSES DE FONCTIONNEMENT
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p035-t102 pages=35 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
@@ -1282,7 +1249,6 @@ Le nombre de CLIC créés ou dont la création est attendue en 2005, supérieur 
 ###### Animation et suivi de l’inspection des installations classées :
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ° Programme de modernisation de l’inspection. Le Gouvernement a décidé en 2002 de renforcer l’inspection des installations classées dans les DRIRE.
 
@@ -1325,7 +1291,6 @@ Il est prévu une subvention pour charges de service public à l’ADEME d’un 
 Il est prévu une subvention pour charges de service public à l’INERIS d’un montant de 25 144 000 € en autorisations d’engagement et de 18 097 869 € en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 Il est prévu une subvention pour charges de service public à l’AFSSET d’un montant de 1 780 000 € en autorisations d’engagement et de 1 780 000 € en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
@@ -1367,7 +1332,6 @@ La réalisation et les publications des plans de prévention des risques technol
 Il s’agit de réduire les nuisances sonores générées par le survol de l’aviation légère en soutenant l’acquisition de silencieux d’échappements. Objectif 2006 : financer l’acquisition de 53 silencieux. Coût moyen par appareil : 1 500 €.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 Il a été décidé par le Gouvernement de traiter, en 5 ans, 50 000 logements recensés comme étant des points noirs dus au bruit des réseaux routier et ferroviaire nationaux très exposés au bruit ou situés en Zones Urbaines Sensibles. Objectif 2006 : Insonoriser 245 logements. Le coût moyen d’un logement est de 8 000 €.
 
@@ -1411,7 +1375,6 @@ Il s’agit aussi de financer l’appui technique apporté aux réseaux de surve
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ##### Action n° 02 : Prévention des risques naturels
 
@@ -1462,7 +1425,6 @@ Publications et mise en ligne de l’information relative aux risques et informa
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 L’INERIS apporte son expertise dans le domaine des risques géologiques. Il est prévu une subvention pour charges de service public à l’INERIS d’un montant de 690 042 € en autorisations d’engagement et de 539 591 € en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
@@ -1509,7 +1471,6 @@ Il s’agit d’études et développement des plans de préventions des risques 
 La dotation couvre des engagements de l’État en matière de contrat de plan. Le MEDD a par ailleurs initié depuis 2000 un programme pilote avec les collectivités territoriales en les encourageant à aller au delà des plans de prévention des risques et en développant des véritables projets de prévention des risques, le MEDD finançant à 50% les études et 30% les travaux correspondants. L’aide aux travaux à maîtrise d’ouvrage des collectivités territoriales porte sur les travaux autres que la lutte contre les inondations.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p041-t091 pages=41 -->
 - **Titre** : Transferts aux autres collectivités
@@ -1563,7 +1524,6 @@ Il s’agit de subventions aux associations œuvrant dans le domaine des risques
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p042-t183 pages=42 -->
 - **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
@@ -1611,7 +1571,6 @@ liés aux inondations
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 1 Hors PITE action Plan Loire (5 900 000 euros  en AE et 2 355 000 euros en CP) 2 Hors PITE action Rhin-bande rhénane (400 000 euros en AE et 300 000 euros en CP)
 
@@ -1665,7 +1624,6 @@ liés aux inondations
 [^1]: 1 Hors PITE action Plan Loire (1 600 000 euros en AE et 645 000 euros en CP) 2 Hors PITE action Plan Loire (1 600 000 euros en AE) 3 Hors PITE action Durance (480 000 euros en AE et 310 000 euros en CP)
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ###### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1724,7 +1682,6 @@ liés aux inondations
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1763,7 +1720,6 @@ Pour l'ADEME, il s’agit de soutien aux études sur l’impact des installation
 Il est prévu une subvention pour charges de service public à l’ADEME d’un montant de 15 000 000 € en autorisations d’engagement et de 34 500 000 € en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p046-t105 pages=46 -->
 - **Titre** : Coûts synthétiques
@@ -1807,7 +1763,6 @@ Il est prévu une subvention pour charges de service public à l’ADEME d’un 
 [^2]: 2 Hors PITE Marais poitevin (70 000 euros en CP)
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p047-t108 pages=47 -->
 - **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
@@ -1844,7 +1799,6 @@ Il est prévu une subvention pour charges de service public à l’ADEME d’un 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p048-t110 pages=48 -->
 - **Titre** : PRINCIPALES MESURES DE L’ANNÉE
@@ -1890,7 +1844,6 @@ Il est prévu une subvention pour charges de service public à l’ADEME d’un 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ##### Action n° 06 : Lutte contre le changement climatique
 
@@ -1941,7 +1894,6 @@ Il est prévu une subvention pour charges de service public à l’ADEME d’un 
 1500 installations classées représentant environ 150 MtCO2 émises chaque année sont concernées. Il s’agit essentiellement d’études à réaliser pour la mise en place du système de contrôle de déclarations d’émissions de gaz à effet de serre des exploitants.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p050-t125 pages=50 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -1956,7 +1908,6 @@ Il est prévu une subvention pour charges de service public à l’ADEME d’un 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ## Projet annuel de performances :
 
@@ -2009,7 +1960,6 @@ CITEPA : Centre interprofessionnel technique d'études de la pollution atmosphé
 IFFORME : Institut français des formateurs risques majeurs et protection de l'environnement.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 IPGR : Institut de prévention et de gestion des risques urbains.
 
@@ -2059,7 +2009,6 @@ Au titre du programme « Prévention des risques et lutte contre les pollutions 
 -Action 4 « Gestion des déchets et évaluation des produits » : actions relatives à la prévention de la production des déchets, à leur récupération, à leur traitement et à leur valorisation (cf. indicateurs 1 et 3) ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 -Action 6 « Lutte contre le changement climatique » : maîtrise de l’évolution des gaz à effet de serre, par l’utilisation rationnelle de l’énergie, le développement des énergies renouvelables et la promotion des approches environnementales transversales (cf. indicateurs 1 et 2).
 
@@ -2102,7 +2051,6 @@ Budget prévisionnel 2005
 130 M€ de subventions de l’Etat inscrites au budget de l’ADEME provenant de l’adoption de la loi de finances rectificative pour 2004 et 40 M€ du CAS « privatisations » au profit du plan « véhicules propres et économes » justifient l’écart avec les montants inscrits en LFI 2005.
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p054-t089 pages=54 -->
 - **Unité** : (en milliers d’euros)
@@ -2152,7 +2100,6 @@ Opérateur principal du programme "Prévention des risques et lutte contre les p
 -Action 1 « Prévention des risques technologiques et des pollutions » : surveillance des polluants, métrologie, modélisation des transferts dans les milieux ; connaissance et évaluation des risques accidentels liés aux atmosphères explosibles, aux matériaux dangereux, aux procédés et installations fixes et mobiles ; caractérisation des phénomènes dangereux ; maîtrise des risques accidentels par les dispositifs technologiques et par l’organisation, le management et la formation des personnels ; appui technique à la mise en œuvre de la réglementation ; retour d’expérience et aide à la décision en situation de crise ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 -Action 2 « Prévention des risques naturels » : évaluation et maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol ;
 
@@ -2194,7 +2141,6 @@ Les modalités de pilotage de l'INERIS actuellement en vigueur sont les suivante
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 #### Budget prévisionnel 2005
 
@@ -2244,7 +2190,6 @@ Dans le cadre de ses missions, l’INERIS se voit aussi confier la coordination 
 De 2004 à 2005, l'INERIS voit ses effectifs croître significativement (de l'ordre de 22 ETPT) pour faire face au développement de la demande publique. Celle-ci tient d'une part aux travaux générés par l'application de la loi sur les risques technologiques et à la contribution accrue de l'INERIS à la mise en œuvre des dispositions de la directive cadre eau, en particulier sur la connaissance et la cartographie des polluants ; elle résulte d'autre part de la mise en œuvre du Plan National Santé Environnement et de la montée en puissance de l'instruction relative aux substances chimiques (biocides en particulier) et bientôt aux produits qui les contiendront. L'INERIS se prépare également au développement de ses activités liées à l'après-mines (fin de Charbonnages de France prévue en 2005) et préserve la qualité de ses prestations au profit ses industriels pour maintenir sa crédibilité dans ce secteur "clé" de ses activités, le chiffre d’affaires commercial devant quant à lui continuer à croître après une progression de + 9% en 2004, et de + 8 % attendue pour 2005.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ##### Agence française de sécurité environnementale et du travail
 
@@ -2281,7 +2226,6 @@ Au titre du programme « Amélioration de la qualité de l’emploi et des relat
 L’agence bénéficie également de financements au titre du programme « recherche dans le domaine des risques et des pollutions » de la mission « recherche et enseignement supérieur » et du programme « veille et sécurité sanitaire » de la mission « sécurité sanitaire ».
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p058-t131 pages=58 -->
 - **Titre** : Financements de l’État
@@ -2327,7 +2271,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 Remarques :
 
@@ -2348,7 +2291,6 @@ Dans les "emplois rémunérés par l'opérateur", l'AFSSET compte 10 ETP en CDD 
 Dans les "autres emplois", l’AFSSET compte les ETP correspondant aux agents mis à disposition contre remboursement.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2459,7 +2401,6 @@ DÉVELOPPEMENT INDUSTRIEL
 DÉVELOPPEMENT INDUSTRIEL
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 <!-- tableau id=p061-t106 pages=61 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2501,7 +2442,6 @@ Le MEDD a fait le choix de ne disposer d’actions comportant des crédits de so
 - la troisième raison concerne les crédits du partenariat associatif et de la communication : dans les deux cas, les thématiques embrassées sont larges et la planification doit rester modulable, pour optimiser la gestion ou saisir les opportunités maximales : dans ce cas, le recours à la concentration des moyens et à la comptabilité d’analyse des coûts, permettant de traduire une programmation prévisionnelle et rendre compte au plus juste de la consommation effective des crédits est préférable à une ventilation budgétaire figée des moyens a priori.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
 
 ###### Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
 
@@ -2572,14 +2512,12 @@ PAP : projet annuel de performance
 RAP : rapport annuel de performance
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 # Programme 153 :
 
 # Gestion des milieux et biodiversité
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2610,7 +2548,6 @@ RAP : rapport annuel de performance
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2639,7 +2576,6 @@ RAP : rapport annuel de performance
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p066-t131 pages=66 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2665,7 +2601,6 @@ RAP : rapport annuel de performance
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 #### Évaluation des dépenses fiscales2
 
@@ -2681,7 +2616,6 @@ RAP : rapport annuel de performance
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2708,7 +2642,6 @@ Action n°03 (27,32%)
 Action n°04 (48,53%)
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ### Présentation du programme
 
@@ -2759,7 +2692,6 @@ Le programme est structuré en 4 actions :
 -Incitation à la gestion durable du patrimoine naturel.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ### Présentation des actions
 
@@ -2810,7 +2742,6 @@ La mise en œuvre de la directive et donc l'atteinte de l'objectif de "bon état
 ###### La connaissance de l'état des milieux aquatiques et de leurs usages est un enjeu majeur de la politique de l'eau. L’information produite doit concourir à la définition de la politique de l’eau, au contrôle de son application et à son évaluation, notamment au
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 regard des obligations prescrites par la législation européenne (directive cadre sur l’eau, etc.) ; elle doit aussi aider à prévoir les risques de crue et d’étiage et à gérer les situations de crise correspondantes. L’ensemble de ces informations doit désormais être considéré comme un bien collectif, que l’État a pour mission de mettre à la disposition des citoyens, de la société civile et des autorités publiques, aux termes de la Convention d’Aarhus et de la Charte de l’environnement.
 
@@ -2860,7 +2791,6 @@ La mise en place de la nouvelle organisation se fera progressivement selon les d
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ###### Précisions méthodologiques :
 
@@ -2912,7 +2842,6 @@ En outre, la convention d’Aarhus et la directive font de l’accès à l’inf
 Les activités que recouvre l’action portent sur l’organisation, le traitement et la diffusion des informations sur l’eau et sur les milieux aquatiques, sur la gestion participative des bassins et sur la coordination inter-bassins et sur la concertation, ainsi que sur la transparence économique des services publics de l’eau et de l’assainissement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 Le pilotage de l’action est assuré par la DE, qui mobilise les DIREN, les DDAF et les SN.
 
@@ -2972,7 +2901,6 @@ Cependant, pour assurer sa sécurité juridique, le SAGE doit s’inscrire dans 
 - au plan du contenu technique, le SAGE doit respecter les dispositions législatives (articles L212-2, L212-3, L212-5 du code de l’environnement), réglementaires (décret du 24/09/1992) et tout autre document de référence qui définissent le contenu attendu des SAGE ;
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 - le SAGE doit être compatible avec le SDAGE ;
 
@@ -3012,7 +2940,6 @@ L’action consistera notamment en la création et la gestion des réserves natu
 Établissements publics : la mise en œuvre de l’action mobilise les parcs nationaux qui figurent parmi les établissements sous tutelle du MEDD ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 Autres opérateurs et partenaires : les gestionnaires publics ou privés de réserves naturelles ou de sites classés, l’association Réserves naturelles de France (RNF) qui fédère les gestionnaires de réserves naturelles.
 
@@ -3077,7 +3004,6 @@ Sur la base des orientations qu’il a déjà définies en ce domaine, le minist
 -dans les parcs nationaux, leur statut d’établissement public ouvre d’ores et déjà la possibilité de traduire la stratégie de performance, notamment en matière de protection de la biodiversité, de bonne gouvernance et d’excellence en matière de gestion.
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ###### 3 : maîtriser les coûts pour l’État des espaces protégés
 
@@ -3113,7 +3039,6 @@ L’indicateur n° 1 vise à renseigner les coûts à l’hectare des espaces pr
 Le MEDD (administration centrale et déconcentrée), chargé de la tutelle des Parcs nationaux, et du suivi des structures gestionnaires et des espaces protégés que sont les réserves et les sites, s’appuiera sur ces opérateurs et ces gestionnaires pour collecter les données de base nécessaires au calcul de l’indicateur. Pour les données relatives aux crédits du programme dévolus aux espaces protégés que constituent les réserves naturelles et les parcs nationaux, les compte-rendus des budgets opérationnels de programme et les analyses de la comptabilité analytique d’exécution permettront de collecter les informations budgétaires. Les données de surfaces des espaces protégés sont issues des textes législatifs réglementaires qui fixent les superficies cadastrales des réserves et celles des zones de parcs nationaux.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ###### Explications sur la construction de l’indicateur
 
@@ -3176,7 +3101,6 @@ Elle met en œuvre une législation et une réglementation marquées notamment p
 - la loi de février 2005 relative au développement des territoires ruraux.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -3217,7 +3141,6 @@ Il repose sur l’indice de diversité spécifique des oiseaux communs, élabor�
 Il permet de mesurer le rapport entre les moyens financiers que le MEDD consacre aux différents dispositifs partenariaux inclus dans cette action d’une part, et le résultat en terme de surface de ZNIEFF couverte par ces mêmes dispositifs d’autre part. De ce fait, il mesure l’efficience des moyens déployés par le MEDD dans le cadre de cette action.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ###### Indicateur n° 3
 
@@ -3275,7 +3198,6 @@ L’indicateur est en cours de construction. Les premières données seront disp
 Coût moyen des documents d’objectifs (DOCOB) Coût moyen des contrats
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ###### Sources des données
 
@@ -3292,7 +3214,6 @@ Le premier sous-indicateur est évalué en faisant le rapport entre :
 Le deuxième sous-indicateur témoignera de la maîtrise des coûts des mesures contractuelles adoptées sur les sites. Le processus de baisse du coût, et donc l’atteinte de la cible, trouveront leur réalisation lorsque la montée en puissance de la contractualisation sera effective.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ## Projet annuel de performances :
 
@@ -3324,7 +3245,6 @@ Le deuxième sous-indicateur témoignera de la maîtrise des coûts des mesures 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3363,7 +3283,6 @@ Le deuxième sous-indicateur témoignera de la maîtrise des coûts des mesures 
 Des éléments de justification complémentaires relatifs à la subvention pour charges de service public : -à l’opérateur principal CSP figurent dans la partie « Opérateurs » du projet annuel de performances. -à l’opérateur principal BRGM (Bureau de recherches géologiques et minières) figurent dans la partie « Opérateurs » du projet annuel de performances du programme « Recherche dans le domaine de la gestion des milieux et des ressources » de la mission interministérielle « Recherche et enseignement supérieur ». -à l’opérateur principal IFREMER (Institut français de recherche pour l’exploitation de la mer) figurent dans la partie « Opérateurs » du projet annuel de performances du programme « Recherche dans le domaine de la gestion des milieux et des ressources » de la mission interministérielle « Recherche et enseignement supérieur ». -à l’opérateur principal Météo-France figurent dans la partie « Opérateurs » du projet annuel de performances du programme « Météorologie » de la mission « Transports ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ###### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -3408,7 +3327,6 @@ Les dépenses de l’action « préservation du bon état écologique de l’eau
 ###### Transferts aux collectivités territoriales
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p084-t078 pages=84 -->
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
@@ -3442,7 +3360,6 @@ Les dépenses de l’action « préservation du bon état écologique de l’eau
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ##### Coûts synthétiques
 
@@ -3469,7 +3386,6 @@ Les dépenses de l’action « préservation du bon état écologique de l’eau
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3520,7 +3436,6 @@ Les dépenses de l’action « gouvernance dans le domaine de l’eau » sont re
 ###### Transferts aux collectivités territoriales
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p087-t078 pages=87 -->
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
@@ -3572,7 +3487,6 @@ Les dépenses de l’action « gouvernance dans le domaine de l’eau » sont re
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ##### Action n° 03 : Développement du réseau des espaces réglementés au titre de la nature et des paysages
 
@@ -3622,7 +3536,6 @@ Les charges de personnel des parcs représentent 59% de leur budget de fonctionn
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3671,7 +3584,6 @@ AE= 920 000 €
 CP= 1 049 430 €.
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ##### Action n° 04 : Incitation à la gestion durable du patrimoine naturel
 
@@ -3722,7 +3634,6 @@ Hormis Natura 2000, les subventions pour charges de service public sont dédiée
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p091-t078 pages=91 -->
 | Chambord |  |  | Æ moyens de fonctionnement pour l’expertise, la connaissance, la recherche et la conservation : |
@@ -3751,7 +3662,6 @@ Les dépenses d’intervention comprises dans la présente action, hormis celles
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p092-t078 pages=92 -->
 | Intitulé du dispositif | Autorisations de programme | Crédits de paiement | Commentaires notamment les conservatoires botaniques nationaux (catégorie 6-4) AE=CP=1,4 M€ AE≠CP : AE=0,4 M€, CP=0,4 M€ |
@@ -3788,7 +3698,6 @@ Les crédits de l’action 4 mis en place dans le cadre de Natura 2000 visent à
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p093-t293 pages=93 -->
 - **Titre** : Répartition par titre des crédits Natura 2000 pour l’action 4:
@@ -3812,7 +3721,6 @@ Les crédits de l’action 4 mis en place dans le cadre de Natura 2000 visent à
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ## Projet annuel de performances :
 
@@ -3859,7 +3767,6 @@ Opérateurs non principaux ne faisant pas l’objet d’une présentation détai
 - Réserves naturelles de France (RNF), association loi 190 1 ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p095-t124 pages=95 -->
 - **Titre** : Consolidation des emplois
@@ -3908,7 +3815,6 @@ Ainsi, le programme quadriennal d’intervention de chaque agence, adopté par s
 - Nature des liens avec les agences de l’eau
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 Les agences de l’eau sont placées sous la tutelle du ministère de l’Ecologie et du Développement Durable (Direction de l’Eau).
 
@@ -3965,7 +3871,6 @@ Budget prévisionnel 2005
 Rq : total des BP des 6 agences y compris amortissement : 2 202 786 milliers d’euros
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 La colonne « fonctionnement » comprend les aides au fonctionnement et le fonctionnement des agences (inscrit sur la ligne « fonctions de support et autres dépenses »). Le total, soit 692 875 milliers d’euros, additionne deux notions différentes.
 
@@ -4025,7 +3930,6 @@ Courant 2005, divers indicateurs de performance seront mis en œuvre sur les 5 a
 En ce qui concerne l’activité de soutien, et plus particulièrement la gestion financière, deux indicateurs de qualité sont dès à présent opérationnels. Il s’agit du taux de rejet de mandats et du délai global moyen de paiement.
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p098-t103 pages=98 -->
 - **Titre** : Financements de l’État
@@ -4087,7 +3991,6 @@ Le Conservatoire de l’Espace Littoral et des Rivages Lacustres, établissement
 Il acquiert et gère les espaces naturels les plus remarquables du littoral, en métropole et dans les territoires d’outre-mer. Il intervient également le long des rives des grands lacs de plus de 1000 hectares.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 En 30 ans, le Conservatoire est devenu propriétaire de 70 500 hectares, représentant environ 300 ensembles et environ 750 km de rivages.
 
@@ -4160,7 +4063,6 @@ Les indicateurs de pilotage qui seront appliqués au Conservatoire mesureront l�
 Par ailleurs, l’ensemble des terrains acquis par le Conservatoire et les moyens budgétaires du programme destinés à cet opérateur sont  intégrés  au calcul de l’indicateur de performance de l’action « Incitation à la gestion durable du patrimoine naturel » visant à mesurer le coût de l’action pour le MEDD de l’hectare de surface écologique intéressante couverte par l’un des dispositifs partenariaux compris dans cette action.
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p100-t103 pages=100 -->
 - **Titre** : Financements de l’État
@@ -4220,7 +4122,6 @@ La France compte sept parcs nationaux :
 Parc national des Cévennes ; Parc national des Écrins ; Parc national de la Guadeloupe ; Parc national du Mercantour ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 Parc national de Port-Cros ; Parc national des Pyrénées Occidentales ; Parc national de la Vanoise.
 
@@ -4279,7 +4180,6 @@ mis en évidence, dans le cadre de l’action « Développement du réseau des e
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 #### Budget prévisionnel 2005
 
@@ -4340,7 +4240,6 @@ Il permettra de mieux suivre l’accomplissement  des missions sur les activité
 -lutte contre les atteintes à la faune et aux habitats.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ###### Recherche :
 
@@ -4413,7 +4312,6 @@ Budget prévisionnel 2005
 Le déséquilibre entre les ressources et les dépenses de l’opérateur est dû à un prélèvement sur le fonds de roulement.
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p104-t102 pages=104 -->
 - **Titre** : Consolidation des emplois de l’opérateur
@@ -4428,7 +4326,6 @@ Le déséquilibre entre les ressources et les dépenses de l’opérateur est d�
 2004 : 1759 emplois.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4473,7 +4370,6 @@ DÉVELOPPEMENT RURAL
 CONDUITE ET PILOTAGE DES POLITIQUES DE L’AGRICULTURE
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 <!-- tableau id=p106-t106 pages=106 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -4518,7 +4414,6 @@ Le MEDD a fait le choix de ne disposer d’actions comportant des crédits de so
 Les déversements du programme « Conduite et pilotage des politiques environnementales et développement durable » ‘ sur les actions de politique de ce programme sont de trois ordres :
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
 
 - déversement de la masse salariale globale du MEDD (concentrée initialement dans l’action ‘management et soutien’), pour la part d’activité de l’ensemble des personnels du MEDD qui concerne effectivement les finalités de chaque action du programme (masse salariale de production) et pour une part de la masse salariale des fonctions support globales, au prorata de ce que la masse salariale de production de chaque action représente de la masse salariale de production totale ;
 
@@ -4591,7 +4486,6 @@ PAP : projet annuel de performance
 RAP : rapport annuel de performance
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 # Programme 211 :
 
@@ -4600,7 +4494,6 @@ RAP : rapport annuel de performance
 # développement durable
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -4639,7 +4532,6 @@ RAP : rapport annuel de performance
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -4676,7 +4568,6 @@ RAP : rapport annuel de performance
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 <!-- tableau id=p112-t131 pages=112 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -4706,7 +4597,6 @@ RAP : rapport annuel de performance
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -4745,7 +4635,6 @@ Action n°07 (1,39%)
 Action n°08 (0,67%)
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ### Présentation du programme
 
@@ -4792,7 +4681,6 @@ Le programme est structuré en 8 actions :
 \8.  Commission nationale du débat public.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ### Présentation des actions
 
@@ -4830,7 +4718,6 @@ La stratégie nationale de développement durable (SNDD) comporte notamment parm
 Le séminaire gouvernemental du 23 février 2005 a réaffirmé son intérêt pour la réalisation de cet objectif, dans la perspective de la préparation de la future contractualisation État-région. Un cadre de référence pour les projets territoriaux de développement durable reposant sur des finalités et des éléments déterminants relatifs à la démarche à conduire pour tout projet de développement durable ainsi que la mise en place d’un dispositif d’encouragement pour la reconnaissance de ces projets territoriaux sont prévus.
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 <!-- tableau id=p116-t107 pages=116 -->
 - **Titre** : Indicateur n° 1 : Nombre de projets de développement durable locaux répondant aux critères de reconnaissance des agendas 21
@@ -4873,7 +4760,6 @@ Cet objectif répond aux besoins croissants d’un pilotage fin des politiques p
 L’indicateur n° 1 de croissance annuelle de consultations du site de l’institut français de l’environnement est un indicateur « intégré » puisqu’on peut supposer que l’attractivité du site rend compte à la fois de la pertinence des informations délivrées par rapport aux attentes de la société civile, de leur crédibilité et de la capacité du MEDD à les mettre à disposition.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 L’indicateur n° 2 « taux de réponse aux demandes des organisations internationales » est aussi un indicateur intégré puisqu’il tient compte à la fois de la complétude, de la fraîcheur et de la rapidité de mise à disposition des données.
 
@@ -4936,7 +4822,6 @@ Le pilotage de l’action est assuré par la DGA.
 -au niveau international : le Programme des Nations Unies pour l’environnement, les secrétariats des accords multilatéraux sur l’environnement, l’Observatoire du Sahara et du Sahel...
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -4973,7 +4858,6 @@ L’instrument du droit et la production juridique et réglementaire, sur lesque
 L’effort porte aussi sur la coordination, l’animation et le soutien aux services chargés des diverses polices spéciales. Celles-ci, regroupées sous le vocable de « police de l’environnement », concourent à des objectifs communs : préservation de la santé et de la sécurité publiques, des milieux, des ressources, des espaces, des espèces et réglementation de leur exploitation. Les services chargés d’appliquer les politiques du ministère sont très nombreux. Il est important de veiller à la mise en œuvre cohérente des réglementations environnementales par l’administration déconcentrée et les établissements publics. Ces polices doivent également bénéficier de renforcement de moyens (cf. programmes « Prévention des risques et lutte contre les pollutions » et « Gestion des milieux et biodiversité »).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 - les établissements publics
 
@@ -5033,7 +4917,6 @@ L’objectif s’inscrit dans la démarche soutenue par le Premier ministre au t
 -le deuxième indicateur, portant sur les contentieux communautaires gagnés par grief relevant du MEDD, est garant de la qualité du travail pour la préservation de l’environnement que le citoyen est en droit d’attendre de l’action réglementaire du MEDD.
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 <!-- tableau id=p120-t097 pages=120 -->
 - **Titre** : Indicateur n° 1 : Transposition des directives communautaires
@@ -5097,7 +4980,6 @@ En conclusion, à partir des mêmes données, la première partie de l’indicat
 Calcul du nombre de requêtes déposées correspondant à X griefs relevant du MEDD et calcul du nombre de griefs gagnés au vu de ce chiffre.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### Action n° 05 : Management et soutien
 
@@ -5134,7 +5016,6 @@ Les activités de cette action concernent :
 La mise en œuvre de l’action implique l’ensemble des administrations centrales, services et établissements publics composant le service public de l’environnement.
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -5179,7 +5060,6 @@ L’objectif de l’action consiste à mieux coordonner les mouvements de person
 - L’indicateur se calcule chaque année en cumulant l’ensemble des moyens de fonctionnement courant (dépenses immobilières, de logistique, de formation, de téléphonie et d’informatique) et en les rapportant aux effectifs autorisés.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 <!-- tableau id=p123-t097 pages=123 -->
 - **Titre** : Indicateur n° 3 : Nombre de m2 par agent
@@ -5239,7 +5119,6 @@ Les acteurs impliqués dans la mise en œuvre de cette action sont :
 Le choix de l’objectif du MEDD en matière d’information et de communication répond à deux nécessités majeures : en premier lieu, le ministère se doit d’appliquer un des droits fondamentaux des citoyens et des contribuables, qui est de disposer d’une information claire, rapide et exacte sur l’action gouvernementale ; en second lieu, sachant qu’en matière d’écologie et de développement durable, la sensibilisation et l’action individuelles sont des facteurs clés de réussite, la qualité de l’information mise à la disposition du citoyen et celle de la communication faite auprès de lui sont essentielles pour mobiliser la société sur les défis qu’elle doit relever.
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ###### Indicateurs
 
@@ -5292,7 +5171,6 @@ Contribuent également à ces outils d’aide à la décision, les activités de
 En s’appuyant sur cette capacité d’expertise, le MEDD produit le cadre juridique de l’évaluation environnementale, et, conformément aux dispositions du Code de l’environnement relatives à l’évaluation environnementale, émet des avis sur les projets susceptibles de présenter un impact environnemental. Ses obligations dans ce domaine sont renforcées par des conventions internationales et des directives européennes récentes, qui lui confèrent un véritable rôle de « garant environnemental ». Ainsi, le MEDD produit également des expertises et avis visant à intégrer l’environnement dans les politiques sectorielles, les plans et les programmes.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ###### 2. Les opérateurs
 
@@ -5341,7 +5219,6 @@ Les indicateurs retenus permettent de mesurer :
 - Mise en place de critères de qualité validés par un comité de lecture externe, établissement d’un barème permettant de définir des « équivalents-études » en fonction de l’importance des productions (ce barème comprend une part de production intellectuelle et de rédaction, une part de synthèse et une part d’activité éditoriale) puis établissement d’une somme pondérée.
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 <!-- tableau id=p126-t118 pages=126 -->
 - **Titre** : Indicateur n° 2 : Taux des avis émis par le MEDD dans le cadre de l’évaluation environnementale et de l’intégration de l’environnement dans les politiques publiques suivis par leurs destinataires (pouvoirs publics, maîtres d’ouvrage)
@@ -5374,7 +5251,6 @@ La CNDP est chargée de veiller au respect de la participation du public au proc
 Aucun objectif n’est mentionné car, la CNDP ne pouvant s’autosaisir, son activité dépend entièrement de l’initiative des maîtres d’ouvrage ou des autres autorités qui peuvent la saisir.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ## Projet annuel de performances :
 
@@ -5420,7 +5296,6 @@ Remarque méthodologique : la ventilation des crédits par catégorie d’emploi
 Le programme 211 du MEDD comprend 3 799 agents, soit 3 717 ETPT, dont 1 821 agents de catégorie A, 986 agents de catégorie B et 992 agents de catégorie C.
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### HYPOTHÈSES DE SORTIES
 
@@ -5463,7 +5338,6 @@ Le PLF 2006 a été construit sur la base d’une valeur du point fonction publi
 Le montant des cotisations employeur à la Caisse nationale d’allocations familiales est de 5 588 812 € ; au Fonds national d’aide au logement de 411 188 € et au compte d’affectation spéciale des pensions de 52 316 907 € au titre des fonctionnaires civils et 314 435 € au titre de l’allocation temporaire d’invalidité.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### PRINCIPALES MESURES CATÉGORIELLES
 
@@ -5512,7 +5386,6 @@ Le schéma budgétaire retenu par le ministère conduit à un pilotage de la pol
 En ce qui concerne les crédits d'action sociale, d'hygiène et de sécurité et de médecine de prévention, les crédits inscrits au titre 2, au projet de loi de finances 2006, s'élèvent à 216.506 €. Il s'agit du paiement des prestations facultatives d'action sociale versées aux agents ainsi que les frais de consultations médicales. Sont ainsi prévues, au titre de l'action sociale, les allocations aux enfants handicapés, aux parents (dont l'aide à la scolarité), les aides matérielles (secours non remboursables et prêts), tant en administration centrale - y compris pour couvrir les éventuelles demandes des personnels des services à compétence nationale nouvellement créés (SHAPI et IFEN) qu'en services déconcentrés.
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ### Justification par action
 
@@ -5548,7 +5421,6 @@ Ces crédits sont consacrés :
 - au changement climatique et à la mise en œuvre du plan climat : à ce titre, des études de cadrage territoriales, de cartographie des vulnérabilités et des impacts du réchauffement climatique d’une part et des études liées à la mise en œuvre du plan climat (réseau et diffusion de l’information) d’autre part devront être menées en 2006 (coût estimé : 300 000 € (AE=CP) pour chacune de ces deux études, soit l’équivalent de 600 jours/homme pour un coût moyen journalier de 1 000 €). Par ailleurs, dans le cadre d’engagements internationaux souscrits par la France sera notamment versée la contribution au groupe international d’experts sur le climat (GIEC) (20 000 €, AE=CP) ainsi que le produit de divers rapports (80 000 €, AE=CP).
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 Les crédits de cette action couvrent également les frais liés à la formation au développement durable (196 759 € d’AE et de CP au titre du PLF 2006 contre 249 648 € au titre de la loi de finances initiale (LFI) pour 2005). Cette baisse de 52 889 € (soit 21,19%) traduit le développement du multi-partenariat dans les formations à l’éco-responsabilité et au développement durable.
 
@@ -5575,7 +5447,6 @@ Les crédits d’intervention de cette action comprennent également les crédit
 - destinés à l’information des citoyens et à leur participation à un débat public ouvert et de qualité notamment dans les domaines de la préservation de la diversité biologique, du réchauffement climatique, de la maîtrise de l’énergie, de l’urbanisme et des transports, de la qualité de l’eau ainsi que des risques naturels et industriels ;
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 - contribuant au développement d’une véritable éducation à l’environnement pour un développement durable allant au-delà de l’information ou de la sensibilisation et permettant des actions à impact collectif visant un public en milieu urbain et pouvant entraîner une évolution des comportements. Ce soutien ne doit pas être réservé à des projets s’adressant à un public jeune. Il doit encourager les associations portant des initiatives si possible innovantes visant les adultes, en milieu professionnel notamment.
 
@@ -5615,7 +5486,6 @@ La majeure partie de ces crédits (1 546 000 €) est utilisée pour financer le
 Les opérations prévues en 2006 s'inscrivent dans les thèmes prioritaires de la mission « Ecologie et développement durable » : biodiversité, politique de l'eau, prévention des risques, changement climatique ou développement durable. Elles doivent donner lieu à des travaux de collecte d'information, de production de données, d'études et de diffusion.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 Parmi les opérations importantes en 2006, il y aura à achever le rapport sur l'état de l'environnement en France commencé en 2005, à participer aux opérations du système d'information "nature et paysages" ainsi qu'à l'observatoire statistique de la biodiversité et à transmettre aux organisations internationales des flux de données.
 
@@ -5655,7 +5525,6 @@ Deux chantiers importants commencés en 2005, la rénovation du système d’inf
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -5694,7 +5563,6 @@ Les crédits d’intervention de cette action (1 737 042 € en autorisations d�
 - mise en œuvre par la France des orientations politiques arrêtées aux plans européen et international : la mise en œuvre des accords conclus par la France ou des décisions arrêtées aux plans européen et international se traduira notamment par la mise en place ou la reconduction des appuis financiers prévus (secrétariat de la Convention d’Aarhus, Groupe international d’experts sur le climat (GIEC) de la Convention climat, division technologie du Programme des Nations-Unies pour l’environnement (PNUE) Paris, Plan d’action pour la Méditerranée, secrétariats des conventions liées aux mers régionales…), soit un montant correspondant d’environ 750 000 €.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 De façon globalisée par type de transferts et type de bénéficiaires, les dépenses d’intervention peuvent se résumer de la façon suivante :
 
@@ -5737,7 +5605,6 @@ Les crédits de fonctionnement dédiés à l’efficacité et mise en œuvre de 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -5778,7 +5645,6 @@ La première promotion vient d’achever le premier cycle et la direction géné
 Concernant l’eau et milieux aquatiques (300 000 €) : l’IFORE tente de répondre au maximum aux demandes liées aux évolutions de la politique dans le domaine de l’eau et les thèmes centraux sont le reflet des différents métiers de l’eau. Cette offre abondante de stages répond à plusieurs priorités qui seront encore celles de 2006. Pour accompagner la création des nouveaux Services de prévision de crues (SPC), l’IFORE en collaboration avec le SCHAPI a monté un cursus très complet pour la formation de tous les agents prévisionnistes de crues. Dans la logique de la directive cadre sur l’eau et pour permettre la reconversion en hydrobiologie des personnels des laboratoires, l’IFORE a proposé des formations en 2005 sur ce métier. Si nécessaire, ces formations seront poursuivies en 2006.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 L’IFORE a également un programme très complet :
 
@@ -5803,7 +5669,6 @@ Il s’agit, en administration centrale, des frais de déplacement, de réceptio
 ###### 7. Frais de fonctionnement de l’inspection des installations classées :
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 Ces crédits correspondent à 5.061.653 € d’AE et de CP.
 
@@ -5840,7 +5705,6 @@ S’agissant de l’équipement immobilier des services déconcentrés, la créa
 Les crédits d’investissement informatique de cette action (731 975 € en autorisations d’engagement (AE) et 275 500 € en crédits de paiement (CP)) correspondent aux frais liés à la poursuite du travail sur les schémas directeurs ou au remplacement de l’autocommutateur et des équipements associés (qui permettra l’analyse des appels téléphoniques et l’attribution de nouvelles boîtes vocales).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### Action n° 06 : Information et communication
 
@@ -5876,7 +5740,6 @@ L'appui en communication aux services déconcentrés s'élèvera à 450 000 €.
 Enfin, le ministère poursuivra avec 48 707 € la professionnalisation des agents placés sur des fonctions de documentation et de communication tant en centrale qu'en services déconcentrés ou en établissements publics, en animant les réseaux de chargés de documentation, de chargés de communication et de webmestres via l'organisation de séminaires et de formations communs.
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ##### Action n° 07 : Evaluation et expertise
 
@@ -5910,7 +5773,6 @@ Un cadre institutionnel (études d’impact, information et participation du pub
 Les crédits d'intervention de cette action sont destinés à la constitution de partenariats susceptibles de faire progresser le champ de la connaissance environnementale. Ils correspondent à 778 210 € en autorisation d'engagement (AE) et en crédits de paiement (CP). Ces crédits concernent le programme RMQS (observatoire des sols), mené en partenariat avec l'Institut national de l'environnement industriel et des risques (INERIS) ainsi que les opérations menées avec le concours d'organismes, en particulier des groupements d’intérêt public, dans le domaine de la définition de pratiques agricoles durables, du réseau francophone d'évaluation des impacts sur l'environnement et de la promotion du tourisme durable. Dans le domaine de la définition des instruments économiques environnementaux, une coopération est menée dans le cadre de l'OCDE.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 <!-- tableau id=p141-t091 pages=141 -->
 |  | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
@@ -5949,7 +5811,6 @@ La CNDP est hébergée par le ministère de l’écologie et du développement d
 La CNDP loue également un box archives pour un montant de 6 000 € (AE=CP).
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 <!-- tableau id=p142-t125 pages=142 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -5964,7 +5825,6 @@ La CNDP loue également un box archives pour un montant de 6 000 € (AE=CP).
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6015,7 +5875,6 @@ DES RISQUES ET DES
 POLLUTIONS
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 <!-- tableau id=p144-t106 pages=144 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -6059,7 +5918,6 @@ Le MEDD a fait le choix de ne disposer d’actions comportant des crédits de so
 Pour autant, le programme « Conduite et pilotage des politiques environnementales et développement durable » est aussi, pour partie, un programme de politique. Le déversement des actions précédemment citées se fait donc aussi pour partie sur les propres actions de politique du programme. Ainsi les actions « développement durable » et « information et communication » ont le caractère mixte d’actions de politique et de soutien et ne se déversent alors, à ce titre, que partiellement.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
 
 ###### Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
 

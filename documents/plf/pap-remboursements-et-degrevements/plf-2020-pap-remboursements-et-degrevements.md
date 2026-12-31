@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Remboursements et dégrèvements
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -138,7 +135,6 @@ La taxe d’habitation étant un impôt pour lequel le seul équivalent étrange
 En tout état de cause, ces indicateurs font souvent partie de batteries de critères visant à apprécier la performance des politiques publiques, un faisceau d’indicateurs quantitatifs et/ou qualitatifs permettant de mesurer l’atteinte des objectifs assignés en fonction des orientations stratégiques souhaitées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Remboursements et dégrèvements Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -175,7 +171,6 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -206,7 +201,6 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 200 -->
 
 # Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -224,7 +218,6 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -263,7 +256,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 Au sein du programme, les dépenses sont distinguées selon qu’elles relèvent de la mécanique du recouvrement de l’impôt, de certaines politiques publiques ou de la gestion de l’impôt.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION STRATÉGIQUE Programme n° 200 13 -->
 
 <!-- tableau id=p013-t182 pages=13 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -276,7 +268,6 @@ Au sein du programme, les dépenses sont distinguées selon qu’elles relèvent
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -315,7 +306,6 @@ Sources des données : Les résultats de l’indicateur sont collectés à parti
 Globalement, le respect de cet indicateur de performance dont la finalité est de permettre aux usagers de bénéficier de leurs droits le plus rapidement possible afin de ne pas pénaliser leur trésorerie, tout en garantissant le bien fondé de la dépense, est assuré.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 15 -->
 
 À fin décembre 2018, le niveau national de l'indicateur relatif aux remboursements de crédit de TVA en situation cumulée s'élève à 88,99 %, proche du niveau constaté à fin décembre 2017 de 89,96% (soit une baisse de 0,97 point).
 
@@ -352,7 +342,6 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 Sources des données : Les résultats de l’indicateur sont collectés à partir des applications informatiques de la DGFiP. Les sources sont les mêmes que celles servant au calcul de l’indicateur précédent du présent programme.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -393,14 +382,12 @@ Le résultat de l’indicateur demeure nettement supérieur à la cible, ce qui 
 Depuis 2017, il est proposé d’abaisser la cible de l'indicateur avec pour objectif d’améliorer la qualité du service rendu aux usagers, sous l’angle de la qualité de traitement du dossier, en leur donnant davantage de temps pour fournir les justificatifs nécessaires à l’appui de leurs réclamations et en leur permettant de clarifier, si nécessaire, les termes de leurs demandes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 17 -->
 
 Au cours du premier semestre 2019, le flux des réclamations contentieuses est en hausse tant en matière d'impôt sur le revenu (+11,9%) qu'en matière de CAP (+6,4%). L'augmentation des réclamations a été particulièrement marquée au cours du premier trimestre, ce qui a probablement pesé sur la capacité des services à traiter les réclamations dans le délai de 30 jours. Au cours du deuxième trimestre, les flux d'IR sont à l'inverse apparus inférieurs à ce qu'ils étaient les années précédentes, permettant aux services de recommencer à traiter davantage de réclamations dans le délai de 30 jours.
 
 À ce stade, l'atteinte de la cible reste  à la portée des services pour 2019. Pour les années suivantes, il est proposé de stabiliser la cible à 94,60%.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -441,7 +428,6 @@ Au cours du premier semestre 2019, le flux des réclamations contentieuses est e
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 19 -->
 
 <!-- tableau id=p019-t340 pages=19-20 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -479,10 +465,8 @@ Au cours du premier semestre 2019, le flux des réclamations contentieuses est e
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 21 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -517,7 +501,6 @@ Au cours du premier semestre 2019, le flux des réclamations contentieuses est e
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p022-t150 pages=22 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -550,7 +533,6 @@ Au cours du premier semestre 2019, le flux des réclamations contentieuses est e
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -566,7 +548,6 @@ Au cours du premier semestre 2019, le flux des réclamations contentieuses est e
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -605,10 +586,8 @@ Au cours du premier semestre 2019, le flux des réclamations contentieuses est e
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -644,7 +623,6 @@ Au cours du premier semestre 2019, le flux des réclamations contentieuses est e
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -688,7 +666,6 @@ Ce type d’opérations, bien que ne constituant pas un remboursement relatif à
 Cette sous-action concerne les remboursements et dégrèvements de contribution sociale sur les bénéfices.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Remboursements d'impôt sur le revenu
 
@@ -724,7 +701,6 @@ En 2020, le niveau des dépenses est attendu à 12,4 Md€, en nette baisse par 
 - d'une évolution nettement plus dynamique du bénéfice fiscal en 2019 (+13,7 % en 2019 contre +5,1 % en 2018), entraînant de façon mécanique un niveau de remboursement moins important en 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 ### Sous-action n° 11-02
 
@@ -761,7 +737,6 @@ Les contribuables concernés, peuvent donc, à compter du 1er janvier 2018 et j
 Elle est prévue à 5 M€ pour 2019 et 2020.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 11-04
 
@@ -804,7 +779,6 @@ Dans ce contexte, la dépense est attendue à 9,7 Md€ en 2020, donc en très f
 Le mécanisme susvisé étant pérenne, l’ordre de grandeur du niveau de la sous-action devait être le même à compter de 2021.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 ### ACTION n° 12 19,2%
 
@@ -832,7 +806,6 @@ La quatrième sous-action regroupe les restitutions effectuées au titre de la t
 Les sous-actions 5 et 6 correspondent respectivement aux remboursements de droits d’enregistrement, timbres et autres contributions et aux dégrèvements de contribution à l’audiovisuel public en faveur des particuliers.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 À compter du 1er janvier 2019, la mise en place du prélèvement à la source (PAS) entraîne la création d'une huitième sous-action dénommée « Acomptes de crédits et de réductions d'impôts sur le revenu », relative aux remboursements d'acomptes prévus à l’article 1665 bis du CGI de crédits et de réductions d’impôt sur le revenu (le taux étant porté à 60 %). Ce dispositif concerne plus particulièrement les crédits d’impôts et réductions d'impôts relatifs aux services à la personne, aux hébergements en EHPAD, aux dons, aux cotisations syndicales et aux investissements locatifs.
 
@@ -868,7 +841,6 @@ Avant l’entrée en vigueur du PAS, cette sous-action concernait la part restit
 La mise en place du prélèvement à la source à compter du 1er janvier 2019 sans mesures d'accompagnement spécifiques aurait conduit à faire acquitter aux contribuables en 2019, d'une part, ce nouveau mode de prélèvement de l'impôt à raison de leurs revenus concernés perçus à compter du 1er janvier, d'autre part, l'imposition de leurs revenus perçus en 2018, ceux-ci devant être déclarés et imposés en 2019 selon les règles actuellement en vigueur. Afin d'éviter cette double contribution sans pour autant créer d'effets d'aubaine ou décourager les investissements et dépenses ouvrant droit à réduction ou crédit d'impôt, un crédit d'impôt exceptionnel, le crédit d’impôt modernisation du recouvrement (CIMR) a été mis en place afin de neutraliser l'imposition des revenus non exceptionnels perçus en 2018 tout en maintenant le bénéfice des réductions et crédits d'impôt attachés aux dépenses éligibles effectuées au titre de cette même année.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 L’excédent du CIMR sur l’impôt dû au titre des revenus 2018 est comptabilisé en 2019 dans la sous-action.
 
@@ -909,7 +881,6 @@ Cette sous-action regroupe essentiellement :
 - les remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Cette dépense fiscale connaît une croissance dynamique en raison de l'accroissement du tarif normal de la TICPE, en application de la trajectoire carbone. En effet, le montant des remboursements de TICPE résulte de la différence entre le taux de la TICPE et un minimum de perception fixé par la loi.
 
@@ -946,7 +917,6 @@ La dépense 2019 est constatée (5,5 Md€).
 La dépense 2020 est attendue en très légère hausse par rapport à 2019 (5,7 Md€).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 ### Sous-action n° 12-09
 
@@ -986,7 +956,6 @@ Sont enfin retracés les versements au titre de l’accord frontalier avec la co
 - en sous-action 6, les opérations de gestion diverse, telles que les dégrèvements prononcés au titre de la taxe sur les logements vacants, les restitutions relatives à l’écotaxe, tous les remboursements et rectifications de produits d’État encaissés les années antérieures au titre des administrations financières, certaines opérations d’ordre (remises, annulations).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - en sous-action 7, les admissions en non-valeur sur les impôts d’État (non individualisées par impôt dans la comptabilité), sur la taxe sur les logements vacants et sur la contribution à l’audiovisuel public.
 
@@ -1032,7 +1001,6 @@ La dépense 2019 est attendue à 3,8 Md€, donc à un niveau encore plus élev�
 Selon les informations mobilisables à ce stade, la dépense pour 2020 devrait revenir à un niveau plus faible de 1,9 Md€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 37 -->
 
 ### Sous-action n° 13-03
 
@@ -1075,7 +1043,6 @@ La diminution, entre 2019 et 2020, de la dépense attendue résulte de deux effe
 - le changement de sous-action de la comptabilisation des remboursements de TICFE et de TICGN.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 13-06
 
@@ -1130,7 +1097,6 @@ Le coût de cette sous-action est prévu à 1,7 Md€ pour 2019 et 1,1 Md€ pou
 Le niveau élevé de la dépense attendu en 2019 est dû à des intérêts moratoires relatifs à un dégrèvement important en 2019 (cf. infra sous-action 200-13-02).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 39 -->
 
 ### Sous-action n° 13-09
 
@@ -1151,7 +1117,6 @@ Par ailleurs, un collecteur peut demander par voie contentieuse le remboursement
 Dans ce contexte, la cible est  fixée à hauteur de 0,2 Md€ pour 2019 et 2020.
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 201 -->
 
 # Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
@@ -1169,7 +1134,6 @@ Dans ce contexte, la cible est  fixée à hauteur de 0,2 Md€ pour 2019 et 202
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1202,7 +1166,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ### INDICATEUR Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1241,7 +1204,6 @@ Le flux des réclamations TH a augmenté de 14,2% au 1er semestre 2019 par rappo
 La pertinence du maintien de cet indicateur à l'horizon 2021 devra être examinée, en fonction des modalités de mise en œuvre de la suppression de la TH due à raison de la résidence principale.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1280,7 +1242,6 @@ La pertinence du maintien de cet indicateur à l'horizon 2021 devra être examin
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 45 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1317,7 +1278,6 @@ La pertinence du maintien de cet indicateur à l'horizon 2021 devra être examin
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p046-t226 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1331,7 +1291,6 @@ La pertinence du maintien de cet indicateur à l'horizon 2021 devra être examin
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1352,7 +1311,6 @@ La pertinence du maintien de cet indicateur à l'horizon 2021 devra être examin
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1388,7 +1346,6 @@ La pertinence du maintien de cet indicateur à l'horizon 2021 devra être examin
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1430,7 +1387,6 @@ Les entreprises dont le chiffre d’affaires hors taxes est inférieur à 50 M�
 Figurent également dans cette action les dégrèvements en matière de taxe professionnelle ou de CET destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à l’un des dispositifs énumérés ci-dessus.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p050-t152 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1472,7 +1428,6 @@ Pour mémoire, l’exécution de la sous-action était de 1,74 Md€ au 31 août
 Cette action retrace les dégrèvements de taxes foncières.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 51 -->
 
 Pour le foncier bâti, les dégrèvements visent les situations suivantes :
 
@@ -1523,7 +1478,6 @@ En l’absence de nouvelles mesures législatives susceptibles d’avoir un impa
 L’essentiel des dégrèvements correspond aux rectifications d'impositions effectuées postérieurement aux émissions initiales.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Plus marginalement, la dépense est relative aux dégrèvements d’office de taxe foncière sur les propriétés bâties (TFPB) accordés aux personnes âgées ou de condition modeste (prévision de 50 M€ en 2019), aux dégrèvements partiels de TFPB en faveur des organismes HLM et des SEM à raison des travaux d'économie d'énergie (prévision de 92 M€ en 2019), aux dégrèvements de TFPB pour faciliter l’accessibilité pour personnes handicapées (prévision de 90 M€ en 2019) et aux dégrèvements de taxe foncière sur les propriétés non bâties dont bénéficient certains agriculteurs (pertes de récolte et jeunes agriculteurs) pour un total prévu à 102 M€ pour 2019.
 
@@ -1559,7 +1513,6 @@ Par ailleurs, l'action est impactée par le dégrèvement de 100 % en 2020 pour
 Figurent enfin dans cette action les dégrèvements en matière de taxe d’habitation destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à un des dispositifs énumérés ci-dessus.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 53 -->
 
 <!-- tableau id=p053-t152 pages=53 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1601,7 +1554,6 @@ Pour mémoire, l’exécution de la sous-action était de 0,43 Md€ au 31 août
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’action retrace les dépenses consécutives aux constats d’irrecouvrabilité des impôts locaux, liés à :
 

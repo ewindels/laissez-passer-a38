@@ -184,7 +184,6 @@ et de contrôle de l’utilisation des fonds.
 Des encadrés thématiques et des annexes permettent de compléter les informations fournies. Un glossaire à la fin de ce document explicite les sigles utilisés.
 
 <!-- p. 7 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 # PARTIE 1. BUDGET DE L’UNION EUROPEENNE :
 
@@ -193,7 +192,6 @@ Des encadrés thématiques et des annexes permettent de compléter les informati
 7
 
 <!-- p. 8 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 #### 1.1. LE CADRE FINANCIER PLURIANNUEL 1.1.1 LE CADRE JURIDIQUE
 
@@ -214,7 +212,6 @@ Le corpus juridique du cadre financier 2021-2027 comporte :
 [^4]: 4 Décision du Conseil 2020/2053 du 14 décembre 2020 relative au système des ressources propres de l’Union européenne et abrogeant la décision 2014/335/UE, Euratom.
 
 <!-- p. 9 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 En outre, l’ensemble des règlements sectoriels qui encadrent les politiques européennes ont été adoptés. Les règlements encadrant la nouvelle programmation 2021-2027 relatifs notamment au FSE+ et au FEDER sont entrés en vigueur le 1er juillet 2021. Adoptées en 2021, les nouvelles règles de la PAC sont applicables à compter du 1er janvier 2023.
 
@@ -243,7 +240,6 @@ contributions nationales, le niveau de crédits d’engagement supplémentaires 
 [^8]: 8 Fonds européen de la défense dans le cadre de la plateforme « Technologies stratégiques pour l'Europe » (STEP)
 
 <!-- p. 10 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Au total, l’accord final adopté, après révision, prévoit un plafond en crédits d’engagement (CE) de 1 085 Md€2018, soit 1 226 Md€courants, et en crédits de paiement (CP) de 1 071 Md€2018, soit 1 209 Md€courants (hors plan de relance)9.
 
@@ -311,7 +307,6 @@ Source : Commission européenne.
 [^9]: 9 Commission européenne, Ajustements techniques pour 2026, y compris révision du CFP (juin 2024).
 
 <!-- p. 11 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ###### Structure du CFP 2021-2027 (après révision) en crédits d’engagement
 
@@ -339,7 +334,6 @@ L’accord obtenu lors du Conseil européen le 14 décembre 2020 prévoit un pla
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 La mise en œuvre de NextGenerationEU repose très largement sur des enveloppes pré-allouées (98 %) aux États membres (FRR, REACT-EU, FTJ, FEADER). La France bénéficie d’une enveloppe d’environ 43 Md€courants au titre de NextGenerationEU. S’y ajoute le plan REPowerEU (2,8 Md€10), lancé au printemps 2022 et essentiellement financé par le fonds d’innovation et la vente de quotas ETS pour répondre aux perturbations du marché de l'énergie causées par l'invasion de l'Ukraine par la Russie et réduire les dépendances de l’Union aux hydrocarbures russes. (Cf. partie 2.1.3.2.1. Facilité pour la reprise et la résilience).
 
@@ -376,7 +370,6 @@ Les États membres remboursent d’ores et déjà la charge d’intérêt géné
 [^10]: 10 Y compris le transfert d’une part de la réserve d’ajustement au Brexit (0,5 Md€).
 
 <!-- p. 13 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 L’accord interinstitutionnel du 16 décembre 2020 entre le Parlement européen, le Conseil et la Commission prévoit une feuille de route en vue de l’introduction de nouvelles ressources propres afin de couvrir les dépenses liées au remboursement de l’emprunt NextGenerationEU. Conformément à cette feuille de route, la Commission a proposé en juillet 2025 plusieurs nouvelles ressources propres afin de contribuer à couvrir le coût de l’emprunt européen (cf. partie 1.2.4.).
 
@@ -405,7 +398,6 @@ Par ailleurs, la Commission prévoit le maintien de la Facilité européenne pou
 [^12]: 12 Justice, Marché unique, Euratom & ITER, Sûreté nucléaire et démantèlement, Pays et territoires d’Outre-mer et Périclès
 
 <!-- p. 14 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 <!-- tableau id=p014-t111 pages=14 -->
 - **Titre** : Proposition de cadre financier pluriannuel 2028-2034 (en M€ courants)
@@ -447,7 +439,6 @@ La Commission propose aussi d’introduire des réserves à tous les niveaux du 
 [^15]: 15 Ce pourcentage ne prend pas en compte la Facilité pour la Reprise et la Résilience (FRR) financée essentiellement par emprunt commun au titre du plan de relance européen NextGenerationEU.
 
 <!-- p. 15 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 - Programme : mise en réserve d'une partie des enveloppes allouées aux États membres dans la rubrique 1, possibilité pour les États membres de faire appel à un instrument de prêt back-to-back « Catalyst Europe » (150 Md€courants), afin de compléter leur PPNR ;
 
@@ -468,7 +459,6 @@ La proposition de la Commission assure la pérennisation du règlement relatif �
 Pour le prochain cadre la Commission propose également de renforcer le lien entre État de droit et financement au sein des plans de partenariat nationaux et régionaux dans la continuité de la facilité pour la reprise et la résilience. Ces plans exigeront des États membres le respect des principes de l'État de droit et de la charte des droits fondamentaux comme condition essentielle au versement des fonds. Comme dans le cadre de la mise en œuvre de la Facilité pour la reprise et la résilience, il sera possible de bloquer des versements en cas d'insuffisances systémiques en matière d'État de droit.
 
 <!-- p. 16 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ##### Les programmes par rubrique du prochain cadre financier pluriannuel 2028-2034
 
@@ -485,7 +475,6 @@ L’architecture du budget est largement modifiée par rapport au cadre précéd
 Le tableau suivant détaille la correspondance entre les programmes du cadre actuel et la nouvelle architecture proposée par la Commission pour le CFP 2028-2034.
 
 <!-- p. 17 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 <!-- tableau id=p017-t111 pages=17 -->
 - **Titre** : Table de correspondance entre le CFP 2021-2027 et le CFP 2028-2034
@@ -570,7 +559,6 @@ Le tableau suivant détaille la correspondance entre les programmes du cadre act
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Source : Commission européenne
 
@@ -585,7 +573,6 @@ Source : Commission européenne
 La rubrique 1 du CFP comprend un projet de règlement établissant un nouveau fonds européen pour la cohésion économique, sociale et territoriale, l'agriculture et les zones rurales, la pêche et la mer, la prospérité et la sécurité, qui prévoit un regroupement des fonds liés à l’agriculture et à la pêche, des fonds sécurité et affaires intérieures et de la cohésion16. Ce règlement prévoit :
 
 <!-- p. 19 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 -La mise en œuvre d’un plan de partenariat national et régional (PPNR) par État membre et d’un plan Interreg unique ; - La création d’un instrument de soutien direct aux États membres, dit « Facilité UE ». Les objectifs généraux du fonds sont de réduire les disparités régionales, de soutenir un emploi de qualité, l’éducation, les compétences et l’inclusion sociale, de soutenir la mise en œuvre de la politique agricole commune et de la pêche, ainsi que de protéger et soutenir la démocratie dans l’Union.
 
@@ -604,7 +591,6 @@ En fixant un cadre commun de programmation et de mise en œuvre des fonds struct
 [^16]: 16 Ce projet de règlement est assorti de 8 règlements sectoriels qui précisent le champ d’action et les conditions spécifiques d’application de chaque fonds.
 
 <!-- p. 20 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Par ailleurs, 14% minimum des dépenses du fonds (hors aides au revenu PAC et FSC) devraient être des dépenses sociales et 43% des dépenses devront être favorables à l’environnement. La France bénéficierait d’une enveloppe préallouée de 90 Md€courants pour mettre en œuvre son PPNR. Le PPNR serait géré selon les modalités de la gestion partagée. La proposition de règlement prévoit la mise en place d’un partenariat multiniveau associant les entités suivantes de façon équilibrée :
 
@@ -635,7 +621,6 @@ Par ailleurs 43% des financements du FEC (hors défense) devraient contribuer au
 Le programme cadre de recherche et d’innovation Horizon Europe est, quant à lui, renforcé et étroitement connecté au FEC, qui s’en veut le prolongement afin d’assurer un continuum de financement de la recherche au déploiement industriel. Il est doté d’un budget de 175 Md€ dans la proposition de la Commission, et est structuré autour de 4 piliers principaux : Science d’excellence (44 Md€) ; Compétitivité et Société (76 Md€) ; Innovation (39 Md€) et Espace européen de recherche (16 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Les fonds européens alloués à la compétitivité17 seraient ainsi multipliés par 3 dans la proposition de la Commission, notamment en faveur des secteurs du soutien à l’innovation, de la décarbonation de l’industrie, de l’industrie de sécurité et défense ainsi que de l’espace.
 
@@ -660,7 +645,6 @@ Il est doté d'un budget de 8,6 Md€courant soit une hausse de +100% et est ré
 17 Sur le périmètre FEC et Horizon Europe et son équivalent sur le CFP 21-27.
 
 <!-- p. 22 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 culturelle et linguistique, à renforcer la compétitivité des secteurs culturels et créatifs, à préserver la liberté artistique et médiatique, et à protéger la citoyenneté active, les droits et les valeurs de l'Union.
 
@@ -691,7 +675,6 @@ Source : Commission européenne
 La rubrique 3 du CFP 2028-2034 correspond à la rubrique 6 du CFP actuel intitulée « Le voisinage et le monde ». La nouvelle architecture proposée par la Commission fusionne six instruments du cadre actuel (NDICI, aide humanitaire, aide de pré-adhésion, facilités pour les Balkans occidentaux, facilité pour la Moldavie et facilité pour l’Ukraine) au sein d’un instrument « Global Europe » pourvu à hauteur de 200 Md€courant. Au moins 90 % des dépenses de cet instrument (hors dépenses support) doivent constituer de l’aide publique au développement. La rubrique 3 est également composée de la politique étrangère et de sécurité commune (PESC, 3 Md€courant) et de la décision d’association des pays et territoires d’Outre-Mer et du Groenland (DAOG, 1 Md€courant) qui demeurent des instruments indépendants.
 
 <!-- p. 23 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 L’action extérieure de l’Union verrait ses moyens renforcés par rapport à la programmation financière actuelle avec un budget de 215 Md€courant, soit une hausse de + 79 % à périmètre comparable.
 
@@ -720,7 +703,6 @@ Source : Commission européenne
 ###### Rubrique 4 « Administration »
 
 <!-- p. 24 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 La rubrique 4 (ancienne rubrique 7) couvre les dépenses administratives de l’UE. Dotée de 117,9 Md€courant, soit +39 % par rapport au CFP 2021-202718, elle représente près de 6 % des crédits du prochain CFP. Elle se répartit entre :
 
@@ -739,7 +721,6 @@ Comme dans le CFP 2021-2027, les dépenses administratives des programmes opéra
 [^18]: 18 Le montant retenu pour le CFP 2021-2027 s’élève à 84,9 Md€, incluant les abondements réalisés au cours de la procédure budgétaire au titre des instruments spéciaux hors plafonds. Le plafond de la rubrique 7 est fixé à 82,5 Md€.
 
 <!-- p. 25 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ### 1.1.3.2 ETAT DES LIEUX DE LA NEGOCIATION
 
@@ -768,7 +749,6 @@ Lors du Conseil européen des 18-19 juin 2026, les chefs d’Etat et de gouverne
 La présidence irlandaise a publié le 10 octobre une nouvelle version de la boîte de négociation sur le prochain CFP en amont du Conseil européen des 14-15 octobre 2026 afin de préparer une nouvelle discussion entre les chefs d’Etat et de gouvernement.
 
 <!-- p. 26 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 La France considère que la qualité de l’accord doit primer sur la date à laquelle il sera conclu. Elle portera une attention particulière à la soutenabilité des équilibres du cadre financier pluriannuel pour les contributions nationales. Elle estime que plusieurs conditions doivent être réunies pour qu’un accord puisse être envisagé, au premier rang desquelles : la mise en place de véritables ressources propres reposant sur des recettes effectives, la possibilité de reconstituer son enveloppe de PAC et l’application de critères d’éligibilité stricts fondés sur le principe de préférence européenne.
 
@@ -817,7 +797,6 @@ o Proposition de règlement établissant l’instrument Global Europe.
 [^19]: 19 L'orientation générale est une position politique adoptée par le Conseil sur un texte législatif avant l'adoption de la position du Parlement européen en première lecture ; elle ne constitue pas la position officielle du Conseil mais permet d'indiquer au Parlement la direction des discussions et de faire progresser la négociation. Lorsque l'accord des États membres ne porte que sur une partie du texte (certains chapitres ou articles), le Conseil adopte une orientation générale partielle, les points non couverts restant ouverts pour la suite de la négociation.
 
 <!-- p. 27 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 o Proposition de règlement établissant le cadre de performance et de suivi des dépenses du CFP 2028-2034, ainsi que les règles horizontales.
 
@@ -834,14 +813,12 @@ En pratique, le Parlement européen est particulièrement attentif à la défens
 [^20]: 20 Résolution du Parlement européen du 28 avril 2026 sur la proposition de règlement du Conseil fixant le cadre financier pluriannuel pour les années 2028 à 2034 (COM(2025)0571 – C10-0000/2025 – 2025/0571R(APP)).
 
 <!-- p. 28 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Rubrique 1 - Cohésion économique, sociale et territoriale, agriculture, prospérité et sécurité rurales et maritimes Le Parlement rejette la fusion des programmes au sein d’un plan unique, qu’il estime susceptible d’entraîner des réductions inacceptables des politiques traditionnelles. Il demande des enveloppes renforcées, distinctes et sanctuarisées, notamment pour la PAC, le POSEI, le FEDER, le Fonds de cohésion et le FSE+, ainsi qu’un soutien accru aux priorités de la frontière Est dans le domaine des affaires intérieures. Il supprime en contrepartie l’enveloppe non allouée et réduit la Facilité UE. Il demande la pleine participation des autorités régionales et locales à la conception, à la mise en œuvre, au suivi et à l’évaluation des programmes. Il se montre par ailleurs prudent à l’égard du financement fondé sur la performance et demande des mécanismes robustes de contrôle et de responsabilité, notamment un contrôle systématique des coûts. Rubrique 2 - Compétitivité, prospérité et sécurité Le Parlement regrette la consolidation de plusieurs programmes au sein du Fonds européen de compétitivité (FEC). Il demande notamment de renforcer le financement d’Horizon Europe et de préserver des enveloppes dédiées à LIFE et EU4Health. Il souligne également l’importance de soutenir la base industrielle et technologique de défense européenne, les PME et la mobilisation de l’investissement privé via InvestEU. Rubrique 3 – Europe dans le monde Concernant Global Europe, le Parlement demande le maintien de lignes budgétaires précises et regrette l’absence d’objectifs thématiques. Il souhaite une enveloppe sanctuarisée pour l’aide humanitaire et souligne les besoins liés à l’Ukraine, à l’élargissement, aux territoires d’outre-mer, à la PSDC, à l’APD et au volet externe de la PCP. Il demande également de conditionner les financements au respect des droits humains. Pour l’Ukraine, il souhaite que le service de la dette soit financé au-delà des plafonds du CFP. Ressources propres Le Parlement considère l’adoption de nouvelles ressources propres comme une condition essentielle à un CFP 2028-2034 ambitieux et lie l’adoption du CFP à celle de ces nouvelles ressources. Il vise 60 Md€ de recettes annuelles stables, notamment pour le remboursement de NGEU et le financement de certaines politiques et précise que, si le Conseil supprime certains éléments du panier proposé, il devra les compenser en augmentant les taux d’appel sur d’autres ressources ou en les remplaçant par exemple par :
 
 - une taxe sur les services numériques, - une taxe sur les services de jeux et de paris en ligne, - une extension du mécanisme d’ajustement carbone aux frontières (CBAM) et - une taxe fondée sur les plus-values des actifs crypto. Il demande la suppression des rabais forfaitaires et privilégie un équilibre budgétaire global. Il considère enfin que le recours à des emprunts conjoints constitue une option viable. Calendrier Le Parlement européen prépare actuellement ses rapports sur les différents textes, avec pour objectif de les adopter au plus tard en novembre 2026. Il a néanmoins averti qu’il ne s’engagerait dans aucune négociation avec le Conseil, y compris sur les textes sectoriels, tant que les États membres ne seraient pas parvenus à un accord sur le montant du prochain CFP.
 
 <!-- p. 29 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 #### 1.2. LE SYSTEME DES RECETTES DE L’UNION EUROPEENNE :
 
@@ -860,7 +837,6 @@ Le financement du budget de l’Union repose actuellement sur cinq types de ress
 [^21]: 21 Parmi ces cinq ressources, les quatre premières constituent les contributions des Etats membres aux ressources propres de l’Union européenne. Toutefois, seules la ressource TVA, la ressource plastique et la ressource RNB transitent par le prélèvement sur recettes au profit de l’Union européenne (PSR-UE). Les ressources propres traditionnelles ne transitent plus par le PSR-UE depuis la LFI pour 2010, à la suite de recommandations en ce sens de la Cour des comptes.
 
 <!-- p. 30 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 -Les recettes diverses (notamment le solde excédentaire de l’exercice antérieur, la contribution britannique au titre de l’accord de retrait entré en vigueur le 31 janvier 2020, les revenus administratifs et les amendes).
 
@@ -871,7 +847,6 @@ Par ailleurs, des mécanismes de compensation sont accordés, par dérogation au
 \2. En distinguant contributions nationales et « vraies ressources propres », il apparaît que les ressources de l’Union restent, toujours aujourd’hui, majoritairement liées aux contributions des États membres. Les ressources fondées sur la TVA et sur le RNB représentaient, en cumulé, 79% des recettes du budget UE (respectivement 11% et 68%) sur le cadre 2014-2020. Introduites en 1970 dans le but d’accroître l’autonomie financière de l’Union, les ressources propres traditionnelles (RPT), c’est-à-dire les droits de douane mutualisés en 1970 et les recettes diverses ont vu leur part au sein du budget européen passer de 32% en 1988 (date d’introduction de la ressource RNB) à seulement 14% en 2020, sous l’effet de la baisse des tarifs douaniers et de l’augmentation des dépenses communautaires. La prédominance des contributions nationales, associée à une allocation des crédits encore largement territorialisée, a facilité le débat sur le « juste retour » et les revendications de rabais de certains contributeurs nets. Au-delà de la question du remboursement du plan de relance européen, la création de nouvelles « vraies » ressources propres, moins dépendantes des contributions nationales et générant de nouvelles recettes pour l’ensemble de l’UE, est ainsi apparue ces dernières années comme un moyen de dépasser ces clivages, dans le sens d’une Union plus intégrée politiquement.
 
 <!-- p. 31 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ### 1.2.1 LE CADRE JURIDIQUE : LA DECISION RESSOURCES PROPRES
 
@@ -886,7 +861,6 @@ Cette DRP ne prévoit pas, au-delà de l’introduction d’une ressource calcul
 [^22]: 22 Avis du Parlement européen adopté en séance plénière du mercredi 16 septembre 2020.
 
 <!-- p. 32 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ### 1.2.2 PRESENTATION DU SYSTEME DES RESSOURCES PROPRES
 
@@ -909,7 +883,6 @@ Certains États membres - Allemagne, Pays-Bas et Suède - bénéficiaient d’un
 [^24]: 24 Règlement (CEE, EURATOM) n°1553/89 du Conseil du 29 mai 1989 concernant le régime uniforme définitif de perception des ressources propres provenant de la taxe sur la valeur ajoutée.
 
 <!-- p. 33 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ##### La ressource plastique
 
@@ -938,7 +911,6 @@ Elles comprennent notamment :
 [^26]: 26 Les fonctionnaires européens sont exonérés de l’impôt sur le revenu national. Ils sont soumis à une imposition et à des cotisations sociales spécifiques. L’impôt sur le revenu qui leur est appliqué, défini dans le règlement n° 260/68 du Conseil du 29 février 1968, se décompose en 15 tranches. En outre, le Statut des fonctionnaires européens révisé en 2014 prévoit un prélèvement supplémentaire dénommé « prélèvement de solidarité », pour une période comprise entre le 1er janvier 2014 et le 31 décembre 2023 (article 66 bis du règlement n° 31 (C.E.E) 11 (C.E.E.A.) fixant le statut des fonctionnaires et le régime applicable aux autres agents de la Communauté économique européenne et de la Communauté européenne de l'énergie atomique).
 
 <!-- p. 34 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 -Les recettes provenant du fonctionnement administratif des institutions (produits de la vente et de la location de biens, de prestations de services, intérêts bancaires) ; - Les contributions de pays tiers à certains programmes européens et notamment du Royaume-Uni au titre de ses engagements passés (engagements formalisés dans le volet financier de l’accord de retrait entré en vigueur le 31 janvier 2020) et de ses éventuelles participations futures (cf. encadré n°3) ; - Les intérêts de retard et les amendes, en particulier celles infligées à des entreprises ayant enfreint les règles européennes de concurrence ; - Les emprunts et prêts.
 
@@ -949,7 +921,6 @@ Par ailleurs, le règlement financier permet d’affecter certaines recettes à 
 [^28]: 28 Article 48 du règlement financier révisé.
 
 <!-- p. 35 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ### Encadré n° 3 : Le volet budgétaire des négociations de retrait du Royaume-Uni de l’Union européenne
 
@@ -982,7 +953,6 @@ Dans le cadre de la seconde phase des négociations, la Commission européenne a
 Le 14 novembre 2018, les 27 États membres et le Gouvernement du Royaume-Uni se sont entendus sur le projet d’accord de retrait. Néanmoins, devant le refus du Parlement britannique d’accepter cet accord, le Royaume-Uni a sollicité une extension de la période de négociation de deux ans prévue à l’article 50 du TUE, qui lui a été accordée jusqu’au 31 octobre 2019 puis jusqu’au 31 janvier 2020. Le 9 janvier 2020, la Chambre des Communes a adopté l’accord de retrait, suivie le 29 janvier 2020 du Parlement européen. L’accord de retrait est entré en vigueur le 31 janvier 2020.
 
 <!-- p. 36 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Conformément à l’accord de retrait entré en vigueur le 31 janvier 2020, le Royaume-Uni participe au-delà de 2020 au budget de l’Union au titre de ses engagements passés (part des restes-à-liquider, rectifications ultérieures des recettes des budgets jusqu’en 2021, retraites et passifs éventuels). Le principal déterminant de cette contribution est le RAL pré-2021. La part de contribution du Royaume-Uni dans ce RAL est fondée sur la part de contribution du Royaume-Uni au budget de l’UE entre 2014 et 2020. La part de contribution définitive s’élève à 12,43 %.
 
@@ -1003,7 +973,6 @@ Contrairement aux prévisions de TVA et de RNB, les prévisions de RPT effectué
 [^29]: 29 Les versements sur les comptes de la Commission interviennent deux mois après la perception par les États membres.
 
 <!-- p. 37 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 La ressource fondée sur la part d’emballages plastiques non recyclés (plastique)
 
@@ -1030,7 +999,6 @@ Dans le cadre du CCRP de mai, chaque État membre effectue ses prévisions d’a
 [^32]: 32 Règlement (CEE, EURATOM) n° 1553/89 du Conseil du 29 mai 1989 concernant le régime uniforme définitif de perception des ressources propres provenant de la taxe sur la valeur ajoutée.
 
 <!-- p. 38 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 La ressource fondée sur le revenu national brut (RNB)
 
@@ -1049,7 +1017,6 @@ En ce qui concerne le solde des exercices antérieurs, il se compose du solde de
 Les montants des ressources TVA, plastique et RNB d’un exercice étant appelés sur la base d’assiettes prévisionnelles, des corrections sont inscrites au budget de l’Union et dues à un État membre ou versées par celui-ci sur la base des exécutions des assiettes de TVA, plastique et RNB qu’il communique à la Commission l’année suivant l’exercice concerné (n+1). Afin d’améliorer la prévisibilité des contributions nationales, les corrections RNB et TVA, auparavant notifiées par la Commission en début d’année n+2 et dues au 1er juin du même exercice, sont désormais versées au 1er mars de l’exercice suivant l’année de notification (n+3), conformément aux nouvelles dispositions prévues par le règlement révisé (2022/615) relatif aux modalités de mise à disposition des ressources propres. S’agissant de la ressource plastique, la correction est notifiée en janvier n+3 et versée en juin n+3 sur la base des données exécutées transmises en n+2. Par ailleurs, des corrections spécifiques peuvent être inscrites au budget de l’Union et dues à ou versées par un État membre à la suite d’un audit de la Commission sur les exécutions communiquées. Par exemple, l’exercice 2020 s’est caractérisé par un montant de corrections sur exercices antérieurs élevé à la suite d’une correction des bases RNB pour chaque année entre 2010 et 2018.
 
 <!-- p. 39 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ### 1.2.3 LES MECANISMES DE COMPENSATION
 
@@ -1074,7 +1041,6 @@ En conséquence, des réductions brutes annuelles, exprimées en prix courants, 
 [^33]: 33 L’année de référence pour la population de ces États membres est 2017.
 
 <!-- p. 40 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Ces sommes forfaitaires sont financées par l’ensemble des États membres, y compris les États bénéficiaires à travers le relèvement à due concurrence du taux d’appel de la ressource RNB.
 
@@ -1102,7 +1068,6 @@ Un taux élevé de retenue des droits de douane au titre des frais de perception
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ### 1.2.4 DEVELOPPEMENT DE NOUVELLES RESSOURCES PROPRES DE L’UNION
 
@@ -1125,7 +1090,6 @@ La proposition de nouvelle DRP contient également cinq pistes de nouvelles ress
 [^34]: 34 Rendements actualisés par la Commission européenne au 4 septembre 2026.
 
 <!-- p. 42 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 - Une ressource fondée sur les revenus des accises tabac (« TEDOR »). Cette ressource serait calculée pour chaque Etat membre par l’application d’un taux d’appel de 15% aux quantités de tabac et de produits liés au tabac mis à la consommation, multipliés par le taux minimum de taxation applicable au sein de cet État membre. En parallèle, la Commission a également proposé le 16 juillet 2025 une révision de la directive 2011/64/UE sur la structure et les taux d’accise applicables aux produits du tabac, qui prévoit une hausse des minimums de taxation applicables et une extension du champ d’application de l’accise harmonisée à de nouveaux produits. Le rendement de cette piste de nouvelle ressource est estimé à 9,3 Md€ / an en cas d’adoption de la révision de la directive 2011/64/UE. Cette contribution n’impliquerait pas un transfert direct des ressources nationales d’accises tabac vers le budget de l’UE, et ne serait pas basée sur les minima d’accises effectivement appliqués au niveau national, mais sur ceux prévus par la directive 2011/64. Elle transiterait par le PSR-UE et aurait pour principal effet de modifier la clé de contribution de la France au budget de l’UE. Il s’agirait donc en ce sens d’une forme de ressource statistique.
 
@@ -1134,7 +1098,6 @@ La proposition de nouvelle DRP contient également cinq pistes de nouvelles ress
 En vertu de l’article 311 du TFUE, la nouvelle décision ressources propres doit être adoptée selon une procédure législative spéciale avec vote à l’unanimité du Conseil, après consultation du Parlement européen. La nouvelle décision ainsi adoptée devra ensuite être ratifiée par chaque Etat membre selon leurs procédures constitutionnelles respectives (cf.  partie 1.2.1.). Les négociations sur la nouvelle décision ressources propres sont en cours au Conseil depuis la publication de la proposition de la Commission le 16 juillet 2025. La plupart des États membres a indiqué une ouverture sur tout ou partie des ressources proposées par la Commission tout en signalant des réserves sur les paramètres proposés. En l’état, la boîte de négociation servant de base de discussions entre chefs d’État et de gouvernement reste fidèle à la proposition initiale de la Commission, à l’exception de l’introduction de l’option visant à maintenir les rabais sur la ressource RNB. Dans son rapport intérimaire sur le CFP 2028-2034, adopté en plénière le 28 avril 2026, le Parlement européen a réaffirmé son engagement ferme en faveur de l’introduction de nouvelles ressources propres. Il a salué les efforts déployés par la Commission européenne pour définir de nouvelles ressources propres et salué son approche de « panier élargi » de nouvelles ressources propres. Le Parlement européen demande à ce que le rendement de ce panier soit préservé, en comblant toute potentielle suppression par rapport à la proposition de la Commission lors de la négociation au Conseil. Dans son rapport, le Parlement propose à ce titre plusieurs pistes à explorer : « une taxe sur les services numériques visant les grandes plateformes numériques, un impôt sur les services de jeux de hasard et de paris en ligne, l’extension du mécanisme d’ajustement carbone aux frontières et un impôt fondé sur un taux d’appel uniforme sur les plus-values des crypto-actifs ».
 
 <!-- p. 43 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ### 1.2.5 HEADROOM
 
@@ -1147,7 +1110,6 @@ La décision ressources propre fixe un plafond des ressources propres appelables
 Plusieurs dispositions de la proposition de nouvelle décision ressources propres présentée par la Commission européenne le 16 juillet 2025 concernent la headroom. En premier lieu, la Commission européenne propose de porter le plafond permanent de ressources propres de 1,40 % de la somme des RNB de tous les États membres de l’UE à 1,75%, ce qui s’explique notamment par la hausse du volume de dépenses proposé par la Commission pour le prochain CFP. En second lieu, la Commission propose la création d’un mécanisme de réponse aux crises qui reposerait sur une nouvelle hausse ad hoc du plafond de ressources propres, selon le même schéma que le relèvement de 0,6 point dédié à la garantie de l’emprunt NextGenerationEU. Ce mécanisme permettrait à l’Union de procéder à des emprunts sur les marchés financiers, afin d’octroyer à son tour des prêts à ses États membres. Ces prêts seraient couverts par un relèvement dédié du plafond de ressources propres, égal à 0,25% de la somme des RNB de tous les États membres de l’UE.
 
 <!-- p. 44 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ## 1.3 LE BUDGET ANNUEL DE L’UNION EUROPEENNE
 
@@ -1170,7 +1132,6 @@ Si le Parlement approuve la position du Conseil, le budget est adopté. S’il n
 [^35]: 35 Accord Interinstitutionnel entre le Parlement européen, le Conseil de l’Union européenne et la Commission européenne sur la discipline budgétaire, la coopération en matière budgétaire et la bonne gestion financière, ainsi que sur de nouvelles ressources propres, comportant une feuille de route en vue de la mise en place de nouvelles ressources propres.
 
 <!-- p. 45 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Aux termes de l’article 314 du TFUE, la Commission peut modifier le projet de budget au cours de la procédure jusqu’à la convocation du comité de conciliation. Si le Parlement adopte des amendements que le Conseil n’approuve pas, le projet est transmis au Conseil et à la Commission dans le cadre du comité de conciliation.
 
@@ -1195,7 +1156,6 @@ En cas de désaccord persistant conduisant à l’absence de budget voté en dé
 Compte tenu de ces nouvelles règles, dont en particulier la suppression de la seconde lecture, le moment décisif de la procédure budgétaire est désormais le comité de conciliation qui est systématiquement convoqué dans le cadre de la procédure budgétaire issue du Traité de Lisbonne.
 
 <!-- p. 46 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Un arrêt du 17 septembre 2013 de la CJUE a précisé que la procédure budgétaire se clôturait par l’adoption d’un acte du Parlement, signé par le président de cette institution, et non par un acte cosigné par les présidents du Parlement et du Conseil36.
 
@@ -1214,7 +1174,6 @@ Afin de renforcer la prévisibilité budgétaire, les États membres plaident po
 [^36]: 36 Arrêt de la CJUE du 17 septembre 2013, affaire C-77/11.
 
 <!-- p. 47 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ## 1.4 PROCEDURE DE CONTROLE ET CONDITIONNALITES AU
 
@@ -1243,7 +1202,6 @@ s’accompagner d’observations auxquelles la Commission est tenue de donner su
 [^41]: 41 Article 319 du TFUE et article 262 du règlement financier.
 
 <!-- p. 48 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Commission, lui demandant de prendre des mesures sur certains aspects. La Commission présente les mesures prises en réponse à ces recommandations, dans un rapport de suivi et un plan d'action qu'elle transmet au Parlement et au Conseil.
 
@@ -1263,7 +1221,6 @@ La déclaration d’assurance (DAS) de la Cour des comptes doit permettre de gar
 Pour évaluer si les comptes consolidés présentent fidèlement la situation financière de l’UE, la Cour des comptes procède à un audit financier comprenant les éléments suivants : une évaluation actualisée de l’environnement du contrôle comptable, la vérification du bon fonctionnement des procédures comptables clés et des procédures de clôture de fin d’année, le contrôle analytique des principales données comptables, des analyses et des rapprochements de comptes et/ou de soldes ainsi que des tests de validation, fondés sur des échantillons représentatifs. Elle procède également à un audit de conformité pour contrôler la régularité des opérations sous-jacentes aux comptes.
 
 <!-- p. 49 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ### Encadré n° 5 : La procédure de décharge de l’exercice 2024
 
@@ -1286,7 +1243,6 @@ Enfin, la Cour souligne une progression de l’exposition du budget de l’UE so
 [^42]: 42 Rapport annuel de la Cour des comptes européenne sur l’exécution du budget 2024
 
 <!-- p. 50 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Les recommandations du Conseil
 
@@ -1309,7 +1265,6 @@ Ce régime de conditionnalité vise à ce que les fonds de l’UE soient protég
 Cet instrument complète d’autres outils et procédures visant à protéger le budget de l’UE, par exemple des contrôles et audits ou des corrections financières, ou encore des enquêtes menées par l’OLAF, l’Office européen de lutte antifraude. La Commission ne peut recourir au règlement que si les autres instruments de protection du budget de l’Union ne peuvent pas être utilisés plus efficacement.
 
 <!-- p. 51 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 En vertu du règlement sur la conditionnalité, la Commission propose au Conseil des mesures appropriées et proportionnées en cas de violations de l’État de droit dans un État membre menaçant les intérêts financiers de l’UE. Le Conseil prend ensuite une décision finale sur les mesures proposées.
 
@@ -1328,7 +1283,6 @@ Le 16 février 2022, en rejetant un recours formé par la Hongrie et la Pologne 
 Au cours de l’année 2022, le dialogue que la Commission a ensuite mis en place avec la Hongrie s’est révélé non-concluant. Les mesures correctrices présentées en août et septembre 2022 par la Hongrie ont en effet été jugées insuffisantes par les services de la Commission. Cette dernière a conclu que les mesures pourraient, en principe, être de nature à résoudre les problèmes soulevés, à condition qu'elles fassent l'objet de dispositions législatives et de règles pertinentes suffisamment détaillées, et qu'elles soient mises en œuvre en conséquence. Dans l'attente de la réalisation des principales étapes de la mise en œuvre, la Commission a estimé qu'il subsistait un risque pour le budget. Aussi, à la suite d’une réunion exceptionnelle du Collège des commissaires le 18 septembre 2022, la Commission a adopté une décision d’exécution en vue de priver la Hongrie de certains fonds européens via :
 
 <!-- p. 52 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 -Une suspension de 65 % des engagements au titre de trois programmes opérationnels de la politique de cohésion ; - Une interdiction de contracter des engagements juridiques avec toute fiducie d'intérêt public dans le cadre de programmes mis en œuvre en gestion directe et indirecte.
 
@@ -1341,7 +1295,6 @@ La Hongrie considérait avoir rempli l’ensemble des mesures correctrices propo
 Dans une nouvelle décision du 16 décembre 2024, la Commission a conclu que le risque pesant sur le budget de l’UE était resté inchangé et que les mesures adoptées par le Conseil ne devaient ni être adaptées ni levées. La première tranche des engagements suspendus pour l’année 2022, correspondant à environ 1,04 Md€, est arrivée à expiration fin 2024 et a donc été perdue pour la Hongrie. Une seconde tranche, d’environ 1,1 Md€, correspondant aux engagements de 2023, a été perdue fin 2025, la mesure concernée n’ayant pas été levée à cette échéance, ce mécanisme se poursuivant chaque année selon un cycle glissant. Par ailleurs, le 2 décembre 2024, la Hongrie a notifié à la Commission qu’elle avait adopté des modifications législatives visant à traiter les conflits d’intérêts au sein des conseils d’administration des fondations d’intérêt public. Cependant, dans sa même décision du 16 décembre 2024, la Commission a estimé que ces modifications ne répondaient pas de manière adéquate aux préoccupations soulevées. En conséquence, la Commission n’a proposé au Conseil aucune levée ni adaptation de la mesure concernant les fondations d’intérêt public et les entités qu’elles gèrent.
 
 <!-- p. 53 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Plusieurs universités hongroises avaient attaqué la décision du Conseil du 15 décembre 2022 devant le Tribunal de l’UE afin de faire annuler la seconde partie de la décision portant sur les fiducies d’intérêt public. Le 4 avril 2024, si le Tribunal a écarté l’exception d’irrecevabilité, il a néanmoins rejeté la demande en référé introduite par les universités, estimant que l’urgence n’était pas établie.
 
@@ -1360,7 +1313,6 @@ Suite à la victoire du partie TISZA aux élections législatives, la Commission
 [^43]: 43 Ainsi que 4 jalons sur l’indépendance de la justice et 6 jalons sur l’audit et le contrôle
 
 <!-- p. 54 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Conditions horizontales favorisantes
 
@@ -1377,7 +1329,6 @@ L’accord interinstitutionnel du 16 décembre 2020 prévoit que la Commission �
 [^44]: 44 Règlement (UE) 2021/1060 du Parlement européen et du Conseil du 24 juin 2021 portant dispositions communes relatives au Fonds européen de développement régional, au Fonds social européen plus, au Fonds de cohésion, au Fonds pour une transition juste et au Fonds européen pour les affaires maritimes, la pêche et l’aquaculture, et établissant les règles financières applicables à ces Fonds et au Fonds «Asile, migration et intégration», au Fonds pour la sécurité intérieure et à l’instrument de soutien financier à la gestion des frontières et à la politique des visas
 
 <!-- p. 55 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Conformément à l’accord interinstitutionnel, la Commission publie chaque année le Rapport annuel de gestion et de performance pour le budget de l’UE, qui présente les principales contributions du budget européen à ces priorités. 1.4.3.1 LE VERDISSEMENT DU BUDGET EUROPEEN
 
@@ -1400,7 +1351,6 @@ La Commission décrit plus en détail sa stratégie et sa méthodologie en mati�
 [^47]: 47 Commission européenne (2022) « Architecture d'intégration du climat dans le cadre financier pluriannuel 2021-2027 pluriannuel 2021-2027 », document de travail des services de la Commission 2022-225, ,
 
 <!-- p. 56 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Dans sa proposition de CFP 2028-203450, la Commission propose un objectif transversal de dépenses contribuant aux objectifs européens en matière de climat et de l’environnement à hauteur de 35%, avec des seuils pour les programmes suivants : plans nationaux et régionaux de partenariat (43 % de dépenses contribuant aux objectifs en matière de climat et d’environnement), fonds de compétitivité (43 %), recherche et innovation (40 %), mécanisme d’interconnexion européen (70 %), instrument global Europe (30 %). La biodiversité serait couverte par la cible de 35 % mais ne ferait plus l’objet d’une cible spécifique.
 
@@ -1433,7 +1383,6 @@ La Commission travaille par ailleurs à une méthodologie, sur la base des dépe
 [^49]: 49 Voir par exemple l’annexe I du Règlement (UE) 2021/1060 du Parlement européen et du Conseil du 24 juin 2021 portant dispositions communes relatives au Fonds européen de développement régional, au Fonds social européen plus, au Fonds de cohésion, au Fonds pour une transition juste et au Fonds européen pour les affaires maritimes, la pêche et l’aquaculture, et établissant les règles financières applicables à ces Fonds et au Fonds «Asile, migration et intégration», au Fonds pour la sécurité intérieure et à l’instrument de soutien financier à la gestion des frontières et à la politique des visas. 50 Proposition de règlement du Parlement européen et du Conseil, établissant un cadre de suivi et de performance des dépenses, ainsi que d’autres règles horizontales applicables aux programmes et activités du budget de l’UE, article 4
 
 <!-- p. 57 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ###### Dépenses européennes favorables au climat sur la période 2021-2025, distinguant atténuation et adaptation
 
@@ -1448,7 +1397,6 @@ Note : concernant les dépenses de la facilité pour la reprise et la résilienc
 Commission les estime à 264,2 Md€ (soit 42,6%, au-delà de la cible de 37 % fixée dans le règlement FRR).
 
 <!-- p. 58 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 Dans un rapport publié en 2024, la Cour des comptes européenne51 souligne toutefois le manque de clarté des objectifs et le manque d’indicateurs de résultats, ce qui rend difficile une évaluation complète et rigoureuse de sa contribution à la transition écologique.
 
@@ -1481,7 +1429,6 @@ Note : concernant les dépenses de la facilité pour la reprise et la résilienc
 [^51]: 51 Cour des comptes européenne (2024) « Les plans relevant de la politique agricole commune : plus verts, mais en deçà des ambitions climatiques et environnementales de l’UE »
 
 <!-- p. 59 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ###### 1.4.3.2 LA PROMOTION DE L’EGALITE DES GENRES
 
@@ -1506,7 +1453,6 @@ Source : Commission européenne.
 Depuis 2023, le dispositif de suivi a été complété par l’intégration, dans les déclarations de performance des programmes, de données ventilées par genre, lorsque celles-ci sont disponibles.
 
 <!-- p. 60 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ###### 1.4.3.3 LA CONTRIBUTION DU BUDGET DE L’UE AUX OBJECTIFS DE DEVELOPPEMENT DURABLE DE L’AGENDA 2030
 
@@ -1517,7 +1463,6 @@ Dans ce contexte, les programmes de l’Union européenne sont évalués au rega
 Source : Commission européenne.
 
 <!-- p. 61 -->
-<!-- entete-page: Partie 1 Budget de l’Union européenne, fonctionnement, procédures et principes -->
 
 ## 1.5 REGLEMENT FINANCIER DE L’UNION EUROPEENNE
 
@@ -1532,14 +1477,12 @@ Le 16 mai 2022, la Commission a ainsi proposé des adaptations ciblées du règl
 La proposition qui a fait l’objet de négociations entre les deux branches de l’autorité budgétaire, le Parlement européen et les États membres de l’UE au sein du Conseil, a été adoptée le 26 septembre 2024.
 
 <!-- p. 62 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 # PARTIE 2. LES POLITIQUES DE L’UNION ET EVOLUTION
 
 # DES RETOURS FRANÇAIS
 
 <!-- p. 63 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 #### 2.1 PRESENTATION DES PROGRAMMES DU CFP 2021-2027 ET APERÇU DES RETOURS FRANÇAIS
 
@@ -1611,7 +1554,6 @@ Les retours des différents États membres sont présentés chaque année par la
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 En 2025, les dépenses réalisées en France se sont élevées à 16,4 Md€ (hors crédits du plan de relance NGEU), ce qui représente 10,3 % du total des dépenses réparties de l’Union (dépenses administratives incluses), soit 158,7 Md€. En volume, les retours ont légèrement augmenté depuis 2000, de +1,4 % en moyenne par an. On observe néanmoins une réduction progressive du poids des dépenses réalisées en France dans le budget de l’UE, de -4,5 points depuis 2000.
 
@@ -1630,7 +1572,6 @@ En termes de retours par habitant, la France est le 21ème bénéficiaire des d�
 [^52]: 52 Cf. annexe n° 2.
 
 <!-- p. 65 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.1.2 RUBRIQUE 1 : MARCHE UNIQUE, INNOVATION ET NUMERIQUE
 
@@ -1657,7 +1598,6 @@ La rubrique 1 est divisée en 4 « pôles » thématiques :
 - Spatial.
 
 <!-- p. 66 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p066-t111 pages=66 -->
 - **Titre** : Ventilation des plafonds annuels de la rubrique 1 de 2021 à 2027 (en M€ courants)
@@ -1701,7 +1641,6 @@ La rubrique 1 est divisée en 4 « pôles » thématiques :
 Source : Commission européenne
 
 <!-- p. 67 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ##### Les programmes liés à la recherche et l’innovation
 
@@ -1726,7 +1665,6 @@ Par ailleurs, le programme Euratom soutenant les activités de recherche et de f
 Le Fonds InvestEU, nouvel instrument d’investissement de l’Union, est doté de 9,6 Md€ dont 2,3 Md€ provenant du CFP, 6,1 Md€ de l’instrument de relance NextGenerationEU et 1,1 Md€ du mécanisme de « top-up » prévu à l’article 5 du règlement CFP. Invest EU rassemble l’ensemble des instruments financiers existants sur le cadre 2014-2020, dont les instruments du « Plan Juncker » (le Fonds européen pour les investissements stratégiques notamment). L’instrument InvestEU est un outil d’aide à l’investissement européen qui octroie des garanties permettant de réduire les risques liés aux grands projets. Grâce à l’effet de levier et à la mobilisation des cofinancements publics et privés, 10,3 Md€ de garantie pourraient permettre de mobiliser 370 Md€ d’investissement. InvestEU n’octroie pas de financements en direct aux entreprises. 75% des garanties sont octroyées par la BEI et les 25% restant par des partenaires financiers nationaux. En France il s’agit de Bpifrance et de la Caisse des Dépôts et des Consignations dont les accords de garantie ont été conclus avec la Commission européenne respectivement en fin avril 2023 et fin décembre 2022.
 
 <!-- p. 68 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Le Mécanisme pour l’Interconnexion en Europe (MIE) finance des études et travaux pour le développement de réseaux transeuropéens en matière de transports, d’énergie et de numérique. Le MIE est doté pour 2021-2027 de 20,4 Md€, dont 12,7 Md€ pour le transport, 5,9 Md€ pour l’énergie et 1,8 Md€ pour le numérique. Le concours financier du MIE prend principalement la forme de subventions dans le cadre d’appels à projets.
 
@@ -1751,7 +1689,6 @@ La plateforme STEP a pour objectif de soutenir l’industrie de l’Union en sti
 I. Une flexibilisation des instruments existants, notamment via : (i) une clôture repoussée d’un an pour les paiements de la politique de cohésion issus du CFP 2014-2020 et 100% de cofinancements pour la dernière année de déploiement du CFP 2014-2020 ; (ii) une inscription des priorités STEP dans le mandat de différents instruments financiers (tels qu’InvestEU, ou le FEDER) ; (iii) une flexibilité et des incitations (augmentation des possibilités de co-financement et préfinancement) dans l’utilisation des fonds de cohésion pour les projets labélisés « STEP ».
 
 <!-- p. 69 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 II. Un renforcement des synergies entre instruments, à travers la mise en place d’un label « souveraineté » et d’un site Internet qui permet de centraliser l’information ;
 
@@ -1801,7 +1738,6 @@ En 2024, le programme STEP a réuni plus de 10 Md€ de financement à travers l
 En 2025, la France a bénéficié de 2,9 Md€ de paiements au titre de la rubrique 1. Le taux de retour français atteint ainsi 14,3 % en 2025, contre 16,2% en 2024 et 13,5 % en 2023 – soit en 2025 un retour en deçà à la moyenne constatée au cours de la période 2014-2020 (16,2 %). Le taux de retour sur le programme de recherche et d’innovation Horizon Europe progresse toutefois de 0,7 point pour s’établir à 11,0 % (10,3 % en 2024 et 10,1 % en 2023).
 
 <!-- p. 70 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p070-t097 pages=70 -->
 - **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2025
@@ -1884,7 +1820,6 @@ En 2025, la France a bénéficié de 2,9 Md€ de paiements au titre de la rubri
 En 2025, la France se situe, en montant, au premier rang des États bénéficiaires des politiques de compétitivité et d’innovation devant l’Allemagne. Elle perçoit un montant par habitant supérieur à la moyenne européenne (42,0 €/habitant contre 39,6 €/habitant pour la moyenne européenne).
 
 <!-- p. 71 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.1.3 RUBRIQUE 2 : COHESION, RESILIENCE ET VALEURS
 
@@ -1909,7 +1844,6 @@ La rubrique 2 constitue la plus large politique du cadre financier pluriannuel. 
 -+ 2,0 Md€courants pour le programme Erasmus+ au titre de l’article 5 du règlement CFP ; - + 2,3 Md€courants pour le programme « l’UE pour la santé » (EU4health) au titre de l’article 5 ; - + 0,7 Md€ pour le programme Europe Créative au titre de l’article 5 ; - + 0,9 Md€ pour le programme Droits et valeurs au titre de l’article 5. Les plafonds de la rubrique 2 prévoyaient initialement 15 Md€ pour le paiement des intérêts de l’emprunt pour NextGenerationEU. Le montant est désormais de 22,7 Md€ dans la dernière programmation financière. La rubrique 2 (hors NGEU) est une hausse de + 11 % par rapport au CFP 2014-2020 à périmètre comparable. Elle représente ainsi 35 % des engagements du CFP, soit le premier poste de dépenses du cadre financier.
 
 <!-- p. 72 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 L’essentiel des ressources de cette rubrique est affecté aux fonds de la politique de cohésion53 : le FEDER (225,9 Md€, soit +16,3 % par rapport au CFP 2014-2020) ; le Fonds de cohésion (50,6 Md€, soit -32,2 % par rapport au CFP 2014-2020) ; et le FSE+54 (95,8 Md€, soit +1,9 % par rapport au CFP 2014-2020) ainsi qu’à REACT EU au titre du plan de relance NGEU (50,6 Md€). Par ailleurs, un accent accru est mis au sein de cette rubrique sur la jeunesse à travers la très forte augmentation du programme Erasmus+ (+91,6 %) et le doublement de la dotation du Corps européen de solidarité.
 
@@ -1922,7 +1856,6 @@ La révision du CFP adoptée le 29 février 2024 prévoit des redéploiements à
 [^54]: 54 Il convient de noter que 762 M€ des 95 782 M€ du FSE+ sont dédiés au programme de l’UE pour l’emploi et l’innovation sociale
 
 <!-- p. 73 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p073-t108 pages=73 -->
 - **Titre** : Ventilation des plafonds annuels de la rubrique 2 de 2021 à 2027 (en M€ courants)
@@ -1961,7 +1894,6 @@ La révision du CFP adoptée le 29 février 2024 prévoit des redéploiements à
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Comparaison de la rubrique 2 du CFP 2021-2027 post-révision 2024 avec les programmes correspondants du CFP 2014-2020 (en M€ courants)
 
@@ -1980,7 +1912,6 @@ En France, le FEDER intervient principalement sur les thématiques suivantes :
 -Investir dans la recherche, le développement technologique et l'innovation ; - Améliorer la compétitivité des PME ;
 
 <!-- p. 75 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 -Favoriser le développement des technologies de l’information et de la communication ; - Soutenir la transition vers une économie à faibles émissions de carbone.
 
@@ -2005,7 +1936,6 @@ Ces modifications visaient à permettre aux autorités de gestion de soumettre u
 [^55]: 55 Conclusions du Conseil Européen du 21 juillet 2020, point A20 ; règlement (UE) 2020/2221 du Parlement Européen et du Conseil du 23 décembre 2020 modifiant le règlement (UE) no 1303/2013 en ce qui concerne REACT-EU.
 
 <!-- p. 76 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Par ailleurs, la proposition de la Commission prévoyait des mécanismes incitatifs globaux pour les programmes réallouant au moins 15 % de leurs ressources aux nouveaux objectifs ou à la plateforme pour les technologies stratégiques (STEP) :
 
@@ -2030,7 +1960,6 @@ La méthode d’allocation des fonds de la politique de cohésion (FEDER, FSE+ e
 [^56]: 56 Conclusions du Conseil Européen du 21 juillet 2020, annexe rubrique 2 « cohésion, résilience et valeurs », points 46 à 67. Ce dernier a notamment élargi la catégorie des régions en transition, en faisant passer le plafond de 90 % à 100 % de la moyenne européenne.
 
 <!-- p. 77 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Le FEDER et le FSE+ sont ventilés en trois enveloppes :
 
@@ -2051,7 +1980,6 @@ Le règlement 2024/1263 du 29 avril 2024 relatif à la coordination efficace des
 [^58]: 58 Fonds européen de développement régional (FEDER), fonds social européen plus (FSE+), fonds de cohésion, fonds pour une transition juste (FTJ), fonds européen pour les affaires maritimes et la pêche (FEAMPA), fonds asile migration et intégration (FAMI), fonds pour la sécurité intérieure (FSI), et instrument relatif à la gestion des frontières et aux visas (IGFV).
 
 <!-- p. 78 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ##### Retours français au titre de la politique de cohésion
 
@@ -2084,7 +2012,6 @@ S’agissant de l’année 2025, les retours de la France sur la rubrique 2 s’
 59L’enveloppe 2014-2020 France utilisée pour la comparaison au CFP 2021-2027 est celle précisée dans la décision d’exécution (UE) 2016/1941 de la Commission du 3 novembre 2016.
 
 <!-- p. 79 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Retours français au titre de la politique de cohésion (hors FTJ)
 
@@ -2167,7 +2094,6 @@ Sur l’ensemble du CFP 2021-2027, la France se place en 10e position des pays b
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p080-t111 pages=80 -->
 - **Titre** : Répartition par Etat membre des fonds de la politique de cohésion hors FTJ sur le cadre 2021-2027 (en M€courants)
@@ -2212,7 +2138,6 @@ En 2025, la France se place en septième position des pays bénéficiaires des c
 L’appréciation des retours par pays peut néanmoins être nuancée en rapportant leur volume à la population de chaque État membre. Ainsi, en 2025, la Lettonie est le premier État bénéficiaire de la politique de cohésion avec 393,0 € par habitant, soit 5 fois la moyenne européenne. La République Tchèque, qui se situe à la deuxième place, bénéficie d’une allocation de près de 278,4 € par habitant. La France se classe en revanche à la 21ème place (22ème en 2024, 20ème place en 2023, 23ème en 2022, 25ème en 2021 et 21ème en 2020) avec 28,4 € par habitant, soit environ 35% de la moyenne européenne. La moyenne européenne s’élève à 79,4 € par habitant en 2025.
 
 <!-- p. 81 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p081-t097 pages=81 -->
 - **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2025
@@ -2263,7 +2188,6 @@ En 2025, les montants versés par le budget de l’Union au titre de la politiqu
 [^35]: 35 954 100%
 
 <!-- p. 82 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Part des fonds perçus au titre de la politique de cohésion dans le RNB des États membres en 2025
 
@@ -2278,7 +2202,6 @@ Source : Commission européenne, rapports financiers 2001 à 2020 et Commission 
 2021, 2022,2023, 2024 et 2025.
 
 <!-- p. 83 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### 2.1.3.2 RUBRIQUE 2B : RESILIENCE ET VALEURS
 
@@ -2305,7 +2228,6 @@ Créé en 2018, le corps européen de solidarité vise à faciliter la participa
 Ce programme est doté d’un budget de 1,0 Md€, soit trois fois plus que sa dotation 2014-2020.
 
 <!-- p. 84 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### RescEU
 
@@ -2322,7 +2244,6 @@ La rubrique 2 comprend également le Fonds pour la « Justice, les droits et les
 Doté d’un budget de 242 M€, le programme « Soutien à la communauté chypriote turque » vise à faciliter la réunification de Chypre, en encourageant le développement économique de la communauté chypriote turque, l'accent étant mis en particulier sur l’intégration économique de l’île, l’amélioration des contacts entre les deux communautés et avec l’UE et la préparation en vue de la mise en œuvre de l'acquis de l’Union.
 
 <!-- p. 85 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ##### Retours français au titre des programmes de la rubrique 2b
 
@@ -2354,7 +2275,6 @@ Doté d’un budget de 242 M€, le programme « Soutien à la communauté chypr
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p086-t100 pages=86 -->
 - **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2025
@@ -2435,7 +2355,6 @@ Doté d’un budget de 242 M€, le programme « Soutien à la communauté chypr
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### 2.1.3.2.1 LA FACILITE POUR LA REPRISE ET LA RESILIENCE (FRR) ET SON FINANCEMENT
 
@@ -2458,7 +2377,6 @@ L’état des décaissements par pays est régulièrement mis à jour par la Com
 [^61]: 61 https://ec.europa.eu/economy_finance/recovery-and-resilience-scoreboard/disbursements.html?lang=en
 
 <!-- p. 88 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ##### Le plan REPowerEU, un renforcement de la FRR pour accélérer la transformation du système énergétique européen
 
@@ -2477,7 +2395,6 @@ Au titre du plan REPowerEU, la France bénéficiera d’une enveloppe totale de 
 Les subventions REPowerEU contribuent au financement de deux grandes priorités : la décarbonation de l’industrie, notamment via le développement de l’hydrogène, et la rénovation énergétique des bâtiments privés et publics. L’impact de ces investissements sera renforcé par la mise en œuvre de plusieurs réformes clefs visant à accroitre l’indépendance énergétique de la France, telles que la loi d’accélération des énergies renouvelables, le plan de sobriété énergétique ou la création du Secrétariat général à la planification écologique, dont les priorités sont alignées avec les objectifs de REPowerEU.
 
 <!-- p. 89 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### Encadré n° 8 : Le Plan national de relance et de résilience (PNRR)
 
@@ -2498,7 +2415,6 @@ La rubrique 2b comprend la ligne de financement des intérêts de l’emprunt co
 Doté initialement d’un budget de 15 Md€ sur 2021-2027, les crédits prévus en 2020 ne sont pas suffisants pour couvrir la totalité du paiement des intérêts en raison du contexte inflationniste qui a conduit à une hausse des taux par rapport aux hypothèses connues en 2020. A titre d’exemple, en 2026, la ligne EURI est créditée à hauteur de 8,0 Md€ soit + 4,2 Md€ par rapport aux crédits prévus lors de la programmation initiale en 2020. En effet, alors que la Commission empruntait à des taux très faibles, voire négatifs, en 2021, elle empruntait fin juin 2026 à 3,3% sur les obligations à dix ans.
 
 <!-- p. 90 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Ce contexte de hausse des taux a conduit la Commission à proposer la création d’un « instrument EURI » dans le cadre de la révision à mi-parcours du CFP (cf. partie 1.1.2.1.) afin de financer le surcoût des intérêts de l’emprunt NGEU par rapport à la prévision initiale de 2020. A l’issue de la négociation, les chefs d’Etat et de gouvernement ont instauré, via les conclusions du Conseil européen du 1er février 2024, un mécanisme dit « en cascade » afin de financer le surcoût des intérêts. Il est constitué de 3 étapes :
 
@@ -2521,7 +2437,6 @@ En 2025, les retours français au titre de NextGenerationEU représentent 2,2 Md
 [^62]: 62 Pour mémoire, les crédits dégagés correspondent à des crédits qui ont fait l’objet d’un engagement juridique sans consommation de crédits de paiement dans le délai imparti. Il s’agit donc de recycler des crédits annulés les années précédentes.
 
 <!-- p. 91 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p091-t096 pages=91 -->
 - **Titre** : Retours français au titre de NextGenerationEU (en M€) de 2021 à 2025
@@ -2619,7 +2534,6 @@ En 2025, les retours français au titre de NextGenerationEU représentent 2,2 Md
 En 2025, la France se situe, en montant, au cinquième rang des États bénéficiaires NextGenerationEU. Elle perçoit un montant par habitant inférieur à la moyenne européenne (32,6 €/habitant).
 
 <!-- p. 92 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.1.4 RUBRIQUE 3 : RESSOURCES NATURELLES ET ENVIRONNEMENT
 
@@ -2658,7 +2572,6 @@ En plus de ces ressources allouées à la rubrique 3 par le CFP 2021-2027, 18,9 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Comparaison de la rubrique 3 du CFP 2021-2027 post-révision 2024 (CFP et NGEU) avec les programmes correspondants du CFP 2014-2020 (en M€ courants)
 
@@ -2673,7 +2586,6 @@ Les priorités du FEAMPA sont de :
 -Favoriser une pêche durable et la restauration et la conservation des ressources biologiques aquatiques ; - Encourager les activités aquacoles durables ainsi que la transformation et la commercialisation des produits de la pêche et de l’aquaculture, et contribuer ainsi à la sécurité alimentaire dans l’Union ; - Permettre une économie bleue durable dans les zones côtières, insulaires et intérieures et favoriser le développement des communautés de pêche et d’aquaculture ; - Renforcer la gouvernance internationale des océans et faire en sorte que les mers et les océans soient sûrs, sécurisés, propres et gérés de manière durable Le FEAMPA est doté de 6,0 Md€courants sur la période 2021-2027, soit une légère baisse de 2% (136 M€) par rapport à son enveloppe 2014-2020 (périmètre UE 27). 5,3 Md€, soit 88% de cette enveloppe est gérée par les Etats membres, le reste étant en gestion directe par la Commission européenne. Parmi les autres dépenses européennes en matière de pêche figure le volet externe de la PCP afin de contribuer à une exploitation durable des ressources halieutiques au niveau mondial. Ce volet couvre la participation de l’UE aux enceintes de négociation internationale de pêche ainsi que les contributions financières consenties par l’Union européenne en vertu des accords bilatéraux de pêche qui ouvrent la possibilité à des navires européens de pêcher dans les eaux territoriales de pays tiers. Par ailleurs, le budget de l’Union finance le fonctionnement de l’Agence communautaire de contrôle des pêches.
 
 <!-- p. 94 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 La France a la deuxième enveloppe préallouée du FEAMPA (567 M€, 10,7% de l’enveloppe préallouée totale), nettement derrière l’Espagne, première bénéficiaire de l’enveloppe préallouée du FEAMPA (1,1 Md€, 21,1%), et suivie de près par l’Italie (518 M€, 9,8 %) et la Pologne (512 M€, 9,6 %).
 
@@ -2696,7 +2608,6 @@ Le FTJ est mis en œuvre par les États membre sur la base de plans territoriaux
 La Pologne est le premier bénéficiaire du fonds (3,5 Md€2018, sur 2021-2027, 20 % de l’allocation), suivie de l’Allemagne (2,3 Md€2018, 12,9 %) et de la Roumanie (1,9 Md€2018, 11,1 %). La France en est le sixième bénéficiaire (937 M€2018, 5,35%).
 
 <!-- p. 95 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Retours français au titre des ressources naturelles et de l’environnement
 
@@ -2734,7 +2645,6 @@ La part que représente la PAC dans l’ensemble des dépenses de l’Union euro
 [^63]: 63 Pour plus de précisions sur la gestion de la politique agricole, voir Partie 4.2.2.
 
 <!-- p. 96 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 75,3 % des crédits de la PAC du 2021-2027 bénéficient au premier pilier (69,4 % aux paiements directs) et 24,7 % au second pilier64. A noter que NGEU a uniquement abondé le second pilier de la PAC, à hauteur de 8,1 Md€.
 
@@ -2755,7 +2665,6 @@ Le FEAGA, premier pilier de la PAC couvre majoritairement des dépenses en gesti
 [^64]: 64 Y compris NGEU. Les Etats-Membres ont la possibilité d’effectuer des transferts entre leurs allocations du premier et du second pilier de la PAC.
 
 <!-- p. 97 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 -Le programme d'options spécifiques à l'éloignement et à l'insularité (POSEI) qui soutient le secteur agricole des régions ultrapériphériques (RUP) ainsi que des programmes sectoriels répondant aux enjeux de certains secteurs (programme apicole, viticole, etc.).
 
@@ -2782,7 +2691,6 @@ Contrairement au FEAGA, les crédits FEADER font l’objet de cofinancements nat
 [^66]: 66 Sur la période 2014-2020, le processus de convergence externe des paiements directs conduit les États dont le niveau d’aide moyen par hectare est inférieur à 90% de la moyenne européenne à combler 1/3 de l’écart par rapport à ce niveau. Les enveloppes paiements directs des États membres qui ont un niveau d’aide par hectare supérieur à la moyenne sont ajustées proportionnellement.
 
 <!-- p. 98 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Les enveloppes définitives de la France après transferts entre piliers 1 et 2
 
@@ -2805,7 +2713,6 @@ Les Etats Membres ont la possibilité d’effectuer des transferts entre leurs a
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Retours français au titre de la politique agricole commune
 
@@ -2820,7 +2727,6 @@ Si la France reste le premier Etat membre bénéficiaire de la PAC, cette situat
 [^67]: 67 Sur la période 2014-2020, le processus de convergence externe des paiements directs conduit les États dont le niveau d’aide moyen par hectare est inférieur à 90% de la moyenne européenne à combler 1/3 de l’écart par rapport à ce niveau. Les enveloppes paiements directs des États membres qui ont un niveau d’aide par hectare supérieur à la moyenne sont ajustées proportionnellement.
 
 <!-- p. 100 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p100-t106 pages=100 -->
 - **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2025
@@ -2903,7 +2809,6 @@ L’appréciation des retours par pays peut être nuancée en rapportant leur vo
 L’Italie (18ème) et l’Allemagne (25ème) apparaissent moins avantagées et ont un niveau d’aide inférieur à la moyenne européenne avec respectivement, 104,8 € et 72,0 € par habitant.
 
 <!-- p. 101 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.1.5 RUBRIQUE 4 : MIGRATION ET GESTION DES FRONTIERES
 
@@ -2933,7 +2838,6 @@ La rubrique 4 bénéficie de la révision à mi-mandat du CFP, adoptée le 29 f�
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Comparaison de la rubrique 4 du CFP 2021-2027 post-révision 2024 avec les programmes correspondants du CFP 2014-2020 (M€ courants)
 
@@ -2948,7 +2852,6 @@ Le fonds asile, migration et intégration (FAMI) a pour objectif de contribuer �
 L’instrument de soutien financier à la Gestion des Frontières et à la politique des Visas (IGFV) prend la suite du volet frontière du fonds de sécurité intérieure (FSI) et se compose également d’un instrument de soutien financier relatif aux équipements de contrôle douanier. Le programme était doté de 5,7 Md€ dans le cadre du CFP 2021-2027, auxquels ont été ajoutés 1,2 Md€ supplémentaires au titre de l’article 5 du règlement CFP. Suite à la révision du CFP intervenue en février 2024, la nouvelle enveloppe s’élève dorénavant à 7,9 Md€ (+1 Md€). Ce programme s’inscrit dans le prolongement des chantiers engagés sous le CFP 2014-2020 afin de protéger les frontières de l'UE, avec la mise en place du corps européen de garde-frontières et de garde-côtes, des vérifications systématiques aux frontières, de nouveaux systèmes informatiques à grande échelle et interopérables, y compris le futur système d'entrée/sortie. L’IGFV vise également à poursuivre l'évolution continue et la modernisation de la politique des visas de l'UE, tout en renforçant la sécurité et en atténuant les risques liés à la migration irrégulière.
 
 <!-- p. 103 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Les agences décentralisées
 
@@ -2963,7 +2866,6 @@ L’Agence pour la gestion opérationnelle des systèmes d’information à gran
 [^69]: 69 Règlement (UE) 2021/2303 du Parlement européen et du Conseil du 15 décembre 2021 relatif à l’agence de l’Union européenne pour l’asile et abrogeant le règlement (UE) n°439/2010.
 
 <!-- p. 104 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### Encadré n° 9 : Le Pacte sur la migration et l’asile
 
@@ -3002,7 +2904,6 @@ de moins de 4% ;
 [^71]: 71 Ibid.
 
 <!-- p. 105 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p105-t097 pages=105 -->
 - **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2025
@@ -3051,7 +2952,6 @@ En 2025, la France se situe, en montant, au troisième rang des États bénéfic
 Compte tenu du poids important des agences au sein de cette rubrique, les premiers bénéficiaires en montant sont les pays dans lesquels sont implantées des agences ou des institutions européennes. Le classement en termes de montant par habitant traduit le même effet. Par exemple, Malte accueille l’agence de l’Union européenne pour l’Asile et l’Estonie le siège de l’agence eu-LISA.
 
 <!-- p. 106 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.1.6 RUBRIQUE 5 : SECURITE ET DEFENSE
 
@@ -3084,7 +2984,6 @@ Le montant plafond de la rubrique 5 s’élevait initialement à 14,9 Md€ cour
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Comparaison de la rubrique 5 du CFP 2021-2027 post-révision 2024 avec les programmes correspondants du CFP 2014-2020 (M€ courants)
 
@@ -3099,7 +2998,6 @@ Les agences de l’UE actives dans le domaine de la sécurité sont dotées d’
 Enfin, le programme pour renforcer la sûreté du déclassement d’installations nucléaires de l’époque soviétique dans trois États membres est doté de 1,0 Md€ sur la période 2021-2027.
 
 <!-- p. 108 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ##### Les programmes liés à la défense
 
@@ -3114,7 +3012,6 @@ d’EDIP.
 [^72]: 72 22,5 M€ du programme Espace, 22,5 M€ du programme de connectivité sécurisée de l'UE, 35 M€ du FEDef et 35 M€
 
 <!-- p. 109 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### Encadré n° 10 : L’instrument SAFE
 
@@ -3131,7 +3028,6 @@ En mars 2025, la Commission européenne a présenté le plan ReArm Europe/Readin
 Le 27 mai 2025, le Conseil a adopté le règlement 2025/1106 établissant l’instrument SAFE. Les Etats membres ont été invités à adresser une lettre d’intention à la Commission dans les deux mois après l’entrée en vigueur du règlement, afin d’indiquer leur volonté de recourir à SAFE. La France a communiqué sa manifestation d’intérêt le 29 juillet 2025 à la Commission européenne. Sur la base de toutes les déclarations d’intérêt transmises par les Etats membres, la Commission européenne a communiqué une ventilation indicative de l’enveloppe à hauteur de 130 Md€. La part accordée à la France, selon la ventilation indicative, s'élevait à 16,2 Md€. Le 25 mars 2026, la Commission européenne a approuvé le plan d'investissement français, pour un montant de prêt plafonné à 15,1 Md€. Le Conseil a adopté la décision d'exécution correspondante le 10 avril 2026, rendant ce financement disponible. L'accord de prêt entre la France et la Commission européenne a ensuite été signé le 17 juin 2026. Il permet le versement d'un préfinancement d'environ 2,3 Md€, le solde étant versé par tranches successives au fur et à mesure de la mise en œuvre du plan.
 
 <!-- p. 110 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ##### Retours français au titre des politiques sécurité et défense
 
@@ -3165,7 +3061,6 @@ Les taux de retour les plus favorables proviennent du cluster défense (taux de 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p111-t097 pages=111 -->
 - **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2025
@@ -3246,7 +3141,6 @@ Les taux de retour les plus favorables proviennent du cluster défense (taux de 
 En 2025, la France maintient son rang en tant que premier État bénéficiaire des politiques de sécurité et de défense en volume. Elle perçoit un montant par habitant supérieur à la moyenne européenne (4,5 €/habitant contre 3,8 €/habitant pour la moyenne européenne).
 
 <!-- p. 112 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.1.7 RUBRIQUE 6 : VOISINAGE ET MONDE Enjeux budgétaires
 
@@ -3278,7 +3172,6 @@ La révision du CFP adoptée le 29 février 2024 prévoit un renforcement de +7,
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Comparaison de la rubrique 6 du CFP 2021-2027 post-révision 2024 avec les programmes correspondants du CFP 2014-2020 (M€ courants)
 
@@ -3293,7 +3186,6 @@ L’instrument de voisinage, de développement et de coopération internationale
 L’enveloppe financière de l’instrument NDICI bénéficie d’une augmentation nette de 300 M€ pour la période 2024-2027, à la suite de la révision du CFP. Sur 4,5 Md€ de redéploiements internes pour financer les priorités identifiées dans la révision du CFP, 3,9 Md€ reposent sur la programmation 2024-2027 de l’instrument NDICI :
 
 <!-- p. 114 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 -1,9 Md€ est libéré par le transfert vers la Facilité Ukraine des coûts liés aux instruments issus des engagements pris vis-à-vis de l’Ukraine en 2022 (provisionnements et charge d’intérêt) ; - 2 Md€ sont redéployés sur la plupart des lignes opérationnelles du programme NDICI. Ces lignes pourront néanmoins bénéficier de la reconstitution de crédits dégagés au cours de l’exécution, conformément à l’article 30 du l’acte de base du programme.
 
@@ -3312,7 +3204,6 @@ L’Union a également adopté le 18 mars 2025 la facilité de réforme et de cr
 [^73]: 73 L’article 41 du TUE dispose notamment que : « Les dépenses opérationnelles entraînées par la mise en œuvre [de la PESC] sont également à la charge du budget de l'Union, à l'exception des dépenses afférentes à des opérations ayant des implications militaires ou dans le domaine de la défense et des cas où le Conseil en décide autrement à l'unanimité. Quand une dépense n'est pas mise à la charge du budget de l'Union, elle est à la charge des États membres selon la clé du produit national brut, à moins que le Conseil, statuant à l'unanimité, n'en décide autrement. Pour ce qui est des dépenses afférentes à des opérations ayant des implications militaires ou dans le domaine de la défense, les États membres dont les représentants au Conseil ont fait une déclaration formelle au titre de l'article 31, paragraphe 1, deuxième alinéa, ne sont pas tenus de contribuer à leur financement. ». Dans le CFP 2021-2027, le financement des dépenses militaires de la PESC passe ainsi par la Facilité européenne de paix (FEP), placé hors du budget de l’UE et résultant de la fusion du mécanisme « Athéna » et de la Facilité africaine de paix (FAP).
 
 <!-- p. 115 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 La poursuite de la coopération avec les pays et territoires d’outre-mer (PTOM) des États membres de l’UE, y compris le Groenland, est pourvue d’un budget de 0,5 Md€ visant à promouvoir leur développement économique et social.
 
@@ -3335,12 +3226,10 @@ A la suite des conclusions du Conseil européen des 30 et 31 mai 2022, l’Union
 [^74]: 74 L’article 22 du règlement (UE) 2015/323 du Conseil du 2 mars 2015 portant règlement financier applicable au 11e Fonds européen de développement dispose que « les appels de contributions utilisent d'abord les montants prévus dans les Fonds européens de développement antérieurs, les uns après les autres ». L’intégralité des contributions correspondant aux 10e FED a été appelée au cours de l’année 2017. C’est à cette date que les contributions nationales ont commencé à être appelées en utilisant la clé du 11 e FED.
 
 <!-- p. 116 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 -Renforcement des capacités productives et de la résilience agroalimentaire (336,5 M€) ; - Assistance humanitaire (145 M€) ; - Soutien macro-économique (100 M€) ; - Dépenses administratives et d’appui de la Commission (18 M€).
 
 <!-- p. 117 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.1.8 RUBRIQUE 7 : ADMINISTRATION
 
@@ -3367,7 +3256,6 @@ Compte tenu des enjeux budgétaires significatifs de cette rubrique, le Conseil 
 En 2027, les dépenses administratives (13,7 Md€ en crédits d’engagements et en crédits de paiement) devraient représenter 7 % du budget total en crédits d’engagements et 6 % en crédits de paiements. Hors pensions (23 % des crédits), la Commission représente 34% des dépenses administratives, le Parlement 19 %, les autres institutions 16 % et le Conseil 6 %.
 
 <!-- p. 118 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Structure des dépenses administratives et poids relatifs des institutions européennes dans le projet de budget annuel pour 2027
 
@@ -3376,7 +3264,6 @@ Source : Commission européenne, Annexe du projet de budget pour 2027
 La rubrique 7 du CFP 2021-2027 ne retrace pas la totalité des dépenses administratives de l’UE. En effet, les agences, ainsi que les autres organismes européens disposant de la personnalité juridique, les entreprises communes et les agences exécutives, reçoivent des subventions du budget européen retracées dans les rubriques concernées par les politiques qu’elles mettent en œuvre. Leurs budgets et effectifs sont néanmoins présentés dans cette partie du présent document. Les dépenses d’assistance technique des programmes opérationnels apparaissent également dans la rubrique concernée.
 
 <!-- p. 119 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### 2.1.8.1 EVOLUTION DES EFFECTIFS
 
@@ -3412,7 +3299,6 @@ En juillet 2022, le Conseil a sollicité la Commission, conformément à l’art
 Lors des négociations budgétaires pour le projet de budget 2027, le Conseil a défendu un strict respect des conclusions du Conseil européen du 21 juillet 2020 s’agissant de la maîtrise des dépenses administratives. Ainsi, dès le 17 février 2026, dans ses orientations pour le projet de budget pour 2027 publiées en amont de la présentation de la Commission de son projet de budget pour 2027, le Conseil a réaffirmé le principe selon lequel toutes les institutions de l'Union devront adopter une approche globale et ciblée visant à stabiliser les effectifs et à réduire les dépenses administratives. Le Conseil a demandé à ce que des mesures communes soient prises pour maîtriser cette rubrique.
 
 <!-- p. 120 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Le Conseil, dans sa déclaration de septembre 2026 annexée à sa position sur le projet de budget 2027, regrette, comme l’année précédente, que la Commission n'ait pas tenu compte du signal clair envoyé par les chefs d'État et de gouvernement lors de la réunion du Conseil européen de février 2024, qui soulignait la nécessité de limiter la hausse des dépenses administratives. Se référant au paragraphe 130 des conclusions du Conseil européen de juillet 2020, toutes les institutions, organes et agences de l'UE, ainsi que leurs administrations ont été invitées à optimiser les ressources en personnel au niveau de 2020 et à rechercher des gains d'efficacité dans les dépenses non salariales. Par conséquent, le Conseil engage vivement toutes les institutions à mieux contrôler et gérer les dépenses administratives et à rechercher des gains d'efficacité.
 
@@ -3429,7 +3315,6 @@ Dotée de 17,6 Md€courants dans le CFP 2021-2027, le budget des agences décen
 [^75]: 75 L’office communautaire des variétés végétales (Angers), l’Agence ferroviaire européenne (Lille) et l’Autorité européenne des marchés financiers (Paris) sont localisés en France. Suite au retrait du Royaume-Uni, l’Autorité bancaire européenne est localisée à Paris.
 
 <!-- p. 121 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p121-t099 pages=121 -->
 - **Titre** : Ventilation annuelle des crédits des agences décentralisées (CE, en M€ courant)
@@ -3465,7 +3350,6 @@ Dotée de 17,6 Md€courants dans le CFP 2021-2027, le budget des agences décen
 Source : Commission européenne
 
 <!-- p. 122 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ##### Les agences exécutives
 
@@ -3482,14 +3366,12 @@ Les entreprises communes sont des organismes européens, créés sur la base de 
 Certaines de ces entreprises communes sont chargées de mettre en œuvre des initiatives technologiques conjointes (ITC), qui sont des partenariats public-privé européens destinés à mener des projets de recherche et développement associant recherche et industrie.
 
 <!-- p. 123 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Pour la programmation 2021-2027 les 12 entreprises communes suivantes ont été mises en place :
 
 -L’Innovative Health Initiative destinée à créer un écosystème de recherche et d'innovation dans le domaine de la santé à l'échelle de l'UE pour faciliter la traduction des connaissances scientifiques en innovations tangibles. - Global Health EDCTP3 pour renforcer les capacités de recherche sur la lutte contre les maladies infectieuses émergentes en Afrique subsaharienne et dans le monde ; - Chips, anciennement Key Digital Technologies pour appuyer la transition numérique des secteurs économiques concernés par le Green Deal européen ainsi qu'à soutenir la recherche et l'innovation vers la prochaine génération de microprocesseurs, et contribuer à renforcer la compétitivité et la souveraineté technologique de l'Europe technologique de l'Europe. Dans le cadre du European Chips Act, la Commission a proposé le 8 février 2022 que l'entreprise commune Chips intensifie ses efforts pour combiner les moyens financiers et techniques qui sont essentiels pour maîtriser l'accélération du rythme de l'innovation dans le domaine des semi-conducteurs, générer d'importantes retombées pour la société et partager la prise de risque en fédérant les stratégies et les investissements au service d'un intérêt européen commun ; - Smart Networks and Services pour soutenir la souveraineté technologique des réseaux et services intelligents en ligne avec la nouvelle stratégie industrielle pour l'Europe ; - Single European Sky ATM Research 3 dont le but est d’accélérer la transformation technologique de la gestion du trafic aérien en Europe ; - Clean Aviation qui travaille sur le développement de la prochaine génération d’avions à faible émission de carbone ; - Europe’s Rail qui vise à accélérer le développement et le déploiement de technologies innovantes, notamment numériques et d'automatisation, pour transformer radicalement le système ferroviaire et atteindre les objectifs du Green Deal européen ; - Clean Hydrogen pour accélérer le développement et le déploiement d'une chaîne de valeur européenne pour les technologies de l'hydrogène propre ; - Circular Bio-based Europe pour développer et étendre l'approvisionnement durable et la conversion de la biomasse en produits biosourcés ; - Euro HPC pour accompagner le développement des technologies de calcul et d'infrastructure de données ; - Le European Cybersecurity Industrial,Technology and Research Competence Centre (ECCC) pour stimuler l’écosystème européen en matière de cybersécurité. - Fusion4Energy (F4E) pour la mise en œuvre d'un accord international sur le développement de l'énergie de fusion, créé dans le cadre du traité Euratom. Outre ces entreprises communes, a été créé en mars 2008, sur la base de l’article 173 du TFUE, l’Institut européen d’innovation et de technologie (EIT). Cet organisme, doté de la personnalité juridique et recevant une contribution du budget de l’UE, a pour objectif principal de contribuer à une croissance économique et une compétitivité européennes durables grâce au développement de la capacité d’innovation de l’Union et des États membres, en favorisant l’intégration du « triangle de la connaissance » (enseignement supérieur, recherche et innovation). L’EIT sélectionne et finance notamment des « communautés de la connaissance et de l’innovation », regroupant des établissements d’enseignement supérieur, des instituts de recherche, des entreprises et d’autres parties prenantes.
 
 <!-- p. 124 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 #### 2.2 LES INSTRUMENTS SPECIAUX ET EXTRABUDGETAIRES
 
@@ -3518,7 +3400,6 @@ L’accord du 16 décembre 2020 sur le CFP 2021-2027 a simplifié l’architectu
 -La Réserve de solidarité et d’aide d’urgence résulte de la fusion de deux instruments spéciaux du CFP 2014-2020, la Réserve pour aides d’urgence (RAU) et le Fonds de solidarité de l’Union européenne (FSUE). Dans le CFP 2021-2027, cet instrument était doté d’une enveloppe annuelle de 1 200 M€2018, soit une dotation totale de 9,5 Md€courants sur la période. Cet instrument vise à permettre l'octroi d'une aide financière en cas de catastrophe majeure survenant sur le territoire d’un État membre ou d’un pays candidat, ainsi qu’à répondre rapidement à des besoins d’aide des Etats membres ou de pays tiers spécifiques, en priorité pour des actions à caractère d’urgence et les crises humanitaires. Compte tenu des catastrophes naturelles qui se sont produites sur le territoire européen et des catastrophes naturelles et des crises humanitaires dans les pays tiers, et afin d'éviter des priorités concurrentes, les chefs d’Etat et de gouvernement ont décidé à l’occasion de la révision du CFP (i) de scinder à nouveau la réserve de solidarité et d'aide d'urgence pour traiter de manière distincte les volets interne et externe de l’instrument et (ii) de rehausser le plafond pluriannuel de l’instrument de 1,5 Md€ pour 2024-2027 (soit +375 M€/an). - Le Fonds européen d’ajustement à la mondialisation (FEAM) était doté dans le CFP 2021-2027 d’une enveloppe annuelle de 186 M€2018, soit une dotation totale de 1,5 Md€courants sur la période. Conformément au règlement du 20 décembre 2006 portant création de ce fonds76, le FEAM a pour objet d’apporter « une contribution financière lorsque des modifications majeures de la structure du commerce mondial conduisent à une perturbation économique grave, notamment une hausse substantielle des importations dans l’Union européenne, ou un recul rapide de la part de marché de l’Union européenne dans un secteur donné ou une délocalisation vers des pays tiers », ayant pour conséquence des licenciements dans une entreprise d’un État membre. Compte tenu du besoin de financement des priorités identifiées dans le cadre de la révision à mi-parcours et du niveau de mobilisation annuelle de l’instrument, de l’ordre de 20 à 30 M€, l’accord de février 2024 sur la révision du CFP prévoit que le montant annuel alloué au FEAM est ramené à 30 M€2018 à partir de 2024.
 
 <!-- p. 125 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Ces instruments sont complétés par deux instruments spéciaux non thématiques :
 
@@ -3531,7 +3412,6 @@ Pour faire face aux conséquences économiques du Brexit, le Conseil européen d
 [^76]: 76 Règlement (CE) n° 1927/2006 du Parlement européen et du Conseil du 20 décembre 2006 portant création du Fonds européen d'ajustement à la mondialisation.
 
 <!-- p. 126 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 La part de chaque État membre est déterminée en fonction de trois critères principaux : la valeur des poissons capturés dans la zone économique exclusive du Royaume Uni, l'importance du commerce avec le Royaume Uni et l’importance des relations de voisinage pour les régions frontalières maritimes avec le Royaume-Uni et leurs communautés.
 
@@ -3575,7 +3455,6 @@ L’accord prévoit un champ d’éligibilité des dépenses particulièrement �
 Les Etats membres doivent par ailleurs flécher 7 % de leur enveloppe totale vers le soutien à la pêche et aux communautés côtières, ce qui correspond pour la France à un montant minimum de 47,5 M€2018 (51,5 M€courants).
 
 <!-- p. 127 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 La période d’éligibilité s’étend du 1er janvier 2020 au 31 décembre 2023. Le versement des fonds devait initialement se faire en deux étapes : un préfinancement de 80% de l’enveloppe française décaissé en trois tranches (228 M€ au titre de 2021 et 175 M€ au titre de 2022 reçus en avril 2022 et 177 M€ attendus en 2023) et un versement du solde de 148 M€ en 2025 sous réserve du montant des dépenses éligibles présentées à la Commission et de l’évaluation du rapport de mise en œuvre qui a été remis en 202477.
 
@@ -3592,7 +3471,6 @@ Cet instrument n’est mobilisé qu’à partir de l’étape 3 du mécanisme «
 [^77]: 77 Pour garantir la bonne mise en œuvre de cet instrument, l’Agence nationale de la cohésion des territoires (ANCT) a été désignée autorité de gestion.
 
 <!-- p. 128 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.2.2 LES GARANTIES PORTEES PAR LE BUDGET DE L’UNION
 
@@ -3617,7 +3495,6 @@ o Principalement, le financement par la Banque européenne d’investissement d�
 [^81]: 81 Le mandat extérieur de la BEI, par lequel celle-ci voit ses financements à l’extérieur de l’UE garantis à hauteur de 65 % par le FGAE, a été défini par la décision n° 466/2014/UE du Parlement européen et du Conseil du 16 avril 2014. Il ne couvre pas toute l’activité de la BEI
 
 <!-- p. 129 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 o Le financement d’investissements dans les pays d’Afrique et du voisinage européen couverts par le fonds européen de garantie pour le développement durable (FEDD) ; o Et les prêts Euratom.
 
@@ -3652,7 +3529,6 @@ Conformément à l’article 210 du règlement financier (règlement (UE, Eurato
 hors UE. En effet, pour les pays ACP (Afrique, Caraïbes, Pacifique), la BEI intervient en co-financement de la Facilité d’investissement de Cotonou, sur ses ressources propres avec la garantie des États membres de l’UE., donc, sans impliquer le FGAE ni le budget de l’UE
 
 <!-- p. 130 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.2.3 LA FACILITE EUROPEENNE DE PAIX
 
@@ -3673,7 +3549,6 @@ A ce jour, la Commission et le SEAE n’ont pas publié leur proposition de déc
 [^84]: 84 COM(2025) 570 final “A dynamic EU Budget for the priorities of the future - The Multiannual Financial Framework 2028-2034”, 16 juillet 2025
 
 <!-- p. 131 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ### 2.2.4 LES FONDS FINANCES PAR LES RECETTES DU SYSTEME D’ECHANGE DE
 
@@ -3692,7 +3567,6 @@ En 2022, la Facilité pour la relance et la résilience a été révisée afin d
 Les négociations sont en cours sur l’ETS post-2030. La proposition de la Commission de révision de la Directive 2003/87/EC et de la Décision (UE) 2015/1814 publiée le 17 juillet 2026 prévoit notamment de flécher 200 millions de quotas issus de la suppression des quotas gratuits pour le fonds d’innovation, soit une baisse des quotas alloués par rapport à 2020-2030 (450 millions). Cette réduction s’explique par la création, en parallèle, de nouveaux instruments de financement de la décarbonation. La Commission propose notamment la création d’une « Banque de la décarbonation » dotée de 800 millions de quotas, dont 400 millions (soit environ 30 Md€ selon la Commission) au titre d’un « Investment booster » qui serait mis en place dès 2028. Cette Banque de la décarbonation aurait vocation à accélérer la décarbonation industrielle de l’UE, en finançant le passage à l’échelle et la commercialisation de technologies de décarbonation dans les industries à forte intensité énergétique.
 
 <!-- p. 132 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ###### Estimation des retours par État membre en valeur absolue et en valeur relative sur la période
 
@@ -3739,7 +3613,6 @@ Les négociations sont en cours sur l’ETS post-2030. La proposition de la Comm
 Sur la période 2021-2026, la France se situe, en montant, au premier rang des États bénéficiaires du fonds d’innovation (2,2 Md€ soit 13,4%). 11ème bénéficiaire en termes de retours par habitant, la France perçoit un montant par habitant inférieur mais proche de la moyenne européenne (31,5 €/habitant en France contre 32,7 €/habitant pour la moyenne européenne, le premier bénéficiaire par habitant est la Belgique avec 146,3 €/habitant).
 
 <!-- p. 133 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 ##### Le fonds de modernisation
 
@@ -3768,7 +3641,6 @@ Après 2030, la proposition de la Commission de révision de la directive ETS en
 Enfin, la Commission propose d’intégrer dans le cadre du fonds de modernisation les 10% de quotas d’enchères réalloués aux 16 États-membres les moins développés de l’UE.
 
 <!-- p. 134 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Le fonds de modernisation fonctionne sous la responsabilité de la banque européenne d’investissement (BEI) via un comité d’investissement composé de représentants des Etats membres, ainsi que d’un représentant de la BEI et de la Commission. Ne relevant pas du budget de l’UE et ne suivant pas les règles du règlement financier, la Cour des comptes européenne et le Parlement européen n’ont aucun droit d’audit.
 
@@ -3787,7 +3659,6 @@ Sur le modèle de la Facilité pour la relance et la résilience (FRR), chaque E
 La France devrait bénéficier d’une enveloppe maximale de crédits UE de 7,3 Md€courants sur 2026-2032 (soit 11,19 % de l’enveloppe totale). Les Etats membres complète le financement de leur PSC par une contribution d’au moins 25 % aux coûts totaux estimés dans leurs PSC.
 
 <!-- p. 135 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 <!-- tableau id=p135-t071 pages=135 -->
 | M€ courants | Part en % du total UE | Enveloppe maximale de crédits UE pour financer les PSC |
@@ -3829,7 +3700,6 @@ En cas de report de la mise en œuvre de l’ETS2à 2028 (possibilité prévue p
 Le fonds sera financé par des recettes générées par le SEQE (ETS 1) la première année puis par des recettes générées par le SEQE 2 pour les années suivantes. La proposition de la Commission en vue du prochain CFP 2028-2034 intègre le FSC au sein des plans de partenariats nationaux et régionaux (PPNR) présentés dans la partie 1.1.3.1.
 
 <!-- p. 136 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 #### 2.3 SOUTIEN DE L’UNION EUROPEENNE A L’UKRAINE
 
@@ -3856,7 +3726,6 @@ En application de la décision PESC du Conseil 2024/2760 du 24 octobre 2024, cet
 [^88]: 88 La décision d’exécution du Conseil 2024/2760/PESC du 24 octobre 2024 a modifié l’article 1er bis, paragraphe 11, premier alinéa, de la décision 2014/512/PESC du 31 juillet 2014 pour prévoir que 95% des revenus d’aubaine sont utilisés pour financer des programmes de l’Union. En parallèle, l’annexe XL1 du règlement (UE) n°833/2014 a été modifiée pour prévoir que les montants ainsi transférés au budget de l’Union sont alloués au mécanisme de coopération pour les prêts à l’Ukraine établi par le règlement 2024/2773, qui apporte à l’Ukraine un soutien non remboursable en vue de l’aider à rembourser le prêt AMF mis à disposition en application de ce même règlement.
 
 <!-- p. 137 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Au plan humanitaire, au 31 décembre 2025, l'UE a alloué 1 170 M€ d'aide humanitaire pour aider les civils touchés par la guerre via le programme HUMA de la rubrique 6 (« Voisinage et monde »)89.
 
@@ -3877,7 +3746,6 @@ Les ressources maximales pour la mise en œuvre de la facilité s'élèvent à 5
 [^90]: 90 Idem
 
 <!-- p. 138 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 Le « plan Ukraine » présenté le 20 mars 2024 expose la reconstruction, la modernisation et les réformes que l’Ukraine entend entreprendre dans le cadre de son processus d'adhésion à l'UE. Le 14 mai 2024, le Conseil a rendu une évaluation positive du plan, dont les réformes et investissements définis sous forme d’étapes qualitatives et quantitatives, déterminent les versements du pilier 1 à l’Ukraine. Sur 38,3 Md€ de fonds disponibles sous le pilier I, près de 27 Md€ ont déjà été versés à l’Ukraine à la fin 2025, en application du financement relai (6 Md€), du préfinancement (1,9 Md€) et des six premières demandes de paiement (18,9 Md€ dont 3,6 Md€ sous forme de subventions).
 
@@ -3894,7 +3762,6 @@ Après une période de blocage par la Hongrie, la révision à l’unanimité de
 Le 23 avril 2026, le Conseil a également adopté une décision d’exécution 2026/919 portant approbation d’une assistance à l’Ukraine pour la mise en œuvre de la stratégie de financement ukrainienne. Cette stratégie, présentée par l’Ukraine le 24 mars 2026, prévoit une répartition égale de l’enveloppe de prêt de 90 Md€ entre 2026 et 2027. La décision d’exécution 2026/919 approuve donc la mise à disposition d’une première enveloppe de 45 Md€ pour la période allant jusqu’au 31 décembre 2026. Cette enveloppe se décompose comme suit :
 
 <!-- p. 139 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 - 8,35 Md€ pour une assistance budgétaire sous la forme d’un prêt supplémentaire dans le cadre de la Facilité Ukraine ;
 
@@ -3921,7 +3788,6 @@ Compte-tenu de l’absence de moyens prévus dans le budget de l’UE permettant
 [^91]: 91 A savoir : levée de fonds par la Commission européenne, prêts à l’Ukraine adossés aux fonds levés par la Commission européenne, provisionnement du montant de l’AMF d’urgence de 1,2 Md€ à hauteur de 9% reposant sur le budget de l’UE, plus précisément au sein du Fonds commun de provisionnement – FCP.
 
 <!-- p. 140 -->
-<!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
 
 L’assistance macrofinancière + (« AMF+ ») d’un montant maximal de 18 Md€ sous forme de prêt, mis à disposition en application du règlement (UE 2022/2463 du Parlement européen et du Conseil) était l’instrument de soutien central de l’UE à l’Ukraine pour 2023. Son objectif est de contribuer à combler le déficit de financement de l’Ukraine en 2023, notamment en apportant, en temps utile et d’une manière prévisible, continue et ordonnée, un soutien financier à court terme, assorti de conditions très favorables, au budget de l’État de l’Ukraine, et d’apporter un soutien initial à la reconstruction d’après-guerre, s’il y a lieu, en vue d’accompagner l’Ukraine sur sa trajectoire d’intégration européenne. Les prêts issus de l’AMF+ font l’objet d’un versement à hauteur de 1,5 Md€ chaque mois de l’année 2023.  L’AMF+ en faveur de l’Ukraine est financée par le dispositif unique d'émission de titres de créance à court terme de l'UE et d'obligations de l'UE, conformément à l’approche unifiée en matière de financement adoptée en fin d’année 2022.
 
@@ -3936,7 +3802,6 @@ Enfin, le prêt de soutien à l’Ukraine (« Ukraine support loan ») d’un mo
 [^92]: 92 Il convient de noter que compte tenu de la complexité et de l’urgence associées à la mise en œuvre de l’AMF exceptionnelle de l’UE, le premier volet de 1 Md€ décaissé début août a été pris en charge de façon anticipée en recourant uniquement aux moyens déjà présents sur le budget de l’UE.
 
 <!-- p. 141 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 # PARTIE 3. EVOLUTION DU BUDGET DE L’UNION ET DU
 
@@ -3947,7 +3812,6 @@ Enfin, le prêt de soutien à l’Ukraine (« Ukraine support loan ») d’un mo
 141
 
 <!-- p. 142 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ### 3.1 ÉVOLUTION PLURIANNUELLE DU BUDGET DE L’UNION EUROPEENNE 3.1.1 EVOLUTION DES DEPENSES DU BUDGET DE L’UNION EUROPEENNE
 
@@ -3972,7 +3836,6 @@ Source : Direction du budget sur la base des données communiquées par la Commi
 [^95]: 95 Sur la base du projet de budget rectificatif n°2/2026.
 
 <!-- p. 143 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 En revanche, la ventilation des paiements par rubrique a davantage varié au cours de la période 2021-2026. La part des paiements consacrés aux fonds structurels a nettement reculé en 2024 et 2025, en particulier pour la politique de cohésion, en raison des retards de déploiement de la programmation 2021-2027 : la rubrique 2a ne représentait que 18 % des CP en 2024 et 22 % en 2025, alors qu’elle s’élevait encore à 30 % en 2023 et 34 % en 2022. L’année 2026 marque un rattrapage significatif des paiements au titre de la politique de cohésion, la rubrique 2a représentant à elle seule près de 32% des crédits des paiements.
 
@@ -3981,7 +3844,6 @@ En revanche, la ventilation des paiements par rubrique a davantage varié au cou
 Source : Direction du budget sur la base des données communiquées par la Commission européenne (comptes annuels 2021-2025 ; budget rectificatif n°2/2026).
 
 <!-- p. 144 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ### 3.1.2 STRUCTURE ET EVOLUTION DES RESSOURCES DE L’UNION EUROPEENNE
 
@@ -3996,7 +3858,6 @@ Source : Commission, projet de budget 2027.
 Sur le long terme, la diminution de la part des ressources propres traditionnelles et de celle de la ressource TVA au profit de la contribution RNB constitue une tendance de fond. L’introduction, en 2021, de la ressource plastique par la nouvelle DRP n’a pas infléchi cette dynamique, et son assiette est appelée à se réduire en raison de la diminution attendue des emballages plastiques non recyclés. Sa part dans les recettes du budget de l’Union tend à décroître depuis 2024.
 
 <!-- p. 145 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 <!-- tableau id=p145-t118 pages=145 -->
 - **Titre** : Évolution des recettes du budget de l’Union européenne entre 2000 et 2026
@@ -4025,7 +3886,6 @@ Sur le long terme, la diminution de la part des ressources propres traditionnell
 Sources : Commission, comptes consolidés 2025 ; prévisions 2026* annexées au budget rectificatif n°2/2026.
 
 <!-- p. 146 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ##### Contribution des États membres au financement du budget de l’UE
 
@@ -4069,7 +3929,6 @@ Sources : Commission, comptes consolidés 2025 ; prévisions 2026* annexées au 
 En 2026, l’Allemagne reste le premier contributeur en volume au budget de l’Union, suivie par la France et l’Italie. Depuis 2021, la part de contribution des États bénéficiant de « rabais forfaitaires » a tendance à se stabiliser alors que celle des États premiers bénéficiaires des crédits européens augmente légèrement (Espagne, Pologne, Roumanie). La clé de contribution de la France, quant à elle, poursuit la baisse amorcée depuis 2023, passant de 17,4 % cette année-là à 16,2 % en 2026, après avoir connu une progression continue de 15,3 % en 2017 à 17,8 % en 2021 sous l’effet notamment du Brexit.
 
 <!-- p. 147 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 <!-- tableau id=p147-t133 pages=147 -->
 - **Titre** : Part relative de la contribution de chaque État membre dans le financement du budget de l'Union (en %)
@@ -4119,7 +3978,6 @@ Avant la crise de la Covid-19, la Commission utilisait principalement cette poss
 Pour la première fois avec la mise en œuvre de NextGenerationEU en 2021, des opérations d’emprunt constituent des recettes du budget de l’UE. Il s’agit de recettes affectées externes, finançant uniquement le plan de relance. L’émission de dette commune par la Commission est rendue possible par une garantie supplémentaire des États membres prenant la forme d’un rehaussement temporaire et ciblé du plafond ressources propres de 0,6 point de pourcentage inscrit dans la décision ressources propres (UE, Euratom) 2020/2053 du 14 décembre 2020. Cette dernière est entrée en vigueur le 1er juin 2021, après ratification par les 27 États membres.
 
 <!-- p. 148 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 Pour rendre l’emprunt possible, une modification de la DRP a été nécessaire afin d’augmenter la marge disponible (« headroom ») entre le plafond des ressources propres du budget à long terme (le montant maximal de fonds que l’Union peut demander aux États membres pour financer ses dépenses) et les dépenses réelles. Cette marge de manœuvre plus importante, utilisée comme garantie, doit permettre à la Commission de lever des fonds sur les marchés. Ces fonds, bénéficiant de la notation de crédit élevée de l’UE et de son taux d’emprunt relativement bas, viennent alimenter la part de « subventions » et de « prêts » (prêts aux États membres qui en auraient besoin dans le cadre de la FRR aux conditions de l’émission initiale) du plan de relance NextGenerationEU. La Commission a la possibilité d’emprunter jusqu’en 2026 un montant maximal de 750 Md€2018, dont 390 Md€2018 de subventions. Elle emprunte chaque année en fonction des prévisions de décaissement de la Facilité pour la relance et la résilience ainsi que des crédits NGEU abondant des programmes du budget UE.
 
@@ -4132,7 +3990,6 @@ En décembre 2022, dans le cadre du soutien à l’Ukraine via l’assistance ma
 Chaque année, la Commission adopte une décision d’exécution annuelle d'emprunt qui fixe un plafond maximal pour les opérations d'emprunt permettant de planifier sur une période d'un an. Cette décision fixe également une fourchette des montants maximaux d'émission des financements à long et à court terme, la durée moyenne des financements à long terme de l'UE et limite le montant que la Commission peut émettre en une seule transaction. La Commission adopte également un plan de financement semestriel qui prévoit les emprunts pour les six mois à venir, dans les limites de la décision annuelle d'emprunt. Grâce à ses plans de financement, la Commission gère les attentes du marché et s'assure qu'elle peut lever les fonds nécessaires pour couvrir les besoins de paiement correspondants. Pour garantir la prévisibilité, la Commission communique régulièrement les éléments clés du plan de financement aux acteurs du marché. En particulier, la Commission publie régulièrement les montants ciblés à émettre (EU Bonds), le nombre et le calendrier des transactions syndiquées prévues ainsi que les dates d'adjudication prévues pour les émissions d'obligations et de bons de l'UE.
 
 <!-- p. 149 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 #### 3.2 ÉVOLUTION PLURIANNUELLE DE LA CONTRIBUTION FRANÇAISE ET DE
 
@@ -4184,7 +4041,6 @@ Le montant de la contribution française au profit de l’Union européenne, con
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 Depuis 2010, les ressources propres traditionnelles (droits de douane et cotisation sucre et isoglucose) ne sont plus intégrées au périmètre du PSR-UE. Désormais, le PSR-UE comprend uniquement les ressources TVA, RNB, plastique, les rabais forfaitaires et les autres versements (corrections, opt-out). Avant 2010, le PSR-UE intégrait les RPT ; son périmètre correspondait donc à celui de la contribution brute. La contribution nette est égale à la contribution brute diminuée des frais de perception reversés sous forme de recettes non fiscales au budget de l’État. N.B. : les versements exceptionnels de 2016 à 2019 correspondent au paiement de la part française de la première tranche de la facilité en faveur des réfugiés en Turquie.
 
@@ -4199,7 +4055,6 @@ La part de la ressource RNB, y compris le financement des rabais forfaitaires, d
 Source : Direction du budget ; N.B. : les ressources propres traditionnelles (RPT) versées au budget de l’UE correspondent aux droits de douanes et aux cotisations sucre et isoglucose nettes des frais d’assiette et de perception.
 
 <!-- p. 151 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 L’évolution de la contribution française au budget de l’Union (c’est-à-dire le prélèvement sur recettes au profit de l’Union européenne et les ressources propres traditionnelles (RPT) nettes des frais d’assiette et de perception) dans les recettes fiscales nettes de l’État a logiquement suivi celle du budget européen dans le PNB/RNB des États membres :
 
@@ -4220,7 +4075,6 @@ L’évolution de la contribution française au budget de l’Union (c’est-à-
 Source : Direction du budget ; estimations pour 2026 (LFI) et 2027 (PLF). Présentation sur base de la contribution totale nette dont la définition est précisée supra. NB : La loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques modifie la définition des dépenses et recettes nettes. Celles-ci correspondent désormais aux dépenses budgétaires brutes et recettes fiscales brutes, minorées des remboursements et dégrèvements d’impôts d’Etat. A partir de 2023, les chiffres prennent en compte cette nouvelle définition.
 
 <!-- p. 152 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ### 3.2.2 BUDGETISATION DU PRELEVEMENT SUR RECETTES AU PROFIT DE L’UE (PSR-UE)
 
@@ -4287,7 +4141,6 @@ Source : Direction du budget
 [^96]: 96 L’appel de fonds est le document mensuel par lequel la Commission demande aux États membres la mise à disposition des ressources TVA (y.c financement de la correction britannique jusqu’en 2020), plastique et RNB (y compris les rabais forfaitaires) pour le mois correspondant.
 
 <!-- p. 153 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Les hypothèses utilisées pour le PLF
 
@@ -4306,7 +4159,6 @@ Les hypothèses du CCRP de l’année n-1 font également chaque année l’obje
 Les actualisations des bases pour 2026 ont été présentées lors du CCRP de mai 2026 et ont été intégrées dans le projet de budget rectificatif n° 2 présenté par la Commission le 9 juin 2026. Ce même CCRP a fourni les données utilisées pour l’estimation du PSR-UE présentée dans le cadre du projet de loi de finances (PLF) pour 2027 pour la ressource RNB, la ressource TVA, la ressource plastique et pour les ressources propres traditionnelles.
 
 <!-- p. 154 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Le mécanisme du solde reporté
 
@@ -4327,7 +4179,6 @@ Afin d’améliorer la prévisibilité des contributions nationales, ces correct
 [^98]: 98 Règlement (UE, Euratom) n° 609/2014 relatif aux modalités et à la procédure de mise à disposition des ressources propres traditionnelles, de la ressource propre fondée sur la TVA et de la ressource propre fondée sur le RNB.
 
 <!-- p. 155 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 À noter que l’ensemble des facteurs présentés ci-dessus (solde reporté, variation des exécutions en dépenses en ce qui concerne les engagements du cadre 2014-2020, variation des agrégats qui déterminent le volet recettes) ont un impact sur le montant de contribution britannique au titre de l’accord de retrait entré en vigueur le 31 janvier 2020 et peuvent conduire à des révisions de la contribution française.
 
@@ -4346,7 +4197,6 @@ Les versements à la Commission se font sur la base d’appels de fonds mensuels
 [^99]: 99 Règlement (UE, Euratom) 2022/615 du Conseil du 5 avril 2022 modifiant le règlement (UE, Euratom) n° 609/2014 relatif aux modalités et à la procédure de mise à disposition des ressources propres traditionnelles, de la ressource propre fondée sur la TVA et de la ressource propre fondée sur le RNB et aux mesures visant à faire face aux besoins de trésorerie.
 
 <!-- p. 156 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 La Commission appelle un douzième du budget annuel par appel de fonds, mais elle peut anticiper l’inscription d’un douzième ou d’une fraction de douzième des sommes prévues au budget :
 
@@ -4369,7 +4219,6 @@ Cette notion est toutefois communément utilisée par les États membres comme l
 -Selon la méthode dite comptable, le solde net est calculé par simple différence entre la contribution d’un État membre au budget de l’Union européenne au titre de l’ensemble des ressources propres, y compris les RPT (nettes des frais de perception) et le montant des dépenses européennes effectuées dans cet État membre, y compris les dépenses administratives ;
 
 <!-- p. 157 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 -Selon la méthode dite de la Commission, le solde net dit opérationnel est calculé à partir de la formule utilisée pour la détermination de la correction britannique (différence entre la contribution nette hors RPT et les dépenses réparties pour chaque État membre), mais en excluant les dépenses administratives, ce qui a pour effet de rendre contributeurs nets le Luxembourg et la Belgique, qui bénéficient fortement de l’implantation des institutions européennes sur leur territoire. C’est cette méthode qui a été utilisée lors des négociations du cadre financier pluriannuel 2014-2020.
 
@@ -4384,7 +4233,6 @@ Les soldes présentés ci-dessous tiennent désormais compte de la méthode comp
 [^100]: 100 Contribution théorique = (Contribution réelle hors RPT et hors correction britannique) / (Total contributions réelles hors RPT et hors correction britannique) * (Dépenses réparties) + Contribution française aux rabais forfaitaires (avant correction britannique).
 
 <!-- p. 158 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 <!-- tableau id=p158-t122 pages=158 -->
 - **Titre** : Solde net français de 2000 à 2025
@@ -4417,7 +4265,6 @@ Les soldes présentés ci-dessous tiennent désormais compte de la méthode comp
 Alors que le solde net de la France a été inférieur à -0,1 % du RNB jusqu’aux années 2000, celui-ci n’a cessé de se dégrader depuis lors sous l’effet des élargissements successifs de l’Union européenne, de l’encadrement des dépenses agricoles résultant des perspectives financières 2007-2013 et de l’entrée en vigueur de la DRP 2007. Le cadre financier pluriannuel 2014-2020 a eu un impact plus faible sur le taux de retour depuis 2014. La France a cependant limité la dégradation de son solde, en se maintenant au premier rang des bénéficiaires des dépenses de l’Union. A partir de 2021, ce solde s’est dégradé du fait principalement du départ du Royaume-Uni – la France étant selon les années 2ème ou 3ème contributeur net.
 
 <!-- p. 159 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Solde net français de 2000 à 2025 en milliards d’euros et en pourcentage du RNB
 
@@ -4434,7 +4281,6 @@ Source : Commission européenne, rapports financiers 2000-2025 et Direction du b
 Source : Commission européenne, rapports financiers 2006-2025.
 
 <!-- p. 160 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Les soldes nets en 2025, selon la définition comptable (en Md€)
 
@@ -4443,7 +4289,6 @@ Source : Commission européenne, rapports financiers 2006-2025.
 Source : Commission européenne, rapport financier 2025.
 
 <!-- p. 161 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 À la suite des élargissements de 2004 et 2007, d’anciens États membres bénéficiaires nets ont vu leur solde net diminuer très fortement entre 2007 et 2020, notamment l’Irlande, qui est devenue contributrice nette en 2017 à hauteur de -0,10 % du RNB et dont le solde net se dégrade en 2024 à - 0,28 % du RNB. L’Espagne est passée de +0,26 % en 2007 à -0,04 % en 2024, étant contributrice nette depuis 2023. Le solde net des nouveaux États membres s’est globalement amélioré sur la période 2007-2020, l’entrée en vigueur du CFP 2014-2020 accentuant encore cet effet pour certains d’entre eux.
 
@@ -4460,7 +4305,6 @@ Cette rubrique présente l’exécution et la performance détaillées des dépe
 Concernant le reste à liquider (RAL), l’annexe III présente une vision consolidée de la situation à fin 2025 et une estimation à fin 2026 et fin 2027. Il convient de noter que le changement de CFP s’accompagnant d’un changement de nomenclature, des comparaisons par rubrique ne sont pas possibles de CFP à CFP.
 
 <!-- p. 162 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ##### Rubrique 1 : Marché unique, innovation et numérique
 
@@ -4509,7 +4353,6 @@ Total 21 480 20 461 21 539 20 255 21 532 20 128 100,2% 98,4%
 Au 1er janvier 2026, la rubrique 1 présentait un montant d’engagements restant à liquider (RAL) de 53,2 Md€, en hausse de +2,0 Md€ par rapport à 2024, après une baisse relative en 2024 (-0,8 Md€). Cette progression s’explique principalement par Horizon Europe qui, comme les années précédentes, continue de représenter la majeure partie du RAL de cette rubrique (60%). La part du RAL de la rubrique 1 dans le RAL total est de 11% à la fin de l’exercice 2025.
 
 <!-- p. 163 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 <!-- tableau id=p163-t111 pages=163 -->
 - **Titre** : RAL de la rubrique 1 « Marché unique, innovation et numérique »
@@ -4556,7 +4399,6 @@ En 2025, sur les 139 indicateurs de performance associés aux programmes de la r
 Source : Commission européenne, déclaration de performance par programme 2025.
 
 <!-- p. 164 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 À titre d’exemple, le budget de l’UE au titre des programmes de la rubrique 1 a permis :
 
@@ -4593,7 +4435,6 @@ Total 66 366 33 260 66 366 35 957 65 254 35 953 98,3% 108,1%
 Source : Commission européenne, tableau d'exécution au 31/12/2025.
 
 <!-- p. 165 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Évolution du RAL
 
@@ -4622,7 +4463,6 @@ Sur les 66 indicateurs de performance de la politique de cohésion, 2 ont attein
 Source : Commission européenne, déclaration de performance par programme 2025.
 
 <!-- p. 166 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 Les fonds de la politique de cohésion ont d’ores et déjà permis des avancées concrètes, notamment :
 
@@ -4710,7 +4550,6 @@ Source : Commission européenne
 Le taux d’exécution de la sous-rubrique 2b est de 100% en engagement et à 83% en paiement (contre respectivement 100% et 79% en 2024). Le taux d’exécution des paiements progresse ainsi de 4 points par rapport à l’année précédente. Les paiements ont sous-exécuté notamment pour EU4Health (91%), Europe Créative (93%) et les intérêts de NGEU (62%), tandis que le Mécanisme européen de protection civile (RescEU) affiche une sur-exécution (123%).
 
 <!-- p. 167 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 <!-- tableau id=p167-t110 pages=167 -->
 - **Titre** : Exécution de la rubrique 2b « Résilience et valeurs » en 2025
@@ -4764,7 +4603,6 @@ Le taux d’exécution de la sous-rubrique 2b est de 100% en engagement et à 83
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Performance 2025
 
@@ -4808,7 +4646,6 @@ En 2025, les crédits de la rubrique 3 ont été consommés à hauteur de 100% e
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Évolution du RAL
 
@@ -4847,7 +4684,6 @@ La mise en œuvre des programmes de la rubrique 3 est globalement bien engagée 
 Source : Commission européenne, déclaration de performance par programme 2025.
 
 <!-- p. 170 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 Les financements mobilisés au titre des programmes de la rubrique 3101 ont notamment permis d’obtenir les résultats suivants :
 
@@ -4887,7 +4723,6 @@ Les crédits de la rubrique 4 ont été exécutés à hauteur de 97 % en engagem
 [^101]: 101 Les données de performance disponibles pour la rubrique 3 concernent l’année 2024.
 
 <!-- p. 171 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 <!-- tableau id=p171-t110 pages=171 -->
 - **Titre** : RAL de la rubrique 4 « Gestion des migrations et des frontières »
@@ -4924,7 +4759,6 @@ Source : Commission européenne, déclaration de performance par programme 2025.
 Les crédits de la rubrique 5 ont été exécutés à 100 % en crédits d’engagement et à 85 % en crédits de paiement (contre respectivement 116% et 102% en 2024). La sous-exécution constatée en paiements s’explique principalement par les niveaux du Fonds européen de défense (FEDEF) tant dans sa composante recherche (91%) que hors recherche (77%), qui bénéficie d’un renforcement en crédits d’engagement dans le cadre de la plateforme STEP liée à la révision à mi-parcours adoptée en février 2024. La sous-exécution des paiements est également liée au démarrage des nouveaux instruments de soutien à la coopération dans le domaine de la défense, EDIRPA et ASAP (respectivement à 60% et 41%).
 
 <!-- p. 172 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 <!-- tableau id=p172-t117 pages=172 -->
 - **Titre** : Exécution de la rubrique 5 « Sécurité et défense » en 2025
@@ -4978,7 +4812,6 @@ La tendance haussière du RAL de la rubrique 5 se poursuit fin 2025, avec une au
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Performance 2025
 
@@ -4997,7 +4830,6 @@ Source : Commission européenne, déclaration de performance par programme 2025.
 En 2025, le taux d’exécution de la rubrique 6 s’élève à près de 99% en crédits d’engagements et 100% en crédits de paiements (contre respectivement 103% et 94% en 2024). L’exécution des différents programmes présente toutefois des écarts significatifs qui se compensent au niveau de la rubrique. Ainsi, le programme HUMA affiche une forte sur-exécution (132% tant en engagements qu’en paiements), alors qu’à l’inverse, plusieurs programmes enregistrent une sous-exécution des crédits de paiement, notamment l’aide de préadhésion (88%), le programme en faveur des pays et territoires d’outre-mer (76%) et la Facilité pour les Balkans (58%).
 
 <!-- p. 174 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 <!-- tableau id=p174-t110 pages=174 -->
 - **Titre** : Exécution de la rubrique 6 « Voisinage et monde » en 2025
@@ -5048,7 +4880,6 @@ En 2025, le taux d’exécution de la rubrique 6 s’élève à près de 99% en 
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Performance 2025
 
@@ -5080,7 +4911,6 @@ En 2025, le taux d’exécution des crédits de la rubrique 7 s’est établi à
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ### 3.4.2 L’EXECUTION DU PSR-UE EN 2025
 
@@ -5105,7 +4935,6 @@ L’écart observé s’explique par plusieurs facteurs parmi lesquels :
 - une correction sur exercice antérieur et la diminution de la prévision du financement de l’ « opt- out » des autres États membres.
 
 <!-- p. 177 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 #### 3.5 LA PROCEDURE BUDGETAIRE 2026
 
@@ -5122,7 +4951,6 @@ Le compromis trouvé sur le budget UE 2026 prévoit un montant global de 192,8 M
 Source : Commission européenne.
 
 <!-- p. 178 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ### 3.5.2 LES BUDGETS RECTIFICATIFS INTERVENUS EN 2026 ET L’EVOLUTION DU PSR-UE
 
@@ -5143,7 +4971,6 @@ c) 440 M€ pour apporter un soutien exceptionnel et ciblé aux agriculteurs con
 En LFI 2026, le PSR-UE était évalué à 28 440 M€. Sur la base des effets cumulés des budgets rectificatifs présentés ci-dessus, la prévision du PSR-UE à date se situerait à un niveau légèrement inférieur en LFI, à environ 28 118 M€. Il ne s’agit à ce stade de l’année que d’une prévision, le montant final du PSR-UE dépendant du niveau d’exécution en dépenses du budget à la fin de l’année 2026, en cas de nouveau budget rectificatif et d’éventuels ajustements divers en recettes, notamment les corrections sur exercices antérieurs ainsi que la notification des opt-out.
 
 <!-- p. 179 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 #### 3.6 LA PROCEDURE BUDGETAIRE 2027
 
@@ -5174,7 +5001,6 @@ Pour le Parlement européen, le budget doit également favoriser de nouvelles op
 179 durable et l’intelligence artificielle. Il demande aussi un soutien adéquat aux agriculteurs, au secteur de la pêche et à la protection civile, ainsi qu’une gestion efficace de l’asile, des migrations et des frontières.
 
 <!-- p. 180 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 Enfin, face aux tensions géopolitiques, à la guerre en Ukraine et à la multiplication des conflits, le Parlement appelle à doter l’UE de moyens suffisants pour renforcer son influence et son action extérieure.
 
@@ -5189,7 +5015,6 @@ La position du Conseil est accompagnée de trois déclarations spécifiques :
 \1. Le Conseil invite la Commission à assurer un suivi rigoureux de l’exécution des programmes de l’UE, notamment de la sous-rubrique 2a (« Cohésion économique, sociale et territoriale ») et le développement rural, et attend la transmission en temps utile de données actualisées sur les besoins en crédits de paiement. Il demande à la Commission de proposer les ajustements si les crédits s’avèrent insuffisants ou excessifs et indique qu’il examinera avec attention la lettre rectificative portant sur la rubrique 3 (« Ressources naturelles et environnement »). 2. Le Conseil regrette que la Commission n'ait pas tenu compte du signal clair envoyé par les chefs d'État et de gouvernement lors du Conseil européen de février 2024, qui soulignait la nécessité de maîtriser les dépenses administratives. Il souligne également une potentielle surestimation de l’ajustement salarial en 2026 et demande à ce que, le cas échéant, les crédits excédentaires soient entièrement réintégrés dans l'instrument de marge unique afin de répondre aux besoins imprévus en 2027 ; 3. Le Conseil constate que, dans sa présentation du calcul du financement du budget par catégorie de ressources propres et par État membre, la Commission a réduit le niveau de détail et de transparence en omettant le calcul de la colonne « contribution nationale ». Il invite la Commission à réintroduire cette information dans les futurs projets de budget, y compris les projets de budget rectificatif.
 
 <!-- p. 181 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 ###### Position du Conseil sur le projet de budget 2027 – Décomposition par rubrique
 
@@ -5230,12 +5055,10 @@ Cette estimation d’un PSR-UE de 30 906 M€ en 2027 correspond à une hausse d
 Cette augmentation du PSR-UE s’explique notamment par une hausse des crédits de paiement dans le projet de budget de l’UE pour 2027 (+22 Md€ par rapport au budget initial pour 2026) proposé par la Commission européenne, notamment sous l’effet de la poursuite du rattrapage des fonds en gestion partagée.
 
 <!-- p. 182 -->
-<!-- entete-page: Partie 3 Evolution du budget de l’Union et du prélèvement sur recettes au profit de l’Union européenne (PSR-UE) -->
 
 Le niveau du PSR-UE pourrait évoluer à la suite de la conciliation prévue début novembre entre Parlement et Conseil qui viendra arrêter le montant définitif de crédits de paiements du budget européen initial, sur la base de la lettre rectificative de la Commission diffusée début octobre.
 
 <!-- p. 183 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 # PARTIE 4 : MODALITES DE MISE EN ŒUVRE DES
 
@@ -5244,7 +5067,6 @@ Le niveau du PSR-UE pourrait évoluer à la suite de la conciliation prévue dé
 183
 
 <!-- p. 184 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 #### 4.1 STRATEGIE DE MOBILISATION DES FONDS EUROPEENS EN FRANCE
 
@@ -5273,7 +5095,6 @@ Le CFP 2021-2027 marque une réorientation progressive du budget de l’UE vers 
 [^102]: 102 Ainsi, en 2024 (derniers chiffres connus), la France a été la première bénéficiaire des prêts de la BEI à hauteur de 12,6 Md€.
 
 <!-- p. 185 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 Dans ce contexte, une cellule de mobilisation des fonds européens en France a été créée le 1er janvier 2023 au sein du Secrétariat général des affaires européennes, service du Premier ministre (SGAE). Elle a pour mission d’accompagner les ministères dans la mise en place d’objectifs quantitatifs de mobilisation des fonds pour la période 2021-2027 et la finalisation de plans d’action permettant d’atteindre ces objectifs.
 
@@ -5286,7 +5107,6 @@ A la suite de ce diagnostic et dans le contexte de préparation de la programmat
 L’annexe 5 présente une estimation des crédits européens contribuant à chaque politique publique menée au niveau national (mission du budget de l’État).
 
 <!-- p. 186 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 ### 4.2 MODALITES DE MISE EN ŒUVRE ET GESTION EN FRANCE 4.2.1 GESTION DE LA POLITIQUE DE COHESION
 
@@ -5325,7 +5145,6 @@ De plus, la France est impliquée dans 22 programmes de coopération territorial
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 <!-- tableau id=p187-t085 pages=187 -->
 | Programmes 2021-2027 | FEDER | Total UE | Autorité de gestion |
@@ -5362,7 +5181,6 @@ De plus, la France est impliquée dans 22 programmes de coopération territorial
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 Pour la programmation 2021-2027, le gouvernement a privilégié une démarche de simplification, en diminuant le nombre de programmes opérationnels par rapport à la période 2014-2020. Ces dispositions doivent permettre d’optimiser le coût humain et financier de gestion des fonds européens, et de diminuer la charge d’audit qui s’impose réglementairement, au bénéfice des porteurs de projets.
 
@@ -5389,7 +5207,6 @@ L’Agence nationale de cohésion des territoires (ANCT) est responsable de la c
 [^103]: 103 Vademecum de gouvernance et de mise en œuvre des fonds européens 2021-2027 | L'Europe s'engage en France, le portail des Fonds européens (europe-en-france.gouv.fr)
 
 <!-- p. 189 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 -Sécuriser l’exécution des fonds ; - Améliorer la visibilité de l’action de l’UE dans le domaine des différents fonds relevant du règlement portant dispositions communes n° 2021/1060. À ce titre, l’ANCT a pour mission de :
 
@@ -5402,7 +5219,6 @@ Cette mission intègre, par ailleurs, le suivi des présidences et des travaux i
 ## 4.2.2 GESTION DE LA POLITIQUE AGRICOLE COMMUNE AU NIVEAU NATIONAL
 
 <!-- p. 190 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 ##### Les aides versées par les organismes payeurs
 
@@ -5441,7 +5257,6 @@ L’annexe 1 apporte davantage de précisions sur les refus d’apurement.
 [^104]: 104 Source : Agence de services et de paiement. Les montants relatifs à l’apurement comptable à la charge du budget national en année n concernent en effet les comptes de l’exercice n-1.
 
 <!-- p. 191 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 Les fonds européens exécutés dans le cadre de la gestion directe et de la gestion indirecte (dépenses administratives, extérieures, de compétitivité, etc.) sont contrôlés par les services de la Commission. Chacune de ses directions générales dispose de ses propres structures d’audit interne. Dans le cadre de la responsabilisation des gestionnaires, le contrôle financier a priori a été allégé et un service d’audit interne autonome a été créé en juillet 2001. Ce service est chargé d’auditer les différentes directions générales et de formuler des avis sur l’efficacité de leurs systèmes de gestion et de contrôle. Un système d’alerte précoce est chargé d’aider les services de la Commission à identifier les risques financiers associés à certains bénéficiaires de fonds gérés de manière centralisée.
 
@@ -5458,7 +5273,6 @@ S’agissant de la programmation 2021-2027, les missions de l’autorité d’au
 ###### Le département d’audit FESI et autres fonds de l’AnAFe
 
 <!-- p. 192 -->
-<!-- entete-page: Partie 4 Modalités de mise en œuvre des fonds européens en France -->
 
 La finalité du département d’audit FESI et autres fonds est de livrer à la Commission européenne, dans les délais imposés, les avis annuels d’audit et autres livrables appelés « paquet d’assurance », en pilotant, tout au long de l’année, l’ensemble des productions issues des audits d’opérations, des audits de systèmes et des audits des comptes. Depuis novembre 2023, le département d’audit FESI et autres fonds est constitué de deux unités : une unité « audits d’opérations » (UAO) et une unité « audits de systèmes de gestion et de contrôle » (UASGC).
 
@@ -5477,14 +5291,12 @@ La Cour des comptes et les chambres régionales et territoriales des comptes exe
 [^105]: 105 La Cour des comptes européenne examine les finances de l'Union. Elle a pour mission d'améliorer la gestion financière de l'UE, d’œuvrer au renforcement de l'obligation de rendre compte, d’encourager la transparence et de jouer le rôle de gardienne indépendante des intérêts financiers des citoyens de l'Union. Créée en 1975, elle a son siège à Luxembourg. Elle comprend un membre par pays de l'UE, désigné par le Conseil pour un mandat renouvelable de six ans. Les membres élisent parmi eux un président pour un mandat de trois ans, également renouvelable.
 
 <!-- p. 193 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 # PARTIE 5. ANNEXES
 
 193
 
 <!-- p. 194 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 ## ANNEXE N° 1 : LES SANCTIONS ET CORRECTIONS FINANCIERES
 
@@ -5501,7 +5313,6 @@ Il existe trois types d’apurement :
 -un apurement financier annuel (dit comptable), qui fait suite à un examen annuel de l’exhaustivité, de l’exactitude et de la sincérité des comptes de chaque organisme payeur et des systèmes de contrôle mis en place ; - un apurement de conformité, basé sur un suivi pluriannuel de la conformité au droit de l’Union européenne (contrôle de la légalité et régularité des opérations). Il résulte d’une analyse ex post, par les services de la Commission, qui prend le plus souvent la forme d’une enquête sur le terrain, doublée d’une analyse des pièces au niveau de l’organisme payeur ; - un apurement de performance réalisé tous les ans par la Commission européenne et qui vise à s’assurer de la concordance entre les dépenses réalisées par les États membres et le plan stratégique national (PSN) au travers du rapport annuel de performance (RAP). Compte tenu du délai nécessaire à la mise en place d’un modèle de performance axé sur les résultats, aucune suspension des paiements ne pourra intervenir avant l’examen des performances au titre de l’exercice financier 2026. Par une réforme de simplification transversale de la PAC, aussi appelée Omnibus III et concrétisée par le règlement (UE) 2025/2649, la procédure d’apurement annuel de la performance dans les dispositions relatives à la reddition des comptes a été supprimée. La Commission propose d’essayer de limiter par ailleurs la pression des contrôles en prévoyant, dans l’esprit d’un « contrôle unique », de ne pas resélectionner pour un contrôle sur place un exploitant déjà sélectionné la même année pour un autre contrôle, sauf lorsque les circonstances exigent un second contrôle sur la même exploitation afin d'assurer la protection efficace des intérêts financiers de l'Union.
 
 <!-- p. 195 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p195-t114 pages=195 -->
 - **Titre** : Corrections financières pour la France pour la période 2002-2025 (exercice financier agricole)
@@ -5536,7 +5347,6 @@ Conformément au règlement portant dispositions communes pour la programmation 
 [^106]: 106 Source : Agence de services et de paiement. Les montants relatifs à l’apurement comptable à la charge du budget national en année n concernent en effet les comptes de l’exercice n-1.
 
 <!-- p. 196 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 Néanmoins, contrairement à ce qui se passe au niveau de la PAC, sur la période de programmation 2014-2020, la participation du FEDER, du FSE, de l’IEJ et du Fonds de cohésion annulée peut être réutilisée par l'État membre dans le cadre du programme concerné et remplacée par des dépenses régulières durant le cycle de vie du programme, sauf pour l’opération qui a fait l’objet de la correction concernée ou dans le cas d’une correction financière appliquée par suite d’une irrégularité systémique. Les corrections financières au titre de la politique de cohésion ne donnent, par conséquent, pas nécessairement lieu à des corrections nettes. Les corrections financières nettes débouchant sur la restitution au budget de l’UE de montants versés précédemment interviennent principalement à la clôture des programmes ou à l’issue de celle-ci.
 
@@ -5555,7 +5365,6 @@ Aucune sanction n’a été prononcée contre la France depuis l’entrée en vi
 Le Pacte de stabilité et de croissance a été profondément modifié par la réforme de la gouvernance économique, entrée en vigueur le 30 avril 2024. Dans le cadre du volet correctif, les procédures pour déficit excessif s’appuieront désormais sur une nouvelle gamme de sanctions, d’un montant financier réduit (0,05 % de PIB pour chaque période de six mois), mais cumulatives et au déclenchement plus automatique.
 
 <!-- p. 197 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 Une procédure de déficit excessif a été ouverte contre la France le 26 juillet 2024.
 
@@ -5574,12 +5383,10 @@ Le suivi de l’exécution de quatre arrêts en manquement est actuellement en c
 Un suivi spécifique est également en cours sur la transposition de la directive 2019/944 relative au marché intérieur de l’électricité et de la directive 2018/2001 relative à l’énergie produite à partir de sources renouvelables qui font toutes les deux l’objet d’une procédure d’infraction pour non-communication des mesures de transposition au stade de l’avis motivé. Une provision a été constituée dans ces deux affaires au regard de l’état d’avancement des travaux de transposition.
 
 <!-- p. 198 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 À la clôture des comptes 2025, le montant total des provisions s’élevait à 921 420 720 € (contre 648 153 445 € en 2024).
 
 <!-- p. 199 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 #### ANNEXE N° 2 : LES RELATIONS FINANCIERES ENTRE L’UNION EUROPEENNE
 
@@ -5636,7 +5443,6 @@ Source : Rapport financier 2025, données Eurostat * y compris retours au titre 
 [^158]: 158 749 100%
 
 <!-- p. 200 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p200-t186 pages=200 -->
 - **Titre** : Soldes nets des États membres en 2025 (définitions comptable et opérationnelle)
@@ -5676,7 +5482,6 @@ Source : Rapport financier 2025, données Eurostat * y compris retours au titre 
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 ###### Évolution des soldes nets par État membre 2014-2020
 
@@ -5753,7 +5558,6 @@ Source : Rapport financier 2025, données Eurostat * y compris retours au titre 
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 ###### Évolution des soldes nets par État membre 2021-2025
 
@@ -5832,7 +5636,6 @@ Source : Rapport financier 2025, données Eurostat * y compris retours au titre 
 Commission, hors pondération de la contribution nationale à partir de 2018.
 
 <!-- p. 203 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 #### ANNEXE N° 3 : LES RESTES A LIQUIDER (RAL)
 
@@ -5872,7 +5675,6 @@ La répartition des dépenses engagées mais non payées est celle présentée c
 Sur le RAL à fin 2025, 18,9 Md€ du RAL proviennent d’engagements pris dans le cadre du CFP précédent, soit 3,7 % du total. Le RAL issu des engagements des CFP antérieurs au CFP 2021-2027 recule ainsi de 1,4 Md€ par rapport à fin 2024 (20,3 Md€).
 
 <!-- p. 204 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p204-t102 pages=204 -->
 |  | <2018 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
@@ -5907,7 +5709,6 @@ Le RAL a augmenté fortement depuis 2007 passant de 138,7 Md€ à 302,6 Md€ �
 [^107]: 107 Cette estimation ne tient toutefois pas compte des montants provenant d’autres sources de financement, telles que les recettes affectées (hors NGEU), ainsi que des dégagements estimés.
 
 <!-- p. 205 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p205-t093 pages=205 -->
 | volume (en M€) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
@@ -5938,7 +5739,6 @@ Le RAL a augmenté fortement depuis 2007 passant de 138,7 Md€ à 302,6 Md€ �
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 #### ANNEXE N° 4 : LES FONDS FIDUCIAIRES
 
@@ -5953,7 +5753,6 @@ Quatre fonds fiduciaires européens ont été mis en place :
 Au 31 décembre 2024, le budget de l’Union européenne participait à hauteur de 42 % aux engagements des fonds fiduciaires, le FED à hauteur de 45 %, tandis que les États membres et autres donateurs participaient à hauteur de 13 % aux engagements. Ces fonds ne donnent quasiment plus lieu depuis 2021 à de nouveaux engagements imputés sur le budget UE et le FED (12 M€ en 2024) mais continuent d’avoir des effets plus importants en paiements (246 M€ de paiements UE, y compris FED en 2024) pour la mise en œuvre des programmes existants.
 
 <!-- p. 207 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 #### ANNEXE N° 5 : FONDS EUROPEENS ET POLITIQUES PUBLIQUES NATIONALES
 
@@ -5970,7 +5769,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 207
 
 <!-- p. 208 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p208-t125 pages=208-209 -->
 - **Titre** : Estimation des crédits européens contribuant à chaque politique publique, ventilés au niveau de l’Union européenne
@@ -6054,10 +5852,8 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- p. 210 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p210-t085 pages=210 -->
 | Engagements, M€ › Sécurités | Part du programme européen consacrée à la politique publique financée par la mission › 1% 100% 25% 100% 67% | 2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183 113 113 1 190 1 190 1 214 1 214 1 589 780 1 364 1 561 1 368 1 536 | 2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183 113 113 1 190 1 190 1 214 1 214 1 589 780 1 364 1 561 1 368 1 536 | 2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183 113 113 1 190 1 190 1 214 1 214 1 589 780 1 364 1 561 1 368 1 536 | 2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183 113 113 1 190 1 190 1 214 1 214 1 589 780 1 364 1 561 1 368 1 536 | 2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183 113 113 1 190 1 190 1 214 1 214 1 589 780 1 364 1 561 1 368 1 536 | 2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183 113 113 1 190 1 190 1 214 1 214 1 589 780 1 364 1 561 1 368 1 536 |
@@ -6079,7 +5875,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p211-t135 pages=211 -->
 - **Titre** : ANNEXE N° 6 : GLOSSAIRE
@@ -6126,7 +5921,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p212-t089 pages=212 -->
 | COPS | Comité politique et de sécurité | PSC |
@@ -6173,7 +5967,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p213-t089 pages=213 -->
 | FEADER | Fonds européen agricole de développement rural | EAFRD |
@@ -6226,7 +6019,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p214-t089 pages=214 -->
 | IPA II | Instrument de préadhésion II | IPA II |
@@ -6272,7 +6064,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p215-t089 pages=215 -->
 | PIB | Produit intérieur brut | GDP |
@@ -6310,7 +6101,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p216-t089 pages=216 -->
 | Sigle en anglais | Signification | Sigle en Français |
@@ -6360,7 +6150,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p217-t089 pages=217 -->
 | EASO | European Asylum Support Office | EASO |
@@ -6410,7 +6199,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p218-t089 pages=218 -->
 | ERDF | European Regional Development Fund | FEDER |
@@ -6460,7 +6248,6 @@ Il est prévu que la présentation couvre, dans le cadre du projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: Partie 5. Annexes -->
 
 <!-- tableau id=p219-t089 pages=219 -->
 | JTI | Joint Technology Initiative | ITC |

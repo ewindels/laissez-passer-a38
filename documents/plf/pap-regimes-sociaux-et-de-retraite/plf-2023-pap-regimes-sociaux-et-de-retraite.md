@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -134,7 +133,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Régimes sociaux et de retraite
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -157,7 +155,6 @@ Ces régimes de retraite ne sont pas gérés directement par l’État mais par 
 L’État doit cependant s’assurer de la bonne gestion des différents dispositifs et régimes et veiller à ce qu’un service de qualité soit rendu à leurs bénéficiaires, au meilleur coût pour la collectivité nationale qui les finance majoritairement (à titre d’illustration, les ressources apportées par la mission représentent en 2023, 69 % des ressources cumulées des régimes des mines, de la SEITA, des marins, des agents de la SNCF et de la RATP), le reste provenant de cotisations sociales obligatoires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Régimes sociaux et de retraite Mission 9 -->
 
 À ce titre, les indicateurs de performance de la mission sont destinés à mesurer l’efficience des organismes en charge de la gestion de ces régimes. En particulier, un indicateur de mission retrace l’évolution du coût d’une primo-liquidation dans les quatre principaux régimes de la mission (SNCF, RATP, marins et mines).
 
@@ -192,7 +189,6 @@ Note : pour les exercices 2020 et 2021, un changement de méthodologie a été 
 Par ailleurs, en raison des spécificités liées aux déterminants démographiques notamment, les cibles pour 2024 et 2025 ne sont pas déterminées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -228,7 +224,6 @@ Par ailleurs, en raison des spécificités liées aux déterminants démographiq
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Régimes sociaux et de retraite Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -270,7 +265,6 @@ Par ailleurs, en raison des spécificités liées aux déterminants démographiq
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Régimes sociaux et de retraite Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -311,7 +305,6 @@ Par ailleurs, en raison des spécificités liées aux déterminants démographiq
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -346,7 +339,6 @@ L’obligation susmentionnée implique également l’adaptation du droit des r�
 De même, la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites a été transposée réglementairement à ces mêmes régimes. La mesure d’augmentation de l’âge de départ à la retraite prévue par cette réforme n’a toutefois pris effet qu’à partir du 1er janvier 2017, afin de respecter le rythme de montée en charge de la réforme de 2008.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Présentation stratégique Programme n° 198 15 -->
 
 Cette même loi de novembre 2010 a en revanche eu un effet immédiat sur les conducteurs routiers, salariés qui relèvent des régimes de retraite de droit commun, en particulier pour ce qui concerne le report progressif de l’âge légal de départ à la retraite de 60 à 62 ans (report accéléré par l’article 88 de la loi n°  2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012). Ceci a conduit les partenaires sociaux à conclure l’accord du 30 mai 2011 portant adaptation des dispositions relatives aux congés de fin d’activité.
 
@@ -375,7 +367,6 @@ A partir du PLF 2023, la responsabilité du P198 est transféré à la direction
 ##### INDICATEUR 2.2 : Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Présentation stratégique PLF 2023 -->
 
 ##### INDICATEUR 2.3 : Taux de récupération des "indus"
 
@@ -388,7 +379,6 @@ A partir du PLF 2023, la responsabilité du P198 est transféré à la direction
 ##### INDICATEUR 3.3 : Taux de récupération des "indus"
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -419,7 +409,6 @@ De plus, un accord signé le 17 juillet 2020 par les partenaires sociaux, étend
 Enfin, les partenaires sociaux se sont engagés, au travers du protocole d’accord du 19 avril 2017 sur les congés de fin d’activité, à ouvrir une négociation sur la modernisation des dispositifs. Ces négociations n’ont toutefois pas encore été engagées à ce jour.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLF 2023 -->
 
 En parallèle, le Gouvernement a confié en janvier 2021, à l’IGAS et au CGEDD, une mission d’évaluation et de prospective sur le devenir du CFA afin d’accompagner les futures négociations. Les différents scénarios issus des travaux de cette mission ont été présentés aux partenaires sociaux à l’été 2021.
 
@@ -460,7 +449,6 @@ Les résultats de l’indicateur sont ainsi établis sur une prévision de 2 10
 Enfin, Klésia rappelle le caractère atypique des résultats sur l’exercice 2020. La crise sanitaire a, en effet, conduit à prioriser la gestion des départs en CFA sur la gestion du suivi des contreparties d’embauche, ce qui a eu pour conséquence de temporairement déséquilibrer le pourcentage de conducteurs embauchés par rapport au nombre de départs au titre du dispositif de CFA. Ce déséquilibre s’expliquerait donc par des difficultés de suivi administratif et non pas par une diminution réelle des recrutements dans le secteur.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 19 -->
 
 #### OBJECTIF 2 – Contribuer à l'équilibre du régime de retraite de la SNCF, avec un objectif d'efficacité de gestion
 
@@ -501,7 +489,6 @@ Source des données  : Caisse de prévoyance et de retraite du personnel de la 
 Mode de calcul  : cet indicateur rapporte l’ensemble des coûts de gestion (frais de fonctionnement et de personnel) au montant global des prestations de retraite servies.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -546,7 +533,6 @@ Il est à noter que des travaux en lien avec l’analyse des coûts selon de nou
 Les prévisions de primo-liquidations des années 2022 à 2025 ont été construites par la Caisse au mois de mars 2022, dans le cadre des demandes de la Direction du Budget. Leur variation est liée à l’évolution du nombre de pensions de droit direct mises en paiement. Ces dernières sont en baisse du fait, notamment, de l’évolution de la pyramide des âges des cotisants du régime spécial et la montée en charge des réformes passées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 21 -->
 
 #### INDICATEUR
 
@@ -592,7 +578,6 @@ Dans le contexte de crise sanitaire, un avenant exceptionnel de prolongation pou
 L’actuelle COG entre la CRP-RATP et l’État, signée le 24 août 2021, couvre la période 2022-2026.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLF 2023 -->
 
 La CRP-RATP a pour ambition, avec cette nouvelle COG, de prendre en compte les conséquences de l’ouverture prochaine à la concurrence des transports publics, de la primauté croissante de la diminution inter-régime et du développement de l’offre technologique de plus en plus novatrice et de ses implications en terme de besoin de performance et de sécurité. Pour ce faire elle s’articule autour de trois objectifs principaux :
 
@@ -647,7 +632,6 @@ L’augmentation du coût de gestion et par conséquent du ratio sur l’année 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Objectifs et indicateurs de performance Programme n° 198 23 -->
 
 Précisions méthodologiques
 
@@ -693,7 +677,6 @@ Source des données : Caisse de retraites du personnel de la RATP.
 Mode de calcul : Il s’agit du pourcentage du montant des indus constatés et recouvrés au terme de 18 mois glissants (en montants financiers).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -704,7 +687,6 @@ En revanche ce dernier n’a pas été atteint du fait de la baisse du taux de r
 Cette baisse étant circonstancielle, la nouvelle COG 2022 – 2026 poursuit l’ambition d’augmentation du taux de récupération des indus en le fixant à 82 % en 2023 et à 88 % en 2025, sachant qu’il s’agira toujours d’un pourcentage du montant des indus constatés et recouvrés au terme de 24 derniers mois et non plus des 18 derniers mois.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Régimes sociaux et de retraite des transports terrestres Programme n° 198 25 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -741,7 +723,6 @@ Cette baisse étant circonstancielle, la nouvelle COG 2022 – 2026 poursuit l�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p026-t226 pages=26 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -774,7 +755,6 @@ Cette baisse étant circonstancielle, la nouvelle COG 2022 – 2026 poursuit l�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 27 -->
 
 ## Justification au premier euro
 
@@ -806,7 +786,6 @@ Cette baisse étant circonstancielle, la nouvelle COG 2022 – 2026 poursuit l�
 A partir du PLF 2023, la responsabilité du P198 est transféré à la direction du budget. Le congé de fin d’activité (au sein de l’action 5 du P198) des conducteurs routiers est transféré au programme 203 « Infrastructures et services de transports » pour un montant de 152,2 M€ en 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -838,7 +817,6 @@ A partir du PLF 2023, la responsabilité du P198 est transféré à la direction
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 29 -->
 
 ### Justification par action
 
@@ -886,7 +864,6 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p030-t132 pages=30 -->
 - **Titre** : Données moyennes du flux de nouveaux pensionnés
@@ -938,7 +915,6 @@ En 2021, la subvention versée par l’État pour assurer l’équilibre du rég
 La justification au premier euro d’une subvention à ce régime de retraite démographiquement déficitaire se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens qui y sont consacrés par le budget de l’État.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 31 -->
 
 Les éléments présentés ci-dessous ont, à ce stade de l’année un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État.
 
@@ -985,7 +961,6 @@ Sur cette base, les hypothèses de programmation budgétaire 2023 sont les suiva
 - Masse des cotisations (effectif moyen) : 1 915,2 M€
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLF 2023 -->
 
 - Nombre de pensionnés : 233 354
 
@@ -1037,7 +1012,6 @@ Par ailleurs, le régime de retraite RATP est également concerné par les mesur
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 33 -->
 
 <!-- tableau id=p033-t160 pages=33 -->
 - **Titre** : Financement de la CRPRATP
@@ -1081,7 +1055,6 @@ De la même manière que la CPRP SNCF, la justification au premier euro d’une 
 Les éléments présentés ci-dessous ont, à ce stade de l’année, un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État au régime de retraite.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p034-t160 pages=34 -->
 - **Titre** : Compte de résultat de la Caisse de retraite du personnel de la RATP – Partie vieillesse
@@ -1123,7 +1096,6 @@ Sur cette base, les hypothèses de programmation budgétaire 2023 sont les suiva
 - Taux de cotisation patronale : 19,18 %
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Régimes sociaux et de retraite des transports terrestres Justification au premier euro Programme n° 198 35 -->
 
 #### ACTION (0,4 %)
 
@@ -1174,7 +1146,6 @@ L’État garantit les pensions des anciens agents des chemins de fer et des tra
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes sociaux et de retraite des transports terrestres Programme n° 198 Justification au premier euro PLF 2023 -->
 
 ##### Les pensions de certains anciens agents des chemins de fer secondaires d’intérêt local (9 006 € AE=CP)
 
@@ -1212,7 +1183,6 @@ Pour 2022, il est prévu une population de 326 bénéficiaires pour le Titre II
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1241,7 +1211,6 @@ La démographie très déséquilibrée de la profession des marins et les droits
 L’activité du régime spécial s’exerce dans un cadre très contraint. Sur un budget d’environ 1,6 milliard d’euros, près de 98 % des dépenses de l’ENIM sont des dépenses obligatoires (prestations d’assurance maladie, de pensions de retraite et d’invalidité, participations au budget de dotation globale hospitalière et financement de divers fonds de protection sociale). La structure des dépenses et leur caractère obligatoire ne permettent pas à l’ENIM d’en contrôler directement ou indirectement l’évolution. En revanche, comme tout service public, l’ENIM doit optimiser les moyens dont il dispose afin d’assurer une qualité de service optimale à l’usager avec un coût pour le contribuable aussi réduit que possible.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Régimes de retraite et de sécurité sociale des marins Présentation stratégique Programme n° 197 39 -->
 
 Dans le cadre de traitements de masse et de coûts obligatoires, l’optimisation reste le principal objectif vis-à-vis des bénéficiaires et cotisants, tout en garantissant la sécurité comptable des opérations et un raccourcissement des délais de paiement et de remboursement. L’adaptation des outils et des procédures suivies, ainsi que la sensibilisation et la qualification des personnels, sont les principaux leviers qu’il est possible d’actionner pour atteindre ces objectifs.
 
@@ -1262,7 +1231,6 @@ Dans ce contexte, les travaux relatifs à la nouvelle COG 2022-2026 ont été la
 ##### INDICATEUR 1.3 : Taux de recouvrement « global »
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1301,7 +1269,6 @@ Source des données  : ENIM
 Mode de calcul  : l’indicateur est construit depuis 2003, et la méthode est basée sur celle de l’indicateur RE600 du catalogue des indicateurs cibles communs des organismes de sécurité sociale. Il représente les charges directes et indirectes de personnel (y compris du siège) des agents chargés des primo liquidations, rapporté au nombre de primo liquidations (y compris réversions).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Régimes de retraite et de sécurité sociale des marins Objectifs et indicateurs de performance Programme n° 197 41 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1357,7 +1324,6 @@ Source des données  : ENIM
 Mode de calcul  : A partir de 2022 : taux de recouvrement au 31/12/N sur titres DTA (décompte trimestriel) et DMIST (déclaration mensuelle) émis sur l’exercice N-1 dans les COM (Nouvelle-Calédonie, Polynésie, Saint-Pierre et Miquelon).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1368,7 +1334,6 @@ En effet, il suffirait d’une défaillance d’un armateur majeur de cette popu
 Pour ce qui concerne le reste des cotisants ENIM (métropole et DOM), l’URSSAF est compétente pour la taxation et le recouvrement depuis le 01/01/2021.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Régimes de retraite et de sécurité sociale des marins Programme n° 197 43 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1397,7 +1362,6 @@ Pour ce qui concerne le reste des cotisants ENIM (métropole et DOM), l’URSSAF
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p044-t226 pages=44 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1438,7 +1402,6 @@ Pour ce qui concerne le reste des cotisants ENIM (métropole et DOM), l’URSSAF
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 45 -->
 
 ## Justification au premier euro
 
@@ -1454,7 +1417,6 @@ Pour ce qui concerne le reste des cotisants ENIM (métropole et DOM), l’URSSAF
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1488,7 +1450,6 @@ Pour ce qui concerne le reste des cotisants ENIM (métropole et DOM), l’URSSAF
 L’ensemble des crédits du P197 en AE et en CP sont transférés en gestion à l’opérateur ENIM, unique opérateur du programme. Ce schéma de consommation des crédits du programme ne permet pas de créer au 31/12/N de restes-à-payer sur les exercices suivants.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 47 -->
 
 ### Justification par action
 
@@ -1527,7 +1488,6 @@ La subvention pour charges de service public (SCSP) versée par le programme, à
 Conformément à la nouvelle Convention d’Objectifs et de Gestion, l’effectif prévisionnel pour 2023 est de 290 ETPT.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLF 2023 -->
 
 La SCSP doit couvrir les charges limitatives des dépenses de gestion de la branche, ces charges sont :
 
@@ -1575,7 +1535,6 @@ Source : Projection Budget Triannuel 2021, traitement DMRLF Janvier 2022. Monta
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 49 -->
 
 Les dépenses de la branche vieillesse sont principalement couvertes par la subvention versée par le programme au titre de la solidarité nationale, après intervention de la solidarité interprofessionnelle (compensation inter-régimes). La subvention en provenance du programme devrait ainsi couvrir les dépenses d’intervention vieillesse à hauteur de 791 M€ en 2023. L’évolution de la subvention n’est concomitante à celle des dépenses de pensions qui devraient s’élever à 1 015,7 M€ en 2023, pour une dépense totale de branche de 1 037,2 M€ en 2023 (1 033,4 M€ en 2022, 1 012 M€ en 2021). La revalorisation anticipée des pensions rétroactive au 1er juillet 2022 explique l’augmentation des prévisions de dépenses de la branche, malgré la diminution globale des effectifs.
 
@@ -1594,7 +1553,6 @@ L’action sanitaire et sociale se traduit par des aides individuelles et des ai
 Le budget de l’action sanitaire et sociale de l’Énim a fait l’objet d’une attention particulière dans le cadre de la définition de la COG 2022-2026. Ce budget s’élève à 5,1 M€ en 2023 pour les branches « vieillesse » et « maladie » du régime. S’agissant des aides individuelles, leur montant sera en 2022 de 2,4 M€ pour la branche « vieillesse » et 2 M€ sur la branche « maladie » et « AT-MP ». Au regard de ce montant, modeste par rapport au volume de dépenses de l’Énim, ce dispositif a démontré par le passé une utilité socio-économique élevée, notamment par l’aide au maintien à domicile et l’aide médicale. Le reliquat est constitué d’aides collectives.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1629,7 +1587,6 @@ Le montant de la SCSP et des transferts en faveur de l’ENIM reste stable entr
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Régimes de retraite et de sécurité sociale des marins Justification au premier euro Programme n° 197 51 -->
 
 <!-- tableau id=p051-t140 pages=51 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1651,7 +1608,6 @@ Le montant de la SCSP et des transferts en faveur de l’ENIM reste stable entr
 Conformément à la COG 2022-2026, le nombre d’ ETPT de l’ENIM enregistre une diminution de 3 ETPT en 2023 par rapport à 2022, pour atteindre 290 ETPT sous plafond en 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -1684,7 +1640,6 @@ Il convient d’insister sur le rôle de plus en plus important d’information 
 La maîtrise des dépenses de gestion est un objectif prioritaire pour l’Énim, dont les dépenses de fonctionnement sont encadrées par une Convention d’Objectifs et de Gestion. La COG 2022-2026 a été signée le 8 février 2022.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Régimes de retraite et de sécurité sociale des marins Opérateurs Programme n° 197 53 -->
 
 <!-- tableau id=p053-t150 pages=53 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1737,7 +1692,6 @@ Conformément à la COG 2022-2026, le nombre d’ ETPT de l’ENIM enregistre u
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1770,7 +1724,6 @@ En 2023, le programme 195 financera quatre régimes spéciaux de retraite en voi
 ##### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Régimes de retraite des mines, de la SEITA et divers Objectifs et indicateurs de performance Programme n° 195 57 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1812,7 +1765,6 @@ Le régime de la SEITA ne compte plus aucun cotisant. Par conséquent, l’indic
 A contrario, les cibles pour le coût unitaire d’une primo-liquidation pour la CANSSM sont stabilisés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1863,7 +1815,6 @@ Mode de calcul  : cet indicateur rapporte la rémunération de l’APC qui corr
 Compte tenu de l’absence de cotisant au sein du régime, la masse des prestations servies est, de fait, strictement décroissante d’une année sur l’autre. Cela génère une augmentation mécanique du ratio frais de gestion / prestations services, les coûts fixes de gestion du régime restant incompressibles.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Régimes de retraite des mines, de la SEITA et divers Objectifs et indicateurs de performance Programme n° 195 59 -->
 
 #### OBJECTIF 2 – Optimiser le taux de recouvrement
 
@@ -1905,7 +1856,6 @@ S’agissant de la SEITA, le solde total des indus au 31 décembre 2021 s’él�
 C’est particulièrement le cas en 2020 où deux indus important ont été constatés en fin d’année (connaissance tardive du décès). Cela a eu un effet sur le taux de recouvrement global de l’exercice.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1946,7 +1896,6 @@ C’est particulièrement le cas en 2020 où deux indus important ont été cons
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Régimes de retraite des mines, de la SEITA et divers Programme n° 195 61 -->
 
 <!-- tableau id=p061-t226 pages=61 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1979,7 +1928,6 @@ C’est particulièrement le cas en 2020 où deux indus important ont été cons
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1999,7 +1947,6 @@ C’est particulièrement le cas en 2020 où deux indus important ont été cons
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 63 -->
 
 ### Dépenses pluriannuelles
 
@@ -2037,7 +1984,6 @@ Totaux 1 056 304 524 0 0 0
 Les crédits du programme 195, de même que ceux de l’ensemble de la mission «  Régimes sociaux et de retraite », sont budgétisés et consommés en AE=CP. Il s’agit en effet de subventions annuelles à des régimes présentant un besoin de financement, faisant l’objet d’engagements et de paiements la même année.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2073,7 +2019,6 @@ Avec les hypothèses arrêtées au 31 décembre 2021 et toutes choses égales pa
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 65 -->
 
 #### ACTION (12,3 %)
 
@@ -2105,7 +2050,6 @@ La valeur du « besoin de financement cumulé et actualisé » à l’horizon 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,1 %)
 
@@ -2152,7 +2096,6 @@ A ce titre, un certain nombre d’avantages de pension est toujours versé à d�
 - des rentes d’accidents du travail, pour les agents ayant été victimes d’un accident du travail survenu avant le 1er octobre 1963, régies par le code de la sécurité sociale ; ces rentes sont payées mensuellement. La prévision de dépenses pour 2023 est inférieure à 10 000 €. Les rentes sont aujourd’hui versées par le Service des retraites de l’État (SRE).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Régimes de retraite des mines, de la SEITA et divers Justification au premier euro Programme n° 195 67 -->
 
 - d’allocation sur-complémentaires de retraite : à la suite de la dissolution de l’office, les agents ont été affiliés à des régimes de retraite complémentaire ARRCO. Certains agents, âgés d’au moins 55 ans, ont été mis en position spéciale. A ce titre, l’arrêté du 26 juin 1980 a admis les anciens agents non-journalistes de l’ORTF placés en position spéciale au bénéfice des prestations viagères de retraite « sur-complémentaire » prévues par l’Institution paritaire de retraites interprofessionnelle des salariés (IPRIS) et ce à compter du 1 er janvier 1976. Ce même arrêté a prévu que ces prestations seraient liquidées et payées par l’association pour la prévoyance collective (APC). Une convention établie entre l’État et l’APC a fixé les tâches confiées à l’APC pour le compte de l’État, ainsi que les conditions financières de la gestion. Au cours du 1 er trimestre 2022, 34 allocataires bénéficiaient de ce dispositif. La prévision de dépenses pour 2023 est estimée à 60 000 €.
 

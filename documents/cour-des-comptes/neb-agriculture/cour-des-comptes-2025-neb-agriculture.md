@@ -74,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III LES MOYENS CONSACRÉS À LA POLITIQUE AGRICOLE — p. 49
@@ -107,7 +106,6 @@ La Cour constate en 2025 une sous-budgétisation des dépenses de personnel du p
 La Cour constate également que les justifications des demandes de crédits en PLF de la planification écologique, qui relève des programmes 149 et 206, ne permettaient pas de s’assurer de son caractère raisonnable. La faible exécution des crédits de la planification écologique constatée en 2025 (moins du quart des AE et CP votés en LFI) et l’anticipation de leur redéploiement dès la programmation pour couvrir l’impasse du programme 149, montrent que la budgétisation en PLF de cette action ne correspondait pas aux besoins réels, alors que les informations fournies dans le PAP ne permettent pas d’apprécier le caractère justifié de la prévision de dépense.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Enfin, en 2016 et en 2017, les notes d’exécution budgétaire de la mission AAFAR avaient conclu à l’insincérité de la programmation de la mission, en particulier des programmes 149 et 206, en s’appuyant sur les sous-budgétisations récurrentes et le dégel anticipé de la mise en réserve. La Cour constate que le programme 149 fait à nouveau l’objet d’une sous-budgétisation et que le dégel de la mise en réserve est anticipé dès le document initial de programmation. Ce programme, qui reçoit chaque année un avis défavorable ou réservé du CBCM sur sa soutenabilité, est sous-budgété de façon récurrente, du fait de la non prise en compte des dépenses de crises qui surviennent pourtant chaque année.
 
@@ -150,7 +148,6 @@ Le budget de la mission AAFAR, au-delà des périodes de services votés, est co
 [^1]: 1 Mises en réserve comprises.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Comme les années précédentes, l’exécution de plusieurs dispositifs (FNGRA, TO-DE, etc.) a été repoussée en fin d’exercice, les enveloppes programmées initialement servant de variable d’ajustement pour financer les aides d’urgence qui ne sont pas budgétées en LFI. Pour éviter certaines impasses budgétaires, le MAASA a également procédé à de nombreux redéploiements en gestion, ainsi qu’à des virements entre programmes.
 
@@ -229,7 +226,6 @@ En 2025, la mission AAFAR a bénéficié, en loi de finances initiale (LFI), d�
 L’exécution 2025 a débuté sous le régime des services votés, qui a pris fin le 17 février et n’a pas eu d’incidences majeures sur l’exécution. La gestion a été affectée par l’annulation des crédits mis en réserve au cours de cette période, puis par des gels et des surgels. L’exercice a été également marqué par la résurgence des épizooties, la poursuite de la réforme de l’assurance récolte (programme 149), la mise en œuvre de la police sanitaire unique (programme 206), ainsi que la suspension et le report de projets immobiliers (programme 215).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Mission Agriculture, alimentation, forêt et affaires rurales
 
@@ -294,7 +290,6 @@ La prévision d’exécution pour le programme 149 au premier semestre s’est �
 [^2]: 2 Les dépenses obligatoires sont les dépenses pour lesquelles le service fait a été constaté au titre de l’exercice précédent et dont le paiement n’est pas intervenu avant le 31 décembre de l’année précédente. Ce sont, comptablement, des charges à payer. 3 Les dépenses inéluctables sont les restes à payer à échoir au cours de l'exercice, les dépenses afférentes au personnel en fonction et les dépenses liées à la mise en œuvre des lois, règlements et accords internationaux.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le programme 206 a été largement dominé par le contrôle des maladies animales. En effet, 111 M€ de dépenses en AE et moins de 93,5 M€ en CP ont été planifiés, dont près de 3,6 M€ de dépenses obligatoires. La lutte contre les maladies animales ainsi que la protection et le bien-être animal représentent près de la moitié de la programmation des AE (55 M€) et près de 60 % des CP (56 M€). La sécurité sanitaire de l’alimentation correspond à environ 30 % de la programmation en AE et en CP.
 
@@ -320,7 +315,6 @@ Par rapport à 2024, le plafond d’emplois prévisionnel pour 2025 baisse de 2 
 Enfin, le programme 381 ne comporte qu’une action et concerne l’allègement des cotisations et contributions sociales au bénéfice des employeurs, pour les travailleurs occasionnels et les TO-DE. Le responsable de programme n’a identifié aucune dépense au cours du premier trimestre.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 #### B - Une programmation soutenable en raison de la durée restreinte des services votés
 
@@ -351,7 +345,6 @@ La consommation par programme en période de services votés, achevé le 17 fév
 La consommation des dépenses de personnel (titre 2) a été limitée à la paye du mois de janvier pour 75 M€. Les recrutements intervenus ont consisté principalement en des remplacements ciblés de départs définitifs (mobilités, retraites, fins de contrats) ou pallié des situations de crise, avec des renforts ciblés à plafond constant et en respectant les schémas d’emplois en projet de loi de finances 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 2 - Une période des services votés qui a eu peu d’impacts sur la gestion
 
@@ -376,7 +369,6 @@ Les moyens alloués par la loi de finances initiale (LFI) pour l’année 2025 s
 [^4]: 4 Annexe 2.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t136 pages=19 -->
 - **Titre** : Tableau n° 4 : ressources budgétaires allouées en LFI 2024 et 2025 (en M€)
@@ -406,7 +398,6 @@ Les crédits du programme 149 sont en baisse. Si l’on neutralise la planificat
 En avril 2025, le CBCM a rendu un avis défavorable en raison de l’insoutenabilité de la programmation. Il a proposé des mesures pour ramener les dépenses dans la limite des ressources prévisionnelles disponibles et invité le responsable de programme à « élaborer une programmation soutenable » d’ici le premier compte-rendu de gestion au mois de juin.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 2 - Une diminution des ressources du programme 206
 
@@ -429,7 +420,6 @@ Le programme 381, créé en 2023, comporte, à l’instar de l’exercice préc�
 [^5]: 5 La convention financière qui lie l’État à la CCMSA date du 29 février 2009 et celle la liant à l’UNEDIC date du 1er mars 2019. Cette dernière devait s’éteindre fin 2025 mais qui finalement est pérennisé.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 En 2025, le dispositif a été pérennisé et étendu aux coopératives et aux coopératives d'utilisation des matériels agricoles (CUMA), tandis que le plafond des cotisations a été augmenté6.
 
@@ -450,7 +440,6 @@ Le schéma d’emplois prévisionnels est réduit de 46 emplois pour l’ensembl
 [^6]: 6 Cette augmentation par un élargissement de ce dispositif en augmentant le plafond de cotisation, passant de 1,20 à 1,25 SMIC (qui lui-même est réévalué).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### III - Une gestion marquée par une instabilité budgétaire
 
@@ -498,7 +487,6 @@ LFI Exécution
 Source : Cour des comptes
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 #### B - Des mouvements de crédits nombreux, mais dont l’incidence est faible sur la totalité de l’année
 
@@ -528,7 +516,6 @@ Ces gels successifs ont eu peu d’incidence du fait des dégels. Par exemple, l
 [^7]: 7 Le tableau en annexe présente tous les mouvements de crédits.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t136 pages=24 -->
 - **Titre** : Tableau n° 6 :  synthèse des mouvements de crédits par programme (en M€)
@@ -562,7 +549,6 @@ Ainsi,
 - 79 M€ d’AE non engagées cumulées depuis 2021 ont été reportées sur le programme 215, pour des projets immobiliers et informatiques en retard ;
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 - 71 M€ ont été remontés des opérateurs et rétablis.
 
@@ -587,7 +573,6 @@ Dans le document de programmation initiale (DPI), le programme 206 affichait un 
 La planification écologique, a été introduite en 2024 par le biais de deux actions spécifiques au sein des programmes 149 et 206, avec près de 1,28 Md€ d’AE et 744 M€ en CP. La justification au premier euro du PAP 2024 faisait apparaître le détail des mesures par sous- actions. En 2025, le taux d’exécution des actions de Planification écologique pour les deux programmes a finalement atteint 30 % en AE et en CP, et seulement 25 % en AE et 24 % en CP pour le programme 149. En comparaison, l’exécution des crédits de la LFI 2024 s’élevait à 69 % en AE et 54 % en CP pour l’ensemble des mesures de planification.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Dans son avis sur le DPI du programme 149, le CBCM note que la planification écologique affiche une impasse qui est à rapprocher des mouvements de fongibilité programmés par le MAASA. Il est ainsi prévu, dès le début de la gestion, de réduire les ressources de la planification de 83 M€ en AE et 61 M€ en CP pour financer d’autres dispositifs, essentiellement les aides de crises, ce qui était déjà le cas l’année précédente.
 
@@ -608,7 +593,6 @@ En 2025, la prévision d’exécution réalisée s’écarte des crédits votés
 Dans son avis sur DPI, le CBCM souligne que les impasses constatées sont à peu près équivalentes au montant de la mise en réserve, qui ne repose donc pas sur un objectif de non-mobilisation. Il s’agit là d’un retour à une pratique ancienne, puisqu’en 2017, la Cour recommandait dans sa note d’exécution budgétaire de la mission AAFAR d’« adopter une programmation budgétaire qui n’anticipe pas la levée de la réserve de précaution » pour respecter la sincérité budgétaire.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Le programme 149 reçoit chaque année un avis défavorable du CBCM sur sa soutenabilité. En 2025, l’avis est non seulement défavorable, mais le CBCM écrit qu’il « conduit à s’interroger sur la sincérité de l’ensemble de la programmation proposée par le MAASA pour le programme 149 » (p. 18).
 
@@ -625,7 +609,6 @@ Comme en 2024, la consommation de l’action 22 est légèrement inférieure aux
 En conclusion, comme en 2016 et 2017, la Cour rappelle que la programmation budgétaire ne doit pas anticiper la levée de la réserve de précaution. Elle souligne à nouveau l’insoutenabilité récurrente du programme 149, qui découle de la non-budgétisation des aides de crise. Elle demande que la justification au premier euro soit suffisamment robuste pour l’ensemble des programmes de la mission, pour qu’il soit possible de s’assurer du caractère raisonnable de la budgétisation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### IV - Un niveau de dépense en baisse
 
@@ -670,7 +653,6 @@ Source : Cour des comptes. Les dépenses sont en € courants et non en euros co
 Les dépenses d’intervention représentent 46,5 % du total de la mission, soit 1,9 Md€.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### Graphique n° 5 : proportion des CP par catégories de dépenses
 
@@ -729,7 +711,6 @@ Sur les cinq derniers exercices, l’ensemble des autres titres de dépenses a a
 [^0]: 0 M€
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### 2 - Une réduction des dépenses de fonctionnement, mais un pré-financement des aides communautaires à revoir
 
@@ -759,7 +740,6 @@ Source : Cour des comptes, d’après CBCM
 Le montant des refus d’apurements communautaires stricto sensu est en forte baisse (- 67 %). Il atteint 28,6 M€ (contre 88 M€ en 2024). Il est historiquement bas, car il ne concerne que le reliquat des audits de l’ancienne programmation de la PAC. La moyenne sur les cinq dernières années montre cependant une relative stabilité (environ 120 M€ par an) et témoigne des progrès réalisés dans la maîtrise du risque. Dans sa réponse à la Cour, le MAASA souligne qu’il est encore trop tôt à ce stade pour évaluer l'impact de la réforme de la PAC et la mise en place du plan stratégique national (PSN). Les premiers audits sur les aides du PSN ont débuté fin 2024 et les échanges contradictoires avec la Commission ne sont pas terminés. Les apurements comptables et de conformité perdureront et les premières discussions montrent que la Commission n'a pas abaissé son niveau d'exigence en la matière. Si le montant des refus d’apurements repartait à la hausse, la provision pour aléa serait sous-budgétisée.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Les frais de préfinancement des aides européennes atteignent 41,2 M€ (contre 26,3 M€ en 2023 et de 67,2 M€ en 2024). Bien qu’en baisse, ils constituent une dépense importante, qui, n’étant pas distinguée du montant des refus d’apurements communautaires, ne peut être identifiée au moment du vote du budget. Ces frais sont liés aux modalités de préfinancement des aides agricoles communautaires avant leur remboursement par l’Union européenne. Pour financer les aides européennes, l’ASP bénéficie d’avances de l’Agence France Trésor (AFT), qui alternent avec des emprunts bancaires. Entre 2018 et 2022, l’ASP a pu emprunter à des taux d’intérêt négatif, mais les taux sont remontés entre 2023 et 2025. Les intérêts des avances AFT entre le 10 octobre 2024 et le 8 janvier 2025 s’élèvent à eux seuls à 35 M€ (soit 85 % du total). Ces montants doivent inciter le MAASA à mener une réflexion sur les modalités de financement des aides de la PAC afin d’en limiter le coût, et procéder à une distinction dans les PAP et les RAP des frais de préfinancement permettant d’expliquer le montant des provisions pour aléas.
 
@@ -786,7 +766,6 @@ L’exécution du programme 149 s’est établie à 1,9 Md€ en AE et à 2,57 M
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après CBCM
 
@@ -815,7 +794,6 @@ Comme en 2024, l’exercice 2025 est marqué par une forte sous-exécution de l�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Source : Cour des comptes, d’après MAASA et CBCM.
 
@@ -842,7 +820,6 @@ Le programme 215 a bénéficié d’une augmentation de ses ressources budgétai
 [^8]: 8 Les AENE sont des AE non engagées mais affectées à des projets immobiliers et sont conservées d’une année sur l’autre.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 4 - Le programme 381 toujours en doublon avec l’action relative à la protection sociale du programme 149
 
@@ -874,7 +851,6 @@ Hors CAS Pensions, les dépenses de personnels ont cru de 3,5 %, passant de 673 
 Le programme 206 présente un niveau d’exécution de ses crédits supérieur de 17,3 M€ à la LFI, dont 8,95 M€ pour les crédits hors CAS Pensions et 8,36 M€ pour ceux du CAS. Dès le document de programmation unique des emplois et des crédits de personnel (DPGECP), le programme 206 affichait un déficit de - 15,17 M€, dont - 8,28 M€ sur les crédits hors CAS Pensions et - 6,89 M€ sur le CAS. L’une des raisons est le retard du reclassement des vétérinaires inspecteurs contractuels au sein du nouveau référentiel daté du 11 octobre 2023, qui génère une rétroactivité estimée à 7 M€ et qui n’a pas été correctement anticipé en LFI. Le déficit s’est aggravé en gestion pour atteindre - 18,13 M€, dont - 10,02 M€ sur les crédits hors CAS Pensions et - 8,11 M€ sur le CAS.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Le MAASA a procédé à des rétablissements de crédits de 1,6 M€ sur le programme 206. En fin de gestion, la paie de décembre a été financée au moyen du dégel intégral de la réserve de précaution pour 1,8 M€ dont 1,4 M€ hors CAS Pensions et 0,4 M€ sur le CAS, d’un décret de virement à hauteur de 2 % des crédits de la LFI en provenance du programme 143 pour un montant de 7,2 M€ pour les crédits hors CAS Pensions et d’un arrêté de répartition à partir du programme 551 pour 11 M€, dont 2,5 M€ pour les crédits hors CAS Pensions et 8,5 M€ pour le CAS.
 
@@ -905,7 +881,6 @@ Cette sous-consommation est à relativiser. D’une part, le taux d’exécution
 La gestion des dépenses de personnels de la mission est affectée par les décalages consécutifs de la réforme de l’IFSE et des débasages liés à la décentralisation, dont les répercussions sont décalées dans le temps. Certaines réformes n’ont pas été correctement anticipées. Le référentiel de rémunération des contractuels a été stabilisé, mais avec des écarts sur les hypothèses de départ, du fait des retards. L’ensemble demande des recalibrages d’année en année, qui se traduisent par des difficultés à respecter le schéma d’emplois. Le MAASA indique aussi que l’impact sur le CAS pension de la substitution des non-fonctionnaires aux fonctionnaires est difficile à appréhender. Au regard des exercices précédents et de l’impasse budgétaire constatée sur le programme 206 (voir supra), il est indispensable de consolider la budgétisation des dépenses de personnel au niveau de chaque programme afin de limiter, en cours d’exercice, le recours à des mouvements de crédits entre programmes (notamment depuis le programme 143).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### D - Trois avis défavorables du CBCM en fin de gestion
 
@@ -920,7 +895,6 @@ Le budget de la mission est contraint par la rigidité budgétaire due aux repor
 [^9]: 9 Le CBCM peut rendre un avis préalable défavorable dans le cadre des échanges informels avec les ordonnateurs, sans que celui-ci ait un caractère réglementaire. Ce type d’avis procède des relations d’usage de travail. Il existe en revanche des avis réglementaires que le CBCM peut rendre, en vertu de l’arrêté de contrôle budgétaire. Ces avis sont prévus par l’article 103 du décret GBCP.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 #### A - Des restes à payer élevés, malgré une baisse par rapport à 2024
 
@@ -953,7 +927,6 @@ La dette de l’État auprès de la CCMSA pour 2025 est évaluée à 99,7 M€. 
 La Cour constate que le programme 381 ne répond toujours pas à l’exigence de spécialité des crédits et que l’apurement progressif de la dette n’a pas été réalisé ou même budgété. La couverture du TO-DE par deux programmes a un impact direct sur le remboursement de la dette de l’État vis-à-vis de la Caisse centrale de mutualité sociale agricole (CCMSA), dans la mesure où celle-ci a été réalisée en majeure partie sur le programme 149, alors que la budgétisation du remboursement s’effectue désormais sur deux programmes différents. La Cour réitère donc sa recommandation de réintégrer l’action unique du programme 381 dans le programme 149 et de solder la dette de l’État vis-à-vis de la CCMSA.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### C - Des reports dont la dynamique reflète la mise en œuvre des mesures de crise
 
@@ -990,7 +963,6 @@ Ces reports de crédits concernent le programme 149 pour 181 M€ en CP, dont 16
 La planification écologique a pour objectif de financer des projets concourant à l’accélération de la transition écologique. En agriculture, la planification écologique vise la durabilité et la pérennité de nos systèmes de production agricoles, alimentaires et forestiers nationaux. Sa mise en œuvre en 2024 a fait bondir le nombre d’actions cotées « en faveur de l’environnement ». En 2022 et 2023, 54 actions étaient cotées « favorables ». En 2024, leur nombre est passé à 230 et s’élève encore à 114 en 2025. L’atténuation du réchauffement climatique, l’adaptation, la protection de la biodiversité et la lutte contre la pollution ont évolué dans les mêmes proportions, avec un rythme très soutenu pour l’atténuation climatique, qui passe de sept actions en 2023 à 62 actions en 2024. La qualité de l’eau, malgré la planification écologique a vu peu d’actions engagées en sa faveur. Enfin, le traitement des déchets est le seul domaine en réduction (graphique n°10).
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 ###### Graphique n° 10 : nombre de cotations positives par action et domaine entre 2022 et 2025
 
@@ -1038,7 +1010,6 @@ Le budget vert se fonde sur l’exécution budgétaire en année n-2, la LFI en 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Si le budget vert se fondait sur l’exécution, les cotations seraient sensiblement modifiées. De plus, avec les changements réguliers de méthodologie, l’impact réel des dépenses de la mission sur l’environnement est insuffisamment objectivé.
 
@@ -1097,7 +1068,6 @@ En 2025, le programme 149 a financé la mise en œuvre de nouvelles mesures dite
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### A - Des crises devenues structurelles
 
@@ -1162,7 +1132,6 @@ Les rétablissements de crédits en cours d’exercice viennent minorer les cons
 Le FNGRA est géré par la Caisse centrale de réassurance (CCR) pour le compte de l’État. Depuis la réforme de l’assurance récolte appliquée à partir de janvier 2023 et la création de l’indemnisation fondée sur la solidarité nationale (ISN), le FNGRA prend en charge trois types de dépenses :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - les dépenses relatives au régime des calamités agricoles pour les seules pertes de fonds ;
 
@@ -1215,7 +1184,6 @@ Les ambitions en termes de nombre de contrôles ont été réduites pour la poli
 Les systèmes d’information de la DGAL font l’objet d’une refonte globale qui est programmée pour 2026 et qui devrait s’achever en 2033. Dans l’attente de son démarrage, deux opérations ont été lancées en 2025. La réécriture de SIGAL, système d’information historique de la DGAL qui assure la traçabilité des contrôles via les analyses, le paiement des vétérinaires et les plans de surveillance et de contrôle, a donné lieu à la création d’une tranche fonctionnelle de 5,6 M€. 1,6 M€ en AE et 0,9 M€ en CP ont été consommés. La refonte intégrale du système d’information de suivi des mouvements d’animaux (SINEMA), en remplacement de la Base de données nationale d’identification (BDNI), a donné lieu à la création d’une tranche fonctionnelle de 13,2 M€, avec une consommation de 2,2 M€ en AE et 0,06 M€ en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### III - Le programme 215 : de nombreux retards dans les projets immobiliers et informatiques
 
@@ -1294,7 +1262,6 @@ Les dépenses fiscales prévues dans le projet de loi de finances 2025 s’élè
 [^9]: 9 209 9 502 9 353 9 494 9 975 9 384 9 384 9 394
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : dépenses fiscales et budgétaires de la mission AAFAR en PLF 2025 (en M€)
 
@@ -1369,7 +1336,6 @@ Le rendement prévisionnel des huit taxes affectées aux opérateurs du MAASA es
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### 2 - Des dépenses globalement en hausse, mais une dynamique très contrastée selon les opérateurs
 
@@ -1449,7 +1415,6 @@ Sur l’ensemble des opérateurs, les effectifs sont globalement stables (tablea
 Le MAASA indique que certains opérateurs ont manqué de visibilité, du fait de l’absence de vote de la loi de finances en 2024. Certains d’entre eux ont anticipé une baisse d’effectifs sur la base du PLF et ont voté en budget initial (BI) un schéma d’emplois qu’ils pensaient ajusté au plafond législatif de l’autorisation parlementaire. Ce schéma a été validé par la DB, en même temps que le BI. Les opérateurs n’ont pas répercuté l’écart entre la LFI finalement votée et le PLF. Certains opérateurs rencontrent également des difficultés de recrutement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### C - Des déficits qui ne sont pas réduits par la mobilisation d’une trésorerie pourtant très élevée
 
@@ -1510,7 +1475,6 @@ AFT .................. Agence France Trésor AMM ................ Autorisation d
 Annexe n° 1 : suivi des recommandations ............................................................................................. 60 Annexe n° 2 : mouvements de crédits de l’exercice 2025 (en M€) ........................................................ 63 Annexe n° 3 : avis du CBCM par programme* en  période de services votés ....................................... 64
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t145 pages=60 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations
@@ -1535,7 +1499,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après les réponses de la SG MAASA
 
@@ -1582,7 +1545,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t161 pages=64 -->
 - **Titre** : Annexe n° 3 :  avis du CBCM par programme* en  période de services votés

@@ -60,12 +60,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DES CRÉDITS Pouvoirs publics Mission 7 -->
 
 ## PRÉSENTATION DES CRÉDITS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission PRÉSENTATION DES CRÉDITS PLF 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET ACTION
 
@@ -94,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DES CRÉDITS Pouvoirs publics Mission 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -123,14 +120,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 ## ÉLÉMENTS RELATIFS AUX DOTATIONS ACCORDÉES À LA
 
 ## PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 Les dispositions de l'article 115 de la loi de finances pour 2002 prévoient, pour la Présidence de la République, la production d'un document budgétaire destiné à l'information du Parlement. Le présent document est établi alors même que se met en place le comité de réflexion et de proposition sur la modernisation et le rééquilibrage des institutions de la Cinquième République. Or, parmi les sujets de réflexion impartis à celui-ci par la lettre de mission qui lui a été adressée, figure notamment la question du budget de la Présidence de la République, de sa plus grande transparence et de son contrôle. C'est la raison pour laquelle la dotation sollicitée pour la Présidence de la République, au titre de l'année 2008, reprend en volume (avec une inflation de 1,6 %) le montant des crédits de l'année précédente. Les conséquences d'ordre budgétaire des travaux du comité seront dégagées le moment venu. LA PRÉSENTATION BUDGÉTAIRE
 
@@ -160,7 +155,6 @@ Les dispositions de l'article 115 de la loi de finances pour 2002 prévoient, po
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 ## CHARGES
 
@@ -173,7 +167,6 @@ Les charges prévisionnelles pour 2008, d'un montant total de 32 657 140 € (+ 
 Les charges des services (secrétariat général, cabinet, état-major particulier, commandement militaire, services administratifs) représentent 46,91 % du budget de la Présidence de la République (15 320 000 €). Regroupant les dépenses de fonctionnement des services et d'entretien des immeubles (14 070 000 €), ainsi que les dépenses d'équipement et de travaux (1 250 000 €), elles sont en cours de réduction pour compenser la progression des frais de personnel. Toutes sont gouvernées par le souci de recherche permanente de la qualité aux coûts les mieux adaptés. S'y ajoute, d'une manière sans cesse croissante, l'intégration dans la politique d'achat d'une démarche de développement durable prenant en compte la qualité écologique des produits et des services. Le poste principal de crédits (8,57 M€) permet d'assurer le fonctionnement courant des services et l'entretien des résidences présidentielles. Les dépenses courantes concernent, tout d'abord, les moyens de fonctionnement du secrétariat général, du cabinet et des services (5,65 M€). Il s'agit notamment de l'achat de fournitures diverses, de petit équipement et de mobilier de bureau, de la location et de la maintenance des équipements, du nettoyage des locaux (2,2 M€). Par ailleurs, 800 000 € sont affectés aux services logistiques et principalement à l'entretien des véhicules du parc automobile et à l'achat de carburant, à l'impression de documents protocolaires ou encore aux travaux photographiques et aux installations audiovisuelles. S'ajoutent à cette catégorie de dépenses courantes les dépenses d'intendance (2,25 M€) qui se répartissent en deux postes principaux : les achats (1,7 M€) et les prestations extérieures (0,55 M€). Enfin, les crédits demandés prennent en compte le fonctionnement de la crèche et les frais de location immobilière des locaux situés au 22 rue de l'Elysée (0,4 M€). Les dépenses d'entretien (2,92 M€) concernent les immeubles affectés à la Présidence de la République. Ces locaux et résidences, qui appartiennent à l'État, sont (à l'exception du Domaine de Souzy-la-Briche) des monuments historiques (le Palais de l'Elysée, l'Hôtel Marigny, les immeubles situés 2, 4 et 14, rue de l'Elysée, le Palais de l'Alma, situés à Paris, le pavillon de la Lanterne, le Fort de Brégançon, les domaines nationaux de Marly-le-Roi et de Rambouillet), et par conséquent placés sous la responsabilité du ministère de la culture, au titre de la conservation du patrimoine de l'État.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 Les dépenses liées à ces immeubles concernent les fluides (0,87 M€), les achats de matériaux et d'outillage (0,3 M€), les réparations et travaux d'entretien courant des locaux et des jardins (0,9 M€) ainsi que la maintenance des différentes installations (0,85 M€). Le deuxième poste de crédits est affecté aux charges liées au traitement automatisé de l'information : informatique, bureautique, télécommunications, site internet de la Présidence de la République (4,5 M€). Les principales dépenses de télécommunications sont regroupées dans les deux postes suivants : les communications téléphoniques (1,45 M€), le fonctionnement du standard et les frais de maintenance des installations qu'il s'agisse du réseau téléphonique, des liaisons louées, des réseaux (environ 1,6 M€). Les dépenses dans le domaine informatique et bureautique concernent principalement l'achat de consommables et de licences d'exploitation (0,25 M€), la maintenance et l'évolution des applications (0,3 M€) ainsi que la maintenance et la location de matériels (0,75 M€). Les crédits affectés au site internet de la Présidence de la République sont maintenus à 0,15 M€. Les autres charges de fonctionnement courant concernent les frais d'assurances, de documentation (abonnements, achats d'ouvrages) et les frais postaux (1 M€). Les charges d'équipement et de travaux représentent 8,16 % des charges des services (1 250 000 M€). Au sein de ce poste, figurent traditionnellement les charges de renouvellement du parc automobile de l'Elysée. Au 1er juillet 2007, ce parc se compose de 55 véhicules et 7 scooters, assurés dans les conditions du droit commun et entretenus par un service propre à la Présidence de la République. S'y ajoutent les charges d'équipements techniques (télécommunications, vidéo, informatique). En revanche, ne figurent pas dans le budget de la Présidence de la République les crédits nécessaires au financement des travaux importants  ou des grosses réparations : dans un souci de cohérence administrative, ces crédits ont toujours été rattachés au ministère de la culture, au titre de la conservation du patrimoine de l'État.
 
@@ -186,7 +179,6 @@ Les crédits alloués à la dotation du Président de la République sont recond
 Les charges de personnel représentent 51,38 % des charges, pour un montant total de 16 780 652 €. Au 1er juillet 2007, les effectifs globaux de la Présidence de la République s'établissent à : 983,- 591 personnels civils, 392 personnels de statut militaire - (cf. tableau joint donnant la répartition par entité et par catégorie). La progression des frais de personnels est liée à l'augmentation raisonnable du nombre de personnels affectés à la Présidence de la République, justifiée par l'importance de l'activité présidentielle. La quasi-totalité des personnels est en fonction à Paris. La Présidence de la République n'ayant jamais eu ses propres corps de fonctionnaires, ses effectifs sont essentiellement constitués de fonctionnaires mis à disposition et payés par les administrations centrales de l'État.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 Les dépenses se répartissent ainsi :
 
@@ -209,7 +201,6 @@ Les charges exceptionnelles, d'un montant de 320 000 €, représentent moins de
 Les produits divers sont évalués à  365 000 €. Ce sont  notamment les contributions des personnels au fonctionnement de la crèche et les intérêts du compte de dépôt de fonds au Trésor (sur ce compte chèques, dont l'ouverture résulte d'une décision du ministère de l'économie et des finances du 15 juin 1981, sont assignées et effectuées toutes les opérations de recettes et de dépenses de la Présidence de la République). L'ensemble de ces ressources vient en déduction des charges (32 657 140 €) pour la détermination du montant des crédits nécessaires au fonctionnement de la Présidence de la République. La dotation 2008 demandée pour le fonctionnement de la Présidence de la République s'établit à : 32 292 140 € (soit + 1,60 % par rapport au budget 2007).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 ## ANNEXE
 
@@ -239,14 +230,12 @@ Les produits divers sont évalués à  365 000 €. Ce sont  notamment les contr
 personnels civils 591 personnels militaires 392 (*) services comportant plus de 10 collaborateurs
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## ÉLÉMENTS RELATIFS AUX DOTATIONS ACCORDÉES AUX
 
 ## ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 L’article 7 de l’ordonnance n°58-1100 du 17 novembre 1958 relative au fonctionnement des assemblées parlementaires est rédigé comme suit : « Chaque assemblée parlementaire jouit de l’autonomie financière. Les crédits nécessaires au fonctionnement des assemblées parlementaires font l’objet de propositions préparées par les questeurs de chaque assemblée et arrêtées par une commission commune composée des questeurs des deux assemblées. Cette commission délibère sous la présidence d’un président de chambre à la Cour des comptes désigné par le premier président de cette juridiction. Deux magistrats de la Cour des comptes désignés par la même autorité assistent la commission ; ils ont voix consultative dans ses délibérations. Les propositions ainsi arrêtées sont inscrites au projet de loi budgétaire auquel est annexé un rapport explicatif établi par la commission mentionnée à l’alinéa précédent. »
 
@@ -265,12 +254,10 @@ La loi de finances pour 2006 a été la première loi qui a reçu une applicatio
 - dotation « La Chaîne Parlementaire », comportant elle-même deux actions (LCP-AN et Public Sénat). Dans le cadre de cette répartition, l’Assemblée nationale n’a pas modifié la présentation de son budget pour 2008, identique à celle des quatre années précédentes. La présentation adoptée par le Sénat pour l’exercice 2008 permet, grâce à la modernisation de son système d’information budgétaire et comptable engagée en 2002, de mieux appréhender ses engagements à moyen terme et de mieux suivre l’exécution de ses opérations pluriannuelles. Ainsi, à titre expérimental, la présentation retenue pour 2008 fait désormais ressortir des autorisations de programme et des crédits de paiement appliqués aux opérations les plus significatives, qu’elles relèvent de la section de fonctionnement ou de la section d’investissement. Une opération pluriannuelle correspond à une dépense identifiée, étalée sur deux exercices au moins. Elle comporte une date d’ouverture et une date de clôture ainsi qu’un échéancier de consommation des crédits par exercice. Les crédits qui n’auront pas été utilisés au cours d’un exercice seront automatiquement reportés sur le suivant. Par contre, les crédits du budget « opérations pluriannuelles » ne seront pas fongibles avec ceux du budget annuel. Pour la première fois, la commission commune dispose en 2007 des comptes des deux assemblées parlementaires pour l’année écoulée, soit 2006. Cette information permet d’éclairer utilement l’examen de leur projet de budget. Comme les années précédentes, chacune des deux assemblées prévoit, parmi les ressources, un prélèvement sur ses disponibilités.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 L’harmonisation des présentations budgétaires et comptables des deux assemblées trouve sa limite dans le principe d’autonomie de chaque assemblée, qui a pour conséquence de maintenir plusieurs différences de nomenclature et de méthode budgétaire. Ainsi, les assemblées gèrent les caisses des retraites des députés, des sénateurs et des agents de leurs services selon des règles qui ne sont pas identiques : les statuts des personnels ne sont pas communs aux deux chambres ; il est de plus nécessaire de tenir compte des différentes conditions d’exercice du mandat selon qu’il s’agit d’un député ou d’un sénateur (âge d’éligibilité, durée du mandat, absence de dissolution pour le Sénat etc.), ce qui n’a pas empêché les assemblées d’établir entre elles les coordinations indispensables pour tenir compte en particulier du fait que rien n’interdit aux parlementaires de se faire élire successivement dans l’une ou l’autre. S’agissant de la gestion financière des caisses de retraites, l’Assemblée nationale a retenu le système de la répartition, tandis que le Sénat a choisi un système mixte en utilisant les revenus des capitaux affectés à ses caisses pour payer une partie des pensions. S’agissant de la nomenclature budgétaire et comptable, l’Assemblée regroupe dans le compte 65 « charges parlementaires » à la fois les indemnités parlementaires et charges sociales correspondantes, et les frais de secrétariat et autres charges parlementaires. Le Sénat classe les rémunérations et charges sociales dans le compte 64 et les charges relatives à l’accomplissement du mandat parlementaire dans le compte 65 « autres charges de gestion courante ». Au sein des « charges parlementaires », l’Assemblée range l’indemnité représentative de frais de mandat dans la rubrique « secrétariat parlementaire », alors que le Sénat, au sein des « autres charges de gestion courante », range cette même indemnité dans la rubrique « aides à l’accomplissement du mandat parlementaire ». L’Assemblée nationale et le Sénat, pour prévoir les dépenses de traitements, indemnités, salaires et charges sociales, ont retenu, pour 2008, une valeur moyenne du point d'indice de la fonction publique de 54,41 € en augmentation de 0,33% par rapport à la valeur retenue pour le budget de 2007 (54,23 €). Ce chiffre ne prend pas en compte les éléments de la politique salariale du nouveau Gouvernement dont les Assemblées devront tirer, le moment venu, toutes les conséquences par voie d’amendement à la loi de finances.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -311,7 +298,6 @@ Le projet de budget de l’Assemblée nationale conduit à constater que les cr�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ## CHARGES
 
@@ -332,7 +318,6 @@ Les crédits demandés à ce titre augmentent de 2,25% pour atteindre 164 579 05
 Avec 287 581 820 €, les charges parlementaires diminuent de 3,39%. Cette baisse résulte d’évolutions contrastées. Ainsi, l’augmentation de 0,41% des indemnités et prestations familiales, qui s'élèvent à 49 198 710 €, découle de la croissance limitée de la valeur du point d’indice budgétée. Faisant suite à la hausse déjà inscrite dans le budget 2007, les charges sociales progressent encore en 2008 (+ 6,34% avec 67 878 650 €). L’évolution tient essentiellement aux pensions des anciens députés dont le coût croîtra de + 7,18% à cause de l’indexation de ces pensions sur l’inflation et de l’effet en année pleine du renouvellement de juin 2007. La valeur des contributions aux frais de secrétariat, soit 151 316 450 €, revient au niveau des dépenses réalisées en 2006 ; elle connaît donc une forte baisse de 8,64% par rapport au budget pour 2007 qui intégrait le coût des indemnités versées à l’occasion du licenciement des collaborateurs des députés non réélus. Les autres charges parlementaires sont stables. Cette tendance résulte essentiellement de la croissance des crédits pour les charges de représentation de l’Assemblée nationale (+ 19,60%) qui retrouvent le niveau réalisé en 2006 et, à l’inverse, de la baisse des autres charges parlementaires (- 12,47%) imputable au fait que l’équipement bureautique des députés en circonscription aura été effectué, pour sa plus grande part, dès le second semestre 2007.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 ## AUTRES CHARGES
 
@@ -343,7 +328,6 @@ Les autres charges de fonctionnement représentent, hors dépenses exceptionnell
 Les crédits d'investissement, qui s'étaient accrus de 37,92% de 2005 à 2006 puis de 64,54% de 2006 à 2007 connaissent une baisse substantielle de 17,67% pour 66 612 600 €. La baisse (-17,77%) des crédits d'investissements prévus pour les immobilisations corporelles, qui représentent 62 804 600 €, soit 94% de l'ensemble des immobilisations, a deux causes principales : le coût du programme pluriannuel de restructuration complète des deux immeubles situés 101 rue de l'Université et 32 rue Saint Dominique décroît de manière importante (- 26,16%) ; le remplacement des équipements informatiques des bureaux occupés par les députés à l’Assemblée nationale (2,1 M€ en 2007) est achevé. Cependant, en dehors du programme pluriannuel précité, les dépenses d’immobilisations corporelles (c’est-à-dire, concrètement, le coût des travaux effectués sur les autres immeubles de l’Assemblée nationale) augmentent de 8,75%, limitant l’ampleur de la baisse des crédits d’investissement. Ces dépenses de travaux recouvrent des programmes de sécurité des installations techniques, d’amélioration de la sécurité des personnes et de conservation du patrimoine de l’Assemblée. La dotation en faveur des immobilisations incorporelles diminue très fortement de 54,34%, après le remplacement en 2007 des équipements informatiques (et donc des logiciels) des bureaux occupés par les députés à l’Assemblée nationale ; cette baisse affecte aussi les achats de logiciels pour le système central et ceux pour les réseaux et la bureautique des services. Les dépenses imprévues sont stables à  3 200 000 €. RESSOURCES
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 ## PRODUITS DIVERS
 
@@ -364,7 +348,6 @@ Le prélèvement sur les disponibilités financières de l'Assemblée nationale 
 - une augmentation de 0,75% en valeur de la dotation budgétaire, induisant sa baisse en volume.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 # SÉNAT
 
@@ -373,7 +356,6 @@ La dotation du Sénat pour 2008 est fixée à 327 694 000 € contre 314 487 165
 La dotation de l’Etat est fixée en 2008 à 315 487 000 € contre 301 865 785 € en 2007, soit une progression de 4,51% en valeur et d’un peu moins de 3% en volume. Le prélèvement sur le report à nouveau est arrêté à 8 418 000 € contre 7 414 000 € en 2007, en augmentation de 13,54%. Cette progression sensible est destinée en priorité à couvrir des dépenses d’investissement et notamment la transformation d’appartements en bureaux dans l’immeuble sis 75, rue Bonaparte. Au total, pour l’exercice de la mission institutionnelle du Sénat, les charges nettes de fonctionnement et les dépenses d’investissement prévisionnelles s’élèvent à 323 905 000 € contre 309 279 785 € pour 2007, soit une progression de 4,73% en valeur et d’un peu plus de 3% en volume. La section de fonctionnement ressort en 2008 à 310 630 000 € contre 300 051 785 € en 2007, en accroissement de 3,53%. Les recettes d’exploitation estimées à 4 782 850 € sont en diminution de 5,58% par rapport à l’année précédente. La section d’investissement s’élève quant à elle à 13 275 000 € contre 9 228 000 € en 2007, soit une augmentation de 43,86%. Le tableau page suivante retrace l’évolution détaillée des charges et des produits.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 <!-- tableau id=p027-t139 pages=27 -->
 - **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
@@ -413,7 +395,6 @@ Avec 315 412 850 € contre 305 117 285 € en 2007, les charges de fonctionneme
 - Les indemnités des sénateurs (29 144 200 €) augmentent de 2,62%. Outre, la valeur du point telle qu’elle est connue aujourd’hui, cette hausse correspond pour l’essentiel (1,64%) à la création de dix nouveaux sièges lors du prochain renouvellement triennal d’octobre 2008, en sus des sièges pour Saint Barthélemy et Saint Martin. Le reste de l’augmentation tient à la progression du compte « indemnités de fonction » (+ 7,26%), dépense précédemment inscrite au compte « frais de représentation des dignitaires ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 - Les rémunérations des personnels titulaires (100 429 500 €) enregistrent un taux de progression de 0,58%. Ce taux historiquement faible résulte du caractère à ce stade limité de l’évolution du point mais surtout de la diminution des effectifs budgétaires qui sont ramenés de 1 210 à 1 203 en 2008. Il en résulte pour la première fois une légère diminution de la masse indiciaire.
 
@@ -428,7 +409,6 @@ Les produits de gestion courante, de cessions d’actifs ou exceptionnels s’é
 Les dépenses d’investissement prévues pour 2008 s’élèvent au total à 13 275 000 €, en progression de 43,86%  par rapport au chiffre de 2007. Ces crédits, en partie estimatifs, correspondent notamment aux différents chantiers envisagés en 2008 dont : la transformation de plusieurs appartements de fonction en bureaux dans l’immeuble du 75, rue Bonaparte (3,3 M€) ; la restauration de la Cour de jonction (1,56 M€). Ils ont également trait à la réfection d’installations techniques (2,48 M€) telles que : le pré-câblage informatique ; la mise aux normes du système de sécurité incendie ; le remplacement des autocommutateurs. Ils concernent enfin les crédits d’acquisition de matériels dont le remplacement du matériel audiovisuel (1,125 M€) ou les achats de mobilier. Conformément à une attitude constante, une partie importante de ces dépenses d’investissement et de travaux lourds est financée sur ressources propres : 8 418 000 € en 2008 contre 7 414 000 € en 2007, soit une progression de 13,54 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 ## ACTION n° 02 : Jardin du Luxembourg
 
@@ -454,7 +434,6 @@ Les charges nettes prévues en 2008 pour le jardin du Luxembourg, qui fait parti
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 ## ACTION n° 03 : Musée du Luxembourg
 
@@ -481,7 +460,6 @@ Le Musée du Luxembourg est géré par le Sénat en vertu de l’article 76 de l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 31 -->
 
 # LA CHAÎNE PARLEMENTAIRE
 
@@ -494,7 +472,6 @@ Pour 2008, la dotation annuelle de la société a été arrêtée à la somme de
 - 13 755 000 € sous forme de subvention d’exploitation, soit une progression de 2 142 000 € et 18,44% par rapport à 2007. Cette augmentation s’explique par la croissance des coûts de diffusion de la TNT, dont le montant total s’élèvera à 2 760 000 €, soit 20% du montant de la subvention d’exploitation. Par ailleurs, le redéploiement des capacités d’investissement en moyens d’exploitation devrait garantir, à hauteur de 1 382 000 €, le développement des programmes qui accompagne l’élargissement de l’audience de la chaîne permis désormais par la TNT. 330 000 € correspondraient à la hausse du coût d’exploitation de la régie de production résultant du nouveau contrat conclu à l’issue d’une procédure d’appel d’offres ; 375 000 € devraient permettre la refonte du site Internet et le renforcement de la communication afin d’améliorer la visibilité de la chaîne ; 677 000 € seraient affectés au renforcement des captations d’évènements en direct et aux tournages externalisés dans l’attente de la réalisation d’un second plateau.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 - 840 000 € sous forme de subvention d’investissement. 600 000 € constituent la tranche 2008 prévue par le plan pluriannuel d’équipement présenté et approuvé en conseil d’administration, contre 630 000 € en 2007. Par ailleurs, 240 000 € sont dus à l’Agence nationale des fréquences au titre du réaménagement des fréquences, contre 352 000 € en 2007. ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
@@ -514,21 +491,18 @@ Pour 2008, la dotation annuelle de la société a été arrêtée à la somme de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 33 -->
 
 # INDEMNITÉS DES REPRÉSENTANTS FRANÇAIS AU PARLEMENT EUROPÉEN
 
 Depuis 2007, le service des «Indemnités des représentants français au Parlement européen» constitue une dotation de la mission Pouvoirs publics. La rémunération des représentants français au Parlement européen était, en 2006, assurée par le programme «Action de la France en Europe et dans le monde» de la mission Action extérieure de l’Etat. Cette rémunération, qui s’apparente aux rémunérations des parlementaires nationaux, ne constitue pas une dépense de l’exécutif. L’imputation de cette charge financière sur la mission Pouvoirs publics constitue donc une mise en conformité de la dépense tant à l’organisation des pouvoirs publics qu’à la réalité de la gestion. Pour 2008, la dotation «Indemnités des représentants français au Parlement européen » s’élèvera à 8 034 650 €.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 35 -->
 
 ## ÉLÉMENTS RELATIFS AUX DOTATIONS ACCORDÉES AU
 
 ## CONSEIL CONSTITUTIONNEL
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 Pour l’année 2008, la dotation du Conseil constitutionnel s’élève à 7 752 473 €. Elle comprend deux parties :
 
@@ -566,14 +540,12 @@ Ces crédits exceptionnels portent sur :
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 39 -->
 
 ## ÉLÉMENTS RELATIFS AUX DOTATIONS ACCORDÉES À LA
 
 ## COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
 <!-- tableau id=p040-t152 pages=40 -->
 - **Titre** : Prévisions budgétaires pour l’année 2008 : Frais de fonctionnement et frais de justice

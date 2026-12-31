@@ -147,7 +147,6 @@ Beaucoup de données utilisées proviennent des organismes gérant ces prestatio
 ## Annexes
 
 <!-- p. 9 -->
-<!-- entete-page: ﻿ Vue d’ensemble Vue d’ensemble -->
 
 Fin 2024, 4,25 millions de personnes sont allocataires d’un minimum social, soit une hausse de 1,3 % en un an. En 2023, cet effectif augmente plus faiblement (+0,5 %) pour atteindre 4,20 millions en fin d’année. En incluant les conjoints et les enfants à charge, environ 6,9 millions de personnes sont couvertes par les minima sociaux fin 2023, soit 10 % de la population. En 2023, les dépenses liées au versement des minima sociaux s’élèvent à 31,6 milliards d’euros (-1,3 % en un an en euros constants), soit 1,1 % du produit intérieur brut (PIB). Les minima sociaux et les autres prestations sociales non contributives (aides au logement, prestations familiales, Garantie jeunes, contrat d’engagement jeune, prime d’activité et aides exceptionnelles liées à l’inflation) représentent 37 % du revenu disponible des ménages pauvres en 2022. Joints à la fiscalité directe, ils réduisent de 6,9 points le taux de pauvreté : 14,4 % de la population métropolitaine vit sous le seuil de pauvreté en 2022, contre 21,3 % sans redistribution.
 
@@ -158,7 +157,6 @@ locataires de leur logement. Ces spécificités sont accentuées pour les person
 \1. L’ensemble des données sur le niveau de vie, le taux de pauvreté et la redistribution sont calculées sur le champ des personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. 2. Deux allocations du régime de solidarité du système d’indemnisation du chômage font exception : l’allocation de solidarité spécifique (ASS) et l’allocation équivalent retraite de remplacement (AER-R). 3. Une analyse détaillée de la retraite (y compris des pensions d’invalidité) en France est présentée dans Les retraités et les retraites, édition 2025, Panoramas de la DREES-social. 4. Les actions sociales menées par les conseils départementaux et par les communes et établissements intercommunaux sont décrites dans L’aide et l’action sociales en France, édition 2022, Panoramas de la DREES-social.
 
 <!-- p. 10 -->
-<!-- entete-page: Vue d’ensemble ﻿ -->
 
 ###### Les prestations sociales non contributives représentent presque 40 % du revenu disponible des ménages pauvres
 
@@ -195,7 +193,6 @@ En 20225, les prestations sociales non contribu-tives (prestations familiales, a
 \5. Les données de l’enquête Revenus fiscaux et sociaux (ERFS) 2023 ne sont pas disponibles au moment de la rédaction de cet ouvrage. C’est donc l’ERFS 2022 qui est exploitée. 6. Ces aides exceptionnelles liées à l’inflation comprennent l’indemnité inflation, versée entre décembre 2021 et février 2022, et la prime exceptionnelle de rentrée, versée à l’automne 2022 (voir annexe 3). 7. En zone 2 et dont le loyer est égal au loyer plafond des aides au logement. 8. Y compris 13 euros de prime de Noël, en moyenne dans l’année (sur la base du barème de la prime de Noël versée fin 2024) [voir annexe 3]. 9. Indicateur qui permet d’apprécier l’écart entre le niveau de vie médian de la population pauvre et le seuil de pauvreté. Voir annexe 3 pour prendre connaissance de l’indicateur dans le détail. 10. En 2023, le taux de pauvreté a fortement augmenté (+0,9 point de pourcentage) par rapport à 2022 pour s’élever à 15,4 %, tandis que l’intensité de la pauvreté s’est légèrement réduite (-0,2 point) pour s’établir à 19,2 %. 11. Cet effectif est une estimation du nombre d’allocataires de minima sociaux corrigé des doubles comptes. 12. Y compris la prime de Noël pour le RSA, l’ASS et l’AER-R ainsi que les montants versés au titre des deux compléments d’AAH (majoration pour la vie autonome et complément de ressources), mais sans les dépenses des allocations dites « de premier étage » du minimum vieillesse. Les dépenses sont calculées après la prise en compte des indus et rappels. 13. En euros courants, les dépenses augmentent de 3,5 % en 2023.
 
 <!-- p. 11 -->
-<!-- entete-page: ﻿ Vue d’ensemble -->
 
 ###### En 2023, le nombre d’allocataires de minima sociaux croît légèrement (+0,5 %) [tableau 2], après une hausse similaire en 2022 (+0,4 %).
 
@@ -238,7 +235,6 @@ En 20225, les prestations sociales non contribu-tives (prestations familiales, a
 \14. C’est toutefois moins vrai pour l’allocation pour demandeur d’asile (ADA), dont les évolutions ont, notamment en 2021 et en 2022, un effet non négligeable.
 
 <!-- p. 12 -->
-<!-- entete-page: Vue d’ensemble ﻿ -->
 
 ###### À l’instar du RSA, l’ASS est sensible à la situation du marché du travail et ses effectifs ont diminué en 2016 (-3,9 %), pour la première fois depuis
 
@@ -289,7 +285,6 @@ En 20225, les prestations sociales non contribu-tives (prestations familiales, a
 \15. Depuis le 1er janvier 2021, ces aides sont désormais calculées sur la base des ressources perçues au cours des douze derniers mois et non plus sur celles de l’année n-2. Les droits sont recalculés tous les trois mois (contre tous les ans auparavant).
 
 <!-- p. 13 -->
-<!-- entete-page: ﻿ Vue d’ensemble -->
 
 <!-- tableau id=p013-t079 pages=13 -->
 - **Titre** : Tableau 2  Nombre d’allocataires et dépenses d’allocations par prestation
@@ -320,7 +315,6 @@ En 20225, les prestations sociales non contribu-tives (prestations familiales, a
 ASV : allocation supplémentaire vieillesse. ASI : allocation supplémentaire d’invalidité. RSO : revenu de solidarité. AV : allocation veuvage. ATA : allocation temporaire d’attente. ATI : allocation des travailleurs indépendants. AVFS : aide à la vie familiale et sociale. nd : non disponible. ns : non significatif. 1. Pour les dépenses : y compris la prime de Noël (voir annexe 3). 2. Pour les dépenses : y compris la majoration pour la vie autonome et le complément de ressources. 3. Pour les dépenses : les allocations de premier étage du minimum vieillesse ne sont pas incluses. 4. Les effectifs fin 2024 sont provisoires. Ils sont estimés à partir des effectifs définitifs fin 2023 auxquels est appliquée l’évolution du nombre d’allocataires du minimum vieillesse entre fin 2023 et fin 2024, selon le fonds de solidarité vieillesse (FSV). 5. Le nombre d’allocataires de l’AV depuis 2021 est indisponible car la CNAV n’est pas en mesure de donner les effectifs relevant du régime général. Tous régimes, l’estimation du nombre d’allocataires de l’AV fin 2020 est de 4 700 ; ce chiffre est toutefois à considérer avec précaution. 6. Estimation corrigée des doubles comptes basée sur l’échantillon national interrégimes d’allocataires de compléments de revenus d’activité et de minima sociaux (ENIACRAMS) et l’enquête auprès des bénéficiaires de minima sociaux (BMS) 2018 (voir annexe 1.1). Les doubles comptes entre le RSA, l’AAH, l’ASS, le minimum vieillesse et l’ASI sont pris en compte. Les effectifs fin 2024 sont provisoires. Ils sont estimés à partir du nombre d’allocations versées fin 2024 auquel est retranchée la part de doubles comptes estimée pour l’année 2023. 7. Il s’agit ici du nombre de jeunes percevant une allocation. Au total, 186 400 jeunes bénéficient de l’accompagnement associé au CEJ fin 2023 et 150 400 fin 2024. Les données fin 2024 sont provisoires (en date du 27 juin 2025). 8. Les effectifs de boursiers fin 2023 correspondent aux effectifs au 15 mars 2024. Pour la dépense moyenne mensuelle estimée, on obtient ce montant en rapportant le montant des dépenses de bourses pour l’année n à l’effectif moyen sur l’année n, puis en divisant ce ratio par 10 puisque les bourses sont généralement versées en dix mensualités. L’effectif moyen de l’année n est estimé en ajoutant les effectifs au 15 mars de l’année n à ceux du 15 mars de l’année n+1, que l’on divise par 2. 9. Pour l’estimation des dépenses moyennes mensuelles, voir les fiches 07, 30, 33 et 34. Pour l’estimation des dépenses moyennes mensuelles pour le nombre total d’allocataires de minima sociaux, voir annexe 1.2. Notes > Les dépenses sont calculées après prise en compte des indus et rappels. À l’exception des bourses sur critères sociaux, les effectifs sont au 31 décembre. Lecture > Fin 2023, 1,35 million de personnes perçoivent l’AAH en France, soit 31,0 % de l’ensemble des allocations de minima sociaux. Les dépenses d’allocations de l’AAH sur l’année 2023 s’élèvent à 12 717 millions d’euros, soit 40,2 % de l’ensemble des dépenses d’allocations des minima sociaux de l’année 2023. En moyenne, en 2023, un allocataire de l’AAH perçoit 811 euros par mois d’allocation. Sources > CNAM ; SNDS, calculs DREES ; CNAF ; MSA ; DREES ; Dares ; France Travail ; FSV ; CNAV ; Caisse des dépôts et consignations ; Ofii ; MESR-SIES, Aglaé.
 
 <!-- p. 14 -->
-<!-- entete-page: Vue d’ensemble ﻿ -->
 
 ###### Après deux années de légère augmentation (respectivement +1,6 % en 2020 et +0,9 % en
 
@@ -367,7 +361,6 @@ ASV : allocation supplémentaire vieillesse. ASI : allocation supplémentaire 
 \16. Un jeune peut bénéficier de l’accompagnement du CEJ (bénéficiaire) sans nécessairement percevoir l’allocation associée au dispositif (allocataire). 17. Depuis le 1er janvier 2024, le dispositif de la C2S est étendu à Mayotte. Hors Mayotte, cette hausse est de 3,6 % entre fin 2023 et fin 2024. 18. Les bénéficiaires de minima sociaux sont les allocataires et, dans le cas du RSA, leur éventuel conjoint.
 
 <!-- p. 15 -->
-<!-- entete-page: ﻿ Vue d’ensemble -->
 
 ###### 64 ans fin 2023 ont perçu un minimum social chaque fin d’année depuis dix ans (2013-2022).
 
@@ -437,7 +430,6 @@ Note > Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur �
 \19. L’organisation de l’orientation et de l’accompagnement des bénéficiaires du RSA décrite dans la fiche 18 est celle en vigueur fin 2023. Elle a été en partie modifiée à partir du 1er janvier 2025, à la suite de la loi n° 2023-1196 du 18 décembre 2023 pour le plein-emploi, qui a notamment mis en place France Travail. Les principales modifications sont indiquées dans cette fiche. 20. Au 1er janvier 2024, Pôle emploi est devenu France Travail. 21. L’analyse de l’emploi des bénéficiaires de minima sociaux repose sur l’appariement de l’échantillon national interrégimes d’allocataires de compléments de revenus d’activité et de minima sociaux (ENIACRAMS) de la DREES et du panel tous actifs de l’Insee (voir annexe 1.1). Au moment de la rédaction de cet ouvrage, le millésime 2021 du panel tous actifs constitue sa version la plus récente.
 
 <!-- p. 16 -->
-<!-- entete-page: Vue d’ensemble ﻿ -->
 
 ###### rémunérateur pour leur permettre de sortir du RSA : près de six bénéficiaires salariés sur dix (56 %) travaillent à temps partiel et un peu plus de quatre sur dix (44 %) ont un contrat à durée déterminée (CDD), un contrat aidé ou un emploi en intérim (sans être employés par un particulier). Parmi les bénéficiaires non salariés, soit 7 % des bénéficiaires du RSA, le statut de microentrepreneur est largement majoritaire
 
@@ -476,7 +468,6 @@ Note > Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur �
 \22. Le fait que ce taux ne soit pas égal à 100 % ne doit pas surprendre. Le calcul du niveau de vie se fait sur une base annuelle alors que le droit au RSA est attribué pour trois mois. Par ailleurs, le contour des ménages utilisé pour calculer le niveau de vie est plus large que la notion de foyer utilisée pour l’attribution du RSA et certaines ressources comptabilisées dans le niveau de vie ne sont pas prises en compte dans le calcul des droits au RSA. 23. Ces dépenses concernent principalement le logement  : les remboursements d’emprunts liés à la résidence principale, le loyer, les factures d’eau et d’énergie, les charges de copropriété, etc. (voir fiche 10). Les autres dépenses pré-engagées sont les remboursements des emprunts non liés à la résidence principale ainsi que les frais bancaires, les cotisations aux assurances (complémentaires santé, habitation, véhicule, responsabilité civile, assurance scolaire, etc.), les abonnements aux services de télécommunications (internet, téléphonie, télévision), les frais scolaires et universitaires (restauration scolaire ou universitaire, pension, internat, inscription dans les établissements scolaires ou universitaires, etc.) et la redevance audiovisuelle.
 
 <!-- p. 17 -->
-<!-- entete-page: ﻿ Vue d’ensemble -->
 
 ###### et par UC. Les membres des ménages béné- ficiaires du RSA sont dans la situation la plus défavorable, leur revenu restant par UC médian s’élevant à un peu moins de 10 euros par jour.
 
@@ -511,7 +502,6 @@ Note > Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur �
 \24. Les bénéficiaires désignent les allocataires et, dans le cas du RSA et de la prime d’activité, leur conjoint. 25. Une personne est considérée comme pauvre en conditions de vie si elle subit un grand nombre de privations ou de difficultés matérielles. 26. C’est-à-dire qu’ils en sont locataires, propriétaires ou accédants à la propriété.
 
 <!-- p. 18 -->
-<!-- entete-page: Vue d’ensemble ﻿ -->
 
 ###### L’état de santé des bénéficiaires de minima sociaux est dégradé. 29 % des bénéficiaires de minima sociaux se déclarent ainsi en mau- vais ou très mauvais état de santé contre
 
@@ -564,9 +554,8 @@ Note > Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur �
 ##### Analyses transversales
 
 <!-- p. 23 -->
-<!-- entete-page: 01 Les caractéristiques des personnes pauvres et des personnes modestes Les caractéristiques des personnes -->
 
-### 01 pauvres et des personnes modestes
+### 01 Les caractéristiques des personnes pauvres et des personnes modestes
 
 En 2022, 40 % des habitants de France métropolitaine ont un niveau de vie inférieur à 1 817 euros mensuels. Un peu plus d’un tiers d’entre eux sont pauvres : leur niveau de vie est inférieur à 60 % du niveau de vie médian, soit 1 216 euros par mois. Ces personnes aux revenus modestes sont plus jeunes et vivent davantage dans une famille monoparentale ou nombreuse (au moins trois enfants) que le reste de la population. Elles sont également moins souvent en emploi et davantage au chômage ou inactives non retraitées. Enfin, elles sont plus nombreuses à être locataires de leur logement que le reste de la population.
 
@@ -579,7 +568,6 @@ Les femmes sont légèrement surreprésentées parmi les personnes modestes ou p
 \1. Les chiffres de cette fiche portent sur le champ des ménages de France métropolitaine vivant en logement ordinaire, ayant déclaré un revenu positif ou nul à l’administration fiscale et dont la personne de référence n’est pas étudiante. Ils excluent donc les personnes vivant en collectivité, en habitation mobile ou sans abri, les départements d’outre-mer, ainsi que les ménages dont la personne de référence est étudiante. En les incluant, l’Insee estime le nombre de personnes pauvres en France à 11,2 millions en 2021, contre 9,1 millions parmi le champ habituel. 2. Le niveau de vie médian est de 2 027 euros par mois en 2022 en France métropolitaine. 3. Les données de l’enquête ERFS 2023 ne sont pas disponibles au moment de la rédaction de cet ouvrage. C’est donc l’enquête ERFS 2022 qui est exploitée. 4. Une personne est dite « couverte » par une prestation si son ménage l’a perçue au moins une fois au cours de l’année.
 
 <!-- p. 24 -->
-<!-- entete-page: Les caractéristiques des personnes pauvres et des personnes modestes 01 -->
 
 ###### Tableau 1 Répartition des personnes suivant leur niveau de vie et selon diverses caractéristiques, en 2022
 
@@ -627,7 +615,6 @@ Les femmes sont légèrement surreprésentées parmi les personnes modestes ou p
 1 à 5 : voir annexe 1.2. Lecture > En 2022, les personnes seules représentent 17,9 % des personnes vivant en France métropolitaine. Elles représentent 22,0 % des personnes modestes et 23,7 % des personnes pauvres. Champ > France métropolitaine, personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources > Insee-DGFiP-CNAF-CNAV-CCMSA, enquête ERFS 2022, calculs DREES.
 
 <!-- p. 25 -->
-<!-- entete-page: 01 Les caractéristiques des personnes pauvres et des personnes modestes -->
 
 ###### Tableau 2 Part des personnes modestes et taux de pauvreté selon les caractéristiques des personnes, en 2022
 
@@ -667,7 +654,6 @@ Les femmes sont légèrement surreprésentées parmi les personnes modestes ou p
 1 à 5 : voir annexe 1.2. Lecture > En 2022, 49,0 % des personnes de moins de 20 ans sont des personnes modestes et 20,5 % sont des personnes pauvres. Champ > France métropolitaine, personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources > Insee-DGFiP-CNAF-CNAV-CCMSA, enquête ERFS 2022, calculs DREES.
 
 <!-- p. 26 -->
-<!-- entete-page: Les caractéristiques des personnes pauvres et des personnes modestes 01 -->
 
 ###### Tableau 3 Proportion de personnes dont le ménage perçoit chaque type de prestation selon les caractéristiques des personnes, en 2022
 
@@ -711,7 +697,6 @@ Les femmes sont légèrement surreprésentées parmi les personnes modestes ou p
 1 à 6 : voir annexe 1.2. Notes > Le type de ménage est celui au 4e trimestre 2022, ce qui peut expliquer que des ménages sans enfant ce trimestre aient perçu des prestations familiales en 2022. Par ailleurs, les enfants sont considérés sans limite d’âge, ce qui peut expliquer que tous les ménages avec au moins deux enfants ne perçoivent pas de prestations familiales. Le statut d’occupation du logement est celui déclaré lors de la première interrogation du ménage qui occupe le logement (dans le cadre de l’enquête Emploi en continu). La possible évolution au cours du temps de ce statut contribue à expliquer la part non nulle des propriétaires non accédants qui ont perçu des aides au logement. Lecture > En 2022, 11,7 % des personnes seules ont perçu des minima sociaux et 20,8 % ont bénéficié d’allocations logement. Champ > France métropolitaine, personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources > Insee-DGFiP-CNAF-CNAV-CCMSA, enquête ERFS 2022, calculs DREES.
 
 <!-- p. 27 -->
-<!-- entete-page: 01 Les caractéristiques des personnes pauvres et des personnes modestes -->
 
 ###### Les personnes modestes vivent plus souvent seules ou dans des familles monoparentales ou nombreuses
 
@@ -728,7 +713,6 @@ Les personnes modestes sont moins souvent pro-priétaires6 de leur logement que 
 \5. Une personne est dite « handicapée » si elle déclare « être fortement limitée, depuis au moins six mois, à cause d’un problème de santé, dans les activités que les gens font habituellement » (indicateur dit « Gali », Global Activity Limitation Indicator, indicateur global de restriction d’activité) [voir annexe 1.2]. 6. Le statut d’occupation du logement est celui du ménage auquel appartient la personne.
 
 <!-- p. 28 -->
-<!-- entete-page: Les caractéristiques des personnes pauvres et des personnes modestes 01 -->
 
 ###### Encadré 1 Une mesure alternative du niveau de vie, intégrant l’avantage d’être propriétaire de son logement
 
@@ -766,7 +750,6 @@ C’est encore plus vrai parmi les personnes pauvres. En 2022, 36 % des personn
 \7. Les locataires et sous-locataires d’un logement meublé ou d’une chambre d’hôtel sont inclus dans la catégorie « locataire du secteur libre ». Ils représentent 1 % de l’ensemble de la population en 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: 01 Les caractéristiques des personnes pauvres et des personnes modestes -->
 
 (36,2 % contre, respectivement, 5,3 % et 8,3 %) [tableau  2]. Avec une mesure du niveau de vie prenant en compte l’avantage d’être pro-priétaire, le taux de pauvreté des personnes locataires du secteur social atteignait en 20198 47,9 %, contre 4,5 % pour les personnes
 
@@ -793,9 +776,8 @@ accédant à la propriété et 3,9  % pour les propriétaires non-accédants (e
 \8. La vague 2019 de l’enquête ERFS est la dernière qui comporte des loyers imputés. Sans loyers imputés, les taux de pauvreté en 2019 des locataires du secteur social, des accédants à la propriété et des propriétaires non accédants valent respectivement 34,8 %, 5,2 % et 7,3 %.
 
 <!-- p. 30 -->
-<!-- entete-page: La composition du revenu La composition du revenu des ménages pauvres ou modestes 02 -->
 
-### 02 des ménages pauvres ou modestes
+### 02 La composition du revenu des ménages pauvres ou modestes
 
 En 2022, le niveau de vie médian des personnes vivant dans un ménage de France métropolitaine s’élève à 2 027 euros par mois. Le seuil de pauvreté à 60 % du niveau de vie médian s’établit à 1 216 euros par mois. Pour les ménages dont les membres ont un niveau de vie inférieur à ce seuil, 37 % du revenu disponible est constitué des prestations sociales non contributives : prestations familiales, aides au logement, minima sociaux, Garantie jeunes (GJ), contrat d’engagement jeune (CEJ), prime d’activité et aides exceptionnelles liées à l’inflation. En moyenne, le niveau de vie mensuel des membres des ménages pauvres augmente de 363 euros grâce aux prestations sociales, celui des membres des familles monoparentales avec au moins deux enfants de 402 euros et celui des membres des ménages composés d’un couple avec trois enfants de 249 euros.
 
@@ -810,7 +792,6 @@ Au total, pour l’ensemble des ménages, les reve-nus d’activité représente
 \1. Ces aides exceptionnelles liées à l’inflation comprennent l’indemnité inflation, versée entre décembre 2021 et février 2022, et la prime exceptionnelle de rentrée, versée à l’automne 2022 (voir annexe 3). 2. Les revenus présents dans l’enquête Revenus fiscaux et sociaux sont annuels. Tous les montants mensuels présentés dans cette fiche sont des montants annuels divisés par douze. 3. Dans cet ouvrage, les personnes modestes sont les 40 % des personnes dont le niveau de vie est le plus bas. Les ménages modestes sont les ménages des personnes modestes. Cette définition diffère légèrement de celles retenues dans d’autres publications statistiques, notamment émanant de l’Insee et de la DREES.
 
 <!-- p. 31 -->
-<!-- entete-page: 02 La composition du revenu des ménages pauvres ou modestes -->
 
 revenus du patrimoine et des impôts directs augmentent avec le niveau de vie4, à l’inverse de celle des prestations sociales non contributives, qui ont une fonction redistributive et repré-sentent une proportion du revenu disponible d’autant plus importante que les revenus des ménages sont faibles. Ces prestations repré-sentent ainsi 11,7 % du revenu disponible des
 
@@ -854,7 +835,6 @@ revenus du patrimoine et des impôts directs augmentent avec le niveau de vie4, 
 \4. Toutefois, les parts des revenus du patrimoine et des impôts directs sont plus élevées pour les ménages dont le niveau de vie est inférieur au premier décile (D1) que pour ceux des déciles immédiatement supérieurs.
 
 <!-- p. 32 -->
-<!-- entete-page: La composition du revenu des ménages pauvres ou modestes 02 -->
 
 financière totale sont alloués aux ménages modestes : 37,4 % aux ménages pauvres et 36,1 % aux ménages modestes non pauvres (tableau 2). C’est particulièrement le cas des minima sociaux, dont les plafonds d’attribution généralement en deçà du seuil de pauvreté5 (voir fiche 08) ciblent les populations aux revenus les plus faibles. 81,0 % du montant total des minima sociaux sont alloués aux ménages modestes : 45,5 % aux ménages pauvres et 35,5 % aux ménages modestes non pauvres. Cette redistribution mise en œuvre par les minima sociaux vers les ménages les plus précaires est encore plus visible pour le revenu de solidarité active (RSA), dont 66,8 % de la masse financière est affectée aux ménages pauvres. Les minima sociaux représentent 13,6  % du revenu disponible des ménages pauvres, 3,4 % de celui des ménages modestes non pauvres et une fraction négligeable de celui des ménages se situant au-dessus du quatrième décile.
 
@@ -885,7 +865,6 @@ Certaines personnes dont le niveau de vie est au-dessus du seuil de pauvreté on
 \5. Parmi le RSA, le minimum vieillesse et l’AAH, seule l’AAH comporte, certaines années, des plafonds de ressources supérieurs au seuil de pauvreté. 6. C’est notamment le cas des allocations logement (voir fiche 09). 7. Pour illustrer cette différence, prenons par exemple le cas d’un allocataire du RSA de 30 ans, seul, sans enfant et habitant avec ses parents. Occupant le même logement, les trois personnes appartiennent au même ménage au sens de l’ERFS. En revanche, pour le calcul des droits au RSA, les parents de cette personne ne sont pas considérés comme faisant partie de son foyer.
 
 <!-- p. 33 -->
-<!-- entete-page: 02 La composition du revenu des ménages pauvres ou modestes -->
 
 s’établit à 86,0 % de la masse financière totale. Parmi ces derniers, ceux qui sont pauvres per-çoivent la moitié des aides versées (53,9 %), avec un montant mensuel moyen de 128 euros par ménage. Les allocations logement représentent 9,7 % de leur revenu disponible. Avec un mon-tant mensuel moyen de 43 euros, elles consti-tuent 1,9 % du revenu disponible des ménages modestes non pauvres. La part des allocations logement dans le revenu disponible des ménages du cinquième dixième8 et au-delà est résiduelle (moins de 1 % pour chaque dixième). Les prestations familiales concernent également davantage les ménages aux niveaux de vie les plus bas, bien qu’une partie d’entre elles ne soit pas attribuée sous condition de ressources (voir fiche 33). Les ménages modestes perçoivent une part importante de leur montant total (62,9 %). Cela tient, d’une part, à la surreprésen-tation des familles nombreuses et des familles
 
@@ -916,7 +895,6 @@ monoparentales dans les premiers dixièmes de niveau de vie et, d’autre part, 
 \8. Le cinquième dixième regroupe les ménages situés entre le quatrième et le cinquième déciles de niveau de vie.
 
 <!-- p. 34 -->
-<!-- entete-page: La composition du revenu des ménages pauvres ou modestes 02 -->
 
 en 2022, 2,3 % du revenu disponible des ménages modestes, soit un montant moyen mensuel de 43 euros par ménage. La GJ a été remplacée par le CEJ en mars 2022 (voir fiche  31). Toutefois, les jeunes enga-gés dans un accompagnement GJ avant le 1er mars 2022 ont pu le poursuivre jusqu’à son achèvement. La GJ était réservée aux jeunes de 16 à 25 ans ni en études, ni en emploi, ni en for-mation (NEET) et se trouvant en situation de pré-carité. Le public du CEJ inclut celui de la GJ mais s’est ouvert à d’autres catégories, notamment aux jeunes en emploi présentant des difficultés d’accès à l’emploi durable. Ces deux dispositifs ne concernent toutefois qu’un faible effectif : 129 300 jeunes percevaient l’allocation du CEJ ou de la GJ fin 2022. Ainsi, ces prestations consti-tuent une part négligeable du revenu disponible des ménages pauvres (0,4 %), pour un montant mensuel moyen de 5 euros par ménage.
 
@@ -945,7 +923,6 @@ La redistribution s’effectue également par les impôts directs. Ces derniers 
 1 à 6 : voir annexe 1.2. Lecture > En 2022, pour les personnes dont le niveau de vie se situe entre le premier et le deuxième déciles (D1 à D2), les allocations logement représentent en moyenne 62 euros par mois et par unité de consommation (UC). Champ > France métropolitaine, personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources > Insee-DGFiP-CNAF-CNAV-CCMSA, enquête ERFS 2022, calculs DREES.
 
 <!-- p. 35 -->
-<!-- entete-page: 02 La composition du revenu des ménages pauvres ou modestes -->
 
 moyenne leur niveau de vie de respectivement 89, 141 et 600 euros, l’ensemble des transferts sociaux et fiscaux (prestations sociales non contri-butives et impôts directs) augmente le niveau de vie mensuel moyen des personnes pauvres (+274 euros) et des personnes appartenant aux ménages modestes non pauvres (+55 euros), mais réduit celui des personnes situées au-dessus du quatrième décile (-537 euros).
 
@@ -978,7 +955,6 @@ Le montant moyen par ménage des prestations sociales augmente fortement avec le
 \9. Cette fiche détaille les résultats en les ventilant selon le niveau de vie, la situation familiale et le nombre d’enfants, puis selon l’âge de la personne de référence du ménage et, enfin, selon la situation d’activité de la personne de référence du ménage. En complément, des ventilations selon la situation des personnes vis-à-vis du handicap sont disponibles sur le site de la DREES : Minima sociaux et prestations de solidarité, édition 2025, rubrique Données, fiche 02. 10. Hors ménages complexes.
 
 <!-- p. 36 -->
-<!-- entete-page: La composition du revenu des ménages pauvres ou modestes 02 -->
 
 familles monoparentales : entre 37 et 53 euros par mois et par UC selon le nombre d’enfants. Le montant mensuel moyen par UC versé au titre des prestations familiales dépend du nombre d’enfant(s) à charge. S’il n’est que de 24 euros pour les couples avec un enfant et de 43 euros pour les familles monoparentales avec un enfant, il atteint 174 euros pour les couples avec trois enfants, 200 euros pour les familles monoparen-tales avec au moins deux enfants et 267 euros pour les couples qui ont au moins quatre enfants. Compte tenu de l’avantage lié au quotient fami-lial lors du calcul de l’impôt sur le revenu et aux différences de niveau de revenu initial, les impôts directs par UC sont en moyenne plus élevés
 
@@ -1009,7 +985,6 @@ pour les ménages sans enfant et diminuent avec le nombre d’enfants11. Ainsi, 
 \11. Il existe toutefois une exception : le montant moyen par UC des impôts directs est presque le même pour les couples avec un enfant et pour ceux avec deux enfants.
 
 <!-- p. 37 -->
-<!-- entete-page: 02 La composition du revenu des ménages pauvres ou modestes -->
 
 versement des impôts directs, l’ensemble de la redistribution augmente le niveau de vie mensuel moyen des personnes appartenant à une famille monoparentale avec au moins deux enfants (+192 euros), il réduit légèrement le niveau de vie mensuel moyen des membres des familles monoparentales avec un enfant (-15 euros) et diminue substantiellement celui des personnes seules (-231 euros) et des membres de ménages correspondant à un couple avec un enfant (-387 euros).
 
@@ -1044,7 +1019,6 @@ Considérés ou non par UC (tableau 5a), les montants moyens d’allocations lo
 \12. La personne de référence du ménage est déterminée en tenant compte de l’âge, de l’activité, du fait d’avoir un conjoint et/ou un enfant. La personne de référence du ménage est déterminée indépendamment de son sexe. Si elle existe, elle est la personne active la plus âgée ayant un conjoint. 13. En 2022, seuls 8 % des accédants perçoivent une aide au logement ; ce taux est de 48 % parmi les locataires.
 
 <!-- p. 38 -->
-<!-- entete-page: La composition du revenu des ménages pauvres ou modestes 02 -->
 
 référence a moins de 30 ans, les familles avec enfant(s) sont moins fréquentes et les familles nombreuses plus rares14 ; lorsque la personne de référence a 50 ans ou plus, une partie des enfants a quitté le ménage et ceux qui restent, plus âgés, ouvrent moins de droits aux presta-tions familiales. Par UC, ce sont les personnes appartenant à des ménages dont la personne de référence est âgée de 20 à 29 ans qui bénéficient des montants mensuels moyens de minima sociaux les plus élevés en 2022 (51 euros). Pour ces per-sonnes, le RSA constitue 62 % du montant des minima sociaux reçu et l’AAH 36 %.
 
@@ -1077,7 +1051,6 @@ La prime d’activité est destinée à des personnes en emploi dont les revenus
 \14. Ainsi, les familles avec enfant(s) représentent 16 % des ménages dont la personne de référence a entre 20 et 29 ans, 54 % de ceux dont la personne de référence a entre 30 et 39 ans, 68 % de ceux dont la personne de référence a entre 40 et 49 ans. La part des couples avec au moins trois enfants vaut respectivement 1 %, 7 % et 13 % dans ces trois tranches d’âge. 15. En pratique, les montants par ménage bénéficiaire de la prime d’activité sont plus faibles en moyenne lorsque la personne de référence a entre 20 et 29 ans mais la part de ménages qui en bénéficient est beaucoup plus importante : elle vaut 45 %, contre 31 % lorsque la personne de référence a entre 30 et 39 ans et 25 % lorsqu’elle a entre 40 et 49 ans. 16. Si la hausse des revenus imposables est la cause principale de l’augmentation du montant moyen d’impôts directs lorsque l’on passe d’une personne de référence âgée de 20 à 29 ans à une personne de référence âgée de 40 à 49 ans, l’évolution entre 40 et 49 ans et entre 50 et 59 ans (+100 euros d’impôts directs en moyenne par mois et par UC) est aussi liée à la baisse du nombre de personnes par ménage (en moyenne, 1,82 UC contre 1,65) que l’on peut rattacher au départ des enfants du ménage.
 
 <!-- p. 39 -->
-<!-- entete-page: 02 La composition du revenu des ménages pauvres ou modestes -->
 
 Au total, les prestations sociales non contributives et les impôts directs réduisent le niveau de vie moyen mensuel des personnes, quelle que soit la tranche d’âge de la personne de référence du ménage. Cependant, cette réduction est d’au-tant plus faible que la personne de référence est jeune : -67 euros entre 20 et 29 ans, -224 euros entre 40 et 49 ans et -383 euros entre 50 et 59 ans.
 
@@ -1110,7 +1083,6 @@ Les minima sociaux sont logiquement les plus élevés pour les ménages dont la 
 1 à 5 : voir annexe 1.2. Note > Les ménages dont la personne de référence est âgée de moins de 18 ans sont inclus dans l’« Ensemble des ménages » mais pas dans les autres colonnes. Lecture > En 2022, pour les ménages dont la personne de référence est salariée, les allocations logement représentent en moyenne 28 euros par mois. Champ > France métropolitaine, ménages vivant dans un logement ordinaire, dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources > Insee-DGFiP-CNAF-CNAV-CCMSA, enquête ERFS 2022, calculs DREES.
 
 <!-- p. 40 -->
-<!-- entete-page: La composition du revenu des ménages pauvres ou modestes 02 -->
 
 ###### Tableau 6b Montants mensuels moyens par UC des différents transferts sociaux et fiscaux vers les ménages et des revenus avant et après transferts, en 2022, selon le statut d’activité de la personne de référence du ménage dans lequel vivent les personnes
 
@@ -1151,9 +1123,8 @@ Les minima sociaux sont logiquement les plus élevés pour les ménages dont la 
 ###### > Rieg, C., Rousset, A. (2025, juillet). Niveau de vie et pauvreté en 2023. Insee, Insee Première, 2063.
 
 <!-- p. 41 -->
-<!-- entete-page: 03 Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire Les effets des transferts sociaux -->
 
-### et fiscaux sur la réduction de la pauvreté monétaire 03
+### 03 Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire
 
 En 2022, en France métropolitaine, le taux de pauvreté monétaire s’établit à 14,4 % de la population et l’intensité de la pauvreté atteint 19,3 %. Ces deux indicateurs s’élèveraient respectivement à 21,3 % et à 38,0 % sans l’existence des transferts sociaux et fiscaux (prestations sociales non contributives et impôts directs). 81 % de la masse totale des minima sociaux et 78 % de celle des allocations logement sont allouées aux 20 % des personnes les plus modestes avant redistribution. Le recul de la pauvreté sous l’effet de la redistribution est particulièrement marqué pour les familles nombreuses et les personnes de moins de 20 ans. La redistribution réduit les inégalités entre les plus aisés et les plus pauvres : le rapport entre le neuvième et le premier déciles de niveau de vie est de 3,4, alors qu’il atteindrait 5,8 sans les transferts sociaux et fiscaux.
 
@@ -1164,7 +1135,6 @@ Les minima sociaux1 et les allocations logement sont attribués sous condition d
 \1. Les minima sociaux considérés dans cette fiche sont le revenu de solidarité active (RSA), l’allocation aux adultes handicapés (AAH) et le minimum vieillesse. Il s’agit des trois principaux minima sociaux en termes de nombre d’allocataires (voir fiche 06). 2. Le point de sortie d’une prestation désigne le seuil de revenu au-dessus duquel il n’est plus possible de toucher cette prestation. 3. Le point de sortie des allocations logement est plus bas que celui de la prime d’activité pour les configurations familiales qui ont les effectifs les plus importants, mais cela n’est pas toujours le cas pour les autres configurations familiales.
 
 <!-- p. 42 -->
-<!-- entete-page: Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire 03 -->
 
 la masse des prestations familiales est allouée aux 30 % de la population dont le niveau de vie avant redistribution est le plus faible. À l’inverse, les impôts directs ciblent les per-sonnes les plus aisées en termes de niveau de vie avant redistribution. Les 20 % les plus aisées s’acquittent de 60 % des impôts directs, les 10 % les plus aisées de 44 %. Les 20 % des personnes les plus pauvres avant redistribution s’acquittent de 3 % des impôts directs, les 40 % les plus pauvres de 10 %.
 
@@ -1211,7 +1181,6 @@ Allocations logement Prestations familiales3
 \4. En 2023, le taux de pauvreté augmente fortement à 15,4 %. Les données de l’enquête Revenus fiscaux et sociaux (ERFS) 2023 ne sont pas disponibles au moment de la rédaction de cet ouvrage. 5. L’intensité de la pauvreté recule légèrement en 2023 (-0,2 point de pourcentage) pour s’établir à 19,2 %. 6. L’analyse effectuée ici est statique, dans la mesure où elle ne tient pas compte des effets que des modifications du système sociofiscal pourraient induire sur l’économie ou les comportements d’activité des ménages. 7. Ces aides exceptionnelles liées à l’inflation comprennent l’indemnité inflation, versée entre décembre 2021 et février 2022, et la prime exceptionnelle de rentrée, versée à l’automne 2022 (voir annexe 3).
 
 <!-- p. 43 -->
-<!-- entete-page: 03 Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire -->
 
 Du revenu initial au revenu disponible, le taux de pauvreté diminue, passant de 21,3  % à 14,4 % (-6,9 points de pourcentage), ainsi que l’intensité de la pauvreté, baissant de 38,0 % à 19,3 % (-18,7 points) [tableau 1]. En tenant compte des impôts directs, le taux de pau-vreté diminue de 0,7 point par rapport à la situation avant redistribution. L’ajout des pres-tations sociales non contributives8 au revenu après impôts directs réduit le taux de pauvreté
 
@@ -1248,7 +1217,6 @@ de 6,2 points supplémentaires. Les prestations sociales non contributives ont 
 \8. Les prestations sociales non contributives sont composées des prestations familiales, des aides au logement, des minima sociaux, des allocations du contrat d’engagement jeune et de la Garantie jeunes, de la prime d’activité et des aides exceptionnelles liées à l’inflation. 9. L’ordre utilisé a une importance non négligeable sur la mesure de l’effet propre à chaque composante. Si on choisit un scénario de décomposition de la redistribution plaçant les impôts directs après le versement des prestations sociales non contributives, l’incidence des impôts directs sur le taux de pauvreté est plus élevée (-2,0 points contre -0,7 point). Toutefois, quel que soit le scénario retenu, la répercussion des prestations sociales non contributives sur le taux de pauvreté est toujours beaucoup plus forte que celle des impôts directs ; la hiérarchie et l’importance relative des contributions de chaque prestation non contributive sont globalement maintenues.
 
 <!-- p. 44 -->
-<!-- entete-page: Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire 03 -->
 
 La redistribution a un effet marqué sur l’in-tensité de la pauvreté (-18,7 points). Si la prise en compte des impôts directs dans le revenu augmente un peu l’intensité de la pauvreté par rapport à la situation avant redistribution, l’ajout des prestations familiales, des allocations loge-ment et des minima sociaux la fait diminuer de manière importante (respectivement -7,0 points, -5,1 points et -6,0 points supplémentaires). La prime d’activité exerce une faible influence sur l’intensité de la pauvreté (-0,8 point supplé-mentaire), principalement parce qu’elle cible les personnes modestes et non spécifiquement les plus pauvres, mais aussi parce que la masse financière en jeu pour la prime d’activité est bien moindre que pour les autres prestations sociales non contributives10.
 
@@ -1277,7 +1245,6 @@ Les transferts sociaux et fiscaux diminuent for-tement le taux de pauvreté des 
 \10. Ainsi, en 2022, en France métropolitaine, pour les ménages vivant en logement ordinaire, le total des allocations logement versées est de 12,3 milliards d’euros, celui des minima sociaux de 20,3 milliards d’euros et celui de la prime d’activité de 8,7 milliards d’euros (ERFS 2022, calculs DREES). 11. Les enfants s’entendent sans limite d’âge. Le taux de pauvreté des ménages constitués d’un couple avec au moins quatre enfants dont au moins un enfant est mineur vaut 59,9 % (avant redistribution). Pour les ménages constitués d’un couple avec au moins quatre enfants, et dont tous les enfants sont mineurs, le taux de pauvreté atteint 65,8 %.
 
 <!-- p. 45 -->
-<!-- entete-page: 03 Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire -->
 
 <!-- tableau id=p045-t094 pages=45 -->
 - **Titre** : Tableau 2a  Effet de la redistribution sur le taux de pauvreté à 60 % du niveau de vie médian, en 2022, selon diverses caractéristiques
@@ -1315,7 +1282,6 @@ Les transferts sociaux et fiscaux diminuent for-tement le taux de pauvreté des 
 1 à 4 : voir annexe 1.2. Note > Voir encadré 1 pour la définition de la redistribution. Lecture > Avant redistribution, le taux de pauvreté des personnes seules calculé sur leur revenu initial s’élève à 25,0 % en 2022 en France métropolitaine. Après la prise en compte de l’ensemble de la redistribution, leur taux de pauvreté calculé sur le revenu disponible s’établit à 19,2 % en 2022, soit une baisse en niveau de 5,8 points et une baisse en termes relatifs de 23 % par rapport à son niveau initial. Champ > France métropolitaine, personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources > Insee-DGFiP-CNAF-CNAV-CCMSA, enquête ERFS 2022, calculs DREES.
 
 <!-- p. 46 -->
-<!-- entete-page: Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire 03 -->
 
 pauvreté, à la fois en niveau (respectivement -13,8 points et -22,4 points) et en termes relatifs (respectivement -43 % et -36 %). Ce taux reste toutefois, après redistribution, nettement au-dessus de celui de l’ensemble de la popu-lation, particulièrement pour les couples ayant au moins quatre enfants (39,8 %). Les personnes vivant dans des familles mono-parentales présentent également un taux de pauvreté en revenu initial beaucoup plus élevé que le reste de la population (par exemple, 63,6 % dans le cas de deux enfants ou plus, dont au moins un enfant est mineur). La redis-tribution fait notablement baisser leur taux de pauvreté en niveau (-16,9 points avec un seul enfant, mineur, -22,4 points dans le cas de deux enfants ou plus avec au moins un enfant mineur). C’est pour les personnes vivant dans les familles monoparentales que l’intensité de la pauvreté mesurée à partir du revenu initial est la plus élevée (tableau 2b) : elle s’établit avant transferts à 55,2 % pour celles de deux enfants ou plus, dont au moins un enfant est mineur, et à 49,6 % pour celles avec un seul enfant, mineur. La redistribution permet de ramener l’intensité de la pauvreté de ces familles à un niveau proche de celui de l’ensemble de la population, grâce à une baisse de 36,0 points pour celles avec deux enfants ou plus, dont au moins un enfant est mineur, et de 26,2 points pour celles avec un seul enfant, mineur.
 
@@ -1330,7 +1296,6 @@ Le taux de pauvreté sans prise en compte des prestations sociales non contribut
 \12. Il est cependant inférieur en termes relatifs à l’effet pour l’ensemble de la population, particulièrement pour les chômeurs.
 
 <!-- p. 47 -->
-<!-- entete-page: 03 Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire -->
 
 <!-- tableau id=p047-t094 pages=47 -->
 - **Titre** : Tableau 2b  Effet de la redistribution sur l’intensité de la pauvreté à 60 % du niveau de vie médian, en 2022, selon diverses caractéristiques
@@ -1368,7 +1333,6 @@ Le taux de pauvreté sans prise en compte des prestations sociales non contribut
 1 à 4 : voir annexe 1.2. Note > Voir encadré 1 pour la définition de la redistribution. Lecture > Avant redistribution, l’intensité de la pauvreté des personnes seules calculée sur leur revenu initial s’élève à 39,7 % en 2022 en France métropolitaine. Après la prise en compte de l’ensemble de la redistribution, leur intensité de la pauvreté calculée sur le revenu disponible s’établit à 19,7 % en 2022, soit une baisse en niveau de 20,0 points et une baisse en termes relatifs de 50 % par rapport à son niveau initial. Champ > France métropolitaine, personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources > Insee-DGFiP-CNAF-CNAV-CCMSA, enquête ERFS 2022, calculs DREES.
 
 <!-- p. 48 -->
-<!-- entete-page: Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire 03 -->
 
 la pauvreté des chômeurs et des inactifs non retraités après redistribution est en revanche relativement proche de celle de l’ensemble de la population, en raison d’un effet très mar-qué des transferts sociaux et fiscaux pour ces personnes : -27,1 points pour les chômeurs et -35,0 points pour les inactifs non retraités. L’effet de la redistribution en termes relatifs sur le taux de pauvreté est, de plus, beaucoup moins marqué pour les actifs occupés non salariés (-13 %) que pour les salariés (-43 %) ou l’ensemble de la population (-32 %). Par statut d’activité, c’est d’ailleurs pour les salariés que l’effet en termes relatifs est le plus élevé. Pour mieux comprendre le faible effet sur les non-salariés, il est utile de s’intéresser aux personnes pauvres en termes de revenu initial13. Avant redistribu-tion, les non-salariés pauvres ont un niveau de vie médian initial (770 euros) plus faible que les salariés pauvres (960 euros) et, dans de moindres proportions, que l’ensemble des personnes pauvres (810 euros). Ce niveau de vie initial plus bas ne s’accompagne pas de montants plus éle-vés de prestations sociales non contributives, au contraire ; par mois et par UC, ils en reçoivent en moyenne 267 euros, contre 349 euros pour les salariés pauvres et 410 euros pour l’ensemble des personnes pauvres. En particulier, ils perçoivent moins de prestations familiales et d’allocations logement : 74 euros et 58 euros, alors que ces montants moyens mensuels par UC s’établissent respectivement à 119 euros et 76 euros pour les salariés pauvres et atteignent 130  euros et 88  euros pour l’ensemble des personnes pauvres. Ces disparités s’expliquent en bonne partie par des profils sociodémographiques
 
@@ -1385,7 +1349,6 @@ Avant les transferts sociaux et fiscaux, plus de la moitié (56,2 %) des person
 \13. Dans la suite de ce paragraphe, la notion de pauvreté fait toujours référence à la pauvreté en termes de niveau de vie initial. 14. Dans cette fiche, il s’agit des propriétaires non accédants, c’est-à-dire des propriétaires n’ayant plus d’emprunts à rembourser pour l’achat de leur résidence principale. 15. Il faut garder à l’esprit que la mesure du niveau de vie ne tient pas compte d’un certain nombre de prestations en nature versées par les départements à destination de personnes handicapées, notamment la prestation de compensation du handicap (PCH) et l’allocation personnalisée d’autonomie (APA). 16. Une personne est dite ici « handicapée » si elle déclare « être fortement limitée, depuis au moins six mois, à cause d’un problème de santé, dans les activités que les gens font habituellement ».
 
 <!-- p. 49 -->
-<!-- entete-page: 03 Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire -->
 
 niveau (-20,0 points). Ce taux reste toutefois, après redistribution, deux fois et demie plus élevé que celui de l’ensemble de la population (36,2 % contre 14,4 %). Les personnes accédant à la propriété ont le taux de pauvreté le plus bas : 8,6 % avant redistribution et 5,3 % après. Sans tenir compte des transferts sociaux et fis-caux, l’intensité de la pauvreté est la plus élevée parmi les locataires du secteur social (45,7 %) et parmi les locataires et les sous-locataires du secteur libre17 (43,9 %). La redistribution permet de ramener l’intensité de la pauvreté de ces personnes à des niveaux extrêmement proches (respectivement 19,2 % et 19,8 %) de celle de l’ensemble de la population (19,3 %).
 
@@ -1414,7 +1377,6 @@ En 2022, en France métropolitaine, le rap-port entre le neuvième décile de ni
 \17. Les locataires et sous-locataires d’un logement meublé ou d’une chambre d’hôtel sont inclus dans la catégorie « locataire du secteur libre ». Ils représentent 1 % de l’ensemble de la population en 2022.
 
 <!-- p. 50 -->
-<!-- entete-page: Les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire 03 -->
 
 ###### Pour en savoir plus
 
@@ -1435,9 +1397,8 @@ En 2022, en France métropolitaine, le rap-port entre le neuvième décile de ni
 ###### > Rieg, C., Rousset, A. (2025, juillet). Niveau de vie et pauvreté en 2023. Insee, Insee Première, 2063.
 
 <!-- p. 51 -->
-<!-- entete-page: 04 La combinaison des prestations et ses effets sur le niveau de vie La combinaison des prestations -->
 
-### et ses effets sur le niveau de vie 04
+### 04 La combinaison des prestations et ses effets sur le niveau de vie
 
 Les règles d’articulation et les barèmes des prestations sociales, généralement modulés selon les caractéristiques des ménages, peuvent sembler difficiles à appréhender. Cette complexité s’explique, en partie, par la multiplicité des finalités données aux diverses prestations. Ces dernières visent une redistribution en faveur des plus modestes, en s’adaptant aux charges familiales des ménages, tout en les incitant à participer au marché du travail en leur garantissant qu’une telle participation augmente bien leurs ressources globales. Plusieurs cas types rendent compte, dans cette fiche, des diverses situations rencontrées. Ainsi, en janvier 2025, une personne seule locataire dans le parc privé et sans revenu d’activité, non handicapée et d’âge actif, a un revenu disponible de 873 euros mensuels grâce au RSA et aux aides au logement ; il atteint 1 673 euros mensuels si son revenu d’activité est égal au smic à temps plein, grâce à la prime d’activité.
 
@@ -1448,7 +1409,6 @@ L’aide sociale en France s’organise autour de différentes prestations socia
 \1. Ces prestations sont abordées dans différentes fiches de cet ouvrage. Les assiettes des ressources sont plus spécifiquement décrites dans la fiche 09 et les montants dans la fiche 08. 2. C’est le cas, par exemple, du RSA qui prend en compte dans son assiette des ressources la plupart des prestations familiales. 3. Le caractère incitatif de la redistribution est ici mesuré au regard des seuls transferts sociaux et fiscaux. Les cas types modélisés ne prennent pas en compte les dépenses spécifiques de certains ménages pouvant constituer un frein à l’emploi, telles que les frais d’accueil d’un jeune enfant ou les frais de transport. 4. Quelques éléments de comparaison du niveau de vie avec les autres principaux minima sociaux (allocation de solidarité spécifique [ASS], allocation aux adultes handicapés [AAH] et minimum vieillesse) sont présentés dans l’encadré 1. 5. Les prestations sociales étudiées dans cette fiche sont exonérées de la CSG. 6. En revanche, la taxe d’habitation n’est pas prise en compte ici. Le revenu disponible calculé dans cette fiche ne correspond donc pas exactement à la définition utilisée dans le reste de cet ouvrage. Toutefois, depuis 2023, il n’existe plus de taxe d’habitation sur la résidence principale.
 
 <!-- p. 52 -->
-<!-- entete-page: La combinaison des prestations et ses effets sur le niveau de vie 04 -->
 
 ###### Encadré 1 La combinaison des prestations pour les foyers sans ressources, bénéficiaires d’un autre minimum social que le RSA
 
@@ -1496,7 +1456,6 @@ Niveau de vie/seuil de pauvreté1 (en %)
 \1. Le seuil de pauvreté considéré ici est celui à 60 % du niveau de vie médian. Le seuil de pauvreté de 2024 n’est pas encore connu. Il s’agit ici d’une estimation à partir du seuil de pauvreté de 2023 (1 288 euros mensuels) qui est revalorisé selon l’inflation observée entre 2023 et 2024. En 2024, l’estimation du seuil de pauvreté est ainsi de 1 314 euros mensuels. Note > Pour les couples, l’hypothèse consiste à considérer qu’une seule personne peut être éligible à l’ASS, à l’Aspa ou à l’AAH. Lecture > Une personne seule sans enfant et sans ressources qui perçoit l’ASS a un niveau de vie de 892 euros mensuels, soit 68 % du seuil de pauvreté. Champ > France métropolitaine au 1er janvier 2025. Sources > Cas types DREES ; Insee-DGFiP-CNAF-CNAV-CCMSA, enquête ERFS 2023, pour le seuil de pauvreté.
 
 <!-- p. 53 -->
-<!-- entete-page: 04 La combinaison des prestations et ses effets sur le niveau de vie -->
 
 Les ménages sont notamment supposés recou-rir aux prestations auxquelles ils ont droit et ne pas percevoir d’autres revenus que d’éventuels revenus d’activité et des prestations sociales. Les ménages sont aussi supposés vivre en France métropolitaine et être locataires en zone 27 dans le parc privé8.
 
@@ -1507,7 +1466,6 @@ Une personne seule sans revenu d’activité et locataire de son logement béné
 \7. Zone  2 : Île-de-France (hors Paris et agglomération parisienne), agglomérations et communautés urbaines de 100 000 habitants ou plus, zones d’urbanisation et villes nouvelles hors Île-de-France, îles non reliées au continent, certains cantons du département de l’Oise. 8. La distinction entre les habitants du parc locatif privé et ceux du parc social est rendue nécessaire par la mise en œuvre dans le parc social de la réduction de loyer de solidarité (RLS) et de la diminution concomitante des aides au logement (de 98 % du montant de la RLS) depuis le 1er février 2018 (voir fiche 34). Si, dans les faits, cette mesure augmente très légèrement le pouvoir d’achat des personnes concernées (de 2 % de la RLS), la baisse des aides au logement a pour effet de réduire leur revenu disponible et donc leur niveau de vie. Cela s’explique par le fait que les dépenses de logement ne sont pas déduites dans le calcul du revenu disponible. 9. La prime de Noël est décrite en annexe 3. 10. La simulation ne tient toutefois pas compte ici des éventuelles aides locales, qui peuvent jouer sur le profil du revenu disponible selon le montant des revenus d’activité. 11. D’un point de vue technique, cette baisse est liée à la fin de la neutralisation des revenus d’activité pour le calcul des allocations logement (qui deviennent alors dégressives selon le revenu d’activité), en raison de la fin de la perception du RSA.
 
 <!-- p. 54 -->
-<!-- entete-page: La combinaison des prestations et ses effets sur le niveau de vie 04 -->
 
 ###### Encadré 2 Hypothèses établies pour la réalisation de cas types
 
@@ -1536,7 +1494,6 @@ Une personne seule sans revenu d’activité et locataire de son logement béné
 \1. Voir Algava et al. (2019). 2. Pour une famille monoparentale sans revenu d’activité avec un enfant, la différence de niveau de vie entre une ASF de 196 euros et une pension alimentaire du même montant est de 70 euros. 3. Ce qui correspond au troisième décile de niveau de vie pour l’ensemble des personnes. En 2022, 61 % des familles monoparentales ont un niveau de vie inférieur à ce décile. 4. Voir note 8. 5. Voir note 7.
 
 <!-- p. 55 -->
-<!-- entete-page: 04 La combinaison des prestations et ses effets sur le niveau de vie -->
 
 ###### Le coût d’une personne supplémentaire dans le ménage est atténué par des prestations spécifiques ou des modifications de barème
 
@@ -1575,7 +1532,6 @@ Note > À partir d’environ 110 % du smic, la courbe associée au revenu disp
 \12. Dans le cas où l’enfant est âgé de 6 à 18 ans et scolarisé. 13. Ce qui n’est pas le cas de l’ensemble des familles monoparentales, notamment dans le cas de versement d’une pension alimentaire (hors ASF différentielle) ou en situation de résidence alternée. En outre, la prestation d’accueil du jeune enfant (Paje) peut être attribuée dès le premier enfant, mais elle est hors du champ de cette fiche (encadré 2). 14. Les cas types étudiés portent sur la situation au 1er janvier 2025 alors que l’ARS est versée pour la rentrée scolaire de septembre. Le montant de l’ARS considéré ici est celui de septembre 2024. 15. Dans les DROM, les AF sont versées dès le premier enfant. Les cas types de cette fiche concernent la France métropolitaine. 16. Les montants indiqués ne tiennent pas compte des éventuelles majorations qui dépendent de l’âge des enfants (elles s’adressent à des tranches d’âge supérieures à celles considérées dans cette fiche) et concernent des ménages aux ressources inférieures au plafond à partir duquel le montant de l’allocation est minoré. 17. Hormis les majorations pour âge et l’allocation forfaitaire provisoire.
 
 <!-- p. 56 -->
-<!-- entete-page: La combinaison des prestations et ses effets sur le niveau de vie 04 -->
 
 en outre, bénéficier du complément familial (CF). En fonction de leurs revenus, il peut s’agir du CF majoré (290 euros mensuels) ou non (193 euros). Le montant non majoré est intégré dans les assiettes des ressources du RSA et de la prime d’activité. Par ailleurs, les barèmes du RSA, de la prime d’ac-tivité et des aides au logement évoluent avec la composition du ménage, afin de prendre en
 
@@ -1635,7 +1591,6 @@ Note > Le smic net mensuel à temps plein vaut 1 426 euros au 1er janvier 2
 \18. Elles appartiennent aussi à l’assiette des ressources de la prime d’activité mais pas à celle des aides au logement.
 
 <!-- p. 57 -->
-<!-- entete-page: 04 La combinaison des prestations et ses effets sur le niveau de vie -->
 
 sans revenu d’activité, le montant forfaitaire du RSA pour un couple avec deux enfants est plus élevé de 191 euros que celui d’un couple avec un enfant, alors que le montant de RSA effective-ment perçu l’est de seulement 45 euros.
 
@@ -1669,7 +1624,6 @@ Les niveaux de ressources à partir desquels le RSA, la prime d’activité ou l
 \19. Sans prestations familiales ni allocations logement, et sans tenir compte des seuils de versement, le point de sortie pour le RSA est le montant forfaitaire du RSA ; celui de la prime d’activité est égal à la somme du montant forfaitaire et du montant maximal de la bonification de la prime divisée par 0,39, soit 1 moins l’abattement de 61 % sur les revenus d’activité.
 
 <!-- p. 58 -->
-<!-- entete-page: La combinaison des prestations et ses effets sur le niveau de vie 04 -->
 
 Concernant les allocations logement, les seuils de sortie augmentent avec chaque enfant et, à partir du premier enfant, sont identiques que l’allocataire soit seul ou en couple.
 
@@ -1707,7 +1661,6 @@ Les couples avec ou sans enfant(s) ont des niveaux de vie encore plus faibles, d
 \20. Pour rappel, dans cette fiche, les ménages sont supposés ne pas avoir d’autres revenus que d’éventuels revenus d’activité et des prestations sociales. 21. Le seuil de pauvreté de 2024 n’est pas encore connu. Il s’agit, ici, d’une estimation à partir du seuil de pauvreté de 2023 revalorisé selon l’inflation observée entre 2023 et 2024.
 
 <!-- p. 59 -->
-<!-- entete-page: 04 La combinaison des prestations et ses effets sur le niveau de vie -->
 
 ###### Tableau 4 Montant mensuel des prestations sociales, de l’impôt sur le revenu, du revenu disponible et du niveau de vie d’un ménage ayant un revenu d’activité net égal à un smic net à temps plein, selon sa composition familiale
 
@@ -1765,7 +1718,6 @@ Revenu d’activité mensuel net (en % du smic net à temps plein)
 \1. Le seuil de pauvreté considéré ici est celui à 60 % du niveau de vie médian. Le seuil de pauvreté de 2024 n’est pas encore connu. Il s’agit ici d’une estimation à partir du seuil de pauvreté de 2023 (1 288 euros mensuels) qui est revalorisé selon l’inflation observée entre 2023 et 2024. En 2024, l’estimation du seuil de pauvreté est ainsi de 1 314 euros mensuels. Note > Pour les couples, un seul des membres est supposé travailler. Le smic net mensuel à temps plein vaut 1 426 euros au 1er janvier 2025. Lecture > Un ménage constitué d’un couple sans enfant a un niveau de vie de 790 euros mensuel sans revenu d’activité, de 1 079 euros avec 0,5 smic et de 1 322 euros avec 1 smic. Champ > France métropolitaine au 1er janvier 2025. Sources > Cas types DREES ; Insee-DGFiP-CNAF-CNAV-CCMSA, ERFS 2023, pour le seuil de pauvreté.
 
 <!-- p. 60 -->
-<!-- entete-page: La combinaison des prestations et ses effets sur le niveau de vie 04 -->
 
 <!-- tableau id=p060-t092 pages=60 -->
 - **Titre** : Tableau 5  Écart de niveau de vie, à configuration familiale donnée, entre des ménages sans revenu d’activité, avec un demi-smic ou avec un smic net à temps plein
@@ -1803,9 +1755,8 @@ Revenu d’activité mensuel net (en % du smic net à temps plein)
 ###### > Lardeux, R. (2021, avril). Assurance chômage, prestations sociales et prélèvements obligatoires atténuent de 70 % les variations annuelles de niveau de vie des personnes d’âge actif. DREES, Études et Résultats, 1191.
 
 <!-- p. 61 -->
-<!-- entete-page: 05 L’opinion de la population sur la pauvreté et l’exclusion L’opinion de la population -->
 
-### sur la pauvreté et l’exclusion 05
+### 05 L’opinion de la population sur la pauvreté et l’exclusion
 
 Fin 2024, d’après le Baromètre d’opinion de la DREES, 17 % des personnes résidant en France métropolitaine s’estiment pauvres et 18 % pensent qu’elles risquent de le devenir dans les cinq prochaines années. Si 80 % des personnes se déclarent préoccupées par la pauvreté, cette part a toutefois diminué par rapport à 2014 (-10 points), notamment parmi les ménages aisés. 39 % des personnes sont favorables à l’ouverture du revenu de solidarité active (RSA) dès 18 ans. Un peu plus d’une sur deux est d’accord pour revaloriser le montant du RSA mais, parmi elles, seulement 27 % sont disposées à payer davantage d’impôts ou de cotisations pour financer cette augmentation. Pour une personne seule, le montant de ressources garanti par le RSA (636 euros fin 2024) est très éloigné du revenu considéré comme le minimum pour vivre par les personnes résidant en France métropolitaine, évalué à 2 090 euros par mois en moyenne en 2024.
 
@@ -1822,7 +1773,6 @@ Si une majorité de personnes se sentent à l’abri du risque de pauvreté, 80�
 \1. Les données de l’édition 2024 du Baromètre de la DREES ont été collectées entre le 14 octobre et le 20 décembre 2024. 2. À titre de comparaison, le taux de pauvreté monétaire au seuil de 60  % du niveau de vie médian en France métropolitaine est de 15,4 % en 2023. 3. Il s’agit de la profession actuelle pour les personnes en emploi et de la dernière profession dans le cas des personnes sans emploi. 4. Le niveau de vie s’entend dans cette fiche comme le revenu déclaré par unité de consommation (UC) du ménage. 5. Toutefois, lors de la période 2014-2023, parmi les ménages modestes, la part des personnes étant « beaucoup » préoccupées a diminué, compensée par une hausse de la part de celles l’étant « assez ».
 
 <!-- p. 62 -->
-<!-- entete-page: L’opinion de la population sur la pauvreté et l’exclusion 05 -->
 
 entre 2023 et 2024. Les ménages des trois quin-tiles de niveau de vie intermédiaires ont connu une baisse de cette part entre 2014 et 2024 : d’autant plus marquée que le niveau de vie est élevé, son ampleur se situe, selon le quintile, entre -7 et -12 points.
 
@@ -1897,7 +1847,6 @@ Notes > Question posée : « Et vous, personnellement, pensez-vous qu’il y a
 \6. La question sur la surexposition des jeunes au risque de pauvreté n’est généralement posée que les années paires dans le Baromètre d’opinion. 7. La question posée est : « Selon vous, les personnes de 18 à 29 ans ont-elles un risque de pauvreté plus ou moins important que la moyenne des Français ? Plus/Autant/Moins/[Ne se prononce pas]. »
 
 <!-- p. 63 -->
-<!-- entete-page: 05 L’opinion de la population sur la pauvreté et l’exclusion -->
 
 2020 (53 %), année où le thème de la pauvreté des jeunes adultes était assez prégnant dans le débat public. L’inquiétude est moindre pour les personnes âgées : respectivement 40 % et 43 % des personnes estiment que les 60-74 ans et les personnes de 75 ans ou plus ont un risque de pauvreté plus important que la moyenne de personnes résidant en France. Ces deux parts ont baissé de près de 10 points depuis 20188. En 2024, neuf personnes sur dix pensent que la pauvreté et l’exclusion ont augmenté depuis cinq ans (graphique 4). Cette proportion est rela-tivement stable depuis 2011 (autour de 90 %), alors qu’elle avait augmenté régulièrement entre 2004 et 2011. Le pessimisme envers le futur est également très fort : la part des personnes qui considèrent que la pauvreté et l’exclusion vont augmenter à l’ave-nir s’établit à 91 % en 2024. Cette proportion a
 
@@ -1960,7 +1909,6 @@ Notes > Question posée : « Pour chacun des sujets suivants, dites-moi s’il
 \8. Les questions sur le risque de pauvreté se rapportant aux classes d’âge 60-74 ans et 75 ans ou plus n’ont pas été posées entre 2018 et 2024, contrairement à celles concernant les 18-29 ans. Entre 2018 et 2024, la part des personnes estimant que les 18-29 ans sont surexposés à la pauvreté augmente de 13 points de pourcentage. 9. Sauf exception, le RSA s’adresse actuellement aux personnes âgées d’au moins 25 ans (voir fiche 23).
 
 <!-- p. 64 -->
-<!-- entete-page: L’opinion de la population sur la pauvreté et l’exclusion 05 -->
 
 nettement baissé entre 2020 et 2023 : alors qu’elle s’élevait à 55 % en 2020 et à 51 % en 2021 – années de crise sanitaire durant lesquelles le sujet de la pauvreté des étudiants et des jeunes adultes en général était particulièrement prégnant dans les médias –, elle a diminué de 14 points de pourcentage entre 2021 et 2023. En 2024, 52 % des personnes sont favorables à l’idée d’une hausse du RSA, soit presque autant qu’en 2023. Cette part était bien plus élevée les années antérieures : de 2017 à 2021, elle était en moyenne de 65 % et, en 2022, elle s’élevait à 58 %. En 2024, parmi les personnes favorables à cette revalorisation, seules 27 % d’entre elles se déclarent prêtes à la financer par une augmen-tation de leurs impôts ou de leurs cotisations. Cette part est relativement stable depuis 2019. Les montants de revenu garantis par les minima sociaux (voir fiche 08) restent nettement infé-rieurs à ce que la majorité des personnes10 esti-ment être le niveau de revenu minimum dont un individu doit disposer pour vivre. En effet,
 
@@ -2013,7 +1961,6 @@ Notes > Questions posées : « Selon vous, depuis cinq ans, la pauvreté et l�
 \10. La question posée est la suivante : « Selon vous, pour vivre, quel est le montant dont doit disposer au minimum un individu par mois (en euros) ? » 11. Au moment de l’enquête, le montant du RSA pour une personne seule s’élevait à 636 euros, celui du minimum vieillesse à 1 012 euros et celui de l’allocation aux adultes handicapés (AAH) à 1 016 euros. 12. 85 % des personnes se prononcent par ailleurs en faveur d’une hausse du smic en 2024. Elles étaient 90 % de 2021 à 2023.
 
 <!-- p. 65 -->
-<!-- entete-page: 05 L’opinion de la population sur la pauvreté et l’exclusion -->
 
 ###### Encadré 1 L’opinion de bénéficiaires de prestations sociales sur la politique sociale et sur les raisons des situations d’exclusion
 
@@ -2047,7 +1994,6 @@ PCH : prestation de compensation du handicap. APA : allocation personnalisée d�
 \1. Les personnes enquêtées devaient choisir une modalité parmi les trois proposées.
 
 <!-- p. 66 -->
-<!-- entete-page: L’opinion de la population sur la pauvreté et l’exclusion 05 -->
 
 ###### Trois quarts des personnes pensent que le non-recours aux prestations et aux droits sociaux est élevé
 
@@ -2085,7 +2031,6 @@ En lien avec les facteurs susceptibles d’expli-quer le non-recours, le Baromè
 Ces résultats sont calculés hors « Ne se prononce pas », une modalité qui représente, selon le niveau de vie, de 6 % à 7 % des réponses en 2024 pour la première question et de 5 % à 6 % pour la seconde question. Lecture > 80 % des personnes résidant en France métropolitaine et appartenant aux 20 % des ménages les plus modestes sont plutôt d’accord ou tout à fait d’accord avec l’idée que beaucoup de personnes ne bénéficient pas des droits ou allocations auxquels elles peuvent prétendre. Champ > Personnes résidant en France métropolitaine et âgées de 18 ans ou plus. Source > DREES, Baromètre d’opinion 2024.
 
 <!-- p. 67 -->
-<!-- entete-page: 05 L’opinion de la population sur la pauvreté et l’exclusion -->
 
 déclarent n’en connaître assez précisément que 2,2, contre respectivement 2,0 en 2022 et 2,5 en 2016. Cette connaissance assez précise est simi-laire parmi les personnes appartenant aux 40 % des ménages les plus modestes. Le RSA apparaît comme une prestation tou-jours très largement connue : 95 % des per-sonnes en ont entendu parler en 2024. Elles sont autant parmi les 40 % les plus modestes. Quant au minimum vieillesse et à la prime d’ac-tivité, ils sont moins bien connus que le RSA. Que ce soit parmi l’ensemble de la population ou parmi les plus modestes, 78 % des personnes ont entendu parler de la prime d’activité en 2024, une proportion plus élevée qu’en 2022 et 2016. Concernant le minimum vieillesse, 63 % de l’ensemble des personnes déclarent en avoir entendu parler en 2024 (contre 58 % en 2022 et
 
@@ -2154,7 +2099,6 @@ Par manque d’information
 Notes > Question posée : « Pour quelle raison principale pensez-vous que certaines personnes ne bénéficient pas d’allocations, droits, aides ou tarifs sociaux auxquels elles peuvent prétendre ? » Ces résultats sont calculés hors « Ne se prononce pas », une modalité qui représente 3 % des réponses en 2024. Lecture > 42 % des personnes résidant en france métropolitaine estiment que la raison principale du non-recours est le « manque d’information sur les aides ou sur les organismes auxquels s’adresser ». Cette proportion s’élève à 49 % parmi les personnes qui déclarent avoir perçu le RSA, des allocations chômage ou des prestations liées au handicap, à l’invalidité ou à la dépendance, au cours des douze derniers mois. Champ > Personnes résidant en France métropolitaine et âgées de 18 ans ou plus. Source > DREES, Baromètre d’opinion 2024.
 
 <!-- p. 68 -->
-<!-- entete-page: L’opinion de la population sur la pauvreté et l’exclusion 05 -->
 
 <!-- tableau id=p068-t079 pages=68 -->
 - **Titre** : Tableau 2  Connaissance des prestations sociales en 2016, 2022 et 2024
@@ -2199,9 +2143,8 @@ Notes > Question posée : « Pour quelle raison principale pensez-vous que cer
 ##### Effectifs, dépenses, barèmes et assiettes des ressources
 
 <!-- p. 71 -->
-<!-- entete-page: 06 Les effectifs des allocataires de minima sociaux Les effectifs des allocataires -->
 
-### 06 de minima sociaux
+### 06 Les effectifs des allocataires de minima sociaux
 
 Fin 2023, 4,20 millions de personnes sont allocataires d’un minimum social. Les minima sociaux garantissent à une personne ou à sa famille un revenu minimum. Il existe une douzaine de minima sociaux mais les quatre principaux en termes d’effectifs (RSA, AAH, ASS et minimum vieillesse) concentrent 96 % des allocations versées. En incluant les conjoints et les personnes à charge, 10 % de la population est couverte par ces dispositifs en France (soit 6,9 millions de personnes). En 2023, le nombre d’allocataires augmente légèrement (+0,5 %), après une hausse similaire en 2022 (+0,4 %).
 
@@ -2216,7 +2159,6 @@ L’évolution des effectifs des allocataires de minima sociaux est, en grande p
 \1. Cet effectif ne tient pas compte du nombre d’allocataires de l’allocation veuvage (AV). En effet, la Caisse nationale d’assurance vieillesse (CNAV) n’est pas en mesure de donner les effectifs relevant du régime général depuis 2021. Tous régimes, l’estimation du nombre d’allocataires de l’AV fin 2020 est de 4 700 ; ce chiffre est toutefois à considérer avec précaution. 2. Estimation réalisée à partir de l’échantillon national interrégimes d’allocataires de compléments de revenus d’activité et de minima sociaux (ENIACRAMS) et de l’enquête auprès des bénéficiaires de minima sociaux (BMS) 2018 (voir encadré 1 et annexe 1.1). Dans cette estimation, les cumuls entre le RSA, l’AAH, l’ASS, le minimum vieillesse et l’allocation supplémentaire d’invalidité (ASI) sont pris en compte.
 
 <!-- p. 72 -->
-<!-- entete-page: Les effectifs des allocataires de minima sociaux 06 -->
 
 <!-- tableau id=p072-t078 pages=72 -->
 - **Titre** : Tableau 1  Nombre d’allocataires de minima sociaux fin 2023 et évolution depuis fin 2022
@@ -2253,7 +2195,6 @@ Ensemble de la population âgée de 15 ans ou plus Allocataires de minima sociau
 Note > Données non corrigées des doubles comptes. Champ > France, hors allocataires de l’allocation pour demandeur d’asile (ADA) [les données sur l’âge ne sont pas disponibles] et de l’allocation veuvage (AV) [les effectifs 2023 ne sont pas disponibles]. Sources > CNAM ; SNDS, calculs DREES ; CNAF ; MSA ; DREES ; France Travail ; FSV ; Caisse des dépôts et consignations ; Insee, population estimée au 1er janvier 2024 (pour l’ensemble de la population, résultats provisoires arrêtés fin 2024).
 
 <!-- p. 73 -->
-<!-- entete-page: 06 Les effectifs des allocataires de minima sociaux -->
 
 D’autres facteurs peuvent influer sur l’évolu-tion des effectifs  : par exemple, le nombre d’allocataires de l’allocation pour demandeur d’asile (ADA) est directement lié au nombre de demandes d’asile en cours de traitement et au nombre de bénéficiaires de la protection tem-poraire ; le vieillissement de la population et l’aug-mentation de l’espérance de vie des personnes handicapées ont contribué à la hausse tendan-cielle des effectifs d’allocataires de l’AAH. Hormis un recul en 1992, imputable à une res-triction des conditions d’accès à l’allocation d’insertion (allocation remplacée depuis 2006 par l’ATA), le nombre d’allocations versées a augmenté quasi continûment de 1990 à 1999. Cette croissance est liée à la montée en charge du revenu minimum d’insertion (RMI) et à la situation difficile du marché du travail. Le taux de chômage a ainsi crû très fortement entre
 
@@ -2372,7 +2313,6 @@ Part d’allocations versées en France parmi la population âgée de 15 ans ou 
 Notes > Données non corrigées des doubles comptes. Les données ne sont pas disponibles avant 1999 pour les DROM. À partir de 2009, les effectifs de l’allocation supplémentaire d’invalidité (ASI) correspondent aux allocataires au 31 décembre de l’année n. Auparavant, ils portaient, pour la CNAM, sur ceux qui ont été allocataires au moins une fois au cours de l’année n. Le nombre d’allocations versées de minima sociaux entre fin 2021 et fin 2023 ne tient pas compte des effectifs de l’allocation veuvage (AV), non disponibles pour cette année-là (ils étaient 4 700 fin 2020). Par ailleurs, à compter de 2021, les effectifs de l’allocation supplémentaire vieillesse (ASV) et de l’allocation de solidarité aux personnes âgées (Aspa) sont en « date d’entrée en jouissance », c’est-à-dire la date à partir de laquelle le droit est dû, alors que jusque-là les effectifs pouvaient correspondre, selon les caisses de retraite, aux effectifs en date d’entrée en jouissance ou en date de paiement, c’est-à-dire la date à partir de laquelle l’allocation est versée. Enfin, il y a une autre rupture de série en 2016 : pour cette année-là, le graphique présente à la fois les données semi-définitives et définitives de la CNAF (voir annexe 1.3). Champ > Effectifs en France, au 31 décembre de chaque année. Sources > CNAM ; SNDS, calculs DREES ; CNAF ; CNAV ; MSA ; DREES ; France Travail ; FSV ; Caisse des dépôts et consignations ; Ofii ; Insee, population estimée au 1er janvier de l’année n+1 (pour la part d’allocataires de l’année n), résultats provisoires arrêtés fin 2024 pour les années 2022 et 2023.
 
 <!-- p. 74 -->
-<!-- entete-page: Les effectifs des allocataires de minima sociaux 06 -->
 
 et du minimum vieillesse entre le 31 décembre 2007 et le 31 décembre 2012, puis du RSA entre 2013 et 20173. En 2016, le nombre d’allocations a diminué de 1,4 %. Cette baisse, une première depuis 2008, a confirmé l’infléchissement observé les années précédentes : le nombre d’allocations a moins augmenté en 2014 et 2015 (respectivement +2,7 % et +1,9 %) qu’en 2012 et 2013 (respectivement +4,4 % et +4,8 %). La baisse de 2016 a été principalement portée par la forte diminution du nombre d’allocataires du RSA (-4,3 %) et de l’ASS (-3,9 %), qui ont bénéficié notamment d’une amélioration de la situation du marché du travail. En 2017, le nombre d’allocations versées s’est stabilisé. Les effectifs du RSA ont continué à diminuer mais très faiblement par rapport à 2016 (-0,5 %). À l’inverse, ceux de l’ASS ont baissé encore plus fortement qu’en 2016 (-6,0 %). En 2018 et 2019, le nombre d’allocations versées est reparti à la hausse (+0,6 % en 2018 et +1,1 % en 2019), du fait de l’augmentation des effec-tifs des trois plus importants minima sociaux : le RSA (+1,1 % en 2018 et +0,6 % en 2019), l’AAH (+2,7 % en 2018 et +2,3 % en 2019) et le minimum vieillesse. Sous l’effet du plan de revalorisation commencé en 2018 (voir fiche 28), les effectifs du minimum vieillesse ont augmenté de 3,2 % en 2018 puis de 5,9 % en 2019, alors qu’ils étaient stables depuis 2013. Les effectifs de l’ADA, bien plus faibles, ont augmenté fortement en 2018 (+15,4 %) et en 2019 (+8,0 %). En revanche, la baisse du nombre d’allocataires de l’ASS amorcée en 2016 s’est poursuivie : -11,1 % en 2018 puis -7,4 % en 2019. Les effectifs de l’ATA et de l’AER-R ont continué à se réduire fortement sous l’effet de la suppression de ces deux prestations (encadré 1). En 2020, le nombre d’allocations versées a aug-menté fortement (+4,4 %). Cette hausse a été principalement portée par celle des effectifs du
 
@@ -2381,7 +2321,6 @@ RSA (+7,4 %), consécutive à la crise sanitaire, et par celle des effectifs du
 \3. Le montant forfaitaire du RSA a été augmenté de 10 % entre 2013 et 2017 en plus de l’inflation (voir fiche 23). 4.  Hors AV, voir note 1. 5. Une nouvelle méthode de comptabilisation des allocataires du minimum vieillesse a été introduite en 2021 dans l’enquête sur les allocations du minimum vieillesse de la DREES. À compter de 2021, les effectifs font référence à la « date d’entrée en jouissance », c’est-à-dire la date à partir de laquelle le droit est dû. Auparavant, il s’agissait, selon les caisses de retraite, de la date d’entrée en jouissance ou de la date de paiement, c’est-à-dire la date à partir de laquelle l’allocation est versée. Ce changement méthodologique entraîne une rupture de série entre 2020 et 2021. Toutefois, pour l’année 2021, les effectifs ont été calculés selon l’ancienne méthodologie et selon la nouvelle, afin de mesurer l’évolution des effectifs entre 2020 et 2021 à méthodologie constante.
 
 <!-- p. 75 -->
-<!-- entete-page: 06 Les effectifs des allocataires de minima sociaux -->
 
 ###### Encadré 1 Les minima sociaux en cessation progressive ou récemment créés
 
@@ -2396,7 +2335,6 @@ L’aide à la vie familiale et sociale des anciens migrants dans leur pays d’
 \1. Contrairement à l’âge minimum légal de départ à la retraite, qui est passé de 62 à 64 ans à la suite de la réforme des retraites de 2023, l’âge de départ à la retraite pour inaptitude n’a pas été affecté par cette réforme et reste égal à 62 ans.
 
 <!-- p. 76 -->
-<!-- entete-page: Les effectifs des allocataires de minima sociaux 06 -->
 
 de la situation du marché du travail, le nombre d’allocataires du RSA a continué à diminuer (-2,3 %) et les effectifs de l’ASS ont baissé à nou-veau très fortement (-14,4 %). En 2023, le nombre d’allocations croît légère-ment (+0,5 %). Cette augmentation est portée par celle des effectifs de l’AAH (+4,5 %), qui connaissent leur plus forte croissance annuelle depuis 2011 sous l’effet de la mise en œuvre de la déconjugalisation de la prestation le 1er octobre 2023, et par celle des effectifs du minimum vieil-lesse (+4,6 %). En revanche, la baisse des effectifs du RSA et de l’ASS se poursuit (respectivement -2,0 % et -8,2 %) et limite la hausse globale du nombre d’allocations.
 
@@ -2424,7 +2362,6 @@ Certaines personnes peuvent percevoir deux minima sociaux6, soit en les cumulant
 \6. Les cas de cumul entre le RSA, l’AAH et l’ASS sont étudiés grâce au panel ENIACRAMS de la DREES. Les cas de cumul avec le minimum vieillesse et les prestations d’invalidité sont étudiés grâce à l’enquête BMS 2018 de la DREES (voir annexe 1.1 pour des précisions sur ces deux sources).
 
 <!-- p. 77 -->
-<!-- entete-page: 06 Les effectifs des allocataires de minima sociaux -->
 
 soit 6 % des allocataires du minimum vieillesse. Par ailleurs, 5 % des allocataires de l’AAH béné-ficient à cette date de l’ASI, ce qui correspond à environ 60 000 allocataires. Cela signifie, notam-ment, qu’environ 85 % des allocataires de l’ASI fin 2017 perçoivent aussi l’AAH.
 
@@ -2460,7 +2397,6 @@ L’AAH est aussi subsidiaire à l’avantage invalidité (pension d’invalidit
 \1. Pour les allocataires de l’AAH ayant un taux d’incapacité compris entre 50 % et 79 %, la perception de l’AAH prend fin à partir de l’âge légal de départ à la retraite pour inaptitude, âge minimum pour percevoir le minimum vieillesse. Ils ne peuvent donc pas cumuler l’AAH et le minimum vieillesse. 2. Depuis le 1er janvier 2017, les allocataires de l’AAH ayant un taux d’incapacité d’au moins 80 % et atteignant l’âge légal de départ à la retraite pour inaptitude ne sont plus obligés de demander en priorité l’Aspa (voir fiche 26).
 
 <!-- p. 78 -->
-<!-- entete-page: Les effectifs des allocataires de minima sociaux 06 -->
 
 du fait de leurs difficultés d’insertion sur le marché du travail : 12 % des allocataires fin 2023 ne l’étaient pas fin 2022, 8 % des alloca-taires fin 2022 ne le sont plus fin 2023. À l’in-verse, les taux d’entrée et de sortie pour le RSA majoré sont très élevés (respectivement 51 % et 52 %), en raison de la limite légale de durée de la perception de l’allocation (voir fiche 23). Pour le RSA non majoré, les taux d’entrée et de sortie s’élèvent respectivement à 29 % et 30 %. Ils sont un peu moindres pour l’ensemble du RSA (26 % et 28 %), dans la mesure où une partie de ces entrées et sorties correspondent à de simples bascules entre le RSA majoré et le RSA non majoré. Le taux de sortie de l’ASS (37 %) est nettement supérieur à celui du RSA. Les taux d’entrée et de sortie s’établissent l’un et l’autre à 20 % pour l’ensemble de ces trois minima sociaux.
 
@@ -2496,7 +2432,6 @@ En %
 \7. Les doubles comptes ne sont pas pris en compte.
 
 <!-- p. 79 -->
-<!-- entete-page: 07 Les dépenses d’allocations -->
 
 ### Les dépenses d’allocations 07
 
@@ -2511,7 +2446,6 @@ Le RSA constitue le premier dispositif en matière d’effectifs (42,4 %) et, d
 \1. Certaines personnes peuvent percevoir plusieurs minima sociaux. Le nombre total des allocations est donc un peu supérieur au nombre de personnes qui sont allocataires d’un minimum. 2. Hors allocations du premier étage du minimum vieillesse, qui permettent d’atteindre le montant de l’allocation aux vieux travailleurs salariés (AVTS), et qui représentent 275 millions d’euros en 2023.
 
 <!-- p. 80 -->
-<!-- entete-page: Les dépenses d’allocations 07 -->
 
 ###### En 2023, les dépenses de l’AAH dépassent pour la deuxième année consécutive celles du RSA
 
@@ -2541,7 +2475,6 @@ ns : non significatif (pour la colonne « Dépenses moyennes », la dépense 
 \3. Le déflateur utilisé est l’indice des prix à la consommation annuel. En euros courants, les dépenses augmentent de 3,5 % en 2023.
 
 <!-- p. 81 -->
-<!-- entete-page: 07 Les dépenses d’allocations -->
 
 total des dépenses est partiellement compensé par la hausse des dépenses du minimum vieil-lesse (+106 millions) et de l’AAH (+159 millions). La diminution des dépenses de minima sociaux en 2023 intervient après deux années de baisse en 2022 (-3,1 %) et 2021 (-3,0 %), qui ont succédé à la très forte hausse de 2020 (+6,8 %) – la plus importante observée sur la période 2009-2020 – due à l’augmentation des effectifs d’allocataires de minima sociaux en raison de la crise sanitaire (+4,4 % entre fin 2019 et fin 2020), mais aussi aux revalorisations exceptionnelles des montants de l’AAH et du minimum vieillesse. Auparavant, les dépenses d’allocations avaient connu une période de croissance soutenue entre 2009 et 2015 (+4,4 % en moyenne chaque année), puis une période de croissance plus faible entre
 
@@ -2642,7 +2575,6 @@ AAH3
 \4. La hausse du nombre d’allocataires est un peu surestimée en raison de ruptures de séries, qui ne modifient pas le fond du propos. 5. L’évolution de la répartition des allocataires de minima sociaux par prestation a aussi un impact sur l’évolution des dépenses des prestations prises dans leur ensemble, les montants pouvant varier très fortement d’un minimum à l’autre (« effet de composition »). 6. Pour une analyse de l’évolution des dépenses en euros constants, il faut prendre en compte l’évolution des montants maximaux en termes réels, c’est-à-dire les montants déflatés par l’indice des prix à la consommation. 7. Ces montants maximaux sont par ailleurs presque toujours liés aux plafonds de ressources, qui affectent le nombre d’allocataires.
 
 <!-- p. 82 -->
-<!-- entete-page: Les dépenses d’allocations 07 -->
 
 et RSA8) a toujours été supérieur à 93 % (93,6 % en 2009) et a augmenté avec le temps (97,3 % en 2023), notamment en raison de la disparition progressive de l’allocation équivalent retraite de remplacement (AER-R). Jusqu’en 2021, le RSA a toujours constitué le premier dispositif en matière de dépenses et l’AAH le deuxième, loin devant les autres. Toutefois, depuis 2022, les dépenses d’AAH dépassent celles du RSA. Le RSA a connu, entre 2009 et 2012, une période de croissance relativement modé-rée de ses dépenses d’allocations (+2,9 % en moyenne annuelle), avant une période de bien plus forte croissance entre 2012 et 2015 (+7,7 % en moyenne annuelle), notamment sous l’effet d’une forte hausse des effectifs (+4,9 % en moyenne, entre fin 2012 et fin 2015) et de la revalorisation du RSA dans le cadre du plan pluriannuel contre la pauvreté et pour l’inclusion sociale, qui a augmenté le montant forfaitaire du RSA de 10 %, au-delà de l’inflation, entre 2013 et 2017. Ces dépenses ont ensuite quasi-ment stagné jusqu’en 2019 (+0,7 % en moyenne annuelle), avant de croître très fortement en 2020 (+8,2 %) sous l’effet de la crise sanitaire, qui a augmenté le nombre d’allocataires (+5,6 %9) et dégradé leurs ressources. En 2021, les dépenses de RSA refluent nettement : elles suivent l’évo-lution des effectifs (-2,2 %) mais baissent plus rapidement (-5,0 %)10. Les dépenses de RSA diminuent encore plus fortement en 2022 (-7,3 %), à un rythme à nouveau plus rapide que celui de la baisse des effectifs (-3,8 %). En 2023, la baisse des dépenses se poursuit, à un rythme toutefois plus faible (-2,6 %) et proche de celui de la baisse du nombre d’allocataires (-1,9 %). Les dépenses d’AAH ont très fortement aug-menté entre 2009 et 2015 (+4,9 % en moyenne annuelle, contre +3,1 % pour les effectifs d’allo-cataires en moyenne entre fin 2009 et fin 2015),
 
@@ -2651,7 +2583,6 @@ et même un peu plus fortement en début de période sous l’effet du plan de r
 \8. Les dépenses de revenu minimum d’insertion (RMI) et d’allocation de parent isolé (API) sont intégrées ici aux dépenses de RSA pour les années où ces deux prestations existaient encore. 9. Les évolutions du nombre d’allocataires observées à partir de 2017 pour le RSA et l’AAH ont été calculées à partir de la moyenne, pour chaque année, des effectifs mensuels. 10. L’écart s’explique en partie par le fait que le montant du RSA n’a été revalorisé que de 0,1 % en avril 2021, alors que l’inflation était de 1,6 % entre 2020 et 2021. 11.  Cette forte hausse des dépenses s’explique aussi en partie par le fait que les dépenses de premier étage de l’allocation supplémentaire vieillesse (ASV) ne sont pas prises en compte ici. Or, depuis sa mise en place en 2007, l’allocation de solidarité aux personnes âgées (Aspa) bénéficie à des personnes qui auraient perçu des dépenses de premier étage.
 
 <!-- p. 83 -->
-<!-- entete-page: 07 Les dépenses d’allocations -->
 
 l’effet des revalorisations exceptionnelles du minimum vieillesse entre le 1er avril 2018 et le 1er janvier 202012. Les dépenses du minimum vieillesse augmentent très faiblement en 2021 (+0,3 %), alors que le nombre d’allocataires croît de 3,0 % entre fin 2020 et fin 2021. L’aug-mentation des dépenses est de nouveau faible en 2022 (+0,8 %), alors que celle des effectifs s’élève à 4,1 % entre fin 2021 et fin 2022. En 2023, la hausse des dépenses est plus soutenue (+2,6 %) mais à un rythme moins important que le nombre d’allocataires du minimum vieillesse (+4,6 % entre fin 2022 et fin 2023). L’ASS n’a pas connu, lors de la période consi-dérée, de revalorisation exceptionnelle de son
 
@@ -2666,7 +2597,6 @@ montant ni de ses plafonds. Ses dépenses ont très fortement augmenté entre 20
 \12. Le montant mensuel maximal du minimum vieillesse pour une personne seule a été augmenté de 30 euros le 1er avril 2018, puis de 35 euros le 1er janvier 2019 et le 1er janvier 2020.
 
 <!-- p. 84 -->
-<!-- entete-page: Les montants des minima sociaux 08 -->
 
 08
 
@@ -2685,7 +2615,6 @@ Si l’on excepte l’ADA, qui concerne en grande partie des personnes n’ayant
 \1. Depuis le 1er octobre 2023, l’AAH est en règle générale « déconjugalisée ». Pour les personnes en couple, les revenus de leur conjoint ne sont plus pris en compte et le plafond de ressources est désormais le même que celui d’une personne seule. Toutefois, les bénéficiaires avec un droit ouvert au titre du mois de septembre 2023 ont pu conserver un calcul conjugalisé, y compris en cas de renouvellement de leurs droits, tant que ce dernier leur est plus favorable. Avec la déconjugalisation, la présence d’un conjoint n’augmente en effet plus le plafond de ressources. En revanche, une personne dont le droit versé est calculé avec déconjugalisation ne peut pas revenir plus tard à un calcul avec conjugalisation. 2. Les étrangers demandeurs d’asile ne peuvent être autorisés à travailler qu’après un délai de six mois à la suite de l’enregistrement de leur demande d’asile par l’Office français de protection des réfugiés et apatrides (Ofpra). Depuis le décret du 1er avril 2022 relatif au droit au travail des bénéficiaires d’une protection temporaire, le bénéfice de la protection temporaire ouvre droit à l’exercice d’une activité professionnelle. Auparavant, les étrangers bénéficiaires de la protection temporaire devaient obtenir une autorisation provisoire de travail. 3. Les montants maximaux sont ceux versés aux personnes sans aucune ressource. Pour certains minima, ils peuvent également concerner des personnes percevant un certain montant de ressources.
 
 <!-- p. 85 -->
-<!-- entete-page: 08 Les montants des minima sociaux -->
 
 à des personnes en âge et en capacité sup-posée de travailler : l’ATA, le RSA non majoré et l’allocation de solidarité spécifique (ASS). Au 1er avril 2025, ces montants sont tous infé-rieurs à 647 euros par mois (pour une personne seule sans enfant). Leurs barèmes visent à encourager les allocataires à retrouver une auto-nomie financière par le biais de l’emploi. De ce fait, le montant forfaitaire du RSA non majoré pour une personne seule et sans enfant représente moins de la moitié du smic net (44,6 % en janvier 2025) [graphique 1]. Les mon-tants du smic et du RSA ne sont pas indexés de la même manière4 et ne sont pas concernés par les mêmes « coups de pouce » : ainsi, de 2006 à
 
@@ -2715,7 +2644,6 @@ Si l’on excepte l’ADA, qui concerne en grande partie des personnes n’ayant
 \4. Le smic est revalorisé selon la somme de deux indicateurs : l’évolution annuelle de l’indice des prix (hors tabac) des 20 % des ménages les plus modestes et la moitié de l’évolution du pouvoir d’achat du salaire horaire de base ouvrier et employé (SHBOE). Le RSA est revalorisé selon l’évolution annuelle de l’indice des prix (hors tabac). 5. Dans le cadre du plan pluriannuel contre la pauvreté et pour l’inclusion sociale adopté en janvier 2013, en plus de l’indexation annuelle sur l’inflation, des revalorisations de 2 % ont eu lieu le 1er septembre de chaque année, de 2013 à 2016, et une revalorisation de 1,6 % est intervenue le 1er septembre 2017.
 
 <!-- p. 86 -->
-<!-- entete-page: Les montants des minima sociaux 08 -->
 
 du RSA et celui du smic. Entre janvier 2022 et janvier 2023, la revalorisation de 5,9 % du mon-tant forfaitaire du RSA, qui s’est déroulée en deux temps (+1,8 % en avril 2022 et +4,0 % en juillet 2022), est restée en deçà de la hausse du smic lors de la même période (+6,6 %). Il en est de même l’année suivante, puisque la revalorisa-tion du RSA au 1er avril 2023 (+1,5 %) était à nou-veau plus faible que l’augmentation du smic net entre janvier 2023 et janvier 2024 (+3,4 %). Il en a résulté une baisse du ratio entre le montant du RSA et le montant du smic en janvier 2023 et en janvier 2024. En 2024, la progression du montant forfaitaire du RSA (+4,6 % en avril 2024) est plus rapide que celle du montant du smic net (+2,0 % entre janvier 2024 et janvier 2025), ce qui conduit à une hausse mécanique du ratio entre les deux montants en janvier 2025. Le plan de revalorisation du RSA entre 2013 et 2017 a aussi permis au montant forfaitaire du RSA de progresser par rapport au montant du seuil de pauvreté à 60 % du niveau de vie médian :
 
@@ -2796,7 +2724,6 @@ RSA, en % du smic net
 Notes > Montant mensuel en janvier pour le smic net, le RSA non majoré et l’AAH. Le montant forfaitaire du RSA est celui destiné à une personne seule sans enfant. Le smic correspond à 35 heures de travail hebdomadaire, après déduction de la CSG et de la CRDS. Le 1er juin 2009, le RSA socle non majoré s’est substitué au RMI. Le 1er janvier 2016, le RSA socle est devenu le RSA. Le montant du seuil de pauvreté n’est pas encore disponible pour les années 2024 et 2025. L’estimation 2020 du seuil de pauvreté présente des fragilités liées aux difficultés de production de l’enquête Emploi en continu en 2020. Lecture > Le montant forfaitaire du RSA non majoré au 1er janvier 2023 représentait 44,2 % du smic net mensuel en janvier 2023 et 46,5 % du seuil de pauvreté en 2023. Sources > Législation, pour le montant du RSA et celui de l’AAH ; Insee, pour le montant du smic ; Insee, enquête ERFS, pour le seuil de pauvreté.
 
 <!-- p. 87 -->
-<!-- entete-page: 08 Les montants des minima sociaux -->
 
 915 euros par mois pour le minimum invalidité6, 1 033 euros pour l’AAH et 1 034 euros pour le minimum vieillesse (Aspa) au 1er avril 2025. Ces trois dernières allocations ont été revalorisées entre 2018 et 2021 dans le cadre de plans de revalorisations exceptionnelles. Des droits connexes sont associés aux minima sociaux. S’ils ne font pas partie du barème des minima, certains se matérialisent toutefois par une aide financière directe. C’est notamment le cas pour les allocataires au titre du mois de novembre ou décembre du RSA et de l’ASS, qui perçoivent en décembre la prime de Noël (voir annexe 3).
 
@@ -2807,7 +2734,6 @@ Avant 2016, les barèmes des minima sociaux étaient révisés à des dates diff
 \6. Le minimum invalidité est la somme de la pension d’invalidité minimale et de l’allocation supplémentaire d’invali-dité (ASI). Au total, au 1er avril 2025 (voir fiche 27), le revenu minimum garanti est de 915 euros : 335 euros de pension d’invalidité minimale et 580 euros d’ASI. 7. Excepté l’ADA, dont le montant forfaitaire n’a jamais été revalorisé depuis sa création. En revanche, le montant additionnel pour les adultes non hébergés a été revalorisé une fois en 2018, passant de 5,40 à 7,40 euros par jour. 8. Par exemple, pour les revalorisations au 1er avril de l’année n, le taux de croissance utilisé est celui de l’indice des prix (hors tabac) moyens entre la période allant de février n-2 à janvier n-1 et la période allant de février n-1 à janvier n. 9. Excepté l’AAH pour l’année 2019, qui, dans le cadre du plan de revalorisation, a été revalorisée au 1er novembre mais pas au 1er avril. Par ailleurs, l’AAH n’a été revalorisée que de 0,3 % au 1er avril 2020 contre 0,9 % pour les minima sociaux revalorisés à cette date. 10. Hormis l’ADA. 11. Pour illustrer ce propos, la hausse de la moyenne des prix (hors tabac) entre la période allant de février 2020 à janvier 2021 et la période allant de février 2021 à janvier 2022 est de 1,8 %, soit le taux de revalorisation des minima sociaux au 1er avril 2022, alors que l’inflation est de 2,9 % entre janvier 2021 et janvier 2022 et de 4,9 % entre avril 2021 et avril 2022. 12. Le pouvoir d’achat a toutefois baissé légèrement entre janvier 2022 et janvier 2023 pour le minimum vieillesse et l’AV car la période prise en compte pour revaloriser ces prestations est différente de celle retenue pour les autres minima sociaux, ce qui a entraîné une revalorisation insuffisante par rapport à l’inflation.
 
 <!-- p. 88 -->
-<!-- entete-page: Les montants des minima sociaux 08 -->
 
 qu’elle aurait été à cette date sans la revalori-sation anticipée (+5,6 %). Elle s’est trouvée ainsi moindre que l’inflation entre janvier 2023 et janvier 2024 (+3,1 %), entraînant une baisse du pouvoir d’achat lors de cette période. La reva-lorisation anticipée de juillet 2022 n’a eu aucun effet sur la différence de pouvoir d’achat entre janvier 2022 et janvier 2024. En revanche, elle a conduit à transférer entre janvier 2023 et janvier 2024 une partie de la perte de pouvoir d’achat. Sans elle, pour les minima hors AV et minimum vieillesse, le pouvoir d’achat aurait davantage diminué entre janvier 2022 et janvier 2023 mais serait remonté entre janvier 2023 et janvier 2024. Enfin, à l’inverse, en période de baisse de l’in-flation, l’indexation avec retard des montants des minima sociaux ainsi que l’indexation sur
 
@@ -2880,7 +2806,6 @@ Note > Hors RSO, dispositif spécifique aux départements d’outre-mer. Il s�
 \13. Pour rappel, la revalorisation de l’AV et du minimum vieillesse correspond au taux de croissance de la moyenne des prix (hors tabac) entre la période allant de novembre de l’année n-3 à octobre n-2 et la période allant de novembre n-2 à octobre n-1.
 
 <!-- p. 89 -->
-<!-- entete-page: 08 Les montants des minima sociaux -->
 
 observée sur un an en janvier 2024 (+3,1 %) et en janvier 2025 (+1,6 %), ramenant le pouvoir d’achat de ces prestations, en janvier 2025, à un niveau proche de celui de janvier 2021. Entre le 1er janvier 1990 et le 1er janvier 2025, le pouvoir d’achat des allocataires de l’AV a baissé (-2,6 %). Il est relativement stable pour ceux de l’ASS14 (+0,8 %). À l’inverse, il a augmenté forte-ment pour les allocataires de l’allocation d’inser-tion (AI) puis de l’ATA (+11,0 %), mais cette hausse est essentiellement imputable à la revalorisation exceptionnelle de 1998, qui a succédé au mou-vement des chômeurs de l’hiver 1997-1998. Son montant n’ayant jamais été revalorisé, le pouvoir d’achat des allocataires de l’ADA baisse depuis
 
@@ -2918,7 +2843,6 @@ sa création : -17,6 % entre début 2016 et début 2025, tout particulièrement
 \14. Le montant maximal de l’ASS a connu, en juillet 1985, une revalorisation exceptionnelle de 50 % en euros courants.
 
 <!-- p. 90 -->
-<!-- entete-page: Les montants des minima sociaux 08 -->
 
 9 % entre le 1er janvier 2013 et le 1er janvier 2018. Au total, le pouvoir d’achat du RSA non majoré (ou du revenu minimum d’insertion [RMI] avant le 1er juin 2009) s’est accru de 10,7 % entre le 1er janvier 1990 et le 1er janvier 2025. Celui du RSA majoré (ou de l’allocation de parent isolé [API]) a progressé, pour sa part, de 6,6 %. Lors de la même période, le pouvoir d’achat du smic brut à temps plein a augmenté de 33,8 %15. Les plus fortes hausses de pouvoir d’achat, entre le 1er janvier 1990 et le 1er janvier 2025, concernent le minimum vieillesse pour une per-sonne seule16 et l’AAH. Le pouvoir d’achat de leurs allocataires a respectivement augmenté de 29,5 % et de 27,2 %, en relation avec plusieurs plans de revalorisation : un premier sur cinq ans visant à accroître leur montant maximal nomi-nal de 25 % entre le 31 décembre 2007 et le 31 décembre 2012, puis deux nouveaux plans, celui du minimum vieillesse entre avril 2018 et janvier 2020 et celui de l’AAH entre novembre 2018 et novembre 2019. Grâce à ces revalo-risations, le montant maximal de l’AAH aura progressé depuis 2006 plus vite que le smic et le seuil de pauvreté : il représente, en janvier 2025, 71,2 % du smic net mensuel et, en 2023,
 
@@ -2933,9 +2857,8 @@ sa création : -17,6 % entre début 2016 et début 2025, tout particulièrement
 \15. Le nombre d’heures du temps plein hebdomadaire est passé de 39 heures à 35 heures en cours de période. 16. Ou un allocataire en couple dont le conjoint n’est pas allocataire.
 
 <!-- p. 91 -->
-<!-- entete-page: 09 L’assiette des ressources et la période de référence des prestations L’assiette des ressources et la période -->
 
-### de référence des prestations 09
+### 09 L’assiette des ressources et la période de référence des prestations
 
 Le type de ressources retenues pour apprécier la condition de ressources est variable d’une prestation sociale à l’autre. À l’exception de l’allocation du contrat d’engagement jeune (CEJ), l’assiette des ressources inclut a minima les revenus imposables mais certaines prestations, comme le revenu de solidarité active (RSA) et la prime d’activité, ont une assiette bien plus large. Si, à l’exception de l’allocation aux adultes handicapés (AAH), les ressources du conjoint sont toujours prises en compte, celles d’autres membres du ménage peuvent aussi être intégrées pour certaines prestations. La période de référence pour l’appréciation des ressources peut varier du dernier mois aux deux années précédant l’année civile. Pour tenir compte de la perte de ressources par rapport à la période de référence, des mécanismes d’abattement et de neutralisation sont prévus. Des dispositifs d’intéressement existent en cas de reprise d’emploi.
 
@@ -2948,7 +2871,6 @@ Quel que soit le dispositif considéré2, les reve-nus déclarés à l’adminis
 \1. La notion de foyer pour l’attribution des prestations est différente de la notion de foyer fiscal. Le foyer fiscal regroupe l’ensemble des personnes dont les ressources font l’objet d’une déclaration de revenus commune. 2. Sauf pour l’allocation du contrat d’engagement jeune (CEJ), qui ne prend pas en compte certains revenus imposables, comme les revenus du patrimoine. 3. Seules sont abordées dans cet ouvrage les bourses versées par le ministère chargé de l’Enseignement supérieur et de la Recherche (voir fiche 32).
 
 <!-- p. 92 -->
-<!-- entete-page: L’assiette des ressources et la période de référence des prestations 09 -->
 
 l’AAH et les bourses de l’enseignement supérieur sur critères sociaux sont attribuées sur la seule base des revenus imposables. Les prestations familiales, les aides au logement, les minima sociaux non imposables (AAH, ADA, allocation de solidarité aux personnes âgées [Aspa], allo-cation supplémentaire d’invalidité [ASI], RSA, revenu de solidarité [RSO]), la prime d’activité, l’allocation du CEJ, les bourses de l’enseignement supérieur sur critères sociaux et les intérêts des livrets d’épargne exonérés d’impôt (comme le livret A) sont donc exclus du calcul de ces droits. L’assiette des ressources pour l’attribution des minima sociaux liés à l’âge (minimum vieillesse), à l’invalidité (ASI) et au veuvage (allocation veu-vage [AV]) est un peu plus large : l’ensemble des intérêts des livrets d’épargne, y compris ceux exonérés d’impôt, sont pris en compte. Le RSA, le RSO et la complémentaire santé solidaire (C 2S), destinés aux plus bas revenus, ainsi que la prime d’activité sont attribués sur la base d’une assiette des ressources encore plus étendue. L’AAH,
 
@@ -3001,7 +2923,6 @@ les allocations du minimum vieillesse, l’ASI et les retraites du combattant y 
 \4. Voir la note 1 du tableau 2. 5. Seulement dans de rares cas pour les bourses de l’enseignement supérieur sur critères sociaux ; seulement dans certaines situations, pour déterminer l’éligibilité et le montant maximal, dans le cas de l’allocation du CEJ.
 
 <!-- p. 93 -->
-<!-- entete-page: 09 L’assiette des ressources et la période de référence des prestations -->
 
 <!-- tableau id=p093-t090 pages=93 -->
 - **Titre** : Tableau 1  Principales ressources non imposables prises en compte ou non dans l’assiette des ressources des différents dispositifs, au 1er novembre 2025
@@ -3027,7 +2948,6 @@ les allocations du minimum vieillesse, l’ASI et les retraites du combattant y 
 \1. L’AAH est subsidiaire aux pensions de retraite (sauf depuis décembre 2024, pour les allocataires ayant un taux d’incapacité d’au moins 80 % qui décident de prolonger leur activité professionnelle), avantage invalidité (pension d’invalidité et ASI) et rentes AT-MP : les bénéficiaires de l’AAH doivent donc faire valoir leur droit à ces prestations préalablement au versement d’une AAH différentielle le cas échéant. Avant le 1er janvier 2017, les allocataires de l’AAH ayant un taux d’incapacité d’au moins 80 % et atteignant l’âge légal de départ à la retraite pour inaptitude devaient aussi demander en priorité le minimum vieillesse. 2. Pour le RSA, le premier mois de l’enfant n’est pas pris en compte. Si le RSA ou la prime d’activité sont majorés, l’allocation n’est pas prise en compte jusqu’au troisième mois de l’enfant. 3. Pour l’attribution du RSA et de la prime d’activité, le montant de la partie majorée du complément familial est en revanche exclu de l’assiette des ressources. Il en est de même pour le montant de la revalorisation exceptionnelle de l’ASF dans le cadre du plan pluriannuel contre la pauvreté et pour l’inclusion sociale, adopté en 2013, et pour la majoration de 50 % du montant de l’ASF intervenue au 1er novembre 2022. 4. Pour l’Aspa et l’ASI, le montant de l’AAH n’est pas retenu. Toutefois, celui du conjoint, concubin ou partenaire pacsé est retenu si ce dernier n’est pas titulaire d’un avantage vieillesse ou invalidité. 5. Si l’allocataire ou son conjoint perçoit l’AAH, l’ASI ou le minimum vieillesse, il ne peut pas bénéficier du RSO. 6. L’allocation du CEJ n’est pas cumulable avec le RSA et la prime d’activité, sauf si le jeune est une personne à charge du foyer allocataire du RSA ou de la prime d’activité. Dans ce cas, le montant de l’allocation du CEJ n’est pas pris en compte dans les ressources du foyer. 7. La perception du RSO met fin au droit au RSA. 8. Toutefois, lorsqu’un droit à la prime d’activité est ouvert au titre d’une activité antérieure au premier mois de bénéfice de l’allocation du CEJ, la prime correspondant à cette période d’activité demeure cumulable avec l’allocation. Lecture > Les aides au logement ne sont pas dans l’assiette des ressources de l’ASS. Source > Législation.
 
 <!-- p. 94 -->
-<!-- entete-page: L’assiette des ressources et la période de référence des prestations 09 -->
 
 Certaines prestations sont dites « conjugalisées », c’est-à-dire que seules les ressources de l’alloca-taire et de son conjoint éventuel sont consi-dérées : il s’agit des deux allocations chômage du régime de solidarité, de l’Aspa, de l’ASI, de l’ADA et des prestations familiales (tableau 2). Dans le cas des prestations familiales, de l’ATA et de l’ADA, les plafonds de ressources et les montants distribués dépendent néanmoins du nombre d’enfants ou de personnes à charge6. Pour le RSA, la prime d’activité, le RSO et la C 2S, l’ensemble des revenus du foyer sont évalués (allo-cataire, conjoint, enfants et personnes à charge).
 
@@ -3050,7 +2970,6 @@ La notion d’« enfants et personnes à charge » varie selon les prestations
 \6. Le plafond de ressources de l’AAH et les montants distribués dépendent, eux aussi, du nombre d’enfants ou de personnes à charge. 7. Toutefois, seule la fraction des revenus des enfants et des ascendants âgés dépassant un certain seuil est prise en compte (voir fiche 34).
 
 <!-- p. 95 -->
-<!-- entete-page: 09 L’assiette des ressources et la période de référence des prestations -->
 
 l’allocation du CEJ est plus spécifique : si le jeune est rattaché au foyer fiscal de ses parents8, la tranche d’imposition du foyer fiscal (qui dépend donc aussi des revenus de ses parents) déter-mine l’éligibilité à l’allocation et son montant maximal. En revanche, seules les ressources du jeune sont déduites de ce montant maximal.
 
@@ -3082,7 +3001,6 @@ La durée de référence pour apprécier les reve-nus varie d’un à douze mois
 \8. Même présent dans la dernière déclaration fiscale de ses parents, un jeune peut être considéré fiscalement autonome en cas de rupture familiale manifeste ou de détachement annoncé du jeune lors de la prochaine déclaration.
 
 <!-- p. 96 -->
-<!-- entete-page: L’assiette des ressources et la période de référence des prestations 09 -->
 
 Les ressources pour l’attribution des allocations logement9, des allocations chômage du régime de solidarité, de l’ADA et de la C 2S sont appré-ciées sur les douze derniers mois. Concernant l’ASS, il s’agit des douze derniers mois précédant le premier jour non indemnisé par l’allocation du régime d’assurance chômage (essentiellement l’allocation d’aide au retour à l’emploi [ARE]). Pour l’ATA, l’ADA, la C 2S10 et les aides au loge-ment, c’est le montant des ressources perçues pendant les douze mois précédant la demande qui est considéré. Pour les aides au logement, les ressources sont réappréciées tous les trois mois. L’ASS est attribuée pour six mois, la C 2S pour un an11. La durée de versement de l’ADA dépend du statut de l’allocataire (voir fiche 25). Pour l’AV, l’Aspa et l’ASI, la période de référence est trimestrielle : pour l’AV, il s’agit des trois mois qui précèdent la demande d’allocation12 ; pour l’Aspa et l’ASI, il s’agit des trois mois13 précédant la date d’entrée en jouissance de l’allocation, c’est-à-dire la date à partir de laquelle le droit est dû (s’il est dû). Ces trois allocations sont attribuées définitivement (dans la limite de deux ans pour l’AV, sauf si le conjoint survivant a au moins 50 ans au moment du décès ; dans la limite de la prise d’effet de la pension de retraite pour les alloca-taires de l’ASI), sous réserve de ne pas dépasser le plafond des ressources et, pour l’AV, de ne pas vivre de nouveau en couple. L’allocataire doit signaler toute modification de ses ressources. La durée de référence retenue pour le calcul des droits au RSA, à la prime d’activité ou à l’AAH pour les allocataires travaillant en milieu ordi-naire est également trimestrielle. L’ensemble des ressources sont appréciées sur les trois derniers mois précédant la demande de l’allocation dans le cas de l’AAH et sur les mois m-4 à m-2 dans
 
@@ -3095,7 +3013,6 @@ La situation d’un bénéficiaire peut évoluer par rapport à la période de r
 \9. Depuis le 1er janvier 2021, les aides au logement sont calculées sur la base des ressources des douze derniers mois et non plus sur celles de l’année n-2 (plus exactement, il s’agit des revenus des mois m-13 à m-2). Les droits sont recalculés tous les trois mois (ils l’étaient tous les ans auparavant). 10. Ici aussi, pour être plus exact, il s’agit des revenus des mois m-13 à m-2. 11. Avec des exceptions possibles pour la C 2S depuis la loi de financement de la Sécurité sociale pour 2022. 12. Les ressources peuvent être examinées sur les trois derniers mois civils avant le décès si le point de départ de versement de l’allocation est fixé au premier jour du mois du décès. 13. Toutefois, si le montant des ressources dépasse le plafond des ressources sur cette période de trois mois, l’éligibilité est examinée sur la période des douze mois précédant la date d’entrée en jouissance. 14. Depuis le 1er mars 2025 pour le régime général et le 1er juillet 2025 pour le régime agricole, les déclarations de ressources pour le RSA et la prime d’activité sont préremplies. Les déclarations doivent ensuite être validées et, éventuellement, complétées par le demandeur.
 
 <!-- p. 97 -->
-<!-- entete-page: 09 L’assiette des ressources et la période de référence des prestations -->
 
 <!-- tableau id=p097-t090 pages=97 -->
 - **Titre** : Tableau 4  Principaux dispositifs d’abattement et de neutralisation atténuant une perte de ressources de l’allocataire, au 1er novembre 2025
@@ -3119,7 +3036,6 @@ La situation d’un bénéficiaire peut évoluer par rapport à la période de r
 \1. Depuis la « déconjugalisation » de l’AAH au 1er octobre 2023, les situations où s’appliquent les abattements et neutralisations ainsi que les revenus affectés concernent, en règle générale, uniquement l’allocataire, et non son éventuel conjoint. Toutefois, une personne en couple bénéficiaire de l’AAH au titre de septembre 2023 peut décider de rester dans l’ancien système (c’est-à-dire avec prise en compte des revenus de son conjoint et donc des éventuels abattements et neutralisations qui peuvent s’y appliquer), y compris en cas de renouvellement de ses droits, si la déconjugalisation ne lui est pas favorable. Une personne dont le droit versé est calculé avec déconjugalisation ne peut pas revenir plus tard à un calcul avec conjugalisation. 2. Il existe des abattements spécifiques aux aides au logement : en cas de double résidence, de double activité et sur les ressources de certaines personnes du foyer (les enfants, les ascendants d’au moins 65 ans). 3. Allocations chômage : allocations du régime d’assurance chômage. 4. Indemnités chômage : allocations du régime d’assurance chômage et allocations chômage du régime de solidarité (ASS, ATA). Pour le RSA, la neutralisation des indemnités chômage n’est appliquée que si l’interruption de la perception de l’indemnité n’est pas due à une sanction. 5. Neutralisation dans la limite du montant forfaitaire pour une personne seule et sans enfant (voir fiche 23). Lecture > En cas de chômage non indemnisé, les revenus d’activité sont neutralisés de l’assiette des ressources des allocations logement. Source > Législation.
 
 <!-- p. 98 -->
-<!-- entete-page: L’assiette des ressources et la période de référence des prestations 09 -->
 
 celles de l’année n-2 (c’était également le cas des aides au logement avant le 1er janvier 2021). La législation prévoit ainsi un dispositif d’aménage-ment du calcul des prestations familiales et des aides au logement en cas d’accidents de la vie. Si la personne est au chômage ou perçoit le RSA, il existe des mécanismes de neutralisation et d’abattement sur les revenus d’activité perçus au cours de la période de référence. En cas de décès du conjoint, divorce ou séparation, les revenus du conjoint perçus pendant la période de référence ne sont pas comptabilisés. Pour l’AAH, les mécanismes sont assez proches, si ce n’est que la réduction du temps de travail peut aussi être prise en compte pour étudier les ressources. Dans le cas de la C 2S, la perte de revenus d’acti-vité ou de rémunération de stage donne lieu à un abattement pour les premiers et à une neutralisa-tion pour les seconds, sous certaines conditions.
 
@@ -3146,7 +3062,6 @@ La perte d’emploi peut entraîner des méca-nismes d’abattement ou de neutra
 \15. Les minima sociaux dits « d’insertion » sont le RSA, l’ASS et l’AAH.
 
 <!-- p. 99 -->
-<!-- entete-page: 09 L’assiette des ressources et la période de référence des prestations -->
 
 objectif d’inciter financièrement à la reprise d’emploi (tableau 5). Ce mécanisme permet, pour une période plus ou moins longue, de cumuler tout ou partie de la prestation sociale avec les revenus d’activité, même si ces revenus dépassent le plafond des ressources. Cet inté-ressement est pérenne dans le cadre de l’AAH mais il est temporaire lorsqu’il est adossé au RSA et à l’ASS, par exemple16. Dans le cas du RSA, la reprise d’activité n’implique pas un nouveau calcul immédiat de la prestation. Elle n’est prise en compte qu’à partir de la déclaration trimes-trielle suivante : il est donc possible, concrète-ment, de cumuler intégralement le RSA avec des
 
@@ -3161,9 +3076,8 @@ revenus professionnels pendant une période de trois mois au maximum. Au total, 
 ##### des bénéficiaires de minima sociaux et de la prime d’activité
 
 <!-- p. 101 -->
-<!-- entete-page: 10 Le niveau de vie et le revenu arbitrable Le niveau de vie -->
 
-### et le revenu arbitrable 10
+### 10 Le niveau de vie et le revenu arbitrable
 
 Tandis que la moitié de la population en France métropolitaine vit avec moins de 1 770 euros par mois en 2018, le niveau de vie médian des personnes vivant dans un ménage bénéficiaire d’un minimum social en France (hors Mayotte) est de 940 euros par mois. Leur taux de pauvreté est de 62 %, contre 15 % pour l’ensemble de la population. Ce taux varie fortement d’un minimum social à l’autre, depuis 32 % pour l’allocation aux adultes handicapés (AAH) jusqu’à 75 % pour le revenu de solidarité active (RSA). Une partie des dépenses des ménages est difficilement renégociable à court terme : ces dépenses sont dites « pré-engagées » et correspondent principalement à des dépenses de logement. Ces dépenses pré-engagées représentent 41 % du revenu disponible des ménages bénéficiaires d’un minimum social. Une fois ces dépenses déduites du revenu disponible, le revenu arbitrable par unité de consommation (UC) est inférieur à 530 euros par mois pour la moitié des personnes vivant dans ces ménages.
 
@@ -3174,7 +3088,6 @@ D’après l’enquête auprès des bénéficiaires de minima sociaux (BMS) 2018
 \1. La notion de niveau de vie utilisée ici ne tient pas compte de l’avantage que donne sur le niveau de vie le fait d’être propriétaire de son logement. Cet avantage, ici non comptabilisé, est habituellement mesuré en ajoutant aux revenus des propriétaires un « loyer imputé », c’est-à-dire un loyer qu’ils se verseraient à eux-mêmes, représentatif de la valeur qu’aurait leur logement sur le marché locatif. 2. Les minima sociaux retenus dans le cadre de cette étude sont le revenu de solidarité active (RSA), l’allocation de solidarité spécifique (ASS), l’allocation aux adultes handicapés (AAH) et le minimum vieillesse. Ils représentent 95 % des effectifs d’allocataires fin 2017 et 97 % des dépenses. 3. Un logement ordinaire est défini par opposition à un logement offrant des services spécifiques (résidences pour personnes âgées, pour étudiants, de tourisme, à vocation sociale, pour personnes handicapées, couvents, prisons, etc.). Les habitations mobiles ne sont pas non plus considérées comme des logements ordinaires. 4. En 2018, l’AAH n’était pas « déconjugalisée », autrement dit les revenus du conjoint étaient systématiquement pris en compte dans l’évaluation de l’éligibilité à la prestation et le calcul de son montant. Depuis le 1er octobre 2023, seuls les revenus de l’allocataire sont pris en compte dans la quasi-totalité des cas.
 
 <!-- p. 102 -->
-<!-- entete-page: Le niveau de vie et le revenu arbitrable 10 -->
 
 a le montant forfaitaire le plus faible5, son assiette des ressources est la plus large et il est strictement différentiel6, c’est-à-dire qu’un euro de ressources en plus est un euro de pres-tation en moins. En 2018, la moitié des membres des ménages bénéficiaires de l’AAH ont un niveau de vie supérieur à 1 230 euros mensuels, alors que les trois quarts de ceux qui sont bénéficiaires du RSA disposent de moins de 1 070 euros par mois. Les membres des ménages bénéficiaires du minimum vieillesse ont un niveau de vie men-suel médian de 1 040 euros par mois. Il est nota-blement plus élevé que celui du RSA (860 euros), car le montant du minimum vieillesse est plus important. Le niveau de vie médian des membres des ménages bénéficiaires de l’allocation de solidarité spécifique (ASS)
 
@@ -3222,7 +3135,6 @@ Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et mi
 \5. Après déduction du forfait logement (voir fiche 23). 6. Contrairement notamment à l’ASS, qui est constante puis différentielle (voir fiche 24).
 
 <!-- p. 103 -->
-<!-- entete-page: 10 Le niveau de vie et le revenu arbitrable -->
 
 ###### Le point de sortie7 de la prime d’activité était en effet déjà, la plupart du temps, plus élevé que celui des minima sociaux8.
 
@@ -3239,7 +3151,6 @@ Ces distributions de niveau de vie conduisent à des proportions de personnes pa
 \7. Le point de sortie d’une prestation désigne le seuil de revenu au-dessus duquel il n’est plus possible de toucher cette prestation. 8. Au moins pour le RSA, l’ASS et le minimum vieillesse. 9. Au seuil de pauvreté égal à 60 % du niveau de vie médian de l’ensemble de la population de France métropolitaine vivant en logement ordinaire, dont le revenu déclaré en 2018 est positif ou nul et dont la personne de référence n’est pas étudiante. Ce seuil est mesuré à partir d’ERFS 2018. 10. A contrario, le fait que certains bénéficiaires du RSA fin 2017 aient un niveau de vie au-dessus du seuil de pauvreté en 2018 ne doit pas surprendre non plus : le calcul du niveau de vie se fait sur une base annuelle, alors que le taux de pauvreté est ici mesuré sur le champ des bénéficiaires de la prestation en fin d’année précédente (une bonne partie d’entre eux n’a donc pas perçu le RSA durant toute l’année 2018, voire ne l’a pas perçu du tout). Par ailleurs, le contour des ménages utilisé pour calculer le niveau de vie est plus large que la notion de foyer utilisée pour l’attribution du RSA et certaines ressources comptabilisées dans le niveau de vie ne sont pas prises en compte dans le calcul des droits au RSA (voir fiche 09). 11. Voir note du tableau 1. 12. Date de l’édition précédente de l’enquête BMS. 13. En plus des revalorisations habituelles en fonction de l’inflation. 14. Il est notamment anticipé que la part de ceux dont le niveau de vie se trouve en dessous du seuil de pauvreté soit, depuis ces revalorisations, sensiblement plus faible parmi les allocataires de l’AAH qui sont seuls, sans enfant et qui perçoivent des allocations logement.
 
 <!-- p. 104 -->
-<!-- entete-page: Le niveau de vie et le revenu arbitrable 10 -->
 
 donc déjà intégré dans l’enquête BMS 2012. Au total, même si le niveau du montant maxi-mal de l’AAH rapporté au seuil de pauvreté a augmenté de 1,6 point entre 2012 et 2018 (voir fiche 08), cela n’a pas suffi à compenser la baisse d’autres revenus. Les membres des ménages bénéficiaires du minimum vieillesse occupent une position intermédiaire en termes de taux de pauvreté. Contrairement au cas de l’AAH, ils sont plus pauvres lorsque l’allocataire est en couple (61 % en France [hors Mayotte]) que lorsqu’il ne l’est pas (49 %). Comme pour l’AAH, le taux de pau-vreté augmente entre 2012 et 2018 (+2 points)
 
@@ -3265,7 +3176,6 @@ et sa hausse est intégralement portée par les ménages au sein desquels l’al
 \1. À méthode de pondération et champ constants. L’évolution porte sur la France métropolitaine. Le RSA se restreint à son volet « minimum social » (le RSA socle) en 2012. Par ailleurs, la méthode de pondération a été revue en 2018 dans l’enquête auprès des bénéficiaires de minima sociaux (BMS). Une méthode de partage des poids est utilisée pour mieux tenir compte du cumul de prestations au sein du ménage. Cette méthode n’était pas et ne peut pas être utilisée en 2012. Pour analyser l’évolution, la méthode de pondération utilisée est la même qu’en 2012. Avec cette méthode, le taux de pauvreté en France métropolitaine est en 2018 de 76 % pour le RSA, 30 % pour l’AAH, 52 % pour le minimum vieillesse et 55 % pour l’ASS. Notes > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. L’intensité de la pauvreté monétaire est mesurée comme l’écart relatif entre le seuil de pauvreté et le niveau de vie médian de la population pauvre, rapporté au seuil de pauvreté. Le seuil de pauvreté utilisé ici est égal à 60 % du niveau de vie médian de l’ensemble de la population de France métropolitaine vivant en logement ordinaire, dont le revenu déclaré en 2018 est positif ou nul et dont la personne de référence n’est pas étudiante. Lecture > 75 % des personnes appartenant à un ménage bénéficiaire du RSA fin 2017 en France (hors Mayotte) sont pauvres en 2018. L’intensité de leur pauvreté est de 26 %. 18 % des personnes appartenant à un ménage bénéficiaire du RSA fin 2017 sont des personnes modestes non pauvres, c’est-à-dire qu’elles ont un niveau de vie supérieur au seuil de pauvreté, mais inférieur au quatrième décile de niveau de vie. Champ > Personnes appartenant à un ménage bénéficiaire au 31 décembre 2017 (au 31 décembre 2011 pour l’enquête BMS 2012) d’une des prestations retenues et résidant en France (hors Mayotte) [en France métropolitaine pour BMS 2012]. Ensemble de la population : personnes appartenant à un ménage de France métropolitaine vivant en logement ordinaire, dont le revenu déclaré en 2018 (en 2012 pour l’enquête Revenus fiscaux et sociaux [ERFS] 2012) est positif ou nul et dont la personne de référence n’est pas étudiante. Sources > DREES, BMS 2012 et 2018 ; Insee-DGFiP-CNAF-CNAV-CCMSA, ERFS 2012 et 2018.
 
 <!-- p. 105 -->
-<!-- entete-page: 10 Le niveau de vie et le revenu arbitrable -->
 
 Si les minima sociaux n’offrent pas une pro-tection totale contre la pauvreté monétaire, ils assurent toutefois à leurs bénéficiaires pauvres un niveau de vie qui ne soit pas trop éloigné du seuil de pauvreté. Ainsi, l’intensité de la pauvreté varie de 19 % pour les membres des ménages bénéficiaires des allocations du minimum vieil-lesse à 27 % pour ceux de l’ASS, mais elle reste dans tous les cas relativement proche de celle de l’ensemble de la population (20 %). Enfin, le taux de pauvreté des membres des ménages bénéficiaires de la prime d’activité est de 37 % en 2018 en France (hors Mayotte). L’effet de la revalorisation exceptionnelle au 1er  janvier 2019 du montant maximal de sa bonification individuelle n’est donc pas pris en compte. À la fois par l’effet direct de cette hausse sur les revenus et par le décalage du point de sortie de la prime d’activité vers des montants de revenus plus élevés15, il est attendu que le taux de pauvreté des membres des ménages bénéficiaires de la prime d’acti-vité soit, toutes choses égales par ailleurs, plus faible après 201816. L’intensité de la pauvreté est, quant à elle, plus faible (17 %) que celle de l’en-semble de la population (20 %).
 
@@ -3276,7 +3186,6 @@ Le taux de pauvreté monétaire ne recouvre qu’imparfaitement toutes les situa
 \15. Pour une personne seule et sans enfant (et sans autres revenus que des revenus d’activité), le point de sortie est passé de 1,3 smic en 2018 à 1,5 smic en 2019. 16. L’impact de la revalorisation de la bonification individuelle de la prime d’activité sur le taux de pauvreté en 2019 dans l’ensemble de la population est estimé à -0,6 point de pourcentage (Dardier et al., 2022). En particulier, une diminution de 7 points de pourcentage du taux de pauvreté des bénéficiaires de la prime d’activité entre 2018 et 2019 est observée. 17. Dans cette partie, l’analyse porte sur les seuls bénéficiaires, c’est-à-dire les allocataires et, dans le cas du RSA et de la prime d’activité, leur éventuel conjoint. Les autres membres du ménage ne sont pas pris en compte. En effet, la mesure de la pauvreté en conditions de vie est individuelle et seuls les individus bénéficiaires sont interrogés dans BMS.
 
 <!-- p. 106 -->
-<!-- entete-page: Le niveau de vie et le revenu arbitrable 10 -->
 
 ###### La part des dépenses pré-engagées dans le revenu disponible est plus élevée pour les ménages bénéficiaires de revenus minima garantis que pour l’ensemble de la population
 
@@ -3307,7 +3216,6 @@ Les ménages utilisent leur revenu disponible pour consommer, investir et éparg
 \18. Les revenus minima garantis sont les minima sociaux et la prime d’activité.
 
 <!-- p. 107 -->
-<!-- entete-page: 10 Le niveau de vie et le revenu arbitrable -->
 
 des dépenses de logement dans le revenu dispo-nible plus élevée pour les bénéficiaires de reve-nus minima garantis que pour l’ensemble de la population (28 % contre 20 %). Cette différence est due en partie à une répartition différente par statut d’occupation du logement : les locataires sont ainsi plus nombreux parmi les bénéficiaires de revenus minima garantis (voir fiche 12). À statut donné, cette part est néanmoins toujours plus faible pour l’ensemble de la population que parmi les bénéficiaires de revenus minima garantis. La part du revenu disponible consacrée en 2018 aux dépenses pré-engagées varie en partie selon
 
@@ -3361,7 +3269,6 @@ Notes > La « part agrégée » de ce graphique correspond à la somme des d
 \19. Le champ des bénéficiaires de l’AAH et du minimum vieillesse n’est pas totalement couvert par l’enquête BMS 2018. Les personnes prises en charge par l’institution dans laquelle elles vivent (maisons de retraite, foyers d’accueil médicalisés, maisons d’accueil spécialisées), décédées en cours d’année ou ne pouvant pas être interrogées pour des raisons de santé ne font pas partie du champ de l’enquête. Le champ de l’enquête couvre 80 % des allocataires de l’AAH et 76 % de ceux du minimum vieillesse. Pour le RSA, l’ASS et la prime d’activité, la part des personnes hors champ est résiduelle.
 
 <!-- p. 108 -->
-<!-- entete-page: Le niveau de vie et le revenu arbitrable 10 -->
 
 ###### La moitié des membres des ménages bénéficiaires de revenus minima garantis ont un revenu arbitrable par UC inférieur à 600 euros par mois
 
@@ -3406,7 +3313,6 @@ Premier quartile Médiane Troisième quartile
 Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Lecture > En 2018, la moitié des personnes appartenant à un ménage bénéficiaire de revenus minima garantis fin 2017 ont un revenu arbitrable par UC supérieur à 600 euros par mois et l’autre moitié d’entre elles un revenu arbitrable par UC inférieur à ce montant. Un quart d’entre elles ont un revenu arbitrable par UC inférieur à 400 euros par mois et un autre quart un revenu arbitrable par UC supérieur à 880 euros par mois. Champ > Personnes appartenant à un ménage bénéficiaire au 31 décembre 2017 d’une des prestations retenues et résidant en France (hors Mayotte). Ensemble de la population : personnes appartenant à un ménage de France (hors Mayotte) vivant en logement ordinaire. Sources > DREES, enquête BMS 2018 ; Insee, enquête BDF 2017.
 
 <!-- p. 109 -->
-<!-- entete-page: 10 Le niveau de vie et le revenu arbitrable -->
 
 ###### En déduisant du revenu arbitrable les dépenses alimentaires, la moitié des membres des ménages bénéficiaires vivent avec moins de 410 euros par mois et par UC
 
@@ -3451,7 +3357,6 @@ En euros
 Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Lecture > En 2018, la moitié des personnes appartenant à un ménage bénéficiaire de revenus minima garantis fin 2017 ont un revenu arbitrable amputé des dépenses alimentaires par UC supérieur à 410 euros par mois et l’autre moitié d’entre elles un revenu arbitrable amputé des dépenses alimentaires par UC inférieur à ce montant. Un quart d’entre elles ont un revenu arbitrable amputé des dépenses alimentaires par UC inférieur à 220 euros par mois et un autre quart un revenu arbitrable amputé des dépenses alimentaires par UC supérieur à 680 euros par mois. Champ > Personnes appartenant à un ménage bénéficiaire au 31 décembre 2017 d’une des prestations retenues et résidant en France (hors Mayotte). Ensemble de la population : personnes appartenant à un ménage de France (hors Mayotte) vivant en logement ordinaire. Sources > DREES, enquête BMS 2018 ; Insee, enquête BDF 2017.
 
 <!-- p. 110 -->
-<!-- entete-page: Le niveau de vie et le revenu arbitrable 10 -->
 
 ###### Pour en savoir plus
 
@@ -3480,7 +3385,6 @@ Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et mi
 ###### > Quinet, A. (Prés.) (2008). Rapport de la commission « Mesure du pouvoir d’achat des ménages ». CNIS.
 
 <!-- p. 111 -->
-<!-- entete-page: 11 Les conditions de vie -->
 
 ### Les conditions de vie 11
 
@@ -3501,7 +3405,6 @@ La pauvreté en conditions de vie ne concerne pas tous les bénéficiaires de re
 \1. L’enquête porte sur les principaux revenus minima garantis, en matière de dépenses et d’effectifs. Elle concerne les allocataires de ces prestations au 31 décembre 2017 en France (hors Mayotte) et, dans le cas du RSA et de la prime d’activité, leur éventuel conjoint. 2. Les données sur l’ensemble de la population sont calculées via l’enquête statistique sur les ressources et les conditions de vie (SRCV) de l’Insee. Cette enquête porte uniquement sur la France métropolitaine. 3. Toutes les comparaisons avec l’enquête BMS 2012 sont faites à champ constant : en France métropolitaine, hors bénéficiaires de la prime d’activité seule (ne percevant que la prime d’activité parmi les cinq prestations considérées) pour les données de 2018 et hors bénéficiaires du RSA activité seul pour les données de 2012.
 
 <!-- p. 112 -->
-<!-- entete-page: Les conditions de vie 11 -->
 
 ###### Encadré 1 La pauvreté en conditions de vie et la privation matérielle et sociale
 
@@ -3533,7 +3436,6 @@ Privation matérielle et sociale sévère
 Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Lecture > Fin 2018, 65 % des bénéficiaires de revenus minima garantis au 31 décembre 2017 sont en situation de privation matérielle et sociale, contre 14 % de l’ensemble de la population. Champ > Bénéficiaires au 31 décembre 2017 d’une des prestations retenues et résidant en France (hors Mayotte). Ensemble de la population : personnes de 16 ans ou plus vivant en logement ordinaire en France métropolitaine. Sources > DREES, enquête BMS 2018 ; Insee, enquête SRCV 2018.
 
 <!-- p. 113 -->
-<!-- entete-page: 11 Les conditions de vie -->
 
 et 2018 du taux de pauvreté en conditions de vie des bénéficiaires du RSA et de l’ASS, la situation se détériore pour les allocataires de l’AAH (+6 points) et davantage encore pour les allocataires du minimum vieillesse (+9 points)4. Finalement, la pauvreté en conditions de vie des bénéficiaires de minima sociaux5 augmente légèrement entre 2012 et 2018 (+2 points), alors qu’elle diminue un peu pour l’ensemble de la population sur la même période (-1 point). La prime d’activité, qui n’est pas un minimum social, vise à compléter les revenus d’activité des travailleurs les plus pauvres, augmentant
 
@@ -3586,7 +3488,6 @@ Notes > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et m
 \4. Cette évolution peut sembler surprenante compte tenu des revalorisations exceptionnelles entre 2018 et 2020 de ces deux prestations. Toutefois, ces dernières ont été appliquées à partir de 2018 et commençaient donc à peine à monter en charge au moment où l’enquête a été réalisée ; elles peuvent ainsi ne pas avoir encore joué sur les conditions de vie. En outre, l’évolution des profils des bénéficiaires peut également influer, notamment pour l’AAH, dont le nombre de bénéficiaires a fortement augmenté entre 2012 et 2018. 5. Les minima sociaux sont le RSA, l’ASS, l’AAH et le minimum vieillesse.
 
 <!-- p. 114 -->
-<!-- entete-page: Les conditions de vie 11 -->
 
 ###### De fortes restrictions de consommation pour plus de la moitié des bénéficiaires de revenus minima garantis
 
@@ -3645,7 +3546,6 @@ deux dernières semaines
 Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Lecture > Fin 2018, 26 % des personnes qui bénéficiaient d’un revenu minimum garanti au 31 décembre 2017 n’ont pas les moyens financiers de maintenir leur logement à bonne température, contre 5 % de l’ensemble de la population. Champ > Bénéficiaires au 31 décembre 2017 (au 31 décembre 2011 pour l’enquête auprès des bénéficiaires de minima sociaux [BMS] 2012) d’une des prestations retenues et résidant en France (hors Mayotte) [France métropolitaine pour l’enquête BMS 2012]. Ensemble de la population : personnes de 16 ans ou plus vivant en logement ordinaire en France métropolitaine. Sources > DREES, enquêtes BMS 2012 et 2018 ; Insee, enquête SRCV 2018.
 
 <!-- p. 115 -->
-<!-- entete-page: 11 Les conditions de vie -->
 
 difficulté la plus importante et elle concerne un bénéficiaire sur deux (52 %). La part des bénéficiaires du RSA, de l’ASS et du minimum vieillesse subissant chacune des autres restrictions de consommation est de quatre à huit fois plus élevée que celle de l’ensemble de la population. Concernant les restrictions alimentaires, 35 % des bénéficiaires de reve-nus minima garantis déclarent ne pas avoir les moyens financiers de manger de la viande, du poulet, du poisson ou l’équivalent végétarien tous les deux jours, contre 7 % parmi l’ensemble de la population. Les bénéficiaires du RSA, qui étaient de loin les plus touchés par cette restric-tion en 2012 (43 %, comme en 2018), sont rejoints désormais par les allocataires de l’ASS (46 % en 2018, soit +7 points en six ans) et du minimum vieillesse (41 %, soit +8 points). 16 % des bénéfi-ciaires d’un revenu minimum garanti déclarent qu’au moins un membre de leur ménage a passé une journée sans prendre au moins un repas complet, par manque d’argent, au cours des deux dernières semaines. Cette part varie de 24 % parmi les bénéficiaires du RSA à 12 % parmi ceux de la prime d’activité, alors qu’ils ne sont que 3 % dans l’ensemble de la population et 2 % pour les personnes qui ne bénéficient ni du RSA, ni de l’AAH, ni du minimum vieillesse, ni de la prime d’activité. Pour tenter de subvenir à leurs besoins alimen-taires, les bénéficiaires de revenus minima garantis peuvent recevoir une aide alimentaire en nature : 5 % d’entre eux ont eu recours, durant le mois précédant l’enquête, à des aides en nature formelles (colis alimentaires, distri-butions de repas) et 28 % ont consommé des denrées fournies par leur entourage. Au total, 9  % des bénéficiaires de revenus minima garantis reçoivent une aide alimentaire en nature6 et jugent qu’elle est très importante ou qu’ils ne pourraient pas vivre sans. Cette part grimpe à 13 % parmi les bénéficiaires du RSA.
 
@@ -3662,7 +3562,6 @@ minimum vieillesse. Certaines aides financières7 permettent de sur-monter ponct
 \6. De leur entourage ou sous forme de colis alimentaire ou de distribution de repas. 7. Hors prestations pérennes (minima sociaux, aides au logement, prestations familiales) et hors allocations d’aide en nature aux personnes en perte d’autonomie : l’allocation personnalisée d’autonomie (APA), la prestation de compensation du handicap (PCH), l’allocation compensatrice pour tierce personne (ACTP), l’aide sociale à l’hébergement (ASH), l’aide-ménagère à domicile…
 
 <!-- p. 116 -->
-<!-- entete-page: Les conditions de vie 11 -->
 
 ###### Graphique 3 Part des bénéficiaires rencontrant une contrainte budgétaire fin 2018, selon le type de contrainte et la prestation perçue
 
@@ -3717,7 +3616,6 @@ d’un tiers une aide venant d’organismes comme la caisse d’allocations fami
 \8. Le total est supérieur à 100 % car certains ont reçu plusieurs aides, venant de diverses sources. 9. Seuls les ménages locataires peuvent être confrontés à devoir payer avec retard leur loyer, soit 63 % des bénéficiaires de revenus minima garantis. 10. 56 % des bénéficiaires de revenus minima garantis déclarent que leur ménage est redevable de l’impôt sur le revenu, de la taxe foncière ou de la taxe d’habitation.
 
 <!-- p. 117 -->
-<!-- entete-page: 11 Les conditions de vie -->
 
 de téléphone concerne 27 % des bénéficiaires du RSA, 21 % de ceux de l’ASS et 17 % de ceux de la prime d’activité, contre moins de 12 % des allocataires de l’AAH et du minimum vieillesse ; c’est le cas de 5 % de l’ensemble de la population.
 
@@ -3744,7 +3642,6 @@ surpeuplés11 (33 % contre 23 % pour l’ensemble des bénéficiaires de reven
 \11. Voir annexe 1.2 pour la définition du surpeuplement.
 
 <!-- p. 118 -->
-<!-- entete-page: Les conditions de logement 12 -->
 
 ### 12 Les conditions de logement
 
@@ -3757,7 +3654,6 @@ Selon l’enquête auprès des bénéficiaires de minima sociaux (BMS) de 2018 (
 \1. Y compris les personnes hors du champ de l’enquête car leur état de santé ne leur permet pas de répondre au questionnaire ou car elles vivent dans certaines institutions (maisons de retraite, foyers d’accueil médicalisés, maisons d’accueil spécialisées, hôpitaux, maisons médicales et établissements publics de santé). 2. Un logement ordinaire est défini par opposition à un logement offrant des services spécifiques (résidences pour personnes âgées, pour étudiants, de tourisme, à vocation sociale, pour personnes handicapées, couvents, prisons, etc.). Les habitations mobiles ne sont pas non plus considérées comme des logements ordinaires. 3. Ces personnes sont hors du champ de l’enquête BMS 2018 mais le protocole de contact permet de connaître leur situation de logement. 4. Logement foyer (résidence autonomie) pour personnes âgées, foyer pour personnes handicapées, cité universitaire. 5. Un bénéficiaire est dit « logé par un tiers » lorsque ce dernier met le logement à disposition sans y résider et « hébergé par un proche » lorsque la personne habite aussi le logement. Dans les deux cas, il peut y avoir ou non une participation financière.
 
 <!-- p. 119 -->
-<!-- entete-page: 12 Les conditions de logement -->
 
 qualifiera de « logement ordinaire autonome ». C’est le cas de 84 % des bénéficiaires de la prime d’activité et de 82 % de ceux de l’ASS. Ils sont moins nombreux parmi les bénéficiaires du RSA (73 %) ainsi que du minimum vieillesse et de l’AAH (70 % chacun).
 
@@ -3793,7 +3689,6 @@ nd : non disponible. 1. Un bénéficiaire est dit « logé par un tiers » lor
 \6. Selon les indicateurs étudiés dans cette fiche, les données sur l’ensemble de la population proviennent de deux enquêtes de l’Insee : l’enquête statistique sur les ressources et les conditions de vie (SRCV) et l’enquête nationale Logement (ENL) [voir annexe 1.1]. Pour l’enquête SRCV, le champ porte sur la population des ménages de France métropolitaine ; pour l’ENL, sur ceux de la France (hors Mayotte). Dans les deux enquêtes, les personnes qui vivent dans une collectivité, une habitation mobile, en abri de fortune ou sont sans abri sont exclues du champ, contrairement à celui de l’enquête BMS. Pour l’ENL, il s’agit des données de l’édition 2013, puisque les données de l’édition 2020 n’étaient pas disponibles au moment de la rédaction de l’étude (Calvo, 2021) ayant servi de support à cette fiche.
 
 <!-- p. 120 -->
-<!-- entete-page: Les conditions de logement 12 -->
 
 la propriété et davantage locataires, logés par un tiers ou hébergés par un proche. Ainsi, 14 % des bénéficiaires de revenus minima garantis sont, fin 2018, propriétaires ou accédants à la propriété de leur logement, alors qu’ils sont deux tiers dans l’ensemble de la population (tableau 1). Les bénéficiaires de l’ASS, plus âgés7 (en dehors des bénéficiaires du minimum vieil-lesse) et ayant eu un parcours professionnel généralement moins heurté8, sont les plus souvent propriétaires ou accédants (22  %), suivis des bénéficiaires de l’AAH, du minimum vieillesse et de la prime d’activité (environ 16 % chacun). Seuls 7 % des bénéficiaires du RSA sont dans ce cas. Deux tiers des bénéficiaires sont locataires contre 31 % pour l’ensemble de la population : 35 % sont locataires du secteur social et 28 % du secteur libre (respectivement 15 % et 17 % parmi l’ensemble). Enfin, la part des bénéficiaires de revenus minima garantis déclarant être logés par un tiers ou hébergés par un proche est très nettement
 
@@ -3810,7 +3705,6 @@ L’indicateur de surpeuplement étudié ici est celui qui est habituellement ut
 \7. L’âge moyen des bénéficiaires de l’ASS est de 50 ans contre 47 ans pour l’AAH, 41 ans pour le RSA et 38 ans pour la prime d’activité. 8. Les bénéficiaires de l’ASS sont potentiellement plus proches du marché du travail que les bénéficiaires d’autres minima sociaux. Ils ont notamment assez travaillé pour ouvrir des droits au chômage. 9. Pour l’ensemble des indicateurs de mauvaises conditions de logement présentés dans cette fiche, les personnes dont l’état de santé ne leur permet pas de répondre à l’enquête BMS 2018, celles prises en charge dans certaines institutions (maisons de retraite, foyers d’accueil médicalisés, maisons d’accueil spécialisées, hôpitaux, maisons médicales et établissements publics de santé), celles se déclarant sans abri et celles logeant dans un abri de fortune, une habitation mobile, un centre d’hébergement ou une chambre d’hôtel sont exclues du champ.
 
 <!-- p. 121 -->
-<!-- entete-page: 12 Les conditions de logement -->
 
 Seule une personne sur dix est dans cette situa-tion parmi l’ensemble de la population. Ce sont les bénéficiaires du RSA qui sont les plus concernés (graphique 1) : un tiers d’entre eux vivent dans un logement surpeuplé, dont 7 % en surpeuplement accentué. Les bénéficiaires du minimum vieillesse et de l’AAH sont ceux qui vivent le moins en surpeuplement (respective-ment 15 % et 17 %). Les bénéficiaires de la prime d’activité et de l’ASS ont une position intermé-diaire (respectivement 24 % et 22 %). Comme pour l’ensemble de la population, les bénéfi-ciaires propriétaires vivent moins en situation de surpeuplement (11 %) que les locataires (27 %,
 
@@ -3851,7 +3745,6 @@ Notes > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et m
 \10. Les comparaisons avec l’enquête BMS 2012 sont faites à champ constant : sur le champ des bénéficiaires de minima sociaux et en France métropolitaine. 11. Chauffage central : chauffages mixte, urbain, individuel électrique ou par chaudière (individuelle ou collective). Les appareils de chauffage indépendants (radiateur mobile, poêle, cheminée ou autres) ne sont pas considérés comme du chauffage central.
 
 <!-- p. 122 -->
-<!-- entete-page: Les conditions de logement 12 -->
 
 (10 % parmi l’ensemble de la population) et 2 % vivent dans un logement sans aucun moyen de chauffage (0,3 % parmi l’ensemble). Ce sont les bénéficiaires du minimum vieillesse qui sont les plus concernés par ce manque d’équipe-ment du logement (tableau 2). Comme pour l’en-semble de la population, parmi les bénéficiaires de revenus minima garantis qui disposent de leur propre logement, ce sont les locataires du
 
@@ -3883,7 +3776,6 @@ secteur social qui sont les mieux équipés, suivis de ceux en secteur libre pui
 \1. Confort sanitaire de base : WC intérieur, salle de bains avec douche ou baignoire, eau chaude courante. 2. Chauffage central : chauffages mixte, urbain, individuel électrique ou par chaudière (individuelle ou collective). Les appareils de chauffage indépendants (radiateur mobile, poêle, cheminée ou autres) ne sont pas considérés comme du chauffage central. 3. Voir encadré 2. Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Lecture > Fin 2018, 3 % des personnes qui bénéficiaient d’un revenu minimum garanti au 31 décembre 2017 vivent dans un logement qui ne bénéficie pas de l’ensemble du confort sanitaire de base. Champ > Bénéficiaires au 31 décembre 2017 d’une des prestations retenues et résidant en France (hors Mayotte). Hors personnes dont l’état de santé ne leur permet pas de répondre à l’enquête auprès des bénéficiaires de minima sociaux (BMS) 2018, celles prises en charge dans certaines institutions (maisons de retraite, foyers d’accueil médicalisés, maisons d’accueil spécialisées, hôpitaux, maisons médicales et établissements publics de santé), celles se déclarant sans abri et celles logeant dans un abri de fortune, une habitation mobile, un centre d’hébergement ou une chambre d’hôtel. Ensemble de la population : personnes de 16 ans ou plus vivant en logement ordinaire en France métropolitaine pour le confort sanitaire de base, en France (hors Mayotte) pour l’absence de chauffage central, l’absence de chauffage et la qualité du logement. Sources > DREES, enquête BMS 2018 ; Insee, enquête SRCV 2018 pour le confort sanitaire de base, enquête Logement 2013 pour l’absence de chauffage central, l’absence de chauffage et la qualité du logement.
 
 <!-- p. 123 -->
-<!-- entete-page: 12 Les conditions de logement -->
 
 un logement avec au moins deux défauts (6 % parmi l’ensemble de la population), 12 % avec au moins trois défauts (2 % parmi l’ensemble de la population) et 6 % avec au moins quatre défauts alors que cette part est quasi nulle dans l’ensemble de la population (0,6 %). Les bénéfi-ciaires du RSA sont les plus concernés : un sur deux vit dans un logement présentant au moins un défaut de qualité et 9 % au moins quatre défauts. Les bénéficiaires de la prime d’activité sont, quant à eux, autant confrontés aux défauts de qualité du logement que les bénéficiaires de minima sociaux (mis à part les bénéficiaires du RSA). Parmi les bénéficiaires de revenus minima garantis qui disposent de leur propre logement ordinaire, ce sont, à l’instar de l’ensemble de la population, les locataires du secteur social qui vivent le plus souvent dans un logement pré-sentant au moins un défaut de qualité (49 %), alors que ces derniers sont les mieux équipés en confort sanitaire de base et en chauffage central. Les bénéficiaires propriétaires ou accé-dants à la propriété sont ceux, parmi ceux qui disposent de leur propre logement ordinaire, qui vivent le moins souvent dans un logement présentant au moins un défaut de qualité (38 %).
 
@@ -3898,7 +3790,6 @@ La méthode utilisée pour créer l’indicateur synthétique de défaut de qual
 \1. Calvo, M., Echegu, O., Richet-Mastain, L. (2018, mai). Près d’un ménage sur quatre vit dans un logement présentant au moins un défaut de qualité. DREES, Études et Résultats, 1063.
 
 <!-- p. 124 -->
-<!-- entete-page: Les conditions de logement 12 -->
 
 garantis (14 %) et par l’ensemble de la popu-lation (7 %) : il concerne les infiltrations ou les inondations provenant de l’extérieur du loge-ment dues à un problème d’étanchéité ou d’isolation (des fenêtres, des portes, des murs extérieurs, du toit ou du sol). Enfin, 8 % des bénéficiaires de revenus minima garantis déclarent vivre dans un logement pré-sentant au moins un défaut structurel (2 % pour l’ensemble de la population). Le manque de confort et d’équipement de base (coin cuisine, WC, salle de bains, eau courante, chauffage) reste marginal (2 % ou moins pour chaque défaut) mais plus important que pour l’ensemble de la population. L’absence de prise de terre concerne davantage de bénéficiaires (4 %). Quel que soit le
 
@@ -3956,7 +3847,6 @@ AAH
 Notes > Pour juger des conditions de logement, la question était la suivante : « Estimez-vous que vos conditions actuelles de logement sont très satisfaisantes/satisfaisantes/acceptables/insuffisantes/très insuffisantes ? » Dans ce graphique, les modalités retenues sont « insuffisantes » et « très insuffisantes ». Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Lecture > Fin 2018, 13 % des personnes qui bénéficiaient d’un revenu minimum garanti au 31 décembre 2017 jugent leurs conditions de logement mauvaises. 44 % souhaitent changer de logement. Champ > Bénéficiaires au 31 décembre 2017 (au 31 décembre 2011 pour l’enquête auprès des bénéficiaires de minima sociaux [BMS] 2012) d’une des prestations retenues et résidant en France (hors Mayotte) [France métropolitaine pour l’enquête BMS 2012]. Hors personnes dont l’état de santé ne leur permet pas de répondre à l’enquête BMS 2018, celles prises en charge dans certaines institutions (maisons de retraite, foyers d’accueil médicalisés, maisons d’accueil spécialisées, hôpitaux, maisons médicales et établissements publics de santé), celles se déclarant sans abri et celles logeant dans un abri de fortune, une habitation mobile, un centre d’hébergement ou une chambre d’hôtel. Ensemble de la population : personnes de 16 ans ou plus vivant en logement ordinaire en France (hors Mayotte). Sources > DREES, enquêtes BMS 2012 et 2018 ; Insee, enquête Logement 2013.
 
 <!-- p. 125 -->
-<!-- entete-page: 12 Les conditions de logement -->
 
 deux (44 %) contre moins d’un quart (22 %) de l’ensemble. Ayant les conditions de logement les plus difficiles, les bénéficiaires du RSA sont ceux qui jugent le plus souvent leurs conditions de logement mauvaises (18 %) et qui souhaitent le plus changer de logement (53 %). Si les bénéficiaires de la prime d’activité et de l’ASS jugent moins souvent leurs conditions de logement mauvaises (autour de 10 %) que les bénéficiaires de l’AAH et du minimum vieillesse (autour de 12 %), ils sont en revanche plus nom-breux à souhaiter changer de logement. Ainsi, 44 % des bénéficiaires de la prime d’activité
 
@@ -3981,9 +3871,8 @@ et 41 % de ceux de l’ASS se trouvent dans cette situation contre 37 % de ceu
 ###### > Laferrère, A., Pouliquen, E., Rougerie, C. (dir.) (2017). Les conditions de logement en France. Insee, coll. Insee Références.
 
 <!-- p. 126 -->
-<!-- entete-page: La couverture des dépenses La couverture des dépenses de logement par les allocations logement 13 -->
 
-### 13 de logement par les allocations logement
+### 13 La couverture des dépenses de logement par les allocations logement
 
 En France (hors Mayotte), les dépenses de logement représentent, avant déduction des éventuelles allocations logement, une proportion des revenus beaucoup plus élevée pour les ménages bénéficiaires de revenus minima garantis que pour l’ensemble des ménages. La médiane du taux d’effort brut est de 38 % pour les premiers en 2018, contre 24 % pour les seconds en 2017. Les allocations logement réduisent fortement les inégalités d’effort financier pour se loger entre ces deux populations. En 2018, 69 % des ménages bénéficiaires de revenus minima garantis, vivant en logement ordinaire et disposant de leur propre logement, ont perçu des allocations logement (81 % parmi les locataires), contre 18 % de l’ensemble des ménages en 2017. L’écart de taux d’effort net – c’est-à-dire après déduction des allocations logement – médian n’est plus que de 3 points (25 % contre 22 %).
 
@@ -4000,7 +3889,6 @@ En dehors des propriétaires non accédants, le taux d’effort brut est toujour
 \1. Les allocations logement sont l’aide personnalisée au logement (APL), l’allocation de logement familiale (ALF) et l’allocation de logement sociale (ALS) [voir fiche 34]. 2. Les revenus minima garantis sont la prime d’activité et les minima sociaux. Dans cette fiche, seuls sont considérés les quatre principaux minima sociaux en matière de dépenses et d’effectifs : le RSA, l’allocation de solidarité spéci-fique (ASS), l’AAH et le minimum vieillesse. 3. Le revenu médian est ainsi de 1 440 euros mensuels pour les ménages bénéficiaires de revenus minima garantis et de 2 480 euros pour l’ensemble des ménages. 4. Par exemple, la moitié des ménages dépensent moins de 500 euros par mois pour se loger, quand la moitié des ménages bénéficiaires de revenus minima garantis en dépensent moins de 560 euros. Cet écart s’explique notamment par la bien plus grande proportion de propriétaires non accédants parmi l’ensemble des ménages.
 
 <!-- p. 127 -->
-<!-- entete-page: 13 La couverture des dépenses de logement par les allocations logement -->
 
 selon le statut d’occupation : 12 % pour les pro-priétaires non accédants, 35 % pour les accé-dants à la propriété, 40 % pour les locataires du secteur social et 46 % pour ceux du secteur libre. Les bénéficiaires de revenus minima garantis locataires du secteur libre doivent en effet faire face à des dépenses de logement plus élevées que ceux du secteur social, avec par exemple
 
@@ -4033,7 +3921,6 @@ Un logement ordinaire est défini par opposition à un logement offrant des serv
 \5. Ainsi, le revenu mensuel médian est de 1 340 euros pour les ménages bénéficiaires de revenus minima garantis locataires dans le secteur libre, contre 1 390 euros dans le secteur social.
 
 <!-- p. 128 -->
-<!-- entete-page: La couverture des dépenses de logement par les allocations logement 13 -->
 
 que ceux des personnes seules sans enfant et des familles monoparentales. Pour les ménages bénéficiaires de revenus minima garantis, le taux d’effort brut médian des personnes seules sans enfant est plus élevé que celui des familles
 
@@ -4084,7 +3971,6 @@ monoparentales (47 % contre 41 %), probable-ment, du moins en partie, du fait 
 nc : non concerné. Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Lecture > En 2017, la moitié des ménages ont un taux d’effort en logement brut supérieur à 24 %. En 2018, un quart des ménages bénéficiaires de revenus minima garantis fin 2017 ont un taux d’effort en logement brut supérieur à 57 %. 69 % d’entre eux perçoivent des allocations logement. Champ > Ménages bénéficiaires au 31 décembre 2017 de l’une des prestations retenues et ensemble des ménages, résidant en France (hors Mayotte), vivant en logement ordinaire et disposant de leur propre logement. Sources > DREES, enquête BMS 2018 ; Insee, BDF 2017.
 
 <!-- p. 129 -->
-<!-- entete-page: 13 La couverture des dépenses de logement par les allocations logement -->
 
 du secteur libre (30 % contre 44 %). Parmi les ménages bénéficiaires de revenus minima garantis, le taux d’effort brut médian des couples sans enfant est égal à celui des couples avec enfant(s) [30 %], alors que dans l’ensemble des ménages les premiers ont un taux d’effort brut médian bien plus faible que les seconds (14 % contre 25 %).
 
@@ -4099,7 +3985,6 @@ Alors que le taux d’effort brut médian des ménages bénéficiaires de revenu
 \6. Ce montant plus élevé s’explique par le fait que le barème de la prestation décroît au fur et à mesure que le revenu des ménages augmente (voir fiche 34). Toutefois, l’écart est ici minoré en raison de la mise en place en 2018 de la réduction de loyer de solidarité (RLS) pour les locataires en HLM, qui s’est accompagnée d’une baisse des aides au logement égale à 98 % de la RLS. Cette mesure affecte l’enquête BMS 2018, source pour les ménages bénéficiaires de revenus minima garantis, mais pas l’enquête BDF 2017, source pour l’ensemble des ménages. L’effet de cette mesure est presque neutre sur le taux d’effort net, la baisse des aides au logement étant très légèrement inférieure à la baisse de loyer. 7. Le point de sortie d’une prestation désigne le seuil de revenu au-dessus duquel il n’est plus possible de toucher cette prestation.
 
 <!-- p. 130 -->
-<!-- entete-page: La couverture des dépenses de logement par les allocations logement 13 -->
 
 enfant(s), le taux d’effort net médian des béné-ficiaires est un peu inférieur (21 %) à celui de l’en-semble de la population (23 %). C’est également le cas pour les familles monoparentales (24 % contre 26 %). Enfin, le taux d’effort net médian varie fina-lement très peu entre les revenus minima garantis, oscillant entre 21 % pour les ménages bénéficiaires de l’AAH et 27 % pour ceux bénéfi-ciaires de la prime d’activité. Celui des ménages
 
@@ -4122,7 +4007,6 @@ bénéficiaires du RSA occupe une position inter-médiaire (23 %), alors que le
 ###### > Pirus, C. (2011, mai). Le taux d’effort des ménages en matière de logement : élevé pour les ménages modestes et les locataires du secteur privé. Les revenus et le patrimoine des ménages. Insee, coll. Insee Références.
 
 <!-- p. 131 -->
-<!-- entete-page: 14 La conciliation des vies familiale et professionnelle La conciliation des vies familiale -->
 
 14
 
@@ -4137,7 +4021,6 @@ Fin 2017, en France, 2,5 millions de bénéficiaires1 ont perçu l’allocation 
 \1. Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur éventuel conjoint. 2. Les cas de cumul entre le RSA et l’ASS sont possibles mais relativement rares. Dans l’enquête BMS 2018, 1,4 % des bénéficiaires du RSA ou de l’ASS fin 2017 cumulent les deux prestations. 3. Cette fiche se restreint à la France métropolitaine afin de mener les comparaisons avec l’enquête Revenus fiscaux et sociaux (ERFS) de l’Insee et avec l’édition précédente (2012) de l’enquête BMS. 4. La somme des trois effectifs dépasse 960 000 en raison des parents qui cumulent le RSA et l’ASS. 5. Parmi les bénéficiaires du RSA majoré, on compte 32 000 parents eux-mêmes âgés de moins de 25 ans. 6. Ou aux futurs parents de famille monoparentale, dans le cas de femmes enceintes.
 
 <!-- p. 132 -->
-<!-- entete-page: La conciliation des vies familiale et professionnelle 14 -->
 
 est deux fois plus élevée (18 %) que parmi l’en-semble des bénéficiaires. Parmi les parents bénéficiaires du RSA majoré, la part de ceux dont le plus jeune enfant est âgé de moins de 3 ans est 2,5 fois plus élevée que celle obser-vée pour les parents bénéficiaires du RSA non majoré (52 % contre 21 %) et plus de quatre fois plus élevée que celle des parents bénéficiaires de l’ASS (12 %). La majoration du RSA est, en
 
@@ -4196,7 +4079,6 @@ Lecture > 224 000 bénéficiaires du RSA non majoré fin 2017 ont trois enfant
 \7. Le statut d’activité (en emploi, au chômage ou inactif) est déclaratif dans l’enquête BMS. Il ne s’agit pas de l’activité au sens du Bureau international du travail (BIT).
 
 <!-- p. 133 -->
-<!-- entete-page: 14 La conciliation des vies familiale et professionnelle -->
 
 très présente : elle concerne 42 % des mères et 13 % des pères. Les mères en couple se déclarent plus souvent inactives que les mères de famille monoparentale, quel que soit l’âge du benjamin. Seuls 19 % des parents bénéficiaires du RSA ou de l’ASS occupent un emploi : c’est le cas de 28 % des hommes et de 16 % des femmes. Les mères dont le plus jeune enfant a moins de 12 ans8 se déclarent le moins en emploi : dans 14 % des cas, contre 20 % lorsque leur benjamin est âgé de 12 ans ou plus. À l’inverse, les pères bénéficiaires de minima sociaux déclarent plus souvent être en emploi lorsque leurs enfants sont plus jeunes : 31 % des pères dont le benjamin a moins de 12 ans déclarent occuper un emploi, contre 19 % lors-qu’il a 12 ans ou plus. Ces derniers étant plus âgés que les autres (plus de 35 % d’entre eux ont 55 ans ou plus, contre 13 % des pères d’enfants plus jeunes), il est possible qu’ils connaissent, comme c’est souvent le cas pour les seniors, une situation plus difficile sur le marché du travail.
 
@@ -4233,7 +4115,6 @@ La garde des enfants représente un coût finan-cier ou mobilise du temps des pa
 \8. Les nombres de mères d’enfant(s) de moins de 3 ans ou de moins de 6 ans sont trop réduits pour permettre cette même analyse croisant l’âge du plus jeune enfant et le statut d’activité déclaré. 9. Qu’il s’agisse de l’absence de moyen de transport ou du problème du coût des transports.
 
 <!-- p. 134 -->
-<!-- entete-page: La conciliation des vies familiale et professionnelle 14 -->
 
 mères se déclarent limitées dans leur recherche d’emploi pour cette raison contre 10 % des pères (graphique 2). Ce frein concerne beau-coup plus fréquemment les mères seules (44 %) que celles en couple (27 %). De plus, lorsque la garde d’enfant constitue un facteur limitant la recherche d’emploi, elle représente très sou-vent l’obstacle principal pour les mères, alors qu’elle est un frein arrivant en troisième posi-tion des obstacles principaux pour les pères. Ces derniers évoquent plus souvent des diffi-cultés liées au transport ou à la santé. Enfin, parmi les 181 000 parents d’au moins un enfant de moins de 12 ans, bénéficiaires du RSA ou de l’ASS, sans emploi et qui n’en recherchent pas mais en souhaitent un, neuf sur dix sont des mères. 61 % d’entre eux (et 66 % des mères) évoquent la garde d’enfant comme l’un des deux premiers motifs en raison desquels ils ne cherchent pas d’emploi ; 48 % la citent même comme la raison principale.
 
@@ -4289,7 +4170,6 @@ Pour la moitié des mères d’enfant(s) de moins de 12 ans, bénéficiaires du 
 Notes > Les pères de famille monoparentale sont rares et ne peuvent être distingués. Les autres motifs de limite proposés sont le coût de la correspondance (timbres, téléphone, emails), l’absence de moyen de transport, le coût des transports, l’absence de vêtements convenables, des problèmes de santé, des problèmes familiaux, des difficultés à parler ou à comprendre la langue française et d’autres raisons (sans précision). Lecture > Fin 2018, parmi les parents d’au moins un enfant de moins de 12 ans qui étaient bénéficiaires du RSA ou de l’ASS fin 2017 et qui sont sans emploi et en recherchent un fin 2018, 22 % des mères et 6 % des pères citent la garde d’enfant comme limite principale à leur recherche d’emploi. Champ > Parents âgés de 18 à 65 ans d’enfant(s) de moins de 12 ans vivant dans leur ménage, sans emploi et qui en recherchent un fin 2018, bénéficiaires du RSA ou de l’ASS fin 2017, en France métropolitaine. Source > DREES, enquête BMS 2018.
 
 <!-- p. 135 -->
-<!-- entete-page: 14 La conciliation des vies familiale et professionnelle -->
 
 dont le benjamin est âgé de 6 à 11 ans. De même, les mères qui n’ont pas d’emploi et qui en recherchent un déclarent dans 49 % des cas être limitées dans leur recherche en raison d’un pro-blème de garde quand leur benjamin a moins de 3 ans, alors qu’elles ne sont plus que 34 % quand leur plus jeune enfant a entre 6 et 11 ans. La limitation est d’autant plus forte que la fra-trie est grande. La garde des enfants constitue par exemple un motif de retrait du marché du travail d’autant plus cité par les mères qui ne recherchent pas d’emploi mais en souhaitent un que leur nombre d’enfants est élevé (78 %
 
@@ -4324,7 +4204,6 @@ des mères de trois enfants10 ou plus contre 54 % pour les mères d’enfant un
 \10. Dont au moins un enfant a moins de 12 ans.
 
 <!-- p. 136 -->
-<!-- entete-page: La conciliation des vies familiale et professionnelle 14 -->
 
 monoparentale déclarent plus souvent recher-cher un emploi que les mères vivant en couple (62 % contre 48 %). Pour les mères en couple, la conciliation de la vie professionnelle et de la vie familiale se traduit en effet davantage par un retrait du marché du travail que pour les mères de famille monoparentale. En 2018 comme en 201211, la garde des enfants est un frein au retour à l’emploi pour près de quatre mères sur dix sans emploi ayant un benja-min de moins de 12 ans quand elles recherchent un emploi et pour deux mères sur trois quand elles n’en recherchent pas mais en souhaitent un. Les évolutions sont toutefois différentes selon la configuration familiale. En particulier, en 2018, parmi les mères sans emploi mais en cherchant un ou en souhaitant un, les mères de trois enfants
 
@@ -4341,7 +4220,6 @@ ou plus et les mères de famille monoparentale citent beaucoup plus souvent la g
 \11. Date de l’édition précédente de l’enquête BMS.
 
 <!-- p. 137 -->
-<!-- entete-page: 15 La couverture complémentaire santé -->
 
 ### 15 La couverture complémentaire santé
 
@@ -4354,7 +4232,6 @@ Selon l’enquête auprès des bénéficiaires de minima sociaux (BMS) 2018 de l
 \1. L’effectif de 6,6 millions de personnes est celui des bénéficiaires de minima sociaux et de la prime d’activité fin 2017 dans le champ de l’enquête BMS 2018. Les personnes prises en charge par certaines institutions (maisons de retraite, foyers d’accueil médicalisés, maisons d’accueil spécialisées), décédées ou ne pouvant pas être interrogées pour des raisons de santé ne font pas partie du champ de l’enquête. 2. Les bénéficiaires sont les allocataires et, dans le cas du RSA et de la prime d’activité, leur éventuel conjoint. 3. Les minima sociaux retenus dans le cadre de cette fiche sont le revenu de solidarité active (RSA), l’allocation de solidarité spécifique (ASS), l’allocation aux adultes handicapés (AAH) et le minimum vieillesse. Ils représentent 95 % des effectifs d’allocataires fin 2017 et 97 % des dépenses. 4. Il s’agit de l’ensemble des personnes de 16 ans ou plus appartenant à un ménage vivant dans un logement ordinaire, en France métropolitaine.
 
 <!-- p. 138 -->
-<!-- entete-page: La couverture complémentaire santé 15 -->
 
 ###### faciliter l’attribution de la C 2S aux bénéficiaires de minima sociaux (voir fiche 35).
 
@@ -4381,7 +4258,6 @@ Selon l’enquête auprès des bénéficiaires de minima sociaux (BMS) 2018 de l
 CMU-C : couverture maladie universelle complémentaire. ACS : aide au paiement d’une complémentaire santé. Notes > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Certaines personnes déclarent à la fois bénéficier de la CMU-C et d’une couverture santé souscrite grâce au chèque ACS. Ce n’est normalement pas possible. Dans ce tableau, il a été décidé de considérer que ces personnes bénéficiaient seulement de la CMU-C. Sans cette hypothèse, les couvertures grâce à l’ACS valent respectivement 1 %, 7 %, 28 %, 14 % et 4 % pour les bénéficiaires du RSA, de l’ASS, du minimum vieillesse, de l’AAH et de la prime d’activité. En population générale, la part des personnes de 16 ans ou plus couvertes par la CMU-C est probablement un peu sous-estimée. En effet, d’après l’enquête statistique sur les ressources et les conditions de vie (SRCV), 7 % des personnes de tous âges (y compris de moins de 16 ans) dans un ménage vivant dans un logement ordinaire en France métropolitaine bénéficient de la CMU-C. D’après les données exhaustives du fonds CMU, cette part était de 8,2 % en 2017 en France, quels que soient l’âge et le type de logement. Lecture > Fin 2018, 81 % des personnes qui bénéficiaient du RSA au 31 décembre 2017 ont une couverture complémentaire santé. Champ > Bénéficiaires au 31 décembre 2017 d’une des prestations retenues et résidant en France (hors Mayotte) ; ensemble de la population : France métropolitaine, personnes de 16 ans ou plus appartenant à un ménage vivant dans un logement ordinaire. Sources > DREES, enquête BMS 2018 ; Insee, enquête SRCV 2017, calculs DREES.
 
 <!-- p. 139 -->
-<!-- entete-page: 15 La couverture complémentaire santé -->
 
 la CMU-C. Une certaine méconnaissance de la dénomination des prestations dont bénéficient les personnes ne peut être exclue. Toutefois, même en considérant que tous les bénéficiaires du RSA déclarant avoir une complémentaire santé mais ne connaissant pas la CMU-C étaient en réalité couverts par la CMU-C, la part des bénéficiaires du RSA fin 2017 cou-verts par la CMU-C fin 2018 n’aurait été que de 73 %. Une autre explication de la relativement faible proportion des bénéficiaires du RSA fin 2017 couverts par la CMU-C fin 2018 pourrait être liée à l’évolution des revenus et de la situation familiale entre fin 2017 et fin 2018. À cet égard, la part couverte par la CMU-C devrait être plus faible parmi les personnes sorties du RSA fin 2018 que parmi celles toujours bénéficiaires du RSA5. C’est bien le cas (55 % contre 71 %) même si le taux de 71 % reste relativement bas par rapport à ce qui pourrait être attendu6.
 
@@ -4402,7 +4278,6 @@ L’ACS, instaurée en 2005, se présentait sous la forme d’une attestation, d
 \5. Même si la CMU-C était attribuée pour un an, alors que le RSA l’est pour trois mois. 6. Pour l’ASS, la prime d’activité et l’AAH, ces taux valent respectivement 20 % contre 35 %, 22 % contre 17 % et 8 % contre 11 %. L’enquête BMS 2018 ne fournit pas d’information sur la sortie en vie du minimum vieillesse. Elle est a priori rare. 7. Certains pourraient aussi éventuellement confondre la CMU-C et l’ex-CMU de base (remplacée depuis janvier 2016 par la Puma [protection universelle maladie]).
 
 <!-- p. 140 -->
-<!-- entete-page: La couverture complémentaire santé 15 -->
 
 souscrit une complémentaire santé fin 2018 en utilisant leur attestation-chèque ACS. De manière cohérente avec les plafonds de res-sources des prestations, les montants des reve-nus minima garantis et l’assiette des ressources de l’ACS (voir fiches 08, 09 et 35), cette part était nettement plus faible pour les bénéfi-ciaires de la prime d’activité (4 %) ou de l’ASS (6 %) et résiduelle pour ceux du RSA (1 %). 92  % des bénéficiaires de revenus minima garantis ayant reçu une attestation-chèque ACS indiquaient l’avoir utilisée pour souscrire l’un des trois contrats ACS proposés. Cette part est supérieure à celle observée en 2018 parmi l’ensemble des personnes ayant reçu cette attestation (77 %)8. Elle atteint même 96 % chez les allocataires de l’AAH et 97 % chez ceux du minimum vieillesse. Elle est en revanche plus faible chez les bénéficiaires de la prime d’activité (87 %). Au moins pour les bénéficiaires du minimum vieillesse, cette plus
 
@@ -4434,7 +4309,6 @@ CMU-C : couverture maladie universelle complémentaire. Note > Les personnes in
 \8. Source : fonds CMU (2019). 9. Cette partie repose sur les bénéficiaires du RSA qui, contrairement à ceux des autres prestations, sont tous, du moins pour ceux qui ne sont pas sortis du RSA, éligibles à la CMU-C. 10. Cette proportion est de 8 % parmi les bénéficiaires du RSA fin 2017 qui en bénéficient encore fin 2018.
 
 <!-- p. 141 -->
-<!-- entete-page: 15 La couverture complémentaire santé -->
 
 La complexité ou la longueur des démarches administratives pour obtenir la CMU-C était un facteur plus secondaire, évoqué par 12 % des intéressés. Enfin, de manière plus résiduelle, 5 % jugeaient que leur état de santé ne nécessitait pas de prendre une couverture complémen-taire santé.
 
@@ -4466,7 +4340,6 @@ CMU-C : couverture maladie universelle complémentaire. ACS : aide au paiement d
 \11. Toutefois, ce phénomène ne s’observe pas chez les bénéficiaires de l’ACS, alors qu’ils avaient également droit à l’opposabilité des tarifs.
 
 <!-- p. 142 -->
-<!-- entete-page: La couverture complémentaire santé 15 -->
 
 ###### le paiement des actes. 15 % des bénéficiaires de revenus minima garantis fin 2017 bénéficiaires de la CMU-C fin 2018 indiquaient qu’il leur était
 
@@ -4495,7 +4368,6 @@ CMU-C : couverture maladie universelle complémentaire. ACS : aide au paiement d
 ###### > Pisarik, J. (2018, juin). Minimum vieillesse : un allocataire sur deux se perçoit en mauvaise santé. DREES, Études et Résultats, 1066.
 
 <!-- p. 143 -->
-<!-- entete-page: 16 L’état de santé -->
 
 ### 16 L’état de santé
 
@@ -4508,7 +4380,6 @@ Selon l’enquête auprès des bénéficiaires de minima sociaux (BMS) 2018 (voi
 \1. Les bénéficiaires sont les allocataires et, dans le cas du RSA et de la prime d’activité, leur éventuel conjoint. 2. Les données sur l’état de santé de l’ensemble de la population proviennent de l’enquête EHIS (enquête Santé européenne) menée en 2019 par la DREES, l’Irdes et l’Insee. Le champ de l’enquête porte sur la population des ménages en France (les répondants de Mayotte ont toutefois été retirés de cette étude pour une meilleure comparaison avec l’enquête BMS 2018). Les personnes qui vivent dans une habitation mobile ou dans une collectivité en sont exclues. Selon les prestations, le champ de comparaison avec l’ensemble de la population est différent : il porte sur les personnes de 16 ans ou plus pour l’ensemble des bénéficiaires de revenus minima garantis (minima sociaux et prime d’activité) ; sur les 16-64 ans pour les bénéficiaires de minima sociaux d’âge actif (RSA, ASS, AAH) et de la prime d’activité ; sur les 60 ans ou plus pour les bénéficiaires du minimum vieillesse. Les données de comparaison concernant le bien-être psychologique portent sur l’ensemble des actifs occupés et proviennent de l’enquête sur les Conditions de travail-Risques psychosociaux (CT-RPS) 2016 de la Dares. 3. « Chronique » signifie que le problème de santé dure depuis au moins six mois. 4. Coutrot (2018), d’où est tirée la comparaison avec la population des actifs occupés, utilise les termes « symptôme dépressif » et « épanouis ». Le premier est remplacé dans cette fiche par « risque de dépression ». 5. Au moment de la rédaction de l’étude (Calvo, 2021) ayant servi de support à cette fiche, une comparaison récente au niveau national n’était disponible que sur la population des actifs occupés, c’est-à-dire des personnes en emploi.
 
 <!-- p. 144 -->
-<!-- entete-page: L’état de santé 16 -->
 
 ###### Les bénéficiaires de l’AAH ont le moins bon état de santé
 
@@ -4542,7 +4413,6 @@ Ayant par définition une incapacité reconnue et importante, les bénéficiaire
 \6. Le mauvais état de santé des bénéficiaires de l’AAH est probablement sous-estimé ici puisque les bénéficiaires dont l’état de santé ne leur permet pas de répondre ou étant dans certaines institutions ne sont pas inclus dans le champ de l’enquête (voir annexe 1.1). 7. L’ancienneté est ici calculée comme la présence ou non en fin d’année dans les minima sociaux. Les allers-retours en cours d’année ne sont donc pas comptabilisés. Ainsi, un bénéficiaire sorti des minima sociaux en cours d’année puis de nouveau rentré dans la même année conservera son ancienneté.
 
 <!-- p. 145 -->
-<!-- entete-page: 16 L’état de santé -->
 
 ###### Deux bénéficiaires du minimum vieillesse sur cinq en mauvais ou très mauvais état de santé
 
@@ -4573,7 +4443,6 @@ Un score global est obtenu en additionnant les réponses aux cinq items, puis en
 \8. Pour les mêmes raisons que pour l’AAH, le mauvais état de santé des bénéficiaires du minimum vieillesse décrit dans cette fiche est probablement sous-estimé (voir annexe 1.1). 9. Il n’existe pas de comparaison avec l’ensemble de la population du même âge (60 ans ou plus) pour cet indicateur. La seule comparaison existante récente, au moment de la rédaction de l’étude (Calvo, 2021) ayant servi de support à cette fiche, est celle avec les actifs occupés. 10. L’âge minimum est également abaissé, entre autres, pour les anciens combattants et pour les mères de famille ouvrières ayant élevé au moins trois enfants, mais ces catégories représentent des effectifs très faibles.
 
 <!-- p. 146 -->
-<!-- entete-page: L’état de santé 16 -->
 
 (elles peuvent bénéficier de la prestation à partir de l’âge légal de départ à la retraite pour inapti-tude11, qui est de 62 ans). En conséquence, les bénéficiaires entrés dans le dispositif avant d’avoir 65 ans sont en bien moins bon état de santé que ceux entrés dans le dispositif à 65 ans ou plus. Par exemple, la moitié des bénéficiaires entrés dans le dispositif avant 65 ans se déclarent en mauvais ou très mauvais état de santé contre un tiers pour les autres. Cette même dichotomie est consta-tée pour le bien-être psychologique : un tiers des bénéficiaires entrés dans le dispositif avant 65 ans présentent un risque de dépression contre un quart pour les autres et 23 % sont épanouis contre 30 % pour les autres.
 
@@ -4627,7 +4496,6 @@ Notes > L’indice de bien-être psychologique en cinq items WHO-5 est décrit 
 \11. C’est le cas de 55  % des allocataires du minimum vieillesse dans l’enquête BMS 2018. Contrairement à l’âge minimum légal de départ à la retraite, qui passe de 62 à 64 ans à la suite de la réforme des retraites de 2023, l’âge de départ à la retraite pour inaptitude n’est pas affecté par cette réforme et reste égal à 62 ans.
 
 <!-- p. 147 -->
-<!-- entete-page: 16 L’état de santé -->
 
 des bénéficiaires de l’ASS et 16 % de ceux du RSA déclarent être fortement limités, depuis au moins six mois, à cause d’un problème de santé dans les activités que les gens font habituellement, contre 6 % de l’ensemble des 16-64 ans. Le rela-tivement meilleur état de santé des bénéficiaires du RSA par rapport à ceux de l’ASS s’explique en partie par le fait qu’ils sont en moyenne plus jeunes (leur âge moyen est respectivement de 41 et de 50 ans). En effet, en analysant l’état de santé par tranche d’âge, les différences entre les bénéficiaires de l’ASS et du RSA s’effacent, voire s’inversent, selon les indicateurs. Le bien-être psychologique des bénéficiaires du RSA et de l’ASS est également plus dégradé que celui de l’ensemble de la population mais meilleur que pour les bénéficiaires de l’AAH et du minimum vieillesse. 22 % des bénéficiaires du RSA et 24 % de ceux de l’ASS présentent un risque de dépression contre 10 % de l’ensemble des actifs occupés. Seulement un tiers sont épanouis contre près d’un actif occupé sur deux (46 %). Quel que soit l’indicateur retenu, l’état de santé et le bien-être psychologique des bénéficiaires de l’ASS et du RSA sont moins bons lorsque leur ancienneté dans les minima sociaux est grande. Les bénéficiaires du RSA et de l’ASS fin 2017 sortis de ces dispositifs fin 2018 sont en bien meilleur état de santé et de bien-être psychologique que ceux s’y trouvant encore. Les différences avec ceux qui perçoivent toujours une alloca-tion sont particulièrement marquées parmi les bénéficiaires de l’ASS : par exemple, 16 % des « sortants » de l’ASS se déclarent en mauvais ou très mauvais état de santé, contre 29 % de ceux restant dans le dispositif.
 
@@ -4644,7 +4512,6 @@ Fin 2018, 16 % des bénéficiaires de minima sociaux disent avoir renoncé à u
 \12. L’âge moyen des bénéficiaires de la prime d’activité est de 38 ans.
 
 <!-- p. 148 -->
-<!-- entete-page: L’état de santé 16 -->
 
 ###### à la couverture maladie universelle complémen-taire (CMU-C au moment de l’enquête13) sans nouvelle étude de leur dossier. Cette dernière,
 
@@ -4721,7 +4588,6 @@ Note > Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et mi
 \13. Depuis le 1er novembre 2019, la CMU-C a été remplacée par la complémentaire santé solidaire (C2S) [voir fiche 35].
 
 <!-- p. 149 -->
-<!-- entete-page: 17 Les relations sociales -->
 
 ### 17 Les relations sociales
 
@@ -4738,7 +4604,6 @@ Par comparaison, seulement 20 % de l’ensemble des individus âgés de 15 ans
 \1. Les revenus minima garantis sont les minima sociaux et la prime d’activité. Les minima sociaux pris en compte dans cette fiche sont le revenu de solidarité active (RSA), l’allocation aux adultes handicapés (AAH), l’allocation de solidarité spécifique (ASS) et le minimum vieillesse (ce qui représente 95 % de l’ensemble des allocataires de minima sociaux fin 2017). Les bénéficiaires sont les allocataires et, dans le cas du RSA et de la prime d’activité, leur éventuel conjoint. 2. Ce chiffre ne comptabilise pas les personnes bénéficiaires vivant en maison de retraite, en foyer d’accueil médicalisé, en maison d’accueil spécialisée ou dont l’état de santé ne leur permet pas de répondre à l’enquête, qui sont pour cette raison exclues du champ de l’enquête BMS. 3. Les données sur l’ensemble de la population sont calculées via l’enquête Emploi de l’Insee, qui porte sur la France (hors Mayotte).
 
 <!-- p. 150 -->
-<!-- entete-page: Les relations sociales 17 -->
 
 allocataires du minimum vieillesse que pour les autres s’explique en partie par le fait qu’ils sont plus âgés. En effet, la probabilité de vivre seul est plus importante aux âges élevés. Ainsi, en France, les personnes âgées de 75 ans ou plus repré-sentent 10 % de la population âgée de 15 ans ou plus et 23 % des personnes vivant seules4.
 
@@ -4769,7 +4634,6 @@ nd : non disponible. Notes > Les revenus minima garantis sont les minima sociau
 \4. Source : Insee, estimations de la population et recensement de la population 2016 (exploitation complémentaire).
 
 <!-- p. 151 -->
-<!-- entete-page: 17 Les relations sociales -->
 
 ###### ne vivant pas avec la personne interrogée. Les
 
@@ -4807,7 +4671,6 @@ dehors des obligations professionnelles. Selon le premier indicateur, 11 % des 
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: Les relations sociales 17 -->
 
 ###### des bénéficiaires de revenus minima garantis sont isolés de leur famille, contre 20 % de l’en- semble de la population. Ces proportions varient davantage concernant l’isolement par rapport aux amis : de 20 % pour les bénéficiaires de la prime d’activité à 39 % pour les bénéficiaires du minimum vieillesse et 37 % pour ceux de l’AAH.
 
@@ -4836,7 +4699,6 @@ Si on leur demande en retour si un membre de leur famille, un ami, un proche ou 
 \5. Ces statistiques diffèrent peu dans l’ensemble de la population : d’après l’enquête SRCV 2015, 67 % des personnes de 16 ans ou plus vivant en logement ordinaire en France métropolitaine peuvent compter sur l’aide d’un membre de la famille ou d’un proche pour obtenir une aide financière, 73 % pour une autre aide matérielle et 87 % pour un soutien moral. 6. Concernant le fait que quelqu’un puisse compter sur la personne interrogée, il n’existe pas de données qui permettent de comparer directement ces indicateurs avec l’ensemble de la population.
 
 <!-- p. 153 -->
-<!-- entete-page: 17 Les relations sociales -->
 
 relations (famille, collègue, ami, etc.)7. Malgré les difficultés qu’ils peuvent rencontrer, 96 % des bénéficiaires répondent positivement et ce résultat est du même ordre de grandeur pour l’ensemble des prestations8.
 
@@ -4872,7 +4734,6 @@ que quelqu’un compte sur la personne − cette fiche considère que cela conce
 \7. Ces relations peuvent appartenir ou non au ménage de l’enquêté. 8. Il n’existe pas d’information comparable relative à l’ensemble de la population et portant sur le fait de compter pour au moins l’une de ses relations.
 
 <!-- p. 154 -->
-<!-- entete-page: Les relations sociales 17 -->
 
 ###### pour les bénéficiaires du RSA (20 %) et surtout pour ceux de la prime d’activité (13 %).
 
@@ -4931,7 +4792,6 @@ Notes > Ce graphique représente les réponses positives à la question : « D
 ##### Parcours et insertion dans l’emploi des bénéficiaires de minima sociaux
 
 <!-- p. 157 -->
-<!-- entete-page: 18 L’orientation et l’accompagnement des bénéficiaires du RSA L’orientation et l’accompagnement -->
 
 ### des bénéficiaires du RSA 18
 
@@ -4950,7 +4810,6 @@ Selon la loi, toute personne bénéficiaire du RSA soumise aux droits et devoirs
 \1. L’organisation de l’orientation et de l’accompagnement des bénéficiaires du RSA décrite dans cette fiche est celle en vigueur fin 2023. Elle a été en partie modifiée à partir du 1er janvier 2025, à la suite de la loi n° 2023-1196 du 18 décembre 2023 pour le plein-emploi, qui a notamment mis en place France Travail. Les principales modifications sont indiquées dans cette fiche. Il est à souligner que l’une des principales mesures de cette loi, à savoir l’inscription automatique à France Travail de la quasi-totalité des bénéficiaires du RSA (seules font exception les personnes ayant droit à une retraite à taux plein), n’affecte pas l’organisation de l’orientation et de l’accompagnement. 2. Depuis la « recentralisation » du RSA en Guyane, à Mayotte et à La Réunion, l’orientation n’y relève plus de la collectivité territoriale mais de la caisse d’allocations familiales (caisse de Sécurité sociale de Mayotte pour ce département). La prise en charge par l’État d’une partie du financement du RSA en Seine-Saint-Denis et dans les Pyrénées-Orientales depuis le 1er janvier 2022, puis en Ariège depuis le 1er janvier 2023, ne s’est pas accompagnée d’une recentralisation de la compétence d’orientation des bénéficiaires, qui reste au conseil départemental. 3. La loi n° 2023-1196 du 18 décembre 2023 pour le plein-emploi n’a pas remis en cause le fait que la compétence d’orientation des bénéficiaires du RSA relève des conseils départementaux. Toutefois, depuis le 1er janvier 2025, les conseils départementaux peuvent déléguer cette compétence à France Travail. Par ailleurs, en l’absence d’orientation du bénéficiaire du RSA par le conseil départemental dans un délai de six semaines à compter de la réception par ses services de l’information relative soit à l’ouverture du droit au RSA, soit au transfert du droit au RSA dans son département, France Travail procède à son orientation.
 
 <!-- p. 158 -->
-<!-- entete-page: L’orientation et l’accompagnement des bénéficiaires du RSA 18 -->
 
 Fin 2023, selon l’enquête annuelle sur l’orien-tation et l’accompagnement des bénéficiaires du RSA (OARSA) [voir annexe 1.1], 86  % des personnes soumises aux droits et devoirs sont orientées (tableau 1). Cette part est stable par rapport à fin 2022 à champ constant4, après
 
@@ -4992,7 +4851,6 @@ Selon l’enquête auprès des bénéficiaires de minima sociaux (BMS) de 2018 (
 \4. C’est-à-dire en considérant seulement les collectivités territoriales ayant répondu à la fois aux éditions 2022 et 2023 de l’enquête OARSA.
 
 <!-- p. 159 -->
-<!-- entete-page: 18 L’orientation et l’accompagnement des bénéficiaires du RSA -->
 
 à 91 % pour un quart d’entre elles (carte 1). Cette part est inférieure ou égale à 75 % pour une col-lectivité sur dix. Cette part est beaucoup plus faible pour les personnes récemment entrées dans le RSA5 que pour celles présentes depuis plus long-temps. En effet, 57 % des personnes entrées depuis moins de six mois dans le dispositif sont orientées, contre 82 % pour celles ayant une ancienneté de six mois à moins d’un an, 86 % pour celles ayant une ancienneté d’un an à moins de deux ans, 88 % pour celles ayant une ancienneté de deux ans à moins de cinq ans et 91 % lorsque l’ancienneté dans le RSA est de cinq ans ou plus. La proportion non négligeable de 9 % de personnes non orientées parmi celles dont l’ancienneté dans le RSA est supérieure ou égale à cinq ans s’explique probablement en partie par le fait que cette ancienneté est celle du foyer auquel appartient le bénéficiaire et
 
@@ -5031,7 +4889,6 @@ ND : collectivité répondante à l’enquête mais indicateur non disponible. N
 \5. Dans cette fiche, l’ancienneté dans le RSA d’une personne est celle du foyer auquel elle appartient.
 
 <!-- p. 160 -->
-<!-- entete-page: L’orientation et l’accompagnement des bénéficiaires du RSA 18 -->
 
 ###### France Travail est l’organisme référent unique de 40 % des personnes orientées
 
@@ -5070,7 +4927,6 @@ SPE : service public de l’emploi. Lecture > Fin 2023, 40 % des personnes sou
 \6. Au 1er janvier 2024, Pôle emploi est devenu France Travail. 7. Dans l’enquête OARSA, les organismes du SPE sont, par convention, les suivants : France Travail, les missions locales, les maisons de l’emploi (MDE), les maisons de l’emploi et de la formation (MDEF), les plans locaux pluriannuels pour l’insertion et l’emploi (PLIE), Cap emploi, les organismes d’appui à la création et au développement d’entreprise, les structures d’insertion par l’activité économique (IAE) et les autres organismes de placement ou de formation professionnelle. Les organismes hors SPE sont les conseils départementaux et territoriaux, les caisses d’allocations familiales (CAF) et de la Mutualité sociale agricole (MSA), les centres communaux ou intercommunaux d’action sociale  (CCAS/CIAS) et tous les autres organismes non classés dans le SPE (associations d’insertion à visée principalement sociale, centres d’hébergement et de réinsertion sociale, etc.). 8. Depuis le 1er janvier 2025, le référent unique appartient toujours à l’organisme vers lequel la personne a été orientée. C’était déjà le cas auparavant pour les orientations vers les organismes hors France Travail. Toutefois, jusqu’à fin 2024, France Travail avait la possibilité de choisir un référent unique hors de son réseau mais appartenant au SPE. France Travail restait cependant identifié comme organisme référent unique dans l’enquête OARSA.
 
 <!-- p. 161 -->
-<!-- entete-page: 18 L’orientation et l’accompagnement des bénéficiaires du RSA -->
 
 Presque toutes les collectivités ont recours à France Travail dans leurs schémas d’insertion. La part des personnes dont France Travail est le référent unique est supérieure ou égale à 27 % pour trois collectivités sur quatre et à 50 % pour un quart d’entre elles (carte 2). Lorsque l’organisme référent unique n’est pas France Travail, ce sont les services internes des conseils départementaux et territoriaux qui sont très majoritairement privilégiés, loin devant les organismes du SPE autres que France Travail : 32 % des bénéficiaires du RSA orientés ont un agent du conseil départemental ou territorial comme référent unique, contre 8 % pour les organismes du SPE autres que France Travail. Enfin, les orga-nismes hors SPE autres que les conseils dépar-tementaux et territoriaux sont les organismes référents uniques de 20 % des bénéficiaires orien-tés. La part des personnes orientées ayant un service du conseil départemental ou territorial comme organisme référent unique est supérieure ou égale à 23 % dans neuf territoires sur dix et même à 49 % dans un quart d’entre eux.
 
@@ -5109,7 +4965,6 @@ ND/NR
 ND : collectivité répondante à l’enquête mais indicateur non disponible. NR : collectivité non répondante. Note > En France, fin 2023, 40 % des bénéficiaires orientés ont France Travail comme organisme référent unique. Champ > France. Source > DREES, vague 2023 de l’enquête OARSA.
 
 <!-- p. 162 -->
-<!-- entete-page: L’orientation et l’accompagnement des bénéficiaires du RSA 18 -->
 
 autre organisme du SPE (23 % contre 8 %). Ils sont notamment bien plus souvent orientés vers une mission locale que la moyenne (19 % contre 2 %), dont le cœur de métier est l’insertion profession-nelle et sociale des jeunes de 16 à 25 ans. Ils sont également davantage suivis que la moyenne par les services du conseil départemental ou territo-rial (40 % contre 32 %) ou par une caisse d’alloca-tions familiales (5 % contre 1 %), notamment du fait de la situation familiale souvent spécifique de ces jeunes9, qui peut conduire à préférer les orienter vers des organismes plus centrés sur la levée des freins sociaux. Les personnes seules sans enfant sont égale-ment un peu plus orientées vers France Travail (43 %) que les personnes avec enfant(s). En effet, l’absence de certains freins sociaux liés aux enfants, tels que des besoins de modes d’ac-cueil, implique que les démarches d’insertion essentiellement professionnelle semblent plus souvent mieux adaptées. Les conseils départe-mentaux et territoriaux choisissent, à l’inverse, moins souvent leurs propres services pour assurer le rôle de référent unique pour les per-sonnes seules sans enfant que pour les autres situations familiales : 27 % des personnes seules sans enfant ont pour organisme référent unique un conseil départemental, contre 36 % pour les personnes en couple avec enfant(s) et même 41 % pour les personnes seules avec enfant(s).
 
@@ -5124,7 +4979,6 @@ Les actions à mettre en œuvre dans le cadre de l’insertion des bénéficiair
 \9. Les bénéficiaires du RSA de moins de 25 ans sont principalement des personnes qui assument la charge d’au moins un enfant né ou à naître. Fin 2023, un peu plus de la moitié d’entre eux bénéficient du RSA majoré et sont donc des parents ou de futurs parents isolés. 10. Depuis le 1er janvier 2025, le PPAE et le CER ont été remplacés par le contrat d’engagement, qui définit les engagements de la personne accompagnée et de l’organisme référent. 11. Les informations relatives aux PPAE des bénéficiaires du RSA orientés vers France Travail étaient généralement peu robustes (voire indisponibles) dans les données des conseils départementaux et territoriaux. Aussi, l’enquête OARSA permet de restituer uniquement des informations concernant les CER.
 
 <!-- p. 163 -->
-<!-- entete-page: 18 L’orientation et l’accompagnement des bénéficiaires du RSA -->
 
 que France Travail contiennent au moins une action visant à s’inscrire dans un parcours de recherche d’emploi (graphique 1), 11 % au moins une action ciblant la recherche d’activités, de stages ou de formations destinés à acquérir des compétences professionnelles et 10 % au moins une action visant à aider à la réalisation d’un projet de création, de reprise ou de poursuite d’une activité non salariée. Seuls 2 % des CER contiennent au moins une action visant à s’ins-crire dans une structure d’insertion par l’activité
 
@@ -5209,7 +5063,6 @@ En %
 Note > Les CER contiennent souvent plusieurs actions appartenant à différentes catégories, la somme des pourcentages est donc supérieure à 100 %. Lecture > Fin 2023, 35 % des CER des personnes orientées vers un organisme autre que France Travail contiennent au moins une action visant l’accès aux soins. Champ > France. Source > DREES, vague 2023 de l’enquête OARSA.
 
 <!-- p. 164 -->
-<!-- entete-page: L’orientation et l’accompagnement des bénéficiaires du RSA 18 -->
 
 Fin 2023, 35 % des CER contiennent au moins une action visant l’accès aux soins, 20 % au moins une action ciblant la famille et la paren-talité (soutien familial, garde d’enfant), 15 % au moins une action ayant pour objectif l’accès à un logement, au relogement ou à l’amélioration de l’habitat et 13 % au moins une action cher-chant à faciliter le lien social (développement de l’autonomie sociale, activités collectives, etc.).
 
@@ -5234,11 +5087,10 @@ Les bénéficiaires du RSA peuvent être réorientés lorsque l’orientation in
 \12. Dans l’enquête OARSA, la date d’entrée dans le RSA d’une personne correspond généralement à la date de demande du RSA effectuée par l’allocataire du foyer auquel est rattachée la personne. 13. Dans l’enquête OARSA, une réorientation est définie comme un changement d’organisme référent unique.
 
 <!-- p. 165 -->
-<!-- entete-page: 19 L’accompagnement des bénéficiaires du RSA inscrits à France Travail L’accompagnement des bénéficiaires -->
 
 19
 
-###### du RSA inscrits à France Travail
+###### L’accompagnement des bénéficiaires du RSA inscrits à France Travail
 
 En France, 36 % des bénéficiaires du RSA soumis aux « droits et devoirs » sont inscrits à France Travail comme demandeurs d’emploi en catégorie A, B ou C fin 2023. Ils sont en moyenne moins diplômés que l’ensemble des personnes inscrites à France Travail. Leur accompagnement est plus intensif que celui de l’ensemble des inscrits : 23 % bénéficient d’un accompagnement renforcé (contre 14 %) et 5 % d’un accompagnement global (contre 1 %). Ces deux types d’accompagnement à la recherche d’emploi sont plus souvent dispensés aux bénéficiaires du RSA les moins diplômés. L’accompagnement guidé reste malgré tout majoritaire pour les bénéficiaires du RSA (61 %), comme pour l’ensemble des inscrits (58 %).
 
@@ -5249,7 +5101,6 @@ Fin 2023, 2 004 100 personnes bénéficiaires du RSA sont soumises aux « dr
 \1. En moyenne au cours des trois derniers mois. 2. Au 1er janvier 2024, Pôle emploi est devenu France Travail. 3. La fiche porte sur l’ensemble des territoires où le RSA existe, soit les 96 départements de France métropolitaine, les 5 départements et régions d’outre-mer (DROM), Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin. Par la suite, la notion de « territoires » sera utilisée pour renvoyer à ces 104 territoires. 4. Depuis le 1er janvier 2025, à la suite de la loi n° 2023-1196 du 18 décembre 2023 pour le plein-emploi, qui a notamment mis en place France Travail, l’inscription à France Travail est automatique pour la quasi-totalité des personnes demandant le RSA et leur conjoint (seules font exception les personnes ayant droit à une retraite à taux plein). Cette inscription n’implique toutefois pas forcément un accompagnement par France Travail. 5. Par la suite, les termes « inscrits à France Travail » seront employés pour faire implicitement référence aux inscrits à France Travail comme demandeurs d’emploi en catégorie A, B ou C. Fin 2023, 93 % des bénéficiaires du RSA soumis aux droits et devoirs inscrits à France Travail relèvent de l’une de ces trois catégories. Cette proportion s’élève à 88 % pour l’ensemble des personnes inscrites à France Travail. Conséquence de la loi pour le plein-emploi, deux nouvelles catégories de demandeurs d’emploi ont été créées en janvier 2025 : la catégorie F pour ceux (bénéficiaires du RSA ou non) orientés vers un parcours à vocation d’insertion sociale ; la catégorie G pour les bénéficiaires du RSA en attente de la signature de leur contrat d’engagement (voir fiche 18).
 
 <!-- p. 166 -->
-<!-- entete-page: L’accompagnement des bénéficiaires du RSA inscrits à France Travail 19 -->
 
 dans une trentaine de territoires, ce qui indique que toutes les personnes orientées vers France Travail ne s’y sont pas encore inscrites. Les bénéficiaires du RSA soumis aux droits et devoirs sont plus souvent inscrits à France Travail lorsqu’ils sont âgés de 25 à 59 ans : entre 37 % et 38 % d’entre eux selon la tranche d’âge, contre
 
@@ -5294,7 +5145,6 @@ CEP : certificat d’études primaires. BEPC : brevet d’études du premier cyc
 \6. Le montant du RSA peut être temporairement augmenté pour les parents qui assument seuls la charge d’au moins un enfant né ou à naître (RSA majoré, voir fiche 23).
 
 <!-- p. 167 -->
-<!-- entete-page: 19 L’accompagnement des bénéficiaires du RSA inscrits à France Travail -->
 
 que les personnes d’autres tranches d’âge orien-tés vers un accompagnement à dominante sociale, afin de lever divers freins sociaux et fami-liaux avant d’envisager un retour à l’emploi. Par ailleurs, une partie des jeunes jugés proches de l’emploi sont, quant à eux, orientés directement vers les missions locales, destinées spécifique-ment à ce public, plutôt que vers France Travail. La part des bénéficiaires de 60 ans ou plus orien-tés vers France Travail est nettement moins importante que celle de l’ensemble des bénéfi-ciaires (22 % contre 34 %) [voir fiche 18], ce qui rejaillit sur la part d’inscrits. Une démarche de retour à l’emploi, souvent longue, peut ne pas s’avérer prioritaire à l’approche de la retraite.
 
@@ -5309,7 +5159,6 @@ France Travail propose aux personnes inscrites un accompagnement en vue de retro
 \7. Ou en vue d’accéder à un autre emploi correspondant mieux aux souhaits de la personne si elle en occupe déjà un. 8. Le CEJ a été mis en place en mars 2022. Il a remplacé la Garantie jeunes et s’est substitué à une partie de l’AIJ (voir fiche 31). 9. Aux personnes de moins de 30 ans sous certaines conditions.
 
 <!-- p. 168 -->
-<!-- entete-page: L’accompagnement des bénéficiaires du RSA inscrits à France Travail 19 -->
 
 important à des types d’accompagnement plus intensifs pour les bénéficiaires du RSA s’explique par un éloignement à l’emploi souvent plus mar-qué. À l’inverse, l’AIJ et le CEJ sont moins dispen-sés aux bénéficiaires du RSA (respectivement 0,3 % et 0,1 %10) qu’à l’ensemble des personnes inscrites à France Travail (0,9 % pour chacun des
 
@@ -5340,7 +5189,6 @@ deux accompagnements), principalement parce que les moins de 25 ans sont très 
 \10. L’allocation du CEJ n’est pas cumulable avec le RSA, sauf si le jeune est une personne à charge du foyer allocataire du RSA (voir fiche 09), mais l’accompagnement du CEJ est, quant à lui, compatible avec sa perception.
 
 <!-- p. 169 -->
-<!-- entete-page: 19 L’accompagnement des bénéficiaires du RSA inscrits à France Travail -->
 
 les bénéficiaires du RSA soumis aux droits et devoirs (16 % des inscrits), elle est encore moins répandue pour l’ensemble des personnes ins-crites (8 %). Elle est plus importante pour les bénéficiaires du RSA de moins de 25 ans (35 % des inscrits) que pour ceux des autres tranches d’âge (entre 14 % et 19 %), essentiellement en raison du recours aux missions locales pour ces jeunes (21 % sont accompagnés dans ce cadre). La délégation au réseau des Cap emploi11 est quasi inexistante, pour les bénéficiaires du RSA comme pour l’ensemble des demandeurs d’emploi (moins de 0,1 % pour les uns comme pour les autres).
 
@@ -5372,7 +5220,6 @@ Le type d’accompagnement des bénéficiaires inscrits à France Travail s’ad
 \11. Les Cap emploi sont chargés de la préparation, de l’accompagnement, du suivi et du maintien dans l’emploi des personnes en situation de handicap. 12. Le concept de niveau de formation retenu dans cette fiche est le niveau de formation atteint. Les éventuelles formations en cours ne sont pas prises compte ici.
 
 <!-- p. 170 -->
-<!-- entete-page: L’accompagnement des bénéficiaires du RSA inscrits à France Travail 19 -->
 
 ###### RSA de moins de 25 ans bénéficient moins que les autres tranches d’âge d’un accompagne- ment suivi. L’accompagnement global est par ailleurs plus souvent prodigué, même si les parts
 
@@ -5416,7 +5263,6 @@ Dès lors, l’accompagnement dispensé aux béné-ficiaires de 60 ans ou plus 
 CEP : certificat d’études primaires. BEPC : brevet d’études du premier cycle. BEP : brevet d’études professionnelles. CAP : certificat d’aptitude professionnelle. Note > Pour chaque ligne, la somme des pourcentages des sept colonnes relatives aux différents accompagnements peut ne pas être égale à 100 % en raison des arrondis à l’unité. La modalité « Autre type d’accompagnement » regroupe des personnes ayant un autre accompagnement qu’un accompagnement suivi, guidé, renforcé, global, individualisé des jeunes ou contrat d’engagement jeune, et celles sans accompagnement (sans possibilité de distinguer les deux situations dans les données à disposition). Les personnes dont l’accompagnement est délégué à un organisme autre que France Travail sont prises en compte. Lecture > Fin 2023, en France, 24 % des bénéficiaires du RSA soumis aux droits et devoirs inscrits à France Travail en catégorie A bénéficient d’un accompagnement renforcé. Champ > France. Source > France Travail, statistique mensuelle du marché du travail (STMT).
 
 <!-- p. 171 -->
-<!-- entete-page: 19 L’accompagnement des bénéficiaires du RSA inscrits à France Travail -->
 
 inscrits à France Travail et 1 % de ceux de 25 à 29 ans. Quant au CEJ, il concerne 3 % des bénéfi-ciaires du RSA de moins de 25 ans inscrits à France Travail et moins de 1 % de ceux de 25 à 29 ans. Si les accompagnements suivi et guidé sont au total largement majoritaires pour les bénéfi-ciaires du RSA, quelle que soit leur ancienneté d’inscription à France Travail, les accompagne-ments renforcé et global sont légèrement moins souvent dispensés pour les inscriptions les plus anciennes. La part de l’accompagnement ren-forcé est de 21 % pour les inscrits depuis cinq ans ou plus alors qu’elle se situe autour de 23 % pour ceux qui se sont inscrits plus récemment. La part de l’accompagnement global est faible mais elle
 
@@ -5441,7 +5287,6 @@ l’est encore davantage pour les inscrits depuis cinq ans ou plus. Des disparit
 \13.  Les corrélations sont faibles, voire absentes. Ce résultat est confirmé dans des analyses par régression linéaire.
 
 <!-- p. 172 -->
-<!-- entete-page: L’emploi des bénéficiaires L’emploi des bénéficiaires de minima sociaux 20 -->
 
 ### 20 de minima sociaux
 
@@ -5454,7 +5299,6 @@ Les bénéficiaires de minima sociaux1 âgés de 16 à 64 ans sont peu nombreux
 \1. Cette fiche porte sur le RSA, l’AAH et l’ASS. Pour l’AAH et l’ASS, les bénéficiaires sont les allocataires ; pour le RSA, il s’agit des allocataires et de leur éventuel conjoint. 2. L’analyse de l’emploi des bénéficiaires de minima sociaux repose sur l’appariement du panel ENIACRAMS de la DREES et du panel tous actifs de l’Insee (voir annexe 1.1). Au moment de la rédaction de cette fiche, le millésime 2021 du panel tous actifs constitue sa version la plus récente. 3. Le taux d’emploi est la part des personnes ayant un emploi au sein de la population considérée. 4. Il faut noter qu’une part bien plus importante a un emploi dans l’année qui suit la perception d’un minimum social : ainsi, 35,5 % des bénéficiaires de minima sociaux fin 2020 ont eu un emploi au moins une journée en 2021, alors que 16,4 % avaient un emploi fin 2020 (encadré 1). 5. Le statut des allocataires de l’AAH au sens de la Caisse nationale des allocations familiales (CNAF) ou de la Caisse centrale de la mutualité sociale agricole (CCMSA) est utilisé pour repérer les allocataires de l’AAH en Esat. 6. Les travailleurs en Esat ne relèvent pas du Code du travail. Ils n’ont donc pas, à proprement parler, le statut de salarié.
 
 <!-- p. 173 -->
-<!-- entete-page: 20 L’emploi des bénéficiaires de minima sociaux -->
 
 ###### 22,8 % pour ceux de 25 à 49 ans et à 9,4 % pour ceux de 50 à 64 ans7.
 
@@ -5477,7 +5321,6 @@ Les bénéficiaires du RSA fin 2020 sont les plus nombreux à être en emploi en
 \7.  À partir de 2017, le champ de l’ENIACRAMS est élargi aux personnes âgées de 65 ans ou plus mais c’est le champ des personnes âgées de 16 à 64 ans qui est conservé dans cette fiche pour ne pas inclure des personnes qui ne sont plus en emploi a priori. Les bénéficiaires de minima sociaux âgés de 65 ans ou plus ne représentent que 0,7 % de l’ensemble des bénéficiaires en emploi fin 2021.
 
 <!-- p. 174 -->
-<!-- entete-page: L’emploi des bénéficiaires de minima sociaux 20 -->
 
 du RSA sont bien plus jeunes que ceux de l’ASS (voir fiches 23 et 24), or le taux d’emploi des bénéfi-ciaires de ces prestations diminue nettement avec l’âge. Par ailleurs, à âge donné, pour les tranches d’âge supérieures ou égales à 30 ans2, le taux d’emploi non salarié est plus élevé, voire nettement plus élevé (au-delà de 40 ans), pour les bénéficiaires du RSA. Enfin, au-delà de 50 ans et surtout de 55 ans, le taux d’emploi salarié est plus faible pour les bénéficiaires de l’ASS.
 
@@ -5531,7 +5374,6 @@ du RSA sont bien plus jeunes que ceux de l’ASS (voir fiches 23 et 24), or le t
 \1. En Esat, les personnes ont un contrat de soutien et d’aide par le travail. Ce contrat a une durée d’un an mais est reconduit tacitement chaque année. 2. Fin 2020, 99 % des allocataires de l’ASS ont au moins 30 ans, 84 % au moins 40 ans.
 
 <!-- p. 175 -->
-<!-- entete-page: 20 L’emploi des bénéficiaires de minima sociaux -->
 
 ###### Tableau 1 Taux d’emploi des bénéficiaires de minima sociaux et parts de salariés et de non-salariés, fin 2021
 
@@ -5587,7 +5429,6 @@ ns : non significatif (du fait d’effectifs trop faibles). Lecture > Fin 2021
 ns : non significatif (du fait d’effectifs trop faibles). Lecture > Fin 2021, 9,8 % des hommes bénéficiaires du RSA occupent un emploi non salarié. Champ > France, bénéficiaires d’un minimum social âgés de 16 à 64 ans au 31 décembre 2021. Sources > DREES, ENIACRAMS ; Insee, panel tous actifs.
 
 <!-- p. 176 -->
-<!-- entete-page: L’emploi des bénéficiaires de minima sociaux 20 -->
 
 ###### Encadré 2 Le statut et les revenus des non-salariés : concepts et définitions
 
@@ -5610,7 +5451,6 @@ Enfin, 10 % des salariés bénéficiaires de l’ASS et 9 % de ceux du RSA ont
 \8. Avec les données disponibles, il n’est pas possible de connaître le contrat de travail des salariés de particuliers employeurs, qui représentent 9 % des bénéficiaires de minima sociaux salariés. Aussi, la part de chaque type de contrat parmi les bénéficiaires salariés présentée ici est un minorant de la part réelle.
 
 <!-- p. 177 -->
-<!-- entete-page: 20 L’emploi des bénéficiaires de minima sociaux -->
 
 ###### Trois salariés bénéficiaires du RSA sur dix sont des personnels des services directs aux particuliers
 
@@ -5636,7 +5476,6 @@ Neuf salariés sur dix bénéficiaires du RSA sont employés ou ouvriers (tablea
 \1. La modalité « Autre » recouvre en partie les salariés qui dépendent de la fonction publique, dont la totalité des fonctionnaires. Elle inclut également le travail occasionnel ou saisonnier, les emplois de vacataires de la fonction publique, les emplois payés à l’acte ou à la tâche, les intermittents, le travail à domicile, les stagiaires ou les salariés n’ayant pas de contrat de travail. 2. Les allocataires de l’AAH qui exercent en Esat ont tous été classés dans la modalité « Autre ». Ils n’ont pas de contrat de travail mais signent un contrat de soutien et d’aide par le travail avec l’établissement. Ils ne peuvent pas être licenciés. Lecture > Fin 2021, 25 % des salariés bénéficiaires de l’ASS sont en CDI dans leur poste principal sans être employés par des particuliers. Champ > France, poste principal, au 31 décembre 2021, des salariés âgés de 16 à 64 ans. Sources > DREES, ENIACRAMS ; Insee, panel tous actifs.
 
 <!-- p. 178 -->
-<!-- entete-page: L’emploi des bénéficiaires de minima sociaux 20 -->
 
 ###### Une minorité de salariés à temps complet parmi les bénéficiaires du RSA et des salaires horaires proches du smic
 
@@ -5670,7 +5509,6 @@ Un peu plus de quatre salariés sur dix, hors sala-riés des particuliers employ
 \9. Les données disponibles ne permettent pas d’identifier la quotité de travail pour les salariés des particuliers employeurs. 10. Il s’agit d’une estimation : seul le smic horaire brut est fixé par la loi. Le montant des cotisations sociales pouvant varier selon l’activité du salarié, le smic net ne peut être qu’indicatif.
 
 <!-- p. 179 -->
-<!-- entete-page: 20 L’emploi des bénéficiaires de minima sociaux -->
 
 concentrée : la moitié perçoit un salaire horaire net compris entre 8,4 et 10,6 euros. Ces constats confirment que la perception d’un minimum social, due à de faibles revenus d’activité, est causée à la fois par un faible volume d’heures travaillées et par un faible salaire horaire.
 
@@ -5697,7 +5535,6 @@ Une très large majorité des salariés bénéficiaires de minima sociaux travai
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: L’emploi des bénéficiaires de minima sociaux 20 -->
 
 ###### l’activité économique (IAE)11, contre 1 % de l’en-semble des salariés12.
 
@@ -5731,7 +5568,6 @@ minoritaire parmi l’ensemble des non-salariés (46 %). 84 % ont ce statut pa
 \11. Les structures d’IAE proposent un accompagnement dans l’emploi à des personnes très éloignées de l’emploi afin de faciliter leur insertion sociale et professionnelle. 12. Les personnes qui sont employées par une structure d’IAE ne sont pas forcément en IAE (au sens du contrat de travail). En effet, il peut s’agir du personnel encadrant et d’autres salariés n’ayant pas pu signer de contrat IAE. Il peut être raisonnable de supposer que peu de bénéficiaires de minima sociaux font partie du personnel d’encadrement, toutefois certains peuvent faire partie des salariés n’ayant pas pu signer ou n’ayant pas encore signé de contrat IAE. D’après les données de la Dares, fin 2021, 142 900 personnes sont en contrat IAE. D’après le panel tous actifs, environ 176 700 personnes sont salariées par une structure d’IAE à cette date. 13. Dans cette partie et les suivantes, l’analyse porte exclusivement sur les bénéficiaires de minima sociaux en emploi non salarié. Par abus de langage, les « non-salariés » se réfèrent ici aux personnes en emploi non salarié. 14. Les informations sur l’emploi non salarié dans le panel tous actifs de l’Insee portent uniquement sur l’activité non salariée principale. 15. La profession libérale désigne toute profession exercée sur la base de qualifications professionnelles appropriées, à titre personnel, sous sa propre responsabilité et de façon professionnellement indépendante, en offrant des services intellectuels et conceptuels dans l’intérêt du client et du public.
 
 <!-- p. 181 -->
-<!-- entete-page: 20 L’emploi des bénéficiaires de minima sociaux -->
 
 ###### La médiane du revenu des bénéficiaires de minima sociaux non salariés est près de onze fois inférieure à celle de l’ensemble des non-salariés
 
@@ -5781,7 +5617,6 @@ Bien qu’ils soient considérés comme actifs au 31 décembre 2021, certains n
 \16. Il s’agit d’un revenu mensualisé (encadré 2).
 
 <!-- p. 182 -->
-<!-- entete-page: L’emploi des bénéficiaires de minima sociaux 20 -->
 
 ###### Près d’un bénéficiaire de minima sociaux non salarié sur six travaille dans le secteur du commerce de détail hors magasin
 
@@ -5854,7 +5689,6 @@ En %
 Note > Répartition selon la nomenclature statistique des activités économiques dans la Communauté européenne (NACE) en 39 postes. Les 11 secteurs relevant de l’agriculture sont regroupés en une seule modalité. Lecture > Fin 2021, 9,7 % des bénéficiaires de minima sociaux non salariés travaillent dans le secteur de la construction. Parmi l’ensemble des non-salariés, 7,0 % d’entre eux travaillent dans les professions paramédicales. Champ > France, activité non salariée principale, au 31 décembre 2021, des non-salariés âgés de 16 à 64 ans. Sources > DREES, ENIACRAMS ; Insee, panel tous actifs.
 
 <!-- p. 183 -->
-<!-- entete-page: 20 L’emploi des bénéficiaires de minima sociaux -->
 
 ###### Pour en savoir plus
 
@@ -5871,7 +5705,6 @@ Note > Répartition selon la nomenclature statistique des activités économiqu
 ###### > Duco, Q. (2020, octobre). Des revenus d’activité bien plus dispersés pour les non-salariés que pour les salariés. Insee, Insee Focus, 213.
 
 <!-- p. 184 -->
-<!-- entete-page: La sortie des minima sociaux 21 -->
 
 ### 21 La sortie des minima sociaux
 
@@ -5886,7 +5719,6 @@ Sur 100 bénéficiaires4 du RSA non majoré fin 2022, 69 le perçoivent encore f
 \1. Dans la suite de la fiche, le terme « minimum social » est employé par commodité pour désigner un « minimum social d’insertion », qui regroupe le revenu de solidarité active (RSA), l’allocation de solidarité spécifique (ASS) et l’allocation aux adultes handicapés (AAH). 2. Jusqu’à la vague 2016, l’ENIACRAMS porte sur les personnes âgées de 16 à 64 ans au 31 décembre. Depuis la vague 2017, il porte sur les personnes âgées de 16 ans ou plus. Dans cette fiche, le champ est limité aux 16-58 ans afin d’écarter de l’analyse (autant que possible) les possibilités de sorties par un départ à la retraite. À titre d’information, les taux de sortie des minima sociaux entre fin 2022 et fin 2023 sur le champ des personnes âgées de 16 ans ou plus sont présentés dans l’encadré 1. 3. L’ENIACRAMS permet de comparer les situations au 31 décembre de chaque année. Il n’appréhende donc pas les éventuelles entrées et sorties dans les minima sociaux qui peuvent avoir lieu en cours d’année. 4. Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur éventuel conjoint. 5. Pour rappel, les cumuls de minima sociaux sont peu fréquents mais possibles (voir fiche 06). Dans cette fiche, lorsqu’une personne perçoit deux minima sociaux fin 2022, elle apparaît dans les colonnes ou sur les courbes correspondant à chacun de ces minima. Dans le tableau 1, lorsqu’une personne perçoit deux minima fin 2023, elle n’apparaît que dans une ligne, parmi le RSA, l’ASS et l’AAH, et est assignée en priorité vers le minimum qu’elle touchait fin 2022. 6. Dans le reste de la fiche, l’indemnisation au titre du chômage s’entend hors ASS. Dans 91 % des cas, l’indemnisation est ici l’allocation d’aide au retour à l’emploi (ARE) ou l’une de ses déclinaisons.
 
 <!-- p. 185 -->
-<!-- entete-page: 21 La sortie des minima sociaux -->
 
 Enfin, sur 100 allocataires de l’AAH fin 2022, 95 le sont toujours fin 2023 et 5 sont sortis des minima sociaux7. Ce très faible taux de sortie reflète les difficultés spécifiques d’insertion des adultes handicapés en situation de précarité.
 
@@ -5923,7 +5755,6 @@ Enfin, sur 100 allocataires de l’AAH fin 2022, 95 le sont toujours fin 2023 et
 \7. Concernant l’AAH, 28 % des sorties des minima sociaux correspondent en réalité au décès de l’allocataire. Ainsi, 1,3 % des bénéficiaires de l’AAH fin 2022 sont décédés fin 2023, soit une part nettement supérieure à celle observée pour l’ensemble de la population âgée de 16 à 58 ans fin 2022 en France (0,15 %). 8. Contrairement aux taux de sortie de 2018 à 2023, calculés à partir des données définitives de la CNAF, les taux de sortie de 2013 à 2017 sont calculés à partir des données semi-définitives puis corrigés de l’effet moyen de la rupture observée entre les deux types de données en 2018 et 2019 (années pour lesquelles les données semi-définitives et définitives de la CNAF sont disponibles) [voir annexe 1.3].
 
 <!-- p. 186 -->
-<!-- entete-page: La sortie des minima sociaux 21 -->
 
 Il est stable depuis. Le taux de sortie depuis le RSA majoré a, lui aussi, baissé fortement en 2020 sous l’effet de la crise. En 2021, il repart nettement à la hausse (+4 points de pourcentage) pour atteindre 23 % et reste, lui aussi, à peu près stable depuis. Le taux de sortie des minima sociaux est plus élevé pour les allocataires de l’ASS. Après une baisse en 2015, il se stabilise à 27 % jusqu’en 2018. Il diminue à nouveau en 2019 et, surtout, en 2020 (-5 points de pourcentage), pour atteindre 21 %. En 2021, il remonte plus fortement encore, pour atteindre 29 %. Dans de moindres proportions, le taux de sortie depuis l’ASS augmente encore en 2022 (31 %), puis baisse faiblement en 2023 (30 %). La forte baisse de 2020 est la conséquence de la
 
@@ -5950,7 +5781,6 @@ Jusqu’à la vague 2016, l’ENIACRAMS porte sur les personnes âgées de 16 à
 16 ans ou plus 16 à 58 ans 59 ans ou plus ns : non significatif. 1. L’ensemble des minima comprend ici le RSA, l’ASS et l’AAH. Note > Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur éventuel conjoint. Lecture > 27 % des bénéficiaires du RSA non majoré fin 2022, âgés de 16 ans ou plus à cette date, sont sortis des minima sociaux fin 2023. Champ > France, bénéficiaires âgés de 16 ans ou plus au 31 décembre 2022. Source > DREES, ENIACRAMS.
 
 <!-- p. 187 -->
-<!-- entete-page: 21 La sortie des minima sociaux -->
 
 persistante pour les personnes handicapées aux faibles revenus d’accéder à un emploi suf-fisamment rémunéré pour dépasser le plafond de ressources du dispositif. En raison de divers abattements et d’un plafond de ressources plus élevé, le niveau de revenu d’activité néces-saire pour sortir de l’AAH est cependant beau-coup plus élevé que celui qui permet de sortir du RSA9. Le taux de sortie des minima sociaux est un peu plus élevé pour les allocataires de l’AAH ayant un taux d’incapacité compris entre 50 % et 79 % : il oscille entre 5 % et 6 % entre
 
@@ -6039,7 +5869,6 @@ Notes > Les années correspondent à celles de la sortie des minima sociaux : l
 \9. Pour une personne seule et sans enfant, dont le salaire est l’unique revenu d’activité, l’écart va du simple au triple. 10. Il ne s’agit pas forcément d’une reprise d’emploi (c’est-à-dire depuis une situation de non-emploi) dans la mesure où certains de ces bénéficiaires pouvaient déjà avoir un emploi en fin d’année précédente : dans ces situations, la sortie des minima sociaux peut notamment correspondre à une augmentation du salaire horaire ou du nombre d’heures travaillées.
 
 <!-- p. 188 -->
-<!-- entete-page: La sortie des minima sociaux 21 -->
 
 des minima fin 202111 : 47 % occupent un emploi salarié fin 2021 (1 % le cumulent avec un emploi non salarié) et 6 % occupent, à cette date, un emploi non salarié sans occuper d’emploi salarié (tableau 2). Le taux de sortie depuis l’ASS entre fin 2020 et fin 2021 étant de 29 %, 15 % de l’en-semble des allocataires de l’ASS fin 2020 sont sortis des minima sociaux et occupent un emploi fin 2021. Du fait que la perception de l’ASS nécessite d’avoir eu une activité professionnelle relativement soutenue par le passé et de recher-cher effectivement un emploi (voir fiche 24), ses
 
@@ -6074,7 +5903,6 @@ En %
 \11. Les données sur l’emploi fin 2021 sont les données les plus récentes à disposition au moment de la rédaction de cet ouvrage.
 
 <!-- p. 189 -->
-<!-- entete-page: 21 La sortie des minima sociaux -->
 
 emploi salarié et 3 % en emploi non salarié). Cela représente seulement 1 % de l’ensemble des allocataires fin 2020, 95 % d’entre eux n’étant pas sortis des minima fin 2021. Parmi les sortants de l’AAH entre fin 2020 et fin 2021 se trouvent presque autant de personnes décédées (25 %) que de personnes en emploi. Parmi les bénéficiaires du RSA non majoré fin 2020 sortis des minima fin 2021, 45 % ont un emploi salarié à cette date (2 % le cumulent avec un emploi non salarié) et 8 % occupent un emploi non salarié sans le cumuler avec un emploi salarié. Quant aux bénéficiaires du RSA majoré, 49 % de ceux sortis des minima entre fin 2020 et fin 2021 ont un emploi salarié à cette date (1 % le cumulent avec un emploi non sala-rié) et 4 % ont un emploi non salarié sans occu-per d’emploi salarié. Le taux de sortie depuis le RSA entre fin 2020 et fin 2021 étant de 26 %, 14 % de l’ensemble des bénéficiaires du RSA fin 2020 sont sortis des minima sociaux et occupent un emploi fin 2021. Par ailleurs, 21 % des bénéficiaires du RSA et 30 % des allocataires de l’ASS sortis des minima sociaux entre fin 2020 et fin 2021 sont inscrits à France Travail12 fin 2021, sans occuper d’emploi. Les sorties sans emploi peuvent être consécu-tives à un changement de situation familiale, à la reprise d’un emploi pendant une courte période, à une hausse des revenus des autres membres du foyer, à des aspects administratifs (retard dans la déclaration des ressources, radia-tion pour non-respect des obligations), etc.
 
@@ -6085,7 +5913,6 @@ Le taux de sortie des minima sociaux est diffé-rent selon l’âge des bénéfi
 \12. Au 1er janvier 2024, Pôle emploi est devenu France Travail. 13. Un enfant est considéré ici en bas âge s’il a moins de 3 ans. 14. L’âge moyen des bénéficiaires du RSA non majoré en couple avec enfant(s) en bas âge s’élève en effet à 35 ans contre 40 ans pour ceux avec enfant(s) âgé(s) de 3 ans ou plus.
 
 <!-- p. 190 -->
-<!-- entete-page: La sortie des minima sociaux 21 -->
 
 à trouver un travail mieux rémunéré pour les bénéficiaires de la prime d’activité. Enfin, les bénéficiaires du RSA inscrits à France Travail fin 2022 sortent plus souvent des minima sociaux fin 2023 que ceux qui ne le sont pas (res-pectivement 30 % et 23 %). Cela peut traduire la plus grande proximité avec le marché du travail des bénéficiaires inscrits à France Travail. Dans une bien moindre mesure, les allocataires de l’AAH semblent confirmer cette tendance
 
@@ -6127,7 +5954,6 @@ ns : non significatif. nd : non disponible. nc : non concerné. 1. Pour les taux
 \15. Pour l’étude selon l’ancienneté dans les minima sociaux, les données semi-définitives et définitives de la CNAF sont mobilisées simultanément. La situation dans les minima sociaux pour les fins d’année 2017 à 2023 est déterminée à partir de l’ENIACRAMS alimenté par les données définitives de la CNAF. Pour les fins d’année 2013 à 2016, l’ENIACRAMS est alimenté par les données semi-définitives de la CNAF car les données définitives ne sont pas disponibles (voir annexe 1.3).
 
 <!-- p. 191 -->
-<!-- entete-page: 21 La sortie des minima sociaux -->
 
 l’autre (tableau 4). Ainsi, 47 % des bénéficiaires du RSA non majoré et 50 % des allocataires de l’ASS fin 2022 ayant moins d’un an d’ancienneté16 dans les minima sociaux n’en perçoivent plus fin 2023. Cette part de sortants décroît à 33 % parmi les bénéficiaires de ces deux minima ayant un an d’ancienneté fin 2022. Pour ceux qui ont quatre ans d’ancienneté, elle diminue encore à 20 % pour le RSA non majoré et à 21 % pour l’ASS. Enfin, elle est de 10 % pour les allocataires du RSA non majoré et de 9 % pour les allocataires de l’ASS qui ont au moins neuf ans d’ancienneté. Ce résultat s’observe également, à des niveaux
 
@@ -6162,7 +5988,6 @@ plus faibles, pour les allocataires du RSA majoré et de l’AAH : le taux de so
 \16. L’ancienneté est appréciée à partir de la présence dans les minima sociaux, en tant qu’allocataire ou en tant que conjoint d’allocataire pour le RSA, au 31 décembre de chaque année. L’ancienneté est, par exemple, d’un an si le bénéficiaire fin 2022 percevait un minimum social fin 2021 mais pas fin 2020. 17. Dans cette partie, l’analyse se limite aux bénéficiaires de moins de 55 ans afin de s’abstraire (autant que possible) des départs à la retraite au cours de la période considérée de cinq ans qui suit la sortie des minima sociaux.
 
 <!-- p. 192 -->
-<!-- entete-page: La sortie des minima sociaux 21 -->
 
 deux ans18, c’est-à-dire au moins jusqu’à fin 2020 (graphique 2). Cette proportion est plus élevée pour les allocataires de l’ASS (80 %). Elle est plus faible pour les allocataires de l’AAH (70 %). Parmi les bénéficiaires du RSA fin 2018 sortis des minima en 2019, 55 % n’ont perçu aucun minimum social au cours des cinq années sui-vant leur sortie (c’est-à-dire chaque fin d’année entre fin 2019 et fin 2023). Ce taux est plus élevé pour les allocataires de l’ASS (64 %), ce qui indique que la sortie depuis ce minimum est plus
 
@@ -6202,7 +6027,6 @@ En %
 \18. Pour rappel, les données de l’ENIACRAMS ne renseignent que sur la situation au 31 décembre de chaque année et ne permettent donc pas de repérer d’éventuels passages par les minima sociaux temporaires en cours d’année civile. 19. En termes techniques, la fonction de hasard (qui rapporte les effectifs retombant dans les minima sociaux entre la fin d’année n et la fin d’année n+1 aux effectifs qui étaient encore hors des minima sociaux en fin d’année n) est décroissante en fonction du temps.
 
 <!-- p. 193 -->
-<!-- entete-page: 22 Les trajectoires passées des bénéficiaires de minima sociaux Les trajectoires passées -->
 
 ### 22 des bénéficiaires de minima sociaux
 
@@ -6215,7 +6039,6 @@ D’après l’échantillon national interrégimes d’allo-cataires de complém
 \1. Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur éventuel conjoint. 2. L’ENIACRAMS permet de comparer les situations des personnes au 31 décembre de chaque année. Il n’appréhende donc pas les entrées et les sorties des minima sociaux qui se seraient produites durant l’année, sous-estimant ainsi le poids des trajectoires avec un temps très court dans les dispositifs. 3. L’analyse des parcours dans les minima sociaux sur les dix fins d’année précédentes concerne, pour le graphique 1, les bénéficiaires âgés de 16 à 64 ans fin 2023 et non l’ensemble des bénéficiaires âgés de 16 ans ou plus. Par ailleurs, les données définitives de la CNAF ne sont pas disponibles pour les années antérieures à 2017 : les deux types de données, définitives et semi-définitives, sont donc mobilisées (voir notes du graphique 1). 4. Dans la suite de la fiche, le terme « minimum social » est employé par commodité pour désigner un « minimum social d’insertion ». 5. Les « nouveaux bénéficiaires » désignent ici les bénéficiaires d’un minimum social au 31 décembre 2023 qui n’en percevaient pas fin 2022.
 
 <!-- p. 194 -->
-<!-- entete-page: Les trajectoires passées des bénéficiaires de minima sociaux 22 -->
 
 ###### Une part d’entrants dans les minima sociaux bien plus élevée parmi les bénéficiaires du RSA et de l’ASS
 
@@ -6308,7 +6131,6 @@ Notes > Depuis la vague 2017, l’ENIACRAMS porte sur les personnes âgées de 
 \6. L’analyse porte ici sur les bénéficiaires âgés de 16 ans ou plus au 31 décembre 2023. 7. Pour rappel, les cumuls de minima sociaux sont peu fréquents mais possibles (voir fiche 06). Dans cette fiche, lorsqu’une personne perçoit deux minima sociaux fin 2023, elle est comptabilisée dans chacun de ces minima.
 
 <!-- p. 195 -->
-<!-- entete-page: 22 Les trajectoires passées des bénéficiaires de minima sociaux -->
 
 La proportion des entrants8 dans les minima sociaux en 2023 parmi les bénéficiaires d’un minimum donné fin 2023 est donc bien plus élevée pour les bénéficiaires de l’ASS (30 %) et du RSA (25 % pour l’ensemble du RSA majoré et non majoré) que de l’AAH (9 %). Par ailleurs, la proportion d’entrants dans les minima sociaux en 2023 parmi les personnes entrant dans un minimum donné en 2023 est plus forte pour le RSA et l’ASS que pour l’AAH : 97 % et 93 % des entrants, respectivement, dans le RSA et l’ASS ne bénéficiaient d’aucun minimum social fin 2022, contre 77 % des entrants dans l’AAH. La propor-tion des personnes basculant d’un minimum à l’autre parmi les entrants dans un minimum
 
@@ -6340,7 +6162,6 @@ Le taux d’entrée9 dans les minima sociaux pour les bénéficiaires du RSA bai
 \8. Dans cette fiche, les entrants dans une prestation ou un ensemble de prestations une année n sont les personnes qui ne percevaient pas cette ou ces prestations fin n-1 mais la ou les perçoivent en fin d’année n. 9. Le taux d’entrée dans les minima sociaux pour les bénéficiaires du RSA une année n est la part des bénéficiaires du RSA en fin d’année n qui ne percevaient aucun minimum social en fin d’année n-1. Contrairement aux taux d’entrée de 2018 à 2023, calculés à partir des données définitives de la CNAF, les taux d’entrée de 2013 à 2017 sont calculés à partir des données semi-définitives puis corrigés de l’effet moyen de la rupture observée entre les deux types de données en 2018 et 2019 (années pour lesquelles les données semi-définitives et définitives de la CNAF sont disponibles). 10. L’analyse de l’évolution des taux d’entrée dans les minima sociaux entre 2013 et 2023 porte sur les bénéficiaires âgés de 16 à 64 ans au 31 décembre de chaque année.
 
 <!-- p. 196 -->
-<!-- entete-page: Les trajectoires passées des bénéficiaires de minima sociaux 22 -->
 
 et se maintient à 24 % en 2019. En 2020, il croît à nouveau pour atteindre 27 %. Cette aug-mentation de trois points est la conséquence de la crise sanitaire et de la détérioration de la situation économique qui en a découlé. Si en 2021, du fait de l’amélioration de la situation économique, ce taux décroît fortement (pour atteindre 22 %), il connaît une forte hausse en 2022 (+3 points de pourcentage11), suivie d’une autre plus modeste en 2023 pour s’éta-blir à 26 %. Les évolutions sont relativement
 
@@ -6447,7 +6268,6 @@ Notes > Les années correspondent à celles de l’entrée dans les minima soci
 \11. Plus de deux tiers de cette hausse sont portés par l’augmentation de la part des bénéficiaires du RSA en fin d’année n percevant, en fin d’année n-1, la prime d’activité mais aucun minimum social : cette part passe de 6,1 % en 2021 à 8,1 % en 2022. En fin d’année n, environ un tiers de ces entrants cumulent RSA et prime d’activité. 12. La majoration est accordée jusqu’au troisième anniversaire de l’enfant le plus jeune ou pour douze mois en l’absence d’enfant de moins de 3 ans.
 
 <!-- p. 197 -->
-<!-- entete-page: 22 Les trajectoires passées des bénéficiaires de minima sociaux -->
 
 Le taux d’entrée dans les minima sociaux pour les bénéficiaires de l’ASS diminue entre 2013 et 2018, notamment entre 2013 et 2015 (-8 points), en raison de la mise en place des droits rechar-geables à l’assurance chômage en octobre 2014, qui a eu pour conséquence de repousser le recours à l’ASS (voir fiche 24). Après une baisse moins importante entre 2015 et 2018 (-4 points), aboutissant à un taux d’entrée de 24 % en 2018, ce dernier augmente à partir de 2019 pour atteindre 26 % en 2020, puis 28 % en 2021. L’augmentation fin 2019 de la durée de travail requise pour recharger ses droits à l’assurance chômage et la crise économique due à la crise sanitaire ont influencé à la hausse le taux d’en-trée en 2020, mais cela a été en partie contre-balancé par des mesures de prolongation des droits à l’allocation chômage (voir fiche 24), qui ont temporairement bloqué les bascules de l’as-surance chômage vers l’ASS. Au 30 juin 2021, la fin de ces mesures de prolongation des droits a débloqué ces bascules, immédiatement13 et lors des mois qui ont suivi, ce qui a contribué à l’aug-mentation du taux d’entrée en 2021. Il est aussi possible que la réforme des droits rechargeables de 201914 ait eu un effet sur cette hausse en 2021, le plein effet de la réforme n’ayant peut-être pas été atteint en 2020, en raison de la crise et des différentes mesures compensatoires qui ont été prises. Le taux d’entrée dans l’ASS dimi-nue faiblement en 2022 (-1 point), puis remonte fortement l’année d’après (+3 points) pour s’éta-blir à 30 % en 2023. Cette légère baisse puis ce rebond sont principalement dus à la modifica-tion, depuis le 1er octobre 2021, des règles de calcul concernant la durée de droit à l’allocation d’assurance chômage. Désormais, la durée de droit n’est plus calculée à partir du nombre de jours travaillés mais en fonction du nombre de jours calendaires compris entre le premier et le dernier jours en contrat de travail15 lors des 24 derniers mois (ou des 36 derniers mois pour
 
@@ -6456,7 +6276,6 @@ les plus âgés). Pour certains, cette modification a donc conduit à augmenter 
 \13. Les effectifs de l’ASS sont ainsi passés de 305 000 en juin 2021 à 362 000 en juillet 2021. 14. Le nombre de mois requis pour recharger ses droits à l’assurance chômage est passé de 1  mois à 6  mois le 1er novembre 2019. Ce nombre a temporairement été abaissé à 4 mois, en raison de la crise sanitaire, entre le 1er août 2020 et le 30 novembre 2021. 15. Par exemple, si la personne a connu lors de la période un premier contrat de travail, puis une période sans emploi et, enfin, un second contrat de travail, la période sans emploi est prise en compte pour le calcul de la durée de droit.
 
 <!-- p. 198 -->
-<!-- entete-page: Les trajectoires passées des bénéficiaires de minima sociaux 22 -->
 
 ###### égal à 80 %, il est plus faible et varie de 4 % à 6 % pendant cette période.
 
@@ -6483,7 +6302,6 @@ nc : non concerné. 1. L’ensemble des minima comprend ici le RSA, l’ASS et l
 \16. Les données définitives de la CNAF ne sont pas disponibles pour les années antérieures à 2017. Les deux types de données, définitives et semi-définitives, sont donc mobilisées pour l’analyse des trajectoires passées sur les dix dernières années des bénéficiaires de minima sociaux fin 2023 (voir notes des tableaux 2 à 6). 17. Le champ aurait pu être étendu aux bénéficiaires âgés de 65 à 71 ans fin 2023 mais, par souci d’homogénéité avec les éditions précédentes de cet ouvrage, la limite de 64 ans a été conservée.
 
 <!-- p. 199 -->
-<!-- entete-page: 22 Les trajectoires passées des bénéficiaires de minima sociaux -->
 
 Au 31 décembre 2023, les allocataires de l’AAH ont perçu un minimum social en moyenne huit fins d’année entre 2013 et 2022 (tableau 3). Les parcours dans les minima des allocataires de l’AAH fin 2023 sont, en comparaison des autres minima, très peu erratiques. Outre les 55 % de bénéficiaires qui ont perçu un minimum chaque fin d’année au cours des dix dernières, 25 % ont commencé à en percevoir en cours de période (au plus tôt en 2014) et sont restés continûment bénéficiaires depuis. Seuls 20 % ont connu18 au moins deux périodes disjointes de perception19 entre fin 2013 et fin 2023 (10 % ont connu deux périodes disjointes avec une
 
@@ -6509,7 +6327,6 @@ seule année de coupure) et 3 % ont connu au moins trois périodes (tableau 4)
 \18. Les données semi-définitives mobilisées pour les années antérieures à 2017 peuvent avoir pour effet de créer des allers-retours factices dans les minima sociaux. Ainsi, la part de bénéficiaires qui ont des périodes disjointes de perception, et plus particulièrement la part de ceux qui ont une sortie pendant un an seulement, pourrait être surestimée, tandis que la proportion de bénéficiaires qui ont une seule période continue de perception pourrait être sous-estimée. 19. La personne peut avoir bénéficié d’un seul minimum au cours d’une période donnée ou bien de plusieurs minima (éventuellement simultanément).
 
 <!-- p. 200 -->
-<!-- entete-page: Les trajectoires passées des bénéficiaires de minima sociaux 22 -->
 
 ###### 17 % des allocataires de l’ASS n’avaient jamais perçu de minima sociaux les dix années précédentes
 
@@ -6540,7 +6357,6 @@ La part des entrants est nettement plus éle-vée pour l’ASS que pour l’AAH 
 \1. L’ensemble des minima comprend ici le RSA, l’ASS et l’AAH. Notes > Percevoir de manière continue un minimum social sur une période signifie, dans ce tableau, que la personne a reçu au moins un minimum social à la fin de chaque année de la période, le ou les minima perçus n’étant pas forcément les mêmes chaque fin d’année. La situation dans les minima sociaux pour les fins d’année 2017 à 2023 est déterminée à partir de l’ENIACRAMS alimenté par les données définitives de la CNAF. Pour les fins d’année 2013 à 2016, l’ENIACRAMS est alimenté par les données semi-définitives de la CNAF car les données définitives ne sont pas disponibles (voir annexe 1.3). Ces données peuvent avoir pour effet de créer des allers-retours factices dans les minima sociaux ; la proportion de sortie pendant un an seulement pourrait donc être surestimée, tandis que la proportion de périodes continues serait sous-estimée. Lecture > 26 % des bénéficiaires du RSA âgés de 35 à 64 ans au 31 décembre 2023 ont perçu continûment un minimum social (parmi le RSA [socle], l’ASS et l’AAH) depuis 2013 au moins. 33 % en ont perçu continûment un depuis leur première année de perception d’un minimum au cours de la période 2014-2023. 31 % ont connu deux périodes de perception distinctes, c’est-à-dire qu’entre 2013 et 2023, ils sont passés d’une situation où, pour la première fois depuis 2013, ils percevaient un minimum social à une situation où ils n’en ont plus perçu, puis à une nouvelle période de perception d’un minimum (période encore en cours fin 2023). 14 % ont connu deux périodes de perception distinctes, séparées seulement par une année d’absence dans les minima sociaux. En moyenne, les bénéficiaires du RSA ont eu 1,5 période de perception continue entre 2013 et 2023. Champ > France. Situations examinées au 31 décembre de chaque année. Seules les personnes âgées de 35 à 64 ans au 31 décembre 2023 ont été prises en compte, de sorte que les bénéficiaires suivis aient au moins 25 ans en 2013. Source > DREES, ENIACRAMS.
 
 <!-- p. 201 -->
-<!-- entete-page: 22 Les trajectoires passées des bénéficiaires de minima sociaux -->
 
 en cours de période (au plus tôt en 2014) et conti-nuent depuis (tableau 4). Parmi les allocataires de l’ASS, 31 % ont connu au moins deux périodes disjointes de perception entre fin 2013 et fin 2023 et 7 % au moins trois. Ces parts restent infé-rieures à celles des bénéficiaires du RSA. Les trajectoires passées varient selon l’âge de l’allocataire : le nombre de fins d’année où l’allo-cataire a perçu des minima sociaux et le nombre d’années d’ancienneté dans les minima, pour la dernière période de présence en continu, augmentent avec l’âge (tableau 5). De même,
 
@@ -6569,7 +6385,6 @@ la perception de la prime d’activité fin 2023 est corrélée au passé de ces
 ns : non significatif. 1. Pour le nombre moyen d’années de perception et d’ancienneté dans les minima selon la situation familiale, l’ensemble des minima sociaux ne comprend pas l’ASS car l’information est indisponible. Notes > L’ancienneté est définie comme le nombre d’années de présence continue dans les minima, appréciée chaque fin d’année précédant le 31 décembre 2023. Elle est, par exemple, de 1 an si le bénéficiaire fin 2023 percevait déjà un minimum fin 2022 mais pas fin 2021 (quel que soit le nombre de perceptions entre 2013 et 2020). La situation dans les minima sociaux pour les fins d’année 2017 à 2023 est déterminée à partir de l’ENIACRAMS alimenté par les données définitives de la CNAF. Pour les fins d’année 2013 à 2016, l’ENIACRAMS est alimenté par les données semi-définitives de la CNAF car les données définitives ne sont pas disponibles (voir annexe 1.3). Lecture > Les bénéficiaires du RSA âgés de 35 à 44 ans au 31 décembre 2023 ont perçu, en moyenne, 5,7 fois un minimum social en fin d’année entre 2013 et 2022 et leur dernière période de perception a commencé en moyenne il y a 4,1 ans. Champ > France. Situations examinées au 31 décembre de chaque année. Seules les personnes âgées de 35 à 64 ans au 31 décembre 2023 ont été prises en compte, de sorte que les bénéficiaires suivis aient au moins 25 ans en 2013. Source > DREES, ENIACRAMS.
 
 <!-- p. 202 -->
-<!-- entete-page: Les trajectoires passées des bénéficiaires de minima sociaux 22 -->
 
 de perception de cette allocation (voir fiche 24) qui nécessitent que les allocataires aient occupé une activité professionnelle relativement soutenue par le passé et, du moins pour ceux qui ont moins de 50 ans, épuisé leurs droits à l’assurance chômage. Par ailleurs, en raison de cette condition d’activité antérieure, une part relativement importante des sortants de l’ASS qui sont amenés à revenir dans les minima sociaux seront des bénéficiaires du RSA, mais plus de l’ASS. Cette situation réduit mécani-quement le nombre de passages antérieurs dans les minima des allocataires de l’ASS.
 
@@ -6584,7 +6399,6 @@ Les parcours les plus heurtés dans les minima sont ceux des bénéficiaires du 
 L’analyse détaillée, au 31 décembre 2023, des béné-ficiaires présents au moins une fois dans les minima sociaux de 2013 à 2022 permet d’apprécier la récurrence dans chaque dispositif (tableau 6).
 
 <!-- p. 203 -->
-<!-- entete-page: 22 Les trajectoires passées des bénéficiaires de minima sociaux -->
 
 La très grande majorité (93 %) des bénéficiaires d’un des minima d’insertion en a perçu un au cours des dix années précédentes. Ils ont le plus souvent perçu le même minimum social que celui dont ils bénéficient fin 2023. Cependant, un quart des allocataires de l’ASS et de l’AAH ont aussi perçu, au moins une fois, le RSA. Fin 2023, 91 % des bénéficiaires du RSA ont déjà perçu cette allocation au moins une fois entre 2013 et 2022, soit la quasi-totalité des 92 % de bénéficiaires du RSA ayant perçu par le passé au moins un minimum social. En revanche, peu ont bénéficié de l’ASS auparavant (7 %) et ils sont encore moins nombreux à avoir perçu l’AAH (1 %).
 
@@ -6623,7 +6437,6 @@ Fin 2023, parmi les allocataires de l’ASS, 79 % ont déjà perçu cette prest
 ##### Dispositifs et prestations
 
 <!-- p. 205 -->
-<!-- entete-page: 23 Le revenu de solidarité active (RSA) -->
 
 ### Le revenu de solidarité active (RSA) 23
 
@@ -6636,7 +6449,6 @@ Le revenu de solidarité active (RSA), entré en vigueur le 1er juin 2009 en Fra
 \1. Le RSA est entré en vigueur à Mayotte le 1er janvier 2012. 2. Depuis le 1er juillet 2025 pour le régime agricole. 3. Le préremplissage des déclarations vise à réduire les indus (sommes trop perçues par l’allocataire) et les rappels (sommes dues à l’allocataire). Les déclarations doivent ensuite être validées et, éventuellement, complétées par le demandeur. Auparavant, les ressources prises en compte concernaient les mois m-3 à m-1. 4. Pour ces prestations, jusqu’en 2016, le montant pris en compte pour calculer le montant de RSA versé chaque mois du trimestre de droit était celui du même mois. Depuis 2017 et la mise en place au 1er janvier des « effets figés », c’est le montant perçu lors du mois correspondant du trimestre de référence qui est pris en compte. 5. Auparavant, au cours des mois m-3, m-2 et m-1, désormais au cours des mois m-4, m-3 et m-2 (m étant le mois de la demande de RSA ou de la déclaration permettant le réexamen périodique du droit au RSA). 6. Plus précisément, s’ils sont éligibles au RSA majoré (voir infra), ce qui ne recouvre en réalité qu’une partie des parents isolés.
 
 <!-- p. 206 -->
-<!-- entete-page: Le revenu de solidarité active (RSA) 23 -->
 
 Le RSA, sous condition, peut être majoré (RSA majoré). Cette majoration est accordée tempo-rairement, sans condition d’âge, à un parent isolé assumant la charge d’un ou de plusieurs enfants ou à une femme enceinte isolée (ayant effectué la déclaration de grossesse et les examens préna-taux). Sont considérées comme isolées les per-sonnes veuves, divorcées, séparées ou célibataires, ne vivant pas en couple de manière notoire et permanente. Si les conditions de ressources et de parent (ou de futur parent) isolé sont remplies, la majoration est accordée jusqu’au troisième anni-versaire de l’enfant le plus jeune ou pour douze mois en l’absence d’enfant de moins de 3 ans. Depuis le 1er janvier 2025, les demandeurs du RSA sont automatiquement inscrits à France Travail dès le dépôt de leur demande d’allocation7.
 
@@ -6659,7 +6471,6 @@ Au 31 décembre 2023, 600 foyers bénéficient de ce dispositif en France. Apr�
 \7. Le conjoint de la personne qui émet la demande est également concerné par cette inscription automatique. Seules les personnes qui justifient d’une retraite à taux plein en sont exemptées. 8. Plus exactement, les aides au logement sont incluses dans les ressources dans la limite du forfait logement.
 
 <!-- p. 207 -->
-<!-- entete-page: 23 Le revenu de solidarité active (RSA) -->
 
 adopté en janvier 2013, des revalorisations de 2 % sont intervenues le 1er septembre de chaque année, de 2013 à 20179, en plus de l’indexation annuelle sur l’inflation. Le barème des montants forfaitaires et la majo-ration sont fixés au niveau national par décret. Le droit à l’allocation est réétudié tous les trois mois10 selon les ressources perçues par le foyer au cours des quatrième, troisième et deuxième mois précédant la demande de l’allocation ou la déclaration permettant le réexamen du droit à l’allocation11. Le RSA est versé par les caisses d’allocations familiales (CAF) et de la Mutualité sociale agricole (MSA). Le financement du RSA est assuré par les conseils départementaux (excepté à Mayotte,
 
@@ -6702,7 +6513,6 @@ Lecture > Une personne seule sans enfant et sans ressources initiales perçoit 
 \9. Plus exactement, la dernière revalorisation au 1er septembre 2017 était de 1,6 %. Au total, le RSA aura été revalorisé de 10 % entre 2013 et 2017 en plus de l’indexation annuelle sur l’inflation. 10. Sauf en présence de certains évènements (par exemple, une séparation ou la perte d’un emploi), qui amènent à réviser le montant de l’allocation sans attendre la fin des trois mois. 11. Depuis le 1er mars 2025 pour les allocataires relevant du régime général et depuis le 1er juillet 2025 pour ceux relevant du régime agricole, les ressources prises en compte portent sur les mois m-4 à m-2 et non plus sur les mois m-3 à m-1 (voir note 5). 12. Depuis le 1er janvier 2019 en Guyane et à Mayotte, depuis le 1er janvier 2020 à La Réunion. Par ailleurs, dans le cadre de l’expérimentation de recentralisation de l’instruction administrative, de la décision d’attribution et du financement du RSA, mise en place par la loi de finances pour 2022, l’État prend également en charge une partie du financement du RSA en Seine-Saint-Denis et dans les Pyrénées-Orientales, depuis le 1er janvier 2022, et en Ariège, depuis le 1er janvier 2023.
 
 <!-- p. 208 -->
-<!-- entete-page: Le revenu de solidarité active (RSA) 23 -->
 
 ou sociale. Cette orientation doit intervenir dans un délai de six semaines à compter de la réception par les services du conseil départe-mental de l’information relative soit à l’ouver-ture du droit au RSA, soit au transfert du droit au RSA dans leur département13. L’organisme chargé de l’accompagnement réalise un dia-gnostic global de la situation de la personne, puis conclut avec elle un « contrat d’engage-ment » qui définit leurs engagements respec-tifs14 et un plan d’action précisant les objectifs d’insertion sociale et professionnelle.
 
@@ -6808,7 +6618,6 @@ RMI : revenu minimum d’insertion. API : allocation de parent isolé. Note >
 \13. Passé ce délai, c’est France Travail qui procède à l’orientation. Par ailleurs, France Travail s’en charge directement si le conseil départemental lui en délègue la compétence. 14. Les engagements de l’organisme recouvrent les actions mises en œuvre en matière d’accompagnement et la désignation en son sein d’un référent unique chargé de l’accompagnement de la personne ; ceux de la personne recouvrent son assiduité et sa participation active aux actions.
 
 <!-- p. 209 -->
-<!-- entete-page: 23 Le revenu de solidarité active (RSA) -->
 
 97 % des bénéficiaires (allocataires et conjoints) du RSA, soit 2,0 millions de personnes, n’ont pas eu d’emploi ou ont perçu des revenus d’activité inférieurs à 500 euros en moyenne mensuelle durant les trois derniers mois et sont donc soumis aux droits et devoirs. 23 % des foyers allocataires du RSA bénéficient également de la prime d’ac-tivité. Le nombre d’allocataires qui ne perçoivent pas la prime d’activité continue de diminuer en 2023 (-2,1 %), quoique plus modérément qu’en 2022 (-4,0 %) et qu’en 2021 (-8,1 %). Alors qu’il aug-mentait chaque année depuis 2016, le nombre de ceux qui cumulent le RSA et la prime d’activité diminue en 2023 pour la première fois (-1,4 %). De 2009 à 2015, les effectifs du RSA n’ont cessé d’augmenter (+45,0 % entre fin 200815 et fin 2015), plus ou moins fortement. Ils ont ensuite diminué nettement en 2016 (-4,3 %), puis fai-blement en 2017 (-0,5 %), avant d’augmenter
 
@@ -6957,7 +6766,6 @@ Notes > Les taux d’entrée et de sortie de 2018 à 2023 sont calculés à par
 \15. Il s’agit des allocataires de l’API et du RMI fin 2008.
 
 <!-- p. 210 -->
-<!-- entete-page: Le revenu de solidarité active (RSA) 23 -->
 
 marché du travail entre fin 2013 et fin 2015, puis par son amélioration au cours de l’année 2016. Ainsi, entre fin 2013 et fin 2015, la croissance (en glissement annuel) du nombre de demandeurs d’emploi de catégorie A en France diminue, pas-sant de +5,5 % fin 2013 à +2,4 % fin 2015. Fin 2016, le nombre de demandeurs d’emploi baisse pour la première fois depuis 2007 (-2,8 %). En 2020, la forte hausse des effectifs passe à la fois par une baisse des sorties du RSA et par une hausse des entrées dans la prestation, les deux étant dues à la dégradation du marché du travail, conduisant en 2020 à un taux d’entrée dans le RSA nettement supérieur au taux de sortie (27 % contre 22 %). En 2021, l’amélioration de la situation économique conduit à une diminution des effectifs, via une baisse du taux d’entrée dans le RSA (-4 points) associée à une hausse du taux de sortie (+6 points) qui a dépassé le taux d’entrée dans la prestation (28 % contre 23 %). Des facteurs institutionnels ou de gestion admi-nistrative de la prestation peuvent aussi avoir des effets sur les effectifs. Les revalorisations du montant forfaitaire du RSA, intervenues entre septembre 2013 et septembre 2017 en plus de l’indexation annuelle sur l’inflation (voir infra), ont contribué à accroître les effectifs, une aug-mentation du plafond des ressources. En 2016, la mise en place de la prime d’activité au 1er jan-vier a contribué à la baisse des effectifs. En effet, une demande de prime d’activité n’engendre pas automatiquement un calcul des droits au RSA, alors qu’auparavant une demande de RSA valait à la fois pour le RSA socle et le RSA activité. Cela a engendré une forte baisse du nombre des entrées dans le RSA en provenance de la prime d’activité par rapport à celles venant du RSA activité dans le RSA socle16 (respectivement 36 000 personnes en moyenne trimestrielle en 2016 contre 59 600 en 2014 et 2015). Ce nombre d’entrées a ensuite augmenté : 49 400 au der-nier trimestre 2017, 60 400 au dernier trimestre 2018 et 76 000 au dernier trimestre 2019. Par ailleurs, la mise en place d’une nouvelle forme
 
@@ -6970,7 +6778,6 @@ Parmi les 1,85  million de foyers qui bénéfi-cient du RSA en France au 31 d�
 \16. Cette baisse va à rebours du fait que la prime d’activité touche un public beaucoup plus large que celui du RSA activité, tout en l’incluant. 17. En décembre 2017, 94 départements proposaient cette modalité de demande. 18. Cette ancienneté dans le RSA ne tient pas compte de la perception éventuelle du RSA activité avant 2016.
 
 <!-- p. 211 -->
-<!-- entete-page: 23 Le revenu de solidarité active (RSA) -->
 
 30 % des bénéficiaires du RSA non majoré fin 2022 ne le sont plus fin 2023 (graphique 2). Ce taux de sortie du dispositif diminue légèrement en 2017 et 2018 (-2 points de pourcentage entre 2016 et 2018), puis connaît une faible hausse en 2019 et décroît en 2020 en raison de la crise (-3 points). En 2021, il remonte très nettement (+6 points) et se maintient au même niveau en 2022 et 2023. Le taux d’entrée augmente de
 
@@ -7019,7 +6826,6 @@ nc : non concerné. 1. La répartition par sexe, la répartition selon l’anci
 \19. Environ deux tiers de cette hausse sont portés par celle de la part des bénéficiaires du RSA non majoré en fin d’année n percevant la prime d’activité en fin d’année n-1 mais pas de minima sociaux à cette date-là.
 
 <!-- p. 212 -->
-<!-- entete-page: Le revenu de solidarité active (RSA) 23 -->
 
 du RSA en France et 0,5 % de la population âgée de 15 à 69 ans. En tenant compte des per-sonnes à charge, 676 900 personnes sont cou-vertes par le RSA majoré fin 2023, soit 1,0 % de la population. La quasi-totalité des allocataires du RSA majoré sont des femmes (96  %). Trois femmes sur cinq ont plus d’un enfant à charge. En raison du public ciblé (des parents isolés d’enfants de moins de 3 ans et des parents isolés depuis peu) et de l’absence de condition d’âge, le RSA majoré compte davantage de jeunes que le RSA non majoré : 22 % des bénéficiaires ont moins de 25 ans. Confrontés à certaines difficultés, notamment l’absence ou le coût élevé d’un mode d’accueil pour leur(s) enfant(s), les bénéficiaires du RSA majoré sont plus éloignés du marché du tra-vail. Seulement 36 % d’entre eux sont inscrits à France Travail, contre 44 % des bénéficiaires du RSA non majoré. Le RSA majoré étant accordé de manière temporaire, les taux d’entrée et de sortie des bénéficiaires dans le dispositif sont très élevés (respectivement 51 % et 52 % en 2023) [graphique 2].
 
@@ -7048,7 +6854,6 @@ Fin 2023, les allocataires du RSA représentent 4,0 % de la population âgée d
 \20. Le nombre d’allocataires est rapporté à la population âgée de 15 à 69 ans. 21. Il s’agit du taux de chômage localisé au quatrième trimestre 2023. La corrélation est aussi très élevée avec le taux de pauvreté monétaire à 60 % du niveau de vie médian. En France métropolitaine, elle s’établit à 0,81.
 
 <!-- p. 213 -->
-<!-- entete-page: 24 L’allocation de solidarité spécifique (ASS) L’allocation de solidarité -->
 
 ### spécifique (ASS) 24
 
@@ -7067,7 +6872,6 @@ Au 1er avril 2025, le plafond des ressources mensuelles pour bénéficier de l�
 \1. Au 1er janvier 2024, Pôle emploi est devenu France Travail. 2. Calculé sur un mois moyen (365 jours/12).
 
 <!-- p. 214 -->
-<!-- entete-page: L’allocation de solidarité spécifique (ASS) 24 -->
 
 ###### Trois allocataires sur cinq sont âgés de 50 ans ou plus
 
@@ -7114,7 +6918,6 @@ Note > Le montant de l’ASS est calculé sur un mois moyen (365 jours/12). Lec
 \3. Décret n° 96-1118 du 20 décembre 1996.
 
 <!-- p. 215 -->
-<!-- entete-page: 24 L’allocation de solidarité spécifique (ASS) -->
 
 À l’inverse, la réforme de l’assurance chômage en 2003, en raccourcissant la durée de la filière longue d’indemnisation, a favorisé la remontée des effectifs en 2005. En 2009, après trois années consécutives de baisse, le nombre d’allocataires est reparti net-tement à la hausse (+7,5 %) en raison de la crise économique de 2008 et 2009. En 2010 et en 2011, cette progression est moindre (respecti-vement +2,0 % et +3,8 %), après la relative amé-lioration du marché du travail. Le retournement conjoncturel constaté à partir de mi-2011 et la hausse consécutive du chômage, notamment de longue durée, ont contribué à la forte aug-mentation du nombre d’allocataires en 2012
 
@@ -7157,7 +6960,6 @@ et  2013 (+10,8  % en moyenne annuelle). En France métropolitaine, le nombre 
 nd : non disponible. 1. Pour les allocataires de l’ASS, estimation de France Travail. Pour l’ensemble de la population, estimation hors ménages complexes. 2. Au 1er janvier 2024, Pôle emploi est devenu France Travail. Champ > France ; ensemble de la population : personnes vivant en logement ordinaire en France (hors Mayotte). Sources > France Travail ; DREES, ENIACRAMS, pour l’ancienneté dans le dispositif et d’inscription à France Travail (ces anciennetés sont calculées sur le champ des personnes âgées de 16 ans ou plus au 31 décembre 2023) ; Insee, enquête Emploi 2023, pour les caractéristiques de l’ensemble de la population.
 
 <!-- p. 216 -->
-<!-- entete-page: L’allocation de solidarité spécifique (ASS) 24 -->
 
 chômage et à leur montée en charge jusqu’en 2018. Ce dispositif permettait4 de prolonger la période pendant laquelle un demandeur d’em-ploi était couvert par l’assurance chômage et donc de repousser l’entrée dans l’ASS. Le nombre d’allocataires de l’assurance chômage arrivant en fin de droit chaque trimestre, parmi lesquels une partie est éligible à l’ASS, a ainsi fortement décliné au dernier trimestre 2014 (-21 % en glissement annuel)5. Il est resté jusqu’à la fin 2018 à un niveau très inférieur aux effec-tifs arrivant en fin de droit avant octobre 2014, contribuant ainsi à maintenir les entrées dans l’ASS à un niveau faible. Le taux d’entrée dans l’ASS a ainsi diminué de 3,3 points en 2014 et de 5,0 points en 2015 (graphique 2). Les entrées ont continué à diminuer en 2016, quoiqu’à un rythme moindre, alors que les sorties ont très légèrement augmenté : les courbes se sont ainsi croisées, ce qui explique la diminution des effectifs d’allocataires de l’ASS en 2016. La forte baisse des effectifs en 2017 et 2018 résulte à nouveau d’une baisse du
 
@@ -7276,7 +7078,6 @@ Champ > Effectifs en France, au 31 décembre de chaque année. Sources > Fran
 \4. Depuis le 1er novembre 2019, pour recharger ses droits à l’assurance chômage, le demandeur d’emploi doit avoir travaillé au minimum six mois (entre le 1er août 2020 et le 30 novembre 2021, cette durée était transitoirement de quatre mois, en raison de la crise sanitaire). Auparavant, un mois suffisait. 5. Source : Unédic (2019).
 
 <!-- p. 217 -->
-<!-- entete-page: 24 L’allocation de solidarité spécifique (ASS) -->
 
 ses droits à l’assurance chômage depuis le 1er novembre 20196. En 2020, le taux de sortie a nettement diminué (-5,0 points) – il s’agit de la plus forte baisse observée depuis 2011 – tandis que le taux d’en-trée a légèrement augmenté (+1,2 point). Pour la première fois depuis 2014, le taux d’entrée dans l’ASS dépasse le taux de sortie, ce qui explique la légère hausse des effectifs d’alloca-taires fin 2020. La dégradation de la situation du marché du travail sous l’effet de la crise sani-taire au cours de l’année 2020 a contribué à limiter les sorties de la prestation et à augmen-ter les entrées de personnes en fin de droits à l’assurance chômage, ces dernières ayant eu moins d’opportunités pour travailler et rechar-ger leurs droits. Par ailleurs, des mesures de prolongation des droits à l’allocation chômage ont été prises du 1er mars au 31 mai 2020, puis
 
@@ -7323,7 +7124,6 @@ Note > Pour la définition des taux d’entrée et de sortie, voir annexe 1.2. 
 \6. Voir note 4. 7. Pour limiter les conséquences du deuxième confinement, qui a eu lieu du 30 octobre au 15 décembre 2020 inclus, le versement de l’ASS et de l’allocation d’assurance chômage aux bénéficiaires arrivant en fin de droits entre le 30 octobre 2020 et le 30 juin 2021 a été prolongé jusqu’au 30 juin 2021. Des mesures similaires avaient déjà été prises lors du confinement du printemps 2020. 8. Toutefois, les personnes qui n’ont pas procédé à l’actualisation mensuelle de leur situation auprès de France Travail ou dont l’actualisation les a amenées à déclarer des évènements qui les rendaient inéligibles ont continué à sortir de l’ASS. 9. Décret n° 2021-346 du 30 mars 2021 portant diverses mesures relatives au régime d’assurance chômage. Depuis le 1er décembre 2021, la condition d’affiliation minimale est rétablie à six mois.
 
 <!-- p. 218 -->
-<!-- entete-page: L’allocation de solidarité spécifique (ASS) 24 -->
 
 entre fin décembre 2020 et fin décembre 2021. La hausse du taux de sortie est due à l’amélio-ration de la situation du marché du travail en 2021, illustrée notamment par le recul, entre fin 2020 et fin 2021, du nombre de demandeurs d’emploi inscrits à France Travail depuis un an ou plus et tenus de chercher un emploi. La fin de la mesure de prolongation des droits à l’ASS au 30 juin 2021 y a aussi contribué. La fin, à la même date, de la mesure de prolongation des droits à l’assurance chômage a, quant à elle, contribué à la hausse du taux d’entrée en 2021, du fait des bascules (dans l’immédiat10 et durant les mois qui ont suivi) de l’assurance chômage vers l’ASS. Il est aussi possible que la réforme des droits rechargeables de 2019 ait un effet sur la hausse du taux d’entrée en 2021, le plein effet de la réforme n’ayant peut-être pas été atteint en 2020 en raison de la crise et des différentes mesures compensatoires qui ont été prises. En 2022, le taux de sortie de l’ASS a continué d’augmenter (+2,4 points), bien qu’à un rythme plus faible qu’en 2021, et a atteint son plus haut niveau depuis 2011. Il a dépassé de nouveau net-tement le taux d’entrée dans l’allocation – qui stagnait par rapport à 2021 –, expliquant la forte baisse des effectifs de l’ASS entre fin décembre 2021 et fin décembre 2022. Comme en 2021, la hausse du taux de sortie peut s’expliquer par l’amélioration de la situation du marché du tra-vail en 2022, illustrée notamment par le net recul du nombre de demandeurs d’emploi inscrits à France Travail depuis un an ou plus et tenus de chercher un emploi (-13,5 % entre le 4e trimestre 2021 et le 4e trimestre 2022). La modification en octobre 2021 de la formule de calcul de l’al-location d’assurance chômage, qui a conduit à
 
@@ -7336,7 +7136,6 @@ Fin 2023, les allocataires de l’ASS représentent 0,6 % de la population âg�
 \10. Les effectifs de l’ASS sont ainsi passés de 305 000 en juin 2021 à 362 000 en juillet 2021. 11. Voir Unédic (2023, février).
 
 <!-- p. 219 -->
-<!-- entete-page: 24 L’allocation de solidarité spécifique (ASS) -->
 
 ###### Pour en savoir plus
 
@@ -7365,7 +7164,6 @@ Fin 2023, les allocataires de l’ASS représentent 0,6 % de la population âg�
 ###### > Unédic (2019, octobre). Suivi de la convention d’assurance chômage 2014 : indicateurs au 1er trimestre 2019.
 
 <!-- p. 220 -->
-<!-- entete-page: L’allocation pour demandeur L’allocation pour demandeur d’asile (ADA) 25 -->
 
 25
 
@@ -7384,7 +7182,6 @@ Le montant de l’ADA correspond à la différence entre un montant forfaitaire 
 \1. Le bénéfice du régime de la protection temporaire est ouvert aux étrangers selon les modalités déterminées par la décision du Conseil de l’Union européenne mentionnée à l’article 5 de la directive 2001/55/CE du Conseil du 20 juillet 2001. Ce dispositif exceptionnel a été activé pour la première fois par la décision du Conseil de l’Union européenne du 4 mars 2022. Cette dernière concerne essentiellement les ressortissants ukrainiens résidant en Ukraine avant le 24 février 2022. La protection temporaire donne droit en France à une autorisation provisoire de séjour de six mois, renouvelable dans la limite d’une durée totale de trois ans au maximum. 2. Le montant forfaitaire pour une personne seule sans enfant est plus faible en Guyane et à Saint-Martin (3,80 euros par jour). Le surcroît par personne supplémentaire dans le foyer y est en revanche le même que dans le reste du territoire national (+3,40 euros par jour). Cependant, le supplément pour les personnes ayant accepté l’offre de prise en charge mais n’ayant pas accès gratuitement à un hébergement ou à un logement y est plus faible (4,70 euros par jour). 3. Calculé sur un mois moyen (365 jours/12).
 
 <!-- p. 221 -->
-<!-- entete-page: 25 L’allocation pour demandeur d’asile (ADA) -->
 
 une personne seule sans enfant) lorsque le demandeur de l’ADA a accepté l’offre de prise en charge et exprimé un besoin d’hébergement mais n’a pas accès gratuitement à un hébergement ou à un logement à quelque titre que ce soit. Pour les demandeurs d’asile, la fin du versement de l’ADA dépend de la situation du demandeur et du résultat de sa demande (tableau 1). L’ADA est ainsi versée jusqu’à la fin du mois qui suit celui de la notification de la décision pour les personnes qui obtiennent la qualité de réfugié
 
@@ -7427,7 +7224,6 @@ Notes > Barème applicable en France, à l’exception de la Guyane et de Saint
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: L’allocation pour demandeur d’asile (ADA) 25 -->
 
 ###### Un nombre d’allocataires similaire à celui d’avant la crise sanitaire du Covid-19
 
@@ -7482,7 +7278,6 @@ Champ > Effectifs en France, au 31 décembre de chaque année. Source > Ofii.
 \4. Il existe deux sources sur les demandes d’asile en première instance : le système d’information interne de l’Ofpra et le système d’information sur l’asile (SI-Asile) du ministère de l’Intérieur qui fournit, depuis 2018, des données sur les demandes d’asile formulées auprès des guichets uniques de demandes d’asile (Guda). Les données de l’Ofpra ne couvrent pas le même champ que celles du SI-Asile : elles comptabilisent les demandes d’asile formulées en rétention ou dans le cadre du programme de réinstallation des réfugiés, conduit en lien avec le Haut Commissariat des Nations unies pour les réfugiés, mais elles ne prennent pas en compte les demandes d’asile sous procédure Dublin (voir annexe 3) – qui peuvent aussi ouvrir droit à l’ADA –, sauf lorsqu’elles n’ont pas fait l’objet d’un transfert dans les délais réglementaires – dans ce cas, elles sont requalifiées en procédure normale ou accélérée et instruites par l’Ofpra. D’après le SI-Asile, les demandes d’asile identifiées sous procédure Dublin représentent en moyenne 23 % des premières demandes d’asile formulées une année donnée auprès d’un Guda entre 2018 et 2023 (si une demande d’asile sous procédure Dublin formulée en Guda une année donnée est requalifiée en procédure normale ou accélérée au cours de cette même année, elle n’est plus ici considérée comme une demande sous procédure Dublin). 5. Les effectifs de demandes d’asile mentionnés dans le corps de cette section concernent tous uniquement les demandes enregistrées auprès de l’Ofpra. 6. Les frontières extérieures de l’Union européenne ont été fermées entre le 17 mars 2020 et le 1er juillet 2020, limitant de fait les flux migratoires. 7. Toutefois, une permanence physique a été maintenue à l’Ofpra lors de ce confinement afin d’assurer l’introduction des demandes d’asile et de garantir ainsi l’accès à l’ADA des demandeurs d’asile, en procédure normale ou en procédure accélérée, qui avaient pu auparavant faire enregistrer leur demande. De plus, le délai d’introduction des demandes d’asile auprès de l’Ofpra, fixé normalement à 21 jours, a été repoussé jusqu’au 23 juin 2020.
 
 <!-- p. 223 -->
-<!-- entete-page: 25 L’allocation pour demandeur d’asile (ADA) -->
 
 la protection temporaire (65 800 fin 2022), alors qu’il n’y avait aucun bénéficiaire de cette protec-tion les années précédentes8. En 2023, le nombre d’allocataires recommence à décroître (-6,6 % par rapport à 2022), pour retrouver un niveau similaire à celui d’avant la crise sanitaire du Covid-19 (107 000 contre 108 200 fin 2019). Par rapport à 2022, cette diminution est portée par la baisse des effectifs d’allocataires de l’ADA bénéficiaires de la protection temporaire. Ainsi, parmi les allocataires de l’ADA, alors que le nombre de foyers en demande d’asile augmente légèrement entre décembre 2022 et décembre 2023 (+1,9 %), celui de bénéficiaires de la protec-tion temporaire diminue de 20,2 %. Cette baisse est bien plus forte que celle du nombre de béné-ficiaires de la protection temporaire (couverts ou non par l’ADA), passé de 65 800 fin 2022 à 62 400 fin 2023. Fin 2023, en tenant compte des conjoints et des enfants, 163 300 personnes sont couvertes par l’ADA, soit une baisse de 10 % par rapport à l’an-née précédente. La présence importante depuis 2022 de bénéficiaires de la protection tempo-raire parmi les allocataires de l’ADA a entraîné une baisse de la part des personnes seules parmi les foyers bénéficiaires : en moyenne de 82 % en fin d’année entre 2016 et 2021, elle est passée à
 
@@ -7513,7 +7308,6 @@ Fin 2023, les allocataires de l’ADA représentent 0,3 % de la population âg�
 \8. Fin 2022, les bénéficiaires de la protection temporaire représentaient 39 % du nombre d’allocataires de l’ADA. Fin 2023, ils en représentent 33 %.
 
 <!-- p. 224 -->
-<!-- entete-page: L’allocation pour demandeur d’asile (ADA) 25 -->
 
 ###### Pour en savoir plus
 
@@ -7534,7 +7328,6 @@ Fin 2023, les allocataires de l’ADA représentent 0,3 % de la population âg�
 ###### > Office français de protection des réfugiés et apatrides (Ofpra) (2023, juillet). À l’écoute du monde. Rapport d’activité 2022.
 
 <!-- p. 225 -->
-<!-- entete-page: 26 L’allocation aux adultes handicapés (AAH) L’allocation aux adultes handicapés -->
 
 ### (AAH) 26
 
@@ -7547,7 +7340,6 @@ Créée en 1975, l’allocation aux adultes handi-capés (AAH) est destinée à 
 \1. La condition d’âge peut être avancée à 16 ans si l’allocataire n’est plus à charge, au sens des prestations familiales. 2. Depuis le 1er janvier 2017, les allocataires de l’AAH dont le taux d’incapacité est d’au moins 80 % et qui atteignent l’âge légal de départ à la retraite pour inaptitude ne sont plus obligés de demander en priorité l’allocation de solidarité aux personnes âgées (Aspa) [voir fiche 28]. Auparavant, l’AAH était subsidiaire à l’avantage vieillesse (pensions de retraite et minimum vieillesse). Par ailleurs, à partir du 1er décembre 2024, les allocataires de l’AAH ayant un taux d’incapacité d’au moins 80 % qui, lorsqu’ils atteignent l’âge légal de départ à la retraite pour inaptitude, exercent une activité professionnelle et décident de la prolonger ne sont plus obligés de liquider leur pension de retraite, tant qu’ils exercent une activité professionnelle et au plus tard jusqu’à l’âge d’obtention automatique de la retraite à taux plein (67 ans). 3. La restriction est substantielle lorsque le demandeur rencontre des difficultés importantes d’accès à l’emploi ne pouvant être compensées, notamment par des mesures d’aménagement du poste de travail. La restriction est durable dès lors qu’elle est d’une durée prévisible d’au moins un an à partir du dépôt de la demande d’AAH. 4. Décret n° 2018-1222 du 24 décembre 2018 portant diverses mesures de simplification dans le champ du handicap. 5. Contrairement à l’âge minimum légal de départ à la retraite, qui est passé de 62 à 64 ans à la suite de la réforme des retraites de 2023, l’âge de départ à la retraite pour inaptitude n’est pas affecté par cette réforme et reste égal à 62 ans.
 
 <!-- p. 226 -->
-<!-- entete-page: L’allocation aux adultes handicapés (AAH) 26 -->
 
 aux personnes de nationalité étrangère si elles résident en France et sont en situation régulière. L’AAH est versée par les caisses d’allocations familiales (CAF) et de la Mutualité sociale agri-cole (MSA).
 
@@ -7560,7 +7352,6 @@ Pour les autres, l’évaluation reste annuelle (fon-dée sur les ressources de 
 \6. Sauf, cas très peu fréquent, où, en couple, elle continue de bénéficier du mode de calcul « conjugalisé » (voir infra). 7. En application de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat, qui entérine la déconjugalisation de l’AAH, et du décret n° 2022-1694 du 28 décembre 2022 relatif à la déconjugalisation de l’AAH. 8. Pour les personnes restant avec le mode de calcul conjugalisé, le plafond des ressources mensuelles pour un couple sans enfant est de 1 870,31 euros. Ce plafond est majoré de la moitié du plafond destiné à une personne seule sans enfant (516,66 euros) par enfant à charge. Les ressources prises en compte sont celles de l’allocataire et de son conjoint. Un abattement forfaitaire s’applique aux revenus du conjoint, dont le montant augmente avec le nombre d’enfants. D’autres mécanismes d’abattement peuvent être mis en œuvre. 9. Le milieu ordinaire de travail est ouvert à ceux qui sont reconnus comme travailleurs handicapés. Pour favoriser leur insertion professionnelle ou leur maintien dans l’emploi, les employeurs doivent prendre des mesures adaptées à leur handicap. 10. Les ressources sont également évaluées tous les trimestres pour les personnes travaillant uniquement en Esat, si elles y débutent après une activité en milieu ordinaire. 11. Pour les personnes en couple conservant le mode de calcul conjugalisé, il s’agit de la différence entre le plafond correspondant à la situation familiale du foyer (un couple, avec ou sans enfant) et les ressources de l’allocataire et de son conjoint.
 
 <!-- p. 227 -->
-<!-- entete-page: 26 L’allocation aux adultes handicapés (AAH) -->
 
 pour un couple sans enfant, par rapport au pla-fond pour une personne seule sans enfant, a diminué lors de chacune de ces revalorisations : il est passé de 2 à 1,89 au 1er novembre 2018, puis à 1,81 au 1er novembre 2019. Sous certaines conditions12, pour les allocataires dont le taux d’incapacité est au moins égal à 80 %, une majoration pour la vie autonome (104,77 euros par mois) ou un complément de ressources (179,31 euros par mois) est versé en supplément. Il n’est pas possible de cumuler ces deux compléments. Le complément de res-sources a été supprimé à partir du 1er décembre 2019. Toutefois, les personnes qui avaient des droits ouverts au complément de ressources à cette date peuvent continuer à en bénéficier, si elles remplissent les conditions d’éligibilité, pen-dant une durée maximale de dix ans.
 
@@ -7613,7 +7404,6 @@ Note > L’abattement « 80/40 » présenté dans ce schéma ne s’applique 
 \12. Pour les deux compléments, il faut percevoir l’AAH à taux plein ou en complément d’un avantage vieillesse ou d’invalidité ou d’une rente d’accident du travail, ne pas percevoir de revenu d’activité et avoir un logement indépendant. Pour la majoration pour la vie autonome, il est en outre nécessaire de percevoir une aide au logement (voir fiche 34) alors que, pour le complément de ressources, une capacité de travail inférieure à 5 % du fait du handicap est indispensable.
 
 <!-- p. 228 -->
-<!-- entete-page: L’allocation aux adultes handicapés (AAH) 26 -->
 
 celui des allocataires dont le taux d’incapacité est supérieur ou égal à 80 %. Ces derniers sont plus âgés que les autres allocataires (26 % ont 60 ans ou plus, contre 8 % pour les autres allo-cataires) parce qu’ils peuvent, contrairement aux autres allocataires, continuer à percevoir l’AAH après l’âge légal de départ à la retraite pour inaptitude (62 ans). Ils sont aussi plus souvent seuls et sans enfant (76 %, contre 67 % pour les autres allocataires). Un tiers des allocataires avec une incapacité de 80 % ou plus perçoivent l’un des deux compléments. 11 % des allocataires de l’AAH sont inscrits à France Travail fin 2023.
 
@@ -7657,7 +7447,6 @@ celui des allocataires dont le taux d’incapacité est supérieur ou égal à 8
 \1. Dans l’ensemble de la population, la répartition par situation familiale a été calculée sans tenir compte des ménages complexes. 2. Dont 300 allocataires avec un taux d’incapacité inconnu. Champ > France ; ensemble de la population : personnes vivant en logement ordinaire en France (hors Mayotte). Sources > CNAF et MSA pour les effectifs ; CNAF pour les répartitions (97 % des allocataires de l’AAH relèvent des CAF) ; Insee, enquête Emploi 2023, pour les caractéristiques de l’ensemble de la population ; DREES, ENIACRAMS, pour le taux d’inscription à France Travail.
 
 <!-- p. 229 -->
-<!-- entete-page: 26 L’allocation aux adultes handicapés (AAH) -->
 
 de l’AAH en couple. Cela peut s’expliquer par deux mesures : la mise en place, en janvier 2022, d’un abattement forfaitaire applicable aux revenus du conjoint de l’allocataire (plus favo-rable que l’abattement proportionnel appliqué jusqu’alors), puis la « déconjugalisation » de l’AAH depuis octobre 2023. Le taux d’entrée est plus élevé pour les allocataires dont le taux d’in-capacité est compris entre 50 % et 79 % (15 % en 2023) que pour ceux dont le taux est supérieur ou égal à 80 % (7 %). De même, le taux de sortie, c’est-à-dire la part des allocataires de l’AAH en une fin d’année qui ne le sont plus la fin d’année suivante, est plus important parmi ceux qui ont un taux d’inca-pacité compris entre 50 % et 79 % (9 % contre 6 %, hors allocataires âgés de 64 ans ou plus fin
 
@@ -7822,7 +7611,6 @@ Notes > Pour la définition des taux d’entrée et de sortie, voir annexe 1.2.
 \13. Environ 25 % des sorties correspondent au décès de l’allocataire (voir fiche 21). 14. Décret n° 2015-387 du 3 avril 2015 relatif à la durée d’attribution de l’AAH pour les personnes handicapées.
 
 <!-- p. 230 -->
-<!-- entete-page: L’allocation aux adultes handicapés (AAH) 26 -->
 
 depuis 2011. Les taux de croissance en 2020 (+1,3 %) et 2021 (+1,2 %) étaient, quant à eux, les plus faibles taux de croissance annuels depuis 2007, bien moindres qu’en 2017 (+3,0 %), 2018 (+2,7 %) et 2019 (+2,3 %). Depuis la création de l’AAH, le nombre d’allo-cataires n’a cessé de progresser. Entre 1987 et 2005, le rythme de croissance des effectifs, de 2,8 % par an en moyenne, s’explique en partie par l’augmentation de la population âgée de 45 à 60 ans (génération du baby-boom), le risque de handicap augmentant avec l’âge. Cette hausse reflète aussi celle de l’espérance de vie des per-sonnes handicapées. Entre fin 2007 et fin 2012, la progression du nombre d’allocataires a été plus soutenue (+4,2 % par an en moyenne). Cette plus forte croissance est liée, pour une grande part, aux changements institutionnels intervenus : allè-gement des conditions d’accès à l’allocation et, surtout, revalorisations successives du barème dans le cadre de l’augmentation de 25 % (en euros courants) du montant maximal
 
@@ -7933,7 +7721,6 @@ Note > Il y a une rupture de série en 2016. Cette année-là, les données sem
 \15. Bien que les effectifs en données définitives de la CNAF soient disponibles depuis 2016, le calcul est mené en utilisant les données semi-définitives de 2018 par souci d’homogénéité (voir annexe 1.3). 16. Pour les personnes en couple, cet effet a été en partie contrebalancé par la baisse du ratio entre le plafond de ressources pour un couple sans enfant et celui pour une personne seule sans enfant.
 
 <!-- p. 231 -->
-<!-- entete-page: 26 L’allocation aux adultes handicapés (AAH) -->
 
 d’attribution de l’AAH pour les personnes dont le taux d’incapacité est compris entre 50 % et 79 % (voir supra) exerce une influence directe sur l’augmentation de leurs effectifs depuis 2017. En 2020, la baisse de la croissance des effectifs (+1,3 % contre +2,3 % en 2019) est principalement due à la hausse du taux de sortie de l’AAH tous âges confondus (7,4 % en 2019, 8,1 % en 2020). Cette augmentation concerne uniquement les allocataires de 62 ans ou plus, dont le taux de sor-tie est passé de 14,7 % en 2019 à 23,9 % en 2020, alors que celui des allocataires de 16 à 61 ans est resté stable (6,8 % en 2019, contre 6,7 % en 2020). La hausse du taux de sortie des allocataires de 62 ans ou plus en 2020 est due au fait que, de janvier 2020 à mars 2022, le montant du mini-mum vieillesse a été supérieur au montant maxi-mal de l’AAH. Les bénéficiaires qui avaient droit à une AAH différentielle fin 2019, en complé-ment de leur minimum vieillesse, l’ont donc nor-malement perdue en 2020, du moins ceux qui n’ont pas d’autres ressources potentielles que leur pension de retraite, le minimum vieillesse et l’AAH. La baisse de la croissance des effec-tifs en 2020 découle aussi, dans une moindre mesure, de la diminution du taux d’entrée tous âges confondus (9,6 % en 2019, contre 9,2 % en 2020). Cette baisse du taux d’entrée peut s’ex-pliquer en partie par la diminution du nombre de décisions et d’avis rendus par les maisons départementales des personnes handicapées (MDPH)17 en 2020, probablement due aux effets de la crise sanitaire et à l’allongement des durées d’attribution des droits et des prestations. En 2022, l’augmentation du taux de croissance (+3,4 % contre +1,2 % en 2021) peut s’expliquer par la mise en œuvre, à partir de janvier 2022, d’un abattement forfaitaire18 applicable aux revenus du conjoint de l’allocataire pris en compte pour le calcul de l’AAH et par la revalori-sation exceptionnelle et anticipée du barème de la prestation en juillet 2022.
 
@@ -7942,7 +7729,6 @@ En 2023, les effectifs de l’AAH augmentent à nouveau nettement (+4,5 %) et m
 \17. Source : CNSA, baromètre des MDPH (indicateur d’intensité de l’activité des MDPH). L’évolution concerne l’ensemble des décisions et avis des MDPH et ne peut, dans les données disponibles, être restreinte à ceux relevant de l’AAH. 18. Cet abattement a été calibré pour être plus généreux que l’abattement proportionnel de 20 % qu’il a remplacé. 19. En tenant compte des personnes entrées dans la prestation en novembre et en décembre 2023 grâce à cette réforme, la déconjugalisation de l’AAH contribue à environ 40 % de la hausse du nombre d’allocataires entre fin 2022 et fin 2023.
 
 <!-- p. 232 -->
-<!-- entete-page: L’allocation aux adultes handicapés (AAH) 26 -->
 
 ###### En tenant compte des conjoints et des enfants à charge, 1,99 million de personnes sont couvertes par l’AAH fin 2023, soit 2,9 % de la population.
 
@@ -7975,7 +7761,6 @@ Cette part est plus importante dans les dépar-tements ruraux ou semi-urbains, n
 ###### > Mordier, B. (2013, décembre). L’allocation aux adultes handicapés attribuée dans les départements. DREES, Dossiers Solidarité et Santé, 49.
 
 <!-- p. 233 -->
-<!-- entete-page: 27 L’allocation supplémentaire d’invalidité (ASI) L’allocation supplémentaire -->
 
 ### 27 d’invalidité (ASI)
 
@@ -7992,7 +7777,6 @@ L’ASI a fait l’objet d’une profonde refonte de son mode de calcul au 1er a
 \1. L’ASI existe en France métropolitaine, dans les DROM (hors Mayotte) ainsi qu’à Saint-Barthélemy et à Saint-Martin. 2. Contrairement à l’âge minimum légal de départ à la retraite, qui passe de 62 à 64 ans à la suite de la réforme des retraites de 2023, l’âge de départ à la retraite pour inaptitude n’est pas affecté par cette réforme et reste à 62 ans. 3. Voir article L. 341-16 du Code de la Sécurité sociale. 4. Décret n° 2020-1798 du 29 décembre 2020 relatif au transfert du financement de l’allocation supplémentaire d’invalidité à l’Assurance maladie. 5. Dans le cas d’un couple d’allocataires de l’ASI, chacun reçoit la moitié de cette différence. 6. Décret n° 2020-1251 du 13 octobre 2020 portant modification du mode de calcul et revalorisation de l’allocation supplémentaire d’invalidité. Les évolutions portées par ce décret ont été appliquées rétroactivement à partir du 1er avril 2020.
 
 <!-- p. 234 -->
-<!-- entete-page: L’allocation supplémentaire d’invalidité (ASI) 27 -->
 
 seule reçoit ainsi une allocation d’un montant qui, additionné à ses ressources initiales (dont sa pension d’invalidité), lui permet d’atteindre 914,85 euros de ressources mensuelles (schéma 1). Le montant minimal d’une pension d’invalidité étant de 335,29 euros par mois au 1er avril 2025, une personne seule bénéficiaire d’une pension d’invalidité perçoit au plus 579,56 euros d’ASI par mois. Pour un allocataire en couple dont le conjoint ne perçoit pas l’ASI7, le montant d’al-location est égal à 579,56 euros par mois, tant que les ressources mensuelles du couple sont inférieures à 1 021,44 euros. Au-delà, et dans la limite du plafond des ressources, le montant d’allocation est égal à la différence entre le plafond des ressources et le montant des res-sources initiales. Depuis le 1er janvier 2015, il est possible de cumuler la totalité de l’ASI avec des revenus professionnels jusqu’à un certain montant  :
 
@@ -8035,7 +7819,6 @@ Note > Le montant minimal d’une pension d’invalidité étant de 335,29 eur
 \7. Si le conjoint est allocataire de l’Aspa ou de l’ASV, le calcul du montant de l’ASI est particulier. 8. Décret n° 2014-1568 du 22 décembre 2014 relatif à la prise en compte des revenus tirés de l’exercice d’une activité professionnelle dans l’appréciation des ressources pour la détermination des droits au titre de l’allocation de solidarité aux personnes âgées (Aspa). 9. Par ailleurs, les allocataires de l’ASI peuvent recevoir une AAH dite « différentielle » : les personnes dans ce cas perçoivent au total le même montant que si elles ne percevaient que l’AAH. Fin 2017, 85 % des allocataires de l’ASI percevaient une AAH différentielle.
 
 <!-- p. 235 -->
-<!-- entete-page: 27 L’allocation supplémentaire d’invalidité (ASI) -->
 
 ###### À compter du 1er janvier 2020, la Sécurité sociale ne récupère plus les montants versés10 (y compris ceux versés avant le 1er janvier 2020).
 
@@ -8076,7 +7859,6 @@ Note > Le montant minimal d’une pension d’invalidité étant de 335,29 eur
 \10. Article 270 de la loi de finances pour 2020. 11. Avant 2020, la ventilation par âge est calculée sur le champ des allocataires au moins une fois dans l’année.
 
 <!-- p. 236 -->
-<!-- entete-page: L’allocation supplémentaire d’invalidité (ASI) 27 -->
 
 Depuis sa création, le nombre d’allocataires en France métropolitaine a augmenté régu-lièrement jusqu’à la fin 1985, pour s’établir à 139 200 personnes12 (graphique 1). Il a ensuite fortement diminué jusqu’à la fin 1999, atteignant 101 100 personnes. Après une phase temporaire de légère hausse de 2000 à 2005, les effectifs ont baissé entre 2005 et 2009 (-19 %). La baisse se poursuit de fin 2009 à fin 2015 mais elle est moindre (-2,4 % en moyenne par an, contre -5,2 % entre fin 2005 et fin 2009). Ce ralentissement est lié à l’augmen-tation progressive de l’âge légal de départ à la retraite pour inaptitude qui a retardé, à compter du 1er juillet 2011, le basculement de l’ASI vers l’Aspa à partir de la génération née en 1951.
 
@@ -8179,7 +7961,6 @@ Note > Il y a une rupture de série en 2009. Depuis 2009, le nombre d’allocat
 \12. La série d’allocataires de l’ASI présente une rupture entre 2009 et 2010. Avant 2009, pour la CNAM, depuis une date indéterminée, il s’agit des effectifs d’allocataires au moins une fois dans l’année et non au 31 décembre. Pour les autres régimes, il s’agit des allocataires au 31 décembre. Les chiffres cités dans cette partie concernent les effectifs tous régimes. Ils correspondent donc, pour les années antérieures à 2009, principalement aux effectifs au moins une fois dans l’année (en 2009, 89 % des allocataires de l’ASI relèvent de la CNAM). Depuis 2009, le nombre d’allocataires de l’ASI correspond aux effectifs au 31 décembre de l’année.
 
 <!-- p. 237 -->
-<!-- entete-page: 27 L’allocation supplémentaire d’invalidité (ASI) -->
 
 En 2019, les effectifs en France diminuent à nouveau légèrement (-2,1 %). La croissance du nombre d’allocataires âgés de 60 ans ou plus est toujours positive mais est de plus en plus faible (+0,7 %), alors que le nombre des autres allocataires diminue. La baisse des effectifs se poursuit en 2020 (-2,6 %), malgré la première revalorisation exceptionnelle du plafond mensuel de ressources de l’ASI en avril 2020. En dépit de la seconde revalorisation excep-tionnelle du plafond de l’ASI en avril 2021, le nombre d’allocataires reste stable (+0,1 %) cette année-là. Après une hausse en 2022 (+1,9 %), les effectifs baissent en 2023 (-3,4 %), pour atteindre 66 100 allocataires en fin d’année. En 2024, le nombre d’allocataires recommence
 
@@ -8224,7 +8005,6 @@ Note > Tous les allocataires de l’ASI ne bénéficient pas d’une pension d�
 ###### > Cheloudko, P. (dir.) (2025, juillet). Le minimum vieillesse et l’allocation supplémentaire d’invalidité. Les retraités et les retraites. DREES, coll. Panoramas de la DREES-Social.
 
 <!-- p. 238 -->
-<!-- entete-page: Les allocations du minimum vieillesse 28 -->
 
 ### 28 Les allocations du minimum vieillesse
 
@@ -8243,7 +8023,6 @@ Au 1er janvier 20256, le plafond des ressources mensuelles pour bénéficier de 
 \1. Ordonnance du 24 juin 2004, décret d’application du 12 janvier 2007 simplifiant le minimum vieillesse et modifiant le Code de la Sécurité sociale. 2. L’âge minimum est également abaissé, entre autres, pour les anciens combattants et pour les mères de famille ouvrières ayant élevé au moins trois enfants. Contrairement à l’âge minimum légal de départ à la retraite, qui passe de 62 à 64 ans à la suite de la réforme des retraites de 2023, l’âge de départ à la retraite pour inaptitude n’est pas affecté par cette réforme et reste égal à 62 ans. 3. Union européenne, Islande, Liechtenstein et Norvège. 4. Si le demandeur n’a plus cette information, la condition de séjour peut être appréciée à partir des trimestres cotisés pour la retraite. Depuis le 1er janvier 2021, les ressortissants britanniques séjournant en France et déposant une demande d’Aspa sont soumis aux mêmes conditions de régularité de séjour que les ressortissants étrangers hors espace économique européen et Suisse. Cependant, le titre de séjour n’étant exigé qu’à partir de cette date, la condition de dix années d’antériorité ne leur sera pas immédiatement opposable. Ils doivent produire un titre de séjour les autorisant à travailler pour la période comprise entre leur date d’entrée en France et le point de départ de l’Aspa. 5. Sauf pour les réfugiés, apatrides et bénéficiaires de la protection subsidiaire. 6. Depuis 2019, la revalorisation annuelle de l’Aspa et de l’ASV, ayant anciennement lieu en avril, intervient au 1er janvier.
 
 <!-- p. 239 -->
-<!-- entete-page: 28 Les allocations du minimum vieillesse -->
 
 et le revenu mensuel du foyer (schéma 1). Si le conjoint perçoit déjà l’allocation supplémentaire d’invalidité (ASI) [voir fiche 27] ou l’ASV, le calcul du montant de l’Aspa est alors particulier. Un plan de revalorisation du minimum vieillesse a été mis en œuvre entre le 1er avril 2018 et le 1er janvier 2020. Le montant maximal pour une personne seule ou pour un allocataire en couple dont le conjoint n’est pas allocataire a été revalo-risé de 30 euros mensuels le 1er avril 2018, puis de 35 euros le 1er janvier 2019 et le 1er janvier 2020. La revalorisation totale est de 100 euros mensuels. Le montant maximal pour un couple d’alloca-taires a augmenté de 155 euros. Depuis le 1er janvier 2015, il est possible de cumu-ler la totalité de l’Aspa avec des revenus profes-sionnels jusqu’à un certain montant : 541 euros par mois de revenus d’activité pour une per-sonne seule et 901 euros par mois pour un couple7 en 2025.
 
@@ -8282,7 +8061,6 @@ Lecture > Une personne seule sans ressources initiales perçoit l’Aspa à tau
 \7. Décret n° 2014-1568 du 22 décembre 2014 relatif à la prise en compte des revenus tirés de l’exercice d’une activité professionnelle dans l’appréciation des ressources pour la détermination des droits au titre de l’allocation de solidarité aux personnes âgées. 8. Avant septembre 2023, ce seuil était de 39 000 euros en France métropolitaine et de 100 000 euros dans les DROM. Depuis l’article 18 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la Sécurité sociale pour 2023, ce seuil est fixé à 100 000 euros au 1er septembre 2023 et revalorisé au 1er janvier de chaque année en fonction de l’inflation, en France métropolitaine ; il est fixé à 150 000 euros dans les DROM jusqu’au 31 décembre 2029. Les sommes récupérées proviennent de la partie de la succession dépassant ces seuils. 9. Source : CNAV, Sinergi. 10. Pour les allocataires de l’ASV, cela signifie qu’ils ne sont pas mariés ; pour les allocataires de l’Aspa, qu’ils ne sont ni mariés, ni pacsés, ni en concubinage.
 
 <!-- p. 240 -->
-<!-- entete-page: Les allocations du minimum vieillesse 28 -->
 
 majoritaires parmi les allocataires (56 %), dans des proportions similaires à celles de l’ensemble des personnes de 60 ans ou plus. L’âge moyen des allocataires est de 74 ans. 9 % des allocataires ne perçoivent aucune pen-sion de retraite fin 2023. Selon l’échantillon interrégimes de retraités (EIR) de 2020, 4 % d’allo-cataires supplémentaires11 disposent d’une pen-sion de réversion mais d’aucun droit propre de retraite (c’est-à-dire d’aucun droit au titre d’une carrière). Parmi ceux qui disposent d’un droit propre, les allocataires du minimum vieillesse ont fréquemment des carrières plus courtes et des pensions plus faibles. 40 % ont validé moins de 80 trimestres (contre 10 % pour les retraités non allocataires) et seulement 10 % ont une car-rière complète. En moyenne, les allocataires du minimum vieillesse disposant d’un droit propre ont validé 96 trimestres pour une pension de droit direct moyenne de 510 euros par mois.
 
@@ -8323,7 +8101,6 @@ Fin 2023, 723 000 personnes (116 400 pour l’ASV et 606 600 pour l’Aspa) per�
 \11. Les chiffres du reste de ce paragraphe portent sur les bénéficiaires du minimum vieillesse résidant en France.
 
 <!-- p. 241 -->
-<!-- entete-page: 28 Les allocations du minimum vieillesse -->
 
 celles de 202112 (+3,0 %) et de 202213 (+4,1 %), est un peu plus modérée que celles des deux années précédentes. Largement prédominants au sein des alloca-taires, les effectifs du régime général14 ont, eux aussi, fortement augmenté entre 2018 et 2020 (+4,6 % en 2018, +7,2 % en 2019 et +9,4 % en 202015), alors que la hausse était très légère depuis 2013 (+0,7 % en moyenne par an de fin 2012 à fin 2017). Depuis 2021, la croissance des effectifs du régime général se poursuit à un rythme soutenu (+4,0 % en 2021, +5,2 % en 2022 et +5,3 % en 2023), quoique moindre qu’en 2019 et 2020. Le plan de revalorisation entre 2018 et 2020 a aussi affecté les effectifs relevant du régime des indépendants, qu’ils soient artisans ou commer-çants, qui ont augmenté de 5,5 % en 2018 et de 16,8 % en 2019, alors qu’ils avaient diminué de 6,7 % en moyenne par an au cours des cinq années précédentes. La baisse tendancielle pour les salariés agricoles s’est également arrê-tée, puisque leur nombre augmente de 6,7 % en 2019, puis de 8,9 % en moyenne par an de 2020 à 2023 (précisément +9,3  % en 2023). À l’inverse, pour les exploitants agricoles, la tendance structurelle à une forte baisse des effectifs (-11,1 % en moyenne par an de fin 2012 à fin 2017) a repris en 2020 (-11,3 %) et se pour-suit en 2021 (-11,6 %), en 2022 (-21,0 %) et en 2023 (-11,1 %), après un ralentissement en 2018 (-6,7 %) et en 2019 (-2,5 %). La baisse tendancielle pour l’ensemble des non-salariés (du moins jusqu’en 2017) s’explique par l’extension progressive de leur couverture assurantielle et par le fait que le niveau de leurs pensions a augmenté au fil des
 
@@ -8334,7 +8111,6 @@ générations. Par ailleurs, leur part est de plus en plus faible dans l’emplo
 \12. Une nouvelle méthode de comptabilisation des allocataires du minimum vieillesse a été introduite en 2021 dans l’enquête sur les allocations du minimum vieillesse de la DREES. À compter de 2021, les effectifs font référence à la « date d’entrée en jouissance », c’est-à-dire à la date à partir de laquelle le droit est dû. Auparavant, il s’agissait, selon les caisses de retraite, de la date d’entrée en jouissance ou de la date de paiement (c’est-à-dire la date à partir de laquelle l’allocation est versée). Ce changement méthodologique entraîne une rupture de série entre 2020 et 2021. Toutefois, pour l’année 2021, les effectifs ont été calculés selon l’ancienne méthodologie et selon la nouvelle. Cela permet ainsi de mesurer l’évolution des effectifs entre 2020 et 2021, ici et dans le reste de cette fiche, à méthodologie constante. 13. En 2022, la revalorisation anticipée au 1er juillet de 4,0 % du montant du minimum vieillesse a contribué à la hausse observée des effectifs. 14. Depuis le 1er janvier 2020, le régime des indépendants est intégré au sein du régime général de la Sécurité sociale. 15. Cette hausse de 2020 intègre toutefois les personnes soumises au régime des indépendants jusqu’en 2019 qui ont rejoint le régime général en 2020. Les personnes soumises au régime des indépendants représentaient, fin 2019, 2,0 % du total du régime général et du régime des indépendants. 16. Ou en couple mais dont le conjoint n’est pas allocataire. 17. Source : DREES, enquête auprès des bénéficiaires de minima sociaux (BMS) 2018 (voir annexe 1.1).
 
 <!-- p. 242 -->
-<!-- entete-page: Les allocations du minimum vieillesse 28 -->
 
 sont couvertes par le minimum vieillesse, soit 1,2 % de la population française. 4,3 % de la population de 60 ans ou plus est couverte par ce minimum (allocataires et conjoints non allo-cataires âgés de 60 ans ou plus). Fin 2024, le nombre d’allocataires s’élève à 752 800, soit une hausse de 4,1 % en un an18.
 
@@ -8437,7 +8213,6 @@ Notes > La population par âge pour les DROM n’est pas disponible avant 1990.
 \18. L’effectif 2024 est provisoire.
 
 <!-- p. 243 -->
-<!-- entete-page: 28 Les allocations du minimum vieillesse -->
 
 ###### Pour en savoir plus
 
@@ -8456,7 +8231,6 @@ Notes > La population par âge pour les DROM n’est pas disponible avant 1990.
 ###### > Thélot, H. (2025, janvier). Bilan démographique 2024. Insee, Insee Première, 2033.
 
 <!-- p. 244 -->
-<!-- entete-page: Le revenu de solidarité (RSO) 29 -->
 
 ### 29 Le revenu de solidarité (RSO)
 
@@ -8473,7 +8247,6 @@ Au 1er avril 2025, le plafond des ressources mensuelles pour bénéficier du RSO
 \1. Ce terme renvoie aux collectivités régies par l’article 73 de la Constitution. 2. Un dispositif transitoire a permis aux bénéficiaires de moins de 55 ans, entrés avant 2011, de continuer à percevoir l’allocation. 3. Deuxième catégorie : invalides absolument incapables d’exercer une profession quelconque. Troisième catégorie : invalides qui, étant absolument incapables d’exercer une profession, sont, en outre, dans l’obligation d’avoir recours à l’assistance d’une tierce personne pour effectuer les actes ordinaires de la vie.
 
 <!-- p. 245 -->
-<!-- entete-page: 29 Le revenu de solidarité (RSO) -->
 
 ###### Neuf allocataires sur dix sont des personnes seules
 
@@ -8537,7 +8310,6 @@ Lecture > Une personne seule avec des ressources initiales mensuelles inférieu
 \1. La répartition par sexe est calculée sur le champ des bénéficiaires (allocataires et éventuels conjoints). 2. Âge du responsable du dossier. Champ > DROM (hors Mayotte), y compris Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon. Sources > CNAF ; MSA.
 
 <!-- p. 246 -->
-<!-- entete-page: Le revenu de solidarité (RSO) 29 -->
 
 ###### Un effectif qui a fortement baissé depuis 2010
 
@@ -8622,7 +8394,6 @@ En milliers
 Note > Il y a une rupture de série en 2016. Pour cette année-là, le graphique présente à la fois les données semi-définitives et les données définitives de la CNAF (voir annexe 1.3). La rupture est très faible : 70 allocataires de plus fin 2016 avec les données définitives. Champ > DROM (hors Mayotte), y compris Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, au 31 décembre de chaque année. Sources > CNAF ; MSA.
 
 <!-- p. 247 -->
-<!-- entete-page: 29 Le revenu de solidarité (RSO) -->
 
 Le taux de recours au RSO des personnes âgées de 55 à 69 ans4 éligibles est faible et a fortement diminué depuis 2011, passant de 41 % fin 2010 à 16 % fin 2023 (tableau 2). Plusieurs facteurs peuvent expliquer ce non-recours au dispositif : pour de nombreux foyers5, le montant du RSO est moins élevé que celui du RSA ; le RSA permet de bénéficier de droits associés (actions d’inser-tion, exonérations ou réductions tarifaires, prime de Noël) ; enfin, certaines personnes préfèrent ne pas se retirer du marché du travail. En tenant compte des éventuels conjoints et enfants à charge des allocataires, 7 300 per-sonnes sont couvertes par le RSO fin 2023, soit 0,4 % de la population des DROM (hors Mayotte).
 
@@ -8651,7 +8422,6 @@ Dans l’ensemble des DROM (hors Mayotte), les allocataires du RSO représentent
 \4. Le taux de recours au RSO est le ratio du nombre d’allocataires du RSO âgés de 55 à 69  ans sur le nombre d’allocataires potentiels. Les allocataires potentiels sont définis comme les allocataires du RSA sans prime d’activité (ou du RSA socle sans RSA activité avant 2016 ou du RMI avant 2011), le percevant depuis plus de deux ans (il s’agit de l’ancienneté au RSA sans prime d’activité à partir de 2016 et de l’ancienneté au RSA socle sans RSA activité avant 2016), âgés de 55 à 69 ans, et les allocataires du RSO. 5. Y compris pour les personnes seules sans enfant et sans ressources, depuis le plan de revalorisation du RSA entre 2013 et 2017. 6. Les taux de chômage présentés ici concernent les personnes âgées de 50 ans ou plus.
 
 <!-- p. 248 -->
-<!-- entete-page: Le revenu de solidarité (RSO) 29 -->
 
 ###### Pour en savoir plus
 
@@ -8666,7 +8436,6 @@ Dans l’ensemble des DROM (hors Mayotte), les allocataires du RSO représentent
 ###### > Cally, J.-R., Guillaume, M., Boina, R. A., Conan, C., Saint-Louis, S. (2025, janvier). Les prestations versées par les caisses d’allocations familiales des départements d’outre-mer en décembre 2023. PROSE-DOM, Analyses et études des caisses d’allocations familiales des départements d’outre-mer, 2.
 
 <!-- p. 249 -->
-<!-- entete-page: 30 La prime d’activité -->
 
 ### 30 La prime d’activité
 
@@ -8685,7 +8454,6 @@ La prime d’activité est attribuée pour une période de trois mois (« trime
 \1. À Mayotte, la prime d’activité a été mise en place le 1er juillet 2016. Son barème y est différent. 2. Certaines personnes étrangères doivent aussi être titulaires depuis au moins cinq ans d’un titre de séjour autorisant à travailler. Cette condition ne s’applique pas, par exemple, aux ressortissants de l’Union européenne, aux réfugiés ou aux personnes éligibles à la majoration de la prime d’activité. 3. Les indemnités pour les salariés en chômage partiel sont considérées comme un revenu d’activité pour le calcul de la prime d’activité. 4. Appartiennent au foyer l’allocataire, son conjoint et les personnes à charge de moins de 25 ans qui ne perçoivent pas ou n’ont pas perçu, au cours de l’année civile de droit, la prime d’activité en tant qu’allocataire ou conjoint. 5. Plus précisément, s’ils sont éligibles à la majoration de la prime d’activité, ce qui ne recouvre en réalité qu’une partie des parents seuls. 6. Contrairement à la rémunération de l’apprentissage, la gratification de stage n’est pas considérée comme un revenu d’activité. Pour bénéficier de la prime d’activité, le stagiaire doit donc avoir un emploi suffisamment rémunéré à côté. 7. Montant au 1er avril 2025. 8. Depuis le 1er juillet 2025 pour le régime agricole. 9. Auparavant, le trimestre de référence correspondait aux mois m-3 à m-1. Le préremplissage des déclarations vise à réduire les indus (sommes trop perçues par l’allocataire) et les rappels (sommes dues à l’allocataire). Les déclarations doivent ensuite être validées et, éventuellement, complétées par le demandeur.
 
 <!-- p. 250 -->
-<!-- entete-page: La prime d’activité 30 -->
 
 L’ensemble des paramètres du calcul sont pris en compte au cours du trimestre de référence, excepté la situation conjugale, qui est étudiée au jour de la demande ou de la déclaration per-mettant le réexamen périodique du droit. Le montant de la prime d’activité est donc le même chaque mois du trimestre de droit. Le montant de la prime d’activité calculé pour un mois donné du trimestre de référence est égal à la différence, tant qu’elle est positive10, entre la somme d’un montant forfaitaire, de 59,85 %11
 
@@ -8722,7 +8490,6 @@ des revenus d’activité des membres du foyer et de bonifications individuelles
 \10. Si la différence est négative, le montant de la prime est nul. 11. Ce taux est passé de 61 % à 59,85 % au 1er avril 2025. 12. En d’autres termes, le maximum entre le montant forfaitaire et les ressources du foyer est soustrait à la somme.
 
 <!-- p. 251 -->
-<!-- entete-page: 30 La prime d’activité -->
 
 de plusieurs enfants ou bien dans le cas d’une femme enceinte isolée (ayant effectué la décla-ration de grossesse et les examens prénataux). Sont considérées comme isolées les personnes veuves, divorcées, séparées ou célibataires, ne vivant pas en couple de manière notoire et permanente. La majoration est accordée pour une durée maximale de 12 mois, continus ou discontinus, au cours d’une période de 18 mois à compter de la date à laquelle les conditions d’ouverture du droit sont réunies13. Toutefois, la durée de la période de majoration est prolongée jusqu’aux 3 ans du plus jeune enfant à charge.
 
@@ -8810,7 +8577,6 @@ Revenus d’activité mensuels nets (en euros)
 \13. Ce peut être la date d’une déclaration de grossesse, d’une naissance, de la prise en charge d’un enfant, d’une séparation, du décès du conjoint, etc.
 
 <!-- p. 252 -->
-<!-- entete-page: La prime d’activité 30 -->
 
 au mouvement social des Gilets jaunes. Ainsi, le montant maximal a augmenté de 90 euros à cette date. Un forfait logement (75,99  euros mensuels pour une personne seule ; 151,97 euros pour un foyer de deux personnes ; 188,06 euros pour un foyer de trois personnes ou plus) est, par ailleurs, ajouté aux ressources du foyer prises en compte pour le calcul de la prime d’activité, si le foyer est logé gratuitement, s’il est propriétaire sans rem-boursement d’emprunt ou s’il reçoit une aide au logement14. Pour une personne seule, sans autres ressources que ses revenus d’activité, le point de sortie15 de la prime d’activité se situe à 1 998 euros mensuels nets au 1er avril 2025 (schéma 1), soit 1,4 fois le smic net à temps plein (35 heures). Pour un couple avec un enfant dont un seul conjoint travaille, sans autres ressources que des revenus d’activité, il se situe à 3 260 euros nets, soit 2,3 fois le smic. La prime d’activité est financée par l’État et ver-sée par les caisses d’allocations familiales (CAF) et celles de la Mutualité sociale agricole (MSA).
 
@@ -8821,7 +8587,6 @@ Les personnes seules sans personne à charge sont surreprésentées dans le disp
 \14. Plus exactement, les aides au logement sont incluses dans les ressources dans la limite du forfait logement. 15. C’est-à-dire le niveau de revenu d’activité au-dessus duquel la prime d’activité ne peut plus être perçue (calculé en tenant compte du seuil de versement, soit 15 euros mensuels). 16. Un seul membre du couple déclare des revenus d’activité. 17. Les deux membres du couple déclarent des revenus d’activité. 18. Environ 10 000 foyers ont au moins trois bonifications. 19. Les bénéficiaires sont les allocataires et leur conjoint. 20. Il est possible également de cumuler la prime d’activité avec un autre minimum social (autre que ceux dits « d’insertion »).
 
 <!-- p. 253 -->
-<!-- entete-page: 30 La prime d’activité -->
 
 ###### Tableau 2 Caractéristiques des allocataires de la prime d’activité, fin 2023
 
@@ -8861,7 +8626,6 @@ Les personnes seules sans personne à charge sont surreprésentées dans le disp
 nc : non concerné. nd : non disponible. 1. Les répartitions selon le sexe et l’ancienneté dans la prime d’activité et la part d’inscrits à France Travail sont calculées sur le champ des bénéficiaires (les allocataires et leur conjoint), les autres répartitions sur celui des seuls allocataires. 2. Dans l’ensemble de la population, la répartition par situation familiale a été calculée au niveau du ménage, sans tenir compte des ménages complexes, en se restreignant aux personnes de référence. Notes > Dans ce tableau, le terme « actif » désigne une personne déclarant des revenus d’activité. L’ancienneté dans la prime d’activité est calculée comme la présence ou non dans le dispositif au 31 décembre de chaque année. Les allers-retours en cours d’année ne sont donc pas comptabilisés. Champ > France ; ensemble de la population : personnes vivant en logement ordinaire en France (hors Mayotte). Sources > CNAF et MSA pour les effectifs ; CNAF pour les répartitions (97,0 % des allocataires de la prime d’activité relèvent des CAF) ; DREES, ENIACRAMS, pour le taux d’inscription à France Travail et la répartition selon l’ancienneté dans la prime d’activité ; Insee, enquête Emploi 2023, pour les caractéristiques de l’ensemble de la population.
 
 <!-- p. 254 -->
-<!-- entete-page: La prime d’activité 30 -->
 
 ###### 68 % des bénéficiaires de la prime d’activité fin 2022 continuent à la percevoir fin 2023
 
@@ -8882,7 +8646,6 @@ Les bénéficiaires qui entrent dans la prime d’ac-tivité peuvent y rester po
 \21. L’ASS n’est pas prise en compte dans cette fiche comme une indemnité chômage. 22. Un bénéficiaire de la prime d’activité seule ne cumule pas la prime d’activité avec un minimum social.
 
 <!-- p. 255 -->
-<!-- entete-page: 30 La prime d’activité -->
 
 ###### Tableau 4 Devenir, un an après, des bénéficiaires de la prime d’activité au 31 décembre 2022
 
@@ -8916,7 +8679,6 @@ Les bénéficiaires qui entrent dans la prime d’ac-tivité peuvent y rester po
 PA : prime d’activité. 1. En plus du cumul avec la prime d’activité, les cumuls de minima sociaux sont peu fréquents mais possibles (voir fiche 06). Lorsqu’une personne perçoit, en plus de la prime d’activité, deux minima sociaux fin 2022, elle apparaît dans chacune des colonnes correspondant au cumul avec ces minima. Lorsqu’une personne perçoit deux minima fin 2023, pour les colonnes « PA + RSA », « PA + ASS » et « PA + AAH », elle n’apparaît que dans une ligne et est assignée en priorité vers le minimum qu’elle touchait fin 2022 (si elle perçoit toujours la prime d’activité, il s’agit des lignes de la partie « Présents dans la prime d’activité » ; sinon, il s’agit des lignes de la partie « Non-présents dans la prime d’activité »). En revanche, pour les autres colonnes du tableau, lorsqu’une personne perçoit deux minima fin 2023, elle apparaît dans deux lignes, parmi celles du RSA, de l’ASS et de l’AAH (si elle perçoit toujours la prime d’activité, il s’agit des lignes de la partie « Présents dans la prime d’activité » ; sinon, il s’agit des lignes de la partie « Non-présents dans la prime d’activité »). Cela explique que le pourcentage de présents dans la catégorie « Prime d’activité + minimum social » ne corresponde pas à la somme des lignes RSA, ASS et AAH associées. Il en est de même parmi les non-présents dans la prime d’activité, pour le pourcentage de présents dans la catégorie « Bénéficiaires d’un minimum social et non indemnisés au titre du chômage » ou « Indemnisés au titre du chômage et bénéficiaires d’un minimum social ». 2. Cette colonne correspond au cumul de la prime d’activité avec le RSA, l’ASS ou l’AAH. Note > Pour la prime d’activité et le RSA, les chiffres concernent l’ensemble des bénéficiaires : les allocataires mais aussi leur conjoint. Pour l’ASS et l’AAH, les chiffres ne concernent que les allocataires. Lecture > Parmi les bénéficiaires de la prime d’activité seule non majorée fin 2022, 65,5 % la perçoivent encore un an après et 31,8 % ne perçoivent plus la prime d’activité. Champ > France, bénéficiaires âgés de 16 à 58 ans au 31 décembre 2022. Source > DREES, ENIACRAMS.
 
 <!-- p. 256 -->
-<!-- entete-page: La prime d’activité 30 -->
 
 d’aide par le travail (Esat). La persistance de ce cumul reflète donc la stabilité de leur situation : ils ne sortent pas de l’AAH et ne quittent pas leur Esat d’une année sur l’autre. Parmi les 21 bénéfi-ciaires cumulant l’AAH et la prime d’activité fin 2022 mais ne percevant plus la prime d’activité fin 2023, 19 perçoivent encore l’AAH à cette date.
 
@@ -8949,7 +8711,6 @@ Parmi 100 bénéficiaires de la prime d’activité fin 2023, 70 la percevaient 
 PA : prime d’activité. 1 à 2 : voir tableau 4. Note > Pour la prime d’activité et le RSA, les chiffres concernent l’ensemble des bénéficiaires : les allocataires mais aussi leur conjoint. Pour l’ASS et l’AAH, les chiffres ne concernent que les allocataires. Lecture > Parmi les bénéficiaires de la prime d’activité seule non majorée fin 2023, 71,6 % percevaient déjà la prime d’activité un an auparavant. Champ > France, bénéficiaires âgés de 16 ans ou plus au 31 décembre 2023. Source > DREES, ENIACRAMS.
 
 <!-- p. 257 -->
-<!-- entete-page: 30 La prime d’activité -->
 
 ###### entrées dans le cumul d’un minimum social et de la prime d’activité se font donc surtout « par le bas ».
 
@@ -9020,7 +8781,6 @@ Champ > Effectifs en France, au 31 décembre de chaque année. Sources > CNAF
 \23. Le taux de sortie de l’année n correspond ici à la part des bénéficiaires de la prime d’activité en fin d’année n-1 qui ne le sont plus en fin d’année n. 24. Le taux d’entrée de l’année n correspond ici à la part des bénéficiaires de la prime d’activité en fin d’année n qui ne l’étaient pas en fin d’année n-1. 25. Le barème des montants forfaitaires de la prime d’activité a été revalorisé une première fois au 1er avril 2022 (+1,8 %), puis de manière anticipée au 1er juillet 2022 (+4,0 %) dans le cadre de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat.
 
 <!-- p. 258 -->
-<!-- entete-page: La prime d’activité 30 -->
 
 dès la fin de l’année 2018. La dynamique des effectifs était toutefois déjà orientée à la hausse (+95 900 allocataires entre septembre 2017 et septembre 2018, soit +3,4 %). En 2024, le nombre d’allocataires de la prime d’activité augmente de nouveau pour atteindre, en fin d’année, 4,81 millions de foyers (+2,8 %). Avec les conjoints et les enfants à charge, fin 2023, 9,02 millions de personnes sont cou-vertes par ce dispositif, soit 13,2 % de la popula-tion française, dont 5,14 millions déclarent des revenus d’activité26. Le montant moyen men-suel par foyer bénéficiaire est de 186 euros27 en 2023. Au total, les dépenses d’allocation de la prime d’activité s’élèvent à 10,5 milliards d’euros en 2023, soit une hausse de 0,2 % par
 
@@ -9043,7 +8803,6 @@ rapport à 2022 (en euros constants de 2023, c’est-à-dire en tenant compte de
 \26. Chiffre calculé en utilisant la part de personnes couvertes déclarant des revenus d’activité pour le champ du régime général (l’information n’étant pas disponible pour le champ du régime agricole). 27. Le montant moyen mensuel a été calculé en rapportant les dépenses pour l’année 2023 à la moyenne des effectifs mensuels cette année-là. 28. Le coefficient de corrélation entre la part d’allocataires de la prime d’activité et celle du RSA dans un département est de 0,5 en France métropolitaine et de 0,4 en France.
 
 <!-- p. 259 -->
-<!-- entete-page: 31 Le contrat d’engagement jeune (CEJ) -->
 
 ### Le contrat d’engagement jeune (CEJ) 31
 
@@ -9060,7 +8819,6 @@ Les bénéficiaires du CEJ sont suivis, en règle générale, pour une durée qu
 \1. Depuis le 1er janvier 2024, Pôle emploi est devenu France Travail.
 
 <!-- p. 260 -->
-<!-- entete-page: Le contrat d’engagement jeune (CEJ) 31 -->
 
 dans une mission d’utilité sociale (service civique, service national universel) ou encore d’effectuer des périodes d’emploi aidé. Elles attestent, par leur nature, de l’intensité de l’activité. Les bénéficiaires indisponibles (en raison de congés, de maladie, de période d’essai, etc.) une semaine donnée ne sont pas non plus soumis au décompte des heures d’activités.
 
@@ -9105,7 +8863,6 @@ Lecture > Une personne avec des revenus d’activité mensuels nets inférieurs
 \2. Allocations chômage du régime d’assurance et allocations chômage du régime de solidarité.
 
 <!-- p. 261 -->
-<!-- entete-page: 31 Le contrat d’engagement jeune (CEJ) -->
 
 de la prestation. Par ailleurs, 96 % des jeunes suivis en mission locale ont bénéficié au moins un mois de l’allocation CEJ, contre 63 % de ceux suivis par France Travail. En 2023, les dépenses totales pour financer les allocations CEJ sont de 740 millions d’euros.
 
@@ -9148,7 +8905,6 @@ en mission locale. Les jeunes en CEJ ont un plus faible niveau de diplôme obten
 \1. Pour les bénéficiaires du CEJ, il s’agit de l’âge à l’entrée du CEJ. Note > La ventilation entre France Travail et les missions locales se fait selon l’organisme avec lequel le CEJ est signé et qui suit le jeune. Lecture > Parmi les bénéficiaires du CEJ en mission locale au 31 décembre 2023, 22 % vivent dans un quartier prioritaire de la politique de la ville (QPV). C’est le cas de 10 % de l’ensemble des jeunes de 16 à 25 ans. Champ > France, bénéficiaires du CEJ fin 2023. Ensemble de la population : personnes vivant en logement ordinaire en France (hors Mayotte). Sources > France Travail et I-Milo, traitement Dares ; Insee, enquête Emploi 2023, pour les caractéristiques de l’ensemble de la population.
 
 <!-- p. 262 -->
-<!-- entete-page: Le contrat d’engagement jeune (CEJ) 31 -->
 
 ###### Deux tiers des jeunes sont suivis par une mission locale, un tiers par France Travail
 
@@ -9191,7 +8947,6 @@ Fin 2023, les bénéficiaires du CEJ représentent 2,3 % de la population âgé
 ###### > Morel, M., Ramajo, I. (2025, avril). Dépenses en faveur de l’emploi et du marché du travail en 2023. Dares, Dares Résultats, 14.
 
 <!-- p. 263 -->
-<!-- entete-page: 32 Les bourses sur critères sociaux (BCS) -->
 
 ### Les bourses sur critères sociaux (BCS) 32
 
@@ -9204,7 +8959,6 @@ La bourse d’enseignement supérieur sur critères sociaux (BCS) attribuée par
 \1. Cette fiche concerne uniquement les BCS attribuées par le MESR. Il existe cependant des BCS délivrées par le ministère en charge de l’agriculture et par celui en charge de la culture, suivant les mêmes règles que les BCS du MESR pour les formations relevant de leur tutelle. Il existe aussi des bourses gérées par les régions pour les formations en écoles sanitaires et sociales, avec des règles d’attribution pouvant varier d’une région à l’autre. 2. L’obligation alimentaire est définie dans les articles 203 et 371-2 du Code civil. 3. Circulaire du 10 juin 2024 relative aux modalités d’attribution des bourses d’enseignement supérieur sur critères sociaux, des aides au mérite et des aides à la mobilité internationale pour l’année 2024-2025. 4. Dans la suite de cette fiche, les formations relevant du MESR et habilitées à recevoir des boursiers sont appelées « formations éligibles aux bourses ».
 
 <!-- p. 264 -->
-<!-- entete-page: Les bourses sur critères sociaux (BCS) 32 -->
 
 au moins deux ans. Ces conditions restrictives expliquent que seuls 6 % des étudiants boursiers sont de nationalité étrangère contre 16 % pour l’ensemble des étudiants (12 % des étudiants sont des étrangers qui n’ont pas eu leur bacca-lauréat ou un titre équivalent en France). Le droit à bourse est calculé pour une année uni-versitaire. Pour conserver leur bourse en cours
 
@@ -9225,7 +8979,6 @@ L’aide spécifique ponctuelle (ASAP) est destinée à tous les étudiants en f
 \5. Les ECTS (European Credits Transfer System) sont accumulés chaque semestre par les étudiants. Un semestre validé donne droit à 30 ECTS et une année à 60 ECTS.
 
 <!-- p. 265 -->
-<!-- entete-page: 32 Les bourses sur critères sociaux (BCS) -->
 
 Concernant les réorientations, le cursus licence, de même que les autres cursus de niveau Bac+3 ne peuvent donner lieu qu’à cinq droits à bourse au maximum6. Pour l’ensemble de ses études supérieures, un étudiant peut utiliser au maximum sept droits7 à bourse. D’autres aides financières sont versées par le MESR mais la BCS est la principale en termes de personnes aidées : 95 % des étudiants aidés par le MESR sont boursiers sur critères sociaux. Par ailleurs, le bénéfice d’une bourse ouvre des droits connexes, notamment l’exonération de certains frais et l’accès aux repas à 1 euro dans les restaurants universitaires (encadré 1).
 
@@ -9252,7 +9005,6 @@ La BCS comporte huit échelons (de 0 bis à 7), chacun correspondant à un monta
 \6. Qu’il ait été réorienté ou non, pour atteindre le niveau Bac+3, un étudiant a donc droit à cinq bourses annuelles au maximum. 7. Des droits supplémentaires peuvent être attribués dans certaines conditions. 8. Dans certains cas (voir infra), ce ne sont pas les revenus des parents qui sont pris en compte. 9. Les étudiants bénéficiant de l’aide sociale à l’enfance (ASE) sont automatiquement à l’échelon 7. 10. Le revenu brut global est la somme des revenus, bénéfices et gains perçus sur une année civile (salaires, pensions de retraite, revenus fonciers…). Sur le montant obtenu, certains abattements doivent être appliqués. Le revenu brut global est une notion fiscale. Il est égal à la somme des revenus nets catégoriels du foyer fiscal.
 
 <!-- p. 266 -->
-<!-- entete-page: Les bourses sur critères sociaux (BCS) 32 -->
 
 vis-à-vis du handicap. Pour chaque enfant sup-plémentaire11 à la charge des parents, quatre points sont comptés s’il est en études supé-rieures, deux points sinon. La distance séparant le lieu d’études et le foyer familial est aussi prise en compte : un point si la distance est comprise entre 30 et 249 km, deux points entre 250 et 3 499 km12. Par ailleurs, quatre points de charge supplémentaires sont accordés depuis la rentrée universitaire 2023-2024 aux étudiants en situa-tion de handicap et aux étudiants aidants de parents en situation de handicap. Les bourses sont généralement versées en dix mensualités, avec toutefois quelques excep-tions, notamment pour les étudiants venant d’outre-mer et faisant leurs études en France
 
@@ -9293,7 +9045,6 @@ Pour l’année universitaire 2023-2024, 679 000 étu-diants perçoivent une B
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: 32 Les bourses sur critères sociaux (BCS) -->
 
 Les femmes, déjà plus nombreuses que les hommes parmi les étudiants dans les formations éligibles (55 %), du fait de leurs taux de réussite au baccalauréat et d’accès à l’enseignement supérieur plus élevés, sont surreprésentées parmi les boursiers (59 % des boursiers sont des femmes) [tableau 4]. Même si les écarts sont relativement faibles, la proportion d’étudiantes est d’autant plus forte que l’échelon de bourse est élevé, variant de 57 % pour l’échelon 0 bis à 61 % pour l’échelon 7. La surreprésentation des femmes parmi les boursiers s’explique notam-ment par une plus forte propension des femmes dans les milieux modestes à poursuivre des études supérieures. Dans l’ensemble, la part de boursiers varie for-tement selon les formations. Ce sont les filières dites « courtes » qui comptent le plus de bour-siers en proportion. Ainsi, plus d’un étudiant sur deux est boursier en sections de technicien supérieur (STS) et assimilées (55 % et même 58 % dans les STS publiques). En institut uni-versitaire technologique (IUT), où les étudiants poursuivent plus fréquemment leurs études après leur diplôme qu’en STS, les boursiers
 
@@ -9321,7 +9072,6 @@ représentent 47  % des inscrits. À l’opposé, les classes préparatoires au
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: Les bourses sur critères sociaux (BCS) 32 -->
 
 ###### Une augmentation du nombre et de la part de boursiers liée à la revalorisation des plafonds de ressources de la rentrée universitaire 2023
 
@@ -9357,7 +9107,6 @@ Les effectifs d’étudiants boursiers ont aug-menté de 2,1 % entre les année
 CPGE : classes préparatoires aux grandes écoles. STS : section de technicien supérieur. 1. L’âge est mesuré fin 2023. Note > Les effectifs de bénéficiaires d’une bourse sur critères sociaux (BCS) sont au 15 mars 2024. Champ > France (hors Polynésie et Nouvelle-Calédonie), ensemble des étudiants bénéficiaires d’une BCS du ministère chargé de l’Enseignement supérieur et de la Recherche (MESR) et ensemble des étudiants dans des formations éligibles à une BCS du MESR ; ensemble des étudiants en France métropolitaine et dans les départements d’outre-mer (y compris ceux dans des formations ne relevant pas du MESR et ceux dans des formations en relevant mais non éligibles aux BCS) ; ensemble des jeunes de 18 à 25 ans : personnes vivant en logement ordinaire en France (hors Mayotte). Sources > MESR-SIES, Aglaé (extraction au 15 mars 2024), Sise-Inscrits, BPBAC, Synthèse-Sise ; Insee, enquête Emploi 2023.
 
 <!-- p. 269 -->
-<!-- entete-page: 32 Les bourses sur critères sociaux (BCS) -->
 
 En STS, les effectifs d’étudiants en apprentis-sage ont augmenté, en 2023-2024, de 6,1 % en un an et de 73,4 % en trois ans. Pour l’année universitaire 2023-2024, la part de boursiers dans les formations éligibles a aug-menté de 0,9 point de pourcentage, atteignant 37,2 %. Cette hausse est davantage marquée à la fois dans des formations ayant historique-ment des fortes parts de boursiers (+2,2 points en STS, +2,1 points en IUT) mais également dans trois formations avec des parts de boursiers plus
 
@@ -9394,7 +9143,6 @@ faibles : en CPGE du secteur public (+2,1 points), dans les établissements un
 \1. Les IUT (instituts universitaires de technologie) préparent au DUT (diplôme universitaire de technologie), diplôme de niveau Bac+2, et au BUT (bachelor universitaire de technologie), diplôme de niveau Bac+3. 2. Les CPGE (classes préparatoires aux grandes écoles) préparent, en deux ans, les étudiants aux concours d’entrée dans les grandes écoles et les écoles d’ingénieur. 3. Les STS (sections de technicien supérieur) préparent essentiellement au BTS (brevet de technicien supérieur), diplôme de niveau Bac+2. 4. Il s’agit d’étudiants qui perçoivent une BCS en étant inscrits dans un établissement d’enseignement supérieur à l’étranger. 5. La part de boursiers correspond au nombre de boursiers rapporté à l’ensemble des étudiants dans des formations éligibles aux bourses sur critères sociaux (BCS). Note > Les effectifs de bénéficiaires d’une BCS sont au 15 mars 2024. Champ > France (hors Polynésie et Nouvelle-Calédonie), ensemble des étudiants dans des formations éligibles à une BCS du ministère chargé de l’Enseignement supérieur et de la Recherche (MESR). Source > MESR-SIES, Aglaé (extraction au 15 mars 2024).
 
 <!-- p. 270 -->
-<!-- entete-page: Les bourses sur critères sociaux (BCS) 32 -->
 
 En 25 ans, les effectifs de boursiers ont aug-menté de 77 % (passant de 384 600 en 1998-1999 à 679  000 en 2023-2024), alors que le nombre d’étudiants inscrits dans le supérieur a augmenté de 40 % lors de cette période (passant de 2 119 000 à 2 965 000). Cette plus forte aug-mentation du nombre de boursiers est en partie
 
@@ -9497,7 +9245,6 @@ Note > Les effectifs de bénéficiaires d’une bourse sur critères sociaux (B
 \13. Contrairement aux autres échelons, l’échelon 0 ne permettait pas de percevoir une allocation annuelle mais donnait cependant droit aux autres avantages du statut de boursier (éligibilité à l’aide au mérite, exonérations des frais d’inscription et des frais de certains concours…). Les effectifs à l’échelon 0 sont pris en compte dans le graphique 1.
 
 <!-- p. 271 -->
-<!-- entete-page: 32 Les bourses sur critères sociaux (BCS) -->
 
 Ensuite, le droit à bourse a été étendu à certaines formations anciennement inéligibles. C’est le cas pour les formations de grade master : le droit de postuler à des BCS a été élargi aux étudiants en diplôme d’études supérieures spécialisées (DESS)14 à la rentrée 2001-2002, puis aux étudiants en diplôme d’études approfon-dies (DEA) à la rentrée 2003-2004. Lors de cette période, les effectifs de boursiers n’ont diminué qu’entre 2005-2006 et 2007-2008, puis entre 2020-2021 et 2022-2023. Depuis douze ans, la part des boursiers parmi les étudiants dans les formations éligibles aux bourses reste, malgré des fluctuations, relativement stable et com-prise selon les années entre 36,3 % et 38,4 %. Pour l’année 2024, le montant annuel total des BCS s’établit à 2,41 milliards d’euros, soit une hausse de 7,0 % en un an en euros courants (tableau 7). Cette augmentation est liée à la hausse du montant annuel des BCS à la rentrée 2023-2024 (+370  euros) pour tous les bour-siers, ainsi qu’à l’augmentation du nombre de bénéficiaires (+2,1 %). Le montant annuel total de BCS avait également connu une hausse en 2023 (+4,0 %), qui succédait à deux années de
 
@@ -9532,7 +9279,6 @@ En 2023-2024, les bénéficiaires d’une BCS du MESR représentent 37,2 % des 
 \14. Le DESS équivaudrait à un master 2 professionnel et le DEA à un master 2 recherche.
 
 <!-- p. 272 -->
-<!-- entete-page: Les prestations familiales 33 -->
 
 33
 
@@ -9549,7 +9295,6 @@ La prestation d’accueil du jeune enfant (Paje) regroupe plusieurs allocations 
 \1. Pour bénéficier des prestations familiales, il faut résider au moins neuf mois en France au cours de l’année civile de versement de la prestation. 2. Il existe d’autres prestations familiales qui ne sont pas présentées dans cette fiche, telles que l’allocation d’éducation de l’enfant handicapé (AEEH) et l’allocation journalière de présence parentale (AJPP), destinées aux parents d’enfants handicapés ou malades. 3. Une prestation est dite « sous condition de ressources » si l’éligibilité dépend des ressources, et non si le montant est modulé selon le niveau des ressources. Ainsi, par exemple, les allocations familiales sont une prestation sans condition de ressources, même si le montant versé dépend des ressources.
 
 <!-- p. 273 -->
-<!-- entete-page: 33 Les prestations familiales -->
 
 de l’enfant (Prepare) et le complément de libre choix du mode de garde (CMG) sont ainsi versés sans condition de ressources mais dépendent des choix des familles concernant l’activité ou le mode d’accueil des enfants. D’un côté, la Prepare s’adresse aux familles des enfants de moins de 3 ans4 dont au moins l’un des parents ne travaille pas ou travaille à temps partiel (au plus à 80 % d’un temps complet). Le parent doit justifier d’une activité antérieure : huit trimestres de cotisations vieillesse au cours des deux dernières années pour la première naissance, des quatre dernières années pour le deuxième enfant et des cinq dernières années à partir du troisième enfant. La Prepare a remplacé le complément de libre choix d’activité (CLCA) pour les enfants nés ou adoptés depuis le 1er jan-vier 2015. Pour les ménages avec un seul enfant, la Prepare est versée dans la limite du premier anniversaire de l’enfant ; à partir de deux enfants la limite est le troisième anniversaire. Par ailleurs, une période est réservée à chacun des deux parents quand ils vivent en couple. Ainsi, pour un premier enfant, chacun des deux parents peut bénéficier de la Prepare pendant six mois. À par-tir du deuxième enfant, chacun peut la perce-voir pendant 24 mois au maximum. La Prepare majorée permet aux familles de trois enfants ou plus, dont au moins l’un des parents ne tra-vaille pas, de choisir une prestation d’un mon-tant plus élevé mais versée pour une durée plus courte que la Prepare : huit mois au maximum pour chacun des parents (pour les couples) et un an au maximum pour une personne seule, dans la limite du premier anniversaire du plus jeune enfant. La Prepare majorée a succédé, pour les enfants nés à partir du 1er janvier 2015, au complément optionnel de libre choix d’activité (Colca).
 
@@ -9558,7 +9303,6 @@ De l’autre côté, le CMG prend en charge les coti-sations sociales versées, 
 \4. Ou, dans le cas d’une adoption, d’un enfant de moins de 20 ans. Le versement de la Prepare peut être prolongé au-delà des 3 ans de l’enfant (Prepare prolongée) sous conditions, notamment de ressources, jusqu’à la rentrée scolaire suivant le troisième anniversaire de l’enfant s’il n’est pas accueilli à l’école maternelle ou dans un établissement d’accueil du jeune enfant. Ce versement s’arrête ainsi au plus tard au mois d’août suivant les 3 ans de l’enfant. 5. La profession est essentiellement féminine (seulement 0,5 % d’hommes), d’où l’usage du féminin pour désigner ce métier. 6. À compter du 1er septembre 2025, le calcul du montant du CMG est modifié afin de prendre en compte la situation réelle des familles, le nombre d’enfants et le niveau de ressources. Par ailleurs, l’âge limite est repoussé au douzième anniversaire de l’enfant pour les familles monoparentales. Enfin, à partir du 1er décembre 2025, en cas de résidence alternée, chaque parent pourra bénéficier du CMG dès lors qu’il remplit les conditions nécessaires. 7. Mais aussi l’AEEH et l’AJPP, qui ne sont pas présentées dans cette fiche.
 
 <!-- p. 274 -->
-<!-- entete-page: Les prestations familiales 33 -->
 
 moins de 20 ans, privé de l’aide d’au moins l’un de ses parents : orphelin, enfant non reconnu par au moins l’un des parents, enfant dont au moins l’un des parents ne fait pas face à ses obligations d’en-tretien ou de versement d’une pension alimen-taire, enfant pour lequel la pension alimentaire ou l’obligation d’entretien est inférieure au mon-tant de l’ASF. Comme les allocations familiales, elle est versée sans condition de ressources. Une garantie contre les impayés de pensions alimen-taires (Gipa), expérimentée depuis octobre 2014, a été généralisée en avril 2016. Depuis le 1er mars 2022, cette intermédiation financière des pen-sions alimentaires (IFPA) est devenue automa-tique, même en l’absence d’impayés. Elle s’im-pose pour toutes les pensions alimentaires, sauf si les parents s’accordent à la refuser. La pension alimentaire minimale garantie, mise en place au moment de la Gipa, est maintenue, sous la forme du versement d’une ASF différentielle versée dès le premier mois d’impayés d’une pension (au lieu de deux mois consécutifs avant le 1er mars 2022) ou dès le premier mois du versement intégral d’une pension alimentaire dont le montant est inférieur au montant de l’ASF. L’allocation de rentrée scolaire (ARS) et le com-plément familial (CF), qui relèvent également de l’entretien de l’enfant, sont, en revanche, versés sous condition de ressources. L’ARS concerne les familles ayant des enfants scolarisés âgés de 6 à 18 ans. Le CF est versé aux personnes ayant au moins trois enfants à charge, âgés de 3 ans à moins de 21 ans8. Dans le cadre du plan pluri-annuel contre la pauvreté et pour l’inclusion sociale adopté en 2013, un CF majoré a été mis en place depuis le 1er avril 2014 pour les familles nombreuses les plus modestes.
 
@@ -9569,7 +9313,6 @@ Les prestations sous condition de ressources sont attribuées en fonction des re
 \8. Dans les DROM, le CF est accordé aux parents ayant au moins un enfant âgé de 3 à 5 ans et n’ayant pas d’enfant âgé de moins de 3 ans. 9. À compter du 1er janvier 2022, le plafond de ressources du CF majoré est aussi revalorisé à Mayotte conformément à l’évolution en moyenne annuelle des prix à la consommation hors tabac de l’avant-dernière année civile, comme en France métropolitaine. 10. Le barème des montants des prestations familiales est révisé au 1er avril de chaque année. Pour une revalorisation au 1er avril de l’année n, le taux de croissance de l’indice des prix (hors tabac) moyens entre la période allant de février n-2 à janvier n-1 et la période allant de février n-1 à janvier n est utilisé. 11. Percevoir un revenu en 2023 au sens des prestations familiales signifie percevoir des revenus d’activité ou des indemnités d’accident de travail ou de maladie professionnelle dont le total annuel est supérieur à 5 983 euros.
 
 <!-- p. 275 -->
-<!-- entete-page: 33 Les prestations familiales -->
 
 ###### Tableau 1 Barèmes des principales prestations familiales hors allocations familiales, au 1er avril 2025
 
@@ -9597,7 +9340,6 @@ Les prestations sous condition de ressources sont attribuées en fonction des re
 \1. Dès le premier enfant dans les DROM, les plafonds varient selon le nombre d’enfant(s) ; à Mayotte, le montant est différent : 112,29 euros. 2. Dès le premier enfant dans les DROM, les plafonds varient selon le nombre d’enfant(s) ; à Mayotte, le montant est différent : 157,22 euros. 3. À Mayotte, les montants mensuels sont les mêmes mais dépendent du cycle scolaire suivi par l’enfant : école primaire, collège ou lycée. 4. Revenus nets catégoriels (après déductions fiscales de la caisse des allocations familiales [CAF], abattements ou neutralisations des revenus). 5. On considère qu’il y a deux revenus dans le couple si chacun a un revenu d’activité professionnelle annuel net au moins égal, en 2023, à 5 983 euros. 6. Le montant de la majoration du plafond par enfant supplémentaire est différent selon le nombre d’enfants : 608 euros pour le deuxième enfant, 729 euros à partir du troisième. 7. Le montant de la majoration du plafond par enfant supplémentaire est différent selon le nombre d’enfants : 508 euros pour le deuxième enfant, 610 euros à partir du troisième. Note > Les montants des prestations sont présentés après déduction de la contribution pour le remboursement de la dette sociale (CRDS). Lecture > Un couple avec un seul revenu et avec trois enfants à charge dont les ressources mensuelles sont inférieures ou égales à 1 831 euros perçoit le montant majoré du complément familial, soit 294,91 euros par mois. Si ses ressources mensuelles sont comprises entre 1 831 et 3 662 euros, il perçoit le montant de base du complément familial, soit 196,60 euros par mois. Un couple ayant un unique enfant, un seul revenu et dont les ressources mensuelles sont inférieures ou égales à 2 543 euros perçoit l’allocation de base de la prestation d’accueil du jeune enfant (Paje) à taux plein, soit 196,60 euros par mois. Si ses ressources mensuelles sont comprises entre 2 543 et 3 038 euros, il perçoit l’allocation de base de la Paje à taux partiel, soit 98,30 euros par mois. Source > Législation.
 
 <!-- p. 276 -->
-<!-- entete-page: Les prestations familiales 33 -->
 
 si l’un des parents arrête totalement son acti-vité professionnelle pour s’occuper de son enfant ; 294,81 euros s’il travaille à mi-temps ou moins ; 170,07 euros si le temps partiel est com-pris entre 50 % et 80 %. Dans le cas d’un cumul de Prepare au sein d’un couple, le montant total des deux prestations ne peut dépasser le montant à taux plein, soit 456,05 euros par mois. Le montant de la Prepare majorée atteint 745,43 euros par mois. Le montant du versement du CMG varie selon différents critères : le mode d’accueil (embauche directe ou par un organisme habilité, statut de la personne employée), le coût mensuel de la garde, les ressources de la famille (ressources de l’avant-dernière année), le nombre et l’âge des enfants. Concernant les prestations d’entretien, le mon-tant de l’ASF dépend uniquement du nombre de parents (un ou deux) dont l’aide fait défaut à l’enfant. Le montant de l’ASF a été revalorisé de 50 % au 1er novembre 2022. Au 1er avril 2025,
 
@@ -9625,7 +9367,6 @@ il s’élève à 199,18 euros par mois pour chaque enfant élevé seul par l�
 \1. Revenus nets catégoriels (après déductions fiscales de la caisse des allocations familiales [CAF], abattements ou neutralisation des revenus). 2. À Mayotte, 56,99 euros pour les enfants nés avant le 1er janvier 2012, sinon 27,75 euros. 3. À Mayotte, le montant est différent : 75,52 euros pour le troisième enfant et 21,85 euros à partir du quatrième enfant. 4. À Mayotte, il n’y a pas de majoration pour âge, ni d’allocation forfaitaire provisoire. Dans les autres DROM, dans le cas où il n’y a qu’un enfant à charge, la majoration pour âge est de 17,42 euros s’il est âgé de 11 à 15 ans et de 26,76 euros s’il est âgé 16 ans ou plus. Note > Les montants des prestations sont présentés après déduction de la contribution pour le remboursement de la dette sociale (CRDS). Lecture > Un foyer avec deux enfants à charge dont les ressources mensuelles sont inférieures ou égales à 6 547 euros perçoit les allocations familiales à taux plein, soit 151,05 euros par mois. Source > Législation.
 
 <!-- p. 277 -->
-<!-- entete-page: 33 Les prestations familiales -->
 
 Les plafonds de ressources pour bénéficier du CF sont modulés selon les mêmes critères (nombre d’enfants, nombre de parents et leur statut d’activité) que ceux de l’AB de la Paje et sont égaux à ceux de l’AB à taux plein (tableau 1). Pour le CF majoré, les plafonds de ressources sont deux fois moins élevés que ceux du CF.
 
@@ -9642,7 +9383,6 @@ En 2023, le montant des prestations familiales s’élève à 34,1  milliards d
 \12. Ce total est corrigé des doubles comptes en cas, possible mais rare, de recours à plusieurs CMG différents. 13. À titre de comparaison, d’après l’enquête Emploi, près de 2,1 millions de familles monoparentales avec au moins un enfant de moins de 20 ans vivaient en logement ordinaire en France fin 2023. 14. Ce versement est automatique, sauf si les parents s’accordent pour refuser l’IFPA (voir supra). 15. Hors Mayotte.
 
 <!-- p. 278 -->
-<!-- entete-page: Les prestations familiales 33 -->
 
 ###### Tableau 3 Nombre de familles bénéficiaires de prestations familiales, depuis 2014
 
@@ -9683,7 +9423,6 @@ En 2023, le montant des prestations familiales s’élève à 34,1  milliards d
 \1. Les cumuls des allocations ou compléments sont possibles dans certains cas (par exemple, Prepare à taux réduit et CMG, AB et Prepare, AB et CMG). 2. Microcrèche ou association, entreprise qui emploie une assistante maternelle ou une garde à domicile. 3. Y compris d’autres prestations que celles explicitées dans le tableau. Par ailleurs, le nombre total de familles bénéficiaires est corrigé des doubles comptes (en cas de cumul de plusieurs prestations). 4. Hors Mayotte jusqu’à fin 2012, y compris Mayotte depuis. Données provisoires en 2022 et 2023. 5. Il y a une rupture de série en 2016. En 2016, les données semi-définitives et définitives de la CNAF (voir annexe 1.3) sont à la fois présentées. Cette rupture ne concerne pas les effectifs de nombre d’enfants. Note > Les effectifs des bénéficiaires des prestations familiales sont au 31 décembre de l’année n, ceux des nombres d’enfants sont au 1er janvier de l’année n+1. Champ > Tous régimes, France (y compris Mayotte). Sources > CNAF ; MSA ; Insee (estimations de la population) ; calculs DREES.
 
 <!-- p. 279 -->
-<!-- entete-page: 33 Les prestations familiales -->
 
 bénéficiaire en 2023. Ce montant est en hausse de 3,1 % en euros constants par rapport à l’an-née précédente. Compte tenu de la baisse du nombre moyen de familles bénéficiaires sur ce champ (-2,1 %), la masse des dépenses augmente au total de 0,9 % en euros constants. Depuis 2016, les barèmes des montants des pres-tations familiales sont révisés au 1er avril, en règle
 
@@ -9719,7 +9458,6 @@ générale16 en fonction de l’inflation (hors tabac) observée en moyenne annu
 \16. Cela n’a pas été le cas en 2019 et 2020, quand les revalorisations ont été inférieures au niveau de l’inflation à titre dérogatoire. 17. Jusqu’en 2015, les prestations familiales étaient indexées sur la prévision d’inflation (hors tabac).
 
 <!-- p. 280 -->
-<!-- entete-page: Les prestations familiales 33 -->
 
 Fin 2023, en euros courants, toutes les dépenses d’entretien de l’enfant sont en augmentation par rapport à fin 2022, à l’exception de l’ARS. Toutefois, les évolutions en euros constants sont à la baisse, à l’exception des dépenses pour l’ASF. Sous l’effet cumulé de la hausse du nombre de bénéficiaires et de la revalorisation du montant de la prestation, les dépenses d’ASF bondissent en effet de 51,3 % en euros courants en 2023, ce qui représente +44,3 % en euros constants. Les dépenses dédiées à l’accueil du jeune enfant sont globalement en hausse en euros courants (+2,8 %) entre 2022 et 2023. Cette augmenta-tion est portée par le CMG, dont les dépenses croissent fortement en 2023 (+5,3 % après +6,3 %
 
@@ -9738,7 +9476,6 @@ en 2022). La hausse du recours au CMG structure contribue fortement à cette aug
 \18. En 2023, le plafond du crédit d’impôt pour frais de garde d’enfants de moins de 6 ans a été relevé de 2 300 euros à 3 500 euros par enfant, ce qui s’est traduit par une augmentation très forte des dépenses liées à cette prestation (+21,7 %).
 
 <!-- p. 281 -->
-<!-- entete-page: 34 Les aides au logement -->
 
 ### Les aides au logement 34
 
@@ -9751,7 +9488,6 @@ L’aide personnalisée au logement (APL), l’alloca-tion de logement familiale
 \1. Prêt d’accession sociale (PAS) ou prêt conventionné (PC) hors PAS. 2. Il s’agit d’un logement qui a fait l’objet d’une convention entre l’État et l’organisme gestionnaire du logement, ce dernier s’engageant à louer sous certaines conditions (locataires à faibles ressources, respect d’un niveau de loyer, etc.). 3. Champ : régime général. 4. La somme des âges révolus n’excède pas 55 ans. 5. À Mayotte, l’ALF a été instituée début 2004 et l’ALS début 2013. 6. Y compris à Mayotte.
 
 <!-- p. 282 -->
-<!-- entete-page: Les aides au logement 34 -->
 
 ###### personnes handicapées, les aides des fonds de solidarité logement (FSL) et l’aide au logement temporaire (ALT) [encadré 1].
 
@@ -9774,7 +9510,6 @@ L’ALT se décompose en deux aides. L’ALT 1 est versée aux organisations et
 \7. La définition d’un logement décent est décrite dans le décret n° 2002-120 du 30 janvier 2002 pris en application de la loi n° 2000-1208 relative à la solidarité et au renouvellement urbains (SRU). 8.  Décret n° 2020-451 du 20 avril 2020 modifiant le décret n° 2019-1574 du 30 décembre 2019. 9.  Plus exactement, il s’agit des revenus des mois m-13 à m-2.
 
 <!-- p. 283 -->
-<!-- entete-page: 34 Les aides au logement -->
 
 réactualisés tous les trois mois (selon le principe de « contemporanéisation » des ressources). Deux techniques d’actualisation permettent en outre de tenir compte d’une évolution récente de la situation financière du ménage (voir fiche 09). Une neutralisation des revenus d’activité et de chômage est appliquée pour les personnes au RSA, au chômage non indem-nisé ou au chômage indemnisé par le régime de solidarité, ou encore sur les revenus du conjoint dans le cas d’une séparation au sein du ménage. Un abattement de 30 % est pratiqué sur les revenus d’activité dans certains cas, comme lors de chômage partiel ou de chômage indemnisé par l’assurance chômage10. Par ailleurs, depuis le 1er janvier 2021, pour les étudiants, les ressources sont réputées égales à un montant forfaitaire, minoré pour les étudiants boursiers. Auparavant, leurs ressources étaient supposées supérieures ou égales à un montant « plancher ». Depuis octobre 2016, pour les foyers dont la somme du patrimoine mobilier financier et du patrimoine immobilier11 dépasse 30 000 euros, le patrimoine n’ayant pas produit de revenus impo-sables au cours de l’année de référence est pris en compte dans le calcul de l’allocation12. Par ailleurs, les personnes rattachées au foyer fiscal de leurs parents ne sont pas éligibles aux aides au logement si ces derniers sont redevables de l’impôt sur la fortune immobilière (IFI).
 
@@ -9785,7 +9520,6 @@ Le montant de l’aide au logement est fortement modulé selon le revenu et la t
 \10. D’autres cas de neutralisation et d’abattement de 30 % existent. 11. Hors résidence principale et biens à usage professionnel. 12. Ce patrimoine est considéré comme procurant un revenu annuel égal à 50  % de sa valeur locative s’il s’agit d’immeubles bâtis, à 80 % de cette valeur s’il s’agit de terrains non bâtis et à 3 % du montant des capitaux. 13. Zone 1 : agglomération parisienne et villes nouvelles en Île-de-France. Zone 2 : autres communes d’Île-de-France, agglomérations de 100  000  habitants ou plus, villes nouvelles de province, Corse et DROM, y compris Mayotte. Zone 3 : le reste du territoire métropolitain. 14. Ces montants sont donnés à titre indicatif pour le secteur locatif. Ils s’appliquent au revenu net catégoriel après abattements et neutralisations. 15. Le seuil de versement des aides au logement (APL, ALS et ALF) est passé de 15 euros à 10 euros au 1er octobre 2017 ; celui de l’APL est abaissé à 0 euro depuis le 1er octobre 2019. 16. Le coefficient multiplicateur dépend de la zone de résidence. 17. Le montant de la réduction dépend de la zone de résidence et de la composition familiale. Elle s’applique aux foyers dont les ressources sont inférieures à un plafond dépendant de la zone de résidence et de la composition familiale. Elle ne s’applique que pour les foyers relevant de l’APL.
 
 <!-- p. 284 -->
-<!-- entete-page: Les aides au logement 34 -->
 
 logement égale à 98 % de la RLS est appliquée. Au 1er juin 2025, pour une personne seule sans enfant ayant des ressources ouvrant droit à la RLS, la baisse mensuelle du loyer de solidarité s’échelonne ainsi entre 32,61 euros en zone 3 et 39,69 euros en zone 1. Cette mesure diminue le revenu disponible, tel que mesuré dans cet ouvrage, des ménages concernés mais augmente très légèrement leur revenu arbitrable (revenu disponible moins dépenses pré-engagées, y compris de logement). En 2023, le montant annuel total des aides au logement s’établit à 15,6 milliards d’euros (tableau 1). Rapportée aux effectifs moyens18 de foyers bénéficiaires, cette dépense correspond à une aide mensuelle moyenne de 226 euros. Entre
 
@@ -9830,7 +9564,6 @@ Note > Les montants des aides au logement sont présentés après déduction de
 \18. À partir de 2017, les effectifs moyens de l’année n relevant de la CNAF sont estimés en calculant la moyenne des effectifs mensuels de l’année n. Avant 2017, les effectifs moyens de l’année n relevant de la CNAF sont estimés comme la demi-somme des effectifs au 31 décembre n-1 et au 31 décembre n, multipliée par le ratio moyen annuel observé sur la période 2017-2020 entre la moyenne des effectifs mensuels et la demi-somme des effectifs en fin d’année. Les effectifs moyens de l’année n relevant de la MSA sont estimés sur toute la période étudiée en faisant la demi-somme des effectifs au 31 décembre n-1 et au 31 décembre n. 19. Pour illustrer ce propos, le plafond de loyer mensuel pour une personne seule et sans enfant habitant en zone 2 était de 258,69 euros du 1er octobre 2020 au 30 septembre 2021, de 259,78 euros du 1er octobre 2021 au 30 juin 2022, de 268,87 euros du 1er juillet 2022 au 30 septembre 2023 et de 278,28 euros du 1er octobre 2023 au 30 septembre 2024. Alors que la hausse de l’indice annuel des prix à la consommation (hors tabac) était de 5,3 % entre 2021 et 2022 et de 4,8 % entre 2022 et 2023, le plafond n’a donc été revalorisé que de 0,4 % en octobre 2021 puis de 3,5 % en juillet 2022 et en octobre 2023, soit une hausse globale plus faible que l’inflation annuelle des années 2022 et 2023.
 
 <!-- p. 285 -->
-<!-- entete-page: 34 Les aides au logement -->
 
 La baisse des dépenses entre 2020 et 2021 s’ex-plique, quant à elle, principalement par la mise en place de la « contemporanéisation » des aides au logement au 1er janvier 2021. Comme le nombre moyen d’allocataires est lui aussi en nette baisse entre 2020 et 2021, sous l’effet de cette réforme, la diminution du montant men-suel moyen est moins marquée (-2,9 % en euros constants) que la baisse des dépenses totales (-8,1 %). Entre 2019 et 2020, la diminution des dépenses totales en euros constants (-0,3 %) est notamment due au fait que le barème des aides au logement a été sous-revalorisé au 1er octobre 2019 et au 1er octobre 2020,
 
@@ -9865,7 +9598,6 @@ nd : non disponible. 1. Dépenses totales de l’année divisées par 12 et p
 \20. En règle générale, la revalorisation est égale à l’évolution de l’indice de référence des loyers. 21. Voir présentation stratégique du projet annuel de performance du programme 109 annexé au projet de loi de finances pour 2019.
 
 <!-- p. 286 -->
-<!-- entete-page: Les aides au logement 34 -->
 
 charge (au sens donné à ce terme pour l’octroi des allocations logement), 11,2 millions de per-sonnes vivent dans un foyer qui perçoit une aide au logement, soit environ 16 % de la population. Le nombre d’allocataires d’aides au logement évolue surtout selon les modifications de la légis-lation (graphique 2). De 1980 à 1998, ce nombre a ainsi crû nettement et régulièrement, de 4,4 % en moyenne par an, du fait de la montée en charge de l’APL, puis de l’extension du champ des bénéficiaires de l’ALS. Il a diminué ensuite presque continûment jusqu’en 2006 en raison, notamment, de la diminution du nombre de titulaires d’aides au logement en accession à la propriété. La baisse des allocataires en 2006 (-2,4  %) s’explique plus spécifiquement par l’absence de revalorisation du barème cette année-là. La prolongation de la prise en compte des ressources de 2006 pour le calcul des aides au logement jusqu’au 31 décembre 200822 a
 
@@ -9976,7 +9708,6 @@ Note > Il y a une rupture de série en 2016. Pour cette année-là, le graphiqu
 \22. Jusqu’en 2007, les ressources des allocataires étaient actualisées en juillet, sur la base de leurs déclarations aux caisses d’allocations familiales (CAF). À partir du 1er janvier 2009, les CAF ont récupéré directement ces ressources auprès de l’administration fiscale, les droits étant alors (jusqu’à fin 2020) calculés pour l’année n sur les revenus de l’année n-2. 2008 est une année de transition, au cours de laquelle les ressources n’ont pas été actualisées, sauf pour les cas d’abattement ou de neutralisation des ressources. 23. À partir de 2017, les évolutions sont mesurées en utilisant des données définitives de la CNAF. Pour les années précédentes, les calculs sont effectués avec des données semi-définitives (voir annexe 1.3).
 
 <!-- p. 287 -->
-<!-- entete-page: 34 Les aides au logement -->
 
 Elle résulte en partie d’un effet saisonnier mais elle est bien plus forte que les années précédentes24. Le nombre de foyers bénéficiant de l’ALS baisse de 8,5 % en 2021, celui des bénéficiaires de l’APL de 7,1 % et celui des bénéficiaires de l’ALF de 14,5  %. La diminution des effectifs entre fin 2020 et fin 2021 (-595 000 allocataires) est sur-tout portée par celle des allocataires locataires (-470 000)25. Le nombre de foyers allocataires des aides au logement baisse plus progressivement en 2022 (-1,6 %) et en 2023 (-1,8 %), pour atteindre 5,87 millions fin 2023. Les effectifs de l’APL, de l’ALS et de l’ALF diminuent tous, mais la baisse est nettement plus forte pour l’ALF (-6,1 % en 2022 et -4,5 % en 2023). Le nombre d’alloca-taires en accession à la propriété continue de diminuer très fortement (-18,0 % en 2022 et -20,5 % en 2023), les aides au logement s’étei-gnant progressivement pour eux (voir infra). Le nombre d’allocataires locataires et celui de résidents en foyers diminuent aussi, dans des
 
@@ -10053,7 +9784,6 @@ Note > Les effectifs de personnes dont le statut vis-à-vis du logement n’est
 \24. La baisse mensuelle était de 5,6 % en janvier 2020 et de 5,4 % en janvier 2019. 25. Cette évolution ainsi que celles mentionnées selon le statut d’occupation du logement dans le paragraphe suivant portent uniquement sur les foyers relevant du régime général (CNAF). 26. Fin 2014, environ 60  % des jeunes de 18-24  ans en cours d’études, décohabitants (c’est-à-dire ne vivant pas chez leurs parents) ou semi-cohabitants (c’est-à-dire vivant en partie chez leurs parents et en partie dans un autre logement), perçoivent des aides au logement (Castell et al., 2016). Une partie des autres jeunes de 18-24 ans en cours d’études décohabitants ou semi-cohabitants peuvent être logés gratuitement fin 2014.
 
 <!-- p. 288 -->
-<!-- entete-page: Les aides au logement 34 -->
 
 allocataires sont des familles monoparentales, 38 % sont des couples avec personne(s) à charge. À l’inverse, 94 % des allocataires de l’ALS sont des personnes seules et sans enfant et 46 % ont moins de 25 ans. Le taux de pauvreté des membres des ménages bénéficiaires d’aides au logement était de 40 % en 2015 (encadré 2), contre 14 % pour l’ensemble de la population. Un quart des ménages bénéfi-ciaires vivaient en situation de surpeuplement,
 
@@ -10097,7 +9827,6 @@ Alors que le nombre d’allocataires d’aides au logement en location et en foy
 nd : non disponible. 1. Une personne à charge, au sens du logement, ne doit pas être allocataire d’une aide au logement par ailleurs. 2. Dans l’ensemble de la population, les parts ont été calculées au niveau du ménage, sans tenir compte des ménages complexes. 3. Dans l’ensemble de la population, le statut d’occupation concerne les ménages vivant dans des logements ordinaires (hors foyers). 4. Cette appellation concerne, dans l’ensemble de la population, les personnes du ménage faisant des études ou un stage non rémunéré. Champ > France ; ensemble de la population : personnes vivant en logement ordinaire en France (hors Mayotte). Sources > CNAF et MSA pour les effectifs ; CNAF pour la répartition (98 % des allocataires d’une aide au logement relèvent de la CNAF) ; Insee, enquête Emploi 2023 pour la composition des ménages, l’âge des personnes et la part des étudiants dans l’ensemble de la population ; Insee, SDeS, estimation annuelle du parc de logements au 1er janvier 2024 (données provisoires), pour le statut vis-à-vis du logement dans l’ensemble de la population.
 
 <!-- p. 289 -->
-<!-- entete-page: 34 Les aides au logement -->
 
 d’allocataires en accession à la propriété a, quant à lui, diminué de 86 % (passant de 912 000 en 1995 à 123 600 en 2023)27. Cette baisse considérable résulte en partie des plus grandes difficultés d’accès à la propriété des
 
@@ -10118,7 +9847,6 @@ De fait, la pauvreté des bénéficiaires d’aides au logement se manifeste non
 \27. Ces effectifs concernent uniquement le régime général (CNAF) et sont issus de données semi-définitives pour 1995 et de données définitives pour 2023, ce qui conduit à modifier légèrement l’évolution entre 1995 et 2023 (voir annexe 1.3).
 
 <!-- p. 290 -->
-<!-- entete-page: Les aides au logement 34 -->
 
 la propriété. En 1996, 59 % des ménages à « bas revenus » accédants bénéficiaient d’une aide au logement, contre 36 % en 201328. À terme, il n’y aura plus d’allocataire des aides au logement en accession à la propriété. En effet, pour tous les prêts signés depuis le 1er janvier 2020, les accé-dants à la propriété ne peuvent plus entrer dans le dispositif des aides au logement29.
 
@@ -10155,7 +9883,6 @@ logement. En France métropolitaine, comme pour bon nombre de prestations social
 \28. Source : Insee, enquêtes nationales Logement 1996 et 2013. Les ménages à « bas revenus » désignent ici les ménages dont le niveau de vie est inférieur au deuxième décile. 29. Toutefois, dans les départements d’outre-mer, ainsi qu’à Saint-Martin et à Saint-Barthélemy, une aide à l’accession sociale et à la sortie de l’insalubrité a été mise en place au 1er janvier 2020.
 
 <!-- p. 291 -->
-<!-- entete-page: 35 La complémentaire santé solidaire (C2S) La complémentaire santé -->
 
 ### 35 solidaire (C2S)
 
@@ -10170,7 +9897,6 @@ La C2S est accordée pour une période d’un an2 aux Français et aux étranger
 \1. Lapinte et al. (2024). 2. Avec des exceptions possibles depuis avril 2022 (voir infra). 3. En moyenne sur les douze derniers mois. 4. La C2S a été mise en place à Mayotte au 1er janvier 2024, en remplacement du dispositif d’exonération de ticket modérateur qui y était jusqu’alors proposé. 5. En 2022, en France métropolitaine, le seuil de pauvreté, fixé par convention à 60 % du niveau de vie médian, correspond à un revenu disponible de 1 216 euros par mois pour une personne seule.
 
 <!-- p. 292 -->
-<!-- entete-page: La complémentaire santé solidaire (C2S) 35 -->
 
 ###### Un accès simplifié pour les bénéficiaires de minima sociaux
 
@@ -10203,7 +9929,6 @@ Les bénéficiaires de la C2S ont accès à un panier de soins sans reste à cha
 \6. Direction de la Sécurité sociale (2024, mars). 7. Le premier décile de niveau de vie s’élève à 972 euros par mois en 2019 : il se situe nettement au-dessus du plafond d’éligibilité à la C2SG pour une personne seule et sans enfant et est proche de celui de la C2SP. 8. Ainsi que CMU-C et ACS.
 
 <!-- p. 293 -->
-<!-- entete-page: 35 La complémentaire santé solidaire (C2S) -->
 
 La non-connaissance et la méconnaissance de la C2S, ou encore le découragement face à la complexité des démarches, apparaissent aussi comme des raisons courantes de non-recours9. Des mesures sont donc progressive-ment mises en place, à destination notamment des bénéficiaires de minima sociaux, pour facili-ter davantage encore l’accès à la C2S. Avant le 1er janvier 2022, pour bénéficier de la C2SG, les allocataires du revenu de solidarité active (RSA) [voir fiche 23], qui sont tous éligibles de droit à la C2SG, devaient en faire la demande la pre-mière fois, seul le renouvellement étant auto-matique. Désormais, les allocataires du RSA, ainsi que les membres de leur foyer, se voient automatiquement attribuer la C2SG lorsqu’ils font leur demande de RSA, sauf s’ils refusent explicitement d’en bénéficier. Par ailleurs, depuis le 1er avril 2022, les bénéficiaires de l’allocation de solidarité aux personnes âgées (Aspa) n’ayant pas travaillé au cours des trois derniers mois (voir fiche 28) bénéficient d’une présomption de droit à la C2SP, leur permettant de procéder à une demande simplifiée de C2S10. Enfin, grâce à la loi de financement de la Sécurité sociale pour 2024, une partie des allocataires de l’allocation supplémentaire d’invalidité11 (ASI) [voir fiche 27], de l’allocation aux adultes handicapés12 (AAH) [voir fiche 26], de l’allocation de solidarité spé-cifique (ASS) [voir fiche 24] et de l’allocation du contrat d’engagement jeune13 (CEJ) [voir fiche 31] bénéficient ou vont bénéficier, eux aussi, d’une présomption de droit à la C2SP. Depuis le 1er avril 2022, qu’une personne soit ou non bénéficiaire d’un minimum social, il lui est aussi possible de résilier son contrat de complé-mentaire santé solidaire à tout moment, et non plus seulement à la date anniversaire. L’interrup-tion du contrat prend effet à la fin du mois de
 
@@ -10216,7 +9941,6 @@ Les bénéficiaires de la C2SG sont plus jeunes que le reste de la population : 
 \9. Caro et al. (2023). 10. Ce dispositif est étendu fin 2022 à leur conjoint, concubin ou partenaire de pacs. 11. Depuis le 1er juillet 2024. 12. Depuis le 1er juillet 2025. 13. À compter du 1er juillet 2026. 14. Les données mobilisées issues du Système national des données de santé (SNDS) intègrent seulement les « consommants », c’est-à-dire les personnes ayant eu recours au moins une fois à des soins ou des biens médicaux dans l’année. Ils représentent environ 95 % de l’ensemble de la population lors d’une année donnée.
 
 <!-- p. 294 -->
-<!-- entete-page: La complémentaire santé solidaire (C2S) 35 -->
 
 Les bénéficiaires de la C2SG de 15 ans ou plus vivent plus souvent seuls que l’ensemble des personnes de 15 ans ou plus (respectivement 26 % et 17 % en 201915). Un bénéficiaire de la C2S sur deux est membre d’un foyer bénéficiaire du RSA16. Parmi les bénéficiaires de la C2S dont le foyer ne perçoit pas le RSA, environ trois sur cinq ont la C2SG et deux sur cinq la C2SP.
 
@@ -10233,7 +9957,6 @@ Fin 2024, 7,79 millions de personnes sont béné-ficiaires de la C2S, ce qui re
 \15. Il s’agit, en 2019, des bénéficiaires de la CMU-C. 16. Direction de la Sécurité sociale (2022, décembre). 17. En plus de la revalorisation annuelle habituelle au 1er avril. 18. Dont 77 580 à titre gratuit (essentiellement des personnes anciennement exonérées du ticket modérateur qui ont été basculées automatiquement dans le dispositif C2SG au 1er janvier 2024) et 610 seulement à titre payant.
 
 <!-- p. 295 -->
-<!-- entete-page: 35 La complémentaire santé solidaire (C2S) -->
 
 Avant la mise en place de la C2S en novembre 2019, les effectifs de bénéficiaires de la CMU-C ont augmenté chaque année au cours de la période 2009-2018, pour une hausse globale de 35 %. L’ACS, introduite en 2005, a, quant à elle, connu une forte croissance entre 2007 et 2019. Le nombre de bénéficiaires a presque été multiplié par quatre entre fin 2007 (330 000) et octobre 2019 (1,30 million).
 
@@ -10269,7 +9992,6 @@ solidaire, dont 8,8 % d’un contrat gratuit et 2,5 % d’un contrat avec part
 nd : non disponible. Lecture > En 2024, 43 % des bénéficiaires de la C2SG ont moins de 20 ans, contre 23 % de l’ensemble de la population début 2025. Champ > Population vivant en France pour la répartition par âge de l’ensemble de la population. Ensemble des personnes âgées de 15 ans ou plus vivant en France métropolitaine dans un logement ordinaire pour les caractéristiques sociodémographiques et l’état de santé ressenti. Population des consommants affiliés à l’ensemble des régimes (excepté Sénat et Assemblée nationale) pour la présence d’une affection de longue durée (ALD) et pour la répartition par âge des bénéficiaires de la C2S. Sources > Insee, population estimée au 1er janvier 2025, pour la répartition par âge de l’ensemble de la population ; DREES, enquête EHIS 2019, pour les caractéristiques sociodémographiques et l’état de santé ressenti des bénéficiaires de la C2S et de l’ensemble de la population ; SNDS 2024 (calculs DREES), pour la présence d’une ALD des bénéficiaires de la C2S et de l’ensemble de la population, ainsi que pour la répartition par âge des bénéficiaires de la C2S.
 
 <!-- p. 296 -->
-<!-- entete-page: La complémentaire santé solidaire (C2S) 35 -->
 
 ###### Graphique 1 Évolution du nombre de bénéficiaires de la CMU-C/C2SG et d’un contrat ACS/C2SP, depuis 2007
 
@@ -10378,11 +10100,10 @@ Notes > Jusqu’en 2018, les effectifs bénéficiant d’un contrat ACS sont ce
 ## Annexes
 
 <!-- p. 299 -->
-<!-- entete-page: 00 Annexe 1 > Sources et précisions méthodologiques Annexe 1 Xxx Xxx -->
 
 ### xx xxxx 00
 
-###### Sources et précisions méthodologiques
+###### Annexe 1 • Sources et précisions méthodologiques
 
 Cette annexe est composée de trois parties. Les sources de données présentées dans l’ouvrage sont exposées dans l’annexe 1.1. L’annexe 1.2 regroupe les nomenclatures et les choix méthodologiques retenus lors de l’exploitation des données issues de l’enquête Revenus fiscaux et sociaux (ERFS). Enfin, l’annexe 1.3 apporte des éléments sur des révisions méthodologiques dues à la refonte du système de production statistique de la CNAF en 2016.
 
@@ -10399,7 +10120,6 @@ BDF (enquête Budget de famille) : enquête de l’Insee qui vise à étudier le
 ###### BMS (enquête auprès des bénéficiaires de minima sociaux) : enquête réalisée par la DREES, qui s’inscrit dans le cadre du dispositif d’observation
 
 <!-- p. 300 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 statistique des situations des populations en dif-ficulté. Elle a pour principal objectif de mieux connaître les conditions de vie des bénéficiaires de minima sociaux. La dernière vague de l’enquête, que mobilisent les fiches de cet ouvrage, a été collectée fin 2018 et début 2019 : 12 180 personnes qui bénéfi-ciaient d’un minimum social ou de la prime d’ac-tivité au 31 décembre 2017 ont été interrogées en face-à-face. Elles n’étaient plus forcément bénéficiaires de cette allocation au moment de l’enquête. 3 720 personnes percevaient fin 2017 le revenu de solidarité active (RSA), 4 120 la prime d’activité, 1 530 l’allocation de solidarité spéci-fique (ASS), 1 960 l’allocation aux adultes handi-capés (AAH) et 1 820 une allocation du minimum vieillesse (ASV ou Aspa). Certaines personnes cumulaient les prestations. Dans les seuls cas du RSA et de la prime d’activité (prestations familialisées), le champ de l’enquête couvre les allocataires administratifs mais aussi leur éven-tuel conjoint. Pour les autres prestations, seuls les allocataires sont considérés. Pour la première fois, l’enquête a été étendue aux départements d’outre-mer (hors Mayotte) et aux bénéficiaires de la prime d’activité. Elle permet d’actualiser les enseignements tirés sur les conditions de vie des bénéficiaires de minima sociaux lors des trois éditions précédentes de l’enquête (2003, 2006 et 2012) et met surtout l’accent sur leurs revenus, leurs dépenses nécessaires et leur reste à vivre. Les personnes prises en charge par l’institution dans laquelle elles vivent (maisons de retraite, foyers d’accueil médicalisés, maisons d’accueil spécialisées), décédées ou ne pouvant pas être interrogées pour des raisons de santé ne font pas partie du champ de l’enquête. Il est estimé que le champ de l’enquête couvre 80 % des allocataires de l’AAH et 76 % de ceux du minimum vieillesse. La part des personnes hors champ est résiduelle pour le RSA, l’ASS et la prime d’activité. L’échantillon de l’enquête a été tiré, d’une part, dans l’échantillon national interrégimes d’alloca-taires de compléments de revenus d’activité et de minima sociaux (ENIACRAMS), géré par la DREES, pour les minima sociaux d’âge actif et pour la prime d’activité et, d’autre part, dans les fichiers
 
@@ -10410,7 +10130,6 @@ BPBAC (inscriptions dans les formations postbac-calauréat des établissements d
 CT-RPS (enquête Conditions de travail-Risques psychosociaux) : enquête de la Dares qui a pour objectif de mesurer les risques psychosociaux au travail. Cette enquête s’articule avec l’enquête Conditions de travail (CT) : entre 2013 et 2019, l’une ou l’autre de ces enquêtes (CT ou CT-RPS) a lieu tous les trois ans, en alternance. L’interrogation se fait en panel, chaque individu de l’échantillon étant interrogé trois fois de suite, c’est-à-dire pendant une durée de neuf ans au minimum. Comme l’enquête CT 2013, l’enquête CT-RPS 2016, que mobilise la fiche 16, comprend un volet « Individus » et un volet « Employeurs ». Le volet « Individus » a été collecté d’octobre 2015 à juin 2016, auprès de 27 000 personnes âgées de 15 ans ou plus. Le champ géographique de l’enquête comprend la France métropolitaine et les départements et régions d’outre-mer (sauf Mayotte). L’enquête de 2016 permet de mesurer l’évolution des conditions de travail (les deux tiers des questions sont identiques à CT 2013) et d’approfondir l’analyse des risques psycho-sociaux au travail.
 
 <!-- p. 301 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 DADS (déclaration annuelle de données sociales) : formalité déclarative que doit accom-plir toute entreprise employant des salariés. Dans ce document commun aux administrations fiscales et sociales, les employeurs fournissent annuellement et pour chaque établissement un certain nombre d’informations relatives à l’éta-blissement et aux salariés. L’Insee reçoit égale-ment ces données administratives et les exploite afin de produire des statistiques sur les salaires et l’emploi (voir fiche 20). La DADS a été rempla-cée par la déclaration sociale nominative (DSN) depuis début 2019 ; cette dernière vise à ras-sembler les déclarations sociales adressées par les employeurs aux organismes de protection sociale et permet une transmission mensuelle de données individuelles des salariés, à l’issue de la paie.
 
@@ -10419,7 +10138,6 @@ EHIS (enquête Santé européenne) : enquête réalisée environ tous les six an
 ENIACRAMS (échantillon national interrégimes d’allocataires de compléments de revenus d’activité et de minima sociaux) : panel annuel de bénéficiaires de compléments de revenus d’activité ou de minima sociaux, qui succède à l’ENIAMS (échantillon national interrégimes d’allocataires de minima sociaux). Sont intégrés dans son champ le revenu minimum d’inser-tion (RMI), l’allocation de parent isolé (API), le RSA, avec ou sans majoration, l’ASS, l’AAH et la prime d’activité. Il est réalisé à partir de données administratives collectées auprès des orga-nismes gestionnaires de ces prestations (CNAF, MSA et France Travail) et de l’Insee. Il s’agit d’un échantillon retenant les personnes nées entre le 1er et le 14 octobre et âgées de 16 à 64 ans au 31 décembre de chaque année jusqu’à la vague 2016. À partir de la vague 2017, l’échantillon est élargi aux naissances entre le 2 et le 5 jan-vier, entre le 1er et le 4 avril ou entre le 1er et le 4 juillet, en plus des naissances entre le 1er et le 14 octobre. Par ailleurs, à partir de 2017, toutes les personnes âgées de 16 ans ou plus sont prises en compte. L’échantillon permet de suivre l’évolution de la situation de ces personnes, non seulement vis-à-vis de ces prestations, mais aussi par rapport au chômage (indemnisé ou non). Il rend aussi compte des passages d’une prestation à une autre et de la persistance dans les revenus minima garantis. La première vague de l’ENIACRAMS a été constituée en 2002 et regroupe des bénéficiaires de minima sociaux inscrits au 31 décembre 2001. Les données de l’ENIACRAMS sont mobilisées pour les fiches 06, 20, 21, 22, 23, 24, 26 et 30. L’ENIACRAMS est enrichi chaque année par des données portant sur l’emploi. Jusqu’à la vague 2016, ces dernières ne portaient que sur l’emploi salarié. Elles étaient issues du panel tous salariés de l’Insee. Ce panel résulte du rappro-chement des déclarations annuelles de données sociales (DADS) – remplacées progressivement par la déclaration sociale nominative [DSN] –, des fichiers de paie des agents de l’État, du système d’information des agents des services publics (Siasp) ainsi que des salaires versés par les particuliers employeurs. Dans le cadre de l’enri-chissement de l’ENIACRAMS, les informations sur l’emploi salarié sont disponibles après agré-gation des différents postes de chaque salarié au sein de l’entreprise. Ainsi, pour un salarié donné, un seul poste par entre­prise où il a travaillé est donc pris en compte. Un poste au niveau d’une entreprise correspond à l’agrégation (en matière de salaire, de nombre d’heures travaillées et de durée de paie) de l’ensemble des postes occu-pés dans les différents établissements de cette entreprise. Un poste au niveau d’un établisse-ment correspond, quant à lui, à l’agrégation des différentes périodes d’emploi réalisées au sein de cet établissement, y compris si elles ont eu lieu lors de périodes disjointes. Jusqu’à mainte-nant, les études propres aux activités salariées des bénéficiaires de revenus minima garantis ont porté sur le seul poste principal des personnes, c’est-à-dire sur celui qui représente le salaire le plus élevé ou le plus grand nombre d’heures tra-vaillées parmi l’ensemble des postes occupés au 31 décembre par le bénéficiaire. À partir de la vague 2017, les données d’emploi enrichissant l’ENIACRAMS portent également sur l’emploi non salarié et elles sont désormais issues du panel tous actifs de l’Insee. Ce dernier correspond à l’agrégation des données issues du panel tous salariés et du panel non-salariés. Les données sur l’emploi salarié enrichissant l’ENIACRAMS sont donc inchangées et les don-nées sur l’emploi non salarié sont issues des déclarations sociales des indépendants. Ces dernières sont liées à leur affiliation au régime de protection sociale des travailleurs non sala-riés, l’Urssaf Caisse nationale (ex-Acoss [Agence centrale des organismes de sécurité sociale]) pour la sphère hors agricole et la CCMSA (Caisse centrale de la mutualité sociale agricole) pour la
 
 <!-- p. 302 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 sphère agricole. Occuper un poste non salarié au 31 décembre signifie que l’individu possède un compte actif affilié à l’un de ces deux régimes de protection sociale. Les données sur l’emploi non salarié appariées avec l’ENIACRAMS sont mobili-sées pour la fiche 20.
 
@@ -10430,7 +10148,6 @@ Enquête Emploi : enquête de l’Insee visant à obser-ver à la fois de mani�
 Enquête sur les allocations du minimum vieillesse : enquête annuelle réalisée par la DREES auprès des principaux organismes prestataires des allo-cations du minimum vieillesse qui vise à décrire les bénéficiaires de ces allocations (Aspa, ASV et anciennes allocations dites «  du premier étage »). Les organismes participants sont : la Caisse nationale d’assurance vieillesse (CNAV) en France métropolitaine, la Mutualité sociale agri-cole (MSA) pour les exploitants et salariés agri-coles, le fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE), la Caisse nationale de retraite des agents des col-lectivités locales (CNRACL), le service de l’allo-cation solidarité aux personnes âgées (Saspa), la Sécurité sociale des indépendants (SSI, intégrée au régime général depuis 2020), l’Établissement national des invalides de la marine (Enim), la
 
 <!-- p. 303 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 Caisse d’assurance vieillesse, invalidité et maladie des cultes (Cavimac), la caisse de prévoyance et de retraite du personnel de la SNCF (CPRPSNCF) et le régime minier. Depuis 2009, les allocataires relevant des caisses des départements et régions d’outre-mer (régime général et exploitants agricoles) ont pu être inté-grés à l’enquête (à l’exception de Mayotte). Cette dernière couvre ainsi 99,9 % des bénéficiaires de l’ASV ou de l’Aspa pour la France au 31 décembre 2023 (voir fiche 28). Seuls ne sont pas inclus dans le champ de l’enquête les allocataires relevant du régime de la fonction publique de l’État (FPE), du régime des professions libérales et de certains régimes spéciaux (Caisse nationale des industries électriques et gazières [CNIEG], service des pen-sions de la Banque de France, caisse de retraite du personnel de la Régie autonome des transports parisiens [CRPRATP], caisse de retraites des per-sonnels de l’Opéra de Paris [CROPERA], Caisse nationale des barreaux français [CNBF]), qui sont très peu nombreux.
 
@@ -10445,7 +10162,6 @@ I-Milo : application utilisée par les conseillers des missions locales pour sa
 OARSA (enquête sur l’orientation et l’accompa-gnement des bénéficiaires du RSA) : enquête annuelle menée par la DREES auprès des conseils départementaux et territoriaux sur l’orientation et l’accompagnement des bénéficiaires du RSA. Elle fait partie du système de suivi statistique prévu par la loi du 1er décembre 2008 généralisant le RSA et réformant les politiques d’insertion ; elle est centrée sur les bénéficiaires soumis aux droits et devoirs et récolte uniquement des données agrégées (voir fiche 18). 104 conseils départementaux ou territoriaux ont été interrogés pour la vague 2023 portant sur les données fin 2023, de manière à couvrir exhaustivement les territoires au sein desquels le RSA existe : tous les conseils départementaux de France métropolitaine et d’outre-mer, le conseil de la métropole de Lyon et les conseils territoriaux de Saint-Pierre-et-Miquelon, de Saint-Barthélemy et de Saint-Martin. 102 collectivités ont répondu à l’enquête sur les 104 interrogées. 101 présentent au moins un indicateur exploi-table à l’issue des traitements post-collecte de l’enquête. Chaque indicateur présenté dans cet ouvrage est calculé uniquement à partir des col-lectivités ayant fourni des réponses exploitables à tous les items du questionnaire entrant dans le calcul de cet indicateur, sans aucune impu-tation. Les analyses qui portent sur la France sont donc effectuées selon l’hypothèse que les données des collectivités répondantes repré-sentent celles de l’ensemble des collectivités de France. Cette hypothèse est plus vraisemblable pour certains indicateurs que pour d’autres. Plus précisément, plus les collectivités sont nom-breuses à avoir des résultats exploitables, plus l’hypothèse de représentativité des répondants est vraie.
 
 <!-- p. 304 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 ###### Siasp (système d’information des agents des services publics) : données annuelles produites par l’Insee à partir de fichiers administratifs, qui recensent les données sur l’emploi des agents des trois fonctions publiques et sur leurs rému-nérations (hors fonction publique hospitalière).
 
@@ -10464,7 +10180,6 @@ Nomenclatures Estimation des dépenses moyennes mensuelles pour le nombre total 
 ###### Microentrepreneur économiquement actif : un microentrepreneur est considéré comme économiquement actif s’il a déclaré un chiffre d’affaires positif dans l’année ou s’il a déclaré au moins un chiffre d’affaires positif au cours des
 
 <!-- p. 305 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 quatre trimestres qui ont suivi son assujettisse-ment (y compris l’année d’après). Surpeuplement : une situation de surpeuplement correspond à un logement dans lequel il manque au moins une pièce au regard de la composition du ménage. Le surpeuplement est dit « accen-tué » lorsque le manque est de deux pièces ou plus. La norme est la suivante : une pièce pour le ménage, une pièce par couple, une pièce par célibataire de 19 ans ou plus, une pièce pour deux enfants de moins de 19 ans s’ils sont de même sexe ou s’ils ont moins de 7 ans, sinon une pièce par enfant. Cette définition est utilisée pour cal-culer l’indicateur de pauvreté en conditions de vie (voir fiche 11). Dans la fiche sur les conditions de logement (fiche 12), la définition du surpeuplement est légèrement différente car la surface du logement est également prise en compte : il est considéré qu’il n’y a pas de surpeuplement lorsqu’une per-sonne seule vit dans un logement d’une pièce dont la surface est au moins égale à 25 m2 et, en revanche, qu’il y a surpeuplement quand un loge-ment comporte autant ou davantage de pièces que la norme mais offre moins de 18 m2 par per-sonne. Cette définition du surpeuplement est celle habituellement utilisée par l’Insee dans les études sur les conditions de logement.
 
@@ -10491,7 +10206,6 @@ Revenus d’activité : ils sont présentés sans la déduction de la CSG (impo
 Revenus de remplacement et pensions alimen-taires : ils sont présentés sans la déduction de la CSG (imposable et non imposable) et de la CRDS mais sont nets des cotisations sociales. Les pensions alimentaires considérées sont la diffé-rence entre les pensions alimentaires reçues et les pensions alimentaires versées.
 
 <!-- p. 306 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 ###### Seniors sans emploi ni retraite : ils sont définis comme les personnes âgées de 53 à 69 ans n’ayant déclaré au cours de l’année 2022 ni revenu d’activité, ni pension de retraite, en propre ou de réversion.
 
@@ -10506,7 +10220,6 @@ Conséquences en termes de ruptures de séries dans l’ENIACRAMS La refonte du 
 2016 incluse, les données de la CNAF alimentant l’ENIACRAMS sont les données semi-défini-tives et ce sont les seules disponibles. Depuis la vague 2017, les données définitives le sont éga-lement et restent les seules disponibles depuis la vague 2020. La période 2017-2019 constitue une période de transition pour laquelle les trois vagues annuelles de l’ENIACRAMS sont alimentées, d’une part, à partir des données semi-définitives de la CNAF et, d’autre part, à partir des données définitives. Depuis l’édition 2021 de cet ouvrage, dès que cela est possible, ce sont désormais les vagues de l’ENIACRAMS alimentées à partir des données définitives qui sont mobilisées. La disponibilité des deux types de données sur la période 2017-2019 permet d’étudier les ruptures de séries engendrées sur les résultats issus de l’ENIACRAMS. En plus du léger effet sur le nombre de bénéficiaires des prestations (tableau 1), le passage aux données définitives de la CNAF peut avoir des conséquences, entre autres, sur trois aspects analysés dans cet ouvrage à partir de l’ENIACRAMS : les effectifs des bénéficiaires cumulant plusieurs minima sociaux ou cumulant la prime d’activité avec un minimum social ; les trajectoires de sortie et d’entrée d’une année sur l’autre dans les minima sociaux et dans la prime d’activité ; l’ancienneté et la récurrence dans les minima sociaux. Concernant les cumuls de prestations, les conséquences du passage des données semi-définitives aux données définitives sont quasiment inexistantes pour le cumul du RSA et de l’ASS et le cumul de l’AAH et de l’ASS ; il est perceptible pour le cumul de l’AAH avec le RSA. Ainsi, fin 2019, 0,8 % des bénéficiaires de l’AAH perçoivent également le RSA selon les données définitives, contre 0,5 % selon les don-nées semi-définitives. Quant aux bénéficiaires de la prime d’activité, les parts percevant éga-lement l’AAH ou l’ASS sont quasiment égales avec les deux types de données. En revanche, ils sont légèrement plus nombreux à percevoir également le RSA selon les données définitives : fin 2019, 8,9 % des bénéficiaires de la prime d’activité perçoivent également le RSA selon les données définitives, contre 8,6 % selon les don-nées semi-définitives. L’analyse des trajectoires de sortie et d’entrée dans les minima sociaux est légèrement modi-fiée par le passage aux données définitives avec un effet à la baisse pour les taux de sortie et d’entrée à un an. Ces baisses sont d’ampleurs similaires en variation absolue pour les béné-ficiaires du RSA et de l’AAH mais sont beau-coup plus importantes en termes relatifs pour les bénéficiaires de l’AAH. Entre fin 2018 et fin 2019, le taux de sortie des minima sociaux depuis l’AAH pour les bénéficiaires âgés de 16 à 58 ans fin 2018 diminue de 16 % (-0,8 point) en passant des données semi-définitives aux données définitives (tableau 2) et le taux d’en-trée dans les minima sociaux par l’AAH pour les bénéficiaires âgés de 16 à 64 ans fin 2019 baisse de 9 % (-0,7 point) [tableau 3]. L’effet est éga-lement à la baisse pour les taux de sortie et d’entrée à un an dans la prime d’activité mais elle est très légère : 28,0 % des bénéficiaires de la prime d’activité fin 2018 âgés de 16 à 58 ans n’en bénéficient plus fin 2019 selon les données semi-définitives, contre 27,6 % selon les don-nées définitives, et 50,1 % des bénéficiaires de la prime d’activité fin 2019 âgés de 16 ans ou
 
 <!-- p. 307 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 plus n’en bénéficiaient pas un an auparavant selon les données semi-définitives, contre 49,3 % selon les données définitives. Enfin, les conséquences du passage aux données définitives sont plus difficilement estimables pour l’étude des parcours durant dix ans dans les minima sociaux puisqu’elles ne sont pas dis-ponibles pour les vagues antérieures à 2017 alors que, depuis la vague 2020, ce sont les données semi-définitives qui ne sont plus disponibles. Il faut donc nécessairement associer les deux types de données pour étudier sur une longue période l’ancienneté et la récurrence dans les minima sociaux des bénéficiaires fin 2023 (sur les-quels porte la fiche 22 sur les trajectoires passées des bénéficiaires de minima sociaux). Dans l’édi-tion 2021, utiliser les données semi-définitives pour toute la période 2009-2019 plutôt que les données semi-définitives de 2009 à 2016 et les données définitives de 2017 à 2019 n’aurait conduit qu’à de faibles écarts : par exemple, parmi les bénéficiaires d’un minimum social fin 2019 âgés de 16 à 64 ans, 9,0 % ne percevaient pas de minimum social fin 2018 mais avaient déjà perçu un minimum social entre 2009-2017, contre 8,4 % en mobilisant les données défini-tives pour les vagues 2017 à 2019.
 
@@ -10526,7 +10239,6 @@ plus n’en bénéficiaient pas un an auparavant selon les données semi-défini
 RSO : revenu de solidarité. Champ > France. Sources > CNAF et MSA.
 
 <!-- p. 308 -->
-<!-- entete-page: Annexe 1 > Sources et précisions méthodologiques -->
 
 ###### Tableau 2 Taux de sortie des minima sociaux d’une fin d’année à la suivante, selon le dispositif et les données CNAF utilisées
 
@@ -10555,7 +10267,6 @@ RSO : revenu de solidarité. Champ > France. Sources > CNAF et MSA.
 \1. L’ensemble des minima sociaux comprend ici l’AAH, l’ASS et le RSA. Note > Les taux d’entrée sont calculés en prenant en compte également les données de la MSA. Lecture > Selon les données semi-définitives de la CNAF, 24,4 % des bénéficiaires du RSA fin 2018 ne bénéficiaient d’aucun minimum social fin 2017. Selon les données définitives de la CNAF, 23,9 % des bénéficiaires du RSA fin 2018 ne bénéficiaient d’aucun minimum social fin 2017. Champ > France, bénéficiaires âgés de 16 à 64 ans au 31 décembre 2018 ou 2019. Source > DREES, ENIACRAMS.
 
 <!-- p. 309 -->
-<!-- entete-page: Annexe 2 -->
 
 ###### Autres prestations présentées dans les précédentes éditions de Minima sociaux et prestations de solidarité
 
@@ -10583,9 +10294,8 @@ Une fiche portant sur l’AER-R, prestation suppri-mée depuis le 1er janvier 20
 Une fiche portant sur l’ATA, prestation supprimée depuis le 1er septembre 2017 sauf pour les per-sonnes qui avaient des droits ouverts à cette date, et qui s’éteint progressivement (300 allocataires fin 2022), est disponible dans l’édition 2020 de l’ouvrage Minima sociaux et prestations sociales (fiche 26) : drees.solidarites-sante.gouv.fr.
 
 <!-- p. 310 -->
-<!-- entete-page: Annexe 3 Annexe 3 > Glossaire Xxx 00 -->
 
-###### Glossaire
+###### Annexe 3 • Glossaire
 
 ###### A
 
@@ -10606,7 +10316,6 @@ AF (allocations familiales) : elles sont versées à toutes les familles ayant a
 AI (allocation d’insertion) : créée en 1984, elle était initialement destinée à certains deman-deurs d’emploi qui ne pouvaient prétendre à l’in-demnisation du chômage, car ils ne justifiaient pas d’une activité professionnelle passée suffi-sante. Depuis 1992, elle était réservée aux déte-nus libérés après une incarcération d’au moins deux mois, aux personnes en attente de réinser-tion ou en instance de reclassement (rapatriés, apatrides, réfugiés et personnes ayant sollicité l’asile en France, salariés expatriés non couverts par le régime d’assurance chômage, etc.). Elle a été remplacée par l’allocation temporaire d’at-tente (ATA) en novembre 2006 (voir fiche 25).
 
 <!-- p. 311 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### Aides exceptionnelles liées à l’inflation : voir Indemnité inflation et Prime de rentrée.
 
@@ -10631,7 +10340,6 @@ APL (aide personnalisée au logement) : aide au logement créée en 1977, elle e
 ARFS (aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine) : elle a été remplacée depuis le 1er juillet 2020 par l’aide à la vie familiale et sociale des anciens migrants dans leur pays d’origine (AVFS). La mise
 
 <!-- p. 312 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### en place de l’AVFS vise à simplifier les conditions d’attribution de cette aide pour lever les freins à son déploiement. Voir AVFS.
 
@@ -10658,7 +10366,6 @@ ASS (allocation de solidarité spécifique) : créée en 1984, elle garantit des
 ASV (allocation supplémentaire vieillesse) : créée en 1956, l’allocation du second étage du minimum vieillesse (voir fiche 28) s’adresse aux personnes âgées de 65 ans ou plus (ou ayant atteint l’âge légal de départ à la retraite pour inaptitude) et leur assure un niveau de revenu égal au minimum vieillesse. Elle est encore ver-sée aux bénéficiaires des anciennes allocations du minimum vieillesse, qui n’ont pas choisi de recevoir l’Aspa.
 
 <!-- p. 313 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### AT (accident du travail) : accident qui survient par le fait ou à l’occasion du travail.
 
@@ -10683,7 +10390,6 @@ AVTS (allocation aux vieux travailleurs salariés) : créée en 1941, elle cons
 ###### BEP (brevet d’études professionnelles) : étape vers le baccalauréat professionnel qui s’ob-tient en trois ans, après la classe de troisième.
 
 <!-- p. 314 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 Diplôme national intermédiaire, il atteste l’ac-quisition de compétences professionnelles mais n’est pas obligatoire pour l’obtention du baccalauréat professionnel. Il a été supprimé à l’issue de la session 2021.
 
@@ -10706,7 +10412,6 @@ Catégories de demandeurs d’emploi : les demandeurs d’emploi inscrits à F
 CCAS (centre communal d’action sociale) : éta-blissement public communal. Ses principaux domaines d’intervention sont : l’aide sociale légale qui, selon la loi, est sa seule attribution obligatoire, l’animation des activités sociales, l’aide sociale facultative et l’action sociale. Pour ces trois der-niers domaines, le CCAS dispose d’une grande liberté d’intervention et met en œuvre une poli-tique sociale déterminée par les élus locaux.
 
 <!-- p. 315 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### CCMSA : voir MSA.
 
@@ -10731,7 +10436,6 @@ CIAS (centre intercommunal d’action sociale) : mis en place dans les petites c
 ###### CLCA (complément de libre choix d’activité) : créé en 2004, ce dispositif était attribué aux
 
 <!-- p. 316 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 parents choisissant d’interrompre ou de réduire leur activité professionnelle pour s’occuper d’un enfant de moins de 3 ans (voir fiche 33) ou, dans le cas d’une adoption, de moins de 20 ans. Le CLCA pouvait être perçu à taux réduit ou à taux plein suivant que le parent choisisse de tra-vailler à temps partiel ou d’arrêter totalement son activité. Ce complément concernait les foyers dont les enfants sont nés ou arrivés dans le cadre d’une procédure d’adoption avant le 1er janvier 2015. Après cette date, le CLCA est remplacé par la prestation partagée d’éducation de l’enfant (Prepare).
 
@@ -10754,7 +10458,6 @@ Conjugalisé : une prestation est dite « conju-galisée » lorsque seules les
 ###### COR (Conseil d’orientation des retraites) : lieu permanent d’études et de concertation entre les principaux acteurs du champ des retraites.
 
 <!-- p. 317 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### CRDS (contribution pour le remboursement de la dette sociale) : impôt créé en 1996 sur le modèle de la contribution sociale généralisée (CSG).
 
@@ -10785,7 +10488,6 @@ ECTS (European Credits Transfer System) : points accumulés chaque semestre par 
 Épide (établissement pour l’insertion dans l’em-ploi) : les centres Épide s’adressent à tout jeune sans diplôme ou qualification professionnelle qui rencontre des difficultés à trouver un travail ou une formation. Il trouvera, dans l’un de ces centres, une structure qui l’accompagnera dans
 
 <!-- p. 318 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### une formation, pendant une durée de huit mois environ, pour faciliter son insertion profession-nelle (voir fiche 31).
 
@@ -10814,7 +10516,6 @@ Gipa (garantie contre les impayés de pen-sions alimentaires) : expérimentée e
 ###### IFI (impôt sur la fortune immobilière) : cet impôt s’adresse aux contribuables dont la valeur nette du patrimoine immobilier excède 1,3 million d’euros.
 
 <!-- p. 319 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 Indemnité inflation : aide exceptionnelle et individuelle mise en place pour faire face à la hausse des prix de l’énergie et des carburants fin 2021, à destination de toutes les personnes de plus de 16 ans résidant en France et dont la rémunération, entre le 1er janvier et le 31 octobre 2021, a été inférieure à 2 000 euros nets par mois. D’un montant de 100 euros, cette aide a été ver-sée en une seule fois entre décembre 2021 et février 2022. Elle visait 38 millions de personnes. Le total des dépenses pour l’indemnité inflation a été de 3,8 milliards d’euros (voir fiches 02 et 03).
 
@@ -10845,7 +10546,6 @@ Mission locale : organisme chargé d’aider les jeunes de 16 à 25 ans à réso
 MP (maladie professionnelle) : contrairement à l’accident du travail et à l’accident de trajet, les maladies professionnelles ne font pas l’objet d’une définition légale générale. Ce sont des tableaux spécifiques qui définissent celles qui sont indemnisables et précisent, pour chaque type d’affection, les conditions à remplir (délai de prise en charge, durée d’exposition au risque et liste d’activités concernées).
 
 <!-- p. 320 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 MSA ou CCMSA (Mutualité sociale agricole) : caisse de protection sociale des agriculteurs. On distingue le régime MSA des non-salariés de celui des salariés.
 
@@ -10874,7 +10574,6 @@ PAS (prêt d’accession sociale) : prêt immobi-lier accordé aux personnes aya
 Pauvreté en conditions de vie : elle aborde la notion de pauvreté à travers les privations et dif-ficultés ressenties par les ménages (voir fiche 11). Cet indicateur est calculé à partir de l’enquête SRCV (Statistiques sur les ressources et les condi-tions de vie) de l’Insee. Vingt-sept difficultés sont retenues. Elles couvrent quatre dimensions : les contraintes budgétaires, les retards de paiement, les restrictions de consommation et les difficultés de logement. On considère conventionnellement comme « taux de pauvreté en conditions de vie » la proportion de ménages subissant au moins huit carences ou difficultés parmi les vingt-sept retenues. Pour être considéré en difficulté vis-à-vis de l’une des quatre dimensions, le nombre de privations ou de difficultés qu’un ménage doit rencontrer diffère selon la dimension considérée : au moins trois difficultés sur les six existantes pour les contraintes budgétaires, au moins une sur trois pour les retards de paiement, au moins quatre sur neuf pour les restrictions de consommation et au moins trois sur neuf pour les difficultés liées au logement. L’indicateur de pauvreté en condi-tions de vie était jusqu’en 2019 l’indicateur de référence en France sur les privations et les diffi-cultés. Depuis 2020, cet indicateur est remplacé par l’indicateur européen de privation matérielle et sociale (voir Privation matérielle et sociale).
 
 <!-- p. 321 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### Pauvreté monétaire relative : une personne est considérée pauvre lorsque son niveau de vie est inférieur au seuil de pauvreté.
 
@@ -10895,7 +10594,6 @@ PLIE (plan local pluriannuel pour l’insertion et l’emploi) : dispositif ayan
 PPAE (projet personnalisé d’accès à l’emploi) : dispositif d’accompagnement des deman-deurs d’emploi visant à accélérer leur retour à l’emploi. Il est établi par l’intéressé en coopé-ration avec France Travail. Les bénéficiaires du RSA dont l’accompagnement est effectué par France Travail (et Pôle emploi avant janvier 2024)
 
 <!-- p. 322 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### établissent un PPAE avec leur conseiller. Depuis le 1er janvier 2025, le PPAE a été remplacé par le « contrat d’engagement ».
 
@@ -10914,7 +10612,6 @@ Prime de Noël : prime exceptionnelle versée chaque année en complément de l
 Prime de rentrée : aide exceptionnelle de soli-darité mise en place à l’automne 2022 afin de limiter les conséquences de la hausse des prix à la consommation sur le budget des ménages les plus modestes. Cette aide s’adresse, d’une part, aux allocataires, au titre du mois de juin 2022, du RSA, de l’AAH, du minimum vieil-lesse, des aides au logement (APL, ALF, ALS), de l’ASS, du RSO, de l’AVFS, de l’aide financière à l’insertion sociale et professionnelle (AFIS), de l’allocation équivalent retraite (AER) ainsi qu’aux étudiants boursiers (au titre de septembre 2022) et, d’autre part, aux bénéficiaires de la prime d’activité ne percevant aucune des prestations précédemment citées. Son montant s’élève à 100 euros par foyer, majorés de 50 euros par enfant à charge effective et permanente pour les premiers, et à 28 euros, majorés de 14 euros par enfant à charge effective et permanente pour les seconds. Le versement de cette prime a été effectué respectivement en septembre et en novembre 2022.
 
 <!-- p. 323 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 Privation matérielle et sociale : l’indicateur européen de privation matérielle et sociale correspond à la part de personnes vivant en logement ordinaire ne pouvant pas couvrir les dépenses liées à au moins cinq éléments de la vie courante sur treize considérés comme souhaitables, voire nécessaires, pour avoir un niveau de vie acceptable. Cet indicateur est calculé à partir de l’enquête SRCV (Statistiques sur les ressources et les conditions de vie) de l’Insee. Il remplace depuis 2020 l’indicateur de pauvreté en conditions de vie. Sur les treize dif-ficultés retenues, cinq ne sont pas dans l’ancien indicateur (elles sont indiquées ci-dessous par une astérisque) :
 
@@ -10951,7 +10648,6 @@ PTS (prime transitoire de solidarité) : créée le 1er juin 2015, pour les gé
 Puma (protection universelle maladie) : créée le 1er janvier 2016, elle remplace la CMU (couverture maladie universelle) de base. Elle est destinée aux personnes exerçant une activité profession-nelle ou résidant en France de manière stable et régulière et n’ayant pas de couverture maladie de base (voir fiche 35).
 
 <!-- p. 324 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### Q
 
@@ -10974,7 +10670,6 @@ RFR (revenu fiscal de référence) : calculé par l’administration, ce revenu 
 RMI (revenu minimum d’insertion) : créé en décembre 1988, il visait à garantir un revenu minimum à toute personne résidant légale-ment sur le territoire français et âgée d’au moins 25 ans (ou assumant la charge d’un enfant né ou à naître). Il était assorti, en contrepartie, d’un engagement à suivre des actions d’insertion et a été sous la pleine responsabilité des départe-ments à partir de 2004. Le RMI a été remplacé par le RSA en France métropolitaine à partir
 
 <!-- p. 325 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### du 1er juin 2009, puis dans les DROM à partir du 1er janvier 2011 (voir fiche 23).
 
@@ -11001,7 +10696,6 @@ Smic (salaire minimum interprofessionnel de croissance) : salaire horaire minimu
 ###### Surpeuplement : voir annexe 1.2.
 
 <!-- p. 326 -->
-<!-- entete-page: Annexe 3 > Glossaire -->
 
 ###### T
 

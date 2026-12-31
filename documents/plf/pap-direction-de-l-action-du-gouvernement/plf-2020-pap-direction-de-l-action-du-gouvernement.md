@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Direction de l'action du Gouvernement
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -143,7 +140,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 - garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens : le secretariat général du Gouvernement (SGG) veille, sous l’autorité du Premier ministre, à l’organisation du travail interministériel ainsi qu’à la programmation de l’activité normative, à sa qualité et à sa cohérence. Il consacre ainsi un soin particulier, dès le stade de rédaction des projets de lois, à la préparation et au suivi des mesures règlementaires d’application des textes adoptés par le Parlement. Le secretariat général des affaires européennes (SGAE) assure quant à lui, sous l’autorité du Premier ministre, la coordination des relations entre les autorités gouvernementales françaises et la représentation française auprès des institutions européennes ; il suit attentivement les mesures de transposition des directives européennes. La poursuite des résultats positifs obtenus ces dernières années (réduction du nombre de textes législatifs ou communautaires dépourvus de mesures d’application, réduction des délais d’élaboration des mesures réglementaires d’application des lois et des mesures de transposition des directives…) restera un objectif prioritaire. Par ailleurs, le secretariat général de la défense et de la sécurité nationale (SGDSN) poursuivra son travail de coordination interministérielle en matière de sécurité et de défense et de renforcement de la politique de sécurité des systèmes d’information ; enfin le service d’information du Gouvernement disposera de moyens accrus afin de mieux coordonner la communication des différents ministères, développer la communication digitale et la data-analyse et améliorer l’évaluation et la performance des actions de communication gouvernementale ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Direction de l'action du Gouvernement Mission 9 -->
 
 - renforcer les moyens dévolus à la lutte contre le terrorisme, aux moyens des services de renseignement et à la coordination de la politique de sécurité et de défense nationale. Le groupement interministériel de contrôle (GIC) et l'Agence nationale pour la sécurité des systèmes d'information (ANSSI) poursuivront en 2020 leur montée en puissance ;
 
@@ -165,7 +161,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -208,7 +203,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Direction de l'action du Gouvernement Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -244,7 +238,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p012-t114 pages=12 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -276,7 +269,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Direction de l'action du Gouvernement Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -311,7 +303,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p014-t128 pages=14 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -344,7 +335,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Direction de l'action du Gouvernement Mission 15 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -357,7 +347,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 129 -->
 
 # Coordination du travail gouvernemental
 
@@ -376,7 +365,6 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -411,7 +399,6 @@ Sous la responsabilité du Secrétaire général du Gouvernement, le programme 1
 - optimiser le coût et la gestion des fonctions support.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Coordination du travail gouvernemental Programme n° 129 19 -->
 
 <!-- tableau id=p019-t168 pages=19 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -443,7 +430,6 @@ Sous la responsabilité du Secrétaire général du Gouvernement, le programme 1
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -480,7 +466,6 @@ Les deux sous-indicateurs concernés restent présentés de manière globale mai
 Dans l’exercice de sa mission de coordination interministérielle, le secrétariat général du Gouvernement veille, sous l’autorité du Premier ministre, à la programmation de l’activité normative. À ce titre, il entre dans ses attributions de prévenir le risque de carence du Gouvernement dans l’adoption des décrets nécessaires à l’application des lois.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 21 -->
 
 Le secrétariat général du Gouvernement doit ainsi contribuer à ce que les décrets soient adoptés dans le délai raisonnable au-delà duquel, selon le juge administratif, naît une faute de l’État à n’avoir pas pris les mesures conditionnant l’application de la loi. A cet effet, il est en mesure de déployer, sous l’autorité du cabinet du Premier ministre, un ensemble d’actions propres à éviter des retards. Il consacre un soin particulier à l’examen de la question de l’application des lois dès le stade de la préparation des projets législatifs du Gouvernement. De plus, il a la charge de la mise à jour de l’information publiquement diffusée par  le  Gouvernement sur  le  site internet Légifrance quant à l’état de l’application des lois. Il peut également, dans une certaine mesure, contribuer à la programmation des travaux du Conseil d’État pour permettre la parution des décrets soumis à son examen dans les meilleurs délais.
 
@@ -499,7 +484,6 @@ Cet objectif mérite, dans le contexte actuel, une attention encore accrue. Dans
 L’organisation du suivi de la transposition des directives au plan interne résulte notamment de la circulaire du 27 septembre 2004 relative à la procédure de transposition en droit interne des directives et décisions-cadres négociées dans le cadre des institutions européennes. Cette circulaire rappelle tout particulièrement que «  chaque ministère assume, dans son domaine propre, la responsabilité de la préparation de la transposition du droit européen en droit interne ». Le secrétariat général des affaires européennes (SGAE) accompagne ce processus en assurant une mission d’impulsion et de coordination en matière de transposition des directives. Un groupe de haut niveau, coprésidé par le Secrétaire général du Gouvernement et par la Secrétaire générale des affaires européennes, se réunit à échéances régulières pour assurer le suivi des transpositions, notamment lorsqu’elles appellent un vecteur législatif.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR mission Taux d'application des lois
 
@@ -578,7 +562,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 23 -->
 
 Sous-indicateurs: Nombre cumulé de mesures appliquées dans un « délai inférieur ou égal à 6 mois », « entre 6 mois et 12 mois », « supérieur à 12 mois », pendant la législature
 
@@ -611,7 +594,6 @@ Précisions méthodologiques
 Source des données : les données relatives au numérateur sont fournies par le secteur juridique du SGAE qui anime le réseau des correspondants ministériels de la transposition. Il exploite la base de données « transposition des directives », actualisée à partir des résultats des réunions interministérielles trimestrielles organisées au SGAE et des réunions des groupes à haut   niveau de  la  transposition,  coprésidées par le  Secrétaire général du Gouvernement et la Secrétaire générale des affaires européennes. Les données  relatives  au  dénominateur  sont  transmises  par  la Commission européenne qui recense le nombre total de directives en vigueur assurant le fonctionnement du marché intérieur.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Modalités de calcul : les résultats sont obtenus à partir du quotient suivant :
 
@@ -661,7 +643,6 @@ Le Service d’information du Gouvernement (SIG) est notamment chargé d’infor
 - les campagnes d’information portées par les ministères.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 25 -->
 
 Afin de mener à bien ses missions, le SIG s’appuie sur :
 
@@ -703,7 +684,6 @@ Précisions méthodologiques
 Sous-indicateur « Sentiment d’information sur l’action du gouvernement »
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Sources des données  Les données sont fournies trimestriellement par le département analyse du SIG à partir d’une enquête réalisée par un institut de sondages en mars, juin, septembre et décembre de chaque année. Chaque enquête est réalisée en ligne auprès d’un échantillon national de 1000 individus représentatif de la population âgée de 18 ans et plus. La représentativité de l’échantillon est assurée selon la méthode des quotas (sexe, âge, profession du chef de ménage) après stratification par régions et catégories d’agglomération. La question est formulée de la façon suivante : « D’une manière générale, vous sentez-vous très bien, assez bien, assez mal ou très mal  informé sur  l’action du Gouvernement ?  »
 
@@ -760,7 +740,6 @@ C'est pourquoi, à ce stade, la prévision 2020 est établie à 50 millions de v
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 27 -->
 
 Précisions méthodologiques
 
@@ -797,7 +776,6 @@ Le plan national de mobilisation contre les addictions 2018-2022 prévoit une d�
 L'indicateur retenu au titre de cet objectif stratégique permet de mesurer la performance du pilotage de la MILDECA au niveau territorial et la capacité de mobilisation des partenaires locaux.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
@@ -844,7 +822,6 @@ France Stratégie est un organisme de réflexion, d’expertise et de concertati
 France Stratégie est également chargé de coordonner un réseau de huit organismes : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Conseil d’orientation pour l’emploi (COE), le Centre d’études prospectives et d’informations internationales (CEPII), et  trois  Hauts  conseils  qui  lui  ont  été  rattachés en 2014 : le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS), et le Haut Conseil de la famille, de l'enfance, et de l'âge (HCFEA). France Stratégie héberge également le Haut Conseil pour le climat (HCC), créé par décret le 15 mai 2019 et chargé d’apporter un éclairage indépendant sur la politique du Gouvernement en matière de climat.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 29 -->
 
 ### INDICATEUR Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
@@ -880,7 +857,6 @@ Concernant le premier sous-indicateur relatif au nombre de visites, le résultat
 Concernant le second sous-indicateur relatif à la visibilité médiatique, les prévisions précédentes, jusqu’en 2018, se situaient à des niveaux supérieurs aux réalisations en raison de la publication de rapports transversaux majeurs, qui entraînaient une visibilité importante mais pour un nombre réduit de citations médias. Depuis 2018, le retour à la publication de notes d’analyses thématiques et l’accroissement de la notoriété de France Stratégie et de son réseau ont inversé cette tendance, en faveur d’une progression régulière de  ce sous-indicateur de visibilité médiatique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF mission
 
@@ -920,7 +896,6 @@ Au titre des mutualisations, la DINSIC construit d’une part, via le SCN RIE, l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 31 -->
 
 Précisions méthodologiques
 
@@ -967,7 +942,6 @@ En 2019, plusieurs éléments contribueront à la hausse de cet indicateur :
 - La labellisation en 2019 de nouvelles catégories de produits et de services ainsi que le lancement de nouveaux référentiels et du cadre de certification européen ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - Le déploiement des services de détection au profit des réseaux ministériels et étatiques qui se poursuit de manière linéaire.
 
@@ -1034,7 +1008,6 @@ La direction interministérielle du numérique et du système d’information et
 La démarche d'urbanisation animée par la DINSIC, doit ainsi amener : transparence, agilité, moindre coût et interopérabilité. Pour atteindre ce résultat, l’ensemble des ministères s’est lancé dans une démarche permanente,   de long terme, qui doit être comprise et acceptée par tous les acteurs du système d'information (métier, MOA, MOE), rester pragmatique et privilégier les opportunités liées aux projets. De ce fait, un cadre commun d’urbanisation SI   de l’État et un cadre commun d’architecture des référentiels de données ont été élaborés, et des responsables de zones fonctionnelles sont en cours  d’identification.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 33 -->
 
 Par ailleurs, les grands projets informatiques de l’État (plus de 9 millions d’euros) sont sécurisés par la soumission à avis conforme au directeur de la DINSIC, selon l’article 3 du décret n° 2014-879 relatif au système d'information et de communication de l'État (chaque projet est alors évalué selon 5 axes : stratégie, finances, gouvernance, réalisation et planning) et peuvent faire l’objet d’appui en cas de difficulté.
 
@@ -1075,7 +1048,6 @@ L’objectif fixé à la DINSIC vise à apprécier son action d’accompagnement
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1116,7 +1088,6 @@ La mise en œuvre effective de la loi pour une République numérique depuis le 
 L’évolution significative du nombre de producteurs de données ainsi que la monté en qualité des   ressources publiées en  open  data a un impact important sur l’évolution  du  nombre  de  contributeurs  actifs  côté  réutilisateurs.  La récente publication des données de « Demande de Valeur Foncière (DVF) », relatives aux transactions immobilières réalisées sur les 5 dernières années a permis de donner une grande visibilité à la plateforme data.gouv.fr ce qui a permis le développement de nombreux services innovants basés sur ces données. Par ailleurs, les équipes d’Étalab valorisent régulièrement les données à fort impact et les réutilisations marquantes afin de donner de la visibilité aux réutilisateurs. Cette mise en visibilité permet d’accélérer le développement des usages.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 35 -->
 
 ### OBJECTIF
 
@@ -1166,7 +1137,6 @@ Le ratio d’efficience bureautique  de  la  Division des  systèmes d'infor
 Le ratio pour 2020 est estimé à 1 233 €. Cette diminution par rapport à 2019 s’explique par le caractère « exceptionnel» de l’année 2019 compte tenu des deux chantiers évoqués ; ces effets ne se renouvelleront pas en 2020, qui devrait correspondre à une année de fonctionnement normal.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### Justification SGDSN :
 
@@ -1229,7 +1199,6 @@ La prévision 2020 résulte d'une SUN de 45 954 m², stable par rapport à 2019 
 Les bâtiments libérés par le regroupement de services dans l’ensemble immobilier Ségur-Fontenoy (immeubles situés Cité Martignac, 113  rue de Grenelle, 19 rue de Constantine) n’ont pas encore été cédés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 37 -->
 
 Pour les sites en gestion, sur l’ensemble de l’année, le montant d’entretien courant s’élève à 8  073 010 € pour une surface de 85 800 m² SUB. L’augmentation du ratio résulte de travaux effectués en fin d’année 2018 mais réglés début 2019. Ces opérations ont concerné tant les sites historiques que l’ensemble immobilier Ségur-Fontenoy pour permettre en particulier l'accueil de l' OFDT ainsi qu'une densification dans Ségur-Fontenoy.
 
@@ -1281,7 +1250,6 @@ A noter : les effectifs « gérants » du programme 333 ont été retirés du
 Les quotités individuelles déclarées ont été multipliées à l’ETPT de chaque gérant. Puis un coefficient de 80% a été appliqué afin de prendre en compte la part d'agents intégralement gérés et compris dans le plafond d'emploi.  Le résultat de cette méthodologie se résume au tableau ci-dessous pour la prévision actualisée 2019 et la prévision 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 <!-- tableau id=p038-t120 pages=38 -->
 | Gérants hors SGDSN | Gestion Admin | Paye Pens. | Formation | Cond. Trav | Pilotage RH | Carr. Comp | Veille statu.règ. |
@@ -1326,7 +1294,6 @@ Si l’effectif « gérants » a, par voie de conséquence et par soucis d’a
 Pour la prévision 2020, le ratio reste le même à ce stade pour tenir notamment compte de la caractéristique des SPM et de la nécessité de maintenir la grande réactivité de ses services dans l’accompagnement du changement.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 39 -->
 
 ### INDICATEUR Respect des coûts et délais des grands projets d'investissement
 
@@ -1381,7 +1348,6 @@ Modalités de calcu l : le gain achat mesure la performance de la fonction achat
 Cet indicateur couvre les programmes budgétaires suivants : 112, 126, 129, 137, 157, 158, 162, 164, 165, 308, 340 et 333, 421, 422, 423, 623, 624.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1426,7 +1392,6 @@ Pour 2020, la prévision est de 5,08%
 La cible 2020 de 6% correspond à l’obligation légale d’emploi.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1465,7 +1430,6 @@ La cible 2020 de 6% correspond à l’obligation légale d’emploi.
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1502,7 +1466,6 @@ La cible 2020 de 6% correspond à l’obligation légale d’emploi.
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 43 -->
 
 <!-- tableau id=p043-t226 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1529,7 +1492,6 @@ La cible 2020 de 6% correspond à l’obligation légale d’emploi.
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -1556,7 +1518,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1579,7 +1540,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1611,7 +1571,6 @@ Le programme 129 ne connaît pas d'évolution de maquette pour le PLF 2020.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 47 -->
 
 <!-- tableau id=p047-t264 pages=47 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1646,7 +1605,6 @@ Les crédits de titre 2 font l'objet de transferts sortants à hauteur de 38 ETP
 - 1 ETPT et 80 000 € à destination du programme 124 "Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative" au titre du transfert à la direction de la jeunesse, de l'éducation populaire et de la vie associative (DJEPVA) des missions du haut-commissaire à l'engagement civique.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits de titre 2 font également l'objet de transferts entrants à hauteur de 20 ETPT (hors opérateurs) ainsi que de
 
@@ -1675,7 +1633,6 @@ Les crédits hors titre 2 font l'objet de transferts entrants à hauteur de 810 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 49 -->
 
 <!-- tableau id=p049-t185 pages=49 -->
 - **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
@@ -1724,7 +1681,6 @@ Le schéma d'emplois du programme 129 s'élève à + 48 ETP pour 2020 et corres
 - la création de 5 ETP à la DINSIC afin d’accompagner le projet de renforcement de la résilience du RIE et la mise en œuvre de son programme « tech.gouv » ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - la suppression de 17 ETP au titre de la participation à l'effort de maîtrise des dépenses publique, dont - 2 ETP au sein des commissions rattachées aux services du Premier ministre, -9 ETP au CGSP, - 2 ETP à la MILDECA et - 4 ETP à la DSAF.
 
@@ -1764,14 +1720,12 @@ Le schéma d'emplois du programme 129 s'élève à + 48 ETP pour 2020 et corres
 L'effectif du programme 129 se compose en majorité de personnels titulaires, à hauteur de 57 % des agents.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 51 -->
 
 Parmi les personnels titulaires, on observe une forte proportion d'agents de catégorie C. Cela est lié aux activités conduites par certains services du programme 129. Ainsi, l'action 01 (24 % des personnels de catégorie C) regroupe les personnels de soutien des activités des cabinets ministériels (secrétariat et intendance). L'action 10 (36 % des personnels de catégorie C) répond à une logique de mutualisation des services parmi lesquels figurent l'accueil, l'entretien mobilier et immobilier, la gestion et le fonctionnement du parc automobile ainsi que la gestion des ressources humaines.
 
 Afin d'avoir une vision complète et consolidée des effectifs affectés à la coordination de la sécurité et de la défense, le nombre d'ETPT indiqué pour l'action 02 tient compte des 255 ETPT qui sont mis à disposition par le ministère des Armées.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le montant des crédits de titre 2 de l'action 02 est en diminution par rapport à la LFI 2019 en raison de l'économie liée à la décision de ne plus procéder au remboursement des personnels mis à disposition par le ministère des Armées au titre de la participation de ce ministère à la coordination de la sécurité et de la défense nationale.
 
@@ -1780,7 +1734,6 @@ Le montant des crédits de titre 2 de l'action 02 est en diminution par rapport 
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  57
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 53 -->
 
 <!-- tableau id=p053-t136 pages=53 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1820,7 +1773,6 @@ Socle Exécution 2019 retraitée 196,22 Prévision Exécution 2019 hors CAS Pens
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 (en millions d'euros)
 
@@ -1865,7 +1817,6 @@ Les autres variations comprennent également les prestations sociales et allocat
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 55 -->
 
 Le coût moyen d’entrée supérieur au coût moyen de sortie de certains agents s’explique par le recrutement de profils spécifiques et expérimentés.
 
@@ -1903,7 +1854,6 @@ Le coût moyen d’entrée supérieur au coût moyen de sortie de certains agent
 Le montant global de l'action sociale s'élève à 2 170 192 €, composé majoritairement de dépenses relatives à la restauration pour un montant de 1 578 401 € auxquelles s'ajoutent 256 000 € d'action sociale relative à la famille, à la crèche et aux vacances, 17 139 € pour diverses associations. Les autres dépenses correspondent à la salle de sport de Ségur et aux honoraires médicaux.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1948,7 +1898,6 @@ FranceConnect s’inscrit dans une démarche globale baptisée « État Plate-fo
 Un premier projet lancé en 2014 a permis la mise en place de FranceConnect Particulier inauguré l’été 2016, qui offre la possibilité aux usagers français de se connecter aux services en ligne de plusieurs administrations en utilisant les mêmes identifiants. Il a également permis de réaliser des prototypes  de l’extension de FranceConnect sur de nouveaux périmètres pour les entreprises (FranceConnect Entreprise) et pour les agents publics (FranceConnect Agent).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 57 -->
 
 Au-delà de ce premier projet « FranceConnect », un projet « FranceConnect phase II » a démarré en 2018. Les principaux objectifs en sont les suivants :
 
@@ -2005,7 +1954,6 @@ Pour les « fournisseurs de services » (administrations proposant les services 
 \3. ils évitent, via la garantie donnée par l'authentification des usagers, d'imposer à ces derniers de se présenter au guichet (réduisant les coûts liés à ces présentations au guichet via une dématérialisation plus forte des échanges).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ces gains sont répartis entre toutes les administrations (FranceConnect Particulier est utilisé à l’été 2019 par  525 « fournisseurs de services »). Ils sont donc difficilement chiffrables mais, à titre d'exemple, l'intégration de FranceConnect sur le seul service en ligne de consultation du solde de points du permis de conduire a permis d'éviter des milliers de présentations au guichet, et d'envoi de codes confidentiels par lettre recommandée.
 
@@ -2050,7 +1998,6 @@ L'objectif du projet « solution logicielle Vitam » est de développer une br
 Le programme Vitam a été retenu dans le cadre de l'action « Transition numérique de l’État et modernisation de l'action publique » du programme d'investissements d'avenir (PIA). Le financement du PIA porte sur le projet de réalisation de la solution logicielle pour un montant de 16,5 M€ versé en deux fois : 12 M€ en 2015 et 4,5 M€ en 2017. Il ne porte pas de crédits de titre 2.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 59 -->
 
 <!-- tableau id=p059-t115 pages=59 -->
 | Année de lancement du projet | 2015 |
@@ -2089,7 +2036,6 @@ L'objectif du projet Vitam est de créer un système d'archivage numérique enco
 Le projet Vitam ne met pas en place une nouvelle application qui en remplace une ancienne mais un logiciel de type back-office dont la mise en œuvre est imposée par la dématérialisation des procédures. Cette dématérialisation nécessite un composant de type Vitam pour conserver la valeur probante, juridique voire historique des fichiers numériques essentiels.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -2125,7 +2071,6 @@ Ségur : 307.2 M€. Ces montants correspondent principalement aux décaisseme
 Secrétariat général à la défense et à la sécurité nationale : 50,5 M€. Ce montant de restes à payer correspond principalement à des engagements pluriannuels de type location immobilière (dont Tour Mercure), convention de recherche, participation au financement de data center, fonctionnement de services ou maintenance programmée et corrective d'équipement, principalement dans le domaine des installations techniques, réseaux et systèmes d'information et de communication sécurisés interministériels ou gouvernementaux, dont la couverture se poursuivra en 2020.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 61 -->
 
 Direction interministérielle du numérique et du système d'information et de communication de l'État : 12,9 M€. Ce montant de restes à payer correspond principalement :
 
@@ -2138,7 +2083,6 @@ Soutien : 17,7 M€. Ces montants correspondent principalement à des engageme
 Mission interministérielle de lutte contre les drogues et les conduites addictives : 9,3 M€. Ce montant correspond principalement à des conventions de recherche pluriannuelles ainsi qu'au décalage d'activité induit par les modalités spécifiques utilisation des fonds de concours qui lui sont rattachés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2194,7 +2138,6 @@ Le comité d’indemnisation des victimes des essais nucléaires (CIVEN) a été
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 63 -->
 
 <!-- tableau id=p063-t138 pages=63 -->
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
@@ -2236,7 +2179,6 @@ Ce budget doit permettre d'assurer le fonctionnement du service, réorganisé en
 Les crédits de fonctionnement pour l’année 2019 s'élèvent à 55 000 € en AE et CP dont 80 % concerne notamment les frais de déplacement des membres de la commission consultative de suivi des conséquences des essais nucléaires, lorsque celle-ci est convoquée par la ministre chargée de la santé.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2280,7 +2222,6 @@ L’action du secrétariat général de la défense et de la sécurité national
 Les fonds spéciaux sont consacrés au financement de diverses actions liées à la sécurité extérieure et intérieure de l’État.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 65 -->
 
 ### 3. Groupement interministériel de contrôle
 
@@ -2324,7 +2265,6 @@ Les crédits de fonctionnement du SGDSN sont évalués à 88,7 M€ en AE et 55,
 - 8 M€ en AE et 7,1 M€ en CP sont prévus pour la politique d’expertise scientifique et technique, ainsi que le développement des produits de sécurité. Cela concerne les études préalables au développement de produits de sécurité informatique, la participation à des groupes de travail internationaux, mais également l’achat globalisé de produits ou de licences au profit de l’administration, tous ministères confondus ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - 2,6 M€ en AE et 2,3 M€ en CP ont vocation à financer la coordination territoriale de l’Agence nationale de sécurité des systèmes d’information (ANSSI), ses relations internationales, ainsi que la participation de cette dernière à des séminaires et événements en vue de diffuser les messages d’information à un public élargi ;
 
@@ -2361,7 +2301,6 @@ Les dépenses de fonctionnement prévues par le Groupement interministériel de 
 Ces crédits ont notamment vocation à financer le fonctionnement des systèmes d’information existants. Cela regroupe l’achat de matériels réseaux, de matériels de sécurité (firewalls notamment), de postes de travail et de petits matériels. Cela couvre également l’acquisition de licences et les dépenses pour le maintien en conditions opérationnelles des systèmes d’information, ainsi que le raccordement au réseau interministériel de l’État. Ces crédits financent aussi le fonctionnement courant de la structure (frais de mission, formation, action sociale, équipement et documentation) ainsi que les dépenses immobilières de type fluides, charges et services aux bâtiments pour 2,7 M€ en AE et CP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 67 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -2400,7 +2339,6 @@ Le SGDSN a prévu une dotation de 4 M€ en AE et 3,6 M€ en CP pour les dépe
 - 2 M€ en AE et 1,8 M€ en CP ont vocation à financer des actions en matière de sécurité des systèmes d’information, que ce soit dans le cadre d’une convention relative à la cybersécurité des systèmes du futur, dans le cadre de la convention avec BPI France, ou dans le cadre de groupements d’intérêt public notamment (GIP dédié au développement et à la promotion des entreprises, GIP pour le dispositif national d’assistance aux victimes d’actes de cybermalveillance).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 03 2,2%
 
@@ -2440,7 +2378,6 @@ Conformément au décret n° 2005-1283 du 17 octobre 2005, le Secrétariat gén�
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 69 -->
 
 <!-- tableau id=p069-t138 pages=69 -->
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
@@ -2486,7 +2423,6 @@ Les dépenses d’intervention s’élèvent à 0,6 M€ et sont versées sous f
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La direction des services administratifs et financiers (DSAF) du Premier ministre assure les missions d’administration générale destinées à fournir aux services du Premier ministre les moyens de leur fonctionnement et de leur activité. Son organisation et ses missions sont définies par le décret n° 2017-1531 du 3 novembre 2017.
 
@@ -2530,7 +2466,6 @@ Par ailleurs, dans une perspective transversale, la DSAF peut se voir confier l�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 71 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -2571,7 +2506,6 @@ Les services soutenus dans leur fonctionnement, totalement ou partiellement, par
 Les crédits de fonctionnement s'élèvent à 48,9 M€ en AE et 65,5 M€ en CP, dont 13,2 M€ en AE et 34,9 M€ en CP consacrés au site Ségur-Fontenoy et 35,7 M€ en AE et  30,6 M€ en CP destinés à couvrir les dépenses en dehors du site Ségur-Fontenoy.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### 1. Dépenses des sites historiques
 
@@ -2628,7 +2562,6 @@ Les dépenses se déclinent en deux postes :
 - les dépenses annuelles concernant les impôts divers (0,3 M€ en AE et CP) et l'assurance des biens immobiliers (0,4 M€ en AE et en CP).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 73 -->
 
 - Dépenses informatiques et de télécommunications : 12,8 M€ en AE et 12 M€ en CP
 
@@ -2673,7 +2606,6 @@ L’achat de matériels informatiques, de logiciels bureautiques et de maintenan
 Les coûts d’hébergements externes (0,9 M€ en AE/CP) incluent l’hébergement annuel des sites web, la mise à disposition de boîtes mails externes, ainsi que l’acquisition de noms de domaines.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les coûts de développement des sites web (1 M€ en AE/1,4 M€ en CP), qui concernent les dépenses liées aux deux principaux marchés de tierce maintenance applicative de la DSI, ainsi que les diverses maintenances en condition opérationnelle.
 
@@ -2722,7 +2654,6 @@ La professionnalisation de la gestion des cadres dirigeants de l’État et du v
 - des actions d’accompagnement de la politique de mixité pour l’accès aux plus hautes responsabilités de l’État (0,1 M€ en AE et CP).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 75 -->
 
 ### - Gratifications et frais de transport versés aux stagiaires : 0,2 M€ en AE et CP.
 
@@ -2781,7 +2712,6 @@ Cette catégorie correspond :
 - aux frais de changement de résidence ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - aux frais de gestion versés à Pôle Emploi (convention de gestion entre les services Premier ministre et Pôle emploi – bascule du paiement des allocations retour à l'emploi au 1er octobre 2015).
 
@@ -2820,7 +2750,6 @@ Le site Ségur-Fontenoy dispose d'une restauration de 500 couverts pour un coût
 Le centre de documentation des services du Premier ministre est le lieu de pilotage de tous les organismes présents sur le site de Ségur et du réseau des partenaires pour ce qui est de la fourniture et de la médiation d'information, sur place ou à distance (1,3 M€ en AE et 0,8 M€ en CP).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 77 -->
 
 Les dépenses de soutien informatique des entités présentes à Ségur-Fontenoy représentent 1,9 M€ en AE et 2,3 M€ en CP et se composent principalement des :
 
@@ -2868,7 +2797,6 @@ Il est prévu d’acquérir 9 véhicules en 2020 pour un montant total de 0,2 M
 Les dépenses d’acquisition de licences et matériels spécifiques sont fixées à 200 000 € en AE et CP pour 2020. Elles représentent les dépenses d’investissement liées aux différents projets de rénovation du parc applicatif et d’outillage de la division des systèmes d’information.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DEPENSES D'INTERVENTION
 
@@ -2910,7 +2838,6 @@ Les huit organismes du réseau qu’anime France Stratégie font partie du péri
 Depuis 2019, France Stratégie héberge le Haut Conseil pour le Climat. À ce titre, France Stratégie assure le soutien logistique, la gestion financière ainsi que la gestion des ressources humaines de cette instance.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 79 -->
 
 ### 2. Le Conseil d’analyse économique
 
@@ -2953,7 +2880,6 @@ Il peut en outre être saisi de toute question par le Premier ministre et par le
 La loi n°2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement a créé un Haut Conseil de la famille, de l'enfance et de l'âge (HCFEA). Ce Haut conseil est placé auprès du Premier ministre.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Il s'est substitué, entre autres conseils, au Haut Conseil de la famille (HCF).
 
@@ -2984,7 +2910,6 @@ Il produit des études, recherches, bases de données et analyses sur les grands
 Installé par le Président de la République le 27 novembre 2018, le Haut Conseil pour le Climat (HCC) a été officiellement créé par le décret n° 2019-439 du 14 mai 2019. Organisme indépendant, il est placé auprès du Premier ministre et hébergé par France Stratégie qui met à sa disposition un appui administratif, informatique et de communication. Le Haut Conseil dispose d’un budget propre et d’un secrétariat qui assure, sous l’autorité de son président, le suivi et l’organisation de ses travaux.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 81 -->
 
 Le Haut Conseil est chargé d’apporter un éclairage indépendant sur la politique du Gouvernement en matière de climat, en particulier sur le niveau de compatibilité des différentes politiques publiques du pays vis-à-vis de l’accord de Paris sur le climat. Il peut être saisi par le Gouvernement, le président de l'Assemblée nationale, le président du Sénat ou à sa propre initiative.
 
@@ -3033,7 +2958,6 @@ Les crédits inscrits au titre de cette action comprennent également une subven
 La dotation de l'action 11 se répartit entre les dépenses de fonctionnement (6,4 M€) et les dépenses d'intervention (2,9 M€).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3086,7 +3010,6 @@ Les autres dépenses de fonctionnement courant (2,8 M€) recouvrent les dépens
 En matière de formation, les axes prioritaires qui constituent le plan de formation pour   2020 sont la conduite de projet, le média training, la poursuite de la formation des cadres destinée à favoriser la diversité et l’égalité dans le recrutement et l’encadrement de leurs agents et l'accompagnement des projets de mobilité des agents.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 83 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -3132,7 +3055,6 @@ L’essentiel de leurs ressources provient de la subvention versée par le CGSP 
 L'action de la Grande chancellerie de la Légion d'honneur est détaillée dans la partie « Opérateurs » du présent projet annuel de performances.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 15 2,4%
 
@@ -3168,7 +3090,6 @@ Un programme de recherche piloté par la MILDECA en partenariat avec le ministè
 Les priorités définies au niveau national sont relayées au niveau territorial par les chefs de projet chargés de la lutte contre les drogues, dans les préfectures de département et de région. Nommés par les préfets parmi les sous-préfets directeurs de cabinet, ceux-ci définissent des priorités opérationnelles et confient la réalisation de certaines d’entre elles à des opérateurs locaux via des appels à projets annuels. En 2020 comme en 2019, chaque chef de projet MILDECA régional produira une feuille de route en lien avec ses partenaires institutionnels locaux pour décliner, sur son territoire, le plan national de mobilisation contre les addictions 2018-2022.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 85 -->
 
 ### 2. Expérimentation de nouveaux dispositifs
 
@@ -3209,7 +3130,6 @@ Les crédits de fonctionnement de la MILDECA comprennent plusieurs composantes :
 Pour 2020, le montant des crédits de fonctionnement courant s’élève à 0,4 M€ en AE et en CP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le fonctionnement courant de la MILDECA est pris en charge, pour partie, par la Direction des services administratifs et financiers (DSAF) des services du Premier ministre qui refacture, par un état liquidatif, les coûts d'occupation du bâtiment, l’utilisation des réseaux informatiques et téléphoniques ainsi que la fourniture des solutions d'impression et autres fournitures bureautiques à la MILDECA une fois par an.
 
@@ -3240,7 +3160,6 @@ Ces crédits financent en 2020 des projets de prévention innovants pilotés par
 Une autre partie du budget sera dévolue au soutien de projets menés par des organismes internationaux tant dans la réduction de l’offre que dans la réduction de la demande : projets de l’office des Nations-Unies contre la drogue et le crime (ONUDC) ou du groupe « Pompidou », groupe intergouvernemental de coopération en matière de lutte contre l’abus et le trafic illicite des stupéfiants créé en 1971 qui réunit aujourd’hui 35 États-membres.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 87 -->
 
 ### Au niveau territorial : 8,6 M€
 
@@ -3270,7 +3189,6 @@ La direction interministérielle du numérique et du système d’information et
 Cette mission appelle une grande variété de métiers et de formats d’action : la DINSIC opère le réseau d’échanges de données et de communications électroniques (réseau interministériel de l’État - RIE), veille à la qualité, à la sécurité et à la maîtrise des coûts des grands socles informatiques (cloud, bases de données, infrastructures profondes) comme des grands services budgétaires ou ressources humaines. Elle autorise le lancement des nouveaux grands projets informatiques. Elle soutient la diffusion dans l’administration de la culture et des méthodes numériques (utilisations des données, recours aux méthodes agiles), la coopération avec la société civile et les écosystèmes innovants ( open data, gouvernement ouvert). Elle collabore avec les services compétents en matière d’achat, de gestion des ressources humaines de travail législatif ou de négociations internationales pour ce qui concerne le numérique ou le système d’information.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p088-t166 pages=88 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3311,7 +3229,6 @@ Enfin, les dépenses relatives aux start-ups d’État (pré-incubation, start-u
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 89 -->
 
 ### - Programme d’innovation TECH GOUV
 
@@ -3360,7 +3277,6 @@ Cette mission a vocation à appuyer la transformation publique par le numérique
 - en identifiant et saisissant les opportunités du numérique pour faire évoluer les politiques publiques et la façon dont elles sont mises en œuvre par les administrations (processus, organisation, méthodes de travail des agents publics) ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - en généralisant une stratégie multicanal pour améliorer la relation à l’usager (démarches, assistance, accompagnement) et faire du numérique un levier de meilleure inclusion ;
 
@@ -3407,7 +3323,6 @@ Les crédits de fonctionnement dédiés au RIE (8,5 M€ en AE et 9,5 M€ en C
 L’écart de la ressource entre AE et CP correspond aux restes à payer résultant de commandes pluriannuelles, notamment pour le financement du backbone du réseau interministériel.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 91 -->
 
 #### Dépenses transverses à la DINSIC :
 
@@ -3430,7 +3345,6 @@ Pour 2020 et 2021, aucun nouveau rattachement n’est a priori attendu dans le c
 Enfin, la DINSIC prévoit la création d’un nouveau fonds de concours sur le programme 129 pour permettre la participation aux projets numériques de la DINSIC (Démarches simplifiées, AgentConnect, TCHAP…) des collectivités locales et autres entités publiques hors État.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3475,7 +3389,6 @@ Enfin, la DINSIC prévoit la création d’un nouveau fonds de concours sur le p
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 93 -->
 
 <!-- tableau id=p093-t177 pages=93 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -3495,7 +3408,6 @@ Enfin, la DINSIC prévoit la création d’un nouveau fonds de concours sur le p
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -3525,7 +3437,6 @@ Le volet « Opérateurs » des projets annuels de performance évolue au PLF 202
 L'écart entre la SCSP prévue en LFI et l'inscription au BI 2019 est égal au montant de la réserve de précaution pondérée appliquée à l'INHES-J.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 95 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3575,7 +3486,6 @@ L'impact en 2020 du schéma d'emplois 2020, soit -3 ETP, se traduira par une dim
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2020 -->
 
 L'écart entre la SCSP et la dotation en fonds propres prévue en LFI 2019 et l'inscription au BI 2019 est égal au montant de la réserve de précaution Au PLF 2020, la subvention pour charges de service public versée par les services du Premier ministre s'élèvera à 25.150.000 € en AE et en CP (hors mise en réserve) à laquelle s'ajoute 2.882.425 € de dotation en fonds propres (hors mise en réserve) destinés notamment au financement des travaux immobiliers.
 
@@ -3608,7 +3518,6 @@ Les bâtiments, propriétés de l'Ordre de la Légion d'honneur, sont pour la pl
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 97 -->
 
 Dans le cadre du PLF 2020, 405 ETPT sous plafond sont prévus soit le même nombre qu'en LFI 2019.
 
@@ -3638,7 +3547,6 @@ L'Observatoire Français des Drogues et des Toxicomanies est un groupement d'int
 L'écart entre la SCSP prévue en LFI 2019 et l'inscription au BI 2019 est égal au montant de la réserve de précaution. En décembre 2018, dans le cadre du schéma directeur immobilier des services du Premier ministre, le GIP OFDT a quitté des locaux privés pour intégrer des locaux du domaine public de l’Etat. Une fois les opérations de déménagement soldées (en 2019), la SCSP du GIP OFDT sera débasée pour 2020 des charges de loyer initialement versées (0,4 M€). Par ailleurs, en application de la loi PACTE (loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises), l’Observatoire des jeux, rattaché au ministère de l’action et des comptes publics, doit être supprimé. Le GIP OFDT, dont le ministère de l’action et des comptes publics est membre, reprendra, à compter de 2020, les missions d’observations des jeux d’argent et de hasard. Pour cela un transfert d’1 ETPT et de 0,2 M€ est prévu au PLF 2020.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3676,7 +3584,6 @@ Le centre interministériel de formation anti-drogue (CIFAD) a été créé me 3
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 99 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3721,7 +3628,6 @@ L'Institut des hautes études de défense nationale (IHEDN) a pour mission de d�
 L'écart entre la SCSP prévue en LFI 2019 et l'inscription au BI 2019 est égal au montant de la réserve de précaution. La diminution de la SCSP entre la LFI 2019 et le PLF 2020 correspond à des économies structurelles en raison des réductions d'effectifs de l'opérateur.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3742,7 +3648,6 @@ L'écart entre la SCSP prévue en LFI 2019 et l'inscription au BI 2019 est égal
 L'impact en 2020 du schéma d'emplois 2020, soit -9 ETP, se traduira par une diminution du plafond d'emplois de l'opérateur de -4 ETPT.
 
 <!-- p. 101 -->
-<!-- entete-page: PROGRAMME 308 -->
 
 # Protection des droits et libertés
 
@@ -3760,7 +3665,6 @@ L'impact en 2020 du schéma d'emplois 2020, soit -9 ETP, se traduira par une dim
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Protection des droits et libertés Programme n° 308 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3805,7 +3709,6 @@ La mutualisation des fonctions support entre les différentes autorités indépe
 ### INDICATEUR Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Protection des droits et libertés Programme n° 308 103 -->
 
 <!-- tableau id=p103-t123 pages=103 -->
 | OBJECTIF | Optimiser la gestion des fonctions support |
@@ -3817,7 +3720,6 @@ La mutualisation des fonctions support entre les différentes autorités indépe
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3852,7 +3754,6 @@ La défense et la protection des droits et des libertés fondamentales constitue
 L’indicateur mesure la performance en adoptant le point de vue du contribuable. Il rend compte du nombre de dossiers et de réclamations traités par an et par ETP d’agent traitant. La nature très différente des dossiers ou réclamations traités par chaque autorité administrative indépendante doit être prise en compte. C'est pour cette raison que l'indicateur est décliné en sous-indicateurs.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 105 -->
 
 ### Défenseur des droits
 
@@ -3883,7 +3784,6 @@ Le service des relations avec les publics (SRP) est le « front office » mult
 En particulier, près de 17.000 sollicitations électroniques ont été reçues en 2018. Le sous-indicateur CNIL 1.1 précise le nombre de sollicitations électroniques traitées, en moyenne, par chaque agent de l’équipe du SRP affecté à cette tâche.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### Indicateur « Délai moyen d’instruction des dossiers»
 
@@ -3914,7 +3814,6 @@ Dans un délai de deux mois, soit soixante jours, suivant la notification de la 
 L’indicateur retenu s’attache à mesurer la performance de la CNCTR à l’égard de l’usager, entendu ici comme toute personne présentant une réclamation : en fixant à la CNCTR un délai maximal de soixante jours pour répondre aux réclamations qui lui sont présentées, l’indicateur garantit, d’une part, que toute personne disposera d’une réponse expresse de la commission avant d’exercer, le cas échéant, son droit de se pourvoir devant le Conseil d’État et, d’autre part, que l’éventuel recours contentieux pourra intervenir systématiquement dans de meilleurs délais que ceux prévus faute de réponse de la  commission.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 107 -->
 
 ### Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE)
 
@@ -3949,7 +3848,6 @@ Les traitements de données à caractère personnel intéressant la sûreté de 
 Le sous-indicateur CNIL 1.3 met en évidence le nombre de vérifications conduites auprès des services gestionnaires de fichiers par le service du droit d’accès indirect de la CNIL.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### Indicateur « Taux d'effectivité du suivi des prises de position des autorités administratives indépendantes »
 
@@ -4001,7 +3899,6 @@ Numérateur : nombre de saisines traitées par an
 Dénominateur : nombre d'ETP d'agents traitants
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 109 -->
 
 Commission d’accès aux documents administratifs  (CADA)
 
@@ -4046,7 +3943,6 @@ En l’absence d’événement exceptionnel de même ampleur en 2018, le nombre 
 En 2017, 20% des avis ont été rendus par des « ordonnances » du président. Celles-ci sont dispensées de délibération du collège lorsque la réponse à donner entre dans le champ de l’article R. 341-5-1 du code des relations entre le public et l'administration (CRPA), notamment lorsqu'elle n'appelle manifestement que la reprise de la jurisprudence administrative ou de la doctrine  de la commission. C’est un chiffre encourageant considérant que ce nouveau régime, qui n’a été mis en  place qu’en mars 2017 pour quatre matières, n’a vu son champ élargi qu’en septembre 2017. Même généralisé, il ne contribuera toutefois que partiellement à la réduction des délais car il ne dispense pas les affaires d’instruction.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Un renforcement de l’équipe du secrétariat général et un nouveau statut du rapporteur général, faisant de lui un collaborateur permanent de  la commission, constituent deux réformes essentielles, en  cours de mise en œuvre en 2018, qui devraient permettre à la CADA de faire face aux défis auxquels elle est confrontée. C’est pourquoi les indicateurs sont revus à la baisse.
 
@@ -4079,7 +3975,6 @@ L’ambition de la CNIL en termes de performance se traduit par une cible 2020 f
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 111 -->
 
 Précisions méthodologiques
 
@@ -4134,7 +4029,6 @@ Sources de données  : les données sont fournies par le secrétariat général 
 Modalités de calcu l : les données s’appuient sur l’utilisation d’un système automatisé de gestion et d’information dans lequel est saisi chaque événement de la procédure de traitement pour chaque demande (date d’enregistrement de la demande, date de départ de la lettre de notification). Le délai affiché correspond à la moyenne du nombre de jours entre la date d’enregistrement et la date de notification pour l’ensemble des demandes inscrites aux séances de l’année.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4171,7 +4065,6 @@ Afin de poursuivre l’amélioration de cet indicateur, plusieurs axes ont été
 - la conduite d’une revue des procédures de traitement des plaintes (triage des plaintes en entrée, traitement collectif et non individualisé dans certains cas, etc.) ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 113 -->
 
 - l’adaptation du service de « plainte en ligne » (nouveaux scénarios, amélioration de l’information des usagers sur les éléments ayant une incidence sur la recevabilité des dossiers) et adaptation de l’application métier interne (« back office ») dans le cadre du Schéma directeur des systèmes d’information de la CNIL 2019-2021 ;
 
@@ -4208,7 +4101,6 @@ Le délai moyen de traitement des avis s’est fortement dégradé au cours des 
 Les nouvelles missions confiées à la Commission, du fait notamment de la complexité des questions posées par les acteurs publics sur le nouveau cadre juridique de l’open data, pèsent sur son fonctionnement. Elles ne constituent cependant pas le seul facteur d’augmentation considérable du nombre des saisines dont témoignent les statistiques de l’année 2018. En effet, face à un besoin de transparence publique de plus en plus exacerbé, la CADA est perçue par les citoyens comme l’institution de référence à laquelle ils peuvent s’adresser à cette fin. Il s’agit là d’un mouvement sociétal profond qui se traduit par des demandes supplémentaires et, par suite, par un allongement continu des délais d’instruction.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Nombre de contrôles réalisés
 
@@ -4257,7 +4149,6 @@ L’objectif de 150 lieux visités par an semble adapté et permet de préserver
 Comme en 2018, la CNCTR dépassera probablement l’objectif fixé pour l’exercice 2019. La CNCTR n’exclut pas que le nombre de contrôles sur pièces et sur place vienne toutefois à baisser légèrement à moyen terme, au profit d’un renforcement des contrôles menés depuis les locaux de la commission grâce aux outils informatiques en cours de développement à cette fin.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 115 -->
 
 ### Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -4298,7 +4189,6 @@ Sous-indicateur : «Taux de résolution amiable des réclamations »
 Sources des données : les données sont fournies par la direction recevabilité-orientation et accès aux droits (ROAD) du Défenseur des droits.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Modalités de calcul  : une requête ciblée sur AGORA permet de recenser tous les dossiers traités au cours de l’année écoulée et dans lesquels soit une atteinte à un droit ou à une liberté a été établie soit la situation du réclamant a été jugée préoccupante et pour lesquels un règlement amiable a été proposé. On calcule ensuite, parmi ces dossiers, ceux qui ont été suivis d’effet, étant précisé qu’un règlement amiable réussi intervient généralement après des échanges informels avec le mis en cause et le réclamant mais qu’il peut aussi faire suite à une décision formalisée (c’est le cas pour les recommandations et les demandes de poursuites disciplinaires).
 
@@ -4335,7 +4225,6 @@ Dans le cadre des procédures de mise en demeure closes durant l’année 2018, 
 Cette effectivité doit être considérée au regard, d’une part, de la qualité de l’analyse juridique conduite par le service des sanctions de la CNIL, et, d’autre part, du niveau accru de sanction encourue depuis l’entrée en application du règlement général sur la protection des données (RGPD), l’absence de mise en conformité à la mise en demeure pouvant conduire à l’engagement d’une procédure de sanction, notamment financière pouvant aller jusqu’à 4% du chiffre d’affaires mondial annuel de l’exercice précédent.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 117 -->
 
 La prévision 2019 et la cible 2020 sont maintenues à 90 % de suivi effectif des mises en demeure adressés aux responsables de traitement. Cette cible 2020 sera susceptible d’être révisée à l’issue de cette période d’apprentissage du RGPD, lorsque la CNIL disposera notamment d’un recul suffisant sur la mise en œuvre des nouveaux mécanismes de codécision à l’échelle européenne.
 
@@ -4360,7 +4249,6 @@ La CNCDH, créée en 1947 et refondée par la loi n°2007-292 du 5 mars 2007, es
 Créé par la loi du 17 janvier 1989, le Conseil supérieur de l’audiovisuel (CSA) a pour mission de garantir la liberté de communication audiovisuelle en France. La loi du 30 septembre 1986, modifiée à de nombreuses reprises, lui confie de larges responsabilités, parmi lesquelles : la protection des mineurs et des consommateurs, l’organisation des campagnes électorales à la radio et à la télévision, l’attribution des fréquences aux opérateurs, ainsi que le fait de veiller au respect de l'expression pluraliste des courants d'opinion, de la dignité de la personne humaine et à la rigueur dans le traitement de l'information. De plus, le Conseil est chargé de « veiller à la défense et à l’illustration de la langue et de la culture françaises » sur les antennes. Il a également pour missions de veiller à l’accessibilité des programmes de la télévision aux personnes souffrant d'un handicap auditif ou visuel ; de veiller à la représentation de la diversité de la société française dans les médias ; de contribuer aux actions en faveur de la protection de la santé, etc. Pour toutes ces missions, le Conseil procède régulièrement à la publication d’avis, de rapports, d’études, et formule chaque année des propositions d’évolution de la législation et de la réglementation du secteur de l’audiovisuel. En intervenant publiquement par la voix de ses représentants lors d’événements nationaux et internationaux, il contribue à la visibilité des grands enjeux liés au secteur de l’audiovisuel et à l’animation du débat public sur ces thèmes.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
@@ -4430,7 +4318,6 @@ La contribution du CSA au débat public revêt différentes formes  :
 Modalités de calcul: Du 1er janvier au 31 décembre de  l’année N,  nombre de  rapports et  études publiés, nombre d’interventions du  Président et des membres du  CSA  devant les commissions parlementaires et nombre de modifications proposées
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 119 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4461,7 +4348,6 @@ Il convient de préciser que, malgré les outils mis en place par la CNIL pour a
 Plus du quart des dossiers traités en 2018 (23 sur les 86 concernés par l’indicateur) ont ainsi dépassé les 100 jours de traitement, dont 8 ont même nécessité plus de 150 jours d’instruction.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les efforts se poursuivent et portent sur les marges de progrès identifiées :
 
@@ -4510,7 +4396,6 @@ Il est à noter que la CNCDH entend poursuivre la diversification de ses publica
 Sur le plan international, la France va être examinée au début de l’année 2020 par le Comité des droits des personnes handicapées sur la mise en œuvre de  la  Convention internationale relative aux  droits des  personnes handicapées.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 121 -->
 
 Dans ce cadre, la CNCDH va envoyer une contribution écrite au Comité afin de lui faire part de ses observations quant à l’effectivité des droits des personnes handicapées en  France, et  conseiller le  gouvernement dans la  préparation de  cet examen.
 
@@ -4543,7 +4428,6 @@ L’ensemble de ces démarches engagées sera poursuivi sur la période 2019/202
 L’optimisation de la gestion des fonctions support est une préoccupation majeure de la CNIL qui met en œuvre, depuis plusieurs années, un suivi régulier et précis de ses coûts de fonctionnement généraux. Compte tenu des faibles marges de manœuvre budgétaires qui se dégagent année après année au niveau étatique, la maîtrise du budget de fonctionnement courant est essentielle. Le budget de fonctionnement a de ce fait été optimisé en dégageant sur chaque poste de dépenses la marge d’économies identifiée. A ce titre, l’action de la CNIL s’est inscrite dans la démarche de mutualisation portée par les Services du Premier ministre, à l’occasion de l’emménagement de la Commission en octobre 2016 sur le site Fontenoy-Ségur. Il a ainsi été procédé à la mutualisation des services aux bâtiments (gardiennage, nettoyage…) et des fonctions logistiques. Les travaux et réflexions au regard de la démarche de mutualisation engagée se poursuivent. Les mutualisations opérées permettent d’optimiser les couts, par économies d’échelle, notamment en adhérant aux marchés mutualisés portés par la Direction des Achats de l’Etat en lien avec les Services du Premier ministre.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Concernant la fonction « ressources humaines », le faible nombre de personnes affectées à la gestion des personnels et leur absence de progression entre 2010 et 2016 est à rapprocher de l’augmentation continue et importante des effectifs des personnels de la CNIL. La stabilité des effectifs chargés de la gestion, au cours de cette période, a été possible à la fois par la qualité des personnels recrutés, et par la recherche systématique des processus de gestion et des outils les mieux adaptés. Il convenait néanmoins en 2017, de renforcer cette équipe afin de maintenir le niveau qualitatif et renforcer la gestion des ressources humaines.
 
@@ -4600,7 +4484,6 @@ Modalités de calcul : les résultats sont obtenus à partir du quotient suivant
 - Dénominateur : nombre de postes de travail bureautique
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 123 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4642,7 +4525,6 @@ Malgré l’évolution des volumes de dossiers d’instructions (+32,5% de plain
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -4699,7 +4581,6 @@ Défenseur des droits
 Sources des données : les données sont fournies par le département de l’administration générale du Défenseur des droits / pôle des Ressources humaines et du dialogue social.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 125 -->
 
 Modalités de calcul  : Les résultats sont obtenus à partir du quotient suivant :
 
@@ -4762,7 +4643,6 @@ En 2019, le département des ressources humaines devrait totaliser 7,67 ETPT. Ce
 En 2019, aucune absence n’est prévue au sein du département.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 En 2020, le département des ressources humaines ne prévoit pas de recrutement d’agents supplémentaires. Il est en revanche prévisible que l’un des agents actuellement à temps partiel choisisse de passer à temps plein à compter du mois de janvier. Le département des ressources humaines totaliserait alors 7,69 ETPT sur l’année.
 
@@ -4821,7 +4701,6 @@ Modalités de calcul : les résultats sont obtenus à partir du quotient suivant
 - dénominateur : ETPT totaux.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 127 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4854,7 +4733,6 @@ Elle conduit par ailleurs des actions de sensibilisation des agents, en lien ave
 Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte tenu de la reconnaissance de la situation de handicap d’un agent en poste, portant le total à 6 bénéficiaires de ce dispositif au sein de la CNIL. Cette situation est maintenue pour l’année suivante avec un ajustement lié à la hausse du plafond d’emploi (208 ETPT en 2019 et 215 en 2020).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4895,7 +4773,6 @@ Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 129 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4934,7 +4811,6 @@ Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p130-t226 pages=130 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4956,7 +4832,6 @@ Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 131 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4978,12 +4853,10 @@ Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 133 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -5004,7 +4877,6 @@ Les moyens de l'action 11 "Régulation de la distribution de la presse" du progr
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5049,7 +4921,6 @@ Le schéma d’emplois pour 2020 est de + 19 ETP et correspond aux éléments s
 - la création de 10 ETP afin de répondre aux nouvelles exigences européennes en matière de données personnelles et à l’accroissement des missions de la CNIL ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 135 -->
 
 - la création de 5 ETP afin que la Haute autorité pour la transparence de la vie publique puisse notamment assurer de nouvelles missions de contrôle pour le répertoire des représentants d’intérêts et dans le cadre de missions nouvelles confiées à la HATVP par la loi de transformation de la fonction publique ;
 
@@ -5092,14 +4963,12 @@ Le schéma d’emplois pour 2020 est de + 19 ETP et correspond aux éléments s
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L'effectif du programme 308 se compose essentiellement d'agents contractuels (65 %).
 
 La forte proportion des contractuels au sein de la Commission nationale de l'informatique et des libertés (CNIL) et du Défenseur des droits (DDD) découle de la nécessité de disposer de profils très spécialisés, pour lesquels il n'existe pas de filière organisée au sein de la fonction publique, en rapport avec l'objet des études qui leur sont confiées.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 137 -->
 
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 
@@ -5123,7 +4992,6 @@ La ventilation du compte d'affectation spéciale (CAS) "Pensions" au sein des ac
 En outre, il est prévu un montant de 305 878 € au titre du versement de l'allocation d'aide au retour à l'emploi (ARE), pour un nombre prévisionnel de 24 bénéficiaires.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -5162,7 +5030,6 @@ Le rebasage des dépenses de profil atypique - hors GIPA correspond au rembourse
 Les autres variations de personnel s'élèvent à 65 000 € et sont constituées de prestations sociales et allocations diverses de catégorie 23.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5210,7 +5077,6 @@ Le montant des mesures catégorielles est de 177 576 € pour 2020 et comprend l
 Le montant global de l'action sociale relative au programme "Protection des droits et libertés" s'élève à 556 621 € composé majoritairement des dépenses concernant la restauration pour un montant de 367 771 € pour 497 agents, auxquels s'ajoutent notamment 95 350 € correspondant aux chèques cadeaux et à l'arbre de Noël.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5258,7 +5124,6 @@ Les décaissements prévisionnels sur les engagements non couverts au 31 décemb
 - 1 M€ correspondent aux restes à payer des autorités du programme.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 141 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5286,7 +5151,6 @@ La régulation des données personnelles portée par la CNIL se veut donc équil
 Les moyens de la Commission sont constitués de crédits de personnel, de fonctionnement, d'investissement et d’intervention.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p142-t166 pages=142 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5328,7 +5192,6 @@ Enfin, les missions de conseil et d’expertise de haut niveau sur les matières
 Il s'agit des coûts liés aux activités de contrôles, y compris au niveau européen, mais également aux coûts des déplacements, de l’hébergement, des frais de missions, ainsi que des frais de traductions juridiques et de signification des actes.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 143 -->
 
 La mise en place du RGPD, et le fait que la langue de travail et d’échange au sein des instances européennes et dans le cadre de la coopération inter-autorités nationales soit l’anglais, a entraîné une augmentation des demandes de traductions. De plus, les frais de déplacement, pris au sens large, du fait des procédures issues du RGPD (opérations conjointes entre Autorités de protection des données et coopération à l’échelle européenne) ont également connu une hausse non négligeable. Ces deux éléments, essentiels dans le travail quotidien de la CNIL, justifient un renforcement sensible du budget dédié à hauteur de 0,1 M€ pour l’exercice 2020.
 
@@ -5359,7 +5222,6 @@ Les dépenses d’investissement, corporel et incorporel, sont prévues à haute
 Les dépenses d’intervention sont constituées des cotisations d’adhésions versées à des associations, dont l’Association Francophone des Autorités de Protection des Données Personnelles (AFAPDP) pour un montant de 6 000€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 03 37,3%
 
@@ -5395,7 +5257,6 @@ La subvention de l’État constitue 99 % des recettes encaissables du Conseil e
 Les dépenses de personnel représentent environ 60 % des dépenses du CSA.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 145 -->
 
 Les dépenses de fonctionnement du Conseil se répartissent comme suit :
 
@@ -5427,7 +5288,6 @@ Le Contrôleur général peut être saisi par le Premier ministre, les membres d
 Dans son domaine de compétences, le Contrôleur général émet des avis, formule des recommandations et peut proposer au Gouvernement la modification des textes de lois et règlements applicables. Il remet chaque année un rapport d’activité au Président de la République, au Premier ministre et au Parlement. Ce rapport est rendu public.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Depuis 2017, le Contrôleur général des lieux de privation de liberté a stabilisé ses effectifs à 33 ETPT, présentant la décomposition fonctionnelle suivante : une Contrôleuse générale, un Secrétaire général, vingt-cinq contrôleurs et six emplois administratifs (deux directeurs, une documentaliste également en charge du suivi des rapports et recommandations et trois assistants). En outre, des crédits (350 000 €) permettent la rémunération de collaborateurs extérieurs (au nombre de 25 au 1er août 2019) pour la rémunération de leur participation aux missions de contrôle et à la vie de l’institution.
 
@@ -5469,7 +5329,6 @@ Les dépenses se répartissent en trois catégories :
 L’action 06 retrace les moyens de trois autorités indépendantes : la Commission d’accès aux documents administratifs, le Comité consultatif national d’éthique pour les sciences de la vie et de la santé et la Commission nationale consultative des droits de l’homme.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 147 -->
 
 ### 1. Commission d’accès aux documents administratifs
 
@@ -5498,7 +5357,6 @@ Les missions du CCNE ont été complétées par la loi n° 2011-814 du 7 juillet
 Par ailleurs, le CCNE établit et rend public un rapport annuel d'activités qui est remis au Président de la République et au Parlement. Ce rapport est étendu aux domaines de compétences de l'Agence de biomédecine et aux neurosciences. Il doit en particulier faire la synthèse des rapports d'activités que lui adressent chaque année les espaces de réflexion éthiques régionaux et interrégionaux créés par l'arrêté du 4 janvier 2012 relatif à la constitution, à la composition et au fonctionnement des espaces de réflexion éthique régionaux et interrégionaux.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 3. Commission nationale consultative des droits de l’homme
 
@@ -5541,7 +5399,6 @@ Elle décerne chaque année le « Prix des droits de l’homme de la Républiqu
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 149 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -5582,7 +5439,6 @@ Les dépenses d'intervention figurant sur cette action correspondent à la remi
 L'organisation de la remise du « Prix des Droits de l’Homme de la République française – Liberté, Egalité, Fraternité » aux associations lauréates, qui se tient chaque année au mois de décembre à Paris, engendre également des frais de mission et de représentation qui sont imputés sur les dépenses de fonctionnement de la CNCDH.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 09 22,8%
 
@@ -5614,7 +5470,6 @@ En second lieu, il dispose d’une gamme importante d’outils juridiques pour r
 Par ailleurs, au titre de la promotion de l’égalité et de l’accès aux droits, le Défenseur des droits peut engager toute initiative de nature à assurer la prévention d’actes ou de comportements portant atteinte au respect des droits et des libertés individuelles ou à l’égalité de traitement (actions de communication, instauration de partenariats, développement d’études ou propositions d’évolution de la législation et de la règlementation).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 151 -->
 
 <!-- tableau id=p151-t166 pages=151 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5651,7 +5506,6 @@ La répartition prévisionnelle des dépenses, pour 2020, se décline ainsi :
 Les dépenses d’intervention (8 300€) regroupent les cotisations aux différents réseaux européens et francophones de médiateurs et d’ombudsmans auxquels le Défenseur des droits participe.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 10 7,2%
 
@@ -5691,7 +5545,6 @@ Ce répertoire est de nature à renforcer la transparence du processus d’élab
 Les crédits hors titre 2 de la Haute autorité pour la transparence de la vie publique s’élèvent à 2,4 M€ en AE et CP. Ces crédits recouvrent intégralement des dépenses de fonctionnement.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 153 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -5730,7 +5583,6 @@ La loi « Bichet » n°47-585 du 2 avril 1947 relative au statut des entrepris
 La loi n° 2015-912 du 24 juillet 2015 relative au renseignement a remplacé la commission nationale de contrôle des interceptions de sécurité (CNCIS) par la Commission nationale de contrôle des techniques de renseignement (CNCTR), entité administrative dotée d'un périmètre d'action élargi.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p154-t152 pages=154 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5774,7 +5626,6 @@ Les autres dépenses (énergie, entretien des locaux, entretien du véhicule, fo
 La Commission du secret de la défense nationale (CSDN), créée par la loi n° 98-567 du 8 juillet 1998, est chargée de donner un avis à l’autorité administrative sur la déclassification et la communication d’informations ayant fait l’objet d’une classification en application des dispositions de l’article L. 413-9 du code pénal à l’exclusion des informations dont les règles de classification ne relèvent pas des seules autorités françaises. L’avis de la CSDN est rendu à la suite de la demande motivée d’une juridiction française. Le président de la CSDN exerce en outre certaines compétences particulières dans les perquisitions intervenant dans des locaux abritant des informations protégées au titre du secret de la défense nationale.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 155 -->
 
 <!-- tableau id=p155-t152 pages=155 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

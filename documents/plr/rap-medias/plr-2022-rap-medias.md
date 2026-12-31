@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Médias, livre et industries culturelles
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -156,7 +154,6 @@ Les objectifs de la mission concernant le secteur de la presse sont dans la cont
 Présentes également sur tout le territoire, au plus près des populations, les radios associatives constituent, depuis la libéralisation des ondes au début des années quatre-vingt, un acteur essentiel du paysage médiatique français, qui là encore contribue de manière décisive à l’expression du pluralisme et à la cohésion sociale. Réformé en 2015 afin d’encourager encore plus efficacement les radios qui remplissent le plus activement la mission de communication sociale de proximité que le législateur leur a reconnue, le fonds de soutien à l’expression radiophonique locale (FSER) a vu ses moyens renforcés pour la deuxième année consécutive en 2022, dans un contexte d’augmentation constante du nombre de radios éligibles autorisées à émettre par l’Autorité de régulation de la communication audiovisuelle et numérique, non seulement en FM mais aussi, désormais, en DAB+. La dotation du dispositif est ainsi portée à 33,1  M€ en 2022 (+1,1 M€).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Médias, livre et industries culturelles Mission 9 -->
 
 S’agissant du livre et de la lecture, la politique de l’État a pour objectif fondamental de soutenir le développement et la diversité de la création littéraire et de promouvoir la diffusion la plus large possible du livre et des pratiques de lecture. La régulation de l’économie du livre et les interventions en faveur du secteur ont ainsi pour ambition, dans un environnement évolutif, de préserver la diversité et la qualité de la création en maintenant les équilibres vertueux qui prévalent entre les différents acteurs de la filière, une attention renforcée étant portée au réseau des librairies indépendantes. Le développement de la lecture sur tout le territoire et en faveur de tous les publics, en particulier dans les territoires insuffisamment couverts, est également l’une des priorités du ministère de la Culture, de même que l’adaptation de la Bibliothèque nationale de France (BnF) à un environnement en mutation et la valorisation du patrimoine des bibliothèques territoriales, qui constituent des enjeux de long terme. Enfin, l’accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création (éditeurs) et de la diffusion (libraires) que par les institutions patrimoniales, reste un des axes forts de la politique ministérielle en faveur du livre et de ses usages.
 
@@ -177,7 +174,6 @@ En 2022, les crédits du programme 180 affichent ainsi une exécution de 275 M�
 Dans un contexte de crise pérenne du marché des médias, l’État a poursuivi son soutien à l’Agence France-Presse (AFP). Ce soutien s’inscrit dans la continuité du plan de transformation présenté en 2018 par l’Agence pour assurer la soutenabilité de son modèle économique. Ce plan s’est concrétisé par un contrat d’objectifs et de moyens (COM) pour la période 2019-2023. Le projet d’un nouveau COM 2024-2028 est en cours d’élaboration. Troisième agence de presse mondiale, l’AFP représente à la fois un vecteur du rayonnement international de la France et un rempart contre la désinformation, son indépendance et son expertise reconnues apportant le gage d’une information certifiée et de qualité. En signant un accord historique avec Google en 2021, l’AFP se positionne en outre comme un acteur pionnier en matière de défense de la rémunération des droits voisins.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Le protocole sur la réforme du transport de la presse aux abonnés, signé le 14 février 2022 par le ministère de la Culture, l’autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP), La Poste et les représentants des grandes familles de la presse, prévoyait d’instituer dès 2022 une aide à l’exemplaire pour les titres de presse postés (62,3 M€) ou portés. Cette nouvelle aide, qui se substitue aux tarifs postaux préférentiels et à l’aide au portage de la presse, vise à inciter les titres de presse à recourir davantage aux réseaux de portage dans l’acheminement des quotidiens et des hebdomadaires auprès de leurs lecteurs. Les délais liés à la procédure de notification de cette aide, pour laquelle l’autorisation n’a été accordée par la Commission européenne qu’en décembre 2022, n’ont pas permis sa mise en œuvre au cours de l’exercice 2022  ; elle sera effective en 2023.
 
@@ -196,7 +192,6 @@ La mise en œuvre du Plan Bibliothèques s’est poursuivie en 2022. Les extensi
 Ce bilan positif doit être tempéré par les inquiétudes que suscitent aujourd’hui les contraintes pesant sur les budgets des collectivités, aux prises avec l’envolée des coûts de l’énergie. Certaines d’entre elles craignent de devoir revenir en arrière sur les horaires élargis, voire renoncer à des ouvertures dominicales. Le maintien des acquis des dernières années implique une nouvelle dynamique. Il apparaît tout aussi important de renforcer les contrats départementaux lecture. En effet, la loi de décembre 2021 sur les bibliothèques a renforcé les missions des bibliothèques départementales, dont l’action est essentielle pour faire vivre les bibliothèques rurales, accompagner la prise de compétences intercommunale et aider les petites villes et les villes moyennes à offrir des services de qualité (offre numérique, formation). Ruralité, petites villes et villes moyennes constituent du reste, des territoires dont les populations ont le sentiment d’être abandonnées et qui méritent un effort particulier de l’État en direction des collectivités.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Médias, livre et industries culturelles Mission 11 -->
 
 Le chantier de la formation des professionnels des bibliothèques territoriales se poursuit sur la base d’une feuille de route conçue en 2021 avec tous les acteurs (associations d’élus, associations professionnelles, organismes de formation). Après la publication en 2022 d’un « Référentiel national de compétences en bibliothèque territoriale » et, en partenariat avec le CNFPT, de « Chiffres-clés sur les personnels des bibliothèques territoriales et leur pratique de la formation », 2023 verra la généralisation dans chaque région d’une offre de formation régionalisée, construite par l’ensemble des partenaires locaux, et la révision des textes organisant les concours. Une attention particulière sera portée aux Outre-mer, dont la situation est marquée par un déficit de personnels d’encadrement (cat. A et B) qui empêche un véritable décollage de la lecture publique dans ces territoires.
 
@@ -213,7 +208,6 @@ En matière de développement de la lecture, le choix de la lecture comme Grande
 - concernant la régulation, les textes d’application de la loi n° 2021-1901 du 30 décembre 2021 visant à conforter l’économie du livre et à renforcer l’équité et la confiance entre ses acteurs ont été publiés (décret ouvrant la faculté pour les communes et leurs groupements de verser des subventions aux librairies) ou préparés pour une publication en 2023 (arrêté relatif à la tarification minimale des frais de livraison, décret relatif à la distinction entre le livre neuf et celui d’occasion, décret relatif au dépôt légal numérique) ; la transposition de la directive 2019/790 du 17 avril 2019 sur le droit d’auteur et les droits voisins dans le marché unique numérique a été complétée par l’adoption du décret n° 2022-928 du 23 juin 2022 portant modification du code de la propriété intellectuelle : par ailleurs, un nouvel accord interprofessionnel a été conclu concernant le contrat d’édition, dans le cadre d’une mission confiée au professeur Pierre Sirinelli et placée sous l’égide du ministère de la Culture ; enfin les travaux de transposition de la directive 2019/882 du 17 avril 2019 relative aux exigences en matière d’accessibilité applicables aux produits et services, qui concerne les livres numériques, ont abouti au niveau législatif dans le cadre du projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne dans les domaines de l’économie, de la santé, du travail, des transports et de l’agriculture ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - une étude sur les marchés publics de livres non scolaires a été finalisée en début d’année 2022 et une étude sur le livre numérique accessible a été publiée ; d’autres études ont été lancées en 2022 et aboutiront en 2023 (livre d’occasion, situation des maisons d’édition de petite et moyenne dimension).
 
@@ -245,7 +239,6 @@ Concernant l’évolution de la diffusion de la presse IPG, une baisse structure
 Ces dernières années, une progression croissante de la fréquentation des services de presse en ligne était observée avec une très forte hausse en 2020 liée au contexte sanitaire. La baisse enregistrée en 2021 (-8,2 %) du nombre total de visites des sites d’actualité et d’information généraliste n’a duré qu’une année puisque ce chiffre est reparti à la hausse en 2022 avec une augmentation de +6,1 % entre 2021 et 2022. Le nombre de visites de ces sites se rapproche du nombre élevé de visites enregistré en 2020 au moment de la crise sanitaire ; cette hausse est due à l’actualité importante en 2022 (guerre en Ukraine, élection présidentielle, décès d’Élisabeth II, inflation…).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Médias, livre et industries culturelles Mission 13 -->
 
 ##### OBJECTIF 2 : Favoriser l'accès du public aux bibliothèques et le développement de la lecture (P334)
 
@@ -278,7 +271,6 @@ Après la crise sanitaire, qui a profondément affecté la fréquentation des bi
 Ainsi, la Bibliothèque publique d’information (Bpi) a retrouvé en 2022 85 % de ses entrées 2019, alors qu’elle était descendue, en 2020, à 36 % de son étiage 2019. L’accroissement de la fréquentation de la Bibliothèque nationale de France (BnF) s’explique notamment par l’inauguration à l’automne 2022 des nouveaux espaces du site Richelieu (salle de lecture gratuite, musée) entraînant un important surplus du public. Les bibliothèques municipales ont connu également une remontée progressive de la fréquentation en 2022 (autour de 80 % par rapport à 2019).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -312,7 +304,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Médias, livre et industries culturelles Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -340,7 +331,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Médias, livre et industries culturelles Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -382,7 +372,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 180 : Presse et médias
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse et médias Programme n° 180 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -413,7 +402,6 @@ Dans un contexte de crise pérenne du marché des médias, l’État a poursuivi
 Les aides à la diffusion des titres aux abonnés ont fait l’objet en 2022 d’une réforme majeure, proposée par Emmanuel Giannesini, conseiller maître à la Cour des comptes. Répondant à un enjeu démocratique d’accès à la presse sur l’ensemble du territoire, cette réforme vise à changer le modèle du transport postal face à un contexte d’attrition des volumes de presse postés. La réforme, dont le protocole d’accord a été signé le 14 février 2022 entre l’État, la Poste, l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) et les représentants du secteur de la presse, prévoit la simplification des aides au portage et au postage en une aide unique à l’exemplaire comportant deux barèmes, selon que l’exemplaire est porté ou posté. L’objectif est ainsi de parvenir à un juste équilibre entre le portage, qui est le mode de diffusion ayant vocation à être privilégié et développé, et le postage, qui demeure indispensable dans les zones peu denses. La mise en œuvre de la réforme était initialement prévue à compter du 1er janvier 2022. Elle a été reportée au 1er janvier 2023 à la suite de l’autorisation tardive de la Commission européenne, intervenue le 5 décembre 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Presse et médias Programme n° 180 19 -->
 
 Pour demeurer pertinent et efficient, le système des aides à la presse continue, par ailleurs, d’évoluer. Les dernières années ont ainsi été marquées par l’adaptation des aides existantes afin de les rendre plus efficaces et d’en faire de réels leviers d’impulsion du développement de la presse et de diversification de l’offre éditoriale  : deux nouvelles aides, d’une part pour les titres ultramarins (2 M€) et d’autre part pour les services de presse tout en ligne (4 M€), ont été créées en 2021. Cependant, les délais nécessaires à la notification et à l’autorisation par la Commission européenne de l’aide pour les services de presse tout en ligne ont reporté sa mise en œuvre à 2022. Ainsi, 8  M€ ont été versés exceptionnellement au titre de cet exercice aux éditeurs éligibles.
 
@@ -434,7 +422,6 @@ L’année 2022 a marqué la fin de l’ambitieux plan de filière mis en place 
 En matière fiscale, le crédit d’impôt sur le revenu au titre du premier abonnement à un journal, à une publication périodique ou à un service en ligne de presse d’information politique et générale, institué par la loi de finances rectificative pour 2020 (LFR3) du 30 juillet 2020, entré en vigueur le 9 mai 2021, dès sa validation par la Commission européenne, a été abrogé le 31 décembre 2022, et non le 31 décembre 2023 comme prévu initialement. Son échéance a été avancée en raison de l’écart entre l’impact budgétaire estimé initialement (60 M€ en année pleine) et la récente évaluation par les services du ministère des finances (3 M€/an selon le tome II du voies et moyens). Cet écart s’explique par une autorisation tardive donnée par la Commission européenne et un changement de régime fiscal (mise sous condition de ressources) peu de temps après, complexifiant ainsi le dispositif dont les bénéficiaires ne se sont, par conséquent, pas assez emparés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 Bilan stratégique PLR 2022 -->
 
 Les crédits du programme 180 « Presse et médias » apportent également un soutien à l’action des radios associatives locales par le biais du Fonds de soutien à l’expression radiophonique locale (FSER). Créé en 1982 comme un élément essentiel de la politique de libéralisation des ondes radiophoniques, ce fonds finance le soutien à l’installation et à l’exploitation des radios locales associatives accomplissant la mission de communication sociale de proximité que le législateur leur a confiée, tant en métropole qu’en Outre-mer. L’objectif poursuivi par l’attribution de ces subventions est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social. En 2021, les modalités de calcul des aides du FSER ont été adaptées pour tenir compte des circonstances particulières dans lesquelles l’activité des radios associatives s’est inscrite pendant la crise sanitaire. Ces mesures exceptionnelles ont été reconduites en 2022.
 
@@ -469,7 +456,6 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédi
 ##### INDICATEUR 4.1 : Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Presse et médias Programme n° 180 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -519,7 +505,6 @@ L’AFP enregistre des opérations dans 90 devises différentes environ, chaque 
 Source des données : AFP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -559,7 +544,6 @@ Le sous-indicateur 2.1.2 représente la fréquentation des sites en ligne d’ac
 Source des données  : Alliance pour les chiffres de la presse et des médias (ACPM).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Presse et médias Programme n° 180 23 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -606,7 +590,6 @@ Source des données :  DGMIC
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -647,7 +630,6 @@ La part des subventions sélectives au sein du FSER correspond au montant total 
 Source des données  : DGMIC
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Presse et médias Programme n° 180 25 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -672,7 +654,6 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -723,7 +704,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 27 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -785,7 +765,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -817,7 +796,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 29 -->
 
 <!-- tableau id=p029-t136 pages=29 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -848,7 +826,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -880,7 +857,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 31 -->
 
 <!-- tableau id=p031-t149 pages=31 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -915,7 +891,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -958,7 +933,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits inscrits en loi de finances initiale pour 2022 pour le programme 180 «  Presse et médias » se sont établis à 350 759 363 € en AE et en CP, soit le même montant que celui inscrit en projet de loi de finances.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 33 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1005,7 +979,6 @@ La loi n° 2022-1157 du 16 août 2022 de finances rectificatives pour 2022 a ou
 La loi n° 2022-1499 du 1er décembre 2022 de finances rectificatives pour 2022 a annulé 865 836 € en AE et 15 862 777 € en CP sur le programme 180, dont 5 865 836 € en AE et 20 862 777 € en CP annulés au titre des crédits non consommés pour l’aide au transport postal de la presse suite au décalage de l’entrée en vigueur de la réforme « Giannesini » et des CP excédentaires du fonds de soutien pour le développement de la presse (FSDP) dans le cadre de la sincérisation de la chronique de paiement du fonds, et 5 M€ en AE et en CP ouverts par amendement pour le soutien aux éditeurs de presse confrontés à la hausse de leurs coûts d’exploitation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p034-t234 pages=34 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1026,7 +999,6 @@ Les crédits gelés initialement au titre de la réserve de précaution, soit 14
 - le même montant de 8 254 566 € en AE et en CP a été ouvert par la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 et a fait l’objet d’un surgel, pour reconstituer les marges en gestion.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 35 -->
 
 <!-- tableau id=p035-t164 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1060,7 +1032,6 @@ Les crédits gelés initialement au titre de la réserve de précaution, soit 14
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Dans le cadre du fonds stratégique pour le développement de la presse (FSDP), les subventions accordées et engagées au titre de ces aides ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes, conformément aux règles sur les subventions d’investissement. Les opérations de paiement s’étalent donc généralement sur plusieurs années, en fonction du rythme d’investissement des entreprises. Les CP demandés pour la période postérieure à 2022, sur les engagements non couverts au 31/12/2022, correspondent donc aux crédits de paiement prévisionnels nécessaires aux versements aux éditeurs des subventions après réalisation des projets aidés, sur le fondement d’un échéancier estimatif de paiements.
 
@@ -1081,7 +1052,6 @@ Le montant estimé des CP 2023 sur engagements non couverts par des paiements au
 - pour 1 079 748 € à l’aide aux services de presse tout en ligne (SPTEL).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 37 -->
 
 ### Justification par action
 
@@ -1115,7 +1085,6 @@ Le montant versé correspond au coût de la prestation achetée par l’État à
 À noter que le montant indiqué comme réalisé, soit 21 660 780 € fait apparaître un écart de 5 400 € par rapport à la prévision LFI. Cet écart correspond à une erreur d’imputation d’une dépense réalisée sur le fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p038-t114 pages=38 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -1153,7 +1122,6 @@ Le COM pour 2019-2023 a acté le rehaussement de la dotation MIG pour soutenir l
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -1201,7 +1169,6 @@ Le reliquat sur ce dispositif par rapport à l’inscription initiale (62,3 M�
 La dotation allouée à l’aide au portage de la presse, a été maintenue en 2022 au même montant qu’en 2019, 2020 et 2021, soit 26,5 M€, avant l’entrée en vigueur de la réforme du transport de la presse en 2023 qui conduira à une augmentation de celle-ci.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Aucune avance au titre de 2022, sur le montant attribué in fine, n’a été versée cette année en cours de gestion. Le montant total versé en 2022 aux 144 bénéficiaires (129 publications et 15 réseaux de portage) s’établit à la totalité de la dotation, soit 26,5 M€ en AE et en CP.
 
@@ -1239,7 +1206,6 @@ S’agissant des publications hebdomadaires à trimestrielles, la dotation, insc
 La dotation allouée à l’aide aux quotidiens régionaux, départementaux et locaux à faibles ressources de petites annonces (QFRPA), aide sous enveloppe, a été consommée dans sa totalité en 2022 : 1,40 M€ en AE=CP, pour 11 publications bénéficiaires.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 41 -->
 
 - Sous-action n° 4 : Aide au pluralisme de la presse périodique régionale et locale
 
@@ -1274,7 +1240,6 @@ Le reliquat de 0,05 M€ a fait l’objet de redéploiements vers d’autres di
 - Sous-action n° 11 : Aide à la modernisation des diffuseurs de presse
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 L’aide à la modernisation des diffuseurs de presse a vu ses crédits renouvelés en LFI 2022 à hauteur de 6  M€ en AE=CP. Un contrat de concession de service public relatif à la gestion de l’aide, ainsi qu’une convention de mandat de gestion du dispositif, ont été signés le 4 juillet 2019 avec un prestataire en charge de gestion. Cette convention de mandat de gestion a pris fin le 31 décembre 2022 et un appel d’offres pour son renouvellement est en cours pour une contractualisation au printemps 2023. Après report, le dispositif a été doté d’un total de 7,7 M€ en AE = CP en 2022. Le montant total exécuté s’élève à 5 M€ en AE et 5,1 M€ en CP. Le solde, soit 2,7 M€ en AE et 2,6 M€ en CP sera reporté sur 2023.
 
@@ -1297,12 +1262,10 @@ Le montant total exécuté en 2022 s’élève à 1,31 M€ en AE et à 1,93 M
 En 2022, sur 41 dossiers examinés, 20 dossiers ont été attribués (en 2021, sur 100 projets examinés, 41 ont été attribués). À noter qu’en 2022, il n’y a pas d’aide versée pour les programmes de recherche et développement.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 43 -->
 
 [^1]: [1] Attributions imputées à la fois sur le programme 180 et sur le programme 363.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p044-t161 pages=44 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Soutien aux médias de proximité
@@ -1339,7 +1302,6 @@ En 2022, 135 médias ont été soutenus (contre 152 en 2021). Ainsi, 1 805 643
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 45 -->
 
 <!-- tableau id=p045-t152 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1375,7 +1337,6 @@ Ainsi, au 31 décembre 2021, date des dernières données validées par l’Auto
 L’aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est attribuée par le ministre de la Culture et versée dans le cadre du FSER. Cette aide publique est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d’affaires total. Chaque année, plus de 700 radios associatives (739 en 2022) bénéficient de l’aide du FSER.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 L’origine des recettes des radios est variable :
 
@@ -1412,7 +1373,6 @@ Au titre de l’année 2022, en application des arrêtés de barèmes du 8 août
 La différence entre le montant des aides accordées au titre de 2022 (32 923 191 €) et le montant des crédits consommés en 2022 (33 061 733 €) correspond essentiellement à un décalage de trésorerie hérité du fonctionnement du compte d’affectation spéciale qui finançait le FSER jusqu’au 31 décembre 2008. Il convient de souligner que la gestion stricte des subventions a permis de réduire ce décalage de trésorerie : ainsi, 3 199 547 € d’aides ont été versées en 2022 au titre de l’année précédente (3 206 252 € en 2021).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 47 -->
 
 S’agissant du soutien sélectif aux autrices et auteurs de podcasts et de création radiophonique, compte tenu du calendrier de dépôt et d’instruction (la commission s’est réunie à trois reprises entre décembre 2021 et mars 2022), les versements du premier appel à projets ont été réalisés au mois de mai 2022 (496 000 euros en AE et en CP versés à 113 bénéficiaires). Par ailleurs, 10 000 euros en AE et en CP ont été versés à l’association « Fête de la radio ». Le reliquat des crédits sera utilisé pour les versements du second appel à projets, organisé au second semestre 2022, qui seront effectués en début d’année 2023.
 
@@ -1445,7 +1405,6 @@ En 2022, la CIRT a poursuivi son soutien à la radio franco-marocaine Médi1, en
 La CIRT a bénéficié d’une dotation publique stable d’un montant de 1 666 500 €, versée à la société en trois échéances (au 31 janvier, au 30 juin et au 10 novembre). En dehors de cette subvention, la société ne dispose pas d’autres ressources.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### Charges
 
@@ -1456,7 +1415,6 @@ Pour cet exercice, l’activité de la société a pu se poursuivre jusqu’à f
 Selon les dernières estimations, (les comptes 2022 n’étant pas encore disponibles), le versement de la subvention d’exploitation et la mobilisation du report à nouveau devraient permettre à la société d’atteindre l’équilibre.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 49 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1480,7 +1438,6 @@ Selon les dernières estimations, (les comptes 2022 n’étant pas encore dispon
 # PROGRAMME 334 : Livre et industries culturelles
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Livre et industries culturelles Programme n° 334 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1507,7 +1464,6 @@ Le soutien aux auteurs a été renforcé notamment par deux actions emblématiqu
 - sous l’égide du ministère de la Culture, la mission confiée au professeur Pierre Sirinelli concernant le contrat d’édition a abouti le 20 décembre 2022 à la signature d’un accord interprofessionnel entre les représentants des auteurs et des éditeurs. Il prévoit notamment la mise en place d’une reddition des comptes semestrielle, qui améliorera l’information des auteurs ainsi que la régularité et la périodicité de leur paiement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Livre et industries culturelles Programme n° 334 53 -->
 
 - le protocole de rémunération des dédicaces dans les festivals de bande-dessinée a été déployé pour une première année d’application. Il avait été signé par le ministère de la Culture, le Centre national du livre (CNL), la Société française des intérêts des auteurs de l’écrit (SOFIA), les représentants des éditeurs et les festivals concernés dès 2022. Il prévoit une rémunération forfaitaire pour les séances de dédicaces assorties de la création d’œuvres.
 
@@ -1530,7 +1486,6 @@ Pour les bibliothèques, l’année 2022 a vu la poursuite de la reprise d’act
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Livre et industries culturelles Programme n° 334 Bilan stratégique PLR 2022 -->
 
 Les contrecoups de la crise sanitaire et les premiers effets du surenchérissement des coûts énergétiques sur les budgets des collectivités n’ont pas vraiment ralenti, en 2022, la mise en œuvre du Plan Bibliothèques. Ce programme d’action gouvernemental décline trois objectifs : « ouvrir plus », à savoir élargir l’amplitude horaire d’ouverture des bibliothèques ; « offrir plus » c’est-à-dire étendre les missions des bibliothèques dans les champs culturel, éducatif, numérique et social ; un troisième volet, consacré à la formation des professionnels des bibliothèques territoriales et des bénévoles, qui a été lancé en 2021.
 
@@ -1545,7 +1500,6 @@ Après le lancement en novembre 2021 du troisième volet du Plan Bibliothèques,
 Après l’achèvement des travaux de réhabilitation du quadrilatère Richelieu de la Bibliothèque nationale de France (BnF) à la fin 2021, les collections et les personnels ont réintégré leurs nouveaux espaces au premier semestre 2022 et les espaces publics ont été ouverts en septembre 2022. La nouvelle salle de consultation, libre et gratuite (dite salle ovale), et le musée ont immédiatement rencontré leur public. Le projet de futur centre de conservation à Amiens, qui accueillera, à l’ouverture en 2029, son conservatoire national de la presse, a vu en 2022 la réalisation du programme fonctionnel et la signature d’une convention de partenariat culturel entre la BnF et les collectivités locales. Le concours d’architecture sera lancé au début 2023 et la BnF collaborera dès 2023 à plusieurs expositions (Amiens, Arras), en prêtant des œuvres prestigieuses. Deux chantiers d’importance vont par ailleurs mobiliser la BnF dans les prochaines années : la mise en œuvre du dépôt légal numérique (avec l’élaboration prévue en 2023 d’un décret) et la numérisation de la presse ancienne (1850-1945), menacée de disparition du fait de la mauvaise qualité du papier industriel utilisé sur cette période.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Livre et industries culturelles Programme n° 334 55 -->
 
 Le projet de rénovation des espaces publics de la Bibliothèque publique d’information (Bpi) a été revu en 2021-2022 pour le synchroniser avec les travaux de restructuration du Centre Pompidou, prévus à partir de 2025. C’est donc désormais un projet unique, technique et culturel, qui refondera l’articulation de la Bpi avec le Centre Pompidou dans des espaces rénovés, à leur réouverture à l’horizon 2030. L’année 2022 a été par ailleurs mise à profit pour identifier un lieu pour reloger la Bpi à Paris, durant la fermeture du Centre pour travaux (2025-2030). Cette solution transitoire permettra de maintenir une offre de lecture de qualité au public francilien et parisien, notamment aux étudiants (qui représentent plus des deux-tiers du public de la Bpi), à des moments (en soirée, le dimanche, durant les vacances) où la Bpi est l’un des rares établissements ouverts.
 
@@ -1562,7 +1516,6 @@ En matière de soutien aux industries culturelles, l’année 2022 a vu l’orga
 Les entrepreneurs culturels ont également été soutenus dans leur transition numérique au titre du soutien à la découvrabilité numérique des contenus culturels francophones. La « découvrabilité » des contenus culturels, c’est-à-dire leur disponibilité et leur visibilité en ligne, est en effet essentielle dans un écosystème numérique caractérisé par l’hyper-abondance de l’offre, par la concentration de la distribution sur quelques grandes plateformes internationales, et par le rôle prescriptif des mécanismes de recommandation dans l’accès aux contenus culturels. La publication du rapport de la mission franco-québécoise en novembre 2020 a donné lieu à la mise en œuvre d’un plan d’actions concrètes à partir du second semestre 2021, financé à hauteur de 2 M€ par les crédits du Plan de Relance (programme 363). Ce plan a notamment donné lieu à la mise en œuvre au second semestre 2022 d’un appel à projets doté de 1.8 M€, qui aura permis de financer 16 solutions technologiques et programmes de recherche, qui participent à la promotion de la diversité des contenus culturels et à la souveraineté technologique des acteurs culturels francophones.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 Bilan stratégique PLR 2022 -->
 
 Plus largement, une démarche de structuration de la filière des industries culturelles et créatives (ICC) a été initiée en novembre 2019 avec le lancement des États généraux des ICC (EGICC) par les ministres de la Culture, de l’Europe et des Affaires étrangères, et de l’Économie, des Finances et de la Relance. Ils se sont prolongés en 2020 avec l’objectif d’identifier les enjeux transversaux à la filière afin d’achever sa transition numérique, de se saisir des opportunités offertes par les innovations technologiques et de répondre à ses défis communs. La vaste concertation conduite notamment au travers des États généraux des ICC a permis l’élaboration d’une « stratégie interministérielle pour l’innovation des industries culturelles et créatives », qui se décline autour de 5 axes et d’une trentaine de dispositifs. Cette stratégie a été validée en interministériel le 8 mars 2021. D’une durée de 5 ans (2021-2025), elle est financée à hauteur de 400 M€ par le quatrième Plan d’Investissements d’Avenir. Le ministère de la Culture assure le chef-de-filat interministériel de cette stratégie. Les premiers dispositifs inscrits dans ce cadre ont été lancés en 2021  : l’appel à manifestation d’intérêt « solutions innovantes de billetterie », les appels à projets « alternatives vertes dans la culture », « numérisation du patrimoine et de l’architecture » et « expérience augmentée du spectacle vivant ». Intégrée depuis octobre 2021 au plan France 2030, dont l’un des dix objectifs, doté de près d’un milliard d’euros, vise à « produire les contenus culturels de demain », cette démarche de financement de l’innovation dans toute la filière des industries culturelles et créatives a donné lieu à date au lancement d’une douzaine d’appels à candidature pour un montant total de 580 M€, qui auront d’ores et déjà permis de bénéficier à 230 lauréats.
 
@@ -1575,7 +1528,6 @@ En parallèle, l’établissement a pu mettre en œuvre sa feuille de route en m
 La fin des crédits exceptionnels, les profondes transformations induites par la crise sanitaire sur le secteur musical et les risques pesant sur le schéma initial de financement du CNM (incertitudes relatives à la taxe sur les billetteries dans le contexte des Jeux Olympiques de 2024, contribution limitée des OGC suite aux conséquences de l’arrêt RAAP) ont nourri de fortes préoccupations au sein de la filière. Pour y répondre, la première ministre a confié en octobre 2022 au sénateur Julien Bargeton une mission relative au financement de la filière et à l’articulation entre les différents dispositifs de soutien existants. Les conclusions en sont attendues au printemps 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Livre et industries culturelles Programme n° 334 57 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1592,7 +1544,6 @@ La fin des crédits exceptionnels, les profondes transformations induites par la
 ##### INDICATEUR 2.2 : Part de marché des librairies indépendantes
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1637,7 +1588,6 @@ Sources des données :
 3e ligne : Rapports annuels des bibliothèques municipales traités dans la base de données du Service du livre et de la lecture et traitements des résultats de l’enquête sur l’impact de la crise sanitaire sur la fréquentation en bibliothèques menée par le Service du livre et de la lecture du 31 janvier au 15 février 2022.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 59 -->
 
 #### INDICATEUR
 
@@ -1670,7 +1620,6 @@ Après la crise sanitaire, qui a profondément impacté les bibliothèques en 20
 - S’agissant de la Bibliothèque nationale de France (BnF), plus de 1 million de visites ont été comptabilisées, avec un accroissement de la fréquentation pour toutes les activités et le succès public de la réouverture de
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLR 2022 -->
 
 Richelieu en septembre (plus de 240 000 visites). L’année 2022 marque ainsi la poursuite de la remontée de fréquentation pour l’ensemble des activités sur place, tout en constatant le maintien de la dynamique des usages distants. Pour les seules salles de lecture, plus de 780 000 entrées ont été enregistrées en 2022 : 430 000 pour la bibliothèque tous publics, 230 000 pour les salles de la bibliothèque de recherche et 130 000 pour la salle Ovale.
 
@@ -1687,7 +1636,6 @@ Un travail de longue haleine est entamé avec les 16 000 bibliothèques territo
 À fin 2022, le nombre total de monographies directement accessibles en texte intégral dans Gallica et Gallica intramuros s’élève à près de 622 000 titres, correspondant à 706 000 volumes différents (monographies en plusieurs volumes). Ce total inclut à la fois les monographies numérisées issues des fonds de la BnF et celles de bibliothèques partenaires.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 61 -->
 
 #### OBJECTIF 2 – Soutenir la création et la diffusion du livre
 
@@ -1737,7 +1685,6 @@ Sources des données : Enquête Kantar réalisée auprès d’un échantillon r
 La diversité, la vitalité et la plus large diffusion possible de la création constituent les principales finalités de la politique culturelle de l’économie du livre. A ce titre, l’indicateur 2.1 relatif au renouvellement de la création éditoriale permet de recenser la population nouvellement bénéficiaire d’aides à la création (premier sous-indicateur) et de refléter le dynamisme de la création auquel les politiques publiques peuvent contribuer à travers le contexte réglementaire ou encore les aides publiques (second sous-indicateur). Par ailleurs, il importe de souligner le rôle de la librairie indépendante dans la viabilité économique des projets éditoriaux. Une surveillance de sa part de marché (indicateur 2.2) est nécessaire au pilotage des politiques publiques du secteur, même si une diminution tendancielle semble inéluctable, compte tenu des pratiques d’achat et du développement du numérique. Soutenir les librairies indépendantes dans le développement complémentaire d’une présence en ligne devient ainsi un axe de travail important.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### 1. Renouvellement de la création éditoriale (indicateur 2.1)
 
@@ -1758,7 +1705,6 @@ A l’inverse, les segments suivants ont notablement reculé en 2022 :
 Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies indépendantes (hors vente en ligne) apparait stable en 2022, à environ 19, 5 % des sommes dépensées, d’après les données d’un panel de consommateurs. Le périmètre étudié affiche pourtant un léger recul des sommes dépensées par les ménages en 2022, cohérent avec les indicateurs de conjoncture provenant d’autres sources. Les grandes surfaces spécialisées ont globalement connu une légère croissance de leur part, tout comme la vente en ligne (tous réseaux confondus)  ; la croissance de cette dernière s’accompagne d’une concentration des ventes autour d’un grand détaillant en ligne. Les ventes des clubs de livres en magasin reculent fortement, sans surprise après la liquidation judiciaire du principal club de livres fin 2021. Face à une vive concurrence, et dans un environnement économique moins porteur depuis 2022, les librairies peuvent s’appuyer sur des facteurs dynamiques impulsés par les pouvoirs publics tels que la montée en puissance de «  Jeunes en librairie » et du Pass Culture, ou encore tirer profit des investissements de modernisation accompagnés entre 2020 et 2022 par les services déconcentrés du ministère de la culture et le CNL.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 63 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1797,7 +1743,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1828,7 +1773,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 65 -->
 
 <!-- tableau id=p065-t152 pages=65 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1865,7 +1809,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1918,7 +1861,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 67 -->
 
 <!-- tableau id=p067-t228 pages=67 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1959,10 +1901,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 69 -->
 
 ## Justification au premier euro
 
@@ -2005,7 +1945,6 @@ Au cours de l’année 2022, le solde des mouvements réglementaires et législa
 Les mouvements réglementaires et législatifs se décomposent comme suit :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 - Ouverture par voie d’arrêté des 22 et 23 février 2022 portant reports de crédits à hauteur de 2,29 M€ en AE et 8,6 M€ en CP dont 1,3 M€ en AE et 7,4 M€ en CP au titre du financement du chantier Richelieu (parmi lesquels 4,93 M€ en CP sur fonds de concours) et 680 k€ en AE et en CP pour les reliquats du fonds d’urgence de garantie des tournages ;
 
@@ -2044,7 +1983,6 @@ Le décret n° 2022-512 du 7 avril 2022 portant ouverture et annulation de cré
 Avant mise en place du schéma de fin de gestion, la réserve de précaution du programme 334 s’élevait à son niveau initial de 8 744 797 € en AE et 7 823 811 € en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 71 -->
 
 <!-- tableau id=p071-t164 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2078,7 +2016,6 @@ Avant mise en place du schéma de fin de gestion, la réserve de précaution du 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 Le montant des engagements non couverts par des paiements au 31/12/2021, soit 38 946 696 €, se décompose comme suit :
 
@@ -2123,7 +2060,6 @@ Le montant prévisionnel des CP 2023 sur engagements non couverts au 31/12/2022,
 167 212 € au titre des autres restes à payer (livre et lecture).
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 73 -->
 
 ### Justification par action
 
@@ -2167,7 +2103,6 @@ La dotation du CNL était destinée à la poursuite de la mise en œuvre du disp
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p074-t150 pages=74 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -2217,7 +2152,6 @@ Les dépenses de fonctionnement exécutées en 2022 correspondent par ailleurs a
 Les crédits dédiés à la subvention pour charges de service public attribuée à la Bibliothèque nationale de France (BnF) sont intégrés à la sous-action 1 « BnF » de l’action 1 du programme. L’écart entre la subvention effectivement versée (197 775 032 €) et le montant inscrit en LFI (192 347 909 €) intègre des transferts de crédits pour des mesures catégorielles et le financement de la prime inflation (+1 028 616 €) et la mise à disposition d’un agent au titre de la Présidence française de l’Union européenne (+93 031 €), l’ouverture de crédits dans le cadre de la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 (+7 000 000 €, dont 3 494 059 € au titre de l’augmentation du point d’indice de la fonction publique n’ont pas été versés à l’opérateur en 2022, mais feront l’objet d’un report sur 2023) pour le financement de l’augmentation des coûts de l’énergie et de l’augmentation du point d’indice. Le dégel de la réserve de précaution a permis de financer, entre autres mesures, l’aménagement de la réforme de la communication en salle.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 75 -->
 
 Les crédits dédiés à la subvention pour charges de service public attribuée à la Bibliothèque publique d’information (Bpi) sont intégrés à la sous-action 3 « Développement de la lecture et des collections » de l’action 1 du programme. L’écart entre la subvention effectivement versée (39 063 725 € en AE et 9 723 725 €) et la prévision initiale (6 895 659 €) tient à la prise en compte des crédits fléchés vers le financement du relogement temporaire de la structure durant les travaux du Centre Pompidou initialement prévus sur titre 7 (32,33 M€ en AE et 2,99 M€ en CP).
 
@@ -2242,7 +2176,6 @@ La participation de la BnF s’effectue par l’abondement d’un fonds de conco
 S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération, compte tenu des montants exécutés en 2022, est le suivant :
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p076-t126 pages=76 -->
 | En M€ | AE | CP |
@@ -2288,7 +2221,6 @@ Ces crédits ont permis de financer trois types d’actions.
 Les crédits alloués aux bibliothèques municipales ou intercommunales pour des acquisitions d’intérêt national, en particulier dans le cas des régions dépourvues de Fonds régionaux d’acquisition des bibliothèques (FRAB), se sont élevés à 164 200 € en CP en 2022. Le nombre des demandes de collectivités territoriales qui ont été soutenues est en hausse (12 en 2022 contre 10 en 2021).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 77 -->
 
 ###### 2) Soutien à la conservation et à la diffusion du patrimoine écrit (105 000 € en AE et en CP) :
 
@@ -2323,7 +2255,6 @@ D’une manière générale, les crédits d’intervention délégués aux DRAC 
 - L’animation (89 335 €) et la formation des professionnels de la lecture publique ainsi que des actions de formation continue (538 504 € en AE et 540 904 € en CP) afin de renforcer l’expertise et la qualification des personnels dans les équipements ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 - Les actions de promotion de la lecture et le soutien aux manifestations (431 500 €) comprenant les crédits alloués par la DRAC Île-de-France à la Maison des écrivains et de la littérature pour déployer la présence d’auteurs dans les territoires (400 000 €).
 
@@ -2358,7 +2289,6 @@ Ces crédits correspondent aux subventions d’investissement respectivement ver
 - à la Bibliothèque publique d’information : 3 813 393 € en AE et 5 876 126 € en CP, dont 3 452 613 € en AE et 5 515 346 € en CP pour les opérations relatives au projet de rénovation de la Bpi ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 79 -->
 
 - au Centre national du livre : 72 000 € en AE et en CP.
 
@@ -2412,7 +2342,6 @@ Conformément à la recommandation formulée par la Cour dans le cadre de la not
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p080-t114 pages=80 -->
 - **Titre** : P119 Concours financiers aux collectivités territoriales et à leurs groupements :
@@ -2453,7 +2382,6 @@ Le plan en faveur des industries culturelles et créatives (ICC), initialement d
 [^1]: [1] Figurant dans l’avenant n° 15 (approuvé au CA de l’OPPIC du 5 juillet 2022) à la convention de maîtrise d’ouvrage du 13 novembre 2006 relative au réaménagement du site Richelieu.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 81 -->
 
 <!-- tableau id=p081-t152 pages=81 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2485,7 +2413,6 @@ Ce montant correspond à :
 - la prise en charge de la protection sociale complémentaire des personnels du Centre national du cinéma et de l’image animée (84 060 €).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2514,7 +2441,6 @@ SOUS-ACTION 03 : HAUTE AUTORITÉ POUR LA DIFFUSION DES ŒUVRES ET LA PROTECTION
 La loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l’accès aux œuvres culturelles à l’ère numérique a institué, à compter du 1er janvier 2022, le rapprochement du Conseil supérieur de l’audiovisuel (CSA) et de la Haute autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) au sein de l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM) afin de mettre en place une nouvelle régulation de l’audiovisuel et du numérique, de défendre l’accès du public aux œuvres cinématographiques et audiovisuelles françaises et de mieux protéger les droits des créateurs. Dans ce contexte, les crédits précédemment dévolus au financement de la Hadopi, inscrits jusqu’en 2021 sur le programme 334, ont été transférés au budget des services du Premier ministre (programme 308 « Protection des droits et libertés » de la mission « Direction de l’action du Gouvernement »).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 83 -->
 
 SOUS-ACTION 04 : SOUTIEN A L’ENTREPRENEURIAT CULTUREL
 
@@ -2539,7 +2465,6 @@ SOUS-ACTION 06 : CENTRE NATIONAL DU CINEMA ET DE L’IMAGE ANIMEE
 Ces dépenses correspondent au versement réalisé en faveur du CNC dans le cadre de l’indemnisation des pertes de chiffre d’affaires liées à l’interdiction de la vente de boissons, confiserie et alimentation dans les salles de cinéma à la suite des dispositions sanitaires appliquées pour la période du 3 janvier au 15 février 202.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2579,7 +2504,6 @@ Ces dépenses correspondent au versement réalisé en faveur du CNC dans le cadr
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Livre et industries culturelles Programme n° 334 85 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2632,7 +2556,6 @@ Ces dépenses correspondent au versement réalisé en faveur du CNC dans le cadr
 La BnF réalise un schéma d’emploi en 2022 de -1,58 ETP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p086-t162 pages=86 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2649,7 +2572,6 @@ La BnF réalise un schéma d’emploi en 2022 de -1,58 ETP.
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 87 -->
 
 ## Opérateurs
 
@@ -2670,7 +2592,6 @@ La construction d’ici 2028 d’un nouveau centre de conservation incluant la c
 La BnF a mis en œuvre, à compter du mois de mai 2022, une nouvelle organisation de la communication des documents des magasins sur le site François Mitterrand, combinant réservation à l’avance et communication indirecte des documents le matin. Tenant compte des réactions suscitées par ce projet et en accord avec les administrations de tutelle de l’établissement, le conseil d’administration du 30 juin 2022 a adopté des aménagements de la réforme visant à avancer à midi l’heure de la communication directe et à reculer à minuit l’heure limite de réservation des ouvrages pour le lendemain. Ces amendements, mis en œuvre à partir du 1er septembre 2022, ont nécessité le recrutement de 20 ETPT de catégorie C pour venir en renfort afin d’assurer la communication des documents.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p088-t149 pages=88 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2718,7 +2639,6 @@ Enfin, l’établissement a également perçu en 2022 :
 - 40 k€ (AE = CP) versés au titre de l’été culturel via le programme 361 ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 89 -->
 
 - 820 k€ (CP) versés au titre du solde de la grande commande photographique et 50 k€ (AE = CP) au titre de la visibilité des contenus francophones en ligne via le programme 363.
 
@@ -2772,7 +2692,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 L’exécution budgétaire 2022 de la BnF est marquée par des évolutions sensibles de deux postes de dépenses sur lesquels la BnF n’a pas de maîtrise, avec :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 - le renchérissement des dépenses de fluides, dans un contexte de crise énergétique (+2,4 M€ entre le compte financier 2021 et le compte financier 2022) ;
 
@@ -2828,7 +2747,6 @@ La bonne maîtrise des dépenses couplée aux crédits obtenus en fin de gestion
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 91 -->
 
 <!-- tableau id=p091-t141 pages=91 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2892,7 +2810,6 @@ La bonne maîtrise des dépenses couplée aux crédits obtenus en fin de gestion
 Le solde budgétaire, en très nette amélioration par rapport au solde budgétaire constaté au compte financier (CF) 2021 (-8,99 M€), et au solde initialement anticipé au BI (-7 M€). Il s’élève à +0,83 M€. Il est le résultat du plan d’économies mis en place par l’établissement à l’automne 2022 et de l’abondement en recettes supplémentaires, notamment pour compenser l’inflation.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 La capacité d’autofinancement de la BnF s’établit à +0,73 M€ en 2022. Au regard du programme d’investissements soutenu conduit en 2022, un prélèvement sur le fonds de roulement est constaté à hauteur de 2,7 M€, en nette diminution par rapport au budget initial (5,78 M€). Au terme de 2022, le fonds de roulement est de 40,68 M€ et la trésorerie s’établit à 44,34 M€ (-3,55 M€ par rapport au CF 21). Au CF 2022, la diminution de trésorerie s’établit à -3,5 M€ contre -8,8 M€ initialement prévus.
 
@@ -2934,7 +2851,6 @@ Le nombre d’équivalents temps plein travaillés (ETPT) en fin d’exercice s�
 Le schéma d’emplois réalisé en 2022 s’établit à -1,58 ETP.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 93 -->
 
 #### OPÉRATEUR BPI - Bibliothèque publique d'information
 
@@ -2969,7 +2885,6 @@ L’année 2022 a, également, été celle du « retour à l’entrée commune�
 Enfin, la Bpi a entrepris en 2021 de refondre son système d’information de gestion. En 2022, elle a changé la version de ses logiciels de gestion des ressources humaines et de gestion des temps. L’établissement a également informatisé la gestion de ses contrats. S’agissant du système d’information financier, après avoir conclu en 2021 un marché d’assistance à maîtrise d’ouvrage, elle a acquis les licences de son futur progiciel et signé un marché d’intégration, qui sera mis en œuvre en 2023.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p094-t228 pages=94 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2994,7 +2909,6 @@ La dotation en fonds propres présente un écart de -15 032 € en AE = CP p
 Les crédits prévus pour financer les loyers, charges et taxes du lieu provisoire, initialement inscrits en investissement (dotation en fonds propres) en LFI 2022, ont été versés en fonctionnement (subvention pour charges de service public), conformément à la destination de ces crédits qui s’élèvent à 32 330 000 € en AE et 2 990 000 € en CP.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 95 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3044,7 +2958,6 @@ Le résultat positif de l’année 2022 (+2,51 M€) s’explique notamment par
 Le montant élevé de ce résultat patrimonial impacte directement le niveau de la capacité d’autofinancement de la Bpi (+2,82 M€ en 2022). Sur les 20,98 M€ de trésorerie au 31/12/2022, 20,22 M€ sont fléchés sur les projets immobiliers de la Bpi (projet de rénovation de la bibliothèque et financement des loyers du lieu provisoire).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p096-t141 pages=96 -->
 - **Titre** : TRÉSORERIE
@@ -3094,7 +3007,6 @@ Le montant élevé de ce résultat patrimonial impacte directement le niveau de 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 97 -->
 
 <!-- tableau id=p097-t141 pages=97 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3158,7 +3070,6 @@ Le montant élevé de ce résultat patrimonial impacte directement le niveau de 
 Le solde budgétaire s’élève à +6 826 161 € à l’issue de l’exercice 2022. Ce solde budgétaire positif s’explique principalement par les recettes encaissées au titre du projet de rénovation de la Bpi et de sa relocalisation temporaire, à la suite de l’annonce du report du projet de rénovation de la Bpi dans le cadre du schéma directeur du Centre Pompidou. Ces crédits feront l’objet de décaissements sur les exercices ultérieurs (conformément, d’une part, à l’échéancier de travaux de rénovation et, d’autre part, aux conditions financières prévues au bail de location).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 Les dépenses de personnel exécutées en 2022 correspondent à la prévision du budget initial (près de 100 % d’exécution des dépenses). Ce retour au niveau prévisionnel des dépenses de personnel s’explique par la reprise progressive d’une activité normale (hausse des dépenses de restauration par rapport à 2020 et 2021) et aux efforts de l’établissement pour baisser son taux de vacance des emplois en titre 2 comme en titre 3.
 
@@ -3196,7 +3107,6 @@ En 2022, le nombre d’équivalents temps plein travaillés (ETPT) s’établit 
 Les trois premières années d’existence du Centre National de la Musique, créé le 1 er janvier 2020, ont été marquées par une extrême mobilisation visant à la mise en œuvre des mesures de secours et de soutien à l’ensemble des structures de la filière musicale, très impactée par le contexte sanitaire.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 99 -->
 
 En 2022, le CNM a ainsi bénéficié pour la troisième année consécutive de crédits exceptionnels pour animer ces dispositifs d’urgence et de relance, avec 30 M€ correspondant au second volet du Plan de relance, complétés par 1 M€ issus du programme 334 pour permettre la compensation des pertes de recettes liées aux dernières mesures d’interdictions qui ont frappé, en début d’année, les activités connexes des lieux de diffusion (restauration, confiserie, bar). Ces moyens ont été complétés par d’importants reports de crédits exceptionnels non consommés en 2021, du fait d’une reprise d’activité du secteur plus difficile qu’anticipé.
 
@@ -3235,7 +3145,6 @@ Un contrat d’objectifs et de performance doit encore être conclu avec l’Ét
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 ##### Financement de l’État
 
@@ -3274,7 +3183,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 101 -->
 
 <!-- tableau id=p101-t141 pages=101 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3325,7 +3233,6 @@ Le résultat 2022 est finalement moins dégradé que prévu, ce qui conduira une
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p102-t130 pages=102 -->
 - **Unité** : (en milliers d'euros)
@@ -3391,7 +3298,6 @@ Le résultat 2022 est finalement moins dégradé que prévu, ce qui conduira une
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 103 -->
 
 <!-- tableau id=p103-t140 pages=103 -->
 - **Unité** : (en milliers d'euros)
@@ -3441,7 +3347,6 @@ Ces mécanismes de reports de crédits exceptionnels expliquent à la fois les i
 Le CNM parvient en 2022 à la saturation de son plafond d’emplois. Le léger écart constaté en exécution résulte de périodes de battement entre le départ et le recrutement de personnels. Il convient de relever que l’établissement, en 2022 comme pendant les années précédentes, a dû recourir à des contrats courts, consommateurs de plafond d’emploi, pour faire face à la charge exceptionnelle résultant de la gestion des dispositifs de crise, conduisant au gel de certains recrutements stratégiques.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR CNL - Centre national du livre
 
@@ -3468,7 +3373,6 @@ Le CNL est dirigé, depuis le 18 novembre 2020, par Mme Régine Hatchondo, sa pr
 En matière immobilière, le CNL répond depuis 2019 à ses obligations réglementaires, son schéma pluriannuel de stratégie immobilière (SPSI) 2017/2021 ayant été approuvé en 2018, avec des travaux d’accessibilité finalisés l’année suivante. Un nouveau SPSI est en cours d’élaboration et devrait être approuvé en 2023.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 105 -->
 
 Un nouveau contrat d’objectifs et de performance 2022-2026 a été approuvé par son conseil d’administration, le 21 juin 2022.
 
@@ -3501,7 +3405,6 @@ Pour l’organisation de la sixième édition des Nuits de la lecture, le CNL a 
 Enfin, l’établissement a perçu 3 M€ au titre du plan de relance imputé sur le programme 363 pour le dispositif acquisition de livres par les collectivités territoriales pour les bibliothèques.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3559,7 +3462,6 @@ Deux budgets rectificatifs ont permis au CNL de prélever au fonds de roulement�
 -0,85 M€ supplémentaire au bénéfice du fonds d’urgence pour les auteurs, prélevés sur le fonds de roulement sans aucune recette associée.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 107 -->
 
 En définitive, le budget ouvert en BR2 s’élevait à 35,54 M€ en AE et 36,95 M€ en CP.
 
@@ -3615,7 +3517,6 @@ Le niveau final du fonds de roulement s’élève à 25,9 M€ et le niveau fin
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p108-t141 pages=108 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3679,7 +3580,6 @@ Le niveau final du fonds de roulement s’élève à 25,9 M€ et le niveau fin
 Le solde budgétaire 2022 est déficitaire à hauteur de 4,6 M€ contre 2,1 M€ en BI. Le déficit est plus élevé que les prévisions initiales en raison des prélèvements sur fonds de roulement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 109 -->
 
 <!-- tableau id=p109-t136 pages=109 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3721,7 +3621,6 @@ Le CNC a poursuivi l’accompagnement de la filière, durement touchée notammen
 S’agissant de ses missions traditionnelles, le CNC s’est appuyé sur des ressources fiscales en hausse par rapport à 2021, notamment sous l’effet de la reprise de la fréquentation (152 millions d’entrées enregistrées en 2022, soit +59  % par rapport à 2021) sur le produit de la taxe sur les entrées en salles de cinéma (TSA) et de la consolidation du produit de la taxe vidéo (TSV) en lien avec le succès des plateformes de vidéo à la demande par abonnement.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 L’activité réglementaire du CNC traduit également une forme de retour à la normale, puisqu’après huit réunions en 2021, dont quatre à titre exceptionnel afin d’adapter les dispositifs préexistants ou adopter de nouvelles mesures de soutien à la filière, le conseil d’administration s’est réuni quatre fois en 2022. La principale mesure de réforme des aides adoptée en 2022 concerne l’ouverture du fonds de soutien automatique à la production audiovisuelle (FSA) aux productions françaises indépendantes diffusées sur les plateformes. Depuis le 1 er janvier 2023, les producteurs français et européens établis en France peuvent solliciter des aides, qu’elles soient sélectives ou automatiques, pour la préparation et la production de leurs projets préfinancés par une plateforme ou une chaîne étrangère, dès lors que celles-ci sont bien soumises à des obligations d’investissement.
 
@@ -3746,7 +3645,6 @@ S’agissant des faits marquants de l’activité de l’établissement au cours
 - le chantier de renouvellement de l’actuel système d’information budgétaire et comptable du CNC consolidant sa gestion financière, budgétaire et comptable au regard des exigences du décret GBCP.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 111 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3787,7 +3685,6 @@ Les sommes encaissées en 2022 correspondent à :
 - Un transfert de 60 k€ issus du P224, au titre du fonds de solidarité pour les films ukrainiens.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3849,7 +3746,6 @@ Au vu de l’exécution 2022, le résultat net comptable de l’exercice traduit
 - l’utilisation du solde de gestion des exercices antérieurs pour les soutiens à périmètre « traditionnel » : -37,8 M€ ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 113 -->
 
 - l’utilisation du solde de gestion des exercices antérieurs pour le budget de gestion : -0,5 M€ ;
 
@@ -3901,7 +3797,6 @@ Le niveau du fonds de roulement au 31/12/2022 (816 M€) est en augmentation de
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p114-t130 pages=114 -->
 - **Unité** : (en milliers d'euros)
@@ -3952,7 +3847,6 @@ Le niveau du fonds de roulement au 31/12/2022 (816 M€) est en augmentation de
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 115 -->
 
 <!-- tableau id=p115-t141 pages=115 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4004,7 +3898,6 @@ Dans le détail :
 La trésorerie diminue de 18,3 M€ (-2,5 %) par rapport à 2021 et s’établit à 727,1 M€ au 31 décembre 2022. Ce prélèvement sur la trésorerie traduit le décaissement en 2022 de crédits issus des dotations exceptionnelles de l’État reçues en 2020 et 2021.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p116-t136 pages=116 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4046,7 +3939,6 @@ L’année a également été marquée par les deux problématiques actuelles :
 Le 4 juillet 2022, neufs mandats d’administrateurs étaient en renouvellement lors de l’assemblée générale. Six administrateurs du Conseil d’administration ont été renouvelés : Laurence BRAUNBERGER, Serge BROMBERG,
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Livre et industries culturelles Opérateurs Programme n° 334 117 -->
 
 Michel CIMENT, Sidonie DUMAS, Costa-GAVRAS, Sophie SEYDOUX et trois nouveaux administrateurs ont été élus  : Carole BOUQUET, Caroline CHAMPETIER et Volker SCHLÖNDORFF.
 
@@ -4090,7 +3982,6 @@ Par ailleurs, depuis plusieurs années, la DRAC Île-de-France apporte son souti
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

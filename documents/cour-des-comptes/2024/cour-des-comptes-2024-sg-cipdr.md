@@ -36,7 +36,6 @@ Le présent document, qui a fait l’objet d’une contradiction avec les destin
 a été délibéré par la Cour des comptes, 27 novembre 2023.
 
 <!-- p. 2 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 # AVANT-PROPOS
 
@@ -45,7 +44,6 @@ En application des dispositions des articles L. 143-1 et L. 143-0-2 du code des 
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 # TABLE DES MATIERES
 
@@ -85,7 +83,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 <!-- sommaire -->
     - 2.1.2 Des instances de pilotage national très peu mobilisées — p. 31
@@ -127,7 +124,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 <!-- sommaire -->
   - 4.2 Le lancement d’appels à projet en 2021 dans des conditions mal maîtrisées — p. 60
@@ -152,7 +148,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 # SYNTHÈSE
 
@@ -173,7 +168,6 @@ L’organigramme en place manque de clarté pour répondre à tous ces enjeux et
 Dans ce contexte, alors que les moyens budgétaires, positionnés au sein du programme 216 Conduite et pilote des politiques de l’intérieur, sont bien identifiés, la gestion des effectifs illustre la confusion durable au sein d’une structure dont le statut, le champ d’intervention et les moyens doivent être redéfinis et confortés.
 
 <!-- p. 7 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 #### Un rôle de conception et d’animation de politiques qui demeurent mal évaluées
 
@@ -194,7 +188,6 @@ Le fonds a fait l’objet d’une double évolution durant la période de contr�
 L’analyse des procédures de gestion du fonds fait apparaître de graves insuffisances. Alors que les besoins ont augmenté au fur et à mesure de l’élargissement de son objet, le calendrier d’exécution est fortement contraint, en raison d’une transmission encore trop tardive de la circulaire annuelle devant guider la rédaction des appels à projet départementaux.
 
 <!-- p. 8 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 L’examen des dossiers 2020, 2021 et 2022 relevant de l’enveloppe centrale a montré un niveau de maîtrise insuffisant des procédures d’instruction, d’exécution des crédits et de contrôle des bénéficiaires. Ces carences sont apparues de manière encore plus manifeste à l’occasion des appels à projet nationaux lancés en 2021, le premier destiné à la « lutte contre les dérives sectaires », le second, le « Fonds Marianne », dont le lancement et l’arbitrage ont été mal préparés et mis en œuvre dans des conditions ne permettant pas une instruction satisfaisante.
 
@@ -203,7 +196,6 @@ De manière générale, le contrôle a mis en évidence une absence globale de r
 Les présentes observations définitives de la Cour complètent le référé adressé le 22 décembre 2023 à la Première ministre.
 
 <!-- p. 9 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 # RECOMMANDATIONS
 
@@ -228,7 +220,6 @@ Recommandation n° 2 (Première ministre) : doter le secrétariat général du c
 Recommandation n° 3 (ministère de l’intérieur, secrétaire général du CIPDR) : mettre en place une organisation garantissant le strict respect des règles de gestion des crédits centraux du FIPD.
 
 <!-- p. 10 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 # INTRODUCTION
 
@@ -247,7 +238,6 @@ La Cour a examiné l’organisation et l’action du SG-CIPDR, en s’attachant 
 Le présent rapport complète le référé adressé par le Premier président de la Cour à la Première ministre le 22 décembre 2023.
 
 <!-- p. 11 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ## 1 UNE ORGANISATION INTERMINISTERIELLE EN DEVELOPPEMENT ET DEPOURVUE DE STATUT
 
@@ -274,7 +264,6 @@ Cet élargissement se poursuit en 2019 avec l’identification d’une mission s
 [^3]: 3 Le terme de séparatisme a été utilisé par le Président de la République lors du discours aux Mureaux le 2 octobre 2020. 4 Circulaire INTK 19297095 du 27 novembre 2019 relative à la lutte contre l’islamisme et les différentes atteintes aux principes républicains
 
 <!-- p. 12 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 L’intitulé du comité rappelle sa vocation interministérielle et le mode d’intervention du secrétariat général le confirme. Dans le cadre de son enquête, la Cour a examiné les relations du SG-CIPDR avec le ministère de la justice, et spécialement avec trois directions : direction des affaires criminelles et des grâces (DACG), direction de l’administration pénitentiaire (DAP), direction de la protection judiciaire de la jeunesse (DPJJ).
 
@@ -295,7 +284,6 @@ Le décret institue donc à la fois le comité et le poste de secrétaire géné
 À défaut de référence à un secrétariat général, les textes institutifs font donc reposer la gouvernance sur un comité interministériel.
 
 <!-- p. 13 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Les attributions du comité interministériel
 
@@ -322,7 +310,6 @@ Néanmoins la fréquence réduite des réunions du comité traduit une implicati
 [^5]: 5 Arrêté INTK2036415A du 30 décembre 2020 portant délégation de signature.
 
 <!-- p. 14 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Une refonte du décret de 2006 apparaît donc indispensable afin de définir un nouveau statut à cette administration interministérielle, couvrant l’ensemble de ses champs et chargée de mettre en œuvre les orientations décidées par le comité interministériel
 
@@ -335,14 +322,12 @@ En réponse à la Cour, le ministère de l’intérieur et des outre-mer a indiq
 Comme évoqué précédemment, le secrétariat général a connu durant la période sous contrôle un élargissement significatif de ses missions, conduisant à une adaptation régulière de l’organigramme (ci-dessous organigramme en mars 2023).
 
 <!-- p. 15 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Au pôle prévention de la délinquance créé en 2016 (cinq postes), s’est ajouté un pôle en charge de la prévention de la radicalisation, à la suite de la scission de la cellule de prospective et d’appui aux territoires en deux pôles : le pôle d’appui aux territoires (PAT) et le pôle métier en charge de la prévention de la radicalisation. Ce dernier comprend cinq postes.
 
 Une nouvelle mission de lutte contre l’islamisme et le repli communautaire a été identifiée en 2019. Cette politique née en 2018 avait pour mission initiale d’identifier 15 territoires concernés par les filières djihadistes et faisant l’objet d’un plan de lutte contre la radicalisation dans les quartiers (PLRQ). Ces plans ont ensuite été généralisés au niveau national en 2019 avec la création dans chaque département des cellules de lutte contre l’islamisme et le repli communautaire (CLIR).
 
 <!-- p. 16 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Sur le plan organisationnel, la lutte contre les séparatismes et le repli communautaire a connu plusieurs organisations. Dans un premier temps, un pôle de lutte contre l’islamisme et le repli communautaire a été créé en février 2020 avant qu’un pôle de lutte de lutte contre l’islamisme et de prévention de la radicalisation soit instauré. Cette fusion n’a été effective que pendant six mois et n’a pas prospéré : une distinction entre ces deux pôles prévention de la radicalisation et lutte contre les séparatismes et le repli communautaire est finalement mise en place et opérationnelle au 1er janvier 2022.
 
@@ -369,7 +354,6 @@ Le pôle d’appui territorial créé en 2020 intervient sur les quatre champs :
 Le pôle administratif et financier, dirigé par un secrétaire général adjoint, rassemble l’ensemble des fonctions support du secrétariat général, hormis la gestion informatique, la gestion des bâtiments assumées par des services mutualisés du ministère de l’intérieur. Le pôle joue donc un rôle central de coordination de l’action du secrétariat général et entretient des liens étroits avec les cabinets ministériels et la DEPAFI. Il assure la gestion des crédits et gère le schéma d’emploi, suit les effectifs et les recrutements.
 
 <!-- p. 17 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Dans le champ des missions du secrétariat général, le pôle administratif et financier coordonne la gestion du FIPD (cf. parties 3 et 4) et est l’interlocuteur pour toute question juridique posée par un tiers au service, les préfectures notamment. Cinq agents composent le pôle. Sont en outre rattachés au responsable de pôle la référente du contrôle interne financier et une chargée de mission pour l’assistance à maîtrise d’œuvre en matière de projets informatiques et correspondante à la protection des données.
 
@@ -388,7 +372,6 @@ La mission même du pôle d’appui territorial est ambiguë : il est censé êt
 En second lieu, les liens hiérarchiques formalisés dans l’organigramme sont confus. En effet, le secrétaire général est le chef de l’UCDR et le supérieur hiérarchique direct, outre des deux secrétaires généraux adjoints et de la directrice de cabinet, du pôle prévention de la radicalisation et du pôle d’appui territorial. Un secrétaire général adjoint a sous sa responsabilité le pôle lutte contre les séparatismes et le repli communautaire, tandis que le second pilote le pôle administratif et financier et, selon l’organigramme et en contradiction avec la pratique effective, le pôle prévention de la délinquance. Enfin, de manière plus surprenante, l’organigramme fait apparaître la Miviludes sous le pôle administratif et financier, ce qui ne correspond pas, une nouvelle fois, à la réalité et renforce l’ambiguïté de son positionnement. (cf 1-2).
 
 <!-- p. 18 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Il est également étonnant que les trois pôles complémentaires ne soient pas placés sous la même autorité hiérarchique6. Cela renforcerait la transversalité et améliorerait la visibilité de l’action du SG-CIPDR en interne et vis-à-vis des acteurs externes (administration centrale ou déconcentrée essentiellement). La formalisation de l’organigramme n’a d’ailleurs manifestement pas donné lieu à une présentation systématique dans l’instance dédiée, qui aurait pu permettre de soulever certaines incohérences.
 
@@ -407,7 +390,6 @@ En troisième lieu, des interrogations plus générales se posent sur le contenu
 [^6]: 6 Ce constat est d’autant plus vrai pour les pôles lutte contre les séparatismes et le repli communautaire et prévention de la délinquance, qui ont été durant plusieurs mois rassemblés et sont désormais rattachés à deux autorités hiérarchiques différentes.
 
 <!-- p. 19 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ### 1.2 Un rattachement de la Miviludes qui doit être clarifié
 
@@ -444,7 +426,6 @@ La Miviludes s’est vue confier plusieurs missions, inchangées 2002 :
 [^8]: 8 Décret n°2002-1392 du 28 novembre 2002 instituant une mission interministérielle de vigilance et de lutte contre les dérives sectaires.
 
 <!-- p. 20 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 La volonté de l’État de supprimer ou regrouper un certain nombre de commissions ou instances a conduit à un nouveau positionnement de la mission. En effet, le comité interministériel de la transformation publique du 15 novembre 2019 acte son « regroupement avec le secrétariat général du comité interministériel de la prévention de la délinquance et de la radicalisation (CIPDR) » le 1er janvier 2020.
 
@@ -469,7 +450,6 @@ En définitive, l’absence de statut du secrétariat général rend difficile l
 [^11]: 11 Dans les deux éditoriaux du rapport d’activité 2021 de la Miviludes, la mission est présentée comme placée « au cœur du secrétariat général du Comité interministériel de prévention de la délinquance et de la radicalisation » ou « au cœur de la sphère gouvernementale, au sein du ministère de l’intérieur via le SG-CIPDR ». De même, la feuille de route écrite en 2021 évoque des objectifs pour les six pôles du SG-CIPDR en ajoutant la Miviludes aux cinq pôles du secrétariat général.
 
 <!-- p. 21 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### 1.2.1.2 Un rapprochement à géométrie variable avec le secrétariat général
 
@@ -498,7 +478,6 @@ En second lieu, sur le champ des politiques publiques, l’approche des deux str
 Une grande hétérogénéité de pratiques a ainsi été constatée dans les préfectures observées dans le cadre du contrôle. L’une des options retenues consiste à recourir à la cellule de lutte contre l’islamisme et le repli communautaire (CLIR), instance départementale dédiée aux sujets de radicalisation. La circulaire du 2 mars 202112 évoque ainsi la possibilité de décliner une CLIR thématique « dérives sectaires ».
 
 <!-- p. 22 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 En définitive, les liens entre le secrétariat général et la mission demeurent modestes. Si la notion d’emprise voire de séparatisme peut justifier un travail de collaboration dans certains domaines comme la conception des politiques ou le développement de formations, les deux entités sont restées de fait très indépendantes depuis 2020. L’intervention du SG-CIPDR au profit de la mission garantit certainement une optimisation des effectifs mais elle n’est pas définie ni formalisée.
 
@@ -521,7 +500,6 @@ A l’occasion de la tenue des assises nationales de la lutte contre les dérive
 [^12]: 12 Circulaire INTK2106626J du 2 mars 2021.
 
 <!-- p. 23 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Les assises nationales de la lutte contre les dérives sectaires
 
@@ -546,7 +524,6 @@ La Cour avait pointé le caractère insatisfaisant de la gouvernance de la Mivil
 Cette évolution du pilotage national étant faite, il importera de définir les modalités de mise en œuvre de la politique de lutte contre les dérives sectaires au niveau déconcentré. Dans ce domaine, il n’apparaît pas opportun de mettre en place de nouvelles instances à l’échelon départemental, mais de privilégier la mobilisation de structures déjà en place. La solution ouverte par la circulaire de 2021 d’une CLIR annuelle dédiée aux dérives sectaires apparaît à cet égard pertinente.
 
 <!-- p. 24 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### 1.2.2.3 Un positionnement institutionnel à trancher
 
@@ -573,7 +550,6 @@ Ce rattachement a de fait été guidé par la volonté du secrétaire général 
 [^14]: 14 Le FIPD était auparavant rattaché au programme 122 – Concours spécifiques et administration. 15 L’article 7 de la LOLF dispose que le programme regroupe « les crédits destinés à mettre en œuvre une action ou un ensemble cohérent d’actions relevant d’un même ministère (…) ».
 
 <!-- p. 25 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### 1.3.1.2 Des crédits essentiellement inscrits dans l’action FIPD
 
@@ -609,7 +585,6 @@ Comme pour tous les autres services rattachés au programme 216, les crédits de
 [^16]: 16 Un responsable de BOP délégué est identifié au sein du pôle administratif et financier. 17 Selon la direction du budget, les dépenses de la Miviludes en 2019 (au sein du programme 219 Coordination du travail gouvernemental) s’élevaient à 85 500 €.
 
 <!-- p. 26 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Les dépenses d’intervention sont en revanche toutes rattachées à l’action 10. En 2022, 69,4 M€ y étaient affectés en AE et en CP. La répartition des crédits, largement déconcentrés, au sein de l’action fait l’objet d’une analyse dans la partie 3 relative à la gestion du FIPD.
 
@@ -636,7 +611,6 @@ Le programme 354 administration générale et territoriale de l’État rassembl
 Durant la période sous contrôle, le SG-CIPDR a vu ses effectifs croître de manière très significative au fur et à mesure de la prise en charge de nouvelles missions. Bien que distincte juridiquement, la Miviludes est additionnée au SG-CIPDR en termes de gestion des ressources humaines et le dialogue de gestion s’inscrit dans ce cadre élargi.
 
 <!-- p. 27 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### 1.3.2.1 Une hausse régulière du nombre d’agents aux statuts variés
 
@@ -669,7 +643,6 @@ La nature interministérielle de cette structure explique naturellement cette pa
 [^18]: 18 En janvier 2023, huit postes étaient vacants au sein du SG-CIPDR et de la Miviludes.
 
 <!-- p. 28 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Ces mises à disposition nombreuses font l’objet de traitements différents, mais la majorité des agents mis à disposition le sont à titre gratuit19.
 
@@ -690,7 +663,6 @@ De manière surprenante, ces emplois ne sont pas pris en compte dans le schéma 
 [^19]: 19 Le poste de l’ancienne responsable de la Miviludes, qui a quitté ses fonctions en décembre 2022, faisait l’objet d’un remboursement du ministère de la justice. En 2023, deux mises à disposition font l’objet d’un remboursement.
 
 <!-- p. 29 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Au final, l’introduction d’un schéma d’emploi en 2023 constitue un progrès mais elle n’apporte pas à ce stade une plus grande lisibilité en matière de cartographie et de gestion des postes de l’ensemble du secrétariat. L’évolution du SG-CIPDR appelle donc à une clarification qui permettra l’instauration d’une véritable gestion prévisionnelle des postes et des effectifs.
 
@@ -713,7 +685,6 @@ Après des années d’élargissement continu de ses missions, la structure doit
 La dimension interministérielle du SG-CIPDR le positionne comme un acteur incontournable des politiques sous sa responsabilité, aux niveaux central et déconcentré.
 
 <!-- p. 30 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Il joue ainsi un rôle essentiel dans la conception des stratégies nationales et accompagne leur mise en œuvre au niveau déconcentré, dans un cadre qui fait l’objet d’une appropriation variée selon les organisations, problématiques et moyens locaux.
 
@@ -738,7 +709,6 @@ Sur l’ensemble des thématiques, l’ampleur des objectifs montre l’ambition
 Pour mener à bien ce travail de conception et l’accompagner dans la réalisation de ses missions, le SG-CIPDR a recours à des prestataires extérieurs. Les conditions de ce recours et les modalités de l’exécution de ces dépenses n’ont pas fait l’objet d’une analyse spécifique dans le présent rapport, contrairement aux dépenses de subvention, analysées en parties 3 et 4.
 
 <!-- p. 31 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Ce partenariat s’exprime à l’occasion de l’élaboration des stratégies nationales, dont certaines mesures relèvent du ministère de la justice20, à l’occasion du suivi de certaines situations spécifiques (suivi d’une association, d’un prestataire, accompagnement des mineurs de retour de zone…) ou à l’inverse à l’occasion de l’élaboration d’une doctrine ministérielle.
 
@@ -763,7 +733,6 @@ Dans ce contexte, la coordination entre la CLIR nationale et le comité intermin
 [^21]: 21 Circulaire n°6328-SG du 14 janvier 2022 relative à la mobilisation des cellules de lutte contre l’islamisme radical et le repli communautaire (CLIR) pour lutter contre le séparatisme islamiste et les atteintes aux principes républicains. Avant l’institution de la CLIR nationale, une « task force séparatisme » rassemblait différents services du ministère de l’intérieur et d’autres ministères afin d’étudier et traiter des situations.
 
 <!-- p. 32 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Quelle que soit l’option retenue, l’absence d’effectivité du pilotage tel qu’il est défini par les textes réglementaires doit conduire à une remise à plat, dans le prolongement du travail de définition des missions puis du statut de la structure. Dans son référé à la Première ministre du 22 décembre 2023, le Premier président a recommandé de réunir régulièrement les enceintes interministérielles chargées de définir, impulser et coordonner les politiques de prévention contre la délinquance et la radicalisation
 
@@ -788,7 +757,6 @@ La présidence française de l’Union européenne au premier semestre 2022 a en
 Les différences d’approche entre pays européens demeurent néanmoins, l’accent mis par la France sur la prévention de la radicalisation et les formes non violentes d’extrêmisme n’étant pas partagé par tous les États membres.
 
 <!-- p. 33 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ### 2.2 Le conseil scientifique sur les processus de radicalisation (COSPRAD)
 
@@ -815,7 +783,6 @@ Ces missions originelles ont été rapidement complétées. Un décret du 12 dé
 [^24]: 24 Décret n°2017-693 du 3 mai 2017 créant un conseil scientifique sur les processus de radicalisation. 25 Décret n°2018-1144 du 12 décembre 2018 modifiant le décret n°2017-693 du 3 mai 2017 créant un conseil scientifique sur les processus de radicalisation.
 
 <!-- p. 34 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### 2.2.1.2 Un conseil qui s’est peu réuni depuis sa création
 
@@ -848,7 +815,6 @@ L’absence de consensus à l’occasion de ces nominations devant viser un équ
 [^30]: 30 Arrêté ESRR2303409A du 2 février 2023 portant nomination au conseil scientifique sur les processus de radicalisation.
 
 <!-- p. 35 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Depuis sa création, le conseil scientifique s’est très rarement réuni, au-delà de son installation en 2017. Plusieurs réunions (dont deux séances plénières) ont eu lieu, dont l’une, le 2 avril 2019, a permis d’établir une feuille de route. Mais, en raison du blocage institutionnel auquel il a été confronté, le COSPRAD est loin de se réunir « une fois par trimestre », comme l’a prévu le décret de 2017. Là encore, une telle situation paraît anormale.
 
@@ -875,7 +841,6 @@ Cinq contrats doctoraux (un autre a été ajouté en suite) ont été financés 
 Plus récemment, un appel à manifestions d’intérêt a été lancé en novembre 2022 afin de soutenir les recherches sur toutes les formes de radicalités, pouvant éclairer la complexité des politiques à mener et s’appuyant sur l’analyse des politiques de prévention et de lutte contre la radicalisation31.
 
 <!-- p. 36 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Enfin, le financement de projet de recherche appliquée et la réactivation d’ateliers thématiques lancés en 2018 et 2019 sont prévus.
 
@@ -906,7 +871,6 @@ Ces frais directement affectés au COSPRAD soutiennent les dépenses de fonction
 [^31]: 31 Les projets retenus ont pu bénéficier d’un financement à hauteur de 25 000 € chacun.
 
 <!-- p. 37 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Outre ces crédits directement assumés par l’IHEMI, une partie majoritaire des dépenses est prise en charge par d’autres acteurs. Ainsi, la secrétaire générale est mise à disposition à temps complet par le CNRS33. De même, les actions décidées par le COSPRAD sont le plus souvent portées en tout ou partie par le ministère de l’enseignement supérieur et de la recherche (cartographie) ou par le SG-CIPDR (financements de contrats doctoraux ou post-doctoraux, participation à l’appel à manifestation d’intérêt lancé en novembre 2022). Une vision détaillée des crédits mobilisés pour le fonctionnement et l’action du COSPRAD n’a pas pu être produite durant l’instruction.
 
@@ -933,7 +897,6 @@ Dans cette perspective, la première mission du conseil de recensement, de souti
 [^33]: 33 La secrétaire générale est mise à disposition à temps complet depuis le 1er juin 2021, alors que depuis 2017, la mise à disposition se limitait à 50 %.
 
 <!-- p. 38 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 La deuxième vocation du COSPRAD porte sur l’appui à la décision publique. La consolidation du conseil doit lui permettre de mieux investir cette mission. À cet égard, si la recherche doit conserver une indépendance, il apparaît souhaitable que des pistes de travaux puissent faire l’objet de sollicitations du Premier ministre ou du ministère de l’intérieur. De telles demandes permettront de concrétiser l’une des missions du conseil et d’alimenter la définition des stratégies nationales écrites par le SG-CIPDR, avec lequel les relations doivent être renforcées.
 
@@ -952,7 +915,6 @@ Ces voies d’amélioration doivent faire l’objet d’une mobilisation des act
 La mise en œuvre des politiques relevant du SG-CIPDR relève en premier lieu de la préfecture de département, qui s’appuie essentiellement sur le cabinet du préfet, singulièrement la direction ou le bureau de l’ordre public et des politiques de sécurité, la direction départementale de la sécurité publique (DDSP), notamment le service du renseignement territorial, les services de gendarmerie.
 
 <!-- p. 39 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### 2.3.1.1 Des stratégies départementales (de prévention de la délinquance) encore peu développées
 
@@ -977,7 +939,6 @@ De fait, la prévention de la radicalisation s’est accompagnée de la mise en 
 [^35]: 35 La plupart des collectivités signataires sont des grandes villes, mais en Gironde, un CSI a été signé avec le libournais mais pas avec la ville de Bordeaux à ce jour. En Ille-et-Vilaine, le contrat couvre les villes de Rennes et Saint Jacques de la Lande.
 
 <!-- p. 40 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Le groupe d’évaluation départemental36 (GED) incarne la politique de lutte contre la radicalisation et le terrorisme dans le département. Cette instance transversale et devant être resserrée 37 a pour objet d’évaluer un individu signalé pour radicalisation potentiellement violente et de décider d’un éventuel suivi, d’une inscription (ou désinscription) au fichier de traitement des signalements pour la prévention de la radicalisation à caractère terroriste (FSPRT) ou d’un suivi par la cellule départementale de suivi pour la prévention de la radicalisation et l’accompagnement des familles (CPRAF).
 
@@ -1002,7 +963,6 @@ La dimension psychiatrique peut contribuer à l’évaluation des individus (GED
 [^38]: 38 Maine-et-Loire, Gironde, Ille-et-Vilaine, Haut-Rhin, préfecture de police de Paris. 39 Alpes-Maritimes, Essonne, Gironde, Moselle, Nord, Seine Saint Denis, Tarn. 40 Circulaire interministérielle n°6340/SG du 7 avril 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Toutefois, cette coopération reste souvent très embryonnaire. Si l’ARS est souvent présente dans les CPRAF, il est difficile d’associer des psychiatres. En Gironde, des « CPRAF psy » sont organisées en présence de professionnels d’établissements psychiatriques qui apportent une contribution sur des individus anonymisés. Une organisation identique est retenue à la préfecture de police de Paris, avec une CPRAF dédiée à la santé mentale.
 
@@ -1029,7 +989,6 @@ Cette approche peut conduire à traiter des dérives séparatistes et sectaires,
 [^42]: 42 Loi n°2021-1109 du 24 août 2021 confortant le respect des principes de la République.
 
 <!-- p. 42 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Si les GED constituent des instances bien installées, les autres instances font l’objet d’une appropriation variable selon les départements.
 
@@ -1062,7 +1021,6 @@ Dès 2019, deux agents ont suivi les questions de radicalisation pour le départ
 En février 2023, la préfecture de défense et de sécurité sud-ouest comprend ainsi, au sein d’un bureau défense et sécurité, une section de lutte contre la radicalisation, le terrorisme et les mouvements contestataires violents. Trois agents y sont affectés et bénéficient de l’appui d’un chargé de mission. Si un agent suit en particulier les aspects départementaux (GED, CPRAF), le choix a été fait d’une polyvalence, renforcée par la prise en charge plus récente du séparatisme.
 
 <!-- p. 43 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Cette approche intégrée conduit la zone à dépasser le rôle de remontée d’informations issues notamment des instances et de supervision pour jouer un rôle plus affirmé d’animation. Le traitement opérationnel des sujets de radicalisation et de séparatisme pour le département de la Gironde renforce naturellement l’expertise de l’équipe, au bénéfice de l’ensemble des départements de la zone, dont le ressort correspond au découpage géographique de la région Nouvelle Aquitaine.
 
@@ -1089,7 +1047,6 @@ L’appui aux acteurs prend également la forme d’envois d’informations43, l
 [^43]: 43 La plateforme OCMI met à disposition un nombre important d’informations aux référents.
 
 <!-- p. 44 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Deux points d’amélioration peuvent être apportés.
 
@@ -1110,7 +1067,6 @@ Un accord cadre a été conclu en mai 2019 « à destination des acteurs locaux 
 Chaque lot était conclu pour un an renouvelable dans la limite de trois ans. Les lots 1 et 3 ont été reconduits, tandis que le lot 2 n’a pas été reconduit en 2021, sur décision du pôle prévention de la radicalisation, qui a considéré qu’il n’était pas suffisamment adapté à la diversité des situations locales.
 
 <!-- p. 45 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Un nouveau marché a été conclu dans le champ de la « prévention de la radicalisation dans le sport » en août 2021 et renouvelé pour un an en août 2022. Ce marché s’inscrit en cohérence avec le plan national de prévention de la radicalisation (PNPR)45.
 
@@ -1131,7 +1087,6 @@ Les acteurs locaux ont souligné la qualité de l’accompagnement et de la form
 [^45]: 45 Mesures 23 à 25 du PNPR. 46 Arrêté INTA1805796A du 7 avril 2018 fixant le cahier des charges relatif aux actions initiées, définies et mises en œuvre par les structures impliquées dans la prévention et la prise en charge de la radicalisation.
 
 <!-- p. 46 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### 2.3.3 Un manque de capitalisation et d’évaluation
 
@@ -1156,7 +1111,6 @@ Le SG-CIPDR a dû prendre en charge durant la période de nombreuses orientation
 [^47]: 47 Le document de politique transversale prévention de la délinquance et de la radicalisation offre une présentation de l’action menée et à venir mais ne peut se substituer au rapport transmis au Parlement.
 
 <!-- p. 47 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Une voie d’amélioration pourrait consister à unifier davantage les stratégies départementales relevant des champs couverts par le SG-CIPDR et la Miviludes.
 
@@ -1183,7 +1137,6 @@ Le fonds a été créé par la loi du 5 mars 200748 relative à la prévention d
 [^48]: 48 Loi n°2007-297 du 5 mars 2007 relative à la prévention de la délinquance.
 
 <!-- p. 48 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Il était alimenté par des crédits délégués par l’État et des montants prélevés sur les amendes forfaitaires de la police de la circulation.
 
@@ -1210,7 +1163,6 @@ L’action 10 FIPD du programme 216 fait l’objet de subdivisions qui ont beauc
 [^50]: 50 Décret n°2016-553 du 6 mai 2016 portant modifications de dispositions relatives à la prévention de la délinquance.
 
 <!-- p. 49 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 La gestion du FIPD s’appuie sur un découpage par programmes qui correspondent à la finalité des crédits. Leur périmètre a fortement évolué durant la période sous contrôle.
 
@@ -1242,7 +1194,6 @@ Le nouveau programme radicalisation regroupe quant à lui les crédits relatifs 
 Cette intégration peut se justifier au regard de la proportion des crédits dédiés à la lutte contre les dérives sectaires : en 2022, moins de 500 000 € y ont été consacrés, sur un total du programme radicalisation de plus 13 M€. Cela rend toutefois peu visibles les crédits consacrés à cette politique, même s’ils font l’objet d’un suivi depuis peu.
 
 <!-- p. 50 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Au-delà du découpage par programme, un fléchage de certaines actions est en effet opéré (actions en faveur des jeunes…). Cette présentation par finalité permet un suivi analytique de l’exécution de la dépense. Mais, cette arborescence (annexe n°1) demeure insuffisamment utilisée pour le pilotage du FIPD.
 
@@ -1283,7 +1234,6 @@ AE votés AE exécutés CP votés CP exécutés
 Source : SG-CIPDR
 
 <!-- p. 51 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Sur la période, une relative stabilité peut être constatée. Dans cet ensemble, l’année 2019 est atypique, avec notamment un taux d’exécution des crédits de paiement (77,6 %) en nette baisse, les modalités de versement du FIPD ayant généré d’importants restes à payer (Cf 3.2.1)51. À partir de 2020, les autorisations d’engagement et crédits de paiement exécutés connaissent une hausse modérée mais régulière, les sommes dépassant les crédits votés. L’évolution des modalités d’exécution de la dépense explique cette amélioration (Cf 3.2.3).
 
@@ -1318,7 +1268,6 @@ Le programme prévention de la délinquance rassemble le plus de crédits. Ils s
 [^52]: 52 Les crédits du plan de relance ont été engagés pour financer des projets de vidéoprotection. 53 5 M€ de crédits non consommés au titre de l’année 2020 avaient été reportés sur l’exercice 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Une analyse plus fine par code activité montre l’importance de la vidéoprotection voie publique qui représente une part croissante des crédits. Sa part dans les crédits du programme sécurisation est passée de 60 % (10,2 M€) en 2020 à 78 % (16,3 M€ en 2022). La place de la vidéoprotection est d’ailleurs plus importante puisqu’il faudrait y ajouter la vidéoprotection des établissements scolaires (programme S) et des lieux sensibles (programme K).
 
@@ -1347,7 +1296,6 @@ Enfin, à la suite de l’assassinat de Samuel Paty le 16 octobre 2020, un appel
 [^54]: 54 Ce programme voit sa part dans les crédits du FIPD augmenter de manière continue. Il ne représentait que 2,7 % des crédits en 2019.
 
 <!-- p. 53 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 L’organisation de cette déconcentration a en revanche évolué dans le sens d’une moindre fragmentation des crédits. Jusqu’en 2019, le budget opérationnel de programme (BOP) du FIPD était décomposé en une unité opérationnelle (UO) centrale et 108 UO départementales.
 
@@ -1374,7 +1322,6 @@ Chaque année, une circulaire, adressée aux préfets de département, préfet d
 [^56]: 56 Cf. note n°51. 57 Une circulaire cadre INTA2006736C a par ailleurs été publiée le 5 mars 2020 pour la déclinaison territoriale des politiques de prévention de la délinquance et de prévention de la radicalisation pour les années 2020 à 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 La circulaire comprend tout d’abord des orientations politiques. À titre d’illustration, la circulaire pour 202358 met l’accent sur la vidéoprotection, la prévention de la délinquance des jeunes, la protection des victimes des violences intrafamiliales, la prévention de la radicalisation, la lutte contre les séparatismes, les dérives sectaires et le complotisme.
 
@@ -1401,7 +1348,6 @@ Si le préfet de région répartit désormais les crédits entre départements, 
 [^58]: 58 Circulaire IOMK2303419J du 16 février 2023. 59 D’autres dotations sont connues plus tôt, ce qui facilite un arbitrage et un engagement de la dépense. C’est le cas des crédits de la mission interministérielle de lutte contre les drogues et les conduites addictives (Mildeca), connus en fin d’année précédente.
 
 <!-- p. 55 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Afin de pallier ces difficultés, certaines préfectures lancent leurs appels à projet en fin d’année précédente. C’est le cas notamment de l’Ille-et-Vilaine, du Haut-Rhin, de la préfecture de police de Paris. Ce lancement anticipé doit permettre d’éviter une attribution tardive des crédits, rendant leur exécution difficile.
 
@@ -1428,7 +1374,6 @@ Il en va de même au sein du programme D, notamment mobilisé pour la préventio
 [^62]: 62 En outre, la loi n°2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI) affiche l’objectif de porter leur nombre à 600 en 2027.
 
 <!-- p. 56 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Le financement des ISCG était dégressif jusqu’en 2022 : 80 % la première année, 50 % la deuxième et 33 % la troisième. Cette doctrine posait des difficultés, d’autant que tous les départements ne financent pas ces postes. La pertinence reconnue du dispositif a conduit à adapter le principe de dégressivité : les postes créés depuis 2020 pourront continuer à bénéficier d’un taux de prise en charge de 33 % (contre 10 % auparavant). En outre, au regard de l’hétérogénéité des cofinancements, une enveloppe nationale de 4 M€ en 2023 permet d’abonder les crédits déconcentrés.
 
@@ -1451,7 +1396,6 @@ Le programme S (vidéoprotection de voie publique) est concerné par 72 % des re
 [^63]: 63 Les demandes de financement peuvent également être satisfaites par l’attribution, pour les projets d’investissement comme la vidéoprotection, par la dotation d’équipement des territoires ruraux (DETR), la dotation de soutien à l’investissement local (DSIL) et la dotation politique de la ville (DPV). De même, certaines actions relevant de la prévention de la délinquance peuvent être financées par la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA).
 
 <!-- p. 57 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 En définitive, l’évolution de la doctrine de gestion du FIPD a apporté une plus grande souplesse. L’anticipation de la publication de la circulaire et de l’appel à projet départemental constitue à cet égard un levier essentiel qui doit être poursuivi. Le SG-CIPDR devrait ainsi utilement envisager la publication de la circulaire annuelle en fin d’année précédant l’exercice.
 
@@ -1470,7 +1414,6 @@ Sans remettre en cause la nécessité d’une évaluation annuelle de l’usage 
 [^65]: 65 Article 10 de la loi n°2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations.
 
 <!-- p. 58 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Recommandation n° 4.  (secrétaire général du ministère de l’intérieur, secrétaire général du CIPDR) : diffuser dès le mois de décembre la circulaire annuelle sur le FIPD afin d’améliorer les conditions d’exécution des crédits
 
@@ -1493,7 +1436,6 @@ En outre, l’agent en charge de l’instruction de la demande établit une fich
 [^66]: 66 Notamment la circulaire du 24 décembre 2002 relative aux subventions de l'Etat aux associations.
 
 <!-- p. 59 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 -la conformité au cahier des charges prévu par l’arrêté du 3 avril 2018 (valeurs communes, exposé clair de la stratégie de communication et du budget du projet dans la CERFA de la demande de subvention), - l’avis du chargé de mission : favorable/défavorable, - l’avis du cabinet de la ministre déléguée : favorable/défavorable, - l’avis du cabinet de la ministre déléguée chargée de la citoyenneté, - la décision et la signature du SG-CIPDR pour un montant accordé de la subvention - ou depuis avril 2023, la décision du cabinet de la ministre déléguée chargée de la citoyenneté après avis rendu du SG-CIPDR ou du secrétaire général adjoint.
 
@@ -1514,7 +1456,6 @@ En phase d’exécution, l’avis écrit du pôle métier est désormais requis 
 [^67]: 67 Conformément au décret n°2021-1947 du 31 décembre 2021, pris en application de la loi n°2021-1109 du 24 août 2021 confortant le respect des principes de la République, le CERFA mentionne que l’association souscrit au contrat d’engagement républicain (CER).
 
 <!-- p. 60 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ### 4.2 Le lancement d’appels à projet en 2021 dans des conditions mal maîtrisées
 
@@ -1541,7 +1482,6 @@ Deux associations ont obtenu une somme plus importante (dans de faibles proporti
 [^68]: 68 Les 17 associations n’apparaissent pas non plus dans l’annexe à la loi de finances pour 2023 recensant l’ensemble des subventions accordées aux associations. Le SG-CIPDR a indiqué avoir obtenu l’aval de la direction du budget, en application de l’article L311-5 2° du code des relations entre le public et l’administration, qui dispose que ne sont pas communicables les « documents administratifs dont la consultation ou la communication porterait atteinte (…) à la sûreté de l’État, à la sécurité publique ou à la sécurité des personnes ». Au final, seules 14 associations ont été retirées.
 
 <!-- p. 61 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 La procédure d’attribution du fonds Marianne a donc été particulièrement rapide, n’a pas fait l’objet d’une instruction qui aurait dû aboutir à exiger des pièces obligatoires et a abouti à une décision en dehors des procédures habituelles du FIPD.
 
@@ -1568,7 +1508,6 @@ Le SG-CIPDR dispose d’une plus grande expérience d’attribution des crédits
 [^69]: 69 Quelques mois plus tôt, en décembre 2020, l’opération « Prodiges de la République » était annoncée, afin de récompenser des Français méritants qui se sont illustrés par leur engagement pour la société. Les modalités de cette récompense de 500 €, au final adressée à une association par département retenue par le « Prodige », n’avaient pas été définies au préalable. La mise en place du dispositif a donc fait l’objet de nombreuses demandes d’éclairages des préfectures au premier semestre 2021.
 
 <!-- p. 62 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Ainsi, si 44 et 54 subventions ont été respectivement accordées en 2019 et 2020, l’année 2021 voit ce nombre passer à 96, en raison des deux appels à projet lancés quasiment simultanément.
 
@@ -1597,7 +1536,6 @@ La constitution d’une fiche d’instruction complétée par le chargé de miss
 [^71]: 71 « Le fonds Marianne : la dérive d'un coup politique », Sénat, juillet 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Toutefois, cette fiche d’instruction, récapitulant les informations utiles à la prise de décision de l’attribution de la subvention, est insuffisamment utilisée en pratique, et n’apparaît seulement que pour 25 % des dossiers de subventions du FIPD en 2020, 8 % des dossiers en 2021 et 54 % des dossiers en 2022.
 
@@ -1646,7 +1584,6 @@ De même, la production de l’avis d’immatriculation au SIRENE, obligatoire p
 [^72]: 72 Le CERFA fourni par l’association fait toutefois référence à l’inscription au répertoire national des associations (RNA), qui suppose l’inscription préalable au répertoire SIRENE.
 
 <!-- p. 64 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Enfin, les états financiers approuvés ont été fournis dans seulement 32 % des dossiers en 2020, 52 % en 2021 et 18 % en 2022. Cette omission est d’autant plus critiquable lorsqu’elle concerne des associations ayant bénéficié d’une subvention de plus de 153 000 euros, pour lesquelles la production de comptes annuels (bilan, compte de résultat et annexe) et du rapport du commissaire aux comptes est obligatoire73.
 
@@ -1671,7 +1608,6 @@ En 2022, sur les quatre associations bénéficiant de subventions supérieures �
 [^73]: 73 Article L 612-4 du code de commerce. : "Toute association ayant reçu annuellement des autorités administratives, au sens de l'article 1er de la loi du 12 avril 2000, ou des établissements publics à caractère industriel et commercial une ou plusieurs subventions en numéraire dont le montant global dépasse un seuil fixé par décret, doit établir des comptes annuels comprenant un bilan, un compte de résultat et une annexe dont les modalités d'établissement sont fixées par décret. Ces associations doivent assurer, dans des conditions déterminées par décret en Conseil d'Etat, la publicité de leurs comptes annuels et du rapport du commissaire aux comptes.Ces mêmes associations sont tenues de nommer au moins un commissaire aux comptes et, lorsque les conditions définies au deuxième alinéa du I de l'article L. 823-1 sont réunies, un suppléant. /…/" . Le seuil de 153 000 € a été fixé par décret du 30 avril 2001.
 
 <!-- p. 65 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Le SG-CIPDR devrait recourir de façon systématique à la fiche d’instruction pour vérifier que l’ensemble des pièces justificatives nécessaires à l’attribution de la subvention ont été fournies. Une attention particulière devrait être portée sur les subventions à enjeux qui peuvent le cas échéant être renouvelées.
 
@@ -1694,7 +1630,6 @@ Les subventions accordées représentent une part très variable du coût annonc
 La procédure d’attribution des subventions fait donc apparaître une absence globale de rigueur de la part du SG-CIPDR caractérisée par des anomalies récurrentes et manifestes, tant dans la production des pièces que dans l’allocation des crédits.
 
 <!-- p. 66 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ### 4.4 Un contrôle de l’exécution lacunaire
 
@@ -1723,7 +1658,6 @@ Au niveau déconcentré, une grille de contrôle de supervision d’un échantil
 Les préfectures de département présentent d’ailleurs des niveaux de compétences variables en matière de contrôle interne, des contrôleurs internes financiers n’existant pas dans toutes les préfectures. En outre, les contrôles de bénéficiaires sont chronophages alors que la gestion du FIPD et la mise en œuvre des politiques et l’organisation des instances relevant du SG-CIPDR mobilisent les agents durant l’année. Le contrôle des actions est effectué par les chargés de mission en cours d’année selon des modalités qui n’ont pas fait l’objet d’un cadre national.
 
 <!-- p. 67 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Des visites sur place au cœur même des actions menées auprès des bénéficiaires sont ponctuellement menées dans certains départements. Des actions de ce type ont été réalisées en Gironde auprès d’éducateurs spécialisés.
 
@@ -1752,7 +1686,6 @@ Le contrôle réalisé sur les années 2020 et 2021 à partir des éléments rem
 [^74]: 74 En application de l’article 6 de la loi n°2017-1510 du 30 octobre 2017 renforçant la sécurité intérieure et la lutte contre le terrorisme, un cahier des charges relatif aux actions initiées, définies et mises en œuvre par les structures impliquées dans la prévention et la prise en charge de la radicalisation a été défini par arrêté du 3 avril 2018.
 
 <!-- p. 68 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 À titre d’illustration, une association a été bénéficiaire d’une subvention de 99 600 € qui a donné lieu à un versement de 74 700  € dès la notification de l’acte attributif le 15 octobre 2021. Elle a reçu le versement du solde de 24 900 € le 3 août 2022 en l’absence de production des deux pièces justificatives obligatoires.
 
@@ -1785,7 +1718,6 @@ La Cour a procédé au contrôle des modalités de suivi des subventions versée
 [^75]: 75 Conformément à l’arrêté du 11 octobre 2006 pris en application du quatrième alinéa de l’article 10 de la loi n°2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations.
 
 <!-- p. 69 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Graphique n° 4 : Production des documents exigés six mois après l’achèvement de l’action, en 2020
 
@@ -1824,7 +1756,6 @@ Sept subventions exécutées en 2021, dont le compte-rendu financier aurait dû 
 Le contrôle du suivi de l’exécution des projets aurait dû susciter des actions de relances de la part du SG-CIPDR pour obtenir les comptes rendus financiers permettant de s’assurer de l’exécution de l’action et d’éventuelles diligences pour obtenir le remboursement de la subvention, en application des sanctions prévues par les conventions d’attribution de subvention.
 
 <!-- p. 70 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### 4.4.2.3 Les anomalies constatées au stade du renouvellement des conventions de subvention
 
@@ -1851,7 +1782,6 @@ Le SG-CIPDR a ainsi manqué à son obligation de contrôle de la présence des p
 Certaines subventions ont révélé des anomalies relatives au versement d’un trop-perçu de subvention ou le versement de subvention excédentaire au coût de la mise en œuvre du projet de l’association.
 
 <!-- p. 71 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Les règles relatives au respect au montant versé
 
@@ -1880,7 +1810,6 @@ Ces exemples illustrent une défaillance du suivi financier des subventions acco
 Les services opérationnels, responsables de l’instruction et du suivi de l’exécution des conventions de subvention, n’ont pas mené un contrôle exhaustif de l’ensemble des subventions relevant du FIPD. Les anomalies constatées tant dans l’instruction de l’attribution des subventions que dans le suivi de leur exécution confirment la nécessité de compléter le suivi opérationnel par un contrôle ponctuel par sondage, mené par le contrôleur interne financier.
 
 <!-- p. 72 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Or, ce poste a été vacant entre février 2021 et septembre 2022 alors même que le nombre de dossiers a augmenté en raison du lancement des deux appels à projet en 2021.
 
@@ -1897,7 +1826,6 @@ Enfin, le déploiement de l’application Subventia doit se poursuivre afin de s
 Recommandation n° 6.  (ministère de l’intérieur, secrétaire général du CIPDR) : mettre en place une organisation garantissant le strict respect des règles de gestion des crédits centraux du FIPD
 
 <!-- p. 73 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 <!-- tableau id=p073-t145 pages=73 -->
 - **Titre** : ANNEXES
@@ -1911,7 +1839,6 @@ Recommandation n° 6.  (ministère de l’intérieur, secrétaire général du C
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 <!-- tableau id=p074-t110 pages=74 -->
 - **Titre** : Annexe n° 1. : Architecture budgétaire du FIPD
@@ -1955,7 +1882,6 @@ Recommandation n° 6.  (ministère de l’intérieur, secrétaire général du C
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 <!-- tableau id=p075-t085 pages=75 -->
 | Programme S Sécurisation | Actions de sécurisation | Sécurisation des établissements scolaires |
@@ -1966,12 +1892,10 @@ Recommandation n° 6.  (ministère de l’intérieur, secrétaire général du C
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ##### Annexe n° 2. : Appel à projet 2021 « lutte contre les dérives sectaires »
 
 <!-- p. 79 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ##### Annexe n° 3. : Appel à projet « Fonds Marianne » (2021)
 
@@ -2008,7 +1932,6 @@ Les projets seront sélectionnés selon les critères suivants :
 - La pérennité de l’action : une attention particulière sera portée aux projets réunissant des cofinancements favorisant la pérennité des projets au- delà de 2021 ;
 
 <!-- p. 80 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 - L’évaluation des actions : les actions proposées devront comprendre un volet évaluation, tant sur le plan quantitatif (nombre de jeunes touchés, temps passé sur les campagnes produites, partages, likes, etc.) que qualitatif (résultat atteint au regard des objectifs fixés).
 
@@ -2061,7 +1984,6 @@ Commission nationale d’attribution du CIPDR : entre le 11 et le 31 mai
 Notification des résultats de l’appel à projets aux lauréats : à partir du 1er juin
 
 <!-- p. 81 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ##### Annexe n° 4. : Convention type d’attribution de subvention FIPD (programme radicalisation)
 
@@ -2088,7 +2010,6 @@ L’Association xxx - régie par la loi du 1er juillet 1901, dont le siège soci
 Il est convenu ce qui suit :
 
 <!-- p. 82 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### PREAMBULE
 
@@ -2113,7 +2034,6 @@ Considérant que le projet ci-après présenté par l’Association participe de
 Considérant que le projet initié et conçu par est conforme à son objet statutaire et à l’arrêté du 3 avril 2018 fixant le cahier des charges relatif aux actions initiées, définies et mises en œuvre par les structures impliquées dans la prévention et la prise en charge de la radicalisation en application de l’article 6 de la loi du 30 octobre 2017.
 
 <!-- p. 83 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ###### ARTICLE 1 - OBJET DE LA CONVENTION
 
@@ -2142,7 +2062,6 @@ Les contributions financières du SG-CIPDR ne sont applicables que sous réserve
 [^76]: 76 Rapport entre le montant de la subvention FIPD et le coût total estimé du projet dans le Budget initial (cf. CERFA).
 
 <!-- p. 84 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 - le respect par le bénéficiaire des obligations mentionnées dans la convention et ses annexes ;
 
@@ -2179,7 +2098,6 @@ L’ordonnateur de la dépense est le SG-CIPDR.
 Le comptable assignataire chargé des paiements est le contrôleur budgétaire et comptable du ministère de l’intérieur.
 
 <!-- p. 85 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Le SG-CIPDR est chargé de l'exécution de la présente convention.
 
@@ -2204,7 +2122,6 @@ Avant toute nouvelle demande de subvention et au plus tard dans les 6 mois qui s
 [^77]: 77 Cerfa n°15059*6
 
 <!-- p. 86 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 -les états financiers ou, le cas échéant, les comptes annuels et le rapport du commissaire aux comptes prévus par l’article L.612-4 du code de commerce ou la référence de leur publication au Journal officiel ; - le rapport d’activité annuel.
 
@@ -2229,7 +2146,6 @@ En cas de non-présentation des pièces justificatives de dépenses mentionnées
 [^78]: 78 Adaptation au droit local : « ou communique les modifications déclarées au tribunal d’instance pour les associations relevant du droit civil local »
 
 <!-- p. 87 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Tout refus de communication ou toute communication tardive du compte-rendu financier mentionné à l’article 5 entraîne la suppression de la subvention. Tout refus de communication des comptes entraîne également la suppression de la subvention conformément à l’article 14 du décret-loi du 2 mai 1938.
 
@@ -2246,7 +2162,6 @@ Le SG-CIPDR contrôle à l’issue de la convention que la contribution financi�
 La conclusion éventuelle d’une nouvelle convention est subordonnée à la production des justificatifs mentionnés à l’article 5 et aux contrôles prévus à l’article 8 de la présente convention et à réalisation d’une évaluation contradictoire avec le SG-CIPDR des conditions de réalisation de la convention conformément aux modalités d’évaluations prévues en annexe III.
 
 <!-- p. 88 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Dans le cadre d’une demande de renouvellement, l’Association s’engage à fournir, au moins trois mois avant le terme de la convention, un bilan d’ensemble, qualitatif et quantitatif, de la mise en œuvre du projet dans les conditions précisées en annexe II de la présente convention.
 
@@ -2265,7 +2180,6 @@ En cas de non respect par l’une des parties de l’une de ses obligations rés
 En cas de litiges, le tribunal compétent est le tribunal administratif de Paris.
 
 <!-- p. 89 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 Fait à Paris en deux exemplaires originaux, Le xxxx
 
@@ -2294,12 +2208,10 @@ Secrétaire général du
 CIPDR xxxx
 
 <!-- p. 90 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ANNEXE I : CERFA (description du projet) ANNEXE II : CERFA (budget de l’action)
 
 <!-- p. 91 -->
-<!-- entete-page: LE SECRÉTARIAT GÉNÉRAL DU COMITÉ INTERMINISTÉRIEL DE LA PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION -->
 
 ANNEXE III : MODALITÉS DE L’ÉVALUATION ET INDICATEURS
 

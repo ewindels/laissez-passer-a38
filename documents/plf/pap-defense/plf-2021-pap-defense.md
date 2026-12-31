@@ -34,7 +34,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -212,7 +211,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DÉFENSE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -241,7 +239,6 @@ La préparation de l’avenir des forces est aussi une priorité du PLF 2021, a
 L’ambition opérationnelle 2030 et la LPM 2019-2025 fixent un cadre pluriannuel de reconquête d’un modèle d’armée complet, équilibré et efficient. L’année 2021 est une année de mise en œuvre de réformes dont certaines ont déjà été lancées dès 2020.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Défense Mission 11 -->
 
 L’armée de terre va continuer la modernisation de la force opérationnelle terrestre avec en particulier des livraisons de véhicules du programme SCORPION et la poursuite de l’intégration de systèmes d’information et de communication sur les véhicules terrestres. La marine s’apprête à recevoir les livraisons de sa première frégate multi-missions de défense aérienne, de l’infrastructure dédiée aux FREMM à Brest, ainsi que des munitions d’importance majeure (missiles et torpilles), et l’armée de l’air recevra notamment trois avions de type Multi-Role Transport Tanker (MRTT) et quatorze Mirage 2000 rénovés. Des capacités d’observation spatiale et de renseignement seront aussi livrées.
 
@@ -262,7 +259,6 @@ S’agissant de la compétitivité, l’ambition spatiale portée par la LPM es
 Enfin, concernant la cohésion, le ministère prévoit un renforcement conséquent de la formation et de l’accompagnement de ses personnels, des plus jeunes aux plus expérimentés, en recourant de manière accrue à l’apprentissage, au mentorat, et à l’accompagnement à la reconversion. Le service de santé des armées est également au cœur des préoccupations du ministère et poursuivra sa modernisation pour offrir une capacité optimale de soutien médical aux forces armées engagées en opérations, tout en consolidant sa capacité à renforcer le service public de santé.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -300,7 +296,6 @@ Enfin, concernant la cohésion, le ministère prévoit un renforcement conséque
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Défense Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -342,7 +337,6 @@ Enfin, concernant la cohésion, le ministère prévoit un renforcement conséque
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -398,7 +392,6 @@ Enfin, concernant la cohésion, le ministère prévoit un renforcement conséque
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Défense Mission 15 -->
 
 <!-- tableau id=p015-t602 pages=15-16 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -452,10 +445,8 @@ Enfin, concernant la cohésion, le ministère prévoit un renforcement conséque
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Défense Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -493,7 +484,6 @@ Enfin, concernant la cohésion, le ministère prévoit un renforcement conséque
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p018-t140 pages=18 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -539,7 +529,6 @@ Enfin, concernant la cohésion, le ministère prévoit un renforcement conséque
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -572,7 +561,6 @@ En 2021, la direction générale de la sécurité extérieure (DGSE) poursuit sa
 La direction du renseignement et de la sécurité de la défense (DRSD) consolide sa transformation pour devenir un service de renseignement de temps de crise durable. Cette transformation s’appuie sur des investissements significatifs notamment pour acquérir des outils de contre-ingérence efficaces et innovants. À cette fin, le Service poursuivra en 2021 le développement de la nouvelle base de souveraineté qui permettra de stocker et d’exploiter le renseignement à partir d’une solution logicielle purement nationale. Le déploiement d’outils d’aide à la décision permettant de fluidifier le processus d’habilitation constitue également une priorité du Service avec la modernisation de l’outil Sophia. Enfin, pour assurer sa montée en puissance, la DRSD maintiendra un plan d’équipements en moyens techniques pour la direction centrale et les échelons déconcentrés sur le territoire national et à l’étranger.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense PRÉSENTATION STRATÉGIQUE Programme n° 144 21 -->
 
 ### Soutenir la recherche stratégique au profit des études de prospective et de stratégie de défense
 
@@ -591,7 +579,6 @@ Enfin, dans la situation économique actuelle, suite à la crise sanitaire liée
 L’action « Relations internationales et diplomatie de défense » couvre notamment l’aide versée par la France au Gouvernement de la République de Djibouti, conformément à la convention bilatérale signée entre les deux pays le 20 décembre 2011, la contribution de la France au budget de l’Agence européenne de défense (AED) en hausse en 2021 compte tenu du BREXIT, ainsi que des actions de coopération scientifique bilatérales et multilatérales venant en soutien de la stratégie nationale de lutte contre la prolifération des armes de destruction massive (PMG7).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Chargée de piloter l’action internationale du ministère des armées, en y associant l’EMA, la DGA et le SGA, la DGRIS poursuit en 2021 son rôle de coordonnateur de la fonction internationale. Pour mener ses missions en faveur de l’influence de la France et de l’Europe dans le monde, elle s’appuie sur le maintien d’un réseau diplomatique de défense français à l’étranger solide, le déploiement d’officiers de liaison et d’échange, le développement de dialogues de niveau stratégique, la négociation et la mise en œuvre de plans de coopération négociés avec nos partenaires, les actions de formation de militaires étrangers en France ainsi que des actions d’information et de rayonnement variées, dont le programme des personnalités d’avenir de la défense (PAD).
 
@@ -614,7 +601,6 @@ Chargée de piloter l’action internationale du ministère des armées, en y as
 [^1]: [1] Conformément aux priorités de la Revue stratégique de défense et de sécurité nationale (2017).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -659,7 +645,6 @@ Numérateur : nombre d’avis de sécurité émis dans les délais prescrits da
 Dénominateur : nombre total d’avis émis dans cette même période.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -700,7 +685,6 @@ Comme chaque année, les sites les plus sensibles (point d’importance vitale -
 La prévision 2021 doit être conservée à 95 % et un taux identique peut également être estimé comme cible 2023. De tels taux restent ambitieux au regard de la charge de travail et des difficultés pour fidéliser les officiers inspecteurs. Leur atteinte nécessitera un effort en ressources humaines significatif et se traduira également par une reconfiguration interne des processus.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 25 -->
 
 ### OBJECTIF
 
@@ -747,7 +731,6 @@ Avec la crise sanitaire, il est probable que le taux de progression des technolo
 La cible fixée pour 2023 (80 %) prend en compte le fait que les études amont ont pour vocation d’explorer des voies technologiques prometteuses, tout en sachant que certaines voies explorées n’aboutiront pas ou nécessiteront un délai supérieur à la prévision initiale. Cette cible résulte dès lors d’un compromis entre une ambition importante et une exploration insuffisante d’innovations risquées mais à fort potentiel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -780,7 +763,6 @@ Le nombre de dépôt de licences reste à un niveau élevé depuis 2018. Au rega
 Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, devrait être effectif sur le deuxième semestre 2020. Par ailleurs, des actions portant sur la simplification du processus d’instruction des licences sont en cours de définition sous l’égide du SGDSN. Elles devraient porter leurs fruits à partir de 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -821,7 +803,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -850,7 +831,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 29 -->
 
 <!-- tableau id=p029-t136 pages=29 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -877,7 +857,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p030-t226 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -899,7 +878,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -923,7 +901,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 33 -->
 
 <!-- tableau id=p033-t140 pages=33 -->
 - **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
@@ -981,7 +958,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -997,7 +973,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1013,7 +988,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1038,7 +1012,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1081,7 +1054,6 @@ La direction générale de la sécurité extérieure (DGSE), dont les missions s
 Le budget 2021 de la DGSE s’inscrit dans la continuité du PLF 2020, marqué par une hausse importante de la ressource en AE (+ 310 %) et en CP (+ 12,4 %). Fort d’une ressource totale de 1,5 Md€ en AE et 0,4 Md€ en CP, le service poursuit en 2021 ses actions en conformité avec sa stratégie définie en LPM, lui permettant de renforcer et de moderniser son modèle intégré, de garantir sa résilience et sa sécurité et d’accroître ses capacités d’action pour faire face à un monde plus dangereux.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le contexte d’accroissement de son activité opérationnelle nécessite pour le service d’anticiper et de s’adapter aux évolutions technologiques et en particulier aux enjeux de l’univers numérique. Conjointement à ces axes de travail, la DGSE maintient ses efforts sur ses dispositifs techniques mutualisés au bénéfice de l’ensemble de la communauté du renseignement.
 
@@ -1117,7 +1089,6 @@ Les crédits de l’agrégat fonctionnement de la DGSE sont en hausse de + 6,9�
 Les crédits de l’OS AOP sont en augmentation de 6,5 % par rapport à la LFI 2020, soit 0,7 M€. Cette dotation permettra la poursuite à un rythme soutenu de la projection des agents du Service à l’étranger dans le cadre de missions opérationnelles.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 39 -->
 
 Le volume des besoins couverts par l’OS AOP peut être soumis à de fortes variations car directement lié à l’évolution du contexte sécuritaire international ou à la présence du Service à l’étranger.
 
@@ -1156,7 +1127,6 @@ Parallèlement aux chantiers d’infrastructure, la progression des AE s’expli
 - la consolidation capacitaire des grands programmes interministériels, avec notamment l’acquisition et le développement de matériels permettant de tenir compte des évolutions technologiques et de l’augmentation du volume et de la qualité des données à traiter, ainsi que le développement de l’automatisation et l’industrialisation de processus techniques.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p040-t140 pages=40 -->
 - **Titre** : 2.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
@@ -1198,7 +1168,6 @@ Dans le prolongement de la LFI 2020, la DRSD bénéficie d’une hausse substant
 Elle permettra à la DRSD de faire face à l’évolution des menaces qui, depuis plusieurs années, se sont accrues et diversifiées au-delà de la seule multiplication des actes terroristes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
 Ce besoin de protection de la sphère défense conduit la DRSD à monter en puissance rapidement pour se transformer et se moderniser en un service de renseignement de temps de crise durable. Cette transformation s’appuie sur des investissements significatifs, notamment pour acquérir des outils de contre-ingérence efficaces et innovants.
 
@@ -1235,7 +1204,6 @@ L’OS FAS supporte les dépenses de fonctionnement courant directement liées �
 Cette OS enregistre une augmentation de 57 % par rapport à la LFI 2020. Le Premier ministre a fixé comme priorité à la DRSD de développer les relations internationales en multipliant les partenariats et les échanges bilatéraux. Cette ressource complémentaire permettra à la direction zonale hors métropole, créée en 2020, de disposer de moyens pour assurer sa mission de contrôle et d’animation des postes hors métropole.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### OS FAS
 
@@ -1273,7 +1241,6 @@ L’exercice du métier de renseignement exige de disposer de moyens de haute te
 Par rapport à la LFI 2020, cette OB diminue en AE de 3,6 M€, soit une baisse de 30 %, et augmente en CP de 1,9 M€, soit une augmentation de 38 %. Cette dotation en CP vise à assurer une partie du financement du nouveau système de recueil et d’exploitation du renseignement engagé en 2020.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
 <!-- tableau id=p043-t152 pages=43 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
@@ -1322,7 +1289,6 @@ L’objet de la sous-action « analyse stratégique » est d’éclairer la mini
 Elle concerne l’analyse prospective de l’évolution de l’environnement international, en particulier des risques et des menaces qui peuvent affecter la sécurité de la France et de l’Union européenne, l’objectif étant d’anticiper les tendances dans le moyen et long terme, en cherchant à identifier quels types de ruptures et de surprises stratégiques pourraient potentiellement affecter cet environnement, ainsi que leurs conséquences prévisibles sur la politique de défense française.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 À cette fin, le ministère des armées, commande des études et recherches à des prestataires privés, financées par ces crédits, au profit de l’ensemble des organismes de la défense. La diffusion des résultats de ces recherches s’effectue notamment par le biais des sites Internet et Intranet de la DGRIS et par la communication de notes d’analyse et d’études, sans préjudice des travaux menés par les services de renseignement pour leurs propres besoins.
 
@@ -1357,7 +1323,6 @@ Piloté par la DGRIS, le programme a pour ambition de sensibiliser de futures é
 Dans le cadre du soutien apporté par le ministère des armées à la recherche stratégique, une vingtaine de subventions pour publication est octroyée chaque année. La liste des bénéficiaires est arrêtée en gestion dans le cadre d’un processus formalisé de sélection des dossiers associant la DGRIS et le cabinet du ministre. L’objectif est ici de promouvoir et valoriser les productions intellectuelles tant au plan national qu’international et, ainsi, de contribuer à la politique ministérielle en matière d’influence.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 45 -->
 
 ### Sous-action
 
@@ -1390,7 +1355,6 @@ Les EOTO éclairent, dans les domaines opérationnels et techniques, les réflex
 - les outils d’aide spécifiques pour les architectures capacitaires futures.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Une valorisation fiabilisée des EOTO est effectuée à l’occasion de l’élaboration du plan annuel des études à caractère opérationnel et technico-opérationnel (PETO), soumis à la validation du CETO en décembre N-1.
 
@@ -1441,7 +1405,6 @@ Les études à engager en 2021 s’élèvent à 22,3 M€ en AE/CP et sont rép
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
 Les prévisions d’engagements pour 2021 par système de force sont la traduction des priorisations des propositions d'études soumises au CETO de juin 2020. La ventilation des ressources entre les différentes OB peut être appelée à fortement évoluer en fonction de la liste finale des EOTO retenues lors du CETO de décembre 2020.
 
@@ -1480,7 +1443,6 @@ Les études dans le domaine des missiles visent à maintenir l’excellence tech
 Les systèmes d’information, de communication et de renseignement sont nécessaires pour acheminer les informations aux différents niveaux de commandement, afin d’apprécier une situation et d’anticiper les actions à mener. Ils contribuent ainsi à l’appui, à la planification et à la conduite des opérations militaires et apportent une supériorité aux forces. Ces systèmes constituent donc un outil de souveraineté garantissant l’autonomie d’appréciation et de décision nationales. Ils conditionnent la capacité d’assurer le commandement des forces, depuis le plus haut niveau jusqu’à l’échelon tactique, et de disposer de l’ensemble des informations nécessaires à la pertinence de la décision et à la justesse de l’action.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’évolution du renseignement d’intérêt militaire vers plus de précision et de réactivité ainsi que la prise en compte d’un besoin d’exploration mondiale et permanente impliquent de renforcer la cohérence entre les systèmes. Les systèmes de communication participent aussi à la maîtrise de l’information et au développement de la numérisation de l’espace de bataille. La disponibilité et la pertinence des données d’environnement géophysique contribue directement à la performance des systèmes d’armes. Dans un contexte où l’intégrité de l’information revêt une importance croissante et où les menaces sur celles-ci s’accroissent, le développement de la cybersécurité est une priorité.
 
@@ -1511,7 +1473,6 @@ Dans le domaine de la défense nucléaire, radiologique, biologique et chimique 
 Les études sur la santé du militaire concernent quant à elles le maintien de la compétence nationale pour le traitement des urgences vitales en opérations extérieures et l’amélioration de la résilience individuelle et collective des forces.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 49 -->
 
 - Technologies transverses
 
@@ -1559,7 +1520,6 @@ Il est structuré autour de 4 objectifs stratégiques :
 L’année 2021 verra la poursuite de l’effort en termes de captation en cycle court de l’innovation issue du marché civil, d’investissement dans l’innovation de rupture et de réalisation de démonstrateurs, prévue au titre de la loi de programmation militaire 2019-2025, avec une augmentation des montants d’autorisations d’engagement 2021 (+169,7 M€ par rapport à la LFI 2020) et des crédits de paiements 2021 (+ 74 M€ par rapport à la LFI 2020) consacrés aux études amont hors dissuasion.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### OB - « Aéronautique et missiles »
 
@@ -1598,7 +1558,6 @@ Les principaux résultats attendus concernent le porte-avions de nouvelle géné
 En 2021, les engagements porteront principalement sur les technologies nécessaires à la préparation du futur système de combat terrestre franco-allemand MGCS, ainsi que sur les technologies avancées de protection. Les autres études concerneront notamment les technologies optroniques, robotiques intéressant les prochains incréments du programme SCORPION, ainsi que celles intéressant le fantassin.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 51 -->
 
 Les premiers résultats de l’étude d’architecture MGCS lancée en coopération avec l’Allemagne seront disponibles. Les autres résultats attendus concernent les munitions (en particulier leur précision au but).
 
@@ -1658,7 +1617,6 @@ Les principales études portent, en 2021, sur :
 - les transmissions nucléaires et stratégiques.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -1702,7 +1660,6 @@ L’office national d’études et de recherches aérospatiales (ONERA) a pour m
 - financera, d’une part, la partie la plus amont (à risque) du programme annuel d'études de l'ONERA, tel que présenté au conseil d'administration, pour entretenir et faire évoluer les compétences nécessaires sur le moyen terme à ses donneurs d'ordre (DGA, autres institutions publiques, industrie, etc.), la partie la plus aval du programme annuel étant financée par des ressources propres issues de contrats avec divers donneurs d'ordre, valorisant ainsi les compétences développées grâce à la subvention ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 53 -->
 
 - permettra, d’autre part, à l’ONERA de disposer de moyens du meilleur niveau (souffleries, grands calculateurs, etc.) pour soutenir la compétitivité des produits industriels futurs.
 
@@ -1745,7 +1702,6 @@ Au titre de ses missions, l'ISL réalise des recherches fondamentales et appliqu
 La convention de 1958 stipule notamment que les gouvernements français et allemand doivent contribuer à égalité aux dépenses de l’institut, notamment au travers des subventions. Sa subvention 2021 est de 19,9 M€, soit une augmentation de 0,5 M€ par rapport à la LFI 2020 pour la dépollution d’infrastructures amiantées, dépassant la capacité d’autofinancement de l’ISL.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -1788,7 +1744,6 @@ Elle couvre également la contribution aux actions de coopération bilatérales 
 Pour le PLF 2021, les crédits de l’action n°8 « Relations internationales et diplomatie de défense » sont en hausse par rapport à la LFI 2020. La dotation s’établit à 40,3 M€ en AE et 40,7 M€ en CP. L’augmentation des crédits vise à couvrir la hausse des contributions internationales.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 55 -->
 
 ### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -1827,7 +1782,6 @@ L’OS « Prospective et préparation de l’avenir » de l’action n° 08 couv
 Initié lors du sommet du G8 de Kananaskis en juin 2002 pour une durée de dix ans, le partenariat mondial a été prolongé au-delà de 2012 à l’occasion du sommet de Deauville en 2011. Le rôle de lutte contre la prolifération des armes de destruction massive et des matières connexes constitue le pilier de ce programme auquel contribue le ministère des armées.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La gestion 2021 se caractérisera par :
 
@@ -1849,7 +1803,6 @@ La gestion 2021 se caractérisera par :
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 57 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1884,7 +1837,6 @@ La gestion 2021 se caractérisera par :
 Le montant global de la subvention pour charges de service public (SCSP) du programme augmente du fait d'un rebasage de la SCSP de l'École polytechnique et de l'Office national d'études et de recherches aérospatiales (ONERA). Dans les deux cas, il s'agit d'accompagner le développement d'établissements largement en pointe et soumis à une forte concurrence dans leur domaine d'excellence respectifs.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -1926,7 +1878,6 @@ L'évolution à la hausse des emplois des opérateurs du programme 144 est princ
 La hausse du plafond d'emplois est la conséquence d'une augmentation des promotions d'élève de l'École polytechnique, d'une part, et de la nécessité de disposer de moyens humains supplémentaires afin de pouvoir développer l'activité contractuelle de l'ONERA, d'autre part. Le schéma d'emplois sera de + 25 ETP au PLF 2021.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 59 -->
 
 ## OPÉRATEURS
 
@@ -1961,7 +1912,6 @@ En matière de formation, de nouveaux cursus sont en cours d’élaboration pour
 En matière de recherche, l’ENSTA Bretagne continuera à investir pour accroître la qualité de ses équipements et assurer la montée en puissance des activités dans la logique partenariale qu’elle poursuit avec les établissements nationaux et internationaux, notamment en Australie. Le contrat de plan Etat-région 2021-2027, en cours de négociation, permettra des investissements dans plusieurs domaines clés pour le ministère des armées : navire du futur, moyens autonomes d’acquisition de données sous-marines, traitement de données massives, cybersécurité. Les liens noués avec les partenaires industriels, au travers de chaires ou de laboratoires communs, permettront de répondre à des besoins d’innovation exprimés par les acteurs économiques. L’école participera également à l’innovation de défense aux côtés de la direction générale de l’armement, de la marine nationale et de l’agence de l’innovation de défense, notamment dans le cadre du groupe ORION.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2021 -->
 
 Dans le cadre de la feuille de route « maritime » validée par la ministre des armées, l’école poursuivra avec les établissements et acteurs de la filière un effort pour mieux coopérer en matière de recherche et de formation au service de l’économie bleue. Cette coopération doit notamment permettre de fédérer les initiatives académiques au service de l’innovation maritime.
 
@@ -1987,7 +1937,6 @@ De même, comme en 2020, l’établissement est doté d’une DFP de 0,3 M€ en
 En 2020, une mise en réserve a été appliquée aux SCSP et DFP de l'établissement.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 61 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2027,7 +1976,6 @@ En tant qu’opérateur, l’ENSTA Paris est rattachée à l’action n°7 « Pr
 Les principaux objectifs et indicateurs de l’opérateur ENSTA Paris sont définis par le contrat d’objectifs et de performance (COP) pluriannuel 2017-2021 qui a été signé 14 décembre 2016.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2021 -->
 
 ### Perspectives 2021
 
@@ -2061,7 +2009,6 @@ Le montant de la subvention pour charges de service public et de la dotation en 
 En 2020, une mise en réserve a été appliquée à la SCSP et à la DFP de l'établissement.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 63 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2098,7 +2045,6 @@ En tant qu’opérateur, l’ISAE est rattaché à l’action n°7 « Prospectiv
 Les principaux objectifs et indicateurs de l’opérateur ISAE sont définis dans le contrat d’objectifs et de performance (COP) 2017-2021 qui a été signé le 14 décembre 2016. Les objectifs principaux du COP consistent à développer l’attractivité internationale de l’Institut pour attirer les meilleurs étudiants et enseignants-chercheurs du monde entier, à développer en partenariat des laboratoires de référence internationale en recherche aérospatiale permettant de valoriser la marque « ISAE-SUPAERO », à faire évoluer en permanence la formation initiale et à développer la formation continue pour répondre à l’évolution des besoins des industriels et des étudiants, et enfin être un établissement actif et influent dans l’évolution du paysage national de l’enseignement supérieur et de la recherche .
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2021 -->
 
 L’ISAE SUPAERO poursuit le renforcement de sa position selon plusieurs dimensions :
 
@@ -2144,7 +2090,6 @@ La subvention pour charges de service public ainsi que la dotation en fonds prop
 En 2020, une mise en réserve a été appliquée aux SCSP et DFP de l'établissement.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 65 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2187,7 +2132,6 @@ Construite pour répondre aux attentes exprimées par les partenaires étatiques
 Les perspectives 2021 sont conditionnées par les incertitudes post crise sanitaire. Cependant un carnet de commandes stable et sur des thématiques porteuses devrait atténuer les difficultés qui vont peser sur la filière aéronautique.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p066-t150 pages=66 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2233,7 +2177,6 @@ L’École polytechnique, établissement public à caractère scientifique, cult
 Pour l’accomplissement de cette mission, à vocation nationale et internationale, l’école dispense des formations de toute nature et organise des activités de recherche. Elle assure une formation de troisième cycle à des étudiants diplômés de l’école ou titulaires d’un diplôme de deuxième cycle ou équivalent. De nouveaux diplômes, les Graduate degree depuis 2016 et le Bachelor depuis la rentrée 2017, viennent compléter les autres programmes offerts à l’École (le cycle ingénieur polytechnicien, les parcours de master de l’Institut polytechnique de Paris et les doctorats de l’Institut polytechnique de Paris).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 67 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2269,7 +2212,6 @@ L’Ecole polytechnique est également au cœur de la création de l’établiss
 Les objectifs ambitieux fixés à IP Paris ont conduit à ajuster le montant de la subvention de l’Ecole polytechnique au regard du rôle particulier de cette école dans cet ensemble.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2314,7 +2256,6 @@ Pour réaliser ces missions, un décret du 31 mai 2019 créée l’Institut poly
 Depuis sa création, l’établissement IP Paris a rapidement mis en œuvre une organisation et des modes de fonctionnement agiles propices à la réussite du projet. En matière d’enseignement, IP Paris assure pour le compte de ses écoles-membres la gestion centralisée des étudiants en masters IP Paris et des doctorants dans le cadre de l’école doctorale pluridisciplinaire IP Paris, co-accréditée avec HEC Paris, et de l’école doctorale de Mathématiques Hadamard (EDMH), co-accréditée avec l’Université Paris-Saclay. Pour ce qui concerne la recherche, l’institut a été lauréat de 4 appels à projets Ecoles Universitaires de Recherche (EUR) parmi les 24 projets sélectionnés par un jury international, témoignant ainsi de la forte mobilisation des écoles-membres et de leurs communautés scientifiques. Après le centre E4C (Energy for Climate) lancé en juin 2019, un second centre interdisciplinaire dédié à l’intelligence artificielle est en cours de constitution avec HEC Paris et le support d’entreprises. Suite à la réalisation d’actions de court terme d’aménagement du campus (signalétique, parcours sportif reliant les écoles, accessibilité croisée à leurs bâtiments…), une réflexion est en cours sur un schéma directeur du campus d’IP Paris intégrant l’ensemble des écoles-membres.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 69 -->
 
 <!-- tableau id=p069-t288 pages=69 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2366,7 +2307,6 @@ Le plafond d'emplois de l'IP de Paris s'élève à 20 ETPT en 2021.
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Préparation et emploi des forces Programme n° 178 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2395,7 +2335,6 @@ En permanence, les armées portent la mission de dissuasion et les missions de p
 Dans le même temps, elles sont engagées en opération en dehors du territoire national et se préparent aux scénarios les plus engageants (hypothèse d’engagement majeur - HEM). Tout au long de l’année, près de 20 000 militaires sont déployés en dehors de nos frontières. Les opérations extérieures se caractérisent en particulier par la poursuite de l’engagement des armées dans la bande sahélo-saharienne et au Levant. Les opérations Barkhane (bande sahélo-saharienne) et Chammal (Irak-Syrie) s’inscrivent dans une stratégie militaire française globale de lutte contre les groupes armés terroristes (GAT) qui menacent la France, ses ressortissants et ses intérêts, ainsi que le flanc sud de l’Europe, depuis le Sahel jusqu’au Moyen-Orient.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Préparation et emploi des forces Programme n° 178 73 -->
 
 En parallèle, les armées continuent de mener plusieurs opérations et engagements :
 
@@ -2434,7 +2373,6 @@ Les armées poursuivent également leur préparation opérationnelle dans le cad
 La transformation de la fonction maintien en condition opérationnelle (MCO) se poursuit selon le calendrier prévu afin d’augmenter la disponibilité des équipements fortement sollicités en opérations et de garantir le niveau d’activité opérationnelle compatible avec nos engagements.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Préparation et emploi des forces Programme n° 178 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Pour ce qui concerne plus spécifiquement le MCO aéronautique, la stratégie contractuelle de « verticalisation » sera étendue à de nouvelles flottes. Les effets positifs de cette stratégie devraient s’amplifier au cours de l’année 2021, au fil de la montée en puissance des contrats déjà notifiés et de la mise en œuvre complémentaire des plans de transformation. Dans le MCO terrestre, la dynamique de responsabilisation croissante du soutien industriel au travers des marchés globaux sera entretenue. En cette matière comme dans les autres fonctions et domaines d’activités, la crise COVID devra faire l’objet d’un retour d’expérience complet pour en évaluer les effets à moyen terme.
 
@@ -2465,7 +2403,6 @@ La proximité du soutien des forces se poursuit au rythme notamment du déploiem
 [^5]: [5] Accès en tout Temps, tout Lieu au Soutien
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Préparation et emploi des forces Programme n° 178 75 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2504,7 +2441,6 @@ La proximité du soutien des forces se poursuit au rythme notamment du déploiem
 ### INDICATEUR 6.4 Efficience bureautique
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2552,7 +2488,6 @@ L'indicateur comporte deux sous-indicateurs :
 Source des données  : état-major des armées – le centre de planification et de conduite des opérations (CPCO) pour la «  capacité d’anticipation opérationnelle » et la DRM pour la « satisfaction du besoin de renseignement d’intérêt militaire »,
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 77 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2594,7 +2529,6 @@ Précisions méthodologiques
 - Le sous-indicateur 2.1.2 mesure la réalisation des tâches de formation au profit des forces armées africaines notamment pour les contingents de maintien de la paix, programmées soit dans le cadre des accords bilatéraux, soit dans le cadre de protocoles ONU.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Mode de calcul :
 
@@ -2647,7 +2581,6 @@ Précisions méthodologiques
 Les contrats opérationnels pris en référence sont ceux de la LPM 2019-2025. Ces sous-indicateurs traduisent la performance des armées, directions et services pour faire face, seuls ou dans un cadre interministériel, aux exigences de sécurité des français. Ils permettent à la fois de mesurer le respect du contrat opérationnel mais aussi le degré d’implication des armées et leur efficacité dans une mission s’inscrivant dans un cadre interministériel.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 79 -->
 
 La performance recherchée consiste à se mettre en capacité d’assurer, dans des délais adaptés à chaque type de menace (de quelques minutes pour une interception aérienne à plusieurs jours pour un pistage de cargo trafiquant), une surveillance suffisante et dissuasive ainsi qu’une intervention efficace, sur un très grand panel de tâches (sauvetages, luttes contre les catastrophes naturelles et les trafics, surveillances militaire et environnementale, etc.).
 
@@ -2708,7 +2641,6 @@ L’armée de l’air devrait satisfaire à 100 % les contrats liés à la fonct
 S’agissant de la couverture des zones de surveillance, la mise en service d'une nouvelle génération de radars devrait renforcer à terme la fiabilité du réseau. Toutefois, les effets induits par cette mise en service sur le taux de couverture devraient rester marginaux dans un premier temps en raison, d’une part, de la diminution du nombre de capteurs (retrait des anciens matériels non compensé quantitativement par la réception des nouveaux matériels), et d’autre part de l’augmentation des interruptions de service et mises à niveau indispensables dues à la montée en puissance retardée du système de commandement et de conduite des opérations aériennes (SCCOA).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La tenue de la posture permanente de sûreté aérienne (PPS-air) demeure un impératif dont l’armée de l’air s’acquitte pleinement. Le dispositif au sol et l’entraînement des équipages à hauteur de 600 interceptions PPS par an contribuent à cette réussite systématique des interceptions.
 
@@ -2753,7 +2685,6 @@ L’indicateur mesure, pour chacune des composantes, la capacité à réaliser l
 Cette disponibilité caractérise l’aptitude d’une capacité opérationnelle (ensemble d’équipements en nombre suffisant mis en œuvre par un personnel qualifié et entraîné, selon une doctrine d’emploi validée, disposant d’une organisation, d’un système de soutien adaptés) à être mise sur pied dans le délai requis par l'HEM.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 81 -->
 
 L'aptitude de l'armée de l'air à réaliser un engagement majeur sous six mois dépend de la capacité à préparer les forces dans le cadre de la montée en puissance, du recours à l'affrètement aérien, de l'utilisation d'avions ravitailleurs alliés et de la capacité à approvisionner les stocks de munitions.
 
@@ -2806,7 +2737,6 @@ L’aptitude de l’armée de l’air à réaliser un engagement majeur sous six
 La prévision 2021 est maintenue à 75% (soit 10 points au-dessus du réalisé 2019) en raison notamment de la meilleure disponibilité de certaines flottes d’aéronefs (avions de chasse, MRTT) qui vient améliorer la préparation opérationnelle. Cependant, la faible disponibilité de plusieurs équipements de missions majeurs et nécessaires dans le cadre d’une intervention continue de limiter la progression de l’indicateur. La situation devrait s’améliorer à moyen terme grâce aux effets positifs des plans d’actions sur la disponibilité technique (DT) de certaines flottes (A400M) et à la livraison de matériels et d’équipements (Pod TALIOS). La remontée d’activité, notamment au profit de la préparation opérationnelle, constitue par ailleurs un levier et un objectif essentiel permettant de disposer des compétences et savoir-faire nécessaires à ce type d’intervention.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 #### SSA :
 
@@ -2851,7 +2781,6 @@ Engagement maximum prévu dans le cadre des opérations de gestion des crises :
 Pour le SSA, il s’agit des effectifs en équipes chirurgicales dans le cadre du dispositif santé de veille opérationnelle.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 83 -->
 
 DIRISI : il s’agit d’une combinaison de sous-indicateurs liés aux taux de disponibilité des moyens d’élongation, des réseaux de communication nationaux (SOCRATE), des systèmes d’information opérationnels nationaux, des SIC internationaux et de réalisation des demandes de services SIC en opérations dans les délais impartis. Le détail est le suivant :
 
@@ -2902,7 +2831,6 @@ La sur-sujétion opérationnelle entraîne cependant des tensions sur le vivier 
 A l’heure actuelle, les SIC internationaux ne sont pas redondés (UE OPS WAN, FROPS), les INTRACED d’armées sont obsolescents et la migration STCIA V0.5 CD est en cours. Cette situation n’évoluera pas en 2020, mais des démarches techniques sont en cours afin d’améliorer la disponibilité des moyens mis en jeu dans le cadre de la gestion de crise (poursuite des efforts pour la migration STCIA V0.5 CD et déploiement FROPS SIA). Les améliorations de disponibilité devraient apparaître à partir de 2021.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -2944,7 +2872,6 @@ Pour l’armée de terre, l’indicateur d’activités rend compte du nombre de
 A été ajouté sur cet exercice l’indicateur sur les journées de formation et d’entraînement (JFE). Ce nouvel indicateur permet de rendre compte de l’ensemble des jours de formation et d’entraînement (mise en condition finale, PO interarmes, PO métier indemnisée et non indemnisée) par soldat sur les effectifs composant la FOT et les militaires du rang à l’instruction.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 85 -->
 
 L’indicateur taux d’entraînement des équipages sur matériel terrestre (création au titre du PAP 2019) rend compte de l’atteinte des normes d’entraînement définies par la LPM (115 heures par an et par équipage sur char LECLERC, 100 heures sur char AMX 10 RC ou char JAGUAR, 130 heures sur véhicule blindé de combat d’infanterie (VBCI), 1 100 km sur véhicule de l’avant-blindé (VAB) ou véhicule blindé multi-rôles GRIFFON, 110 coups sur camion équipé d’un système d’artillerie (CAESAR)).
 
@@ -2981,7 +2908,6 @@ La trajectoire définie lors des travaux de la LPM prévoyait un taux moyen d'at
 Alors que l’activité aérienne a connu une hausse en 2020, le seuil d’activité financé en métropole pour 2021 a été abaissé à un niveau plancher de 140h pour notamment permettre de répondre aux hausses des coûts de MCO des flottes Tigre, Cougar et Caracal.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### Marine nationale
 
@@ -3040,7 +2966,6 @@ L’annulation de 2 exercices majeurs (1 exercice avec l’OTAN et 1 exercice av
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 87 -->
 
 Précisions méthodologiques
 
@@ -3079,7 +3004,6 @@ Les données proviennent de l'armée de terre, de la marine nationale et de l'ar
 Intensité et rudesse de l’emploi en opération, difficultés d’approvisionnement, traitement d’obsolescences et épuisement du parc AMX 10RC conduisent à une révision à la baisse des prévisions 2020 sur le segment décision (XL VBCI) et roues-canon. La poursuite des entrées en service de véhicules de la gamme SCORPION permet cependant de viser une amélioration de la DTO pour 2021 sur les parcs d’engins blindés roues canon (EBRC) et engins blindés multi-rôles (EBMR).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Char LECLERC : soumis à de nombreuses obsolescences et à une rénovation, la disponibilité technique des chars LECLERC est revue à la baisse en 2020 et 2021. Une feuille de route identifie les actions à mener pour pérenniser le parc et améliorer la disponibilité à compter de 2023-2024.
 
@@ -3114,7 +3038,6 @@ Autres bâtiments : la prévision actualisée 2020 de la DTO est calculée à la
 De même, les projections effectuées pour 2021 et 2023 restent très fragiles et difficilement exploitables compte tenu de l’usage d’un référentiel reposant sur des bâtiments dont une partie aura été retirée du service actif à ces échéances.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 89 -->
 
 Frégates : la DTO baisse marginalement sur les prévisions actualisées de 2020 et celles de 2021 à la suite du recalage des dates du retrait de service actif de certaines frégates anciennes.
 
@@ -3145,7 +3068,6 @@ Avions à usage gouvernemental (AUG) : Cette flotte atteint ses objectifs.
 Système sol-air de moyenne portée  : Cette flotte est proche de ses objectifs.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -3194,7 +3116,6 @@ La prévision actualisée pour 2020 reste identique car aucun facteur structuran
 Sur la période 2021-2023, les effets de la LOI EGALIM conduiront à une hausse du coût de la fonction. L'équilibre économique de la concession de la restauration est cependant préservé.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 91 -->
 
 ### INDICATEUR 6.2 – Coût de la fonction maintien en condition opérationnelle par milieu
 
@@ -3249,7 +3170,6 @@ Les données proviennent des états-majors d’armée et de la DMAé.
 [^1]: [1] Service logistique de la marine.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3288,7 +3208,6 @@ Les données proviennent du service du commissariat des armées.
 Les cibles ont été révisées afin de tenir compte de la réalité des capacités industrielles, confirmées lors du plan d'acquisition initié en 2019.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 93 -->
 
 ### INDICATEUR transversal *
 
@@ -3326,7 +3245,6 @@ Depuis avril 2020, la gestion du parc bureautique de BALARD sort du PPP et est t
 La DIRISI n’anticipe pas de dégradation du ratio dans les années à venir.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3377,7 +3295,6 @@ La DIRISI n’anticipe pas de dégradation du ratio dans les années à venir.
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 95 -->
 
 <!-- tableau id=p095-t390 pages=95-96 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -3424,10 +3341,8 @@ La DIRISI n’anticipe pas de dégradation du ratio dans les années à venir.
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 97 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3491,10 +3406,8 @@ La DIRISI n’anticipe pas de dégradation du ratio dans les années à venir.
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 99 -->
 
 <!-- tableau id=p099-t178 pages=99-100 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -3556,10 +3469,8 @@ La DIRISI n’anticipe pas de dégradation du ratio dans les années à venir.
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 101 -->
 
 <!-- tableau id=p101-t226 pages=101 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3581,7 +3492,6 @@ La DIRISI n’anticipe pas de dégradation du ratio dans les années à venir.
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3609,7 +3519,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 103 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3660,10 +3569,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 105 -->
 
 <!-- tableau id=p105-t418 pages=105 -->
 | TBF1t Opérations stratégiques | Répartition des crédits par OS - AE 2021 › Titre 3 | Répartition des crédits par OS - AE 2021 › Titre 5 | Répartition des crédits par OS - AE 2021 › Titre 6 | Répartition des crédits par OS - AE 2021 › Titre 7 | Répartition des crédits par OS - AE 2021 › Total | Répartition des crédits par OS - CP 2021 › Titre 3 | Répartition des crédits par OS - CP 2021 › Titre 5 | Répartition des crédits par OS - CP 2021 › Titre 6 | Répartition des crédits par OS - CP 2021 › Titre 7 | Répartition des crédits par OS - CP 2021 › Total |
@@ -3682,7 +3589,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p106-t140 pages=106 -->
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2019 | Engagements › Eng 2020 | Engagements › Eng 2021 | Paiements › 2020 | Paiements › 2021 | Paiements › 2022 | Paiements › 2023 | Paiements › >2023 | Paiements › Total |
@@ -3733,7 +3639,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 107 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3776,7 +3681,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3805,7 +3709,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 109 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3861,7 +3764,6 @@ La sous-action 10 « Emploi des forces » rassemble les crédits de l’état-
 - anticiper, prévenir et piloter les situations de crise ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - piloter et coordonner l’ensemble des activités de cyberdéfense et de stratégie militaire d’influence du ministère des armées ;
 
@@ -3936,7 +3838,6 @@ Activités internationales :
 - visites et échanges dans le cadre du rayonnement international ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 111 -->
 
 - cessions de matériels militaires et actions de coopération capacitaire au profit de forces alliées ;
 
@@ -3988,7 +3889,6 @@ Les crédits de FAS de la sous-action 10 financent les contributions de la Franc
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits prévus au PLF 2021 s’élèvent à 172,33 M€ en AE et 168,95 M€ en CP. Ils affichent une hausse de 8,1 % par rapport au PLF 2020.
 
@@ -4027,7 +3927,6 @@ L’OB « communication et relations publiques » couvre les dépenses de repr
 L’OB « soutien des ressources humaines » regroupe essentiellement les dépenses de formation de la DEMS ainsi que les actions de formations de la cyberdéfense. Les ressources sont en hausse de 40 % en AE et 24% en CP au regard du PLF 2020. Cette hausse s’explique essentiellement par le coût des actions de formation menées dans le domaine CYBER.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 113 -->
 
 L’OB « prestations intellectuelles » est stable en AE (1,58 M€) et augmente de 41,9% en CP (1,30 M€). Cette OB couvre les aides à la maîtrise d’ouvrage (AMOA) et les études demandées par l’état-major des armées et ses OIA, en particulier les études liées à l’innovation pilotée par l’officier général chargé de l’innovation de l’EMA.
 
@@ -4067,7 +3966,6 @@ a. Besoins opérationnels
 La direction du renseignement militaire (DRM) et ses organismes extérieurs sont directement impliqués dans la conduite des opérations militaires. Ils contribuent aux travaux de planification opérationnelle et d’anticipation des crises dans le cadre du programme 178 « Préparation et emploi de forces », en liaison avec les activités menées dans le cadre du programme 144 « Environnement et prospective de la politique de défense ».
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 b. Unités concernées
 
@@ -4110,7 +4008,6 @@ Enfin, dans le domaine du ROEM, l’objectif visé sera le lancement de nouvelle
 Dans le domaine de l’infrastructure et du stationnement, la base aérienne 110 de Creil poursuivra sa densification pour accompagner la montée en puissance du soutien, du CI3RH, du CRAC, et surtout le déménagement du CFIAR de Strasbourg vers Creil.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 115 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -4147,7 +4044,6 @@ Outre les dépenses liées aux coûts de télécommunication de la DRM, à la do
 L’OB « déplacements et transports » recouvre les dépenses liées aux frais de missions vers l’étranger et vers la métropole et le transport des matériels spécifiques de la DRM à destination des détachements hors métropole (Polynésie Française, Afrique, Nouvelle-Calédonie, Antilles). En augmentation de près de 21 % en AE par rapport à 2020, cela s’explique par le déménagement du CFIAR à l’été 2021.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### OS FAS
 
@@ -4187,7 +4083,6 @@ Cette sous-action comprend les crédits de fonctionnement (hors fonctionnement a
 Ces organismes ont pour mission de gérer et de maintenir en condition des matériels de télécommunication, de communication et d’information, au profit des armées et services du ministère de la défense.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 117 -->
 
 Cette mission s’inscrit dans les grandes fonctions stratégiques définies par le Livre blanc sur la défense et la sécurité nationale, et particulièrement :
 
@@ -4248,7 +4143,6 @@ La DIRISI assure auprès des organismes en métropole, outre-mer, à l’étrang
 - la mise à niveau des réseaux sécurisés du ministère.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -4286,7 +4180,6 @@ Les crédits de l’OS AOP visent à assurer la disponibilité des SIC du minist
 Les crédits de fonctionnement, 10,78 M€ d’AE et 10,57 M€ de CP sont globalement stables par rapport à l’an passé en AE (-0,4 %) et CP (-0,6 %).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 119 -->
 
 ### OS AOP
 
@@ -4328,7 +4221,6 @@ La diminution de 14 % en AE et 20% en CP par rapport au PLF 2020 est due au tran
 Cette OB porte les ressources dédiées à l’amélioration de la couverture des outils de cybersécurité déployés au sein du ministère et à la garantie du domaine régalien du chiffre du périmètre interarmées, indispensables au maintien d’un bon niveau de cyberdéfense du ministère des armées.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits de cette OB sont en augmentation de presque 13 % en AE (43,21 M€) et en baisse de 6% (35,86 M€ en CP).
 
@@ -4371,7 +4263,6 @@ L’OB « transporter » (91,62 M€ en AE et 86,14 M€ en CP) est en légère 
 En complément des projets nouveaux, la DIRISI a donné la priorité au financement des réseaux de transport et des abonnements afférant pour accroître les débits, en limitant les ressources dédiées pour les réseaux locaux, par des mesures d’économies tant pour les besoins nouveaux réseaux qu’au titre de la rénovation et remise à niveau des dessertes des datacenters.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 121 -->
 
 #### OB « délivrer SIC »
 
@@ -4418,7 +4309,6 @@ La baisse de 12% en CP s’explique par une prévision d’engagements tardifs s
 Cette opération stratégique permet le maintien en condition opérationnelle des systèmes d’information et de communication et de leur environnement, placés sous la responsabilité de la DIRISI.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Prévisions de crédits 2021
 
@@ -4483,7 +4373,6 @@ La DIRISI est articulée autour de 4 échelons :
 - un échelon de proximité, constitué de centres interarmées des réseaux d'infrastructure et des systèmes d'information (CIRISI).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 123 -->
 
 c. Activités principales des forces prévues en 2021
 
@@ -4530,7 +4419,6 @@ Ainsi 2021, verra la poursuite des travaux :
 - au profit de la composante hébergement informatique (réalisation du datacenter auxiliaire à Lille Kléber, fiabilisation des datacenters de Creil et de Maisons-Laffitte) ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - de mise à hauteur de la sécurité protection de ses points d’importance vitale ainsi que des locaux techniques de la composante transport et desserte (réseaux sécurisés, réseaux résilients (nationaux et outre-mer)) ;
 
@@ -4560,7 +4448,6 @@ Par ailleurs, la dynamique de modernisation de l’armée de terre, portée nota
 Enfin, il faut mentionner que la crise sanitaire survenue en 2020 a engendré des perturbations pour l’armée de terre (retards de recrutements, de formation, etc, …) liée au ralentissement de l’activité générale du pays : elle est mobilisée pour les résorber au plus vite.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 125 -->
 
 <!-- tableau id=p125-t150 pages=125 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4609,7 +4496,6 @@ Ce modèle repose sur la capacité des forces terrestres à intervenir sur les t
 Les commandements de niveau divisionnaire regroupent les moyens de commandement, de combat et de formation constituant les capacités de l’armée de terre.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### c. Activités principales prévues en 2021
 
@@ -4654,7 +4540,6 @@ Sous les ordres du général directeur, la DHRAT compte, pour mener sa mission, 
 - le service de pilotage de la performance est en charge du lien RHsolde-pensions, de la transformation numérique, du pilotage des domaines de spécialités de la gestion des ressources humaines et des métiers du soutien commun ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 127 -->
 
 - la sous-direction recrutement (SDR) programme et pilote le plan de recrutement externe annuel des officiers, sous-officiers et militaires du rang. Elle s’appuie sur les cinq groupements de recrutement et de sélection (GRS) répartis sur l’ensemble du territoire métropolitain et outre-mer, comprenant 103 bureaux « terre » (dont 6 stationnés outremer) et des centres d’information et de recrutement des armées (CIRFA). La SDR est également chargée des concours de promotion interne ;
 
@@ -4699,7 +4584,6 @@ La chaîne maintenance de l’armée de terre est articulée de la manière suiv
 - la structure intégrée du maintien en condition opérationnelle des matériels terrestres (SIMMT) pour le MCO des matériels terrestres ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - des maîtrises d’œuvre industrielles, dont certaines sont étatiques :
 
@@ -4767,7 +4651,6 @@ service au 1er janvier 2021
 Le retour d’expérience de l’armée de terre de la crise de la COVID-19 a mis en exergue la nécessité de faire un effort particulier pour accroître, d’une part sa résilience par la constitution de stocks de pièces de rechange, et d’autre part son autonomie stratégique, par l’acquisition de lots de déploiement.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 129 -->
 
 ### Sous-action
 
@@ -4814,7 +4697,6 @@ Cette sous-action a pour vocation de réaliser les infrastructures spécifiques 
 Cette politique est mise en œuvre par une chaîne infrastructure pilotée par l’EMAT qui s’appuie au niveau zonal sur les divisions terre des états-majors de zone de défense et sécurité (EMZDS). Celles-ci font remonter les besoins cohérents exprimés par l’ensemble des formations administratives de l’armée de terre. La maîtrise d’ouvrage reste, par ailleurs, déléguée au service d’infrastructure de la défense (SID).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### c. Activités principales des forces prévues en 2021
 
@@ -4867,7 +4749,6 @@ L’OS FAS regroupe l’ensemble des crédits liés au fonctionnement de l’arm
 - les dépenses relatives à l’externalisation de prestations d’AFG de certaines emprises.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 131 -->
 
 <!-- tableau id=p131-t114 pages=131 -->
 | TBF1 r OS | OB | Prévisions de crédits 2021 › AE | Prévisions de crédits 2021 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
@@ -4920,7 +4801,6 @@ Les dotations en carburants opérationnels ont été calculées à partir d’hy
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le niveau de ressources est en baisse de 8,6 % par rapport à 2020, en raison de l’effet prix dû à la crise mondiale (diminution du cours du pétrole). Ce niveau est cohérent avec le volume prévisionnel d’activité.
 
@@ -4961,7 +4841,6 @@ En matière de formation, la densification des offres se poursuit afin d’absor
 La DRHAT est également mandatée pour mettre en œuvre la nouvelle politique des langues de l’armée de terre. Cette évolution se traduira par l’externalisation d’une partie des actions de formation et d’évaluation actuellement réalisées en interne.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 133 -->
 
 Enfin, une modification de la formation des officiers prévoit l’allongement des stages en corps de troupe (de 7 semaines à 3 mois), ainsi que de la durée de scolarité des officiers sous contrat-encadrement (de 8,5 à 11 mois).
 
@@ -5018,7 +4897,6 @@ L’année 2021 sera marquée par :
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 * Hors Leclerc
 
@@ -5057,7 +4935,6 @@ La modernisation du MCO-T se poursuit autour des deux enjeux majeurs suivants :
 - la transition capacitaire des forces, avec l’arrivée d’équipements SCORPION (Griffon, Jaguar). Elle s’accompagne du développement de nouvelles compétences de maintenance pour le soutien des matériels de 4ème génération, sans négliger le maintien dans la durée des compétences sur les parcs en service ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 135 -->
 
 - la transformation numérique. Elle vise, par une maîtrise de la donnée, une amélioration des processus, une meilleure programmation du besoin en ressources, une plus grande précision comptable ainsi qu’une simplification des actes administratifs, logistiques ou de maintenance.
 
@@ -5122,7 +4999,6 @@ Les équipements d’accompagnement et de cohérence regroupent :
 - les expérimentations et évaluations de la STAT ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - les investissements au profit de la préparation opérationnelle dans les domaines de la simulation et de la ciblerie des champs de tir.
 
@@ -5183,7 +5059,6 @@ Les dépenses d’infrastructure sont réparties entre cinq opérations budgéta
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 137 -->
 
 <!-- tableau id=p137-t161 pages=137 -->
 - **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles
@@ -5222,7 +5097,6 @@ Les principales opérations nouvelles prévus par le SID en 2021 sont les suivan
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p138-t136 pages=138 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -5271,7 +5145,6 @@ Les principales opérations nouvelles prévus par le SID en 2021 sont les suivan
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 139 -->
 
 ### ACTION 19,9 %
 
@@ -5320,7 +5193,6 @@ Au service de l’ensemble des fonctions stratégiques, la marine met en œuvre 
 - une chaîne spécifique de préparation et de conduite des opérations d’action de l’État en mer, dans un cadre interministériel, mise à la disposition du Premier ministre, des préfets maritimes ou des délégués du gouvernement outre-mer.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les forces navales sont constituées autour :
 
@@ -5366,7 +5238,6 @@ Les unités rattachées à cette sous-action sont les états-majors organiques, 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 141 -->
 
 Les unités de la force océanique stratégique et des forces sous-marines (FOST) sont principalement les 4 sous-marins nucléaires lanceurs d’engin (SNLE - moyenne d’âge 19 ans au 31/12/2021), les 4 sous-marins nucléaires d’attaque (SNA) de type Rubis (après le retrait du service actif du SNA Rubis courant 2021) dont la moyenne d’âge sera de 31 ans au 31/12/2021, et le premier SNA de classe Barracuda, le Suffren, pris en charge par la marine fin 2020.
 
@@ -5414,7 +5285,6 @@ a. Besoins opérationnels
 Cette sous-action couvre les activités nécessaires au recrutement, à la formation et à la gestion du personnel.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 b. Unités concernées
 
@@ -5459,7 +5329,6 @@ c. Activités principales en 2021
 Les arrêts techniques majeurs des unités de la FAN programmés en 2021 concernent deux frégates légères furtives (refonte à mi-vie), un bâtiment de commandement et de ravitaillement, deux frégates de surveillance, deux chasseurs de mines tripartites, deux patrouilleurs de haute mer et deux patrouilleurs de service public.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 143 -->
 
 Les arrêts techniques principaux des forces sous-marines concernent le SNA Emeraude (IEP – indisponibilité pour entretien programmé), ainsi qu’un SNLE. Par ailleurs, le Suffren, premier SNA de type Barracuda, effectuera sa première IE (indisponibilité pour entretien) début 2021. Enfin, selon le résultat des expertises, des travaux de réparation du SNA Perle pourraient être lancés en 2021.
 
@@ -5504,7 +5373,6 @@ La sous-action 11 recouvre les dépenses pour la construction, la modernisation 
 La direction des patrimoines, de la mémoire et des archives (DPMA) élabore et met en œuvre la politique d’ensemble du ministère en matière immobilière. Le service d’infrastructure de la défense (SID) assure le soutien et l’adaptation de l’infrastructure et du domaine immobilier du ministère. Il met en œuvre la programmation annuelle.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 b. Activités principales prévues en 2021
 
@@ -5554,7 +5422,6 @@ L’OS AOP regroupe les ressources destinées à la préparation opérationnelle
 Les crédits de fonctionnement pour 2021 (357,02 M€ en AE et 319,23 M€ en CP) diminuent de 27 % en AE, essentiellement au sein de l’OS AOP (voir ci-après), et restent stables en CP par rapport à 2020.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 145 -->
 
 ### OS AOP
 
@@ -5600,7 +5467,6 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 - pour l’OB « soutien des ressources humaines », de la facturation de prestations de formation au profit de clients extérieurs à la défense (armées étrangères en particulier) et de la taxe d’apprentissage acquittée par certaines entreprises au profit d’écoles de la marine.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p146-t114 pages=146 -->
 | TBF1n Opérations stratégiques | OB | Prévisions crédits 2021 (AE=CP) |
@@ -5648,7 +5514,6 @@ L’OB « EPM flotte navale » (658,34 M€ en AE et 407,30 M€ en CP) couvre
 L’OB « entretien des infrastructures de la dissuasion » est dotée de 153,38 M€ d’AE et de 101,14 M€ de CP en 2021. La ressource en AE intègre les dernières estimations de coût des opérations du schéma directeur « infrastructures » de l’île longue et le lancement de plusieurs chantiers d’infrastructures.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 147 -->
 
 ### OPÉRATION STRATÉGIQUE : EPM (ENTRETIEN PROGRAMMÉ DES MATÉRIELS)
 
@@ -5694,7 +5559,6 @@ Les activités FREMM (18,00 M€ en AE et 91,66 M€ en CP) et PA (135,00 M€ e
 La dotation en AE pour le PA correspond à l’entretien courant du bâtiment, à la préparation des prochains arrêts techniques ainsi qu’à la prise en compte de certains travaux d’aménagement résultant du retour d’expérience de la crise sanitaire 2020.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’OB « EPM munitions navales » (49,59 M€ en AE et 96,35 M€ en CP) porte les dépenses liées aux opérations de maintien en condition opérationnelle des missiles et torpilles de la marine ainsi que l’élimination des résidus de tir.
 
@@ -5739,7 +5603,6 @@ L’opération stratégique « EAC » regroupe l’ensemble des ressources desti
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 149 -->
 
 Cette OS, dotée de 253,94 M€ en AE et 204,72 M€ en CP, affiche une hausse de près de 20 % en AE essentiellement portée par le poste munitions des EAC et plus particulièrement par la commande de kits de bombes 250 kg (armement air-sol modulaire « AASM ») et l’acquisition d’obus de 100 mm. L’augmentation des CP (hausse de presque 17 %) en regard de 2020 provient des livraisons de munitions et de matériels commandés antérieurement.
 
@@ -5773,7 +5636,6 @@ Au sein de cette OB, les opérations érigées en programmes d’infrastructure 
 - rénovation des « appontements Milhaud » afin de pérenniser les capacités d'accueil et de soutien des grands navires du port de Toulon pour les cinquante prochaines années. Le programme prévoit également la réfection des voies d’accès aux navires, le raccordement aux réseaux de la base navale (électricité, fluides, télécommunications), la mise à niveau des systèmes ou équipements déployés sur les appontements actuels et les opérations requises pour maintenir l’activité de la base navale pendant la durée des travaux. Les livraisons des appontements rénovés s’échelonneront entre 2023 et 2032.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les autres besoins relevant de cette OB sont regroupés au sein d’une activité budgétaire intitulée « réaliser les autres opérations d'adaptation des infrastructures maritimes ». Ils se rapportent principalement aux installations industrialo-portuaires des ports militaires de Brest, Toulon et Cherbourg (quais, jetées, bassins, équipements portuaires, etc.), aux composants de stockage et de maintien en condition opérationnelle des navires, aux composants et installations participant à la préparation opérationnelle sur ces sites, et à leur protection défense.
 
@@ -5811,7 +5673,6 @@ L’OB « maintien et soutien des sites » regroupe les crédits d’investiss
 L’opération budgétaire « préparation opérationnelle du milieu maritime » est dotée de 47,74 M€ en AE (97,34 M€ sont prévues d’être engagés en comptant les engagements prévus sur TF) et 57,64 M€ en CP.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 151 -->
 
 Concernant les programmes d’infrastructures, le PLF 2021 verra notamment l’engagement des marchés pour la réalisation d’une boucle électrique haute tension « Penfeld » à Brest.
 
@@ -5850,7 +5711,6 @@ L’opération budgétaire « maintien et soutien des sites » est dotée de 2
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p152-t164 pages=152 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -5902,7 +5762,6 @@ L’opération budgétaire « maintien et soutien des sites » est dotée de 2
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 153 -->
 
 ### ACTION 47,4 %
 
@@ -5943,7 +5802,6 @@ Dans le domaine de la sauvegarde, elle met également en œuvre des dispositifs 
 Par ailleurs, dans le cadre d’une opération de coercition majeure, l’armée de l’air doit projeter une force d’intervention capable d’entrer en premier sur un théâtre d’engagement non permissif. A ce titre, elle doit déployer un volume d’avions de combat suffisant pour garantir en continu la supériorité aérienne et la protection de la force, pour apprécier la situation tactique et stratégique et pour produire simultanément des effets militaires aux niveaux stratégique, opératif et tactique. De surcroît, la mise en œuvre d’une capacité permanente de commandement et de contrôle des opérations aérospatiales confère à l’armée de l’air une place prépondérante dans les opérations, dans un contexte national ou multinational (nation cadre). Dans le cadre des missions de gestion de crises, l’armée de l’air doit également pouvoir déployer sur deux à trois théâtres distincts jusqu’à quatorze avions de chasse avec une grande réactivité.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Dans le cadre de la mission prévention, l’armée de l’air apporte au décideur politique une capacité d’intervention rapide et à longue distance à partir de la métropole, mais aussi des territoires d’outre-mer (forces de souveraineté) et de l’étranger (forces de présence).
 
@@ -5972,7 +5830,6 @@ Outre son rôle de conception et de direction de l’armée de l’air, d’inte
 L’intégration de processus internes robustes et agiles, la mise en place d’une organisation du travail « responsabilisante » et la poursuite de la transformation numérique devraient permettre un commandement performant et résilient (notamment grâce à l’expérimentation du travail nomade). Une approche décloisonnée sera privilégiée sur la plupart des dossiers d’état-major tandis que le mode projet sera utilisé en parallèle pour répondre à des problématiques nouvelles ou complexes. Des bureaux dédiés, créés au sein de l’EMAA exprimeront les besoins de l’armée de l’air dans le domaine « infrastructure » et orienteront les évolutions dans le domaine du numérique.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 155 -->
 
 ### Sous-action
 
@@ -6021,7 +5878,6 @@ La tutelle organique des unités du CFA est réalisée par l’une des brigades 
 - la brigade aérienne d’appui-projection (BAAP) ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - la brigade des forces spéciales air (BFSA) qui reprendra à partir du 1er septembre 2020 une partie des attributions de la brigade aérienne des forces de sécurité et d’intervention (BAFSI) et les missions du bureau des forces spéciales air actuel ;
 
@@ -6074,7 +5930,6 @@ Pour le CFA :
 - sur le territoire national métropolitain et outre-mer (posture permanente de sûreté, permanence opérationnelle, dispositifs particuliers de sûreté aérienne, Sentinelle, opérations type IRMA, RESILIENCE, etc…) ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 157 -->
 
 - en répondant aux besoins des armées concernant la projection et l’acheminement par voie aérienne militaire et en termes d’appui–transport (en opération et en entraînement) ;
 
@@ -6127,7 +5982,6 @@ Pour le CDAOA :
 - participer au rayonnement de l’armée de l’air en programmant la participation de ses ambassadeurs (patrouille de France, Rafale solo display, etc…) aux manifestations aériennes ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - coordonner les moyens nécessaires à la formation du personnel aux outils de la planification opérationnelle des opérations aériennes ;
 
@@ -6170,7 +6024,6 @@ Les activités prévues ont pour objet :
 [^1]: [1] Niveau de Soutien ou Logistique Opérationnel/Niveau de Soutien ou Logistique industriel
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 159 -->
 
 - de contribuer à assurer le contrat de posture permanente de sûreté ainsi que les contrats de projection (force de réaction immédiate, force de réaction rapide et force de réaction à temps), notamment dans le cadre des opérations BARKHANE et CHAMMAL ;
 
@@ -6209,7 +6062,6 @@ Les principales activités prévues en 2021, visent à mettre à disposition qua
 - adapter les besoins de recrutement, de formation, de transformation et de cursus nécessaires à l’arrivée de nouveaux appareils (Reaper, C130J, ALSR et A400M) dans les forces et poursuivre la consolidation de la politique d’utilisation des simulateurs de vol ;
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - développer et valoriser les compétences ainsi que les parcours de carrière liés aux nouvelles filières drone ;
 
@@ -6258,7 +6110,6 @@ En matière d’appui des forces aériennes, l’organisation de l’armée de l
 Au titre de l’appui des forces aériennes, le CFA est chargé de préparer pour l’EMAA le plan d’emploi des autorisations d’engagement (PEAE) de l’année N+1, en priorisant les différents besoins physiques en acquisition et en MCO des forces, financés sur cette sous-action 6. Pour cela, le CFA s’appuie sur la BASAL, la BAAMA et les unités qui leur sont rattachées dans les domaines du MCO (maintien en condition opérationnelle) aéronautique, de la logistique technique (ravitaillement et entreposage), du soutien des matériels d’environnement aéronautique, des systèmes de surveillance, d’information et de communication spécifiques air et de l’infrastructure aéronautique (pistes, balisage, etc.).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 161 -->
 
 <!-- tableau id=p161-t173 pages=161 -->
 - **Titre** : Le CFA assure le NSO des équipements aériens et des matériels associés.
@@ -6315,7 +6166,6 @@ En 2021, les principales activités seront :
 [^3]: [3] K/C135 et MRTT sont des aéronefs relevant des forces aériennes stratégiques (FAS) dont l’activité est décrite en sous-action 4
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - l’amélioration de la situation logistique et la diminution d’avions en attente de pièces, grâce à la mise en place de guichets avec les nouveaux contrats, à une meilleure fiabilité des équipements critiques et au traitement des obsolescences en lien avec la DGA ;
 
@@ -6362,7 +6212,6 @@ En 2021, les principaux engagements concerneront les opérations suivantes :
 L’espace est un milieu essentiel au fonctionnement de notre société et à sa sécurité. Il est aujourd’hui au cœur d’une compétition stratégique et industrielle qui touche des applications tant civiles (new space) que militaires (conflictualité croissante entre États) et menace notre liberté d’accès et d’action dans l’espace. L’analyse renouvelée de l’environnement spatial et de ses menaces, de ses risques et de ses opportunités ainsi que la reconnaissance du caractère stratégique des capacités spatiales pour la France lui imposent de revisiter son modèle pour demeurer une puissance spatiale de premier plan.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 163 -->
 
 La nouvelle stratégie spatiale de défense, publiée en 2019, vise à renforcer notre autonomie stratégique dans ce domaine, en s’appuyant sur trois axes : le renforcement des capacités militaires actuelles de veille stratégique et d’appui aux opérations (observation, écoute, télécommunications, positionnement/navigation, météorologie, géographie) ; l’extension des capacités de connaissance de la situation spatiale (SSA) pour surveiller l’activité sur toutes les orbites ; enfin le développement d’une capacité spatiale de défense.
 
@@ -6391,7 +6240,6 @@ L’opération stratégique « activités opérationnelles » (AOP) regroupe les
 L’opération stratégique « fonctionnement et activités spécifiques » (FAS) regroupe les ressources destinées au soutien spécifique des forces et du commandement, distinct du soutien commun des forces réalisé par les bases de défense et financé par la chaîne interarmées du soutien.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p164-t126 pages=164 -->
 | TBF1r OS | OB | Prévisions de crédits 2021 › AE | Prévisions de crédits 2021 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
@@ -6427,7 +6275,6 @@ L’OB « carburéacteur », avec une ressource de 207,72 M€, affiche une ba
 L’OS AOP porte également l’OB relatives aux carburants opérationnels, « carburants opérationnels hors carburéacteur et combustibles de navigation ».
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 165 -->
 
 <!-- tableau id=p165-t159 pages=165 -->
 - **Titre** : Les dotations en carburants opérationnels ont été calculées à partir d’hypothèses de tarif de cession des différents produits raffinés.
@@ -6477,7 +6324,6 @@ Les fonds de concours et attributions de produits proviennent du remboursement 
 Cette opération regroupe les crédits consacrés à l’entretien programmé des matériels des forces aériennes stratégiques, c’est-à-dire les Rafale affectés à la mission de dissuasion, les ravitailleurs C135 et les avions de transport et de ravitaillement MRTT. Elle couvre également depuis 2020 le financement de l’entretien des infrastructures de dissuasion.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Cette dernière finance l’entretien des infrastructures des forces aériennes stratégiques concourant à la composante aéroportée de la dissuasion. Les opérations d’entretien des infrastructures concourant à la dissuasion sont réalisées dans un contexte très exigeant, tant sur le plan opérationnel (les installations devant continuer d’assurer leurs fonctions pendant les travaux) que sur le plan réglementaire (pour garantir en permanence le respect des exigences, notamment de sécurité nucléaire).
 
@@ -6528,7 +6374,6 @@ Aucune affectation sur TF n’est prévue en 2021. Les besoins d’engagement du
 L’OS EPM (7 387,89 M€ en AE et 1625,00 M€ en CP) affiche un niveau toujours élevé d’autorisations d’engagement et témoigne de l’objectif de la LPM 19-25 de renouveler et moderniser les capacités opérationnelles des armées dès les premières annuités.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 167 -->
 
 L’écart entre AE et CP tient principalement à l’intégration d’une provision d’AE pour la notification de marchés pluriannuels au profit, en particulier, de la mise en œuvre de la nouvelle politique de MCO aéronautique.
 
@@ -6575,7 +6420,6 @@ L’OB « EPM du matériel terrestre » (46,93 M€ en AE et 30,33 M€ en CP)
 L’OB « démantèlement milieu aérien » (11,60 M€ en AE et 10,94 M€ en CP) est dédiée au démantèlement des aéronefs stationnés sur le site de Châteaudun. La dotation 2021 est en nette augmentation par rapport à 2020 (+29 % en AE et + 21 % en CP) en raison de la fermeture programmée du site.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p168-t145 pages=168 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opérations budgétaires est la suivante :
@@ -6634,7 +6478,6 @@ Les opérations prévues concernent l'acquisition de :
 - l'acquisition de l'ensemble des munitions «sol» de l'armée de l'air et de l'espace (y compris forces spéciales, commandos de l'air, unités NEDEX, etc.) permettant de réapprovisionner les stocks consommés dans le cadre de l’entraînement des forces.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 169 -->
 
 #### Equipements d’accompagnement – SIC (34,34 M€ en AE et 33,66 M€ en CP) :
 
@@ -6688,7 +6531,6 @@ En 2021, les principaux engagements concerneront les opérations suivantes :
 - mise à niveau et extension du système incendie et SECPRO à Lyon MontVerdun.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHESE ACTION 4
 
@@ -6733,7 +6575,6 @@ En 2021, les principaux engagements concerneront les opérations suivantes :
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 171 -->
 
 <!-- tableau id=p171-t156 pages=171 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
@@ -6784,7 +6625,6 @@ En 2021, les principaux engagements concerneront les opérations suivantes :
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -6839,7 +6679,6 @@ Par OB, le montant des engagements juridiques et des CP est réparti comme suit�
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 173 -->
 
 <!-- tableau id=p173-t147 pages=173 -->
 - **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles (en €)
@@ -6875,7 +6714,6 @@ Le service de santé des armées (SSA) a pour mission le soutien santé opérati
 Sa mission fondamentale, le soutien santé en opérations, s’étend de la préparation opérationnelle médicale du combattant à la reprise du service du personnel blessé ou malade. Elle s’appuie sur un ensemble d’actes médicaux, pharmaceutiques, vétérinaires, dentaires, paramédicaux et médico-administratifs, dont la coordination doit être parfaite. Pour ce faire, le SSA déploie une chaîne santé opérationnelle complète et cohérente, mise en œuvre en tout temps, en tous lieux et toutes circonstances, capable d’assurer une prise en charge de bout en bout. Elle est articulée autour de capacités de soins, de ravitaillement en produits de santé, d’évacuations médicales avancées tactiques et stratégiques, d’évaluation et d’expertise des risques sanitaires et enfin de commandement médical opérationnel. Elle est mise en œuvre au travers de cinq composantes qui constituent un ensemble cohérent : médecine des forces, médecine hospitalière, ravitaillement sanitaire, recherche et formation. La technicité, le maintien à niveau de son expertise et le respect d’obligations normatives opposables, imposent une proximité avec la santé publique, la recherche et l’enseignement supérieur. Le SSA est ainsi nécessairement en interaction permanente avec des institutions et des structures extérieures au ministère des armées.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le SSA est également une composante du système de défense nationale qui participe à la posture de sécurité dans le cadre des plans nationaux de réponse aux crises sanitaires ou de catastrophes et contribue aux missions du service public de santé. A ce titre, le SSA représente donc l’un des acteurs gouvernementaux de la résilience de la Nation comme la crise de la COVID-19 l’a démontré.
 
@@ -6916,7 +6754,6 @@ Le montant des ADP pour 2021 est évalué à 430,40 M€ dont 180,15 M€ sont r
 - recettes liées à la production de produits de santé, issus de la recherche, de la PCA et du CTSA et autres recettes complémentaires : 11,40 M€ ;
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 175 -->
 
 - remboursements des molécules onéreuses – dispositifs médicaux implantables (MO-DMI) : 30,48 M€.
 
@@ -6963,7 +6800,6 @@ Les spécificités locales de chaque partenariat sont prises en compte afin de r
 - La composante « recherche » poursuivra sa transformation avec comme priorité de répondre aux besoins des forces en matière de recherche, expertise et formation en santé de défense et de participer à la résilience nationale dans ses domaines d’expertise.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’IRBA, tout particulièrement, finalisera en 2021 :
 
@@ -7009,7 +6845,6 @@ L’OS FAS regroupe les activités support du fonctionnement des établissements
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 177 -->
 
 Le tableau ci-dessus comprend des attributions de produits du service de santé des armées. En revanche, il n'intègre pas les autorisations d’engagements supplémentaires accordés au service pour lui permettre d'amorcer, dès le début de la gestion, des opérations qui ont vocation à être couvertes ultérieurement par des attributions de produits.
 
@@ -7038,7 +6873,6 @@ L’OS FAS représente 19,5% en AE des dépenses de l’agrégat fonctionnement 
 L’OB « mobilité des personnels » (2,03 M€ en AE et 1,98 M€ en CP), qui regroupe les dépenses relatives aux changements de résidence, diminue de 22% par rapport à 2020, conséquence de mesures d’économies décidées sur ce poste de dépense.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’OB « fonctionnement courant » (9,48 M€ en AE et 9,98 M€ en CP), qui couvre un large champ d’activités dont principalement les dépenses de fonctionnement courant, de télécommunications-SIC, d’informatique-bureautique, diminue de 18% en AE et en CP par rapport à 2020, en raison d’une politique de réduction des dépenses liées notamment au recours à l’intérim et aux internes civils.
 
@@ -7080,7 +6914,6 @@ Cette opération stratégique, composée d’une seule opération budgétaire, s
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 179 -->
 
 Le montant de l’OS EAC s’élève à 52,28 M€ en AE et 47,94 M€ en CP, fonds de concours et attributions de produits inclus, en augmentation respectivement de 31% et de 22% par rapport à 2020. Cette OS permettra de financer :
 
@@ -7126,7 +6959,6 @@ La sous-action 05-82 porte aussi le soutien non spécifique des organismes de la
 La principale évolution affectant la sous-action 05-82 en 2021 correspond au transfert depuis le P212 des crédits de fonctionnement relatifs au soutien des organismes d’administration centrale parisiens. Ce transfert s’inscrit dans le cadre du chantier de réorganisation du soutien en Île-de-France, qui se traduit par la création d’un groupement de soutien unique reprenant les attributions de soutien du service parisien d’administration centrale (SPAC) à compter du 1er janvier 2021.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### b. Évolution des ressources financières
 
@@ -7169,7 +7001,6 @@ L'OB « déplacements et transports » a pour but de couvrir les frais de péa
 Cette OB reste stable par rapport à l’annuité 2020 en CP. La ressource en AE diminue quant à elle du fait de l’engagement en 2020 du marché pluriannuel « Transrade Brest ».
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 181 -->
 
 ### OS FAS
 
@@ -7205,7 +7036,6 @@ Les OB « Soutien des ressources humaines » et « Location de logements familia
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Il s’agit principalement d’attributions de produits relatives au recouvrement du remboursement :
 
@@ -7249,7 +7079,6 @@ Cette OS recouvre les crédits destinés au maintien en condition (MC) de l’in
 La ressource de l’OS INFRA reste stable par rapport à l’annuité 2020. 40 M€ seront consacrés aux travaux d’adaptation mineure.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 183 -->
 
 ### Sous-action
 
@@ -7309,7 +7138,6 @@ OS
 AOP
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p184-t114 pages=184 -->
 |  |  |  |  |  |  |  |
@@ -7364,7 +7192,6 @@ Les crédits de cette opération stratégique permettent de financer l’entret
 Les crédits de cette OS (1,12 M€ en AE et 1,10 M€ en CP) sont stables par rapport au PLF 2020.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 185 -->
 
 ### Sous-action
 
@@ -7409,7 +7236,6 @@ La forte diminution des AE(- 45 %) s’explique principalement par la mise en pl
 Ce rattachement de crédits par voie d’attribution de produits est attendu, d’une part, au titre des recettes provenant de la rémunération des prestations de production et de transformation de torpilles effectuées par le SIMu au profit d’industriels (Thalès, DCNS) et, d’autre part, de prestations de stockage de matières pyrotechniques au profit de tiers.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE L’AGRÉGAT EQUIPEMENT
 
@@ -7450,7 +7276,6 @@ Le service du commissariat des armées (SCA), en charge de l’administration g�
 Responsable des achats pour la vie courante et le transport des forces ainsi que de l’exécution des dépenses relevant du soutien commun au profit des armées, le SCA est également compétent dans les différents domaines du soutien de l’homme : équipements individuels et collectifs, vivres opérationnels et alimentation à terre hors OPEX.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 187 -->
 
 En outre le SCA met en œuvre des chaînes fonctionnelles dédiées pour assurer l’exécution du service de la solde des militaires et réaliser le paiement des frais de déplacement.
 
@@ -7503,7 +7328,6 @@ En 2021, les dépenses de fonctionnement s’élèvent à 331,63 M€ en AE et 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### OS AOP
 
@@ -7536,7 +7360,6 @@ Cette OS, d’un montant de 77,27 M€ en AE et 90,66 M€ en CP finance l’e
 L’OB « fonctionnement courant » (67,44 M€ en AE et 80,47 M€ en CP) supporte les dépenses de fonctionnement des organismes du SCA, en particulier les dépenses de la direction centrale du SCA, des centres interarmées du soutien, des plates-formes commissariat (PFC), des directions du commissariat d’outre-mer (DiCOM), des établissements logistiques du commissariat (ELOCA) et de cercles en régie. Elle supporte aussi le wifi gratuit du plan famille. Les crédits de cette OB diminuent en 2021 par rapport à 2020 (- 42 % en AE et - 16 % en CP) en raison :
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 189 -->
 
 - du transfert vers l’OS AOP des crédits relatifs au fonctionnement des restaurants externalisés (- 22,90 M€ en AE et CP) ainsi que des crédits de fonctionnement des 22 premiers restaurants concédés (- 4,90 M€ en AE et CP) ;
 
@@ -7578,7 +7401,6 @@ L’OS EPP recouvre les dépenses relatives à l’habillement du personnel mili
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les ressources relatives à l’EPP (273,03 M€ en AE et 291,55 M€ en CP) connaissent une baisse globale en AE par rapport au PLF 2020 (- 18 %) mais enregistrent une légère augmentation en CP (+ 3 %).
 
@@ -7612,7 +7434,6 @@ Les recettes attendues au titre de l’OB « soutien collectif » sont princip
 L’OS EAC recouvre à titre principal les dépenses relatives à l’acquisition et à la maintenance des véhicules légers de la gamme commerciale (VLGC) destinés aux déplacements des personnels des unités et entités soutenues par les bases de défense. Elle comprend également les dépenses dédiées à l’achat et au maintien en condition opérationnelle du matériel de levage destiné aux établissements logistiques du commissariat des armées (ELOCA).
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 191 -->
 
 <!-- tableau id=p191-t114 pages=191 -->
 | TBF1r OS | OB | Prévisions de crédits 2021 › AE | Prévisions de crédits 2021 › CP |
@@ -7657,7 +7478,6 @@ L’opération stratégique « Infrastructures de défense » comprend les cr�
 Pour la sous-action 89, les dotations affectées à l’opération stratégique « Infrastructures de défense » servent à financer des opérations d’infrastructures technico-opérationnelles (SIMu, SEA, etc.) ainsi qu’une partie des opérations de maintenance lourde des infrastructures.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p192-t114 pages=192 -->
 | TBF1r Niveau | Description | Prévisions de crédits 2021 › AE | Prévisions de crédits 2021 › CP |
@@ -7699,7 +7519,6 @@ Ces dépenses sont composées de transport stratégique, de contrats d’externa
 La dotation initiale de l’action en LFI s’élèvera en 2021 à 820 M€ contre 850 en 2020.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 193 -->
 
 Cette provision permettra de couvrir une partie des dépenses ex post, évitant aux armées d’avancer au long de la gestion la totalité des dépenses liées aux OPEX-MISSINT.
 
@@ -7747,7 +7566,6 @@ Cette opération budgétaire concerne les dépenses d’entretien programmé du 
 Les subventions désignent les contributions versées par le ministère des armées aux budgets communs des opérations militaires de l’UE (Opérations européennes de lutte contre la piraterie Atalanta, de lutte contre le trafic de migrants EUNAVFORMED, de formation en Afrique EUTM, ALTHEA) et de l’OTAN (Resolute Support Mission en Afghanistan, NMI en Irak, etc.). Ces contributions sont établies sur la base d’une clé de répartition entre pays membres, fondée sur le revenu national brut : 15% pour l’UE - ATHENA, 11% pour l’OTAN.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### Télécommunications
 
@@ -7795,7 +7613,6 @@ Les attributions de produits attendues au titre de la gestion proviendront essen
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 195 -->
 
 <!-- tableau id=p195-t150 pages=195 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7833,7 +7650,6 @@ Cette opération budgétaire permet principalement à ce stade, sur l’activit�
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHESE ACTION 07
 
@@ -7868,7 +7684,6 @@ Cette opération budgétaire permet principalement à ce stade, sur l’activit�
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 197 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7907,7 +7722,6 @@ L'évolution à la hausse des subventions pour charges de service public a vocat
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p198-t140 pages=198 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -7929,7 +7743,6 @@ L'évolution à la hausse des subventions pour charges de service public a vocat
 Le plafond des opérateurs du programme connaît une hausse de 10 ETPT liée, d’une part, à une augmentation, suite à transfert, de 8 ETPT pour l'École de l'air et d’autre part à un schéma d’emplois positif de 2 ETPT  au profit de l’École navale.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 Préparation et emploi des forces OPÉRATEURS Programme n° 178 199 -->
 
 ## OPÉRATEURS
 
@@ -7970,7 +7783,6 @@ L’École de l’air consolide la construction de la formation administrative d
 Elle développe de nouvelles formations dans les domaines Cyber et Espace (ex : création du MASTER CYBER), développe ses partenariats à l'international dans le cadre des dispositifs de l'Union Européenne (projet de semestre international dans le cadre d'EMYLIO) et ancre son centre de recherche (CREA) dans le monde de l'enseignement supérieur et de la recherche (accréditation du HCERES).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Préparation et emploi des forces Programme n° 178 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p200-t150 pages=200 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -8008,7 +7820,6 @@ Concernant les autorisations budgétaires, le montant de la DFP prévu en 2020 e
 L'école de l'air bénéficiera en 2021 de 8 emplois supplémentaires afin de permettre le développement de ce jeune établissement.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 Préparation et emploi des forces OPÉRATEURS Programme n° 178 201 -->
 
 ### ECOLE NAVALE
 
@@ -8048,7 +7859,6 @@ L’année 2021 sera marquée par un processus de modification du décret statut
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Préparation et emploi des forces Programme n° 178 OPÉRATEURS PLF 2021 -->
 
 La subvention pour charges de service public (SCSP) versée par l'État finance les dépenses de personnel et de fonctionnement courant de l'opérateur. Le montant de la SCSP augmente de + 0,76 M€ entre la LFI 2020 (32,68 M€) et le PLF 2021 (33,43 M€), pour absorber les impacts de l'inflation et du glissement vieillesse technicité (GVT).
 
@@ -8087,7 +7897,6 @@ Le plafond d'emplois de l'École navale est fixé à 359 ETPT du fait d'une haus
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8118,7 +7927,6 @@ Enfin, 2021 constitue la première année de mise en œuvre de la nouvelle polit
 Le Secrétariat général pour l’administration (SGA) porte la transformation et la modernisation des métiers d’administration et de gestion du ministère. Celle-ci couvre deux enjeux : la transformation de ces métiers et de leurs processus, et la rationalisation du parc des applications informatiques indispensables au bon fonctionnement du ministère.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Soutien de la politique de la défense Programme n° 212 205 -->
 
 Le budget 2021 soutient la poursuite des projets ministériels structurants, en particulier :
 
@@ -8153,7 +7961,6 @@ Ce sont ainsi 237 M€ qui seront engagés pour la rénovation et la constructio
 Le périmètre du programme 212 porte également les crédits dédiés à la transition écologique. Celle-ci se structure autour de trois axes, visant respectivement à réduire et mieux prévenir les risques environnementaux, à développer la protection de la biodiversité et à réduire l’empreinte énergétique des infrastructures. Dans ce cadre, une stratégie ministérielle de performance énergétique a été élaborée pour les années 2019 à 2023. Elle prévoit d’une part de réduire les consommations d’énergie en évoluant vers une mobilité propre, en améliorant l’efficacité énergétiques des bases de défense et en disposant d’un parc immobilier à usage tertiaire et résidentiel économe en énergie, d’autre part de développer les énergies renouvelables en mobilisant 2 000 hectares de terrains pour des centrales photovoltaïques dans le cadre du plan « place au soleil », en privilégiant le raccordement des emprises au réseaux de chaleur ou de froid urbains et en expérimentant l’autoconsommation d’énergies renouvelables.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### La politique culturelle : un effort soutenu de valorisation des patrimoines culturels
 
@@ -8196,7 +8003,6 @@ Sont ainsi programmés d’importants projets de rénovation du Palais de Chaill
 ### INDICATEUR 4.4 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 207 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8250,7 +8056,6 @@ La réévaluation de la prévision 2020 est due :
 - à une augmentation de la part des militaires du rang (MDR) et des sous-officier ayant moins de 4 ou 5 ans de service, population pour laquelle les leviers d'action disponibles sont limités (elle n’est en particulier pas éligible au congé de reconversion) ;
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - au contexte opérationnel qui limite l’accompagnement par Défense Mobilité des militaires mobilisé dans les OPEX et les missions de courte durée (MCD) ;
 
@@ -8304,7 +8109,6 @@ Dénominateur  : nombre de premiers contrats arrivant à échéance dont l'admi
 Total  : nombre total de contrats renouvelés une première fois (signature d'un acte de réengagement par le militaire) / nombre total de premiers contrats arrivant à échéance dont l'administration souhaite le renouvellement.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 209 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8335,7 +8139,6 @@ L’enjeu de fidélisation reste ainsi primordial pour l’armée de l'air et s'
 L’objectif est de suivre le respect des engagements en termes de coûts et de délais pris par le service d’infrastructure de la défense (SID) auprès de ses bénéficiaires. Cet indicateur permet également d’apprécier la fiabilité des estimations réalisées par le SID lors des études d’avant-projet servant de base à ces engagements.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR transversal *
 
@@ -8385,7 +8188,6 @@ La préparation de l'avenir, conditionnée par les objectifs de la LPM, conduit 
 Ces mesures visent à améliorer les performances en termes de respect des délais et des coûts du SID en s’appuyant sur une optimisation et une adéquation des ressources et des moyens. Elles permettent de maintenir sur les deux sous-indicateurs des prévisions stables par rapport au PLF 2020, malgré la programmation d’opérations très exigeante que porte le service.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 211 -->
 
 ### OBJECTIF
 
@@ -8447,7 +8249,6 @@ Le taux d'écart calendaire prévu pour 2021 ressort à 10%, synthèse des élé
 - la mise au point plus complexe que prévue de nouvelles fonctionnalités a conduit à un allongement des travaux de l'opération SI ROC (dérive de 6 mois, de 87 à 93 mois).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Le taux d'écart budgétaire prévu pour 2021 ressort à 25,9%, synthèse des éléments suivants :
 
@@ -8500,7 +8301,6 @@ Mode de calcul : le périmètre du ratio présenté, communément appelé « r
 La prévision actualisée pour 2020 (2,67%) est reprise à l'identique pour la prévision initiale 2021. Cette baisse modérée par rapport à 2019 s'explique principalement par une légère hausse du nombre de personnels gérés conjuguée à une stabilisation du nombre de « gérants » pour les trois prochaines années.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 213 -->
 
 La poursuite de l'effort de rationalisation engagé par le ministère permet d'envisager une cible de ce ratio d'efficience à hauteur de 2,66% pour 2023, à l'identique de celle 2020.
 
@@ -8547,7 +8347,6 @@ La prévision 2021 est en amélioration du fait des mouvements liés au chantier
 Les dépenses d'entretien courant et d'entretien lourd sont comprises dans le périmètre du contrat de partenariat public-privé qui gère l’emprise et sont réalisées par le prestataire de services OPALE. Il n’est pas possible de distinguer l’entretien lourd de l’entretien courant. Les coûts de la maintenance globale, regroupant entretiens lourd et courant, étaient de 143 € par m² pour 2018 et de 145 € pour 2019. La prévision reste fixée à 138 € pour 2020, elle est de 130 € pour 2021 et 129 € pour 2023.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR transversal *
 
@@ -8612,7 +8411,6 @@ Cet indicateur mesure annuellement et en pourcentage la part des bénéficiaires
 Source des données  : les données relatives aux effectifs civils rémunérés émanent de la DRH-MD. Les effectifs rémunérés sont restitués à partir du SIRH et les effectifs civils bénéficiaires d’une obligation d’emploi sont recueillis par une enquête annuelle auprès des différents employeurs ministériels.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 215 -->
 
 Mode de calcul : ce dernier résulte du rapport entre les effectifs civils bénéficiaires d’une obligation d’emploi et les effectifs civils des agents rémunérés (effectifs rémunérés et en activité au ministère des armées).
 
@@ -8623,7 +8421,6 @@ La politique volontariste du ministère des Armées en faveur du recrutement et 
 La prévision pour 2021 de 7,25% (+0,5%) résulte d'une tendance constatée à la hausse lors des deux années précédentes due à une augmentation des effectifs de BOE (+114 ETP au cours de cette période). Cette progression permet ainsi d'évaluer la cible en 2023 au taux de 7,30% nonobstant une évolution quant au recensement des BOE, en cohérence avec l’ambition de la délégation nationale handicap
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8714,7 +8511,6 @@ La prévision pour 2021 de 7,25% (+0,5%) résulte d'une tendance constatée à l
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 219 -->
 
 <!-- tableau id=p219-t340 pages=219-222 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -8799,10 +8595,8 @@ La prévision pour 2021 de 7,25% (+0,5%) résulte d'une tendance constatée à l
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 223 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8887,7 +8681,6 @@ La prévision pour 2021 de 7,25% (+0,5%) résulte d'une tendance constatée à l
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p226-t268 pages=226-229 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -8971,10 +8764,8 @@ La prévision pour 2021 de 7,25% (+0,5%) résulte d'une tendance constatée à l
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 229 -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p230-t226 pages=230 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9003,7 +8794,6 @@ La prévision pour 2021 de 7,25% (+0,5%) résulte d'une tendance constatée à l
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 231 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -9032,7 +8822,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p232-t150 pages=232 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -9055,7 +8844,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 233 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9144,10 +8932,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 235 -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE - RÉPARTITION DES CRÉDITS PAR OS ET PAR TITRE (EN M€)
 
@@ -9164,7 +8950,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 237 -->
 
 <!-- tableau id=p237-t132 pages=237 -->
 - **Titre** : Répartition des crédits par OS - CP 2021
@@ -9219,7 +9004,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p238-t142 pages=238 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D'ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
@@ -9268,7 +9052,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 239 -->
 
 <!-- tableau id=p239-t136 pages=239 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -9320,7 +9103,6 @@ Il intègre les facteurs d'évolutions suivants:
 - des corrections techniques à hauteur de +319 ETPT portant principalement sur les apprentis et la DGA.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p240-t168 pages=240 -->
 - **Titre** : REPARTITION DE L'EFFECTIF SOUS PLAFOND, PAR CATEGORIE D'EMPLOIS
@@ -9371,7 +9153,6 @@ Il intègre les facteurs d'évolutions suivants:
 - le personnel civil employé à la direction générale de la sécurité extérieure (DGSE).
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 241 -->
 
 <!-- tableau id=p241-t150 pages=241 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -9413,7 +9194,6 @@ Le schéma d'emplois s'établit en 2021 à 300 ETPE. Il répond aux évolutions 
 Les périmètres d'administration centrale (définis par le décret modifié n°2000-1178 du 4 décembre 2000) et de l'étranger (personnel permanent à l'étranger - attachés de défense et unités pré positionnées) du ministère des armées ne correspondent ni à un budget opérationnel de programme (BOP), ni à une action /sous action. Dès lors, la détermination du plafond d'emplois par service ne revêt qu'une valeur indicative. Les effectifs ventilés ci-dessus constituent une estimation du volume des effectifs (en équivalents temps plein travaillé) présents au 1er janvier 2021.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p242-t136 pages=242-243 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -9498,7 +9278,6 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 243 -->
 
 La répartition du plafond d'emploi par action et sous-action est donnée à titre indicatif compte tenu du fait que la répartition définitive des effectifs par armée, direction et service n'est arrêtée par gestionnaire de personnel et employeur qu'après la publication du PLF.
 
@@ -9507,7 +9286,6 @@ La répartition du plafond d'emploi par action et sous-action est donnée à tit
 Nombre d'apprentis pour l'année scolaire 2020-2021 :  2 000
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p244-t201 pages=244 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -9554,7 +9332,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 :  2 000
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 245 -->
 
 <!-- tableau id=p245-t166 pages=245 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -9604,7 +9381,6 @@ Les mesures catégorielles sont commentées ci-après.
 Le GVT solde programmé pour 2021 s’élève à 0 M€, soit +196 M€ au titre du GVT positif et -196 M€ au titre du GVT négatif. Le GVT solde est programmé hors montant de revalorisation des agents civils sous contrat, ce facteur étant désormais programmé de manière distincte (hors GVT).
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le rebasage de dépenses au profil atypique (hors GIPA) s'effectue pour 2021 en miroir des retraitements effectués sur l'exécution prévisionnelle 2020, actualisé des prévisions 2021, soit +6,8 M€ au titre de l'abondement des comptes épargnes temps (CET) et +42,6 M€ de mesures de restructuration, ainsi que de -- 28 M€ d’indus.
 
@@ -9667,7 +9443,6 @@ Ces coûts estimés sont réalisés à partir des derniers coûts constatés aux
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 247 -->
 
 Le plan catégoriel programmé pour 2021 et la revalorisation du personnel contractuel civil représentent un montant de 66,53 M€, réparti de la manière suivante :
 
@@ -9690,7 +9465,6 @@ Ces mesures 2021 concernent notamment :
 - 6 M€ consacrés à d’autres mesures nouvelles ciblées, de moindre ampleur budgétaire mais contribuant au profit de certaines populations militaires (praticiens des armées) ou civiles (ouvriers d’Etat) ou de certaines compétences afin d’en améliorer l’attractivité et la fidélisation
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - la poursuite de la mise en œuvre des mesures prévues par la réforme « parcours professionnels, carrières et rémunérations » (PPCR) commencée en 2016, à hauteur de 7,2 M€ (5,2 M€ pour les militaires, 2 M€ pour les civils et 0,01 M€ pour les gendarmes employés au ministère) ;
 
@@ -9715,7 +9489,6 @@ Ces mesures 2021 concernent notamment :
 L'agrégat "Autres" recouvre principalement les actions sociales communautaires et culturelles (8,7 M€), l'allocation pour l'amélioration du cadre de vie en enceinte militaire (0,8 M€), les crédits de fonctionnement courant du personnel du réseau social (2,8 M€), les aménagements de postes de travail au profit des handicapés (0,5 M€), les actions collectives (1,1 M€), les chèques sociaux (0,4 M€)...
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 249 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -9760,7 +9533,6 @@ Il s’agit de développer l’archivage électronique, en définissant et en me
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le projet a été lancé en avril 2015. La fin du projet qui correspond à la dernière livraison de jalon de la solution, est estimée à décembre 2022, en intégrant une prolongation de 12 mois sur la durée du projet (de 81 mois constatée en novembre 2019 à 93 mois relevée en mai 2020) en raison du report de la recette des premiers livrables et du réajustement du planning opérationnel en raison de la période de confinement due au COVID-19, soit une durée de référence de 7 ans et 9 mois.
 
@@ -9806,7 +9578,6 @@ Le projet Eurêka s’inscrit dans le cadre général de la transformation numé
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 251 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -9856,7 +9627,6 @@ Le gain moyen annuel T2 (104,7 ETP) correspond aux gains de productivité des pe
 Le gain total (+96,2 M€) correspond à l’ensemble des gains sur une durée de vie prévisionnelle de 16 ans.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ROC
 
@@ -9919,7 +9689,6 @@ L’estimation du gain moyen annuel HT2 sur la durée de vie du projet et du SI 
 - une meilleure fidélisation des incorporés entraînant des économies sur les frais d’incorporation, de paquetage et de formation initiale.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 253 -->
 
 Le gain moyen annuel T2 (47,4 ETP) correspond à la charge de travail économisée (gain de 2,5 M€ par an envisagé à partir de 2019) dans l’hypothèse du déploiement de la solution cible (moindre charge de travail due à la numérisation et pas d’augmentation de nombre de gestionnaires).
 
@@ -9980,7 +9749,6 @@ L’augmentation des coûts correspond :
 - à la prise en compte d’évolutions hors périmètre initial ;
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - à la consolidation du coût T2 ;
 
@@ -10032,7 +9800,6 @@ Le projet Source-Web vise à réaliser une interface simplifiée et sécurisée 
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 255 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -10084,7 +9851,6 @@ Le gain moyen annuel T2 (89,9 ETP) correspond à la charge de travail économis�
 Le gain total (+62,4 M€) correspond à l’ensemble des gains sur une durée de vie prévisionnelle de 13 ans.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -10137,7 +9903,6 @@ La durée de ce PPP est fixée à 30 ans incluant la période de conception/cons
 Le montant total du contrat, c'est-à-dire le cumul des redevances sur vingt-sept années d'exploitation, de 2014 à 2041, a été initialement évalué à 3 540 M€ constants hors taxes (valeur décembre 2010).
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 257 -->
 
 #### Calendrier des principales échéances :
 
@@ -10196,7 +9961,6 @@ Le montant de 8,92 M€ initialement inscrit au titre des CPER 2007-2014 compren
 - en région Bretagne, la réhabilitation du plateau des Capucins à Brest pour 4,5 M€ (emprise rachetée par la commune) ;
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - en région Lorraine, la réhabilitation de friches militaires via l'établissement public foncier de Lorraine pour un coût initial de 1,7 M€.
 
@@ -10213,7 +9977,6 @@ Au global, les CPER 2007-2014 sont désormais programmés à 8,80 M€.
 Le montant inscrit au titre de la génération de CPER 2015-2020 concerne un contrat en région Champagne Ardennes signé le 28 août 2015 qui porte sur la rénovation du Fort de Charlemont à Givet. Cette opération devrait être achevée et payée en totalité en 2020.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 259 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -10240,7 +10003,6 @@ Le montant inscrit au titre de la génération de CPER 2015-2020 concerne un con
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10284,7 +10046,6 @@ La dotation budgétaire consacrée en 2021 à l’action n°04 « Politique imm
 L’opération stratégique « Fonctionnement et activités spécifiques » (OS FAS) comprend plusieurs opérations budgétaires (OB) dont le « Logement familial » et les « Locations d’infrastructures ». Elle intègre également les crédits de fonctionnement du service d’infrastructure de la défense (SID) regroupés en huit OB : « Mobilité du personnel »,
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 261 -->
 
 « Communications et relations publiques », « Déplacements et transport », « Fonctionnement courant », « Formation et instruction », « Prestations intellectuelles », « Soutien courant des structures » et « Soutien des matériels ».
 
@@ -10317,7 +10078,6 @@ Son montant est en augmentation par rapport à 2020 (72,6 M€ en AE et en CP e
 Les crédits de fonctionnement du service d’infrastructure de la défense (SID) prévus au PLF 2021 s’élèvent à 13,4 M€ en autorisation d’engagement et crédits de paiement, en augmentation de 6,3 % par rapport au PLF 2020. La dotation de l’année 2021 découle des orientations stratégiques du service, évoquées supra, et s’inscrit dans les premières orientations de la feuille de route SID 2025. Elle concerne essentiellement les OB « Formation et instruction », « Soutien des matériels communs » et « Déplacement et transport ».
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -10351,7 +10111,6 @@ L’opération budgétaire « Soutenir les familles » est dotée de 100,02 M�
 Elle financera, à 90%, la réservation, l’acquisition et la rénovation de logements familiaux, afin de proposer aux ressortissants du ministère, notamment aux familles les plus modestes, des solutions de logement attractives, tout particulièrement dans les zones de fortes tensions locatives (Île-de-France, outre-mer). La ministre des armées a décidé d’intensifier l’effort accordé au logement familial dans le cadre d’un plan d’accompagnement des familles et d’amélioration des conditions de vie des militaires adopté à l’été 2017, dont le volet « infrastructure » prévoit une augmentation nette de l’offre de logement en métropole (+660 unités) et la construction de nouveaux logements domaniaux outre-mer, notamment à Mayotte (24 unités) et en Guyane (65 unités) d’ici à l’année 2023.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 263 -->
 
 L’opération budgétaire « Soutenir les familles » financera également des investissements ayant vocation à moderniser les infrastructures d’action sociale du ministère, constituées d’établissements sociaux et médico-sociaux gérés par l'institution de gestion sociale des armées (IGESA).
 
@@ -10390,7 +10149,6 @@ L’opération budgétaire « Autres investissements d’adaptation de capacit�
 Les recettes extrabudgétaires attendues en 2021 viendront financer la maintenance lourde des infrastructures et les réservations de logements familiaux, ainsi que la réduction de l’empreinte énergétique du ministère.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p264-t164 pages=264 -->
 - **Titre** : SYNTHÈSE ACTION 4
@@ -10439,7 +10197,6 @@ Les recettes extrabudgétaires attendues en 2021 viendront financer la maintenan
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 265 -->
 
 ### ACTION 0,8 %
 
@@ -10488,7 +10245,6 @@ Les principales mesures prévues en 2021 sont :
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -10533,7 +10289,6 @@ Les crédits couvrent la TMA de l’application ALPHA gérant la dématérialisa
 La dotation de ce domaine métier couvre le déploiement du projet ARCHIPEL (gestion de l’archivage électronique pérenne) ainsi que la contribution du ministère à la brique logicielle interministérielle VITAM et au déploiement du projet CLADE (gestion de bibliothèques électroniques).
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 267 -->
 
 ### Contrôle des exportations : 3,28 M€ en AE, 2,32 M€ en CP
 
@@ -10568,7 +10323,6 @@ Le budget couvre notamment des évolutions du système d’information SIM@T (sy
 Ces activités regroupent pour l’essentiel des opérations qui sont en phase de maintenance annuelle ou des projets dont le besoin de financement 2021 n’évolue pas de manière significative depuis la LFI 2020. Elles n’appellent pas de commentaires particuliers.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p268-t164 pages=268 -->
 - **Titre** : SYNTHÈSE ACTION 5
@@ -10601,7 +10355,6 @@ Ces activités regroupent pour l’essentiel des opérations qui sont en phase d
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 269 -->
 
 ### ACTION 0,7 %
 
@@ -10647,7 +10400,6 @@ Les crédits de cette sous-action sont dédiés :
 - à l'équipement et aux activités de formation du centre militaire de formation professionnelle (CMFP) implanté à Fontenay-le-Comte.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -10685,7 +10437,6 @@ La dotation de l’OB « Accompagnement de la reconversion » s’élève à 29,
 Ces crédits sont également dédiés à l’accompagnement vers l’emploi des conjoints dans le cadre du « volet conjoints » du plan famille : financement de prestations d’accompagnement, contribution au financement de formation et remboursement de validation des acquis de l'expérience.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 271 -->
 
 La dotation de l’OB « Soutien du dispositif de reconversion » est de 1,77 M€ en AE et de 1,42 M€ en CP, en augmentation de 0,39 M€ en AE et de 0,04 M€ par rapport au PLF 2020.
 
@@ -10722,7 +10473,6 @@ La dotation 2021 est fixée à 112,35 M€ en AE et 113,35 M€ en CP. L’éc
 La répartition interne de la ressource tient compte du transfert de l’activité « garde d’enfants » (réservation de berceaux) vers l’IGeSA dans le cadre du COP 2020-2024 qui lie l’institution au ministère des armées. La subvention versée à IGESA augmente en 2021 de 6,9 M€ au titre de l’allocation complémentaire qui lui permettra de prendre en charge la nouvelle mission de « réservation de berceaux .
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -10767,7 +10517,6 @@ La ressource allouée sur l’OS FAS en 2021 connaît des variations en AE et en
 - l’agrégat « Formation et instruction » (-0,84 M€).
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 273 -->
 
 L’OB « Formation et instruction » (13,04 M€) est en diminution de -0,85 M€ (6 %) par rapport au PLF 2020 (13,89 M€). Cette opération couvre les actions de formation statutaire initiale et continue du personnel civil du ministère, dont la validation des acquis de l’expérience, le droit individuel à la formation, les périodes de professionnalisation, les bilans de compétences, les formations liées au handicap à charge de l’employeur et hors FIPHFP, les préparations aux concours et examens professionnels et les formations des membres des comités d’hygiène, de sécurité et des conditions de travail. Ces crédits permettent de financer également l’apprentissage.
 
@@ -10804,7 +10553,6 @@ Subvention aux associations (0,29 M€ en AE et 1,28 M€ en CP) :
 Le ministère apporte un soutien financier à 26 associations œuvrant dans le domaine social et militaire. Le décalage de 1 M€ en AE est lié à l’engagement pluriannuel réalisé en 2020 au titre du renouvellement des conventions pluriannuelles d’objectifs (CPO) 2020-2022 contractées avec diverses associations.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Participation à la protection sociale complémentaire (PSC) (7,43 M€) :
 
@@ -10852,7 +10600,6 @@ A ces crédits budgétaires, s’ajoutent des ressources extrabudgétaires prove
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 275 -->
 
 <!-- tableau id=p275-t164 pages=275 -->
 - **Titre** : SYNTHÈSE ACTION 6
@@ -10898,7 +10645,6 @@ A ces crédits budgétaires, s’ajoutent des ressources extrabudgétaires prove
 Cette action finance la politique culturelle qui consiste à conserver et à rendre accessible au plus grand nombre un riche patrimoine qui illustre les enjeux passés, présents et à venir de l’institution militaire et dont l’importance place le ministère des Armées au rang de deuxième acteur culturel de l’État. Elle contribue ainsi au renforcement du lien armées-nation. Le budget qu’elle mobilise est principalement consacré au soutien des musées d’histoire militaire et du service historique de la défense (SHD). Il finance également des actions récurrentes de promotion du patrimoine culturel militaire à travers différents vecteurs, notamment l'édition d'ouvrages et de revues, la production et la diffusion de documentaires audiovisuels, l’organisation d’expositions et de colloques ou, encore, le soutien à la recherche historique
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p276-t202 pages=276 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10941,7 +10687,6 @@ Elles concernent :
 - la mise en place d’un schéma directeur immobilier de stockage des archives du SHD ;
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 277 -->
 
 - la poursuite du développement de systèmes de gestion et d’information des archives et des bibliothèques (Archipel pour les archives, CLADE pour les bibliothèques).
 
@@ -10980,7 +10725,6 @@ Les crédits de l’OB « patrimoine et actions culturelles » (1,06 M€ en AE 
 Aucun fonds de concours, attributions de produits attendus ou ressources extrabudgétaires n’est prévu au PLF 2021.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -11040,7 +10784,6 @@ Les crédits de l’OS FAS, soit 3,42 M€ en AE et en CP, sont en baisse de 0,7
 Les crédits de l’OB « patrimoine et actions culturelles » (3,06 M€ en AE et en CP) représentent 90% de la dotation de la sous-action. Les crédits dévolus aux activités « cœur de métier » sont en baisse de 20% en AE et 17% en CP par rapport au PLF 2020. La rationalisation des dépenses liées à l’entretien patrimonial (dépoussiérage, reconditionnement et restaurations) rend possible cet effort.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 279 -->
 
 Les crédits positionnés sur les autres OB (0,35 M€ en AE et CP) financent la formation scientifique et technique du personnel, les déplacements temporaires, le fonctionnement courant et les gratifications versées aux stagiaires. La hausse de 0,05 M€, soit +17%, finance les déplacements occasionnés par le projet Archipel et son déploiement.
 
@@ -11076,7 +10819,6 @@ Les crédits positionnés sur les autres OB (0,35 M€ en AE et CP) financent la
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 0,2 %
 
@@ -11120,7 +10862,6 @@ Les crédits positionnés sur les autres OB (0,35 M€ en AE et CP) financent la
 - la mise en œuvre d’un nouveau plan de stationnement, qui concentre les crédits de la politique immobilière gérés par la direction des patrimoines, de la mémoire et des archives (DPMA) afin de réaliser l’adéquation du parc immobilier aux besoins du ministère, en cédant les emprises devenues inutiles et en adaptant ou en densifiant celles dont la destination est modifiée. Ces crédits sont désormais regroupés dans une opération budgétaire unique intitulée « Restructurer les sites ».
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 281 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -11162,7 +10903,6 @@ Ces aides sont délivrées par le réseau social et payées par l'IGeSA. L’env
 L’OB « Formation et instruction » (0,32 M€ en AE et CP) est destinée au financement de la réorientation au sein du ministère, vers les fonctions publiques, du personnel civil dont l’entité d’emploi est touchée par une mesure de restructuration. Cette dotation, légèrement en hausse (+ 0,02 M€) par rapport à 2020 est en lien avec l’augmentation du nombre d’agents concernés par les mesures d’organisation et d’adaptation dans le cadre du chantier de l’organisation centrale ministérielle.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits de l’OB « Frais de gestion pour prestation administrative » (0,1 M€ en AE et CP), destinés au remboursement des frais de gestion liés à l’indemnisation du chômage des personnels civils restructurés, confiée depuis le 1er octobre 2011 à Pôle Emploi, sont liés au nombre d’allocataires.
 
@@ -11189,7 +10929,6 @@ Les restructurations pour la période 2014-2019, induites par le Livre blanc de 
 L’opération stratégique (OS) « Infrastructure de défense » comprend les crédits destinés à financer la réalisation du plan de stationnement des forces issu des réformes de 2008 (REORG1) et de la LPM 2014 - 2019 (REORG 2). Ces crédits sont regroupés dans une opération budgétaire intitulée « Restructurer les sites ».
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 283 -->
 
 <!-- tableau id=p283-t114 pages=283 -->
 | Niveau | Description | Prévisions de crédits 2021 › AE HTF | Prévisions de crédits 2021 › AE affectées sur TF | Prévisions de crédits 2021 › Total AE | Prévisions de crédits 2021 › CP |
@@ -11208,7 +10947,6 @@ Les dépenses préalables à la cession des emprises libérées (dépollution, b
 Le montant des crédits de gardiennage des sites libérés à la suite des évolutions du plan de stationnement s’élève à 4 M€ et demeure inchangé par rapport au PLF 2020.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p284-t178 pages=284 -->
 - **Titre** : SYNTHÈSE ACTION 10
@@ -11257,7 +10995,6 @@ Le montant des crédits de gardiennage des sites libérés à la suite des évol
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 285 -->
 
 ### ACTION 1,6 %
 
@@ -11310,7 +11047,6 @@ Comme en PLF 2020, la principale mesure de l’année est liée à la poursuite 
 Dans ce contexte, 0,29 M€ sont aussi transférés au programme 146 au titre des crédits métiers de la direction générale pour l’armement (DGA), portant l’ensemble des transferts à 28,95 M€ en AE/CP.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -11353,7 +11089,6 @@ Cette OB regroupe également les dépenses liées aux déplacements professionne
 L’OB « Soutien cœur de métier des organismes extérieurs de la DRH-MD » (0,63 M€ en AE et CP) regroupe les crédits de soutien des centres ministériels de gestion (CMG), du centre de formation de la Défense (CFD) et du centre expert des ressources humaines du personnel civil (CERH-PC), organismes extérieurs de la DRH-MD.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 287 -->
 
 L’OB « Communication et relations publiques » (2 M€ en AE et CP) englobe les crédits relatifs aux frais de communication, de documentation et de relations publiques (réceptions, organisations de séminaires, travaux d’impression, abonnements à des journaux et revues spécialisées) du secrétariat général pour l’administration. L’ensemble des autres crédits ont été transférés au programme 178.
 
@@ -11386,7 +11121,6 @@ L’OB « Documentation » (1,32 M€) permet à la DICoD de s’abonner à d
 L’OB « Compensatrice SNCF » (56,4 M€ en AE et CP) retrace les crédits relatifs à l’indemnité compensatrice SNCF des gendarmes ainsi que celle relative à l’ensemble des personnels militaires relevant des grands employeurs rattachés fonctionnellement au programme 212.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’OB « Subventions et transferts » (74,5 M€ en AE et 74,9 M€ en CP) retrace les crédits relatifs aux subventions versées aux opérateurs SHOM, ECPAD et CEA ainsi que les crédits finançant des études et projets environnementaux qui ne peuvent pas être rattachés à l’action 4.
 
@@ -11432,7 +11166,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études 
 L’OB « Subvention » retrace la subvention versée à l’IRSN. Dans le cadre de la réglementation en vigueur et compte tenu de son obligation d’atteindre les objectifs de sûreté concernant ses activités et installations nucléaires de Défense, le ministère participe financièrement à l’appui technique de l’IRSN au DSND en lui versant une subvention (4,1 M€, stable par rapport au PAP 2020).
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 289 -->
 
 L’OB « Études du DSND » (0,4 M€) retrace les crédits attribués au recours par le DSND à des experts indépendants, pour répondre à des besoins spécifiques en matière d’expertise.
 
@@ -11496,7 +11229,6 @@ L’OB « Études du DSND » (0,4 M€) retrace les crédits attribués au re
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 2,8 %
 
@@ -11545,7 +11277,6 @@ L’OB « Études du DSND » (0,4 M€) retrace les crédits attribués au re
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 291 -->
 
 ### ACTION 0,3 %
 
@@ -11594,7 +11325,6 @@ L’OB « Études du DSND » (0,4 M€) retrace les crédits attribués au re
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 6,3 %
 
@@ -11643,7 +11373,6 @@ L’OB « Études du DSND » (0,4 M€) retrace les crédits attribués au re
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 293 -->
 
 ### ACTION 11,2 %
 
@@ -11692,7 +11421,6 @@ L’OB « Études du DSND » (0,4 M€) retrace les crédits attribués au re
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 12,2 %
 
@@ -11746,7 +11474,6 @@ Les montants T2 de l’action 58-06 - Fonction santé du PLF 2020 étaient erron
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 295 -->
 
 ### ACTION 2,2 %
 
@@ -11794,7 +11521,6 @@ Les montants T2 de l’action 58-06 - Fonction santé du PLF 2020 étaient erron
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 0,2 %
 
@@ -11843,7 +11569,6 @@ Les montants T2 de l’action 58-06 - Fonction santé du PLF 2020 étaient erron
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 297 -->
 
 ### ACTION 1,8 %
 
@@ -11892,7 +11617,6 @@ Les montants T2 de l’action 58-06 - Fonction santé du PLF 2020 étaient erron
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 0,2 %
 
@@ -11941,7 +11665,6 @@ Les montants T2 de l’action 58-06 - Fonction santé du PLF 2020 étaient erron
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 299 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -11980,7 +11703,6 @@ Les montants T2 de l’action 58-06 - Fonction santé du PLF 2020 étaient erron
 Les subventions pour charges de service public (SCSP) connaissent peu d'évolution par rapport à l'an dernier (le montant de la subvention pour charges de service public de l'ECPAD en LFI 2020 était en effet de 18,9 M€ et non de 14,6 M€ comme indiqué dans le PAP par erreur). La correction de cet écart relativise donc la hausse de SCSP constatée entre la LFI 2020 et le PLF 2021. En revanche, la baisse importante du niveau des dotations en fonds propres s'explique principalement par les moindres besoins au titre du cadencement des grands travaux des musées (musée de l'air et de l'espace et musée national de la marine).
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -12021,7 +11743,6 @@ La légère hausse du plafond d'emplois est principalement imputable à l'ECPAD 
 Le schéma d'emplois du programme est positif à hauteur de 9 postes qui concernent l'ECPAD (+7 ETP), le musée national de la marine (+3), et le musée de l'air et de l'espace (-1 ETP).
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2021 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 301 -->
 
 ## OPÉRATEURS
 
@@ -12062,7 +11783,6 @@ Le schéma pluriannuel de stratégie immobilière 2015-2018 a été approuvé en
 L’année 2021 marquera une nouvelle étape pour l’établissement avec notamment la mise en œuvre du futur COP qui fixera les grandes orientations des prochaines années et également le lancement des projets du nouveau SPSI.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p302-t150 pages=302 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -12110,7 +11830,6 @@ La différence du montant de DFP dans le tableau "autorisations budgétaires" s'
 Après une déflation de 2 ETPT en 2020 pour atteindre un plafond d’emplois à 250 ETPT, la trajectoire des effectifs une hausse de 7 ETPT est souhaitée pour atteindre 257 ETPT. Cette augmentation est liée au coeur de métier de l’établissement. En tant que service d’archives du ministère dans le domaine de l’audiovisuel, l’ECPAD est le porteur de la plateforme ImagesDéfense. Dans le cadre de la montée en puissance de ce nouvel outil, des recrutements apparaissent nécessaires tant sur la partie métier que sur le volet technique (technicien vidéo, technicien informatique, enrichissement documentaire).
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2021 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 303 -->
 
 ### MUSÉE DE L'AIR ET DE L'ESPACE
 
@@ -12146,7 +11865,6 @@ Afin de pouvoir débuter le programme de rénovation des Halls A et B, le musée
 Le montant de la subvention pour charges de service public (SCSP) versée par l’Etat finance les dépenses de personnel et de fonctionnement courant. En 2021, le SCSP intègre également le versement par le musée de la cotisation au titre de son adhésion à l’action sociale interministérielle.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2021 -->
 
 En 2021, la dotation en fonds propres contribue à la création du centre de conservation et de restauration (réserves grand format) et à l’installation de la médiathèque grand public. Elle vise également à couvrir les dépenses liées à l’investissement courant, la gestion des collections et en matière de sécurité et protection.
 
@@ -12185,7 +11903,6 @@ Le plafond d'emploi sera abaissé à 100 ETPT en 2021.
 Issu en 1905 de la fusion du Musée de l’artillerie et du Musée historique de l’armée, le Musée de l’armée est un établissement public à caractère administratif (EPA) placé sous la tutelle du ministère des Armées. Il est implanté au sein de l’Hôtel national des Invalides et ses réserves sont situées sur le plateau de Satory, près de Versailles. Centré sur l'histoire de l'armée terrestre française et européenne, il présente celle-ci en cinq départements - le département ancien, le département moderne, le département des deux guerres mondiales, le département artillerie et l’Historial Charles de Gaulle - qui abritent de très importantes collections d’armures, armes anciennes, pièces d‘artillerie, uniformes, peintures, sculptures, figurines historiques et estampes. Il gère la cathédrale Saint-Louis et l’église du Dôme, où se situe, notamment, le tombeau de Napoléon 1er. Doté de l’appellation « Musée de France », il est le plus grand musée d’histoire militaire en France et le deuxième musée militaire dans le monde. Afin de toujours mieux répondre aux attentes des publics français et étranger, le musée a lancé depuis plus d’une dizaine d’années un vaste programme de rénovation baptisé ATHENA.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2021 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 305 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -12225,7 +11942,6 @@ Le niveau du fonds de roulement de l'établissement au 31/12/2019 est de 10 081 
 Le niveau du fonds de roulement au 31/12/2020 est prévu à 4 989 641 €.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -12260,7 +11976,6 @@ Le contrat d’objectifs et de performance (COP) 2016-2021 du musée a été sig
 Le musée national de la marine est engagé dans la rénovation du Palais de Chaillot. Après le curage, le chantier est rentré dans la phase des travaux de gros œuvre. Le musée est également en pleine réflexion sur les sujets relevant de la muséographie mais également de sa transformation numérique.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2021 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 307 -->
 
 <!-- tableau id=p307-t150 pages=307 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -12308,7 +12023,6 @@ Le niveau de fonds de roulement de l'établissement au 31/12/2020 est prévu à 
 Le musée national de la marine se caractérise par une vacance d’emplois liée à un défaut d’attractivité tant sur le plan géographique (poste localisé à Dugny pour la conservation et la Défense le temps de la rénovation), que financier.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2021 -->
 
 Stabilisé à 107 ETPT en 2020, le plafond d’emplois du musée national de la marine progresserait de 3 ETPT en 2021 pour atteindre 110 ETPT sous plafond. Cette hausse correspond au recrutement d’emplois générateurs de ressources propres (développement du public, mécénat, locations d'espaces, suivi des délégations de service public).
 
@@ -12353,7 +12067,6 @@ L’activité du Shom se décline selon cinq axes stratégiques du nouveau COP. 
 Le Shom continue d’apporter son assistance à la Direction Générale de l’Armement (DGA) et à l’État-major des Armées dans la conduite du programme d’armement GEODE4D qui développe le nouveau système d’information en environnement géophysique (SIEG) des armées. Le développement d’une version rénovée du système opérationnel d’analyse et de prévision (SOAP-4) est lancée dans le cadre d’une procédure initiée en 2020. Ce système permet de fournir aux forces des prévisions océanographiques temps réel et des produits expertisés d’intérêt pour la conduite des opérations 7j/7.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2021 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 309 -->
 
 Le Shom assiste en outre la DGA et l’EMA pour la conduite de la phase de préparation du programme d’armement CHOF (Capacité Hydrographique et Océanographique Future) dédié au renouvellement des capacités d’acquisition de données hydro-océanographiques. Le programme, lancé à la suite du comité ministériel des investissements du 23 mai 2019, prévoit notamment la réalisation d’expérimentations visant à finaliser les choix d’architecture de la future capacité.
 
@@ -12387,7 +12100,6 @@ Enfin, pour satisfaire ses besoins d’acquisition de connaissances en soutien d
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2021 -->
 
 La SCSP du SHOM connaît une légère augmentation sur la période 2020/2023: +0,3 M€ en 2021, +0,5 M€ en 2022, +0,3 M€ en 2023. Au vu du montant de la SCSP annuelle de l’établissement (42,5 M€ en 2020), cette hausse reste contenue (+0,7 % en 2021) et correspond au financement de la hausse du coût des facteurs.
 
@@ -12422,7 +12134,6 @@ Les effectifs restent stables (505 ETPT). La hausse de 3 ETPT en 2020 a permis d
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Équipement des forces Programme n° 146 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -12453,7 +12164,6 @@ L’action « Préparation et conduite des opérations d’armement » a pour 
 En intégrant un rattrapage dû à l’impact de la crise sanitaire du 1er semestre 2020, les principales livraisons attendues dans le domaine conventionnel se déclinent selon ses quatre systèmes de forces. Pour le système «  Commandement et Maîtrise de l’Information », elles concernent le troisième et dernier satellite MUSIS, la constellation CERES, 1 775 équipements pour les communications numérisées tactiques et de théâtre (CONTACT), l’intégration de 50 de ces équipements CONTACT sur les véhicules terrestres en dotation hors SCORPION (Programme d’Intégration Contact - PIC), 221 nouveau kits de numérisation pour les systèmes d’information terrestres (SI TERRE), le déploiement du réseau IP de force aéronavale (RIFAN) sur 28 bâtiments, 66 stations Hautes Fréquence MELCHIOR VS2, 30 modules projetables du système d’information des armées (SIA), la modernisation de la téléphonie d’usage général
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Équipement des forces Programme n° 146 313 -->
 
 (SYMPHONIE), 2 centres de contrôle local d’aérodrome (CLA), 2 radars «moyenne et basse altitude 3D » (M/BA 3D), un radar rénové « haute et moyenne altitude » (HMA), un radar HMA 3D transportable, 2 radars tactiques 3D GM 200, un radar fixe d’approche, 10 véhicules aériens SDT.
 
@@ -12486,7 +12196,6 @@ Enfin, pour le système « Protection et sauvegarde », il s’agit de la comm
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12532,7 +12241,6 @@ Le calcul des sous indicateurs de progression dans la réalisation prend en comp
 Le taux de réalisation des livraisons valorisées donne le rapport entre le montant total des livraisons valorisées réalisées et le montant total des livraisons valorisées prévues en construction du PLF. Le calcul du taux de réalisation est le rapport entre un numérateur et un dénominateur symétrique qui sont calculés ainsi : le numérateur est le réalisé des livraisons valorisées prévues au dénominateur, le dénominateur correspond aux livraisons valorisées prévues au PAP N en N et en N -1 si elles n’ont pas été totalement réalisées en N -1. Par construction, le taux de réalisation des livraisons valorisées peut atteindre 100 %.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 315 -->
 
 L’assiette de calcul prenant en compte des jalons spécifiques à chaque année, une moindre performance en N-1 ne préjuge pas de la performance des années suivantes.
 
@@ -12581,7 +12289,6 @@ Mode de calcul : L’indicateur cumule le nombre des opérations d’armement l
 Le taux de réalisation n’est pas plafonné à 100 %. En effet, si des opérations d’armement supplémentaires sont lancées dans les mêmes conditions, elles peuvent être prises en compte dans le réalisé de cet indicateur.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -12637,7 +12344,6 @@ L’objectif a été ramené à 9 M€ et 0,1% en 2019 : cet objectif est maint
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 317 -->
 
 Précisions méthodologiques
 
@@ -12654,7 +12360,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5% maximu
 La maîtrise de l’évolution des devis repose sur une démarche qualité certifiée et reconnue. Les devis des principales opérations d’armement sont suivis individuellement chaque année, définis pour chacun des phases d’avancement et représentatifs des données physiques et calendaires. Les évolutions de devis traduisent des variations de coûts induites par des problèmes techniques ou industriels, des modifications de cadences de livraison ou du périmètre technique.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12753,10 +12458,8 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 321 -->
 
 <!-- tableau id=p321-t136 pages=321-323 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -12851,10 +12554,8 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 323 -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -13005,10 +12706,8 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 329 -->
 
 <!-- tableau id=p329-t136 pages=329-333 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -13157,10 +12856,8 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 333 -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p334-t226 pages=334 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -13178,7 +12875,6 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 335 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -13277,10 +12973,8 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 337 -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p338-t140 pages=338 -->
 - **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
@@ -13298,7 +12992,6 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 339 -->
 
 <!-- tableau id=p339-t474 pages=339 -->
 | TBF2 OS | AEANE fin 2020 | AE affectées 2021 | Total AE | Engagement 2021 |
@@ -13323,7 +13016,6 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -13359,7 +13051,6 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 341 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -13417,7 +13108,6 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -13477,7 +13167,6 @@ M51
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 343 -->
 
 Dans sa logique incrémentale, le programme M51 prévoit que les lots livrés fassent l’objet d’évolutions pour disposer de missiles dans différentes versions M51.2 et M51.3, après la livraison des lots M51.1.
 
@@ -13532,7 +13221,6 @@ Le programme « Adaptation M51 des SNLE » consiste à adapter les sous-marins l
 - l'adaptation au M51 du centre d'entraînement des forces sous-marines.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p344-t147 pages=344 -->
 - **Titre** : II - CIBLE
@@ -13599,7 +13287,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 345 -->
 
 <!-- tableau id=p345-t126 pages=345 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -13661,7 +13348,6 @@ Opérations
 ASMPA RMV
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p346-t128 pages=346 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -13707,7 +13393,6 @@ La sous-action couvre l’acquisition et le maintien en condition opérationnell
 Les travaux comprennent notamment la réalisation du laser mégajoule (LMJ), des installations radiographiques et hydrodynamiques franco-britanniques (programme TEUTATES) et l’acquisition de supercalculateurs.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 347 -->
 
 II - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -13763,7 +13448,6 @@ Cette sous-action regroupe les travaux et opérations visant à :
 - maintenir sur le long terme la capacité nationale de dissuasion.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Elle comprend notamment :
 
@@ -13823,7 +13507,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 349 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -13881,7 +13564,6 @@ Les principaux engagements prévus en 2021 couvrent :
 - la poursuite des travaux de préparation du missile ASN4G ;
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - des travaux d’infrastructure dédiée à la composante aéroportée ;
 
@@ -13933,7 +13615,6 @@ Pour les têtes nucléaires M51 et ASMPA, les travaux sont réalisés sous maît
 Pour les transports spéciaux, les travaux sont réalisés sous maîtrise d’œuvre des fournisseurs des véhicules, dont Engie Solutions (ex-INEO Défense).
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 351 -->
 
 III - ASPECTS FINANCIERS
 
@@ -13995,7 +13676,6 @@ Pour cela elle recouvre :
 - la réalisation d’expertise en matière de techniques ou des systèmes proliférants et la participation aux travaux des organisations internationales.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - les dépenses d’infrastructure liées au programme d’ensemble HERMES, concernant les sites dédiés aux transmissions stratégiques.
 
@@ -14057,7 +13737,6 @@ IV - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 353 -->
 
 Les principaux engagements prévus en 2021 couvrent :
 
@@ -14120,7 +13799,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p354-t140 pages=354 -->
 - **Titre** : 4.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -14178,7 +13856,6 @@ Les engagements prévus en 2021 couvrent la fin des travaux d’ingénierie et d
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 355 -->
 
 <!-- tableau id=p355-t140 pages=355 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€]
@@ -14226,7 +13903,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’opération ARTEMIS vise à doter le ministère des armées d’une infostructure (socle technique) sécurisée et souveraine, adaptée aux besoins de défense, au profit de l’ensemble des applications de traitement massif de données (big data) et d’intelligence artificielle (IA) du ministère.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Après des travaux de préparation (phases 1 et 2) conduits au titre des études amont, l'opération ARTEMIS (phase 3) prévoit l'industrialisation de l'infostructure et le développement d’applications métier ainsi que le soutien initial associé.
 
@@ -14290,7 +13966,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 357 -->
 
 Les principaux engagements prévus en 2021 pour la partie « socle » ARTEMIS couvrent la commande d’un premier incrément du socle d’infostructure ARTEMIS industrialisé et le soutien associé.
 
@@ -14327,7 +14002,6 @@ SCCOA 4 phase 1 comprend :
 La phase 2 de SCCOA 4 vise à pérenniser et à faire évoluer les capacités du système de systèmes SCCOA et permettra de maintenir les capacités opérationnelles actuelles avec quelques améliorations  : homogénéisation des planchers de détection sur l’ensemble de la France, nouveaux radars basse altitude PPS disposant d’une détection 3D, renforcement de la sécurité informatique et mise en place de passerelles multi-niveaux sécurisées.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 SCCOA 4 phase 2 comprend, en complément des étapes précédentes :
 
@@ -14387,7 +14061,6 @@ II – CIBLE
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 359 -->
 
 <!-- tableau id=p359-t161 pages=359 -->
 - **Titre** : Étape 4 phase 2
@@ -14454,7 +14127,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La livraison du radar HMA 3D (haute et moyenne altitude) de Lyon est prévue en 2021 à la suite de retards industriels, dont la résolution est rallongée du fait de la crise sanitaire COVID-19.
 
@@ -14489,7 +14161,6 @@ V - ASPECTS FINANCIERS
 La différence entre les affectations présentées dans les tableau 5.1 et 5.2 résulte de la prise en compte des fonds de concours et des attributions de produits attendus, décrits ci-dessous.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 361 -->
 
 <!-- tableau id=p361-t140 pages=361 -->
 - **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
@@ -14542,7 +14213,6 @@ Au titre des autres opérations, les principaux engagements pour 2021 couvrent l
 [^1]: [1] Système radio sol-air
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -14585,7 +14255,6 @@ III – ASPECTS INDUSTRIELS ET COMMERCIAUX
 Dans cette sous action interviennent la plupart des industriels français du domaine des SIC terre : Thales SIX GTS, Airbus DS (ex CASSIDIAN), Safran Electronics & Defence, Cap Gemini, Miccavionics Defense Systems, BULL SAS (groupe ATOS) et NEXTER Systems.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 363 -->
 
 IV – CALENDRIER – DATES CLÉS – ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -14658,7 +14327,6 @@ Les principaux engagements prévus en 2021 couvrent notamment :
 - la commande de nouveaux kits de numérisation.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -14716,7 +14384,6 @@ GEODE 4D
 Une approche incrémentale a été mise en place pour optimiser le calendrier de développement et de déploiement progressif des différents composants du 1er niveau de capacité GHOM dont la livraison complète était initialement prévue en 2019.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 365 -->
 
 V - ASPECTS FINANCIERS
 
@@ -14764,7 +14431,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 En complément des systèmes du domaine « commander et conduire » identifiés par ailleurs, cette sous-action comprend les systèmes de commandement et de conduite des opérations interarmées ou d’armées et les outils de simulation ou d’entraînement liés à ces systèmes. Les principaux programmes ou opérations d’armements financés au titre de la sous-action comprennent :
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 CERBERE (centres d’entraînement représentatifs des espaces de bataille et de restitution des engagements)
 
@@ -14832,7 +14498,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 367 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -14885,7 +14550,6 @@ La première phase du programme SIA, en privilégiant le recours à des système
 - développer un socle technique commun interarmées (STC IA) rassemblant les applications logicielles communes et sur lequel viennent s’implanter les applications métier ;
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - développer des fonctions métier « commandement-contrôle (C2) et obtention des effets », « renseignement » et « logistique » ;
 
@@ -14942,7 +14606,6 @@ Opérations
 Modules projetables
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 369 -->
 
 V - ASPECTS FINANCIERS
 
@@ -14997,7 +14660,6 @@ Les principaux engagements prévus en 2021 couvrent notamment :
 - des prestations de MCO/MCS de SIA v1.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -15057,7 +14719,6 @@ Opérations
 CYBER (MTLID)
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 371 -->
 
 <!-- tableau id=p371-t140 pages=371 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -15117,7 +14778,6 @@ Les principaux engagements prévus en 2021 couvrent notamment :
 - le lancement des premiers travaux d’un nouvel incrément du PEM CYBER.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -15162,7 +14822,6 @@ L’opération GESA (gestion des éléments secrets des armées), en cours de pr
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 373 -->
 
 La cible de l’opération GESA sera définie au lancement de la réalisation.
 
@@ -15227,7 +14886,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p374-t140 pages=374 -->
 - **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -15276,7 +14934,6 @@ Les principaux engagements prévus en 2021 couvrent notamment la poursuite de l
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 375 -->
 
 ### Sous-action
 
@@ -15323,7 +14980,6 @@ Le maître d’œuvre industriel du système CONTACT est Thales SIX GTS France (
 Les marchés prévus pour l’opération « CONTACT intégration véhicules » lancée en réalisation sont passés auprès de chaque maître d’œuvre industriel porteur (ARQUUS, NEXTER et GME ARQUUS/NEXTER) associé à THALES.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -15386,7 +15042,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 377 -->
 
 <!-- tableau id=p377-t140 pages=377 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15432,7 +15087,6 @@ Le programme DESCARTES doit fournir aux armées les services de télécommunicat
 - les besoins spécifiques d’échanges intersites pour le contrôle aérien militaire, offrant des fonctions de transport de la téléphonie et de l’interphonie entre les sites au profit du programme SCCOA ainsi que l’interconnexion avec d’autres réseaux, notamment ceux de la DGAC et de SATCOM SYRACUSE.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le programme d’infrastructure DESCARTES comprend les travaux à réaliser afin de permettre l’installation des nouveaux équipements prévus dans le cadre du programme d’armement DESCARTES. En fonction des sites, le périmètre physique de l’opération relève de l’adaptation des capacités techniques ou de la réalisation de nouvelles infrastructures.
 
@@ -15494,7 +15148,6 @@ DESCARTES
 L’échéancier commandes-livraisons de l’étape 2 sera défini lors du lancement en réalisation.
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 379 -->
 
 V - ASPECTS FINANCIERS
 
@@ -15550,7 +15203,6 @@ Les principaux engagements du programme « Infrastructure DESCARTES » prévus
 - la poursuite des travaux d’adaptation nécessaires au bon déploiement du réseau DESCARTES.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -15606,7 +15258,6 @@ s
 CERES
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 381 -->
 
 Le décalage du lancement des satellites est dû à des difficultés industrielles de développement.
 
@@ -15669,7 +15320,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2021 couvrent notamment les travaux nécessaires pour la campagne de tir et les essais de qualification en orbite.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -15698,7 +15348,6 @@ SYRACUSE IV  est le programme successeur de SYRACUSE III. Il vise à renouveler 
 Le maintien en condition opérationnelle des moyens SATCOM comprend le maintien à poste des satellites en orbite sur lesquels la France a acquis des ressources et le maintien en condition opérationnelle de l’ensemble des systèmes et équipements acquis dans le cadre des opérations décrites ci-dessus.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 383 -->
 
 #### Divers PEM
 
@@ -15743,7 +15392,6 @@ Le segment spatial est réalisé par Thales Alenia Space et Airbus Defence and S
 Les segments sols seront réalisés selon une démarche incrémentale. Le premier incrément est réalisé par Thales Six GTS et Airbus Defence and Space. L’organisation industrielle des incréments ultérieurs sera précisée lors de leur lancement.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -15804,7 +15452,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 385 -->
 
 <!-- tableau id=p385-t126 pages=385 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -15861,7 +15508,6 @@ Les principaux engagements prévus en 2021 couvrent notamment :
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -15898,7 +15544,6 @@ Le programme IRIS a été lancé en phase de préparation en 2019.
 Les autres opérations couvrent notamment l’ensemble des activités connexes au domaine de l’observation satellitaire, telles le MCO du segment utilisateur HELIOS et celui du segment sol optique (SSO).
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 387 -->
 
 <!-- tableau id=p387-t147 pages=387 -->
 - **Titre** : II – CIBLE
@@ -15973,7 +15618,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p388-t154 pages=388 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16015,7 +15659,6 @@ Les principaux engagements prévus en 2021 couvrent principalement :
 - Pour IRIS : les travaux de développement de certains sous-ensembles critiques.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 389 -->
 
 ### Sous-action
 
@@ -16056,7 +15699,6 @@ Le calendrier du programme sera défini à son lancement en réalisation.
 L’échéancier du programme sera défini à son lancement en réalisation.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V - ASPECTS FINANCIERS
 
@@ -16102,7 +15744,6 @@ L’opération OMEGA [opération de modernisation des équipements GNSS (global 
 Cette autonomie confèrera une souveraineté européenne à la fonction PNT (position, navigation, temps) dans un cadre militaire.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 391 -->
 
 II – CIBLE
 
@@ -16160,7 +15801,6 @@ V - ASPECTS FINANCIERS
 5.3 – Tableau des engagements et des paiements (en M€)
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -16203,7 +15843,6 @@ Le programme RADIO HF FUTURE vise à poursuivre les travaux dans le domaine des 
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 393 -->
 
 La cible de l’opération RADIO HF FUTURE sera définie au lancement de la réalisation.
 
@@ -16268,7 +15907,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p394-t126 pages=394 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16322,7 +15960,6 @@ La charge utile doit permettre de recueillir du renseignement d’origine élect
 Chaque système ALSR est composé d’un vecteur aérien et d’un segment sol.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 395 -->
 
 <!-- tableau id=p395-t161 pages=395 -->
 - **Titre** : II – CIBLE
@@ -16390,7 +16027,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p396-t126 pages=396 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -16450,7 +16086,6 @@ Opérations
 CUGE
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 397 -->
 
 <!-- tableau id=p397-t140 pages=397 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -16499,7 +16134,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Cette sous-action regroupe les programmes de drones permettant de conduire des opérations dans un contexte interarmées et interallié, répondant aux besoins des armées en termes de renseignement, de surveillance et de reconnaissance tout temps, de jour comme de nuit, d’identification et de télécommunications.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les opérations de cette sous-action sont :
 
@@ -16556,7 +16190,6 @@ L’acquisition de drones MALE Reaper est réalisée selon la procédure FMS (Fo
 Les aspects industriels et commerciaux de l’opération MALE EUROPEEN seront connus au lancement de la réalisation.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 399 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16617,7 +16250,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p400-t140 pages=400 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -16666,7 +16298,6 @@ Les avions de guet embarqué (AGE) Hawkeye sont des avions de type E-2C acquis e
 L’opération de mise à niveau comprend essentiellement l’intégration de l’IFF NG (mode 5/S), la rénovation du dispositif de détection passive (ESM) et la mise en conformité des simulateurs de vol et tactique. Pour la part avionique, les travaux portent sur les seules obsolescences et évolutions de réglementations OACI.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 401 -->
 
 #### HAWKEYE remplacement E-2C par E-2D
 
@@ -16719,7 +16350,6 @@ niveau
 Les échéanciers de l’opération HAWKEYE remplacement E-2C par E-2D seront établis lors du lancement de sa réalisation.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V – ASPECTS FINANCIERS
 
@@ -16775,7 +16405,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’opération ROEM stratégique vise à doter les armées d’une composante fixe et déplaçable de renseignement d’origine électromagnétique de niveau stratégique. Elle modernise les systèmes de commandement et d’exploitation du
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 403 -->
 
 ROEM stratégique, la capacité de localisation et d’interception des émissions électromagnétiques stratégiques au profit de l’ensemble des armées et de la direction du renseignement militaire (DRM).
 
@@ -16836,7 +16465,6 @@ Le décalage de fin de livraison de la composantes PARADOS est lié aux délais 
 Le décalage de fin de livraison de la composante CLOVIS est lié à un décalage de la commande et à l’impact de la crise sanitaire.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V - ASPECTS FINANCIERS
 
@@ -16889,7 +16517,6 @@ Les principaux engagements prévus en 2021 couvrent pour le ROEM stratégique :
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 405 -->
 
 ### Sous-action
 
@@ -16941,7 +16568,6 @@ L'activité vise au remplacement de ces appareils, en prenant en considération 
 La cible de l‘opération SDCA REMPLACEMENT sera définie au lancement de la réalisation.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -16996,7 +16622,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 407 -->
 
 <!-- tableau id=p407-t140 pages=407 -->
 - **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17048,7 +16673,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Cette sous-action regroupe les autres opérations et programmes permettant de conduire des opérations dans un contexte interarmées et interallié, répondant aux besoins des armées en termes de renseignement, de surveillance et de reconnaissance tout temps, de jour comme de nuit, d’identification et de télécommunications.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les opérations de cette sous-action sont :
 
@@ -17103,7 +16727,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 409 -->
 
 V - ASPECTS FINANCIERS
 
@@ -17154,7 +16777,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2021 couvrent notamment pour Réno SAIM des travaux complémentaires de SSI et d’interface.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 21,2 %
 
@@ -17207,7 +16829,6 @@ Les principaux engagements prévus en 2021 couvrent notamment pour Réno SAIM de
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 411 -->
 
 <!-- tableau id=p411-t150 pages=411 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17250,7 +16871,6 @@ L’objectif de ce programme est de réaliser, sur la base aérienne d’Orléan
 Le programme est découpé en étapes.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’étape 1, en phase de réalisation, couvre les travaux de construction :
 
@@ -17324,7 +16944,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 413 -->
 
 Les échéanciers de commandes et de livraisons de l’étape 2 du programme d’infrastructure A400M seront établis lors du lancement de sa réalisation.
 
@@ -17366,7 +16985,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les principaux engagements prévus en 2021 couvrent principalement :
 
@@ -17405,7 +17023,6 @@ Des travaux d’adaptation de la flotte sont prévus dans le but principal d’h
 L’opération EPC a pour objet l’acquisition d’ensembles de parachutage du combattant en cohérence avec le retrait progressif des actuels EPI (ensembles de parachutage individuels). Elle couvre le besoin exprimé par l’armée de terre et l’armée de l’air. L’EPC améliore les performances de largage, la sécurité des personnes et l’ergonomie.
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 415 -->
 
 <!-- tableau id=p415-t147 pages=415 -->
 - **Titre** : II – CIBLE
@@ -17477,7 +17094,6 @@ Opérations Évènements Références
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V - ASPECTS FINANCIERS
 
@@ -17536,7 +17152,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 417 -->
 
 Les principaux engagements prévus en 2021 couvrent :
 
@@ -17582,7 +17197,6 @@ Ces deux gammes de véhicules auront chacune une version sanitaire.
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’opération VLTP étape 1 est dédiée au VLTP NP version commandement / liaison.
 
@@ -17651,7 +17265,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 419 -->
 
 Les principaux engagements 2021 couvrent la commande d’éléments du soutien et la mise à hauteur au standard final des premiers véhicules de série.
 
@@ -17705,7 +17318,6 @@ Opérations
 HIL
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p420-t126 pages=420 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -17759,7 +17371,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements 2021 couvrent le développement et l’acquisition de 30 hélicoptères HIL.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 421 -->
 
 ### Sous-action
 
@@ -17815,7 +17426,6 @@ COUGAR : Rénovation
 L’évolution de la date de livraison du dernier appareil rénové résulte de travaux d’optimisation du potentiel de vol disponible ayant conduit au report de l’entrée en chantier des derniers appareils, par ailleurs des problèmes de qualité majeurs ayant été rencontrés auparavant (fin 2013 et début 2014), les contrôles ont été renforcés, enfin des travaux supplémentaires ont été nécessaires, ce qui a impacté le calendrier de livraison.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p422-t140 pages=422 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -17875,7 +17485,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le NH90 CAÏMAN est un hélicoptère bi turbines de la classe des 11 tonnes avec un système d’armes intégré et des commandes de vol électriques, réalisé en coopération européenne et destiné au renouvellement des flottes de transport tactique et de lutte anti-sous-marine pour la France, l’Allemagne, l’Italie, les Pays-Bas et la Belgique, qui ont depuis été rejoints par la Finlande, la Suède, la Norvège, l’Espagne, la Nouvelle Zélande et l’Australie.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 423 -->
 
 Il se décline en deux versions principales, le NFH (NATO Frigate Helicopter) et le TTH (Tactical Transport Helicopter) :
 
@@ -17937,7 +17546,6 @@ NH90
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V – ASPECTS FINANCIERS
 
@@ -17999,7 +17607,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Cette sous-action regroupe les autres opérations permettant d’assurer la mobilité des forces, en complément de celles présentées dans les autres sous actions. Elle comprend les opérations suivantes :
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 425 -->
 
 Divers PEM
 
@@ -18058,7 +17665,6 @@ III - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les principaux engagements 2021 couvrent au titre des autres opérations d’armement:
 
@@ -18119,7 +17725,6 @@ Ce calendrier concerne la commande des huit CARACAL décidée dans le cadre du p
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 427 -->
 
 V – ASPECTS FINANCIERS
 
@@ -18182,7 +17787,6 @@ Les performances opérationnelles principales sont :
 - une protection par cabine blindée pour une partie du parc de porteurs logistiques et de dépanneurs ;
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - la prédisposition aux systèmes de positionnement et de commandement militaires ;
 
@@ -18253,7 +17857,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 429 -->
 
 <!-- tableau id=p429-t126 pages=429 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18306,7 +17909,6 @@ L’opération MENTOR est segmentée en deux étapes :
 - l’étape 2 couvre le remplacement des SR-20 de Salon de Provence et des GROB-120 de Cognac utilisés pour la phase élémentaire.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour les autres opérations :
 
@@ -18375,7 +17977,6 @@ Opérations
 FOMEDEC Pilatus
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 431 -->
 
 Les échéanciers de commandes et de livraisons de l’opération MENTOR étape 1 seront définis lors de son lancement en réalisation.
 
@@ -18427,7 +18028,6 @@ Les principaux engagements prévus en 2021 couvrent notamment :
 - pour l’opération « MENTOR étape 1 » : la commande de la réalisation.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -18476,7 +18076,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 L’industriel retenu pour la réalisation des MRTT est Airbus Defence and Space. Les avions sont réalisés à partir d’A330-200 assemblés par Airbus à Toulouse. Leur transformation en MRTT est réalisée par Airbus Defence and Space en Espagne. Le projet fait également intervenir Thales Avionics pour la conception et la réalisation du système avionique ainsi que Rolls Royce pour la fourniture des moteurs.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 433 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -18539,7 +18138,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p434-t126 pages=434 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18591,7 +18189,6 @@ Ces bâtiments sont désignés BRF - bâtiments ravitailleurs de force.
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 435 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -18668,7 +18265,6 @@ Les principaux engagements prévus en 2021 couvrent la commande :
 - des prestations d’expertises et d’essais ainsi que des prestations de l’OCCAR.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 30,9 %
 
@@ -18721,7 +18317,6 @@ Les principaux engagements prévus en 2021 couvrent la commande :
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 437 -->
 
 <!-- tableau id=p437-t150 pages=437 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -18781,7 +18376,6 @@ Opérations
 MDCN
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p438-t126 pages=438 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -18839,7 +18433,6 @@ Les principaux engagements prévus en 2021 sont relatifs à l’acquisition des 
 ### NOM DES OPÉRATIONS D’INVESTISSEMENT : RAFALE, RETROFIT RAFALE F1-F3, RAFALE F3-R, RAFALE F4, INFRA ACCUEIL RAFALE, DIVERS PEM (INTÉGRATION MÉTÉOR)
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 439 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -18880,7 +18473,6 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 Les travaux relatifs au standard F3-R et F4 ont été confiés aux industriels déjà en charge des standards précédents : Dassault Aviation, MBDA, SAFRAN et Thales.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -18939,7 +18531,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 441 -->
 
 <!-- tableau id=p441-t126 pages=441 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -18995,7 +18586,6 @@ Les principaux engagements 2021 concernent essentiellement :
 - pour les AOA : des travaux d’évolution au profit de la simulation, de la préparation de mission et des moyens d’essais, des travaux de maintien en condition opérationnelle des avions en service (analyse des faits techniques complexes, améliorations complémentaires suite au retour d’expérience, etc.) et des hausses économiques.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -19044,7 +18634,6 @@ Le CAESAR est un canon de 155mm automoteur à roues, d’une portée de 40 km.
 Lance-roquettes unitaire (LRU), clos depuis 2014, dernière description présentée au RAP 2018
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 443 -->
 
 <!-- tableau id=p443-t140 pages=443 -->
 - **Titre** : II – CIBLE
@@ -19111,7 +18700,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V - ASPECTS FINANCIERS
 
@@ -19170,7 +18758,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 445 -->
 
 Les principaux engagements prévus en 2021 couvrent :
 
@@ -19211,7 +18798,6 @@ II – CIBLE
 Les études en cours vont permettre de quantifier et d’échelonner les besoins pour garantir une première capacité opérationnelle en 2040.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -19262,7 +18848,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2021 couvrent le lancement des premières activités de définition, de dimensionnement et de développement du programme de démonstration.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 447 -->
 
 ### Sous-action
 
@@ -19310,7 +18895,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La société Naval Group est le maître d’œuvre d’ensemble de l’opération de maintien des capacités du porte-avions Charles de Gaulle.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### Porte-Avions NG ;
 
@@ -19388,7 +18972,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 449 -->
 
 Pour l’opération de maintien des capacités du PA CDG, les principaux engagements prévus en 2021 couvrent :
 
@@ -19421,7 +19004,6 @@ Le VBCI est un véhicule blindé à 8 roues motrices se déclinant en deux versi
 - véhicule poste de commandement (VPC) : destiné à assurer l'accueil, le transport et la protection des moyens de commandement de ces mêmes unités d'infanterie, mais également des unités dotées de chars Leclerc.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le VCI est équipé d’une tourelle moyen calibre de 25mm et d’une mitrailleuse de 7,62mm. Il peut embarquer, outre le pilote et le radio/tireur, un groupe de combat de neuf hommes équipés FELIN.
 
@@ -19484,7 +19066,6 @@ s
 VBCI
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 451 -->
 
 V – ASPECTS FINANCIERS
 
@@ -19540,7 +19121,6 @@ Le TIGRE est un hélicoptère de combat pouvant assurer la lutte de jour comme d
 Le programme prend en compte la réalisation d’hélicoptères en version HAP et HAD puis la transformation progressive en un parc homogène de HAD.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le stade d’élaboration du programme « TIGRE Standard 3 » a été lancé en mai 2018. Ce programme constitue la rénovation à mi-vie du système d’armes TIGRE.
 
@@ -19601,7 +19181,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 453 -->
 
 <!-- tableau id=p453-t133 pages=453 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -19650,7 +19229,6 @@ La maîtrise d’œuvre d’ensemble du système d’armes dont notamment l’in
 La définition de la torpille F21 est réalisée en coopération entre Naval Group, Thales et Atlas ElektroniK.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -19716,7 +19294,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2021 couvrent la commande de 15 torpilles ainsi que des hausses économiques.
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 455 -->
 
 ### Sous-action
 
@@ -19755,7 +19332,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre industrielle est confiée à la société MBDA. La société Thales est un équipementier majeur de l’opération.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -19827,7 +19403,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 457 -->
 
 Les engagements prévus en 2021 couvrent principalement la commande des kits munitions pour la transformation de 45 missiles MM40 Block 3 en MM40 Block 3c.
 
@@ -19872,7 +19447,6 @@ L’arrangement cadre (MoU), signé par les ministres de la défense des républ
 Le marché de réalisation est porté par le groupement industriel franco-italien Naval Group-Orrizonte.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### Infra FREMM
 
@@ -19943,7 +19517,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 459 -->
 
 <!-- tableau id=p459-t114 pages=459 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -20000,7 +19573,6 @@ Le programme d’infrastructure ASB consiste à adapter les infrastructures port
 - phase 2 : adaptation progressive de Toulon comme port base et port d’entretien courant pour l’ensemble des sous-marins de la série et capacité d’entretien courant à Brest ;
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - phase 3 : acquisition de la capacité d’entretien majeur à Toulon intégrant la refonte et l’adaptation de l’INBS MISSIESSY.
 
@@ -20050,7 +19622,6 @@ Opérations
 SNA BARRACUDA
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 461 -->
 
 <!-- tableau id=p461-t126 pages=461 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -20115,7 +19686,6 @@ Pour l’opération SNA Barracuda, les engagements prévus en 2021 couvrent pri
 - les travaux sous la maîtrise d’ouvrage déléguée au CEA.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour l’opération accueil et soutien Barracuda, les engagements prévus en 2021 couvrent principalement :
 
@@ -20170,7 +19740,6 @@ Cette sous-action comprend également au titre des autres opérations :
 - le développement et l’acquisition de munitions et de moyens de guerre électronique de nouvelle génération ;
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 463 -->
 
 - l’acquisition de bouées acoustiques et de munitions de contre-mesures anti-sous-marine ;
 
@@ -20240,7 +19809,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p464-t140 pages=464 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -20297,7 +19865,6 @@ Les principaux engagements prévus en 2021 couvrent :
 - la commande de jumelles de vision nocturnes et de pointeurs-désignateurs-illuminateurs laser.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 465 -->
 
 ### Sous-action
 
@@ -20338,7 +19905,6 @@ L'objectif de ce programme est, dans cette première étape, de réaliser les in
 La phase de réalisation du programme a été lancée en 2015 (ensemble 1).
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p466-t147 pages=466 -->
 - **Titre** : II - CIBLE
@@ -20390,7 +19956,6 @@ Opérations
 SCORPION
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 467 -->
 
 <!-- tableau id=p467-t114 pages=467 -->
 | INFRA SCORPION | Lancement du stade de réalisation de l’ensemble 1 | 2015 | Juin 2015 |
@@ -20454,7 +20019,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p468-t126 pages=468 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -20507,7 +20071,6 @@ Cette sous-action regroupe les opérations liées aux Mirage 2000.
 Le programme Mirage 2000D Rénovation à mi-vie vise à prolonger une partie de la flotte de Mirage 2000D pour tenir les contrats opérationnels jusqu’à l’horizon 2035. Cela permettra à cet avion spécialisé en mission air-sol de continuer à participer aux missions de gestion de crise. La LPM 2019-2025 prévoit la rénovation de 55 Mirage 2000D (sur 70 en service actuellement). Elle couvre le traitement des obsolescences majeures, l'intégration du missile air-air infrarouge MICA, la capacité canon air-sol et la mise à hauteur des simulateurs Mirage 2000D.
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 469 -->
 
 Les autres opérations de la sous-action comprennent le suivi en service des Mirage 2000 et des équipements mis en œuvre par ces avions. La sous-action comprend également les activités visant à garantir la navigabilité des aéronefs et l’acquisition ou l’adaptation de moyens et matériels associés (armements, équipements de mission, simulateurs, moyens de restitution, équipements spéciaux pour le personnel navigant).
 
@@ -20572,7 +20135,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p470-t126 pages=470 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -20634,7 +20196,6 @@ Ils seront déclinés en 3 versions :
 - petits véhicules aérolargables de type fardier et leurs remorques.
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 471 -->
 
 #### FLF Rénovation :
 
@@ -20688,7 +20249,6 @@ La maîtrise d’œuvre industrielle est assurée par la société Naval Group.
 Les principaux industriels concernés sont Naval Group et TechnicAtome.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -20754,7 +20314,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 473 -->
 
 <!-- tableau id=p473-t126 pages=473 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -20817,7 +20376,6 @@ Les principaux engagements prévus en 2021 couvrent :
 - les hausses économiques.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p474-t138 pages=474 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
@@ -20859,7 +20417,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier de livraison de l’opération MGCS sera précisé au lancement en réalisation.
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 475 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -20905,7 +20462,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Cette sous-action décrit l’opération MAST-F participant à maintenir la capacité des forces à opérer en milieu hostile :
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### MAST-F
 
@@ -20973,7 +20529,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 477 -->
 
 Les principaux engagements 2021 couvrent des prestations d’expertises et d’essais.
 
@@ -21020,7 +20575,6 @@ SLAMF
 L’échéancier de l’opération SLAMF sera établi lors du lancement de la réalisation.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V – ASPECTS FINANCIERS
 
@@ -21072,7 +20626,6 @@ Cette sous-action décrit l’opération ATL2 Rénovation participant à mainten
 L’ATL2 est un avion assurant essentiellement les missions de patrouille maritime. Sa rénovation permet de traiter les obsolescences critiques du système de combat. Elle couvre également la restauration des performances des sous-systèmes calculateur tactique, visualisation tactique, acoustique, radar, IFF et électro-optique afin de faire face à l’évolution du contexte (déplacement des zones d’évolution de la haute mer aux zones littorales défavorables à la détection acoustique) et de la menace (prolifération de sous-marins classiques performants et discrets).
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 479 -->
 
 Par ailleurs, la mise aux normes OACI (organisation de l’aviation civile internationale) des aéronefs est en cours de déploiement.
 
@@ -21142,7 +20695,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p480-t126 pages=480 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -21191,7 +20743,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel est MBDA.
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 481 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -21266,7 +20817,6 @@ Les principaux engagements prévus en 2021 couvrent principalement :
 - le paiement des hausses économiques.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -21328,7 +20878,6 @@ Opérations
 FTI
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 483 -->
 
 V - ASPECTS FINANCIERS
 
@@ -21393,7 +20942,6 @@ Les principaux engagements prévus en 2021 couvrent :
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p484-t161 pages=484 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D'ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
@@ -21438,7 +20986,6 @@ Les principaux engagements prévus en 2021 couvrent :
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 485 -->
 
 ### Sous-action
 
@@ -21502,7 +21049,6 @@ Opérations
 SECOIA
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V - ASPECTS FINANCIERS
 
@@ -21555,7 +21101,6 @@ L’activité « patrouilleur futur » prévoit le remplacement de la composante
 - des bâtiments de soutien et d’assistance outremer (BSAOM, ex-B2M) permettant d’assurer le maintien de la capacité des navires déployés outre-mer, commandés en 2013 et en 2016. Ces bâtiments de 1 500 tonnes de déplacement environ ont une longueur de 60 mètres, et une vitesse maximale d’environ 13 nœuds. Ils offrent une capacité d’accueil de 40 personnes extensible à 60 maximum ;
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 487 -->
 
 - des patrouilleurs Antilles Guyane, PAG (exPLG), acquis en 2014 pour être déployés dans la zone économique exclusive (ZEE) guyanaise afin d’assurer les missions de l’action de l’État en mer (police des pêches, lutte contre les trafics illicites et sauvegarde des personnes), de souveraineté et de protection des intérêts nationaux dans la ZEE et afin de contribuer à la protection du centre spatial guyanais et à la sécurité des tirs. Ces bâtiments ont une longueur de l’ordre de 60 mètres et une vitesse maximale d’environ 21 nœuds. Par ailleurs, hors du périmètre du programme « patrouilleur futur », un 3e PAG a été commandé fin 2017 sur les autres opérations d’armement. Ce PAG équipe Fort de France en remplacement d’un P400 et a été livré en octobre 2019 ;
 
@@ -21600,7 +21145,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p488-t114 pages=488 -->
 | Patrouilleur futur (Patrouilleurs outre-mer) | Notification du marché | 2019 | Décembre 2019 |
@@ -21662,7 +21206,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 489 -->
 
 Les principaux engagements prévus en 2021 couvrent principalement pour l’opération « patrouilleur futur » (patrouilleur outre-mer, POM) l’acquisition des matériels mobiles d’armement et des équipements.
 
@@ -21707,7 +21250,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre industrielle est confiée à la société MBDA France. Les équipementiers majeurs sont les sociétés THALES LAS pour l’autodirecteur électromagnétique, le GIE ADSIM (SAFRAN ED/MBDA France) pour l’autodirecteur infrarouge, Roxel France pour le propulseur et SAFRAN ED pour la centrale inertielle.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### MIDE :
 
@@ -21765,7 +21307,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 491 -->
 
 <!-- tableau id=p491-t126 pages=491 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21823,7 +21364,6 @@ Elle est structurée en incréments, chacun constituant une opération d’armem
 L’activité AVSIMAR comprend en outre l’opération simplifiée SURMAR, en cours de réalisation, de transformation des Falcon 50 en avions de surveillance maritime.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p492-t161 pages=492 -->
 - **Titre** : II – CIBLE
@@ -21880,7 +21420,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 493 -->
 
 <!-- tableau id=p493-t126 pages=493 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21930,7 +21469,6 @@ Les bâtiments issus du programme BSAH sont désignés BSAM - bâtiment de souti
 Le programme CHOF prévoit le renouvellement des capacités hydrographiques et océanographiques en service. Il contribue à la fois aux fonctions stratégiques de la défense, à l’hydrographie générale et à l’action de l’État en mer.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Au titre des autres opérations, la sous-action comprend également l’acquisition de petits bâtiments divers pour la marine nationale (instruction, servitude, etc.).
 
@@ -21985,7 +21523,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 495 -->
 
 <!-- tableau id=p495-t126 pages=495 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -22034,7 +21571,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 La famille de systèmes sol-air futurs a pour vocation d’assurer l’autodéfense des bâtiments de la marine nationale (SAAM), la défense anti-aérienne du corps de bataille et la défense des bases aériennes (sol-air moyenne portée – terrestre - SAMP-T).
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### FSAF
 
@@ -22081,7 +21617,6 @@ Les munitions sont communes avec le système PAAMS équipant les frégates de d�
 Le programme ASTER 30 Block 1 NT, lancé à l’initiative de la France et intégré à l’OCCAr en 2015, est confié au GIE Eurosam formé par Thales et MBDA (France et Italie). Un accord bilatéral de coopération pour le développement du système ASTER 30 Block 1 NT a été signé avec l’Italie en juin 2016. Un accord trilatéral de coopération pour le développement de la rénovation pyrotechnique des missiles ASTER a été signé avec l’Italie et le Royaume-Uni en juillet 2016.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 497 -->
 
 Le développement de la composante radar du SAMP-T NG, lancé fin 2019, a été confié à Thales. Les aspects industriels des autres composantes de l’opération SAMP-T NG seront précisés au lancement de la réalisation.
 
@@ -22147,7 +21682,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p498-t126 pages=498 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -22205,7 +21739,6 @@ Cette opération a pour objet d’assurer la relève du système d’armes MISTR
 Cette rénovation permet d’accroître l’efficacité du missile face aux cibles équipées de contre-mesures infrarouges et aux cibles de petite taille et faiblement rayonnantes.
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 499 -->
 
 #### CICB
 
@@ -22259,7 +21792,6 @@ Opérations
 RMV Mistral
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 V - ASPECTS FINANCIERS
 
@@ -22320,7 +21852,6 @@ Les principaux engagements prévus en 2021 couvrent :
 - l’acquisition d’équipements de détection, de protection et de décontamination NRBC.
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 501 -->
 
 ### Sous-action
 
@@ -22373,7 +21904,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p502-t140 pages=502 -->
 - **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -22425,7 +21955,6 @@ Les principaux engagements prévus en 2021 couvrent, au titre des autres opérat
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 503 -->
 
 <!-- tableau id=p503-t154 pages=503 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€)
@@ -22466,7 +21995,6 @@ Les principaux engagements prévus en 2021 couvrent, au titre des autres opérat
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -22511,7 +22039,6 @@ L’OS « dépenses hors dotation budgétaire » (DHDB) recouvre les dépense
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 505 -->
 
 ### Pour l’OS AOP
 
@@ -22560,7 +22087,6 @@ L’OS DHDB est stable par rapport au PLF 2020 et permet de garantir le maintien
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p506-t150 pages=506 -->
 - **Titre** : TABLEAU DES ENGAGEMENTS ET DES PAIEMENTS (EN M€)
@@ -22607,7 +22133,6 @@ La sous-action est composée de huit activités principales :
 - l’environnement des programmes d’armement : ces opérations sont destinées à assurer le soutien de divers organismes dans leurs activités au profit de la DGA (véhicules et équipements spécifiques de la gendarmerie de l’armement, moyens des postes permanents à l’étranger et des services extérieurs, coopérations OTAN) ;
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 507 -->
 
 - la maintenance lourde des infrastructures des moyens opérationnels de la DGA ;
 
@@ -22648,7 +22173,6 @@ En 2021, DGA Maîtrise NRBC fournira l’assistance à maîtrise d’ouvrage et 
 En 2021, DGA Techniques aéronautiques réalisera des prestations techniques liées aux programmes d’armement, notamment la poursuite de la mise en service des capacités d’aérolargage et d’aérotransport en A400M, les essais de qualification du nouveau  système de mise à terre des chuteurs opérationnels (SMTCOPS), des expertises et essais de vulnérabilité aux agressions électromagnétiques (notamment sur programmes SCORPION, Rénovation ASMPA,
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 TIGRE Std3 et SCCOA) ainsi que des prestations destinées à la prolongation de la durée de vie du RAFALE et au suivi en fatigue des flottes en service.
 
@@ -22693,7 +22217,6 @@ III - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 509 -->
 
 <!-- tableau id=p509-t126 pages=509 -->
 - **Titre** : 3.2 - Tableau des engagements et des paiements (en M€)
@@ -22755,7 +22278,6 @@ Les principaux engagements prévus en 2021 couvrent :
 - les plates-formes de simulation des systèmes d’armes notamment pour DGA maîtrise de l’information, DGA techniques navales, DGA techniques terrestres et DGA essais en vol et le référentiel d’interopérabilité à DGA maîtrise de l’information.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 0,0 %
 
@@ -22801,7 +22323,6 @@ Les besoins du SGDSN portent sur l’acquisition de produits de sécurité de h
 L’ANSSI (agence nationale de sécurité des systèmes d’information) intervient dans le co-pilotage des projets et désigne un officier de programme pour l’interministériel.
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 511 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

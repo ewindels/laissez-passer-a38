@@ -40,7 +40,6 @@ Sénateurs
 (1) Cette commission est composée de : M. Claude Raynal, président ; M. Jean-François Husson, rapporteur général ; MM. Éric Bocquet, Emmanuel Capus, Bernard Delcros, Vincent Éblé, Charles Guené, Mme Christine Lavarde, MM. Dominique de Legge, Albéric de Montgolfier, Didier Rambaud, Jean-Claude Requier, Mmes Sophie Taillé-Polian, Sylvie Vermeillet, vice-présidents ; MM. Jérôme Bascher, Rémi Féraud, Marc Laménie, Stéphane Sautarel, secrétaires ; MM. Jean-Michel Arnaud, Arnaud Bazin, Mme Nadine Bellurot, MM. Christian Bilhac, Jean-Baptiste Blanc, Mme Isabelle Briquet, MM. Michel Canévet, Vincent Capo-Canellas, Thierry Cozic, Vincent Delahaye, Philippe Dominati, Mme Frédérique Espagnac, MM. Éric Jeansannetas, Patrice Joly, Roger Karoutchi, Christian Klinger, Antoine Lefèvre, Gérard Longuet, Victorin Lurel, Hervé Maurey, Sébastien Meurant, Jean-Marie Mizzon, Claude Nougein, Mme Vanina Paoli-Gagin, MM. Paul Toussaint Parigi, Georges Patient, Jean-François Rapin, Teva Rohfritsch, Pascal Savoldelli, Vincent Segouin, Jean Pierre Vogel.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -65,7 +64,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - SECONDE PARTIE LES PRINCIPALES RECOMMANDATIONS DES RAPPORTEURS POUR MIEUX DÉFENDRE LES INTÉRÊTS DES ÉPARGNANTS I. PROTÉGER LES ÉPARGNANTS EN LEUR SERVANT UNE MEILLEURE PERFORMANCE — p. 62
@@ -94,7 +92,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -111,7 +108,6 @@ Le marché de l’épargne français se caractérise, en premier lieu, par un ta
 Le marché français a pour particularité un encours moyen par fonds plus faible que celui constaté dans des pays européens de taille similaire (168 millions d’euros en France en 2018, contre 312 millions d’euros en Allemagne, 467 millions d’euros au Royaume-Uni ou encore 889 millions d’euros aux Pays-Bas). Cette structuration conduit à des économies d’échelle plus limitées, ce qui renchérit les frais supportés par les épargnants pour leurs investissements.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Enfin, les épargnants français demeurent très attachés à la culture du conseil pour gérer leur épargne. La première conséquence de cette caractéristique du marché français est le faible développement de la gestion passive, à savoir l’approche qui a vocation à répliquer un indice, sans chercher à « battre le marché » (gestion active). La deuxième conséquence est une réticence à l’idée de rémunérer l’intermédiaire pour le conseil reçu, par le biais d’honoraires, conduisant à la persistance des rétrocessions. La pratique des rétrocessions consiste à rémunérer le distributeur d’un produit, par exemple un courtier en assurance ou un conseiller en gestion de patrimoine, par le gestionnaire d’un fonds d’investissement en échange de la distribution des parts de son fonds, ce qui rend complexe et peu lisible la tarification pour l’épargnant, et encourage le distributeur à l’orienter vers le produit présentant le plus haut niveau de commissionnement.
 
@@ -128,7 +124,6 @@ En dépit de la crise sanitaire, le marché européen de la gestion de portefeui
 Pour autant, le marché de l’épargne français se distingue aussi par l’application de frais de gestion élevés, qui classe la France dans la moyenne haute du classement européen, en dépit de la tendance baissière observée ces dernières années.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 Comparaison des frais1 des produits d’investissement
 
@@ -145,7 +140,6 @@ En conséquence, la performance offerte aux épargnants se trouve en partie capt
 [^1]: 1 En incluant les frais courants, les frais de souscription et les frais de rachat. 2 Sur le modèle présenté par l’ESMA : 40 % de fonds actions, 30 % de fonds obligations et 30 % de fonds diversifiés.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Rendement net à 10 ans et 30 ans, frais déduits, d’un portefeuille
 
@@ -162,7 +156,6 @@ Dès lors, toute baisse des frais, même de l’ordre de quelques dixièmes de p
 La divergence est encore plus significative si sont comparés les rendements nets des produits en gestion active et des produits en gestion passive.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Performance nette moyenne, frais courants déduits, des fonds actions
 
@@ -181,7 +174,6 @@ Si des progrès ont pu être constatés en matière d’encadrement des frais, s
 La suppression totale des rétrocessions est écartée à court-terme par les rapporteurs. Certes, deux pays européens ont choisi de les supprimer quasiment en totalité, à savoir le Royaume-Uni et les Pays-Bas. Plusieurs arguments plaident en effet pour une évolution de la règlementation : la réduction des conflits d’intérêt inhérents aux rétrocessions et un accroissement de la compétition entre les distributeurs, au bénéfice des épargnants.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Toutefois, deux raisons justifient le maintien, pour le moment, des rétrocessions en France. D’une part, le conseil indépendant s’accompagne de la facturation d’honoraires, un système très peu favorisé par les épargnants français. D’autre part, interdire les rétrocessions dans le cadre des instruments financiers risquerait d’accroître encore davantage les divergences règlementaires entre ces produits et les produits d’assurance. La directive dite DDA1, conserve en effet ces modalités de rémunération pour les acteurs de la distribution d’assurance. Les rapporteurs recommandent donc d’évaluer, au niveau européen, les effets d’une éventuelle interdiction des rétrocessions. Ils préconisent également d’aligner les règles d’encadrement de ces rémunérations entre distributeurs d’assurance et autres intermédiaires financiers afin de réduire les divergences règlementaires pour le conseil non-indépendant.
 
@@ -196,7 +188,6 @@ Facultatives, les commissions de surperformance correspondent concrètement à u
 [^1]: 1 Directive (UE) 2016/97 du Parlement européen et du Conseil du 20 janvier 2016 sur la distribution d’assurances.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 ### cinq ans glissants pour l’ensemble des fonds et quelle que soit la méthode de calcul de la commission de surperformance.
 
@@ -215,7 +206,6 @@ Le dispositif normatif en matière de protection des épargnants s’est étoff�
 [^1]: 1 Directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et modifiant la directive 2002/92/CE et la directive 2011/61/UE.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 B. LES RECOMMANDATIONS : ORIENTER LES ÉPARGNANTS VERS DES
 
@@ -230,7 +220,6 @@ Selon les données transmises par l’AMF à l’issue de ses contrôles, et con
 La structure des coûts pour l’épargnant de la souscription d’un contrat d’assurance vie est particulière complexe. Deux catégories de frais se cumulent : (a) les frais afférents à la gestion du contrat par l’assureur et (b) ceux propres au support d’investissement du contrat, dès lors que des unités de compte (UC) sont souscrites. Dans ce contexte, présenter le coût complet de l’assurance vie à l’épargnant est difficile, un constat partagé par l’Autorité de contrôle prudentiel et de résolution (ACPR) et l’Autorité européenne des assurances et des pensions professionnelles (AEAPP). Un comparateur public des frais moyens d’assurance vie trouverait donc toute son utilité. Cette mission pourrait être confiée à l’ACPR.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 ### AXE N° 3 : DÉVELOPPER ET ADAPTER LES PRODUITS EXISTANTS AUX NOUVELLES CONTRAINTES DU MARCHÉ DE L’ÉPARGNE
 
@@ -247,7 +236,6 @@ Les fonds fiscaux désignent les fonds permettant d’investir dans des sociét�
 Or, en dépit de « clauses anti-abus » introduites en 2014, avec l’imposition de seuils de souscription, certains de ces fonds présentent encore des encours très faibles, ce qui entraine deux difficultés. D’une part, les économies d’échelle sont moins importantes, voire inexistantes, avec par conséquent un impact sur les frais facturés aux investisseurs. D’autre part, les risques sont plus élevés, un encours trop faible ne permettant ni une diversification optimale du portefeuille, ni un ciblage efficace des cibles d’investissement. Pour atteindre une taille critique et offrir des produits plus efficaces aux épargnants, les seuils devraient ainsi être rehaussés, avec, en contrepartie, une hausse temporaire du taux de la réduction d’impôt sur le revenu au titre du dispositif Madelin ou « IR-PME », de 25 % à 30 %.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ### 3. Faire évoluer le modèle de l’assurance vie pour accéder à des contrats plus performants, en garantissant une réelle transférabilité des contrats d’assurance vie (recommandations n° 10 et 11).
 
@@ -264,7 +252,6 @@ Les PER présentent par ailleurs des avantages indéniables pour les épargnants
 [^1]: 1 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 ### 5. Développer un produit d’épargne retraite peu coûteux pour l’épargnant et stimuler la concurrence sur ce segment du marché (recommandation n° 13).
 
@@ -285,7 +272,6 @@ La France a su construire un dispositif de supervision à la fois rigoureux dans
 \2. d’autre part, les règlementations et les outils de supervision sont régulièrement actualisés pour s’adapter aux nouveaux produits : cryptoactifs, investissement participatif, détection des nouvelles formes d’arnaque, constitution d’une « task-force » durant la crise sanitaire.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 B. LES RECOMMANDATIONS : POURSUIVRE LES EFFORTS DANS LE
 
@@ -306,14 +292,12 @@ Le contrôle des conseillers en investissements financiers (CIF) s’appuie sur 
 Dispositif actuellement le plus déployé, la réduction d’impôt sur le revenu « Pinel » vise en particulier à encourager l’investissement dans l’immobilier locatif intermédiaire. Ce type d’investissement n’est pas sans risque, un aspect pourtant encore trop négligé par les épargnants, qui se focalisent sur la dépense fiscale. C’est également un domaine propice aux offres frauduleuses ou qui induisent en erreur l’investisseur sur le rendement net espéré et sur son coût potentiel. Il est donc proposé d’étendre le champ de compétence de l’AMF au contrôle des investissements défiscalisés dans le logement locatif. Pour remplir cette nouvelle mission de supervision, le régulateur s’appuierait sur les outils par exemple développés en matière de contrôle des biens divers ou atypiques : veille publicitaire, établissement d’une liste noire des intermédiaires, blocage des sites frauduleux…
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ### 4. Renforcer l’encadrement des cagnottes en ligne au regard de la lutte contre le blanchiment des capitaux et le financement du terrorisme (recommandation n° 17).
 
 En 2020, près de 630 millions d’euros ont été collectés par le biais du financement participatif, auprès d’1,2 million de personnes. C’est quatre fois plus qu’en 2015, première année de pleine application de la règlementation française dans ce domaine. Pourtant, au gré des ambiguïtés règlementaires et de statut, tous les intermédiaires en investissement participatif ne sont pas soumis aux mêmes exigences au regard de la lutte contre le blanchiment des capitaux et le financement du terrorisme (LBC-FT). Le risque représenté par ces intermédiaires, jugé élevé par le Conseil d’orientation de la LBC-FT, justifie donc une obligation annuelle de reporting auprès de l’ACPR pour l’ensemble des acteurs du financement participatif. Ce dispositif, qui imposerait de nouvelles contraintes à des acteurs de taille parfois très modeste, serait évalué au bout de trois ans.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 # LES PRINCIPALES RECOMMANDATIONS
 
@@ -342,7 +326,6 @@ Axe n° 2 : permettre à l’épargnant de faire un choix plus éclairé
 Recommandation n° 6 : rendre obligatoire le référencement des produits indiciels à bas coût dans tous les produits d’épargne fiscalement avantagés, afin de favoriser leur distribution et la baisse des frais supportés par les épargnants. Niveau d’intervention : Autorité des marchés financiers et Autorité de contrôle prudentiel et de résolution.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Recommandation n° 7 : publier, à échéance régulière, un comparatif des frais moyens d’assurance vie afin d’informer les épargnants sur le « coût complet » de ce produit. Niveau d’intervention : Autorité de contrôle prudentiel et de résolution.
 
@@ -363,7 +346,6 @@ Recommandation n° 12 : poursuivre la migration de l’assurance vie vers les pr
 Recommandation n° 13 : pour stimuler la concurrence sur le marché des plans d’épargne retraite et proposer un produit accessible à tous les épargnants, mettre en place un dispositif public facultatif de plan d’épargne retraite dont le fonctionnement ne reposera que sur la gestion passive. Niveau d’intervention : législatif et règlementaire.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Axe n° 4 : accentuer le contrôle des acteurs du marché de l’épargne
 
@@ -376,7 +358,6 @@ Recommandation n° 16 : étendre le champ d’intervention de l’Autorité des 
 Recommandation n° 17 : soumettre l’ensemble des acteurs du financement participatif à une obligation annuelle de reporting auprès de l’Autorité de contrôle prudentiel et de résolution (ACPR) avec description de la nature des activités, de la gouvernance et de l’organisation. Évaluer après trois ans les apports, les difficultés et les évolutions souhaitables à apporter à ce dispositif de reporting systématique. Niveau d’intervention : Autorité de contrôle prudentiel et de résolution.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 # PREMIÈRE PARTIE
 
@@ -397,7 +378,6 @@ Comparaison européenne du taux d’épargne des ménages en 2019
 Source : commission des finances du Sénat à partir des données disponibles sur Eurostat
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Le taux d’épargne des ménages a atteint 21,4 % en 2020, son plus haut historique depuis la deuxième guerre mondiale. Cette augmentation de 50 % correspond à une « sur-épargne » de 115 milliards d’euros1. Ce sont les dépôts transférables et les placements à vue qui ont le plus bénéficié de ce flux d’épargne, soit des produits dont les rendements sont très faibles voire inexistants.
 
@@ -406,7 +386,6 @@ En période de reprise, mobiliser cette épargne est capital pour l’économie 
 [^1]: 1 Autorité des marchés financiers, « Cartographie 2021 des marchés et des risques » (juillet 2021).
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 I. FACE AU DOUBLE ENJEU DES PRODUITS RISQUÉS ET D’UNE PROTECTION INSUFFISANTE DES ÉPARGNANTS, L’ARSENAL NORMATIF NATIONAL ET EUROPÉEN S’EST ÉTOFFÉ CES DERNIÈRES ANNÉES
 
@@ -427,7 +406,6 @@ Ses causes résident à la fois dans des facteurs structurels, tels que le vieil
 [^1]: 1 Obligation assimilable du Trésor.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Les travaux conduits par les rapporteurs ont donc été motivés par le constat selon lequel la baisse des taux d’intérêt emportait deux conséquences majeures pour les épargnants :
 
@@ -446,7 +424,6 @@ N.B : le SBF 120 est un indice boursier, déterminé à partir des cours du CAC 
 [^1]: 1 Pour une information plus détaillée sur le sujet, le lecteur est par exemple invité à se reporter à la note du Conseil d’analyse économique (CAE), « Taux d’intérêt très bas : symptôme et opportunité », n° 36, décembre 2016.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Par conséquent, la qualité de l’information des épargnants sur ces deux dimensions constitue un nouvel enjeu de la protection des épargnants, enjeu dont se sont emparées les autorités nationales de supervision au cours des dernières années.
 
@@ -463,7 +440,6 @@ Deux corpus normatifs sont à distinguer, selon qu’ils s’appliquent à la fo
 [^1]: 1 La plus récente est la directive 2014/91/UE du Parlement européen et du Conseil du 23 juillet 2014 modifiant la directive 2009/65/CE portant coordination des dispositions législatives, réglementaires et administratives concernant certains organismes de placement collectif en valeurs mobilières (OPCVM), pour ce qui est des fonctions de dépositaire, des politiques de rémunération et des sanctions. 2 Directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et modifiant la directive 2002/92/CE et la directive 2011/61/Union européenne. 3 Directive (UE) 2016/97 du Parlement européen et du Conseil du 20 janvier 2016 sur la distribution d’assurances.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Évolution de la règlementation européenne en matière d’information sur les frais et la performance
 
@@ -474,7 +450,6 @@ Le document d’informations clés (DIC), prévu par le règlement PRIIPS1, cons
 [^1]: 1 Règlement (UE) no 1286/2014 du Parlement européen et du Conseil du 26 novembre 2014 sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Application de la règlementation européenne en matière d’information
 
@@ -499,7 +474,6 @@ Imposé dans le cadre du règlement européen sur les documents d’informations
 [^1]: 1 À savoir des produits qui permettent d’investisseur sur des actifs (actions, obligations, immobilier, etc.), dont la valeur fluctue et que l’investisseur n’achète pas directement. Sont inclus les contrats d’assurance vie en unités de compte. 2 Règlement (UE) no 1286/2014 du Parlement européen et du Conseil du 26 novembre 2014 sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 \5. Combien de temps dois-je le conserver et puis-je retirer de l’argent de façon anticipée ? Indication de la période de détention recommandée et minimale, informations sur les conséquences des retraits anticipés ;
 
@@ -522,7 +496,6 @@ Plus généralement, s’il convient de se féliciter de ces efforts de transpar
 [^1]: 1 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises. 2 Article L. 522-5 du code des assurances. 3 Article L. 132-22 du code des assurances.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Dans une étude d’opinion sur la lisibilité de l’information des frais1 commandée par l’AMF au CSA en mai 2020, la plupart des personnes interrogées ont indiqué qu’elles avaient encore des difficultés à bien comprendre l’impact réel des frais sur le rendement de leurs placements. Pourtant, l’article 24 de la directive MIF 2 avait introduit de nouvelles exigences dans ce domaine pour les produits financiers : « les informations relatives à l’ensemble des coûts et frais, y compris les coûts et frais liés au service d’investissement et à l’instrument financier, qui ne sont pas causés par la survenance d’un risque du marché sous-jacent, sont totalisées afin de permettre au client de saisir le coût total, ainsi que l’effet cumulé sur le retour sur investissement, et, si le client le demande une ventilation par poste est fournie. Le cas échéant, ces informations sont fournies au client régulièrement, au minimum chaque année, pendant la durée de vie de l’investissement. »
 
@@ -539,7 +512,6 @@ Une telle architecture n’existe pas pour les instruments financiers, pour lesq
 [^1]: 1 « La lisibilité de l'information sur les frais liés aux placements financiers. Etude qualitative de CSA pour l'AMF », mai 2020.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Au sein du règlement général de l’AMF1, c’est la section 2 du chapitre V consacré aux conseillers en investissements financiers (CIF) définit les obligations qui s’appliquent aux CIF vis-à-vis de leur clientèle lorsqu’ils fournissent un conseil en investissement : connaissance du client et adéquation de la prestation de conseil à son profil, abstention de tout conseil lorsqu’aucun service ou instrument n’est adéquat et formalisation du conseil d’investissement dans une déclaration d’adéquation écrite.
 
@@ -556,7 +528,6 @@ Deux régulateurs sont compétents pour la supervision du marché de l’épargn
 [^1]: 1 Règlement général de l’Autorité des marchés financiers en vigueur au 23 septembre 2021. 2 Données transmises dans le cadre d’une conférence de presse organisée le 17 septembre 2019 par l’Autorité des marchés financiers, l’Autorité de contrôle prudentiel et de résolution et le Parquet du tribunal de grande instance de Paris. Ce chiffre provient d’une évaluation de la direction des enquêtes de l’AMF après une enquête menée sur 10 sites internet non autorisés.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 a) Un programme annuel de contrôle
 
@@ -571,7 +542,6 @@ C’est également dans le cadre de la loi Sapin II que la publicité par voie �
 [^1]: 1 Loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique. 2 Article L. 621-13-5 du code monétaire et financier. 3 Il s’agit des produits définis à l’article L. 533-12-7 du code monétaire et financier. Ce sont des produits non admis aux négociations sur un marché règlementé, relevant de l’une des catégories de contrats définies par le règlement général de l’AMF et présentant l’une des caractéristiques suivantes : un risque maximal inconnu au moment de la souscription, un risque de perte supérieur au montant de l’apport financier initial, un risque de perte par rapport aux éventuels avantages correspondants non raisonnablement compréhensible au regard de la nature particulière du contrat financier proposé. 4 Foreign Exchange, marché non régulé sur lequel s’échangent les monnaies du monde entier.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 En parallèle, l’AMF et l’ACPR publient et actualisent très régulièrement des listes blanches et des listes noires d’intermédiaires, que ce soit pour les biens divers, pour les cryptoactifs ou encore pour les produits interdits à la commercialisation en France (options binaires, CFD [contracts for difference1] les plus risqués, dont les CFD sur cryptoactifs, etc.). Ces listes sont complétées de tableaux recensant les alertes en matière d’usurpation d’identité. En 2020, ce sont plus de 1 000 noms de sites ou entités douteux proposant des crédits, livrets, paiements et assurances qui ont été ajoutés par l’ACPR. Ils complètent ainsi les 1 000 noms précédemment inscrits par l’ACPR et l’AMF au titre de leur coopération sur la détection de plateformes proposant des produits interdits à la commercialisation en France. Au total, fin 2020, 560 usurpations d’identité ont été relevées et plus de 2 400 noms de sites ou d’acteurs frauduleux ou douteux sont recensés sur les listes noires, soit deux fois plus qu’en 20192.
 
@@ -586,7 +556,6 @@ La loi Pacte4 a par exemple étendu le pouvoir de blocage de l’accès aux site
 [^1]: 1 Ce sont des instruments financiers spéculatifs qui parient sur des variations à la hausse ou à la baisse d’un actif sous-jacent que l’investisseur ne détient pas. 2 Selon les données figurant dans le rapport annuel 2020 du pôle commun AMF-ACPR. 3 La commission des sanctions de l’AMF peut prononcer des sanctions pécuniaires et disciplinaires, ces dernières pouvant prendre la forme d’un avertissement, d’un blâme ou d’une interdiction temporaire ou définitive de l’exercice de toute ou partie des services fournis. La commission des sanctions de l’ACPR peut également infliger des sanctions pécuniaires et disciplinaires, ces dernières pouvant prendre la forme d’un avertissement, d’un blâme, d’une interdiction d’effectuer certaines opérations pour une durée maximale de 10 ans, d’une suspension temporaire de dirigeants pour une durée maximale de dix ans, de la démission d’office de dirigeants, du retrait partiel ou total d’agrément ou d’autorisation ou encore de la radiation de la liste des personnes agrées. 4 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 De nouvelles obligations ont également été imposées aux conseillers en investissements participatifs (CIP), enregistrés auprès de l’Orias et sous la surveillance de l’AMF, et aux prestataires de services d’investissement, agréés par l’ACPR et sous l’autorité conjointe de l’AMF et de l’ACPR. Ils doivent fournir à l’investisseur un document d’information règlementaire synthétique (DRIS) reprenant les caractéristiques essentielles du projet et l’informer de la rémunération et des frais perçus. Avant de pouvoir souscrire à un projet, chaque investisseur doit également avoir reçu une mise en garde au regard des risques auxquels il s’expose.
 
@@ -595,7 +564,6 @@ L’ACPR et l’AMF doivent donc continuellement s’adapter aux nouvelles arnaq
 [^1]: 1 Pour une description détaillée de ces nouvelles règles, se reporter au rapport n° 254 (2018-2019) de MM. Michel Canevet, Jean-François Husson et Mme Élisabeth Lamure, fait au nom de la commission spéciale, déposé le 17 janvier 2019, sur le projet de loi relatif à la croissance et à la transformation des entreprises. 2 Autorité des marchés financiers, « Cartographie 2021 des marchés et des risques » (juillet 2021).
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Ventilation par grand thème des demandes d’informations1 des épargnants
 
@@ -608,7 +576,6 @@ Enfin, dans le contexte de la crise sanitaire, l’ACPR et l’AMF se sont organ
 [^1]: 1 Le pôle commun AMF-ACPR réunit sous ce vocable les informations, les réclamations et les signalements des épargnants. 2 Cette task-force réunit ainsi l’AMF, l’ACPR, la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCFR), la direction générale des finances publiques (DGFiP), la direction générale des douanes et des droits indirects (DGDDI), les ministères de l’intérieur (direction centrale de la police judiciaire et pôle judiciaire de la gendarmerie nationale), de la justice (direction des affaires criminelles et des grâces), de l’agriculture (direction générale de l’alimentation) ainsi que l’Agence nationale de la sécurité des systèmes d’information (ANSSI) et la Commission nationale de l’informatique et des libertés (CNIL).
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 II. UN MARCHÉ FRANÇAIS DE L’ÉPARGNE QUI CONTINUE POURTANT DE SE DISTINGUER PAR DES CARACTÉRISTIQUES DÉFAVORABLES AUX ÉPARGNANTS
 
@@ -631,7 +598,6 @@ Aujourd’hui, outre le fait que le marché de l’assurance vie apparaît comme
 [^1]: 1 Céline Blondeau, « Banque, assurance, bancassurance, assurfinance, lignes de partages : une spécificité française ? », ESKA, Entreprises et histoire, 2005/2 n° 39, pages 91 à 114. 2 Idem. 3 Autorité de contrôle prudentiel et de résolution, analyses et synthèses n° 100-2019, « Le marché français de l’assurance vie en 2018 », avril 2019.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Le poids historique de la bancassurance participe de l’importance de l’assurance vie française dans la distribution des fonds français, et donc de l’intermédiation du marché de l’épargne français. Alors que dans le cas d’un contrat d’assurance vie investi en fonds euros, l’assureur assume une part de risque en garantissant le capital, le risque de marché est porté par l’épargnant dans les cas des unités de compte (UC), même s’il ne détient pas les actifs sous-jacents, car l’assureur ne s’engage qu’à rembourser un montant égal à la valeur des actifs acquis avec le capital investi. Ainsi, l’assureur agit comme un intermédiaire pour le compte de l’épargnant.
 
@@ -646,7 +612,6 @@ De manière générale, tous types de fonds confondus, la France se distingue pa
 [^1]: 1 Pierre-Emmanuel Darpeix et Natacha Mosson, « Identification des fonds distribués via l’assurance vie ou supports de placement des assureurs : Nouvelles données mobilisées et première analyse en termes d’outils de gestion de liquidité », juin 2021. L’analyse de l’AMF figure dans son rapport « Cartographie 2021 des marchés et des risques », juillet 2021.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Encours moyen des fonds1 dans plusieurs pays en 2018
 
@@ -663,7 +628,6 @@ Source : commission des finances, d’après les données de l’EFAMA (Fact Boo
 [^1]: 1 Périmètre : organismes de placement collectif en valeurs mobilières (OPCVM) et fonds d’investissement alternatifs.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Recenser le nombre de fonds et leurs encours est un exercice délicat, les méthodes statistiques et les périmètres pouvant varier d’un organisme à l’autre. Ainsi, les données reprises dans les graphiques ci-dessus doivent être prises avec précaution puisqu’elles portent sur tous les types de fonds, destinés à une clientèle professionnelle comme à des particuliers, que les fonds soient autorisés à la commercialisation en France. Les données transmises par l’AMF et collectées auprès des 10 principales sociétés de gestion de portefeuille donnent une image différente, avec un encours moyen par fonds commercialisé auprès d’une clientèle non professionnelle de 200 millions d’euros, contre 100 millions d’euros pour des fonds étrangers similaires. Toutefois, les données souffrent là-aussi d’un biais lié au champ de l’enquête : il n’est pas tenu compte des acteurs de plus petite taille, susceptibles de faire baisser cette moyenne.
 
@@ -676,7 +640,6 @@ Un diagnostic convergent est également ressorti des auditions : un fort attache
 Premièrement, le marché de l’épargne français est caractérisé par un faible développement de la gestion passive, contrairement au marché anglo-saxon.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Deux grandes approches de la gestion de portefeuille peuvent en effet être distinguées :
 
@@ -693,7 +656,6 @@ Par conséquent, la rémunération des intermédiaires par des rétrocessions de
 [^1]: 1 Pour information, il existe aussi des ETF en gestion active, dont l’objectif est de battre la performance de l’indice. 2 Comme indiqué par les représentants d’Amundi lors de leur audition, la part des investisseurs institutionnels dans les fonds passifs est plus élevée. 3 Contribution écrite des associations de CIF adressée aux rapporteurs.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Les rétrocessions
 
@@ -718,7 +680,6 @@ Ce marché est donc resté, en dépit de la crise sanitaire et économique, trè
 [^1]: 1 L’ensemble des données citées dans ce paragraphe proviennent de la « Cartographie 2021 des marchés et des risques », publiée par l’Autorité des marchés financiers en juillet 2021. 2 Ce montant diffère du montant de la collecte puisque la croissance de l’actif net dépend à la fois d’un effet volume (collecte) et d’un effet valeur (hausse des valeurs).
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 (en milliards d’euros et en %)
 
@@ -727,7 +688,6 @@ Ce marché est donc resté, en dépit de la crise sanitaire et économique, trè
 Source : Autorité des marchés financiers, « Cartographie 2021 des marchés et des risques » (juillet 2021)
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Les différents types d’organismes de placement collectif
 
@@ -760,7 +720,6 @@ Source : documentation mise en ligne par l’Autorité des marchés financiers e
 [^1]: 1 Directive 2009/65/CE du Parlement européen et du Conseil du 13 juillet 2009 portant coordination des dispositions législatives, réglementaires et administratives concernant certains organismes de placement collectif en valeurs mobilières (OPCVM). 2 Directive 2011/61/UE du Parlement européen et du Conseil du 8 juin 2011 sur les gestionnaires de fonds d’investissement alternatifs et modifiant les directives 2003/41/CE et 2009/65/CE ainsi que les règlements (CE) n ° 1060/2009 et (UE) n ° 1095/2010.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 En 2020, les fonds domiciliés en France, et relevant de la compétence de l’Autorité des marchés financiers (AMF), ont enregistré une collecte nette de 71 milliards d’euros, soit une hausse de l’encours net de 3,6 % par rapport à la fin de l’année 2019, contre 4,5 % en Allemagne (102 milliards d’euros) et 3,2 % au Luxembourg (150 milliards d’euros).
 
@@ -781,7 +740,6 @@ Les rapporteurs ont centré leurs travaux sur les frais appliqués aux produits 
 [^1]: 1 Avec, toujours selon les données de la Fédération française de l’assurance, une collecte négative nette sur les fonds euros et positive sur les unités de compte.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Les catégories de frais applicables aux produits d’épargne
 
@@ -818,7 +776,6 @@ Source : Autorité des marchés financiers, S’informer sur les frais liés à 
 Les frais prélevés varient donc en fonction de la société de gestion, de la nature de l’OPC choisi et du produit d’épargne support de l’investissement.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Comprendre l’impact des frais : exemple schématique et simplifié pour
 
@@ -835,7 +792,6 @@ Il est difficile, voire hasardeux, d’estimer le total en euros des frais régl
 [^1]: 1 Soit la performance annuelle moyenne d’un fonds mixte en 2019 selon la Banque de France.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 b) En France, des frais dans la moyenne haute des pays de l’Union
 
@@ -856,7 +812,6 @@ Source : commission des finances d’après les informations de l’ESMA, de l�
 [^1]: 1 En s’appuyant sur les données réunies par Òscar Jordà, Katharina Knoll, Dmitry Kuvshinov, Moritz Schularick, and Alan M. Taylor. 2019. “The Rate of Return on Everything, 1870–2015.” Quarterly Journal of Economics, 134(3), 1225-1298.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Les comparaisons laissent apparaître un classement moyen pour la France qui, en dépit de son poids dans le marché européen, présente des frais relativement plus élevés, en particulier pour les fonds actions.
 
@@ -875,7 +830,6 @@ Fonds obligations
 * pour les Pays-Bas, les chiffres disponibles se basent sur un horizon de sept ans, et non de dix ans comme pour les autres pays
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Fonds actions
 
@@ -886,7 +840,6 @@ Sur chacun des graphiques précédents, l’écart entre la performance brute et
 Ramenés à un rendement en absolu, les écarts sur le long-terme peuvent être considérables, en dépit par ailleurs de la performance du fonds. Ainsi, à 40 ans, à coût constant et hors inflation, en extrapolant sur cette durée une performance égale à celle calculée par l’ESMA pour des périodes glissantes de 10 ans, un investissement initial de 5 000 euros avec un versement mensuel de 100 euros dans un fonds en action domicilié en France se traduira par un rendement brut moyen de 660 530 euros, ramené à 299 400 euros après déduction des frais de gestion (pour rappel, les frais de gestion d’un OPC viennent en déduction de la performance brute). 55 % de la hausse de l’encours due à la valorisation du portefeuille serait donc « captée » par les frais. Là encore, c’est dans la moyenne haute des pays européens.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Part moyenne de la performance réduite par les frais du produit d’investissement de détail après 10 ans
 
@@ -901,7 +854,6 @@ Part moyenne de la performance réduite par les frais du produit d’investissem
 Source : commission des finances du Sénat, à partir des données publiées dans le rapport annuel 2019 sur le coût et la performance des produits d’investissement de détails dans l’Union européenne de l’ESMA
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Les effets sur les rendements nets en absolu pour les épargnants sont donc très significatifs, et augmentent avec la durée de détention du produit. La simulation ci-après repose sur un portefeuille composé à 40 % de fonds actions, à 30 % de fonds obligations et à 30 % de fonds mixtes1. Comme précédemment, l’investissement est de 5 000 euros initialement, avec des versements réguliers de 100 euros par mois.
 
@@ -920,7 +872,6 @@ Source : commission des finances du Sénat, à partir des données publiées dan
 [^1]: 1 C’est la composition du portefeuille hypothétique pris comme référence pour l’ESMA pour étudier l’impact des coûts sur la performance brute et nette d’un fonds. ESMA, « Annual statistical report on performance and costs of retail investment products in the EU 2021», p. 16.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 En France, le poids de l’assurance vie, principal vecteur de détention de parts d’OPCVM, conduit à un écart entre performance brute et performance nette encore plus important pour les épargnants. Cependant, en l’absence de données consolidées sur le poids de l’assurance vie dans les pays européens précités et sur la moyenne de leurs frais de gestion, il n’a pas été possible de procéder aux mêmes comparaisons que pour la détention de fonds « en direct ».
 
@@ -937,7 +888,6 @@ Source : commission des finances du Sénat, d’après les réponses transmises 
 [^1]: 1 Autorité des marchés financiers, Lettre de l’observatoire de l’épargne, mars 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Ces données sur les frais courants peuvent varier selon le périmètre et la méthode de collecte choisie. Ainsi, celles indiquées dans le graphique sont celles utilisées par l’AMF dans les lettres de l’Observatoire de l’épargne. Elles présentent des niveaux plus élevés que les données transmises à l’AMF par les 10 plus grandes sociétés de gestion de portefeuille1 dans le cadre d’une enquête portant par conséquent sur un échantillon de gérants plus réduits : 1,1 % de frais courants pour les fonds alternatifs et mixtes (en stabilisation), 0,85 % pour les fonds actions, 0,4 % pour les fonds obligations et 0,1 % pour les fonds monétaires, tous trois avec une tendance baissière.
 
@@ -952,7 +902,6 @@ Pour montrer l’impact des frais sur le rendement net versé aux épargnants, y
 [^1]: 1 61 % des parts de marché sur le segment de la clientèle non professionnelle, 3 600 fonds et un encours total de 600 milliards d’euros. 2 À partir des données d’Òscar Jordà, Katharina Knoll, Dmitry Kuvshinov, Moritz Schularick, and Alan M. Taylor. 2019. “The Rate of Return on Everything, 1870–2015.” Quarterly Journal of Economics, 134(3), 1225-1298. Ces données portent sur la période 1890-2015 et comprennent le rendement réel des actions et des obligations.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Impact des frais totaux de gestion d’un portefeuille théorique composé de 50 % d’actions et de 50 % d’obligations
 
@@ -963,7 +912,6 @@ La seconde simulation, plus concrète, propose d’évaluer l’impact d’une b
 [^1]: 1 C’est la composition du portefeuille hypothétique pris comme référence pour l’ESMA pour étudier l’impact des coûts sur la performance brute et nette d’un fonds. ESMA, « Annual statistical report on performance and costs of retail investment products in the EU 2021», p. 16.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Impact sur le rendement net d’une baisse de 0,3 point de pourcentage
 
@@ -978,7 +926,6 @@ Si de tels calculs supposent des hypothèses simplificatrices en matière de don
 La première piste pour créer de la valeur pour les épargnants dans un contexte de taux faibles tout en prévenant la multiplication des produits risqués est donc d’agir sur ces frais, en encadrant certaines catégories de commissions et en accroissant la concurrence (cf. infra). L’objectif n’est pas d’atteindre le niveau des Pays-Bas, et encore moins des États-Unis : leurs caractéristiques de marché présentent des différences structurelles, dont l’une des plus importantes tient notamment au système de retraite. En revanche, il est envisageable, sans bouleversement du marché de l’épargne en France, de se rapprocher du niveau britannique et, surtout, d’une performance nette plus en adéquation avec le volume des encours et des fonds en France.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 À cet égard, il est utile de rappeler que l’un des indicateurs adoptés par la Commission européenne pour suivre les progrès réalisés dans la constitution d’une véritable union des marchés de capitaux est le total de frais sur encours des fonds actions. Cet indicateur relève du deuxième objectif du plan d’action de la Commission : faire de l’Union européenne un lieu encore plus sûr pour l’épargne et l’investissement à long terme des particuliers1.
 
@@ -995,7 +942,6 @@ Si, comme précédemment indiqué, la gestion passive reste marginale auprès de
 [^1]: 1 Communication de la Commission au Parlement européen, au Conseil, au Comité économique et social européen et au comité des régions : « Une union des marchés des capitaux au service des personnes et des entreprises – nouveau plan d’action », 24 septembre 2020. 2 Selon BlackRock, et d’après les données transmises par l’AMF, ce montant pourrait être sous-estimé de 6,8 trillions de dollars, certains fonds de pensions ou fonds souverains suivant également des stratégies indicielles. 3 Les Échos, « Les ETF affolent les compteurs », 19 juillet 2021. 4 Autorité des marchés financiers, « Cartographie 2021 des marchés et des risques » (juillet 2021).
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Pour l’AMF1, deux facteurs expliquent le développement de la gestion passive au cours des dernières années au niveau européen : la nécessité pour les gérants de répondre au défi de l’augmentation des coûts liés aux évolutions règlementaires post-crise et la difficulté de générer un profit dans un environnement de taux bas. Certains gérants ont donc fait le choix de la réduction des coûts, en privilégiant la gestion passive.
 
@@ -1010,7 +956,6 @@ Pour résumer, la gestion active n’offrirait pas des performances plus élevé
 [^1]: 1 Autorité des marchés financiers, « Les ETF : caractéristiques, état des lieux et analyse des risques. Le cas du marché français », février 2017. 2 Autorité des marchés financiers, Lettre de l’observatoire de l’épargne, mars 2021. 3 Comme tout produit d’investissement, les fonds indiciels comportent aussi des risques, qui varient selon les indices suivis et leurs sous-jacents : moindre liquidité des actifs, volatilité accrue sur les produits « exotiques », amplification des effets du marché, notamment en cas de baisse de la valeur des actifs, renchérissement du coût de certains produits et services par une valorisation « artificielle » liée à la négociation des ETF. Pour une discussion détaillée des avantages et risques supportés par les fonds indiciels, se reporter à la Revue de la stabilité financière n° 22 de la Banque de France intitulée « La finance hors banques : tendances et enjeux » (avril 2018).
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 La marge d’erreur moyenne des ETF et des fonds indiciels était ainsi de 0,8 %, soit un niveau encore supérieur à celui observé avant la crise1.
 
@@ -1027,7 +972,6 @@ Source : commission des finances du Sénat, à partir des données publiées dan
 [^2]: 2 Ibid.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 # SECONDE PARTIE
 
@@ -1050,7 +994,6 @@ Au terme de plus de dix-huit mois de travaux, les rapporteurs proposent un plan 
 - mieux contrôler les acteurs du marché.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 I. PROTÉGER LES ÉPARGNANTS EN LEUR SERVANT UNE MEILLEURE PERFORMANCE
 
@@ -1071,7 +1014,6 @@ En effet, en France, un seul prestataire en service d’investissement a effecti
 [^1]: 1 Article 24 de la directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et modifiant la directive 2002/92/CE et la directive 2011/61/UE. 2 Ou gestion discrétionnaire sous mandat. 3 L’existence de clean share class précède toutefois l’entrée en vigueur de MIF 2 et date de 2012, avec l’interdiction des rétrocessions au Royaume-Uni, suivi par les Pays-Bas en 2013. Les OPCVM ont donc d’abord créé ces classes de parts pour ces deux pays.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Le développement de ces classes s’est toutefois avéré limité en France1, le modèle de distribution ne reposant pas sur des conseillers indépendants et l’assurance vie demeurant privilégiée par les Français, alors même que les rétrocessions y sont encore autorisées.
 
@@ -1088,7 +1030,6 @@ Ces constats nuancés ne doivent toutefois pas conduire à obérer les avantages
 [^1]: 1 500 fonds disposeraient de telles classes en France, pour un encours total de neuf milliards d’euros à la fin de l’année 2019, selon les données transmises par l’Autorité des marchés financiers aux rapporteurs. 2 ESMA, Final Report - ESMA’s Technical Advice to the Commission on the impact of the inducements and costs and charges disclosure requirements under MiFID II (mars 2020). 3 Autorité fédérale de supervision financière allemande, mai 2018 (BaFin Journal). 4 AMF, Synthèse des contrôles menés sur la commercialisation d’instruments financiers (juin 2018).
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 - un accroissement de la compétition entre les distributeurs et une réduction des frais facturés, au profit des consommateurs.
 
@@ -1111,7 +1052,6 @@ Les rapporteurs sont toutefois conscients qu’une interdiction globale de ces f
 [^1]: 1 Directive (UE) 2016/97 du Parlement européen et du Conseil du 20 janvier 2016 sur la distribution d’assurances. 2 Réponse de l’ACPR au questionnaire des rapporteurs. 3 European Insurance and Occupational Pensions Authority (EIOPA), Opinion on monetary incentives and remuneration between providers of asset management services and insurance undertakings, 11 December 2017.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Par ailleurs, et comme plusieurs personnes entendues ont pu le souligner aux rapporteurs, le conseil indépendant peut s’accompagner de la mise en place d’honoraires. Or, la pratique de ces honoraires, à l’inverse de celles des rétrocessions, serait moins acceptée par les épargnants d’Europe continentale, au contraire de la situation prévalant dans les pays anglo-saxons. L’ACPR comme l’AMF notent que la pratique des honoraires, soit la facturation à part de la prestation de conseil, est très peu développée en France, hormis pour la gestion des plus hauts patrimoines. Au Royaume-Uni, est fréquemment cité en opposition à une généralisation de l’interdiction des rétrocessions « l’advisory gap », soit le fait que seuls les ménages en mesure de pouvoir s’acquitter de ces honoraires bénéficieraient d’un conseil adéquat et de qualité1.
 
@@ -1122,7 +1062,6 @@ De surcroît, il ne faut pas encore accroître les divergences règlementaires e
 [^1]: 1 La FCA a toutefois largement nuancé ce constat dans son rapport « Retail Distribution Review – Post implementation Review » (décembre 2014). Dans cette étude, la FCA juge non seulement que le nombre de clients concerné est plutôt faible, mais questionne même la notion de « trou noir » dans le conseil apporté aux clients. Elle a réitéré ce constat nuancé après une nouvelle évaluation en 2019, « Evaluation of the impact of the retail distribution review and the financial advice market review » (décembre 2020). Parmi les raisons cités par les investisseurs pour ne pas avoir recours aux services d’un conseiller, le problème du coût était cité par 11 % des personnes interrogées (67 % estimaient ne pas en avoir besoin, 22 % admettaient ne pas y avoir pensé, 21 % citaient un manque d’informations sur le sujet, 16 % un manque de confiance et 15 % un problème d’accès matériel. Les personnes interrogées pouvaient donner plusieurs raisons). 2 “ESMA’s Technical Advice to the Commission on the impact of the inducements and costs and charges disclosure requirements under MiFID II”, avril 2020.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Recommandation n° 1 : évaluer, au niveau européen, les effets d’une interdiction des rétrocessions sur les modèles de distribution des produits d’épargne avant d’envisager une modification des directives du 15 mai 2014 concernant les marchés d’instruments financiers, dite directive « MIF 2 », et du 20 janvier 2016 sur la distribution d’assurances, dite directive « DDA ».
 
@@ -1135,7 +1074,6 @@ Pour rappel, les commissions de mouvement désignent les commissions perçues, e
 [^1]: 1 Règlement général de l’AMF en vigueur au 23 septembre 2021.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Part des commissions de mouvement dans les produits d’exploitation des sociétés de gestion
 
@@ -1150,7 +1088,6 @@ Certes, l’article L. 533-10 du code monétaire et financier1 impose de manièr
 [^1]: 1 Article L. 533-10 du code monétaire et financier.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Les risques de conflit d’intérêts autour des commissions de mouvement, du fait notamment du constat d’un taux de rotation des actifs très élevé et dénué de tout fondement économique et/ou financier, ont donné lieu à plusieurs contentieux portés par le collège de l’AMF devant la commission des sanctions de l’Autorité.
 
@@ -1169,7 +1106,6 @@ Les règles en vigueur se contentent donc de sanctionner les abus – un taux de
 [^1]: 1 Incitations et rémunérations : l’AMF met à jour sa doctrine au regard des textes de MIF 2.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Cette règlementation est insuffisante, comme en témoigne une récente décision de la commission des sanctions de l’AMF du 18 décembre 20201. Dans cette affaire, et bien que la commission reconnaisse une justification économique « discutable » aux opérations d’achats/ventes, la société n’a pas été sanctionnée sur ce point puisque ces opérations étaient « conformes à la politique de gestion des fonds analysés et à leur stratégie d’investissement » et parce qu’il n’y avait pas de « corrélation systématique » entre le taux de rotation élevé du portefeuille et la performance dégradée du fonds. Le cumul de ces deux critères revient à laisser une trop grande latitude aux sociétés de gestion de portefeuille.
 
@@ -1188,7 +1124,6 @@ Il faut enfin rappeler que les commissions de mouvement n’existent pas dans le
 [^1]: 1 SAN-2020-14 - Décision de la Commission des sanctions du 18 décembre 2020 à l'égard de la société X et de M. A. Le président de l’AMF, Robert Ophèle, a formé un recours contre cette décision et au nom du Collège de l’AMF devant le Conseil d’État.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Recommandation n° 2 : interdire les commissions de mouvement pour mettre fin à une double charge pour les épargnants.
 
@@ -1205,7 +1140,6 @@ Globalement, le volume et le niveau des commissions de surperformance sont plut�
 [^1]: 1 La définition de la commission de surperformance et ses modalités d’encadrement sont fixées respectivement aux articles 319-13 et 321-18 du règlement général de l’AMF pour les fonds d’investissement alternatif et pour les organismes de placement collectif en valeurs mobilières.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Part des commissions de surperformance dans les produits d’exploitation des sociétés de gestion
 
@@ -1218,7 +1152,6 @@ La présentation de ces commissions de surperformance souffre d’une ambiguït�
 [^1]: 1 Dans « The costs and benefits of performance fees in mutual funds » (mai 2019), Henri Servaes explique que c’est ce qui a conduit le Congrès américain à interdire les commissions de performance dans les fonds communs de placement, à moins qu’elles ne soient symétriques.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 C’est dans ce contexte que sont intervenues ces dernières années des évolutions règlementaires, notamment sous l’impulsion du régulateur européen, avec le triple objectif :
 
@@ -1239,7 +1172,6 @@ Ainsi, après plusieurs années de discussion et une consultation en 2019, l’E
 [^1]: 1 Pour reprendre les termes de M. Gnoni, chef d’équipe « protection des investisseurs et intermédiaires » à l’ESMA lors de son audition par les rapporteurs. 2 ESMA, Final Report – Guidelines on performance fees in UCITS and certain types of AIFs (avril 2020). 3 Soit le moment à partir duquel les commissions de surperformance accumulées deviennent exigibles, ce qui s’accompagne d’une date de cristallisation à laquelle la commission de surperformance est effectivement portée au crédit du gestionnaire. 4 La fréquence de calcul de la commission de surperformance doit obligatoirement correspondent à la fréquence de calcul de la valeur nette d’inventaire.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 - le rattrapage des performances négatives : toute sous-performance du fonds sur une période de référence de cinq ans doit avoir été compensée avant que la commission de surperformance ne devienne exigible1. Cette période de cinq ans peut être glissante ou non selon le modèle de commission de surperformance et permet d’éviter qu’un épargnant ne soit conduit à payer « deux fois » pour un même niveau de performance2 ;
 
@@ -1256,7 +1188,6 @@ Ce modèle n’est pas utilisé en France et, bien que sa logique incitative soi
 [^1]: 1 Les modalités précises de calcul de cette période de cinq ans varient selon le modèle de commission de performance choisi par le fonds. 2 Par exemple, si en année n le fonds surperforme à un niveau x, puis chute en année n+1, avant de nouveau surperformer au niveau x en n+2. 3 L’Autorité des marchés financiers impose que le taux contractuel de dotation de provision en cas de hausse de la performance soit au moins inférieur au taux de reprise en cas de baisse de la performance.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Recommandation n° 3 : garantir la mise en œuvre de l’encadrement de l’exigibilité des commissions de surperformance avec l’imposition d’une période de calcul de cinq ans glissants et expliciter la méthode de calcul de la commission de surperformance dans les documents remis à l’investisseur.
 
@@ -1275,7 +1206,6 @@ a) Faire converger les règles en matière d’encadrement des rémunérations
 En effet, comme précédemment indiqué, il est nécessaire de distinguer les frais liés aux produits, c’est-à-dire les frais propres à un organisme de placement collectif (OPC), des frais liés à la rémunération des distributeurs. Si les premiers sont marqués par une certaine liberté tarifaire, et ne varient pas selon que la souscription est opérée en direct ou au sein d’un contrat d’assurance vie, les seconds sont régis par des corpus réglementaires différents (cf. supra).
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Si ceux-ci visent à prévenir les pratiques de rémunérations des intermédiaires susceptibles d’aller à l’encontre de l’intérêt des épargnants, ils ne présentent pas une approche strictement identique en ce qui concerne les rétrocessions perçues par les distributeurs de la part des tiers gestionnaires des placements (sociétés de gestion de portefeuille ou assureurs).
 
@@ -1294,7 +1224,6 @@ Néanmoins, les rapporteurs soulignent que cette divergence réglementaire encou
 [^1]: 1 Article 24(7)(b) de la directive dite MIF 2. 2 Article 24(8) de la directive dite MIF 2. 3 Article 29 de la directive dite DDA. 4 Article 24 de la directe dite MIF 2. Les critères d’amélioration de la qualité du service sont détaillés à l’article 314-14 du règlement général de l’AMF. 5 Réponse au questionnaire des rapporteurs.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Afin d’accroître la concurrence sur le marché de la distribution des produits d’investissement, les rapporteurs considèrent qu’il conviendrait de transposer au secteur assurantiel les règles d’encadrement des rémunérations des PSI et des CIF. Cet alignement réglementaire serait calqué sur celui actuellement en vigueur pour les PSI et les CIF, c’est-à-dire en retenant les standards plus exigeants de la directive MIF 2.
 
@@ -1319,7 +1248,6 @@ Or, s’agissant des sociétés de gestion de portefeuille qui exercent une tell
 [^1]: 1 Position – recommandation AMF doc-2012-2019, guide d’élaboration du programme d’activité des sociétés de gestion de portefeuille et des placements collectifs autogérés.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Toutefois, dans l’attente d’une clarification de l’encadrement des mandats d’arbitrage dans le cadre de contrats d’assurance vie en unités de compte pour les sociétés de gestion de portefeuille, l’AMF ne s’oppose pas auxdites sociétés qui ne respectent pas, dans le cadre précis de ce mandat et sous certaines conditions, l’interdiction de conservation des rétrocessions de commissions. Cette concession vise à ne pas creuser davantage les divergences entre les assureurs et les sociétés de gestion de portefeuille, au détriment de ces dernières.
 
@@ -1334,7 +1262,6 @@ Niveau d’intervention : législatif.
 [^1]: 1 Aux termes de l’article D. 321-1 du code monétaire et financier, « Constitue le service de gestion de portefeuille pour le compte de tiers le fait de gérer, de façon discrétionnaire et individualisée, des portefeuilles incluant un ou plusieurs instruments financiers ou une ou plusieurs unités mentionnées à l'article L. 229-7 du code de l'environnement dans le cadre d'un mandat donné par un tiers ; ». 2 Rapport d’activité de 2015 du pôle commun à l’APCR et à l’AMF.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 B. PERMETTRE À L’ÉPARGNANT DE FAIRE UN CHOIX PLUS ÉCLAIRÉ
 
@@ -1359,7 +1286,6 @@ Il est vrai, et les rapporteurs ont eu l’occasion de le souligner précédemme
 [^1]: 1 C’est ce que relève également une étude de la Commission européenne en 2018 sur les systèmes de distribution des produits d’investissement de détails. Si les ETF sont très accessibles et majoritairement proposés sur les prestataires de services d’investissements en ligne, ils sont quasiment absents des produits proposés par les distributeurs traditionnels, à l’exception d’un petit nombre d’établissements en Allemagne, en Espagne et des conseillers financiers indépendants au Royaume-Uni.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Surtout, et c’est un aspect plus critiquable pour les rapporteurs, la présentation des frais et des inconvénients de chaque produit est encore trop souvent lacunaire et superficielle lors de l’échange oral entre le chargé de clientèle et l’épargnant. La présentation des produits s’appuie enfin très largement sur la documentation commerciale, et non sur les documents règlementaires, standardisés, qui ne sont remis qu’ultérieurement au client.
 
@@ -1384,7 +1310,6 @@ Une troisième piste a été évoquée lors des travaux préparatoires des rappo
 [^1]: 1 Financial Conduct Authority, COLL.6.6 Powers and duties of the scheme, the authorised fund manager and the depositary (obligation mise à jour le 30 juin 2019, COLL. 6.6.20 et 6.6.21).
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Si cette pratique est séduisante, elle se heurte toutefois à plusieurs limites. Tout d’abord, les gestionnaires de fonds sont libres de définir les modalités d’évaluation et de présentation de chacun des critères, sans modèle harmonisé, ce qui rend tout effort de comparaison difficile. Ensuite, il est impossible pour une autorité de supervision, à charge constante, de pouvoir vérifier le contenu de ces auto-évaluations et leur exactitude. Enfin, il serait laborieux pour un épargnant d’aller consulter chacun de ces documents pour sélectionner ses produits.
 
@@ -1401,7 +1326,6 @@ Cette transparence accrue pourrait ainsi venir renforcer la tendance observée c
 [^1]: 1 Morningstar, 2020 US Fund Fee Study – Fees keep falling (août 2021). 2 Les Échos, « Les ETF affolent les compteurs », 19 juillet 2021.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Par ailleurs, la diffusion de ces produits aux frais moins élevés peut entretenir une saine compétition et conduire les gestionnaires de produits relevant de la gestion active à diminuer les frais pratiqués, au bénéfice des épargnants. C’est le constat dressé par Morningstar pour les États-Unis1 : les flux massifs d’encours vers les fonds les moins onéreux ont conduit à une baisse généralisée des frais, avec même une proportion plus forte de fonds actifs susceptibles d’afficher une baisse de leurs frais l’année suivante. Le graphique présente cette double évolution pour les gestions passive et active aux États-Unis, tous types de fonds confondus2.
 
@@ -1418,7 +1342,6 @@ Les frais moyens aujourd’hui pratiqués aux États-Unis seraient en moyenne de
 [^1]: 1 Ibid. 2 Cette agrégation masque des évolutions annuelles différentes selon le type d’actifs. Les chiffres détaillés sont disponibles dans l’étude de Morningstar précitée. 3 Calcul basé sur les frais appliqués avec la méthode de pondération en fonction de la valeur de chacun des actifs. 4 Selon les données calculées par Ben Johnson pour Morningstar, How low can fund fees go?, août 2021.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Certes, l’objectif n’est pas d’atteindre le même niveau que les États-Unis : les contraintes et les caractéristiques des marchés d’épargne sont bien trop différentes. Cependant, en accroissant la communication et la transparence autour de l’existence et de l’accessibilité des produits indiciels à bas coût, un double objectif est poursuivi, dans la lignée de la directive MIF 2 :
 
@@ -1435,7 +1358,6 @@ Les rapporteurs sont toutefois bien conscients que ce référencement ne constit
 [^1]: 1 Dans un article écrit pour Morningstar, How low can fund fees go?, août 2021. 2 Là-encore, avec une pondération par type d’actifs. 3 Euroclear, « A new dawn for Europe’s retail ETFs », janvier 2018.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Recommandation n° 6 : rendre obligatoire le référencement des produits indiciels à bas coût dans tous les produits d’épargne fiscalement avantagés, afin de favoriser leur distribution et la baisse des frais supportés par les épargnants.
 
@@ -1454,7 +1376,6 @@ En effet, contrairement à la souscription en direct des parts d’organismes de
 À cette structure de coûts complexe s’ajoute un schéma de distribution de la rémunération des différents intermédiaires, via des rétrocessions de commissions, peu lisible pour l’épargnant non aguerri. En effet, une partie des frais de gestion perçue par l’OPC est rétrocédée, sous forme de moindre valorisation pour le client, à l’assureur ainsi qu’à l’intermédiaire auprès duquel l’épargnant a souscrit son contrat. De la même façon, une partie des frais de gestion de contrat est rétrocédée de l’assureur au distributeur.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Schéma de distribution en contrat d’assurance vie
 
@@ -1469,7 +1390,6 @@ La loi dite « Pacte » a déjà accru les exigences en matière de transparence
 [^1]: 1 Les plans d’épargne retraite (PER) issus de la loi « Pacte » prennent la forme d’un contrat d’assurance vie ou d’un compte-titres. 2 Règlement (UE) n° 1286/2014 du Parlement européen et du Conseil du 26 novembre 2014 sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance. 3 Réponse au questionnaire des rapporteurs. 4 Article L. 522-5 du code des assurances.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Dans cette perspective, les rapporteurs relèvent avec intérêt la recommandation du récent rapport du Comité consultatif du secteur financier (CCSF) qui propose, à l’issue de ses travaux sur les nouveaux plans d’épargne retraite, d’envisager la mise en œuvre d’un comparateur public des frais de l’assurance vie, sur le modèle des rapports de l’Observatoire des tarifs bancaires (OTB), sous réserve que « l’information tarifaire devienne plus facilement accessible »2.
 
@@ -1488,7 +1408,6 @@ Environ 4,7 millions de plans d’épargne en actions (PEA), produits d’éparg
 [^1]: 1 Article A. 522-1 du code des assurances. 2 Rapport du Comité consultatif du secteur financier (CCSF) de 2021 sur les nouveaux plans d’épargne retraite, p. 60. 3 Selon une étude du CSA pour l’AMF réalisée en 2020, 24 % des investisseurs se projetaient sur une durée de détention de leur PEA de cinq à dix ans, et 73 % au-delà de dix ans. Étude : « Investisseurs particuliers : leurs motivations et leurs pratiques d’investissement », octobre 2020.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Les titres pouvant être détenus dans un PEA
 
@@ -1503,7 +1422,6 @@ Le PEA emporte avec lui l’octroi d’un avantage fiscal : au bout de cinq ans,
 [^1]: 1 Selon des données communiquées par l’AMF aux rapporteurs, tirées d’une étude de l’EFAMA (European Fund and Asset Management Association) sur la détention des actifs financiers des ménages européens à la fin de l’année 2017.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Détention dans les organismes de placement collectif (OPC)
 
@@ -1518,7 +1436,6 @@ Jusqu’au début des années 2000, le PEA et son avantage fiscal étaient quasi
 [^1]: 1 Cet indice boursier, signifiant « Société des Bourses Françaises » se compose à la fois des valeurs du CAC 40 et des 80 valeurs suivantes les mieux classées en termes de capitalisation boursière et de liquidité.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Au cours de leurs travaux, les rapporteurs se sont d’abord intéressés à la suggestion de plusieurs acteurs de supprimer toute limitation géographique au PEA. En effet, cette limitation est aujourd’hui contournée. En recourant à des swaps ou contrats de performance avec une banque d’investissement, soit des contrats permettant d’échanger la performance d’un panier de valeurs contre un autre, en échange d’une commission, certains fonds permettent d’accéder à des actions détenues partout dans le monde. Pour reprendre l’exemple donné par Yomoni1, les épargnants peuvent par exemple choisir d’investir dans un fonds indiciel coté (ETF) répliquant le CAC 40 et donc éligible au PEA. Le gérant du fonds passe un contrat de swap avec une banque d’investissement, qui délivre, en contrepartie d’une commission, la performance de l’indice des actions américaines. Ce sont des ETF dits à réplication synthétique.
 
@@ -1529,7 +1446,6 @@ Pour protéger les épargnants, et sur un sujet connexe, les rapporteurs propose
 [^1]: 1 Également disponible ici : https://blog.yomoni.fr/comment-diversifier-son-pea-pour-profiter-de-toutes-les-opportunites/. 2 Au 30 septembre 2021.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Recommandation n° 8 : maintenir la limitation géographique du plan d’épargne en actions (PEA) et imposer aux banques de bloquer automatiquement l’achat par leurs clients d’actions inéligibles au PEA. En cas de litige, prévoir un dédommagement au moins partiel des épargnants en cas de défaut d’information avéré de la part de l’établissement bancaire.
 
@@ -1556,7 +1472,6 @@ Source : Autorité des marchés financiers, « Investir via un fonds de capital 
 [^1]: 1 Pour une description détaillée de ce dispositif, se référer au commentaire de l’article 7 ter du Rapport n° 705 (2020-2021) de M. Jean-François HUSSON, rapporteur général, fait au nom de la commission des finances, déposé le 23 juin 2021, sur le projet de loi de finances rectificative pour 2021. 2 Pour les versements effectués jusqu’au 31 décembre 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 330 millions d’euros ont ainsi été collectés sur 35 fonds et auprès de 54 000 souscripteurs en 2020, contre 318 millions d’euros, 30 fonds et 50 000 souscripteurs en 20191. En stabilisation, ces chiffres masquent toutefois une chute significative des collectes entre 2017 et 2018 – de plus d’un milliard d’euros à 355 millions d’euros – du fait notamment de la disparition de la réduction fiscale « ISF-PME ».2
 
@@ -1575,7 +1490,6 @@ Des clauses « anti-abus » ont donc été introduites pour protéger les éparg
 [^2]: 2 Comme indiqué dans le commentaire de l’article 7 ter du rapport précité, la disparition de l’ISF-PME a justifié la bonification temporaire du taux de la réduction d’impôt sur le revenu au titre de la dépense fiscale « Madelin ». 3 L’ESMA relevait ainsi dans son rapport annuel 2019 sur le coût et la performance des produits d’investissement de détails dans l’Union européenne (avril 2021) que, pour les fonds en actions, les frais moyens pratiqués par les 25 % des plus grands fonds étaient d’1,4 %, contre 1,8 % pour le quartile inférieur. 4 Décret n° 2016-1532 du 15 novembre 2016 pris en application de l'article 18-III-B de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 - la totalité des fonds de capital investissement et des FPCI gérés par la société de gestion de portefeuille doit représenter un montant total des actifs sous gestion supérieur à cinquante millions d’euros.
 
@@ -1588,7 +1502,6 @@ Toutefois, ces ajustements ne doivent pas avoir pour effet d’exclure un trop g
 [^1]: 1 France Invest fait ainsi état d’une performance, fin 2020, de 10,1 % sur 10 ans et de 11,7 % sur 15 ans. 2 France Invest, « Stabilisation des levées de capitaux par les FCPI et les FIP en 2020 », 22 mars 2021.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 C’est pour cette raison, et à l’instar de ce qu’a promu la commission des finances du Sénat lors de l’examen du projet de loi de finances pour 2020 et du projet de loi de finances rectificative pour 2021, que les rapporteurs proposent d’accompagner le rehaussement des seuils de taille critique d’une bonification temporaire à 30 % de la réduction d’impôt « Madelin ».
 
@@ -1611,7 +1524,6 @@ D’autre part, la transférabilité permet à l’épargnant d’opter pour un 
 [^1]: 1 En 2020, l’encours de l’assurance vie représente environ 39 % de l’encours des placements financiers des ménages d’après la FFA.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 ### Toutefois, à ce jour, la transférabilité des contrats d’assurance vie sans « frottement fiscal » reste limitée.
 
@@ -1628,7 +1540,6 @@ En 2020, les montants investis dans des contrats ayant fait l’objet d’une tr
 [^1]: 1 Loi n° 2005-842 du 26 juillet 2005 pour la confiance et la modernisation de l’économie. 2 Bulletin officiel des impôts, 5 l-4-05 n° 182 du 4 novembre 2005. 3 Article 9 de la loi n° 2013-1279 de finances rectificative pour 2013. 4 Article 72 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises. 5 D’après les données transmises par la FFA.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Ainsi, les dispositions de la loi « Pacte » ont constitué une nouvelle incitation pour les épargnants à transformer leur contrat d’assurance vie. Le montant des transferts reste toutefois marginal, s’élevant en 2020 à 0,4% de l’encours total de l’assurance vie1.
 
@@ -1653,7 +1564,6 @@ Sur ce point, la Fédération française de l’assurance (FFA) a récemment pri
 [^3]: 3 Article « Transferts loi Pacte : un coup d’épée dans l’eau », publié le 12 mai 2021 par Raphaële Karayan dans l’Argus de l’Assurance. 4 Cf. article de presse précité. 5 Engagement approuvé par l’assemblée générale de la FFA le 17 juin 2021.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Si les rapporteurs saluent cet engagement, ils regrettent que l’application des dispositions de la loi « Pacte » ne se traduise pas, dans les faits, par un véritable droit de l’assuré à ce transfert, dès lors que les conditions prévues par la loi sont réunies, y compris lorsque le transfert implique un changement de distributeur. En pratique, les dispositions autorisant le transfert sont perçues comme une faculté de l’assureur d’accéder à la demande ou non, celui-ci n’étant contraint que d’informer annuellement l’assuré de l’existence de cette possibilité de transfert1.
 
@@ -1672,7 +1582,6 @@ Le premier repose sur l’idée selon laquelle une transférabilité totale frag
 [^1]: 1 Article L. 133-22 du code des assurances. 2 Compte-rendu intégral de la séance publique du Sénat en date du 31 janvier 2019.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 En effet, le principe d’une transférabilité se heurterait à la nécessité de maintenir l’épargne investie dans le contrat d’assurance vie sur une période suffisamment longue. D’une part, les placements hors unités de compte, tels que les titres obligataires par exemple, continuent de représenter 80 % de l’actif des assureurs en 20201, et leur maturité correspond généralement à la durée anticipée dont l’assureur dispose avant le rachat du contrat. D’autre part, les auditions menées ont rappelé que la durée de détention de ces obligations tend à s’allonger, compte tenu de l’augmentation de l’espérance de vie des épargnants, mais aussi des évolutions fiscales successives qui ont réduit progressivement les avantages fiscaux pour les nouveaux contrats, valorisant davantage les anciens contrats des épargnants.
 
@@ -1689,7 +1598,6 @@ Enfin, le troisième risque serait la remise en cause du bien-fondé du régime 
 [^1]: 1 Données pour le premier semestre uniquement. D’après les analyses et synthèses de l’ACPR, n° 118-2020, « La situation des assureurs soumis à Solvabilité II en France au premier semestre 2020 ».
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Au terme de leurs travaux, les rapporteurs considèrent toutefois que la portée de ces risques liés à la transférabilité des contrats, peut être limitée par plusieurs mesures.
 
@@ -1708,7 +1616,6 @@ En effet, les dispositions de la loi « Pacte » permettent déjà aux épargnan
 [^2]: 2 5° ter de l’article L. 631-2-1 du code monétaire et financier.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Enfin, en réponse à la critique fondée sur la justification de l’avantage fiscal de l’assurance vie, les rapporteurs estiment que la fiscalité avantageuse, aujourd’hui accordée pour inciter au placement de l’épargne sur une longue période, présente l’inconvénient de rendre les épargnants moins sensibles à la problématique des frais élevés, et constitue ainsi un frein à l’accroissement de la concurrence sur ce marché.
 
@@ -1729,7 +1636,6 @@ Véritable « success story française »1, l’assurance vie détient depuis pl
 [^1]: 1 Antoine Lissowski, Jean-Baptiste Nessi, « Les défis du modèle de l’assurance vie dans un environnement de taux bas, voire négatifs », Revue d’économie financière, 2017/2 n° 126.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 La pérennité de ce succès repose sur le fait que l’assurance vie constitue, aux yeux des épargnants, le « triptyque magique » réunissant la sécurité avec un capital garanti, la liquidité grâce aux possibilités de rachats, et un rendement au rendez-vous, supérieur à l’inflation depuis une décennie. Le régime fiscal favorable lui permet également d’être considéré comme un support d’épargne à vocation de transmission patrimoniale, ou de financement de sa retraite. Le recours à ce support d’épargne pour préparer sa retraite apparaît d’autant plus privilégié que le fonctionnement des plans d’épargne retraite repose sur un principe d’indisponibilité de l’épargne, malgré des dérogations récentes prévues par le législateur.
 
@@ -1742,7 +1648,6 @@ Toutefois, le rendement des fonds euros connaît une baisse importante depuis pl
 [^1]: 1 « Les Français, l’épargne et l’assurance vie », enquête Ipsos pour la Fédération française de l’assurance, 30 mars 2017. 2 D’après les données transmises par l’ACPR pour 2019, après mise en transparence des OPC français.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Évolution du taux de revalorisation des fonds euros par rapport
 
@@ -1761,7 +1666,6 @@ En effet, chaque année, l’assureur est tenu de distribuer au moins 85 % des b
 [^1]: 1 En application des articles L. 132-29, A. 132-11 et A. 132-16 du code des assurances.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Par conséquent, la baisse de la rémunération servie aux épargnants s’est accompagnée en parallèle d’un accroissement de la part des bénéfices affectée à la PPB. Ainsi, en 2020, le taux moyen servi aux assurés sur les supports euros des contrats s’est établi à 1,28 %, contre 1,46 % en 2019, soit un niveau historiquement bas. Dans le même temps, le niveau de provisionnement de la PPB a encore augmenté, atteignant 5,1 % des provisions d’assurance vie.
 
@@ -1780,7 +1684,6 @@ Au-delà de la question du maintien de la rémunération servie aux épargnants,
 [^1]: 1 ACPR, analyses et synthèses n° 126-2021, « Revalorisation 2020 des contrats d’assurance vie et de capitalisation – engagements à dominante épargne et retraite individuelle ».
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Les rapporteurs rappellent que la prise de distance de l’épargnant vis-à-vis des fonds euros, au bénéfice des unités de compte, est plus bénéfique au financement des produits de fonds propres des entreprises, et en particulier des entreprises participant au financement de l’innovation technologique. Ainsi, comme l’a souligné Philippe Tibi, en 2017, après mise en transparence, à peine 7 % des actions cotées dans lesquelles étaient investis les fonds euros correspondaient au secteur technologique, contre une moyenne mondiale de 19 %1. Plus généralement, l’augmentation de la part de l’encours en unités de compte, par rapport aux fonds euros, permettrait de renforcer la détention domestique, par les épargnants français, des entreprises françaises.
 
@@ -1797,7 +1700,6 @@ Pour autant, les auditions menées témoignent du fait que ce nouveau support d�
 [^1]: 1 Après mise en transparence. Cf. rapport de Philippe Tibi, « Financer la quatrième révolution industrielle – lever le verrou du financement des entreprises technologiques », remis au ministre de l’économie et des finances en juillet 2019. 2 Ordonnance n° 2014-696 du 26 juin 2014 favorisant la contribution de l’assurance vie au financement de l’économie, prise en application de l’article 17 de la loi n° 2014-1 du 2 janvier 2014 habilitant le Gouvernement à simplifier et sécuriser la vie des entreprises. 3 Article 9 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013. 4 Pour une information plus détaillée, le lecteur est invité à se reporter au commentaire de l’article 21 du projet de loi relatif à la croissance et la transformation des entreprises figurant dans le rapport n° 254 (2018-2019) de MM. Michel Canévet, Jean-François Husson et Mme Élisabeth Lamure, fait au nom de la commission spéciale, déposé le 17 janvier 2019. 5 « L’assurance française – données clés 2020 » de la Fédération française de l’assurance (FFA), p. 27.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 Interrogés par les rapporteurs sur ce point, la direction générale du Trésor et la Fédération française de l’assurance (FFA) partagent le constat sur ce « désamour », tout en peinant à en fournir un diagnostic. L’une des raisons les plus souvent évoquée est le fait que les réseaux de distribution ne se seraient pas appropriés le produit, complexe à expliquer à l’épargnant, en dépit des dernières évolutions législatives visant à le simplifier.
 
@@ -1812,7 +1714,6 @@ En outre, de nouvelles incitations fiscales ne semblent pas indispensables pour 
 [^1]: 1 Décret n° 2016-959 du 13 juillet 2016 relatif aux transferts d'actifs vers des engagements donnant lieu à constitution d'une provision de diversification, modifié par le décret n° 2018-1303 du 28 décembre 2018, puis par le décret n° 2019-1437 du 23 décembre 2019. 2 Estimation de la Banque de France pour la période entre le premier trimestre 2020 et le deuxième trimestre 2021 dans « L’impact de la crise du Covid-19 sur la situation financière des entreprises et des ménages en juillet 2021 », publié le 7 septembre 2021.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Par conséquent, la part d’unités de compte au sein de la collecte tend à augmenter depuis plusieurs années, à l’exception de l’année 2019. Au cours de cette année, la collecte en fonds euros a en effet augmenté en raison de la baisse des rachats sur ce support et des arbitrages en sa faveur au début d’année compte tenu des corrections sur les marchés boursiers les mois antérieurs1.
 
@@ -1827,7 +1728,6 @@ Pour autant, si les unités de compte permettent de diversifier les actifs des f
 [^1]: 1 ACPR, analyses et synthèses n° 110-2020, « Le marché de l’assurance vie en 2019 ».
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 ### 4. Favoriser la migration de l’assurance vie vers les plans d’épargne retraite pour préparer la fin de la vie active
 
@@ -1850,7 +1750,6 @@ Outre la simplification de ce segment du marché de l’épargne et le développ
 [^1]: 1 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises. 2 Pour une information plus détaillée, le lecteur est invité à se reporter au commentaire de l’article 21 du projet de loi relatif à la croissance et la transformation des entreprises figurant dans le rapport n° 254 (2018-2019) de MM. Michel Canévet, Jean-François Husson et Mme Élisabeth Lamure, fait au nom de la commission spéciale, déposé le 17 janvier 2019. 3 Rapport du Comité consultatif du secteur financier (CCSF) de 2021 sur les nouveaux plans d’épargne retraite, p. 16.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 En effet, l’épargne retraite constitue une épargne de long terme, plus propice à la diversification des actifs investis, et donc offrant des perspectives de rendement supérieures. Par conséquent, le PER apparaît être un support d’épargne plus adapté à la préparation du financement de la retraite que l’assurance vie, en particulier les fonds euros, pour lesquels la contrainte de liquidité limite les perspectives de rendement à long terme pour les épargnants.
 
@@ -1867,7 +1766,6 @@ Les rapporteurs rappellent toutefois l’importance du devoir de conseil lors d�
 [^1]: 1 Sondage mené en janvier 2021 par l’IPSOS pour le compte du Cercle des épargnants, et mentionné dans le rapport du CCSF précité. 2 Article 72 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Recommandation n° 12 : poursuivre la migration de l’assurance vie vers les produits d’épargne retraite pour inciter les épargnants à préparer au mieux les départs de la vie active. Pour encourager cette migration, proroger au-delà du 1er janvier 2023 le bénéfice de l’incitation fiscale mise en place par la loi « Pacte » pour transférer les sommes investies dans un contrat d’assurance vie vers un plan d’épargne retraite.
 
@@ -1886,7 +1784,6 @@ Toutefois, les auditions ont dressé le constat unanime de la prépondérance de
 [^1]: 1 Rapport du Comité consultatif du secteur financier (CCSF) de 2021 sur les nouveaux plans d’épargne retraite, p. 16. 2 Rapport précité p. 45.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Plusieurs raisons ont été évoquées pour expliquer cette faible pénétration du marché des PER comptes-titres, telles que les habitudes des réseaux de distribution, caractérisés par l’importance de la bancassurance, le développement coûteux des systèmes d’information des gestionnaires d’actifs pour ces nouveaux produits, une domination historique des assureurs sur le marché des PER individuels, ainsi que des avantages structurels du PER assurantiel par rapport au PER compte-titres.
 
@@ -1905,7 +1802,6 @@ En effet, compte tenu de la structure de coûts complexe de l’assurance vie pr
 [^1]: 1 Rapport précité p. 59.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 PER et fiscalité en cas de décès du titulaire
 
@@ -1928,7 +1824,6 @@ Pour ce faire, les rapporteurs proposent le développement d’un PER dont la ge
 [^1]: 1 Direction de la recherche, des études, de l’évaluation et des statistiques (DREES), « Les masses financières relatives à la retraite supplémentaire », 2021.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Il s’agirait ainsi de s’inspirer de la gouvernance du « National Employment Savings Trust » (NEST) britannique, fonds de pension public. La gestion de ce produit pourrait être confiée à la Caisse des dépôts et des consignations, compte tenu de son statut d’organe financier public et de son expertise en la matière, notamment en raison de la gestion administrative du régime additionnel de la fonction publique.
 
@@ -1951,7 +1846,6 @@ Recommandation n° 13 : pour stimuler la concurrence sur le marché des plans d�
 Niveau d’intervention : législatif et réglementaire.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 ### II. PROTÉGER LES ÉPARGNANTS EN CONTRÔLANT DAVANTAGE
 
@@ -1980,7 +1874,6 @@ L’encadrement des conditions d’exercice de ces intermédiaires, a notamment 
 [^1]: 1 Loi n° 89-1014 du 31 décembre 1989 portant adaptation du code des assurances à l’ouverture du marché européen. 2 Rapport annuel 2020 de l’Orias, p.8.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 Au 31 décembre 2020, l’Orias comptabilise 67 572 intermédiaires, représentant 113 069 inscriptions dans les différentes catégories recensées, compte tenu du cumul d’activités, soit une hausse de 5 % par rapport à 2019. Si le secteur d’activité est en croissance continue depuis plusieurs années, il est également marqué par une importante rotation, comme en témoigne la répartition des demandes entre les inscriptions (43 %), les modifications d’inscriptions (32 %) et les suppressions et radiations (20 %).
 
@@ -2007,7 +1900,6 @@ L’Orias est une association loi 1901 à but non lucratif, dont les statuts son
 Source : commission des finances du Sénat, à partir du rapport annuel 2020 de l’Orias
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Afin de pouvoir s’immatriculer auprès de l’Orias et d’exercer leurs activités professionnelles, ces intermédiaires doivent respecter les conditions suivantes :
 
@@ -2028,7 +1920,6 @@ Dans cette perspective, lors de l’examen de la proposition de loi relative à 
 [^1]: 1 Loi n° 2021-402 du 8 avril 2021 relative à la réforme du courtage de l'assurance et du courtage en opérations de banque et en services de paiement. 2 Pour une information plus détaillée, le lecteur est invité à se reporter au commentaire de l’article unique de la proposition de loi figurant dans le rapport n° n° 331 (2020-2021) de M. Albéric de Montgolfier, fait au nom de la commission des finances, déposé le 3 février 2021.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 Si cette disposition n’a pas été retenue par la commission mixte paritaire, les rapporteurs restent convaincus qu’elle permettrait d’améliorer significativement l’honorabilité de l’ensemble des intermédiaires – dirigeants comme salariés – grâce à un contrôle plus fiable et régulier. Même si ce processus est déjà relativement automatisé par l’Orias, une telle évolution nécessiterait toutefois de conduire une réflexion sur les moyens alloués à l’Orias pour assurer cet élargissement de sa mission actuelle.
 
@@ -2045,7 +1936,6 @@ Les 5617 CIF enregistrés fin 2020 au registre unique des intermédiaires en ass
 [^1]: 1 Selon les données inscrites dans le rapport d’activité de l’Autorité des marchés financiers en 2020. 2 Les données sur la structure de rémunération des CIF ainsi que l’encours géré proviennent du rapport d’activité CIF 2019 de l’AMF (novembre 2020).
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 La co-régulation des conseillers en investissements financiers (CIF)
 
@@ -2072,7 +1962,6 @@ Ces réticences trouvent en partie un écho dans les résultats des contrôles m
 [^1]: 1 Sanctions définies au III de l’article L. 621-15 du code monétaire et financier.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Ce sont malheureusement des défauts récurrents : dans le rapport du pôle commun AMF-ACPR en 2020, les régulateurs parlaient de « lacunes importantes dans les diligences réalisées par les CIF » dans la commercialisation de produits atypiques, voire interdits1.
 
@@ -2085,7 +1974,6 @@ Ces renforcements sont bienvenus, mais encore insuffisants. L’AMF n’a procé
 [^1]: 1 Autorité des marchés financiers et Autorité de contrôle prudentiel et de résolution, Rapport d’activité 2020 du pôle Assurance Banque Épargne, juin 2021.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 Dans ce contexte, et afin de s’assurer que ces associations respectent bien leurs obligations, les rapporteurs ne peuvent que recommander à l’AMF de jouer un rôle plus proactif en matière de contrôle des associations professionnelles de CIF, par le biais de contrôles réguliers. Les orientations et les formations sont certes importantes, mais elles ne suffisent manifestement pas pour harmoniser les pratiques et protéger au mieux les intérêts des épargnants.
 
@@ -2102,7 +1990,6 @@ Par ailleurs, ce devoir de vigilance et de contrôle renforcé des CIF et de leu
 [^1]: 1 Loi n° 2021-402 du 8 avril 2021 relative à la réforme du courtage de l'assurance et du courtage en opérations de banque et en services de paiement. Lors de l’examen de cette proposition de loi, et dans son rapport, le rapporteur Albéric de Montgolfier avait déjà constaté les fragilités du système proposé pour les courtiers. 2 Communication de la Commission au Parlement européen, au Conseil, au Comité économique et social européen et au comité des régions : « Une union des marchés des capitaux au service des personnes et des entreprises – nouveau plan d’action », 24 septembre 2020.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 ### 3. Étendre le champ d’intervention de l’Autorité des marchés financiers au contrôle préalable des investissements défiscalisés dans le logement locatif, notamment en matière de publicité
 
@@ -2117,7 +2004,6 @@ Il paraît nécessaire de confier à l’Autorité des marchés financiers un r�
 [^1]: 1 Prévu à l’article 199 novovicies du code général des impôts. Il existe d’autres dispositifs : le « Denormandie », semblable au Pinel mais applicable aux logements qui font ou qui ont fait l’objet de travaux de rénovation ou de transformation ; le Censi-Bouvard, applicable jusqu’à la fin de l’année 2021 pour les établissements d’aide à la personne. D’autres sont en extinction, comme le « Duflot » ou le « Scellier ». Un descriptif de ces dispositifs et de leurs modalités est disponible ici : https://www.impots.gouv.fr/portail/particulier/deductions-liees-au-logement. 2 Il s’agit notamment de louer le bien en respectant des plafonds de loyer, de le louer sur une durée de six à neuf ans prolongeable à douze ans et de le louer à des ménages dont les ressources sont inférieures à un plafond. 3 Ces taux ont été modifiés en loi de finances et seront, au 1er janvier 2023, de respectivement 10,5 %, 15 % et 17,5 % et, au 1er janvier 2024, de 9 %, 12 % et 14 %. 4 DGCCRF, Rapport d’activité 2020 (avril 2021).
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 - la deuxième s’appuie sur le fait que l’AMF a déjà développé une expertise sur des produits qui ne s’apparentent pas stricto sensu à des produits financiers. L’AMF avait en effet traditionnellement une compétence sur les sujets relatifs à la distribution de produits d’épargne et d’investissements incarnés dans des instruments financiers. Toutefois, le législateur2 a élargi son périmètre d’intervention pour inclure les biens divers, qui offrent une promesse de rendement récurrent associé à un service de gestion3. Ils correspondent à des investissements « atypiques » : vins, œuvres d’art, photovoltaïque, etc. C’est fort de cette expérience dans les biens divers que le mandat de l’AMF serait élargi aux investissements défiscalisés dans l’immobilier locatif. En parallèle, les échanges d’information avec les autres régulateurs, par exemple au sein du groupe de travail AMF-Banque de France-ACPR et DGCCRF, sont à encourager, pour couvrir au mieux les secteurs concernés ;
 
@@ -2134,7 +2020,6 @@ Il paraît nécessaire de confier à l’Autorité des marchés financiers un r�
 [^1]: 1 Selon les données figurant dans le bilan annuel du baromètre des réclamations de consommateurs en 2020, publié par la DGCCRF. 2 Au gré de l’adoption de la loi n° 2014-344 du 17 mars 2014 relative à la consommation (dite loi Hamon) et de la loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique (dite loi Sapin II). 3 Aux termes de l’article L. 551-1 du code monétaire et financier.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Ce sont autant d’instruments disponibles et adaptables au contrôle des offres dans l’investissement locatif, et qui permettraient à l’AMF de pouvoir réagir très rapidement en cas de fraude ou de danger pour les épargnants. Les rapporteurs considèrent en effet que les dispositifs existants sont insuffisants, alors même que l’inspection générale des finances a relevé que, dans la moitié des cas, le rendement net global pour l’investisseur au bout de neuf ans hors effet de la hausse du prix de l’immobilier est négatif1. Les promoteurs et les intermédiaires mettent en effet l’accent sur la réduction fiscale, en obérant les risques liés à l’actif immobilier en lui-même.
 
@@ -2145,7 +2030,6 @@ Que ce soit dans la première ou dans la seconde phase, l’AMF pourrait égalem
 [^1]: 1 Inspection générale des finances, « Évaluation du dispositif d’aide fiscale à l’investissement locatif Pinel », novembre 2019. 2 En intégrant dans le prix du bien l’apport que peut représenter cette dépense fiscale pour l’investisseur.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 L’encadrement des frais dans le dispositif Pinel
 
@@ -2162,7 +2046,6 @@ Niveau d’intervention : Autorité des marchés financiers.
 [^1]: 1 Article 68 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 modifiant l’article 199 novovicies du code général des impôts et décret n° 2019-1426 du 20 décembre 2019 pris pour l'application du X bis de l'article 199 novovicies du code général des impôts et relatif au plafonnement des frais et commissions des intermédiaires intervenant lors d'une acquisition de logement bénéficiant de la réduction d'impôt prévue à cet article. 2 Il s’agit par exemple du risque de défaillance financière de l’exploitant ou du promoteur, des risques liés à la revente et à une éventuelle moins-value, du risque lié à l’absence de locataire (avec deux effets : un manque à gagner du fait de l’absence de loyers et un le risque de voir la dépense fiscale être remise en cause) ou encore des risques portant sur la remise en cause de l’application de la dépense fiscale.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 B. RENFORCER L’ENCADREMENT DES CAGNOTTES EN LIGNE AU
 
@@ -2177,7 +2060,6 @@ Ces inquiétudes ont été relayées par Tracfin. Dans son rapport d’analyse p
 [^1]: 1 Selon les données transmises aux rapporteurs par l’AMF en réponse à leur questionnaire. 2 Rapport du Conseil d’orientation de la lutte contre le blanchiment de capitaux et le financement du terrorisme (COLB) – « Analyse nationale des risques de blanchiment de capitaux et de financement du terrorisme en France », septembre 2019. 3 Les conseillers en investissement participatif (CIP) relèvent quant à eux de l’AMF. Ce statut est propre aux acteurs du financement participatif sous forme de titres financiers. Ils sont également enregistrés auprès de l’Orias. 4 Tracfin, Rapport d’activité et d’analyse 2020, juillet 2021.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Des progrès sont à noter dans le cadre de l’article 41 du portant diverses dispositions d’adaptation au droit de l’Union européenne dans le domaine des transports, de l’environnement, de l’économie et des finances1, qui habilite le Gouvernement à prendre par ordonnance les mesures relevant du domaine de la loi et permettant notamment de modifier les dispositions encadrant la supervision des activités de financement participatif, pour assujettir les cagnottes en ligne aux obligations de lutte contre le blanchiment d’argent et le financement du terrorisme (LCB-FT).
 
@@ -2190,7 +2072,6 @@ Les rapporteurs proposent dans ce cadre d’assujettir systématiquement les act
 [^1]: 1 À la date de rédaction, la loi, adoptée par le Sénat et par l’Assemblée nationale, n’avait pas encore été promulguée. Lien vers le dossier législatif : http://www.senat.fr/dossier-legislatif/pjl20-535.html. 2 Avis n° 569 (2020-2021) de M. Hervé MAUREY, fait au nom de la commission des finances, déposé le 12 mai 2021, sur le projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne dans le domaine des transports, de l’environnement, de l’économie et des finances.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Si les rapporteurs comprennent le souhait initial derrière cette dérogation, à savoir le souci d’alléger la règlementation et d’agir de manière proportionnée face à une population hétérogène et constitué de beaucoup d’acteurs de petite taille, les obligations en matière de LBC-FT et de protection des épargnants sont devenues extrêmement exigeantes et doivent s’imposer à tous. Par ailleurs, ce reporting pourrait ensuite permettre à l’ACPR et au pôle commun AMF-ACPR d’améliorer le ciblage de leurs contrôles sur les acteurs du financement participatif.
 
@@ -2199,7 +2080,6 @@ Recommandation n° 17 : soumettre l’ensemble des acteurs du financement partic
 Niveau d’intervention : Autorité de contrôle prudentiel et de résolution.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -2216,7 +2096,6 @@ Dans cette perspective, nous avons entendu le sujet de la protection des épargn
 Par conséquent, nous avons exclu du champ de nos travaux les thématiques liées à la protection des publics bancaires, qui ont déjà été largement abordées par notre commission, ainsi que les enjeux liés aux règles prudentielles, qui sont assez éloignés de la protection de la clientèle en tant que consommateurs de produits financiers ; nous avons aussi volontairement exclu la question du fléchage de l’épargne vers le financement de l’économie, qui est essentielle à nos yeux, mais s’éloignait du sujet, même si les épargnants y prêtent une attention croissante.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Le champ ainsi défini nous a amenés à entendre des économistes, des spécialistes de l’épargne, des administrations, des associations de professionnels, des autorités nationales et européennes de supervision. Nous avons également adressé deux questionnaires à l’Autorité des marchés financiers (AMF) et à l’Autorité de contrôle prudentiel et de résolution (ACPR). Cela nous a permis de dresser un état des lieux de l’épargne en France du point de vue de la protection des épargnants, et de formuler des propositions.
 
@@ -2233,7 +2112,6 @@ Deuxième constat, la structuration du marché de l’épargne est peu propice �
 D’abord, le modèle historique de la « bancassurance », très implanté en France, a contribué à la success story de l’assurance vie depuis les années 1980. Or, l’assurance vie renforce l’intermédiation du marché de l’épargne français, ce qui a des conséquences très concrètes pour les frais acquittés par les épargnants. En effet, aux frais propres au support d’investissement s’ajoutent les frais de gestion du contrat de l’assureur.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Ensuite, le marché français présente un encours moyen par fonds plus faible que celui constaté dans d’autres pays européens, de l’ordre de 168 millions d’euros en France en 2018, contre 467 millions d’euros au Royaume-Uni. Or cette multiplication des « petits » fonds ne permet pas d’économies d’échelle et pèse nécessairement sur les frais.
 
@@ -2248,7 +2126,6 @@ Nous avons donc voulu évaluer l’impact de ces frais sur la performance nette 
 En premier lieu, il n’existe pas de base de données unique et consolidée, recensant l’ensemble des frais pratiqués. Nous avons donc utilisé les données de l’Autorité européenne des marchés financiers (ESMA), sur 10 ans, en les extrapolant sur des durées de 20, 30 et 40 ans. Les données de l’ESMA s’appuient par ailleurs sur le pays de domiciliation du fonds et ne recouvrent que les frais courants, les frais d’entrée et les frais de sortie. En deuxième lieu, pour les comparaisons européennes, nous nous sommes appuyés sur un portefeuille « composite », avec différents produits : actions, obligations et produits diversifiés. En troisième lieu, nous avons voulu prendre comme exemple un montant d’épargne accessible, avec un versement initial de 5 000 euros et des versements mensuels de 100 euros. Les chiffres sont frappants. Après 10 ans, sur un fonds diversifié, 17 % de la performance sera captée par les frais en France, contre 11 % aux Pays-Bas ou 15 % au Royaume-Uni. Après 40 ans, c’est 57 % de la performance qui sera « perdue », contre 36 % aux Pays-Bas, 51 % au Royaume-Uni et 55 % en moyenne dans l’Union européenne.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Nous avons estimé les effets d’une baisse de 0,3 point des frais de gestion pour le même portefeuille : un épargnant gagnerait environ 500 euros à 10 ans, puis 2 500 euros à 20 ans, 8 500 euros à 30 ans et près de 19 000 euros après 40 ans. Les écarts les plus significatifs sont, à cet égard, ceux que l’on peut constater entre gestion active et gestion passive. En investissant dans un fonds indiciel en actions, produit qui se distingue par ses frais beaucoup plus faibles qu’un même fonds en actions à gestion active, un épargnant accroîtra son rendement d’environ 16 % au bout de 30 ans, soit 44 500 euros dans notre cas-type.
 
@@ -2261,7 +2138,6 @@ Au préalable, il convient d’indiquer que la question de la suppression des r�
 Sur ce sujet, les assureurs et leurs intermédiaires, d’une part, et les intermédiaires financiers, d’autre part, ne sont pas logés à la même enseigne. En effet, si la directive « DDA » autorise la conservation des rétrocessions de commissions dès lors qu’elles n’ont pas d’impact négatif sur la qualité du service, la directive « MIF 2 » l’interdit pour le conseil indépendant, et l’autorise sous certaines conditions pour le conseil dit « non indépendant ». Dans cette dernière hypothèse, les conditions pour les conserver sont toutefois un peu plus exigeantes que pour les assureurs, dans la mesure où la directive prévoit que la rémunération par rétrocession doit permettre d’améliorer la qualité du service rendu. Ainsi, il n’est pas étonnant qu’un seul prestataire de services d’investissement ait choisi d’opter pour le statut d’indépendant en France.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 Toutefois, au terme de nos travaux, nous avons exclu à ce stade une suppression sèche des rétrocessions, pour plusieurs raisons. L’expérience néerlandaise montre que leur suppression peut se traduire par une offre de produits plus limitée pour l’épargnant, les distributeurs ne vendant plus que les produits gérés par le groupe financier auquel ils appartiennent. Il y a aussi une dimension culturelle. Comme cela a été précédemment souligné, les épargnants français sont réfractaires à la pratique des honoraires, seule alternative à la rémunération en l’absence de rétrocessions. Enfin, la suppression des rétrocessions uniquement pour les intermédiaires financiers qui en bénéficient aujourd’hui augmenterait encore les divergences réglementaires entre ceux-ci et les assureurs.
 
@@ -2274,7 +2150,6 @@ Il nous paraît aussi souhaitable de renforcer l’encadrement des commissions d
 Les auditions ont fait état de divergences réglementaires importantes entre le secteur assurantiel et les intermédiaires financiers. Or ces divergences encouragent une concurrence réglementaire entre les produits, sans lien avec la performance servie à l’épargnant. Dans cette perspective, nous recommandons d’aligner les règles applicables aux intermédiaires financiers aux assureurs en ce qui concerne la conservation des rétrocessions pour le conseil non indépendant. De plus, nous recommandons de préciser le cadre législatif du mandat d’arbitrage en assurance vie, les sociétés de gestion de portefeuille étant aujourd’hui soumises par l’AMF à des règles plus strictes que les assureurs, en l’absence d’un cadre législatif dédié.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 M. Jean-François Husson, rapporteur. – Notre deuxième axe vise à permettre à l’épargnant de faire un choix plus éclairé.
 
@@ -2289,7 +2164,6 @@ Notre troisième axe consiste à développer et à adapter les produits existant
 Premièrement, s’agissant du plan d’épargne en actions (PEA), nous nous sommes interrogés sur la limite géographique actuellement en vigueur. Seules les actions cotées de l’Union européenne sont en effet aujourd’hui éligibles. Or l’avantage fiscal attaché au PEA se justifie pleinement par la volonté d’orienter l’épargne des Français vers le financement de l’économie nationale ou européenne. Nous avons donc écarté la suppression de cette limitation. En revanche, il nous semble important d’apporter des améliorations en cas d’acquisition d’une action inéligible. Ainsi, il conviendrait d’imposer aux banques de bloquer immédiatement l’achat par leurs clients d’actions inéligibles, et, en cas de litige ou de défaut d’information de l’épargnant, de prévoir un dédommagement partiel de celui-ci.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 Deuxièmement, il nous semble indispensable d’augmenter la taille des fonds fiscaux, ceux qui permettent d’investir dans des sociétés non cotées en bénéficiant d’un avantage fiscal. Cela permettra de réaliser des économies d’échelle, qui se répercuteraient nécessairement sur le niveau de frais facturés aux épargnants.
 
@@ -2304,7 +2178,6 @@ En tout état de cause, nos travaux nous ont convaincus que la transférabilité
 Pour ce faire, nous vous proposons deux recommandations. D’une part, nous suggérons de clarifier dans la loi les modalités de transfert au sein d’un même assureur afin de permettre d’aller vers une automaticité des demandes des épargnants. En effet, aujourd’hui, les assureurs semblent appliquer chacun leur politique d’acceptation des transferts, même si un engagement de place a récemment été pris pour remédier à la difficulté. D’autre part, nous souhaitons proposer à nouveau la transférabilité totale entre assureurs, sous réserve que le contrat ait été souscrit depuis plus de huit ans. Un plafond annuel de transfert pourrait également être prévu afin d’éviter des migrations massives, avec des rachats en catastrophe, et de sécuriser le secteur. Ces deux « garde-fous » nous semblent constituer un bon compromis avec le secteur, qui peine encore parfois à s’ouvrir à la concurrence.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Enfin, s’agissant du plan d’épargne retraite (PER), sa simplification par la loi « Pacte » lui a permis de rencontrer un franc succès. Fin 2020, l’encours total des PER représente 270 milliards d’euros, soit 12 % de plus qu’en 2019, et, pour la première fois, les épargnants considèrent que le PER constitue le meilleur placement pour la retraite, avant l’assurance vie. Ces évolutions nous semblent aller dans le bon sens, en particulier dans un contexte marqué par un avenir compromis pour les fonds euros.
 
@@ -2319,7 +2192,6 @@ M. Albéric de Montgolfier, rapporteur. – Le quatrième axe consiste à accent
 En outre, il serait opportun de confier à l’Organisme pour le registre unique des intermédiaires en assurance, banque et finance (Orias) le contrôle de l’honorabilité des dirigeants et des salariés immatriculés auprès de ce registre. À l’heure actuelle, l’Orias exerce seulement un contrôle sur les dirigeants, grâce à un accès direct au casier judiciaire national. Le contrôle des salariés relève quant à lui de l’employeur et s’exerce sur le fondement d’une attestation sur l’honneur ou d’une copie d’un extrait de casier judiciaire. Or il est aisé de se procurer un faux extrait de casier judiciaire sur internet. Il serait dès lors préférable qu’un « tuyau » direct permette de contrôler les salariés de façon automatisée, ce qui éviterait d’ailleurs des charges supplémentaires. Il s’agit là de reprendre un apport de notre commission lors de l’examen de la proposition de loi sur la réforme du courtage en début d’année qui n’avait pas été retenu par la commission mixte paritaire.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Ensuite, s’agissant des conseillers en investissements financiers (CIF), ils font l’objet d’une corégulation via un système d’adhésion obligatoire à des associations professionnelles agréées par l’AMF, qui contrôlent elles-mêmes leurs adhérents. Ces associations devraient être soumises à un contrôle régulier, d’autant que l’AMF transmet désormais des signalements aux associations, en fonction des risques identifiés sur les CIF.
 
@@ -2334,7 +2206,6 @@ M. Roger Karoutchi. – En résumé, heureusement que les Français sont épargn
 L’opinion publique – j’en fais partie – est captive. Les Français ne sont pas spécialistes des produits de placement. Ils épargnent donc sur les produits les plus reconnus, qui ne rapportent rien ou pas grand-chose ; ils sont assommés de taxes et de frais de gestion. Quand valorisera-t-on enfin l’épargne des Français ?
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 Bercy prépare un texte sur les droits de succession, en vertu duquel les bénéficiaires de contrats d’assurance vie verraient leurs avantages progressivement supprimés. Quand il ne restera plus aucun avantage, soit les Français dépenseront pour consommer – c’est d’ailleurs peut-être l’objectif visé –, soit ils se tourneront vers la pierre ou d’autres placements plus concrets.
 
@@ -2353,7 +2224,6 @@ En réalité, ce sont les prélèvements de l’État qui pèsent le plus. La co
 Vous recommandez de réglementer les intermédiaires. Cela me gêne particulièrement. Comme toujours, on considère que l’épargnant est crédule, qu’il est victime. En conséquence, on privilégie une protection de l’épargne au lieu de valoriser le travail et sa rémunération.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 Si le PER fonctionne mieux que l’assurance vie, c’est parce que les versements à l’entrée sont déductibles fiscalement et socialement. Au terme, l’épargnant récupère un capital, ce qui était impossible par le passé. Le problème, c’est le prélèvement fiscal. Nos rapports devraient y accorder plus d’attention.
 
@@ -2374,7 +2244,6 @@ Mme Vanina Paoli-Gagin. – Je vous remercie, messieurs les rapporteurs, pour ce
 Par la recommandation n° 9, vous suggérez de rehausser la taille des fonds fiscaux, qui permettent d’investir dans des entreprises non cotées. Cela signifie-t-il aussi réévaluer le ticket moyen à l’entrée pour souscrire une part de fonds ? Je vois mal comment cela pourra être réalisé : le montant investi par un souscripteur est en baisse constante. Vouloir constituer d’importants fonds est une bonne chose. Mais, plus les fonds sont gros, plus il est difficile de sortir des taux de rentabilité interne (TRI). Bref, votre recommandation vise-t-elle la taille du fonds ou le montant même de la souscription ?
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 M. Claude Raynal, président. – La définition des épargnants pose question. De quoi parle-t-on ? Combien de personnes sont-elles concernées ? Il convient de distinguer l’épargne de précaution et le placement proprement dit, réalisé dans une perspective de rentabilité. Il nous faudrait dresser une typologie des épargnants.
 
@@ -2395,7 +2264,6 @@ M. Thierry Cozic. – L’épargne ressemble à une sorte de jungle qui compte �
 M. Albéric de Montgolfier, rapporteur. – La question de notre collègue Patrice Joly est très éclairante. La gestion indicielle, qui se contente de suivre l’indice, sans stratégie sur les actifs, offre une performance supérieure à la gestion pilotée d’un portefeuille. En pratique, il est très difficile de battre l’indice à long-terme. Cela explique le succès des produits uniquement indiciels aux États-Unis.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 Tout travail mérite salaire ; il est bien sûr tout à fait normal qu’un intermédiaire financier soit rémunéré. Cependant, en France, la rémunération pèse sur le rendement et certaines formes de rémunération sont très contestables. Rémunérer le conseil ne fait pas partie de la culture française. C’est pourquoi nous n’avons pas proposé de prohiber les rétrocessions de commissions, contrairement au Royaume-Uni et aux Pays-Bas.
 
@@ -2412,7 +2280,6 @@ Souvent, les bénéfices immédiats d’avantages fiscaux l’emportent sur la v
 Je ne suis pas non plus un adepte de la surrèglementation, monsieur Delahaye. Mais il faut oser stimuler la concurrence – ce ne peut être que profitable ! Si l’on ne fait pas bouger les choses, l’épargnant aura une rémunération moindre, alors qu’il faut aussi renforcer sa confiance. L’assurance vie demeure par ailleurs très dynamique : nous avons certes constaté une décollecte sur les contrats d’assurance vie en 2020. Cependant, une collecte de plus de 10 milliards d’euros sur les huit premiers mois de l’année 2021 a ensuite été réalisée.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 Il faut aussi se préoccuper des PER sous forme de comptes-titres, car ils présentent une possibilité de rémunération plus forte. Au sein de l’assurance vie, les unités de compte connaissent par ailleurs un fort développement et représentent 38 % de la collecte au cours des derniers mois.
 
@@ -2433,14 +2300,12 @@ M. Jean-François Husson, rapporteur. – Madame Paoli-Gagin, les fonds de plus 
 Enfin, et nous insistons sur ce point, davantage de transparence et de conseil ne pourra que renforcer le choix des épargnants. Ainsi, Monsieur Cozic, même si je suis plutôt favorable aux idées libérales, je pense qu’il faut un cadre, afin que les dispositifs soient réglementés et, si possible, justement réglementés, de manière à avoir de la stabilité et de la visibilité.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 M. Albéric de Montgolfier, rapporteur. – L’épargne des Français est globalement abondante. Il s’agit non pas de sur-réglementer, mais d’encadrer et d’inciter à aller vers de nouveaux produits. À mon sens, avec le retour de l’inflation, cela va devenir de plus en plus essentiel.
 
 La commission a autorisé la publication de la communication des rapporteurs sous la forme d'un rapport d'information.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2483,7 +2348,6 @@ La commission a autorisé la publication de la communication des rapporteurs sou
 - Mme Véronique BENSAID-COHEN, conseillère parlementaire auprès du Gouverneur de la Banque de France.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 ### Fédération française de l’assurance (FFA)
 
@@ -2526,7 +2390,6 @@ La commission a autorisé la publication de la communication des rapporteurs sou
 - M. Damien BRISEMONTIER, chargé d’affaires institutionnelles.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 ### Fédération des associations indépendantes de défense des épargnants pour la retraite (FAIDER)
 
@@ -2565,7 +2428,6 @@ La commission a autorisé la publication de la communication des rapporteurs sou
 - M. Nicolas DUCROS, délégué général de la CNCGP.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 ### Autres
 

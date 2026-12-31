@@ -34,7 +34,6 @@ errata: []
 ## 2014
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Participations financières de l’Etat
 
@@ -49,7 +48,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 3 -->
 
 ### Synthèse
 
@@ -66,7 +64,6 @@ Par ailleurs, tout en reposant en recettes sur d’importantes dotations budgét
 Le montant des recettes s’est élevé en 2014 à 6,9 Md€ pour une prévision de 10,01 Md€. Ces recettes provenaient de produits de cession et de remboursement pour 1,9 Md€ – hors recette provenant du produit de la cession de 1 % du capital d’Airbus Group (451 M€), non comptabilisée au CAS – et de versements du budget général pour 5,01 Md€.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 L’exercice 2014 a été marqué par deux opérations significatives : la cession de 3,1 % du capital de GDF Suez pour un montant de 1,5 Md€ et le prélèvement sur les réserves de GIAT via une réduction de capital de 200 M€.
 
@@ -87,7 +84,6 @@ Concernant le PIA 2, si le caractère patrimonial des interventions en fonds pro
 La sincérité du CAS apparaît enfin menacée, à la suite de la modification des statuts de Sogepa survenue le 15 avril 2014, qui élargit considérablement l’objet et le périmètre de cette société initialement spécialisée dans l’aéronautique et la défense.
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 5 -->
 
 Compte tenu de la très large marge d’action offerte par cette modification, la Sogepa pourrait devenir un vecteur permettant à l’Etat de s’affranchir des règles de gestion budgétaire régissant le CAS ainsi que des contraintes de périmètre pesant sur l’APE. Les opérations de cession et d’acquisition de participation via Sogepa peuvent en effet être faite sans remontée vers le CAS, ce qu’illustrent deux opérations effectuées en 2014 : la cession de 1 % du capital d’Airbus Group (451 M€), sans remontée aucune de son produit, et l’acquisition d’actifs PSA Peugeot-Citroën, dont seuls 300 M€ (sur une dépense totale de 800 M€) ont été imputés au CAS, à l’occasion de l’augmentation de capital de Sogepa.
 
@@ -102,7 +98,6 @@ Pratiquement aucun objectif n’est fixé, concernant l’objectif 1-Veiller à 
 Concernant l’objectif 2 -Assurer le succès des opérations de cessions des participations financières, les indicateurs ont été très simplifiés et montrent que la cession des actifs de GDF Suez l’a été dans des conditions satisfaisantes. Toutefois et ainsi que déjà formulé par la Cour en 2014, ces indicateurs ne concernent que les cessions directement réalisées par l’Etat et non celles réalisées par l’intermédiaire d’entités sous contrôle de l’APE, à l’instar de Sogepa.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Marge de manœuvre pour l’exercice 2015
 
@@ -125,7 +120,6 @@ Recommandation n°2 : intégrer dans le champ des indicateurs de performance de 
 Cette recommandation n’a pas été mise en œuvre. En particulier, la cession des titres d’Airbus-Group (qui n’a toutefois, il est vrai, pas « donné lieu à recette » pour le CAS), n’a pas été reprise dans le calcul des indicateurs de performance.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 7 -->
 
 ###### Les recommandations formulées au titre de la gestion 2014
 
@@ -134,7 +128,6 @@ Recommandation n°1 (APE) : intégrer dans le champ des indicateurs de performan
 Recommandation n°2 (APE) : compléter l’information budgétaire relative au CAS PFE par une information sur l’ensemble des opérations financières réalisées par les entités sous contrôle de l’APE, en particulier Sogepa, et ayant une portée significative au sens des dispositions des 1 à 3° du I de l’article 26 de l’ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique. Soumettre ces opérations aux mêmes indicateurs que ceux retenus pour l’objectif 2 du programme 731 (recommandation nouvelle).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -156,7 +149,6 @@ Recommandation n°2 (APE) : compléter l’information budgétaire relative au C
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 9 -->
 
 ## Introduction
 
@@ -169,7 +161,6 @@ La politique de l’Etat actionnaire est exercée, selon les modalités d’exer
 [^1]: 1 Article 21 I. LOLF « Les opérations de nature patrimoniale liées à la gestion des participations financières de l'Etat, à l'exclusion de toute opération de gestion courante, sont, de droit, retracées sur un unique compte d'affectation spéciale ». 2 Le décret n°2004-963 du 9 septembre 2004 modifié, portant création du service à compétence nationale APE, comporte une annexe définissant son périmètre. 3 Le service à compétence nationale Agence des participations de l'Etat agit sous l'autorité conjointe du ministre de l'économie et des finances et du ministre du redressement productif : ― pour toute question relevant de la stratégie industrielle d'une entreprise ou d'un organisme figurant sur la liste annexée au décret du 9 septembre 2004 susvisé, à l'exception des entreprises relevant du secteur bancaire ou des assurances ; ― pour l'ensemble des questions recouvrant des enjeux de politique industrielle et dont la portée excède le périmètre d'une seule des entreprises et organismes figurant sur la liste annexée au décret du 9 septembre 2004 susvisé. 4 M. Régis Turrini a été nommé à compter du 1er septembre 2014.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les résultats de cette politique font l’objet, depuis 2001, du rapport relatif à l’Etat actionnaire, annexe générale « jaune » au projet de loi de finances.
 
@@ -190,7 +181,6 @@ Les évolutions législatives et réglementaires adoptées en 2014 n’ont entra
 Institué par l’article 21 de la LOLF, le CAS PFE retrace, conformément aux dispositions de l’article 48 de la loi de finances 5 Permettant notamment à l’Etat actionnaire de bénéficier, dans certaines circonstances, de droits de votes doubles pour ses participations dans les sociétés dont les actions sont admises aux négociations sur un marché réglementé. 6 Visant notamment, selon le communiqué de presse du Conseil des ministres du 20 août 2014, à aligner sur le régime de droit commun des sociétés le cadre législatif applicable à la gouvernance des sociétés à participation publique, élargir le vivier de représentation de l’Etat dans les conseils d’administration et à simplifier le cadre juridique applicable aux opérations sur le capital, tout en maintenant un contrôle des opérations de cession lorsqu’elles ont une portée significative.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 11 -->
 
 n°2005-1719 du 30 décembre 2005 pour 2006, les opérations de nature patrimoniale liées à la gestion des participations financières de l’Etat, à l’exclusion de toute opération de gestion courante. Ainsi le compte comporte :
 
@@ -209,7 +199,6 @@ Le texte organique exclut explicitement toute opération de gestion courante qui
 [^7]: 7 NB. Les dividendes perçus par l’Etat au titre de ses participations sont comptabilisés en recettes non fiscales dans le budget général de l’Etat et non au CAS PFE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En recettes, ce compte peut, par exception prévue à l’article 21 de la LOLF, être alimenté sans limite par des versements du budget général.
 
@@ -238,7 +227,6 @@ Les statuts de Sogepa (ex-Société de gestion de participations aéronautiques)
 [^8]: 8 Schéma retenu de préférence à une participation directe car permettant, selon l’APE, une représentation mixte (issue de l’administration et du monde de l’entreprise) de l’Etat personne morale, conformément à la nouvelle doctrine de l’Etat actionnaire. 9 Changement actionnarial ayant vu la sortie de Daimler et de Lagardère SCA afin de maintenir la parité franco-allemande. 10 Parallèlement, le décret du 8 août 1979 relatif au conseil d’administration de SOGEPA a été abrogé par le décret du 25 avril 2014.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 13 -->
 
 -et généralement, toutes opérations, qu’elles soient financières, commerciales, industrielles, civiles, immobilières ou mobilières pouvant se rattacher directement ou indirectement à l’objet social et à tous objets similaires ou connexes, ainsi que de nature à favoriser directement ou indirectement le but poursuivi par la société, son extension, son développement, son patrimoine social.
 
@@ -261,7 +249,6 @@ a) La prise et la gestion de participations dans toutes sociétés exerçant, di
 [^11]: 11 Version antérieure au 15 avril 2014 des statuts de Sogepa : (Article 2 – objet) la Société a pour objet, directement ou indirectement, soit en France soit en tous autres pays :
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’APE a elle-même rappelé ces points dans sa réponse à la Cour des comptes.
 
@@ -284,7 +271,6 @@ Cette évolution aboutit de fait à affecter la transparence de la gestion des p
 Le fait que les opérations conduites par Sogepa peuvent être retracées dans les comptes combinés présentés par l’APE dans son rapport annuel n’est par ailleurs pas de nature à assurer une lisibilité suffisante de l’action de l’Etat dans le CAS PFE. Ces opérations ne sont en effet pas retracées dans la comptabilité budgétaire et sont totalement absentes des documents de présentation budgétaire du compte (PAP et RAP).
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 15 -->
 
 L’ensemble de ces observations a donné lieu à des engagements de l’APE qui sont évoqués page 27 du présent rapport.
 
@@ -314,7 +300,6 @@ Par ailleurs, le montant des cessions envisagées pour 2014 représentait 6,2 % 
 En dépenses, la plus grande part des crédits votés en LFI était dédiée au programme 731, c’est-à-dire aux opérations en capital intéressant les participations financières de l’Etat, soit 8,51 Md€, et dans une moindre mesure au programme 732, dédié au désendettement de l’Etat et de ses établissements publics.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Cette dernière inscription, bien que très inférieure aux 4 Md€ prévus en LFI 2013, n’a pas fait l’objet d’annulation, dérogeant ainsi à la pratique des exercices précédent, dictée depuis le début de la crise par la mise en sommeil de la politique de désendettement.
 
@@ -342,7 +327,6 @@ Sur l’exercice 2014, le CAS PFE affiche un solde négatif de 418 M€ et un so
 Cette évolution est au demeurant amplifiée par l’absence, en recettes, du montant du produit de la cession de 1 % du capital d’Airbus (451 M€) et, en dépense, de son réemploi.  L’appréciation de l’exécution du CAS PFE en 2014 s’en trouve brouillée.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 17 -->
 
 <!-- tableau id=p017-t193 pages=17 -->
 - **Titre** : Tableau 3 : Programmation et exécution des crédits en 2014
@@ -375,7 +359,6 @@ L’exercice 2014 a été marqué par deux opérations de cession significatives
 [^12]: 12 Après cession, l’Etat détient encore 33,6 % du capital de GDF Suez (l’opération de cession prévoyait la possibilité de réduire la détention de capital à 33,1 %), seuil qui sera abaissé à moins de 33,3 % après l’offre réservée aux salariés à venir en 2015
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 -Prélèvement sur les réserves de GIAT par le biais d’une réduction de capital. Lors de l’assemblée générale du 7 avril 2014, le capital social de GIAT a été augmenté de 200 M€ par incorporation de réserves, pour le porter de 60 M€ à 260 M€. Le capital a dans un deuxième temps été réduit pour le ramener à 60 M€, les actions étant annulées. Le résultat en a été le versement de 200 M€ à l’État, sur le CAS PFE, en complément du dividende de 38 M€ versé par GIAT au budget général de l’Etat au titre de l’année 2013. L’opération avait notamment pour objet le financement de la montée au capital de PSA Peugeot-Citroën.
 
@@ -394,7 +377,6 @@ L’exercice 2014 a été marqué par deux opérations de cession significatives
 conformément aux dispositions de l’article 11 de la loi n°86-912 du 6 août 1986 relative aux modalités de privatisations, en cas de souscription maximale. 13 La SFEF a été mise en sommeil sous le régime de la cessation temporaire d’activité par décision de l’assemblée générale mixte du 28 novembre 2014 suite aux remboursements des derniers encours de prêts aux établissements bancaires.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 19 -->
 
 nationale des services à la personne (ANSP) pour un montant global de 2,7 M€.
 
@@ -419,7 +401,6 @@ Il est à noter que le financement des actions du PIA 2 est intégralement assur
 [^14]: 14 Baisse annuelle à nuancer au regard de l’appréciation récente de certains titres, notamment Airbus Group (+36 % entre le 31 décembre 2014 et le 1er mars 2015). 15 « « Afin de respecter la stratégie de financement de l’Etat, les dépenses liées au nouveau PIA monteront en puissance progressivement. Elles prendront le relais du PIA actuel, les recettes issues de cessions de participations de l’Etat contribueront à son financement grâce à une gestion active et responsable du patrimoine de l’Etat » (discours du Premier ministre du 9 juillet 2013 repris au rapport fait au nom de la
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### B - Les dépenses de l’exercice 2014 sont supérieures aux recettes
 
@@ -454,7 +435,6 @@ a) Les dépenses ressortant du périmètre de l’APE (668 M€)
 commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale sur le PLF pour 2015).
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 21 -->
 
 Cette opération a pour objet de contribuer au financement du démantèlement d'installations nucléaires.
 
@@ -471,7 +451,6 @@ Cette opération a pour objet de contribuer au financement du démantèlement d'
 [^16]: 16 Cet achat avait pour objet de permettre à l’Etat de devenir actionnaire direct de la SNCM afin de pouvoir verser les 30 M€ consenties au titre d’avances d’actionnaires directement à partir du CAS PFE et non via CGMF, conformément à l’arbitrage du Premier ministre en réunion interministérielle du 21 janvier 2014.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 -Des frais divers, pour un montant global de 1,88 M€, ont été entraînés par l’achat des actions AREVA, au titre du paiement de la taxe sur les transactions financières, ainsi que par les opérations de cession de titres GDF Suez et Safran et l’augmentation de capital de Sogepa.
 
@@ -490,7 +469,6 @@ Les dépenses du PIA 2 ressortent du CAS PFE pour autant, d’une part, qu’ell
 Les dépenses liées au PIA 2 sont affectées conformément aux conventions signées entre l’Etat et l’opérateur désigné pour en assurer la gestion, le CAS PFE n’étant toutefois, selon l’APE, que le véhicule budgétaire permettant d’assurer la dépense pour la part des crédits destinés à des opérations patrimoniale17.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 23 -->
 
 <!-- tableau id=p023-t233 pages=23 -->
 - **Titre** : Tableau 5 : Affectation des crédits du PIA 2 par programme d’origine, convention et montants ressortant du CAS PFE
@@ -518,7 +496,6 @@ Pour l’ensemble des opérations ayant fait l’objet d’un financement via le
 -L’avenant n°1 du 9 décembre 2014 à la convention du 29 novembre 2013 entre l'Etat et BPI-Groupe (action « Programme de soutien à l'innovation majeure ») prévoit que les sommes perçues au titre du retour sur investissement sur les interventions en fonds propres « seront intégralement reversées en recettes au budget général de l’Etat » (article 17 Le pilotage des opérations revenant au Commissariat général à l’investissement et l’appréciation de la performance étant renvoyé au volet ad hoc du programme d’origine des crédits au sein du budget général. 18 « II. - Sauf dérogation expresse prévue par une loi de finances, aucun versement au profit du budget général, d'un budget annexe ou d'un compte spécial ne peut être effectué à partir d'un compte d'affectation spéciale » (article 21, LOLF).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 11.2.), en contradiction avec l’interprétation stricte de la règle précédemment rappelée.
 
@@ -537,7 +514,6 @@ France (3 317 M€)
 Contrairement à l’exercice précédent et à la politique menée depuis 2009, les crédits de paiement en faveur du désendettement de l’Etat et de ses établissements publics n’ont pas été annulés. Dès lors, si le plafond de dépenses défini pour le programme 732 (1,5 Md€) a été inférieur à celui retenu en 2013 (4 Md€), l’exécution de cette dépense est en rupture avec le caractère largement théorique des montant inscrits ces dernières années et doit être soulignée.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 25 -->
 
 #### III - Appréciation d’ensemble
 
@@ -556,7 +532,6 @@ C’est ainsi le cas pour l’action « Projets industriels d’avenir », la co
 [^19]: 19 L’APE indique sur ce point que « ce versement de 30 M€, effectué en trois tranches « au gré des besoins constatés » par la direction financière de la SNCM, conformément à la décision du cabinet du Premier ministre, correspondait à la défense des intérêts de l’Etat actionnaire ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Enfin, il convient de souligner que n’ont pas été inscrites au CAS PFE certaines opérations conduites dans le cadre du PIA 1, pour un montant total de 382 M€, ainsi que relevé dans le cadre de l’enquête conduite en 2015 par la Cour des comptes sur la gestion budgétaire et financière du PIA. Il s’agit de :
 
@@ -573,7 +548,6 @@ Bien que relevant d’exercices budgétaires antérieurs à 2014, ces dernières
 Compte tenu de la très large marge d’action offerte par la modification de ses statuts et de la possibilité d’effectuer des opérations significatives de cession et d’acquisition sans remontée vers le CAS – indépendamment de toute appréciation de l’opportunité des opérations effectuées –, la Sogepa pourrait devenir un vecteur permettant de s’affranchir des règles de gestion et de transparence budgétaire pesant sur le CAS ainsi que des contraintes de périmètre définies par le décret n°2004-963 du 9 septembre 2004 modifié. L’absence de remontée au CAS PFE du produit de la cession de 1 % du capital d’Airbus Group, via Sogepa et pour un montant de 451 M€) est l’illustration de ce risque, 20 Il doit au demeurant être noté que ces dispositions sont non seulement contraires aux dispositions légales mais aussi en contradiction avec les instructions du ministre délégué chargé du budget dans sa note aux ministres n°2010-12-5030 du 8 janvier 2014 prévoyant explicitement que « les produits de cession reviennent au compte d'affectation spéciale Participations financières de l'Etat »
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 27 -->
 
 indépendamment de l’appréciation sur l’opportunité de cette opération21 et de la justification apportée au titre de sa réutilisation intégrale pour une opération d’acquisition. Il en va de même avec l’opération d’acquisition d’actifs PSA Peugeot-Citroën, toujours par Sogepa et pour un montant global de 800 M€, qui n’a fait l’objet que d’une imputation partielle au CAS PFE, pour le seul montant de 300 M€ consacré à l’augmentation de capital de Sogepa.
 
@@ -592,7 +566,6 @@ Toutefois, concernant l’objectif 1- Veiller à l’augmentation de la valeur d
 [^21]: 21 Rapportée à l’indicateur de performance fondé sur l’écart entre le produit de cession et la valeur boursière moyenne des six mois précédant et suivant l’opération, la cession des titres Airbus Group a été faite dans des conditions financières satisfaisantes (+49 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t215 pages=28 -->
 - **Titre** : Tableau 6 : Mesure de la performance des entreprises du périmètre (objectif 1) et du succès des opérations de cession de participations financières (objectif 2)
@@ -620,7 +593,6 @@ Concernant l’objectif  2 - Assurer le succès des opérations de cessions des 
 Toutefois et ainsi que déjà formulé par la Cour en 2014, ces indicateurs ne concernent que les cessions directement réalisées par l’Etat.  Les opérations réalisées par l’intermédiaire d’entités sous contrôle de l’APE, à l’instar de la Sogepa, ne sont pas couvertes quand bien même elles sont significatives au regard du portefeuille de l’Etat.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 29 -->
 
 ##### C - Compte tenu des engagements envisagés par l’Etat pour l’exercice 2015, sa marge de manœuvre est étroite
 
@@ -643,7 +615,6 @@ S’ajoutent à ces engagements des prévisions de dépenses supplémentaires co
 [^22]: 22 Cette opération, initialement validée en Conseil de défense du 21 janvier 2015 (à défaut de pouvoir financer les capacités opérationnelles des armées par la vente des fréquences hertziennes) a toutefois finalement fait l'objet d'un arbitrage défavorable en conseil des ministres du 20 mai 2015, au profit d'une solution de financement appuyée sur l'affectation de crédits budgétaires et de produits de cessions immobilières ou d'équipements militaires. Sa mise en œuvre en 2015 est donc très peu probable.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 -La possibilité pour l’Etat de mettre en œuvre son option d’achat sur un volume de titres pouvant représenter jusqu’à 20 % du capital d’Alstom. Cette option d’achat, faisant suite à l’accord conclu entre l’Etat et le groupe Bouygues, est valide pour une période de 20 mois à compter de la finalisation du rapprochement Alstom/GE, soit jusqu’au début 2017. L’exercice de la totalité de cette option entraînerait une dépense à minima de 2 180 M€23.
 
@@ -660,7 +631,6 @@ Au vu de ces éléments, le montant « notionnel » de produits de cession prév
 [^23]: 23 Au cours actuel (1er mars 2015), 20 % du capital valent 1,75 Md€. Au cours plancher fixé dans les accords avec Bouygues (35 € moins une décote de 2 à 3 %), la levée totale de l’option représenterait un investissement de 2,18 Mds€ (source APE). 24 Investissement-cible de 1 Md€ sur une durée de 5 ans renouvelable une fois.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 31 -->
 
 Dès lors, même en tenant compte de la faible probabilité que l’Etat engage courant 2015 la constitution de SPV ni exerce son option d’achat sur Alstom non plus qu’une souscription complète concernant le projet de logements, et sans exclure enfin la possibilité de remettre en sommeil la politique de désendettement de l’Etat et de ses établissements, sa marge de manœuvre paraît étroite.
 
@@ -683,7 +653,6 @@ Recommandation n°2 : intégrer dans le champ des indicateurs de performance de 
 Cette recommandation n’a pas été mise en œuvre.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En particulier, la cession des titres d’Airbus-Group (qui n’a toutefois  pas donné lieu à recette pour le CAS) n’a pas été reprise dans le calcul des indicateurs de performance.
 

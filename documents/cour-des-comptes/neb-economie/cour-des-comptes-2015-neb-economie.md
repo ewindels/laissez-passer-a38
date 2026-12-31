@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Économie
 
@@ -81,7 +80,6 @@ AE CP
 1,79
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 3 -->
 
 #### Les dépenses de la mission par nature (en % des CP) :
 
@@ -148,7 +146,6 @@ opérateurs exécutés
 [^2]: 2 637 2 585
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- tableau id=p004-t145 pages=4 -->
 |  |
@@ -170,7 +167,6 @@ A périmètre constant, la mission se caractérise par une diminution de ses res
 [^1]: 1 Données RAP 2014.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 5 -->
 
 In fine, des annulations de crédits importantes (44,83 M€ en AE et 52,53 M€ en CP) ont été possibles en cours d’année, contreparties nécessaires à l’ouverture de crédits supplémentaires sur d’autres priorités (sécurité, défense…) par les décrets d’avance. L’effort principal a essentiellement reposé sur le programme 134 (forte baisse des dépenses d’intervention, avec un certain effort de sélection des dispositifs de soutien aux entreprises), ainsi que sur le programme 305 (baisse de la rémunération des prestations de la Banque de France). Toutefois, et comme en 2014, ces annulations sont à mettre en regard d’une demande de report à 2016 du paiement de 50 M€ au titre des aides pour le transport de la presse.
 
@@ -187,7 +183,6 @@ Le schéma d’emplois initial de la mission (-143 ETP), qui a fait l’objet de
 Comme les années précédentes, l’évolution globale à la baisse du plafond d’emploi du programme 134 masque une augmentation significative du nombre d’agents de catégorie A, ce qui conduit à la longue à une hausse sensible du poids des catégories A et A+ (de 58 % en
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 2013 à 66 % en 2015) dont la soutenabilité à long terme devrait être évaluée.
 
@@ -208,7 +203,6 @@ Deux constats principaux peuvent toutefois être effectués :
 [^2]: 2 Hors dépenses liées au nouveau périmètre du programme 134 (transferts de LNE et d’Atout France), au PIA, au programme 343 et aux aides à la presse. 3 Le ministère souligne ainsi que « les dotations en HT2 (CP) sont passées de 430 M€ en 2013 à 332 M€ en 2015 ». 4 Abondement de 25 M€ du fonds de garanties de BPiFrance financement en 2014.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 7 -->
 
 continue à mettre en évidence quelques marges de manœuvre sur le HT2. Elles sont toutefois rendues plus compliquées à dégager compte tenu du nombre important d’acteurs budgétaires (grandes directions, AAI et organismes indépendants comme l’INSEE et « sui generis » comme la Banque de France, opérateurs). Pour cela, il sera nécessaire pour le ministère de redéfinir sa stratégie dans le domaine de l’intervention économique, en intégrant l’ensemble des modalités de son action (fiscal, budgétaire, réglementaire, etc.).
 
@@ -225,7 +219,6 @@ Soumise à la directive générale sur les opérateurs de l’Etat5, la mission 
 [^5]: 5 Directive n°5737/SG du 16 septembre 2014.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### Des dépenses fiscales très significatives, en augmentation, dont le suivi n’est pas en rapport avec leur poids financier
 
@@ -240,7 +233,6 @@ Il conviendrait que des travaux d’estimation soient conduits en 2016 au moins 
 [^6]: 6 Chiffres révisés inscrits au titre de 2015 dans le PAP 2016.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 9 -->
 
 <!-- tableau id=p009-t145 pages=9 -->
 |  |
@@ -264,7 +256,6 @@ Des marges subsistent toutefois autour de trois axes : des plans stratégiques/C
 Compte tenu de sa structuration (masse, salariale, poids financier des opérateurs et des dépenses d’intervention discrétionnaires), la soutenabilité de la mission au-delà de 2015, hors programme 343, ne pose gère de difficultés structurelles, même si les marges de manœuvre sont limitées et si certains points de vigilance doivent être observés. En particulier, le programme 343, qui met en jeu des crédits importants selon des chroniques entachées de fortes incertitudes, devrait faire l’objet d’un suivi spécifique permettant de confronter les prévisions aux réalisations et de mettre à jour les chroniques et montants prévisionnels de dépenses.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t145 pages=10 -->
 |  |
@@ -285,12 +276,10 @@ Recommandation n°2 : Renforcer le pilotage et le suivi des dépenses fiscales, 
 [^7]: 7 Mesures 400111, 400112 et 400202 (dite ISF-PME). 8 Les mesures visées sont notamment les mesures n°120131, 110228, 210312, 110245, 230203, 320108, 520209, 140126, 530211, 320134, 120301. 9 Voir : Inspection générale des finances. Pour des aides simples et efficaces au service de la compétitivité. Rapport n° 2013-M-016-02. 96 p. Juin 2013.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 11 -->
 
 Recommandation n°3 : Dans le prolongement des efforts réalisés ces dernières années, identifier plus clairement les marges de manœuvre budgétaires à moyen terme sur la mission. Cela doit se traduire par de véritables choix, en prenant en compte tous les moyens d’intervention des politiques publiques (action réglementaire et normative, contrôle régalien, intervention en financement de projets et subventions, mesures fiscales,…). Cet effort d’analyse et de priorisation doit concerner l’ensemble des postes de dépense, T2 comme HT2 (masse salariale, dépenses immobilières, subventions aux associations, SCSP, opérateurs, …) et permettre de définir des cibles d’économies à atteindre à échéance pluriannuelle.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -317,7 +306,6 @@ Recommandation n°3 : Dans le prolongement des efforts réalisés ces dernières
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 13 -->
 
 ## Introduction
 
@@ -336,7 +324,6 @@ Le programme 134 – Développement des entreprises et du tourisme est un progra
 [^10]: 10 1,77 M€ hors programme 343, qui ne porte que des AE en 2015. 11 Hors programme 343 12 Chiffres révisés inscrits au titre de 2015 dans le PAP 2016. 13 Réintégration en 2014 au sein du programme 134 de l’aide au transport de presse, redéploiements en 2013, 2014 et 2015 d’opérations relatives aux PIA, transfert d’Atout France vers le ministère des affaires étrangères, création en 2015 du programme 343, etc. 14 Inversement, d’autres sujets majeurs de la mission sont portés par le programme 192, notamment les financements de Bpifrance et des pôles de compétitivité.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le programme comporte 13 actions, comprend 65 dépenses fiscales15 pour 19,2 Md€ environ en 2015 (soit 15 % des dépenses fiscales de l’Etat qui couvrent plus de 20 % de la totalité de la dépense) et porte l’ensemble des cinq opérateurs de la mission contre huit en 2014.
 
@@ -354,7 +341,6 @@ En LFI 2015, l’architecture du programme 134 intègre les principales évoluti
 [^15]: 15 Dépenses fiscales rattachées au programme et ayant eu un impact en 2015. 16 30,38 M€ en AE/CP et 314 ETPT sous plafond en PLF 2015. 17 Nouveau nom de l’ancienne action « développement international des entreprises »
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 15 -->
 
 SCSP de Business France, l’intitulé de l’action 20 étant pour sa part modifié en : « Financement des entreprises18 » ;
 
@@ -369,7 +355,6 @@ Le programme 343 – Plan ‘France très haut débit’ porte les crédits corr
 [^18]: 18 Anciennement « financement des entreprises et attractivité du territoire ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 # 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -416,7 +401,6 @@ Le programme 343 – Plan ‘France très haut débit’ porte les crédits corr
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 17 -->
 
 Afin de rester à périmètre homogène, les crédits du programme 343, qui correspondent à un périmètre d’intervention nouveau en 2015, sont examinés à part. De la même manière, les comparaisons avec l’année 2014 excluent, pour cette dernière, les trois programmes du PIA rattachés à la mission en 2014, qui ont disparu.
 
@@ -445,7 +429,6 @@ A périmètre constant, l’année 2015 se caractérise par une diminution des r
 [^19]: 19 Hors programme 343, et après trois retraitements sur le P134 par rapport à 2014 : transfert du LNE (- 10,4 M€ en LFI, - 10 M€ en exécution) et d’Atout France (-30,4 M€ en LFI, - 29 M€ en exécution). Un retraitement sur les crédits consommés en 2015 (- 100 M€ en exécution) a également été effectué suite à une ouverture en LFR destinés à une opération des PIA2 (prêts pour l’industrialisation). Les aides à la presse ont enfin été neutralisées du fait de leur spécificité. Le tableau des retraitements opérés est joint en annexe. 20 Article 13 de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’exécution 2015 se caractérise également par une baisse de la consommation des crédits de -3,8% en AE et -4,0% en CP par rapport à la gestion 2014. L’effort principal a essentiellement reposé sur le programme 134 (forte baisse des dépenses d’intervention) ainsi que sur le programme 305 (baisse de ses dépenses de fonctionnement liée notamment à la rémunération de la Banque de France).
 
@@ -464,7 +447,6 @@ Pour le programme 134, cette baisse en LFI est portée en totalité par le HT221
 [^21]: 21 Le T2 est quasiment stable, avec une très légère diminution de - 0,5%. 22 Voir § 2.3. 23 Pour le rapporteur spécial pour la loi de finances pour 2015, « la réduction et l’extinction progressive de l’aide à la gouvernance des pôles de compétitivité risquent d’affecter leur croissance et leur dynamisme ». 24 Les actions 17, 18 et 20 cumulées connaissent une progression de 1,0% en AE et 1,6% en CP.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 19 -->
 
 Pour le programme 343, les prévisions de dépenses en AE pour 2015 (1 412 M€) avaient été évaluées en 2014 sur la base de l’avancement des dossiers déposés par les porteurs de projets : au moment de l’établissement des prévisions fin 2014, la DGE avait estimé que la majeure partie des projets qui feraient l’objet d’AE en 2015 étaient déjà déposés, voire en cours d’instruction, et que les dossiers des projets non déposés étaient en cours d’élaboration et connus de la Mission Très Haut Débit, ce qui devait permettre une prévision assez fine. En fait, les montants réellement engagés en 2015 (1 104 M€) sont significativement inférieurs aux prévisions en raison de retards pris dans l’instruction des projets et dans la finalisation des décisions de financement, qui relèvent du Premier ministre : à fin 2015, 203,67 M€ sont en attente de décision au niveau des services du Premier ministre. A cet égard, il apparaît que le processus d’attribution des financements du Plan ‘France très haut débit’ est inutilement complexe et induit des délais excessifs25. Cette situation conduit à un report en 2016 de 308 M€ d’AE prévues en 2015 et non consommées. Dans sa réponse, le responsable de la mission indique qu’une optimisation très significative de l’ensemble des étapes de traitement administratif du Plan a eu lieu depuis fin 2015, ce qui devrait avoir pour effet d’en réduire les délais.
 
@@ -477,7 +459,6 @@ Sur le programme 134, la programmation des dépenses liées à la subvention du 
 [^25]: 25 Le dispositif administratif d’attribution du soutien de l’Etat pour la seule étape d’approbation de principe nécessite l’avis du CGI, pourtant membre du comité d’experts consulté ensuite, du préfet de région (alors que deux administrations centrales du ministère de l’intérieur sont membres du même comité d’expert), et de trois comités interministériels différents. L’ensemble des étapes et validations conduit à notifier la collectivité territoriale de l’accord de principe en moyenne six mois après la proposition du comité d’engagement (CESAR) au Premier ministre.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le programme 343 ne comporte que des AE en 201526. Il devrait en être de même jusqu’en 2018 inclus, les CP disponibles sur le fonds national pour la société numérique (FSN)27 devant permettre de financer la mise en œuvre du plan jusqu’à début 2019.
 
@@ -498,7 +479,6 @@ Sur le programme 134, la programmation des effectifs apparaissait globalement so
 [^26]: 26 Un mouvement de crédits à solde nul en AE et en CP a été effectué sur le programme en fin d’année. Voir § 1.3.2. 27 Doté de 900 M€ gérés par la CdC dans le cadre du PIA. Au 15 septembre 2015, seuls 15 M€ avaient été décaissés sur le FSN. 28 Une dizaine de recrutements prévus faisaient peser un risque sur la réalisation du schéma d’emploi du BOP 134-CDGE « Moyens ». 29 La programmation des dépenses obligatoires et inéluctables est ainsi supérieure à la ressource prévue à hauteur de 7,6% en CP, notamment du fait des aides à la presse, mais pouvait être couverte par des reports de crédits non consommés en 2014 30 Un dispositif d’aide au départ juridiquement supprimé, mais avec un stock de dossier à apurer (coût estimé de 1,6 M€ en 2015).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 21 -->
 
 Le CBCM soulignait enfin le caractère insoutenable du BOP 134-CTRA SG avec une programmation qui prévoyait « une impasse budgétaire de 60,4 M€ correspondant au montant des reports attendus (50 M€) » auxquels devait s’ajouter le dégel de la réserve de précaution en intégralité (10 M€). Il donnait en conséquence un avis défavorable.
 
@@ -525,7 +505,6 @@ Sur les programmes 220 et 343, le CBCM n’a pas soulevé de difficulté particu
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Conformément à l’exposé général des motifs pour la LFI 2015, le taux de mise en réserve est fixé pour 2015 à 0,5% des AE et des CP ouverts sur le titre 2 et à 8% des AE et des CP ouverts sur les autres titres. Toutefois, le calcul de la mise en réserve des crédits relatifs aux SCSP des opérateurs est spécifique dans la mesure où la part de la subvention consacrée aux dépenses de personnel est exclue de la base taxable.
 
@@ -550,7 +529,6 @@ Sur la mission Économie, on peut relever :
 [^32]: 32 Ce taux est dû à la non prise en compte de la SCSP dans la base taxable.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 23 -->
 
 - une ouverture en LFR de 100 M€ en AE/CP consacrés à une opération de redéploiement des PIA2 (prêts pour l’industrialisation) sur le programme 134 ;
 
@@ -565,7 +543,6 @@ En fin d’année, le programme 343 a fait l’objet de mouvements à solde nul 
 [^33]: 33 En CP uniquement. 34 Multi cap croissance (CDC), Projets industriels d’avenir (PIAVE - Bpifrance), recherche hospitalo-universitaire (ANR), innovation numérique pour l’excellence éducative (CDC). 35 Cette opération a dû faire l’objet d’une dérogation, accordée par le secrétaire d’État chargé du budget, à l’arrêté du 19 juillet 2013 qui prévoit que les rétablissements de crédits doivent s’exécuter sur l’imputation budgétaire et comptable de la dépense initiale et intervenir, pour des dépenses d’investissement, dans le même exercice que la dépense initiale. 36 Toutefois, ces mouvements de crédits étant intervenus sur des titres différents (+ 800 M€ en titre 3 et – 800 M€ en titre 7), il est nécessaire de retraiter toutes les données d’exécution de niveau mission pour neutraliser ces mouvements.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ces mouvements n’ont pas fait l’objet d’une information suffisamment transparente et explicite du Parlement lors de la procédure budgétaire : s’agissant d’un mouvement à solde nul, leur impact sur le programme 343 n’est pas mentionné en LFR et les mouvements de crédits sur le programme 731 laissent penser qu’il s’agit d’un redéploiement interne des ressources du CAS PFE. Cette situation appelle deux observations :
 
@@ -584,14 +561,12 @@ Une première estimation des dépenses obligatoires (charges à payer automatiqu
 [^37]: 37 C’est d’ailleurs bien cette procédure, relevée par la Cour dans son rapport sur le PIA, qui a été suivie, par exemple, pour le redéploiement de 40 M€ initialement destinés à l’action « transition numérique de l’Etat et modernisation de l’action publique » au profit de l’action « prêts à l’industrialisation » : ce redéploiement a donné lieu à un rétablissement de crédits sur le programme 129, puis, en LFR, à une annulation des crédits sur le programme 129 et à leur ouverture sur le programme 134. 38 Cour des comptes. Le programme d’investissements d’avenir. Rapport public thématique, pp. 121-128. Décembre 2015. Disponible sur www.ccomptes.fr
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 25 -->
 
 Pour le programme 134, les charges à payer (2,98 M€) portent principalement sur des services faits et des factures imputées sur les BOP de la DGCCRF et de la CRE qui n’ont pas fait l’objet de paiement en fin de gestion.
 
 Pour le programme 305, les charges à payer (0,5 M€ contre 0,3 M€ fin 2014) restent marginales. L’écart s’explique essentiellement par la contribution à l’Institut européen de la régulation financière (EIFR) dont le montant de 0,2 M€ n’a pas pu être payé en fin de gestion.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 # 2 Les grandes composantes de la dépense
 
@@ -628,7 +603,6 @@ L’exécution budgétaire 2015 (en CP) de la mission Économie s’articule aut
 - les crédits de personnel (titre 2), représentant 57 % du budget de la mission (contre 40,3% au niveau du budget général de l’Etat en 2014), sont stables par rapport à 2014 (-1 M€ soit -0,1%) et inférieurs à la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 27 -->
 
 2015 (-2,4 %) du fait d’une légère surestimation des besoins sur les programmes 134 et 220 ;
 
@@ -645,7 +619,6 @@ Cette hétérogénéité au sein de la mission, conjuguée à l’instabilité d
 [^39]: 39 Ils comprennent la rémunération des prestations de la Banque de France en matière de surendettement et de tenue du compte du Trésor.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### 2.1 La masse salariale et la gestion des emplois
 
@@ -686,7 +659,6 @@ Le respect du schéma d’emplois initial de la mission (-143 ETP) a fait l’ob
 [^40]: 40 Le RFFIM a une triple mission de coordination / synthèse au niveau du ministère, de veille du caractère soutenable du budget du ministère et de coordination des dispositifs de conformité et d’efficience de la fonction financière. 41 Une action a été prise à l’occasion de l’élaboration du PLF 2016. Voir p. 71.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 29 -->
 
 ##### Graphique n° 2 : Exécution du plafond et du schéma d’emploi
 
@@ -761,7 +733,6 @@ Le programme 134 intègre en LFI une baisse de plafond d’emploi de 1,6 % (soit
 [^42]: 42 Consécutif au recrutement massif d’agents dans les années 1970, notamment à l’occasion du recensement de la population de 1975.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 (+ 15 ETPT dont 12 provenant du programme 218) et des centres de services ressources humaines (CSRH) (-5 ETPT) ainsi que le renforcement de l’EPARECA (-5 ETPT). En revanche, le transfert au MAEDI de 35 ETPT, correspondant aux agents mis à disposition auprès d’Atout France et lié au transfert de la tutelle de cet opérateur, envisagé en PLF, n’a finalement pas été retenu en LFI compte tenu de l’opposition du MAEDI. On peut regretter que le transfert vers le MAEDI de missions relatives au tourisme, engagé depuis 2014, reste mal défini dans son contour ; la logique de la distinction entre les moyens transférés vers le programme 185 et ceux qui ne le sont pas n’apparait pas clairement.
 
@@ -802,7 +773,6 @@ Source : Cour des comptes d’après PAP et données RBOP pour l’exécution 20
 Par ailleurs, et comme les années précédentes, l’évolution globale à la baisse du plafond d’emploi du programme masque une augmentation significative du nombre d’agents de catégorie A (+132 ETPT), répartie entre la DGCCRF (+77), la DGE (+23) et les AAI (+32)43, qui conduit à une évolution très sensible à la hausse du poids des catégories A et A+ (de 58 % en 2013 à 66 % en 2015). Il conviendrait que cette reconfiguration des effectifs soit justifiée sur la base d’une analyse prospective de l’évolution des missions et des profils de poste nécessaires à leur exercice, qui permettrait également de s’assurer qu’elle est soutenable sur le long terme : les limitations annuelles (plafond d’emploi, masse salariale, schéma d’emploi) ne permettent pas véritablement d’encadrer les effets dans la durée d’une modification de la répartition catégorielle des effectifs puisque le niveau de masse salariale est largement défini, lors de la budgétisation, en fonction de la structure des effectifs.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 31 -->
 
 Sur le programme 220, le plafond d’emplois a connu une forte hausse en 2013 (5833 ETPT, soit +13.5%), en application de la réforme visant à contractualiser les enquêteurs auparavant recrutés sous le statut de vacataires-pigistes. Pour la deuxième année consécutive, ce plafond affiche une baisse, 126 ETPT en 2014 et 109 ETPT en 2015 soit respectivement une variation de -2.2 % et -1.9 %. La gestion 2015 des emplois opère une exécution moyenne de 5409 ETPT, respectant le plafond d’emplois. La diminution de 96 ETPT en exécution reste néanmoins inférieure à la réduction prévue de 109 ETPT bien que le schéma d’emploi soit sur-exécuté.
 
@@ -826,7 +796,6 @@ Sur le programme 220, le plafond d’emplois a connu une forte hausse en 2013 (5
 [^43]: 43 Le nombre d’agents de catégorie A+ étant en légère baisse (-3,4 %) en 2015, après une forte hausse en 2013 et 2014.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le changement de statut des enquêteurs de janvier 2013, qui prévoyait de basculer 1000 vacataires-pigistes vers 770 ETPT contractuels de l’État, s’établit à 700 ETPT pour 2015. La montée en charge du nombre d’emplois de recenseurs-enquêteurs s’est heurtée à de sérieuses difficultés de recrutement, notamment en Île-de-France.
 
@@ -839,7 +808,6 @@ Sur le programme 305, l’exécution du plafond d’emplois fait apparaître un 
 [^44]: 44 Cour des comptes, Le transfert des services de l’INSEE à Metz, Bilan d’étape. Communication à la commission des finances de l’Assemblée nationale. 65 p. Octobre 2015. Disponible sur www.ccomptes.fr.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 33 -->
 
 #### 2.1.2 La masse salariale
 
@@ -872,7 +840,6 @@ Seul le programme 305 présente, en fin de gestion, un dépassement des crédits
 [^45]: 45 Ecart entre l’exécution prévisionnelle pour 2014, retraitée au périmètre 2015, utilisée courant 2014 pour la budgétisation, et l’exécution réelle en 2014.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 2.2 Les dépenses de fonctionnement
 
@@ -899,7 +866,6 @@ L’exécution 2015 est légèrement supérieure à la LFI (+ 1% en CP), notamme
 Sur le programme 134, les dépenses de fonctionnement recouvrent deux catégories : (i) les subventions pour charges de service public (SCSP) des opérateurs (cf. supra.), imputées sur la catégorie 32, qui représentent 80% des dépenses du titre 3 et (ii) la catégorie 31, qui recouvre à la fois le fonctionnement des autorités administratives indépendantes (AAI) et une quote-part des dépenses de fonctionnement des grandes directions46 correspondant aux activités métiers (informatique, formation). En 2015, la consommation de cette catégorie s’établit à 38,3 M€ (+ 1,8 M€ par rapport à la LFI mais +6,4 M€ par rapport à 2014), cette augmentation étant principalement liée au 46 Les dépenses de fonctionnement liées à l’activité des services déconcentrés de la DGE et de la DGCCRF ont été transférées sur les programmes 155 et 333. Et les dépenses de fonctionnement courant sur le programme support 218.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 35 -->
 
 règlement de deux contentieux47 ainsi qu’à l’imputation en titre 3 de la subvention versée au FNPCA, budgétisée en titre 6 dans le PAP (3,04 M€). En neutralisant ces dépenses exceptionnelles, les dépenses de fonctionnement baissent de 1,6 M€ en 2015 par rapport à 2014.
 
@@ -910,7 +876,6 @@ Ces organismes restent toutefois en forte tension compte tenu de l’extension p
 [^47]: 47 Contentieux relatif aux contributions au financement du service universel des postes et des télécommunications pour 5,4 M€ et 2,5 M€ au titre d’un contentieux EDF. 48 La loi du 6 août 2015 pour la croissance et l’égalité des chances économiques a confié à l’AC des missions en matière de professions réglementées du droit en instituant un audit des tarifs des professions concernées, en proposant une méthodologie en vue de leur refonte, et en établissant une cartographie des implantations de ces professions. De même l’attribution de la bande 700 MHz et la mise en œuvre du plan France très haut débit ont nécessité la mobilisation de moyens importants au profit de l’ARCEP. 49 Les loyers des AAI représentent environ 50% de leur budget de fonctionnement qui, par ailleurs, a diminué de 12% entre 2012 et 2016, passant de 18,8 M€ en LFI 2012 à 16,5 M€ en LFI 2016. 50 Norme de 400 euros par mètre carré. ARCEP (477) et CRE (448). 51 Option retenue par la CRE dont le bail a été conclu pour 12 ans, avec l’appui du service des domaines.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Sur le programme 220, les dépenses de fonctionnement augmentent à la fois par rapport à la LFI 2015, en raison du rattachement des fonds de concours et attributions de produits en cours de gestion, et, dans une moindre mesure, par rapport à l’exécution 2014, du fait du nouveau bail de Metz et de dépenses informatiques reportées de 2014 à 2015. L’INSEE a, malgré cette tendance générale, engagé certains efforts :
 
@@ -927,7 +892,6 @@ S’agissant de la gestion du surendettement, malgré les réformes en cours qui
 [^52]: 52 Le montant inscrit en LFI intègre la réduction attendue des négociations avec la Banque de France. 53 Données chorus. 54 Les moyens de fonctionnement courant de la DGT sur l’action n°1, y compris les dépenses immobilières et logistiques, sont imputées sur le programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 37 -->
 
 De même, s’agissant de la tenue de compte du Trésor, le coût ne baisse toujours pas malgré les investissements informatiques récents55.
 
@@ -958,7 +922,6 @@ L’évolution des dépenses d’intervention entre 2014 et 2015 doit être exam
 [^56]: 56 Pour mémoire, la mission portait notamment en 2014 trois programmes dédiés, qui ont disparu en 2015. Elle a également été le point de passage de plusieurs redéploiements de crédits du PIA en 2014 et en 2015.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### Graphique n° 8 : Évolution des dépenses d’intervention sur la
 
@@ -997,14 +960,12 @@ Sur le programme 134, quatre postes sont plus particulièrement significatifs et
 [^57]: 57 Après retraitements : hors PIA et hors aides à la presse. 58 Dans une moindre mesure, les lignes consacrées aux actions collectives des DIRECCTE, aux CPER et à la contractualisation régionale en matière de tourisme ont également été supprimés.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 39 -->
 
 Le Fonds d’intervention pour les services, l’artisanat et le commerce (FISAC) a pour vocation de répondre aux menaces pesant sur l’existence des entreprises commerciales, artisanales et de services de proximité dans des zones rurales ou des zones urbaines fragilisées par l’évolution démographique ou par une situation économique particulièrement difficile.
 
 [^59]: 59 Institut des corps gras. 60 Centre technique des industries de la fonderie. 61 Le rapport Valter d’octobre 2014 préconisait une généralisation de la TFA, qui semble un objectif à terme, sans que la DGE n’ait un objectif volontariste, clairement affiché et partagé. Elle semble a contrario privilégier une politique pragmatique, qui se heurte aux réticences de certaines filières. 62 Ils sont désormais exclusivement ciblés sur l’animation et la gouvernance des pôles de compétitivité. 63 En LFI 2015 et à titre d’exemple : 55 000 € pour l’aide aux groupements d’entreprise, 100 000 € pour les actions destinées spécifiquement aux PME dans le domaine du tourisme, 226 300 € pour les réseaux d’appui répartis sur une dizaine de projets (contre 933 000 € et 16 projets en 2011), etc.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Mis en place en 1992, ce dispositif a régulièrement évolué.
 
@@ -1027,7 +988,6 @@ Il est encore trop tôt pour avoir un bilan de cette réforme mise en œuvre au 
 [^64]: 64 Rapport IGF 2013 sur l’aide aux entreprises. 65 Modernisation, création et attractivité des derniers commerces et des commerces multiservices dans les zones rurales, modernisation et diversification des stations-services qui assurent le maillage du territoire ; accessibilité des commerces à tous les publics, etc.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 41 -->
 
 Sur le programme 343, comme évoqué plus haut, les montants réellement engagés en 2015 (1 104 M€) sont significativement inférieurs aux prévisions en raison de retards pris dans l’instruction des projets et dans la finalisation des décisions de financement, ce qui conduit à un report en 2016 de 308 M€ d’AE prévues en 2015 et non consommées. Compte tenu des montants en jeu, ce sujet doit faire l’objet d’une vigilance particulière.
 
@@ -1046,7 +1006,6 @@ Sur le programme 220, les dépenses d’intervention correspondent à des dotati
 [^66]: 66 Le calcul des montants versés aux communes est régi par un décret en Conseil d’État (version actualisée au 15 décembre 2015). Le recensement en métropole et dans les DOM est lissé sur cinq ans, ce qui permet des dépenses relativement stables, alors que celui dans les COM, régi par l’article 156 de la loi Démocratie et proximité qui le prévoit tous les cinq ans, donne lieu à des dépenses variables en fonction des collectivités recensées dans l’année (0,2 M€ pour Wallis et Futuna en 2013 et 2,1 M€ pour la Nouvelle-Calédonie en 2014 à titre d’exemple).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les dépenses d’intervention ont représenté 293 M€ en 2015, hors retraitement, soit plus de 15% de la mission Économie (contre 23,2% au niveau de l’Etat en 2014). Même s’il subsiste apparemment des marges de manœuvre, celles-ci sont réduites dans les faits autour de deux axes :
 
@@ -1065,7 +1024,6 @@ Dans cette logique d’aide aux entreprises, enjeu majeur du programme, il serai
 Source : Cour des comptes d’après données Chorus.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 43 -->
 
 Les dépenses d’investissement (2,47 M€ en CP en 2015), marginales sur la mission, diminuent très sensiblement (- 46 % par rapport à 2014) et sont principalement portées par le programme 220.
 
@@ -1092,7 +1050,6 @@ La cartographie des opérateurs devrait, dans l’avenir, plutôt se stabiliser 
 La question du FNPCA, initialement posée dans un référé de la Cour des comptes puis reprise dans un rapport de l’inspection générale des finances en 2013, doit être à nouveau examinée. Son coût reste important (10 M€, sur la base de ressources fiscales), alors même que les dysfonctionnements constatés semblent toujours d’actualité67. Le contrat de performance est ainsi, cette année encore, « en cours de validation » et la composition du conseil d’administration n’a toujours pas évolué, contrairement à ce qu’annonçait la réponse au référé68.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### 2.5.2 Une stabilisation des efforts de réduction de la dépense publique
 
@@ -1116,7 +1073,6 @@ La question du FNPCA, initialement posée dans un référé de la Cour des compt
 [^67]: 67 Dans son rapport sur le soutien aux entreprises (2013), l’IGF précisait que le FNPCA « fait peser une charge fiscale sur les entreprises artisanales sans contribuer réellement à leur action économique. [Il] intervient en doublon avec les actions d’autres organismes … en faveur de la promotion de l’artisanat (chambres des métiers de l’artisanat, union professionnelle artisanale, institut supérieur des métiers) ». La Cour critiquait essentiellement l’exercice de la tutelle et l’absence de AAI . 68 Lettre du 24 juillet 2013 du ministère de l’économie et des finances. 69 L’augmentation du plafond d’emplois en 2015 a été demandée par l’établissement sans augmentation de sa SCSP, dans la mesure où il était en mesure de les financer par des ressources propres (produits des ventes de centres commerciaux réhabilités). 70 L’écart constaté en 2014 et 2015 entre le plafond d’emplois de la LFI et l’exécution a conduit à abaisser le plafond d’emplois de l’INPI de 20 ETPT en LFI 2016, le ramenant ainsi à un niveau plus proche des besoins de l’opérateur (744 ETPT).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 45 -->
 
 Les emplois sous plafond des opérateurs ont encore été réduits cette année, mais moins que l’année dernière (diminution de 0,7 % en 2015 contre 1,1 % en 2014) et le plafond s’établissait pour 2015 à 2637 ETPT. C’est l’ANFr qui porte principalement l’effort de rationalisation au titre de la LFI (- 2,2%).
 
@@ -1131,7 +1087,6 @@ La lettre de cadrage du budget pluriannuel 2015-2017 du Premier ministre, en dat
 [^71]: 71 A périmètre courant, cette la trajectoire a connu un ajustement pour intégrer un allègement de schéma d’emploi (3 ETPT) lié à une nouvelle mission (French Tech) et suite à un transfert de 17 ETPT dans le cadre du rapprochement avec la Sopexa (RIM du 28 juillet 2015). Fin 2017, le ministère estime ainsi que les effectifs devraient s’établir à 1500 ETPT contre 1534 en 2014, avec un gain supérieur à celui estimé par l’IGF. 72 En incluant la subvention versée à l’EPARECA, qui est imputée sur le titre 6 car elle transite par le RSI, mais qui sera ré imputée sur le titre 3 à compter de 2015.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t193 pages=46 -->
 - **Titre** : Tableau n° 8 :  Les ressources des opérateurs de la mission Économie
@@ -1157,7 +1112,6 @@ ii. A côté des ressources issues des SCSP, tous les opérateurs ont également
 [^73]: 73 L’arrêté du 10 juin 2015 modifie l’arrêté du 24 avril 2008 et met en place une nouvelle grille tarifaire, entrée en vigueur le 1er juillet 2015. Elle se traduit par une augmentation des redevances de l’ordre de 4 % en moyenne.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 47 -->
 
 iii. L’analyse par type de dépenses montre par ailleurs l’importance de la masse salariale, comme l’avait déjà souligné la Cour dans la NEB portant sur l’exécution 201475. Trois points doivent être soulignés :
 
@@ -1184,7 +1138,6 @@ iii. L’analyse par type de dépenses montre par ailleurs l’importance de la 
 [^74]: 74 C’est le cas pour Business France, où le taux de couverture des dépenses par des ressources propres constitue un objectif du COP (43% en 2017). 75 L’IGF, dans son rapport 2012 sur les opérateurs, soulignait que les effectifs et la masse salariale ont cru plus rapidement que ceux de l’État : alors que les effectifs des opérateurs augmentaient de + 6,1 % entre 2007 et 2012, les effectifs de l’État ont à l’inverse décru d’environ - 6 %, sur la même période et à périmètre constant. 76 Rapport Cour des comptes NEB 2013.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 iv. Les dépenses immobilières constituent également un enjeu important pour les opérateurs. Alors que la surface utile brute des opérateurs de l’Etat a baissé de 4,6% entre 2013 et 201577, la baisse n’est que de 0,1% sur le périmètre de la Mission Économie. Il sera important, pour les tutelles et en liaison avec France Domaine, de veiller aux trajectoires dans le cadre des schémas pluriannuels de stratégie immobilière (SPSI) « de deuxième génération », pour la période 2016-2021.
 
@@ -1205,7 +1158,6 @@ En termes de maitrise de la dépense et de pilotage des opérateurs, un effort i
 [^77]: 77 Source : jaune budgétaire sur les opérateurs de l’Etat. 78 Art 1 du décret n° 2014-1571 du 22 décembre 2014. 79 Les autres sont sous l’autorité du CGEFI. 80 7 juillet 2015.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 49 -->
 
 2016 en format GBCP, mise en place d’une comptabilité analytique (2016), désignation d’un responsable du contrôle interne ;
 
@@ -1224,7 +1176,6 @@ Conformément à la directive n°5737/SG du 16 septembre 2014 du premier ministr
 [^81]: 81 Dans le cadre de son contrôle de l’INPI, la Cour a examiné ce COP pour la période 2013-2016 et noté son ambition. 82 Taux d’avancement des jalons du COP 2013-2016 à 77% fin 2015. 83 4 réserves techniques en 2014 mais qui ont toutes levées pour la gestion 2015. 84 Dans sa réponse, le ministère précise que le COP a été validé par le conseil d’administration et serait à la signature des ministres de tutelle. 85 Selon les opérateurs, le ministère est représenté aux conseils d’administration soit par la DB (INPI, ANFr notamment), soit par les directions fonctionnelles (FNPCA, INPI, ….), soit par le CGEFI (EPARECA). Le responsable de programme ou ses adjoints directs ne participent directement à aucun conseil d’administration.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Plan d’actions ministériel
 
@@ -1247,7 +1198,6 @@ Si le diagnostic semble particulièrement clair, il importe de veiller à la mis
 [^86]: 86 Dans d’autres ministères, le secrétaire général et/ou le RFIM peuvent jouer ce rôle.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 51 -->
 
 ### 2.6 Les dépenses fiscales
 
@@ -1286,7 +1236,6 @@ Hors CICE, les dépenses fiscales de la mission étaient estimées au moment du 
 [^87]: 87 70 sur le programme 134 et 9 sur le programme 305. 88 Chiffres révisés inscrits au titre de 2015 dans le PAP 2016. 89 Comparaison entre (i) les prévisions associées au PLF 2015 et (i) les prévisions associées au PLF 2014. 90 Chiffres PAP 2016 et RAP 2015.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 5,2 % par rapport à l’exécution 2014. Cette augmentation est notamment due à trois mesures :
 
@@ -1307,7 +1256,6 @@ Par ailleurs, les seules suppressions de mesures fiscales intervenues sur la mis
 [^91]: 91 Mesure n° 230302 (IR et IS), qui est toutefois omise dans le RAP 2015. 92 Extension aux investissements dans les réseaux de télécommunications en fibre optique (LFR 2015) et aux véhicules de plus de 3,5 t fonctionnant au gaz naturel et bio-méthane (LFI 2016). 93 Mesure n° 400202 (ISF). 94 Mesure n° 980103 (TTF). 95 Mesures n° 730221 et 730205 (TVA). 96 Mesures n° 400112 et 400111 (ISF).
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 53 -->
 
 Cour pour 2013 et 2014, le rapport sur les aides aux entreprises conduit au titre de la MAP97 a par exemple conclu à l’inefficacité de 14 dépenses fiscales de la mission98, dont la suppression aurait pu dégager 213 M€99 d’économies. Seules 2 mesures parmi celles-ci ont été supprimées, et ce après la fin de leur incidence budgétaire.
 
@@ -1326,7 +1274,6 @@ Les estimations successives de la dépense fiscale due au CICE se sont heurtées
 [^97]: 97 Inspection générale des finances. Pour des aides simples et efficaces au service de la compétitivité. Rapport n° 2013-M-016-02. 96 p. Juin 2013. 98 13 sur le programme 134 et 1 sur le programme 305, qui est en outre jugée non-conforme au cadre européen. Les mesures visées sont les mesures n°120131, 110228, 210312, 110245, 230203, 320108, 520209, 140126, 530211, 320134, 120301. 99 Somme des dernières estimations connues, lorsqu’elles existent.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t193 pages=54 -->
 - **Titre** : Tableau n° 10 : Chiffrages successifs de la dépense fiscale liée au CICE
@@ -1351,7 +1298,6 @@ Plusieurs évolutions ont progressivement été apportées aux estimations :
 [^100]: 100 Les hypothèses sous-jacentes au PAP 2016, illustrées dans le graphique ci-dessous, sont que l’imputation sur l’IR est totale en année N+1 et que l’imputation sur l’IS se répartit entre les années N+1 (56 à 59 %), N+2 (13 à 16 %) et N+4 (26 à 29 %), le reliquat (environ 1 à 2 %) étant restitué en année N+5. 101 L’administration fiscale a autorisé début 2015 l’imputation des créances reportées des exercices précédents sur les acomptes versés au titre de l’exercice suivant.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 55 -->
 
 ##### Graphique n° 11 : Chronique des effets budgétaires du CICE – hypothèses sous-jacentes aux estimations du PLF 2016
 
@@ -1394,7 +1340,6 @@ Les prévisions d’évolution des salaires, donc de l’assiette du CICE, et du
 [^102]: 102 Application d’une chronique 58,7 / 15,6 / 0 / 24 / 1,7 % sur les mêmes créances millésimées.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### 2.6.3 Le suivi des mesures fiscales n’est pas en rapport avec leur poids financier
 
@@ -1433,7 +1378,6 @@ Sans méconnaître les difficultés de fond qui peuvent objectivement faire obst
 [^103]: 103 La Cour recommandait ainsi, dans ses rapports sur le budget de l’Etat – Résultats et gestion pour 2013 et 2014, de procéder à l’évaluation exhaustive des dépenses fiscales au cours des cinq années de la loi de programmation 2015-2019. 104 17 d’entre elles restant encore non chiffrées pour 2015 dans le PAP 2016.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 57 -->
 
 Sur le programme 305, les exonérations de la taxe sur les transactions financières (TTF) ont été mises en application au 1er août 2012105. Cependant, le manque de données en vue d’une estimation a justifié, du point de vue de la DLF, un report de la mention de ces dépenses fiscales106 jusqu’au PAP 2014, alors que les premiers effets apparaissaient dès 2012. Evalué dans le PAP 2014 à 292 M€ (avec une fiabilité qualifiée de « bonne »), le coût de ces dépenses fiscales n’est plus chiffré dans le PAP 2015 « compte tenu de la non fiabilité des données disponibles », mais réapparaît dans le PAP 2016. Ainsi, l’estimation des dépenses fiscales du programme pour 2015 évolue de 22 M€ dans le PAP 2015 à 557 M€ dans le PAP 2016.
 
@@ -1442,7 +1386,6 @@ Les travaux d’amélioration de la prévision et du suivi des dépenses fiscale
 On ne peut en outre que regretter que les rapports annuels de performance (RAP) de la mission Économie relatifs à 2014 et 2015 comportent des erreurs importantes : le RAP 2014 n’a pas pris en compte 105 Art 235 ter ZD II du CGI relatif à la TTF et ses exonérations, créé par la loi n°2012-354 du 14 mars 2012. 106 Mesures 980101 à 980105. 107 Mesures 210324, 320135, 150515, 150518 et 520110. 108 Mesures 400111, 400112 et 400202 (dite ISF-PME). 109 Ainsi, le chiffrage de la mesure 400202, dont l’évaluation est pourtant affichée comme « très bonne », a évolué, pour l’année 2014, de 460 M€ à 468 M€ puis 528 M€ du PAP 2014 au PAP 2016 et, pour l’année 2015, de 468 M€ à 620 M€ du PAP 2015 au PAP 2016. Il en va de même pour les mesures 400111 (valeurs de 135 à 240 M€) et 400112 (valeurs de 50 à 180 M€).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 le CICE dans l’évaluation des dépenses fiscales de la mission. Cette erreur matérielle, détectée par la Cour à l’occasion de son instruction, fausse de 6,5 Md€ l’évaluation présentée dans ce document110. Le RAP 2015 n’a quant à lui pas pris en compte la mesure fiscale en faveur de l’investissement dans les entreprises n°230302, qui représente en 2015 une dépense de 350 M€. Les administrations concernées n’ayant été en mesure d’apporter aucun élément sur l’origine de ces erreurs, celles-ci jettent un doute sur la fiabilité de l’élaboration des documents budgétaires.
 
@@ -1455,14 +1398,12 @@ Dans son référé sur la dépense fiscale ISF-PME112, la Cour a particulièreme
 D’une manière générale, il est regrettable que les dépenses fiscales bénéficient d’une attention très limitée des administrations concernées, tant pour l’estimation et le suivi de leur montant que pour l’évaluation de 110 L’impact du CICE est bien pris en compte, en revanche, dans la présentation du PLR 2014 et dans son annexe relative au développement des recettes du budget général et des dépenses fiscales. 111 Voir notamment : Cour des comptes, Le budget de l’État en 2014, Résultats et gestion. Mai 2015, 246 p., disponible sur www.ccomptes.fr. 112 Cour des comptes, Référé, La dépense fiscale ISF-PME. 26 novembre 2015, 9 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 59 -->
 
 leur impact, en comparaison avec l’effort de pilotage consenti pour les ressources budgétaires. Force est de constater qu’aucune direction ne se sent véritablement responsable du pilotage et du suivi des dépenses fiscales, la supervision générale exercée par la DLF ne permettant pas de pallier cette absence. Au-delà de la mesure ISF-PME, il apparaît donc nécessaire de mettre en place un véritable suivi et une évaluation de l’efficience des dépenses fiscales, en lien avec les politiques publiques auxquelles elles contribuent. Pour cela, il apparaît nécessaire de désigner, pour chaque mesure, une direction d’administration centrale qui soit responsable de ce suivi. Cela créerait en outre une opportunité de rationaliser le rattachement des dépenses fiscales à un programme, qui est parfois contestable.113
 
 [^113]: 113 Tel est notamment le cas de certaines dépenses fiscales rattachées au programme 305 : mesures n° 550103 dont l’objectif déclaré est d’ « aider les personnes divorcées », n° 140125 dont l’objectif est de « favoriser les prêts familiaux » et n° 530102 dont l’objectif est de « favoriser les dons aux organismes d’intérêt général ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 # 3 Régularité, soutenabilité et performance budgétaires
 
@@ -1483,7 +1424,6 @@ Cette évolution, comme l’année dernière, est largement imputable au program
 Sur le programme 220, les restes à payer se stabilisent à 28,2 M€, soit une légère augmentation par rapport à 2014 (2,5 M€), principalement due à la signature de baux privés impliquant un engagement pour une exécution différée (2,3 M€ de restes à payer). Ce niveau élevé correspond aux engagements juridiques issus de la bascule entre ACCORD et CHORUS. Faute d’avoir été clôturés à temps, ils apparaissent en restes à payer mais n’étant plus actifs, ils ne nécessitent pas de couverture en CP. Les reports de charge sont en réalité de 3,6 M€ et correspondent aux charges à payer issus de la fin de gestion 2015.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 61 -->
 
 Par ailleurs, il n’existe pas d’AE affectées non engagées à un niveau significatif (0,54 M€ contre 1,01 M€ en 2014).
 
@@ -1529,7 +1469,6 @@ Source : Cour des comptes d’après données DGE.
 [^114]: 114 Accords préalables de principe ou décisions de financement.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### La soutenabilité à moyen et long terme
 
@@ -1556,7 +1495,6 @@ Compte tenu de sa structuration (masse salariale, poids financier des opérateur
 [^115]: 115 L’INSEE souligne ainsi la baisse de ses effectifs depuis douze ans (- 1250 emplois sur la période, hors rebasage de 2013 lié à l’intégration des enquêteurs dans le titre 2)
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 63 -->
 
 Sur le programme 134, il ne semble pas y avoir de réelles difficultés de soutenabilité, mais plutôt un enjeu d’efficience de l’intervention de l’Etat compte tenu de la baisse récurrente des crédits d’intervention ces dernières années et de l’éparpillement des subventions et des politiques publiques qui en résultent.
 
@@ -1573,7 +1511,6 @@ Au-delà, trois incertitudes majeures subsistent :
 2015, ne devra pas être à nouveau revue ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 - le montant total du plan pourrait être significativement supérieur à la prévision actuelle116. En effet, les différentes évaluations des investissements nécessaires au déploiement d’un réseau très haut débit sur l’ensemble du territoire sont, pour la plupart, plus élevées que celles qui sous-tendent le dimensionnement du programme 343. Ainsi, la mission Champsaur de décembre 2014117 a évalué à 34,8 Md€ l’investissement total, ce qui, en retenant les mêmes hypothèses de financement de l’Etat, conduirait à devoir abonder le programme 343 de 2,7 Md€ supplémentaires d’ici à 2022, soit une augmentation de 112 % ;
 
@@ -1603,7 +1540,6 @@ Compte tenu du montant important du plan et des incertitudes sous-jacentes, il a
 [^116]: 116 La création du programme 343 en est d’ailleurs une illustration : c’est parce que les montants cumulés des projets éligibles à un accord préalable de principe entre 2012 et 2014 avaient dépassé l’enveloppe de 900 M€ prévue sur le PIA que l’ouverture d’AE complémentaires, portées par ce nouveau programme, a été nécessaire. 117 Paul Champsaur, Mission sur la transition vers les réseaux à très haut débit et l’extinction du réseau de cuivre. Rapport final. Décembre 2014.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 65 -->
 
 Le nombre d’objectifs et d’indicateurs de la mission est stable par rapport à l’année précédente, où il avait sensiblement diminué (-25% d’objectifs et -31% d’indicateurs sur la période 2014-2016). Cette diminution ne constitue toutefois pas un objectif en soi, et il pourrait a contrario être intéressant de se rapprocher des préconisations prévues dans le cadre du débat d’orientation des finances publiques : moins d’objectifs par programme (2,2 par programme en 2015 contre 4 pour la mission Économie) et deux indicateurs par objectif (contre 1,5 sur la mission Économie).
 
@@ -1623,7 +1559,6 @@ Le second indicateur de la mission, lié à l’étude « Doing business », a �
 [^118]: 118 Cet indicateur pourrait être faussé dans la mesure où il suit l’effet de l’aide aux entreprises, sans préciser le mode de sélection et les critères sur lesquels se fonde Bpifrance pour aider ou non une entreprise.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### « Doing business »
 
@@ -1640,7 +1575,6 @@ Comme l’année dernière, les cibles de performance fixées dans le PAP 2015 s
 Sur le programme 134, deux indicateurs ont d’ores et déjà dépassé leur cible prévisionnelle et les quatre autres pourraient l’atteindre conformément aux prévisions actualisées du PLF 2016. 119 Suppression de la déclaration préalable en préfecture pour les entrepreneurs non-résidents, harmonisation des pratiques d’immatriculation et de création des sociétés, etc.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 67 -->
 
 Le programme 220 compte en 2015 quatre objectifs et quatre indicateurs associés, dont deux ont d’ores et déjà atteint leur cible. Un cinquième objectif et l’indicateur associé, créés en 2012 suite aux recommandations du rapport Stiglitz-Sen-Fitoussi, ont été supprimés.
 
@@ -1659,7 +1593,6 @@ La performance devrait être suivie par des indicateurs définis au regard des p
 [^120]: 120 Rapport d’information n°601, préparatoire au débat d’orientation des finances publiques pour 2016. 121 Actions 07, 16, 17, 18, 20 et 21. 122 Soit potentiellement 25 % au maximum de la surface financière du programme. 123 Représentant près de 20% des crédits du programme. 124 Par exemple, le taux de suivi des jalons du COP, qui existe pour l’INPI.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 De même, il n’existe aucun indicateur relatif au développement international de l’économie française (programme 305) ou au tourisme (programme 134), qui sont pourtant des enjeux stratégiques. Il faut également souligner l’indicateur 4.1 du programme 134 sur le nombre de bénéficiaires de l’action sociale, qui est plus quantitatif que qualitatif, qui ne couvre que très partiellement l’objectif de promouvoir l’offre touristique de qualité et le tourisme social. Cet indicateur ne recouvre par ailleurs qu’une très faible surface financière, ce qui va à l’encontre des préconisations du Sénat (cf. supra.), même si le ministère souligne, dans sa réponse, qu’il n’existe pas de corrélation directe et immédiate entre le dispositif d’évaluation de la performance des politiques publiques du programme et les crédits budgétaires qui lui sont affectés.
 
@@ -1672,7 +1605,6 @@ De même, il n’existe aucun indicateur relatif au développement international
 Le dispositif de pilotage évolue légèrement par rapport à l’année dernière : à la demande des services du Premier ministre, le dispositif de pilotage est resserré et formalisé pour les opérateurs (cf. infra.) ; la charte de gestion a été validée et pourrait être l’occasion d’impulser une nouvelle dynamique ; dans le cadre du comité ministériel de maîtrise des risques, une cartographie ministérielle a été élaborée, qui fait notamment ressortir certains risques sur le macro-processus 3 « exécution de la dépense ».
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 69 -->
 
 Les grandes directions du ministère semblent avoir désormais un plan stratégique, de qualité très variable toutefois. Si la DGE affiche clairement son « cap compétitivité 2014-2017 », la direction du Trésor n’a rien transmis à la Cour et le plan stratégique de la DGCCRF ne contient aucune donnée auditable en termes d’objectifs à atteindre, de plan d’action à respecter ou d’indicateurs à suivre. Il est regrettable que le responsable du programme ne soit pas associé à l’élaboration et au suivi de ces plans stratégiques, à titre d’information a minima.
 
@@ -1683,7 +1615,6 @@ En 2015, trois réunions présidées par le responsable de programme, réunissan
 [^125]: 125 Le précédent COP portait sur la période 2013-2015 et aucun contrat n’a été transmis depuis. 126 Réponse du 24 juillet 2013 au référé de la Cour du 7 mai 2013. 127 Seule la CRE en avait un entre 2010 et 2012, mais il n’y en a pas eu depuis. 128 Rapport n°126 sur le bilan et le contrôle de l’organisation, de l’activité et de la gestion des AAI du 28 octobre 2015.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Au bilan, il subsiste d’importantes marges d’amélioration du dispositif général de performance et de pilotage de la mission. Dans sa réponse, le ministère précise dans cette perspective qu’une « réflexion sera engagée lors des prochains travaux de préparation du PAP 2017, en vue de la production de nouveaux indicateurs sur le programme 134, qui seraient plus représentatifs de l’activité et de la performance de la DGE ».
 
@@ -1700,12 +1631,10 @@ Au-delà, les politiques conduites par la mission Économie impliquent le recour
 [^129]: 129 L’axe 1 du plan d’actions porte ainsi sur la « professionnalisation et renforcer la gouvernance de la tutelle » des opérateurs, mais la plupart des actions mériteraient d’être mises en œuvre au niveau de la mission Économie. 130 Cour des comptes, Les secrétaires généraux et secrétariats généraux des ministères. Référé, juillet 2014. Disponible sur www.ccomptes.fr.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 71 -->
 
 Il conviendrait donc que le ministère mène une réflexion sur l’architecture de la mission et notamment le positionnement du responsable du programme 134.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 # 4 Les recommandations de la Cour
 
@@ -1724,7 +1653,6 @@ Mise en œuvre en cours : Cette recommandation a été suivie à l’occasion de
 [^131]: 131 Au titre de l’action 134-22 « Economie sociale et solidaire ». 132 Dans la perspective de la création d’une nouvelle structure interministérielle dédiée à l’intelligence économique.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 73 -->
 
 (53 %). Il reste toutefois des marges qu’il conviendra d’apprécier sur l’exécution 2016.
 
@@ -1739,7 +1667,6 @@ Plusieurs difficultés subsistent toutefois : de nombreux indicateurs ne corresp
 Mise en œuvre incomplète : De nets progrès ont été réalisés sur le chiffrage du CICE et, dans une certaine mesure, sur les exonérations de TTF, mais pas pour les autres dépenses fiscales, ce qui pose une vraie difficulté compte tenu du poids des dépenses fiscales par rapport aux crédits budgétaires sur le périmètre de la mission.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Des économies ont été réalisées sur les dispositifs d’interventions et, dans une moindre mesure, sur les différents crédits de fonctionnement de la mission. Toutefois, sans minorer les efforts réalisés, peu de dispositifs ont été véritablement supprimés et de nombreux dispositifs ont été plus largement rabotés (cf annexe 2). L’objectif de cibles d’économies à atteindre, à échéance pluriannuelle et sur l’ensemble des postes de dépense (dépenses immobilières, subventions aux associations, SCSP, opérateurs, ….) doit être maintenu et inscrit dans les différents projets stratégiques.
 
@@ -1758,24 +1685,20 @@ Recommandation n°2 : Renforcer le pilotage et le suivi des dépenses fiscales, 
 [^133]: 133 Mesures 400111, 400112 et 400202 (dite ISF-PME). 134 Les mesures visées sont notamment les mesures n°120131, 110228, 210312, 110245, 230203, 320108, 520209, 140126, 530211, 320134, 120301. 135 Voir : Inspection générale des finances. Pour des aides simples et efficaces au service de la compétitivité. Rapport n° 2013-M-016-02. 96 p. Juin 2013.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 75 -->
 
 Recommandation n°3 : Dans le prolongement des efforts réalisés ces dernières années, identifier plus clairement les marges de manœuvre budgétaires à moyen terme sur la mission. Cela doit se traduire par de véritables choix, en prenant en compte tous les moyens d’intervention des politiques publiques (action réglementaire et normative, contrôle régalien, intervention en financement de projets et subventions, mesures fiscales,…). Cet effort d’analyse et de priorisation doit concerner l’ensemble des postes de dépense, T2 comme HT2 (masse salariale, dépenses immobilières, subventions aux associations, SCSP, opérateurs, …) et permettre de définir des cibles d’économies à atteindre à échéance pluriannuelle.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 #### Annexe n° 1 : Glossaire
 
 AAI Autorité administrative indépendante ACOSS Agence centrale des organismes de sécurité sociale AE Autorisation d’engagement AFII Agence française pour les investissements internationaux ANFr Agence national des fréquences ARCEP Autorité de régulation des communications électroniques et des postes BF Business France CAS PFE Compte d’affectation spéciale « participations financières de l’État » CBCM Contrôleur budgétaire et comptable ministériel CICE Crédit d’impôt en faveur de la compétitivité et de l’emploi COP Contrat d’objectifs et de performance CP Crédits de paiement CTI Centres techniques industriels CTIF Centre technique des industries de la fonderie DLF Direction de la législation fiscale DGCCRF Direction générale de la consommation, de la concurrence et de la répression des fraudes DGE Direction générale des entreprises DGT Direction générale du trésor EPARECA Établissement public national d’aménagement et de restructuration des espaces commerciaux et artisanaux ETPT Équivalent temps plein travaillé FISAC Fonds d’intervention pour les services, l’artisanat et le commerce FNPCA Fonds national de promotion et de communication de l’artisanat FSN Fonds national pour la société numérique INSEE Institut national de la statistique et des études économiques IEDOM Institut d’émission des départements d’outre-mer IEOM Institut d’émission d’outre-mer INPI Institut national de la propriété individuelle IGF Inspection générale des finances ISF Impôt sur la fortune ITERG Institut des corps gras LFI Loi de finances initiale LFR Loi de finances rectificative LNE Laboratoire national d’essais PAP Projet annuel de performance PIA Programme d’investissements d’avenir PLF Projet de loi de finances RAP Rapport annuel de performance RIP Réseau d’initiative public
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 77 -->
 
 RSI Régime spécial des indépendants SCSP Subventions pour charges de service public TFA Taxe fiscale affectée TTF Taxe sur les transactions financières
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 #### Annexe n° 2 : Les dispositifs d’intervention sur le programme 134
 
@@ -1811,7 +1734,6 @@ RSI Régime spécial des indépendants SCSP Subventions pour charges de service 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 79 -->
 
 #### Annexe n° 3 : Les principes du CICE
 
@@ -1830,7 +1752,6 @@ La nature fiscale du dispositif induit un décalage de ses effets par rapport à
 [^136]: 136 Un système de préfinancement piloté principalement par Bpifrance a été mis en place pour permettre notamment aux PME de bénéficier d’un apport de trésorerie dès l’année du versement des salaires. 137 Cette obligation ne concerne pas les entreprises qui relèvent de la MSA (mutualité sociale agricole).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Le CICE fait l’objet d’un dispositif spécifique de suivi et
 
@@ -1841,7 +1762,6 @@ Le Président de la République a annoncé fin 2014, et confirmé en janvier 201
 [^138]: 138 Discours du Président de la République du 18 janvier 2016 de vœux aux acteurs de l’entreprise et de l’emploi : « Ma volonté, et je l’ai annoncé dès 2014, c’est de transformer aussi vite que possible le CICE en baisse définitive des cotisations sociales. »
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 81 -->
 
 ##### Graphique n° 15 : Les principes du CICE
 

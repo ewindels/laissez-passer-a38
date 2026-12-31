@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Outre-mer
 
@@ -108,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -137,7 +134,6 @@ mission « Outre-mer » vise à :
 - contribuer à combler le retard des outre-mer en matière d’équipements structurants par la poursuite d’un programme spécifique d’investissements publics.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Outre-mer Mission 9 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -175,7 +171,6 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 \3. La « Fluidité du parc de logements sociaux » (programme « Conditions de vie outre-mer »).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Outre-mer Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 1) La finalité du programme 138 « Emploi outre-mer » est de faciliter le développement économique, la création d’emplois et l’accès au marché du travail des ultramarins. Ce programme s’inscrit dans une réalité économique des régions d’outre-mer marquée par des taux de chômage qui demeurent, malgré une décrue amorcée depuis 2015, plus élevés que dans l’Hexagone, ainsi que par une proportion de jeunes sans qualifications également supérieure à celle que l’on observe en métropole.
 
@@ -201,7 +196,6 @@ Il convient enfin de préciser que pour les indicateurs de programme, sauf excep
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Outre-mer Mission 11 -->
 
 ### OBJECTIF MOA.2 (P138.2) : Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
@@ -226,7 +220,6 @@ Il convient enfin de préciser que pour les indicateurs de programme, sauf excep
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -251,7 +244,6 @@ Il convient enfin de préciser que pour les indicateurs de programme, sauf excep
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Outre-mer Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -277,7 +269,6 @@ Il convient enfin de préciser que pour les indicateurs de programme, sauf excep
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Outre-mer Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -289,7 +280,6 @@ Il convient enfin de préciser que pour les indicateurs de programme, sauf excep
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Outre-mer Mission 15 -->
 
 ## ANALYSE DES COÛTS
 
@@ -308,7 +298,6 @@ La création du ministère des outre-mer (MOM) en tant que ministère de plein e
 Une convention de gestion passée entre les deux ministères permet de déterminer les conditions de fonctionnement global du ministère des outre-mer s’agissant des domaines non transférés.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Outre-mer Mission ANALYSE DES COÛTS PLF 2017 -->
 
 Ainsi, les crédits de soutien de la mission « Outre-mer » sont, à l’exception de ceux du service militaire adapté (SMA), supportés par :
 
@@ -323,7 +312,6 @@ Il est à noter qu’à compter du PLF 2017, le programme 309 « Entretien des b
 Les crédits indirects versés par le programme 216 au profit de la mission outre-mer s’élèvent à 14,85 M€ et augmentent de +0,7 % les crédits directs.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Outre-mer Mission 17 -->
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -366,7 +354,6 @@ Le modèle de déversement du PLF 2017 ne connaissant aucune modification de maq
 - le programme 216 « Conduite et pilotage des politiques de l’Intérieur » : le montant du déversement effectué sur la mission « Outre-mer » est calculé au regard des ETPT de la mission et du poids budgétaire de celle-ci. La ventilation des crédits déversés, telle qu’elle est opérée entre les deux programmes de la mission outre-mer, fait l’objet de la même clef de répartition que celle appliquée au déversement interne de l’action n°03 « Pilotage des politiques des outre-mer ».
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 138 -->
 
 # Emploi outre-mer
 
@@ -385,7 +372,6 @@ Le modèle de déversement du PLF 2017 ne connaissant aucune modification de maq
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -406,7 +392,6 @@ Le Service militaire adapté (SMA) est un dispositif militaire d’insertion soc
 Parallèlement au plan gouvernemental « 500 000 formations pour les demandeurs d’emplois » dans sa déclinaison outre-mer, principalement centré sur les actions de proximité, les jeunes ultramarins souhaitant accéder à une offre de formation diversifiée et en adéquation avec leur projet professionnel, en dépit de l’éloignement géographique, peuvent également séjourner dans l’hexagone ou à l’étranger pour améliorer leur employabilité. Opérateur unique du ministère des outre-mer, l’Agence de l’outre-mer pour la mobilité (LADOM) contribue pleinement à la mise en œuvre de cette politique en permettant aux jeunes ultramarins de bénéficier d’une qualification professionnelle adaptée et reconnue.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Emploi outre-mer Programme n° 138 21 -->
 
 Les crédits relatifs au marché de formation en mobilité des publics ultramarins, passé jusqu’alors entre le ministère du travail (DGEFP) et l’Association pour la formation professionnelle des adultes (AFPA), seront désormais entièrement affectés à la mission « Outre-mer ».
 
@@ -425,7 +410,6 @@ Ce programme, dont le responsable est le directeur général des outre-mer, est 
 ### INDICATEUR 2.2 Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -469,7 +453,6 @@ Sous-indicateur n°1 : l’écart, exprimé en nombre de points, est mesuré en 
 Sous-indicateur n°2 : les entreprises analogues prises en compte dans l’hexagone sont celles des secteurs d’activité éligibles outre-mer au dispositif d’exonérations de cotisations sociales et celles de moins de 11 salariés. L’écart, exprimé en nombre de points, est mesuré en calculant la différence entre, d’une part, le taux de croissance d’une année sur l’autre de l’emploi salarié dans les secteurs et entreprises exonérés de cotisations sociales au titre de la législation spécifique à l’outre-mer et, d’autre part, ce même taux dans les entreprises analogues (secteurs d’activité éligibles outre-mer, entreprises de moins de 11 salariés) de l’hexagone.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Emploi outre-mer Programme n° 138 23 -->
 
 La période de référence des données prises en compte pour le calcul de cet indicateur porte sur des données trimestrielles comprises entre le 1er octobre de l’année n-1 et le 30 septembre de l’année n afin de caler le calendrier sur la date de diffusion des données fournies par l’ACOSS.
 
@@ -511,7 +494,6 @@ L’indicateur 2.2 mesure le caractère durable de l’insertion professionnelle
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Précisions méthodologiques
 
@@ -538,7 +520,6 @@ En 2017, alors que le SMA atteindra son objectif de 6 000 bénéficiaires, l'eff
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Emploi outre-mer Programme n° 138 25 -->
 
 Précisions méthodologiques
 
@@ -561,7 +542,6 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 - un suivi accru des situations au terme du parcours en mobilité : LADOM entend se doter d’outils nouveaux pour assurer une collecte d’informations «post mobilité» plus complète qui devrait ainsi lui permettre de renforcer la qualité de son action et sa capacité à mobiliser les fonds européens.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -590,7 +570,6 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 27 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -617,7 +596,6 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -643,7 +621,6 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 29 -->
 
 ### DÉPENSES FISCALES1
 
@@ -667,20 +644,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 29 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -723,7 +696,6 @@ Dans le cadre de l’installation de l’Agence de l’outre-mer pour la mobilit
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L'année 2017 marque l'atteinte de l'objectif du plan dit « SMA 6 000 » avec une dernière évolution du plafond d'emplois des volontaires correspondant à +196 ETPT, fixant le plafond d'autorisation d'emplois à 5 505 ETPT.
 
@@ -762,7 +734,6 @@ Militaires : La catégorie d’emplois des militaires regroupe 169 officiers, 49
 Volontaires : Les flux d’entrées-sorties des volontaires du SMA génèrent 196 ETP supplémentaires en 2017 et les départs correspondent aux fins de contrat programmées de cette catégorie d’emplois. Les entrées s’effectuent en début de chaque mois lors des incorporations prévues par le plan de recrutement de chaque formation militaire du SMA. Ce plan de recrutement nécessite des ajustements réguliers en cours d’année dont il est rendu compte, notamment, lors des points de situation budgétaire à quatre et huit mois.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 33 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -813,7 +784,6 @@ Malgré une légère augmentation des ETPT consacrés à la gestion RH (+2 ETPT 
 Il est précisé que le pilotage et la politique des compétences RH sont effectués par le ministère de la Défense (armée de terre).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p034-t126 pages=34 -->
 | Effectifs inclus dans le plafond d’emplois › intégralement gérés | Effectifs inclus dans le plafond d’emplois › partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › intégralement gérés (CLD, disponibilité, etc.) | Effectifs hors plafond d’emplois › partiellement gérés (agents en détachement sortant et en MAD entrante) |
@@ -856,7 +826,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 S'agissant de la catégorie des « prestations sociales et allocations diverses », leur montant est estimé sur la base d'un nombre de bénéficiaires moindre en 2017 (145 en 2017 contre 180 en 2016), les volontaires ne bénéficiant pas de ce dispositif de part leur statut.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 35 -->
 
 <!-- tableau id=p035-t153 pages=35 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -906,7 +875,6 @@ Les principaux facteurs d’évolution de la masse salariale en 2017 sont liés 
 La masse salariale hors CAS Pensions progresse ainsi de 2,7 % entre 2016 et 2017 ce qui représente un montant de 2,7 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -952,7 +920,6 @@ Les mesures catégorielles attendues pour 2017 sont les suivantes  :
 - revalorisation de la grille indiciaire des militaires du rang pour un montant de 0,4 M€. Cette mesure équivaut à la revalorisation salariale des agents de catégorie C.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 37 -->
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -985,7 +952,6 @@ Ces prestations, catégorisées dans la rubrique « Autres », intègrent les al
 Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L’action sociale du SMA est portée par le programme 212 « Soutien de la politique de la défense » de la mission « Défense ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1029,7 +995,6 @@ L'augmentation constatée par rapport à 2016 au niveau de la surface utile brut
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1075,7 +1040,6 @@ Les restes à payer inscrits sur ce programme portent pour l’essentiel sur :
 - les suites de parcours des jeunes stagiaires inscrits en formation dans le cadre du Passeport mobilité formation professionnelle.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1121,7 +1085,6 @@ CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 Le dispositif des exonérations de cotisations de sécurité sociale spécifique aux outre-mer, tel qu’il résulte des dispositions de l’article L.752-3-2 du code de la sécurité sociale en ce qui concerne les entreprises implantées outre- mer et des articles L.756-4 et L. 756-5 de ce même code pour les travailleurs indépendants ultramarins s’inscrit dans le cadre des politiques publiques menées par l’État en vue de réduire les handicaps structurels des départements et collectivités d’outre-mer et d’améliorer la compétitivité de leurs entreprises tout en encourageant la création d’emplois pérennes par une réduction du coût du travail.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 41 -->
 
 Ces exonérations sont compensées par l’État, conformément aux dispositions de l’article L. 131-7 du code de la sécurité sociale, à partir des crédits inscrits au programme 138 « Emploi outre-mer » de la mission « Outre-mer ». Elles font, depuis quatre ans, l’objet d’une démarche de rationalisation visant à les rendre plus efficientes.
 
@@ -1146,7 +1109,6 @@ Différentes mesures d’aide sont mises en œuvre afin de favoriser le dévelop
 - l’aide au fret, instituée par l'article 24 de la LODEOM, est versée au profit d’entreprises situées en Guadeloupe, Guyane, Martinique, Mayotte et à La Réunion ainsi qu’à Saint-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélemy et dans les îles Wallis et Futuna. Elle concerne aussi bien les matières premières et produits importés de l’Union européenne dans les départements ou collectivités ultramarines pour y entrer dans un cycle de production (intrants), que les produits exportés vers l’Union européenne après un cycle de production dans ces départements ou collectivités (extrants). Cette aide budgétaire, destinée à compenser les handicaps structurels que constituent l’éloignement et la faible taille du marché local, vise à financer une partie de la part non prise en charge par l’Union européenne des dépenses de transport supportées pour l’acheminement des intrants et extrants en provenance ou à destination des territoires d’outre-mer ou de l’Hexagone. Le coût pris en compte est un forfait calculé sur la base du moyen de transport le plus économique et de la voie la plus directe entre le lieu de départ et le lieu de destination. Cette aide peut bénéficier à toutes les entreprises à l’exception – dans les collectivités pré-citées hors la collectivité de Wallis-et-Futuna - de celles appartenant aux secteurs de l’industrie automobile, de la sidérurgie, des industries charbonnières, de l’agriculture ou de la pêche.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - depuis 2015, l’aide à la rénovation hôtelière est assurée exclusivement par le dispositif d’incitation fiscale. Peu sollicitée par les professionnels, cette mesure a été supprimée en raison de son caractère peu incitatif, de son faible impact et de sa redondance avec le dispositif fiscal existant. 2017 constitue la dernière année de versement des crédits de paiement nécessaire au règlement des travaux engagés au titre de ce dispositif au cours des exercices antérieurs.
 
@@ -1178,7 +1140,6 @@ Afin de maintenir un taux élevé d’insertion dans le cadre d’un objectif d�
 - les organismes de formation professionnelle pour adultes.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 43 -->
 
 Autre acteur clé de la formation professionnelle, l’Agence de l’outre-mer pour la mobilité (LADOM), opérateur du ministère des outre-mer, appuyée par son réseau interactif de treize unités territoriales (dont huit en métropole et cinq outre-mer) et trois antennes locales,a pour mission première la qualification et l’insertion dans l’emploi au travers de parcours en mobilité destinés aux jeunes ultramarins.
 
@@ -1221,7 +1182,6 @@ Il s’agit :
 - des dépenses de formation : 8,7 M€ en AE/CP. Le SMA met en œuvre 97 formations réparties dans 13 familles professionnelles (métiers de la terre et de la mer, bâtiments et travaux publics, mécanique et travail des métaux, métiers de la maintenance, transports, logistique, gestion administrative des entreprises, informatique et télécommunications, métiers de la sécurité, commerce, hôtellerie, restauration, aide à la personne).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L'augmentation constatée par rapport à 2016 (+0,5 M€, soit +6 %) est, d'abord, liée à l'accroissement du nombre de places de formations offertes (+3,3 %, soit +200 places) afin d'atteindre l'objectif de 6 000 bénéficiaires en fin d'année 2017. Par ailleurs, le SMA poursuit sa politique d’adaptation des formations professionnelles offertes au vu des besoins du secteur économique local. Cette politique implique une mise aux normes permanente des filières et le recours à l’externalisation pour certains pans de la formation.
 
@@ -1252,7 +1212,6 @@ Elles comprennent :
 - les loyers budgétaires : 0,25 M€ en AE/CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 45 -->
 
 CATÉGORIE 32 – SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1285,7 +1244,6 @@ Pour 2017, les dépenses d’infrastructure représentent 16,2 M€ en AE et 16,
 - travaux structurants : 6,1 M€ en AE et 4,7 M€ en CP. Les crédits en AE portent sur la réalisation de trois opérations de réhabilitation et d’extension de bâtiments destinés à l’accueil des volontaires (hébergement et plateaux pédagogiques) en Nouvelle-Calédonie et à Mayotte. Les CP couvrent principalement les restes à payer sur des opérations initiées en 2015 et 2016 ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - entretien lourd : 6,1 M€ en AE et 2,6 M€ en CP. Les crédits en AE sont destinés à la réalisation de quatre opérations de réhabilitations et de mise aux normes (sécurité, salubrité et parasismique). Ces opérations concernent :
 
@@ -1318,7 +1276,6 @@ L’amélioration du niveau de qualification des jeunes ultramarins constitue un
 De fait, les derniers recensements outre-mer soulignent un niveau de qualification de la population active en outre-mer plus faible que la moyenne nationale. Ainsi, la part de la population de plus de 15 ans non scolarisée ne possédant aucun diplôme ou au plus le brevet des collèges s’élève à 50 % outre-mer contre 32 % dans l’Hexagone. Concernant les jeunes non scolarisés, âgés de 15 à 29 ans, 40 % possèdent au plus le brevet des collèges (cette proportion varie de 14 % à Saint-Pierre-et-Miquelon à 67 % à Mayotte) contre 19 % en métropole.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 47 -->
 
 Les actions de formation en mobilité mises en œuvre au sein de la mission outre-mer au profit des ressortissants des départements et collectivités d’outre-mer, s’inscrivent dans le cadre du passeport-mobilité formation professionnelle (PMFP). Ce dispositif recouvre deux aides :
 
@@ -1349,7 +1306,6 @@ Pour le territoire des îles Wallis et Futuna, le volet CDL est intégré au con
 - jeunes stagiaires pour le développement (JSD) : ce dispositif spécifique, mis en place sur les mêmes principes que les CDL, favorise l’insertion des jeunes en difficulté de Nouvelle-Calédonie. L’objectif est de permettre la résorption du chômage des jeunes âgés de 18 à 26 ans. Ce dispositif limite le temps de travail à 22h30 par semaine afin de permettre aux jeunes de participer à des actions de formation complémentaire. La durée du stage ne peut être inférieure à deux mois, ni excéder une année.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Autres dispositifs spécifiques
 
@@ -1374,7 +1330,6 @@ Le programme « Cadres Avenir » s’adresse prioritairement aux candidats ayant
 - Conformément aux orientations du XIe Comité des signataires d’octobre 2013, le programme MBA (Master of Business Administration), mis en place en 2014 en faveur des néo-calédoniens, permet à des personnes déjà engagées dans des postes à responsabilité au sein des collectivités publiques et des entreprises calédoniennes de suivre une formation de haut niveau. Ces formations font l’objet d’un partenariat avec l’École des hautes études commerciales de Paris (HEC) et Sciences Po.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 49 -->
 
 CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1414,7 +1369,6 @@ Ces crédits de fonctionnement et d’intervention concernent les services du ca
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Fonctionnement général des services du ministère des outre-mer (AE = CP : 2 131 993 €)
 
@@ -1425,7 +1379,6 @@ Aussi, les dépenses lourdes d’infrastructures de réseaux de communication et
 Le ministère des outre-mer contribue à l’effort de productivité demandé à l’ensemble des ministères par une réduction de 12,8 % de ses crédits de fonctionnement par rapport à 2016. 2 131 993 € seront ainsi consacrés en AE/CP au fonctionnement des trois entités du ministère des outre-mer (cabinet de la ministre, DGOM et DIECFOM).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Emploi outre-mer Programme n° 138 51 -->
 
 ## OPÉRATEURS
 
@@ -1463,7 +1416,6 @@ Le personnel employé par LADOM est rémunéré par l’Agence. Aucun personnel 
 En PLF 2017, afin de tenir compte des différents changements induits par la transformation, le 1 er janvier 2016, de l’Agence en établissement public administratif, le schéma d’emplois de LADOM est nul. Il est prévu une stabilisation de ses effectifs sous-plafond à hauteur de 127 ETPT.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p052-t150 pages=52 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1484,7 +1436,6 @@ En PLF 2017, afin de tenir compte des différents changements induits par la tra
 Rappel du schéma d’emplois 2017 en ETP 0
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Emploi outre-mer Programme n° 138 53 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1515,7 +1466,6 @@ Opérateur de l’État placé sous la tutelle du ministre des outre-mer et du m
 4Les critères d’éligibilité des aides au transport du Fonds de continuité territoriale sont précisées dans l’action n°3 du programme 123 « Conditions de vie outre-mer »
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2017 -->
 
 - Le projet de loi de programmation relatif à l’égalité réelle outre-mer et portant autres dispositions en matière sociale et économique prévoit de créer un passeport pour la mobilité des stages professionnels. Cette nouvelle aide est destinée aux élèves et étudiants inscrits en terminale professionnelle, en institut universitaire de technologie, en licence professionnelle ou en master, qui, dans le cadre de leurs études, doivent effectuer un stage pour lequel le référentiel de formation impose une mobilité hors du territoire de la collectivité où l’intéressé réside, ou que le tissu économique local n’offre pas dans le champ d’activité et le niveau de responsabilité correspondant à la formation. Les aides ACM, MFE et post-mobilité, attribuées sous condition de ressources, sont financées sur les crédits d’intervention de l’action n° 02 « Aide à l’insertion et à la qualification professionnelle » du programme 138 « Emploi outre-mer ». Le volet transport des passeports mobilité et l’aide à la continuité territoriale relèvent des crédits d’intervention de l’action n°03 « Continuité territoriale » du programme 123 « Conditions de vie outre-mer ».
 
@@ -1550,7 +1500,6 @@ Au cours des prochaines années, et notamment 2017, quatre objectifs structurero
 Les objectifs opérationnels déclinés ci-dessous ont vocation à permettre la réussite de la transformation de LADOM en établissement public administratif (EPA) et à renforcer son efficience.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Emploi outre-mer Programme n° 138 55 -->
 
 ### Les objectifs opérationnels de l’Agence pour 2017
 
@@ -1599,7 +1548,6 @@ Ces actions visent principalement à améliorer l’insertion dans l’emploi de
 - suivre et piloter l’activité en développant des échanges d’information automatisés.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2017 -->
 
 b) Assurer aux jeunes ultramarins la possibilité de poursuivre une formation initiale si elle est impossible à suivre dans leur collectivité de résidence
 
@@ -1634,7 +1582,6 @@ Parallèlement à ses objectifs métiers, LADOM achèvera son redressement en :
 - et la sécurisation des procédures d’achat.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Emploi outre-mer Programme n° 138 57 -->
 
 ### Pilotage stratégique de LADOM
 
@@ -1678,7 +1625,6 @@ En 2017, le montant des crédits versés par l’État s’élèvera à 68 259 5
 - 60 459 563 € en AE/CP accordés au titre des transferts des programmes 138 (à hauteur de 33 319 807 € en AE/CP) et 123 (à hauteur de 27 139 756 € en AE/CP) sont destinés aux dépenses d’intervention de l’opérateur pour la mise en œuvre des missions de formation et de continuité territoriale que lui confie le ministère des outre-mer.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2017 -->
 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
@@ -1732,7 +1678,6 @@ Avertissement : les dépenses 2016 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Emploi outre-mer Programme n° 138 59 -->
 
 <!-- tableau id=p059-t148 pages=59 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1757,7 +1702,6 @@ Avertissement : les dépenses 2016 présentées par destination n’incluent pas
 L’augmentation du nombre d’emplois rémunérés par les « autres collectivités » (4 ETPT en 2016, 11 en 2017) est à nuancer dans la mesure où les effectifs 2016 omettaient de prendre en compte la mise à disposition, par le Conseil régional de Guadeloupe, de 4 ETPT. Ainsi, les effectifs réellement mis à disposition en LFI 2016 étaient de 8 ETPT.
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME 123 -->
 
 # Conditions de vie outre-mer
 
@@ -1775,7 +1719,6 @@ L’augmentation du nombre d’emplois rémunérés par les « autres collectivi
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conditions de vie outre-mer Programme n° 123 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1798,7 +1741,6 @@ La résorption des retards constatés outre-mer en matière d’équipements pub
 - le rehaussement significatif des crédits dévolus à la bonification des prêts accordés par l’Agence française de développement (47,1 M€ d’AE prévus en PLF 2017 soit +77% par rapport à 2016) a vocation à renforcer l’appui au secteur public en favorisant le financement de projets structurants pour le développement économique des territoires ultramarins, ainsi que la mise en place d’un prêt à taux zéro au profit de projets en faveur du développement des énergies renouvelables, conformément aux objectifs retenus par la feuille de route gouvernementale pour la transition écologique de 2016.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Conditions de vie outre-mer Programme n° 123 63 -->
 
 En matière culturelle, le ministère des outre-mer poursuivra son effort et financera, en particulier, les premiers travaux de la Cité des outre-mer qui débuteront en 2017. Cette Cité constituera un outil au service du rayonnement des territoires ultramarins et mettra en valeur la diversité des cultures et des populations des outre-mer.
 
@@ -1819,7 +1761,6 @@ Ce programme, dont le responsable est le directeur général des outre-mer, est 
 ### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1869,7 +1810,6 @@ N1 = Somme des emménagements dans les logements locatifs proposés à la locati
 N2 = Somme des logements locatifs loués ou proposés à la location depuis au moins un an. Les premières mises en location ne sont pas comptabilisées.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conditions de vie outre-mer Programme n° 123 65 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1904,7 +1844,6 @@ L’objectif 2 « Accompagner les collectivités d’outre-mer dans leur action 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Précisions méthodologiques
 
@@ -1925,7 +1864,6 @@ Modalités de calcul et source des données :
 Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de l’effet levier des investissements de l’État. Conscient des contraintes financières des collectivités territoriales, le ministère s’emploie à rechercher un élargissement de l’assiette des financements des opérations d’aménagement et de développement auprès de l’ensemble des partenaires privés et publics, notamment de l’Union européenne. Le ministère table sur un effet d’apprentissage continu des dispositifs. Dans un contexte particulier de réorganisation administrative des services des collectivités territoriales et notamment à l’occasion de la création de la collectivité territoriale de Martinique (CTM) et de Guyane (CTG), la nouvelle génération de CPER 2015-2020 a connu en 2015 une phase de démarrage plus faible qu’anticipé. Afin de tenir compte de ces éléments, et eu égard au poids relatif des contrats dans le calcul de l’indicateur, la prévision actualisée pour 2016 demeure à 2,1 € et est reconduite pour 2017.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 67 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1964,7 +1902,6 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2001,7 +1938,6 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 69 -->
 
 <!-- tableau id=p069-t237 pages=69 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2023,7 +1959,6 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### DÉPENSES FISCALES5
 
@@ -2056,15 +1991,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p072-t357 pages=72 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2083,7 +2015,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 73 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2132,7 +2063,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p074-t168 pages=74 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2149,7 +2079,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 75 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2193,7 +2122,6 @@ Les travaux d’apurement des autorisations d’engagement menés annuellement d
 - les actions relatives à l’action n°09 « appui à l’accès au financement bancaire ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2225,7 +2153,6 @@ La situation des départements d’outre-mer et des collectivités uniques en ma
 Afin de pallier la rareté du foncier dans les départements d’outre-mer et collectivités uniques, qui est un frein à l’accroissement de la production de logements sociaux dans certains territoires, il est prévu un meilleur financement de la surcharge foncière par les fonds régionaux d’aménagement foncier et urbain (FRAFU), ainsi que la cession par l’État de ses terrains inemployés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 77 -->
 
 ### Accompagnement des politiques urbaines d’aménagement et de rénovation
 
@@ -2268,7 +2195,6 @@ Les problèmes rencontrés depuis plusieurs années dans la réalisation d’op�
 Un arrêté interministériel du 20 septembre 2012 rend possible le cumul de la subvention publique et d’un prêt à taux zéro et augmente les plafonds de ressources éligibles tout en conservant la vocation très sociale de ce dispositif. Le ministère des outre-mer prévoit un objectif de réalisation de 282 logements évolutifs sociaux pour une subvention moyenne unitaire de 35 500 €, moyenne constatée lors de l’année antérieure.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Amélioration de l’habitat privé (AE = 20 000 000 € CP = 29 700 000 €)
 
@@ -2299,7 +2225,6 @@ Cette politique est financée par les crédits budgétaires de la LBU (ligne bud
 En effet, s'agissant d'un secteur dans lequel les acteurs publics sont très présents, la subordination du bénéfice du crédit d'impôt à un agrément se révélait superfétatoire au regard de l’instruction locale effectuée par les DEAL en charge d’accorder la contre-partie de subvention LBU obligatoire. Les organismes de logement social peuvent donc, depuis cette date, bénéficier de l'avantage fiscal prévu à l'article 244 quater X de plein droit.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 79 -->
 
 Cette réforme permettra d’accélérer de nombreux chantiers de construction à l'heure où les besoins en logement social outre-mer nécessitent une mobilisation rapide et importante des financements publics. Cet amendement, adopté par l’Assemblée Nationale, a été introduit dans le projet de loi relatif à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique.
 
@@ -2328,7 +2253,6 @@ En outre, des interventions importantes et urgentes sont nécessaires sur le pat
 Compte tenu des objectifs fixés par le Plan logement Outre-mer signé le 26 mars 2015, l’enveloppe consacrée à ces opérations est revue à la hausse en 2017 pour atteindre 15 000 000 € d’AE. Ces crédits ont vocation à financer la réhabilitation de 2 256 logements sur la base d’un coût moyen estimé à 6 650 €.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### CATÉGORIE 63 – TRANSFERTS AUX COLLECTIVITÉS LOCALES
 
@@ -2351,7 +2275,6 @@ Nécessité d’une intervention exceptionnelle de l’État. En juin 2015, le G
 Créé par l’article 18 de la loi n°2015-1268 du 14 octobre 2015 d’actualisation du droit des outre-mer, l’établissement réalisera des acquisitions foncières à but d’aménagement. Ces terrains seront revendus, soit aux collectivités, soit aux aménageurs locaux (sociétés immobilières), soit à des opérateurs publics (ex : vice-rectorat, conservatoire du littoral).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 81 -->
 
 Les terrains aménagés seront destinés prioritairement à :
 
@@ -2391,7 +2314,6 @@ Cette action vise à contribuer au développement économique et social des terr
 * d’une part, s’agissant des trois départements d’outre-mer (Guadeloupe, La Réunion et Mayotte) et des deux collectivités uniques de Martinique et de Guyane, la nouvelle génération de contrats de plan État-régions pour la période 2015-2020, à l’élaboration desquels le ministère des outre-mer participe en partenariat avec les autres départements ministériels engagés dans la contractualisation ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 * d’autre part, les contrats de développement et de projets avec les collectivités d’outre-mer de Saint-Pierre-et-Miquelon, de Nouvelle-Calédonie, de Polynésie française, des îles Wallis et Futuna et de Saint-Martin.
 
@@ -2432,7 +2354,6 @@ Il est à noter, qu’en cours de gestion, 150 000 € viendront abonder cette e
 Cette catégorie recouvre les interventions du fonds mahorais de développement économique, social et culturel, ainsi que les crédits alloués aux entreprises du secteur du tourisme.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 83 -->
 
 ### Fonds mahorais de développement économique, social et culturel (CP : 6 811 460 €)
 
@@ -2469,7 +2390,6 @@ La politique contractuelle de l’État dans les outre-mer constitue un levier d
 - s’agissant des collectivités d’outre-mer, de contrat de projets ou de développement ; une nouvelle génération de contrats de développement pour la période 2017-2021 est en cours de négociation entre l’État et la Nouvelle-Calédonie, les provinces et les communes.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 En 2017, 136,1 M€ en AE et 148,5 M€ en CP sont prévus sur l’action n° 02 du programme 123 pour ces dispositifs contractuels, dont 43,3 M€ en AE et 54 M€ en CP pour la Guadeloupe, la Martinique, la Guyane, Mayotte et La Réunion et 92,8 M€ en AE et 94,5 M€ en CP pour la Polynésie française, Saint-Pierre et Miquelon, les îles Wallis et Futuna, Saint-Martin et la Nouvelle-Calédonie. Les CP sont principalement destinés au règlement des opérations contractualisées au titre des années antérieures.
 
@@ -2524,7 +2444,6 @@ Pour l’exercice 2017, 92,8 M€ en AE et 94,5 M€ en CP sont programmés au t
 Ce contrat conforte les priorités en matière de développement économique et social de l’archipel ainsi qu’en matière d’amélioration des infrastructures et du cadre de vie de la population de Saint-Pierre-et-Miquelon ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 85 -->
 
 - le contrat de projets de Polynésie française a été signé le 9 mars 2015. Cette nouvelle génération contractuelle 2015-2020 se compose de deux contrats : 1) l'un relatif au financement des projets relevant des compétences de la Polynésie française, pour un montant de 280,1 M€ financé à parité État/Pays ;
 
@@ -2559,7 +2478,6 @@ En 2017, 56,6 M€ en AE sont mobilisés au titre de cette nouvelle génération
 - le contrat de développement des îles Wallis et Futuna 2012-2016/2017 : un avenant, signé le 9 juin 2015, prolonge ce contrat à périmètre constant jusqu’au 31 décembre 2017. 5,2 M€ en AE et 5,3 M€ en CP sont consacrés aux investissements dans les domaines de la santé, de l’éducation, de l’emploi, du sport, de la culture ainsi que de l’aménagement durable et de l’environnement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Autres opérations non contractualisées (AE = 3 700 000 € CP = 4 600 000 €)
 
@@ -2588,7 +2506,6 @@ Par ailleurs, 1,2 M€ en AE et en CP sont mobilisés au profit de collectivité
 Ces crédits contribuent à la mise en œuvre du programme d’évaluation de la DGOM, lancé en 2015, des principaux dispositifs d’intervention publique. Ils permettent également de compléter ces évaluations par une analyse prospective, permettant d’identifier des logiques d’intervention possibles et d'élaborer des stratégies de développement en faveur des territoires ultramarins. De plus, un outil de simulation économétrique des politiques publiques outre-mer, développé en 2016, doit désormais être alimenté en données et indicateurs. Le programme annuel d’évaluation permet de répondre aux évaluations rendues obligatoires par les exigences communautaires et législatives.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 87 -->
 
 ### Actions dans le domaine de l’environnement (AE = CP : 600 000 €)
 
@@ -2623,7 +2540,6 @@ L’action de ces observatoires, présents dans les cinq DOM ainsi qu’à Saint
 Créée en 1975 la Société immobilière de Guyane (SIGUY) est une société d’économie mixte (SEM) d’État dont l’objet principal est la construction et la gestion de logements locatifs sociaux. Avec un parc de plus de 7 300 logements, la SIGUY est le premier bailleur social de Guyane.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Ayant vu son activité de construction augmenter fortement sous l’effet, notamment, de la dynamique démographique du territoire, la SIGUY s’est trouvée confrontée à plusieurs problèmes de gestion et de maîtrise opérationnelle de ses chantiers, à l’origine d’une détérioration sensible de sa situation financière. Des audits financiers ont alors conclu à la nécessité d’engager un processus de redressement et de réorganisation de la gestion de la société. Une procédure de conciliation de la SIGUY s’est concrétisée par la signature le 11 mai 2015 d’un protocole entre la SIGUY, l’État, l’Agence française de développement (AFD) et la Caisse des Dépôts et Consignations (CDC). Au titre de ce protocole, l’AFD et l’État se sont engagés à procéder, sous la forme d’une augmentation de capital, à un apport en fonds propres en faveur de la SIGUY destiné à assurer la continuité de sa mission d’intérêt général. Parallèlement, un protocole de consolidation CGLLS (Caisse de Garantie du Logement Locatif Social) a été signé le 25 septembre 2015.
 
@@ -2660,7 +2576,6 @@ Il s’agit de favoriser le désenclavement et de faciliter les déplacements en
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 89 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -2691,7 +2606,6 @@ Seule la prise en charge du transport est financée sur le programme 123 « Cond
 Elle ne sera pas cumulable avec le passeport pour la mobilité des études ni avec le passeport pour la mobilité de la formation professionnelle.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’aide à la continuité territoriale, qui est octroyée sans motif de déplacement particulier mais conditionnée aux ressources, a été réformée en 2015 (arrêté et décret du 13 février 2015) afin d’assurer sa soutenabilité budgétaire tout en préservant à l’identique les aides pour les étudiants et les stagiaires en formation professionnelle. Cette réforme de l’ACT s’est traduite par l’instauration d’un droit comportant un délai de trois années de carence entre deux aides, d’une diminution de 50 % des montants de l’aide à taux simple et du maintien des montants de l’aide majorée. Cependant, les plafonds de ressources rendant éligible à l’aide n’ont pas été modifiés.
 
@@ -2728,7 +2642,6 @@ Pour 2017, la répartition indicative des dépenses entre les quatre dispositifs
 Sur les 33 M€ du fonds de continuité territoriale, 27,1 M€ seront gérés par LADOM, l’opérateur du ministère des outre-mer, le solde (5,9 M€) faisant l’objet d’une gestion directe par les services déconcentrés de l’État.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 91 -->
 
 ### CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 
@@ -2761,7 +2674,6 @@ La liaison inter-îles, qui est assurée par deux appareils de treize sièges ch
 La gamme tarifaire comporte un tarif spécial pour les résidents de la collectivité et un tarif spécial pour les vols en continuité d’un vol vers l’extérieur. Par cette convention, la compagnie s’engage à tout mettre en œuvre pour maintenir la contribution annuelle du territoire à 2,85 M€ durant la durée de la convention. Un avenant à la convention fixe chaque année le programme de desserte, les tarifs, le compte d’exploitation prévisionnel et le montant de la contribution financière du territoire. La dotation pour 2017, identique à celle de 2016, s’élève à 1,5 M€ et est destinée à subventionner le territoire pour lui permettre de remplir ses obligations contractuelles.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -2793,7 +2705,6 @@ Cette action vise à améliorer la cohésion sociale et à favoriser l’égalit
 Les collectivités d’outre-mer sont confrontées à des enjeux de santé publique identiques à ceux de la métropole, mais également à des difficultés spécifiques liées notamment au climat tropical (paludisme, dengue, chikungunya, zika) ou à l’environnement (mercure en Guyane, chlordécone aux Antilles, amiante en Nouvelle-Calédonie). Parallèlement, les contextes socio-économiques des outre-mer accentuent certains phénomènes de marginalisation sociale : femmes en situation de détresse, pratiques addictives (alcoolisme, toxicomanie), décrochage scolaire, etc. La situation épidémiologique des DOM au regard du VIH/SIDA reste préoccupante. Dans le domaine de la nutrition, la prévalence de l’obésité et des maladies associées (diabète, hypertension…) est plus élevée qu’ en métropole. Cette situation rend particulièrement nécessaire le renforcement des actions menées dans le domaine sanitaire et social, sachant que l’intervention du ministère des outre-mer est complémentaire des politiques menées par les autres ministères concernés.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 93 -->
 
 Son action vise ainsi à :
 
@@ -2840,7 +2751,6 @@ Il s’agit, d’une part, du financement de l’allocation spéciale vieillesse
 La problématique de la prise en charge et de l’aide apportée aux personnes âgées et aux personnes handicapées nécessite un appui financier de l’État, désormais inscrit dans le Pacte social 2015-2017 signé en 2015 entre le ministère des outre-mer et l’assemblée territoriale des îles Wallis et Futuna. En 2017, 1,7 M€ en AE et CP sont prévus pour ces aides.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### CATÉGORIE 63 – TRANSFERTS AUX COLLECTIVITÉS LOCALES
 
@@ -2877,7 +2787,6 @@ Pour 2017, le ministère des outre-mer poursuivra son effort dans les domaines s
 - aide à la production artistique et culturelle : les associations culturelles ultramarines ou d’ultramarins en métropole sont subventionnées sur projet, soit directement, soit par l’entremise du fonds d’échanges artistiques et culturels (FEAC), cofinancé par le ministère de la culture ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 95 -->
 
 - soutien aux manifestations culturelles : le ministère des outre-mer participe au financement de grandes manifestations culturelles ultra-marines en métropole ou s’inscrivant dans l’environnement géographique des collectivités d’outre-mer.
 
@@ -2917,7 +2826,6 @@ L’action recouvre donc quatre types de crédits concernant :
 - les dotations d’investissement dédiées à la construction et la réhabilitation des constructions scolaires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p096-t156 pages=96 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2959,7 +2867,6 @@ DÉPENSES D’INVESTISSEMENT
 Inscrites auparavant sur le programme 214 « Soutien de la politique de l'éducation » de la mission « Enseignement scolaire », ces deux dotations font l’objet d’un transfert en 2017 sur le programme 123. Elles concernent des opérations d’investissement (construction, rénovation et entretien) relevant du titre 5 et sont effectuées sous maîtrise d’ouvrage État.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 97 -->
 
 ### Dotation en faveur des opérations de construction des lycées de Nouvelle-Calédonie (AE : 6 734 353 € CP : 26 879 900 €)
 
@@ -2996,7 +2903,6 @@ Outre une série d’événements intervenus depuis 2010, l’utilisation du fon
 - les communes de Pouébo et de Ouégoa pour les dommages causés par les pluies qui se sont abattues dans la nuit du 2 au 3 avril 2015 au nord-est de la Nouvelle-Calédonie (156 085 €).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le fonds de secours a été fortement réévalué depuis 2015 pour tenir compte de son degré de mobilisation au cours des années antérieures, avec une dotation de 10 M€ en AE et en CP. Cet effort financier est reconduit pour 2017.
 
@@ -3049,7 +2955,6 @@ Sur la base d’une convention pluriannuelle (2014/2016) conclue entre l’État
 Cette dotation vise à compenser les importants retards constatés en matière d’équipements scolaires en Guyane. Le besoin en constructions et extensions d’écoles est accentué par une pression démographique constante. Chaque année, la population scolarisable dans les écoles primaires et élémentaires progresse de 2 voire 3%, rendant nécessaire une remise à niveau permanente des infrastructures.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 99 -->
 
 ### Dotation spéciale de construction et d'équipement des établissements scolaires à Mayotte (DSCEES) (AE = 10 300 000 € - CP = 9 175 294 €)
 
@@ -3084,7 +2989,6 @@ Ces subventions sont versées en section de fonctionnement des budgets des îles
 - TAAF et îles Éparses : 4 940 000 € en AE et en CP.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Cette dotation comprend la subvention au budget des TAAF qui est prévue par la loi n° 55-1052 du 6 août 1955 conférant l’autonomie financière à ce territoire et une subvention destinée aux îles Éparses (Juan de Nova, Europa, Bassas da India, Tromelin et îles Glorieuses).
 
@@ -3122,7 +3026,6 @@ Le Gouvernement a, à cet égard, soutenu la proposition de loi relative à l’
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 101 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -3160,7 +3063,6 @@ Le programme de rattrapage en matière d’équipements structurants dans les Ou
 Par ailleurs, en 2017, le FEI contribue au lancement d’un ambitieux plan en faveur des équipements sportifs Outre-mer, cofinancé par le ministère des sports et les collectivités territoriales.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p102-t156 pages=102 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3213,7 +3115,6 @@ Enfin, le FEI permettra, en 2017, de financer, aux côtés du ministère des spo
 Les crédits inscrits sur le FEI s’élèvent en 2017 à 40 000 000 € en AE et à 34 767 379 € en CP. Une part majoritaire des CP est affectée au mandatement des opérations engagées les années antérieures.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 103 -->
 
 ACTION N° 09 5,6 %
 
@@ -3253,7 +3154,6 @@ Depuis 2012, l’AFD a reçu mandat d’axer ses interventions en crédits à ta
 Depuis le 1er septembre 2014, la bonification des prêts aux collectivités locales est modulée entre des prêts très bonifiés ciblés au profit des petites communes de moins de 10 000 habitants ou sur des secteurs prioritaires, tels que le médico-social, l’environnement et également les opérations éligibles du programme de rattrapage des investissements structurants mis en œuvre par le ministère des outre-mer et des prêts plus faiblement bonifiés sur le reste de l’activité en faveur du secteur public.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Grâce à son effet levier renforcé, cette modulation de la bonification des prêts a ainsi permis l’octroi en 2015 de 621 M€ de prêts bonifiés, soit une augmentation de 24 % par rapport au niveau enregistré en 2014 (500 M€).
 

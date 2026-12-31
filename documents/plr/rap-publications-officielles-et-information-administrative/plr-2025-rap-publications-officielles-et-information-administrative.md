@@ -103,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -128,7 +127,6 @@ Des évolutions du site Légifrance ont été réalisées notamment dans le but 
 ##### Dans le domaine du renseignement administratif, les sites service-public.fr et entreprendre.service-public.fr ont changé d’URL et ont adopté une nouvelle identité graphique de marque. Le passage en « .gouv.fr » vise à conforter
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 les utilisateurs dans leur usage d’informations officielles dont la source est garantie et sûre. Par ailleurs, le site service-public.gouv.fr présente un taux d’accessibilité de 100 % et élargit son public avec le développement de contenus destinés aux réseaux sociaux et l’ouverture d’un compte expérimental sur Tiktok. Les évolutions continues du site entreprendre.service-public.gouv.fr, référence pour l’information et l’orientation des entreprises dans leurs démarches administratives, ont porté notamment sur la rationalisation des contenus et une plus grande personnalisation des services. Dans le cadre de sa mission de sensibilisation et de participation des citoyens au débat public, la DILA a adapté son offre éditoriale à travers le site Vie-publique.fr et les éditions de la Documentation française avec des productions à l’attention des publics ciblés (jeunes et enseignants, acteurs publics). La présence croissante sur les réseaux sociaux a permis en particulier le développement de contenus visant à rendre le contenu attractif pour un public plus jeune, moins enclin à utiliser les sites internet. Dans le même temps, l’imprimerie, point d’entrée du réseau interministériel d’impression de l’État (R2IE), a poursuivi son évolution à la suite notamment de la vente de la rotative en 2023. Les travaux sont désormais orientés vers les presses numériques et offset et reposent davantage sur le renforcement de la polyvalence entre les équipes.
 
@@ -155,7 +153,6 @@ L’ensemble des chantiers de modernisation a été mené dans le respect des pl
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -186,7 +183,6 @@ En 2025, le site a connu plusieurs évolutions notables :
 - un enrichissement des pages d’accès aux démarches.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### Indicateur 1.2 : Diffusion de la norme juridique
 
@@ -225,7 +221,6 @@ En outre, aux visites directes, il convient d’ajouter quasiment 341 millions d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -256,7 +251,6 @@ Depuis fin octobre 2025, une série vidéo pédagogique «  Attends j’t’expl
 À l’occasion des 80 ans de la marque La Documentation française, des actions externes de communication ont été réalisées, telles qu’un dossier de presse et des interviews dans les médias. La lettre d’actualité de La Documentation française a quant à elle enregistré une progression de 13,8 % par rapport à 2024.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Présentation budgétaire
 
@@ -294,7 +288,6 @@ Depuis fin octobre 2025, une série vidéo pédagogique «  Attends j’t’expl
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p014-t184 pages=14 -->
 - **Titre** : Constatation des recettes
@@ -335,7 +328,6 @@ Les recettes d’annonces légales sont composées des redevances perçues pour 
 - Journal Officiel-Lois et Décrets (JOLD).
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 Estimées en loi de finances initiale pour 2025 à hauteur de 177,7 M€, le montant total de ces recettes encaissées était à fin décembre stable (soit 190 M€) par rapport à l’exécuté 2024 et présente une exécution supérieure de 7 % (+12,3 M€) à celui de la prévision initiale.
 
@@ -358,7 +350,6 @@ Les encaissements des recettes hors annonces 2025 s’élèvent à 3,2 M€ et s
 Enfin, les autres produits (recettes de fonctionnement divers), qui portent sur les recettes exceptionnelles, des remboursements variés, le produit des ventes de vieux papiers et vieilles matières de l’imprimerie ou encore les droits d’auteur et de reproduction sont supérieurs (+29 % soit +0,1 M€) à la prévision inscrite en loi de finances initiale de 0,5 M€ et diminuent de manière importante (-58 % soit 0,9 M€) en raison de moindres remboursements qui avaient été exceptionnels en 2024.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -392,7 +383,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -416,7 +406,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -466,7 +455,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 623 : Édition et diffusion
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -511,7 +499,6 @@ Les évolutions du site « service public » (SP) se sont poursuivies, avec nota
 Des réflexions autour d’un projet d’application mobile interministérielle (AMI), pour simplifier la vie administrative des usagers, porté conjointement par la DILA et la DINUM, ont débuté mi-2025.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 Entreprendre.service-public.gouv.fr, créé en 2022, référence pour l’information et l’orientation des entreprises dans leurs démarches administratives, a aussi évolué en 2025 : poursuite du partenariat avec Bercy info Entreprises avec production d’une lettre d’information commune et rationalisation des contenus ; accroissement de la personnalisation des services, développement de l’information sur les activités réglementées afin de donner un accès unique à des informations aujourd’hui éclatées entre plusieurs sites ; mise en place d’une charte des partenaires afin de référencer les acteurs de terrain, création d’un kit de démarrage avec des modèles de contrats par métier et intégration d’un « kit rebond » pour accompagner les entreprises en difficulté en leur donnant accès à un ensemble de contenus pratiques conçus en partenariat avec la direction générale des entreprises (DGE).
 
@@ -534,7 +521,6 @@ Dans le même temps, l’imprimerie a poursuivi son évolution à la suite notam
 ##### INDICATEUR 1.3 : Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -570,7 +556,6 @@ Depuis janvier 2024, les anciens formulaires JOUE (Journal Officiel de Union Eur
 Par ailleurs, une enquête auprès des utilisateurs a été réalisée en ligne sur le site du 8 septembre au 31 octobre 2025. Le site obtient une note globale de 7,4/10. L’enquête montre que les utilisateurs du site boamp.fr ont un usage presque intégralement professionnel et très assidu (70 % consultent le site plusieurs fois par semaine ou par jour). 95 % trouvent tout ou partie de ce qu’ils viennent chercher et près de 83 % trouvent le site facile d’utilisation, avec des informations claires ou très claires pour 85 % d’entre eux. Le service d’alerte obtient une note de 7,6/10.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 Plus de 80 % des utilisateurs connaissent le service d’alerte BOAMP.
 
@@ -605,7 +590,6 @@ Le nombre de rectificatifs publiés au Journal officiel imputables à la DILA en
 En parallèle, le déploiement progressif de l’éditeur légistique « EDILE », actuellement en expérimentation au sein des ministères, permet de produire des textes structurés et contribue à la réduction du nombre de rectificatifs. Cet outil vise à faciliter et sécuriser la rédaction des textes normatifs. Il permet aux utilisateurs de travailler directement sur les textes importés depuis Légifrance, de visualiser immédiatement les modifications apportées en version consolidée et de générer automatiquement des projets de textes conformes aux règles légistiques et aux formats de diffusion du Journal Officiel. EDILE limitera ainsi les changements de format (actuellement textes reçus pour publication en version bureautique nécessitant un passage en XML) et donc les erreurs imputables à la DILA.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 La nouvelle version de STILA (Solution de traitement de l’information légale et administrative) offre une ergonomie optimisée, des écrans simplifiés et des fonctionnalités de pilotage améliorées.
 
@@ -646,7 +630,6 @@ Le résultat du taux de gâche à fin décembre 2025 est inférieur à 1,5 % et 
 Cet indicateur présente néanmoins des biais compte-tenu de l’arrêt de la rotative et de la montée en puissance du processus d’impression numérique (qui représente aujourd’hui pratiquement 50 % de la production). L’activité offset et l’impression numérique sont en effet des processus industriels avec des taux de gâche extrêmement différents en % (en particulier le numérique qui permet de faire des tirages courts avec des nombres d’exemplaires très inférieurs à ceux qui étaient produits avec la rotative lorsque l’indicateur a été mis en place ; le numérique a ainsi un % de gâche relativement plus fort). L’indicateur moyenné perd ainsi de son sens. C’est pourquoi, il est envisagé de faire évoluer cet indicateur en calculant le volume annuel de gâche (pesage total des papiers récupérés pour recyclage) divisé par la consommation annuelle de papier (papier imprimerie et ramettes de papier bureau). Afin d’élargir la prise en compte environnementale à l’ensemble de la DILA, cet indicateur intègrera ainsi non seulement la gâche de l’imprimerie mais aussi la gâche papier liée aux activités bureautiques. Il est rappelé que ces quantités de gâche papier sont revendues et recyclées pour fabriquer à nouveau des matériaux à base de fibre de bois (papier, cartons, emballages par exemple).
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ## Présentation des crédits
 
@@ -685,7 +668,6 @@ Cet indicateur présente néanmoins des biais compte-tenu de l’arrêt de la ro
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -716,7 +698,6 @@ Cet indicateur présente néanmoins des biais compte-tenu de l’arrêt de la ro
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t152 pages=27 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -758,7 +739,6 @@ Cet indicateur présente néanmoins des biais compte-tenu de l’arrêt de la ro
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t136 pages=28 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -778,14 +758,12 @@ Cet indicateur présente néanmoins des biais compte-tenu de l’arrêt de la ro
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ## Justification au premier euro
 
 ### Éléments transversaux au programme
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -834,7 +812,6 @@ Ce coût intègre :
 Dans le tableau de coût détaillé supra, il n’a été ainsi rendu compte exhaustivement que des coûts directs d’investissement qui représentent le surcoût effectif qu’entraîne le programme. Les coûts indirects (coût des personnels) et de fonctionnement du SI seraient équivalents pour le maintien de l’actuelle chaîne régalienne avec ou sans le programme NOPN modulo l’ajout d’un nouveau système d’information : l’éditeur légistique EDILE. Cet éditeur est une brique majeure de simplification et de gain de temps pour les milliers d’agents ministériels ayant à rédiger des textes normatifs en particulier modificateurs. Cependant, au-delà des dépenses légitimement imputées sur la tranche fonctionnelle NOPN depuis le lancement du programme en 2021 et retracées dans le tableau ci-dessus, il est nécessaire de contextualiser l’augmentation des dépenses prévues dans la mesure où un montant de dépenses évalué à 2,3 M€ aurait été inévitablement engagé même en l’absence de la conduite du programme NOPN afin d’assurer le maintien en conditions opérationnelles des applications. Par ailleurs, l’allongement de la durée totale du programme pour les années 2026 et suivantes ainsi que les décisions prises par la secrétaire générale du Gouvernement sur la construction du nouveau système d’information portant le référentiel unique de norme (RUNE) pourraient faire évoluer le coût du programme pour les années 2027 et suivantes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t308 pages=31 -->
 - **Titre** : Évaluation des gains quantitatifs du projet
@@ -863,7 +840,6 @@ Lancé en janvier 2021 par le SGG et la DILA, le programme NOPN vise à la trans
 - deux projets transverses sont menés en parallèle, à savoir la transformation des métiers et des organisations et l’amélioration des fonctions de pilotage et de suivi statistique en matière d’activité normative.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 Après une année consacrée à initier les travaux (conduite d’une étude détaillée, échange avec les partenaires et futurs utilisateurs, constitution des équipes et des budgets), le programme a été présenté en tout début d’année 2022 à la DINUM qui, après consultation de la direction des achats de l’État (DAE), de la direction du Budget (DB) et de l’Agence nationale de sécurité des systèmes d’information (ANSSI), a émis un avis conforme sur sa faisabilité et sa soutenabilité. Depuis lors, le programme a débuté sa phase de réalisation. Une assistance à maîtrise d’ouvrage a accompagné la direction de programme entre octobre 2021 et octobre 2023. Des maîtrises d’œuvre pour le développement de l’éditeur légistique EDILE, d’une part, et l’industrialisation d’une solution de consolidation par l’intelligence artificielle nommée « THEIA », d’autre part, ont fait l’objet d’appels d’offre notifiés respectivement en avril et en novembre 2022. Le programme s’appuie sur l’actuelle chaîne applicative, notamment SOLON (outil de partage des projets de textes utilisés par l’ensemble des ministères, le Conseil d’État, le Parlement) et LEGIFRANCE (plateforme de diffusion du droit sur internet) pour déployer progressivement, depuis 2023, de nouvelles briques applicatives modernisant, remplaçant ou complétant celles existantes. Cela permet d’expérimenter de nouveaux usages, de favoriser la conduite du changement et d’obtenir des résultats intermédiaires jusqu’à la mise en place d’un cercle vertueux de production et d’enrichissement de la donnée normative tout au long du parcours du texte.
 
@@ -898,7 +874,6 @@ Les travaux réalisés en 2025 ont été consacrés :
 - de fonctions de gestion du porteur du projet de texte,
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 - de fonctions de gestion des signataires, délégataires de signature, de signataires non gouvernementaux, …,
 
@@ -937,7 +912,6 @@ Ce coût intègre :
 - Par ailleurs, on peut noter que le coût de fonctionnement du SI sur deux ans est de 12 M€, soit un coût d’environ 5,9 M€ par an, très proche du coût actuel de fonctionnement de la chaîne applicative permettant la production quotidienne du Journal officiel (coût là encore qui aurait perduré qu’il y ait ou non le programme NOPN).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans le tableau de coût détaillé supra, il n’a été ainsi rendu compte exhaustivement que des coûts directs d’investissement et d’études qui représentent le véritable surcoût qu’entraîne l’opération sur le programme 623. Les coûts indirects (coût des personnels) et de fonctionnement du SI seraient équivalents pour le maintien de l’actuelle chaîne régalienne avec ou sans le programme NOPN, modulo notamment l’ajout d’un nouveau système d’information EDILE. L’ensemble de ces coûts est susceptible de connaître des évolutions, notamment pour les années 2027 et suivantes, en fonction de l’avancement ou des contraintes techniques du projet. DÉTAIL SUR LES GAINS DU PROGRAMME
 
@@ -956,7 +930,6 @@ Seules ont été retenues les réductions de charge de travail pour les agents d
 L’effet cumulé des espérances de gains directs et indirects, excluant les gains non chiffrables (gains dépendant de l’adhésion d’autres institutions, effets de l’amélioration de l’accessibilité du droit sur l’activité économique et donc les recettes fiscales) est évalué, selon l’annexe fournie lors de la MAREVA, à 17 ETP (répartis entre le SGG, la DILA, les ministères et toute autre administration) à l’issue de la mise en production du nouveau SI, soit en 2027, et atteindra 48 ETP à horizon 2029.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de la charge de travail au sein de l’administration, le gain réel en termes d’ETP sera difficile à évaluer.
 
@@ -975,7 +948,6 @@ Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de l
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t171 pages=36 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1009,7 +981,6 @@ Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de l
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ### Justification par action
 
@@ -1052,7 +1023,6 @@ L’action n° 1 « Accès au droit et diffusion légale » du programme 623 rec
 Depuis 2022, elle est scindée en deux sous-actions, l’une relative à la diffusion légale et l’autre portant sur les dépenses d’infrastructure et de sécurité.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 Programmés en loi de finances initiale (LFI) pour 2025 à hauteur de 26 453 530 € en AE et de 29 682 000 € en CP, les crédits de l’action n° 1 ont été exécutés pour un montant total s’élevant à 28 517 188 € en AE et de 29 631 985 € en CP. En AE, d’importants retraits d’EJ basculés (REJB) ont minoré l’exécution réelle de la dépense. Les REJB de l’action 1 se chiffrent en effet à 1 194 148 € portant le montant des engagements passés à 29 711 337 €.
 
@@ -1081,7 +1051,6 @@ Les dépenses d’hébergement applicatif du domaine de l’information légale 
 Les crédits destinés à la supervision des sites ont été exécutés à hauteur de 132 539 € en AE et CP pour une prévision initiale en AE et CP de 123 735 €.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ###### 4. Applications de production régalienne
 
@@ -1106,7 +1075,6 @@ Exécutées à hauteur de 9 664 731 € en AE et 10 316 181 € en CP contre une
 Exécutés à hauteur de 196 236 € en AE et 616 364 € en CP contre une prévision de 800 000 € en AE et en CP, les crédits pour l’hébergement nu visent à financer les dépenses d’hébergement d’infrastructures appartenant à la DILA sur les deux data centers de la direction Générale de la Gendarmerie Nationale (DGGN) sur les sites de Nogent-sur-Marne et Rosny-sous-Bois pour les services qui ne sont pas accessibles via Internet, notamment le SI de la chaîne régalienne (SOLON, STILA, REPONSES, LEGHO, Circulaires, BDJ, SIGNALE) ainsi qu’une partie des SI de gestion. Le renouvellement de la convention qui se terminait en septembre 2025 ayant pris du retard, seul un abondement permettant de couvrir uniquement le dernier trimestre 2025 a été effectué sur 2025 expliquant le décalage sur les AE. Le coût global annuel est en diminution sur la part des frais de personnel et d’énergie (163 k€ en 2025 au titre de 2024 contre 341 k€ en 2024 au titre de 2023), en légère augmentation sur le coût lié à l’infrastructure et l’hébergement (453 k€ en 2025 contre 421 k€ en 2024).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### 1.2 Hébergement exploitation
 
@@ -1141,7 +1109,6 @@ Les coûts 2025 afférents aux services de télécommunications individuelles, d
 Évalués initialement à hauteur de 155 364 € en AE et en CP, les crédits 2025 destinés au financement de cette activité budgétaire se chiffrent respectivement à 136 434 € et 124 569 € en CP. Ils visent à assurer le financement des coûts afférents à la TMA BO (tierce maintenance applicative Business Object) ainsi qu’au support BI (Business Intelligence).
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ###### 4. Domaine RH
 
@@ -1166,7 +1133,6 @@ Les dépenses d’intégration applicative (Cloud) rattachées à la sous-action
 Les dépenses d’investissement regroupées sur l’action n° 1 du programme 623 visent notamment à moderniser les processus de production et de diffusion de la norme juridique et à renforcer et sécuriser l’infrastructure informatique. Les dépenses d’investissements relatifs à la production régalienne et rattachés à la sous-action n° 1 « Diffusion légale » se chiffrent en 2025 à 5 397 387 € en AE et 5 037 316 € en CP contre une prévision en LFI de 2 650 000 € en AE et 5 747 000 € en CP ; elles couvrent notamment les projets d’investissement suivants :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 - Dans le domaine régalien :
 
@@ -1191,7 +1157,6 @@ Le tableau ci-dessous retrace l’ensemble des projets programmés sur l’actio
 Les investissements portés par la sous-action n° 2 « Infrastructure et sécurité informatiques » de l’action n° 1 se chiffrent pour l’année 2025 à 1 230 569 € en AE et 1 304 794 € en CP contre un montant prévisionnel, quant à lui, chiffré à hauteur de 1 505 000 € en AE et 1 352 591 € en CP. Ils se répartissent entre les deux activités budgétaires suivantes :
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 ###### 1. Investissement infrastructure
 
@@ -1220,7 +1185,6 @@ Les dépenses d’investissement d’informatique de soutien ont été exécuté
 Le tableau ci-dessous retrace l’ensemble des projets programmés sur l’action sous action n° 2 de l’action n° 1 « Accès au droit et diffusion légale » ainsi que leur exécution :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Les crédits d’intervention (titre 6)
 
@@ -1236,7 +1200,6 @@ La contribution financière de la DILA aux dépenses de fonctionnement du groupe
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t170 pages=45 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1268,7 +1231,6 @@ En 2025, la consommation de ces crédits s’établit à 7 533 206 € en AE et 
 Les crédits budgétaires relevant de la sous-action 1 « information administrative » visent à financer les activités liées au renseignement des particuliers, des entreprises et des associations sur leur droits et obligations ainsi que la maintenance du système d’information de l’administration (SIAN) qui contribue en particulier au développement des démarches en ligne proposées depuis le site internet « service-public.gouv.fr »dans le cadre de partenariats interministériels . Budgétés en LFI pour un montant global de 5 196 497 € en AE et 5 276 500 € en CP, les crédits de fonctionnement de cette sous-action ont été exécutés au titre de l’exercice 2025 à hauteur de 4 349 696 € et 4 717 851 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 Ces crédits portent sur les activités budgétaires suivantes :
 
@@ -1297,7 +1259,6 @@ Exécutées en 2025 pour un montant total s’élevant à 697 296 € en AE et 8
 Les crédits budgétaires destinés à couvrir les dépenses liées aux actions transverses non dédiées (urbanisation, architecture, méthode et qualité, pilotage et gestion de projet, maintenance mutualisée) ont été exécutés en AE et CP à hauteur de 137 925 € pour une enveloppe prévisionnelle allouée pour 2025 de 160 000 € en AE et en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ###### 6) Activités d’intégration applicative administrative
 
@@ -1328,7 +1289,6 @@ Cette activité budgétaire regroupe l’ensemble des dépenses liées aux publi
 Les crédits consacrés au paiement des prestations de diffusion d’ouvrages, de la gestion externalisée des abonnements ainsi qu’aux actions promotionnelles et campagnes publicitaires menées par la DILA ont été engagés et payés respectivement à hauteur de 580 614 € en AE et 568 159 € en CP contre une prévision en LFI de 710 000 € en AE et en CP. Le moratoire sur les dépenses de communication imposé par la circulaire du Premier ministre datée du 4 octobre 2025 explique une partie de la sous-exécution. Les opérations de promotion n’ont en effet pas été réalisées au niveau prévu.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### 4) Autres activités transverses
 
@@ -1367,7 +1327,6 @@ Programmés au PAP à hauteur de 800 000 € en AE et 500 000 € en CP, ils se 
 # PROGRAMME 624 : Pilotage et ressources humaines
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1416,7 +1375,6 @@ La DILA poursuit ses actions en faveur de l’apprentissage et s’inscrit plein
 Les dépenses dédiées aux fonctions supports se chiffrent à 10,1 M€ en 2025 pour une prévision de 11,9 M€ en LFI. De plus, une importante opération de rénovation des locaux a débuté en 2024 dans le cadre du schéma directeur immobilier avec un objectif de réduction des surfaces occupées sur le site de Ségur-Fontenoy et de qualité de vie au travail. Ces travaux, qui portent sur la rénovation complète des 5e et 6e étages du bâtiment des ateliers visent également à mettre ces étages aux normes de sécurité incendie et à améliorer les performances énergétiques du complexe immobilier de Desaix. Une tranche fonctionnelle de 6,4 M€ a été ouverte, en 2024, pour financer l’intégralité du projet jusqu’en 2027. La notification des marchés forfaitaires de travaux en fin d’année 2024 a permis d’engager 5,4 M€ mais un retard de quelques mois du projet a empêché la consommation de la totalité des crédits de paiement prévus au programme pour la réalisation de ces travaux. Un total de 0,5 M€ en AE et 3,6 M€ en CP ont été consommés sur cette TF en 2025.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 Par ailleurs, la DILA, très soucieuse d’assurer la maîtrise de ses crédits de fonctionnement, a mis en œuvre depuis quelques années des mesures afin de réduire les dépenses de gestion immobilière (réduction des dépenses d’énergie, travaux immobiliers sur le site de Desaix pour réduire les surfaces occupées au centre de Gouvernement de Ségur) et limiter les coûts soumis à l’inflation (modernisation des installations, diminution de la période de chauffage et plus globalement plan de sobriété énergétique). La consommation énergétique de la DILA a diminué de 18 % en 2025.
 
@@ -1429,7 +1387,6 @@ En 2025, le plan de formation ambitieux pour renforcer la qualité des interacti
 ##### INDICATEUR 1.1 : Efficience de la gestion immobilière
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1462,7 +1419,6 @@ La DILA poursuit sa rationalisation immobilière. Dans ce cadre, des travaux de 
 Une fois la première phase de travaux terminée, les agents travaillant actuellement sur le site de « Ségur » vont ainsi rejoindre en 2026 le site de « Desaix » permettant de restituer tous les locaux actuellement loués sur le site de « Ségur ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ## Présentation des crédits
 
@@ -1509,7 +1465,6 @@ Une fois la première phase de travaux terminée, les agents travaillant actuell
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1548,7 +1503,6 @@ Une fois la première phase de travaux terminée, les agents travaillant actuell
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t152 pages=57 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1576,7 +1530,6 @@ Une fois la première phase de travaux terminée, les agents travaillant actuell
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -1616,7 +1569,6 @@ Une fois la première phase de travaux terminée, les agents travaillant actuell
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ## Justification au premier euro
 
@@ -1658,7 +1610,6 @@ Le plafond d’emplois du programme 624 pour l’année 2025 a été fixé en lo
 - de l’impact en ETPT effet N du schéma d’emplois 2025 sur 2025 (+2 ETPT). La consommation annualisée du plafond d’emplois en 2025 s’établit à 441,5 ETPT (hors apprentis), contre 456,3 ETPT en 2024, soit une diminution de 14,8 ETPT (–3,25 %) par rapport à l’année précédente. Le taux de consommation du plafond d’emplois s’établit ainsi à 90,9 % en 2025, contre 94,2 % en 2024.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette sous-exécution s’explique principalement par les facteurs suivants :
 
@@ -1691,7 +1642,6 @@ Cette trajectoire s’inscrit dans un contexte de réduction soutenue des effect
 En 2025, le schéma d’emplois fixé à 0 ETP a été strictement respecté. À l’issue de l’exercice, l’atterrissage de fin de gestion fait apparaître un solde net nul (-0,1 ETPT), correspondant à 76,7 ETP d’entrées et 76,8 ETP de sorties. L’impact en ETPT effet N s’établit à –8,3 ETPT, générant une extension en année pleine de +8,3 ETPT en 2026.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -1733,7 +1683,6 @@ En 2025, le schéma d’emplois fixé à 0 ETP a été strictement respecté. À
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t164 pages=62 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1774,7 +1723,6 @@ La sous-consommation constatée en masse salariale pour 2025 s’inscrit dans le
 Ces éléments ont conduit au maintien de vacances d’emplois sur une partie de l’exercice, limitant mécaniquement la consommation des crédits de personnels et expliquant la sous-exécution de la masse salariale par rapport aux crédits ouverts en LFI.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t165 pages=63 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -1821,7 +1769,6 @@ Les variations observées de la masse salariale entre la prévision initiale et 
 - le poste « Autres » a augmenté entre 2024 et 2025, passant de 6,52 M€ à 7,03 M€. Cette évolution s’explique principalement par la hausse des dépenses liées aux mesures de restructuration, qui se sont élevées à 6,3 M€ en 2025, contre 5,9 M€ en 2024. Elle est directement liée à la concentration des départs en CAVA sur l’exercice 2024, consécutive à la décision du Conseil d’État du 6 février 2024. Les départs initialement prévus en 2025 ayant été réalisés de manière anticipée en 2024, ce décalage temporel a eu pour effet mécanique de majorer les dépenses afférentes au dispositif CAVA en 2025 qui porte plus d’agents, malgré la diminution des autres composantes du poste « Autres » ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 - un niveau de dépenses inférieur aux hypothèses prudentes initialement retenues au titre des indemnités de licenciement liées à la requalification du statut des agents anciennement de droit privé. Dans le cadre de la programmation du DPU, une provision de 1,15 M€ avait été constituée afin de couvrir les contentieux en cours ou potentiels. Au regard des premiers éléments d’exécution, cette enveloppe a été réduite de 0,5 M€ lors de la conférence de budgétisation, puis ajustée de nouveau à la baisse de 0,15 M€ dans le cadre du CRG1. En exécution, les versements réalisés ont concerné quatre agents, pour un montant total de 0,15 M€. Cette consommation partielle de l’enveloppe dédiée aux contentieux contribue fortement à la sous-exécution de la masse salariale ;
 
@@ -1859,7 +1806,6 @@ Aucune mesure catégorielle n’a été mise en œuvre au titre de l’année 20
 Les crédits dédiés à l’action sociale hors titre 2 se chiffrent à 390 183 € en AE et 440 785 € en CP pour une prévision de 691 081 € en AE et CP en LFI 2025. Intégralement imputées en fonctionnement, ces charges concernent les postes de dépenses suivants :
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ##### 1 - Restauration
 
@@ -1892,12 +1838,10 @@ Certaines dépenses de santé (visites médicales, soins…) ont été prises en
 La DILA n’a pas eu à contribuer au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) au titre de l’année 2025. Comme l’ensemble des services du Premier ministre, la DILA mène une politique active et volontariste en faveur des personnes en situation de handicap qui a permis que le taux d’emploi des bénéficiaires de l’obligation d’emploi de travailleurs handicapées pour l’année 2025 soit de 9,3 %. Ces très bons taux exonèrent ainsi la DILA de contribution au FIPHFP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, les frais de gestion dans le cadre de la convention signée avec France Travail relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA représentent un montant de 3 936 € en AE et 5 375 € en CP contre une prévision LFI 2025 de 3 000 € en AE et en CP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -1933,7 +1877,6 @@ Enfin, les frais de gestion dans le cadre de la convention signée avec France T
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1976,7 +1919,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 L’action 1 « pilotage, modernisation et activités numériques » du programme 624 est destinée à couvrir l’ensemble des dépenses de « soutien » transverses hors dépenses informatiques liées aux activités de la direction, des services support (administratifs, comptables, financiers, moyens généraux et ressources humaines) ainsi que les activités de pilotage et gestion de l’immobilier.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 La DILA a consommé 8 631 700 € en AE et 10 204 506 € en CP au titre des dépenses de l’action 1 « Pilotage, modernisation et activités numériques » du programme 624 pour une prévision inscrite en LFI 2025 à 10 144 688 € en AE et 11 937 238 € en CP. La consommation des crédits est détaillée selon la nomenclature de programmation et les écarts à la loi de finances initiale sont justifiés par activités budgétaires.
 
@@ -2005,7 +1947,6 @@ Les dépenses de pilotage, gestion de la logistique et de l’immobilier ont ét
 1.4) les dépenses d’entretien courant dédiées à la maintenance préventive et corrective (peinture, sols…) des bâtiment exécutées à hauteur de 946 674 € en AE et 781 315 € en CP contre une prévision de 1 047 587 € en AE et en CP en LFI 2025 ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 1.5) les autres dépenses de fonctionnement courant liées notamment à l’achat de fournitures de bureau, de petits matériels, de produits d’entretien, de consommables ou encore de papier ont généré une consommation de 179 835 € en AE et 185 826 € en CP contre une prévision de 237 700 € en AE et en CP en LFI 2025 ;
 
@@ -2038,7 +1979,6 @@ Elles sont constituées : 2.1) des dépenses de formation et gestion des ressour
 - les prestations autres pour 772 € en AE et 2 211 € en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 Par ailleurs, jusqu’au 31 décembre 2024, les dépenses d’action sociale recouvraient la subvention versée à la Commission de gestion des œuvres sociales (CGOS) destinée aux agents de droit privé de la DILA a été exécutée pour un montant de – 28 800 € en AE et 0 € en CP contre une prévision de 83 000 € en LFI 2025. Le montant négatif en AE s’explique par un montant REJB de 28 800 € pour 2025. À la suite de la régularisation en droit public, qui a pris effet début 2025, des contrats de travail des agents recrutés en droit privé issus de l’ex-direction des Journaux officiels, la CGOS a été supprimée sous cette forme, les anciens agents de droit privé ont constitué une nouvelle association. Cette dernière ne reçoit pas de subvention de la part de la DILA.
 
@@ -2067,7 +2007,6 @@ Les dépenses des activités juridiques et expertises présentent une exécution
 Les activités générales et audit, portent essentiellement sur le recours aux prestations d’assistance à maîtrise d’ouvrage (AMO) en cas de besoin, la mise en place d’audit et diverses prestations intellectuelles (études notamment). Elles ont été exécutées à hauteur de 106 472 € en AE et 26 877 € en CP contre une prévision de 67 000 € en AE et en CP en LFI 2025. L’exécution en AE intègre une étude pour le réaménagement des locaux à la suite de la vente de la rotative. Cette étude (80 k€) devrait être réglée en 2026.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### 6. Les autres activités de pilotage
 
@@ -2093,7 +2032,6 @@ Les dépenses portent sur des écritures comptables relatives aux arrondis gén�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t157 pages=73 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2137,7 +2075,6 @@ L’action 4 « Convention État – Société anonyme de composition et d’imp
 - et les versements dus au titre des caisses de pensions.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, les crédits exécutés pour les dépenses de l’action 4 détaillées ci-dessous sont de 26 533 514 € en AE et 26 533 555 € en CP, pour une prévision initiale de 28 500 000 € en LFI 2025.
 

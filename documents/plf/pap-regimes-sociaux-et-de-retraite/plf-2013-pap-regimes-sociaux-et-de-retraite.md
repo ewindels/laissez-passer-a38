@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -80,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Régimes sociaux et de retraite
 
@@ -94,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2013 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -129,7 +126,6 @@ L’État doit cependant s’assurer de la bonne gestion des différents disposi
 La construction du PLF 2013 a été réalisée dans le cadre de la nouvelle programmation triennale 2013 - 2015.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Régimes sociaux et de retraite 9 -->
 
 #### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -146,7 +142,6 @@ La construction du PLF 2013 a été réalisée dans le cadre de la nouvelle prog
 Précision méthodologique : cet indicateur correspond à la moyenne, pondérée par les effectifs respectifs des régimes, des indicateurs correspondant au coût unitaire de primo liquidation de pensions de retraite pour les régimes des mines, des marins, des agents de la SNCF et de la RATP (voir le détail dans les programmes concernés). Le mode de calcul de cet indicateur a été revu à l’occasion du PAP 2013 (rectification de la proportion de l’ENIM).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -173,7 +168,6 @@ Précision méthodologique : cet indicateur correspond à la moyenne, pondérée
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Régimes sociaux et de retraite 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -197,7 +191,6 @@ Précision méthodologique : cet indicateur correspond à la moyenne, pondérée
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 198 -->
 
 # Régimes sociaux et de retraite des transports terrestres
 
@@ -215,7 +208,6 @@ Précision méthodologique : cet indicateur correspond à la moyenne, pondérée
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -236,7 +228,6 @@ Le programme « Régimes sociaux et de retraite des transports terrestres » est
 - régime de retraite du personnel de la SNCF, – régime de retraite du personnel de la RATP, – autres régimes (congé de fin d’activité, complément de retraite des conducteurs routiers, pensions des anciens agents des chemins de fer d’Afrique du nord et d’outre-mer et des anciens agents des chemins de fer secondaires).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 Régimes sociaux et de retraite des transports terrestres PROJET ANNUEL DE PERFORMANCES Programme n° 198 15 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -261,7 +252,6 @@ Le programme « Régimes sociaux et de retraite des transports terrestres » est
 #### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -290,7 +280,6 @@ Précisions méthodologiques
 Il convient de souligner que les contreparties d’embauche ne constituent pas le but premier du dispositif de fin d’activité mais une disposition d’accompagnement. Certaines contreparties d’embauches peuvent ne pas être réalisées en raison de difficultés économiques rencontrées par les entreprises (application de l’article VI, alinéa 5 de l’accord du 28 mars 1997). Pour le dernier sous-indicateur, la notion de jeune conducteur stipulée par les accords collectifs s’entend par conducteur de moins de trente ans. L'établissement gestionnaire ne fait pas de prévisions relatives au nombre de conducteurs embauchés au titre du dispositif des congés de fin d'activité. Analyse et commentaires sur les prévisions : Cet indicateur relève du constat et ne donne pas lieu à prévision. Il est étroitement dépendant du contexte économique. La prévision est maintenue constante pour les 2 sous indicateurs (respectivement 85 et 30) malgré les difficultés économiques. Source : les deux sous-indicateurs sont renseignés annuellement par le FONGECFA et l’AGECFA.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 17 -->
 
 #### OBJECTIF n° 2 : Contribuer à l’équilibre du régime de retraite de la SNCF, avec un objectif d’efficacité de gestion
 
@@ -331,7 +320,6 @@ Précisions méthodologiques
 Cet indicateur rapporte les seuls frais de personnels (coûts directs) liés au processus de liquidation au nombre de liquidations effectuées sur l’année. Limites et biais connus : La liquidation d’une pension se compose de trois processus : reconstitution de la carrière, attribution ou liquidation d’un droit, contrôle. Dans le cas des retraites SNCF, la reconstitution des carrières est réalisée par l’entreprise SNCF et ne constitue donc aucun coût pour la caisse de retraite, contrairement aux autres régimes de la mission. Cette différence rend plus difficile une comparaison directe. Analyse et commentaires sur les prévisions : Le nombre de départs en retraite pour 2011 étant inférieur aux prévisions, le coût unitaire de primoliquidation lié au processus retraite est supérieur à l'objectif. On peut souligner la grande sensibilité de l'indicateur par rapport aux comportements de départ en retraite.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 #### INDICATEUR 2.3 : Taux de récupération des "indus"
 
@@ -373,7 +361,6 @@ Précisions méthodologiques
 Le coût de gestion (a) représente le budget de gestion administrative voté par le conseil d'administration de la caisse. Le volume de prestations servies (b) représente les prestations de retraite et d'invalidité (droits directs et dérivés) servies par la caisse de retraites diminuées des remboursements de pensions versées pour le compte d'organismes externes. Analyse et commentaires sur les prévisions : La convention d'objectifs et de gestion fixe les indicateurs et les cibles. La cible 2015 est une projection technique qui correspond au maintien de la prévision 2013. Après les ajustements liés aux premières années de gestion sous forme de caisse autonome, le ratio tend à la baisse en 2011 du fait de la diminution du coût de gestion et de l'augmentation du volume des prestations servies qui ont été supérieures à la prévision du PAP 2011 ainsi qu'à la prévision actualisée. Une stabilisation de ce taux aux environs de 0,73 % est attendue de 2012 à 2013.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 19 -->
 
 #### INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
@@ -411,7 +398,6 @@ Cet indicateur est défini comme le rapport entre le nombre d'indus récupérés
 - le débiteur est parfois dans l’impossibilité de recouvrer la créance (insolvabilité, décès…). Le montant total des indus récupérés figure dans ce tableau pour la première fois. Analyse et commentaires sur les prévisions : Après une nette diminution de cet indicateur pour 2011 dû au fait que le nombre d’indus récupérés n’a pas varié (38 en 2010 et 2011) alors que le nombre d’indus générés en 2011 (44) s'est trouvé en augmentation par rapport à 2010 (41), le recouvrement des indus devrait pouvoir être augmenté de façon durable (96). La convention d'objectifs et de gestion fixe les indicateurs et les cibles. La convention actuelle court jusqu'en 2012. La cible 2015 est une projection technique qui correspond à l'estimation 2013. Source des données : (indicateurs 3.1, 3.2 et 3.3) : Caisse de retraite du personnel de la RATP (données annuelles)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -440,7 +426,6 @@ Cet indicateur est défini comme le rapport entre le nombre d'indus récupérés
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 198 Régimes sociaux et de retraite des transports terrestres 21 -->
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -467,7 +452,6 @@ Cet indicateur est défini comme le rapport entre le nombre d'indus récupérés
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -481,7 +465,6 @@ Cet indicateur est défini comme le rapport entre le nombre d'indus récupérés
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -497,7 +480,6 @@ Cet indicateur est défini comme le rapport entre le nombre d'indus récupérés
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p024-t170 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -526,7 +508,6 @@ Cet indicateur est défini comme le rapport entre le nombre d'indus récupérés
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -566,7 +547,6 @@ Ses ressources se composent des cotisations des salariés et de l’employeur et
 (*) dont bonifications propres au régime de retraite SNCF
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p026-t143 pages=26 -->
 - **Titre** : Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant :
@@ -604,7 +584,6 @@ La justification au premier euro d’une subvention à un régime de retraite d�
 Comme ce tableau l’indique, le régime participe à la compensation généralisée. Les charges de gestion sont encadrées par la convention d’objectifs et de gestion signée par le régime en 2010. Les charges de retraite progressent sous l'effet de la revalorisation annuelle au 1er avril et du glissement de la pension moyenne. Cette hausse est toutefois atténuée de la baisse des effectifs de pensionnés de droit direct et de droit dérivé. Depuis le 1er janvier 2009, les pensions versées par le régime ne sont plus indexées sur les évolutions salariales de l’entreprise mais sur celle des prix selon les modalités mises en œuvre au régime général.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 #### ACTION n° 04 Régime de retraite du personnel de la RATP
 
@@ -664,7 +643,6 @@ La durée moyenne d’activité est égale à la durée moyenne d’années coti
 Les engagements du régime de retraite de la RATP ont été estimés à 24 milliards d'euros dans l'annexe aux comptes 2010 de l'État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -713,7 +691,6 @@ L’État subventionne, par ailleurs, deux dispositifs d’aide au départ à la
 - les pensions de certains anciens agents des chemins de fer secondaires au travers de l'ancienne Caisse autonome mutuelle de retraite (CAMR).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 #### Le congé de fin d’activité des conducteurs routiers (CFA)
 
@@ -738,7 +715,6 @@ La Caisse Nationale d’Assurance-Vieillesse verse les pensions à certains agen
 La population concernée est évaluée à 156 personnes en 2013 (170 personnes en 2012).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -781,7 +757,6 @@ La Caisse Nationale d’Assurance-Vieillesse verse les pensions aux affiliés de
 - l’État (à hauteur de 0,825 %), le département du Rhône et la communauté urbaine de Lyon pour les transports en commun de la région lyonnaise.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
 La population concernée est estimée à 156 personnes en 2013 contre 170 personnes en 2012. Le montant inscrit pour 2013 est de 70 000 € pour les retraites des anciens agents de ces deux réseaux.
 
@@ -794,7 +769,6 @@ L’État finance intégralement via la CARCEPT (Caisse Autonome de Retraites Co
 Les dépenses relatives au titre II du décret précité sont évaluées à 1 560 000 € pour une population de 425 personnes. Celles qui découlent du titre III du décret précité sont évaluées à 840 000 € pour 597 bénéficiaires.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 197 -->
 
 # Régimes de retraite et de sécurité sociale des marins
 
@@ -816,7 +790,6 @@ Les dépenses relatives au titre II du décret précité sont évaluées à 1 56
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -841,7 +814,6 @@ Dans le cadre de traitements de masse et de coûts obligatoires, l’optimisatio
 - les risques maladie, accident, invalidité (liés ou non à la profession), maternité et décès, assurés par la Caisse générale de prévoyance (régie par le décret du 17 juin 1938 modifié) ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 Régimes de retraite et de sécurité sociale des marins PROJET ANNUEL DE PERFORMANCES Programme n° 197 35 -->
 
 - le risque vieillesse, assuré par la Caisse de retraites des marins (régie par le code des pensions de retraite des marins).
 
@@ -906,7 +878,6 @@ Années
 *pension spéciale, proportionnelle à la durée des services, accordée à un marin qui ne peut prétendre à l’attribution d’une pension d’ancienneté ou d’une pension proportionnelle (services effectifs d’une durée inférieure à 15 ans).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 #### Bilan des engagements du régime
 
@@ -954,7 +925,6 @@ La subvention versée par l’État n’est pas destinée au financement du risq
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 197 Régimes de retraite et de sécurité sociale des marins 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -993,7 +963,6 @@ Précisions méthodologiques
 L’Indicateur est construit depuis 2003. La méthode est basée sur celle de l’indicateur RE600 du catalogue des indicateurs cibles communs des organismes de sécurité sociale, Il représente les charges du personnel direct et indirect (y compris le siège), rapporté au nombre de primo liquidations et reversions. L’indicateur est basé sur une prévision de 4600 primo liquidation dont 2300 en droits directs et 2300 en droits dérivés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 La diminution des dépenses de personnel, permet de compenser la baisse prévisible du nombre de primo liquidations de retraite sur toute la période. En 2014, la mise en place du nouveau système d’information vieillesse « PENHIR » permettra de réduire le coût, nonobstant la diminution par ailleurs du nombre de primo liquidations. Les calculs ne tiennent pas compte de l’évolution du taux de cotisation retraite sur la masse salariale. Source des données : ENIM.
 
@@ -1029,7 +998,6 @@ Précisions méthodologiques
 Le taux de recouvrement (à 3 mois et à 1 an) est apprécié par rapport aux émissions de l’année, hors départements et territoires d’outre mer, compte tenu des difficultés particulières de recouvrement afférentes à ces départements ou territoires. À la suite de la modification du traitement des émissions de cotisations et contributions de charges sociales pour les déclarations trimestrielles des services (passage du trimestre glissant au trimestre civil) au 1er janvier 2009, on observe aujourd’hui une nette tendance à la hausse des taux de recouvrement à 3 mois et un an, passant respectivement à 95 /97 puis 96/97 en prévision 2012,  avec une cible 2014-2015 à 97/98. Le taux de réalisation à 1 an pour 2011 est une prévision, l’analyse comptable des données sera effective au 31 décembre 2012. Source des données : ENIM.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 197 Régimes de retraite et de sécurité sociale des marins 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1056,7 +1024,6 @@ Le taux de recouvrement (à 3 mois et à 1 an) est apprécié par rapport aux é
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1081,7 +1048,6 @@ Le taux de recouvrement (à 3 mois et à 1 an) est apprécié par rapport aux é
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 197 Régimes de retraite et de sécurité sociale des marins 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1096,7 +1062,6 @@ Le taux de recouvrement (à 3 mois et à 1 an) est apprécié par rapport aux é
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1111,7 +1076,6 @@ Le taux de recouvrement (à 3 mois et à 1 an) est apprécié par rapport aux é
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2013 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 43 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1184,7 +1148,6 @@ Totaux 840 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1226,7 +1189,6 @@ La décomposition de ces 10,692 M€ est la suivante :
 - 1,568 M€ pour les dotations aux amortissements, dont 0,818 M€ pour l’amortissement du bâtiment de Fontenoy. Les dépenses de personnel prennent en compte une diminution en 2013 de 26 ETP sur l’ensemble des personnels de l’ENIM, soit une baisse totale des effectifs autorisés entre 2011 et 2013 de l’ordre de 7 % passant de 440 ETP à 410 ETP. Depuis 1932, le bâtiment de Fontenoy, siège de l’ENIM, est inscrit au bilan de l’établissement. Le transfert du siège à la Rochelle implique une sortie de l’actif. Fin 2012, le solde des investissements sur ce bâtiment sera à amortir en une seule fois pour un montant de 0,818 M€ qui sera financé par la subvention prévue en 2013.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2013 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 45 -->
 
 <!-- tableau id=p045-t150 pages=45 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1267,7 +1229,6 @@ Deux éléments nouveaux ont également été intégrés aux prévisions :
 - la révision de la réforme des retraites de 2010 concernant le report de l’âge de la retraite au-delà de 60 ans dont l’impact est intégré à hauteur de 50 % du rendement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 #### ACTION n° 03 Action sanitaire et sociale des marins
 
@@ -1307,7 +1268,6 @@ L’ENIM sert également aux marins handicapés des primes de fin de rééducati
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2013 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 47 -->
 
 Les charges de gestion de l’action 3 « action sanitaire et sociale » estimées pour 2013 s’élèvent à 1,09 M€ en AE et CP et se décomposent comme suit :
 
@@ -1330,7 +1290,6 @@ Les charges de gestion de l’action 3 « action sanitaire et sociale » estimé
 L’ENIM conduit une politique d’action sanitaire et sociale en direction de ses affiliés. En 2011, 5 316 dossiers d’aides individuelles ont été gérés dont 3 884 en faveur des personnes âgées. Les prévisions de dépense pour 2013 concernent essentiellement les actions aux ayants droit les plus âgés du régime (3,7 M€), plus particulièrement sous forme d’aides ménagères à domicile. Le solde (1,37 M€) est constitué de subventions à des associations, à des organismes sociaux, à des secours financiers et au financement d’actions de prévention.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2013 -->
 
 ## OPÉRATEURS
 
@@ -1371,7 +1330,6 @@ L’ENIM conduit une politique d’action sanitaire et sociale en direction de s
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2013 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 49 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1394,7 +1352,6 @@ Le régime de protection sociale et de retraite des marins géré par l’établ
 - la mise en œuvre des politiques générales de l’État (réduction des frais de gestion, lutte contre la fraude, amélioration de la performance écologique de l’activité de l’ENIM).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2013 -->
 
 <!-- tableau id=p050-t148 pages=50 -->
 - **Titre** : PRÉSENTATION SOMMAIRE DE LA SECTION FONCTIONNEMENT DU BUDGET 2012 (PRÉVISIONS D’EXÉCUTION) ET DU PROJET DE BUDGET 2013 (À TITRE INDICATIF) DE L’ENIM
@@ -1427,7 +1384,6 @@ Le régime de protection sociale et de retraite des marins géré par l’établ
 Depuis 1932, le bâtiment de Fontenoy, siège de l’ENIM est inscrit au bilan de l’établissement. Le transfert du siège à la Rochelle implique une sortie de l’actif. Fin 2012, le solde des investissements sur ce bâtiment seront à amortir en une seule fois pour un montant d’environ 818 000 €. Une ressource fléchée du budget de l’État à hauteur de la valeur nette comptable est allouée afin de neutraliser l’impact dans les comptes de l’établissement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2013 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 51 -->
 
 <!-- tableau id=p051-t152 pages=51 -->
 Compte de résultat prévisionnel vieillesse et action sanitaire et sociale (en millions d’euros)
@@ -1463,7 +1419,6 @@ La part des cotisations versées par les armateurs et les salariés ne représen
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2013 -->
 
 <!-- tableau id=p052-t144 pages=52 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1522,7 +1477,6 @@ Pour l’exécution 2011, il n’a pas été fait de distinction entre l’actio
 (1) voté
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2013 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 53 -->
 
 Les tableaux ci-dessus sont issus du budget primitif voté par le conseil d’administration du 10 novembre 2011. Les donnés qui figurent dans la colonne « budget prévisionnel 2012 » diffèrent de la prévision d’exécution actualisée en milieu d’année 2012. Il n’y ait pas tenu compte notamment des dernières évolutions d’augmentation de charges comme la décision du Conseil d’État sur le droit à la campagne double pour les marins et la révision de la réforme des retraites de 2010.
 
@@ -1560,7 +1514,6 @@ Cette ventilation par destination est faite sur la base du budget primitif voté
 (1) La réalisation 2011 reprend la présentation du RAP 2011.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite et de sécurité sociale des marins Programme n° 197 ANALYSE DES COÛTS PLF 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1611,7 +1564,6 @@ aquaculture
 03- Action sanitaire et sociale des marins
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2013 Régimes de retraite et de sécurité sociale des marins ANALYSE DES COÛTS Programme n° 197 55 -->
 
 <!-- tableau id=p055-t168 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1641,7 +1593,6 @@ L’action de soutien du programme «Sécurité et affaires maritimes, pêche, a
 Les crédits de fonctionnement des services des affaires maritimes inscrits sur le programme «Sécurité et affaires maritimes, pêche, aquaculture » (et plus spécifiquement les crédits de formation, d’informatique courant et d’entretien) se déversent pour partie vers le programme « Régimes de retraite et de sécurité sociale des marins », au prorata des 40 ETP affectés aux services des affaires maritimes et travaillant pour le compte de l’opérateur ENIM. Le niveau exact des effectifs concernés a été actualisé, ce qui a permis d’affiner le montant du déversement par rapport aux années précédentes.
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME 195 -->
 
 # Régimes de retraite des mines, de la SEITA et divers
 
@@ -1659,7 +1610,6 @@ Les crédits de fonctionnement des services des affaires maritimes inscrits sur 
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1681,7 +1631,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1725,7 +1674,6 @@ Précisions méthodologiques
 Mode de calcul : cet indicateur rapporte le coût de fonctionnement de l’activité aux prestations légales Source des données : Caisse des dépôts
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 #### INDICATEUR 1.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
@@ -1775,7 +1723,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2011 s�
 Sources des données : Caisse des dépôts, APC
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1814,7 +1761,6 @@ Sources des données : Caisse des dépôts, APC
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1851,7 +1797,6 @@ Sources des données : Caisse des dépôts, APC
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 63 -->
 
 <!-- tableau id=p063-t237 pages=63 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1866,7 +1811,6 @@ Sources des données : Caisse des dépôts, APC
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1886,7 +1830,6 @@ Sources des données : Caisse des dépôts, APC
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2013 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 65 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1961,7 +1904,6 @@ Totaux 1 518 927 830 0 0 0
 Les crédits du programme 195 sont en AE=CP. Il s’agit en effet de prestations faisant l’objet d’un engagement et d’un paiement la même année.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1995,7 +1937,6 @@ La gestion opérationnelle du régime de sécurité sociale dans les mines est c
 La justification au premier euro d’une subvention à un régime de retraite démographiquement déficitaire comme celui des mines se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens d’équilibre qui y sont consacrés par le budget de l’État. Les éléments présentés ci-dessous ont à ce stade de l’année et de la préparation du budget 2013 de la caisse des mines un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État au régime de retraite.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2013 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 67 -->
 
 <!-- tableau id=p067-t127 pages=67 -->
 - **Titre** : Compte de résultat du régime de retraite des mines en M€
@@ -2038,7 +1979,6 @@ En 2011, le régime a enregistré 261 nouveaux pensionnés (droits directs) dont
 - pour l’ensemble des allocataires (478 décès en 2011) de 20 ans. La gestion opérationnelle du régime de retraite de la SEITA est confiée à l’association pour la prévoyance collective (APC).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2079,7 +2019,6 @@ Ce mécanisme a permis la croissance de la valeur de ce portefeuille qui s’él
 La participation de l’État au régime de retraite de l’Imprimerie nationale se traduit par le versement d’une subvention au régime de retraite qui ne réunit plus, au 1er juillet 2012, que 3 affiliés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2013 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 69 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2126,7 +2065,6 @@ Les crédits demandés au titre de cette action correspondent aux pensions encor
 La participation de l’État au régime de retraite de l’ORTF se traduit par le versement d’une subvention au régime qui ne réunit plus, au 1er avril 2012, que 202 bénéficiaires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -100,7 +98,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -120,7 +117,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Développement agricole et rural 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -137,7 +133,6 @@ La taxe due par les agriculteurs au titre de l’article 302 bis MB du code gén
 Le niveau de collecte de la taxe constaté annuellement est étroitement lié à l'évolution de l'activité économique du secteur agricole.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -155,7 +150,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Développement agricole et rural 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -171,7 +165,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -189,7 +182,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -220,7 +212,6 @@ Cet objectif se décline dans les cinq axes prioritaires suivants :
 - promouvoir un développement rural basé sur des coopérations inter-organismes et inter-réseaux (projets rassemblant des organismes techniques agricoles et des organismes à vocation territoriale, innovation dans les méthodes de développement, etc.).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 775 Développement et transfert en agriculture 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -229,7 +220,6 @@ Cet objectif se décline dans les cinq axes prioritaires suivants :
 ### INDICATEUR 1.1 Part d’ETP consacrée aux 3 actions prioritaires du PNDAR contribuant directement au développement durable, par les organismes bénéficiaires du programme 775
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -256,7 +246,6 @@ Sources des données : direction générale des politiques agricole, agroaliment
 Explication des prévisions : La programmation 2009-2013 du programme 775 se termine. La prochaine programmation du CASDAR coïnciderait avec la future programmation 2014-2020 des fonds européens, ce qui permettra d'assurer davantage de cohérence au niveau des cofinancements. Le ministère en charge de l'agriculture entreprend donc l'élaboration d'un nouveau PNDAR, en coordination avec les représentants professionnels agricoles, fixant des orientations révisées pour la période 2014-2020 afin notamment de prendre en compte les enjeux stratégiques émergents de l'agriculture (adaptation au changement climatique, réduction des émissions de gaz à effet de serre et de la consommation énergétique des exploitations agricoles...). Ainsi les indicateurs de performance élaborés pour la période 2009-2013 risquent d’évoluer avec la définition de nouvelles orientations 2014-2020 du PNDAR et du programme 775. Par conséquent la cible de l'indicateur actuel du programme 775 est reconduite à ce stade. Dans le cadre du PAP 2014, de nouveaux indicateurs de performance et de nouvelles valeurs cibles correspondant aux nouvelles orientations de la programmation 2014-2020 du CASDAR et du programme 775 pourront être définis.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 775 Développement et transfert en agriculture 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -283,7 +272,6 @@ Explication des prévisions : La programmation 2009-2013 du programme 775 se ter
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -308,7 +296,6 @@ Explication des prévisions : La programmation 2009-2013 du programme 775 se ter
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 775 Développement et transfert en agriculture 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -323,7 +310,6 @@ Explication des prévisions : La programmation 2009-2013 du programme 775 se ter
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -364,7 +350,6 @@ Pour les chambres d'agriculture, les coopératives agricoles et les ONVAR, la d�
 Le programme 775 permet ainsi aux différents acteurs du développement agricole et rural d'engager des actions de fond dans les domaines de la protection des milieux, de la soutenabilité des modes de production ou encore de l'évolution des systèmes d'exploitation et des pratiques techniques.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 21 -->
 
 ### Pilotage et acteurs :
 
@@ -377,7 +362,6 @@ Le ministre en charge de l’agriculture arrête chaque année la répartition d
 - les services du ministère qui élaborent la politique de développement agricole et rural et contrôlent la pertinence des projets au regard des orientations définies.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p022-t170 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -450,7 +434,6 @@ Totaux 54 953 250 2 076 950
 Dans l’évaluation des restes à payer, il est fait l’hypothèse que la totalité des crédits de paiement disponibles en 2012 sera consommée, sachant que le rythme de la gestion des programmes d’actions implique vraisemblablement la présence d’un report de crédits de paiement à caractère frictionnel.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -488,7 +471,6 @@ Les organismes chargés de la sélection génétique des animaux d’élevage me
 Ces projets permettent de lancer des actions rapides de diffusion des innovations ou des campagnes d’information pour répondre à des situations d’urgence. Ce type d’actions peut-être particulièrement utile sur des thématiques d’actualité (test de la certification « haute valeur environnementale » des exploitations agricoles, réforme de la politique de qualité ou d’origine…) nécessitant la mise en place d’actions rapides.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -531,7 +513,6 @@ Le dispositif génétique français a été remodelé par la loi d'orientation a
 - gestion du patrimoine zoogénétique : maintien de la diversité du patrimoine zoogénétique français et de l’élevage dans les régions défavorisées. En 2013, il est prévu de financer les missions de service public des organismes de sélection, l’aide aux organismes de sélection de races à petits effectifs et la cryobanque nationale ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 25 -->
 
 - fiabilité et impartialité des évaluations génétiques : maintien de la cohésion collective du dispositif génétique français et garantie de la fiabilité des informations mises à la disposition des éleveurs, notamment par la participation au financement du système d'information génétique national. En 2013, il est prévu de financer l’encadrement technique national et les missions réglementaires des instituts techniques, la maintenance évolutive des chaînes génétiques, l’indexation nationale, le service public d'enregistrement et de contrôle de performance des animaux ;
 
@@ -563,7 +544,6 @@ Cette action porte les crédits de fonctionnement afférents à l’action préc
 Les crédits de l’action 2 permettent de couvrir les frais de logistique afférents à la gestion et à la mise en œuvre des programmes (organisation de réunions techniques, logiciels, frais de déplacements d'experts et membres de commissions et de jury, …).
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -581,7 +561,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -610,7 +589,6 @@ L’année 2013 sera particulièrement consacrée au chantier majeur qu’est la
 Cela conduira à réorienter les deux volets du programme 776 (appels à projets ouverts aux organismes de recherche, de transfert, d’expérimentation et d’innovation, et programmes pluriannuels de recherche appliquée) vers des thématiques transversales partagées et avec l’objectif d’accentuer l’appui aux politiques publiques.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 776 Recherche appliquée et innovation en agriculture 29 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -619,7 +597,6 @@ Cela conduira à réorienter les deux volets du programme 776 (appels à projets
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l’évolution qualitative
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -664,7 +641,6 @@ L'UMT est située dans un lieu unique (à l’instar des unités mixtes de reche
 Le RMT, quant à lui, est porté par un organisme de développement (chambre d'agriculture, institut ou centre technique, autre organisme national) et implique au minimum cinq organismes parmi lesquels figurent nécessairement des partenaires de la recherche et de la formation. Il a pour objet un thème transversal, et doit inciter ses membres à mutualiser leur expertise et leurs compétences afin de répondre à des questions d'intérêt commun. D’une durée de trois à cinq ans, son programme de travail, réactualisé régulièrement, doit notamment définir les outils à élaborer (bases de données, observatoires, outils d'aide à l'expertise ou à la décision, etc.) et les modalités de construction collective pour les projets de recherche, les programmes de formation, les actions de diffusion et transfert, etc.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 776 Recherche appliquée et innovation en agriculture 31 -->
 
 En 2013, quatre appels à projets sont financés :
 
@@ -700,7 +676,6 @@ Explication des prévisions : Sous-indicateur sur les programmes pluriannuels : 
 Sous-indicateur sur les appels à projets : le calcul des prévisions et de la cible correspond à la recherche du maintien à un niveau de 45 % de la proportion de projets retenus au titre des appels à projets en lien avec un RMT ou une UMT. La prévision 2013 a été revue (62 en PAP 2012) et la cible 2015 estimée à partir du constat de la réalisation 2011 et des effets de la mise en place de critères plus restrictifs pour qu’un projet puisse être considéré comme étant en lien avec un RMT. Si cette politique de partenariat et de sélection exigeante et équitable induit une nette augmentation de la qualité des projets présentés, le nombre de projets retenus est globalement à la baisse.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -727,7 +702,6 @@ Sous-indicateur sur les appels à projets : le calcul des prévisions et de la c
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 776 Recherche appliquée et innovation en agriculture 33 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -752,7 +726,6 @@ Sous-indicateur sur les appels à projets : le calcul des prévisions et de la c
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -767,7 +740,6 @@ Sous-indicateur sur les appels à projets : le calcul des prévisions et de la c
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -792,7 +764,6 @@ Les contrôles sont réalisés sous forme de contrôles dits « sur pièce et su
 Les évaluations sont conduites par le CGAAER ou par des consultants extérieurs sélectionnés dans le cadre de marchés publics. Elles peuvent porter soit sur des projets ou des programmes pluriannuels, soit sur les projets d’un organisme, soit de manière transverse sur une thématique financée par le programme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p036-t170 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -865,7 +836,6 @@ Le montant théorique des engagements non couverts par des CP au 31/12/2012 corr
 Dans cette évaluation, l’hypothèse d’une consommation de la totalité des crédits de paiement disponibles en 2012 est retenue. Pour autant, il est vraisemblable qu’un report de crédits de paiement soit constaté compte tenu du rythme de la gestion des appels à projets et des programmes d’actions.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2013 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -919,7 +889,6 @@ L’action finance en 2013 quatre appels à projets :
 - « recherche finalisée des instituts techniques ». L’objet de cet appel à projets est d’encourager des actions de recherche « amont », qui nécessitent une prise de risques par rapport aux résultats attendus et n’ont pas nécessairement vocation à être immédiatement valorisés auprès des agriculteurs ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 - « innovation et partenariat ». Les travaux conduits dans le cadre de cet appel à projets doivent au contraire apporter des conclusions ou des outils rapidement transférables vers le développement et la production agricole ;
 
@@ -974,7 +943,6 @@ En complément des programmes pluriannuels, le CASDAR soutient des actions corre
 - la nécessité d'adapter rapidement les structures et les activités de production à une évolution technologique ou réglementaire.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2013 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 ### 3°) d’appels à projets (12 330 000 €) :
 
@@ -997,7 +965,6 @@ Cet appel à projets est, par ailleurs, ouvert aux projets présentés par les r
 - appel à projets pour la création de nouveaux RMT ou la prolongation de l’activité des RMT existants : la poursuite de l’activité des RMT agréés en 2008, arrivant à échéance en 2012, ainsi que le cas échéant la création de nouveaux RMT sera examinée sous forme d’appel à projets, basé notamment sur le bilan des réalisations, l’établissement d’un programme de travail et les recommandations de l’évaluation en cours du dispositif des RMT. Les opérations financées sont choisies après évaluation par les comités scientifiques et techniques de l’ACTA et de l’APCA.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### ACTION n° 02 Fonction support
 

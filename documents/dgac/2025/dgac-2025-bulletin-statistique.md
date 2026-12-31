@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: direction -->
 
 générale de l’Aviation civile
 

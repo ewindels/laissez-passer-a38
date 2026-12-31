@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -97,7 +96,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -128,7 +126,6 @@ L'État propriétaire travaille en outre à l'instauration de différentes mesur
 Le Premier ministre a décidé que l’ensemble des immeubles de l'État mis à disposition des services de l’État et composés majoritairement de bureaux serait soumis à un loyer budgétaire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 Il a également décidé que ces loyers feraient l’objet d’une indexation, à l’instar des baux du secteur privé. Après une expérimentation développée au cours des années 2006 à 2009, le dispositif des loyers budgétaires a été généralisé à partir du 1er janvier 2010 à l’ensemble des immeubles composés majoritairement de bureaux (France métropolitaine, départements d’outre-mer, collectivités et pays d’outre-mer, étranger). Les montants des loyers a été évalué aux prix du marché.
 
@@ -157,7 +154,6 @@ S’agissant du diagnostic, chaque immeuble de bureaux est désormais documenté
 Pour ce qui concerne la phase stratégique du SPSI, les travaux ont été significativement impactés par les opérations immobilières consécutives à la réorganisation des administrations déconcentrées de l’État dans le cadre de la réforme de l’administration territoriale de l’État (RéATE), comme décrit dans le point 5. A ce jour, la quasi-totalité des SPSI territoriaux ont été examinés et validés par les comités de l’administration régionale (CAR). Le conseil de l’immobilier de l’État (CIE) a procédé à l’examen ciblé de certains SPSI territoriaux (Île-de-France, Languedoc-Roussillon, Alsace, Provence-Alpes-Côte d’Azur, …).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 9 -->
 
 #### 5. Le dispositif immobilier engendré par réforme de l’administration territoriale de l’État, élément substantiel de la stratégie des SPSI
 
@@ -190,7 +186,6 @@ Au total, la valorisation des biens contrôlés par les opérateurs de l’État
 Le dispositif mis en place lors de la relance de ce chantier a confirmé son efficacité. Un mode de gouvernance collégial a été mis en place afin de mettre en œuvre les objectifs de gestion et de performance attendus par la nouvelle politique immobilière de l’État, tout en respectant les rôles et les responsabilités de chaque acteur. Ce dispositif, qui reprend pour partie les organes de pilotage de la politique immobilière de l’État, s’appuie sur trois organismes :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 - le comité d’orientation de la politique immobilière, qui réunit chaque mois les directions immobilières de l’État. Cet organisme, informé régulièrement de l’avancement du chantier, constitue un relais privilégié d’information et de communication vers les administrations ;
 
@@ -225,12 +220,10 @@ S’agissant du développement de fonctionnalités de gestion immobilières arti
 Les services déconcentrés de la DGFiP (service France Domaine) ont en charge les procédures de cessions immobilières. Le service élabore, en liaison avec les différentes administrations, un programme de cessions, qu’il suit et met à jour.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 Un programme pluriannuel de cessions de biens de l’État pour les années 2010-2013 a été présenté, pour la première fois le 9 juin 2010, par le Ministre du budget, afin de donner aux collectivités locales et aux acquéreurs potentiels une visibilité sur les prochaines opérations menées par l’État. Ce programme a fait l'objet d'une mise à jour pour les années 2012 à 2014. Il porte pour ces trois années sur plus de 1 800 biens et s’élève à 2,2 Md€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -263,7 +256,6 @@ Un programme pluriannuel de cessions de biens de l’État pour les années 2010
 (+ : excédent ;   - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -307,14 +299,12 @@ Les produit de cessions effectivement constatés en 2011 se sont élevés à 597
 - l’École américaine de Saint-Cloud n’a acquis qu’en 2011 le site sur lequel elle était installée alors que le bail dont elle bénéficiait de la part de l’État était venu à son terme en 2009 (24,2 M€) ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 - le Grand Lyon a souhaité acquérir en 2011 l’assiette foncière d’une tour à la Part-Dieu à Lyon (15 M€) qui ne pouvait être cédée qu’à la communauté urbaine.
 
 De manière générale, on constate que beaucoup d’opérations ont une durée de maturation longue (plusieurs années ; par exemple dix ans pour la cession du Fort d’Issy-les-Moulineaux) sans que l’on sache vraiment sur quel exercice pourra être comptabilisé le produit de cession en raison, non seulement, de l’incertitude sur la date de signature de l’acte, mais aussi de l’impact de l’échelonnement du paiement.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -336,7 +326,6 @@ De manière générale, on constate que beaucoup d’opérations ont une durée 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -350,7 +339,6 @@ De manière générale, on constate que beaucoup d’opérations ont une durée 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -372,7 +360,6 @@ De manière générale, on constate que beaucoup d’opérations ont une durée 
 # PROGRAMME 721
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Contribution au désendettement de l’État Programme n° 721 19 -->
 
 ### PROGRAMME 721
 
@@ -388,7 +375,6 @@ De manière générale, on constate que beaucoup d’opérations ont une durée 
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -421,7 +407,6 @@ La différence entre le montant de cette contribution et le total des crédits e
 En cours d’exécution 2011, la prévision de recettes supérieures à l’estimation retenue dans la loi de finances initiale a conduit à majorer les crédits ouverts sur le programme dans le cadre de la loi de finances rectificative du 28 décembre 2011. La nature des produits de cessions supplémentaires effectivement encaissés (notamment des biens à l’étranger exemptés de contribution au désendettement) a conduit à ce que cette majoration s’avère trop importante. Les crédits excédentaires ouverts sur le programme 721 seront en conséquence reportés vers le programme 723.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -456,7 +441,6 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -483,7 +467,6 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -500,7 +483,6 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -529,7 +511,6 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -543,7 +524,6 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -568,7 +548,6 @@ Le chef du service France Domaine est le responsable du présent programme. Une 
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -589,7 +568,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -710,14 +688,12 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^56]: 56 483 098 56 483 098 0
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 29 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Comme détaillé dans la justification par action, le montant total des crédits ouverts au titre de l’exercice 2011 s’avère supérieur à la contribution au désendettement effectivement due au titre de l’année 2011. Pour couvrir en 2012 le versement de 21,8 M€ attendu au titre des cessions intervenues au dernier trimestre 2011, le montant de crédits reportés en AE et CP (27,2 M€) sera ainsi réduit de 5,4 M€. Ce solde sera reporté sur le programme 723.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -765,7 +741,6 @@ Le tableau ci-après reprend certains des éléments évoqués ci-dessus et fait
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 31 -->
 
 La contribution est calculée par application :
 
@@ -796,7 +771,6 @@ Deux effets de sens contraire expliquent que le taux effectif de versement soit 
 # PROGRAMME 723
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Contribution aux dépenses immobilières Programme n° 723 33 -->
 
 ### PROGRAMME 723
 
@@ -813,7 +787,6 @@ Deux effets de sens contraire expliquent que le taux effectif de versement soit 
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -845,7 +818,6 @@ En 2011, la part des projets immobiliers « déconcentrés » a poursuivi l’au
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 723 Contribution aux dépenses immobilières 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -880,7 +852,6 @@ En 2011, la part des projets immobiliers « déconcentrés » a poursuivi l’au
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -909,7 +880,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 723 Contribution aux dépenses immobilières 37 -->
 
 <!-- tableau id=p037-t236 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -949,7 +919,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -997,7 +966,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 723 Contribution aux dépenses immobilières 39 -->
 
 <!-- tableau id=p039-t189 pages=39 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1008,7 +976,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1022,7 +989,6 @@ Consommations sur le titre 1 : -829
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 723 Contribution aux dépenses immobilières 41 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1045,7 +1011,6 @@ Il constate l’encaissement des recettes résultant de la vente des immeubles e
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1090,7 +1055,6 @@ Il faut souligner que les résultats, très satisfaisants, de cet indicateur tr�
 Cet indicateur sera remplacé à compter de 2012 par un nouvel indicateur relatif à la durée moyenne de vente qui poursuit le même objectif d'évaluation de la rapidité des cessions, mais avec un mode de calcul différent.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 43 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité des évaluations domaniales
 
@@ -1139,7 +1103,6 @@ Ensuite, le caractère exceptionnel des biens mis en vente dans le cadre d’un 
 S’agissant enfin de la vente de biens à l’étranger, une autre cause d’écart entre prix de vente et estimation est à rechercher dans l'hétérogénéité des méthodes d'évaluation appliquées par les prestataires locaux, lesquels peuvent s'écarter des standards du réseau national des évaluateurs du domaine.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1160,7 +1123,6 @@ S’agissant enfin de la vente de biens à l’étranger, une autre cause d’é
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 45 -->
 
 <!-- tableau id=p045-t170 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1196,14 +1158,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les CP consommés en 2011 sur les engagements 2011 sont estimés à 30 % de la consommation totale 2011 (P4). Les CP 2012 sur les engagements non couverts au 31/12/2011 sont estimés à 50 % des engagements 2011 non couverts des paiements au 31/12/2011 (R5).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1257,7 +1217,6 @@ Les CP consommés en 2011 sur les engagements 2011 sont estimés à 30 % de la c
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -1307,7 +1266,6 @@ En 2011, les ministères à l’origine des plus grandes opérations ont été l
 - le ministère de la défense et des anciens combattants : comme en 2010, le ministère a poursuivi les paiements relatifs aux opérations engagées dans les années antérieures pour 28 M€ en CP ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 49 -->
 
 - la réforme de l’administration territoriale de l’État (RéATE) : les opérations lancées ou poursuivies en 2011 ont consommé 104,9 M€ d’AE et 59,29 M€ de CP, parmi lesquelles les plus importantes sont l’acquisition d’un immeuble en l’état futur d’achèvement destiné à la Direction régionale de l'environnement, de l'aménagement et du logement (DREAL) de la région Rhône-Alpes-Provence Côte d’Azur pour 28,3 M€ en AE, l’opération de restructuration de l’immeuble destiné à la Direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (DIRECCTE) du Languedoc-Roussillon pour 3,8 M€ en AE, l’opération de la Direction départementale des territoires et de la mer (DDTM) à La Roche-sur-Yon (Vendée) pour 2,3 M€ en AE.
 
@@ -1329,7 +1287,6 @@ La dépense est ainsi principalement (à 67 % en AE et 68 % en CP) exécutée so
 # ANNEXE 1
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2011 Annexe 1 51 -->
 
 ### ANNEXE 1
 
@@ -1352,7 +1309,6 @@ France  d’un montant annuel supérieur à 500 000 €. Cette opération, qui s
 - enfin, le ministre chargé du Domaine s’est engagé le 19 mai 2010 devant le Parlement à plafonner le loyer économique annuel des baux nouveaux à Paris et des renouvellements à 400 € / m² hors taxe hors charge. Au début 2011, cette mesure a été étendue à l’ensemble de la région Île-de-France et aux villes les plus importantes de province, après avoir recueilli l’avis du Conseil de l’Immobilier de l'État. Désormais, l'État écarte systématiquement de ses recherches les immeubles dont le loyer économique excède les plafonds fixés par secteur géographique. Cette norme claire constitue un levier puissant d’économies pour le budget de l'État.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2011 Annexe 1 PLR 2011 -->
 
 ### TABLEAU DES ACQUISITIONS DE BIENS IMMOBILIERS PAR L’ÉTAT EN 2011
 
@@ -1381,7 +1337,6 @@ France  d’un montant annuel supérieur à 500 000 €. Cette opération, qui s
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2011 Annexe 1 53 -->
 
 ### TABLEAU DES ACQUISITIONS DES OPÉRATEURS DE L’ÉTAT EN 2011
 
@@ -1419,10 +1374,8 @@ France  d’un montant annuel supérieur à 500 000 €. Cette opération, qui s
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2011 Annexe 1 PLR 2011 -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2011 Annexe 1 55 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL DE L’ÉTAT EN 2011
 
@@ -1443,7 +1396,6 @@ France  d’un montant annuel supérieur à 500 000 €. Cette opération, qui s
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2011 Annexe 1 PLR 2011 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL DES OPÉRATEURS DE L’ÉTAT EN 2011
 

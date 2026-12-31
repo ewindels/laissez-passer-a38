@@ -102,7 +102,6 @@ Gestion du patrimoine immobilier de l'État
 # GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: Gestion du patrimoine immobilier de l'État | Mission -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -141,7 +140,6 @@ Depuis 2018, le CAS contribue à la réalisation du grand plan d'investissement 
 Le périmètre des dépenses imputables sur le CAS concerne les biens immobiliers propriétés de l’État (ou dont l’État a le contrôle mais dont il n’est pas propriétaire), ainsi que des opérations réalisées par des établissements publics et opérateurs de l’État sur des immeubles propriétés de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: Gestion du patrimoine immobilier de l'État | Mission -->
 
 Depuis 2017, le compte retrace :
 
@@ -166,7 +164,6 @@ Les objectifs du CAS visent à rendre compte de la performance de la Direction d
 Les données concernant l’évolution des surfaces de bureaux utilisées par les services de l’État sont compilées dans le cadre de la constitution du document de politique transversale (DPT) consacré à la politique immobilière de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: Gestion du patrimoine immobilier de l'État | Mission -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -199,7 +196,6 @@ Dans le cadre du suivi de performance du compte d’affectation spéciale « Ges
 L'effort observé depuis plusieurs années, qui se traduit par une baisse continue du ratio (créé en 2012), doit cependant être maintenu et approfondi. La prévision pour 2018 et la projection pour 2019 confirment la volonté de poursuivre cet objectif, en s'appuyant notamment sur les opérations structurantes : les nouveaux projets immobiliers, ainsi que les prises à bail, doivent s'inscrire systématiquement en deçà du ratio de 12 m². Cet objectif est particulièrement suivi, au niveau régional, dans le cadre de l'élaboration des schémas directeurs immobiliers régionaux (SDIR), qui doit décloisonner la gestion immobilière de l’État, en vue de mutualiser l'ensemble des opportunités. De même, la déclinaison de la politique immobilière de l’État à ses opérateurs s'appuie notamment sur le suivi de ce ratio de performance immobilière.
 
 <!-- p. 11 -->
-<!-- entete-page: Gestion du patrimoine immobilier de l'État | Mission -->
 
 <!-- tableau id=p011-t137 pages=11 -->
 - **Titre** : Indicateur MYB.1.1 : Rendement d'occupation des surfaces (du point de vue du contribuable)
@@ -232,7 +228,6 @@ Le dernier résultat connu est celui de l’année 2017, avec un ratio de 14,86 
 Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²). La prévision 2018 et la cible 2019 confirment la volonté de dynamiser le ratio d'occupation à la baisse.
 
 <!-- p. 12 -->
-<!-- entete-page: Gestion du patrimoine immobilier de l'État | Mission -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -262,7 +257,6 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: Gestion du patrimoine immobilier de l'État | Mission -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -313,7 +307,6 @@ MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUB
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: Contribution des cessions immobilières au désendettement de l'État | Programme n° 721 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -328,7 +321,6 @@ Aucune programmation de crédits n'est envisagée pour 2019.
 Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 <!-- p. 17 -->
-<!-- entete-page: Contribution des cessions immobilières au désendettement de l'État | Programme n° 721 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -353,7 +345,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: Contribution des cessions immobilières au désendettement de l'État | Programme n° 721 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -376,7 +367,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Contribution des cessions immobilières au désendettement de l'État | Programme n° 721 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -388,7 +378,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: Contribution des cessions immobilières au désendettement de l'État | Programme n° 721 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -402,7 +391,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Contribution des cessions immobilières au désendettement de l'État | Programme n° 721 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -466,7 +454,6 @@ MINISTRE CONCERNÉ : GÉRALD DARMANIN, MINISTRE DE L’ACTION ET DES COMPTES PUB
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -507,7 +494,6 @@ Les projets immobiliers correspondants sont examinés dans le cadre :
 La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant dans un souci de clarté et de lisibilité. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion.
 
 <!-- p. 25 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 ### Objectifs de la politique immobilière de l’État
 
@@ -520,7 +506,6 @@ Les objectifs du programme 723 visent à rendre compte de la performance de la d
 ##### INDICATEUR 1.1 Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 26 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -560,7 +545,6 @@ Les cibles annuelles ont été déterminées en fonction d'une diminution progre
 - la mise en place progressive d'un dispositif de mise en location des biens immobiliers de l’État.
 
 <!-- p. 27 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -591,7 +575,6 @@ Les cibles annuelles ont été déterminées en fonction d'une diminution progre
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -620,7 +603,6 @@ Les cibles annuelles ont été déterminées en fonction d'une diminution progre
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -640,7 +622,6 @@ Les cibles annuelles ont été déterminées en fonction d'une diminution progre
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -673,7 +654,6 @@ Cette décomposition permet de suivre :
   - les travaux lourds de gros entretien et de renouvellement des équipements, liés à la sécurité des biens et des personnes, à la remise aux normes réalisée au regard des objectifs de performance énergétique ou des impératifs de mise en accessibilité des bâtiments publics.
 
 <!-- p. 31 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -720,12 +700,10 @@ Par ailleurs, l'analyse des restes à payer et des échéanciers de paiement du 
 Sur cette base et compte tenu des prévisions de consommation en AE et en CP sur l'année 2018 des BOP du programme n° 723, les restes à payer au 31/12/2018 sont estimés à 350 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 La prévision de dépenses 2019 du programme n° 723 s’élève à 483 M€ en CP, dont 322 M€ au titre des opérations structurantes et 161 M€ pour les dépenses d’entretien du propriétaire. La consommation en 2019 de CP se rapportant aux AE antérieures à 2019 est estimée à 280 M€. La consommation en 2019 de CP se rapportant aux AE nouvelles en 2019 s’élèverait à 203 M€, soit 51,9% du total des AE.
 
 <!-- p. 33 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -763,7 +741,6 @@ Ces dépenses (restructurations, acquisitions, dépenses préalables à cession)
 Les dépenses inscrites en titre 7 et plus particulièrement sur la ligne « dotations en fonds propres » concernent principalement le projet Paris-Saclay qui vise à regrouper organismes de recherche, grandes écoles, universités et entreprises privées afin de créer un pôle d'excellence scientifique et technique de dimension internationale. Dans ce cadre, le produit de cession des biens affectés ou mis à disposition d'établissements publics exerçant des missions d'enseignement supérieur ou de recherche contribue au financement par l'administration de tutelle de projets immobiliers situés dans le périmètre de l'opération d'intérêt national d'aménagement du plateau de Saclay.
 
 <!-- p. 34 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 <!-- tableau id=p034-t151 pages=34 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -814,7 +791,6 @@ Le taux s’élève à 14,2 % si l’on retient uniquement l’enveloppe du prog
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 Les dépenses liées à l'action n° 12 relèvent très majoritairement des crédits de fonctionnement (93 %) en raison de la part prépondérante des contrôles réglementaires qui sont par nature des charges de fonctionnement. Ces contrôles peuvent porter sur l’électricité, la protection incendie, les installations de froid, les appareils de levage et élévateurs, les portes et portails, la qualité de l’air, de l’eau, le bruit, etc.
 
@@ -855,7 +831,6 @@ Pour l’année 2019, 11,2 % de l'enveloppe totale du programme seront consacré
 Le taux s'élève à 27,2 % de l’enveloppe dédiée à l'entretien du propriétaire (c'est-à-dire hors action n° 11).
 
 <!-- p. 36 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 <!-- tableau id=p036-t156 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -895,7 +870,6 @@ Les travaux lourds à la charge du propriétaire, sont scindés en deux rubrique
 Pour l’année 2019, 24,3 % de l'enveloppe totale du programme seront consacrés aux dépenses de maintenance. Le taux s'élève à 58,6 % de l’enveloppe dédiée à l'entretien lourd du propriétaire (c'est-à-dire hors action n° 11).
 
 <!-- p. 37 -->
-<!-- entete-page: Opérations immobilières et entretien des bâtiments de l'État | Programme n° 723 -->
 
 <!-- tableau id=p037-t156 pages=37 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

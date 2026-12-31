@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Relations avec les collectivités territoriales
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -141,7 +138,6 @@ En 2019, le Gouvernement décide de poursuivre le soutien apporté à l’invest
 * hors contribution de l’État au CAS pensions
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
 <!-- tableau id=p009-t152 pages=9 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -182,7 +178,6 @@ Concernant l'enveloppe 2018 de la DSIL consacrée au GPI, l'engagement des AE es
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ### OBJECTIF MRC.2 : Assurer la péréquation des ressources entre collectivités
 
@@ -207,7 +202,6 @@ Concernant l'enveloppe 2018 de la DSIL consacrée au GPI, l'engagement des AE es
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -231,7 +225,6 @@ Concernant l'enveloppe 2018 de la DSIL consacrée au GPI, l'engagement des AE es
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -251,7 +244,6 @@ Concernant l'enveloppe 2018 de la DSIL consacrée au GPI, l'engagement des AE es
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 119 -->
 
 # Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -269,7 +261,6 @@ Concernant l'enveloppe 2018 de la DSIL consacrée au GPI, l'engagement des AE es
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -292,7 +283,6 @@ OBJECTIF 1 Promouvoir les projets de développement local, en assurant un équil
 ### INDICATEUR 1.3 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -329,7 +319,6 @@ Pour illustrer cet objectif, trois indicateurs ont été retenus :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -368,7 +357,6 @@ La fixation de la cible de l'indicateur à 35 % correspond au poids de la contri
 Dans le cadre de l'axe « accélération de la transition écologique », sont particulièrement ciblés les projets concernant les domaines d'intervention suivants : la rénovation thermique des biens des collectivités, le développement des énergies renouvelables, le recyclage des déchets et le développement des transports en commun.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 17 -->
 
 ### INDICATEUR 1.3 Délai séparant la décision de subvention de la fin de réalisation du projet
 
@@ -391,7 +379,6 @@ Explications sur la construction de l’indicateur: L’indicateur représente l
 Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (délai moyen inférieur à 24 mois) sont stables par rapport aux années précédentes. Après une année 2016 d'augmentation du délai, bien que l'indicateur ait toujours respecté la cible, le délai moyen s'est amélioré en 2017 (17,5 mois contre 19,5 mois en 2016).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -428,7 +415,6 @@ Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (d�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 19 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -463,7 +449,6 @@ Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (d�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -476,7 +461,6 @@ Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (d�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 21 -->
 
 ### DÉPENSES FISCALES1
 
@@ -499,7 +483,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -535,7 +518,6 @@ La somme de 4,7 M€ en AE et en CP correspond à un transfert de crédits relat
 Il s'agit du montant annuel pérenne fixé par l’arrêté du 11 juillet 2017 constatant le montant du droit à compensation de la région Grand Est résultant de la recomposition de l’offre des services régionaux de voyageurs du fait de la mise en service de la seconde phase de la ligne à grande vitesse Est européenne, en application de l'article L. 2121-8 du code des transports. Ces crédits, de 4 706 879 €, sont désormais inclus dans la DGD des régions(action n° 5). En 2018, ils ont fait l'objet d'un décret de transfert, du programme 203 vers le programme 119 (décret n° 2018-724 du 3 août 2018 portant transfert de crédits).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 23 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -581,7 +563,6 @@ Quatre dotations d'investissement du programme 119, figurant dans les actions n�
 - la dotation globale d'équipement (DGE) des départements qui devient la dotation de soutien à l'investissement des départements (DSID) en 2019. Les AE sont notifiées et engagées lors de l’octroi de la subvention, tandis que les CP ne sont mandatés qu’au fur et à mesure de l’avancement des travaux sur plusieurs années.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p024-t151 pages=24 -->
 - **Titre** : La couverture des engagements antérieurs et nouveaux en 2019 sera réalisée selon le rythme indiqué ci-dessous selon les échéanciers bâtis par la DGCL en fonction des historiques de consommation :
@@ -602,7 +583,6 @@ Quatre dotations d'investissement du programme 119, figurant dans les actions n�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -638,7 +618,6 @@ L’instauration d’une dotation unique, répartie par enveloppes départementa
 L'ouverture des autorisations d'engagement (AE) pour la DETR s'est élevée à 815 M€ en 2015 puis 996 M€ en 2017 et 1,046 Md€ en 2018 (l'augmentation de 50 M€ en 2018 visant à compenser partiellement la suppression de la réserve parlementaire, prévue par la loi organique du 15 septembre 2017 pour la confiance dans la vie politique). En 2019, c'est la stabilité qui est proposée pour les AE ouvertes au titre de la DETR. La confirmation de ce niveau élevé de crédits vise à poursuivre l’effort engagé par le Gouvernement depuis 2015 dans le soutien à l’investissement public local. En conséquence, les crédits de paiement (CP) s'élèvent à 807 M€, afin de tenir compte de l'augmentation des engagements depuis 2015 et de leur maintien en 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 DPV - Dotation politique de la ville (150 M€ en AE et 111 M€ en CP) : La loi de finances pour 2015 a créé une dotation politique de la ville (DPV) en substitution de la dotation de développement urbain (DDU), visant à renforcer le soutien aux communes de métropole et d'outre-mer particulièrement défavorisées et présentant des dysfonctionnements urbains.
 
@@ -661,7 +640,6 @@ La dotation pourra toujours financer des investissements, au sein des actions pr
 Les CP proposés pour 2019, de 503,5 M€, augmentent de 47,2 M€ par rapport à l'ouverture de 2018 (456,3 M€) afin de répondre à la montée en charge des projets financés par la DSIL depuis 2016.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 DTS - Dotation forfaitaire titres sécurisés (39,8 M€ en AE = CP) : La dotation forfaitaire relative à la délivrance des titres sécurisés a pour objet l’indemnisation des communes qui ont sollicité l’installation de stations de recueil des demandes de passeports biométriques et de cartes nationales d'identité.
 
@@ -693,7 +671,6 @@ Le montant des CP prévu pour 2019, renseigné de façon prévisionnelle dans le
 Concernant l'enveloppe 2018 de la DSIL consacrée au GPI, l'engagement des AE est d'un peu plus de 50 % au 30 juin 2018 (101,6 M€ sur les 200 M€ ouverts). La consommation des CP devrait débuter au second semestre de l'année.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 02 3,6 %
 
@@ -743,7 +720,6 @@ Ainsi, pour les communes, les transferts de compétences ont été compensés da
 - au titre du transfert de compétence prévu à l’article L.631-7-1 du code de la construction et de l'habitat (0,5 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ACTION N° 03 8,1 %
 
@@ -779,7 +755,6 @@ La DGE est actuellement composée de deux parts abondant directement la section 
 En 2019, des crédits à hauteur de 296 M€ sont prévus au titre de la DGE. Sur cette enveloppe, un montant sera prélevé pour apurer les restes à charge résultant de la gestion des exercices précédents. Ces restes à charge devraient s'élever à environ 84 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 04 7,3 %
 
@@ -830,7 +805,6 @@ ACTION N° 05 25,0 %
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 L’action n° 05 regroupe la dotation générale de décentralisation (DGD) attribuée aux régions, visant à assurer la compensation financière des charges qui leur sont transférées.
 
@@ -858,7 +832,6 @@ ACTION N° 06 6,5 %
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p032-t156 pages=32 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -893,7 +866,6 @@ Depuis 2008, ce concours est doté de 80,4 M€ en raison de l’absence d’ind
 Ce concours particulier de la DGD ne s'apparente pas à une compensation financière figée et pérenne mais correspond à un système de concours incitatif par l'attribution de subventions d'investissement aux collectivités territoriales qui ont décidé de développer et moderniser le réseau des bibliothèques de lecture, afin de répondre au mieux aux besoins de la population.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 Le concours particulier de la DGD relatif aux bibliothèques comprend désormais deux fractions :
 
@@ -910,7 +882,6 @@ Ce concours a été créé en 2012 afin de compenser le transfert des voies d’
 L'action n° 07 contenait en 2017 les crédits de l'enveloppe de la DSIL consacrée au financement des « pactes métropolitains d'innovation » et gérés par le CGET.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 122 -->
 
 # Concours spécifiques et administration
 
@@ -928,7 +899,6 @@ L'action n° 07 contenait en 2017 les crédits de l'enveloppe de la DSIL consacr
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours spécifiques et administration Programme n° 122 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -943,7 +913,6 @@ Le programme 122 « Concours spécifiques et administration », qui comprend tro
 INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -976,7 +945,6 @@ A ce délai de deux mois s’ajoute, pour les événements ayant causé plus d�
 En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2015 (10,26 mois) mais demeure toujours en deçà de la cible fixée pour 2020 (6 mois). En 2017, l'indicateur s'est détérioré du fait des délais nécessaires à l'examen des inondations du bassin de la Seine en mai et juin 2016. Cet évènement s'est révélé d'une ampleur incomparable aux autres catastrophes préalablement indemnisées par ce dispositif, tant en termes de complexités techniques qu'au regard du nombre de collectivités touchées. De ce fait, le travail d'évaluation accompli par la mission interministérielle a nécessité près d'une année. Cet examen exhaustif a néanmoins permis de réduire l'assiette des dommages éligibles et donc de calibrer au plus juste les subventions attribuées aux collectivités touchées. En 2018 et les années suivantes, l'exécution devrait se rapprocher de la cible.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1005,7 +973,6 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 39 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1032,7 +999,6 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1051,7 +1017,6 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1067,7 +1032,6 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1105,7 +1069,6 @@ Sur le programme 122 la majorité des crédits sont en AE = CP. Ceci explique po
 La suppression des réserves parlementaires depuis 2018 diminue le montant des AE du programme, ce qui a un impact baissier sur le montant de CP à décaisser.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1147,7 +1110,6 @@ En cas de survenance d’événements climatiques ou géologiques de très grand
 L’action 01 du programme « Concours spécifiques et administration » porte également les crédits d’intervention consacrés aux subventions pour travaux divers d’intérêt local (TDIL). Pour 2019, cette ligne est uniquement dotée en CP afin de couvrir les opérations antérieures.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Fonds d’aide à la collectivité de Saint-Martin pour les départements (50 M€ en AE = CP)
 
@@ -1191,7 +1153,6 @@ Les crédits de titre 3 de l’action « Administration des relations avec les c
 - le fonctionnement d’organismes nationaux relatifs aux collectivités territoriales.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 45 -->
 
 \1. Le budget prévisionnel de fonctionnement interne de la direction générale des collectivités locales couvre les dépenses de fournitures de bureau, de maintenances diverses, de reprographie, d’affranchissement, de télécommunications, de missions, les frais d’entretien du parc automobile ainsi que la politique de travaux d’aménagement et d’entretien des locaux qui lui sont dédiés. La direction générale des collectivités locales intègre en son sein un département de documentation et de publication. Outre la fonction de documentation, elle assume aussi une mission de publication à destination du public et en particulier des élus locaux. Ce programme est chiffré à 0,05 M€ en 2019.
 
@@ -1227,7 +1188,6 @@ ACTION N° 04 59,3 %
 L’action 04 « Dotations Outre-mer » regroupe les crédits de la dotation globale de fonctionnement versée par l’État aux provinces de Nouvelle-Calédonie ainsi que les crédits destinés à compenser les charges de la Nouvelle-Calédonie et de la Polynésie française qui résultent d’un transfert de compétences.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### 1) Dotation globale de fonctionnement des provinces de Nouvelle-Calédonie (82 747 941 € en AE = CP)
 
@@ -1240,7 +1200,6 @@ L’article 180 de la loi organique n°99-209 du 19 mars 1999 prévoit que l’�
 4) Dotation globale de compensation versée à Saint-Martin (4 433 738 € en AE = CP). Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Martin visent à compenser, d’une part, des transferts de charges opérés par la loi organique n° 2007-223 du 21 février 2007 non couverts par des transferts d’impôts et, d’autre part, les charges résultant de la généralisation à compter du 1er janvier 2011 du revenu de solidarité active (RSA) prévue par l’ordonnance n° 2010-686 du 24 juin 2010. Son montant reste stable par rapport à l’année précédente.
 
 <!-- p. 47 -->
-<!-- entete-page: ANNEXE 1 -->
 
 # Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1249,7 +1208,6 @@ L’article 180 de la loi organique n°99-209 du 19 mars 1999 prévoit que l’�
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
@@ -1266,7 +1224,6 @@ Par ailleurs, la péréquation assise sur les ressources des collectivités terr
 En 2019 cette dynamique de développement de la péréquation assise sur les ressources des collectivités locales est stabilisée à un niveau élevé, avec notamment la reconduction des ressources du FPIC à 1 Md€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 49 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -1312,7 +1269,6 @@ La prévision pour 2019 reste stable et correspond à la cible fixée pour 2020 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -1352,7 +1308,6 @@ Précisions méthodologiques
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution à chaque niveau de collectivités. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l'augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit deux fois plus les inégalités qu’un euro de dotations compensatrices (dotation forfaitaire notamment).En effet, les dotations de péréquation sont réparties en fonction d’indicateurs de ressources et de charges destinés à cibler spécifiquement les communes les plus fragiles financièrement. Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 51 -->
 
 Explications sur la construction de l’indicateur :
 
@@ -1397,7 +1352,6 @@ Source des données: cet indicateur est renseigné annuellement par la DGCL.
 La prévision 2019 traduit l’objectif de stabilisation de la péréquation horizontale, avec le maintien des montants du FPIC (1 Md€ en 2016, reconduit en 2017 et en 2018) et du FSRIF (330 M€ en 2018).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2019 -->
 
 ### OBJECTIF N° 3 Consolider le développement de l’intercommunalité
 
@@ -1426,7 +1380,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 La légère progression de cet indicateur indique la montée en puissance de l’intégration des EPCI et tient compte des niveaux de réalisation des années précédentes.
 
 <!-- p. 53 -->
-<!-- entete-page: ANNEXE 2 -->
 
 # Concours financiers de l'État aux collectivités territoriales
 
@@ -1435,7 +1388,6 @@ La légère progression de cet indicateur indique la montée en puissance de l�
 ### CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours financiers de l'État aux collectivités territoriales Annexe 2 PLF 2019 -->
 
 Avertissement
 
@@ -1471,7 +1423,6 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 ** Le PSR “DUCSTP” est issu de la fusion de la part hors RCE de l’ancien PSR « Dotation de compensation de la taxe professionnelle » et du PSR « Compensation d’exonération au titre de la réduction de la fraction de recettes prises en compte dans les bases de la taxe professionnelle des titulaires de bénéfices non commerciaux ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Concours financiers de l'État aux collectivités territoriales Annexe 2 55 -->
 
 <!-- tableau id=p055-t164 pages=55 -->
 | En millions d’euros ; en autorisations d’engagement (AE) | LFI 2018 | PLF 2019 à périmètre constant | Évolution PLF constant / LFI 2019 | Mesures de transfert et de périmètre en PLF 2019 | PLF 2019 à périmètre courant |

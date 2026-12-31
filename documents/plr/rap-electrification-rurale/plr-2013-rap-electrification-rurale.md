@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l’électrification rurale
 
@@ -103,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L’ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l’électrification rurale Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -118,7 +115,6 @@ a) Les aides liées au financement d'une partie du coût des travaux de dévelop
 b) Les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 Financement des aides aux collectivités pour l’électrification rurale ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -138,7 +134,6 @@ b) Les frais liés à la gestion de ces aides.
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l’électrification rurale Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -153,7 +148,6 @@ b) Les frais liés à la gestion de ces aides.
 L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011 ayant institué le compte d’affectation spéciale intitulé « Financement des aides aux collectivités territoriales pour l’électrification rurale » (CAS FACÉ) définit les modalités de calcul de la contribution due par les gestionnaires des réseaux publics de distribution d’électricité, codifiée à l’article L. 2224-31 du Code général des collectivités territoriales (CGCT) et alimentant ce compte. Cette contribution est assise sur le nombre de kilowattheures distribués à des clients finals à partir des ouvrages exploités en basse tension l’année précédant celle du versement de la contribution. Le taux de la contribution est fixé annuellement par un arrêté des ministres chargés du budget et de l’énergie. Pour 2013, comme pour 2012, la contribution des gestionnaires de réseaux publics de distribution d’électricité a majoritairement été acquittée mensuellement. Pour 2013, le montant de cette contribution est de l’ordre de 31 M€. En effet, les principaux contributeurs au CAS FACÉ sont soumis au régime normal mensuel d’imposition en matière de TVA. Les contributions versées au bénéfice des aides à l’électrification rurale étant acquittées comme en matière de TVA, celles-ci sont donc généralement calculées mensuellement et liquidées le mois suivant. À ce titre, la contribution de décembre 2013 a été acquittée en janvier 2014, d’où l’écart constaté entre la prévision de recettes prévues en LFI et l’exécution constatée. Les recettes 2013 du compte s’élèvent donc à 374,3 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 Financement des aides aux collectivités pour l’électrification rurale RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -177,7 +171,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l’électrification rurale Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -206,7 +199,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 Financement des aides aux collectivités pour l’électrification rurale RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -221,7 +213,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -239,7 +230,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -252,7 +242,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 Le présent programme est la traduction financière du soutien aux actions de renforcement du réseau d’électrification rurale prévues au septième alinéa du I de l’article L. 2224-31 du Code général des collectivités territoriales (CGCT). L’objectif stratégique de ce programme est la résorption des réseaux basse tension en fils nus. Le programme permet de financer des travaux visant à l’amélioration de la qualité de la distribution de l’électricité, notamment par le biais de la sécurisation des réseaux. En l’espèce, la sécurisation des réseaux consiste à résorber au mieux les portions de réseaux basse tension jugées fragiles en cas de fortes intempéries. En effet, ces fils nus ne peuvent plus transporter d’électricité dès lors qu’ils tombent à terre. Ils sont encore plus fragiles lorsqu’ils sont de faible diamètre (fils nus « de faible section »). Il est donc nécessaire soit de les remplacer par du fil isolé torsadé, soit de les enfouir. Les enveloppes prévisionnelles de cofinancement accordées, dans le respect des crédits ouverts en loi de finances, aux autorités organisatrices d’un réseau public de distribution d’électricité au titre d’un sous-programme de travaux, sont arrêtées chaque année par le ministre chargé de l’énergie, après avis du conseil à l’électrification rurale. Celui-ci est composé notamment de représentants des autorités organisatrices de la distribution d’électricité, de représentants des distributeurs (essentiellement ERDF) et des représentants des ministres concernés (ministres chargés de l’énergie, du budget, des collectivités locales, de l’aménagement du territoire et le ministre ordonnateur disposant des crédits du programme 793). Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides à l’électrification rurale qui ont été précisées par l’arrêté du 27 mars 2013 (NOR : DEVR1305608A).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 793 Électrification rurale 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -263,7 +252,6 @@ Le présent programme est la traduction financière du soutien aux actions de re
 ### INDICATEUR 1.2 Taux de résorption des lignes en fils nus de faible section au sein des réseaux basse tension
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -297,7 +285,6 @@ La durée quadriennale des programmes dont disposent les autorités organisatric
 Par ailleurs, il convient de noter que ces valeurs sont basées sur le constat « a posteriori » du nombre total de km traités et du type de traitement apporté à la fin de chaque programme de travaux. En conséquence, une étude sera menée lors de la campagne du PLF 2015 sur la méthodologie de cet indicateur afin d’améliorer la mesure de la performance de la politique publique liée à ce programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 793 Électrification rurale 19 -->
 
 ### INDICATEUR 1.2 : Taux de résorption des lignes en fils nus de faible section au sein des réseaux basse tension
 
@@ -322,7 +309,6 @@ Nombre de kilomètres de ligne résorbés pour une année donnée rapporté au s
 Sur l’ensemble de ces deux indicateurs, après une année de plein exercice depuis leur mise en place au PLF 2013, il en résulte essentiellement une difficulté à comparer les cibles et l’exécution sur la base d’un calendrier annualisé. En effet, sur l’indicateur 1.1, les valeurs d’exécution finale ne sont disponibles qu’à la fin de chaque programme de travaux clôturé pour chaque autorité organisatrice, soit 4 années. De même, l’indicateur 1.2 ne pourra indiquer un taux de résorption définitif entre la valeur de l’exercice clos et la valeur d’un stock de référence, basée sur N-2. Ainsi, le taux de résorption constaté en 2013 s’apprécie au regard du nombre de km de fils nus de faible section constaté sur l’exercice 2011. Par ailleurs, la dimension non négligeable de la constatation de ces valeurs a posteriori implique un nécessaire approfondissement de la réflexion quant à la construction de ces indicateurs dans le cadre de la campagne du PLF 2015. Ce premier exercice en 2013 constituait en ce sens une importante phase exploratoire dans la mesure de la performance de ce programme.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -355,7 +341,6 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 793 Électrification rurale 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -384,7 +369,6 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -415,7 +399,6 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 793 Électrification rurale 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -435,7 +418,6 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -458,7 +440,6 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -491,7 +472,6 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -612,14 +592,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^140]: 140 105 540
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Contrairement à l’exercice 2012, marqué par d’importants retards liés à la création du CAS, le rythme de consommation plus soutenu de l’exercice 2013 du programme 793 a permis de lisser la consommation entre les deux exercices. Compte tenu des délais de mise en place du CAS, les collectivités locales ont été autorisées à présenter des demandes d’aides au titre de 2012 jusqu’au 31 mars 2013. Les crédits correspondants ont été reportés par arrêtés du 6 février et du 28 mars 2013, pour un total de 66,5 M€ en AE et de 123,4 M€ en CP. La consommation des CP 2013 au titre des engagements contractés en 2013 par le CAS FACÉ s’élève à 43,9 M€ correspond au pourcentage de consommation observé en 2012. Les deux premières années de fonctionnement du CAS montrent que la première année, le taux de consommation est proche de 15 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -666,7 +644,6 @@ Les aides relevant de cette action visent à améliorer la qualité de la distri
 Les aides relevant de cette action ont pour objet d’aider à l’extension du réseau, hormis le cas où ceux-ci ne sont plus à la charge du maître d’ouvrage.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 29 -->
 
 En prévision 2013, les crédits ont été à tort inscrits sur la ligne « transferts aux autres collectivités ». L’imputation en réalisation 2013 est donc correcte. ACTION n° 05 : Enfouissement et pose en façade
 
@@ -709,7 +686,6 @@ Les aides relevant de cette action ont pour objet d’aider les travaux réalis�
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les aides relevant de cette action visent à la résorption des départs mal alimentés du réseau basse tension en fils nus, hors fils nus de faible section. La consommation a été plus importante que la prévision en matière d’autorisations d’engagement. Cet écart est lié aux reports. En prévision 2013, les crédits ont été à tort inscrits sur la ligne « transferts aux autres collectivités ». L’imputation en réalisation 2013 est donc correcte. ACTION n° 07 : Sécurisation des fils nus de faible section
 
@@ -741,7 +717,6 @@ Les aides financées par cette action visent à la résorption des départs mal 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 31 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -777,7 +752,6 @@ Le montant exécuté en 2013, en dépassement de plus de 300 k€ par rapport à
 Cette action a pour objet d’aider au renforcement anticipé de départs de réseaux sous maîtrise d’ouvrage d’autorités organisatrices de la distribution d’électricité endommagés par des intempéries, voire à l’enfouissement de ces départs si cette opération est de nature à réduire les risques de destruction en cas d’intempéries ultérieures. Cette action était précédemment portée par le programme 794. Les engagements antérieurs à 2014 sont toujours portés par le programme 794.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries
 
@@ -793,7 +767,6 @@ OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLE
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -810,7 +783,6 @@ Le présent programme est la traduction financière du soutien apporté par le c
 ### INDICATEUR 1.1 Coût de l’alimentation électrique des villages d’Outre-Mer situés en zones non desservies par les réseaux
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 794 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -837,7 +809,6 @@ Mode de calcul : Coût total de l’ensemble des opérations cofinancées par le
 La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est allouée aux villages d’Outre-Mer, qui sont maîtres d’ouvrage de ces opérations cofinancées, et la constatation a posteriori de son utilisation par les collectivités. En 2013, aucun dossier n’a été transmis et par conséquent la cible prévisionnelle d’utilisation de l’enveloppe dédiée n’a pas été atteinte. Par ailleurs la dimension non négligeable de la constatation de ces valeurs a posteriori implique un nécessaire approfondissement de la réflexion quant à la construction de cet indicateur dans le cadre de la campagne du PLF 2015. Ce premier exercice en 2013 constituait en ce sens une importante phase exploratoire dans la mesure de la performance de ce programme
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -885,7 +856,6 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794 37 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -912,7 +882,6 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p038-t236 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -930,7 +899,6 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 (*) y.c. FDC et ADP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -951,7 +919,6 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -978,7 +945,6 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 (*) hors FDC et ADP pour les montants de la LFI Les crédits du programme 794 sont répartis par type de travaux éligibles à un cofinancement. Chaque sorte d’opérations correspond à une action du programme et bénéficie à ce titre d’une enveloppe prévisionnelle de crédits. Il s’agit principalement d’opérations de travaux spécifiques et ponctuelles visant à proposer une solution technique et économique plus intéressante que celles proposées dans les travaux éligibles aux aides du programme 793.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries JUSTIFICATION AU PREMIER EURO Programme n° 794 41 -->
 
 <!-- tableau id=p041-t170 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1014,7 +980,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1041,7 +1006,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 L’aide est attribuée après comparaison entre la solution filaire qui serait raisonnablement mise en œuvre compte tenu des contraintes environnementales et la solution non filaire, et doit rester inférieure à la part qui serait financée en cas de solution filaire via le tarif d’utilisation du réseau public d’électricité. L’aide porte sur le coût de l’investissement initial, en incluant les équipements nécessaires à son fonctionnement. Dans le cas où le fonctionnement correct de l’installation rendrait nécessaire une adaptation des équipements électriques du bénéficiaire, l’aide peut porter à la fois sur le coût de l’installation et sur le surcoût engendré par les modifications de ces équipements. Le bénéficiaire de l’installation verse au gestionnaire du réseau de distribution qui assure son exploitation et sa maintenance un paiement forfaitaire déterminé en fonction de la quantité d’énergie délivrée par celle-ci. Ce versement est indépendant de la participation éventuelle au coût de l’investissement initial que l’autorité organisatrice de la distribution d’électricité est fondée à lui demander. La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type qui comprend notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation. En outre, l’autorité organisatrice doit justifier le chiffrage de la solution filaire qu’elle compare à la solution non filaire. En prévision 2013, les crédits ont été à tort inscrits sur la ligne « transferts aux autres collectivités ». L’imputation en réalisation 2013 est donc correcte.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries JUSTIFICATION AU PREMIER EURO Programme n° 794 43 -->
 
 <!-- tableau id=p043-t147 pages=43 -->
 - **Titre** : ACTION n° 03 : Installations de proximité en zone non interconnectée
@@ -1085,7 +1049,6 @@ L’aide est attribuée après comparaison entre la solution filaire qui serait 
 L’action ne peut être utilisée pour financer des études générales réalisées uniquement dans le but de rechercher des gisements potentiels d’opérations de maîtrise de la demande d’énergie (MDE) ou pour financer la mise en place par les autorités organisatrices de la distribution d’électricité de structures chargées de détecter les possibilités offertes sur le territoire relevant de leur compétence. Par contre, les études préalables aux opérations concrètes sont prises en compte dans le financement de ces opérations. La participation des autorités organisatrices de la distribution d’électricité au financement d’actions de MDE en aval du compteur sur des installations ou équipements appartenant à des particuliers doit préalablement faire l’objet d’une convention passée avec ces derniers. L’intérêt économique peut s’apprécier opération par opération ou sur l’ensemble des opérations proposées. L'intérêt économique de chaque action de MDE est apprécié au moyen d'une fiche synthétique établissant une comparaison détaillée entre le coût actualisé de l'opération classique de renforcement évitée ou différée et celui de la solution alternative de MDE envisagée. L’intérêt économique peut s’apprécier opération par opération ou sur l’ensemble des opérations proposées par l’autorité organisatrice de la distribution d’électricité.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les autorisations d’engagement sur 2013 ont été peu importantes. La consommation correspond au paiement de travaux antérieurs à 2013. En prévision 2013, les crédits ont été à tort inscrits sur la ligne « transferts aux autres collectivités ». L’imputation en réalisation 2013 est donc correcte. ACTION n° 05 : Déclaration d’utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)
 
@@ -1117,7 +1080,6 @@ Le paiement consiste à solder plusieurs années antérieures. Il excède donc l
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries JUSTIFICATION AU PREMIER EURO Programme n° 794 45 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

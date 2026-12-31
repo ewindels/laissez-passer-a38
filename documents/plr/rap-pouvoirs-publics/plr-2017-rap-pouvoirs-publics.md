@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -71,7 +70,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -82,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLR 2017 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -116,7 +113,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 La présente annexe explicative est jointe au projet de loi de règlement conformément aux termes de l'article 115-II de la loi de finances pour 2002.
 
@@ -137,7 +133,6 @@ Les exercices 2016 et 2017 ne peuvent être comparés qu’après soustraction d
 En conséquence, les exécutions 2016 et 2017 doivent être comparées « hors charges calculées », c’est-à-dire compte non tenu des dotations aux provisions et aux amortissements.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 L’exécution 2017 (s’établit à 103,73 M€ en AE et 103,19 M€ en CP). Ces dépenses auront été financées par la dotation inscrite en loi de finances 2017 (100 M€), majorée des produits propres encaissés (1,065 M€) et du prélèvement sur les réserves ajusté au nécessaire équilibre budgétaire (2,1 M€). L’évolution des dépenses résulte de différents facteurs, parmi lesquels la hausse des effectifs, la progression des dépenses de fonctionnement et la réalisation de travaux exceptionnels comptabilisés en investissement.
 
@@ -172,7 +167,6 @@ L’exécution 2017 (s’établit à 103,73 M€ en AE et 103,19 M€ en CP). Ce
 (1) hors dotations aux amortissements et provisions
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 <!-- tableau id=p012-t114 pages=12 -->
 | Recettes | Budget 2016 (2) | Exécution 2016 (2) | Budget 2017 (2) | Exécution 2017 (2) |
@@ -225,7 +219,6 @@ A ces éléments s’ajoute traditionnellement l’évolution mécanique de la m
 1La comparaison avec N-1 impose la conversion en AE CP des frais de personnels 2016. Ainsi le montant de 65,18 M€ figurant dans la loi de règlement 2016 doit-il être corrigé. Le montant AE-CP 2016 s’établit à 63,083 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 ### DÉPENSES DE DÉPLACEMENT (16,58 M€ EN AE ET 17,68 M€ EN CP)
 
@@ -256,7 +249,6 @@ L’administration de la Présidence s’organise autour de destinations telles 
 2Les déplacements à Paris et en Ile-de-France n’entrainant aucune dépense sont désormais intégrés dans les tableaux de suivi depuis le 14/05/2017 ; ils ne l’étaient pas les années précédentes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 <!-- tableau id=p014-t114 pages=14 -->
 | DEPENSES | EXECUTION 2017 › AE | EXECUTION 2017 › CP | EXECUTION 2017 › Dont reprise 2016 › AE | EXECUTION 2017 › Dont reprise 2016 › CP | PART DANS LE BUDGET 2017 › AE | PART DANS LE BUDGET 2017 › CP |
@@ -306,7 +298,6 @@ Afin de faciliter les comparaisons, le tableau d’exécution présenté en loi 
 (1) dont 190 088,38 € imputés au compte 64 dans le compte de résultat et 810 502,44 € imputés au compte 621 dans le cadre du marché.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 Le niveau des dépenses en AE marque une augmentation de 6 % (de 14,12 M€ en 2016 à 15 M€ en 2017) en raison de facteurs de nature très diverse :
 
@@ -339,7 +330,6 @@ En avril 2017, une première décision modificative du budget initial a permis d
 - est abrogée la règle antérieure selon laquelle les biens de valeur inférieure à 1 500 € TTC mais achetés en lot pour un montant total au moins égal à 10 000 € TTC sont comptabilisés en investissement.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 Le tableau ci-après présente par destination les dépenses d’investissement 2017. Les destinations sont communes à celles utilisées pour les dépenses de fonctionnement : gestion immobilière (travaux …), les moyens généraux (réparations, équipements …), l’informatique et les télécommunications, la sécurité, les ressources humaines et l’administration (équipements du service médical …), l’action sociale (équipements du restaurant administratif et de la crèche).
 
@@ -386,7 +376,6 @@ Le tableau ci-après présente par destination les dépenses d’investissement 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 17 -->
 
 ### EXÉCUTION 2017 EN RECETTES
 
@@ -429,7 +418,6 @@ Le volume des crédits de paiement 2017 (103 190 201 €) est financé par la do
 (1) hors recettes calculées
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 ### PRÉSENTATION COMPTABLE
 
@@ -470,7 +458,6 @@ Les produits inscrits au compte de résultat sont triples :
 - les produits « calculés » (reprises sur amortissements et provisions).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 19 -->
 
 <!-- tableau id=p019-t114 pages=19 -->
 | PRODUITS DE FONCTIONNEMENT | N | N-1 |
@@ -524,7 +511,6 @@ Conformément au nouveau règlement budgétaire et comptable applicable à la pr
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -540,7 +526,6 @@ L'utilisation de la dotation de l'Assemblée et les résultats de son exécution
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ## SÉNAT
 
@@ -558,7 +543,6 @@ L’utilisation de la dotation du Sénat et les résultats de son exécution bud
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -581,7 +565,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -650,7 +633,6 @@ Les dépenses sont supérieures à la dotation (+10,28 %) du fait notamment de l
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 27 -->
 
 Les opérations de contrôle de l’élection présidentielle ont empêché la conduite des travaux prévus au titre de l’année 2017, qui ont été reportés sur l’année 2018. Ces crédits non consommés permettront en 2018 la rénovation des locaux du Conseil ainsi que sa transformation numérique.
 
@@ -688,7 +670,6 @@ Le solde budgétaire de 2017 est excédentaire de 2 111 013,34 €.
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2017 -->
 
 ### PRÉSENTATION DU COMPTE RENDU BUDGÉTAIRE DE LA COUR DE JUSTICE DE LA RÉPUBLIQUE
 

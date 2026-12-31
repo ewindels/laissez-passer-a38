@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux collectivités territoriales
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -155,7 +152,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre des finances et des comptes publics
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -168,7 +164,6 @@ La mission "Avances aux collectivités territoriales" retrace les avances :
 - sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes (Programme 833).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Avances aux collectivités territoriales Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -190,7 +185,6 @@ La mission "Avances aux collectivités territoriales" retrace les avances :
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -206,7 +200,6 @@ La mission "Avances aux collectivités territoriales" retrace les avances :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Avances aux collectivités territoriales Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -229,7 +222,6 @@ La mission "Avances aux collectivités territoriales" retrace les avances :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p014-t114 pages=14 -->
 | Programme Action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -248,7 +240,6 @@ La mission "Avances aux collectivités territoriales" retrace les avances :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Avances aux collectivités territoriales Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -275,7 +266,6 @@ La mission "Avances aux collectivités territoriales" retrace les avances :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 832 -->
 
 # Avances aux collectivités et établissements publics et à la Nouvelle- Calédonie
 
@@ -294,7 +284,6 @@ La mission "Avances aux collectivités territoriales" retrace les avances :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -307,7 +296,6 @@ Responsable du programme n° 832 : Avances aux collectivités et établissement
 Ce programme permet à l'État d'aider diverses collectivités qui connaissent des difficultés momentanées de trésorerie. Le programme retrace l’ensemble des opérations entrant dans le cadre des avances aux collectivités territoriales et établissements publics locaux.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Avances aux collectivités et établissements publics et à la Nouvelle-PRÉSENTATION STRATÉGIQUE Programme n° 832 Calédonie 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -338,7 +326,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -361,7 +348,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Avances aux collectivités et établissements publics et à la Nouvelle-PRÉSENTATION STRATÉGIQUE Programme n° 832 Calédonie 21 -->
 
 <!-- tableau id=p021-t226 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -374,7 +360,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -391,7 +376,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Avances aux collectivités et établissements publics et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 23 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -423,7 +407,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -463,7 +446,6 @@ La durée de ces avances ne peut pas excéder deux ans, renouvelable une fois, s
 Le taux d'intérêt des avances est généralement le taux moyen des emprunts d’État (TME) publié par la Caisse des dépôts et consignations pour les prêts à court terme, majoré de deux points en cas de renouvellement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Avances aux collectivités et établissements publics et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 25 -->
 
 ### ACTION n° 02 0,0%
 
@@ -502,7 +484,6 @@ L'article 34 de la loi n° 53-1336 du 31 décembre 1953 habilite le ministre cha
 Aucun crédit n’est ouvert en 2020 au titre de cette action
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 0,0%
 
@@ -522,7 +503,6 @@ L'État s'était engagé en 1975 à garantir la Nouvelle-Calédonie contre le ri
 Aucun crédit n’est ouvert en 2020 au titre de cette action.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 833 -->
 
 # Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes
 
@@ -542,7 +522,6 @@ Aucun crédit n’est ouvert en 2020 au titre de cette action.
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -577,7 +556,6 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ### INDICATEUR Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Avances sur le montant des impositions revenant aux régions départements OBJECTIFS ET INDICATEURS DE PERFORMANCE communes établissements et divers organismes Programme n° 833 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -624,7 +602,6 @@ Le dernier taux observé étant supérieur à 99 % pour 2018, l'objectif pour 20
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -651,7 +628,6 @@ A partir de 2019, ces avances sont versées via les applications SLAM et PSCD (C
 L'objectif de 100% pour cet indicateur est harmonisé sur celui des avances de fiscalité directe locale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -682,7 +658,6 @@ L'objectif de 100% pour cet indicateur est harmonisé sur celui des avances de f
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -711,7 +686,6 @@ L'objectif de 100% pour cet indicateur est harmonisé sur celui des avances de f
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 33 -->
 
 <!-- tableau id=p033-t226 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -724,7 +698,6 @@ L'objectif de 100% pour cet indicateur est harmonisé sur celui des avances de f
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -741,7 +714,6 @@ L'objectif de 100% pour cet indicateur est harmonisé sur celui des avances de f
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -775,7 +747,6 @@ L'objectif de 100% pour cet indicateur est harmonisé sur celui des avances de f
 Le montant négatif des engagements sur années antérieures non couverts par des paiements au 31/12/2018 correspond pour l’essentiel à des engagements de crédits relatifs à des trop-versés de 2018.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -821,7 +792,6 @@ Ces prélèvements, représentant un montant global de 6,8 Md€, sont sans inci
 Une description des principaux prélèvements sur fiscalité est présentée au sein du jaune budgétaire « Transferts financiers de l’Etat aux collectivités territoriales » annexé au projet de loi de finances pour 2020.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 37 -->
 
 ### ACTION n° 02 4,8%
 
@@ -859,7 +829,6 @@ Ainsi, le montant total des recettes de TICPE transférées aux départements et
 Le montant des crédits à verser au titre de cette action devrait s'élèver donc à 5,4 Md€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 03 0,9%
 
@@ -910,7 +879,6 @@ Ces nouvelles ressources sont réparties entre départements en fonction de crit
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 39 -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les régions, la collectivité territoriale de Corse et le département de Mayotte bénéficient de nouvelles ressources fiscales dynamiques en substitution de la dotation générale de décentralisation relative à la formation professionnelle.
 

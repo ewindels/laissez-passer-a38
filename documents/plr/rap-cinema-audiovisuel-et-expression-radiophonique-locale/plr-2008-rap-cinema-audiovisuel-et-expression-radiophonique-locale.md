@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -99,7 +98,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 Cinéma, audiovisuel et expression radiophonique locale PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -146,7 +144,6 @@ La totalité des recettes fiscales constatées sur les deux premières sections 
 À la consommation des crédits constatée sur ces mêmes sections du compte (314,296 M€ sur la première et 310,029 M€ sur la deuxième) correspondent les recettes fiscales constatées en gestion 2008 (respectivement 275,530 M€ et 248,576 M€) mais également, comme de coutume, les sommes correspondantes aux crédits ouverts au titre de l'arrêté du 28 mars 2008 portant reports de crédits (publié au Journal officiel du 30 mars 2008) qui n'avaient pas fait l'objet d'une demande de tirage avant la fin de la gestion 2007 (38,765 M€ au titre du programme 711 et 61,452 M€ au titre du programme 712), ce qui explique le solde négatif des deux sections pour ces mêmes montants.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Cinéma, audiovisuel et expression radiophonique locale Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -189,7 +186,6 @@ La totalité des recettes fiscales constatées sur les deux premières sections 
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 Cinéma, audiovisuel et expression radiophonique locale PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -224,7 +220,6 @@ Les recettes du compte de soutien aux industries cinématographiques et audiovis
 1° la taxe sur les entrées en salles de cinéma (TSA), dont les encaissements sur le CAS représentent 112,8 millions € en 2008. Compte tenu de la fermeture de ce compte d’affectation spéciale au 31 décembre 2008 et pour ne pas perturber les opérations de clôture définitive, le CNC et la DGFIP, comptable du CAS, sont convenus que les derniers encaissements de TSA au titre de décembre 2008 ne transitent pas par le compte mais soient affectés directement au CNC qui recouvre cette taxe auprès des exploitants. Le produit réel de TSA (y compris les derniers encaissements au titre de décembre) pour 2008, estimé en LFI à près de 120 millions € a finalement été de 122 197 099 € grâce à une fréquentation cinématographique plus importante que prévue (188,82 millions d’entrées contre une hypothèse de 185 millions d’entrées en LFI 2008).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cinéma, audiovisuel et expression radiophonique locale Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 2° la taxe sur les services de télévision, dont le produit, pour 2008, s’est élevé à 377,392 millions €, très proche de l’estimation de la LFI (377,355 millions €) ; ce niveau de rendement a pu être atteint notamment grâce à la réforme de la taxe qui a été étendue en 2008 à de nouveaux contributeurs, les distributeurs de services de télévision (fournisseurs d’accès à internet, câblo-opérateurs, ensembliers satellitaires, opérateurs de téléphonie mobile, éditeurs s’auto distribuant) ;
 
@@ -239,7 +234,6 @@ Au total, les recettes 2008 du compte de soutien aux industries cinématographiq
 Les recettes du programme 713 correspondent au produit de la taxe sur la publicité diffusée par voie de radiodiffusion sonore et de télévision prévue à l’article 302 bis KD du code général des impôts et à des recettes diverses. Ces recettes n’ont pas atteint le montant prévu en loi de finances initiale du fait de la baisse des chiffres d’affaires publicitaires qui a touché les redevables de la taxe en 2008.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 Cinéma, audiovisuel et expression radiophonique locale PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -268,7 +262,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cinéma, audiovisuel et expression radiophonique locale Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -294,7 +287,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 Cinéma, audiovisuel et expression radiophonique locale PRÉSENTATION DU COMPTE Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -320,7 +312,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 711
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Industries cinématographiques Programme n° 711 15 -->
 
 ### PROGRAMME 711
 
@@ -337,7 +328,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Industries cinématographiques Programme n° 711 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -366,7 +356,6 @@ La modernisation de la gouvernance du Centre et du droit du cinéma est intimeme
 La loi n° 2009-258 du 5 mars 2009, relative à la communication audiovisuelle et au nouveau service public de la télévision, habilite notamment le Gouvernement à réformer, par voie d’ordonnance, la gouvernance du CNC et le droit du cinéma dont les nouvelles dispositions seront codifiées dans le nouveau code du cinéma et des autres arts et industries de l’image animée.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 711 Industries cinématographiques 17 -->
 
 Cette modernisation en profondeur du Centre intervient dans le prolongement des importantes réformes déjà mises en œuvre par le CNC ces deux dernières années (mise en place d’un statut des personnels, définition et mise en œuvre d’une comptabilité patrimoniale).
 
@@ -403,7 +392,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 ### INDICATEUR 2.2 Nombre de sélections et de prix obtenus dans les principaux festivals par les films ayant bénéficié de l’avance sur recettes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Industries cinématographiques Programme n° 711 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 <!-- tableau id=p018-t118 pages=18 -->
 |  |  |
@@ -421,7 +409,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -468,7 +455,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -507,7 +493,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -526,7 +511,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -547,7 +531,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 23 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -585,7 +568,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 711 Industries cinématographiques 25 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -612,7 +594,6 @@ Action n°03 (34,18%)
 Action n°04 (4,47%)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Industries cinématographiques Programme n° 711 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -649,7 +630,6 @@ Pour atteindre l’ensemble de ces objectifs, outre le renforcement de ses moyen
 Le CNC gère les dispositifs de soutien aux industries cinématographiques et audiovisuelles, financés par le produit de trois taxes spécifiques sur les entrées en salle de cinéma (TSA), sur les services de télévision (TST) et sur l’édition vidéo (DVD, Blue ray, vidéo à la demande). Ces taxes sont directement affectées au Centre depuis le 1er janvier 2009.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 711 Industries cinématographiques 27 -->
 
 Par ailleurs, le CNC exerce, pour le compte de l’État, un certain nombre de missions financées sur les crédits du budget général. Ces interventions (préservation du patrimoine cinématographique, diffusion culturelle, enseignement supérieur, éducation à l’image, action culturelle internationale) sont retracées au sein du programme 224 : « Transmission des savoirs et démocratisation de la culture » de la mission « Culture ».
 
@@ -678,7 +658,6 @@ ACTION n° 03 : Diffusion
 ACTION n° 04 : Fonction support
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -730,7 +709,6 @@ Ces données portent sur les films français au sens de l’agrément du CNC. Le
 Source des données : Direction des affaires européennes et internationales / Unifrance.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 29 -->
 
 ### INDICATEUR 1.3 : Part des films français parmi les films montrés dans les principaux festivals internationaux
 
@@ -765,7 +743,6 @@ En ce qui concerne la part de marché du cinéma français en France, elle s’�
 En ce qui concerne le succès du cinéma français à l’étranger, il faut souligner que l’année 2008 a enregistré un nombre très élevé d’entrées réalisées par les 353 films français montrés à l’étranger : 77,6 millions (données provisoires), contre 67 millions en 2007 et 61,7 millions en 2006. Les productions majoritairement françaises représentant en 2008 86 % des entrées, contre 62 % en 2007 et 48,9 % en 2006. Les États-Unis s’affirment une fois de plus comme le premier marché étranger pour les films français (17,8 millions d’entrées), la Russie arrivant en deuxième position (7,2 millions d’entrées).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 2 : Contribuer à la qualité et à la diversité de la création cinématographique
 
@@ -822,7 +799,6 @@ N1/N2 où N1 : nombre de films de court métrage d’animation, de documentaires
 Source des données : CNC - Direction de la création, des territoires et des publics / Service de la création / Département réalisation et production.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -835,7 +811,6 @@ Sur les 20 films français sélectionnés dans les principaux festivals internat
 En 2008, 473 films de court métrage ont obtenu un visa d’exploitation, signe de la vitalité de ce secteur. Pour autant, outre le nombre de films produits chaque année, il convient d’encourager la diversité des œuvres créées, en particulier les films de court métrage d’animation, de documentaire et expérimentaux. Le CNC a poursuivi en 2008 sa politique de soutien, qui a permis depuis 2006, une augmentation significative du niveau des aides sélectives spécifiques au court métrage (contribution financière, aide aux programmes d’entreprise et prix de qualité) qui est ainsi passé de 4,3 M€ en 2005 à 6,1 M€ en 2006 et 2007 et à 6,18 M€ en 2008. Cette progression du niveau des aides sur la période a globalement permis de maintenir le volume de films (106 films soutenus en 2008 dans le périmètre de l’indicateur n° 2.3) ainsi que la diversité des genres soutenus tout en revalorisant l’aide moyenne par film. Afin de favoriser l’accès des dispositifs d’aide à la diversité des talents, les œuvres produites par le secteur associatif ou les réalisateurs seuls sont dorénavant éligibles au prix de qualité. La sélection et les prix obtenus par de nombreux courts métrages français dans les festivals nationaux et internationaux témoignent de la vitalité du secteur, comme le prouvent notamment la sélection de deux courts métrages français aux Oscars 2008 et l’Oscar obtenu par le court-métrage Le Mozart des pickpockets de Philippe Pollet-Villard.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 3 : Diffuser le cinéma sur l’ensemble du territoire
 
@@ -892,7 +867,6 @@ Montants des aides sélectives dans les zones rurales et les unités urbaines de
 M€ 2,66 4,5 4,1 2,3 4
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -911,7 +885,6 @@ Plusieurs facteurs peuvent expliquer la diminution du nombre de projets financé
 - enfin, un certain nombre de projets étaient suspendus aux résultats des élections municipales et n'ont été relancés qu’à partir du second semestre 2008.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 4 : Favoriser l’attractivité du territoire national
 
@@ -954,7 +927,6 @@ La localisation des tournages sur le territoire français constitue un enjeu maj
 D’autre part, le CNC a mis en place depuis 2004, dans le cadre de sa politique conventionnelle avec les collectivités locales, un dispositif pour la production cinématographique, consistant pour le Centre à abonder, à hauteur d’un euro, deux euros investis par les collectivités territoriales, qui a été étendu en 2005 à la production audiovisuelle.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 35 -->
 
 Concernant la part du temps de tournage réalisé en France par les films français dans le secteur du cinéma, elle est conforme à l’objectif du PAP (72 %) alors même que le nombre global de semaines de tournages a augmenté de près de 13 % entre 2007 et 2008, confirmant l’effet structurant du crédit d’impôt sur la localisation en France des tournages. En 2008, sur les 196 films d'initiative française agréés, 124 ont fait l'objet d'une demande d'agrément provisoire de crédit d'impôt (120 sur 185 films d'initiative française en 2006), dont 39 premiers films et 22 deuxièmes films (40 premiers films et 25 deuxième films en 2007).
 
@@ -994,7 +966,6 @@ Commentaires techniques
 Source des données : CNC : Service des études, des statistiques et de la prospective.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1009,7 +980,6 @@ Il faut noter que le cinéma français a généré 176 M€ de recettes vidéo, 
 Par ailleurs, en ce qui concerne la vidéo à la demande (VàD), le développement d'une offre légale est recherché. Depuis 2006, un observatoire se réunit au CNC afin de suivre le développement de l'offre et de sa diversité. Par ailleurs, en 2008, le CNC a lancé un appel à projets destiné à favoriser le développement et la diversité de l'offre d'œuvres cinématographiques et audiovisuelles françaises et européennes en vidéo à la demande. Ce nouveau dispositif vise d’une part à soutenir la numérisation des œuvres afin qu’elles soient accessibles en VàD et d’autre part à encourager les stratégies éditoriales fortes et innovantes des sites de VàD pour mettre en valeur les catalogues européens. Dans ce secteur, encore émergent, la politique des pouvoirs publics consiste à développer l’exposition des films français et européens. L’objectif principal est de porter la part de marché des films français disponibles en VàD à 40 %, ce qui correspond au niveau moyen de la part de marché des films français en salle. Néanmoins, les données relatives à la part de marché des films en VàD selon leur nationalité ne sont pas encore disponibles à ce stade pour 2008.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1036,7 +1006,6 @@ Par ailleurs, en ce qui concerne la vidéo à la demande (VàD), le développeme
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p038-t170 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1066,7 +1035,6 @@ Par ailleurs, en ce qui concerne la vidéo à la demande (VàD), le développeme
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1108,7 +1076,6 @@ S’agissant du niveau des droits générés en 2008, mobilisables sur une duré
 Le montant des soutiens automatiques mobilisés par les producteurs en 2008 et donnant lieu à versement de subvention, lié au rythme de production des nouvelles œuvres dans lesquelles le soutien peut être réinvesti, s’élève à 70,735 millions €.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 2 / Les aides dites « sélectives » (car attribuées au cas par cas sur avis de commissions composées de professionnels du secteur), qu’il s’agisse d’œuvres de long métrage (avance sur recettes, par exemple) ou de court métrage ou des aides aux industries techniques représentent 48,21 millions € d’engagements en 2008 (43,48 millions € en LFI). Ils regroupent notamment les dispositifs suivants :
 
@@ -1142,7 +1109,6 @@ Le montant des soutiens automatiques mobilisés par les producteurs en 2008 et d
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 41 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1191,7 +1157,6 @@ Le montant des droits générés en 2008 s’élève à 25,04 millions €. L’
 - le CNC apporte un soutien financier substantiel à l’association du Festival international du Film de Cannes, en raison de la contribution essentielle de cette manifestation au rayonnement du cinéma français et du cinéma mondial. En fonction des prévisions budgétaires de l’association, le montant de cette subvention est arrêté au regard du montant des autres subventions publiques (collectivités territoriales, pour l’essentiel) et des prévisions de recettes de mécénat et de parrainage. L’équilibre recherché entre financements publics et privés garantit la solidité de la structure financière de l’association et conforte la dimension culturelle de la manifestation ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - le CNC soutient également des sélections parallèles durant le Festival de Cannes : Quinzaine des Réalisateurs et Semaine de la critique ;
 
@@ -1231,7 +1196,6 @@ Ces dépenses correspondent :
 1 / aux aides automatiques à l’exploitation, dont le montant résulte de l’application d’un barème, qui est fonction du nombre de salles par établissement, du montant de taxe collecté et d’hypothèses économiques sur la fréquentation globale des films en salles et la structure du parc de salles. Le montant des droits générés en 2008 s’élève à 58,99 millions €, supérieur à la prévision LFI (57,07 M€), en raison de la fréquentation des films en salle en 2008. La mobilisation (subventions versées) est de 56,32 millions €. Par ailleurs, des avances sur le soutien automatique représentent 40,36 millions € d’engagements. Elles sont intégralement financées par le remboursement des avances versées lors des années précédentes.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 43 -->
 
 2°/ aux aides automatiques à l’édition vidéo, dont le montant résulte de l’application d’un taux au chiffre d’affaires des ventes d’œuvres cinématographiques et audiovisuelles françaises de moins de six ans. Le montant des droits générés s’élève à 5,92 millions €, proche de la prévision en LFI (6 M€). Par ailleurs, la mobilisation (subventions versées) s’élève à 7,91 millions €.
 
@@ -1271,7 +1235,6 @@ Commentaire technique : les bénéficiaires sont les établissements et non les 
 Les crédits de fonctionnement courant du CNC couvrent les charges liées à la gestion des différents soutiens aux industries cinématographiques et audiovisuelles, ainsi qu’à l’accomplissement par l’établissement de sa mission de règlementation du secteur. Ils représentent environ 7 % de ses ressources totales. La gestion de l’établissement public est financée à hauteur de 60 % par des frais de gestion prélevés au titre de la fonction support du compte de soutien aux industries cinématographiques et audiovisuelles et à hauteur de 40 % par les ressources propres.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 En 2008, la subvention de fonctionnement auparavant versée par le ministère de la culture au CNC, d’un montant de 2 millions €, a été supprimée. Afin de compenser la perte de cette ressource, il a été nécessaire de procéder à un relèvement à 5 % du taux de frais de gestion prélevés sur le compte de soutien (celui-ci était de 4,8 % en LFI), représentant 1 million €. L’autre moitié des crédits a été compensée par le CNC d’une part grâce à une amélioration de ses ressources propres (notamment les revenus sur placement de la trésorerie) et d’autre part, par une maîtrise de ses charges de fonctionnement courant.
 
@@ -1280,7 +1243,6 @@ En 2008, la subvention de fonctionnement auparavant versée par le ministère de
 # PROGRAMME 712
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 Industries audiovisuelles Programme n° 712 47 -->
 
 ### PROGRAMME 712
 
@@ -1297,7 +1259,6 @@ En 2008, la subvention de fonctionnement auparavant versée par le ministère de
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Industries audiovisuelles Programme n° 712 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1326,7 +1287,6 @@ La modernisation de la gouvernance du Centre et du droit du cinéma est intimeme
 La loi n° 2009-258 du 5 mars 2009, relative à la communication audiovisuelle et au nouveau service public de la télévision, habilite notamment le Gouvernement à réformer, par voie d’ordonnance, la gouvernance du CNC et le droit du cinéma dont les nouvelles dispositions seront codifiées dans le nouveau code du cinéma et des autres arts et industries de l’image animée.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 712 Industries audiovisuelles 49 -->
 
 Cette modernisation en profondeur du Centre intervient dans le prolongement des importantes réformes déjà mises en œuvre par le CNC ces deux dernières années (mise en place d’un statut des personnels, définition et mise en œuvre d’une comptabilité patrimoniale).
 
@@ -1365,7 +1325,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 ### INDICATEUR 3.1 Part du temps de tournage réalisé en France
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1412,7 +1371,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 51 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1451,7 +1409,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p052-t236 pages=52 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1470,7 +1427,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 (*) y.c. FDC et ADP
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 53 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1499,7 +1455,6 @@ Outre la modernisation de sa gouvernance et de ses mécanismes de soutien, évoq
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -1548,15 +1503,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 55 -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Industries audiovisuelles Programme n° 712 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1583,7 +1535,6 @@ Action n°03 (0,56%)
 Action n°04 (4,00%)
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 712 Industries audiovisuelles 57 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1626,7 +1577,6 @@ Le CNC a pour mission d’élaborer les projets de textes législatifs et régle
 Le CNC contribue par ailleurs à la défense des droits de propriété artistique et à la lutte contre la contrefaçon, notamment par son soutien à l’action de l’Association de lutte contre la piraterie audiovisuelle (ALPA). Le CNC a en outre participé à l’élaboration de la loi « Création et internet ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Industries audiovisuelles Programme n° 712 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 Il est en outre chargé, en liaison avec les autres directions du ministère de la culture et de la communication, de la définition et de la mise en œuvre de la politique multilatérale, qu'elle soit européenne (Union européenne, Conseil de l'Europe) ou internationale (OMC, OCDE).
 
@@ -1647,7 +1597,6 @@ ACTION n° 03 : Soutien aux industries techniques
 ACTION n° 04 : Fonction support
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 712 Industries audiovisuelles 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1688,7 +1637,6 @@ Sur un marché des industries de programmes audiovisuels atomisé et en constant
 Le chiffre d’affaires à l’exportation des industries françaises de programmes en 2008, fourni par l’association TVFI, ne sera disponible qu’à l’été 2009.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Industries audiovisuelles Programme n° 712 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 2 : Enrichir l’offre de programmes et soutenir l’innovation audiovisuelle
 
@@ -1731,7 +1679,6 @@ Les données de l’indicateur n° 2.1, qui reposent sur l’examen des liens ca
 En ce qui concerne le volume de production aidée par genre, il ressort que sur les 4 159 heures de programmes aidées en 2008 (contre 3 678 heures en 2007 et 4 058 heures en 2006), 22,2 % (923 heures) ont concerné les programmes de fiction, ce qui est légèrement supérieur aux objectifs du PAP, et 6,9 % (289 heures) les programmes d’animation, ce qui, bien que légèrement inférieur aux objectifs en valeur, est proche du nombre d’heures aidées en 2007 (294 heures).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 712 Industries audiovisuelles 61 -->
 
 ### OBJECTIF n° 3 : Favoriser l’attractivité du territoire national
 
@@ -1760,7 +1707,6 @@ D’autre part, le CNC a mis en place depuis 2004, dans le cadre de sa politique
 Pour le secteur audiovisuel, la part du nombre de jours de tournage de fictions en France (91,7 %) est supérieure de près de deux points aux prévisions du PAP. L’indicateur confirme l’effet positif du crédit d’impôt audiovisuel sur la localisation en France des tournages.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1787,7 +1733,6 @@ Pour le secteur audiovisuel, la part du nombre de jours de tournage de fictions 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 63 -->
 
 <!-- tableau id=p063-t174 pages=63 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1811,7 +1756,6 @@ Pour le secteur audiovisuel, la part du nombre de jours de tournage de fictions 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1853,7 +1797,6 @@ Ce soutien généré s’élève à 171,38 millions € pour 2008, pour une mobi
 2 / Les aides sélectives à la production et à la création, attribuées au cas par cas sur avis de commissions composées de professionnels du secteur s’adressent principalement aux producteurs qui ne bénéficient pas du soutien automatique, et sont destinées à soutenir des projets d’œuvres de fiction, d’animation, de documentaire et de magazine. Des aides spécifiques sont également attribuées dans le cadre d’accords de coproduction franco-canadiens, ainsi que pour soutenir la retransmission de programmes de spectacle vivant, les pilotes d’animation et les vidéo-musiques.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 65 -->
 
 En 2008, le montant de ces aides sélectives s’élève à 65,88 millions €, supérieur à la prévision en LFI (40,8 M€). Il faut noter en effet que les « subventions de réinvestissement complémentaire », attribuées aux entreprises qui ont épuisé leur soutien automatique et qui peuvent ainsi bénéficier d’avances sur le soutien automatique dont elles disposeront les années suivantes sont également financées par le remboursement des avances accordées lors des exercices précédents. Cette ressource (14,5 M€ en 2008) vient compléter la dotation financée par les taxes et permet de doubler le niveau de cette aide très importante pour le secteur.
 
@@ -1893,7 +1836,6 @@ En 2008, le montant de ces aides sélectives s’élève à 65,88 millions €, 
 Est présentée ci-dessus la consommation des crédits au titre du compte d’affectation spéciale, représentant les subventions attribuées au Centre National de la Cinématographie au titre de l’exercice 2008.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Est présentée ci-dessous la consommation des crédits au titre du budget propre du CNC en tant qu’opérateur principal. Dans ce cas, cette consommation retrace le niveau des aides réellement attribuées par l’opérateur au titre de son activité en 2008. Les écarts constatés entre le montant de consommation sur le compte d’affectation spéciale et le niveau des soutiens attribués par le CNC, sont liés au rythme de réinvestissement du soutien automatique généré, au rythme d’attribution des aides sélectives, et aux délais de paiement de ces aides.
 
@@ -1933,7 +1875,6 @@ Est présentée ci-dessus la consommation des crédits au titre du compte d’af
 Est présentée ci-dessous la consommation des crédits au titre du budget propre du CNC en tant qu’opérateur principal. Dans ce cas, cette consommation retrace le niveau des aides réellement attribuées par l’opérateur au titre de son activité en 2008. Les écarts constatés entre le montant de consommation sur le compte d’affectation spéciale et le niveau des soutiens attribués par le CNC, sont liés au rythme de réinvestissement du soutien automatique généré, au rythme d’attribution des aides sélectives, et aux délais de paiement de ces aides.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 67 -->
 
 <!-- tableau id=p067-t113 pages=67 -->
 | Catégorie | Engagements › Prévision LFI | Engagements › Consommation | Mandatements › Prévision LFI | Mandatements › Consommation |
@@ -1971,7 +1912,6 @@ En 2008, la subvention de fonctionnement auparavant versée par le ministère de
 # PROGRAMME 713
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2008 Soutien à l’expression radiophonique locale Programme n° 713 69 -->
 
 ### PROGRAMME 713
 
@@ -1988,7 +1928,6 @@ En 2008, la subvention de fonctionnement auparavant versée par le ministère de
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Soutien à l’expression radiophonique locale Programme n° 713 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2021,14 +1960,12 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 ### INDICATEUR 1.2 Part des subventions sélectives au sein du Fonds de soutien à l’expression radiophonique
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 713 Soutien à l’expression radiophonique locale 71 -->
 
 ### OBJECTIF 2 Diversifier les ressources des radios locales associatives
 
 ### INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Soutien à l’expression radiophonique locale Programme n° 713 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2067,7 +2004,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2008 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 713 73 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2098,7 +2034,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Soutien à l’expression radiophonique locale Programme n° 713 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p074-t236 pages=74 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2118,7 +2053,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 (*) y.c. FDC et ADP
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2008 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 713 75 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2139,7 +2073,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Soutien à l’expression radiophonique locale Programme n° 713 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2160,7 +2093,6 @@ Action n°01 (99,94%)
 Action n°02 (0,06%)
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 713 Soutien à l’expression radiophonique locale 77 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2185,7 +2117,6 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 ACTION n° 02 : Fonction support
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Soutien à l’expression radiophonique locale Programme n° 713 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2224,7 +2155,6 @@ Le soutien aux radios associatives tel que prévu à l’article 80 de la loi du
 A l’issue de la première année d’application de la réforme en 2007, une augmentation importante du nombre de bénéficiaires de la subvention sélective à l’action radiophonique a été constatée (+ 86 radios en 2007 par rapport à 2006) par rapport au système de majoration antérieure. Cette tendance s’est maintenue en 2008 (+ 5 radios bénéficiaires par rapport à 2007). Cette augmentation est notamment due à l’introduction de nouveaux critères d’attribution de la subvention sélective (notamment le critère de la part de programmes produits par la radio). Cette augmentation du nombre de bénéficiaires a conduit mécaniquement à l’augmentation de l’indicateur 1.1 en 2008 et l’a porté au-delà de la cible 2010 : 80.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 713 Soutien à l’expression radiophonique locale 79 -->
 
 La part du budget du FSER consacrée aux subventions sélectives traduit le caractère incitatif du dispositif, étant souligné que cette part doit rester limitée, sauf à remettre en cause le principe posé par la loi de 86 de soutien automatique aux radios.
 
@@ -2247,7 +2177,6 @@ Précisions méthodologiques : l’indicateur est calculé en rapportant le mont
 La part moyenne des ressources propres des radios dans les produits d’exploitation permet de prendre la mesure de l’importance de l’aide versée aux radios associatives. Il tend à circonscrire le niveau de subvention publique et à mesurer les efforts effectués par les radios pour diversifier leurs ressources.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2270,7 +2199,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 713 Soutien à l’expression radiophonique locale 81 -->
 
 <!-- tableau id=p081-t174 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2294,7 +2222,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2337,7 +2264,6 @@ Au titre de l’année 2008, le montant des engagements de subventions du FSER e
 - 0,57 M€ au titre de la subvention d’installation (en faveur de 36 radios), contre 0,36 M€ en 2007 ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 713 Soutien à l’expression radiophonique locale 83 -->
 
 - 0,42 M€ au titre de la subvention d’équipement, contre 0,42 M€ en 2007 ;
 

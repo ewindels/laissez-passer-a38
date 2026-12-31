@@ -71,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ANNEXES .................................................................................................................................. 51
 
@@ -94,7 +93,6 @@ Le « Rendez-vous salarial 2023 » annoncé en milieu d’année a représenté 
 [^1]: 1 Les crédits ouverts incluent les reports, les fonds de concours, les virements et transferts.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Un ralentissement des réductions d’emplois mais des retards dans les recrutements
 
@@ -210,7 +208,6 @@ Source : Cour des comptes
 [^2]: 2 0 000
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : dépenses de la mission par titre – exécution 2023 (%, CP)
 
@@ -245,7 +242,6 @@ Mettant un terme à une décennie de baisses, les crédits ouverts en loi de fin
 Source : secrétariat général (SG) du MESFIN
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 À l’échelle de la mission, les crédits de paiement ouverts en dépenses de personnel (8,54 Md€) augmentent par rapport à ceux ouverts en 2022 (+213 M€ soit +2,6 %). Les autres dépenses hors titre 2 prévues en loi de finances augmentent de + 329 M€ (+ 20 %) par rapport à la LFI 2022, portées par la hausse des crédits de fonctionnement de 20 % (+ 277 M€).
 
@@ -284,7 +280,6 @@ Les reports de crédits pour 2024, s’élèvent à 322 M€ en AE et 120 M€ e
 [^3]: 3 Ces arrêtés organisent l’attribution aux différents programmes budgétaires des crédits de la mission Crédits non répartis.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ils portent majoritairement sur des crédits dits « généraux » liés à des projets immobiliers et informatiques décalés.
 
@@ -365,7 +360,6 @@ Source : SG MESFIN
 Grâce aux économies dégagées par des schémas d’emplois sous-exécutés, les programmes 156 et 218 ont pu autofinancer les mesures salariales générales annoncées en juin
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 \2023. Ils ont même contribué à leur financement sur le programme 302 dans le cadre de l’auto‑assurance ministérielle. En sens inverse, le programme 302 avait transféré en LFI au programme 156 une partie de sa masse salariale pour accompagner le transfert de missions fiscales à la DGFIP. Toutefois les crédits n’ont pas été consommés car les agents des douanes concernés n’ont pas tous rejoint la DGFiP.
 
@@ -430,7 +424,6 @@ Par rapport à la prévision en LFI, les flux de sortie observés sur la mission
 [^4]: 4 Arrêté du 22 décembre 2020 modifiant l'arrêté du 26 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de l'économie et des finances.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les impacts du projet GMBI sur les effectifs
 
@@ -522,7 +515,6 @@ Malgré le rebasage important réalisé, l’exécution en crédits de paiement 
 [^5]: 5 En 2022 elles avaient été supérieures à la programmation initiale (+ 121,1 M€, soit + 8,6 %) sur les trois programmes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En revanche, les engagements réalisés sont inférieurs aux autorisations ouvertes en LFI, avec un écart de 112,89 M€ (-5,7 %). L’écart en AE provient essentiellement de la DGFiP (P156) au titre de l’immobilier : 367,90 M€ au lieu de 565,63 M€ ouverts (- 197,73 M€), du fait d’une modification des contrats sur les fluides avec un renouvellement des marchés sur deux ans, au lieu de quatre ans précédemment. Il en résulte une sous-consommation globale des AE sur l’immobilier (-27 %), et une surconsommation des briques informatique, métier et autres (respectivement + 1 %, + 9 %, + 16 %).
 
@@ -599,7 +591,6 @@ En 2023, la sous-consommation des crédits de paiement par rapport à la LFI ré
 En revanche, la sous-consommation en autorisations d’engagement est très marquée en 2023, avec 247 M€ engagés pour 330 M€ ouverts, soit une sous-consommation de 83 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Cet écart s’explique par une sous-consommation très importante sur le programme 218 : 34,41 M€ engagés pour 151,47 M€ ouverts (- 117,06 M€), lié à la suspension pour arbitrages du projet immobilier Vincent Auriol (119,60 M€ en AE, 18,88 M€ en CP).
 
@@ -662,7 +653,6 @@ Les restes à payer, qui résultent des engagements non couverts par des paiemen
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Ces évolutions des charges à payer et des restes à payer correspondent à des dépenses repoussées sur les exercices 2024 et suivants (v. supra), dont une partie seulement pourra être financée par le report des crédits correspondants. En dépit de la forte proportion des dépenses informatiques et immobilières dont le rythme d’engagement est souvent pluriannuel, la croissance régulière des restes à payer pour les programmes 156 et 302 et leur part importante pour le programme 218, doit conduire les responsables de programme à une vigilance accrue, puisqu’elle conduit à rigidifier la dépense pour les prochains exercices budgétaires.
 
@@ -719,7 +709,6 @@ En 2022, tous les titres de dépenses avaient été sur-exécutés par rapport �
 [^6]: 6 À l’exception toutefois du titre 6 dépenses d’intervention, avec 1,25 M€ exécutés pour 0,42 M€ en LFI 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La baisse du plafond d’emplois autorisé de la DGFiP se poursuit en 2023 (‑1 422 ETPT), mais de façon moins marquée qu’au cours des six années précédentes puisque de 2016 à 2022, la réduction globale du plafond a été de 12 255 ETPT, soit - 2 037,5 ETPT par an en moyenne.
 
@@ -768,7 +757,6 @@ La création des nouveaux services relocalisés est donc réalisée à 88 % fin 
 [^8]: 8 Ces chiffres prennent en compte la onzième vague de labellisation de 159 France Services intervenue le 1er décembre 2022. 9 Les nouveaux services sont notamment : 18 services d’appui à la publicité foncière (SAPF), avec un pôle national de soutien rattaché à l’un des SAPF, le service national de l’enregistrement pour certaines formalités, la création d’un pôle national de TVA du commerce en ligne, du service national du quitus, du pôle nationale de soutien au réseau de la fiscalité des entreprises, du pôle national de soutien aux actions lourdes de recouvrement fiscal, de 18 antennes du services des impôts des entreprises (SIE), de 10 centres de contact des professionnels, de 5 centres de contact des particuliers, d’un centre de contact des amendes, de 6 pôles nationaux de contrôle à distance des particuliers, du renforcement de trois services liaison rémunération et de la création d’un nouveau service liaison rémunération, de la création de quatre centres de gestion des retraites et d’un centre de services des retraites, d’un centre de service bancaires avec le Caisse des dépôts, d’un centre de qualité des données.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les moyens nécessaires à la transformation territoriale de la DGFiP pour la période 2019-2023 étaient formalisées dans le COM, notamment les investissements immobiliers, un plan d’équipement pour les agents nomades, une adaptation des systèmes d’information et près de 120 M€ sur trois ans dédiés à l’accompagnement des agents et à la formation.
 
@@ -813,7 +801,6 @@ Enfin les projets Pilat (transformation du système d’information de la chaîn
 Le tableau de suivi des grands projets de la DGFiP pour 2023 fait apparaître une dérive des coûts autant que des délais. L’actualisation n’étant pas encore disponible pour les projets Pilat et ROC-SP, les dernières références de coût et de durée validées par la DINUM sont reconduites à titre conservatoire. Sous cette réserve méthodologique, le coût complet actualisé des dix projets passe ainsi de 419,4 M€ à 579,3 M€ (+ 38,1 %), tandis que la durée totale passe de 639 à 817 mois cumulés (+ 27,9 %), par rapport aux dernières références validées par la DINUM.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t146 pages=34 -->
 - **Titre** : Tableau n° 10 :  évolution des coûts et délais des principaux projets informatiques de la DGFiP12
@@ -866,7 +853,6 @@ Le 16 mars 2020, la DGFiP a signé avec la direction du budget et le secrétaria
 [^15]: 15 Qualité et proximité des services, Transformation numérique, Qualité de vie au travail et motivation, Moderniser, simplifier la gestion fiscale, Relation de confiance et lutte contre la fraude, Fonction comptable et conseil aux décideurs. 16 Inspection générale des finances, Bilan du contrat d'objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, septembre 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 la DGFiP a réalisé 80 % des chantiers du contrat et 72 % de ses indicateurs sont atteints ou en bonne voie de l’être - bien que l’ambition de certaines cibles demeure limitée. La conclusion d’un nouveau contrat pour une période de cinq ans était recommandée.
 
@@ -917,7 +903,6 @@ Conformément à la recommandation de la Cour, les indicateurs de performance du
 Dans une logique de rationalisation, la DGDDI et la DGFiP sont engagées depuis 2019 dans une démarche d’unification du recouvrement fiscal qui se traduit par le transfert du recouvrement d’un grand nombre taxes jusque-là collectées par la douane. Pour lui permettre de faire face à ces nouvelles missions, des emplois de la DGDDI sont progressivement transférés à la DGFiP. Initialement évalués sur la base d’un transfert intégral de compétences, les effectifs en charge de ces missions à la DGDDI et les besoins de la DGFiP ont été ajustés suite à la révision, en 2022, du périmètre et du calendrier de certains transferts.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les effectifs identifiés au sein de la DGDDI se sont élevés à 494 ETP. Les besoins de la DGFiP ont été revus à 392 ETP du fait de la réduction des besoins sur la gestion des amendes et sur les contrôles fiscaux en matière de TICPE. Les transferts budgétaires doivent désormais porter sur un total de 443 ETP, répartis jusqu’en 2026. Au titre de 2023, le PLF 2023 intégrait un transfert vers la DGFIP de 35 ETP et de crédits de titre 2 de 2,1 M€.
 
@@ -997,7 +982,6 @@ Source : Cour des comptes
 Les dépenses pour 2023 au titre du nouveau protocole s’élèvent à 25,1 M€ en AE soit un montant équivalent à l’enveloppe du contrat (25,3 M€) et un montant de 18,8 M€ en CP. Des incertitudes pèsent sur l’aide au chiffre d’affaires puisque c’est seulement en 2024 que les chiffres d’affaires 2023 sont déclarés.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t138 pages=40 -->
 - **Titre** : Tableau n° 12 :  aides en faveur des buralistes (Me)
@@ -1073,7 +1057,6 @@ Enfin, les Douanes disposent de cinq hélicoptères, tous acquis en 2007, dont l
 Le plan de renouvellement du parc pourra utilement s’inspirer de cette expérience afin d’ajuster la flotte au plus près des besoins.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### III - Programme n° 218 – Conduite et pilotage des politiques économiques et financières
 
@@ -1132,7 +1115,6 @@ En 2023, trois grands chantiers étaient pilotés par l’Agence pour l’inform
 Les travaux réalisés depuis le démarrage du projet de migration de Chorus en septembre 2022 ont permis de sécuriser la date d’ouverture aux utilisateurs de la nouvelle version S/4 Hana de Chorus en mai 2024. La formation des utilisateurs à cette nouvelle version pourra commencer en février 2024. Chorus sera fermé deux semaines début mai 2024 et réouvert dans la nouvelle solution. L’échéance de mise en production en mai 2024 est donc confirmée à ce jour, dans le respect du calendrier défini et il n’a pas été identifié de risque de dépassement sur l’enveloppe globale du projet19 à ce stade.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Le projet de Transformation numérique de la commande publique (TNCP)
 
@@ -1179,7 +1161,6 @@ La seconde dépense fiscale (DF n° 710109 « Exclusion de la base d’impositio
 [^20]: 20 Article 199 quater B du code général des impôts. 21 La DGFiP note une augmentation du nombre de foyers fiscaux bénéficiaires : 245 402 entreprises en 2023, contre 186 142 en 2019. 22 La DF n° 730225 Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés, a été modifiée en DF n° 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion en 2020.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le coût estimé à 95 M€ jusqu’au PLF 2023 a brusquement été revu à 25 M€ pour 2022 sans explication ni modification législative. La Cour demandait l’an dernier une fiabilisation du mode de calcul. La forte révision en 2023 de son coût devra être expliquée dans les documents budgétaires.
 
@@ -1270,7 +1251,6 @@ Source : Cour des comptes
 ## Annexes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1292,7 +1272,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t096 pages=54 -->
 |  |  | économiques et financiers et sont budgétés en titre 5. Cependant, les dépenses réalisées sur le fonds l’ont été principalement en titre 3, l’amorçage des projets informatiques se traduisant essentiellement par la réalisation de prestations intellectuelles d’assistance à maîtrise d’ouvrage ou de maîtrise d’œuvre imputées en titre 3. Il en va de même pour d’autres du Service chargé du numérique du Secrétariat général. Le responsable du P218 poursuivra ses efforts auprès des services du Secrétariat général afin d’améliorer la budgétisation de ces dépenses. Concernant le programme 302, il convient de souligner la fiabilisation en LFI 2023 de la budgétisation des dépenses de fonctionnement et d'investissement de la douane dans le domaine informatique. En effet, en 2023, l'écart entre les prévisions de dépenses informatiques du PAP 2023 et l'exécution s'est significativement réduit par rapport à 2022, tant sur le fonctionnement que sur l''investissement. |  |  |

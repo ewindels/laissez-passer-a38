@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Santé
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -109,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Le Gouvernement mène une politique globale de santé dont les objectifs sont de développer la politique de prévention, d’assurer la sécurité sanitaire et d’organiser une offre de soins de qualité de façon égale et adaptée entre nos concitoyens et entre les territoires. Si les résultats obtenus par la France dans le domaine sanitaire la placent dans le peloton de tête des pays développés, ils masquent cependant d’importantes disparités tant sociales que territoriales. Le système de santé doit aussi faire face aux mutations que représentent l’augmentation des maladies chroniques, le vieillissement de la population, l’évolution des attentes des patients et les progrès scientifiques. Le Gouvernement est déterminé, dans le cadre de la stratégie nationale de santé, à mobiliser tous les acteurs pour réduire ces inégalités et sauvegarder le système de prise en charge solidaire, sur la base d’une vision coordonnée du système de santé et dans le cadre d’une logique de parcours intégrant la question des déterminants de santé. La mission « Santé » se compose de deux programmes placés sous l’autorité de la ministre des affaires sociales et de la santé. Il s’agit d’une part du programme 204, relatif à la prévention, à la sécurité sanitaire et à l’offre de soins, sous la responsabilité du directeur général de la santé ; d’autre part du programme 183, qui traite de la protection maladie, sous la responsabilité du directeur de la sécurité sociale. Le programme 204 « Prévention, sécurité sanitaire et offre de soins » contribue à réduire les inégalités sociales et territoriales de santé, avec la mise en place de plans et de programmes de santé pilotés au niveau national par la direction générale de la santé (DGS) et la direction générale de l’offre de soins (DGOS). Un réseau d’opérateurs, parmi lesquels figurent les agences sanitaires, apporte son concours à la réalisation des objectifs de santé publique ; c’est à ce titre que le programme 204 leur verse une subvention pour charges de service public. Au niveau régional, les 26 agences régionales de santé (ARS) assurent le pilotage global des dépenses médico-sociales et de santé. Elles ont été créées par la loi n°2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients à la santé et aux territoires (HPST) et ont pour finalité d’améliorer l’organisation sanitaire du pays. Chaque agence a élaboré un projet régional de santé (PRS) en tenant compte des priorités nationales et des objectifs fixés par son contrat pluriannuel d’objectifs et de moyens (CPOM). Le programme 204 contribue aussi au financement de la politique de sécurité sanitaire puisqu’il garantit une réponse adaptée face aux évènements sanitaires de grande ampleur. Enfin, de par sa mission en matière d’organisation de l’offre de soins, le programme 204 contribue au financement de l’organisation des formations médicales. Le programme 183 « Protection maladie » vise à financer l’accès aux soins des publics les plus défavorisés grâce à l’aide médicale de l’État (AME) et à permettre l’indemnisation des victimes de l’amiante grâce au Fonds d’indemnisation des victimes de l’amiante (FIVA).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2014
 
@@ -157,7 +153,6 @@ L’autorisation de dépense sollicitée prend aussi en compte l’effort équil
 Par rapport à 2013, les dispositifs relevant de la mission « Santé » sont relativement stables pour 2014, permettant ainsi à l’ensemble des acteurs d’approfondir l’efficience de leurs pratiques et la performance de leurs activités. S’agissant de la prévention, de la sécurité sanitaire et de l’offre de soins Du point de vue de l’architecture budgétaire, le programme 204 ne connaît pas de changement lié à la mise en œuvre des missions qui lui sont rattachées ; cette stabilité fait suite à des modifications importantes lors des exercices précédents, notamment liés à la création des ARS en 2010 ou à la réforme relative au renforcement du système de la sécurité sanitaire du médicament et des autres produits de santé en 2012. Cette dernière réforme a abouti à la transformation de l’agence française de sécurité sanitaire des produits de santé (AFSSAPS) en agence nationale de la sécurité du médicament et des produits de santé (ANSM) au 1er mai 2012. Le financement de l’ANSM est désormais assuré par le versement d’une subvention pour charges de service public, rendant l’opérateur indépendant de l’industrie pharmaceutique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 En 2014, les tutelles vont accentuer avec chacun des opérateurs le travail visant à améliorer leur pilotage, dans le respect des missions d’intérêt général qui leur sont confiées, et de façon à ce qu’ils participent pleinement aux efforts requis, dans le cadre de la programmation pluriannuelle des finances publiques pour 2013–2015. S’agissant de la protection maladie L’année 2014 sera marquée par la poursuite de la mise en œuvre de la réforme de la tarification des séjours hospitaliers des patients bénéficiaires de l’AME ; cette réforme prévoit la convergence progressive des modalités de facturation, vers celles aujourd’hui en vigueur pour les assurés sociaux. Le nouveau mode de facturation des séjours en médecine, chirurgie et obstétrique a été généralisé en 2013 ; pour 2014, dans le cadre de la convergence tarifaire, les coefficients de majoration des tarifs liés à l’activité (tarification dite « T2A »), justifiés par les spécificités liées aux bénéficiaires de l’AME, seront diminués. Cette évolution entrainera une diminution de 25 M€ sur la dépense tendancielle de l’AME de droit commun, qui permettra de contenir en partie l'augmentation en volume de la dépense. La loi de financement de la sécurité sociale pour 2013 (loi n° 2012-1404 du 17 décembre 2012) modifie l'article L. 862-3 du code de la sécurité sociale, de façon à ce que le fonds CMU soit financé de manière pérenne par des taxes affectées ; une subvention de l'État pour assurer le financement de ce fonds n’a donc plus lieu d’être. En conséquence, l’action 01 « Aide à l’accès à la protection maladie complémentaire » du programme 183 « Protection maladie » est supprimée en projet de loi de finances pour 2014.
 
@@ -186,7 +181,6 @@ L’une des grandes priorités de la mission est d’améliorer l’état de san
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 11 -->
 
 <!-- tableau id=p011-t148 pages=11 -->
 - **Titre** : Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
@@ -197,7 +191,6 @@ L’une des grandes priorités de la mission est d’améliorer l’état de san
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -222,7 +215,6 @@ L’une des grandes priorités de la mission est d’améliorer l’état de san
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Santé 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -241,7 +233,6 @@ L’une des grandes priorités de la mission est d’améliorer l’état de san
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 204 -->
 
 # Prévention, sécurité sanitaire et offre de soins
 
@@ -261,7 +252,6 @@ L’une des grandes priorités de la mission est d’améliorer l’état de san
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -288,7 +278,6 @@ Comme les ARS, les agences sanitaires sont des rouages essentiels du système de
 - Pareillement, les travaux relatifs aux renouvellements des COP de l’INPES (Institut national de prévention et d’éducation sanitaire) et de l’INCa (Institut national du cancer) seront initiés. Enfin les dispositions relatives à la prévention des conflits d’intérêts et à la déontologie de l’expertise seront mises en oeuvre.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 17 -->
 
 ### 2. Déploiement des politiques et des plans de santé publique fondés sur la recherche et les connaissances scientifiques disponibles Recherche scientifique
 
@@ -307,7 +296,6 @@ Dans l’attente de ces réformes structurelles, la continuité des actions sera
 - Dans le cadre de la lutte anti-vectorielle, un travail sur la définition et la mise en œuvre de mesures de surveillance épidémiologique et entomologique contre les moustiques vecteurs en métropole sera entamé.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ### Dans le champ des maladies chroniques et de la qualité de vie des malades (action 14)
 
@@ -340,7 +328,6 @@ Le programme 204 soutient le déploiement de la politique de sécurité sanitair
 Pareillement, la direction générale de l’offre de soins participe à la mise en œuvre d’une politique d’offre de soins de qualité, suffisante et répartie de manière à être accessible aux usagers, dans le respect des objectifs de dépense d’assurance maladie. La mise en œuvre de cette politique se traduit, notamment, par le financement de formations extrahospitalières des futurs médecins, pivots de la médecine ambulatoire de premier recours. De surcroit, l’action 19 contribue au fonctionnement des opérateurs et établissements participant à la performance du système de soins et au renforcement de sa qualité (ATIH (Agence technique de l’information sur l’hospitalisation), CNG (Centre national de gestion), HAS (Haute autorité de santé), ASIP (Agence des systèmes d’information partagée de santé) santé).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 19 -->
 
 <!-- tableau id=p019-t150 pages=19 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -371,7 +358,6 @@ Pareillement, la direction générale de l’offre de soins participe à la mise
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -395,7 +381,6 @@ Précisions méthodologiques
 La participation des représentants d’usagers est mesurée par la présence effective de ces derniers dans les instances de santé. Taux de participation dans les instances au niveau national L’indicateur prend en compte l’ensemble des instances de santé publique et hospitalières de niveau national. En 2013, le taux de participation concerne 35 instances nationales recensées, sous réserve du fonctionnement desdites instances. Taux de participation dans les instances au niveau régional L’indicateur prend en compte notamment la participation des usagers au sein des instances contribuant à la politique de santé publique. Cette participation des usagers aux conférences régionales de la santé et de l’autonomie ainsi qu’aux conférences de territoire est un des objectifs figurant dans le cahier des charges du rapport sur les droits des usagers (arrêté du 5 avril 2012). Source des données : ARS et DGS
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 21 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -420,7 +405,6 @@ Sur les thématiques liées au dépistage du cancer du sein et au diagnostic du 
 Le choix du sous-indicateur « Proportion de découvertes de séropositivité à un stade SIDA dans les DOM » correspond à une véritable préoccupation de santé publique : c’est, en effet, dans les départements français d’outre-mer que la prévalence de proportion de découvertes de séropositivité diagnostiquées à un stade SIDA est la plus élevée.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Par ailleurs, un plan « VIH/Sida et IST 2010-2014 » en direction des populations d’outre-mer a été élaboré. Il est complémentaire du plan national et vient confirmer les actions régionales déjà mises en place par les plans régionaux ou locaux. Enfin, l’un des objectifs de ce plan est de réduire de 50% le diagnostic à un stade SIDA. Concernant le dépistage du cancer du sein, une saisine de la Haute Autorité de Santé (HAS) a été effectuée par la DGS afin d’analyser la stratégie à adopter vis-à-vis du dépistage individuel (DI) qui existe en parallèle du dépistage organisé (DO) et représente plus de 20% dans certains départements urbanisés ayant une offre de soins importante. La HAS a rendu son rapport fin 2011. La Haute Autorité recommande aux pouvoirs publics de maintenir le cap du dépistage organisé tout en le renforçant et en créant les conditions permettant, aux femmes de s’orienter vers le dépistage organisé. Elle propose plusieurs pistes d’actions :
 
@@ -454,7 +438,6 @@ La déclaration obligatoire de l’infection par le VIH comporte une information
 La baisse continue de cette proportion ne pourra que ralentir à moyen ou long terme, car il existe certainement un taux incompressible en dessous duquel il sera difficile de descendre malgré le développement des stratégies de facilitation du recours au dépistage. Cela reste néanmoins un bon indicateur quant au maintien et à l’efficacité du dispositif de prévention. La nouvelle stratégie portée par le plan « VIH/Sida et IST 2010-2014 » vise  à élargir le dépistage à la population générale et à le répéter dans les populations exposées. Dans l’année qui a suivi la publication du plan, il a été constaté une augmentation modérée de l’activité de dépistage (+4 % en 2011 par rapport à 2010), ce qui n’avait pas été observé depuis plusieurs années. Il est cependant encore trop tôt pour observer un impact sur l’augmentation du nombre de découvertes de séropositivité à un stade asymptomatique ou sur la baisse du nombre de découvertes à un stade tardif.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 23 -->
 
 Par ailleurs, les tests rapides d’orientation diagnostique (TROD) qui permettent d’atteindre des populations qui échappaient au dépistage ont été mis en place de manière opérationnelle fin 2011. La montée en charge a été opérée en 2012 avec 32 000 TROD réalisés dont près de 200 tests positifs confirmés. Ces actions ciblées vont être renforcées en 2013 par le lancement d’une expérimentation de semaine de dépistage par les TROD dans quatre régions (dont un DOM) afin d’améliorer encore plus le dépistage et la prévention des populations les plus exposées (hommes ayant des relations sexuelles avec les hommes et femmes migrantes). La prévision actualisée 2013, qui prolonge la tendance à la baisse est fondée sur :
 
@@ -490,7 +473,6 @@ Précisions méthodologiques
 Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans Le taux indique le nombre de femmes de 50 à 74 ans dépistées dans le cadre du programme de dépistage organisé rapporté au nombre total de femmes de cette tranche d’âge de la base INSEE. L’indicateur ne mesure pas les dépistages réalisés à titre individuel.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Écart type à la moyenne des régions Dans le cadre du taux de participation des régions au dépistage organisé du cancer du sein, l’écart type des taux de participation régionaux permet une illustration de la dispersion des taux de participation régionaux autour de la moyenne. Ainsi, plus la valeur de l’écart type est faible, plus les taux de participation régionaux sont regroupés autour de la moyenne. L'écart type est une quantité réelle positive. Il s’exprime dans les mêmes valeurs que l’unité de la moyenne qui est ici un pourcentage. Source des données : Institut national de la statistique et des études économiques (INSEE) pour le dénominateur, les structures départementales de gestion du dépistage organisé pour le numérateur, l’Institut de veille sanitaire (InVS) pour la synthèse des données et la validation de l’indicateur.
 
@@ -519,7 +501,6 @@ Les volumes d’alcool sont calculés à partir des recettes fiscales sur les al
 Depuis les années 60, cette consommation a largement diminué, mais une relative stabilisation peut être observée ces dernières années. La diminution de -0,2 litre par an a été calculée sur la base de la réduction moyenne annuelle sur la période 2000-2012.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 25 -->
 
 L’évolution de la consommation d’alcool dépend fortement de l’ensemble des mesures prises pour lutter contre les dommages liés à l’alcool, notamment les campagnes de prévention. Il en va ainsi des mesures de renforcement de l’encadrement de l’offre de boissons alcooliques prévues par la loi Hôpital, patients, santé, territoire du 21 juillet 2009.
 
@@ -554,7 +535,6 @@ Précisions méthodologiques
 L’indicateur est renseigné sur la base d’une enquête réalisée via internet auprès d’un échantillon représentatif de la population générale (quotas appliqués aux variables suivantes : sexe, âge, profession et catégorie sociale (CSP) de la personne de référence après stratification par région et catégorie d’agglomération). Un échantillon représentatif de 2 000 personnes âgées de 15 ans et plus a été interrogé entre le 29 mai 2013 et le 11 juin 2013. Cette étude considérait la reconnaissance d’au moins un des spots TV et/ou radio consacrés à la Fabrique à menus. Source des données : INPES
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -587,7 +567,6 @@ Précisions méthodologiques
 L’indicateur représente le nombre d’unités de distribution d’eau alimentant en eau potable plus de 5 000 habitants présentant de manière récurrente (c’est-à-dire plus de 30 jours par an) des dépassements des limites de qualité sur le nombre total d’unités de distribution d’eau alimentant en eau potable plus de 5 000 habitants. La notion d’unité de distribution (UDI) désigne le réseau ou la partie du réseau physique de distribution qui délivre une eau de qualité homogène et alimente habitations et immeubles. Tous les abonnés raccordés au réseau public d’eau potable sont ainsi associés à une UDI. Les données concernent environ 75 % de la population desservie par les 2 377 UDI alimentant plus de 5 000 habitants (soit environ 9 % du nombre total des UDI). La France compte, en effet, plus de 27 700 unités de distribution d’eau potable. L'enjeu du suivi de cet indicateur est donc important afin de maitriser et limiter les dépassements de la limite de qualité de l’eau distribuée et ainsi réduire l’exposition humaine à des composés qui, lorsqu’ils sont présents dans l’eau, sont susceptibles de générer des effets immédiats ou à plus long terme sur la santé du consommateur. Les chiffres du réalisé sont disponibles lorsque les chiffres des indicateurs CPOM ont été transmis. Sources des données : données des CPOM des 26 ARS ; base nationale de données SISE-Eaux d’alimentation
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -614,7 +593,6 @@ Les logements et locaux visés sont ceux faisant l'objet d'une procédure d’in
 L’augmentation annuelle est estimée à 8 %, compte-tenu de l’ampleur du parc de logements indignes à traiter en France (600 000 logements) et de la priorité gouvernementale donnée à cette politique. La cible d’augmentation a toutefois été révisée à la baisse entre 2012 et 2015. En effet, certaines régions atteignent un plafond d’activités difficilement améliorable alors que d’autres investissent le champ partenarial pour renforcer leur capacité d’intervention en termes d’évaluation sanitaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 5 : Améliorer le système de défense sanitaire en vue de faire face aux menaces
 
@@ -671,7 +649,6 @@ Au-delà de l’actualisation annuelle des plans canicule et chikungunya/dengue,
 - le plan variole.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 29 -->
 
 Considérant que l’année 2013 marque la finalisation des travaux de révision des guides de distribution de produits de santé et d’élaboration des plans blancs élargis, que par ailleurs l’actualisation des autres dispositifs a été réalisée en 2012, la valeur de 100 % est ciblée dès 2014. OBJECTIF n° 6 : Améliorer l’accès à la greffe
 
@@ -700,7 +677,6 @@ Précisions méthodologiques
 Les données relatives au recensement des donneurs potentiels et à l'activité de prélèvement des donneurs décédés sont enregistrées dans la base de données nationale CRISTAL, gérée par l’Agence de la biomédecine. Cette base de données fait l’objet d’un suivi et d’un contrôle de qualité réguliers et permet de disposer d’une vision nationale en temps réel. L’indicateur correspond au ratio du nombre annuel de donneurs d’organes décédés en état de mort encéphalique et prélevés sur le nombre annuel de donneurs d’organes décédés en état de mort encéphalique à l’hôpital et recensés dans CRISTAL. Source des données : Agence de la biomédecine (ABM).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -721,7 +697,6 @@ L’Agence réaffirme son rôle de garant de la sécurité sanitaire des produit
 Dans un objectif de sécurité sanitaire renforcé, le conseil d’administration de l’Agence a par ailleurs approuvé un plan d’actions intégrant un programme de réévaluation du rapport bénéfice/risque des médicaments ainsi qu’un plan d’actions sur 4 classes de dispositifs médicaux à risque, qui constituent une priorité stratégique pour l’Agence.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 31 -->
 
 ### INDICATEUR 7.1 : Délai de traitement des autorisations de mise sur le marché (AMM)
 
@@ -757,7 +732,6 @@ L’agence réalise les développements statistiques nécessaires au perfectionn
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Précisions méthodologiques
 
@@ -802,7 +776,6 @@ Le but visé est de s'assurer, conformément à l’objectif précité du minist
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 33 -->
 
 Précisions méthodologiques
 
@@ -813,7 +786,6 @@ Il s’agit de mesurer via des enquêtes de population le taux d’externes ayan
 La cible fixée à 50 % constitue l’objectif recherché par le ministère chargé de la santé à travers sa politique d’incitation, à savoir orienter une proportion croissante d’étudiants en médecine vers la médecine générale de façon à proposer une offre de soins de premier recours de qualité sur le territoire national.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -837,7 +809,6 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 35 -->
 
 <!-- tableau id=p035-t254 pages=35 -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -857,7 +828,6 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -879,7 +849,6 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 37 -->
 
 <!-- tableau id=p037-t254 pages=37 -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -899,7 +868,6 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -916,7 +884,6 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 39 -->
 
 ### DÉPENSES FISCALES1
 
@@ -968,20 +935,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 39 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1003,7 +966,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p042-t170 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1036,7 +998,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1068,7 +1029,6 @@ Leur mise en œuvre se traduit dans la participation du ministère chargé de la
 Elle se traduit ainsi dans le soutien apporté aux programmes de l’Institut de recherche en santé publique (IReSP), ainsi qu’au développement et à l’accompagnement des grandes études en santé : suivi et accompagnement des cohortes financées dans le cadre des « Investissements d’Avenir », notamment des grandes cohortes en population générale ; renouvellement à intervalles réguliers de grandes études transversales (enquête nationale périnatale, enquête nationale nutrition santé, programme de biosurveillance (enquête ESTEBAN), enquête handicap, incapacités et dépendance, etc…).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p044-t149 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1117,7 +1077,6 @@ Ces dotations sont destinées à couvrir les charges de service public de ces op
 Les présentations détaillées de l’InVS et de l’EHESP figurent dans la partie « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 45 -->
 
 ### TRANSFERTS AUX MENAGES
 
@@ -1148,7 +1107,6 @@ Ces crédits mis en œuvre en administration centrale permettent de financer :
 - enfin le soutien aux sociétés savantes, à des manifestations scientifiques et à l’organisation de débats sociétaux sur les enjeux de la recherche pour la santé : l’association des épidémiologistes de langue française (ADELF), l’association pour le développement de l’épidémiologie de terrain (EPITER) et l’association épidémiologie et santé publique en ligne (ESPEL) afin de continuer à soutenir le développement de l’expertise épidémiologique nécessaire à l’élaboration et à la mise en œuvre des politiques de santé ; soutien à l’Université d’été francophone en santé publique organisée par l’Université de Franche Comté, et au Collège des internes de santé publique.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Actions juridiques et contentieuses : 1,5 M€ en AE et en CP
 
@@ -1192,7 +1150,6 @@ Les actions engagées visent à améliorer le système d’information périnata
 Elles visent aussi à développer la prévention dès la période préconceptionnelle, dans le but de réduire la survenue de handicaps évitables, ainsi que pour améliorer la santé maternelle et  la santé périnatale par une prise en charge précoce et adaptée des femmes enceintes et la définition d’actions spécifiques à mener en direction des femmes en situation de vulnérabilité,
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 47 -->
 
 Améliorer la santé de l’enfant
 
@@ -1234,7 +1191,6 @@ Cette dotation, complétée par une dotation de l’assurance maladie, est desti
 La présentation détaillée de l’INPES figure dans la partie « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1270,7 +1226,6 @@ Cette action s’inscrit dans une approche globale du risque infectieux. Elle co
 Dans le champ des maladies communautaires, elle se décline au travers de politiques de prévention, notamment par une politique vaccinale menée par l’État, mais aussi de dépistage et de prise en charge des maladies transmissibles, qu’il s’agisse par exemple de la grippe, de la méningite, de la rougeole, des infections sexuellement transmissibles (IST) dont le virus de l’immunodéficience humaine (VIH), des infections par les virus des hépatites ou de la tuberculose. Elle s’appuie également sur des mesures  visant à préserver l’efficacité des antibiotiques.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 49 -->
 
 L’action comporte également l’élaboration et la mise en application de la politique de lutte contre les infections à transmission vectorielle.
 
@@ -1301,7 +1256,6 @@ Le programme national de lutte contre la tuberculose (PNLT) définit un cadre op
 Un programme national d’amélioration de la politique vaccinale 2012-2017 a été lancé en 2012. Son élaboration s’est appuyée notamment sur les enseignements tirés des dernières campagnes de vaccination (grippe A, infection invasives à méningocoques en Seine-Maritime et dans la Somme). Il s’est traduit en 2013 par la publication d’un calendrier vaccinal simplifié, et se poursuit par des réflexions sur la participation des différentes professions de santé à la politique vaccinale et à l’acte de vaccination.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 La recentralisation des compétences en matière des vaccinations « obligatoires et recommandées » au vu du calendrier vaccinal en vigueur (diphtérie, tétanos, polio…) va se poursuivre.
 
@@ -1340,7 +1294,6 @@ Le plan d’alerte sur les antibiotiques 2011-2016 fixe un objectif chiffré de 
 Ces crédits serviront au fonctionnement du Comité national de suivi du plan national de lutte contre le VIH/Sida et les IST 2010-2014 et à celui du Conseil national du sida. Ils accompagneront l’organisation par le ministère chargé de la santé d’une journée nationale relative aux hépatites virales B et C et le soutien à différentes études, évaluations et recherches dans le domaine du VIH/IST et des hépatites virales B et C.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 51 -->
 
 ### Lutte anti-vectorielle : 0,63 M€ en AE et en CP
 
@@ -1379,7 +1332,6 @@ Ces crédits servent :
 Il importe de signaler que certaines actions du plan national VIH/IST 2010-2014 sont complémentaires de celles menées dans le cadre de la lutte contre les hépatites B et C. Les financements des actions VIH/IST et hépatites sont coordonnés car les opérateurs associatifs souvent les mêmes et les actions s’adressent à des publics similaires.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Lutte anti-vectorielle : 0.37 M€ en AE et en CP
 
@@ -1413,7 +1365,6 @@ Les cancers sont devenus la première cause de mortalité en France et demeurent
 Si le Plan cancer 3 doit poursuivre un certain nombre des axes de travail antérieurs (stimulation et organisation de la recherche contre le cancer, consolidation des parcours de prise en charge pendant et après le cancer et des organisations dédiées de soins, renforcement des politiques de prévention et de dépistage), le nouveau plan doit aussi être un plan novateur prenant acte des mutations profondes de l’approche du cancer et des thérapies innovantes en plein déploiement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 53 -->
 
 La conduite de la sous-action cancer comporte le versement d'une subvention annuelle pour charges de service public à l’Institut national du cancer qui intervient comme opérateur de l’État et qui sera chargé du suivi de la mise en œuvre du prochain plan cancer. La santé mentale
 
@@ -1438,7 +1389,6 @@ Ce rapport met en évidence les réalisations importantes du plan tant en matiè
 Le rapport préconise une meilleure intégration et articulation des structures et équipements spécifiques, tels que les pôles d’accueil et de soins adaptés, dans tous les territoires. Enfin, il appelle à prolonger l’action en faveur des personnes touchées par la maladie d’Alzheimer, en l’étendant à d’autres maladies neuro-dégénératives, appelant des réponses communes. L’action en faveur des malades d’Alzheimer et de leurs familles, sera poursuivie en l’intégrant à un nouveau plan prenant en compte les maladies neuro-dégénératives à expression cognitive et comportementale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Maladies rares
 
@@ -1453,7 +1403,6 @@ Alcool L’alcool est une source majeure de dommages sociaux et sanitaires dont 
 Autres pratiques à risques Le versant sanitaire de la lutte contre la toxicomanie comprend à la fois la prévention, la prise en charge et la réduction des risques chez les usagers de drogues illicites. De nouvelles expérimentations sont à l’étude sur la réduction des risques. En 2013 devrait débuter une expérimentation de salle de consommation à moindre risque. La possibilité d’expérimenter des programmes d’échange de seringues pour les personnes en détention est également étudiée. Les principaux enjeux concernent, non seulement l’amélioration des pratiques de prise en charge, en particulier s’agissant des traitements de substitution aux opiacés et du dispositif médico-social, (centres de soins, d’accompagnement et de prévention en addictologie - CSAPA, centres d'Accueil et d'Accompagnement à la Réduction de risques – CAARUD) ainsi que l’adaptation de la politique de réduction des risques à l’évolution des usages et des populations, mais aussi une prévention pour éviter les consommations. La structuration du dispositif CSAPA/CAARUD, en particulier par le développement des consultations jeunes consommateurs, devra être poursuivie. Par ailleurs, les actions de prévention et de prise en charge des addictions aux jeux en ligne se développent depuis la mise en œuvre de la loi du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne. Le GIP ADALIS est consacré à une réponse de téléphonie santé sur les pratiques addictives.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 55 -->
 
 <!-- tableau id=p055-t149 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1489,7 +1438,6 @@ Ces crédits financeront la montée en charge d’un espace internet consacré a
 Une campagne d’information sur le repérage des signes de l’accident vasculaire cérébral et la conduite (messages radiophoniques, affichages, internet) sera reconduite en 2014.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le financement de plusieurs études sera poursuivi ; elles sont destinées à apporter aux partenaires signataires de la convention AERAS des connaissances permettant d’améliorer les pratiques assurantielles sur la base des évaluations scientifiques des risques chez les personnes porteuses de maladie chronique.
 
@@ -1524,7 +1472,6 @@ Ces crédits recouvrent le financement de plusieurs objectifs :
 - Soutenir les associations d’usagers et de familles qui œuvrent notamment pour le développement d’actions au bénéfice des patients (accueil téléphonique, formation à la représentation institutionnelle) ou des familles de patients et le soutien à des actions d’information sur la maladie mentale participant ainsi à la dé-stigmatisation des troubles mentaux ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 57 -->
 
 ### - Soutenir des actions spécifiques d’information autour de la loi du 5 juillet 2011, relative aux droits des patients
 
@@ -1558,7 +1505,6 @@ Ils sont constitués de dépenses de fonctionnement destinées essentiellement a
 Ces crédits regroupent également des dépenses d’intervention dont les dispositifs constituent des transferts vers des acteurs spécifiques en matière de nutrition et santé (collectivités territoriales, observatoire de la qualité de l’alimentation, INSERM) et en matière de santé environnement (ANSES, ASIP, RNSA, OMS, …) pour la mise en œuvre ou la poursuite de plans (plan chloredécone, plan national santé-environnement 3, plan national des résidus médicamenteux dans l’eau, …), la production d’expertises scientifiques ou la réalisation de mesures concernant divers domaines amiante, habitat, nuisances sonores, nanomatériaux, perturbateurs endocriniens, eau et santé, santé et transport, allergies, toxicovigilance, …).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p058-t149 pages=58 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1604,7 +1550,6 @@ Cette dotation  est destinée à couvrir les charges de service public de l’op
 La présentation détaillée de l’ANSES figure dans la partie « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 59 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1641,7 +1586,6 @@ De plus, les résidus médicamenteux feront l’objet d’un « Plan national de
 Les travaux internationaux au sein de l’OMS sur l'insalubrité de l'habitat (les standards de l'habitat) seront poursuivis ainsi que le financement d’activités internationales dans le cadre de l’engagement de la France auprès de l’OMS-
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Europe et de l’ONU (UNECE) au titre du Protocole sur l’eau et la santé (programme 2014-2016) et des actions qu’elle pilote en matière d’accès équitable à l’eau et à l’assainissement.
 
@@ -1688,7 +1632,6 @@ Les crédits de fonctionnement courant ont pour objet en particulier :
 - L’élaboration d’un système d’information des déclarations maritimes de santé (DMS) issues du règlement sanitaire international (RSI) en application de la directive 2010/65/UE du 20 octobre 2010 concernant les formalités applicables aux navires à l’entrée et/ou à la sortie des ports des États membres ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 61 -->
 
 - La réalisation d’études notamment sur l’organisation des laboratoires dans le cadre de la mise en œuvre du protocole de Nagoya ;
 
@@ -1732,7 +1675,6 @@ Cette action rassemble les crédits dédiés aux politiques publiques visant à 
 - la conception des politiques relatives à la qualité et à la sécurité des éléments et produits du corps humain ainsi que les règles éthiques et les modalités d’encadrement des activités liées à ces éléments et produits.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p062-t149 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1786,7 +1728,6 @@ La présentation détaillée de l’ABM et de celle de l’ANSM figurent dans la
 - le soutien à la conférence nationale des comités de protection qui organise une journée d’information pour les CPP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 63 -->
 
 ### ACTION n° 18 Projets régionaux de santé
 
@@ -1830,7 +1771,6 @@ Par ailleurs, en application du principe de fongibilité asymétrique posé par 
 La présentation détaillée des ARS, opérateurs de politiques publiques, figure dans le projet annuel de performance du programme 124.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p064-t160 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1873,7 +1813,6 @@ Les crédits du programme 204 intégrés à la mission prévention du FIR doiven
 - les dépenses de soutien aux actions de prévention.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 65 -->
 
 ### ACTION n° 19 Modernisation de l’offre de soins
 
@@ -1909,7 +1848,6 @@ Créée par la loi n° 2004-810 du 13 août 2004 relative à l'assurance maladie
 - elle contribue par ses avis à accompagner la décision publique pour optimiser la gestion du panier des biens et services médicaux remboursables ; elle appuie les professionnels de santé dans l’amélioration continue de leurs pratiques cliniques, pour prodiguer aux patients des soins plus efficaces, plus sûrs et plus efficients. Elle met en œuvre la certification des établissements de santé.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Agence de santé du territoire des îles de Wallis et Futuna
 
@@ -1951,7 +1889,6 @@ Le centre national de gestion des praticiens hospitaliers et de personnels de di
 À ce titre, ils recevront une subvention pour charges de service public destinée à leur fonctionnement courant.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 67 -->
 
 Le total des subventions pour charges de service public destinées à ces deux opérateurs s’élèvent à 7 M€ en AE et CP répartis à hauteur de 3,7 M€ pour le CNG et 3,3 M€ pour l’ATIH.
 
@@ -2008,7 +1945,6 @@ n-1 avec une augmentation de 9,6 % soit 502 (460 * (1+0.09)) ;
 (3 420*10 %) ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### - Rémunération des internes hors IMG en stage extrahospitaliers : 21 % des internes en 4ème année (TCEM4). Postes
 
@@ -2057,7 +1993,6 @@ Pour 2014, la subvention prévue pour la Haute autorité de santé s’élève �
 Les crédits alloués au GIP ASIP contribuent au financement du répertoire partagé des professionnels de santé (RPPS).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 69 -->
 
 ### L’agence de santé de Wallis et Futuna : 25,97 M€ en AE et CP.
 
@@ -2066,7 +2001,6 @@ Cette dotation assure le fonctionnement de l'agence de santé, qui présente une
 En outre, le système de santé local repose exclusivement sur l'agence. Cet établissement public national à caractère administratif, au-delà de ses missions d’hospitalisation, est chargé de l’élaboration du programme de santé du territoire, de sa mise en œuvre sur le plan de la médecine, préventive et curative, et de la délivrance de médicaments.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 ## OPÉRATEURS
 
@@ -2108,7 +2042,6 @@ Les crédits inscrits sur la ligne « transferts » (titre 6) dans le tableau ci
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 71 -->
 
 <!-- tableau id=p071-t113 pages=71 -->
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
@@ -2151,7 +2084,6 @@ Les crédits inscrits sur la ligne « transferts » (titre 6) dans le tableau ci
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2180,7 +2112,6 @@ En 2014, l’Agence de la biomédecine poursuivra les missions qui lui ont été
 - le démarrage des actions identifiées dans le plan d’actions PEGH (Procréation Embryologie Génétique Humaines) en cours de formalisation fixant les objectifs et les actions à mettre en œuvre pour les années à venir ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 73 -->
 
 - le développement des actions prévues dans le cadre du plan Greffe 2 portant sur les organes, les tissus et les cellules souches hématopoïétiques ;
 
@@ -2220,7 +2151,6 @@ Dans le même esprit, l’agence a engagé une démarche de renégociation de so
 Le montant de la subvention pour charges de service public alloué à l’ABM est fixé à 15,1 M€ en 2014, soit une diminution de 0,1 M€ au regard de la SCSP inscrite en LFI 2013. Ce montant tient compte des économies attendues de l’ABM sur ses dépenses de fonctionnement, au vu des comptes financiers de l’établissement. La SCSP de l'ABM est imputée sur l’action n°17 « qualité, sécurité et gestion des produits de santé du corps humain » du programme 204.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 En dehors de la subvention pour charges de service public, les recettes de l’ABM sont principalement constituées par une dotation globale versée par l’Assurance maladie, des ressources propres (registre France Greffe de moelle et Eurocord), et d’autres subventions versées dans le cadre du plan Cancer et par des organismes internationaux.
 
@@ -2270,7 +2200,6 @@ En dehors de la subvention pour charges de service public, les recettes de l’A
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 75 -->
 
 <!-- tableau id=p075-t137 pages=75 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2299,7 +2228,6 @@ Le contrat d’objectifs et de performance (COP) 2012-2014, signé entre l’INP
 Dans l’attente des décisions à prendre prochainement sur l’évolution de l’organisation et des missions du GIP, il a été décidé de reconduire sa convention constitutive et, par voie de conséquence, de maintenir cet opérateur dans le PAP 2014.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -2358,7 +2286,6 @@ Dans l’attente des décisions à prendre prochainement sur l’évolution de l
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. En 2014, dans un contexte de rationalisation des effectifs, le plafond d'emplois d’ADALIS est fixé à 37 ETP, soit une diminution de 1 ETP au regard du plafond inscrit en LFI 2013.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 77 -->
 
 ### ANSM - AGENCE NATIONALE DE SÉCURITÉ DU MÉDICAMENT ET DES PRODUITS DE SANTÉ
 
@@ -2401,7 +2328,6 @@ Dans le respect de la nouvelle réglementation et des objectifs précisés par l
 - renforcer les exigences en termes de déontologie vis à des agents et des experts externes ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 - augmenter les exigences en matière de transparence en passant notamment par le renforcement de l’expertise interne et d’autres mesures telles que l’enregistrement systématique des instances consultatives de l’agence qui concourent à sa prise de décision, la mise en ligne des comptes-rendus des séances, de l’ordre du jour et des vidéos. Gouvernance et pilotage stratégique
 
@@ -2422,7 +2348,6 @@ L’Agence s’est réorganisée en profondeur en 2012, avec le double objectif 
 En termes d’optimisation de ses dépenses, l’Agence poursuit sa politique d’achats, basée sur une démarche pluriannuelle de marchés, notamment en vue de rationaliser et d’anticiper les besoins. Elle s’appuie de manière croissante sur les marchés proposés par la centrale d’achat public (UGAP) et bénéficie de la compétence du Service des achats de l’État (SAE). Elle est pleinement engagée dans la démarche de performance immobilière, son schéma pluriannuel de stratégie immobilière 2010-2015 a été approuvé par le service France Domaine et elle s’astreint à rationaliser l’occupation de ses bâtiments. En matière de rationalisation des fonctions support, l’agence a initié également des montages juridiques et financiers avec d’autres agences sanitaires (marché commun d’agence de voyages par exemple) et travaille sous l’égide du ministère de la santé à la mise en place de solutions réalistes de mutualisation inter-agences. Enfin, l’élaboration d’un nouveau schéma directeur ambitieux, engagée en 2013, doit aboutir à un plan d’évolution des systèmes d’information à la fois opérationnel, réaliste et cohérent avec les moyens de l’Agence. L’objectif est de lui garantir une utilisation sécurisée et efficace de ses données, de ses dossiers et de ses référentiels, tous indispensables à la réalisation de ses missions.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 79 -->
 
 <!-- tableau id=p079-t144 pages=79 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2480,7 +2405,6 @@ Depuis 2012, concernant ses dépenses, l’ANSM a créé une enveloppe limitativ
 (1) voté
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2521,7 +2445,6 @@ La création de l’ANSES marque l’indépendance d’une expertise en santé p
 L’agence assure également la protection et le bien-être des animaux (étude, prévention et traitement des maladies animales), la protection de la santé des végétaux (évaluation des produits de traitement des cultures) et l’évaluation des propriétés nutritionnelles et fonctionnelles des aliments. Elle autorise enfin la mise sur le marché des médicaments vétérinaires et organise la pharmacovigilance associée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 81 -->
 
 Pour mener à bien ses missions, l’ANSES s’appuie largement sur la communauté scientifique française et internationale, au moyen de partenariats et de conventions de recherches avec les institutions scientifiques, d’appels à candidature et d’appels à projets de recherche.
 
@@ -2562,7 +2485,6 @@ De plus, l'ANSES sera mise à contribution pour la mise en œuvre et la poursuit
 La présentation complète de l’établissement est exposée dans le programme 206 de la mission « Agriculture, alimentation, forêt et affaires rurales ».
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p082-t144 pages=82 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2599,7 +2521,6 @@ Le maintien du montant de la subvention pour charges de service public alloué p
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (206 Sécurité et qualité sanitaires de l’alimentation).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 83 -->
 
 ### ATIH - AGENCE TECHNIQUE DE L’INFORMATION ET DE L’HOSPITALISATION
 
@@ -2640,7 +2561,6 @@ Sur la période 2011-2013, un contrat d’objectifs et de performance (COP) a é
 En 2012, la poursuite de la mise en œuvre du COP s’est traduite par la réalisation d’actions dans les différents champs d’intervention stratégique de l’établissement en lien avec les six objectifs précités du COP. Un rapport annuel d’exécution du COP au titre de l’année 2012 a été réalisé par l’ATIH. L’année 2013 verra la poursuite de la mise en œuvre du COP, tandis que les négociations sur un nouveau COP 2014-2016 sont en cours.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 ### Politique immobilière
 
@@ -2687,7 +2607,6 @@ Le montant de la subvention pour charges de service public en 2014 est fixé à 
 (1) voté
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 85 -->
 
 <!-- tableau id=p085-t131 pages=85 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2742,7 +2661,6 @@ Ses missions ont été précisées par le décret n° 2007-704 du 4 mai 2007 rel
 - la gestion statutaire et le développement des ressources humaines des praticiens hospitaliers et des directeurs de la fonction publique hospitalière (directeurs d’hôpital, d’établissement sanitaire, social et médico-social, directeur de soins) ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 - l’organisation de vingt concours nationaux de recrutement des professionnels gérés par le CNG, ainsi que des concours ou examens afférents à des catégories de professionnels non gérés par le CNG (attachés d’administration hospitalière, internats en médecine dans le cadre des épreuves classantes nationales (ECN), les internes et les praticiens à diplôme hors Union Européenne) ;
 
@@ -2781,7 +2699,6 @@ Une revue exhaustive des objectifs retenus au titre de ce contrat est organisée
 Le CNG a élaboré un schéma pluriannuel de stratégie immobilière (SPSI) adopté le 28 avril 2010 par son Conseil d’administration, approuvé par France Domaine le 8 novembre 2010 et qui a fait l’objet d’un avis favorable des services du Ministère du travail, de l’emploi et de la santé le 28 mars 2011. L’établissement œuvre à l’optimisation de ses surfaces de bureaux prévue par le SPSI et a obtenu la renégociation de son bail comme demandé par France Domaine. Un nouveau bail a été signé avec effet au 1er juillet 2013.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 87 -->
 
 ### Rationalisation des fonctions supports
 
@@ -2835,7 +2752,6 @@ En 2014, le montant de la subvention pour charges de service public du CNG est f
 (1) voté
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2876,7 +2792,6 @@ L’EHESP a une vocation nationale. L’école est membre fondateur du PRES nouv
 Le contrat d’objectifs et de performance 2012-2013 (COP) s’achève à la fin de l’année 2013 : le bilan de son exécution sera réalisé au début de l’année 2014. Pour la période 2014-2018, un nouveau COP sera défini afin de permettre à l’EHESP de consolider ses activités en concentrant ses ressources sur ses axes forts et sur les priorités affichées, en relation avec les missions confiées à l’école par le législateur. Le nouveau directeur de l’école, nommé en avril 2013, aura comme mission première de formaliser et de contractualiser avec l’État ce nouveau COP.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 89 -->
 
 ### Activité de l’établissement en 2014
 
@@ -2905,7 +2820,6 @@ En 2014, le montant de la subvention pour charge de service public est fixé à 
 La SCSP de l’EHESP relève de l’action 11 « Pilotage de la politique de santé publique » du programme 204. Outre le financement du programme 204, l’EHESP reçoit des crédits du programme 150 « Formations supérieures et recherche universitaire » et du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (au titre de la VAE CAFDES). En 2013, la subvention du Ministère de l’Enseignement supérieur et de la recherche a été réajustée des montants réellement notifiés, soit 1 778 651 € contre 1 828 790 € au budget initial voté par le Conseil d’administration de l’EHESP.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -2966,7 +2880,6 @@ La SCSP de l’EHESP relève de l’action 11 « Pilotage de la politique de san
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 91 -->
 
 Dans un contexte de rationalisation des effectifs, le plafond d’emploi de l’EHESP en 2014 est fixé à 337 ETP, soit une diminution de 18 ETP au regard du plafond d’emploi inscrit en LFI 2013. Ce plafond d’emploi tient compte des gains d’efficience attendus de la rationalisation par l’EHESP de ses fonctions supports. L’EHESP compte également des emplois dans le cadre du programme 150 « Formations supérieures et recherche universitaire » du Ministère de l’Enseignement supérieur et de la recherche. Les 71 emplois hors plafond prévus en 2014 correspondent aux personnels recrutés notamment dans le cadre de projets de recherche ainsi qu’à des contrats aidés. EPRUS - ETABLISSEMENT DE PRÉPARATION ET DE RÉPONSE AUX URGENCES SANITAIRES
 
@@ -3001,7 +2914,6 @@ Ces orientations se déclinent en objectifs assortis de plans d’action et d’
 Un nouveau contrat de performance est en cours de définition pour une signature au cours du premier trimestre 2014.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 ### Activité de l’établissement en 2014
 
@@ -3035,7 +2947,6 @@ L’activité de l’établissement en 2014 sera marquée par :
 En 2014, le montant de la subvention pour charges de service public de l’EPRUS est fixé à 17,3 M€ soit une diminution de 2,1 M€ au regard du montant de la SCSP inscrite en LFI 2013. Ce montant tient compte des économies attendues de l’EPRUS sur ses dépenses de fonctionnement, au vu des comptes financiers de l’établissement, ainsi que du niveau de son fonds de roulement prévisionnel à horizon 2015. Il permet de sécuriser le niveau de programmation pluriannuelle de l’établissement, tel que stabilisé à l’occasion des travaux conduits en 2012. La SCSP de l’EPRUS relève de l’action n°16 « Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires » du programme 204.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 93 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -3090,7 +3001,6 @@ En 2014, le montant de la subvention pour charges de service public de l’EPRUS
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p094-t137 pages=94 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3138,7 +3048,6 @@ Un contrat d’objectifs et de performance (COP) a été signé en 2011 entre l�
 - adapter la gouvernance de l’INCa aux enjeux actuels de transparence et de qualité.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 95 -->
 
 Un nouveau cadre organisationnel a été défini par le projet d’établissement en faisant émerger le renforcement des missions prioritaires avec un nombre resserré de directions, une clarification des fonctions d’appui et de support, une organisation favorisant le décloisonnement et la transversalité. Cette réorganisation a pris effet en juin 2012.
 
@@ -3176,7 +3085,6 @@ Les missions seront également impactées par la recherche d’économies sur ce
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 En 2014 le montant de la subvention pour charges de service public de l’INCa est fixé à 55,6 M€ soit une baisse limitée à 0,1 M€ au regard du montant de la SCSP inscrit en PLF 2013. Ce montant tient compte des économies attendues de l’INCa sur ses dépenses de fonctionnement, au vu des comptes financiers de l’établissement, ainsi que du lancement du 3ème plan cancer. La SCSP de l'INCa relève de l’action n° 14 « Prévention des maladies chroniques et qualité de vie des malades » du programme 204.
 
@@ -3236,7 +3144,6 @@ En 2014 le montant de la subvention pour charges de service public de l’INCa e
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 97 -->
 
 <!-- tableau id=p097-t275 pages=97 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3267,7 +3174,6 @@ Les 5 orientations stratégiques du COP sont :
 - le développement du rôle de référent de l’INPES pour faciliter la déclinaison régionale par les Agences Régionales de Santé (ARS) de la politique nationale de santé ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 - le renforcement des capacités de réponse de l’Institut en situation d’urgence sanitaire ou exceptionnelle ;
 
@@ -3295,7 +3201,6 @@ En termes de dépenses d’intervention, conformément aux engagements pris dans
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 99 -->
 
 En 2014, le montant de la subvention pour charges de service public attribuée sur le P 204 est fixé à 24,1 M€, soit une diminution de 0,1 M€ par rapport au montant de la SCSP inscrite en LFI 2013. Ce montant tient compte des économies attendues de l’INPES sur ses dépenses de fonctionnement, au vu des comptes financiers de l’établissement. La SCSP de l’INPES relève de l’action n°12 « Accès à la santé et éducation à la santé » du programme 204.
 
@@ -3345,7 +3250,6 @@ En 2014, le montant de la subvention pour charges de service public attribuée s
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p100-t137 pages=100 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3394,7 +3298,6 @@ Le premier contrat d’objectifs et de performance (COP), qui couvrait la pério
 Par ailleurs, l’InVS poursuivra la mise en œuvre de son plan d’action pour la maîtrise des risques, élaboré à la suite d’un audit mené par l’IGAS, dont les principaux axes de travail rejoignent ceux du COP. Avec l’appui de son conseil scientifique, de son comité d’éthique et de déontologie et de ses différentes instances internes de gouvernance et de réflexion, il poursuivra l’évaluation de ses pratiques et de sa méthodologie scientifique.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 101 -->
 
 Enfin, l’INVS met en œuvre l’ensemble des mesures transversales applicables aux opérateurs, au premier rang desquelles figurent la participation à l’effort de redressement des comptes publics, à travers notamment le schéma pluriannuel de stratégie immobilière, la participation au plan climat-énergie territorial pour la réduction des émissions des gaz à effet de serre, le plan de rationalisation de la gestion du parc automobile. Activité de l’établissement en 2014
 
@@ -3441,7 +3344,6 @@ Les programmes de travail prioritaires en 2014 seront :
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2014 -->
 
 En 2014, le montant de la subvention pour charges de service public du ministère est fixée à 55,5 M€, soit une diminution de 0,1 M€ par rapport au montant de la SCSP inscrit en LFI 2013. Ce montant tient compte des économies attendues de l’INVS sur ses dépenses de fonctionnement, au vu des comptes financiers de l’établissement.
 
@@ -3490,7 +3392,6 @@ Les autres financements de l’État sous forme de transferts correspondent aux 
 (1) voté
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 103 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3518,7 +3419,6 @@ Les autres financements de l’État sous forme de transferts correspondent aux 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. Dans un contexte de rationalisation des effectifs, le plafond d’emploi de l’INVS en 2014 est fixé à 402 ETP, soit une diminution de 6 ETP au regard du plafond d’emploi inscrit en LFI 2013. Ce plafond d’emplois tient compte des gains attendus de l’optimisation par l’INVS de certaines fonctions. Les 9 ETP hors plafond prévus en 2014 (niveau identique à 2013) correspondent à des projets en cours ou en renouvellement, ainsi que ceux pour lesquels l’InVS a déjà répondu à des appels à projets européens susceptibles d’intervenir au cours de l’année 2014.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Prévention, sécurité sanitaire et offre de soins Programme n° 204 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3607,7 +3507,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins ANALYSE DES COÛTS Programme n° 204 105 -->
 
 <!-- tableau id=p105-t266 pages=105 -->
 - **Unité** : (en milliers d’euros)
@@ -3654,7 +3553,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Prévention, sécurité sanitaire et offre de soins Programme n° 204 ANALYSE DES COÛTS PLF 2014 -->
 
 ### ÉVOLUTION DU MODÈLE
 
@@ -3677,7 +3575,6 @@ Dans la mesure où la nomenclature budgétaire du programme 124 présente les d�
 - l’action 10 « Fonctionnement des services », qui regroupe essentiellement les dépenses relatives au fonctionnement courant, aux actions de modernisation et aux frais de contentieux des services de l’administration ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2014 Prévention, sécurité sanitaire et offre de soins ANALYSE DES COÛTS Programme n° 204 107 -->
 
 - l’action 11 « Systèmes d’information », qui regroupe les dépenses liées aux systèmes d’information des ministères sociaux (infrastructures, développement, maintenance, achats bureautiques) ;
 
@@ -3708,7 +3605,6 @@ Il s'agit de deux transferts de l'action 15 du programme 124 vers :
 - l'action 13 du programme 204, au titre d'une subvention pour charge de service public versée au groupement d'intérêt public dénommé « Ensemble pour une solidarité thérapeutique hospitalière en réseau » (GIP ESTHER), à hauteur de 3,3 M€. Le GIP ESTHER intervient en matière de lutte contre le VIH/SIDA et ses co-infections dans certains pays en voie de développement.
 
 <!-- p. 109 -->
-<!-- entete-page: PROGRAMME 183 -->
 
 # Protection maladie
 
@@ -3727,7 +3623,6 @@ Il s'agit de deux transferts de l'action 15 du programme 124 vers :
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3759,7 +3654,6 @@ Pour mesurer les efforts accomplis, les objectifs et indicateurs de performance 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 111 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3804,7 +3698,6 @@ Le délai moyen d’instruction des dossiers : la prévision 2013 initialement f
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Précisions méthodologiques
 
@@ -3841,7 +3734,6 @@ Mode de calcul : Suivi mensuel de l’évolution des délais moyens des offres d
 Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des documents et circuit allégé) devraient permettre au fonds de continuer à améliorer de façon significative ses délais de présentation des offres. Aussi, la prévision de réalisation 2014 est maintenue à 100 % ainsi que la cible 2015. Le délai légal de six mois court à compter de la date de recevabilité du dossier. Il convient de rappeler que le délai de présentation des offres intègre des délais de traitement sur lesquels le fonds n’a pas de prise (délais de communication des pièces par les organismes de sécurité sociale, rythme d’examen des dossiers par la commission d'examen des circonstances de l'exposition à l'amiante , délai de production des rapports d’expertise).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 113 -->
 
 ### INDICATEUR 2.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
@@ -3863,7 +3755,6 @@ Sources des données : FIVA. Mode de calcul : Suivi mensuel de l'évolution des 
 Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des documents et circuit allégé) devraient permettre au fonds de continuer à améliorer de façon significative ses délais de paiement des offres. Aussi, la prévision de réalisation 2014 est-elle maintenue à 100 % ainsi que la cible 2015.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3890,7 +3781,6 @@ Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des docu
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 115 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3917,7 +3807,6 @@ Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des docu
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p116-t237 pages=116 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3930,7 +3819,6 @@ Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des docu
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 117 -->
 
 ### DÉPENSES FISCALES3
 
@@ -3970,7 +3858,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3985,7 +3872,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 119 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4048,7 +3934,6 @@ Totaux 605 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4082,7 +3967,6 @@ iii) L’aide médicale pour les personnes gardées à vue (3ème alinéa de l�
 Ces trois derniers dispositifs donnent lieu à des délégations de crédits aux services déconcentrés concernés (directions chargées de la cohésion sociale) pour paiement des dépenses de soins directement aux professionnels de santé et établissements de santé.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 121 -->
 
 ### Acteurs du dispositif
 
@@ -4129,7 +4013,6 @@ Suite aux propositions du rapport IGAS/IGF sur l’AME de 2007, plusieurs dispos
 - le titre sécurisé : ce nouveau titre, en papier sécurisé et filigrané, fait figurer les données concernant le bénéficiaire âgé de plus de 16 ans et une photographie scannée de ce dernier. Ce titre d’admission sécurisé est remis aux bénéficiaires en mains propres.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - un alignement des devoirs des bénéficiaires de l’AME sur ceux des assurés sociaux : la disposition législative prise en 2008 afin d’augmenter le recours aux médicaments génériques est aujourd’hui pleinement effective. Le taux de pénétration des génériques dans la population bénéficiaire de l’AME est égal aux taux de pénétration observé pour les assurés de droit commun. En complément de mesures de rationalisation adoptées par le législateur (délégation donnée aux caisses d’assurance maladie pour ester en justice aux fins de récupération des indus, restriction du champ de prise en charge par l’AME des actes, produits et prestations, à ceux exclusivement destinés au traitement ou à la prévention d’une maladie), et conformément aux préconisations du rapport de la mission d’audit de l’AME, menée par les services de l’IGAS et de l’IGF en 2010, l’article 50 de la loi de finances rectificative pour 2011 a modifié le mode de tarification des séjours à l’hôpital public des bénéficiaires de l’AME afin de rapprocher la tarification des patients AME sur celle des assurés sociaux. Ainsi, alors que ces séjours étaient facturés en fonction du prix de journée propre à chaque hôpital (tarif journalier de prestation dit TJP), qui sont désormais dans la plupart des cas, comme l’a relevé le rapport IGAS-IGF, plus élevés que les tarifs issus de la tarification à l’activité, les séjours hospitaliers des bénéficiaires de l’AME font l’objet, depuis le 1er janvier 2012, d’une facturation calée sur le droit commun (80 % sur la base des tarifs nationaux T2A et 20 % sur la base du TJP). A cette tarification s’ajoute une majoration permettant de tenir compte des spécificités des patients bénéficiaires de l’AME, jusqu'au 1er janvier 2014. A compter de cette date, ce coefficient de majoration sera progressivement réduit. Cette évolution de la tarification des soins hospitaliers est sans effet sur l’accès aux soins de la population concernée. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4148,7 +4031,6 @@ Le principal poste de dépenses de l’action 2 est l’AME dite « de droit com
 - En prenant en compte une évolution tendancielle de la dépense à hauteur de +2,5% en 2013 et 2014, le montant des dépenses d’AME de droit commun atteindrait 585 M€ en 20145. 5 Ce montant prend en compte l’effet « année pleine » de la réforme en 2013 qui permet de réduire le tendanciel de dépense de 23 M€ en 2013. En effet en 2012 seulement 9 mois de prestations hospitalières avaient été impactés par la réforme de la tarification. Cette évolution tient compte des économies résultant des mesures mises en œuvre dans le champ de l’ONDAM (mesures d’efficience).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 123 -->
 
 - Le passage du coefficient de majoration des tarifs « T2A » (tarifs nationaux sur le champ médecine-chirurgie-obstétrique –MCO) de 1,30 en 2013 à 1,15 en 2014 entrainerait une réduction de 25 M€ de la dépense tendancielle en 20146. Les tarifs utilisés pour l’AME convergeraient ainsi progressivement avec les tarifs des assurés. 2. Soins urgents : dotation forfaitaire de 40 M€
 
@@ -4179,7 +4061,6 @@ Les indemnisations sont versées par le FIVA. Le dispositif d’indemnisation de
 [^6]: 6 Du fait des délais de facturation (3 mois), le montant de la majoration ne diminue pas de moitié : les prestations de 2013 facturées en 2014 restent majorées au taux de 1,30.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Ressources du FIVA
 
@@ -4214,7 +4095,6 @@ Elles reposent sur les hypothèses suivantes :
 - un montant de dépenses au titre de provisions amiables, complément FIE ou cour d’appel, de 75 M€ - un montant de provisions de 60 M€ - des frais de gestion administrative pour un montant de 15 M€ La diminution prévisionnelle du nombre d’offres par rapport aux années 2012 et 2013 tient au fait que le stock de dossiers n’ayant donné lieu à aucune offre d’indemnisation a été largement traité en 2012 et 2013. En 2014, les offres concernent les demandes déposées au deuxième semestre 2013 et en 2014. Les délais entre le dépôt de la demande et la production de l’offre conduisent en effet nécessairement à constater en fin d’exercice un nombre incompressible de dossiers n’ayant donné lieu à aucune offre d’indemnisation.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 125 -->
 
 <!-- tableau id=p125-t117 pages=125 -->
 |  | 2011 | 2012 | 2013 (P) | 2014 (P) |
@@ -4233,7 +4113,6 @@ Compte tenu de l’actualisation des prévisions de dépenses au 31 décembre 20
 Les autres ressources du fonds, constituées des reprises sur provisions et des recettes du contentieux subrogatoire, sont estimées à 105 M€.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection maladie Programme n° 183 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4291,7 +4170,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 183 Protection maladie 127 -->
 
 <!-- tableau id=p127-t123 pages=127 -->
 - **Unité** : (en milliers d’euros)
@@ -4346,7 +4224,6 @@ Le modèle analytique du programme 183 est relativement stable entre le PLF 2013
 Les déversements des programmes 309 « Entretien des bâtiments de l’État » et 333 « Moyens mutualisés des administrations déconcentrées » sont affectés directement vers les programmes de politique publique et ne transitent plus par le programme support 124, comme c’était le cas jusqu’en 2013.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection maladie Programme n° 183 ANALYSE DES COÛTS PLF 2014 -->
 
 En conséquence, les dépenses indirectes du programme 183 relèvent de trois programmes - soutien.
 
@@ -4373,7 +4250,6 @@ Dans la mesure où la nomenclature budgétaire du programme 124 présente les d�
 - l’action 15 « Affaires européennes et internationales », au titre des missions de coopération et d’activité européenne et internationale sur le champ de la santé et des affaires sociales ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 183 Protection maladie 129 -->
 
 - l’action 16 « Statistiques, études et recherche », au titre des dépenses de production de statistiques, études et recherches de l’administration sanitaire et sociale ;
 

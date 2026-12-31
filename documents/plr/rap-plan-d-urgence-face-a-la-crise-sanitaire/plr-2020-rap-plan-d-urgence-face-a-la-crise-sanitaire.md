@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -153,7 +152,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## PLAN D'URGENCE FACE À LA CRISE SANITAIRE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan d'urgence face à la crise sanitaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -172,7 +170,6 @@ Elle a permis de financer les dispositifs suivants :
 - la SNCF a bénéficié d’un soutien en fonds propres de 4,05 Md€, pour permettre au gestionnaire d’infrastructures SNCF Réseau dont les capacités de financement ont été fortement réduites suite aux conséquences durables de la crise sur son modèle économique, de mener à bien ses dépenses d’investissement pour les années à venir. Il s’agit notamment de faire face aux besoins de financement liés au rétablissement de l’investissement de régénération du réseau ferroviaire, ou au financement des investissements de SNCF Réseau relatifs à la fin du glyphosate sur les voies et à la sécurisation des ouvrages d’art ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Plan d'urgence face à la crise sanitaire Mission 9 -->
 
 - Air France – KLM a bénéficié d’une avance en compte courant d’actionnaire de l’État à hauteur de 3 Md€ qui a été assortie d’un octroi par un syndicat de six banques d’un prêt garanti par l’État de 4 Md€ à Air France et Air France – KLM, visant à couvrir les besoins du Groupe en liquidité à la suite d’un arrêt presque total de son activité de transport aérien au plus fort de la crise sanitaire ;
 
@@ -185,7 +182,6 @@ Elle a permis de financer les dispositifs suivants :
 Compte-tenu de la situation sanitaire, la mission a été maintenue pour l’année 2021, les crédits non consommés en 2020 ayant fait l’objet d’un report intégral sur cette même mission en 2021 et permettant de financer, avec les ressources votées en loi de finances initiale 2021 la continuité des dispositifs.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan d'urgence face à la crise sanitaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -229,7 +225,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Plan d'urgence face à la crise sanitaire Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -255,7 +250,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan d'urgence face à la crise sanitaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -296,7 +290,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## PRISE EN CHARGE DU DISPOSITIF EXCEPTIONNEL DE CHÔMAGE PARTIEL À LA SUITE DE LA CRISE SANITAIRE
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -329,7 +322,6 @@ En parallèle, le Gouvernement a souhaité donner de la visibilité aux entrepri
 Ce dispositif est ouvert à tous les secteurs qui font face à une baisse durable de leur activité sous condition de la signature d’un accord d’entreprise ou de branche. L’indemnisation pour les salariés demeure fixée à 70  % du salaire brut (84 % de la rémunération nette en moyenne) mais la quotité d’heures chômées ne peut être supérieure à 40  % du temps de travail. Les autorisations sont délivrées pour une durée de 6 mois renouvelables dans la limite de 24 mois. Avant chaque renouvellement, l’employeur doit transmettre un bilan des engagements pris et du diagnostic actualisé de la situation de l’entreprise. La prise en charge publique correspond à une allocation versée à l’employeur, d’un montant égal à 70 % de la rémunération brute pour les secteurs protégés et fermés administrativement et de 60 % pour les autres.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de BILAN STRATÉGIQUE la crise sanitaire Programme n° 356 15 -->
 
 Ce nouveau dispositif a vocation à remplacer, à terme, l’activité partielle exceptionnelle, dans le contexte de la relance.
 
@@ -348,7 +340,6 @@ Ce nouveau dispositif a vocation à remplacer, à terme, l’activité partielle
 ### INDICATEUR 2.3 Nombre d’heures chômées financées par l’activité partielle
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -397,7 +388,6 @@ Il s'agit du nombre d'entreprises ayant formulé une demande d'indemnisation val
 La donnée est produite par la DGEFP.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de OBJECTIFS ET INDICATEURS DE PERFORMANCE la crise sanitaire Programme n° 356 17 -->
 
 ### INDICATEUR 2.2 – Nombre de salariés concernés par l’activité partielle
 
@@ -449,7 +439,6 @@ Le dispositif exceptionnel de prise en charge de l'activité partielle a été m
 Ainsi, au plus fort de la crise de la Covid-19, entre le mois de mars et de mai 2020, 9,445 millions de salariés ont été protégés par le dispositif d’activité partielle.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Indicateur 2.3 : Nombre d'heures chômées financées par l'activité partielle
 
@@ -458,7 +447,6 @@ Entre les mois de mars et de mai 2020, 1,844 milliard d’heures chômées ont �
 Point d'attention  : les entreprises ayant jusqu'à un an après leur fin de période d'autorisation pour déposer leur demande d'indemnisation, les résultats présentés sont encore susceptibles d'évoluer.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la crise sanitaire Programme n° 356 19 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -493,7 +481,6 @@ Point d'attention  : les entreprises ayant jusqu'à un an après leur fin de pé
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -535,7 +522,6 @@ Point d'attention  : les entreprises ayant jusqu'à un an après leur fin de pé
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la crise sanitaire Programme n° 356 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -560,7 +546,6 @@ Point d'attention  : les entreprises ayant jusqu'à un an après leur fin de pé
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -605,7 +590,6 @@ Le dispositif a ensuite été ré-abondé :
 - par la loi n° 2020-1473 du 30 novembre 2020 de finances rectificatives pour 2020, à hauteur de +2,1 Md€.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de JUSTIFICATION AU PREMIER EURO la crise sanitaire Programme n° 356 23 -->
 
 Au total, les crédits ouverts sur le programme 356 au titre de la prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire s’élèvent à 22,6 Md€.
 
@@ -614,7 +598,6 @@ Au total, les crédits ouverts sur le programme 356 au titre de la prise en char
 Aucune réserve de précaution n'a été appliquée sur les crédits de ce programme.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -651,12 +634,10 @@ Aucune réserve de précaution n'a été appliquée sur les crédits de ce progr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de JUSTIFICATION AU PREMIER EURO la crise sanitaire Programme n° 356 25 -->
 
 La prise en charge de l'activité partielle exceptionnelle fait l'objet de versements aux entreprises, via l'agence de service des paiements (ASP), sur la base des demandes d'indemnisation. Les dépenses sont donc engagées à hauteur des crédits payés (AE=CP). Par conséquent, à fin 2020, aucun engagement était non couvert par des crédits de paiement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -688,7 +669,6 @@ Par ailleurs, à compter du 1er juillet 2020, a été créé l’activité parti
 Les dépenses du programme au titre de l’exercice 2020 s’élèvent au total à 17,806  Md€ en autorisations d’engagement et en crédits de paiement. L'écart aux crédits ouverts (4,8 Md€) s'explique notamment par un moindre recours à l'activité partielle lors du deuxième confinement que ce qui avait été prévu initialement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de JUSTIFICATION AU PREMIER EURO la crise sanitaire Programme n° 356 27 -->
 
 <!-- tableau id=p027-t145 pages=27 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -708,7 +688,6 @@ Cette dépense de 17,8 Mds€ a été destinée :
 - d’autre part, à réaliser des versements à l’Agence de services et des paiements (ASP) au titre des demandes d’indemnisation réalisées par les entreprises bénéficiaires pour un montant total de 17,5 Mds€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -736,7 +715,6 @@ Le reste des crédits a été versé à l'agence centrale des organismes de secu
 ## FONDS DE SOLIDARITÉ POUR LES ENTREPRISES À LA SUITE DE LA CRISE SANITAIRE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -775,7 +753,6 @@ Le fonds se compose de deux volets :
 - l’autre sous forme d’aide complémentaire unique, à destination des entreprises les plus en difficulté, est instruite par les services des conseils régionaux et plafonnée à 10 000 euros pour les entreprises ayant fait l’objet d’une interdiction d’accueil du public ou ayant au moins un salarié et appartenant aux secteurs particulièrement touchés par la crise (article 4 du décret n° 2020-357 du 30 mars 2020 modifié). Cette aide peut atteindre 10 000 euros à compter du mois de juillet 2020, et jusqu'à 15 000 euros par mois pour les discothèques. Ce second volet du Fonds de solidarité a pris fin à compter de fin octobre pour toutes les entreprises et pour les pertes de novembre pour les discothèques.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire BILAN STRATÉGIQUE Programme n° 357 31 -->
 
 Par ailleurs, les entreprises bénéficiaires du second volet du fonds de solidarité ont pu, sur délibération du département, de l’établissement public de coopération intercommunale à fiscalité propre ou de la commune de leur lieu de domicile, et après signature d’une convention tripartie entre l'État, la Région et la collectivité contributrice, bénéficier d'une aide complémentaire (volet dit 2bis) forfaitaire (500 € à 3 000 €), réglée via le fonds de solidarité mais prise en charge financièrement par la collectivité.
 
@@ -802,7 +779,6 @@ Il est précisé que l’ensemble des données sont arrêtées au 31 décembre 2
 ### INDICATEUR 2.3 Durée du soutien apporté par le fonds de solidarité
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -856,7 +832,6 @@ Modalités de calcul : Nombre de jours séparant les deux dates mentionnées sup
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 357 33 -->
 
 Commentaires techniques
 
@@ -903,7 +878,6 @@ Périmètre : l’indicateur mesure le nombre d’entreprises ayant bénéficié
 Modalités de calcul : Nombre d’entreprises ayant bénéficié d’une ou plusieurs aides du fonds de solidarité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.2 – Nombre d’entreprises ayant bénéficié à tort d’une aide du fonds de solidarité
 
@@ -960,7 +934,6 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 Au 31 décembre 2020, le nombre d’entreprises bénéficiaires du fonds s’élève à 1 897 200 entreprises. Cette augmentation par rapport aux prévisions résulte essentiellement des modifications opérées dans les critères d’éligibilité : suppression des conditions de chiffre d’affaires, de bénéfice et du seuil de salariés pour les régimes à destination des entreprises faisant l’objet d’une interdiction d’accueil du public et pour les secteurs d’activité relevant des annexes 1 et 2 (seuil également supprimé pour le régime ski) du décret n° 2020-371 du 30 mars modifié.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 357 35 -->
 
 ### 2.2 – Nombre d’entreprises ayant bénéficié à tort d’une aide du fonds de solidarité
 
@@ -977,7 +950,6 @@ Le Gouvernement poursuit également la lutte contre la fraude en engageant des a
 Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 200 bénéficiaires. La durée de soutien s’élève donc à 3,3 mois et a légèrement augmenté en cours de gestion 2020 compte tenu du renforcement du dispositif.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1012,7 +984,6 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 357 37 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1053,7 +1024,6 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p038-t189 pages=38 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1094,7 +1064,6 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 357 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1127,7 +1096,6 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1160,7 +1128,6 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 357 41 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1197,7 +1164,6 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1235,7 +1201,6 @@ Le fonds de solidarité est régulièrement adapté au plus près des évolution
 Au cours de l’année 2020, l’aide a été rendue accessible aux entreprises de moins de 20 salariés puis de moins 50 salariés puis sans condition d’effectifs, les groupes ont également été rendus éligibles dans la limite de 200 000 € par mois.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 357 43 -->
 
 Une aide renforcée destinée aux discothèques a été mise en place entre juin et novembre 2020 (plafonnée à 45  000 €/ trimestre).
 
@@ -1252,7 +1217,6 @@ Depuis l’automne,  pour soutenir les entreprises des secteurs les plus affect
 ## RENFORCEMENT EXCEPTIONNEL DES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT DANS LE CADRE DE LA CRISE SANITAIRE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1283,7 +1247,6 @@ Si les travaux se sont en premier lieu focalisés sur les sociétés cotées, da
 A ces interventions directes en capital auprès des entreprises, s’est ajoutée l’intervention de l’État actionnaire via la souscription aux fonds sectoriels (aéronautique ou automobile) en soutien aux filières stratégiques.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Renforcement exceptionnel des participations financières de l'État dans le BILAN STRATÉGIQUE cadre de la crise sanitaire Programme n° 358 47 -->
 
 ### Les impacts budgétaires des interventions de l’État actionnaire justifiées par la crise Covid
 
@@ -1312,7 +1275,6 @@ b) 3 150 M€ ont été versés en prévision des appels de fonds à verser au 
 c) 1 104 M€ ont été versés en prévision du règlement de la souscription à l’émission d’obligations à option de conversion et/ou d’échanges en actions nouvelles ou existantes (OCEANEs) d’EDF intervenue le 8 septembre 2020. Le règlement est intervenu le 14 septembre 2020 pour un montant de 1 027,63 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 BILAN STRATÉGIQUE PLR 2020 -->
 
 <!-- tableau id=p048-t182 pages=48 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -1328,7 +1290,6 @@ c) 1 104 M€ ont été versés en prévision du règlement de la souscription 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Renforcement exceptionnel des participations financières de l'État dans le OBJECTIFS ET INDICATEURS DE PERFORMANCE cadre de la crise sanitaire Programme n° 358 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1384,7 +1345,6 @@ Commentaires techniques
 Sources des données : Informations obtenues à l’issue des opérations en fonds propres, quasi fonds propres ou prêts de titres d’une part et lors de cessions de titres d’autre part.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Modalités d’interprétation de l’indicateur :
 
@@ -1411,7 +1371,6 @@ Les opérations de soutien en fonds propres, quasi-fonds propres ou titres de cr
 Concernant ces deux dernières opérations, les obligations ou titres ainsi acquis ou revalorisés n’ont pas été cédés au 31 décembre 2020, compte tenu des conditions de marché dégradées ne permettant pas de préserver les intérêts patrimoniaux de l’État actionnaire.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Renforcement exceptionnel des participations financières de l'État dans le OBJECTIFS ET INDICATEURS DE PERFORMANCE cadre de la crise sanitaire Programme n° 358 51 -->
 
 ### OBJECTIF
 
@@ -1471,7 +1430,6 @@ En règle générale, le résultat de 1 constitue une limite à ne pas dépasser
 Chaque entreprise concernée ne contribuera au calcul de l’indicateur qu’une seule fois au titre de l’année au cours de laquelle a lieu l’intervention.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Modalités d’interprétation de l’indicateur :
 
@@ -1506,7 +1464,6 @@ Dans ce contexte, et afin de compenser les impacts de la crise sanitaire sur la 
 C’est ainsi que le 8 septembre 2020, l’État a souscrit à 87 831 655 OCEANEs vertes (obligations vertes senior non garanties à option de conversion et/ou d’échange en actions nouvelles et/ou existantes de la société EDF à échéance 2024) à hauteur d’un montant définitif de 1 027,63 M€ (précisément 1 027 630 364 €) à partir du Programme 731 abondé en recettes à partir du Programme 358 pour un montant de 1 104 M€.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Renforcement exceptionnel des participations financières de l'État dans le OBJECTIFS ET INDICATEURS DE PERFORMANCE cadre de la crise sanitaire Programme n° 358 53 -->
 
 Si cette émission correspondait à un « Green Bond » permettant d’associer au financement des activités du Groupe des investisseurs attentifs aux questions environnementales et sociétales, elle a permis en premier lieu au Groupe de financer des investissements déjà consentis ou imminents, d’augmenter ses liquidités et d’abaisser son endettement financier net en cas de conversion des titres.
 
@@ -1545,7 +1502,6 @@ L’augmentation de capital répond aux besoins suivants :
 - 2,3 Md€ pour le rétablissement de l’investissement de régénération du réseau ferroviaire, le niveau annuel de ces investissements devant être préservé conformément aux objectifs du nouveau pacte ferroviaire. À ce titre, le soutien public sécurise les ressources du gestionnaire d’infrastructure, malgré les pertes connues par SNCF Réseau et les pertes des autres activités du groupe SNCF qui mettent en risque les dotations futures de SNCF au fonds de concours de l’État destinées à financer SNCF Réseau ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 - 1,5 Md€ pour sécuriser et rendre plus durables les activités du groupe. Ce soutien public permettra de financer des investissements de SNCF Réseau relatifs à la fin du glyphosate sur les voies ou encore à la sécurisation des ouvrages d’art qui n’avaient pas été chiffrés par le groupe SNCF au moment du nouveau pacte ferroviaire ;
 
@@ -1566,7 +1522,6 @@ L’indicateur 2.2. concerne la maîtrise de l’endettement des entreprises bé
 - L’émission d’OCEANEs Vertes par EDF qui a apporté 2,6 Md€ de liquidité au Groupe,(dont 1,027 Md€ auxquels l’État a souscrit), fait partie intégrante des mesures décidées en cours d’année 2020 par le conseil d’administration de la société afin de faire face à la crise sanitaire qui avait fragilisé sa situation financière et industrielle et donc sa notation de crédit. Cette émission pourrait abaisser son endettement financier net du même montant sous réserve de conversion des titres : cette dernière n’a pas eu lieu en 2020.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Renforcement exceptionnel des participations financières de l'État dans le PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES cadre de la crise sanitaire Programme n° 358 55 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1601,7 +1556,6 @@ L’indicateur 2.2. concerne la maîtrise de l’endettement des entreprises bé
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1642,7 +1596,6 @@ L’indicateur 2.2. concerne la maîtrise de l’endettement des entreprises bé
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Renforcement exceptionnel des participations financières de l'État dans le PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES cadre de la crise sanitaire Programme n° 358 57 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1664,7 +1617,6 @@ L’indicateur 2.2. concerne la maîtrise de l’endettement des entreprises bé
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1697,7 +1649,6 @@ L’indicateur 2.2. concerne la maîtrise de l’endettement des entreprises bé
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Renforcement exceptionnel des participations financières de l'État dans le JUSTIFICATION AU PREMIER EURO cadre de la crise sanitaire Programme n° 358 59 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1734,7 +1685,6 @@ L’indicateur 2.2. concerne la maîtrise de l’endettement des entreprises bé
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1774,7 +1724,6 @@ b) 3 150 M€ ont été versés le 31 août 2020 en prévision des appels de fo
 - de la souscription le 30 juillet 2020 par la société Bpifrance Investissement, au nom et pour le compte de l’État, au Fonds Ace Aéro Partenaires à hauteur de 150 M€ correspondant à 67 500 parts S1 du Compartiment Support du Fonds et 82 500 parts S2 du Compartiment Plateforme du Fonds. Cette souscription a donné lieu à une première libération le 2 octobre 2020 de 4,500 M€ au titre des parts des Compartiments Support et Plateforme (ii) puis à une nouvelle libération le 30 novembre 2020 de 2,025 M€ au titre des parts du Compartiment Support, soit un montant global versé en 2020 à partir du CAS PFE de 6,525 M€. Ce fonds d’investissement de soutien à la filière aéronautique et plus particulièrement aux sous-traitants de la branche a été décidé dans le cadre du Plan de Soutien à l’Aéronautique annoncé par le Gouvernement le 9 juin 2020, et confié en gestion à la société ACE Management. Ce fonds a vocation à accélérer la consolidation de la filière aéronautique fortement impactée par la crise du Covid-19 notamment en diversifiant son exposition aux différents programmes afin de lui permettre de mieux absorber les chocs, et en renforçant sa capacité d’investissement.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 Renforcement exceptionnel des participations financières de l'État dans le JUSTIFICATION AU PREMIER EURO cadre de la crise sanitaire Programme n° 358 61 -->
 
 c) 1 104 M€ ont été versés le 10 septembre 2020 au titre de la souscription par l’État le 8 septembre 2020 à l’émission d’obligations à option de conversion et/ou d’échanges en actions nouvelles ou existantes (OCEANEs) d’EDF dont le règlement est intervenu à partir du CAS PFE le 14 septembre 2020 pour un montant définitif de 1 027,630 M€.
 
@@ -1810,7 +1759,6 @@ b) Comme l’indique le tableau précédent, le solde de recettes non consommée
 ## COMPENSATION À LA SÉCURITÉ SOCIALE DES ALLÈGEMENTS DE PRÉLÈVEMENTS POUR LES ENTREPRISES LES PLUS TOUCHÉES PAR LA CRISE SANITAIRE
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1847,7 +1795,6 @@ Des indicateurs de performance ont été instaurés afin de suivre l’accès de
 ### INDICATEUR 2.4 Niveau moyen de l'aide au paiement de cotisations et contributions sociales
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 360 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1880,7 +1827,6 @@ Sur l’ensemble de l’année 2020 (données arrêtées au 28 février 2021), l
 Toutefois, le dispositif LFR 3 étant applicable uniquement sur une partie de l’année 2020, le montant de l’aide au paiement ne se rattache pas à l’ensemble des périodes d’emploi de l’année 2020. En effet, l’aide au paiement est déclarée en une seule fois, la période de rattachement étant alors le mois principal au cours duquel l’aide est déclarée en DSN. Les deux tiers du montant total de l’aide au paiement au titre des périodes d’emploi de février à mai 2020 pour les employeurs relevant des secteurs dits « S1 » et « S1 bis » et de février à avril 2020 pour les employeurs relevant des secteurs dits « S2 » ont ainsi été déclarés par les employeurs sur la période d’emploi de septembre (1 360 M€).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La majorité des employeurs éligibles le sont au titre des périodes d’emploi de février à mai 2020, pour le dispositif LFR 3 (seuls les employeurs S2 étaient éligibles au titre des périodes d’emploi de février à avril 2020). Pour quatre mois, le montant moyen de cotisations liquidées est de 4 131 M€. Si on prend comme hypothèse que l’ensemble de l’aide au paiement déclarée en 2020 correspond à l’application du dispositif LFR 3, le ratio pour quatre mois de cotisations liquidées est alors de l’ordre de 50 %.
 
@@ -1925,7 +1871,6 @@ Mode de calcul : Rapport entre le montant total de l’exonération Covid décl
 En l’absence de données sur l’ensemble de l’année 2020, l’indicateur ne prend pas en compte les déclarations des employeurs affiliés à la MSA. Pour ces employeurs, l’aide au paiement déclarée dans les DSN d’octobre et novembre 2020 était d’environ 31 M€ soit moins de 3 % du coût global.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 360 67 -->
 
 ### INDICATEUR 2.3 – Nombre d'établissements ayant bénéficié de l'aide au paiement de cotisations et contributions sociales
 
@@ -1972,7 +1917,6 @@ Pour bénéficier du dispositif d’exonération, l’activité principale des e
 Le nombre de travailleurs indépendants ayant bénéficié de la réduction ne sera connu qu’au cours de l’année 2021 après la déclaration de leurs revenus perçus en 2020.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Indicateur 2.2 « Niveau moyen de l'exonération de cotisations et contributions sociales »
 
@@ -1993,7 +1937,6 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble de 
 Entre février et septembre 2020 (données arrêtées suite aux remontées des DNS d’octobre 2020 au titre de la période d’emploi de septembre), le montant total de l’aide au paiement est de 1 614 M€, soit 78 % du montant total de l’aide au paiement déclarée en 2020. Si on prend comme hypothèse que cette aide au paiement se rattache aux périodes d’emploi de février à mai 2020, ce montant représente 19 % de la masse salariale des employeurs bénéficiaires sur ces périodes d’emploi, ce qui est cohérent avec l’application d'une aide au paiement égale à 20 % de la masse salariale sur les périodes d’emploi éligibles, l'écart s'expliquant  par une non-déclaration de l’ensemble de l’aide au paiement dans les DSN d’octobre au titre des périodes d’emploi de février à mai 2020.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 Compensation à la sécurité sociale des allègements de prélèvements pour PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES les entreprises les plus touchées par la crise sanitaire Programme n° 360 69 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2028,7 +1971,6 @@ Entre février et septembre 2020 (données arrêtées suite aux remontées des D
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2069,7 +2011,6 @@ Entre février et septembre 2020 (données arrêtées suite aux remontées des D
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Compensation à la sécurité sociale des allègements de prélèvements pour PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES les entreprises les plus touchées par la crise sanitaire Programme n° 360 71 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2092,7 +2033,6 @@ Entre février et septembre 2020 (données arrêtées suite aux remontées des D
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2133,7 +2073,6 @@ Le programme 360 a été créé par la LFR 3 qui l’a abondé d’un montant de
 - de la montée en charge progressive de l’application de ces mesures dans les déclarations effectuées par les employeurs qui conduisent à une sous-exécution en 2020. Des régularisations sont attendues en 2021.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 360 73 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2170,7 +2109,6 @@ Le programme 360 a été créé par la LFR 3 qui l’a abondé d’un montant de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2210,7 +2148,6 @@ La compensation s’effectue selon les mêmes modalités que celles applicables 
 Les modalités de compensation de l’aide au paiement sont définies à l’article 7 de la LFSS pour 2021. Celui-ci prévoit que l’ACOSS et la CCMSA reversent intégralement aux autres organismes de sécurité sociale les cotisations normalement dues, y compris l’aide au paiement dont l’employeur a bénéficié le cas échéant. L’aide au paiement est donc totalement neutre pour les différents organismes attributaires (Régimes de sécurité sociale, Unédic, FNAL, CADES, etc.).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 360 75 -->
 
 Le montant des crédits a été arrêté sur la base des prévisions disponibles et en fonction de l’évolution de la règlementation applicable en réponse à la crise sanitaire.
 

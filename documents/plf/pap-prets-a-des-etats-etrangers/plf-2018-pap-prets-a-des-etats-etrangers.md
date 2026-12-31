@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts à des États étrangers
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS À DES ÉTATS ÉTRANGERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLF 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -148,7 +145,6 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 - créditée des remboursements en capital effectués par l’Agence française de développement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DU COMPTE Prêts à des États étrangers Mission 9 -->
 
 ### La quatrième section est :
 
@@ -159,7 +155,6 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2018 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -187,7 +182,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Prêts à des États étrangers Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -206,7 +200,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -230,7 +223,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Prêts à des États étrangers Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -252,7 +244,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 851 -->
 
 # Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
@@ -270,7 +261,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -301,7 +291,6 @@ Compte tenu de la multiplicité des secteurs d’intervention, de la grande vari
 INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -338,7 +327,6 @@ Mode de calcul : Explication sur la construction de l’indicateur : la période
 La prévision 2017 (concernant les 6 protocoles signés en 2015) reste fixée à 83 % car si 5 d'entre eux ont été ou seront imputés dans le délai requis, le sixième a été imputé après la fin du délai de deux ans. La prévision 2018 est fixée à 80 % car sur les 5 protocoles signés en 2016, 4 d'entre eux (barrage au Kenya, fin de la LGV au Maroc, centre de calcul scientifique en Côte d’Ivoire, train urbain de Dakar au Sénégal) ont été ou seront signés dans le délai requis ; pour le dernier (station d’épuration au Kosovo), l'incertitude reste importante.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -363,7 +351,6 @@ La prévision 2017 (concernant les 6 protocoles signés en 2015) reste fixée à
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 19 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -386,7 +373,6 @@ La prévision 2017 (concernant les 6 protocoles signés en 2015) reste fixée à
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -399,7 +385,6 @@ La prévision 2017 (concernant les 6 protocoles signés en 2015) reste fixée à
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -413,7 +398,6 @@ La prévision 2017 (concernant les 6 protocoles signés en 2015) reste fixée à
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -450,7 +434,6 @@ Le chiffre des autorisations d’engagement sur années antérieures non couvert
 Par ailleurs, il faut noter que la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volant d’autorisations d’engagement non couvertes par des crédits de paiement. À noter également qu’un travail d’apurement des autorisations d’engagement est désormais effectué annuellement afin de ne conserver que des protocoles « vivants », l’objectif étant, ainsi, de fiabiliser le montant des restes à payer.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -488,7 +471,6 @@ Sur le plan sectoriel, la prédominance des transports s’explique pour une lar
 L’engagement juridique de l’État intervient lors de la signature de l’accord inter-gouvernemental de financement. L’impact budgétaire pour l’État est pluriannuel puisque les besoins de financement se matérialisent par des versements qui interviendront tout au long de la réalisation du projet financé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Autorisations d’engagement (AE)
 
@@ -507,7 +489,6 @@ En 2018, outre le projet de LGV au Maroc, les principaux décaissements prévus 
 Pour les AE comme pour les CP, il est important de garder en mémoire que la concrétisation de décisions de financement liées à des interventions dans des États étrangers dépend fortement d’un certain nombre de facteurs exogènes (forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation et de réalisation des marchés, recours in fine à des crédits de marché, etc.) faisant peser un aléa important sur les délais d’engagement et de versement.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 852 -->
 
 # Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -525,7 +506,6 @@ Pour les AE comme pour les CP, il est important de garder en mémoire que la con
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -546,7 +526,6 @@ A cet effet, la France en tant qu’important créancier public bilatéral des p
 ### INDICATEUR 1.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l’initiative en faveur des pays pauvres très endettés
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -577,7 +556,6 @@ Précisions méthodologiques
 Source des données : Rapports publics du Fonds monétaire international et de la Banque mondiale pour les pays éligibles à l’initiative PPTE Mode de calcul : La soutenabilité de la dette du pays considéré est évaluée à partir des analyses de soutenabilité de la dette réalisées par le Fonds monétaire international (FMI) et la Banque mondiale. Ces analyses permettent de classer les pays en trois catégories de risque de surendettement : fort, moyen ou faible. Dans une vision prospective, on considère que le critère de soutenabilité est rempli pour les pays classés dans les catégories à risque faible de surendettement (aucun dépassement des plafonds d’endettement sur les 20 ans à venir) ou à risque moyen (dépassement des plafonds uniquement en cas de chocs exogènes). En revanche, un pays présentant aujourd’hui des ratios satisfaisants mais étant considéré comme à fort risque de surendettement (dépassement des seuils plafonds dans tous les scénarios étudiés) est considéré comme ne remplissant pas le critère de soutenabilité.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -592,7 +570,6 @@ Ainsi, mi-2017 sur les pays du périmètre, un pays est en crise de dette (la Ga
 Cette tendance de dégradation risque de se poursuivre, d’où la prévision d’une baisse de l’indicateur en 2018.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -617,7 +594,6 @@ Cette tendance de dégradation risque de se poursuivre, d’où la prévision d�
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -640,7 +616,6 @@ Cette tendance de dégradation risque de se poursuivre, d’où la prévision d�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -653,7 +628,6 @@ Cette tendance de dégradation risque de se poursuivre, d’où la prévision d�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -681,7 +655,6 @@ Les recettes sont constituées des remboursements en capital qui sont effectués
 S’agissant des opérations d’annulation de créances, des crédits budgétaires du programme « Aide économique et financière au développement » de la mission « Aide publique au développement » sont sollicités pour indemniser l’AFD au titre des annulations relevant du cadre de traitements par le Club de Paris ou de décisions françaises (par exemple : dispositions des lois de finances pour 1990 et pour 1995, dites respectivement « Dakar 1 » et « Dakar 2 », annulant les créances d’APD sur certains pays d’Afrique sub-saharienne). Pour les créances portées directement par le Trésor, les annulations figurent dans le solde non reporté en loi de règlement.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -740,7 +713,6 @@ Totaux 268 450 000
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -778,7 +750,6 @@ Les montants d'AE et de CP demandés pour le PLF 2018 correspondent pour l'essen
 - au traitement de la dette du Zimbabwe, qui pourrait intervenir en 2018 dans le cadre de la reprise du dialogue entre les autorités zimbabwéennes et les institutions financières internationales. Ce traitement de dette supposera cependant au préalable l’apurement des arriérés importants accumulés par le Zimbabwe vis-à-vis des institutions financières internationales,
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 853 -->
 
 # Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
@@ -795,7 +766,6 @@ Les montants d'AE et de CP demandés pour le PLF 2018 correspondent pour l'essen
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -806,7 +776,6 @@ Les dépenses du programme 853 contribuent, à travers le financement de l’Age
 Conformément à la loi du 7 juillet 2014 d’orientation et de programmation relative à la politique de développement et de solidarité internationale, cette aide vise à promouvoir un développement durable dans les pays en développement, dans ses composantes économique, sociale, environnementale et culturelle. Elle participe activement à l’effort international de lutte contre la pauvreté, la faim et l’insécurité alimentaire et de réduction des inégalités sociales et territoriales, en favorisant un développement économique équitable et riche en emplois, en consolidant l’agriculture vivrière et familiale, en préservant les biens publics mondiaux, en luttant contre le changement climatique, ses effets et l’érosion de la biodiversité et en promouvant la paix durable, la stabilité, les droits de l’homme et la diversité culturelle. Ce programme comporte une action unique par laquelle l’État octroie des prêts à l’AFD à des termes très préférentiels (typiquement durée de 30 ans dont 10 ans de différé de remboursement en capital ; taux de 0,25%). Cette ressource à condition spéciale (RCS) permet à l’AFD d’octroyer des prêts concessionnels à des États ou à des entités non-souveraines dans les États étrangers, ou, ponctuellement, de mettre en œuvre pour le compte de l’État, des prêts à des institutions multilatérales. Sauf pour la ressource dédiée aux prêts multilatéraux, la nature subordonnée de la RCS lui confère le statut d’instrument de fonds propres (Tier2), consolidant ainsi la structure financière de l’AFD. D’autres programmes du compte de concours financiers (851 et 852), ainsi que deux autres programmes des ministères en charge de l’économie et des finances, relevant du budget général, participent à l’aide économique et financière au développement : le programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » et, le cas échéant, le programme 114 « Appels en garantie de l’État ». Dans la mesure où les crédits du présent programme complètent les crédits de bonification versés via le programme 110 pour le financement de l’activité de prêts bonifiés de l’AFD, il a été décidé que les objectifs structurants et les indicateurs de performance correspondants seraient communs aux programmes 110 et 853. Ils sont intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -831,7 +800,6 @@ Conformément à la loi du 7 juillet 2014 d’orientation et de programmation re
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -854,7 +822,6 @@ Conformément à la loi du 7 juillet 2014 d’orientation et de programmation re
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -867,7 +834,6 @@ Conformément à la loi du 7 juillet 2014 d’orientation et de programmation re
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -881,7 +847,6 @@ Conformément à la loi du 7 juillet 2014 d’orientation et de programmation re
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 41 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -915,7 +880,6 @@ Totaux 1 033 000 000 363 000 000 399 300 000 2 174 665 822
 L’évaluation des CP à ouvrir pour couvrir les engagements antérieurs au 31/12/2017 s’élève à 3,4 Md€. Ce montant tient compte d’un retrait d’engagements de 840 M€ d’AE antérieures à 2015 lié à la recapitalisation de l’AFD à raison de 280 M€ chaque année en 2015 et 2016, de 160 M€ en 2017 et 120 M€ en 2018. Ce retrait d’engagements diminue d’autant chaque année le besoin de CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -949,7 +913,6 @@ L’exécution du programme 853 est pluriannuelle : les AE ouvertes à l’AFD p
 La forte baisse des AE en 2018 par rapport à 2017 s’explique principalement par le fait qu’en 2017, le montant d’AE contribuait non seulement au financement des opérations courantes de l’AFD mais également aux prêts mis en œuvre par l’AFD pour le compte de l’État à l’Association internationale de développement (AID), le fonds concessionnel de la Banque mondiale, dans le cadre de sa 18ème reconstitution et au Fonds africain de développement (FAD), le fonds concessionnel de la Banque africaine de développement, dans le cadre de sa 14e reconstitution.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 43 -->
 
 Crédits de paiement (CP) : La demande de CP pour 2018 s’établit à 1 033 M€. Elle se décompose en : (i) 800 M€ dans le cadre de la reconstitution de l’AID, à la suite des AE ouvertes en 2017 ;
 
@@ -958,7 +921,6 @@ Crédits de paiement (CP) : La demande de CP pour 2018 s’établit à 1 033 M�
 (iii) Le solde de 208 M€ relève des activités courantes de l’AFD. Le besoin de CP pour les activités courantes de l’AFD est limité en 2018 du fait de la souscription par l’État d’une obligation perpétuelle de l’AFD pour 120 M€. Par cette opération, l’État apportera à l’agence 120 M€ de CP permettant de couvrir des AE antérieures à 2018, compte tenu du décalage entre l’octroi des prêts par l’AFD et leur décaissement au profit de ses contreparties. Ces ressources sont apportées sous forme de quasi-capital, en provenance du compte d’affectation spéciale « Participations financières de l’État » (CAS PFE). Une opération comparable est intervenue en 2015 et 2016 pour 280 M€, et en 2017 pour 160 M€. Au total, 840 M€ d’AE antérieures à 2015 seront donc couvertes par des CP du CAS PFE. C’est pourquoi le montant d’AE restant à couvrir par des CP sur le programme 853 devra être réduit de 840 M€ au total sur 2015, 2016, 2017, toutes choses égales par ailleurs. Les modalités de la recapitalisation de l’AFD figurent dans le projet annuel de performance du programme 731 « Opérations en capital intéressant les participations financières de l’État ».
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME 854 -->
 
 # Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
@@ -975,7 +937,6 @@ Crédits de paiement (CP) : La demande de CP pour 2018 s’établit à 1 033 M�
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -984,7 +945,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 L’objectif de ce programme est d'assurer la stabilité financière de la zone euro grâce à des prêts bilatéraux consentis par la France à un autre État membre de la zone euro. Créé par la loi n° 2010-463 du 7 mai 2010 de finances rectificative pour 2010, il correspond à la quatrième section du compte de concours financiers « Prêts à des États étrangers ». Ce programme a été mis en place en mai 2010 pour accorder des prêts bilatéraux à la Grèce (16,8 Md€ d’AE, accordés par la loi n° 2010-463 du 7 mai 2010 de finances rectificative pour 2010, dont seuls 11,4 Md€ ont été effectivement déboursés ; les 5,4 Md€ restants ont été annulés par la loi de règlement pour 2014). Il ne devrait plus être sollicité à l’avenir, du fait de la mise en place du Fonds européen de stabilité financière (FESF) en mai 2010, puis du Mécanisme européen de stabilité (MES) en octobre 2012. Celui-ci peut mobiliser des ressources financières et fournir, sous une stricte conditionnalité adaptée à l’instrument d’assistance financière choisi, un soutien à la stabilité de ses membres qui connaissent, ou risquent de connaître, de graves problèmes de financement, si cela est indispensable pour préserver la stabilité financière de la zone euro dans son ensemble ou de ses États membres. L’action du FESF et du MES se substitue ainsi aux prêts bilatéraux du programme. Le programme de prêts bilatéraux a donc été interrompu en décembre 2011 et aucun nouveau décaissement de prêt n’a été effectué depuis 2012. Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement en capital de la Grèce, attendu en 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1009,7 +969,6 @@ L’objectif de ce programme est d'assurer la stabilité financière de la zone 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1032,7 +991,6 @@ L’objectif de ce programme est d'assurer la stabilité financière de la zone 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 49 -->
 
 <!-- tableau id=p049-t237 pages=49 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1044,7 +1002,6 @@ L’objectif de ce programme est d'assurer la stabilité financière de la zone 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1058,7 +1015,6 @@ L’objectif de ce programme est d'assurer la stabilité financière de la zone 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 51 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1117,7 +1073,6 @@ Totaux 0
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 

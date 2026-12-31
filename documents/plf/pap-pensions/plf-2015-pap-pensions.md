@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -86,7 +85,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pensions
 
@@ -137,7 +135,6 @@ La première section retrace principalement :
 - les allocations temporaires d’invalidité (ATI).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PLF 2015 -->
 
 ### La deuxième section retrace :
 
@@ -148,7 +145,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Pensions 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -181,7 +177,6 @@ Le programme 743, « Pensions militaires d’invalidité et des victimes de guer
 51 335
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 Le programme 741 est consacré aux régimes de retraite et d’invalidité des fonctionnaires de l’État et est alimenté essentiellement par des contributions et cotisations.
 
@@ -248,7 +243,6 @@ Le programme 742 comporte, en dépenses, en vertu du décret n° 2004-1056 du 5 
 - les rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM) ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Pensions 11 -->
 
 - les frais de gestion du FSPOEIE et du fonds des RATOCEM ;
 
@@ -309,7 +303,6 @@ Les pensions militaires d’invalidité et les retraites du combattant représen
 [^1]: 1 Répartie sur 8 programmes (134, 150, 156, 212, 215, 216, 217 et 218) selon les effectifs d’ouvriers d’État qui y sont rattachés. 2 Placée sur le programme 613. 3 Respectivement, dans l'ordre du paragraphe précédent, le programme 198 « Régimes sociaux et de retraite des transports terrestres », le programme 195 « Régime de retraite des mines, de la SEITA et divers », le programme 129 « Coordination du travail gouvernemental », le programme 216 « Conduite et pilotage des politiques de l'intérieur », le programme 161 « Sécurité civile » et, pour les 3 dernières dépenses citées, le programme 169 « Reconnaissance et réparation en faveur du monde combattant ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 La progression tendancielle des dépenses du CAS Pensions nécessite un réajustement fréquent des recettes.
 
@@ -336,7 +329,6 @@ Concernant le programme 741, les dépenses de pensions des fonctionnaires civils
 Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d'augmentation des dépenses, les taux de contributions ont nettement progressé depuis la création du CAS Pensions. Les taux civils progressent en effet de 2,7 points de pourcentage par an en moyenne entre 2006 et 2015 et les taux militaires de 2,9 points.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Pensions 13 -->
 
 <!-- tableau id=p013-t132 pages=13 -->
 - **Titre** : Tableau : Évolution des taux des contributions employeurs de l’État
@@ -443,7 +435,6 @@ La subvention de l’État au fonds spécial des pensions des ouvriers des étab
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 Outre la subvention, la participation de l’État au financement des dépenses du FSPOEIE prend la forme d’une contribution patronale lorsqu’il est juridiquement l’employeur (26 % des recettes de contribution patronale provenant des autres employeurs : EP et entreprises du secteur de la défense). Le taux de cette contribution, fixé à 33,87 % pour l’année 2014, sera de 34,28 % à compter du 1er janvier 20154. Malgré l’augmentation tendancielle des taux de la contribution employeur et de la cotisation salariale, la diminution massive des effectifs de cotisants (37 108 au 31 décembre 2013 contre 93 147 au 31 décembre 1990, soit -3,9 % par an) engendre une baisse des recettes de cotisations qui explique une partie de la progression de la subvention d’équilibre.
 
@@ -474,7 +465,6 @@ Pour les années 2016 et 2017, les dépenses du CAS Pensions devraient poursuivr
 [^4]: 4 À compter du 1 er janvier 2012, le taux de la contribution employeur au FSPOEIE progresse comme la somme des taux de cotisation employeur vieillesse d’un salarié non cadre assujetti sur la première tranche de l’Arrco, conformément au décret n°2008-1328 du 15 décembre 2008 modifié (cotisation employeur de la Cnav, part patronale de la cotisation Arrco et taux employeur AGFF). 5 Les taux fixés par le décret n° 2012-1507 du 27 décembre 2012 s’appliqueraient ainsi encore en 2015.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Pensions 15 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -499,7 +489,6 @@ Pour les années 2016 et 2017, les dépenses du CAS Pensions devraient poursuivr
 (+ : excédent ;   - : charge)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -584,7 +573,6 @@ Pour les années 2016 et 2017, les dépenses du CAS Pensions devraient poursuivr
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ### Justifications des recettes affectées à la section n° 1 :
 
@@ -605,7 +593,6 @@ Dans un premier temps, l’article 42 de la loi n° 2010-1330 du 9 novembre 2010
 Dans un second temps, le décret n°2012-847 du 2 juillet 2012 a élargi les droits au départ anticipé pour carrière longue et a organisé le financement de cet élargissement par un relèvement supplémentaire du taux de cotisation de
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Pensions 19 -->
 
 +0,25 point entre 2012 et 2016, dont +0,05 point au 1er janvier 2015, qui conduisait à amener le taux à 10,80 % en 2020.
 
@@ -640,7 +627,6 @@ La ligne 26 retrace le versement par Orange de sa contribution employeur libéra
 Le montant global prévu pour 2015 est de 950,9 M€, soit 27,1 M€ de moins que l’exécution constatée en 2013 (978,0 M€), en raison de la contraction de l’assiette partiellement compensée par l’augmentation du taux d’équité concurrentielle (TEC). Le TEC est établi selon les règles définies à l’article 3 du décret n° 97-139 du 13 février 1997 relatif aux modalités de détermination et de versement de la contribution employeur à caractère libératoire mise à la charge de France Télécom. Ce taux, calculé sur la base des masses salariales et prestations sociales déclarées par Orange, inclut désormais les risques non communs, en application du c de l’article 30 de la loi n° 90-568 du 2 juillet
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 1990 modifié par l’article 20 de la loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012. Le TEC devrait s’établir en 2015 à environ 50,35 %.
 
@@ -681,7 +667,6 @@ La contribution des employeurs de fonctionnaires militaires détachés est prév
 Ces lignes correspondent aux recettes reçues au titre de la validation des services auxiliaires (VSA) prévue par l’article L. 5 du code des pensions civiles et militaires de retraite. Elles sont constituées des reversements, par le régime général d’assurance vieillesse (CNAVTS) et le régime complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec), des cotisations et des contributions perçues initialement au titre des périodes de travail effectuées en tant qu’agents non titulaires par les fonctionnaires titularisés qui ont demandé la validation de ces périodes en tant que fonctionnaires pour le calcul de leurs retraites.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Pensions 21 -->
 
 La validation des services auxiliaires (VSA) a été supprimée par l’article 53-II de la loi du 9 novembre 2010 portant réforme des retraites pour les fonctionnaires titularisés après le 1er janvier 2013, mais reste ouverte pour les fonctionnaires titularisés avant cette date, qui doivent déposer leur demande dans les deux années qui suivent leur date de titularisation. Cette recette va donc aller en diminuant. La prévision de recettes est estimée pour 2015 à 79,8 M€, contre 92,3 M€ reçus en 2013. Son montant effectif dépendra du volume de traitement des dossiers dans les ministères (en particulier aux ministères de l’Éducation nationale, et de l’Enseignement supérieur et de la recherche), susceptible de variation notamment au regard des comportements individuels.
 
@@ -708,7 +693,6 @@ Ces mécanismes réalisent une uniformisation partielle des effets financiers du
 Pour 2015, la situation démographique du régime, dans sa partie « base » et considéré dans son ensemble (civils et militaires), devrait être plus favorable que la situation moyenne des autres régimes de base ; les transferts de compensation se concrétiseraient donc par une dépense, et non une recette. Toutefois, la régularisation de fin d’année pourra se traduire par une faible dépense ou, comme en 2013, une faible recette (15 M€).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 #### Récupérations des indus de pension (lignes 67+68) :
 
@@ -741,7 +725,6 @@ Cette contribution au programme « Ouvriers des établissements industriels de l
 - le versement au titre des rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) (55,3 M€) : le ministère de la défense verse les provisions nécessaires au paiement de ses allocataires, dont il assure l’ordonnancement des arrérages à payer. Ces versements permettent d’effectuer le paiement des rentes RATOCEM, ainsi que les frais de gestion administrative facturés à ce fonds par la Caisse des dépôts et consignations, qui en assure la gestion ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Pensions 23 -->
 
 - la subvention de l’État au FSPOEIE (1 387 M€) : l’ensemble des ressources précédentes ne permet pas d’équilibrer le régime qui est affecté par un fort déséquilibre démographique (0,37 cotisant pour un pensionné en 2013). En conséquence, conformément aux dispositions de l’article 2 du décret n° 2004-1056 du 5 octobre 2004, l’État concourt à l’équilibre du régime par le versement d’une subvention du budget général et du budget annexe contrôle et exploitation aériens. La répartition de cette subvention entre huit programmes du budget général et un programme du budget annexe est réalisée au prorata des effectifs des pensionnés de chaque programme considéré. Afin d’assurer un niveau suffisant du solde cumulé de la section 2 du CAS Pensions, (qui devrait s’établir à +12 M€ à fin 2014) le montant de la subvention 2015 est supérieur de 126 M€ à celui inscrit en loi de finances initiale pour 2014.
 
@@ -780,7 +763,6 @@ Les recettes inscrites sur la ligne 89 correspondent à des versements inscrits 
 Il n’y a pas de recette inscrite sur la ligne 90, car cette ligne correspond à d’éventuels indus de pension.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 #### Financement des allocations de reconnaissance des anciens supplétifs (ligne 91) :
 
@@ -801,7 +783,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 [^6]: 6 Elle figurait jusqu’à l’exercice budgétaire 2013 sur le programme 128 « Coordination des moyens de secours » de la mission « Sécurité civile ».
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Pensions 25 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -833,7 +814,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -855,7 +835,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 741 -->
 
 # Pensions civiles et militaires de retraite et allocations temporaires d’invalidité
 
@@ -873,7 +852,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -906,7 +884,6 @@ Les pensions des fonctionnaires de l’État sont principalement financées par 
 Le taux de la retenue pour pension, qui s’élevait à 7,85 % du traitement brut indiciaire des fonctionnaires de 1991 à 2010, a fait l’objet depuis 2011 de trois mesures de relèvement. Tout d’abord, dans le cadre de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites (article 42), le décret n° 2010-1749 du 30 décembre 2010 a prévu un relèvement de 0,27 point par an entre 2011 et 2020 pour atteindre le niveau de 10,55 % alors en vigueur dans les régimes de droit commun (régime général et régimes complémentaires). Le décret n° 2012-847 du 2 juillet 2012 a instauré un relèvement progressif du taux de cotisation salarié de 0,25 point, entre novembre 2012 et 2016, aussi bien dans les régimes de droit commun que dans les régimes de retraite de la fonction publique. Enfin, dans le cadre de la dernière réforme des retraites, une augmentation du taux de cotisation salariale de + 0,3 point est prévue, concrétisée d’ores et déjà par un relèvement de 0,06 point au 1er janvier 2014 inscrit dans le décret n° 2013-1290 du 27 décembre 2013 et qui devrait se prolonger par des augmentations de + 0,08 point chaque année de 2015 à 2017. Le taux 2015 s’établirait ainsi à 9,54 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PROJET ANNUEL DE PERFORMANCES Programme n° 741 29 -->
 
 Le taux de la contribution employeur est fixé annuellement de façon à équilibrer ce programme, compte tenu des autres recettes propres, des dépenses prévisionnelles et du solde cumulé du compte depuis son ouverture.
 
@@ -935,7 +912,6 @@ Le CAS Pensions permet, en outre, d’identifier les engagements viagers de l’
 Comme exposé dans la présentation stratégique de la mission, la LOLF impose une double limitation de la dépense du CAS Pensions. D’une part, la gestion du compte, comprenant les programmes 741, 742 et 743, doit être équilibrée dans le sens où les dépenses ne peuvent pas excéder la somme des recettes constatées et du solde cumulé hérité des exercices budgétaires précédents, y compris en cours d’année. D’autre part, la dépense de chaque programme est limitée par les crédits inscrits en loi de finances. Comme le programme 741 représente la plus grande partie des dépenses et recettes du CAS Pensions, la qualité de sa budgétisation est particulièrement importante pour le CAS Pensions. À cette fin, l’amélioration constante de la qualité des prévisions est poursuivie et traduite dans les indicateurs de performance du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ### Pilotage et acteurs
 
@@ -968,7 +944,6 @@ c) Ils conduisent les travaux de maintien à niveau de leurs processus de transm
 [^7]: 7 Services maintenus : Ajaccio, Bordeaux, Clermont-Ferrand, Lille, Limoges, Marseille, Montpellier, Nantes, Paris, Toulouse, Tours, Rennes. 8 Ministère de la Justice, CDC, DGAC, Conseil d’État, IRD, IRSTEA, INSEE.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PROJET ANNUEL DE PERFORMANCES Programme n° 741 31 -->
 
 appropriées ; il contrôlera, au terme d’une montée en charge, l’exactitude et la régularité des montants recouvrés au profit du CAS Pensions ;
 
@@ -1001,7 +976,6 @@ Ce programme se décline en trois actions correspondant à trois types de financ
 ### INDICATEUR 1.1 Coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ### INDICATEUR 1.2 Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
@@ -1010,7 +984,6 @@ Ce programme se décline en trois actions correspondant à trois types de financ
 ### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1033,7 +1006,6 @@ Le sous-indicateur 1.1.2 « coût de gestion global d’un ressortissant du rég
 Le résultat correspond au coût moyen complet d’un ressortissant du régime, exprimé en euros. Cependant, il n’a pas directement de logique de performance puisque ces coûts ne relèvent ni du programme 741 ni du programme 156.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Ainsi, le responsable du programme 741 n’a aucune prise sur l’évolution ou la maîtrise des coûts des services de pensions situés dans les ministères employeurs. Leur évolution est d’ailleurs pour une part le résultat de décisions exogènes au programme.
 
@@ -1061,7 +1033,6 @@ Précisions méthodologiques
 L’indicateur de coût de gestion d’un ressortissant du régime des PCMR rapporte le coût global de gestion du régime des PCMR au nombre de ses ressortissants (pensionnés et actifs affiliés : 4,324 millions en 2013 et 4,348 millions en 2014). Les données de coûts agrègent les dépenses complètes du service des retraites de l’État (29,8 M€ en 2013 et 31,8 M€ en 2014) et des centres de gestion des retraites (CGR) de la DGFiP (32,2 M€ en 2013 et 32,0 M€ en 2014), pour leur partie relative au traitement des seules PCMR. Le coût de gestion ressort en augmentation de par la majoration comptable des coûts complets agents SRE issus des déversements. À compter de 2014, les coûts exposés par les employeurs pour préparer les dossiers de retraite sont inclus dans un sous-indicateur, selon la demande parlementaire, mais avec le risque d’instabilité propre à une procédure récente. La réforme de la gestion des retraites en cours aura pour effet de réduire fortement ces coûts, selon une trajectoire qui dépend en forte partie d’éléments exogènes au programme. Les coûts moyens par catégorie et administration connus en loi de finances pour 2014, et affectés aux effectifs de ces employeurs recensés au 01/01/2014, ont été augmentés du taux de contribution employeur au CAS Pensions normalisé à 41,1 % (taux dit « Lépine »), afin d’assurer leur homogénéité avec les coûts complets de personnel retenus au sein de la DGFiP, et appliqué au SRE ainsi qu’au réseau dans le cadre du calcul de l’indicateur. Fruit d’un recensement détaillé par programme en 2013, ces coûts moyens sont en 2014 directement issus des « documents prévisionnels de gestion des emplois et des crédits de personnel » (DPGECP) de la procédure budgétaire, avec un certain nombre de variations restant à expertiser entre 2013 et 2014, et qui ont plutôt conduit à majorer l’indicateur. La valorisation des actes de gestion amont s’élève ainsi à 54,274 millions d’euros sur l’année 2013. Rapporté au nombre des ressortissants du régime des PCMR, le coût unitaire amont est estimé à 12,5 € par ressortissant soit un coût de gestion global de 26,9 € pour 2013. Les données relatives au nombre de ressortissants portent sur les affiliés au régime au 31/12/N-2 et les pensionnés au titre du code des pensions civiles et militaires de retraite hors doubles comptes (c’est-à-dire pensionnés appartenant au régime PCMR et bénéficiant d’une pension de retraite ainsi que d’une pension de réversion) dont le nombre est estimé pour chaque année non échue.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 35 -->
 
 Source des données : Direction du budget / DGFiP - Service des retraites de l’État.
 
@@ -1095,7 +1066,6 @@ Les résultats du sous-indicateur 1.2.1 sont particulièrement sensibles à la v
 Dans le sous-indicateur 1.2.2, on retrouvera la tendance fortement baissière des effectifs donc du coût global incorporant les activités amont réalisées chez les employeurs ; ceux-ci sont concernés par la majorité des gains liés aux nouveaux processus issus de la réforme de la gestion des retraites. Toutefois, chaque réforme des retraites apporte de manière conjoncturelle des dépenses de mise en place. Sur le moyen terme, une cible de stabilisation de l’indicateur est donc raisonnable. Les pensions étant une dépense obligatoire pour laquelle les principaux paramètres d’évolution (taux de revalorisation des pensions, comportements de départ à la retraite) échappent au champ d’action du responsable de programme, la voie d’action de celui-ci se situe dans l’amélioration des coûts de gestion ressortant uniquement du SRE et du réseau de paiement, tout en offrant un service plus étendu.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 L’action sur les coûts du SRE est étroitement liée à la mise en œuvre de la réforme de la gestion au travers du Compte Individuel de Retraite (CIR), et notamment au rythme auquel les employeurs transféreront au service des retraites de l’État la gestion du processus de départ.
 
@@ -1124,7 +1094,6 @@ L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue ent
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 37 -->
 
 Précisions méthodologiques
 
@@ -1151,7 +1120,6 @@ Cet indicateur de contexte évalue les proportions des nouveaux retraités dont 
 Ces deux dispositifs devraient engendrer une incitation significative sur le comportement des fonctionnaires civils dans leur arbitrage « âge de départ à la retraite versus taux de la pension au départ ». La surcote encourage la poursuite d’activité des personnes ayant des carrières déjà longues, alors que la décote incite les personnes avec des carrières incomplètes à reporter leur départ.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 <!-- tableau id=p038-t130 pages=38 -->
 - **Titre** : Indicateur de suivi 2-1-1 : Âge moyen à la radiation des cadres
@@ -1199,7 +1167,6 @@ Cet indicateur est établi sur la base de l’ensemble des départs en retraite.
 Sources des données : DGFiP - Service des retraites de l’État, bases de flux annuels.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1228,7 +1195,6 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1255,7 +1221,6 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1270,7 +1235,6 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1294,7 +1258,6 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 43 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1383,7 +1346,6 @@ Totaux 500 000
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1437,7 +1399,6 @@ Les dépenses de pensions civiles, y compris pensionnés du secteur de l’ex-PT
 La prévision d’effectifs entrants pour 2014 comme pour 2015 tient compte des comportements de départs observés en 2013 et des observations des premiers mois de l’année 2014. Les prévisions d’effectifs utilisées pour estimer l’impact financier des nouvelles entrées tiennent compte des effets de la réforme des retraites de 2010, à savoir principalement la mesure d’âge, la mise en extinction des départs de parents de trois enfants et la suppression du traitement continué. Elles incluent aussi les effets du décret n° 2012-847 du 2 juillet 2012 étendant l’accès au dispositif carrières longues. Ce sont ainsi 54 100 entrées en paiement de pensions qui sont prévues pour 2014 (contre une prévision de 52 500 lors du PAP 2014) et 49 280 pour 2015. L’impact des décès des civils sur la dépense pour 2015 est estimée à - 488 M€ : cette évolution repose sur une prévision de 51 700 sorties9 de pensions. Les règles de liquidation des pensions de retraite des titulaires de la fonction publique d’État, et les évolutions de moyen terme des effectifs de pensionnés et de la dépense sont présentées en détail dans le Rapport sur les pensions de retraite de la fonction publique annexé au PLF, dit Jaune Pensions. Les dépenses de compensations démographiques pour le personnel civil sont estimées à 532 M€ en 2014. Pour 2015, l’estimation de ces dépenses s’établit à 418,8 M€. Il s’agit de transferts entre les régimes de retraite du système de retraite français permettant d’équilibrer en partie les différences de ratios démographiques. Le régime de retraite de l’État est contributeur net, aussi bien pour la partie personnel civil que pour la partie personnel militaire. Les dépenses de transfert entre l’État et la Caisse nationale de retraites des agents des collectivités locales (CNRACL) au titre de l’article 108 de la loi du 13 août 2004, fixant le cadre du dispositif de neutralisation financière des effets de la décentralisation entre la CNRACL et le régime de la fonction publique d’État et correspondant au remboursement pour l’année 2015 des pensions et des dépenses de compensation démographique au titre des agents de l’État ayant opté pour le statut de fonctionnaire territorial sont prévues à 253 M€. Les dépenses relatives aux affiliations rétroactives (AFR) aux régimes de droit commun des fonctionnaires civils radiés des cadres avant d’avoir accompli la durée de services minimale pour bénéficier d’une retraite de fonctionnaires, durée prévue aux articles L. 4 et R. 4-1 du code des pensions civiles et militaires de retraite, soit quinze années de services pour les fonctionnaires radiés des cadres jusqu’au 31 décembre 2010 et deux années de services pour les fonctionnaires radiés des cadres à compter du 1er janvier 2011. Ces dépenses correspondent au transfert du CAS Pensions vers les régimes de retraite d’accueil (CNAVTS pour la retraite de base, Ircantec pour la retraite complémentaire) des cotisations salariales et contributions employeurs correspondant aux périodes concernées. La dépense relative à ces affiliations rétroactives est estimée, pour 2015, à 12 M€. Enfin, les autres dépenses (remboursements aux agents des cotisations salariales acquittées à tort, remboursements aux employeurs des contributions acquittées à tort, frais de justice et intérêts moratoires) sont prévues à 6 M€, prévision basée sur l’exécution des années précédentes. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 45 -->
 
 <!-- tableau id=p045-t593 pages=45 -->
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -1450,7 +1411,6 @@ La prévision d’effectifs entrants pour 2014 comme pour 2015 tient compte des 
 [^9]: 9 Les sorties intègrent les décès des ayants-droits qu’ils donnent lieu ou non à l’ouverture d’un droit à un ayant-cause ainsi que les décès des ayants-cause.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 02 Militaires relevant du code des pensions civiles et militaires de retraite
 
@@ -1502,7 +1462,6 @@ Les dépenses de pensions militaires, sont estimées à 9 577 M€ pour 2014 (co
 Les prévisions de dépense des pensions militaires s’appuient sur une anticipation de 12 500 nouvelles pensions en 2014 et 12 000 en 2015, ainsi que sur une prévision de 18 700 décès de pensionnés militaires en 2015. Les règles de liquidation des pensions de retraite des militaires et les évolutions de moyen terme des effectifs de pensionnés et de la dépense sont présentées en détail dans le Rapport sur les pensions de retraite de la fonction publique annexé au PLF, dit Jaune Pensions. Les dépenses de compensations démographiques pour le personnel militaire sont estimées à 86 M€ en 2014. Pour 2015, l’estimation de ces dépenses s’établit à 113,4 M€. Les dépenses relatives aux affiliations rétroactives (AFR) au titre des militaires quittant l’armée sans avoir acquis de droit à pension au titre du régime des PCMR, c’est-à-dire avec une durée de service inférieure à quinze années pour les militaires dont le premier engagement a été conclu antérieurement au 1er janvier 2014 et à deux années pour les militaires dont le premier engagement a été conclu à compter du 1er janvier 2014, sont estimées à 269 M€ en 2015 dont 63 M€ au profit de l’Ircantec.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2015 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 47 -->
 
 Enfin, les autres dépenses (remboursements aux agents des cotisations salariales acquittées à tort, remboursements aux employeurs des contributions acquittées à tort, frais de justice et intérêts moratoires) sont prévues à 0,1 M€. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1540,7 +1499,6 @@ La charge liée aux allocations temporaires d’invalidité (ATI) a été estim�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 742 -->
 
 # Ouvriers des établissements industriels de l’État
 
@@ -1558,7 +1516,6 @@ La charge liée aux allocations temporaires d’invalidité (ATI) a été estim�
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l’État Programme n° 742 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1595,7 +1552,6 @@ Les recettes du programme pour 2015 seront en augmentation de +5 % (soit 94 M€
 - la contribution au FSPOEIE augmente de 126 M€ ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 742 Ouvriers des établissements industriels de l’État 51 -->
 
 - la subvention servant au financement des RATOCEM est moins importante de 3,6 M€ ;
 
@@ -1620,7 +1576,6 @@ Action n°1 : Prestations vieillesse et invalidité Action n° 3 : Autres dépen
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1651,7 +1606,6 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE). Mode de ca
 La prévision actualisée 2013 ainsi que la cible 2015 intègrent les impacts de l’élargissement de la mesure carrières longues (plus de 600 départs/an) et l’ajustement continu des moyens aux volumétries prévisionnelles à traiter. La hausse du nombre des contrôles prévisionnels de liquidation est estimée à 4 300 en 2014 (4 300 en 2015 puis 4 380 en 2017) pour tenir compte de la progression des dossiers transmis par le ministère de la défense en mai et juin 2014 liée à l’objectif de réduire le stock de pensions sous avance (2 300 pensions sous avance à fin 2013 contre 1 500 à fin 2012). La prévision annuelle du nombre de dossiers à contrôler à horizon 2017 est stable et repose à la fois sur la diminution du stock de pensions sous avance ainsi que le contrôle des liquidations au titre des départs prévus dans l’année. Dans ce contexte de croissance de l’activité par rapport à 2013, le coût unitaire de liquidation devrait être en retrait en 2014 par rapport à 2013. Il évolue à horizon 2017 pour tenir compte des hypothèses de volumétries à traiter et des effets prix sur la période.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 53 -->
 
 ### INDICATEUR 1.2 : Dépenses de gestion pour 100€ de pension
 
@@ -1696,7 +1650,6 @@ Précisions méthodologiques
 Source des données : Caisse des dépôts et consignations (FSPOEIE). Mode de calcul : Les applications informatiques ne permettent pas d’isoler les montants recouvrés dans l’année faisant référence à l’année en cours ainsi que les créances irrécouvrables correspondantes (un indu peut courir sur plusieurs années et peut se rattacher à une autre année que celle d’annulation). Le taux est obtenu en rapportant le montant brut des récupérations recouvrées dans l’année à la somme du montant brut des récupérations recouvrées et du montant des abandons de créances dans la même année. Ce taux se base sur les créances non recouvrées au-delà de deux mois de réclamation.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1725,7 +1678,6 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE). Mode de ca
 L’actualisation des dépenses de prestations versées aux ouvriers de l’État suit principalement l’effet des liquidations légèrement plus nombreuses que prévu. Un effet contraire se produit sur le niveau des pensions. Cet effet est modéré en 2014 (-0,3% sur le niveau des pensions vieillesse), tempéré par un niveau des pensions légèrement plus élevé que prévu sur l’atterrissage 2013 définitif.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 742 Ouvriers des établissements industriels de l’État 55 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1756,7 +1708,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l’État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1785,7 +1736,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 742 Ouvriers des établissements industriels de l’État 57 -->
 
 <!-- tableau id=p057-t237 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1800,7 +1750,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1839,7 +1788,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 59 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1902,7 +1850,6 @@ Totaux 8 820 000
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1947,7 +1894,6 @@ En 2015, le montant dévolu au règlement des pensions devrait évoluer à la ha
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 61 -->
 
 ### ACTION n° 03 Autres dépenses spécifiques
 
@@ -1994,7 +1940,6 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2015 du FSPOEIE 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 05 Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
@@ -2036,7 +1981,6 @@ Pour 2015, le montant total de la dépense est prévu à 55 320 000 €. En fonc
 Le fonds RATOCEM assure, pour le compte du ministère de la défense, le rôle de payeur des rentes d’accidents du travail des ouvriers civils des établissements militaires, attribuées par le service des pensions des armées (9 298 rentes au 31 décembre 2013 soit - 2,8 % par rapport à 2012, pour un montant total de 55,6 M€ en 2013 soit - 5,7 % par rapport à 2012). Le ministère de la défense verse au fonds RATOCEM les sommes nécessaires au paiement des rentes et pour couvrir les frais de gestion administrative facturés au régime (recette retracée au sein de la ligne de recettes n° 72 de la section n°2).
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 743 -->
 
 # Pensions militaires d’invalidité et des victimes de guerre et autres pensions
 
@@ -2053,7 +1997,6 @@ Le fonds RATOCEM assure, pour le compte du ministère de la défense, le rôle d
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2092,14 +2035,12 @@ Ce programme fait également intervenir d’autres gestionnaires et comptables :
 - l’Association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations sur-complémentaires de retraite versées à certains anciens agents de l’ORTF non-journalistes.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2015 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PROJET ANNUEL DE PERFORMANCES Programme n° 743 65 -->
 
 ### Objectifs et indicateurs
 
 Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indicateur, puisque ces dépenses ont vocation à être présentées dans les documents budgétaires des programmes support.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2136,7 +2077,6 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2015 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 67 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2171,7 +2111,6 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p068-t237 pages=68 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2186,7 +2125,6 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2015 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2228,7 +2166,6 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p070-t170 pages=70 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2259,7 +2196,6 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2015 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2305,7 +2241,6 @@ Le montant annuel du traitement d’un médaillé militaire est de 4,57 €.
 Au 31 décembre 2013, 144 576 légionnaires et médaillés militaires étaient susceptibles de percevoir un traitement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Il est à noter qu’un grand nombre d’ayants droit de la Légion d’honneur ne demandent pas leur traitement et, parmi ceux qui le font, nombreux sont ceux qui le reversent à la société d’entraide des membres de la Légion d’honneur.
 
@@ -2343,7 +2278,6 @@ Au 31 décembre 2013, le nombre de pensions militaires d’invalidité en paieme
 Le programme n° 169 « Reconnaissance et réparation en faveur du monde combattant » (mission « Anciens combattants, mémoire et liens avec la Nation »), à l’action « Administration de la dette viagère », intègre les crédits nécessaires au financement des pensions militaires d’invalidité et victimes de guerre ; il détaille par ailleurs, au sein de son projet annuel de performance, l’activité de gestion inhérente à cette action et propose dans ce cadre plusieurs objectifs accompagnés d’indicateurs de résultats.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2015 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
 <!-- tableau id=p073-t149 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2385,7 +2319,6 @@ Ce régime bénéficie, au 31 décembre 2013, à 871 personnes pour 1 368 minist
 Le programme n°  216 : « Conduite et pilotage des politiques intérieures », placé sous la responsabilité du ministre de l’Intérieur et inscrit au sein de la mission « Administration générale et territoriale de l’État », prévoit les crédits nécessaires au financement de ces pensions.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 04 Allocations de reconnaissance des anciens supplétifs
 
@@ -2440,7 +2373,6 @@ Aussi, à partir du 1er janvier 2015, le programme 169 versera les crédits néc
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2015 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 75 -->
 
 En application de la convention signée le 30 mars 1993 entre l’État et la Caisse des dépôts et consignations (CDC), la gestion de la compagnie du chemin de fer franco-éthiopien a été confiée à la CDC, cette dernière acceptant de procéder, au nom de l’État, aux opérations de paiement de pensions aux retraités justifiant de la nationalité française.
 
@@ -2478,7 +2410,6 @@ Cette action retrace les dépenses de pensions d’invalidité et de réversion,
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 07 Pensions de l’ORTF
 

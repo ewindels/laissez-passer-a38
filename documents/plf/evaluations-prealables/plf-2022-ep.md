@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -114,7 +113,6 @@ Ces différentes catégories ont été renseignées avec pour but d’éclairer 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 7 -->
 
 ### Article 2 : Indexation sur l'inflation du barème de l'impôt sur le revenu pour les revenus de 2021 et des grilles de taux par défaut du prélèvement à la source
 
@@ -180,7 +178,6 @@ C. – Au 1 du III de l’article 204 H :
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 » ;
 
@@ -245,7 +242,6 @@ C. – Au 1 du III de l’article 204 H :
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 9 -->
 
 » ;
 
@@ -288,7 +284,6 @@ Les contribuables aux revenus modestes et moyens bénéficient d'une décote con
 Au titre de l’imposition des revenus de l'année 2020, l’impôt dû est diminué, dans la limite de son montant, de la différence entre 779 € et 45,25 % de son montant pour les contribuables célibataires, divorcés ou veufs, et de la différence entre 1 289 € et 45,25 % de son montant pour les contribuables soumis à imposition commune.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 1.1.1.3. Les autres mesures d’allègement de l'IR des foyers modestes
 
@@ -333,7 +328,6 @@ Le PAS, qui s’applique depuis le 1er janvier 2019, permet notamment de supp
 Il prend la forme d’une retenue à la source prélevée par le débiteur des revenus lors du paiement des traitements, salaires, pensions et revenus de remplacement et d’un acompte contemporain prélevé directement sur le compte bancaire du contribuable pour les revenus fonciers, les revenus des travailleurs indépendants ou les pensions alimentaires.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 11 -->
 
 L’article 204 E du CGI prévoit que le PAS est liquidé en appliquant à l’assiette des revenus soumis au prélèvement 3 un taux synthétique, propre à chaque foyer, calculé par l’administration fiscale sur la base des dernières déclarations de revenus à sa disposition.
 
@@ -375,7 +369,6 @@ Les grilles de taux par défaut sont ajustées chaque année afin de coller, dan
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 [3L’assiette des salaires et pensions soumis à retenue à la source est constituée par le montant imposable à l’IR avant application de la déduction des frais professionnels ou de l’abattement de 10 %, étant rappelé que les débiteurs de salaires, pensions et revenus de remplacement procèdent déjà à ce calcul. L’assiette de l’acompte est constituée du montant des bénéfices ou revenus imposés au barème progressif de l’IR la dernière année pour laquelle l’impôt a été établi à la date du versement de l’acompte. 4 Tel peut être le cas, par exemple, en cas de contrat court de salarié non encore connu de l’administration fiscale ou de période de transition entre deux contrats de travail en cas de changement d’employeur.]
 
@@ -414,7 +407,6 @@ Ces dispositions permettront de neutraliser les effets de l’inflation sur le n
 Option n° 1   : Indexation des tranches de revenus du barème de l’IR ainsi que des seuils et limites qui lui sont associés sur la prévision d’évolution de l’IPC hors tabac de 2021 par rapport à 2020, soit 1,4 %, et ajustement, dans la même proportion, des limites des tranches de revenus des grilles de taux par défaut du PAS ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 13 -->
 
 Option n° 2    : Absence d’indexation.
 
@@ -477,7 +469,6 @@ Par ailleurs, plusieurs dispositifs, fiscaux ou non, comportent des dispositions
 - retenue à la source sur les sommes de source française payées à des personnes qui ne sont pas fiscalement domiciliées en France en contrepartie de prestations artistiques (article 182 A bis du CGI) ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 - application du taux minimum aux personnes qui ne sont pas fiscalement domiciliées en France (article 197 A du CGI) ;
 
@@ -532,7 +523,6 @@ Les nouvelles grilles de taux par défaut du PAS s’appliqueront aux revenus pe
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 15 -->
 
 <!-- tableau id=p015-t133 pages=15 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -605,7 +595,6 @@ La mise en place de ce dispositif ne requiert aucune consultation obligatoire.
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -622,7 +611,6 @@ Le dispositif proposé ne requiert pas de moyen particulier pour sa mise en œuv
 La disposition proposée est d’application pérenne.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 17 -->
 
 ### Article 3 : Sécurisation du champ des prestations de services éligibles au crédit d'impôt en faveur des services à la personne
 
@@ -655,7 +643,6 @@ Certains des services mentionnés à l’article D. 7231-1 du code du travail 
 Le II-1.3.2 de la circulaire de la direction générale des entreprises n° ECOI1907576C du 11 avril 2019 relative à la déclaration et à l'agrément des organismes de services à la personne (OSP) précise en outre que : « Les activités de l’organisme, hors du domicile, mais à partir ou vers celui-ci, ne peuvent bénéficier d’avantages fiscaux qu’à condition d’être comprises dans une offre globale incluant une activité effectuée au domicile. En matière de crédit d’impôt, la notion d’offre globale de services s’analyse au niveau du contribuable bénéficiaire du service. La prestation de transport n’est éligible au crédit d’impôt que si celle-ci constitue l’accessoire de la prestation effectuée au domicile du contribuable. Dès lors, le client doit avoir consommé au moins une activité exercée à son domicile à titre principal pour que la prestation de transport, accessoire, soit elle-même éligible. La notion d’offre globale de services ne s’analyse pas de la même manière en matière d’impôt sur le revenu et en matière de TVA, où l’offre de services s’analyse au niveau de l’entreprise, de sorte qu’une prestation de transport isolée peut bénéficier du taux réduit dans la mesure où l’entreprise proposerait une offre de service à domicile. Les activités soumises à l’obligation d’une offre globale sont les suivantes :
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 1. Accompagnement des enfants de moins de trois ans ou d’enfants de moins de dix-huit ans en situation de handicap dans leurs déplacements en dehors de leur domicile ;
 
@@ -706,7 +693,6 @@ D’une part, la décision restreint le champ des services à la personne éligi
 - l’accompagnement des enfants de moins de trois ans dans leurs déplacements en dehors de leur domicile (promenades, transport, actes de la vie courante) ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 19 -->
 
 - la prestation de conduite du véhicule personnel des personnes âgées, des personnes handicapées ou atteintes de pathologies chroniques du domicile au travail, sur le lieu de vacances ou pour les démarches administratives ;
 
@@ -741,7 +727,6 @@ Le présent article apporte une modification technique à l’article 199 sexd
 À titre d’exemples, l'accompagnement des enfants sur le parcours entre l’école et le domicile ou sur le lieu d’une activité périscolaire (gymnase, ludothèque, visite de zoo, etc.) continuera d’être admis, dès lors qu’il est lié à la garde d'enfant à domicile. De même, les livraisons de repas ou de courses au domicile d’une personne âgée, handicapée ou atteinte de pathologies chroniques seront éligibles dès lors qu’elles sont comprises dans un ensemble de services souscrit par le contribuable incluant des activités effectuées à sa résidence, comme l’entretien de la maison ou l’assistance dans les actes de la vie quotidienne.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -784,7 +769,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure proposée s’appliquera à compter de l’imposition des revenus de l’année 2021.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 21 -->
 
 <!-- tableau id=p021-t133 pages=21 -->
 - **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
@@ -845,7 +829,6 @@ Cette mesure n'a pas d'incidence environnementale.
 Cette mesure n'a pas d'impact direct sur la jeunesse.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -900,7 +883,6 @@ Le dispositif proposé ne requiert pas de moyen particulier pour sa mise en œuv
 La disposition proposée est d’application pérenne.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 23 -->
 
 ### Article 4 : Allongement des délais d'option pour les régimes d'imposition à l'impôt sur le revenu des entrepreneurs individuels
 
@@ -935,7 +917,6 @@ Ainsi, exception faite des contribuables relevant de plein droit et obligatoirem
 D’une part, l’option pour un régime réel BIC doit être exercée avant le 1er février de la première année au titre de laquelle le contribuable souhaite bénéficier de ce régime. L’option pour un régime réel  BA doit être formulée dans le délai de dépôt de la déclaration afférente à l'année précédant celle au titre de laquelle elle s'applique. Enfin, l’option pour le régime réel BNC doit être notifiée à l'administration dans le délai prévu pour le dépôt de la déclaration relative à l’année au titre de laquelle elle s’applique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 D’autre part, la renonciation à un régime réel d’imposition BIC, BNC ou BA doit être notifiée à l'administration avant le 1er février de l'année suivant la période pour laquelle l'option a été exercée ; à défaut, elle est tacitement reconduite chaque année.
 
@@ -974,7 +955,6 @@ L’option pour un régime réel BIC et la renonciation à un régime réel BI
 Compte tenu du délai contraint pour opter, les contribuables ne bénéficient pas de l’ensemble des informations utiles pour réaliser de manière éclairée le choix de leur régime d’imposition. Or le choix d’un régime micro peut se révéler pénalisant dans certaines conditions. C’est notamment le cas si l’entreprise engage un montant de charges supérieur au montant de l’abattement forfaitaire représentatif de charges prévu par ce régime, si elle réalise un déficit, si elle peut bénéficier d’un allègement fiscal dans des zones prioritaires ou du crédit d’impôt recherche, ou encore si ses obligations fiscales et comptables se révèlent insuffisantes pour les besoins de son développement  (accès au financement). À l’inverse, l’option pour un régime réel deviendra pénalisante pour une entreprise qui enregistre des charges réelles inférieures au taux forfaitaire du régime micro ou si les obligations comptables et fiscales supportées se révèlent trop complexes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 25 -->
 
 Dès lors, une modification des délais aujourd’hui applicables pour opter pour un régime réel BIC ou renoncer à l’option pour un régime réel BIC, BNC ou BA est nécessaire afin de simplifier et de faciliter pour le contribuable le choix de son option pour un régime d’imposition.
 
@@ -1023,7 +1003,6 @@ Le dernier alinéa du IV de l’article 69 du CGI doit être modifié (déla
 Le 5 de l’article 102 ter du CGI doit être modifié (délai pour renoncer à l’option pour un régime réel BNC).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -1090,7 +1069,6 @@ La mesure n’a pas d’incidence environnementale.
 La mesure n’a pas d’incidence sur la jeunesse.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 27 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -1145,14 +1123,12 @@ Ce dispositif fera l’objet de commentaires administratifs publiés au BOFiP.
 Aucun autre moyen n’est nécessaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 Cette disposition présente un caractère définitif. Elle s’applique aux options ou renonciations formulées à compter du 1er janvier 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 29 -->
 
 ### Article 5 : Aménagement des dispositifs d'exonération des plus-values de cession d'entreprises ou de cession de titres détenus par les chefs d'entreprise et renforcement du crédit d'impôt pour la formation des chefs d'entreprise
 
@@ -1199,7 +1175,6 @@ C. – A l’article 244 quater M :
 « I bis. – Pour les entreprises qui satisfont à la définition de la microentreprise donnée à l'annexe I au règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aide compatibles avec le marché intérieur en application des articles 107 et 108 du traité, le montant du crédit d'impôt est égal au double du produit déterminé au I. » ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 2° Après le III, il est inséré un III bis ainsi rédigé :
 
@@ -1240,7 +1215,6 @@ Cette exonération s’applique exclusivement aux PME au sens du droit de l’U
 Ce dispositif d’exonération est conditionné à la cession de l’intégralité de l’entreprise. Il vise donc à favoriser la transmission d’une activité lors du départ à la retraite de l’exploitant. Il permet également aux entrepreneurs indépendants, dont les retraites sont parfois modestes, de disposer au moment où ils cessent leur activité d’un capital retraite constitué en franchise d’impôt.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 31 -->
 
 La combinaison de ces deux objectifs explique l’encadrement temporel de l’exonération. En effet, il permet de s’assurer que la plus-value de cession constitue effectivement un capital retraite (le cédant cesse son activité) tout en tenant compte du temps nécessaire à assurer une transition dans des conditions permettant la poursuite de l’activité.
 
@@ -1287,7 +1261,6 @@ Le dispositif s'applique aux heures de formation effectuées jusqu'au 31 déce
 L’article 150-0 D ter du CGI prévoit l’application d’un abattement de 500 000 € sur les plus-values de cession réalisées par les dirigeants de PME faisant valoir leur droit à la retraite, sous réserve du respect de certaines conditions.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Ce dispositif a été introduit en 2006 afin de faciliter les transmissions d’entreprises, mais aussi de permettre au dirigeant cédant de se constituer un capital retraite.
 
@@ -1336,7 +1309,6 @@ Il est donc proposé d’élargir, de manière pérenne, les conditions d’appl
 Les plafonds permettant de bénéficier de l’exonération des plus-values en cas de transmission d’une entreprise individuelle ou d’une branche complète d’activité prévue à l’article 238 quindecies du CGI ne semblent plus adaptés aux réalités économiques, ce qui est susceptible de porter atteinte à la continuité de l’activité économique.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 33 -->
 
 Il est donc proposé de relever ces plafonds de 300 000 € à 500 000 € pour une exonération totale et de 500 000 € à 1 000 000 € pour une exonération partielle.
 
@@ -1375,7 +1347,6 @@ Cette mesure permettra de faciliter les transmissions d’entreprises, dans un c
 S’agissant du crédit d’impôt pour formation des dirigeants, le présent article double le montant de l’avantage fiscal pour les TPE, afin d’encourager leurs dirigeants à suivre les formations indispensables au maintien et au développement de leurs compétences. Ce renforcement de l’aide aux TPE se justifie par le poids significatif de l’activité du dirigeant lui-même dans les performances économiques de son entreprise.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -1434,7 +1405,6 @@ Option n° 1   : Le maintien d’un délai de 24 mois conduira certains explo
 Option n° 2   : Un allongement du délai prévu aux articles 150-0 D ter et 151 septies A du CGI pour procéder, suite à un départ à la retraite, à la cession de son entreprise permettra de faciliter la transmission des entreprises pour les exploitants les plus touchés par la crise sanitaire tout en respectant, du fait du caractère temporaire de la mesure, l’intention initiale du législateur de maintenir un lien étroit entre cession et retraite.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 35 -->
 
 ###### 2.2.4. Prorogation du dispositif prévu à l’article 150-0 D ter du CGI jusqu’en 2024
 
@@ -1487,7 +1457,6 @@ S’agissant des dispositions législatives, les articles 151 septies A, 238�
 Par ailleurs, la mesure de prolongation du délai de cession prévu par les articles 150-0 D ter, 151 septies A et 167 bis du CGI n’est pas codifiée du fait de son caractère temporaire. Il en est de même de la mesure de prorogation dans son ensemble jusqu’en 2024 du dispositif d'abattement visé à l'article 150-0 D ter du CGI.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -1538,7 +1507,6 @@ Cette mesure va avoir pour effet de favoriser les transmissions d’entreprises 
 Cette mesure aura également pour effet de favoriser la recomposition du tissu économique et de limiter les conséquences dommageables de la crise sur la valeur du capital-retraite des entrepreneurs individuels.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 37 -->
 
 S’agissant du crédit d’impôt pour formation des dirigeants, la mesure est susceptible d’inciter les dirigeants des entreprises, notamment les TPE, à suivre des formations. Elle pourrait contribuer ainsi à améliorer les performances des entreprises pour lesquelles une grande partie de l’activité repose sur celle des dirigeants.
 
@@ -1599,7 +1567,6 @@ Concernant l’article 238 quindecies du CGI, le coût de la modalité partic
 Concernant l’article 244 quater M du CGI (dépense fiscale n° 210 315), la dernière évaluation du coût annuel de ce dispositif est de 52 M€ (exécution 2020, PLF 2022). La part du crédit d’impôt pour les TPE de moins de dix salariés peut être estimée à environ 50 M€ (35 M€ à l’IR et 15 M€ à l’IS). Le doublement du crédit d’impôt pour formation des dirigeants au bénéfice des TPE entraînerait donc un coût supplémentaire annuel pour l’État estimé à environ 50 M€ en 2023, dernière année d’impact budgétaire de ce dispositif.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Concernant l’article 151 septies A du CGI (dépense fiscale n° 190 208), l’absence de données déclaratives spécifiques ne permet pas de chiffrer le coût de l’extension du bénéfice de l’exonération aux cessions de contrats de location-gérance à toute personne, dès lors que ces cessions s’accompagnent « de l’intégralité des éléments concourant à l’exploitation de l’activité qui a fait l’objet du contrat de location-gérance ou d’un contrat comparable ». Cette extension entraîne donc un coût non chiffrable à compter de 2022.
 
@@ -1638,7 +1605,6 @@ L’abattement fixe prévu à l’article 150-0 D ter du CGI est prorogé jus
 L’allongement du délai pour céder prévu aux articles 150-0 D ter et 151 septies A du CGI est une mesure temporaire.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 39 -->
 
 ### Article 6 : Faculté temporaire d'amortissement fiscal des fonds commerciaux
 
@@ -1673,7 +1639,6 @@ Le PCG ajoute à l’article 214-3, en ce qui concerne les règles d’amortis
 Dans ce cas, le fonds commercial est amorti sur sa durée d’utilisation ou, si cette durée ne peut être déterminée de manière fiable, sur dix ans.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Par mesure de simplification, les petites entreprises définies à l’article L. 123-16 du code de commerce peuvent de plein droit recourir à cette durée d’amortissement de dix ans, sans devoir démontrer que le fonds qu’elles acquièrent a une durée d’utilisation limitée. En pratique, sont concernées par cette mesure les entreprises qui ne dépassent pas deux des trois seuils suivants : un chiffre d’affaires inférieur ou égal à 12 M€, un total du bilan inférieur ou égal à 6 M€ et un nombre moyen de salariés qui ne dépasse pas 50.
 
@@ -1710,7 +1675,6 @@ L’évolution des règles comptables à compter de 2016 a conduit à une déco
 Le présent article confirme le principe de cette déconnexion fiscalo-comptable et prévoit de la suspendre temporairement pour les fonds commerciaux acquis entre le 1er janvier 2022 et le 31 décembre 2023 afin de faciliter la reprise de ces fonds, et ainsi la continuité de l’activité, dans le contexte actuel de sortie de crise et de soutien aux travailleurs indépendants.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 41 -->
 
 Cette mesure représente un effort budgétaire significatif en faveur de la reprise d’entreprises et permettra de fluidifier les transactions dans la période actuelle.
 
@@ -1755,7 +1719,6 @@ En outre, le 2° du I de l'article 34 de la loi organique n° 2001-692 du 1e
 La disposition proposée, qui affectera les ressources de l’État en 2022, a sa place en première partie du projet de loi de finances.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -1820,7 +1783,6 @@ La mesure, en encourageant la reprise d’entreprises et les opérations de rach
 La mesure n’a pas d’incidence environnementale.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 43 -->
 
 ###### 4.1.7. Impact sur la jeunesse
 
@@ -1863,7 +1825,6 @@ La mesure proposée présente donc un coût non chiffrable pour l’État sur un
 Néanmoins, des projections ont été effectuées sur le périmètre des seules petites entreprises au sens de l'article L. 123-16 du code de commerce à partir des montants d’immobilisations incorporelles créées ou acquises qu’elles ont déclarés dans leurs liasses fiscales au titre des exercices clos en 2019. Ces projections permettent d’estimer que le coût maximum pour l’État de l'amortissement fiscal des fonds commerciaux acquis par ces seules petites entreprises se serait élevé à 125 M€ par an et par génération en retenant une hypothèse de durée d’amortissement de dix ans. Ce coût étant générationnel, la dépense fiscale augmenterait dans les mêmes proportions la deuxième année d’application du dispositif. Ainsi, si cette projection chiffrée relative aux seules petites entreprises était transposée à la présente mesure (application aux acquisitions réalisées entre le  1er janvier 2022 et le 31 décembre 2023), le coût maximum pour l’État s’élèverait à 125 M€ en 2022, à 250 M€ de 2023 à 2032 et enfin à 125 M€ en 2033.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Cela étant, il est souligné que cette projection constitue un fort majorant pour les petites entreprises dès lors qu’elle porte sur l’ensemble des immobilisations incorporelles, à savoir, outre les fonds commerciaux, les brevets, concessions, droits d’auteurs, licences et autres immobilisations incorporelles, qu’elles soient créées ou acquises  (et non uniquement sur les immobilisations incorporelles acquises). À cet égard, la probabilité que le fonds commercial constitue l’essentiel des immobilisations incorporelles ne vaudrait que pour une partie de ces activités (tel est le cas du commerce de détail par exemple).
 
@@ -1894,7 +1855,6 @@ Aucun autre moyen n’est nécessaire.
 Cette disposition présente un caractère temporaire. Elle s’applique aux opérations d’acquisition de fonds commerciaux réalisées à compter du 1er janvier 2022 et jusqu’au 31 décembre 2023. Des modalités déclaratives seront prévues pour permettre de mesurer précisément ses effets.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 45 -->
 
 ### Article 7 : Mise en conformité avec le droit européen des retenues à la source applicables aux sociétés non résidentes
 
@@ -1931,7 +1891,6 @@ II. – Au D du I de l’article 84 de la loi n° 2017-1837 du 30 déce
 III. – Le I s’applique aux retenues à la source dont le fait générateur intervient à compter du 1er janvier 2022.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ## Évaluation préalable de l’article
 
@@ -1978,7 +1937,6 @@ Les sommes ainsi restituées donnent lieu à l'établissement d'une nouvelle imp
 Certains événements, notamment le retour à une situation bénéficiaire, mettent fin au report d'imposition et rendent définitivement exigibles les impositions concernées.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 47 -->
 
 ##### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -2005,7 +1963,6 @@ L’article 84 de la loi n° 2017-1837 du 30 décembre 2017 de finances po
 Enfin, l’article 31 de la loi n°2018-898 du 23 octobre 2018 relative à la lutte contre la fraude a étendu le champ d’application du taux de 75 % aux rémunérations visées à l’article 182 B du CGI bénéficiant à des personnes domiciliées ou établies dans un ETNC inscrit sur la liste de l’Union européenne et ne répondant pas aux critères fixés par celle-ci en matière de dispositifs offshore. Cet article a rendu par ailleurs la retenue à la source libératoire de l’impôt sur le revenu.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 1.2.4. Article 187 du CGI
 
@@ -2050,7 +2007,6 @@ En cela, ces dispositions ne sont pas conformes à l’article 56 du TFUE rela
 L’article 84 de la loi n° 2018-1837 du 30 décembre 2017 de finances pour 2018 tire les conséquences de la nouvelle trajectoire de baisse du taux de l’IS, qui atteint pour l’ensemble des sociétés 25 % à compter du 1er janvier 2022. L’article 187 du CGI doit donc être mis à jour afin de prendre en compte ce changement du taux normal de l’IS.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 49 -->
 
 ###### 1.3.4. Précisions sur le dispositif de restitution de retenue à la source prévu par l’article 235 quater du CGI
 
@@ -2093,7 +2049,6 @@ Option n°1 : Conserver le mode actuel de liquidation des retenues à la source
 Option n° 2   : Mettre en conformité les dispositifs de retenue à la source prévus aux articles 182 A bis et 182 B du CGI au regard de la libre prestation de services en permettant aux entités établies dans l’UE et l’EEE de calculer cette retenue à la source sur une base nette de charges. La prise en compte des charges directement supportées pour la perception des revenus soumis à cette RAS s’opérerait sur une base forfaitaire (10 %). Si l’entité justifie d’un montant de charges supérieur à celui résultant de l’abattement forfaitaire, elle peut alors formuler une réclamation a posteriori, dans les conditions prévues aux articles R* 196-1 et R* 196-3 du livre des procédures fiscales, pour obtenir une restitution de la RAS à raison des charges qu’elle peut justifier.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 2.1.3. Options relatives aux modifications de l’article 235 quater du CGI
 
@@ -2150,7 +2105,6 @@ La disposition proposée, qui affectera les ressources de l’État à compter d
 Modification des articles 182 B, 187, 235 quater et 235 quinquies du CGI.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 51 -->
 
 ##### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -2217,7 +2171,6 @@ La mesure n’a pas d’incidence environnementale.
 La mesure n’a pas d’incidence sur la jeunesse.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -2278,7 +2231,6 @@ Aucun autre moyen n’est nécessaire.
 Cette disposition présente un caractère définitif. Elle s’applique à compter des retenues à la source dont le fait générateur intervient à partir du 1er janvier 2022.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 53 -->
 
 ### Article 8 : Aménagement du dispositif de déduction exceptionnelle en faveur des équipements permettant aux navires et bateaux de transport de passagers ou de marchandises d'utiliser des énergies permettant de réduire les émissions de gaz à effet de serre ou la pollution atmosphérique
 
@@ -2319,7 +2271,6 @@ b) Après la première phrase, il est inséré une phrase ainsi rédigée :
 « Elle peut également déduire une somme égale à 105 % des coûts d’investissement supplémentaires s’il s’agit d’équipements mentionnés au second alinéa du 2° du I, lorsqu’elle prend en location un bien neuf mentionné au même I dans les conditions prévues au 1 de l'article L. 313-7 du code monétaire et financier, dans le cadre d'un contrat de crédit-bail ou de location avec option d'achat, conclu à compter du 1er janvier 2022 et jusqu'au 31 décembre 2024. » ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 2° Au deuxième alinéa, les mots : « dixième et onzième » sont remplacés par les mots : « onzième à treizième » ;
 
@@ -2356,7 +2307,6 @@ Ces déductions exceptionnelles s’appliquent aux navires armés au commerce ba
 L’assiette de la déduction est limitée aux coûts des investissements supplémentaires engagés par les entreprises et nécessaires pour aller au-delà des normes applicables dans l’Union ou pour augmenter le niveau de protection de l’environnement en l’absence de normes de l’Union.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 55 -->
 
 La déduction est répartie linéairement à compter de la mise en service des biens sur leur durée normale d'utilisation. En cas de cession ou de remplacement du bien avant le terme de cette période, elle n'est acquise à l'entreprise qu'à hauteur des montants déjà déduits du résultat à la date de la cession ou du remplacement, qui sont calculés prorata temporis.
 
@@ -2401,7 +2351,6 @@ Option n° 1    : Ne pas modifier le champ des investissements éligibles.
 Option n° 2   : Étendre la liste des sources d’énergie susceptibles de donner droit au bénéfice de la déduction exceptionnelle.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -2454,7 +2403,6 @@ Ce dispositif est conforme au droit de l’Union européenne. Le bénéfice de l
 Elle devra faire l’objet d’une information à la Commission européenne.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 57 -->
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -2515,7 +2463,6 @@ La mesure, qui vise notamment à assouplir les conditions d’éligibilité au d
 La mesure n’a pas d’incidence sur la jeunesse.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -2584,7 +2531,6 @@ Aucun autre moyen n’est nécessaire.
 Cette disposition présente un caractère temporaire.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 59 -->
 
 ### Article 9 : Simplification et mise en conformité avec le droit de l'Union européenne des règles de la TVA
 
@@ -2637,7 +2583,6 @@ ii) Il est complété par un 4° ainsi rédigé :
 « 3° Les livraisons de biens et les prestations de services destinées à des organismes internationaux autres que ceux mentionnés au 2° du I du présent article, reconnus comme tels par les autorités publiques françaises ou de l’ État d’accueil, membre de l’Union européenne, ainsi qu’à des membres de ces organismes, dans les limites et conditions fixées par les conventions internationales instituant ces organismes ou par les accords de siège ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 « 4° Les livraisons de biens et les prestations de services effectuées à destination des forces armées pour leur usage, pour l’usage de l’élément civil qui les accompagne ou pour l’approvisionnement de leurs mess ou cantines, lorsque les conditions suivantes sont cumulativement remplies :
 
@@ -2692,7 +2637,6 @@ b) Après le f du 2°, il est inséré un g ainsi rédigé :
 « g) Les appareillages, matériels et équipements pour handicapés bénéficiant du forfait de prise en charge prévu à l’article L. 165-1-1 du code de la sécurité sociale pour les produits innovants ou de la prise en charge transitoire prévue par l'article L. 165-1-5 du même code ; »
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 61 -->
 
 10° A l’article 278 bis :
 
@@ -2749,7 +2693,6 @@ b) Il est ajouté un IV ainsi rédigé :
 « Les assujettis bénéficiant du régime de franchise prévu à l'article 293 B peuvent souscrire l'état récapitulatif mentionné au II au moyen d'un formulaire papier conforme au modèle établi par l'administration des douanes.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 « B. – Les documents nécessaires à l'établissement de l'état récapitulatif mentionné au II doivent être conservés par les assujettis pendant un délai de six ans à compter de la date de l'opération faisant l'objet de cet état. » ;
 
@@ -2808,7 +2751,6 @@ Bénéficient d’exonérations de taxe sur la valeur ajoutée (TVA), dans certa
 - les forces armées des États membres faisant partie du traité de l’Atlantique Nord, lorsque celles -ci sont affectées à l’effort commun de défense.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 63 -->
 
 ###### 1.1.2. TVA sur les achats réalisés par des organismes européens chargés de la lutte contre la pandémie de COVID-19
 
@@ -2859,7 +2801,6 @@ Ces produits préparés à partir du sang ou de ses composants relèvent de disp
 Par principe, sont exonérées de TVA les opérations bancaires et financières. Toutefois, les personnes qui fournissent ces opérations disposent d’un droit d’option qui s’applique à l’ensemble des opérations qu’ils réalisent, sous réserve de certaines exceptions. L’option présente un caractère global, l’assujetti ne disposant pas de la faculté de l’appliquer opération par opération.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 1.1.9. Réglementation statistique européenne des modalités de déclaration des échanges intracommunautaires de biens et services
 
@@ -2902,7 +2843,6 @@ Le délai supplémentaire de deux mois pour la déclaration de la TVA sur les im
 Le a bis du paragraphe 1 de l’article 266 du CGI a été modifié lors de la transposition dans le droit national de l’article 73 bis de la directive TVA, par l’article 73 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, afin de préciser la base d’imposition du fournisseur ou du prestataire en cas d’utilisation de bons à usages multiples.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 65 -->
 
 ###### 1.2.6. Exigibilité de la TVA sur les livraisons de bien en cas d’acomptes
 
@@ -2941,7 +2881,6 @@ L’article 1788 A du CGI précise les sanctions applicables en matière d’i
 Le règlement (UE) n° 2019/2152 du Parlement européen et du Conseil du 27 novembre 2019 relatif aux statistiques européennes d’entreprises (dit règlement European Business Statistics – EBS) a abrogé plusieurs actes juridiques dans le domaine des statistiques d’entreprises, dont le règlement (CE) n° 638/2004 relatif aux statistiques communautaires des échanges de biens entre États membres (dit règlement Intrastat). Le règlement EBS vise à intégrer la statistique sur les échanges intracommunautaires de marchandises au sein de l’ensemble des statistiques d’entreprises, à compter du 1er janvier 2022 (avec une base juridique analogue à celle des autres statistiques d’entreprise).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Par ailleurs, la loi n° 51-711 du 7 juin 1951 modifiée constitue la base juridique de la statistique publique française. Elle permet de s’appuyer sur une structure commune de consultation des répondants aux enquêtes et des utilisateurs, le Conseil national de l’information statistique. Ces dispositions sont connues et intégrées par les entreprises.
 
@@ -2984,7 +2923,6 @@ La problématique soulevée concerne plus spécifiquement la situation des perso
 Il serait logique que ces personnes déclarent l'ensemble de leurs importations, comme c’est déjà le cas pour les AIC, sur la déclaration prévue à l'article 287 du CGI déposée auprès de la DGFiP. Toutefois, comme elles ne sont pas juridiquement qualifiées d'assujetties, la rédaction du 1° du I de l'article 1695 du CGI, en vigueur à compter du 1er janvier 2022, leur impose de déclarer la TVA à l’importation auprès des services de la DGDDI.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 67 -->
 
 Par ailleurs, afin d’accompagner la réforme de la collecte-déduction de la TVA à l’importation sur la déclaration de TVA en 2022 et faciliter les obligations déclaratives des entreprises, la DGFiP va préremplir les données relatives aux opérations d’importation sur les déclarations de TVA des redevables. Cette simplification des démarches des usagers ne s’avère toutefois pas compatible avec la possibilité laissée aux entreprises de bénéficier d’un délai déclaratif allongé de deux mois pour leurs opérations d’importation. En effet, le pré-remplissage des données au mois le mois serait inconciliable avec la faculté laissée aux redevables de choisir de ne pas inclure dans leur déclaration une fraction de TVA afférente aux opérations qu’ils ne souhaitent pas déclarer le mois courant et d’y ajouter une fraction de la TVA pour laquelle ils auraient appliqué le décalage lors des deux mois précédents.
 
@@ -3025,7 +2963,6 @@ Cette situation est incohérente avec le régime applicable aux médicaments. En
 Les dispositions de l’article 281 octies du CGI sont en partie devenues obsolètes en raison, d’une part, de l’exonération dont bénéficient le sang humain et ses produits dérivés dès lors qu’ils sont destinés à un usage thérapeutique direct et, d’autre part, des modifications intervenues dans le code de la santé publique.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 1.3.8. Option à la TVA pour les opérations bancaires et financières bénéficiant de l’exonération
 
@@ -3068,7 +3005,6 @@ L’objectif premier de cette mesure est de garantir le recouvrement de la TVA d
 - l’obligation de justifier de capacités financières ou de garanties suffisantes.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 69 -->
 
 ###### 1.4.4. Ajuster les règles relatives au recouvrement de la TVA à l’importation
 
@@ -3119,7 +3055,6 @@ L’objectif de la mesure est de donner un nouveau cadre juridique national à l
 - d’harmoniser les dispositions de production des statistiques relatives aux échanges intracommunautaires de biens avec celles de la production de l’ensemble des statistiques d’entreprises.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Par ailleurs, compte tenu de l’objectif de dématérialisation des échanges entre l’administration et les contribuables, le seuil de télédéclaration des états récapitulatifs, fixé à 2 300 000 €, n’a plus de raison d’être. L’ensemble des entreprises, sauf celles bénéficiant de la franchise en base prévue à l’article 293 B du CGI, devraient déclarer les états récapitulatifs sous format dématérialisé.
 
@@ -3184,7 +3119,6 @@ Option n° 1    : Maintenir le seuil de télédéclaration des états récapitu
 Option n° 2    : Supprimer ce seuil.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 71 -->
 
 ##### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -3249,7 +3183,6 @@ La suppression du seuil de télédéclaration des états récapitulatifs (option
 Dès lors, l’option n° 1 ne présente aucun avantage.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -3306,7 +3239,6 @@ Elle permet de faire bénéficier du taux réduit de la TVA « par anticipatio
 La nécessité de mettre à jour des dispositions obsolètes et d’éviter ainsi la confusion et l’insécurité juridique préside au choix de la mesure proposée.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 73 -->
 
 ###### 2.3.8. Réviser le périmètre de l’option à la TVA pour les opérations bancaires et financières bénéficiant de l’exonération
 
@@ -3369,7 +3301,6 @@ Les mesures proposées affectent l'équilibre budgétaire de l’année 2022 et
 Comme exposé ci-dessus, certaines dispositions de cet article permettent d’assurer la conformité de la législation française avec le droit de l’Union européenne.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -3434,7 +3365,6 @@ Les mesures n’ont pas d’impact sur la jeunesse.
 ###### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 75 -->
 
 #### Disposition fiscale
 
@@ -3485,7 +3415,6 @@ L’avancement de la date de l’exigibilité de la TVA sur les livraisons de b
 L’application du taux réduit de 5,5 % de la TVA aux produits destinés à l’alimentation humaine (à l’exception des produits de confiserie, chocolats et produits contenant du chocolat et du cacao, des margarines et graisses végétales et du caviar), quelles que soient les étapes de leur production et aux dispositifs médicaux innovants pour handicapés bénéficiant d’une prise en charge temporaire ou du forfait innovation et répondant aux mêmes conditions que les appareillages bénéficiant d’une prise en charge totale et définitive soumis au taux réduit, générera, faute de données disponibles, un coût non chiffrable pour l’État à compter de 2022.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 L’actualisation des dispositions relatives à l’application du taux réduit pour les produits sanguins est sans incidence budgétaire.
 
@@ -3530,7 +3459,6 @@ Néant.
 La mesure ne nécessite aucun suivi particulier.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 77 -->
 
 ### Article 10 : Suppression de dépenses fiscales inefficientes
 
@@ -3605,7 +3533,6 @@ V. – Au 3° du VI de l’article 51 de la loi de finances rectificative pou
 VI. – Au premier alinéa des II, II bis et II ter et au troisième alinéa du III de l'article 12 de la loi n° 96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville, la référence : « au deuxième alinéa du I de l'article 44 octies » est remplacée par la référence : « au premier alinéa du d du I de l’article 44 octies A ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 VII. – Le 1 du II de l’article 41 de la loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004 est abrogé.
 
@@ -3652,7 +3579,6 @@ Ces principes doivent permettre de cibler les dispositifs inefficients, car deve
 [^1]: [1 Article 17 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 (LPFP 2018-2022). Il s’agit des recettes nettes des remboursements et dégrèvements, majorées des dépenses fiscales. 2 Article 12 de la loi n° 2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009 à 2012. 3 Article 11 de la loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014. 4 Loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 79 -->
 
 5 L’article 11 de la LPFP 2009-2012 prévoyait le bornage dans le temps (quatre ans) de chaque dépense fiscale. L’article 16 de la LPFP 2012-2017 posait pour principe que la loi devait prévoir le bornage dans le temps des dépenses fiscales créées ou étendues, tandis que son article  18 prévoyait la réalisation et la remise au Parlement, chaque année, de l’évaluation d’un cinquième des dépenses fiscales, réductions, exonérations ou abattements d’assiette et de l’ensemble de ces dispositifs qui, aux termes du texte qui les avait institués, cessaient de s’appliquer dans les douze mois suivants. Enfin, l’article 20 de la LPFP 2018-2020 prévoit que les créations ou extensions de dépenses fiscales instaurées par un texte promulgué à compter du 1er janvier 2018 ne sont applicables que pour une durée maximale de quatre ans.]
 
@@ -3683,7 +3609,6 @@ Les intérêts des sommes inscrites sur les CEAF ouverts jusqu'au 31 décembre
 La loi n° 96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville a créé quarante-quatre zones franches urbaines (ZFU) en métropole et dans les départements d’outre-mer. Ces zones de « première génération » sont ouvertes depuis le 1er janvier 1997. La loi n° 2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine a créé quarante et une autres ZFU. Ces zones de « deuxième génération » sont ouvertes depuis le 1er janvier 2004.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Le dispositif dont la suppression est proposée prévoit un régime d’exonération d’impôt sur les bénéfices en faveur des entreprises implantées dans les ZFU dites de première et deuxième générations. Il s’applique aux activités existant dans les zones à leur date de création et à celles qui y sont créées entre cette date et le  2 avril 2006, dès lors qu’elles constituent des activités éligibles. Constituent des activités éligibles les activités industrielles, commerciales ou artisanales définies à l’article 34 du CGI, à l’exception des activités exclues, les activités de location d’immeubles à usage industriel ou commercial munis de leur équipement et les activités professionnelles non commerciales au sens du 1 de l'article 92 du CGI.
 
@@ -3716,7 +3641,6 @@ Les entreprises qui bénéficient de l’exonération d’IS prévu à l'article
 Les communes et les EPCI dotés d'une fiscalité propre peuvent ainsi exonérer de CFE les entreprises nouvelles qui bénéficient des exonérations d'impôt sur le revenu ou d'IS prévues à l'article 44 septies du CGI précité.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 81 -->
 
 ###### 1.1.2.9. Exonération temporaire de cotisation sur la valeur ajoutée des entreprises (CVAE) pour les entreprises bénéficiant de l'exonération d’IS pour reprise d'une entreprise ou établissement industriel en difficulté (dispositif fiscal dérogatoire)
 
@@ -3751,7 +3675,6 @@ Ce dispositif, prévu par l’article 44 octies du CGI, a été créé par la 
 La dernière modification du dispositif a été apportée par le décret n°  2019-559 du 6 juin 2019, qui a modifié le champ d’exclusion du dispositif au regard des zones de redynamisation urbaine.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 1.2.5. Exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées entre le 1er juillet 2007 et le 31 décembre 2021 pour reprendre une entreprise ou des établissements industriels en difficulté (dépense fiscale n° 300111)
 
@@ -3784,7 +3707,6 @@ L’article 1586 nonies du CGI prévoit que la valeur ajoutée des établissem
 Par conséquent, l’existence de cette exonération de CVAE est conditionnée par celle de l’exonération de CFE, décrite au 1.2.8.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 83 -->
 
 <!-- tableau id=p083-t133 pages=83 -->
 - **Titre** : Suppressions entrant en vigueur en 2022
@@ -3813,7 +3735,6 @@ nc : non chiffrable
 Dès 2017, le Gouvernement a engagé un travail de rationalisation des dépenses fiscales. Ainsi, la loi n°  2017-1837 du 30 décembre 2017 de finances pour 2018 a permis l’abrogation de quatorze dépenses fiscales. Cet effort a été accentué par la suite en 2018, 2019 et 2020. La loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 a prévu l’abrogation de dix-sept dépenses fiscales et l’avancement de la fin de leur fait générateur pour deux autres. La loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 a prévu l’abrogation de onze dépenses fiscales, la limitation dans le temps de l’application de dix dépenses fiscales, ainsi que la production de rapports d’évaluation pour sept autres. Enfin, l’article 66 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 a prévu l’abrogation de deux dépenses fiscales, tandis que son article 144 a prévu l’évaluation d’une dépense fiscale (cf. tableaux ci-dessous).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 <!-- tableau id=p084-t135 pages=84 -->
 - **Titre** : Dépenses fiscales supprimées en loi de finances pour 2018 :
@@ -3862,7 +3783,6 @@ Dès 2017, le Gouvernement a engagé un travail de rationalisation des dépenses
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 85 -->
 
 <!-- tableau id=p085-t409 pages=85-86 -->
 - **Titre** : Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2020 :
@@ -3900,10 +3820,8 @@ Dès 2017, le Gouvernement a engagé un travail de rationalisation des dépenses
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 87 -->
 
 <!-- tableau id=p087-t135 pages=87 -->
 - **Titre** : Dépenses fiscales supprimées ou sur lesquelles un rapport a été prévu en loi de finances pour 2021 :
@@ -3948,7 +3866,6 @@ Enfin, ce dispositif crée un risque d’effet d’aubaine car il ne différenci
 Pour toutes ces raisons, il convient de supprimer cette dépense fiscale du CGI.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 1.3.2.6. Exonération, sur agrément, des bénéfices réinvestis dans l'entreprise pour les sociétés de recherche et d'exploitation minière dans les départements d'outre-mer (dépense fiscale n° 300303)
 
@@ -3997,7 +3914,6 @@ Option n° 2    : Cette option permet de supprimer des dispositifs qui sont obs
 Pour chacun des dispositifs concernés, l’option n° 2 est conforme à l’objectif du Gouvernement de supprimer les dépenses fiscales et dispositifs fiscaux dont l’utilité n’est plus attestée aujourd’hui et contribue à la simplification du droit fiscal.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 89 -->
 
 #### 3. Dispositif juridique
 
@@ -4048,7 +3964,6 @@ S’agissant de l’exonération temporaire de CFE pour les entreprises bénéfi
 - Modification de l’article 1464 B du CGI.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 S’agissant de l’exonération temporaire de CVAE pour les entreprises bénéficiant de l'exonération d’IR ou d’IS pour reprise d'une entreprise ou établissement industriel en difficulté :
 
@@ -4101,7 +4016,6 @@ En effet, le bénéfice d’imputation sur lequel le déficit constaté au titre
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 91 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -4180,7 +4094,6 @@ Les mesures n’appellent pas de textes d’application autres que les textes de
 Ces mesures de suppression feront l’objet d’un commentaire au bulletin officiel des finances publiques (BOFiP).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -4191,7 +4104,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 La disposition est d’application pérenne et ne requiert aucun suivi particulier.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 93 -->
 
 ### Article 11 : Fixation pour 2022 de la dotation globale de fonctionnement (DGF) et des variables d'ajustement
 
@@ -4230,7 +4142,6 @@ C. – Le deuxième alinéa du I de l’article 1648 A du code général des imp
 « Au titre de 2022, le montant à verser est égal au montant versé en 2021. »
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 III. – Pour chacune des dotations minorées en application du XVIII et du XIX du 8 de l’article 77 et des 1.5 et 1.6 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, le montant de la minoration est réparti entre les collectivités ou établissements bénéficiaires de la dotation au prorata des recettes réelles de fonctionnement de leur budget principal telles que constatées dans les comptes de gestion afférents à l’exercice 2020. Si, pour l’une de ces collectivités ou l’un de ces établissements, la minoration de l’une de ces dotations excède le montant perçu en 2020, la différence est répartie entre les autres collectivités ou établissements selon les mêmes modalités. Pour la minoration de la dotation mentionnée au deuxième alinéa du I de l’article 1648 A du code général des impôts, les collectivités bénéficiaires au sens de la première phrase du présent alinéa s’entendent des départements.
 
@@ -4261,7 +4172,6 @@ En 2021, le montant de la DGF était égal à celui réparti en 2020, auquel  o
 - une majoration de 2 M€ afin d’abonder le fonds d’aide au relogement d’urgence (FARU).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 95 -->
 
 S’agissant des variables d’ajustement :
 
@@ -4290,7 +4200,6 @@ L’article 77 de la loi de finances pour 2019 a élargi le périmètre des vari
 L’article 73 de la loi de finances pour 2020 a élargi le périmètre des variables d’ajustement au prélèvement sur les recettes de l’État relatif au « Versement transport ».
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -4333,7 +4242,6 @@ Pour ce qui est des variables d’ajustement, elles permettent d’adapter la tr
 La minoration des variables d’ajustement et le plafonnement du prélèvement sur les recettes de l’État relatif au « Versement transport » permettent de garantir la trajectoire des concours financiers de l’État aux collectivités territoriales fixée par le Gouvernement.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 97 -->
 
 #### 3. Dispositif juridique
 
@@ -4394,7 +4302,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure proposée n’a pas d’incidences micro- ou macroéconomiques directes.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -4431,7 +4338,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 99 -->
 
 ### Article 12 : Expérimentation de la recentralisation du revenu de solidarité active
 
@@ -4464,7 +4370,6 @@ Une fois ces démarches engagées, ces organismes servent, à titre d'avance, le
 3° Par dérogation à l’article L.262-12, les organismes mentionnés à l’article L. 262-16 statuent sur les demandes de dispenses, mettent fin au versement du revenu de solidarité active ou le réduisent.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 4° Par dérogation à l’article L.262-13 :
 
@@ -4501,7 +4406,6 @@ a) Le I est ainsi rédigé :
 « i) Les conditions dans lesquelles le revenu de solidarité active est instruit, attribué, servi et contrôlé, pour le compte de l’État, par les organismes mentionnés à l’article L.262-16 ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 101 -->
 
 « ii) Les objectifs fixés par l’État à ces organismes pour l’exercice des compétences déléguées, ainsi que les modalités de contrôle et d’évaluation de leur réalisation, notamment en matière d’instruction et de lutte contre la fraude ;
 
@@ -4538,7 +4442,6 @@ e) Le dernier alinéa est ainsi rédigé :
 13° Par dérogation à l’article L.262-38, les directeurs des organismes mentionnés à l’article L. 262-16 procèdent à la radiation de la liste des bénéficiaires du revenu de solidarité active.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 14° Par dérogation à l’article L.262-40 :
 
@@ -4571,7 +4474,6 @@ d) Le dernier alinéa est ainsi rédigé :
 « Le recouvrement de la créance détenue par l’un des organismes mentionnés à l’article L.262-16 à l’encontre d’un bénéficiaire du revenu de solidarité active dont le lieu de résidence, est transféré dans un autre département ou qui élit domicile dans un autre département, transféré en principal, frais et accessoires au département d’accueil. La créance ainsi recouvrée est transférée à l’organisme du premier lieu de résidence.» ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 103 -->
 
 20° Par dérogation à l’article L. 262-47, toute réclamation dirigée contre une décision relative au revenu de solidarité active fait l’objet, préalablement à l’exercice d’un recours contentieux, d’un recours administratif auprès de la commission de recours amiable qui connaît des réclamations relevant de l’article L. 142-1 du code de la sécurité sociale.
 
@@ -4598,7 +4500,6 @@ VI. - Le transfert expérimental prévu au I du présent article s'accompagne de
 Le montant du droit à compensation au profit de l’État est égal à la moyenne, sur la période de 2018 à 2020, des dépenses actualisées relatives aux allocations mentionnées aux articles L. 262-2 et L. 522-14 du code de l'action sociale et des familles exposées par les départements et retracées dans leur compte de gestion, incluant la valorisation financière des emplois exprimés en équivalent temps plein travaillé affectés à l'attribution des allocations non transférés à l'État.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 VII. - A compter du 1er janvier 2022, afin d’assurer le financement du droit à compensation défini au second alinéa du VI, l’État suspend le versement aux départements concernés des fractions du produit de la taxe intérieure de consommation sur les produits énergétiques allouées à ces derniers au titre de la compensation du transfert du revenu minimum d'insertion et de la généralisation du revenu de solidarité active en application de l'article 59 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004 et de l'article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009, ainsi que le versement des ressources allouées au titre du fonds défini à l'article L. 3334-16-2 du code général des collectivités territoriales et du dispositif de compensation péréquée défini à l'article L. 3334-16-3 du même code.
 
@@ -4629,7 +4530,6 @@ a) Le deuxième alinéa est complété par une phrase ainsi rédigée :
 « Les départements expérimentant la recentralisation du revenu de solidarité mentionné à l’article L. 262-2 du code de l’action sociale et des familles ne bénéficient plus de ce dispositif à compter du 1er janvier 2022 et pendant la durée de l’expérimentation. » ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 105 -->
 
 b) Le a du 2° du II est complété par une phrase ainsi rédigée:
 
@@ -4662,7 +4562,6 @@ Avant même la création du RSA, l’article 47 de la loi de finances pour 2006 
 En outre, à la suite de l’adoption du Pacte de confiance et de responsabilité du 16 juillet 2013, de nouvelles ressources ont été mises à la disposition des départements pour permettre d’assurer la compensation financière des revalorisations exceptionnelles du montant forfaitaire du RSA actées entre 2013 et 2018.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Les articles 42, 77 et 78 de la loi de finances pour 2014 ont mis en place trois nouvelles ressources :
 
@@ -4695,7 +4594,6 @@ Le RSA a été modifié par la loi n° 2015-994 du 17 août 2015 relative au dia
 Selon l’article L. 262-1 du code de l’action sociale et des familles (CASF), le RSA « a pour objet d'assurer à ses bénéficiaires des moyens convenables d'existence, de lutter contre la pauvreté et de favoriser l'insertion sociale et professionnelle ». Il constitue un dernier filet de sécurité pour les personnes totalement dépourvues de ressources ou avec des ressources très faibles.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 107 -->
 
 Conformément à l’article L. 262-13 du CASF, le RSA est attribué par le président du conseil départemental du département dans lequel le demandeur réside ou a élu domicile. Le conseil départemental peut toutefois déléguer l'exercice de tout ou partie de cette compétence.
 
@@ -4728,7 +4626,6 @@ Cette augmentation s’explique tant par l’augmentation du nombre de demandes 
 En 2020, les dépenses de RSA figurant dans les comptes de gestion des départements sont supérieures de 7,5 % à celles de 2019.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 En dépit des efforts d’accompagnement financier de l’État en la matière, le poids du financement du RSA dans le budget des départements a un impact significatif sur les actions menées au titre de leur rôle de chef de file de l’action sociale. Il contraint leur budget de fonctionnement, réduisant de facto leurs marges financières pour développer des propositions d’insertion aux bénéficiaires du RSA. L’évolution du nombre d’allocataires du RSA étant hétérogène sur le territoire national, cette contrainte est plus forte pour les départements qui ont été confrontés à une forte hausse du nombre de bénéficiaires depuis la décentralisation de la prestation.
 
@@ -4765,7 +4662,6 @@ Si ce principe est opérant dans le cadre des mouvements de décentralisation, c
 Ce principe de neutralité budgétaire a été également appliqué lors des opérations de recentralisation du RSA opérées par l’article 81 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 et l’article 77 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 au profit de la collectivité territoriale de Guyane, du Département de Mayotte et du département de La Réunion.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 109 -->
 
 Par parallélisme avec ces nombreux précédents, le projet expérimental de recentralisation du RSA respectera également ce principe.
 
@@ -4816,7 +4712,6 @@ S’agissant du périmètre géographique de l'expérimentation :
 - Option 2 : La recentralisation pour les seuls départements volontaires est plus opportune pour ne pas imposer l’expérimentation aux départements ne le souhaitant pas. De plus, il ne suffit que d'un échantillon de départements pour pouvoir tirer les conclusions d'une expérimentation.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 S’agissant du champ d'action de l'expérimentation :
 
@@ -4845,7 +4740,6 @@ S’agissant de la période de référence :
 - Option 2 : l’option d’un triennal, plus favorable aux départements volontaires que le choix de la seule dernière année constatée, a été récemment retenue par le législateur pour les mesures de recentralisation du RSA dans certains outremers (Guyane et Mayotte en 2019 et La Réunion en 2020). Dans le cas de ces derniers, la période de référence a été calculée sur la moyenne annuelle des dépenses réalisées au cours des trois années précédant la recentralisation. Cette modalité conduirait à retenir, pour la présente expérimentation, la moyenne triennale sur la période 2019 à 2021. La crise a toutefois entraîné une hausse exceptionnelle des dépenses de RSA en 2020, qui devraient demeurer à un niveau au moins similaire en 2021. Aussi, afin d’assurer un montant de reprise financière qui soit équitable pour les départements expérimentateurs, alors même que la mesure est supposée les aider à dégager des marges de manœuvre financières supplémentaires pour intensifier leurs politiques d’insertion, la période de référence retenue pour le calcul de la compensation financière à l’État couvre les années 2018 à 2020. En intégrant l’année 2020, la période permet de tenir compte dans la compensation du ressaut des dépenses de RSA qui sont susceptibles de demeurer à un niveau élevé au cours des prochaines années, au-delà du caractère structurellement dynamique du RSA. En retenant l’année 2018 et non l’année 2021, la période permet toutefois de lisser l’effet conjoncturel auquel sont soumises actuellement les dépenses de RSA et ainsi d’assurer un montant de compensation plus représentatif de ce qu’a été le poids des dépenses du RSA pour les départements expérimentateurs dans les années récentes.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 111 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -4878,7 +4772,6 @@ L’option consistant à assurer la neutralité financière de l’expérimentat
 Cette option, cohérente avec les précédents en matière de recentralisation, permet en effet d’assurer au mieux la soutenabilité financière du dispositif pour l’État durant toute la phase d’expérimentation, dans un contexte de dynamisme renforcé de la dépense de RSA dans les années à venir. Elle permet également de valoriser dans le droit à compensation les coûts de gestion que devra assumer l’État à l’issue de la recentralisation du dispositif.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Elle permet également d’expérimenter le dispositif de recentralisation dans un cadre financier identique à celui qu’il serait si celui-ci devait être pérennisé pour un certain nombre de départements expérimentateurs à son issue, sur le modèle des précédents existants en la matière. Ces conditions permettront ainsi une évaluation plus fidèle des effets de cette expérimentation sur l’amélioration des finances des conseils départementaux.
 
@@ -4923,7 +4816,6 @@ Le dispositif revêt un caractère expérimental. Il a donc une durée limitée 
 Les dispositions envisagées s'appliqueront dès le lendemain de la publication de la loi au Journal officiel de la République française.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 113 -->
 
 ###### 3.4.2. Application dans l'espace
 
@@ -4968,7 +4860,6 @@ La mesure n’a pas d’incidences environnementales.
 La mesure n’a pas d’impact direct sur la jeunesse.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -5021,7 +4912,6 @@ Les départements intéressés disposeront d’un délai d’un mois à compter 
 Une évaluation de l’expérimentation sera engagée conjointement par l’État et chacun des départements retenus, six mois avant la fin de l’expérimentation.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 115 -->
 
 ### Article 14 : Mesures relatives à l'ajustement des ressources affectées à des organismes chargés de missions de service public
 
@@ -5064,7 +4954,6 @@ I. – Le tableau du I de l’article 46 de la loi n° 2011-1977 du 28 décembr
 18° A la quarante-septième ligne, colonne C, le montant : « 23 878 » est remplacé par le montant : « 22 830 » ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 19° A la quarante-huitième ligne, colonne C, le montant : « 10 893 » est remplacé par le montant : « 7 751 » ;
 
@@ -5109,7 +4998,6 @@ Afin de mieux contrôler les ressources de ces organismes et de renforcer la por
 - les affectations visées ne sont pas remises en cause dans leur principe, mais l’affectation n’est autorisée que dans la limite d’un plafond ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 117 -->
 
 - l’ensemble des plafonds est porté par un article unique de loi de finances (article 46 de la LFI 2012) auquel chaque mesure particulière d’affectation fait référence. Les plafonds sont présentés sous la forme d’un tableau unique, à l’instar des états législatifs annexés aux lois de finances.
 
@@ -5128,7 +5016,6 @@ S’agissant spécifiquement de la variation du plafond de certaines taxes affec
 - La Contribution vie étudiante et de campus (CVEC) a été instituée par l’article 12 de la loi n° 2018-166 du 8 mars 2018. Elle est prévue à l’article L 841-5 du code de l’éducation. Elle vise à favoriser l'accueil et l'accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d'éducation à la santé réalisées à leur intention. Le produit de cette taxe est affecté aux établissements publics d'enseignement supérieur, aux établissements mentionnés aux articles L. 443-1 et L. 753-1 du code de l’éducation ou à l'article L. 1431-1 du code général des collectivités territoriales dispensant des formations initiales d'enseignement supérieur, aux établissements d'enseignement supérieur privés d'intérêt général, ainsi qu’aux centres régionaux des œuvres universitaires et scolaires (CROUS). La contribution est due chaque année par les étudiants lors de leur inscription à une formation initiale dans un établissement d'enseignement supérieur, sous réserve des dispositions du II de l’article L. 841-5 du code de l’éducation. Son niveau de plafonnement a été fixé par l’article 83 de la loi n° 2018-1317 du 28 décembre 2018. Le produit de cette taxe évolue selon deux effets. L’effet volume correspond à la démographie étudiante : l’augmentation du nombre d’étudiants attendus à la rentrée 2021 (majorée notamment par le taux de réussite élevé au baccalauréat 2020) implique une augmentation du nombre d’étudiants assujettis (NB : bien qu’assujettis les boursiers sont exonérés du paiement de la CVEC). L’effet prix correspond à l’indexation du montant de la contribution sur l’inflation. Le produit de la contribution à la vie étudiante connaît une croissance dynamique depuis sa création par l’article 12 de la loi n° 2018-166 du 8 mars 2018, liée notamment à l’évolution du nombre d’étudiants inscrits dans une formation initiale. Compte tenu de cette évolution, l’ajustement du plafond de la taxe affectée permet aux établissements concernés d’assurer leurs missions d’accueil et d’accompagnement des étudiants. Le plafonnement à 165 M€ de la ressource affectée correspond au montant prévisionnel de recettes attendues Cette contribution avait été plafonnée à 140 M€ en loi de finances rectificative pour 2019 puis à 150 M€ en loi de finances initiale pour 2021.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 - Depuis 2010, l’Agence nationale des titres de séjour (ANTS) est financée exclusivement par des taxes et des redevances assises sur les titres délivrés, affectées à l’agence. L’article 46 de la loi n°2006-1666 du 21 décembre 2006 de finances pour 2007 prévoit que le produit du droit de timbre des passeports délivrés en France (prévu au I de l’ article 953 du CGI) est affecté à l’ANTS dans la limite du plafond prévu au I de l'article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012. Le produit du droit de timbre des passeports délivrés versé à l’ANTS, plafonné depuis 2012, s’établit à 186,99 M€ en 2020. Le plafond actuel affecté à l’ANTS au titre des recettes des timbres de passeport s’établit, depuis le PLF pour 2020, à 137 060 000 €.
 
@@ -5141,7 +5028,6 @@ S’agissant spécifiquement de la variation du plafond de certaines taxes affec
 - L’Agence nationale de l’habitat (ANAH) est un établissement public placé sous la tutelle des ministères en charge de la Cohésion des territoires et du ministère de l’Economie, des Finances et de la Relance. Le produit de la vente d'actifs carbone et le produit de la mise aux enchères des quotas d'émission de gaz mentionnés à l’article 43 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 sont affectés à l'ANAH dans la limite d’un plafond de 420 M€ en 2021.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 119 -->
 
 - La Société du Grand Paris (SGP), établissement public de l’État à caractère industriel et commercial, a été créée par l’article 7 de la loi n° 2010-597 du 3 juin 2010 relative au Grand Paris, qui lui confère pour mission principale de concevoir et d'élaborer le schéma d'ensemble et les projets d'infrastructures composant le réseau de transport public du Grand Paris et d'en assurer la réalisation. Cet établissement public est financé par taxes affectées, notamment par la taxe annuelle sur les surfaces de stationnement en Ile-de-France, de la taxe sur les locaux à usages de bureaux en Ile-de-France et de l’imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire géré par la RATP.
 
@@ -5164,7 +5050,6 @@ S’agissant spécifiquement de la variation du plafond de certaines taxes affec
 - L’AFITF bénéfice d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) prévue à l'article 265 du code des douanes revenant à l'État. Elle bénéficie également d’autres ressources telles que mentionnées au 1.1 de la présente évaluation préalable. Le niveau du plafond relatif à la TICPE a été modifié L’article 82 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 - Concernant l’INPI, conformément à l’article 82 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, l’article L411-2 du code de la propriété intellectuelle prévoit désormais que « les recettes de l'institut se composent de toutes redevances perçues en matière de propriété industrielle et en matière de registre national du commerce et des sociétés, dans la limite du plafond prévu au I de l'article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 ». Ainsi, les redevances de l’INPI sont désormais plafonnées depuis 2021.
 
@@ -5191,7 +5076,6 @@ S’agissant spécifiquement de la variation du plafond de certaines taxes affec
 La part du DAFN affectée au CELRL est plafonnée à hauteur de 38,5 M€ depuis la loi n°  2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 121 -->
 
 - L’article 43 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 dispose que le produit de la vente d'actifs carbone tels que définis par le protocole de Kyoto à la convention-cadre des Nations unies sur les changements climatiques, fait à Kyoto le 11 décembre 1997 et signé le 29 avril 1998, et le produit de la mise aux enchères des quotas d'émission de gaz à effet de serre telle que prévue aux articles 3 quinquies et 10 de la directive 2003/87/ CE du Parlement européen et du Conseil du 13 octobre 2003 établissant un système d'échange de quotas d'émission de gaz à effet de serre dans la Communauté et modifiant la directive 96/61/ CE du Conseil sont affectés à l'ANAH, mentionnée à l'article L. 321-1 du code de la construction et de l'habitation, dans la limite du plafond prévu au I de l'article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012.
 
@@ -5216,7 +5100,6 @@ S’agissant spécifiquement de la variation du plafond de certaines taxes affec
 - Concernant l’ajustement du plafond des redevances affectées à l’INPI, la trésorerie de l’établissement était de 290,6 M€ fin 2020, soit plus d’une année de dépenses de l’organisme. La mesure proposée de diminution du plafond constitue donc une mesure de bonne gestion publique de l‘établissement, en évitant de constituer un fonds de roulement trop important, tout en lui laissant une marge de manœuvre pour mener à bien ses investissements, notamment ceux liés au projet de mise en œuvre du guichet unique et du registre général des entreprises prévus par les articles 1 et 2 de la loi du 22 mai 2019 relative à la croissance et la transformation des entreprises (PACTE).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 - S’agissant du financement de l’IRSN, la modification du plafond se justifie afin de tenir compte de la perte de rendement. Afin que la baisse du plafond de -1,2 M€ soit compensée pour l’IRSN, la subvention pour charges de service public (SCSP) a fait l’objet d’une majoration de +1,2 M€.
 
@@ -5245,7 +5128,6 @@ S’agissant spécifiquement de la variation du plafond de certaines taxes affec
 - Le produit de la vente d'actifs carbone et le produit de la mise aux enchères des quotas d'émission de gaz à effet de serre affectés à l’ANAH augmenteront à due concurrence de la fin de l’affectation de taxe sur les logements vacants à l’agence.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 123 -->
 
 - Les ajustements des plafonds de la taxe annuelle sur les surfaces de stationnement en Île-de-France, de la taxe sur les locaux à usages de bureaux en Île-de-France et de l’imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire et guidé géré par la RATP visent à prendre en compte la progression attendue du rendement de ces taxes.
 
@@ -5270,7 +5152,6 @@ S’agissant spécifiquement de la variation du plafond de certaines taxes affec
 - La modification du plafond d’affectation à l’IRSN vise à l’ajuster au niveau du rendement prévisionnel dont la baisse est liée à la mise à l’arrêt, au déclassement ou à la fusion d’installations nucléaires de base (INB) assujetties.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 - Le relèvement du montant du plafond des recettes affectées permettra à l’AMF de face aux nouvelles missions qui lui sont confiées et de contribuer au renforcement de l’attractivité de la place de Paris.
 
@@ -5299,7 +5180,6 @@ S’agissant de la compensation des conséquences de la réforme de la taxe d’
 Il apparaît nécessaire d’ajuster le plafond des ressources fiscales  affectées aux établissements publics fonciers pour tenir compte du mécanisme de compensation budgétaire introduit par les LFI pour 2020 et 2021 (-7,8 M€) et pour ajuster les ressources des établissements à leurs besoins (- 10 M€). Cet ajustement tient compte de la situation financière et du niveau de ressources de chacun des établissements.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 125 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -5348,7 +5228,6 @@ Les dispositions suivantes doivent être modifiées :
 Cet article n’appelle pas de mesure transitoire. Compte tenu de leur nature, les mesures proposées n’appellent pas d’adaptation en outre-mer.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -5397,7 +5276,6 @@ Au total, le montant des taxes plafonnées s’élève à 18,7 Md€ en PLF 2022
 Dans l’ensemble, la présente disposition est dépourvue d’incidences sur l’emploi et la charge administrative.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 127 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -5430,7 +5308,6 @@ Des instructions pourront s’avérer nécessaires pour la régulation des affec
 L’annexe « Voies et moyens » au PLF 2022 développe les données relatives à la prévision d’encaissement des ressources affectées soumises à plafonnement conformément au IV de l’article 46 de la LFI pour 2012.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 16 : Actualisation et reconduction du dispositif de garantie des ressources de l’audiovisuel public (compte de concours financiers « Avances à l'audiovisuel public ») et stabilisation du tarif de la contribution à l’audiovisuel public (CAP)
 
@@ -5459,7 +5336,6 @@ Le CCF « Avances à l’audiovisuel public » retrace :
 - en dépenses : les dotations allouées aux organismes de l’audiovisuel public (France Télévisions, ARTE France, Radio France, France Médias Monde, l’Institut national de l’audiovisuel et la société TV5 Monde). Celles-ci, conformément à la règle inscrite dans l’article instituant le CCF, sont versées par douzième du montant inscrit en loi de finances initiale ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 129 -->
 
 - en recettes :
 
@@ -5486,7 +5362,6 @@ Le III de l’article 1605 du CGI définit le tarif de la CAP en France métropo
 La réforme de l’audiovisuel public portée par le Gouvernement permet de réduire le besoin de financement des sociétés du secteur de 17,7 M€ en 2022 par rapport à 2021. Les recettes du secteur doivent dès lors être ajustées à la baisse. Ainsi, les dispositions du présent PLF diminuent au total de 17,7 M€ les recettes du CCF « Avances à l’audiovisuel public ».
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Les crédits alloués par ailleurs au secteur dans le cadre du plan de relance (5 M€ sont prévus pour Radio France en 2022, après 68 M€ versés à l’ensemble de l’audiovisuel public en 2021), ne remettent en cause ni cette trajectoire, ni les démarches de transformation engagées par les entreprises de l’audiovisuel public. Ils visent à compenser les impacts de la crise sanitaire à court et moyen terme sur leurs comptes, afin de leur permettre d’assumer pleinement leurs missions de service public.
 
@@ -5531,7 +5406,6 @@ Par ailleurs, la reconduction du mécanisme de garantie des ressources implique 
 Le 3° du I de l’article 34 de la LOLF prévoit que les dispositions touchant aux affectations de recettes au sein du budget de l’État relèvent du domaine exclusif des lois de finances. Ces affectations de recettes comprennent les affectations de recettes  aux comptes de concours financiers. De plus, l’article 19 de la LOLF dispose que
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 131 -->
 
 « l’affectation d’une recette à un compte spécial ne peut résulter que d’une disposition de loi de finances ». Le recours à la loi de finances est donc nécessaire s’agissant de l’actualisation du mécanisme de garantie des ressources issues de la CAP aux organismes de l’audiovisuel public.
 
@@ -5586,7 +5460,6 @@ La disposition proposée stabilisera les montants de la CAP ce qui, toutes chose
 Cette mesure traduit par ailleurs les conséquences de la réforme de l’audiovisuel public initiée par le Gouvernement.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -5637,7 +5510,6 @@ La prévision des encaissements nets de CAP est notamment fondée sur :
 - la stabilisation du montant de la CAP (138 € en métropole et 88 € en Outre-mer) ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 133 -->
 
 - des montants perçus en provenance des professionnels à hauteur de 130,1 M€, soit un retour au niveau constaté en 2019 avant la crise sanitaire (111,5 M€ recouvrés en 2020) et légèrement en deçà des hypothèses du PLF 2021 (- 2,7%).
 
@@ -5672,7 +5544,6 @@ La mise en œuvre de cette disposition sera retracée dans :
 - les documents budgétaires annexés au projet de loi de finances et au projet de loi de règlement : projets et rapports annuels de performances de la mission « Avances à l’audiovisuel public » ; projets et rapports annuels de performances de la mission « Remboursements et dégrèvements ».
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 17 : Relations financières entre l'État et la sécurité sociale
 
@@ -5705,7 +5576,6 @@ L’article L. 131-8 du code de la sécurité sociale prévoit la liste des prod
 Par ailleurs, depuis la loi de finances pour 2019, le dispositif d’exonération de cotisations sociales TO-DE est compensé selon pour partie par des crédits budgétaires et pour partie par une affectation spécifique de TVA (cf. supra).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 135 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -5748,7 +5618,6 @@ Les dispositions relatives à la répartition du produit des impôts et taxes à
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -5805,7 +5674,6 @@ Les présentes dispositions n’ont pas d’impact sur la stratégie d’ensembl
 Les présentes dispositions n’ont pas d’incidences sur l’emploi et le marché du travail.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 137 -->
 
 ###### 4.1.6 Incidences environnementales
 
@@ -5857,7 +5725,6 @@ Arrêté conjoint du ministre chargé de la sécurité sociale et du ministre ch
 Les systèmes d’information gérant les flux entre l’État et la sécurité sociale devront être mis à jour.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 La convention relative aux impôts, taxes et contributions affectées à la sécurité sociale conclue entre l’État et l’ACOSS devra faire l’objet d’une révision.
 
@@ -5866,7 +5733,6 @@ La convention relative aux impôts, taxes et contributions affectées à la séc
 La mise en œuvre des présentes dispositions sera retracée dans les documents budgétaires, notamment le « Bilan des relations financières entre l’État et la protection sociale » et l’annexe 6 au PLFSS (« Relations financières entre la sécurité sociale et les autres administrations publiques »).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 139 -->
 
 ### Article 29 : Renforcement des incitations fiscales à l'utilisation d'énergie renouvelable dans les transports
 
@@ -5919,7 +5785,6 @@ II. – Les dispositions du I entrent en vigueur le 1er janvier 2023 et s'a
 Les objectifs d’utilisation d’énergie renouvelable dans les transports sont harmonisés au niveau européen. La directive n° 2018/2001/UE du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables dite « RED II » fixe ainsi un objectif d’utilisation de 14 % en 2030 dans le secteur des transports1. Cette directive est en cours de révision afin de renforcer ces objectifs compte tenu de l’urgence climatique.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 En France, le principal levier fiscal permettant l’atteinte de cet objectif est la taxe incitative relative à l’incorporation de biocarburants (TIRIB), qui, au 1er janvier 2022, devient la taxe incitative relative à l’utilisation d’énergie renouvelable dans les transports (TIRUERT). Les paramètres de cette taxe sont définis en vue de traduire les orientations européennes au niveau national. Cet impôt est d’ordre comportemental et ne produit que des recettes budgétaires marginales : il est suffisamment incitatif pour que les acteurs économiques adoptent le comportement permettant d’éviter la taxation, à savoir l’incorporation d’énergie renouvelable dans les carburants routiers.
 
@@ -5954,7 +5819,6 @@ La loi de finances pour 2020 a augmenté les objectifs d’incorporation pour 20
 Par ailleurs, en réponse aux conséquences de la crise sanitaire, la troisième loi de finances rectificative pour  2020 a prévu une majoration temporaire de l’incitation fiscale à l’incorporation d’esters méthyliques d’acides gras  (EMAG) dits de « qualité hiver ». Plus onéreux et présentant une bonne résistance au froid (température limite de filtrabilité d’au plus - 10°C), ces biocarburants essentiellement issus du colza sont demeurés invendus lors de l’hiver 2020, compte tenu de la période de confinement. Afin de favoriser l’écoulement des stocks pendant l’été 2020, leur comptabilisation a donc été majorée à hauteur de 20 % de leur contenu énergétique réel jusqu’au 31 décembre 2020.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 141 -->
 
 Enfin, la loi de finances pour 2021 a prévu :
 
@@ -6005,7 +5869,6 @@ Elle permet de plus, en conformité avec la norme européenne, de valoriser dava
 Option n° 3    : Outre l’intérêt de l’option n° 2, elle vise, par les clarifications proposées, à encourager la production et l’utilisation d’hydrogène renouvelable dans le secteur des transports.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 [2 Décret n° 2020-456 du 21 avril 2020 relatif à la programmation pluriannuelle de l’énergie, article 7. 3 Directive « RED II », article 26, point 1. 4 La directive « RED II » (article 27, 1, b) prévoit un plafonnement à 1,7 %.]
 
@@ -6059,7 +5922,6 @@ Par ailleurs, le 2 de l’article premier de la directive 2008/118/CE du Conse
 [^5]: [5 Se reporter à la note de bas de page n° 1 (point 1.1). 6 Se référer respectivement aux articles 27 à 30.]
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 143 -->
 
 Terres australes et antarctiques françaises NON
 
@@ -6126,7 +5988,6 @@ L’augmentation des taux cibles de la TIRUERT ne devrait pas produire de rendem
 Le rendement budgétaire de la mesure devrait donc être négligeable (<0,5 M€) à compter de 2023.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 5. Consultations menées
 
@@ -6153,7 +6014,6 @@ Prise en compte dans la note de l’administration des douanes et des droits ind
 Néant.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 145 -->
 
 ### Article 30 : Suppression de taxes à faible rendement
 
@@ -6206,7 +6066,6 @@ Le montant forfaitaire de la taxe est de 450 € par intervention.
 L’article 1609 quater A du CGI dispose que le péage urbain est applicable aux véhicules terrestres à moteur qui franchissent les limites d’un périmètre géographique ou circulent sur des voies routières déterminées relevant de la compétence de la collectivité ou du groupement de collectivités ayant institué le péage ou, le cas échéant, des autres autorités compétentes en matière de voirie et avec leur accord.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Ce dispositif ne peut être mis en œuvre que pour une durée de trois ans et les autorités l’ayant mis en œuvre doivent élaborer, après chaque période de douze mois d’expérimentation, un rapport concernant les informations nécessaires à son évaluation, qui doit être transmis au ministre chargé des collectivités territoriales et au ministre en charge des transports.
 
@@ -6241,7 +6100,6 @@ Cette taxe forfaitaire d’un montant de 450 € est due, par la personne resp
 Depuis son instauration, ce dispositif a subi de multiples modifications tendant à sa simplification. La dernière est issue de l’article 64 de la loi n° 2020-1721 du 29 décembre  2020 de finances pour 2021 qui abroge l’application spécifique de cette taxe à la livraison en France de postes émetteurs-récepteurs fonctionnant sur les canaux balisés.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 147 -->
 
 Le tableau ci-après récapitule l’ensemble des prélèvements concernés par cet article et leur dernier rendement budgétaire connu. Les rendements indiqués correspondent à ceux de l’année figurant dans la colonne «  Millésime des données ».
 
@@ -6263,7 +6121,6 @@ Les rapports remis successivement par la Cour des comptes ainsi que par l’Ins
 En conséquence, le Gouvernement poursuit depuis la loi de finances pour 2019 un programme pluriannuel de suppression de taxes à faible rendement. Ainsi, 27 taxes ont été supprimées par l’article 26 de la loi de finances n° 2018-1317 du 28 décembre 2018 pour 2019, 17 taxes ont été supprimées par l’article 21 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, et 15 taxes ont été supprimées par les articles 64 et 155 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. Le présent article s’inscrit dans la même démarche.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 <!-- tableau id=p148-t156 pages=148 -->
 - **Titre** : Les trois tableaux ci-dessous recensent les taxes à faible rendement supprimées par le Gouvernement en loi de finances pour 2019, 2020 et 2021 :
@@ -6299,7 +6156,6 @@ En conséquence, le Gouvernement poursuit depuis la loi de finances pour 2019 u
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 149 -->
 
 <!-- tableau id=p149-t114 pages=149 -->
 | Taxes à faible rendement supprimées par le Gouvernement en loi de finances pour 2020 |
@@ -6343,7 +6199,6 @@ Les lois de finances pour 2019 et 2020 ont également supprimé l’obligation
 Dans le cadre des conférences fiscales de 2021, les différents ministères ont ainsi proposé la suppression de taxes à faible rendement, difficilement applicables ou devenues sans objet.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### A titre d’exemples :
 
@@ -6400,7 +6255,6 @@ L’option n° 2 propose la suppression de chacun des dispositifs, ce qui perme
 Pour chacune de ces taxes, l’option n° 2 est privilégiée car elle permet de répondre aux objectifs de simplification du droit fiscal. Suivant les cas, elle supprime des taxes inutilisées, celles qui ont vocation à s’éteindre, celles qui sont juridiquement inabouties ou celles dont le rendement est faible. En outre, l’option n° 2 contribue à accroître la lisibilité du droit et à réduire les charges qui pèsent sur les contribuables.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 151 -->
 
 #### 3. Dispositif juridique
 
@@ -6459,7 +6313,6 @@ Aucune des dispositions proposées n’est constitutive d’une aide d’État. 
 La mesure réduira les charges administratives supportées par les particuliers et les entreprises, et aura un effet favorable sur la trésorerie des professionnels concernés.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -6528,7 +6381,6 @@ Aucune consultation facultative n’a été conduite.
 La suppression de l’expérimentation de péages urbains fera l’objet de commentaires administratifs publiés au bulletin officiel des finances publiques (BOFiP).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 153 -->
 
 ##### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -6539,7 +6391,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 Les dispositions proposées sont d’application pérenne et ne requièrent aucun suivi particulier.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 31 : Transposition de la décision (UE) 2021-991 du 7 juin 2021 relative au régime de l'octroi de mer
 
@@ -6580,7 +6431,6 @@ Ce régime est encadré par le droit européen. La décision du Conseil relative
 La décision n° 940/2014/UE du Conseil du 17 décembre 2014 relative au régime de l’octroi de mer est arrivée à échéance le 30 juin 2021 et a été prolongée jusqu’au 31 décembre 2021, afin de donner à la France le temps de transposer dans son droit national le nouveau régime applicable entre le 1er janvier 2022 et le 31 décembre 2027.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 155 -->
 
 Le renouvellement de la décision d’autorisation du régime de taxation différenciée à l’octroi de mer a été adopté par le Conseil le 7 juin 2021. La France dispose d’un délai de six mois à compter de la fin du régime actuel (30  juin 2021) pour transposer cette décision.
 
@@ -6631,7 +6481,6 @@ Option n° 2    : Cette option maintient un dispositif de soutien, dont les imp
 L’option n° 2   est retenue compte tenu de l’importance de ce dispositif de soutien pour l’économie locale et du renforcement prévu dans le suivi du dispositif.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 3. Dispositif juridique
 
@@ -6694,7 +6543,6 @@ Cette mesure participe au développement des entreprises de productions locales.
 Non chiffré.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 157 -->
 
 ###### 4.1.3. Impact en matière d’égalité entre les femmes et les hommes
 
@@ -6765,7 +6613,6 @@ Mise à jour :
 - du décret n° 2015-1077 du 26 août 2015 pris pour l’application de la loi n° 2004-639 du 2 juillet 2004 relative à l’octroi de mer ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 - de l’arrêté du 16 juin 2016 relatif aux modèles de déclarations et d’attestations et aux conditions et modalités d’application des articles 5, 6, 7 et 15 du décret n° 2015-1077 du 26 août 2015, tel que modifié par l’arrêté du 12 octobre 2018.
 
@@ -6780,7 +6627,6 @@ Conformément aux dispositions de l’article premier de la décision (UE) 202
 L’article 31 de la loi n° 2004-639 modifiée du 2 juillet 2004 relative à l’octroi de mer prévoit la communication par les collectivités au représentant de l’État, au plus tard à la fin du 1er semestre de chaque année civile, d’un rapport annuel sur la mise en œuvre des différentiels de taxation à l’octroi de mer. Ce rapport permet de s’assurer que les exonérations accordées par les assemblées délibérantes sont à la fois nécessaires et proportionnées aux handicaps structurels permanents subis par les entreprises de production situées dans les DROM. En particulier, le rapport évalue précisément les surcoûts des produits locaux et leur compensation.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 159 -->
 
 ### Article 32 : Création d'une taxe affectée à l'Autorité des relations sociales des plateformes d'emploi
 
@@ -6829,7 +6675,6 @@ DE FOURNIR CERTAINES PRESTATIONS DE TRANSPORT
 « III. – Lorsque le redevable n’est pas établi dans l’un des États membres de l’Union européenne ou dans l’un des États mentionnés au 1° du I de l’article 289 A, il fait accréditer, dans les conditions prévues au IV du même article, auprès du service des impôts compétent un représentant assujetti à la taxe sur la valeur ajoutée établi en France, qui s'engage à remplir les formalités au nom et pour le compte du représenté et, le cas échéant, à acquitter la taxe à sa place. » ;
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 2° A l’article 302 decies, après la référence : « 300, » est insérée la référence : « 300 sexies, ».
 
@@ -6866,7 +6711,6 @@ La réforme vise à créer la taxe mentionnée à l’article L. 7345-4 du cod
 De la concertation menée avec les acteurs de l’économie des plateformes, notamment de la mission dirigée par M. Bruno Mettling, il ressort que ce financement, d’un montant limité, n’a pas vocation à être assumé par la collectivité publique, mais doit reposer sur les plateformes qui feront l’objet du dialogue social de secteur organisé sous l’égide de l’ARPE.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 161 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -6923,7 +6767,6 @@ Il est par ailleurs nécessaire de reformuler l’article L. 7345-4 du code du
 Le taux annuel de la taxe sera fixé par un arrêté des ministres chargés du budget, du travail et des transports, dans la fourchette prévue par la loi.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -6990,7 +6833,6 @@ Le présent article n’a pas d’incidences environnementales.
 Le présent article n’a pas d’impact sur la jeunesse.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 163 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -7035,7 +6877,6 @@ Sans objet.
 Il n’est prévu ni de durée d’application ni de dispositif d’évaluation de la mesure.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 33 : Habilitation à poursuivre la recodification par ordonnance des impositions sur les biens et services
 
@@ -7070,7 +6911,6 @@ Ces travaux de recodification sont motivés par les considérations suivantes.
 Bien que les impositions de toutes natures au sens de l’article 34 de la Constitution obéissent à des règles générales homogènes, elles répondent à des appellations très diverses, souvent impropres, et sont réparties dans plus d’une vingtaine de codes et dans de nombreuses lois non codifiées, de sorte que le code général des impôts (CGI) et le code des douanes regroupent seulement 50 % des impositions de toutes natures.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 165 -->
 
 La répartition entre les différents codes n’obéit au demeurant à aucune logique d’ensemble. Si se dégagent certaines règles de classement fondées sur l’administration chargée de la gestion de l’imposition ou, s’agissant des taxes affectées, sur les bénéficiaires des ressources, ces dernières ne sont pas systématiques.
 
@@ -7119,7 +6959,6 @@ Option n° 1    : Poursuivre la recodification par la loi.
 Option n° 2    : Renouveler l’habilitation existante afin que le Gouvernement puisse continuer à procéder à cette recodification par ordonnance.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -7188,7 +7027,6 @@ L’ordonnance permet au Gouvernement de prendre toute mesure nécessaire pour a
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 167 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -7261,7 +7099,6 @@ Décrets d’application des ordonnances mentionnées au 6.1.
 La mesure envisagée a vocation à s’appliquer pendant 24 mois (durée de l’habilitation).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 34 : Mesures relatives au recouvrement forcé des créances publiques et au transfert du stock des créances impayées de la direction générale des douanes et droits indirects à la direction générale des finances publiques
 
@@ -7310,7 +7147,6 @@ a) Le 1 de l’article 379 est ainsi rédigé :
 « 1. Pour le recouvrement des impositions de toutes natures et taxes assimilées, confiscations, amendes et restitutions prévues au présent code, les comptables publics bénéficient du privilège du Trésor prévu à l'article  1920 du code général des impôts. Ce privilège s’exerce après le privilège des frais de justice et autres frais privilégiés et le privilège du bailleur prévu à l’article 2332 du code civil dans la limite de six mois de loyer. » ;
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 169 -->
 
 b) Le 2 de l’article 379 est ainsi rédigé :
 
@@ -7361,7 +7197,6 @@ a) Les mots : « du 1 » sont supprimés ;
 b) La dernière phrase est supprimée.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 II. – 1° L’article L. 262 du livre des procédures fiscales est ainsi modifié :
 
@@ -7414,7 +7249,6 @@ b) L’article L. 733-6 est ainsi rédigé :
 « Art. L. 733-6. – Sous réserve des dispositions prévues à l’article L. 711-4, les dettes fiscales font l’objet d’un rééchelonnement ou de remises totales ou partielles dans les mêmes conditions que les autres dettes. » ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 171 -->
 
 2° Après la référence : « l’article 1728 », la fin du II de l’article 1756 du code général des impôts est ainsi rédigée : « , à l’article 1729 et à l’article 1732 ».
 
@@ -7461,7 +7295,6 @@ D. – Pour l’application des A, B et C :
 2° Les créances authentifiées par un avis de mise en recouvrement sont recouvrées par les comptables publics de la direction générale des finances publiques comme en matière de taxes sur le chiffre d’affaires.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 E. – Les contestations introduites par les redevables des impositions mentionnées au A relèvent de la compétence de la direction générale des douanes et droits indirects et sont soumises au régime juridique qui leur est applicable dans les cas suivants :
 
@@ -7496,7 +7329,6 @@ L'hypothèque légale du Trésor est une sûreté réelle qui prend naissance en
 A contrario, les comptables publics de la DGFiP chargés du recouvrement des créances locales et des recettes non fiscales de l’État, de même que les agents comptables des établissements publics nationaux, ne disposent que de la procédure de droit commun de l’hypothèque judiciaire provisoire puis définitive régie par le code des procédures civiles d’exécution (CPCE), à l’exception de quelques créances telles que les frais de dernière maladie en matière hospitalière qui bénéficient d’une hypothèque légale. À titre d’illustration, les services chargés du recouvrement des recettes non fiscales de l’État ont procédé à 857 inscriptions d’hypothèques judiciaires en 2019 contre 791 en 2020.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 173 -->
 
 Aux termes de l'article L. 531-1 du CPCE, une sûreté judiciaire peut être constituée à titre conservatoire sur les immeubles, fonds de commerce, actions, parts sociales et valeurs mobilières. Cette sûreté peut être prise sur un immeuble du redevable sur présentation du titre exécutoire ou de l’autorisation du juge de l’exécution lorsque le comptable ne dispose pas d’un titre exécutoire.
 
@@ -7527,7 +7359,6 @@ S’agissant des modalités de notification des SATD pratiquées auprès des em
 En 2019, 7 046 004 SATD ont été pratiquées auprès des employeurs, dont 2 693 875 pour le recouvrement des créances fiscales, 1 398 566 pour celui des amendes et condamnations pécuniaires, 2 828 169 pour celui des créances du secteur public local, 123 383 pour celui des recettes non fiscales, 2 011 pour celui des créances douanières. En 2020, 5 884 544 SATD ont été pratiquées auprès des employeurs, dont 2 386 923 pour le recouvrement des créances fiscales, 1 105 244 pour celui des amendes et condamnations pécuniaires, 2 287 068 pour celui des créances du secteur public local, 103 298 pour celui des recettes non fiscales, 2 011 pour celui des créances douanières. Les SATD pratiquées auprès des employeurs représentent environ 39 % de l’ensemble des SATD pratiquées.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 1.1.4. S’agissant du surendettement
 
@@ -7578,7 +7409,6 @@ De même, l’article 1018 A du CGI permet de procéder à l’inscription d�
 En outre, les 2 et 3 de l'article 1929 du CGI permettent d’inscrire, dans certains cas et sans exigence d’un titre exécutoire, des hypothèques légales du Trésor en matière de droits d'enregistrement.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 175 -->
 
 ###### 1.2.2. S’agissant du privilège du Trésor
 
@@ -7615,7 +7445,6 @@ Les taxes et droits impayés visés aux 1° au 6° du 1.1.5 sont recouvrés c
 Les taxes impayées visées aux 7° et 8° du 1.1.5 sont recouvrées comme en matière de douane, conformément aux dispositions de l’article 1695 du code général des impôts.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Les contributions impayées visées au 9° du 1.1.5 sont recouvrées comme en matière de contributions indirectes, conformément aux dispositions des articles 1698 A et 1613 ter et quater du code général des impôts.
 
@@ -7656,7 +7485,6 @@ Pour remédier à cette situation, en cohérence avec les objectifs d’unificat
 Le transfert à la DGFiP du recouvrement du « flux » des taxes et droits perçus par la DGDDI est mis en œuvre depuis 2019 et s’effectue par paliers progressifs jusqu’en 2024, en application des articles 19 de la loi n° 2018-1317 du 28 décembre 2018 et 184 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. À terme, les services de la DGFiP ont vocation à être seuls compétents pour prendre en charge et recouvrer les produits auparavant perçus par la DGDDI à l’exception des droits de douane qui leur restent propres.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 177 -->
 
 Les taxes et droit perçus par la DGDDI qui demeurent impayés et restent à recouvrer, relatifs à des périodes d’impositions antérieures au transfert du « flux » de ces taxes et droits, relèvent encore à ce jour de la compétence des services de la DGDDI.
 
@@ -7691,7 +7519,6 @@ Au regard, d’une part, des avantages de la dématérialisation obligatoire des
 Compte tenu des contraintes et des coûts inhérents à la mise en œuvre de cette dématérialisation par l’administration, dont il résulte qu’un flux papier est voué à perdurer temporairement, il est prévu que la notification de l’avis de SATD au tiers puisse, à compter d’une date fixée par décret et au plus tard au 1er janvier 2024, être réalisée soit par voie postale, soit par voie électronique, le tiers détenteur étant néanmoins tenu de le réceptionner, quelle que soit la modalité de notification choisie par le créancier public saisissant et de le traiter par la même voie.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Le système DSN étant prévu par l’article L. 133-5-3 du code de la sécurité sociale (CSS), l’actualisation de cette disposition s’impose afin d’y intégrer l’étape de la procédure de SATD ayant vocation à transiter via la DSN. Lors de l’intégration de la déclaration et du versement de la retenue à la source prévue à l’article  204 A du CGI (prélèvement à la source), cette disposition du CSS a déjà été modifiée.
 
@@ -7724,7 +7551,6 @@ L’objectif est d’accroître la lisibilité de l’action en recouvrement pou
 Option n° 1    : Étendre le bénéfice de l’hypothèque légale du Trésor à l’ensemble des créances recouvrées par les comptables publics.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 179 -->
 
 Option n° 2    : Étendre le bénéfice du privilège du Trésor à l’ensemble des créances recouvrées par les comptables publics permettant, de ce fait, d’étendre le bénéfice de l’hypothèque légale du Trésor à l’ensemble des créances recouvrées par les comptables publics.
 
@@ -7765,7 +7591,6 @@ Option n° 2    : L’hypothèque légale du Trésor pouvant être utilisée d
 Option n° 1    : Cette mesure resterait à droit constant en supprimant une dichotomie au sein des créances privilégiées du Trésor afférent aux créances de la DGFiP et apporte de la lisibilité au régime du privilège du Trésor en faisant de l’article 1920 l’article pivot, tout en évitant d’impacter les droits des autres créanciers, puisqu’il est maintenu une distinction pour le privilège du Trésor afférent aux contributions indirectes (article 1927 du CGI) et aux créances douanières (article 379 code des douanes) avant lequel des créanciers privés resteront intercalés.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Option n° 2    : Bien que s’inscrivant dans l’objectif de convergence du droit et des outils du recouvrement des créances fiscales et sociales, cette mesure nécessiterait des échanges et des travaux juridiques et applicatifs poussés, au regard notamment de ses impacts sur certains créanciers privés.
 
@@ -7804,7 +7629,6 @@ L’option 1 est retenue dans un premier temps, dès lors qu’elle permet d’
 Cette option maintient néanmoins une hiérarchie au sein du privilège du Trésor puisque les créances douanières et les contributions indirectes, relevant de la responsabilité des comptables publics de la DGDDI, restent primées par les privilèges des frais de justice et frais assimilés et du bailleur pour six mois de loyers.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 181 -->
 
 ###### 2.3.3. S’agissant de la dématérialisation obligatoire des saisies pratiquées auprès des employeurs
 
@@ -7871,7 +7695,6 @@ Modification de l’article L. 171-20.
 Modification de l’article L. 511-12.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### Modifications à effectuer dans le code du patrimoine :
 
@@ -7932,7 +7755,6 @@ La mesure relative au transfert des restes à recouvrer de créances douanières
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 183 -->
 
 S’agissant de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, ces collectivités régies par l’article 74 de la Constitution sont soumises au régime de l'identité législative. En application du code général des collectivités territoriales, les dispositions législatives et réglementaires (de l’État) y sont ainsi applicables de plein droit (avec une possibilité d’adaptation aux circonstances locales), à l’exception des dispositions relevant des matières réservées à la collectivité au nombre desquelles figurent notamment les impôts, droits et taxes. Chacune de ces collectivités possède ainsi ses propres dispositions en matière d’établissement des impositions et de modalités de recouvrement de ces dernières. Ces compétences en matière d’impôts, droits et taxes n’excluent pas l’établissement de certaines impositions par l’État (en application des conventions prévenant les doubles impositions) et la compétence de ce dernier en matière de cotisations sociales et autres prélèvements destinés au financement de la protection sociale et à l’amortissement de la dette sociale. L’État peut également instituer des taxes destinées à être perçues à l’occasion de l’exécution des missions d’intérêt général qui lui incombent.
 
@@ -7953,7 +7775,6 @@ Le territoire des îles Wallis et Futuna est régi par les lois déclarées expr
 À l’exception du I et des IV, VI, VII, IX et XII pour le recouvrement des amendes pénales, les dispositions du présent article ne relevant pas des dispositions législatives applicables de plein droit dans les Terres australes et antarctiques françaises en application de l’article 1-1 de la loi n° 55-1052 du 6 août 1955 portant statut des Terres australes et antarctiques françaises et de l'île de Clipperton, et aucune mention expresse n’ayant été prévue (pour les matières qui relèveraient de la compétence de l’État), aucune de ces dispositions n’est applicable.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -8004,7 +7825,6 @@ La réforme proposée n’a pas d’impact sur la jeunesse.
 La mesure proposée n’a pas d’incidence directe sur les recettes fiscales.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 185 -->
 
 S’agissant des SATD pratiquées auprès des employeurs :  la dématérialisation obligatoire permettra à la DGFiP, à compter de sa mise en œuvre fixée au plus tard le 1er janvier 2024, une économie supplémentaire sur les coûts annuels d’affranchissement s’élevant à 1,3 M€ environ.
 
@@ -8049,7 +7869,6 @@ Ces consultations permettent (et permettront) d’examiner les modalités et l�
 [^1]: [1 Un pli simple coûte en moyenne en pur affranchissement 0,50 € lorsqu’il est industrialisé et 0,57 € lorsqu’il ne l’est pas. La dématérialisation permet de supprimer en totalité de coût d’affranchissement estimé de 0,53 € (moyenne entre 0,50 € et 0,57 €). 2 Les créances fiscales étant la première nature de créance publique pour lesquelles la dématérialisation des saisies via le système DSN est actée et datée.]
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 5.2. Consultations facultatives
 
@@ -8088,7 +7907,6 @@ Envoi d’un courrier d’information aux redevables concernés par le transfert
 Disposition pérenne.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 187 -->
 
 ### Article 35 : Garantie par l’État d’un emprunt de la Collectivité de Polynésie française octroyé par l’Agence française de développement
 
@@ -8119,7 +7937,6 @@ Une garantie sur un prêt à la Polynésie française d’un montant de 240 M€
 Le territoire polynésien est éligible aux prêts garantis par l’État pour les entreprises ainsi qu’au fonds de solidarité et aux prêts participatifs. La situation financière de la collectivité de la Polynésie française notée A3 par l’agence de notation Moody’s (niveau de risque de crédit  bas) est par ailleurs saine avec un taux d’autofinancement de 16%, et un fonds de roulement supérieur à 300 millions d’euros.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Néanmoins, afin de préserver son autofinancement, il est proposé de garantir un prêt de l’AFD à la collectivité de Polynésie, axé sur la mise en œuvre de son plan de relance pour un montant maximum de 300 millions d’euros.
 
@@ -8170,7 +7987,6 @@ Cette rubrique est sans objet car le droit de l’Union européenne (UE) n’est
 Cet article n’appelle pas de mesure transitoire.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 189 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -8223,7 +8039,6 @@ La disposition proposée implique un suivi administratif et comptable tant du c�
 Non pertinent.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 5. Consultations menées
 
@@ -8250,7 +8065,6 @@ Aucun autre moyen que ceux évoqués supra n’est nécessaire à la mise en pla
 La garantie peut être accordée jusqu’au 31 janvier 2022 et le prêt est accordé pour une durée de remboursement de 25 ans.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 191 -->
 
 ### Article 36 : Garantie de l’État à la Banque de France sur un prêt au Fonds monétaire international
 
@@ -8283,7 +8097,6 @@ Les prêts de 2010, 2018 et 2020 sont respectivement couverts par la garantie de
 L’apport du prêt de la Banque de France à la FRPC permettra d’accroître les ressources disponibles à court terme pour le financement de programmes concessionnels. Ce choix permettra de maintenir la capacité du FMI à financer des mesures de soutien d’urgence aux pays à faibles revenus (principalement des pays d’Afrique).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -8322,7 +8135,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure entre en vigueur le lendemain de sa publication et sera effective postérieurement à la signature de la convention entre la Banque de France et le FMI et l’octroi du prêt en question.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 193 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -8371,7 +8183,6 @@ La mesure n’a pas d’incidence sur l’emploi public et la charge administrat
 Les éléments d’évaluation ci-dessus reposent notamment sur les rapports réguliers du FMI sur la situation économique des pays ayant bénéficié de soutiens de la FRPC. En outre, les modalités d’intervention de la FRPC en font par construction un outil contribuant à la stabilité macroéconomique dans les États bénéficiaires.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 5. Consultations menées
 
@@ -8398,7 +8209,6 @@ Le présent dispositif ne nécessite pas d’autres mesures en droit interne.
 Le présent dispositif ne dispose pas de modalités de suivi mais il est régulièrement procédé à l’évaluation des contributions françaises au sein des organisations internationales par l’intermédiaire des administrateurs de la France qui siègent au sein de leur conseil d’administration.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 195 -->
 
 ### Article 37 : Modification de la garantie de l’État octroyée à la Caisse Centrale de Réassurance pour couvrir le risque nucléaire
 
@@ -8431,7 +8241,6 @@ Ces dispositions en vigueur depuis le 18 février 2016 sont totalement assurées
 Le protocole additionnel prévoit, par ailleurs, l’allongement de l’action en responsabilité civile   pour les dommages corporels de 10 à 30 ans : qui fait partie des dispositions déjà retranscrites en droit national mais n’entrant en vigueur qu’au 1er janvier 2022. Toutefois, cet allongement de la prescription de 10 à 30 ans pour les dommages nucléaires résultant d’un accident ou les rejets légalement autorisés d’effluents radioactifs, devrait conduire à élargir la responsabilité civile des exploitants nucléaires et ce dans des proportions jugés inassurables par le marché privé, créant un déficit de couverture en matière de responsabilité civile nucléaire.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 A l’instar des principaux pays contractants de ces conventions ayant déjà en place des mécanismes de garantie de l’État couvrant ce déficit assurantiel, une réassurance publique pourra être mise en place afin de permettre la bonne couverture impérative des exploitants des installations nucléaires au plus tard six mois après l’entrée en vigueur du protocole prévue au 1er janvier 2022.
 
@@ -8462,7 +8271,6 @@ La garantie de l’État s'exercerait dans la limite des plafonds de responsabil
 L’octroi d’une garantie de l’État directement aux exploitants des installations nucléaires de la même manière qu’une réassurance publique, de pallier le déficit assurantiel sur les nouveaux postes d’indemnisation. Toutefois, cette option alternative ne permettrait pas de mobiliser en premier recours les capacités du marché privé disponibles bien que limitées. En outre, elle ne permettrait pas  de répondre aux problématiques opérationnelles de gestion des sinistres pour un risque nucléaire particulièrement complexe à appréhender.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 197 -->
 
 ##### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -8507,7 +8315,6 @@ Le dispositif de réassurance publique compléterait les capacités assurantiell
 Les exploitants d’installations nucléaires pourront ainsi bénéficier de cette couverture obligatoire.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.1.3 Impact en matière d’égalité entre les femmes et les hommes
 
@@ -8556,7 +8363,6 @@ Aucune consultation obligatoire n’est à prévoir.
 Aucune consultation facultative n’est à prévoir.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 199 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -8573,7 +8379,6 @@ Aucun autre moyen budgétaire ou juridique n’est nécessaire pour la mise en p
 Le dispositif de réassurance qui sera mise en place fera l’objet d’un suivi comptable et de reporting par la Caisse Centrale de Réassurance ainsi que d’un suivi au sein du Compte Général de l’État au même titre que les dispositifs de réassurance publique actuellement portés dans le bilan de la Caisse (tel que par exemple le régime d’indemnisation des catastrophes naturelles). Il pourrait également l’objet d’un rapport annuel à la Commission européenne.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 38 : Relèvement du plafond de la garantie UNEDIC
 
@@ -8592,7 +8397,6 @@ Les dispositions de droit commun du code monétaire et financier relatives aux e
 Or, la dégradation de la situation financière de l’Unédic ne lui permet pas de satisfaire à l’obligation de reconstitution fixée à l’article L. 213-15 du code monétaire et financier. En effet, tous les ans depuis 2008, l’Unédic a été en déficit et ses fonds propres se sont dégradés de plus de moitié. Malgré un retour à un quasi-équilibre du solde financier initialement prévu en 2020, la crise sanitaire et les mesures décidées pour assurer l’indemnisation des chômeurs et de l’activité partielle ont à nouveau fortement dégradé les fonds propres, pour atteindre un niveau historiquement bas à - 66,1 Mds€ à fin 2021. Pour 2022, après prise en compte des économies qui seraient engendrées par la réforme de l’assurance chômage, les fonds propres se dégraderaient à nouveau de 2,4 Md€ selon les prévisions officielles de l’Unédic de juin. À défaut de la reconstitution de ses fonds propres, l’Unédic ne dispose pas du droit d’émettre de nouveaux titres obligataires pour l’année 2022.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 201 -->
 
 Tableau : solde financier (variation de trésorerie de l’Assurance chômage)
 
@@ -8613,7 +8417,6 @@ L’article 107 de la loi n° 2004-1485 du 30 décembre 2004 de finances rectifi
 Cette exemption permet à l’Unédic, même en cas d’inobservance des règles définies à l’article L. 213-15 précité, d’émettre de nouveaux titres.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -8660,7 +8463,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Conformément à une jurisprudence constante de la Cour de justice de l’Union européenne (voir par exemple la décision du 17 février 1993, Poucet et Pistre, aff. C-159/91 et C. 160/91), les activités exclusivement sociales, répondant à des exigences de solidarité nationale et dépourvues de tout but lucratif, ne constituent pas des activités économiques. L’indemnisation du chômage relevant de cette catégorie, elle exclut que la qualification d’entreprise puisse être retenue pour l’Unédic. La garantie de l’État octroyée à l’Unédic par la présente disposition ne constitue donc pas une aide d’État au sens de l’article 107 du traité sur le fonctionnement de l’Union européenne.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 203 -->
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -8707,7 +8509,6 @@ Pour l’État, l’octroi d’une garantie n’emporte en lui-même aucune cons
 Pour l’Unédic, la garantie de l’État permettra de conserver le coût de financement favorable obtenu pour les émissions obligataires bénéficiant de la garantie ces dernières années. Toutes choses égales par ailleurs, la garantie de l’État réduit le coût de financement de l’Unédic, sans qu’il soit possible de déterminer précisément dans quelle proportion dès lors que ceci dépend, notamment, des conditions de marché qui prévalent au moment de l’émission et, plus particulièrement, du degré d’aversion pour le risque des investisseurs.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -8738,7 +8539,6 @@ Aucun autre moyen n’est nécessaire à la mise en place du dispositif.
 Aucune modalité de suivi spécifique n’est prévue s’agissant de la garantie de l’État aux emprunts contractés par l’Unédic.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 205 -->
 
 ### Article 39 : Modification de la garantie de l’État au Comité d'organisation des jeux olympiques et paralympiques
 
@@ -8775,7 +8575,6 @@ ii)A la quatrième phrase, le nombre : « 1 200 » est remplacé par le nombre :
 Le Comité international olympique (CIO), réuni à Lima le 13 septembre 2017, a officiellement attribué l’édition 2024 des Jeux olympiques et paralympiques à la Ville de Paris.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 La planification et la livraison des opérations des jeux sont assurées par un Comité d’organisation des jeux olympiques et paralympiques (COJO).
 
@@ -8816,7 +8615,6 @@ Cet article vise à compléter les conditions d’appel de la garantie de l’É
 - Option 2 : Ajout d’un engagement de reprise, par l’État, de l’ensemble des engagements du COJO lors de sa dissolution.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 207 -->
 
 - Option 3 : Ajout d’une garantie d’emprunts bancaires visant à combler tout déficit éventuel du COJO, conditionnée à l’épuisement des autres suretés recours et provisions et associée à la réduction du plafond de garantie afférent au remboursement des quoteparts de droits de diffusion télévisuelle.
 
@@ -8865,7 +8663,6 @@ Article 81 de la loi n° 2017-1775 du 28 décembre 2017 de finances rectificativ
 Sans objet
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -8912,7 +8709,6 @@ Il est cependant à noter que les autorités concernées par l’organisation de
 Le présent article n’a pas d’impact direct sur la jeunesse. L’organisation en France des Jeux olympiques et paralympiques sera toutefois l’occasion de créer une dynamique sans précédent en faveur du sport. Par ailleurs le COJO comptera jusqu’à 4 000 salariés lors du déroulement des épreuves olympiques, auxquels s’ajouteront plusieurs dizaines de milliers de bénévoles, souvent jeunes, qui participeront à l’organisation de la manifestation. Enfin, le comité d’organisation considère les jeunes publics comme une priorité de l’organisation des Jeux, ce qui l’a conduit à proposer au CIO l’inclusion au programme de Paris 2024 de nouveaux sports susceptibles d’engager significativement les jeunes.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 209 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -8947,7 +8743,6 @@ En particulier et dans la perspective d’un événement international majeur (p
 La garantie couvre le mali de liquidation du COJO correspondant à son éventuel déficit pluriannuel non couvert par les actifs de l’association et après épuisement des autres suretés, recours et provisions. Au vu des prévisions, le montant maximal est à ce stade estimé à 3 Md€.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.2.1.3. Evaluation de l’espérance de coût de la garantie
 
@@ -8978,7 +8773,6 @@ Le contrôleur a entrée, avec voix consultative, aux séances des organes déli
 Sont soumis notamment à l’avis préalable du contrôle général économique et financier les décisions modifiant le budget, les décisions d’emprunt et les projets de convention avec d’autres personnes morales ayant une incidence supérieure à 1 M€ sur les dépenses du COJO.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 211 -->
 
 c.   La Cour des comptes
 
@@ -9007,7 +8801,6 @@ Un dialogue de gestion mené en continu permet d’évaluer tous les trois mois 
 Un rapport financier et opérationnel détaillé est également présenté chaque mois au comité d’audit, mettant particulièrement en évidence l’état d’avancement des dépenses et des recettes et la planification de la trésorerie. Conjointement à ces démarches, une cartographie des risques est élaborée et actualisée en continu. Ses principales évolutions notables sont régulièrement soumises au comité exécutif et communiquées au comité d’audit. Le COJO en déduit les mesures nécessaires pour maîtriser les risques identifiés, notamment au travers de sa stratégie en matière de couverture assurantielle.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Une direction indépendante en charge de la conformité et de l’audit interne veille à la bonne prise en compte des risques dans la gestion budgétaire. Elle met en œuvre un plan d’audit interne annuel afin de garantir au conseil d’administration une assurance raisonnable sur la maîtrise des risques financiers identifiés.
 
@@ -9048,7 +8841,6 @@ Le présent article n’a pas d’impact sur l’emploi public ou la charge admi
 Sans objet.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 213 -->
 
 #### 5. Consultations menées
 
@@ -9079,7 +8871,6 @@ Le mécanisme de suivi et de contrôle prévu par la convention de garantie perm
 Chaque année, le Gouvernement présente au Parlement un rapport faisant état de la dernière projection pluriannuelle du budget du comité d’organisation des Jeux olympiques et paralympiques de Paris 2024 en recettes et en dépenses et de son évolution depuis l’exercice précédent. Le rapport précise toutes mesures mises en œuvre afin de limiter le risque d’appel en garantie.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 40 : Reprise par l’État de la dette de SNCF Réseau
 
@@ -9108,7 +8899,6 @@ Dans le cadre de la réforme ferroviaire mise en œuvre par la loi n° 2018-515 
 Pour autant, la perte du statut d’établissement public se traduit par un changement des modalités d’analyse financière de la dette par les nouveaux prêteurs qui emporte une exigence plus forte de soutenabilité. Dès lors, le pilotage et l’amélioration des ratios financiers (ratio de dette nette/marge opérationnelle ou ratio de flux de trésorerie d’exploitation/dette nette) de SNCF Réseau devient d’autant plus crucial.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 215 -->
 
 Or, compte tenu du niveau élevé de la dette de SNCF Réseau avant la précédente reprise de dette, les ratios financiers de SNCF réserau restent dégradés (48,2 Md€ au 31/12/2018). Le maintien de tels ratios pour une société anonyme aurait pu conduire les agences de notation à dégrader la notation de crédit de la holding de tête du groupe SNCF (cette dernière ayant vocation à assurer le financement de l’ensemble du groupe, y compris SNCF Réseau), avec pour conséquence d’accroître leur coût de financement et leur charge d’intérêts.
 
@@ -9147,7 +8937,6 @@ L’État aurait pu recapitaliser SNCF Réseau via une dotation de 25 Md€ puis
 - elle aurait augmenté immédiatement le besoin de financement de l’État, comme détaillé au a).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 c) Reprise de dette par prêts miroir (option retenue)
 
@@ -9178,7 +8967,6 @@ L’option proposée présente plusieurs avantages majeurs :
 Le présent article autorise à titre principal le ministre chargé de l’économie à procéder à une reprise de dette et en définit le régime. En application du 6° du II de l’article 34 de la loi organique n° 2001-692 du 1 août 2001 relative aux lois de finances, les reprises de dettes relèvent du domaine exclusif de la loi de finances.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 217 -->
 
 ##### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -9213,7 +9001,6 @@ Cette disposition fait partie de l’ensemble des mesures du Gouvernement décid
 La disposition assure la viabilité du système économique et permettra au gestionnaire d’atteindre l’équilibre financier à moyen terme, avec notamment un flux de trésorerie disponible positif à l’horizon 2024.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -9270,7 +9057,6 @@ La disposition proposée n’a pas d’impact sur la jeunesse.
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 219 -->
 
 <!-- tableau id=p219-t119 pages=219 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -9298,7 +9084,6 @@ Le financement de l’État sera en outre affecté chaque année par les échéa
 * Ces montants sont des estimations basées sur la dette de SNCF Réseau au 30 juin 2021. Une première approche de la structure de la dette qui sera reprise en 2022 proposée en graphique ci-dessus (bâtons hachurés), dépendra de la liste définitive des titres effectivement repris.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Enfin, s’agissant de l’impact en comptabilité nationale, il est rappelé que SNCF Réseau est désormais comptabilisée parmi les administrations publiques par l’Insee. L’opération de reprise de dette est donc neutre sur les agrégats de finances publiques.
 
@@ -9335,7 +9120,6 @@ Afin de mettre en œuvre la reprise par l’État des droits et obligations cont
 Sans objet.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 221 -->
 
 ### Article 41 : Habilitation à modifier par ordonnance le régime de responsabilité des gestionnaires publics
 
@@ -9364,7 +9148,6 @@ c) Le Conseil d’État comme juge de cassation ;
 8° De prévoir les dispositions d’adaptation en outre-mer.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 II. – L’ordonnance prévue au I est prise dans un délai de six mois à compter de la promulgation de la présente loi et entrera en vigueur au plus tard le 1er janvier 2023.
 
@@ -9397,7 +9180,6 @@ Le comptable est le seul agent public dont la responsabilité puisse être mise 
 La Cour des comptes rend ainsi chaque année en moyenne 150 arrêts, pour 20M€ de débets au total et les chambres régionales et territoriales des comptes 300 à 400 jugements annuels, pour 15 à 20M€ de débets. Ces sommes peuvent faire l’objet d’une remise gracieuse prononcée par le ministre chargé du Budget sous réserve, si le préjudice financier concerne une collectivité territoriale ou un établissement public, de l’accord préalable de l’organe délibérant. Au demeurant, la loi de finances rectificative pour 2011 dispose que les remises gracieuses de débet ne peuvent être intégrales et les interdit pour les sanctions prononcées par les juridictions financières en cas de manquements du comptable n’ayant entraîné aucun préjudice financier.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 223 -->
 
 ###### 1.2.2 Le cadre général de la responsabilité des agents publics devant la Cour de discipline budgétaire et financière
 
@@ -9422,7 +9204,6 @@ Enfin, sauf dans les cas visés par l’article L. 312-2 du code des juridiction
 En préalable, il est relevé que les insuffisances des dispositifs actuels et la nécessité d’une réforme ont été relevés tant par le Gouvernement dans le cadre du programme « Action publique 2022 » que par la Cour des comptes, laquelle indique dans son rapport d’orientations stratégiques « JF 2025 » que « le dispositif en vigueur concernant la responsabilité personnelle et pécuniaire ne répond plus aux réalités de la gestion publique ».
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 1.3.1. Le régime de responsabilité personnelle et pécuniaire des comptables est structurellement inadapté aux évolutions de la gestion publique.
 
@@ -9457,7 +9238,6 @@ De même, le ministère public étant exercé par le Procureur général près l
 La dualité de juridictions entre la Cour des comptes et les chambres régionales et territoriales des comptes, pour le jugement des comptes des comptables publics, et la Cour de discipline budgétaire et financière pour le jugement des ordonnateurs et de l’ensemble des gestionnaires, n’est plus adaptée aux réformes mises en œuvre par l’administration à compter de 2006 dans le cadre de la loi organique des lois de finances du 1er août 2001 (LOLF), qui a accordé plus d’autonomie aux gestionnaires dans le choix d’affectation de la ressource financière, en échange d’une responsabilité managériale accrue.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 225 -->
 
 En s’inscrivant dans une logique de pilotage par la performance, l’administration publique a réformé et modernisé sa culture, ses modes de fonctionnement et ses méthodes de travail :
 
@@ -9494,7 +9274,6 @@ Enfin, la responsabilité juridictionnelle rénovée s’exercera devant une jur
 Sanctionner en priorité les fautes ayant un impact financier significatif, et ce quels que soient leurs auteurs, sera de nature à garantir le respect de ce nouvel environnement ainsi qu’une plus grande transparence démocratique  ; en effet, cette réforme devra également déboucher sur une plus grande lisibilité institutionnelle pour les citoyens qui ne font actuellement que très rarement la différence entre « ordonnateur » et « comptable » et le régime de responsabilité attaché à chacune de ces fonctions.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -9531,7 +9310,6 @@ Par ailleurs, si une loi d’habilitation ne peut prévoir l’intervention d’
 La réforme impliquera principalement une réécriture large de l’ensemble des dispositions du code des juridictions financières relatives aux missions juridictionnelles de la Cour des comptes, de la Cour de discipline budgétaire et financière et des Chambres régionales et territoriales des comptes.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 227 -->
 
 Par ailleurs, la suppression du régime de la responsabilité personnelle et pécuniaire nécessitera la suppression ou la modification de plusieurs dispositions.
 
@@ -9594,7 +9372,6 @@ Le régime cible comporte pour les justiciables des garanties supérieures au sy
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 <!-- tableau id=p228-t153 pages=228 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -9635,7 +9412,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 229 -->
 
 ###### 4.1.5. Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -9690,7 +9466,6 @@ Le nouveau régime de responsabilité s’appliquera, au plus tard, aux faits co
 [^1]: [1] Comité interministériel de la transformation publique, 29 octobre 2018, Notre stratégie pour la transformation de l’action publique, p. 18
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 42 : Mesure de revalorisation du point de pension militaire d’invalidité
 
@@ -9721,7 +9496,6 @@ L’ITB-GI est un indice de salaire à structure de qualification annuelle const
 Le dernier alinéa de l’article L. 125-2 du CPMIVG prévoit que « la valeur du point de pension est fixée en fonction de l’indice d’ensemble des traitements bruts de la fonction publique de l’État tel qu’il est défini par le ministre chargé de la fonction publique et publié par l’Institut national de la statistique et des études économiques ». L’article R. 125-1 du CPMIVG prévoit la concomitance de l’évolution du point PMI et de l’ITB-GI précisant que « la valeur du point de pension est modifiée proportionnellement à l’évolution de cet indice, à la date de cette évolution ». Ce mécanisme, mis en place depuis 2005 et dénommé « rapport constant », permet de lier l’évolution de la valeur du point de PMI à l’évolution constatée des rémunérations des fonctionnaires de l’État.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 231 -->
 
 L’évolution de la valeur du point de pension est constatée par arrêté interministériel, avec effet rétroactif à la date d’évolution de l’ITB-GI.
 
@@ -9766,7 +9540,6 @@ S'agissant de la revalorisation du point :
 - L’option n°2, qui modifie l’indice de référence de revalorisation du point de PMI et par conséquent nécessite une modification de l’article L. 125-2 du CPMIVG, pourrait être difficile à justifier car elle nécessite de déterminer la date de prise en compte effective des évolutions. En effet, le mécanisme du « rapport constant », publié en mai 1971, ne peut pas être transposé dans le cadre de cette nouvelle indexation. En outre, contrairement à l’ITB-GI, l’évolution de l’IPC-HT peut connaître des valeurs négatives, ce qui pourrait avoir pour effet d’obliger à prendre en compte les évolutions sur une période de référence plus longue que la périodicité de l’ITB-GI (trimestrielle).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 - L’option n°3, qui modifie également l’indice de référence de revalorisation du point de PMI et par conséquent nécessite une modification de l’article L. 125-2 du CPMIVG, est lisible et simple. Elle offre des garanties de stabilité qu’aucun indice, fluctuant par nature selon la situation économique, ne peut présenter. Elle garantit une évolution raisonnable et maîtrisée du point de PMI dans un contexte de très faible progression des traitements de la fonction publique en raison du gel du point d’indice et de l’existence de mesures catégorielles de nature plutôt indemnitaire qu’indiciaire d’une part et d’un très faible niveau d’inflation d’autre part. Cependant, elle serait alors fondée sur un taux de revalorisation du point de PMI fixé sans référence à un indice particulier.
 
@@ -9799,7 +9572,6 @@ Un article de la loi de finances pour 2022 est à créer pour fixer la nouvelle 
 - Modification de l’article R.125-1 du CPMIVG afin de préciser les conditions d’application de l’article L.125-2 CPMIVG modifié par le second alinéa du présent article. L’article R125-1 du CPMIVG modifié précisera notamment la date d’effet de l’évolution de l’ITB-GI sur la valeur du point de pension et la période de référence d’évolution de l’ITB-GI.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 233 -->
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -9852,7 +9624,6 @@ Le montant annuel de la RC serait porté à 782,60 € contre 764,4 € actuelle
 Enfin, le montant du plafond majorable serait porté à 1 881,25 € contre 1 837,5 € actuellement au 1er janvier 2021. 35 000 bénéficiaires seraient concernés.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.1.2.2 Coûts de la disparition du rapport constant pour les personnes physiques concernées :
 
@@ -9910,7 +9681,6 @@ Le surcoût associé à la revalorisation du point de PMI à 15,05 € au 1er ja
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 235 -->
 
 <!-- tableau id=p235-t128 pages=235 -->
 |  | 2022 | 2023 | 2024 | 2025 | Augmentation pérenne (+) ou diminution pérenne (-) |
@@ -9955,7 +9725,6 @@ Néant
 Décret en Conseil d’État pour modifier l’article R125-1 du CPMIVG et prévoir les modalités d’application du deuxième alinéa du présent article.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -9974,7 +9743,6 @@ Un examen régulier de l’évolution de la valeur du point de pension, notammen
 [^2]: [2] Effectif prévisionnel au 31 décembre 2021 inscrit en PAP 2021
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 237 -->
 
 ### Article 43 : Abattement forfaitaire sur les revenus du conjoint d’un bénéficiaire de l’AAH
 
@@ -10007,7 +9775,6 @@ A la différence d’un abattement proportionnel qui revient à soustraire du re
 Fixer par décret à 5 000 € par an le montant de l’abattement permettrait que les bénéficiaires de l’AAH dont le conjoint est rémunéré au SMIC conservent le bénéfice de la prestation à taux plein (903 € par mois). Cette mesure représenterait alors un gain moyen de 110 €/mois pour 120 000 bénéficiaires de l’AAH en couple, pour un coût de 185 M€. Plus de 60 % des 150 000 couples dont le bénéficiaire de l’AAH est inactif percevraient ainsi leur AAH à taux plein, alors qu’ils ne sont que 45 % des couples aujourd’hui. Le chiffrage de 185M€ intègre également un abattement de 1 100€ qui s’applique pour chaque enfant du foyer.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -10052,7 +9819,6 @@ Mesure inscrite en 2e partie de la loi de finances (disposition affectant direct
 Sans objet.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 239 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -10109,7 +9875,6 @@ Sans objet
 Sans objet
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.1.7 Impact sur la jeunesse
 
@@ -10163,7 +9928,6 @@ Sans objet
 Décret venant modifier le 2° du II. de l’article R. 821-4 du code de la sécurité sociale.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 241 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -10174,7 +9938,6 @@ La mise en œuvre opérationnelle du dispositif sera assurée par les caisses d�
 Les données collectées par les caisses de sécurité sociale chargées de la liquidation des droits à l’AAH font l’objet d’un suivi dans le cadre, notamment, du projet annuel de performance du programme 157.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 44 : Revalorisation de l'aide juridictionnelle
 
@@ -10213,7 +9976,6 @@ Le rapport relatif à l’avenir de la profession d’avocat remis par la missio
 Parmi les propositions formulées par la mission conduite par Dominique Perben dans son rapport relatif à l’avenir de la profession d’avocat figurait celle d’une revalorisation du budget consacré à l’aide juridictionnelle au moyen d’une revalorisation de l’unité de valeur de référence (UV), qui détermine le montant de la rétribution de l’avocat qui intervient au titre de l’aide juridictionnelle.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 243 -->
 
 Cette proposition a conduit à l’adoption d’une première réforme législative introduite au moyen de l’article 234 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 qui a conduit à une revalorisation du montant de l’UV de 32 € HT à 34 € HT à compter du 1er janvier 2021.
 
@@ -10246,7 +10008,6 @@ Un rattachement à la seconde partie de la loi de finances se justifie au titre 
 Les crédits autorisant cette revalorisation supplémentaire de l’UV ont été prévus en PLF 2022, dans le cadre du programme 101 de la mission « Justice ».
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -10309,7 +10070,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 245 -->
 
 ###### 4.1.5 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -10349,7 +10109,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ###### 4.2.2 Incidences sur l'emploi public et la charge administrative
 
@@ -10384,7 +10143,6 @@ Néant.
 Le suivi de l’impact budgétaire de cette mesure sera assuré par le biais des remontées statistiques de l’Union nationale des Carpa (UNCA).
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 247 -->
 
 ### Article 45 : Réforme des modalités d’attribution de la dotation de soutien à l’investissement des départements
 
@@ -10421,7 +10179,6 @@ c) Le 2° est ainsi rédigé :
 « - et du rapport entre le potentiel fiscal moyen par kilomètre carré de l’ensemble des départements et son potentiel fiscal par kilomètre carré, sans que ce rapport ne puisse excéder 10. ».
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 3° Après le I, il est inséré un I bis ainsi rédigé:
 
@@ -10456,7 +10213,6 @@ D’un montant de 48,7 M€, la part dite « péréquation » de la DSID souffre
 Cette réforme poursuit l’évolution votée en loi de finances pour 2019 qui avait supprimé l’ancienne dotation globale d’équipement des départements dont l’impact sur le développement des territoires était devenu très limité, tout en laissant subsister une fraction de dotation abondant directement la section d’investissement du budget des départements.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 249 -->
 
 Elle permet à la fois de conserver une part de la DSID poursuivant un objectif péréquateur et d’augmenter l’efficience de la subvention, tout en renforçant son effet levier et le ciblage de projets d’investissements structurants.
 
@@ -10507,7 +10263,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 <!-- tableau id=p250-t138 pages=250 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -10556,7 +10311,6 @@ Cette mesure n’a pas d’impact environnemental direct.
 Cette mesure n’a pas d’impact direct sur la jeunesse.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 251 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -10604,7 +10358,6 @@ Il n’est pas prévu de consultations facultatives. Cet article fera cependant,
 Un décret d’application sera pris en 2022. L’article sera précisé par une note d’information, rédigée par la direction générale des collectivités locales (DGCL) et destinée aux préfectures.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -10615,7 +10368,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales. La DSID fait également l’objet d’un suivi dans les projets annuels de performances (PAP) et les rapports annuels de performances (RAP) de la mission « Relations avec les collectivités territoriales ».
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 253 -->
 
 ### Article 46 : Réforme des modalités d’attribution de la dotation de soutien aux communes pour la protection de la biodiversité
 
@@ -10648,7 +10400,6 @@ f) Après le IV, il est inséré un IV bis ainsi rédigé :
 « Les communes nouvellement éligibles à cette fraction à la suite d’une adhésion à la charte du parc naturel régional susmentionnée perçoivent, la première année d’éligibilité, une attribution minorée des deux tiers et, la deuxième année, une attribution minorée d’un tiers. Cette disposition ne s’applique pas aux communes nouvellement éligibles en 2022.»
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ## Évaluation préalable de l’article
 
@@ -10691,7 +10442,6 @@ La dotation deviendra ainsi, à compter de 2022, une dotation de dotation de sou
 Alors qu’environ 1 500 communes reçoivent aujourd’hui une attribution au titre de la dotation, ces évolutions devraient conduire à doter entre 3 400 et 3 500 communes, dont 1 500 environ au titre de leur adhésion à un PNR, et entre 1 700 et 1 800 pour Natura 2000 (selon les données disponibles).
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 255 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -10756,7 +10506,6 @@ Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours 
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -10825,14 +10574,12 @@ Cet article fera l’objet d’un décret d’application, pris au printemps, et
 Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œuvre.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 257 -->
 
 ##### 6.3 Modalités de suivi de la disposition (durée d’application, évaluation)
 
 La présente mesure fera l’objet d’un suivi dans le cadre des projets annuels de performances (PAP) et rapports annuels de performances (RAP) de la mission « Relations avec les collectivités territoriales » ainsi que dans l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 47 : Répartition de la dotation globale de fonctionnement (DGF)
 
@@ -10865,7 +10612,6 @@ II. – La sous-section 3 de la section 1 du chapitre IV du titre III du livre I
 « En 2022, les montants mis en répartition au titre de la dotation de solidarité urbaine et de cohésion sociale et de la dotation de solidarité rurale augmentent au moins, respectivement, de 95 millions d’euros et de 95 millions d’euros par rapport aux montants mis en répartition en 2021. Cette augmentation est financée par les minorations prévues à l’article L. 2334-7-1. » ;
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 259 -->
 
 2° A l’article L. 2334-23, les mots : « des articles L. 2334-20 à L. 2334-22 » sont remplacés par les mots : « du présent paragraphe » ;
 
@@ -10904,7 +10650,6 @@ IV. – Avant la pénultième phrase du 1° du V de l’article L. 3335-2 du mê
 « En 2022, le taux d’imposition de taxe foncière sur les propriétés bâties pris en compte est celui de la pénultième année précédant l’année de répartition. »
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 V. – L’article L. 5211-27-1, le second alinéa du même code est complété par une phrase ainsi rédigée :
 
@@ -10939,7 +10684,6 @@ ii) A la quatrième phrase, après les mots : « les ressources et produits ret
 iii) Il est ajouté une phrase ainsi rédigée : « Pour les communes membres de la métropole de Lyon, le taux départemental d’imposition à la taxe foncière sur les propriétés bâties s’entend du taux de taxe foncière sur les propriétés bâties adopté en 2014 par le département du Rhône. » ;
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 261 -->
 
 2° Après la première phrase du 3 du II, est insérée une phrase ainsi rédigée : « En cas d’absence de bases d’imposition intercommunales sur le territoire d’une commune, sont prises en compte les bases d’imposition communales. » ;
 
@@ -10972,7 +10716,6 @@ B. – L’article L. 2334-5 est ainsi rédigé :
 « Les bases retenues sont les bases brutes de la dernière année dont les résultats sont connus servant à l’assiette des impositions communales. Les taux moyens nationaux retenus sont ceux constatés lors de la dernière année dont les résultats sont connus. Les ressources et produits retenus sont ceux de la dernière année dont les résultats sont connus. Pour les communes membres de la métropole de Lyon, le taux départemental d’imposition à la taxe foncière sur les propriétés bâties s’entend du taux de taxe foncière sur les propriétés bâties adopté en 2014 par le département du Rhône. »
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 C. – Les articles L. 2334-6 et L. 2551-1 sont abrogés.
 
@@ -11005,7 +10748,6 @@ g) Au quinzième alinéa :
 i) A la fin de la première phrase de l’alinéa, les mots : « et hors le montant correspondant à la dotation de consolidation prévue au IV de l’article L. 2113-20 » sont supprimés ;
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 263 -->
 
 ii) A la fin de la dernière phrase de l’alinéa, les mots : « et L. 5211-28 » sont supprimés ;
 
@@ -11046,7 +10788,6 @@ a) Au 1°, les mots : « le groupement » sont remplacés par les mots : «�
 b) Au 2°, après les mots : « Le produit » sont insérés les mots : « , multiplié par 56,68 %, » et les mots : « minorée du taux moyen national d’imposition à la taxe foncière sur les propriétés bâties perçue par les départements en 2020  » sont supprimés ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 3° Le III est ainsi rédigé :
 
@@ -11081,7 +10822,6 @@ G. – L’article L. 5219-8 est ainsi modifié :
 « La Ville de Paris est, pour l’application du présent alinéa, assimilée à un établissement public territorial. » ;
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 265 -->
 
 2° Il est ajouté trois alinéas ainsi rédigés :
 
@@ -11116,7 +10856,6 @@ b) Le 2° est ainsi rédigé :
 « C. – Il n’est pas fait application des septième à neuvième alinéas de l’article L. 2334-5 du code général des collectivités territoriales entre 2022 et 2027. »
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ## Évaluation préalable de l’article
 
@@ -11155,7 +10894,6 @@ Niveau de la péréquation pour les communes des départements d’outre-mer
 Les modalités de calcul de la DACOM sont prévues aux articles L. 2334-23-1 et L. 2334-23-2 du code général des collectivités territoriales. Ces articles, créés par la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, prévoient que le montant total de la DACOM est déterminé en appliquant au montant total de la péréquation verticale communale un ratio correspondant au poids démographique de l’outre-mer dans la population nationale, majoré pour traduire l’effort de solidarité envers l’outre-mer.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 267 -->
 
 Dans les collectivités régies par l’article 73 de la Constitution, la DACOM est versée sous la forme d’une DACOM « socle », dont les règles de répartition (essentiellement en fonction de la population) sont inchangées par rapport à 2019, et d’une nouvelle dotation de péréquation (DPOM), calculée en fonction de critères adaptés à la réalité ultra-marine : potentiel financier, revenu par habitant, nombre de bénéficiaires du RSA, nombre de bénéficiaires d’aides au logement, nombre d’enfants de trois à seize ans domiciliés dans la commune, qualité de chef-lieu de département ou d’arrondissement.
 
@@ -11188,7 +10926,6 @@ Par ailleurs, la Ville de Paris est une collectivité à statut particulier qui 
 S’agissant de l’effort fiscal, ses modalités de calcul actuelles sont centrées sur la pression fiscale subie par les ménages sur le territoire de la commune. Le nouveau panier de ressources des communes à compter de 2021 affaiblit la pertinence de cette mesure, car les communes peuvent percevoir des ressources provenant d’autres territoires par le biais du coefficient correcteur, qui pondère leur produit de TFPB.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Il convient enfin de veiller à ce que les réformes des indicateurs n’entraînent pas de déstabilisation brutale de ces indicateurs financiers au niveau individuel et ne fragilise pas la situation des collectivités au regard des dotations perçues.
 
@@ -11213,7 +10950,6 @@ Niveau de la péréquation pour les communes des départements d’outre-mer
 L’évolution proposée dans le cadre de cet article s’inscrit dans la continuité de la réforme entamée en 2019 sur le fondement de la délibération adoptée par le CFL lors de sa séance du 9 juillet 2019. Les évolutions prévues dans cet article permettent de poursuivre la trajectoire d’alignement progressif du montant et des modalités de calcul des dotations de péréquation versées aux communes des DOM par rapport aux communes comparables de métropole. Après un « rattrapage » de 11,3 M€ en 2020 et de 16,9 M€ en 2021, le présent article prévoit d’augmenter le taux de majoration démographique de 48,9 % en 2021 à 56,5 % en 2022 afin de poursuivre l’effort en faveur de l’outre-mer. Sur la base des données disponibles à ce jour et sur la base d’une hausse de 190 M€ de la DSU et de la DSR en 2022, l’augmentation de la DACOM qui découlerait serait de l’ordre de 16,2 M€ en 2022. Ce montant équivaut à réaliser en 2022 la moitié du rattrapage restant à réaliser, soit 32,2 M€.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 269 -->
 
 Le montant total de la péréquation versée aux communes d’outre-mer continuera par ailleurs d’augmenter en fonction de la hausse de la péréquation au niveau national (DSU, DSR, DNP) et de la démographie. Les attributions versées aux communes d’outre-mer devraient alors s’élever à 334 M€, contre 306 M€ en 2021 et 279 M€ en 2020, soit une augmentation de 27 M€. En outre, l’écrêtement de la DACOM « socle » versées aux communes des départements d’outre mer est poursuivi afin d’alimenter la DPOM. La DACOM socle s’élèverait ainsi à 75 % de la DACOM de 2019, soit 151 M€. Cet écrêtement est compatible avec la clause prévue par la loi et garantissant que chaque commune ne puisse percevoir un montant par habitant de dotation inférieur au montant par habitant perçu en 2019. La DPOM progresserait ainsi sensiblement : elle passerait de 28 M€ en 2020 et 72 M€ en 2021 à environ 118 M€ en 2022.
 
@@ -11250,7 +10986,6 @@ Réforme des indicateurs financiers
 - Option 1 : Une première option consiste à ne pas modifier les règles de calcul des indicateurs résultant des dispositions de la loi de finances pour 2021 et qui entreront en vigueur en 2022.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 - Option 2 : Une solution alternative consiste à approfondir les conséquences des réformes de la fiscalité locale pour améliorer la pertinence des indicateurs financiers tout en en corrigeant les effets indésirables par une fraction de correction dégressive dans le temps.
 
@@ -11297,7 +11032,6 @@ Niveau de la péréquation pour les communes des départements d’outre-mer
 L’option 2 est retenue car elle concilie à la fois le principe d’un rattrapage et celui d’un alignement sur une répartition péréquée des dotations.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 271 -->
 
 Réforme des indicateurs financiers
 
@@ -11354,7 +11088,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 ###### 4.1.1 Incidences micro et/ou macro-économiques (impact sur la croissance, la compétitivité, la concurrence, modification des comportements...)
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 Sans objet.
 
@@ -11409,7 +11142,6 @@ Ce projet ne requiert aucune consultation obligatoire.
 Le projet de loi de finances sera présenté au Comité des finances locales fin septembre 2021.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 273 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -11428,7 +11160,6 @@ Aucun moyen supplémentaire n’est nécessaire.
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances. Ces mesures feront l’objet d’une évaluation ex post par le Gouvernement, en lien avec le CFL.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ### Article 48 : Compensation des effets de la baisse des impôts de production sur le dispositif de compensation péréquée
 
@@ -11469,7 +11200,6 @@ La loi de finances pour 2019 (article 196) a explicitement qualifié le DCP de r
 - Article 196 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 275 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -11514,7 +11244,6 @@ Sans objet.
 Le présent article est compatible avec le droit de l’Union européenne en vigueur ou en cours d’élaboration. En particulier, la dotation qui sera versée en application de celui-ci n’est pas constitutive d’une aide d’État au sens de l’article 107 du traité sur le fonctionnement de l’Union européenne (TFUE) dès lors qu’elle doit profiter aux collectivités territoriales sans lien avec les activités économiques qu’elles sont susceptibles d’assumer.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -11569,7 +11298,6 @@ La mesure n’a pas d’impact concernant les personnes en situation de handicap
 La mesure n’a pas d’impact ni sur l’emploi ni sur le marché du travail.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2022 ÉVALUATIONS PRÉALABLES Projet de loi de finances 277 -->
 
 ###### 4.1.6 Incidences environnementales
 
@@ -11613,7 +11341,6 @@ La mesure n’a pas d’impact sur la jeunesse.
 Sans objet.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2022 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 

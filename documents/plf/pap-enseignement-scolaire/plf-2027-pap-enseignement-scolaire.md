@@ -212,7 +212,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Enseignement scolaire
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -233,7 +232,6 @@ Les crédits de la mission financent principalement les personnels enseignants e
 L’élévation générale du niveau de réussite scolaire appelle le maintien des efforts engagés en faveur de l’apprentissage de la lecture, de l’écriture et des mathématiques, du renforcement de l’acquisition des connaissances tout au long de la scolarité obligatoire et de la prévention des difficultés scolaires dès leurs premiers signes. À l’école, l’action du ministère de l’Éducation nationale s’appuie d’abord sur le renforcement des apprentissages fondamentaux. Ainsi, à ce titre, après le déploiement en 2025 des nouveaux programmes de français et de mathématiques à l’école primaire, la rentrée 2026 voit la mise en œuvre de nouveaux programmes dans les autres disciplines des trois cycles afin de renforcer les exigences d’apprentissage et de consolider les acquis des élèves. Ils étayent ainsi le premier levier de réussite scolaire et de réduction des inégalités qu’est l’école primaire. Au collège et au lycée, l’accent est mis sur la maîtrise du langage, le développement du raisonnement scientifique et la préparation des élèves aux enjeux du monde contemporain, notamment à travers l’acquisition d’usages responsables et éclairés du numérique et de l’intelligence artificielle. L’amélioration de la valeur certificative des diplômes, avec l’évolution des modalités du diplôme national du brevet et du baccalauréat, participe également à renforcer les exigences pédagogiques pour les collégiens et lycéens.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Enfin, le ministère de l’Éducation nationale poursuit la transformation de l’accompagnement pédagogique des élèves et le renforcement de la professionnalisation des personnels, notamment à travers l’acte II des plans Français et Mathématiques et le développement de collectifs pédagogiques dans les « Collèges en progrès ». La réduction des inégalités sociales et territoriales de réussite constitue une priorité de l’action du ministère de l’Éducation nationale. Elle repose sur un accompagnement renforcé des élèves dans la construction de leur parcours scolaire et de leur projet d’orientation, notamment à travers la mise en œuvre du « Plan Avenir », le déploiement des plans pluriannuels d’orientation dans les établissements et le développement des dispositifs dédiés à la découverte des métiers et à l’insertion professionnelle.
 
@@ -267,7 +265,6 @@ Précisions méthodologiques
 Source : MEN-DEPP, évaluations nationales de début de sixième.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 Champ : Public + privé sous contrat ; France métropolitaine + DROM.
 
@@ -309,7 +306,6 @@ Source : MEN - DEPP, évaluations nationales de début de sixième.
 Champ : Public + privé sous contrat ; France métropolitaine + DROM.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 Les élèves concernés par l’évaluation sont scolarisés en classes de sixième générale, de Segpa (Section d’enseignement général ou professionnel adapté) ou spécifiques (UPE2A, EREA, ULIS) dans les collèges publics et privés sous contrat en France métropolitaine et dans les départements d’outre-mer (DROM).
 
@@ -350,7 +346,6 @@ Source : MEN – DEPP.
 Champ : enseignements public et privé sous contrat, France métropolitaine + DROM hors Mayotte.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -398,7 +393,6 @@ Champ : enseignements public et privé, France métropolitaine + DROM hors Mayot
 Mode de calcul :
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 Il s’agit de la proportion de bacheliers dans une génération fictive de jeunes qui auraient, à chaque âge, les taux de candidature et de réussite observés l’année considérée. Ce nombre est obtenu en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge, puis en faisant la somme de ces taux par âge :
 
@@ -431,7 +425,6 @@ Le réalisé 2025 (79,5 %) est à 2,5 points de la cible. La lutte contre le dé
 Le taux d’accès au baccalauréat des enfants de familles appartenant aux PCS défavorisées est historiquement caractérisé par des fluctuations de nature statistique liées à la qualité du renseignement des PCS. Il est à noter cependant que les élèves de PCS défavorisées sont avec constance surreprésentés en lycée professionnel. La conjonction de la réforme du lycée professionnel de 2023 ainsi que la mise en place de nombreuses actions d’égalité des chances doivent permettre de réduire les écarts de taux d’accès au baccalauréat des élèves issus de familles de PCS défavorisées, quelle que soit leur voie de scolarisation. Le réalisé 2025 (52,9 %) demeure inférieur de 12,1 points à la cible initialement fixée. Au regard des résultats observés et afin de définir une trajectoire de progression réaliste et soutenable, les cibles sont révisées à compter de 2027. La cible 2027 est ainsi fixée à 58 %, soit un niveau équivalent au réalisé 2024, puis progresse d’un point par an pour atteindre 60 % en 2029.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 2.3 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs public et privé)
 
@@ -464,7 +457,6 @@ L’abandon scolaire est un facteur important d’exclusion sociale et professio
 Le réalisé de 2024 (7,9 % pour la France, contre 9,3 % pour l’Union européenne) est à 1,9 point de la cible. La cible 2027 est établie à 5,5 % puis les cibles en 2028 et 2029 à 5 % afin d’ajuster le rythme de convergence des valeurs observées et de l’objectif cible.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### Indicateur 2.4 : Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
@@ -513,7 +505,6 @@ La cible 2029 pour le taux d’accès à un bac GT des élèves de 2de GT est do
 S’agissant des taux d’accès au BTS par la voie scolaire et par l’apprentissage, les écarts observés entre le réalisé 2025 pour le premier et 2024 pour le second et les cibles (respectivement 10,1 points et 13,9 points) conduisent à réviser ces dernières à compter de 2027 afin de définir une trajectoire de progression réaliste et soutenable.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 3 : Favoriser la poursuite d'études des jeunes à l'issue de la scolarité secondaire
 
@@ -556,12 +547,10 @@ La politique d’orientation des lycéens vers l’enseignement supérieur, mise
 En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la cible. Dans un souci de robustesse de la programmation des objectifs et afin de prendre en compte le fait que le taux de poursuite peine à atteindre les 80 % depuis 2019, la cible 2027 est établie à 83 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -693,10 +682,8 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -814,15 +801,12 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -869,7 +853,6 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -886,7 +869,6 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Budget européen
 
@@ -902,7 +884,6 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 # PROGRAMME 140 : Enseignement scolaire public du premier degré
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -929,7 +910,6 @@ La capacité de l’institution à accompagner les élèves au plus près de leu
 En consolidant la maîtrise des savoirs fondamentaux et en prévenant les difficultés dès leur apparition, ces orientations concourent à faire de l’École primaire un levier déterminant d’égalité des chances et de réussite pour tous les élèves.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ##### Une école engagée dans la lutte contre toutes les formes d’assignation
 
@@ -960,7 +940,6 @@ L’École poursuit également son engagement en faveur de l’inclusion de tous
 ##### INDICATEUR 2.2 : Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -983,7 +962,6 @@ La loi du 11 février 2005 pour l’égalité des chances, la participation et l
 L’indicateur 1.4 « scolarisation des élèves du premier degré en situation de handicap » mesure l’écart entre les besoins exprimés et les inclusions scolaires dans les dispositifs collectifs ULIS écoles.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### INDICATEUR
 
@@ -1029,7 +1007,6 @@ Ces jeux de données contiennent le pourcentage d’élèves au-dessus du seuil 
 Les items utilisés pour évaluer les taux de maîtrise dans ce domaine peuvent varier d’une année à l’autre, ce qui pourrait entraîner des ruptures de série. À ce jour, il n’y a pas de ruptures de série dans les données de ce domaine.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 *REP+ et REP : réseaux de l’éducation prioritaire renforcés et réseaux de l’éducation prioritaire.
 
@@ -1065,7 +1042,6 @@ La capacité à résoudre des problèmes constitue quant à elle un indicateur p
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 Précisions méthodologiques
 
@@ -1096,7 +1072,6 @@ Cet indicateur, créé en 2024, mesure la proportion d’élèves disposant d’
 La fluence en lecture constitue un marqueur essentiel de l’automatisation des mécanismes de lecture. Elle conditionne l’accès à la compréhension des textes, à l’acquisition des connaissances dans l’ensemble des disciplines et, plus largement, à la réussite scolaire. Les nouveaux programmes de français du cycle 2, mis en œuvre depuis la rentrée 2025, réaffirment l’importance d’un enseignement explicite, progressif et régulier de la lecture. Le renforcement de la place accordée à la lecture à voix haute, à l’enrichissement du vocabulaire et à la compréhension doit permettre de consolider les acquis des élèves. Les effets attendus de ces évolutions conduisent à retenir une trajectoire de progression régulière de la maîtrise de cette compétence à l’entrée en CM1.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 La capacité à résoudre des problèmes constitue quant à elle un indicateur particulièrement pertinent de la compréhension des concepts mathématiques, du raisonnement et de la mobilisation des connaissances dans des situations variées. La priorité accordée à l’enseignement des mathématiques ainsi que la mise en œuvre progressive des nouveaux programmes doivent permettre de renforcer les acquis des élèves et d’améliorer progressivement les performances observées à l’entrée en CM1.
 
@@ -1144,7 +1119,6 @@ Les données territoriales sont exprimées en fonction de l’année en cours.
 L’indicateur est construit à partir du flux d’entrants en 6e hors Segpa l’année N dans les établissements publics et privés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1186,7 +1160,6 @@ Le calcul de ce taux est obtenu comme suit : rapporter le nombre d’élèves no
 Cet indicateur, issu de l’enquête « Postes » de la DGESCO auprès des services départementaux de l’éducation nationale, conduite au premier trimestre de l’année scolaire N / N+1 pour la valeur de réalisation N. Il mesure le nombre de postes spécialisés dans les ULIS écoles occupés par des enseignants spécialisés ou en cours de spécialisation.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1205,7 +1178,6 @@ La répartition du budget du programme, notamment des moyens en personnels, entr
 Au niveau national, le modèle de répartition des moyens d’enseignement utilisé depuis la rentrée 2015 a pour finalité de mieux prendre en compte les inégalités sociales et territoriales, à partir d’indicateurs externes au système scolaire : revenu fiscal médian par unité de consommation, indicateurs INSEE, ceux-ci reflétant des préoccupations plus qualitatives, telles que le maintien du service public dans les zones rurales, le respect des caractéristiques du réseau scolaire académique et la volonté de favoriser la réussite scolaire des élèves issus des catégories sociales les plus défavorisées.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 Ce cadre général est affiné pour des territoires spécifiques : ainsi, les écoles en éducation prioritaire bénéficient de moyens supplémentaires qui contribuent à faciliter la mise en œuvre de pratiques pédagogiques adaptées aux élèves. L’indicateur 2.2 « écarts de taux d’encadrement à l’école primaire entre éducation prioritaire (EP) et hors EP » rend compte de l’allègement des effectifs d’élèves par classe en éducation prioritaire et des mesures financières prises en vue d’une plus grande stabilité des équipes enseignantes. Dans les territoires ruraux, le taux d’encadrement est maintenu plus élevé que la moyenne nationale. Cette attention portée aux territoires ruraux se traduit également par l’engagement présidentiel depuis 2019 de ne pas fermer d’école en zone rurale sans l’accord préalable du maire de la commune.
 
@@ -1250,7 +1222,6 @@ Une dotation globale non équilibrée ne témoigne pas nécessairement d’un ma
 Le « nombre d’académies bénéficiant d’une dotation globale équilibrée parmi les 30 académies » passe de 22 en 2024 à 21 en 2025. La prise en compte des déséquilibres existants dans la déclinaison entre académies du schéma d’emplois du programme, doit permettre d’augmenter progressivement le nombre d’académies bénéficiant d’une dotation globale équilibrée dans un souci de renforcement de l’équité territoriale : dans ce contexte, la cible 2029 fixée à 27 se place dans la droite ligne des cibles précédentes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1301,12 +1272,10 @@ Depuis 2017, le dédoublement des classes de CP et de CE1 en éducation priorita
 Cette évolution s’inscrit désormais dans un contexte de baisse démographique durable. Les projections nationales font état d’une diminution d’environ 1,7 million d’élèves à l’horizon 2035. Afin d’anticiper ces évolutions, le ministère a engagé depuis 2025 une expérimentation dans plusieurs départements fondée sur une approche pluriannuelle de la carte scolaire. Cette démarche vise à adapter l’offre éducative aux évolutions démographiques tout en prenant en compte les réalités territoriales et les contraintes d’accès au service public d’éducation. Cette baisse des effectifs devrait contribuer globalement à l’amélioration des taux d’encadrement.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 Le maintien de la cible au niveau fixé l’an passé traduit une ambition stabilisée et cohérente avec les effets attendus. Cette trajectoire traduit les efforts engagés sur l’amélioration des conditions d’apprentissage des élèves grâce à des taux d’encadrement plus favorable et ainsi répondre à un enjeu de réduction des inégalités de réussite.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1359,7 +1328,6 @@ Le maintien de la cible au niveau fixé l’an passé traduit une ambition stabi
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t236 pages=45 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1385,7 +1353,6 @@ Le maintien de la cible au niveau fixé l’an passé traduit une ambition stabi
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t152 pages=46 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -1415,7 +1382,6 @@ Le maintien de la cible au niveau fixé l’an passé traduit une ambition stabi
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 ## Justification au premier euro
 
@@ -1460,7 +1426,6 @@ Les crédits pédagogiques sont répartis selon les actions budgétaires suivant
 ##### Les conventions « territoires éducatifs ruraux » (TER) : 3 283 000 €
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Le programme « territoires éducatifs ruraux » vise à renforcer les prises en charge pédagogiques et éducatives des enfants et des jeunes, avant, pendant, autour et après le cadre scolaire, en construisant des solutions appuyées sur une stratégie territoriale ambitieuse et partagée, accompagnée par le ministère de l’Éducation nationale. Chaque TER repose sur un réseau constitué d’au moins un collège et de ses écoles de rattachement. En 2022, le programme a été déployé dans 64 TER dans 10 académies. Ces territoires pilotes ont été choisis car ils répondaient objectivement aux difficultés identifiées et souhaitaient s’inscrire dans une dynamique de projet mobilisant les différentes parties prenantes au niveau local. Conformément au plan France Ruralités, et suite au comité interministériel aux ruralités (CIR) du 20 juin 2025, l’extension du dispositif doit se poursuivre pour atteindre à terme 300 TER dans toute la France d’ici 2027.
 
@@ -1499,7 +1464,6 @@ Ces dépenses de fonctionnement correspondent au remboursement des frais de dép
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 TOTAL 18 145 303 €
 
@@ -1540,7 +1504,6 @@ Les données figurant dans la colonne « Effet des corrections techniques pour 2
 Les sorties sont majoritairement constituées par les départs des enseignants et comprennent les départs définitifs et le solde entre les entrées et les sorties provisoires. Les sorties d’enseignants stagiaires (11 280 ETP) correspondent à la titularisation des enseignants stagiaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ##### HYPOTHÈSES D’ENTRÉES
 
@@ -1590,7 +1553,6 @@ Il comprend une hausse des enseignants stagiaires de 1 752 emplois tenant compte
 La rubrique « Services régionaux » regroupe les effectifs des services déconcentrés. Par convention, les enseignants du premier degré affectés dans des écoles et établissements scolaires sont comptabilisés parmi les effectifs affectés en service déconcentré.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t151 pages=51 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1644,7 +1606,6 @@ Cette variation (CAS Pensions compris) s’explique principalement par :
 - le financement de la réforme de la PSC pour un montant de +69,2 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉMUNÉRATIONS HORS CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ET HORS PRESTATIONS ET ACTION SOCIALES
 
@@ -1693,7 +1654,6 @@ Les indemnités mentionnées ci-dessus sont prévues en tenant compte du niveau 
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 99,1 M€.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t156 pages=53 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1739,7 +1699,6 @@ La ligne « Rebasage de dépenses au profil atypique - hors GIPA » correspond p
 La ligne « Autres variations des dépenses de personnels » correspond notamment à la fin du régime de protection sociale complémentaire forfaitaire optionnel, antérieurement versée à hauteur de 15 euros par mois (-6 M€), remplacée par la nouvelle cotisation au titre du régime obligatoire de protection sociale complémentaire (PSC) santé et prévoyance (+75,2 M€) depuis le 1er mai 2026. L’inscription du nouveau régime de PSC en cotisations vise à améliorer la programmation afin de tenir compte le plus fidèlement compte des règles d’imputation de cette dépense pour l’employeur. Au sein de cette rubrique, la ligne « Autres » inclut également la prévision de dépense au titre de la prime précarité en 2027 (+6 M€), de la prime de fidélisation pour l’exercice en Seine Saint-Denis (+6,9 M€), ainsi que diverses autres dépenses estimées au titre de 2027.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t214 pages=54 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1756,7 +1715,6 @@ La ligne « Autres variations des dépenses de personnels » correspond notammen
 Les variations à la baisse du coût d’entrée et du coût global des personnels stagiaires par rapport au RAP 2025 et au PAP 2026 s’expliquent par la mise en œuvre de la réforme de la formation initiale des enseignants, qui se concrétise par l’arrivée de cohortes d’élèves rémunérés à un indice moins élevé que les stagiaires durant leur première année de formation et imputés dans la catégorie d’emplois « Enseignants stagiaires ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ### Dépenses pluriannuelles
 
@@ -1792,7 +1750,6 @@ Totaux 55 853 889 5 313 845 0 0
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1819,7 +1776,6 @@ La loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance, dont l�
 Dans les domaines du développement du langage et de l’acquisition des premiers outils mathématiques, pour faciliter le travail des enseignants, des livrets ressources d’accompagnement ciblés par âge des élèves, sont mis en ligne sur « Éduscol », le site du ministère destiné à l’information et à l’accompagnement des professionnels de l’éducation. Ils constituent des outils d’aide à la construction des séquences pédagogiques, notamment en ce qui concerne l’apprentissage des fondamentaux. Des publications concernant les mathématiques (Guide pour enseigner la construction du nombre à l’école maternelle) et l’éveil à la diversité linguistique (Guide pour l’éveil à la diversité linguistique à la maternelle) ont enrichi, au cours de l’année 2023, les ressources d’accompagnement sur l’apprentissage du vocabulaire (« Pour enseigner le vocabulaire à l’école maternelle  »), la conscience phonologique, la reconnaissance des lettres et l’écriture (« Pour préparer l’apprentissage de la lecture et de l’écriture à l’école maternelle »).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 L’école maternelle vise l’épanouissement de chaque enfant en prenant en compte ses développements psychomoteur, cognitif, affectif et social. La recherche montre qu’une organisation scolaire structurée autour de ses besoins physiologiques (comme le sommeil), affectifs (comme le besoin de sécurité, de bienveillance, de confiance) favorise la réussite scolaire de chaque élève. L’école maternelle développe des relations de confiance avec les familles grâce à la qualité de l’accueil et la coopération qu’elle entretient avec elles. Pour favoriser une transition sécurisée entre les différentes structures d’accueil de la petite enfance et l’école, des instances de dialogues partenariales sont encouragées. Ils contribuent à assurer une continuité éducative et permettent aux parents d’enfants de devenir parents d’élèves. La scolarisation pré-élémentaire pose les bases des apprentissages ultérieurs et permet à l’enfant de devenir progressivement un élève. Les études scientifiques démontrent que la stimulation précoce des capacités linguistiques, motrices, sensorielles et intellectuelles des enfants, la mobilisation de leurs compétences psycho-sociales dont l’empathie, constituent un facteur important d’égalité des chances et de réduction des inégalités. Les acquisitions langagières, mathématiques et psycho-sociales sont essentielles pour lutter contre les inégalités sociales et leurs effets sur la réussite scolaire et l’insertion professionnelle future.
 
@@ -1836,7 +1792,6 @@ L’observation des effectifs des enfants de moins de trois ans, dans l’enseig
 Les crédits de fonctionnement de l’action « Enseignement préélémentaire », sur lesquels sont imputés des crédits pédagogiques et des frais de déplacement, s’élèvent à 596 063 € en AE=CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Crédits pédagogiques : 306 187 € en AE=CP
 
@@ -1873,7 +1828,6 @@ Initié dès la rentrée 2017 dans les classes de CP en Rep+, poursuivi à la re
 Une première évaluation scientifique de la mesure de dédoublement a été réalisée dans les classes de CP en Rep par la direction de l’évaluation, de la prospective et de la performance (DEPP) en 2019. Cette étude a montré des résultats encourageants et significatifs en matière de réduction des difficultés scolaires par rapport aux écoles hors éducation prioritaire. La pandémie de Covid-19 a ensuite dégradé les résultats des élèves en éducation prioritaire. Les résultats des évaluations de mi-CP 2026, comparés aux évaluations de mi-CP 2020, montrent notamment une réduction des écarts entre EP et hors EP dans plusieurs domaines en mathématiques. La tendance est similaire en CE1.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 Les écarts de performance dans les compétences comparables en mathématiques entre les élèves scolarisés en hors éducation prioritaire et ceux scolarisés en éducation prioritaire sont relativement stables sur les trois dernières années.
 
@@ -1894,7 +1848,6 @@ Deux guides sont mis à disposition des professeurs des écoles en cours moyen :
 ##### Des dispositifs d’accompagnement complètent les enseignements obligatoires
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 Le premier dispositif destiné à personnaliser les aides et les parcours des élèves, pour consolider leurs apprentissages, s’adresse à tous les élèves : les activités pédagogiques complémentaires (APC), mises en place en complément des 24 heures d’enseignement hebdomadaires obligatoires, se déroulent en petits groupes et permettent, sous la conduite de l’enseignant d’apporter des aides directes aux apprentissages, des aides méthodologiques ou une participation à des activités variées inscrites au projet d’école. Le second dispositif est davantage centré sur la prise en charge des difficultés scolaires, notamment dans des territoires fragilisés et consiste en des stages de réussite qui sont proposés pendant les vacances scolaires aux élèves volontaires éprouvant des difficultés d’apprentissage en français et/ou en mathématiques. Des sessions pour cinq ou six élèves sont organisées en automne et au printemps, au début et à la fin des vacances d’été. Ils sont animés par des enseignants volontaires du premier ou du second degré qui en définissent le contenu en fonction des besoins de chaque élève. Ces stages, qui bénéficiaient principalement aux élèves de CM1 et CM2, ont été élargis à d’autres niveaux de classes en 2020 ; depuis le printemps 2023, ces stages sont proposés aux élèves de CP afin de réduire l’impact négatif des congés scolaires.
 
@@ -1925,7 +1878,6 @@ Les crédits d’intervention de cette action concernent le versement de subvent
 La loi du 13 août 2004 relative aux libertés et responsabilités locales dispose que l’État prend en charge les droits de reproduction par reprographie à usage pédagogique d’œuvres protégées dans les écoles préélémentaires et élémentaires.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 Le contrat en vigueur, signé le 23 juin 2023 avec le Centre français d’exploitation du droit de copie (CFC) et la Société des éditeurs et des auteurs de musique (SEAM) et arrivant à expiration en 2025, a été renouvelé pour la période 2026-2028.
 
@@ -1960,7 +1912,6 @@ Ces subventions financent également des partenariats avec les écoles dans le c
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 Les élèves à besoins éducatifs particuliers nécessitent de manière temporaire ou durable des adaptations, ou des accompagnements spécifiques afin de leur permettre d’accéder aux apprentissages et de réussir leur parcours scolaire. Les situations sont très diverses : situation de handicap, maladie, troubles des apprentissages, difficultés scolaires, haut potentiel, placement sous main de justice, parcours discontinu (exemples : élèves itinérants, élèves vivant dans des bidonvilles, élèves absentéistes, etc.), situation linguistique (EANA, alloglotte). Ces situations peuvent être cumulatives et s’accompagner de situations familiale, sociale ou sanitaire difficiles. Les réponses sont adaptées à la situation de chaque élève. Prévention et traitement des difficultés scolaires
 
@@ -1981,7 +1932,6 @@ La stratégie nationale 2023-2027 pour les troubles du neurodéveloppement (auti
 - 278 dispositifs supplémentaires (Unités d’Enseignement Maternelle Autisme – UEMA, Unités d’Enseignement Élémentaire Autisme – UEEA, Autorégulation à l’école), dont 45 à la rentrée 2025, qui sont venus compléter les 659 existants ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 - 101 professeurs ressources TND supplémentaires déployés, dont 25 à la rentrée 2025, pour renforcer l’appui aux enseignants dans leurs classes.
 
@@ -2014,7 +1964,6 @@ En 2025-2026, 37 actions de formation proposées par l’INSEI (Institut nationa
 Les crédits de fonctionnement de l’action « Besoins éducatifs particuliers » couvrent les crédits pédagogiques et des frais de déplacement. Crédits pédagogiques : 347 959 € en AE=CP
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 Cf. coûts synthétiques transversaux.
 
@@ -2051,7 +2000,6 @@ Depuis janvier 2022, les EAFC se sont structurées dans les 30 académies et por
 La formation continue des professeurs d’école maternelle a été actualisée en 2022-2023 et s’est concrétisée par le développement du plan maternelle. Ces formations nationales permettent une montée en compétence des acteurs de la formation afin de mettre en cohérence et d’articuler les différents plans de formation du premier degré et de permettre un travail spécifique sur les contenus et les gestes professionnels en cycle 1 au sein des constellations des plans français et mathématiques.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Dans le cadre de ces plans, les professeurs des écoles sont accompagnés, en français ou en mathématiques, au sein de constellations de six à huit enseignants, par plus de 1 800 conseillers pédagogiques pour le plan mathématiques et plus de 1 600 pour le plan français. L’objectif est d’accompagner l’ensemble des professeurs sur six ans. La formation repose sur un accompagnement personnalisé, fondé sur les besoins des enseignants et les apprentissages des élèves. En année N, entre 1/5e et 1/6e des enseignants bénéficie de cet accompagnement. Les années N+1 et N+2 permettent d’en assurer la poursuite et d’engager de nouvelles constellations. Depuis 2019, pour le plan mathématiques et 2020 pour le plan français, plus de 241 000 professeurs des écoles ont été formés pour le plan mathématiques et plus de 217 000 pour le plan français.
 
@@ -2076,7 +2024,6 @@ La plateforme Magistère propose une offre de formation en libre accès destiné
 Les crédits de cette action recouvrent les dépenses afférentes :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 - à l’organisation de la formation des personnels du premier degré, y compris les frais de déplacement liés à ces formations (hors rémunération des interventions imputées sur le titre 2), à la formation réglementaire des directeurs d’école, à la reconduction du plan de formation continue et d’accompagnement pour l’éducation prioritaire et aux dépenses liées à des conventions pour mettre en place des actions de formation (11 452 959 €) ;
 
@@ -2110,7 +2057,6 @@ Les modalités d’organisation du remplacement varient d’une académie à l�
 2018-2019 2019-2020 2020-2021 2021-2022 2022-2023 2023-2024 2024-2025 2025-2026
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t114 pages=67 -->
 |  |  |  |  |  |  |  |  |  |
@@ -2148,7 +2094,6 @@ L’importance du nombre d’écoles (42 396 écoles publiques) et la nécessit�
 Le MEN continue à travailler sur l’amélioration des conditions d’exercice des directeurs d’école, leur rémunération et leur progression de carrière. Il s’agit de trouver des solutions pragmatiques, adaptées à la diversité des situations d’exercice des directeurs d’école, et prenant en compte les nouveaux besoins nés de l’évolution de ce métier. Ces travaux sont pleinement articulés avec la loi du n° 2021-1716 du 21 décembre 2021 créant la fonction de directrice ou de directeur d’école
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t140 pages=68 -->
 - **Titre** : Décharge des directeurs d’école
@@ -2178,7 +2123,6 @@ Ils participent au pilotage et à l’animation pédagogique des actions de form
 Les enjeux pédagogiques découlant de la priorité accordée au 1er degré ont conduit à recentrer les missions des personnels d’inspection sur la professionnalisation des enseignants et leur accompagnement, à la fois individuel et collectif, tout au long de leur parcours professionnel. Par ailleurs, en tant qu’interlocuteurs institutionnels des parents d’élèves, des élus locaux, ainsi que des responsables des services de l’État impliqués dans les politiques éducatives territoriales, ils contribuent à la mise en œuvre d’une politique de communication et d’information. Enfin, soixante emplois d’inspecteurs sur le programme 140 et 141 sont déployés (rentrées 2025 et 2026) afin de renforcer les contrôles des établissements privés sous contrat dans le cadre de plan « Brisons le silence, agissons ensemble ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2212,7 +2156,6 @@ En fonction de l’état de santé des personnels et de leur projet professionne
 # PROGRAMME 141 : Enseignement scolaire public du second degré
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2245,7 +2188,6 @@ Les évaluations nationales déployées à l’entrée en 6e, 5e, 4e et les test
 Pour lutter contre les difficultés scolaires persistantes, 800 « Collèges en progrès » ont été identifiés au cours de l’année scolaire 2025-2026 par leurs faibles résultats au diplôme national du brevet, notamment en français et en mathématiques. Ce dispositif a pour objectif de garantir à chaque élève les conditions de sa réussite et repose sur un accompagnement renforcé des équipes pédagogiques et éducatives, et sur une feuille de route pluriannuelle élaborée localement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 Enfin, les diplômes sont des étapes importantes dans le parcours scolaire. Ainsi, pour en renforcer l’exigence et la valeur, certaines modalités évoluent tant pour le diplôme national du brevet, dont la méthode de calcul du contrôle continu et son rééquilibrage avec le contrôle terminal sont les principaux éléments, que pour le baccalauréat, avec par exemple l’ajout d’une épreuve anticipée de mathématiques dans les voies générale et technologique. La préparation des élèves aux examens est donc un enjeu central pour les établissements. Lutter contre les inégalités scolaires
 
@@ -2266,7 +2208,6 @@ La stratégie ministérielle, énoncée dans le plan Avenir, lancé en juin 2025
 Dans la voie professionnelle, les dispositifs AvenirPro et AvenirPro+, généralisés à tous les lycées professionnels à la rentrée scolaire 2025, marquent une nouvelle étape de l’accompagnement vers la poursuite d’études et l’insertion professionnelle en assurant une continuité de l’accompagnement pendant la formation et après les examens pour ne laisser aucun jeune sans solution.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 L’efficacité de l’ensemble de ces dispositifs repose sur leur ancrage territorial. La transformation de la carte des formations professionnelles, l’action des campus des métiers et des qualifications (CMQ), l’animation territoriale par les comités locaux école-entreprise (CLEE) et l’engagement de l’Éducation nationale au sein des comités locaux pour l’emploi (CLE) favorisent le rapprochement des établissements scolaires, des établissements de l’enseignement supérieur et des acteurs du tissu économique. Cette dynamique partenariale facilite les passerelles entre les niveaux et structures de formation, soutient l’élévation du niveau d’ambition des élèves et sécurise la continuité de leur parcours jusqu’à leur insertion professionnelle. Ces différentes orientations trouvent leur traduction dans les trois objectifs du programme.
 
@@ -2301,7 +2242,6 @@ L’efficacité de l’ensemble de ces dispositifs repose sur leur ancrage terri
 ##### INDICATEUR 3.3 : Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2331,7 +2271,6 @@ Conduire le maximum de jeunes à l’obtention du diplôme correspondant à leur
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -2372,7 +2311,6 @@ Bien que les résultats restent en deçà des attentes, ces cibles sont en parti
 Par ailleurs, la dynamique engagée est poursuivie, au travers notamment de la formation des enseignants : l’acte 2 des Plans français et mathématiques dans le premier degré, tout comme la réforme de la formation initiale des professeurs visent à renforcer la professionnalisation de ces derniers. De plus, la politique de lutte contre les biais de genre, menée auprès de l’ensemble des personnels, élèves et familles, est renforcée et devrait permette de diminuer l’autocensure des jeunes et ainsi réduire les écarts de réussite genrés actuellement constatés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 #### INDICATEUR
 
@@ -2412,7 +2350,6 @@ Les sous-indicateurs « pour information » donnent des indications sur le pourc
 *EP : éducation prioritaire.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2456,7 +2393,6 @@ c : (Nombre d’admis au DNB dans les établissements hors EP) / (nombre de pré
 *EP : éducation prioritaire.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2502,7 +2438,6 @@ Symétriquement, pour les deuxième et quatrième sous-indicateurs, il s’agit 
 Cet indicateur rend compte de la capacité du système éducatif à réduire les stéréotypes de genre dans l’orientation des élèves au lycée. Il repose sur la répartition filles/garçons des élèves inscrits dans des classes de terminale et des spécialités historiquement déséquilibrées, dans les voies générale, technologique et professionnelle. La tendance générale de ces indicateurs s’améliore depuis plusieurs années, avec des écarts aux cibles qui restent limités. Cette dynamique permet de conserver une ambition d’amélioration pour les années à venir sur chacun des items observés, et une augmentation progressive des cibles.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Ces cibles s’inscrivent dans une démarche active de promotion de l’égalité entre les filles et les garçons. La formation des personnels d’enseignement et d’éducation aux biais de genre en est un point central, tant dans le premier que dans le second degré. Par ailleurs, des actions ciblent spécifiquement la promotion des mathématiques et des sciences auprès des filles, afin de réduire l’autocensure dans leurs choix d’orientation. Ainsi, des classes de 4ème et 3ème à horaires aménagés en mathématiques et sciences (CHAMS), obligatoirement paritaires, se déploient progressivement dans les académies avec un double objectif : valoriser la culture scientifique et technologique et élargir les perspectives d’orientation pour les élèves. De plus, des rencontres avec des femmes scientifiques, en tant que rôles modèles, se multiplient progressivement de la 3e à la Terminale dans ce même objectif.
 
@@ -2546,7 +2481,6 @@ Cet indicateur rend compte du parcours des élèves jusqu’en classe de 3e. Apr
 Ces cibles se justifient par l’ensemble des mesures d’accompagnement des élèves mises en œuvre. Elles prennent également en compte la faible évolution baissière dans le temps d’un tel indicateur et l’existence d’un seuil plancher, liés à des situations particulières ou de grandes difficultés pouvant nécessiter un redoublement dans l’intérêt de l’élève. Le dispositif « Devoirs faits », ainsi que les modalités pédagogiques retenues dans chaque collège pour accompagner les élèves dans leurs progrès et les aider à surmonter leurs difficultés, construites notamment sur les résultats aux évaluations nationales, demeurent des leviers essentiels dans la construction des parcours scolaires.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 #### INDICATEUR
 
@@ -2586,7 +2520,6 @@ Cet indicateur rend compte de la capacité du système éducatif à répondre au
 Les actions menées permettent d’envisager une amélioration des taux les prochaines années, au regard de leur efficacité à absorber l’augmentation des besoins jusqu’à présent. Les cibles 2029 s’appuient sur la poursuite de la politique d’inclusion et sur la dynamique continue de professionnalisation des acteurs de l’école inclusive, qu’il s’agisse des enseignants spécialisés ou des AESH. Le montée en puissance des pôles d’appui à la scolarité (PAS), dans la suite de l’expérimentation initiée en 2024, devrait également contribuer à renforcer à la fois le soutien aux familles, l’accompagnement des équipes pédagogiques et éducatives, ainsi que la coordination avec les services médico-sociaux.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Favoriser la poursuite d'études ou l'insertion professionnelle des jeunes à l'issue de leur scolarité secondaire
 
@@ -2627,7 +2560,6 @@ Les relations entre l’école, l’entreprise et le monde de la recherche sont 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Précisions méthodologiques
 
@@ -2662,7 +2594,6 @@ La politique d’orientation des lycéens vers l’enseignement supérieur vise 
 Le renforcement de la pédagogie de l’orientation doit conduire à une reprise de la progression du taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur, notamment pour les garçons dont le taux de poursuite est inférieur à celui des filles. La cible est maintenue à un niveau stabilisé à l’horizon 2029 pour tenir compte des effets anticipés du renforcement de l’exigence de maîtrise du français au baccalauréat sur l’accès à l’enseignement supérieur et de l’objectif parallèle d’insertion dans l’emploi des bacheliers professionnels. L’ambition reste volontariste pour la poursuite d’études des bacheliers issus de familles appartenant à des PCS défavorisées. Les mesures de soutien au projet d’orientation du Plan Avenir s’accompagnent d’une meilleure valorisation, sur la plateforme d’information, des quotas de boursiers dans les formations de Parcoursup et des aides à la mobilité. Le taux de poursuite des bacheliers professionnels vers une STS a perdu 0,5 point entre 2024 et 2025. Le soutien à la poursuite d’études et les dispositifs d’accompagnement à l’orientation et de sécurisation des parcours des plans Avenir, Avenir pro et Avenir pro + contribueront à soutenir le taux d’accès vers les STS avec pour enjeu principal, au-delà de l’augmentation des flux d’entrants, le maintien en formation jusqu’au diplôme. Le « taux de poursuite des bacheliers technologiques vers un BUT » poursuit sa progression. Le renforcement de l’information sur l’orientation et la révision des programmes de STI2D permettra de mieux accompagner les bacheliers technologiques, en particulier les filles, vers les BUT notamment scientifiques et industriels, porteurs d’opportunités dans les métiers d’avenir.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2700,7 +2631,6 @@ Le taux d’emploi des sortants d’un niveau de formation donné est le ratio e
 L’indicateur « Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé » s’appuie sur le dispositif InserJeunes, qui permet de rendre compte de l’insertion professionnelle des sortants de formation professionnelle en lycée. Outre les taux d’emploi après la sortie de formation, ce dispositif permet aux jeunes de mieux préparer leur projet de formation, en mettant à disposition pour chaque établissement - sous réserve d’effectifs suffisants - des indicateurs relatifs aux taux de poursuite d’études, d’interruption en cours de formation et à la valeur ajoutée de l’établissement sur le taux d’emploi.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 Les résultats agrégés d’InserJeunes témoignent du caractère déterminant du niveau d’études et de l’obtention d’un diplôme sur l’insertion professionnelle, à 6 mois comme à 18 mois. Ainsi, les élèves ayant préparé un bac professionnel, qu’ils l’aient obtenu ou non, ont un taux d’emploi supérieur à ceux sortant de CAP et ceux ayant obtenu le diplôme ont un taux d’emploi supérieur à ceux qui ne l’ont pas obtenu. On sait par ailleurs qu’à court terme (6 mois), en 2025, l’écart de taux d’emploi entre diplômés et non-diplômés s’avère particulièrement marqué pour le CAP et le baccalauréat professionnel tandis que le BTS affiche, lui, une insertion initiale plus homogène. À moyen terme (18 mois), l’insertion progresse significativement pour l’ensemble des publics, mais l’obtention du diplôme demeure un puissant facteur de sécurisation de l’insertion professionnelle.
 
@@ -2717,7 +2647,6 @@ L’indicateur qui mesure l’« écart des taux d’encadrement en collège (é
 La densité du réseau des collèges et des lycées (plus de 7 800 EPLE au niveau national) ainsi que la richesse et la diversité de l’offre de formation nécessitent qu’une attention forte soit portée à l’efficacité des moyens alloués. Le « pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins » (indicateur 3.3) rend compte de la mise en œuvre concrète de cette préoccupation dans les établissements du second degré.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2768,7 +2697,6 @@ Une dotation globale non équilibrée ne témoigne pas nécessairement d’un ma
 Les dotations académiques tiennent compte de la structure du réseau des collèges, avec une attention particulière pour les établissements implantés en zone rurale souvent avec de faibles effectifs, et des lycées. L’exercice annuel de répartition des moyens entre les académies doit permettre de faire converger celles-ci dans la fourchette de + ou -2 % de sur ou de sous-dotation et donc de prévoir une trajectoire d’augmentation progressive de cet indicateur pour atteindre en 2027 la cible de 28 académies dont la dotation serait à l’équilibre. Les académies de Guyane et de Mayotte, fortement déficitaires, ne pourront probablement pas, à horizon 2029, retourner à l’équilibre compte tenu notamment de leur déficit d’attractivité.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 #### INDICATEUR
 
@@ -2813,7 +2741,6 @@ La base de calcul des enseignants inclut tant les enseignants titulaires de leur
 Cet indicateur mesure l’effort consenti au bénéfice des collèges de l’éducation prioritaire (EP) en matière d’allègement des effectifs dans les classes. Les écarts de taux d’encadrement (mesurés en nombre d’élèves par division ou groupes), entre réseaux de l’EP et hors EP se sont stabilisés depuis 2020. Néanmoins, malgré une stabilisation des écarts attendue pour les années 2026 à 2029, les cibles pour les sous-indicateurs « Écart entre Rep+ et hors Rep+/Rep » et « Écart entre Rep et hors Rep+/Rep » demeurent ambitieuses.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2858,7 +2785,6 @@ En lycée professionnel, certains enseignements professionnels sont dispensés e
 Face à ces mouvements contrastés, le taux global, apprécié en moyenne pour l’ensemble du second degré public, reste stable en 2025 (8,8 %) ce qui incite à maintenir la cible ambitieuse de 6 % pour 2027 à 2029.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2900,7 +2826,6 @@ Face à ces mouvements contrastés, le taux global, apprécié en moyenne pour l
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t136 pages=91 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -2938,7 +2863,6 @@ Face à ces mouvements contrastés, le taux global, apprécié en moyenne pour l
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t236 pages=92 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -2964,7 +2888,6 @@ Face à ces mouvements contrastés, le taux global, apprécié en moyenne pour l
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t152 pages=93 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -2996,7 +2919,6 @@ Face à ces mouvements contrastés, le taux global, apprécié en moyenne pour l
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3026,7 +2948,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 ## Justification au premier euro
 
@@ -3064,7 +2985,6 @@ DÉPENSES DE FONCTIONNEMENT
 - Crédits pédagogiques : 58 058 319 €
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 1/ Subventions aux EPLE : 38 923 008 €
 
@@ -3101,7 +3021,6 @@ Les conventions « territoires éducatifs ruraux » (TER) : 2 760 000 € Le pro
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 ##### 2/ Droits d’auteur : 980 529 €
 
@@ -3140,7 +3059,6 @@ La dotation globale de fonctionnement (DGF) versée au territoire de Polynésie 
 Ces conventions correspondent à des partenariats conclus entre le ministère et des associations ou opérateurs de la mission pour financer des actions pédagogiques. Il s’agit particulièrement de la mise en œuvre de la continuité pédagogique et l’évaluation des dispositifs déployés au niveau national.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 5/ Dispositifs relais : 5 985 419 € Cf. action 06.
 
@@ -3185,7 +3103,6 @@ Ces dépenses de fonctionnement concernent les personnels itinérants. Il s’ag
 Les données figurant dans la colonne « Effet des corrections techniques pour 2027 » correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu’à la correction, à la marge, de la répartition du plafond autorisé pour 2027 entre programmes et catégories d’emplois sans impact sur le plafond ministériel de la mission.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 <!-- tableau id=p099-t230 pages=99 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -3227,7 +3144,6 @@ Il comprend une diminution de 836 emplois des enseignants du 2d degré qui se d�
 - Du recrutement par concours de 50 psychologues de l’Éducation.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3276,7 +3192,6 @@ La rubrique « Services régionaux » regroupe les effectifs des services décon
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 Conformément aux engagements pris par le Gouvernement, la même méthode de programmation est appliquée à compter du projet de loi de finances pour 2027 pour les crédits de personnel et les emplois (voir commentaire sous le premier tableau « éléments de synthèse du programme »).
 
@@ -3329,7 +3244,6 @@ Rémunérations principales (traitement indiciaire, indemnité de résidence, bo
 - indemnité de résidence : 160,2 M€ ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 - bonification indiciaire et nouvelle bonification indiciaire : 36,1 M€ ;
 
@@ -3386,7 +3300,6 @@ Cotisations sociales (part employeur) : 17 174,4 M€ se répartissant ainsi :
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 357,5 M€.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t156 pages=103 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3432,7 +3345,6 @@ La ligne « Rebasage de dépenses au profil atypique - hors GIPA » correspond p
 La ligne « Autres variations des dépenses de personnels » correspond notamment à la fin du régime de protection sociale complémentaire forfaitaire optionnel, antérieurement versée à hauteur de 15 euros par mois (-7,9 M€), remplacée par la nouvelle cotisation au titre du régime obligatoire de protection sociale complémentaire (PSC) santé et prévoyance (+98,3 M€) depuis le 1er mai 2026. L’inscription du nouveau régime de PSC en cotisations vise à améliorer la programmation afin de tenir le plus fidèlement compte des règles d’imputation de cette dépense pour l’employeur. Au sein de cette rubrique, la ligne « Autres » inclut également la prévision de dépense au titre de la prime précarité en 2027 (+27,5 M€), de la prime de fidélisation pour l’exercice en Seine Saint-Denis (+9,8 M€), ainsi que diverses autres dépenses estimées au titre de 2027.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t268 pages=104 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3462,7 +3374,6 @@ Les variations à la baisse du coût d’entrée et du coût global des personne
 Les mesures catégorielles prévues pour 2027 financent l’achèvement en 2026-2027 du plan de requalification des agents de la filière administrative du ministère de l’Éducation nationale engagé en 2022 (au total 4,5 M€ en 2027 sur l’ensemble des programmes).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 ### Dépenses pluriannuelles
 
@@ -3492,7 +3403,6 @@ Les mesures catégorielles prévues pour 2027 financent l’achèvement en 2026-
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3536,7 +3446,6 @@ Cf. coûts synthétiques transversaux. Polynésie Française : 3 288 087 €
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 ##### Conventions pour dispositifs pédagogiques et travaux d’études et d’évaluation : 1 618 749 €
 
@@ -3576,7 +3485,6 @@ Dans le cadre de la politique européenne de diversification linguistique qui pr
 ##### Études et subventions pour charge de service public : 1 041 591 €
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 La principale dépense concerne la subvention au CNED (Centre national d’études à distance), d’un montant de 0,8 M€.
 
@@ -3617,7 +3525,6 @@ Conventions pour dispositifs pédagogiques : 736 223 € Cf. coûts synthétique
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3662,7 +3569,6 @@ Conventions pour dispositifs pédagogiques : 199 930 € Cf. coûts synthétique
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3706,7 +3612,6 @@ Subventions versées aux établissements accueillant des classes de niveau « po
 233 128 élèves sont attendus dans les classes de niveau post-baccalauréat à la rentrée 2026. Les crédits pédagogiques prévus au titre de 2027 s’élèvent à 1 359 323 €. Droits d’auteur 48 752 €
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 Cf. coûts synthétiques transversaux.
 
@@ -3742,7 +3647,6 @@ Cf. coûts synthétiques transversaux.
 Ce montant ne recouvre que les crédits alloués aux dispositifs relais et ne reflète donc pas la totalité des financements liés aux besoins éducatifs particuliers. En effet, les crédits concernant l’achat de matériels pédagogiques destinés aux élèves handicapés sont regroupés sur l’action 03 « Inclusion scolaire des élèves en situation de handicap » du programme 230 « Vie de l’élève » et ceux consacrés aux SEGPA et EREA, à l’intégration des primo-arrivants, à la scolarisation des élèves malades ou handicapés et à l’enseignement à l’extérieur de l’EPLE sont répartis entre les actions 01, 02, 03 et 05 du programme 141. Les dispositifs relais, comprenant les classes relais et les ateliers relais, constituent des structures d’accueil temporaire destinées aux collégiens en situation de grand décrochage scolaire ou de rupture avec l’institution scolaire. Leur objectif est de préparer les élèves à la poursuite d’un parcours de formation générale, technologique ou professionnelle tout en s’attachant à privilégier un objectif de socialisation et d’éducation à la citoyenneté.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,1 %)
 
@@ -3776,7 +3680,6 @@ Les établissements scolaires et les GIP-FCIP (groupements d’intérêt public 
 Une convention formalise le partenariat entre le ministère chargé de l’éducation nationale et celui chargé de l’enseignement supérieur et de la recherche et l’association « ingénieurs pour l’école ». Ce dispositif consiste à détacher de leur entreprise une cinquantaine d’ingénieurs et de cadres dans des établissements scolaires, à titre temporaire, afin qu’ils puissent mettre leur expérience professionnelle au service du système éducatif. L’objectif est de favoriser le rapprochement de l’école et de l’entreprise, de contribuer au renforcement des enseignements technologiques et professionnels et d’accroître les chances d’accès des jeunes à l’emploi. Parmi les entreprises qui contribuent à ce dispositif figurent Air-France, EDF, EADS, Orange, France Télévision, Schneider, Safran, TotalEnergies.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 #### ACTION (0,8 %)
 
@@ -3825,7 +3728,6 @@ Frais de déplacement des personnels d’orientation : 2 628 118 € Cf. coûts 
 ##### DÉPENSES D’INTERVENTION
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Validation des acquis de l’expérience : 900 000 €
 
@@ -3866,7 +3768,6 @@ Ce montant comprend la subvention accordée à l’association Comité d’organ
 Ces crédits couvrent l’organisation en académie de la formation des personnels du second degré public, y compris les frais de déplacement liés à ces formations. Ils ne couvrent pas la rémunération des intervenants imputée sur le titre 2.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ##### Formation initiale des enseignants : 7 500 000 €
 
@@ -3914,7 +3815,6 @@ Les dépenses liées à des subventions versées à des associations, des établ
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3942,7 +3842,6 @@ Frais de déplacement (personnels d’inspection) : 12 315 224 € Cf. coûts sy
 # PROGRAMME 230 : Vie de l'élève
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3965,7 +3864,6 @@ La circulaire de rentrée publiée au Bulletin officiel du 7 mai 2026 souligne l
 En effet, l’amélioration du climat scolaire concourt à la diffusion d’un environnement plus favorable aux apprentissages, et propice à l’assiduité des élèves. Les acteurs du système scolaire poursuivent leur mission de prévention, de détection et de remédiation, en s’appuyant sur l’accompagnement des familles.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 Le ministère promeut activement le renforcement de la relation avec les parents d’élèves et responsables légaux, afin de les intégrer pleinement dans le suivi de la scolarité et ainsi agir ensemble face aux difficultés qui peuvent être rencontrées.
 
@@ -3986,7 +3884,6 @@ L’école inclusive demeure un axe majeur des politiques éducatives. Elle supp
 L’accompagnement humain de l’élève en situation de handicap constitue en effet un levier déterminant de cette politique. La formation des AESH et l’amélioration de leurs conditions d’exercice participent directement à la qualité de l’inclusion. Cette aide humaine doit pouvoir être mobilisée de façon plus stable et plus réactive, en fonction des besoins identifiés. Elle doit s’articuler avec les autres formes de soutien pour garantir la continuité des parcours et l’autonomie progressive des élèves.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 Au-delà des réponses individuelles, l’enjeu est bien celui d’une organisation nationale encore plus cohérente et plus performante. L’Éducation nationale entend ainsi consolider une stratégie d’ensemble qui articule prévention, protection, santé et inclusion. Cette stratégie repose sur des priorités lisibles, sur des dispositifs mieux coordonnés et sur une mobilisation durable des équipes. Elle vise à garantir à chaque élève un accompagnement adapté, dans un cadre scolaire protecteur.
 
@@ -4009,7 +3906,6 @@ Au-delà des réponses individuelles, l’enjeu est bien celui d’une organisat
 ##### INDICATEUR 2.3 : Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4062,7 +3958,6 @@ Il s’agit de moyennes dont le niveau et l’évolution doivent être interpré
 Les cibles retenues à l’horizon 2029 s’inscrivent dans la continuité des actions engagées en faveur de la persévérance scolaire et de l’assiduité des élèves. Elles reposent sur la consolidation des dispositifs déployés au cours des dernières années ainsi que sur le renforcement des démarches de prévention et d’accompagnement mises en œuvre dans les établissements.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 La prévention du décrochage scolaire demeure un levier essentiel de réduction de l’absentéisme. Les actions conduites par les équipes éducatives en matière de repérage précoce des fragilités, d’accompagnement individualisé et de sécurisation des parcours contribuent à limiter les ruptures de scolarité et à favoriser le maintien de l’engagement des élèves dans leurs apprentissages. La mobilisation des acteurs de la persévérance scolaire, dans une logique partenariale, soutient cette dynamique.
 
@@ -4104,7 +3999,6 @@ LEGT : lycées d’enseignement général et technologique.
 LP : lycées professionnels.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4147,7 +4041,6 @@ Dénominateur : nombre de lycéens inscrits sur les listes électorales de l’e
 Cet indicateur est établi à partir d’informations remontant directement des établissements, par l’intermédiaire d’un formulaire informatique mis en ligne sur le site de la vie lycéenne.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 Les élections aux conseils des délégués pour la vie lycéenne sont organisées chaque année au cours du premier trimestre de l’année scolaire. La comparaison des taux de participation permet normalement de donner une indication de la vigueur de la vie lycéenne dans les établissements et de l’intérêt que les lycéens portent à cette instance de représentation. Le taux de participation aux élections des CVL est généralement un peu plus élevé les années de renouvellement de l’ensemble des instances (conseils académiques et conseil national de la vie lycéenne).
 
@@ -4178,7 +4071,6 @@ Dans cette perspective, l’action de l’institution repose sur l’ensemble de
 Les indicateurs associés à cet objectif permettent ainsi d’apprécier la proportion d’élèves ayant bénéficié des visites médicales et dépistages obligatoires (2.1), la part des élèves se déclarant victimes de harcèlement (2.2) ainsi que le niveau de couverture des prescriptions émises par les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) (2.3). Ils rendent ainsi compte ensemble de la capacité du système éducatif à assurer la santé des élèves et à œuvrer à améliorer leur qualité de vie.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 #### INDICATEUR
 
@@ -4214,7 +4106,6 @@ Dans un contexte de renforcement des priorités publiques en matière de santé 
 La dynamique engagée offre des perspectives encourageantes. En effet, la politique de promotion de la santé à l’école repose sur une intervention précoce, associant repérage des situations de fragilité, orientation vers les prises en charge adaptées et suivi coordonné des élèves concernés. Elle mobilise, à cet effet, l’ensemble des personnels concourant à l’accompagnement des élèves dans le champ de la santé, dans une organisation qui suppose une articulation étroite entre l’institution scolaire, les agences régionales de santé (ARS) et les acteurs du soin dont les collectivités territoriales. Cela a notamment vocation à permettre aux personnels de santé mobilisés de concentrer leur action sur l’analyse directe des situations nécessitant un accompagnement et un traitement de santé des élèves. Dans ce cadre, le rythme de progression de l’indicateur doit être apprécié au regard de la montée en charge progressive de ces coopérations, ainsi que des capacités d’intervention mobilisables selon les territoires. Le renforcement des protocoles, la structuration de réponses locales plus intégrées et le déploiement de personnels ressources sont de nature à produire des effets positifs à moyen terme. La reconduction des cibles traduit un choix de pilotage à la fois exigeant et soutenable. Elle permet de maintenir un niveau d’attente élevé, sans anticiper trop rapidement des gains qui demeurent liés à la consolidation des organisations locales et à la pleine appropriation des dispositifs par les acteurs concernés.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4253,7 +4144,6 @@ En matière de lutte contre le harcèlement, la trajectoire observée en 2025 es
 Néanmoins, le rapport favorable aux cibles s’inscrit dans un contexte de grande implication en faveur de la lutte contre le harcèlement scolaire. Il s’agit de valider les avancées en la matière tout en tenant compte d’un indicateur dont l’évolution récente ne peut être lue comme strictement comparable d’une année sur l’autre. La trajectoire de la cible permet ainsi de préserver une exigence de résultat sans surinterpréter une amélioration qui peut, pour partie, relever d’un effet de protocole. Cette approche s’inscrit dans une dynamique d’ensemble clairement renforcée. La lutte contre le harcèlement demeure une priorité essentielle, appuyée sur le programme pHARe. Les dispositifs de signalement, l’accompagnement des équipes, l’outillage des établissements et les mesures relatives au climat scolaire contribuent à consolider cette dynamique de détection et de prise en charge.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 À cette fin, plusieurs évolutions attendues sont susceptibles de consolider ce cadre d’action. La responsabilisation des élèves dans leurs usages numériques ainsi que l’interdiction du téléphone portable au lycée à la rentrée 2026, devraient contribuer à un environnement scolaire plus serein et à un climat moins propice aux phénomènes d’isolement ou de pression entre élèves.
 
@@ -4297,12 +4187,10 @@ La cible retenue en faveur du taux de couverture des prescriptions d’aide huma
 Toutefois, la trajectoire fixée ne se limite pas à la seule couverture des prescriptions. La montée en puissance des pôles d’appui à la scolarité (PAS) dans la suite de l’expérimentation initiée en 2024 s’inscrit dans une évolution plus structurelle du modèle d’accompagnement, fondée sur une appréciation plus fine des besoins et sur la mobilisation graduée des réponses. À ce titre, les PAS ont vocation à favoriser, au plus près des situations, des solutions plus rapides, plus lisibles et mieux coordonnées, sans recourir de manière systématique à une prescription d’aide humaine, un dossier MDPH n’étant pas obligatoirement constitué. Le choix des cibles traduit donc une logique de transition, à savoir assurer intégralement les réponses prescrites lorsque celles-ci sont nécessaires, tout en créant les conditions d’une baisse progressive du recours automatique à l’aide humaine, au profit de réponses davantage ajustées aux besoins réels des élèves.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 Cette même logique justifie la progression attendue de la couverture des prescriptions de matériels pédagogiques adaptés. L’organisation territoriale induite par les PAS doit en effet permettre de mieux repérer les besoins, de fluidifier l’accès aux équipements requis et d’améliorer l’articulation entre les différents acteurs intervenant dans le parcours de l’élève. Cela s’inscrit toutefois dans un contexte où l’écart à la cible est très important, et nécessite dès lors un réajustement à l’horizon 2027, pour inscrire les ambitions futures dans une perspective réaliste. La cible retenue traduit ainsi la volonté de renforcer une réponse inclusive plus diversifiée, combinant, selon les situations, adaptation pédagogique, appui matériel et accompagnement humain, dans une perspective d’autonomie accrue de l’élève et d’efficience renforcée de l’action publique.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -4351,7 +4239,6 @@ Cette même logique justifie la progression attendue de la couverture des prescr
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t236 pages=130 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -4377,7 +4264,6 @@ Cette même logique justifie la progression attendue de la couverture des prescr
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t152 pages=131 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -4411,7 +4297,6 @@ Cette même logique justifie la progression attendue de la couverture des prescr
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4440,7 +4325,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 ## Justification au premier euro
 
@@ -4482,7 +4366,6 @@ Depuis le 1er janvier 2025, la totalité des AESH est rémunérée sur le titre 
 Ainsi, le budget 2027 tient compte du transfert de 2 733 ETPT d’AED vers le T2, soit :
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 - 1 733 ETPT au 1er janvier 2027 au titre de l’extension en année pleine de la mesure de transfert de 2 600 ETP au 1er septembre 2026 ;
 
@@ -4522,7 +4405,6 @@ Depuis la rentrée 2024, des pôles d’appui à la scolarisation (PAS) montent 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4561,7 +4443,6 @@ La mesure de périmètre (2 733 ETPT) correspond à la poursuite du passage sur 
 Les sorties de ce programme sont principalement constituées par les départs des personnels d’accompagnement titulaires comprenant les départs définitifs et le solde entre les entrées et les sorties provisoires. Les sorties d’enseignants stagiaires (569 ETP) correspondent à la titularisation des conseillers principaux d’éducation (CPE) stagiaires prévus en LFI 2026.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 ##### HYPOTHÈSES D’ENTRÉES
 
@@ -4599,7 +4480,6 @@ Les données ci-dessus sont présentées en ETPT pour le premier tableau et en E
 Par convention, les personnels du programme affectés dans des établissements scolaires sont comptabilisés parmi les effectifs affectés en services déconcentrés.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t151 pages=137 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4651,7 +4531,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 5 873,6 M�
 - le financement de la PSC pour un montant de +17,9 M€.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉMUNÉRATIONS HORS CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ET HORS PRESTATIONS ET ACTION SOCIALES
 
@@ -4710,7 +4589,6 @@ Cotisations sociales (part employeur) : 1 884,6 M€ se répartissant ainsi :
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 431,0 M€.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t156 pages=139 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4756,7 +4634,6 @@ La ligne « Rebasage de dépenses au profil atypique - hors GIPA » correspond p
 La ligne « Autres variations des dépenses de personnels » correspond notamment à la fin du régime de protection sociale complémentaire forfaitaire optionnel, antérieurement versée à hauteur de 15 euros par mois (-1,6 M€), remplacé par la nouvelle cotisation au titre du régime obligatoire de protection sociale complémentaire (PSC) santé et prévoyance (+19,4 M€) depuis le 1er mai 2026. L’inscription du nouveau régime de PSC en cotisations vise à améliorer la programmation afin de tenir le plus fidèlement compte des règles d’imputation de cette dépense pour l’employeur. Au sein de cette rubrique, la ligne « Autres » inclut également la poursuite de la CDIsation des assistants d’éducation (+84,2 M€), la prévision de dépense au titre de la prime précarité en 2027 (+3,2 M€), de la prime de fidélisation pour l’exercice en Seine Saint-Denis (+6,2 M€), ainsi que diverses autres dépenses estimées au titre de 2027.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p140-t227 pages=140 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4773,7 +4650,6 @@ La ligne « Autres variations des dépenses de personnels » correspond notammen
 Les variations à la baisse du coût d’entrée et du coût global des personnels stagiaires par rapport au RAP 2025 et au PAP 2026 s’expliquent par la mise en œuvre de la réforme de la formation initiale des enseignants, qui se concrétise par l’arrivée de cohortes d’élèves rémunérés à un indice moins élevé que les stagiaires durant leur première année de formation et imputés dans la catégorie d’emplois « Enseignants stagiaires ».
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 ### Dépenses pluriannuelles
 
@@ -4803,7 +4679,6 @@ Les variations à la baisse du coût d’entrée et du coût global des personne
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4837,7 +4712,6 @@ Les assistants d’éducation (AED) soutiennent les missions de vie scolaire tou
 Les volontaires du service civique contribuent également à favoriser un climat scolaire apaisé, tout en promouvant la culture de l’engagement. Ils exercent majoritairement au sein des écoles primaires, notamment sur des missions relatives à l’éducation aux enjeux environnementaux et de la transition écologique ou à l’éducation à la citoyenneté. Ils peuvent également être mobilisés dans le cadre de nouvelles actions que le ministère met en œuvre notamment au sein des collèges les plus exposés à la difficulté scolaire. Tous les volontaires en service civique contribuent, sur une partie de leur temps de mission, au dispositif « Devoirs Faits ».
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 Par ailleurs, la démocratie scolaire est un élément essentiel de la vie des établissements car elle renforce l’éducation à la citoyenneté par une pratique de la représentation et une réflexion active sur la participation à la vie démocratique, en lien avec des sujets d’intérêt pour les élèves. L’élection des éco-délégués, dont l’action contribue à l’éducation au développement durable, est obligatoire dans toutes les classes de collège et de lycée, et encouragée en CM1 et CM2. DÉPENSES DE FONCTIONNEMENT
 
@@ -4864,7 +4738,6 @@ DÉPENSES D’INTERVENTION
 - Assistants d’éducation (AED) : Les personnels d’assistance éducative sont recrutés et rémunérés par les établissements publics locaux d’enseignement (EPLE). L’éducation nationale prend en charge leur rémunération en subventionnant les EPLE.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 Créés par la loi n° 2003-400 du 30 avril 2003, les assistants d’éducation, recrutés prioritairement parmi les étudiants, exercent des missions de surveillance et d’encadrement des élèves. Ils sont recrutés sur des contrats d’une durée maximale de trois ans, renouvelables dans la limite d’une période d’engagement totale de six ans au-delà de laquelle ils peuvent bénéficier d’un CDI. Ils doivent être titulaires du baccalauréat ou d’un titre ou diplôme de niveau IV.
 
@@ -4891,7 +4764,6 @@ Cette enveloppe permet de financer les deux dispositifs suivants :
 Créés par la circulaire n° 98-108 du 1er juillet 1998, les comités d’éducation à la santé et à la citoyenneté (CESC) présidés par les chefs d’établissement et associant notamment les membres de la communauté éducative, définissent et mettent en œuvre l’éducation préventive en matière de conduites à risques et de dépendances. Le décret n° 2005-1145 du 9 septembre 2005 inscrit le CESC dans la politique éducative de tous les établissements.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 Les crédits consacrés aux CESC permettent de financer des actions d’information, la diffusion de brochures, de supports pédagogiques et des frais de fonctionnement.
 
@@ -4932,7 +4804,6 @@ Depuis 2019, à la suite du transfert de la part de financement des contrats jus
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 L’École joue un rôle clé en matière de santé, considérée dans ses dimensions physique, psychique, sociale et environnementale, afin de favoriser la réussite scolaire et de contribuer à la réduction des inégalités sociales et territoriales. La politique éducative de santé repose sur trois axes :
 
@@ -4965,7 +4836,6 @@ Les Assises de la santé scolaire organisées par le ministère en mai 2025 ont 
 - un kit de formation renforce la formation des personnels sociaux et de santé et un module de sensibilisation est ouvert à l’ensemble des équipes pédagogiques et éducatives ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 - dans chaque établissement et circonscription, deux « personnels repères » sont formés pour identifier les signes de mal-être chez les élèves et les orienter ;
 
@@ -4990,7 +4860,6 @@ Frais de déplacement : 2 652 363 € (personnels itinérants de santé scolaire
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 DÉPENSES D’INTERVENTION Subventions aux collectivités territoriales dites à « régime autonome » ou « semi-autonome » : 3 182 517 €
 
@@ -5025,7 +4894,6 @@ Pour développer leur autonomie et faciliter la scolarisation, des aménagements
 En 2025-2026, 526 565 élèves en situation de handicap (contre 225 563 en 2012-2013), bénéficiant d’un projet personnalisé de scolarisation (PPS) étaient scolarisés dans l’enseignement public et privé sous contrat, dont plus de la moitié dans le second degré. (Sources : enquêtes n° 3 et n° 12, DEPP-DGESCO).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 Ils font partie des bénéficiaires du livret de parcours inclusif (LPI), généralisé depuis janvier 2022, qui facilite le partage et la mise en œuvre des adaptations et aménagements. Les familles y ont accès via Éduconnect depuis juillet 2023.
 
@@ -5046,7 +4914,6 @@ En 2024-2025, 12 096 élèves empêchés pour raison de santé ont bénéficié 
 La stratégie nationale pour les troubles du neurodéveloppement 2023-2027- autisme, dys, TDAH (trouble du déficit de l’attention avec ou sans hyperactivité), TDI (trouble du développement intellectuel) – présente un ensemble de mesures en faveur de la scolarisation des élèves porteurs de ces troubles :
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 - la création d’ici 2027 de 140 dispositifs supplémentaires aux 659 dispositifs TND (UEMA, UEEA, autorégulation dans le premier et le second degrés) déjà déployés sur le territoire en 2025-2026 ;
 
@@ -5085,7 +4952,6 @@ Les personnels recrutés sur un contrat d’accompagnant d’élève en situatio
 Il s’agit des frais de déplacement des AESH dans le cadre de leur formation ainsi que lorsqu’ils exercent dans plusieurs établissements scolaires.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 #### ACTION (13,3 %)
 
@@ -5114,7 +4980,6 @@ Le service social en faveur des élèves (SSFE, service social spécialisé de l
 Les établissements ne bénéficiant pas de la présence régulière d’un assistant de service social peuvent trouver un conseil et une expertise ponctuels auprès du SSFE. Dans le premier degré en réseau d’éducation prioritaire renforcé (REP+), l’intervention du service social en faveur des élèves vise à favoriser au plus tôt la prévention et le repérage des difficultés, notamment sociales et familiales, susceptibles d’entraver les apprentissages des élèves, et à faciliter, si besoin est, une intervention précoce des services spécialisés.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 Les missions du service social en faveur des élèves, déclinées dans les projets académiques, départementaux et d’établissement, s’exercent dans le cadre des priorités nationales suivantes :
 
@@ -5149,7 +5014,6 @@ Enfin, le dispositif « Scolarité protégée », annoncé lors du 3e Comité in
 La feuille de route « Scolarité protégée », partagée entre l’école et les acteurs de la protection de l’enfance, vise à créer une alliance éducative pour favoriser la réussite et l’ambition scolaires des enfants protégés, qui relèvent de l’aide sociale à l’enfance (ASE) ou de la protection judiciaire de la jeunesse (PJJ). Ces élèves rencontrent en effet davantage de difficultés scolaires que les autres élèves (35 % des jeunes confiés à l’ASE n’ont aucun diplôme ou seulement le brevet).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 Dans ce cadre, des travaux sont engagés avec la direction générale de la cohésion sociale (DGCS). Une première mesure a attribué le statut d’élèves boursiers aux élèves de la classe de terminale confiés à l’ASE, leur permettant de bénéficier d’une bonification sur Parcoursup (décret n° 2024-306 du 3 avril 2024) pour leur poursuite d’études supérieures. De plus, le MEN a publié, en 2026, une circulaire « Favoriser la réussite et l’ambition scolaires des enfants protégés » qui vise à organiser, au sein de l’institution scolaire, un accompagnement adapté aux besoins particuliers de ces élèves, notamment en sécurisant leur parcours scolaire, en structurant la réponse de l’institution à tous les niveaux, en mettant en cohérence les acteurs et en proposant à l’ensemble de la communauté éducative des outils de prise en charge adaptés.
 
@@ -5180,7 +5044,6 @@ Parallèlement aux aides sociales à la scolarité, attribuées sur critères d�
 Le recours aux fonds sociaux fait l’objet, en lien avec les conséquences de la crise sanitaire et, plus largement, dans le cadre du plan « égalité des chances », d’une sensibilisation forte et continue du MEN, à la fois auprès des services déconcentrés et auprès des EPLE.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 En outre, la circulaire du 21 juin 2022, prévoit la possibilité de verser des fonds sociaux à un public cible d’élèves du 1er degré préalablement défini par l’État.
 
@@ -5211,7 +5074,6 @@ L’internat est tout à la fois un lieu d’étude, d’éducation et de social
 L’internat est un puissant vecteur de lutte contre les inégalités sociales et territoriales, tant à travers les conditions d’apprentissage et de vie qu’il offre aux élèves que par l’accès à une orientation choisie, puisqu’il permet aux élèves, notamment dans la voie professionnelle, d’accéder à des formations qui sont implantées loin de leur domicile. En 2025, les 1 623 internats publics (pour 61,5 % rattachés à un lycée d’enseignement général et technologique, 23,6 % à un lycée professionnel et 14,9 % à un collège) proposaient 221 062 places.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 Le taux d’occupation national est de 78,7 % et variable selon les territoires et les niveaux scolaires. Les cofinancements apportés ces dernières années aux départements et régions ont permis de réhabiliter ou de créer près de 13 000 places.
 
@@ -5242,7 +5104,6 @@ La dotation couvre le remboursement à la collectivité départementale de Mayot
 Cette dotation intègre par ailleurs les crédits versés à une association d’insertion professionnelle concernant l’emploi de personnels supplémentaires. Le recours à une association s’explique par le fait que la collectivité de Mayotte n’est pas en mesure de mettre à disposition de nouveaux agents départementaux au service de l’État.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (1,9 %)
 
@@ -5266,7 +5127,6 @@ Les actions éducatives peuvent aussi impliquer des acteurs externes au système
 Des subventions sont également allouées aux associations qui complètent l’action du MEN dans les priorités éducatives définies, en particulier le dispositif « Devoirs faits » et le dispositif « École ouverte » qui accueille, pendant les congés scolaires ou certains mercredis et samedis, des élèves volontaires, scolarisés en éducation prioritaire ou dans des zones rurales isolées. Le sport scolaire joue un rôle essentiel dans l’accès des jeunes à la pratique volontaire des activités physiques, sportives et à la vie associative. Plus d’une centaine d’activités sportives sont proposées par les associations sportives scolaires – facultatives dans les écoles, obligatoires dans les collèges et les lycées – en complément des heures d’éducation physique et sportive. Elles sont présentées lors de la journée nationale du sport scolaire qui se tient chaque année en septembre, et plus largement désormais tout au long du mois dans le cadre de l’opération « septembre bouge » organisée par la direction des sports (DS) à laquelle le MEN est associé. Les associations sportives sont fédérées et organisées pour le premier degré par l’Union sportive de l’enseignement du premier degré (USEP) et pour le second degré par l’Union nationale du sport scolaire (UNSS). Les deux fédérations sportives scolaires reçoivent des subventions annuelles du MEN et du ministère chargé des sports. Par ailleurs, le partenariat entre le MEN, les fédérations sportives scolaires et l’ensemble du mouvement sportif s’est étoffé dans le cadre de l’organisation des Jeux olympiques et paralympiques 2024 à Paris avec la création d’un label « Génération 2024 », devenu « Génération 2030 » depuis la rentrée 2025, les établissements labellisés antérieurement conservant le label. Les écoles et établissements volontaires sollicitant ce label s’engagent, notamment, à développer des passerelles entre école et clubs sportifs locaux, et à passer des conventions avec ces derniers afin de permettre à ces derniers d’utiliser les installations sportives de l’école ou de l’établissement. Les dispositifs « 2 heures de sport en plus au collège » et les sections sportives scolaires implantées au collège et au lycée complètent les possibilités de passerelles entre le milieu scolaire et le mouvement sportif.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 L’ambition éducative du « Plan mercredi », pour tous les enfants, est de proposer une offre périscolaire riche et diversifiée, qui contribue à leur épanouissement et articule mieux les temps scolaires, périscolaires et familiaux. L’enjeu est de bâtir des projets éducatifs territoriaux de qualité, qui mobilisent associations et établissements culturels (bibliothèques, musées, conservatoires), associations sportives, fédérations d’éducation populaire, sites naturels (parcs, jardins, fermes pédagogiques). Ces acteurs peuvent notamment contribuer à des sorties éducatives et aux réalisations finales visées (œuvre, spectacle, exposition, tournoi).
 
@@ -5293,7 +5153,6 @@ Chaque établissement fixe les modalités de mise en œuvre et mobilise l’ense
 Depuis 2021, l’aide aux devoirs dans le cadre du dispositif « Devoirs faits » a été renforcée par le dispositif « E-devoirs-faits ». Ce format à distance a pour objectif d’élargir l’offre d’accompagnement scolaire et dépasser certaines difficultés rencontrées par les élèves (de transports, de disponibilité des locaux, etc.). Les acteurs mobilisés dans le cadre de ce dispositif sont des étudiants. De nombreuses associations nationales ou locales, qui contribuent d’ores et déjà à l’aide aux devoirs dans le cadre de l’accompagnement éducatif, ont manifesté leur volonté de participer activement au dispositif « Devoirs faits », selon des modalités variables selon les territoires, leur expérience dans ce domaine, et le type d’intervenants qu’elles mobilisent. Elles le font en s’inscrivant dans le projet défini par l’établissement et dans un cadre juridique formalisé par une convention.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis la rentrée scolaire 2019, le dispositif « Devoirs faits » a été étendu à tous les élèves de l’école primaire dans les départements ultra-marins. Les élèves volontaires bénéficient ainsi d’une aide au travail personnel, après la classe. Les élèves approfondissent les notions étudiées en classe, relevant des savoirs fondamentaux, dans l’objectif de 100 % de réussite à l’école primaire.
 
@@ -5324,7 +5183,6 @@ Cette enveloppe participe au financement :
 - des contrats locaux d’accompagnement (CLA) à hauteur de 1,6 M€ : À la rentrée 2021, des contrats locaux d’accompagnement de trois ans ont été proposés, avec pour objectif de réduire les inégalités sociales et scolaires, en prenant en compte la diversité des territoires et des publics. La mise en place de ce dispositif intervient dans le contexte d’une nécessaire évolution de l’éducation prioritaire et fait suite à un rapport de la Cour des Comptes publié en octobre 2018 mettant en exergue que 70 % des élèves défavorisés ne sont pas scolarisés en zone d’éducation prioritaire. L’objectif est de prendre toujours mieux en compte la diversité des territoires et des publics par une approche fine du terrain et avec des moyens gradués. Les CLA doivent permettre d’introduire plus d’équité, de souplesse et de progressivité dans l’allocation des moyens. S’appuyant sur des indicateurs nationaux, un accompagnement sur mesure est proposé aux établissements, adapté à leurs besoins spécifiques, sur la base de leur projet pédagogique ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 - des conventions Territoires Éducatifs Ruraux (TER) à hauteur de 1,2 M€ : Le programme « Territoires éducatifs ruraux » vise à renforcer les prises en charge pédagogiques et éducatives des enfants et des jeunes, avant, pendant, autour et après le cadre scolaire, en construisant des solutions appuyées sur une stratégie territoriale ambitieuse et partagée, accompagnée par le MEN.
 
@@ -5353,7 +5211,6 @@ Des conventions pluriannuelles d’objectifs (CPO) lient le ministère à certai
 Le pass Culture est le fruit d’un partenariat entre le ministère de l’Éducation nationale et le ministère de la Culture. Projet majeur, ambitieux et innovant en matière d’éducation artistique et culturelle (EAC), il est conçu pour bénéficier pleinement aux élèves et à leurs professeurs en lien avec les professionnels de la culture. Il permet une sensibilisation progressive et accompagnée de l’élève à la culture, propice au développement de son autonomie jusqu’à sa majorité.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 Le pass Culture est développé autour de deux déclinaisons à destination des élèves de moins de 18 ans :
 
@@ -5384,7 +5241,6 @@ L’article 11 de la loi n° 2019-791 du 26 juillet 2019 pour une école de la c
 Le décret n° 2019-1555 et l’arrêté du 30 décembre 2019 précisent les modalités d’attribution de ressources à ce titre par l’État. Ce décret adapte également l’article R. 442-44 du code de l’éducation qui prévoit que le versement du forfait communal est conditionné à l’accord du maire pour la mise sous contrat d’association des classes préélémentaires privées. Cet accord ne sera désormais requis que pour les classes privées qui accueillent des élèves de moins de trois ans.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5422,7 +5278,6 @@ Le décret n° 2019-1555 et l’arrêté du 30 décembre 2019 précisent les mod
 # PROGRAMME 139 : Enseignement privé du premier et du second degrés
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5449,7 +5304,6 @@ Comme dans l’enseignement public, la lutte contre les inégalités territorial
 La prise en compte de l’enjeu de mixité sociale et scolaire a conduit le ministère, depuis plusieurs années, à intégrer l’indice de position sociale (IPS) parmi les indicateurs utilisés pour la répartition des moyens entre les académies et entre les établissements, au même titre que le taux d’encadrement et les évolutions démographiques des effectifs d’élèves.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 Le renforcement de l’accueil d’élèves à besoins éducatifs particuliers, engagement réaffirmé lors de la Conférence nationale du handicap du 4 septembre 2026, continuera également de constituer un levier d’action en faveur d’une plus grande mixité sociale et scolaire au sein des établissements privés sous contrat.
 
@@ -5491,7 +5345,6 @@ Les dépenses de l’État en faveur de l’enseignement privé représenteront 
 [^713]: 713 144
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t114 pages=166 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -5547,7 +5400,6 @@ Les principaux partenaires et cofinanceurs sont :
 ##### INDICATEUR 4.2 : Nombre d'académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5577,7 +5429,6 @@ Ainsi, les évaluations obligatoires en début de CP permettent l’analyse des 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 Précisions méthodologiques
 
@@ -5618,7 +5469,6 @@ Parmi ces actions, les principales sont :
 - la publication et la diffusion des attendus de fin d’année et des repères annuels de progression (du CP à la troisième) qui ont pour but, d’une part, d’apporter aux équipes pédagogiques les ressources nécessaires pour mener un enseignement rigoureux, explicite et progressif et, d’autre part, d’aider les enseignants dans l’organisation de l’année scolaire ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 - les évaluations nationales standardisées.
 
@@ -5668,7 +5518,6 @@ Les cibles ont été fixées dans une logique de progression du niveau général
 L’analyse des résultats aux évaluations menées au début du CM1 à la dernière rentrée a permis d’effectuer des comparaisons, y compris entre les filles et les garçons, et d’affiner les cibles pour les prochaines années. Les performances des élèves réalisées en 2025 dans la compétence « résoudre des problèmes » est en hausse par rapport à l’année précédente. Dans la compétence « fluence », les résultats sont globalement meilleurs que l’année dernière et en évolution : les garçons sont désormais proportionnellement plus nombreux à maîtriser cette compétence que les filles (70, 60 % contre 67, 30 %).
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 Compte tenu de la tendance à la hausse observée ces dernières années ainsi que des actions programmées en faveur de la réussite scolaire et la maîtrise des savoirs fondamentaux, des cibles ambitieuses ont été fixées d’ici à 2029.
 
@@ -5710,7 +5559,6 @@ Les résultats restitués portent sur les domaines « résolution de problèmes 
 Au regard des dispositifs mis en œuvre dès la maternelle ainsi que de l’évolution positive des résultats des élèves à l’entrée en 6e depuis 2022, des cibles en augmentation ont été fixées pour les années 2027 à 2029.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -5753,7 +5601,6 @@ Les résultats au diplôme national du brevet (DNB) en fin de 3e permettent d’
 Au collège, plusieurs dispositifs sont mis en place afin de permettre la différenciation pédagogique. Le dispositif « Devoirs faits », mis en place depuis l’automne 2017 et rendu obligatoire pour tous les élèves de 6e, est maintenu, avec pour objectifs de faire développer aux élèves leur autonomie, nécessaire dans leur travail personnel, et de réduire les inégalités devant l’apprentissage. De plus, des stages de réussite destinés aux élèves en difficulté, peuvent être proposés de l’école élémentaire au lycée durant les vacances. Depuis la rentrée scolaire 2026, un accompagnement pédagogique renforcé, adapté aux besoins des élèves, peut être mis en œuvre, en classes de sixième et de cinquième, pour les enseignements de français et de mathématiques en vue notamment de prévenir la difficulté scolaire. Il remplace les groupes de besoins mis en place de manière obligatoire dans le cadre des mesures du « Choc des savoirs ». Les choix d’orientation et de poursuite d’études entre filles et garçons ont des incidences ultérieures sur l’insertion dans l’emploi ainsi que sur les inégalités professionnelles et salariales entre les femmes et les hommes. Une mission essentielle de l’institution scolaire est de veiller à garantir, à tous les niveaux, la mixité et l’égalité, notamment en matière d’orientation. À ce titre, l’indicateur 2.2 mesure la « mixité des filles et des garçons en terminale ».
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 Destinés à faciliter la prise en compte des besoins et capacités de chaque élève pour lui permettre de mieux progresser dans ses apprentissages, les dispositifs d’accompagnement pédagogique et d’accompagnement personnalisé doivent ainsi contribuer à réduire la « proportion d’élèves entrant en troisième avec au moins un an de retard » (indicateur 2.3).
 
@@ -5789,7 +5636,6 @@ Les principaux dispositifs d’accompagnement déployés dans le second degré �
 - le programme « Devoirs faits » qui permet à tous les élèves volontaires de bénéficier, au sein de leur collège, d’une aide appropriée pour effectuer le travail attendu d’eux et ainsi remédier, dans la mesure du possible, aux difficultés scolaires qu’ils pourraient rencontrer. Ce dispositif est obligatoire pour tous les élèves de 6e ;
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 - les heures d’accompagnement pour résorber les difficultés de lecture et de compréhension de l’écrit (activités pédagogiques complémentaires en classe de 6e) ;
 
@@ -5831,7 +5677,6 @@ Champ : enseignement privé sous contrat, France métropolitaine + DROM
 Mode de calcul :
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 Pour les premier et troisième sous-indicateurs, il s’agit du rapport entre le nombre de filles inscrites dans les classes terminales visées * 100, et les effectifs totaux de ces classes. Pour le cinquième sous-indicateur, il s’agit du rapport entre le nombre de filles ayant choisi la spécialité indiquée (parmi les deux choix à effectuer) et l’effectif total d’élèves de terminale générale ayant choisi cette spécialité.
 
@@ -5876,7 +5721,6 @@ Mode de calcul  : indicateur construit à partir du nombre d’élèves en 3e da
 Total : élèves de 3e dans le privé sous contrat et ayant au moins un an de retard / entrant en 3e dans le privé sous contrat.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5905,7 +5749,6 @@ Favoriser l’insertion professionnelle des jeunes à l’issue de leur scolarit
 Les relations entre l’école, l’entreprise et le monde de la recherche sont développées et la voie professionnelle et l’apprentissage bénéficient de mesures visant à faciliter l’intégration sur le marché du travail : refonte de la carte des formations professionnelles, conventions de jumelage entre les collèges, les lycées professionnels et les CFA pour améliorer la transition entre le collège et le lycée, valorisation de la dynamique des campus des métiers et des qualifications en synergie avec les pôles de compétitivité régionaux, réorganisation des réseaux de lycées professionnels, préparation des élèves de la voie professionnelle à l’insertion en milieu professionnel. De même, l’appareil de formation en alternance est développé tant par la voie scolaire que par l’apprentissage. L’adaptation du contenu des formations aux besoins du tissu économique et social est engagée avec les régions. Le « Taux d’emploi après la sortie de formation selon le diplôme préparé » (indicateur 3.2) permet d’apprécier l’impact global de ces mesures sur l’insertion professionnelle des jeunes sortant du lycée.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 #### INDICATEUR
 
@@ -5952,7 +5795,6 @@ Champ : privé sous contrat, France métropolitaine + DOM, étudiants en premiè
 Mode de calcul : il s’agit de la proportion d’étudiants en classes préparatoires et issus de familles appartenant aux professions et catégories socioprofessionnelles (PCS) défavorisées parmi l’ensemble des étudiants en classes préparatoires.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5984,7 +5826,6 @@ La « proportion d’élèves de familles appartenant aux PCS défavorisées par
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 Précisions méthodologiques
 
@@ -6017,7 +5858,6 @@ L’indicateur « Taux d’emploi après la sortie de formation selon le diplôm
 Les résultats agrégés d’InserJeunes témoignent du caractère déterminant du niveau d’études et de l’obtention d’un diplôme sur l’insertion professionnelle, à 6 mois comme à 18 mois. Ainsi, les élèves ayant préparé un bac professionnel, qu’ils l’aient obtenu ou non, ont un taux d’emploi supérieur à ceux sortant de CAP et ceux ayant obtenu le diplôme ont un taux d’emploi supérieur à ceux qui ne l’ont pas obtenu. On sait par ailleurs qu’à court terme (6 mois), en 2025, l’écart de taux d’emploi entre diplômés et non-diplômés s’avère particulièrement marqué pour le CAP et le baccalauréat professionnel tandis que le BTS affiche, lui, une insertion initiale plus homogène. À moyen terme (18 mois), l’insertion progresse significativement pour l’ensemble des publics, mais l’obtention du diplôme demeure un puissant facteur de sécurisation de l’insertion professionnelle. La création de bureaux des entreprises, les plans Avenir pro et Avenir pro + d’accompagnement à la persévérance scolaire et à la sécurisation des transitions vers la poursuite d’études ou l’insertion ainsi que l’accélération de l’évolution de la carte des formations en lien avec le déploiement des campus des métiers et des qualifications pour les élèves de la voie professionnelle, en articulation avec le plan France 2030, sont autant de leviers mis à disposition des élèves pour réussir à s’insérer dans le monde professionnel. S’y ajoute le renforcement de l’animation territoriale des réseaux École-Entreprise et pour l’emploi. Après une période de croissance depuis 2021, les taux d’emploi à 6 mois des jeunes diplômés ont baissé en 2025, plus fortement pour les BTS que pour les CAP. En dépit de ce recul, les dispositifs mis en place incitent à maintenir des cibles inscrites dans une trajectoire de croissance pour les sortants de baccalauréats professionnels et de STS, et à un maintien de l’ambition pour les sortants de CAP, plus exposés cependant au ralentissement de la conjoncture.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
 
@@ -6034,7 +5874,6 @@ L’indicateur 4.1 « Scolarisation des élèves en situation de handicap dans l
 Pour atteindre l’objectif général d’équité, l’institution veille à ce que les élèves aient effectivement en face d’eux les enseignants dont ils ont besoin. Cela suppose d’assurer aux élèves des conditions d’enseignement comparables sur l’ensemble du territoire grâce à une répartition équilibrée des moyens alloués aux académies et destinés au financement des maîtres de l’enseignement privé sous contrat (indicateur 4.2).
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 #### INDICATEUR
 
@@ -6070,7 +5909,6 @@ L’ambition d’une école qui prend en compte les besoins éducatifs particuli
 Les sous-indicateurs qui mentionnent la part d’enseignants spécialisés exerçant dans les ULIS privées, montrent une baisse de leur proportion en 2025 dans le premier degré (-0,9 point) et dans le second degré (-5,1 points). Ces dernières années, la hausse des demandes d’accompagnement scolaire auprès de la MDPH pour les élèves en situation de handicap a conduit le programme 139 à soutenir le développement des ULIS dans les établissements privés sous contrat, ainsi que des unités d’enseignement externalisées et des dispositifs liés à la stratégie nationale sur les troubles du neurodéveloppement. Dans le domaine de l’éducation spécialisée, il existe une diversité de métiers dans lesquels les professionnels évoluent. La forte mobilité dans ce secteur et la durée de la formation permettant d’accéder à la certification commune aux enseignants titulaires et contractuels (300 heures) peuvent en partie expliquer les difficultés de recrutement. De plus, l’exercice professionnel en ULIS est plus complexe et exigeant que dans d’autres contextes scolaires. Les enseignants y intervenant doivent posséder une maîtrise approfondie des approches pédagogiques spécifiques adaptées aux élèves présentant des besoins éducatifs particuliers.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 Le renforcement de l’école inclusive incite à des cibles ambitieuses mais réalistes pour les années à venir. Ces cibles correspondent à une progression soutenue attendue en cohérence avec la dynamique de créations d’ULIS et la montée en puissance des pôles d’appui à la scolarité dans la suite de l’expérimentation initiée en 2024.
 
@@ -6113,7 +5951,6 @@ La répartition annuelle entre les académies des moyens attribués à l’ensei
 Au moment où elle est effectuée, cette répartition s’appuie très largement sur les effectifs constatés au titre de la rentrée scolaire en cours et sur les prévisions d’évolutions démographiques pour l’année suivante.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6153,7 +5990,6 @@ Au moment où elle est effectuée, cette répartition s’appuie très largement
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t136 pages=184 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -6189,7 +6025,6 @@ Au moment où elle est effectuée, cette répartition s’appuie très largement
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 <!-- tableau id=p185-t236 pages=185 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -6215,7 +6050,6 @@ Au moment où elle est effectuée, cette répartition s’appuie très largement
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p186-t152 pages=186 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -6247,7 +6081,6 @@ Au moment où elle est effectuée, cette répartition s’appuie très largement
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 ## Justification au premier euro
 
@@ -6280,7 +6113,6 @@ Ce changement de méthode ne modifie pas le total des crédits du programme mais
 Les règles applicables au remplacement, conditions et délais, sont identiques à celles en vigueur pour l’enseignement public. Toutefois, dans l’enseignement privé, le remplacement ne peut pas être assuré par des titulaires en zone de remplacement (TZR). La rémunération des maîtres du privé participant au remplacement peut être imputée sur les actions principales (1 à 6) du programme. Par conséquent, les ressources allouées au remplacement ne figurent pas toutes dans l’action 11 et sont intégrées et partagées avec d’autres actions.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6315,7 +6147,6 @@ Les données figurant dans la colonne « Effet des corrections techniques pour 2
 Les sorties sont majoritairement constituées par les départs des enseignants et comprennent les départs définitifs et le solde entre les entrées et les sorties provisoires. Les sorties d’enseignants stagiaires (2 415 ETP) correspondent à la titularisation des enseignants stagiaires.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 189 -->
 
 ##### HYPOTHÈSES D’ENTRÉES
 
@@ -6348,7 +6179,6 @@ Il comprend une hausse des enseignants stagiaires de 371 emplois tenant compte d
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p190-t128 pages=190 -->
 - **Unité** : (en ETP)
@@ -6403,7 +6233,6 @@ Conformément aux engagements pris par le Gouvernement, la même méthode de pro
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 43 M€ au titre du versement de l’allocation d’aides au retour à l’emploi (ARE).
 
@@ -6456,7 +6285,6 @@ Cotisations sociales (part employeur), RETREP et RAR : 2 181,2 M€ se répartis
 - le montant de la cotisation au régime d’assurance vieillesse des agents non titulaires s’élève à 1 029,6 M€ ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 - le montant de la cotisation au régime temporaire de retraite pour les enseignants du privé (RETREP) s’élève à 114,5 M€ ;
 
@@ -6512,7 +6340,6 @@ Cotisations sociales (part employeur), RETREP et RAR : 2 181,2 M€ se répartis
 Le PLF 2027 est construit sur l’hypothèse d’une valeur de point fonction publique de 59,0734 €. La ligne « Débasage de dépenses au profil atypique » correspond notamment aux retenues pour grèves (+0,8 M€), aux rétablissements de crédits (+11,6 M€ hors CAS pensions) prévus en 2026, au moindre versement au régime temporaire de retraite des maîtres des établissements d’enseignement privé (+30 M€), ainsi qu’aux ajustements de dépenses non reconductibles parmi lesquelles la prime de précarité (-15,8 M€), la prime de fidélisation territoriale (-0,6 M€) ainsi que diverses autres variations (+0,8 M€).
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 Le GVT solde s’élève à 51,5 M€ (hors CAS Pensions) soit 0,6 % de la masse salariale (hors CAS Pensions), dont 104,7 M€ de GVT positif, correspondant à 1,3 % de la masse salariale (hors CAS Pensions). Il est compensé pour partie par le différentiel de rémunération entre les sortants et les entrants : le GVT négatif, d’un montant de -53,1 M€ représentant 0,7 % de la masse salariale (hors CAS Pensions).
 
@@ -6531,7 +6358,6 @@ La ligne « Rebasage de dépenses au profil atypique - hors GIPA » correspond p
 Les variations à la baisse du coût d’entrée et du coût global des personnels stagiaires par rapport au RAP 2025 et au PAP 2026 s’expliquent par la mise en œuvre de la réforme de la formation initiale des enseignants, qui se concrétise par l’arrivée de cohortes d’élèves rémunérés à un indice moins élevé que les stagiaires durant leur première année de formation et imputés dans la catégorie d’emplois « Enseignants stagiaires ».
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -6567,7 +6393,6 @@ Les variations à la baisse du coût d’entrée et du coût global des personne
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 ### Justification par action
 
@@ -6603,7 +6428,6 @@ Ce plan vise notamment à renforcer les connaissances des enseignants sur le dé
 L’évolution des programmes d’enseignement de l’école maternelle vise ainsi à mieux structurer les apprentissages fondamentaux dès le plus jeune âge, tout en respectant les besoins et le développement de chaque enfant. Les classes maternelles sont confiées, dans les classes sous contrat simple, à des maîtres agréés, et, dans les classes sous contrat d’association, à des maîtres contractuels. Près de 10 000 personnes enseignent majoritairement à des élèves de classe pré-élémentaire.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p196-t141 pages=196 -->
 - **Titre** : L’enseignement pré-élémentaire : 2025-2026
@@ -6643,7 +6467,6 @@ De nouveaux programmes de français et de mathématiques pour les élèves de CP
 Depuis la rentrée 2018, les acquis de tous les élèves entrant en CP et en CE1 sont évalués dans le cadre d’une évaluation repère nationale au mois de septembre. Les élèves de CP font également l’objet d’une évaluation repère supplémentaire à mi-parcours. Depuis 2023, des évaluations en début de CM1, à l’entrée du cycle 3, sont venues compléter ce dispositif. Ces diagnostics permettent aux enseignants d’adapter leurs pratiques pédagogiques à leurs classes. Sont ainsi choisis et mis à disposition les outils d’enseignement les plus adaptés pour amener chacun de leurs élèves à progresser et leur garantir ainsi l’acquisition des savoirs fondamentaux (lire, écrire, compter).
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 La mission première de l’école est d’amener tous les enfants à lire d’une manière fluide et autonome. Ainsi, pour renforcer le goût et la pratique de la lecture, l’opération « Cet été, je lis » bénéficie chaque année aux élèves de CM2.
 
@@ -6673,7 +6496,6 @@ L’action 2 regroupe les crédits de rémunération des maîtres agréés et de
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (28,6 %)
 
@@ -6707,7 +6529,6 @@ L’enrichissement de l’offre des enseignements et des actions en collège se 
 - l’éducation à la citoyenneté, aux médias et à l’information est renforcée pour les élèves du cycle 4. Le cadre réglementaire conforte ainsi les projets et actions d’éducation à la citoyenneté déjà menés dans certains collèges dans le cadre du parcours citoyen. Les projets menés dans ce cadre permettent de mettre en œuvre et de valoriser les actions conduites dans le cadre des éducations transversales comme l’éducation aux médias et à l’information (EMI), l’éducation au développement durable et à la transition écologique (EDD), l’éducation artistique et culturelle (EAC), l’éducation à la défense, etc.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 Pour permettre à tous les élèves d’acquérir les connaissances et compétences du socle tout en contribuant à réduire les inégalités, différents dispositifs et actions pédagogiques sont mis en œuvre, y compris dans l’enseignement privé sous contrat, dont notamment :
 
@@ -6736,7 +6557,6 @@ Depuis la rentrée scolaire 2025, les modalités de délivrance et d’attributi
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p200-t140 pages=200 -->
 - **Titre** : Le premier cycle privé sous contrat en 2025-2026
@@ -6779,7 +6599,6 @@ L’enseignement en lycée, y compris dans l’enseignement privé sous contrat,
 En début d’année scolaire, les élèves de seconde passent des tests de positionnement en français et en mathématiques dont l’exploitation des résultats par les enseignants permet la mise en place, comme dans l’enseignement public, d’un accompagnement personnalisé adapté aux besoins de chaque élève. En fin d’année, une séquence d’observation en milieu professionnel de deux semaines est mise en œuvre pour favoriser la découverte des métiers et la construction du projet d’orientation.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 201 -->
 
 En voie générale, le cycle terminal est constitué pour la voie générale des classes de première et terminale et pour la voie technologique de sept séries. Il s’achève par l’obtention du baccalauréat, sanction des études secondaires et premier grade de l’enseignement supérieur.
 
@@ -6804,7 +6623,6 @@ Cette action regroupe les crédits de rémunération des maîtres enseignant dan
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (9,2 %)
 
@@ -6857,7 +6675,6 @@ Depuis la rentrée 2023, une allocation est versée aux lycéens professionnels,
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 Source : MEN – DEPP Champ : Effectifs des divisions sous contrat des établissements privés, France métropolitaine + DROM
 
@@ -6887,7 +6704,6 @@ Cette action regroupe les crédits de rémunération des maîtres enseignant dan
 Les structures pédagogiques et les programmes mis en œuvre dans l’enseignement privé sous contrat pour ce cursus sont les mêmes que dans l’enseignement public (cf. action n° 5 du programme 141 « Enseignement scolaire public du second degré »).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 Les enseignements post-baccalauréat assurés dans les lycées sont organisés principalement dans :
 
@@ -6913,7 +6729,6 @@ Les enseignements post-baccalauréat assurés dans les lycées sont organisés p
 (2) DCG, DSCG (remplace le DPECF et le DECF depuis la rentrée 2007), DNTS, DSAA, DESCF, préparations diverses post-bac, formations complémentaires post BTS Source: MEN-MESRE-DGESIP DGRI-SIES A2-1 Champ : France métropolitaine + DROM, depuis la rentrée 2011.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 #### ACTION (2,5 %)
 
@@ -6945,7 +6760,6 @@ Les élèves à haut potentiel (EHP), élèves à besoins éducatifs particulier
 L’accompagnement de ces élèves est assuré, y compris dans l’enseignement privé sous contrat, par des personnels accompagnants des élèves en situation de handicap (AESH). Ils peuvent intervenir au titre de l’aide humaine individuelle, mutualisée ou de l’accompagnement collectif dans les ULIS. Le financement de ces personnels relève du programme « Vie de l’élève » (cf. action n° 3 du programme 230).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis la rentrée 2024, pour faciliter la prise en charge de ces élèves, la rémunération des AESH qui interviennent sur le temps méridien est désormais prise en charge par l’État que ce soit dans le secteur de l’enseignement privé sous contrat comme dans celui de l’enseignement public (loi n° 2024-475 du 27 mai 2024).
 
@@ -6973,7 +6787,6 @@ La lutte contre le harcèlement en milieu scolaire se poursuivra à la rentrée 
 (1) Certains départements n’ayant pas complété l’enquête, les données nationales ne sont pas disponibles pour l’année 2016-2017 Sources : MEN DEPP enquêtes n 3 et n° 12 relatives aux élèves bénéficiant d’un PPS scolarisés en milieu ordinaire dans les établissements du premier degré et du second degré relevant du ministère chargé de l’éducation nationale.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 #### ACTION (0,9 %)
 
@@ -7012,7 +6825,6 @@ Des enveloppes de fonds sociaux sont versées, selon les cas, aux représentants
 Ces fonds sont destinés à faire face à des situations difficiles que peuvent connaître certains élèves ou leur famille pour assurer les dépenses de scolarité, de vie scolaire ou de restauration (par exemple : aide à l’achat de matériels pédagogiques, de manuels scolaires dans les lycées, aide au paiement des frais de cantine. Il s’agit d’aides exceptionnelles, financières ou en nature. En outre, la circulaire du 21 juin 2022 applicable depuis la rentrée scolaire 2022, y compris dans l’enseignement privé sous contrat, prévoit la possibilité de verser des fonds sociaux à un public cible d’élèves de 1er degré préalablement défini par l’État, notamment les élèves réfugiés d’Ukraine. La dotation pour 2027 s’élève à 3 856 180 €, comparable à celle de 2026.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (7,9 %)
 
@@ -7043,7 +6855,6 @@ Par ailleurs, la Polynésie reçoit une subvention destinée au financement de l
 TRANSFERT AUX AUTRES COLLECTIVITÉS
 
 <!-- p. 209 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 209 -->
 
 ##### Forfait d’externat : 696 718 307 € en AE=CP
 
@@ -7072,7 +6883,6 @@ Cette participation permet de financer notamment les mesures et dispositifs suiv
 - le remboursement au Centre français d’exploitation du droit de copie (CFC) des droits liés à la reproduction des œuvres protégés par les établissements d’enseignement privés du second degré ;
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 - l’achat de matériels informatiques ou techniques et de logiciel pédagogiques dans le cadre des technologies de l’information et de la communication pour l’enseignement (TICE) ;
 
@@ -7107,7 +6917,6 @@ L’État prend à sa charge le paiement forfaitaire de leurs droits aux auteurs
 - interprétation vivante d’œuvres musicales, utilisation d’enregistrements sonores d’œuvres musicales et utilisation de vidéo-musiques : accord triennal, renouvelable par tacite reconduction, signé le
 
 <!-- p. 211 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 211 -->
 
 4 décembre 2009 avec la Société des auteurs, compositeurs et éditeurs de musique (SACEM). L’accord prévoit que les droits sont indexés sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives ;
 
@@ -7144,7 +6953,6 @@ La formation aux métiers de l’enseignement, de l’éducation et de la format
 La réforme de la formation initiale vise à renforcer l’attractivité de la profession et à mieux préparer les enseignants aux défis de l’école du 21e siècle. Depuis la rentrée 2026, les lauréats des concours bénéficient d’une formation statutaire dans le cadre des masters Enseignement et Éducation (M2E). Ils sont élèves-fonctionnaires en première année de master, perçoivent une rémunération mensuelle d’environ 1 400 euros nets et bénéficient de 12 semaines d’observation et de pratique accompagnée. En deuxième année, ils seront fonctionnaires-stagiaires, rémunérés à hauteur de 1 800 euros environ et seront en stage à mi-temps durant 18 semaines. 2026-2027 et 2027-2028 seront deux années transitoires durant lesquelles les masters MEEF et M2E cohabiteront. Parallèlement, une licence spécifique « professorat des écoles » a été mise en place depuis la rentrée 2026. Outre la rémunération des maîtres stagiaires et la gratification versée aux étudiants en master MEEF effectuant un stage d’observation et de pratique accompagnée en milieu scolaire (SOPA), cette action regroupe les moyens financiers consacrés par l’État au versement des subventions perçues par les organismes de formation privés pour l’organisation d’actions de formation continue.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
 Les actions de formation assurées par ces organismes doivent tenir compte des modifications introduites dans les règles et les programmes de l’enseignement public. Les finalités générales de la formation des enseignants dans l’enseignement public s’appliquent à l’enseignement privé sous contrat.
 
@@ -7161,7 +6969,6 @@ Le montant des crédits consacrés à la formation continue dans l’enseignemen
 Un nouveau schéma directeur de la formation continue a été déployé pour la période 2025-2029 visant à renforcer l’impact de la formation continue des agents sur la réussite des élèves, à réduire les inégalités et à élever le niveau de qualification des jeunes. La dotation prévisionnelle au titre de la formation continue regroupée sous cette action s’élève à 33 338 795 € en AE=CP. Elle est destinée principalement à être versée aux organismes de formation continue (la Fédération des associations pour la formation et la promotion professionnelles dans l’enseignement catholique - FORMIRIS - et 12 autres associations). Elle permettra de financer l’organisation des actions de formation continue et d’accompagnement pour les maîtres de l’enseignement privé sous contrat y compris la prise en charge des frais de formation (frais annexes et de participation) des enseignants liés à ces formations. À compter du 1er janvier 2027, une partie de cette dotation sera consacrée à la prise en charge, par l’État, des frais liés au compte personnel de formation (CPF).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 213 -->
 
 #### ACTION (2,4 %)
 
@@ -7197,7 +7004,6 @@ Par cette action, l’État a pour objectif de concilier deux impératifs :
 En outre, dans le cadre du « PACTE enseignant » mis en œuvre depuis 2023, chaque maître volontaire exerçant dans le second degré peut bénéficier, comme dans l’enseignement public, d’une ou de plusieurs parts fonctionnelles attribuées en priorité pour assurer une mission de 18 heures par an au titre du remplacement de courte durée (RCD).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,8 %)
 
@@ -7238,7 +7044,6 @@ Les maîtres contractuels et délégués exerçant dans des établissements de l
 Cette rubrique recouvre les crédits correspondant à l’indemnisation du chômage des maîtres contractuels et délégués exerçant dans les établissements sous contrat d’association. En effet, bien que la gestion du chômage ait été transférée des services académiques vers France Travail, l’État assure lui-même la charge de l’indemnisation chômage des maîtres contractuels et délégués exerçant dans des établissements privés sous contrat, selon le principe de l’auto-assurance.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 215 -->
 
 Par ailleurs, l’État cotise à l’assurance chômage pour les maîtres agréés et délégués exerçant dans les établissements sous contrat simple mais ne prend pas en charge l’indemnisation chômage qui leur est due, l’attestation employeur étant fournie par les Institut médicaux éducatifs (IME) où ils exercent et non par les services académiques.
 
@@ -7267,7 +7072,6 @@ Les visites médicales obligatoires de contrôle, d’expertise et d’embauche 
 # PROGRAMME 214 : Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7298,7 +7102,6 @@ Les ressources du programme 214 ont pour finalité de soutenir l’École de la 
 Le programme finance également les réponses aux enjeux liés à l’utilisation renforcée des nouvelles technologies. La stratégie numérique pour l’éducation 2023-2027 repose ainsi sur une série de mesures visant à renforcer les compétences numériques des élèves et accompagner les enseignants dans le numérique éducatif. Enfin, il s’inscrit dans un objectif de poursuite de l’optimisation des ressources dédiées aux fonctions support et à l’appui métier. Il déploie sa stratégie immobilière avec une démarche d’amélioration de la performance énergétique et de sobriété des bâtiments, conformément aux engagements de l’État. La maîtrise du coût des projets constitue également un point d’attention majeur dans le contexte de hausse des prix des matières premières depuis 2021.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 219 -->
 
 ##### OBJECTIFS POURSUIVIS PAR LE PROGRAMME
 
@@ -7323,7 +7126,6 @@ Enfin, la promotion de l’égalité professionnelle entre les femmes et les hom
 L’amélioration de l’efficience concernant la gestion des moyens, tout en veillant au maintien de la qualité de service, constitue un enjeu stratégique pour le programme qui s’inscrit pleinement dans le cadre de la modernisation de l’action publique, de l’organisation des services et des processus de gestion. Les cibles traduisent la politique de maîtrise de la dépense, de maintien de la qualité de service et d’optimisation des processus de gestion. Elles sont pilotées dans le cadre d’un dialogue de gestion permanent avec les régions académiques.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLF – PAP – Budget général / Budget annexe -->
 
 Les actions entreprises par les services centraux et déconcentrés portent sur la mutualisation des fonctions support en termes d’effectifs et de moyens, la professionnalisation par métier, l’optimisation des processus de gestion et la rationalisation des surfaces et des dépenses de fonctionnement courant.
 
@@ -7358,7 +7160,6 @@ Les actions entreprises par les services centraux et déconcentrés portent sur 
 ##### INDICATEUR 3.5 : Efficience de la fonction achat
 
 <!-- p. 221 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 221 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7399,7 +7200,6 @@ Le nombre de postes vacants est obtenu par la différence entre le nombre de sup
 La durée moyenne de vacances de postes, exprimée en jour, est le temps moyen nécessaire pour affecter un enseignant sur un poste non pourvu à la rentrée.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7445,7 +7245,6 @@ Les ratios des examens des élèves sont estimés à partir de l’enquête SICE
 - « IMAG’IN » (gestion des examens et des concours) pour les indemnités de jurys et d’aide au déroulement des épreuves (titre 2) et les frais de déplacement (hors titre 2) ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 223 -->
 
 - « CHORUS » pour les frais d’organisation (hors titre 2) ;
 
@@ -7480,7 +7279,6 @@ La session 2027 sera marquée par la deuxième année de mise en œuvre de la r�
 À compter de 2028, la fin de cette période transitoire de double session et des modalités différenciées des épreuves écrites et orales (calendrier et organisation des épreuves écrites simplifiées, impression doublée de sujets) devrait entraîner une diminution des coûts, en particulier pour les indicateurs relatifs aux concours bac+3. Les cibles des concours enseignants pour 2027 sont maintenues par rapport au PAP 2026 et baissent légèrement pour 2028 et 2029.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Améliorer la qualité de la gestion des ressources humaines
 
@@ -7519,7 +7317,6 @@ Mode de calcul :
 - Les agents considérés comme gérants comprennent l’ensemble des personnels des services centraux et déconcentrés affectés à la gestion des ressources humaines sous tous ses aspects : gestion des carrières, liquidation de la paie, suivi des conditions de travail, pilotage de la politique RH et des compétences, formation et gestion des pensions.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 225 -->
 
 - Les agents considérés comme gérés comprennent l’ensemble des personnels émargeant sur le plafond d’emplois État (titre 2) des programmes 139, 140, 141, 230 et 214 relevant de la mission interministérielle « enseignement scolaire » (MIES).
 
@@ -7560,7 +7357,6 @@ Les surnombres disciplinaires représentent une part résiduelle de la populatio
 Les concours organisés au niveau national sont calibrés au regard des projections de départs à la retraite et de l’impact potentiel des réformes pédagogiques. Les ajustements disciplinaires et géographiques intervenant au niveau territorial, en fonction des besoins académiques et des choix en matière de cartes de formations, demeurent un exercice complexe.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLF – PAP – Budget général / Budget annexe -->
 
 Au regard de l’effort continu mené en lien avec les académies pour calibrer au mieux les ressources nécessaires au bon déroulement des enseignements, la cible 2027 est fixée à moins de 420 surnombres (soit 0,12 % du nombre total d’enseignants du second degré). Cette cible est reconduite pour les années 2028 et 2029.
 
@@ -7604,7 +7400,6 @@ Le remplacement des professeurs absents constitue une priorité du service publi
 Dans le cadre de la préparation de la rentrée scolaire, différents leviers sont mobilisés au niveau académique afin de disposer des ressources humaines nécessaires par le recrutement de personnels contractuels, en complément des personnels titulaires, et de pouvoir répondre aux besoins qui pourraient être non couverts (indicateur 1.1). L’enrichissement des viviers de recrutement au niveau académique, tout au long de l’année scolaire, doit permettre d’améliorer les réponses apportées aux besoins de remplacement, de courte durée comme de longue durée, pour les deux degrés, conformément aux objectifs fixés pour cet indicateur.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 227 -->
 
 Dans le premier degré, afin de faciliter la mobilisation de la ressource disponible et d’améliorer la gestion du remplacement au quotidien dans les départements, le déploiement d’une nouvelle solution numérique est en cours depuis le printemps 2026, en lien avec une nouvelle organisation départementale de la gestion du remplacement qui est instaurée dans toutes les académies en septembre 2026, à des fins d’optimisation et d’amélioration continue. Ainsi, durant l’année scolaire 2025-2026, 9 académies et 32 départements (DSDEN) ont bénéficié de ce nouvel applicatif, dont la généralisation à toutes les académies et DSDEN est prévue sur les deux prochaines années scolaires. La trajectoire sur le cycle 2027-2029, dans les premier et second degrés, affiche des cibles calibrées pour permettre une progression régulière et réaliste des performances en matière de remplacement, en intégrant les spécificités des territoires concernés (dimension rurale, spécificités outre-mer). Les cibles définies pour 2029 s’inscrivent dans la continuité de cette dynamique.
 
@@ -7657,7 +7452,6 @@ Il est significativement supérieur au minimum réglementaire attendu de 75 poin
 [^6]: 6 - Taux d’agents publics du sexe sous-représenté parmi les 10 % d’agents publics les mieux rémunérés occupant les emplois de l’encadrement supérieur.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLF – PAP – Budget général / Budget annexe -->
 
 Ces écarts s’expliquent par un moindre nombre de femmes figurant parmi les dix agents publics ayant perçu les plus hautes rémunérations et par une baisse de la part des femmes parmi les 10 % d’agents publics les mieux rémunérés occupant les emplois de type 1 à 5 prévus par le décret n° 2012-601 du 30 avril 2012 (dispositif des nominations équilibrées dans l’encadrement supérieur). Les résultats des deux indicateurs relatifs aux écarts de représentation des femmes et des hommes parmi les plus hautes rémunérations comptent en effet pour 20 points sur 100 dans la note totale de l’index. Pour progresser encore, la DGRH prévoit un plan ambitieux qui comprendra des mesures de montée en charge des nominations équilibrées dans l’encadrement supérieur, de réduction des écarts de rémunération, de promotion de la mixité dans les métiers, de prévention des violences sexistes et sexuelles.
 
@@ -7695,7 +7489,6 @@ Il est à noter que depuis le PAP 2019, les dépenses de téléphonie et d’inf
 - le sous-indicateur « coût de fonctionnement immobilier par agent » se compose pour l’administration centrale et les services déconcentrés (services académiques et vice-rectorats d’outre-mer) des dépenses relatives au fonctionnement immobilier (fluides, charges locatives, gardiennage, nettoyage, collecte des déchets et diverses taxes) rapportées aux effectifs suivants : personnes physiques émargeant sur le programme 214 et agents relevant d’autres programmes de la mission enseignement scolaire mais inducteurs de coûts de fonctionnement sur le programme 214 (inspecteurs, directeurs de CIO, psychologues de l’Éducation nationale et personnels administratifs, techniques et ouvriers en fonction dans les CIO d’État).
 
 <!-- p. 229 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 229 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7744,7 +7537,6 @@ L’indicateur comprend :
 - l’estimation des dépenses salariales des personnels (hors CAS pensions) relevant des services bureautiques (tels que définis par le référentiel interministériel des activités des systèmes d’information et de communication).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLF – PAP – Budget général / Budget annexe -->
 
 - au dénominateur : le nombre de postes bureautiques correspondant au nombre d’agents utilisateurs en services déconcentrés (dont CIO d’État, circonscriptions du premier degré) et en administration centrale, augmenté du nombre des personnes non agents de l’État bénéficiant d’un équipement bureautique (chargés de missions temporaires, consultants, stagiaires, etc.) en administration centrale.
 
@@ -7786,7 +7578,6 @@ Précisions méthodologiques
 Source des données : SG-SAAM
 
 <!-- p. 231 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 231 -->
 
 Champ  : France métropolitaine + DOM + COM (hors COM pour la performance énergétique)
 
@@ -7827,7 +7618,6 @@ La réduction des surfaces locatives et la densification des sites domaniaux dev
 La prévision du ratio de coût « entretien lourd/SUB » est estimée à 77,9 €/m² pour la cible 2027, à 69,1 €/m² pour la cible 2028 et à 61,8 €/m² pour la cible 2029, soit une réévaluation des cibles en forte hausse. L’évolution de ce ratio reflète la programmation de nouvelles opérations de travaux générant des coûts supplémentaires et par le report sur 2027 de plusieurs opérations programmées en 2026, entraînant un décalage dans la prise en compte des coûts.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Taux d’évolution de la consommation énergétique immobilière
 
@@ -7873,7 +7663,6 @@ Le détail des coûts et des durées des grands projets informatiques est explic
 Les cibles fixées à 0 % traduisent la clôture des projets majeurs des services déconcentrés (livraison du nouveau rectorat de l’académie de Créteil et abandon du projet Campus-Lesseps) et le maintien de deux grands projets en administration centrale : Réhabilitation du site « Descartes »
 
 <!-- p. 233 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 233 -->
 
 Les travaux du projet de réhabilitation du site « Descartes », initié en 2009, qui accueille l’administration centrale du MESRE se poursuivent. Le coût global actualisé du projet s’élève à 40 M€. Sa durée globale est estimée à 18 ans, compte tenu du décalage des opérations qui ont débuté en septembre 2021.
 
@@ -7918,7 +7707,6 @@ Dès 2025, dans le système d’information APPACH, les économies achats sont c
 La politique d’achat du secrétariat général des trois ministères, en lien avec les orientations de la direction des achats de l’État (DAE), poursuit l’objectif d’amélioration de la performance économique à travers plusieurs leviers. Depuis 2023, elle s’appuie sur le déploiement du SI APPACH, qui centralise et fiabilise les informations achats et sur des formations pour accompagner les services déconcentrés dans l’usage de l’outil. L’administrateur SI Achats renforce le pilotage des outils et fait le lien avec le support SI interministériel tandis que l’application « base des marchés de la mission achats » (BDM MDA) s’est enrichie d’alertes sur le suivi de l’exécution financière.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLF – PAP – Budget général / Budget annexe -->
 
 De manière identique aux années précédentes, l’absence de cibles triennales est reconduite en raison de la non-déclinaison par la DAE de l’objectif global d’économies d’achats de l’État au niveau des ministères.
 
@@ -7927,7 +7715,6 @@ Pour les ministères chargés de l’éducation nationale, des sports, de la jeu
 Le contexte économique et la volatilité des prix sur certains segments achats rendent particulièrement complexes l’anticipation du calcul prévisionnel des gains achats pour les années à venir.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 235 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -7965,7 +7752,6 @@ Le contexte économique et la volatilité des prix sur certains segments achats 
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p236-t136 pages=236 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -7999,7 +7785,6 @@ Le contexte économique et la volatilité des prix sur certains segments achats 
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 237 -->
 
 <!-- tableau id=p237-t236 pages=237 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -8029,7 +7814,6 @@ Le contexte économique et la volatilité des prix sur certains segments achats 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p238-t152 pages=238 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -8069,7 +7853,6 @@ Le contexte économique et la volatilité des prix sur certains segments achats 
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 239 -->
 
 ## Justification au premier euro
 
@@ -8113,7 +7896,6 @@ Le contexte économique et la volatilité des prix sur certains segments achats 
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p240-t249 pages=240 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -8147,7 +7929,6 @@ Le contexte économique et la volatilité des prix sur certains segments achats 
 Les données figurant dans la colonne « Effet des corrections techniques pour 2027 » correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu’à la correction, à la marge, de la répartition du plafond autorisé pour 2027 entre programmes et catégories d’emploi sans impact sur le plafond ministériel de la mission.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 241 -->
 
 <!-- tableau id=p241-t166 pages=241 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -8191,7 +7972,6 @@ Les agents titulaires appartiennent pour 42,10 % à un corps de catégorie A, po
 Les agents administratifs bénéficient d’un repyramidage progressif engagé depuis 2021 vers les catégories A et B.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -8242,7 +8022,6 @@ Dans la rubrique « Autres » figurent les emplois de l’Institut des hautes é
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 243 -->
 
 <!-- tableau id=p243-t176 pages=243 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -8289,7 +8068,6 @@ La décomposition des crédits de rémunération en 2027 s’établit de la faç
 - indemnité de résidence : 11,5 M€, - bonification indiciaire et nouvelle bonification indiciaire : 5,9 M€, - congés de longue durée : 6,7 M€.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLF – PAP – Budget général / Budget annexe -->
 
 Indemnités 317,9 M€ (hors cotisations employeurs) se répartissant principalement ainsi :
 
@@ -8338,7 +8116,6 @@ Vacations et suppléances : 18,3 M€ non chargés des cotisations employeurs. C
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 245 -->
 
 (en millions d'euros)
 
@@ -8370,7 +8147,6 @@ La ligne « Autres variations des dépenses de personnels » correspond notammen
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t151 pages=246 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -8385,7 +8161,6 @@ La ligne « Autres variations des dépenses de personnels » correspond notammen
 L’enveloppe catégorielle finance l’achèvement en 2026-2027 du plan de requalification des agents de la filière administrative du ministère de l’éducation nationale engagé en 2022 (au total 4,5 M€ en 2027 sur l’ensemble des programmes).
 
 <!-- p. 247 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 247 -->
 
 ### Dépenses pluriannuelles
 
@@ -8437,7 +8212,6 @@ Les bénéfices attendus du projet Op@le sont :
 - la réponse à l’obsolescence technologique permettant de meilleures performances et une meilleure interopérabilité ;
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLF – PAP – Budget général / Budget annexe -->
 
 - une meilleure capacité d’évolution à la réglementation.
 
@@ -8481,7 +8255,6 @@ En 2027, l’application Op@le aura entièrement remplacé l’ancien système G
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 249 -->
 
 <!-- tableau id=p249-t130 pages=249 -->
 - **Titre** : Évolution du coût et de la durée
@@ -8509,7 +8282,6 @@ L’année 2026 est dense en réformes avec notamment la mise en œuvre de la pr
 Compte tenu de ces éléments, le besoin de financement global (SIERH enseignant et hors enseignant + fonctionnement permanent) pour 2027 est évalué à 43,7 M€ en AE et 42,2 M€ en CP (HT2) :
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLF – PAP – Budget général / Budget annexe -->
 
 ##### SIERH HORS ENSEIGNANTS
 
@@ -8548,7 +8320,6 @@ Avec la bascule de la gestion des populations d’inspection et de direction ver
 Dans le cadre du suivi des grands projets informatiques par la DINUM (le « TOP 50 »), les écarts entre le coût actualisé et le coût au lancement (HT2 + T2) sont déclinés de la manière suivante : migration RenoiRH : +26 %, sécurisation des SIERH : 0 %, réurbanisation SIRH : +0,8 %, et Virtuo +12,4 %.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 251 -->
 
 <!-- tableau id=p251-t220 pages=251 -->
 - **Titre** : VIRTUO
@@ -8572,7 +8343,6 @@ Dans le cadre du suivi des grands projets informatiques par la DINUM (le « TOP 
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -8606,7 +8376,6 @@ Le montant des engagements non couverts par des CP au 31 décembre 2026 est esti
 Ces AE non couvertes correspondent essentiellement à des dépenses d’investissement relevant d’opérations immobilières (232 M€ dont 170 M€ pour les constructions scolaires et 62,5 M€ de dépenses du propriétaire), de baux nouveaux et renouvelés (340,4 M€), et de dépenses de la sphère informatique (85,3 M€ toutes opérations confondues). La diminution des engagements non couverts de 59 M€ au 31 décembre entre 2025 et 2026 succède à une hausse constatée depuis 2023. Elle s’explique principalement par la création du PITE Mayotte et des transferts de crédits effectués en 2026 et prévus en 2027 et 2028.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 253 -->
 
 ### Justification par action
 
@@ -8651,7 +8420,6 @@ L’action « Évaluation et contrôle » rassemble les crédits de rémunérati
 L’IGÉSR exerce des missions d’inspection, de contrôle, d’audit, d’évaluation, d’expertise, d’appui et de conseil dans les domaines de l’éducation, de l’enseignement supérieur, de la recherche, de la jeunesse et des sports. Elle intervient également dans le domaine de la lecture publique, de la documentation et des bibliothèques.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLF – PAP – Budget général / Budget annexe -->
 
 Le CEE a pour mission d’évaluer l’organisation et les résultats de l’enseignement scolaire : ainsi, il veille à la cohérence de toutes les évaluations conduites par le ministère (hors évaluation des personnels) et établit pour ce faire une synthèse des différents travaux d’évaluation sur le système éducatif, afin notamment d’enrichir le débat public sur l’évaluation. Il est aussi chargé de piloter le dispositif national d’évaluation des établissements scolaires déployé dans l’ensemble des académies. Le ministère de l’Éducation nationale (MEN) contribue à l’évaluation du système éducatif dans toutes ses dimensions : évaluation des élèves, des établissements, des territoires, de dispositifs ainsi que du système éducatif dans son ensemble. Aux évaluations sur échantillons, internationales ou nationales, sont venues s’ajouter, depuis 2017, des évaluations exhaustives conduites auprès de plusieurs générations d’élèves (plus de 800 000 élèves concernés pour chacune de ces opérations).
 
@@ -8682,7 +8450,6 @@ Les principales évaluations conduites par les services du MEN sont les suivante
 - TALIS (Teaching And Learning International Survey), enquête internationale sur l’enseignement et l’apprentissage à laquelle la France participe depuis 2013 pour le niveau collège et depuis 2018 pour le niveau élémentaire. Cette enquête interroge les enseignants ainsi que les chefs d’établissement, les directrices et directeurs d’école sur leurs conditions d’exercice et leurs pratiques professionnelles. En 2024, la France a participé à la 4e édition de cette enquête pour les deux niveaux d’enseignement. Après une année 2026 dédiée à la diffusion et à la valorisation des résultats produits en 2025, l’année 2027 sera consacrée à de nouvelles analyses ;
 
 <!-- p. 255 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 255 -->
 
 - PRAESCO (Enquête sur les PRAtiques Enseignantes Spécifiques aux COntenus), qui vise à documenter, selon un rythme quinquennal, les pratiques d’enseignement dans des champs disciplinaires précis (1re édition en mathématiques en 2019 et 1re édition en français en 2021), et qui est conduite parallèlement aux évaluations CEDRE. 2027 sera consacrée à l’analyse des données de l’enquête PRAESCO Mathématiques, collectées en mai 2025 auprès d’un échantillon représentatif d’enseignants exerçant en CM2 et d’enseignants de mathématiques exerçant en classe de 3e, ainsi qu’la production des premiers résultats de l’enquête PRAESCO Français, dont la 2e édition a été administrée en 2026 ;
 
@@ -8695,7 +8462,6 @@ Les principales évaluations conduites par les services du MEN sont les suivante
 La dotation pour les déplacements des membres de l’IGÉSR et du CEE s’élèvera à 1,3 M€ afin de couvrir les missions journalières. Cette enveloppe est destinée à couvrir plus de 4 300 missions pour l’IGÉSR et pour les membres du CEE.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,6 %)
 
@@ -8738,7 +8504,6 @@ Ils sont destinés à financer :
 - la réalisation d’études et de sondages : 150 000 €.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 257 -->
 
 #### ACTION (0,7 %)
 
@@ -8795,7 +8560,6 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 7 900 000 € en
 - à l’indemnisation des victimes de l’amiante, par le biais de versements au fonds d’indemnisation des victimes de l’amiante (FIVA).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLF – PAP – Budget général / Budget annexe -->
 
 Par nature aléatoires, les frais de contentieux connaissent toutefois une hausse régulière depuis 2016, en dépit du recours accru à la médiation et à la transaction. L’exercice 2027 s’inscrit dans cette trajectoire, en raison notamment de la persistance des charges liées au Fonds d’indemnisation des victimes de l’amiante (FIVA), des contentieux associés à la mission Sport, jeunesse et vie associative et de la progression des demandes et octrois de protection fonctionnelle.
 
@@ -8838,7 +8602,6 @@ Cette action regroupe :
 Les dépenses de fonctionnement s’élèvent à 390 000 € en AE et CP et correspondent à la subvention pour charges de service public de l’opérateur France Éducation international (FEI).
 
 <!-- p. 259 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 259 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -8867,7 +8630,6 @@ Les dépenses d’intervention du ministère en matière de relations internatio
 4/ Un montant de 245 298 € en AE et CP correspondant aux frais d’interprétariat et de traduction de la mission d’audit relative à la déclaration annuelle de gestion de l’agence Erasmus+ France / Éducation Formation, dont le marché est en cours de renouvellement avec un changement de prestataire (40 304 €) ainsi que l’animation du réseau des délégations académiques aux relations européennes et internationales et à la coopération (DAREIC) et le financement des actions en faveur de la mobilisation des fonds européens (154 994 €) et les frais générés par la participation du MEN au financement de Bourges capitale européenne de la culture 2028 (150 000 €, dont 50 000 € répartis sur les années 2026, 2027 et 2028).
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (30,7 %)
 
@@ -8898,7 +8660,6 @@ Les frais de changement de résidence résultent de la mobilité des agents s’
 - aux résidents, c’est-à-dire aux agents dont la collectivité d’affectation se confond avec la collectivité d’origine ou de résidence habituelle. Ceux-ci peuvent bénéficier d’un congé de trois mois tous les trois ans. Ce congé peut être pris soit en métropole, soit en outre-mer. Les frais de voyage de l’agent et de sa famille sont pris en charge.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 261 -->
 
 <!-- tableau id=p261-t140 pages=261 -->
 - **Titre** : Prévision de dépenses pour 2027 :
@@ -8941,7 +8702,6 @@ Les crédits prévus au titre des honoraires médicaux (274 657 € en AE et 274
 Le coût des formations est financé à hauteur de 19 133 162 €, auquel s’ajoutent les indemnités versées aux formateurs et aux stagiaires inscrites sur le titre 2.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLF – PAP – Budget général / Budget annexe -->
 
 a/ Les formations initiale et continue : 10 618 162 € en AE et en CP
 
@@ -8982,7 +8742,6 @@ b/ L’Institut des Hautes études de l’éducation et de la formation (IH2EF) 
 - 140 000 € pour la mise en œuvre du cycle des hautes études ;
 
 <!-- p. 263 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 263 -->
 
 - 130 000 € au titre de la formation initiale des médecins scolaires mise en œuvre par l’école des hautes études en santé publique (EHESP) ;
 
@@ -9011,7 +8770,6 @@ L’administration participe au prix des repas servis dans les restaurants admin
 Il est ainsi envisagé de pouvoir recourir à des psychologues du travail afin de prévenir et de contribuer à la résolution des conflits professionnels. Ceux-ci pourront intervenir dans le cadre de médiations concernant des situations individuelles ou collectives complexes ou sensibles, ainsi que pour réaliser des diagnostics relatifs aux risques psychosociaux (RPS) au sein de collectifs de travail confrontés à une situation dégradée.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, compte tenu du très faible nombre de médecins du travail au sein des académies, le renforcement des équipes pluridisciplinaires de la médecine de prévention est envisagé. Cette démarche vise à :
 
@@ -9050,7 +8808,6 @@ d/ L’accompagnement des personnels en situation de handicap : 6 200 000 € en
 Afin de garantir l’accompagnement de tous les personnels en situation de handicap, 6,2 M€ ont été budgétés pour compléter la participation du Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). Le contexte ministériel a évolué récemment et les besoins d’aménagement de poste sont en constante augmentation, en raison de l’augmentation continue du taux d’emploi, de la réforme de la Déclaration obligatoire d’emploi des travailleurs handicapés (DOETH) et de l’intégration, dans le périmètre des bénéficiaires de l’obligation d’emploi (BOE) à déclarer et à accompagner par l’employeur, des agents devenus inaptes.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 265 -->
 
 En effet, le ministère augmente substantiellement le taux d’emploi, de manière continue depuis cinq ans (évolution du taux d’emploi de 3,3 % au 31 décembre 2021 (DOETH 2022) à 5,2 % au 31 décembre 2025 (DOETH 2026), représentant plus de 18 000 BOE supplémentaires présents dans les effectifs). Ces résultats ont été obtenus grâce à un meilleur recensement des agents, à l’augmentation des recrutements BOE et à la professionnalisation des correspondants handicap.
 
@@ -9079,7 +8836,6 @@ La modification réglementaire du code électronique introduite dans le Code gé
 - une augmentation du périmètre des agents votants et donc du nombre de bulletins de vote pris en charge, résultant de l’intégration des scrutins des établissements des MSJVA et MESRE.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (4,4 %)
 
@@ -9111,7 +8867,6 @@ Les missions des établissements dont le programme 214 est chef de file sont les
 Une description détaillée des missions et des budgets de ces établissements est présentée dans le volet « Opérateurs » de ce programme.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 267 -->
 
 #### ACTION (25,0 %)
 
@@ -9157,7 +8912,6 @@ L’action 8 a pour finalités la définition, la mise en œuvre et le pilotage 
 Depuis 2025, des efforts ont été réalisés dans la maîtrise des déplacements en s’appuyant sur une harmonisation des pratiques et le déploiement d’outils : travail à distance, développement des visioconférences et des conférences téléphoniques, gestion des frais de déplacement et généralisation du déploiement des plans de mobilité employeurs (PDME) au sein des services déconcentrés encourageant l’usage des transports en commun, le covoiturage, etc.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p268-t155 pages=268 -->
 - **Titre** : La prévision du nombre de missions tient compte de la mise en œuvre de plusieurs réformes.
@@ -9203,7 +8957,6 @@ La dotation 2027 prévoit notamment le financement :
 ii) Services déconcentrés Le renouvellement de 233 baux est prévu en 2027, soit 28 % du nombre total de baux en cours (834). La recherche de locaux s’oriente systématiquement vers des espaces domaniaux ou vers des locations présentant des performances énergétiques de niveau au moins B ou C et permettant de répondre aux évolutions de l’organisation du travail et à l’exigence de sobriété en matière de surfaces.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 269 -->
 
 <!-- tableau id=p269-t180 pages=269 -->
 - **Titre** : B/ Fonctionnement immobilier : 67 071 160 € en AE et 57 213 562 € en CP
@@ -9249,7 +9002,6 @@ ii) Nouvelle trajectoire SIRH : 43 700 000 € en AE et 42 200 000 € en CP Cf.
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLF – PAP – Budget général / Budget annexe -->
 
 Autres services applicatifs 21 228 082 17 386 145
 
@@ -9280,7 +9032,6 @@ Dans le cadre de la transformation numérique de l’action publique, la réinte
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 271 -->
 
 Cet agrégat soutient la production informatique dont le modèle est largement déconcentré puisque 70 % du parc applicatif est encore hébergé en académie. Le ministère a engagé plusieurs axes de révision de son modèle d’hébergement et du modèle opérationnel associé pour améliorer la rationalisation des moyens.
 
@@ -9303,7 +9054,6 @@ En 2027, le MEN renforcera la maîtrise des risques et la résilience de ses SI 
 iii) Services bureautiques : 46 661 449 € en AE et 39 459 709 € en CP
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLF – PAP – Budget général / Budget annexe -->
 
 L’effet massif de l’acquisition d’ordinateurs portables opérée en 2020 et 2021 induit le remplacement de 13 000 et 16 000 d’entre eux (contre 9 000 par an habituellement). Le ministère devra faire face aux besoins de renouvellements en 2027 qui s’accompagnent de risques de pannes en volume. Cela s’inscrit dans un contexte de crise internationale des composants électroniques avec une augmentation des prix du marché interministériel de 80 % en 2027 et un allongement de la durée d’utilisation des ordinateurs à 6 années (contre 4 à 5 ans normalement). Concernant le marché SOLIMP 5 dédié aux solutions d’impression, la Direction des achats de l’État (DAE) a avancé son calendrier à mi-2027, avec une obligation pour le MEN d’avoir remplacé tout son parc avant fin février 2028. Le marché des copieurs est également touché par la crise mondiale d’approvisionnement des composants électroniques, entraînant une augmentation globale des prix de 10 %. Ce renouvellement mobilisera 5,5 M€ en AE et 1,3 M€ en CP en 2027.
 
@@ -9332,7 +9082,6 @@ Ce domaine couvre les besoins liés aux activités de gouvernance des systèmes 
 Le développement du numérique constitue un enjeu et un levier majeur de transformation de l’éducation. Il accompagne et renforce la politique du ministère dans toutes ses dimensions :
 
 <!-- p. 273 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 273 -->
 
 - apprentissages et usages du numérique pédagogique, pour lutter contre les inégalités et les déterminismes sociaux ;
 
@@ -9375,7 +9124,6 @@ Plusieurs opérations sont engagées afin de conduire les travaux de réhabilita
 Par ailleurs, deux opérations sont confiées à une maîtrise d’ouvrage déléguée pour 2,8 M€ en CP en 2027 à l’EPAURIF portant sur la mise aux normes du restaurant administratif et la réhabilitation des amphithéâtres. Enfin, deux opérations sont programmées à l’IHEEF en 2027 pour 0,6 M€ en AE et en CP (câblage informatique et verrière). iii) au site de Gentilly : 6,4 M€ en AE et 32,2 M€ en CP en 2027
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLF – PAP – Budget général / Budget annexe -->
 
 Le projet, visant à regrouper plus de 2 000 agents des sites de l’avenue de France, de Dutot, de Regnault et de Vanves sur un site unique dans le bâtiment « 6 Degrés » à Gentilly est entrée dans sa phase opérationnelle. À l’issue des études de « space planning » réalisées en 2025 et des études et travaux de préparation et d’aménagement des futurs espaces de travail réalisés en 2026, les travaux d’aménagement et d’équipement se dérouleront à partir d’octobre 2026. Ils seront conduits par phases successives, les déménagements des agents devant s’échelonner entre 2027 et 2028. Pour 2027, le financement des opérations est estimé à 6,4 M€ en AE et 32,2 M€ en CP, dont les principaux postes sont :
 
@@ -9408,7 +9156,6 @@ Les dépenses d’investissement concernent également en 2027 :
 31,8 M€ en AE et 31,7 M€ en CP sont réservés aux opérations d’entretien lourd et de travaux structurants de l’ensemble des bâtiments administratifs des directions des services départementaux de l’éducation nationale
 
 <!-- p. 275 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 275 -->
 
 (DSDEN) et des rectorats, ainsi que des CIO d’État, et pour des travaux d’amélioration des performances énergétiques, dans l’objectif de répondre aux obligations de réduction des consommations d’énergie, en particulier dans le cadre du décret tertiaire.
 
@@ -9429,7 +9176,6 @@ Ces crédits permettent de financer les travaux immobiliers des établissements 
 - Internat de Châtel-Saint-Germain
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLF – PAP – Budget général / Budget annexe -->
 
 Les locaux de 7 509 m² font l’objet d’une convention d’utilisation au bénéfice du rectorat de Nancy-Metz. Le rectorat et la région Grand-Est ont signé une convention de mise à disposition des locaux d’hébergement. Des travaux d’isolation et de toitures sont prévus en 2027.
 
@@ -9470,7 +9216,6 @@ Les dépenses au titre des frais de déplacement des membres des jurys et des fr
 Des aménagements portant sur le contrôle continu ont été mis en place à partir de 2022 : les E3C (épreuves communes de contrôle continu) ont été supprimées au profit d’un contrôle continu plus souple (moyennes obtenues dans chaque discipline au fil de l’année). De plus, les enseignements optionnels constituant pour les élèves autant de chances d’enrichir leur parcours de formation, d’approfondir des apprentissages, ont été évalués selon les mêmes modalités du contrôle continu. Le baccalauréat se compose désormais de 40 % de contrôle continu et de 60 % d’épreuves terminales (épreuve anticipée de français, deux épreuves de spécialité, philosophie, grand oral).
 
 <!-- p. 277 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 277 -->
 
 Les réformes pédagogiques, notamment concernant la voie professionnelle, ainsi que la poursuite des efforts de rationalisation (mutualisation entre académies de l’élaboration des sujets, recours accru à la visioconférence, dématérialisation des copies, etc.) et d’harmonisation des pratiques de gestion consécutive au déploiement des applications informatiques Chorus DT (gestion des frais de déplacement temporaire), IMAG’IN (gestion des intervenants) et CYCLADES (gestion des candidats) permettent de maîtriser les coûts moyens par candidat présent.
 
@@ -9506,7 +9251,6 @@ L’État cofinance les transports scolaires avec les collectivités de Polynés
 S’agissant de Wallis-et-Futuna, le vice-rectorat prend en charge le transport aérien des élèves deux fois par an, entre les deux îles, vers la Nouvelle-Calédonie, la Polynésie française ou la métropole. Pour rappel, en 2025, le coût moyen par élève constaté est de 494 € pour le transport maritime, de 523 € pour le transport aérien et de 87 € pour le transport terrestre (source : Rapport annuel de performances 2025).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (8,2 %)
 
@@ -9524,7 +9268,6 @@ S’agissant de Wallis-et-Futuna, le vice-rectorat prend en charge le transport 
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 279 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9569,7 +9312,6 @@ S’agissant de Wallis-et-Futuna, le vice-rectorat prend en charge le transport 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p280-t151 pages=280 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -9589,7 +9331,6 @@ S’agissant de Wallis-et-Futuna, le vice-rectorat prend en charge le transport 
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 281 -->
 
 ## Opérateurs
 
@@ -9622,7 +9363,6 @@ Le contrat d’objectifs et de performance (COP) de l’opérateur, approuvé pa
 En 2027, le Céreq diffusera les premiers résultats du volet français de l’enquête Eurograduate, réalisée fin 2026 et consacrée à l’insertion professionnelle des diplômés de l’enseignement supérieur de niveau bac+3 à bac+5. Il réalisera également l’enquête Formation Employeur (EFE) 2027 et exploitera la panélisation de cette enquête pour produire une étude sur le caractère cyclique des pratiques de formation dans les entreprises. Il poursuivra ses travaux dans le cadre du nouveau cycle de l’enquête Génération, consacré à la Génération 2025, afin d’analyser les parcours d’insertion professionnelle des jeunes sortants du système éducatif.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, il devra contribuer à résorber son déficit structurel en s’appuyant notamment sur les évolutions de ses missions prévues dans le futur COP.
 
@@ -9651,7 +9391,6 @@ Le Céreq poursuivra également ses travaux sur l’enquête CapiPIA, conduite d
 Le tableau ci-dessus ne fait pas mention de la subvention pour charges de service public du programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » de la mission « Travail et emploi ».
 
 <!-- p. 283 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 283 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9693,7 +9432,6 @@ Dans le cadre du service public de l’enseignement à distance défini à l’a
 ##### Gouvernance et pilotage stratégique
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLF – PAP – Budget général / Budget annexe -->
 
 Le contrat d’objectifs et de performance (COP) du Centre national d’enseignement à distance (CNED) a été signé en mars 2024 par les ministres chargés de l’éducation et de l’enseignement supérieur ainsi que le directeur général du CNED, pour la période 2023-2026.
 
@@ -9732,7 +9470,6 @@ L’année 2027 s’inscrit dans une volonté de renforcer l’efficacité du CN
 Le montant de la SCSP inscrit en PLF 2027 est en diminution de -4 M€ par rapport à la LFI 2026, permise par une mobilisation de la trésorerie de l’opérateur.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 285 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9774,7 +9511,6 @@ Il répond également à des appels d’offres de bailleurs nationaux et interna
 Cet établissement dispose d’un siège à Sèvres et d’un centre local à La Réunion chargé des opérations plus spécifiques sur la zone de l’Afrique de l’Est et de l’océan Indien.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -9813,7 +9549,6 @@ FEi bénéficie d’un environnement économique favorable pour consolider sa po
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 287 -->
 
 Le montant de la SCSP inscrit en PLF 2027 est en diminution de -1 M€ par rapport à la LFI 2026, permise par la mobilisation de la trésorerie de l’opérateur.
 
@@ -9854,7 +9589,6 @@ Les emplois hors plafond de FEi représenteront 40 ETPT en 2027 répartis de la 
 Le statut et les missions de l’Office national d’information sur les enseignements et les professions (ONISEP), établissement public national à caractère administratif (EPA) sont définis aux articles L. 313-6 et D. 313-14 et suivants du code de l’éducation. L’établissement est placé sous les tutelles des ministres chargés de l’éducation (action 07 « Établissements d’appui de la politique éducative » du programme 214 « Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports ») et de l’enseignement supérieur. Son siège est implanté à Lognes.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLF – PAP – Budget général / Budget annexe -->
 
 Les réorganisations territoriales opérées depuis la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel ont modifié l’organisation de l’Office et eu un impact sur ses missions. Le décret n° 2023-596 du 13 juillet 2023 a transformé les structures régionales de l’ONISEP en « directions territoriales ». À compter du 1er janvier 2027, celles-ci disparaîtront, évolution qui se traduira par un transfert de personnels dans les services des régions académiques. Missions
 
@@ -9877,7 +9611,6 @@ Dans le cadre du déploiement du nouveau contrat d’objectifs et de performance
 Enfin, l’établissement veillera à conforter ses ressources propres et à développer des partenariats stratégiques, ainsi qu’à renforcer son attractivité. Ces actions doivent permettre le retour, dès 2027, à un solde budgétaire équilibré et l’inscription de l’ONISEP dans une trajectoire pluriannuelle soutenable, garantissant l’exercice pérenne de ses missions de service public. Participation de l’opérateur au plan de relance
 
 <!-- p. 289 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 289 -->
 
 L’Onisep ne bénéficie pas de financement au titre du Plan de relance, mais contribue depuis sa création à faire connaître et promouvoir les formations et les métiers scientifiques et techniques. Il poursuit, par ailleurs, en 2027 la mise en œuvre du programme Avenir(s), financé dans le cadre de France 2030 jusqu’en 2031. Ce programme contribue au développement de services et d’outils numériques innovants destinés à accompagner les parcours d’orientation des jeunes. Dans ce cadre, la plateforme Avenir(s) est accessible, pour les classes de 5e, de 4e, de 3e, de 2de, de 1re et de terminale (élèves, enseignants). Cette plateforme, inscrite dans le Plan Avenir, accompagne la stratégie de modernisation des services d’orientation et contribue à renforcer l’égalité d’accès à l’information sur les formations et les métiers sur l’ensemble du territoire. En 2027, ces activités continueront à se déployer et être renforcées.
 
@@ -9907,7 +9640,6 @@ L’Onisep ne bénéficie pas de financement au titre du Plan de relance, mais c
 Le montant de la SCSP inscrit au PLF 2027, pour le programme 214, est en diminution de -1,9 M€ par rapport à la LFI 2026, du fait, notamment, d’un transfert au titre de l’intégration des personnels des directions régionales de l’ONISEP dans les rectorats. Ce niveau de subvention doit permettre le retour à un solde budgétaire équilibré dès 2027.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9945,7 +9677,6 @@ Le statut et les missions de Réseau Canopé, établissement public national à 
 Réseau Canopé est un opérateur national organisé en réseau. Il conçoit une offre de ressources et de formations en présentiel et à distance à destination de la communauté éducative. L’offre de l’établissement tend à répondre aux enjeux éducatifs et sociétaux contemporains (école inclusive, numérique en éducation et IA, bien-être à l’école, coéducation, éducation à la transition écologique et sociale, EMI, éducation aux valeurs de la République, pratiques pédagogiques et méthodologiques). Cette offre s’inscrit dans les stratégies académiques en partenariat avec les écoles académiques de formation continue. Elle est complétée par des offres de formations en ligne et d’auto-formation adaptée au temps des enseignants, dans le cadre des projets « CanoTech », « e-Inspé » et « Territoire Numérique Éducatif » (TNE). Réseau Canopé déploie également la politique d’éducation à la citoyenneté en s’appuyant sur le centre de liaison de l’enseignement et des médias d’information (CLEMI), rattaché à l’établissement. En outre, l’article D314-71-1 du code de l’éducation prévoit que Réseau Canopé assure la conservation et le développement des collections muséographiques en matière de recherche en éducation, les met à la disposition du public et organise des manifestations et des expositions, notamment par l’intermédiaire du Musée national de l’éducation situé à Rouen.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 291 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -9964,7 +9695,6 @@ Enfin, l’année 2027 devra confirmer la trajectoire de redressement financier 
 Réseau Canopé participe à plus d’une dizaine d’appels à manifestation d’intérêts financés par les fonds France 2030 et porte le projet des territoires numériques Éducatifs et de e-INSPÉ.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p292-t151 pages=292 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10023,7 +9753,6 @@ Le montant de la SCSP inscrit en PLF 2027 est en diminution de -2,5 M€ par rap
 # PROGRAMME 143 : Enseignement technique agricole
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -10044,7 +9773,6 @@ Dans ce cadre, le nouveau diplôme de niveau bac +3 dénommé « bachelor agro �
 ##### Toujours dans cet objectif, l’année 2027 verra le déploiement du programme national d’orientation et de découverte des métiers du vivant (PNOD), à l’attention des jeunes de tous âges, qui vise à coordonner et amplifier
 
 <!-- p. 297 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 297 -->
 
 un ensemble cohérent d’actions pour renforcer l’attractivité des métiers et des formations. Des opérations telles que le camion de « L’Aventure du vivant », des campagnes de communication dans des médias, la participation aux salons étudiants et professionnels, l’organisation de visites et d’offres de stage au sein des exploitations agricoles, sont autant de leviers de valorisation de l’excellence des formations agricoles.
 
@@ -10077,7 +9805,6 @@ Ce cadre permet aux apprenants de bénéficier de dispositifs d’enseignement s
 - Le développement d’actions avec la participation favorisée à des appels à projets nationaux ou internationaux.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLF – PAP – Budget général / Budget annexe -->
 
 L’enseignement agricole maintiendra en 2027 sa dynamique d’ouverture européenne et internationale et une implication forte dans les actions de coopération internationale. Un élève de l’enseignement agricole a ainsi trois fois plus de chances de participer au programme Erasmus+.
 
@@ -10098,7 +9825,6 @@ Afin de faciliter le quotidien des équipes éducatives et pédagogiques, le min
 ##### INDICATEUR 2.1 : Dépense de l’État pour la formation d’un élève de l’enseignement agricole technique
 
 <!-- p. 299 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 299 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -10135,7 +9861,6 @@ Précisions méthodologiques
 Précisions méthodologiques
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLF – PAP – Budget général / Budget annexe -->
 
 Source des données : Base nationale de données des examens (DECIEA pour les sessions de juin et septembre et INDEXA2 pour la session décalée de décembre) de la direction générale de l’enseignement et de la recherche (DGER) du ministère de l’agriculture. À ces chiffres, sont ajoutées les données des apprenants de l’enseignement agricole inscrits au baccalauréat scientifique organisé par l’éducation nationale (données DEPP).
 
@@ -10191,7 +9916,6 @@ L’enseignement agricole vise à former chaque année davantage de professionne
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 301 -->
 
 Précisions méthodologiques
 
@@ -10216,7 +9940,6 @@ Il est à noter que le croisement de fichiers mis en place par InserJeunes exclu
 Malgré ces éléments qui pèsent sur les taux d’insertion des formations agricoles mesurés par le dispositif InserJeunes, l’enseignement agricole se fixe pour ambition d’atteindre toujours des taux d’insertion professionnelle favorables et supérieurs à la moyenne nationale.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -10247,7 +9970,6 @@ La loi du 24 mars 2025 d’orientation pour la souveraineté alimentaire et le r
 Le niveau d’atteinte de cet objectif est mesuré par l’indicateur « Dépense de l’État pour la formation d’un élève ou étudiant de l’enseignement agricole technique », introduit à l’occasion du PLF 2023. Il rend compte de la gestion de la formation initiale scolaire et concerne l’ensemble de l’enseignement agricole technique (de la 4e au BTSA), secteurs public et privé. Il s’agit d’un coût complet pour l’État, prenant en compte les dépenses de personnel mais également l’organisation des examens, les visites médicales des élèves en stage, l’aide aux élèves en situation de handicap, les subventions aux établissements du privé ou encore la réparation des accidents du travail. Le sous-indicateur relatif à la subvention des établissements privés de l’enseignement agricole s’appuie sur l’article R. 813-38 du Code rural et de la pêche maritime qui prévoit que le montant de la subvention forfaitaire versée aux établissements privés relevant de l’article L813-8 du code rural est fixé en tenant compte des dépenses équivalentes de l’État (dépenses de personnel hors enseignement notamment) au bénéfice de l’enseignement public. Ce sous-indicateur permet d’objectiver la part de la dépense dédiée à l’enseignement agricole public utilisée pour le calcul de la subvention du programme 143 aux établissements privés du temps plein.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 303 -->
 
 #### INDICATEUR
 
@@ -10291,12 +10013,10 @@ Il prend en compte :
 L’indicateur « Dépense de l’État pour la formation d’un élève » rend compte de la gestion de la formation initiale scolaire et concerne l’ensemble de l’enseignement agricole technique, secteurs public et privé. Il s’agit d’un coût complet pour l’État, prenant en compte les dépenses de personnel mais également l’organisation des examens, les visites médicales des élèves en stage, l’aide aux élèves en situation de handicap, les subventions aux établissements du privé ou encore la réparation des accidents du travail des étudiants de l’enseignement technique. La dépense de l’État pour la formation d’un élève ou étudiant devrait connaître une hausse en 2027 au regard du glissement vieillesse technicité, les dépenses de personnels constituant en effet la grande majorité de la dépense de formation. Le sous-indicateur « Part de la dépense dédiée à l’enseignement agricole public correspondant au périmètre couvert par la subvention destinée aux établissements privés » constitue un outil d’échange avec les fédérations de l’enseignement privé agricole, en phase avec les coûts réels supportés par les établissements publics. Il est utilisé comme point de repère dans le calcul de la subvention aux établissements privé temps plein sous contrat de l’enseignement agricole en utilisant les coûts équivalents que le programme 143 couvre pour les établissements publics. Il devrait connaître en 2026 et 2027 une hausse sensible compte tenu du règlement amiable d’un litige financier entre le ministère et les fédérations de l’enseignement agricole dites du temps plein.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLF – PAP – Budget général / Budget annexe -->
 
 Pour mémoire, les crédits destinés à la rémunération des enseignants des établissements privés sont également pris en charge par le programme 143 mais ne sont pas compris dans la subvention suivie par l’indicateur.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 305 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -10341,7 +10061,6 @@ Pour mémoire, les crédits destinés à la rémunération des enseignants des �
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p306-t236 pages=306 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -10404,10 +10123,8 @@ Pour mémoire, les crédits destinés à la rémunération des enseignants des �
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 307 -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -10436,7 +10153,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 309 -->
 
 ## Justification au premier euro
 
@@ -10479,7 +10195,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -10516,7 +10231,6 @@ Les flux prévus en 2027 représentent 1 488 sorties et 1 534 entrées. Le sché
 Les ETP supplémentaires permettront notamment de mettre en place la réforme de recrutement des enseignants au niveau licence dès la session 2027 et d’accompagner la montée des effectifs des élèves conformément aux objectifs fixés par la loi d’orientation pour la souveraineté alimentaire et le renouvellement des générations en agriculture (+30 % d’apprenants).
 
 <!-- p. 311 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 311 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -10565,7 +10279,6 @@ Le plafond d’emplois se répartit entre l’action 01 « Enseignement public �
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p312-t189 pages=312 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -10629,7 +10342,6 @@ Par ailleurs, cette ligne comprend les dépenses liées au versement de l’allo
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 313 -->
 
 Les dépenses de personnel hors CAS Pensions sont prévues à 905,23 M€ en 2027. À partir d’un socle d’exécution 2026 retraité de 898,73 M€, leur évolution résulte principalement de l’impact du schéma d’emplois (+2,32 M€) et du GVT solde (+3,81 M€).
 
@@ -10646,7 +10358,6 @@ Le GVT positif est estimé à 17,05 M€ et le GVT négatif à -13,24 M€.
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -10686,7 +10397,6 @@ L’augmentation des crédits de paiement (CP) à compter de 2027 s’explique p
 Au 31 décembre 2027, les engagements non couverts par des paiements correspondent également aux restes à payer relatifs aux dépenses informatiques, aux campagnes de promotion et d’attractivité de l’enseignement technique agricole, ainsi qu’aux projets d’innovation engagés depuis 2022 dans le cadre de la 6ᵉ mission de l’enseignement agricole et du plan EPA3.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -10726,7 +10436,6 @@ En 2027, le besoin est estimé à 0,75 M€ en AE et en CP, soit une baisse de 0
 Cette ligne budgétaire finance la rémunération des assistants d’éducation (AED) recrutés par les EPLEFPA. Les AED assurent des missions essentielles d’encadrement, de surveillance et de sécurité des élèves, en externat comme en internat. Le dispositif, encadré par le Code de l’éducation, permet une CDIsation après six années d’exercice.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 317 -->
 
 Les AED sont notamment chargés de l’encadrement et de la sécurité des élèves dans les établissements lors :
 
@@ -10761,7 +10470,6 @@ Ce dispositif vise à optimiser la répartition des moyens enseignants en facili
 La dotation 2027 est maintenue au même niveau que la LFI 2026.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLF – PAP – Budget général / Budget annexe -->
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS : 3 503 000 € en AE et en CP
 
@@ -10796,7 +10504,6 @@ Les dépenses d’investissement de l’EPN de Mayotte et du lycée agricole de 
 Concernant les investissements de l’EPN de Mayotte, les engagements nécessaires aux travaux de reconstruction suite au passage du cyclone Chido doivent être réalisés en 2026. De ce fait, les paiements correspondants seront échelonnés sur 4 ans. Cette trajectoire explique la baisse des besoins en AE en 2027 par rapport à la LFI 2026 (– 15,94 M€). Le calcul des besoins en CP pour les investissements prend en compte la capacité réelle de l’établissement à faire réaliser les travaux. Ces financements doivent permettre de couvrir les coûts de la reconstruction des infrastructures de l’établissement de Mayotte (bâtiments, internat et exploitation agricole) endommagées par le cyclone Chido. Par ailleurs, il prend en compte également les surcoûts de la construction de l’internat et des équipements associés.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 319 -->
 
 Les crédits consacrés aux investissements des EPN de Wallis et Futuna restent stables par rapport à la LFI 2026 (0,10 M€).
 
@@ -10839,7 +10546,6 @@ Cette action regroupe :
 Cette ligne budgétaire contribue au financement des établissements d’enseignement agricole sous contrat du rythme approprié. Ces établissements, affiliés aux fédérations UNMFR (Union Nationale des Maisons Familiales Rurales) et UNREP (Union nationale rurale d’éducation et de promotion), mettent en œuvre une pratique pédagogique basée sur l’alternance entre l’enseignement en établissement et l’insertion en milieu professionnel sous statut scolaire.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLF – PAP – Budget général / Budget annexe -->
 
 Cette aide financière est destinée à la rémunération des personnels des établissements (formateurs et autres) et au fonctionnement des structures.
 
@@ -10878,7 +10584,6 @@ La subvention de fonctionnement de l’État tient compte du coût d’un élèv
 Suite à un recours formé par les associations de gestion du CNEAP et de l’UNREP, l’inspection de l’enseignement agricole a été mandatée pour mener une enquête visant à objectiver le coût réel d’un élève scolarisé dans l’enseignement agricole public. Ce coût intègre les dépenses de personnels autres qu’enseignants financés par l’État (direction, administration, personnels techniques, de laboratoire et de santé, personnel de surveillance), les dépenses de fonctionnement obligatoires versées par les collectivités territoriales ainsi que les dépenses des personnels relevant de leur responsabilité (accueil, entretien, restauration).
 
 <!-- p. 321 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 321 -->
 
 Faisant suite aux conclusions de cette enquête, une déclaration d’intention commune a été signée entre l’État et les fédérations de l’enseignement privé relevant du temps plein, se soldant par une hausse de la dotation des établissements à hauteur de +17 M€, comprenant une hausse prévisionnelle des effectifs de +1,5 %.
 
@@ -10914,7 +10619,6 @@ En PLF 2027, Le besoin est estimé à 42,47 M€ en AE et 42,17 M€ en CP, soit
 ##### Fonds social lycéen : 1 695 000 € en AE et en CP
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLF – PAP – Budget général / Budget annexe -->
 
 Le fonds social lycéen est destiné à répondre aux situations de difficulté que peuvent rencontrer les lycéens, en les aidant à faire face aux dépenses liées à leur scolarité et à leur vie scolaire.
 
@@ -10945,7 +10649,6 @@ Pour 2027, la dotation totale consacrée à la ligne « inclusion scolaire des �
 - « Transferts aux collectivités » pour les versements aux EPLEFPA
 
 <!-- p. 323 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 323 -->
 
 - « Transferts aux autres collectivités » pour les versements aux établissements d’enseignement agricole privé.
 
@@ -10982,7 +10685,6 @@ La part des crédits destinée au financement du suivi médical des élèves ver
 Cette part complète les crédits imputés en « transferts aux collectivités territoriales » versés aux établissements de l’enseignement agricole public (0,77 M€).
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,3 %)
 
@@ -11020,7 +10722,6 @@ Pour 2027, la dotation totale consacrée à la ligne « Coopération et échange
 ##### Dispositifs spécifiques de formation continue et partenariats professionnels : 590 000 € en AE et en CP
 
 <!-- p. 325 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 325 -->
 
 L’objectif de cette ligne est de promouvoir la formation professionnelle, en particulier par l’apprentissage et la formation professionnelle continue, la poursuite de la mise en place des dispositifs capacitaires, le développement des formations ouvertes et à distance, le développement de la validation des acquis de l’expérience.
 
@@ -11047,7 +10748,6 @@ Ces conventions contribuent également à la formation et à la sensibilisation 
 Cette ligne finance aussi le plan « enseigner à produire autrement » dont la mise en œuvre des plans locaux d’actions dans les 800 établissements agricoles publics et privés a démarré en 2022. Les crédits de cette ligne sont destinés également aux réseaux thématiques en appui aux exploitations agricoles et ateliers technologiques des établissements d’enseignement qui ont vocation à jouer un rôle majeur dans le plan
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLF – PAP – Budget général / Budget annexe -->
 
 « enseigner à produire autrement » par la diffusion de pratiques innovantes en particulier celles concernant la transition environnementale et climatique. Enfin, le MASA contribue à la lutte contre l’illettrisme avec la contribution de l’agence nationale de lutte contre l’illettrisme.
 
@@ -11074,7 +10774,6 @@ Une partie de ces crédits est imputée en « transferts aux autres collectivit�
 Les crédits, attribués selon les effectifs, sont mobilisés par les enseignants pour organiser sorties, ateliers ou rencontres culturelles. Le dispositif favorise un accès équitable des élèves à la culture et contribue à l’objectif de généralisation de l’éducation artistique et culturelle.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 327 -->
 
 Cette part complète les crédits imputés en « transferts aux collectivités territoriales » pour les autres dépenses de cette ligne (1,08 M€).
 
@@ -11110,7 +10809,6 @@ Les crédits relatifs à l’ingénierie des formations au niveau national ainsi
 Cette ligne budgétaire permet de financer le fonctionnement de l’inspection de l’enseignement agricole dans le cadre de ses missions d’inspection des établissements et des dispositifs d’enseignement et de formation, d’inspection des agents, pouvant revêtir, selon les cas, trois formes : le conseil, l’évaluation et le contrôle.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits de cette ligne permettent le financement de missions d’expertise et d’appui en faveur des différents échelons de l’administration réalisées par l’inspection de l’enseignement agricole. Cette ligne prend en charge essentiellement les frais de déplacement des inspecteurs dans le cadre de leurs missions, leurs formations et leurs équipements informatiques.
 
@@ -11145,7 +10843,6 @@ Après une phase pilote conduite auprès d’un panel d’établissements en 202
 ###### La modernisation de la chaîne d’outils (« gestion des moyens des établissements », dite GME) :
 
 <!-- p. 329 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 329 -->
 
 Ce projet permettra, à partir de l’offre de formation initiale scolaire ouverte dans chaque établissement (public et privé sous statut temps plein), de déterminer précisément les horaires d’enseignement nécessaires, et donc les besoins en dotation d’enseignants par discipline, et, in fine, d’éditer les fiches de service des enseignants, lesquelles déterminent leur rémunération. L’outil actuel est obsolescent, peu ergonomique et trop ancien pour permettre des optimisations dans la gestion des dotations, et donc des dépenses de personnel. Les crédits alloués à cette ligne sont aussi destinés au financement du maintien en condition opérationnelle ainsi qu’à la mise en sécurité des systèmes d’information.
 
@@ -11170,7 +10867,6 @@ Le versement des allocations est assuré par l’Agence de services et de paieme
 Cette sous-action intégrera les dépenses transférées depuis le programme 215 relatives aux frais de déplacement et d’ingénierie pour les formations organisées au niveau régional au bénéfice des agents de l’enseignement technique agricole. Ce transfert depuis le P215 concerne aussi les frais de déplacement des agents participant aux formations organisées au niveau national.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits relatifs à l’ingénierie des formations au niveau national ainsi que les autres coûts de formation (formateurs, matériels…) actuellement imputés sur la sous action moyen d’appui seront transférés en gestion sur la nouvelle sous-action 143-05-12.
 
@@ -11197,7 +10893,6 @@ Cette part complète les crédits de la ligne imputés en « dépenses de foncti
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS : 8 397 520 € en AE et en CP Systèmes d’information de l’enseignement agricole : 1 000 000 € en AE et en CP
 
 <!-- p. 331 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 331 -->
 
 Le dispositif national d’appui à l’enseignement agricole contribue au pilotage dans les domaines des systèmes d’information, il est porté par l’Institut national d’enseignement supérieur pour l’agriculture, l’alimentation et l’environnement (Institut Agro).
 

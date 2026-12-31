@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Engagements financiers de l’État
 
@@ -41,12 +40,10 @@ errata: []
 ###### 13,3 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 28
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 5 -->
 
 ### Synthèse
 
@@ -65,7 +62,6 @@ Le programme 168 – Majoration de rentes n’a été exécuté qu’à hauteur 
 Le programme 145 – Épargne a été nettement sous-exécuté en 2016 puisque 66 % des crédits du programme alloués en LFI ont été annulés, situation qui s’explique par le faible volume de primes versées lors de la clôture des PEL. Ce produit apparaît depuis plusieurs années comme un pur produit d’épargne. Les dépenses fiscales attachées au programme s’élèvent à 5,5 Md€ dont 1,8 Md€ au bénéfice de l’épargne salariale et 1,5 Md€ au bénéfice de l’assurance-vie.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le programme 114 – Appels en garanties de l’État a donné lieu à une exécution proche de la loi de finances initiale (122 M€ contre 125 M€ ouverts). La dépense budgétaire a principalement concerné, comme les années antérieures, les procédures de garanties liées au développement international des entreprises gérées, jusqu’au 31 décembre 2016, par la Coface et depuis par Bpifrance Assurance Export.
 
@@ -76,7 +72,6 @@ Par ailleurs, les déficits des procédures et les frais de gestion de la Coface
 Le programme 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque n’a pas donné lieu à l’engagement budgétaire de nouvelles aides au cours de l’année 2016, qui a vu la fin de l’instruction des demandes d’aides. In fine, 198 M€ de CP ont été versés par le budget de l’État à l’Agence des services de paiement, en charge de la gestion matérielle des aides.  L’Agence a versé 211 M€ aux bénéficiaires en 2016, en mobilisant également une partie de sa trésorerie disponible.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 7 -->
 
 <!-- tableau id=p007-t145 pages=7 -->
 |  |
@@ -100,7 +95,6 @@ En revanche, l’indicateur « nombre d’adjudications non couvertes » n’a p
 \3. s’agissant du programme 344 – Fonds de soutien, présenter au sein du rapport annuel de performances pour 2015 et du projet annuel de performances pour 2017 tous éléments de nature à porter une appréciation sur les résultats de l’action du fonds de soutien et sa capacité à éteindre les risques juridiques et financiers liés aux emprunts dits « sensibles ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La recommandation a été mise en œuvre. Le rapport annuel de performance 2015 et le projet annuel de performance 2017 indiquent la situation des engagements et de l’exécution de l’année 2015 ainsi que les prévisions d’exécution au titre de la gestion 2016 et 2017. Le rapport au Parlement prévu par l’article 32 de la loi n°2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires a par ailleurs été remis en octobre 2016.
 
@@ -109,7 +103,6 @@ La recommandation a été mise en œuvre. Le rapport annuel de performance 2015 
 La Cour ne formule pas de recommandation au titre de l’exercice 2016.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 9 -->
 
 ### Sommaire
 
@@ -132,7 +125,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 58 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 59
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -159,7 +151,6 @@ Le programme 338 – Augmentation de capital de la BEI n’a fait l’objet d’
 La présente note examine (1) les conditions de l’exécution de la dépense, (2) les grandes composantes de la dépense, (3) la qualité de la gestion, (4) et formule des recommandations.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 11 -->
 
 ## 1 L’EXÉCUTION DE LA DÉPENSE
 
@@ -176,7 +167,6 @@ La dépense du programme 114 Appels en garantie, doté de crédits évaluatifs, 
 Enfin, les versements de l’État au fonds de soutien aux collectivités ayant souscrit des emprunts à risque sont supérieurs de près de 100 M€ aux crédits ouverts en LFI du fait de reports importants de crédits budgétaires 2015.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t210 pages=12 -->
 - **Titre** : Tableau n° 1 : Exécution de la mission Engagements financiers de l’État
@@ -213,7 +203,6 @@ Le programme 117 – Charge de la dette et de la trésorerie de l’État a fait
 - à la persistance de taux d’intérêt à court terme négatifs : la LFI intégrait une hypothèse de relèvement progressif des taux – pour le taux à
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 13 -->
 
 3 mois, de -0,15 % fin 2015 à 0,25 % fin 2016. Or, en 2016, les taux des BTF ont poursuivi leur baisse en territoire négatif (taux à l’émission de -0,53 % en moyenne sur 2016 après -0,19 % en 2015), ce qui s’est traduit par un allègement de la charge des BTF de 1,2 Mds € par rapport à la LFI.
 
@@ -224,7 +213,6 @@ Le programme 168 –  Majoration de rentes a fait l’objet d’un report et d�
 Le programme 344 – Fonds de soutien a fait l’objet d’un rattachement de fonds de concours de 11,5 M€ au titre de la contribution annuelle de Dexia et de la SFIL au dispositif, d’une annulation d’AE de 55 M€ liée à la comptabilisation des rattachements des fonds de concours et de la trésorerie de l’Agence des services de paiement, gestionnaire du dispositif (cf. encadré infra), et d’une annulation de CP de 4 M€ non nécessaires aux paiements des aides en 2016.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t194 pages=14 -->
 - **Titre** : Tableau n° 2 : Mouvements de crédits en gestion (AE en M €)
@@ -244,7 +232,6 @@ Le programme 344 – Fonds de soutien a fait l’objet d’un rattachement de fo
 (1) DA 2 juin 2016 ; (2) DA 4 octobre 2016 ; (3) DA 2 décembre 2016
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 15 -->
 
 <!-- tableau id=p015-t194 pages=15 -->
 - **Titre** : Tableau n° 3 : Mouvements de crédits en gestion (CP en M €)
@@ -268,7 +255,6 @@ Le programme 344 – Fonds de soutien a fait l’objet d’un rattachement de fo
 Le programme 168 a fait l’objet d’une mesure de mise en réserve initiale à hauteur de 12 M€, puis d’un gel dès le mois d’octobre à hauteur de 139 M€ supplémentaires, correspondant à la totalité des crédits disponibles, puis, enfin, d’un dégel de 32 M€ en fin d’année qui ont été consommés.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 1.3 L’évolution de la dépense
 
@@ -295,7 +281,6 @@ Les dépenses liées aux appels en garantie de l’État suivent une trajectoire
 Le programme 168 - Majoration de rentes, dispositif en extinction, voit logiquement sa consommation diminuer. L’exécution 2016 ne peut toutefois pas être considérée comme représentative, compte tenu du décalage de la majeure partie de la dépense sur l’exercice 2017.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 17 -->
 
 <!-- tableau id=p017-t206 pages=17 -->
 - **Titre** : Tableau n° 5 : Évolution pluriannuelle de la mission à périmètre constant (M €)
@@ -334,7 +319,6 @@ L’exécution 2016 s’élève à 0,47 Md€ et est donc nettement inférieure 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 1.4 La soutenabilité à court et moyen terme
 
@@ -355,7 +339,6 @@ Les prévisions de charges de la dette et de trésorerie de l’État retenues e
 Les crédits du programme 117 sont évaluatifs. Les dépassements éventuels nécessitent une information des commissions des finances de l’Assemblée Nationale et du Sénat et une proposition d’ouverture de crédits dans le plus prochain projet de loi de finances (article 10 de la LOLF).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 19 -->
 
 ###### 1.4.2 Restes à payer, reports d’AE
 
@@ -380,7 +363,6 @@ a) Évolution des procédures de garanties publiques à l’export en faveur d�
 S’agissant des procédures de la Coface (jusqu’au 31 décembre 2016), qui concentrent l’essentiel des appels en garantie, le suivi des évolutions de l’encours est réalisé au moyen de comptes-rendus dédiés qui apprécient les risques couverts, notamment le risque pays et le risque associé aux contreparties privées. Différents seuils d’alerte conduisent à une saisine des ministres dès qu’un projet de nouvelle garantie est susceptible de provoquer le dépassement d’un seuil.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 À compter du 1er janvier 20161, un suivi est mis en place du cumul des engagements pris nets des tombées d’engagements : quand ce compteur atteint 35 Md€, une autorisation du Parlement sera sollicitée.
 
@@ -407,7 +389,6 @@ La dépense budgétaire principale du programme résulte du versement des primes
 [^1]: 1 Article 104 de la LFR pour 2015, qui consacre également le transfert du dispositif des garanties publiques de soutien à l’export à Bpifrance dans le courant de l’année 2016. 2 Le FESF est engagé dans le financement de trois programmes d’aides au Portugal, à l’Irlande et à la Grèce pour un montant total de 175 Mds€. Pour financer ces aides, le FESF a souscrit, en tant qu’emprunteur, un montant de 185 Md€ générant 37 Md€ d’intérêts à verser (dont 9 Md€ déjà versés). Ces emprunts du FESF sont garantis en principal et en intérêts par les États de la Zone Euro, dont 71 Md€ pour la France (dont 26 Md€ de sur-garanties si l’un des autres garants ne peut assumer sa quote-part). Le risque dépend de la capacité des trois pays (Portugal, Grèce, Irlande) à rembourser les sommes que le FESF leur a prêter. Les remboursements en principal commenceront en 2023, le risque de défaut de court terme ne porte que sur les intérêts. Ces risques sont considérés comme faible à moyen terme par le ministère.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 21 -->
 
 <!-- tableau id=p021-t293 pages=21 -->
 - **Titre** : Tableau n° 7 :  Prévision et exécution des CP du programme Épargne depuis 2010
@@ -431,7 +412,6 @@ Un retour à une situation de taux équivalente à celle qui prévalait avant la
 La dépense budgétaire est donc maîtrisée à court terme mais pourrait ré-augmenter à l’avenir, en fonction du comportement des épargnants, qui semble largement déterminé par la configuration des taux nominaux.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 1.5.4 Programme 344
 
@@ -442,7 +422,6 @@ Hormis quelques aides de faible montant qui feront peut-être l’objet d’un v
 Une partie des aides dites « dérogatoires » est versée au titre de prêts non encore désensibilisés, pour compenser pour partie les intérêts payés au-delà du taux d’usure. Toutefois, le montant global d’aide accordée ayant été prédéfini, il ne semble pas faire courir de risque de long terme. Une mobilisation accrue de crédits de paiement (allant d’un tiers à la moitié des CP mobilisés chaque année) d’ici la fin de la décennie est envisageable.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 23 -->
 
 ## 2 LES GRANDES COMPOSANTES DE LA DÉPENSE
 
@@ -470,7 +449,6 @@ Les garanties octroyées donnent lieu à une inscription en engagements hors bil
 [^3]: 3 Source : CGE 2016 (périmètre : dette garantie + garanties liées à des missions d’intérêt général + garanties de passif) 4 La dette garantie englobe les engagements de sociétés françaises, entreprises nationales, collectivités, établissements publics, organismes bancaires qui bénéficient de la garantie de l’État c’est-à-dire ceux pour lesquels l’État s’est engagé, dans l’hypothèse d’une éventuelle défaillance du débiteur véritable, à effectuer lui-même le règlement des intérêts ou le remboursement des échéances d’amortissements
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En tant que responsable du programme 114 – Appels en garantie de l’État, le directeur général du Trésor assure le recensement des garanties octroyées par l’État5.
 
@@ -485,7 +463,6 @@ Selon la version fournie par la direction générale du Trésor, les encours en 
 périodiques prévues au contrat. La garantie peut porter sur des emprunts ou autres engagements souscrits tant en France qu’à l’étranger. 5 L’article 11 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique dispose que « les ordonnateurs constatent les droits et les obligations, (…). Ils établissent les documents nécessaires à la tenue, par les comptables publics, des comptabilités dont la charge incombe à ces derniers ». La direction générale du Trésor n’assure toutefois pas nécessairement la gestion quotidienne de toutes les garanties. Les garanties en faveur de l’équipement, des transports, de l’aménagement du territoire, du tourisme, de la culture, de l’agriculture ou la pêche sont ainsi gérées directement les ministères compétents. 6 Cour des comptes, rapport sur la certification des comptes de l’État (exercice 2011), mai 2012.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 25 -->
 
 <!-- tableau id=p025-t194 pages=25 -->
 - **Titre** : Tableau n° 9 :  Principaux encours des garanties (capital et intérêts)
@@ -520,7 +497,6 @@ Parmi les évolutions notables, on remarque notamment :
 Du point de vue budgétaire, les dépenses concernent principalement les encours des procédures de garanties publiques à l’exportation gérées jusqu’au 31 décembre 2016 par la Coface, dont les encours sont les suivants :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t206 pages=26 -->
 - **Titre** : Tableau n° 10 : Évolution des encours des procédures publiques gérées par la Coface
@@ -549,7 +525,6 @@ Quatre actions rassemblent des dispositifs de garantie sur la base de leur final
 [^7]: 7 Notamment pour le désendettement des agriculteurs installés en Corse, les emprunts destinés à financer des compléments de primes à l’arrachage des vignes et les emprunts destinés à soutenir la filière bois à la suite de la tempête Klaus en 2009. 8 Notamment les prêts à l’accession sociale et les prêts à taux zéro (PTZ, NPTZ, PTZ+, éco prêt) gérés par le SGFAS, le fonds d’épargne (livrets règlementés) et le financement des régimes d’assurance chômage gérés par l’Unédic. 9 Notamment la garantie du financement de la LGV Sud Europe Atlantique, le régime de garanties à la construction navale, les garanties liées au secteur bancaire (Dexia et FRU) et au crédit immobilier de France ou encore aux passifs environnementaux (dépollution de terrains ayant appartenus à la SNPE).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 27 -->
 
 L’action n°5, « Autres garanties », regroupe les dispositifs (les plus nombreux) qui ne relèvent d’aucune des actions précédentes.
 
@@ -581,7 +556,6 @@ En 2016 toutefois, comme les années précédentes, l’action n° 4 développem
 [^10]: 10 Conformément à l’article 98 de la loi de finances rectificative n° 2010-1658 du 29 décembre 2010, l’État a accordé une garantie à SNPE dans le cadre de la cession de SME à Safran. Cette garantie couvre dans la limite d’un plafond de 216 M€ les risques environnementaux attachés aux sites transférés par SNPE, en parallèle d’une garantie similaire accordée par SNPE à Safran.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le versement budgétaire est décalé d’un an par rapport à l’exercice de la Coface. Le montant versé en 2016 depuis le programme 114 – Appels en garantie de l’État correspond aux résultats techniques constatés des différentes procédures en 2015 à la Coface (cf. annexes).
 
@@ -594,7 +568,6 @@ Le budget accordé à l’assurance prospection est ainsi passé de 271 M€ en 
 11 L’assurance-crédit consiste à couvrir les exportateurs contre le risque d’interruption de leur contrat, et les banques contre le risque de non remboursement des crédits à l’exportation octroyés à un acheteur étranger public ou privé. L’assurance-crédit couvre le risque de non-paiement d’une créance qu’une entreprise A (vendeur/fournisseur) détient sur une autre entreprise B (acheteur/client), dans le cadre d’une relation commerciale contractuelle. Si la créance n’est pas réglée à bonne date, l’entreprise assurée A est indemnisée du montant garanti. La Coface intervient alors pour recouvrer la créance non-réglée par négociation amiable ou procédures contentieuses auprès de l’entreprise B. 12 Les primes d’assurances payées par les entreprises et les récupérations obtenues par la Coface sont supérieures aux indemnisations versées. En 2015, la procédure a exceptionnellement été déficitaire pour la première fois depuis 20 ans, compte tenu de l’indemnisation importante de la DCNS liée au dossier naval défense sur la Russie (Mistral). 13 L’assurance-prospection permet d’offrir aux exportateurs de moins de 500 M€ de chiffre d’affaires, un relais de trésorerie et une assurance contre l’échec de leurs actions de prospection à l’étranger. 14 Budgets totaux garantis dans le cadre de l’assurance prospection :  56 M€ en 2013, 31 M€ en 2015 et 26 M€ en 2016.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 29 -->
 
 <!-- tableau id=p029-t206 pages=29 -->
 - **Titre** : Tableau n° 12 : Exécution de l’action n° 4 du programme 114 sur la période 2011-2016
@@ -627,7 +600,6 @@ L’État prélève trois recettes non fiscales sur les procédures de garanties
 Le montant de ce prélèvement a fortement évolué dans les différents textes budgétaires adoptés en 2016 pour finalement s’établir à 2,4 Md€, soit le plus fort prélèvement depuis 2008.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t206 pages=30 -->
 - **Titre** : Tableau n° 13 :  Évolution du prélèvement sur la Coface et du solde de trésorerie de la Coface dans les textes budgétaires
@@ -649,7 +621,6 @@ Or, bien que le montant du prélèvement sur la Coface en 2016 ait été porté 
 Dans sa réponse à la Cour, le ministère indique que l’augmentation de la recette non fiscale de 1,9 Md€ à 2,4 Md€ en LFR pour 2016 résultait d’une récupération supplémentaire de la Coface, sur un dossier précédemment indemnisé, qui n’avait pas été jugée suffisamment probable pour être retenue lors de l’élaboration du PLF 2017. Dès lors il n’y aurait pas eu lieu de détériorer le solde de trésorerie de la Coface devant être reversé à l’Etat puisque cet accroissement de prélèvement de l’Etat n’était que la contrepartie d’un accroissement du solde bénéficiaire de l’assurance-crédit en 2016. Le ministère indique que cette récupération de 400 M€ a bien eu lieu lors des derniers jours de l’année 2016.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 31 -->
 
 Toutefois il indique que des révisions tardives de la prévision des recettes attendues par la Coface, notamment des primes d’assurance inférieures à ce qui était attendu, ont conduit à réduire le résultat technique de l’assurance-crédit fin d’année.
 
@@ -676,7 +647,6 @@ Bien que la loi de finances rectificative pour 2016 autorisait un prélèvement 
 Cette ponction supplémentaire a donc contribué à améliorer le déficit du budget général en 2016 et, toutes choses égales par ailleurs, dégradera celui de 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Le transfert des garanties publiques de Coface à Bpifrance Assurance Export
 
@@ -699,7 +669,6 @@ La loi de finances initiale pour 2017 présente également la particularité de 
 Aucune dotation au titre des opérations réalisées par Bpifrance Assurance Export en 2017 n’est inscrite dès lors que la compensation a lieu en N+1.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 33 -->
 
 Le résultat technique 2016 des procédures déficitaires s’élève à
 
@@ -718,7 +687,6 @@ En 2016, la charge de la dette et de la trésorerie de l’État s’est élevé
 [^15]: 15 Après opérations de swap, la charge globale de la dette et de la trésorerie de l’État s’est élevée à 42,0 Md€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le résultat des opérations de trésorerie est légèrement dégradé par rapport aux prévisions de la LFI (- 1 036 M€ au lieu de -920 M€), en raison de conditions de placement encore moins favorables que prévu, le scénario de LFI reposant sur une légère remontée des taux courts qui n’a pas eu lieu. Cette charge de trésorerie est néanmoins à mettre en regard des recettes d’intérêt enregistrées sur les BTF. La rémunération des fonds non consommables des programmes d’investissements d’avenir a représenté une charge de 754 M€, stable par rapport à l’année 2015, au cours de laquelle cette charge a atteint son plein effet.
 
@@ -738,7 +706,6 @@ Le résultat des opérations de trésorerie est légèrement dégradé par rappo
 La charge de la dette a fait l’objet d’une révision à la baisse en loi de finances rectificative à hauteur de 3,005 Md€. Les opérations de gestion de la dette et de la trésorerie sont examinées dans la note d’analyse de l’exécution budgétaire du compte de commerce 903 - Gestion de la dette et trésorerie de l’État.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 35 -->
 
 #### 2.3 Programme 145 – Épargne
 
@@ -767,7 +734,6 @@ Ainsi, le programme 145 – Épargne et sa performance doivent être appréciés
 La dépense budgétaire du programme 145 poursuit sa diminution rapide engagée en 2010. L’exécution s’établit comme suit (AE=CP) :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t194 pages=36 -->
 - **Titre** : Tableau n° 17 :  Exécution du programme 145
@@ -798,7 +764,6 @@ b) Instruments de financement du logement
 La dépense au titre de l’action n°2 « Instruments de financement du logement » finance des bonifications d’intérêts et des commissions de gestion de prêts à l’accession à la propriété accordés aux personnes physiques dans le cadre de dispositifs aujourd’hui fermés et en extinction, ainsi que des frais de gestion et de contrôle des prêts conventionnés. La dépense est logiquement en diminution, s’établissant à 1,7 M€ pour l’année 2016.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 37 -->
 
 <!-- tableau id=p037-t245 pages=37 -->
 - **Titre** : Tableau n° 18 : Exécution de l’action n° 02 du programme 145 – Épargne, par titre
@@ -822,7 +787,6 @@ Les principaux produits bénéficiant des dépenses fiscales portées par le pro
 [^16]: 16 Les principales dépenses fiscales en faveur de l’épargne sont présentées en annexe n°8. 17 D’après données Banque de France, Épargne des ménages 3ème et 4ème trimestres 2016
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : Évolution de la dépense fiscale en faveur de l’épargne (Md€)
 
@@ -871,7 +835,6 @@ La participation de l’État aux majorations légales de rentes est née lors d
 Les organismes débirentiers versent la rente et les majorations légales. L’État rembourse les majorations légales, pour la part qui lui incombe, l’année suivante, au vu des versements effectivement réalisés.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 39 -->
 
 La baisse de l’inflation et la prise en compte par les organismes débirentiers, dès la conclusion du contrat, de modalités de revalorisation ont conduit à la fermeture du dispositif des majorations légales pour les contrats souscrits depuis 1987 et au gel de la revalorisation depuis 1994.
 
@@ -902,7 +865,6 @@ Alors que la Cour relevait régulièrement les années précédentes que le paie
 La direction du budget, dans sa réponse à la Cour, indique qu’il s’agit-là d’une priorisation des dépenses de l’Etat qui ne dérogerait pas au règles budgétaires fixées en loi organique et que, même si les sommes en causes ont été versées début 2017 au compagnies d’assurance, celles-ci les ont intégrés dans leurs comptes pour l’année 2016, ce qui serait sans conséquence pour elles.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La Cour maintient cependant que dès lors que la loi prévoit un versement au premier semestre de l’année concernée et que les dossiers étaient prêts à être mis en paiement, ceux-ci auraient dû être effectués lors de l’exercice 2016. Le fait que ce report soit sans impact sur les comptes des bénéficiaires des paiements est sans incidence sur ce point.
 
@@ -923,7 +885,6 @@ Selon le ministère, cette provision s’élève, sur la base des prévisions r�
 Le provisionnement a fortement évolué ces dernières années d’une part en raison de l’évolution annuelle de l’indice (OATi€), mais également du fait de l’évolution du nombre de crédirentiers, ce qui peut paraître surprenant pour un dispositif fermé et en extinction.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 41 -->
 
 <!-- tableau id=p041-t245 pages=41 -->
 - **Titre** : Tableau n° 20 :  Provision pour majoration de rentes inscrite au compte général de l’État
@@ -968,7 +929,6 @@ Source : DG Trésor
 [^100]: 100 000
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Cette forte progression des effectifs ne s’est cependant pas traduite par des dépenses budgétaires supplémentaires.
 
@@ -985,7 +945,6 @@ Sur la base d’un plafond d’aides de 2,752 Md€ proposé par le SPDSER, 578 
 [^18]: 18 Sur 1 233 collectivités ayant contracté des emprunts toxiques
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 43 -->
 
 <!-- tableau id=p043-t194 pages=43 -->
 |  | Nombre de prêts concernés | Nombre de collectivités concernées | Encours restant dû en M€ | Montant des IRA en M€ | Montant de l’aide proposée en M€ |
@@ -1010,7 +969,6 @@ Sur la base d’un plafond d’aides de 2,752 Md€ proposé par le SPDSER, 578 
 [^19]: 19 Source : DGCL, rapport au parlement d’octobre 2015.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le fonds de soutien était initialement financé à 60 % par le secteur bancaire à travers deux mécanismes, le reliquat étant financé par des crédits budgétaires.
 
@@ -1025,7 +983,6 @@ Si cette taxe est, dans ses objectifs, reliée au fonds de soutien, il s’agit 
 Les dépenses du programme sont principalement des dépenses d’intervention et marginalement de fonctionnement. L’exécution budgétaire du programme 344 depuis sa création se présente comme suit :
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 45 -->
 
 <!-- tableau id=p045-t206 pages=45 -->
 - **Titre** : Tableau n° 21 : Crédits disponibles et exécution budgétaire du fonds de 2014 à 2016 (M€)
@@ -1075,7 +1032,6 @@ La consommation « atypique » de -43,473 M€ constatée en 2016 résulte de pl
 - de 43,515 M€ d’AE désengagées en 2016 (sur les 3 Md€ engagés fin 2015), qui correspondent au reliquat de trésorerie de l’ASP du même montant, issu du premier fonds (ces AE ouvertes et engagées sur le budget de l’État n’avaient donc pas vocation à donner lieu à l’ouverture de CP ultérieurement) ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - de 11,5 M€ d’AE désengagées en 2016 (sur les 3 Md€ engagés fin 2015, qui correspondent au montant des fonds de concours rattachés en 2016 (en AE=CP) en provenance de Dexia et de la SFIL.
 
@@ -1106,7 +1062,6 @@ Les dépenses de fonctionnement se sont élevés à 0,16 M€ versés à l’ASP
 Les crédits versés à l’ASP pour le paiement des aides aux collectivités ont représenté 197,56 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 47 -->
 
 ###### 2.5.3 La gestion du fonds par l’Agence des services de paiements
 
@@ -1129,7 +1084,6 @@ Les demandes de mise en paiement adressées par les bénéficiaires des aides à
 Au final, l’ASP a versé 211 M€ d’aides en 2016 et disposait de 12 M€ de solde de trésorerie en fin d’année.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t194 pages=48 -->
 - **Titre** : Tableau n° 22 :  Encaissements et décaissements par l’ASP
@@ -1166,7 +1120,6 @@ La troisième commune ayant agi au contentieux, Mantes la Jolie, a contesté la 
 Le troisième jugement est devenu définitif le 20 février 2016 après que l’État a renoncé à faire appel. Selon le ministère il devrait générer une aide de 9,4 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49 -->
 
 b) Des aides supplémentaires marginales
 
@@ -1189,7 +1142,6 @@ d) Le règlement définitif anticipé d’aides de très faibles montants
 De tels règlements évalués à 10 M€ pourraient être effectués dès 2017, dès lors que ces aides ne justifient pas la complexité d’un échelonnement des versements ni le paiement de frais de gestion jusqu’en 2028.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ## 3 LA QUALITE DE LA GESTION
 
@@ -1216,7 +1168,6 @@ Par ailleurs, les déficits des procédures 2016 et les frais de gestion des pro
 [^20]: 20 La loi de finances initiale pour 2016 avait arrêté le niveau du prélèvement à 1,65 Md€.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 51 -->
 
 ###### 3.1.2 Programme 145 – Épargne
 
@@ -1248,7 +1199,6 @@ a) La date de mise en paiement
 Comme les années précédentes, le remboursement (partiel) des majorations de rente aux organismes débirentiers a eu lieu en décembre, contrevenant aux dispositions réglementaires relatives à ce dispositif, qui disposent que le versement doit être opéré avant le 30 juin de l’année.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 b) Le montant mis en paiement
 
@@ -1271,7 +1221,6 @@ S’agissant de la garantie de change, le nombre d’entreprises bénéficiaires
 Enfin s’agissant de la garantie exportateur, les résultats 2016 traduisent une légère augmentation du risque pris par l’État s’agissant des cautions, tant en montant qu’en nombre d’entreprises. S’agissant de la procédure de préfinancement les résultats sont relativement stables par rapport à 2015.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 53 -->
 
 ###### 3.2.2 Programme 117 – Charge de la dette et trésorerie de l’État
 
@@ -1294,7 +1243,6 @@ b) Gestion de la trésorerie
 La démarche de performance de la gestion de la trésorerie est appréciée au regard de deux objectifs mesurés à l’aide de trois indicateurs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 L’objectif « optimiser la gestion de trésorerie en fonction des conditions de marché » est mesuré au moyen de deux indicateurs :
 
@@ -1317,7 +1265,6 @@ L’objectif « d’obtenir un niveau de contrôle des risques de qualité const
 Le programme 145 vise deux objectifs de politique publique : « favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne » d’une part et « encourager le développement de l’épargne individuelle à long terme afin de contribuer au financement de l’économie ». Les quatre indicateurs du programme mesurent tous des résultats finaux de la politique publique menée, et non l’impact direct des politiques publiques. À cet égard, ils donnent des informations utiles sur la situation de l’épargne en France, mais ne reflètent pas la seule performance du responsable du programme.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 55 -->
 
 Le premier objectif « favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne » est mis en œuvre au travers des dépenses budgétaires en primes PEL et CEL désormais négligeables en volume dans la politique de l’épargne et au travers des dépenses fiscales liées aux livrets réglementés. Son atteinte est mesurée par trois indicateurs qui appellent les commentaires suivants :
 
@@ -1328,7 +1275,6 @@ Le premier objectif « favoriser l’investissement dans le logement en préserv
 [^21]: 21 La réforme intervenue par l’arrêté du 10 novembre 2016 modifie le calcul du taux de livret A à partir d’août 2017. Les indices actuellement utilisés dans la formule pour les taux monétaires et l’inflation seront désormais lissés sur 6 mois. En outre, la majoration de 0,25 pt de pourcentage par rapport à l’inflation pourra être suspendue lorsque l’écart entre l’inflation et les taux monétaires sera supérieur ou égal à 0,25 pt de pourcentage.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 - le rapport entre le prélèvement effectué par l’État sur le fonds d’épargne et l’encours de livrets réglementés garantis par l’État. Ce rapport s’établit à 19 pb en 2016, à un niveau proche de celui de 2013.
 
@@ -1353,14 +1299,12 @@ Le programme 344 comportait deux objectifs dans le projet annuel de performance 
 [^22]: 22 Données provisoires pour les résultats 2016 des trois indicateurs
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 57 -->
 
 Cet objectif a été supprimé dans le PAP 2017. Le ministère estime que le résultat constaté fin 2016 constitue la performance « finale » qui n’évoluera plus des lors que l’instruction des dossiers est achevée.
 
 - « Assurer un versement efficient des aides (…) », assorti d’un indicateur « part (en nombre) des rejets de virement » La prévision est de 0 au PAP 2017. Le résultat est conforme à la prévision.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ## 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1383,7 +1327,6 @@ L’indicateur « nombre d’adjudications non couvertes » n’a pas été supp
 La recommandation a été mise en œuvre. Le rapport annuel de performance 2015 et le projet annuel de performance 2017 indique la situation des engagements et de l’exécution de l’année 2015 ainsi que les prévisions d’exécution au titre de la gestion 2017. Le rapport au Parlement prévu par l’article 32 de la loi n°2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires a par ailleurs été remis en octobre 2016.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 59 -->
 
 #### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016
 
@@ -1456,7 +1399,6 @@ COUR DES COMPTES
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 63 -->
 
 <!-- tableau id=p063-t211 pages=63 -->
 - **Titre** : Tableau n° 26 : Résultat technique des procédures gérées par la Coface
@@ -1502,7 +1444,6 @@ COUR DES COMPTES
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t216 pages=64 -->
 - **Titre** : Annexe n° 3 : Programme 114 : principaux indicateurs liés à la garantie de taux d’intérêt
@@ -1529,7 +1470,6 @@ COUR DES COMPTES
 * hors commission de courtage, y compris rémunération de la CFDI Source : Direction générale du Trésor
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 65 -->
 
 <!-- tableau id=p065-t233 pages=65 -->
 - **Titre** : Annexe n° 4 : Programme 114 – Indicateurs de performance
@@ -1560,7 +1500,6 @@ COUR DES COMPTES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t216 pages=66 -->
 - **Titre** : Annexe n° 5 :  Compte de commerce « Commerce extérieur » en LFI 2017
@@ -1638,7 +1577,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT
 *n.s. (non significatif) : l’indicateur n’est pas significatif lorsque le nombre de journées où une cible a pu être définie est trop faible.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 69 -->
 
 <!-- tableau id=p069-t216 pages=69 -->
 - **Titre** : Annexe n° 7 : Programme 145 - indicateurs de performance
@@ -1658,7 +1596,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT
 (*) L’indicateur avait été modifié il y a trois ans car les données Banque de France permettent de retracer plus finement les investissements non financiers des assureurs. Cependant, Le défaut lié au choix de cette source, est le délai de disponibilité : les données « en réalisé » pour le RAP sont disponibles vers la fin septembre. (1) : d’après PAP 2017
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Annexe n° 8 : Programme 145 - Principaux indicateurs relatifs à la gestion du secteur aidé
 
@@ -1700,7 +1637,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 71 -->
 
 ###### Annexe n° 9 : Principaux indicateurs liés au programme
 
@@ -1741,7 +1677,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t211 pages=72 -->
 - **Titre** : Tableau n° 32 :  Types d’aides obtenus et versements au 31/12/2016
@@ -1759,7 +1694,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT
 [^23]: 23 Somme des flux actualisée au taux zéro.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 73 -->
 
 ###### Annexe n° 10 : Objectifs et indicateurs de performance du programme 114 Appels en garanties
 
@@ -1780,7 +1714,6 @@ L’indicateur « position nette réévaluée » (PNR) permet de s’assurer du 
 L’indicateur « nombre d’entreprises bénéficiant d’une garantie de change » a pour but de refléter l’attrait de ce produit pour les exportateurs. Cet indicateur traduit l’objectif de réponse à la demande des entreprises en matière de couverture de change pour leurs opérations d’exportation. Il convient toutefois de noter que l’attractivité de la garantie de change dépend directement de l’évolution du cours des principales devises. Le nombre de petites et moyennes entreprises ayant eu recours à l’assurance change est également indiqué car celles-ci constituent une cible privilégiée de ce produit.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 c) Assurance prospection
 
@@ -1797,7 +1730,6 @@ La gestion de la garantie du risque exportateur doit éviter deux écueils.
 Le premier est d’octroyer des garanties essentiellement aux entreprises considérées comme des « bons risques ». En effet, la délivrance par la Coface de garanties publiques (incluant la garantie du risque exportateur) doit respecter le principe de subsidiarité. Les entreprises les mieux notées trouvant généralement des garanties sur le marché privé, l’État n’a pas vocation à intervenir pour soutenir en priorité ce type d’exportateurs.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 75 -->
 
 Le second est de concentrer l’intervention publique sur les entreprises les plus risquées, ce qui aurait pour conséquence de faire prendre un risque budgétaire excessif à l’État.
 

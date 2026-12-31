@@ -41,7 +41,6 @@ errata:
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Médias, Livre et industries culturelles
 
@@ -80,7 +79,6 @@ AE CP
 0,71
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 3 -->
 
 ##### Les dépenses de la mission par nature (en % des CP) :
 
@@ -129,7 +127,6 @@ Plafond d’emplois des opérateurs Emplois des opérateurs exécutés
 [^2]: 2 975
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -152,7 +149,6 @@ L’exercice 2015 a connu de nombreux événements de gestion (décrets d’avan
 La soutenabilité de la Mission Médias, livre et industries culturelle n’est pas en cause pour l’exercice 2015.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
 |  |
@@ -174,7 +170,6 @@ Recommandation n° 1 : rapatrier les crédits dédiés au soutien du transport p
 Recommandation n° 2 : poursuivre la diminution du report de charges des aides à la presse.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -201,7 +196,6 @@ Recommandation n° 2 : poursuivre la diminution du report de charges des aides �
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 7 -->
 
 ## Introduction
 
@@ -218,7 +212,6 @@ Sur le plan stratégique, l’année 2015 aura été notamment marquée par la c
 [^1]: 1 Ce contrat et les nouvelles relations financières entre l’État et l’Agence France Presse ont été prévues par le décret n° 2015-721 du 23 juin 2015 modifiant le décret n° 57-281 du 9 mars 1957 pris pour l’application de la loi n° 57-32 du 10 janvier 1957 portant statut de l’Agence France-Presse.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -252,7 +245,6 @@ Cette diminution des crédits fait suite à trois exercices en baisse. Ces créd
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 9 -->
 
 <!-- tableau id=p009-t212 pages=9 -->
 - **Titre** : Tableau n° 2 : programmation et exécution des crédits en 2015 – Crédits de paiement en millions d'euros
@@ -283,7 +275,6 @@ En 2015, 96,6 % des AE et 97, 6 % des CP prévues en LFI ont été consommés, e
 Par programme, le taux d’exécution est toujours supérieur à 96 % des crédits de paiement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### 1.2 La programmation des crédits
 
@@ -304,7 +295,6 @@ La budgétisation d’une partie importante des dépenses de la mission Médias,
 [^2]: 2 La compagnie internationale de radio et de télévision (CIRT), qui était rattachée au programme 115 fera dorénavant l’objet d’une action 4 du programme 334. En 2015, « aucune ressource publique n’a été attribuée à la CIRT en 2015, en raison de recettes exceptionnelles issues de la vente de ses parts dans la société Régie 3. » 3 Ce maintien est expliqué par la DGMIC et la direction du budget par la nécessité de regrouper tous les crédits liés au service public postal.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 11 -->
 
 S’agissant du programme 180 – Aides à la presse, la signature du contrat d’objectifs et de moyens avec l’Agence France Presse a eu deux conséquences sur la budgétisation.
 
@@ -321,7 +311,6 @@ Une forte proportion de l’enveloppe budgétaire du programme est mobilisée po
 [^4]: 4 En 2016, le contrat d’objectifs et de moyens prévoit que la dotation augmente encore de 0,8 M€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Bibliothèque nationale de France (BnF), ce qui constitue environ 95 % des recettes de l’établissement. Au budget primitif 2015 de la BnF, 75 % des crédits de fonctionnement sont consacrés à la masse salariale, ce qui accroît encore cette rigidité.
 
@@ -336,7 +325,6 @@ S’agissant du programme 313, l’action 1 « France Télévisions » étant un
 Ainsi, le montant de crédits à attribuer à France Télévisions est déterminé dans le cadre des discussions budgétaires, sur le fondement de ses besoins de financement en rapport avec les objectifs qui lui sont fixés. Un montant global de crédits nécessaires au financement du secteur est ainsi déterminé, dont il découle, après prise en compte du disponible net attendu du compte de concours financiers retraçant les recettes de la contribution à l’audiovisuel public, un montant additionnel de crédits budgétaires, nécessaires pour compléter le financement de France Télévisions. Ce dispositif est en voie d’évolution puisque les crédits budgétaires consacrés à France Télévisions, appelés à disparaître en 2017, ont été supprimés dès 2016 par un amendement gouvernemental au projet de loi de finances.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 13 -->
 
 Les crédits de l’action 1 du programme 313 inscrits en LFI s’élèvent à 160,4 M€ (AE/CP). Ils complètent la dotation versée via le programme 841 - France Télévisions de la mission Avances à l’audiovisuel public, portant ainsi le montant global de la dotation attribuée à France Télévisions en LFI 2015 à 2 481 M€. Ils sont déterminés en fonction du montant de crédits attribués à France Télévisions sur les recettes de la contribution à l’audiovisuel public (CAP), eux-mêmes déterminés en fonction des montants alloués aux autres organismes de l’audiovisuel public.
 
@@ -353,7 +341,6 @@ Des échéanciers d’AE et de CP sont établis chaque année et présentés au 
 Cette présentation n’appelle pas de remarques particulières.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### 1.2.3 La soutenabilité de la programmation vue par le CBCM
 
@@ -366,7 +353,6 @@ Les abonnements de l’État à l’AFP apparaissent en effet comme des dépense
 Enfin, le CBCM signale le risque que représente l’engagement pris par l’État dans l’accord du 5 octobre 2012 de se porter garant en trésorerie pour la restructuration de Presstalis (57,2 M€), au cas où celle-ci ne pourrait pas être mobilisée par d’autres moyens avant mars 2014. Sur ce point la DGMIC fait observer que « le gouvernement considère que l’État est délié de cette clause de l’accord-cadre, puisque les autres parties n’ont pas respecté l’ensemble des stipulations dans les délais prescrits. »
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 15 -->
 
 ### 1.3 La gestion infra-annuelle des crédits
 
@@ -386,7 +372,6 @@ Enfin, le CBCM signale le risque que représente l’engagement pris par l’Ét
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t212 pages=16 -->
 - **Titre** : Tableau n° 4 : réserve de précaution en crédits de paiement (en euros)
@@ -408,7 +393,6 @@ S’agissant du programme 180, l’application d’une réserve de précaution d
 Cette levée de la réserve de précaution a permis d’augmenter l’aide aux quotidiens nationaux d’information politique et générale à faibles 5 La faible proportion de crédits mis en réserve sur le programme 334 s’explique par le taux réduit de réserve appliqué à la part de titre 2 de la subvention pour charges de service public de la Bibliothèque nationale de France.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 17 -->
 
 ressources publicitaires (QFRP) conformément aux dispositions du décret du 6 novembre 2015 qui étend ce dispositif à toutes les périodicités de publication. La dotation ajustée de cette aide a ainsi été portée en 2015 à 11,905 M€ en AE et CP (pour une LFI de 8,655 M€).
 
@@ -429,7 +413,6 @@ Comme l’année précédente, l’essentiel de ces crédits a bénéficié au p
 [^6]: 6 Décret d’avance du 9 avril 2015, décret d’annulation du 9 juin 2015, décrets d’avance du 23 octobre 2015 et du 27 novembre 2015.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les reports ne peuvent constituer un mode habituel de gestion, d’autant que leur montant continue à augmenter entre 2015 et 2016. On peut s’interroger sur la date tardive de la tenue du dernier comité d’orientation relatif aux aides à la modernisation, qui empêche d’engager à temps les crédits et qui est notamment dû au dégel tardif des crédits. Un calendrier prévisionnel de ces commissions, adapté au cycle budgétaire, devrait permettre de réduire les reports au strict nécessaire et d’engager les crédits en temps voulu.
 
@@ -444,7 +427,6 @@ Deux décrets de transfert de crédits sont intervenus sur le programme 180 « P
 Par ailleurs, un rétablissement de crédits a été effectué par titre de perception, pour un montant de 0,5 M€ (correspondant au reliquat de l’aide exceptionnelle aux diffuseurs de presse mise en place en 2013 et dont la gestion avait été déléguée à l’Agence de services et de paiements.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 19 -->
 
 ##### 1.3.4 Les opérations de fin de gestion et les décrets d’avance
 
@@ -459,7 +441,6 @@ Le décret d’avance du 23 octobre 2015 a annulé 1, 2 M€ en AE et en CP sur 
 Le décret d’avance du 27 novembre 2015 a annulé 1,1 M€ en AE et en CP sur le programme 334, Livre et industries culturelles. Ces crédits étaient présentés comme gageant une partie des ouvertures opérées sur la mission Culture. Comme l’année dernière, le ministère de la Culture pratique ainsi une « fongibilité » entre les deux missions qui relèvent de sa responsabilité. Les crédits annulés relevaient du reliquat non consommé du programme 334.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 # 2 Les grandes composantes de la dépense
 
@@ -486,7 +467,6 @@ En LFI 2015, le montant des dépenses d’intervention avait baissé par rapport
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 21 -->
 
 Pour le programme 180 – Presse, en ne considérant que les aides à la presse, on observe une baisse des dépenses de guichet qui passent de 111,1 M€ en 2014 à 101,9 M€ en 2015, avec un léger dépassement des prévisions en 2015 (2,3 M€) dû au redéploiement de crédits (4 M€) occasionné par l’extension aux publications de toute périodicité des aides aux quotidiens d’information politique et générale à faibles ressources publicitaires.
 
@@ -497,7 +477,6 @@ Pour le programme 334 – Livre et industries culturelles, l’exécution des d�
 Pour le programme 313 – Contribution à l’audiovisuel et à la diversité radiophonique, l’exécution correspond à la prévision budgétaire. Les dépenses d’intervention de ce programme doivent être considérées en regard du programme correspondant du compte de concours financier Avances à l’audiovisuel public, le programme 841 – France Télévisions.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t200 pages=22 -->
 - **Titre** : Tableau n° 6 : Dotation de France Télévisions (en M€)
@@ -524,7 +503,6 @@ Cette opération fait l’objet d’un financement interministériel. Sur un co�
 [^7]: 7 Ce coût intègre le coût des études pour la restauration des façades (0,5 M€) financé sur le programme 175 Patrimoines hors convention de mandat.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 23 -->
 
 L’opération a pris du retard, ce qui a un coût. Le ministère de la culture avait précisé en 2014 sur ce point : « Il est à noter qu'un neuvième avenant est en cours de préparation, qui viendra actualiser l'échéancier suite à l'APD de la phase 2 de l'opération de réaménagement du site, compte tenu des retards pris dans l'exécution des travaux de la phase 1 en raison de la présence d'amiante et de plomb dans le bâtiment,  et de la nécessité de rehausser le budget de 14,2 M€. Ce surcoût, qui correspond en très large partie à la réévaluation et à l'actualisation des prix (8,87 M€), est désormais incontournable et devra être intégré dans le prochain budget triennal 2017-2019, en accord avec la direction du budget. » L’actualisation a finalement été de 15,1 M€, dont il faut ôter 0,5 M€ hors convention de mandat, soit 0,4 M€ supplémentaires par rapport à la prévision de dépassement.
 
@@ -546,7 +524,6 @@ L’échéancier actualisé de l’opération est maintenant le suivant.
 Au chantier du quadrilatère Richelieu devrait s’ajouter celui de la modernisation de la Bibliothèque publique d’information. 10 M€ d’AE ont ainsi été ouvertes au titre de la LFI 2015 et 3 M€ de CP sont prévus sur la période 2016-2017 (1 M€ en 2016 et 2 M€ en 2017). Les CP ouverts en 2016 sont destinés au financement des études préalables au lancement des travaux réalisés par l’OPPIC.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### 2.5 Le financement des opérateurs
 
@@ -579,7 +556,6 @@ Les subventions pour charges de service public, après plusieurs exercices de di
 S’agissant des emplois, compte tenu de sa taille, c’est la BnF qui porte l’essentiel des efforts de la mission. Entre 2013 et 2014, 29 ETPT devaient être supprimés. En 2015, 18 ETPT ont disparu pour un plafond d’emploi fixé à 2 267 ETPT. En 2016, 18 ETPT sont à nouveau supprimés.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 25 -->
 
 ### 2.6 Les dépenses fiscales
 
@@ -604,12 +580,10 @@ Pour 2016, l’évaluation de ces deux nouvelles dépenses fiscales n’est pas 
 Au programme 334 est rattaché le crédit d’impôt en faveur de la production phonographique. Ce dispositif a été prorogé jusqu’au 31 décembre 2018. Le dispositif a été renforcé à partir de 2014. Son coût augmente. Il était de 8,1 M€ en 2013, de 8,9 M€ en 2014, est prévu à 11 M€ pour 2016 et à 13 M€ en 2018. L’intérêt des entreprises est manifeste, à mesure peut-être que se fragilise le secteur. Démonstration devra être faite en 2018 que ce crédit d’impôt a participé à l’évolution du secteur et non à son maintien artificiel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Une dépense fiscale concerne enfin le programme 313 - Contribution à l’audiovisuel et à la diversité radiophonique pour un montant inférieur à 500 000 € : l’application d’une assiette réduite pour le calcul de la taxe sur la publicité diffusée par les chaînes de télévision, pour les éditeurs de services de télévision dont l’audience quotidienne réalisée en dehors de la France métropolitaine est supérieure à 90 % de leur audience totale.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 27 -->
 
 # 3 Régularité, soutenabilité et performance budgétaires
 
@@ -640,7 +614,6 @@ Les restes à payer du programme 180 sont liés notamment au rythme de décaisse
 La limitation des restes à payer passe également, comme cela a été écrit au chapitre consacré aux reports, par une amélioration du calendrier du conseil d’orientation du fonds stratégique pour le développement de la presse, trop tardif du fait notamment des dates des dégels de fin d’année.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Recommandation numéro°2 : poursuivre la diminution du report de charges des aides à la presse.
 
@@ -657,7 +630,6 @@ Les indicateurs jugés les plus représentatifs de la mission sont au nombre de 
 Sans revenir sur les indicateurs eux-mêmes, sur la manière dont ils sont construits, sur leur stabilité, sur leur mise en résonance avec les indicateurs des contrats d’objectifs ou de performance des opérateurs, l’impression dominante est que le dispositif de performance dresse davantage le tableau de l’environnement dans lequel évoluent les politiques publiques concernées plutôt qu’il ne fournit un outil de pilotage de ces politiques.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION MEDIAS , LIVRES ET INDUSTRIES CULTURELLES 29 -->
 
 # 4 Les recommandations de la Cour
 

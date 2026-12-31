@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Défense et sécurité nationale
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### DÉFENSE ET SÉCURITÉ NATIONALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense et sécurité nationale DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -128,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Directeur général de la sécurité civile et de la gestion des crises
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -155,7 +151,6 @@ La protection permet à l’État d’assurer la sécurité des citoyens, de la 
 1Ces missions sont « Défense », « Sécurité » « Action extérieure de l’État », « Aide publique au développement », « Administration générale et territoriale de l’État », « Anciens combattants, mémoire et liens avec la Nation », « Écologie, développement et aménagement durables », « Gestion des finances publiques et des Ressources humaines », « Recherche et enseignement supérieur », « Santé », « Sécurité civile » et « Direction de l’action du gouvernement ». Elles sont concernées à des degrés divers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les citoyens attendent de l’État qu’il soit en mesure de comprendre les évolutions internationales, de préparer et d’orienter les moyens de la défense et de la sécurité intérieure et, autant que nécessaire, d’aider la société française à s’y adapter. C’est ce que permet de faire la fonction connaissance et anticipation, qui a vocation à éclairer les incertitudes qui caractérisent notre environnement stratégique. Les capacités correspondant à la fonction connaissance et anticipation sont utiles à toutes les missions, tant des armées que du dispositif de sécurité intérieure et de sécurité civile.
 
@@ -182,7 +177,6 @@ Un officier général de zone de défense est placé, dans chaque zone de défen
 Le préfet de zone de défense et de sécurité dispose d’un état-major interministériel de zone de défense et de sécurité qui, en liaison avec les préfets de département, prépare et met en œuvre les mesures concourant à la sécurité nationale, notamment en matière de sécurité civile et de gestion de crise.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 11 -->
 
 ### LES AXES ET LES OBJECTIFS DE LA POLITIQUE TRANSVERSALE DE DÉFENSE ET DE SÉCURITÉ NATIONALE
 
@@ -213,7 +207,6 @@ Assurer la fonction stratégique de protection. Renforcer la surveillance des es
 Assurer la fonction stratégique intervention. Renforcer l'efficience de l'action civile et militaire de la France à l'étranger.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE
 
@@ -246,7 +239,6 @@ Pour 2018, la prévision de l’indicateur est actualisée à 86 % (valeur relat
 La prévision 2019 est maintenue à 87 %.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 13 -->
 
 ### INDICATEUR 1.2 Taux de progression des technologies spécifiques nécessaires à la défense [Programme 144]
 
@@ -279,7 +271,6 @@ En cohérence avec les priorités de la revue stratégique de 2017 et de la loi 
 La prévision fixée pour 2019 (80 %) prend en compte le fait que les études amont ont pour vocation d’explorer des voies technologiques prometteuses, tout en sachant que certaines voies explorées n’aboutiront pas ou nécessiteront un délai supérieur à la prévision initiale. Cette cible résulte dès lors d’un compromis entre une ambition importante et une exploration insuffisante d’innovations risquées mais à fort potentiel.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -326,7 +317,6 @@ La prévision d'heures de vol (HdV) pour les équipages d'hélicoptères de l'ar
 Les activités opérationnelles et l’entraînement sont difficiles à séparer. En effet, dans un souci d’efficience, les déploiements opérationnels sont valorisés autant que possible en effectuant les tâches d’entraînement que permet le théâtre. Par ailleurs, les moyens complexes et polyvalents conduisent souvent simultanément une ou plusieurs missions.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 15 -->
 
 Pour la marine, cet indicateur est une moyenne par homme, par pilote, par équipage des forces opérationnelles, du temps consacré à la préparation et à l’activité opérationnelle. Les chiffres entre parenthèses représentent les jours de mer des grands bâtiments et les heures de vol des chasseurs de l'aéronautique navale qualifiés « nuit ».
 
@@ -355,7 +345,6 @@ Activité bâtiments de surface : L’année 2018 est marquée par l’absence d
 Activité aéronautique : Après deux années d’engagements intenses en 2016 et 2017, l’arrêt technique du porte-avions a été l’occasion pour les flottilles de chasse de la marine d’adapter leur activité pour régénérer les potentiels techniques et humains, fortement sollicités, et remettre l’accent sur la qualification des nouveaux pilotes. Le profil d’activité 2018, adapté pour préparer l’avenir, se traduit par une baisse du nombre d’heures de vols. Les prévisions d’activité pour les années 2019 et 2020 est conforme aux trajectoires financières de la LPM, avec une remontée des ressources permettant d’atteindre la norme à partir de 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La disponibilité des flottes d’hélicoptères conduit à actualiser la prévision du PAP 2018. Elle est abaissée à 195 heures de vol par pilote, avec une légère hausse envisagée pour les années 2019 et 2020 (198 HdV). L’immobilisation de NH90 Caïman en niveau de soutien industriel (NSI), alors même que le parc total est dimensionné au plus juste, ne permet en effet pas de rejoindre les normes LPM. Les flottes Panther et Dauphin ne peuvent pallier que partiellement l’activité, sans compenser l’intégralité des capacités du NH 90, notamment anti sous-marine. Les perspectives post-2020 (meilleure maîtrise du maintien en condition opérationnelle (MCO) du NH90, mise en service d’une flotte intérimaire en remplacement des Alouette III), laissent présager une amélioration qui devrait être confirmée dans le prochain PAP. L’activité moyenne des pilotes de patrouille maritime pour 2018 est revue à la baisse (308 HdV) en raison d’une faible disponibilité des aéronefs (manque d’aéronefs en ligne), et du besoin d’asseoir la pérennité de la composante avec un nombre accru d’équipages en formation (renouvellement des équipages et continuité des savoir-faire). La prévision 2019 est en légère hausse (315 HdV), tout comme la cible 2020. Le retour à la norme LPM est envisagé à partir de 2022 (350 heures de vol).
 
@@ -400,7 +389,6 @@ Niveau d’entraînement cyber : En matière d’entraînement cyber, les exerci
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 17 -->
 
 Précisions méthodologiques
 
@@ -429,7 +417,6 @@ Les données proviennent de l'armée de terre, de la marine nationale et de l'ar
 À titre liminaire, il convient de souligner qu'en matière de MCO du matériel aéronautique, une impulsion nouvelle est donnée avec la création de la DMAé, porteuse d'une nouvelle stratégie contractuelle basée sur la responsabilisation d'un maître d’œuvre principal pour chaque marché, et par le maintien d'un effort financier important en faveur de ce domaine (+8 % en CP en 2019 par rapport à 2018, +57 % sur la période de la LPM 2019-2025) afin de restaurer la disponibilité des aéronefs et de rejoindre en fin de LPM les standards d'activité. La nouvelle stratégie repose sur un allongement des durées de contrat, pilotés par une maîtrise d’œuvre unique s'étendant sur un plus large périmètre incluant notamment la logistique et la coordination de la maintenance. Elle devrait produire à moyen terme des gains financiers et/ou de performance. Les premiers aéronefs concernés par ces nouveaux contrats sont les hélicoptères Fennec, Cougar, Dauphin/Panther et Tigre, ainsi que les avions A400M, ATL2 et Rafale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Armée de terre : Matériel terrestre : La poursuite d'une activité soutenue et les conditions d’emploi sur des théâtres extérieurs, notamment dans la bande sahélo-saharienne, accélèrent le vieillissement des matériels et limitent les capacités de réengagement immédiat. La remise à niveau du matériel de retour d’opération et la prolongation de certains parcs au-delà de leur durée de vie sont indispensables pour faire face aux besoins de l'armée de terre. L'effort en matière de régénération doit être impérativement maintenu dans la durée afin de garantir un niveau d’activité par équipage satisfaisant et répondre au contrat opérationnel.
 
@@ -452,7 +439,6 @@ Matériel aéronautique :
 - hélicoptère d’attaque et reconnaissance : les prévisions sont ajustées en intégrant les perspectives connues sur le TIGRE (amélioration) et la GAZELLE (stabilisation).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 19 -->
 
 #### Marine nationale :
 
@@ -463,7 +449,6 @@ Matériel aéronautique : La prévision de disponibilité par rapport au contrat
 Armée de l’air : Avions de combat Air : Les prévisions de DTO 2019 pour la chasse sont ambitieuses (100%) et reposent sur une augmentation de la performance du MCO aéronautique conformément à la feuille de route de la Ministre des armées. Pour 2018, la prévision reste maintenue à 96%.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Avions de transport tactique : Dans la continuité de la LPM, la prévision actualisée 2018 (70 %) est cohérente avec les capacités disponibles (RH, techniques, finances). Par la suite, la DTO de la flotte ATT devrait progresser à 77 % en 2019 et 81 % en 2020, suite aux résultats des différents plans d'actions en cours sur A400M et C130H.
 
@@ -499,7 +484,6 @@ Programme 146 : Équipement des forces
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 21 -->
 
 Précisions méthodologiques
 
@@ -530,7 +514,6 @@ Programme 178 : Préparation et emploi des forces
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -579,7 +562,6 @@ MCO terrestre : Le coût de la fonction maintien en condition opérationnelle (M
 MCO naval : Ce sous-indicateur est sensible aux cycles d’entretien des grands bâtiments (en particulier celui du porte-avions Charles de Gaulle) qui engendrent une forte augmentation des coûts (coûts du chantier, coûts des maintenances préventives lourdes et achats des rechanges) tout en réduisant mécaniquement le nombre de jours de disponibilité. Il est, dans une moindre mesure, sensible aux aléas techniques en raison d’une politique contractuelle de soutien adaptée (prestation au forfait), notamment pour les bâtiments de nouvelle génération. La pertinence du sous-indicateur ne peut donc s’apprécier que dans une perspective pluriannuelle.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 23 -->
 
 #### MCO aéronautique :
 
@@ -590,7 +572,6 @@ Le coût à l’heure de vol 2019 est en augmentation. Cela est principalement d
 - la réduction des parcs des flottes d’ancienne génération (Gazelle, Puma, Mirage 2000, Alphajet…) s’accompagnant d’un coût de soutien en augmentation en raison notamment de l’obsolescence de certains Organes Accessoires Équipements (OAE).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### RENFORCER LES CAPACITÉS DE CONNAISSANCE ET D'ANTICIPATION
 
@@ -623,7 +604,6 @@ Source des données : DRSD. Mode de calcul : Numérateur : nombre de sites et d�
 La prévision 2019 et la cible 2020 tiennent compte des efforts engagés pour reconstituer un potentiel d'inspection conforme à l'évolution prévisible du périmètre d'activité. Ces efforts se traduisent par un plan de remontée en puissance des effectifs qui se poursuit et se diversifie avec la décision prise de recruter des inspecteurs civils dans le domaine de l’audit de sécurité des systèmes d'information (SSI) et dans celui de la protection physique du secret pour les sites industriels. Le recours accru à du personnel de réserve déjà formé permet également de faire mieux face aux évolutions du plan de charge. Les projections retenues intègrent notamment la prise en compte des activités du CEA/DAM dont la responsabilité du suivi a été récemment confiée à la DRSD. Elles s'inscrivent également dans la priorité accordée par la programmation aux sites et installations jugées les plus sensibles, dont les inspections restent les plus complexes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 25 -->
 
 ### OBJECTIF N° 6
 
@@ -661,7 +641,6 @@ Sous indicateur 1.1.1 : Les outils de veille et d’anticipation pour les zones 
 Sous indicateur 1.1.2 : La mission de la direction du renseignement militaire (DRM) est de satisfaire les besoins en renseignement dans les délais. Dans la durée, elle maintient un taux de réactivité supérieur à 90 %. La prévision actualisée de 90 % pour 2018 s’avère raisonnablement atteignable. En prenant en compte l’évolution de la méthodologie de calcul du sous-indicateur 1.1.2 à partir de 2019 (cet indicateur ne mesure plus le taux de qualité qui était fait sur une à deux enquêtes par an et s’avérait trop subjectif), la réactivité de la DRM devrait se maintenir à 90 % au minimum en 2019 et 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OEUVRER EN FAVEUR DE LA PRÉVENTION DES CRISES
 
@@ -695,7 +674,6 @@ Mode de calcul : Sous-indicateur 2.1.1 : ratio, sur les trois dernières années
 Sous indicateur 2.1.1 : En dépit du caractère aléatoire des crises naissantes, le taux d’engagement des forces pré-positionnées dans les cinq premiers jours d’une crise est reconduit à 90 % en cible. Cette stabilité sur la période 2018-2020 est permise grâce à l’efficacité du maillage actuel des forces pré-positionnées. En effet, ces forces sont proches des zones de crise potentielles et déployées en priorité avant les unités d’alerte en métropole. La prévision actualisée pour 2018 tient compte de la situation constatée à mi-année.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 27 -->
 
 Sous-indicateur 2.1.2 : La formation des forces étrangères est réalisée principalement par les forces de présence et secondairement par les forces de souveraineté. A partir de 2019, la montée en puissance de la force G5 Sahel jusqu’en 2025 conduira à accroître en parallèle la capacité du dispositif de formation et le nombre de stagiaires formés. Ce renforcement portera essentiellement sur les deux pôles opérationnels de coopération de Dakar (Sénégal) et de Libreville (Gabon). Les évaluations de la croissance de la force G5 Sahel et des capacités de formation permettent de fixer la prévision 2019 à 98 % de réalisation de l’objectif de formation. Cet objectif pourra être réévalué en fonction du niveau d’engagement global des forces pré-positionnées et de la montée en puissance de la force du G5 Sahel.
 
@@ -730,7 +708,6 @@ Mode de calcul : cet indicateur mesure le délai écoulé entre la date à laque
 L’indicateur est calculé à partir de données extraites du système d’information SIGALE. L’entrée en service de SIGALE est intervenue mi 2014. Une fois la recevabilité de la demande acquise, le délai de traitement de la demande de licence par le ministère des armées a été fixé à 20 jours. Cette valeur cible, atteinte en 2017, est reprise comme prévision pour 2019 et comme cible pour 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### PROTÉGER LA POPULATION ET LE TERRITOIRE
 
@@ -769,7 +746,6 @@ Mode de calcul : Les cinq premiers sous-indicateurs mesurent pour chacune des ar
 - la capacité à honorer l’hypothèse d’engagement majeur de la fonction protection.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 29 -->
 
 Ceux-ci prévoient des forces qualifiées et suffisantes, à la fois pour tenir des alertes permanentes et intervenir dans le cadre de la défense du territoire et des missions de service public (recherche et sauvetage, évacuation sanitaire, lutte contre les trafics…). En complément, deux sous-indicateurs mesurent les résultats pratiques :
 
@@ -792,7 +768,6 @@ Armée de l’air : Niveau de réalisation des contrats Les contrats protection 
 Niveau de réalisation de la couverture des zones de surveillance La mise en service d'une nouvelle génération de radars devrait à terme renforcer la fiabilité du réseau mais n'augmente encore que marginalement la couverture, car contrebalancée par une lente montée en puissance du système de commandement et de conduite des opérations aérospatiales (SCCOA).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 SSA : Le service dispose des moyens nécessaires pour assurer cette partie du contrat opérationnel. Les laboratoires de sécurité biologique de niveau 3 (LSB3) et les modules de décontamination pré-hospitalier (MDPH) sont opérationnels. En revanche, le centre de traitement des blessés radio-contaminés (CTBRC) de l’hôpital d’instruction des armées (HIA) Sainte-Anne à Toulon nécessite des travaux, dont la réalisation et la livraison, initialement prévues en 2018, ont été repoussées en 2020. Jusqu’à cette date, une organisation spécifique est mise en œuvre pour maintenir la capacité de l’hôpital à accueillir des blessés radio contaminés. Par conséquent, la prévision actualisée de l’indicateur composite reste à 93 % en 2018, tout comme la prévision 2019. L’atteinte de la cible 2020 à 100 % est conditionnée par le respect du calendrier des travaux du CTBRC de Toulon.
 
@@ -836,7 +811,6 @@ Programme 205 : Affaires maritimes Programme 176 : Police nationale Programme 15
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 31 -->
 
 Précisions méthodologiques
 
@@ -883,7 +857,6 @@ Mode de calcul : Nombre d'heures consacrées aux activités hors des locaux de p
 Afin de faire progresser le taux de présence en dehors des locaux, gage de qualité du service rendu à la population, la police nationale poursuit ses efforts visant à réduire ses charges de soutien et d’administration, grâce notamment à la dématérialisation de procédures et à l'utilisation de logiciels spécifiques.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 10.3 Contrôle des navires [Programme 205]
 
@@ -916,7 +889,6 @@ Les contrôles au titre de l’État du port sont réalisés par les centres de 
 NB : l’actualisation en juillet 2018 du taux de contrôle des navires étrangers en 2016 est de 104 %, et en 2017 de 106 %.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 33 -->
 
 ### OBJECTIF N° 11
 
@@ -955,7 +927,6 @@ La gendarmerie nationale agit pour recentrer la gendarmerie mobile sur la produc
 L’analyse de 2018 permettra d’identifier les secteurs à privilégier pour 2019.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -990,7 +961,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 Force armée, la gendarmerie est appelée à l’exécution de missions militaires à la demande des plus hautes autorités de l’État. La gendarmerie nationale poursuit un effort de rationalisation de l'engagement humain lorsqu'elle est associée aux phases de conception des missions programmées. Néanmoins, pour renforcer son ancrage à la communauté militaire, elle reste vigilante à être présente d’initiative dans certaines missions militaires internationales, en mettant en avant ses savoir-faire spécifiques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 35 -->
 
 ### OBJECTIF N° 13
 
@@ -1030,7 +1000,6 @@ Pour la lisibilité de l’historique celui-ci a été converti, par soustractio
 Afin de réduire les délais d’intervention, le groupement d’intervention du déminage a pu obtenir un recrutement de 53 démineurs sur les 3 dernières années, afin de renforcer les centres de déminage implantés dans les villes importantes (Versailles, Lyon, Bordeaux, Lille, Marseille, Strasbourg, Toulouse, Nantes). Ces effectifs supplémentaires permettront de mettre en place une couverture horaire de présence élargie, afin d’intervenir plus rapidement dans les heures les plus critiques. Une présence le week-end est envisagée dans ces villes importantes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 14
 
@@ -1066,7 +1035,6 @@ Sous-indicateur 1 : « Maturité globale en sécurité des systèmes d’informa
 La politique de sécurité des systèmes d’information de l’État fixe un socle de mesures techniques et organisationnelles visant à protéger les systèmes d’information de l’administration face à des attaques de niveau modéré et à ralentir et détecter des attaques de niveau plus élaboré. Cette politique est pleinement applicable depuis juillet 2017, les délais octroyés pour sa mise en œuvre étant arrivés à leur terme. Les résultats bruts masquent une grande hétérogénéité du niveau de maturité en matière de sécurité des systèmes d’information entre les différents ministères, mais également au sein de chacun d’entre eux. En outre, les données rassemblées par services des hauts fonctionnaires de défense et de sécurité montrent que ceux-ci ne détiennent qu’une vision incomplète du niveau de conformité de leurs ministères.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 37 -->
 
 Les inspections ministérielles menées par l’Agence nationale de la sécurité des systèmes d’information permettent d'affiner cette vision déclarative par des vérifications techniques sur les systèmes d'information en service. Les constats d'audits menés en 2017 confirment que si certains ministères se sont appropriés la sécurité du numérique et ont adopté une posture adaptée aux multiples enjeux, la réalité des transformations numériques engagées et l'historique des systèmes d'information font que le niveau de maturité n'est pas souvent aussi élevé que celui estimé. Ce constat est d'autant plus flagrant pour les ministères disposant de moyens humains et financiers plus faibles. Par ailleurs, si l’on constate une meilleure prise en compte des enjeux de sécurité numérique par les acteurs publics, notamment par les autorités, celle-ci reste insuffisante. Ce constat a pu être partagé dans le cadre des travaux interministériels du projet « Action publique 2022 ». Fort de ce constat et dans la dynamique initiée par les travaux de transformation numérique de l’État, un groupe de travail de modernisation de l’organisation de la sécurité numérique de l’État a été lancé à l’été à la demande du Gouvernement. Ce groupe de travail rendant ses conclusions en fin d’année 2018, leur bénéfice ne pourra toutefois pas être observé avant une mise en œuvre en 2019. En conclusion, la prévision de croissance de cet indicateur demeure modeste pour l’année à venir.
 
@@ -1075,7 +1043,6 @@ Les inspections ministérielles menées par l’Agence nationale de la sécurit�
 En matière de détection des incidents de sécurité, malgré la poursuite du déploiement de dispositifs de détection d’incidents de sécurité, les transformations engagées par certains ministères sur leurs systèmes d'information ont eu pour conséquence la baisse de l'efficacité des dispositifs précédemment déployés, voire leur déconnexion dans certains cas. Le déploiement de systèmes d’information sécurisés se maintient de manière à peu près stable. Le nouveau système de téléphonie OSIRIS est progressivement déployé depuis mars 2017, assurant ainsi la transition avec le TEOREM. Les cabinets ministériels auront été la priorité des déploiements. Au cours de l'année 2017, l’Agence nationale de la sécurité des systèmes d’information a délivré 25 qualifications de produits et 78 qualifications de prestataires de services, qui témoignent d'une progression constante de cette activité. Ces qualifications ont par ailleurs trouvé cette année un nouvel intitulé de « Visa de sécurité », label lancé dans le but d’en permettre une meilleure reconnaissance par les acteurs du numérique et les industriels. L’indicateur de conformité ne devrait que faiblement progresser au cours des années à venir car il agrège des objectifs très avancés pour les uns et plus en retrait pour les autres.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INTERVENIR POUR GARANTIR NOS INTÉRÊTS STRATÉGIQUES ET ASSUMER NOS RESPONSABILITÉS INTERNATIONALES
 
@@ -1124,7 +1091,6 @@ Engagement maximal prévu dans le cadre d’une opération de coercition :
 De plus, cette hypothèse prévoit le maintien d’une capacité résiduelle d’engagement d’urgence, une posture de protection renforcée sur le territoire national et la ré-articulation des opérations en cours.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 39 -->
 
 La disponibilité caractérise l’aptitude d’une capacité opérationnelle (c’est-à-dire d’une puissance militaire cohérente en personnel qualifié et entraîné, en équipements suffisants, disposant d’une doctrine, d’une organisation, des approvisionnements et soutiens nécessaires) à être mise sur pied dans le délai requis par l'hypothèse d'emploi maximum des forces.
 
@@ -1151,7 +1117,6 @@ Armée de l’air : L'aptitude de l'armée de l'air à réaliser un engagement m
 SSA : Le nombre d’équipes chirurgicales théoriques prévues par le modèle SSA 2020 pour répondre au contrat opérationnel va graduellement augmenter durant les prochaines années (48 en 2018, 51 en 2019 et 2020). Cette ambition reste toutefois conditionnée à la réalisation effective des recrutements prévus en chirurgiens dont, plus particulièrement, les chirurgiens orthopédiques.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le taux de réalisation des équipes chirurgicales reste stable à 90 % et demeure finalement conforme à la prévision initiale du PAP 2018 grâce aux efforts ciblés sur deux axes :
 
@@ -1204,7 +1169,6 @@ Exclusions du périmètre de calcul : Les maintenances programmées (hors SOCRAT
 Source des données : les données proviennent des états-majors d'armée, des directions et des services.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 41 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1219,7 +1183,6 @@ SSA : La cible du nombre d’équipes chirurgicales prévue au titre du disposit
 DIRISI: Le résultat est issu des seules indisponibilités ayant un impact opérationnel pour l'usager. Les systèmes mis en œuvre étant fortement redondés, la seule évolution défavorable dans le temps pourrait résulter d'une augmentation de la vétusté des matériels ou de conditions climatiques exceptionnelles, aléatoires et extrêmes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Défense et sécurité nationale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 16
 
@@ -1258,7 +1221,6 @@ Les précisions et la cible ont été déterminées en tenant compte des résult
 Au regard de l’évolution géostratégique, il demeure difficile de fixer une cible pour les années à venir. Dans le cadre de la stratégie nationale définie et de ses objectifs opérationnels déclinés, la gendarmerie doit malgré tout concentrer ses efforts sur le volet européen civil et militaire de la gestion des crises.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1291,7 +1253,6 @@ Au regard de l’évolution géostratégique, il demeure difficile de fixer une 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1307,7 +1268,6 @@ Au regard de l’évolution géostratégique, il demeure difficile de fixer une 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 45 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1352,7 +1312,6 @@ Dans le domaine de la politique de défense et de sécurité nationale, la Const
 - renforcer la sécurité des réseaux et des systèmes d’information de l’État et des services publics.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Au-delà de la permanence de ces missions fondamentales, les activités du SGDSN dans les domaines du renseignement, de la planification, de la prévention et de la gestion des crises contribuent à la maîtrise d’enjeux de sécurité nationale au sens large comme l’illustrent la gestion de la planification Vigipirate, la mise en œuvre d’une politique de sécurité des activités d’importance vitale ou les actions de lutte contre la prolifération des armes nucléaires, radiologiques, biologiques et chimiques.
 
@@ -1379,7 +1338,6 @@ L’agence nationale de la sécurité des systèmes d’information (ANSSI) est 
 Dans le domaine des enseignements de défense et de sécurité, la secrétaire générale de la défense et de la sécurité nationale assure, par délégation du Premier ministre, la tutelle de l’Institut des hautes études de défense nationale (IHEDN) et de l’Institut national des hautes études de la sécurité et de la justice (INHESJ).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 47 -->
 
 <!-- tableau id=p047-t164 pages=47 -->
 - **Titre** : ADMINISTRATION TERRITORIALE (307)
@@ -1406,7 +1364,6 @@ Cette action recouvre les activités de sécurité publique et civile exercées 
 - la sécurité civile consiste en la prévention des risques naturels et technologiques et en la gestion des crises de toute nature. Cette mission relève dans les préfectures de département de la responsabilité du service interministériel de la défense et la protection civile (SIDPC).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p048-t164 pages=48 -->
 - **Titre** : LIENS ENTRE LA NATION ET SON ARMÉE (167)
@@ -1439,7 +1396,6 @@ La mémoire des conflits du 20e siècle structure la mémoire collective autour 
 2Décret n°2017-818 du 5 mai 2017 modifiant diverses dispositions relatives au Secrétariat général pour l’administration du ministère de la défense et arrêté du 5 mai 2017 portant organisation de la direction du service national et de la jeunesse – JORFn°0108 du 7 mai 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 49 -->
 
 La politique de mémoire vient en soutien des fondations de mémoire et des associations du monde combattant. Elle est également au service de tous les citoyens grâce à trois dispositifs :
 
@@ -1470,7 +1426,6 @@ Le programme 169 « Reconnaissance et réparation en faveur du monde combattant 
 - la mise en œuvre des droits et avantages accordés aux pensionnés, combattants, anciens combattants et victimes de guerre. Tenant compte de l'évolution naturelle du nombre de bénéficiaires, le projet de loi de finances pour 2019, s'appliquera, dans la continuité des exercices antérieurs, à consolider les droits des ressortissants du CPMIVG tout en renforçant l'équité entre les différentes générations du feu. Le programme 169 mettra en œuvre en 2019 de nouvelles mesures sociales ainsi que des mesures de reconnaissance.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L'ambition du programme est de garantir à ses bénéficiaires des prestations de qualité tout en assurant aux contribuables l'efficience de l'activité, en mettant en place des crédits dimensionnés auprès des opérateurs, l’Office national des anciens combattants et victimes de guerre (ONACVG) et l’Institution nationale des Invalides (INI), nécessaires à la poursuite de la modernisation et de la transformation.
 
@@ -1513,7 +1468,6 @@ Le responsable du programme est le Secrétaire général pour l'administration. 
 L’ONAC-VG apporte depuis un siècle un soutien moral et matériel aux anciens combattants de toutes les générations du feu, aux victimes de guerre (veuves, orphelins de guerre, pupilles de la Nation, victimes d’actes de terrorisme) et à leurs ayants droit, qui représentent aujourd’hui près de 2,4 millions de personnes. L’Office met en œuvre une politique de solidarité au profit de ses ressortissants et veille à la transmission des valeurs du monde combattant aux jeunes générations. L'établissement public est notamment chargé de la délivrance des cartes et titres de combattant et victime de guerre, ainsi que de l'établissement des cartes d'invalidité des pensionnés anciens combattants.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 51 -->
 
 L’ONAC-VG est le pôle unique de gestion pour le financement des prestations en faveur des rapatriés et des harkis. En 2019, les crédits de l’allocation de reconnaissance augmentent en raison de l’augmentation du nombre des bénéficiaires de l’allocation viagère. Par ailleurs, les crédits affectés à l’activité budgétaire « aides et mesures en faveur des rapatriés » augment également en raison de l’adoption de mesures nouvelles de reconnaissance et de solidarité, décidées à la suite du rapport du groupe de travail « Harkis » remis au secrétaire d’État auprès du ministre des armées le 17 juillet 2018.
 
@@ -1540,7 +1494,6 @@ En ce qui concerne le volet médical, le nouveau COP 2017-2021 décline, sur le 
 - un centre des pensionnaires pérennisé, réorganisé dans son format et dans son mode de fonctionnement ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - un nouveau service de prise en charge médicale articulé autour de 3 pôles : un nouveau pôle de réhabilitation psychique et d’accompagnement à la réinsertion, un pôle de rééducation médico-chirurgicale (parcours de soins en médecine physique et réadaptation) et un plateau technique et ambulatoire ;
 
@@ -1579,7 +1532,6 @@ Le programme s'appuie sur trois grands axes d'effort pour adapter au mieux l’o
 - ACTION n° 08 : Relations internationales et diplomatie de défense
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 53 -->
 
 L’action n° 03 couvre la recherche et l’exploitation du renseignement de défense à l’extérieur et à l’intérieur du territoire. Dans un contexte sécuritaire caractérisé par la permanence de la menace, les services de renseignement poursuivent en 2019 leur stratégie de renforcement de leurs capacités opérationnelles. Ainsi, les ressources 2019 permettront a direction du renseignement et de la sécurité de la défense (DRSD) de financer des opérations qui s’articuleront autour de trois axes majeurs :
 
@@ -1614,7 +1566,6 @@ L’action n° 08, dont la gestion relève directement de la DGRIS, finance :
 - la contribution française au budget de l’Agence européenne de défense (AED) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - les actions de coopération bilatérales et multilatérales, entreprises notamment dans un cadre préventif de lutte contre la prolifération ;
 
@@ -1653,7 +1604,6 @@ Le programme 146 « Équipement des forces » contribue à la politique transver
 - préserver au niveau national ou européen dans le cadre d’une interdépendance concertée les technologies et savoir-faire industriels, garanties de l’autonomie nationale, en intégrant la dimension industrielle.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 55 -->
 
 Ses finalités recouvrent donc :
 
@@ -1692,7 +1642,6 @@ Une septième action permet d’isoler dans les documents budgétaires les créd
 Co-piloté par le chef d’état-major des armées (CEMA) et le délégué général de l’armement (DGA), au titre de leurs responsabilités respectives, le programme 146 « Équipement des forces » vise à mettre à disposition des armées les armements et matériels nécessaires à la réalisation de leurs missions. Il concourt par ailleurs au développement et au maintien des savoir-faire industriels français ou européens. Les responsabilités s’exercent dans les domaines de la cohérence capacitaire et du format des armées, de la recherche, de la coopération internationale dans le secteur de l’armement, ainsi que du maintien et du développement de la base industrielle et technologique de défense. Ce co-pilotage est réalisé à travers plusieurs instances de gouvernance, dont le comité directeur du programme au cours duquel sont rendus les arbitrages et fixés les principaux objectifs.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p056-t164 pages=56 -->
 - **Titre** : PRÉPARATION ET EMPLOI DES FORCES (178)
@@ -1739,7 +1688,6 @@ Le programme comporte sept actions :
 - ACTION n° 07 : Surcoûts liés aux opérations intérieures.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 57 -->
 
 Trois actions majeures (actions 2, 3 et 4) décrivent les crédits des forces terrestres, navales et aériennes. Les actions 1 et 5 décrivent respectivement l'emploi des forces et la logistique interarmées. Enfin, les deux dernières actions ont vocation à identifier les surcoûts des opérations extérieures (action 6) et des missions intérieures (action 7), afin d'améliorer la lisibilité du coût d'emploi de l'outil militaire.
 
@@ -1770,7 +1718,6 @@ Le programme regroupe l’ensemble des crédits de personnel (titre 2) du minist
 Première annuité de la loi de programmation militaire (LPM) « à hauteur d'homme », l’exercice 2019 répond aux objectifs du projet ministériel  « Ambition 2030 », en honorant notamment les engagements pris par la ministre des armées au titre du Plan Famille et du développement des services de soutien, répondant ainsi au besoin de proximité des militaires. Cette dotation vise également à moderniser les politiques conduites (transformation numérique, innovation), conformément aux ambitions déclinées par le projet « Action publique 2022 » et poursuit les efforts du ministère en faveur des grands projets d'infrastructure liés aux nouveaux programmes d'armement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La loi de programmation militaire 2019-2025 offre de nouveaux défis au programme 212 dans ses divers domaines de compétence :
 
@@ -1815,7 +1762,6 @@ L’action n°6 finance l’ensemble des prestations de reconversion du personne
 L’action n°8 regroupe les crédits destinés au financement de la politique culturelle qui consiste à conserver et à rendre accessible au plus grand nombre un riche patrimoine qui illustre les enjeux passés, présents et à venir de l’institution. Elle contribue ainsi au renforcement du lien armées-nation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 59 -->
 
 L’action n°10 concerne la mise en œuvre la politique d’accompagnement des restructurations décidées dans le cadre de la réforme du ministère des armées. Cette politique se traduit par un accompagnement social et économique des restructurations ainsi que par la mise en œuvre d’un nouveau plan de stationnement, afin de réaliser l’adéquation du parc immobilier aux besoins du ministère.
 
@@ -1846,7 +1792,6 @@ Ces missions sont conduites par les différentes directions et services fonction
 La DPMA s’appuie, pour la mise en œuvre de la politique culturelle, sur les trois établissements publics à caractère administratif  que sont le musée de l’armée, le musée national de la marine et le musée de l’air et de l’espace et pour la gestion et la valorisation des archives, sur le service historique de la défense (SHD), service à compétence nationale. La communication transversale interne et externe du ministère est pilotée par la délégation à l’information et à la communication de la défense (DICoD) qui exerce la tutelle de l’Établissement de communication et de production audiovisuelle de la défense (ECPAD). Établissement public de l’État à caractère administratif sous tutelle du ministère des armées, le service hydrographique et océanographique de la marine (SHOM) a pour mission de connaître et de décrire l'environnement physique marin dans ses relations avec l'atmosphère, les fonds marins et les zones littorales, d'en prévoir l'évolution et d'assurer la diffusion des informations correspondantes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p060-t164 pages=60 -->
 - **Titre** : RECHERCHE DUALE (CIVILE ET MILITAIRE) (191)
@@ -1881,7 +1826,6 @@ Le responsable du programme est le délégué général de l’armement. Les op�
 - le commissariat à l'énergie atomique et aux énergies alternatives (CEA) pour les actions « Recherche duale en sciences du vivant », « Recherche duale en sciences et techniques de l’information et de la communication » et « Autres recherches et développement technologiques duaux ». Une partie de la contribution dont bénéficie le CEA assure le financement du programme de recherche interministériel contre la menace nucléaire, radiologique, biologique et chimique (NRBC).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 61 -->
 
 <!-- tableau id=p061-t151 pages=61 -->
 - **Titre** : ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
@@ -1916,7 +1860,6 @@ L’action du centre de crise et de soutien (CDCS) au service de la sécurité d
 En parallèle, en administration centrale, la direction des affaires stratégiques, de sécurité et du désarmement (ASD) et la direction de l’Union européenne (DUE) sont amenées à travailler sur la politique de sécurité et de défense commune (PSDC) qui donne à l'Union européenne la possibilité d'utiliser des moyens militaires ou civils destinés à la prévention des conflits et à la gestion des crises internationales. La PSDC fait partie intégrante de la politique étrangère et de sécurité commune (PESC) et contribue, selon les traités et conformément à la Charte des Nations unies, au maintien de la paix et de la sécurité internationales. La direction des Nations unies, des organisations internationales, des droits de l’Homme et de la Francophonie (NUOI) est chargée pour sa part de notre action à l’ONU, et notamment au sein du Conseil de sécurité, qui a la responsabilité principale du maintien de la paix et de la sécurité internationales.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Par ailleurs, la France essaie de favoriser la présence de ses ressortissants au sein des différentes organisations multilatérales œuvrant en matière de défense et de sécurité civilo-militaire en envoyant des experts nationaux détachés (END) dont les frais de mise à disposition sont imputés sur les crédits du P105.
 
@@ -1941,7 +1884,6 @@ L’action 6 « Soutien » regroupe les crédits engagés pour couvrir les frais
 Enfin, l’action 7 « Réseau diplomatique » héberge les crédits relatifs à l’action du réseau et notamment des représentations permanentes concernées (OSCE, OTAN, Conférence du désarmement à Genève et le Comité politique et de sécurité à Bruxelles qui regroupent des ETP consacrés à la politique de défense et de sécurité nationale), ainsi que les frais de mission et de représentation associés à ces ETP dans le cadre de cette politique.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 63 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -1960,7 +1902,6 @@ Le centre de crise et de soutien (CDCS) du MEAE a vocation à coordonner et à m
 Les 162 ambassades et 16 représentations permanentes du réseau permettent de relayer l’action du MEAE en matière de défense et de sécurité nationale, en accueillant notamment les attachés de défense et d’armement du ministère de la défense et les attachés de sécurité intérieure (ASI) du service de coopération technique internationale de police (SCTIP) du ministère de l’intérieur. Mais c’est surtout par l’intermédiaire des représentations permanentes et des délégations françaises que la politique française de défense et de sécurité nationale est exprimée.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
@@ -1987,7 +1928,6 @@ Sur l’action 2 (coopération bilatérale)
 Les projets mis en œuvre s'inscrivent dans le cadre plus général de la lutte contre les grands trafics et la criminalité organisée. La DCSD a conduit en 2017 cinq projets « FSP pays » également appelés FSP bilatéraux en direction des pays suivants : Algérie, Burkina Faso, Sénégal, Tchad, Maroc.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 65 -->
 
 Le détail des projets « FSP pays » est le suivant : PCA (appui à la Protection civile en Algérie), MFP (Modernisation de la Formation des Policiers au Burkina Faso), PACT (appui à la lutte anti-terroriste au Sénégal), ALATT (Appui à la Lutte Anti-Terroriste au Tchad), et MPCM (Modernisation de la protection civile au Maroc). Trois projets mobilisateurs sont également actuellement en cours :
 
@@ -2014,7 +1954,6 @@ Sur l’action 8 (ETP et crédits de rémunération) Les agents chargés de mett
 La coopération en matière de sécurité intérieure et de sécurité civile est mise en œuvre depuis 2010 par la direction de la coopération de sécurité de défense (DCSD), laquelle relève de la direction générale des affaires politiques et de sécurité (DGP). Sa mise en œuvre est réalisée par son réseau d’experts techniques internationaux (ETI) et de coopérants militaires, en concertation avec les réseaux propres aux ministères techniques concernés (Intérieur…). Selon la nature des projets, la DCSD fait par ailleurs appel aux opérateurs suivants : Expertise France, Campus France et Civipol.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p066-t164 pages=66 -->
 - **Titre** : AFFAIRES MARITIMES (205)
@@ -2043,7 +1982,6 @@ Action 1 : sécurité et sûreté maritime.
 Outre la DAM, les services déconcentrés, les CROSS, les CSN ainsi que l’association SNSM participent à la mise en œuvre du programme.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 67 -->
 
 <!-- tableau id=p067-t164 pages=67 -->
 - **Titre** : PRÉVENTION DES RISQUES (181)
@@ -2072,7 +2010,6 @@ L’action 09 a pour objet le contrôle de la sûreté nucléaire et de la radio
 Le pilotage du programme est assuré par le directeur général de la prévention des risques. Les principaux acteurs du programme  qui interviennent dans le champ de ce document de politique transversale sont l’Autorité de sûreté nucléaire (ASN), les directions régionales (DREAL, DEAL, DRIEE), les directions départementales (DD(CS)PP, DDT(M)) et les préfectures.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Des établissements publics sous tutelle ou co-tutelle du ministère chargé de l’environnement sont opérateurs de la mise en œuvre des politiques du programme plus particulièrement  dans le champ de la politique transversale défense et sécurité nationale:
 
@@ -2105,7 +2042,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi�
 \2. Le service du haut fonctionnaire de défense et de sécurité (SHFDS) : service spécialisé dont dispose le haut fonctionnaire de défense et de sécurité (HFDS) des ministères économiques et financiers (MEF) pour l’exercice de sa mission de conseiller du ministre de l’économie et des finances et du ministre de l’action et des comptes publics pour toutes les questions relatives à la défense et aux situations d’urgence affectant la défense, la sécurité et la vie de la nation (code de la défense, notamment ses articles L. 1142-3 à 1142-5, R1143-1 à R.1143-8 et R. 1334-1 à 1334-4).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 69 -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -2134,7 +2070,6 @@ S’agissant de la politique transversale de défense et de sécurité nationale
 Le programme 134 « Développement des entreprises et régulations » contribue à la politique transversale de défense et de sécurité nationale au travers du commissariat aux communications électroniques de défense (CCED) qui est rattaché depuis 2018 au chef du service de l’économie numérique de la direction générale des entreprises (DGE). Ce service à compétence nationale (SCN) est chargé de garantir la satisfaction des besoins exprimés par les départements ministériels en matière de défense et de sécurité publique, dans le domaine des communications électroniques. Le CCED définit et fait réaliser les systèmes permettant d'assurer les interceptions légales de communications sur les réseaux des opérateurs, qu'il s'agisse d'interceptions requises par des magistrats (domaine judiciaire) ou d'interceptions de sécurité entrant dans le cadre de la protection de l'État et de ses intérêts économiques, de la sécurité nationale ou de la lutte contre le terrorisme. Il participe également à la définition des normes internationales en matière de communication mobile. Il travaille en liaison étroite avec le service du haut fonctionnaire de défense et de sécurité (HFDS) qu’il assiste de son expertise, notamment en ce qui concerne la gestion de crise du domaine des communications électroniques (télécommunications et audiovisuel).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Avant 2018, le CCED était rattaché au HFDS et dépendait budgétairement du programme 218. Depuis la loi de finances initiale pour 2018, les crédits du CCED ont été transférés à la DGE et sont désormais rattachés au programme 134.
 
@@ -2163,7 +2098,6 @@ Le programme « Facilitation et sécurisation des échanges » regroupe l’ense
 La DGDDI assure une mission essentielle de sécurisation des échanges et de protection des citoyens. À ce titre, elle participe à l’identification et à la lutte contre les menaces et les risques susceptibles de porter atteinte à la Nation et s’inscrit ainsi pleinement dans la stratégie de défense et de sécurité nationale.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 71 -->
 
 Le contexte récent d’intensification de la lutte contre le terrorisme illustre tout particulièrement cette dimension de l’action de la DGDDI. En effet, les services douaniers participent à la sécurisation du territoire national par les contrôles des mouvements transfrontaliers de personnes (contrôles des points de passage frontaliers et des points de passage autorisés). Dans le cadre de sa mission stratégique de surveillance des flux de marchandises et de voyageurs, la DGDDI assure un travail de recueil et d’analyse du renseignement.
 
@@ -2196,7 +2130,6 @@ Les montants indiqués au titre de 2019 le sont à titre prévisionnel.
 Piloté par le directeur général de la santé, le programme 204 est structuré autour des trois axes des politiques de santé conduites par l’État : la modernisation de l’offre de soins, la prévention et la sécurité sanitaire. L’action 11, intitulée « pilotage de la politique de santé publique », vise à structurer, rationaliser et mieux piloter les actions de santé publique. Elle intègre notamment la subvention pour charges de service public versée à l’Agence nationale de santé publique (ANSP). L’action 16, intitulée « Veille et sécurité sanitaire », est dédiée à la politique de prévention, de surveillance et de gestion des risques liés aux maladies et agents pathogènes émergents et ré-émergents, y compris les risques infectieux associés aux soins, ainsi que la politique de préparation et de gestion des urgences sanitaires.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### MANIERE DONT LE PROGRAMME PARTICIPE A LA POLITIQUE TRANSVERSALE
 
@@ -2217,7 +2150,6 @@ Avec l’objectif de répondre de manière la plus anticipée possible aux situa
 L’agence dispose d’un point unique de pilotage en centralisant toutes les informations significatives utiles à l’alerte des autorités sanitaires compétentes et à l’organisation de la réponse de l’agence quel que soit le niveau de l’alerte et le type de réponse épidémiologique ou sanitaire (mobilisation de la réserve sanitaire et des stocks stratégiques).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 73 -->
 
 La capacité à anticiper et réagir avec toute l’efficacité et la réactivité nécessaire aux diverses situations sanitaires exceptionnelles est une priorité majeure pour l’ANSP. Cette préoccupation trouve désormais sa réponse dans la mise en place d’une organisation solide et structurée de veille, d’alerte et de réponse.
 
@@ -2256,7 +2188,6 @@ La mise en œuvre de la politique de sécurité sanitaire est assurée, sous l�
 Le directeur général de la santé agit en étroite concertation avec d’autres départements ministériels (direction générale de l’alimentation, direction générale du travail, direction générale de la prévention des risques, direction de l’eau, direction générale de la concurrence, de la consommation et de la répression des fraudes, direction des études économiques et de l’évaluation environnementale, etc.) et la caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS). Il s’appuie en outre sur l’expertise du haut conseil de la santé publique, du réseau des centres nationaux de référence, des agences régionales de santé ainsi que celle d’agences de sécurité sanitaire telles que l’ANSM, l’ANSES et plus récemment de l’ ANSP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les agences régionales de santé (ARS) et les opérateurs de sécurité sanitaire (ANSM, ANSES, etc.) contribuent également dans le cadre de leurs missions à l’organisation de la réponse aux urgences sanitaires et à la gestion des situations de crise sanitaire.
 
@@ -2285,7 +2216,6 @@ Les services de police concourant à l'action 1 sont les effectifs de la directi
 L'action 4 « Police des étrangers et sûreté des transports internationaux » correspond aux moyens affectés à la sûreté des transports internationaux, ports, aéroports et trains internationaux. Pour l'action 4, ce sont principalement les effectifs de la direction centrale de la police aux frontières (DCPAF) qui concourent à cette action de sécurisation des moyens et des infrastructures de transports placés sous sa responsabilité, avec l'appui des effectifs de la sécurité publique et des compagnies républicaines de sécurité.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 75 -->
 
 L’action 5 « Missions de police judiciaire et concours à la justice » correspond aux moyens consacrés par la direction centrale de la police judiciaire (DCPJ) en matière de lutte contre le terrorisme.
 
@@ -2306,7 +2236,6 @@ Face à la menace persistante, la police nationale a également renforcé sa pr�
 - Mettre en place des dispositifs de formation dédiée à la lutte contre le terrorisme Afin de prévenir la menace terroriste et la conduite à tenir en cas d’attaque, la police, au travers de la DCRFPN, a mis en place des formations articulées autour de la lutte contre le terrorisme et les tueries de masse, le secourisme opérationnel aux victimes et la prévention du sur-attentat. Particulièrement sollicité pour assurer les gardes statiques, les missions VIGIPIRATE et les missions de protection des personnalités françaises et étrangères (861 ETPT mobilisés en 2017), l'ensemble des 60 compagnies de CRS ont été formées. Également soucieuse de développer une culture de la sécurité élargie à l’ensemble de la société civile, la DCRFPN a mis en place une mallette pédagogique relative à la prévention des risques terroristes destinée aux agents privés de sécurité. D'une durée de 13 heures, la formation est dispensée depuis septembre 2017 au bénéfice de formateurs non policiers (GRETA), qui se chargent en retour de la diffuser auprès de leurs agents privés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - Accompagner le développement de la vidéoprotection Le développement de la vidéoprotection et le plan de sécurisation des transports permettent aux services de la police nationale d’accroître leur surveillance des menaces qui pèsent sur le territoire. Une attention particulière est apportée à la plaque parisienne, en raison de la densité de population et des réseaux de transport en commun, de la présence d’institutions gouvernementales et internationales, ou de sites vitaux. Ainsi, la préfecture de police de Paris peut s’appuyer sur les caméras déployées et les partenariats passés avec les acteurs locaux (collectivités et opérateurs) issus du plan de vidéoprotection pour Paris.
 
@@ -2325,7 +2254,6 @@ En matière de répression, la lutte contre le terrorisme est principalement men
 Depuis la circulaire du Garde des Sceaux du 18 décembre 2015 relative à la lutte contre le terrorisme, la coordination de la réponse judiciaire implique que la saisine de la DCPJ demeure le principe en cas de commission d’attentat sur le territoire national,
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 77 -->
 
 Travaillant en coopération avec la DGSI, la DRPJ de Paris, le SCPTS, EUROPOL, INTERPOL et les services étrangers spécialisés, la SDAT est chargée des enquêtes qui lui sont confiées par le parquet de Paris. En 2017, la sous-direction a ainsi été saisie de 75 nouvelles enquêtes (dont 39 liées aux filières djihadistes, 25 liées à l'islam radical et 8 liées au terrorisme séparatiste). Au 30 juin 2018, on dénombrait 205 dossiers en cours en matière de terrorisme. Au-delà des enquêtes qu’elle est amenée à traiter, la SDAT coordonne également les enquêtes diligentées par les DIPJ et DRPJ qui ne font pas l’objet d’une saisine du parquet de Paris, mais qui mettent en cause des individus radicalisés (faits d’apologie, de menaces ou de provocation à commettre des actes de terrorisme, des disparitions inquiétantes susceptibles de s’identifier à un départ dans une zone de combat, etc.) et qui sont susceptibles, à terme, de déboucher sur l’ouverture d’une enquête terroriste et une saisine du parquet de Paris. En 2017, 404 dossiers ont ainsi été ouverts, aboutissant à 251 placements en garde à vue et 92 déferrements devant l’autorité judiciaire. La multiplication des attentats perpétrés sur le sol français et du nombre de ressortissants français candidats au djihad, a conduit la SDAT à une restructuration interne ayant abouti à la montée en puissance des équipes chargées du traitement de l'islam radical. Cette réorganisation s'est accompagnée du développement de groupes techniques affectés à la filature et à l'interpellation mais aussi à l'analyse des supports numériques et enfin à la surveillance et l'analyse du cyber-terrorisme. A titre d'illustration, la brigade d'assistance en téléphonie, cyber-investigation et analyse criminelle (BATCIAC) a permis en 2017 l'identification et la neutralisation de 3 cellules terroristes. Face à l’ampleur des attaques terroristes, seule la SDAT, service d’enquête spécialisé à compétence nationale, est en mesure de coordonner les multiples investigations menées de front par les services co-saisis (DGSI, DRPJ de Paris) sur l’ensemble du territoire, ainsi qu’à l’étranger.
 
@@ -2342,7 +2270,6 @@ Déjà renforcés en 2016 et en 2017, les services de renseignement de la police
 Pour continuer à mobiliser sur le long terme les forces de police, un vaste plan de recrutement, s’échelonnant sur trois ans, a été mis en œuvre à partir de 2015 dans le cadre du PLAT, du PDS et du plan de lutte contre l’immigration clandestine (PLIC). Au total, la police a ainsi bénéficié de 4 417 créations d’emplois sur la période 2015-2017 et devrait être renforcée de 6 963 emplois supplémentaires d’ici 2022 (1.376 effectifs en 2018, 1.744 en 2019, 1.781 en 2020 et 1.031 en 2021 et 2022). Ces renforts serviront principalement à renforcer les forces de police aux frontières, les unités de police de sécurité du quotidien ainsi que les services de renseignement. Sur la période 2018-2022, les services anti-terroristes bénéficieront ainsi du renfort de 1 765 emplois supplémentaires.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Parallèlement, le dispositif de formation des nouvelles recrues monte en puissance. En 2018, 2 774 élèves gardiens de la paix auront achevé leur scolarité et rejoint les services de police. Ils seront 3 501 en 2019 et  3 881 en 2020 (contre 488 en 2012).
 
@@ -2357,7 +2284,6 @@ En outre, afin d’épauler les forces de sécurité dans leurs missions, le Gou
 Les activités de sûreté des moyens de transports nationaux et internationaux assurées par les policiers de la DCPAF et sous sa coordination (DCPAF-SNPF) participent pleinement à la politique de défense et de sécurité nationales ainsi que la lutte contre le terrorisme. En 2017, 318 ETPT ont été consacrés à ces missions (339 en 2016). La division « sûreté » de la DCPAF joue un rôle stratégique de coordination et d’interface auprès des services territoriaux, mais intervient également en sa qualité d’expert dans le recrutement et les formations aux métiers de la sûreté.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 79 -->
 
 Au sein des structures territoriales, ce sont 312 ETPT (334 en 2016) qui exercent les missions de sûreté sur l’ensemble des aéroports, ports et réseaux ferrés internationaux. Ils encadrent les agents privés en charge des postes d’inspection filtrage, activité qui revêt une importance particulière dans le contexte post-attentat et de lutte contre l’immigration clandestine. Ils assurent également la gestion de la délivrance des badges d’accès aux zones réservées et le suivi des procédures en cas de colis suspects. La zone de compétence de la DCPAF est très large puisqu’elle compte 30 aéroports civils (dont 10 dans les départements et collectivités d’outre-mer), 13 installations portuaires, les réseaux ferrés et notamment les liaisons internationales et tout particulièrement le lien fixe transmanche. Les services de la DCPAF sont assistés des effectifs de la sécurité publique, de la préfecture de police de Paris, des CRS et de la DGSI, et collaborent en outre à la lutte antiterroriste par la transmission d’informations aux directions spécialisées. Les unités routières des CRS ont notamment été mobilisées dans le cadre des dispositifs de surveillance et de contrôles fixes ou mobiles des axes routiers mais également des frontières intérieures terrestres. Par ailleurs, la présence policière s’est accrue dans les gares depuis la tentative d’attaque terroriste à bord d’un train THALYS reliant Bruxelles à Paris, en août 2015. Désormais, des patrouilles embarquées de la DCPAF sont présentes dans la majorité des trains THALYS.
 
@@ -2376,7 +2302,6 @@ Plus généralement, dans le cadre de la lutte contre le terrorisme en Europe, o
 Force armée chargée de missions de police et de défense, en France, à l’étranger et au sein des armées, la gendarmerie concourt, en coordination avec les autres acteurs (administrations, opérateurs, collectivités), à la protection du territoire, en remplissant notamment des missions de police administrative et de police judiciaire. Sur près de 95 % du territoire national, elle occupe une place essentielle dans l’organisation du dispositif de sécurité et de défense visant à protéger la France et ses ressortissants, garantir la continuité de l'action de l’État, préserver notre souveraineté et répondre à une crise majeure. Dès lors, la gendarmerie nationale contribue à la défense et à la sécurité nationale sur les axes stratégiques du DPT « renforcer les capacités de connaissance et d’anticipation », « protéger la population et le territoire » et « intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### Consolider les capacités de connaissance et d’anticipation
 
@@ -2389,7 +2314,6 @@ La nécessité de donner tout son sens à la mission de renseignement au sein de
 Enfin, les modules RENS et OPS (respectivement adossés aux fichiers GSI et GIPASP) de la base de données de sécurité publique de la gendarmerie (BDSP) sont en cours de refonte et devraient donner lieu à un déploiement applicatif fin 2018. La modernisation de ces outils incontournables dédiés respectivement au renseignement pour le premier et au traitement des interventions opérationnelles pour le second permettront à l’Institution d’évoluer avec une plus grande efficacité dans ses missions quotidiennes et de faire face aux grands enjeux sécuritaires.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 81 -->
 
 ### Protéger la population et le territoire
 
@@ -2404,7 +2328,6 @@ La participation de la gendarmerie à la protection des matières nucléaires s'
 La menace terroriste djihadiste qui pèse sur la France depuis janvier 2015 a amené l’autorité politique à déclencher, dans l’urgence, l’opération Sentinelle consistant, pour les Armées, à contribuer à la lutte contre le terrorisme au travers de missions de sécurisation réalisées sur l’ensemble du territoire national, sous réquisition de l’autorité civile et en complément des forces de sécurité intérieure. Face à ce nouveau paradigme et à la nécessaire coordination entre armée de terre et gendarmerie, il a été décidé en début d’année 2017 la production d’un document commun intitulé « mémento de procédures tactiques des actions conjointes sur le territoire national entre les unités de l’armée de terre et celles de la gendarmerie nationale ». Sans portée normative mais à vocation opérationnelle, ce document synthétique renforce l’ancrage de la GN dans la communauté militaire, conforte le rôle de l’armée de terre sur le territoire national et valorise les synergies. Il a été signé le 10 juillet 2018 par le directeur des opérations et de l’emploi et le sous-chef « opérations aéroterrestres » de l’armée de terre.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### Lutter contre le terrorisme
 
@@ -2419,7 +2342,6 @@ La gendarmerie poursuit sa montée en puissance en matière de préparation et d
 Acteur de la sécurité globale, la gendarmerie participe à l’engagement des forces armées à l’extérieur du territoire. Cette capacité de projection et de participation aux OPEX s’inscrit dans une logique de complémentarité avec les armées, au sein des dispositifs mis en place par la communauté internationale ou par la France. Il s’agit d’interventions, pour des durées généralement supérieures à six mois, dans l'un des cadres juridiques servant de fondement aux opérations extérieures auxquelles la France prend part (ONU, OTAN, UEO, Union Européenne...).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 83 -->
 
 Dans cette perspective, la gendarmerie assure principalement des missions d’accompagnement des forces (détachements prévôtaux), de préservation des intérêts nationaux ou internationaux (essentiellement la protection, à l'étranger, d'emprises diplomatiques et de diplomates), de réforme de systèmes de sécurité étrangers (renforcement et formation de forces de police locales), et enfin de participation aux interventions extérieures de secours d’urgence (sécurisation des actions humanitaires militaires ou civiles).
 
@@ -2452,7 +2374,6 @@ La préparation et la gestion des crises consistent en :
 - l’identification des risques et menaces potentiels, émergents ou avérés, dont les menaces nucléaires, radiologiques, biologiques et chimiques ou explosives ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - l’anticipation des crises (préparation et diffusion des plans d’alerte et d’intervention, conception, réalisation et évaluation d’exercices) ;
 
@@ -2501,7 +2422,6 @@ Action n°13 : Soutien aux acteurs de la sécurité civile
 Dans le cadre de la coordination des acteurs de la sécurité civile, la DGSCGC, en tant que garante de la cohérence de la sécurité civile au niveau national, est la coordonnatrice des acteurs de la sécurité civile, principalement les sapeurs-pompiers, volontaires et professionnels.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Défense et sécurité nationale DPT 85 -->
 
 La réduction de l’accidentologie des sapeurs-pompiers en service commandé, la promotion des orientations nationales prioritaires pour les services départementaux d’incendie et de secours (à ce titre la formation) et l’adhésion des départements au programme ANTARES sont ses objectifs principaux. ANTARES est le volet « sécurité civile » de l’infrastructure nationale partageable des transmissions (INPT), réseau radio du ministère de l’intérieur qui permet l’interopérabilité des communications entre les différents acteurs de la sécurité intérieure (sécurité publique et sécurité civile). Depuis 2015, l’INPT peut être utilisée par les militaires de l’opération Sentinelle ainsi que par ceux présents sur certaines emprises du ministère des armées et œuvrant au maintien de la sécurité civile.
 
@@ -2524,7 +2444,6 @@ Issu de la volonté exprimée par l’État dans le Livre blanc de la défense e
 Enfin, la sous-direction des moyens nationaux (SDMN) de la DGSCGC, par son activité opérationnelle, participe pleinement à la politique de défense et de sécurité nationale. Les services de déminage sont à ce titre particulièrement sollicités dans le contexte actuel de menace terroriste.
 
 <!-- p. 87 -->
-<!-- entete-page: ANNEXES -->
 
 # Défense et sécurité nationale
 
@@ -2533,7 +2452,6 @@ Enfin, la sous-direction des moyens nationaux (SDMN) de la DGSCGC, par son activ
 ### DÉFENSE ET SÉCURITÉ NATIONALE
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Défense et sécurité nationale DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 

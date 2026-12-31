@@ -133,7 +133,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Aide publique au développement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -152,7 +151,6 @@ Dans un contexte de maîtrise des dépenses publiques, les deux principales comp
 Le pilotage de la politique d’investissement solidaire et durable est renforcé, au niveau central comme dans les pays partenaires. Le CICID a ainsi acté que les ministres concernés par la mission APD feront le point annuellement sur la progression vers l’atteinte des objectifs fixés en 2023. Dans les pays partenaires, l’ambassadeur continuera de s’appuyer sur les dispositifs mis en place par la loi du 4 août 2021, conseil local de développement et stratégie unique de l’Équipe France. La dimension partenariale de l’aide est renforcée tant avec les pays partenaires qu’avec les acteurs non-étatiques, dans une logique de co-bénéfice et d’efficacité sur le terrain. La dimension partenariale est également renforcée avec les collectivités territoriales, les acteurs du volontariat et de la recherche, les diasporas et le secteur privé. Cette mobilisation s’inscrit dans la continuité du sommet pour un nouveau pacte financier mondial, dans l’optique d’identifier des solutions créatives et concrètes pour répondre aux grands défis du développement et de la lutte contre le dérèglement climatique. La mise en œuvre de la politique d’investissement solidaire et durable par le Gouvernement repose en particulier sur les crédits budgétaires de la mission interministérielle « Aide publique au développement » qui regroupe les crédits des deux principaux programmes concourant à cette politique : le programme 110 « Aide économique et financière au développement », mis en œuvre par le ministère de l’économie, des finances et de l’industrie (MEFI), et le programme 209 « Solidarité à l’égard des pays en développement », mis en œuvre par le ministère de l’Europe et des affaires étrangères (MEAE). En sus de ces deux principaux programmes, la mission comprend également deux programmes d’une ampleur budgétaire moindre, à savoir le programme 365 consacré au « Renforcement des fonds propres de l’Agence française de développement » supervisé par le MEFI qui permet de doter l’AFD en capital, et le programme 370 « Biens mal acquis », géré par le MEAE et créé en loi de finances pour 2022 pour mettre en œuvre les engagements de la France en matière de restitution des biens mal acquis. Enfin, ce projet de loi de finances conforte le financement du Fonds de solidarité pour le développement (FSD) consécutivement à la réforme en 2021 de la loi organique relative aux finances publiques, avec la création d’un programme budgétaire dédié permettant d’améliorer l’information du Parlement et des citoyens sur l’utilisation des fonds. Ce programme sera exempté de toute mesure de régulation en gestion afin de sécuriser le caractère spécifique du FSD, initialement créé grâce aux recettes perçues de la taxe sur les transactions financières et la taxe sur les billets d’avion. Les crédits regroupés au sein de la mission APD transitent par trois canaux : la coopération bilatérale (aide directe à un pays partenaire), la coopération européenne (aide mise en œuvre par la Commission européenne), et la coopération multilatérale hors Union européenne (aide mise en œuvre par les organisations internationales). Les crédits d’aide bilatérale abondent des instruments complémentaires : aide projet, aide budgétaire sectorielle ou globale, prêts concessionnels, coopération technique, subventions à des opérateurs et à des ONG ou allègement de la dette des pays en développement. Une partie de ces crédits est mise en œuvre par l’AFD, agence pivot de la mise en œuvre de la politique de développement française, dans le cadre du contrat d’objectifs et de moyens (COM) qui la lie à l’État, et fixe les moyens, les objectifs et la trajectoire financière de l’Agence.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRESENTATIFS DE LA MISSION
 
@@ -171,7 +169,6 @@ Précisions méthodologiques
 Cet indicateur rapporte le montant des frais généraux (dépenses de personnel, dépenses de fonctionnement, autres frais administratifs) au produit net bancaire du groupe Agence française de développement (AFD). Il a été créé en PLF 2021. Cet indicateur fait l’objet d’une réévaluation dans le cadre de la négociation du nouveau Contrat d’objectifs et de moyens de l’AFD en cours de finalisation, suite aux conclusions du Comité interministériel de coopération internationale et du développement tenu en juillet 2023. Il s’agit donc à ce stade de la reprise de la cible prévisionnelle élaborée antérieurement. Elle sera amenée à évoluer d’ici le rapport annuel de performances (RAP 2025), au regard de l’évolution du contexte international (et notamment de l’évolution des taux).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -209,7 +206,6 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -272,7 +268,6 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -320,7 +315,6 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -365,7 +359,6 @@ Afin d’allouer une aide mieux ciblée sur les priorités géographiques et sec
 - Promouvoir les droits des femmes et l’égalité femmes-hommes, notamment en soutenant les organisations féministes et les institutions de promotion des droits des femmes ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 - Aider nos partenaires à lutter contre l’immigration irrégulière et les filières clandestines.
 
@@ -382,7 +375,6 @@ Sur le plan bilatéral, le programme contribue notamment à soutenir l’activit
 En complément du programme 110, le programme 384, mis en place à compter de 2025 et piloté par le MEAE, poursuit la mission du Fonds de solidarité pour le développement (FSD) pour le financement de certaines contributions multilatérales suivies par le MEFI : la contribution française à la Facilité internationale de financement pour la vaccination (IFFIm) de l’Alliance pour les vaccins GAVI, et une partie de la contribution française au Fonds vert pour le climat.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 La France veille à la complémentarité entre son action bilatérale et son action multilatérale, dans son rôle d’actionnaire, de financeur et de partenaire dans la mise en œuvre de projets conjoints avec les banques et organismes multilatéraux. Il s’agit à la fois d’agir sur la définition des priorités et des stratégies au sein des institutions multilatérales, d’accroître la visibilité et la portée de l’aide bilatérale française et de toucher des secteurs ou des pays difficilement accessibles pour un bailleur intervenant seul. En tant que gouverneurs pour la France des banques multilatérales de développement (BMD), le ministre de l’économie, des finances et de l’industrie et le directeur général du Trésor sont particulièrement impliqués dans la mise en œuvre de cette complémentarité. Dans le contexte de baisse des moyens consacrés à l’aide publique au développement à partir de 2025, la poursuite d’une politique ambitieuse d’évaluation reste cruciale, au service de l’optimisation des ressources mobilisées et d’un pilotage efficient. A ce titre, l’unité dédiée au sein du MEFI réalise l’évaluation de dispositifs de l’aide publique au développement, en coordination avec les unités du MEAE et de l’AFD ; les indicateurs associés aux objectifs de performance du programme complètent ce travail. Enfin, le MEFI, en lien étroit avec le MEAE, apportera son concours à la mise en place de la commission d’évaluation de l’aide publique au développement.
 
@@ -409,7 +401,6 @@ La France veille à la complémentarité entre son action bilatérale et son act
 ##### INDICATEUR 2.3 : Frais de gestion du programme 110
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -437,7 +428,6 @@ Sources des données : DG Trésor / Banques multilatérales de développement
 Le calcul de l’indicateur intègre les dons et comptabilise l’élément concessionnel des prêts accordés de manière à pouvoir obtenir un indicateur global de répartition géographique. Afin d’obtenir un indicateur agrégé, l’indicateur est ensuite pondéré en fonction de la contribution française à chacun de ces fonds (part en % à la dernière reconstitution du fonds).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p018-t136 pages=18 -->
 - **Titre** : Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds sont des estimations pour l’année 2023)
@@ -500,7 +490,6 @@ Précisions méthodologiques
 Sources des données : DG Trésor / Institutions multilatérales de développement
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 Périmètre : Programme 110 (contributions multilatérales) et taxes affectée
 
@@ -515,7 +504,6 @@ Indicateur Santé par institution : (Les données pour 2023 sont des estimations
 [^1]: [1] Voir le rapport conjoint des Banques multilatérales de développement sur la finance verte pour l’année 2018 intitulé « Joint report on multilateral development banks’ climate finance ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -562,7 +550,6 @@ Le renforcement de l’efficacité des politiques d’aide publique au développ
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 Précisions méthodologiques
 
@@ -617,7 +604,6 @@ Les variations à la hausse ou la baisse de ces sous-indicateurs doit être inte
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -646,7 +632,6 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 À noter enfin qu’une part importante des frais de gestion ici calculés et affichés ne sont pas portés par nos contributions mais payés par les clients eux-mêmes, par exemple via les intérêts qu’ils payent sur les prêts concessionnels.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -683,7 +668,6 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t152 pages=24 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -734,7 +718,6 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -763,7 +746,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -787,7 +769,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 Il n’y a pas d’évolution du périmètre du programme 110 en 2025.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ### Dépenses pluriannuelles
 
@@ -819,7 +800,6 @@ Il n’y a pas d’évolution du périmètre du programme 110 en 2025.
 Compte-tenu de nombreux engagements pluriannuels du programme 110 (fonds multilatéraux pour lesquels les engagements portent généralement sur trois ans, nature pluriannuelle des projets mis en œuvre par l’aide bilatérale, bonifications pour les prêts aux États étrangers de l’Agence française de développement), le montant annuel des crédits de paiement (CP) n’est jamais égal au montant annuel des autorisations d’engagement (AE). Pour un certain nombre d’engagements, les paiements s’étalent sur plusieurs années, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 ### Justification par action
 
@@ -849,7 +829,6 @@ Le programme 110 comprend des contributions aux actions conduites en particulier
 La France accorde également des prêts à certaines institutions internationales à des taux concessionnels, par exemple à l’Association internationale de développement (AID), guichet concessionnel de la Banque mondiale ou encore au Fonds vert pour le climat. Pour soutenir plus directement certaines de ses priorités, la France cofinance avec les institutions multilatérales certaines initiatives communes. Ainsi, dans le cadre de la présidence française du G7, lors du sommet de Biarritz du 24 au 26 août 2019, la France s’est engagée à cofinancer des actions en faveur de l’entrepreneuriat des femmes en Afrique et de la mobilisation des ressources intérieures dans les pays en développement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Ces différentes participations et contributions permettent d’aider efficacement les pays en développement et de démultiplier l’impact des contributions françaises au-delà de ce que le seul effort bilatéral permettrait. Elles sont complétées par les contributions liées à la recapitalisation des banques multilatérales de développement, imputées sur le programme 731 « Opérations en capital intéressant les participations financières de l’État ».
 
@@ -870,7 +849,6 @@ Bonifications du prêt de l’AFD accordé à l’AID : 14,2 M€ en CP La Franc
 Nouveaux fonds fiduciaires Banques multilatérales : 15 M€ en AE et 17,5 M€ en CP Les contributions aux fonds fiduciaires logés dans les institutions multilatérales permettent au pays donateur de mettre l’accent sur des thématiques particulières et/ou lancer des initiatives innovantes en lien étroit avec les priorités sectorielles ou géographiques du donateur. En 2025, est prévue une contribution, à hauteur de 15 M€ en AE et 17,5 M€ en CP, à un nombre limité de fonds fiduciaires de Banques multilatérales dont la France est membre (Banque africaine de développement et Banque mondiale), en ciblant des fonds correspondant à des priorités thématiques françaises mises en avant lors du Sommet pour un nouveau pacte financier mondial en juin 2023, priorités reprises dans le « 4P », le Pacte de Paris pour les peuples et la planète. La Cour des comptes avait notamment souligné, dans un rapport publié en avril 2023, l’absence de participation de la France à ce type de fonds, contrairement à l’Allemagne et au Royaume-Uni.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Afin de diversifier ses modalités d’intervention multilatérale, en plus des contributions aux grands fonds concessionnels (AID, FAD) ou aux grands fonds verticaux climatiques (Fonds vert pour le climat, Fonds pour l’environnement mondial) qui sont celles qui permettent d’avoir la plus grande influence et d’avoir un effet de levier important au niveau des institutions, la France contribuera en 2025 à trois initiatives :
 
@@ -889,7 +867,6 @@ Fonds d’aide au commerce : 0,4 M€ en AE et 2,4 M€ en CP La France contribu
 La question du développement par et grâce au commerce est considéré par la direction générale de l’OMC comme l’un des leviers importants de l’organisation.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 Pour la période 2024-2026, il a été prévu que la France apporte un soutien aux fonds OMC à hauteur de 7 M€ (6,6 M€ d’AE en 2024 et 0,4 M€ d’AE en 2025), en veillant à soutenir prioritairement les Pays les Moins Avancés (PMA), et en privilégiant une participation sur des fonds où la France est plus visible en tant que donateur et vers des activités en faveur du développement durable. L’objectif de ce rehaussement est de renforcer l’assistance technique sur les thématiques de l’agriculture et de la pêche, prioritaires pour les PED et PMA pour aider ces Membres à se conformer aux normes et standards OMC. Les contributions se répartissent comme suit sur 2024 et 2025 :
 
@@ -918,7 +895,6 @@ La France a annoncé en février 2018 lors du Conseil des gouverneurs sa contrib
 Des contributions volontaires sont accordées chaque année à l’OCDE pour répondre à la nécessité de financer des projets en lien avec des priorités politiques portées à haut niveau (à l’instar du Sommet pour un nouveau pacte financier mondial de juin 2023). Pour 2025, à la suite de la mise en place du Forum du Total official support for sustainable development (TOSSD) hébergé à l’OCDE et l’émergence de nouvelles thématiques par exemple des études statistiques concernant les pays en développement, des contributions additionnelles à l’OCDE sont envisagées afin de renforcer l’influence française sur ces enjeux statistiques d’aide publique au développement et plus largement sur les questions multilatérales prioritaires à l’OCDE.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ###### Initiatives pour l’entrepreneuriat : 0,3 M€ en AE et en CP
 
@@ -945,7 +921,6 @@ Après un second versement de 1,2 M€ en 2023, le versement s’élèvera à 3,
 Fonds fiduciaire Lutte anti-blanchiment (LAB) / Lutte anti-terrorisme (LAT) : 0,8 M€ en AE et 0,2 M€ en CP La France participe depuis 2008 au financement du fonds fiduciaire Topical Trust Fund dédié à la lutte contre le blanchiment de capitaux et le financement du terrorisme (LAB/LAT), créé par le Fonds monétaire international (FMI). Ce fonds finance les évaluations des dispositifs nationaux LAB/LAT effectuées par le FMI, ainsi que des missions d’assistance technique en faveur des pays émergents qui rencontrent des difficultés dans le renforcement de leur dispositif de lutte contre le blanchiment de capitaux et le financement du terrorisme (LBC-FT). Un engagement de
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 0,5 M$ a été réalisé sur la période 2009-2013 et renouvelé en 2014 pour cinq ans pour un montant de 1 M$. La France a confirmé son engagement en 2019 pour la troisième phase du fonds à hauteur de 0,82 M€ pour la période 2020-2025. Il est prévu un renouvellement de la contribution française à hauteur de 0,8 M€, engagés en 2025 avec décaissement de la première tranche à hauteur de 0,2 M€.
 
@@ -968,7 +943,6 @@ Initiatives en faveur de la mobilisation des ressources intérieures – Action 
 ###### Assistance macro-financière plus (AMF+) en faveur de l’Ukraine : 100,3 M€ en AE et en CP
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Établie par le règlement (UE) 2022/2463 du Parlement européen et du Conseil du 14 décembre 2022, l’Assistance macro-financière plus (AMF+) vise à octroyer des prêts à l’Ukraine, pour un montant maximal de 18 Md€, afin de contribuer à combler le déficit de financement de l’Ukraine en 2023, et à financer la réhabilitation des infrastructures critiques. Afin de renforcer la concessionnalité des prêts à l’Ukraine, le coût des intérêts est pris en charge par l’Union Européenne, via le budget européen et des contributions bilatérales des États membres. Au titre de sa quote-part, calculée au prorata du revenu national brut (RNB) de la France dans le RNB total de l’Union, la contribution maximale française est évaluée à 480 M€ sur la période 2024-2027, soit un montant maximum de 120 M€ par an. Ce coût est évalué à 100 M€ pour 2025. Par ailleurs, est prévu le versement de 0,3 M€ au titre des frais de gestion annuels associés au trust fund recevant la garantie de la Banque européenne d’investissement (BEI), accordée à l’Ukraine : le coût total est estimé à 3 M€ étalé sur 10 ans. 4 - ENVIRONNEMENT : 0,2 M€ en AE et 144,2 M€ en CP
 
@@ -991,7 +965,6 @@ Ce nouveau fonds fiduciaire a été officiellement créé lors du conseil du FEM
 Fonds Pertes et Préjudices (L&D) : 30 M€ en CP Lors de la COP27 en 2022, a été actée la création d’un fonds « de réponse aux pertes et préjudices » qui vise les répercussions néfastes et les dégâts du changement climatique, économiques et non économiques, résultant de la combinaison de trois facteurs concomitants : les aléas liés au changement climatique, l’exposition et la vulnérabilité à ces aléas. Les modalités d’opérationnalisation de ce fonds ont été actées lors de la COP28 en 2023, à la suite de travaux auxquels la France a contribué de manière significative.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 Lors de la COP28, en séance plénière, le Président de la République a annoncé une contribution de la France au Fonds pouvant aller « jusqu’à 100 M€ » en fonction de la montée en charge de l’activité de ce Fonds, de son opérationnalisation en suivant des principes de bonne gouvernance et aussi en fonction du respect de l’objectif de ciblage de son action sur les pays vulnérables. Il est en effet important que la France, qui a soutenu les négociations préalables à la création de ce fonds et qui est très impliquée dans les négociations climat, soutienne sa mise en œuvre effective en 2024 et 2025. Compte-tenu de son implication dans ce fonds et du montant de sa contribution, la France dispose d’un siège qu’elle occupe au Conseil du Fonds, à l’instar de l’Italie et de l’Allemagne. Ainsi, il est convenu de mettre en œuvre une contribution de la France à hauteur de 50 M€ dans un premier temps, engagée en 2024 et décaissée à hauteur de 20 M€ en 2024. Les crédits inscrits en 2025 couvriront les restes à payer soit 30 M€.
 
@@ -1006,7 +979,6 @@ La chronique de versements prévus en 2025 pour le Fonds vert pour le climat dev
 D’une part, et comme exposé ci-dessous, le coût estimé de la bonification du prêt au Fonds vert qui devait être effectué et décaissé en 2025, ne permet pas d’effectuer cette opération l’année prochaine et contraint la France, en consultation avec le Fonds vert, à repousser cette opération à l’année 2026. Ainsi, le coussin de précaution de 83 M€ dont il était prévu par la convention signée avec le Fonds vert et la BIRD qu’il soit versé en même temps que la conclusion de l’accord de prêt, n’aura pas à être versé en 2025, et sera repoussé en 2026. D’autre part, en raison du contexte budgétaire extrêmement contraint pour l’année 2025, il est proposé à titre exceptionnel, malgré l’engagement déjà pris par la France en 2023, de revoir légèrement le calendrier de décaissement de la contribution de la France au Fonds vert pour le climat. Ainsi, aucun crédit budgétaire ne sera versé sur le programme 110 au titre du Fonds vert en 2025, ce versement sera décalé d’un an (ainsi que le paiement prévu en 2026 au titre du programme 110). Néanmoins, la part du versement portée par le programme 384 (142 M€) sera quant à elle payée en 2025 conformément au calendrier initial.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ###### Bonifications des prêts de l’AFD au Fonds vert pour le climat : 4,2 M€ en CP
 
@@ -1023,7 +995,6 @@ Les contributions françaises se sont élevées à 388 M$ pour la période 1991-
 Bonifications pour le Fonds pour les technologies propres (CTF) : 2,7 M€ en CP Lors du sommet du G8 de juillet 2008, les chefs d’État et de gouvernement ont approuvé la création de fonds d’investissement pour le climat, dont le Fonds pour les technologies propres (Clean Technologies Fund - CTF), administré par la Banque mondiale. À cette occasion, la France s’est engagée à contribuer à hauteur de l’équivalent en euros de 500 M$, cette contribution prenant la forme, d’une part, d’un prêt très concessionnel réalisé pour le compte et au risque de l’État par l’AFD et, d’autre part, d’un apport de projets par l’AFD (à hauteur de 200 M$). Le prêt d’un montant de 203 M€ (équivalent de 300 M$ à la date de l’engagement) et d’une durée de 20 ans dont 10 ans de différé du remboursement du principal, a été versé fin 2010. Le taux d’intérêt du prêt est fixé à 0,75 %, ce qui traduit le haut niveau de concessionnalité consenti. Les bonifications d’intérêt versées par l’État à l’AFD au titre de la présente ligne ont pour objet de neutraliser le coût pour l’AFD de ce prêt. Le coût budgétaire total, étalé sur toute la durée de vie du prêt, a été initialement évalué à 135 M€ (somme engagée en 2009), puis ramené à 76 M€ en raison de conditions de financement de l’AFD très favorables à l’époque (les AE non utilisées ont été annulées en 2011). Le besoin de CP pour 2025 est de 2,7 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ###### FAST-Infra : 0,4 M€ en CP
 
@@ -1046,7 +1017,6 @@ En parallèle, les négociations pour la 21e reconstitution de l’AID se tienne
 ###### Fonds africain de développement (FAD) : 183,2 M€ en CP
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 Le Fonds africain de développement (FAD) constitue le guichet concessionnel de la Banque africaine de développement (BAfD) et est reconstitué selon un cycle triennal. Comme l’AID à la Banque mondiale, il fournit des ressources aux pays africains à faibles revenus pour financer des projets initiés par ces derniers et assurer une assistance technique en matière d’études et de renforcement des capacités. Les discussions de reconstitution du FAD-16, couvrant la période 2023-2025, se sont tenues en 2022. La contribution française au FAD-16 s’élève à 560 M€, à laquelle s’ajoute une compensation de dons de 22,6 M€ au titre des précédentes reconstitutions, soit un total de 582,6 M€. L’adoption d’un calendrier de paiements accéléré sur trois ans de 36,4 M€ a permis de ramener le coût total à 546,3 M€. Ce montant a été engagée en totalité en 2023. Le montant prévu en 2025 correspond au troisième versement à hauteur de 183,2 M€ en CP.
 
@@ -1063,7 +1033,6 @@ Le Fonds international de développement agricole (FIDA) est une institution fin
 La France a très fortement augmenté sa contribution au FIDA lors des trois dernières reconstitutions : FIDA-11 (période 2019-2021), FIDA-12 (2022-2024) et FIDA-13 (2025-2027). Pour FIDA-13, la France a joué le rôle de « champion » de cette reconstitution : cet engagement s’est concrétisé par un plaidoyer en faveur de FIDA-13 lors des grandes échéances de l’année 2023 (réunions G7 et G20, Sommet pour un nouveau pacte financier mondial) ainsi que par l’accueil à Paris, les 14 et 15 décembre 2023, de la dernière réunion de l’exercice de reconstitution et d’annonce des contributions. Fin 2023, la France a porté sa contribution financière à hauteur de 150 M$ (+30 % en dollars), soit 135 M€ engagés en 2024 et décaissés sur trois ans, confortant sa place de 2e contributeur du FIDA. Cette augmentation est notamment justifiée par la situation très dégradée de la sécurité alimentaire mondiale dans le contexte de la guerre en Ukraine et le rôle leader que la France joue sur ce sujet. A cet égard il existe un très bon alignement des priorités françaises et de celles du FIDA, et notamment autour des enjeux « climat, biodiversité, agroécologie, petite agriculture familiale, Afrique subsaharienne ». Le FIDA s’est notamment vu confier le secrétariat du volet multilatéral portant sur le renforcement des chaînes de valeur agricoles (Pilier 3) de l’initiative FARM (initiative « Food and Agriculture Resilience Mission », lancée par la France en 2022, en lien avec ses partenaires de l’UE, du G7 et de l’UA pour faire face aux conséquences de la guerre en Ukraine sur la sécurité alimentaire mondiale). Les crédits de paiement inscrits en 2025 permettront le paiement de la première tranche du FIDA-13.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (45,3 %)
 
@@ -1095,7 +1064,6 @@ Le programme 110 contribue également au renforcement des capacités des pays b�
 - L’aide bilatérale en matière de coopération et d’expertise est constituée de dons qui financent notamment des études de faisabilité, réalisées par des consultants français, pour des projets de développement d’infrastructures via l’instrument du Fonds d’étude et d’aide au secteur privé (FASEP) qui aide à la conception de projets d’investissement, tout en assurant la promotion du savoir-faire et des technologies françaises en phase avec le cadre applicable prévu par l’OCDE. En complément de cet outil, intervient également le Fonds d’expertise technique et d’échange d’expérience (FEXTE) pour répondre aux demandes et besoins d’expertise française des pays émergents et des pays à revenu intermédiaire en amont des projets. En outre, Expertise France, filiale de l’AFD, gère, coordonne et facilite la mise à disposition de l’expertise technique publique française à l’international. S’agissant des ministères économiques et financiers, cette expertise contribue à améliorer la gouvernance économique, financière et industrielle des pays bénéficiaires. Ses actions sont financées en partie par le programme 110[1] et, de façon croissante, par des organismes multilatéraux (Union européenne essentiellement). L’intégration d’Expertise France au sein du groupe AFD élargi, prévue par la loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales du 4 août 2021, est effective depuis le 1er janvier 2022. Enfin, depuis 2022, le programme 110 participe au renforcement de l’expertise française en finançant un programme d’experts techniques internationaux (ETI).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 - Dans le contexte des priorités du G7 de 2019, sous présidence française, la France a également décidé de renforcer les moyens mis en œuvre par l’AFD et Expertise France pour appuyer la mobilisation des ressources intérieures et de la gouvernance financière des pays d’Afrique subsaharienne. Ces financements initiés sur la période 2020-2022 et contribuant à renforcer l’assistance technique dans les pays prioritaires de la politique de coopération et de solidarité internationale de la France sont reconduits depuis 2023.
 
@@ -1120,7 +1088,6 @@ Rémunération de l’Agence française de développement (AFD) : 7 M€ en AE e
 - les Aides budgétaires globales (ABG) ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 - le Fonds d’expertise technique et d’échange d’expérience (FEXTE) ;
 
@@ -1143,7 +1110,6 @@ Depuis 2023, les crédits inscrits en loi de finances à ce titre sur le program
 Conformément à l’article 2 de la loi du 4 août 2021, une base de données ouverte regroupant les informations relatives à l’aide publique au développement bilatérale et multilatérale de la France a été mise en place. Celle-ci a permis de répondre à une recommandation de l’OCDE, invitant la France à publier des données sur un site global consacré à la transparence de l’aide (revue par les pairs des statistiques d’APD française, 2019). Le programme 110 assure le financement du fonctionnement de la base de données à hauteur de 30 000 € par an. La base de données est accessible à partir du lien suivant : data.aide-developpement.gouv.fr/pages/accueil/
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1172,7 +1138,6 @@ En 2025, une enveloppe de 50 M€ en AE et 35 M€ en CP est prévue pour le dé
 En raison de la guerre d’agression menée par la Russie en Ukraine depuis février 2022, qui perdure dans le temps, il a été décidé d’apporter un soutien à l’Ukraine par la création d’un fonds d’aide d’urgence aux infrastructures civiles ukrainiennes, doté d’une enveloppe totale de 200 M€ sur la période 2024-2025. Ce fonds est destiné à financer en dons, à la demande officielle du Gouvernement de l’Ukraine, des projets urgents concourant à la résilience et la reconstruction de l’Ukraine et mis en œuvre par des entreprises françaises. Ce fonds, introduit en LFI 2024 par amendement, est porté par le programme 110. L’engagement à hauteur de 200 M€ est réalisé en 2024, après examen et sélection des nombreux projets proposés par les entreprises françaises. Compte tenu du délai de mise en œuvre des projets, il est prévu le versement de 120 M€ en 2025 au titre de ce fonds.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ###### Fonds d’étude et d’aide au secteur privé (FASEP) : 24 M€ en AE et 28 M€ en CP
 
@@ -1187,7 +1152,6 @@ La coopération technique avec le continent africain constitue une priorité de 
 Digital Africa : 4 M€ en AE et en CP Digital Africa, filiale de Proparco au sein du groupe AFD, a pour objet, par le biais d’activités financières et non-financières, d’accompagner et de financer l’amorçage de projets entrepreneuriaux innovants en Afrique. Cette initiative œuvre ainsi à renforcer les capacités (i) des entrepreneurs africains à concevoir et déployer à grande échelle des innovations numériques au service de l’économie réelle, (ii) des acteurs de l’écosystème entrepreneurial innovant africain et (iii) de tous les acteurs opérant en Afrique qui œuvrent dans le domaine de l’innovation numérique, afin de favoriser les solutions d’incubation, d’accélération et de financement.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Digital Africa est devenu en 2022 une filiale du groupe AFD et bénéficie d’un financement à part égale du ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, et du ministère de l’Europe et des affaires étrangères, à hauteur de 5 M€ par an pour chaque ministère sur la période 2022-2024. Les crédits inscrits en 2025 permettront de poursuivre le subventionnement de cette initiative, le cas échéant, à hauteur de 4 M€.
 
@@ -1208,7 +1172,6 @@ La dotation versée à Expertise France pour 2025 se décline en trois lignes :
 Initiatives pour la mobilisation des ressources intérieures – AFD et Expertise France : 8 M€ en AE et en CP Après 2015, la France s’est engagée à appuyer l’initiative fiscale d’Addis-Abeba et à soutenir les efforts en faveur de la mobilisation des ressources intérieures publiques (MRIP) et le renforcement des capacités des administrations des pays partenaires. Dans la dynamique du Sommet de juin 2023 « pour un nouveau pacte financier mondial », le
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Comité Interministériel pour la Coopération et le Développement (CICID) de juillet 2023 a identifié la MRIP comme un levier indispensable du financement du développement durable. La stratégie interministérielle sur la mobilisation des ressources intérieures et le plan d’investissement stratégique pour le développement (PISD II 2024-2027), en cours de finalisation, présentent les grandes orientations et les priorités sectorielles de la France sur ce sujet. Ils ont vocation à guider les projets de l’AFD et d’Expertise France et servent de cadre de supervision de la coopération française en matière de MRIP, avec une approche fondée sur les résultats et la redevabilité des actions des opérateurs. Les crédits inscrits sur 2025 permettront le lancement des nouveaux projets dans le cadre du PISD II, et le paiement des derniers versements des projets engagés par l’AFD sur la période 2020-2023 au titre du PISD I. Programme de renforcement des capacités commerciales (PRCC) : 4,5 M€ en CP
 
@@ -1227,7 +1190,6 @@ Initiatives en faveur de l’économie du développement : 6,1 M€ en CP 1. Cha
 La Chaire de recherche « Méthodologies du développement », initiée à la rentrée 2021-2022, est issue d’une collaboration entre l’Agence française de développement (AFD), l’Université Paris Sciences et Lettres (PSL) et l’École d’Économie de Paris (PSE). La Chaire est dédiée aux travaux de recherche d’Esther Duflo et Abhijit Banerjee, économistes du développement et prix Nobel d’économie 2019. Leurs travaux de recherche doivent permettre de poursuivre des travaux menés par le J-PAL (Abdul Latif Jameel Poverty Action Lab, laboratoire de recherche pour la lutte contre la pauvreté), de promouvoir de nouvelles techniques innovantes d’évaluation et de renforcer la capacité et la culture de l’évaluation des politiques publiques en France et dans les pays en développement. Plusieurs bourses sont également offertes à des étudiants de pays émergents et en développement pour financer leurs études au sein de PSE. En 2021, 5 M€ ont été engagés pour la période 2021-2026, le décaissement annuel s’élève à 1 M€. 2. Pôle de recherche en économie du développement de Clermont-Ferrand : 4,5 M€ en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Clermont-Ferrand a acquis depuis plusieurs décennies une expertise reconnue internationalement sur les questions d’économie du développement, grâce à la présence de la Fondation pour les études et recherches sur le développement international (FERDI) et du Centre d’études et de recherche sur le développement international (CERDI), unité mixte de recherche rattachée au Centre national de la recherche scientifique (CNRS), l’Institut de recherche pour le développement (IRD) et l’Université Clermont-Auvergne (UCA). L’État a décidé d’appuyer un nouvel essor de ce pôle de développement international via trois canaux : (i) l’implantation du Global Development Network à Clermont-Ferrand, organisation internationale œuvrant au renforcement des capacités de recherche au Sud ; (ii) la montée en puissance des masters Maîtrise d’ouvrage pour le développement (MODEV) et Gestion de la politique économique (GPE) délivrés par l’Université Clermont Auvergne ; et (iii) un appui renforcé à la FERDI pour maintenir sa capacité de recherche et de contribution au débat international sur les grandes questions de développement. Ce programme est financé par le programme 110 à hauteur de 22,5 M€ sur six ans à partir de 2021. 4,5 M€ de CP sont prévus en 2025.
 
@@ -1244,7 +1206,6 @@ La Société financière internationale (SFI) et Paris Europlace ont créé en 2
 Le Fonds d’innovation pour le développement (FID), créé fin 2020 et présidé par Esther Duflo, vise à accompagner l’émergence de solutions à fort potentiel d’impact pour lutter contre la pauvreté et les inégalités. Il soutient la recherche fondée sur les démarches expérimentales d’évaluation d’impact, dans une perspective de passage à l’échelle des solutions les plus innovantes (quelles soient technologiques, sociales, financières, méthodologiques ou environnementales). La soumission de projets est ouverte à l’ensemble des acteurs de l’innovation pour le développement, tels que les organisations de la société civile, les instituts de recherche, les universités et les entreprises sociales. Cette initiative novatrice favorise la collaboration entre les chercheurs et les acteurs du développement sur des thématiques prioritaires de l’aide publique au développement française, tout en soutenant l’expérimentation et la prise de risques liés à l’innovation. Le recours à la subvention est privilégié afin de permettre l’expérimentation de véritables innovations, par nature risquées, y compris pour de petits montants. Le FID est chargé de la visibilité de l’action de la France en faveur de l’innovation pour le développement et de la promotion des innovations financées ; une partie de son budget annuel est dédiée à cet effet. Hébergé par l’AFD, mais indépendant dans sa gouvernance et son mode opératoire, le fonds est doté d’un budget de 25 M€ sur la période 2024-2027 : 20 M€ par an du programme 110 et 5 M€ du programme 209. Dans le contexte budgétaire contraint, la contribution annuelle pour de nouveaux engagements en 2025 sera ramenée à 17 M€ ; le reste des crédits de paiement permettra la couverture de restes à payer sur engagements antérieurs.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 5 – ENVIRONNEMENT – ACTION BILATÉRALE : 25 M€ en AE et 57,8 M€ en CP
 
@@ -1259,7 +1220,6 @@ Le FFEM a été reconstitué en 2023 pour la période 2023 - 2026 à hauteur de 
 Initiative FARM / Derisking Proparco : 25 M€ en AE et 21,5 M€ en CP Dans le cadre de sa mission de soutien au secteur privé dans les pays en développement, Proparco peut avoir besoin de réduire le risque porté sur son bilan pour des opérations qui ne s’inscrivent pas dans son cadre d’appétences au risque (« derisking »), tant pour prendre davantage de risques (géographies ou contreparties risquées) que pour exercer un effet de levier sur la mobilisation de financements privés. Pour la mise en œuvre de l’initiative FARM lancée en 2023 afin d’améliorer l’accès aux financements des petits entrepreneurs et TPME agroalimentaires africaines, ainsi que pour d’autres dispositifs de derisking, , les crédits sont prévus à hauteur de 25 M€ en AE et 21,5 M€ en CP pour 2025. Le « derisking » de cette initiative s’est ainsi élevé à 32 M€ en 2023 et 2024 (repartis à parts égales entre le programme 110 et le programme 209 en 2023 puis intégralement supportés par le programme 110 en 2024).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t166 pages=49 -->
 - **Titre** : ACTION 03 – Traitement de la dette des pays pauvres
@@ -1285,7 +1245,6 @@ Les accords de restructuration de dette peuvent donner lieu à l’annulation de
 Les accords de consolidation donnant lieu à l’annulation des créances portées par l’AFD sont mis en œuvre via les crédits du programme 110. L’AFD est ainsi indemnisée au titre des annulations décidées dans le cadre de traitements en Club de Paris. Cette action comprend également les crédits destinés à compenser le coût, pour les institutions multilatérales, de l’initiative d’annulation de la dette multilatérale adoptée au sommet du G8 de Gleneagles (juillet 2005), de manière à préserver leurs moyens d’action en faveur du développement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
 
@@ -1306,7 +1265,6 @@ Pour les pays non éligibles à l’initiative PPTE, la France peut également l
 La France a soutenu, dans le cadre du G7, l’Initiative d’annulation de la dette multilatérale (IADM) des pays ayant franchi le point d’achèvement de l’initiative PPTE. Elle prévoyait l’annulation des créances de l’Association internationale de développement (AID), du Fonds africain de développement (FAD) et du FMI sur ces pays. Pour préserver la capacité d’intervention des institutions financières internationales concernées, le G7 s’est engagé à compenser au fil de l’eau le coût de ces annulations. La France a soutenu le principe d’un partage équitable de l’effort de financement de cette initiative.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1325,7 +1283,6 @@ Compensation des annulations de la dette multilatérale des Pays pauvres très e
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1344,7 +1301,6 @@ Ce programme, créé en loi de finances pour 2021 comporte une action unique. En
 La dotation de l’Agence transitera par le compte d’affectation spéciale « Participations financières de l’État » qui sera préalablement abondé en recettes via le programme 365. Les crédits du présent programme permettent d’honorer les engagements du programme 110 « Aide économique et financière au développement » et du programme 853. En conséquence, les objectifs structurants et les indicateurs de performance correspondants sont communs aux programmes 110 et 853. Ils sont donc intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1388,7 +1344,6 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale « 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t152 pages=56 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1404,7 +1359,6 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale « 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ## Justification au premier euro
 
@@ -1420,7 +1374,6 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale « 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1450,7 +1403,6 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale « 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ### Justification par action
 
@@ -1481,7 +1433,6 @@ Cette opération est rendue possible grâce au remboursement anticipé par l’A
 ##### MINISTRE CONCERNE : JEAN-NOËL BARROT, MINISTRE DE L'EUROPE ET DES AFFAIRES ETRANGERES
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1506,7 +1457,6 @@ Le budget 2025 est ainsi marqué par les points suivants :
 1/ Contribuer à la mise en œuvre des ODD, en renforçant l’investissement dans les biens publics mondiaux, et en concentrant l’aide sur les pays les moins avancés (PMA) et les pays vulnérables et fragiles budgétairement Les actions du programme 209 contribuent à faire face aux grands défis mondiaux (santé, climat et environnement...) tout en posant le principe d’une priorité aux pays les moins avancés (PMA), qui bénéficient d’au moins 50 % de l’effort financier bilatéral de l’État dès 2024. Un certain nombre de pays vulnérables et fragiles budgétairement, en cours de définition, viendront également s’ajouter à ce premier cercle en 2025. La priorité accordée à l’aide bilatérale se traduit également par la capacité d’intervention du MEAE via les projets Fonds Équipe
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 France (FEF). Les crédits consacrés aux FEF seront maintenus en vue de conserver pour nos postes une capacité d’action forte, souple et concrète sur le terrain.
 
@@ -1533,7 +1483,6 @@ La loi du 4 août 2021 puis le CICID de juillet 2023 ont renforcé de manière s
 - des principes promouvant l’efficience budgétaire, comme par exemple d’éviter les cascades de frais de gestion (mobilisation d’un opérateur par un autre) ou de privilégier un versement direct pour les contributions à des organisations internationales, plutôt que de recourir à un opérateur.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 Les dix objectifs politiques prioritaires définis par le conseil présidentiel du développement du 5 mai 2023 rendent l’action de la France plus lisible pour nos partenaires et nos concitoyens. Ces objectifs font l’objet d’un suivi chiffré et d’un pilotage politique par les ministres chargés des affaires étrangères et de l’économie.
 
@@ -1566,7 +1515,6 @@ Enfin, en termes de transparence, la France transmet chaque année au CAD de l�
 ##### INDICATEUR 4.1 : Frais de gestion du programme 209
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1615,7 +1563,6 @@ Chaque indicateur se calcule comme suit :
 \2. Ces pourcentages sont rapportés aux données du tendanciel du P209, respectivement sur :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 - Les CP de l’enveloppe « don-projet AFD » (OB 3)
 
@@ -1648,7 +1595,6 @@ A partir de 2024, le volume total de l’APD consacrée à la santé devrait rev
 Un rééquilibrage entre les soutiens d’ordre bilatéral et multilatéral est à prévoir dès 2024, conformément à la stratégie pluriannuelle du gouvernement définissant une nouvelle articulation entre les canaux bilatéral, européen et multilatéral, visant à assurer la cohérence des financements et à établir les canaux les plus pertinents au regard de nos objectifs. Dans ses conclusions, le comité interministériel de la coopération internationale et du développement (CICID) a fait de la santé un objectif politique prioritaire, visant à renforcer la résilience face aux risques sanitaires, y compris les pandémies, en investissant dans les systèmes de santé primaires et en appuyant la formation des soignants dans les pays fragiles.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 #### INDICATEUR
 
@@ -1705,7 +1651,6 @@ Face à l’augmentation des fragilités dans le monde, la France s’est engag�
 En 2025, l’APD multilatérale de la France dans le secteur de la santé devrait poursuivre sa progression grâce au renforcement des engagements français à l’OMS, ainsi qu’aux initiatives et fonds multilatéraux en santé (Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme /Fonds mondial, Alliance du Vaccin GAVI, initiative mondiale pour l’éradication de la poliomyélite/IMEP, Fonds de lutte contre les pandémies). La France a en effet confirmé son fort engagement international dans un contexte très évolutif en santé mondiale, à la lumière de la pandémie de COVID-19. La dernière conférence de reconstitution du Fonds mondial de septembre 2022 a été l’occasion pour la France, son deuxième contributeur historique, d’annoncer une contribution de 1,596 Mds € pour les années 2023 à 2025, en hausse de 23 % par rapport à l’engagement déjà inédit pris à Lyon en septembre 2019 pour le triennum précédent, outre sa contribution maintenue à Unitaid dont il est le premier bailleur et co-fondateur (85 M€ par an versés depuis le fonds de solidarité pour le développement). En vertu de l’annonce faite au G20 de Djakarta en novembre 2022, la France contribue également depuis 2023 au Fonds de lutte contre les pandémies à hauteur de 50 M€ sur 4 ans (2022-2025). Elle apporte aussi une contribution inédite de 50 M€ à l’Initiative mondiale pour l’éradication de la poliomyélite d’ici 2026. Nous poursuivons notre contribution renforcée à Gavi pour la période 2021-2025 (500 M€ dont 250 M€ versés sur le programme 209).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 Pour autant, un rééquilibrage entre les crédits bilatéraux et multilatéraux pourrait progressivement s’opérer conformément aux conclusions du CICID, qui préconisent une nouvelle articulation entre les canaux bilatéral, européen et multilatéral.
 
@@ -1750,7 +1695,6 @@ Sur le plan géographique, le Comité interministériel de la coopération inter
 L’objectif fixé par le CICID de 2018 de doublement de l’APD-OSC sur la période 2017 - 2022 a été largement dépassé en 2022 : 710,7 M€ de notre APD bilatérale ont transité par les organisations de la société civile (OSC) alors que la cible était de 620 M€. Ce dépassement de l’objectif est à imputer au recours accru de l’AFD aux OSC sur le don-projet et à l’augmentation des financements du Centre de crise et de soutien (CDCS), des crédits volontariat et de l’aide alimentaire programmée. Il répond ainsi à la loi du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales qui consacre, en son titre VIII, le droit d’initiative des organisations de la société civile et réaffirme leur rôle comme acteur de mise en œuvre de l’APD.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 Les conclusions du CICID du 18 juillet 2023 confirmant le principe de concentration de notre effort financier sur les pays les moins avancés (PMA) – avec au moins 50 % de l’effort financier bilatéral alloué aux PMA dès 2024.
 
@@ -1789,7 +1733,6 @@ Sous-indicateur 1 : « Évolution de l’APD bilatérale française transitant p
 Une incertitude concerne le niveau d’engagement des collectivités territoriales françaises dans la solidarité internationale et leur contribution à l’APD-OSC. Si celle-ci est restée vigoureuse en 2023, des signaux négatifs se sont multipliés au cours de l’année 2024 du fait de l’inflation ayant affecté les dépenses obligatoires des collectivités. Pour mémoire, les collectivités contribuent à hauteur de 15 % à l’APD-OSC (moyenne constatée sur 2022 - 2023).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 En 2025, la cible est d’une APD-OSC de 930 M€ (indice 300) suivi d’une période de stabilité.
 
@@ -1830,7 +1773,6 @@ Le budget prévisionnel dédié à l’action extérieure des collectivités ter
 Un maintien des crédits de la DCTCIV alloués au soutien à l’APD des collectivités territoriales devrait se confirmer pour la période 2025-2027 et permettre le maintien des différents dispositifs. Les appels à projets et l’expertise territoriale seront amenés à se déployer sur de nouvelles géographies en 2025 avec, notamment, le lancement d’un appel à projets franco-arménien. Par ailleurs, la mise en œuvre d’une procédure de conventionnement avec des collectivités territoriales dont l’engagement à l’international est particulièrement notable (comme la Ville de Paris, la Métropole de Bordeaux ou la Région Île-de-France) permettra de soutenir des projets ponctuels en accord avec les priorités sectorielles et géographiques de la DCTCIV.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 #### INDICATEUR
 
@@ -1874,7 +1816,6 @@ Expertise France mettra aussi en œuvre des fonds mis à disposition par l’AFD
 Cet objectif vise à refléter la capacité d’entraînement de la France sur la politique européenne de développement, les contributions françaises au Fonds européen de développement (FED) représentant environ 11 % des crédits de paiement du programme 209. Pour mémoire, les engagements de la Commission européenne et de la Banque européenne d’investissement (BEI) relatifs au 11e FED (2014-2020) se sont clôturés définitivement le 31 décembre
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 \2020. Néanmoins, du fait de la pluriannualité de la programmation, les décaissements se poursuivent pour les programmes des FED en cours et les contributions des États membres devraient s’étendre jusqu’en 2026 selon les dernières estimations de la Commission européenne
 
@@ -1920,7 +1861,6 @@ En 2025, la part des versements du FED pour la stabilité internationale et la r
 En 2025, la part des versements du FED pour l’adaptation et l’atténuation face au changement climatique (marqueurs de Rio) devrait s’élever à 11,57 %, la cible étant stable par rapport à celle pour 2024 (11,93 %).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 Dans le cadre de l’instrument NDICI-Europe dans le monde, il est à noter qu’un objectif de dépenses de 30 % a été fixé pour accentuer les efforts dans le domaine de la lutte contre le changement climatique avec un principe transversal de « ne pas nuire » prohibant le financement d’actions incompatibles avec l’Accord de Paris.
 
@@ -1966,7 +1906,6 @@ Périmètre : P209 (hors FED) et FSD
 Sous-indicateur 2 : « Frais de gestion du FED »
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 Sources des données : Commission européenne, DG DEVCO, Unité R1 – Planning, Budget, Reporting (données extraites du « Dashboard », plateforme interne de la Commission contenant les informations statistiques sur les instruments européens de l’aide au développement).
 
@@ -1981,7 +1920,6 @@ Les frais de gestion du canal multilatéral diffèrent en fonction des organisat
 En 2025, la part des versements du FED pour couvrir les frais de gestion devrait s’élever à 3,23 %, une cible stable par rapport à celle pour 2024 (2,8 %).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2018,7 +1956,6 @@ En 2025, la part des versements du FED pour couvrir les frais de gestion devrait
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t152 pages=76 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -2063,7 +2000,6 @@ En 2025, la part des versements du FED pour couvrir les frais de gestion devrait
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 ## Justification au premier euro
 
@@ -2097,7 +2033,6 @@ Il s’agit de la première évolution majeure de la maquette budgétaire du min
 Quatre actions LOLF supplémentaires ont été créées au sein du programme 105 pour continuer à flécher les ETP en fonction des programmes auxquels les agents concourent, conformément à l’article 7 I 2° de la LOLF (« un programme regroupe les crédits destinés à mettre en œuvre […] un ensemble cohérent d’actions relevant d’un même ministère »). La réforme de la nomenclature permettra une simplification du pilotage budgétaire (notamment en fin de gestion) et garantira un niveau de détail qui fiabilisera l’analyse des écarts entre les projets annuels de performances et l’exécution ainsi qu’une plus grande exactitude de la comptabilité budgétaire et donc une meilleure redevabilité devant le Parlement.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, pour une meilleure visibilité, les crédits inscrits en loi de finances initiale 2024 ont été re-ventilés sur la nouvelle maquette au sein du programme 105, qui comporte dorénavant neuf actions.
 
@@ -2131,7 +2066,6 @@ Dans l’attente d’une validation formelle de la maquette, le présent PAP con
 Au 1er janvier 2025, un transfert en base PLF en provenance du programme 209 de -1 485 ETPT ainsi que -173,8 M€ de crédits de titre 2 dont -17,9 M€ de crédits CAS « Pensions » a été effectué suite au regroupement des crédits et effectifs du MEAE au sein du programme 105.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ### Dépenses pluriannuelles
 
@@ -2161,7 +2095,6 @@ Au 1er janvier 2025, un transfert en base PLF en provenance du programme 209 de 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2198,7 +2131,6 @@ Les Objectifs de développement durable (ODD) sont ainsi traduits en actions con
 Les instruments bilatéraux de réponse aux urgences humanitaires (Fonds d’urgence humanitaire et de stabilisation – FUHS et Aide alimentaire programmée - AAP), les aides budgétaires et de sortie de crise accordées aux États fragiles relèvent également de cette action.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 Les fonds dédiés à l’aide humanitaire (crédits dédiés à la gestion et sortie de crise, auxquels s’ajoute une partie importante des contributions multilatérales) ont atteint 822 M€ en 2023 et ont connu une augmentation significative en PLF 2024 (895 M€). En 2025, le ministère s’efforcera de respecter un seuil fixé à 500 M€.
 
@@ -2233,7 +2165,6 @@ Les crédits de cette activité visent à permettre aux directions centrales et 
 - Maintien du pilotage du MEAE pour orienter les besoins (secteurs, zones), augmenter la consommation des crédits, renforcer la cartographie de l’enseignement supérieur et de la recherche et financer des dérogations. L’octroi de bourses visant à permettre de suivre une formation au sein d’écoles de service public françaises s’inscrit dans le cadre de notre politique de coopération dans le domaine du renforcement des capacités des agents publics. Il s’agit d’une condition essentielle permettant une véritable appropriation de l’aide publique au développement. L’objectif général est de consolider les compétences des agents publics (hauts fonctionnaires ou cadres intermédiaires) afin de favoriser la définition et la mise en œuvre de politiques efficaces, responsables et inclusives dans leur pays d’origine.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 Les principales écoles de service public accueillant des élites étrangères sont : l’Institut national du Service public (INSP, ex-ENA), les instituts régionaux d’administration (IRA), l’École nationale de la magistrature (ENM), l’École nationale des douanes (END), l’École nationale des finances publiques (ENFIP), l’École nationale supérieure de police (ENSP), l’École nationale d’administration pénitentiaire (ENAP), l’École nationale des travaux publics de l’État (ENTPE), etc. (NB : les écoles militaires et de la gendarmerie nationale accueillent également de nombreux stagiaires étrangers). Sont également concernées des formations spécialisées dans le domaine du patrimoine, dans le cadre d’un programme spécifique de bourses à destination des professionnels africains du patrimoine (en partenariat avec notamment l’Institut national du patrimoine, l’université Descartes, et l’École des Chartes).
 
@@ -2270,7 +2201,6 @@ Cette subvention permet de financer les frais de mission :
 Ces crédits permettent aux directions centrales et aux postes de disposer de moyens souples visant à mettre en œuvre directement des projets favorisant des partenariats en matière d’objectifs du développement durable. Ces crédits seront principalement utilisés sous forme de subventions versées à des organisations locales, qu’elles soient étatiques ou privées (associations le plus souvent). Des événements (séminaires, formations professionnelles, conférences, appui à la mise en œuvre de l’accord de Paris sur le climat…) sont également soutenus par les services de coopération et d’action culturelle en ambassade (SCAC).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Ces crédits permettent également de financer des évaluations stratégiques menées par la DGM.
 
@@ -2305,7 +2235,6 @@ En 2025, les moyens alloués à l’opérateur permettront de financer les dispo
 - Le Fonds de coopération technique urgente visant à répondre aux demandes urgentes et politiques de mobilisation d’expertise et de fourniture d’infrastructures. Cette enveloppe sera mobilisée uniquement sur commande du ministère et les crédits afférents resteront donc positionnés en centrale sur le programme 209, avec délégation des crédits à l’opérateur le cas échéant. En lien avec les orientations du CPD du 5 mai 2023 et les conclusions du CICID du 18 juillet 2023, l’élaboration du nouveau contrat d’objectifs et de moyens (COM) 2024-2026 vise à (i) formaliser la mise en place du fonds de cofinancement et à (ii) renforcer le mécanisme du fonds de soutien. Ces deux instruments visent, via des mécanismes différents (soutien budgétaire à l’opérateur ou apport de financements complémentaires aux projets de la Commission européenne) à permettre à Expertise France de saisir les opportunités créées par la nouvelle programmation européenne. Afin de nous assurer de l’efficience de ces dispositifs, des cibles en termes d’effet de levier seront déterminées sur la période 2024-2026. En outre, une place importante sera consacrée au dispositif ETI dans le cadre du renforcement du mandat et des moyens confiés à Expertise France pour la gestion de cette commande. 2/ Canal France International : 10 112 953 € en AE et 9 374 375 € en CP
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 Canal France international (CFI) est l’agence française de développement médias. La structuration de l’action de CFI évolue et s’organise selon deux approches différentes et complémentaires : le développement des médias et le développement par les médias.
 
@@ -2326,7 +2255,6 @@ Par son histoire et le rôle particulier qu’occupe l’Institut Pasteur (IP) e
 Le MEAE a renforcé sa relation avec le Réseau Pasteur au plus fort de la crise sanitaire, à travers la signature en 2021 d’un protocole d’accord avec l’IP, qui définit les modalités de contribution financière de notre ministère au réseau. L’accord établit notamment le versement d’une subvention annuelle du MEAE à l’Institut Pasteur en appui des activités du réseau. 4/ Centre de coopération internationale en recherche agronomique pour le développement (CIRAD) : 750 000 € en AE=CP
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 Le MEAE contribue chaque année au financement d’un projet d’envergure du CIRAD, sur une thématique différente.
 
@@ -2372,7 +2300,6 @@ Ces projets sont :
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 Total Aide projet 900 757 263 € 1 077 521 657 €
 
@@ -2397,7 +2324,6 @@ Le dispositif Initiatives des OSC (I-OSC) géré par l’AFD (97,8 M€ en 2019,
 Les instruments de coopération à la disposition des ambassades ont connu de profondes évolutions depuis 2023. Afin d’améliorer la lisibilité de ces instruments pour nos partenaires extérieurs, les Fonds de solidarité pour les projets innovants (FSPI) ont été regroupés sous l’appellation Fonds Équipe France (FEF), appelé à devenir l’outil principal à disposition des postes et de l’administration centrale pour la mise en œuvre de projets de coopération sur le programme 209.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 En 2023, un plan d’action ministériel 2024-2027 a précisé la structure du dispositif Fonds Équipe France (FEF), le déclinant en quatre catégories : FEF classique qui inclut les projets à destination de la société civile, FEF-OSC (anciennement PISCCA), FEF-R, FEF+ et FEF-C.
 
@@ -2430,7 +2356,6 @@ Objectif : structuration et montée en compétence des sociétés civiles d’Af
 ##### 2.1.2 Les Fonds chrétien d’Orient : 1 557 895 € en AE=CP
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 Le Président de la République française a annoncé le 22 janvier 2020, à Jérusalem, la création, en 2021, d’un fonds pour les écoles d’Orient, partenaires historiques de la francophonie. Le 1er février 2022, le doublement du fonds a été annoncé, passant de 2 à 4 M €, montant reconduit en 2023 et 2024. Sur ces 4 M€, 2 M€ proviennent du programme 209, les 2 autres millions étant apportés par l’Œuvre d’Orient, par fonds de concours. Ce fonds, cofinancé par l’État français et par l’Œuvre d’Orient, est à destination d’établissements scolaires en Égypte, Irak, Israël, Jordanie, au Liban et dans les territoires palestiniens. Le soutien apporté aux écoles d’Orient vise à contribuer au développement de la diffusion de la francophonie et d’une éducation à caractère humaniste, porteuse des valeurs de liberté, de fraternité, d’égalité, notamment entre les femmes et les hommes, et de respect des convictions.
 
@@ -2455,7 +2380,6 @@ Les crédits prévus pour 2025 serviront à financer des actions de protection c
 - Le déminage humanitaire, avec des développements importants en Ukraine, mais aussi au Liban, au Bénin et au Cambodge où la France soutient des écoles de déminage à vocation régionale ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 - La lutte contre les effets du réchauffement climatique et la protection de l’environnement : formation à la lutte contre les incendies de forêts tropicales (poursuite et développement des projets en Amérique latine - Amazonie, en Asie du Sud-Est), projet de partenariat au Maghreb et au Levant, formation à la lutte contre les inondations (Afrique de l’Ouest, États du Pacifique Sud) ;
 
@@ -2482,7 +2406,6 @@ La DCSD est impliquée dans la formation au pré-déploiement des casques bleus 
 La DCSD est très impliquée dans la mise en œuvre de l’Agenda femmes, paix et sécurité (R1325) et du plan national d’action de la France. De ce fait elle contribue activement au développement et au cofinancement de projets, de formations, de séminaires (à Paris et dans les postes), en lien avec ses partenaires (DOP de l’ONU, UNITAR, OIF, DCAF, DGRIS, DCIS, NUOI, etc.). Un projet pilote mené avec le Centre pour la gouvernance du secteur de la sécurité (DCAF) sur la formation de gendarmes ivoiriens relative à la prise en charge des victimes de violences sexuelles, devrait se poursuivre et être étendu à d’autres pays en 2025.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs la nouvelle formation réalisée en français avec l’Institut des Nations unies pour la formation et la recherche (UNITAR) au profit des conseillers militaires genre en OMP, présentée à Paris pour la première fois en 2024, devrait être déclinée à l’étranger.
 
@@ -2507,7 +2430,6 @@ La trajectoire sur le programme 209 diminue progressivement pour être inférieu
 ###### Prévisions des crédits budgétaires au titre des C2D par pays en 2025
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t113 pages=91 -->
 | Pays | 2025 › Part AFD (P209) | 2025 › Part État |
@@ -2545,7 +2467,6 @@ Face à des crises plus durables, comme celles liées à un conflit, des actions
 De plus, le FUHS sert également à financer des actions de stabilisation, qui recouvrent toutes les actions qui participent du processus de sortie de crise. Concrètement, ces actions contribuent à appuyer les transitions politiques, à lutter contre la résurgence de groupes terroristes, à travers des projets en faveur du relèvement de l’État, y compris dans ses fonctions régaliennes, pour le mettre en situation de mieux répondre aux besoins essentiels des populations.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 En l’état, l’enveloppe mobilisée sur le programme 209 permet de maintenir un engagement de la France dans les zones prioritaires déjà identifiées, y compris les conséquences humanitaires de la guerre d’agression russe en Ukraine et de la situation à Gaza. L’objectif visé par le recours au FUHS sera de contribuer à maintenir notre capacité d’action et d’influence sur des zones de crise présentant un intérêt stratégique pour la France, renforcer notre soutien aux acteurs humanitaires français, et à valoriser l’expertise française en la matière. Ces crédits bénéficieront essentiellement aux principales zones d’intervention du CDCS :
 
@@ -2568,7 +2489,6 @@ La France continuera également d’attribuer au moins 50 % des financements d�
 ##### Opération budgétaire « Volontariat » : 28 000 000 € en AE=CP
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 Le soutien du ministère au volontariat international d’échange et de solidarité (VIES) est complémentaire de l’appui apporté à la société civile et permet de soutenir des dynamiques partenariales pour l’atteinte des objectifs de développement durable. Le VIES permet notamment aux associations de mobiliser des jeunes motivés (JSI-VVVSI, service civique) et des ressources humaines qualifiées (VSI, VEC) au bénéfice de leurs partenaires ou directement sur leurs projets de terrain. Il s’agit d’une priorité portée par le président de la République qui a fixé l’objectif de créer 1000 missions de VSI supplémentaires d’ici 2027. France Volontaires, plateforme du (VIES) constituée sous la forme d’un groupement d’intérêt public (GIP), regroupe des associations de volontariat, des collectivités territoriales et les pouvoirs publics. France Volontaires est au cœur du dispositif d’appui du ministère en assurant la promotion et le développement des dispositifs soutenus par le MEAE dans un cadre sécurisé et de qualité. La mise en œuvre de programmes thématiques soutenus par le MEAE depuis 2022, notamment pour lutter contre le changement climatique (Grande Muraille Verte, reforestation des pays du bassin du Congo…) et visant la mobilisation de volontaires concourt également à accroître le nombre de volontaires engagés à l’international et en France au titre de la réciprocité.
 
@@ -2593,7 +2513,6 @@ Ces fonds financent également le déploiement de l’expertise territoriale fra
 La DCT-CIV a ainsi mis en place une dynamique volontariste de soutien aux collectivités territoriales dans le déploiement de leurs projets internationaux et la promotion de leur expertise.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (20,7 %)
 
@@ -2637,7 +2556,6 @@ Le MEAE contribue par son expertise technique aux débats et activités de l’O
 ###### Loyer de la Maison de la francophonie : 550 000 € en AE et 6 800 000 € en CP
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 Traduction d’un engagement pris par la France, la mise à disposition de la Maison de la francophonie a fait l’objet d’une convention entre l’Organisation internationale de la francophonie (OIF) et l’État français, signée à Québec le 18 octobre 2008 et entrée en vigueur le 1er septembre 2009. Cette convention prévoit la mise à disposition des locaux pour une durée de cinquante ans et peut être prorogée pour une durée équivalente par accord entre les parties. La société de valorisation foncière et immobilière (SOVAFIM), détenue par l’État français, a acquis l’immeuble auprès de la France pour 59 M€ en septembre 2008, l’a aménagé et le loue à l’État français (MEAE), qui le met à la disposition de l’OIF. Conformément à la réglementation budgétaire, les autorisations d’engagement (AE) sont bloquées durant la période de l’engagement juridique du bail, l’engagement ayant été conclu sur une base décennale.
 
@@ -2660,7 +2578,6 @@ La tenue en France du XIXe sommet de la francophonie en octobre 2024 offrira au 
 Les Nations unies jouent un rôle essentiel de conception, de coordination et de mise en œuvre de projets en matière de développement et en réponse aux crises. Les contributions volontaires traduisent notre engagement en faveur d’un multilatéralisme efficace.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 Les contributions volontaires aux organisations internationales constituent un levier indispensable à l’influence de la France. Elles permettent aux États contributeurs d’accéder aux conseils d’administration et autres instances décisionnelles. Maintenir notre rang parmi les principaux donateurs est nécessaire pour continuer de contribuer à la définition des orientations stratégiques des organisations, ainsi que pour notre crédibilité auprès de nos partenaires. Les contributions volontaires aux Nations unies pilotées par la direction des Nations unies, des organisations internationales, des droits de l’Homme et de la francophonie du MEAE (NUOI), sur le programme 209 s’élèvent à 200 M€ en AE et 218 M€ en CP. Elles se concentreront en 2025 sur les priorités politiques suivantes : aide humanitaire, biens publics mondiaux (santé, éducation), aide au développement et droits de l’Homme, dont les actions en faveur des droits des femmes et des filles.
 
@@ -2683,7 +2600,6 @@ Nos contributions financent également les Fonds d’urgence du Bureau de la coo
 Le soutien financier à l’action des Nations unies en matière de droits de l’Homme constitue un marqueur de notre diplomatie conformément à notre programme pour l’élection au Conseil des droits de l’Homme (CDH) pour le mandat 2024-2026 :
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 - Pour les droits des femmes et des filles, pour mener la bataille de la santé sexuelle et reproductive, de l’éducation, de l’autonomisation économique. Les financements pour les droits des femmes et des filles pour le Fonds des Nations unies pour la population (FNUAP), ONU-Femmes, UNICEF, les fonds d’affectation spéciale des Nations unies sur les victimes de la traite, de violences sexuelles ou encore sur la mise en œuvre de l’Agenda Femmes, Paix et Sécurité, constituent un axe central de la diplomatie féministe portée par la France. Le FNUAP est une agence de premier plan pour lutter contre les violences sexuelles basées sur le genre. La contribution de la France au FNUAP s’élève à 18 M€ en 2025, les fonds ayant déjà été engagés pour 2024 et 2025.
 
@@ -2706,7 +2622,6 @@ Les priorités stratégiques de la France en matière d’aide publique au déve
 Cette enveloppe finance les programmes des Jeunes experts associés (JEA) auprès des Nations unies ou de la Banque mondiale et le programme des Volontaires des Nations unies (VNU) - Jeunes et Spécialistes. Ces jeunes professionnels sont placés auprès des organisations internationales pour une durée d’un à trois ans. Leurs activités couvrent le champ de l’action extérieure et de l’aide au développement, dans des domaines prioritaires pour la France : maintien de la paix, sécurité nucléaire, santé, environnement, etc. En finançant ces postes, la France apporte un soutien au système multilatéral et renforce la présence française dans ces organisations. Près de 75 % des bénéficiaires poursuivent leur carrière dans le système onusien à l’environnement compétitif. C’est donc un outil central d’influence.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 3/ Autres contributions volontaires : 186 948 051 € en AE et 262 667 777 € en CP
 
@@ -2731,7 +2646,6 @@ Elles permettent la mise en œuvre des engagements français dans le cadre des c
 Les fonds versés permettent de soutenir des initiatives visant à lutter contre des enjeux spécifiques comme la déforestation et la préservation des forêts (initiative pour la forêt d’Afrique centrale - CAFI, partenariat pour les forêts du bassin du Congo), les risques climatiques (Bouclier mondial sur l’assurance climatique, initiative CREWS sur les systèmes d’alertes précoces dans les pays vulnérables) ou la protection de la biodiversité (soutien à la coalition de la haute ambition pour la nature et les peuples) mais également à soutenir des organisations internationales comme le Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC) ou des centres de recherches sur ces sujets,
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 À travers ces contributions, la France maintient son rôle de chef de file dans les négociations environnementales et climatiques où elle est attendue et participe à la mise en œuvre du Pacte de Paris pour les peuples et la planète (4P) qui vise à ce qu’aucun pays n’ait à choisir entre lutte contre la pauvreté et lutte contre le changement climatique.
 
@@ -2750,7 +2664,6 @@ Ces moyens sont consacrés à la mise en œuvre de la politique française en ma
 Cette enveloppe finance les acteurs et les fonds internationaux dédiés aux enjeux globaux en matière de santé mondiale, de prévention, préparation et riposte aux pandémies. Les fonds versés participent ainsi de la stratégie française en santé mondiale qui vise, entre autres, à renforcer les systèmes de santé, à promouvoir une couverture santé universelle et à développer des partenariats mondiaux en santé.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Parmi les grands fonds soutenus, la France est le deuxième contributeur historique au Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMSTP), qui vise à améliorer la prévention et le traitement de ces trois maladies. Le président de la République a annoncé en septembre 2022 la contribution de la France pour le cycle 2023-2025, qui s’élève à 1,596 Md€, soit une hausse de 23 % par rapport à la contribution pour le cycle 2020-2022. En 2025, au titre d’un accord de contribution pluriannuel signé entre le MEAE et le Fonds mondial concernant la partie de la contribution française versée au FMSTP (inscrite sur le programme 209), la France versera 33 454 400 € en CP. En complément de ce fonds, la France a lancé en 2011 une facilité française portée par Expertise France, « L’Initiative », qui accélère la lutte contre les grandes pandémies et accompagne les pays pour améliorer l’accès des populations à des services de santé de qualité. Les résultats positifs obtenus par L’Initiative sur le terrain en appui aux actions du Fonds mondial auprès des populations fragiles qui en ont le plus besoin, ont conduit la France à renforcer l’appui financier qu’elle y apporte. Institué à l’origine pour recevoir 5 % de la contribution française au Fonds mondial, ce pourcentage représente aujourd’hui 20 % de la contribution, soit 319,2 M€ pour le cycle 2023-2025. En 2025, 114,4 M€ en AE et 98,1 M EUR (prévisionnels) en CP seront versés à Expertise France pour la mise en œuvre de L’Initiative.
 
@@ -2765,7 +2678,6 @@ La France a versé une contribution de 59 M€ en 2023 à l’OMS, dont 39 M€ 
 ###### Le Fonds de lutte contre les pandémies (« Fonds pandémies » : 50 M€ de CP sur 2022 – 2025)
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 C’est l’un des rares outils concrets mis en place après la pandémie de la Covid-19, préconisé par de nombreux rapports pour réduire les écarts de financements de ce qu’on nomme la prévention, la préparation et la réponse aux pandémies (PPRP). À la suite de la création du Fonds pandémies, le président de la République avait annoncé une contribution de la France à hauteur de 50 M€ en marge du Sommet G20 de Bali (novembre 2022), étalés sur 2022-2025[2]. À noter que le Fonds pandémies a levé 2 Md USD depuis sa création par 25 pays et organisations philanthropiques. La reconstitution du Fonds pandémies pour 2026-2028 sera organisée le 31 octobre 2024, en marge de la réunion de la Task force santé-finances du G20 au Brésil. La France devra y annoncer sa contribution pour le prochain cycle de financement. L’enjeu est double :
 
@@ -2786,7 +2698,6 @@ Le fonds Muskoka (FM) opère depuis 2011 en Afrique de l’ouest et centrale, af
 La promotion des droits humains, le renforcement de l’État de droit et de la démocratie constituent l’une des priorités de l’action extérieure de la France, conformément à la loi du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales. Le CICID de 2023, l’a confirmé dans son objectif 8, « soutenir partout les droits humains, la démocratie et lutter contre la désinformation ». La France a adopté en 2019 une stratégie innovante « droits humains et développement », qui inscrit la coopération au développement dans une approche fondée sur les droits humains, et définit un cadre d’action spécifique en soutien à la promotion de ces droits. Ce cadre s’articule autour de deux axes principaux : i) le renforcement des mécanismes de soutien aux défenseurs des droits humains, via l’initiative Marianne lancée par le président de la République en 2021 ; ii) l’intégration de l’approche fondée sur les droits humains dans les pratiques des acteurs du développement (formation des agents, adaptation des procédures d’instruction, nouveaux mécanismes de redevabilité). Parmi les actions financées figure, par exemple, le programme Marianne visant à la fois à accueillir en France des défenseurs des droits humains pour un programme innovant et à soutenir des projets en faveur des droits humains à l’étranger. Cette stratégie s’inscrit dans le cadre plus global de la promotion de l’État de droit à travers notre aide au développement, qui passe également par des financements en matière d’assistance électorale et de coopération parlementaire, par des actions visant à renforcer l’accès aux droits par la structuration des systèmes d’état civil ou par le renforcement du secteur de la justice, qui s’inscrit par ailleurs dans notre politique d’influence par le droit.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 [1] Engagements de hausse des contributions de la France au Haut-Commissariat des Nations unies pour les réfugiés (HCR) et au Comité international de la Croix-Rouge (CICR) et du maintien d’une contribution importante au programme alimentaire mondial (PAM), à l’Ukraine (150 M€), aux territoires palestiniens (100 M€), au Soudan (110 M€) et à la Syrie (50 M€).
 
@@ -2815,7 +2726,6 @@ Les engagements de la Commission européenne et de la Banque européenne d’inv
 ###### Nouveaux instruments européens depuis 2021
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 Dans la perspective de l’adoption du Cadre financier pluriannuel (CFP) 2021-2027, la Commission a proposé une restructuration majeure des instruments d’action extérieure, au nom de la cohérence, de la simplification et de l’efficacité. Le NDICI-Europe dans le monde a fusionné une dizaine d’instruments européens de financement de l’aide au développement, dont le FED. Cet instrument unique est entièrement financé par le budget de l’UE. Le règlement NDICI est entré en vigueur le 14 juin 2021 (rétroactivement depuis le 1er janvier 2021) et est doté de 79,5 Md€ pour l’actuel CFP (2021-2027). Le pilier géographique du NDICI est le plus important en termes de volume (75 % des fonds), l’Afrique subsaharienne (29,2 Md€) et le voisinage (19,3 Md€) étant les régions les mieux dotées. L’intégration du FED dans le NDICI en 2021 a mis fin aux activités de la Facilité d’investissement de Cotonou, qui permettait à la BEI d’intervenir en prêts et en investissements en fonds propres dans les pays ACP.
 
@@ -2834,7 +2744,6 @@ Du fait de la possibilité d’une déduction des fonds désengagés restants de
 ###### [3] https ://eur-lex.europa.eu/legal-content/FR/TXT/HTML/ ?uri=CELEX :32022D1223
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2874,7 +2783,6 @@ Du fait de la possibilité d’une déduction des fonds désengagés restants de
 ##### MINISTRE CONCERNE : JEAN-NOËL BARROT, MINISTRE DE L'EUROPE ET DES AFFAIRES ETRANGERES
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2897,12 +2805,10 @@ Elle précise que les produits correspondants « financent des actions de coopé
 Ces actions d’investissements solidaires et durables ne seront pas comptabilisées en aide publique au développement dans les déclarations effectuées par la France à l’Organisation de coopération et de développement économiques (OCDE). Elle rejoint ainsi les quelques pays (États-Unis, Suisse) ayant mis en place des dispositions comparables.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 Ce programme est doté au fur et à mesure de l’encaissement du produit de la vente des biens mal acquis sur le budget général de l’État. Ces cessions sont assurées par l’Agence de gestion et de recouvrement des biens saisis et confisqués (AGRASC) qui opère sous la double tutelle du ministère de la justice et du ministère chargé du budget et des comptes publics.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2946,7 +2852,6 @@ Ce programme est doté au fur et à mesure de l’encaissement du produit de la 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t152 pages=109 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -2962,7 +2867,6 @@ Ce programme est doté au fur et à mesure de l’encaissement du produit de la 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2979,7 +2883,6 @@ Ce programme est doté au fur et à mesure de l’encaissement du produit de la 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 ### Dépenses pluriannuelles
 
@@ -3015,7 +2918,6 @@ Totaux 140 327 750 0 0 0
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3056,7 +2958,6 @@ Le ministère de l’Europe et des affaires étrangères va donc chercher à con
 ##### MINISTRE CONCERNE : JEAN-NOËL BARROT, MINISTRE DE L'EUROPE ET DES AFFAIRES ETRANGERES
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3073,7 +2974,6 @@ Le FSD avait été créé en 2005, lors de l’instauration de la taxe sur les b
 Depuis bientôt 20 ans, le FSD incarne un marqueur significatif de la politique de solidarité internationale de la France. Le nouveau programme budgétaire 384 « Fonds de Solidarité pour le Développement » permet de verser des contributions internationales volontaires à des fonds verticaux dans les domaines de la santé, de l’éducation et du climat. Ces thématiques correspondent à des défis certes mondiaux mais dont les conséquences affectent plus durement les pays en développement. La nouvelle forme du FSD, à travers ce programme budgétaire ad hoc intégré au sein de la mission « Aide publique au développement », permet à la fois d’assurer sa pérennité juridique, conformément à la LOLF révisée, et de maintenir inchangé son fonctionnement actuel ainsi que sa vocation initiale. Il est également soumis aux obligations de transparence et de contrôle qui échoient à tout programme budgétaire et s’accompagne d’une visibilité inchangée auprès de la société civile. Compte tenu de son fonctionnement spécifique et de l’historique du FSD, le programme 384 ne sera soumis à aucune régulation budgétaire ni à des mesures de mise en réserve. Il bénéficiera également de reports automatiques de crédits. Le financement du programme 384 « Fonds de Solidarité pour le Développement » maintient la totalité des moyens alloués au dispositif - puisque 210 M€ de la taxe sur les billets d’avion (TSBA) et 528 M€ de taxe sur les transactions financières (TTF) y étaient affectés. Le montant de 738 M€ du programme 384 est ainsi conforme à celui dont bénéficie le FSD depuis 2017. Afin de maintenir la spécificité du suivi des dispositifs financés par le FSD, les crédits du programme 384 seront répartis au sein d’une seule action entre deux Budgets opérationnels de programme, l’un géré par le Ministère de l’Europe et des Affaires Étrangères (enveloppe de 487 M€) et l’autre par le Ministère de l’Économie, des Finances et de l’Industrie (enveloppe de 251 M€).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3120,7 +3020,6 @@ Depuis bientôt 20 ans, le FSD incarne un marqueur significatif de la politique 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t152 pages=116 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -3133,7 +3032,6 @@ Depuis bientôt 20 ans, le FSD incarne un marqueur significatif de la politique 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 ## Justification au premier euro
 
@@ -3149,7 +3047,6 @@ Depuis bientôt 20 ans, le FSD incarne un marqueur significatif de la politique 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3185,7 +3082,6 @@ Depuis bientôt 20 ans, le FSD incarne un marqueur significatif de la politique 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 ### Justification par action
 
@@ -3220,7 +3116,6 @@ SANTE
 ###### Facilité financière internationale pour la vaccination (IFFIM) : 109,2 M€
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 Créée en 2006 la Facilité financière internationale pour la vaccination (IFFIM) est un mécanisme de financement innovant rattaché à l’organisation internationale GAVI – Alliance du vaccin (Global Alliance for Vaccination and Immunisation) et dont la trésorerie a été confiée à la Banque mondiale. Il s’agit d’une initiative lancée conjointement par le Royaume-Uni et la France qui permet de lever des fonds à travers des émissions obligataires (vaccine bonds) afin de permettre à GAVI de financer des programmes de vaccination et de renforcement des capacités des systèmes sanitaires dans les pays les plus pauvres. Sur la période 2007-2026 la contribution de la France, pilotée par la direction générale du Trésor, est prévue à hauteur de 1 390 M€ à travers trois tranches :
 

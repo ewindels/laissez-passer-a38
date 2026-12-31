@@ -28,7 +28,6 @@ ET DE LA SANTÉ
 2019-2023
 
 <!-- p. 2 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 -->
 
 #### Améliorer la santé de chacun par l’alimentation et l’activité physique, un enjeu majeur de santé publique.
 
@@ -37,7 +36,6 @@ ET DE LA SANTÉ
 ###### Agnès BUZYN ministre des Solidarités et de la Santé
 
 <!-- p. 3 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 SOMMAIRE -->
 
 ## SOMMAIRE
 
@@ -63,7 +61,6 @@ ET DE LA SANTÉ
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 SOMMAIRE -->
 
 <!-- sommaire -->
   - Objectif 3 : Réduire la pression marketing — p. 30
@@ -92,7 +89,6 @@ ET DE LA SANTÉ
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 SOMMAIRE -->
 
 ###### Objectif 10 : Accompagner les femmes avant, pendant
 
@@ -119,7 +115,6 @@ ET DE LA SANTÉ
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 SOMMAIRE -->
 
 <!-- sommaire -->
   - Objectif 17 : Prévenir la dénutrition — p. 56
@@ -145,7 +140,6 @@ ET DE LA SANTÉ
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 SOMMAIRE -->
 
 ###### Objectif 21 : Adapter des actions favorables à la santé dans le domaine
 
@@ -168,7 +162,6 @@ ET DE LA SANTÉ
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 CONTEXTE -->
 
 ### CONTEXTE
 
@@ -185,7 +178,6 @@ L’annexe 2 présente la situation nutritionnelle, la consommation alimentaire,
 Certains indicateurs montrent que la situation s’est stabilisée voire un peu améliorée. C’est le cas depuis le milieu des années 2000 de la prévalence du surpoids et de l’obésité tant chez les adultes que chez les enfants. Cette stabilisation survient à un niveau qui, bien que moins mauvaise comparativement à de nombreux autres pays européens, demeure trop élevée. D’autres indicateurs n’évoluent pas de façon favorable. La croissance de la prévalence du diabète de type 2 se poursuit ; la pratique d’activité physique tend à décroître, particulièrement chez les femmes et les enfants, et reste très insuffisante. Les comportements sédentaires ont fortement augmenté ces dix dernières années. La consommation de sel, après avoir diminué au début des années 2000 stagne à un niveau beaucoup trop élevé, celle de sucres est trop importante tandis que la consommation de fruits et légumes et de fibres est beaucoup trop faible. La consommation d’alcool, bien qu’en décroissance depuis de nombreuses années reste beaucoup trop importante. En outre, la supplémentation systématique en folates de toutes les femmes qui désirent concevoir (4 semaines avant la conception et 8 semaines après), est insuf­ fisamment mise en œuvre. Malgré l’insuffisance de données précises sur ce sujet, la prévalence de la dénutrition demeure élevée, notamment chez les personnes âgées.
 
 <!-- p. 9 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 CONTEXTE -->
 
 ###### La persistance des inégalités sociales en matière de nutrition demeure le défi principal.
 
@@ -204,7 +196,6 @@ Sur le plan biologique, la nutrition demeure un sujet complexe où une alimentat
 Sujet d’intérêt majeur pour beaucoup, les Français restent confrontés à une très grande diversité de messages en matière d’alimentation, d’activité physique dans leur relation avec la santé. Le PNNS a exprimé en 2001 une volonté de fournir un message « Nutrition Santé » fondé sur une connaissance scientifique aussi actualisée que possible, analysée par des groupes d’experts indépendants de liens d’intérêts commerciaux et diffusé par des circuits de communication où le logo du PNNS devait être le vecteur de la crédibilité. Un grand nombre de documents a été produit par Santé publique France (ex INPES). Le site Internet www.mangerbouger.fr a vu son audience largement croître, tout comme sa notoriété.
 
 <!-- p. 10 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 CONTEXTE -->
 
 Pourtant, des messages contradictoires émanant de multiples sources sèment le doute, transmettent des informations erronées ou non validées, ce qui, avec les récents scandales alimentaires portant sur des questions de sécurité sanitaire des aliments, limite l’adhésion de la population.
 
@@ -221,7 +212,6 @@ L’Organisation Mondiale de la Santé (OMS) a recommandé une action urgente de
 Par ailleurs, la Commission européenne a établi un Plan d’action de lutte contre l’obésité infan­ tile (2014-2020), dont l’objectif est de guider l’engagement des États membres sur des actions prioritaires devant permettre d’enrayer la hausse de l’obésité chez les enfants et les jeunes. Un large éventail de mesures est proposé dans ces différents plans et contribue aux orientations de ce Programme national nutrition santé.
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 UNE POLITIQUE DE SANTÉ RENOUVELÉE AUTOUR DE LA PRÉVENTION -->
 
 #### UNE POLITIQUE DE SANTÉ RENOUVELÉE AUTOUR DE LA PRÉVENTION
 
@@ -250,7 +240,6 @@ Spécificités de l’Outre-mer : Livre Bleu de l’Outre-mer ; Plan chlordéc
 Porté par les ministères chargés de la santé et de l’alimentation, le Programme national alimen­ tation nutrition (PNAN) fixe le cap de la politique du gouvernement en matière d’alimentation et de nutrition pour les cinq années à venir. Son objectif, dans la continuité des Etats généraux de l’alimentation et de la Stratégie nationale de santé, est de promouvoir des choix favorables à la santé et respectueux de l’environnement tout en réduisant les inégalités d’accès à une alimen­ tation durable et de qualité.
 
 <!-- p. 12 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 UNE POLITIQUE DE SANTÉ RENOUVELÉE AUTOUR DE LA PRÉVENTION -->
 
 Le programme national pour l’alimentation (PNA) vise à promouvoir une alimentation sûre, saine, durable et accessible à tous. Il s’inscrit dans les objectifs définis par la feuille de route de la politique de l’alimentation à travers ses axes thématiques - l’éducation alimentaire de la jeunesse, la lutte contre le gaspillage alimentaire, la justice sociale - et ses deux axes transversaux - les projets alimentaires territoriaux et la restauration collective.
 
@@ -273,7 +262,6 @@ Le PNNS s’appuie, d’une part, sur une analyse de la situation nutritionnelle
 Ils sont ambitieux et visent à ne laisser personne de côté. Le PNNS s’appuie également sur l’ana­ lyse de la mise en œuvre des précédents PNNS, réalisée par l’IGAS et le HCSP, ainsi que sur les avis remis par le Conseil National de l’Alimentation (annexe 5).
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 TRANSVERSAUX DU PNNS OBJECTIFS ET PRINCIPES -->
 
 ### OBJECTIFS ET PRINCIPES TRANSVERSAUX DU PNNS
 
@@ -302,7 +290,6 @@ La prévalence du surpoids et de l’obésité chez les adultes est restée stab
 versus 17% en 2015 ; obésité seule passant de 3% à 4%). La prévalence du surpoids (obésité incluse) est restée supérieure chez les enfants issus de ménages moins diplômés.
 
 <!-- p. 14 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 TRANSVERSAUX DU PNNS OBJECTIFS ET PRINCIPES -->
 
 Les objectifs quantifiés du PNNS 4, définis par le HCSP, ont été regroupés en cinq classes :
 
@@ -347,7 +334,6 @@ Diminuer la sédentarité dans la population de façon à :
 dehors de leur activité professionnelle.
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 TRANSVERSAUX DU PNNS OBJECTIFS ET PRINCIPES -->
 
 Objectifs se rapportant aux consommations alimentaires
 
@@ -392,7 +378,6 @@ Les objectifs nutritionnels de santé publique fixés par le Haut conseil de la 
 L’atteinte de ces objectifs sera évaluée à l’issue du plan par l’étude sur la consommation des aliments et l’état nutritionnel de la population française conduite par Santé publique France et l’Anses.
 
 <!-- p. 16 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 TRANSVERSAUX DU PNNS OBJECTIFS ET PRINCIPES -->
 
 #### Principes transversaux
 
@@ -423,7 +408,6 @@ Le PNNS s’applique à tous en métropole et Outre-mer. Un volet « Outre-mer�
 La pratique d’une activité physique au quotidien, et la réduction des comportements séden­ taires, ainsi que la qualité et l’équilibre du régime alimentaire, sur une journée, une semaine, une année, une vie est une condition essentielle à la préservation d’un bon état de santé. Une alimentation favorable à la santé prend en compte la culture alimentaire, le goût, le plaisir de manger et la convivialité d’un repas partagé.
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 TRANSVERSAUX DU PNNS OBJECTIFS ET PRINCIPES -->
 
 Les recommandations alimentaires du PNNS ouvrent un large éventail de possibles reflétant ce principe et limitant les injonctions de multiples promotions alimentaires pour des consomma­ tions de produits trop gras, salés ou sucrés. Tout régime alimentaire restrictif ne peut être mis en place que sous contrôle médical strict.
 
@@ -442,7 +426,6 @@ L’incitation des acteurs à agir à leur niveau et à inscrire leur action dan
 La recherche, la surveillance, l’expertise, constituent également l’un des axes majeurs du PNNS, et sont des domaines essentiels pour suivre l’évolution de l’état nutritionnel de la population, orienter les politiques publiques et anticiper les nouveaux enjeux afin de préparer l’avenir (Axe 5).
 
 <!-- p. 18 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 GOUVERNANCE -->
 
 ### GOUVERNANCE
 
@@ -473,7 +456,6 @@ D’informer sur les actions réalisées et à venir dans les mois suivants.
 Sa composition est adaptée en fonction de l’ordre du jour et peut comprendre, outre les repré­ sentants des ministères concernés et du Conseil national de l’alimentation, les agences sani­ taires, les collectivités territoriales, les représentants du monde médical et scientifique, du secteur privé associatif ou à but lucratif.
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 GOUVERNANCE -->
 
 Il n’a pas vocation à traiter des orientations scientifiques. Celles-ci seront traitées par les scien­ tifiques du Comité de suivi dans un groupe d’appui scientifique pluridisciplinaire qui se réunit en tant que de besoin et est composé de personnalités indépendantes issues des sciences humaines et sociales, de la nutrition, de l’alimentation, des filières des sciences et techniques des activités physiques et sportives (STAPS), de la santé publique et de l’épidémiologie.
 
@@ -506,7 +488,6 @@ Réduire la consommation de sel de 30% d’ici 2025 (engage­ ment de la France 
 4
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 LES 10 MESURES PHARES DU PNNS -->
 
 ## Permettre à tous de bénéficier d’une restauration collective de qualité en toute transparence : assurer la montée en gamme de la restauration collective par un approvisionnement de 50% de produits bio, durables et de qualité d’ici 2022 et promouvoir le Nutri-Score dans ce secteur. 5
 
@@ -535,7 +516,6 @@ Réduire la consommation de sel de 30% d’ici 2025 (engage­ ment de la France 
 AXE 1 Améliorer pour tous l’environnement alimentaire et physique pour le rendre plus favorable à la santé
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 Les interventions orientées sur l’amélioration de l’environnement qui conditionne les comportements individuels permettent de rendre plus facile pour chacun les choix favorables pour la santé. En l’absence de telles interventions la réduction des inégalités sociales en nutrition, défi majeur pour le Programme national nutrition santé, est illusoire.
 
@@ -550,7 +530,6 @@ Pour assurer cette amélioration de la qualité nutritionnelle de l’offre alim
 Renouveler les engagements volontaires de reformulation permettant de conjuguer les efforts des entreprises de filières homogènes, avec une priorité, dès 2020, pour les filières plus fortes contributrices de sel, sucres et graisses. Des objectifs d’amélioration de la qualité nutritionnelle des aliments au travers de l’augmentation des fibres pourront également être fixés.
 
 <!-- p. 24 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 Pour garantir un impact à la hauteur des enjeux de santé publique, un travail d’expertise préa­ lable sera mené sur la base d’une analyse des données de l’Oqali dans le but de fixer par caté­ gorie ou famille d’aliments des cibles de reformulation réalistes et atteignables dans un délai maximum de 3 ans. Ce processus d’expertise sera mené en transparence, en invitant les repré­ sentants d’associations de consommateurs et des filières alimentaires.
 
@@ -569,7 +548,6 @@ Des accords collectifs rénovés reprendront ces cibles par grandes familles de 
 Pilotes : DGAL Acteurs : DGS – DGAL – Oqali (Anses – INRA) – opérateurs économiques – associations de consommateurs Indicateurs : nombre de filières engagées dans l’amélioration définie, évolution de la qualité nutritionnelle des aliments par secteur Oqali, nombre de catégories/familles d’aliments pour lesquelles les cibles sont atteintes de façon volontaire, dans les délais fixés
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 ###### 2. Action : Réduire la consommation de sel de 30% d’ici 2025 ¶
 
@@ -588,7 +566,6 @@ Divers rapports parlementaires ont souligné l’intérêt de moduler et simplif
 Une évaluation de l’impact de cette mesure sur la diversification de l’offre, sur les ventes et les choix alimentaires est nécessaire pour tirer les enseignements de ce type de stratégie.
 
 <!-- p. 26 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 Évaluer l’impact de la fiscalité sur les ventes de boissons sucrées et leur reformulation selon leurs teneurs en sucre.
 
@@ -615,7 +592,6 @@ Par ailleurs, l’extension de la méthodologie Oqali sera encouragée au niveau
 Pilote : DGS – DGAL Acteurs : Oqali – producteurs d’aliments Indicateur : transmission des données selon les critères retenus
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 ##### OBJECTIF 2 : MIEUX MANGER EN RESTAURATION HORS FOYER
 
@@ -638,7 +614,6 @@ Pour la restauration scolaire, l’arrêté du 30 septembre 2011 relatif à la q
 Pilote : DGS (recommandations nutritionnelles) Acteurs : Anses – CNRC – DGAL – DGESCO – DGS – Agences Indicateur : publication de recommandations officielles
 
 <!-- p. 28 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 ###### 7. Action : Adapter le Nutri-Score à la restauration collective et commerciale ¶
 
@@ -651,7 +626,6 @@ La mise en place du logo Nutri-Score dans le contexte de la restauration hors fo
 Pilote : DGS Acteurs : DGS – DGAL – CNRC – agences - experts Indicateurs : nombre de sociétés de restauration collective et commerciale ayant mis en place le Nutri-Score
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 ###### 8. Action : Mettre en œuvre un choix de menus dirigés dans le secondaire
 
@@ -676,7 +650,6 @@ Pilote : DGS Acteurs : DGS – HCSP – les opérateurs Indicateurs :
 - nombre d’engagements de mise en œuvre de ce cahier des charges.
 
 <!-- p. 30 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 10.	 Action : Soutenir les collectivités et les acteurs économiques pour aller vers la substitution du plastique dans les cuisines centrales
 
@@ -693,7 +666,6 @@ Pilote : MTES / DGPR Acteurs : collectivités et acteurs économiques Indicateur
 11.	 Action : Protéger les enfants et les adolescents d’une exposition à la publicité pour des aliments et boissons non recommandés ¶
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 Parmi les stratégies majeures prônées au niveau international pour limiter la prévalence d’obé­ sité chez les enfants, la réduction du marketing alimentaire a une place essentielle. Le but est de réduire l’exposition des enfants et adolescents à des incitations à consommer certains types d’aliments dont la consommation n’est pas promue dans l’objectif de santé.
 
@@ -714,7 +686,6 @@ Plus rapidement une exclusion des échantillons ou des snacks à teneur élevée
 Pilote : DGS Acteurs : Collectivités territoriales – associations – HCSP – CNA Indicateurs : recommandations pour la promotion des échantillons gratuits pendant les événements sportifs, nombre de collectivités territoriales, associations sportives suivant les recommandations
 
 <!-- p. 32 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 ##### OBJECTIF 4 : ENCOURAGER LA MOBILITÉ ACTIVE
 
@@ -743,7 +714,6 @@ Développement d’itinéraires type « pédibus » et « vélobus » (ramas
 Mise à disposition de vélos par les entreprises pour leurs salariés, élaboration de plans de réduction de la sédentarité au travail ou de plans de mobilité d’entreprises.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 Divers outils sont disponibles pour les collectivités territoriales pour faciliter la décision et la mise en place de ces actions :
 
@@ -770,7 +740,6 @@ La future loi d’orientation des mobilités devrait aussi renforcer le contenu 
 Pilotes: DGITM – DGS – DS Acteurs : Employeurs – partenaires sociaux – branches professionnelles – fédérations sportives – ADEME – DGT Indicateurs : nombre d’accords de branche intégrant la dimension activité physique et sportive au travail, part modale du vélo et de la marche, nombre de salariés couverts par la mesure « forfait mobilités durables », nombre de territoires, villes et administrations engagés
 
 <!-- p. 34 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 ##### OBJECTIF 5 : MIEUX MANGER EN SITUATION DE PRÉCARITÉ ALIMENTAIRE
 
@@ -801,7 +770,6 @@ Mettre à disposition des travailleurs sociaux et des bénévoles des outils num
 Réactualiser le guide permettant de concevoir des colis alimentaires équilibrés conformé­ ment aux nouvelles recommandations alimentaires du PNNS et adaptés à l’aide alimentaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 1 -->
 
 Accompagner la distribution de l’aide alimentaire par des actions sociales, promouvant la participation des personnes aux décisions qui les concernent ;
 
@@ -822,7 +790,6 @@ Pilote : DGCS Acteurs : DILPEJ – DGCS – DGAL – DGS – Santé publique F
 AXE 2 Encourager les comportements favorables à la santé
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 Fournir à toutes les personnes vivant en France les moyens d’effectuer des choix alimentaires et d’activité physique favorables pour la santé est nécessaire. Une grande diversité de contraintes s’exerce sur chacun et conditionne ces comportements. Leur prise en compte est indispensable dans un objectif de réduction des inégalités sociales en nutrition. Ces interventions sont complémentaires à celles visées par l’axe 1 du PNNS.
 
@@ -839,7 +806,6 @@ Une réflexion sera engagée au préalable pour fixer les conditions d’apposit
 Pilote : DGS Acteurs : Santé publique France – opérateurs économiques – DGAL – DGCCRF Indicateurs : établissement de recommandations pour la mise en place du Nutri-Score sur les produits non emballés, mise en place du Nutri-Score sur ce type de produits
 
 <!-- p. 38 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 ###### 17. Action : Poursuivre le développement du Nutri-Score en France
 
@@ -852,7 +818,6 @@ Informer régulièrement sur les résultats des évaluations menées par l’Oqa
 Pilote : Santé publique France Acteurs : DGS – DGAL – DGCCRF – Oqali Indicateurs : nombre d’entreprises ayant adhéré au Nutri-Score, évolution des parts de marché concernées par catégories d’aliments, notoriété du Nutri-Score et adhésion des consommateurs
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 ###### 18. Action : Promouvoir le Nutri-Score au niveau international
 
@@ -877,7 +842,6 @@ L’évolution des données scientifiques a rendu nécessaire une révision de c
 Les interventions doivent également viser à accroître les compétences et/ou les capacités des individus afin d’améliorer la qualité de leur alimentation, la pratique d’activité physique et de réduire les comportements sédentaires.
 
 <!-- p. 40 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 ###### sur les nouvelles recommandations sur l’alimentation, l’activité physique et la sédentarité :
 
@@ -914,7 +878,6 @@ Pilote : DGS – Santé publique France Acteurs : DGAL – DGCS Indicateurs :
 - Mise à disposition des divers outils de diffusion des recommandations du PNNS.
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 ###### Les recommandations sur l’alimentation,
 
@@ -1027,7 +990,6 @@ L’article L.2133-1 du code de la santé publique, prévoit que les messages pu
 Pilote : DGS Acteurs : Santé publique France – HCSP – DGAL Indicateurs : publication des textes réglementaires modifiant les textes en vigueur, enquête de notoriété des messages
 
 <!-- p. 42 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 21.	 Action : Actualiser la procédure d’attribution du logo PNNS afin de promouvoir les supports et outils porteurs d’informations et de messages nutrition santé
 
@@ -1054,7 +1016,6 @@ Déployer les programmes de type ICAPS « Intervention auprès des collégiens c
 Lutter contre la sédentarité au travail notamment en encourageant le développement des chartes « entreprises actives PNNS » ;
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 Pour les personnes âgées en établissements, inscrire la lutte contre la sédentarité dans les projets d’établissements des résidences autonomie et des EHPAD.
 
@@ -1081,7 +1042,6 @@ Dès 2020, les données traitées par l’Oqali sur la composition des aliments 
 Pilote : DGS – DGAL Acteurs : Oqali – producteurs d’aliments Indicateur : documents de communication diffusés
 
 <!-- p. 44 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 24.	Action : S’assurer de la qualité et de la fiabilité des applications numériques orientant les consommateurs dans leurs choix alimentaires
 
@@ -1104,7 +1064,6 @@ Voie : incitative ; concertation-débat public.
 Pilote : METS / MAA Acteurs : CNA – acteurs économiques – DGPR – DGAL – DGS Indicateurs : mise œuvre d’un groupe et concertation et d’un débat public au CNA
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 OBJECTIF 10 : ACCOMPAGNER LES FEMMES AVANT, PENDANT ET APRÈS LEUR GROSSESSE, ET DURANT L’ALLAITEMENT MATERNEL
 
@@ -1125,7 +1084,6 @@ Pilote : DGS Acteurs : Santé publique France – CNAM – DSS Indicateurs :
 - Mise en ligne des recommandations actualisées sur manger-bouger.fr, Agirpourbébé, nombre d’outils distribués.
 
 <!-- p. 46 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 ###### 27. Action : Promouvoir l’allaitement maternel
 
@@ -1154,7 +1112,6 @@ Pilote : DGS – ARS Acteurs : réseau de santé en périnatalité – Santé 
 Dans un cadre expérimental dans un premier temps, sur la base d’un cahier des charges, il sera proposé aux établissements accueillant du public (restaurants, cafés, commerces, services municipaux, territoriaux…) et s’engageant à faciliter l’allaitement d’apposer un auto­ collant à afficher sur leur vitrine. La mise à disposition de cette information sous format numérique sera encouragée pour permettre aux familles de trouver facilement ces lieux.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 Pilote : DGS Acteurs : ARS – réseaux de santé en périnatalité – associations de promotion de santé – associations de soutien à l’allaitement maternel – Santé publique France Indicateurs : mise à disposition de l’information sous forme numérique, nombre de lieux enregistrés sur l’application, nombre de chartes entreprises actives du PNNS incluant un volet allaitement maternel
 
@@ -1177,7 +1134,6 @@ OBJECTIF 11 : PROMOUVOIR AUPRÈS DES PARENTS DE JEUNES ENFANTS LES MODES D’AL
 Le moment de la vie intra utérine et les premières années de vie jouent un rôle crucial sur la santé future. En complément de la promotion de l’allaitement maternel, le développement d’in­ terventions pour renforcer les comportements d’alimentation et d’activité physique et de limi­ tation de la sédentarité durant cette période est particulièrement important.
 
 <!-- p. 48 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 28.	Action : Mettre à disposition des professionnels de la petite enfance et des familles des outils pour favoriser la diffusion des comportements favorables
 
@@ -1204,7 +1160,6 @@ La protection de la santé : environnement favorable à la santé et au bien-êt
 Ce parcours accompagne le développement d’écoles promotrices de santé, démarche visant à développer des écoles, collèges et lycées intégrant systématiquement un plan pour la santé et le bien-être des élèves afin de favoriser un environnement bienveillant, un climat de confiance et de réussite et de développer les compétences psychosociales permettant de faire des choix éclairés en matière de santé.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 ###### 29. Action : Étendre l’éducation à l’alimentation et à l’activité physique et sportive de la maternelle au lycée ¶
 
@@ -1223,7 +1178,6 @@ Expérimenter un suivi de la capacité physique des enfants au collège par l’
 Pilote : DGESCO Acteurs : DGAL – Santé publique France – DGS – DGER – DS – rectorats et communauté éducative Indicateurs : actualisation du portail, réalisation et publication d’un vade-mecum, mise en place de l’expérimentation
 
 <!-- p. 50 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 OBJECTIF 13 : MIEUX FORMER LES PROFESSIONNELS ŒUVRANT DANS LE CHAMP DE LA NUTRITION POUR RENFORCER LEUR COMPÉTENCE EN PRÉVENTION DANS CE DOMAINE
 
@@ -1244,7 +1198,6 @@ En tant qu’acteurs relais, outiller les professionnels du domaine social est e
 Un kit de formation ciblant les 13 métiers du travail social permettra de définir le rôle du travail­ leur social dans la lutte contre la précarité alimentaire et de mieux repérer les personnes concernées. La nutrition santé, la dimension sociale de l’alimentation et la difficulté d’accès aux denrées par manque d’information ou de moyens seront abordées. Ce kit sera mis à disposition des organismes de formation de travailleurs sociaux et constituera une source pédagogique de formation-information-sensibilisation en fournissant des contenus que ces derniers pourront adapter à leurs propres outils pédagogiques.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 Ce kit de formation répond aux orientations de l’axe «  précarité sociale  » figurant dans les orientations nationales de formation continue des travailleurs sociaux et dans la politique de l’État dans le domaine de la prévention de la précarité sociale portée dans la stratégie nationale de prévention et de lutte contre la pauvreté. Il s’inscrit, par ailleurs, pleinement dans le volet « investir sur les personnes et leurs compétences dès le plus jeune âge » de cette stratégie, notamment par l’accès à une alimentation équilibrée pour tous.
 
@@ -1277,7 +1230,6 @@ Pilote : DGS Acteurs : CNAM-ISTNA – ARS Indicateurs :
 - nombre de projets présentés et nombre d’intervenants et participants pour les ateliers d’échanges
 
 <!-- p. 52 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 ##### OBJECTIF 14 : PROMOUVOIR LA VARIÉTÉ DES IMAGES CORPORELLES
 
@@ -1302,7 +1254,6 @@ Proposer des mécanismes pour réguler la promotion de ces produits.
 Pilote : DGS Acteurs : DGS – ANSP – Anses – ANSM – Associations – Professionnels de santé Indicateurs : actions de communication déployées
 
 <!-- p. 53 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 2 -->
 
 ###### 34. Action : Veiller à assurer la variété des images corporelles dans les médias
 
@@ -1339,7 +1290,6 @@ Pilote : DAP Indicateurs :
 AXE 3 Mieux prendre en charge les personnes en surpoids, dénutries ou atteintes de maladies chroniques
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 Quand les pathologies liées au déterminant « nutrition » se développent, un dépistage aussi précoce que possible et l’inscription dans un parcours de soins adapté à chacun permet d’en limiter les conséquences délétères. Compte tenu de la situation épidémiologique, une attention plus particulière envers les personnes issues de groupes sociaux défavorisés est nécessaire.
 
@@ -1358,7 +1308,6 @@ Pilote : DGOS Acteurs : la CNAM- HAS – DGS - DSS Indicateurs : feuille de r
 La dénutrition est un état pathologique lié à la réduction des apports alimentaires, à une augmentation des besoins métaboliques, ou à la combinaison de ces deux facteurs. La dénu­ trition se caractérise par une perte de masse maigre et de tissu adipeux, et induit des modi­ fications des fonctions corporelles physiologiques. Elle menace le pronostic vital, retarde la guérison d’une affection causale et augmente la morbi-mortalité post-opératoire.
 
 <!-- p. 56 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 En France en 2018, on estime à 2 millions le nombre d’individus souffrant de dénutrition. La prévalence de la dénutrition augmente avec l’avancée en âge, et touche par conséquent davantage les personnes âgées. En raison de l’évolution démographique de la population et de l’augmentation des pathologies chroniques, une importante augmentation du nombre de personnes touchées par la dénutrition est à redouter dans les prochaines années.
 
@@ -1381,7 +1330,6 @@ Sensibiliser aux mesures de repérage et de prévention (importance d’une bonn
 Diverses actions de cette semaine seront prolongées tout au long de l’année selon les priorités régionales.
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 Pilote : DGS – Santé publique France Acteurs : Santé publique France – Associations Indicateurs : nombre d’outils réalisés ou validés par Santé publique France, nombre d’exemplaires diffusés par Santé publique France, nombre de consultations sur le site www.mangerbouger.fr rubrique manger mieux seniors et bouger plus seniors, et www.pourbienvieillir.fr
 
@@ -1420,7 +1368,6 @@ Développer des outils numériques de prévention et dépistage avec les mutuell
 Pilote : DGOS – DGCS Acteurs : ARS – CNAM – HAS – DSS Indicateurs : atteinte des critères de qualité définis par la HAS dans la Stratégie de prise en charge en cas de dénutrition protéino-énergétique chez la personne âgée
 
 <!-- p. 58 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 OBJECTIF 18 : DÉVELOPPER DES ACTIONS DE DÉPISTAGE, PRÉVENTION ET SURVEILLANCE DE L’ÉTAT NUTRITIONNEL DES PERSONNES EN SITUATION DE VULNÉRABILITÉ DANS LES ÉTABLISSEMENTS MÉDICO-SOCIAUX
 
@@ -1441,7 +1388,6 @@ L’alimentation joue en effet un rôle central dans la prévention de la perte 
 Bien manger est un des plaisirs que les établissements sociaux et médico-sociaux doivent prendre en compte dans leur projet d’établissement pour promouvoir la santé et le bien-être des personnes accueillies et lutter contre le gaspillage alimentaire.
 
 <!-- p. 59 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 Les repas sont également des occasions de partage et de convivialité. Des animations autour des repas sont des facteurs d’intégration sociale et comme liens entre résidents et personnels (ateliers culinaires, potagers en EHPAD, organisation d’événements thématiques, etc.).
 
@@ -1468,7 +1414,6 @@ Un rapport du Haut Conseil de Santé publique relatif à la place des offreurs d
 Inscrire l’activité physique comme thérapeutique non médicamenteuse pour ces pathologies mobilise un grand nombre de professionnels et d’acteurs du champ sanitaire, social et sportif. Les médecins doivent être informés et formés à la prescription d’activité physique adaptée pour pouvoir orienter les patients. Chaque profession a un rôle spécifique à jouer, en fonction de ses compétences, pour accompagner les patients atteints de maladies chroniques vers la reprise ou le maintien d’une activité physique adaptée. En conformité avec la réglementation, il convient de créer une nouvelle offre ou d’optimiser l’offre existante pour répondre aux besoins d’une activité physique adaptée pérenne et autonome.
 
 <!-- p. 60 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 La mise en place des maisons sport-santé, sur l’ensemble du territoire, contribuera également à développer l’orientation des patients atteints de maladies chroniques par l’activité physique.
 
@@ -1505,7 +1450,6 @@ Pilote(s) : DGS – DSS – DS Acteurs : ARS – services déconcentrés du min
 L’objectif est d’augmenter le nombre de patients en ALD pouvant bénéficier du dispositif de pres­ cription et de dispensation de l’APA et, également, d’étudier la possibilité d’élargir le dispositif APA aux patients atteints de maladies chroniques hors ALD présentant des facteurs de risque (obésité, hypertension artérielle, etc.) compte tenu de l’impact de l’APA et du développement des pathologies chroniques, du fait notamment du vieillissement de la population.  À moyen terme, il s’agit aussi de favoriser le lien avec les actions d’éducation thérapeutique du patient (ETP), dans le cadre du parcours de soins, coordonné par le médecin traitant et conformément aux recommandations de la Haute Autorité de Santé (HAS).
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 Le développement de la pratique d’APA passe par celui de l’offre, en s’appuyant en particulier sur le maillage territorial du mouvement sportif, des acteurs associatifs impliqués dans le déploie­ ment de l’APA ainsi que sur les services de soins et de réadaptation et sur les établissements de santé et médico-sociaux. Il revient aux ARS et aux services déconcentrés du ministère des sports d’accompagner le déploiement du dispositif et d’assurer son animation.
 
@@ -1518,7 +1462,6 @@ Développer l’offre d’APA pour les personnes en ALD dans le cadre d’un par
 Lancer une expérimentation pour promouvoir l’activité physique adaptée en matière de réadaptation cardiaque ;
 
 <!-- p. 62 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 Étudier la possibilité d’élargir le dispositif APA aux personnes atteintes de maladies chro­ niques hors ALD et ayant des facteurs de risque – hypertension artérielle, obésité… ;
 
@@ -1545,7 +1488,6 @@ Les actions suivantes sont donc proposées :
 augmenter le nombre d’établissements pénitentiaires au sein desquels des créneaux d’ac­ tivités physiques adaptées sont proposés en renforçant le partenariat avec des fédérations sportives apparaissant sur la liste des fédérations de l’arrêté du 8 novembre 2018 relatif à la liste des certifications fédérales autorisant la dispensation d’activité physique adaptée pres­ crite par le médecin traitant à des patients atteints d’une affection de longue durée. Pour cela une réunion DAP/DGS/DS en présence du CNOSF et des fédérations sportives exerçant en détention et en mesure de proposer de l’activité physique adaptée sera organisée au 2ème semestre 2019 ;
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 développer l’orientation par les professionnels de santé exerçant en détention des personnes détenues atteintes d’ALD vers les associations proposant du sport adapté en détention. La DAP, la DGS et la DS définiront un mode de communication aux DISP, ARS et services décon­ centrés du ministère des sports, pour favoriser cette orientation en 2020.
 
@@ -1572,7 +1514,6 @@ Expertiser la possibilité de déployer des modules de formation d’aide à la 
 Intégrer les référentiels d’évaluation et prescription de l’APA dans les outils d’aide à la déci­ sion de la HAS (fiches memo, recommandations) relatives aux pathologies et facteurs de risque des maladies non transmissibles ;
 
 <!-- p. 64 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 Développer des plateformes d’évaluation de la condition physique des patients pour appuyer les médecins ;
 
@@ -1595,7 +1536,6 @@ Le modèle financier de prise en charge de l’APA doit être capable de garanti
 Le développement de la pratique de l’APA dépend de la mobilisation des acteurs proposant une offre et des projets dans ce champ, mais aussi de la mobilisation des financements.
 
 <!-- p. 65 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 3 -->
 
 Au niveau régional, le développement de l’offre, s’appuyant sur les voies de solvabilisation exis­ tantes, doit être soutenu.
 
@@ -1626,7 +1566,6 @@ Pilote(s) : DGS – DGOS – DSS – DS Acteurs : La CNAM – ARS – services 
 # AXE 4 Impulser une dynamique territoriale
 
 <!-- p. 67 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 4 -->
 
 Au niveau territorial, un grand nombre d’acteurs intervient pour développer dans de multiples milieux (écoles, quartiers, entreprises, centres sociaux, clubs sportifs…) des interventions auprès de publics variés (femmes, enfants, jeunes adultes, seniors, habitants des quartiers prioritaires de la politique de la ville…) dans le champ de la promotion de l’alimentation et de l’activité physique. Un accent particulier est mis sur les personnes défavorisées dans une démarche d’universalisme proportionné.
 
@@ -1637,7 +1576,6 @@ Le niveau local et régional peut s’appuyer sur des mécanismes proposés par 
 Par ailleurs, l’inclusion de ces dynamiques dans les projets alimentaires territoriaux (PAT) doit être encouragée.
 
 <!-- p. 68 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 4 -->
 
 ##### OBJECTIF 20 : PROMOUVOIR ET FACILITER LES INITIATIVES/ACTIONS LOCALES
 
@@ -1710,7 +1648,6 @@ actifs du PNNS  », notamment auprès des collectivités signataires de contrat
 * Ce sont les documents produits par le PNNS ou créés localement et validés dans le cadre de la procédure d’attribution du logo du PNNS. Voir www.mangerbouger.fr ** Une évaluation des résultats obtenus est attendue pour les actions menées dans les communes ou intercommunalités de plus de 20 000 habitants. Cette évaluation est fortement recommandée pour les actions menées par celles de moins de 20 000 habitants.
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 4 -->
 
 Promouvoir la charte « Établissements actifs du PNNS ». Signées par le directeur d’établis­ sement et le DG ARS, elles visent la mise en place d’actions de promotion de la nutrition au profit des salariés.
 
@@ -1741,7 +1678,6 @@ Sélectionner les actions considérées comme de « bonnes pratiques » en nut
 Pilote : DGS Acteurs : DGS – Santé publique France – ARS Indicateurs : nombre d’outils recensés en nutrition, nombre de bonnes pratiques identifiées
 
 <!-- p. 70 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 4 -->
 
 Développer une mise en réseau via un site internet facilitant les échanges de pratiques entre les signataires des diverses chartes afin de faire connaître, valoriser et mutualiser les actions.
 
@@ -1772,7 +1708,6 @@ Cette mesure vise ainsi à examiner les mécanismes de financement qui pourraien
 Dans une première phase expérimentale, les projets mis en œuvre pourraient correspondre aux villes accueillant des évènements liés aux Jeux Olympiques de 2024.
 
 <!-- p. 71 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 4 -->
 
 Les mécanismes de financement reposant sur une coopération avec le secteur privé devront assurer une absence de liens entre les financeurs privés les sujets d’actions financées et leurs choix. Les financeurs privés seront informés des choix et associés aux contrôles d’utilisation des fonds.
 
@@ -1813,7 +1748,6 @@ santé en Outre-mer.
 L’objectif général de cette expertise collective, pilotée par l’IRD, sur la nutrition en Outre-mer (Martinique, Guadeloupe, Guyane, Réunion, Mayotte) est de «  dresser un constat des diver­ gences et similarités dans les Outremers afin de permettre d’orienter les politiques publiques ».
 
 <!-- p. 72 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 4 -->
 
 Pour cela l’expertise aura pour objectif :
 
@@ -1846,7 +1780,6 @@ Pilote : DGS Acteurs : DGS – IRD – Technologies et Solidarités Indicateur
 AXE 5 Développer la recherche, l’expertise et la surveillance en appui de la politique nutritionnelle
 
 <!-- p. 74 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 5 -->
 
 Le PNNS promeut une recherche qui vise prioritairement la mise en œuvre d’actions de santé publique permettant de toucher une fraction importante de la population et réduire les inégalités sociales de santé.
 
@@ -1857,7 +1790,6 @@ OBJECTIF 22 : DÉVELOPPER LA SURVEILLANCE DE LA SITUATION NUTRITIONNELLE, DE LA
 Dans le but d’assurer la disponibilité de données couvrant la diversité des populations pour un pilotage efficace de l’action publique, plusieurs actions seront menées. Une recherche systé­ matique d’harmonisation avec les méthodes et indicateurs mis en œuvre dans d’autres pays européens sera menée.
 
 <!-- p. 75 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 5 -->
 
 ###### 54. Action : Mettre en place diverses études de surveillance
 
@@ -1890,7 +1822,6 @@ Pilote : Santé publique France Acteurs : DGS – DREES – INSERM Indicateurs
 Les études de la DREES, alternativement tous les deux ans sur les enfants de grande section de maternelle, de CM2 et de 3ème, seront poursuivies. Elles permettent un suivi de la corpulence des enfants. Les moyens de systématiser l’utilisation des bilans de santé réalisés en grande section de maternelle par les professionnels de santé de l’éducation nationale afin de disposer de données plus désagrégées, au niveau régional voire infra régional, seront à nouveau recherchés.
 
 <!-- p. 76 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 5 -->
 
 Pilote : DREES Acteurs : DGSCO – DGS Indicateurs : résultats transmis dans les 12 mois suivant la fin de la collecte des données
 
@@ -1925,7 +1856,6 @@ Outil indispensable à l’estimation des apports nutritionnels de la population
 Intégrer les aliments dont la consommation est émergente ;
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 5 -->
 
 Étendre le périmètre des constituants couverts ;
 
@@ -1970,7 +1900,6 @@ Il conviendra de :
 Poursuivre et finaliser les travaux visant l’actualisation et la diffusion des recommandations nutritionnelles du PNNS pour divers groupes de population par l’Anses, le HCSP et Santé publique France ;
 
 <!-- p. 78 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 5 -->
 
 Définir à partir des données Oqali, par familles de produits alimentaires, des objectifs d’amé­ liorations nutritionnelles, en tenant compte des secteurs les plus contributifs des apports par nutriments (cf. action 1). Définir les indicateurs permettant de catégoriser les aliments selon leurs degrés de transformation pour mieux étudier les relations avec les comporte­ ments et la santé ;
 
@@ -2005,7 +1934,6 @@ Le PNNS prend en compte les recherches universitaires, des instituts de recherch
 D’identifier les actions de type « nudge » favorisant la mise en œuvre de comportements favorables pour la santé et durables dans le temps, relevant des champs de l’alimentation, de l’activité physique et de la sédentarité, pour divers groupes de population, particulièrement les populations les plus en difficulté. Ceci inclut les réseaux sociaux, les outils connectés…
 
 <!-- p. 79 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 AXE 5 -->
 
 De comprendre, en mobilisant le réseau thématique SHS et santé, les facteurs à prendre en compte pour adapter les stratégies de prévention nutritionnelle : facteurs d’acceptabilité, choix inter temporels et capacité à se projeter (ex : obésité, activité physique).
 
@@ -2038,7 +1966,6 @@ Pilote : DGRI – DGS Acteurs : universités – organismes de recherche (INRA
 # ANNEXES
 
 <!-- p. 81 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ### ANNEXE 1 : La nutrition dans la SNS et le PNSP
 
@@ -2079,7 +2006,6 @@ Réduire la consommation de sel de 20%.
 Connaître la qualité nutritionnelle des produits alimentaires : Nutri-Score.
 
 <!-- p. 82 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 Autres actions du PNSP :
 
@@ -2118,7 +2044,6 @@ Mettre en place 500 maisons de santé ouvertes sur le sport sur tout le territoi
 Lutter contre la sédentarité au travail en encourageant le développement des entreprises actives PNNS.
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 Contribuer à la prévention des risques traumatiques liés aux gestes professionnels répétitifs et/ou contraignants (lombalgies chroniques et TMS au sens large) en promouvant les acti­ vités physiques et sportives.
 
@@ -2143,7 +2068,6 @@ Mettre au point une farine infantile pour les enfants de 6 mois à 3 ans à Mayo
 Soutenir à Mayotte et en Guyane le développement de la restauration scolaire.
 
 <!-- p. 84 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ANNEXE 2 : État nutritionnel, consommation alimentaire, niveau d’activité physique, sédentarité et pathologies liées à l’alimentation en France
 
@@ -2180,7 +2104,6 @@ a. Activité physique : résultats des études Esteban et ENNS b. Sédentarité 
 a. Prévalence de l’initiation de l’allaitement b. Durée de l’allaitement
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ###### 8. Comportements et pratiques alimentaires : adultes de 18 à 79 ans
 
@@ -2215,7 +2138,6 @@ a. Les principales causes de mortalité dans le monde (OMS, 2018)
 b. Les principales causes de mortalité en France c. Cancers d. Maladies et facteurs de risque cardiovasculaires e. Diabète
 
 <!-- p. 86 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ANNEXE 3 : Objectifs spécifiques du Programme national nutrition santé 2019-2023 définis par le Haut Conseil de la santé publique (avis du 9 février 2018)
 
@@ -2256,7 +2178,6 @@ Améliorer le profil de consommation des matières grasses ajoutées, de sorte q
 100% de la population ait un rapport matières grasses végétales riches en ALA (acide alpha- linolénique) et huile d’olive / matières grasses végétales totales supérieur à 50%.
 
 <!-- p. 87 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ###### Fruits à coque sans sel ajouté
 
@@ -2311,7 +2232,6 @@ Diminuer la consommation de sel dans la population de sorte que :
 100% des adultes consomment moins de 10g de sel par jour.
 
 <!-- p. 88 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ###### Sucres
 
@@ -2348,7 +2268,6 @@ Diminuer la sédentarité dans la population de façon à :
 Réduire de 20% le nombre d’adultes passant plus de trois heures par jour devant un écran en dehors de leur activité professionnelle ; Le développement d’un indicateur de sédentarité prenant mieux en compte les usages et les modalités d’usage des écrans, les types d’activité sédentaires et les activités intellectuelles en découlant devra être défini.
 
 <!-- p. 89 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ###### Objectifs se rapportant au statut nutritionnel
 
@@ -2389,7 +2308,6 @@ Augmenter de 15% au moins, le pourcentage d’enfants allaités à la naissance 
 Allonger de 2 semaines, la durée médiane de l’allaitement total (quel que soit son type), soit la passer de 15 à 17 semaines et 15% au moins pour les > 60 ans.
 
 <!-- p. 90 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ### ANNEXE 4 : Schéma d’analyse de la relation alimentation santé
 
@@ -2524,7 +2442,6 @@ Réduire le gaspillage
 Source : d’après Comité de la sécurité alimentaire mondiale 2017
 
 <!-- p. 91 -->
-<!-- entete-page: PROGRAMME NATIONAL NUTRITION SANTÉ 2019-2023 ANNEXES -->
 
 ### ANNEXE 5 : Le Conseil National de l’Alimentation
 

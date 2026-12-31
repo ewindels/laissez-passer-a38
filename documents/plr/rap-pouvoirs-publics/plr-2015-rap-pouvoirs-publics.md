@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -71,7 +70,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -82,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLR 2015 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -116,7 +113,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2015 -->
 
 La présente annexe explicative est jointe au projet de loi de règlement conformément aux termes de l'article 115-II de la loi de finances pour 2002.
 
@@ -135,7 +131,6 @@ Fin 2015, la présidence de la République aura réalisé 18,9 M€ d’économi
 Les charges et les produits 2015 sont retracés dans le tableau ci-dessous. Comme les deux années précédentes, pour une meilleure information du parlement, celui-ci identifie les charges et produits calculés qui correspondent à des écritures comptables. Apparaissent donc dans ce document, en lecture directe, les éléments d’analyse budgétaire (dépenses et recettes) et de comptabilité générale (dotations aux amortissements et provisions, reprise sur provisions).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 <!-- tableau id=p011-t126 pages=11 -->
 |  | 2012 Exécution | 2013 Exécution | 2014 Exécution | 2015 LFI | 2015 Exécution |
@@ -177,7 +172,6 @@ Les charges et les produits 2015 sont retracés dans le tableau ci-dessous. Comm
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2015 -->
 
 ### DESCRIPTION DES CHARGES
 
@@ -230,7 +224,6 @@ Les dépenses de déplacement liées à l’activité du Président de la Répub
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 Ces résultats s’expliquent essentiellement par la réduction des dépenses sur les vols ETEC ainsi que sur les déplacements à l’étranger.
 
@@ -272,7 +265,6 @@ Les hausses de dépenses liées à l’activité concernent principalement les a
 Certaines hausses résultent de choix stratégiques : ainsi notamment les actions de formation professionnelle (+76 k€), la refonte du site elysee.fr (30 k€) ou l’externalisation de la réalisation des panoramas de presse (+66 k€) et celle des prestations de retranscription (+54 k€). De la même façon, la progression des dépenses de maintenance informatique est indissociable des actions de modernisation entreprises.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2015 -->
 
 La rationalisation de la dépense et le recours conjugué à des marchés publics performants ont permis de réduire sensiblement deux catégories de dépenses :
 
@@ -299,7 +291,6 @@ Les dépenses d’investissement, d’un montant de 4,82 M€ dépassent les pr�
 Le parc de véhicules est passé de 88 véhicules en mai 2012 à 70 au 31 décembre 2015, soit une diminution du parc de 20 %. Avec la vente de 5 véhicules en 2015 et l’achat de 6 véhicules pour un montant de 110 k€ dont 4 électriques, la présidence de la République dispose désormais de 9 véhicules électriques (soit 13 % du parc) affectés aux déplacements professionnels. En 2016, huit véhicules seront remplacés par des véhicules hybrides, ce qui portera à près de 25 % la part des véhicules « propres » dans le parc automobile de la présidence.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 Enfin des achats de matériels de détection et de sécurisation ont été réalisés pour un montant global de 200 k€.
 
@@ -330,7 +321,6 @@ Ce poste de dépenses, d’un montant total de 6 729 315 €, regroupe :
 Les charges comptabilisées en 2015 correspondent principalement aux valeurs résiduelles comptables des véhicules vendus au domaine.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2015 -->
 
 ### DESCRIPTION DES PRODUITS
 
@@ -377,7 +367,6 @@ Le résultat réalisé en 2015 par la présidence de la République s’élève 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2015 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -393,7 +382,6 @@ L’utilisation de la dotation de l’Assemblée et les résultats de son exécu
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## SÉNAT
 
@@ -411,7 +399,6 @@ L’utilisation de la dotation du Sénat et les résultats de son exécution bud
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2015 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -432,7 +419,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2015 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -503,7 +489,6 @@ Les dépenses consacrées aux relations extérieures sont inférieures au budget
 Les dépenses s’imputent sur les crédits ouverts au budget 2015 ou reportés des exercices antérieurs. Elles correspondent aux travaux de rénovation et de restauration du bâtiment. Cette année a vu principalement l’achèvement de la restauration du bureau du Président et la continuité des travaux du local mis à disposition du CMN. Elles sont inférieures à la dotation budgétaire (-52,44 %) du fait du retard de la livraison du chantier CMN avec une livraison prévue au premier semestre 2016 et d’autre part par le décalage du dernier versement concernant la nouvelle infrastructure informatique.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 23 -->
 
 <!-- tableau id=p023-t170 pages=23 -->
 - **Titre** : Action V : Frais généraux
@@ -548,7 +533,6 @@ Le solde budgétaire de 2015 est excédentaire de 774 776,59 € du fait pour l�
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2015 -->
 
 ### PRÉSENTATION DU COMPTE RENDU BUDGÉTAIRE DE LA COUR DE JUSTICE DE LA RÉPUBLIQUE
 
@@ -590,7 +574,6 @@ L'exécution budgétaire 2015 s'est effectuée sans aléa.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 27 -->
 
 <!-- tableau id=p027-t136 pages=27 -->
 - **Titre** : Reversement de la Cour de justice de la République sur l'exercice budgétaire 2015

@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: PROJET DE LOI N° 78 -->
 
 # SÉNAT
 
@@ -45,7 +44,6 @@ Voir les numéros : Sénat : 1" lecture, 37, 53. 55, 62 et in-8° 26 (1976-1977)
 Commission mixte paritaire : 2733, d'améliorer l'habitat existant et d'adapter les dépenses de logement à la situation de famille et aux ressources des occupants, tout en laissant subsister un effort de leur part.
 
 <!-- p. 2 -->
-<!-- entete-page: _ 2 — -->
 
 Son efficacité est assurée notamment par des aides publiques à l'investissement, visées au titre premier, l'aide personnalisée au logement instituée au titre II et les conventions définies au titre V de la présente loi.
 
@@ -62,7 +60,6 @@ Art. 3.
 Un décret en Conseil d'Etat déterminera dans quels cas et dans quelles conditions les personnes qui bénéficieront, après l'entrée en vigueur de la présente loi, des aides à l'investissement visées à l'article 2 devront, en cas de cession à titre onéreux du logement aidé, reverser à l'Etat tout ou partie de l'aide reçue.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 Art. 4.
 
@@ -85,7 +82,6 @@ Ce conseil est chargé de suivre la mise en place de l'aide personnalisée au lo
 Il est également consulté sur toutes mesures destinées à lutter contre la ségrégation ou à réha biliter l'habitat existant.
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 Il est composé notamment de représentants de l'administration, des collectivités locales, des constructeurs et gestionnaires de logements, des organismes d'allocations familiales et des usagers.
 
@@ -102,7 +98,6 @@ L'aide personnalisée au logement est accordée au titre de la résidence princi
 2 . Les logements à usage locatif financés dans les conditions prévues aux titres premier et II du Livre II du Code de l'urbanisme et de l'habitation, dont les bailleurs s'engagent à respecter certaines obligations définies par décrets et précisées par des conventions régies par le titre V de la présente loi ; celles-ci doivent être conformes à des 3 . Les logements à usage locatif construits, améliorés, ou acquis et améliorés, après la publi cation de la présente loi au moyen de formes spécifiques d'aides de l'Etat ou de prêts dont les caractéristiques , et les conditions d'octroi sont déterminées par décrets ; l'octroi de ces aides est subordonné à l'engagement pris par les bailleurs de respecter certaines obligations définies par décrets et précisées par des conventions régies par le titre V de la présente loi ; celles-ci doivent être conformes à des conventions-types annexées aux décrets ;
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 4 . Les logements à usage locatif construits ou améliorés après la publication de la présente loi, dans des conditions fixées par décret, et dont les bailleurs s'engagent à respecter certaines obli gations définies par décrets et précisées par des conventions régies par le titre V de la présente loi ; celles-ci doivent être conformes à des conventions-types annexées aux décrets ;
 
@@ -113,7 +108,6 @@ Art. 8.
 Le montant de l'aide personnalisée au logement est calculé en fonction d'un barème défini par voie réglementaire.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 Ce barème est établi en prenant en considération :
 
@@ -130,7 +124,6 @@ Art. 9.
 L'aide personnalisée au logement est exclusive des prestations prévues par les articles L. 510 (5° ) et L. 536 à L. 541 du Code de la Sécurité sociale, par la loi n° 71-582 du 16 juillet 1971 et par la
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 Art. 10 .
 
@@ -153,7 +146,6 @@ Les recettes du Fonds national de l'habitation sont constituées notamment par d
 - du fonds national d'aide au logement ;
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 — des bailleurs de logements qui ont passé une convention dans les conditions définies à l'article 7, paragraphes 2 et 3, de la présente loi.
 
@@ -170,7 +162,6 @@ L'aide personnalisée au logement et la prime de déménagement prévue à l'art
 Pour l'exécution de la mission confiée à ces organismes, des conventions nationales sont con clues par l'Etat représenté par le président du Caisse nationale des allocations familiales et, d'autre part, la Caisse centrale d'allocations familiales mu tuelles agricoles. Elles fixent notamment les obli gations des organismes chargés de la liquidation et du paiement de l'aide, les conditions dans les quelles les fonds sont mis à leur disposition, les modalités d'adaptation de l'aide en cas de variation importante des ressources ou des charges du béné ficiaire, les modalités techniques d'application de l'article 14 ci-après ainsi que les modalités de rem boursement par le Fonds national de l'habitation des dépenses occasionnées à ces organismes par la gestion de l'aide.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Les dispositions de ces conventions nationales sont applicables aux organismes ou services dési gnés par le décret mentionné au premier alinéa du présent article. Toutefois, des adaptations peu vent leur être apportées en vertu d'accords parti culiers conclus entre l'Etat et ces organismes après accord de la Caisse nationale ou centrale concernée.
 
@@ -183,7 +174,6 @@ L'aide personnalisée au logement est versée : — en cas de location, au baill
 - dans les autres cas, à l'établissement habilité à cette fin.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Dans des cas qui seront précisés par décret, elle pourra être versée au locataire ou au propriétaire du logement.
 
@@ -200,7 +190,6 @@ Art. 16.
 Le règlement de l'aide personnalisée au logement loyer ou des charges d'emprunt. L'action pour le paiement de l'aide personnalisée au logement se prescrit par deux ans.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Cette prescription est également applicable à l'action intentée par un organisme payeur en recou vrement des sommes indûment payées, sauf en cas de fraude ou de fausse déclaration.
 
@@ -211,7 +200,6 @@ Art. 17.
 Sous réserve des dispositions de l'article 34 ci-des sous, le contrôle des déclarations des demandeurs ou des bénéficiaires de l'aide personnalisée au loge ment est assuré par le personnel assermenté des organismes et services chargés du paiement de l'aide. Les administrations publiques, notamment par application de l'article 2016 du Code général des impôts, sont tenues de communiquer à ce per sonnel toutes les pièces nécessaires à l'exercice de ce contrôle.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Art. 18.
 
@@ -226,7 +214,6 @@ Art. 19.
 En cas de contestation, les décisions des orga nismes ou services chargés du paiement de l'aide personnalisée au logement ou de la prime de déménagement sont, dans un délai de deux mois à compter de leur notification par lesdits orga nismes ou services, soumises à une commission départementale présidée par le préfet ou son représentant et dont la composition est fixée par décret.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 Les recours relatifs aux décisions de cette com mission sont portés devant la juridiction adminis trative.
 
@@ -247,7 +234,6 @@ Art. 21.
 Le Conseil national de l'accession à la propriété est consulté sur la revision annuelle du barème de l'aide personnalisée au logement, visée au sixième alinéa de l'article 8 de la présente loi, et, d'une façon générale, sur toute modification des régimes d'aides directes ou indirectes de l'Etat à l'accession à la propriété.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Il est également consulté sur toutes mesures destinées à lutter contre la ségrégation ou à réhabi liter l'habitat existant.
 
@@ -268,7 +254,6 @@ Art. 23.
 Lorsque les deux tiers des locataires ou des occupants d'un immeuble visé au troisième alinéa du présent article ont fait connaître leur accord pour que cet immeuble fasse l'objet d'une conven tion régie par le titre V de la présente loi, le préfet peut, avant d'engager les procédures prévues respectivement aux articles L. 28 ou L. 38 du Code de la santé publique et à l'article L. 313-4 du Code de l'urbanisme, proposer une telle convention au A défaut pour le propriétaire ou les copropriétaires d'avoir accepté la convention dans un délai de trois mois à compter de la proposition qui leur en est faite ou d'avoir réalisé, dans les délais impartis, les travaux prévus par ladite conven tion, il est fait application des procédures définies respectivement aux articles L. 28 à L. 32 ou L. 38 à L. 43-1 du Code de la santé publique et à l'arti cle L. 313-4 du Code de l'urbanisme.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Les dispositions des deux alinéas précédents sont applicables aux immeubles nécessitant des travaux de remise en état soit au titre de l'arti cle L. 28 ou de l'article L. 38 du Code de la santé publique, soit au titre de l'article L. 313-4 du Code de l'urbanisme.
 
@@ -281,7 +266,6 @@ Art. 24.
 Les dispositions du présent titre règlent, dans la mesure où elles dérogent à la législation en vigueur, les rapports entre propriétaires et loca taires ou occupants des logements qui ont fait l'objet d'une convention en application de l'arti cle 7 ci-dessus.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 Art. 25.
 
@@ -304,7 +288,6 @@ Elles déterminent, dans le cadre des conven tions-types mentionnées au même a
 - les obligations des bailleurs à l'égard des ment de l'aide personnalisée au logement ainsi que le montant de leur contribution au Fonds national de l'habitation ;
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 - les conditions de leur revision ainsi que leur durée qui ne peut être inférieure à neuf ans ;
 
@@ -323,7 +306,6 @@ Art. 28 .
 Les logements faisant l'objet d'une convention conclue par application des dispositions de l'arti cle 7 ci-dessus doivent, jusqu'à la date prévue pour son expiration, être loués dans des conditions conformes à celles qui sont fixées par cette conven tion.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Toutefois, les logements vacants pourront être occupés, à titre de résidence principale, par le pro priétaire, son conjoint, ses ascendants ou descen dants ou ceux de son conjoint, dans des conditions fixées par la convention.
 
@@ -336,7 +318,6 @@ A compter de la date à laquelle la résiliation est devenue définitive, l'aide
 Toutefois, cette disposition ne fait pas obstacle à la signature d'une nouvelle convention.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Art. 30.
 
@@ -349,7 +330,6 @@ L'occupant visé à l'alinéa premier dispose d'un délai de six mois pour accep
 Le locataire ou l'occupant de bonne foi visé aux deuxième et troisième alinéas du présent article, ayant accepté dans le délai de six mois un nouveau bail, continue à occuper les lieux jusqu'à l'entrée en vigueur de celui-ci aux conditions convention nelles ou légales applicables à la date de son accep tation.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Art. 31 .
 
@@ -360,7 +340,6 @@ Art. 32 .
 Le locataire ou l'occupant de bonne foi qui béné ficiait, lors de la signature de la convention, des dispositions de la loi du 1er septembre 1948 peut, à l'expiration de la convention ou, en cas de rési ficier à nouveau des dispositions des chapitres premier, II, IV, V et VI de la loi susmentionnée, à condition :
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 1° Qu'il soit âgé d'au moins soixante-cinq ans ou d'au moins soixante ans en cas d'inaptitude au travail ou lorsqu'à cet âge il bénéficie d'une retraite et que ses ressources annuelles n'excèdent pas le montant visé à l'article 22 bis de la loi n° 48-1360 du 1er septembre 1948 ;
 
@@ -377,7 +356,6 @@ Art. 33.
 Toute personne qui, à l'aide soit d'une dissimula tion, soit de tout autre moyen frauduleux, impose ou tente d'imposer au locataire ou à l'occupant d'un logement ayant fait l'objet d'une convention, un loyer dépassant le prix fixé par cette convention, sera punie d'une amende de 2 000 F à 20 000 F, qui pourra être portée au double en cas de récidive. Le tribunal ordonnera en outre le reverse ment des sommes indûment versées.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Art. 34.
 
@@ -394,7 +372,6 @@ Art. 36.
 Les conditions d'application au cas des loge ments-foyers des dispositions du présent titre sont fixées par décret en Conseil d'Etat.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 TITRE VI
 
@@ -413,7 +390,6 @@ Art. 38.
 Des décrets préciseront les conditions d'applica tion de la présente loi.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Art. 39.
 

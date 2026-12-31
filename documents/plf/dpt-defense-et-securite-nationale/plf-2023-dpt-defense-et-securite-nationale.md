@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -119,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense et sécurité nationale DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -144,7 +142,6 @@ Sous l’autorité de la Première ministre, le Secrétariat général de la dé
 Le Livre blanc sur la défense et la sécurité nationale de 2013 a confirmé la pertinence du concept d’une stratégie de défense et de sécurité nationale. Cette stratégie repose sur un équilibre établi entre cinq grandes fonctions  : « protection », « dissuasion », « intervention », « prévention », « connaissance et anticipation ». En s’adaptant aux modifications de l’environnement stratégique, la combinaison de ces différentes fonctions permet d’assurer la sécurité nationale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la politique transversale Défense et sécurité nationale DPT 9 -->
 
 La protection permet à l’État d’assurer la sécurité des citoyens, de la société et de la vie économique du pays, pour l’essentiel sur le territoire national dans l’hexagone et les outre-mer. L’intervention donne à la sécurité nationale, en étroite coordination avec nos partenaires européens et avec nos alliés, la profondeur, la capacité d’adaptation et la mobilité nécessaires à toute stratégie de défense dans le monde du XXI e siècle. Indissociable de ces deux premières fonctions, la dissuasion nucléaire vise à protéger notre pays de toute agression d’origine étatique contre ses intérêts vitaux, d’où qu’elle vienne et quelle qu’en soit la forme.
 
@@ -167,7 +164,6 @@ Par ailleurs, le secrétaire général de la défense et de la sécurité nation
 Pour l’exercice de leurs responsabilités en matière de défense et de sécurité, les ministres concernés sont assistés par un haut fonctionnaire de défense et de sécurité qui relève directement du ministre. Ces hauts fonctionnaires animent et coordonnent, au sein du département dont ils relèvent, la politique en matière de défense, de vigilance, de prévention de crise et de situation d’urgence. Ils sont en liaison permanente avec le secrétaire général de la défense et de la sécurité nationale et avec leurs homologues des autres ministères.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense et sécurité nationale DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 Aux échelons territoriaux, sous l’autorité de la Première ministre et sous réserve des compétences du ministre des armées et de l’autorité judiciaire, le préfet de zone de défense et de sécurité est le délégué des ministres dans l’exercice de leurs attributions en matière de défense et de sécurité nationale. À cet effet, il dirige les services des administrations civiles de l’État dans le cadre de la zone de défense et de sécurité.
 
@@ -208,7 +204,6 @@ défense (DRSD)
 OBJECTIF P178-11022 : Assurer la fonction stratégique connaissance-anticipation
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la politique transversale Défense et sécurité nationale DPT 11 -->
 
 ##### AXE : Œuvrer en faveur de la prévention des crises
 
@@ -235,7 +230,6 @@ historiques et faire face à la menace terroriste
 OBJECTIF P178-10022 : Assurer la fonction stratégique intervention
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense et sécurité nationale DPT Évaluation des crédits consacrés à la politique transversale PLF 2023 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -346,10 +340,8 @@ OBJECTIF P178-10022 : Assurer la fonction stratégique intervention
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Évaluation des crédits consacrés à la politique transversale Défense et sécurité nationale DPT 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense et sécurité nationale DPT Évaluation des crédits consacrés à la politique transversale PLF 2023 -->
 
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
@@ -370,7 +362,6 @@ OBJECTIF P178-10022 : Assurer la fonction stratégique intervention
 # AXE 1 : Optimiser la mise en œuvre de la stratégie de sécurité nationale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2023 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -417,7 +408,6 @@ L’indicateur taux d’entraînement des équipages sur matériel terrestre (cr
 Pour la marine, cet indicateur est une moyenne par homme, par pilote, par équipage des forces opérationnelles, du temps consacré à la préparation et à l’activité opérationnelle. Les chiffres entre parenthèses représentent les jours de mer des grands bâtiments et les heures de vol des chasseurs de l’aéronautique navale qualifiés « nuit ». Cette distinction sur la qualification « nuit » est retirée à compter de 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 19 -->
 
 Pour l’armée de l’air et de l’espace, les heures de vol (HdV) sont la moyenne des heures de vol réalisées par pilote aux commandes des aéronefs des forces opérationnelles ou des aéronefs de substitution. Les HdV sur simulateurs ne sont donc pas prises en compte.
 
@@ -462,7 +452,6 @@ Hélicoptères  : la prévision stable pour les années 2023 à 2025 (210 h) e
 PATSIMAR (patrouille, surveillance et intervention maritime)  : la cible prévisionnelle pour 2023 et 2024 (respectivement 340 h et 330 h) est en-dessous de la norme LPM suite aux difficultés pour provisionner des heures de vol sur les aéronefs standard 6. Elle diminuera en 2025 à 320 heures avec le retrait du service actif d’ATL2 standard 5.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2023 -->
 
 ##### Armée de l’air et de l’espace
 
@@ -513,7 +502,6 @@ Le sous-indicateur « MN chasse » couvre les Rafale Marine. Le sous-indicateu
 Pour l’armée de l’air et de l’espace, à compter du PAP 2019, le sous-indicateur «  Avions à usage gouvernemental » ne comprend plus la composante Intelligence Surveillance Reconnaissance (ISR) qui fait l’objet d’un nouveau sous indicateur «  Armée de l’air et de l’espace - Vecteur ISR ». Celui-ci regroupe les moyens aériens dédiés au recueil du renseignement, lesquels vont être renforcés au cours de la LPM 2019-2025.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 21 -->
 
 Mode de calcul :
 
@@ -556,7 +544,6 @@ SNA  : la cible « SNA » fluctue en fonction du calendrier de livraison des
 Autres bâtiments  : la cible « autres bâtiments » baisse en raison du retrait du service de bâtiments non renouvelés sur la période.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2023 -->
 
 Frégates  : la cible « frégates » augmente en raison de l’admission au service actif d’une FREMM en 2023 et de la première FDI en 2025.
 
@@ -583,7 +570,6 @@ Hélicoptères  : la période 2022-2025 verra se poursuivre une augmentation de
 Défense sol-air  : la période 2023-2025 devrait être marquée par une capacité réduite de régénération des systèmes d’armes, au niveau opérationnel et au niveau industriel (prévision de ligne en baisse à compter de 2023). De plus et compte tenu de la mutualisation dans les contrats opérationnels des moyens pour toutes les missions, dont celles de gestion de crise, une tension supplémentaire est constatée du fait d’engagement sur le flan oriental de l’OTAN.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 23 -->
 
 #### OBJECTIF P146-200
 
@@ -627,7 +613,6 @@ Le programme 146 conserve pour les années à venir les taux de réalisation des
 Le management des risques du programme 146 passe par un contrôle systématique de ses principaux engagements au travers d’un contrôle interne financier associant le contrôle budgétaire à une comitologie proportionnée aux enjeux des opérations, telle que prévue par la gouvernance des opérations d’armement actualisée en 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2023 -->
 
 L’objectif de 85 % pour le taux de réalisation des livraisons valorisées est maintenu. L’assiette de calcul prend en compte des jalons spécifiques avec un poids financier plus ou moins important à chaque année. Cet indicateur est complémentaire avec le taux de réalisation, d’où la cohérence de maintenir un objectif élevé et proche de ce dernier.
 
@@ -680,7 +665,6 @@ Les données financières sont constituées des charges directes de la fonction 
 Le traitement est exécuté à partir des restitutions de CHORUS directement déversées sur les services bénéficiaires relevant de la fonction MCO aéronautique.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 25 -->
 
 Les travaux de fiabilisation de cet indicateur vont se poursuivre, afin d’en accroître la précision.
 
@@ -733,7 +717,6 @@ Cette méthodologie (TRL) est reconnue au niveau international dans le domaine d
 Source des données  : Agence de l’Innovation de Défense.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2023 -->
 
 Mode de calcul :
 
@@ -782,7 +765,6 @@ L’ajustement de la cible 2023 et au-delà tient compte de la valeur moyenne co
 # AXE 2 : Renforcer les capacités de connaissance et d'anticipation
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Défense et sécurité nationale DPT Renforcer les capacités de connaissance et d'anticipation PLF 2023 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -829,7 +811,6 @@ Enfin, l’investissement dans la numérisation du processus d’inspection se p
 Ainsi, ces différents leviers permettent d’envisager l’atteinte de l’objectif cible porté à 95 %, malgré la hausse du nombre de sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Renforcer les capacités de connaissance et d'anticipation Défense et sécurité nationale DPT 29 -->
 
 #### OBJECTIF P178-11022 Assurer la fonction stratégique connaissance-anticipation-
 
@@ -875,7 +856,6 @@ Toutes les crises pouvant concerner ou affecter des intérêts français font l�
 Les activités militaires de nos compétiteurs stratégiques et régionaux s’inscrivent régulièrement dans une dialectique de politique internationale. Dans ce cas, les signaux faibles associés sont instruits via des analyses systémiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Défense et sécurité nationale DPT Renforcer les capacités de connaissance et d'anticipation PLF 2023 -->
 
 De manière générale, nos armées sont confrontées à un certain nombre d’événements imprévus avec leurs crises associées. Cette tendance est notamment marquée par des compétiteurs s’engageant dans une guerre «  hybride » et menant des actions sous le seuil de déclenchement des conflits ouverts.
 
@@ -898,7 +878,6 @@ La mission de la direction du renseignement militaire est de satisfaire les beso
 # AXE 3 : Œuvrer en faveur de la prévention des crises
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Défense et sécurité nationale DPT Œuvrer en faveur de la prévention des crises PLF 2023 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -944,7 +923,6 @@ Actuellement et pour quelques temps, le théâtre le plus affectant pour nos arm
 L’autre opération importante engageant les Forces Armées reste la bande sahélo-saharienne qui reprend ses activités après le désengagement du Mali.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Œuvrer en faveur de la prévention des crises Défense et sécurité nationale DPT 33 -->
 
 Ainsi, à l’avenir, il est à prévoir une activité similaire à celle observée ces dernières années, le conflit en Europe de l’Est, de son côté, ne pouvant être pris en compte dans le calcul de cet indicateur.
 
@@ -983,7 +961,6 @@ Mode de calcul  : cet indicateur mesure le délai écoulé entre la date à laq
 Le nombre de dépôt de licences reste à un niveau élevé depuis 2018. Au regard de l’augmentation du flux de licences, du nombre de licences complexes relatives à des transferts d’assemblage, de production locale de composants, de maintenance, voire de co-développement de version propriétaire du pays, l’objectif de délai de traitement des licences fixé par le SGDSN (20 jours) est difficilement atteignable sur la durée. Cependant une amélioration depuis 2021 par rapport aux années précédentes est perceptible (chiffre 2018 : 26.5, chiffre 2019 : 26, chiffre 2020 : 27).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Défense et sécurité nationale DPT Œuvrer en faveur de la prévention des crises PLF 2023 -->
 
 Une évolution logicielle prévue au titre du plan de fiabilisation du SI SIGALE a été implémentée au 2 e semestre 2020 et a porté ses fruits avec une claire stabilisation du système. Par ailleurs, un certain nombre d’actions de simplification du processus d’instruction des licences ont été appliquées et participent directement à cette amélioration globale, d’autres sont toujours en cours de définition sous l’égide du SGDSN.
 
@@ -994,7 +971,6 @@ La question des délais de traitement reste sous surveillance, mais ne fait plus
 # AXE 4 : Protéger la population et le territoire
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Défense et sécurité nationale DPT Protéger la population et le territoire PLF 2023 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1043,7 +1019,6 @@ Cet indicateur constitue un objectif essentiel de la plupart des cellules de cri
 En 2022, la survenance de la crise en Ukraine au mois de février a été l’occasion de tester la viabilité de cet indicateur. Les opérations menées par le centre de crise et de soutien (CDCS) ont permis d’évacuer un total de 1 454 Français et ayants-droit depuis le territoire ukrainien. Tous les compatriotes s’étant signalés de différentes manières au CDCS ou à notre ambassade à Kiev ont pu être localisés, pris en charge et/ou rapatriés. Il en résulte un taux de 100 % pour cet indicateur, rapporté à cette crise.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Protéger la population et le territoire Défense et sécurité nationale DPT 37 -->
 
 La cible pour 2023 et les années à venir demeure d’approcher le plus possible d’un objectif de 100  %. La valeur retenue de 95 % représente la marge d’erreur toujours possible pour des crises dont la durée peut parfois s’allonger dans le temps, à l’instar de la crise ukrainienne.
 
@@ -1090,7 +1065,6 @@ Le retour d’expérience a incité le CDCS à s’engager dans une réflexion d
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Défense et sécurité nationale DPT Protéger la population et le territoire PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1139,7 +1113,6 @@ Le niveau de réalisation de la couverture des zones de surveillance maritime (6
 La tenue de la posture permanente de sûreté aérienne (PPS-Air) est un impératif. La PPS-Air reste donc tenue en permanence, parfois réalisée prioritairement à l’entraînement organique.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Protéger la population et le territoire Défense et sécurité nationale DPT 39 -->
 
 Les investissements consentis au profit de la PPS-Air permettent d’augmenter le taux de couverture des zones de surveillance aérienne. Néanmoins l’effort doit être maintenu afin d’atteindre les objectifs fixés dans le contrat opérationnel PPS-air, en particulier, dans les zones côtières et montagneuses.
 
@@ -1185,7 +1158,6 @@ Source des données : DGAMPA à partir des données du système d’information
 \2. Répression des pollutions - taux de poursuites pénales à la suite d’un contrôle environnemental des navires. Ce taux se base sur l’activité de contrôle des navires au titre des directives européennes environnementales via l’application THETIS EU. Le taux est mesuré par le ratio du nombre de procédures pénales engagées sur le nombre de contrôles réalisés.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Défense et sécurité nationale DPT Protéger la population et le territoire PLF 2023 -->
 
 #### OBJECTIF P152-2208 Optimiser l'emploi des forces mobiles-
 
@@ -1231,7 +1203,6 @@ Lorsque les escadrons de gendarmerie mobile ne sont pas engagés sur des opérat
 L’analyse de 2022 permettra d’identifier les secteurs à privilégier pour 2023.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Protéger la population et le territoire Défense et sécurité nationale DPT 41 -->
 
 #### OBJECTIF P161-11332
 
@@ -1279,7 +1250,6 @@ Nombre total d’interventions des équipes non prépositionnées
 Les cibles demeurent stables sur les années à venir. Elles représentent un haut niveau d’implication des équipes et un niveau de réactivité proche du maximum réaliste, au bénéfice des citoyens.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Défense et sécurité nationale DPT Protéger la population et le territoire PLF 2023 -->
 
 #### OBJECTIF P129-3581 Améliorer la sécurité et la performance des systèmes d'information de l'État-
 
@@ -1330,7 +1300,6 @@ Modalités de calcul  : cet indicateur se présente sous la forme d’un taux d
 Il porte sur le taux de réalisation des prévisions de déploiement, en rapportant en année glissante le nombre de moyens effectivement déployés au nombre de moyens dont le déploiement était planifié.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Protéger la population et le territoire Défense et sécurité nationale DPT 43 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1357,7 +1326,6 @@ Par ailleurs, ce taux tient compte du déploiement (planifié ou non) de nouveau
 # AXE 5 : Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Défense et sécurité nationale DPT Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales PLF 2023 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1414,7 +1382,6 @@ Source des données  :
 Les états-majors d’armée et les directions centrales.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités Défense et sécurité nationale internationales DPT 47 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1449,7 +1416,6 @@ L’aptitude de l’armée de l’Air et de l’Espace à intervenir dans le cad
 Les inflexions à compter de l’année 2023 s’expliquent notamment par les retraits des flottes C160 Transall et Mirage 2000C, conjugué à l’export de Rafale Air d’occasion. Ces réductions des flottes d’avions de chasse et de transport tactique viennent accroître le besoin de régénération des forces aériennes dans l’hypothèse d’un engagement majeur. La livraison de Rafale, combinée avec la fin des livraisons d’avions à la Croatie, devrait néanmoins permettre une amélioration progressive du contrat « Intervention » en 2025.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Défense et sécurité nationale DPT Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales PLF 2023 -->
 
 Néanmoins, l’agrégat avions de transport tactique connait toujours des difficultés en matière de disponibilité, en particulier pour la flotte C130H qui entraînent également des difficultés de formation d’équipages.
 
@@ -1500,7 +1466,6 @@ Pour la DIRISI, sont pris en compte le taux de disponibilité de l’ensemble de
 Source des données  : les données proviennent des états-majors d’armée, des directions et des services.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités Défense et sécurité nationale internationales DPT 49 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1533,7 +1498,6 @@ La disponibilité de l’ensemble des SIC OPS opérés par la DIRISI est au nive
 # Présentation des crédits par programme
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P129 – Coordination du travail gouvernemental
 
@@ -1581,7 +1545,6 @@ Dans le domaine de la politique de défense et de sécurité nationale, la Const
 Au-delà de la permanence de ces missions fondamentales, les activités du SGDSN dans les domaines du renseignement, de la planification, de la prévention et de la gestion des crises contribuent à la maîtrise d’enjeux de sécurité nationale au sens large comme l’illustrent la gestion de la planification Vigipirate, la mise en œuvre d’une politique de sécurité des activités d’importance vitale ou les actions de lutte contre la prolifération des armes nucléaires, radiologiques, biologiques et chimiques.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 53 -->
 
 ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -1606,7 +1569,6 @@ Créé en 2020, l’opérateur des systèmes d’information interministériels 
 Créé en 2021, le service de vigilance et de protection contre les ingérences numériques étrangères (Viginum) est un service à compétence nationale. Il a été conçu en étroite concertation avec les administrations concernées et les principaux acteurs garants de la protection des libertés. Viginum répond aux défis majeurs de la menace informationnelle et des ingérences numériques qui s’immiscent aujourd’hui dans le débat public.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 Il a pour mission principale de protéger les intérêts fondamentaux de la Nation en détectant et analysant l’apparition et la manipulation de la visibilité des contenus hostiles à la France sur les plateformes numériques, orchestrées depuis l’étranger. A ce titre, le service est chargé de :
 
@@ -1645,7 +1607,6 @@ Le dispositif déployé concerne pour l’essentiel :
 - la reconnaissance de la qualité de combattant, d’ancien combattant ou de victime de guerre selon les conditions et les procédures définies par le code des pensions militaires d’invalidité et des victimes de la guerre (CPMIVG) ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 55 -->
 
 - la mise en œuvre des droits et avantages accordés aux combattants, anciens combattants et victimes de guerre ;
 
@@ -1670,7 +1631,6 @@ Acteur reconnu de l’insertion socio-professionnelle durable des jeunes França
 Le ministère des Armées prendra également part, aux côtés du ministère de l’éducation nationale et de la jeunesse, à la montée en puissance du service national universel (SNU), conformément aux orientations voulues par le Président de la République.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 La politique de mémoire bénéficiera de crédits supplémentaires qui permettront d’accroître l’effort de restauration du patrimoine mémoriel du ministère des Armées (sépultures de guerre, en France et à l’étranger, hauts lieux de la mémoire nationale), dans les sites où de lourds travaux sont indispensables.
 
@@ -1713,7 +1673,6 @@ L’action n° 7 finance les aides versées au bénéfice des rapatriés et des
 L’action n° 8 « Politique en faveur de la jeunesse » regroupe l’ensemble des missions assurées par la direction du service national et de la jeunesse (DSNJ) en sus de la journée défense et citoyenneté (JDC), qui constituait son périmètre historique.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 57 -->
 
 L’action n° 9 porte les crédits de la politique de mémoire. La politique de mémoire des conflits du XXe siècle contribue à renforcer le lien entre l’armée et la Nation. Elle vient en soutien des fondations de mémoire et des associations du monde combattant. Elle s’adresse plus largement à tous les citoyens par la voie :
 
@@ -1742,7 +1701,6 @@ Enjeu majeur du COP, l’année 2023 verra se poursuivre l’opération du sché
 L’année 2023 verra également la livraison de grands projets du COP, hors SDI. Le 1 er concerne la finalisation de la réhabilitation des plateaux techniques spécialisés de kinésithérapie, cœur de la prise en charge de la rééducation et de la réadaptation des Pensionnaires et des patients. Le second porte sur la finalisation de la réhabilitation du foyer, espace de vie et de convivialité, ouvert aux Pensionnaires, aux patients et à leurs familles.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 En parallèle, pour le bâtiment Robert de Cotte, la finalisation des études préalables réalisées en 2022, financées par le programme 169, permettra l’évaluation de la faisabilité de l’opération et ses coûts estimés.
 
@@ -1769,7 +1727,6 @@ Les transferts financent pour l’essentiel les dispositifs suivants :
 - les actions mémorielles (0,35 M€) et de rénovation du patrimoine de pierre (10,67 M€ contre 8,4 M€ en LFI 2022).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 59 -->
 
 #### PROGRAMME P144 – Environnement et prospective de la politique de défense
 
@@ -1815,7 +1772,6 @@ Au titre du PLF 2023, les crédits du P144 permettront de :
 - Action n° 08 : Relations internationales et diplomatie de défense
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 L’action n° 03 couvre la recherche et l’exploitation du renseignement de défense à l’extérieur et à l’intérieur du territoire.
 
@@ -1850,7 +1806,6 @@ Les travaux de construction du nouveau bâtiment de la direction centrale de la 
 La DRSD poursuivra en 2023 le développement de sa nouvelle base de souveraineté qui permettra de stocker et d’exploiter le renseignement à partir d’une solution logicielle purement nationale, ainsi que le développement d’un nouveau système d’information utilisé notamment dans le cadre des processus d’habilitation. De plus, elle intensifiera sa participation au dispositif national de cyberdéfense en proposant un service de réponse à incident et de veille en vulnérabilités (CERT) au profit des entreprises de la BITD. En 2023, ce CERT-BITD a vocation à être étendu à tout le territoire métropolitain.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 61 -->
 
 L’action n° 07 regroupe les crédits consacrés à l’élaboration des études et des propositions en matière de prospective et de stratégie de défense.
 
@@ -1879,7 +1834,6 @@ En 2023, les crédits de cette action permettront notamment le financement de :
 Pour mener ces actions, la DGRIS s’appuie notamment sur le maintien d’un solide réseau diplomatique de défense français à l’étranger et sur le déploiement d’officiers de liaison et d’échange. Enfin, la DGRIS coordonne le programme des « personnalités d’avenir de la défense » (PAD), qui vise la sensibilisation de futures élites étrangères, civiles et militaires, aux positions françaises en matière de sécurité et de défense, contribuant ainsi à la constitution et à l’entretien d’un réseau d’influence sur le long terme.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -1919,7 +1873,6 @@ Pour réaliser ces missions, un décret du 31 mai 2019 crée l’Institut polyte
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 63 -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -1964,7 +1917,6 @@ L’annuité 2023 s’inscrit dans le cadre de la loi de programmation militaire
 Année pivot entre deux LPM, 2023 prend en compte les ajustements décidés face à la dégradation de l’environnement stratégique, l’affirmation de menaces dans tous les milieux et champs de la conflictualité et l’avancement des différentes opérations d’armement. Pour le programme « Équipement des forces », ces ajustements visent à mieux détecter, comprendre, anticiper et contrer les menaces, et à mieux se protéger dans les domaines de la santé, du
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 NRBC et de la lutte anti-drone. Ils permettent également un effort ciblé pour consolider certaines capacités et intensifier le soutien à l’Ukraine.
 
@@ -1994,7 +1946,6 @@ NRBC et de la lutte anti-drone. Ils permettent également un effort ciblé pour 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 65 -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2017,7 +1968,6 @@ La dynamique initiée pour les réserves, qui constituent un relais vers la soci
 Les armées seront toujours prêtes en 2023 à incarner une part de la résilience de la Nation par des missions ponctuelles contre les menaces du quotidien comme l’opération RÉSILIENCE, déclenchée lors de la crise du Covid, ou lors de catastrophes naturelles comme des inondations ou des incendies, où les moyens militaires sont capables d’intervenir très rapidement pour porter les premiers secours aux populations.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### Poursuivre le développement d’un modèle d’armée crédible, cohérent et équilibré
 
@@ -2046,7 +1996,6 @@ Dans l’espace méditerranéen, l’année 2023 devrait être marquée par la p
 Enfin, au Moyen-Orient, les opérations CHAMMAL en appui des forces de sécurité irakiennes et des forces démocratiques syriennes pour défaire durablement Daesh en Syrie et en Irak, ainsi que l’opération AGENOR de sécurisation du trafic maritime aux abords du détroit d’Ormuz, devraient se poursuivre.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 67 -->
 
 En conclusion, la guerre en Ukraine est venue souligner que nous avons changé d’époque, d’échelle et d’enjeux et elle nous rappelle que le risque d’un conflit interétatique majeur est désormais significatif. Les armées ont l’impérieux devoir de s’y préparer afin d’être prêtes, si les circonstances l’exigent, à s’engager dans un affrontement de haute intensité. Le programme P178 est au cœur de cette exigence et l’effort consenti pour la préparation et l’emploi des forces doit permettre aux armées de faire face tant aux engagements d’aujourd’hui qu’aux enjeux de demain. Pour la protection de la France et des Français, les armées doivent, le moment venu, être au rendez-vous de leur mission  : assurer par la force des armes la défense de la patrie et des intérêts supérieurs de la Nation.
 
@@ -2079,7 +2028,6 @@ Le PLF 2023 s’inscrit dans les orientations de la loi de programmation militai
 La DRM intensifie ses actions dans le sens d’un meilleur traitement des données reçues (capteurs plus performants, accords avec les partenaires nationaux et internationaux), ce qui impose un changement de technologie d’hébergement et une extension à de nouveaux sites militaires pour mettre en œuvre de véritables outils BIG DATA. La ressource, en augmentation par rapport à l’exercice 2022, devrait permettre à la DRM d’héberger l’ensemble des données collectées et de faire du multi-Int (ROIM-ROC-ROHUM-GEOINT-ROEM), c’est-à-dire du croisement, éventuellement automatique, de données du renseignement d’intérêt militaire provenant de différents capteurs par l’ajout d’outils performants tout en améliorant la disponibilité et la sécurité de l’accès à l’information pour la fonction interarmées du renseignement (FIR) et les théâtres d’opérations. Il faut cependant rappeler que la DIRISI n’hébergera plus de SI supplémentaire en infogérance et que toute demande de la DRM pour en bénéficier doit se faire au détriment (et en remplacement) d’un SI profitant d’ores et déjà de ce service. Enfin, à noter l’objectif atteint de migration du SI DRM vers STC-IA (FCRM) et la validation (T1/ 2022) du schéma directeur des SIC de la DRM.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 Les actions de la DIRISI pour l’année 2023 auront pour principaux objectifs :
 
@@ -2114,7 +2062,6 @@ Avec ses dispositifs pré-positionnés, permanents ou conjoncturels, en métropo
 La finalité de l’action n° 4 est de maintenir l’aptitude de l’armée de l’Air et de l’Espace à assurer, dans un cadre interarmées, interallié et interministériel, les missions qui lui sont confiées. Celles-ci s’inscrivent dans le cadre des contrats opérationnels élaborés par l’état-major des armées.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 69 -->
 
 Les principaux enjeux de l’armée de l’air et de l’espace pour 2023 sont les suivants :
 
@@ -2145,7 +2092,6 @@ En ce qui concerne les chaînes métier du service de santé des armées :
 - la chaîne « Médecine hospitalière » poursuit sa transformation afin de garantir son efficacité dans le soutien médical aux engagements opérationnels et la prise en charge des militaires blessés. En 2023, la dynamique de renforcement (moyens humains dans les spécialités opérationnelles et de réhabilitation) serait maintenue pour 5 HIA socles, l’ensemble hospitalier militaire NORD (HIA Percy et Bégin), l’ensemble hospitalier militaire SUD (HIA Sainte-Anne et Laveran) et l’HIA Clermont-Tonnerre, ce dernier visant à garantir la maîtrise du soutien médico-chirurgical de la force océanique stratégique. Les HIA Legouest et Robert Picqué conforteront les travaux engagés dans le cadre des partenariats avec des établissements hospitaliers civils (CHR de Metz-Thionville et Maison de Santé Protestante de Bagatelle, respectivement). L’année 2023 sera marquée par la finalisation de l’évolution l’HIA Desgenettes en antenne hospitalière des armées (AHA), structure innovante à finalité opérationnelle et régalienne qui constitue un maillon clé dans la déclinaison de l’ambition SSA 2030 pour la chaîne « médecine hospitalière », en contribuant à la concentration des efforts ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 - la chaîne « Ravitaillement médical » poursuivra son adaptation afin d’être en mesure de faire face aux enjeux du soutien médical opérationnel 2030. L’année 2023 sera marquée par l’optimisation des activités de distribution de produits de santé, par l’intégration de la gestion des unités médicales opérationnelles dans le système d’information logistique, mais également par l’acquisition d’un automate de préparation de commandes. La montée en puissance des capacités de production de contre-mesures médicales sera amorcée avec la mise en œuvre de nouvelles lignes de production qui permettront aussi de poursuivre le développement pharmaceutique de nouveaux médicaments ;
 
@@ -2164,7 +2110,6 @@ La transformation du service est désormais portée par la feuille de route SCA 
 Les crédits des actions n° 6 et 7 sont destinés à financer les dépenses supplémentaires liées aux opérations extérieures (transport stratégique, de contrats d’externalisation, de contributions aux budgets des opérations militaires de l’UE et de l’OTAN, et de surcoûts de fonctionnement) et les missions intérieures (contrats d’externalisation et de surcoûts de fonctionnement liés directement au déploiement de la mission).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 71 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2201,7 +2146,6 @@ En outre, l’École navale dispense des formations aux personnels civils et mil
 Enfin, dans son domaine de compétence, l’École navale conduit des travaux de recherche scientifique, de développement technologique et dispense des formations doctorales. Centre d’innovation, elle développe des activités de recherche en cohérence avec les domaines d’intérêt de la Marine nationale.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P212 – Soutien de la politique de la défense
 
@@ -2238,7 +2182,6 @@ Enfin, dans son domaine de compétence, l’École navale conduit des travaux de
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 73 -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2259,7 +2202,6 @@ L’année 2023 verra aussi le plein effet des mesures annoncées lors de la con
 Le PLF 2023 s’inscrit dans la trajectoire d’effectifs prévue par la LPM 2019-2025 (+6 000 ETPE au total) avec la création de 1 500 ETPE. Ces nouveaux emplois permettront notamment de renforcer les domaines de la cyberdéfense, du renseignement et du soutien aux exportations.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 En termes de politiques d’accompagnement RH, l’année 2023 sera marquée par la poursuite des efforts au profit des objectifs suivants :
 
@@ -2298,7 +2240,6 @@ La politique des achats vise à répondre aux besoins des armées pour l’acqui
 Dans le contexte marqué par les crises sanitaires et l’instabilité géopolitique, la fonction achat du ministère engage une révision des stratégies d’achat portant sur les segments stratégiques afin de consolider ou renforcer les dispositions permettant d’assurer la sécurité de ses approvisionnements. A ce titre, le recours aux petites et moyennes entreprises (PME), comme la prise en compte des enjeux en matière de transition écologique et, plus généralement, la mise en œuvre des politiques publiques, constituent des leviers d’action dont l’utilisation est fortement encouragée.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 75 -->
 
 ##### La politique immobilière : un effort toujours soutenu sur l’amélioration des conditions de vie et de travail
 
@@ -2325,7 +2266,6 @@ La politique culturelle a pour objectif de conserver et de valoriser l’importa
 Soutenir les musées d’histoire militaire de statut établissement public et le service historique de la défense (SHD), promouvoir le patrimoine culturel militaire à travers, notamment, l’édition d’ouvrages et de revues, la production et la diffusion de documentaires audiovisuels, l’organisation d’expositions et de colloques ou, encore, intensifier la recherche historique constituent des leviers en vue de cultiver la résilience de la Nation, accroître le rayonnement et la promotion du lien armées-Nation et favoriser le recrutement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 Cette politique s’articule autour de quatre axes principaux, dont le développement se poursuit en 2023 :
 
@@ -2376,7 +2316,6 @@ L’action n° 10 concerne la mise en œuvre des restructurations décidées da
 - la mise en œuvre d’un nouveau plan de stationnement, qui concentre les crédits de la politique immobilière gérés par la direction des patrimoines, de la mémoire et des archives (DPMA).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 77 -->
 
 L’action n° 11 porte les crédits de pilotage, de soutien et de communication, et notamment :
 
@@ -2405,7 +2344,6 @@ La communication transversale interne et externe du Ministère est pilotée par 
 Établissement public de l’État à caractère administratif sous tutelle du ministère des armées, le Service hydrographique et océanographique de la Marine (SHOM) a pour mission de connaître et décrire l’environnement physique marin dans ses relations avec l’atmosphère, les fonds marins et les zones littorales, d’en prévoir l’évolution et d’assurer la diffusion des informations correspondantes.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P191 – Recherche duale (civile et militaire)
 
@@ -2446,7 +2384,6 @@ Le programme 191 « Recherche duale (civile et militaire) » comporte les moye
 - Action n° 04 : Autres recherches et développements technologiques duaux
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 79 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2491,7 +2428,6 @@ En premier lieu, le programme 105 contribue à la politique transversale de déf
 Le programme 105 finance également sur ses crédits la contribution de la France aux opérations de maintien de la paix (OMP) de l’ONU (actuellement 12 opérations mobilisant 269,5 M€ en 2022). Il convient de souligner que le programme 105 porte également depuis 2021 la contribution du MEAE au financement de la Facilité européenne pour la paix (FEP ; 37,2 M€ en 2021 et 82,8 M€ prévus en 2022).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 Il s’agit d’un nouvel instrument européen, extrabudgétaire, destiné à financer :
 
@@ -2516,7 +2452,6 @@ La mise en œuvre de la coopération structurelle de sécurité et de défense d
 - dans les Balkans occidentaux : dans la continuité de la stratégie française pour les Balkans décidée en avril 2019 et portée par le président de la République, 2022 marque une réorientation des actions de la DCSD dans la zone : la finalisation d’un projet emblématique en matière de lutte contre les trafics illicites d’armes à feu de petit calibre (EVOFINDER) d’une part, et la création d’une école régionale de lutte contre la cybercriminalité au Monténégro d’autre part.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 81 -->
 
 En parallèle, d’autres services et directions d’administration centrale du MEAE concourent à la contribution du programme 105 à la politique transversale de défense et sécurité nationale.
 
@@ -2537,7 +2472,6 @@ Les agents du CDCS ont également été mobilisés par l’organisation de l’o
 Le CDCS a de nouveau été mobilisé par une crise majeure liée à l’invasion de l’Ukraine par les forces armées russes à partir du 24 février. La situation de guerre rendant impossible la mise en œuvre de vecteurs aériens directement depuis l’Ukraine, la prise en charge des membres de la communauté française a dû être organisée aux frontières ukrainiennes. Le CDCS a mené un suivi minutieux et individualisé de chaque ressortissant français concerné et de ses ayants droit jusqu’à leur arrivée dans un pays limitrophe de l’Ukraine, puis organisé leur retour en France via la prise en charge de frais d’hébergement et d’un titre de transport. La gestion de cette crise a mobilisé l’ensemble des agents du CDCS en cellule de crise pendant près de trois semaines et donné lieu à la création d’une task-force dédiée au traitement des dossiers consulaires.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 Le CDCS contribue par ailleurs à la politique de défense et de sécurité nationale via l’installation, la maintenance, la modernisation et l’extension des systèmes de communication de sécurité autonomes (radios et lignes satellitaires) dans nos postes, ce matériel jouant un rôle central dans le dispositif de protection de la communauté française à l’étranger et des emprises. Dans ce domaine, l’activité, encore sensiblement affectée au début de l’année 2021 par la crise sanitaire de Covid-19, a progressivement repris en cours d’année et retrouvé un rythme élevé en 2022. Ce rythme devrait se maintenir en 2023.
 
@@ -2556,7 +2490,6 @@ La France a également continué de s’impliquer fortement dans le renforcement
 La France est investie de longue date au sein de la Convention sur certaines armes classiques (CCAC) et a présidé sa sixième conférence d’examen (RevCon) en décembre 2021 à Genève. En juin 2022, la France a participé aux dernières consultations visant à l’adoption d’une déclaration relative à l’emploi d’armes explosives en zones peuplées (EWIPA).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 83 -->
 
 Dans un contexte de retour de la guerre en Europe, et de multiplication des menaces et stratégies dites hybrides, l’action de la sous-direction des Affaires stratégiques et de la cybersécurité d’ASD a été marquée en 2022 par une implication forte dans la réflexion et des efforts sur les réponses à apporter à l’invasion de l’Ukraine par la Russie pour assurer une souveraineté européenne en matière de sécurité et de défense. La sous-direction s’est également mobilisée fortement pour contribuer de manière active à l’élaboration de la Boussole stratégique, à la préparation du volet sécurité et défense de notre présidence du Conseil de l’UE, à l’actualisation du Concept stratégique de l’OTAN ainsi qu’à la réarticulation de nos dispositifs au Sahel, au Levant et dans le Golfe arabo-persique (animation politique et réflexions sur l’avenir de l’opération EMASoH (Mission européenne de surveillance maritime dans le Détroit d’Ormuz).
 
@@ -2573,7 +2506,6 @@ En ce qui concerne les dossiers relatifs au désarmement nucléaire, au contrôl
 - la promotion de l’approche française de régulation de l’espace extra-atmosphérique (contribution au SGNU sur des normes de comportement responsable dans l’espace et préparation d’un projet de Stratégie de sécurité et de défense spatiale européenne dans la perspective de la PFUE)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 - la mobilisation de nos partenaires européens dans les négociations de maîtrise des armements nucléaires et conventionnels, afin de faire émerger une vision européenne sur un sujet essentiel pour la sécurité et la stabilité de l’Europe.
 
@@ -2596,7 +2528,6 @@ Les actions du programme 105 participant à la politique transversale de défens
 L’action 1 « Coordination de l’action diplomatique » inclut les dépenses de personnel liées aux agents des directions d’administration centrale chargées du pilotage des politiques liées à la défense et la sécurité nationale. Il s’agit des ETP de la direction des Affaires stratégiques, de sécurité et de désarmement (ASD), de ceux de la direction des Nations unies, des organisations internationales, sous-direction des Affaires politiques (NUOI/P) et de ceux du
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 85 -->
 
 Centre de crise et de soutien (CDCS) identifiés comme contribuant à la politique transversale de défense et sécurité nationale (117 ETP au total en 2022). Cette action inclut également les crédits de sécurité des communautés françaises à l’étranger affectés au CDCS, directement rattaché au Ministre.
 
@@ -2617,7 +2548,6 @@ Les crédits du programme 105 supportent les moyens de fonctionnement et le pers
 La direction de la coopération de sécurité et de défense (DCSD) assure le pilotage stratégique et la gestion globale sous la forme de projets de coopération bilatéraux ou multilatéraux dans les domaines de la défense et de la sécurité. Elle agit via trois modalités d’action, la formation de personnels en France comme à l’étranger, l’expertise et le conseil ainsi que l’aide logistique directe au travers de l’achat, de l’acheminement et de la remise aux États partenaires d’équipements non létaux réalisés à leur profit . En particulier, la DCSD est chargée en liaison avec la direction des Affaires juridiques, du suivi des accords intergouvernementaux de coopération en matière de défense.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 En liaison avec les directions concernées, la direction des Affaires stratégiques, de sécurité et du désarmement (ASD) suit les questions relatives au désarmement, à la maîtrise des armements et au contrôle des exportations sensibles. Elle gère en outre les questions bilatérales et multilatérales relatives aux politiques de sécurité et de défense et aux opérations extérieures militaires et civiles, que ce soit dans le cadre de l’Alliance atlantique, de l’Union européenne ou dans des formats ad hoc (notamment la Coalition contre Daesh, et l’Initiative européenne d’intervention) ainsi que les questions afférentes aux aspects internationaux de la lutte contre les menaces transversales (terrorisme, trafic de stupéfiants, criminalité organisée, piraterie).
 
@@ -2641,7 +2571,6 @@ Les 162 ambassades et 16 représentations permanentes du réseau permettent de r
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 87 -->
 
 Depuis 2009, la direction de la coopération de sécurité et de défense (DCSD) du ministère de l’Europe et des affaires étrangères (MEAE) est récipiendaire de crédits du programme 209 afin de réaliser des projets relatifs à la sécurité intérieure et la protection civile. Ces crédits sont positionnés sur l’action 2 «  Coopération bilatérale ».
 
@@ -2668,7 +2597,6 @@ La coopération structurelle engagée dans ce cadre permet de renforcer la stab
 - participant à l’accroissement de la résilience des États et de leurs populations en cas de chocs exogènes (catastrophes d’origine naturelle ou humaine, attentat terroriste, etc...).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2705,7 +2633,6 @@ En matière de sécurité intérieure, la poursuite des quatre projets structura
 - Lutte contre le trafic de stupéfiants en Afrique de l’Ouest (Côte d’Ivoire, Togo, Nigeria), 500 000 € sur 3 ans, 167 061 € en 2021 ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 89 -->
 
 - ADeFSI « Appui au déploiement des forces de sécurité intérieure » (Mali, Burkina Faso, Niger), 2 M€ sur 3 ans, 618 003 € en 2021 ;
 
@@ -2742,7 +2669,6 @@ La contribution versée à l’ONUDC (L’Office des Nations unies contre la dro
 À la suite des conclusions du Livre blanc sur « la défense et la sécurité nationale » et du Livre blanc sur « la politique étrangère et européenne de la France », la coopération en matière de sécurité intérieure et de sécurité civile, est mise en œuvre depuis 2010 par la DCSD. Selon la nature des projets, la DCSD fait par ailleurs appel aux opérateurs suivants : Expertise France, Campus France et Civipol.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
@@ -2776,7 +2702,6 @@ Chaque année, l’obligation du nombre de navires à inspecter par chaque État
 Par ailleurs, la direction générale des affaires maritimes, de la pêche et de l’aquaculture travaille à la mise en œuvre de mesures de contre-terrorisme et de cybersécurité à bord des navires de commerce, ainsi que sur l’encadrement du recours à des gardes privés armés embarqués.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 91 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2816,7 +2741,6 @@ La politique de prévention des risques technologiques et des pollutions (action
 L’action 01 intègre la lutte contre les pollutions générées par les installations industrielles et agricoles (réduction des rejets, en particulier toxiques, mise en œuvre de la directive européenne IED relative aux émissions industrielles sur les installations les plus importantes) et la phase opérationnelle des plans de prévention des risques technologiques (PPRT) créés par la loi sur les risques de 2003 et dont les enjeux humains et financiers peuvent être importants. Elle met en œuvre en particulier des dispositifs de contrôles s’agissant de la prévention des accidents ou des émissions diffuses, liés notamment aux installations classées pour la protection de l’environnement (ICPE), aux explosifs, au transport de matières dangereuses, aux appareils à pression, aux canalisations de transport de fluides dangereux, notamment le gaz, mais également aux industries extractives. Elle met en œuvre l’action gouvernementale en matière de santé environnement, notamment pour les produits chimiques (stratégie nationale sur les perturbateurs endocriniens, nanoparticules, produits phytosanitaires…) ainsi que la mise en œuvre du 4ᵉ plan national Santé Environnement pour la période 2021-2025.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 L’action 09 a pour objet le contrôle de la sûreté nucléaire et de la radioprotection. Assurer la protection des personnes et de l’environnement contre les risques liés aux activités nucléaires nécessite un contrôle efficace, adapté et performant des installations et activités mettant en œuvre ou utilisant des rayonnements ionisants (installations nucléaires de base, transports des matières radioactives, gestion des déchets radioactifs, installations médicales, installations de recherche…). À cette fin, l’Autorité de sûreté nucléaire (ASN), autorité administrative indépendante créée par la loi de 2006 relative à la transparence et à la sécurité en matière nucléaire, assure, au nom de l’État, le contrôle de la sûreté nucléaire et de la radioprotection. Elle contribue à l’information des citoyens. Elle propose des actions au Gouvernement ou précise la réglementation et l’assiste en cas de situation d’urgence radiologique.
 
@@ -2847,7 +2771,6 @@ Des établissements publics sous tutelle ou co-tutelle du ministère chargé de 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 93 -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2888,7 +2811,6 @@ Cette action regroupe les fonctions d’appui et de support des services centrau
 Cette action a pour finalité de contribuer à une gestion rigoureuse et efficace du secteur public et de l’utilisation des ressources publiques, au moyen d’audits, d’avis et contrôles destinés à éclairer les décideurs publics. Elle porte également les moyens de structures de régulation, d’expertise et de contrôle, de prévention et de lutte contre certaines formes de fraude financière. A ce titre, elle intègre à partir de 2020 les moyens du SCN TRACFIN, précédemment portés par l’action 1 sur le T2 et sur l’action 5 pour le hors titre 2.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2920,7 +2842,6 @@ Il travaille en liaison étroite avec le service du Haut fonctionnaire de défen
 Une montée en charge en termes d’ ETP et de masse salariale a été amorcée en 2021 et s’est poursuivi en 2022. Les derniers recrutements de personnel envisagés et nécessaires à la réalisation des missions du CCED seront effectifs et opérationnels d’ici la fin 2022. De ce fait et à terme, le CCED devrait pouvoir compter sur un service de 27 agents habilités (hors apprenti et stagiaire).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 95 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2961,7 +2882,6 @@ Le contexte récent d’intensification de la lutte contre le terrorisme illustr
 - enfin, la DGDDI est l’administration en charge du contrôle des mouvements physiques de capitaux entre la France et l’étranger, pays tiers ou États membres de l’UE.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 Pour donner de la lisibilité à ses actions concourant à la sécurisation du territoire et à la lutte contre le terrorisme, la DGDDI s’est dotée :
 
@@ -2998,7 +2918,6 @@ La douane est en charge de la prévention des actes terroristes dans le cadre de
 En mars 2021, la première séquence du dispositif ICS2 est entrée en vigueur. Elle a conduit à intégrer les douanes européennes dans le dispositif de sûreté aérienne en leur permettant de contribuer à la détection d’engins explosifs et incendiaires improvisés dans le fret express et postal, préalablement à leur chargement dans l’avion. Il est désormais possible, sur la base d’une déclaration anticipée (ENS), de demander aux opérateurs des informations supplémentaires et des vérifications physiques sur les colis ciblés.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 97 -->
 
 Fort de l’ensemble de ces éléments, la douane peut le cas échéant, prononcer une interdiction de chargement de la marchandise (procédure dite du « do not load »), bloquant ainsi la marchandise dans le pays tiers de départ.
 
@@ -3023,7 +2942,6 @@ En outre, dans le cadre de ses contrôles, la douane met en œuvre le régime de
 En parallèle de son action sur les flux d’argent liquide, la douane est l’autorité de supervision des professionnels du secteur de l’art, des opérateurs de ventes volontaires et des négociants en métaux précieux et pierres précieuses assujettis à la LBC-FT. Dans ce cadre, la douane a pour mission d’exercer des contrôles chez ces professionnels assujettis (art. L561-2 du CMF) pour s’assurer du respect des obligations LBC-FT qui leur incombent (mise en place d’un contrôle interne, obligation de vigilance constante, déclarations de soupçons à TRACFIN, etc.). Les éventuels manquements relevés dans ce cadre sont transmis à la commission nationale des sanctions (CNS).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### III – Enfin, il convient de souligner l’action complémentaire des services de surveillance terrestre
 
@@ -3057,7 +2975,6 @@ Par ailleurs, des actions d’information sont mises en place. Elles consistent 
 Au sein de la direction générale de la santé, le Centre opérationnel de régulation et de réponse aux urgences sanitaires et sociales (CORRUSS) est le point d’entrée ministériel unique pour les alertes sanitaires et sociales et pour la France, le point focal national pour le règlement sanitaire international (RSI).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale DPT 99 -->
 
 ##### PRÉPARATION DE LA RÉPONSE AUX SITUATIONS SANITAIRES EXCEPTIONNELLES
 
@@ -3082,7 +2999,6 @@ La mise en œuvre de la politique de sécurité sanitaire est assurée, sous l�
 Le directeur général de la santé agit en étroite concertation avec d’autres départements ministériels (direction générale de l’alimentation, direction générale du travail, direction générale de la prévention des risques, direction de l’eau, direction générale de la concurrence, de la consommation et de la répression des fraudes, direction des études économiques et de l’évaluation environnementale, etc.) et la caisse nationale d’assurance maladie (CNAM). Il s’appuie en outre sur l’expertise du haut conseil de la santé publique (HCSP), du réseau des centres nationaux de référence, des agences régionales de santé (ARS) ainsi que celle d’agences nationales de sécurité sanitaire telles que l’agence nationale de sécurité du médicament et des produits de santé (ANSM), l’agence nationale de sécurité de l’alimentation, de l’environnement et du travail (ANSES) et de l’agence nationale de santé publique (ANSP).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P176 – Police nationale
 
@@ -3114,7 +3030,6 @@ La défense et la sécurité nationale sont des missions essentielles de la poli
 - l’action 05 « Missions de police judiciaire et concours à la justice » correspond aux moyens consacrés par la direction centrale de la police judiciaire (DCPJ) en matière de lutte contre le terrorisme.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 101 DPT -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3141,7 +3056,6 @@ En outre, la réorganisation au 1er juillet 2021 de la CRS 08 Bièvres répond �
 Les moyens et matériels alloués ont également été modernisés avec l’acquisition d’engins lanceurs d’eau récents et des véhicules de reconnaissance à la sérigraphie actualisée. De nouveaux équipements ont été déployés comme les tenues non-feu et des housses tactiques modulaires. Enfin, les caméras-piétons ont été déployées en grand nombre dans les unités exerçant sur la voie publique. La PP expérimente enfin l’utilisation de panneaux à message variable lors des manifestations afin d’informer les participants en temps réels (axes de sortie, appel à la dispersion, etc).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### I.2. L’emploi des unités de sécurité publique
 
@@ -3168,7 +3082,6 @@ Le renforcement coordonné des directions départementales, indépendamment de l
 Enfin, en vue des grands événements de 2023 et de 2024, la police nationale a débuté des expérimentations de technologies de sécurité. Ces expérimentations concernent des solutions de cyber-sécurité, des postes de commandement, de vidéosurveillance, de protection contre les menaces NRBC, de drones et lutte anti-drones.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 103 DPT -->
 
 ###### II. Une doctrine d’emploi repensée pour disposer de forces réactives et capables de s’adapter à l’évolution de la menace terroriste
 
@@ -3191,7 +3104,6 @@ Les services de renseignement de la police poursuivent leur montée en puissance
 - La direction du renseignement de la Préfecture de Police (DRPP), composée de 728 effectifs au 31 décembre 2021, concourt pour la plaque parisienne à l’activité de la DGSI pour la prévention des actes de terrorisme et pour la surveillance des individus, groupes ou organisations et phénomènes de société susceptibles, par leur caractère radical, leur inspiration et leurs modes d’action, de porter atteintes à la sécurité nationale. Elle est également chargée de la recherche, de la centralisation et de l’analyse des renseignements destinés à informer le Préfet de Police dans les domaines institutionnel, économique et social, ainsi qu’en matière de phénomènes urbains violents, et dans les domaines susceptibles d’intéresser l’ordre public et le fonctionnement des institutions. Elle concourt enfin aux enquêtes administratives et de sécurité. Au titre de ses missions, elle intervient dans la prévention de la radicalisation, de la délinquance, notamment la lutte contre l’économie souterraine et les trafics de produits stupéfiants. Les renseignements obtenus font, le cas échéant, l’objet d’une judiciarisation.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 - Le service central du renseignement territorial (SCRT) appartient au second cercle de la communauté du renseignement et constitue le seul service de renseignement de la direction générale de la police nationale (DGPN). Sa compétence thématique générale et nationale (hors périmètre de la préfecture de police de Paris) l’inscrit dans une pleine participation à la politique de sécurité nationale. Il est notamment engagé à hauteur de plus de 25 % de l’ensemble de ses capacités sur la prévention de la radicalisation et du terrorisme. Il est composé de 3 031 agents au 31 mai 2022, dont 2 253 policiers, 395 administratifs, 336 militaires de la gendarmerie, 25 contractuels et 22 réservistes. L’échelon central dispose de 326 agents (dont 47 militaires de la gendarmerie) pour traiter les productions des 255 implantations territoriales, véritables « capteurs » sur le territoire national. Ce dernier est ainsi à même d’appréhender les problématiques à un niveau national et de détecter les phénomènes émergents. Les services territoriaux ont assuré 2 319 missions de sécurisation de déplacements officiels et de protection des personnalités sensibles ou menacées (contre 1 928 en 2020, soit +20,28 %) et 29 157 suivis de manifestations ou rassemblement de voie publique (contre 20773 en 2020). En 2021, la filière recherche et appui (RA) a ainsi mis en place 6 140 dispositifs de surveillance. 49 334 enquêtes administratives (enquêtes de moralité, de naturalisations, recrutement dans le cadre de concours nationaux et/ou criblage) ont été réalisées en 2021, contre 44 154 en 2020 (+11,73 %). A noter la montée en puissance du SNEAS (service national des enquêtes administratives et de sécurité), dont les prérogatives sont progressivement renforcées. Le SCRT est également engagé depuis décembre 2020 sur la lutte contre le séparatisme (diagnostics, contribution aux stratégies d’entrave). Les violences entraînées par les contestations sociales et sociétales depuis près de quatre années ont montré l’importance du renseignement dit « d’ordre public » et la pertinence du modèle SCRT. Ce service de renseignement est ancré dans les territoires et est dédié aux enjeux de sécurité publique en zone de police et de gendarmerie nationales. Dans ce cadre, le SCRT a développé l’identification et le suivi des individus des mouvances ultra-gauche, ultra-droite, ultra « jaune », environnementaliste, anti-spéciste, antivax et complotiste. Le service central du renseignement territorial (SCRT) poursuit sa montée en puissance et l’exécution de son plan de renfort des effectifs, qui lui permettra d’atteindre à échéance un total d’environ 3200 agents.
 
@@ -3200,7 +3112,6 @@ Les services de renseignement de la police poursuivent leur montée en puissance
 - La sous-direction de la lutte contre la cybercriminalité (SDLC) fournit un appui technique et opérationnels aux services. Depuis le 6 janvier 2009, le site www.internet-signalement.gouv.fr permet de signaler les contenus illicites du « web » (escroqueries, discriminations, pédopornographie, apologie du terrorisme, etc.). En matière de lutte contre le terrorisme, l’outil PHAROS traite les signalements de contenus détectés sur le web, effectue une veille proactive pour rechercher de nouveaux contenus et prend des mesures administratives de retrait, de blocage et de déréférencement. En 2021, PHAROS a reçu 263 825 signalements, parmi lesquels, 7 894 signalements de contenus terroristes, soit près de 3 % du total des signalements. PHAROS transmet aux fournisseurs d’accès à Internet des listes d’adresses de contenus provoquant à des actes de terrorisme ou en faisant l’apologie. En vertu de l’article 6-1 de la loi du 21 juin 2004 sur la confiance dans l’économie numérique, les contenus font l’objet de mesures de retrait, de blocage et de déréférencement. Cette mission est prise en compte par une cellule spécialisée qui effectue également des actions de détection proactive des contenus illicites. En 2021, ont été adressées, pour des contenus terroristes : 14 888 demandes de retrait, 1 651 demandes de déréférencement et 19 demandes de blocage pour les contenus terroristes. Les effectifs de PHAROS ont été doublés au premier semestre en 2021, passant de 24 à 54 enquêteurs et cadres, compte-tenu de l’implication de la plateforme dans le dispositif de réponse à l’attentat terroriste de Conflans-Sainte-Honorine. Ce renfort a permis d’une part, la mise en place dès janvier 2021 d’un fonctionnement en H24/7 assurant la continuité du traitement des signalements et d’une part, d’une brigade judiciaire de 10 enquêteurs pour accroître la judiciarisation des signalements, notamment ceux qui rapportent des contenus en lien avec le terrorisme (apologie du terrorisme, provocation à des actes de terrorisme, menace d’attentat terroriste). En 2021, PHAROS a initié 45 procédures pour de tels contenus.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 105 DPT -->
 
 - La plateforme de Traitement harmonisé des enquêtes et signalements pour les e-escroqueries (THESEE), disponible depuis mars 2022, a pour objectif de permettre aux usagers de déposer une plainte en ligne sans avoir à se déplacer dans un commissariat ou une brigade de gendarmerie. Plusieurs e-escroqueries peuvent être traitées via THESEE : le piratage des messageries électroniques et instantanées, le chantage en ligne (menaces portant atteinte à l’honneur contre demande d’argent), les rançongiciels, l’escroquerie à la romance (« romance scam » : gagner l’affection d’une personne sous une fausse identité dans le but de lui soutirer de l’argent), l’escroquerie à la petite annonce et les fraudes liées aux sites de ventes. Une fois les plaintes et signalements déposés en ligne, un service de police dédié et spécialisé, composé de 17 gendarmes et policiers affectés à l’office central de lutte contre la criminalité liée aux technologies de l’information et de la communication (OCLCTIC), les analyseront.
 
@@ -3223,7 +3134,6 @@ Trois actions de formation continue demeurent prioritaires :
 - l’utilisation du fichier judiciaire national automatisé d’infractions terroristes (le FIJAIT) a pour finalité de prévenir le renouvellement des infractions de nature terroriste et de faciliter l’identification des auteurs. Il permet d’améliorer la surveillance des individus connus pour acte de terrorisme ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 - la gestion d’une tuerie de masse (TDM) : pour répondre aux enjeux terroristes, la DCRFPN a mis en place depuis avril 2016 des actions de formation liées à la gestion d’une tuerie de masse et développé des modules plus ciblés :
 
@@ -3259,7 +3169,6 @@ Les ETPT correspondent principalement à l’activité des personnels de la ge
 Force armée chargée de missions de police et de défense, en France, à l’étranger et au sein des armées,  la gendarmerie concourt, en coordination avec les autres acteurs (administrations, opérateurs, collectivités), à la protection du territoire, en remplissant notamment des missions de police administrative et de police judiciaire. Sur près de 95 % du territoire national, elle occupe une place essentielle dans l’organisation du dispositif de sécurité et de défense visant à protéger la France et ses ressortissants, à garantir la continuité de l’action de l’État, à préserver notre souveraineté et à répondre à une crise majeure. Dès lors, la gendarmerie nationale contribue à la défense et à la sécurité nationale sur les axes stratégiques du DPT « Renforcer les capacités de connaissance et d’anticipation », « Protéger la population et le territoire » et « Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales ».
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 107 DPT -->
 
 ##### Consolider les capacités de connaissance et d’anticipation
 
@@ -3274,7 +3183,6 @@ Dans le domaine de la prévention, la gendarmerie est également impliquée dans
 Par ailleurs, conformément au protocole « subversions violentes » signé entre le SCRT, la DGSI, la DRPP et la SDAO, cette dernière participe au suivi des formes de contestation violente et à la prévention des violences collectives de nature à porter gravement atteinte à la paix publique, dont celles relatives aux projets d’aménagement contestés, aux actions des mouvances ultra-gauche, ultra-droite, ou à d’autres mouvances idéologiques aux modes d’action radicaux (indépendantisme, survivalisme, écologie radicale, …). Dans ce cadre, afin de mieux connaître les individus les plus dangereux et d’évaluer la menace qu’ils représentent, elle s’appuie sur les techniques et la chaîne de renseignement intégrée décrite supra. L’objectif est d’anticiper les actions adverses et de les entraver via des mesures administratives ou judiciaires. À ce titre, les échanges sont permanents avec la SDPJ, dans le respect des impératifs de la procédure pénale comme du secret de la défense nationale afin de contribuer au renseignement mais aussi aux enquêtes judiciaires.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 Acteur de la politique publique de sécurité économique, la gendarmerie est également associée aux instances de gouvernance de la politique publique de sécurité économique. Elle concourt à la protection des intérêts économiques français contre les risques d’atteintes grâce à son réseau territorial composé d’environ 200 référents spécialisés, animé par la SDAO, qui assure des actions de sensibilisation auprès des entreprises. Elle transmet le renseignement pertinent aux services partenaires.
 
@@ -3291,7 +3199,6 @@ Le dispositif territorial de la gendarmerie s’appuie sur un maillage d’unit�
 Elle déploie une « sécurité quotidienne » qui vise à replacer le service du citoyen au cœur de son action, dans tous les départements, en métropole comme en outre-mer, par une déclinaison en stratégie territoriale de sécurité, en faisant effort sur certains territoires identifiés comme prioritaires (20 départements et 20 zones de sécurité prioritaire, dont 6 quartiers de reconquêtes républicaines). S’inscrivant dans une démarche de résolution de problèmes, elle adapte son dispositif au quotidien afin d’optimiser ses ressources et répondre aux attentes de la population. En 2020, la mise en place du dispositif de gestion des évènements a permis de dégager des marges de manœuvre opérationnelle qui ont renforcé la présence des gendarmes sur tous les territoires pour investir davantage le champ de la sécurité du quotidien (fonctions contact, prévention, et investigation) et répondre aux attentes de la population par une présence plus visible et une réelle proximité.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 109 DPT -->
 
 La gendarmerie participe également à la sécurité du citoyen au travers de sa mission de police judiciaire qui est assurée de manière complémentaire par les unités territoriales et les unités de recherches (brigades de recherches, sections de recherches, offices centraux). Ainsi, les investigations judiciaires menées sur les 1  263 813 crimes et délits constatés par la gendarmerie en 2021 ont permis d’élucider plus de 46 % de ces faits. Plaçant la victime au cœur de son action, la gendarmerie met en œuvre toutes ses capacités pour lutter contre la délinquance, sur tout le spectre des infractions allant de la délinquance de proximité, qui touche quotidiennement les citoyens, à la criminalité organisée qui peut porter des atteintes graves aux fondements économiques et sociaux de la société française.
 
@@ -3308,7 +3215,6 @@ Mis en place depuis 2009 sur les centres nucléaires de production d’électric
 La gendarmerie nationale participe également à la protection de certains convois de matières nucléaires civiles et militaires. Elle engage pour cela quotidiennement des escadrons de gendarmerie mobile spécifiquement désignés et formés pour accomplir ces missions particulièrement sensibles.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 b) Protéger le territoire national
 
@@ -3331,7 +3237,6 @@ En 2021, le développement de l’application ROGAT (Réponse opérationnelle de
 Dans la lutte contre le terrorisme, la gendarmerie nationale développe sa coopération à l’international, en particulier en assurant la formation d’unités d’intervention étrangères par le GIGN et ses antennes dans les domaines du tir, de l’intervention, de la protection et de l’observation-recherche. Depuis 2018, un officier supérieur est affecté en Côte d’Ivoire, à l’école nationale à vocation régionale (ENVR) destinée à former les cadres des armées étrangères en contre-terrorisme au Sahel.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 111 DPT -->
 
 Afin de réagir immédiatement à une attaque terroriste dans un train, et dans une logique de sécurité globale des mobilités, la gendarmerie nationale, au regard de son expertise dans le domaine de la lutte contre le terrorisme développée dans d’autres domaines du transport (Air Marshall et Sea Marshall), déploie dans les trains circulant sur le territoire national le programme « Train Marshall » en lien avec la SNCF. Des gendarmes issus du GIGN ou des pelotons d’intervention de la garde républicaine, sont ainsi insérés en toute discrétion parmi les voyageurs.
 
@@ -3362,7 +3267,6 @@ La GN s’appuie ainsi sur le ComCyberGend et le réseau CyberGEND pour la mettr
 En plus du traitement des dossiers diligentés en lien avec des instances supranationales, le contentieux français de 40 familles de rançongiciels est confié à la division des opérations du COMCYBERGEND et ses 12 antennes. Par cet engagement et les nombreux partenariats noués à la faveur de l’expertise détenue par les gendarmes, la gendarmerie nationale française contribue aux évolutions législatives cyber nationales et européennes particulièrement dans le domaine du traitement et de la conservation des données. La coopération avec nos pays partenaires (Allemagne, Italie, Espagne, Portugal, Pays Bas, Royaume Uni, USA…) ainsi qu’avec les acteurs institutionnels et privés de l’écosystème cyber est régulièrement renforcée, notamment à la faveur du Forum International de la Cybersécurité mis en place en 2008 par le général Watin-Augouard.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 La division technique du ComCyberGend développe des compétences criminalistiques de haut niveau (suivi des crypto-actifs, mécanismes de la blockchaîn, expertise numérique sur véhicules, rétroconception et preuve numérique avancée…) et apporte un appui opérationnel cyber à l’ensemble des unités. Inclus dans une offre de sécurité globale et ouverte sur les autres unités, le Centre National des Opérations de la DGGN mobilise sa task force numérique à l’occasion de crises particulières (faille du logiciel Log4J, conflit ukrainien...).
 
@@ -3387,7 +3291,6 @@ Acteur de la sécurité globale, la gendarmerie participe à l’engagement de l
 Dans cette perspective, la gendarmerie assure principalement des missions d’accompagnement et d’appui des forces (prévôté), de préservation des intérêts nationaux ou internationaux (essentiellement la protection d’emprises diplomatiques et de diplomates français à l’étranger), de réforme de systèmes de sécurité étrangers (renforcement et formation de forces de police locales), et de participation aux interventions extérieures de secours d’urgence (sécurisation des actions humanitaires militaires ou civiles), contribution aux évacuations de ressortissants.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 113 DPT -->
 
 S’agissant de la gendarmerie prévôtale, cette fonction, née au Moyen-âge, constitue l’ancrage militaire le plus ancien de la gendarmerie nationale. Cette force de police judiciaire militaire a vu son emploi et son organisation rénovés en 2013, pour une judiciarisation raisonnée du champ de bataille. Un commandement dédié (CGP), épaulé par une section de recherches ont été créés à cet effet la même année. Les prévôts relèvent dans leur emploi de trois autorités distinctes :
 
@@ -3432,7 +3335,6 @@ Participation ONU au 31/12/2022 :
 S’agissant de la préservation des intérêts français de nos emprises diplomatiques, la gendarmerie contribue à la sécurité des sites à hauteur de 289 gardes de sécurité diplomatique (GSD) dans 81 ambassades, 8 consulats généraux et 1 représentation permanente (Bruxelles). Le dispositif permanent de GSD peut être renforcé par des militaires du GIGN dans les pays à haut risque, et par des GSD temporaires, en fonction de l’actualité, comme cela a été le cas en Ukraine récemment (34 militaires sont actuellement déployés pour des renforts temporaires).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P161 – Sécurité civile
 
@@ -3475,7 +3377,6 @@ La flotte d’hélicoptères de la sécurité civile a réalisé 18 577 mission
 Ce bilan d’activité intègre les heures de vol effectuées par deux appareils de type EC145 mis à disposition de la DGSCGC pendant respectivement 4 et 5 mois par le prestataire du marché de maintenance des EC145 au titre de ses insuffisances logistiques qui ont fortement perturbé l’activité opérationnelle en 2021.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 115 DPT -->
 
 ##### Sous-Action 4 - Déminage
 
@@ -3516,7 +3417,6 @@ La préparation, l’anticipation et la gestion des crises consistent en :
 - l’identification des risques et menaces potentiels, émergents ou avérés, dont les menaces nucléaires, radiologiques, biologiques et chimiques ou explosives ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 - l’anticipation des crises (préparation et diffusion des plans d’alerte et d’intervention, conception, réalisation et évaluation d’exercices) ;
 
@@ -3567,7 +3467,6 @@ Les trois derniers déclenchements ont été suivis de réunions de la seule fon
 Par ailleurs, la CIC est activée deux à trois fois par an, depuis 2010, dans le cadre des exercices majeurs organisés par le SGDSN. Le dernier exercice de cette envergure s’est déroulé les 24 et 25 mai 2022. Appelé «  BLACK OUT », il avait pour thème la gestion des conséquences d’une coupure majeure du réseau électrique sur la quasi-totalité du territoire avec multiplication des cyberattaques.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 117 DPT -->
 
 Issu de la volonté exprimée par l’État dans le Livre blanc de la défense et de la sécurité nationale en 2008, le Centre national civil et militaire de formation et d’entraînement nucléaire, radiologique, biologique, chimique et explosive (CNCMFE – NRBC-E), créé par le décret n° 2014-338 du 14 mars 2014, est un service à compétence nationale placé sous l’autorité du DGSCGC, au sein du ministère de l’intérieur.
 
@@ -3604,7 +3503,6 @@ La sous-action n° 3 « Préparation et interventions des moyens nationaux aé
 En complément de ces missions de secours, les autorités peuvent faire appel à ces moyens pour d’autres types de missions (lutte contre les feux de forêts, participation à la lutte anti-pollution, assistance technique au profit d’administrations, missions de sécurité en subsidiarité de la gendarmerie nationale) ou de manière exceptionnelle comme cela a été le cas au plus fort de l’état d’urgence sanitaire pour évacuer des malades afin de répartir leur prise en charge par les structures hospitalières au plan national.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 En complément des moyens propres détenus par la sécurité civile, il est fait recours à des moyens complémentaires pour assurer les missions dans le périmètre de la sécurité civile (logistique sur catastrophes naturelles et feux de forêts en période estivale). Ainsi un appel d’offre a été passé pour deux hélicoptères lourds opérés par des opérateurs privés. Ces appareils interviennent en complément du dispositif Héphaïstos fourni par les armées.
 
@@ -3629,7 +3527,6 @@ L’État-major comporte en son sein le Centre Opérationnel de Gestion Intermin
 Enfin, la sous-direction des moyens nationaux (SDMN) de la DGSCGC, par son activité opérationnelle, participe pleinement à la politique de défense et de sécurité nationale. Les services de déminage sont à ce titre particulièrement sollicités dans le contexte actuel de menace terroriste.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Défense et sécurité nationale 119 DPT -->
 
 #### PROGRAMME P354 – Administration territoriale de l'État
 
@@ -3662,7 +3559,6 @@ Cette action concerne les activités de sécurité publique et civile exercées 
 - la sécurité civile participe de la prévention des risques naturels et technologiques et de la gestion des crises de toute nature. Cette mission relève dans les préfectures de département de la responsabilité du service interministériel de la défense et la protection civile (SIDPC).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2023 -->
 
 <!-- tableau id=p120-t150 pages=120 -->
 - **Titre** : Moyens consacrés par le ministère de l’Intérieur et des Outre-mer au titre du programme « Administration territoriale de l’État »

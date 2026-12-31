@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: COUR DES COMPTES 2 -->
 
 ## Mission Crédits non répartis
 
@@ -39,7 +38,6 @@ errata: []
 ##### Programme 552 – Dépenses accidentelles et imprévisibles
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 3 -->
 
 ## Synthèse
 
@@ -58,21 +56,18 @@ Les crédits de la dotation dépassent donc les montants habituels destinés à 
 [^1]: 1 « Maintenir la Dotation pour dépenses accidentelles et imprévisibles à un niveau proche de 2006 », soit 463 M€ en AE, et 111 M€ en CP.
 
 <!-- p. 4 -->
-<!-- entete-page: COUR DES COMPTES 4 -->
 
 ##### Une mission qui regroupe des programmes dont l’emploi aisé des crédits impose la vigilance
 
 La marge de manœuvre offerte par les deux programmes de la mission Crédits non répartis offre une souplesse d’emploi appréciable qui correspond à leur finalité. Toutefois l’emploi des crédits qui y sont affectés, et particulièrement ceux de la dotation pour dépenses accidentelles et imprévisibles, est régulièrement critiqué par la Cour. Il appelle à une vigilance pour que ces crédits ne viennent pas combler des sous-budgétisations identifiables dès le PLF.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 5 -->
 
 # Recommandation
 
 Recommandation (Direction du budget) : Ajuster les crédits du programme 129 – Coordination du travail gouvernemental pour réduire le recours à la mission Crédits non répartis (recommandation 2015 reformulée).
 
 <!-- p. 6 -->
-<!-- entete-page: COUR DES COMPTES 6 -->
 
 ## Sommaire
 
@@ -87,7 +82,6 @@ Introduction ...................................................................
 ###### 2.1 Programme n°551................................................................. 25 2.2 Programme n°552................................................................. 25
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 7 -->
 
 ## Introduction
 
@@ -108,7 +102,6 @@ La loi organique du 15 septembre 2017 pour la confiance dans la vie politique a 
 [^2]: 2 L’article 12 traite des virements et transferts, l’article 13 des décrets d’avance.
 
 <!-- p. 8 -->
-<!-- entete-page: COUR DES COMPTES 8 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -136,7 +129,6 @@ Pour la quatrième fois depuis 2006 et la mise en place de la LOLF, le programme
 [^3]: 3 Cela est également arrivé en 2008, 2009 et 2016. 4 Prévus pour financer partiellement la prime pour les agents publics d’État suite à l’augmentation de la CSG, ces crédits ont été répartis entre les missions et programmes supportant des crédits de masse salariale.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 9 -->
 
 #### 1.1.2 La programmation initiale de la dotation pour dépenses accidentelles et imprévisibles
 
@@ -161,7 +153,6 @@ Après une baisse quasiment continue des crédits de paiement depuis 20067, ceux
 [^5]: 5 De 111 M€ en CP en 2006, à 14,5 M€ en 2015, puis 24 M€ en 2016 et 2017. 6 « Maintenir la Dotation pour dépenses accidentelles et imprévisibles à un niveau proche de 2006 », soit 463 M€ en AE, et 111 M€ en CP, Rapport sur le budget de l’État en 2017. 7 L’augmentation des AE à compter de 2012 n’est due qu’à la mise en œuvre de la réserve pour prises à bail, qui ne s’accompagne d’aucune allocation supplémentaire de CP.
 
 <!-- p. 10 -->
-<!-- entete-page: COUR DES COMPTES 10 -->
 
 Bien que la spécificité des crédits de la dotation pour dépenses accidentelles et imprévisibles réside notamment dans leur non-affectation préalable à une politique publique définie, il est possible avant leur exécution de les répartir en trois catégories.
 
@@ -198,7 +189,6 @@ Source : Cour des comptes NB : en 2011 les crédits consommés n’étant pas ce
 2-Fonds spéciaux : 24 M€ de crédits en AE et en CP, correspondant à une dotation équivalente à celle des années 2016 et 2017, proche en volume de celle affectée depuis 2011, permettent d’abonder notamment et de manière constante le programme 129 « Coordination du travail gouvernemental », qui héberge les fonds spéciaux8.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 11 -->
 
 3-Situations exceptionnelles : cette année les crédits du programme 552 sont abondés, en AE comme en CP, de 100 M€ supplémentaires afin de tirer les conséquences de la réduction du taux de mise en réserve de 8% à 3%. Ce montant, fixé à titre conventionnel et prudentiel, n’est de toute évidence pas destiné à compenser la totalité de cette baisse9 et garde, par son volume limité, sa vocation à répondre à des situations exceptionnelles que la budgétisation initiale et le principe d’auto-assurance ne suffiraient pas à couvrir10.
 
@@ -217,7 +207,6 @@ Aucun mouvement réglementaire n’a été effectué sur la dotation pour mesure
 [^8]: 8 Cela a été en effet leur seule utilité en 2011, 2013, 2015, 2016 et 2017. 9 Evaluée au sein des rapports parlementaires à 8 Md€. 10 Une provision de 300 M€ pour risques et aléas a été mise en place en 2018 sur la mission « Agriculture, alimentation, forêts et affaires rurales ». La provision pour opérations extérieures et missions intérieures de la mission « Défense » est passée de 450 M€ à 650 M€ en 2018, avec une cible de 1,1 Md€ en 2020.
 
 <!-- p. 12 -->
-<!-- entete-page: COUR DES COMPTES 12 -->
 
 #### 1.2.2 Pour le programme 552
 
@@ -236,7 +225,6 @@ Source : Cour des comptes
 Trois opérations ont eu lieu au profit du programme 129 « Coordination du travail gouvernemental » rattaché à la mission
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 13 -->
 
 « Direction de l’action du gouvernement », pour couvrir les besoins de la sous-action Fonds spéciaux11. Elles ont été effectuées par décrets conformément à l’article 11 de la LOLF, ceux-ci n’ont toutefois, à l’instar des années précédentes, pas été publiés, ce qui n’est pas conforme à l’article 56 de la LOLF, comme la Cour l’a déjà signalé à plusieurs reprises. Ces 3 opérations représentent un montant cumulé de 8,84 M€12. La mission Crédit non répartis a abondé les fonds spéciaux chaque année depuis 2008, dans des proportions variables.
 
@@ -271,7 +259,6 @@ De fait, les crédits de la missions Crédits non répartis alimentent la sous-b
 [^11]: 11 Pour l’année 2018, 67,2 M€ programmés en LFI, et 88,3 M€ réalisés en exécution. 12 2,5 M€ ouverts par décret du 4 juin 2018, 4,45 M€ ouverts par décret du 31 août 2018, 1,89 M€ ouverts par décret du 15 novembre 2018. 13 Sur une moyenne de 18,85 M€ de sous-budgétisation, année 2015 exclue. 14 En 2017, 18,1 M€ pour 67,9 M€ en LFI, et en 2018, 21,1 M€ pour 67,2 M€ en LFI.
 
 <!-- p. 14 -->
-<!-- entete-page: COUR DES COMPTES 14 -->
 
 Cette sous-budgétisation récurrente contredit l’imprévisibilité attachée à l’utilisation de la DDAI16. De même, la notion de dernier recours s’efface devant la chronologie des transferts et ouvertures destinés à financer les 21,1 M€ manquant en exécution en 2018 : les décrets d’annulation et d’ouverture depuis le programme 552 s’étalent de juin à novembre, alors qu’un transfert de crédits issus du programme 144 est effectué le 12 novembre 2018 par décret n°2018-980, et que 3,06 M€ sont dégelés de la réserve de précaution du programme 129 le 10 décembre 2018. La DDAI a donc été chronologiquement la première, et non la dernière comme elle est censée l’être, source de financement complémentaire des fonds spéciaux.
 
@@ -280,7 +267,6 @@ La recommandation concernant l’ajustement des crédits du programme 129, renou
 [^15]: 15 Avis sur la programmation initiale établie pour la gestion budgétaire 2018 du programme 129 (P129) et du budget opérationnel de programme (BOP) « soutien » sur les crédits de hors titre 2 (HT2), réf 2018 – 018 – MK/CV du 22 mars 2018. 16 Besoin en financements supplémentaires de 23,5 M€ en 2014, dont 18,5 M€ de la DDAI, de 54,9 M€ en 2015, dont 12,2 M€ de la DDAI, de 27,3 M€ en 2016, dont 8 M€ de la DDAI, de 18,1 M€ en 2017, dont 17,2 M€ de la DDAI, et de 21,1 M€ en 2018, dont 8,84 M€ de la DDAI.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 15 -->
 
 Recommandation. Ajuster les crédits du programme 129 – Coordination du travail gouvernemental pour réduire le recours à la mission Crédits non répartis (recommandation 2015 reformulée).
 
@@ -297,7 +283,6 @@ La régularité de cette opération se juge donc à l’aune de trois critères 
 Les crédits de la dotation pour dépenses accidentelles et imprévisibles sont inscrits, à titre conservatoire selon les termes des annexes budgétaires, au sein de la catégorie 31 (dépenses de fonctionnement autres que celles de personnel). L’article 11 de la LOLF ne pose pas de limites à leur destination, soutenu en cela par les termes de l’article 7.IV. En 2007, l’utilisation de ces crédits, déjà pour alimenter le titre 2 du ministère des Affaires étrangères, avait été jugé par la Cour contraire à l’interdiction d’abonder des dotations de personnels à partir de crédits d’une autre nature17. Le ministre du budget, des comptes publics et 17 Rapport sur les résultats et la gestion budgétaire de l’Etat pour l’exercice 2007, p.152.
 
 <!-- p. 16 -->
-<!-- entete-page: COUR DES COMPTES 16 -->
 
 de la fonction publique s’était par ailleurs engagé devant l’Assemblée et devant le Sénat, le 1er décembre 2007, à « réserver l’utilisation de la provision pour dépenses accidentelles et imprévisibles aux seules dépenses présentant un caractère d’urgence et résultant de la survenance d’aléas climatiques et sanitaires », inscrivant là une jurisprudence dans l’usage de ces crédits. Malgré tout, le recours à la dotation du programme 552 pour alimenter le titre 2 d’autres programmes devait se répéter deux fois, en 2010 et 201218. A chaque fois, la Cour a considéré qu’il ne fallait « pas utiliser la dotation pour dépenses accidentelles et imprévisibles pour se soustraire à la procédure des décrets d’avance »19, et qu’elle ne « saurait être un outil destiné à financer des erreurs de programmation notamment en matière de rémunérations, ce qui serait contraire au principe de responsabilisation »20.
 
@@ -310,7 +295,6 @@ L’article 12 de la LOLF prévoit une limite aux virements permettant de modifi
 [^18]: 18 Dans les deux cas pour compenser la défaillance d’outils informatiques ; CHORUS en 2010, LOUVOIS en 2012. 19 Note d’exécution budgétaire de la mission Provisions pour l’année 2012, mai 2013 ; citant le Rapport sur les résultats et la gestion budgétaire de l’Etat pour l’exercice 2010. 20 Note d’exécution budgétaire de la mission Provisions pour l’année 2010, mai 2011. 21 La note d’analyse de l’exécution budgétaire de la mission Action extérieure de l’État ajoute que « de par la spécificité des crédits de titre 2, ces derniers ne devraient pas pouvoir être engagés au travers d’une procédure d’exception échappant au contrôle parlementaire. Il aurait fallu calibrer convenablement la LFR ou prendre un décret d’avance pour effectuer cette opération ».
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 17 -->
 
 ###### L’imprévisibilité de l’aléa de gestion du titre 2 du programme 105
 
@@ -327,7 +311,6 @@ Par décret n°2018-1241 du 26 décembre 2018, 100 M€ ont été annulés, en A
 [^22]: 22 Jusqu’en 2017, le MEAE a transmis des données sur le titre 2 déconnectées de la nomenclature par programme, considérées donc uniquement au niveau global ministériel. 23 Les contributions internationales de la France 2007-2014, communication à la commission des finances de l’Assemblée nationale, octobre 2015. 24 Au taux de 0,4%.
 
 <!-- p. 18 -->
-<!-- entete-page: COUR DES COMPTES 18 -->
 
 L’imprévisibilité de cette dépense, connue, chiffrée et éventuelle selon les termes de la Direction du budget, ne semble donc pas établie. Depuis 2017 les ministères économiques et financiers savent qu’ils sont susceptibles de devoir y faire face, ce qui était d’ailleurs l’hypothèse la plus probable. Rien ne s’oppose à ce que ces crédits aient abondé directement le programme 336 en LFI, comme l’avait noté la Cour l’an dernier. A défaut, ils n’auraient pas été consommés. Lors de la contradiction, la Direction du budget a fait valoir qu’il lui paraissait peu opportun de prévoir en LFI, « dans une perspective provisionnelle », des crédits liés aux rétrocessions au profit du MES et que les marges de manœuvre existant au sein de la mission Engagements financiers de l’État, ne permettait pas d’y faire face en 2018.
 
@@ -340,7 +323,6 @@ Aucune dotation n’ayant été inscrite en LFI pour 2019 pour cette dépense, b
 L’étude de l’évolution de la dépense de la mission Crédits non répartis se heurte aux limites de sa spécificité. En effet elle ne s’inscrit pas dans une stratégie de performance, et regroupe des crédits indicatifs qui n’ont pas tous vocation à être entièrement consommés.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 19 -->
 
 Le programme 551 est rarement budgété, et la nature de ce programme appelle à une consommation totale des crédits alloués.
 
@@ -383,7 +365,6 @@ Source Cour des comptes
 En revanche, l’étude des notes d’analyse de l’exécution budgétaire de la mission Crédits non répartis permet d’évaluer, sur le temps long, la 0part des crédits du programme allouée à des dépenses jugées critiquables par la Cour.
 
 <!-- p. 20 -->
-<!-- entete-page: COUR DES COMPTES 20 -->
 
 <!-- tableau id=p020-t145 pages=20 -->
 |  |
@@ -417,7 +398,6 @@ A titre d’illustration, entre 2011 et 2017, la DDAI n’a été utilisée qu�
 [^25]: 25 En 2014, 5 M€ en AE et CP ont été annulés et ouverts par décret au profit du programme 209 « Solidarité à l’égard des pays en développement » pour financer un plan de réponse humanitaire aux crises syrienne et irakienne.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 21 -->
 
 La Cour a déjà souligné supra la pertinence de la nouvelle programmation initiale de la DDAI pour l’année 2018, qui répond à la recommandation exprimée au sein du rapport sur le budget de l’État en 2017. Le retour d’une budgétisation du programme conforme à son objet initial doit toutefois s’accompagner d’une plus grande rigueur dans son exécution. Ainsi les crédits accordés à la dotation doivent-ils être réservés aux véritables aléas de gestion, et non servir à compenser sous-budgétisations et erreurs de programmation ou de gestion.
 
@@ -440,7 +420,6 @@ Le projet de loi de finance pour l’année 2019 avait budgété pour le program
 -le barème de monétisation des jours épargnés sur un compte-épargne temps, ainsi qu’un abaissement du seuil permettant la monétisation de 20 à 15 jours ;
 
 <!-- p. 22 -->
-<!-- entete-page: COUR DES COMPTES 22 -->
 
 -l’indemnité kilométrique versée aux agents à hauteur de 17%, soit l’inflation observée depuis 2006 ; - le plafond des barèmes des frais de nuitées, qui passe de 60 à 70 euros (90 euros dans les grandes villes, 110 à Paris, et 120 pour les personnes à mobilité réduite), soit 21 M€ pour la FPE.
 
@@ -459,7 +438,6 @@ La dotation pour dépenses accidentelles et imprévisibles dispose en LFI 2019, 
 [^26]: 26 D’après les données de la direction du budget, il s’élèvera à 200€, et concernera les 2% d’agents de la fonction publique d’État utilisant leur vélo pour aller au travail ; 2,25 x 0,02 x200 = 9.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 23 -->
 
 #### 1.4.2 La mission Crédits non répartis au sein de la loi de programmation des finances publiques pour les années 2018 à 2022
 
@@ -487,12 +465,10 @@ Si ces crédits ont vocation à être répartis avant la phase d’exécution, i
 [^27]: 27 Il faut remonter à la programmation 2009-2012 pour retrouver la constitution d’une telle réserve. 28 Par exemple le financement du Service National Universel (SNU).
 
 <!-- p. 24 -->
-<!-- entete-page: COUR DES COMPTES 24 -->
 
 La Cour sera particulièrement attentive au niveau des crédits du programme 552 voté en LFI.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 25 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 

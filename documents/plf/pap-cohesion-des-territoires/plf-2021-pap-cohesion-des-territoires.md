@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -200,7 +199,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## COHÉSION DES TERRITOIRES
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cohésion des territoires Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -235,7 +233,6 @@ Par ailleurs, l’accent reste mis sur la sécurisation des rapports locatifs av
 Dans le contexte de crise sanitaire, le Gouvernement renforcera son action pour répondre aux besoins de chacun en facilitant l’accès à un logement adapté à sa situation et à son parcours de vie. Le plan de relance sera mobilisé à cet effet.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Cohésion des territoires Mission 11 -->
 
 Les dispositifs d’aménagement et notamment les projets partenariaux d’aménagement (PPA) permettant d’accompagner les projets urbains structurants, seront ainsi confortés en 2021.
 
@@ -266,7 +263,6 @@ Ces programmes partenariaux portent sur le soutien au développement des villes 
 La mission porte également le programme 162, programme des interventions territoriales de l’État (PITE) qui permet aux acteurs locaux de bénéficier d’une enveloppe budgétaire unique en provenance de multiples programmes afin de financer des actions, de nature interministérielle, nécessitant rapidité et souplesse dans la gestion budgétaire. Le programme met à la disposition des acteurs locaux de l’État une enveloppe budgétaire unique « fongibilisée » dédiée à la réalisation de différents projets, dont une nouvelle action à compter de 2021 : l’action 12 « service d’incendie et de secours à Wallis et Futuna ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cohésion des territoires Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### Politique de la ville
 
@@ -297,7 +293,6 @@ Le Plan de relance économique fait une place importante au logement, en soutena
 - engager une rénovation massive des bâtiments sur tout le territoire. En effet, ce secteur représente 45 % des consommations énergétiques nationales. Des moyens importants seront ainsi mobilisés en faveur de la rénovation énergétique des bâtiments privés (avec l’appui de l’Anah) mais aussi des bâtiments publics, des logements sociaux et des bâtiments tertiaires des PME et TPE.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Cohésion des territoires Mission 13 -->
 
 - relancer la construction en aidant les collectivités à faire émerger des projets vertueux. Il s’agit d’une part de soutenir la construction de logements en utilisant de manière optimale les surfaces disponibles. D’autre part, l’accent sera mis sur la réhabilitation des friches urbaines et industrielles dans le cadre de projets d’aménagement urbain de revitalisation des centres-villes et de relocalisation des activités.
 
@@ -333,7 +328,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Cohésion des territoires Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIF 2 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues et pour les demandeurs aux ressources les plus faibles (P135)
 
@@ -383,7 +377,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Cohésion des territoires Mission 15 -->
 
 ### OBJECTIF 5 : Soutenir la compétitivité et l'attractivité des territoires (P112)
 
@@ -398,7 +391,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -436,7 +428,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -453,7 +444,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -498,7 +488,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 19 -->
 
 <!-- tableau id=p019-t306 pages=19-20 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -542,10 +531,8 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 21 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -584,7 +571,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p022-t168 pages=22 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -631,7 +617,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -660,7 +645,6 @@ Le second pilier de cette politique publique repose sur l’amélioration de la 
 En 2021, les SIAO bénéficieront du financement de 150 ETP supplémentaires, notamment pour développer les missions de coordination des acteurs de la veille sociale et d’accès au logement. Ce besoin a été étayé dans une étude réalisée par l’ANSA en 2019 sur la mise en place d’un SIAO unique par département issu de la loi ALUR. Des partenariats devront être noués avec les acteurs du logement permettant un accès plus rapide au logement.  La gouvernance des SIAO pourra aussi être adaptée en fonction de l’activité du SIAO ; certains territoires seront ainsi amenés à mutualiser certaines missions des SIAO au niveau interdépartemental.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION STRATÉGIQUE Programme n° 177 vulnérables 25 -->
 
 L’outil informatique SI SIAO va faire l’objet d’une refonte d’ici la fin de l’année 2020 permettant, dans un objectif d’amélioration de la gestion des demandes d’hébergement et de logement, la mise en œuvre d’une base unique de gestion de données pour les volets insertion et urgence comprenant le 115. De plus, des extractions de données sous forme de tableaux de bord seront possibles une fois la base de données refondue, constituant une véritable avancée pour piloter la politique publique.  Par ailleurs, des travaux sont prévus en 2021 pour interfacer le SI SIAO vers les applicatifs du secteur du logement social (système national d’enregistrement (SNE) et Système Priorité Logement (SYPLO) afin de faciliter les orientations vers le logement. Ces travaux permettront de faciliter la réorientation vers des dispositifs mieux adaptés à leurs besoins comme c’est déjà le cas pour les demandeurs d’asile et les réfugiés qui sont actuellement dans le parc d’hébergement généraliste. En effet, depuis l’instruction du 4 juillet 2019 prise en application de la loi Asile, une information est transmise mensuellement à l’Office français de l’immigration et de l’intégration (OFII) concernant la prise en charge des demandeurs d’asile et des bénéficiaires d’une protection internationale via le SI SIAO, afin de pouvoir les réorienter dans les structures qui leur sont destinées le plus rapidement possible.
 
@@ -677,7 +661,6 @@ Des travaux seront menés au niveau national en 2021 sur la base des données tr
 Dans la continuité du plan de réduction des nuitées hôtelières engagé en 2018, il est prévu en 2021 de fixer des objectifs de réduction du recours aux nuitées hôtelières en substituant à des places d’hôtel des places d’hébergement d’urgence ou des places en intermédiation locative ou de pensions de famille.  Le recours à des marchés publics pour la gestion hôtelière des nuitées hôtelières est fortement encouragé ainsi que la mutualisation de ce marché public avec le secteur de l’asile.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 En 2021, la montée en charge de la contractualisation pluriannuelle entre l’État et les gestionnaires de CHRS se poursuivra. Une enveloppe de 2 M€ de crédits d’aide à la contractualisation doit permettre d’accompagner les gestionnaires de structures dans cette voie.  La démarche de contractualisation est aussi un levier pour faire évoluer l’offre d’hébergement et en transformer une partie en solutions de logements. En effet, la loi Elan a facilité la transformation de places d’hébergement d’urgence subventionnées en places de CHRS, sous condition de signature d’un contrat pluriannuel d’objectif et de moyens (CPOM). Selon l’enquête réalisée en 2019, 4 504 places d’hébergement d’urgence passeront sous statut autorisé d’ici 2022. Une actualisation de ces chiffres sera effectuée en 2021. Des éléments de cadrage ont été élaborés et seront transmis d’ici la fin de l’année 2020 aux territoires, précisant les prérequis techniques et réglementaires pour réaliser des opérations de transformation de places autorisées de CHRS en pensions de famille ou pour mettre en place un accompagnement hors les murs.
 
@@ -704,7 +687,6 @@ Le pilotage du programme ainsi que l’animation interministérielle et partenar
 ### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -752,7 +734,6 @@ Source des données  : les données synthétisées pour la production de l’in
 Une évolution positive par rapport à 2019 est attendue compte tenu des places d’hébergement pérennisées ainsi que des places d’intermédiation locative (IML) et de pensions de famille créées dans le cadre du plan logement d’abord qui devraient permettre une amélioration des taux de réponse à condition que le nombre de demandes n’augmente pas dans une proportion plus grande.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La prévision 2020 a été calculée à partir d’un taux d’évolution appliqué sur le réalisé 2019. Le taux d’évolution est calculé à partir de l’évolution attendue des parcs d’hébergement et de logement adapté. Ainsi, les pérennisations de places hivernales ont augmenté le parc total de 3,8 % par rapport à 2019, une augmentation similaire concernant l’indicateur est attendue pour 2020. De même, en ce qui concerne le logement adapté, les créations de places réalisées dans le cadre du plan logement d’abord en 2020 devraient augmenter le parc de 4,6 % par rapport à 2019.
 
@@ -798,7 +779,6 @@ La prévision de la part des personnes sortant de CHRS et accédant à un logeme
 Du fait de la crise sanitaire liée au COVID, les attributions de logement social en faveur des personnes hébergées ont diminué de 26 %, notamment du fait du confinement qui a conduit à annuler de nombreuses commissions d’attributions et qui interdisait également la réalisation de l’état des lieux. Par ailleurs, la crise sanitaire a également ralenti les travaux, et a donc retardé la livraison des logements sociaux en cours de construction. Ces éléments permettent d’anticiper une forte baisse des sorties de CHRS vers un logement ordinaire au cours de l’année 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 29 -->
 
 A mesure que les effets de la crise sanitaire s’estomperont, l’insertion dans le logement devrait évoluer et s’accélérer notamment par le développement des dispositifs de logement adapté (pensions de famille et intermédiation locative) pour lesquels 50 000 créations de places sont programmées dans le cadre du plan « logement d’abord », de 2018 à 2022. Dans le même temps, la production de logements sociaux et très sociaux dans le parc public permettra également de favoriser un accès direct au logement pour les personnes en difficulté. Enfin, 11 plateformes territoriales d’accompagnement ont été instaurées dans les territoires de mise en œuvre accélérée du plan logement d’abord et 6 autres sont en cours d’élaboration. Ces plateformes permettent une optimisation et une meilleure coordination des divers dispositifs d’accompagnement présents sur leur territoire. Elles ont également permis d’élaborer des outils partagés d’évaluation des besoins en accompagnement.
 
@@ -839,7 +819,6 @@ La stratégie du logement d’abord mise en œuvre à partir de 2018 a pour obje
 Pour 2020, une partie des crédits de pérennisation sera affectée à des créations de places d’IML, ce qui devrait permettre de relever l’indicateur à une valeur de 162. La prévision 2020 est actualisée à hauteur des données constatées en 2019, en se basant sur l’évolution attendue du parc d’hébergement et de logement adapté pour 2020.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -887,7 +866,6 @@ Source des données  : à partir de 2019, les données seront issues d’une en
 Les prévisions pour 2020 du PAP 2019 sont révisées dans le présent PAP légèrement à la baisse pour tenir compte de l’impact lié à la crise Covid-19 sur la montée en charge de la généralisation de la contractualisation pluriannuelle (CPOM) à l’ensemble des opérateurs. Toutefois, la cible 2020 est en forte augmentation par rapport à la réalisation 2019 compte tenu de la publication de l’arrêté du 25 octobre 2019 fixant le contenu du cahier des charges du contrat pluriannuel d’objectifs et de moyens prévu à l’article L. 313-11-2 du code de l’action sociale et des familles pour les établissements mentionnés à l’article L. 345-1 du même code. Par ailleurs, du fait du contexte particulier lié à la crise Covid-19, les prévisions actualisées des cibles en 2020 sont reconduites en 2021. Il est également précisé que 100 % des CHRS et 100 % des crédits dédiés à ces structures devront être couverts par un CPOM d’ici le 1er janvier 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -916,7 +894,6 @@ Les prévisions pour 2020 du PAP 2019 sont révisées dans le présent PAP lég�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -956,7 +933,6 @@ Les prévisions pour 2020 du PAP 2019 sont révisées dans le présent PAP lég�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 33 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1000,10 +976,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1021,7 +995,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1056,7 +1029,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1088,7 +1060,6 @@ Les crédits du programme permettent principalement de financer, en partenariat 
 La loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a réformé la tarification du fonctionnement des aires d’accueil des gens du voyage, jusqu’alors forfaitaire. Le décret n°2014-1742 du 30 décembre 2014 et l’arrêté interministériel du 30 décembre 2014 portant application des articles R. 851-2, R.851-5, R.851-6 ont ainsi permis qu’à compter du 1er janvier 2015, le financement des aires tienne compte de leur occupation effective avec l’introduction d’une part variable. La valorisation de l’occupation effective des places des aires d’accueil a été renforcée en 2018 et s’est poursuivie en 2019 en application de l’arrêté du 9 mars 2018 modifiant le montant mensuel de l’aide forfaitaire prévue à l’article L. 851-1 du code de la sécurité sociale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p038-t162 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1122,7 +1093,6 @@ Les allocations et aides sociales relevant de cette sous-action sont destinées 
 L’enveloppe prévue pour couvrir le montant des allocations et prestations d’aides sociales s’élève à 34  M€ soit une hausse de 6,3 % par rapport à la LFI 2020. Cette progression vise à éviter la reconstitution de nouvelles dettes structurelles (rebasage au niveau des besoins constatés).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 39 -->
 
 ### Les actions de prévention et d’accès aux droits : 18,4 M€ (AE=CP)
 
@@ -1160,7 +1130,6 @@ Les dispositifs du secteur dit « Accueil, Hébergement, Insertion » (AHI) so
 - offrir un parc d’hébergement pour les personnes sans domicile. Ce parc comprend des places d’hébergement d’urgence, qui se caractérisent par un accès immédiat, des places de stabilisation ainsi que des places de réinsertion sociale pour lesquelles la prise en charge est véritablement axée sur l’élaboration et la mise en œuvre d’un projet d’insertion vers le logement autonome ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - maintenir le conventionnement au titre de « l’allocation de logement temporaire 1 » (ALT1) permettant de financer des logements ou des chambres dans un parc diversifié (CHU, résidences sociales, parc social, etc.) pour les personnes sans domicile ;
 
@@ -1191,7 +1160,6 @@ Le pilotage de cette politique s’appuie sur l’approfondissement des outils d
 Le renforcement du pilotage de l’État suppose également d’avoir une connaissance objectivée des activités, de la qualité et des coûts de prestations proposées aux personnes. Le référentiel national des prestations et l’étude nationale des coûts (ENC) constituent un socle de référence pour définir au plus près des bénéficiaires les prestations qui sont servies par les associations et déterminer leur coût réel : le renseignement de l’étude nationale des coûts a été rendu obligatoire en 2018.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 41 -->
 
 La fixation de « tarifs plafonds »   pour les centres d’hébergement et de réinsertion sociale (CHRS) établis à partir des groupes homogènes d’activité et de missions (GHAM) identifiés dans l’ENC a pris effet pour la campagne tarifaire 2018 des CHRS. La convergence s’effectuera progressivement jusqu’en 2022 ; une pause dans cette convergence a toutefois été décidée pour l’année 2020, afin de prendre en compte les difficultés économiques liées à la crise Covid-19. La généralisation de la contractualisation pluriannuelle avec les établissements tarifés au travers des contrats pluriannuels d’objectifs et de moyens (CPOM) rendus obligatoires dans le cadre de l’article 125 de loi «  évolution du logement et aménagement numérique » (ELAN) doit contribuer également à rationaliser l’offre et à maîtriser les dépenses tout en favorisant la transformation de l’offre et son adaptation aux besoins au plan local.
 
@@ -1230,7 +1198,6 @@ Les crédits sont consacrés aux missions remplies par différentes structures, 
 L’enveloppe attribuée à la veille sociale en 2021 est en hausse de 12,2 % par rapport à la LFI 2020. Cette progression permettra de faire face à l’augmentation des flux et à la prise en charge et l’orientation de publics spécifiques (femmes avec enfants et personnes à droits administratifs incomplets). Le renfort des accueils de jour sur le territoire engagé en 2020 sera poursuivi en 2021 grâce à une nouvelle enveloppe complémentaire de crédits.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Conformément aux orientations de la stratégie du logement d’abord, cette enveloppe permet également de renforcer les moyens des SIAO pour favoriser l’entrée des personnes dans un parcours d’insertion et la sortie des dispositifs AHI vers le droit commun. Ces crédits permettent aussi de conforter le SIAO comme outil de coordination des acteurs de la veille sociale et d’observation sur les territoires. Un renforcement significatif des moyens est prévu en 2021 avec le financement de 150 ETP supplémentaires.
 
@@ -1269,7 +1236,6 @@ Les CHRS constituent des établissements sociaux autorisés au sens de l’artic
 - l’adaptation à la vie active et l’insertion sociale et professionnelle.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 43 -->
 
 Le public accueilli en CHRS est diversifié : il s’agit de personnes ou familles en grandes difficultés (économiques, familiales, de santé ou d’insertion) qui ne trouvent pas de réponses satisfaisantes dans les dispositifs sociaux et publics habituels.
 
@@ -1300,7 +1266,6 @@ Structures de taille réduite comportant une vingtaine de logements, combinant l
 On comptait, au 31 décembre 2019, 19 029 places contre 17 792 places fin 2018 (et 16 486 places fin 2017), soit une hausse de 7 % entre 2019 et 2018. Par ailleurs, les objectifs de création de places pour 2020 s’élèvent à 2 000.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits 2021 sont en hausse de près de 22,7 % par rapport à ceux prévus en LFI 2020 (+ 28,5 M€). Cette progression tient compte de la revalorisation du forfait quotidien par place à 18 € et, conformément aux orientations du plan Logement d’abord, de la création de 2 000 nouvelles places d’ici fin 2021 et la pérennisation en année pleine de celles créées en 2020.
 
@@ -1329,7 +1294,6 @@ Les crédits 2021 sont en augmentation de 1,7 % par rapport à la LFI 2020 et p
 Au 31 décembre 2019, parmi les places d’hébergement en hôtel ou en centres hors CHRS, 18 311 places d’hébergement bénéficiaient d’un co-financement ALT1. Par ailleurs, 21 242 places d’hébergement sont financées exclusivement par ALT1.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 45 -->
 
 ### Autres actions : 17 M€
 
@@ -1367,7 +1331,6 @@ Par ailleurs, elle participe aux travaux et réflexions du conseil national de l
 Enfin, le secteur associatif est un acteur essentiel des politiques de lutte contre l’exclusion. Qu’elles interviennent en tant que gestionnaires d’établissements ou services sociaux ou médico-sociaux (au sens de la loi n°  2002-2 du 2 janvier 2002 rénovant l’action sociale et médico-sociale) ou par leurs actions de solidarité, les associations représentent un moyen d’intervention irremplaçable au contact des populations en difficulté.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p046-t150 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1420,7 +1383,6 @@ Onze régions, pourvues de fédérations locales, bénéficient de ces crédits.
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide à l'accès au logement Programme n° 109 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1455,7 +1417,6 @@ Cette réforme structurelle permettra, dans un contexte de crise sanitaire et é
 ### Enfin, en 2021, sera mis en place un barème encadrant le partage des aides personnelles au logement en cas de résidence alternée des enfants. En effet, depuis la recodification de l’ensemble des APL dans le Code de la
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Aide à l'accès au logement Programme n° 109 49 -->
 
 Construction et de l’Habitation en juillet 2019, les APL constituent la deuxième prestation sociale à être partagée entre les parents en cas de résidence alternée de l’enfant, après les allocations familiales. Elle nécessite pour être pleinement opérationnelle un décret précisant les modalités de partage.
 
@@ -1482,7 +1443,6 @@ L’enjeu est donc de maintenir ces bons résultats tout en développant le reco
 L’État apporte également son soutien au fonctionnement des associations qui, principalement au niveau local, accompagnent les ménages dans leurs démarches relatives au logement. Il contribue ainsi, via le programme 109, au financement des agences départementales d’information sur le logement (ADIL) et de l’Agence nationale pour l’information sur le logement (ANIL). La mission essentielle des ADIL et de l’ANIL consiste à informer le public sur toute question touchant au logement et à l’habitat. Le réseau compte 79 ADIL qui couvrent 82 départements. Parallèlement à leur activité de conseil au public, les ADIL organisent directement ou participent à des opérations de communication sur l'actualité du logement et les différents domaines relevant de leur compétence, en direction des particuliers, des professionnels ou des relais d'information, tels les travailleurs sociaux ou les associations.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide à l'accès au logement Programme n° 109 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Enfin, l’État participe à la mise en place de dispositifs publics de garantie des risques locatifs afin de faciliter l’accès au logement aux personnes dont le taux d’effort pour le paiement du loyer est supérieur aux critères retenus par les bailleurs privés. Ces dispositifs permettent ainsi à ces personnes d’accéder au logement privé qui, sans eux, leur serait refusé.
 
@@ -1505,7 +1465,6 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 ### INDICATEUR 1.1 Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide à l'accès au logement Programme n° 109 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1561,7 +1520,6 @@ les allocataires hospitalisés ou incarcérés ;
 les foyers logement, Crous, maisons de retraite et centres de long séjour qui présentent des caractéristiques particulières.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide à l'accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 L‘indicateur ci-dessus permet non seulement de refléter les effets des actualisations des différents facteurs pris en compte dans le calcul des aides personnelles au logement, mais aussi de refléter les évolutions conjuguées des loyers et des ressources des allocataires. Les aides personnelles au logement ont pour finalité de diminuer les dépenses de logement (loyers + charges locatives ou mensualités d’emprunt) des ménages disposant de revenus modestes. Il importe donc, au travers de cet indicateur, de pouvoir mesurer leur impact en calculant le taux d’effort consenti par les ménages, après versement des aides. Un taux d’effort peu élevé et stable dans le temps (voire en diminution) traduit une efficacité pérenne des aides personnelles.
 
@@ -1584,7 +1542,6 @@ Les valeurs définies pour 2021 et la cible prennent en compte, outre les mesure
 En complément de leur action de solvabilisation des ménages, les aides personnelles au logement sont un levier d’action sur l’entretien et l’amélioration de la qualité du parc de logements. Ainsi un dispositif de conservation des aides est mis en place (progressivement depuis 2015) en cas de constatation de la non-décence d’un logement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1613,7 +1570,6 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1652,7 +1608,6 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 55 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1689,7 +1644,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1702,7 +1656,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1720,7 +1673,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1747,7 +1699,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1785,7 +1736,6 @@ L’aide personnalisée au logement (APL), créée par la loi n° 77-1 du 3 janv
 - dans le secteur locatif : logements ou logements-foyers conventionnés, financés par des prêts locatifs à usage social (PLUS), des prêts locatifs aidés d'intégration (PLAI), des prêts locatifs sociaux (PLS), des prêts d'accession à la propriété (PAP) ou des prêts conventionnés (PC) locatifs, les logements conventionnés à l'occasion de l'attribution de subventions à l'amélioration (prime à l'amélioration des logements à usage locatif et à occupation sociale (PALULOS) ou subventions de l'Agence nationale de l'habitat) ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d'habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La loi de finances pour 2018 a acté la mise en extinction des APL accession. Ainsi, les prêts signés après le 1er janvier 2018 ne sont plus éligibles. Une dérogation a néanmoins été prévue jusqu’au 1er janvier 2020 pour l’aide personnalisée au logement, dans le cas de l’achat d’un logement dans l’ancien, en zone 3. La loi de finances pour 2019 a ouvert une seconde dérogation, couvrant la même période, pour les projets d’accession en outre-mer ayant par ailleurs bénéficié d’un soutien de l’État.
 
@@ -1829,7 +1779,6 @@ Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 61 -->
 
 <!-- tableau id=p061-t150 pages=61 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1884,7 +1833,6 @@ Conformément à l’article L. 813-1 du code de la construction et de l’habit
 - du rendement de l’économie budgétaire généré par la réduction de loyer solidarité à hauteur de 1,3 Md€ garantie jusqu’en 2022 par la clause de revoyure conclue avec le mouvement HLM et le premier ministre en mai 2019.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p062-t147 pages=62 -->
 - **Titre** : Les modalités d’équilibre du FNAL pour 2021 sont détaillées dans le tableau ci-après :
@@ -1924,7 +1872,6 @@ Le rôle des associations, au côté de celui joué par les pouvoirs publics, es
 Les missions confiées conjointement depuis 1975 par les pouvoirs publics (État et conseils départementaux) à l’agence nationale pour l’information sur le logement (ANIL), et aux 79 associations d’information sur le logement (ADIL) implantées localement sur le territoire, sont elles aussi fondamentales pour favoriser l’accès au droit au logement des personnes et des familles les plus modestes. Il est en outre à signaler que le décret n° 2016-1713 du 12 décembre 2016, pris pour l’application de la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République, précise désormais les conditions dans lesquelles peuvent être créées des associations interdépartementales, métropolitaines ou départementales-métropolitaines, notamment à partir d’une association départementale d’information sur le logement préexistante. Depuis 2017, cinq associations interdépartementales ont ainsi été créées par extension d’une ADIL préexistante, ce qui permet d’assurer un élargissement de la couverture territoriale du réseau. Une ADIL départementale a également été créée en 2019.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 63 -->
 
 L’activité principale du réseau ANIL/ADIL consiste à fournir des informations dans le domaine du logement et de l’habitat : droits et devoirs du locataire, conditions d’accès aux aides personnelles au logement, possibilités d’accession sociale à la propriété, conditions et procédures pour le bénéfice du prêt à taux zéro (PTZ), rénovation énergétique et travaux de rénovation etc. L’information délivrée est neutre, objective, personnalisée et gratuite. Le caractère d’intérêt général de l’activité d’information de l’ANIL et des ADIL relève des articles L.366-1 et R.366-5 et suivants du code de la construction et de l’habitation, qui confèrent à ces organismes une assise juridique (clauses types des statuts précisant les conditions de neutralité exigées pour leur mission, procédure d’agrément ministériel).
 
@@ -1964,7 +1911,6 @@ La subvention que perçoit chaque ADIL comprend une somme forfaitaire et une par
 La garantie des risques locatifs (GRL) est destinée à faciliter l’accès à un logement au plus grand nombre de locataires. Elle est basée sur la souscription facultative par les bailleurs d’un contrat d’assurance garantissant le risque d’impayés de loyers et les dégradations locatives auprès de l’un des assureurs adhérant au dispositif. Instaurée en 2006 par une convention signée par l’État et l’Union des entreprises et des salariés pour le logement (UESL, devenu
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Action Logement), la GRL constitue l’une des catégories d’emplois d’Action Logement, prévue au g) de l’article L. 313-3 du code de la construction et de l’habitation.
 
@@ -2003,7 +1949,6 @@ Les dépenses associées à la GRL devraient continuer à diminuer à décroîtr
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2036,7 +1981,6 @@ La réponse à cet enjeu passe notamment par la production de logements locatifs
 Le Fonds national des aides à la pierre (FNAP) restera fortement mobilisé en 2021 pour contribuer à l’atteinte d’objectifs ambitieux de production de logements sociaux. Sur la base d'un diagnostic partagé entre les acteurs du logement social, ces aides ciblent prioritairement les territoires les plus tendus, tout en préservant des aides dans les zones détendues pour des publics ou des opérations spécifiques qui doivent être soutenus par la solidarité nationale. Elles concernent principalement le financement des logements sociaux à destination des ménages les plus modestes (PLAI). Ce fléchage se combine avec le renforcement de la mixité sociale conformément aux objectifs de la loi relative à l'égalité et à la citoyenneté, en favorisant la mixité à l’échelle intercommunale. En effet, la loi prévoit que 25  % au moins des attributions de logements sociaux hors des quartiers prioritaires de la politique de la ville bénéficient au quart des ménages les plus pauvres, rendant ainsi nécessaire la constitution d'un parc très social hors de ces quartiers.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat PRÉSENTATION STRATÉGIQUE Programme n° 135 67 -->
 
 Par ailleurs, ce fléchage social permettra d’accompagner la poursuite de la mise en œuvre du plan quinquennal (2018-2022) pour le logement d'abord et la lutte contre le sans-abrisme, dont l’un des axes est de permettre un accès plus large à des logements abordables pour les publics issus des dispositifs d’hébergement. Pour répondre à cet enjeu, le plan a porté l’objectif national de production de logements très sociaux « PLAI » à 40 000 par an.
 
@@ -2067,7 +2011,6 @@ Par ailleurs, la mise en œuvre du plan d’investissement volontaire conclu ent
 L'accroissement de l'offre nécessite également une diversification de celle-ci, afin notamment de fluidifier les parcours résidentiels. Pour atteindre cet objectif, le Gouvernement souhaite accompagner une augmentation de l'offre de logements intermédiaires, en favorisant notamment le retour des investisseurs institutionnels. Plusieurs fonds se sont déjà constitués afin d'atteindre un objectif de 35 000 logements intermédiaires réalisés par des partenaires institutionnels. Le fonds lancé par l'État et géré par CDC Habitat sous le nom de Société pour le Logement Intermédiaire (SLI) vise la production de 13 000 logements, qui s'ajouteront notamment aux productions propres de la filiale de la CDC et des fonds ouverts aux investisseurs institutionnels et gérés par CDC Habitat, ainsi qu’à la production de la société In’Li au sein du groupe Action Logement. 12 343 logements intermédiaires ont ainsi fait l'objet d'un agrément en 2019 et cette action sera prolongée.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 En complément, et dans le cadre de la mise en œuvre du plan de relance, les maires seront incités, à travers notamment une aide budgétaire aux collectivités pour la construction durable, à concentrer l'effort de construction dans les zones déjà urbanisées, avec un bon niveau de densité.
 
@@ -2096,7 +2039,6 @@ Le plan national de mobilisation en faveur des copropriétés dégradées intitu
 Enfin, le plan de relance permettra d’amplifier les efforts de l’État dans le domaine de la réhabilitation et la rénovation des logements en centre-ville et des copropriétés dégradées. Outre les plans « Initiative Copropriétés » et « Action Cœur de ville » déjà cités, l’accent sera mis sur le plan « Petites Villes de demain », axé sur la revitalisation des centres-bourgs.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat PRÉSENTATION STRATÉGIQUE Programme n° 135 69 -->
 
 ### 3/ Soutenir la transition environnementale et numérique des bâtiments
 
@@ -2125,7 +2067,6 @@ Pour répondre à ces enjeux, les moyens humains de l’Anah seront renforcés e
 Enfin, le Gouvernement poursuit son soutien à l’innovation dans la construction pour accompagner la filière dans la transition environnementale et numérique, notamment grâce à la généralisation de la construction BIM (Building Information Model) à l’horizon de la fin du quinquennat. Cette généralisation du BIM contribuera au développement de bâtiments connectés et communicants, ainsi qu’à la dématérialisation des procédures.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### 4/ Assurer un développement équilibré des territoires en mobilisant les outils des politiques d'urbanisme et d'aménagement
 
@@ -2156,7 +2097,6 @@ Un accent particulier sera mis sur la dématérialisation des procédures d’ur
 Il est enfin à noter que dans le cadre du plan de relance, un fonds sera créé pour financer les opérations de recyclage des friches urbaines et industrielles dans le cadre de projets d’aménagement urbain, de revitalisation des centres-villes et de relocalisation des activités.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat PRÉSENTATION STRATÉGIQUE Programme n° 135 71 -->
 
 ### 5/ Soutenir la construction, l’amélioration de l’habitat et la lutte contre l’artificialisation, par des dispositifs fiscaux adaptés
 
@@ -2191,7 +2131,6 @@ Outre l’Anah et le FNAP évoqués précédemment, deux autres opérateurs publ
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### OBJECTIF 2 Promouvoir la mixité sociale au sein des agglomérations au travers de la mixité de l'offre
 
@@ -2212,7 +2151,6 @@ INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locati
 ### INDICATEUR 5.2 Développement des pôles urbains d'intérêt national
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 73 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2250,7 +2188,6 @@ Enfin, les résultats positifs obtenus par l’accroissement de l’offre de log
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -2313,7 +2250,6 @@ Les zones A et B1 auxquelles l’indicateur fait référence correspondent aux z
 À noter que la mise à jour du zonage peut influer sur l’amélioration, ou la dégradation, des indicateurs de financement du logement social.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 75 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2364,7 +2300,6 @@ Cette baisse s’inscrit dans un contexte :
 En conséquence, il y a un accroissement net de la tension sur le logement social qui se traduit dans la pratique par un allongement des délais d'attente des demandeurs en particulier DALO pour obtenir un logement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La poursuite de la mobilisation des contingents réservés de l’État et des autres réservataires en faveur des publics reconnus DALO, la mise en œuvre de la réforme des attributions prévue dans le cadre de la loi Égalité et Citoyenneté ainsi que la généralisation de la cotation de la demande et de la gestion en flux prévues par la loi ELAN devraient permettre d’augmenter le nombre de relogements et donc le nombre de personnes n’étant plus à reloger ce qui devrait au moins d’améliorer la réalisation de l’objectif en 2021.
 
@@ -2421,7 +2356,6 @@ La loi Égalité Citoyenneté, modifiée par la loi ELAN, impose un objectif min
 Compte tenu des résultats observés en 2018 et 2019, la valeur cible de 25 % ne pourra être atteinte qu'à moyen terme, et il convient de se fixer des objectifs progressifs.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 77 -->
 
 ### OBJECTIF
 
@@ -2451,7 +2385,6 @@ Enfin, la loi relative à l’égalité et à la citoyenneté du 27 janvier 2017
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -2482,7 +2415,6 @@ La loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renou
 La prévention et le redressement des copropriétés dégradées constituent également un enjeu majeur de la politique d’amélioration du parc privé et une préoccupation croissante des politiques de l’habitat qui suppose d’agir sur la gouvernance et la santé financière de ces ensembles. C’est notamment l’un des objectifs poursuivis par la loi ELAN. Elle suppose également d’accompagner et d’aider les copropriétaires dans la réalisation des travaux nécessaires pour remédier aux dysfonctionnements et dégradations de leurs immeubles.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 79 -->
 
 En diminuant le coût des travaux restant à la charge des propriétaires, les aides accordées par l’Agence nationale de l'habitat (Anah) aux propriétaires occupants, aux bailleurs et aux syndicats de copropriétaires jouent un rôle déterminant dans la décision de réaliser les travaux. Les aides apportées par l’Agence sont prioritairement ciblées vers les trois axes d’interventions stratégiques précités. L’articulation de ces interventions avec celles des collectivités territoriales est également fondamentale, compte tenu de l’importance de la synergie des actions conduites et des moyens financiers qu’elles apportent en complément de ceux de l’Anah, ainsi que du rôle joué par leurs services sociaux et/ou de santé.
 
@@ -2525,7 +2457,6 @@ Sous-indicateur « Gain énergétique moyen pour les logements financés par le 
 Source des données : les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. Classeur statistique sous Infocentre.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Mode de calcul : cet indicateur représente la moyenne du gain énergétique des dossiers financés. Le gain énergétique moyen est calculé sur l’ensemble des bénéficiaires de la prime Habiter Mieux
 
@@ -2560,7 +2491,6 @@ La hausse tendancielle de la consommation d'énergie est en effet principalement
 La réglementation thermique applicable lors de la construction ou lors de travaux sur les bâtiments existants constitue par conséquent l’un des moyens utilisés pour diminuer cette consommation. La réglementation thermique 2012 (RT 2012), entrée en vigueur au 1er janvier 2013, a pour objectif de limiter les consommations énergétiques des bâtiments neufs, qu’ils soient destinés à l’habitation ou à un autre usage. Elle prévoit que toutes les constructions neuves, dont le permis de construire est déposé après le 1er janvier 2013, doivent présenter une consommation d’énergie primaire (avant transformation et transport) inférieure à 50 kWhep/m²/an en moyenne. Cette exigence est modulée selon plusieurs critères techniques. Afin de poursuivre les efforts, une expérimentation nationale a été lancée en 2016 pour tester en grandeur réelle des niveaux d’ambition nouveaux dans l’objectif de la préparation de la future réglementation environnementale, prévue en 2021. Cette expérimentation vise à accompagner le déploiement de bâtiments à faible empreinte carbone tout au long de leur cycle de vie, depuis la réception jusqu’à la démolition.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 81 -->
 
 Le Gouvernement a également publié en avril 2018 un Plan de Rénovation Énergétique des Bâtiments (PREB).
 
@@ -2605,7 +2535,6 @@ La France vise désormais la réduction globale de la consommation énergétique
 [^1]: [1] Chiffre actualisé au vu des dernières données diffusées au mois d’août 2020 par le Service de la Donnée et des Etudes Statistiques du Commissariat Général au Développement Durable.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La cible initialement fixée pour l’année 2020 concernant la consommation d’énergie globale des logements ne pourra pas être atteinte, les consommations énergétiques renseignées dans le cadre de cet indicateur ayant fait l’objet d’une importante de démarche de fiabilisation en début d’année 2020 par le Service de la Donnée et des Études Statistiques du CGDD, ayant contraint à la reprise de l’ensemble de la série de cet indicateur depuis l’année 2013. Il est par conséquent proposé d’actualiser la prévision 2020 de cet indicateur à 470 TWh.
 
@@ -2637,7 +2566,6 @@ De même, la constitution (ou la reconstitution) de pôles de développement urb
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 83 -->
 
 Précisions méthodologiques
 
@@ -2692,7 +2620,6 @@ D’autre part, même si une nouvelle vague de transferts volontaires pourrait i
 Il est à noter également que la caducité des plans d'occupation des sols (POS) fixée à fin 2019 avait permis d’accélérer le nombre de PLUi élaborés courant 2019 mais que cet effet a été freiné ensuite par la loi Engagement et proximité de décembre 2019 qui a reporté d’une nouvelle année cette caducité.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Enfin, la baisse du taux en 2019 est uniquement due au nouveau mode de comptabilisation des PLUI partiels, lesquels sont désormais exclus du calcul, car appelés à disparaître au profit des PLUi couvrant la totalité du territoire des EPCI.
 
@@ -2744,7 +2671,6 @@ La cible est maintenue à l’atteinte d’un niveau de production supérieur à
 Concernant le second sous-indicateur, la valeur-cible recherchée doit être supérieure à 1 pour s’assurer que l’EPA contribue positivement à l’effort de production de logements soit directement soit en dynamisant le territoire alentour par son projet. La conjoncture d’avant la crise liée à la Covid-19 permettait d’envisager un résultat de 1,2.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 85 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2779,7 +2705,6 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2812,7 +2737,6 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 87 -->
 
 <!-- tableau id=p087-t226 pages=87 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2832,7 +2756,6 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2903,10 +2826,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 93 -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p094-t150 pages=94 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -2933,7 +2854,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 95 -->
 
 <!-- tableau id=p095-t179 pages=95 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -2947,7 +2867,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2978,7 +2897,6 @@ Par ailleurs, dans le cadre de la modernisation des paramètres de la méthode d
 Ces mécanismes de compensation sont décrits dans la partie "Justification par action".
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 97 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2994,7 +2912,6 @@ Ces mécanismes de compensation sont décrits dans la partie "Justification par 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -3019,7 +2936,6 @@ Ces mécanismes de compensation sont décrits dans la partie "Justification par 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 99 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3053,7 +2969,6 @@ Les crédits d’aides à la pierre financent principalement des subventions des
 L’objectif de production de ces logements locatifs sociaux est fondé sur les propositions issues des concertations locales organisées par les préfets dans tous les territoires entre les partenaires de la chaîne de production et les acteurs du logement social. Cet objectif global et décomposé par typologie de produits tient compte des obligations de production triennale découlant de l’article 55 de la loi SRU renforcé par les lois du 18 janvier 2013 et du 27 janvier
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 \2017. Le FNAP déterminera ainsi au cours du dernier trimestre 2020 les modalités de fixation des objectifs de production de logements locatifs sociaux pour 2021 et leur décomposition, selon la catégorie de financement (PLAI, PLUS, PLS).
 
@@ -3090,7 +3005,6 @@ Dans le cadre de la révision des schémas départementaux, l’État continue d
 En complément de ce dispositif, l’État participe également au financement des dépenses de fonctionnement de ces aires permanentes d’accueil (aide au logement temporaire) dont les crédits figurent au sein du programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » de la présente mission.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 101 -->
 
 <!-- tableau id=p101-t150 pages=101 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3122,7 +3036,6 @@ Plus globalement, en structures spécifiques comme en logements ordinaires, les 
 Par ailleurs, les logements très sociaux à bas niveau de quittance (financés par les crédits issus de la majoration des prélèvements SRU), destinés aux ménages aux revenus les plus modestes cumulant des difficultés financières et d’insertion sociales, peuvent bénéficier d’une subvention complémentaire (PLAI adapté) à la subvention de base (PLAI), sous réserve de contreparties sociales (habitat à loyer et charges maîtrisés, gestion locative adaptée). Les sept premiers appels à projets de ce programme ont permis le financement de 4 605 logements. L’effort de mobilisation des territoires et des acteurs doit se poursuivre pour mettre en adéquation la production avec la réalité des besoins. Pour cela, le cahier des charges a été refondu et simplifié en 2018 et les partenaires de l’État dans la production de logements sociaux (collectivités, fédérations HLM, associations de maître d’ouvrage d’insertion) ont signé avec le ministre un engagement visant à porter la production de PLAI-adapté à hauteur de 10  % de la production de PLAI d’ici 2021, soit 4 000 PLAI-adapté par an. En 2020,  le conseil d'administration du FNAP a adopté de nouvelles simplifications du cahier des charges (assouplissement du cadre de la gestion locative adaptée en renvoyant aux crédits du Fonds national d'accompagnement vers et dans le logement pour la mise en place d'un accompagnement spécifique, définition des forfaits de subvention à l'échelle de chaque région, revalorisation annuelle des loyers dans le cadre du droit commun) et a voté une enveloppe de 36,6 M€ pour le financement de 2 728 PLAI adaptés.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le FNAP peut également contribuer au financement d’opérations d’intermédiation locative dans les communes carencées par le préfet au titre de la loi SRU. Ce dispositif, adapté dans les territoires les plus tendus et complémentaire au développement d’un parc social pérenne, permet, en mobilisant des logements diffus dans le parc privé à des fins sociales, d’introduire rapidement de la mixité sociale dans les communes en fort déficit de logement social.
 
@@ -3145,7 +3058,6 @@ Les crédits dédiés au SNE permettent à l’État de contribuer au financeme
 En 2021, les dépenses informatiques du SNE permettront de progresser dans la mise en œuvre des principales évolutions prévues par les lois Égalité et Citoyenneté et ELAN, en lien avec la réforme des attributions. L’année 2021 permettra également de mettre en œuvre les recommandations de la Cour des comptes suite au contrôle du GIP SNE. Les principaux chantiers de 2021 seront la nationalisation du numéro unique et le module cotation.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 103 -->
 
 ### Accueil des gens du voyage : 4 M€ en AE et CP
 
@@ -3189,7 +3101,6 @@ Il est notamment complété par les dispositifs suivants :
 Par ailleurs, la SGFGAS perçoit également des commissions de gestion au titre du suivi des éco-prêts à taux zéro (éco-PTZ), prêts en faveur de la rénovation énergétique.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p104-t162 pages=104 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3225,7 +3136,6 @@ L’habitat indigne recouvre, selon les termes de la loi du 25 mars 2009 de mobi
 L’Anah finance l’essentiel des interventions publiques nationales dans ce domaine (voir partie « Opérateurs ») visant, en amont des procédures coercitives, pour inciter les propriétaires à réaliser les travaux permettant de sortir les logements d’une situation d’indignité. Toutefois, les activités relatives à l’exercice de la compétence de l’État en matière de mise en œuvre des pouvoirs de police du préfet (lutte contre le saturnisme et l’habitat insalubre essentiellement) sont à la⁸ charge de l’État. Ces dépenses sont retracées au sein de la présente action.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 105 -->
 
 L’article 196 de la loi ELAN a généralisé et systématisé l’application du dispositif de l’astreinte administrative à toutes les procédures de police administrative spéciale de lutte contre l’habitat indigne (hors urgence), ainsi qu’à la lutte contre le saturnisme. Il s’agit d’exercer une pression financière importante sur le propriétaire pour qu’il exécute les prescriptions de l’arrêté et ainsi éviter la mise en œuvre de travaux et mesures d’office par la puissance publique. La simplification des polices de l'habitat indigne, réalisée par ordonnance, entrera en vigueur en 2021.
 
@@ -3266,7 +3176,6 @@ En matière de lutte contre l’insalubrité, la durée moyenne d’hébergement
 Les frais d’hébergement et de relogement sont à la charge du propriétaire défaillant et font l’objet d’un recouvrement auprès de ce dernier.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Les autres mesures en matière de lutte contre l’habitat indigne
 
@@ -3315,7 +3224,6 @@ Cette action regroupe les crédits budgétaires relatifs à la politique de qual
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 107 -->
 
 ### Contentieux de l’habitat : 36 M€ en AE et CP
 
@@ -3352,7 +3260,6 @@ Dans le respect des grands objectifs, découlant de la loi relative à la transi
 - L’innovation dans la construction, pour accompagner les transitions environnementales (par exemple, les actions de mobilisation des filières bois et biosourcés ainsi que les actions pour développer l’économie circulaire et mieux gérer les déchets du bâtiment) et numériques, notamment en soutenant la filière dans l’appropriation du BIM (« building Information Modeling »), la dématérialisation des procédures et le développement de bâtiments connectés et communicants ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - La poursuite, au regard en particulier des évolutions climatiques, de l’implication en direction des territoires ultramarins, notamment à travers l’appui à l’évolution de la Réglementation Thermique, Aération et Acoustique (RTAA), à la mise en œuvre des actions du Plan Logement Outre-Mer et à la gestion des risques (inondation, canicule, cyclone, risque sismique, …) avec notamment des études en cours pour mieux caractériser le risque cyclonique et définir en lien avec les autres risques les dispositions constructives à envisager.
 
@@ -3375,7 +3282,6 @@ En 2020, le réseau de l’observation locale des loyers compte 32 observatoires
 Les crédits inscrits en 2021 permettront de poursuivre les démarches engagées, en tenant compte de l’amélioration de l’efficacité du réseau d’observation, en particulier la réduction attendue des coûts unitaires de traitement des collectes. Ce budget intègre par ailleurs le traitement des nouvelles sources massives de données obtenues qu’il convient de traiter et analyser (notamment les données de la CNAF) mais aussi l'amélioration de la communication et de la visibilité de la production des OLL ainsi que la volonté de développer le réseau dans les zones dites tendues non couvertes.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 109 -->
 
 ### ACTION 4,9 %
 
@@ -3437,7 +3343,6 @@ Les études qui seront commandées portent notamment sur :
 - la prévention des expulsions locatives ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - l’appui assuré au niveau national auprès des services déconcentrés en matière d’expertise technique et juridique pour l’élaboration des SRADDET (Schémas Régionaux d’Aménagement, de Développement Durable et d’Égalité des Territoires).
 
@@ -3476,7 +3381,6 @@ En matière de logement (4,2 M€ en AE et 3,9 M€ en CP), les différents sy
 - le chantier de refonte technique et fonctionnelle de l’Outil de Recensement et Traitement de l’Habitat Indigne et Indécent (Orthi) sera poursuivi.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 111 -->
 
 En matière d’urbanisme (6,9 M€ en AE et 6,7 M€ en CP), les investissements liés aux différents systèmes d’information seront poursuivis notamment dans la perspective de la dématérialisation de la chaîne d’instruction des Demandes d’Autorisations d’Urbanisme.
 
@@ -3504,7 +3408,6 @@ Les crédits de cette action participent à l’intervention directe de l’Éta
 Cette action comprend aussi les crédits consacrés, à partir de 2021, au financement des établissements publics fonciers, des établissements publics fonciers et d’aménagement de la Guyane et de Mayotte et des agences des cinquante pas géométriques en Guadeloupe et en Martinique, en compensation de l’impact de la réforme de la taxe d’habitation sur les résidences principales sur la part de la taxe spéciale d’équipement (TSE) dont bénéficient ces établissements en application des articles 1607 bis, 1607 ter, 1609 B à 1609 D du code général des impôts. Il est par ailleurs proposé, dans le cadre de la modernisation des paramètres de la méthode d’évaluation de l’assiette foncière des établissements industriels, d’intégrer une compensation supplémentaire au titre de l’impact de la réforme sur la TSE perçue par les établissements publics fonciers
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p112-t150 pages=112 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3539,7 +3442,6 @@ Pour accompagner les collectivités compétentes dans l’élaboration de PLU in
 La loi ELAN a habilité le gouvernement à légiférer par voie d’ordonnance, en vue de procéder à la modernisation des SCOT, en lien avec des mesures de rationalisation de la hiérarchie des normes et compte-tenu du développement des PLUi et de l’adoption prochaine des SRADDET. Une concertation nationale a été lancée en 2019 et a abouti à la publication des ordonnances n° 2020-744 du 17 juin 2020 relative à la modernisation des schémas de cohérence territoriale et n° 2020-745 du 17 juin 2020 relative à la rationalisation de la hiérarchie des normes applicable aux documents d’urbanisme. La DGALN accompagnera en 2020-2021 la mise en œuvre de l’ordonnance sur la modernisation des SCoT, en mettant à jour le guide de modernisation des SCoT, et grâce à des interventions à différents niveaux, auprès des collectivités et des services de l’État.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 113 -->
 
 Par ailleurs, dans le cadre de la mise en œuvre de l’action concernant l’artificialisation des sols du plan biodiversité vers l’objectif de « zéro artificialisation nette », un guide sur la sobriété foncière à destination des nouveaux élus est en cours de finalisation, ainsi qu’un groupe de travail sur les doctrine locales, destiné à accompagner les services déconcentrés de l’État, et par ricochet, les collectivités, dans la prise en compte de cet objectif lors de l’élaboration des documents d’urbanisme.
 
@@ -3570,7 +3472,6 @@ L’ensemble de ces actions présentées ci-dessous, alimenteront les programmes
 Les crédits permettront de poursuivre l’animation de la démarche et les échanges avec plus de 500 projets dans les 31 EcoCités engagées et lauréates des appels à projets Ville de demain du Programme d’Investissement d’Avenir (PIA). L’évaluation du programme Ville de demain du PIA s’achèvera en 2020 et sera une contribution déterminante pour consolider les acquis de la démarche Ecocité et en démultiplier les effets. L’année 2021 sera consacrée au versement des actions en cours et à leur l’évaluation.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 5) Pour le soutien à l’innovation
 
@@ -3603,7 +3504,6 @@ La DGALN a développé une nouvelle déclinaison de la démarche Atelier des ter
 - une offre de service complémentaire « Atelier territorial à la carte », qui est une déclinaison de la démarche nationale mais dans le cadre d’une demande qui émane du terrain - hors appel à manifestation d’intérêt de la session thématique nationale. Les demandes sont portées par le préfet de département, délégué territorial de l’ANCT et les DDT(M). Cette nouvelle formule se décline sous deux modalités : une formule courte et très circonscrite d’une durée de 2 à 3 mois avec 2 à 4 jours sur le terrain dite « Atelier flash » et une formule plus longue, « Atelier local », d’une durée de 6 mois à 1 an avec 3 temps forts sur le terrain de 2 ou 3 jours à chaque séquence d’ateliers.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
 Plan Urbanisme, Construction, Architecture (PUCA)  : 1,4 M€ en AE et CP
 
@@ -3634,7 +3534,6 @@ L’aménagement opérationnel est un enjeu majeur pour l’État, il est compl�
 Dans le cadre des Opérations d’Intérêt National et dans la perspective du Grand Paris, l’État est directement engagé dans des opérations d’aménagement urbain. Ces opérations sont conduites par des Établissements Publics d’Aménagement (EPA) ou des Établissements Publics Fonciers et d’Aménagement (Grand Paris Aménagement, Guyane et Mayotte). Elles sont menées en partenariat avec les élus des territoires qui sont membres des conseils d’administration. Les projets réalisés doivent faire preuve d’une ambition environnementale élevée, c’est pourquoi des objectifs d’exemplarité ont été fixés pour 2022 à ces établissements. Ils ont été annoncés le 5 février 2020 à l’occasion des évènements organisés pour les 10 ans du plan Ville durable, et couvrent quatre thématiques de performance environnementale. En matière d’économie circulaire, les EPA devront, a minima, réemployer 20  % des terres excavées et valoriser 30 % de déchets de leurs chantiers. En matière de sobriété énergétique et carbone ils vont s’appuyer sur la labellisation E+C-. En matière d’écoconception, les EPA devront obtenir l’intégration de matériaux biosourcés ou géosourcés dans la moitié des constructions réalisées sur les terrains qu’ils aménagent. Enfin, en matière de biodiversité, les projets urbains des EPA devront comptabiliser 20 % de surfaces favorables à la biodiversité.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les opérations d’aménagement où l’État intervient sont des opérations complexes et souvent déficitaires (foncier à maîtriser puis à dépolluer, équipements publics à aménager). Par conséquent une enveloppe de 35,1  M€ en AE et 36,8 M€ en CP sera affectée au financement des EPA en complément des financements apportés par les collectivités territoriales concernées par ces projets.
 
@@ -3657,7 +3556,6 @@ En raison de la réforme de la taxe d’habitation (TH), qui se traduit par une 
 Ce mécanisme de compensation budgétaire est introduit pour les Établissements Publics Fonciers de l’État et les Établissements Publics Fonciers et d’Aménagement, dont les plafonds de TSE sont par ailleurs définis en loi de finances chaque année. Il est également introduit pour les EPF locaux. La dotation de l’État correspondant à cette compensation est estimée, sur la base des produits de TH sur les résidences principales en 2019, à 131,1  M€ (94,2 M€ pour les EPF d’État, 722 k€ pour les EPFA et 30,9 M€ pour les EPF locaux - réserve budgétaire de 4 % incluse). Cette compensation devant être égale au montant de TSE perçu en 2020 sur la TH des résidences principales, son montant sera ajusté lorsque les valeurs définitives de 2020 seront connues.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 117 -->
 
 Compensation de l’impact de la modernisation des paramètres de la méthode d’évaluation de de la valeur locative des établissements industriels sur la TSE perçue par les Établissements Publics Fonciers, les Établissements publics fonciers et d'aménagement, les Agences des cinquante pas géométriques et la Société du Grand Paris : 50 M€ en AE=CP
 
@@ -3666,7 +3564,6 @@ La taxe spéciale d'équipement, recouvrée par les EPF d'État, les EPF locaux,
 Le montant de la compensation de l’ensemble des établissements publics fonciers (EPF d’État, EPF Locaux, EPFA ultra-marins), des agences des cinquante pas géométriques de Guadeloupe et Martinique, et celle de la SGP est estimé à 50 M€. Sa ventilation par établissement reste cependant en cours d’estimation. Ainsi, ce montant inscrit en PLF est estimatif et pourra être précisé par amendement. Il comprend, en outre, à ce stade, la compensation liée à l'impact pour la Société du Grand Paris, et qui a vocation à être portée par le programme 109. S’agissant spécifiquement des EPF d’État dont le montant des ressources est plafonné en loi de finances (I de l'article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012), il conviendra, lorsque les montants de compensation par établissement auront été déterminés, de diminuer d’autant le plafond de leur taxe affectée de manière à ce que la réforme organise le juste maintien de la ressource de ces établissements.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3704,7 +3601,6 @@ Le montant de la compensation de l’ensemble des établissements publics foncie
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 119 -->
 
 <!-- tableau id=p119-t140 pages=119 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -3724,7 +3620,6 @@ Le montant de la compensation de l’ensemble des établissements publics foncie
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -3761,7 +3656,6 @@ L’Agence attribue aussi des subventions d’ingénierie aux collectivités ter
 L’Agence apporte également, dans le cadre du programme « Action Cœur de Ville », des réponses aux enjeux de déqualification d’un nombre important de centres-villes, de villes petites et moyennes, où l’habitat est historiquement dense et contraint, parfois inadapté aux besoins actuels des ménages, et qui peuvent connaître des processus de dévitalisation économique et commerciale. L’Anah mobilisera également ses dispositifs dans le cadre du programme Petites Villes de Demain, annoncé par le Gouvernement pour accompagner les territoires ruraux.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 121 -->
 
 Enfin, depuis le 1er janvier 2020, l’Anah s’est vue confiée la distribution de la nouvelle aide nationale de transition énergétique « MaPrimeRénov’ » mise en place dans le cadre de la réforme du crédit d’impôt pour la transition énergétique (CITE). Réservée aux propriétaires modestes et très modestes en 2020, « MaPrimeRénov’ » sera étendue aux propriétaires occupants des déciles de revenus intermédiaires selon un barème adapté à leurs ressources en 2021. Cette prime s’inscrit dans une logique de massification de la rénovation énergétique des logements et marque une évolution majeure de l’intervention de l’Anah dans ce domaine. De son côté, le plan de relance va permettre d’ouvrir, sur la période 2021-2022, cette prime à tous les propriétaires (bailleurs ou occupants) et permettra de financer des opérations de rénovation globale ; celle-ci sera modulée selon les revenus des bénéficiaires. Une nouvelle aide sera dédiée à la rénovation énergétique des copropriétés – MaPrimeRénov’ Copropriétés – à partir du 1er janvier 2021. Elle représente une extension de l’aide actuelle « Habiter Mieux copropriété » au-delà des seules copropriétés en fragilité financière aidées jusqu’à présent, et sera versée aux syndicats de copropriété.
 
@@ -3784,7 +3678,6 @@ Outre la mise en œuvre de MaPrimeRenov déjà évoquée, les objectifs du progr
 Il s’agit de financer les projets de rénovation globale de logement ainsi qu’un accompagnement social et technique des propriétaires et un appui au montage des dossiers (évaluation énergétique, préconisation de travaux prioritaires, obtention des devis et choix des entreprises). Un diagnostic préalable s’assure que les travaux réalisés génèrent bien les économies d’énergie attendues (25 % pour un logement avec propriétaire occupant et 35 % pour un propriétaire bailleur).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2021 -->
 
 #### Lutte contre l’habitat indigne et très dégradé – Contribution au programme Action Cœur de Ville
 
@@ -3815,7 +3708,6 @@ Le pilotage général de cette action relève de la délégation interministéri
 La réforme du régime des aides de 2011 et le déploiement du programme « Habiter mieux » ont renforcé l’accompagnement des collectivités territoriales et des propriétaires pour les faire bénéficier d’une ingénierie technique, sociale et financière. L’Agence privilégie le financement d’opérations programmées sur un territoire dont l’efficacité est avérée. La réussite des opérations a conduit à renforcer ces crédits en 2019 avec une inscription au budget initial de 75 M€. Il intègre le cofinancement des chefs de projet locaux, dispositif nouveau articulé notamment avec le plan « Action cœur de Ville » et plus généralement autour des programmes complexes, afin de renforcer l'ingénierie de maîtrise d'ouvrage des opérations programmées portées par les collectivités locales.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 123 -->
 
 ### Financement de l’Anah
 
@@ -3849,7 +3741,6 @@ L’État a versé en 2020 170 M€ à l’Anah depuis le programme 135. Ces cr
 En 2021, l’État prévoit d’augmenter largement sa contribution à l’Anah et de financer via le programme 174 l’élargissement de MaPrimeRénov’.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3886,7 +3777,6 @@ Depuis 2016, la CGLLS verse au fonds national des aides à la pierre (FNAP) une 
 La CGLLS participe également au financement de l'ANRU. Dans le cadre du doublement du financement du NPNRU et conformément au protocole d’accompagnement 2018-2021 signé entre l’État et le mouvement HLM, la LFI 2019 a porté la contribution de la CGLLS à l’Agence nationale pour la rénovation urbaine à 184 M€ jusqu'en 2031.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 125 -->
 
 La CGLLS concourt également :
 
@@ -3920,7 +3810,6 @@ Enfin, elle gère le fonds national d’accompagnement vers et dans le logement 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3953,7 +3842,6 @@ L’ANCOLS a aussi pour compétence d’évaluer, par des études transversales 
 L’Agence est par ailleurs chargée de la gestion des suites de ses contrôles, qui peuvent mener à la mise en demeure des organismes contrôlés, voire à l’application d’astreintes en cas d’absence de réponse de l’organisme contrôlé. L’ANCOLS propose au ministre du logement les éventuelles sanctions qui peuvent se matérialiser par des sanctions pécuniaires, par la suspension d’un dirigeant, par l’interdiction d’un membre du conseil d’administration d’exercer en tant que tel ou par le retrait d’agrément des organismes. Le pouvoir de sanction lui-même demeure de la compétence du ministre chargé du logement, 19 propositions de sanctions ont été transmises au titre des contrôles clôturés en 2019.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 127 -->
 
 Enfin, l’ANCOLS a pour compétence d’assurer la production de données statistiques et financières concernant la PEEC à partir des éléments transmis par le groupe Action Logement, qui conduit à la production du Rapport Annuel Statistique et Financier (RASF) qui dresse le bilan de l’utilisation des fonds par le groupe.
 
@@ -3999,7 +3887,6 @@ Le financement de l’ANCOLS est assuré par :
 Un schéma d'emploi de -3 ETP/an s'applique à l'Ancols, afin de faire converger ses dépenses et ses recettes.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2021 -->
 
 ### FNAP - FONDS NATIONAL DES AIDES À LA PIERRE
 
@@ -4040,7 +3927,6 @@ Sur la base de ce niveau de ressources prévisionnel, le CA du FNAP a :
 - sollicité l’ouverture au budget général de 443 M€ de crédits pour de nouvelles opérations à engager au titre des aides à la pierre.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 129 -->
 
 Par ailleurs, même si le budget initial de l’établissement n’est pas élaboré à la date de réduction du présent projet annuel de performances, le niveau des ressources affectées au FNAP pour 2021 devrait répondre aux objectifs ambitieux fixés en matière de construction de logements à loyers abordables fixés dans le plan « Logement d’abord » (40 000 PLAI) ainsi que par le protocole signé entre l'État et les bailleurs sociaux en avril 2020 (au total 110 000 agréments par an de 2020 à 2022).
 
@@ -4087,7 +3973,6 @@ Enfin, conformément aux dispositions de l’article R.435-8 du code de la const
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4116,7 +4001,6 @@ La situation actuelle appelle un renforcement des interventions menées par l’
 Afin d’orienter ses programmes et son action, l’Agence met en œuvre des travaux d’observation des territoires et d’évaluation de la politique d’aménagement du territoire ainsi que des travaux de réflexions prospectives et stratégiques en direction des territoires, notamment en matière de transition numérique, écologique, démographique, et de mutations économiques.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION STRATÉGIQUE Programme n° 112 133 -->
 
 Enfin, au titre de la programmation des Fonds européens structurels et d’investissement (FESI), l’Agence apporte son concours au ministre chargé de l’aménagement du territoire, autorité de coordination interfonds et fonds européen de développement régional (FEDER). Elle s’appuie pour ce faire sur les programmes nationaux d’assistance technique interfonds, Europ’act et Urb’act, dont elle est autorité de gestion. Elle coordonne la mise en place des instruments essentiels à leur fonctionnement, en particulier la refonte du système d’information dédié à la gestion de ces fonds (SI SYNERGIE). Les conseils régionaux assurent la gestion en quasi-totalité des fonds européens, notamment du FEDER. Ils financent les investissements sur des projets mobilisateurs de croissance intelligente (innovation, PME, TIC), durable (énergies renouvelables, efficacité énergétique) et inclusive (emploi, formation, inclusion) dans les territoires afin d’atteindre les objectifs de la stratégie Europe 2020. Enfin, l’Agence coordonne dans sa dimension interministérielle l’accord partenarial 2021-2027, qui fixe les orientations stratégiques des fonds européens pour la France. A la suite de la crise sanitaire, elle coordonne également, en lien avec le secrétariat général aux affaires européennes, les propositions des autorités de gestion pour la déclinaison du plan de relance européen.
 
@@ -4133,7 +4017,6 @@ Aujourd’hui, la politique d’aménagement est prioritairement orientée vers 
 - Le plan « Action Cœur de Ville » : ciblé sur 222 petites et moyennes villes, ce plan mobilise 5 Md€ sur 5 ans en provenance de l’État, la Banque des territoires de la Caisse des dépôts, l’Agence nationale pour la rénovation urbaine et Action Logement, afin de réhabiliter des logements, réimplanter des commerces, rénover les espaces publics, et répondre aux enjeux d’attractivité du territoire.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 - L’agenda rural : à la demande de la ministre de la Cohésion des territoires et des Relations avec les collectivités territoriales, des propositions issues du rapport de la mission composée d’élus locaux et de parlementaires, remis en juillet 2019, ont permis d’identifier 200 mesures destinées à favoriser le développement des territoires ruraux et à améliorer la vie quotidienne de leurs habitants, dans les domaines de l’éducation, de l’accès aux services, de la santé, du numérique, des transports, etc.
 
@@ -4163,7 +4046,6 @@ Enfin, l’État poursuit son action en faveur des territoires concernés par le
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 135 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4202,7 +4084,6 @@ L’élaboration de zonages spécifiques constitue un amortisseur économique po
 L’année 2019 a vu une stabilisation du résultat de l’indicateur  après une dégradation entre 2017 et 2018. En effet, en 2017, l’écart était de -1,9 % : le taux de création d’entreprises étant de 13,3 % en métropole contre 11,4 % dans les zones couvertes par des ZRR ou des AFR. En 2018, ces taux s’inscrivaient respectivement à 15,1  % et 12,6 % entraînant un écart de -2,5 %. L’augmentation du taux de création d’emplois qu’a connu la France entre 2017 et 2018 n’a ainsi pas pleinement profité aux zones aidées. C’est dans les secteurs du commerce, de l’hébergement, de la restauration et ceux des services aux entreprises que cette embellie a été la plus marquée en France, ce qui n’a pas été le cas dans les zones aidées, par nature plus rurales et moins denses. En 2019, le taux de création d’entreprises a continué d’augmenter à 16,9 % en France métropolitaine. Les zones aidées ont connu une augmentation du taux de même importance (14,4 %) ce qui a permis de stabiliser l’écart à ce niveau de -2,5 points. Cela est dû notamment à un taux de création d’entreprises en France dans les secteurs du commerce, de l’hébergement et de la restauration moins dynamique que par le passé alors qu’il a continué de progresser dans les zones aidées.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 L’année 2020 a été très particulière du fait du contexte sanitaire et de la crise économique actuelle. Le nombre de création d’entreprises est en recul de 10 % sur les six premiers mois de l’année par rapport à la même période de l’année précédente. Les dynamiques du taux de création et son écart entre territoires aidés et moyenne nationale sont fonctions du cycle économique. En phase de croissance, la démographie des entreprises du commerce et des services est plus dynamique et avantage les territoires denses, ce qui est l’inverse en phase plus difficile du cycle économique. En 2021 et 2022, un rétablissement au moins partiel de l’activité économique est prévu. Dans cette conjoncture heurtée, il paraît prudent d'envisager une réduction modérée de l’écart entre taux de création d’entreprises dans les territoires aidés et en métropole, soit -2 % pour 2020 et -1,7 % pour 2021.
 
@@ -4238,7 +4119,6 @@ Jusqu'en 2019, les résultats portaient sur le taux de population dans les commu
 Les cibles 2023 ont été exprimées en 2020.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 137 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4255,7 +4135,6 @@ De plus, la qualité de service est un critère central dans la démarche France
 Ainsi, le deuxième sous-indicateur relatif à l’offre de services permet de mesurer le taux de démarches que les agents France Services sont en capacité de réaliser intégralement sans que l’usager n’ait à revenir dans un espace France Services ou à prendre un rendez-vous avec un opérateur.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4286,7 +4165,6 @@ Ainsi, le deuxième sous-indicateur relatif à l’offre de services permet de m
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 139 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4328,7 +4206,6 @@ Ainsi, le deuxième sous-indicateur relatif à l’offre de services permet de m
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4372,7 +4249,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p142-t692 pages=142-143 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -4393,10 +4269,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 143 -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -4417,7 +4291,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 145 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4461,7 +4334,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le programme 112 fait l’objet de trois mesures de transferts en PLF 2021. Ces mesures sont les suivantes :
 
@@ -4476,7 +4348,6 @@ Le programme 112 fait l’objet de trois mesures de transferts en PLF 2021. Ces 
 - à destination du programme 162 « Interventions territoriales de l’État » : -500 640 € en CP au titre de l’action 10 « Fonds interministériel de transformation de la Guyane », créé en 2020, pour la couverture des AE transférées en 2020.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 147 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4504,7 +4375,6 @@ L’année 2021 est marquée par le démarrage de la nouvelle génération des c
 Au total, les crédits affectés aux CPER, toutes générations confondues, représenteront en 2021 38 % en AE et 44 % en CP des crédits du programme 112.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -4529,7 +4399,6 @@ Concernant la génération des contrats de convergence et de transformation (CCT
 Par ailleurs, la ventilation des crédits par territoire n’a qu’une valeur indicative et ne constitue pas une pré-programmation des crédits. Celle-ci interviendra en fin d’année, après la tenue de dialogues de gestion entre le responsable de programme (RPROG) et chaque responsable de budget opérationnel de programme (RBOP) en outre-mer, et après prise en compte de la réserve de précaution à appliquer aux crédits du programme dans le cadre du PLF 2021.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 149 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4568,7 +4437,6 @@ La couverture des engagements 2021 nécessite un montant de 106,35 M€ en CP d
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La consommation prévisionnelle en 2021 des CP sur les engagements antérieurs à 2021 s’élève à 124 470 360  € et relève principalement des dispositifs d’intervention portés par le programme 112, pour lesquels des engagements pluriannuels fermes sont contractés.
 
@@ -4589,7 +4457,6 @@ Dans l’échéancier récapitulatif des CP ci-dessus, le montant de CP programm
 En revanche, les subventions pour le financement des maisons France Services ou des maisons de service au public et les versements de subventions pour charges de service public à l’Agence nationale de la cohésion des territoires et à Business France font l’objet d’une consommation égale en AE et CP.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 151 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4627,7 +4494,6 @@ L’État et les régions, en association avec les autres collectivités locales
 Les principes communs de cet accord se déclinent à l’automne 2020 dans chaque région sous la forme d’un CPER rénové, document stratégique et synthétique, adopté d’ici le début de l’année 2021. Il pourra être ultérieurement complété par des conventions d’application thématiques et territoriales qui préciseront, le cas échéant, les plans de financements détaillés des principales opérations inscrites dans le contrat.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Dans le respect de la démarche ascendante et différenciée souhaitée pour cette nouvelle génération de contrats, les thématiques contractualisées pourront varier d’une région à une autre, et ces contrats pourront comporter un volet relatif à l’exercice coordonné des compétences entre l’État et la région.
 
@@ -4674,7 +4540,6 @@ Le contenu de ces pactes est très transversal et leur financement interministé
 En vertu de la loi du 28 février 2017 de programmation relative à l’égalité réelle outre-mer (EROM), des plans de convergence ont été conclus entre les régions, départements (ou collectivités uniques) et EPCI des 5 DROM et l’État. Ces plans définissent une stratégie de long terme de convergence (sur 10 à 20 ans) adaptée à chaque territoire en vue de réduire les écarts de développement avec l’Hexagone.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 153 -->
 
 Rebaptisés plans de convergence et de transformation, ces plans sont déclinés en contrats de convergence et de transformation (CCT), dont la première génération porte sur la période 2019-2022. Signés le 8 juillet 2019, ces contrats se substituent aux contrats de plan État-régions (CPER 2015-2020) des 5 DROM. Ils intègrent des projets issus des Assises des outre-mer et retenus dans le Livre Bleu des outre-mer.
 
@@ -4720,7 +4585,6 @@ Les dépenses financées au titre de l’action 12 du programme 112 portent sur 
 Certains dispositifs prioritaires portés par le MCTRCT seront financés dans le cadre du plan de relance de l’économie, via les crédits d’une mission budgétaire ad hoc tels que les fabriques de territoires, dispositif visant à encourager la dynamique des tiers-lieux dans les territoires et permettant de décliner les priorités du Gouvernement (inclusion numérique, circuits courts alimentaires, formation, fabrication numérique, etc.) ou encore les nouveaux programmes portés par l’ANCT notamment dans le cadre de l’Agenda rural (« petites villes de demain », « cordées de la réussite », etc.).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Amélioration de l’accès à un socle essentiel de services à la population – Maisons France Services – 28 345 000 € en AE et CP
 
@@ -4749,7 +4613,6 @@ Afin de faciliter la gestion, la totalité de l’enveloppe consacrée au soutie
 Les AE programmées serviront à financer des opérations d’intérêt local qui seront décidées par la ministre en charge de la cohésion des territoires en cours d’exercice 2021. Par ailleurs, ces crédits financeront des projets de développement des massifs au titre de l’auto-développement en montagne.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 155 -->
 
 Les CP seront notamment mobilisés pour financer les dernières tranches de subventions d’investissement accordées par l’État au titre des contrats de site et des contrats territoriaux et assurer la couverture des engagements contenus dans les contrats d’intérêt nationaux franciliens. De plus, les crédits financeront en CP des opérations arbitrées avant 2021 (comités interministériels passés).
 
@@ -4787,7 +4650,6 @@ Lors de sa mise en place le 1er janvier 2020, l'Agence disposait d’un soutien 
 L’agence Business France est l’opérateur né de la fusion au 1 er janvier 2015 entre l’Agence française pour les investissements internationaux (AFII) et Ubifrance. L’action de l’agence s’inscrit dans le cadre du contrat d’objectifs et de moyens (COM), signé avec les tutelles en décembre 2018. Elle contribue au développement des investissements étrangers en France ainsi qu’à la création et au maintien d’emplois, à travers un accompagnement des territoires qui relèvent des principaux zonages d’aménagement du territoire ou qui font l’objet de programmes spécifiques du Gouvernement (Territoires d’industrie, Territoires d’innovation…). Cet accompagnement se traduit par un appui à la structuration d’une offre de marketing d’attractivité territoriale, par le soutien à l’international des PME et ETI localisées dans les territoires prioritaires ainsi que par la détection de projets d’investissements directs étrangers. Business France est également impliqué dans le volet territorial du plan de relance de l’économie française. L’opérateur assure à ce titre la promotion auprès des investisseurs internationaux des sites industriels clés en main identifiés dans le cadre du Pack Rebond (opérations de communication, visites sur sites…).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 0,0 %
 
@@ -4830,7 +4692,6 @@ Le pacte État-métropoles, mis en œuvre en 2017 ne s’exécute plus qu’en C
 Les CP 2021 serviront à couvrir les restes à payer des engagements pris en 2017.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 157 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4868,7 +4729,6 @@ Concernant Business France,le montant de la subvention pour charges de service p
 Le plafond d’emplois de l’ANCT est en diminution de 4 emplois en 2021. Cette évolution résulte du solde entre le schéma d’emploi de l’opérateur (-6 ETPT) et les transferts (+ 2 ETPT).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p158-t140 pages=158 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -4888,7 +4748,6 @@ Le plafond d’emplois de l’ANCT est en diminution de 4 emplois en 2021. Cette
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 159 -->
 
 ## OPÉRATEURS
 
@@ -4921,7 +4780,6 @@ La mise en œuvre de l’action de l’État en matière d’aménagement et de 
 - Le programme « fabriques de territoire » : lancé en juillet 2019, il consiste à identifier des têtes de réseaux pour encourager la dynamique des tiers-lieux dans les territoires. Doté de 45 M€, il vise l’identification d’ici 2022, de 300 fabriques de territoire, existantes ou en projet, dont 150 seront implantées dans les quartiers prioritaires de la politique de la ville (QPV) et 150 dans les territoires ruraux. Une attention particulière est accordée aux initiatives liées au numérique, reconnues comme « fabriques numériques de territoire ».
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2021 -->
 
 - Le plan « cités éducatives » : Ce programme est l’une des 40 mesures du plan de mobilisation nationale en faveur des habitants des quartiers prioritaires. Il vise à intensifier les prises en charges éducatives des enfants à partir de 3 ans et des jeunes jusqu’à 25 ans, avant, pendant, autour et après le cadre scolaire. Le plan est doté d’une enveloppe budgétaire de 100 M€ pour 80 territoires labellisés et 40 nouvelles cités éducatives verront le jour en 2021.
 
@@ -4946,7 +4804,6 @@ La gouvernance de l’agence reflète la diversité des acteurs impliqués et te
 L’ANCT déploie son action dans les territoires grâce aux préfets, délégués territoriaux   de l’agence, et à un comité local de cohésion territoriale.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 161 -->
 
 Le préfet, assisté par un délégué territorial adjoint qu’il nomme, est l’interlocuteur unique des porteurs de projets et de l’équipe siège de l’ANCT. À ce titre il reçoit, qualifie et oriente les sollicitations en fonction des ressources disponibles au niveau local ou national. Il anime le comité local de cohésion territoriale qui regroupe des représentants des collectivités territoriales, des opérateurs partenaires de l’ANCT (ADEME, ANAH, ANRU, CDC, CEREMA) et des acteurs locaux de l’ingénierie publique (établissements publics fonciers, établissements publics d’aménagement, agences d’urbanisme, agences techniques départementales, conseils d’architecture, d’urbanisme et d’environnement) et tous les acteurs engagés localement dans l’accompagnement des collectivités. Il se réunit autant que de besoin et au moins deux fois par an dans chaque département.
 
@@ -4980,7 +4837,6 @@ D’autres programmes seront lancés fin 2020 et se poursuivront en 2021. Il s�
 Le programme 112 porte la subvention pour charges de service public (SCSP) de l’ANCT qui s’élève à 61  M€ en 2021. Celle-ci est en augmentation pour permettre le doublement de l’ingénierie qui augmente de 10 à 20  M€. La SCSP prévue en LFI 2020 n’a pas fait l’objet d’une mise en réserve mais avait évolué à hauteur de 2 M€ supplémentaires votés lors du PLF pour la taxe sur les salaires, portant la SCSP 2020 à 51 686 483 €.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5017,7 +4873,6 @@ La prise en compte de ces éléments porte les ETPT de l’ANCT en 2021 à 323 s
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique de la ville Programme n° 147 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5040,7 +4895,6 @@ Ces mesures ont permis de s’appuyer sur des acteurs et des dispositifs réacti
 En 2021, les moyens financiers affectés aux quartiers prioritaires de la politique de la ville continueront d’être amplifiés : pérennisation des 1514 nouveaux postes adultes-relais créés à l’été 2020 dans le cadre de l’opération « Quartiers d’été », portant le nombre d’adulte-relais à 6514 ; lancement de nouvelles cités éducatives, les 80 cités éducatives existantes ayant démontré leur capacité à fédérer tous les acteurs autour de la réussite des enfants ; déploiement des cités de l’emploi ; augmentation des crédits de l’Établissement pour l’insertion dans l’emploi (EPIDE).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Politique de la ville Programme n° 147 165 -->
 
 ### Des mesures fiscales renforcées et prolongées pour renforcer la mixité sociale et des activités dans les quartiers prioritaires
 
@@ -5075,7 +4929,6 @@ Ces concours financiers permettront la réalisation de projets estimés à plus 
 La validation par l’agence de 85 % des projets va de pair avec la montée en puissance de la phase opérationnelle. Le déploiement des chantiers se poursuit dans les territoires et s’accompagne d’une simplification de l’intervention de l’agence envers les maîtres d’ouvrage, encore accrue dans le courant de l’année 2020 pour soutenir plus efficacement les collectivités locales et les bailleurs sociaux suite à la crise sanitaire.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique de la ville Programme n° 147 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 <!-- tableau id=p166-t168 pages=166 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -5094,7 +4947,6 @@ La validation par l’agence de 85 % des projets va de pair avec la montée en 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 167 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5132,7 +4984,6 @@ Depuis 2015, un soutien spécifique à l’activité commerciale de proximité d
 La cible retenue pour 2023 consiste en une réduction de l'écart de la densité d’établissements exerçant une activité d’industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes à -25 établissements/1 000 habitants, et à -2,7/1 000 habitants en ce qui concerne l'activité commerciale.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -5177,7 +5028,6 @@ Un des objectifs de la loi Refondation pour l'école est de réduire à moins de
 A l'horizon 2023, la cible fixée reste ambitieuse puisqu'elle vise une réduction de 8,8 points d’écart entre éducation prioritaire et droit commun mais avec une augmentation des taux de réussite en éducation prioritaire. La cible intermédiaire pour 2021 est fixée à -9 points. La mobilisation du droit commun et des dispositifs de la politique de la ville, notamment des cités éducatives labellisées depuis 2019 qui touchent l’ensemble des jeunes de 80 cités éducatives, doit permettre une résorption progressive de l’écart actuel.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 169 -->
 
 ### OBJECTIF mission
 
@@ -5217,7 +5067,6 @@ Il correspond au rapport entre le revenu moyen des résidents des quartiers et c
 Les données relatives à la réalisation 2019 seront connues dans quelques mois. Concernant les résultats 2018, le rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations est de 46,3 %. Il est ainsi stable par rapport à 2017 (46,4 %). La cible actualisée pour 2020 et pour 2021 est un rapport de 47 %, soit une légère amélioration..
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Le sous-indicateur relatif à l'écart entre le taux de chômage des quartiers prioritaires et leurs agglomérations a été introduit en 2018. Il s'agit là d'un enjeu majeur de la nouvelle génération des contrats de ville, qui ont pour ambition de réduire l'écart entre le taux de chômage en quartier politique de la ville et dans leur agglomération.
 
@@ -5259,7 +5108,6 @@ Contrairement au Programme national de rénovation urbaine (PNRU), qui fixait un
 Les premières opérations du NPNRU étant financées en 2017-2018, les cibles 2020 sont définies dans le PAP 2019 et ont été réactualisées.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 171 -->
 
 ### INDICATEUR 4.2 – Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU
 
@@ -5284,7 +5132,6 @@ Ce nouvel indicateur vise à suivre l’amélioration de la qualité des logemen
 Le règlement général de l’Agence pour le NPNRU indique que « la requalification des logements locatifs sociaux n’a vocation à être soutenue financièrement dans le cadre du NPNRU que pour les réhabilitations significatives et ambitieuses ». Il prévoit par ailleurs que seules les opérations de requalification qui obtiennent a minima le label « HPE 2009 » sont finançables par l’Agence et que le taux de subvention soit majoré de 10 points pour les opérations obtenant le label « BBC rénovation 2009 ». Ce sont ces rénovations qui font l’objet d’un suivi au titre de ce nouvel indicateur. S’agissant d’un nouvel indicateur, les cibles sont définies à compter de 2020.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5315,7 +5162,6 @@ Le règlement général de l’Agence pour le NPNRU indique que « la requalifi
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 173 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5344,7 +5190,6 @@ Le règlement général de l’Agence pour le NPNRU indique que « la requalifi
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p174-t226 pages=174 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5368,7 +5213,6 @@ Le règlement général de l’Agence pour le NPNRU indique que « la requalifi
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 175 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5398,7 +5242,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p176-t178 pages=176-177 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
@@ -5422,7 +5265,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 177 -->
 
 <!-- tableau id=p177-t600 pages=177-179 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
@@ -5446,10 +5288,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 179 -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5487,7 +5327,6 @@ Placés sous l’autorité du préfet, ces 291 agents aux origines professionnel
 En 2021, le plafond d'emplois du programme 147 s’élève comme en 2020 à 291 ETP. La baisse du nombre de catégorie B et la hausse du nombre de catégorie A correspondent à l’évolution des postes d’éducateurs du Ministère de la Justice de catégorie B à catégorie A.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 181 -->
 
 <!-- tableau id=p181-t150 pages=181 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -5530,7 +5369,6 @@ En 2021, le plafond d'emplois du programme 147 s’élève comme en 2020 à 291 
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p182-t161 pages=182 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5562,7 +5400,6 @@ Dans le cas d’un agent d’une autre fonction publique, le remboursement est e
 Les délégués du préfet bénéficient également d’une prime spécifique de fonctions, encadrée par le décret n° 2016-1972 du 28 décembre 2016, modifiant le décret n° 2008-1311 du 11 décembre 2008 et l’arrêté du 20 avril 2012, modifié par l’arrêté du 28 décembre 2016, fixant le montant annuel de la prime spécifique de fonctions attribuée aux agents exerçant les fonctions de délégué du préfet dans les quartiers de la politique de la ville. Son montant est de 3 700 € brut par an, modulé sur proposition du préfet de plus ou moins 40 % (soit un montant variant de 2 220 € à 5 180 € pour une année pleine).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 183 -->
 
 <!-- tableau id=p183-t166 pages=183 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5609,7 +5446,6 @@ Les délégués du préfet bénéficient également d’une prime spécifique de
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5640,7 +5476,6 @@ Les délégués du préfet bénéficient également d’une prime spécifique de
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 185 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5676,7 +5511,6 @@ En 2021, les contrats de ville continueront de disposer d’un budget constant p
 Le financement dédié aux adultes-relais augmente également pour répondre aux enjeux de médiation sociale et d’insertion dans les quartiers, particulièrement vulnérables aux conséquences de la crise sanitaire  : 1 514 nouveaux postes ont ainsi été créés, portant le nombre total d’adultes-relais à 6 514.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p186-t150 pages=186 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5720,7 +5554,6 @@ La mobilisation nationale pour les habitants des quartiers, présentée lors du 
 Depuis la mi-juillet 2018, un portail dédié « Mon stage de 3ᵉ » est opérationnel. Celui-ci a été remplacé pour la rentrée 2019 par une plate-forme intégrée afin d’améliorer le service rendu à ses utilisateurs. En 2020, la plate-forme continue à évoluer pour élargir son offre aux stages destinés à la filière professionnelle, de manière expérimentale dans les cités éducatives, et mettre à disposition des outils d’accompagnement pour les élèves (mentorat, tutorat, contenus de découverte professionnelle). 30 000 stages sont ainsi prioritairement proposés aux collégiens des quartiers prioritaires : 15 000 portés par les entreprises et 15 000 par les services de l’État, les établissements publics et agences, les hôpitaux et les établissements médico-sociaux.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 187 -->
 
 Les crédits du programme 147 seront par ailleurs dédiés aux élèves des quartiers prioritaires engagés dans un parcours de réussite, en étant plus particulièrement destinés :
 
@@ -5763,7 +5596,6 @@ Le ministère chargé de la Ville a développé le programme en concentrant les 
 Dans 80 grands quartiers sans mixité sociale, des « cités éducatives » ont été mises en place à la rentrée 2019 grâce à la mobilisation de tous autour de l’école. Des stratégies ont été élaborées pour améliorer les conditions d’éducation dans les quartiers : accueil petite enfance, santé et action sociale, temps péri-et extrascolaires, PRE, etc. En outre, ces cités veilleront à garantir la continuité éducative : implication des parents, enseignants, éducateurs, travailleurs sociaux, mentors, etc.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En 2020, les 80 cités éducatives ont été financées par le programme 147 à hauteur de 350 000  € par an et par cité en moyenne, soit plus d’1 M€ en moyenne sur 3 années, auxquels s’ajoutent les financements des collectivités signataires pour un montant équivalent de près de 30 M€. Plus de 500 000 enfants et jeunes de 0 à 25 ans sont ainsi concernés.
 
@@ -5786,7 +5618,6 @@ Le plan national de santé publique du 26 mars 2018 prévoit notamment une adapt
 En matière de santé mentale, la consolidation des contrats locaux de santé mentale ainsi que leur généralisation dans les contrats de ville demeurent une priorité : 88 % des 244 contrats locaux de santé mentale rayonnent désormais sur au moins un contrat de ville.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 189 -->
 
 ### 1.3 Parentalité et droits sociaux : 7,2 M€
 
@@ -5819,7 +5650,6 @@ La mobilisation renforcée des bibliothèques et des médiathèques est égaleme
 La politique d’éducation artistique et culturelle, en lien avec les ministères de l’Éducation nationale et de la Culture, sera également renforcée, notamment dans le hors temps scolaire, afin de tendre à une généralisation de parcours au profit des enfants et des jeunes des quartiers.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 1.5 Lien social, participation citoyenne : 87,4 M€
 
@@ -5854,7 +5684,6 @@ En outre, le programme 147 apporte des financements concernant les domaines suiv
 - l’engagement citoyen des jeunes : le programme « Ville Vie Vacances » développe des actions destinées prioritairement aux jeunes âgés de 11 à 18 ans, vivant dans les quartiers prioritaires, permettant à ceux-ci de bénéficier d’un accès à des activités culturelles, sportives et de loisirs, mais aussi d’une prise en charge éducative adaptée à leur situation durant leurs vacances. Le programme 147 a mobilisé 7,1 M€ en 2019 avec 1 247 actions financées, qui bénéficient à environ 400 000 jeunes. Ce dispositif mobilise également les services déconcentrés des ministères chargés de la Justice, de la Culture, des Affaires étrangères et européennes, de l’Intérieur, de la Santé et des Sports. Les caisses d’allocations familiales et les collectivités territoriales sont également impliquées.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 191 -->
 
 De plus, dans le cadre d'un appel à projet mené conjointement par l’Agence nationale des chèques vacances (ANCV) et la DCGL, la politique de la ville soutient des projets de mobilité européenne au profit des jeunes des quartiers prioritaires.
 
@@ -5883,7 +5712,6 @@ Concernant l’emploi, ces financements complémentaires aux dispositifs de droi
 - le soutien au parrainage. En complément de l’accompagnement par le service public de l’emploi et par les professionnels de l’insertion, il s’agit de faciliter l’accès et le maintien dans l’emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, au travers d’un accompagnement individuel et dans la durée, réalisé de façon bénévole par des professionnels en poste ou retraités de différents secteurs d’activités (chefs d’entreprise, artisans, professions libérales, agents de la fonction publique, etc.). Actuellement, cette mesure financée par l’État (programmes 102 et 147), qui soutient les opérateurs en charge du parrainage, est renforcée dans le cadre de la mobilisation nationale pour les habitants des quartiers. Les jeunes diplômés (Bac+3 et au-delà) des quartiers prioritaires sont particulièrement concernés par ce dispositif.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - l’accès aux formations aux métiers du numérique, à travers le soutien apporté au réseau de formations labellisées « Grande École du Numérique » (GEN). Constituée en Groupement d’Intérêt Public (GIP), la GEN représente une réponse possible aux difficultés d’insertion sociale et professionnelle rencontrées par les jeunes résidant en quartier prioritaire. Elle vise à répondre, sur le territoire national, aux besoins d’emploi dans le secteur du numérique et à favoriser l’insertion sociale et professionnelle des personnes éloignées de l’emploi et de la formation, en particulier des jeunes, des femmes et des publics issus des quartiers prioritaires de la politique de la ville. Ainsi, le label « GEN » soutient le développement de formations au numérique intensives, accélérées et innovantes, qui accueillent tout type de publics, sans condition de diplôme. La contribution annuelle du programme 147 au fonctionnement du GIP est de 200 000 € par an depuis 2017. Au niveau local, les crédits du programme 147 peuvent également être alloués au financement d’actions d’accompagnement social mises en place dans le cadre des formations, ou la mise en place d’opérations de sourcing d’apprenants résidant en QPV.
 
@@ -5900,7 +5728,6 @@ Ainsi, portés par le programme 103 « Accès et retour à l’emploi », les 
 Par ailleurs, dans le cadre de la mobilisation nationale pour les habitants des quartiers, le Gouvernement a annoncé le fléchage de 2 Md€ du PIC pour le financement de parcours de formation qui bénéficieront à 150 000 jeunes sans qualification et à 150 000 chômeurs de longue durée, résidant dans les quartiers, d’ici 2022. Pour atteindre ces objectifs, les habitants des QPV devront représenter au moins 15 % des bénéficiaires des Pactes Régionaux d’Investissement dans les Compétences mis en œuvre par les régions en lien avec l’État jusqu’en 2022. Les appels à projet « Repérer et mobiliser les invisibles » et « 100 % Inclusion » en partie ciblés sur les QPV contribuent également à cette mobilisation nationale.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 193 -->
 
 Une priorité est également donnée à l’apprentissage : la part des résidents en QPV parmi les apprentis est de 5,7  %, alors que les jeunes de ces quartiers représentent 10,8 % de cette tranche d’âge à l’échelle nationale. L’objectif, d’ici 2022, est de doubler le nombre d’apprentis dans les QPV, grâce en partie au déploiement de 330 000 places de « prépa apprentissage », qui donneront aux futurs apprentis les connaissances et compétences requises : savoir-faire de base, savoir être et savoir travailler en entreprise. Ces formations seront déployées en priorité dans les QPV. Le budget prévisionnel alloué au déploiement de ces préparations pour quatre ans est de 200 M€, au titre du PIC.
 
@@ -5925,7 +5752,6 @@ Les dispositifs mis en œuvre au titre de ce pilier des contrats de ville ont po
 Les actions financées concernent notamment le soutien à l’ingénierie et à la formation, dans le cadre de la gestion urbaine de proximité (GUP), mais aussi le soutien aux initiatives des habitants, en rapport avec l’amélioration de leur cadre de vie. Il s’agit par ce biais de les associer et de les faire participer, en tant qu’occupants des lieux, aux actions d’amélioration et de préservation de la qualité des logements, des parties communes ou visibles, ainsi que des espaces et équipements publics (auto-réhabilitation des logements, sensibilisation à la propreté ou à la consommation énergétique, aménagements des espaces communs ou des abords, jardins partagés, médiation, appui aux gardiens d’immeubles, etc.) reconnaissant ainsi toute leur place aux côtés des collectivités locales, des bailleurs sociaux et des différents intervenants sur les quartiers.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La réalisation de projets urbains dans les quartiers prioritaires, dans le cadre ou non du nouveau programme national de renouvellement urbain (NPNRU), nécessite également l’association et l’accompagnement des habitants, aux actions et comportements nécessaires pour améliorer et préserver la qualité des logements, des parties communes ou visibles, ainsi que des espaces et équipements publics. A ce titre, les démarches d’auto-réhabilitation accompagnée peuvent notamment concourir à l’amélioration des logements d’un quartier, à la participation des habitants aux politiques publiques, à la qualification professionnelle des parties prenantes ainsi qu’à l’amélioration du lien social. Le développement de telles démarches dans les QPV permet d’intervenir en complément des projets de réhabilitation à la charge des bailleurs sociaux, et contribuent au projet de gestion du quartier.
 
@@ -5954,7 +5780,6 @@ La prise en compte du nouveau périmètre des contrats de ville a modifié sensi
 - intégrer les engagements du droit commun ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 195 -->
 
 - viser une articulation renforcée entre les dimensions urbaines et sociales, d’une part, et l’ensemble des dispositifs de contractualisation territoriale, d’autre part ;
 
@@ -5989,7 +5814,6 @@ Les adultes-relais interviennent en complément des actions traditionnelles, not
 Le bilan de leur intervention est très positif : plus de 20 000 personnes sont mises en relation avec les institutions chaque mois grâce aux adultes-relais ; presque 5 000 familles sont suivies dans le cadre de la médiation scolaire ; quelques 3 500 dysfonctionnements sont constatés annuellement dans le cadre de la veille technique (enquête Itinere Conseil 2018). Il s’agit également de fournir à terme une solution d’insertion sociale et professionnelle aux bénéficiaires des contrats adultes-relais. Des enquêtes réalisées sur les sortants du dispositif au cours des dernières années montrent que près de la moitié des adultes-relais sont en emploi et 1 adulte-relais sur 10 est en formation, six mois après la sortie du dispositif.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Dans le cadre de « Quartiers d’été », lancé à l’été 2020, 1514 nouveaux postes d’adultes relais ont été créés pour répondre aux enjeux de médiation sociale et d’insertion dans l’emploi pour remédier aux conséquences de la crise sanitaire et du confinement. Le nombre de poste d’adultes-relais s’élève donc désormais à 6514, 1000 postes ayant été créés en 2019 dans le cadre de la mobilisation nationale.
 
@@ -6029,7 +5853,6 @@ L’action 02 regroupe la subvention de l’Établissement pour l'insertion dans
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 197 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6058,7 +5881,6 @@ Il a été remplacé par le dispositif « zone franche urbaine-territoires entre
 La totalité de la dette du programme 147 envers les caisses de sécurité sociale a pu être soldée en 2019 et le montant versé en 2020 couvre les estimations faites courant 2020 par les caisses de sécurité sociales. Le montant prévu pour 2021, à hauteur de 4,8 M€, est égal aux dernières prévisions.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -6102,7 +5924,6 @@ L’action 03 porte la masse salariale des délégués des préfets (cf supra p
 Cette action porte la contribution apportée par l’État au financement du nouveau programme national de renouvellement urbain (NPNRU) mis en place par l’Agence nationale de rénovation urbaine (ANRU). L'État contribue au doublement du programme, à hauteur de 1 Md€.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 199 -->
 
 <!-- tableau id=p199-t150 pages=199 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6143,14 +5964,12 @@ Concernant les autres programmes confiés à l’ANRU, le budget 2020 de l’ANR
 - 14 M€ d’AE et de 35 M€ de CP consacrés au programme national de requalification des quartiers anciens dégradés (PNRQAD) qui a pour objectif de traiter les quartiers anciens concentrant les situations d’habitat indigne, sociales et urbaines les plus difficiles au moyen d’une action globale et intégrée de transformation durable. Ce programme prévoit la réalisation de 25 000 logements locatifs conventionnés et de 5 000 places de logements adaptés ou d’hébergement, la réhabilitation de 60 000 logements privés, le traitement d’immeubles en recyclage foncier, des travaux d’aménagement de proximité et d’équipements publics. Au total, les moyens financiers alloués à la mise en œuvre de ce programme, dans son périmètre actuel, s’élèvent à 400 M€, dont 150 M€ apportés par l’ANRU ;
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - l’ANRU a également été retenue pour la mise en œuvre de certaines dépenses du programme d'investissements d'avenir (PIA), en application de la loi de finances rectificative n° 2010-237 du 9 mars 2010 et de sa version modifiée issue de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. Le budget 2020 prévoit 1,8 M€ en AE et 1,9 M€ en CP pour couvrir les dépenses de fonctionnement de ces programmes.
 
 En 2021, 15 M€ sont prévus sur le programme 147 pour financer le NPNRU.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 201 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -6189,7 +6008,6 @@ Le programme 147 prévoit :
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6214,7 +6032,6 @@ L’action 08 « Plan chlordécone en Martinique et en Guadeloupe » sera marq
 L'action 09 « Plan Littoral 21 » traduit la mobilisation de l’État en faveur du développement du territoire littoral de l'Occitanie dans le cadre du "plan littoral 21 pour la Méditerranée" dont le premier accord-cadre a été signé en mars 2017 entre l’État, le conseil régional d'Occitanie et la Caisse des dépôts et consignations. Ce plan se décline autour de trois axes : la résilience écologique (réchauffement climatique, transition énergétique, etc.), l’économie dans toutes ses dimensions sous la double approche de l’innovation et de l’irrigation du territoire en profondeur (agriculture, pêche, conchyliculture, tourisme, éolien flottant, numérique, activités sportives, etc.) et la cohésion sociale (réhabilitation des stations, logement, requalification des espaces urbains, patrimoine naturel et culturel).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Interventions territoriales de l'État Programme n° 162 205 -->
 
 L'action 10 « Fonds interministériel pour la transformation de la Guyane » porte la majorité des mesures inscrites, au titre de la participation de l’État, dans le contrat de convergence et de transformation (CCT) de la Guyane signé le 8 juillet 2019 avec le président de la collectivité territoriale de Guyane, en vue de réduire les écarts de développement avec l’Hexagone. Les 5 volets du contrat couvrent la cohésion des territoires, la mobilité multimodale, les territoires résilients, les territoires d’innovation et de rayonnement ainsi que la cohésion sociale et l’employabilité.
 
@@ -6234,7 +6051,6 @@ L’action 12 « Service d’incendie et de secours de Wallis-et-Futuna » port
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6279,7 +6095,6 @@ A compter de 2018, le calcul de l’indicateur est effectué en deux temps  : m
 L’indicateur reste donc le même mais les objectifs ont été adaptés à chaque baie et les modalités de calcul ajustées, ce qui conduit à afficher une trajectoire différente pour une ambition qui demeure inchangée.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 207 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6320,7 +6135,6 @@ Mode de calcul :
 - au numérateur : nombre d’analyses réalisées non conformes aux limites maximales de résidus de chlordécone ;
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - au dénominateur : nombre d’analyses, réalisées dans le cadre des plans de surveillance, des denrées végétales, animales d’origine terrestre ou issues de la production halieutique.
 
@@ -6341,7 +6155,6 @@ Les prévisions pour les denrées végétales traduisent la diminution progressi
 Les résultats observés pour la production halieutique sont plus fluctuants et doivent être interprétés avec prudence, car le grand nombre et la forte hétérogénéité des espèces et des zones de pêche rendent les résultats très variables. Les résultats de cet indicateur ne peuvent donc être analysés que sur le long terme. Le renforcement des contrôles et la structuration du secteur de la pêche devraient permettre une amélioration progressive.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 209 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6378,7 +6191,6 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6413,7 +6225,6 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 211 -->
 
 <!-- tableau id=p211-t226 pages=211 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6434,7 +6245,6 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6466,7 +6276,6 @@ Le programme des interventions territoriales de l’État accueille une nouvelle
 Les modifications apportées visent à prendre en compte l’évolution de périmètre du programme , soit la clôture de l’action 06 – plan gouvernemental pour le Marais poitevin, la création de l’action 12 – service d’incendie et de secours de Wallis-et-Futuna ainsi que les ajustements de périmètres des actions 02 – eau et agriculture en Bretagne (suppression de l’axe 4 en raison de la fin du plan d’urgence nitrate) et 08 – volet territorialisé du plan national d’action chlordécone (création de l’axe 5 pour la mise en place du futur plan IV).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 213 -->
 
 <!-- tableau id=p213-t136 pages=213 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -6487,7 +6296,6 @@ Les modifications apportées visent à prendre en compte l’évolution de péri
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6528,14 +6336,12 @@ Les engagements non couverts par des crédits de paiement au 31 décembre 2020 s
 - 2,56 M€ au titre de l’action 11 « Reconquête de la qualité des cours d’eau en Pays de la Loire » ;
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 215 -->
 
 S’agissant du volet « transport » du PEI, financé par des crédits de l’Agence de financement des infrastructures de transport de France (AFITF), rattachés par voie de fonds de concours à l’action 04 du programme 162, 129,12 M€ de restes à payer qui devraient être constatés au 31 décembre 2020 seront couverts par l’AFITF.
 
 S’agissant des volets du contrat de convergence et de transformation de la Guyane, financés par des crédits rattachés par voie de fonds de concours à l’action 10 du programme 162, 3,63 M€ de restes à payer qui devraient être constatés au 31 décembre 2020 seront couverts par l’AFITF (2,83 M€) et l’Office français de la biodiversité (0,8 M€).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6571,7 +6377,6 @@ L’action « Eau - agriculture en Bretagne » est articulée autour des 4 axe
 -Axe 5   : Lutter contre la prolifération des algues vertes.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 217 -->
 
 <!-- tableau id=p217-t150 pages=217 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6615,7 +6420,6 @@ Dans le cadre de la programmation du FEADER, et en vue d’atteindre les objecti
 Les modalités précises de mise en œuvre des MAEC ne sont pas encore connues pour 2021 (cf. évolution à venir du PDRB du fait de la réforme en cours de la PAC). La programmation prévoit la reconduction des contrats des exploitations agricoles dont l’engagement arrive à terme en 2020.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### AXE 2 : Mesurer l’évolution de la situation environnementale des milieux et faire appliquer des solutions collectives par l’action réglementaire
 
@@ -6648,7 +6452,6 @@ Par ailleurs, le soutien apporté aux communes pour le ramassage, le transport e
 Deux évaluations du PLAV sont en cours. La première, interne au plan et confiée à un bureau d’études, vise à réaliser une évaluation à mi-parcours du plan portant sur les moyens déployés. Une évaluation de politique publique est par ailleurs conduite par la Cour des comptes et la Chambre régionale des comptes de Bretagne. Les conclusions de ces deux évaluations, attendues en octobre ou novembre 2020, permettront d’ajuster le plan.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 219 -->
 
 ### ACTION 40,9 %
 
@@ -6689,7 +6492,6 @@ Piloté par le préfet de Corse, en relation étroite avec la collectivité de C
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits ouverts sont des crédits d’intervention versés aux collectivités territoriales maîtres d’ouvrage des investissements. Les crédits prévus contribueront en 2021 au financement des opérations relevant des conventions d’application du PEI, sur les axes suivants :
 
@@ -6730,7 +6532,6 @@ Outre le PITE, plusieurs organismes interviennent dans la mise en œuvre du PEI�
 - le Fonds d'amortissement des charges d'électrification (FACÉ) pour la remise à niveau des réseaux d’électrification rurale.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 221 -->
 
 ### ACTION 7,3 %
 
@@ -6772,7 +6573,6 @@ Le plan IV est déployé dans le cadre d’un axe 5 : mesures du plan chlordéc
 Celui-ci se décline en 8 stratégies, dont le contenu et les financements seront validés à l’issue d’une consultation locale qui interviendra fin 2020.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p222-t150 pages=222 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6823,7 +6623,6 @@ Il s’agira, en 2021, de solder les restes à payer.
 Cet axe du plan chlordécone III a pour objectif d’accompagner les professionnels dont l’activité est impactée par la pollution au chlordécone. Il s’agira, en 2021, de solder les restes à payer.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 223 -->
 
 ### AXE 5 : Mesures du plan chlordécone IV
 
@@ -6861,7 +6660,6 @@ A ce jour, en Occitanie, le plan littoral 21 est articulé autour des 3 axes sui
 -Axe 3  : Pour un littoral symbole d’attractivité, d’accueil et de cohésion.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p224-t150 pages=224 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6898,7 +6696,6 @@ La filière halieutique est orientée autour de la pêche, de façon contrastée
 Une troisième vague d'appels à projets Avenir Littoral sera lancée en 2021 pour développer des solutions innovantes de gestion des flux en matière de transport (routier, fret, fluvial, maritime) et de fréquentation des territoires, accompagner le développement de la filière agro-alimentaire et la création d’accélérateurs d’entreprises à vocation maritime, promouvoir une économie collaborative et favoriser l’implantation de nouvelles activités économiques. Ces appels à projets, cofinancés avec le conseil régional depuis 2019, constituent un outil désormais reconnu de développement du littoral. Ils financeront la recherche halieutique, le développement du numérique, l’accompagnement de la filière aquaculture, la recherche collaborative et les stratégies d’innovation. Ces financements entreront dans le cadre particulier de la nécessaire adaptation de l’économie littorale aux enjeux dans ces domaines suite au retour d’expérience de la crise Covid.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 225 -->
 
 Le soutien aux sports nautiques et de glisse dans le cadre de l’appel à projets du plan d’équipement des fédérations sportives se poursuit.
 
@@ -6934,7 +6731,6 @@ La création de l'action 10 "fonds interministériel pour la transformation de l
 Ce dernier, qui se substitue au CPER 2015-2020, résulte de la mise en place d'un Plan de convergence et de transformation, document-cadre prévu par la loi de programmation relative à l'égalité réelle Outre-mer et portant autres dispositions en matière sociale et économique, dite « loi EROM », promulguée le 28 février 2017. Cette loi résulte de constats partagés quant aux difficultés économiques et sociales que connaissent les territoires ultra-marins. Elle vise donc la mise en œuvre d'un droit à l’égalité réelle pour ces territoires. Il s’agit de « résorber les écarts de développement en matière économique, sociale, sanitaire, de protection et de valorisation environnementale » entre l’Hexagone et les Outre-mer et « de réduire les écarts de niveaux de vie et de revenus constatés au sein de chacun d’entre eux ».
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Parmi les mesures phares déclinées par la loi EROM pour atteindre ces objectifs, les plans et contrats de convergence, fruit d'un travail de co-construction entre l’État et les cosignataires, sont fondamentaux puisque ce sont les instruments de mise en œuvre opérationnelle de cette loi. Pour la Guyane, les cinq cosignataires sont la collectivité territoriale de Guyane (CTG) et les quatre établissements publics de coopération intercommunale.
 
@@ -6977,7 +6773,6 @@ L’action 10 « fonds interministériel pour la transformation de la Guyane �
 Ce volet comprend les actions visant à renforcer la cohésion des territoires de la Guyane en poursuivant les dynamiques initiées dans le volet aménagement durable et soutien aux dynamiques territoires du CPER 2015-2020. Le contrat de convergence doit permettre d’articuler et de coordonner les différentes contractualisations, qu’elles concernent le niveau régional ou intercommunal. L’enjeu est d’améliorer l’action publique au plus près de la vie quotidienne des habitants, conformément aux objectifs de la Loi EROM.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 227 -->
 
 Pour cela, trois objectifs stratégiques sont visés pour la période 2019-2022 :
 
@@ -7018,7 +6813,6 @@ Les crédits contractualisés ont vocation à permettre de conclure une conventi
 - le développement et la modernisation des unités de traitement des déchets déjà existantes dans un objectif de mise à niveau technique par rapport aux nouveaux enjeux industriels et économiques nationaux.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En 2021, il est prévu de mobiliser 1,4 M€ en AE/CP, notamment sur les projets suivants : plateforme de compostage de Kourou, étude et travaux pour la transformation du quai de transfert de Saint Georges en déchetterie, étude et travaux éco-carbets, réhabilitation de l’installation de stockage des déchets non dangereux (ISDND) de Kourou.
 
@@ -7065,7 +6859,6 @@ Objectif stratégique 1: Lutte contre les violences sexistes et sexuelles; promo
 Objectif stratégique 3 : Développement des filières à enjeu, déploiement des accords de branche et d'entreprise , mise en réseau des acteurs de l’orientation et de la professionnalisation (CARIF-OREF) et amélioration des besoins en compétences (ARACT).
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 229 -->
 
 ### ACTION 0,1 %
 
@@ -7111,7 +6904,6 @@ La mobilisation des maîtrises d’ouvrage est capitale pour lancer des programm
 Un accompagnement supplémentaire des services de l’État est nécessaire pour répondre aux initiatives proposées par les territoires.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 C’est notamment le cas sur la gestion quantitative, où un pacte ambitieux est en cours d’élaboration entre la profession agricole, les structures de bassins versants, les associations environnementales, les collectivités territoriales et l’État afin de bâtir pour chaque territoire un plan d’actions opérationnel permettant de mieux connaître la ressource et les prélèvements, et de mettre en place une gestion collective pour résorber les déficits quantitatifs.
 
@@ -7164,7 +6956,6 @@ Les principales actions concerneront :
 - le développement d'outils numériques pour les services de l'État et d'outils de communication sur les enjeux eau.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 231 -->
 
 ### ACTION 3,1 %
 
@@ -7205,7 +6996,6 @@ L’action 12 « service d’incendie et de secours de Wallis-et-Futuna » porte
 Les crédits seront versés, par voie de subvention, au budget annexe du Territoire créé spécialement pour la gestion du service d’incendie et de secours de Wallis-et-Futuna.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à divers services de l'État ou organismes gérant des services publics
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -126,7 +123,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 Avances à divers services de l'État ou organismes gérant des services BILAN DE LA PROGRAMMATION PLURIANNUELLE publics Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -163,7 +159,6 @@ L’indicateur donne le nombre d’avances ayant donné lieu à :
 L’objectif est le strict respect de la durée initiale de l'avance pour toutes les avances accordées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l'État ou organismes gérant des services publics Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -203,7 +198,6 @@ Précisions méthodologiques (a) Sur le programme 824, les avances successivemen
 Source des données : Direction générale du Trésor.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 Avances à divers services de l'État ou organismes gérant des services BILAN DE LA PROGRAMMATION PLURIANNUELLE publics Mission 11 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -212,7 +206,6 @@ Les résultats de l'indicateur de respect de la règle de neutralité budgétair
 Les avances constituent un relais financier provisoire pour les bénéficiaires qui doivent respecter l’échéancier de remboursement établi lors de leur octroi initial. Les résultats de l’indicateur de respect des conditions de financement et de durée des avances du Trésor sont conformes aux prévisions pour trois sous-indicateurs sur quatre. Premièrement, la cible des avances ayant donné lieu, au cours de l’année, à renouvellement fixée à zéro a été atteinte. Elle avait été fixée à zéro car les avances n’ont en principe pas vocation à être renouvelées. De même, les cibles des avances ayant donné lieu, au cours de l’année, à décision de recouvrement immédiat ou à des poursuites effectives et des avances ayant donné lieu à une constatation de perte probable fixées à zéro ont été atteintes. Enfin, les bénéficiaires ont respecté les échéanciers de remboursement à l’exception de la Cité de la Musique dont l’avance accordée en 2009 n'a pas encore été remboursée en totalité.Toutefois, les travaux de rééchelonnement menés depuis 2017 ont abouti à la fin de l’année 2018 à un accord avec le Ministère de la Culture, tutelle de l’établissement, dont la mise en œuvre n’interviendra cependant qu’en 2019. En conséquence, bien que la cible ne soit pas atteinte en 2018, l’objectif de rééchelonner la dette de la Cité de la Musique devrait être réalisé en 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -248,7 +241,6 @@ Sur le programme 823, la consommation de crédits de paiement a été inférieur
 - Un écart de solde positif de 215,0 M€ pour FranceAgrimer. En effet, le montant des avances a été moindre mais le remboursement a été plus étalé dans le temps que ce qui avait été supposé conventionnellement lors de la LFI. En dépenses, l'amélioration est de 270 M€. L'avance de 80 M€ prévue en LFI dans le cadre du financement du Fonds européen d'aide aux plus démunis (FEAD) a été octroyée et consommée en totalité en exécution. En revanche, l'avance de 270 M€ prévue en LFI dans le cadre des dispositifs agricoles financés par FranceAgrimer a été engagée à hauteur de 60 M€ mais n'a pas été décaissée. En recettes, la dégradation du solde s'élève à 55 M€ en raison d'une recette non perçue de 100 M€ et d'un remboursement anticipé de 45 M€. Une recette de 100 M€ était inscrite en LFI en remboursement de l'avance accordée au FEAD en 2017, dont le montant finalement mobilisé par le FEAD s'élève à 65 M€. Compte tenu des difficultés de trésorerie du FEAD, le remboursement de l'avance a été reporté à l'exercice 2019. Par ailleurs, FranceAgrimer a remboursé en 2018 une avance de 45 M€ dont le remboursement était prévu en 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET RECETTES publics Mission 13 -->
 
 - Un écart de solde négatif de 2,5 M€ pour l’Institut national de recherches archéologiques préventives (INRAP). Celui-ci procède du remboursement par l'INRAP à la fin de l'exercice 2017 de l'intégralité de sa dette, soit 15 M€, contre une recette initiale attendue en LFI de 2,5 M€.
 
@@ -257,7 +249,6 @@ Sur le programme 823, la consommation de crédits de paiement a été inférieur
 Sur le programme 824, l'amélioration de 70,0 M€ provient de moindres recettes (-17,2 M€) et de moindres dépenses (-87,2 M€). En LFI, un remboursement de 190,0 M€ a été inscrit au titre du BACEA pour un remboursement en exécution de 172,8 M€. L’écart de recette de -17,2 M€ provient de l’annulation d’un remboursement anticipé. L'avance de 87,2 M€ prévue en LFI n'a pas été octroyée en raison de la bonne situation de la trésorerie du BACEA, améliorée par le dynamisme de ses ressources propres.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -292,7 +283,6 @@ Les remboursements de cinq organismes diffèrent de la prévision :
 - en LFI, le montant de remboursement attendu de l’Agence de l'enseignement français à l'étranger (AEFE) était de 2,4 M€. Le montant de recettes s’élève finalement à 3,1 M€. L’écart de +0,63 M€ provient du montant de l’avance octroyée le 28 décembre 2017 (6,8 M€) dont le remboursement en 2017 n’a pas été pris en compte en LFI. Les avances octroyées à l’AEFE étant remboursées sur une durée moyenne de 10 ans, l’impact annuel sur les recettes de l’État en 2018 s’élève à 0,63 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET RECETTES publics Mission 15 -->
 
 - Le montant de remboursement de la Cité de la Musique inscrit en LFI est 4,5 M€, or les recettes s’élèvent à 4,0 M€. La moindre recette de 0,5 M€ provient d’un versement de la Cité de la Musique inférieur aux prévisions.
 
@@ -313,7 +303,6 @@ En 2018, le montant remboursé par le BACEA n’a pas été conforme à la prév
 En l'absence de besoin de l'Office national d'indemnisation des victimes d'accidents médicaux (ONIAM), aucune avance n'a été octroyée depuis la création du programme 825. Par conséquent,  aucune recette n'a été encaissée sur ce programme.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -344,7 +333,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS publics Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -362,7 +350,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -380,7 +367,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 821 -->
 
 # Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
@@ -395,7 +381,6 @@ En l'absence de besoin de l'Office national d'indemnisation des victimes d'accid
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -408,7 +393,6 @@ Les avances de ce programme s’inscrivent dans le cadre particulier du mode de 
 Conformément aux règles financières applicables en matière d’avances, fixées par l'article 24 de la loi organique relative aux lois de finances (LOLF), l’opération de préfinancement des aides agricoles communautaires par des avances du Trésor est neutre financièrement pour l’État.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -443,7 +427,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -470,7 +453,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -488,7 +470,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -527,7 +508,6 @@ Les autorisations d’engagements non couvertes par des paiements n’ont pas vo
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -563,7 +543,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -574,7 +553,6 @@ Les engagements non couverts par des paiements au 31/12/2018 (R6)sont nuls. En e
 De même, les engagements 2018 non couverts par des paiements au 31/12/2018 ont été annulés au tout début de l’exercice 2019, une fois acquis qu’il n’y ait plus de besoin. Par conséquent, cette annulation ne figure pas dans les comptes de l’État dans l’arrêté des comptes au 31/12/2018.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -614,7 +592,6 @@ La loi de finances initiale a ouvert sur ce programme 16 000 M€ de crédits en
 Le schéma de préfinancement des aides agricoles communautaires combine ainsi avances du Trésor et emprunt bancaire. Le but est de concilier le besoin de financement de l’ASP, en minimisant ses frais financiers, avec les contraintes de trésorerie de l’État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -629,7 +606,6 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 Comme précisé dans « les éléments transversaux au programme », le montant des autorisations d’engagement effectivement consommées est 16 000 M€. Néanmoins, le montant de crédits d’autorisations d’engagement consommés affiché est 14 012 815 337 €. En effet, il est minoré des montants d’autorisations d’engagements non couvertes par des paiements au cours des exercices antérieurs ayant fait l’objet d’une annulation en 2018.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 823 -->
 
 # Avances à des organismes distincts de l'État et gérant des services publics
 
@@ -644,7 +620,6 @@ Comme précisé dans « les éléments transversaux au programme », le montant 
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -661,7 +636,6 @@ Les avances de moyen terme doivent financer exclusivement des dépenses d’inve
 L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Elle veille dans la limite de ses prérogatives au respect des règles d’utilisation des avances du Trésor, notamment leur remboursement à la date prévue. Cependant, elle n’assure pas la tutelle des organismes bénéficiaires de l’avance. Elle dispose de moyens limités pour contraindre un service bénéficiaire au remboursement de l’avance.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -696,7 +670,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -723,7 +696,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -741,7 +713,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -762,7 +733,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -809,7 +779,6 @@ Néanmoins, le montant de crédits d’autorisations d’engagement consommés a
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -845,7 +814,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -856,7 +824,6 @@ Les engagements non couverts par des paiements au 31/12/2018 (R6) sont nuls. En 
 De même, les engagements 2018 non couverts par des paiements au 31/12/2018 ont été annulés au tout début de l’exercice 2019, une fois acquis qu’il n’y ait plus de besoin. Par conséquent, cette annulation ne figure pas dans les comptes de l’État dans l’arrêté des comptes au 31/12/2018.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -894,7 +861,6 @@ Les crédits sont répartis en quatre enveloppes.
 Comme précisé dans « les éléments transversaux au programme », le montant des autorisations d’engagement effectivement consommées en 2018 est 231 300 001 €. Néanmoins, le montant de crédits d’autorisations d’engagement consommés affiché est 143 375 655 €. En effet, il est minoré des montants d’autorisations d’engagements non couvertes par des paiements au cours des exercices antérieurs ayant fait l’objet d’une annulation en 2018.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 824 -->
 
 # Avances à des services de l'État
 
@@ -909,7 +875,6 @@ Comme précisé dans « les éléments transversaux au programme », le montant 
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l'État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -924,7 +889,6 @@ En effet, les avances substituent à un financement bancaire ou obligataire obte
 Un tel mode de financement n’a cependant pas vocation à être pérenne, conformément à la loi organique relative aux lois de finances (LOLF), dont l’article 24 dispose que « les avances sont accordées pour une durée déterminée ». Le recours par le BACEA aux avances du Trésor permet de concourir au financement de ses investissements en complément de l'autofinancement dégagé.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -959,7 +923,6 @@ Un tel mode de financement n’a cependant pas vocation à être pérenne, confo
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l'État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -986,7 +949,6 @@ Un tel mode de financement n’a cependant pas vocation à être pérenne, confo
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 43 -->
 
 <!-- tableau id=p043-t237 pages=43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1004,7 +966,6 @@ Un tel mode de financement n’a cependant pas vocation à être pérenne, confo
 (*) y.c. FDC et ADP
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1037,7 +998,6 @@ Le montant d’autorisations d’engagement effectivement consommées en 2018 es
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 45 -->
 
 <!-- tableau id=p045-t161 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1073,7 +1033,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1084,7 +1043,6 @@ Les engagements non couverts par des paiements au 31/12/2018 (R6) sont nuls. En 
 De même, les engagements 2018 non couverts par des paiements au 31/12/2018 ont été annulés au tout début de l’exercice 2019, une fois acquis qu’il n’y ait plus de besoin. Par conséquent, cette annulation ne figure pas dans les comptes de l’État dans l’arrêté des comptes au 31/12/2018.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1112,7 +1070,6 @@ Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploit
 Comme précisé dans « les éléments transversaux au programme », le montant des crédits d’autorisations d’engagement effectivement consommés en 2018 est égal à 0. Néanmoins, le montant de crédits d’autorisations d’engagement consommés affiché est – 6 000 000 €. En effet, il est minoré des montants  d’autorisations d’engagements non couvertes par des paiements au cours des exercices antérieurs ayant fait l’objet d’une annulation en 2018.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 825 -->
 
 # Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex
 
@@ -1127,7 +1084,6 @@ Comme précisé dans « les éléments transversaux au programme », le montant 
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1140,7 +1096,6 @@ La loi de finances rectificative pour 2011 a instauré un mécanisme de solidari
 En outre, comme le permet l’article 24 de la loi organique relative aux lois de finances, le décret n° 2013-909 du 10 octobre 2013 exonère d’intérêts les avances de l’État à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1173,7 +1128,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1198,7 +1152,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 53 -->
 
 <!-- tableau id=p053-t237 pages=53 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1216,7 +1169,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 (*) y.c. FDC et ADP
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1246,7 +1198,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de JUSTIFICATION AU PREMIER EURO l'indemnisation des victimes du Benfluorex Programme n° 825 55 -->
 
 <!-- tableau id=p055-t161 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1281,7 +1232,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 

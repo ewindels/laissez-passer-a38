@@ -155,7 +155,6 @@ Elle présente de plus les besoins de trésorerie des régimes et organismes hab
 Enfin, une dernière partie (partie 7) apporte des précisions méthodologiques quant à la construction des agrégats présentés dans cette annexe, et présente l’évolution de la répartition des impositions affectées à la sécurité sociale.
 
 <!-- p. 8 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 ## PARTIE 1 - Les comptes de l’exercice 2021
 
@@ -176,7 +175,6 @@ Les recettes ont progressé de 9,2%; elles auraient progressé de 8,0% en neutra
 Le rendement des impôts et taxes, qui ont aussi bénéficié très largement de l’amélioration de la conjoncture, a en outre été porté par l’attribution de 0,92 pt de TVA supplémentaire par rapport à 2020, relevant de la compensation des dons de vaccins et du financement européen du plan d’investissement. Au total, l’agrégat des recettes fiscales et des autres contributions sociales a augmenté de 11,3% en 2021 (8,1% à périmètre constant). En sens inverse, les transferts ont connu un fort repli (-30,6%), en contrecoup du transfert exceptionnel de 5,0 Md€ versé en 2020 par le FRR au régime général au titre la soulte des industries électriques et gazières (IEG).
 
 <!-- p. 9 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 #### 1.2. Le compte de résultat des régimes obligatoires de base de sécurité sociale par branche
 
@@ -191,7 +189,6 @@ L’excédent de la branche AT-MP s’est élevé à 1,3 Md€ en 2021, après u
 Le solde de la CNSA s’est établi à +0,3 Md€ en 2021, après un déficit de 0,6 Md€ en 2020. Les prestations liées à l’OGD ont progressé de 4,9% en 2021 reflétant les dépenses supplémentaires liées à la montée en charge des accords du Ségur de la santé, soit 2,6 Md€ en 2021, tandis que les surcoûts dédiés à la lutte contre la Covid-19 se sont repliés en 2021 (-1,3 Md€ par rapport à 2020). Par ailleurs, l’intégration des dépenses d’allocation d’éducation de l’enfant handicapé (AEEH), antérieurement financées par la branche famille, ont contribué pour 4,1 points à l’évolution des dépenses de la branche. Les transferts aux départements, qui couvrent les concours financiers de la branche autonomie au titre du financement d’une partie de l’allocation personnalisée d’autonomie (APA) et de la prestation de compensation du handicap (PCH), du fonctionnement des maisons départementales des personnes handicapées (MDPH) et des actions des conférences départementales des financeurs, ont poursuivi leur croissance (+5,2%). Ces transferts ont été tirés par l’APA, dont les concours bénéficient directement du rendement des recettes en étant indexés sur la progression de celles-ci, et par la conférence des financeurs. Les crédits d’investissement dans les établissements pour personnes âgées sont passés de 0,1 Md€ en 2020 à 0,6 Md€ en 2021 dans le cadre du Ségur de la santé. Les produits de la CNSA ont progressé en 2021 de 14,3%. Le surcroît de CSG, en remplacement de la dotation ONDAM, a apporté 26,9 Md€ de recettes à la CNSA. La CSG est ainsi devenue en 2021 la principale recette de la branche et s’est élevée à 29,0 Md€ après 2,1 Md€ en 2020. L’ensemble du rendement des recettes de CSG a bénéficié de la reprise économique. En revanche, la crise a pesé sur le recouvrement de la CSG sur les revenus d’activité, entraînant une hausse conjoncturelle des restes à recouvrer et, en conséquence, des provisions pour dépréciation de créances. Toutefois, la CNSA a bénéficié en 2021 d’une fraction de taxe sur les salaires en provenance de la CNAM (3,81%, soit 0,6 Md€), afin de lui compenser ce surcoût, ainsi que pour couvrir les dépenses de gestion administrative que la CNSA destine à l’Acoss au titre du recouvrement de ses recettes. Enfin, la CNSA bénéficie dorénavant d’un transfert en provenance de la CNAM destiné à financer les crédits d’investissement dans les établissements pour personnes âgées, programmés dans le cadre du Ségur de la santé (0,6 Md€).
 
 <!-- p. 10 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 <!-- tableau id=p010-t156 pages=10 -->
 | Tableau 1 ● Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble | - Tableau 1<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble |
@@ -243,7 +240,6 @@ Dans le détail, les dépenses ont été supérieures de 12,1 Md€ à la prévi
 Les recettes ont bénéficié en base des bonnes nouvelles de 2020 et de l’amélioration de la conjoncture en 2021, nettement plus favorable que prévue initialement, dans un contexte d’incertitude liée la crise sanitaire, pour un total sur le niveau des cotisations, contributions et recettes fiscales de 22,8 Md€, soit plus de 12 Md€ de plus que le simple effet base hérité de 2020. La croissance de la masse salariale du secteur privé a ainsi été supérieure de 4,1 pt à la prévision (8,9% contre 4,8% sous-jacent à la trajectoire de la LFSS 2021), contribuant à la hausse des recettes assises sur les revenus d’activité, et celle du PIB valeur supérieure de 1,9 pt (8,2% contre 6,3% en LFSS), jouant positivement sur les recettes fiscales. L’amélioration a été particulièrement marquée sur la TVA, dont l’assiette a progressé de 15,6% contre 9,8% prévu.
 
 <!-- p. 11 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 <!-- tableau id=p011-t142 pages=11 -->
 - **Titre** : Tableau 2 ● Décomposition des écarts aux prévisions de la LFSS pour 2021 (Md€)
@@ -279,7 +275,6 @@ Les dépenses de prestations ont été supérieures de 0,3 Md€ à la prévisio
 [^1]: 1 Chiffres dans une approche comptable de l’Ondam, différents des chiffres présentés par ailleurs dans une approche économique.
 
 <!-- p. 12 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 <!-- tableau id=p012-t075 pages=12 -->
 - **Titre** : Tableau 3 ● Décomposition des écarts aux prévisions de la LFSS pour 2022 (Md€)
@@ -311,7 +306,6 @@ La présente partie de l’annexe 4 a pour objet de développer et de commenter 
 Il fait ainsi apparaître le montant consolidé des déficits cumulés des régimes de base au 31 décembre, traduit dans les fonds propres, et l’endettement financier net, déterminé par différence entre les passifs financiers, principalement portés par la CADES et l’ACOSS, et les actifs financiers constitués de titres de placements et de disponibilités, détenus majoritairement par le FRR.
 
 <!-- p. 13 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 ###### Encadré 1 ● Eclairages méthodologiques
 
@@ -332,7 +326,6 @@ Sur le champ des régimes de base, du FSV, de la CADES et du FRR, le passif net 
 [^1]: 1 A l’exception des comptes de la CADES qui, en raison de l’activité de cette entité, sont établis selon un plan comptable particulier dont les principes sont proches de ceux applicables aux établissements de crédit et institutions financières et de ceux du recueil des normes comptables pour les établissements publics. 2 543,1 Md€ de produits nets constatés au titre de l’exercice 2021 sur le champ des régimes de base et du FSV. 3 Le passif net a reculé de 7,9 Md€ entre 2015 et 2016, de 10,4 Md€ entre 2016 et 2017, de 11,6 Md€ entre 2017 et 2018, puis de 15,6 Md€ entre 2018 et 2019.
 
 <!-- p. 14 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 Cette situation reflète le niveau exceptionnellement élevé, bien que moins dégradé qu’attendu pour 2021, des déficits des régimes de base et du FSV sur les deux derniers exercices (déficit de 39,7 Md€ sur ce champ en 2020 puis de 24,3 Md€ en 2021). De fait, le résultat consolidé sur le périmètre d’ensemble de la sécurité sociale ressort à nouveau déficitaire (- 4,9 Md€, après - 22,9 Md€ en 2020), malgré le résultat annuel de la CADES (+ 17,8 Md€ en 2021, résultat qui traduit sa capacité annuelle d’amortissement des déficits passés) et celui du portefeuille du FRR en nette progression (résultat de + 1,6 Md€ en 2021).
 
@@ -352,7 +345,6 @@ Le financement du passif net de la sécurité sociale est assuré à titre princ
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 <!-- tableau id=p015-t080 pages=15 -->
 - **Titre** : Tableau 5 ● Actif (en M€)
@@ -369,7 +361,6 @@ Le financement du passif net de la sécurité sociale est assuré à titre princ
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 <!-- tableau id=p016-t071 pages=16 -->
 - **Titre** : Tableau 6 ● Passif (en M€)
@@ -430,7 +421,6 @@ Le financement du passif net de la sécurité sociale est assuré à titre princ
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 #### 2.2. L’actif
 
@@ -461,7 +451,6 @@ Enfin, les actifs financiers incluent des créances nettes au titre des instrume
 [^1]: 1 Si dans la majorité des cas, les assurés relèvent à la fois d’un régime de base et d’un régime complémentaire, dans certains régimes spéciaux cette distinction n’a pas lieu et c’est le régime dit « de base » qui assure la totalité de la couverture obligatoire et enregistre à ce titre l’équivalent de réserves de régimes complémentaires (régime de la banque de France et CRPCEN, notamment).
 
 <!-- p. 18 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 ###### L’actif circulant
 
@@ -486,7 +475,6 @@ Les créances à l’égard des organismes de protection sociale (6,4 Md€) cor
 [^1]: 1 Il s’agit essentiellement des créances afférentes au recouvrement pour le compte de l’UNEDIC hors CSG (2,1 Md€), des AOT (0,6 Md€), des fonds de formation (0,2 Md€) et du GIE AGIRC ARRCO (0,2 Md€). Les dépréciations notifiées à ces attributaires hors champ du tableau patrimonial et des LFSS s’élèvent à 1,9 Md€ à fin 2021. 2 Baisse de 9,6 points du taux moyen de dépréciation en 2021 des créances inscrites dans les comptes des URSSAF et des CGSS.
 
 <!-- p. 19 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 Concernant les autres postes de l’actif circulant, les créances de prestations sociales (acomptes et avances sur prestations, créances d’indus ou liées aux recours contre tiers) sur les assurés et les établissements assurant le service des prestations diminuent de 3,5 Md€ (8,6 Md€ fin 2021 contre 12,1 Md€ fin 2020). Leur niveau était particulièrement élevé à la clôture 2020 en raison des avances versées par les CPAM dans le cadre des dispositifs d’indemnisation de la perte d’activité des professionnels de santé (1,1 Md€ d’avances du DIPA en 2020) et de garantie de financement ou de compensation des pertes de recettes des hôpitaux en lien avec la crise sanitaire (2,6 Md€ d’avances AMO et AMC versées en 2020 aux établissements privés). En 2021, les avances versées aux professionnels de santé pour compensation de perte de revenus ont été régularisées, tandis que la redéfinition des modalités d’éligibilité au mécanisme d’avances octroyées aux établissements privés et les suspensions d’activité moins importantes ont permis une récupération plus rapide de ces avances.
 
@@ -499,7 +487,6 @@ Le passif du bilan fait apparaître une dégradation des fonds propres de 6,8 Md
 [^1]: 1 Conformément aux principes comptables applicables à la CADES, les opérations affectant les comptes de bilan et de hors bilan en devises sont réévalués en euros au cours en vigueur à la date d’arrêté. Les comptes d’ajustement en devises permettent de traduire l’effet des variations de valeur des instruments de couverture non dénoués à la clôture dans le cadre de la couverture du risque de change.
 
 <!-- p. 20 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 ###### Encadré 2 ● Le schéma de reprise de dette par la CADES à compter de 2011
 
@@ -530,7 +517,6 @@ Les fonds propres, négatifs à hauteur de 93,5 Md€ au 31 décembre 2021 (cont
 A la clôture 2021, les apports incluent également une dotation de financement de la CADES de 3,6 Md€ inscrite dans les comptes de la CNAM, qui correspond au versement initial de 5 Md€ effectué en 2021 par la CADES pour financer les dotations de la branche maladie du régime général aux établissements de santé, minoré des montants qui ont été repris à hauteur de 1,4 Md€ au résultat 2021 de la branche maladie au même rythme que les versements de dotations aux établissements (voir encadré 3) ;
 
 <!-- p. 21 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 -les réserves (23,5 Md€), au sein desquelles doivent être distinguées, d’une part, les réserves des quelques régimes dont la situation nette reste dans son ensemble positive (3,9 Md€), qui ont une contrepartie en trésorerie et font l’objet de placements, et d’autre part, celles des autres régimes, en particulier le régime général (3,8 Md€), dont la situation nette est négative. Les réserves du FRR (12,6 Md€) représentent le cumul des résultats réalisés par le fonds depuis sa création ;
 
@@ -561,7 +547,6 @@ Dans le contexte de crise, les déficits des régimes de base et du FSV demeuren
 Le report à nouveau du régime général et du FSV, qui reflète les résultats des années antérieures à 2021, redevient négatif fin 2021 (- 3,1 Md€, contre + 1,3 Md€ fin 2020). Les reprises de dettes par la CADES en 2021, d’un montant total de 35 Md€, ont pourtant permis de reconstituer un report à nouveau positif pour le FSV à fin 2021 (+ 0,7 Md€ dans les comptes du fonds, avant affectation du résultat 2021, et + 1,0 Md€ en tenant compte de la régularisation du transfert CADES au titre de 2021 prévue par le décret du 11 janvier 2022). Cependant, elles n’ont fait que limiter la dégradation du report à nouveau négatif de la branche maladie après l’affectation du déficit 2020 (qui atteint – 11,3 Md€ dans les comptes à fin 2021 avant affectation du résultat, et - 9,6 Md€ en tenant compte de la régularisation du transfert prévue par le décret du 11 janvier 2022). Les reports à nouveau de la branche AT-MP, de la branche vieillesse et de la branche famille du régime général demeurent positifs, s’établissant respectivement à 3,3 Md€, 1,2 Md€ et 0,8 Md€ au 31 décembre 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 Les régimes gérés par la CNAVPL, la CRPCEN et la CNBF conservent des fonds propres positifs à fin 2021. Il en est de même de la branche vieillesse des exploitants agricoles depuis la reprise en 2020 par la CADES de ses résultats déficitaires cumulés à fin 2019. S’agissant de la CNRACL, le transfert de la CADES de 1,3 Md€ début 2021 a permis à la caisse de maintenir des réserves au 31 décembre 2021, mais sa situation nette devient négative en raison du déficit 2021 de 1,2 Md€. Les autres régimes de base sont comptablement à l’équilibre en raison des mécanismes d’équilibrage de leurs résultats (selon le cas, intégration financière au régime général, subvention d’équilibre de l’Etat ou affectation d’une ressource fiscale).
 
@@ -600,7 +585,6 @@ Les provisions (21,4 Md€) ont pour principal objet de rattacher au résultat d
 Le poste est relativement stable par rapport à fin 2020 (+ 0,1 Md€ en retraitant l’effet de + 0,5 Md€ lié à l’entrée de la CNSA dans le périmètre du tableau patrimonial en 2021). Les montants restant à verser au titre du dispositif d’indemnisation de la perte d’activité des professionnels de santé libéraux (DIPA), moins élevés qu’en 2020, induisent une baisse des provisions de la branche maladie. Toutefois, cette évolution est contrebalancée par les nouvelles provisions de la branche autonomie relatives aux subventions d’investissement Ségur et aux délégations de fin de campagne aux EPHAD (+0,5 Md€).
 
 <!-- p. 23 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 ###### Le passif financier
 
@@ -623,7 +607,6 @@ Les dettes au titre de prestations sociales constituent près de la moitié du p
 Le passif circulant comprend ensuite des dettes à l’égard des cotisants (4,5 Md€, en légère hausse par rapport à fin 2020) qui correspondent principalement aux avoirs des cotisants (versements excédentaires), aux paiements en attente d’affectation aux comptes cotisants et aux crédits reçus par anticipation affectés à une période déclarative non encore exigible. Comme en 2020, ces dettes incluent par ailleurs la charge à payer de 1 La LFSS pour 2020 fixait le plafond à 39,0 Md€, limite qui a été relevée à 70 Md€ par le décret n°2020-327 du 25 mars 2020 puis à 90 Md€ par le décret n°2020-603 du 20 mai 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 l’ACOSS au titre des aides au paiement des cotisations attribuées aux secteurs affectés par la crise sanitaire, correspondant aux montants déclarés début 2022 au titre des périodes 2021 (0,8 Md€ de dette constatée en miroir du produit à recevoir de l’Etat inscrit à l’actif au titre de ces aides compensées par l’Etat).
 
@@ -638,7 +621,6 @@ Enfin, les dettes de la branche maladie envers diverses entités ne relevant pas
 Les autres passifs (11,2 Md€) incluent les dettes envers des créditeurs divers (3,8 Md€, dont 0,8 Md€ de dettes du réseau de la branche maladie du régime général envers les organismes de liaison étranger), les comptes d’attente (3,7 Md€, dont 2,3 Md€ d’opérations de trésorerie enregistrées par la CNAM avec la Caisse de sécurité sociale de Mayotte, dans l’attente de l’intégration de la CSS dans les comptes du régime général), des dettes résultant de la gestion administrative (2,1 Md€), les produits constatés d’avance correspondant aux prélèvements sociaux recouvrées en 2021 mais dont le fait générateur se rattache à l’exercice 2022 (1,1 Md€) et les comptes d’ajustement de devises de la CADES ( 0,3 Md€). Outre l’évolution des comptes d’ajustement de devises de la CADES (- 1,5 Md€), la baisse globale des autres passifs (- 3,1 Md€ par rapport à fin 2020) s’explique par le fait que des opérations de transferts entre entités au sein du réseau recouvrement (projet de constitution de centres de gestion des comptes des praticiens et auxiliaires médicaux) avaient conduit à enregistrer d’importantes sommes recouvrées en comptes d’attente fin 2020, avant que ces sommes ne soient affectées en 2021 aux comptes des cotisants et réparties entre les attributaires.
 
 <!-- p. 25 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 <!-- tableau id=p025-t054 pages=25 -->
 - **Titre** : Tableau 7 ●Actif et passif circulant par catégorie d’organismes
@@ -683,7 +665,6 @@ Les autres passifs (11,2 Md€) incluent les dettes envers des créditeurs diver
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: Les comptes de l’exercice 2021 -->
 
 <!-- tableau id=p026-t066 pages=26 -->
 - **Titre** : en millions d'euros
@@ -719,7 +700,6 @@ Les autres passifs (11,2 Md€) incluent les dettes envers des créditeurs diver
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Les prévisions pour l’exercice 2022 -->
 
 ## PARTIE 2 - Les prévisions pour l’exercice 2022
 
@@ -740,7 +720,6 @@ La progression des recettes en 2022 (+5,3%) serait avant tout liée à la conjon
 Les cotisations sociales brutes progresseraient de 5,9%, à un rythme inférieur à celui de la masse salariale du secteur privé, malgré la chute des prises en charge de cotisations par l’Etat (-20,2%) liée à la quasi extinction des dispositifs d’exonérations exceptionnelles mis en place pendant la crise sanitaire. Le fort dynamisme des allègements généraux de cotisations patronales, eux aussi soutenus par la fin de l’activité partielle et les hausses du SMIC, modérerait la croissance des cotisations, de même que le contrecoup de la régularisation qui avait très fortement soutenu les cotisations des travailleurs indépendants en 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: Les prévisions pour l’exercice 2022 -->
 
 La CSG brute progresserait de 6,2%. La CSG assise sur les revenus d’activité (6,7%) serait aussi portée par l’assiette du secteur privé et des indépendants, et ralentie par les régularisations intervenues en 2021 et portant sur ces derniers. Le rendement de la CSG prélevée sur les revenus de remplacement (+3,0%) serait soutenu par « l’effet retour » de la revalorisation anticipée des pensions de retraite. Enfin, la CSG assise sur les revenus du capital (+9,2%) bénéficierait d’un rendement dynamique, en particulier sur les revenus du patrimoine, traditionnellement retardés d’une année par rapport à la reprise.
 
@@ -759,7 +738,6 @@ La branche autonomie verrait son solde passer en déficit en 2022, à -0,5 Md€
 Enfin, la branche AT-MP verrait son excédent conforté par des recettes dynamiques (+6,9%), alors que la progression de ses charges demeurerait contenue (+2,5%). Si les prestations sous ONDAM demeureraient dynamiques, les charges de la branche seraient ralenties par la baisse des prises en charge au titre de l’amiante, dont le nombre de bénéficiaires décroit tendanciellement de l’ordre de 10% chaque année.
 
 <!-- p. 29 -->
-<!-- entete-page: Les prévisions pour l’exercice 2022 -->
 
 <!-- tableau id=p029-t054 pages=29 -->
 | Tableau 8 ● Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › Maladie | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › Vieillesse | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › Famille | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › AT-MP | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › Autonomie | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › Régimes de base (Md€) | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › % | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › FSV | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › ROBSS+FS V (Md€) | - Tableau 8<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2022 (en milliards d’euros) et évolution par rapport à 2021 › % |
@@ -808,7 +786,6 @@ En sens inverse, les dépenses de prestations seraient révisées à la hausse d
 [^1]: 1 L’ONDAM comptable inclut les variations de provisions au titre des exercices antérieurs, que l’ONDAM économique rattache au bon exercice. Dès lors, il peut exister des différences entre la prévision comptable (sous-jacente aux agrégats du PLFSS) et l’ONDAM économique qui s’agissant de 2022 ne révise que de 9,1 Md€. Pour plus de détail, se référer à la fiche 2.4 du rapport à la Commission des comptes de la sécurité sociale de juillet 2022.
 
 <!-- p. 30 -->
-<!-- entete-page: Les prévisions pour l’exercice 2022 -->
 
 <!-- tableau id=p030-t121 pages=30 -->
 - **Titre** : Tableau 9 ● Principaux écarts à la LFSS pour 2022 (Md€)
@@ -834,7 +811,6 @@ En sens inverse, les dépenses de prestations seraient révisées à la hausse d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 ## PARTIE 3 - Les prévisions pour l’exercice 2023
 
@@ -873,7 +849,6 @@ Dans le champ de la famille, la revalorisation de 50% de l’allocation de souti
 Dans le champ de l’autonomie, le PLFSS pour 2023 prévoit d’assurer, pour l’habitat inclusif, la transition entre le forfait habitat inclusif et le déploiement de l’aide à la vie partagée (AVP), pour un coût estimé à 0,05 Md€ en 2023. Les deux aides actuelles, le forfait habitat inclusif (FHI) et l’AVP, financent le projet de vie sociale et partagée, mais avec des modalités différentes. Le FHI octroyé par les ARS finance les porteurs de projet, tandis que l’AVP est une aide individuelle versée par les conseils départementaux. La coexistence de ces deux modes de financement est source de complexité. Cette mesure vise à éteindre progressivement le FHI en actant sa suppression à compter du 1er janvier 2025. Les dépenses du département au titre de l’AVP bénéficient d’une participation de la CNSA au titre du 4° de l’article L. 223-8 du code de la sécurité sociale. La mesure prévoit :
 
 <!-- p. 32 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 -l’instauration d’un taux de 65% entre le 1er janvier 2023 et le 31 décembre 2024 pour les départements s’engageant dans l’AVP par la signature d’un accord. Ce taux s’applique pendant 7 années à la programmation prévue dans le cadre de cet accord.
 
@@ -898,7 +873,6 @@ Les mesures de transfert de recettes entre l’Etat et la sécurité sociale con
 Ce gain résulte en pratique de la compensation à la sécurité sociale de la prolongation du dispositif d’exonération lié à l’emploi de travailleurs occasionnels et demandeurs d’emploi (TODE), qui permet aux employeurs de travailleurs saisonniers, dans le secteur agricole notamment, de bénéficier d’une exonération des cotisations patronales. Ce dispositif, intégralement compensé par l’Etat, devait être supprimé au 1er janvier 2023. Dans ce cas, les employeurs concernées auraient recouru aux allègements généraux de sécurité sociale de droit commun, moins favorables que l’exonération antérieure. Or, la réduction générale des cotisations patronales n’étant pas compensée par l’Etat à la sécurité sociale à l’euro près mais au moyen de l’affectation de recettes fiscales (une fraction de la TVA), et l’article L.131-7 du code de la sécurité sociale prévoyant à ce titre une dérogation au principe de compensation budgétaire, la suppression de l’exonération TODE aurait donc permis une économie pour l’Etat mais aurait généré un surcoût – quoique de moindre ampleur – pour les régimes obligatoires de base de sécurité sociale.. La prévision de recettes présentée en commission des comptes reposait donc logiquement sur une hypothèse de coût, pour la sécurité sociale, du fait de cette suppression. L’impact de la crise sanitaire sur l’activité économique et ses conséquences à moyen terme pour de nombreuses entreprises agricoles, combiné à l’impact des multiples crises climatiques (inondations, sécheresse, gel 2021 et 2022) auxquelles se sont rajoutées les conséquences économiques de la guerre en Ukraine conduisent toutefois le Gouvernement à proposer de prolonger ce dispositif d’exonération spécifique (article 7 du projet de loi). Cette mesure représente un coût pour l’Etat, mais un gain pour la sécurité sociale compte tenu de l’hypothèse retenue et exposée ci-dessus, du fait de sa compensation intégrale.
 
 <!-- p. 33 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 Par ailleurs, les modalités de compensation de l’exonération LODEOM seraient revues afin d’harmoniser le mode de compensation de la réduction proportionnelle de 6 points de la cotisation d’assurance maladie. Cette réduction proportionnelle sera désormais intégralement compensée par affectation de TVA alors que, pour les employeurs qui déclaraient des exonérations spécifiques applicables en outre-mer (dites « LODEOM »), elle donnait lieu par exception à une compensation au moyen de crédits budgétaires. comme s’il s’était agi d’une exonération ciblée.
 
@@ -911,7 +885,6 @@ Au total, la fraction de TVA nette affectée à la sécurité sociale passe ains
 Les transferts internes à la Sécurité sociale, neutres sur son solde global, amélioreraient de 2,1 Md€ le solde de la branche maladie et dégraderait celui des branches famille (-2,0 Md€) et AT-MP (-0,1 Md€). La première mesure au bénéfice de la branche maladie est le transfert pérenne du coût des indemnités journalières liées au congé maternité post-natal à la branche famille pour un montant de 2,0 Md€ en 2023. La seconde est la hausse de 0,1 Md€ du transfert au titre de la sous-déclaration des accidents de travail, versé par la branche AT-MP. La hausse de cette dotation permet d’atteindre un montant correspondant au bas de la fourchette d’estimation du coût des sous-déclarations estimé dans son  avis par la Commission chargée de l’évaluation de la sous-déclaration des AT-MP, qui, dans le cadre de son rapport de 2021, s’est fondée sur les dernières données épidémiologiques pour réestimer son ampleur.
 
 <!-- p. 34 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 <!-- tableau id=p034-t112 pages=34 -->
 - **Titre** : Tableau 11 ● Tableau d’équilibre financier pour 2023 (en Md€)
@@ -940,7 +913,6 @@ Les transferts internes à la Sécurité sociale, neutres sur son solde global, 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 #### 2.3. Prévisions de recettes et de dépenses de l’ensemble des régimes de base et du FSV pour 2023
 
@@ -965,7 +937,6 @@ Le déficit de la branche maladie s’établirait à 6,5 Md€ en 2023, soit une
 Après deux années d’amélioration, le déficit de la branche vieillesse des régimes de base et du FSV s’élèverait à 2,7 Md€ en 2023, soit une dégradation de 1,1 Md€ par rapport à 2022. Côté dépense, les revalorisations des pensions interviendraient dans un contexte de ralentissement de l’inflation hors tabac (4,3% en moyenne 1 0,8% correspondant à l’inflation en moyenne annuelle à fin octobre 2022, estimée à 4,8% dans cet exercice, corrigée des 4,0% anticipés au 1er juillet 2022 21,7% correspondant à l’inflation en moyenne annuelle à fin février 2023, estimée à 5,7% dans ces projections, corrigée des 4,0% anticipés au 1er juillet 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 annuelle en 2023 après 5,4% en 2022) et les modalités de revalorisation conduiraient à une nouvelle revalorisation de 0,8% au 1er janvier 2023, qui s’ajouterait à l’effet en année pleine de la revalorisation anticipée de juillet 2022, soit un total de 2,8% en moyenne annuelle. Les  dépenses des régimes de base d’assurance vieillesse progresseraient ainsi de 4,3%, chiffre qui serait supérieur à la progression des recettes de 4,0%. En effet, les recettes continueraient d’être portées par l’évolution contemporaine des prix et des salaires, mais dans un contexte de ralentissement de l’activité et des créations d’emplois. Le solde de la branche serait au demeurant directement affecté par les effets démographiques du vieillissement (augmentation de la taille des générations qui partent à la retraite, cf. partie dépenses) et notamment par la dégradation marquée du solde de la CNRACL.
 
@@ -1012,7 +983,6 @@ Enfin, la branche AT-MP verrait son excédent s’établir à 2,2 Md€, soit un
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ## PARTIE 4 - La dynamique des recettes et des dépenses
 
@@ -1053,7 +1023,6 @@ L’employeur verse la totalité des cotisations dues (part patronale et part sa
 [^1]: 1 Article L. 242-1 du code de la sécurité sociale.
 
 <!-- p. 38 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### 1.1.2. La contribution sociale généralisée (CSG)
 
@@ -1104,7 +1073,6 @@ Par ailleurs, les régimes de Sécurité sociale reçoivent des transferts :
 A ces transferts s’ajoutent de façon plus limitée d’autres produits, comme notamment le résultat des démarches de recours contre tiers.
 
 <!-- p. 39 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Encadré 5 ● Les transferts financiers entre les régimes et branches de la sécurité sociale
 
@@ -1145,7 +1113,6 @@ De plus, depuis la LFSS pour 2018, la branche AT-MP du régime général équili
 ###### Les transferts entre régimes et organismes de sécurité sociale pour assurer la prise en charge de prestations et de dépenses de solidarité
 
 <!-- p. 40 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 La branche vieillesse bénéficie également de transferts depuis le Fonds de solidarité vieillesse (FSV) ou depuis la CNAF pour le financement de dépenses non contributives ou de solidarité qui sont servies par les régimes de retraite de base de la sécurité sociale.
 
@@ -1164,7 +1131,6 @@ Par ailleurs, des fonds et organismes spécifiques, essentiellement le FSV, assu
 L’ensemble de ces flux financiers de compensation ainsi que les autres transferts entre régimes et entre régimes et organismes sont retracés chaque année dans les rapports de la commission des comptes de la sécurité sociale (CCSS).
 
 <!-- p. 41 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Encadré 6 ● Les mécanismes d’intégration financière
 
@@ -1181,7 +1147,6 @@ La LFSS pour 2018 a supprimé le régime social des indépendants (RSI) au 1er j
 Enfin, il convient de noter que ces mécanismes d’équilibrage ne tiennent pas compte par ailleurs de l’existence éventuelle de ressources affectées sous forme de fiscalité qui peuvent dans certains cas avoir un objet similaire.
 
 <!-- p. 42 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 <!-- tableau id=p042-t073 pages=42 -->
 - **Titre** : Tableau 14 ● Modalités d’équilibrage financier des régimes par branche en 2021
@@ -1219,7 +1184,6 @@ Enfin, il convient de noter que ces mécanismes d’équilibrage ne tiennent pas
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 <!-- tableau id=p043-t087 pages=43 -->
 - **Titre** : Tableau 15 ● Transferts d’équilibrage de la branche maladie : part PUMa et part spécifique (M€)
@@ -1238,7 +1202,6 @@ L’article 28 de la loi de financement pour 2018 vient modifier les modalités 
 La branche maladie du régime général n’a en effet pas vocation à supporter les dépenses du régime des marins relatifs aux prestations d’AT-MP, le dispositif de solidarité entre le régime général et le régime des marins devant logiquement, en ce cas, relever de la branche AT-MP. Au regard de ces constats, il a été décidé de mieux identifier le risque AT-MP au sein du régime des marins, afin d’améliorer le suivi de celles-ci dans une logique de prévention, ainsi qu’à clarifier l’imputation au sein du régime général de la dotation d’équilibre perçue au titre de ces dépenses, celle-ci étant désormais imputée à la branche AT-MP et non plus à la branche maladie
 
 <!-- p. 44 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 #### 1.2. La structure des recettes et son évolution
 
@@ -1337,7 +1300,6 @@ En 2020, la structure des recettes a été modifiée par la récession provoqué
 [^1]: 1 Comptablement, les exonérations viennent diminuer les produits de cotisations, et sont compensées par une hausse des cotisations prises en charge par l’Etat. Les aides au paiement ne sont en revanche pas retracées dans les comptes des branches, car elles font l’objet d’une compensation directe de l’Etat à l’Urssaf Caisse nationale.
 
 <!-- p. 45 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 La part de la CSG a diminué de 1 point. La récession a provoqué une baisse importante de la CSG activité et des prélèvements sur les revenus du capital, notamment ceux du placement. Néanmoins, la diminution globale de la CSG toutes assiettes a été atténuée par la forte hausse de la CSG prélevée sur les revenus de remplacement, en raison de l’explosion de l’activité partielle et des indemnités journalières.
 
@@ -1362,7 +1324,6 @@ En 2023, la structure des recettes serait toujours inchangée. L’ensemble des 
 La baisse de la contribution des cotisations sociales et de la CSG (notamment de la CSG sur les revenus d’activité) à l’évolution des recettes reflèterait une croissance moins dynamique de la masse salariale du secteur privé (+4,8% après +8,4%). De plus, s’agissant particulièrement des cotisations sociales, elles seraient encore freinées par le dynamisme attendu des allégements généraux, mais aussi par la baisse des cotisations maladie des travailleurs non-salariés prévue dans la loi en faveur du pouvoir d’achat (cf. 3.1 cotisations). Ce dernier effet est néanmoins neutre sur l’ensemble des recettes puisque compensé par l’affectation d’une fraction de TVA supplémentaires à la branche maladie venant par ailleurs contribuer à la hausse de l’agrégat impôt et taxes attendue à +6,7%.
 
 <!-- p. 46 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Graphique 3 ● Structure des recettes brutes des régimes de base et du FSV de 2002 à 2021
 
@@ -1460,7 +1421,6 @@ Plus globalement, la baisse de la part des cotisations sociales s’explique par
 De 2006 à 2010, un panier de recettes fiscales a été affecté aux organismes de base de sécurité sociale pour compenser les allégements généraux de cotisations. Depuis 2011, les allègements ne sont plus compensés par ce panier, les recettes qui le composaient (droits de consommation des tabacs et alcools, taxe sur les salaires…) ayant été définitivement affectées aux caisses de sécurité sociale selon une clé spécifique. De même, les allégements afférents aux heures supplémentaires et complémentaires, initialement mis en œuvre dans le cadre de la loi TEPA (travail, emploi et pouvoir d’achat), et dont le champ a été réduit en 2013 aux seules cotisations patronales des entreprises de moins de 20 salariés (alors que le dispositif concernait auparavant toutes les entreprises, quel que soit le nombre de salariés et portait également sur les cotisations salariales) sont compensés par l’affectation d’impôts et taxes jusqu’en 2014 (TVA brutes avant 2013, remplacées par l’affectation d’une part de TVA nette depuis) et par dotation budgétaire à compter de 2015. La compensation des allégements en faveur de l’emploi à domicile (déductions forfaitaires) a également été modifiée en 2016, ces exonérations n’étant plus compensées par l’affectation d’une partie de la TVA nette mais étant directement prises en charge par l’Etat par des crédits budgétaires.
 
 <!-- p. 47 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Graphique 4 ● Structure par branche des recettes brutes des régimes de base et du FSV en 2021
 
@@ -1530,7 +1490,6 @@ Les cotisations (y compris cotisations prises en charge par l’Etat) ont repré
 S’agissant des branches maladie et famille, si elles se sont construites à l’origine selon une logique professionnelle (le droit aux prestations étant conditionné à l’exercice d’une activité professionnelle), elles ont progressivement évolué vers une logique de droits fondés sur la seule résidence. De ce fait, leur financement a été progressivement élargi à des ressources basées sur des assiettes plus larges que les salaires. La contribution sociale généralisée (CSG), instaurée en 1991 a ainsi été dès l’origine affectée à la branche famille, puis étendue à la branche maladie en 1997. Elle finance également les avantages non contributifs de retraite via le Fonds de solidarité vieillesse (FSV), et la prise en charge de la perte d’autonomie via la Caisse nationale de solidarité pour l’autonomie (CNSA). La CSG a représenté, en 2021, 23% des ressources de la branche maladie et 24% de celles de la branche famille pour l’ensemble des régimes de base. Sur le même champ, les proportions des cotisations sociales dans les recettes des branches maladie et famille se sont élevées respectivement à 37% et 61%.
 
 <!-- p. 48 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 A noter qu’à partir de l’exercice 2021, les comptes de la CNSA, qui existe depuis 2004, sont intégrés au régime général en tant que nouvelle branche autonomie. La quasi-totalité du financement de cette cinquième branche est constituée de ressources propres. Son intégration au régime général s’est traduite par l'affectation d’une fraction de CSG (jusqu’alors affectée à la CNAM) et d’une fraction de taxe sur les salaires (jusqu’alors affectée à la CNAF) afin qu’elle puisse financer les dépenses relevant de l’ONDAM médico-social et les dépenses d’allocation d’éducation de l’enfant handicapé (AEEH) dont elle a désormais directement la charge. Elle est par ailleurs toujours affectataire de la contribution solidarité autonomie (CSA) et de la contribution additionnelle de solidarité pour l’autonomie (CASA), assises respectivement sur les revenus d’activité des salariés et sur ceux des retraités. La contribution de la CSG dans les recettes de la branche autonomie des régimes de base s’est établie en 2021 à 88%. La part de son financement assise sur les recettes fiscales a été de 11% sur le même champ.
 
@@ -1543,7 +1502,6 @@ Certaines branches bénéficient en outre de transferts versés par d’autres b
 Le montant des recettes des ROBSS et du FSV s’est élevé à 543,0 Md€ en 2021, en hausse de 9,2% sous l’effet essentiellement du rebond de l’économie, mais aussi de l’intégration de la CNSA en tant que 5ème branche de la sécurité sociale (cf. tableau 16). Ces produits augmenteraient 5,3% en 2022 sous l’effet de la poursuite de l’activité mais aussi de la forte inflation. Ils progresseraient encore de 4,1% en 2023, dans un contexte d’inflation toujours élevée, mais de ralentissement de l’activité. Les principaux facteurs explicatifs de ces évolutions sont détaillés par grandes catégories de recettes ci-après.
 
 <!-- p. 49 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Tableau 16 ● Détail des montants et de l’évolution des produits nets consolidés, par type de recette (champ ROBSS +FSV)
 
@@ -1578,7 +1536,6 @@ En 2019, le produit brut des cotisations assises sur les revenus d’activité a
 En contrepartie de la suppression du CICE et du CITS au 1er janvier 2019, les cotisations patronales maladie ont été réduites de 6 points pour les rémunérations n’excédant pas 2,5 SMIC (qui était également le plafond applicable pour le bénéfice du CICE). Ainsi, en 2019, les entreprises éligibles ont bénéficié à la fois du CICE au titre des rémunérations versées en 2018, et d’une diminution de cotisations maladie d’un montant équivalent au titre des rémunérations versées en 2019. Aussi, la réduction sur les bas salaires a été élargie de manière à y inclure la quasi-totalité des contributions patronales. Les cotisations patronales au titre de la retraite complémentaire ont été intégrées aux allègements généraux à compter du 1er janvier 2019 et les cotisations patronales chômage à partir du 1er octobre 2020. En sens inverse, la réduction de 6 points de cotisations sociales patronales maladie jusqu’à 2,5 SMIC à diminuer d’autant les allègements généraux. En outre, ce renforcement rendant certains dispositifs d’exonérations ciblées moins avantageux, ces derniers ont été supprimés venant réduire les montants d’exonérations. Leurs anciens bénéficiaires se sont vus appliquer les allègements généraux sur les bas salaires, devenus plus favorables. Le coût de ce basculement pour les régimes de base a été de 0,9 Md€.
 
 <!-- p. 50 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 Par ailleurs, la LFSS pour 2019 prévoyait d’exonérer les heures supplémentaires de cotisations salariales à partir du 1er septembre (-0,6 Md€). La loi portant mesures d’urgence économiques et sociales a avancé cette mesure au 1er janvier, portant la perte totale de cotisations salariales à 1,7 Md€ au total.
 
@@ -1601,7 +1558,6 @@ En outre, la poursuite des mesures d’exonérations d’urgence face à la cris
 Fortement minorées en 2020 en raison des reports d’appels de cotisations décidés en réponse à la crise, les cotisations des non-salariés ont connu une hausse de +39% en 2021. Cette très forte hausse résulte de la régularisation au titre de l’exercice 2020 des recettes assises sur les revenus des travailleurs indépendants eu égard aux modalités particulières d’aides leur ayant été accordées dans le cadre de la crise, notamment un abattement de 50% du revenu soumis à prélèvement en 2020, qui a entraîné un report massif de cotisations de 2020 à 2021.
 
 <!-- p. 51 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 En 2022, la dynamique des salaires dans un environnement d’inflation persistante (+5,4% prévu en 2022 au sens de l’IPCHT, après +1,6% en 2021) et la bonne tenue de l’emploi favoriseraient la tendance haussière des cotisations nettes. Ces dernières progresseraient ainsi de +5,7% sous l’effet de la croissance toujours soutenue de la masse salariale privée (+6,6%) et de la non reconduction des dispositifs d’aides exceptionnelles mis en œuvre pendant la crise.
 
@@ -1638,7 +1594,6 @@ La CSG activité diminue de 17,3%, en raison d’un transfert de recettes prévu
 La baisse de 6,0% du rendement de la CSG remplacement provient essentiellement de la mesure de rétablissement du taux de CSG à 6,6% pour les pensions de niveau intermédiaire. En effet, à compter de 2019, les personnes dont le revenu fiscal de référence est inférieur à un seuil correspondant à une pension comprise entre 1 200 € et 2 000 € pour une personne seule, bénéficie d’un taux de 6,6%, contre 8,3% pour le taux plein, entraînant une perte de recettes de CSG remplacement de 1,5 Md€.
 
 <!-- p. 52 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 De plus, afin d’atténuer les effets de seuil liés au barème de la CSG, la LFSS 2019 a prévu que seuls les pensionnés au-delà du plancher d’application du taux plein lors de deux années consécutives y soient assujettis, pour un coût de 0,2 Md€. Enfin, la revalorisation des pensions de retraite a été limitée à 0,3% en 2019, avec un effet à la baisse sur les recettes de CSG remplacement.
 
@@ -1661,7 +1616,6 @@ La CSG assise sur les revenus d’activité a rebondi (+9,7% après -6,0%). La C
 La CSG assise sur les revenus de remplacement a baissé de 0,9%. Ce repli est la conséquence de la chute de la CSG assise sur les allocations chômage et les indemnités relatives à l’activité partielle (-40,1%) tout en restant à un niveau nettement plus élevé qu’avant crise. De même, la CSG assise sur les indemnités journalières a également diminué mais beaucoup plus modérément (-1,2%). Ce repli a toutefois été atténué par la CSG assise sur les pensions de retraite qui a augmenté de 2,2%, soutenue par la dynamique des pensions mais modérée par un effet de structure abaissant le taux moyen de prélèvement. En effet, la part de retraités exonérés ou avec une CSG à taux réduit a augmenté, les seuils définissant les tranches de taux (exonéré, réduit, intermédiaire ou plein) étant davantage revalorisés (+0,9% sur la base de l’inflation 2019) que les pensions entrant dans le revenu fiscal de référence 2019 définissant le taux de CSG applicable pour 2021 (+0,3%, soit la revalorisation des pensions en 2019).
 
 <!-- p. 53 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 Après deux années de baisse, la CSG assise sur les revenus du capital a augmenté essentiellement en raison de la CSG sur les placements, dont le rendement sur les plus-values immobilières et les dividendes a bondi.
 
@@ -1700,7 +1654,6 @@ Enfin, la CSG sur les revenus du capital ralentirait (3,8%).
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### 1.3.3. Les autres contributions sociales, impôts et taxes
 
@@ -1729,7 +1682,6 @@ Enfin, la LFSS pour 2021 a instauré une contribution exceptionnelle à la charg
 Par ailleurs, la LFSS pour 2020 a d’abord prévu que la taxe sur les salaires serait de nouveau affectée exclusivement au régime général. Ainsi, la CNAM a bénéficié de 1,4 Md€ de taxe sur les salaires au détriment de l’Urssaf Caisse nationale, ce qui provoque une hausse de 18,1%. Cette dernière a, à l’inverse, été affectataire de 0,9 Md€ de TVA en provenance de la CNAM.
 
 <!-- p. 55 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 C’est en partie pour cette raison que le rendement de la TVA a baissé de 10,2% mais cette baisse de rendement est principalement liée à l’effet de la crise sanitaire sur l’activité des entreprises et la consommation des ménages qui s’est traduit par un net recul de l’assiette. La TVA reste la principale recette fiscale du régime général.
 
@@ -1762,7 +1714,6 @@ Les mesures nouvelles de 2022 contribueraient globalement négativement à l’�
 En sens inverse, la branche maladie devrait continuer de bénéficier d’un financement du budget de l’Union européenne à hauteur de 1,1 Md€ pour financer les investissements du Ségur de la santé qui sont éligibles aux crédits du plan de relance européen, après 0,8 Md€ en 2021 (via la clé de TVA). De plus, la fraction de TVA a été ajustée en LFSS pour tenir compte d’une mesure de périmètre liée à la compensation d’exonérations des aides à domicile employées par une association ou une entreprise auprès d'une personne fragile, des zones de revitalisation rurales, des bassins d'emploi à redynamiser et des zones de restructuration de la défense. Elle bénéficiera également d’une fraction de TVA supplémentaire pour compenser la perte de cotisations maladie découlant de la mesure de la loi « pouvoir d’achat » destinée aux exploitants agricoles.
 
 <!-- p. 56 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 En dehors des modifications des règles d’assujettissement, l’évolution spontanée des assiettes serait en ralentissement par rapport à 2021 mais resterait toutefois soutenue.
 
@@ -1801,7 +1752,6 @@ La taxe sur les salaires, la contribution sociale de solidarité des sociétés 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 #### 1.4. Schéma de la répartition des impositions affectées à la sécurité sociale en 2023
 
@@ -2746,7 +2696,6 @@ Ce dispositif était déjà effectif depuis 2019, l’article 28 de la LFSS pour
 Un dispositif analogue est proposé au présent PLFSS au bénéfice des attributaires de la MSA.
 
 <!-- p. 79 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ## PARTIE 6 - Le recours à l’emprunt
 
@@ -2777,7 +2726,6 @@ Au-delà, d’autres opérations contribuent au résultat du régime général s
 Le chapitre du code de la sécurité sociale relatif à la gestion des risques financiers (articles L. 139-3 à L. 139-5) précise que les ressources non permanentes auxquelles peuvent recourir les ROBSS habilités par la loi de financement de la sécurité sociale « ne peuvent consister qu’en des avances de trésorerie ou des emprunts contractés pour une durée inférieure ou égale à douze mois auprès de la Caisse des dépôts et consignations ou d’un ou plusieurs établissements de crédit agréés dans un État membre de l’Union européenne ou dans un autre État partie à l’accord sur l’Espace économique européen ou, dans les conditions fixées à l’article L. 2251-
 
 <!-- p. 80 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 4, de l’Agence centrale des organismes de sécurité sociale ». Ainsi, l’ACOSS est autorisée, compte tenu des montants associés à la gestion de la trésorerie des organismes du régime général, à émettre des titres de créances négociables, selon une stratégie qui fait l’objet d’échanges et d’une approbation par les ministres de tutelle chaque année.
 
@@ -2802,7 +2750,6 @@ En dernier recours, il peut toutefois être nécessaire de couvrir un besoin de 
 Le recours des caisses de sécurité sociale concernées aux instruments bancaires permet de constituer un socle de financement plus long que le dispositif actuel de mutualisation entre caisses qui est limité aux avances infra-mensuelles (à l’exception de la CCMSA et de la CANSSM qui ne sont pas concernées par cette borne de financement auprès de l’ACOSS, en application des dispositions de l’article L. 225-1-4). Toutefois, au regard des conditions potentiellement coûteuses de ces financements il n’y est recouru qu’en complément des capacités de l’ACOSS, les avances de cette dernière devant constituer le socle de financement.
 
 <!-- p. 81 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Encadré 10 ● La gestion de trésorerie de l’ACOSS
 
@@ -2825,7 +2772,6 @@ Afin de limiter ses charges financières nettes, l’ACOSS est également autori
 Par ailleurs, l’ACOSS a mis en place, de façon à pouvoir pallier chaque jour les incidents liés à des flux financiers imprévus, un dispositif d’immobilisation des sommes empruntées qui peuvent être débloquées en cas d’aléas, pour un montant global de 700 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Encadré 11 ● La gestion du risque de liquidité par l’ACOSS
 
@@ -2860,7 +2806,6 @@ Les dispositifs en place ont permis d’assumer l’ensemble des engagements fin
 Les résultats du dernier audit permettent de conclure que l’ACOSS s’inscrit depuis plusieurs années dans une dynamique d’amélioration des dispositifs existants. Le déploiement d’un nouveau logiciel de trésorerie commun à l’Agence et aux organismes locaux permet d’avoir une vision centralisée sur tous les processus de trésorerie et de gestion de la liquidité.
 
 <!-- p. 83 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ### 2. Le niveau de recours à l’emprunt se réduira de nouveau en 2023 qui reste toutefois marquée par les conséquences de la crise sanitaire
 
@@ -2894,7 +2839,6 @@ Le point bas annuel évalué en « brut », qui prend en compte les financements
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### 2.1.2. Les instruments financiers mobilisés par l’ACOSS retrouvent en 2022 une répartition proche de celle d’avant crise
 
@@ -2948,7 +2892,6 @@ Au-delà des financements accordés par la Caisse, la convention 2019-2023 entre
 Enfin, des contraintes horaires encadrent la remontée des flux d’encaissements (notamment de cotisations) de l’ACOSS. Celles-ci ont été assouplies dans le cadre de la nouvelle convention et se rapprochent désormais des pratiques bancaires habituelles. Depuis 2019, dans le cadre de la politique de gestion du risque de liquidité, un encours de 700 M€ est également conservé auprès de la Banque de France.
 
 <!-- p. 85 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### 2.1.2.2. Instruments de marché : negotiable european commercial papers (Neu CP) et euro commercial papers (ECP)
 
@@ -2979,7 +2922,6 @@ Ainsi, l’Agence France Trésor (AFT) a, dans une logique d’optimisation et d
 En plus de l’achat de titres de créances émis par l’ACOSS, certains acteurs de la sphère sociale qui enregistrent des excédents de trésorerie peuvent, sur le fondement des dispositions prises en LFSS pour 1 European Over Night Interest Average : correspondait à la moyenne pondérée des taux sur le marché monétaire au jour le jour sur le marché européen. Il a été remplacé à partir de janvier 2022 par l’Euro short-term rate (€STR) qui s’est établi sur les neuf premiers mois de l’année à -0,46%.
 
 <!-- p. 86 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 2009, réaliser des dépôts de trésorerie rémunérés auprès de l’ACOSS. La Caisse d’assurance maladie des industries électriques et gazières (CAMIEG) dispose également d’un compte à vue dont l’encours s’élève à 0,2 Md€ à fin 2021.
 
@@ -3022,7 +2964,6 @@ Source : ACOSS/DSS
 [^10]: 10 000
 
 <!-- p. 87 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 8 ● Profils de trésorerie prévisionnels 2023 en net et « brut »
 
@@ -3081,7 +3022,6 @@ La Caisse autonome nationale de sécurité sociale dans les mines, chargée d’
 Les recettes de la caisse sont constituées essentiellement de ressources externes (pour plus de 90%) : dotation d’équilibre versée par la CNAM pour le risque maladie, compensation généralisée vieillesse et subvention de l’État pour le risque vieillesse. Celles-ci ne suffisaient néanmoins plus à contenir les besoins de trésorerie issus des déficits passés cumulés qui ont requis de majorer significativement, au cours des dernières années, les autorisations d’emprunt accordées à la caisse en loi de financement de la sécurité sociale.
 
 <!-- p. 88 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 Dans le cadre de l’intégration financière de la branche maladie de la CANSSM prévue par l’article 32 de la loi de financement de la sécurité sociale pour 2016, la CNAM a repris 655 M€ de déficits accumulés par la branche. Cette reprise a permis de réduire le besoin en fonds de roulement. En conséquence, depuis février 2016 le régime couvre ses besoins de trésorerie en recourant exclusivement aux avances de trésorerie accordées par l’ACOSS, dans le cadre des dispositions de l’article L. 225-1-4 du code de la sécurité sociale.
 
@@ -3141,7 +3081,6 @@ Malgré les efforts consentis au bénéfice du financement du régime des exploi
 Afin de soutenir la trésorerie de la CCMSA, la LFSS pour 2012 a introduit deux mesures au bénéfice de la branche vieillesse du régime. D’une part, la reprise, par la CADES et avant le 31 décembre 2011, des déficits cumulés en 2009 et en 2010 pour un montant total de 2 467 M€, financée par la mobilisation de surplus de ressources enregistrés par la CADES en 2012 en application de mesures en recettes portées par les lois financières de 2012. D’autre part, l’affectation de recettes supplémentaires à la branche vieillesse pour 400 M€ en 2012, soit une réduction de près de 30 % de son besoin de financement sur cette même année.
 
 <!-- p. 89 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 Le déficit de la branche s’est ainsi réduit en 2014 de près de 0,4 Md€, pour atteindre -0,2 Md€. Il s’est dégradé de nouveau en 2015 pour s’établir à - 0,3 Md€, s’est légèrement amélioré en 2016 (- 0,27 Md€) et en 2017 (- 0,19 Md€) et a poursuivi sa consolidation en revenant à l’équilibre en 2018 (+ 6 M€).
 
@@ -3164,7 +3103,6 @@ En 2023, il est proposé d’habiliter la CCMSA à recourir à des ressources no
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 10 ● Évolution du profil de trésorerie de de la CCMSA 2022-2023 (En M€)
 
@@ -3219,7 +3157,6 @@ Sur l’année 2022, le solde moyen prévisionnel de trésorerie de la CPRP SNCF
 En 2023, le solde moyen de trésorerie s’élèverait à - 106,3 M€, tandis que le point bas est prévu le 4 janvier à - 541,9 M€. En effet, comme chaque année, le paiement des pensions de retraite de janvier s’effectuera avant que la caisse ne reçoive le premier versement de subvention d’équilibre de l’État, versement qui ne peut pas être avancé pour des raisons techniques. Ce faisant, il est proposé de retenir un premier plafond de 550 M€ sur la période du 1er au 31 janvier, puis un second de 400 M€ pour le reste de l’année afin de permettre à la caisse de prévoyance et de retraite d’honorer ses engagements financiers.
 
 <!-- p. 91 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 <!-- tableau id=p091-t071 pages=91 -->
 - **Titre** : Tableau 32 ● Plafonds de trésorerie du régime depuis 2013
@@ -3272,7 +3209,6 @@ La croissance des dépenses, nettement supérieure à celle des recettes de coti
 Le point bas en trésorerie en 2023 serait de - 6 791 M€, ce qui conduit à proposer un plafond d’emprunt de 7 500 Md€.
 
 <!-- p. 92 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 <!-- tableau id=p092-t089 pages=92 -->
 - **Titre** : Tableau 33 ● Plafonds de trésorerie du régime depuis 2013
@@ -3327,7 +3263,6 @@ Afin d’alléger les contraintes de trésorerie qui pèsent sur l’ACOSS et d�
 -92 Md€ destinés à couvrir les déficits prévisionnels des exercices 2020 à 2023 des branches du régime général – à l’exception de la branche accidents du travail et maladies professionnelles – ainsi que la branche vieillesse du régime des non-salariés agricoles ;
 
 <!-- p. 93 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 -13 Md€ sur trois ans pour financer les dotations de soutien au service public hospitalier afin d’améliorer la situation financière des établissements de santé prévues à l’article 50 de la LFSS pour 2021.
 
@@ -3374,7 +3309,6 @@ Le rendement annuel du FRR permet, d’une part, de participer à l’amortissem
 Ce rendement permet, d’autre part, d’investir dans d’autres actifs financiers dont la valorisation à terme sur les marchés, minorée des versements annuels à la CADES et des frais de gestion, constitue le surplus.
 
 <!-- p. 94 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 <!-- tableau id=p094-t071 pages=94 -->
 - **Titre** : Tableau 34 ● Actifs du FRR
@@ -3400,7 +3334,6 @@ Source : FRR
 Note de lecture : La répartition entre les actifs de performance et de couverture recommandée par le FRR en 2022 permettrait d’atteindre une marge de couverture du passif (MCP) médiane, soit la valeur des actifs du FRR après le dernier versement à la CADES en 2033, de 15,6 Md€. La moyenne de la marge de couverture du passif (MMCP) dans les 1% des pires cas serait d’environ 7 Md€.
 
 <!-- p. 95 -->
-<!-- entete-page: Appendices -->
 
 ## PARTIE 7 - Appendices
 
@@ -3429,7 +3362,6 @@ Un certain nombre de retraitements primaires sont opérés sur ces niveaux de ch
 [^1]: 1 LO 111-3 2 Article 50 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 96 -->
-<!-- entete-page: Appendices -->
 
 Un autre type de retraitement est opéré à cette étape : il s’agit de la consolidation des écritures relatives au sous-pallier de la PUMa. En effet, pour la branche maladie, il est possible de construire les agrégats en utilisant deux types de sources :
 
@@ -3466,7 +3398,6 @@ Des efforts de présentation ont été réalisés au titre de ce type d’opéra
 Deuxièmement, la consolidation des écritures symétriques au sein d’un même régime et des transferts internes à chaque branche permet de ne pas rehausser inutilement les dépenses et recettes des régimes obligatoires de base de sécurité sociale. En 2021, l’ensemble de ces écritures a représenté un montant de 13,8 Md€ (cf. tableau 35).
 
 <!-- p. 97 -->
-<!-- entete-page: Appendices -->
 
 Ces écritures se justifient dans la comptabilité des caisses du point de vue de la valorisation des efforts réalisés par chacun des régimes correspondants s’agissant du financement de certains avantages, notamment, pour l’assurance maladie, ceux octroyés pour la prise en charge des cotisations des praticiens et auxiliaires médicaux. Du point de vue de l’analyse des charges et des produits, le maintien de ces écritures symétriques est moins justifié.
 
@@ -3517,7 +3448,6 @@ Ces étapes consistent à construire les tableaux d’équilibre sur le champ ag
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p098-t078 pages=98 -->
 - **Titre** : Tableau 37 ● Transferts consolidés entre les régimes de base et le FSV en 2021 (Md€)
@@ -3542,7 +3472,6 @@ En 2022, les consolidations diminueraient encore mais de manière beaucoup plus 
 En 2023, le total des consolidations repartirait à la hausse en s’établissant à 70,1 Md€ (soit +4,5 Md€). Cette hausse résulterait en premier lieu de la mesure du PLFSS pour 2023 prévoyant le transfert pérenne du coût des indemnités journalières liées au congé maternité post natal de la branche maladie à la branche famille pour 2 Md€ en 2023. Les charges demeureraient comptabilisées dans les comptes de la CNAM qui se verra remboursée via un transfert reçu de la CNAF (à l’image du congé paternité). Ce nouveau transfert fera ainsi l’objet d’une consolidation interbranche puisque n’ayant pas vocation à gonfler les charges de la CNAF parallèlement aux produits de la CNAM. De plus, le contrecoup de la régularisation enregistrée en 2022 au titre des prises en charge de cotisations chômage de 2021 viendrait augmenter les dépenses du FSV à ce titre et donc les transferts reçus par la CNAV et la MSA salariés à ce titre.
 
 <!-- p. 99 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p099-t084 pages=99 -->
 - **Titre** : Tableau 38 ● Montants consolidés pour l’ensemble des régimes obligatoires de base et du FSV (Md€)
@@ -3585,7 +3514,6 @@ En 2023, le total des consolidations repartirait à la hausse en s’établissan
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: Appendices -->
 
 ### 2. Evolution de la répartition des impositions affectées à la sécurité sociale
 
@@ -3616,7 +3544,6 @@ En 2023, le total des consolidations repartirait à la hausse en s’établissan
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p101-t132 pages=101-103 -->
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2023 | Montants prévisions 2022 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 2013 | 2014 2013 | 2012 2011 | 2012 2011 | 2010 |
@@ -3660,10 +3587,8 @@ En 2023, le total des consolidations repartirait à la hausse en s’établissan
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: Appendices -->
 
 <!-- p. 104 -->
-<!-- entete-page: Appendices -->
 
 Organisme en
 
@@ -3896,7 +3821,6 @@ FS : 0,1 pt
 CRDS sur les revenus du patrimoine (art. 1600 OG CGI et art. 15 Ord. 96-5024 du 24 janvier 2006) DGFiP 391 373 CADES CADES CADES CADES CADES CADES CADES CADES CADES CADES CADES CADES CADES CADES
 
 <!-- p. 105 -->
-<!-- entete-page: Appendices -->
 
 Organisme en
 

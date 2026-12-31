@@ -110,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Financement des aides aux collectivités pour l'électrification rurale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -125,7 +124,6 @@ Ce compte retrace :
 - les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -148,7 +146,6 @@ Ce décret, opposable à partir du 1er janvier 2021 (à l’exception des dispos
 Le système d’information du Facé (SI-Facé) poursuit son évolution. 2023 a vu le passage à la numérisation intégrale du dispositif qui dorénavant traite les données techniques des opérations aidées et produit l’intégralité des documents de gestion. Les évolutions devront encore se poursuivre en vue d’exploiter les données numériques et assurer des contrôles de cohérence, de renforcer la communication avec Chorus et de produire des écrans de synthèse comptable destinés à renseigner sur la dynamique d’utilisation des aides et déclinables selon les années de programmation, les départements et les collectivités ou la nature des actions aidées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -174,7 +171,6 @@ Le stock est rapporté à la dotation moyenne sur les 4 années antérieures (N-
 Le stock de crédit correspond au montant des crédits engagés mais non décaissés 2019 à 2022 rapporté à la dotation moyenne sur les années de programmation 2019 à 2022. Le rapport du stock de crédits est en augmentation en lien avec une programmation 2022 supérieure de 50 M€ aux programmations habituelles, les crédits 2022 encore jeunes ayant fait l’objet de débours limités à ce stade. A souligner aussi que l’indicateur 2022 avait connu une amélioration significative suite au rattrapage des retards de paiement en 2021 consécutifs à la mise en route du SI-Facé. La part des départements disposant d’un stock de crédits supérieur à 2 années est en légère augmentation par rapport à 2022, soulignant une moindre performance. Une comparaison avec la valeur 2021 montre là aussi une évolution positive.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et recettes
 
@@ -203,7 +199,6 @@ Le programme principal 793 qui regroupe 95 % des crédits, a été engagé à pl
 Sur le programme spécial 794 les crédits alloués à la transition énergétique ont été totalement engagés tandis que ceux prévus aux installations de proximité en ZNI pour électrifier le Cirque de Mafate à la Réunion n’ont connu aucune utilisation. Pourtant les projets existent et un accompagnement étroit du SIDELEC maître d’ouvrage est en place. Les procédures d’autorisation environnementale des ouvrages semblent être la principale cause de ralentissement des projets. Les paiements connaissent globalement une légère progression, y compris sur le programme spécial 794. Le programme spécial reste cependant insuffisamment sollicité.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -222,7 +217,6 @@ Cette contribution est assise sur le nombre de kilowattheures distribués à des
 La recette obtenue est de 377.9 M€ pour une valeur cible de 377 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -256,7 +250,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -298,7 +291,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -329,7 +321,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 793 : Électrification rurale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -356,7 +347,6 @@ Au cours de l’exercice 2023, le programme principal 793 a connu un engagement 
 ##### INDICATEUR 1.2 : Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -403,14 +393,12 @@ Les données en N au titre des exercices N-2 et N-1 sont principalement issues d
 Les données portant sur le stock de fils nus et le nombre de fils nus déposés avec et sans l’aide du Facé en N-1 et N-2 sont renseignées dans l’inventaire de l’année N à partir du SIG des GRD.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RÉSULTATS
 
 L’indicateur connaît une régression qui est largement expliquée par la crise sanitaire en 2021, année sur laquelle portent les données de l’indicateur. La régression reste néanmoins toute relative puisqu’en 2021 près de 2 000 km de réseaux en fils nus ont néanmoins été déposés soit une baisse relative de l’activité inférieure à 8 % par rapport à celle de l’exercice précédent. L’élimination des DMA sans les aides financières est restée marginale.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Présentation des crédits
 
@@ -477,7 +465,6 @@ L’indicateur connaît une régression qui est largement expliquée par la cris
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -509,7 +496,6 @@ L’indicateur connaît une régression qui est largement expliquée par la cris
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 <!-- tableau id=p023-t136 pages=23 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -556,7 +542,6 @@ L’indicateur connaît une régression qui est largement expliquée par la cris
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -578,7 +563,6 @@ L’indicateur connaît une régression qui est largement expliquée par la cris
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Justification au premier euro
 
@@ -627,7 +611,6 @@ L’indicateur connaît une régression qui est largement expliquée par la cris
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p026-t166 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -661,7 +644,6 @@ L’indicateur connaît une régression qui est largement expliquée par la cris
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 Le montant estimé de 290,9 M€ de CP 2024 qui serviront à couvrir des engagements de 2023 et d’années antérieures, est réparti entre les différentes actions pour les montants suivants :
 
@@ -672,7 +654,6 @@ Le montant estimé de 290,9 M€ de CP 2024 qui serviront à couvrir des engagem
 -0.1 M€ pour les dépenses de fonctionnement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -703,7 +684,6 @@ Il est rappelé que, pour cette action une enveloppe de subventions est notifié
 En AE, l’intégralité des crédits a été utilisée. A noter que des dossiers pour 4.2 M€ n’ont pas pu être attribués avant le 31 décembre par défaut de trésorerie du CAS en AE et devront être régularisés en début d’exercice budgétaire suivant. En CP, la consommation est du même ordre de grandeur que la programmation, elle est satisfaisante.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 <!-- tableau id=p029-t167 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Extension des réseaux
@@ -745,7 +725,6 @@ En CP, la consommation est du même ordre de grandeur que la programmation, elle
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 55 435 801 €. Cette action a pour objet d’aider les travaux réalisés pour des raisons esthétiques (enfouissement ou pose en façade), en complément des autres travaux en nature de renforcement ou d’extension.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p030-t170 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -786,7 +765,6 @@ Le sous-programme ne fait plus l’objet de programmation nouvelle depuis 2021. 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 <!-- tableau id=p031-t167 pages=31 -->
 - **Titre** : ACTION 07 – Sécurisation des fils nus de faible section
@@ -827,7 +805,6 @@ Les frais de fonctionnement du CAS intègrent les dépenses issues du développe
 Le développement du nouveau système de gestion informatisé des aides débuté en 2018, a été mis en production en 2021 et connaît depuis le développement de nouvelles fonctionnalités.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p032-t170 pages=32 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -867,7 +844,6 @@ L’avis du gestionnaire de réseaux concerné est requis et le commencement des
 Aucun projet n’a été sollicité en 2023 en vue d’un financement du Facé.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 <!-- tableau id=p033-t167 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Intempéries
@@ -909,7 +885,6 @@ La consommation réelle en AE après traitement des retraits d’engagement s’
 Le nouveau sous-programme regroupe dorénavant les deux anciennes rubriques de fils nus et fils nus de faible section. Le montant des engagements prend en compte des transferts de subventions du sous-programme extension vers celui de la sécurisation fils nus.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p034-t170 pages=34 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -931,7 +906,6 @@ EN CP, il faut considérer 25 M€ de consommation sur les deux sous-programmes 
 # PROGRAMME 794 : Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -952,7 +926,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 Au cours de l’exercice 2023, le programme spécial 794 a connu un niveau d’engagement de 53 %. Les crédits non engagés sont pour l’essentiel ceux du sous-programme d’installations de proximité en ZNI pour un montant de 5,5 M€, les opérations concernées portant sur la mesure d’électrification du Cirque de Mafate à la Réunion. En particulier les crédits de transition énergétique ont été totalement utilisés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ## Présentation des crédits
 
@@ -1011,7 +984,6 @@ Au cours de l’exercice 2023, le programme spécial 794 a connu un niveau d’e
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1039,7 +1011,6 @@ Au cours de l’exercice 2023, le programme spécial 794 a connu un niveau d’e
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 <!-- tableau id=p039-t177 pages=39 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1080,7 +1051,6 @@ Au cours de l’exercice 2023, le programme spécial 794 a connu un niveau d’e
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1102,7 +1072,6 @@ Au cours de l’exercice 2023, le programme spécial 794 a connu un niveau d’e
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Justification au premier euro
 
@@ -1147,7 +1116,6 @@ Au cours de l’exercice 2023, le programme spécial 794 a connu un niveau d’e
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p042-t171 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1181,7 +1149,6 @@ Au cours de l’exercice 2023, le programme spécial 794 a connu un niveau d’e
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 Le montant estimé de 3,4 M€ de CP 2024 qui serviront à couvrir des engagements de 2023 et d’années antérieures, est réparti entre les différentes actions pour les montants suivants :
 
@@ -1190,7 +1157,6 @@ Le montant estimé de 3,4 M€ de CP 2024 qui serviront à couvrir des engagemen
 -et 2,9 M€ pour l’action transition énergétique.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1221,7 +1187,6 @@ L’aide est attribuée après une comparaison technico-économique entre une so
 Un nombre de demandes de financement inférieur à celui des années antérieures a été déposé en 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 <!-- tableau id=p045-t167 pages=45 -->
 - **Titre** : ACTION 03 – Installations de proximité en zone non interconnectée
@@ -1252,7 +1217,6 @@ Avec les crédits reportés, ce sont 5.5 M€ de crédits qui constituaient la p
 En CP le sous-programme progresse à un rythme de même modéré.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p046-t167 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Maîtrise de la demande d'énergie
@@ -1289,7 +1253,6 @@ Un nombre réduit de dossiers a été déposé en 2023.
 La valeur négative résulte de retraits d’engagements juridiques.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 <!-- tableau id=p047-t167 pages=47 -->
 - **Titre** : ACTION 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)
@@ -1327,7 +1290,6 @@ La consommation réelle en AE après traitement des retraits d’engagement s’
 Le sous-programme a été créé en 2021. Il est abondé par des crédits de report en 2023.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p048-t157 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

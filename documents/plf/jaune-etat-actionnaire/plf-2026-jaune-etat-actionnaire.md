@@ -68,7 +68,6 @@ errata: []
 ###### Roland Lescure Ministre de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique
 
 <!-- p. 5 -->
-<!-- entete-page: ﻿ ﻿ 5 5 -->
 
 ### Avant-propos du ministre
 
@@ -89,7 +88,6 @@ Dans un contexte marqué par des contraintes majeures et des défis d’envergur
 Au nombre de ces défis figurent trois priorités : la lutte contre le dérèglement climatique, avec la décarbonation de l’industrie et la transition énergétique ; l’innovation, indispensable pour renforcer la compétitivité et porter les technologies de rupture ; la réindustrialisation, afin de retrouver une base productive forte et souveraine. Pour chacun de ces
 
 <!-- p. 6 -->
-<!-- entete-page: ﻿ 7 -->
 
 ### Trois questions à Alexis Zajdenweber
 
@@ -116,7 +114,6 @@ La doctrine actionnariale de l’Agence des participations de l’État est conn
 ###### Dans ce cadre, l’Agence entretient un dialogue actionnarial constant avec les entreprises, afin d’assurer la bonne
 
 <!-- p. 7 -->
-<!-- entete-page: 8 -->
 
 diffusion des orientations de l’État actionnaire. Elle a initié la production de notices actionnariales, qui constituent un outil de référence pour préciser les attentes de l’État et guider leur mise en œuvre concrète.
 
@@ -159,7 +156,6 @@ Le travail de l’APE, en tant qu’actionnaire, consiste notamment à veiller �
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: Panorama général 13 -->
 
 ### Principales participations de l’État
 
@@ -209,7 +205,6 @@ Taux de détention de l’État au 31/12/2024
 Au sein de chaque secteur, la taille des cercles est proportionnelle à la part de l’État dans la capitalisation boursière pour les entreprises cotées (pleins) et dans la valeur des capitaux propres pour les entreprises non cotées (vides).
 
 <!-- p. 11 -->
-<!-- entete-page: 14 -->
 
 ### 86 entités relevant du périmètre de l’Agence des participations de l’État
 
@@ -228,7 +223,6 @@ Ainsi par exemple, seule l’entité de tête de la SNCF est mentionnée alors q
 Par ailleurs, la liste comprend les participations détenues via une holding transparente dont la totalité du capital est détenu par l’État (ex. KNDS NV détenue via GIAT Industries)
 
 <!-- p. 12 -->
-<!-- entete-page: Panorama général 15 -->
 
 n TRANSPORTS Aéroport de Bordeaux – Mérignac Aéroport de la Réunion – Roland Garros Aéroport de Marseille – Provence Aéroport de Montpellier – Méditerranée Aéroport de Strasbourg – Entzheim Aéroport de Toulouse – Blagnac Aéroport Martinique – Aimé Césaire Aéroports de Paris (ADP) Air France-KLM Caisse nationale des autoroutes (CNA) Compagnie générale maritime et financière (CGMF) Fonds pour le développement d’une politique intermodale des transports dans le massif alpin (FDPITMA) Grand port maritime de Bordeaux Grand port maritime de Dunkerque Grand port maritime de la Guadeloupe Grand port maritime de la Guyane Grand port maritime de la Martinique Grand port maritime de la Réunion Grand port maritime de La Rochelle Grand port maritime de Marseille Grand port maritime de Nantes Saint‑Nazaire Grand port fluvio-maritime de l’axe-Seine (Haropa) RATP Société aéroportuaire de Guadeloupe Pôle Caraïbes SNCF Société concessionnaire française pour la construction et l’exploitation du tunnel routier sous le Mont-Blanc (ATMB- Autoroutes et tunnel du Mont-Blanc) Société des autoroutes Rhône-Alpes (AREA) Société des chemins de fer luxembourgeois Société française du tunnel routier du Fréjus (SFTRF) Société internationale de la Moselle
 
@@ -237,7 +231,6 @@ n TRANSPORTS Aéroport de Bordeaux – Mérignac Aéroport de la Réunion – Ro
 Adit SAS Airbus Defence and Space Holding France SAS ArianeGroup SAS Aubert & Duval SAS Bpifrance SA Bull Compagnie industrielle des lasers (CILAS) Exxelia International SAS KNDS France Roxel Safran Ceramics Société de financement local (SFIL) Société Le Nickel (SLN) Solinter holding SAS
 
 <!-- p. 13 -->
-<!-- entete-page: 16 -->
 
 L’État actionnaire, un acteur économique singulier, retour sur le colloque organisé pour les 20 ans de l’APE
 
@@ -256,7 +249,6 @@ L’APE est l’aboutissement d’un chantier engagé fin 2002 pour professionna
 En ouverture, le chercheur Hadrien Coutant a décrypté, au prisme de près de quatre‑vingts ans d’histoire, le positionnement de l’État actionnaire et la place des entreprises publiques dans l’économie : sortie progressive de la logique de « tutelle », normalisation boursière et professionnalisation de la fonction d’État
 
 <!-- p. 14 -->
-<!-- entete-page: Panorama général 17 -->
 
 La création de l’APE a opéré un changement de paradigme : il s’est agi d’abandonner la logique de « tutelle » pour instaurer une posture d’actionnaire à part entière, avec un dialogue actionnarial et des décisions assumées en gouvernance. Cette évolution s’est accompagnée d’une distinction nette des rôles à l’intérieur de l’État : d’un côté, les autorités de régulation et les politiques sectorielles ; de l’autre, l’État actionnaire, soumis, comme tout actionnaire, aux règles de transparence, de gouvernance et de protection de l’information privilégiée. Les témoignages croisés confirment que cette séparation, longtemps souhaitée, est désormais établie et opérationnelle. D’ailleurs, du point de vue du régulateur, l’État est « un actionnaire comme les autres » au regard du droit boursier.
 
@@ -267,7 +259,6 @@ La table ronde n°2 - « Les défis qui attendent l’État actionnaire » 
 La table ronde souligne la valeur ajoutée d’un actionnaire public stable, de long terme, capable d’aligner les intérêts d’acteurs publics et privés et, lorsque l’intérêt patrimonial et l’intérêt
 
 <!-- p. 15 -->
-<!-- entete-page: 18 -->
 
 ###### mixte, l’articulation entre stratégie et souveraineté, et la convergence entre performance financière et extra-financière.
 
@@ -286,7 +277,6 @@ Remerciements — Nous remercions l’ensemble des intervenants du colloque : 
 Lors d’une keynote, Charles Donald, Chief Executive de UK Government Investments (UKGI), a présenté son point de vue sur l’Agence des participations de l’État, en mettant en évidence les différences et les points de convergence entre les deux structures. UKGI est le centre d’expertise du gouvernement britannique en matière de gouvernance et de finance d’entreprise, chargé de conseiller l’État dans ses interventions au capital et ses négociations financières. Cet échange a permis d’apporter une ouverture internationale et européenne, en offrant un regard comparatif sur le fonctionnement d’organisations poursuivant des objectifs similaires, mais selon des modalités institutionnelles propres à chaque pays. Cela illustre l’intérêt de confronter l’expérience française aux pratiques mises en œuvre à l’international.
 
 <!-- p. 16 -->
-<!-- entete-page: Panorama général 19 -->
 
 ### L’Agence des participations de l’Etat, un actionnaire public au service de la souveraineté
 
@@ -307,7 +297,6 @@ La politique d’innovation participe pleinement à la souveraineté nationale. 
 Sans énergie fiable, abondante et décarbonée, ni le numérique, ni l’industrie ne peuvent fonctionner normalement. C’est pourquoi la souveraineté énergétique apparaît comme l’une des conditions premières de la souveraineté nationale : elle rend possible la souveraineté numérique et industrielle et plus largement elle est indispensable au fonctionnement de notre économie en particulier les grands acteurs dans lesquels l’Etat est actionnaire dans le champ de la défense ou des transports.
 
 <!-- p. 17 -->
-<!-- entete-page: 20 -->
 
 Par ailleurs, l’APE est également actionnaire de plusieurs grands ports maritimes, qui disposent de vastes terrains à vocation industrielle. Ces espaces sont aujourd’hui mobilisés notamment pour accueillir des infrastructures numériques stratégiques, comme des data centers, essentiels au développement de l’intelligence artificielle. Ils permettent le traitement, le stockage et la sécurisation des données, contribuant ainsi à la souveraineté numérique.
 
@@ -332,7 +321,6 @@ La montée des tensions internationales et le retour des guerres de haute intens
 ###### L’APE est un actionnaire historique et central de l’industrie de défense française.
 
 <!-- p. 18 -->
-<!-- entete-page: Panorama général 21 -->
 
 En apportant un soutien en capital et une vision de long terme, elle contribue à la souveraineté nationale et à la sécurité collective. Thales, Safran, KNDS France, Eurenco, Naval Group, Airbus, Défense Conseil International et comptent parmi les acteurs majeurs du secteur présents dans son portefeuille.
 
@@ -341,7 +329,6 @@ L’entrée conjointe des États français et belge au capital de John Cockerill
 ###### Figure 2. Navire-câblier français utilisé par ASN
 
 <!-- p. 19 -->
-<!-- entete-page: 22 -->
 
 ### Les équipes de l’APE
 
@@ -370,7 +357,6 @@ Regroupées autour de quatre directions de participations (Industrie, Énergie, 
 ###### Figure 3. Délégation de l’APE au Salon de l’Automobile en 2024
 
 <!-- p. 20 -->
-<!-- entete-page: Panorama général 23 -->
 
 ### Chiffres clés
 
@@ -409,7 +395,6 @@ Ce montant correspond (i) au coût des conseils pour les opérations conduites 
 ###### Effectif global des collaborateurs rassemblés en 2024 dans les 18 premières entreprises du portefeuille employant plus de 4 000 salariés.
 
 <!-- p. 21 -->
-<!-- entete-page: 24 -->
 
 # 45 % / 31 %
 
@@ -436,7 +421,6 @@ Entreprises du portefeuille de l’APE, représentant 96 % du chiffre d’affa
 Entreprises de l’APE présentes dans le top 10 des déposants de brevet de l’INPI en 2024 : Safran (2e), Renault Groupe (6e), Airbus (8e), Thales (9e)
 
 <!-- p. 22 -->
-<!-- entete-page: Panorama général 25 -->
 
 ### Faits marquants
 
@@ -459,7 +443,6 @@ Air France-KLM a finalisé l’acquisition d’une participation minoritaire de 
 ###### Safran a acquis Preligens, l’un des leaders de l’intelligence artificielle appliquée aux secteurs de l’aérospatial et de la défense.
 
 <!-- p. 23 -->
-<!-- entete-page: 26 -->
 
 ##### 9 septembre 2024
 
@@ -482,7 +465,6 @@ L’État a souscrit à une augmentation de capital de 300 M€ afin de soutenir
 Eramet a acquis la participation minoritaire (49,9 %) de son partenaire Tsingshan dans son actif de lithium en Argentine, lui conférant la pleine propriété et la totalité des bénéfices liés à une usine d’extraction directe de lithium, entrée en production en décembre 2024, d’une capacité nominale d’environ 24 kt-LCE par an.
 
 <!-- p. 24 -->
-<!-- entete-page: Panorama général 27 -->
 
 ##### 31 octobre 2024
 
@@ -505,7 +487,6 @@ L’Agence des participations de l’État a procédé à une dotation de 56 M�
 La Poste a cédé La Poste Mobile, son activité de téléphonie mobile dont elle détenait 51 % du capital aux côtés de l’opérateur SFR, à Bouygues Télécom pour un montant global de 950 M€, réparti entre les actionnaires (484,5 M€ pour La Poste). En partenariat avec Bouygues Telecom, La Poste poursuivra la distribution de l’offre de téléphonie mobile, sous la même marque, dans son réseau postal.
 
 <!-- p. 25 -->
-<!-- entete-page: 28 -->
 
 ##### 21 décembre 2024
 
@@ -528,7 +509,6 @@ La Commission européenne a validé l’accord conclu entre Engie et le gouverne
 France Médias Monde a lancé son hub régional de Beyrouth, ancré au cœur de la région Proche et Moyen-Orient. Ce nouveau hub vient compléter les rédactions déjà implantées localement en Afrique, en Amérique latine et en Europe centrale et orientale.
 
 <!-- p. 26 -->
-<!-- entete-page: Panorama général 29 -->
 
 ##### 6 mars 2025
 
@@ -551,7 +531,6 @@ Bpifrance est entrée à hauteur de 1,8 % au capital d’Opella, l’activité
 L’État et EDF ont conclu un accord sur les modalités du soutien public au programme de Nouveau nucléaire français, qui prévoit la construction et l’exploitation de six réacteurs EPR2. Cet accord doit désormais être soumis à la Commission européenne au titre du contrôle des aides d’État.
 
 <!-- p. 27 -->
-<!-- entete-page: 30 -->
 
 ##### 19 juin 2025
 
@@ -566,7 +545,6 @@ Areva a définitivement livré la centrale d’OL3 à l’électricien finlandai
 IN Groupe a finalisé l’acquisition d’Idemia Smart Identiy, la division identité du groupe Idemia. Cette opération renforce significativement la taille, l’empreinte géographique, les technologies de pointe et le savoir-faire du groupe, consolidant sa position sur les marchés de l’identité physique et numérique à l’échelle mondiale.
 
 <!-- p. 28 -->
-<!-- entete-page: Panorama général 31 -->
 
 ### Missions et doctrine
 
@@ -605,7 +583,6 @@ A travers le rapport de l’Etat actionnaire, la grande majorité des indicateur
 de service public ou d’intérêt général national ou local pour lesquelles la régulation serait insuffisante pour préserver les intérêts publics et assurer les missions de service public ;
 
 <!-- p. 29 -->
-<!-- entete-page: 32 -->
 
 Structurer et diffuser la doctrine actionnariale de l’Agence des participations de l’État
 
@@ -634,7 +611,6 @@ En 2025, les échanges entre les équipes de l’APE, les administrateurs et les
 Tout au long de l’année, l’APE a renforcé le dialogue actionnarial avec les entreprises de son portefeuille à travers des échanges bilatéraux avec les directeurs et directrices RSE, Achats et RH, en parallèle des échéances de Gouvernance. Ces échanges s’appuient notamment sur les notices de politique actionnariale, qui permettent de structurer le dialogue et de favoriser l’inscription progressive de ces enjeux à l’ordre du jour des conseils
 
 <!-- p. 30 -->
-<!-- entete-page: Panorama général 33 -->
 
 5 réunions organisées pour la Communauté des Administrateurs depuis novembre 2023 dont 3 depuis juin 2024 29 entreprises du portefeuille avec lesquelles l’APE a conduit un échange bilatéral (RH, RSE,  Achats), représentant 85,7 % du chiffre d’affaires total du portefeuille APE
 
@@ -661,7 +637,6 @@ L’équipe en charge de la doctrine actionnariale de l’APE, rattachée au Sec
 Les trois Cercles entreprises (RSE, Achats et RH) sont des communautés d’experts mises en place par l’APE afin de réunir les directions opérationnelles des entreprises autour de thématiques stratégiques communes. Ils ont pour objectif de favoriser les échanges de bonnes pratiques, le partage d’expériences et la diffusion des recommandations de l’État actionnaire. Ces Cercles permettent aux entreprises d’anticiper les grands enjeux de transformation entre pairs RSE, RH et Achats.
 
 <!-- p. 31 -->
-<!-- entete-page: 34 -->
 
 ###### Figure 3. Les Cercles Entreprises de l’APE
 
@@ -704,7 +679,6 @@ Deux tables rondes prospectives ont rythmé l’événement : l’une consacr�
 ###### Figure 4. Intervenants de la plénière des Entreprises de l’APE (juin 2025), en présence du ministre Eric Lombard
 
 <!-- p. 32 -->
-<!-- entete-page: Panorama général 35 -->
 
 ###### Retours d’expériences sur les Cercles Entreprises APE
 
@@ -727,12 +701,10 @@ sont sources d’inspiration pour identifier des leviers d’action et des proje
 avons accueilli des témoignages précieux comme ceux de Vincent Lecerf, Directeur des Ressources Humaines Groupe Orange et de Sophie Moreau-Follenfant, Directrice des Ressources Humaines de RTE, qui, face aux transformations du travail, permettent de confronter les approches et partager les questionnements entre pairs. Le Cercle reflète bien le rôle que peut jouer l’APE, avec une double casquette d’État Employeur et d’État Actionnaire : rassembler, anticiper les enjeux stratégiques, faire dialoguer les entreprises pour promouvoir des pratiques responsables. »
 
 <!-- p. 33 -->
-<!-- entete-page: 36 Rapport d’activité 2024 – 2025 de l’APE -->
 
 ###### Crédit : ESA-CNES-ARIANESPACE-ArianeGroup
 
 <!-- p. 34 -->
-<!-- entete-page: Panorama général 37 -->
 
 ## PERFORMANCE
 
@@ -755,7 +727,6 @@ Sur le périmètre des participations cotées, la prédominance du secteur de l�
 ###### ← Vol inaugural de la fusée Ariane 6
 
 <!-- p. 35 -->
-<!-- entete-page: 38 -->
 
 ###### Figure 5. Répartition et valeur des participations cotées de l’État
 
@@ -826,7 +797,6 @@ compte la performance des cours de bourse, les dividendes perçus, et est net de
 ###### ** Taux de rendement actionnarial total (total shareholder return ou « TSR ») du portefeuille coté entre le 30/06/2024 et le 30/06/2025. Il prend en
 
 <!-- p. 36 -->
-<!-- entete-page: Panorama général 39 -->
 
 ###### Forte performance du portefeuille coté de l’APE sur les douze derniers mois, en lien avec le fort attrait des valeurs de « souveraineté » en bourse
 
@@ -855,7 +825,6 @@ Entre le 30 juin 2024 et le 30 juin le portefeuille coté de l’État a crû de
 La décorrélation entre la performance du portefeuille coté de l’APE et des indices boursiers généraux s’est observée principalement à partir du début d’année 2025. Entre fin décembre 2024 et fin juin 2025, la valeur du portefeuille coté de l’APE a crû de +26,5 %, tandis que le CAC 40 était en hausse de +3,9 %. Ceci résulte de la forte progression boursière des valeurs du secteur de la défense dans un contexte géopolitique fragile et également des tendances favorables pour les valeurs des secteurs des télécommunications et de l’énergie.
 
 <!-- p. 37 -->
-<!-- entete-page: 40 -->
 
 <!-- tableau id=p037-t137 pages=37 -->
 - **Titre** : Figure  7. Décomposition du portefeuille coté et performance par entité au 30 juin 2025
@@ -894,7 +863,6 @@ Renault est également en baisse (-18,2 %) en ligne avec son secteur (Stoxx Eu
 Sur la période entre le 30 juin 2024 et le 30 juin 2025 Orange a également connu une forte hausse, de +38,1 %, surperformant ainsi l’indice sectoriel Stoxx Europe 600 Telecommunications (+24,3 %). Outre l’amélioration continue des performances opérationnelles, la hausse du titre Orange conjoncturel, surtout dans le contexte des tensions commerciales, et alors que plusieurs comparables de Renault ont averti sur leurs résultats et perspectives financières au cours de la période. Le titre a également été touché par des évolutions managériales.
 
 <!-- p. 38 -->
-<!-- entete-page: Panorama général 41 -->
 
 Finalement, Eramet est la performance la plus difficile du portefeuille coté entre juin 2024 et juin 2025, avec une baisse de -51,2 %. Le secteur des métaux a été sous pression sur cette période (Stoxx Europe 600 Basic Resources -18,3 %) principalement en raison de la baisse des prix des matières premières, liée aux inquiétudes sur la croissance chinoise.
 
@@ -940,7 +908,6 @@ L’APE s’est assurée, conformément à sa doctrine, que l’augmentation des
 Le montant total des dividendes perçus par l’État en 2024, dividendes en numéraire et en titres compris, s’est élevé à un total de 2,5 Md€ (2 469 millions d’euros), en légère augmentation par rapport à l’année précédente (2,3 Md€ en 2023). Cela s’explique principalement par une hausse des dividendes en numéraire perçus, qui
 
 <!-- p. 39 -->
-<!-- entete-page: 42 -->
 
 ###### Le soutien de l’État à ses entreprises en portefeuille continue d’être reconnu par la communauté financière
 
@@ -977,7 +944,6 @@ En octobre 2024, l’État a signé le contrat d’acquisition de 80 % des tit
 Tout d’abord, en octobre 2024, l’État, via l’APE, a souscrit une augmentation de capital dans Orano à hauteur de 300 M€, portant sa détention capitalistique dans la société à 90,33 %. Cette opération permet à Orano d’exécuter son plan stratégique et d’accélérer son développement, alors que la société joue un rôle clé dans le secteur effet, ASN, qui réalise un chiffre d’affaires de plus d’un milliard d’euros, est l’un des rares acteurs à maîtriser tous les segments de l’industrie des câbles télécoms sous-marins (conception, fabrication, pose et maintenance), qui sont une infrastructure-clé pour la souveraineté, en ce qu’ils permettent de faire transiter plus de 99 % du trafic transcontinental de données. Par cette prise de participation, l’État entend donner les moyens à un ASN autonome d’accélérer sa croissance. Il est à noter que les accords discutés avec Nokia prévoient, à terme, la possibilité pour l’État d’acquérir 100 % du capital de l’entreprise. Nokia demeurera actionnaire minoritaire dans une première phase pour faciliter la transition.
 
 <!-- p. 40 -->
-<!-- entete-page: Panorama général 43 -->
 
 européenne. Ces opérations, d’une valeur cumulée de 1,5 Md€, auxquelles participeront également les principaux actionnaires de référence de l’entreprise (le gouvernement britannique, Bharti Space, CMA CGM et le Fonds Stratégique de Participations), permettront d’assurer le développement d’Eutelsat dans le domaine des constellations LEO, segment stratégique pour les télécommunications de demain et dont le marché connaît un fort développement. Elles devraient être réalisées au troisième trimestre 2025 et sont conditionnées, notamment, au vote favorable d’une Assemblée Générale extraordinaire d’Eutelsat qui serait convoquée. À cette occasion, l’APE a repris la participation Eutelsat détenue initialement par Bpifrance afin de sécuriser l’influence de l’État sur le très long terme. Post réalisation des opérations d’augmentation de capital, l’État devrait détenir environ 29,7 % du capital du groupe.
 
@@ -990,7 +956,6 @@ Ces opérations, pour l’essentiel toujours en cours d’exécution, démontren
 Finalement,  le 19 juin 2025, l’État a également annoncé sa participation, via l’APE, aux opérations d’augmentation de capital (réservée & augmentation de capital avec droits préférentiels de souscription) qui seront menées par Eutelsat, afin de soutenir sa montée en puissance dans le domaine des constellations satellitaires et renforcer la souveraineté numérique
 
 <!-- p. 41 -->
-<!-- entete-page: 44 -->
 
 #### Assurer le suivi de la performance financière du portefeuille de l’État actionnaire
 
@@ -1026,7 +991,6 @@ En 2024, l’environnement macroéconomique s’est progressivement amélioré a
 Les comptes combinés présentés infra, résultant d’une mise en commun d’intérêts économiques et financiers, consistent en une consolidation sans lien capitalistique. Ils couvrent la période comprise entre le 1er janvier 2024 et le 31 décembre 2024. Ils visent à présenter une image fidèle de la situation financière de l’ensemble du portefeuille de l’Agence des participations de l’État, comme demandé par la loi (article 179 de la LFI pour 2020).
 
 <!-- p. 42 -->
-<!-- entete-page: Panorama général 45 -->
 
 ###### Données chiffrées des comptes combinés de l’État actionnaire
 
@@ -1090,7 +1054,6 @@ des prix sur le gaz.
 ###### principalement de l’impact de la baisse des prix de l’énergie sur les tarifs de vente aux clients et ce, malgré une
 
 <!-- p. 43 -->
-<!-- entete-page: 46 -->
 
 À noter que cette baisse chez EDF est légèrement compensée par une hausse du chiffre d’affaires du groupe Orano de +0,7 Md€, pour s’établir à 3,3 Md€ au 31 décembre 2024, bénéficiant de la contribution ponctuelle de contrats avec des électriciens japonais dans l’Aval et soutenu par des marchés haussiers dans la Mine et l’Amont.
 
@@ -1129,7 +1092,6 @@ Au total, le résultat net de l’ensemble combiné est en nette augmentation pa
 ###### Le résultat opérationnel du périmètre combiné s’élève à 24,4 Md€ au 31 décembre 2024. Cette amélioration financiers qui permettent de compenser la baisse de l’EBITDA.
 
 <!-- p. 44 -->
-<!-- entete-page: Panorama général 47 -->
 
 réseau, la qualité de la desserte et la modernisation du réseau ; (iii) le secteur Royaume-Uni, concernant principalement les investissements réalisés pour le projet Hinkley Point C, et (iv) le secteur EDF Renouvelables avec le développement d’importants parcs solaires aux Etats et au Royaume-Uni et de parcs éoliens au Brésil.
 
@@ -1169,7 +1131,6 @@ Les investissements de la RATP se sont élevés à 2,3 Md€ (2,1 Md€ en 2023)
 Les investissements d’EDF se sont élevés à 28,3 Md€ (23,2 Md€ en 2023). Ils ont concerné principalement (i) le secteur France – Production et Commercialisation avec la montée en puissance du projet EPR2, les coûts liés à la corrosion sous contrainte et le programme Grand Carénage ; (ii) le secteur France – Activités régulées essentiellement dans les raccordements clients et producteurs, ainsi que dans le renouvellement du
 
 <!-- p. 45 -->
-<!-- entete-page: 48 -->
 
 ###### Figure 16. Variation de la dette financière nette
 
@@ -1308,7 +1269,6 @@ Les capitaux propres part du groupe s’élèvent à 162,7 Md€ au 31 décembre
 résultat global (+2,1 Md€), partiellement compensée par la distribution de dividendes (-4,5 Md€) et les émissions/ rachats et rémunérations de titres subordonnés (-2,5 Md€ essentiellement chez EDF).
 
 <!-- p. 46 -->
-<!-- entete-page: Panorama général 49 -->
 
 #### Renforcer la performance extra‑financière
 
@@ -1325,7 +1285,6 @@ En 2025, 15 entreprises du portefeuille de l’APE (représentant 91 % du chif
 Le cadre réglementaire ambitieux de la CSRD a représenté une véritable marche à franchir, notamment en matière de transparence et d’exhaustivité des informations extra-financières à publier. La CSRD constitue un outil stratégique de pilotage, un levier de transformation au service de la vision long terme des entreprisesqui, à travers l’exercice de double matérialité, a permis aux entreprises de focaliser le traitement
 
 <!-- p. 47 -->
-<!-- entete-page: 50 -->
 
 <!-- tableau id=p047-t134 pages=47 -->
 - **Titre** : Figure  18. Chiffres clés sur les publications CSRD des 15 entreprises APE soumises en 2025
@@ -1366,7 +1325,6 @@ Le nombre d’entreprises disposant d’un bilan carbone complet est en nette pr
 Au sein des instances de gouvernance, les sujets environnementaux progressent également avec, en tendance, deux fois plus d’entreprises ayant présenté leurs stratégies décarbonation, biodiversité et/ ou adaptation par rapport à 2023.
 
 <!-- p. 48 -->
-<!-- entete-page: Panorama général 51 -->
 
 <!-- tableau id=p048-t134 pages=48 -->
 | Achats & chaînes de valeur › Thématique | Indicateur | 2023 › nb entr. | 2023 › entr. | 2024 › nb entr. | 2024 › entr. | du CA | 23/24 |
@@ -1404,7 +1362,6 @@ L’APE a formalisé sa doctrine et ses exigences en matière de diversité, d�
 déjà atteint le seuil de 40 % prévu pour 2029. En parallèle, le portefeuille de l’APE présente 17 femmes dirigeantes (DG et/ ou présidente de CA/CS), et, au sein du CAC40, 1 entreprise sur 2 dirigée par une femme est une entreprise APE. En matière d’emploi des personnes en situation de handicap, les pratiques progressent également depuis deux ans.
 
 <!-- p. 49 -->
-<!-- entete-page: 52 -->
 
 <!-- tableau id=p049-t134 pages=49 -->
 | Gouvernance › Thématique | Indicateur | 2023 › nb entr. | 2023 › entr. | 2024 › nb entr. | 2024 › entr. | du CA | 23/24 |
@@ -1426,12 +1383,10 @@ Concernant la rémunération des dirigeants : en deux ans, la pondération et 
 ambitieux et majoritairement quantifiés, qu’un critère sur la trajectoire de décarbonation soit intégré et qu’il couvre le scope 3 du bilan carbone de l’entreprise. Sur la prise en compte des enjeux de Cybersécurité, le nombre d’entreprises APE ayant présenté leur stratégie cybersécurité en gouvernance a doublé en deux ans.
 
 <!-- p. 50 -->
-<!-- entete-page: 54 Rapport d’activité 2024 – 2025 de l’APE -->
 
 ###### Crédit : Enedis
 
 <!-- p. 51 -->
-<!-- entete-page: Panorama général 55 -->
 
 ## RÉSILIENCE
 
@@ -1454,7 +1409,6 @@ L’APE soutient la déclinaison des trajectoires de décarbonation sectorielles
 ← Agents d’Enedis travaillant au rétablissement du courant après le passage du cyclone Chido à Mayotte.
 
 <!-- p. 52 -->
-<!-- entete-page: 56 -->
 
 ###### 2050 et à activer des leviers concrets pour décarboner leurs activités : – fixer un prix interne du carbone pour
 
@@ -1481,7 +1435,6 @@ L’APE encourage les entreprises de son portefeuille à adopter une stratégie 
 Investi à long terme dans les entreprises de son portefeuille, l’État actionnaire veille à leur résilience face aux chocs, notamment ceux liés au dérèglement climatique, dont les effets devraient s’intensifier dans les décennies à venir. Dans ce contexte, l’adaptation devient un enjeu majeur : le troisième Plan national d’adaptation au changement climatique (PNACC), adopté en mars 2025, introduit une Trajectoire de Référence (+4°C en France à l’horizon 2 100) qui doit être reprise, déclinée et adoptée par l’ensemble des acteurs et entreprises du territoire français. L’APE encourage ainsi les entreprises de son périmètre à intégrer systématiquement les enjeux d’adaptation dans leur gouvernance, en s’appuyant sur une analyse des aléas climatiques passés et futurs, une évaluation de leur vulnérabilité à horizon 2030 et 2050, et la définition d’un niveau de maintien d’activité en cas
 
 <!-- p. 53 -->
-<!-- entete-page: Panorama général 57 -->
 
 #### Anticiper les enjeux numériques et d’innovation
 
@@ -1502,7 +1455,6 @@ L’intensification des tensions géopolitiques, l’augmentation des cyberattaq
 Pour faire face à ces risques croissants et soutenir la mise en conformité des entreprises de son portefeuille, l’APE a renforcé sa politique actionnariale sur les questions de cybersécurité en 2024, en partenariat avec l’ANSSI. L’État actionnaire recommande ainsi une présentation annuelle en gouvernance de la stratégie en matière de cybersécurité, présentant une évaluation des risques cyber. Les entreprises sont invitées à renforcer leurs investissements et leurs équipes en charge du déploiement des dispositifs de cybersécurité, à mettre en place des organes de surveillance et à se doter d’un
 
 <!-- p. 54 -->
-<!-- entete-page: 58 -->
 
 #### Développer des pratiques d’achats responsables et innovants
 
@@ -1537,12 +1489,10 @@ Exemples de collaborations Grands comptes et entreprises de la French Tech :
 - Orange & Mistral AI
 
 <!-- p. 55 -->
-<!-- entete-page: 60 Rapport d’activité 2024 – 2025 de l’APE -->
 
 ###### Crédit : La Poste - Céline Maillard
 
 <!-- p. 56 -->
-<!-- entete-page: Panorama général 61 -->
 
 ## RESPONSABILITE
 
@@ -1569,7 +1519,6 @@ L’État actionnaire privilégie la dissociation des fonctions de président du
 Nomination des administrateurs : La capacité à identifier et recruter les profils d’administrateurs les plus adaptés constitue également un élément majeur de la mission de l’État actionnaire. L’ordonnance du 20 août 2014 a ouvert le vivier des administrateurs proposés par l’État et nommés en assemblée générale, en lui permettant de bénéficier de l’expérience de cadres issus du secteur public et du secteur privé. En tant qu’actionnaire, l’État participe à la nomination de près de 720 administrateurs qui siègent actuellement aux conseils des entités du périmètre APE, dont 350 environ représentent l’État. S’y ajoutent 90 personnalités qualifiées proposées par diverses institutions, l’État et les collectivités locales, dans les entreprises publiques.
 
 <!-- p. 57 -->
-<!-- entete-page: 62 -->
 
 pour leur caractère stratégique, mesurable et ambitieux. La majorité des critères doit être quantitatif, et chacun doit tendre à représenter au minimum 5 % de l’enveloppe globale pour en garantir l’impact. L’APE sera attentive à la stabilité des critères dans le temps afin de préserver la lisibilité de la stratégie et de limiter les effets d’opportunité. L’APE veille également au calibrage de l’ambition associée à chaque critère, avec l’objectif de viser une amélioration continue des performances.
 
@@ -1588,7 +1537,6 @@ L’APE soutient la mise en place de systèmes de jetons de présence dès lors 
 L’APE est particulièrement attentive à la structure des rémunérations proposées. Celles-ci doivent reposer sur un socle stable tout au long du mandat, avec une rémunération fixe et, chaque fois que possible, une part variable significative. Le poids des critères RSE dans la part variable de la rémunération du dirigeant doit tendre vers 20 %. La part variable des dirigeants est d’autant plus importante dans les entreprises cotées, où elle peut représenter la majorité de la rémunération perçue, et influence les critères de rémunération variable des cadres dirigeants. L’APE encourage à faire reposer la part variable sur un nombre limité d’objectifs (idéalement 5), sélectionnés est portée à la reconnaissance des responsabilités spécifiques, comme la présidence de comités ou la participation active à leurs travaux. Le taux et le mode de participation aux réunions constitue également un point d’attention central : l’APE attend des administrateurs qu’ils soient présents à au moins 80 % des séances, et visent une assiduité de 100 %, hors circonstances exceptionnelles. Elle encourage également la participation en présentiel, en particulier pour les conseils d’administration ou de surveillance, et se déclare favorable à une différenciation dans la rémunération entre participation physique et à distance lorsque cela est pertinent.
 
 <!-- p. 58 -->
-<!-- entete-page: Panorama général 63 -->
 
 terme et d’un plan d’action détaillé, incluant des mesures concrètes la gestion des plans de succession, et des viviers de recrutement et de talents. Une attention particulière est portée à l’atteinte de la note maximale sur l’Indice d’Égalité professionnelle (100/100), notamment sur la présence de femmes parmi les dix plus hautes rémunérations. L’APE souhaite également que les filiales françaises présentent toutes une note supérieure à 85/100. En parallèle, au niveau des instances de gouvernance des entreprises de l’APE, le niveau de féminisation atteint 45 %.
 
@@ -1609,7 +1557,6 @@ Parité : l’APE encourage les entreprises à fixer un objectif chiffré ambi
 - 16 % de salariés de moins de 30 ans – 55 % de salariés entre 30 et 50 ans – 28 % de salariés de plus de 50 ans
 
 <!-- p. 59 -->
-<!-- entete-page: 64 -->
 
 #### Soutenir l’engagement social des entreprises
 
@@ -1634,7 +1581,6 @@ La santé et la sécurité au travail constituent des enjeux majeurs pour les en
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: Panorama général 65 -->
 
 ###### Qualité de vie au travail
 
@@ -1678,7 +1624,8 @@ En 2024, l’APE a formalisé ses attentes dans une notice dédiée sur l’acti
 # ÉNERGIE
 
 <!-- p. 64 -->
-<!-- entete-page: Panorama sectoriel – Énergie 69 -->
+
+## Panorama sectoriel – Énergie
 
 L’année 2024 et le premier semestre 2025 ont confirmé l’apaisement sur les marchés de l’électricité. En 2024, la production électrique française s’est établie à 536,5 TWh, son plus haut niveau depuis 2019. Cette performance s’explique notamment par le redressement rapide de la production nucléaire d’EDF (361,4 TWh), qui avait atteint un point bas en 2022 (279,0 TWh). L’énergie nucléaire, qui a représenté 67 % de la production électrique française en 2024, continue ainsi à jouer un rôle majeur dans le mix de production d’électricité en France, tout en bénéficiant d’un regain d’intérêt à l’international et notamment auprès de nos partenaires européens. La filière nucléaire française a par ailleurs été marquée par le démarrage puis le couplage au réseau électrique national de l’EPR de Flamanville 3 et par la livraison définitive de la centrale d’OL3 à l’électricien finlandais TVO. D’autre part, les énergies renouvelables ont poursuivi leur développement en France : la croissance de la production éolienne et solaire s’est maintenue à un rythme soutenu, comme illustré par la mise en service des parcs éoliens en mer de Saint-Brieuc et Fécamp, tandis que la production hydraulique a atteint un niveau historique.
 
@@ -1709,7 +1656,6 @@ Dans le secteur des métaux critiques, Eramet, désormais recentré sur son cœu
 ###### *5 entreprises dont EDF, Engie, Eramet
 
 <!-- p. 65 -->
-<!-- entete-page: 70 -->
 
 ###### edf.fr
 
@@ -1750,7 +1696,6 @@ Enfin, le groupe continue à recruter massivement afin de répondre aux besoins 
 Les finances d’EDF ont ainsi été largement rétablies, seulement deux ans après la crise de la corrosion sous contrainte, qui avait lourdement touché l’entreprise en 2022.
 
 <!-- p. 66 -->
-<!-- entete-page: Panorama sectoriel – Énergie 71 -->
 
 ###### rte-france.com
 
@@ -1789,7 +1734,6 @@ Certains évènements exogènes (notamment un faible prix des enchères de capac
 ###### Ainsi, le chiffre d’affaires de RTE s’est établi à 5,6 Md€ (-9 %), l’EBITDA à 1,6 Md€ (-14 %) et le résultat net à 171 M€ (-59 %).
 
 <!-- p. 67 -->
-<!-- entete-page: 72 -->
 
 ###### enedis.fr
 
@@ -1834,7 +1778,6 @@ Les investissements ont augmenté de 9 % en 2024, pour s’établir à 5,3 Md�
 En 2024, la durée moyenne de coupure ressentie par les clients basse tension s’est établie à 72 minutes (74 min en 2023), notamment en raison d’une succession d’aléas climatiques. L’objectif est de continuer à réduire ses coupures et d’atteindre l’objectif fixé par la CRE à 62 minutes.
 
 <!-- p. 68 -->
-<!-- entete-page: Panorama sectoriel – Énergie 73 -->
 
 ###### framatome.com
 
@@ -1877,7 +1820,6 @@ Cette stratégie porte ses fruits et permet à l’entreprise d’aborder avec c
 ###### Par ailleurs, en 2024 et 2025, Framatome a poursuivi sa stratégie d’acquisition avec le rachat, en consortium avec TechnicAtome,
 
 <!-- p. 69 -->
-<!-- entete-page: 74 -->
 
 ###### arabellesolutions.com
 
@@ -1916,7 +1858,6 @@ Sur le plan industriel, l’entreprise a pour objectif l’amélioration de la s
 Sur le plan de la gouvernance enfin, la direction d’Arabelle Solutions a connu une évolution importante en juin 2025 avec le remplacement à la présidence de la société de Bernard Fontana par Catherine Cornand. Bernard Fontana conserve toutefois la présidence du conseil d’administration.
 
 <!-- p. 70 -->
-<!-- entete-page: Panorama sectoriel – Énergie 75 -->
 
 ###### orano.group.fr
 
@@ -1953,7 +1894,6 @@ L’EBITDA 2024, qui s’établit à 2 067 M€ (vs 1 128M€ en 2023), et le ca
 Le groupe vise, pour l’année 2025, la poursuite de ses investissements stratégiques. En octobre 2024, l’État a souscrit à une augmentation de capital de 300 M€ afin de soutenir le développement des capacités d’enrichissement d’uranium de l’usine Georges Besse II.
 
 <!-- p. 71 -->
-<!-- entete-page: 76 -->
 
 ###### sa.areva.com
 
@@ -1976,7 +1916,6 @@ L’EPR produit désormais de l’électricité de manière continue et représe
 Les équipes d’Areva SA ont été pleinement mobilisées pour la réussite de ce projet qui achève un chapitre important de l’histoire de l’industrie nucléaire française.
 
 <!-- p. 72 -->
-<!-- entete-page: Panorama sectoriel – Énergie 77 -->
 
 ###### engie.com
 
@@ -2041,7 +1980,6 @@ Le groupe a, à l’occasion de la mise à jour de sa stratégie climat présent
 Engie Stoxx Europe 600 Utilities CAC 40
 
 <!-- p. 73 -->
-<!-- entete-page: 78 -->
 
 ###### eramet.com
 
@@ -2100,7 +2038,6 @@ La dette nette s’élevait au 31 décembre 2024 à 1 297 M€, conduisant à un
 Eramet Stoxx Europe 600 Basic Resources SBF 120
 
 <!-- p. 74 -->
-<!-- entete-page: Panorama sectoriel – Énergie 79 -->
 
 ###### groupe-lfb.com
 
@@ -2141,7 +2078,6 @@ Les premiers mois de 2025 ont été marqués par la souscription par l’État �
 # INDUSTRIE
 
 <!-- p. 76 -->
-<!-- entete-page: Panorama sectoriel – Industrie 81 -->
 
 Les participations du secteur Industrie sont pour l’essentiel des leaders mondiaux de leur filière d’activité : automobile, aéronautique, défense, construction navale. Parmi ces participations, certaines sont cotées : Airbus, Safran, Thales et Renault présentent ainsi une valorisation boursière d’environ 31 Md€ au 30 juin 2024 ; d’autres sont des entreprises publiques, comme Naval Group, les Chantiers de l’Atlantique ou Eurenco ; d’autres enfin sont des manifestations explicites de la volonté de la France de construire aussi au niveau industriel une Europe de la défense comme en témoignent KNDS ou l’entrée de l’État au capital de John Cockerill Defense. Présentes dans des secteurs exposés aux conséquences persistantes de la guerre en Ukraine, ces sociétés démontrent leur solidité et la pertinence de leurs orientations stratégiques et se positionnent comme les moteurs de la réindustrialisation de notre pays.
 
@@ -2174,7 +2110,6 @@ Avec la poursuite de la guerre en Ukraine, et le soutien apporté par la France,
 ###### *14 entreprises dont Airbus, Renault, Safran, Thales
 
 <!-- p. 77 -->
-<!-- entete-page: 82 -->
 
 ###### airbus.com
 
@@ -2229,7 +2164,6 @@ Airbus Helicopters demeure le leader mondial sur les marchés civils et gouverne
 Airbus Stoxx Europe 600 Aerospace and Defense CAC 40
 
 <!-- p. 78 -->
-<!-- entete-page: Panorama sectoriel – Industrie 83 -->
 
 ###### safran-group.com
 
@@ -2294,7 +2228,6 @@ Preligens, l’un des leaders de l’intelligence artificielle pour les secteurs
 Safran Stoxx Europe 600 Aerospace and Defense CAC 40
 
 <!-- p. 79 -->
-<!-- entete-page: 84 -->
 
 ###### thalesgroup.com
 
@@ -2355,7 +2288,6 @@ Les objectifs 2025 restent ambitieux avec un ratio de book-to-bill encore supér
 Thales Stoxx Europe 600 Aerospace and Defense CAC 40
 
 <!-- p. 80 -->
-<!-- entete-page: Panorama sectoriel – Industrie 85 -->
 
 ###### group.renault.com
 
@@ -2418,7 +2350,6 @@ Pour 2025, Renault a annoncé viser une marge opérationnelle supérieure ou ég
 Renault Stoxx Europe 600 Automobiles & Parts CAC 40
 
 <!-- p. 81 -->
-<!-- entete-page: 86 -->
 
 ###### naval-group.com
 
@@ -2459,7 +2390,6 @@ Pour l’avenir, Naval Group développe son offre de drones et systèmes autonom
 Naval Group continue à travailler sur les programmes majeurs des prochaines années, comme le programme SNLE 3G ou le porte-avions de nouvelle génération, mené en coopération avec les Chantiers de l’Atlantique, programmes qui montent en puissance et constitueront pour les
 
 <!-- p. 82 -->
-<!-- entete-page: Panorama sectoriel – Industrie 87 -->
 
 ###### chantiers-atlantique.com
 
@@ -2502,7 +2432,6 @@ Enfin, les commandes passées en 2024 et 2025 dans la construction de navires 
 L’entreprise travaille activement à la transition vers des navires plus respectueux de l’environnement, utilisant des carburants moins émetteurs de polluants atmosphériques (méthane bio et synthétique et méthanol vert), ou l’installation de connexions électriques utilisables à quai pour réduire les émissions de carbone dans les ports. Les Chantiers de l’Atlantique sont aussi en pointe dans le développement d’une technologie de propulsion vélique innovante pour les grands navires (Solid Sail / AeolDrive), qui sera mise en œuvre pour la première fois sur l’Orient Express Silenseas qui a été
 
 <!-- p. 83 -->
-<!-- entete-page: 88 -->
 
 ###### knds.com
 
@@ -2547,7 +2476,6 @@ KNDS travaille à la rénovation du char Leclerc et produit le camion équipé d
 ###### Avec près de 1000 embauches en 2024, les effectifs de KNDS dépassent désormais les 10 000 employés.
 
 <!-- p. 84 -->
-<!-- entete-page: Panorama sectoriel – Industrie 89 -->
 
 ###### technicatome.com
 
@@ -2588,7 +2516,6 @@ Les études pour le SNLE 3G et le porte-avions de nouvelle génération ont cont
 ###### TechnicAtome poursuit son action pour la préservation des compétences rares
 
 <!-- p. 85 -->
-<!-- entete-page: 90 -->
 
 ###### eurenco.com
 
@@ -2621,7 +2548,6 @@ Pour 2025, Eurenco vise plus de 500 M€ de chiffre d’affaires, avec une renta
 Le résultat opérationnel est en très forte augmentation et atteint près de 22 % de taux d’EBIT. Porté par les besoins accrus en matériau énergétique, dans une optique de souveraineté qui permette de garantir
 
 <!-- p. 86 -->
-<!-- entete-page: Panorama sectoriel – Industrie 91 -->
 
 ###### monnaiedeparis.fr
 
@@ -2660,7 +2586,6 @@ La commande de l’État est en hausse par rapport à 2023 et s’élève à 45 
 En 2024, le site historique du 11 Conti a su attirer près de 170 000 visiteurs. C’est le fruit d’une politique culturelle active, avec notamment les expositions « Insert Coin. Flippers, bornes d’arcade et jeux à pièces » et « D’or, d’argent et de bronze. Une histoire de la médaille olympique », ainsi que la poursuite des spectacles et concerts organisés dans
 
 <!-- p. 87 -->
-<!-- entete-page: 92 -->
 
 ###### defense.johncockerill.com/fr/
 
@@ -2705,7 +2630,6 @@ Le 1er juillet 2024, John Cockerill Defense a finalisé le processus d’acquisi
 # SERVICES ET FINANCE
 
 <!-- p. 89 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 95 -->
 
 Dans un contexte international marqué par une montée des conflictualités, la réalisation de l’acquisition de 80 % du groupe Alcatel Submarine Networks (ASN) auprès de Nokia le 1er janvier 2025 et l’annonce, le 19 juin 2025, de la reprise des titres Bpifrance par l’APE et de sa montée au capital d’Eutelsat, démontre la capacité de l’État à investir dans des sociétés françaises stratégiques afin de soutenir et développer leurs activités. Cet exemple d’opérations engagées dans le portefeuille Services et Finance illustre aussi le rôle joué par l’APE comme outil de défense des intérêts français et européens, notamment dans le secteur des télécommunications.
 
@@ -2740,7 +2664,6 @@ En 2024, La Poste a continué de mener sa politique de diversification et son ex
 ###### * 11 entreprises dont FDJ United, France Télévisions, La Poste, Orange
 
 <!-- p. 90 -->
-<!-- entete-page: 96 -->
 
 ###### asn.com
 
@@ -2769,7 +2692,6 @@ La société réalise un chiffre d’affaires supérieur à 1 milliard d’euros
 ASN dispose de compétences industrielles et technologiques mises en œuvre par plus de 2 000 collaborateurs (dont 1 370 en France), répartis sur plusieurs sites en France et à l’étranger (notamment au Royaume-Uni
 
 <!-- p. 91 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 97 -->
 
 ###### bpifrance.fr
 
@@ -2802,7 +2724,6 @@ Bpifrance a été placée au cœur des grands plans d’investissement du Gouver
 Bpifrance a injecté au total 60 Md€ dans l’économie en 2024 : 19,5 Md€ de crédits octroyés à court, moyen, et long terme parmi lesquels 2,4 Md€ de prêts Plan Climat décaissés pour financer la transition écologique et énergétique ; 5,2 Md€ d’aides et prêts à l’innovation ; 4,1 Md€ d’investissement en capital dont 1,7 Md€ au titre de l’activité fonds de fonds ; 22Md€ déployés pour l’accompagnement des entreprises à l’international. Bpifrance a par ailleurs garanti 9 Md€ de crédits à plus de 65 000 entreprises, auxquels s’ajoutent les prêts garantis par l’État.
 
 <!-- p. 92 -->
-<!-- entete-page: 98 -->
 
 ###### groupelaposte.com
 
@@ -2845,7 +2766,6 @@ Après avoir obtenu, en 2019, la validation de sa trajectoire par l’organisme 
 ###### Son chiffre d’affaires est réparti entre (i) les activités historiques du courrier et des services associés (23 %), dont l’attrition a
 
 <!-- p. 93 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 99 -->
 
 ###### orange.fr
 
@@ -2906,7 +2826,6 @@ En juin 2025, Orange et Eutelsat ont annoncé un nouvel accord qui vise à enric
 Orange Stoxx Europe 600 Telecommunications CAC 40
 
 <!-- p. 94 -->
-<!-- entete-page: 100 -->
 
 ###### groupefdj.com
 
@@ -2963,7 +2882,6 @@ L’entreprise est par ailleurs engagée dans le domaine de la protection de l�
 FDJ Stoxx Europe 600 Travel & Leisure SBF 120
 
 <!-- p. 95 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 101 -->
 
 ###### dexia.com
 
@@ -2998,7 +2916,6 @@ Le plan de résolution repose sur la vente des franchises commerciales viables e
 Pour remplir cette mission, Dexia s’est fixé trois objectifs principaux, qui forment le cœur du projet d’entreprise du groupe : maintenir la capacité de refinancement du bilan ; préserver la base de capital pour assurer le respect des ratios réglementaires ; et assurer la continuité opérationnelle, en conservant les compétences et les ressources nécessaires et en faisant évoluer au mieux les systèmes d’information.
 
 <!-- p. 96 -->
-<!-- entete-page: 102 -->
 
 ###### francetelevisions.fr
 
@@ -3031,7 +2948,6 @@ Sur le plan digital, la plateforme de streaming gratuite france.tv a enregistré
 Le groupe a vu ses concours publics augmenter à hauteur d'environ 100 M€ par rapport à l'exercice précédent. Il a par ailleurs mis en œuvre un plan d'optimisation
 
 <!-- p. 97 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 103 -->
 
 ###### radiofrance.fr
 
@@ -3068,7 +2984,6 @@ Enfin, la couverture des Jeux Olympiques et Paralympiques de Paris 2024 a mobili
 Le volet création reste au cœur de la stratégie de Radio France. L’Orchestre National de France, l’Orchestre Philharmonique de Radio France, ainsi que les ensembles vocaux et instrumentaux ont maintenu un calendrier chargé de productions, concerts et tournées, avec une attention particulière portée à la diffusion numérique et à la valorisation des répertoires contemporains. Ces activités
 
 <!-- p. 98 -->
-<!-- entete-page: 104 -->
 
 ###### pro.arte.tv
 
@@ -3107,7 +3022,6 @@ Sur le volet numérique, ARTE a renforcé sa stratégie multi-plateforme en dép
 Enfin, ARTE a accéléré ses initiatives en matière de développement durable, en intégrant des critères ESG dans ses processus de production et en visant la neutralité carbone à l’horizon 2030, conformément à sa feuille de route environnementale.
 
 <!-- p. 99 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 105 -->
 
 ###### francemediasmonde.com
 
@@ -3146,7 +3060,6 @@ France Médias Monde a investi dans la transformation numérique et éditoriale 
 Sur le plan numérique, le groupe a enregistré des performances remarquables avec plus de 3,8 milliards de vidéos et sons consommés (+5 %) et 520 millions de visites
 
 <!-- p. 100 -->
-<!-- entete-page: 106 -->
 
 ###### rungisinternational.com
 
@@ -3187,7 +3100,6 @@ La Semmaris accompagne aujourd’hui de nombreux partenaires au Vietnam, à Abu 
 La Semmaris est un acteur clé de la chaîne agroalimentaire française et travaille à s’adapter à un modèle d’alimentation plus durable pour les années à venir, avec la mise
 
 <!-- p. 101 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 107 -->
 
 ###### ingroupe.com
 
@@ -3228,7 +3140,6 @@ Crédit photo Noah Montastier – Hexafret
 # TRANSPORTS
 
 <!-- p. 103 -->
-<!-- entete-page: Panorama sectoriel – Transports 109 -->
 
 Entre juin 2024 et juin 2025, les activités des entreprises du portefeuille Transports ont été marquées par des projets industriels, de développement ou de décarbonation significatifs. En 2024, plusieurs entreprises du portefeuille ont également joué un rôle majeur dans la préparation et la réussite des services de transports pour les Jeux Olympiques et Paralympiques (JOP) 2024.
 
@@ -3261,7 +3172,6 @@ Les ministres chargés des Transports et de l’Industrie et de l’Énergie o
 ###### * 22 entreprises dont ADP, Air France-KLM, RATP, SNCF
 
 <!-- p. 104 -->
-<!-- entete-page: 110 -->
 
 ###### parisaeroport.fr
 
@@ -3322,7 +3232,6 @@ CDG, qui a fêté ses 50 ans en 2024, a été élu « meilleur aéroport europ
 ADP Stoxx Europe 600 Industrial Goods & Services CAC 40
 
 <!-- p. 105 -->
-<!-- entete-page: Panorama sectoriel – Transports 111 -->
 
 ###### airfranceklm.com
 
@@ -3381,7 +3290,6 @@ En 2024, Air France-KLM a publié une importante étude avec le professeur Herbe
 Air France-KLM Stoxx Europe 600 Travel & Leisure SBF 120
 
 <!-- p. 106 -->
-<!-- entete-page: 112 -->
 
 ###### sncf.com
 
@@ -3420,7 +3328,6 @@ En 2024, le groupe a généré une marge opérationnelle (EBITDA) de 7 Md€, so
 L’État et SNCF Réseau ont poursuivi les travaux sur la révision du contrat de performance pour prévoir davantage d’investissements de régénération et de modernisation du réseau ferré français. Le 2e trimestre 2025 a été marqué par la conférence Ambition France Transports visant à réfléchir à un mode de financement pérenne des mobilités en France, en particulier de l’infrastructure ferroviaire.
 
 <!-- p. 107 -->
-<!-- entete-page: Panorama sectoriel – Transports 113 -->
 
 ###### ratp.fr
 
@@ -3463,7 +3370,6 @@ Le groupe s’est doté d’objectifs ambitieux en matière de lutte contre le c
 ###### Le développement des activités du groupe RATP en dehors de son périmètre historique,
 
 <!-- p. 108 -->
-<!-- entete-page: 114 -->
 
 ###### haropaports.com
 
@@ -3504,7 +3410,6 @@ En février 2025, Benoît Rochet a été nommé président du directoire d’HAR
 En 2024, les investissements se sont élevés à près de 148 M€ malgré le décalage des travaux de certains projets, comme l’accès fluvial au terminal conteneurs de
 
 <!-- p. 109 -->
-<!-- entete-page: Panorama sectoriel – Transports 115 -->
 
 ###### marseille-port.fr
 
@@ -3541,7 +3446,6 @@ Enfin, à la suite de l’annonce du président de la République de constituer 
 Le GPMM a mené en 2024 un programme d’investissement record (100 M€) et contribue à l’accélération de la réindustrialisation et à la décarbonation du pays. Le port poursuit en particulier ses objectifs de développement des connexions électriques des navires à quai (CENAQ) sur l’ensemble des bassins Est et l’amélioration des dessertes ferroviaires
 
 <!-- p. 110 -->
-<!-- entete-page: 116 -->
 
 ###### dunkerque-port.fr
 
@@ -3578,7 +3482,6 @@ Le projet majeur d’agrandissement du terminal à conteneur (CAP 2020) entre en
 En 2024, le chiffre d’affaires du GPMD est en progression de 6,2 % (114 M€), porté par la croissance des redevances domaniales de 7,8 % (52 M€) et des droits de port à hauteur de 7,2 % (50 M€). Pour la 2ème année consécutive, le niveau des revenus domaniaux se situe au-dessus de celui des droits de port. Cette dynamique a vocation à s’amplifier au regard des actions menées en faveur du développement de fonciers à vocation industrielle.
 
 <!-- p. 111 -->
-<!-- entete-page: Panorama sectoriel – Transports 117 -->
 
 ###### nantes.port.fr bordeaux-port.fr larochelle.port.fr
 
@@ -3615,7 +3518,6 @@ Le trafic du port de Bordeaux atteint 6,3 Mt, en hausse de près de 1 % par ra
 Le trafic du port de La Rochelle atteint 8,4 Mt, en baisse de près de 2 % par rapport à 2023, notamment du fait de la baisse des produits énergétiques. Les droits de port sont ainsi en hausse de près de 10 % à 20,5 M€ alors que les produits domaniaux ont très légèrement baissé à 7,6 M€.
 
 <!-- p. 112 -->
-<!-- entete-page: 118 -->
 
 ###### www.atmb.com www.sftrf.fr
 
@@ -3675,7 +3577,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /sommaire -->
 
 <!-- p. 115 -->
-<!-- entete-page: 122 -->
 
 ### Annexe 1 Participations directes de l’État
 
@@ -3725,7 +3626,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: Annexes 123 -->
 
 <!-- tableau id=p116-t170 pages=116 -->
 | Entreprises › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 | % détenu par l’État › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 | Chiffre d’affaires › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 | Résultat opé-rationnel › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 | Résultat net part du groupe › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 | Capitaux propres part du groupe › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 | Dettes financières nettes › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 | Capacité d’autofinan-cement › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 | Dividendes versés 2024 › Aéroport de Marseille-60 % 197 29 19 113 147 70 11 Provence › Aéroport de Martinique 60 % 61 7 4 53 71 14 1 › Aéroport de Montpellier- 60 % 34 5 4 22 16 10 1 Méditerranée › Aéroport de La Réunion 60 % 88 9 5 70 44 26 0 |
@@ -3757,7 +3657,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: 124 -->
 
 ### Annexe 2 Gouvernance
 
@@ -3794,7 +3693,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 ###### * Société cotée
 
 <!-- p. 118 -->
-<!-- entete-page: Annexes 125 -->
 
 <!-- tableau id=p118-t131 pages=118-120 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3883,10 +3781,8 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: Annexes 127 -->
 
 <!-- p. 121 -->
-<!-- entete-page: 128 -->
 
 <!-- tableau id=p121-t131 pages=121 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3925,7 +3821,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: Annexes 129 -->
 
 <!-- tableau id=p122-t131 pages=122 -->
 | Entreprise |  | Administrateurs | Autres participants |
@@ -3962,7 +3857,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: 130 -->
 
 <!-- tableau id=p123-t131 pages=123-124 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -4020,10 +3914,8 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: Annexes 131 -->
 
 <!-- p. 125 -->
-<!-- entete-page: 132 -->
 
 <!-- tableau id=p125-t131 pages=125 -->
 | Entreprise |  | Administrateurs | Autres participants |
@@ -4065,7 +3957,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: Annexes 133 -->
 
 <!-- tableau id=p126-t131 pages=126-130 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -4228,10 +4119,8 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: Annexes 137 -->
 
 <!-- p. 131 -->
-<!-- entete-page: 138 -->
 
 ### Annexe 3 Rémunérations 2024 des dirigeants des entreprises cotées
 
@@ -4272,10 +4161,8 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: Annexes 139 -->
 
 <!-- p. 133 -->
-<!-- entete-page: 140 -->
 
 <!-- tableau id=p133-t229 pages=133 -->
 - **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2025
@@ -4310,7 +4197,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: Annexes 141 -->
 
 <!-- tableau id=p134-t125 pages=134 -->
 | Entreprises Geodis SA | Prénom Marie-Christine | Nom Lombard | Fonction Présidente du directoire | Rémunération décidée en 2025 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2026) 450 000 - 450 000 | Rémunération décidée en 2025 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2026) 450 000 - 450 000 |
@@ -4349,7 +4235,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 * jusqu’en juin 2025 ** à partir de juin 2025 *** jusqu'au 31 août 2025 **** à partir du 1er septembre
 
 <!-- p. 135 -->
-<!-- entete-page: 142 -->
 
 ### Annexe 5 Principales opérations conduites par l’APE depuis 2015
 
@@ -4467,10 +4352,8 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: 146 -->
 
 <!-- p. 140 -->
-<!-- entete-page: Annexes 147 -->
 
 ### Annexe 6 Recettes et emplois du CAS PFE
 
@@ -4495,7 +4378,6 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 ###### *au 30 juin 2025 : recettes effectivement encaissées au CAS PFE ou en cours d’encaissement
 
 <!-- p. 141 -->
-<!-- entete-page: 148 -->
 
 <!-- tableau id=p141-t141 pages=141 -->
 - **Titre** : Emplois
@@ -4544,7 +4426,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 ###### e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1°, ainsi qu’aux c) et d) du présent 2°.
 
 <!-- p. 142 -->
-<!-- entete-page: Annexes 149 -->
 
 ### Annexe 7 Féminisation des instances de gouvernance
 
@@ -4585,7 +4466,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: 150 -->
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 202 5 (51 entreprises)
 
@@ -4654,7 +4534,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: Annexes 151 -->
 
 Notas :
 
@@ -4669,7 +4548,6 @@ Notas :
 ###### Exclues : SOFEMA, Sofresa, SNCM, SIMOSELLE, Chemins de fer du Luxembourg, AREA, Dassault Aviation, Casino Aix les bains, Airbus DS Holding, Airbus DS Geo, GEAST, Nexter, Safran Ceramics, Arianegroup SAS, Solinter holding
 
 <!-- p. 145 -->
-<!-- entete-page: 152 -->
 
 ### Annexe 8 Effectifs par entreprise et par secteur
 
@@ -4698,7 +4576,6 @@ Notas :
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: Annexes 153 -->
 
 ### Annexe 9 Charte de l’État actionnaire en matière de responsabilité sociale, sociétale et environnementale des entreprises
 
@@ -4745,7 +4622,6 @@ Les entreprises dont l’État est actionnaire favorisent les initiatives visant
 ###### Les entreprises dont l’État est actionnaire favorisent les actions visant à sauvegarder, à restaurer et à conserver la biodiversité.
 
 <!-- p. 147 -->
-<!-- entete-page: 154 -->
 
 ###### Gérer les ressources en eau de manière responsable
 
@@ -4786,7 +4662,6 @@ La politique d’achat des entreprises du portefeuille doit être attentive aux 
 ###### Les entreprises dont l’État est actionnaire promeuvent des initiatives d’utilité sociale en lien avec leur activité.
 
 <!-- p. 148 -->
-<!-- entete-page: Annexes 155 -->
 
 ### Annexe 10 Méthodologie de suivi de la performance extra-financière du portefeuille APE
 
@@ -4813,14 +4688,12 @@ La performance extra-financière du portefeuille de l’APE est évaluée à tra
 - Pourcentage pondéré par chiffre d’affaires (CA) : cet indicateur offre une vision stratégique en pondérant les résultats des indicateurs par le poids économique des entreprises dans le portefeuille. Les performances des entreprises les plus significatives sont ainsi reflétées proportionnellement à leur contribution au CA agrégé des entreprises du portefeuille APE (sans considération de la quote-part de détention). Lorsque les petites entreprises affichent de meilleurs résultats que les grandes, ce sont néanmoins ces dernières, qui représentent la majorité du chiffre d’affaires, qui pèsent le plus dans les résultats globaux, et inversement. Cette méthode reflète l’impact des progrès RSE au sein des entreprises un poids économique important dans le portefeuille de l’APE. Toutefois, la concentration du portefeuille peut engendrer une surreprésentation de résultats.
 
 <!-- p. 149 -->
-<!-- entete-page: 156 -->
 
 ###### 4. Couverture du portefeuille et fiabilité des indicateurs
 
 Les indicateurs sont publiés uniquement lorsque la couverture des réponses dépasse 80 % du CA et/ou lorsque plus de 60 % des entreprises ont répondu, assurant ainsi la fiabilité des tendances présentées. Sur les données 2024, la couverture moyenne des indicateurs publiés atteint 95 % du CA et intègre en moyenne les réponses de 80 % des entreprises (plus de 40 entités). Concernant le calcul de la couverture, une entreprise est considérée comme «ayant répondu» si elle a soit fourni une donnée, soit indiqué explicitement ne pas disposer de l’information. À l’inverse, les entreprises n’ayant pas renseigné la question (absence totale de réponse) sont comptabilisées comme non répondantes. Ce calcul permet donc d’évaluer dans quelle mesure une information a été communiquée par les entreprises sur un indicateur donné, mais ne reflète pas nécessairement le nombre d’entreprises ne disposant pas de l’information.  A noter qu’une partie de l’amélioration des résultats observés s’explique également par une amélioration progressive des données collectées auprès des entreprises, renforçant la fiabilité des indicateurs publiés.
 
 <!-- p. 150 -->
-<!-- entete-page: Annexes 157 -->
 
 ### Annexe 11 L’équipe dirigeante
 
@@ -4853,7 +4726,6 @@ En juin 2022, Céline Fornaro rejoint l’APE comme responsable du pôle Finance
 ###### Elle siège aux conseils d’administration d’Engie, Orange, Air France - KLM et Safran.
 
 <!-- p. 151 -->
-<!-- entete-page: 158 -->
 
 ###### Guillemette Kreis
 
@@ -4898,7 +4770,6 @@ Il a débuté son parcours professionnel, en 1994, en tant que juriste, au sein 
 Puis, en 2003, il a exercé au sein de la direction juridique et fiscale de la Caisse des dépôts en tant que responsable des pôles Fusions & Acquisitions, Droit Bancaire et Financements et PPP/Financement de Projets, avant d’être nommé directeur juridique et fiscal adjoint en
 
 <!-- p. 152 -->
-<!-- entete-page: Annexes 159 -->
 
 \2013. Il a notamment pris en charge, sur le plan juridique, la plupart des opérations de croissance externe de la Caisse des dépôts depuis 2003 (création du Fonds stratégique d’investissement et de la Banque publique d’investissement notamment).
 
@@ -4937,7 +4808,6 @@ Il intègre l’Agence des participations de l’État en 2022, comme adjoint à
 ###### Antonin Valls est titulaire d’un Master 2 de droit public des affaires.
 
 <!-- p. 153 -->
-<!-- entete-page: 160 -->
 
 ### Annexe 12 Organigramme fonctionnel de l’APE
 

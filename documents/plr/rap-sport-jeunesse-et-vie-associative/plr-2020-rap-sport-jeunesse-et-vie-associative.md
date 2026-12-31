@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -156,7 +155,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -197,7 +195,6 @@ La crise sanitaire a eu des répercussions importantes, tant dans le monde du sp
 - 500 postes supplémentaires ont été créés pour le Fonds de Coopération de la Jeunesse et de l’Éducation Populaire (FONJEP) afin de soutenir l’emploi associatif durant la crise sanitaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 9 -->
 
 ### JEUNESSE ET VIE ASSOCIATIVE
 
@@ -228,7 +225,6 @@ La crise sanitaire a montré la forte mobilisation des volontaires en faveur de 
 Ce projet de société a pour finalité d’affirmer les valeurs de la République pour renforcer la cohésion sociale et nationale, susciter une culture de l’engagement et permettre à une génération de prendre conscience des grands enjeux sociaux et sociétaux de notre pays. Si la crise sanitaire n’a pas permis d’organiser le séjour de cohésion prévu pour 25.000 jeunes en juin 2020 (à l’exception de celui organisé en Nouvelle-Calédonie), le service national universel n’en constitue pas moins une priorité pour les années à venir.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### L’éducation populaire
 
@@ -271,7 +267,6 @@ La crise sanitaire a empêché de franchir cette nouvelle étape dans le déploi
 Le développement de toutes les formes d’engagement, de participation citoyenne et de prise de responsabilités des jeunes, repose largement sur l’apprentissage par les pairs et l’éducation populaire dans les territoires.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 11 -->
 
 La crise sanitaire a eu un fort impact sur les actions d’engagement des jeunes, elle a néanmoins démontré leur forte mobilisation des volontaires en faveur de l’intérêt général.
 
@@ -300,7 +295,6 @@ Les moyens du FONJEP sont également en forte hausse (+6 M€ soit +800 postes)
 Au-delà, l’État a fortement contribué au développement de la vie associative via différents dispositifs fiscaux. Les dépenses fiscales les plus significatives au regard des impôts d’État sont les deux réductions d’impôt concernant les dons versés au titre de l’impôt sur les revenus et de l’impôt sur les sociétés. La plus importante dépense se rapporte à la réduction d’impôt pour dons versés au titre de l’IR pour plus de 1,5 Md €.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 - Renforcer l’éducation populaire
 
@@ -329,7 +323,6 @@ Parallèlement, la direction des sports a été réorganisée et un nouvel organ
 Depuis la désignation par le Comité international Olympique (CIO) de Paris comme ville organisatrice des jeux Olympiques et Paralympiques de 2024, l’ensemble des acteurs du sport français se mobilise pour que ce rendez-vous historique soit une réussite, tant dans son organisation que par les résultats sportifs de l’Équipe de France Olympique et Paralympique. L’ambition d’une augmentation substantielle du nombre de médailles nécessite que soit optimisée la préparation des équipes de France et structurés les chemins de la performance.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 13 -->
 
 Avec la création de l’Agence nationale du sport, et notamment dans le cadre de sa mission « de favoriser le sport de haut niveau et la haute performance sportive, en particulier dans les disciplines olympiques et paralympiques », la France s’est dotée d’une structure dédiée à l’accompagnement individualisé des athlètes, ainsi qu’au suivi et à l’évaluation des moyens affectés à la performance au sein des fédérations sportives, s’inspirant en cela de modèles développés dans différents pays tels que le Royaume-Uni, la Norvège ou la Canada.
 
@@ -358,7 +351,6 @@ Afin de favoriser la pratique d’APS pour tous, le ministère des sports a pour
 En 2020, l’action du ministère délégué aux sports s’est particulièrement concentrée sur le déploiement des  « Maisons Sport-Santé » (MSS) sur le territoire national : la reconnaissance en janvier 2020, sur la base d’un cahier des charges national, des 138 premières « Maisons Sport-Santé » a été une étape décisive dans la construction de parcours sport-santé sur l’ensemble du territoire national et dans le recours à la prescription d’activité physique adaptée intégrée au parcours de soin des malades chroniques. Ce concept, porté avec le ministère de la santé, vise à intensifier la mise en mouvement des Français, en permettant aux plus éloignés de la pratique d’intégrer un programme adapté. Le principe d’un guichet unique d’accueil, d’information et d’orientation du public, favorise la connexion du monde du sport avec celui de la santé, au profit de ceux qui ne trouvent pas, par leurs propres moyens, une activité physique en adéquation avec leurs capacités, leurs besoins et leurs envies. L’objectif d’ici 2022, conformément à l’engagement présidentiel, est d’accompagner les acteurs des territoires pour labelliser 500 structures d’ici 2022.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 - Sécuriser les acteurs et réguler le sport
 
@@ -383,7 +375,6 @@ C'est un projet interministériel qui vise à structurer et à développer l'éc
 Cela a permis de contribuer à l'élaboration, l'adoption et la mise en œuvre des mesures de soutien et de relance économique, permettant à l'ensemble des acteurs publics et privés de l'économie du sport de faire face à cette situation sans précédent, qu'il s'agisse de la prise en compte des besoins spécifiques du secteur sportif dans le cadre des mesures de droit commun (fonds national de solidarité, exonération de cotisations et contributions patronales, prise en charge par l'État des indemnités de chômage partiel, crédit d'impôt pour les bailleurs) ou de l'établissement d'aides sectorielles (compensation des pertes d'exploitation, substitution d'avoirs au remboursement des prestations non assurées, relèvement des plafonds auxquels sont soumis les collectivités territoriales en matière de subvention et d'achat de prestations aux clubs professionnels, soutien spécifique aux centres équestres).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 15 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -421,7 +412,6 @@ Cela a permis de contribuer à l'élaboration, l'adoption et la mise en œuvre d
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIF 3 : Favoriser l'engagement et la mobilité de tous les jeunes (P163)
 
@@ -438,7 +428,6 @@ Cela a permis de contribuer à l'élaboration, l'adoption et la mise en œuvre d
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sport jeunesse et vie associative Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -476,7 +465,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -512,7 +500,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sport jeunesse et vie associative Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -572,7 +559,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## SPORT
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -603,7 +589,6 @@ L’ANS a été confortée dans ses missions par la publication de la loi n°201
 Après une année 2019 transitoire, 2020 a été la première année complète de fonctionnement de cette nouvelle entité, opérateur de l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 219 Sport 23 -->
 
 Dans ce contexte de transformation de l’action publique, il a parallèlement été nécessaire de repositionner l’administration centrale sur des missions, un fonctionnement et une organisation rénovés. Les missions et l’organisation de la direction des sports résultent désormais :
 
@@ -646,7 +631,6 @@ S'agissant des missions, la circulaire prévoyait :
 Le calendrier initial de ce transfert (1er juin 2020) a été modifié au regard de la crise sanitaire. Ces nouvelles structures ont été mises en place le 1er janvier 2021. Les textes relatifs à l’organisation des DRAJES et à leurs missions sont parus au Journal officiel du 28 décembre 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 BILAN STRATÉGIQUE PLR 2020 -->
 
 Durant toute l’année 2020, un comité de pilotage commun aux ministères sociaux et à celui de l'éducation nationale a été chargé de définir la démarche d'ensemble et de traiter les différents sujets ouverts par le transfert (missions, finances, RH, systèmes d’information, moyens de soutien, etc.). Des réunions se sont régulièrement tenues, associant les préfigurateurs DRAJES, des secrétaires généraux d'académie (SGA), ainsi que les administrations centrales afin d’expertiser chaque sujet nécessaire au bon déroulement de ce transfert.
 
@@ -669,7 +653,6 @@ En complément de cette action nationale, l’analyse des moyens nécessaires au
 En lien avec l’ANS, l’Institut national du sport, de l’expertise et de la performance (INSEP) a poursuivi son travail d’accompagnement des 600 sportifs de haut niveau, répartis dans 20 Pôles France de ce campus de l’excellence sportive. L’INSEP s’est également attaché à animer le Grand INSEP, réseau de centres œuvrant pour le sport de haut niveau sur l’ensemble du territoire. Il a enfin apporté son concours aux initiatives en matière de recherche scientifique, médicale, technologique appliquée aux activités physiques et sportives et à la performance.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 219 Sport 25 -->
 
 La réussite des JOP passera également par celle de leur héritage. Tout au long du 1 er semestre 2019, a été élaboré un programme d’héritage de l’État dans le cadre de réunions de travail régulières associant un grand nombre de ministères, organisées par la délégation interministérielle aux jeux Olympiques et Paralympiques (DIJOP). Ces travaux ont donné lieu à la validation d’un plan composé de 170 mesures en août et à l’organisation, le 4 novembre 2019, d’un comité interministériel aux jeux Olympiques et Paralympiques présidé par le Premier ministre. À cette occasion, un document présentant l’ensemble de ces mesures a été diffusé, ainsi qu’un dossier de presse détaillant 20 d’entre elles, choisies parmi les plus emblématiques.
 
@@ -708,7 +691,6 @@ Les jeux Olympiques et Paralympiques doivent être sobres, transparents et maît
 La crise sanitaire de 2020 a vu les Français confrontés à des restrictions qui les ont privé de pratiques libres ou encadrées d’activités physiques et sportives. Cette situation a paradoxalement affirmé le rôle essentiel d’une pratique régulière d’APS en termes de qualité de vie et de santé, rappelé le rôle éducatif majeur du sport, ainsi que son apport aux enjeux d’égalité, d’inclusion, de mixité et de cohésion sociale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 BILAN STRATÉGIQUE PLR 2020 -->
 
 Afin de favoriser la pratique d’APS pour tous, le ministère chargé des sports a encore renforcé son action de structuration de l’action publique avec ses partenaires et en lien avec les pôles ressources nationaux (Sport – Santé / Sport - Handicaps / Sports de nature / Sport –Innovations). Il a également poursuivi le déploiement de mesures concrètes pour améliorer la réponse aux besoins des territoires et des usagers. La présentation des actions conduites souligne des réalisations majeures de l’année 2020 s’adressant à des publics divers, volontaires, mobilisés ou entravés.
 
@@ -727,7 +709,6 @@ Afin de favoriser la pratique d’APS pour tous, le ministère chargé des sport
 - Personnes en situation de handicap : la Stratégie nationale sport et handicaps (SNSH) 2020-2024 a été élaborée avec les acteurs du mouvement sportif et du handicap autour de 4 axes et 24 mesures dont 6 « phares ». L’année 2020 a également été celle de la montée en puissance du « Handiguide des sports » rénové, avec ses 28 nouvelles fonctionnalités. L’objectif est d’atteindre les 4000 structures d’ici la fin 2021. Enfin, le centre d’expertise sport handicaps (CESH) a été ouvert dans les locaux de l’INSEP. Cette structure, pilotée par la direction des sports, a pour ambition d’animer le réseau, l’écosystème sport et handicaps, d’apporter son expertise juridique aux acteurs et de proposer des outils pour faciliter le développement de la pratique des APS par les personnes en situation de handicap.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 219 Sport 27 -->
 
 - Sport au féminin : si les travaux relatifs à l’accompagnement des femmes à l’accès aux responsabilités dans les organes déconcentrés des fédérations et aux fonctions arbitrales se sont poursuivis, l’accent a été mis sur la médiatisation du sport au féminin avec « Sport Féminin Toujours » 2020 et 2021 en partenariat avec le Conseil supérieur de l’audiovisuel et la réalisation d’un recueil de 340 bonnes pratiques relatives à l’offre APS pour les femmes et les familles, ainsi que la conduite d’une étude menée sur l’évolution des licences féminines et masculines. L’ensemble de ces travaux serviront d’appui à l’élaboration en 2021 de nouveaux plans fédéraux de féminisation.
 
@@ -746,7 +727,6 @@ En 2020, l’action du ministère chargé des sports s’est particulièrement c
 - Une action permanente visant à renforcer le recours à l’activité physique adaptée (APA) dans les parcours de soins des personnes atteintes d’affections de longue durée et accompagner les innovations organisationnelles : des mesures législatives (Art. 59 LFSS 2019 et art. 69 LFSS 2020) qui permettent la prise en charge financière des bilans de la condition physique, l’intégration de la pratique d’APA au parcours des patients post-cancer et l’expérimentation du recours à l’APA pour les personnes souffrant de diabète de type 2. L’appui et le suivi des expérimentations de parcours d’activité physique adaptée pour les patients atteints d’affections de longue durée dans le cadre de l’article 51 LFSS 2018 tel que « As du Cœur multicentrique » lancé dans 5 régions et « Mission : retrouve ton cap » dans 4 départements proposant aux enfants de 3 à 8 ans, en risque d’obésité, une prise en charge précoce, pluridisciplinaire et gratuite.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 BILAN STRATÉGIQUE PLR 2020 -->
 
 - La promotion de la pratique d’activité physique et sportive à des fins de santé auprès de publics et de territoires cibles, pour limiter la sédentarité et l’inactivité physique pendant et en sortie de confinement avec :
 
@@ -775,7 +755,6 @@ Les défis pour 2021 sont de favoriser l’appropriation de ces outils et de con
 Afin de concourir à la mise en œuvre de cette priorité ministérielle et au titre de la Stratégie Nationale Sport Santé (SNSS), l’Agence nationale du Sport a attribué, au titre de la part territoriale, près de 15  M€ aux structures développant des actions en faveur du « Sport - santé » (soit 11,8 % de la part territoriale), ce qui a permis la réalisation de près de 5 500 actions (sur 39 700 actions réalisées nationalement, soit 13,8 %). Cela représente une augmentation en montant de +180 % entre 2012 et 2020 alors que la part territoriale globale était en 2012 au même niveau qu’en 2020, soit 125 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 219 Sport 29 -->
 
 Les crédits « sport santé » ont augmenté de +4,7 % de 2019 à 2020, notamment en raison de la crise pandémique qui impacte fortement l’organisation des activités sportives et les conditions sanitaires des français. Un fonds territorial de solidarité doté d’un montant de 12 M€ a été créé en juin 2020, ce qui a notamment donné la possibilité aux DRAJES de soutenir davantage les actions « sport-santé » et « post Covid ».
 
@@ -804,7 +783,6 @@ Plus spécifiquement, s’agissant des manipulations des compétitions sportives
 En matière de lutte contre le dopage, l’année 2020 a vu l’aboutissement du travail conduit en vue de mettre en place une norme d’application volontaire reconnue par le comité européen de normalisation (CEN) qui garantit que les fabricants d’aliments pour sportifs ont respecté un cahier des charges visant à s’assurer que ces aliments ne contiennent pas de produits dopants. Cette norme entrera en vigueur en mars 2021 et remplacera l’actuelle norme française (NF V 94-001). Le travail engagé pour mettre en place un module de formation à distance accessible par le Portail du suivi quotidien du sportif (PSQS), en complément des actions conduites par l’AFLD et afin de renforcer la formation des athlètes inscrits sur les listes du ministère chargé des sports a été poursuivi et sera disponible en tout début d’année 2021. La sensibilisation des professionnels de santé a également été renforcée, en lien avec les conférences des doyens de médecine, de pharmacie, de sciences et techniques des activités physiques et sportives (STAPS) et le conseil de l’ordre des masseurs-kinésithérapeutes, afin d’intégrer des enseignements relatifs au dopage dans le cursus des étudiants et la formation continue des professionnels. Enfin, le ministère chargé des sports a préparé, avec l’Agence française de lutte contre le dopage (AFLD), un projet d’ordonnance de transposition des règles du code mondial antidopage 2021 de l’Agence mondiale antidopage (AMA) en droit français.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 BILAN STRATÉGIQUE PLR 2020 -->
 
 Le sport est identifié comme un secteur à risque en matière de corruption, aussi des groupes de travail ont été mis en place pour l’élaboration de guides à destination des établissements publics du ministère et des fédérations pour permettre de prévenir les atteintes à la probité à partir de cas pratiques.
 
@@ -823,7 +801,6 @@ A cet effet, 55 actions de prévention, sous la forme de sensibilisations ou for
 Ce projet interministériel vise à structurer et à développer l'économie du sport en France et à l’international. Il a été naturellement impacté par la crise sanitaire et économique liée à la pandémie de Covid-19 en 2020. Dès le premier trimestre 2020, le ministère a rapidement mobilisé le collectif de la filière Sport pour faire remonter les éléments d'impact chiffrés de cette crise sur l'économie française du sport, et identifier collectivement les voies et moyens les mieux adaptés pour atténuer ses effets.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 219 Sport 31 -->
 
 Pour mémoire, la création de la filière Sport, matérialisée par la signature, en mars 2016, du Contrat de Filière Sport, associant les ministères de l’Économie et de l'Industrie, des Sports et des Affaires Étrangères et du Commerce extérieur, a pour finalité de mettre en lumière l'enjeu économique et social national du sport, activité, qui représente au sens large 45 000 entreprises, environ 300 000 emplois, un poids économique de près de 40 milliards d'euros, ainsi qu'un savoir-faire et une expertise reconnus, de la conception de matériel sportif à la gestion des infrastructures, en passant par l'économie numérique.
 
@@ -848,7 +825,6 @@ Pour y parvenir, quatre priorités stratégiques sont poursuivies :
 Parallèlement à ces enjeux strictement économiques, la filière Sport continuera d’aborder des sujets aussi variés que celui des compétences, mais aussi du développement des pratiques tout au long de la vie, et en englobant les populations qui sont éloignées du sport pour des raisons géographiques, économiques, sociales ou culturelles. Les transformations numériques qui peuvent apporter d'autres façons d'aborder le sport, la sensibilité des activités physiques et sportives aux enjeux du changement climatique, la disponibilité et l'adaptation des lieux de pratique aux attentes des usagers constituent autant de facteurs qui nécessitent une attention particulière.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -881,7 +857,6 @@ INDICATEUR 1.2 Proportion des crédits déconcentrés de l'agence nationale du s
 ### INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -923,7 +898,6 @@ Handicap
 Jusqu’en 2019, le décompte du nombre de clubs sportifs garantissant l’accueil de personnes en situation de handicap(PSH) est effectué à partir du site internet « Handiguide » (http://www.handiguide.sports.gouv.fr) construit en 2006 pour permettre, d’une part, aux personnes en situation de handicap (PSH) de trouver un club d’accueil et, d’autre part, aux structures sportives de faire connaître leurs activités. Cet outil a largement contribué à la prise de conscience des associations quant aux besoins spécifiques des PSH et a également favorisé l’émergence d’une offre de plus en plus adaptée aux besoins spécifiques de ce public. Toutefois le constat d’un déficit de qualité quant aux informations présentées et d’un défaut d’accessibilité au site Handiguide des sports par les PSH elles-mêmes, a conduit à une rénovation en profondeur de cet outil dont la nouvelle version a été déployée en décembre 2019. Ainsi le chiffre indiqué au titre de la réalisation 2019 se fonde sur la version originelle du Handiguide. Celui de 2020 se fonde sur sa version rénovée.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ALD
 
@@ -964,7 +938,6 @@ Source des données : Base de données OSIRIS (2020) hors financements Corse, W
 Pour l'ensemble des sous-indicateurs, le ratio rapporte les crédits consacrés au montant total de la part territoriale soit 125,7  M€ en 2020 (hors financements de Wallis-et-Futuna, Polynésie française, Corse, territoires qui bénéficient de dispositions particulières).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -995,7 +968,6 @@ Le nombre de clubs garantissant l’accueil de personnes en affection de longue 
 S’agissant de l’indicateur 1.2, il est rappelé que le CNDS a été dissout au profit de l’Agence nationale du Sport en avril 2019. Les objectifs et indicateurs de performance fixés à l’Agence doivent faire l’objet d’une convention d'objectifs et de moyens entre l’État et l’Agence nationale du Sport prévue par la loi du 1er août 2019. L'Agence nationale du Sport doit mener, conformément à ses statuts, une action résolue de correction des inégalités d’accès à la pratique sportive. Les territoires où l’offre de pratiques est limitée (quartiers prioritaires de la politique de la ville et zones de revitalisation rurale particulièrement) et où les populations sont les plus éloignées du sport (public féminin, personnes en situation de handicap, public socialement défavorisé, jeunes, etc.) représentent le plus fort potentiel de développement du sport.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La part territoriale 2020 a été gérée via 2 dispositifs :
 
@@ -1043,7 +1015,6 @@ Les données financières des fédérations agréées bénéficiant d’un souti
 La réalisation 2020 porte sur le même périmètre que celle de 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 37 -->
 
 ### INDICATEUR 2.2 – Indépendance financière des fédérations sportives
 
@@ -1085,7 +1056,6 @@ S’agissant du nombre de fédérations sportives ayant bénéficié d’une sub
 Il convient toutefois de rappeler que le fragile équilibre économique d’une part importante de ces fédérations sportives puisqu'un plus du tiers d’entre elles (23) présentent en 2019 un compte de résultat déficitaire, chiffre se rapprochant des valeurs observées en 2009 à la sortie d’une période économiquement sensible.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -1138,7 +1108,6 @@ Cette méthode permet de disposer d’un indicateur annuel fondé sur un périm�
 Le report des JOP de Tokyo 2020 suite à la crise sanitaire liée à la Covid-19 ne permet pas de renseigner les Sous-indicateurs 3.1.1 et 3.1.2 pour 2020.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 39 -->
 
 ### INDICATEUR 3.2 – Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
@@ -1198,7 +1167,6 @@ Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2017
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 En 2018 et 2019, l’indice POP classe dorénavant la France en 5e position et reflète la qualité de la sélection avec 42 places de finalistes. Selon cet indicateur, la hiérarchie des 10 premières nations mondiales est désormais la suivante :
 
@@ -1231,7 +1199,6 @@ Concernant l’effort accompli par la France, il peut être mesuré, non seuleme
 Ce sous-indicateur n'est réactualisé que tous les deux ans, à l'occasion des Jeux paralympiques d'hiver ou d'été, soit à la fin de chaque année paire. La réalisation 2017 est donc, par construction, identique à la réalisation 2016 déterminée par le cumul des performances réalisées à Sotchi (2014) et à Rio (2016). De même, la réalisation 2019 est identique à la réalisation 2018 qui correspond au cumul des performances réalisées à Rio (2016) et à Pyeongchang (2018).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 41 -->
 
 <!-- tableau id=p041-t140 pages=41 -->
 - **Titre** : Selon cet indicateur, la hiérarchie des 11 premières nations mondiales en 2017 était la suivante :
@@ -1293,7 +1260,6 @@ En 2018 et 2019, selon cet indicateur, la hiérarchie des 10 premières nations 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Les bons résultats obtenus aux derniers Jeux paralympiques d’hiver de PyeongChang 2018 ont permis à la France de gagner deux places au classement mondial en 2018 par rapport à 2017.
 
@@ -1350,7 +1316,6 @@ Championnats du monde (disciplines olympiques) et Jeux Olympiques hiver 2018
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 43 -->
 
 Résultats des championnats du Monde 2019 (été et hiver) - sports olympiques
 
@@ -1410,7 +1375,6 @@ En 2020, la France est classée à la 4ème place mais le rang est peu signific
 Le taux d’insertion professionnelle pour l’année 2020 est calculé à 80,4 %. Ce résultat augmente légèrement par rapport à l’année précédente et est très légèrement supérieur aux prévisions pour 2020 (80 %). Parmi les sportifs ciblés, 6,4 % poursuivent un cursus de formation. Au total 86,8 % des sportifs sont soit insérés professionnellement soit engagés dans un cursus de formation. Ceci démontre la pertinence du modèle du « double projet », que celui-ci soit orienté vers une insertion professionnelle rapide ou destiné à permettre la poursuite d’études supérieures.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Au total les sortants de liste au 31/10/2018 représentent 3 499 sportifs de haut niveau. L’effectif couvert par le panel retenu (cf. supra) représente 409 sportifs précédemment listés « élite », « senior » et « reconversion ».
 
@@ -1451,7 +1415,6 @@ Le recensement du nombre de sportif(ive)s de haut niveau, de sportif(ive)s des c
 Enfin, il est important de noter que 2 biais ne peuvent pas être évacués : le premier biais porte sur les sportifs mettant un terme à leur carrière en cours de saison et sur lesquels la fédération n’a aucun levier (cela peut représenter entre 1 et 15 personnes par an et par fédération). Le second biais est lié au nombre de sportifs qui sont inscrits en cours d’année au titre de l’additif du 1er  avril 2020 (représente une centaine de sportifs par an toutes fédérations confondues).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 45 -->
 
 ### INDICATEUR 4.2 – Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs
 
@@ -1491,7 +1454,6 @@ Le plan de répartition des contrôles (PRC) pour 2019 et 2020 vise à garantir 
 Sur le plan qualitatif, un effort particulier a été porté sur les sportifs de plus haut niveau, avec un objectif de concentrer 70 % des contrôles en 2020 sur cette cible (pour 30 % destinés aux autres sportifs, de moindre niveau ou pratiquant des disciplines moins significatives en France s’agissant des critères de risque de dopage).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Cette nouvelle orientation, initiée dès le troisième trimestre 2018, résulte des priorités imposées par le Code mondial antidopage et le standard international pour les contrôles et les enquêtes et de la volonté de l’Agence de jouer pleinement son rôle de garant de l’intégrité des compétitions sportives. Elle s’articule avec le développement par l’AFLD de programmes d’éducation antidopage et la volonté du ministère des sports de renforcer les actions de prévention auprès du grand public sportif, notamment en mobilisant les fédérations sportives.
 
@@ -1532,7 +1494,6 @@ Pour l'année 2020, la collecte des données est encore en cours au moment de l
 Recueil des données 2020 encore en cours au moment de la rédaction de ce RAP. Aucune analyse ne peut donc être fournie.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1579,7 +1540,6 @@ Recueil des données 2020 encore en cours au moment de la rédaction de ce RAP. 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1618,7 +1578,6 @@ Recueil des données 2020 encore en cours au moment de la rédaction de ce RAP. 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 49 -->
 
 <!-- tableau id=p049-t226 pages=49 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1660,7 +1619,6 @@ Recueil des données 2020 encore en cours au moment de la rédaction de ce RAP. 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1702,7 +1660,6 @@ Recueil des données 2020 encore en cours au moment de la rédaction de ce RAP. 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1713,7 +1670,6 @@ Recueil des données 2020 encore en cours au moment de la rédaction de ce RAP. 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1745,10 +1701,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 53 -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1793,7 +1747,6 @@ Le PLF 2020 s’établissait à 437 689 720 € en AE et à 434 727 165 € e
 - l’amendement AN n°1076 adopté le 14 décembre 2019 a minoré les crédits de 1 996 630 € en AE et CP au titre de la compensation aux régions des dépenses de personnel transférées dans le cadre de la décentralisation des centres de ressources, d’expertise et de performance sportive (CREPS) mise en œuvre à compter du 1er janvier 2016 par l’article 28 de la loi n°2015-991 du 7 août 2015 (imputée sur l’action 2, catégorie 63).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1840,7 +1793,6 @@ Le montant de cette réserve initiale :
 - 0,6 M€ de T2.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1884,7 +1836,6 @@ Il est constaté un nombre de départs supérieur à celui prévu.
 Ces départs non prévus ont permis un nombre de recrutements supérieur à celui prévu (49 au lieu de 15) dans le respect du plafond d’emplois.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1938,7 +1889,6 @@ Les écarts constatés dans la répartition du plafond d’emplois par action mo
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits de la LFI ont été majorés par décrets de transfert en cours de gestion 2020 du programme 124 de :
 
@@ -1988,7 +1938,6 @@ Au final, les crédits ouverts en titre 2 ont été de 123,99 M€ et les créd
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
 L’impact du schéma d’emplois 2020 est calculé à partir du coût moyen d’ETPT hors CAS pension égal à 56 048 €.
 
@@ -2019,7 +1968,6 @@ Les autres variations (- 0,45 M€) sont consécutives aux vacances frictionnel
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2073,7 +2021,6 @@ Les opérations, qui concernent les CREPS de Pays-de-la-Loire (5,5 M€) et de 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 61 -->
 
 Les engagements se sont poursuivis en 2020 et les premiers paiements sont intervenus à l'automne 2020.
 
@@ -2098,7 +2045,6 @@ Le tableau ci-dessus présente un bilan de l’opération en termes de durée de
 Enfin, dans le tableau ci-dessous, qui présente la dépense complète par nature, il est à noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p062-t126 pages=62 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -2120,7 +2066,6 @@ Afin de compenser le coût de cet avenant, un travail de rationalisation fiscale
 En outre, la direction des sports et l’INSEP prévoyaient par voie d’avenants d’améliorer la qualité des services (notamment nettoyage), la prestation sûreté, et de réaliser des opérations de maintenance évolutive destinées à améliorer les caractéristiques techniques du site dans la perspective des JOP 2024. La crise sanitaire n’a pas permis de finaliser ces projets d’avenants en 2020. Ces projets seront donc réalisés en 2021.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 63 -->
 
 <!-- tableau id=p063-t157 pages=63 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2155,7 +2100,6 @@ En outre, la direction des sports et l’INSEP prévoyaient par voie d’avenant
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2020 (51,34 M€) provient des échéanciers prévisionnels des dispositifs suivants :
 
@@ -2168,7 +2112,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2020 (51
 - 2,24 M€ pour diverses dépenses d’intervention et de fonctionnement à programmation pluriannuelle (contrats, conventions, marchés – principalement marchés d’études et de prestations intellectuelles), réalisées en administration centrale ou en services déconcentrés.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2211,7 +2154,6 @@ La consommation sur cette action est principalement la conséquence de deux phé
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -2256,7 +2198,6 @@ En conséquence de la crise sanitaire, il a été créé un fond territorial de 
 Les crédits ouverts ont permis de financer les actions et le fonctionnement du pôle ressources national « sports de nature » implanté au CREPS d’Auvergne-Rhône-Alpes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 67 -->
 
 ### Actions de relations internationales : 1,71 M€ en AE et 0,74 M€ en CP
 
@@ -2294,7 +2235,6 @@ Compensation des exonérations de charges sociales accordées au titre des rému
 La consommation des crédits hors titre 2 est légèrement inférieure à la dotation en LFI compte tenu de l'application de la réserve de précaution.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p068-t145 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2331,7 +2271,6 @@ En outre, 0,57 M€ en AE et CP ont été versés en 2020 comme redevance à la
 Par ailleurs, diverses dépenses ont été effectuées en 2020, essentiellement au niveau central, pour assurer la mise en œuvre des interventions en faveur du sport de haut niveau : marchés d’assistance juridique et financière (notamment pour le suivi de la concession du Stade de France), documentation, etc. Ces dépenses se sont élevées à un montant total de 0,02 M€ en AE et 0,11 M€ en CP en 2020, l’écart entre les deux montants s’expliquant principalement par la nature pluriannuelle de ces marchés d’assistance, les AE étant engagées au début du marché.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 69 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -2372,7 +2311,6 @@ Ce dispositif est comptabilisé en transfert aux autres collectivités ;
 Ce dispositif est comptabilisé en transfert aux collectivités territoriales ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - la subvention de fonctionnement aux CREPS, hors dépenses de personnel, pour un montant de 8,03 M€ en AE et 8 M€ en CP.
 
@@ -2417,7 +2355,6 @@ Ce dispositif est comptabilisé en transfert aux autres collectivités ;
 Ce dispositif est comptabilisé en transfert aux autres collectivités ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 71 -->
 
 - les subventions pour l’organisation des grands événements sportifs internationaux (GESI), à hauteur de 1,84 M€ en AE et 3,55 M€ en CP. Cette dépense est sensiblement inférieure aux crédits prévus en LFI (10 M€ en AE et 6,16 M€ en CP) en raison d’annulation ou report d’évènements du fait de la crise sanitaire.
 
@@ -2462,7 +2399,6 @@ La consommation des crédits hors titre 2 est très légèrement supérieure�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -2505,7 +2441,6 @@ Les services déconcentrés (1,88 M€ en AE et 1,87 M€ en CP) ont financé 
 L’administration centrale (0,19 M€ en AE et 0,17 M€ en CP) et les services déconcentrés (0,6 M€ en AE et 0,59 M€ en CP) ont financé différentes actions de prévention et de lutte contre les formes variées de violence et d’incivilité dans le sport (violences physiques, discriminations, harcèlement moral et sexuel).
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 73 -->
 
 ### ACTION
 
@@ -2551,7 +2486,6 @@ Au niveau déconcentré, ces dépenses ont permis d'animer les dispositifs régi
 Tant au niveau central que déconcentré, ces dépenses de fonctionnement courant sont liées à la mise en œuvre des actions de formation et de promotion des métiers du sport : frais d’organisation de regroupements et groupes de travail notamment investis dans la rénovation des formations, fonctionnement et prise en charge des déplacements de la commission professionnelle consultative (CPC) des métiers de l'animation et du sport et de la commission de reconnaissance des qualifications (CRQ), accompagnement des groupements d'employeurs du secteur sport, achat de documentation, études, etc.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Certification : 0,4 M€ en AE et 0,38 M€ en CP
 
@@ -2596,7 +2530,6 @@ Le solde, soit 2,58 M€ en AE et 2,59 M€ en CP, a été consommé sur les d
 - en services déconcentrés, 0,16 M€ au titre de la certification et 2,3 M€ en diverses actions de formation et d’insertion professionnelle. Il convient de signaler, à cet égard, la poursuite du dispositif « SESAME », doté en LFI 2020 de 2,80 M€. Ce dispositif continue à représenter un axe fort de la politique d’accompagnement à l’emploi des jeunes en difficulté.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 75 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2647,7 +2580,6 @@ Les dotations allouées aux opérateurs relevant du programme 219 sport sont dé
 - ASC : programme ERASMUS.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2706,7 +2638,6 @@ L'exécution 2020 est de 517 ETPT sous plafond, soit -31 ETPT par rapport à la 
 Le schéma d'emploi est de -6 ETP entre les entrées et les sorties, dont -1 pour l'INSEP et -5 pour les Écoles (incluant un redéploiement de 2 ETP des Écoles vers l'ANS en cours d'année 2020) ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 77 -->
 
 <!-- tableau id=p077-t145 pages=77 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2721,7 +2652,6 @@ Le schéma d'emploi est de -6 ETP entre les entrées et les sorties, dont -1 pou
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -2760,7 +2690,6 @@ Par ailleurs, son plafond d’emploi 2020 été fixé à 42 ETPT.
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 79 -->
 
 L’Agence nationale du Sport a perçu, en 2020, de la part du programme 219 un total de 147,82 M€ :
 
@@ -2813,7 +2742,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 Le taux d’exécution global des quatre catégories de dépenses (99 %) se trouve en progrès très sensible par rapport aux taux d’exécution enregistrés ces dernières années, notamment par le Centre national pour le développement du sport (CNDS) de 2016 à 2019 : 93 % en 2019, 91 % en 2018, 95 % en 2017, 93 % en 2016.
 
@@ -2876,7 +2804,6 @@ Les dépenses d’intervention enregistrent un taux d’exécution de 99 % qui,
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 81 -->
 
 <!-- tableau id=p081-t165 pages=81 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2920,7 +2847,6 @@ Le solde budgétaire 2020 n’explique pas à lui seul la variation de trésorer
 Un certain nombre d’opérations de trésorerie qui ne figurent pas dans le solde budgétaire donnent une information complémentaire. Le solde budgétaire conjugué à ces opérations de trésorerie aboutit à une variation de trésorerie sur l’année (en l’occurrence un abondement pour l’exercice 2020). Les montants énumérés dans ce tableau retracent principalement les opérations non budgétaires en encaissements et décaissements. Il apparaît ainsi que le solde budgétaire, complété par les opérations de trésorerie, se traduit par une variation positive de la trésorerie qui est abondée à hauteur de 6,6 M€. Mention doit être faite d'un abondement de la trésorerie disponible pour un montant de 29,2 M€ et d'un prélèvement sur la trésorerie fléchée de 22,6 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p082-t161 pages=82 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2960,7 +2886,6 @@ En ce qui concerne l’ENSM, l’activité de la formation professionnelle est l
 Malgré les difficultés générées par la crise sanitaire et les annulations de nombreuses formations, les Écoles ont pu maintenir certaines activités dans le cadre du régime dérogatoire. Leur situation financière n’a de ce fait globalement pas trop été impactée, la diminution des recettes étant en partie compensée par une baisse des dépenses.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 83 -->
 
 <!-- tableau id=p083-t176 pages=83 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2990,7 +2915,6 @@ S'agissant des dotations en fonds propres, 0,39 M€ en AE et 0,29 M€ en CP 
 Enfin 0,3 M€ ont été versés en transferts pour la prise en charge de sportifs.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3038,7 +2962,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 Les deux établissements ne présentent pas des budgets similaires. La réalisation du budget de l’ENVSN est proche de sa prévision. L’excédent prévu en 2021 est rattaché au budget de l’ENSM.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 85 -->
 
 <!-- tableau id=p085-t144 pages=85 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3093,7 +3016,6 @@ Les deux établissements ne présentent pas des budgets similaires. La réalisat
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p086-t142 pages=86 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3152,7 +3074,6 @@ L’excédent budgétaire en 2020 est très supérieur aux prévisions confortan
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 87 -->
 
 Le plafond d'emplois de l'ENSM a été minoré de 3 ETPT en gestion 2020 ramenant le plafond global des deux établissements à 197 ETPT. Le nombre d'ETPT sous plafond s'est finalement élevé à 182 fin 2020. La différence constatée s’explique essentiellement par la crise sanitaire qui a conduit l’ENSM à une certaine réserve en termes de recrutement du fait de l’annulation de formations et des incertitudes quant à la reprise normale de l’activité. Par ailleurs, l’ENVSN, dans le cadre de la finalisation de la restructuration amorcée en 2019, a anticipé partiellement des suppressions de postes en vue de se conformer au schéma d’emplois arrêté dans son contrat d’objectifs et de performance à échéance 2022.
 
@@ -3192,7 +3113,6 @@ L'écart de 0,17 M€ résulte de plusieurs mouvements :
 La dotation en fonds propres inscrite en LFI 2020 n'a pas été versée. Cette opération a fait l'objet d'un report sur 2021.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3243,7 +3163,6 @@ Dans ce contexte, le budget initial de l’INSEP a fait l’objet de réajusteme
 Le budget initial 2021 affiche un bénéfice prévisionnel au compte de résultat de 0,4 M€ et une capacité d’autofinancement en nette augmentation. Cet équilibre qui s’appuie sur une stabilisation des dépenses et une augmentation de la SCSP de 0,8 M€ permet de maintenir la trésorerie et le fonds de roulement à des niveaux équivalent à ce qu’ils étaient avant la crise sanitaire.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 89 -->
 
 <!-- tableau id=p089-t144 pages=89 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3326,7 +3245,6 @@ Le budget initial 2021 affiche un bénéfice prévisionnel au compte de résulta
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p090-t449 pages=90 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3366,7 +3284,6 @@ Le budget initial 2021 affiche un bénéfice prévisionnel au compte de résulta
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 91 -->
 
 Le déficit budgétaire 2020 se révèle beaucoup moins important que prévu initialement en raison des ajustements intervenus en cours de gestion (budgets rectificatifs et abondement de la SCSP). Le niveau de trésorerie a ainsi été ramené, au 31 décembre 2020, à 5,5 M€ (soit près de deux mois de fonctionnement). Cependant, ce niveau est en partie préempté par des dépenses liées à des recettes fléchées issues du programme pluriannuel de recherche de l’établissement.
 
@@ -3412,7 +3329,6 @@ En 2020, le Musée national du sport (MNS) a fait face à une fermeture totale d
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 Les subventions pour charges de service public versées au MNS se sont élevées en 2020 à 2,91 M€, soit un montant légèrement inférieur à celui prévu en LFI 2020 (3,02 M€). L’écart de 0,11 M€ avec la LFI 2020 correspond principalement à l’annulation de la réserve de précaution.
 
@@ -3462,7 +3378,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 Le résultat du Musée national du Sport s’établit, pour l’exercice 2020, à un bénéfice de 0,19 M€. Pour rappel, l’exercice 2019 avait enregistré un déficit de 0,28 M€.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 93 -->
 
 La CAF s’établit alors à 0,59 M€ pour l’exercice 2020, soit une augmentation de 0,40 M€ euros par rapport à la CAF du budget rectificatif du 10 septembre 2020, cet écart étant principalement consécutif à l’évolution du résultat de l’exercice, les montants des dotations aux amortissements et aux provisions et de la quote-part reprise au résultat des financements rattachés à des actifs ayant été correctement évalués en prévisionnel.
 
@@ -3521,7 +3436,6 @@ La variation du fonds de roulement du Musée national du Sport est obtenue en re
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Sport Programme n° 219 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p094-t165 pages=94 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3569,7 +3483,6 @@ Le plan de trésorerie permet en outre de constater que l’organisme a les ress
 La variation positive de trésorerie de l’exercice s’explique en grande partie par les dépenses d’investissement de l’exercice qui sont décalées à 2021.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 219 Sport 95 -->
 
 <!-- tableau id=p095-t136 pages=95 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3599,7 +3512,6 @@ Le nombre d’ETPT sous plafond constaté fin 2020 s’élève à 21,4, légère
 ## JEUNESSE ET VIE ASSOCIATIVE
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3628,7 +3540,6 @@ La ressource salariée est également importante pour la structuration du projet
 En 2020, les moyens du Fonds de développement de la vie associative (FDVA), ont été non seulement pérennisés mais augmentés par la dotation complémentaire de 5 M€ votée en loi de finances rectificative au bénéfice du fonds (8,1 M€ ont ainsi été alloués au titre du « FDVA 1 » qui concourt au financement des plans de formation des associations et 30 M€ au titre du « FDVA 2 » qui permet le soutien au fonctionnement et à l’innovation des associations, notamment des plus petites d’entre elles).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Jeunesse et vie associative Programme n° 163 99 -->
 
 Dans le même domaine, mais dans une logique d’intervention différente, la Convention avec la Caisse des dépôts et Consignations permettant la mise en place effective du compte d’engagement citoyen (CEC) a été signée en novembre 2020, constituant ainsi une opportunité exceptionnelle d’accroître les ressources affectées à la formation des bénévoles.
 
@@ -3659,7 +3570,6 @@ Pour aider les 750 000 jeunes arrivés sur le marché du travail en 2020, mais a
 Dans ce cadre, l’accès des jeunes à l’information en matière d’emploi mais aussi de logement, de santé, de culture et de loisirs est plus que jamais indispensable.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 BILAN STRATÉGIQUE PLR 2020 -->
 
 Face à la grande complexité et au foisonnement des offres, le phénomène de non-recours à celles-ci constitue un frein indéniable. Pour surmonter ces difficultés, le ministère s’appuie sur le réseau Information Jeunesse et notamment sur les Centres régionaux d’Information Jeunesse (CRIJ) qu’il soutient avec les régions. Fort de 1 300 points d’accueil répartis sur l’ensemble du territoire et capable de délivrer une information à la fois généraliste et personnalisée, ce réseau constitue un outil indispensable, en particulier dans le cadre de la loi pour la liberté de choisir son avenir professionnel qui confie aux régions l’organisation des actions d'information sur les métiers et les formations. Par ailleurs, le ministère a entrepris de développer et de déployer un outil numérique, « la boussole des jeunes ». Cet outil est conçu comme une plate-forme numérique au mode de fonctionnement simple et intuitif. A partir d’un bref questionnaire, la Boussole présente les services et droits mobilisables par le jeune depuis son territoire et l’oriente vers le professionnel correspondant. La « boussole des jeunes » est actuellement opérationnelle sur sept territoires recouvrant au total 576 communes et accueillant près de 750 000 jeunes.
 
@@ -3684,7 +3594,6 @@ Le service national universel est un projet de société qui a pour finalité d�
 Après une phase de préfiguration qui a concerné, en 2019, un département par région métropolitaine et un département ultra-marin, 2020 avait vocation à être l’année de l’extension du dispositif à tous les départements y compris d’Outre-Mer. La préfiguration 2019 avait concerné environ 2 000 jeunes dans 13 départements.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Jeunesse et vie associative Programme n° 163 101 -->
 
 L’objectif pour 2020 était d’augmenter le nombre de jeunes concernés en mobilisant de 20 000 à 30 000 jeunes.
 
@@ -3711,7 +3620,6 @@ INDICATEUR 1.2 Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeune
 ### INDICATEUR 3.1 Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3756,7 +3664,6 @@ Mode de calcul : nombre de missions démarrant en année n et issus des QPV /nom
 Les Quartiers Prioritaires de la Ville (PV) sont définis par la loi du 21 février 2014 de programmation pour la Ville et pour la cohésion urbaine.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 103 -->
 
 ### INDICATEUR 1.2 – Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS +France Jeunesse & Sport (AEFJS)
 
@@ -3791,7 +3698,6 @@ La réalisation pour 2020 (15,5 %) fait apparaître une baisse en comparaison a
 Pour compléter ces données, et d’une manière générale, il peut être noté que le Service Civique attire davantage des jeunes en réorientation, n’ayant pas terminé leurs études ou ayant obtenu des diplômes qui ne permettent pas une insertion professionnelle immédiate aisée. Ainsi, en se limitant aux jeunes de 18 à 24 ans, il est possible de comparer la plus haute année d’études des volontaires de Service Civique a l’ensemble des jeunes de cette tranche d’âge résidant en France interrogés dans le cadre de l’Enquête nationale sur les ressources des jeunes (ENRJ, DREES-INSEE, 2014). Il apparaît que les jeunes sortant de terminale sont surreprésentés à leur entrée en Service Civique : c’est le cas de 43 % des volontaires de 18 à 24 ans, contre 24 % de l’ensemble des jeunes du même âge. Les volontaires en Service Civique sont en outre moins souvent issus des filières professionnelles, notamment pour les CAP, 2nde, 1ere et, dans une moindre mesure, terminale professionnelle, BTS, IUT ou licence professionnelle (Source INJEP Analyses et synthèse Mars 2020).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Sous-indicateur 1.1.2 « Part des volontaires percevant l'indemnité complémentaire en mission de Service Civique au cours d'une année n »
 
@@ -3816,7 +3722,6 @@ Les obstacles rencontrés par les JAMO en matière de mobilité peuvent être tr
 L’indicateur montre pour 2020, une légère baisse par rapport à 2019 liée aux évolutions apportées dans les modalités d'agrégation des données servant au calcul de l'indicateur (calcul de moyenne). Par ailleurs, la crise sanitaire et le gel des mobilités internationales appellent également à relativiser les résultats obtenus.  En effet, la baisse importante du nombre de bénéficiaires en valeur absolue en 2020 et le nombre important de mobilités virtuelles ont pu modifier la participation des JAMO.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 105 -->
 
 ### OBJECTIF
 
@@ -3865,7 +3770,6 @@ Sous indicateur 2.1.3
 L’objectif des subventions de nature particulière que constituent les subventions d’appui à la structuration du tissu associatif versées par l'intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP), dites « postes FONJEP », est de permettre aux associations de pérenniser leurs actions en s’appuyant, au-delà de leurs bénévoles, sur les compétences de personnels salariés permanents. Ce soutien est particulièrement pertinent pour les associations très faiblement dotées en personnel salarié (sous indicateur 2.1.1).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP s’établit à 25 %, soit l’atteinte de la cible fixée pour 2020 et un niveau identique à la réalisation 2019. Ce résultat est atteint alors même que le nombre d'associations aidées par l'intermédiaire du FONJEP en 2020 est en forte hausse (+19 %).
 
@@ -3902,7 +3806,6 @@ Les associations, et prioritairement celles de petites tailles, de tous les terr
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 107 -->
 
 Commentaires techniques
 
@@ -3921,7 +3824,6 @@ Les accueils avec hébergement (sous-indicateur 3.1.1.) prennent en compte les s
 L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisation des contrôles sur les accueils susceptibles de présenter le plus de risques et l'établissement de plans départementaux de protection des mineurs en accueils collectifs. Cet effort connaît une première traduction en 2020, puisqu’outre un gain en qualité de contrôle, on constate une progression en termes de volumétrie. Avec un taux de 11,4 %, la réalisation 2020 est en progression.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3968,7 +3870,6 @@ L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisat
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 109 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4001,7 +3902,6 @@ L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisat
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p110-t226 pages=110 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4034,7 +3934,6 @@ L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisat
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 111 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4076,7 +3975,6 @@ L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisat
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p112-t136 pages=112 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4087,7 +3985,6 @@ L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisat
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 113 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4124,7 +4021,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p114-t668 pages=114 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -4137,7 +4033,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4180,7 +4075,6 @@ Le PLF 2020 s’établissait à 663 705 464 € en AE=CP. L’amendement AN n�
 Cette minoration a été répartie proportionnellement aux crédits ouverts pour chacune des activités du programme, à l’exclusion du FDVA « Fonctionnement et Innovation » et des conventions internationales envers l’Office Franco-allemand pour la jeunesse (OFAJ), l’Office Franco-québécois pour la jeunesse (OFQJ) et la Conférence des ministres de la jeunesse et des sports de la francophonie (CONFEJES) qui en ont été exonérés.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -4213,7 +4107,6 @@ Le fonds de concours n°1-2-00374 « Transition numérique de l’État et mode
 Dans le cadre de sa mission de diffusion et de valorisation, l’Institut national de la jeunesse et de l’éducation populaire (INJEP) a en charge la gestion des ventes de ses publications, services donnant lieu à rémunération en application du décret n° 2016-1127 du 11 août 2016 relatif à la rémunération des services rendus par l'Institut national de la jeunesse et de l'éducation populaire. L’attribution de produits 2–2-00482 « Produits de la vente des publications de l’INJEP » n’a pas été abondé en 2020. Sous l’effet des reports des exercices précédents le montant de cette attribution de produits a été porté à 6 604 € en AE et en CP. Il n’y a pas eu de consommation de crédit sur cette attribution de produit en 2020.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 117 -->
 
 <!-- tableau id=p117-t136 pages=117 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4257,7 +4150,6 @@ Plusieurs redéploiements internes au programme ont été réalisés, notamment 
 Par ailleurs, et afin de préciser la destination des subventions aux associations, des ré-imputations ont été effectuées depuis l’activité « Soutien national aux associations agréées JEP » vers l’activité « Loisirs éducatifs » pour les subventions destinées aux structures concourant, en même temps qu’au développement de l’éducation populaire, aux loisirs éducatifs des jeunes (Scouts et guides de France, Union nationale des associations de tourisme par exemple). Un redéploiement interne, à hauteur de 0,5 M€, est venu « couvrir » ces ré-imputations.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4294,7 +4186,6 @@ Par ailleurs, et afin de préciser la destination des subventions aux associatio
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 119 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2020 (1  687 748 €) provient des opérations suivantes :
 
@@ -4313,7 +4204,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2020 (1 
 - 11 250 € au titre du Fonds de concours « Transition numérique de l’État et modernisation de l’action publique ».
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4347,7 +4237,6 @@ L’écart constaté entre la LFI et l’exécution (+9,4 M€ en AE et +9,6 M
 - par le règlement d’une part de la dette contractée auprès de l’ACOSS (vers l’action 4) par redéploiement d’une part de la réserve de précaution (- 1,2 M€) constituée sur cette action et dont le dégel a été obtenu en fin de gestion et d’autre part de crédits initialement ouverts au titre du Compte d’engagement citoyen (-1 M€) ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 121 -->
 
 - par le financement de l’Office franco-allemand pour la Jeunesse (vers l’action 2) afin d’honorer les engagements pris par la France dans le traité d’Aix la Chapelle qui prévoit la mise en place d’un Fonds citoyen commun destiné à appuyer les projets conjoints d’acteurs de la société civile, notamment les initiatives citoyennes et les jumelages de communes. Ce Fonds, géré en France par l’Office franco-allemand de la jeunesse (OFAJ), a été doté de 1,2 M€ dès 2020, financé à parité par le MENJS (- 0,6 M€) et le ministère de l’Europe et des Affaires Étrangères (MEAE) ;
 
@@ -4383,7 +4272,6 @@ Le décret n° 2018-460 du 8 juin 2018 relatif au fonds pour le développement d
 Le Fonds de développement de la vie associative est un fonds destiné à soutenir, aux plans national et local, le développement de la vie associative, notamment à travers des actions de formation organisées par les associations à destination de leurs bénévoles élus ou de leurs responsables d’activités. Le FDVA doit permettre à ceux qui sont régulièrement impliqués dans le projet associatif d’acquérir ou d’approfondir des compétences par la formation, de prendre sereinement et efficacement des responsabilités ou tout simplement de s’engager durablement. En moyenne, le FDVA soutient ainsi près de 1 900 associations par an (280 associations nationales qui accompagnent elles-mêmes un grand nombre de membres et plus de 1 600 associations locales) à travers le financement de projets de formation bénéficiant directement à plus de 180 000 bénévoles.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Fonctionnement et innovations – Fonds de développement de la vie associative (FDVA) : 24 986 361 € en AE et 24 990 661 € en CP
 
@@ -4408,7 +4296,6 @@ Créé par l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au tr
 Le périmètre des activités éligibles a été complété, au-delà du périmètre initial de la loi du 8  août 2016, par la loi du 27 décembre 2016 relative aux sapeurs-pompiers professionnels et volontaires, puis par la loi du 27 janvier 2017 relative à l’égalité et à la citoyenneté et enfin par la loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018. Cette dernière loi a par ailleurs transformé en euros les heures attribuées sur le CEC réformant ainsi le dispositif en profondeur.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 123 -->
 
 Ces crédits permettent la couverture des droits à formation mobilisés par les bénéficiaires du CEC. Ils ont également vocation à couvrir les frais induits par la gestion du dispositif par la Caisse des dépôts et consignations ainsi que ceux nécessaires au développement des outils informatiques.
 
@@ -4441,7 +4328,6 @@ Placés sous l’autorité directe des préfets, les délégués à la vie assoc
 Ces crédits de fonctionnement (titre 3) permettent aux DDVA de financer les frais d’animation et de communication des missions d’accueil et d’information des associations (notamment la diffusion de l’information sur l’accès aux fonds communautaires, la couverture en responsabilité civile des bénévoles ou le volontariat associatif). L’objectif est de préserver pour toutes les associations un accès simple et équitable à une information de grande qualité et, sur certains territoires, de rassembler les compétences, l’expertise et les missions complémentaires de plusieurs services au profit des associations dans un lieu unique.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -4475,7 +4361,6 @@ L’écart constaté sur l'action 2 entre la LFI et l’exécution (+50,3 M€ 
 D’autres mouvements cités supra (cf. mouvements de l’action 1 vers l’action 2) sont également intervenus.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 125 -->
 
 <!-- tableau id=p125-t155 pages=125 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4510,7 +4395,6 @@ En 2020, un programme exceptionnel de « Vacances apprenantes », doté de 50�
 Les « Colos apprenantes » ont disposé d’un label attribué par l’État et bénéficié d’un financement dédié (une enveloppe de 80 M€, dont 20 M€ sur le programme 163). Elles ont été organisées par des collectivités, des associations ou des entreprises, accompagnées par l’État. Ce dispositif a été conçu comme une réponse au confinement des élèves et à la nécessité de proposer aux familles, durant les vacances scolaires, des activités éducatives incluant du renforcement scolaire. L’activité d’organisation de séjours avec hébergement a connu une baisse très forte durant l’été 2020 en lien avec la crise sanitaire due au coronavirus. Il apparaît que les colos apprenantes ont permis d’enrayer une partie de la baisse des séjours cet été en permettant le financement de5 757 séjours.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En outre, une aide a été accordée aux accueils de loisirs sans hébergement (30  M€ pour le programme 163), afin de permettre aux organisateurs de pouvoir proposer des activités éducatives de qualité au plus grand nombre, et en particulier aux enfants des parents qui devaient travailler pendant l’été du fait de la reprise de l’activité économique.
 
@@ -4537,7 +4421,6 @@ En 2020, le programme 163 a subventionné ces structures à hauteur de :
 - 14 103 200 € pour l’office franco-allemand pour la jeunesse (OFAJ). En 2020, le fonds citoyen franco-allemand a été officiellement lancé le 16 avril 2020. Il a été doté d’un budget de 2,4 M€, financé par le ministère fédéral allemand en charge des questions d’engagement à hauteur de 1,2 M€ et, pour la France, par le MENJS ainsi que le ministère de l’Europe et de Affaires étrangères à hauteur de 0,6 M€ chacun. Mis en place par l’article 12 du Traité d’Aix-la-Chapelle signé le 22 janvier 2019, le fonds citoyen soutient les initiatives citoyennes bénévoles, les associations ou encore les jumelages. Il permet à des citoyennes et citoyens engagés de développer des projets franco-allemands communs et intergénérationnels, autour des valeurs européennes et pour de nouveaux publics ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 127 -->
 
 - 2 164 860 € pour l’office franco-québécois pour la jeunesse (OFQJ) ;
 
@@ -4576,7 +4459,6 @@ Les dépenses de fonctionnement s'élèvent à 795 114 € en AE et 601 505 �
 En 2020, des crédits ont été consacrés à diverses dépenses liées aux activités de fonctionnement des services liées aux politiques publiques : communication, abonnements, organisation de colloques et séminaires et études liées aux dispositifs de jeunesse et d’éducation populaire, etc. (180 744 € en AE et 128 134 € en CP).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de systèmes d’information visant au développement des projets « Compte asso » et « Boussole des jeunes » financées par le fonds de concours issu du PIA numérique « Investissement d’avenir : transition numérique de l’État et modernisation de l’action publique » sont imputés sur cette activité (245 577 € en AE et 290 026 € en CP).
 
@@ -4612,7 +4494,6 @@ Après correction des erreurs d’imputation, l’exécution des crédits de l�
 Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse favorisant l’insertion des jeunes à travers leur engagement, tout en leur permettant de développer des compétences dans un continuum éducatif. Il a vocation à faire émerger une génération de personnes engagées souhaitant consacrer du temps au service de la collectivité à travers une expérience reconnue et valorisée dans leur parcours. S’il favorise le développement de savoir-faire et savoir-être chez les volontaires, le service civique n’est pas un dispositif d’insertion professionnelle.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 129 -->
 
 L’engagement en service civique permet aux jeunes âgés de 16 à 25 ans (30 ans pour les jeunes en situation de handicap) de réaliser une mission d’intérêt général visant à renforcer la cohésion nationale et la mixité sociale. Cette mission s’effectue auprès d’un organisme sans but lucratif et ou d’une personne morale de droit public (ministères, collectivités territoriales, établissements publics) agréés par l’Agence du service civique ou ses délégués territoriaux. Les missions revêtent un caractère philanthropique, éducatif, environnemental, etc. et ont pour thème l’un des neufs domaines jugés prioritaires pour la Nation.
 
@@ -4646,7 +4527,6 @@ Par ailleurs, il a été procédé au remboursement à l’ACOSS de la dette con
 Des éléments complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -4690,7 +4570,6 @@ Aussi, seules les dépenses de préparation des séjours (notamment coût de for
 En outre, 1,5 M€ a été mis à disposition de la start-up d’État « Engagement citoyen » chargée notamment de la réalisation du site d’inscription des jeunes tant au séjour qu’aux MIG.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 131 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4725,7 +4604,6 @@ Aucun crédit n’a été alloué à cet opérateur par dotation en fonds propre
 Par ailleurs, 343 000 € d’AE et 353 540 € de CP ont été exécutés en 2020, pour l'essentiel au bénéfice d'établissements publics de recherche et d’Universités avec lesquelles l’Institut de la jeunesse et de l’éducation populaire (INJEP) a conclu différentes conventions d’études. Ces crédits ont été inscrits en catégorie 32 (SCSP).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4769,7 +4647,6 @@ Sur l’ensemble de l’année 2020, l’Agence a rémunéré 52,2 ETPT sous pla
 L’année 2020 a été marquée par une augmentation du plafond d’emplois de 15 ETPT. Cette autorisation, votée en fin d’exercice (CA du 27 octobre 2020), avait pour objectif de préparer la montée en charge pour les années 2020 et 2021 du nombre de volontaires en Service Civique dans le cadre du plan 1Jeune1Solution (+100 000). Le caractère tardif de l’autorisation intervenue alors même que de nouvelles mesures de restriction étaient prises pour contenir la crise sanitaire, n’ont pas permis à l’Agence du service civique de procéder aux recrutements nécessaires.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Jeunesse et vie associative Programme n° 163 133 -->
 
 ## OPÉRATEURS
 
@@ -4792,7 +4669,6 @@ Un premier budget rectificatif a donc été voté en juin pour acter d'une modif
 Le président de la République a annoncé le 14 juillet 2020 une augmentation de 100 000 du nombre de missions de Service Civique sur les années 2020 et 2021, s’ajoutant à l’objectif de 145 000 missions affichées pour l’année 2020. Cette augmentation devait se répartir entre 20 000 recrutements supplémentaires en 2020, à compter du mois de septembre, et 80 000 recrutements supplémentaires en 2021. Cela supposait la réalisation de 110 650 nouvelles missions devant débuter en 2020 soit une hausse de 24 % à effectuer sur le dernier quadrimestre de l’année.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2020 -->
 
 Le budget rectificatif n°2 pour 2020 a eu principalement pour objet, dans l’attente d’une connaissance plus précise des capacités d’agrément et donc d'entrées, d’inscrire les ressources complémentaires (+3 M€) allouées à l’Agence du Service Civique par la Commission européenne pour l’année 2020 pour le dispositif Erasmus+au titre d’appels à projets «Covid » et de modifier le plafond d’emplois pour l’année 2020. En effet, +15 ETPT ont été attribué à l’ASC pour lui permettre d’atteindre le nouvel objectif ambitieux qui lui était fixé.
 
@@ -4828,7 +4704,6 @@ En outre, le programme 219 "Sport" a contribué à hauteur de 30 000 € au fin
 Enfin, l’Agence nationale de la cohésion des territoires (ANCT) contribue au GIP à la fois par la mobilisation de son réseau dans le domaine de la politique de la ville, par la diffusion d’informations et de propositions de missions, afin que celles-ci soient proposées aux jeunes issus des quartiers de la politique de la ville et soient déployées au bénéfice des habitants de ces mêmes quartiers, ainsi que par une contribution financière de 147 738 € correspondant à une participation à la rémunération de deux équivalents temps plein.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Jeunesse et vie associative Programme n° 163 135 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -4876,7 +4751,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Le compte financier établi pour l’exercice 2020 fait apparaître un taux global d’exécution des dépenses (en crédits de paiement) de 98,9 % par rapport au dernier budget rectificatif adopté par le Conseil d’administration du 8 décembre 2020. Rapporté au budget initial 2020, le taux d’exécution des dépenses est de 90 %. Cette sous-exécution s’explique, pour l’essentiel, sous l'effet de la crise sanitaire, par la révision à la baisse des dépenses d'intervention de 10,7 %, de fonctionnement de 39 % et d’investissement de 73 % par rapport au budget initial.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2020 -->
 
 - Le total des charges s’élève à 466,6 M€
 
@@ -4917,7 +4791,6 @@ Les encaissements effectivement réalisés en 2020 se sont élevés à 536 102 3
 - les recettes propres de l’Agence constitué des recouvrements divers : 97 300 €.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Jeunesse et vie associative Programme n° 163 137 -->
 
 ### S’agissant des recettes au titre des programmes européens :
 
@@ -4970,7 +4843,6 @@ Le solde budgétaire présente un excédent de 69,4 M€. La variation de la tr
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p138-t142 pages=138 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -5026,7 +4898,6 @@ Le solde budgétaire présente un excédent de 69,4 M€. La variation de la tr
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Jeunesse et vie associative Programme n° 163 139 -->
 
 <!-- tableau id=p139-t128 pages=139 -->
 - **Unité** : (en milliers d'euros)
@@ -5078,7 +4949,6 @@ Sur l’ensemble de l’année 2020, l’Agence a rémunéré 52,2 ETPT sous pla
 ## JEUX OLYMPIQUES ET PARALYMPIQUES 2024
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Jeux olympiques et paralympiques 2024 Programme n° 350 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5117,7 +4987,6 @@ Chaque conseil d’administration a également permis de faire un point d’éta
 ### INDICATEUR 1.1 Taux d'opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeux olympiques et paralympiques 2024 Programme n° 350 143 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5147,7 +5016,6 @@ La majorité des travaux seront toutefois engagés en 2021 et 2022. L’indicate
 Si pour chaque indicateur les cibles avaient été fixées de manière volontariste, à un moment où l'établissement n'avait pas encore une vision très précise de son calendrier, en aucun cas sa capacité à livrer l’ensemble des ouvrages olympiques et paralympiques dans les délais requis n’est aujourd’hui menacée.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Jeux olympiques et paralympiques 2024 Programme n° 350 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -5192,7 +5060,6 @@ Si pour chaque indicateur les cibles avaient été fixées de manière volontari
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeux olympiques et paralympiques 2024 Programme n° 350 145 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5229,7 +5096,6 @@ Si pour chaque indicateur les cibles avaient été fixées de manière volontari
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Jeux olympiques et paralympiques 2024 Programme n° 350 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p146-t226 pages=146 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5251,7 +5117,6 @@ Si pour chaque indicateur les cibles avaient été fixées de manière volontari
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 147 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5300,7 +5165,6 @@ L’arrêté de report est paru au JO du 17 février 2021.
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p148-t174 pages=148 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5316,7 +5180,6 @@ L’arrêté de report est paru au JO du 17 février 2021.
 Les crédits initialement mis en réserve ont été dégelés dans le cadre de la fin de gestion.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 149 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5353,14 +5216,12 @@ Les crédits initialement mis en réserve ont été dégelés dans le cadre de 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les restes à payer à fin 2020 auraient dû être la différence entre le cumul des AE engagées depuis 2018 (616,74 M€) et le cumul des CP payés (242,50 M€), soit 374,24 M€.
 
 En raison de l'erreur technique mentionnée dans les éléments de synthèse, et de la consommation négative en AE, ces restes à payer sont mentionnés dans le tableau supra à 0. Cette erreur a été corrigée par l'arrêté de reports du 12 février 2021.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 151 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5406,7 +5267,6 @@ Les dépenses d’investissement (13,31 M€ en CP) concernent des infrastructu
 Sauf exception (notamment Village Olympique et le village des médias), la SOLIDEO n’a pas vocation à assurer elle-même la maîtrise d’ouvrage des infrastructures et équipements nécessaires à l’organisation des JOP 2024 mais elle a pour mission de repartir les financements sur les 29 maîtres d’ouvrage, publics ou privés, responsables de la construction, de la rénovation et de la reconfiguration après les Jeux desdits infrastructures et équipements. À cet effet, et pour chaque opération, elle passe des conventions avec les maîtres d’ouvrage, conventions d’études (prévoyant le financement des études préalables nécessaires à l’évaluation de la programmation, des coûts et des délais de chaque opération) et conventions d’objectifs (prévoyant la réalisation de chacune des opérations avec les trois paramètres précédents – évaluation de la programmation, coûts et délais d’exécution).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2019 et 2020, l'essentiel des dépenses étaient relatives à des opérations d’aménagement, liées notamment à la nécessité d’acquérir rapidement le foncier nécessaire - essentiellement dans le secteur du village olympique et subsidiairement dans celui du village des médias.
 
@@ -5448,7 +5308,6 @@ Les principales décisions qui y ont été prises et les événements marquants 
 - La création du Fonds de dotation consacré à l’héritage, doté d’un budget pluriannuel de 50 millions d’euros, qui aura vocation à soutenir les projets du mouvement sportif, des associations, des collectivités et de l’État en matière de santé, bien-être, éducation, citoyenneté, inclusion, solidarité, égalité et développement durable ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 153 -->
 
 - L’annonce de la signature de nouveaux partenariats privés permettant désormais au COJO de sécuriser près de la moitié des recettes de partenariat attendues à trois ans et demi des Jeux.
 
@@ -5495,7 +5354,6 @@ En 2020, 1,7 M€ d’AE auraient dû être engagés au titre de ce déménagem
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5538,7 +5396,6 @@ Enfin le tableau ci-dessus n'intègre pas les financements imputés en catégor
 Le plafond d'emplois de la SOLIDEO était arrêté à 90 ETPT (hors apprentis), soit +20 ETPT (+28,5  %) par rapport à la LFI 2019.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 155 -->
 
 Ces 20 créations d'emplois traduisent une forte montée en charge des effectifs pour assurer non seulement la conception des opérations d'aménagement mais aussi le lancement de toutes les consultations sur les marchés de travaux afférents, ainsi que pour répondre au très fort volume d'activité sur les opérations foncières et sur revues de projet.
 
@@ -5561,7 +5418,6 @@ Ces 20 créations d'emplois traduisent une forte montée en charge des effectifs
 Au 31 décembre 2020, le plafond d’emplois législatif a atteint 81,97 ETPT en exécution contre 90 ETPT en budget initial, soit un taux d’exécution de 91 %. L’écart résulte essentiellement des délais de recrutements qui se sont avérés plus longs que prévus, dans un marché de l’aménagement et de l’immobilier en forte tension.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Jeux olympiques et paralympiques 2024 Programme n° 350 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -5600,7 +5456,6 @@ Les principales délibérations adoptées lors de ces différentes réunions sta
 En autorisations d’engagement, suite à une erreur technique intervenue dans le cadre de la bascule des engagements juridiques (EJ) du centre de services partagés des ministères sociaux vers celui du ministère de l’éducation nationale, de la jeunesse et des sports, l’EJ pluriannuel SOLIDEO n’a pas été basculé, entraînant ainsi une consommation négative pour 2020.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 Jeux olympiques et paralympiques 2024 OPÉRATEURS Programme n° 350 157 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5656,7 +5511,6 @@ Les principaux constats de l’exercice 2020 sont :
 Une erreur d'imputation s'est glissée dans la présentation du BI de la SOLIDEO, les 61 235 K€ présentés produits de fiscalité affectée au BI auraient dû l'être en produits "d'autres subventions".
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Jeux olympiques et paralympiques 2024 Programme n° 350 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p158-t179 pages=158 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION

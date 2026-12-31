@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -127,7 +126,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## IMMIGRATION, ASILE ET INTÉGRATION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration asile et intégration Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -154,7 +152,6 @@ Parallèlement, et au-delà du CIR, les services de l’État, au niveau local, 
 Le comité interministériel à l’intégration (C2I) du 5 juin 2018 a posé les bases d’une politique d’intégration plus ambitieuse. Dans cette optique, il a décidé le doublement des forfaits de formation linguistique prescrits, qui passent respectivement à 100, 200 et 400 heures. Les stagiaires non-lecteurs, non-scripteurs bénéficieront d’un module de formation spécifique de 600 heures. La formation civique voit elle aussi son volume doubler pour passer à 24 heures avec un contenu pédagogique rénové. Par ailleurs, une dimension d’orientation et d’accompagnement professionnels est introduite dès l’étape du CIR avec un bilan de fin de CIR axé sur l’emploi et l’orientation. Le comité interministériel à l’immigration et à l’intégration du 6 novembre 2019 a renforcé le volet emploi de cette politique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Immigration asile et intégration Mission 9 -->
 
 Enfin, l’importance de la dimension locale des politiques de l’intégration est reconnue. Des crédits plus importants sont délégués aux préfets afin de mettre en place les actions en faveur des cours de français à visée professionnelle, ainsi que des mesures d’accompagnement global destinées à lever les freins à l’emploi et des actions conjointes avec les collectivités territoriales. L’année 2019 a été celle de la traduction concrète de cette nouvelle ambition et cette tendance s’est confirmée en 2020 avec un dynamisme soutenu à l’échelon local malgré les obstacles liés à la situation sanitaire.
 
@@ -191,7 +188,6 @@ Il sera aussi nécessaire de continuer d’agir aux plans européen et internati
 - et la montée en puissance du bureau européen d’appui à l’asile.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration asile et intégration Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### Évolution des crédits
 
@@ -227,7 +223,6 @@ Sur les cinq objectifs de la mission, trois sont définis comme représentatifs 
 Le premier objectif, « réduire les délais de traitement de la demande d’asile », composé d’un indicateur « délai de l’examen d’une demande d’asile par l’OFPRA » est établi au regard des conséquences humaines pour les demandeurs. Une personne en besoin de protection doit pouvoir bénéficier d’une décision rapide pour s’insérer dans les meilleures conditions en France. Simultanément, des délais de procédure courts contribuent à dissuader la demande qui est étrangère à un besoin de protection. Pendant toute la durée de l’instruction des dossiers, les demandeurs d’asile peuvent bénéficier d’un hébergement accompagné en centre d’accueil pour demandeurs d’asile
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Immigration asile et intégration Mission 11 -->
 
 (CADA) ou en hébergement d’urgence, sous réserve de la disponibilité des places, et de l’allocation pour demandeur d’asile (ADA). Les résultats de cet indicateur doivent être associés aux délais d’instruction de la Cour nationale du droit d’asile (CNDA), qui est rattachée au Conseil d’État, et dont les moyens relèvent du programme 165 « Conseil d’État et autres juridictions administratives ». Un objectif de six mois a été fixé comme délai moyen cible pour l’ensemble de la procédure d’examen des demandes d’asile.
 
@@ -266,7 +261,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration asile et intégration Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIF 2 : Améliorer les conditions d'accueil et d'intégration des étrangers (P104)
 
@@ -296,7 +290,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Immigration asile et intégration Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -326,7 +319,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration asile et intégration Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -365,7 +357,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Immigration asile et intégration Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -412,7 +403,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -437,7 +427,6 @@ Le renforcement des moyens dédiés à l’accueil des demandeurs d’asile et a
 Le délai moyen d’instruction de l’OFPRA, réduit de plus d’un mois entre 2017 (185 jours) et 2018 (150 jours), a progressé en 2019 (161 jours) en raison de l’augmentation du stock (59 928 dossiers en 2019) consécutive à la hausse de la demande d’asile entre 2016 et 2019. C’est pourquoi le Gouvernement a renforcé les moyens de l’OPFRA en 2020 de façon conséquente (200 ETPT dont 150 dédiés à l’instruction des demandes d’asile). Cet effort devait permettre à l’OFPRA, dans l’hypothèse d’une stabilisation de la demande d’asile à partir de 2020, de réduire son stock et de se rapprocher du délai cible de deux mois dès 2021. La crise sanitaire du Covid-19 est venue entraver ces évolutions. Si les demandes d’asile devraient fortement diminuer en 2020, les décisions rendues par l’établissement devraient également fortement baisser : 101 600 décisions sont ainsi attendues en 2020 au lieu de 163 000 estimées initialement. Cette baisse est la conséquence directe de la fermeture de l’établissement pendant le confinement, de la reprise progressive de son activité, à compter du mois de mai, associée à la nécessité de mettre en place des mesures de prévention sanitaire et du retard de plusieurs mois du recrutement des renforts autorisés en LFI 2020. Cette capacité de traitement réduite aura un impact sur l’ancienneté du stock et allongera les délais d’examen en 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Immigration et asile Programme n° 303 19 -->
 
 L’OFPRA met cependant en œuvre des mesures d’organisation portant sur chaque étape de la procédure, et notamment sur la réduction du délai purement logistique entre l’introduction d’une demande d’asile et l’envoi d’une convocation grâce à un nouveau processus de lancement automatisé des convocations. Les dispositions de la loi du 10 septembre 2018 lui permettent en outre de moderniser les modalités de convocation aux entretiens et de notification des décisions par voie électronique en s’affranchissant des délais postaux. Cette nouvelle étape de la dématérialisation a été lancée en 2020 de manière progressive dans deux régions. Une généralisation est envisagée en 2021.
 
@@ -458,7 +447,6 @@ La loi prévoit aussi que les services intégrés d'accueil et d'orientation (SI
 La mise à niveau de notre dispositif d’hébergement dédié aux demandeurs d’asile implique également de renforcer la part des demandeurs d’asile hébergés en améliorant le retour des déboutés du droit d’asile et l’intégration des bénéficiaires d’une protection internationale. Pour certaines catégories de déboutés comme les déboutés issus de pays d’origine sûrs (POS), la loi permet désormais de prendre une obligation de quitter le territoire (OQTF) dès le rejet de la demande par l’OFPRA, même dans le cas d’un recours auprès de la CNDA. Cette mesure est complétée par l’assignation à résidence dans les dispositifs de préparation et d’aide au retour (DPAR) qui seront renforcés de 1 500 places en 2021 dans le cadre du plan de relance, ainsi que par le recours au référé « mesures utiles » permettant d’assurer une meilleure exécution des décisions de sortie de l’OFII. Pour les bénéficiaires d’une protection internationale, des mesures ont été engagées dans le cadre du comité interministériel à l’intégration du 5 juin 2018 pour favoriser leur insertion sociale et professionnelle et les accompagner vers le logement ou dans des dispositifs adaptés, comme les centres provisoires d'hébergement (CPH) pour les plus vulnérables (dispositifs financés sur le programme 104).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 La politique d’asile s’inscrit dans un cadre européen en évolution. Plusieurs textes sur l’asile sont en effet en cours de discussion, et devraient connaître de nouvelles évolutions à la faveur de la présentation du pacte sur la migration et l’asile présenté par la Commission européenne le 23 septembre 2020. Leur adoption est importante pour rendre le système européen d’asile plus harmonisé, plus robuste face aux crises et plus solidaire. À cet égard la réforme du règlement Dublin III est un objectif essentiel pour mieux gérer les arrivées par la Méditerranée et limiter les flux secondaires. La France reste en effet confrontée à un niveau élevé de flux secondaires. Pour y faire face, outre la réforme du règlement, le gouvernement a choisi de créer des pôles régionaux de mise en œuvre de la procédure Dublin afin d’augmenter le nombre de transferts vers les États membres. Notre efficacité dans la mise en œuvre du règlement Dublin s’est sensiblement améliorée, avec un nombre de personnes transférées vers les pays européens responsables de l’examen de leurs demandes d’asile multiplié par dix entre 2015 (525) et 2019 (5 674).
 
@@ -475,7 +463,6 @@ Parallèlement au renforcement de l’effectivité des retours forcés, le minis
 Par ailleurs, un effort important est réalisé dans le cadre de la lutte contre l’immigration irrégulière avec un plan ambitieux d’ouverture de places en CRA.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Immigration et asile Programme n° 303 21 -->
 
 L’efficacité de la lutte contre l’immigration irrégulière repose également sur une coopération approfondie avec nos partenaires européens et avec les pays d’origine et de transit. C’est notamment l’objet du volet international du plan « Garantir le droit d’asile et mieux maîtriser les flux migratoires », lancé le 12 juillet 2017. Ce travail commence à porter ses fruits avec une nette amélioration de la coopération consulaire de la part des principaux pays d’origine concernés par l’immigration irrégulière en France.
 
@@ -508,7 +495,6 @@ Enfin, de multiples facteurs politiques, économiques et sociaux, aussi bien en 
 ### INDICATEUR 3.2 Nombre d'éloignements et de départs aidés exécutés
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -553,7 +539,6 @@ Dénominateur : nombre de demandeurs d’asile en cours de procédure au 31 dé
 Le dénominateur correspond, en prévision, au nombre estimé de bénéficiaires des conditions matérielles d’accueil (CMA) en décembre. Au stock constaté en fin d’année précédente sont ajoutés les flux prévisionnels de demandes introduites à l’OFPRA et d’enregistrements sous procédure
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 23 -->
 
 « Dublin », puis soustraits les nombres prévisionnels de décisions définitives statuant sur les demandes d’asile et de décisions mettant fin aux CMA (transferts effectifs vers l’État membre responsable de la demande d’asile en particulier). En réalisation, le dénominateur correspond au nombre de personnes bénéficiant des CMA au 31 décembre de l’année observée.
 
@@ -588,7 +573,6 @@ La cible 2023 s’élève à 90%. Son amélioration est due à la baisse substan
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -637,7 +621,6 @@ L’asile est – et doit demeurer – un droit imprescriptible. Pour garantir s
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 25 -->
 
 Précisions méthodologiques
 
@@ -676,7 +659,6 @@ La prévision sur le « nombre de décisions rendues dans l’année » a ét�
 La prévision sur le « nombre de décisions rendues dans l'année par équivalent temps plein d'agent instructeur  » a été actualisée selon une fourchette comprise entre 258 et 266 décisions (au lieu d’une fourchette située entre 404 et 412 décisions en prévision initiale). Cette prévision tient compte du fait qu’aucun entretien n’a pu être effectué pendant la période de confinement en raison de la fermeture de l’accueil du public et que la reprise de l’activité à partir de mai s’est faite de façon progressive et tenant compte des mesures de prévention sanitaire que doit respecter un établissement accueillant du public.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La prévision sur le « délai moyen de traitement d’un dossier par l’OFPRA » a été actualisée à 275 jours (au lieu de 150 jours en prévision initiale). Cette prévision tient compte de la baisse du nombre de décisions qui devraient être rendues en 2020 et qui, malgré une diminution des demandes entrantes, empêchera l’établissement d’engager un déstockage d’ici le 31 décembre 2020. En raison du maintien prévisible du stock et du vieillissement de son âge moyen, le délai constaté en 2020 augmentera nécessairement dans des proportions importantes.
 
@@ -715,7 +697,6 @@ L’indicateur est limité par plusieurs biais. Tout d’abord, les accords reç
 Il convient aussi de noter que l’indicateur se réfère au nombre d’accords obtenus : aussi, ce taux de transfert ne peut être rapporté directement aux procédures « Dublin » enregistrées dans l’année en guichets uniques.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -754,7 +735,6 @@ La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -799,7 +779,6 @@ Précisions méthodologiques
 La cible 2020 dépend des variations de la pression migratoire et de la réponse qui peut y être apportée et ne peut pas de ce fait être articulée avec une précision très fine. Cet indicateur est notamment tributaire des mesures de délivrance des laissez-passer consulaires dans les délais nécessaires, du traitement par l’OFII des dossiers des étrangers et du versement de ses aides, du développement depuis fin 2015 des dispositifs de préparation au retour des demandeurs d’asile déboutés, de la mise en œuvre de la loi du 10 septembre 2018 qui prévoit la possibilité de demander l’aide au retour volontaire en rétention, et du libre choix des individus de bénéficier ou non du dispositif de retours volontaires.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 29 -->
 
 Source des données : Ministère de l’intérieur – Direction générale des étrangers en France (DGEF) - Département des statistiques, des études et de la documentation (DSED)
 
@@ -816,7 +795,6 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 Pour 2021, la prévision repart à la hausse, en intégrant les effets pleins et entiers de la mise en œuvre de la loi du 10 septembre 2018 qui permet aux retenus de solliciter l’aide au retour en rétention. La cible 2023 est atteignable et réaliste, au regard de la prévision 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -847,7 +825,6 @@ Pour 2021, la prévision repart à la hausse, en intégrant les effets pleins et
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Immigration et asile Programme n° 303 31 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -876,7 +853,6 @@ Pour 2021, la prévision repart à la hausse, en intégrant les effets pleins et
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p032-t226 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -896,7 +872,6 @@ Pour 2021, la prévision repart à la hausse, en intégrant les effets pleins et
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -941,7 +916,6 @@ Le programme présente une augmentation de 34,8 M€ en CP par rapport à la LFI
 2 ETPT sont transférés de l'OFRPA au Service national des enquêtes administratives et de sécurité (SNEAS) sur le programme 176 "Police nationale" pour un montant de 98 814 €.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -972,7 +946,6 @@ Le programme présente une augmentation de 34,8 M€ en CP par rapport à la LFI
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1019,7 +992,6 @@ Les dépenses de fonctionnement de la sous-direction des visas sont en partie tr
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Cette action a pour objectif de garantir aux demandeurs d’asile un accès à des conditions optimales de traitement de leur demande, ainsi qu’à une prise en charge de qualité en termes de conditions matérielles d’accueil pendant la durée d’instruction de cette demande.
 
@@ -1047,7 +1019,6 @@ Pour répondre à la saturation des dispositifs d’hébergement des demandeurs 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 37 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1088,7 +1059,6 @@ La gestion de l’ADA étant assurée par l’office français de l’immigratio
 Conformément à la directive du Parlement européen et du Conseil du 26 juin 2013 établissant des normes pour l’accueil des personnes demandant la protection internationale (refonte), l’allocation pour demandeurs d’asile (ADA), créée par la loi n° 2015-925 du 29 juillet 2015 relative à la réforme du droit d’asile, est versée aux demandeurs d’asile pendant toute la durée de la procédure d’instruction de leur demande, y compris en cas de recours devant la CNDA.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Cette allocation est « familialisée » et versée à l’ensemble des demandeurs d’asile dès lors qu’ils ont accepté l’offre de prise en charge qui leur a été présentée lors de leur admission au séjour. Les demandeurs d’asile relevant des dispositions du règlement Dublin peuvent également percevoir l’ADA jusqu’à leur transfert effectif vers l’État membre responsable de l’examen de leur demande.
 
@@ -1105,7 +1075,6 @@ L’application systématique du règlement Dublin est également un déterminan
 L’ensemble de ces mesures contribuent à renforcer la maîtrise de la trajectoire des dépenses pour l’allocation des demandeurs d’asile.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 39 -->
 
 ### 2 – Accueil et hébergement des demandeurs d’asile
 
@@ -1138,7 +1107,6 @@ Le financement des CADA par l’État est assuré par une dotation globale de fi
 En 2021, la dotation de 332,8 M€ permettra le financement de l’ensemble des places du parc des CADA, qui représentera une capacité de 46 632 places après l’ouverture de 3 000 places en cours d’année. Les places seront financées au coût cible journalier de 19,50 € par place. Les places spécialisées dans la prise en charge de femmes victimes de violence ou de la traite des êtres humains bénéficieront d’un montant additionnel de 13 € par jour et par place.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Les centres d’accueil et d’examen des situations (CAES)
 
@@ -1171,7 +1139,6 @@ Le dispositif d’hébergement d’urgence comprend :
 Il peut s’agir de places en structures collectives, en diffus (dans des logements ordinaires) ou en hôtel. Ces places comprennent les places du dispositif anciennement appelé « accueil temporaire – service de l’asile » (AT-SA) dont la gestion a été confiée aux préfectures en 2019 ainsi que les anciennes places de centres d’hébergement pour migrants (CHUM) qui ont été transformées en HUDA en 2019 à la suite de leur transfert du programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » au programme 303 « Immigration et asile » en 2019. Elles comprennent aussi d’anciennes places de centres d’accueil et d’orientation (CAO) qui ont également été transformées en HUDA à la suite de leur transfert entre les programmes 177 et 303 en 2017. Elles comprennent enfin des places de « halte de nuit » créées à Paris en 2019 pour des familles en demande d’asile. Certaines places d’HUDA sont spécialisées pour prendre en charge des femmes victimes de violence ou de la traite des êtres humains ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 41 -->
 
 - des places relevant du « programme d’accueil et d’hébergement des demandeurs d’asile » (PRAHDA).
 
@@ -1203,7 +1170,6 @@ Cette rationalisation du parc d’hébergement des demandeurs d’asile, qui att
 Cette action regroupe l’ensemble des missions menées dans le domaine de la lutte contre l’immigration irrégulière. Elle couvre les activités de maintien en zone d’attente, de rétention, d’alternatives à la rétention et d’éloignement, ainsi que celles destinées à garantir aux étrangers en instance d’éloignement l’exercice effectif de leurs droits, à savoir l’accompagnement social, juridique et sanitaire des personnes non admises ou placées en rétention administrative. Elle intègre une dimension sociale et humanitaire au travers des actions conduites par l'OFII.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Elle inclut notamment les opérations de réacheminement et d’éloignement du territoire des étrangers qui font l’objet d’une mesure de non admission, d’une obligation de quitter le territoire français, d’une interdiction de retour, d’une interdiction de circulation, ou d’une interdiction du territoire français. L’action ne couvre pas les mesures d’expulsion au titre de l’ordre public qui relèvent du programme 176 « police nationale » (expulsion et assignation à résidence).
 
@@ -1241,7 +1207,6 @@ Les secrétariats généraux pour l’administration du ministère de l’intér
 Le contexte migratoire a conduit à une augmentation du taux d’occupation des centres de rétention. La capacité « immobilière » d’accueil pour l’ensemble des 21 CRA de métropole est de 1664 places. Les opérations 2018/2021 porteront l’accroissement des places de CRA à 480 places soit une hausse de près de 30 % par rapport à la capacité immobilière disponible constatée fin 2017. La loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie prévoit en outre une augmentation de la durée légale de placement en rétention : dans ce contexte, le développement d’activités occupationnelles (ateliers avec des tiers, complétude des équipements existants) se poursuit en 2021 (0,7 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 43 -->
 
 ### 2 - Frais d’éloignement des migrants en situation irrégulière
 
@@ -1280,7 +1245,6 @@ Ces dépenses concernent l’investissement immobilier des centres de rétention
 ### Crédits de paiement : 21 410 000 €
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits sollicités pour 2021 comprennent 21,4 M€ de CP. Ils permettront le financement de la tranche 2021 du plan d’extension des CRA, notamment les opérations d’Olivet (90 places) et de Bordeaux (140 places) ainsi que le nouveau CRA de Lyon (140 places) qui sera livré en fin d’année 2021.
 
@@ -1323,7 +1287,6 @@ L’accompagnement social des personnes en CRA recouvre deux prestations :
 - l’accompagnement juridique des retenus dans les CRA prévu par l’article R. 553-14 du CESEDA pris pour l’application de l’article L. 553-6 du CESEDA : cet accompagnement s’effectue par le biais d’un marché public, en cours de renouvellement en 2020. Le nouveau marché débutera au plus tard le 1er janvier 2021.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 45 -->
 
 ### FONDS DE CONCOURS
 
@@ -1373,7 +1336,6 @@ Autorisations d’engagement : 30 000 €
 Crédits de paiement : 30 000 €
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1428,7 +1390,6 @@ Cette enveloppe est notamment dédiée à la pris en charge des équipements inf
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 47 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1470,7 +1431,6 @@ Par ailleurs, le programme 303 verse 459,4 M€ au titre de l'allocation pour de
 Le plafond d’emploi de l’OFPRA s’élève à 1 003 ETPT en 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p048-t140 pages=48 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -1491,7 +1451,6 @@ Le plafond d’emploi de l’OFPRA s’élève à 1 003 ETPT en 2021.
 Le plafond d’emploi de l’OFPRA est réduit de 2 ETPT suite à leur transfert au Service national des enquêtes administratives de sécurité (SNEAS) rattaché au programme 176 « Police nationale ».
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Immigration et asile Programme n° 303 49 -->
 
 ## OPÉRATEURS
 
@@ -1528,7 +1487,6 @@ Pour mettre en œuvre ces missions, l’OFPRA est organisé autour de huit divis
 - des ressources humaines, de la sécurité, de la logistique, de l’informatique et des finances.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2021 -->
 
 Le fonctionnement de ces services repose sur les mesures suivantes, issues notamment d’un plan d’action adopté en 2013 pour la réforme de l’OFPRA : création d’un comité d’harmonisation (réunions trimestrielles), de groupes thématiques concernant les vulnérabilités, d’un portail métier rassemblant les outils d’aide à l’instruction et à la protection, mutualisation entre les divisions d’instruction des principaux flux de demande d’asile, octroi de la délégation de signature à des officiers de protection, généralisation de la numérisation du traitement des dossiers (et depuis juillet 2020, expérimentation de la dématérialisation d’une partie des relations avec les demandeurs d’asile), automatisation du dispositif de convocation des demandeurs d’asile à l’entretien, modernisation du management, développement de la mobilité et de la transparence des postes, enrichissement des tâches et des parcours professionnels des agents de catégories B et C.
 
@@ -1549,7 +1507,6 @@ Dans le prolongement des projets engagés en 2019 visant à permettre à l’ét
 L’accueil de ces nouveaux effectifs s’est accompagné d’une optimisation des surfaces immobilières disponibles, ainsi que d’une prise à bail en mars 2020 portant sur 50 postes de travail supplémentaires et 700 m², soit 63 % de la tranche initialement prévue au budget 2020 de l’OFPRA. Cette opération ne couvre toutefois pas l’ensemble des besoins de l’établissement en termes de surfaces de bureau et d’espaces recevant le public. Ce mouvement d’extension devra donc se poursuivre au second semestre 2020 dans le cadre de nouvelles prospections immobilières.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Immigration et asile Programme n° 303 51 -->
 
 Par ailleurs, 16 missions « hors les murs » ont pu être organisées durant les 7 premiers mois de l’année (contre 48 l’an passé) : 10 missions en métropole, ainsi que, dans le cadre des engagements internationaux de la France vis-à-vis de l’Union européenne et du Haut-Commissariat des Nations Unies pour les Réfugiés (HCR), 2 missions de relocalisation en Grèce et 4 missions de réinstallation en Turquie, au Liban, en Jordanie et au Tchad. Il est à noter que 22 autres missions initialement programmées ont dû être reportées en raison de l’épidémie de Covid-19.
 
@@ -1581,7 +1538,6 @@ La subvention pour charges de service public versée à l’OFPRA représente 92
 Cette hausse correspond à l'évolution de la masse salariale (glissement vieillissement technicité et mesures « Parcours professionnels, carrières et rémunérations », etc) et prend en compte un transfert de 0,1 M€ vers le programme 176 « Police nationale » pour le Service national des enquêtes administratives de sécurité (SNEAS) qui agit comme prestataire de service pour l’OFPRA.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1613,7 +1569,6 @@ Cette hausse correspond à l'évolution de la masse salariale (glissement vieill
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1650,7 +1605,6 @@ Les mesures suivantes ont été prises :
 - doublement du nombre d’heures de formation en français pour permettre aux primo-arrivants d’atteindre un niveau qui leur donne les moyens de leur autonomie sociale ; mise en place d’un module spécifique de 600 heures dédié aux signataires non lecteurs, non scripteurs ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française PRÉSENTATION STRATÉGIQUE Programme n° 104 55 -->
 
 - doublement de la formation civique avec un contenu revu pour une meilleure transmission des valeurs et des messages clés ;
 
@@ -1687,7 +1641,6 @@ L’exercice 2020 était la première « année pleine » de mise en œuvre de
 La mise en œuvre de cette stratégie s’inscrit sur quatre ans : 2018-2021.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 En effet, bien que les réfugiés bénéficient du droit commun et des politiques d’accueil des étrangers primo-arrivants en général, il est essentiel de prendre en compte leur vulnérabilité particulière liée à un exil forcé, par un accompagnement adapté, afin de leur offrir toutes les chances d’une intégration réussie. L’accompagnement adapté au profil de chacun est l’une des clés d’une intégration rapide et durable des réfugiés, la garantie d’une égalité des chances et d’un parcours de reconstruction, dès lors qu’il est souple, global, qualitatif, et qu’il privilégie l’autonomisation. Il s’agit d’accélérer la délivrance des documents de séjour et d’état civil par les préfectures et l’OFPRA et ainsi l’ouverture des droits sociaux, de leur permettre de se loger de manière autonome, d’avoir la possibilité de bénéficier d’une formation professionnelle, de réunir au plus vite les familles, de rencontrer des Français et de progresser dans l’apprentissage de la langue. Autant d’étapes indispensables pour vivre et s’intégrer à notre société.
 
@@ -1710,7 +1663,6 @@ Le programme 104 soutient également le fonctionnement de la sous-direction de l
 ### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1744,7 +1696,6 @@ Suite à la mise en place d’un conseil et d’une orientation professionnels d
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -1787,7 +1738,6 @@ Sous-indicateur 1 :  Pour 2021, une stabilisation du taux d’atteinte du niveau
 Sous-indicateur 2  : Pour 2021, il est attendu que le taux de conformité des organismes audités retrouve le niveau attendu en 2020 et qu’il augmente de nouveau à horizon 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 59 -->
 
 ### INDICATEUR mission 1.2 – Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR
 
@@ -1834,7 +1784,6 @@ Pour 2021, l’objectif est d’atteindre un nombre plus important qu’en 2020 
 Le système informatique de gestion des naturalisations intitulé PRENAT permet d’évaluer la performance de la procédure de naturalisation par l’établissement d’indicateurs tel que le délai de traitement des dossiers de naturalisation.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Deux facteurs influent sur les délais de traitement des demandes de naturalisation : d’une part, la déconcentration depuis 2010 aux préfectures de l’instruction des propositions favorables de naturalisation et de la responsabilité des décisions défavorables, et d’autre part, les orientations générales publiées en avril 2015 (mises à jour en juin 2016) qui visent à homogénéiser les appréciations des services dans le traitement des dossiers.
 
@@ -1884,14 +1833,12 @@ Ces indicateurs rendent compte du niveau de performance de la chaîne de traitem
 Le déploiement des plateformes interdépartementales a eu pour conséquence, dans un premier temps, une augmentation des délais d’instruction des dossiers de demandes. Malgré les bons résultats pour 2018, les prévisions pour 2019 et 2020 ont été ajustées au regard de l’augmentation du flux de dossiers.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 61 -->
 
 ### Prévisions 2021 et cible 2023
 
 Le déstockage de dossiers parfois anciens, la consigne donnée aux plateformes d’enregistrer les dossiers de demande le plus en amont possible, conjugués cette année au retard pris dans leur traitement du fait de la crise sanitaire, ont pour conséquence des délais de traitement plus longs, qu’il est prévu de résorber progressivement en 2021. L’objectif est d’atteindre, à horizon 2023, la valeur cible initialement fixée en termes de délais d’instruction des décisions favorables et de progresser davantage sur la réduction des délais d’instruction des décisions défavorables.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1924,7 +1871,6 @@ Le déstockage de dossiers parfois anciens, la consigne donnée aux plateformes 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 63 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1955,7 +1901,6 @@ Le déstockage de dossiers parfois anciens, la consigne donnée aux plateformes 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p064-t226 pages=64 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1974,7 +1919,6 @@ Le déstockage de dossiers parfois anciens, la consigne donnée aux plateformes 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2010,7 +1954,6 @@ Le programme présente une augmentation de 2 M€ en AE et CP (+0,5 % par rappor
 0,1 M€ en AE et CP sont transférés au programme 129 « Coordination du programme gouvernemental » pour le financement de la fondation du camp des Milles.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2037,7 +1980,6 @@ Le programme présente une augmentation de 2 M€ en AE et CP (+0,5 % par rappor
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2067,7 +2009,6 @@ Enfin, l’OFII met en œuvre les missions relatives à l’entrée et au séjou
 Le plafond d’emploi est maintenu à 1 168 ETPT au PLF 2021.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p068-t162 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2101,7 +2042,6 @@ Ces crédits participent au financement des aides au retour et à la réinsertio
 À compter du 1er janvier 2021 débutera une nouvelle programmation de fonds européens pour la période 2021-2027, faisant suite au Fonds Asile, Migration et Intégration (FAMI). La prévision de rattachement de crédits FAMI, s’agissant de l’action 11, s’élève à 8,59 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 69 -->
 
 ### ACTION 13,4 %
 
@@ -2129,7 +2069,6 @@ L’appui aux territoires pour une meilleure prise en compte de cette politique 
 La hausse tendancielle des crédits alloués à cette action (+4,9 M€) permettra de consolider les moyens mis à disposition des territoires pour l’accompagnement vers l’emploi notamment des primo-arrivantes, dans l’optique de faciliter leur intégration, mais aussi celle de la génération suivante, ainsi que les moyens dédiés au niveau national pour les actions favorisant la reconnaissance des acquis professionnels.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2166,7 +2105,6 @@ Les préfets sur le territoire déclinent les grandes priorités ministérielles
 Organisés depuis 2008 grâce à la coopération des ministères de l’intérieur et de l’éducation nationale, les ateliers « Ouvrir l’école aux parents pour la réussite des enfants » se déroulent dans les établissements scolaires (écoles élémentaires et collèges) au bénéfice des parents d’enfants étrangers. Ils comprennent trois volets : l’apprentissage de la langue française, la compréhension des valeurs et des institutions de notre pays, et la présentation du monde de l’école. Ces ateliers donnent de bons résultats en termes d’implication des parents dans la scolarité de leurs enfants et d’assiduité et de comportement chez les enfants. Le développement du dispositif, décidé par le comité interministériel à l’intégration du 5 juin 2018, a été poursuivi ces deux dernières années pour parvenir à un montant de 2 M€ pour la part financée par le ministère de l’Intérieur.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 71 -->
 
 Au niveau central, des crédits seront consacrés au financement de centres de ressources, appuis indispensables pour structurer la mise en œuvre territoriale de cette politique et participer à la professionnalisation des acteurs ainsi qu’à des projets d’associations têtes de réseaux visant à la formation des acteurs de l’intégration, au développement et à la diffusion d’outils.
 
@@ -2208,7 +2146,6 @@ Au côté de la sous-direction de l’accès à la nationalité et des plateform
 La sous-direction de l’accès à la nationalité française assure les naturalisations par décision de l’autorité publique et enregistre les déclarations de nationalité en raison du mariage ; 76 710 personnes sont ainsi devenues françaises au terme de procédures suivies par le ministère de l’Intérieur (naturalisation par décret ou déclaration). Elle traite les recours hiérarchiques contre les décisions défavorables des préfets et les contentieux liés à ce champ d’intervention et contribue aussi à l’établissement de la preuve de la nationalité française. Elle anime les relations avec les préfectures et avec le service central de l’état civil du ministère de l’Europe et des Affaires étrangères qui établit l’état civil des nouveaux Français. À ce titre, elle pilote les projets d’informatisation interministérielle qui contribuent à améliorer les procédures, dont le système PRENAT (PREfectures/NATuralisation).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Du fait de sa localisation depuis 1987 à Rezé, près de Nantes, la sous-direction dispose d’une dotation de fonctionnement pour ses dépenses relatives au fonctionnement courant : entretien des locaux, micro-informatique et consommables, fournitures documentaires à destination des préfectures en lien avec la procédure de naturalisation (dossiers d’accueil remis lors des cérémonies d’accueil, livret de la citoyenneté). Ce service doit aussi faire face à des dépenses liées aux frais de contentieux irrépétibles et à la location de locaux d’archivage.
 
@@ -2234,7 +2171,6 @@ Les crédits de l'action n°15 "Accompagnement des réfugiés" soutiennent les m
 Pour répondre aux obligations de la Convention de Genève, la France s’est dotée d’un dispositif spécifique d’hébergement pour l’accueil des réfugiés, comportant 138 centres provisoires d’hébergement (CPH) en 2020 pour un total de 8 710 places dont la mission principale est de favoriser l’accompagnement linguistique, social, professionnel et juridique des personnes qu’ils hébergent, en vue de leur intégration dans les premiers mois après l’obtention de leur statut. Ces structures sont des centres d’hébergement de réinsertion sociale (CHRS). Dans le cadre du plan d’action, ce sont plus de 5 000 places de centres provisoires d’hébergement qui ont été créées en 2018 et en 2019 pour favoriser la transition vers le logement et l’autonomie des réfugiés les plus vulnérables. 1 500 places de centres d’hébergement d’urgence pour migrants (CHUM) en région Île-de-France ont également été transformées en places de CPH en 2019 dans le cadre d’un transfert entre le programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » et le programme 104 « Intégration et accès à la nationalité française ». Cette mise à niveau du parc de CPH a permis d’augmenter sa capacité de 67% en l’espace de deux ans et de l’adapter à la progression du nombre de personnes protégées consécutive à l’augmentation des flux de demande d’asile.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 73 -->
 
 - Favoriser l’intégration des réfugiés qui ne présentent pas de signes de vulnérabilité mais qui ont besoin d’être accompagnés pour réussir leur intégration.
 
@@ -2274,7 +2210,6 @@ Ces places seront financées à un coût moyen journalier de 25 €. Les places 
 La dotation inscrite au PLF progresse de 1,1 M€ par rapport à la LFI 2020.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ces crédits permettront de renforcer les mesures de la Stratégie interministérielle d’accueil et d’intégration des réfugiés présentée lors du Comité interministériel à l’intégration du 5 juin 2018. Cette stratégie, dont la mise en œuvre a débuté en 2019, prévoit des mesures ambitieuses et innovantes pour renforcer et adapter les dispositifs qui préparent à la sortie des dispositifs d’hébergement et à l’intégration des réfugiés dans la société française.
 
@@ -2297,7 +2232,6 @@ L’enveloppe pour ces mesures permettra de mettre en œuvre les actions suivant
 - le développement de la plate-forme numérique collaborative Réfugiés.info en lien avec le laboratoire d’innovation publique, le Lab’R, pour les réfugiés et leur accompagnants afin de leur donner accès à des informations pratiques, fiables, mises à jour, traduites et adaptées à leurs besoins en fonction de leurs parcours, de leurs projets et de leurs localisations ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 75 -->
 
 - la mise en œuvre d’un appel à projets de lutte contre la fracture numérique, exacerbée pendant la période de confinement et portant sur : une étude des usages du numérique, la fourniture de matériels informatiques et de connexions, la mise en place de formations et de médiations au numérique pour les réfugiés et leurs aidants.
 
@@ -2320,7 +2254,6 @@ Enfin, cette action finance pour un montant de 100 000 € des allocations forfa
 À compter du 1er janvier 2021 débutera une nouvelle programmation de fonds européens pour la période 2021-2027, faisant suite au Fonds Asile, Migration et Intégration (FAMI). Dans la continuité de la période précédente (2014-2020), cette nouvelle programmation permettra de contribuer au développement de la politique commune en matière d’intégration pour les bénéficiaires d’un statut de protection. Au titre de la réinstallation, des crédits forfaitaires permettent de financer des dispositifs d'accueil de personnes réinstallées dans le cadre de programmes européens. La prévision de rattachement de crédits s'élève à 25,6 M€. Des crédits seront également rattachés au titre du volet « migration légale et intégration » en faveur des protégés internationaux, pour des dépenses couvrant l’accompagnement vers le logement autonome et l’emploi ou la formation (2,4M€).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 1,9 %
 
@@ -2372,7 +2305,6 @@ Pour faciliter la transformation des foyers en résidences sociales et favoriser
 - d’équiper certains logements en mobilier adapté aux personnes âgées de plus de 60 ans.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 77 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2408,7 +2340,6 @@ Pour faciliter la transformation des foyers en résidences sociales et favoriser
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p078-t140 pages=78 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2429,7 +2360,6 @@ Pour faciliter la transformation des foyers en résidences sociales et favoriser
 En PLF 2021, le plafond d'emploi de l'OFII est le même qu'en LFI 2020, soit 1 168 ETPT.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 79 -->
 
 ## OPÉRATEURS
 
@@ -2460,7 +2390,6 @@ Ainsi :
 - s’agissant de l’aide au retour et à la réinsertion, les objectifs de l’opérateur ont été rehaussés pour s’établir à 12 000 retours volontaires.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2021 -->
 
 Par ailleurs, s’agissant de la procédure d’admission au séjour pour soins (dite étrangers malades), l’OFII s’est vu transférer par la loi du 7 mars 2016 la mission d’élaboration des avis médicaux transmis à l’autorité administrative. La loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie prévoit la création d’un service médical à l’OFII, renforçant l’indépendance des médecins amenés chaque année à instruire environ 30 000 demandes. Le service médical de l’OFII transmet chaque année un rapport au Parlement relatif à cette procédure. L’OFII continue par ailleurs d’assurer la visite médicale pour environ 60 000 primo-arrivants chaque année, dans le cadre du circuit pour la délivrance de leur titre de séjour.
 
@@ -2498,7 +2427,6 @@ Les crédits de l’action 11 du programme 104, principale source de financement
 - 11 M€ pour les crédits d’intervention, soit un montant identique à la LFI 2020240,4 M€ s'agissant de la SCSP soit -4 M€ par rapport à la LFI 2020. Ce montant inclut une économie de -5 M€ pour tenir compte des marges d’efficience et du niveau de trésorerie élevé de l’opérateur, l’économie nette s’élevant à -4 M€ après prise en compte de l’augmentation tendancielle des dépenses de l’opérateur.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 81 -->
 
 Par ailleurs, 8,2 M€ sont versés à l'OFII sur l'action 12 au titre de la formation linguistique post-CIR (niveaux A2 et B1). Ces crédits figurent dans les mesures de transfert/intervention.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -130,7 +127,6 @@ Les Trains d’Équilibre du Territoire (TET) constituent une composante essenti
 Le programme 785 couvre essentiellement le financement de la part de la compensation relative au déficit d’exploitation et celui des contributions versées aux régions au titre des lignes TET reprises, tandis que le programme 786 couvre la part de la compensation liée aux amortissements relatifs aux investissements du programme de régénération du matériel roulant des TET de la convention TET 2016-2020 et de la convention précédente.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -155,7 +151,6 @@ Le programme 785 couvre essentiellement le financement de la part de la compensa
 Le solde à la fin de l'année 2017 était de 97,3 M€. Cette somme est notamment due à l'encaissement en 2017 de 90 M€ de taxe d'aménagement du territoire (TAT) qui, ajoutés aux taxes ferroviaires (contribution de solidarité territoriale - CST - et taxe sur le résultat des entreprises ferroviaires - TREF) qui devaient être perçues en 2017, devaient permettre de régler la contribution due à l'exploitant des TET au titre de l'année 2017. Cette somme n'a pas été dépensée en 2017 car la contribution pour l'exploitation des TET au titre de l'année 2017 a finalement été versée en 2018 (cf. explications dans la rubrique "recettes"). Ce versement a conduit à une variation du solde de -58 M€ en 2018. Le solde à la fin de l'année 2018 est de 38,6 M€. Il intègre notamment le solde de la compensation pour l'exploitation au titre de l'année 2018 (estimé à 30,85 M€) ainsi que le solde des études engagées
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -176,7 +171,6 @@ En plus du report du solde du CAS TET constaté à fin 2017 (91,4 M€), les rec
 - 226 M€ de TREF et 40 M€ de CST perçues au titre de l’année 2017. Du fait du délai relatif à la décision de rééquilibrage du niveau de la CST au titre de l’année 2017 (promulgation de la loi de finances rectificative pour 2017), les arrêtés permettant de prélever la CST et la TREF au titre de l’année 2017 ont été publiés au Journal Officiel du 31 décembre 2017, ce qui n’a pas permis de percevoir ces deux taxes en 2017.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -200,7 +194,6 @@ En plus du report du solde du CAS TET constaté à fin 2017 (91,4 M€), les rec
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -229,7 +222,6 @@ En plus du report du solde du CAS TET constaté à fin 2017 (91,4 M€), les rec
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -245,7 +237,6 @@ En plus du report du solde du CAS TET constaté à fin 2017 (91,4 M€), les rec
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -262,7 +253,6 @@ C’est également la contractualisation d’efforts commerciaux et de productiv
 Enfin, c’est une attention continuellement renforcée vis-à-vis de la qualité de service offerte. En termes d’investissements, cela passe avant tout par le renouvellement et la modernisation du matériel roulant vétuste. Fin 2018, deux nouvelles conventions de financement entre l’État, l’agence de financement des infrastructures de transports de France (AFITF) et les régions Hauts-de-France (d’un montant de 250 M€ pour l’achat de 19 rames Regio 2N) et Centre-Val-de-Loire (d’un montant de 480 M€ pour l’achat de 32 rames OMNEO) ont été signées afin de soutenir le renouvellement du matériel roulant des lignes TET reprises par ces régions. S’agissant du périmètre conventionné, la procédure d’appel d’offres spécifique au matériel roulant des lignes TET structurantes (Paris-Limoges-Toulouse, Paris-Clermont-Ferrand et Bordeaux-Toulouse-Marseille), dont la mission parlementaire flash sur le renouvellement du matériel roulant des lignes TET menée en septembre 2018 a confirmé la pertinence et l’intérêt, s’est poursuivie en 2018. Les résultats de cette procédure d’appel d’offres devraient être connus fin 2019. Le renouvellement du matériel roulant des lignes TET d’aménagement du territoire, qui s’est concrétisé en 2017 par le déploiement de 15 nouvelles rames Coradia Liner sur les lignes Nantes-Bordeaux et Nantes-Lyon, se poursuivra en 2019 avec la mise en service de 9 nouvelles rames sur la ligne Toulouse-Hendaye, en application des conventions conclues en 2013 et en 2017 entre l’État, SNCF Mobilités et l’AFITF. Enfin, l’État a annoncé à la rentrée 2018 l’engagement d’un programme de rénovation et de modernisation du matériel roulant des deux lignes TET de nuit d’un montant compris entre 30 et 40 M€ contribuant à assurer la pérennité de ces lignes.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 Exploitation des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 Le présent programme (n° 785) a essentiellement vocation à couvrir le financement de la part de la compensation relative à l’exploitation des trains d’équilibre du territoire. La part de la compensation relative à la contribution de l’État aux investissements relatifs à la maintenance et à la régénération du matériel roulant existant, relève du second programme (n° 786) du compte d’affectation spéciale.
 
@@ -289,7 +279,6 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -340,7 +329,6 @@ Les contributions à l’exploitation prises en compte pour le calcul des indica
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 17 -->
 
 Commentaires techniques
 
@@ -385,7 +373,6 @@ S’agissant du taux de remplissage (indicateur 1.2), les éléments transmis pa
 Pour obtenir ce résultat, SNCF Mobilités et l’État ont fait le choix d’encourager des dernières années une politique commerciale volontariste de « petits prix » afin de lutter contre les modes concurrents (covoiturage et autocars de longue distance).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Ce résultat en hausse est la conséquence :
 
@@ -425,7 +412,6 @@ S’agissant de l’offre de jour, les résultats de la régularité des trains 
 Ces résultats s’expliquent en particulier par les problèmes de régularité enregistrés en avril et mai 2018 (environ 80 % seulement des trains arrivant avec moins de 10 minutes de retard) liés au mouvement social du deuxième trimestre 2018. Les plans de transport adaptés mis en place ont en effet impacté négativement la régularité : de nombreux trains ont eu des arrêts supplémentaires, sans modification de leurs horaires, et sont en conséquence arrivés en retard. Ces retards ont par ailleurs été aggravés par l’affluence des voyageurs au regard de l’offre réduite, et ont fréquemment induit par effet domino des réutilisations tardives du matériel. Enfin, les difficultés à réaliser correctement la maintenance des matériels roulants affectés à ces lignes durant toute la période couverte par ce mouvement social a contribué à l’augmentation des retards liés à une défaillance de matériel roulant au début du second semestre 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 19 -->
 
 La régularité des trains de nuit s’est en revanche nettement améliorée (89,1 % en 2018 contre 81,5 % en 2017), et se situe même au-delà de l’objet initialement fixé dans le cadre du PAP 2018 (87 %). Il faut néanmoins noter que la valeur de l’indicateur de régularité des trains de nuit est, depuis la mi-2017, très sujette aux variations car le périmètre retenu pour son calcul est réduit à deux lignes. Pour mémoire, le résultat décevant de l’année 2017 s’expliquait principalement par les importants retards constatés sur la ligne Paris – Briançon, liés notamment à un mouvement social des agents des postes d’aiguillage de Valence à l’été 2017.
 
@@ -461,7 +447,6 @@ Lignes de nuit
 PARIS - BRIANÇON 83,0 %
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -500,7 +485,6 @@ PARIS - BRIANÇON 83,0 %
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 21 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -531,7 +515,6 @@ PARIS - BRIANÇON 83,0 %
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -552,7 +535,6 @@ PARIS - BRIANÇON 83,0 %
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -581,7 +563,6 @@ PARIS - BRIANÇON 83,0 %
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -618,7 +599,6 @@ PARIS - BRIANÇON 83,0 %
 L’encaissement d’une recette supplémentaire de 266 M€ sur le CAS SNTCV (qui résulte de la perception en 2018 de la CST au titre de l’année 2017, soit 40 M€, et de la TREF au titre de l’année 2017, soit 226 M€) par rapport à la LFI 2018, qui avait fixé les ressources du CAS SNTCV à 383,2 M€, a nécessité la prise d’un arrêté portant ouverture de crédits supplémentaires en novembre 2018 afin de permettre l’engagement de la compensation d’exploitation 2018 et le versement d’un acompte à cette compensation. L’arrêté du 6 novembre 2018 portant ouverture de crédits prévoyait par ailleurs la ventilation de ce montant entre le programme 785 (184,7 M€) et le programme 786 (81,3 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -654,7 +634,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -690,7 +669,6 @@ La différence entre prévision et consommation en 2018 se justifie par les él�
 - la conclusion des travaux de révision de la trajectoire financière de la convention TET fin 2018 (qui s’est traduit par la signature du deuxième avenant à la convention TET le 1 er février 2019) a conduit à limiter la compensation prévisionnelle au titre de l’exercice 2018 à 308,5 M€ (contre 330,7 M€ initialement prévus dans la convention 2016-2020), conformément au montant prévu en LFI 2018. Par anticipation de la validation de ces travaux de révision, une compensation de 308,5 M€ a été engagée dans le courant du mois de novembre 2018 (AE = 308,5 M€, dont 227,2 M€ sur le programme 785). Un premier acompte correspondant à 90 % de cette compensation conventionnelle (CP = 277,65 M€, dont 196,35 M€ sur le programme 785) a été versé à SNCF Mobilités à la même période. Un second versement interviendra à l’été 2019 une fois reçu le décompte de SNCF Mobilités relatif à l’exploitation des TET pour l’année 2018 et après contrôle des justificatifs correspondants par l’autorité organisatrice.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 Les 30,85 M€ d’AE inscrits en tant que transfert aux autres collectivités (catégorie budgétaire 64) font suite à une erreur d’imputation sous Chorus et correspondent aux 10 % du montant d’AE de la compensation conventionnelle 2018 non encore couverts par des CP. Ils relèvent des transferts aux entreprises (catégorie budgétaire 62) en tant que compensation versée à SNCF Mobilités.
 
@@ -724,14 +702,12 @@ Les crédits de l'action n° 02 du programme 785 ont permis en 2018 de poursuivr
 L’année 2018 a néanmoins constitué une année de transition avec l’engagement de plusieurs nouvelles études (notamment la poursuite des schémas directeurs des lignes TET structurantes, la préparation des schémas directeurs des lignes TET Nantes-Lyon et Nantes-Bordeaux et les études relatives au futur dispositif de maintenance du nouveau matériel roulant des lignes TET structurantes) qui ne donneront lieu à facturation qu’en 2019, ce qui explique la faible consommation de crédits de paiement par rapport à la LFI.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Il convient en outre de signaler que, suite à un partenariat financier avec SNCF Réseau, une partie des études relatives aux schémas directeurs des lignes TET structurantes réalisées pour le compte de l’autorité organisatrice, pour un montant de 270 k€ environ, n’ont pas été imputées sur le présent compte d’affectation spéciale.
 
 Les crédits non consommés en 2018 seront reportés en 2019 afin de permettre le paiement des études déjà engagées antérieurement et la couverture des nouveaux besoins de l’autorité organisatrice liés notamment à plusieurs nouvelles prestations d’assistance dans le suivi de la convention TET (en particulier les travaux de seconde révision de la trajectoire financière et le contrôle de la facture de SNCF Mobilités pour l’exercice 2018)et au lancement d’un marché d’assistance à maîtrise d’ouvrage pour l’ouverture à la concurrence des lignes TET Nantes-Lyon et Nantes-Bordeaux.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -747,7 +723,6 @@ Les crédits non consommés en 2018 seront reportés en 2019 afin de permettre l
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -774,7 +749,6 @@ Sur le périmètre conventionné, la procédure d’appel d’offres spécifique
 ### INDICATEUR 1.2 Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager)
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -823,7 +797,6 @@ Commentaires techniques
 Les défaillances de matériel roulant sont la première cause de suppression de trains, mettant ainsi en exergue la moyenne d’âge élevée des matériels roulants nécessaires à l’exploitation des trains d’équilibre du territoire. Le plan pluriannuel d’investissement dont l’efficacité sera vue à travers l’évolution des taux d’annulations de trains justifiées par une avarie du matériel, a pour effet de limiter leur nombre.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Cet indicateur (le nombre de trains supprimés à cause d’une défaillance du matériel roulant exprimé en pourcentage) est calculé pour une année en faisant le rapport du nombre de trains supprimés du fait d’une défaillance de matériel roulant avec le nombre total de trains ayant circulé sur l’année.
 
@@ -852,7 +825,6 @@ Sur la base des premiers éléments transmis par SNCF Mobilités, l’indicateur
 - des difficultés à réaliser correctement la maintenance des matériels roulants des TET durant toute la période couverte par le mouvement social mené au sein de SNCF Mobilités durant le second trimestre 2018 ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 33 -->
 
 - des problèmes de matériel roulant particulièrement importants observés en début d’année 2018 sur les lignes normandes (Paris-Caen-Cherbourg et Paris-Rouen-Le-Havre notamment) et les lignes du nord (Paris-Amiens-Boulogne et Paris-Saint-Quentin-Maubeuge/Cambrai) du fait des fortes intempéries qui ont touché les régions concernées (passage des tempêtes Carmen et Eleanor et vents violents en janvier, fortes chutes de neige et givre en février) qui ont limité la disponibilité du matériel roulant de ces lignes ;
 
@@ -885,7 +857,6 @@ La valeur de cet indicateur sera définitivement établie avec les éléments qu
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -922,7 +893,6 @@ La valeur de cet indicateur sera définitivement établie avec les éléments qu
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 35 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -951,7 +921,6 @@ La valeur de cet indicateur sera définitivement établie avec les éléments qu
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -969,7 +938,6 @@ La valeur de cet indicateur sera définitivement établie avec les éléments qu
 (*) y.c. FDC et ADP
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -990,7 +958,6 @@ La valeur de cet indicateur sera définitivement établie avec les éléments qu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1026,7 +993,6 @@ La valeur de cet indicateur sera définitivement établie avec les éléments qu
 L’encaissement d’une recette supplémentaire de 266 M€ sur le CAS SNCTV (qui résulte de la perception en 2018 de la CST au titre de l’année 2017, soit 40 M€, et de la TREF au titre de l’année 2017, soit 226 M€) par rapport à la LFI 2018, qui avait fixé les ressources du CAS SNCTV à 383,2 M€, a nécessité la prise d’un arrêté portant ouverture de crédits supplémentaires en novembre 2018 afin de permettre l’engagement de la compensation d’exploitation 2018 et le versement d’un acompte à cette compensation. L’arrêté du 6 novembre 2018 portant ouverture de crédits prévoyait par ailleurs la ventilation de ce montant entre le programme 785 (184,7 M€) et le programme 786 (81,3 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 <!-- tableau id=p039-t161 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1062,7 +1028,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 

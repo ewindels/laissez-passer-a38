@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -36,7 +35,6 @@ errata: []
 #### Par ailleurs, la présentation des différentes mesures du fonds intègre les évolutions votées dans le cadre de la loi de finances pour 2019 et prises en compte pour la programmation 2019/2020.
 
 <!-- p. 3 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 3 -->
 
 Créé par la loi du 2 février 1995, relative au renforcement de la protection de l’environnement, le Fonds de Prévention des Risques Naturels Majeurs (FPRNM) a d’abord permis de financer les indemnités d’expropriation de biens exposés à un risque naturel majeur, ainsi que les dépenses liées à la limitation de l’accès et à la démolition éventuelle de ces biens, afin d’en empêcher toute occupation future. Progressivement, l’utilisation des ressources du fonds a été élargie à d’autres catégories de dépenses, selon ses grands principes fondateurs :
 
@@ -49,14 +47,12 @@ Créé par la loi du 2 février 1995, relative au renforcement de la protection 
 Les textes législatifs qui encadrent le fonds de prévention des risques naturels majeurs, définissent les dépenses éligibles selon des dispositions permanentes ou temporaires. Si les dispositions permanentes sont définies dans la loi et insérées dans le code de l’environnement (articles L. 561 – 3, R. 561 – 15, R. 561-16 et R. 561-17 du code de l’environnement), les dispositions temporaires sont définies par des lois de finances, notamment l’article 128 de la loi du 30 décembre 2003 et l’article 136 de la loi du 30 décembre 2005, modifiés dernièrement par la loi n° 2015-1785 de finances pour 2015 du 29 décembre 2015. Les dispositions du code de l’environnement : L’article L. 561-3 du code de l’environnement fixe la nature des dépenses que le fonds peut financer dans la limite de ses ressources, la nature des mesures de prévention au financement desquelles le fonds peut contribuer et les conditions auxquelles ce financement est subordonné, notamment l’obligation d’assurance. Le financement des études et travaux de réduction de la vulnérabilité aux inondations dans le cadre des programmes d'actions de prévention des inondations (PAPI) a été porté à 80% pour les biens à usage d’habitation ou mixte à partir du 1er janvier 2019. Les articles R. 561-15, R.561-16 et R. 516-17 du code de l’environnement précisent les modalités et conditions d’application de ces différents financements et notamment les taux d’intervention.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 L’arrêté interministériel du 12 janvier 2005 relatif aux subventions accordées au titre du financement par le fonds de mesures de prévention des risques naturels majeurs, précise les renseignements et documents qui doivent être fournis à l’appui des demandes présentées en vue de leur financement.
 
 L’arrêté du 28 avril 2010 fixe le montant maximal des subventions accordées pour les acquisitions amiables de biens sinistrés à 50 % et les mesures d’accompagnement. L’article 58 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles dispose que le fonds contribue au financement des études et travaux de prévention contre les risques naturels dont les collectivités territoriales assurent la maîtrise d'ouvrage dans les communes couvertes par un plan de prévention des risques naturels prévisibles approuvé ou prescrit, ainsi qu'au financement des opérations menées dans le cadre des programmes d'actions de prévention contre les inondations (PAPI), validés par la commission mixte inondation. Les dispositions de lois de finances : L'article 128 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004 modifié dispose que le fonds peut contribuer au financement d'études et travaux de prévention ou de protection contre les risques naturels dont les collectivités territoriales ou leurs groupements assurent la maîtrise d'ouvrage, dans les communes couvertes par un plan de prévention des risques naturels prévisibles (PPRN) prescrit ou approuvé. Par la loi de finances du 29 décembre 2012, ce financement a été étendu à partir de 2013 aux actions de prévention réalisées sur le territoire de communes sans PPRN prescrit ou approuvé, mais qui bénéficient à d'autres communes couvertes par un PPRN, dans le cadre d'un plan global de prévention. Les dispositifs dérogatoires en faveur des territoires littoraux pour lesquels un PPRN est prescrit et pour les communes couvertes par un PPRN appliqué par anticipation sont abrogés depuis le 1er janvier 2017. La loi de finances du 28 décembre 2018 ouvre la possibilité de financer à hauteur de 60 % jusqu’au 31 décembre 2023 les études et travaux de prévention du risque sismique pour les établissements d’enseignement scolaire dans la zone du territoire français la plus exposée au risque sismique. Par ailleurs, à partir du 1er janvier 2019, le plafond de la contribution du fonds au financement des études et travaux visés par cet article est porté à 105 M€ par an (125 M€ par an en 2018). L’article 136 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 modifié prévoit que dans la limite de 17 millions d'euros par an (plafond ajusté par la loi de finances du 28 décembre 2018), et pour une durée indéterminée, le fonds finance les dépenses afférentes à la préparation et à l'élaboration des PPRN prévisibles, les actions d'information préventive sur les risques majeurs ainsi que l'élaboration et la mise à jour des cartes des surfaces inondables et des cartes des risques d'inondation prévues au titre de la directive européenne « inondation ». La loi n° 2018-1317 du 28 décembre 2018 de finances pour 2018 porte à 75 millions d’euros sur la période du 1er janvier 2019 au 31 décembre 2023 le financement des études et travaux de mise en conformité des digues domaniales de protection contre les crues et les submersions marines. Elle a également fusionné les mesures relatives au financement des études, travaux de prévention du risque sismique pour les bâtiments, équipements et installations nécessaires au fonctionnement des services départementaux d’incendie et de secours et travaux de confortement des habitations à loyer modéré dans la zone du territoire français la plus exposée au risque sismique avec un plafond commun de 13 M€ par an jusqu’au 31 décembre 2023. Une nouvelle mesure voit le jour avec la possibilité de financer les études et travaux de prévention du risque sismique pour les immeubles domaniaux utiles à la gestion de crise à hauteur de 50 % et dans la limite de 5 M€ par jusqu’au 31 décembre 2023. Par ailleurs, la mesure sur l’aide financière et frais de démolition aux quartiers d’habitat informel dans les départements et régions d’outre-mer a été prolongée jusqu’à fin 2019 avec un plafond annuel de 5 M€. La loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a introduit que dans la limite de 60 millions d’euros, le fonds de prévention des risques naturels majeurs mentionné à l’article L. 561-3 du code de l’environnement peut contribuer au financement des études, équipements et travaux de prévention contre les risques naturels majeurs et de protection des lieux habités exposés à des risques naturels, réalisés ou subventionnés par l’État, dès lors qu’ils font l’objet d’un engagement de l’État avant le 1er janvier 2014. La loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 donne la possibilité de continuer à bénéficier du fonds de prévention des risques naturels majeurs pour les études et travaux rendus obligatoires par un plan de prévention des risques naturels approuvé qui ont été annulés à partir du 1er janvier 2015 pour vice de forme ou de procédure.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 7 -->
 
 ## Table des matières
 
@@ -84,7 +80,6 @@ L’arrêté du 28 avril 2010 fixe le montant maximal des subventions accordées
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 9 -->
 
 # I Les mesures finançables par le fonds de prévention des
 
@@ -104,7 +99,6 @@ bien sinistré est indemnisé au titre de la garantie contre les effets des cata
 #### Cette disposition prévue par l’article 6 de la loi pour l’habitat informel et la lutte contre l’habitat indigne en Outre - Mer de juin 2011 est limitée à 5 millions d’euros par an jusqu’au
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 31 décembre 2019 (prolongation d’un an introduite par la loi de finances pour 2019). Le barème de l’aide financière est défini par l’arrêté ministériel du 18 février 2013.
 
@@ -119,7 +113,6 @@ Le bénéfice de cette mesure est étroitement lié aux conditions d’éligibil
 - Les études et travaux de réduction de la vulnérabilité aux inondations prévus dans un PAPI : Cette mesure est mobilisable pour les biens à usage d’habitation, mixte ou utilisés dans le cadre d’activités professionnelles de moins de vingt salariés couverts par un contrat dommages aux biens. Les travaux identifiés préalablement par une étude de diagnostic doivent être prévus dans les programmes d’actions de prévention contre les inondations (PAPI) validés par la commission mixte inondation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 11 -->
 
 Le taux de financement maximum est de 80 % (biens d’habitation ou mixte) depuis le 1er janvier 2019 et 20 % (biens à usage professionnel) dans la limite de 10 % de la valeur vénale ou estimée du bien. Un arrêté pris par les ministres en charge des finances et de la prévention des risques naturels fixe une liste des types de travaux de réduction de la vulnérabilité aux inondations éligibles au fonds. 3- 2- Pour les collectivités territoriales ou leurs groupements
 
@@ -128,7 +121,6 @@ Le taux de financement maximum est de 80 % (biens d’habitation ou mixte) depui
 - Les études et travaux de mesures parasismiques dans les zones les plus exposées au risque sismique : Ce financement contribue au renforcement sismique des bâtiments accueillant du public aux Antilles dans le cadre du Plan Séisme Antilles (PSA). Il concerne les SDIS, et les logements sociaux (HLM). La subvention est de 35 % maximum pour les logements sociaux et de 50 % maximum pour les SDIS dans le cas d’un PPRN approuvé. Les deux mesures ont un plafond commun de 13 M€ par an jusqu’au 31 décembre 2023.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 #### 3- 4- Pour l’État
 
@@ -143,7 +135,6 @@ Le taux de financement maximum est de 80 % (biens d’habitation ou mixte) depui
 #### ***
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 13 -->
 
 # II La politique de prévention des risques naturels et hydrauliques
 
@@ -165,7 +156,6 @@ Le taux de financement maximum est de 80 % (biens d’habitation ou mixte) depui
 - 15 M€ pour les mouvements de terrain.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 #### Les démarches globales de prévention des risques hydrauliques
 
@@ -174,14 +164,12 @@ La directive 2007/60/EC du 23 octobre 2007 relative à l’évaluation et à la 
 -En métropole : Un cadre d’actions pour la prévention du risque sismique (CAPRIS), ayant pour objet d’orienter et de coordonner les politiques de prévention de ce risque sur le territoire national est en cours de mise en œuvre et a été réaffirmé par l’instruction au Gouvernement du 6 février 2019. Il concerne les régions les plus exposées au risque sismique hors Antilles (zones de sismicité 2 à 4) et il est axé sur la réduction de la vulnérabilité des constructions, et en premier lieu sur l’amélioration de la qualité de la construction par une bonne application de la réglementation parasismique. La déclinaison régionale de ce cadre se poursuit à l’échelle du massif pyrénéen et sur la région Pays-de-Loire. La déclinaison est effective en Nouvelle-Aquitaine, PACA et Hauts-de-France.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 15 -->
 
 Par ailleurs, une réglementation sismique, fixe les règles de construction parasismiques applicables aux bâtiments de la classe dite « à risque normal », depuis le 1er mai 2011. Elle a été complétée par l’arrêté du 24 janvier 2011 fixant les règles parasismiques applicables à certaines installations classées et l’arrêté du 26 octobre 2011 relatif à la classification et aux règles de construction parasismique applicables aux ponts de la classe dite « à risque normal ». Également, des règles parasismiques pour les canalisations de transport de gaz naturel ou assimilé, d’hydrocarbures et de produits chimiques « à risque spécial » ont été définies dans l’arrêté du 5 mars 2014 portant règlement de la sécurité des canalisations de transport.
 
 -Aux Antilles : Dans ces régions du territoire français où le risque sismique est le plus fort, le gouvernement a mis en place, en janvier 2007, un plan de prévention spécifique : le plan séisme Antilles. Une première phase s’est déroulée de 2007 à 2015 avec l’objectif premier de réduire le nombre de victimes lors d’un séisme, par la réduction de la vulnérabilité du bâti. Des programmes de renforcement parasismique ou de reconstruction ont été déployés sur quatre ensembles de bâtiments publics prioritaires : les bâtiments de gestion de crise, les établissements d’enseignement, les établissements de santé et les logements sociaux. Le programme d’aide aux collectivités territoriales, pour la partie financée par le fonds de prévention des risques naturels majeurs, porte essentiellement sur les établissements scolaires (écoles, collèges, lycées). D’autres maîtres d’ouvrage bénéficient également de financement par le fonds : les bailleurs sociaux pour le confortement des logements sociaux et les Services Départementaux d’Incendie et de Secours (SDIS) pour la reconstruction des centres de secours et d’incendie vulnérables. Le bilan cumulé de la première phase du plan (2007-2013) et de la phase transitoire (2014-2015) a montré la réalisation d’opérations notables, telles que le renforcement ou la reconstruction de 2 états-majors et 6 centres d’incendie et de secours, la remise à niveau de bâtiments de l’État, dont de gestion de crise, sur 18 sites, 9 centres hospitaliers, 44 établissements scolaires, 6 500 logements sociaux, pour un montant total investi de plus de 2,4 Md€, mais également la nécessité d’augmenter le rythme d’ouverture des chantiers. La deuxième phase du plan, pour la période 2016-2020, a été lancée en juillet 2016 après concertation étroite avec les collectivités territoriales. Elle repose sur des objectifs définis et rapportés dans un document-cadre , avec quatre axes d’actions principaux : réduire la vulnérabilité du bâti, cœur de cible du plan séisme Antilles ; accompagner les acteurs de l’aménagement et de la construction ; sensibiliser aux risques sismiques et de tsunamis et préparer à la gestion de crise ; améliorer la connaissance de l’aléa, de la vulnérabilité et du risque. L’État a prévu de mobiliser, pour la période 2016-2020 (phase 2 du PSA), un montant total de 450 M€ (dont 290 M€ sur le fonds), soit une augmentation de 30 % par rapport à la première phase du plan, pour soutenir notamment les travaux de confortement parasismique ou de reconstruction des collectivités, des bailleurs sociaux, des SDIS, ainsi que pour réduire la vulnérabilité de ses propres bâtiments. Le bilan cumulé à fin 2018 de la phase 2 du PSA met en évidence une mobilisation des crédits du fonds à hauteur de 51,9 M€ pour majoritairement des établissements scolaires et quelques opérations sur les HLM en Guadeloupe et Martinique.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 Lors de la présentation du livre bleu outre-mer, le président de la République a annoncé une amplification des réalisations du plan séismes Antilles pour réduire au plus vite la vulnérabilité des Antilles aux conséquences d’un séisme. Au-delà des adaptations facilitatrices votées par le Parlement dans la loi de finances initiale pour 2019, le premier ministre a nommé le 25 avril 2019 un délégué interministériel aux risques majeurs outre-mer dont une des missions est le pilotage et la dynamisation du plan séismes Antilles.
 
@@ -198,7 +186,6 @@ L’État met en œuvre la politique de prévention des risques naturels et hydr
 Programme 181 : La gestion du programme a été assurée par 1 BOP d’administration centrale et 18 BOP déconcentrés (dont 3 BOP de bassin) en 2018, en cohérence avec les contrats d’objectifs qui établissent les engagements entre l’État et ses principaux opérateurs. Le programme est régi par une charte de gestion qui, pour la prévention des inondations, précise les articulations entre le responsable de programme, les responsables de BOP régionaux et les préfets de bassin. Fonds de prévention des risques naturels majeurs : La nouvelle note technique et le guide associé du 11 février 2019 (Intérieur, Économie, Écologie) à l’attention des services, précise les procédures de gestion et les critères d’éligibilité du fonds. Chaque année une note de gestion est envoyée aux préfets, rappelant le calendrier, les principes et les mesures éligibles au financement par le fonds.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 17 -->
 
 # III Évaluation de la performance de la politique de la prévention des risques naturels et hydrauliques A – Actions du programme de prévention
 
@@ -212,7 +199,6 @@ Les actions misent en œuvre s’articulent selon cinq champs principaux d’int
 - Le contrôle des barrages et ouvrages hydrauliques : il comprend la surveillance du parc des ouvrages hydrauliques, l’inspection de leur niveau de sécurité et l’application des autres actions de renforcement du contrôle de la sécurité des barrages et ouvrages hydrauliques prévues par la loi sur l’eau de décembre 2006, le décret n° 2015-526 du 12 mai 2015 relatif aux règles applicables aux ouvrages construits ou aménagés en vue de prévenir les inondations et aux règles de sûreté des ouvrages hydrauliques et la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles créant la compétence "gestion
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 ## des milieux aquatiques et prévention des inondations". Ces actions sont supportées par le programme 181 « prévention des risques ». B – Objectifs et indicateurs de performance (LOLF)
 
@@ -238,7 +224,6 @@ L’instruction du gouvernement du 6 février 2019 relative aux thèmes priorita
 Au 31 décembre 2018, 11 893 communes étaient dotées d’un PPRN approuvé et 1619 communes supplémentaires sont dotées d’un PPRN prescrit mais non approuvé. Le graphique qui suit synthétise, au plan quantitatif, le rythme de réalisation des PPRN prescrits ou approuvés par commune depuis 1959.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 19 -->
 
 (Source GASPAR au 1er juillet 2019)
 
@@ -256,7 +241,6 @@ Un léger ralentissement, tant en prescription qu’en approbation, est à souli
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 #### PLAN DE PREVENTION DES RISQUES au 31 décembre 2018
 
@@ -265,7 +249,6 @@ Un léger ralentissement, tant en prescription qu’en approbation, est à souli
 L’indicateur « pourcentage de population habitant en zone inondable protégée par un projet de prévention du risque inondation accompagné par l’état » est supprimé depuis le 1er janvier 2018. L’utilité et la fiabilité de cet indicateur n’ont pu être démontrées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 21 -->
 
 IV Justification au premier euro A – Situation de Trésorerie Au 31 décembre 2018, le solde du fonds de prévention des risques naturels majeurs s’élevait à 229 534 021,16 euros. Le tableau ci-après présente la situation de trésorerie du fonds depuis mars 1995, date de sa création, au 31 décembre 2018.
 
@@ -305,7 +288,6 @@ IV Justification au premier euro A – Situation de Trésorerie Au 31 décembre 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 ## B – État des recettes perçues en 2018 En 2018, le montant total des ressources perçues par le fonds de prévention des risques naturels majeurs (FPRNM) s’est élevé à 161,29 M€ (1).
 
@@ -334,7 +316,6 @@ Ce montant comprend :
 (1)  Le montant total des recettes est diminué des frais d’assiette (5,58 M€). (2) Ce chiffre est calculé sur la période décembre 2017 à décembre 2018 déduction faite des frais d’assiette (5,58 M€) imputées directement sur le produit du prélèvement. (3) Ces reversements correspondent aux reliquats d’opérations achevées pour des délégations antérieures à 2018, et dont le montant s’ajoute ainsi aux recettes annuelles pour constituer les ressources mobilisables en 2018.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 23 -->
 
 #### Bilan sur les restitutions de crédits effectuées en 2018
 
@@ -351,7 +332,6 @@ C – État des dépenses effectuées en 2018 En 2018, le montant des dépenses 
 -de la réalisation des travaux labellisés dans le cadre des PAPI et notamment sur le bassin Rhône-Méditerranée ; - des démarches d’indemnisation de biens d’habitation impactés par les inondations de l’automne 2015 sur l’arc méditerranéen (Alpes-Maritimes et Corse) et par des mouvements de terrain en PACA et Normandie ; - des travaux de confortement sur les digues domaniales, en lien avec la prise de la compétence GEMAPI par les collectivités territoriales ; - la montée en puissance des travaux de confortement parasismique des établissements scolaires aux Antilles dans le cadre de la deuxième phase du PSA (augmentation de près de 20% des dépenses par rapport à 2017).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 Le détail de ces dépenses est présenté dans les tableaux qui suivent.
 
@@ -383,7 +363,6 @@ Le détail de ces dépenses est présenté dans les tableaux qui suivent.
 Les dépenses présentées dans ce tableau de synthèse par type de mesures sont détaillées dans les pages suivantes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 25 -->
 
 ## Diagramme n°1
 
@@ -392,7 +371,6 @@ Les dépenses présentées dans ce tableau de synthèse par type de mesures sont
 ## Au 31 décembre 2018 en millions d’euros
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 ## Tableau n°4
 
@@ -417,7 +395,6 @@ Les dépenses présentées dans ce tableau de synthèse par type de mesures sont
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 27 -->
 
 ## Diagramme n° 2
 
@@ -426,7 +403,6 @@ Les dépenses présentées dans ce tableau de synthèse par type de mesures sont
 ## Au 31 décembre 2018 en millions d’euros
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 <!-- tableau id=p028-t142 pages=28 -->
 - **Titre** : D – Mesures d’acquisition de biens
@@ -452,7 +428,6 @@ En 2018, 1,7 M€ de crédits du fonds ont été mobilisés pour des opérations
 Le fonds peut financer deux types d’acquisitions amiables : d’une part, l’acquisition amiable des biens exposés à un risque menaçant gravement la vie humaine, qui constitue, lorsqu’elle est possible, une alternative privilégiée à l’expropriation et d’autre part, l’acquisition amiable de biens sinistrés à plus de 50 % de la valeur vénale avant dommage et en complément des indemnités touchées par les assurances. Pour les biens sinistrés à plus de 50 %, 0,5 M€ ont été alloués par le fonds en 2018 pour 3 biens d’habitations et frais annexes correspondants. Pour les biens exposés à un risque menaçant gravement la vie humaine, 19,1 M€ ont été délégués en 2018 sur le fonds. Les principales opérations ont été réalisées dans les Alpes-Maritimes (7,4 M€ pour 12 biens exposés à un risque de crue rapide et 1,7 M€ pour 5 biens exposés à un risque mouvement de terrain), la Corse (3,1 M€ pour 12 biens exposés à un risque de crue rapide), la Seine-Maritime (2 M€ pour 10 biens exposés à un risque de mouvement de terrain) et la Haute-Savoie (1,3 M€ pour 1 biens exposé à un risque de glissement de terrain). D’autres opérations plus ponctuelle sont intervenues dans d’autres départements pour des montants inférieurs à 0,7 M€ pour l’indemnisation de biens ou frais annexes (démolition, mise en sécurité).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 29 -->
 
 Les opérations d’acquisitions amiables de biens suite à la tempête Xynthia ont pris fin en 2012 dans les zones de solidarité en Vendée et Charente-Maritime. Aucune délégation de crédits n’a été faite sur le fonds depuis 2013 sur cette zone spécifique (hors indemnisation dans le cadre de décision de justice et hors frais de démolition). Les opérations restantes sont traitées dans le cadre de procédure d’expropriation.
 
@@ -478,7 +453,6 @@ Le fonds finance les dépenses liées aux évacuations temporaires et au relogem
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 #### Traitement des cavités souterraines
 
@@ -495,7 +469,6 @@ Ces dépenses sont prévues par l’article 128 de la loi de finances initiale p
 -Le financement des études, travaux et équipements de prévention du risque inondation Les financements sont mis en œuvre principalement à travers les programmes d’action de prévention des inondations (PAPI), les opérations de confortement des ouvrages hydrauliques du plan de submersions rapides (PSR) et des plans grands fleuves (PGF).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 31 -->
 
 Une enveloppe de 68,6 M€ a été délégué en 2018 pour cet ensemble d’actions dont 62,4 M€ au titre des PAPI et Plans Grands Fleuves et 6,2 M€ au titre des PSR.
 
@@ -526,7 +499,6 @@ Les financements mobilisés en 2018 pour les mouvements de terrain, chutes de bl
 - la réalisation de merlons pare-blocs dans le département de l’Ain (0,4 M€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 #### Études et travaux de mise en conformité des digues domaniales
 
@@ -561,7 +533,6 @@ Ce financement est prévu par l’article 6 de la loi n° 2011-725 du 23 juin 20
 - les occupants n’ont pas fait l’objet d’une ordonnance d’expulsion.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 33 -->
 
 <!-- tableau id=p033-t210 pages=33 -->
 - **Titre** : Le montant de l’aide est calculé selon un barème défini par arrêté et limité à 40 000 € par bien. En 2018, 0,3 M€ ont été délégués pour la Guyane et Mayotte. F – Dépenses afférentes à l’élaboration des PPRN et à l’information préventive
@@ -585,7 +556,6 @@ En application de l’article 136-1 de la loi de finances pour 2006 du 30 décem
 En application de l’article 136-I de la loi de finances pour 2006 du 30 décembre 2005, le fonds peut également contribuer au financement des dépenses afférentes aux actions d’information préventive sur les risques majeurs qui contribuent à développer la conscience du risque, ainsi que le partage de cette information parmi la population et les décideurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 Les financements accordés permettent aux services déconcentrés de l’État de mettre en œuvre l’information des acquéreurs et des locataires et l’information préventive à la charge de l’État, souvent en cohérence avec la mise en œuvre des PPRN : dossiers départementaux des risques majeurs, transmission d’informations aux maires, actions d’information et de sensibilisation sur les risques majeurs, mise en ligne de la connaissance. En 2018, 0,8 M€ ont été mobilisés pour les actions d’information préventive. Les principales opérations ont été réalisées à la Réunion avec un programme de sensibilisation des populations sur le risque d’inondation à montée rapide (0,11 M€), des actions de sensibilisation, formation et communication sur le risque sismique dans les Alpes-Maritimes (0,07 M€),  la sensibilisation des scolaires de l’arc méditerranéen au risque de crues rapides (0,04 M€) et la révision des cartographie des feux de forêt pour l’actualisation des DICRIM et DDRM dans le Gard (0,04 M€) et l’Hérault (0,04 M€). Les autres financements concernent des opérations inférieures à 0,03 M€ réparties sur l’ensemble du territoire. G – Dépenses afférentes à la cartographie pour la mise en œuvre de la directive
 
@@ -600,7 +570,6 @@ Les financements accordés permettent aux services déconcentrés de l’État d
 Cette mesure, effective depuis le 1er janvier 2013, contribue à financer la réalisation de la cartographie nécessaire à l’application de la directive européenne « inondations ». 0,9 M€ ont été délégués en 2018 principalement dans les régions Nouvelle-Aquitaine (0,38 M€), Occitanie (0,18 M€) et Réunion (0,1 M€). Ces crédits ont contribué à l’acquisition de données LIDAR pour la modélisation hydraulique et mise à jour des cartes sur des secteurs présentant des particularités. La plupart des cartographies ont été achevées en 2013 afin de respecter les délais imposés. Elles nécessitent néanmoins des actualisations régulières.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 35 -->
 
 # V Programmation 2019-2020 Contexte général
 
@@ -609,7 +578,6 @@ Pour la mise en œuvre de la politique de prévention des risques naturels, le c
 -le renforcement de l’information préventive via les missions réglementaires dévolues à l’État (mise à jour des DDRM, transmission des informations aux maires (TIM) et mise à disposition des informations pour la réalisation de l’IAL), l’accès à l’information sur les risques naturels et le développement des actions de culture du risque ; - le développement de la prise en compte du risque dans l’aménagement comprenant l’approbation des plans de prévention des risques naturels en cours dans une démarche de priorisation à l’échelle régionale et l’émergence de mesures de réduction de la vulnérabilité des biens existants dans le cadre des PAPI ou autres démarches globales de prévention ; - l’adaptation de la prévention des risques naturels terrestres aux spécificités des territoires avec l’identification des sites les plus dangereux et l’accompagnement des collectivités ; - la structuration et l’orientation de la mise en œuvre de la prévention des inondations et des submersions marines avec la réalisation et mise à jour des PGRI et l’émergence de stratégies de prévention des inondations sur les territoires élaborées par les collectivités ; - la hiérarchisation des priorités de la police des ouvrages hydrauliques dans le contexte de la GEMAPI; - la préparation et la gestion de la crise « inondation » avec la consolidation de la mission « référent départemental inondation », l’homogénéisation de la production des données hydrométriques et de la prévision des crues pour les cours d’eau surveillés par l’État et la mise en œuvre des nouveaux outils en cours de développement ou déploiement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 ## Programmation 2019-2020
 
@@ -618,7 +586,6 @@ Les besoins en financements du fonds formulés par les services déconcentrés s
 Le détail de ces prévisions de dépenses est présenté dans les tableaux qui suivent.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 37 -->
 
 ## Tableau n°6
 
@@ -659,7 +626,6 @@ Le détail de ces prévisions de dépenses est présenté dans les tableaux qui 
 par an depuis le 1er janvier 2018, soit 131,5 M€ déduction faite des frais d’assiette et auquel et ajouté des prévisions de restitution de crédits évaluées à 10 M€ en 2019 et 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 <!-- tableau id=p038-t142 pages=38 -->
 - **Titre** : A – Mesures d’acquisition de biens
@@ -683,7 +649,6 @@ Compte tenu de la sensibilité des demandes correspondant à des situations de m
 Les opérations moins avancées en procédure, mais pour lesquelles un risque important pour les personnes et les biens est identifié, sont estimées à un total de 5 M€ sur la période 2019/2020. Les besoins relatifs à d’éventuels procédures d’expropriations suite aux inondations de l’Aude ne sont pas quantifiables à ce stade. Pour 2019, les principales expropriations prévues concernent des biens dans les départements du Gard suite aux inondations intervenus depuis 2002, de la Gironde, de la Haute-Garonne et de Haute-Savoie pour des biens exposés à un risque de mouvement de terrain. Concernant la poursuite par voie d’expropriation des biens identifiés à la suite de la tempête Xynthia dans les zones soumises à enquête d’utilité publique (Vendée et Charente-Maritime) il n’a pas été identifié de besoins au moment de la programmation. Néanmoins, des crédits pourraient être nécessaires pour des compléments pour la déconstruction des biens et la mise en sécurité des parcelles.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 39 -->
 
 ## Tableau n°7
 
@@ -721,7 +686,6 @@ Les opérations moins avancées en procédure, mais pour lesquelles un risque im
 (1) arrêté DUP publié et attente des estimations du préfet (2) projet d’arrêté DUP en cours de contreseing ou de publication
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 #### Acquisitions amiables
 
@@ -751,7 +715,6 @@ Sur la base des délégations annuelles antérieures et en prenant en compte les
 Un détail plus complet des dépenses par mesures présentées dans ce tableau est effectué dans les pages suivantes de ce rapport.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 41 -->
 
 #### Traitement des cavités souterraines
 
@@ -770,7 +733,6 @@ Cette mesure a été instituée par la loi de finances pour 2018. Elle ouvre le 
 Cette mesure ouverte par le législateur en 2010 bénéficie aux ouvrages dont l’État est propriétaire, et qui assurent une fonction de protection pour les personnes exposées à des risques d’inondation. Ce dispositif temporaire destiné au renforcement des ouvrages, a été renouvelé à plusieurs reprises depuis 2017.  Un plafond de 75 M€ sur la période 2019-2023 a été introduit par la loi de finances pour 2019. Les crédits prévus en 2019 et 2020 pour un montant annuel compris entre 20 et 25 M€ permettront de financer les opérations sur les digues de la Loire dans le cadre du Plan Loire Grandeur Nature (PLGN), de poursuivre les travaux de confortement des sur digues de Toulouse, de Sangatte (Pas-de-Calais) et du bassin du Rhône notamment en Savoie.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 #### Études et travaux de prévention du risque sismique sur les SDIS et HLM aux Antilles
 
@@ -789,7 +751,6 @@ Cette mesure en vigueur depuis 2012 a été renouvelée pour 1 an à compter du 
 Sur la mesure études, travaux et équipements des collectivités territoriales, la priorité est donnée aux opérations s’inscrivant dans une démarche globale de prévention des risques, et ayant fait l’objet d’une analyse coûts-avantages qui en démontre la pertinence. Dans le cadre des inondations, les opérations financées par le fonds doivent s’inscrire dans une démarche PAPI, PSR ou PGF. Les programmes labellisés dans le cadre de l’appel à projets PAPI 2 effectif depuis 2011/2012 s’étendent sur une durée moyenne d’environ 6 à 7 ans hors retards dans la réalisation des travaux.  Les dépenses les plus importantes, qui correspondent aux travaux structurels, interviennent à la fin du programme. Ainsi, les dépenses prévues en 2019 et 2020 intègrent le financement de la fin des opérations labellisées dans le cadre des PAPI 2.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 43 -->
 
 Aussi, depuis le 1er janvier 2018, les nouveaux PAPI s’inscrivent dans la démarche PAPI 3 prévoyant de nouvelles dispositions applicables à ces programmes. Les besoins 2019 et 2020 sont de l’ordre de 70 M€ par an pour les PAPI, et les plans grands fleuves. Ces besoins importants sont justifiés par le passage en phase opérationnelle d'un certain nombre de PAPI d'envergure tels que les PAPI des cadereaux de Nîmes, Isère Amont, Giers ou encore Argens. Pour les opérations relatives aux risques naturels terrestres (mouvements de terrain, chutes de blocs, avalanches), les besoins sont estimés à 5 M€ sur la base de la moyenne des consommations constatées ces dernières années. Une enveloppe complémentaire de 5 à 9 M€ par an est prévue pour répondre aux autres situations (multirisque, opérations ponctuelles hors démarche globale…) Pour les études et travaux de prévention du risque sismique sur les bâtiments scolaires s’inscrivant dans le cadre du Plan Séisme Antilles, une enveloppe prévisionnelle de 17 M€ par an est programmée en 2019 et 2020. Les crédits prévus contribueront à poursuivre les travaux de confortement des écoles primaires, des collèges et lycées en Guadeloupe et Martinique sur la période 2016/2020 du Plan Séismes Antilles. C – Dépenses afférentes à l'élaboration des PPRN, à l'information préventive et la
 
@@ -815,7 +776,6 @@ Le montant prévisionnel des besoins de financement pour les PPRN, l’informati
 - la révision de certains PPRN, avec la prise en compte de préoccupations nouvelles pour mieux maîtriser l’urbanisation dans les zones exposées et de réduire la vulnérabilité des habitations et activités existantes.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
 Une enveloppe de 2 M€ pour l’information préventive comprenant :
 
@@ -824,12 +784,10 @@ Une enveloppe de 2 M€ pour l’information préventive comprenant :
 - les besoins liés à l’instruction du Gouvernement du 6 février 2019 relative au développement de la culture du risque. Une enveloppe de 1 M€ pour l’élaboration et la mise à jour des cartes des surfaces inondables et des cartes des risque d’inondation dans le cadre du deuxième cycle de la directive inondation.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 45 -->
 
 # VI Annexes Annexe A – Cartes sur l’état d’avancement des PPR par risque au 31/12/2018
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 47 -->
 
 ## Annexe B– Table des abréviations
 

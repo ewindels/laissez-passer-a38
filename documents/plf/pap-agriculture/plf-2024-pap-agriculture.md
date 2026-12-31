@@ -186,7 +186,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Agriculture, alimentation, forêt et affaires rurales
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Agriculture, alimentation, forêt et affaires rurales Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -209,7 +208,6 @@ Enfin, l’intervention budgétaire de l’État s’exerce aussi au travers des
 Le programme 149 contribue à la « Compétitivité et à la durabilité de l’agriculture, de l’agroalimentaire et de la forêt ». Il accompagne la structuration et soutient les filières agricoles et forestières pour contribuer à la souveraineté alimentaire française, tout en sécurisant la chaîne alimentaire et son approvisionnement. Il soutient l’économie à travers le développement de l’emploi et de l’activité économique dans les territoires. Les politiques portées améliorent la réponse de ces acteurs aux attentes du consommateur et du citoyen et favorisent l’évolution des modes de production et de l’offre de produits.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Agriculture, alimentation, forêt et affaires rurales Mission 11 -->
 
 Par ailleurs, les urgences climatiques, énergétiques et environnementales imposent une accélération sans précédent des efforts collectifs pour baisser de plus de la moitié les émissions de gaz à effet de serre françaises, réduire les pressions sur la biodiversité et mieux gérer les ressources naturelles essentielles. C’est la raison pour laquelle la planification écologique prévoit sur ce programme des financements à hauteur de 1,04 Md€ en AE en faveur des filières agricoles et forestières pour permettre l’adaptation au changement climatique et atténuer ses effets notamment par la décarbonation et de nouvelles pratiques.
 
@@ -228,7 +226,6 @@ Le MASA est seul en charge de la sécurité sanitaire, via une police sanitaire 
 La réforme emporte également un objectif de renforcement des contrôles, via notamment la mise en œuvre, dès le début de l’année 2024, d’une délégation de certaines inspections en matière de sécurité sanitaire des aliments dans les établissements de remise directe, les contrôles de l’effectivité des retraits et rappels suite à alerte sanitaire et certains prélèvements dans le cadre des plans de surveillance et plans de contrôle. La délégation doit ainsi permettre de renforcer les contrôles dans les établissements de transformation où une augmentation de 10 % des contrôles est prévue à partir de 2024. Elle doit aussi permettre d’accroître la fréquence de contrôle des établissements de remise directe de +80 % (commerces de bouche, détaillants, grandes et moyennes surfaces, restaurants commerciaux, etc.) se traduisant par la réalisation d’environ 100 000 contrôles annuels.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Agriculture, alimentation, forêt et affaires rurales Mission Présentation stratégique de la mission PLF 2024 -->
 
 S’agissant de l’allocation des moyens nécessaires à la mise en œuvre effective de cette réforme, le MASA bénéficie d’un renfort de ses effectifs de 40 ETP en 2024 (après 150 au titre de la LFI 2023) et d’une dotation budgétaire de 38 M€ pour le financement des missions déléguées.
 
@@ -262,7 +259,6 @@ A l’appui de ces différents objectifs, le MASA bénéficie d’un renforcemen
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Agriculture, alimentation, forêt et affaires rurales Mission 13 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -303,7 +299,6 @@ A l’appui de ces différents objectifs, le MASA bénéficie d’un renforcemen
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Agriculture, alimentation, forêt et affaires rurales Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -379,10 +374,8 @@ A l’appui de ces différents objectifs, le MASA bénéficie d’un renforcemen
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Agriculture, alimentation, forêt et affaires rurales Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Agriculture, alimentation, forêt et affaires rurales Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -477,10 +470,8 @@ A l’appui de ces différents objectifs, le MASA bénéficie d’un renforcemen
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Agriculture, alimentation, forêt et affaires rurales Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Agriculture, alimentation, forêt et affaires rurales Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -514,7 +505,6 @@ A l’appui de ces différents objectifs, le MASA bénéficie d’un renforcemen
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Agriculture, alimentation, forêt et affaires rurales Mission 19 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -538,7 +528,6 @@ A l’appui de ces différents objectifs, le MASA bénéficie d’un renforcemen
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -569,7 +558,6 @@ L’année 2024 est également la deuxième année de la réforme de l’assuran
 Il est prévu une enveloppe de 275,5 M€ de crédits budgétaires pour 2024 qui seront affectés au Fonds National de Gestion des Risques en Agriculture (FNGRA), en complément de la taxe additionnelle (120 M€) ainsi que de l’enveloppe de FEADER dévolue aux subventions à l’assurance récolte (184,5 M€ en moyenne par an pour la programmation 2023 à 2027).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation stratégique Programme n° 149 23 -->
 
 Pour le secteur forêt-bois, les actions financées par le programme 149 s’inscrivent dans le programme national de la forêt et du bois (PNFB) qui vise à assurer un développement équilibré, dynamique et durable de la filière tout en prenant en compte les risques accrus (notamment incendies de forêt).
 
@@ -602,7 +590,6 @@ Le programme 149 ainsi que le plan d’investissement France 2030 porteront les 
 ##### INDICATEUR 3.1 : Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -631,7 +618,6 @@ Concernant la politique forestière, l’État souhaite valoriser au mieux la re
 De plus, la promotion d’une politique de la qualité et de l’identification des produits agricoles constitue un levier majeur de développement de la valeur ajoutée de la production agricole nationale. Engagée depuis de nombreuses années, cette politique repose sur la valorisation des produits agricoles, forestiers ou alimentaires.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 25 -->
 
 Le renforcement de cette politique, dans l’ensemble de ses composantes, constitue une préoccupation constante pour le ministère. Deux axes de progrès ont été particulièrement privilégiés au cours des années précédentes :
 
@@ -690,7 +676,6 @@ Le résultat de la branche agricole (ou EBE) est égale à la valeur ajoutée - 
 Source des données : Agreste : commission cours des comptes de l’agriculture (le compte prévisionnel de l’agriculture de l’année N et N-1). INSEE : estimation de l’emploi localisé et traitement SSP. Les subventions d’exploitation sont en millions d’euros. Les montants sont enregistrés selon la règle des droits et obligations (montants dus) ce qui peut occasionner des différences avec les concours publics (montants versés). Service de la Statistique et de la Prospective (SSP) du ministère de l’agriculture et de la souveraineté alimentaire (MASA)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -725,7 +710,6 @@ Compte tenu du calendrier de disponibilité des données statistiques, la valeur
 Source des données : les données du numérateur sont élaborées par l’Agence bio sur la base des notifications de surfaces transmises par les agriculteurs en application de la réglementation communautaire. Les données du dénominateur sont issues des statistiques produites par le service de statistique et de la prospective (SSP) du ministère de l’agriculture et de la souveraineté alimentaire (MASA) .
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 27 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -742,7 +726,6 @@ Pour faire face au ralentissement de la croissance bio, l’Agence bio a lancé 
 Ces actions bénéficient de nombreux outils financiers tels que les aides de la PAC 2023-2027 (écorégime et aide à la conversion à l’agriculture biologique), le crédit d’impôt bio porté à 4500 € jusqu’en 2025, le fonds de structuration des filières biologiques (Fonds Avenir bio), géré par l’Agence bio, porté à 18 M€/an en PLF 2024 et les aides à l’animation biologique (DRAAF/DAAF) mises en œuvre dans les territoires par les organismes de développement agricole. D’autres fonds contribuent également au développement du secteur biologique, tels que les fonds nationaux CASDAR, Écophyto ou encore les fonds européens de promotion des produits agricoles.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2024 -->
 
 De manière générale, les moyens financiers mis en soutien de ce programme d’action sont à la fois directs et indirects. Les leviers financiers directs sont les aides à la conversion du 2e pilier de la PAC, le Fonds Avenir bio, le crédit d’impôt, les aides à l’animation biologique délégués aux DRAAF/DAAF. Il existe également de multiples autres leviers financiers qui contribuent à la bonne réalisation du Programme Ambition bio : le Plan Écophyto, le Programme national de développement agricole et rural (PNDAR), le programme « Enseigner à produire autrement 2 ».
 
@@ -777,7 +760,6 @@ Jusqu’au début de l’année 2020, dans un contexte de croissance des échang
 Les valeurs cibles des indicateurs avaient dès lors été revues pour tenir compte d’un objectif de retour aux positions antérieures à la crise pandémique. L’agression de l’Ukraine par la Fédération de Russie début 2022 a de nouveau profondément bouleversé le commerce international agricole et agroalimentaire, dans un contexte de reprise post-pandémie.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 29 -->
 
 Jusqu’en 2020, la France a régulièrement perdu des parts de marché à l’international dans un contexte de croissance des échanges mondiaux. La crise de la COVID-19 a nettement accentué ce repli. La part de marché de la France dans le monde pour l’ensemble des activités de l’agriculture et de la forêt, est passée de 4,33 % en 2020 à 4,18 % en 2021 soit un recul de 0,15 points après un précédent repli de 1,4 en 2019. Certains secteurs ont été beaucoup plus touchés que d’autres, notamment les vins et spiritueux qui sont des produits à forte valeur ajoutée et qui contribuent traditionnellement très fortement à l’excédent de la balance agroalimentaire de la France.
 
@@ -798,7 +780,6 @@ Cette prévision relativement prudente est liée à la forte incertitude sur l�
 Le ministère a décliné un volet agroalimentaire au plan de relance export. Ce plan a pour objectif d’apporter une réponse conjoncturelle de soutien à la sortie de crise de la Covid-19 ainsi qu’un ensemble de solutions structurelles aux préoccupations du secteur qui ont émergé ou ont été accentuées suite à la crise.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2024 -->
 
 Ce plan s’articule autour de 3 axes stratégiques :
 
@@ -842,7 +823,6 @@ Les politiques forestières ont aujourd’hui pour but principal d’adapter la 
 En 2017, le programme national de la forêt et du bois (PNFB) est mis en œuvre pour favoriser la mobilisation du bois en France avec pour finalité de récolter 12 millions de m³ de bois supplémentaires à l’horizon 2026. La Stratégie Nationale Bas Carbone (SNBC2, décret N° 2020-457 d’avril 2020) prévoit un fort accroissement de la récolte (de 48 Mm
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 31 -->
 
 3 en 2015 à 65 Mm 3 en 2030 et 83 Mm 3 en 2050) et un triplement de consommation pour les produits à longue durée de vie (bois construction) de 2015 à 2050.
 
@@ -867,7 +847,6 @@ Fin 2021 les projets « Industrialisation des produits et systèmes constructif
 Par ailleurs, des actions sont conduites sur les usages du bois, notamment au travers de la nouvelle réglementation environnementale RE 2020 pour le secteur du bâtiment qui fixe des nouveaux objectifs carbones et positionne naturellement le bois comme un matériau d’avenir dans ce secteur d’activité. De plus, le fonds chaleur géré par l’Ademe qui vise à développer l’usage de la chaleur renouvelable tire et structure le marché du bois énergie. Les nouvelles réglementations interdisant les emballages plastiques viennent également repositionner les emballages papier, carton et bois dans les usages de consommation et de logistique.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2024 -->
 
 Enfin, suite aux conclusions des Assises de la forêt et du bois, l’enjeu réside dans un rapprochement entre l’amont forestier et l’industrie du bois. Ainsi l’État encourage régulièrement les acteurs économiques de l’amont à l’aval à formaliser les engagements autour d’objectifs stratégiques partagés, comme en témoigne la signature de l’accord de filière « chêne » signé le 17 février 2022, pour mieux faire face aux tensions conjoncturelles d’approvisionnement, mais aussi plus structurellement autour d’objectifs de contractualisation. Cette dynamique prend forme aussi dans les structures interprofessionnelles soutenues avec constance par le Gouvernement, que ce soit le comité stratégique de la filière bois, qui a été renouvelé en novembre 2019 ou l’interprofession France Bois Forêt dont l’extension des accords a été renouvelée en 2022.
 
@@ -904,7 +883,6 @@ Les trois indicateurs suivants permettent d’évaluer cet objectif :
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 33 -->
 
 Précisions méthodologiques
 
@@ -940,7 +918,6 @@ Depuis 2021, le dispositif est considéré comme stable. La France a proposé un
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -975,7 +952,6 @@ D’autre part le sous-indicateur pour la forêt privée permet de connaître le
 Cet indicateur a progressé de 3,475 Mha en 2021 à 3,504 Mha en 2022, soit 29 000 ha de plus, résultat qui correspond à une forte hausse des PSG obligatoires et volontaires (+34 000 ha). C’est un indicateur synthétique qui intègre plusieurs éléments soumis à des évolutions différentes : le tassement continu des CBPS et des RTG observé en 2022 a été compensé presque intégralement par un accroissement des PSG obligatoires et des PSG volontaires. L’effort constant du CNPF auprès des propriétaires forestiers porte ses fruits.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 35 -->
 
 Les prévisions actualisées des sous-indicateurs (2.2.1 : 97 % et 2.2.2 : 3,535 Mha) pour l’année 2023 et les années suivantes devraient être supérieures aux résultats de 2022. D’une façon générale, il est difficile d’actualiser une prévision en cours d’année, les données nécessaires au calcul de l’indicateur n’étant connues qu’en début d’année N+1. De plus, l’imprévisibilité de l’évolution de la surface gérée (dénominateur du taux pour l’indicateur 2.2.1) ne permet pas d’anticiper les cibles pluriannuelles d’où la définition de la cible dans une fourchette réaliste, au vu des incertitudes et de l’impossibilité d’adapter en continu les moyens de production aux trop grandes fluctuations interannuelles des flux.
 
@@ -1016,7 +992,6 @@ En effet 58,5 % des bois ont été vendus sous contrat en 2022, ce résultat de
 En 2023, l’effort s’est porté sur le bois d’œuvre de chêne et sur le bois d’œuvre résineux en réponse aux dépérissements attendus sur les massifs de l’Est de la France. Par ailleurs des ETP dédiés au développement de la contractualisation ont été accordés à l’ONF (20 en 2022 et 15 en 2023) en déduction du schéma d’emplois.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 3 – Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques
 
@@ -1061,7 +1036,6 @@ Source :
 Calculs DGPE/SDPAC sur la base des données d’instruction et de paiement de l’ASP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Objectifs et indicateurs de performance Programme n° 149 37 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1078,7 +1052,6 @@ Par ailleurs l’entrée en vigueur de la nouvelle PAC au 1er janvier 2023 a ent
 A compter des campagnes suivantes, le taux s’améliorera pour atteindre la cible de 98 % en 2027. Une fraction limitée des dossiers d’aides directes et d’ICHN est en effet payée après le 1er janvier N+1 et avant le 30 juin N+1, ce qui justifie d’une cible inférieure à 100 %. Il s’agit des dossiers qui présentent des particularités qui nécessitent un traitement plus long.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1130,7 +1103,6 @@ A compter des campagnes suivantes, le taux s’améliorera pour atteindre la cib
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation des crédits et des dépenses fiscales Programme n° 149 39 -->
 
 <!-- tableau id=p039-t179 pages=39 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -1178,7 +1150,6 @@ A compter des campagnes suivantes, le taux s’améliorera pour atteindre la cib
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p040-t227 pages=40 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1206,7 +1177,6 @@ A compter des campagnes suivantes, le taux s’améliorera pour atteindre la cib
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation des crédits et des dépenses fiscales Programme n° 149 41 -->
 
 <!-- tableau id=p041-t225 pages=41 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1240,7 +1210,6 @@ A compter des campagnes suivantes, le taux s’améliorera pour atteindre la cib
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1294,10 +1263,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation des crédits et des dépenses fiscales Programme n° 149 45 -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p046-t180 pages=46 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1315,7 +1282,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Présentation des crédits et des dépenses fiscales Programme n° 149 47 -->
 
 <!-- tableau id=p047-t180 pages=47 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1333,7 +1299,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1366,7 +1331,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 49 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1385,7 +1349,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 Le transfert de 3 264 000 € du programme 149 au programme 205 correspond au financement des 32 ETPT par le secrétariat d’État à la Mer auprès de FAM. Ce transfert est neutre pour FAM.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1421,7 +1384,6 @@ La part des dépenses pluriannuelles est en baisse au sein du programme 149 depu
 L’estimation des restes à payer au 31/12/2023 est faite via une moyenne historique constatée.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 51 -->
 
 ### Justification par action
 
@@ -1471,7 +1433,6 @@ Outre la valorisation et la promotion des produits, le volet international de la
 La mise en œuvre de ce volet est assurée par FranceAgriMer.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ##### 5. Le soutien aux marchés en crise
 
@@ -1514,7 +1475,6 @@ La France est le 6e exportateur agricole et agroalimentaire mondial. L’action
 Le MASA finance la promotion de l’image de l’agroalimentaire français sur les marchés extérieurs et l’accompagnement des équipementiers agricoles et agro-alimentaires pour la promotion de l’exportation collaborative, via ses partenaires Business France et l’Association de développement des échanges internationaux de produits et techniques agricoles (ADEPTA).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 53 -->
 
 ##### Fonds Avenir Bio : AE = 18 000 000 € CP = 18 000 000 €
 
@@ -1549,7 +1509,6 @@ Dans ces trois départements, la filière assure environ 40 000 emplois, dont 2
 - aide complémentaire à la filière pour compenser la fin des quotas sucriers (38 M€) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 - complément à l’aide complémentaire à la filière pour compenser la fin des quotas sucriers versés aux planteurs de La Réunion et des Antilles (19 M€).
 
@@ -1592,7 +1551,6 @@ Ces crédits complètent également le financement des programmes sectoriels mis
 Guyane et PTOM : une enveloppe de 2,45 M€ en AE et en CP est consacrée au financement de la poursuite des mesures du plan Guyane, notamment l’appui à l’encadrement technique et administratif. Une partie de cette enveloppe sert à financer l’appui à l’agriculture dans les pays et territoires d’Outre-Mer.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 55 -->
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS AE = 6 800 000 € CP = 6 800 000 €
 
@@ -1638,7 +1596,6 @@ Elle recouvre notamment les crédits nationaux nécessaires au financement de la
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ##### TRANSFERTS AUX ENTREPRISES AE = 284 310 502 € ET CP = 282 172 527 €
 
@@ -1688,7 +1645,6 @@ Ces ressources viennent compléter l’enveloppe annuelle de crédits FEADER pou
 Cette action connait depuis 2023 une évolution importante. En effet, la nouvelle programmation de la PAC pour la période 2023-2027 a conduit au transfert de la gestion complète des aides non-surfaciques aux conseils régionaux. En conséquence, les sous actions « Dotation aux Jeunes Agriculteurs » et « Modernisation des exploitations » ne sont plus dotées d’autorisations d’engagement à partir de 2023 (hormis pour Mayotte). Seules des enveloppes de crédits de paiements sont prévues pour payer les engagements antérieurs à 2023 passés par le ministère.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 57 -->
 
 Les crédits à destination de Mayotte (compétences non transférées) et les frais de gestion du fonds de garantie en faveur des exploitations agricoles géré par le banque européenne d’investissement (BEI) continuent à être abondés en AE et en CP.
 
@@ -1725,7 +1681,6 @@ L’aide à la réinsertion professionnelle (ARP) permet de faciliter la reconve
 Ce dispositif est payé par l’ASP, ou, en Corse, par l’ODARC.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ##### Stages à l’installation : AE = 2 500 000 € et CP = 2 500 000 €
 
@@ -1770,7 +1725,6 @@ Des enveloppes d’AE et de CP sont toutefois maintenues pour le dispositif à M
 Dans le cadre de la nouvelle programmation PAC 2023-2027, les mesures non surfaciques (exemple : DJA, PCAE, etc.) ont fait l’objet d’un transfert pour être confiées aux conseils régionaux.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 59 -->
 
 #### ACTION (17,3 %)
 
@@ -1808,7 +1762,6 @@ Le Conseil de modernisation des politiques publiques (CMPP) du 11 juin 2008 a ac
 Les crédits de l’action permettent également de financer des études qui s’inscrivent dans le projet agro-écologique pour le développement de l’agriculture et des territoires ruraux (gestion quantitative et qualitative de l’eau, préservation des sols et de la biodiversité, changement climatique, etc). Ils répondent également à la dynamique enclenchée avec l’initiative 4/1000, les engagements pris dans le cadre de la COP 21 et la stratégie nationale pour une bonne gestion des sols.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ###### La filière équine, facteur de développement des territoires
 
@@ -1852,7 +1805,6 @@ Ces crédits sont consacrés aux ouvrages domaniaux d’hydraulique agricole don
 Ces crédits financent pour l’essentiel des aides à la filière pour encourager l’amélioration génétique des équidés, des actions de formation, d’information des éleveurs et des actions de promotion s’inscrivant dans les régimes d’aides correspondants. Ils sont essentiellement mis en œuvre par les associations nationales des races équines et asines ou par les fédérations qui les regroupent.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 61 -->
 
 Ces actions sont destinées à soutenir l’amélioration, le développement et la promotion de l’élevage français d’équidés et le développement des activités équestres et d’insertion par le cheval. Ces aides permettent également l’attribution de subventions aux organisateurs de concours d’élevage pour des épreuves d’importance participant à l’amélioration des races ou d’autres manifestations équestres d’envergure. Ils accompagnent aussi quelques opérations de vulgarisation ou d’actions ciblées autour des différentes fonctions du cheval et des activités socio-économiques qui lui sont associées, y compris la veille juridique dans le domaine du cheval.
 
@@ -1885,7 +1837,6 @@ Ces mesures s’appuient sur un engagement agro-environnemental. En contrepartie
 Ces financements de l’État sont complétés, de manière importante, par les collectivités territoriales et les agences de l’eau dont l’action porte sur la reconquête de la qualité de l’eau au titre de la DCE.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 2024 sera la deuxième année de la programmation 2023-2027. Une légère baisse du niveau de contractualisation en MAEC est à anticiper comparée au PLF 2023.
 
@@ -1920,7 +1871,6 @@ Une transfert en base vient augmenter le montant de l’enveloppe de 4,8 M€, 
 Ces dispositifs sont payés par l’ASP et, pour la Corse, par l’ODARC.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 63 -->
 
 ##### TRANSFERT AUX AUTRES COLLECTIVITÉS AE = 15 906 858 € ET CP = 15 906 858 €
 
@@ -1956,7 +1906,6 @@ Toutefois, avant sa disparition prévue en 2021, un dispositif transitoire a ét
 L’action 25 finance aussi des actions relatives à la réglementation et la sécurité au travail.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p064-t157 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1995,7 +1944,6 @@ Toutefois, le dispositif transitoire mis en place temporairement pour les année
 - et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 65 -->
 
 La LFSS pour 2023 a de nouveau prolongé ce dispositif jusqu’au 31 décembre 2025, avec une re-budgétisation intégrale sur crédits budgétaires du MASA et un programme budgétaire a été créé. Il s’ensuit que la compensation est portée par 2 programmes budgétaires : le programme 381 finance prioritairement la compensation du dispositif à l’Unédic et la compensation de la CCMSA est partagée avec le programme 149.
 
@@ -2025,7 +1973,6 @@ Quatre acteurs majeurs contribuent à la mise en œuvre effective de la politiqu
 - Les forêts privées représentent la grande majorité des forêts françaises métropolitaines, avec 75 % des surfaces mais seulement 60 % de l’approvisionnement en bois de la filière. La forêt privée, qui appartient à plus de trois millions de propriétaires, est très morcelée et la filière forêt-bois doit se doter d’un nouveau modèle économique lui permettant d’améliorer sa compétitivité. Dans ce contexte, les missions du centre national de la propriété forestière (CNPF), établissement public administratif (EPA) sont primordiales. Elles consistent à développer, orienter et améliorer la gestion des forêts privées pour dynamiser la mobilisation du bois dans le respect des conditions de gestion durable et adapter les forêts au changement climatique. L’établissement fait l’objet d’un financement lui permettant d’assurer ses missions ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 - Contribuent également à faire avancer la connaissance et la recherche sur la filière forêt-bois, l’Institut national de l’information géographique et forestière (IGN) qui fournit des données permettant de mieux connaître le milieu forestier français et l’Institut Technologique Forêt, Cellulose, Bois-Construction (FCBA) devenu un établissement incontournable en matière de recherche, de développement et d’innovation en appui aux entreprises de la filière forêt bois.
 
@@ -2046,7 +1993,6 @@ Certains périmètres particulièrement concernés par ces phénomènes ont fait
 Aussi, ce fonds intervient notamment pour l’appui aux investissements immatériels structurants, notamment collectifs, rassemblant des entreprises qui ne peuvent assurer seules leur développement, l’appui à l’exploitation et à la transformation des bois, le soutien d’itinéraires sylvicoles augmentant la résilience des forêts face au changement climatique, ou encore la préservation de la santé des forêts (actions préventives vis-à-vis des risques sanitaires). Le fonds finance également des actions d’animation, études, recherche et innovation destinées à favoriser l’évolution et l’adaptation de la production forestière face au changement climatique et face aux demandes du marché.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 67 -->
 
 <!-- tableau id=p067-t157 pages=67 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2084,7 +2030,6 @@ En ce qui concerne les forêts du domaine privé de l’État, l’Office nation
 La mise en œuvre du régime forestier dans les forêts appartenant aux collectivités publiques (métropoles et collectivités territoriales) est confiée à l’ONF. Cette mission de service public garantit une gestion durable de ce patrimoine forestier et permet de répondre aux attentes de la société, comme la protection de l’environnement et l’accueil du public, tout en assurant la pérennité des forêts concernées. Le régime forestier comprend la gestion foncière, la surveillance générale, l’aménagement forestier, le règlement et le marquage des coupes ainsi que leur mise en vente.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 En sus de la mise en œuvre du régime forestier, l’ONF assure la maîtrise d’ouvrage des travaux forestiers.
 
@@ -2125,7 +2070,6 @@ Les MIG regroupent les activités confiées à l’Office par voie de convention
 - la restauration des terrains de montagne (RTM) pour prévenir les risques naturels en montagne ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 69 -->
 
 - les travaux d’investissement nécessaires pour contenir le mouvement des dunes domaniales littorales sur la côte atlantique.
 
@@ -2158,7 +2102,6 @@ L’institut technologique Forêt cellulose bois construction (FCBA) est le cent
 La filière bois est en pleine évolution pour répondre aux changements auxquels elle aura à faire face, comme la satisfaction de nouvelles demandes industrielles (chimie du végétal, biomatériaux, etc.). Cette adaptation de la filière se fera dans un contexte de changement climatique et de mondialisation des échanges avec la contrainte (pour la pérennité de la forêt) d’une grande vigilance sur le maintien de la biodiversité. Le maintien d’un appui technique à la réalisation de missions régaliennes de politique forestière et d’une capacité d’orientation et d’initiative directe, en matière de recherche et d’études, est donc essentiel.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ##### TRANSFERT AUX ENTREPRISES AE = 19 748 651 € CP = 25 768 639 €
 
@@ -2204,7 +2147,6 @@ Cette action regroupe les moyens de fonctionnement des opérateurs chargés de l
 - l’Agence française pour le développement et la promotion de l’agriculture biologique (Agence BIO) ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 71 -->
 
 - l’Établissement national des produits de l’agriculture et de la mer (FranceAgriMer), chargé de l’adaptation des filières et des marchés. Il est organisme payeur des aides européennes, aides de marchés ;
 
@@ -2246,7 +2188,6 @@ L’Agence BIO est un groupement d’intérêt public (GIP) chargé du développ
 En 2024, la dotation de l’agence bénéficie d’une augmentation de 5 M€ en provenance des crédits planification écologique.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ##### FranceAgriMer : AE = 95 437 979 € et CP = 95 437 979 €
 
@@ -2287,7 +2228,6 @@ Une enveloppe de 14,9 M€ est attribuée à l’IGN et permet l’actualisatio
 Cette dotation vise à gérer les dépenses imprévisibles du programme 149, en particulier les refus d’apurement communautaire qui seront susceptibles d’être notifiées par la Commission européenne et les aides de crise.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 73 -->
 
 #### ACTION (32,6 %)
 
@@ -2329,7 +2269,6 @@ En complément des leviers de réduction des émissions de gaz à effet de serre
 Ces crédits visent à ainsi à poursuivre la dynamique engendrée par le plan de relance en matière de plantation de haies.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2362,7 +2301,6 @@ Ces crédits financent la mise en œuvre de diagnostics carbone afin de renforce
 En complément des leviers ciblés sur certains secteurs ou enjeux particuliers de planification écologique (émissions azotées, haies..), ces crédits financent les démarches de structuration des filières amont et aval (y compris celles relevant de la filière fruits et légumes), afin de leur permettre, dans le contexte de souveraineté alimentaire, d’adapter leur modèle économique aux exigences de décarbonation des activités, de transition écologique, de développement de la production d’énergie renouvelable ou d’adaptation au changement climatique.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 75 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2389,7 +2327,6 @@ Ces crédits visent à financer le renouvellement forestier afin de permettre à
 ##### FONDS DE RENOUVELLEMENT FORESTIER : AE = 250 000 000 € CP = 100 000 000 €
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -2426,7 +2363,6 @@ Ces crédits financent essentiellement des portés par deux types d’entreprise
 -des travaux d’installations et d’entretien des plantations et régénérations naturelles ainsi que les travaux d’exploitations des bois.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 77 -->
 
 #### SOUS-ACTION
 
@@ -2439,7 +2375,6 @@ La filière forêt-bois reste très peu développée dans les territoires ultra 
 ##### FORÊT EN OUTRE-MER : AE = 15 000 000 € CP = 15 000 000 €
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2484,7 +2419,6 @@ La filière forêt-bois reste très peu développée dans les territoires ultra 
 Le programme 149 verse des subventions pour charges de service public à l’ensemble des opérateurs dont il assure la tutelle afin de financer leur fonctionnement courant. Des subventions pour charges d’investissement sont par ailleurs versées à l’ASP et à FranceAgriMer pour financer leurs investissements.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 79 -->
 
 Enfin, des crédits de transfert sont versés aux opérateurs suivants :
 
@@ -2537,7 +2471,6 @@ Les transferts du programme 149 à l’Institut Français du Cheval et de l’É
 Les transferts à l’ONF concernent principalement les missions d’intérêt général (MIG), regroupant les activités confiées à l’Office par voie de conventions spécifiques.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Justification au premier euro PLF 2024 -->
 
 - Business France
 
@@ -2581,7 +2514,6 @@ Les transferts depuis le programme 149 correspondent à des actions de promo
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 81 -->
 
 Les opérateurs du 149 se voient appliquer un schéma d’emplois de +31 ETP aboutissant à un plafond de 12 112 ETPT. Les moyens complémentaires ont principalement été orientés vers la forêt et vers l’internalisation par les opérateurs des compétences en systèmes d’information (SI) :
 
@@ -2596,7 +2528,6 @@ Les opérateurs du 149 se voient appliquer un schéma d’emplois de +31 ETP ab
 - Enfin, 1 ETP est attribué à l’Agence Bio pour lui permettre de renforcer ses capacités de gestion administrative.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -2633,7 +2564,6 @@ Les orientations de l’établissement sont fixées par un contrat d’objectifs
 - opérateur exemplaire : il s’agit de s’inscrire dans la transformation numérique, d’adapter sa gouvernance et d’assurer le renouvellement des compétences.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 83 -->
 
 ##### Perspectives 2024
 
@@ -2704,7 +2634,6 @@ L’année 2024 sera particulièrement consacrée à :
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 La subvention pour charges de service public allouée à l’ASP progresse de 9 M€ en 2024 dont 4 M€ pour compenser les mesures de revalorisation salariale prises par l’État en 2023 et 5 M€ dédiés au financement des dépenses de fonctionnement informatique. La subvention pour charges d’investissement est quant à elle revalorisée de 7 M€ pour permettre à l’Agence de sécuriser ses projets de systèmes d’information dans le cadre notamment de la mise en œuvre de la nouvelle programmation de la Politique agricole commune.
 
@@ -2725,7 +2654,6 @@ Les crédits du programme 775 ont été engagés pour la mise en œuvre :
 - des appels à projets régionaux portés par les DRAAF et directions de l’alimentation, de l’agriculture et de la forêt (DAAF) relatifs à l’animation des groupements d’intérêt économique et environnemental (GIEE) pour un montant de 5 500 000 €.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 85 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2769,7 +2697,6 @@ Il peut être consulté par les pouvoirs publics et émettre des propositions su
 Le CNPF est administré par un conseil d’administration de trente membres. Il est dirigé par un directeur général nommé par arrêté du ministre chargé des forêts, sur proposition du conseil d’administration.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 Le COP 2022-2026, signé par le Ministre chargé des forêts le 4 mars 2022, s’organise autour de 5 grands objectifs :
 
@@ -2816,7 +2743,6 @@ L’année 2024 sera aussi marquée par la massification du nombre de documents 
 La subvention pour charges de service public allouée par le programme 149 s’établit à 16,0 M€ contre 16,3 M€ en 2023. Cette augmentation s’explique par l’octroi de crédits supplémentaires pour financer la masse salariale des 5 ETP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 87 -->
 
 Les crédits de transfert du programme 206 financent la participation du CNPF à la surveillance de la santé des forêts.
 
@@ -2854,7 +2780,6 @@ Les effectifs hors plafond correspondent à des emplois d’agents contractuels 
 Issu de la fusion en 2009 des principaux offices d’intervention agricoles ou maritimes, l’établissement national des produits de l’agriculture et de la mer (FranceAgriMer) est un établissement public national à caractère administratif, placé sous la tutelle du ministère chargé de l’agriculture, régi par les articles L. 621-1 et suivants du code rural et de la pêche maritime (CRPM).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 FranceAgriMer a pour missions :
 
@@ -2924,7 +2849,6 @@ La participation de l’opérateur à la mise en œuvre du plan de relance se po
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 89 -->
 
 ##### Les financements apportés à FAM par le programme 149 sont constitués d’une subvention pour charge de service public (SCSP), d’une subvention pour charge d’investissement (SCI) et de transferts :
 
@@ -2941,7 +2865,6 @@ Les financements du programme 206 s’établissent à 9,19 M € pour 2024 ce q
 - une SCSP de 2,4 M € qui finance les dépenses de fonctionnement de la plateforme Expadon ainsi que la gestion d’un dispositif transitoire de rémunération des vétérinaires dans le cadre de la certification d’animaux vivants destinés à l’export ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 - une SCI de 2 M€ dédiée au financement des investissements relatifs au développement de la plateforme Expadon 2 ;
 
@@ -2987,7 +2910,6 @@ Dans le cadre du programme pluriannuel de recherche et de développement agricol
 Pour 2024, le nombre d’emplois sous-plafond reste stable à hauteur de 965 ETPT.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 91 -->
 
 Il est également prévu le recours à 19 emplois hors plafond dont 15 apprentis et 4 contractuels de droit public assurant des missions de coopération internationale dans le champ de l’agriculture et de l’alimentation.
 
@@ -3030,7 +2952,6 @@ L’année 2024 sera marquée par :
 En 2024, l’agence poursuivra le paiement des dossiers financés dans le cadre de la mise en œuvre du plan de relance (appel à projet plan de relance de la filière porcine biologique).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p092-t151 pages=92 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3072,7 +2993,6 @@ Le plafond de l’Agence Bio est rehaussé de 1 ETPT afin de renforcer le pilot
 Les emplois hors plafond sont composés d’1 CDD financé par le programme européen « Du Bio Chef », 2 apprentis et de stagiaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 93 -->
 
 #### OPÉRATEUR IFCE - Institut français du cheval et de l'équitation
 
@@ -3103,7 +3023,6 @@ Par ailleurs, l’IFCE devra apporter son soutien à la filière dans le cadre d
 L’IFCE ne participe pas à la mise en œuvre du plan de relance.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p094-t151 pages=94 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3157,7 +3076,6 @@ Le montant de la subvention pour charge de service public versée par le minist�
 (1) LFI et LFR le cas échéant
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 95 -->
 
 L’IFCE bénéficie d’une stabilisation de son plafond d’emplois à 603 ETPT.
 
@@ -3190,7 +3108,6 @@ Le système d’information de l’INAO qui regroupe notamment l’ensemble de s
 Une campagne de communication devrait également être lancée en 2024 pour mettre en avant les SIQO et leurs qualités.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p096-t151 pages=96 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3236,7 +3153,6 @@ L’ODEADOM est un établissement public administratif créé en 1984 qui interv
 Lieu d’échanges et de réflexion sur les filières agricoles et agroalimentaires, l’ODEADOM exerce des missions d’intervention, d’orientation économique et de paiement des aides européennes. Par ailleurs, il favorise la concertation entre les professionnels et l’administration. Il offre un lieu de discussion permettant de confronter les expériences des acteurs du monde agricole ultramarin au niveau régional et d’adapter les soutiens nationaux et européens aux contextes technique, commercial et économique des producteurs locaux.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 97 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3290,7 +3206,6 @@ Les transferts à l’ODEADOM depuis le P149 se décomposent en trois catégorie
 - les crédits dits « CIOM », destinés à financer le développement des productions agricoles endogènes et à l’organisation des filières dans les DOM, qui constituent l’une des principales mesures initiées dans le cadre du Conseil interministériel de l’Outre-mer (CIOM) de novembre 2009. Ces crédits permettent essentiellement de compléter le financement des mesures concernant les primes animales, les importations d’animaux vivants, la structuration de l’élevage et la diversification des productions végétales du programme européen POSEI ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 - les crédits d’intervention dits « hors CIOM ». Compte tenu du transfert de la compétence de gestion de ces crédits aux régions (hors Mayotte) au 1er janvier 2023 pour les cofinancements FEADER, l’établissement bénéficiera d’un transfert de crédits qui seront principalement utilisés pour les dispositifs à destination de Mayotte.
 
@@ -3334,7 +3249,6 @@ Le plafond d’emplois de l’ODEADOM est stable à 41 ETPT.
 Par ailleurs, l’établissement prévoit de recruter un apprenti hors plafond.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 99 -->
 
 #### OPÉRATEUR ONF - Office national des forêts
 
@@ -3377,7 +3291,6 @@ Le ministère a confié à l’ONF, sur la base de l’article L.221-6 du code f
 - contribuer à la relance de l’activité et soutenir la création d’emplois au sein de la filière forêt-bois.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p100-t179 pages=100 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3431,7 +3344,6 @@ Sur le programme 149 « compétitivité et durabilité de l’agriculture, de l
 - la défense des forêts contre les incendies (DFCI), essentiellement en région méditerranéenne et Alpes du sud ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Opérateurs Programme n° 149 101 -->
 
 - la restauration des terrains de montagne (RTM) pour prévenir les risques naturels en montagne (protection des personnes et des biens) ;
 
@@ -3475,7 +3387,6 @@ Au titre du programme 181 « prévention des risques », 4,9 M€ sont versé
 (1) LFI et LFR le cas échéant
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Programme n° 149 Opérateurs PLF 2024 -->
 
 Le schéma d’emplois de l’ONF, initialement -95 ETP en application du contrat État ONF 2021-2025, est annulé permettant à l’ONF de rédployer des personnels vers ses missions prioritaires en matière de défense contre les incendies, d’adaptation des forêts au changement climatique, de biodiversité, de restauration des terrains en montagne et de risques périglaciaires, de contractualisation des ventes se bois, ...
 
@@ -3492,7 +3403,6 @@ Les emplois hors plafonds devraient également être stabilisés à 500 ETPT, d
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3519,7 +3429,6 @@ de la sécurité sanitaire des aliments (SSA) le 6 mai 2022. Cette réforme, qui
 Dans le domaine de la santé publique et de l’environnement, les indicateurs de suivi des plans Écophyto et Écoantibio permettent de rendre compte de la réduction de l’utilisation des produits phytosanitaires et des antibiotiques. De même, le programme 206 rend compte des avancées du processus de sortie du glyphosate.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Présentation stratégique Programme n° 206 105 -->
 
 A ce titre, la mise en œuvre de plans Écophyto et Écoantibio renouvelés est une priorité du ministère pour l’année 2024.
 
@@ -3534,7 +3443,6 @@ Concernant le Brexit, l’entrée en vigueur en 3 phases à compter du 31 octobr
 Enfin, l’année 2024 sera également marquée par la tenue en France des Jeux Olympiques et Paralympiques pour lesquels les enjeux d’alimentation de qualité, de sécurité sanitaire des aliments, de santé animale et de bien-être des animaux seront prégnants.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation stratégique PLF 2024 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3557,7 +3465,6 @@ Enfin, l’année 2024 sera également marquée par la tenue en France des Jeux 
 ##### INDICATEUR 3.2 : Efficacité des services de contrôle sanitaire
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 107 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3576,7 +3483,6 @@ Le troisième sous-indicateur porte sur le plan Écoantibio qui est un plan de r
 Le second indicateur rendant compte de la couverture géographique des projets alimentaires territoriaux (PAT) a été supprimé. En effet, ce dernier a atteint en 2023 l’objectif final de 100 % des départements comportant au moins un PAT.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR mission
 
@@ -3619,7 +3525,6 @@ Nombre d’autorisations de mise sur le marché pour l’ensemble des usages des
 Pour le calcul des années antérieures, la base de données a été reconstituée avec les autorisations de mise sur le marché (AMM) en vigueur au 1 er janvier de l’année n+1 considérée.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 109 -->
 
 - Source des données : Les données sont issues du catalogue Éphy qui recense pour chaque autorisation de mise sur le marché le ou les usages autorisés. Cette base de données ouvertes est constituée par l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES). (extraction de la base de données Éphy actualisée mensuellement).
 
@@ -3660,7 +3565,6 @@ Malgré des avancées certaines permises grâce aux plans Écophyto successifs, 
 Tout comme pour 2023, les évolutions relatives aux demandes d’autorisation de mise sur le marché pour les produits à base de glyphosate pour 2024, ne peuvent être anticipées à ce stade. En effet, les évolutions prévues pour les années 2024 et 2025 dépendent de la décision de renouvellement ou non de l’approbation du glyphosate qui sera prise par la Commission européenne à l’expiration de l’approbation actuelle. L’EFSA a publié les conclusions de l’examen par les pairs du glyphosate dans le Journal de l’EFSA le 6 juillet 2023 (https ://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2023.8164). Des échanges sont d’ores et déjà engagés entre États-Membres dans le cadre du Comité permanent des végétaux, des animaux, des denrées alimentaires et de l’alimentation animale (section produits phytopharmaceutiques).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2024 -->
 
 Les valeurs de l’indicateur ne peuvent par conséquent pas être anticipées à ce stade dans la mesure où les suites données à la demande de renouvellement de l’approbation du glyphosate n’ont pas encore été formulées.
 
@@ -3697,7 +3601,6 @@ Le plan Écoantibio 3 sera publié à la fin de l’année 2023, les indicateurs
 L'indicateur "couverture géographique des PAT" sera supprimé l'année prochaine à la suite des échanges dans le cadre de la conférence de performance.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 111 -->
 
 #### OBJECTIF 2 – Evaluer, prévenir et réduire les risques sanitaires à tous les stades de la production
 
@@ -3735,7 +3638,6 @@ Taux de dossiers d’autorisation de mise sur le marché traités par l’ANSES 
 - dénominateur : nombre de dossiers d’autorisation de mise sur le marché traités par l’Anses au cours de l’exercice.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2024 -->
 
 Taux de saisines urgentes traitées dans les délais contractuels :
 
@@ -3786,7 +3688,6 @@ Taux d’inspections non conformes ayant donné lieu à une suite administrative
 - dénominateur : nombre d’inspections validées au cours de l’exercice dont la note globale est « non-conformité moyenne » ou « non-conformité majeure ».
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 113 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3811,7 +3712,6 @@ Par ailleurs, le deuxième sous-indicateur mesure le délai moyen de transmissi
 Enfin, un troisième sous-indicateur porte sur le « taux de prélèvements disposant des données nécessaires à leur exploitation en cas de résultat non conforme ». Il vise à rendre compte de l’évolution de la qualité des données associées aux prélèvements réalisés par les services placés sous l’autorité de la DGAL dans le cadre de ses plans de contrôle et de surveillance. Il mesure plus précisément la complétude et la cohérence des données collectées, notamment celles qui permettent d’identifier l’échantillon, de retrouver son origine ou sa provenance (traçabilité ascendante) et d’exploiter le résultat. Il porte sur les données à renseigner à la fois lors du prélèvement et lors de l’analyse.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3859,7 +3759,6 @@ Dans le contexte des jeux mondiaux en 2023 (coupe du monde de rugby) et 2024 (je
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 115 -->
 
 Précisions méthodologiques
 
@@ -3910,7 +3809,6 @@ La délégation de certains actes de prélèvements, une dizaine de plans du dis
 En conséquence, même si tout est mis en œuvre pour une amélioration continue de la cible, il est proposé de conserver la cible de 2023 et d’attendre 2025 pour l’augmenter.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3967,7 +3865,6 @@ En conséquence, même si tout est mis en œuvre pour une amélioration continue
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Sécurité et qualité sanitaires de l'alimentation Programme n° 206 117 -->
 
 <!-- tableau id=p117-t340 pages=117 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -4001,7 +3898,6 @@ En conséquence, même si tout est mis en œuvre pour une amélioration continue
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p118-t225 pages=118 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -4047,7 +3943,6 @@ En conséquence, même si tout est mis en œuvre pour une amélioration continue
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 119 -->
 
 ## Justification au premier euro
 
@@ -4084,7 +3979,6 @@ En conséquence, même si tout est mis en œuvre pour une amélioration continue
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p120-t151 pages=120 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4134,7 +4028,6 @@ Le nombre de primo recrutements ne peut être déterminé a priori. Il sera ajus
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 121 -->
 
 <!-- tableau id=p121-t164 pages=121 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4181,7 +4074,6 @@ Les effectifs du programme sont gérés par des agents rattachés au programme 2
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p122-t114 pages=122 -->
 | Catégorie – Ouvriers de l'État (subvention d'équilibre au FSPOEIE) – Autres (Cultes et subvention exceptionnelle au CAS Pensions) Cotisation employeur au FSPOEIE Autres cotisations | LFI 2023 36 532 683 | PLF 2024 37 378 652 |
@@ -4234,7 +4126,6 @@ Les dépenses de personnel du programme sont fixées pour le PLF 2024 à 284,11�
 Au titre des mesures générales, il est prévu de verser au titre de l’indemnité dite de garantie individuelle de pouvoir d’achat (Décret n° 2008-539 du 6 juin 2008) un montant de 0,1 M€, pour 129 bénéficiaires.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 123 -->
 
 Le glissement vieillesse technicité (GVT) positif est estimé à 3,6 M€, soit 1,26 % de la masse salariale. L’économie générée par l’écart entre le coût des départs et le coût des arrivées (GVT négatif) est évaluée à -1,08 M€.
 
@@ -4263,7 +4154,6 @@ Les mesures de restructuration (0,81 M€) correspondent aux mesures d’accomp
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -4295,7 +4185,6 @@ EXPADON 2 est un projet qui vise à permettre la demande en ligne des certificat
 Après la mise en production en 2017 du service de délivrance des agréments SPS (sanitaires et phytosanitaires) et, début 2019, du portail d’accès de la plateforme Expadon 2 et du service d’Information & Communication, le programme Expadon 2 a concentré l’essentiel de ses travaux à partir de 2019 sur le cœur de sa cible : le service de délivrance des certificats SPS. Le ministère de l’agriculture et de la souveraineté alimentaire et FranceAgriMer se sont engagés dans la facilitation et la simplification des démarches sanitaires des exportateurs de produits agricoles et agroalimentaires par la dématérialisation des procédures avec le développement de la plateforme numérique Expadon 2. Cela se concrétise par la dématérialisation, depuis 2017, des procédures d’agrément export requis pour l’ensemble des marchés (dont Chine, États-Unis, Russie, Chili, Japon, etc.) et, depuis 2020, par celle des demandes de certificats sanitaires accompagnant chaque marchandise exportée pour un premier périmètre de produits (lait et produits laitiers). En 2021, le déploiement de la téléprocédure Certificats s’est poursuivi dans une proportion plus faible que celle annoncée lors des prévisions 2020. Une mission d’accompagnement de la DINUM a été conduite entre avril et juillet 2021. A la suite des constats de cette mission, l’utilisation d’Expadon 2 pour les certificats concernant les produits laitiers a été maintenue sur la base du volontariat tandis que la mise à disposition des modèles concernant les produits carnés a également subi un coup d’arrêt car le processus de reprise des modèles était trop chronophage. Les objectifs et moyens 2022-2023 ont été redéfinis par la maîtrise d’ouvrage (DGAL/FAM) afin de sécuriser le programme sur une trajectoire ayant une cible à 2 ans en tenant compte des recommandations de la DINUM. L’ouverture de la plateforme d’échanges numériques a été réalisée au 15 mai 2022 pour permettre aux gros opérateurs de déverser leurs demandes de certificats en masse, suivie de la bascule obligatoire sur Expadon 2 pour les demandes de certificats dans le domaine des produits laitiers le
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 125 -->
 
 1er juin 2022. La bascule pour les produits carnés est prévue à l’automne 2022.
 
@@ -4333,7 +4222,6 @@ Totaux 522 524 610 0 0 0
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -4365,7 +4253,6 @@ Concernant la bactérie phytopathogène Xylella fastidiosa, et à la suite de l�
 - Des inspections visuelles, prélèvements et analyses sur l’ensemble du territoire, en particulier dans les zones tampons où une surveillance renforcée est mise en œuvre ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 127 -->
 
 - La mise en œuvre des mesures d’éradication autour de chaque foyer (zone infectée) : des inspections chez les professionnels dans la zone doivent être réalisées deux fois par an, ainsi que des contrôles routiers ;
 
@@ -4396,7 +4283,6 @@ Les mesures mises en œuvre s’articulent autour de deux axes :
 Des analyses de recherche d’OGM dans les lots de semences importés des pays tiers contribuent aussi à cet objectif. Un plan de contrôle annuel est mis en œuvre par le ministère chargé de l’agriculture sur les semences à l’import pour vérifier la conformité des étiquetages et rechercher la présence d’OGM dans les lots de semences de maïs conventionnel.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 Les crédits de la dotation de cette activité sont identiques à ceux de 2023 permettant ainsi la montée en puissance, depuis décembre 2019, du règlement européen (UE) 2016/2031 relatif à la santé des végétaux (voir supra).
 
@@ -4423,7 +4309,6 @@ Contrôles officiels et gestion des foyers assurés par les services de l’Éta
 Pour l’essentiel, ces dépenses correspondent, d’une part à un partenariat entre la DGAL et le centre de coopération internationale en recherche agronomique pour le développement (CIRAD) en matière de santé végétale dans le cadre de la plate-forme d’épidémiosurveillance ; d’autre part, à une convention avec le centre technique interprofessionnel des fruits et légumes (CTIFL) relative au financement des tâches réalisées dans le cadre de l’exécution de missions liées au contrôle du matériel fruitier certifié soumis au passeport phytosanitaire européen.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 129 -->
 
 Missions d’inspection déléguées aux FREDON ou autres missions confiées : 20 916 000 € en AE et 20 960 000 € en CP
 
@@ -4448,7 +4333,6 @@ La dotation de cette activité pour les dépenses d’intervention est maintenue
 Une enveloppe de 0,5 M€ sera consacrée au financement d’une convention de partenariat avec le GEVES, relative au soutien à la coordination nationale de la conservation des ressources phytogénétiques. Une convention relative à l’étude du blé tendre d’hiver en condition d’agriculture biologique sera également passée avec le GEVES avec un financement à hauteur de 0,03 M€.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 Un financement de 0,05 M€ sera attribué à l’association Phyto-Victimes. Enfin, une convention de 0,07 M€ sera passée avec la FREDON PACA pour le suivi des actions sur les usages orphelins en lien avec la commission « usages orphelins ».
 
@@ -4490,7 +4374,6 @@ Gestion des maladies animales (hors encéphalopathies spongiformes subaiguës tr
 Ces mesures visent à prévenir et à surveiller l’apparition des maladies animales réglementées non présentes sur le territoire national, à prévoir des interventions rapides en cas de découverte de foyers (notamment par la mise en œuvre de plans d’intervention sanitaire d’urgence préétablis), mais aussi à surveiller et éliminer des maladies qui peuvent être détectées sur le territoire national comme la tuberculose bovine. Ces actions visent à préserver le statut « indemne » de l’élevage français (tuberculose bovine, brucellose des ruminants, maladie d’Aujeszky pour le porc, etc.), qui présente un intérêt à la fois sanitaire et économique, notamment pour faciliter les échanges vers d’autres États membres ou l’exportation vers les pays tiers.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 131 -->
 
 Exécutées essentiellement en services déconcentrés, les dépenses de fonctionnement concernent principalement le suivi des suspicions de foyers et la gestion des foyers (visites des vétérinaires sanitaires, prélèvements, analyses de laboratoire) pour les maladies animales réglementées.
 
@@ -4535,7 +4418,6 @@ La réglementation européenne via la directive 2009/158 relative aux conditions
 - Les établissements de volailles réalisant des échanges intra UE d’œufs à couver, de poussins d’un jour (couvoirs), de volailles de reproduction et de rente soient agréés. Les œufs à couver doivent également, pour être soumis aux échanges, provenir d’exploitations de volailles reproductrices également agréées
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 - Un vétérinaire officiel réalise au moins une fois par an un contrôle de l’application des mesures, notamment en matière de fonctionnement prévues dans le cadre de cet agrément. Pour augmenter la pression de contrôle par des vétérinaires sanitaires mandatés, ou par des agents du ministère en charge de l’agriculture, une enveloppe de 0,3 M€ complémentaire est mobilisée depuis 2023.
 
@@ -4576,7 +4458,6 @@ Les mesures de gestion de la tremblante des petits ruminants sont prévues à ha
 En parallèle, côté recettes, les co-financements rattachés à la gestion des ESST sont estimés à 1,7 M€ pour 2024 ; ils financeront pour partie les mesures de surveillance.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 133 -->
 
 Identification et traçabilité des animaux vivants : 662 500 en AE et en CP
 
@@ -4607,7 +4488,6 @@ Lors de l’apparition d’une maladie animale, les foyers doivent pouvoir être
 - la filière avicole : 1,4 M€
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 - la filière équine : 1,0 M€
 
@@ -4646,7 +4526,6 @@ La BDNI modernisée deviendra le système informatique national d’enregistreme
 En 2024, un budget de 6,6 M€ en AE et 6,2 M€ en CP est programmé sur ce projet.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 135 -->
 
 ##### DOTATION EN FONDS PROPRES AE = 200 000 € CP = 1 130 000 €
 
@@ -4677,7 +4556,6 @@ Par ailleurs, la LSA prévoit que certaines maladies puissent disposer d’un r�
 Concernant le développement des systèmes d’information de la DGAL, des crédits sont affectés au projet Calypso en 2024. Calypso est un portail informatique et une base de données visant à renforcer les liens entre l’État et les vétérinaires (notamment les vétérinaires ruraux) et ainsi améliorer les conditions de collaboration pour la mise en œuvre des politiques publiques en matière de santé et de protection animales. Ce portail, dont la création a été initiée fin 2021 et qui a fait l’objet d’un co-financement par le fonds pour la transformation de l’action publique (FTAP), permettra :
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 \1. aux vétérinaires de remonter vers l’État des informations concernant la surveillance des maladies infectieuses animales, les mesures de biosécurité mises en œuvre en élevage, la maltraitance des animaux ou encore la vente des médicaments vétérinaires contenant des antibiotiques (dans le cadre de la lutte contre l’antibiorésistance) ;
 
@@ -4712,7 +4590,6 @@ Cette ligne porte notamment :
 La dotation de cette sous-action est en diminution d’1,4 M€ correspondant à l’application d’une économie.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 137 -->
 
 Plans d’urgence contre les épizooties et les visites sanitaires : 550 000 € en AE et 480 000 € en CP
 
@@ -4746,7 +4623,6 @@ Cette ligne porte les crédits pour les conventions dans le cadre de l’appel �
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 #### ACTION (11,5 %)
 
@@ -4792,7 +4668,6 @@ Lutte contre les zoonoses dans la chaîne alimentaire : 2 000 000 € en AE 
 Les zoonoses concernées sont les maladies animales transmissibles à l’Homme par voie alimentaire. À ce titre, les toxi-infections alimentaires collectives (TIAC) dues à la contamination par Salmonella Enteritidis et Salmonella Typhimurium de produits alimentaires à base d’œufs de consommation sont un phénomène préoccupant en santé humaine. C’est la raison pour laquelle la prophylaxie sanitaire des salmonelles dans les élevages avicoles par dépistage et élimination des troupeaux infectés constitue une priorité s’inscrivant dans les objectifs du règlement européen « zoonoses » qui prévoit une généralisation ainsi qu’une extension progressive de ces mesures.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 139 -->
 
 Les dépenses de fonctionnement concernant les salmonelloses sont des dépenses de surveillance, via le dépistage officiel des salmonelles en élevage, et les aides au dépistage réglementaire des salmonelles pour les adhérents à la charte sanitaire. Les dépenses de fonctionnement couvrent aussi les frais de prélèvements et d’analyses exécutés par les services déconcentrés en cas de suspicion de foyer de salmonellose aviaire.
 
@@ -4825,7 +4700,6 @@ Cette ligne comprend notamment les dépenses suivantes :
 - l’exécution d’un marché pour fourniture de thermomètres neufs et de matériels liés destinés à mesurer la température des denrées alimentaires (0,06 M€).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 Surveillance sanitaire des zones conchylicoles : 3 033 000 € en AE et en CP
 
@@ -4860,7 +4734,6 @@ Lutte contre les zoonoses dans la chaîne alimentaire : 11 000 056 € en AE
 Les dépenses d’intervention concernent le dispositif d’indemnisation des éleveurs de volailles faisant l’objet d’un abattage sanitaire ou d’opérations de nettoyage et de désinfection renforcées à la suite de la mise en évidence de salmonelles. Le niveau de ces dépenses varie en fonction du nombre de foyers et de la valeur et du volume des troupeaux abattus. Leurs montants se calculent sur la base de la valeur marchande des animaux abattus, mais aussi des coûts des mesures de nettoyage et de désinfection à appliquer avant la réintroduction d’animaux sains. De plus, on observe une augmentation des indemnisations liées aux salmonelles. A ce titre, la dotation de l’action est donc augmentée de 5 M€ AE=CP par rapport à la LFI 2023 afin de faire face à l’augmentation constante des indemnisations relatives aux salmonelles. Ces crédits sont neutres puisqu’ils sont pris sur la dotation des crédits tuberculose bovine.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 141 -->
 
 Le niveau global de la dotation correspond aux besoins prévisionnels, déduction faite des fonds de concours de l’UE au titre de la lutte contre les salmonelles aviaires. En effet, des cofinancements européens sont perçus chaque année. Pour 2024, le montant de fonds de concours attendu est évalué à 2 M€.
 
@@ -4889,7 +4762,6 @@ Afin de sécuriser juridiquement les missions de service public réalisées par 
 Pour 0,07 M€, les crédits de cette ligne correspondent à des transferts au titre de subventions accordées à des organismes d’expertise et de recherche en vue d’améliorer les connaissances sur certains dangers sanitaires liés à l’alimentation et la surveillance de ces dangers. Une subvention est notamment accordée à l’université de Lorraine pour conduire une étude in vivo sur le chlordécone.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 Appui à la gestion des risques sanitaires liés aux aliments : 3 128 843 € en AE et 2 708 843 € en CP
 
@@ -4929,7 +4801,6 @@ Moyens de fonctionnement de l’ANSES : 76 513 133 € en AE et en CP
 Les dépenses de fonctionnement de l’action 4 couvrent la subvention pour charges de services public (SCSP) versée à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 143 -->
 
 Placée sous la tutelle des ministres chargés de l’agriculture, de la consommation, de l’environnement, de la santé et du travail, l’Anses est l’agence de référence pour l’évaluation des risques ainsi que pour la définition des programmes de recherche scientifique et technique dans son champ d’expertise. Elle fournit aux autorités compétentes l’information et l’appui nécessaires à la gestion des risques. Elle dispose de plusieurs laboratoires, dont certains sont laboratoires nationaux de référence (LNR) et animent les réseaux de laboratoires agréés par le ministère de l’Agriculture et de la Souveraineté alimentaire.
 
@@ -4954,7 +4825,6 @@ Au-delà de ce cycle 2 et des travaux de maintenance et de sécurisation des sys
 Au regard des enjeux et de la multiplicité des projets, un audit conseil a été conduit en 2023 par la DINUM afin de construire une feuille de route pluriannuelle de l’ensemble de ces chantiers, feuille de route attendue pour la fin 2023 début 2024, Ces travaux se poursuivront en 2024 et les années suivantes.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 Une économie d’1,4 M€ a été affectée pour le PLF 2024.
 
@@ -4989,7 +4859,6 @@ Inspection vétérinaire et phytosanitaire aux frontières : 3 837 633 € e
 Les crédits concernent les dépenses nécessaires pour la mise en œuvre des contrôles sanitaires et phytosanitaires à l’importation en provenance des pays tiers. Ces contrôles, réalisés dans les postes de contrôle frontaliers (PCF) situés principalement dans les aéroports et les ports, se traduisent par des inspections qui portent sur la sécurité sanitaire des aliments et la santé animale, la sécurité sanitaire des aliments pour animaux et la santé des végétaux. Il s’agit essentiellement de frais d’analyses à la suite des inspections. Les autres dépenses sont relatives à l’achat de matériel technique, comme les équipements de protection individuelle (EPI). Depuis le 1er janvier 2021, à la suite du Brexit, les contrôles sanitaires et phytosanitaires sont également mis en œuvre pour les produits soumis à contrôle importés depuis le Royaume-Uni.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 145 -->
 
 ##### DÉPENSES D’INVESTISSEMENT AE = 7 000 000 € CP = 7 000 000 €
 
@@ -5030,7 +4899,6 @@ La DGAL contribue ainsi au financement du LNR Escherichia coli producteurs de Sh
 Il en est de même pour le Laberca, une unité de recherche de l’École nationale vétérinaire, agroalimentaire et de l’alimentation Nantes-Atlantique (Oniris), au titre de recherches sur les substances anabolisantes et les produits assimilés utilisés ou interdits en élevage, les contaminants de l’environnement, ainsi que les stratégies analytiques pour la mesure des contaminants émergents (financement à hauteur de 1 M€ en AE et en CP).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 Enfin, une contribution de la DGAL est versée à l’Institut de radioprotection et de sûreté nucléaire (IRSN), LNR pour les analyses de contrôle officiel des radionucléides (financement à hauteur de 0,13 M€ en AE et en CP).
 
@@ -5077,7 +4945,6 @@ On distingue donc deux types d’intervention compris dans le SPE :
 - La collecte et l’élimination des cadavres d’animaux dans les départements et régions d’outre-mer (DROM). Dans ce cas, le préfet procède sous forme d’arrêté de réquisition.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 147 -->
 
 On peut ajouter un troisième type d’intervention qui ne relève pas du SPE mais qui lui est complémentaire et dont le coût est aussi pris en charge par le programme 206. Il s’agit du dépeçage des cadavres d’animaux (hors élevage) de très grande taille et de la collecte des cadavres d’animaux inaccessibles par voie terrestre. Ces deux actions relèvent de la compétence du Préfet qui procède par arrêté de réquisition.
 
@@ -5121,7 +4988,6 @@ Cette action regroupe les crédits relatifs à l’action sociale et à la resta
 Cette activité constitue un élément essentiel de la politique de gestion des ressources humaines du ministère de l’Agriculture et de la Souveraineté alimentaire.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 Actions d’information et de communication : 535 000 € en AE et en CP
 
@@ -5163,7 +5029,6 @@ En administration centrale, 0,6 M€ en AE et en CP sont prévus pour achever l
 Le nouveau programme national pour l’alimentation (PNA) établi pour 5 ans décline et rend opérationnelles les principales mesures concernant l’alimentation issues de la loi n° 2018-938 du 30 octobre 2018 pour l’équilibre des relations commerciales dans le secteur agricole et alimentaire mais aussi pour une alimentation saine, durable et accessible à tous, dite « loi ÉGALIM ».
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 149 -->
 
 Il conserve les axes fondamentaux définis dans la loi n° 2014-1170 du 13 octobre 2014 d’avenir pour l’agriculture, l’alimentation et la forêt du PNA et tient compte de nouvelles orientations.
 
@@ -5196,7 +5061,6 @@ Les PAT correspondent à une approche innovante regroupant à l’échelle terri
 Véritables outils de déclinaison territoriale des politiques publiques du MASA et vecteurs d’engagement des collectivités, les PAT sont désormais plébiscités pour enclencher un changement d’échelle et amorcer les transitions au plan local.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 En 2024, la part des crédits mobilisés en faveur des PAT sur le programme 206 des crédits du PNA est maintenue à hauteur de 0,8 M€ (à noter qu’une part importante des PAT a bénéficié par ailleurs de crédits de paiement du plan de relance pour 87 M€).
 
@@ -5234,7 +5098,6 @@ Stratégie de réduction de l’utilisation des produits phytosanitaires
 La mise en œuvre d’une stratégie de réduction de l’utilisation de produits phytopharmaceutiques et des risques associés constitue un enjeu majeur du volet agricole de la planification écologique pour le programme 206. La stratégie déployée devra permettre notamment d’accompagner les plans d’actions des filières dans le cadre du plan de préparation en amont du retrait de certaines substances actives phytopharmaceutiques et du développement d’alternatives pour préserver la capacité à protéger les cultures. Les financements pourront couvrir l’ensemble des maillons, de la recherche au déploiement de solutions alternatives et pourront permettre, en tant que de besoin, de répondre à des besoins en investissement matériels nécessaires à la transition agro-écologique. Cette transformation nécessitera un accompagnement des projets et des acteurs pour atteindre les objectifs en matière de réduction de l’utilisation et des risques des produits phytopharmaceutiques.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 151 -->
 
 <!-- tableau id=p151-t174 pages=151 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5247,7 +5110,6 @@ La mise en œuvre d’une stratégie de réduction de l’utilisation de produit
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5293,7 +5155,6 @@ La mise en œuvre d’une stratégie de réduction de l’utilisation de produit
 Des crédits de transfert sont versés aux écoles d’enseignement supérieur agricole et vétérinaire pour le financement d’une partie de leurs dépenses de fonctionnement ainsi que pour le financement d’études ou d’activités de laboratoire national de référence.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 153 -->
 
 Les crédits alloués à FranceAgriMer à hauteur de 9,2 M€ se composent d’une subvention pour charges de service public (2,4 M€) et d’une subvention pour charges d’investissement, destinés à financer les dépenses de fonctionnement et d’investissement de la plateforme Expadon (plateforme qui permet d’accéder aux informations sanitaires et phytosanitaires pour exporter ou importer les produits d’origine animale ou végétale) ainsi que de crédits d’intervention. Ces derniers sont notamment dédiés au financement du plan apicole européen et du service public de l’équarrissage.
 
@@ -5323,7 +5184,6 @@ Enfin, 0,9 M€ de crédits de transfert sont alloués au CIRAD pour financer d
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p154-t140 pages=154 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5345,7 +5205,6 @@ Enfin, 0,9 M€ de crédits de transfert sont alloués au CIRAD pour financer d
 Pour 2024, l’ANSES se voit appliquer un schéma d’emplois de -3 ETP qui résulte de l’effet conjugué du renforcement de la capacité de gestion de crise des laboratoires, de la décroissance du modèle économique des produits réglementé et de la fin du renfort ponctuel de 2 ETP pour la prise en charge des dossiers de produits réglementés résultant de la mise en place de zones de non traitement.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Opérateurs Programme n° 206 155 -->
 
 ## Opérateurs
 
@@ -5384,7 +5243,6 @@ Une lettre de mission a été adressée par les tutelles au nouveau directeur g�
 Les missions de l’Agence seront étendues au 1er janvier 2024 suite au transfert à l’ANSES de la mission relative aux cosmétiques et aux produits de tatouage, aujourd’hui partiellement confiée à l’Agence nationale de sécurité du médicament et des produits de santé.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Opérateurs PLF 2024 -->
 
 De plus, l’Agence mettra en place à compter de 2024 un observatoire pour la qualité de l’environnement intérieur (OQEI) en collaboration avec le Centre scientifique et technique du bâtiment afin d’exploiter les données et la gestion du comité d’orientation de l’OQEI.
 
@@ -5436,7 +5294,6 @@ Enfin, les études et projets de recherche en cours seront poursuivis : EAT3 (n
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Sécurité et qualité sanitaires de l'alimentation Opérateurs Programme n° 206 157 -->
 
 - La SCSP versée par le programme 206 du Ministère de l’Agriculture et de la Souveraineté alimentaire augmente de 5,1 M€ pour compenser l’impact des mesures de revalorisations salariales prises par l’État (+2,3 M€) et permettre à l’Agence de faire face à l’augmentation du coût des fluides (+2,8 M€).
 
@@ -5462,7 +5319,6 @@ Enfin, les études et projets de recherche en cours seront poursuivis : EAT3 (n
 (1) LFI et LFR le cas échéant
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Opérateurs PLF 2024 -->
 
 Pour 2024, l’ANSES se voit appliquer un schéma d’emplois de -3 ETP qui résulte de l’effet conjugué du renforcement de la capacité de gestion de crise des laboratoires, de la décroissance du modèle économique des produits réglementés et de la fin du renfort ponctuel de 2 ETP pour la prise en charge des dossiers de produits réglementés résultant de la mise en place de zones de non traitement. Pour mémoire, le modèle économique des produits réglementés mis en place en 2017 permet d’adapter les emplois de l’Agence à l’évolution du volume d’activité en matière de produits réglementés (produits phytopharmaceutiques, biocides, médicament vétérinaire) dans le contexte du Brexit et des objectifs de réduction des stocks.
 
@@ -5477,7 +5333,6 @@ Les emplois hors plafond s’élèvent à 87 ETPT dont 11 apprentis.
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5510,7 +5365,6 @@ Cette politique vise également à simplifier les démarches et améliorer la qu
 L’année 2024 verra des évolutions sensibles de la fonction RH dans ses métiers et son organisation, compte tenu notamment des travaux engagés dans le cadre du programme « Fonction publique + » et de la mise en œuvre de la réforme de la haute fonction publique, ainsi que des chantiers de convergence RH concernant l’administration territoriale de l’État (ATE). Lancée en 2021, la convergence vise à harmoniser les processus RH. Des mesures ont déjà été mises en place comme la convergence des calendriers de mobilités et la garantie du régime indemnitaire de l’agent en cas de mobilité dans le périmètre ATE. Les travaux se poursuivent en matière notamment de système d’information, d’harmonisation indemnitaire et d’unification de formulaires.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Présentation stratégique Programme n° 215 161 -->
 
 Au-delà, sur la base des travaux initiés en matière de gestion prévisionnelle des emplois, des effectifs et des compétences, il s’agira d’accompagner les directions métiers pour anticiper les évolutions des compétences des agents, du fait des nombreux départs à la retraite programmés dans les cinq prochaines années et pour permettre de répondre aux engagements liés au changement climatique et à la promotion d’une agriculture plus sobre en énergie et en intrants. Ces travaux devraient se traduire par la définition de stratégies en matière de recrutement, de formation et de développement de compétences.
 
@@ -5541,7 +5395,6 @@ Le ministère poursuit ses efforts et ses investissements, conformément aux ori
 - la réinternalisation des compétences numériques dans un objectif de maîtrise accrue des projets informatiques voulue par la Première ministre.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation stratégique PLF 2024 -->
 
 2) Alléger la dette technique et sécuriser les systèmes et applications. Ce deuxième objectif se traduit par des actions :
 
@@ -5572,7 +5425,6 @@ Le secrétariat général s’efforce de renforcer la culture « achat » en p
 Enfin, afin de renforcer l’efficience de la fonction achats, génératrice de gains budgétaires, le MASA continuera à mobiliser l’ensemble des leviers d’actions générateurs de performance : recours au sourcing...
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Présentation stratégique Programme n° 215 163 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5591,7 +5443,6 @@ Enfin, afin de renforcer l’efficience de la fonction achats, génératrice de 
 ##### INDICATEUR 2.3 : Efficience de la fonction informatique
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5641,7 +5492,6 @@ Ce premier indicateur est composite puisqu’il mesure l’utilisation des diff�
 Le taux global d’utilisation des téléprocédures proposées par le MASA devrait continuer à s’améliorer en 2023 puis en 2024, grâce en particulier aux améliorations des taux attendus pour Expadon (demande en ligne des certificats sanitaires ou phytosanitaires nécessaires à l’exportation) et Logics (demande en ligne d’autorisation d’exploiter des terres agricoles).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'agriculture Programme n° 215 165 -->
 
 Téléprocédure Expadon 2 : l’outil comporte deux modules, un relatif aux agréments, opérationnel depuis 2018 pour toutes les demandes d’agréments, l’autre relatif aux demandes de certificat export opérationnel depuis février 2020.
 
@@ -5680,7 +5530,6 @@ Précisions méthodologiques
 Le sous-indicateur « Taux de dématérialisation des enquêtes statistiques régulières (secteur agricole et forestier » intègre également le taux de dématérialisation des enquêtes dans le secteur agroalimentaire et dans le secteur aquacole.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLF 2024 -->
 
 Source des données : Les données de l’année n sont relatives à la campagne d’enquêtes de l’année n. Pour les enquêtes infra-annuelles, les données collectées portent sur l’année n et pour les enquêtes annuelles sur l’année n-1.
 
@@ -5705,7 +5554,6 @@ Enfin, concernant les entreprises aquacoles, l’enquête annuelle est entièrem
 Pour ce qui est des industriels enquêtés, la dématérialisation des enquêtes est achevée. L’organisation de la collecte qui était répartie entre les organisations professionnelles agréées et les équipes internes du Service de la statistique et de la prospective a été revue avec une réinternalisation de la collecte, dématérialisée entièrement depuis 2021, avec une simplification du questionnement.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'agriculture Programme n° 215 167 -->
 
 #### OBJECTIF 2 – Mettre en oeuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
 
@@ -5762,7 +5610,6 @@ Les durées et budgets réactualisés sont estimés par rapport à la date de pr
 Le budget prévu initialement inclut toutes les dépenses prévisionnelles liées au projet immobilier, y compris les révisions de prix et les aléas. Il est calculé par le maître d’ouvrage et mentionné dans le programme de l’opération (documents contractuel sur la base duquel le maître d’œuvre est recruté et/ou dans des documents internes rédigés par le maître d’ouvrage).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le budget actualisé inclut le coût de réalisation, les travaux supplémentaires effectués et les révisions de prix. Il correspond au montant des AE imputées sur une tranche fonctionnelle.
 
@@ -5793,7 +5640,6 @@ Le taux d’écart calendaire s’explique par une mise à jour du planning des 
 Le taux d’écart budgétaire s’explique par la mise en œuvre de dispositifs visant à limiter les nuisances sonores ainsi que la décision de profiter des échafaudages en place dans le cadre des travaux pour ravaler la façade du bâtiment précité. Son augmentation conséquente en 2021 résulte de l’augmentation prévisionnelle de la rénovation du dernier bâtiment concerné par l’opération en cours sur le site de Varenne, compte tenu des prix pratiqués actuellement sur le marché. Il a également été décidé d’intégrer la réfection des cours et de certaines façades, fortement dégradées, dans le périmètre des travaux. La diminution en 2022 s’explique par l’intégration de la réhabilitation du bâtiment d’AgroParistech à Maine, n’accusant à ce stade aucun dépassement budgétaire, dans les calculs.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'agriculture Programme n° 215 169 -->
 
 #### INDICATEUR transversal *
 
@@ -5847,7 +5693,6 @@ Il convient de rappeler que les taux de performance des années 2021 et 2022 son
 La cible 2023 a été calculée sur la base des dépenses moyennes sur la durée totale des marchés programmés lors des trois précédents exercices de programmation (2020, 2021 et 2022). La projection sur 2024 et les années suivantes s’avère difficile car la visibilité sur les procédures à notifier est particulièrement limitée.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR transversal *
 
@@ -5883,7 +5728,6 @@ A la suite de la mission d’accompagnement conduite par la Dinum entre avril et
 En conséquence, la cible n’est pas renseignée à compter de 2025.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'agriculture Programme n° 215 171 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5924,7 +5768,6 @@ En conséquence, la cible n’est pas renseignée à compter de 2025.
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p172-t227 pages=172 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -5954,7 +5797,6 @@ En conséquence, la cible n’est pas renseignée à compter de 2025.
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'agriculture Programme n° 215 173 -->
 
 <!-- tableau id=p173-t225 pages=173 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -5987,7 +5829,6 @@ En conséquence, la cible n’est pas renseignée à compter de 2025.
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -6028,7 +5869,6 @@ En conséquence, la cible n’est pas renseignée à compter de 2025.
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 175 -->
 
 Le projet de loi de finances 2024 prévoit une mesure de transfert, concernant des crédits de titre 2 : 292 323 € (hors CAS) et 129 221 € (CAS) à destination du programme 156 « Gestion fiscale et financière de l’État et du secteur public local ». Cette mesure s’accompagne du transfert sortant de 7 ETPT.
 
@@ -6073,7 +5913,6 @@ Le schéma d’emplois cible 2024 du programme est +99 ETP, se décomposant com
 +3 ETP pour renforcer la DGPE au titre de la planification écologique ;
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 +60 ETP pour ré-internaliser des emplois dans le secteur numérique, dans le cadre de l’objectif de maîtrise accrue par l’État de ses projets numériques et de diminution du recours aux prestataires extérieurs.
 
@@ -6121,7 +5960,6 @@ La catégorie « Administration centrale » comprend les agents affectés en a
 La catégorie « Services régionaux » regroupe les directions régionales de l’agriculture, de l’alimentation et de la forêt (DRAAF).
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 177 -->
 
 La catégorie « Services départementaux » regroupe les directions départementales des territoires (DDT/DDTM), les directions territorialement compétentes dans les Outre-mer et les moyens d’ajustement (agents ayant des contrats de courte durée - inférieure à un an - pour assurer des missions ponctuelles ou saisonnières).
 
@@ -6160,7 +5998,6 @@ L’action 04 regroupe les personnels des services à l’étranger, les agents 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 Pour le cycle 2023-2024, les objectifs de recrutement ont été réévalués afin de contribuer au plan gouvernemental « 1 jeune 1 solution », dont l’apprentissage constitue l’un des axes de la politique gouvernementale d’insertion des jeunes dans la vie professionnelle. L’objectif de 46 apprentis est fixé au programme 215 au titre de 2023.
 
@@ -6226,7 +6063,6 @@ Il est prévu un versement d’allocations d’aides au retour à l’emploi (AR
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 179 -->
 
 Les dépenses de personnel du programme 215 sont fixées pour le PLF 2024 à 456,92 M€ (hors contribution au CAS Pensions) contre 442,71 M€ inscrits en LFI 2023, soit une évolution de +3,2 %.
 
@@ -6261,7 +6097,6 @@ Parmi les mesures de restructuration prévues (13 M€), l’essentiel des cré
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -6306,7 +6141,6 @@ Les principaux postes concernés sont :
 - les conventions RICA en services déconcentrés (3,43 M€).
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 181 -->
 
 ### Justification par action
 
@@ -6350,7 +6184,6 @@ L’action regroupe les sous-actions suivantes :
 Les crédits hors titre 2 de l’action 1 sont en baisse de 5 % en AE (-1,12 M€ en AE) et en hausse de 2 % en CP (+0,45 M€) par rapport à la LFI 2023. Cette variation s’explique principalement par le caractère pluriannuel des dépenses portées par la sous-action « Gestion immobilière ». Par rapport à la LFI 2023, cette sous-action baisse de 0,99 M€ en AE et augmente de +0,35 M€ en CP. Par ailleurs, les moyens dédiés à la formation continue sont renforcés (+0,11 M€ en AE=CP par rapport à la LFI 2023).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p182-t157 pages=182 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6395,7 +6228,6 @@ Cette action couvre l’ensemble des moyens budgétaires alloués aux actions na
 La politique de formation continue du MASA s’inscrit dans le contexte du plan de transformation ministériel, dont les six chantiers structurent les orientations stratégiques de la formation continue « métier ». Par ailleurs, le schéma directeur de la formation professionnelle tout au long de la vie définit cinq axes cadrant l’action des ministères pour la formation continue, que le MASA décline sur son périmètre.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 183 -->
 
 Dans ce cadre, parmi les principaux objectifs de la formation professionnelle pour le MASA figurent :
 
@@ -6448,7 +6280,6 @@ Par ailleurs, compte tenu de la prise en gestion de la DRIAAF par le secrétaria
 S’agissant des fluides, les montants estimés de 2024 seront à actualiser au regard de l’évolution des prix de l’énergie.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p184-t127 pages=184 -->
 | Adresses | AE | CP |
@@ -6501,7 +6332,6 @@ L’action intègre :
 - la diffusion de ces statistiques ;
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 185 -->
 
 - l’évaluation des politiques publiques mises en œuvre par le ministère ;
 
@@ -6528,7 +6358,6 @@ L’essentiel des travaux et des résultats obtenus s’inscrit dans le cadre de
 Les enquêtes et analyses sont à la charge financière des États membres, sauf pour les recensements et enquêtes apériodiques sur la structure des exploitations agricoles, ainsi que pour le réseau d’information comptable agricole (RICA), qui bénéficient d’une contribution de la Commission européenne.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 ##### Évaluation et prospective
 
@@ -6559,7 +6388,6 @@ Par rapport à la LFI 2023, aucune variation n’est observée sur cette action 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 187 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 3 551 664 € CP = 3 551 664 €
 
@@ -6601,7 +6429,6 @@ Au niveau départemental :
 - les directions départementales des territoires (DDT ou DDTM) mettent en œuvre l’ensemble des aides destinées aux exploitants agricoles, assurent le suivi et l’orientation des politiques agricoles départementales, et mettent en œuvre les actions du programme 149 relatives au développement rural et à la politique forestière ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 - les directions départementales de la protection des populations (DDPP) et les directions départementales de l’emploi, du travail, des solidarités et de la protection des populations (DDETSPP) assurent l’ensemble des missions conduites dans le cadre de la politique de sécurité sanitaire des produits agricoles et de l’alimentation. Elles assurent également, de façon partagée avec le ministère en charge de l’écologie, les missions relatives aux installations classées pour la protection de l’environnement (ICPE) dans le domaine agricole.
 
@@ -6638,7 +6465,6 @@ Pour mémoire :
 Au niveau national, le secrétariat général du ministère assure le pilotage stratégique de cette action. En concertation avec les autres responsables de programme, il répartit les moyens entre les régions dans le cadre d’un dialogue de gestion mené avec le préfet de région, responsable du budget opérationnel de programme (RBOP) et le directeur régional de l’alimentation, de l’agriculture et de la forêt, responsable délégué.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 189 -->
 
 Au niveau régional, le préfet et, par délégation de celui-ci, le DRAAF répartissent les moyens entre les unités opérationnelles concernées (DRAAF et DDT(M) pour l’essentiel).
 
@@ -6677,7 +6503,6 @@ Pour 2024, la répartition prévisionnelle de cette sous-action est la suivante�
 Depuis 2012 et dans le cadre des décisions prises lors du conseil de modernisation des politiques publiques du 30 juin 2010, l’ensemble des crédits de formation continue est mutualisé. Cette action couvre donc les moyens budgétaires destinés à financer les besoins de formation continue « métier » des agents, qu’ils soient positionnés en DRAAF, en direction départementale interministérielle ou dans les établissements d’enseignement agricole public.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 Dans ce cadre, parmi les principaux objectifs de la formation professionnelle pour le MASA figurent :
 
@@ -6727,7 +6552,6 @@ Cette action regroupe les moyens communs à l’ensemble des services du minist�
 - assurer le développement et l’entretien des systèmes d’information.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 191 -->
 
 Dans le cadre de cette action, le secrétariat général conduit l’expertise juridique et le traitement du contentieux. Il élabore et coordonne la politique de communication. Il définit les grands axes des politiques informatique et immobilière au niveau ministériel. Il exerce la tutelle de l’institut national de formation des personnels du ministère (INFOMA).
 
@@ -6758,7 +6582,6 @@ Concernant la subvention attribuée à l’Institut national de formation des pe
 S’agissant des investissements, 0,22 M€ ont été programmés en LFI 2023 au titre notamment de l’amélioration de la performance énergétique des bâtiments. Cette enveloppe ne sera pas maintenue en 2024.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p192-t174 pages=192 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6799,7 +6622,6 @@ Enfin, des dépenses sont dédiées aux infrastructures web avec l’achèvement
 Les frais judiciaires et réparations civiles permettent de payer les condamnations juridictionnelles, les dommages, intérêts et indemnités, les honoraires d’avoués, d’avocats et auxiliaires de justice ainsi que les frais de procédure. Le respect par l’État de ses obligations juridiques, en particulier le paiement de ses condamnations, fait partie des dépenses obligatoires. Il existe toutefois une incertitude sur l’issue réelle des contentieux.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 193 -->
 
 Les dépenses se décomposent en deux blocs :
 
@@ -6842,7 +6664,6 @@ Par ailleurs, la subvention pour charges d’investissement qui avait été attr
 Ces crédits contribuent à assurer le paiement des conventions de mise à disposition de personnels, hors agents de la mutualité sociale agricole.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 ##### Autres financements de personnels : AE = 325 000 € CP = 325 000 €
 
@@ -6887,7 +6708,6 @@ En 2024, l’activité devrait à nouveau porter des dépenses sur les principau
 - dépenses liées au déploiement du réseau Wifi en administration centrale, en cohérence avec les importants travaux immobiliers en cours sur le site de Varenne.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 195 -->
 
 ##### Services applicatifs
 
@@ -6924,7 +6744,6 @@ Cette rubrique recouvre les dépenses de support et de maintenance afférentes a
 Les crédits d’intervention de cette action correspondent au versement d’une subvention au gouvernement de la Polynésie pour le transfert sans remplacement de personnels de l’État en poste dans l’administration territoriale polynésienne.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES D’INVESTISSEMENT : AE = 59 223 607 € CP = 32 479 169 €
 
@@ -6959,7 +6778,6 @@ Le MASA a finalisé en 2016 son schéma directeur électrique sur les sites d’
 Par ailleurs, dans le cadre du plan de sobriété énergétique, le MASA souhaite récupérer la chaleur produite par son datacenter interministériel situé à Auzeville pour la réutiliser pour le chauffage du bâtiment administratif accolé. A la suite de la réalisation d’une étude de faisabilité, le marché de maîtrise d’œuvre correspondant sera engagé en 2024 pour une réalisation des travaux en 2024-2025, pour 702 k€ en AE et 562 k€ en CP sur l’année 2024.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 197 -->
 
 - Concernant l’extension du Centre des archives de Pierrefitte-sur-Seine
 
@@ -7002,7 +6820,6 @@ Les dépenses d’investissement concerneront principalement les développements
 L’important écart entre les AE et les CP est documenté par l’obtention, en PLF 2024, de l’intégralité du reliquat d’AE liées au projet de « sortie d’Orion » (anciennement « Angularisation ») : sur les 54 M€ d’AE précitées, 38 M€ sont ainsi dédiées au projet et feront l’objet d’une affectation sur tranche fonctionnelle. Par ailleurs, environ 10 M€ de CP sur les 23 M€ de CP de dépenses d’informatiques en investissement sont fléchés vers ce projet essentiel.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7041,7 +6858,6 @@ Le montant de la SCSP allouée à l’INFOMA diminue de 417 k€ par rapport à
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 199 -->
 
 <!-- tableau id=p199-t140 pages=199 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7062,7 +6878,6 @@ Le montant de la SCSP allouée à l’INFOMA diminue de 417 k€ par rapport à
 Le schéma d’emplois de l’INFOMA est nul, permettant une stabilisation de son plafond d’emplois à 6 ETPT.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -7099,7 +6914,6 @@ Le Conseil d’administration se réunit au moins deux fois par an sur convocati
 Dans le domaine de la formation initiale comme de la formation continue, l’activité de l’INFOMA va demeurer soutenue du fait de la mise en place d’une police unique de la sécurité sanitaire des aliments, du renforcement des postes de contrôles aux frontières suite au Brexit et de la mise en œuvre de la nouvelle programmation de la politique agricole commune.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'agriculture Opérateurs Programme n° 215 201 -->
 
 <!-- tableau id=p201-t179 pages=201 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7152,7 +6966,6 @@ Les emplois permanents de l’Institut sont rémunérés par l’État via le pr
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7177,7 +6990,6 @@ Le programme 381 « Allègements du coût du travail en agriculture » vise à
 ##### INDICATEUR 1.1 : Impact des exonérations de cotisations et contributions sociales patronales sur l’emploi de la main-d’œuvre saisonnière agricole
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Allègements du coût du travail en agriculture (TODE-AG) Objectifs et indicateurs de performance Programme n° 381 205 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7214,7 +7026,6 @@ Construction de l’indicateur : l’indicateur rapporte le nombre d’heures s
 Source des données : Caisse centrale de la Mutualité sociale agricole (CCMSA).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7229,7 +7040,6 @@ Le taux de 31 % correspond à la moyenne constatée de ce ratio sur les années
 2017, indisponible pour des raisons techniques).
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 207 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7258,7 +7068,6 @@ Le taux de 31 % correspond à la moyenne constatée de ce ratio sur les années
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p208-t227 pages=208 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -7289,7 +7098,6 @@ Le taux de 31 % correspond à la moyenne constatée de ce ratio sur les années
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Allègements du coût du travail en agriculture (TODE-AG) Justification au premier euro Programme n° 381 209 -->
 
 ## Justification au premier euro
 
@@ -7315,7 +7123,6 @@ La LFSS pour 2023 a de nouveau prolongé ce dispositif jusqu’à fin 2025, avec
 Il s’ensuit que la compensation du dispositif TO-DE est portée par 2 programmes budgétaires : le programme 381 qui porte prioritairement la compensation de l’Unédic et le programme 149 avec lequel est partagée la compensation de la CCMSA.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -7351,7 +7158,6 @@ Il s’ensuit que la compensation du dispositif TO-DE est portée par 2 programm
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Allègements du coût du travail en agriculture (TODE-AG) Justification au premier euro Programme n° 381 211 -->
 
 ### Justification par action
 
@@ -7393,7 +7199,6 @@ Il s’ensuit que la compensation du dispositif TO-DE est portée par 2 programm
 Ces crédits correspondent à la compensation, par l’État, des moindres recettes perçues par la Caisse centrale de la mutualité sociale agricole (CCMSA) et par l’UNEDIC au titre des mesures d’exonération de charges sociales ciblées en faveur du secteur agricole, à savoir l’exonération de charges patronales pour l’embauche de travailleurs occasionnels.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Allègements du coût du travail en agriculture (TODE-AG) Programme n° 381 Justification au premier euro PLF 2024 -->
 
 Ce dispositif prévoit que les employeurs relevant du régime agricole et employant des travailleurs occasionnels pour des tâches temporaires liées au cycle de la production animale et végétale, et aux activités de transformation, de conditionnement et de commercialisation de produits agricoles, lorsque ces activités, accomplies sous l’autorité d’un exploitant agricole, constituent le prolongement direct de l’acte de production, bénéficient d’une exonération dégressive de charges sociales patronales.
 
@@ -7420,7 +7225,6 @@ Le coût de la mesure est compensé intégralement, à la MSA et à l’UNEDIC a
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Soutien aux associations de protection animale et aux refuges Programme n° 382 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7435,7 +7239,6 @@ Créé en 2023, le programme 382 « Soutien aux associations de protection anim
 ##### INDICATEUR 1.1 : Nombre de conventions signées avec des associations de protection animale
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Soutien aux associations de protection animale et aux refuges Objectifs et indicateurs de performance Programme n° 382 215 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7458,7 +7261,6 @@ Créé en 2023, le programme 382 « Soutien aux associations de protection anim
 Il s’agit d’un nouvel indicateur conçu pour éclairer la performance du programme 382, créé en loi de finances 2023. La cible a été fixée à 2 pour les prochaines années.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien aux associations de protection animale et aux refuges Programme n° 382 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7487,7 +7289,6 @@ Il s’agit d’un nouvel indicateur conçu pour éclairer la performance du pro
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 Soutien aux associations de protection animale et aux refuges Présentation des crédits et des dépenses fiscales Programme n° 382 217 -->
 
 <!-- tableau id=p217-t227 pages=217 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -7523,7 +7324,6 @@ Il s’agit d’un nouvel indicateur conçu pour éclairer la performance du pro
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien aux associations de protection animale et aux refuges Programme n° 382 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -7539,7 +7339,6 @@ Il s’agit d’un nouvel indicateur conçu pour éclairer la performance du pro
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Soutien aux associations de protection animale et aux refuges Justification au premier euro Programme n° 382 219 -->
 
 ### Dépenses pluriannuelles
 
@@ -7575,7 +7374,6 @@ Totaux 1 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien aux associations de protection animale et aux refuges Programme n° 382 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -7615,7 +7413,6 @@ Les opérations de retrait d’animaux maltraités en application de l’article
 Depuis quelques années, le nombre d’animaux concernés augmente, générant un coût de plus en plus important qui met en difficulté financière certaines APA. L’enveloppe budgétaire du programme 382 permettra de couvrir en partie, à la demande des APA, des frais relatifs à la capture et au transport des animaux ainsi que les frais vétérinaires qui interviennent dans la perspective du retrait (expertise, soins, euthanasie, etc.). De plus, l’enveloppe budgétaire permettrait une prise en charge des frais de garde pour les animaux de rente, et ce jusqu’à l’ordonnance de placement des animaux (article 99-1 du code de procédure pénale).
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Soutien aux associations de protection animale et aux refuges Justification au premier euro Programme n° 382 221 -->
 
 ##### Dépenses d’intervention : 500 000 € AE=CP
 

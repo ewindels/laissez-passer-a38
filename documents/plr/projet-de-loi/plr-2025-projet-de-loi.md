@@ -125,12 +125,10 @@ et par M. David AMIEL Ministre de l’action et des comptes publics
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # Un résultat 2025 marqué par une amélioration du solde public et s’inscrivant pleinement dans la trajectoire de redressement des comptes publics
 
@@ -155,7 +153,6 @@ Plusieurs annexes au présent projet de loi valorisent les données issues de la
 En outre, un dispositif de datavisualisation, accessible sur le site budget.gouv.fr, permet de prendre plus facilement connaissance du contenu des comptes de l’État. Il donne accès à une version illustrée du bilan et du compte de résultat de l’État, ainsi qu’à une lecture par missions budgétaires.
 
 <!-- p. 8 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### Une exécution marquée par un pilotage transparent et renforcé de la dépense et des recettes fiscales dynamiques
 
@@ -164,7 +161,6 @@ La gestion 2025 a débuté dans des conditions exceptionnelles, marquées par l�
 L’année 2025 s’est également distinguée par un changement de méthode, reposant sur trois fondements. D’abord, une méthode de suivi plus transparente a été définie dans le cadre du Plan d’action pour améliorer le pilotage des finances publiques présenté le 3 mars 2025, avec, notamment, la mise en place d’un comité d’alerte des finances publiques : il a permis de partager, en temps réel, à la fois les constats relatifs à l’exécution en cours et la nécessité de mettre en œuvre sans délai des mesures de régulation budgétaire, sur l’État et l’ensemble de la dépense publique. Ensuite, dans ce cadre plus ouvert, la gestion rigoureuse des dépenses a été renforcée. À ce titre, face à la dégradation du contexte macro-économique, notamment la révision à la baisse de l’hypothèse de croissance 2025 (0,7 %, contre 0,9 % en LFI pour 2025), des mesures de régulation ont été mises en œuvre dès le mois d’avril. Un pilotage actif tout au long de l’année a permis de limiter l’exécution sur le périmètre des dépenses de l’État (PDE) à 488,2 Md€, dans l’épure de la LFI (+0,4 Md€). Enfin, des prévisions prudentes ont été retenues pour la construction des textes financiers initiaux : c’est notamment le cas s’agissant de la prévision de recettes, qui permet in fine de constater des résultats en ligne avec les prévisions initiales, voire légèrement supérieurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### Chiffres clés (en Md€)
 
@@ -179,7 +175,6 @@ Résultat patrimonial - 128,1
 Solde en comptabilité nationale
 
 <!-- p. 10 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # 1. En 2025, le déficit public s’établit à 5,1 %, et le ratio de dette à 115,6 % du PIB
 
@@ -196,7 +191,6 @@ En 2025, l’économie mondiale a été marquée par un durcissement significati
 En dépit de ce choc tarifaire, la demande mondiale adressée à la France a fortement augmenté en 2025 (+ 4,1 %, après + 1,0 %). Le commerce mondial et l’activité mondiale ont fait preuve de résilience (+ 4,3 % et + 3,3 % respectivement), soutenus au 1er trimestre 2025 par les stratégies d’anticipation avant l’entrée en vigueur des nouveaux droits de douane américains, ainsi que par le dynamisme de l’investissement dans les technologies liées à l’intelligence artificielle. La demande mondiale adressée à la France a toutefois été légèrement moins dynamique que le commerce mondial, en raison d’une moindre exposition des exportations françaises au dynamisme des importations asiatiques.
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### La croissance française s’est avérée résiliente
 
@@ -209,7 +203,6 @@ Après plusieurs années très dynamiques, l’emploi a ralenti en 2025, dans un
 La consommation des ménages a moins soutenu l’activité qu’anticipé (+ 0,4 %, contre + 1,3 % dans le RESF 2025). Sa croissance est restée peu allante, dans un contexte de regain de l’incertitude, tant nationale qu’internationale. Le revenu disponible brut des ménages a également été moins favorable à la consommation qu’anticipé, pénalisé par une moindre croissance des revenus d’activité, davantage consommés. Pour autant, la faible inflation a permis au pouvoir d’achat de résister. Il s’est établi légèrement en-dessous de la prévision du RESF (+ 0,6 %, contre + 0,8 % dans le RESF). Le taux d’épargne a légèrement augmenté à 18,3 % (+ 0,7 point au-dessus de la prévision).
 
 <!-- p. 12 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La contribution de l’investissement privé à la croissance a été conforme à la prévision du RESF. Sa composition a toutefois été différente : alors que le RESF faisait l’hypothèse d’une reprise de l’investissement plus forte pour les entreprises que pour les ménages, l’investissement des ménages a davantage rebondi qu’attendu (à + 0,8 %), dynamisé par une reprise du marché de l’ancien puis par un redémarrage des mises en chantiers de logements neufs. L’investissement des ménages a été facilité par de meilleures conditions de financement, conséquence de la politique de desserrement monétaire de la Banque centrale européenne. À l’inverse, le rebond de l’investissement des entreprises a été plus tardif qu’attendu au RESF (+ 0,2 %, contre + 0,6 % au RESF), reflétant notamment le regain de l’incertitude nationale et internationale. À partir de la mi-2025, l’investissement des sociétés non financières a redémarré, dans un contexte de stabilisation du niveau d’incertitude.
 
@@ -226,7 +219,6 @@ La baisse du déficit par rapport à 2024 résulte d’une amélioration de 0,9 
 Ainsi, en dépit d’une hausse de la charge de la dette et des dépenses militaires, rendues nécessaires par les évolutions géopolitiques, qui ont nécessité un désajustement de - 0,3 point de PIB potentiel, la dépense publique a été maitrisée. Ainsi, la maîtrise des crédits des ministères hors défense et des dépenses des collectivités locales contribue pour + 0,3 point à l’amélioration de l’ajustement structurel ; l’extinction des mesures exceptionnelles qui avaient été engagées face à la crise énergétique de 2022 et la maîtrise de l’évolution des prestations santé et chômage notamment du fait de la montée en charge de la réforme sur la contra-cyclicité de l’assurance-chômage, contribuent pour + 0,2 point. Les mesures de la LFI en recettes ont également contribué à ce redressement, pour + 0,5 point.
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p013-t143 pages=13 -->
 | 2024 2025 Solde des administrations publiques (Md€) | 2024 2025 Solde des administrations publiques (Md€) | 2024 2025 Solde des administrations publiques (Md€) |
@@ -251,7 +243,6 @@ Ainsi, en dépit d’une hausse de la charge de la dette et des dépenses milita
 La dette des administrations publiques au sens du Traité de Maastricht s’est établie à 115,6 % du PIB fin 2025, en augmentation par rapport à 2024 où elle s’établissait à 112,6 % du PIB.
 
 <!-- p. 14 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # 2. Un déficit en diminution par rapport aux prévisions
 
@@ -275,7 +266,6 @@ Par rapport à la prévision de la LFI, le solde budgétaire est en amélioratio
 Par rapport à la prévision de la loi de finances de fin de gestion (LFG), le solde budgétaire est en amélioration de + 7,4 Md€. Cette amélioration s’explique principalement par une hausse des recettes fiscales nettes de + 3,1 Md€, portée par des recettes plus importantes qu’anticipé au titre de l’impôt sur les sociétés net (+ 1,7 Md€) et de la part État de la TVA nette (+ 1,6 Md€), et par une augmentation des recettes non fiscales (+ 0,9 Md€), en raison notamment des recettes d’amendes prononcées par les autorités de la concurrence en fin d’année (+ 0,4 Md€) et de la hausse des dividendes et recettes assimilées (+ 0,2 Md€). Le solde exécuté des comptes spéciaux contribue également, à hauteur de + 2,5 Md€, à cette amélioration par rapport à la prévision de la loi de finances de fin de gestion, sous l’effet d’une amélioration du compte de concours financiers N Avances aux collectivités territoriales O (+ 0,8 Md€), du compte de commerce N Soutien financier au commerce extérieur O (+ 0,5 Md€) et du compte d’affectation spéciale N Pensions O (+ 0,4 Md€). Enfin, une baisse des dépenses du budget général contribue à un solde budgétaire moins dégradé à hauteur de 0,9 Md€, en lien notamment avec une charge de la dette inférieure à la prévision (- 0,4 Md€) et un pilotage resserré en fin de gestion des crédits budgétaires des ministères (- 0,2 Md€).
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Évolution du solde budgétaire de 2014 à 2025 (en Md€)
 
@@ -326,7 +316,6 @@ Le résultat patrimonial de l'exercice 2025 se dégrade de 7,1 Md€ par rapport
 Les charges de fonctionnement nettes de l’État s’élèvent à 242,4 Md€ en 2025 et augmentent de 5,1 Md€ par rapport à 2024. Cette hausse résulte principalement de l’augmentation des charges de personnel (+ 2,5 Md€) en raison, notamment, de la revalorisation des pensions intervenue au 1er janvier 2025.
 
 <!-- p. 16 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les charges d’intervention nettes de l’État augmentent de 14,9 Md€ et s’élèvent à 185,0 Md€. Cette évolution est principalement liée à la diminution des produits d’intervention (- 24,4 Md€), reflet de la baisse des reprises sur provisions et sur dépréciations (- 18,7 Md€) par rapport à 2024, année de fortes reprises de provisions du fait de l’extinction des boucliers tarifaires gaz et électricité créés pour limiter les effets de la hausse des prix de l’énergie. Les transferts aux entreprises, comptabilisés au sein des charges d’intervention, diminuent quant à eux de 18,8 Md€, essentiellement en raison de la régularisation et de la réévaluation par la commission de régulation de l’énergie des charges afférentes aux boucliers tarifaires au titre d’exercices antérieurs.
 
@@ -345,7 +334,6 @@ Les produits régaliens nets s’élèvent à 340,6 Md€ et augmentent de 16,3 
 - l’augmentation du produit des amendes, prélèvements divers et autres pénalités (+ 1,0 Md€).
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Cette augmentation des produits régaliens nets est légèrement atténuée par une baisse de l’impôt sur les sociétés (- 1 Md€) et par une légère hausse des prélèvements sur recettes de l’État au profit de l’Union européenne (+ 0,7 Md€).
 
@@ -380,7 +368,6 @@ En 2025, l’actif de l’État augmente de 19,4 Md€ par rapport à l’exerci
 Les charges constatées d’avance (reprises dans la ligne H autres I) progressent de 9,9 Md€ principalement sous l’effet de la hausse des décotes constatées sur les émissions d’OAT.
 
 <!-- p. 18 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La trésorerie active s’établit à 22,9 Md€ et diminue de 15,1 Md€ en 2025 en raison de la baisse des créances résultant des opérations à court terme de l’État (- 14,2 Md€) et de celle des fonds bancaires et fonds en caisse (- 1,2 Md€).
 
@@ -395,7 +382,6 @@ L’augmentation des provisions pour risques et charges (+ 6,0 Md€) s’expliq
 De ces évolutions de l’actif et du passif résulte une dégradation de la situation nette de l’État de 116,1 Md€, qui s’établit à - 2 116 Md€ en 2025.
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2.2.3 L’écart entre le solde budgétaire et le résultat patrimonial s’explique principalement par des différences de fait générateur en matière de dépenses et de recettes
 
@@ -450,7 +436,6 @@ Les éléments particulièrement significatifs sont les suivants :
 - Des décalages entre charges et dépenses (- 12,8 Md€). En comptabilité patrimoniale, les provisions pour risques et charges permettent d’évaluer les obligations de l’État vis-à-vis de tiers qui provoqueront, de façon certaine ou probable, une sortie future de ressource sans que le montant ou l’échéance ne puissent être fixés de manière précise. En 2025, la hausse de la provision au titre de la participation de la France au budget de l’Union européenne 2026 a une incidence négative sur le résultat patrimonial (- 5,1 Md€). Par ailleurs, les charges à payer permettent de retracer les obligations de l’État dès leur naissance, et ce même si aucune facture n’a encore été comptabilisée. Elles apportent un éclairage sur les dépenses futures auxquelles l’État devra faire face. Ainsi, les charges à payer contribuent, en 2025, à une forte diminution du résultat patrimonial, en particulier celles au titre des intérêts courus sur OAT (- 4,1 Md€) ;
 
 <!-- p. 20 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - Des décalages entre produits et recettes (- 10,1 Md€) dont l’incidence des impôts recouvrés par acomptes ;
 
@@ -491,7 +476,6 @@ Le tableau ci-dessous illustre le poids de la dette financière de l’État dan
 [^1]: 1 000
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p021-t071 pages=21 -->
 | (en Md€) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 2023 2024 2025 |  |  |  |
@@ -507,7 +491,6 @@ Le tableau ci-dessous illustre le poids de la dette financière de l’État dan
 Le compte général de l’État recense les engagements hors bilan donnés par l’État, qui n’ont d’impact ni sur le bilan, ni sur le compte de résultat, mais sont des passifs éventuels et, partant, des dépenses futures potentielles, qui correspondent à des obligations incombant à l’État. Ce dernier est également amené à recevoir des engagements représentant des actifs futurs potentiels.
 
 <!-- p. 22 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Au 31 décembre 2025, les principaux engagements hors bilan sont :
 
@@ -546,7 +529,6 @@ l'État
 Le détail des différents engagements hors bilan de l’État et leur évolution figurent, dans les notes 22 à 26 du compte général de l’État annexé à la présente loi.
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2.2.6 Évolution comparée des résultats depuis 2023
 
@@ -594,7 +576,6 @@ L’écart entre les deux soldes recouvre tout d’abord les opérations budgét
 - En 2025, la plupart des prises de participations de l’État nettes des cessions n’ont pas d’effet sur le besoin de financement de l’État en comptabilité nationale mais contribuent à dégrader le solde budgétaire. Il s’agit principalement de la participation de l’État à l’augmentation de capital de l’Imprimerie nationale et d’Eutelsat (+ 1,6 Md€ sur le solde de comptabilité nationale par rapport au solde budgétaire). À l’inverse, une partie des dividendes versés à l’État est requalifiée en reprise de participation en comptabilité nationale (- 0,6 Md€ sur le solde de comptabilité nationale par rapport au solde budgétaire).
 
 <!-- p. 24 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - Les décaissements au titre des prêts sont enregistrés comme des prêts consentis et non comme des dépenses, ce qui améliore le solde de comptabilité nationale par rapport au solde budgétaire. À l’inverse, les encaissements au titre des remboursements de prêts consentis par l’État, notamment celui du prêt bilatéral accordé à la Grèce (1,1 Md€), ne constituent pas des recettes et dégradent donc le solde en comptabilité nationale par rapport au solde budgétaire.
 
@@ -621,7 +602,6 @@ développement.
 - Par ailleurs, l’ajustement total sur les intérêts en comptabilité nationale passe de + 5,6 Md€ en 2024 à - 0,2 Md€ en 2025, entraînant une légère dégradation du solde en comptabilité nationale par rapport à la comptabilité budgétaire. Il inclut pour l’essentiel :
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 o la correction relative aux charges d’indexation des obligations assimilables du
 
@@ -642,7 +622,6 @@ nationale de 4,7 Md€ en 2025 (contre - 6,1 Md€ en 2024). La diminution est m
 Les zones non interconnectées (ZNI) sont des zones non rattachées au réseau métropolitain. Elles nécessitent ainsi des modes spécifiques d’approvisionnement en électricité, souvent peu rentables pour les opérateurs. Afin de garantir l’égalité d’accès à l’énergie, les surcoûts de ce dispositif sont financés au sein des dépenses N Charges de service public de l’énergie O (CSPE). Depuis juillet 2025, les opérations liées à ce dispositif ne transitent plus par le budget général de l’État et n’affectent donc plus le solde budgétaire. Elles sont cependant reprises en dépenses en comptabilité nationale, ce qui dégrade le solde pour environ 1 Md€.
 
 <!-- p. 26 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # 3. Un rendement des recettes dynamique et supérieur aux prévisions
 
@@ -672,7 +651,6 @@ Par rapport à la prévision sous-jacente à la LFI, les recettes fiscales nette
 - À l’inverse, les recettes de la part État de la TVA nette enregistrent une moins-value de - 3,4 Md€, en raison de moindres recettes brutes de TVA avant reversements, notamment du fait de la composition de la croissance et de l’évolution différenciée des emplois taxables soumis à des taux différents de TVA, l’absence d’application de la mesure nouvelle de baisse du seuil de la franchise en base de TVA en 2025 qui a été annulée en LFI 2026 et le report à mi-année de l’entrée en vigueur des suppressions des taux réduits sur les abonnements de gaz et d’électricité.
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Par rapport à la prévision sous-jacente à la LFG, les recettes fiscales nettes s’améliorent de + 3,1 Md€. Cette amélioration est portée principalement par les évolutions suivantes :
 
@@ -706,7 +684,6 @@ Par rapport à l’exécution 2024, les recettes fiscales nettes, en 2025, s’a
 - La rebudgétisation des fractions de la taxe sur les transactions financières (TTF) et de la taxe de solidarité pour les billets d’avions (TSBA), auparavant affectées au Fonds de solidarité pour le développement (FSD) pour + 0,7 Md€.
 
 <!-- p. 28 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Évolution des recettes fiscales nettes de 2014 à 2025 (en Md€)
 
@@ -761,7 +738,6 @@ Par rapport à la prévision de la LFI, les recettes non fiscales sont en hausse
 Par rapport à la prévision de la LFG, les recettes non fiscales marquent une plus-value de + 0,9 Md€, en raison notamment d’une hausse des produits des amendes, sanctions, pénalités et frais de poursuites (+ 0,4 Md€) compte tenu, essentiellement, de l’augmentation des recettes des amendes prononcées par les autorités de la concurrence (+ 0,5 Md€).
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Évolution des recettes non fiscales de 2014 à 2025 (en Md€)
 
@@ -810,7 +786,6 @@ Le solde des comptes spéciaux s’est élevé à - 2,3 Md€.
 Par rapport à la prévision de la LFI, le solde des comptes spéciaux s’améliore de + 0,5 Md€. Cette évolution procède principalement d’une hausse du solde des comptes de concours financiers (CCF ; + 2,0 Md€), portée par le CCF N Avances aux collectivités territoriales O (+ 0,8 Md€), et le CCF N Prêts à des États étrangers O (+ 1,3 Md€), essentiellement du fait de la décision de la Grèce de rembourser par anticipation les échéances au titre du capital de prêts qui lui ont été accordés par la France. Cette évolution est atténuée par la dégradation du solde des comptes d’affectation spéciale (CAS ; - 2,2 Md€), notamment du fait du CAS
 
 <!-- p. 30 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 N Participations financières de l’État O (- 2,2 Md€), en raison du financement d’opérations en capital par la mobilisation du solde comptable excédentaire du compte.
 
@@ -847,7 +822,6 @@ dont solde des comptes de commerce
 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # 4. Des dépenses maîtrisées et en ligne avec la loi de finances initiale pour 2025
 
@@ -891,7 +865,6 @@ Cette norme permet d’appréhender les dépenses sur lesquelles des arbitrages 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### Un pilotage transparent et resseré de la dépense depuis la période des services votés jusqu’à la fin de la gestion
 
@@ -918,7 +891,6 @@ Les annulations du décret ont principalement porté sur les missions suivantes 
 -la mission N Justice O, pour - 139,1 M€ en CP.
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Afin de préserver des marges de gestion pour un pilotage actif de la dépense, il a été procédé à un premier surgel concomitant à cette annulation et du même ordre de grandeur, visant à ralentir la dépense et à reconstituer une réserve de précaution à un niveau cohérent avec l’ampleur des aléas identifiés sur l’exercice.
 
@@ -949,7 +921,6 @@ Sur le périmètre des dépenses de l’État, l’atterrissage en ligne avec la
 - la mission N Enseignement scolaire O (- 0,3 Md€), du fait notamment du montant cumulé des annulations de crédits lors du décret d’annulation d’avril et en loi de fin de gestion, au regard des conditions d’exécution sur l’année.
 
 <!-- p. 34 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 À l’inverse, des dépassements par rapport à la LFI ont été constatés sur certains périmètres, du fait de besoins constatés en gestion, notamment :
 
@@ -968,7 +939,6 @@ Les reports de crédits poursuivent leur diminution pour s’établir à un nive
 Le niveau des reports entrants sur 2026 s’établit à 9,8 Md€ de CP (reports généraux et de fonds de concours), contre 16,8 Md€ en 2025, soit une diminution de - 42 %. Ils s’établissaient à 23,5 Md€ en 2024, 29 Md€ en 2023 et 29,3 Md€ en 2022. Ainsi, le niveau des reports retrouve le niveau frictionnel d’avant crise sanitaire, après retraitement des reports issus du plan de relance, qui s’établissent à 2,5 Md€, et qui ont vocation à s’apurer progressivement.
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Reports entrants depuis 2018
 
@@ -1051,7 +1021,6 @@ Concernant plus spécifiquement les reports généraux (hors fonds de concours) 
 [^1]: 1 Le taux d’exécution de la LFI sur le budget général de l’État est en hausse de 1,3 points par rapport à 2024 (99,2 % en 2025 contre 97,8 % en 2024).
 
 <!-- p. 36 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Reports entrants sur le budget général (hors budget annexes et comptes spéciaux)
 
@@ -1126,7 +1095,6 @@ Les ouvertures brutes se sont élevées à 3,1 Md€ en AE et 3,2 Md€ en CP su
 - N Engagements financiers de l’État I (+ 0,4 Md€), du fait de la sinistralité des prêts garantis par l’État en 2025 ;
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - N Défense O (+ 0,3 Md€), compte tenu des engagements pris en loi de programmation militaire, notamment la couverture des surcoûts opérationnels ;
 
@@ -1172,7 +1140,6 @@ Les ouvertures brutes se sont élevées à 3,1 Md€ en AE et 3,2 Md€ en CP su
 À ces mesures se sont ajoutées des mesures de gestion à caractère réglementaire. Celles-ci peuvent être classées en deux groupes.
 
 <!-- p. 38 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 4.4.1 Les modifications affectant la répartition des crédits
 
@@ -1211,7 +1178,6 @@ Les reports de crédits N entrants O, reportés de 2024 vers 2025, se sont étab
 Les reports de crédits N sortants O vers 2026 se sont établis à 9,8 Md€ en CP (cf. supra).
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### L’évolution des restes à payer, des charges à payer et des dettes fournisseurs
 
@@ -1234,7 +1200,6 @@ La forte baisse des restes à payer entre 2024 et 2025 (- 137,6 Md€) est port�
 -Une baisse de - 5,9 Md€ des restes à payer des autres missions, notamment sous l’effet notamment de l’apurement progressif de restes à payer des missions N Investir pour la France de 2030 O et N Plan de relance O.
 
 <!-- p. 40 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### Restes à payer (Md€)
 
@@ -1287,7 +1252,6 @@ En miroir, les restes-à-payer de la mission N Écologie, développement et mobi
 La hausse des restes à payer entre 2024 et 2025 sur la mission N Économie O porte principalement sur le programme 134 N Développement des entreprises et régulations O
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 (+ 1,3 Md€). Celle-ci s’explique par la consommation d’autorisations d’engagement (AE) à hauteur de 1,3 Md€ au titre de l’appel d’offre N Grands Projets Industriels de Décarbonation O (GPID), sans consommation de crédits de paiement (CP) à ce stade, les premiers décaissements étant attendus pour 2028. Les autres programmes de la mission enregistrent des baisses mineures.
 
@@ -1312,7 +1276,6 @@ Les restes à payer de la mission N Plan de relance O s’élèvent à 3,1 Md€
 Les restes à payer de la mission ont baissé de près de -2 Md€ entre 2024 et 2025, en raison de la clôture progressive des dispositifs relance et des travaux d’apurement d’engagements réalisés en 2025 auprès des ministères et opérateurs, qui permettent de fiabiliser les restes à payer des dispositifs au regard de leur exécution prévisionnelle.
 
 <!-- p. 42 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### H Écologie, développement et mobilité durables I (- 1,8 Md€)
 
@@ -1360,7 +1323,6 @@ L’évolution des charges à payer (CAP) et dettes fournisseur en 2025 est en h
 La principale augmentation sur la mission concerne les charges à payer du programme 172 N Recherches scientifiques et technologiques pluridisciplinaires O (+ 295,8 M€). Cette évolution s’explique par la progression du montant des charges à payer de l’Agence nationale de la recherche pour le dispositif N programmation O qui passe de 1,3 Md€ en 2024 à 1,6 Md€ en 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les charges à payer du programme 192 N Recherche et enseignement supérieur en matière économique et industrielle O augmentent de + 284 M€ entre 2024 et 2025. Cette évolution s’inscrit dans le cadre des opérations de réconciliation État/Sécurité sociale (ACOSS) et plus précisément au titre du dispositif N Jeunes entreprises innovantes O.
 
@@ -1389,7 +1351,6 @@ La variation entre 2024 et 2025 porte à titre principal sur le programme 183 N 
 Pour le programme 379, la part de ces recettes au titre du N Ségur investissement O (déterminée en fonction de la part des dépenses du Ségur au sein du PNRR) fait l’objet d’un reversement à la sécurité sociale via ce programme, sous réserve de la bonne atteinte des cibles et jalons économiques inscrits dans le plan. La Caisse nationale de solidarité pour l’autonomie (CNSA) a financé les projets d’investissements individuels en respectant la chronique de reversement initiale globale des fonds européens. Or, cette trajectoire a été revue en 2025, ce qui explique la variation de + 13,4 M€ entre 2024 et 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### H Cohésion du territoire I (+ 0,2 Md€)
 
@@ -1412,7 +1373,6 @@ L’augmentation des dépenses obligatoires de + 64 M€ sur la mission N Défen
 En ce qui concerne le programme 146 N Équipement des forces O, l’augmentation des dettes fournisseurs s’explique par la poursuite de l’effort de régénération, de modernisation et de recomplètement des capacités des armées, par un niveau record de commandes passées en 2025 et enfin un volume significatif de livraisons d’équipements dans les forces. Plusieurs de ces livraisons sont en effet arrivées tardivement dans l’année ou dans une période ne permettant plus leur comptabilisation par les services concernés en 2025 (certificat fourni tardivement, délai de traitement…).
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 En ce qui concerne le programme 178 N Préparation et emploi des forces O, l’augmentation des dettes fournisseurs s’explique majoritairement par les objectifs de disponibilité des matériels nécessaires pour assurer les fonctions stratégiques et d’emploi des forces, dans un contexte géopolitique international (flanc oriental de l’Europe, proche et Moyen-Orient, ou la déclinaison sur le territoire national) nécessitant la réorientation permanente des moyens, y compris en fin de l’année.
 
@@ -1441,7 +1401,6 @@ L’augmentation sur le programme 235 N Sûreté nucléaire et radioprotection O
 44
 
 <!-- p. 46 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p046-t152 pages=46 -->
 | (en M€) | Prévisions des lois de finances initiale et de fin de gestion | Décrets d'annulation n° 2025-317 du 4 avril 2025 | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
@@ -1477,7 +1436,6 @@ L’augmentation sur le programme 235 N Sûreté nucléaire et radioprotection O
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p047-t171 pages=47 -->
 | Répartitions | Répartitions | Répartitions | Répartitions | Fonds de concours et attributions de produits | Modifications de crédits liées à des plus-values de recettes | Recyclage d'AE | Crédits ouverts | Crédits ouverts | Reports à la gestion suivante | Reports à la gestion suivante | Situation avant l'intervention du projet de loi relatif aux résultats de la geston et portant approbations des comptes de l'année | Situation avant l'intervention du projet de loi relatif aux résultats de la geston et portant approbations des comptes de l'année |  | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la | Projet de loi relatif aux résultats de la |
@@ -1500,7 +1458,6 @@ L’augmentation sur le programme 235 N Sûreté nucléaire et radioprotection O
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### L’évolution de la masse salariale et des emplois
 
@@ -1541,7 +1498,6 @@ Les sous-consommations concernent principalement :
 Le principal dépassement de crédits concerne le ministère des Armées et des anciens combattants (+ 0,21 Md€) en raison de surcoûts opérationnels en lien avec les dispositions de la loi de programmation militaire.
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p049-t087 pages=49 -->
 - **Titre** : Évolution de la masse salariale
@@ -1607,7 +1563,6 @@ Total général 0 1 965 630 2 008 200 0 1 985 329 -22 870 19 700
 Le plafond des autorisations d’emplois en LFI 2025 s’établissait à 2 008 200 équivalents temps plein travaillés (ETPT), y compris les budgets annexes.
 
 <!-- p. 50 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La consommation d’emplois constatée au cours de l’année 2025 s’établit à 1 985 329 ETPT. Elle est inférieure de - 22 870 ETPT au maximum autorisé par la LFI et progresse de 19 700 ETPT par rapport à la consommation constatée en 2024, notamment en raison de l’achèvement de l’intégration des accompagnants des élèves en situation de handicap (AESH) dans la masse salariale du ministère de l’Éducation nationale, ces derniers étant précédemment rémunérés sur crédits hors titre 2 par les établissements scolaires.
 
@@ -1725,7 +1680,6 @@ création de l’ASNR issue de la fusion de l’IRSN et de l’ASN ;
 [^6]: 6 719 3 054 2 908
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 o + 18 390 ETPT au titre de mesures de périmètre, portant en majorité sur le
 
@@ -1768,7 +1722,6 @@ L’écart entre la consommation des emplois et le plafond d’emplois autorisé
 En 2025, la vacance sous plafond – c’est-à-dire l’écart entre les plafonds d’emplois votés par le Parlement pour chaque ministère et la consommation effective des emplois – s’établit à 1,1 % pour l’ensemble du budget général.
 
 <!-- p. 52 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### L’évolution de la dette de l’État vis-à-vis de la sécurité sociale
 
@@ -1821,7 +1774,6 @@ La mission H Solidarité, insertion et égalité des chances I voit son solde pa
 [^254]: 254 368 59 371 650 871 981 891
 
 <!-- p. 53 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les transferts financiers de l’État aux collectivités territoriales en 2025
 
@@ -1850,7 +1802,6 @@ S’agissant du programme 122, l’exécution s’est élevée en 2025 à 341 M�
 -une hausse de + 50 M€ en AE et CP, correspondant à l’abondement exceptionnel de la DCT Corse en LFI 2025 ;
 
 <!-- p. 54 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 -une hausse de + 8 M€ en AE et + 12 M€ en CP sur le fonds violences urbaines, dispositif exceptionnel qui est monté en charge depuis sa création en LFG 2023 ;
 
@@ -1877,7 +1828,6 @@ Cette hausse résulte de plusieurs facteurs, dont principalement :
 La fraction de TVA versée aux régions en substitution à la DGF s’élève à 5 172 M€. Ce montant est connu depuis début 2025 en conséquence de l’application, pour l’exercice 2025, du gel de la fraction sur le montant dû au titre de 2024.
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p055-t087 pages=55 -->
 - **Titre** : Concours financiers de l’État aux collectivités locales en 2025 (AE, en M€)
@@ -1920,7 +1870,6 @@ La fraction de TVA versée aux régions en substitution à la DGF s’élève à
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p056-t066 pages=56 -->
 | Prélèvements sur les recettes de l'Etat au profit des collectivités territoriales - Exécution (en M€) | Exécution 2024 | Exécution 2025 | Ecart exécution 2024-2025 |
@@ -1929,7 +1878,6 @@ La fraction de TVA versée aux régions en substitution à la DGF s’élève à
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### L’évolution de la contribution au budget européen
 
@@ -2014,7 +1962,6 @@ Exécuté
 [^15]: 15 000
 
 <!-- p. 58 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### La performance publique en 2025
 
@@ -2055,7 +2002,6 @@ En outre, le dispositif d’évaluation de la qualité de la dépense s’est en
 Enfin, depuis fin 2025 une nouvelle datavisualisation de la performance est disponible sur le site data.economie.gouv. Il s’agit d’une représentation graphique et interactive des indicateurs de performance et permet un filtre par mission, programme et nature d’indicateur (verts ou genrés). Elle permet ainsi au Parlement et aux citoyens de s’approprier les résultats de l’action publique en amont du débat sur le projet de loi relatif aux résultats de la gestion et portant approbation des comptes.
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Présentation des dépenses favorables, mixtes et défavorables pour l’exécution 2025 du budget de l’État selon la méthodologie du H budget vert I
 
@@ -2074,7 +2020,6 @@ Le volume de dépenses favorables à l’environnement (crédits budgétaires et
 [^2]: 2 Les chiffres sont présentés au format de la LFI 2025 afin d’être comparables, les mouvements de transfert et de périmètres pouvant intervenir d’une année sur l’autre sont ainsi neutralisés. Les chiffres de l’exécution sont retraités des fonds de concours et attributions de produits pour les rendre comparables à ceux de la LFI.
 
 <!-- p. 60 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - Transports : Cette catégorie porte 5,6 Md€ de dépenses favorables, soit un niveau stable par rapport à la LFI (- 0,05 Md€). Elles sont principalement constituées d’investissements dans les infrastructures ferroviaires (3,2 Md€), des aides à l’acquisition de véhicules propres avec le financement du bonus écologique qui s’élève à 0,4 Md€, de l’amélioration des réseaux d’infrastructures de transports collectifs (0,3 Md€), ainsi que du soutien aux transports en commun (0,3 Md€) et aux voies navigables (0,2 Md€). Enfin, une partie des taxes affectées à l’Agence de financement des infrastructures de transport de France (AFITF) est cotée N favorable O, l’agence participant au financement des transports collectifs ou à la régénération et à la modernisation des lignes ferroviaires (0,7 Md€).
 
@@ -2089,7 +2034,6 @@ Le volume de dépenses favorables à l’environnement (crédits budgétaires et
 - Industrie : Cette catégorie fait l’objet de 1,5 Md€ de dépenses favorables à l’environnement en exécution 2025, concernant principalement les crédits de la mission N Investir pour la France de 2030 O (1,3 Md€).
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - Action extérieure : Une partie de l’action extérieure de l’État et de l’aide publique au développement est considérée comme favorable à l’environnement, pour 1,2 Md€ en 2025. L’exécution présente une légère baisse de 50 M€ par rapport à la LFI 2025. Les crédits d’aide économique et financière au développement favorables à l’environnement correspondent notamment à la contribution de la France à des fonds multilatéraux orientés vers la protection de l’environnement.
 
@@ -2104,7 +2048,6 @@ Les dépenses mixtes s’établissent à 2,4 Md€ en 2025, soit une stabilité 
 Les dépenses défavorables à l’environnement atteignent 2,6 Md€ en 2025, en diminution de 0,3 Md€ par rapport à la LFI. Il s’agit principalement du mécanisme de solidarité avec les zones non-interconnectées (1 Md€), du soutien à l’exploitation de la navigation aérienne (0,4 Md€) et du soutien à l’exploration spatiale (0,6 Md€).
 
 <!-- p. 62 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### Graphique : répartition des dépenses favorables, mixtes et défavorables à l’environnement sur le périmètre des dépenses de l’État en exécution 2023, exécution 2024, LFI 2025 et exécution 2025, par secteur.
 
@@ -2227,7 +2170,6 @@ Les dépenses défavorables à l’environnement atteignent 2,6 Md€ en 2025, e
 Exec 2023 Exec 2024 LFI 2025 Exec 2025 Exec 2023 Exec 2024 LFI 2025 Exec 2025 Exec 2023 Exec 2024 LFI 2025 Exec 2025
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ### DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001
 
@@ -2254,7 +2196,6 @@ Conformément à l’article 37 modifié de la loi organique relative aux lois d
 -Le cas échéant, l’écart par rapport aux prévisions de soldes de la loi de finances de l’année et de la loi de programmation des finances publiques est indiqué. Il est également indiqué, dans l’exposé des motifs du projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l’année, si les hypothèses ayant permis de calcul du solde structurel sont les mêmes que celles ayant permis de le calculer, pour cette même année, dans le cadre de la loi de finances de l’année et dans le cadre de la loi de programmation des finances publiques.
 
 <!-- p. 64 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 -I – […] arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle : article 1er.
 
@@ -2287,7 +2228,6 @@ L’article 54 de la LOLF modifiée établit la liste des annexes au projet de l
 -3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ;
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 -4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi relative aux résultats de la gestion et portant approbation des comptes de l'année :
 
@@ -2312,7 +2252,6 @@ e) Le montant des dépenses fiscales ;
 ##### 8 – L'avis du Haut Conseil des finances publiques mentionné au I de l’article 62 ;
 
 <!-- p. 66 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Les données chiffrées mentionnées aux 1° à 7° sont publiées sous forme électronique, dans un standard ouvert aisément réutilisable et exploitable par un système de traitement automatisé.
 
@@ -2327,12 +2266,10 @@ Selon les dispositions de l’article 58 de la LOLF modifiée, la mission d’as
 -La certification de la régularité, de la sincérité et de la fidélité des comptes de l’État au regard des règles mentionnées à l’article 30. Cette certification est annexée au projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l’année et accompagnée du compte rendu des vérifications opérées.
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ## ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 68 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ### PROJET DE LOI
 
@@ -2365,7 +2302,6 @@ Décrète :
 Le présent projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l’année 2025, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’action et des comptes publics qui sera chargé d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 69 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ##### Article liminaire
 
@@ -2406,7 +2342,6 @@ La décomposition structurelle du solde public 2025 présentée dans cet article
 Par rapport à l’année 2024, le solde public s’améliorerait en 2025 (+ 0,7 point de PIB), malgré une dégradation du solde conjoncturel (mesuré dans le cadre potentiel de la LPFP) à hauteur de - 0,2 point de PIB. En effet, si la croissance du PIB en volume a résisté en 2025 (+ 0,9 %), elle a évolué à un rythme inférieur à celui de la croissance potentielle de la LPFP (+ 1,35 %).
 
 <!-- p. 70 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 La baisse du déficit par rapport à 2024 résulte d’une amélioration de 0,9 point de PIB potentiel du solde structurel, qui passe de - 5,6 % du PIB à - 4,7 % du PIB. Cette amélioration résulte principalement :
 
@@ -2439,7 +2374,6 @@ Cet écart de déficit structurel a été significativement réduit en 2025 par 
 [^3]: 3 Le passage aux comptes nationaux en base 2020 a dégradé le solde public pour environ - 4 Md€ en 2023 par rapport à la LPFP, du fait du classement de l’Établissement de Retraite additionnelle de la Fonction Publique (ERAFP) en dehors du champ des administrations publiques. Outre cet effet sur le solde, ce changement de base a induit d’importants changements dans le partage dépenses / recettes du fait de (i) l’intégration du compte complet de SNCF Réseau pour 10 Md€ environ de hausse des recettes hors PO et des dépenses, et (ii) un nouveau traitement des corrections R&D pour 4 Md€ environ de hausse des recettes hors PO et des dépenses. Enfin, le passage des comptes nationaux en base 2020 a conduit l’Insee fin mai 2024 à publier une chronique révisée de la croissance du PIB sur les années passées, entrainant une réévaluation de l’écart de production et du partage entre solde conjoncturel et solde structurel.
 
 <!-- p. 71 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 1er
 
@@ -2489,7 +2423,6 @@ II – Le montant définitif des recettes et des dépenses du budget de l’ann�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -2522,12 +2455,10 @@ Hors périmètre des dépenses de l’État, la charge de la dette est inférieu
 Enfin, le solde des opérations des comptes spéciaux (hors FMI) s’établit à - 2,3 Md€ et s’améliore de 0,5 Md€ par rapport à la LFI, et de 2,5 Md€ par rapport à la LFG.
 
 <!-- p. 73 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Cette amélioration est essentiellement portée par les soldes des comptes de concours financiers (+ 2,0 Md€ par rapport à la LFI, + 1,2 Md€ par rapport à la LFG), notamment du fait du compte « Prêts à des États étrangers » (+ 1,3 Md€ par rapport à la LFI), en raison du remboursement anticipé de la Grèce de 1,1 Md€ au titre de prêts accordés en 2010. Cette amélioration par rapport aux prévisions de la LFI est partiellement atténuée par une dégradation du solde du compte d’affectation spéciale (CAS) de 2,2 Md€, du fait de la dégradation du solde du CAS « Participations financières de l’État » à hauteur du même montant. Enfin, les soldes des comptes de commerce enregistrent une amélioration de leur solde de 0,7 Md€ par rapport aux prévisions de la LFI, tandis que les comptes d’opérations monétaires sont conformes aux prévisions.
 
 <!-- p. 74 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 2
 
@@ -2570,7 +2501,6 @@ Le besoin de financement de l’État s’établit in fine à 290,5 Md€ en 202
 Les autres besoins de trésorerie ont été de - 2,8 Md€, contre - 4,8 Md€ anticipé en LFI. Ce montant est négatif car il inclut notamment la neutralisation de la provision annuelle pour indexation du capital des titres indexés, inscrite en dépense dans le déficit budgétaire à financer alors qu’elle ne génère pas de besoin en trésorerie. Cette dépense s’est élevée à 4,9 Md€ en 2025, elle correspond à une provision qui ne sera décaissée que lors du remboursement de chaque titre indexé sur l’inflation.
 
 <!-- p. 75 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Les ressources de financement comprennent en premier lieu 300,0 Md€ d’émissions de titres à moyen et long terme, nettes des rachats, conformément au programme d’émission prévu en LFI. L’endettement de court terme a diminué de 5,2 Md€, contre une hausse de 0,5 Md€ envisagée en LFI.
 
@@ -2583,7 +2513,6 @@ La hausse des taux d’intérêt au cours de l’année 2025 a conduit à consta
 La variation nette de la dette négociable de l’État d’une durée supérieure à un an s’établit à 133,9 Md€ en valeur faciale sur l’année 2025, soit un niveau conforme au plafond fixé par la LFI.
 
 <!-- p. 76 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 3
 
@@ -2642,7 +2571,6 @@ I. – Le compte de résultat de l’exercice 2025 est approuvé tel que présen
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p077-t085 pages=77 -->
 - **Titre** : Tableau des produits régaliens nets :
@@ -2685,7 +2613,6 @@ I. – Le compte de résultat de l’exercice 2025 est approuvé tel que présen
 II. – Le résultat comptable de l’exercice 2025 est affecté au bilan à la ligne « report des exercices antérieurs ».
 
 <!-- p. 78 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -2749,7 +2676,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2025 est appr
 5
 
 <!-- p. 79 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -2764,12 +2690,10 @@ Le résultat patrimonial de l’exercice 2025 s’établit à - 129,5 Md€, soi
 - Le passif de l’État augmente de 135,5 Md€. Cette hausse est essentiellement portée par les dettes financières, qui augmentent de 138,6 Md€ par rapport à fin 2024 pour atteindre 2 787 Md€ au 31 décembre 2025. Les dettes non financières augmentent de 2,4 Md€, principalement du fait d’un repli des produits constatés d’avance (- 10 Md€), reflétant une baisse des primes sur les émissions d’OAT, combiné à une hausse des acomptes encaissés au titre des impôts et taxes (+10,1 Md€), essentiellement la contribution exceptionnelle sur les bénéfices des grandes entreprises (7,5 Md€). Enfin, les provisions pour risques et charges augmentent de 6 Md€ par rapport à 2024, essentiellement du fait de la hausse de la provision pour transfert relative au prélèvement effectué sur les recettes de l’État au titre de la participation de la France au budget de l’Union européenne (+ 5,1 Md€).
 
 <!-- p. 80 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Le passif de l’État augmentant plus vite que son actif mais dans une mesure moindre qu’en 2024, il en résulte une détérioration de 116,1 Md€ de sa situation nette, qui s’établit à - 2 115,9 Md€, contre - 1 999,7 Md€ fin 2024.
 
 <!-- p. 81 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 4
 
@@ -2817,7 +2741,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 2
 
 <!-- p. 82 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p082-t066 pages=82-85 -->
 | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -2962,10 +2885,8 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 86 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2025 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -3148,7 +3069,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -3175,7 +3095,6 @@ L’analyse de l’exécution 2025 montre que les principales missions portant l
 - « Cohésion des territoires » : 23,7 Md€ ;
 
 <!-- p. 91 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 - « Travail, emploi et administration des ministères sociaux » : 20,5 Md€ ;
 
@@ -3194,7 +3113,6 @@ Le résultat de l’exécution budgétaire 2025 par missions et programmes illus
 - l’augmentation de la charge de la dette sur la mission « Engagements financiers de l'État », résultant principalement d’une hausse des charges d’intérêt de la dette de l’État à moyen et long terme.
 
 <!-- p. 92 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 5
 
@@ -3241,7 +3159,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2025 sont
 4
 
 <!-- p. 93 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -3252,7 +3169,6 @@ Le solde du budget annexe « Publications officielles et information administrat
 Au total, les budgets annexes améliorent le solde budgétaire de l’État à hauteur de 536,6 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 6
 
@@ -3299,7 +3215,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 2
 
 <!-- p. 95 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p095-t066 pages=95 -->
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -3337,7 +3252,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2025, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -3376,7 +3290,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2025, p
 4
 
 <!-- p. 97 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p097-t066 pages=97 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) › Annulations de crédits non consommés et non reportés |
@@ -3417,7 +3330,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2025, p
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p098-t066 pages=98 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) › Majorations du découvert |
@@ -3442,7 +3354,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2025, p
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2025 sont arrêtés, à la date du 31 décembre 2025, aux sommes ci-après :
 
@@ -3494,7 +3405,6 @@ b) d’un solde débiteur de 24 000 000,00 € concernant le compte « Prêts et
 c) d’un solde créditeur de 254 000 000 € concernant le compte de commerce « Opérations commerciales des domaines » ;
 
 <!-- p. 100 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 d) d’un solde créditeur de 487 167 559,74 € concernant le compte d’opérations monétaires « Émission des monnaies métalliques » ;
 
@@ -3529,7 +3439,6 @@ Au total, le découvert complémentaire demandé dans la présente loi relative 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 La loi relative aux résultats de la gestion et portant approbation des comptes de l’année procède au report du solde des comptes spéciaux, à l’exception des comptes mentionnés ci-dessous :
 
@@ -3546,7 +3455,6 @@ Sur le compte d’opérations monétaires « Pertes et bénéfices de change »,
 Par ailleurs, s’agissant des comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandées » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 102 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 7
 
@@ -3577,7 +3485,6 @@ Dans l’hypothèse où l’article 3 du présent projet de loi serait adopté, 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 8
 
@@ -3608,7 +3515,6 @@ Dans l’hypothèse où les articles 3 et 7 du présent projet de loi seraient a
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 9
 
@@ -3639,7 +3545,6 @@ Dans l’hypothèse où les articles 3,7 et 8 du présent projet de loi seraient
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 10
 
@@ -3669,7 +3574,6 @@ Dans l’hypothèse où les articles 3, 7, 8 et 9 du présent projet de loi sera
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 11
 
@@ -3692,7 +3596,6 @@ Le compte d’affectation spéciale « Participation de la France au désendette
 Le solde créditeur du compte d’affectation spéciale « Participation de la France au désendettement de la Grèce » est arrêté à un montant de 799 800 000,00 €, apuré par la présente loi.
 
 <!-- p. 107 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Fait à Paris, le
 

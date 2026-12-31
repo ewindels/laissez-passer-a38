@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLF 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -143,7 +140,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 La troisième section comporte une unique action : « Prêts à la société concessionnaire de la liaison express entre Paris et l’aéroport Paris-Charles de Gaulle ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -187,7 +183,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -210,7 +205,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -236,7 +230,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -253,7 +246,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances pour le logement des agents de l'État Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -262,7 +254,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Le programme « Prêts et avances pour le logement des agents de l’État » permet le financement d’avances accordées pour faciliter la location d’un logement à l’étranger par les agents de l’État (action 04).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -287,7 +278,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -310,7 +300,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -323,7 +312,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -337,7 +325,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -396,7 +383,6 @@ Totaux 50 000
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -428,7 +414,6 @@ Les dossiers de demande sont présentés par le ministère dont relève l’agen
 Compte tenu de la diminution du nombre de dossiers constatée ces dernières années, le montant des crédits prévus pour l’exercice 2019 est abaissé à 50 000 €.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -446,7 +431,6 @@ Compte tenu de la diminution du nombre de dossiers constatée ces dernières ann
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -463,7 +447,6 @@ Le programme permet de financer des prêts du Fonds pour le développement écon
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -498,7 +481,6 @@ Mode de calcul : l’indicateur retenu est la moyenne pondérée des effets de l
 Dans un contexte économique dégradé, mais où des financements bancaires significatifs avaient pu être mobilisés, les prêts du Fonds pour le développement économique et social octroyés en 2012 et en 2013 ont généré un effet de levier qui permettait à un euro public investi de mobiliser respectivement 4,5 et 4,2 euros privés. En 2014 et en 2015, l’effet de levier sur capitaux privés a été respectivement de 3 et de 1,4, chaque année du fait de deux prêts importants à effet de levier limité. L’effet levier en 2016 a été revu à 5 au lieu de 0,1 initialement, en raison de l’évolution concernant un prêt d’un montant important, pour lequel les banques ont accepté début 2017 d’apporter un volume de nouveaux financements égal à 4 fois le montant investi par l’État. En 2017, sur la base du seul prêt réalisé, l’effet de levier est de 7,3, soit au-delà de l’objectif de 5.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Plusieurs prêts ont été octroyés au premier semestre 2018, notamment 2 prêts d’un montant cumulé de 90 millions d’euros aux coopératives actionnaires de Presstalis, un prêt CODEFI, et 18 prêts d’un montant cumulé de 1,5 million d’euros environ dans le cadre d’un dispositif ad hoc au bénéfice des entreprises du Calaisis. Sur la base de ces prêts, la prévision pour 2018 est de 3,4. L’objectif pour 2019 et les années à venir demeure un effet de levier d’une valeur de 5.
 
@@ -527,7 +509,6 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 S’agissant de 2019, la prévision est de 80 %, un prêt sur les cinq accordés ayant connu un incident de paiement. Aucun incident n’est pressenti sur les autres prêts. En particulier, le prêt accordé en 2016 dans le cadre du sauvetage de la Fayette Turenne (70 M€) a été remboursé en totalité, et a permis d’éviter un sinistre industriel majeur.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -552,7 +533,6 @@ S’agissant de 2019, la prévision est de 80 %, un prêt sur les cinq accordés
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -575,7 +555,6 @@ S’agissant de 2019, la prévision est de 80 %, un prêt sur les cinq accordés
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -588,7 +567,6 @@ S’agissant de 2019, la prévision est de 80 %, un prêt sur les cinq accordés
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -602,7 +580,6 @@ S’agissant de 2019, la prévision est de 80 %, un prêt sur les cinq accordés
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -638,7 +615,6 @@ Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960 portant 
 Les deux prêts accordés aux coopératives actionnaires de Presstalis en mars 2018, d’un montant cumulé de 90 M€, font l’objet d’un décaissement en 4 tranches. Le versement des dernières tranches pourrait avoir lieu en 2019 et donner lieu à un report de CP de 2018 vers 2019.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -672,7 +648,6 @@ Le prêt du FDES est rémunéré à un taux égal ou supérieur à celui du marc
 Afin de gérer au mieux la sortie de la crise économique, l’État souhaite poursuivre son accompagnement de la restructuration financière et commerciale d’entreprises en difficultés. Une dotation budgétaire de 50 M€ est ainsi prévue pour 2019.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 868 -->
 
 # Prêts et avances pour le développement du commerce avec l'Iran
 
@@ -689,7 +664,6 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite po
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -698,7 +672,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Ce programme a pour objectif de fournir les crédits nécessaires à l’amorçage d’un outil de financement souverain des échanges commerciaux avec l’Iran, alors que les canaux de paiement et les financements privés à destination de cet État sont de plus en plus incertains.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 868 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -723,7 +696,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -741,7 +713,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Prêts et avances pour le développement du commerce avec l'Iran JUSTIFICATION AU PREMIER EURO Programme n° 868 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -755,7 +726,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -788,7 +758,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 869 -->
 
 # Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle
 
@@ -805,7 +774,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -828,7 +796,6 @@ Le besoin de financement, estimé à date à 2,1 Md€, sera couvert :
 - d’autre part par un emprunt pour un montant pouvant aller jusqu’à 1,7 Md€, objet du présent programme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Prêts à la société concessionnaire de la liaison express entre Paris et PROJET ANNUEL DE PERFORMANCES l'aéroport Paris-Charles de Gaulle Programme n° 869 39 -->
 
 En période d’exploitation, le service de la dette sera assuré grâce aux recettes du concessionnaire qui comprennent :
 
@@ -849,7 +816,6 @@ Enfin, la constitution d’une société dédiée à la gestion d’un actif pub
 Dès lors, compte tenu des spécificités de ce projet et à titre très exceptionnel, étant donné son caractère hors normes, un prêt de l’État à la société de projet, porté par une  section du compte de concours financier « Prêts et avances à des particuliers ou à des organismes privés » créée dans la loi de finances initiale pour 2018, permettra d’optimiser le coût global du projet pour la sphère publique notamment via l’économie des diverses commissions bancaires, de respecter le cadre juridique applicable à un ODAC, et de s’assurer du respect des échéances qu’imposent les Jeux olympiques et paralympiques.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -874,7 +840,6 @@ Dès lors, compte tenu des spécificités de ce projet et à titre très excepti
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'aéroport Paris-Charles de Gaulle Programme n° 869 41 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -899,7 +864,6 @@ Dès lors, compte tenu des spécificités de ce projet et à titre très excepti
 Total
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p042-t237 pages=42 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -912,7 +876,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -926,7 +889,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -959,7 +921,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -995,6 +956,5 @@ Les premiers tirages sur la dette par le concessionnaire intervenant en 2019 son
 L’article 24 de la loi organique n° 2001-692 du 1 août 2001 relative aux lois de finances dispose que les prêts et avances sont accordés pour une durée déterminée et assortis d’un taux d’intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche. Il prévoit qu’il ne peut être dérogé à ce principe que par décret en Conseil d’État : le décret du 27 juillet 2018 permet à l’État de déroger à cette règle s’agissant du prêt qu’il accordera à la société concessionnaire en charge de la liaison express entre Paris et l'aéroport Paris - Charles-de-Gaulle .
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 À partir de 2024, les recettes du concessionnaire (notamment la taxe sur les passagers aériens et les péages liés à l’utilisation de l’infrastructure) permettront les remboursements du prêt. Elles s’inscriront en recettes du compte de concours financier, selon un échéancier qui sera précisé lors de la signature de la convention de prêt. Le remboursement de ce prêt assurera la neutralité financière de ce projet pour l’État. Par ailleurs, le paiement des intérêts constituera une recette non fiscale du budget général.

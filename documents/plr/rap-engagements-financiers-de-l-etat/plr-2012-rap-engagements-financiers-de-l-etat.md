@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -112,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Engagements financiers de l’État
 
@@ -126,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -148,7 +145,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Engagements financiers de l’État 9 -->
 
 ### OBJECTIF : Favoriser l’investissement dans le logement
 
@@ -162,7 +158,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -202,7 +197,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Engagements financiers de l’État 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -244,7 +238,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -285,7 +278,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 117 -->
 
 # Charge de la dette et trésorerie de l’État (crédits évaluatifs)
 
@@ -304,7 +296,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -321,7 +312,6 @@ La stratégie du programme consiste à gérer la dette de l’État et sa tréso
 En 2012, l’Agence France Trésor (AFT) a poursuivi une stratégie d’émissions transparente et régulière, en respectant le calendrier d’adjudications établi et annoncé et en créant, comme prévu dans le programme indicatif diffusé en décembre 2011, cinq nouvelles lignes de référence : un BTAN à 2 ans, deux BTAN à 5 ans et deux OAT à 10 ans. Ont été créées, par ailleurs, une nouvelle ligne de référence à 15 ans (OAT octobre 2027) et deux nouvelles lignes indexées sur l’inflation (OAT€i juillet 2018 indexée sur les prix dans la zone euro et OATi juillet 2021 indexée sur les prix en France). La politique de flexibilité mise en œuvre depuis septembre 2007, qui consiste à ré-ouvrir régulièrement d’anciennes souches en plus de l’abondement des lignes de référence, a été poursuivie. Cette politique permet de répartir l’offre de titres sur une gamme plus large et d’en faciliter l’absorption par le marché. Conformément au programme de financement annoncé fin 2011, les émissions nettes à moyen et long terme se sont élevées, en nominal, à 178 Md€, se décomposant en 201,5 Md€ d’émissions brutes et 23,5 Md€ de rachats de titres proches de l’échéance afin de diminuer les amortissements de 2013 et de commencer à réduire ceux de 2014. En 2012, les conditions de financement de l’État ont été excellentes du côté de la demande et exceptionnellement favorables du côté des taux. S’agissant de la demande, le taux de couverture des adjudications à moyen et long terme a continué de progresser (242 % en 2012, après 238 % en 2011 et 214 % en 2010) et celui des adjudications à court terme est reparti à la hausse (285 % en 2012, après 264 % en 2011 et 280 % en 2010). S’agissant des taux, le coût de financement des émissions à moyen et long terme a atteint un plus bas historique en 2012 (1,86 %, contre 2,80 % en 2011, 2,53 % en 2010 et une moyenne de 4,15 % sur la période 1998-2007), tout comme celui des émissions à court terme (0,08 % en 2012, contre 0,81 % en 2011, 0,45 % en 2010 et une moyenne de 3,10 % sur la période 1998-2007). Entre l’été et la fin de l’année, les taux sur les maturités les plus courtes sont même passés en territoire négatif. Les indicateurs mesurant la pertinence des choix de mise en œuvre de la politique d’émission sont restés, en 2012, dans la marge définie comme cible. L’indicateur « temps », qui mesure l’écart entre les émissions effectives et un programme fictif où ces émissions auraient été réalisées de façon linéaire sur toute la durée de l’année, est influencé par le fait que les émissions sont plus importantes au premier semestre qu’au second (il y a moins d’adjudications en été et en décembre) alors que les taux ont été plus élevés sur la première moitié de l’année que sur la seconde. L’objectif de réduction de la durée de vie moyenne de la dette via les swaps est quant à lui en sommeil, l’encours de ces derniers décroissant régulièrement depuis l’arrêt de toute nouvelle opération à l’été 2002.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2012 Charge de la dette et trésorerie de l’État (crédits évaluatifs) RAPPORT ANNUEL DE PERFORMANCES Programme n° 117 15 -->
 
 ### GESTION DE LA TRÉSORERIE
 
@@ -358,7 +348,6 @@ Les indicateurs de performance restent, en 2012, à peu près au même niveau qu
 ### INDICATEUR 5.2 Rémunération des opérations de pensions livrées
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ### OBJECTIF 6 Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
 
@@ -373,7 +362,6 @@ Les indicateurs de performance restent, en 2012, à peu près au même niveau qu
 ### INDICATEUR 7.2 Incidents d’exécution des opérations de dette et de trésorerie
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -417,7 +405,6 @@ Source des données : Agence France Trésor ANALYSE DES RÉSULTATS
 L’objectif premier de l’Agence France Trésor est d’assurer la sécurité des opérations de financement de l’État. Il est possible de mesurer le niveau de sécurité des adjudications en comparant le volume des soumissions enregistrées au montant adjugé. Il convient de distinguer les OAT et BTAN des BTF, ces derniers enregistrant en moyenne des taux de couverture supérieurs. Pour les cibles, les seuils fixés pour les taux de couverture des adjudications correspondent à ceux au-dessus desquels une adjudication est considérée aujourd’hui par le marché comme bien couverte. L’Agence France Trésor a couvert toutes ses adjudications en 2012. Sur les titres à moyen et long terme (OAT et BTAN), le taux de couverture moyen s’établit à 242 %, en hausse par rapport à 2011 (238 %) et 2010 (214 %). Le taux de couverture le plus bas en 2012, observé en avril, s’établit à 166 %. Pour les BTF, le taux de couverture moyen (285 %) est légèrement supérieur à celui de 2011 (264 %), et de 2010 (280 %). Le taux de couverture le plus bas en 2012, observé en janvier, s’établit à 198 %. L’ajustement de la stratégie d’émission de l’État, notamment par la réouverture d’anciennes lignes obligataires et l’augmentation du nombre de lignes à chaque adjudication, a renforcé la sécurité des adjudications tout au long de l’année 2012.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 2 : Améliorer la pertinence des choix de mise en oeuvre de la gestion de la dette obligataire
 
@@ -460,7 +447,6 @@ Pour les deux indicateurs, les écarts de performance entre le stock réel et le
 Source des données : Agence France Trésor
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 19 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -495,7 +481,6 @@ Afin de lever toute ambiguïté, un changement d’indicateur a été opéré da
 Source des données : Agence France Trésor
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -532,7 +517,6 @@ L’indicateur mesure le pourcentage de jours à l’issue desquels le solde du 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 21 -->
 
 Commentaires techniques
 
@@ -579,7 +563,6 @@ L’indicateur est suivi conjointement par la direction générale des finances 
 Ainsi, à J-1 entre 15h et 18h, les comptables sont tenus d’envoyer à la Banque de France les ordres de virement d’un montant unitaire supérieur à 1 M€ qu’ils souhaitent voir exécutés le lendemain et la Banque de France envoie à l’AFT ces informations constitutives d’annonces sous forme de fichiers directement intégrés dans son système de gestion de compte, SIFT-Trésorerie.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Les taux d’annonces sont calculés par l’AFT grâce à une méthode combinant une double approche :
 
@@ -614,7 +597,6 @@ Source des données : DGFiP ; Agence France Trésor ANALYSE DES RÉSULTATS
 Le taux d’annonce des collectivités territoriales s’établit à 98 % en 2012. Il est légèrement supérieur à la cible fixée et dépasse les résultats observés depuis 2005. Le taux d’annonce des établissements publics nationaux a atteint 97 % en 2012, soit un niveau quasiment stable depuis 3 ans et supérieur à celui qui prévalait avant 2010. Le mécanisme d’annonce des flux financiers supérieurs à un million d’euros des collectivités territoriales et des établissements publics s’inscrit depuis le mois d’octobre 2011 dans un contexte rénové avec la mise en place du mécanisme dit de « supervalidation ». Ce mécanisme concourt à une gestion plus sécurisée du compte du Trésor et des placements des excédents de trésorerie. Néanmoins, la « supervalidation » n’a pas d’impact direct sur les indicateurs d’annonce. En effet, même si l’opération débitrice non annoncée la veille à l’AFT reçoit une autorisation d’exécution du gestionnaire de trésorerie le jour même, la règle demeure celle de l’annonce la veille et l’entité publique concernée par cette opération voit son indicateur d’annonce dégradé. En d’autres termes, ce filtre mis à la disposition du gestionnaire de trésorerie n’exempte pas les comptables publics de respecter la procédure usuelle d’annonce. La mise en œuvre de la « supervalidation » concourt toutefois indirectement à l’amélioration des taux d’annonce : d’une part, les irrégularités sont mieux ciblées et les auteurs de celles-ci rappelés à leur obligation d’annonce ; d’autre part, le report systématique au jour suivant des opérations supérieures à un million d’euros non annoncées et dont l’exécution a été refusée par l’AFT constitue une forte incitation au respect de l’obligation d’annonce.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 23 -->
 
 ### OBJECTIF n° 7 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
 
@@ -679,7 +661,6 @@ Cette évaluation est retranscrite par une note allant de 1 à 4 :
 Source des données : Audit externe ; Agence France Trésor
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 7.2 : Incidents d’exécution des opérations de dette et de trésorerie
 
@@ -706,7 +687,6 @@ Pour l’année 2012, seules deux infractions au cahier interne de procédures o
 Le nombre d’incidents d’exécution est resté stable d’une année à l’autre, sauf pour le troisième sous-indicateur (incidents liés aux systèmes impliqués dans les opérations). Mais l’augmentation observée sur ce dernier trouve son origine dans une révision de la méthode de recensement, qui est plus exhaustive, notamment en matière informatique. Le niveau toujours assez élevé des incidents qui ne dégradent pas le solde du compte à la Banque de France tient principalement aux opérations de pensions livrées. La configuration du marché interbancaire au cours de l’année 2012 a en effet fortement réduit, en particulier au premier semestre, la disponibilité de titres admissibles aux opérations de pensions livrées ce qui a engendré un accroissement mécanique des défauts de livraisons de titres à l’AFT par les banques contreparties et, par conséquence, une moindre sortie de cash sur le compte du Trésor. Des plans d’action sont demandés aux banques responsables de ces défauts afin qu’ils ne se réitèrent pas.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -747,7 +727,6 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -780,7 +759,6 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 27 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -798,7 +776,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p028-t236 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -818,7 +795,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 29 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -842,7 +818,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -872,7 +847,6 @@ Le programme 117 comprend trois actions : l’action « Dette négociable », l�
 Pour assurer la bonne information du Parlement, un suivi extracomptable permet de ventiler les versements entre les deux actions et de retracer ainsi la consommation des crédits action par action. Ce suivi extracomptable aboutit aux résultats suivants pour les exercices 2011 et 2012. Il sert de référence à l’analyse de la JPE par action.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 31 -->
 
 <!-- tableau id=p031-t113 pages=31 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation › 1 Dette négociable | Crédits de paiement 2011 › 44 718 000 000 45 780 783 149 | Crédits de paiement 2012 › 47 917 000000 45 422 141 767 |
@@ -907,7 +881,6 @@ Sous l’effet d’un déficit budgétaire plus élevé qu’initialement prévu
 [^1]: 1 Par ailleurs, l’impact en trésorerie du solde de la gestion est, compte tenu du jeu en caisse des périodes complémentaires, plus élevé que le solde budgétaire.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p032-t126 pages=32 -->
 | montants en milliards d’euros | Exécution 2011 | 2012 LFI | 2012 LFR (1) | 2012 LFR (2) | 2012 LFR (3) | Exécution 2012 |
@@ -993,7 +966,6 @@ source : Trésors publics ; agences de la dette
 source : Banque centrale européenne
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
 
 Taux courts. Partant d’un niveau déjà très bas en début d’année, le taux à l’émission des BTF à 3 mois a décru au premier semestre et est même passé en territoire négatif à partir de la mi-juillet, après l’abaissement des taux directeurs de la Banque centrale européenne. De ce fait, le taux moyen sur l’année s’est inscrit à un plus bas historique en 2012, à 0,04 %. Signe d’un marché toujours perturbé, ce taux reste bien en deçà de l’Euribor à 3 mois (l’écart s’est toutefois resserré) et, encore plus, du taux de refinancement de la Banque centrale européenne (fixé à 0,75 % depuis le 11 juillet 2012).
 
@@ -1098,7 +1070,6 @@ Taux à l’émission des OAT à 10 ans (moyenne annuelle)
 source : Banque de France ; Agence France Trésor
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Inflation. D’une année à l’autre, la référence d’inflation qui sert précisément au calcul des provisions pour charge d’indexation des titres indexés a ralenti, aussi bien en France (1,93 % en 2012, après 1,98 % en 2011) que dans la zone euro (2,38 % en 2012, après 2,79 % en 2011). Ces valeurs restent toutefois supérieures à celle retenue, en prévision, lors de la finalisation du projet de loi de finances pour 2012 (1,7 %).
 
@@ -1178,7 +1149,6 @@ source : Eurostat ; Agence France Trésor
 En cinq ans, de 2007 à 2012, le coût unitaire de la dette a sensiblement diminué : l’encours de la dette négociable au sens strict (OAT, BTAN et BTF) a en effet augmenté d’un peu plus de 50 % au cours de la période alors que la charge correspondante n’a progressé que de 14,1 % (soit +2,7 % en moyenne par an).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
 
 ### CHARGE DE LA DETTE EN COMPTABILITÉ GÉNÉRALE
 
@@ -1209,7 +1179,6 @@ en comptabilité budgétaire, on se cale sur les références d’inflation aux 
 Les crédits figurant au programme 117 « Charge de la dette et trésorerie de l’État » n’ont pas été modifiés lors de l’examen, au Parlement, du projet de loi de finances pour 2012, et les montants prévus dans ce projet ont été reconduits sans changement dans la loi de finances initiale. On rappelle qu’en application de l’article 10 de la loi organique relative aux lois de finances, ces crédits ont un caractère évaluatif.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1238,7 +1207,6 @@ Les crédits, évaluatifs, alloués au programme 117 « Charge de la dette et tr
 - dépôt du collectif de fin d’année : impact de la baisse de 25 points de base des taux directeurs de la Banque centrale européenne intervenue en juillet et du passage en zone négative des taux à 3 mois qui s’en est suivi. OAT & BTAN – provision pour indexation du capital des titres indexés. La charge d’indexation du capital des titres indexés a été révisée de +0,7 Md€ à l’occasion du dépôt du deuxième projet de loi de finances rectificative. On disposait en effet alors des glissements des prix de mai à mai, qui servent de référence au calcul de la charge budgétaire, et ces glissements se révélaient plus élevés qu’anticipé en septembre 2011 lors du dépôt du PLF (1,9 % pour la France et 2,3 % pour la zone euro, contre 1,7 % anticipé). Une ultime révision a été opérée lors du collectif de fin d’année (-14 M€), afin de se caler sur le montant alors définitif issu de la comptabilité. OAT & BTAN – charge nette d’intérêts. La charge nette (intérêts versés moins recettes de coupons courus à l’émission) a été révisé de -0,2 Md€ à l’occasion du collectif de fin d’année, cet ajustement étant lié au coût net des opérations de l’année, qu’on pouvait alors estimer avec une bonne précision, et relevant d’un effet « calendaire ».
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 37 -->
 
 <!-- tableau id=p037-t170 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1274,7 +1242,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1301,7 +1268,6 @@ L’action « Dette négociable » regroupe, en premier lieu, les charges et pro
 [^2]: 2 On rappelle que les modalités de gestion de la dette conduisent à partiellement décorréler le coût budgétaire des émissions à moyen ou long terme des taux de marché prévalant au cours de l’année et que ce coût n’est pleinement constitué que l’année suivante. Les émissions de dette à moyen et long terme reposent en effet pour une part importante sur le ré-abondement de lignes préexistantes, dont les taux faciaux peuvent s’écarter sensiblement des taux de marché (ce sont ces taux faciaux qui servent de base pour le calcul de la charge budgétaire d’intérêts). La technique d’assimilation conduit par ailleurs au versement par les souscripteurs de coupons courus à l’émission, qui viennent en déduction des intérêts pleins versés. Enfin, si une émission intervient dans l’année après la date anniversaire, il n’y a pas de versement d’intérêts cette année-là et, selon le principe de caisse, aucune charge budgétaire n’est alors enregistrée. Au total, la charge budgétaire des émissions à moyen ou long terme est, l’année d’émission, essentiellement dépendante de phénomènes calendaires.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 39 -->
 
 Provision pour indexation du capital des titres indexés. La charge budgétaire d’indexation du capital s’est réduite de 0,3 Md€ d’une année à l’autre. Cette diminution se décompose entre un effet « inflation » favorable de 0,4 Md€, lié au ralentissement de l’inflation (cf. supra), et un effet « volume » défavorable de 0,1 Md€. Cette charge s’avère toutefois plus importante que celle prévu en LFI (+0,7 Md€), l’estimation retenue dans cette dernière reposant sur un rythme d’inflation plus faible que celui observé (1,7 % en France comme dans la zone euro en prévision, contre des rythmes effectifs de 1,9 % pour la France et de 2,4 % pour la zone euro)3. BTF. La charge budgétaire a été divisée par 8 d’une année à l’autre (0,2 Md€ en 2012, versus 1,6 Md€ en 2011) grâce à la baisse des taux. Les taux moyens à l’émission (cf. supra) sont en effet passés, toutes échéances confondues, de 0,81 % en 2011 à 0,08 % en 2012. Le gain est encore plus notable par rapport aux estimations de la LFI, ces dernières reposant sur un scénario, prudent, de remontée des taux courts en 2012 (cf. l’extrait du PAP 2012 en note4). Au total, la charge de la dette négociable au sens strict (OAT, BTAN et BTF) a diminué de 0,3 Md€ entre 2011 et 2012, cette évolution globale se décomposant comme suit :
 
@@ -1374,7 +1340,6 @@ Autres charges. En l’absence de nouvelles reprises et sous l’effet des amort
 [^3]: 3 Les provisions pour indexation sont très sensibles aux variations, même faibles, de l’inflation et tout écart entre l’inflation prévue et l’inflation constatée entraîne une révision sensible de la charge de la dette : avec un encours de titres indexés de l’ordre de 170 Md€, une variation de ±0,1 point de l’inflation se traduit ainsi par une variation de l’ordre de ±170 M€ de la charge de la dette. Mais cette sensibilité doit être relativisée. Les charges budgétaires enregistrées chaque année ne constituent en effet que des provisions et le coût véritable de l’indexation du capital ne peut être évalué qu’à l’échéance des titres, lors de leur remboursement. Ce qui compte alors, ce ne sont pas les valeurs année après année de l’inflation, mais l’inflation moyenne sur toute la durée de vie des titres. 4 « […] Au final, le scénario retenu table sur un taux des BTF à 3 mois de 0,8 %, en moyenne, en 2011 et de 1,4 % en 2012. Ce scénario est volontairement prudent compte tenu de l’incertitude, à ce jour, sur les évolutions de taux. En effet, du fait de la forte volatilité des marchés, une remontée des taux aussi rapide que celle enregistrée à la sortie de l’été 2010 ou aussi marquée que l’a été la récente baisse ne peut être exclue. Il serait en conséquence risqué de consolider trop vite les gains récents. »
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### DONNÉES RÉTROSPECTIVES
 
@@ -1412,7 +1377,6 @@ N’étant plus alimentée par des émissions nouvelles depuis 1999, la dette no
 [^5]: 5 Ainsi, les BTF ne représentent plus que 12 % de la dette négociable à la fin de 2012, contre 18,7 % à la fin de 2009.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 41 -->
 
 ### ACTION n° 03 : Trésorerie de l’Etat
 
@@ -1432,7 +1396,6 @@ Participent de l’action 3 « Trésorerie de l’État », du côté des dépen
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1503,7 +1466,6 @@ financière
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 Charge de la dette et trésorerie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 43 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1545,7 +1507,6 @@ Modalités de déversement
 - Déversement en provenance du programme 218 « Conduite et pilotage des politiques économique et financière » : Le programme 218 assure le soutien des programmes de politique publique des ministères économiques et financiers. Les dépenses des actions 01 « État-major, médiation et politiques transversales », 03 « Promotion des politiques économique, financière et de l’emploi » et 05 « Prestations d’appui et de support » du programme 218 sont ventilées dans les différents programmes des ministères économique et financier. Les modalités de ventilation de ces dépenses sont explicitées dans le rapport annuel de performances de ce programme. Ces dépenses sont déversées au sein du programme 117 sur les actions 01 et 03 au prorata de leurs effectifs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1581,7 +1542,6 @@ En 2012, les déversements externes représentent une part extrêmement marginal
 Les coûts en provenance du programme 305 sont prépondérants et représentent 69 % des déversements externes (64 % pour l’exécution 2011).
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME 114 -->
 
 # Appels en garantie de l’État (crédits évaluatifs)
 
@@ -1600,7 +1560,6 @@ Les coûts en provenance du programme 305 sont prépondérants et représentent 
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1621,7 +1580,6 @@ Le programme 114 « Appels en garantie de l’État » regroupe l’ensemble des
 Les leviers d’intervention du responsable de programme sont dans la définition des conditions de la garantie lorsqu’elle est octroyée, ainsi que dans la sécurisation des dispositifs dont il a la responsabilité. Certains dispositifs qui présentent des enjeux les plus significatifs pour les finances publiques sont par ailleurs sécurisés par des mécanismes prudentiels. Du fait de ces contraintes fortes, il est impossible de définir un indicateur synthétique de performance des garanties de l’État permettant d’apprécier à la fois l’effet de levier des garanties et le risque encouru par l’État. Les objectifs et indicateurs du programme portent sur l’action 4 « Développement international de l’économie française », sur laquelle la direction générale du Trésor exerce une action directe et continue.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 47 -->
 
 ### GARANTIES LIÉES AU DÉVELOPPEMENT INTERNATIONAL DE L’ÉCONOMIE FRANÇAISE
 
@@ -1638,7 +1596,6 @@ domaine des transports (vente de locomotives par Alstom au Kazakhstan, réalisat
 par la Coface, peut être citée la réalisation d’une unité de traitement de gaz par la société « Le Gaz Intégral » en Jordanie ou la fabrication d’une tour de pose pour bateaux par IMECA en Corée. D’autres dispositifs de garantie, particulièrement efficaces pour les PME et ETI, ont également été fortement mobilisés en 2012. C’est notamment le cas des garanties de cautions et de préfinancements, qui ont été délivrées à un niveau élevé, et de l’assurance prospection, dont le nombre de bénéficiaires atteint presque 10 000 aujourd’hui grâce notamment à la simplification de la procédure et à la mise en place, en mars 2012, d’un produit forfaitaire pour les primo-exportateurs : l’assurance prospection premiers pas. Au plan financier, l’encours de la Coface en assurance-crédit atteint 64 Mds€ à fin 2012. Cet encours, qui a augmenté de 50 % depuis le début de la crise intervenue l’été 2008, s’est stabilisé en 2012 après des années de forte croissance. La procédure est restée excédentaire pour la 18e année consécutive. L’assurance-crédit a dégagé un excédent de 615 M€ (+23 % par rapport à 2011) grâce à une gestion équilibrée du portefeuille de risques. Les indemnités versées au titre des sinistres restent à un niveau historiquement bas notamment par rapport aux années 80 et 90, à l’exception du sinistre sur un navire de STX (237 M€ d’indemnités versées en 2012, pour un total de 504 M€ de 2011 à 2013) mais qui donnera lieu à des récupérations à partir de 2014. En dehors de ce cas d’espèce, les sinistres se sont élevés à 35 M€ principalement sur des acheteurs privés ukrainiens et mexicains ainsi que sur l’Iran en raison des sanctions.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 Au-delà de la réforme de la politique d’assurance-crédit, la Coface, comme les autres assureurs-crédit avec lesquels elle est en concurrence, doit s’adapter au mieux et en permanence aux besoins des exportateurs et aux attentes des grands emprunteurs, des grands acheteurs et des grands investisseurs mondiaux. Afin de préserver la compétitivité de notre dispositif de soutien public au financement des exportations, plusieurs mesures ont été prises en 2012 telles que :
 
@@ -1659,12 +1616,10 @@ Trois objectifs majeurs sont définis pour rendre compte de la performance de l�
 L’assurance-crédit consiste à couvrir les exportateurs, à long ou à court terme, contre le risque d’interruption de leur contrat, et les banques contre le risque de non remboursement des crédits à l’exportation octroyés à un acheteur étranger public ou privé. En 2012, le volume des garanties octroyées par la Coface a diminué de 25 % par rapport à 2011 (11,6 Mds€ en 2012 contre 15,4 Mds€ en 2011), ce qui résulte d’un triple phénomène : (i) la méfiance persistante du marché à prendre du risque dans un environnement peu lisible, (ii) la volonté politique de compenser cette défaillance du marché par un soutien public renforcé aux entreprises exportatrices françaises et (iii) le dynamisme limité de la demande d’assurance-crédit des exportateurs. Ce ralentissement en volume ne s’est pas accompagné, bien au contraire, d’un retour des marges des banques sur les crédits à la situation antérieure à 2008 (les prix pratiqués sont aujourd’hui au plus haut depuis 2008). Le volume des contrats conclus sur une promesse délivrée par la Coface suit la même tendance et a diminué de 19 % par rapport à 2011 (10,1 Mds€ en 2012 contre 12,4 Mds€ en 2011), mais reste à un niveau plus élevé qu’avant la crise. L’encours total garanti par la Coface dans le cadre de cette garantie s’est stabilisé en 2012 (-0,4 %) et s’élevait au 31 décembre 2012 à 63,9 Mds€ (contre 64,2 Mds€ fin 2011, 60 Mds€ fin 2010, 52 Mds€ fin 2009 et 42 Mds€ fin 2008).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 49 -->
 
 L’assurance prospection permet d’offrir aux exportateurs un relais de trésorerie et une assurance contre l’échec de leur prospection à l’étranger. Seules sont éligibles les entreprises dont le chiffre d’affaires est inférieur à 500 M€. Les budgets accordés en 2012 sont passés de 226 M€ en 2011 à 265 M€ en 2012 (dont 230 M€ pour l’AP et 35 M€ pour l’A3P). Le nombre d’entreprises bénéficiaires, en stock, est en augmentation constante : 9 225 à fin 2012 contre 7 508 fin 2011 et 7 141 fin 2010. La mise en place de l’assurance-prospection premiers pas (A3P), procédure simplifiée destinée aux plus petites entreprises, a attiré plus de 1 300 bénéficiaires à ce jour. La garantie de change vise à garantir les entreprises exportatrices françaises contre le risque de variation du taux de change en devises entre le moment où elles soumissionnent pour un contrat à l’étranger et celui où le contrat entre en vigueur. La Coface supporte le risque lié à la variation du cours de change de la devise ainsi que le risque lié à la conclusion ou non du contrat commercial. En 2012, 646 dossiers ont été pris en garantie au titre de cette procédure contre 770 l’année précédente. L’encours global garanti est passé de 1,9 Md€ fin 2011 à 0,97 Md€ fin 2012. L’exercice 2012 s’est caractérisé par une baisse du nombre d’entreprises ayant eu recours à cette garantie (96 contre 118 en 2011). Parmi ces entreprises, le nombre de PME est également en baisse (12 en 2012, 21 en 2011). Grâce à la mise en place de couvertures qui permettent à la Coface de réduire le risque, cette garantie est gérée à l’équilibre avec un risque budgétaire maîtrisé. La position nette réévaluée (PNR) du portefeuille a connu une diminution (8,14 M€ en 2012 contre 13,82 M€ en 2011) mais reste en conformité avec l’objectif de PNR positive fixé dans le PAP. La garantie du risque économique visait autrefois à protéger les exportateurs français pendant l’exécution de leurs contrats contre le risque de dérive du coût de leurs intrants (fournitures, salaires…). Cette procédure n’est plus utilisée aujourd’hui et les crédits budgétaires votés en LFI correspondent au versement d’indemnités relatives à des garanties octroyées il y a plusieurs années. La stabilisation de taux d’intérêt, procédure gérée par Natixis pour le compte de l’État, permet aux banques d’offrir un financement à taux fixe aux acheteurs étrangers. Elle est couverte en partie par des produits d’échange de taux d’intérêts (« swap »). Le flux des demandes de stabilisation s’établit à 1,4 Mds€ en 2012, relativement stable par rapport à 2011 (1,2 Mds€). L’encours de la procédure a légèrement augmenté par rapport à 2011 : il est passé de 7,8 Mds€ à 8,8 Mds€ à fin 2012. Cet encours est couvert par des produits de couverture à hauteur de 6,5 Mds€. La procédure a dégagé un résultat net positif de 99,4 M€ en 2012, contre 125 M€ en 2011 (écart entre les différentiels de taux à payer et les couvertures). La garantie du risque exportateur recouvre deux types de garantie : la garantie des cautions et la garantie des préfinancements. La garantie des cautions permet de couvrir les banques qui émettent pour le compte des exportateurs des cautions de soumission, de restitution d’acompte ou de bonne fin exigées par les acheteurs. La garantie de préfinancement permet de couvrir les prêts que les banques accordent aux exportateurs pour financer le découvert de trésorerie pendant la période d’exécution de leur projet. En 2012, le nombre d’enveloppes accordées a légèrement augmenté (256 enveloppes en 2012 contre 223 enveloppes en 2011) mais leur montant a légèrement diminué (650 M€ en 2012 contre 670 M€ en 2011). La demande pour la garantie des préfinancements a à nouveau augmenté tant en volume qu’en nombre (203 enveloppes accordées pour 126 M€ en 2012 contre 169 enveloppes accordées pour 122 M€ en 2011).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ### BILAN DU PLAN DE SOUTIEN AUX BANQUES Le plan de soutien aux banques, mis en œuvre à l’automne 2008, reposait sur la création de deux sociétés :
 
@@ -1685,7 +1640,6 @@ Outre l’apport en fonds propres de 1 Md€ qui a transité par la SPPE, le sou
 - les pertes enregistrées par Dexia depuis 2011 (notamment à l’occasion des cessions d’actifs), les dépréciations d’actifs du groupe et la modification des hypothèses de refinancement imposée par les banques centrales ont amené le conseil d’administration du 8 novembre 2012 à constater des fonds propres négatifs et un besoin de recapitalisation de 5,5 Mds€. L’accord entre les États belge et français a abouti à un partage de l’effort de recapitalisation à hauteur de 53 % pour la Belgique et de 47 % pour la France. Le montant de cette nouvelle recapitalisation pour la France s’élève donc à 2,6 Mds€ et les crédits nécessaires, qui ont été ouverts par la loi de finances rectificative pour 2012 du 29 décembre 2012, sont retracés dans le programme budgétaire spécifique n°339 situé, lui aussi, dans la mission des engagements financiers de l’Etat ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 51 -->
 
 - ces mêmes accords entre États comprenaient une diminution du plafond de la garantie accordée à Dexia de
 
@@ -1702,14 +1656,12 @@ Les chefs d’État et de gouvernement des États membres de la zone euro ont r�
 [^6]: 6 Afin d’assurer au FESF une capacité effective de prêt de 440 Mds€, les chefs d’État et de gouvernement de la zone euro ont décidé, à l’occasion du sommet de la zone euro du 24 juin 2011, de porter les engagements maximaux de garantie des États membres de la zone euro envers le FESF de 440 Mds€ à 780Mds€, correspondant à un taux de « sur-garantie » de 165 %. De ce fait, le plafond de la garantie de la France, initialement de 111 Mds€ comprenant principal et intérêts, a été porté à 159Mds€, en principal uniquement, par l’article 8 de la loi n°2011-1117 du 19 septembre 2011 de finances rectificative pour 2011. Ce taux de sur-garantie de 165 % permet aux émissions du FESF de bénéficier de la même notation que la France.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 En plus de sa capacité à accorder des prêts à des pays en difficulté dans le cadre d’un programme et à acheter des titres sur le marché primaire, les chefs d’État et de gouvernement de la zone euro ont également décidé, le 21 juillet 2011, lors d’un sommet exceptionnel, de donner la possibilité au FESF d’intervenir sur la base d’un programme établi à titre de précaution, de financer la recapitalisation des établissements financiers par des prêts aux gouvernements et d’intervenir sur les marchés secondaires. Le FESF est engagé dans le cadre de trois programmes d’assistance financière : le programme irlandais depuis novembre 2010 (17,7 Mds€), le programme portugais depuis mai 2011 (26 Mds€), le programme grec depuis mars 2012 (109,1 Mds€ auxquels s’ajoutent 35,5 Mds€ pour le financement de l’offre d’échange de dette grecque et des intérêts courus des titres échangés). Une tranche de précaution de 30 Mds€ a par ailleurs été levée par le FESF dans le cadre du programme d’assistance au secteur bancaire espagnol, mais elle a été annulée à l’occasion du transfert du programme espagnol vers le MES, intervenu le 29 novembre 2012. L’encours des émissions du FESF au 31 décembre 2012 représente un montant de 157,1 Mds€ en principal. L’exposition de la France au titre de la garantie qu’elle apporte à ces émissions est de 52,1 Mds€ en principal, à comparer au plafond autorisé de 159 Mds€. Ces 52,1 Mds€ se décomposent en 34,3 Mds€ correspondant à la quote-part de la France (21,8 % * 157,1 Mds€) et 17,8 Mds€ de « sur-garanties ». L’engagement total de garantie de la France au 31 décembre 2012, y compris intérêts, représente un montant de 58,1 Mds€. À terme, si les programmes d’assistance financière précédents sont exécutés en totalité, l’encours total des émissions réalisées par le FESF devrait être au maximum de 206,8 Mds€, ce qui représenterait alors une garantie en principal (y compris sur-garanties) pour la France de l’ordre de 72,3 Mds€. Conformément à l’avis d’Eurostat du 2 janvier 2011, les engagements du FESF impactent la dette maastrichtienne des États-membres à hauteur de la quote-part de ces derniers dans les prêts octroyés par le FESF (hors sur-garanties). L’impact des engagements du FESF sur la dette maastrichtienne de la France est donc de 30,2 Mds€7 au 31 décembre 2012. Dès sa création, le FESF a été créé en tant qu’institution temporaire, et n’a donc pas la possibilité de s’engager dans de nouveaux programmes d’assistance financière après juin 2013. Le Conseil européen des 16 et 17 décembre 2010 a donc décidé de l’instauration d’un mécanisme permanent, le Mécanisme européen de stabilité (MES), qui a vocation à préserver la stabilité financière en Europe. Le traité instituant le MES est entré en vigueur le 27 septembre 2012 et le MES a été inauguré officiellement le 8 octobre 2012. Le financement du MES repose, non pas sur les seules garanties des États membres, mais sur un capital autorisé de 700 Mds€, dont 80 Mds€ de capital versé par les États membres de la zone euro (les crédits budgétaires correspondant à la part de la France dans le capital du MES relèvent du programme 336). Le solde constitue le capital appelable.
 
 [^7]: 7 Cet impact correspond à la quote-part de la France (21,8 %) de l’encours des prêts déboursés par le FESF au 31 décembre 2012 (138,4 Mds€).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 53 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1730,7 +1682,6 @@ OBJECTIF 1 Assurer l’équilibre à moyen terme des procédures publiques d’a
 ### INDICATEUR 3.2 Taux de retour en fin de période de garantie
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1766,7 +1717,6 @@ L’indicateur appliqué au flux annuel de prises en garantie reflète une lég�
 Synthèse sur l’objectif : L’objectif d’équilibre des risques pris en garantie est obtenu grâce à un flux annuel de bons risques, situés dans la partie basse de la fourchette de prévision. Cela traduit une prise de risque maîtrisée.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 55 -->
 
 ### OBJECTIF n° 2 : Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure
 
@@ -1808,7 +1758,6 @@ Mode de calcul : Nombre d’entreprises ayant bénéficié d’au moins un contr
 Un des principaux critères de sélection des dossiers pour la garantie de change de la Coface est la concurrence au moment de la remise de l’offre. Le respect de cette condition permet à la Coface de mettre en place une stratégie de mutualisation des dossiers reposant sur la mise en place de couverture par des instruments financiers. L’indicateur « position nette réévaluée » permet de mesurer la performance des couvertures mises en place. Il représente la valeur au coût du marché du portefeuille de garanties (écart entre les couvertures mises en place et les obligations de paiements). L’indicateur « nombre d’entreprises bénéficiant d’une garantie de change » reflète l’attrait de ce produit pour les exportateurs. Cet indicateur s’aligne sur l’objectif de réponse à la demande des entreprises, sous la contrainte d’une gestion prudente. Il peut cependant être impacté négativement par une baisse de la demande qui dépend du niveau des cours de change. Le nombre de petites et moyennes entreprises ayant eu recours à l’assurance change est également indiqué car celles-ci constituent une cible privilégiée de ce produit.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Commentaires pour 2012 : La position nette réévaluée (PNR) est en baisse sur l’année, mais reste conforme aux objectifs d’une gestion à l’équilibre. Au cours de l’année 2012, afin de maintenir une gestion maîtrisée de la procédure, des améliorations ont été apportées aux modèles de couverture du risque de change sur le dollar américain, devise qui représente la grande majorité des garanties octroyées. Le nombre d’entreprises et de PME ayant bénéficié de la garantie de change enregistre une baisse en 2012, qui peut s’expliquer par la baisse du cours euro/dollar qui réduit la demande des entreprises. Synthèse sur l’objectif : L’objectif de réponse à la demande des entreprises sous la contrainte d’une gestion à l’équilibre est atteint puisque la PNR est positive de 8,1 M€. La demande des PME, qui constituent pourtant une population particulièrement sensible au risque de change, a diminué de façon plus accentuée que celle de la totalité des entreprises. OBJECTIF n° 3 : Encourager les PME à prospecter les marchés extérieurs
 
@@ -1845,14 +1794,12 @@ Source des données : Coface.
 Mode de calcul : Rapport entre la somme des chiffres d’affaires déclarés au cours de la période de garantie contractuelle multipliée par le taux d’amortissement considéré et la somme des dépenses prises en compte sur la même période multipliée par la quotité garantie, pour les contrats en fin de période de garantie au cours de l’année considérée.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 57 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’assurance prospection donne lieu, comme les autres procédures, à l’ouverture annuelle de crédits évaluatifs qui permettent de compenser les pertes du solde technique (reversements et primes moins indemnités versées), le montant des créances définitivement irrécouvrables et les frais de gestion de la procédure. Le responsable de programme, par la sélection des dossiers, la définition des paramètres de garantie, la surveillance des délégations accordées à la Coface s’assure que les garanties octroyées le sont dans des conditions qui permettent de maximiser l’effet de levier de la dépense et de limiter les risques de la procédure. Le premier indicateur retenu est le quotient des exportations générées par les prospections sur les indemnités versées aux entreprises. Il permet de prendre en compte sur la durée de vie entière de la garantie (période d’indemnisation plus période d’amortissement définies dans le contrat) le volume d’exportations entraîné par ce soutien. L’objectif de moyen terme est d’atteindre une valeur de 20 euros exportés par euro indemnisé. Le second indicateur choisi est le « taux de retour en fin de période de garantie ». Il concerne les contrats dont la période de garantie se termine contractuellement au cours de l’année considérée. Il permet de mesurer les retours de la prospection pendant les années où la Coface soutient la prospection de l’entreprise, et est donc calculé à la fin de l’échéancier d’indemnisation sur lequel se sont accordés l’entreprise et la Coface. Cet indicateur traduit l’efficacité de l’intervention publique sur une période plus courte que le premier et représente un indicateur de suivi intéressant, puisque la Coface ne peut agir que pendant la période de garantie. Commentaires pour 2012 : Le nombre d’entreprises bénéficiaires de la garantie a augmenté de façon importante en 2012 (+23 %) passant de 7 500 en 2011 à 9 225 fin 2012. Les réformes de l’assurance prospection, intervenues en 2008 et 2009, ont permis d’améliorer le produit, sa distribution et sa gestion : plus de 50 % des dossiers sont aujourd’hui traités en moins de 48h. La mise en place de l’Assurance prospection premiers pas en mars 2012 à destination des petites entreprises primo-exportatrices est un succès commercial puisque cette procédure enregistre à fin 2012 déjà près de 1 200 bénéficiaires. L’effet de levier calculé sur les seuls contrats s’achevant en 2012 est de 11,8 € pour un euro d’indemnité versé contre 16 en 2011. Cet indicateur est en diminution par rapport à 2011, ce qui traduit notamment la baisse d’activité résultant de la crise économique qui a touché les PME et les ETI françaises y compris dans leur dimension internationale. En revanche, le taux de retour en fin de période garantie est stable à 20,18 % (contre 20,5 % en 2011). Malgré la baisse de l’effet levier constaté, ce maintien du taux de retour traduit l’efficacité constante de la procédure dans la période d’intervention de l’État dans un contexte de hausse rapide du nombre de bénéficiaires et peut laisser présager une remontée de l’effet de levier sur les prochains exercices.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1888,7 +1835,6 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 59 -->
 
 <!-- tableau id=p059-t254 pages=59 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -1920,7 +1866,6 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1953,7 +1898,6 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 61 -->
 
 <!-- tableau id=p061-t254 pages=61 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -1984,7 +1928,6 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2004,7 +1947,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 63 -->
 
 <!-- tableau id=p063-t236 pages=63 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2022,7 +1964,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2059,7 +2000,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 65 -->
 
 <!-- tableau id=p065-t170 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2095,7 +2035,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2138,7 +2077,6 @@ La dotation de cette action correspond aux appels en garantie au titre de la pro
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 67 -->
 
 Les crédits budgétés sur cette action permettent le financement des appels en garantie au titre des catégories de prêts suivantes :
 
@@ -2166,7 +2104,6 @@ Les motifs de déclenchement de la sinistralité au titre de 2012 sont par ordre
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2200,7 +2137,6 @@ Concernant le Fonds de sécurisation du crédit interentreprises (FSCI), un mont
 Les crédits inscrits sur cette action pour 2012 étaient destinés à couvrir les appels émis au titre des procédures de la Coface bénéficiant de la garantie de l’État (assurance-crédit, assurance prospection, garantie de change, garantie du risque économique et garantie du risque exportateur), ainsi que le dispositif de stabilisation des taux d’intérêt géré par Natixis. La consommation des AE et CP en 2012 correspond à la perte technique (après frais de gestion) des procédures déficitaires en 2011, du fait de la non existence d’une période complémentaire et de la difficulté pour la comptabilité de la Coface de fournir des chiffres, même provisoires, avant la fin de l’année. 1) Assurance-crédit (sous-action 1) : conformément aux prévisions, cette garantie a été bénéficiaire, grâce à d’importantes récupérations et un niveau de primes perçues important, malgré un montant d’indemnisations en hausse.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 69 -->
 
 2) Assurance prospection (sous-action 2) : le coût de la garantie est constitué du solde technique (indemnisations moins les récupérations et les primes) de la rémunération versée à la Coface au titre de la convention financière pour la gestion de cette procédure, ainsi que de provisions pour impayés. Le coût de la garantie en 2011 s’est établi à 101,3 M€, somme versée en 2012. La progression de ce coût par rapport à l’exercice antérieur (+10 %) reflète la demande croissante des entreprises en lien avec les réformes de début 2008 et de l’été 2009 et avec le souhait exprimé par le précédent gouvernement d’atteindre le chiffre de 10 000 entreprises bénéficiaires de la garantie fin 2012. 3) Garantie de change (sous-action 3) : la garantie a enregistré un déficit de 3,4 M€, ce qui ne remet pas en cause l’objectif d’équilibre à moyen terme de la procédure. 4) Garantie du risque économique (sous-action 4) : le coût de la garantie pour 2011 s’est établi à 1,7 M€, somme versée en 2012. Cette somme est sensiblement inférieure au budget prévisionnel du fait de décalages de paiement. 5) Stabilisation de taux d’intérêt Natixis (sous-action 5) : cette garantie, conformément aux prévisions, a été bénéficiaire. 6) Garantie du risque exportateur (sous-action 6) : le coût de cette garantie en 2011 s’est élevée à 10 M€, somme versée en 2012. Ce coût traduit l’augmentation des indemnités versées. ACTION n° 05 : Autres garanties
 
@@ -2224,7 +2160,6 @@ Les crédits inscrits sur cette action pour 2012 étaient destinés à couvrir l
 Appels en garantie de la BEI Une dotation de 3 M€ était prévue en 2012 pour couvrir les appels en garantie émis par la BEI au titre de la convention de Lomé et des accords de Cotonou. Les appels en garantie effectués sur l’exercice 2012 correspondent aux défauts de paiement pour des projets au Zimbabwe et se montent à 284 291 €.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Depuis 2000, la France a été appelée en garantie pour :
 
@@ -2239,7 +2174,6 @@ Depuis 2000, la France a été appelée en garantie pour :
 Au 31 décembre 2012, l’encours théorique global concerné par les garanties des États membres est proche du milliard d’euros soit un plafond d’engagement (hors intérêt et frais) de 134,81 M€ pour la France. Remarque : pour les prêts signés avant l'entrée en vigueur en juin 2008 de l'accord de Cotonou II. Lorsqu'une somme devient exigible au titre d'un contrat de financement et reste impayée pendant trois mois, la BEI prévient les États membres. Si ses démarches auprès de l'emprunteur sont infructueuses, la BEI appelle en garantie les États membres par lettre recommandée et demande le paiement de l'échéance impayée au titre du projet. Le paiement est dû dans un délai de deux mois après la demande faite par la Banque aux États membres. Lorsque l'État a effectué un paiement à la BEI, il est subrogé dans les droits et actions afférents audit paiement que la BEI possède sur l'emprunteur. Pour les prêts signés après l'entrée en vigueur en juin 2008 de l'accord de Cotonou II, une réserve pour perte est constituée au sein de la BEI. L'appel en garantie des États membres ne se fera (i) qu'en cas de dépassement des montants de cette réserve et (ii) après trois ans en cas de non recouvrement des sommes par la BEI. Appels en garantie du Fonds européen de stabilité financière (FESF) La garantie accordée par la France aux financements obtenus par le Fonds européen de stabilité financière (FESF) n’a pas été appelée au cours de l’exercice 2012. Autres appels en garantie Une dotation de 37,9 M€ était prévue en 2012 pour couvrir les autres appels en garantie. Il n’y a pas eu d’appel en garantie.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 71 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2310,7 +2244,6 @@ P218 Conduite et pilotage des politiques
 économique et financière
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p072-t180 pages=72 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2360,7 +2293,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 73 -->
 
 <!-- tableau id=p073-t126 pages=73 -->
 |  |  |
@@ -2408,14 +2340,12 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2012 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
 Les charges comptabilisées en coûts directs sont issues des restitutions de Chorus ((INF BUD 40 et INF TDC 34) du Service Comptable de l’Etat (CAP manuelles). Elles englobent les charges décaissées relatives aux achats, aux prestations, aux charges de personnel et aux transferts ainsi que les charges non décaissées en fin d’exercice desquelles sont déduites les reprises sur provisions et dépréciations. Le niveau des dépenses particulières de ce programme, qui retracent les appels en garantie de l’Etat, est très aléatoire d’un exercice sur l’autre et difficilement prévisible. Il a connu en 2012 une baisse spectaculaire de 75 % entraînant une diminution des coûts directs de 47 %. Les mêmes règles de déversement ont été utilisées pour les dépenses complètes (LFI 2012 et exécution 2012) et le calcul en coûts complets. En 2012, les déversements externes représentent 1 % du total des coûts du programme, après ventilation, dans la continuité des années précédentes. Les coûts en provenance du programme 305 sont prépondérants et représentent 64 % des déversements externes, comme pour l’exécution 2011.
 
 <!-- p. 75 -->
-<!-- entete-page: PROGRAMME 145 -->
 
 # Épargne
 
@@ -2434,7 +2364,6 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2453,7 +2382,6 @@ La finalité du programme, piloté par le directeur général du Trésor, est d�
 France accordés avant 1977, prêts consentis aux fonctionnaires, primes versées au titre de l’amélioration de l’habitat rural et prêts aidés pour l’accession à la propriété). Lui sont également rattachés des dispositifs fiscaux visant à encourager les placements dans plusieurs produits d’épargne réglementés (livret A, livret d’épargne populaire et livret de développement durable), qui bénéficient d’un régime fiscal spécifique. Leurs modalités de fonctionnement, telles que le taux de rémunération, les plafonds de dépôt, les conditions de détention ou encore les conditions d’emploi des fonds collectés, sont définies par des textes législatifs ou réglementaires. En matière d’épargne réglementée, l’année 2012 a été marquée par le relèvement au 1er octobre 2012 des plafonds du livret A (de 15 300€ à 19 125€) et du livret de développement durable (LDD) (de 6 000€ à 12 000€). Par ailleurs, ces deux livrets ont bénéficié d’une rémunération de 2,25 % durant toute l’année, dans un contexte de taux souverains et de taux courts très bas. La collecte enregistrée sur le livret A et le LDD s’est élevée à 49 milliards d’euros sur l’année 2012, et l’encours de livret A et de LDD a atteint 338,9 milliards d’euros à fin 2012, contre 284 milliards d’euros à fin 2011, soit une augmentation de 19 %. Le livret d’épargne populaire (LEP), rémunéré à 2,75 %, a subi quant à lui une légère décollecte au cours de l’année et son encours s’est stabilisé à 51,7 milliards d’euros à fin 2012. Une part des livrets d’épargne réglementée (livret A, LDD, LEP) est centralisée au fonds d’épargne, géré par la Caisse des dépôts et consignations. Cette part centralisée est utilisée en priorité pour financer le logement social et la politique de la ville et, de façon ponctuelle, pour combler des carences de marché avérées (des enveloppes exceptionnelles de prêts sur fonds d’épargne ont ainsi été ouvertes en faveur du secteur public local en 2011 et 2012). La part restante de ces livrets est obligatoirement utilisée par les établissements de crédit pour financer les PME et les travaux d’économie d’énergie dans les bâtiments anciens. L’activité de financement du logement social et de la politique de la ville, activité prioritairement financée par la part centralisée de l’épargne réglementée, a été dynamique, puisque le fonds d’épargne a versé près de 15 milliards d’euros de prêts en 2012, contre 14 milliards d’euros en 2011. A fin 2012, l’encours de prêts au logement social et à la politique de la ville du fonds d’épargne est de 128 milliards d’euros. En matière d’épargne-logement, les produits concernés – comptes d’épargne-logement (CEL) et plans d’épargne-logement (PEL) – sont destinés à soutenir l’effort d’épargne des ménages souhaitant réaliser un investissement immobilier. Ils permettent notamment aux ménages de se constituer un apport personnel, bonifié par une prime d’État, pour souscrire un emprunt immobilier destiné à l’acquisition de leur résidence principale. Le paiement des primes est imputé sur le budget de l’État. En 2012, la collecte d’épargne-logement a été de 1,1 milliard d’euros. L’encours de PEL et de CEL a ainsi atteint 227 milliards d’euros fin 2012.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 145 Épargne 77 -->
 
 Enfin, en matière d’assurance-vie, l’année 2012 a été marquée par un nouveau recul de la collecte brute, qui a diminué de près de 8 %, et une légère augmentation des rachats (+1 %). Ces facteurs ont conduit à une décollecte nette de 3,4 milliards d’euros pour l’année 2012 contre une collecte nette de 7,7 milliards d’euros en 2011. La stabilité du cadre fiscal d’ensemble de l’assurance-vie a cependant permis une légère augmentation des encours de plus de 3 %. Cette stabilité des encours permet la mise en place par les assureurs d’une allocation d’actifs diversifiée, avec une part très significative d’investissements finançant les entreprises (en actions et en obligations). Partenariats et co-financements Le programme implique de nombreux acteurs (Caisse des dépôts et consignations, Crédit Foncier de France, établissements de crédit, organismes de logement social, collectivités territoriales…) répartis sur l’ensemble du territoire national. Pilotage et acteurs Le pilotage du programme est assuré par le directeur général du Trésor. La direction générale du Trésor fixe, en concertation avec la direction du budget et la direction générale des finances publiques, certaines caractéristiques techniques des produits d’épargne présentés plus haut, qui ont un impact sur les dépenses fiscales et budgétaires. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2474,7 +2402,6 @@ Enfin, en matière d’assurance-vie, l’année 2012 a été marquée par un no
 ### INDICATEUR 3.2 Rapport des placements finançant les entreprises sur le total des placements des compagnies d’assurance dans le cadre des contrats d’assurance vie gérés
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2528,7 +2455,6 @@ Le premier sous-indicateur est construit en rapportant l’encours des prêts é
 Le deuxième sous-indicateur est construit en rapportant le nombre de prêts épargne-logement accordés à partir d’un PEL au nombre de plans clôturés dans l’année. Cet indicateur est calculé à partir d’un échantillon de données provenant des 8 principaux établissements de crédit. La méthodologie permettant le calcul de cet indicateur a été affinée à l’occasion du RAP 2010, une part des PEL n’étant pas par le passé prise en compte au titre de ce calcul (il s’agit des générations de PEL de moins de 4 ans ouverts après 2002 et clôturés sans prime). Le taux de transformation de PEL en prêts a été ajusté en conséquence au titre de l’année 2010 sur la base de la nouvelle méthode de calcul.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 79 -->
 
 Le troisième sous-indicateur est le pourcentage des fonds libres utilisé par les banques pour financer du prêt à l’habitat. Les fonds collectés au titre de l’épargne-logement sont destinés tout d’abord à financer les prêts d’épargne-logement. L’encours des fonds libres d’épargne-logement, qui correspond à l’encours des dépôts diminué de l’encours des prêts, est affecté à des emplois intéressant la construction et définis limitativement. Ces fonds sont réservés en grande partie au financement de prêts hypothécaires aux particuliers (prêts conventionnés et autres types de prêts). ANALYSE DES RÉSULTATS
 
@@ -2565,7 +2491,6 @@ Ainsi, les épargnants n’ont pas été incités à clôturer leur PEL dans la 
 [^8]: 8 Source : Banque de France
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Le troisième sous-indicateur de l’indicateur 1.2 relatif à la part des dépôts d’épargne-logement finançant les prêts à l’habitat donne le pourcentage des fonds libres (c'est-à-dire l’encours des dépôts non utilisés pour des prêts d’épargne-logement) utilisés par les banques pour financer du prêt à l’habitat. L’un des objectifs du PEL étant de favoriser l’accession à la propriété des ménages, cet indicateur permet de s’assurer que le PEL sert très majoritairement à financer des prêts à l’habitat. Cet objectif est respecté en 2012 puisque 96,6 % des dépôts d’épargne-logement ont été employés au financement de prêts à l’habitat, même si ce résultat est légèrement inférieur à la cible fixée pour 2012 dans le PAP 2012 (97,5 %). OBJECTIF n° 2 : Veiller à l’équilibre financier des dispositifs d’épargne réglementée
 
@@ -2608,7 +2533,6 @@ Les données pour 2012 ne seront disponibles qu’à fin avril 2013.
 * Réalisation au 30 septembre 2012.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 81 -->
 
 ### INDICATEUR 3.2 : Rapport des placements finançant les entreprises sur le total des placements des compagnies d’assurance dans le cadre des contrats d’assurance vie gérés
 
@@ -2633,7 +2557,6 @@ Les données pour 2012 ne seront disponibles qu’à fin juin 2013.
 La part de l’assurance-vie dans l’ensemble des placements financiers des ménages (indicateur 3.1) est stable (38,5 % à fin septembre 2012 contre environ 38,6 % à fin 2011). Cette stabilité a été permise par la souplesse d’utilisation de l’assurance-vie et par son cadre fiscal favorable en cas de détention sur un horizon de moyen-long terme, en dépit d’un phénomène de décollecte observé sur l’année 2012. La concurrence entre les différents produits d’épargne - en particulier le renforcement des flux de placement sur les livrets réglementés - et les anticipations économiques des ménages expliquent le recul marqué des flux de placements en assurance-vie. Les placements finançant les entreprises (indicateur 3.2) représentaient 55 % des placements des entreprises d’assurance au titre des contrats d’assurance-vie au 31 décembre 2011. Ils continueront d’occuper en 2013 une part significative des portefeuilles des assureurs. L’adoption par les assureurs d’un mode de gestion de long terme explique que, d’une année sur l’autre, la part de ces placements n’évolue que modestement. Cependant, en 2012, les variations des taux d’intérêt et des cours des actions ont vraisemblablement entraîné des variations de la part des différentes catégories d’actifs dans leurs bilans.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2672,7 +2595,6 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 83 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2703,7 +2625,6 @@ La part de l’assurance-vie dans l’ensemble des placements financiers des mé
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2720,7 +2641,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 85 -->
 
 <!-- tableau id=p085-t236 pages=85 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2740,7 +2660,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2761,7 +2680,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 87 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES9
 
@@ -2898,15 +2816,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 87 -->
 
 [^9]: 9 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p090-t504 pages=90 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -2924,7 +2839,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^10]: 10 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 91 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2963,7 +2877,6 @@ Les crédits disponibles intègrent l’annulation d’un montant global de 120 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3080,7 +2993,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^653]: 653 776 592 653 776 592 0
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 93 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3089,7 +3001,6 @@ En termes d’exécution, il convient de noter une consommation de crédits disp
 Par ailleurs, après les restructurations de prêts du secteur aidé du CFF gérés au sein de l’action 2 du programme 145 intervenues en 2009 et 2010, l’année 2012, à l’image de 2011, constitue un retour à la normale dans le traitement de ces prêts, qui se traduit par un montant de commissions de gestion et de bonifications d’intérêt de 3,64 M€, en baisse de 16 % par rapport à 2011.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3127,7 +3038,6 @@ Le montant de crédits ouverts en LFI 2012 au titre du paiement des primes d’�
 Indépendamment du niveau de consommation des crédits, le montant de primes d’épargne-logement versées par le Crédit foncier de France (CFF) au titre de 2012 a connu une hausse par rapport à 2011 (soit 700,74 M€ contre 669,73 M€ en 2011), imputable à une augmentation des primes PEL en montant (+4,7 %) et en nombre (+1,4 %) et à une augmentation des primes CEL en montant (+1,8 %,), malgré un nombre de primes CEL versées en baisse de 0,4 %.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 95 -->
 
 Le nombre de primes versées a augmenté de 11 % en 2012 par rapport à 2011, avec une évolution contrastée : une augmentation de 13 % du nombre de primes versées pour les PEL de générations ante 2002 et une diminution de 42 % du nombre de primes avec souscription de prêts pour les PEL de générations post 2002.
 
@@ -3171,7 +3081,6 @@ Foncier ;
 - le versement de frais de gestion à la Société de gestion du fonds de garantie à l’accession sociale à la propriété (SGFGAS) pour la gestion et le contrôle des prêts conventionnés.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Le montant des crédits votés en LFI 2012 au titre des dépenses de fonctionnement s’élève à 1,82 M€ pour un montant exécuté de 1,54 M€, soit un taux de réalisation de 85 % des crédits votés. Par ailleurs, les frais de fonctionnement au titre de 2012 enregistrent une baisse globale de 16 % par rapport à l’exécution 2011. L’exécution 2012 est cohérente avec le caractère extinctif de l’ensemble des dispositifs gérés par le CFF. Les prêts du secteur aidé du CFF n’ont pas fait l’objet de restructuration en 2012. En conséquence, le capital restant dû sur la base duquel est appliquée la commission de gestion a diminué. En raison du décalage de six mois dans l’appel des commissions de gestion de 0,84 % sur les prêts DOM, les commissions versées en 2012 l’ont été au titre des 3e et 4e trimestres 2011 puis des 1er et 2e trimestres 2012 sur la base des capitaux restant dus (CRD) en cours à ces différentes périodes. Le montant des commissions de gestion s’élève au total à 1,29 M€, enregistrant ainsi une baisse de 14 % par rapport à la LFI 2012 (1,51 M€) et de 18 % par rapport à l’exécution 2011 (1,58 M€). S’agissant des frais de gestion au titre des primes versées pour l’amélioration de l’habitat rural, la dépense s’élève à 1 022€ et poursuit ainsi sa tendance à la baisse due à l’extinction des primes gérées par le CFF. Enfin, les frais de gestion et de contrôle des prêts conventionnés versés à la SGFGAS s’élèvent à 257 379€, soit une diminution de 18 % par rapport au montant des crédits votés en LFI 2012 (315 000€). Ils sont très stables par rapport à l’exécution en 2011 (257 812€).
 
@@ -3188,7 +3097,6 @@ Le montant des crédits votés en LFI 2012 au titre des dépenses de fonctionnem
 La dépense au titre de 2012 s’élève à 2,1 M€, soit une baisse de 16 % par rapport à l’exécution 2011 (2,5 M€) et de 16 % par rapport aux crédits ouverts en LFI 2012. En effet, le capital restant dû (CRD) global au 31 décembre 2011 servant de base de calcul à la prévision de dépense s’est avéré au final moins élevé que prévu (64,4 M€ contre 66,9 M€), impactant ainsi le montant de la bonification à verser. Au même titre que les commissions de gestion, le décalage de six mois dans le règlement des bonifications d’intérêt explique que le calcul des bonifications repose sur des CRD intermédiaires distincts du CRD arrêté au 31 décembre 2011.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 145 Épargne 97 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3247,7 +3155,6 @@ financière
 financière
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Épargne Programme n° 145 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p098-t194 pages=98 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3296,7 +3203,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 145 Épargne 99 -->
 
 Modalités de déversement
 
@@ -3338,14 +3244,12 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Épargne Programme n° 145 ANALYSE DES COÛTS PLR 2012 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
 Les charges comptabilisées en coûts directs sont issues des restitutions de Chorus du Service Comptable de l’Etat. Elles englobent les charges décaissées relatives aux achats, aux prestations, aux charges de personnel et aux transferts, ainsi que les charges non décaissées en fin d’exercice desquelles sont déduites les reprises sur provisions et dépréciations. La situation est particulière pour ce programme qui, en 2011, présentait des coûts directs négatifs, en raison de reprises de provisions très significatives qui n’existent plus en 2012. Le montant des charges représentant essentiellement des dépenses de transfert augmentées des charges constatées d’avance en 2011, amène les coûts directs de ce programme en 2012 à un niveau qui n’est pas comparable à celui de l’exercice précédent. Les mêmes règles de déversement ont été utilisées pour les dépenses complètes (LFI 2012 et exécution 2012) et le calcul en coûts complets. En 2012, les déversements externes représentent 0,3 % du total des coûts du programme, après ventilation, dans la continuité des années précédentes, et comme pour les dépenses complètes. Les coûts en provenance du programme 305 sont prépondérants et représentent 64 % des déversements externes, comme pour l’exécution 2011.
 
 <!-- p. 101 -->
-<!-- entete-page: PROGRAMME 168 -->
 
 # Majoration de rentes
 
@@ -3362,7 +3266,6 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3379,7 +3282,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 -ce programme consiste en la poursuite du service des majorations légales acquises jusqu’à extinction des droits à versement ; - la gestion du dispositif est assurée par les organismes débirentiers sans intervention de l’État ; - il n’existe plus d’objectifs de politique publique associés à ce programme puisque le dispositif est fermé.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 168 Majoration de rentes 103 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3412,7 +3314,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3439,7 +3340,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 168 Majoration de rentes 105 -->
 
 <!-- tableau id=p105-t236 pages=105 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3458,7 +3358,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 (*) y.c. FDC et ADP
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3479,7 +3378,6 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 168 Majoration de rentes 107 -->
 
 <!-- tableau id=p107-t170 pages=107 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3515,7 +3413,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3542,7 +3439,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Le montant des remboursements aux sociétés d’assurance et aux mutuelles a été très légèrement plus faible que prévu (respectivement de 0,9 % et 1 %). Une demande d’information est faite systématiquement chaque année auprès de l’ensemble des opérateurs, sociétés d’assurance et mutuelles, concernant le nombre de crédirentiers et leur âge moyen. Une bonne connaissance du périmètre des bénéficiaires a permis de réduire notablement les écarts entre la prévision de dépenses et les dépenses effectives de l’année suivante. En 2012, les demandes de remboursement ont émané de 30 sociétés d’assurance, de 11 mutuelles et concernent 377 024 crédirentiers.
 
 <!-- p. 109 -->
-<!-- entete-page: PROGRAMME 336 -->
 
 # Dotation en capital du Mécanisme européen de stabilité
 
@@ -3560,7 +3456,6 @@ Le montant des remboursements aux sociétés d’assurance et aux mutuelles a é
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3585,7 +3480,6 @@ Le MES est une organisation internationale soumise au droit international public
 [^11]: 11 Des États membres de l’Union européenne dont la monnaie n’est pas l’euro peuvent participer, au cas par cas, aux côtés du MES, à une opération d'assistance financière en faveur d'États membres de la zone euro. Dans ce cas, ils seront invités à participer, en qualité d'observateurs, aux réunions du MES qui portent sur cette assistance financière ainsi qu’à son suivi ; ils auront également accès en temps utile à toutes les informations et seront dûment consultés.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2012 Dotation en capital du Mécanisme européen de stabilité RAPPORT ANNUEL DE PERFORMANCES Programme n° 336 111 -->
 
 ### C) Organisation et règles de vote du MES
 
@@ -3600,7 +3494,6 @@ Le MES repose sur un capital souscrit par les États membres de l’Union europ�
 [^12]: 12 Cette conditionnalité peut prendre la forme, notamment, d’un programme d'ajustement macroéconomique, ou de l’obligation de continuer à respecter des conditions d’éligibilité préétablies. 13 Cette clef de contribution est fondée sur les contributions à la BCE, corrigée pendant 12 ans d’une compensation temporaire en faveur des pays dont le PIB par tête est inférieur à 75 % de la moyenne de l’UE (Estonie, Malte, Slovaquie, Slovénie). Cette correction s’appliquera également pendant une durée de 12 ans à compter de la date de son adhésion à tout nouveau membre du MES répondant au même critère.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ### E) Instruments d’intervention
 
@@ -3637,7 +3530,6 @@ Le MES dispose d’un fonds de réserve et, éventuellement, d’autres fonds, d
 Les profits réalisés par le MES, une fois déduits les coûts opérationnels, sont redistribués à ses actionnaires en fonction de leur contribution au capital, si le niveau du capital appelé et du fonds de réserve est suffisant pour garantir la capacité de prêt du MES.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2012 Dotation en capital du Mécanisme européen de stabilité RAPPORT ANNUEL DE PERFORMANCES Programme n° 336 113 -->
 
 Les pertes éventuelles essuyées par le MES sont couvertes, par ordre de priorité : (i) par le fonds de réserve, (ii) par le capital appelé, et enfin (iii) par un montant approprié de capital appelable, appelé en conséquence.
 
@@ -3664,7 +3556,6 @@ Impact de la capitalisation du MES sur la dette et le déficit de la France Conf
 Seule l’Espagne a, à ce jour, bénéficié d’une assistance financière du MES. L’Espagne bénéficie depuis juillet 2012 d’un programme d’assistance financière afin d’accompagner et de financer la restructuration et la recapitalisation de son secteur bancaire. L’assistance financière, initialement octroyée par le FESF, a été transférée au MES le 29 novembre 2012, avant le premier décaissement intervenu en décembre (la tranche de précaution de 30 milliards d’euros initialement prévue et gardée en réserve par le FESF a également été annulée à l’occasion du transfert). S’agissant d’un programme exclusivement sectoriel, il ne comporte que des conditionnalités sectorielles. Le montant final du programme atteint 41,33 milliards d’euros, qui ont été décaissés par le MES sous forme de prêts en décembre 2012 et février 2013.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 <!-- tableau id=p114-t147 pages=114 -->
 - **Titre** : Détail des sommes déboursées par le MES pour l’Espagne :
@@ -3684,7 +3575,6 @@ Les résultats de l’évaluation des besoins de recapitalisation, confiée au c
 ### INDICATEUR 1.2 Taux de respect des objectifs fixés dans les revues
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 336 Dotation en capital du Mécanisme européen de stabilité 115 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3733,7 +3623,6 @@ Indicateur 1.1 L’avancement du programme est toujours jugé très satisfaisant
 [^14]: 14 Dernier rapport d’évaluation disponible sur le site de la Commission européenne : http://ec.europa.eu/economy_finance/publications/occasional_paper/2013/op130_en.htm
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Indicateur 1.2 Les conditionnalités sectorielles imposées à l’Espagne dans le cadre de l’assistance financière apportée par le MES ont été quasiment toutes observées dans les temps, ce qui est remarquable étant donné le degré d’ambition des mesures demandées. Parmi les vingt-sept mesures devant être observées au plus tard le 1er janvier 2013 (voir la liste complète ci-dessous), vingt-quatre le sont effectivement, deux sont en cours de mise en œuvre et la dernière n’est pas applicable (voir explication ci-dessous). Par ailleurs, certaines des conditionnalités prévues pour 2013 ont été mises en œuvre dès 2012 ou étaient en cours de mise en œuvre en 2012. L’ensemble des conditionnalités fixées dans le protocole d’accord devrait être observé fin 2013. Liste des mesures exigibles au 1er janvier 2013
 
@@ -3759,7 +3648,6 @@ Indicateur 1.2 Les conditionnalités sectorielles imposées à l’Espagne dans 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 336 Dotation en capital du Mécanisme européen de stabilité 117 -->
 
 <!-- tableau id=p117-t126 pages=117 -->
 - **Titre** : Mesure Date Statut
@@ -3790,7 +3678,6 @@ Indicateur 1.2 Les conditionnalités sectorielles imposées à l’Espagne dans 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3823,7 +3710,6 @@ Indicateur 1.2 Les conditionnalités sectorielles imposées à l’Espagne dans 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 336 Dotation en capital du Mécanisme européen de stabilité 119 -->
 
 <!-- tableau id=p119-t236 pages=119 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3841,7 +3727,6 @@ Indicateur 1.2 Les conditionnalités sectorielles imposées à l’Espagne dans 
 (*) y.c. FDC et ADP
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3862,7 +3747,6 @@ Indicateur 1.2 Les conditionnalités sectorielles imposées à l’Espagne dans 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2012 Dotation en capital du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 121 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3882,7 +3766,6 @@ Indicateur 1.2 Les conditionnalités sectorielles imposées à l’Espagne dans 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3999,14 +3882,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^6]: 6 523 488 000 6 523 488 000 0
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2012 Dotation en capital du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 123 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les AE actuellement non affectées au 31 décembre 2012, à hauteur de 9 786 512 000 euros, seront engagées dans leur totalité en 2013.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4032,7 +3913,6 @@ Les AE actuellement non affectées au 31 décembre 2012, à hauteur de 9 786 512
 Les crédits consommés en 2012 au titre de l’unique action du présent programme, en AE=CP, correspondent au versement des deux premières tranches de la souscription de la France au capital appelé du MES, intervenu le 11 octobre 2012.
 
 <!-- p. 125 -->
-<!-- entete-page: PROGRAMME 339 -->
 
 # Recapitalisation de Dexia
 
@@ -4047,7 +3927,6 @@ Les crédits consommés en 2012 au titre de l’unique action du présent progra
 <!-- /sommaire -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Recapitalisation de Dexia Programme n° 339 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4060,7 +3939,6 @@ Les crédits consommés en 2012 au titre de l’unique action du présent progra
 Le programme « recapitalisation de Dexia » a été créé par la loi de finances rectificative pour 2012 du 29 décembre 2012. Son unique objectif était d’apporter au compte d’affectation spéciale « Participations financières de l’Etat » (CAS PFE) les crédits nécessaires à l’opération de recapitalisation de Dexia. L’État français détenait jusqu’au 30 décembre dernier, au travers de l’instrument d’intervention en fonds propres créé à la suite de la crise financière de l’automne 2008, la Société de prise de participation de l’Etat (SPPE), à la fois 5,7 % du capital et des droits de vote de Dexia. Cette prise de participation avait été souscrite en 2008 dans le cadre du premier plan de soutien apporté à Dexia par la France, le Royaume de Belgique et le Grand-Duché de Luxembourg. Pour lui permettre de se financer sur les marchés ces trois États avaient de plus accordé à Dexia une garantie conjointe portant sur ses émissions. A la suite de la crise des dettes souveraines et des tensions sur le marché interbancaire en 2011, une nouvelle garantie a été apportée par les trois États à Dexia. Aux termes de l’article 4 de la loi de finances rectificative n° 2011-1416 du 2 novembre 2011, il a été autorisé à accorder la garantie de l’État aux financements, obligations ou titres levés ou souscrits entre le 2 novembre 2011 et le 31 décembre 2021, dans la double limite de 36,5 % des montants éligibles et d’un encours maximal global de 90 Md€, soit de 32,85 Md€ pour la part française. Lors de l’arrêté des comptes du 3e trimestre 2012, le 7 novembre 2012, le conseil d’administration de Dexia a constaté que la société était en situation de fonds propres négatifs et annoncé, conformément à l’article 633 du code des sociétés belges, qu’une assemblée générale des actionnaires de Dexia devait se réunir pour se prononcer sur les mesures à prendre. Dans ce cadre et afin d’assurer la résolution ordonnée du groupe Dexia, l’État français et le Royaume de Belgique se sont engagés à souscrire, sous réserve de l’obtention des autorisations nécessaires, à une augmentation de capital de Dexia d’un montant total de 5,5 Md€, souscrite à hauteur de 47 %, soit 2,585 Md€, par l’État français et de 53 %, soit 2,915 Md€, par le Royaume de Belgique. La participation de l’État français à la recapitalisation de Dexia SA s’est ensuite matérialisée par le versement, à partir du CAS PFE, de 2,585 Md€ au profit de la société de droit belge, le 31 décembre 2012. Son objectif unique ayant été réalisé, le programme n’a plus lieu d’être dès l’année 2013.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 339 Recapitalisation de Dexia 127 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4093,7 +3971,6 @@ Le programme « recapitalisation de Dexia » a été créé par la loi de financ
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Recapitalisation de Dexia Programme n° 339 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p128-t236 pages=128 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4111,7 +3988,6 @@ Le programme « recapitalisation de Dexia » a été créé par la loi de financ
 (*) y.c. FDC et ADP
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 339 Recapitalisation de Dexia 129 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4132,7 +4008,6 @@ Le programme « recapitalisation de Dexia » a été créé par la loi de financ
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Recapitalisation de Dexia Programme n° 339 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4152,7 +4027,6 @@ Le programme « recapitalisation de Dexia » a été créé par la loi de financ
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 339 Recapitalisation de Dexia 131 -->
 
 <!-- tableau id=p131-t170 pages=131 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4188,7 +4062,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Recapitalisation de Dexia Programme n° 339 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 

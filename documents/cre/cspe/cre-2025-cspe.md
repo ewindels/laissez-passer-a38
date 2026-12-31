@@ -47,7 +47,6 @@ Le corps de la délibération comprend ainsi :
 [^2]: 2 L’article 20 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 prévoit qu’une majoration de l’accise sur les énergies de chauffage (charbon, fioul, GPL, gaz naturel) et sur l’électricité couvre les charges de service public de l’énergie supportées par les opérateurs électriques chargés d’une mission de service public dans les ZNI (EDF SEI, EDM, EEWF), sauf pour les territoires de Saint Martin et Saint Barthélemy.
 
 <!-- p. 2 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 Le cadre juridique en vigueur est rappelé s’agissant de la définition des charges de service public de l’énergie (articles R. 121-25 et suivants du code de l’énergie) ainsi que des modalités de l’évaluation annuelle des charges de service public de l’énergie réalisée par la CRE (articles R. 121-30 et suivants du code de l’énergie).
 
@@ -62,7 +61,6 @@ La délibération comporte par ailleurs huit annexes qui :
 A des fins de précisions, dans la suite de la délibération, les montants « au titre de l’année X » sont les charges dont le fait générateur est rattaché à l’année X, les montants « pour l’année Y » ou « à compenser en année Y » sont les charges dont la compensation effective aux opérateurs (généralement un paiement) est effectuée durant l’année Y.
 
 <!-- p. 3 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 # Synthèse
 
@@ -98,7 +96,6 @@ Par la présente délibération, la CRE procède à l’évaluation annuelle des
 [^5]: 5 Dont 9 689,2 M€ inscrits au budget de l’Etat et 3 250,2 M€ compensés par l’affectation d’une part de l’accise sur l’électricité.
 
 <!-- p. 4 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 ##### La CRE réalise également une réévaluation des charges à compenser en 2025, qui s’établissent à 10,9 Mds€. Cette réévaluation est fondée principalement, pour les opérateurs en France hexagonale ainsi que dans les collectivités de Saint-Martin et de Saint-Barthélemy6, sur :
 
@@ -145,7 +142,6 @@ Le 11 juillet 20249, la CRE avait procédé à une première évaluation des cha
 [^11]: 11 Dont 9 705,1 M€ inscrits au budget de l’Etat et 1 202,4 M€ compensés par l’affectation d’une part de l’accise sur l’électricité.
 
 <!-- p. 5 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 (1) En application du décret n° 2025-577 du 25 juin 2025, les charges à compenser en 2025 ne prennent pas en compte une mise à jour de la prévision des charges au titre de 2025 s’agissant des opérateurs en zones non-interconnectées (à l’exception de Saint-Martin et de Saint-Barthélemy), mais reprennent les prévisions initiales de la délibération du 11 juillet 2024 (cf. annexe 1 de la délibération du 11 juillet 2024).
 
@@ -166,7 +162,6 @@ Les charges à compenser en 2026 sont estimées à un niveau plus élevé de 2,0
 - une hypothèse de prix de marché durablement bas et une grande volatilité des prix de marché selon les moments de la journée qui, par différentiel entre le tarif de soutien et la valorisation de l’énergie vendue sur les marchés, induisent un coût de soutien supérieur au titre de 2026 par rapport à 2025.
 
 <!-- p. 6 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 ### Evolution des charges de service public de l’énergie au titre des années 2024, 2025 et 2026
 
@@ -202,7 +197,6 @@ Les charges à compenser en 2026 sont estimées à un niveau plus élevé de 2,0
 [^12]: 12 Comme indiqué en introduction (p.1), dans un souci de lisibilité et de comparabilité avec les années antérieures, la CRE maintient la séparation en deux actions des charges liées aux zones non-interconnectées, bien qu’une partie de ces dernières soient débudgétisées à partir du 1er août 2025.
 
 <!-- p. 7 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 #### Charges liées au soutien aux énergies renouvelables électriques et gazières ainsi qu’à la cogénération au gaz naturel et aux autres moyens thermiques en France hexagonale
 
@@ -221,7 +215,6 @@ Entre 2021 et 2024, de fortes variations du niveau des charges liées au soutien
 - les énergies renouvelables électriques ont contribué au budget de l’Etat et joué un rôle d’amortisseur pendant la crise des prix de gros de l’énergie. Ainsi, les énergies renouvelables électriques soutenues par un contrat d’achat ou de complément de rémunération ont apporté 5,5 Mds€ de recettes au titre des années 2022 et 2023 ;
 
 <!-- p. 8 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 - à partir de 2024, on observe un retour à la tendance normale s’agissant de la dynamique d’évolution des charges, en lien avec la baisse des prix de marché. Ce retour à la normale est progressif, du fait de la valorisation à terme d’une partie de la production sous obligation d’achat ; ces ventes à terme, pour certaines réalisées plusieurs années à l’avance pendant la crise des prix de gros, ont permis d’amortir la baisse du coût évité et donc la hausse du soutien public.
 
@@ -246,7 +239,6 @@ Ainsi, l’effet sur les charges totales de la hausse cumulée du volume soutenu
 Il est également important de noter que le niveau des charges unitaires intègre également les niveaux de soutien des contrats photovoltaïques pré-moratoire de 2010 dont le tarif d’achat est particulièrement élevé. Celui-ci concourt aux charges observées de près de 2 Mds € par an au titre de 2025 et 2026 (au périmètre d’EDF Obligation d’Achat, qui représente la majorité des charges). La majorité de la puissance contractualisée sur ces contrats devrait arriver à échéance avant 2033, avec un début de décroissance dès 2029.
 
 <!-- p. 9 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 ##### Augmentation des charges au titre de 2026 par rapport à 2025, du fait d’une prévision d’augmentation des volumes soutenus et de la poursuite de la baisse des prix
 
@@ -265,7 +257,6 @@ Par ailleurs, les écarts de prix très importants observés au sein d’une jou
 S’agissant du soutien au biométhane injecté, les charges constatées représentent une dépense de 1,0 Md€ au titre de 2024, supérieure aux 0,8 Md€ de charges constatées au titre de 2023, en raison du développement de la filière (+ 26 % de volumes achetés) et de la baisse des prix de gros du gaz (- 13% en moyenne). Les charges continuent d’augmenter au titre de 2025 puis de 2026 (+ 0,1 Md€, puis + 0,2 Md€), majoritairement du fait de l’augmentation des volumes soutenus (+ 2,0 TWh entre 2024 et 2025 et + 1,5 TWh entre 2025 et 2026).
 
 <!-- p. 10 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 #### Charges liées au soutien en zones non interconnectées (dont Saint-Martin et Saint-Barthélemy)
 
@@ -276,7 +267,6 @@ Au titre de 2024, les charges dans les ZNI sont en légère hausse (+ 31,4 M€,
 Au titre de 2025, les charges prévisionnelles de service public de l’énergie augmentent fortement par rapport à 2024 (+ 831,0 M€, soit +34 %). Cette hausse s’explique tout d’abord par les coûts du projet de renouvellement et de renforcement de la liaison SACOI entre la Corse et l’Italie, qui augmentent de + 208,7 M€ du fait d’un versement ponctuel important en 2025. A cet effet s’ajoute une augmentation des coûts de production et d’achat (+ 131,9 M€), qui se concentre particulièrement sur La Réunion (+ 95,5 M€) avec une hausse de la production renouvelable achetée (+ 16 %), notamment à partir de biomasse pour pallier l’avarie de Rivière de l’Est à la suite du passage du cyclone Garance et répondre à la hausse de la consommation (+ 4 %). L’augmentation des coûts de production et d'achat est également liée, sur l’ensemble des territoires, au développement du photovoltaïque en autoconsommation pour lequel le versement ponctuel de la prime induit une compensation concentrée sur une année, sachant que l’autoconsommation aura ultérieurement un effet baissier sur les CSPE. Enfin, la baisse des recettes tarifaires en lien avec la baisse des TRVE HT en février 2025 (- 23 % en moyenne par rapport à février 2024) induit une augmentation mécanique des surcoûts de production et d’achat de + 492,0 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 Au titre de 2026, les charges de service public de l’énergie baissent de - 285,0 M€ (- 9 %) par rapport à 2025 en lien avec la baisse des dépenses ponctuelles pour la construction de la nouvelle liaison SACOI 3 entre la Corse et l’Italie (- 227 M€). La résultante des autres briques est relativement stable, à environ 3 Mds€. Un transfert intervient entre les achats comptabilisés en « mécanisme de solidarité » et en « transition énergétique », en lien avec les conversions à la biomasse solide des centrales fonctionnant historiquement au charbon en Guadeloupe, qui devraient s’achever au second semestre 2025.
 
@@ -287,7 +277,6 @@ Au titre de 2024, les charges liées aux amortisseurs sont évaluées à 149,2 M
 S’agissant des années 2025 et 2026, aucun dispositif n’a été mis en œuvre au titre de ces années : il n’en résulte donc aucune charge au titre des années 2025 et 2026.
 
 <!-- p. 12 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 # SOMMAIRE
 
@@ -312,7 +301,6 @@ S’agissant des années 2025 et 2026, aucun dispositif n’a été mis en œuvr
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 ## 1. Cadre juridique
 
@@ -355,7 +343,6 @@ Au total, 208 opérateurs présentent des charges (électricité et/ou gaz) à c
 [^16]: 16 LOI n° 2023-1322 du 29 décembre 2023 de finances pour 2024.
 
 <!-- p. 14 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 Depuis le 1er janvier 2021, en application de l’article 89 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, le compte d’affectation spéciale « Transition énergétique » a été supprimé et toutes les charges de service public de l’énergie sont inscrites au sein d’un programme budgétaire dédié du budget général de l’Etat (programme 345). Ce programme budgétaire, décomposé en actions et sous-actions, apporte une lisibilité des dépenses de l’État permettant de financer les différents objectifs de politique énergétique regroupés dans les charges de service public de l’énergie. Le Tableau 4 présente cette décomposition, utilisée également par la CRE pour ventiler les charges de service public de l’énergie et les exposer dans la présente délibération et ses annexes17.
 
@@ -366,7 +353,6 @@ Depuis le 1er janvier 2021, en application de l’article 89 de la loi n° 2019-
 [^18]: 18 Loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
 <!-- p. 15 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 <!-- tableau id=p015-t109 pages=15 -->
 - **Titre** : Tableau 4 : Nomenclature du programme budgétaire dédié (programme 345) aux charges de service public de l’énergie
@@ -404,7 +390,6 @@ Les montants du complément de prix ARENH sur l’année 2022 ont été définis
 [^19]: 19 L’article L. 336-5 du code de l’énergie prévoit qu’une partie des compléments de prix ARENH recouvrés par EDF soit déduite de la compensation devant être versée à EDF au titre des charges de service public de l’énergie.
 
 <!-- p. 16 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 Les articles R. 121-25 et suivants du code de l’énergie précisent la définition des charges de service public de l’énergie. Les articles R. 121-30 et suivants du code de l’énergie définissent les modalités d’évaluation des charges de service public de l’énergie par la CRE.
 
@@ -437,7 +422,6 @@ En application de l’article R. 121-31 du code de l’énergie, lors de l’év
 [^20]: 20 Décret n° 2025-577 du 25 juin 2025 modifiant la partie réglementaire du code de l'énergie relative à l'évaluation et aux modalités de compensation et de recouvrement des charges de service public de l'énergie et mettant en œuvre la réforme de financement de la péréquation tarifaire dans les zones non-interconnectées.
 
 <!-- p. 17 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 - augmenté ou diminué de la mise à jour de la prévision de l’année N, correspondant à :
 
@@ -478,7 +462,6 @@ o l’écart entre les charges à compenser pour l’année N-1 notifiées aux o
 [^28]: 28 Cette valorisation est intégrée dans les montants des charges au titre des années concernées (annexes 1, 2 et 3).
 
 <!-- p. 18 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 - augmenté du montant prévisionnel des frais de gestion et d'inscription au registre national des garanties d'origine pour la mise aux enchères prévue aux articles L. 314-14 et L. 446-19 du code de l’énergie, arrêté dans les conditions précisées au IV et V de l'article R. 121-30 et corrigé, le cas échéant, de l'écart constaté entre le montant des frais prévisionnels et celui des frais supportés au titre de l'année N-1 par l'organisme mentionné aux articles L. 314-14 et L. 446-18 (annexe 6).
 
@@ -517,7 +500,6 @@ S’agissant des autres opérateurs en zones non-interconnectées, les charges �
 - la prévision initiale au titre de 2026 (annexe 1) ;
 
 <!-- p. 19 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 - la régularisation au titre de l’année 2025, entre :
 
@@ -548,7 +530,6 @@ Le montant total des charges de service public de l’énergie constatées au ti
 [^30]: 30 Délibération de la CRE n°2025-114 du 30 avril 2025 portant décision sur la méthodologie d’évaluation des charges de service public de l’énergie en métropole continentale.
 
 <!-- p. 20 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 <!-- tableau id=p020-t109 pages=20 -->
 - **Titre** : Tableau 5 : Charges de service public de l’énergie constatées au titre de 2024, hors charges liées aux boucliers tarifaires et amortisseurs
@@ -589,7 +570,6 @@ Les principaux sous-jacents de la hausse sont les suivants :
 - la hausse des charges dans les ZNI (44,5 M€, soit + 2 %), principalement due à une production EnR (biomasse solide et autres EnR) constatée plus faible qu’anticipée, compensée par une sollicitation plus forte de moyens plus onéreux (bioliquide et, dans une moindre mesure, fioul).
 
 <!-- p. 21 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 ### 2.2. Mise à jour de la prévision de charges de service public de l’énergie au titre de 2025
 
@@ -634,7 +614,6 @@ L’écart de prévision s’explique par :
 [^33]: 33 Annexe 1 de la délibération de la CRE n°2024-139 du 11 juillet 2024 relative à l’évaluation des charges de service public de l’énergie pour 2025 et à la réévaluation des charges de service public de l’énergie pour 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 Ces augmentations de charges s’expliquent principalement par la baisse du coût évité unitaire moyen prévisionnel au titre de 2025 passant de 85,21 €/MWh à 65,74 €/MWh34, sous le double effet de :
 
@@ -661,7 +640,6 @@ Le montant total des charges de service public de l’énergie prévisionnelles 
 [^34]: 34 Les chiffres ici présentés sont calculés sur le périmètre obligation d’achat d’EDF OA, représentatif du poste de charges au global.
 
 <!-- p. 23 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 ##### Tableau 7 : Prévision des charges de service public de l’énergie au titre de 2026, hors charges liées aux boucliers tarifaires et amortisseurs
 
@@ -680,7 +658,6 @@ o la poursuite de la baisse du coût évité unitaire moyen, passant de 65,74 �
 [^35]: 35 Les chiffres ici présentés sont calculés sur le périmètre obligation d’achat d’EDF OA, représentatif du poste de charges au global.
 
 <!-- p. 24 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 - la baisse de – 285,0 M€ des charges associées au soutien en ZNI, notamment en lien avec la baisse des dépenses ponctuelles pour la construction de la nouvelle liaison SACOI 3 (- 227 M€). La résultante des autres briques reste relativement stable, à environ 3 Mds€. Un transfert intervient entre les achats « mécanisme de solidarité » et les achats « transition énergétique » en lien avec les conversions des centrales fonctionnant historiquement au charbon en Guadeloupe à la biomasse solide qui devraient s’achever au second semestre 2025.
 
@@ -715,7 +692,6 @@ L’exercice d’évaluation des pertes constatées au titre des amortisseurs 20
 [^39]: 39 En application des articles L. 121-19-1 et L. 121-41 du code de l’énergie, les écarts entre les prévisions et les charges constatées portent intérêt, à un taux fixé à 1,72 % par l’article R. 121-31 du code de l’énergie.
 
 <!-- p. 25 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 Le montant total des charges constatées provisoires liées aux amortisseurs au titre de 2024 s’élève à 149,2 M€ pour les fournisseurs d’électricité. Cela constitue un écart de – 207,2 M€ avec les pertes prévisionnelles au titre des amortisseurs 2024 évaluées par la CRE dans sa délibération n°2024-139 du 11 juillet 2024. Cet écart d’évaluation est dû principalement à une baisse des volumes éligibles.
 
@@ -734,7 +710,6 @@ La répartition de ce montant par type d’opérateur est présentée dans le Ta
 [^40]: 40 Délibération de la CRE n°2024-216 du 5 décembre 2024 relative à la réévaluation des charges de service public de l’énergie à compenser en 2024 et en 2025 pour le bouclier tarifaire et les amortisseurs.
 
 <!-- p. 26 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 <!-- tableau id=p026-t098 pages=26 -->
 - **Titre** : Tableau 8 : Montant des charges de service public de l’énergie à compenser en 2025
@@ -764,7 +739,6 @@ La répartition de ce montant par type d’opérateur est présentée dans le Ta
 [^41]: 41 Dont 9 705,1 M€ inscrits au budget de l’Etat et 1 202,4 M€ compensés par l’affectation d’une part de l’accise sur l’électricité.
 
 <!-- p. 27 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 (1) Ces montants sont présentés dans l’annexe 2 de la présente délibération, sauf s’agissant des opérateurs en zones non-interconnectées (à l’exception de Saint-Martin et de Saint-Barthélemy), pour lesquels les montants de l’annexe 1 de la délibération du 11 juillet 202442 sont repris.
 
@@ -777,7 +751,6 @@ La répartition de ce montant par type d’opérateur est présentée dans le Ta
 [^42]: 42 Délibération de la CRE n° 2024-139 du 11 juillet 2024 relative à l’évaluation des charges de service public de l’énergie pour 2025 et à la réévaluation des charges de service public de l’énergie pour 2024.
 
 <!-- p. 28 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 La répartition des charges à compenser en 2025 en fonction de la nomenclature budgétaire présentée à la section 1.1 est détaillée dans le Tableau 9Tableau 9. En particulier, les frais financiers relatifs aux charges liées aux mesures exceptionnelles de protection des consommateurs (boucliers tarifaires et amortisseurs) sont intégrés dans la sous-action les regroupant.
 
@@ -790,7 +763,6 @@ Les charges des opérateurs en zone non-interconnectées, excepté les opérateu
 [^43]: 43 Comme prévu à l’article 20 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
 <!-- p. 29 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 ## 5. Evaluation par la CRE du montant total des charges à compenser en 2026
 
@@ -799,7 +771,6 @@ Compte-tenu des éléments présentés précédemment ainsi que (i) des frais de
 La répartition de ce montant par type d’opérateur est présentée dans le Tableau 10, tandis que le détail par opérateur figure à l’annexe 6.
 
 <!-- p. 30 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 <!-- tableau id=p030-t116 pages=30 -->
 - **Titre** : Tableau 10 : Montant des charges de service public de l’énergie à compenser en 2026
@@ -836,7 +807,6 @@ CP25 (charges à compenser en 2025) correspondent à la mise à jour de la prév
 [^44]: 44 Dont 9 689,2 M€ inscrits au budget de l’Etat et 3 250,2 M€ compensés par l’affectation d’une part de l’accise sur l’électricité.
 
 <!-- p. 31 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 La répartition des charges à compenser en 2026 en fonction de la nomenclature budgétaire présentée à la section 1.1 est détaillée dans le Tableau 11. En particulier, les frais financiers relatifs aux charges liées aux mesures exceptionnelles de protection des consommateurs (boucliers tarifaires et amortisseurs) sont intégrés dans la sous-action les regroupant.
 
@@ -884,7 +854,6 @@ Les charges des opérateurs en zone non interconnectées, exceptés les opérate
 [^45]: 45 Article 20 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 ## 6. Analyses de la CRE
 
@@ -911,7 +880,6 @@ Néanmoins, si l’on s’intéresse désormais aux évolutions d’une année s
 [^47]: 47 La figure représente une évolution annuelle ; ainsi les montants « 2021 » représentent l’évolution du soutien entre les charges au titre de 2020 et 2021. Par souci de simplification, l’effet prix est ici calculé entre les années N et N+1 comme la différence de soutien unitaire appliquée au volume soutenu au titre de l’année N+1. L’effet volume est ici calculé entre les années N et N+1 comme la différence de volume soutenu appliquée au surcoût unitaire au titre de l’année N.
 
 <!-- p. 33 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 L’effet « prix » a été principalement porté sur la période 2020-2025 par la baisse des prix de gros, mais également pour la filière solaire par la baisse du pourcentage du prix spot capté depuis 2024. L’effet de la baisse des prix de gros depuis 2022 sur les charges de service public a néanmoins été atténué par la valorisation à terme des volumes sous obligation d’achat au périmètre d’EDF OA.
 
@@ -924,7 +892,6 @@ In fine, les charges au titre de l’année 2025 reviennent à des niveaux compa
 Entre 2025 et 2026, l’évolution des charges est portée à environ 40 % par l’effet prix et 60 % par l’effet volume.
 
 <!-- p. 34 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 #### 6.1.2. Effet sur la prévisibilité des charges de l’évolution des prix capturés sur les marchés de court terme par le parc électrique soutenu au périmètre d’EDF OA
 
@@ -941,7 +908,6 @@ Entre 2023 et 2024, le prix spot moyen est passé de 96,86 €/MWh à 57,74 €/
 [^50]: 50 Revenus moyens par MWh d’une filière, liés à la vente de sa production sur les marchés de gros compte tenu de son profil de production horaire (prix capté plus faible en cas de forte production lors des heures pendant lesquelles les prix sont bas).
 
 <!-- p. 35 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 <!-- tableau id=p035-t109 pages=35 -->
 - **Titre** : Tableau 12 : Récapitulatif des prix captés sur les marchés de court terme au sein du périmètre d’équilibre d’EDF OA (production sous obligation d’achat)
@@ -965,7 +931,6 @@ L’évolution des prix captés observée depuis 2024 présente avant tout un en
 Par ailleurs, les écarts de prix très importants observés au sein d’une journée constituent un signal auquel les acteurs de marchés doivent pouvoir répondre : récemment, la CRE a formulé en ce sens plusieurs recommandations pour que l’ensemble des acteurs du système réponde à la mesure de leurs capacités à ces signaux. La mise en œuvre de ces recommandations devrait permettre de stabiliser, voire d’améliorer la part du prix spot capté par les filières et notamment par la filière solaire.
 
 <!-- p. 36 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 #### 6.1.3. Valorisation de l’électricité soutenue sur les marchés à terme
 
@@ -994,7 +959,6 @@ La CRE avait annoncé, dans sa délibération d’évaluation des charges de ser
 [^55]: 55 La valeur plancher normative correspond à la moyenne arithmétique des prix de référence des enchères portant sur les GO de biométhane organisées en France par EEX, calculée en considérant (i) les enchères s’étant tenues en 2024 et au premier semestre de 2025 pour les charges prévisionnelles au titre de 2025, conduisant à un prix plancher s’élevant à 8,93 € pour les charges prévisionnelles au titre de 2025 ; (ii) les enchères s’étant tenues au premier semestre de 2025 pour les charges prévisionnelles au titre de 2026, conduisant à un prix plancher s’élevant à 8,65 € pour les charges prévisionnelles au titre de 2026.
 
 <!-- p. 37 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 Environ le tiers des acheteurs de biométhane ont modifié leur déclaration en revoyant à la hausse la valorisation des GO, à la suite de la délibération du 30 avril 2025 et de la vérification par la CRE des pièces justifiant les niveaux de valorisation des GO. La CRE n’a imposé le prix plancher qu’à un seul acheteur de biométhane, s’agissant des charges prévisionnelles au titre de 2026.
 
@@ -1034,7 +998,6 @@ Or, la CRE a observé, dans le cadre des contrôles menés lors du présent exer
 [^62]: 62 Bilan technique et économique des installations de production de biométhane injecté (hors STEP et ISDND).
 
 <!-- p. 38 -->
-<!-- entete-page: Délibération n°2025-180 10 juillet 2025 -->
 
 #### 6.2.2. Encadrer l’accès au statut d’acheteur de biométhane
 

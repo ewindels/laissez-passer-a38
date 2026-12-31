@@ -128,7 +128,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances aux collectivités territoriales et aux collectivités régies par les articles 73, 74 et 76 de la Constitution
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -163,7 +162,6 @@ Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, article
 Loi n° XXX de finances pour 2027, article X.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ##### OBJET
 
@@ -178,7 +176,6 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 - la quatrième section retrace les « Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers organismes » ; l’ordonnateur principal est le ministre de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique de la mission
 
@@ -193,7 +190,6 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 - les avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers organismes (programme 835).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -234,7 +230,6 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -269,7 +264,6 @@ En 2027, les recettes du compte de concours financiers « Avances aux collectivi
 - une hausse des recettes de la section « Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes » de +4,2 Md€, en raison notamment de la hausse des recettes de taxe foncière (+2,7 Md€) et de cotisation foncière des entreprises (+0,5 Md€) ainsi que la prise en compte pour 0,6 Md€ des recettes de taxe spéciale sur la consommation (TSC) perçue sur les essences, les supercarburants, le gazole et les émulsions dans du gazole qui transitera par le compte à partir de 2027, conséquemment au transfert de compétences en matière de gestion fiscale entre la Direction générale des douanes et des droits indirects (DGDDI) et la Direction générale des finances publiques (DGFiP) ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 - la création dans le présent PLF de la section « Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers organismes » qui entraîne 6,8 Md€ de recettes supplémentaires pour le compte en 2027, en lien avec le transfert de compétences en matière de gestion fiscale sur les accises sur les produits énergétiques entre la DGDDI et la DGFiP.
 
@@ -278,7 +272,6 @@ Cette hausse des recettes est contrebalancée par une hausse plus importante des
 Ainsi, en 2027 le solde du compte s’élèverait à -886 M€, en dégradation de -491 M€ par rapport à la prévision en LFI 2026.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -313,7 +306,6 @@ Ainsi, en 2027 le solde du compte s’élèverait à -886 M€, en dégradation 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -349,7 +341,6 @@ Ainsi, en 2027 le solde du compte s’élèverait à -886 M€, en dégradation 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -378,7 +369,6 @@ Ainsi, en 2027 le solde du compte s’élèverait à -886 M€, en dégradation 
 # PROGRAMME 832 : Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -397,7 +387,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 - à la Nouvelle-Calédonie
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -430,7 +419,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p020-t236 pages=20 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -461,7 +449,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Justification au premier euro
 
@@ -481,7 +468,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -517,7 +503,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ### Justification par action
 
@@ -551,7 +536,6 @@ En application de l’article L. 2337-2 du CGCT, le ministre de l’économie, d
 Ces avances doivent être remboursées sur le produit de l’emprunt réalisé et portent intérêt au taux de cet emprunt. Aucune avance n’a été accordée à ce titre depuis plusieurs années. Aucun crédit n’est ouvert en 2027 au titre de cette action.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p024-t186 pages=24 -->
 - **Titre** : ACTION 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
@@ -589,7 +573,6 @@ Aucun crédit n’est ouvert en 2027 au titre de cette action.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 Suite au déclenchement de la crise institutionnelle en mai 2024, l’État a financé plusieurs dispositifs de soutien d’urgence en Nouvelle-Calédonie, dont une avance de 154 M€ à la collectivité pour assurer la pérennité du financement des services essentiels sur le territoire (sécurité sociale, énergie, soutien à l’emploi). Cette avance a été intégralement remboursée en avril 2025 et comptabilisée en juin 2025.
 
@@ -600,7 +583,6 @@ L’urgence passée, les services de l’État ont pu engager, en partenariat av
 # PROGRAMME 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -631,14 +613,12 @@ Enfin, ce programme, sous la responsabilité de la directrice générale des fin
 ##### INDICATEUR 1.1 : Taux de versement des avances aux collectivités sur contributions directes locales
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ##### OBJECTIF 2 : Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
 ##### INDICATEUR 2.1 : Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -675,7 +655,6 @@ L’automatisation de la mise à disposition des avances aux collectivités, par
 L’indicateur relevé en 2025 (99,92 %) autorise à fixer, pour 2026 et les exercices ultérieurs, un objectif de 100 %.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 #### OBJECTIF 2 – Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
@@ -708,7 +687,6 @@ Ces résultats sont issus d’une enquête annuelle auprès des services de chaq
 L’automatisation, engagée depuis 2022, du versement des avances aux collectivités a sensiblement relevé cet indicateur, lequel tend désormais vers les 100 %. L’objectif pour 2026 et les exercices suivants est, en conséquence, fixé à ce seuil.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -749,7 +727,6 @@ L’automatisation, engagée depuis 2022, du versement des avances aux collectiv
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 <!-- tableau id=p033-t236 pages=33 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -780,7 +757,6 @@ L’automatisation, engagée depuis 2022, du versement des avances aux collectiv
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -799,7 +775,6 @@ L’automatisation, engagée depuis 2022, du versement des avances aux collectiv
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ### Dépenses pluriannuelles
 
@@ -827,7 +802,6 @@ L’automatisation, engagée depuis 2022, du versement des avances aux collectiv
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -867,7 +841,6 @@ Ces dispositifs, très nombreux, peuvent être classés en trois catégories en 
 - les prélèvements appliqués en vertu d’un principe général de participation des collectivités à l’équilibre des finances publiques.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 Ces prélèvements, représentant un montant global, en 2025, de près de 7,6 Md€, sont sans incidence sur le solde du compte d’avances.
 
@@ -906,7 +879,6 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 Alimenté chaque année par le transfert aux départements du montant correspondant aux frais de gestion de la taxe foncière sur les propriétés bâties (TFPB) perçu l’année précédente par l’État, le DCP est composé de deux parties.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Une part « compensation » (70 %), répartie en fonction des restes à charges des départements en matière d’AIS, et une part « péréquation » (30 %), répartie en fonction d’un indice synthétique calculé sur la base de la proportion des bénéficiaires des AIS et du revenu par habitant de chaque département.
 
@@ -938,7 +910,6 @@ Depuis 2024, et à l’issue de la réforme du financement de la formation profe
 # PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -965,7 +936,6 @@ Au 31/12/2025, ce programme budgétaire ne concerne plus qu’un département, l
 ##### INDICATEUR 1.1 : Taux de remboursement des crédits par les collectivités bénéficiaires
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -998,7 +968,6 @@ Au 31 décembre 2024, seules deux collectivités restaient débitrices, pour un 
 Compte tenu de l’engagement de la Ville de Paris au remboursement, par tiers, de l’avance de DMTO perçue, le taux de remboursement projeté est de 100 % pour 2028.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1021,7 +990,6 @@ FdC et AdP attendus
 LFI 2026 PLF 2027
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p046-t236 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1047,7 +1015,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ## Justification au premier euro
 
@@ -1063,7 +1030,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1093,7 +1059,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ### Justification par action
 
@@ -1112,7 +1077,6 @@ Les dépenses de ce programme temporaire ayant fait l’objet d’un versement e
 # PROGRAMME 835 : Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers organismes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1121,7 +1085,6 @@ Responsable du programme n° 835 : Avances sur le montant des produits d’accis
 La loi de finances pour 2021 a acté le transfert de la gestion de la TICPE, désormais « fraction perçue en métropole sur les produits énergétiques autres que les gaz naturels et les charbons » des accises sur les énergies, de la Direction générale des douanes et des droits indirects (DGDDI) à la Direction générale des finances publiques (DGFiP). Ainsi, à compter du 1er janvier 2027, la gestion des fractions d’accises sur les énergies actuellement versées par la DGDDI sera assurée par la DGFiP, ce qui impose de définir un vecteur solide permettant d’assurer leur versement aux collectivités territoriales. Actuellement, quatorze fractions d’accises, pour un montant total de plusieurs dizaines de milliards d’euros, sont affectées aux départements, régions, Collectivité de Corse et Collectivité européenne d’Alsace. Parmi celles-ci, quatre fractions transitent déjà par la DGFiP via le programme 833 du compte de concours financiers « Avances aux collectivités », tandis que les dix autres sont encore gérées par la DGDDI. Afin de garantir la lisibilité, la cohérence budgétaire et la sécurisation juridique de ce transfert, il est proposé de créer, en loi de finances pour 2027, le présent programme budgétaire (P835) au sein du compte « Avances aux collectivités ». Ce programme accueillera spécifiquement les fractions d’accises actuellement versées par la DGDDI, tandis que celles déjà gérées par le programme 833 y demeureront provisoirement (transferts vers le P835 à compter de 2028). Cette approche évite toute bascule en cours de gestion et préserve la continuité des circuits existants.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1162,7 +1125,6 @@ La loi de finances pour 2021 a acté le transfert de la gestion de la TICPE, dé
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p054-t236 pages=54 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1191,7 +1153,6 @@ La loi de finances pour 2021 a acté le transfert de la gestion de la TICPE, dé
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ## Justification au premier euro
 
@@ -1210,7 +1171,6 @@ La loi de finances pour 2021 a acté le transfert de la gestion de la TICPE, dé
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1246,7 +1206,6 @@ La loi de finances pour 2021 a acté le transfert de la gestion de la TICPE, dé
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 ### Justification par action
 
@@ -1291,7 +1250,6 @@ L’action n° 2 du programme recense l’ensemble des fractions d’accises sur
 - la fraction « MAPTAM-NOTRé » transférée en compensation des charges résultant des transferts de compétences opérés par la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM), notamment au titre de la gestion des fonds européens, et par la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République (NOTRé), notamment au titre du transfert des personnels des centres de ressources, d’expertise et de performance sportive (CREPS) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - la fraction « 3DS » transférée en compensation des charges résultant des transferts de compétences opérés par la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale, dite « 3DS ».
 

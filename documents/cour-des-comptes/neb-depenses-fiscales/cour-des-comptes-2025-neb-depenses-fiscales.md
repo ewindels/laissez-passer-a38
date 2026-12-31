@@ -162,7 +162,6 @@ Les dépenses fiscales 2025 auraient ainsi dépassé cent milliards d’euros, a
 [^7]: 7 Source : PLF 2025 et 2026, retraitement Cour des comptes. 8 La prévision de coût pour 2025, au PLF 2025, a été évaluée à 85 098 M€. Après l’adoption de la loi de finance initiale pour 2025, cette prévision a augmenté de 249 M€, la conduisant à un total de 85 347 M€. 9 Source : PLF 2025 et 2026, DLF et retraitement Cour des comptes. Est présenté, en annexe, un tableau de correspondance des montants de dépenses fiscales 2023 à 2026, suivant l’application de l’ancienne convention de chiffrage des dépenses fiscales relatives à la taxe sur la TVA au titre des PLF 2025 et 2026.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t149 pages=12 -->
 - **Titre** : Tableau n° 1 :  évaluation des dépenses fiscales de l’année 2025 et écarts constatés entre le chiffrage initial du PLF 2025 et le montant révisé du PLF 2026 (Md€)
@@ -225,7 +224,6 @@ L’application de l’ancienne convention aux mêmes données conduit au tablea
 Au regard de ces éléments de comparaison, la révision à la hausse des prévisions de dépenses fiscales pour l’année 2025 entre les PLF 2025 et 2026 n’a pas connu de précédent, tant en volume (6,73 Md€) qu’en proportion (7,91 %).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### B - Un coût définitif des dépenses fiscales de l’année 2024 qui est estimé à 89,40 Md€ dans le PLF 2026
 
@@ -276,7 +274,6 @@ La révision à la hausse du coût des dépenses fiscales pour l’année 2025, 
 [^16]: 16 Les écarts sont respectivement de +0,4 Md€ pour les dépenses fiscales 2018, +1,2 Md€ pour celles de 2019, de -0,9 Md€ pour celles de 2020, de +4,4 Md€ pour celles de 2021 et de +2,8 Md€ pour celles de 2022, suivant l’ancienne convention TVA (PLF 2020, 2021, 2022 et 2023). 17 Suivant l’ancienne convention fiscale TVA, les écarts suivent la même trajectoire : l’écart est de +3,35 Md€ pour les prévisions de dépenses 2023, de +5,70 Md€ pour les prévisions de dépenses 2024 et de +6,21 Md€ pour les prévisions de dépenses 2025. 18 Les écarts sont respectivement de -0,8 Md€ pour 2018, +1,7 Md€ pour 2019, +2,7 Md€ pour 2020, suivant l’ancienne convention TVA (PLF 2020, 2021 et 2022, ancienne convention TVA). 19 Les écarts sont respectivement de +3,69 Md€ pour 2021 et +3,91 pour 2022, suivant l’ancienne convention TVA (PLF 2023 et 2024).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 7 Md€, des mesures nouvelles adoptées après le dépôt du PLF 2025, pour 0,45 Md€, et des changements de méthode de chiffrage de dépenses fiscales à hauteur de -0,685 Md€.
 
@@ -305,7 +302,6 @@ Le PLF 2026 désigne ce différentiel de chiffrage comme une « évolution spont
 [^21]: 21 L’évaluation de la Cour s’est appuyée sur des données inédites, en partenariat avec l’Institut des politiques publiques (IPP). Les données de l’administration fiscale issues des services d’enregistrement des directions régionales ou départementales des finances publiques comportaient des lacunes, justifiant que la Cour les complète : ainsi, le périmètre des transmissions sous pacte Dutreil a été corrigé, grâce à un algorithme de reclassement statistique élaboré par l’IPP, permettant d’y réintégrer des donations et des successions qui n’avaient pas été enregistrées par l’administration comme « Dutreil » alors qu’elles avaient bénéficié de l’avantage fiscal. Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler | Cour des comptes, 11.2025. 22 L’actualisation de 800 M€ dans le PLF 2025 portant sur les dépenses fiscales 2023, 2024 et 2025. 23 L’évolution spontanée des dépenses fiscales correspond, à droit constant, à leur évolution corrigée des mesures nouvelles. 24 Le terme de changement de méthode désigne la modification des modalités de calcul du coût budgétaire des dépenses fiscales, d’un exercice budgétaire à l’autre. Précisée pour chaque dépense fiscale, depuis le PLF 2006, il peut s’agir d’une simulation, d’une reconstitution à partir de données déclaratives fiscales ou d’une reconstitution à partir de données autres que fiscales. Le coût d’une grande partie des dépenses fiscales peut être simulé ou reconstitué à partir de données issues des déclarations fiscales, mais pour d’autres, l’administration fiscale ne dispose pas de données, en l’absence d’obligations déclaratives. Dans ce cas, soit les coûts peuvent être reconstitués à partir de données autres que fiscales (lorsque ces dernières sont disponibles et suffisamment fiables), soit aucune donnée permettant de procéder à une estimation ou à une simulation du coût de la dépense n’est disponible. Le coût de la dépense fiscale est alors indiqué comme non chiffrable.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le pacte Dutreil, un dispositif jamais évalué depuis sa création
 
@@ -356,7 +352,6 @@ Parallèlement aux hausses d’impôts importantes qui ont caractérisé l’exe
 [^29]: 29 DFI n° 800401. 30 DFI n° 060201, n° 060202, n° 060203. 31 DFI n° 800201, n° 800212. 32 DFI n° 120401. 33 DFI n° 200302. 34 DFI n° 940103. 35 DFI n° 170106.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ces quatorze mesures nouvelles, listées en annexe au présent rapport, ont logiquement eu un impact à la hausse sur les prévisions de dépenses pour 2025 par la création ou la prorogation de nouveaux dispositifs, l’élargissement du champ de leurs bénéficiaires ou le relèvement de leur taux.
 
@@ -430,7 +425,6 @@ Les dépenses fiscales exécutées en 2024 s’élèvent à 89,40 Md€, alors q
 [^41]: 41 Cette analyse a été corroborée par le Fonds monétaire international (FMI) en 2025 dans son évaluation des finances publiques de la France, considérant que « compte tenu du taux de prélèvements obligatoires par rapport au PIB déjà élevé en France, toute nouvelle mesure fiscale devrait être ciblée sur la réduction des dépenses fiscales et sociales inefficientes et sur la lutte contre l’évasion fiscale tout en améliorant l’équité ». Le FMI relevait notamment que des mesures exceptionnelles et temporaires sur les recettes puissent amorcer la nécessaire consolidation budgétaire, mais que le niveau déjà très élevé d’imposition de la France impliquait qu’un redressement continu des finances publiques de l’ampleur de l’effort prévu dans le plan à moyen terme de la France, passant uniquement par la fiscalité, pèserait excessivement sur la confiance des entreprises, la consommation des ménages et le potentiel de croissance. Source : FMI, France : Conclusions des services du FMI à l’issue de leur mission de 2025 au titre de l’article IV.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t149 pages=24 -->
 - **Titre** : Tableau n° 6 : dépenses fiscales de 2024 à 2025 rapportées aux recettes fiscales nettes et au produit intérieur brut
@@ -495,14 +489,12 @@ Le pourcentage de dépenses fiscales dont la fiabilité est jugée bonne ou trè
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- p. 25 -->
 
 [^44]: 44 Certaines dépenses fiscales peuvent cependant, sous certaines conditions, faire l’objet d’un agrément délivré par l’administration fiscale. Il s’agit, notamment, des dispositifs fiscaux applicables aux œuvres d’art ou aux trésors nationaux, de certaines mesures en faveur de l’outre-mer et de la Corse, du régime des SOFICA et du crédit d’impôt au titre des investissements dans l’industrie verte (C3IV). 45 D’importantes évolutions du poids des dépenses fiscales non chiffrables peuvent s’observer sur la période mais il demeure toujours compris entre 10 et 13 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Note : depuis le PLF 2020, par souci de cohérence, l’indicateur de fiabilité des dépenses fiscales distingue les dispositifs fiscaux sans impact budgétaire en année d’exécution. Un examen rétrospectif a conduit la DLF à actualiser les données relatives à la fiabilité, telles qu’elles étaient publiées dans les PLF 2014 à 2019, et à compléter celles publiées dans les PLF 2019 à 2023. Source : DLF et PLF 2026
 
@@ -558,7 +550,6 @@ La hausse la plus marquée en valeur absolue concerne le régime de la taxe au t
 [^46]: 46 Cour des comptes, Démographie et finances publiques, rapport public thématique, décembre 2025.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Enfin, les dispositifs de soutien à la recherche et au mécénat poursuivent leur progression. Le crédit d’impôt en faveur de la recherche augmente de 268 M€ pour atteindre 8,1 Md€, confirmant sa place de première dépense fiscale. La réduction d’impôt au titre des dons des particuliers progresse de 214 M€ et celle des entreprises de 95 M€, portant le coût cumulé de ces deux dispositifs à près de 4 Md€.
 
@@ -649,7 +640,6 @@ L’analyse du classement des quinze dépenses fiscales les plus coûteuses entr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Note : (*) ∆ désigne la variation de rang entre 2024 et 2025 ; CIR = crédit d’impôt en faveur de la recherche ; CI = crédit d’impôt ; RI = réduction d’impôt ; DMTG = droits de mutation à titre gratuit ; TVA = taxe sur la valeur ajoutée ; GNR = gazole non routier ; AAH = allocation aux adultes handicapés. Source : Cour de comptes d’après DLF
 
@@ -745,7 +735,6 @@ La répartition des dépenses fiscales par mission budgétaire fait apparaître 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Source : DLF ; pour les dépenses fiscales non chiffrées, la DLF reprend le dernier montant chiffré pour cette dépense lorsqu’il existe
 
@@ -792,7 +781,6 @@ Note : fiscalité énergétique = accises sur les produits énergétiques, l’�
 Cette concentration du coût sur quelques grands impôts vient minorer leur rendement de manière très significative, comme le souligne le tableau ci-dessous.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : Tableau n° 13 :  poids des dépenses fiscales 2025 par rapport aux recettes nettes fiscales
@@ -864,7 +852,6 @@ Le nombre de bénéficiaires n’est connu que pour 274 dispositifs sur 474, soi
 Lorsque le nombre de bénéficiaires est connu, les ordres de grandeur varient considérablement : l’abattement de 10 % sur les pensions concerne 15,1 millions de foyers, la réduction d’impôt au titre des dons 5,6 millions, le crédit d’impôt emploi à domicile 4,9 millions, tandis que le crédit d’impôt recherche ne bénéficie qu’à 17 593 entreprises pour un coût de 8,1 Md€, soit un avantage moyen de 459 000 € par bénéficiaire.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’annexe au PLF 2026 fournit, pour cinq des huit principales dépenses fiscales à l’impôt sur le revenu, la répartition du coût par dixièmes de bénéficiaires classés par revenu fiscal de référence croissant (RFR), établie sur les revenus 2023 (exercice 2024). Ces données permettent d’obtenir la répartition du coût de chaque dispositif au sein de sa population de bénéficiaires et de déterminer sa concentration.
 
@@ -905,7 +892,6 @@ La mobilisation d’instruments renouvelés, dans le cadre de la loi de programm
 [^48]: 48 Loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027 - Légifrance. En application de l’article 34 de la Constitution, la loi de programmation des finances publiques (LPFP) 2023-2027 est entrée en vigueur le 19 décembre 2023. Traditionnellement, les dispositions des LPFP permettent d’améliorer significativement la gouvernance des finances publiques en déterminant, d’une part, des trajectoires financières par sous-secteur d’administration publique et en fixant, d’autre part, des outils de gouvernance. Les principaux dispositifs d’encadrement et de régulation sont, par grand secteur des administrations publiques concernées, pour l’État : la norme des dépenses, l’évolution des plafonds d’emplois des ministères, le renforcement de l’évaluation et le plafonnement de l’évolution des dépenses fiscales, l’interdiction du recours au crédit-bail immobilier.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### A - Des instruments de maîtrise du coût prévus par trois lois de programmation successives qui se sont révélés inopérants
 
@@ -952,7 +938,6 @@ II de l’article 71 de la loi de finances pour 2025 prévoit la remise d’un r
 - l’exonération temporaire des plus-values de cession d’un droit de surélévation réalisées par les particuliers en vue de la réalisation par le cessionnaire de locaux destinés à l’habitation. 50 En application de l’article L. 331-5 du code du cinéma et de l’image animée (CI cinéma, CI audiovisuel, CI jeux vidéo, CI international). 51 IGF, Rapport Distribution presse_Version Web.pdf, novembre 2023. 52 IGF, Rapport Distribution presse_Version Web.pdf, septembre 2023. 53 IGF, 2024-M-017-03 RDD-Aides au cinéma version web.pdf, septembre 2024. 54 Cour des comptes, Observations définitives La sécurité sociale des artistes-auteurs, juillet 2025. 55 Assemblée nationale, Annexe 10 - Culture : Patrimoines - 17e législature , octobre 2025.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 continuité de l’évaluation par l’Inspection générale des finances du régime d’aide fiscale à l’investissement productif en outre-mer de juillet 202356).
 
@@ -998,7 +983,6 @@ La Cour formule les recommandations suivantes :
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t177 pages=46 -->
 - **Titre** : Annexe n° 1 :  correspondance des montants de dépenses fiscales 2023 à 2026, distinguant le différentiel issu de la part de la TVA transférée (ancienne et nouvelle convention) dans les PLF 2025 et 2026 (M€)
@@ -1014,7 +998,6 @@ nouvelle convention 82 923 83 292 85 098 89 406 91 834 88 269
 Source : annexe Voies et moyens (tome II) des PLF 2025 et 2026 et précisément son annexe 1 « TVA toutes APU ». Remarque : à compter du PLF 2024, le coût présenté dans le budget de l’État des dépenses fiscales relatives à la TVA ne correspond plus à l’ensemble des diminutions de recettes de TVA mais à l’impact restant à la charge de l’État après transferts aux administrations publiques* (collectivités territoriales et administrations de sécurité sociale).
 
 <!-- p. 47 -->
-<!-- entete-page: ANNEXES 47 -->
 
 <!-- tableau id=p047-t193 pages=47 -->
 - **Titre** : Annexe n° 2 : écarts de chiffrage des dépenses fiscales par année de référence en montant et en % (2023 à 2025), puis écarts de chiffrage des dépenses fiscales par année de référence en montant (2018 à 2026), suivant l’ancienne convention TVA
@@ -1045,7 +1028,6 @@ Source : annexe Voies et moyens (tome II) des PLF 2025 et 2026 et précisément 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t177 pages=48 -->
 - **Titre** : Annexe n° 3 : décomposition du différentiel de chiffrage des dépenses fiscales 2024, entre les PLF 2024 et 2025, puis entre les PLF 2025 et 2026 (nouvelle et ancienne convention de chiffrage)
@@ -1067,7 +1049,6 @@ Source : annexe Voies et moyens (tome II) des PLF 2025 et 2026 et précisément 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: ANNEXES 49 -->
 
 <!-- tableau id=p049-t161 pages=49-58 -->
 - **Titre** : Annexe n° 4 :  liste des révisions de prévisions ou évolutions spontanées et de leur coût pour les dépenses fiscales de l’année 2025 (M€)
@@ -1343,10 +1324,8 @@ Source : annexe Voies et moyens (tome II) des PLF 2025 et 2026 et précisément 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- p. 59 -->
-<!-- entete-page: ANNEXES 59 -->
 
 <!-- tableau id=p059-t177 pages=59 -->
 - **Titre** : Annexe n° 5 : liste des mesures nouvelles en matière de dépenses fiscales et de leur coût pour l’année 2025, intervenues après le dépôt du PLF 2025 (M€)
@@ -1371,7 +1350,6 @@ Source : annexe Voies et moyens (tome II) des PLF 2025 et 2026 et précisément 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t161 pages=60-62 -->
 - **Titre** : Annexe n° 6 : liste des changements de méthode et de leur coût pour les dépenses fiscales pour l’année 2025 (M€)
@@ -1418,10 +1396,8 @@ Source : annexe Voies et moyens (tome II) des PLF 2025 et 2026 et précisément 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- p. 63 -->
-<!-- entete-page: ANNEXES 63 -->
 
 ##### Annexe n° 7 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1450,7 +1426,6 @@ Source : annexe Voies et moyens (tome II) des PLF 2025 et 2026 et précisément 
 - Les dépenses fiscales en faveur du logement social, référé, juin 2017.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t181 pages=64-65 -->
 - **Titre** : Annexe n° 8 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
@@ -1465,10 +1440,8 @@ Source : annexe Voies et moyens (tome II) des PLF 2025 et 2026 et précisément 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: ANNEXES 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 La DLF rappelle qu’elle examine déjà chaque année, à l’occasion des conférences fiscales, l’opportunité de supprimer de tels dispositifs à coût très faible ou nul ou ayant très peu ou aucun bénéficiaire. En effet, le coût faible (epsilon) ou l’absence de chiffrage des dépenses fiscales sont deux critères retenus chaque année dans le cadre de l’examen des dépenses fiscales pouvant être intégrées à l’article de suppression proposé dans le projet de loi de finances. Elle précise que le montant d’une dépense fiscale est sans lien avec sa pertinence ou son efficacité et que l’absence de données chiffrées ne signifie pas non plus que le dispositif lui-même n’est pas justifié. En outre, le cycle annuel des conférences fiscales donne lieu à un travail de coordination entre la direction de la législation fiscale et la direction du budget afin de prendre en compte plus systématiquement la contribution de l'outil fiscal aux objectifs de performance assignés aux programmes budgétaires auxquels les dépenses fiscales sont rattachées. Chaque année, les ministères sont ainsi invités à effectuer une analyse des dépenses fiscales rattachées aux programmes budgétaires relevant de leur compétence. Lorsque la dépense fiscale est considérée comme inefficiente ou peu optimale, le ministère est invité à s’engager dans un programme d’évaluation afin d’envisager des modalités de suppression, d’évolution ou de recentrage. Pour mémoire, la DLF relève que si le Gouvernement propose la suppression ou la rationalisation des dispositifs dont l’efficacité ou l’efficience apparaissent insuffisantes, seul le Parlement peut en décider la modification ou la suppression effective. Enfin, s’agissant du constat de la nécessité d’un renforcement de l’articulation entre les dépenses fiscales et les enjeux de transition énergétique, la DLF mentionne que le pilotage des dépenses fiscales tient compte désormais des enjeux environnementaux, via un outil de cotation de chaque dépense fiscale qui permet d’évaluer leur impact sur l’environnement et, de cette manière, d’alimenter sa réflexion sur la rationalisation des dépenses fiscales. En conclusion, la recommandation est considérée comme déjà mise en œuvre.
 
@@ -1485,7 +1458,6 @@ Recomma ndation reformulé
 e
 
 <!-- p. 67 -->
-<!-- entete-page: ANNEXES 67 -->
 
 <!-- tableau id=p067-t114 pages=67 -->
 | N ° |  | Recommandat ion formulée au sein de la note d’exécution | Réponse de l’administration | Analyse de la Cour | Appréciati on par la Cour du degré de mise en œuvre |

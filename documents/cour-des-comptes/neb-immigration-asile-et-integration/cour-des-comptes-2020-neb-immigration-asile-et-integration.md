@@ -30,7 +30,6 @@ errata: []
 # Mission Immigration, asile et intégration
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 3 -->
 
 # Immigration, Asile et Intégration
 
@@ -41,7 +40,6 @@ errata: []
 #### Graphique n° 1 : Mission Immigration, Asile et Intégration - exécution 2020 (CP, en M€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -62,7 +60,6 @@ La loi de finances initiale pour 2020 a ouvert un montant de crédits supérieur
 Cette évolution, plus marquée que la hausse de l’ensemble des crédits inscrits en LFI 2020 sur le budget général, qui n’est que de 2% (en valeur), s’explique par un rebasage du programme 303 consacré à la prise en charge de la demande d’asile. Pour autant, même en se replaçant dans le contexte de préparation et de discussion du PLF au deuxième semestre 2019, ce rebasage apparaît rétrospectivement insuffisant pour mettre un terme à la sous-budgétisation critiquée par la Cour depuis au moins quatre ans.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 5 -->
 
 En effet, la prévision de stabilité de la demande d’asile en 2020, sur laquelle était fondée cette budgétisation, pouvait être considérée comme optimiste compte tenu des éléments connus à l’automne 2019 en termes de demandes d’asile et de délai de traitement des décisions de protection, ainsi qu’au regard des évolutions observées les années antérieures.
 
@@ -75,7 +72,6 @@ Le programme 303 voyait donc sa programmation construite en mobilisant l’inté
 Les mouvements de fin de gestion ont permis de couvrir les besoins complémentaires du programme 303 qui se sont finalement élevés à 76,9 M€, soit un niveau très proche de l’impasse identifiée en début d’année. La fin de gestion a également rendu possible le paiement d’une partie des corrections financières décidées par la commission interministérielle de contrôle des comptes (CICC) dans le cadre de l’apurement des demandes de co-financement sur fonds européens. Au total, au titre de l’exécution 2020, le programme 104 a été mobilisé à hauteur de 50,3 M€ en CP pour contribuer au financement du programme 303.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Cette mobilisation a été permise par la moindre dépense de 75,3 M€ en AE et CP sur l’action 11 « Actions nationales d'accueil des étrangers primo-arrivants » du programme 104. Alors que l’année 2020 devait être la première année complète d’application du contrat d’intégration républicaine (CIR) renforcé, les dépenses des formations linguistiques et civiques apparaissent en sous-exécution de 44,6 M€ soit – 38%. De fait, si le nombre de signatures de CIR a augmenté de +3 % au cours des mois de janvier et février 2020 par rapport à la même période en 2019, le confinement intervenu le 17 mars 2020 et la crise sanitaire ont stoppé cette dynamique. Au 31 décembre 2020, 78 764 CIR ont été signés, en baisse de 27 % par rapport au nombre de CIR signés en 2019.
 
@@ -86,7 +82,6 @@ Enfin, des difficultés de versement des subventions européennes (FAMI et FSI),
 De surcroît, les désaccords passés de l’autorité d’audit ont affecté de la même manière les comptes 2019 transmis en mars 2020, dans la mesure où ils obéissaient aux mêmes modalités de gestion. En 2020, les paiements attendus en provenance de l’Union européenne s’exposent de nouveau à un risque d’erreur évalué entre 34 et 62 M€, dans l’attente des audits menés pour le compte de la CICC. Ni le programme 303 ni le programme 104 n’ont été dotés en 2021 pour payer les probables corrections à venir.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 7 -->
 
 Même si les effets exceptionnels de la crise sanitaire ont conduit à une sous-exécution des crédits de la mission dans son ensemble, la programmation des crédits en LFI 2020 apparait rétrospectivement fragile et paradoxale.
 
@@ -95,7 +90,6 @@ L’effort conséquent consenti au profit de l’ADA (+ 112 M€ en base) après
 Au vu de la répétition quatre années de suite des mêmes mécanismes, qui mettent en cause la sincérité de la budgétisation des deux programmes à la fois, il est indispensable que le ministère revoie en profondeur les hypothèses sur lesquelles est construite la programmation initiale, laquelle doit reposer, non sur des espoirs ou sur des cibles ayant valeur de signaux, mais plutôt sur le principe de prudence. Celui-ci exige de se fonder sur les données les plus récentes et les circonstances les plus probables, et peut conduire à revoir la budgétisation préparée au printemps si, au cours du débat parlementaire à l’automne, il apparaît que des déterminants substantiels de la prévision initiale doivent être revus.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -106,7 +100,6 @@ Recommandation n° 2 (DGEF) Poursuivre le développement des capacités du parc 
 Recommandation n° 3 (DGEF, DB) Intégrer dans le RAP 2020 et les prochains documents budgétaires (PAP et RAP) de la mission une présentation détaillée des modalités de prise en charge des corrections des fonds européens FAMI et FSI, ainsi que des mesures adoptées pour prévenir la répétition de cette situation dans le cadre de la procédure d’apurement. (Recommandation reformulée)
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 9 -->
 
 # Sommaire
 
@@ -125,7 +118,6 @@ Introduction ...................................................................
 3.1 Les opérateurs : l’Ofii et l’Ofpra .......................................... 55 3.2 La gestion des crédits européens .......................................... 63
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 11 -->
 
 # Introduction
 
@@ -138,7 +130,6 @@ Le directeur général de la DGEF est responsable du programme 303 et, depuis l�
 [^1]: 1 La prise en charge des mineurs non accompagnés relève de la compétence des conseils départementaux au titre de l’aide sociale à l’enfance Elle a fait l’objet d’observations publiques de la Cour des comptes dans un référé adressé au Premier ministre en date du 8 octobre 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 13 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -161,12 +152,10 @@ La loi de finances initiale pour 2020 a ouvert un montant de crédits supérieur
 La part du programme 104 au sein de la mission reste stable en programmation initiale, représentant un peu moins d’un quart de l’ensemble des crédits.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Hors mesure de transferts (32,7 M€) et au-delà des évolutions ci-dessus, la programmation initiale des crédits reflète surtout l’évolution tendancielle des dépenses (+ 137,61 M€), à laquelle s’ajoutent des mesures nouvelles (+ 19,02 M€).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 15 -->
 
 <!-- tableau id=p015-t189 pages=15 -->
 - **Titre** : Tableau n° 1 : Comparaison LFI 2019 et LFI 2020 (hors fonds de concours – à périmètre constant)
@@ -224,7 +213,6 @@ Hors mesure de transferts (32,7 M€) et au-delà des évolutions ci-dessus, la 
 L’action 02, « Garantie de l’exercice du droit d’asile », est de loin la plus importante de la mission, avec 69% des crédits en CP et 71% en AE. La programmation pour 2020 prévoit une hausse très marquée des crédits de l’ADA (+ 33,4% en AE et en CP), actant ainsi un rebasage des moyens nécessaires au versement de cette dépense de guichet. La prévision d’exécution de la dépense liée à l’ADA, en LFI 2020, s’élève à 447,99 M€2, alors que l’exécution constatée en 2019 sur cette même ligne était de 497,53 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le nombre de demandeurs d’asile présents sur le territoire est le déterminant principal des crédits de l’ADA. Une stabilisation de la demande d’asile, au niveau élevé qu’elle avait atteint en 2019, et une baisse de 10% de l’entrée des demandeurs relevant du règlement Dublin III3 constituaient les hypothèses retenues pour 2020, dans la loi de finances initiale.
 
@@ -237,7 +225,6 @@ Deuxième facteur impactant fortement le volume des dépenses de l’action 02 e
 [^2]: 2 En AE=CP, hors fonds de concours, cf. Tableau n° 1 ci-dessus. 3 Hypothèses prévues dans la « justification au premier euro », projet annuel de performance annexé au PLF 2020, p. 37. « Dublin III » désigne les demandeurs d’asile dont la demande relève en principe d’un autre État membre en application du Règlement n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013. 4 Rapport déposé le 10 octobre 2019 par M. Joël Giraud au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le projet de loi de finances pour 2020 (n°2772), annexe n°28, immigration, asile et intégration, rédigée par les rapporteurs spéciaux MM. Jean-Noël Barrot et Alexandre Holroy. 5 Projet annuel de performance annexé au PLF 2020, p. 38.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 17 -->
 
 Parallèlement, les mesures d’économies évoquées par le ministère de l’intérieur, découlant de la loi du 10 septembre 2018 devaient commencer à produire leurs effets en 2019 et surtout en 2020. Elles tendent notamment à contrôler davantage le « pécule » versé aux demandeurs d’asile non hébergés (versement additionnel à l’ADA), et à réduire les délais de traitement de la demande d’asile. Dans le projet de loi de finances pour 2020, le montant total des effets attendus de ces mesures, en atténuation des dépenses, était de 97,6 M€6, alors qu’il n’était que de 15 M€ en 2019. Cette hypothèse, sur laquelle reposait la prévision de l’action 02 en LFI à un niveau inférieur aux dépenses exécutées l’année précédente, supposait une amplification marquée de ces mesures d’économies.
 
@@ -250,7 +237,6 @@ Enfin, au titre de l’action 03 « Lutte contre l’immigration irrégulière �
 [^6]: 6 Source : projet annuel de performance (PAP) pour 2020, p.39.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 1.1.2.2 Le programme 104 – « Intégration et accès à la nationalité française »
 
@@ -267,7 +253,6 @@ Le 6 mars 2020, la CBCM a rendu son avis sur le DPU, indiquant que « le process
 [^7]: 7 Le niveau très élevé des crédits programmés en LFI 2019 résultait de la volonté de créer 450 nouvelles places de rétention, au total, entre 2018 et 2019. Les crédits consacrés à l’investissement immobilier des centres de rétention administrative (CRA) avaient ainsi été multipliés par 10 en AE, et par 6 en CP. Il s’agissait de prendre en compte l’effet des décisions prises en 2017, après l’attentat perpétré à la gare Saint Charles de Marseille et tendant à augmenter le taux de placement en rétention des personnes en situation irrégulière interpelées ou identifiées, et d’autre part les effets de l’augmentation de la durée maximale de rétention, relevée de 45 à 90 jours par la loi n° 2018- 778 du 10 septembre 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 19 -->
 
 En février 2020, s’agissant des seules dépenses liées au versement de l’ADA, le responsable de programme avait soumis au CBCM une prévision d’exécution présentant une impasse de plus de 50 M€8. En effet, alors que, après mise en réserve, les crédits disponibles s’élevaient à 443,5 M€ en AE et CP, le ministère de l’intérieur estimait le besoin à 500 M€ en AE et CP, frais de gestion compris.
 
@@ -280,7 +265,6 @@ Le programme 303 voyait donc sa programmation construite en mobilisant l’inté
 [^8]: 8 Présentation par la DGEF le 12 février 2020, dans le cadre de la préparation du DPU, de sa prévision d’exécution concernant les dépenses liées à l’ADA. 9 Note d’exécution budgétaire 2019 sur la mission Immigration, asile et intégration, partie 2. 10 Depuis 2015, la commission européenne verse un préfinancement initial, des avances annuelles, puis rembourse chaque année la DGEF, sur demande de paiements, au vu des résultats des audits d’opérations réalisés par la CICC. Ces audits ayant mis au jour des défaillances, en juin 2019 les paiements ont été interrompus. Cf. infra Fonds européens.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Sur ces bases, la CBCM a rendu un avis favorable sur la programmation du programme 303 assorti de réserves, en raison de son « insoutenabilité subie ».
 
@@ -295,7 +279,6 @@ Sauf retournement totalement imprévu de tendance, et suivant un schéma qui se 
 Recommandation n° 1 : Revoir la budgétisation et la programmation des crédits des deux programmes de la mission en LFI, sur la base d’une évaluation plus sincère des dépenses liées à l’accueil des demandeurs d’asile pour éviter la répétition année après année des mêmes mouvements du programme 104 vers le programme 303.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 21 -->
 
 ## 1.2 La gestion des crédits et sa régularité
 
@@ -329,7 +312,6 @@ Conformément à la circulaire budgétaire du 12 décembre 2019 relative au lanc
 [^11]: 11 Un taux de réserve réduit est appliqué sur la subvention pour charges de service public versée aux deux opérateur, Ofpra et Ofii, avec prise en compte d’un taux de 0,5% sur les dépenses de personnel.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour le programme 303, le taux de réserve a toutefois été fixé à 3,2%12, la modulation à la baisse de 9,6 M€ en AE et CP du programme 303 étant  compensée par une hausse de même montant de la réserve de précaution du programme 104, dont le taux de réserve atteignait ainsi 5,66 %13. Cette réserve a été répartie sur toutes les lignes de la même façon au sein du programme. Elle ne porte pas sur les dépenses inéluctables du programme.
 
@@ -357,7 +339,6 @@ Comme en 2017, en 2018 et en 2019, la levée intégrale de la réserve de préca
 [^12]: 12 Les taux de réserve étant de 3,2% en AE et de 3,1% en CP, les montant de la réserve de précaution sont de 48,05 M€ en AE et 43,43 M€ en CP pour le programme 303. 13 Les montants de la réserve de précaution sur le programme 104 sont de 24,43 M€ en AE et 24,44 M€ en CP, le taux de réserve ayant été fixé à 5,7% en AE et en CP. 14 Mobilisant la totalité de la réserve de précaution des deux programmes : 72,49 M€ d’AE et 67,87 M€ en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 23 -->
 
 ### Une légère augmentation des crédits disponibles en gestion
 
@@ -370,7 +351,6 @@ Afin de financer la sur-exécution des dépenses d’ADA et d’hébergement d�
 La loi de finances rectificatives du 1er décembre 2020 a annulé 34,99 M€ en AE et 41,88 M€ en CP du programme 104, pour financer les dépenses de même montant liées à l’action 02 du programme 303, « Garantie de l’exercice du droit d’asile », en ouvrant les crédits correspondants du programme 303.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ## 1.3 Analyse de l’évolution de la dépense et de ses composantes
 
@@ -383,7 +363,6 @@ Les effectifs de la mission sont portés par le programme 216 « Conduite et pil
 [^15]: 15 Le RAP 2020 p. 36 explique que la consommation de crédits concernant l’action 01 du P. 303 est nulle, en raison d’une erreur d’imputation : les crédits concernés (0,6M€) ont été imputés sur l’action 04.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 25 -->
 
 ### Une sur-exécution du programme 303 attribuable comme chaque année à l’allocation aux demandeurs d’asile
 
@@ -469,7 +448,6 @@ FONDS DE CONCOURS Gestionnaire
 [^3]: 3 et 5 Informatique 3,81 3,81 2,45 1,65 -1,37 -2,16 -35,8% -56,8%
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 1.3.1.1 L’action 02 « Garantie de l’exercice du droit d’asile » est affectée de mouvements en sens contraire
 
@@ -484,7 +462,6 @@ Les dépenses d’hébergement, portées par la deuxième ligne budgétaire la p
 Malgré cela, la sur exécution aurait été plus élevée si le programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » n’avait pas supporté le coût supplémentaire de la mise à l’abri des demandeurs d’asile accueillis dans les structures d’hébergement de droit commun, ainsi que, de façon structurelle, comme les années précédentes, l’hébergement de plusieurs milliers de demandeurs d’asile (Cf. infra Partie 2.1).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 27 -->
 
 Enfin, comme les années précédentes, l’allocation temporaire d’attente16, dont le versement entraîne une dépense certaine, même si elle est en extinction, n’avait pas été budgétée en LFI. Or les bénéficiaires de la protection subsidiaire qui recevaient cette allocation de solidarité, avant sa suppression en 2017, continuent à la percevoir jusqu’à l’expiration de leurs droits. Leur nombre est encore de 720 à la fin de 2020. La DGEF a ainsi versé 3,61 M€ à Pôle Emploi, montant financé en loi de finances rectificative de novembre 202017.
 
@@ -503,7 +480,6 @@ Hors fonds de concours, la sous exécution du programme 104 est de 83 M€ en AE
 [^16]: 16 L’allocation temporaire d’attente (ATA) est une allocation de solidarité versée aux bénéficiaires de la protection subsidiaire pendant la durée de leur protection ainsi qu’aux apatrides. Elle a été supprimée par le décret n°2017-826 du 5 mai 2017 : depuis le 1er septembre 2017, les personnes sont orientées vers les dispositifs de droit commun, soit le RSA pour les plus de 25 ans ou plus et le parcours d’accompagnement contractualisé vers l’emploi et vers l’autonomie (PACEA) pour les personnes âgées de moins de 25 ans. Les personnes qui percevaient l’ATA au 1er septembre 2017 continuent à en bénéficier, jusqu’à l’expiration de leurs droits. 17 La somme correspond au règlement des sommes dues de janvier à novembre 2020 ainsi qu’aux demandes d’avances de Pôle Emploi pour les mois de décembre 2020 et de janvier 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 L’action 11 « Actions nationales d'accueil des étrangers primo-arrivants » (comportant des crédits de titre 3 pour la subvention versée à l’Ofii et de titre 6) présente une sous-exécution à hauteur de 75,3 M€ en AE et CP, soit près de 30%. Les activités de l’Ofii ont été fortement impactées par la crise sanitaire, particulièrement durant la première période de confinement en mars et avril 2020, au cours de laquelle les retours volontaires et la signature des contrats d’intégration républicain (CIR) ont été suspendus. Par ailleurs, les formations linguistiques et civiques ont été fortement réduites. Il convient toutefois de distinguer, au sein de cette sous-exécution, la part qui relevait déjà de la programmation et du report sur le programme 104, dès la mise en réserve, de la sous-budgétisation initiale des dépenses d’asile (cf. infra Partie 2).
 
@@ -522,7 +498,6 @@ L’achat de petits matériels de protection à l’Ofpra et dans les CRA s’es
 Conséquences également de la crise sanitaire, 0,25 M€ ont été dépensés sur le programme 104 pour rembourser aux structures porteuses de CPH les primes et surcoûts liés à l’épidémie de Covid, décidés au bénéfice de leurs personnels. Par ailleurs 1,36 M€ a servi à financer l’achat de fournitures et petits matériels (masques et gel) à l’OFII.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 29 -->
 
 <!-- tableau id=p029-t229 pages=29 -->
 - **Titre** : Tableau n° 5 : dépenses supplémentaires liées à la crise sanitaire :
@@ -564,7 +539,6 @@ Les moindres dépenses permises par la crise sanitaire concernent le programme 3
 La crise sanitaire a aussi eu des effets marqués sur le volume des dispositifs déployés en matière d’asile et d’intégration, à la baisse et à la hausse, entraînant des mouvements de crédits difficiles à chiffrer et qui se compensent partiellement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La DGEF estime ainsi que la crise expliquerait environ 35 M€ de dépense sur l’ADA par rapport à la prévision en loi de finances (hors effet de la prolongation des droits mentionnée ci-dessus), ce qui apparaît discutable eu égard à la budgétisation insuffisante évoquée ci-dessus. La DGEF estime que la crise serait responsable des 75 M€ de sous-exécution des dépenses d’accueil des étrangers en situation régulière constatée sur le programme 104.
 
@@ -577,7 +551,6 @@ L’analyse des dépenses à moyen terme de la mission montre l’ampleur des co
 L’exécution 2020 n’est en recul par rapport à 2019 que de 5,0% en AE, et de 1,9% en CP, hors fonds de concours.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 31 -->
 
 #### Graphique n° 4 : LFI et exécution 2016-2020 (AE, Mds €)
 
@@ -586,14 +559,12 @@ L’exécution 2020 n’est en recul par rapport à 2019 que de 5,0% en AE, et d
 2020 est une année exceptionnelle : pour la première fois depuis 2016, l’exécution en AE comme en CP est légèrement inférieure à la prévision en loi de finances initiale : la sous exécution est de 53 M€ en AE et de 49 M€ en CP, fonds de concours inclus, soit respectivement -2,7% et -2,6%.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La dépense par titre sur la période fait apparaître la progression des dépenses d’intervention liées à la demande d’asile : ces crédits du titre 6 demeurent en progression entre 2019 et 2020, de 2,57 % en CP ; alors que les dépenses de fonctionnement connaissent une baisse marquée, en raison des effets de la crise sanitaire.
 
 #### Graphique n° 6 : Les dépenses 2016-2020 de la mission par titre (CP, en M€)
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 33 -->
 
 ## 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -612,7 +583,6 @@ La LFI pour 2021 fait en effet l’hypothèse que les dépenses d’asile devrai
 [^18]: 18 Les « reste à payer » correspondent aux crédits de paiement associés aux montants engagés au cours de l’exercice et qui devront être payés au cours des exercices suivants. 19 Les restes à payer s’élevaient à 154,9 M€ fin 2018, et 319,5 M€ fin 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 35 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -633,7 +603,6 @@ La diminution des entrées aux guichets uniques s’explique par la fermeture de
 A l’Ofpra, qui constitue l’étape suivante des demandeurs après les GUDA, après une année 2019 marquée par une hausse continue de la demande d’asile (+7,4 % avec 132 826 demandes, alors qu’en 2018 déjà une hausse de 22 % des demandes était constatée par rapport à 2017), le flux de demandes d’asile a aussi diminué. Sur l’ensemble de l’année 2020, 95 584 demandes ont été introduites, mineurs et réexamens inclus, soit une baisse de 28 % par rapport à la même période en 2019.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 A l’Ofpra comme en GUDA, l’Afghanistan est le premier pays d’origine des demandeurs d’asile, totalisant 12 % des premières demandes (hors réexamens) introduites en 2020. Avec les ressortissants du Pakistan, le nombre des demandeurs originaires d’Afghanistan constitue l’un des rares flux stable par rapport à l’année antérieure, les enregistrements importants au second semestre 2020 compensant la baisse au premier trimestre. L’Albanie et la Géorgie, qui étaient en 2019 respectivement les deuxième et troisième pays d’origine des demandeurs d’asile, n’apparaissent plus dans le classement des dix premiers pays d’origine. Les flux de demandes pour ces deux pays, inscrits sur la liste des pays d’origine sûrs, diminue depuis le deuxième semestre 2019.
 
@@ -644,7 +613,6 @@ La hausse soudaine des requalifications, alors que la crise sanitaire limitait l
 20Les requalifications de demandes sous procédure Dublin enregistrent logiquement une forte baisse pendant la première période de confinement, puis augmentent en juin et en juillet (entre 3 500 et 4 100 par mois, soit le double de la moyenne mensuelle constatée en 2019).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 37 -->
 
 ###### 2.1.1.2 La durée de versement de l’ADA, fonction du délai de traitement de la demande d’asile
 
@@ -663,7 +631,6 @@ S’agissant de la CNDA, il convient de souligner, avant même les effets de la 
 [^21]: 21 Donnée provisoire, en attente du rapport d’activité 2020 de l’opérateur. 22 120 634 décisions rendues selon de rapport d’activité 2019 de l’Ofpra.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Au total, si la baisse des demandes introduites à l’Ofpra a été substantielle, elle n’a pas suffi à compenser la réduction importante des sorties (décisions définitives à l’Ofpra et de la CNDA).
 
@@ -676,7 +643,6 @@ Les prévisions d’exécution de l’ADA ont varié au cours de l’année. Apr
 Au 31 décembre 2020, les dépenses d’ADA se sont finalement élevées à 481,5 M€, incluant 6 M€ de frais de gestion facturés par l’OFII, en mobilisant toutefois fortement les trésoreries de l’ASP et de l’OFII23. Les montants versés au titre de l’ADA aux demandeurs d’asile se sont en effet élevés à 493 M€, soit un montant très proche de celui qui avait été versé en 2019 en dépit d’un exercice bouleversé par la crise.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 39 -->
 
 Les crédits inscrits sur le programme 303 en LFI 2020 (448 M€) étaient insuffisants pour couvrir les appels de fonds de l’OFII, ce qui a conduit à réitérer, dans les conditions exposées précédemment, la mécanique de vase communicants du programme 104 vers le programme 303 qui caractérise la mission depuis quatre exercices.
 
@@ -689,7 +655,6 @@ L’exécution des dépenses en centres d’accueil des demandeurs d’asile (CA
 [^23]: 23 Les crédits versés à l’Office français de l’immigration et de l’intégration (Ofii) pour le paiement de l’ADA par le programme 303 s’élèvent à 475,5 M€ (hors frais de gestion). Selon des données provisoires, 495,6 M€ ont été versés aux allocataires. La différence entre ces deux montants correspond à la trésorerie disponible au 1er janvier (7,6 M€), au « recyclage » de 17,8 M€ de « sommes dormantes » en cours d’année et à la trésorerie au 31 décembre (5,3 M€ selon des données provisoires). Les allocations versées par l’Agence de services et de paiement (ASP) en 2020 diminuent de 4,9 M€ par rapport à celles de 2019 (500,5 M€). Les allocations ont été versées en moyenne à 105 405 ménages, à un coût mensuel moyen de 392 € par ménage. Le nombre de ménages bénéficiaires a diminué : de 108 476 ménages en janvier, il est passé à 103 856 en décembre. Le montant additionnel (« pécule ») a été versé en moyenne à 62 226 ménages non hébergés par mois (représentant 59 % des allocataires), pour un coût moyen de 14,3 M€ par mois.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t176 pages=40 -->
 - **Titre** : Tableau n° 7 : Nombre de place dans le dispositif d’hébergement
@@ -719,7 +684,6 @@ Les opérateurs gestionnaires de CAES, de PRAHDA et des HUDA ont également bén
 Les dépenses exceptionnelles engagées par les gestionnaires d’hébergement pour protéger les personnes hébergées et leurs salariés ont été remboursées selon des critères fixés par la direction de l’asile, en lien avec les règles de prise en charge de la direction générale de la cohésion sociale, indiquées dans une circulaire du 24 juillet 2020. Ces dépenses recouvrent toutes les charges exceptionnelles induites par la gestion de l’épidémie, en termes de ressources humaines, de matériel et de logistique. Les primes Covid versées aux salariés particulièrement mobilisés pendant la crise sanitaire, que les opérateurs avaient la possibilité de défiscaliser et « désocialiser » dans le cadre de l'article 11 de la loi du 25 avril 2020 de finances rectificative modifié, par l'article 4 de la loi du 30 juillet 2020 de finances rectificative, ont été remboursées à hauteur de 1 000 €. Ces dépenses s’élèvent à près de 12 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 41 -->
 
 Plusieurs mesures ont été prises pour l’hébergement des demandeurs d’asile et des réfugiés pendant la crise sanitaire. Le ministre du logement, dans une instruction du 19 mars 2020, a demandé la mise en place par les services préfectoraux de centres d’hébergement spécialisés afin d’accueillir toutes les personnes malades hébergées en structure collective ainsi que les personnes sans domicile, quels que soient leur statut ou leur mode d’hébergement. De plus, une instruction interministérielle du 27 mars 2020 a proscrit les sorties de centres d'hébergement pour demandeurs d’asile et réfugiés, et gelé toute remise à la rue des personnes hébergées, y compris les personnes déboutées ou réfugiées dont le délai de maintien en centre pouvait avoir expiré. Les places du dispositif national d’accueil (DNA) ont été placées sous la responsabilité des directions territoriales de l’Ofii et le dispositif de mise à disposition de places au titre de la solidarité nationale a été suspendu. Les sorties du DNA ne pouvaient avoir lieu que vers un autre hébergement du DNA ou vers un logement.
 
@@ -728,7 +692,6 @@ Entre le début du confinement et le 5 mai 2020, 3 463 personnes ont été orien
 L’ensemble des dépenses générées par les mesures exceptionnelles prises pendant le premier confinement pour la mise à l’abri a été pris en charge sur le programme budgétaire 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables », dans le cadre de la loi de finances rectificative du 30 juillet 2020. Le projet de loi prévoyait au total une ouverture de 200 M€ au regard des dépenses exceptionnelles, liées notamment à la prolongation de la trêve hivernale jusqu’au 10 juillet, le financement des centres d'hébergement spécialisés pour les personnes atteintes de Covid ou susceptibles de l'être, des mesures de desserrement à hauteur de 17 000 places et la distribution de chèques services. Le coût qui aurait dû relever de l’asile a été évalué par la direction de l’asile à 536 800 €, pour les centres d’hébergement social (CHS) destinés aux malades non graves du Covid24 et à 5,7 M€ pour les centres de mises à l’abri créés pendant l’état d’urgence25, pour au total environ 1 500 personnes relevant de la mission Immigration, asile et intégration.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Par ailleurs, selon une enquête réalisée en juin 2020 par la direction générale de la cohésion sociale, sur la base des remontées des services déconcentrés, il apparaît que le public relevant de l’asile ou réfugié logé dans le parc pérenne financé par le programme 177, y compris dans les places hivernales,  s’établissait à plus de 10 000 personnes, sans compter celles logés dans les places exceptionnelles ouvertes au titre de la crise sanitaire26. Demandeurs d’asile et réfugiés constituent ainsi en 2020 à nouveau environ 7% de la totalité des places ouvertes27. Ce pourcentage était estimé à 6% en 2019, et 7,8% en 2018, lors des mêmes enquêtes estivales. La présence de ces milliers de personnes relevant de l’asile, ou réfugiés, logées de façon structurelle dans des structures d’accueil inconditionnel de droit commun, en raison de la saturation du dispositif national d’accueil relevant de la mission Immigration, asile et intégration, et des difficultés d’orientation entre les deux parc d’hébergement, entraîne donc une dépense supportée par le programme 177 dont l’ordre de grandeur avoisine les 100 M€28.
 
@@ -737,7 +700,6 @@ Sans remettre en question la vocation des organismes financés par le programme 
 [^24]: 24 Sur la base d’une enquête DGCS-DGEF réalisé en juin 2020, il ressortait que les 3 420 places de CHS, financées sur la base d’un coût journalier de 80 €, avaient été occupées par 11 réfugiés et 44 demandeurs d'asile. 25 Selon la même enquête, 1 228 demandeurs d'asile et 213 réfugiés ont été pris en charge, sur les 16 400 places créées à partir du 16 mars dans le cadre de la mise à l'abri, financées sur la base d'un coût journalier de 30 €. 26 Au 30 juin 2020, la DGCS recensait 7 032 demandeurs d’asile et 4 987 bénéficiaires de la protection internationale présents dans les structures d’hébergement généralistes, soit près de 7% de la totalité des places ouvertes, y compris les places hivernales et environ places exceptionnelles ouvertes durant la crise sanitaire, dont environ 1 500 au titre de ces places exceptionnelles. Hors effets de la crise sanitaire, plus de 10 000 personnes relevant de l’asile sont donc logés, en 2020, dans des organismes du programme 177. 27 y compris les places exceptionnelles liées à la crise sanitaire, cf. supra partie 1. 28 100 M€ est une estimation du montant total nécessaire pour loger 10 000 personnes, nombre évoqué ci-dessus, multiplié par le coût minimal de 30€ par jour et par personne, évoqué par la DGEF s’agissant des structures de mises à l’abri.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 43 -->
 
 « L’Entrée, le séjour et le premier accueil des personnes étrangères » d’avril 2020.
 
@@ -760,7 +722,6 @@ L’objectif 3 « améliorer l’efficacité de la lutte contre l’immigration 
 [^29]: 29 Article R. 744- 12 du CESEDA alinéa 1 et 2.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 6 845. Les chiffres 2019 sont de 18 906 retours forcés exécutés (RAP 2019) et de 8 858 retours forcés de ressortissants de pays tiers (RPT) vers pays tiers (PT). Ce dernier indicateur, comme le précédent, dépend étroitement de la pression migratoire. La réponse qui y est apportée dépend également de l’issue des recours contentieux introduits devant les juridictions, judiciaires et administratives, et de la délivrance ou non par les autorités consulaires des pays concernés de laissez-passer consulaires, dans des délais compatibles avec l’exécution des décisions de reconduites.
 
@@ -779,7 +740,6 @@ L’année 2020 exceptionnelle, du fait des effets de la crise sanitaire et des 
 Les délais de traitement par la cour nationale du droit d’asile ne sont pas comptabilisés par l’indicateur mais impactent les dépenses de la mission.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 45 -->
 
 L’augmentation du nombre de décisions rendues par l’Ofpra entraîne mécaniquement une augmentation des recours adressés à la CNDA. Les données concernant le nombre de décisions rendues à la CNDA en 2020, quand elles seront connues, devraient montrer l’impact du ralentissement de l’activité, lié au premier confinement, et, avant celui-ci, le poids du mouvement social des avocats, début 2020.
 
@@ -796,7 +756,6 @@ Pour la programmation 2020, cette augmentation est liée à la mise en œuvre en
 S’agissant de l’accueil des étrangers en situation régulière, l’augmentation de plus de 4 M€ permet de renforcer les mesures mises en œuvre dans le cadre du C2I, en particulier l’apprentissage linguistique et l’accompagnement vers l’insertion professionnelle. Cette augmentation est traduite sur l’action n° 12 « Accompagnement des étrangers en situation régulière », porté à un montant de 53,21 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Ces mesures tiennent essentiellement à la rénovation du contrat d’intégration républicain (CIR)30. Le CIR, créé par la loi du 7 mars 2016 en remplacement du contrat d’accueil et d’intégration (CAI), a été en partie modifié par la loi du 10 septembre 2018. Il retrace les différentes actions qu’une personne immigrante doit effectuer pendant un an et intègre une augmentation sensible du nombre d’heures de cours de Français, double la durée de la formation civique et comprend un volet relatif à l’accès à l’emploi. Un entretien de bilan sera également réalisé en fin de CIR par les auditeurs Ofii.
 
@@ -809,7 +768,6 @@ Les crédits de la subvention pour charges de service public (SCSP) de l’Ofii 
 [^31]: 31 Cette action participe au financement de l’ensemble des dépenses de fonctionnement courant et de personnel de l’Ofii, ainsi qu’aux dépenses d’intervention pour le financement des aides au retour volontaire.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 47 -->
 
 #### Contenu du contrat d’intégration républicaine :
 
@@ -820,7 +778,6 @@ Les crédits de la subvention pour charges de service public (SCSP) de l’Ofii 
 - Insertion d’une dimension intégration professionnelle dans le CIR : un volet d’orientation professionnelle a été ajoutée dans l’entretien d’accueil.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t177 pages=48 -->
 - **Titre** : Tableau n° 8 : Évolution des crédits du programme 104 depuis 2018
@@ -850,7 +807,6 @@ Les crédits de la subvention pour charges de service public (SCSP) de l’Ofii 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 49 -->
 
 ### Une sous-exécution du programme liée à la crise sanitaire et à la sur-exécution du programme 303
 
@@ -873,7 +829,6 @@ L’action 12 « Action d’intégration des étrangers en situation régulière
 [^32]: 32 Loi de finances rectificative (LFR) pour 2020, publiée au Journal officiel le 30 novembre 2020. 33 Par la loi de finances rectificative du 1er décembre 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Accompagnement des réfugiés », les opérateurs gestionnaires de CPH ont par ailleurs bénéficié d’une prise en charge des surcoûts occasionnés par la crise sanitaire ainsi que des primes versées à leurs salariés dans le cadre de l’épidémie de Covid-19. Le montant versé représente 1,4 M€. Les surcoûts et primes remboursés ont fait l'objet d'un cadrage de la direction de l'asile selon les règles de prise en charge de la DGCS indiquées dans sa circulaire du 24 juillet 2020. Par ailleurs, 255 K€ ont été payés par l’Ofii pour l’achat de fournitures et de petits matériels de protection, portant les dépenses liées à la crise sur le P 104 à 1,6 M€.
 
@@ -909,7 +864,6 @@ Si le nombre de signatures de CIR a augmenté de +3 % au cours des mois de janvi
 Par ailleurs, la réalisation des formations des CIR déjà signés a été profondément impactée.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 51 -->
 
 Concernant la formation linguistique, 36 159 formations ont été prescrites entre le 1er janvier et le 31 décembre 2020 pour une prescription de 10 930 500 heures au total. Au 31 décembre 2020, seules 2 913 951 heures ont été réalisées :
 
@@ -930,7 +884,6 @@ Ces dispositifs expérimentaux se sont poursuivis jusqu’au 30 septembre pour a
 [^34]: 34 7 881 dispenses (pour raisons de santé) ou reports de formation ont été accordés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’instauration d’une nouvelle période de confinement a conduit l’Ofii à réactiver la formation à distance à compter du 2 novembre jusqu’à la fin de l’année, avec un nouveau dispositif mêlant toujours présentiel et distanciel.
 
@@ -951,7 +904,6 @@ Il n’est pas apparu nécessaire de reconduire ce dispositif dans le cadre de l
 Selon l’Ofii, les différents bilans réalisés montreraient que les stagiaires se sont investis et ont été satisfaits des modalités de la formation à distance. Dorénavant, l’Ofii doit installer durablement la formation à distance dans les parcours, articulée avec les sessions en présentiel, et être en mesure de proposer ce type de formation à l’ensemble du public orienté vers un parcours de formation linguistique tout en assurant l’atteinte du niveau attendu par le CIR rénové.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 53 -->
 
 ### La performance du P104
 
@@ -978,7 +930,6 @@ L’objectif n°2 « améliorer l’efficacité du traitement des dossiers de na
 [^35]: 35 Le financement de cette chaîne est assuré par l’action 14 pour 1 M€
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 En tout état de cause, compte tenu de l’évolution régulière des indicateurs, une analyse des résultats sur série longue ne présente pas d’intérêt.
 
@@ -1003,7 +954,6 @@ La quasi atteinte des objectifs de l’indicateur sur l’atteinte du niveau A1 
 L’identification d’un nouvel indicateur, porteur des enjeux financiers les plus importants du programme 104 tels que le fonctionnement des centres provisoires d’hébergement (CPH) paraît opportun.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 55 -->
 
 # 3 MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE D’IMMIGRATION, D’ASILE ET D’INTEGRATION
 
@@ -1034,7 +984,6 @@ Après les échanges avec le CBCM évoqués précédemment, la réserve sur la S
 Au total, les crédits de l’action 2 effectivement versés à l’Ofpra se sont élevés à 81,9 M€ (soit une moindre dépense de 9,8 M€ par rapport à la notification). La trésorerie de l’Ofpra se maintient à un niveau de 18,6 M€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 En ce qui concerne le programme 104, la subvention pour charges de service public (SCSP)36 prévue pour l’Ofii en LFI 2020 s’élevait à 244,4 M€ représentant une augmentation de 36% (soit + 64,4 M€) en deux ans, reflétant les priorités affichées par le gouvernement concernant la politique d’intégration. L’Ofii a également bénéficié de 11 M€ de crédits d’intervention en hausse de 3 M€ par rapport à 2019.
 
@@ -1057,7 +1006,6 @@ Cette année encore, l’Ofii confirme son rôle d’amortisseur budgétaire au 
 [^36]: 36 Depuis la LFI pour 2017, les taxes auparavant affectées à l’Ofii sont désormais inscrites au budget de l’État. 37 Outre le SCSP, l’action 11 a versé 5,3 M€ de crédits d’intervention (par rapport au 11 M€ prévus. 38 Décret n° 2020-1449 du 24 novembre 2020 portant virement de crédits. 39 Le montant de la SCSP a été réévalué en cours d’année en fonction des besoins. Ainsi, le 4ème versement de la SCSP de l’Ofii a été supprimée. 40 In fine, l’Ofii a perçu environ 205 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 57 -->
 
 #### Tableau n° 13 : Exécution du budget des opérateurs Ofii et Ofpra
 
@@ -1089,7 +1037,6 @@ Les opérations de recrutement des 125 autres agents supplémentaires prévues e
 [^41]: 41 70 nouveaux officiers de protection et de 5 agents de catégorie C sur des fonctions de secrétariat.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le plan a été pratiquement finalisé entre septembre et octobre 2020, avec l’arrivée d’une cinquantaine d’agents supplémentaires.
 
@@ -1139,7 +1086,6 @@ Le plafond d’emplois de l’Ofii s’élève à 1 168 ETPT en LFI 2020, en bai
 Cette baisse du plafond d’emplois en 2020 est à mettre en relation avec le développement de projets informatiques visant à contribuer à simplifier les démarches des usagers notamment la dématérialisation du visa long séjour valant titre de séjour (VLS – TS).
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 59 -->
 
 Ces dernières années, l’Ofii a bénéficié d’une augmentation régulière de son plafond d’emploi pour remplir les nouvelles missions relatives au contrôle de l’ADA, l’armement des équipes mobiles et des centres d’accueil et d’examen des situations (CAES) et les mesures décidées à l’occasion du comité interministériel à l’intégration (C2I) du 5 juin 2018.
 
@@ -1167,7 +1113,6 @@ L’activité décisionnelle a été fortement réduite du fait de l’interrupt
 [^42]: 42 Afin de respecter les consignes sanitaires sur la distanciation physique, l’Office a été contraint de limiter le nombre de personnes pouvant être reçues simultanément dans ses locaux à 30% des capacités habituelles d’accueil entre le 25 mai et le 15 juin à hauteur et 50% entre le 15 juin et le 30 juillet.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Les missions foraines de l’Ofpra ont repris dès le déconfinement lorsque les conditions le permettaient, c’est-à-dire principalement dans l’Union européenne en application des programmes de relocalisation (Malte, Grèce, Italie) et en France métropolitaine (Périgueux, Metz, Lyon, etc.).
 
@@ -1188,7 +1133,6 @@ L’évolution du fonctionnement de l’Ofpra devrait porter ce chiffre notammen
 [^43]: 43 Au cours de cette période, l’Office a rendu 11 250 décisions dans le cadre du télétravail sur des dossiers pour lesquels l’audition du demandeur était antérieure au 16 mars 2020. 44 Le stock global de dossiers en attente (mineurs compris) à fin mars était de 84 166. 45 L’article 6 de loi n° 2018-778 du 10 septembre 2018 prévoit la convocation des demandeurs d’asile et la notification de certaines décisions de l’Ofpra « par tout moyen garantissant la confidentialité et la réception personnelle par le demandeur ».
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 61 -->
 
 - La mise en œuvre des recommandations d’un audit des services de la division « protection », en 2020, sur ces axes de réorganisation et de modernisation des processus de travail.
 
@@ -1227,7 +1171,6 @@ En matière d’intégration : Si à partir du 17 mars, l’accueil des primo-ar
 Les signatures de CIR ont repris à partir de 25 mai 2020, à hauteur de 50 %, puis ont retrouvé un rythme similaire à celui de 2019, à partir du mois d’août 2020. Le rythme de cette reprise augmente peu à peu, en fonction des capacités de déplacement des usagers, du redéploiement des transports en commun et de la présence des agents en DT. Les accueils en plate-forme pour signature du CIR ont été maintenus durant le deuxième confinement.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Pendant toute cette période, l’établissement a organisé des visioconférences spéciales sur l’intégration et a mis en place de grilles d'évaluation pour les formations à distance.
 
@@ -1250,7 +1193,6 @@ L’Ofpra contribue aux indicateurs de performance du programme 303 « Immigrati
 Le contrat d’objectifs et de performance pour la période 2016-2018 fixait un objectif de réduction à trois mois des délais de traitement des demandes d’asile. Cet objectif a justifié une augmentation des moyens de l’Ofpra.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 63 -->
 
 Le COP46 2016-2018 a pris fin au 31 décembre 2018. Bien que les travaux du nouveau COP ont été retardés en raison de l’arrivée d’un nouveau directeur général à la tête de l’Office en avril 2019, puis par la crise sanitaire, la signature du COP 2021-2023, dont la signature était annoncée l’année dernière au début 2020, devrait intervenir au premier semestre 2021.
 
@@ -1271,7 +1213,6 @@ Compte tenu de leurs montants, les fonds de concours jouent un rôle important s
 [^46]: 46 La mise en œuvre du COP fait l’objet d’un suivi sur la base d’un tableau de bord renseigné avec des indicateurs. Un comité de suivi réunit trimestriellement les services de la DGEF, de l’office, de la DEPAFI et de la direction du Budget au cours duquel un bilan des résultats est présenté et des mesures utiles à l’atteinte des objectifs proposées. 47 Outre les fonds du FAMI et du FSI, ce montant prend également en compte des fonds de concours britanniques et du réseau européen des migrations. À la suite d’un accord entre la France et le Royaume-Uni signé le 16 novembre 2018, des fonds de concours ont été versés sur le programme 303 « Immigration et asile », pour le soutien à l’identification, la constitution de dossiers et les transferts de mineurs vers le Royaume-Uni dans le cadre du règlement Dublin ainsi que pour l’asile et l’hébergement, pour la contribution aux DPAR et aux retours.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Ces fonds de concours proviennent pour l’essentiel des fonds européen Asile, immigration et intégration (FAMI) et du Fonds pour la sécurité intérieure (FSI) dont la DGEF est autorité responsable. Ils participent au financement de projets dans le domaine de l’asile (accueil, orientation, accompagnement des demandeurs d’asile), de l’intégration (accès à l’emploi et au logement), des visas, ou de la réinstallation et du retour dans le pays d’origine des étrangers en situation irrégulière). Cette prévision a été largement prise en défaut puisqu’en exécution, ces fonds de concours n’ont atteint que 29,83 M€ en CP, soit 82 % de moins que les montants inscrits au PAP 2020. Par ailleurs, la mission Immigration, Asile et intégration a contribué à hauteur de 38,9 M€ à la réalisation des opérations européennes en substitution des crédits FAMI/FSI qui devaient initialement être versés.
 
@@ -1296,7 +1237,6 @@ Ces fonds de concours proviennent pour l’essentiel des fonds européen Asile, 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 65 -->
 
 Les modalités de gestion des fonds européens
 
@@ -1315,7 +1255,6 @@ Cet avis se fonde notamment sur des audits d’opération (ou audits financiers)
 [^48]: 48 Deux difficultés principales concernant l’appropriation par les autorités françaises de ces crédits avaient été identifiées par la Cour à l’occasion de son contrôle de 2018 sur la gestion des crédits du FAMI et du FSI : - d’une part, un manque de pilotage et d’outils de suivi de ces fonds pour laquelle la Cour avait formulé des recommandations ; - d’autre part, une relation complexe entre la CICC et la DGEF ayant créé un climat propice à la multiplication des contrôles et à rechercher une sécurité maximale par rapport à ses obligations fonctionnelles.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### La prise en compte des corrections de la CICC liée à l’interruption des crédits en 2019
 
@@ -1336,7 +1275,6 @@ Ces dépenses effectuées sur des crédits budgétaires doivent apparaître en e
 [^49]: 49 Selon la CIC, « les comptes de l’exercice 2018 ne donnent pas une image fidèle [...]. Les dépenses de l’Union dont le remboursement a été demandé à la Commission ne sont pas légales et régulières ». Elle a décidé d’extrapoler le taux d’erreur identifié durant ces contrôles à l’ensemble des demandes de paiement.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 67 -->
 
 Par ailleurs, dans ses recommandations sur la NEB 2019, la Cour avait recommandé à la DGEF de présenter les modalités de prise en charge de ces corrections dans le PAP 2021 et le RAP 2020.
 
@@ -1355,7 +1293,6 @@ En effet, l’apurement des comptes 2019 a souffert de la non finalisation de ce
 [^50]: 50 Pour éviter le dégagement d’office, la réglementation européenne impose que les paiements aux bénéficiaires soient effectués avant le 15 octobre de l’année en cours. Or, les remboursements 2018, découlant de l’acceptation des corrections forfaitaires de la CICC, ne sont pas intervenus avant le 15 octobre réduisant la trésorerie disponible. Ainsi, outre l’optimisation de la trésorerie, une partie des paiements a été effectuée directement depuis les programmes de la mission. 51 La demande de paiement au titre des comptes 2019 est de 109 M€ : 86,5 M€ au titre du FAMI et 23 M€ au titre FSI. Selon (en attente des retours des audits d'opération) - le remboursement attendu est compris entre 34 et 62 M€ (demande, apurement des pré-financements et avances) en fonction des corrections et des risques d'extrapolation. Au titre du FSI : demandés - 0 € attendus en remboursement en raison de l'apurement de pré-financements antérieurs
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Le RAP 2021 devrait donc également faire apparaître en fonds de concours des dépenses sur crédits budgétaires pour le reliquat des corrections 2019 et les corrections 2020 sur l’apurement des comptes 2019.
 
@@ -1370,19 +1307,16 @@ Cette situation pourrait constituer une charge récurrente pour la mission, repo
 [^52]: 52 Exemples : sécurisation des effectifs dédiés à la gestion des fonds européens en vue d’assumer la charge de travail en prévision de la fin de la programmation (2014-2020) et du chevauchement entre deux périodes de programmation (2021-2027) ; mise en place d’une procédure d’identification et de traitement des erreurs systémiques ; traçabilité des contrôles effectués en matière de double financement et de lutte contre la fraude.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 69 -->
 
 Recommandation n°3 (DGEF, DB) : Intégrer dans le RAP 2020 et les prochains documents budgétaires (PAP et RAP) de la mission une présentation détaillée des modalités de prise en charge des corrections des fonds européens FAMI et FSI, ainsi que des mesures adoptées pour prévenir la répétition de cette situation dans le cadre de la procédure d’apurement. (Recommandation reformulée)
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 Rapport public thématique - L’entrée, le séjour et le premier accueil des personnes étrangères, avril 2020 https://www.ccomptes.fr/fr/publications/lentree-le-sejour-et-le-premier-accueil-des-personnes-etrangeres
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 71 -->
 
 <!-- tableau id=p071-t200 pages=71-72 -->
 - **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
@@ -1395,10 +1329,8 @@ Rapport public thématique - L’entrée, le séjour et le premier accueil des p
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 73 -->
 
 en charge de la correction de 65 M€ acceptée par l’État sur sa demande de remboursement sur les fonds européens FAMI et FSI, ainsi que des mesures adoptées pour prévenir la répétition de cette situation dans le cadre de la procédure d’apurement. (Nouvelle recommandation).
 

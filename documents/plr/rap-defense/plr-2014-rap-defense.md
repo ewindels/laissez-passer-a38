@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Défense
 
@@ -124,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -153,7 +150,6 @@ L’année 2014 constitue la première annuité de mise en œuvre de la loi de p
 Au bilan, nonobstant les tensions dans certains domaines (capacités critiques, vieillissement des parcs et régénération des matériels engagés en opérations) qui seront examinées dans le cadre de l’actualisation de la LPM prévue en 2015 aux termes de l’article 6 de la loi, l’année 2014 satisfait globalement aux objectifs fixés à la mission « Défense ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Défense Mission 9 -->
 
 ### BILAN DES RÉFORMES
 
@@ -191,7 +187,6 @@ Les principales réalisations de l’année 2014 qui méritent d’être soulign
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ### OBJECTIF : Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
@@ -223,12 +218,10 @@ Les principales réalisations de l’année 2014 qui méritent d’être soulign
 Le ministère de la défense a engagé en 2010 un chantier de comptabilité analytique ministériel pour déterminer le coût de ses actions et disposer d’outils affinés pour le pilotage de sa gestion et des réformes engagées. Celui-ci comprend trois volets : l’élaboration du schéma directeur de comptabilité analytique et d’un guide méthodologique au niveau ministériel, la définition des règles de gouvernance associées et la sélection d’un outil cible. Le ministère a ainsi produit un schéma directeur de comptabilité analytique, actualisé en avril 2012. Les principes de structuration et de présentation des coûts définis par le schéma directeur doivent ensuite être déclinés par typologies de coûts pour rendre le dispositif opérant. C’est l’objectif du guide méthodologique. Les premières fiches méthodologiques ont été initialisées, notamment sur les coûts de maintien en condition opérationnelle des matériels. Les travaux se poursuivent. Parallèlement, le ministère élabore une charte de gouvernance du déploiement et de l’exploitation de la comptabilité analytique pour définir les règles et modalités de fonctionnement au sein du ministère sur ce sujet. La mise en œuvre de ces méthodes et règles et le déploiement effectif de la comptabilité analytique par les services du ministère restent néanmoins conditionnés par la décision de lancement du projet de mise en œuvre d’un outil au niveau interministériel. En effet, les travaux relatifs au système d’information cible ont été menés dans le cadre d’un chantier interministériel réalisé, sur le plan technique, par l’Agence pour l’informatique financière de l’État (AIFE). Se ralliant à ce projet interministériel, le ministère a gelé il y a trois ans ses propres projets de déploiement, nonobstant ses besoins urgents, afin de mutualiser les coûts de réalisation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Défense Mission 11 -->
 
 Ces travaux ont permis début 2014 de qualifier un nouveau module de Chorus (« SAP/PCM ») pour répondre aux besoins exprimés en matière de comptabilité analytique par différentes entités pilotes, au rang desquelles deux services du ministère. La poursuite de ce projet se heurte toutefois, actuellement, à un obstacle budgétaire au regard des fortes contraintes des finances publiques. La poursuite des travaux dans le cadre interministériel actuel reste à ce stade conditionnée à la mobilisation du financement complémentaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -280,7 +273,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Défense Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -350,10 +342,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Défense Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -438,10 +428,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 144 -->
 
 # Environnement et prospective de la politique de défense
 
@@ -461,7 +449,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -496,7 +483,6 @@ L’identification de la nature et de la forme des menaces futures constitue l�
 - le soutien significatif apporté par le ministère de la défense à la première édition du Forum international de Dakar sur la Paix et la Sécurité en Afrique. L’organisation de ce forum, qui s’est tenu en décembre 2014 répond aux conclusions du Sommet de l’Élysée pour la Paix et la Sécurité en Afrique des 6 et 7 décembre 2013.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense RAPPORT ANNUEL DE PERFORMANCES Programme n° 144 19 -->
 
 ### Orienter et conduire la diplomatie de défense
 
@@ -525,7 +511,6 @@ Le besoin au titre des études amont a ainsi été retracé dans le document d�
 Par ailleurs, l’effort de coopération avec la recherche civile a été poursuivi en s’appuyant notamment sur les dispositifs de soutien à l’innovation. Dans le cadre du pacte défense PME, il est ainsi prévu de porter de 40 M€ à 50 M€ en trois ans le montant des crédits soutenant l’innovation duale des PME (RAPID). Cet objectif est respecté en 2014 avec 45 M€ alloués.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### Rechercher le renseignement de défense
 
@@ -544,7 +529,6 @@ S’agissant de la DPSD, l’effort 2014 a concerné le développement des capac
 Le développement du programme SOPHIA, permettant l'instruction, la gestion, le partage et la conservation des informations relatives à la protection des personnes et à celles du secret des contrats, a notamment permis au ministère d’accroître significativement sa performance en matière d’habilitations.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense RAPPORT ANNUEL DE PERFORMANCES Programme n° 144 21 -->
 
 <!-- tableau id=p021-t182 pages=21 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -565,7 +549,6 @@ Le développement du programme SOPHIA, permettant l'instruction, la gestion, le 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -628,7 +611,6 @@ L'indicateur permet d'identifier la part des coopérations dans le cadre des ét
 -la somme des contributions financières françaises définies dans les arrangements techniques bilatéraux ou multilatéraux, ramenée à leur flux annuel ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 23 -->
 
 -le paiement annuel complet du périmètre considéré (études amont, organismes de recherche).
 
@@ -659,7 +641,6 @@ Ce sous-indicateur a été abandonné au PAP 2015 dans la mesure où il ne perme
 3°/ Taux de coopération européenne en matière de recherche et de technologie (études amont et subventions aux organismes de recherche) Le taux de coopération effectivement réalisé (13,9 %) est en deçà de la prévision 2014 (- 1,1 point) et de la prévision actualisée (- 1,7 point). Cette moindre performance résulte principalement du décalage de quelques mois des paiements liés aux travaux menés sur le projet de démonstration d’aéronautique de combat FCAS DP en coopération avec le Royaume-Uni par rapport à ce qui avait été prévu. Par ailleurs, la restriction des budgets de recherche et technologie de défense de nos partenaires européens se traduit (depuis 2011) par un ralentissement dans le lancement de nouvelles coopérations, en dehors des travaux réalisés en coopération franco-britannique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DPSD)
 
@@ -718,7 +699,6 @@ Numérateur : Nombre de sites et d’entreprises inspectés dans la période con
 Dénominateur : Nombre total de sites et de sociétés titulaires de marchés classés de défense à périodicité de contrôle échue dans la même période.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -761,7 +741,6 @@ L'indicateur mesure chaque année la somme pondérée des augmentations de TRL d
 L’objectif qui vise à développer les capacités scientifiques technologiques et industrielles nécessaires à la défense n’a pas été atteint en 2014 (- 13 points). Le taux (67 %) mesure un taux moyen de franchissement des principaux jalons technologiques des études amont prévus dans l’année. Il correspond au franchissement effectif de 63 jalons technologiques sur les 85 prévus. Sur ces 63 jalons, 60 ont été franchis avec le TRL prévu et 3 avec un TRL inférieur à celui prévu.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 On peut citer à titre d’exemple :
 
@@ -810,7 +789,6 @@ Au PAP 2014, l’indicateur avait été défini avec pour unité d’œuvre le n
 La transposition par la loi du 22 juin 2011 de la directive européenne sur les transferts intracommunautaires de juin 2009 a entraîné une réforme globale du système de contrôle des transferts de biens de défense et des matériels de guerre et matériels assimilés. La mise en œuvre effective de cette nouvelle législation, initialement prévue le 1 er juillet 2013, n’est intervenue que le 4 juin 2014, lorsque l’entrée en service du nouveau système d’information SIGALE a permis de traiter les nouvelles licences d’exportation.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 27 -->
 
 L’indicateur a été défini au PAP 2014 sans qu’il ait été possible à l’époque de fixer une cible. Au vu des tests effectués au 1ersemestre 2014, la prévision actualisée pour 2014 avait été établie à 20 jours. Compte tenu de la phase de montée en puissance de l’outil, le délai moyen de traitement est estimé à 24 jours.
 
@@ -851,7 +829,6 @@ L’objectif poursuivi a été atteint en 2014. L’année 2014 a confirmé à l
 Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au sein des opérations SERVAL / BARKHANE au Sahel et SANGARIS en République Centrafricaine ont continué d’obérer légèrement la capacité de coopération des forces françaises, qui ont dû consacrer davantage d’efforts sur les missions opérationnelles. À titre d’exemple, on peut citer le fait que 18 837 militaires africains ont été formés pour une planification prévue à hauteur de 22 698 soldats. Pour autant, il faut noter que l’ensemble des bataillons africains francophones ainsi que les bataillons ougandais ont été engagés au sein d’opérations de maintien de la paix sur le continent (MINUSMA, MISCA puis MINUSCA, AMISOM, ONUCI).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -893,7 +870,6 @@ Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au se
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 29 -->
 
 <!-- tableau id=p029-t256 pages=29 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -931,7 +907,6 @@ Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au se
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -968,7 +943,6 @@ Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au se
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 31 -->
 
 <!-- tableau id=p031-t256 pages=31 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -1003,7 +977,6 @@ Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au se
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1046,7 +1019,6 @@ Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au se
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 33 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1095,7 +1067,6 @@ Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au se
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p034-t150 pages=34 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1143,7 +1114,6 @@ Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au se
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1203,7 +1173,6 @@ Pour l’Afrique, le maintien d’un haut niveau d’engagement, notamment au se
 [^3]: 3 870 038
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le solde des amendements apportés au PLF 2014 pour le programme 144 s’élève à -2,5 M€ en AE et en CP. Il se décompose en :
 
@@ -1238,7 +1207,6 @@ Hors titre 2 Le solde des transferts s’élève à - 5,4 M€ en AE et - 12,8 M
 1Advanced Passenger Information System – Passenger Name Record.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 37 -->
 
 ### Décrets de virement
 
@@ -1286,7 +1254,6 @@ Les rattachements d’attributions de produits s’élèvent à 0,5 M€ en AE e
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### RÉSERVE DE PRÉCAUTION
 
@@ -1327,7 +1294,6 @@ Un mouvement de fongibilité asymétrique de 3,9 M€ en AE et en CP a été ré
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 39 -->
 
 Précisions méthodologiques
 
@@ -1372,7 +1338,6 @@ En 2014, l'évolution des emplois s'élève à 11 ETP légèrement inférieure a
 Comme prévu en PAP, des mesures de transferts internes se sont réalisées à destination ou en provenance d’autres programmes de la mission « Défense » et de la mission « Anciens combattants, mémoire et lien avec la Nation » pour un solde de +3 ETPT.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### FLUX DE SORTIES ET D’ENTRÉES
 
@@ -1425,7 +1390,6 @@ Le nombre de sorties recensées en 2014 est inférieur de 85 % au nombre de sort
 (1)Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non-rémunérés et des transferts entre les programmes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
 Le volume de recrutement est légèrement supérieur aux prévisions du PAP 2014, notamment en personnel civil pour répondre aux besoins des employeurs dans le cadre du renforcement de la fonction « connaissance et anticipation » et de la cyberdéfense. Le recrutement militaire correspond aux entrées des élèves admis à l’école Polytechnique. Les écarts observés sur les « autres entrées » tiennent aux difficultés de programmation des flux liés à la mobilité inter-programmes et aux retours des positions hors PMEA. Le nombre d'entrées enregistrées en 2014 est supérieur de + 82 % au nombre d'entrées programmé en PAP. Cette différence est essentiellement due au changement de programmes (496 soit 37 % de l'ensemble des entrées recensées) alors que, compte tenu de la difficulté d'anticiper les mutations effectives, il avait été fait le choix de ne programmer aucun changement en PAP 2014.
 
@@ -1460,7 +1424,6 @@ Calculé au niveau ministériel, le GVT solde s'établit à 5,56 M€. il se com
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### DÉPENSES NON DIRECTEMENT LIÉES AUX EFFECTIFS EN ACTIVITÉ
 
@@ -1506,7 +1469,6 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
 <!-- tableau id=p043-t150 pages=43 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1573,7 +1535,6 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 Entre 2013 et 2014, le coût d'entrée de l'ensemble des catégories de personnels a progressé de manière différenciée sous l'effet des mesures en faveur des bas salaires y compris des premiers indices de la catégorie A et des premiers grades des officiers.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 | € | Coûts entrants | Coûts entrants | Coûts entrants | Coûts sortants | Coûts sortants | Coûts sortants |
@@ -1639,7 +1600,6 @@ Entre 2013 et 2014, le coût d'entrée de l'ensemble des catégories de personne
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 45 -->
 
 Le coût de l'exécution en 2014 du plan catégoriel au profit du personnel du ministère de la défense rémunéré sur le programme 144 s'est élevé à 1,238 M€. Les principales mesures mises en œuvre portent, pour les militaires, sur la troisième annuité de la transposition du nouvel espace statutaire aux sous-officiers et la réforme de la majoration familiale à l'étranger, et, pour les civils, sur la mise en œuvre de la revalorisation de la grille et du nouveau régime indemnitaire RIFSEEP des catégories C.
 
@@ -1676,7 +1636,6 @@ Par ailleurs, le montant de la cotisation employeur est de :
 - 1,10 M€ au Fonds national d’aide au logement (FNAL), -10,38 M€ à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,25 %).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p046-t150 pages=46 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1714,7 +1673,6 @@ La rubrique « autres prestations sociales » comprend les éléments suivants :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
 <!-- tableau id=p047-t400 pages=47 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
@@ -1746,7 +1704,6 @@ La rubrique « autres prestations sociales » comprend les éléments suivants :
 Précision méthodologique La présentation des crédits et des dépenses fiscales rend compte des données d’exécution issues du SIFE Chorus, intégrant les retraits d’engagement et les rétablissements de crédits. La justification au premier euro a quant à elle vocation à traduire le contenu physique de chaque opération, lequel peut également être financé par des ressources exceptionnelles (CAS « Fréquences », CAS « Immobilier », PIA, etc.), d’où certains écarts avec les consommations issues de Chorus.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1774,7 +1731,6 @@ Précision méthodologique La présentation des crédits et des dépenses fiscal
 L’écart entre le montant de subventions pour charges de service public et l’exécution des crédits de catégorie 32 résulte du retrait d’engagements juridiques et d’erreurs d’imputation, le montant des consommations étant bien de 229 421 K€ en AE = CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 49 -->
 
 <!-- tableau id=p049-t161 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1810,7 +1766,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1823,7 +1778,6 @@ Un écart résiduel demeure avec les consommations nettes :
 Le montant important des restes à payer s’explique par le fait que les dépenses du programme sont constituées en grande partie d’engagements pluriannuels. L’essentiel de ce reste à payer concerne les études amont. Le détail des restes à payer est fourni dans la JPE par action.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 51 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1869,7 +1823,6 @@ Le montant important des restes à payer s’explique par le fait que les dépen
 Conformément aux conclusions du Livre blanc sur la défense et la sécurité nationale de 2013 et aux orientations de la loi de programmation militaire (LPM) pour les années 2014 à 2019, les activités de la DGSE restent particulièrement préservées sur le plan des effectifs (création de 60 postes) mais également sur le plan des crédits. Ces valeurs matérialisent les démarches qui ont été vigoureusement entreprises par la DGSE non seulement pour satisfaire les nouveaux besoins générés en matière de fonctionnement en raison de l’augmentation des effectifs, mais également dans le cadre de la mise en œuvre des équipements techniques, des besoins en analyse des flux d’informations accrus et de la cyberdéfense.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les ressources ouvertes en LFI (189,19 M€ en AE et 251,22  M€ en CP) ont été modifiées suite à :
 
@@ -1917,7 +1870,6 @@ L’écart entre la prévision et la consommation s’explique par :
 - l’accroissement de l’activité en 2014 qui s’est traduite par l’augmentation du nombre de jours de missions (+ 4 %) par rapport à 2013 et, en conséquence, par une augmentation des indemnités de mission.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 53 -->
 
 ### OPERATION STRATEGIQUE : FONCTIONNEMENT ET ACTIVITES SPECIFIQUES (FAS)
 
@@ -1963,7 +1915,6 @@ Le besoin non programmé sur cette OB est essentiellement dû à un nouveau marc
 L’écart entre la programmation et l’exécution 2014 sur cette OB s’explique essentiellement par la réduction des besoins au titre des dépenses d’instruction et de formation.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPERATION STRATEGIQUE : RENSEIGNEMENT
 
@@ -2003,7 +1954,6 @@ S’agissant de l’OB « appui au renseignement », des aléas de chantier ont 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 55 -->
 
 ### SOUS-ACTION N° 32 Renseignement de sécurité de défense
 
@@ -2052,7 +2002,6 @@ Cette opération stratégique regroupe les crédits de fonctionnement directemen
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OB « Communication et relations publiques »
 
@@ -2089,7 +2038,6 @@ La mission de la DPSD est de « renseigner pour protéger ». C’est une missio
 Service de renseignement directement rattaché au ministre de la défense, elle contribue au renseignement d’intérêt national et siège au sein du conseil national du renseignement (CNR) avec les autres services de renseignement de l’État.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 57 -->
 
 <!-- tableau id=p057-t114 pages=57 -->
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affecta-tion sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / prévision LFI (5) = (3)+(4)-(1)– (2) | CP › Prévision LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consom-mation (3) | CP › Ecart Consom-mation / prévision LFI (4) = (3)–(1)–(2) | Volume | Unité d'œuvre | Ratio |
@@ -2140,7 +2088,6 @@ La DPSD a réalisé la majeure partie des mesures SIC annoncées dans le PAP, à
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2199,7 +2146,6 @@ La DPSD a réalisé la majeure partie des mesures SIC annoncées dans le PAP, à
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 59 -->
 
 <!-- tableau id=p059-t150 pages=59 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2246,7 +2192,6 @@ Ces mouvements portent les capacités d’engagements et de paiements à 4,42 M�
 Les études prospectives et stratégiques (EPS), pilotées par la délégation aux affaires stratégiques (DAS), visent à répondre en temps réel à l’ensemble des besoins d’expertise externe de nombreux organismes du ministère, en fournissant une analyse des situations géopolitiques susceptibles d’avoir un impact sur les intérêts de la France ou de ses alliés. Permettant d’éclairer le contexte géostratégique présent et à venir dans lequel les forces armées, notamment, sont amenées à opérer, elles participent, par les éclairages qu’elles apportent, à la définition des besoins humains et matériels de la défense.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Confiées à des instituts de recherche ou des consultants français, européens et internationaux, elles permettent également d’assurer le maintien d’une expertise extérieure de défense afin d’enrichir la vision politique ou administrative de différentes thématiques, tout en contribuant au rayonnement de la pensée stratégique nationale et européenne. Un sous-comité « Études stratégiques », partie prenante du comité de cohérence de la recherche stratégique et de la prospective de défense (CCRP), présidés l’un et l’autre par la DAS et regroupant les représentants des forces armées et des autres services du ministère, coordonnent le choix des sujets et établissent la programmation annuelle à partir d’une politique générale en matière de recherche stratégique.
 
@@ -2269,7 +2214,6 @@ Par ailleurs, le programme « personnalités d’avenir défense » (PAD) a pour
 Pour l’année 2014, 9 observatoires (1 identifié au catalogue 2013 + 8 identifiés au catalogue 2014), 43 études de prospective stratégique (9 identifiées au catalogue 2013 + 34 identifiées au catalogue 2014) et 27 consultances ont été notifiées. Par ailleurs, 75 séminaires et manifestations traitant des thématiques de prospective stratégique ont été organisés sur cette période par la délégation aux affaires stratégiques. La moindre consommation, tant en AE qu’en CP résulte des retards dans la notification des EPS liés à des problèmes de gestion des engagements. Les engagements réalisés cette année concernent donc à la fois un report de la programmation 2013, inachevée et une partie de la programmation 2014. Afin de pallier ces difficultés récurrentes, liées à la fois à la volumétrie des actes et à la longueur des procédures d’achat de prestations intellectuelles, le comité directeur du comité de cohérence de la recherche stratégique et de la prospective de défense (CCRP) a donné pour mandat à la DAS la réforme du processus contractuel des marchés des EPS et, plus généralement, le soutien apporté par le ministère à la recherche stratégique française. La mise en œuvre de cet objectif, devait se traduire dès 2013 par la mise en place de marchés pluriannuels assortis d’un contrat d’objectif avec les centres de recherche. Cependant la sécurisation juridique des procédures d’achat comme la recherche de solutions financières optimisées (co-financements) a justifié le report de ces procédures et une notification des 1 ères conventions en 2015.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 61 -->
 
 OB « Programme personnalités d’avenir » La DAS pilote et met en œuvre le programme tripartite (DAS, EMA, DGA) « personnalités d’avenir défense » (PAD), financé par des contributions de la DAS (0,15 M€) et de la DGA (transfert de 0,10 M€ durant l’exercice). L’absence de consommation des AE correspond aux modalités de couverture financière de la convention liant l’administration avec l’économat des armées, assurée jusqu’à l’été 2016 par un engagement réalisé en 2013. L’économat des armées, prestataire de services pour la DAS, assure en effet la logistique d’accueil des personnalités invitées dans le cadre de ce programme.
 
@@ -2306,7 +2250,6 @@ L’OS « Activités opérationnelles » comprend les dépenses de déplacement 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OB « Déplacements et transport »
 
@@ -2348,7 +2291,6 @@ Cette OB couvre notamment les formations techniques spécifiques destinées aux 
 L’OB « Subvention et transferts » couvre la part française du budget administratif de l’AED. Ce budget est destiné à couvrir les dépenses de fonctionnement et de personnel s’inscrivant dans le cadre des missions confiées à l’agence au titre de l’action commune. La dotation définitive est en légère hausse par rapport au montant programmé au PAP 2014.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 63 -->
 
 ### OPÉRATION STRATÉGIQUE : DISSUASION
 
@@ -2387,7 +2329,6 @@ La part de la sous-action 02 supportée par l’opération stratégique « prosp
 La faible consommation de CP des OB « Commandement et maîtrise de l’information », « Projection mobilité soutien » et « Protection Sauvegarde » est imputable au retard pris par certains titulaires de marchés et à l’absence de demande d’acomptes par d’autres. La très faible consommation relevée pour l’OB « Études transverses » tient à cette même explication, mais aussi à un nombre important d’engagements juridiques qui ont été supprimés en 2014 car obsolètes et qui, dès lors, n’appellent plus de paiements. En revanche, les acomptes et les soldes de marchés exigibles dès 2014 ont été plus nombreux que prévus pour l’OB « Engagement-Combat » ce qui explique sa surconsommation.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OB « Commandement et maîtrise de l’information »
 
@@ -2424,7 +2365,6 @@ Par ailleurs, une réallocation des ressources entre les opérations stratégiqu
 Le décret de transfert vers le programme 192 pour 58 M€ en AE/CP correspond au dispositif RAPID – Régime d’appui aux PME pour l’innovation duale – et aux pôles de compétitivité. Le décret de transfert en provenance du programme 129 pour 0,5 M€ en AE/CP correspond à la contribution du SGDSN aux études sur la cybersécurité.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 65 -->
 
 ### OPERATION STRATEGIQUE : PROSPECTIVE ET PREPARATION DE L’AVENIR (PPA)
 
@@ -2453,7 +2393,6 @@ L’augmentation des engagements par rapport à la prévision initiale est liée
 La montée en puissance des travaux relatifs à la cybersécurité s’est poursuivie, avec un accent particulier mis sur la protection des systèmes d’armes. Les travaux portant sur les capteurs optroniques, radar et de guerre électronique pour le renseignement, mais aussi sur l’exploitation des données se sont poursuivis. Des résultats importants ont été atteints dans le cadre des études technologiques sur les futures charges utiles aéroportées pour le renseignement d’origine électromagnétique (ROEM). Dans le domaine du positionnement par satellites, les études initialement prévues en 2014 pour définir un récepteur Galileo sécurisé ont été reportées à début 2015, compte tenu de la levée partielle de la réserve de précaution. Dans le domaine des communications et des systèmes d’information, les études portant sur de nouvelles formes d’onde radio, permettant d’étendre les services offerts aux utilisateurs, la préparation des évolutions des systèmes de radionavigation par satellites et la numérisation de l’environnement géophysique se sont poursuivies. Enfin, les études relatives à l’insertion des drones dans la circulation aérienne se poursuivent en coopération avec d’autres pays européens.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OB « Information et renseignement espace »
 
@@ -2472,7 +2411,6 @@ L’augmentation des engagements par rapport à la prévision initiale est liée
 L’écart entre la prévision initiale et la consommation en AE et en CP sur cette opération budgétaire s’explique principalement par le transfert en gestion vers le programme 192 de 58 M€ en AE et en CP au titre des dispositifs RAPID et pôles de compétitivité. En ce qui concerne le soutien à l’innovation, vingt-neuf nouveaux projets ASTRID (Accompagnement Spécifique des Travaux de Recherche et d’Innovation Défense) ont été lancés. Cinq nouveaux projets ont été lancés au titre du dispositif ASTRID Maturation, créé en 2013, dont l’objectif est de porter les technologies issues d’ASTRID à un niveau de maturité plus élevé en lien avec des PME. En matière de formation par la recherche, au-delà du financement des thèses 2013 qui avait été reporté en 2014, cent trente-cinq nouvelles thèses ont été lancées en 2014, dont certaines en coopération avec le Royaume-Uni, ainsi qu’une quinzaine de stages de recherche postdoctoraux ou de chercheurs confirmés. Les crédits consacrés au dispositif RAPID - régime d’appui aux PME pour l’innovation duale – ont été de 45 M€, soit une augmentation de 5 M€ par rapport à 2013, conformément aux dispositions du Pacte Défense PME. Ainsi, 59 nouveaux projets innovants ont pu être lancés en 2014. Les pôles de compétitivité ont été soutenus conformément aux prévisions. En termes de technologies transverses, les principales études nouvelles lancées concernent les détecteurs infrarouges, les composants pour radar, diverses technologies optroniques. Les principaux résultats obtenus portent sur des composants en nitrure de gallium permettant d’améliorer les performances des systèmes de détection et de communication.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 67 -->
 
 ### OPERATION STRATEGIQUE : DISSUASION
 
@@ -2514,7 +2452,6 @@ Les ressources ouvertes en LFI (257,94 M€ en AE et 257,94 M€ en CP) ont ét�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OB Dépenses immobilières
 
@@ -2556,7 +2493,6 @@ Le montant de l’indemnité compensatrice SNCF a été réactualisé pour prend
 Cette opération budgétaire couvre essentiellement les dépenses de soutien courant du personnel et notamment celles relatives à la bureautique et à l’informatique. L’écart entre la dépense programmée et sa réalisation est lié à l’achat ponctuel de matériels, courants et spécifiques, nécessaires à l’activité.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 69 -->
 
 ### OB « Mobilité des personnels »
 
@@ -2596,7 +2532,6 @@ La part de la sous-action n° 04 supportée par l’opération stratégique « p
 L’écart sur les engagements résulte de reports en 2015 de subventions à des acteurs locaux du développement économique. L’écart sur les paiements résulte du décalage introduit dans la date de notification des subventions à des organismes d’étude par la mise en place au sein du ministère d’une nouvelle procédure de validation des demandes de subvention.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2650,7 +2585,6 @@ L’écart sur les engagements résulte de reports en 2015 de subventions à des
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 71 -->
 
 <!-- tableau id=p071-t150 pages=71 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2699,7 +2633,6 @@ Ces mouvements portent les capacités d’engagements et de paiements à 5,81 M�
 Les écarts en AE et en CP sont liés à la diminution du nombre de missions dans l’ensemble des zones géographiques. Le nombre et le coût de ces missions, liés à la promotion des exportations et à la recherche de débouchés pour les industriels et les PME, varient en fonction des contextes économiques ou politiques des pays prospectés.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPERATION STRATEGIQUE : FONCTIONNEMENT ET ACTIVITES SPECIFIQUES (FAS)
 
@@ -2741,7 +2674,6 @@ Les frais de déménagement liés aux mutations du personnel en poste permanent 
 Cette opération budgétaire couvre les dépenses relatives aux salons d’armement en France (Eurosatory et Euronaval) qui ont eu lieu en 2014, le soutien financier apporté pour l’aide à la promotion de matériels d’armement à l’étranger (salons d’armement à l’étranger et aide individuelle apportée à des industriels français), les sessions internationales et l’accueil de délégations étrangères. Les engagements et les paiements tiennent compte de la contribution de 0,10 M€ pour le financement du programme personnalités d’avenir (sous-action 07-01 du programme 144) et des attributions de produits à hauteur de 0,41 M€ destinées à la couverture de prestations de service assurées par le ministère de la défense dans le cadre d’activités d’exportation au profit de gouvernements étrangers.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 73 -->
 
 Les engagements sont conformes à la programmation. L’écart sur la consommation de CP s’explique par des dépenses inférieures aux devis estimatifs des salons.
 
@@ -2774,7 +2706,6 @@ Les crédits de la sous-action couvrent le périmètre suivant :
 Les évolutions de la diplomatie de défense, à isopérimètre en effectifs, ont conduit à ouvrir une MDD à Lima au Pérou et à transférer la MDD du Rwanda (Kigali) au Burundi (Bujumbura). Par ailleurs, les événements politiques survenus en Libye au mois de juillet 2014 ont conduit, pour des raisons sécuritaires, à la suspension des activités de la mission de défense de Tripoli. 2 personnes sur les 5 affectées à la MDD ont été transférées à Tunis en tant qu’élément précurseur d’une MDD Libye déportée à Tunis. Le nombre total de MDD est désormais de 86, mais il convient de noter que 57 d’entre elles sont au format minimum avec seulement un attaché de défense (officier) et un assistant (sous-officier / officier marinier). Par ailleurs, l’année 2014 a été marquée par l’achèvement des travaux de réflexion liés à la réforme de la fonction relations internationales, qui ont abouti à la création d’une direction générale des relations internationales et de la stratégie de défense par décret du 2 janvier 2015. Cette direction pilotera désormais l’action internationale du ministère de la défense en y associant l’État-major des armées, la direction générale de l’armement et le secrétariat général pour l’administration.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les ressources ouvertes en LFI (28,62 M€ en AE et 28,62 M€ en CP) ont été modifiées suite à :
 
@@ -2824,7 +2755,6 @@ Les crédits d’activités et de fonctionnement des armées, pour cette action,
 Le montant de l’indemnité compensatrice SNCF a été réactualisé pour prendre en compte la réalité du trafic militaire constaté, il en ressort une moindre dépense.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 75 -->
 
 ### OB « Relations internationales »
 
@@ -2856,7 +2786,6 @@ Les ressources de cette opération stratégique ont ainsi permis de financer :
 - une contribution du ministère de la défense dans le cadre du soutien de la première édition du Forum International de Dakar pour la Paix et la sécurité en Afrique, qui s’est tenue du 14 au 16 décembre 2014.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’organisation de ce forum répond aux conclusions du Sommet de l’Elysée pour la Paix et la Sécurité en Afrique des 6 et 7 décembre 2013 au cours duquel les chefs d’états africains et de gouvernements participants ont soutenu la proposition du Sénégal d’accueillir à Dakar un Forum informel sur la paix et la sécurité en Afrique, en liaison avec l’Union Africaine et les partenaires internationaux, pour approfondir la réflexion sur les engagements pris au sommet.
 
@@ -2890,7 +2819,6 @@ L’organisation de ce forum répond aux conclusions du Sommet de l’Elysée po
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 77 -->
 
 ## OPÉRATEURS
 
@@ -2932,7 +2860,6 @@ L’écart entre le montant de subventions pour charges de service public et l�
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p078-t138 pages=78 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2946,7 +2873,6 @@ L’écart entre le montant de subventions pour charges de service public et l�
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 79 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3002,7 +2928,6 @@ L’année 2014 a été marquée par la poursuite de la croissance de l’activi
 L’amélioration du résultat par rapport aux prévisions initiales s’explique d’une part par la libération de la réserve en fin d’année 2014 et des économies conjoncturelles significatives (- 25 % pour le chauffage par exemple), mais également par le report en 2014 d’importantes dépenses engagées en fin d’année et non liquidées.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2014 -->
 
 Concernant l’investissement, l’écart entre les prévisions et les réalisations s’explique essentiellement par le report en 2015 de dépenses engagées en 2014 et non payées. À noter que, par rapport au budget initial 2014, l’opération immobilière d’accroissement des surfaces d’enseignement et de recherche a été reportée à 2015. La trésorerie comprend notamment 1,7 M€ de provisions pour risques et charges et doit également être prochainement mobilisée pour des opérations immobilières.
 
@@ -3051,7 +2976,6 @@ La gestion 2014 de l’ENSTA ParisTech s’est caractérisée à la fois par une
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 81 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -3104,7 +3028,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p082-t164 pages=82 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3156,7 +3079,6 @@ Le projet de regroupement géographique sur le campus SUPAERO (site de Toulouse 
 (1) voté
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 83 -->
 
 <!-- tableau id=p083-t156 pages=83 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3205,7 +3127,6 @@ Avertissement
 L’écart entre les emplois sous plafond autorisés et réalisés s’explique par l’inertie des recrutements devant pourvoir au remplacement de départs ayant eu lieu en 2014 (recrutements scientifiques de haut niveau qui impliquent des délais importants de recherche des candidats et de négociation), les recrutements correspondant à ces vacances et créations de postes sont reportés sur la gestion 2015 (soit 8 postes). Les emplois hors plafond enregistrent une progression liée notamment au développement des activités de recherche sur contrats.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2014 -->
 
 ### ONERA - Office national d'études et de recherches aérospatiales
 
@@ -3261,7 +3182,6 @@ Les crédits versés par le programme 410, correspondant au PIA, sont gérés en
 (1) voté
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 85 -->
 
 Le budget initial pour 2015 n’est pas encore voté au moment de l’élaboration du RAP 2014.
 
@@ -3310,7 +3230,6 @@ Le total des emplois, en retrait par rapport à la prévision, s’est adapté a
 L’avenant n°2 du 29 octobre 2014 à la convention « Recherche dans le domaine de l’aéronautique » du programme d’investissements d’avenir en date du 29 juillet 2010 a augmenté les crédits de l’action « Recherche dans le domaine de l’aéronautique » de 185 M€, par décision du Premier ministre.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2014 -->
 
 La notion de crédits engagés reprend celle donnée par le commissariat général à l’investissement pour le suivi du programme d’investissements d’avenir : le montant dédié à un projet est considéré comme un engagement à la date de signature de la décision du Premier ministre. À ce jour, le Premier ministre a signé huit décisions pour un total de 2,26 Md€. Pour les crédits consommés, sur les 2,26 Md€ engagés, l'ONERA, en tant qu’opérateur intermédiaire, a versé 1,016 M€ (chiffre au 31 décembre 2014) sur une prévision de consommation cumulée au 31 décembre 2014 de 1,582 M€.
 
@@ -3346,7 +3265,6 @@ L’année 2014 est marquée par un accroissement des investissements (notamment
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 87 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -3393,7 +3311,6 @@ Les investissements 2014 sont par ailleurs à la hausse, du fait notamment d’o
 Le budget initial 2015 intègre la rémunération (15,57 M€) des élèves de l’École polytechnique, dont les emplois ont été transférés du plafond ministériel des emplois autorisés du ministère de la défense vers le plafond d’emplois de l’établissement, en dépenses de personnel dans les charges et dans les subventions de l’État en ressources. Précision méthodologique : le financement de la rémunération des élèves fait l’objet d’une subvention spécifique, distincte de la SCSP, mais regroupée par défaut avec cette dernière dans la présentation ci-dessus.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2014 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3423,7 +3340,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 89 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3450,7 +3366,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -3496,7 +3411,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 91 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -3538,7 +3452,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLR 2014 -->
 
 Le passage des dépenses directes aux coûts directs (- 26 M€) en 2014 s’explique notamment par les éléments suivants :
 
@@ -3551,7 +3464,6 @@ Le passage des dépenses directes aux coûts directs (- 26 M€) en 2014 s’exp
 - d’autre part, l’impact des CAP contribue à diminuer les coûts par rapport aux dépenses, compte tenu des extournes sur 2014 des charges à payer manuelles de l’exercice 2013.
 
 <!-- p. 93 -->
-<!-- entete-page: PROGRAMME 178 -->
 
 # Préparation et emploi des forces
 
@@ -3570,7 +3482,6 @@ Le passage des dépenses directes aux coûts directs (- 26 M€) en 2014 s’exp
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3599,7 +3510,6 @@ Les contrats opérationnels déclinés du Livre blanc définissent un volume de 
 Le niveau de préparation opérationnelle des forces répond aux exigences des engagements en cours. Malgré un volume d’activité globalement proche des prévisions initiales, pour la plupart en deçà des normes d’emploi (-10 % / -15 %), il marque de fortes disparités, notamment pour le transport tactique aérien. En effet, l’importante activité opérationnelle de l’année 2014, conjuguée à une disponibilité technique insuffisante en métropole, accentue les déséquilibres qui pèsent sur le processus de préparation des forces et, par voie de conséquence, sur certains savoir-faire opérationnels qui se retrouvent fragilisés sur la durée.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Préparation et emploi des forces Programme n° 178 95 -->
 
 Une priorisation accrue de l’activité est dès lors nécessaire afin de maintenir les savoir-faire requis pour honorer les engagements opérationnels actuels (et ceux envisagés à court terme), au détriment de la remise à niveau ou de l’acquisition de qualifications opérationnelles, parfois complexes, inhérentes au rang de nation cadre, notamment dans le domaine aéronautique. Le recours à la simulation et les mutualisations interarmées ne peuvent permettre de compenser les vulnérabilités identifiées, étant donné le haut niveau de consommation des ressources en opérations.
 
@@ -3632,7 +3542,6 @@ Les travaux des armées et services dans le cadre des mandats ministériels au t
 Au 31 décembre 2014, sur les trente et un mandats de réformes engagées, vingt-deux projets sont au stade de la mise en œuvre, totale ou partielle. Les premières mesures de transformation (restructurations, réorganisations ou transferts) liées à la LPM 2014-2019 sont intervenues à l’été 2014, et se sont déroulées conformément aux plans.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### 2.3.Mettre en place la nouvelle gouvernance des armées dans le cadre de l’évolution de celle du ministère
 
@@ -3669,7 +3578,6 @@ Ainsi, la réorganisation de l’EMA s’est inscrite d’emblée dans les évol
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3697,7 +3605,6 @@ Les objectifs fixés pour la fonction stratégique connaissance et anticipation 
 Capacité d’anticipation opérationnelle : Le sous-indicateur est resté stable (85 %). Ce résultat s’explique par l’amélioration des outils d’anticipation et de planification pour les zones stratégiques d’intérêt militaire. Renseignement d’intérêt militaire : Le taux de satisfaction du besoin de renseignement d’intérêt militaire mesuré en 2014 est supérieur à la prévision actualisée pour 2014 (92,5 %, soit +7,5 points) et à celle figurant au PAP 2014 (+12,5 points). La réactivité moyenne de satisfaction des demandes de renseignement s’est maintenue à l’excellent niveau de 92,5 % malgré un contexte de forte activité induite par la crise en Ukraine, l’extension du théâtre de la bande sahélo-saharienne et la crise au Levant. En 2014, la direction du renseignement militaire demeure réactive malgré une augmentation (de près de 25 %) du nombre de demandes de renseignement corrélée à la conjoncture opérationnelle et à la pression des opérations. L’intégralité du plan d’action ordonné par l’EMA a été mis en œuvre et ses objectifs ont été atteints.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Assurer la fonction stratégique de prévention
 
@@ -3731,7 +3638,6 @@ Sous-indicateur 2.1.2 : effectif des forces régionales de maintien de la paix r
 Les objectifs fixés pour la fonction stratégique prévention ont été globalement atteints en 2014. Forces pré-positionnées engagées en opérations dans un délai inférieur à 5 jours : le résultat de cet indicateur est conforme à la prévision et s’améliore par rapport à 2013 (+2 points). Cela démontre la pertinence d’un dispositif de forces de présence et de souveraineté, notamment pour assurer plusieurs portes d’entrées sur des zones d’opérations. En 2014, les opérations Barkhane dans la bande sahélo-saharienne, Sangaris en République Centrafricaine, Chammal aux Émirats Arabes Unis (EAU) soulignent l’intérêt du dispositif adopté pour répondre aux exigences des engagements opérationnels. Formation des forces étrangères par les forces pré-positionnées : En 2014, les forces pré-positionnées en Afrique ont formé 18 837 militaires africains pour un objectif de formation de 20 000 militaires, arrêté lors du Sommet de l’Élysée de décembre 2013, ce qui représente un taux de réalisation de 94 %. L’ensemble des bataillons africains francophones ainsi que les bataillons ougandais ont été engagés au sein d’opérations de maintien de la paix sur le continent africain (MINUSMA, MISCA puis MINUSCA, AMISOM, ONUCI). L’engagement de troupes françaises au côté de forces africaines au Mali, au Niger, au Tchad et en République Centrafricaine a également entraîné une augmentation significative du nombre de contacts et d’actions bilatérales avec nos partenaires africains sur le terrain, accroissant ainsi l’interopérabilité entre tous les contingents. Le dispositif de formation en Afrique se transforme, il va désormais reposer sur les deux pôles opérationnels de coopération de Dakar (Sénégal) et de Libreville (Gabon).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 99 -->
 
 ### OBJECTIF N° 3 Assurer la fonction stratégique de protection (sauvegarde)
 
@@ -3783,7 +3689,6 @@ En complément, deux sous-indicateurs mesurent les résultats pratiques :
 -le taux d’interceptions réussies dans le domaine de la défense aérienne du territoire.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3792,7 +3697,6 @@ La tenue du contrat protection a été globalement satisfaisante en 2014.
 Armée de terre : Les effectifs engagés sont en adéquation avec la prévision actualisée 2014 du PAP 2015. L’armée de terre a déployé en moyenne annuelle 4 250 hommes au profit des forces de souveraineté (FS) (soit 45 % d’effectifs tournants), et 2 070 hommes pour les forces de présence (FP) (soit 55 % d’effectifs tournants). En fin d’année, suite aux mesures de réorganisation en outre-mer, la décroissance des effectifs représente -7 % pour les FP et -9 % pour les FS. Pour les missions de sécurité intérieure (MISSINT), l’effectif moyen déployé en métropole, représente environ 1 200 hommes avec un pic d’activités correspondant aux commémorations du débarquement en Normandie de 1 960 militaires pendant trois semaines en mai-juin 2014. Marine : Le taux de réalisation du contrat protection est très légèrement supérieur à la prévision actualisée (66 %, soit +3 points). La fonction protection demeure pénalisée par la faible disponibilité des Atlantique 2 et des hélicoptères, mais également par la conjonction d’arrêts programmés et d’aléas techniques survenus sur les bâtiments outre-mer. La couverture des zones de surveillance est conforme aux prévisions actualisées (83 %). Elle reste néanmoins incomplète en raison de la réduction temporaire de capacité des moyens de souveraineté outre-mer d’une part, et de l’insuffisance en avions de patrouille et de surveillance maritime disponibles, d’autre part. Cela impose une mutualisation et une priorisation de leurs missions. Armée de l’air : Le niveau de réalisation des contrats (alertes) pour l’armée de l’air, qui correspond au taux de tenue d’alerte au profit des missions de recherche et de sauvetage (SAR) et des évacuations sanitaires par voie aérienne, reste à un niveau élevé (100 %). Pour la surveillance aérienne, les résultats sont stables (75 %), la couverture radar des sites sensibles n’ayant pas évolué en attendant la mise en œuvre des étapes du programme SCCOA (système de commandement et de conduite des opérations aérospatiales). Enfin, toutes les interceptions lancées sur des aéronefs non coopératifs ont abouti en 2014, démontrant ainsi l’efficacité et la qualité de l’ensemble de la chaîne de sûreté aérienne. SSA : Le résultat est inférieur à la prévision actualisée 2014 du PAP 2015 (-7 points). En effet, même si la totalité des laboratoires de sécurité biologique de niveau 3 sont opérationnels, un centre de traitement des blessés radio-contaminés (sur six) reste non opérationnel. Le dispositif est en cours de redimensionnement dans le cadre du projet de transformation du service. Néanmoins, la réactivité de la chaîne de traitement épidémiologique du SSA a été démontrée lors de la prise en charge de l’humanitaire française infectée par le virus Ebola. SEA : Le service a assuré son contrat de protection à hauteur de 91 %. DIRISI : Le réseau de communication nationale SOCRATE est fortement redondé et les seules indisponibilités constatées résultent de causes exogènes de type climatique, qui ont détérioré les équipements d’infrastructure.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 101 -->
 
 ### OBJECTIF N° 4 Assurer la fonction stratégique intervention
 
@@ -3836,7 +3740,6 @@ L’indicateur mesure, pour chacune des composantes, le niveau de réalisation d
 - pour la DIRISI, par un taux résultant de la moyenne des indicateurs de disponibilité de l’ensemble des SIC opérationnels opérés par cette direction. Le mode de calcul de l’indicateur est susceptible d’évoluer en fonction des travaux relatifs à la déclinaison des nouveaux contrats opérationnels. Source des données : les états-majors d'armée et les directions centrales.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 4.2 Taux de satisfaction des contrats opérationnels permettant de circonscrire les crises
 
@@ -3896,7 +3799,6 @@ La tenue du contrat intervention demeure contrastée en 2014, notamment pour la 
 En 2014, la tenue des contrats opérationnels correspondant à la capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France a été réalisée (indicateur 4.1).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 103 -->
 
 Armée de terre : Au-delà de sa mission de prévention, l’armée de terre doit, au titre de ses missions permanentes, maintenir en alerte un échelon d’urgence de 5 000 hommes (ENU), dont au maximum 2 300 doivent pouvoir être projetés en 7 jours à 3 000 km (FIRI), tout en étant en mesure de renforcer les forces de sécurité intérieure à hauteur de 10 000 hommes. Au titre de ses missions non permanentes, elle doit pouvoir engager 6 à 7 000 hommes dans deux ou trois opérations de gestion de crise simultanées, dont une comme nation cadre, et deux brigades interarmes représentant environ 15 000 hommes dans une opération de coercition majeure. En 2014, en moyenne annuelle, 21 830 hommes de l’armée de terre étaient en posture opérationnelle, soit une hausse de 5% par rapport à 2013. En alerte projection, le contrat 5 000 hommes a été tenu avec l’armement du dispositif GUEPARD, et la mise en alerte de 5 340 militaires en moyenne de façon à pouvoir offrir un large spectre de capacités. L’alerte OTAN a représenté quant à elle une moyenne annuelle de 2 040 militaires.
 
@@ -3913,7 +3815,6 @@ Armée de terre : L’armée de terre a honoré son contrat gestion de crises à
 Marine : Dans un contexte contraint, l’activité opérationnelle est restée soutenue. La marine a participé à toutes les opérations extérieures tout en conduisant les missions permanentes et non permanentes prévues dans les contrats opérationnels (soutien de la dissuasion, protection des approches maritimes, déploiements préventifs). Le taux de réalisation est meilleur que prévu (87%, soit +14 points par rapport à la prévision actualisée 2014), mais il reste affecté par la faible disponibilité des Atlantique 2, des frégates anti-sous-marines, des Lynx et des moyens de la composante guerre des mines.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Armée de l’air : L’armée de l’air a été capable de s’engager au-delà des moyens prévus, pour son contrat de gestion de crise, en raison des nécessités opérationnelles (100%, soit +10 points par rapport à la prévision actualisée 2014). Ce haut niveau d’engagement inscrit dans la durée a néanmoins un impact sur :
 
@@ -3956,7 +3857,6 @@ Source des données :
 Les données chiffrées proviennent des états-majors d'armée. La division emploi de l’EMA effectue les analyses capacitaires interarmées.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 105 -->
 
 Mode de calcul :
 
@@ -4022,7 +3922,6 @@ Mode de calcul : le périmètre de l’indicateur porte sur les trois armées, m
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -4049,7 +3948,6 @@ Mode de calcul : l’indicateur mesure le ratio entre le niveau du matériel eff
 Le niveau de réalisation des activités et de l’entraînement (indicateur 5.1) La performance en matière de préparation des forces est contrastée. Elle a été conditionnée par les engagements opérationnels qui ont entraîné une dispersion des forces en opérations extérieures, au-delà des hypothèses prévues par le Livre blanc. Cette dispersion géographique associée à des théâtres d’engagement difficiles, qui entraînent une usure prématurée des matériels, a mobilisé des capacités et des ressources au détriment d’une préparation opérationnelle optimisée.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 107 -->
 
 Armée de terre : L’armée de terre a dépassé la prévision initiale (+1 JPO) à 84 journées de préparation opérationnelle. Néanmoins, la remontée progressive à compter de 2016 vers la norme de 90 JPO prévue par la LPM reste nécessaire pour assurer l’entraînement optimal des forces et la pérennité des savoir-faire. La diminution de la préparation opérationnelle générique est dès lors compensée par un accroissement de la préparation opérationnelle spécifique des unités devant être engagées. Cette situation entraîne une fragilisation de certains savoir-faire. Dans le domaine aéronautique, le bilan 2014 est conforme à la prévision avec 156 heures de vol (hdv). Cette valeur demeure éloignée de la cible LPM (180 hdv) et masque des disparités entre types d’appareil et entre pilotes. Ainsi, une partie des heures est effectuée sur des appareils de substitution (l’entraînement est contraint par la faible disponibilité des matériels en métropole affectée par la priorité accordée aux opérations).
 
@@ -4064,7 +3962,6 @@ Disponibilité des matériels par rapport aux exigences des contrats opérationn
 Armée de terre : Concernant les matériels terrestres, l’effort consenti au profit des opérations extérieures se répercute sur la métropole. L’activité soutenue sur des théâtres exigeants accélère le vieillissement des matériels et amoindrit les capacités de réengagement immédiat. En effet, les conditions d’emploi du matériel sur les théâtres (Mali, République Centrafricaine) entraînent une attrition significative et accélèrent leur vieillissement. La régénération du matériel de retour d’opération constitue l’effort principal des années à venir. Elle devrait s’étaler sur les cinq prochaines années et constituera un facteur essentiel de la remontée de disponibilité attendue. Les principaux parcs sous tension sont les VAB (Véhicules de l’avant blindés), les blindés médians et les vecteurs logistiques. Concernant les moyens aériens, la disponibilité des parcs d’hélicoptères demeure sous le seuil critique malgré les efforts réalisés. Cette situation résulte de la saturation des capacités de l’outil de maintenance étatique et industriel conjugué à un manque de maturité des flottes de nouvelle génération au moment où celles-ci sont très sollicitées en opérations.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Marine : Concernant les matériels navals, la disponibilité du porte-avions est conforme aux prévisions et s’inscrit dans la préparation de l’arrêt technique majeur (en 2017). Les sous-marins nucléaires d’attaque (SNA) ont rencontré de nombreuses difficultés techniques qui n’ont finalement pas permis d’atteindre totalement les prévisions (69 %, soit -3 points). Le résultat des frégates (61 %) est conforme aux prévisions (arrêts techniques majeurs programmés sur frégates anti-aériennes, retrait du service actif de la F70 Dupleix). Enfin, concernant les autres bâtiments de la marine, l’année 2014 a été marquée par de nombreuses avaries sur les moyens de souveraineté et de présence.
 
@@ -4087,7 +3984,6 @@ Ainsi, en dépit d’une déflation globale du parc d’aéronefs et de la progr
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 109 -->
 
 Commentaires techniques
 
@@ -4138,7 +4034,6 @@ Taux d’influence de la France dans l’OTAN et l’UE (indicateur 6.2) Le taux
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -4185,7 +4080,6 @@ MCO terrestre :
 Les données financières sont constituées des charges directes de la fonction MCO terrestre sur le programme 178. Les données relatives aux personnels sont issues des outils de description des organisations du ministère de la défense (définition du périmètre), ainsi que des SIRH (effectifs en organisation). Leur valorisation s’effectue sur la base de coûts standards (mémento des coûts moyens de la direction des affaires financières). Les données relatives aux activités techniques et opérationnelles correspondent au poste de dépenses « Entretien programmé des matériels du domaine terrestre » et aux charges de fonctionnement en lien avec le matériel terrestre rattachés au programme 178. Enfin, la valeur du dénominateur correspond au nombre d’équipements nécessaires à l'engagement opérationnel calculé sur la base de la « quantité théorique totale » (DUO) de matériels inscrits au référentiel opérationnel commun par jours de préparation opérationnelle (données fournies par l’armée de terre). Le traitement est exécuté à partir des restitutions de CHORUS directement déversées sur les services bénéficiaires relevant de la fonction MCO terrestre.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 111 -->
 
 MCO naval :
 
@@ -4214,7 +4108,6 @@ Marine : MCO naval. Le résultat 2014 est conforme à la prévision initiale mai
 Armée de l’air : MCO aéronautiques. L’augmentation globale du coût à l’heure de vol des aéronefs des armées résulte d’une activité aérienne inférieure aux prévisions et de l’influence des OPEX qui viennent augmenter sensiblement le coût à l’heure de vol des aéronefs déployés (crédits DA OPEX).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4298,12 +4191,10 @@ Armée de l’air : MCO aéronautiques. L’augmentation globale du coût à l�
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 113 -->
 
 Consommations sur le titre 4 : 1 552
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p114-t256 pages=114-115 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -4383,12 +4274,10 @@ Consommations sur le titre 4 : 1 552
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 115 -->
 
 Consommations sur le titre 4 : 1 552
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4462,12 +4351,10 @@ Consommations sur le titre 4 : 1 552
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 117 -->
 
 Consommations sur le titre 4 : 1 923
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p118-t256 pages=118-119 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -4539,12 +4426,10 @@ Consommations sur le titre 4 : 1 923
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 119 -->
 
 Consommations sur le titre 4 : 1 923
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p120-t237 pages=120 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4578,7 +4463,6 @@ Consommations sur le titre 4 : 1 923
 (*) y.c. FDC et ADP
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 121 -->
 
 <!-- tableau id=p121-t237 pages=121 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4591,7 +4475,6 @@ Consommations sur le titre 4 : 1 923
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4638,7 +4521,6 @@ Consommations sur le titre 4 : 1 923
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 123 -->
 
 <!-- tableau id=p123-t138 pages=123 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -4699,7 +4581,6 @@ Consommations sur le titre 4 : 1 923
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p124-t232 pages=124 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4710,7 +4591,6 @@ Consommations sur le titre 4 : 1 923
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 125 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -4733,7 +4613,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4815,7 +4694,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 127 -->
 
 <!-- tableau id=p127-t601 pages=127 -->
 - **Titre** : (*) hors FDC et ADP pour les montants de la LFI
@@ -4840,7 +4718,6 @@ Le solde des amendements apportés au PLF 2014 pour le programme 178 s’élève
 [^17]: 17 792 717
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Titre 2 -8,0 M€ d’amendement négatif sur les crédits de masse salariale, lié à un ajustement technique en raison d’une modification de la réglementation (réduction de 0,15 point du taux de cotisations familiales en 2014) ;
 
@@ -4871,7 +4748,6 @@ Titre 2 Néant Hors titre 2 Le solde des virements s’élève à 16,4 M€ en A
 - 3,4 M€ en AE et en CP en provenance du programme 144 « Environnement et prospective de la politique de défense » ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 129 -->
 
 Virements sortants :
 
@@ -4900,7 +4776,6 @@ Titre 2 Le rattachement des fonds de concours et attributions de produits s’é
 - des produits de cession de biens mobiliers (24,1 M€) ; La diminution de la recette de 11,9 M€ par rapport au montant inscrit au PAP (323,9 M€) est due principalement à des moindres rattachements : -10,6 M€ sur l’activité du SSA ; -31,3 M€ sur les cessions de biens mobiliers ; -6,5 M€ prévus au titre de reversement par les entreprises d'une fraction de la taxe d'apprentissage pour des actions de formations ; -4,5 M€ prévus au titre de remboursements de dépenses supplémentaires engagées par les armées, à l'occasion de leur participation à des missions non spécifiques; Ces moindres rattachements ont été compensés par une hausse de +39,5 M€ pour les rémunérations de divers services rendus par le ministère de la défense en métropole, dans les collectivités d’outre-mer et à l’étranger.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p130-t150 pages=130 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4936,7 +4811,6 @@ Un mouvement de fongibilité asymétrique d’un montant de 17,8 M€ en AE et e
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 131 -->
 
 <!-- tableau id=p131-t114 pages=131 -->
 | Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
@@ -4990,7 +4864,6 @@ Entre 2002 et 2014, le ministère de la défense a rendu 60 000 ETPT soit près 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En 2014, le nombre d'emplois recule de 7 453 ETPT contre 7 119 programmés en PAP du fait des mesures significatives de régulation demandées aux armées (lesquelles relèvent principalement du P178) pour compenser les moindres départs sur l'ensemble du ministère.
 
@@ -5036,7 +4909,6 @@ Ce tableau se lit de la manière suivante : sur le programme 178, les effectifs 
 Toutes les données de flux sont issues des systèmes d’information des ressources humaines du ministère de la défense.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 133 -->
 
 <!-- tableau id=p133-t140 pages=133 -->
 - **Titre** : 1 – Réalisation de sorties en 2014
@@ -5087,7 +4959,6 @@ Le nombre de sorties recensées en 2014 est inférieur de 16 % au nombre de sort
 Si le volume de recrutement est en baisse par rapport aux prévisions, le phénomène s'observe exclusivement sur le personnel militaire, conséquence des mesures de régulation opérées par les gestionnaires militaires (P178) pour respecter les cibles. Pour le personnel civil, le volume de recrutement est globalement conforme mais présente une distorsion catégorielle entre les catégories B et C par rapport aux prévisions, qui est toutefois cohérente avec la réalisation observée en 2013.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les écarts observés sur les « autres entrées » tiennent aux difficultés de programmation des flux liés à la mobilité inter-programmes et des retours des positions hors PMEA.
 
@@ -5131,7 +5002,6 @@ En 2014, ces dépenses sont supérieures de 35,7% au montant programmé en PAP, 
 Afin de permettre l'adaptation du ministère de la défense aux nouvelles missions qui lui sont dévolues à la suite des orientations définies dans le cadre des Livres blancs successifs, un dispositif d'accompagnement social du personnel est mis en œuvre afin de faciliter les réorganisations. Ce plan d'accompagnement social des restructurations comprend des mesures d'aide à la mobilité et des mesures d'incitation au départ.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 135 -->
 
 Les crédits destinés au financement des mesures d'accompagnement du personnel civil sont regroupés sur le programme 212 « Soutien de la politique de défense » au sein de l’action 10. En fonction des besoins, une partie de ces crédits a été mobilisée en faveur du personnel civil du programme 178. Pour le personnel militaire, les crédits destinés au financement d'un pécule modulable d'incitation au départ, de l’indemnité spécifique de préparation à la reconversion, du complément forfaitaire de l’indemnité pour charges militaires et de l’allocation à la mobilité du conjoint sont regroupés au programme 178 « Préparation et emploi des forces » pour 105,92 M€, au programme 146 « Équipement des forces » et au programme 212 « Soutien de la politique de défense ».
 
@@ -5186,7 +5056,6 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p136-t264 pages=136 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5251,7 +5120,6 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 [^4]: 4 048 409
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 137 -->
 
 Entre 2013 et 2014, le coût d'entrée de l'ensemble des catégories de personnels a reculé à l'exception des coûts d'entrée des catégories A (+ 0,7%), des officiers (+ 10 %) et des sous-officiers (+ 4,2 %) et, dans une moindre mesure, des volontaires. Le coût d'entrée des catégories A reste supérieur au coût déterminé en construction de + 7 %. Les coûts de sortie sont en baisse pour tous les personnels à l'exception des ouvriers d'Etat, très légèrement en augmentation.
 
@@ -5316,7 +5184,6 @@ Entre 2013 et 2014, le coût d'entrée de l'ensemble des catégories de personne
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le coût de l'exécution en 2014 du plan catégoriel au profit du personnel du ministère de la défense rémunéré sur le programme 178 s'est élevé à 31,701 M€. Les principales mesures mises en œuvre portent, pour les militaires, sur la troisième annuité de la transposition du nouvel espace statutaire aux sous-officiers et la réforme de la majoration familiale à l'étranger, et, pour les civils, sur la mise en œuvre de la revalorisation de la grille et du nouveau régime indemnitaire RIFSEEP des catégories C.
 
@@ -5353,7 +5220,6 @@ Par ailleurs, le montant de la cotisation employeur est de :
 - 26,94 M€ au Fonds national d’aide au logement (FNAL), -272,14 M€ à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,25 %).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 139 -->
 
 <!-- tableau id=p139-t150 pages=139 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -5376,7 +5242,6 @@ La rubrique « autres prestations sociales » comprend les éléments suivants :
 ### AUTRES COÛTS SYNTHÉTIQUES
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS
 
@@ -5433,7 +5298,6 @@ La rubrique « autres prestations sociales » comprend les éléments suivants :
 Précision méthodologique La présentation des crédits et des dépenses fiscales rend compte des données d’exécution issues du SIFE Chorus, intégrant les retraits d’engagement et les rétablissements de crédits. La justification au premier euro a quant à elle vocation à traduire le contenu physique de chaque opération, lequel peut également être financé par des ressources exceptionnelles (CAS « Fréquences », CAS « Immobilier », PIA, etc.), d’où certains écarts avec les consommations issues de Chorus.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 141 -->
 
 <!-- tableau id=p141-t161 pages=141 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5469,7 +5333,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5480,7 +5343,6 @@ Un écart résiduel demeure avec les consommations nettes :
 - du fait de retraits d'engagement antérieur hors tranches fonctionnelles (REJB) non réutilisés (92,8 M€)
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 143 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5528,7 +5390,6 @@ Un écart résiduel demeure avec les consommations nettes :
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 10 Emploi des forces
 
@@ -5571,7 +5432,6 @@ Outre les mesures décrites au PLF 2014, la sous-action 10 a connu, en gestion, 
 Les crédits d’activités opérationnelles de la sous-action 10 financent principalement les dépenses de préparation et d’emploi, hors opérations extérieures et missions intérieures, des organismes interarmées et des postes permanents à l'étranger (PPE).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 145 -->
 
 <!-- tableau id=p145-t140 pages=145 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -5620,7 +5480,6 @@ L’écart sur cette OB par rapport à la LFI est de +1,1 M€ en AE et de -2,7 
 Les crédits de fonctionnement et d’activités spécifiques de la sous-action 10 financent les contributions de la France au fonctionnement de l'OTAN hors opérations extérieures, certaines subventions versées à l’UE, la coopération régionale des forces de présence et de souveraineté, la communication et les relations publiques des organismes interarmées et des postes permanents à l'étranger (PPE) opérationnels, et les formations réalisées par la DEMS ou effectuées au profit des personnels de l’état-major des armées (EMA) et des organismes interarmées (OIA).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p146-t152 pages=146 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -5667,7 +5526,6 @@ La moindre consommation par rapport aux prévisions (0,3 M€ en AE et 0,3 M€ 
 Les dépenses de formation sont légèrement supérieures aux prévisions (0,2 M€ en AE et 0,1 M€ en CP) en raison de l’abondement des crédits provenant du MAE pour les stagiaires étrangers.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 147 -->
 
 ### OPERATION STRATEGIQUE : EAC (EQUIPEMENTS D'ACCOMPAGNEMENT ET DE COHERENCE)
 
@@ -5713,7 +5571,6 @@ La somme totale des appels de contribution OTAN en FAS et en EAC est donc égale
 - des dépenses plus importantes que prévues pour l’équipement des états-majors et organismes interarmées (+0,7 M€ en AE et +0,4 en CP), qui font suite notamment à de l’achat de matériels pour un détachement d’instruction opérationnel avec la Tunisie, mis en place inopinément en 2014.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 11 Renseignement d'intérêt militaire
 
@@ -5740,7 +5597,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 OB « activités et entraînement des forces » L’écart entre la prévision et l’engagement (+0,2 M€) est essentiellement dû à la réalisation d’études permettant d’identifier les capacités opérationnelles étrangères. Le dépassement en CP (+0,33M€) s’explique par l’augmentation des engagements et l’existence d’un reste à payer sur cette OB.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 149 -->
 
 OB « déplacement et transport » La consommation constatée en AE se révèle globalement conforme aux prévisions du PAP 2014, l’écart entre la prévision et l’engagement (+0,16M€) est dû à l’intense activité de la DRM compte tenu du contexte international. La consommation des CP constatée est globalement conforme aux prévisions du PAP 2014. L’écart entre la prévision et la consommation s’explique principalement par l’intense activité de la DRM compte tenu du contexte international.
 
@@ -5765,7 +5621,6 @@ OB  « soutien des ressources humaines » La sous-consommation en AE et CP se ju
 Cette OS, créée en 2014, regroupe l’ensemble des dépenses liées aux acquisitions et à l’entretien des matériels dédiés au renseignement d’intérêt militaire.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En AE, les consommations sur l’OS se sont révélées globalement conformes aux prévisions. Le physique décrit au PAP 2014 a donc pu être réalisé tel qu’envisagé. En CP, la surconsommation s’explique par la prise en compte des restes à payer issus des gestions précédentes.
 
@@ -5802,7 +5657,6 @@ Les actions de la direction interarmées des réseaux d’infrastructure et des 
 Les crédits d’activités opérationnelles de la DIRISI sont directement liés à l’exécution de sa mission.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 151 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -5819,7 +5673,6 @@ Les crédits de l’opération stratégique « Fonctionnement et activités spé
 Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 OB « mobilité des personnels » Cette OB supporte les dépenses liées aux changements de résidence du personnel civil. Dans un contexte de diminution des effectifs, les mutations non programmées d’agents affectés outre-mer sont à l’origine de la forte augmentation des dépenses de cette OB.
 
@@ -5838,7 +5691,6 @@ OB « soutien des ressources humaines » La surconsommation de cette opération 
 Les activités liées à cette opération stratégique permettent à la DIRISI d’investir pour mettre à disposition des réseaux de télécommunication adaptés aux besoins des organismes soutenus et accompagner les investissements SIC liés à la réforme globale du ministère de la défense.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 153 -->
 
 OB « délivrer SIC » Cette OB comprend deux activités, « délivrer SIC MINDEF » et « délivrer SIC INTERARMEES ». Depuis 2013, la DIRISI assure le soutien des systèmes d’information et de communication au profit du service industriel aéronautique (SIAé). Cette dépense, portant sur l’OB « Ingéniériser », a imposé de contraindre les engagements du plan de renouvellement bureautique. Par ailleurs, la mise en place de la nouvelle architecture technique (NAT) de Chorus a généré des retards dans la liquidation des factures qui n’ont pas permis leur paiement avant la fin de la gestion, d’où la sous-consommation de CP constatée. OB « exploiter » Dans le cadre du projet offrant une solution de mobilité de l'Intradef de l'opérateur du ministère de la défense (SMOBI), le choix d’acquisition de licences englobant le maintien en condition opérationnelle a permis une moindre dépense sur cette OB. OB « ingénieriser » Cette opération budgétaire finance les études concernant la réalisation d’expertises et de conseils sur des projets ministériels. A ce titre, la DIRISI assurant depuis 2013 le soutien des SIC du SIAé, cette OB supporte les avances faites à son profit et donnant lieu à facturation interne pour remboursement. Le décalage temporel entre l’avance et la facturation explique la surconsommation sur cette OB. La surconsommation en CP est due aux paiements des prestations d’AMOA initiées en 2013 et dont la réalisation a été achevée cette année. OB « sécuriser » Les crédits de cette opération budgétaire sont utilisés pour satisfaire les objectifs de la capacité « Sécuriser » en améliorant la couverture des outils de cybersécurité déployés ou en cours de déploiement au sein du ministère. Cette activité, indispensable à la montée en puissance de la cyberdéfense du ministère de la défense, a supporté fin 2013 une commande de matériels de chiffrement de l’OTAN qui a été payée au début de la gestion 2014 expliquant ainsi la surconsommation de CP constatée. OB « transporter » Cette OB permet d’assurer le raccordement de l’ensemble du MINDEF aux réseaux mis en œuvre par la DIRISI. Les consommations se sont révélées conformes aux prévisions. OB « soutenir » Cette OB finance notamment le service logistique de livraison et d’installation des postes de travail (COBALT). En effet, depuis la mise en place de la régie rationalisée courant 2013, les matériels sont livrés sur un site unique, le centre national de soutien opérationnel (CNSO) d’Orléans pour être mis en configuration avant acheminement au destinataire final. Or, le gel du plan de renouvellement bureautique en 2013 a eu un impact sur les livraisons 2014 induisant un glissement des besoins logistiques, ce qui a eu pour conséquence une moindre consommation de CP. OB « DIRISI-Restructurations » Les crédits de cette opération budgétaire sont répartis en quatre activités : Exploiter / restructurations, Infogérer / restructurations (engagée sur tranche fonctionnelle), Sécuriser / restructurations et Transporter / restructurations. La sous-consommation en CP de cette OB est liée à la sous-consommation d’AE sur la tranche fonctionnelle induite par la décision de reporter, pour des raisons d’efficacité, une partie de l’outil de contrôle des systèmes d’information métier (hyper vision opérationnelle) en 2015. La mise en place de la nouvelle architecture technique (NAT) de Chorus a également eu un impact sur la consommation de CP de cette OB.
 
@@ -5851,7 +5703,6 @@ OB « délivrer SIC » Cette OB comprend deux activités, « délivrer SIC MINDE
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPERATION STRATEGIQUE : EPM (ENTRETIEN PROGRAMME DES MATERIELS)
 
@@ -5901,7 +5752,6 @@ Les consommations correspondent aux recettes obtenues par la DIRISI suite à la 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 155 -->
 
 ### AUTORISATIONS D'ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€)
 
@@ -5937,7 +5787,6 @@ Les consommations correspondent aux recettes obtenues par la DIRISI suite à la 
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p156-t150 pages=156 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5978,7 +5827,6 @@ Outre ces opérations, l’année 2014 a également été marquée par :
 - la participation importante aux missions sur le territoire national, qui a représenté sur l’année une moyenne journalière de 1 176 soldats engagés ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 157 -->
 
 - les nombreuses participations aux commémorations, aux fêtes nationales (14 juillet et 11 novembre) et aux anniversaires des débarquements de Normandie (6 juin) et de Provence (15 août) ;
 
@@ -6010,7 +5858,6 @@ OB « Activités et entrainement des forces » Les consommations sur cette OB se
 OB relatives aux carburants opérationnels La sous-consommation constatée sur l’OB « carburants opérationnels hors carburéacteur et combustibles de navigation » (-3,9 M€ en AE, -3,8 M€ en CP) s’explique par des tarifs de facturation des produits pétroliers inférieurs aux hypothèses de construction budgétaire du projet annuel de performance 2014.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Volumes et montants facturés en 2014 :
 
@@ -6033,7 +5880,6 @@ L’opération stratégique « Fonctionnement et activités spécifiques » regr
 La mise en œuvre du plan d’actions du service du commissariat des armées (contrôle du cubage, demande de devis supplémentaires…) combinée à l’augmentation des durées d’affectations outre-mer et à l’étranger (de 2 à 3 ans) a permis une maîtrise des dépenses des frais de mutation pour 2014 (-2,3 M€ en AE ; -2,2 M€ en CP).
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 159 -->
 
 OB « Subventions et transferts » : La sous-consommation en AE et CP (-2,7 M€) s’explique par des appels de fonds des comités financiers des organismes internationaux inférieurs aux prévisions. Cette diminution des contributions résulte d’un report des investissements et l’annulation de certaines activités d’entraînement. Certains pays membres ont demandé une diminution des contributions à verser compte tenu de leur situation budgétaire.
 
@@ -6056,7 +5902,6 @@ OB « Soutien des ressources humaines » : La surconsommation en AE de cette OB 
 Les crédits d’entretien programmé des matériels permettent d'acquérir les rechanges ou les prestations nécessaires au soutien des forces terrestres. En 2014, en ce qui concerne les matériels tactiques, ils couvrent principalement l'approvisionnement des stocks de rechanges, les réparations ou les prestations de service dans l’industrie privée, les opérations de rénovation, l'acquisition des lots techniques (piles, batteries, pneumatiques, peintures) et les marchés d'élimination.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 OB « Démantèlement milieu terrestre »    : L’effort de démantèlement a été maintenu en 2014 (+1,7 M€). Il a porté, d’une part, sur l’élimination de matériels terrestres dont les parcs sont retirés du service et, d’autre part, sur les opérations de démantèlement des munitions de lance-roquettes multiples, dont les dépenses ont été imputées sur cette OB en lieu et place de l’OB « EPM des munitions terrestres ».
 
@@ -6089,7 +5934,6 @@ ACT « EPM matériel terrestre : Leclerc »   : La sous-consommation en AE (-22,
 La sous-consommation en CP (-11,4 M€) résulte de la sous-consommation en AE sur cette activité en 2013 (-11,5 M€ en AE)
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 161 -->
 
 ACT EPM matériel aéroterrestre : NH90 L’écart constaté en AE (19,1 M€) résulte des :
 
@@ -6118,7 +5962,6 @@ Le montant affecté en AE correspond au plan annuel de réparation 2015 notifié
 Cette opération stratégique regroupe les crédits destinés à doter le personnel de l’armée de terre des effets et du matériel technique adaptés à leurs conditions d’engagement. Ces crédits conditionnent les nécessaires adaptations du paquetage au regard du durcissement des engagements auxquels sont confrontées les unités déployées sur les théâtres d’opérations extérieures et contribuent également à favoriser la politique de recrutement et de fidélisation de l’armée de terre.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Dans le cadre des réformes menées par les armées, le ministre de la défense a confié le 24 octobre 2013 à la direction centrale du commissariat des armées la responsabilité de conduire le projet de modernisation des fonctions « habillement et équipement du combattant ».
 
@@ -6149,7 +5992,6 @@ Le périmètre des équipements d’accompagnement et de cohérence (EAC) recouv
 - pour 8 % des crédits de paiement, les dépenses de soutien de l’homme, comprenant principalement les matériels techniques de vie en campagne (moyens froids, moyens de cuisson, stockage de l’eau, climatisation, chauffage, hygiène..). Ces crédits ont été transférés en entrée de gestion au service du commissariat des armées.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 163 -->
 
 L’écart constaté en AE (26,7 M€) entre la LFI et l’exécution s’explique de la façon suivante :
 
@@ -6178,7 +6020,6 @@ Ouverte en 2010, cette tranche fonctionnelle correspond à l’opération d’ac
 La répartition des fonds de concours, des attributions de produits réalisés et des ressources extrabudgétaires est la suivante :
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le produit des cessions de mobiliers, le reversement par les entreprises de la taxe d’apprentissage, les remboursements des actions de formation dispensées pour des stagiaires d’autres services de l’État ou d’États étrangers ont été conformes aux prévisions. L’écart entre la prévision du PAP 2014 et la consommation s’explique principalement par la non obtention de 15 M€ de ressources exceptionnelles prévues en construction budgétaire.
 
@@ -6204,7 +6045,6 @@ EAC
 ECHEANCIER DES PAIEMENTS (EN M€)
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 165 -->
 
 <!-- tableau id=p165-t162 pages=165 -->
 - **Titre** : ACTION N° 03 Préparation des forces navales
@@ -6253,7 +6093,6 @@ ECHEANCIER DES PAIEMENTS (EN M€)
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -6284,7 +6123,6 @@ L’opération stratégique « activités opérationnelles » regroupe les dépe
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 167 -->
 
 OB « Activités et entraînement des forces » Un engagement anticipé de 17 M€ avait été réalisé fin 2013 pour garantir les affrètements des moyens de sauvegarde maritime au titre de 2014. Le besoin 2014 a donc été diminué et les ressources  disponibles ont permis de compenser l’absence de recettes non fiscales (RNF) destinées à l’acquisition de munitions sur l’OP « EAC-AFAM ». Par ailleurs, une baisse de 2 M€ sur les dépenses d’escale a pu être réalisée par une forte contrainte imposée aux unités. La sous-consommation des CP résulte essentiellement des réductions de besoins telles que la réduction des dépenses d’escales que le BOP s’est imposé.
 
@@ -6314,7 +6152,6 @@ La surconsommation en volume de carburéacteur est liée à l’importante activ
 OB Déplacement et transports Les dépenses de frais de déplacement ont été réduites (-2,8 M€ en AE et CP) grâce à une stricte limitation des missions. La politique menée par la marine depuis plusieurs années atteint toutefois ses limites car la réduction des frais de déplacements a des conséquences importantes telles que le renoncement à des activités à caractère interallié (impact sur plusieurs exercices « Mare Aperto » en Italie, « Sword Fish » et « Deep Blue » en Angleterre et « Northern Cost » et « Balltops » en Allemagne). Les crédits ainsi dégagés ont été réalloués à l’OS « EAC » en vue de reconstituer les stocks de munitions.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPERATION STRATEGIQUE : FONCTIONNEMENT ET ACTIVITÉS SPÉCIFIQUES
 
@@ -6344,7 +6181,6 @@ OB « Fonctionnement courant » La sous-consommation constatée sur cette OB (-6
 OB « Soutien des ressources humaines » L’augmentation des dépenses de recrutement par rapport aux prévisions (+2,1 M€ en AE) répond à un objectif d’attractivité de la marine afin de maintenir la qualité des équipages et garantir la sélectivité dans des métiers qui ne correspondent plus aux standards actuels de la société civile, en particulier dans les filières embarquées. Les dépenses de formation ont également fait l’objet d’un effort particulier et s’inscrivent dans la dynamique d’adaptation des marins et des équipages en cohérence avec les exigences des nouvelles filières d’emploi. La sous-consommation des CP (-1,5 M€) résulte d’une insuffisance de crédits en fin d’année.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 169 -->
 
 ### OPERATION STRATEGIQUE : DISSUASION
 
@@ -6384,7 +6220,6 @@ OB « Démantèlement milieu naval » La hausse du besoin dans le cadre du march
 OB « EPM flotte navale » En dépit d’un abondement de crédits au titre du remboursement des surcoûts OPEX, l’OB a sous-consommé en AE et CP du fait notamment du report à 2015 de la notification du marché relatif au maintien en condition opérationnelle des BPC/TCD initialement prévu au 2nd semestre 2014.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 OB « EPM munitions navales » En raison de difficultés à contractualiser, plusieurs opérations prévues ont été reportées à 2015, dont notamment :
 
@@ -6422,7 +6257,6 @@ ACT « EPM aéronautique navale : RAFALE » Les reports sur 2015 du marché LORC
 Les affectations 2014 sont relatives au « plan annuel de réparations » 2015 confié au SIAé.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 171 -->
 
 ### OPERATION STRATEGIQUE : EPP (ENTRETIEN PROGRAMME DU PERSONNEL)
 
@@ -6467,7 +6301,6 @@ L’écart sur les CP provient pour l’essentiel du différentiel sur les fonds
 La répartition des fonds de concours, des attributions de produits réalisés et des ressources extrabudgétaires est la suivante :
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Niveau Prévision PAP Consommation Ecart Consommation /
 
@@ -6506,7 +6339,6 @@ L’écart résulte de :
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 173 -->
 
 <!-- tableau id=p173-t136 pages=173 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS (EN M€)
@@ -6573,7 +6405,6 @@ Total écarts
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p174-t138 pages=174 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6622,7 +6453,6 @@ L’opération stratégique « Activités opérationnelles » regroupe les resso
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 175 -->
 
 OB « Activité et entrainement des forces » L’écart entre l’exécution et les prévisions LFI (+13 M€ en AE et +8 M€ en CP) s’explique par :
 
@@ -6665,7 +6495,6 @@ L’opération stratégique « Fonctionnement et activités spécifiques » regr
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 OB « Mobilités des personnels » Les dépenses de frais de mutation sont légèrement supérieures aux prévisions LFI (+ 1 M€). La mise en œuvre de mesures restrictives en matière de ressources humaines (allongement de la durée des affectations outre-mer et à l’étranger de 2 à 3 ans) combinée aux mesures fortes de contrôle des prestations de déménagement des militaires mutés outre-mer (définition d’un coût moyen par mètre cube, contrôle du cubage, demande d’un troisième devis en cas d’incohérence avec les prix du marché) par le service du commissariat des armées a permis une réduction de ces dépenses par rapport à 2013.
 
@@ -6690,7 +6519,6 @@ OB « Soutien des ressources humaines » La sous-consommation constatée sur cet
 L’écart en AE entre la consommation et la prévision résulte d’imputations opérées en gestion sur l’OS EPM. En effet, compte tenu de la structuration des marchés pouvant concerner plusieurs types d’aéronef, il est parfois délicat de répartir les engagements relevant de l’activité « nucléaire » de ceux relevant de l’activité « conventionnelle » pour les aéronefs concernés par l’OS « Dissuasion » (C135FR et Mirage 2000N), notamment pour des rechanges identiques. L’exécution reste néanmoins globalement conforme aux prévisions et les opérations d’entretien prévues ont été effectuées. En CP, la consommation a été majorée par le paiement en 2014 de factures qui n’avaient pu être réglées fin 2013.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 177 -->
 
 ### OPERATION STRATEGIQUE : EPM (ENTRETIEN PROGRAMME DES MATERIELS)
 
@@ -6743,7 +6571,6 @@ Les principales commandes passées sur l’OB « EPM flottes aériennes » (enga
 - le MCO des avions écoles : 110,88 M€ ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - le MCO SIC : 64,69 M€ ;
 
@@ -6789,7 +6616,6 @@ Cette opération stratégique comprend trois OB :
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 179 -->
 
 Dans le cadre des réformes menées par les armées, le ministre de la défense a confié le 24 octobre 2013 à la direction centrale du commissariat des armées la responsabilité de conduire le projet de modernisation des fonctions « habillement et équipement du combattant ». Compte tenu de cette décision, prise postérieurement aux travaux d’élaboration du PAP 2014, les ressources liées à l’habillement, au soutien de l’homme et aux vivres opérationnels ont été transférées en gestion au sein de la sous-action 5-85 « Service du commissariat des armées ». Afin de faciliter ce transfert, le paiement des commandes antérieures à 2014 a été maintenu sur les actions et sous-actions d’origine tandis que les nouveaux engagements et les paiements qui leur sont liés ont été imputés sur la sous-action 5-85. Quelques engagements ont cependant été effectués pour des raisons techniques liées à l’exécution des marchés anciens.
 
@@ -6819,7 +6645,6 @@ Les écarts en AE et CP entre l’exécution et les prévisions se montent respe
 Les ressources non fiscales présentent un écart de -11,9 M€ entre l’exécution et les prévisions. Cela résulte de l’absence des ressources attendues de la vente de matériels majeurs programmées dans le projet de loi de finance 2014.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p180-t148 pages=180 -->
 - **Titre** : SYNTHESE ACTION 4
@@ -6872,7 +6697,6 @@ Les ressources non fiscales présentent un écart de -11,9 M€ entre l’exécu
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 181 -->
 
 <!-- tableau id=p181-t162 pages=181 -->
 - **Titre** : ACTION N° 05 Logistique et soutien interarmées
@@ -6922,7 +6746,6 @@ Les ressources non fiscales présentent un écart de -11,9 M€ entre l’exécu
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 80 Fonction santé
 
@@ -6961,7 +6784,6 @@ Enfin, le SSA a d'une part été fortement engagé pour le soutien des opératio
 Les activités opérationnelles concernent l’essentiel de l’activité « cœur de métier » du SSA, avec notamment le fonctionnement hospitalier, la recherche, une fonction SIC unifiée, optimisée, ainsi que les approvisionnements en produits de santé.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 183 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -6978,7 +6800,6 @@ OB « Soutien santé – fonctionnement et activités » : Cette opération budg
 OB « Soutien santé – ravitaillement » : Cette opération budgétaire supporte les dépenses relatives à l'acquisition des produits pharmaceutiques, des produits dérivés du sang, des dispositifs médicaux implantables ainsi que des produits et fournitures à usage hospitalier nécessaires à l'activité de soins, tant des HIA que des centres médicaux des armées et des structures de soins déployées à l’étranger. Ce poste est donc directement corrélé au niveau d'activité. L’exécution 2014 en AE et CP est supérieure à la prévision LFI. Cette surconsommation résulte d’une activité hospitalière et médicale supérieure à la prévision LFI nécessitant l’achat de produits de ravitaillement supplémentaires.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Ces dépenses ont été financées par un redéploiement de ressources issues de l'OS EAC.
 
@@ -6999,7 +6820,6 @@ L’exécution en AE 2014 est légèrement inférieure à la prévision (-1,1M�
 OB « Mobilité des personnels » Cette OB affiche en 2014 une consommation légèrement supérieure à la prévision de 0,3 M€, mais une baisse substantielle de 1,1 M€ par rapport à 2013, à la suite des efforts de rationalisation du plan annuel de mutations ayant conduit à une diminution sensible de celles-ci.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 185 -->
 
 OB « Communication et relations publiques » Cette OB regroupe les dépenses relatives aux abonnements aux revues médicales et techniques, aux frais de représentations et aux actions de communication. L’exécution 2014 est supérieure de 0,3 M€ à la prévision malgré une politique volontariste de rationalisation des opérations de communication. Cette évolution s’explique par les actions indispensables qui ont été menées afin de présenter le modèle SSA 2020 aux personnels et de sensibiliser ces derniers à la transformation d’ampleur du Service.
 
@@ -7028,7 +6848,6 @@ OB « Soutien des matériels communs » Cette opération budgétaire regroupe le
 OB « Soutien des ressources humaines » Cette activité regroupe les activités « formation et instruction » et « soutien de la formation et de l’instruction ». Le léger dépassement constaté (+0,6 M€) s’explique par la montée en rythme de croisière du développement professionnel continu (DPC), rendu obligatoire par l’article 59 de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires. En raison de cette obligation législative de maintien à niveau des connaissances et des compétences des praticiens et du personnel paramédical, ainsi que du coût très élevé de ces formations spécifiques santé, cette dépense est difficilement compressible.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 OB « Prestations intellectuelles » Cette opération budgétaire, non prévue au PAP 2014, concerne essentiellement les dépenses dédiées aux marchés d’assistance et d’accompagnement du SSA dans la mise en œuvre du projet de service. Ces dépenses (1,1 M€) ont été financées par un redéploiement de ressources d’autres OB (soutien courant des structures).
 
@@ -7059,7 +6878,6 @@ L’exécution 2014 est inférieure à la prévision (-33,7 M€ en AE et -29,6 
 La répartition des fonds de concours, des attributions de produits réalisés et des ressources extrabudgétaires est la suivante :
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 187 -->
 
 Le montant des attributions de produits (ADP) au titre de 2014 a été de 503 M€ et est inférieur de près de 30 M€ à la prévision (532 M€). Compte tenu de la clé de répartition appliquée à ces recettes entre le T2 et le HT2, cette diminution s’est traduite par une baisse de 10 M€ sur le HT2. Celle-ci s’explique par :
 
@@ -7092,7 +6910,6 @@ Cette sous-action a fait l’objet de deux atténuations de dépenses :
 Cette opération stratégique regroupe les crédits destinés à l’alimentation et au fonctionnement relatif aux activités du SEA.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -7111,7 +6928,6 @@ Cette opération stratégique est constituée exclusivement de l’activité « 
 Autorisations d’engagement et crédits de paiement
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 189 -->
 
 La sous-consommation apparente sur cette OB résulte de deux rétablissements de crédits issus du compte de commerce, d’une part dans le cadre du retour du différentiel (1,1 M€) et, d’autre part, au titre du remboursement d’un trop perçu provisionnel en 2013 (0,5 M€). Les dépenses réelles sur cette OB s’élèvent donc à 2,2 M€. L’écart de 0,4 M€ résulte de la surestimation de l’appel à provision 2014, calculé sur la consommation antérieure du service.
 
@@ -7152,7 +6968,6 @@ Les principaux postes de dépenses sont :
 - des dépenses d’équipement dans la fonction « stockage » : 1,2 M€ ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - des dépenses d’équipement dans la fonction « avitaillement » : 0,2 M€ ;
 
@@ -7179,7 +6994,6 @@ En 2014, les véhicules réformés du SEA ont été vendus à hauteur de 0,96 M�
 Les ressources gérées par les commandants des bases de défense (BdD) regroupent l’essentiel des moyens nécessaires à la vie courante des formations, permettant à la fois d’assurer leur soutien et de garantir leur capacité opérationnelle. Elles présentent de fortes rigidités, qu’il s’agisse du fonctionnement des infrastructures (chauffage, électricité, entretien locatif), des contrats de sous-traitance ou des dépenses effectuées en vertu de prescriptions réglementaires. Après un exercice 2013 marqué par une redotation budgétaire en fin de gestion à hauteur de 60 M€, l’exercice 2014 s’est caractérisé par une meilleure prise en compte de la réalité des besoins. Aussi, dès le début de la gestion 2014, le programme 178 a attribué une enveloppe complémentaire aux BdD en fixant un niveau de ressources, afin d’assurer une meilleure visibilité budgétaire et d’optimiser l’emploi de la ressource mise à disposition.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 191 -->
 
 La gestion 2014 a toutefois été marquée par la poursuite des efforts d’économie sur le périmètre des BdD engagés en 2013 et la recherche de la performance. Celle-ci passe notamment par le recours à des marchés pluriannuels, en particulier pour la passation de marchés d’énergie, afin d’obtenir des économies d’échelles dans le cadre de la stratégie d’achat du ministère. Il n’en demeure pas moins que le fonctionnement courant fait l’objet d’une grande vigilance, les crédits dont disposent les BdD se situant à un niveau calculé au plus juste.
 
@@ -7198,7 +7012,6 @@ Le contenu de cette opération stratégique est conforme à la description du pr
 Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### OB « Mobilité des personnels »
 
@@ -7243,7 +7056,6 @@ Cette OB porte 60 % des dépenses de la sous-action et regroupe les activités l
 Malgré un hiver particulièrement doux et une tendance baissière du prix du gaz, les dépenses d’énergie hors FOD ont augmenté de 2,8 M€ (hors AE pluriannuelle) du fait d’une hausse conséquente des taxes liées à ce segment à hauteur de 6,1 M€ (CSPE-contribution au service publique de l’électricité, TICGN-taxe intérieure sur la consommation de gaz naturel et TVA à 20 %).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 193 -->
 
 Des surcoûts à hauteur de 3,37 M€ ont également été identifiés dans les domaines de la sous-traitance sur l’activité « immobilier-fonctionnement courant des structures ». Ils concernent principalement les dépenses liées à l’entretien des espaces verts et au nettoyage pour pallier les réductions d’effectifs, ainsi que les dépenses en matière de collecte et traitement des déchets du fait du durcissement des normes (tri sélectif).
 
@@ -7266,7 +7078,6 @@ OB « soutien individuel » Dans le cadre des réformes menées par les armées,
 Compte tenu de cette décision, prise postérieurement aux travaux d’élaboration du PAP 2014, les ressources liées à l’habillement, au soutien de l’homme et aux vivres opérationnels ont été transférées en gestion au sein de la sous-action 5-85 « Service du commissariat des armées ». Afin de faciliter ce transfert, le paiement des commandes d’équipement de protection individuelle (EPI) antérieures à 2014  a été maintenu sur les actions et sous-actions d’origine tandis que les nouveaux engagements et les paiements relatifs à ces engagements ont été imputés sur la sous-action 5-85. Quelques engagements résiduels ont été réalisés sur les UO BdD avant le transfert effectif en gestion.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPERATION STRATEGIQUE : EAC (ÉQUIPEMENTS D’ACCOMPAGNEMENT)
 
@@ -7287,7 +7098,6 @@ La répartition des fonds de concours, des attributions de produits réalisés e
 Les ressources collectées au cours de l’exécution (RNF), sont quasiment conformes au niveau de prévision. Il s’agit à 82 % de recettes d’hébergement en milieu militaire, ainsi que de la récupération de charges dues au titre du logement familial et, à 18 %, de la facturation de prestation de services (dont coopération internationale).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 195 -->
 
 ### SOUS-ACTION N° 83 Soutiens complémentaires
 
@@ -7314,7 +7124,6 @@ OB « Alimentation » L’écart en AE et en CP avec les prévisions de la LFI (
 OB « Déconstruction nucléaire » Cette OB comprend les travaux de réhabilitation des sites de l’ancienne direction des centres d’expérimentation (DIRCEN) en Polynésie française (atolls de Mururoa et Hao). La consommation supplémentaire, pour un montant de 18,2 M€ d’AE, prend en compte l’engagement d’un marché pluriannuel relatif à l’installation et la gestion de la base vie du projet TELSITE. Ce projet concerne les travaux de mise à niveau des capacités de surveillance des pans coralliens de l’atoll de Mururoa. Les impératifs logistiques inhérents à l’installation de la base vie ont nécessité un engagement du contrat fin 2014 au lieu de 2015 afin de garantir la date de mise en service de la base en juin 2015, date de démarrage des travaux sur l’atoll.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Hors projet TELSITE, la consommation en AE est conforme aux prévisions LFI. Concernant les CP, la consommation inférieure aux prévisions s’explique par l’émission tardive de factures qui n’a pas permis un règlement en 2014.
 
@@ -7331,7 +7140,6 @@ OB « Compensatrice SNCF » Le montant prévisionnel de l’indemnité compensat
 OB « Prestations intellectuelles » L’augmentation de cette OB en AE et en CP (+0,5 M€) correspond à un avenant au marché d’assistance à maîtrise d’ouvrage (AMOA) portant sur l’élaboration d’un modèle optimisé de supply chain adapté aux activités opérationnelles des armées. Cet avenant -vise à élargir le périmètre d’étude du modèle de supply chain, d’approfondir les pistes d’optimisation du réseau logistique, de renforcer le pilotage stratégique du projet et de la conduite du changement.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 197 -->
 
 OB « Fonctionnement courant » Les dépenses réalisées sur cette OB correspondent majoritairement aux marchés subséquents pour le soutien postal des bases de défense à l’étranger. La hausse en AE et en CP de la consommation par rapport à la prévision en LFI (+2 M€) s’explique par la notification des deux derniers marchés subséquents prévus en 2013 et notifiés avec retard en mai 2014 pour les forces françaises de Djibouti et en octobre 2014 pour les forces françaises du Gabon. L’autre opération structurante de cette OB concerne un marché pluriannuel de maintien en condition opérationnelle du système d’informatique logistique central (SILCENT), dont les CP prévus d’être consommés en 2015 ont été consommés en 2014 en raison d’une livraison anticipée des prestations.
 
@@ -7362,7 +7170,6 @@ L’année 2014 a été marquée pour le service interarmées des munitions (SIM
 Cette opération stratégique regroupe les dépenses réalisées par le SIMu pour effectuer ses missions de stockage, gestion, maintien en condition opérationnelle, surveillance et délivrance des munitions ainsi que la préparation opérationnelle de ses pyrotechniciens.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -7379,7 +7186,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 OB « Démantèlement des munitions » L’écart entre programmation et consommation de CP correspond à l’affectation de la réserve parlementaire. En effet, les prestations de démantèlement liées ont été contractualisées en fin d’année mais n’ont pas été finalisées physiquement.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 199 -->
 
 ### FONDS DE CONCOURS, ATTRIBUTIONS DE PRODUITS
 
@@ -7412,7 +7218,6 @@ Outre la poursuite de projets majeurs, porteurs de lourds enjeux pour le minist�
 Cette opération stratégique (OS) regroupe les opérations budgétaires (OB) relatives aux déplacements et transports ainsi qu’à l’alimentation du personnel.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -7425,7 +7230,6 @@ Cette OS couvre l’ensemble des dépenses « métier » des organismes du SCA e
 Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 201 -->
 
 OB « Prestations intellectuelles » La surconsommation constatée sur cette OB (+21 M€ en AE et 20 M€ en CP) s’explique à titre principal par l’imputation sur le programme 178 des dépenses relatives à une assistance à maîtrise d’ouvrage relative au SIAG Louvois (pour 15,5 M€) et par la nécessité de recourir à des prestations d’assistance et de conseil spécialisés pour financer la transformation du SCA et de l’administration générale. Les dépenses réalisées ont eu pour objet :
 
@@ -7446,7 +7250,6 @@ OB « Soutien des ressources humaines » La sous-consommation de cette OB (-0,3 
 Cette opération stratégique a connu une évolution majeure par rapport à la description réalisée à l’occasion du PAP 2014. En effet, dans le cadre des réformes menées au sein du ministère, le ministre de la défense a confié le 24 octobre 2013 à la direction centrale du commissariat des armées la responsabilité de conduire le projet de modernisation des fonctions « habillement et équipement du combattant ». Compte tenu de cette décision, prise postérieurement aux travaux d’élaboration du PAP 2014, les ressources relatives à l’habillement, au soutien de l’homme et aux vivres opérationnels ont été transférées en gestion au sein de la sous-action 5-85 « Service du commissariat des armées » par les armées, directions et services (ADS). Afin de faciliter ce transfert, le paiement des commandes antérieures à 2014 a été maintenu sur les actions et sous-actions d’origine, tandis que les nouveaux engagements et les paiements qui leur sont liés ont été imputés sur la sous-action 5-85.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -7485,7 +7288,6 @@ L’écart entre la ressource LFI et la consommation effective en AE est dû à 
 OB « Habillement et protection des individus » Cette OB comprend l’activité dédiée aux vêtements de travail et aux équipements de protection individuels de la gamme commerciale (EPI).
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 203 -->
 
 La ressource a été transférée en gestion à hauteur de 7,5 M€ en début d’année 2014, à partir des budgets des bases de défense. La consommation (5,9 M€) a toutefois été inférieure à ce montant, principalement en raison de la défaillance du titulaire du marché national, génératrice de difficultés d’approvisionnement en EPI qui ont été partiellement palliées par des mesures d’urgence.
 
@@ -7514,7 +7316,6 @@ AUTORISATIONS D'ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€) EPM
 ### ECHEANCIER DES PAIEMENTS (EN M€)
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p204-t162 pages=204 -->
 - **Titre** : ACTION N° 06 Surcoûts liés aux opérations extérieures
@@ -7561,7 +7362,6 @@ AUTORISATIONS D'ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€) EPM
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 205 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7592,7 +7392,6 @@ OB « Soutien aux opérations » Cette opération budgétaire concerne les dépe
 OB « Subventions » Les subventions désignent les contributions versées par le ministère de la défense aux budgets communs des opérations militaires de l’UE (16,8 M€) et de l’OTAN (78 M€) auxquelles participe la France. Ces contributions sont établies sur la base d’une clé de répartition entre pays membres, fondée sur le revenu national brut. La part de la France dans ces budgets communs est ainsi de 16,32 % pour les opérations de l’UE et de 10,97 % pour les opérations de l’OTAN.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 OB « Télécommunications » Les crédits alloués à l’acquisition de matériel SIC (système d’information et de commandement) destiné aux opérations extérieures ainsi qu’aux télécommunications permettant notamment de financer la location de bande passante pour la mise en œuvre des drones et les communications satellitaires sur les théâtres.
 
@@ -7605,7 +7404,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 *Ce volume correspond au nombre de militaires soutenus via un intégrateur de service. ** JV : jours de voyage qui comprend jours de mer et jours en escale,
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 207 -->
 
 ### BILAN FINANCIER DE L’ENSEMBLE DES DÉPENSES LIÉES AUX OPEX EN 2014 (PÉRIMÈTRE HORS TITRE 2)
 
@@ -7672,7 +7470,6 @@ Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, 
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Surcoûts OPEX Air :
 
@@ -7732,7 +7529,6 @@ Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, 
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 209 -->
 
 <!-- tableau id=p209-t162 pages=209 -->
 - **Titre** : ACTION N° 07 Surcoûts liés aux opérations intérieures
@@ -7764,7 +7560,6 @@ Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, 
 Pour le titre 2, la dotation en LFI prévoit un montant de 11 M€ au titre des indemnités de service en campagne versées dans le cadre des missions intérieures. Le dépassement constaté de 5,4 M€ résulte notamment de problèmes techniques LOUVOIS qui n’ont pu être corrigés avant la fin de l’exercice.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7779,7 +7574,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 ### SCHÉMA DE DÉVERSEMENT ANALYTIQUE DU PROGRAMME
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Préparation et emploi des forces Programme n° 178 211 -->
 
 <!-- tableau id=p211-t159 pages=211 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -7837,7 +7631,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p212-t181 pages=212 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -7884,7 +7677,6 @@ Les ventilations des dépenses indirectes au RAP 2014 correspondent essentiellem
 - action 0212-10 « Restructurations » : 199 M€ ;
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Préparation et emploi des forces Programme n° 178 213 -->
 
 - action 0212-11 « Pilotage, soutien et communication » : 927 M€.
 
@@ -7928,7 +7720,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLR 2014 -->
 
 Le passage des dépenses directes aux coûts directs (+3,8 Md€) en 2014 s’explique notamment par les raisons suivantes :
 
@@ -7943,7 +7734,6 @@ Le passage des dépenses directes aux coûts directs (+3,8 Md€) en 2014 s’ex
 Cette diminution correspond à la neutralisation de charges de personnel ayant contribué à la production d’immobilisations. La contrepartie de cette opération est la valorisation des actifs produits en interne.
 
 <!-- p. 215 -->
-<!-- entete-page: PROGRAMME 212 -->
 
 # Soutien de la politique de la défense
 
@@ -7965,7 +7755,6 @@ Cette diminution correspond à la neutralisation de charges de personnel ayant c
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7994,7 +7783,6 @@ Pour l’infrastructure, 2014 est l’année de rationalisation des organisation
 La délégation des systèmes d’information d’administration et de gestion (DéSIAG) poursuit la rationalisation des systèmes d’information ministériels et le renforcement du retour sur investissement obtenu, notamment en accompagnement des chantiers de réforme ministériels. L’objectif est l’amélioration du service aux bénéficiaires, ainsi que la recherche d’une diminution des coûts de fonctionnement par une revue des processus métiers. De plus, un dispositif d’accompagnement des démarches de simplification des processus a été mis en place afin de conforter cette démarche de transformation numérique dans le domaine de l’administration et de la gestion. La politique culturelle et éducative
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Soutien de la politique de la défense Programme n° 212 217 -->
 
 Le programme porte également la politique culturelle et éducative du ministère. Au travers de ses musées, et dans le cadre d’une politique ministérielle d’ensemble, la DMPA cherche à approfondir le lien entre l’armée et la Nation ainsi qu’à promouvoir l’esprit de défense. Par ailleurs, en 2014, cette direction du SGA a engagé un travail avec les établissements publics sur la mise en place de futures mutualisations de fonctions support et transverses. Ce projet, en s’appuyant sur une mise en synergie des moyens, doit conduire à des économies d’échelle. Cette convergence se fait dans le cadre opérationnel défini par les contrats d’objectifs et de performances (COP) de chaque musée. Regroupement de l’administration centrale
 
@@ -8029,7 +7817,6 @@ Ce projet a été préparé avec chaque entité et un accompagnement personnalis
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8067,7 +7854,6 @@ Les objectifs 2014 ont été globalement atteints malgré le plan de charge trè
 - l’amélioration des études réalisées (exploitation des retours d’expérience pour les études à venir, notamment en ce qui concerne les calendriers prévisionnels), des études initiales (faisabilité, programmes), la connaissance du milieu socio-économique et la recherche de la stratégie d’achat la plus adaptée ;
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 219 -->
 
 - l’amélioration générale des processus (application des instructions formalisant les relations avec les bénéficiaires dans le cadre du déroulement des opérations d’infrastructure ; instruction 1016 notamment) et la montée en puissance du contrôle interne. En 2014, la proportion du nombre de projets en retard de plus de six mois est meilleure que prévue (20 %, soit onze projets). En revanche, la proportion des projets en dépassement de coûts (> 5 %) est conforme aux prévisions (31 % soit dix-sept projets contre dix-huit projets prévus initialement sur un périmètre de soixante opérations). Le dépassement de coût cumulé résulte d’une dérive portant principalement sur quatre opérations d’infrastructure spécifiques :
 
@@ -8118,7 +7904,6 @@ L'indicateur présenté dans le PAP correspond à la valeur moyenne nationale du
 Le résultat de l’indicateur est interprété par le ministère, pour son suivi interne, en fonction des 4 zones de tension locative, suivant les seuils établis ci-dessus auxquels ont été affectés des codes couleur (vert = objectif atteint). Ces seuils sont d’autant plus élevés que la tension locative de la zone est importante. Ainsi, le résultat en ZTL 4 est considéré comme étant satisfaisant si le taux de réalisation des attributions de logement du personnel militaire muté est supérieur à 70 %.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 <!-- tableau id=p220-t128 pages=220 -->
 - **Titre** : Seuils des 4 zones de tension locative (ZTL) et  jauges de l'indicateur correspondantes
@@ -8163,7 +7948,6 @@ Commentaires techniques
 Indicateur PLF 2014 supprimé au PLF 2015.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 221 -->
 
 L'indicateur mesure autant la réduction de complexité du système d'information sur le plan fonctionnel (simplification des processus métier par réduction des redondances et des ruptures) que la diminution du nombre d'applications informatiques (retrait de service des applications obsolètes, redondantes ou remplacées par de nouvelles applications plus facilement exploitables).
 
@@ -8205,7 +7989,6 @@ L’objectif vise à rationaliser le développement des projets informatiques. L
 - la fiabilisation de l’indicateur a également permis de mieux accompagner la planification stratégique et financière du segment « systèmes d’information, d’administration et de gestion » (SIAG). L’indicateur relatif au respect des coûts et délais traduit assez fidèlement les aléas rencontrés sur les grands projets informatiques. Le périmètre retenu comprend sept projets informatiques structurants (montant supérieur à 5 M€, parmi lesquels quatre projets enregistrent des reports de calendrier supérieurs à deux mois en 2014 (57 %)). Il s’agit de SIGALE (SI relatif au contrôle d’exportation des matériels de guerre, dont le déploiement a été repoussé à la demande des bénéficiaires extérieurs au ministère de la défense), COMP@s (logistique du milieu aéronautique), SERES (modernisation de la chaîne de restauration et loisirs) et du SI ACHATS.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La maîtrise des coûts est également poursuivie. Néanmoins, un projet à fort enjeu a vu son devis augmenter par rapport à la prévision actualisée du PAP 2015 au cours de l'année 2014. Il s’agit de SIGALE, dont le déploiement a été repoussé, ce qui a entraîné un coût induit sur le MCO du système précédent (SIEX V2), dont l'exploitation a dû être prolongée. La mise en place d’un nouveau dispositif de sécurisation des coûts et délais a permis de passer en revue les devis. Le SI Louvois est désormais considéré comme étant « terminé » et le SI Source (RH) comme étant « suspendu » ; dès lors le dépassement de coût cumulé a été révisé à la baisse pour 2014.
 
@@ -8241,7 +8024,6 @@ L’objectif a été atteint. En 2014, 9 135 secours ont été délivrés par le
 L’amélioration de la performance des secours aux ressortissants délivrés en moins de vingt et un jours (+1 point par rapport à 2013) reste cohérente. Les difficultés structurelles, d’organisation et de fonctionnement des commissions restreintes, ont été réduites avec la réforme des comités sociaux, effective courant 2014. Malgré les retards induits par le délai de formation des nouveaux membres des comités sociaux (élection des comités sociaux en date du 13 février 2014), la réalisation a dépassé la prévision (81 %, soit +1 point).
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 223 -->
 
 ### OBJECTIF N° 5 Améliorer l'accès à l'emploi en maîtrisant les coûts
 
@@ -8286,7 +8068,6 @@ Mode de calcul : l’indicateur rapporte au nombre annuel de reclassés (militai
 Le périmètre de calcul de l’indicateur : le coût de la reconversion prend en compte l'ensemble des dépenses de Défense Mobilité hors RCS des personnels en cours de reconversion. Ce périmètre intègre également les dépenses du centre de formation professionnelle de Fontenay-le-Comte (CMFP).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 5.3 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
@@ -8327,7 +8108,6 @@ Ayant vocation à accompagner l’ensemble des militaires en reconversion, Défe
 Le coût annuel de la reconversion par personnel reclassé de l’agence Défense Mobilité (ARD) s'élève à 5 200 € en 2014, soit une augmentation de 10 % par rapport à 2013. Ce coût demeure néanmoins légèrement inférieur à la prévision du PAP 2014 (-3 %). En effet, cette évolution s’explique principalement par l’augmentation du coût des prestations (+33%) induite par la prise en compte à partir de 2014 du coût de la formation professionnelle assurée auparavant par l’Association nationale pour la formation professionnelle des adultes (AFPA) et financé par la délégation générale à l’emploi et à la formation professionnelle (DGEFP).
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 225 -->
 
 Les rémunérations et charges sociales des personnels de l'ARD sont maîtrisées (-2,5 %) Les moyens consacrés à la formation des acteurs de la chaîne reconversion (+0,39 M€ en 2014) induisent un accroissement des frais de fonctionnement.
 
@@ -8366,7 +8146,6 @@ Le tableau tient compte des résultats définitifs 2012 et 2013 constatés aprè
 Source des données : ordonnateur (musée national de la marine et musée de l'air et de l'espace), comptable (musée de l'armée). La direction de la mémoire, du patrimoine et des archives (DMPA)assure la consolidation des résultats de chacun des trois musées.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Mode de calcul : les taux 2014 sont fonctions des éléments prévisionnels inscrits dans les contrats d’objectifs et de performances respectifs de chacun des trois musées, qui ont été approuvés par leur conseil d'administration, au titre de la période triennale 2012-2014.
 
@@ -8387,7 +8166,6 @@ Le Musée national de la marine, en raison de fermetures pour travaux de rénova
 La prévision actualisée du taux d’autofinancement du musée est atteinte (49 %). Le plan d’action déployé depuis 2013 a permis d’améliorer le niveau du taux d’autofinancement du musée (49 %, soit +6 points par rapport au réalisé 2012) en ayant un effet positif sur les recettes 2014. L’accroissement de la fréquentation (+ 33 % par rapport à 2013 hors salon international de l’aéronautique et de l’espace), la participation à des événements majeurs (centenaire de l’aéroport du Bourget), le cycle mémoriel du Centenaire de la Première Guerre mondiale et les locations d’espaces ont contribué à l’atteinte de l’objectif inscrit au COP 2012-2014 et, par voie de conséquence, à l’amélioration de la performance économique du musée. Parallèlement, les dépenses de fonctionnement (fonctionnement courant et masse salariale) ont été maîtrisées. A moyen terme, le résultat prévisionnel dégagé en 2014 devrait se maintenir, grâce à l'effet positif induit par le plan de rénovation du musée sur les recettes d'activités (déplacement de la librairie-boutique au centre de l'aérogare, location des terrasses rénovés de la façade Ouest de l'aérogare en 2016, modernisation des scénographies de la Grande galerie Nord de l'aérogare), les efforts consacrés au développement des activités annexes (valorisation des fonds photographiques dans le cadre d'un partenariat avec l’établissement de communication et de production audiovisuelle de la défense -ECPAD-, intensification de sa politique de publication, location d'expositions temporaires à d'autres musées) et la poursuite des réflexions visant à maîtriser les dépenses de fonctionnement (renégociation de marchés, organisation des fonctions supports).
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 227 -->
 
 ### OBJECTIF N° 7 Renforcer l'efficience du soutien sur des fonctions cibles
 
@@ -8424,7 +8202,6 @@ Mode de calcul : le ratio présenté, communément appelé « ratio gérants/gé
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -8463,14 +8240,12 @@ L’objectif est partiellement atteint.
 Efficience de la gestion des ressources humaines Le ratio ministériel couvre la gestion du personnel civil et militaire. Le ministère s’est fixé pour objectif d’améliorer l’efficience de la gestion des RH. Sur la période 2008-2013, le ministère de la défense a ramené le volume des gérants de 13 600 postes à environ 9 000, soit une réduction de 33,6 % (- 4 600 postes). Cet effort de réduction des effectifs sera poursuivi sur la période 2014-2019 : la prévision de déflation des gérants a été estimée à près de 900 postes, ce qui représente 10 % des effectifs de la fonction RH (9 000 postes fin 2013), conformément aux orientations ministérielles. Cependant, dans l'attente des analyses fonctionnelles définitives par projet de modernisation de l’action publique (MAP), les cibles et les cadencements des déflations RH présentés pourraient évoluer. L’évolution de cet indicateur met en valeur l’effort de réduction des effectifs concernés par la gestion des RH. Cet effort a été poursuivi en 2014. Néanmoins, le ratio de la prévision actualisée 2014 présente un réajustement à la hausse (+0,11 point) qui s’explique par l’amélioration de la connaissance de la population gérée hors plafond ministériel des emplois autorisés (PMEA). En effet, les effectifs gérés ont été affinés (soit -17 000 agents gérés en 2014) grâce à l’optimisation des systèmes d’information et à la professionnalisation des acteurs. Cela a entraîné l’augmentation du ratio actualisé. Par ailleurs, il est prévu que l’effort de déflation porté sur la fonction RH soit appliqué de façon homothétique à la déflation ministérielle prévue sur la période 2014-2019 (-10 %). Dès lors, la moindre performance du ratio d’efficience RH réalisé en 2014 (2,87 %, soit + 0,05 point par rapport à la prévision actualisée 2014) s’explique principalement par une déflation sur la fonction RH (-104 postes en 2014) inférieure à la prévision (-225 postes prévus selon une répartition linéaire de la déflation). En effet, les gains anticipés en 2014 et pour les années suivantes résultaient d’un calcul théorique alors que le mandat GRH-SPDI (mars 2014) prévoit que les gains d’effectifs ne seront possibles qu’« après stabilisation du déploiement complet du nouveau modèle », soit en fin de période.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 229 -->
 
 Efficience immobilière La valeur globale du ratio moyen d’occupation sur l’ensemble des emprises du périmètre 2014 est de 13,19 m 2 de SUN par effectif occupant. Ce résultat, conformément à la prévision actualisée 2014 du PAP 2015, est supérieur à la norme de 12 m 2 par poste. Cela s’explique principalement par l’intégration dans le périmètre de l’indicateur de huit emprises régionales dont le ratio d’occupation est nettement supérieur à celui des sites relevant de l’administration centrale. De plus, la cession de l’ensemble Penthemont-Bellechasse en 2014, n’a eu aucune incidence sur les résultats de l’indicateur, dans la mesure où celle-ci est intervenue en site occupé. Enfin, les effets de la réorganisation du ministère sur le site de Balard ne seront visibles qu’à compter de 2016, l’année 2015 étant consacrée au déménagement des services.
 
 Efficience de la fonction achat Le ministère mène une action de modernisation de ses achats. Cette réforme, qui s’inspire des meilleures pratiques des secteurs public et privé, s’inscrit dans le cadre de la réforme des achats de l’État confiée au SAE. Le résultat obtenu en 2014 est de 125,5 M€ (enregistré dans l’outil IMPACT au 31 décembre 2015) pour une prévision actualisée de 112 M€ (soit +12 %). Ce résultat est en augmentation par rapport à celui de l’exercice précédent (+6,4 %). Quatre familles de leviers ont été mises en œuvre pour atteindre ce niveau de performance par les entités d’achat. Elles portent sur : l’offre fournisseurs, l’optimisation du besoin technique, l’optimisation de la contractualisation et de la mise en concurrence et enfin sur la dématérialisation des moyens de paiements et des factures. Les gains achat obtenus, qui mesurent la performance des acheteurs, ne doivent pas être confondus avec des économies budgétaires perçues ou attendues. Les gains d’achat ont d’ores et déjà été intégrés en construction budgétaire dans la loi de programmation militaire.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8509,7 +8284,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 231 -->
 
 <!-- tableau id=p231-t256 pages=231 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -8544,7 +8318,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8578,7 +8351,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 233 -->
 
 <!-- tableau id=p233-t256 pages=233 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -8610,7 +8382,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p234-t237 pages=234 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8644,7 +8415,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 (*) y.c. FDC et ADP
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 235 -->
 
 <!-- tableau id=p235-t237 pages=235 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8657,7 +8427,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8701,7 +8470,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 237 -->
 
 <!-- tableau id=p237-t138 pages=237 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -8762,7 +8530,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p238-t232 pages=238 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -8773,7 +8540,6 @@ Efficience de la fonction achat Le ministère mène une action de modernisation 
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 239 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES4
 
@@ -8798,7 +8564,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p240-t147 pages=240 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -8811,7 +8576,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 241 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8868,7 +8632,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 094 988
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Amendements entre le PLF 2014 et la LFI 2014
 
@@ -8899,7 +8662,6 @@ Hors titre 2 Le solde des virements s’élève à -22,5 M€ en AE et en CP et 
 - virements sortants : 32,7 M€ vers le programme 178 « Préparation et emploi des forces ».
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 243 -->
 
 ### Décrets d’avance
 
@@ -8933,7 +8695,6 @@ Autres titres Les rattachements de fonds de concours et d’attributions de prod
 T  itre 2 4,7 M€ ont été annulés sur la réserve de titre 2 à l’occasion du décret d’avance de fin de gestion. La réserve de précaution résiduelle en CAS Pension a été totalement levée le 31 décembre. Les crédits ainsi libérés ont fait l’objet d’une annulation par le décret n° 2015-39 du 19 janvier 2015.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Hors titre 2 36,2 M€ en AE et 68,2 M€ en CP ont été dégelés au cours du mois de novembre, de façon à assurer la bonne exécution des dépenses de fin d’année du programme. Finalement, 125,0 M€ d’AE et 32,0 M€ en CP ont été annulés en décret d’avance de fin de gestion. Par ailleurs, dans le cadre de l’atterrissage de fin de gestion, le gel de crédits a été levé à hauteur de 15 M€ en CP fin décembre, le respect de la cible d’exécution de la mission « Défense » étant assuré, ramenant ainsi le montant résiduel de la réserve à 5 M€ en CP. Ces crédits bloqués ont été reportés sur 2015.
 
@@ -8976,7 +8737,6 @@ Précisions méthodologiques
 Après transfert de gestion, le nombre d'ETPT consommés par le programme est inférieur de 491 ETPT au plafond alloué, soit une sous-consommation de l'ordre de 3,8 % de ce plafond. Ce constat s'explique essentiellement par une sous-consommation des emplois de catégorie C (représentant 16 % de la cible). Le nombre d'ETPT consommés par le programme reste toutefois supérieur à la réalisation 2013, conformément à la trajectoire fixée par la LFI 2014.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 245 -->
 
 Le programme 212 « Soutien de la politique de défense » représente 4,6 % des emplois du ministère de la défense. En 2014, la part du personnel civil est restée stable (75 % de l'ensemble des personnels contre 74 % en 2013).
 
@@ -9015,7 +8775,6 @@ Dans le contexte du pilotage et de la maîtrise renforcés des effectifs et de l
 En 2014, le nombre d’emploi accuse une sous-réalisation de – 189 ETPT par rapport à la trajectoire fixée par le PAP. Ce bilan s’explique, d’une part, par un volume d’entrées supérieur aux prévisions (en particulier s'agissant des personnels civils) afin de répondre aux besoins des employeurs et, d’autre part, par les retours de positions hors PMEA.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p246-t136 pages=246 -->
 - **Titre** : REPARTITION DE L’EFFECTIF SOUS PLAFOND
@@ -9068,7 +8827,6 @@ Toutes les données de flux sont issues des systèmes d’information des ressou
 Le nombre de sorties recensées en 2014 est supérieur de 70 % au nombre de sorties programmées en PAP, essentiellement du fait des « autres sorties » dont le niveau s’explique par la quasi-impossibilité de prévoir de manière absolument fiable les départs en détachement, les congés de non-activité et les transferts entre programmes. Si le volume de sorties définitives est supérieur de 23 % aux prévisions du PAP, tant en personnel militaire qu’en civil, on note néanmoins un ralentissement des départs du personnel civil qui, bien que de moindre ampleur que celui constaté en 2013 n’en reste pas moins soutenu.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 247 -->
 
 <!-- tableau id=p247-t140 pages=247 -->
 - **Titre** : 2 – Réalisation d’entrées en 2014
@@ -9131,7 +8889,6 @@ Calculé au niveau ministériel, le GVT solde s’établit à 5,56 M€. il se c
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### DÉPENSES NON DIRECTEMENT LIÉES AUX EFFECTIFS EN ACTIVITÉ
 
@@ -9160,7 +8917,6 @@ Afin de permettre l’adaptation du ministère de la défense aux nouvelles miss
 Les périmètres d’administration centrale (définis par le décret modifié n°2000-1178 du 04 décembre 2000) et de l’étranger (personnel permanent à l’étranger – attachés de défense et unités pré positionnées) du ministère de la défense ne correspondent à aucun budget opérationnel de programme (BOP), ni même à une action/sous action. Dès lors, la détermination d’un plafond d’emplois autorisés (PEA) sur ces deux périmètres ne peut être qu’indicative et résulte d’un suivi manuel. Les effectifs ventilés ci-dessus constituent une estimation du volume des effectifs (en équivalents temps plein) présents au 1er janvier 2015.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 249 -->
 
 <!-- tableau id=p249-t210 pages=249 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -9207,7 +8963,6 @@ Les périmètres d’administration centrale (définis par le décret modifié n
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p250-t114 pages=250 -->
 | Autres variations des dépenses de personnel | Réalisation 2014 (€) |
@@ -9264,7 +9019,6 @@ Entre 2013 et 2014, le coût d’entrée de l’ensemble des catégories de pers
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 251 -->
 
 <!-- tableau id=p251-t135 pages=251 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -9314,7 +9068,6 @@ Le coût de l’exécution en 2014 du plan catégoriel au profit du personnel du
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les crédits liés au versement de la cotisation employeur au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) ne sont pas intégrés dans le montant de l’enveloppe du compte d’affectation spéciale (CAS) pensions.
 
@@ -9358,7 +9111,6 @@ La rubrique « autres prestations sociales » comprend les éléments suivants :
 Sont présentés au titre des grands projets informatiques du programme, les projets éligibles à un avis de la direction interministérielle des systèmes d'information et de communication (DISIC) dans le cadre du décret n° 2011-193 du 21 février 2011, article 7 (montant prévisionnel global supérieur à 9 M€), considérant qu'eux seuls présentent un niveau de dépense significatif pour l'action 5 « systèmes d'information d'administration et de gestion » (SIAG). Depuis 2011, deux nouveaux projets de SIAG ont été présentés à l'avis de la DISIC en application des critères d'examen (les autres projets du ministère soumis à la procédure relevant des infrastructures télécoms et réseaux financés sur d'autres programmes de la mission défense).
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 253 -->
 
 Projet n° 1 : SOURCE (code éOTP Chorus : D-C279) – projet de système d’information des ressources humaines (SIRH) du ministère de la défense.
 
@@ -9409,7 +9161,6 @@ Le contrat de partenariat de l'État (CPE) « PPP Balard », a été signé avec
 La durée de ce PPP est fixée à 30 ans, incluant la période de conception/construction (3 ans) et la période d'exploitation (27 ans).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Déroulement des travaux
 
@@ -9448,7 +9199,6 @@ D’autres sujets tels que la complexité des études pour les parties les plus 
 OPALE DEFENSE a pris en exploitation anticipée la restauration provisoire (1 er juillet 2014) et le nettoyage des bâtiments de la parcelle Est non encore mis à disposition.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 255 -->
 
 Si en 2014 de nouveaux bâtiments (tous situés en parcelle Est, à l’instar du bâtiment C-superstructure) ont été mis en exploitation, l’essentiel des bâtiments du site (parcelle Est et Ouest) sera mis en exploitation à compter de 2015. Fin 2014, environ 25 % du périmètre d’exploitation future était mis à disposition du ministère.
 
@@ -9492,7 +9242,6 @@ Le fonds de restructuration des établissements de défense (FRED) contribue au 
 Sur l’action 10, la rénovation de divers sites messins se poursuit régulièrement avec un engagement complémentaire de 0,2 M€. Toutefois, des projets d’infrastructures ont été retardés, engendrant ainsi des décalages dans les engagements juridiques prévus.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La rénovation du plateau des Capucins à Brest a atteint un point d’étape important permettant le versement de 1,2 M€, ainsi que 0,1 M€ au profit des sites messins.
 
@@ -9536,7 +9285,6 @@ A l'issue de la période contractuelle, une clause du marché passé avec GE Fle
 [^1]: 1 Ces données n’intègrent pas les remboursements effectués par les armées au titre des réparations liées aux accidents les concernant.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 257 -->
 
 Les écarts constatés en 2014 entre la prévision et l’exécution s’expliquent par les coûts générés au titre des opérations de restitution à GE Fleet des véhicules ne faisant pas l’objet de LOA, ainsi que par le versement de la différence entre les loyers versés au cours du marché fondés sur des estimations (durée, kilométrage) et ceux recalculés à partir de données réelles au moment de la sortie des véhicules du parc. Selon les termes contractuels du marché, il était en effet prévu que les loyers versés mensuellement par le ministère soient calculés sur une base prévisionnelle réajustée à la fin du contrat au regard de l’utilisation réelle des véhicules. Le reste des écarts s’explique par un nombre de LOA plus important que prévu, conformément aux orientations ministérielles du dimensionnement du parc de véhicules. Les opérations de clôture comptable au titre de ce marché étant toujours en cours, le coût total de l’opération ne pourra être définitivement arrêté que durant l’année 2015.
 
@@ -9572,7 +9320,6 @@ Présentation générale du marché Ce marché, qui porte sur l’achat et l’e
 Périmètre du projet et état d'avancement Le parc est constitué d’une partie « administration centrale » à la charge du programme 212 « Soutien de la politique de la défense », et d’une partie « services extérieurs » à la charge des armées, directions et services.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Afin de réaliser des économies et d’optimiser l’impact écologique, le ministère a procédé à une réduction d'une soixantaine de VAI affectés aux autorités du ministère, de même qu’à un abaissement de gamme entre 2010 et 2012. En outre, comme en 2013, le parc des véhicules de fonction n'a fait l'objet d'aucun renouvellement en 2014. Les prévisions de consommation d’AE et de CP figurant dans le tableau ci-dessous concernent, pour 2013 et 2014, uniquement l’entretien des véhicules.
 
@@ -9614,7 +9361,6 @@ Objectifs de performance assignés au partenaire privé Les marchés sont soumis
 - assurer le niveau de qualité demandé pour les différentes prestations du marché.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 259 -->
 
 Raisons d'éventuelles modifications au contrat Des adaptations sont envisageables pour tenir compte d'éventuelles évolutions des soutiens à assurer en raison de la mise en œuvre de la réforme globale du ministère.
 
@@ -9653,7 +9399,6 @@ L’écart entre la prévision 2014 et l’exécution provient d’une réalisat
 Fort de Vanves À l’issue du précédent marché, un nouveau contrat a été passé en 2011 au profit du site du Fort de Vanves à Malakoff. À partir de 2012, les prévisions en AE indiquées dans le tableau ci-dessous correspondent à l’engagement de la tranche ferme annuelle pour 2 M€, augmentée de la part à bons de commande, estimée à 0,3 M€ par an.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p260-t139 pages=260 -->
 - **Titre** : Tableau des prévisions et consommations en M€ (Marché FM du fort de Vanves)
@@ -9699,7 +9444,6 @@ Bellechasse, Grenelle et Invalides D’une durée de cinq ans, le MMS relatif à
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 261 -->
 
 <!-- tableau id=p261-t128 pages=261 -->
 | Consommations avant 2014 et en 2014 | 2011 (réalisé) | 2012 (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (prévision) | 2016 et après (prévision) | Coût de l’opération |
@@ -9730,7 +9474,6 @@ S’achevant en février 2016, le coût global de l’opération pour ce marché
 ### AUTRES COÛTS SYNTHÉTIQUES
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Précision méthodologique La présentation des crédits et des dépenses fiscales rend compte des données d’exécution issues du SIFE Chorus, intégrant les retraits d’engagement et les rétablissements de crédits. La justification au premier euro a quant à elle vocation à traduire le contenu physique de chaque opération, lequel peut également être financé par des ressources exceptionnelles (CAS « Fréquences », CAS « Immobilier », PIA, etc.), d’où certains écarts avec les consommations issues de Chorus.
 
@@ -9766,12 +9509,10 @@ Précision méthodologique La présentation des crédits et des dépenses fiscal
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 263 -->
 
 L’écart entre le montant de subventions pour charges de service public et l’exécution des crédits de catégorie 32 résulte d’erreurs d’imputation dans Chorus, le montant des consommations étant bien celui des subventions pour charges de service public (87 989 K€).
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p264-t161 pages=264 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -9807,7 +9548,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 265 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9824,7 +9564,6 @@ Le montant important de reste à payer s’explique par le fait que les dépense
 Le détail des restes à payer est fourni dans la JPE par action.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9869,7 +9608,6 @@ Le détail des restes à payer est fourni dans la JPE par action.
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 267 -->
 
 ### PRINCIPALES MESURES DE L'ANNÉE
 
@@ -9892,7 +9630,6 @@ La surconsommation de +0,3 M€ (AE) et de +0,2 M€ (CP) résulte de dépenses 
 La sous-consommation de –0,3 M€ en CP sur cette OB est due à un report de paiement de factures (fournitures de bureau et informatiques).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Formation et instruction
 
@@ -9925,7 +9662,6 @@ La sous-consommation de -0,1 M€ en AE et CP résulte d’un moindre recours au
 Un changement de périmètre est intervenu en 2014 : l’ensemble des dépenses de logement, hors DGA, a été regroupé sur le programme 212. Cette OB correspond notamment aux remboursements effectués auprès de la société nationale immobilière (SNI) pour des travaux réalisés au titre du contrat bail ( liés à des urgences ou à des mesures conservatoires) et désormais également à celui de l’entretien courant des logements en outre-mer et en Afrique. En 2014, la sous-consommation conjoncturelle (-1,7 M€ en AE et -1,4 M€ en CP) est due à un retard dans la réception des factures de la SNI pour des travaux intervenus en 2012 et 2013.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 269 -->
 
 ### Loyers métropole
 
@@ -9962,7 +9698,6 @@ L’écart entre la prévision et la consommation (-44,8 M€ en AE et -40,9 M�
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPÉRATION STRATÉGIQUE : DISSUASION
 
@@ -9981,7 +9716,6 @@ La consommation doit s’apprécier globalement sur les deux activités en raiso
 2.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 271 -->
 
 ### OPERATION : INFRASTRUCTURES LIEES AU PROGRAMME D’ENSEMBLE HERMES
 
@@ -10028,7 +9762,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le calendrier dépend du déploiement des programmes constituant le programme d’ensemble HERMES.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPÉRATION STRATÉGIQUE : INFRASTRUCTURES DE DÉFENSE
 
@@ -10039,14 +9772,12 @@ L’opération stratégique « Infrastructures de défense » comprend les créd
 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 273 -->
 
 2.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’opération programmée « Réalisation de logements familiaux » recouvre les activités «  Conclusion et renouvellement des conventions de réservation » et « Construction de logements domaniaux ».
 
@@ -10091,7 +9822,6 @@ Le phasage du programme d’infrastructure est le suivant :
 - phase 3 (travaux de 2020 à 2026) – Acquisition de la capacité d’entretien majeur.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 275 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -10129,7 +9859,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 V – ASPECTS FINANCIERS
 
@@ -10174,7 +9903,6 @@ L'objectif de ce programme est de réaliser les infrastructures nécessaires à 
 Suite à la décision d’implanter la totalité de la flotte « A400M » sur la base aérienne 123 d’Orléans-Bricy, des travaux d’adaptation des infrastructures du site ont été lancés dès 2008. Ils s'échelonnent de 2008 à 2018. Le premier aéronef est arrivé sur la base d’Orléans-Bricy début août 2013.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 277 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -10226,7 +9954,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 (*) Le retard de la livraison de l’ESTA  est lié à la prise en compte de besoins complémentaires et des aléas techniques (découverte d’un accident géotechnique). (**) Le décalage de livraison de la T4 prend en compte les conclusions du livre blanc et les travaux de la LPM (2014-2019).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 V – ASPECTS FINANCIERS
 
@@ -10275,7 +10002,6 @@ II - CONTENU PHYSIQUE
 Les évolutions entre les frégates actuellement en service et les FREMM sont très importantes. Les caractéristiques dimensionnelles et techniques des FREMM ont une incidence forte sur l’évolution nécessaire des infrastructures portuaires.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 279 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -10330,7 +10056,6 @@ V – ASPECTS FINANCIERS
 #### 5.3 – Tableau des engagements et des paiements (en M€)
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La moindre consommation en engagements (-0,5 M€) est liée à des décalages des études de conception des quais à Brest. S’agissant des paiements, l’augmentation (+0,4 M€) est liée à des besoins complémentaires pour les opérations de dragage et de dépollution pyrotechnique de la darse de Toulon.
 
@@ -10393,7 +10118,6 @@ Les ouvrages à réaliser ou à réhabiliter sur la BA 125 d’Istres permettron
 - maitrise d’œuvre : ESID de Lyon et le service national d’ingénierie aéroportuaire (SNIA).
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 281 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -10441,7 +10165,6 @@ La sous-consommation des CP (-2,6 M€) résulte l’engagement tardif en 2014 d
 #### 5.3 – Tableau des engagements et des paiements (en M€)
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPÉRATION : ACCUEIL RAFALE
 
@@ -10502,7 +10225,6 @@ Compte tenu du caractère très spécifique de ces unités, le recours à une d�
 Les fonctions types à remplir sont toutefois parfaitement communes pour l’ensemble des unités, elles ont permis de définir des ouvrages dont l’organisation spatiale, les surfaces, et la disposition au sein de l’emprise peuvent être différentes d’une armée à l’autre. On note en revanche que les standards techniques qualitatifs et de durabilité de l’infrastructure sont totalement comparables sur l’ensemble du programme. On peut citer en particulier le recours à des hangars de stationnement qui intègrent un système de maîtrise de la température et de l’hygrométrie ambiante permettant de réduire considérablement les effets du vieillissement sur les appareils.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 283 -->
 
 3.2 - Aspects industriels et commerciaux
 
@@ -10559,7 +10281,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 (*) Les dates de livraison sont à confirmer en fonction de la validation exacte du besoin qui reste à définir. Elles sont communiquées à titre indicatif.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 V – ASPECTS FINANCIERS
 
@@ -10612,7 +10333,6 @@ Escadrons de défense sol-air (EDSA) et escadrons de défense sol-air mixte (EDS
 - BA 702 Avord : 1 escadron de défense sol-air mixte (EDSA mixte).
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 285 -->
 
 Centre de formation de défense sol-air (CFDSA) Devant les évolutions de la spécialité « défense sol-air », il a été décidé de créer un unique centre de formation de défense sol-air (CFDSA). Celui-ci regroupera les activités de formation des opérateurs et mécaniciens, jusqu’alors réalisées par plusieurs entités sur des bases différentes. La BA 702 d’Avord a été désignée pour accueillir ce centre.
 
@@ -10657,7 +10377,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 (*) Les infrastructures transitoires conditionnant la mise en service opérationnelles ont été livrées en avril 2010. (**) Le décalage provient des aléas de VRD (travaux supplémentaires au niveau des réseaux d’adduction d’eau potable). (***) Le décalage provient des différents travaux de programmation (report de 2 ans de cette opération) et de la découverte de matériaux amiantés en début de chantier. (****) Le décalage provient des aléas de VRD découverts dans la dernière phase d’exécution des travaux en 2012.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 V – ASPECTS FINANCIERS
 
@@ -10700,7 +10419,6 @@ Ce programme regroupe les opérations d'infrastructure permettant l'accueil des 
 S’agissant des hélicoptères TIGRE et des hélicoptères NH90, les infrastructures doivent permettre d'accueillir les appareils dont les cibles seront précisées dans la LPM.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 287 -->
 
 II - CONTENU PHYSIQUE
 
@@ -10756,7 +10474,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La surconsommation en affectations (+2 M€) comme en engagement (+2 M€) s’explique par la réalisation de travaux complémentaires pour le bâtiment « mise en œuvre Tigre » à Phalsbourg. La sous-consommation en CP (-6,1 M€) résulte cependant d’engagements tardifs.
 
@@ -10803,7 +10520,6 @@ Ce programme vise à réaliser les infrastructures d'accueil nécessaires à l'a
 - ensemble n° 3 : stationnement des véhicules, maintenance multi-technique.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 289 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -10864,7 +10580,6 @@ L’affectation non prévue (+6,9 M€), issue d’un recyclage autorisé, a ét
 La sous-consommation en engagements (-1,2 M€) s’explique par un moindre coût des travaux réalisés à Champagné, Epinal et Bitche.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPERATION : INFRASTRUCTURE PROJET BALARD, TRAVAUX ANNEXES
 
@@ -10913,7 +10628,6 @@ BESOINS OPERATIONNELS
 L'objectif de ce programme est de réaliser les infrastructures nécessaires au programme d’armement Scorpion. Celui-ci demande des adaptations d’infrastructures pour permettre l’accueil des engins blindés de reconnaissance et de combat (EBRC) et des véhicules blindés multi-rôle (VBMR) afin de disposer de structures de mise en œuvre, de maintenance, de formation des militaires à la maintenance et au pilotage et de créer la force d’expertise et de combat scorpion (FECS).
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 291 -->
 
 1.2 - Cible 52 formations de l’armée de terre seront équipées en EBRC et VBMR. 39 sites nécessiteront des adaptations, rénovations de l’existant ou construction de nouveaux équipements. La FECS, garante des orientations stratégiques et techniques des missions, ainsi que de la cohérence de la transformation des groupements tactiques interarmes, doit également être créée. L’accueil des équipements sera échelonné sur plus de 10 ans à compter de 2018.
 
@@ -10964,7 +10678,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 4.2 - Echéancier commandes-livraisons
 
@@ -11017,7 +10730,6 @@ La vocation de ce programme est d'assurer une rénovation des réseaux électriq
 Ce programme, qui se déroulera de 2012 à 2024, se conçoit notamment en interface technique et calendaire des infrastructures d’accueil des FREMM et des SNA Barracuda.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 293 -->
 
 II - CONTENU PHYSIQUE
 
@@ -11083,7 +10795,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 V – ASPECTS FINANCIERS
 
@@ -11126,7 +10837,6 @@ II - CONTENU PHYSIQUE
 A ce stade, la rénovation des réseaux électriques de la base navale de Toulon regroupe les opérations d’infrastructures relatives à l'adaptation des réseaux électriques aux besoins du port militaire de Toulon pour les 30 prochaines années, sous garantie de la continuité du fonctionnement opérationnel de la base navale et du respect des exigences de sûreté nucléaire durant les travaux.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 295 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -11176,7 +10886,6 @@ V – ASPECTS FINANCIERS
 La non affectation des crédits prévus (40,10 M€) s’explique par le changement de portage de l’opération vers un traitement hors tranche fonctionnelle qui a partiellement induit la surconsommation en EJ hors tranche fonctionnelle (+38,8 M€). L’autre partie de cette surconsommation est liée à l’intégration dans le programme d’infrastructure de l’alimentation électrique de la zone Missiessy au profit des sous-marins Barracuda. La sous-consommation en CP (-3,1 M€) s’explique par des engagements tardifs.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 5.3 – Tableau des engagements et des paiements (en M€)
 
@@ -11219,7 +10928,6 @@ Ensemble des systèmes d’information et de communication opérationnels des fo
 - entraînement des forces aériennes. Il permet également le renforcement de l’interopérabilité avec nos alliés, en particulier avec Air Command and Control System de l’OTAN. Les travaux d'infrastructure sont essentiellement liés à l’implantation d’un centre de contrôle, de coordination et de commandement à Cinq-Mars-la-Pile en Touraine. Sur ce site, les travaux prévus doivent permettre au programme d’armement de faire installer l’ensemble du système. Les anciennes installations sont retirées, les galeries et l’approvisionnement en énergie sont remis à niveau. Enfin, les unités devant sortir de l’ouvrage d’accueil sont relogées sur le camp Mailloux. En périphérie de cette opération majeure un grand nombre de sites de l’armée de l’air verront des travaux préalables d’infrastructure afin de redéployer ou de mettre en place des nouveau systèmes de surveillance, de guidage et de contrôle du trafic aérien.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 297 -->
 
 3.2 - Aspects industriels et commerciaux - Maître d’ouvrage : EMAA ;
 
@@ -11267,7 +10975,6 @@ La sous-consommation en CP (-2,3 M€)  résulté du décalage des travaux de la
 #### 5.3 – Tableau des engagements et des paiements (en M€)
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OPERATION : RESTRUCTURATION. TOUR A – BALARD
 
@@ -11333,7 +11040,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 299 -->
 
 <!-- tableau id=p299-t152 pages=299 -->
 - **Titre** : 5.2 – Tableau du suivi des Autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -11358,7 +11064,6 @@ Le dossier de clôture a été validé début 2014.
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p300-t162 pages=300 -->
 - **Titre** : ACTION N° 05 Systèmes d'information, d'administration et de gestion
@@ -11407,7 +11112,6 @@ L’activité « Socle d’infostructure » est le résultat de la fusion de l�
 - orienter et appuyer le traitement de l'information durant son cycle de vie afin de fournir une information exacte, sous la forme voulue, dans les délais requis et d'une qualité suffisante pour répondre aux besoins d'une organisation.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 301 -->
 
 Autorisations d’engagement et des crédits de paiement année 2014 (en €)
 
@@ -11424,7 +11128,6 @@ L’acquisition d’une licence libératoire en lieu et place de licences par ut
 L’augmentation de la consommation d’AE est due au retard pris sur le déploiement et la généralisation de SIGALE qui a nécessité la prolongation du MCO pour l’ancien système SIEX. En revanche, la baisse de la consommation des CP est consécutive à quelques dysfonctionnements rencontrés dans le traitement des factures dématérialisées.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Décisionnel : +0,1 M€ en AE et +0,1 M€ en CP
 
@@ -11471,7 +11174,6 @@ La sous-consommation en AE et en CP est consécutive à la résiliation partiell
 Le service d'infrastructure de la défense a eu recours à des prestations supplémentaires d’assistance pour l’application de Conduite d’Opérations du Service d’Infrastructure (COSI) (AMOA et MOE). Les engagements tardifs relatifs au projet de Gestion Technique du Patrimoine (GTP) impliquent un décalage des paiements sur 2015.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 303 -->
 
 ### Sécurité de défense : 0,6 M€ en AE et -1,5 M€ en CP
 
@@ -11496,7 +11198,6 @@ La sous-consommation en AE et en CP provient des difficultés de livraison par l
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (EN M€)
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p304-t162 pages=304 -->
 - **Titre** : ACTION N° 06 Politiques des ressources humaines
@@ -11545,7 +11246,6 @@ Cette action regroupe les crédits destinés à la mise en œuvre des politiques
 Les principales mesures 2014 sont décrites au niveau des sous-actions.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 305 -->
 
 SOUS-ACTION n°3 : Reconversion
 
@@ -11580,7 +11280,6 @@ La surconsommation des CP (+2,5 M€) s’explique par l’addition des écarts 
 - le non-paiement des prestations commandées sur le marché AFPA DEFMOB (-1,1 M€). Ces paiements interviendront en 2015.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Fonctionnement courant
 
@@ -11627,7 +11326,6 @@ Les crédits de l'action sociale recouvrent principalement les dépenses suivant
 Les crédits de formation et d'instruction couvrent des actions de formation initiale et continue du personnel civil de la défense.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 307 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -11642,7 +11340,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 - Action RH pour l’insertion des personnes handicapées Les ressources sont assurées dans leur totalité par le versement de fonds de concours en provenance du FIPH. Les fonds initialement prévus n’ont pas été perçus dans leur totalité. En effet, seule l’annuité 2013 de la convention triennale 2013-2015 a été versée en gestion 2014.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La consommation (0,4 M€) correspond ainsi à la ressource obtenue.
 
@@ -11687,7 +11384,6 @@ Cette OB regroupe les crédits destinés à la couverture des frais de gestion p
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 309 -->
 
 Les ressources extra budgétaires perçues au titre des fonds de concours et des attributions de produits sont conformes aux prévisions.
 
@@ -11706,7 +11402,6 @@ L’écart entre la consommation et la prévision correspond à :
 ### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p310-t176 pages=310 -->
 - **Titre** : ACTION N° 08 Politique culturelle et éducative
@@ -11757,7 +11452,6 @@ L’écart entre la consommation et la prévision correspond à :
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 311 -->
 
 ### CONTENU DE L'ACTION
 
@@ -11792,7 +11486,6 @@ Les principales mesures de l’année ont été :
 Cette opération stratégique comprend les crédits relatifs aux actions culturelles et à la mise en valeur du patrimoine, laquelle englobe notamment les trois musées.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### 2. ASPECTS FINANCIERS
 
@@ -11819,7 +11512,6 @@ La surconsommation en AE (0,5 M€) résulte d’une part du décalage de l’oc
 L'écart entre la consommation et la prévision en LFI 2014 s'explique par de faibles ventes de coéditions et réalisation de recettes issues des tournages et des prises de vue.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 313 -->
 
 SOUS-ACTION N°02 : GESTION ET COMMUNICATION DES ARCHIVES HISTORIQUES DE LA DEFENSE
 
@@ -11844,7 +11536,6 @@ Cette sous-action comprend des fonctions supports (OB « communication et relati
 - Formation et instruction La surconsommation constatée en AE et en CP (+0,02 M€) résulte, d’une part, des engagements réalisés en fin d’année pour des formations inscrites au plan de formation 2014 et facturées cette même année et, d’autre part, à un besoin supplémentaire de formation métier qui a pu être satisfait en fin d’année avec l’ouverture de formations archivistiques (formation initialement prévue en 2015 mais réalisée sur les dernières semaines de l’année 2014).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Conservation du patrimoine culturel La sous-consommation en AE (-0,4 M€) et en CP (-0,3 M€) constatée sur cette OB est principalement liée à des mesures d’économie sur l’achat de matériaux de conservation (-0,1 M€) et sur les prestations de nettoyage environnemental (-0,1 M€). De plus, l’OB a fait face à une sous-réalisation des prévisions de fonds de concours lié au rattachement tardif de produits issus des coéditions (-0,1 M€).
 
@@ -11867,7 +11558,6 @@ L'écart entre la consommation et la LFI 2014 s'explique principalement par des 
 ### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 315 -->
 
 <!-- tableau id=p315-t162 pages=315 -->
 - **Titre** : ACTION N° 10 Restructurations
@@ -11915,7 +11605,6 @@ L'écart entre la consommation et la LFI 2014 s'explique principalement par des 
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -11950,7 +11639,6 @@ Cette OB regroupe les actions inscrites dans la "convention mobilité" prévue p
 Cette OB enregistre une absence de consommation (-0,2 M€) qui se justifie par le fait que les rencontres avec des employeurs potentiels destinées à favoriser le reclassement des personnels restructurés et organisées à proximité des sites (« Forum-emploi », « Rencontre-entreprise » et « Job-dating ») n’ont pas été spécifiques aux militaires provenant de sites restructurés. Cette dépense a été réalisée sur l’action 6 « Politique des ressources humaines ».
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 317 -->
 
 ### Accompagnement des restructurations
 
@@ -12003,7 +11691,6 @@ Les écarts constatés sur l’OB « Accompagnement des restructurations » en A
 L’opération stratégique comprend les crédits destinés à la mise en œuvre du plan de stationnement issu des réformes de 2008. Pour 2014, l’OS comprend les crédits destinés à  financer les réorganisations induites par le Livre Blanc de 2013 et la loi de programmation militaire 2014-2019.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
@@ -12043,7 +11730,6 @@ La sous-consommation en engagements juridiques (-32,7 M€) par rapport aux pré
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 319 -->
 
 Les engagements divers (1,2 M€) correspondent à des engagements complémentaires sur diverses anciennes opérations au titre des révisions de prix.
 
@@ -12100,7 +11786,6 @@ L’écart de -22,4 M€ par rapport au PAP 2014 s’explique tout d’abord par
 - la construction d’un bâtiment EVAT 150 places à Poitiers : -3,1 M€ ;
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - la réfection des joints de dalage de l’atelier de reconstruction engins blindés de la 12 e BSMAT de Gien : --2,9 M€ ;
 
@@ -12167,7 +11852,6 @@ L'année 2014 s’est caractérisée par les principales opérations suivantes :
 L’écart de -2 M€ par rapport au PAP 2014 s’explique par l’annulation de l’opération visant la relocalisation du service vétérinaire de Rennes (-1,5 M€) et des engagements moindres sur la réorganisation du ravitaillement sanitaire de Chanteau (-0,5 M€).
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 321 -->
 
 ### Direction générale de l'armement (2,2 M€) :
 
@@ -12210,7 +11894,6 @@ L’écart de -2,8 M€ par rapport au PAP 2014 s’explique par le report de l�
 TABLEAU DES AUTORISATIONS D'ENGAGEMENTS DES TRANCHES FONCTIONNELLE (EN M€)
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
 
@@ -12257,7 +11940,6 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 323 -->
 
 ### CONTENU DE L'ACTION
 
@@ -12272,7 +11954,6 @@ Deux protocoles, signés respectivement le 2 novembre 2013 et le 18 septembre 20
 Cette opération stratégique a pour objectif le soutien de directions d’administration centrale ainsi que le financement d’importantes opérations dimensionnantes pour le ministère (PPP Balard, parc de véhicules de la gamme commerciale et de véhicules attribués individuellement,…).
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Accompagnement des restructurations Cette OB ne porte plus d’engagements nouveaux. Les seules AE inscrites en LFI correspondent à une réserve parlementaire. L’écart de consommation en CP (-0,5 M€) correspond à l’écoulement d’engagements antérieurs à 2009. Les crédits concernant l’accompagnement des restructurations sont désormais retracés exclusivement sur l’action 10 « Restructurations ».
 
@@ -12311,7 +11992,6 @@ Les écarts entre la consommation et la prévision LFI de + 2,5 M€ en AE et de
 - une surconsommation (+1,3 M€ en AE et +0,9 M€ en CP) pour les dépenses récurrentes de contentieux non contractuels en matière d’accidents de circulation et d’accidents de service, ainsi que pour les condamnations juridictionnelles.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 325 -->
 
 - Déplacements et transports La sous-consommation constatée (-1,4 M€ en AE et -2,1 M€ en CP) résulte d’une politique globale de réduction des dépenses de déplacement des personnels (voyages en seconde classe pour le transport ferroviaire, billets low-cost pour le transport aérien et développement de la vidéo-conférence).
 
@@ -12356,7 +12036,6 @@ La consommation s’est établie à 99,2 M€ en AE et 67,8 M€ en CP, contre u
 - autres modifications contractuelles (8,5 M€ en AE et 3,1 M€ en CP), qui concernent la reprise des prestations nettoyage et les réseaux protégés. L’écart de -5,3 M€ en AE s’explique par des décalages calendaires dans les mises à disposition des bâtiments découlant par exemple de la découverte d’anciennes fortifications sur la parcelle ouest.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L‘écart de +18,2 M€ en CP correspond principalement aux paiements intervenus en 2014 au titre d’engagements complémentaires tels que des opérations de dépollution, d’investissements spécifiques au profit de certaines entités, ou de prises en compte de surcoûts directs et indirects générés en cours de réalisation du projet.
 
@@ -12399,7 +12078,6 @@ L’écart (1,1 M€ en AE et 0,7 M€ en CP) correspond à la non prise en comp
 - la sous-consommation (-0,4 M€ AE=CP) des dépenses relatives à l’entretien courant du parc immobilier, lesquelles couvrent principalement les marchés multiservices (MMS), les marchés de facilities management (FM) et les marchés de nettoyage des locaux, de gardiennage et d’entretien des espaces verts, en raison de la libération des emprises.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 327 -->
 
 Le règlement d’impôts et taxes (taxes sur les bureaux, taxes de balayage, etc.) ainsi que des charges locatives relatives à l’hébergement à Issy-les-Moulineaux de la mission du système d’information des ressources humaines (SIRH) sont proches des prévisions (-0,2 M€ en AE et -0,4 M€ en CP).
 
@@ -12440,7 +12118,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études e
 Autorisations d’engagement et des crédits de paiement (en €) :
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Subvention IRSN
 
@@ -12455,7 +12132,6 @@ Au même titre, une dotation (0,4 M€) est attribuée pour le recours par le DS
 ### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 329 -->
 
 ## OPÉRATEURS
 
@@ -12497,7 +12173,6 @@ Les crédits de subventions pour charges de service public comprennent le financ
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2014 -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
@@ -12513,7 +12188,6 @@ Les crédits de subventions pour charges de service public comprennent le financ
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 331 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -12546,7 +12220,6 @@ L’ECPAD enregistre en 2014 un bénéfice de 0,4 M€, proche des prévisions d
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement, pour la période 2013-2018, approuvé par France Domaine le 20 août 2014, a été adopté par le conseil d’administration le 15 octobre 2014.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p332-t144 pages=332 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12600,7 +12273,6 @@ Le compte financier intègre des ressources affectées par le service parisien d
 Les investissements réalisés en 2014 ont essentiellement permis d’assurer la continuité des travaux liés au plan de sauvegarde et de numérisation des collections (0,5 M€), l’achat de matériels techniques relatifs au plan d’équipement (0,8 M€) et les travaux du futur bâtiment de direction (0,5 M€).
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 333 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12650,7 +12322,6 @@ Les crédits versés à partir du programme 212 et imputés à l’action 11 « 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014. (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur (190 / Recherche dans les domaines de l'énergie, du développement et de la mobilité durables).
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2014 -->
 
 ### Musée de l'air et de l'espace
 
@@ -12692,7 +12363,6 @@ En exécution, les subventions et dotations prévues ont été versées, hors r�
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 335 -->
 
 <!-- tableau id=p335-t130 pages=335 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -12742,7 +12412,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2014 -->
 
 ### Musée de l'armée
 
@@ -12774,7 +12443,6 @@ En exécution, les subventions prévues ont été versées, hors réserve de pr�
 De plus, des subventions supplémentaires non prévues ont été versées depuis l’action 2 « Politique de mémoire » du programme 167 (0,15 M€) afin de financer la création du nouvel espace « Fusillés pour l’exemple » dans le cadre de la participation du musée aux projets mémoriels liés à la Première Guerre mondiale et depuis l’action 8 « Politique culturelle et éducative » du programme 212 (0,05 M€) au titre de l’organisation de la saison musicale des Invalides.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 337 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -12823,7 +12491,6 @@ Les autres subventions de l’État (150 K€), inscrites en ressources dans le 
 L’écart entre les prévisions et la réalisation des investissements correspond à la valorisation des principaux travaux associés à l’amélioration de l’environnement scientifique et culturel de l’établissement, tels que la rénovation du pôle sud d’accueil des visiteurs, la construction d’un centre documentaire, d’un espace permanent sur les Figurines, Petits modèles d’artillerie et Instruments de musique et d’aménagements muséographiques consacrés aux Fusillés de la Première Guerre mondiale.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2014 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12867,7 +12534,6 @@ Le bilan de l’exécution du contrat d’objectifs et de performance 2012-2014,
 Les travaux de maîtrise des risques comptables et financiers ont fait l’objet d’un point de situation lors du conseil d’administration du 14 novembre 2014. Le plan d’action et la carte des processus des risques seront présentés aux administrateurs en juin 2015.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 339 -->
 
 <!-- tableau id=p339-t144 pages=339 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12921,7 +12587,6 @@ L’écart entre les AE et les CP de 1,5 M€ résulte d’un défaut de clôtur
 La baisse des charges de personnel s’explique notamment par des vacances de postes et le report des mesures de la loi Sauvadet en 2015. La diminution des charges de fonctionnement s’explique notamment par le décalage de 2014 à 2015 du déménagement à Dugny (baisse de 1 M€ des dotations aux amortissements et provisions). Les autres subventions de l’État, inscrites en ressources du tableau de financement, correspondent aux financements accordés pour la réhabilitation d’un hangar à Dugny. L’écart entre les prévisions et les investissements réalisés en 2014 est lié à la réalisation partielle des travaux à Chaillot et dans les ports, la diminution des acquisitions et des études de recherche développement.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2014 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12980,7 +12645,6 @@ L’écart de 0,12 M€ constaté entre la ressource LFI et l’exécution s’e
 - la subvention exceptionnelle de 1 M€ mentionnée précédemment.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 341 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -13027,7 +12691,6 @@ Les autres produits du SHOM correspondent à des ressources propres provenant pr
 L’écart entre les prévisions et le réalisé sur les investissements (+1,7 M€) résulte pour l’essentiel des reports 2013 et de la mise à jour du plan pluriannuel d’investissement.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2014 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -13074,7 +12737,6 @@ Pilotage Recherche et Innovation L’activité a été plus soutenue que prévue
 Produits et services L’activité d’impression, de magasinage et de distribution des cartes et ouvrages papier, nettement moindre que prévue, explique en grande partie l’écart entre prévision et réalisation des dépenses de personnel. Le développement de l’impression à la demande des cartes a permis de réduire les travaux de stockage et de tenue à jour. L’impression d’ouvrages a également diminué avec l’arrêt de la diffusion des annuaires de marées sous forme papier. Enfin, la gestion de la documentation nautique au profit des forces a fait l’objet d’une demande moins forte. La diminution des dépenses de fonctionnement provient des études amont et s’explique par une surestimation importante du coût des heures de calcul sur le nouveau calculateur de Météo-France utilisé pour les études de modélisation, le retard de la notification de la nouvelle convention avec la DGA portant sur les nouveaux programmes d’études amont et le report de quelques études qui ont été plus complexes que ce qui avait été prévu. Cette diminution est compensée par une augmentation des dépenses d’investissement (amélioration du système d’analyse et de prévision océanographique SOAP, acquisition d’un calculateur, développement de l’espace de diffusion et du portail des données et produits du SHOM).
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 343 -->
 
 <!-- tableau id=p343-t212 pages=343 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13090,7 +12752,6 @@ Produits et services L’activité d’impression, de magasinage et de distribut
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -13105,7 +12766,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 ### SCHÉMA DE DÉVERSEMENT ANALYTIQUE DU PROGRAMME
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense ANALYSE DES COÛTS Programme n° 212 345 -->
 
 <!-- tableau id=p345-t159 pages=345 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -13162,7 +12822,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p346-t194 pages=346 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -13210,7 +12869,6 @@ L’analyse entre les dépenses directes (2 927 M€) au RAP 2014 et les crédit
 - la réalisation, non prévue initialement, de 10,1 M€ d’engagements juridiques sur le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » ;
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2014 Soutien de la politique de la défense ANALYSE DES COÛTS Programme n° 212 347 -->
 
 - le report en 2015 de la construction d’un bâtiment d’hébergement à Poitiers, des opérations de rénovation à Taverny, d’adaptation bâtimentaire à Brétigny-sur-Orge et de déconstruction à Cuers ;
 
@@ -13256,7 +12914,6 @@ Le passage des dépenses directes aux coûts directs (-593 M€) en 2014 s’exp
 - la prise en compte des opérations relatives à la production immobilisée conduit à diminuer les coûts pour 6 M€. Cette diminution correspond à la neutralisation de charges de personnel ayant contribué à la production d’immobilisation. La contrepartie de cette opération est la valorisation des actifs produits en interne.
 
 <!-- p. 349 -->
-<!-- entete-page: PROGRAMME 146 -->
 
 # Équipement des forces
 
@@ -13275,7 +12932,6 @@ Le passage des dépenses directes aux coûts directs (-593 M€) en 2014 s’exp
 <!-- /sommaire -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -13302,7 +12958,6 @@ Le programme 146 regroupe les programmes et opérations d’armement permettant 
 - le système de forces « Dissuasion » , garantie fondamentale de la sécurité nationale, est au cœur des moyens qui permettent à la France d’affirmer son autonomie stratégique. En 2014, la crédibilité technique des composantes océanique et aéroportée a été renforcée par des réalisations importantes : lancement des travaux de développement de l’incrément du missile océanique stratégique M51 dans sa version M51.3, préparation des travaux de rénovation à mi-vie du système d’arme nucléaire aéroporté ASMPA, rénovation des flottes d’avions ravitailleurs C 135 FR et KC 135, mise en service des installations EPURE (phase 1) et LMJ (première expérimentation du Laser méga joule), poursuite de l’adaptation des sous-marins nucléaires lanceurs d’engin SNLE au missile M51. La crédibilité de la posture a également bénéficié cette année du traitement des obsolescences et de la modernisation des transmissions stratégiques (poursuite des travaux du programme TRANSOUM) malgré le report en 2015 des lancements du stade d’orientation du programme TRANSAERO et du stade d’élaboration du moyen SYREDEC NG ;
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Équipement des forces Programme n° 146 351 -->
 
 - le système de forces « Commandement et maîtrise de l’Information » contribue à l’autonomie de décision et aux échanges d’informations. Il intègre des moyens de recueil de l’information, de transmission et d’exploitation et concourt à la fonction stratégique « Connaissance et anticipation qui est prioritaire pour les armées. En 2014, le système de commandement et de conduite des opérations aérospatiales (SCCOA) a été amélioré par la livraison d’un radar rénové de défense aérienne haute et moyenne altitude, et par la commande de seize nouveaux radars. Le chantier de rénovation du premier Système de Détection et de Commandement Aéroporté (avion AWACS) a été achevé et l’avion restitué à l’armée de l’air. Les moyens de communications ont été renforcés par les commandes de la dernière station SYRACUSE, de soixante-six postes MELCHIOR pour les forces spéciales, d’installations de réseaux RIFAN sur des bâtiments de la Marine, de stations d’élongation de réseaux ASTRIDE, des stations sol du système COMCEPT ou encore par le lancement du stade d’élaboration des programmes DESCARTES et COMSAT NG. Le lancement du stade d’élaboration du programme GEODE 4D contribuera à l’amélioration de la maîtrise de l’information d’environnement géophysique. La poursuite des travaux de réalisation du système MUSIS et la poursuite du stade d’élaboration du programme CERES permettront de développer les capacités de suivi de situation et de veille stratégique. Cependant, les acquisitions prévues en 2014 d’un système d’Avion Léger de Surveillance, Acquisition, Reconnaissance à des fins de Renseignement (ALSR) et d’un système drone MALE ont été reportées faute de maturité des dossiers d’acquisition. Par ailleurs, la commande d’un vecteur aérien supplémentaire pour le système MALE a été effectuée ;
 
@@ -13315,7 +12970,6 @@ Le programme 146 regroupe les programmes et opérations d’armement permettant 
 Au sein du programme, certaines acquisitions complémentaires non planifiées dans la LFI ont été également décidées pour faire face à un besoin impérieux issu du retour d’expériences des engagements opérationnels Barkhane, Chammal et Sangaris. Elles concernent prioritairement les communications, les forces spéciales, la protection des combattants et l’adaptation de l’armement.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### Une performance qui s’inscrit dans le respect des objectifs à long terme
 
@@ -13361,7 +13015,6 @@ La LFI 2015 s’inscrit dans sa continuité.
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 353 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13397,7 +13050,6 @@ Système de forces « Commandement et maîtrise de l’information »   :
 - le système de commandement et conduite des opérations aériennes (SCCOA étape 4), - le système d’information SI TERRE, - le système d’environnement géophysique GEODE 4D, - le système d’information des armées (SIA), - le système de transmission par satellites SYRACUSE III, - le réseau de transmission hautes fréquences MELCHIOR, - le réseau IP de force aéronavale RIFAN étape 2, - les stations navales de télécommunication TELCOMARSAT, - l’opération de sécurisation des télécommunications SSI, - le réseau tactique de zone ASTRIDE phase 2, - le réseau de desserte IP RDIP, - le système de communication par satellites de nouvelle génération COMSAT NG, - le système de communication d’élongation de projection et de théâtre COMCEPT,
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 - la rénovation « mi-vie » des appareils de type E-3F AWACS (SDCA).
 
@@ -13438,7 +13090,6 @@ Source des données : contrôle de gestion de la DGA. Explications sur la constr
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 355 -->
 
 Commentaires techniques
 
@@ -13519,7 +13170,6 @@ La liste des livraisons valorisées réalisées est fournie ci-dessous :
 La progression dans la réalisation des équipements en 2014 atteint 81,3 % pour un objectif inscrit au PAP 2014 de 85 % (soit - 3,7 points de moins que la prévision). Cet indicateur global est supérieur aux résultats obtenus les années précédentes et reflète une bonne maîtrise des jalons de l’année 2014, mais il demeure en deçà des objectifs que s’assignent les responsables de programme. L’objectif a été tenu sur les 3 systèmes de forces « Dissuasion », « Projection – mobilité – soutien » et « Protection et sauvegarde ». En revanche, il n’est pas atteint pour les systèmes de forces « Commandement et maîtrise de l’information » et « engagement et combat ».
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Par système de forces, les observations suivantes peuvent être faites :
 
@@ -13566,7 +13216,6 @@ Pour le système de forces « Protection et sauvegarde », la progression dans l
 Concernant l’évolution des délais de réalisation (le délai moyen de réalisation s’élève en 2014 à + 3,87 mois en moyenne sur les 48 programmes suivis), l’indicateur a connu une augmentation principalement due aux décisions LPM.
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 357 -->
 
 Pour cet indicateur, les évolutions liées aux décisions LPM représentent un retard de 2,71 mois. Elles concernent tout particulièrement les opérations A400M, FREMM, FSAF et FELIN dont pour certaines les cibles ont été à la fois réduites et les livraisons étalées. Hors prise en compte des évolutions liées aux décisions LPM, le résultat de l’indicateur montrerait une bonne maîtrise globale du délai (+ 1,16 mois) en dessous du plafond PAP de deux mois.
 
@@ -13608,7 +13257,6 @@ Commentaires techniques
 Source des données : contrôle de gestion de la DGA.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Mode de calcul : l’indicateur permet d’identifier les variations des devis des opérations d’armement. Il donne le cumul des variations des devis des programmes entrant dans le périmètre (exprimé en pourcentage par rapport à la somme des devis au 31 décembre de la période de gestion précédente) sur la période de gestion considérée. Les programmes ou opérations d’armement concernés sont ceux au stade de réalisation identifiés dans les tableaux des fiches JPE.
 
@@ -13621,7 +13269,6 @@ La réalisation 2014 affiche une performance meilleure que prévu en raison de l
 L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 0,39 %. Les décisions LPM ont entraîné globalement une augmentation des devis de 0,21 %. Hors éléments consécutifs de décisions LPM, l’évolution moyenne annuelle des devis à terminaison serait en 2014 de 0,18 %. Comme les années précédentes, l’indicateur est en deçà de la cible plafond de 1,5 %. Ce résultat confirme une bonne maîtrise des devis à terminaison. Les devis des principales opérations d’armement sont suivis individuellement chaque année. Ils sont définis suivant des données physiques et calendaires consolidées au début de chaque stade, dans le cadre d’une démarche qualité, reconnue et certifiée.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 359 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -13749,10 +13396,8 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 361 -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p362-t256 pages=362-364 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -13890,10 +13535,8 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 365 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -14018,10 +13661,8 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 367 -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p368-t256 pages=368-370 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -14158,10 +13799,8 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 371 -->
 
 <!-- tableau id=p371-t237 pages=371 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -14199,7 +13838,6 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -14243,7 +13881,6 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 373 -->
 
 <!-- tableau id=p373-t138 pages=373 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -14296,7 +13933,6 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p374-t138 pages=374 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -14315,7 +13951,6 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 375 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14454,7 +14089,6 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 377 -->
 
 <!-- tableau id=p377-t729 pages=377 -->
 - **Titre** : (*) hors FDC et ADP pour les montants de la LFI
@@ -14467,7 +14101,6 @@ L’évolution annuelle brute des devis à terminaison s’élève en 2014 à + 
 [^3]: 3 474 742
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p378-t138 pages=378 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -14508,7 +14141,6 @@ Hors titre 2 Le solde des transferts s’élève à + 14,7 M€ en AE et + 19,4 
 - 0,6 M€ en AE et 0,7 M€ en CP en provenance du programme 205 « Sécurité et affaires maritimes, pêche et aquaculture » et 0,2 M€ en AE et en CP en provenance du programme 302 « Facilitation et sécurisation des échanges » au titre du projet « Spationav2 » qui vise à améliorer la surveillance maritime en mutualisant les équipements et les informations de la marine nationale et de la direction des affaires maritimes. 0,2 M€ en CP en provenance du programme 123 « Conditions de vie outre-mer » au titre de la contribution du ministère en charge de l’outre-mer à l’acquisition des hélicoptères stationnés en Polynésie (0,12 M€) et à l’acquisition d’une barge remonte-filet pour la Guyane (0,1 M€).
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 379 -->
 
 ### Décrets de virement
 
@@ -14551,7 +14183,6 @@ Hors titre 2 Les rattachements d’attributions de produits et de fonds de conco
 - de participations étrangères aux frais d’études et de fabrication relatifs aux programmes en coopération (3,1 M€).
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p380-t150 pages=380 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -14591,7 +14222,6 @@ Un mouvement de fongibilité asymétrique de 3,5 M€ en AE et en CP a été ré
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 381 -->
 
 <!-- tableau id=p381-t114 pages=381 -->
 | Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
@@ -14629,7 +14259,6 @@ Aussi, dans le contexte du pilotage et de la maîtrise renforcés des effectifs 
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p382-t150 pages=382 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -14677,7 +14306,6 @@ Les principaux transferts réalisés sont 10 contrôleurs des coûts en provenan
 Toutes les données de flux sont issues des systèmes d'information des ressources humaines du ministère de la défense.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 383 -->
 
 <!-- tableau id=p383-t140 pages=383 -->
 - **Titre** : 1 – Réalisation de sorties en 2014
@@ -14730,7 +14358,6 @@ Le nombre de sorties recensées en 2014 est supérieur de 11 % au nombre de sort
 Calculé au niveau ministériel, le GVT solde s'établit à 5,56 M€. il se compose d'un GVT positif et d'un GVT négatif respectivement évalués à +176,83 M€ et à −171,27 M€. La déclinaison du GVT (positif et négatif) a été réalisée au prorata des EMR constatés au 31 décembre 2014 (restitution SIRH ministériel). Décliné au programme 146, le GVT solde s'établit à +0,24 M€ en 2014.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p384-t148 pages=384 -->
 - **Titre** : RÉFÉRENTIEL D’OPÉRATION BUDGÉTAIRE
@@ -14767,7 +14394,6 @@ En 2014, ces dépenses sont inférieures de 20 % au montant programmé en PAP. D
 Afin de permettre l'adaptation du ministère de la défense aux nouvelles missions qui lui sont dévolues à la suite des orientations définies dans le cadre des Livres blancs successifs, un dispositif d'accompagnement social du personnel est mis en œuvre afin de faciliter les réorganisations. Ce plan d'accompagnement social des restructurations comprend des mesures d'aide à la mobilité et des mesures d'incitation au départ. Les crédits destinés au financement des mesures d'accompagnement du personnel civil sont regroupés sur le programme 212 « Soutien de la politique de défense » au sein de l’action 10. En fonction des besoins, une partie de ces crédits a été mobilisée en faveur du personnel civil du programme 144 « Environnement et prospective de la politique de défense ». Pour le personnel militaire, les crédits destinés au financement d'un pécule modulable d'incitation au départ, de l’indemnité spécifique de préparation à la reconversion, du complément forfaitaire de l’indemnité pour charges militaires et de l’allocation à la mobilité du conjoint sont regroupés au programme 178 « Préparation et emploi des forces », au programme 146 « Équipement des forces » pour 4,17 M€ et au programme 212 « Soutien de la politique de défense ».
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 385 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -14833,7 +14459,6 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p386-t346 pages=386 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -14878,7 +14503,6 @@ Entre 2013 et 2014, le coût d'entrée de l'ensemble des catégories de personne
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 387 -->
 
 <!-- tableau id=p387-t135 pages=387 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -14927,7 +14551,6 @@ L'exécution du plan catégoriel au profit du personnel du ministère de la déf
 Les crédits liés au versement de la cotisation employeur au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) ne sont pas intégrés dans le montant de l’enveloppe du compte d’affectation spéciale (CAS) pensions.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p388-t131 pages=388 -->
 - **Titre** : Taux applicables en 2014 :
@@ -14963,7 +14586,6 @@ Par ailleurs, le montant de la cotisation employeur est de :
 La rubrique « autres prestations sociales » comprend les éléments suivants : allocations handicapés des personnels civils et militaires, allocations servies à la famille, dispositif de cessation d’activité anticipé amiante et autres prestations des personnels civils et militaires.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 389 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -14974,7 +14596,6 @@ La rubrique « autres prestations sociales » comprend les éléments suivants :
 Ce tableau, réalisé sur le périmètre du seul programme 146, présente les écarts en AE et en CP entre les prévisions (LFI + prévision FDC/ADP du PAP 2014) et les données d’exécution.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### AUTORISATIONS D'ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€)
 
@@ -14989,7 +14610,6 @@ Précision méthodologique La présentation des crédits et des dépenses fiscal
 7Programme 402 : programme d’investissements d’avenir  « Excellence technologique des industries de défense »
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 391 -->
 
 <!-- tableau id=p391-t161 pages=391 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -15025,7 +14645,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -15038,7 +14657,6 @@ Un écart résiduel demeure avec les consommations nettes :
 - du fait d’engagements et paiements directs sur le CAS « Fréquences » et au titre du PIA sur le programme 402. Le montant important de reste à payer s’explique par le fait que les dépenses du programme sont constituées en grande partie d’engagements pluriannuels. L’essentiel de ce reste à payer concerne les programmes à effet majeur, dont le reste à payer à fin 2014 s’établit à presque 28 000 M€. Le détail des restes à payer est fourni dans la JPE par action.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 393 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -15092,7 +14710,6 @@ Ce tableau, ayant vocation à traduire le physique réalisé au titre du program
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p394-t150 pages=394 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -15138,7 +14755,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action. Le maître d’œuvre Astrium SAS est devenu Airbus Defence and Space (Airbus DS).
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 395 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -15193,7 +14809,6 @@ Les affectations ont été revues suite à l’évolution des engagements. L’�
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p396-t140 pages=396 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15241,7 +14856,6 @@ III - DESCRIPTION TECHNIQUE 3.1 - Performances Conforme au projet annuel de perf
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 397 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -15295,7 +14909,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p398-t152 pages=398 -->
 - **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
@@ -15335,7 +14948,6 @@ III - DESCRIPTION TECHNIQUE 3.1 - Performances Conforme au projet annuel de perf
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 399 -->
 
 <!-- tableau id=p399-t152 pages=399 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS 4.1 – Calendrier
@@ -15388,7 +15000,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 Les principaux engagements 2014 recouvrent les études préalables à la rénovation à mi-vie de l’ASMPA.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’écart constaté sur le reste à payer à fin 2013 s'explique par la prise en compte de l’exécution 2013 décrite dans le RAP 2013. En outre, un retrait d’engagement avait été anticipé, en PLF 2014, comme devant intervenir sur la gestion 2014 ; ce qui avait pour effet de diminuer le reste à payer à due concurrence. Pour des raisons techniques, ce retrait n’a pas pu être réalisé en 2014 ; c’est ce qui explique l’écart entre le reste à payer du PLF et celui du PLR.
 
@@ -15424,7 +15035,6 @@ IV – ASPECTS FINANCIERS 4.1 - Autorisations d’engagement et crédits de paie
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 401 -->
 
 Tant pour les AE que pour les CP, l’écart entre la consommation et les ressources budgétaires prévues en LFI s’explique par le fait que la majorité des engagements et des paiements a été réalisée sur ressources budgétaires issues du programme 402 (financement de l’activité par le PIA). L’écart entre la consommation de CP et les ressources budgétaires prévues en LFI s’explique par le fait que certaines activités programmées initialement au programme 146 ont été financées par des ressources déployées à partir du PIA.
 
@@ -15471,7 +15081,6 @@ Cette sous-action regroupe les travaux et opérations visant à :
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables du contenu physique de la sous-action.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -15512,7 +15121,6 @@ Pour l’OB « Aviation de transport et de ravitaillement », l’écart en enga
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 403 -->
 
 #### 4.3 – Tableau des engagements et des paiements (en M€)
 
@@ -15560,7 +15168,6 @@ L’augmentation des paiements 2014 résulte principalement de la prise en compt
 L’écart constaté sur le reste à payer à fin 2013 s’explique principalement par la prise en compte de l’exécution 2013 décrite dans le RAP 2013.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Une partie des paiements de la sous-action a été effectuée au titre de l’action 1 du programme 402 « Excellence technologique des industries de défense ».
 
@@ -15603,7 +15210,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Pour la composante océanique, les écarts en engagement et en paiement sont expliqués au paragraphe 4.3.
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 405 -->
 
 <!-- tableau id=p405-t140 pages=405 -->
 - **Titre** : 4.3 – Tableau des engagements et des paiements (en M€)
@@ -15654,7 +15260,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous action.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -15708,7 +15313,6 @@ Ce tableau, ayant vocation à traduire le physique réalisé au titre du program
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 407 -->
 
 Pour l’OB « Dissuasion : transmissions stratégiques », les principaux engagements 2014 recouvrent :
 
@@ -15765,7 +15369,6 @@ Ce tableau, ayant vocation à traduire le physique réalisé au titre du program
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p408-t149 pages=408 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -15808,7 +15411,6 @@ I - BESOINS OPERATIONNELS
 Le système de commandement et de conduite des opérations aériennes (SCCOA) permet de remplir, les missions de surveillance et de contrôle de l’espace aérien, de coordination de la défense sol-air, de préparation et de conduite des opérations aériennes, tant sur le territoire national qu’en opérations extérieures. Il comprend un ensemble de capteurs (radars), de centres d’opérations et de moyens de transmissions formant un réseau fortement automatisé et interopérable avec les alliés (OTAN). Les systèmes développés doivent être compatibles avec les systèmes civils de la circulation aérienne et concourir à la Posture Permanente de Sûreté (PPS). Les évolutions du SCCOA sont gérées par étapes, chacune constituant un programme d’armement. L’étape 3 et l’étape 4 sont en cours de réalisation. La phase 2 de l’étape 4 a été lancée fin 2013.
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 409 -->
 
 1.2 - Cible
 
@@ -15861,7 +15463,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 La phase 2 vise à pérenniser et à faire évoluer les capacités du système de systèmes SCCOA et permettra de maintenir les capacités opérationnelles actuelles avec quelques améliorations : homogénéisation des planchers de détection sur l’ensemble de la France, nouveaux radars basse altitude PPS disposant d’une détection 3D, renforcement de la sécurité informatique et mise en place de passerelles multi-niveaux sécurisées.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 3.2 - Aspects industriels et commerciaux
 
@@ -15932,7 +15533,6 @@ L’évolution des calendriers de mise en service des derniers sites SRSA (syst�
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 411 -->
 
 La commande anticipée de 6 radars fixes moyenne et basse altitude 3D sur les 12 commandés en 2014 (SCCOA 4.2) a permis au maître d’œuvre industriel de contractualiser la totalité des approvisionnements et des contrats de sous-traitances. Cette commande groupée a permis des gains de négociation ainsi que la sécurisation des livraisons. Le calendrier commandes/livraisons de la phase 2 du programme SCCOA étape 4 a été défini au lancement de la réalisation fin 2013. Les écarts de livraison des radars HMA rénovés résultent de retards de mise à disposition de ces radars à l’industriel.
 
@@ -15962,7 +15562,6 @@ Les affectations du programme SCCOA étape 4 ont été revues suite à l’évol
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p412-t150 pages=412 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -16001,7 +15600,6 @@ L’écart en paiement 2014 résulte principalement :
 - pour SCCOA 3, de moindres paiements liés au décalage des engagements et des retards des travaux d’infrastructures et de soutien du fait du décalage des opérations CLA et SRSA, - pour SCCOA 4, de la bascule d’une partie des paiements vers 2015 suite au décalage de 6 mois des engagements dans l’année. Ces décalages sont dus à des négociations plus longues que prévu.
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 413 -->
 
 ### SOUS-ACTION N° 25 Commander et conduire - Système d'information TERRE
 
@@ -16055,7 +15653,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p414-t138 pages=414 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -16110,7 +15707,6 @@ Les principaux engagements 2014 recouvrent :
 - du report de commandes de matériels NUMTACT, - de la consolidation en cours des expressions de besoin pour ATLAS, entraînant un report en 2015 des engagements.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 415 -->
 
 ### SOUS-ACTION N° 27 Commander et conduire - Données numériques géographiques et 3D (DNG 3D)
 
@@ -16154,7 +15750,6 @@ Par rapport aux aspects industriels et commerciaux, les changements suivants son
 La stratégie d’acquisition définitive de l’opération GEODE 4D sera définie au lancement de la réalisation.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -16211,7 +15806,6 @@ Les principaux engagements 2014 recouvrent le maintien en condition opérationne
 La production de données géographiques prévue en 2014 a été reporté en 2015, décalant les paiements 2014 associés.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 417 -->
 
 ### SOUS-ACTION N° 28 Commander et conduire - Autres opérations
 
@@ -16266,7 +15860,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’opération OMEGA est entrée en stade d’orientation en 2014. Son calendrier sera défini lors du lancement de la réalisation.
 
@@ -16332,7 +15925,6 @@ L’écart en FDC/ADP s’explique par l’évolution du calendrier de l’opér
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 419 -->
 
 Les principaux engagements 2014 sur les autres opérations d’armement (AOA) recouvrent :
 
@@ -16385,7 +15977,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Par rapport aux aspects industriels et commerciaux présentées en PAP 2014, une partie du paragraphe a été modifié comme suit : la réalisation des composants logiciels du SIA fait l’objet de processus compétitifs et d’appel aux maîtres d’œuvre historiques permettant ainsi d’accéder aux meilleures compétences du domaine des systèmes d’information de la défense et du monde civil.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -16444,7 +16035,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 421 -->
 
 Les principaux engagements 2014 recouvrent :
 
@@ -16498,7 +16088,6 @@ III - DESCRIPTION TECHNIQUE
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions des performances de la sous-action.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 3.2 - Aspects industriels et commerciaux
 
@@ -16559,7 +16148,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 423 -->
 
 5.3 – Tableau des engagements et des paiements (en M€)
 
@@ -16600,7 +16188,6 @@ Le programme MELCHIOR vise à doter les forces (dont les forces spéciales) de m
 MELCHIOR permettra en outre l’accès maîtrisé aux moyens complémentaires suivants : HF, VHF, satellites militaires ou civils, GSM, RTC, réseau d’infrastructure, réseaux IP.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p424-t136 pages=424 -->
 - **Titre** : 1.2 - Cible
@@ -16669,7 +16256,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 425 -->
 
 Les affectations ont été revues suite à l’évolution des engagements. Les écarts en engagement et en paiement sont explicités au paragraphe 5.3.
 
@@ -16712,7 +16298,6 @@ Cette sous-action regroupe l’ensemble des opérations du domaine « communicat
 Le programme PR4G est clos depuis 2010. Les premières étapes de RIFAN et d’ASTRIDE sont achevées.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p426-t148 pages=426 -->
 - **Titre** : 1.2 – Cible
@@ -16748,7 +16333,6 @@ SSI (Systèmes de sécurité de l’information) L’opération incrémentale SS
 COMSAT NG (COMmunications par SATellite de Nouvelle Génération) L’opération COMSAT NG prendra la succession du système SYRACUSE III et fournira un système de communications militaires par satellite robuste vis-à-vis des menaces adverses (agressions informatiques, brouillage…). Elle répond aux besoins des forces en capacités de télécommunications par satellites nécessaires à l’engagement des armées et au commandement des forces déployées, sur le territoire national et dans les zones prioritaires d’intérêt définies par le livre blanc de 2013, étendues de l’Atlantique jusqu’aux Antilles. Elle assurera la cohérence avec l’existant et répondra à l’évolution du besoin et de la menace, en particulier en termes de débits, d’utilisations tactiques des stations (encombrement réduit, robustesse, facilité d’emploi…), de capacité à communiquer en mouvement (drones, porteurs terrestres et aéronautiques…) et d’interopérabilité avec l’OTAN.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 427 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -16791,7 +16375,6 @@ Le jalon de début de l’exploitation nominale du réseau RDIP (besoin initial)
 La livraison du dernier bâtiment RIFAN étape 2 (hors SNLE) a été mise en cohérence avec l’évolution du calendrier des arrêts techniques des bâtiments cibles. Le décalage du jalon de lancement du stade d’élaboration de l’opération COMSAT NG de juin à décembre 2014, sans impact à ce stade sur l’objectif de mise en service du système, provient de la nécessité d’effectuer en 2014 des analyses complémentaires.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p428-t136 pages=428 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -16849,7 +16432,6 @@ La livraison du dernier bâtiment RIFAN étape 2 (hors SNLE) a été mise en coh
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 429 -->
 
 La date de livraison des premières stations sol COMCEPT prévues initialement en 2013 a été ajustée en adéquation avec la mise en service du satellite de mars 2014. Des aléas techniques rencontrés par l’industriel sur le développement du segment sol ont conduit à un décalage des commandes et des livraisons des stations suivantes.
 
@@ -16887,7 +16469,6 @@ Pour RDIP, l’écart entre l’affectation réalisée et la prévision est lié
 Les écarts en paiement sont expliqués au paragraphe 5.3.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p430-t136 pages=430 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16942,7 +16523,6 @@ Les principaux engagements 2014 recouvrent :
 - la commande de la production d’installations RIFAN 2 et soutien associé, - la commande de stations ASTRIDE de série, des éléments de raccordements et formations associés, - la commande de stations sol du système COMCEPT et prestations de validation associées, - des études de levée de risques COMSAT NG,
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 431 -->
 
 - la densification de certaines emprises et une partie de l’exploitation et des frais financiers RDIP, - le développement et la production de chiffreurs IP, la commande de systèmes de surveillance MTLID, du développement du nouveau composant cryptographique, du lancement des études des matériels informatiques sécurisés et de l’approvisionnement de produits de protection de l'information dans le cadre de l’opération SSI, - la commande des évolutions et de la modernisation des Systèmes Multifonctionnels de Distribution de l'Information (équipements MIDS LVT) dans le cadre de l’opération des liaisons de données tactiques et la commande du maintien en condition opérationnelle des réseaux de télécommunication pour le reste des AOA.
 
@@ -16980,7 +16560,6 @@ Le programme CONTACT vise à doter les forces d’un réseau de radiocommunicati
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -17045,7 +16624,6 @@ L’écart en paiement est expliqué au paragraphe 5.3.
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 433 -->
 
 <!-- tableau id=p433-t148 pages=433 -->
 - **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
@@ -17100,7 +16678,6 @@ Cette sous-action regroupe les affaires permettant de conduire des opérations d
 - STERNES : Système Tactique d’Ecoute, de RadioGiométrie et d’Exploitation du Spectre électromagnétique.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - SDT : Système de Drones Tactiques ;
 
@@ -17151,7 +16728,6 @@ III - DESCRIPTION TECHNIQUE
 Par rapport au projet annuel de performance 2014, il n’y a pas eu en 2014 d’évolutions notables des performances de la sous-action, à l’exception de l’opération Mise à niveau Hawkeye. Mise à niveau Hawkeye :
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 435 -->
 
 Conformément à la loi de programmation militaire 2014-2019, l’opération de mise à niveau comprend :
 
@@ -17201,7 +16777,6 @@ En conformité avec la LPM 2014-2019, l’opération SEVI repose désormais sur 
 Le stade d’élaboration de l’opération SDT a été lancé en 2014.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p436-t136 pages=436 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -17253,7 +16828,6 @@ Le stade d’élaboration de l’opération SDT a été lancé en 2014.
 Les échéanciers des opérations ALSR, ROEM Tactique, SDT et UAV MALE seront définis lors du lancement de leur réalisation
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 437 -->
 
 V – ASPECTS FINANCIERS
 
@@ -17309,7 +16883,6 @@ Les affectations sur SEVI, MALE, ROEM tactiques et ALSR ont été revues suite �
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p438-t136 pages=438 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -17354,7 +16927,6 @@ SDCA Rénovation : Les écarts en paiements 2014 résultent du décalage de la r
 SDT : Les principaux engagements 2014 ont été la commande de soutien et la commande de deux vecteurs aériens pour la capacité intérimaire SDTI.
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 439 -->
 
 SEVI : Les travaux prévus en 2014 relatifs à la définition du contenu de l’opération SEVI ont été reportés. Les principaux engagements 2014 recouvrent la commande de 10 stations pour le Centre National de Ciblage (CNC), les stations équipant actuellement le CNC datant du début des années 2000 étaient devenues obsolètes.
 
@@ -17390,7 +16962,6 @@ Dans une logique européenne, et afin de remplacer les systèmes existants (syst
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -17457,7 +17028,6 @@ L’écart en paiement est expliqué au paragraphe 5.3.
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 441 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -17496,7 +17066,6 @@ L’opération DESCARTES (Déploiement des Services de Communication et architec
 La cible du programme DESCARTES sera définie au lancement de la réalisation.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 II - CONTENU PHYSIQUE
 
@@ -17548,7 +17117,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 443 -->
 
 <!-- tableau id=p443-t136 pages=443 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -17595,7 +17163,6 @@ Les performances du programme CERES seront précisées au lancement du stade de 
 Les aspects industriels et commerciaux présentés en PAP 2014 ont été modifiés comme suit : le maître d’œuvre industriel sera AIRBUS Defence and Space, avec comme cotraitant Thales Airborne Systems. Le CNES intervient par ailleurs en délégation de maîtrise d’ouvrage.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -17649,7 +17216,6 @@ Les principaux engagements 2014 recouvrent la fin des études de conception et l
 L’écart en engagement s’explique principalement par la décision de lancer ces travaux en 2014 en anticipation du stade de réalisation. La hausse des paiements s’explique d’une part par un déroulement du programme plus favorable que prévu et d’autre part, par des paiements associés aux engagements précités.
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 445 -->
 
 <!-- tableau id=p445-t162 pages=445 -->
 - **Titre** : ACTION N° 08 Projection - mobilité - soutien
@@ -17707,7 +17273,6 @@ Ce tableau, ayant vocation à traduire le physique réalisé au titre du program
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p446-t150 pages=446 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -17755,7 +17320,6 @@ II - CONTENU PHYSIQUE
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables du contenu physique de la sous-action.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 447 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -17818,7 +17382,6 @@ Les affectations ont été revues suite à l’évolution des engagements. L’�
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p448-t152 pages=448 -->
 - **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
@@ -17857,7 +17420,6 @@ Cette sous-action couvre également les évolutions des avions de transport de l
 Quatre missions lui sont associées : la participation à la projection des forces par voie aérienne, la participation au soutien logistique et au renforcement des forces pré-positionnées, de souveraineté et de maintien de l'ordre outre-mer, la participation à l'assistance aux opérations humanitaires et le transport médicalisé. Les programmes AUG, CASA CN235 et BPC sont clos.
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 449 -->
 
 <!-- tableau id=p449-t140 pages=449 -->
 - **Titre** : 1.2 - Cible
@@ -17920,7 +17482,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 Une livraison de 150 EPC a été avancée en 2014.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 V – ASPECTS FINANCIERS
 
@@ -17980,7 +17541,6 @@ Les principaux engagements 2014 recouvrent :
 - l’acquisition de deux avions de transport à long rayon d’action (levée de l’option d’achat).
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 451 -->
 
 L’écart en engagement sur les AOA résulte des reports de commande de 2013 vers 2014 notamment sur des opérations liées à l’aviation de transport. Les écarts en engagements et en paiements 2014 sur l’activité TLRA résultent de la prise en compte de l’activité aérienne réalisée.
 
@@ -18021,7 +17581,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -18080,7 +17639,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements 2014 recouvrent l’intégration d’enregistreurs de paramètres incluse dans la mise à hauteur réglementaire des appareils et des travaux supplémentaires non prévus en PAP 2014 liés aux chantiers de rénovation et du soutien initial relatif au système électro-optique.
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 453 -->
 
 La baisse des paiements 2014 résulte des difficultés industrielles rencontrées fin 2013 et début 2014, de la prise en compte de la fin de gestion 2013, des ressources disponibles en 2014 et de l’application du principe de gestion mutualisée des ressources au niveau du programme 146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2014 en PLF a basculé dans le solde sortant de la gestion 2014 et a été payé début 2015.
 
@@ -18124,7 +17682,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -18189,7 +17746,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 455 -->
 
 Les principaux engagements 2014 recouvrent les mesures liées au réaménagement du programme (étalement des livraisons) et le soutien initial des hélicoptères terrestres. Les engagements de hausses économiques prévus en PLF 2014 n’ont pas été réalisés.
 
@@ -18239,7 +17795,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -18299,7 +17854,6 @@ L’écart en engagement et en paiement sur les AOA est expliqué au paragraphe 
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 457 -->
 
 <!-- tableau id=p457-t152 pages=457 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18358,7 +17912,6 @@ Les Porteurs Polyvalents Terrestres ont pour mission :
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -18422,7 +17975,6 @@ L’affectation de 110 M€, prévue au PAP 2014, a été réalisée en décembr
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 459 -->
 
 <!-- tableau id=p459-t140 pages=459 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18477,7 +18029,6 @@ III - DESCRIPTION TECHNIQUE
 Conforme au projet annuel de performances 2014, il n’y a pas eu, en 2014, d’évolutions notables des performances de la sous-action.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 3.2 - Aspects industriels et commerciaux
 
@@ -18535,7 +18086,6 @@ Ces fonds de concours ont été versés initialement au programme 178 « Prépar
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 461 -->
 
 <!-- tableau id=p461-t140 pages=461 -->
 - **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
@@ -18586,7 +18136,6 @@ Le MRTT (Multi-Role Transport Tanker - avion multi-rôles de ravitaillement en v
 Le contenu physique défini lors du lancement de la réalisation couvre le développement et la livraison de 12 avions A330 MRTT. Il comprend également des éléments de soutien et de formation associés aux avions (en particulier pièces de rechange, outillages, outils de formation, prestations initiales de maintenance et de formation).
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -18641,7 +18190,6 @@ Les affectations ont été revues suite à l’évolution des engagements. Les �
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 463 -->
 
 Les engagements 2014 couvrent le développement des avions MRTT et la production du premier avion dans sa version initiale. Les écarts en engagements 2014 résultent de la finalisation de la négociation du contrat de réalisation. Les écarts en paiements 2014 résultent de la prise en compte de la fin de gestion 2013, des ressources disponibles en 2014 et de l’application du principe de gestion mutualisée des ressources au niveau du programme 146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2014 en PLF a basculé dans le solde sortant de la gestion 2014 et a été payé début 2015.
 
@@ -18692,7 +18240,6 @@ Ce tableau, ayant vocation à traduire le physique réalisé au titre du program
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p464-t150 pages=464 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -18746,7 +18293,6 @@ Le missile de croisière naval (MDCN) vise à permettre la conduite d’opérati
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 465 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -18804,7 +18350,6 @@ V - ASPECTS FINANCIERS
 Les écarts en paiement sont expliqués au paragraphe 5.3
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p466-t140 pages=466 -->
 - **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -18865,7 +18410,6 @@ III - DESCRIPTION TECHNIQUE
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des performances de la sous action.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 467 -->
 
 #### 3.2 - Aspects industriels et commerciaux
 
@@ -18931,7 +18475,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements 2014 recouvrent des hausses économiques.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 59 Frapper à distance - RAFALE
 
@@ -18973,7 +18516,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous action.
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 469 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -19031,7 +18573,6 @@ V - ASPECTS FINANCIERS
 Sur RAFALE F3R, l’écart entre l’affectation réalisée et la prévision est lié à des choix relatifs au niveau de chargement des tranches fonctionnelles, compte tenu des AE disponibles sur le programme 146. Il est sans impact sur les engagements.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p470-t140 pages=470 -->
 - **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -19079,7 +18620,6 @@ L’écart en paiement sur les autres opérations d’armement est lié à des r
 L’augmentation des paiements 2014 sur RAFALE résulte principalement de la prise en compte du solde 2013 ayant basculé sur la gestion 2014, non considéré lors de la construction du PLF. L’application du principe de gestion mutualisée a permis de réaliser des paiements excédant la prévision. L’évolution des paiements sur F3R résulte des dispositions négociées fin 2013 dans l’attente de la concrétisation des exports du Rafale. L’écoulement des paiements du reste à payer repose sur le calendrier des livraisons issu des travaux de programmation (hypothèse de contrats export permettant de maintenir la cadence de production).
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 471 -->
 
 ### SOUS-ACTION N° 61 Frapper à distance - Autres opérations
 
@@ -19138,7 +18678,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -19202,7 +18741,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 473 -->
 
 Pour l’opération PDL NG, l’écart entre l’affectation réalisée et la prévision est lié à des choix relatifs au niveau de chargement des tranches fonctionnelles, dans le cadre du pilotage centralisé des ressources du programme 146. Il est sans impact sur les engagements. L’écart en paiement est expliqué au paragraphe 5.3.
 
@@ -19258,7 +18796,6 @@ PA CdG : ATM2 : Les principaux engagements 2014 recouvrent la commande des trava
 PDL NG : Les principaux engagements 2014 recouvrent la commande des pods de série.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les écarts en paiements 2014 résultent de la prise en compte de la fin de gestion 2013, des ressources disponibles en 2014 et de l’application du principe de gestion mutualisée des ressources au niveau du programme P146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2014 en PLF a basculé dans le solde sortant de la gestion 2014 et a été payé début 2015.
 
@@ -19301,7 +18838,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 475 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
@@ -19359,7 +18895,6 @@ Les principaux engagements 2014 recouvrent les dépenses pour hausses économiqu
 L’écart constaté sur le reste à payer à fin 2013 s’explique principalement par la prise en compte de l’exécution 2013 décrite dans le RAP 2013.
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 66 Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI)
 
@@ -19415,7 +18950,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES – LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 477 -->
 
 <!-- tableau id=p477-t140 pages=477 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -19479,7 +19013,6 @@ L’écart constaté en engagements s’explique principalement par la prise en 
 - le report en 2015 des rechanges en configuration 32 tonnes.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les écarts en paiements 2014 résultent de diverses causes ;
 
@@ -19532,7 +19065,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 479 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES – LIVRAISONS
 
@@ -19591,7 +19123,6 @@ Les affectations ont été revues suite à l’évolution des engagements. L’�
 Les principaux engagements 2014 recouvrent des modifications sur les équipements Tigre, les hausses économiques et la TVA des contrats OCCAR et nationaux en cours. La commande de transformation de Tigre HAP en version HAD est reportée en 2015. Les écarts en paiements 2014 résultent de la prise en compte de la fin de gestion 2013, des ressources disponibles en 2014 et de l’application du principe de gestion mutualisée des ressources au niveau du programme 146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2014 en PLF a basculé dans le solde sortant de la gestion 2014 et a été payé début 2015.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’écart constaté sur le reste à payer à fin 2013 s’explique principalement par la prise en compte de l’exécution 2013 décrite dans le RAP 2013.
 
@@ -19644,7 +19175,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES – LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 481 -->
 
 <!-- tableau id=p481-t140 pages=481 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -19692,7 +19222,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 Les principaux engagements 2014 couvrent la commande de 40 torpilles et des travaux d’intégration sur sous-marins. Les écarts en engagements 2014 résultent d’une globalisation de commandes permettant d’optimiser les coûts de l’opération.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 70 Opérer en milieu hostile - Torpille MU 90
 
@@ -19746,7 +19275,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 Le décalage des livraisons des MU 90 résulte du retard industriel dans l’assemblage des torpilles.
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 483 -->
 
 <!-- tableau id=p483-t140 pages=483 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -19794,7 +19322,6 @@ L’écart en paiement est expliqué au paragraphe 5.3.
 Les écarts en paiements 2014 résultent de la prise en compte de la fin de gestion 2013, des ressources disponibles en 2014 et de l’application du principe de gestion mutualisée des ressources au niveau du programme 146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2014 en PLF a basculé dans le solde sortant de la gestion 2014 et a été payé début 2015.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 71 Opérer en milieu hostile - Evolution Exocet
 
@@ -19854,7 +19381,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 485 -->
 
 <!-- tableau id=p485-t140 pages=485 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -19910,7 +19436,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements 2014 ont couvert la rénovation de moyens d’essais pour les travaux de qualification du missile Exocet MM40 Block 3c et des hausses économiques. Les écarts en paiements 2014 résultent de la prise en compte de la fin de gestion 2013, des ressources disponibles en 2014 et de l’application du principe de gestion mutualisée des ressources au niveau du programme 146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2014 en PLF a basculé dans le solde sortant de la gestion 2014 et a été payé début 2015.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 73 Opérer en milieu hostile - Frégates multi-missions (FREMM)
 
@@ -19969,7 +19494,6 @@ Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’é
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 487 -->
 
 <!-- tableau id=p487-t152 pages=487 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -20021,7 +19545,6 @@ L’écart constaté sur le reste à payer à fin 2013 s’explique principaleme
 L’augmentation des paiements 2014 résulte principalement de la prise en compte du solde 2013 ayant basculé sur la gestion 2014, non considéré lors de la construction du PLF. L’application du principe de gestion mutualisée a permis de réaliser des paiements excédant la prévision.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 74 Opérer en milieu hostile - SNA Barracuda
 
@@ -20075,7 +19598,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 489 -->
 
 <!-- tableau id=p489-t140 pages=489 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -20127,7 +19649,6 @@ Les principaux engagements 2014 concernent la commande du 4 e sous-marin et ses 
 L’augmentation des paiements 2014 résulte principalement de la prise en compte du solde 2013 ayant basculé sur la gestion 2014, non considéré lors de la construction du PLF. L’application du principe de gestion mutualisée a permis de réaliser des paiements excédant la prévision. Une partie des paiements de la sous-action a été réalisée au titre de l’action 1 du programme 402 « Excellence technologique des industries de défense ».
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 75 Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales
 
@@ -20186,7 +19707,6 @@ Les opérations VHM et VBL sont closes.
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables du contenu physique de la sous-action. En ce qui concerne la rénovation des ATL2, l’intégration de la torpille MU90 s’est achevée en juillet 2014.
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 491 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -20247,7 +19767,6 @@ Le calendrier de l’opération Démantèlement SNA sera consolidé lors de l’
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’échéancier de démantèlement des SNA de classe Rubis sera consolidé lors de l’approbation du dossier de retrait de service.
 
@@ -20301,7 +19820,6 @@ Les redevances (redevances diverses, concessions de licences, cession de droit d
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 493 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -20362,7 +19880,6 @@ Les écarts en paiements 2014 résultent de la prise en compte de la fin de gest
 ATL2 Rénovation : L’augmentation des paiements 2014 et du reste à payer fin 2013 résultent principalement de la prise en compte du solde 2013 ayant basculé sur la gestion 2014, non considéré lors de la construction du PLF. L’application du principe de gestion mutualisée a permis de réaliser des paiements excédant la prévision.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Démantèlement SNA : Les principaux engagements 2014 comprennent le rapport de sûreté de démantèlement du premier SNA. Les écarts en engagements et paiements 2014 sont liés au décalage en 2015 de la poursuite des travaux préparatoires au démantèlement des SNA.
 
@@ -20403,7 +19920,6 @@ II - CONTENU PHYSIQUE
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables du contenu physique de la sous action.
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 495 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -20461,7 +19977,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les engagements 2014 et 2015 couvrent tout le développement et l’industrialisation du VBMR lourd, de l’EBRC, du Leclerc rénové et de la première version de SICS. Les premières commandes de véhicules de séries sont prévues à compter de 2017.
 
@@ -20502,7 +20017,6 @@ L’écart constaté en engagements 2014 s’explique principalement par la mutu
 Les écarts en paiements 2014 résultent de la prise en compte de la fin de gestion 2013, des ressources disponibles en 2014 et de l’application du principe de gestion mutualisée des ressources au niveau du programme 146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2014 en PLF a basculé dans le solde sortant de la gestion 2014 et a été payé début 2015.
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 497 -->
 
 ### SOUS-ACTION N° 88 Missile Moyenne Portée (MMP)
 
@@ -20556,7 +20070,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p498-t140 pages=498 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -20606,7 +20119,6 @@ V - ASPECTS FINANCIERS
 Les écarts en engagement et en paiements résultent du décalage en 2015 de l’acquisition des moyens pour réaliser les prestations d’expertise et essais nécessaires à la phase de réalisation. Ce décalage est sans impact sur le déroulement du programme. Les engagements 2014 réalisés concernent des prestations d’expertise et essais ainsi que de la TVA.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 499 -->
 
 <!-- tableau id=p499-t181 pages=499 -->
 - **Titre** : ACTION N° 10 Protection et sauvegarde
@@ -20661,7 +20173,6 @@ ECHEANCIERS DES PAIEMENTS (EN M€) : Ce tableau, ayant vocation à traduire le 
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p500-t138 pages=500 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -20718,7 +20229,6 @@ Cette sous-action réunit plusieurs opérations d’armement destinées à :
 (*) La cible du programme MIDE correspond aulot de missiles METEOR livré d’ici 2019 (**) La première phase de l’opération « avion de surveillance et d’intervention maritime » (AVSIMAR) couvre la transformation de 4 Falcon 50 en avions de surveillance maritime (SURMAR).
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 501 -->
 
 Les cibles des opérations M2000D rénovation à mi-vie et BSAH seront précisées lors du lancement de la réalisation.
 
@@ -20773,7 +20283,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 L’opération rénovation à mi-vie M2000D est au stade d’élaboration depuis 2011
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p502-t140 pages=502 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -20829,7 +20338,6 @@ Pour l’opération Patrouilleur futur, les affectations ont été revues suite 
 Pour l’opération AVSIMAR, l’écart entre l’affectation réalisée et la prévision est lié à des choix relatifs au niveau de chargement des tranches fonctionnelles dans le cadre du pilotage centralisé des ressources du programme 146. Il est sans impact sur les engagements.
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 503 -->
 
 Pour M2000 RMV, MIDE et SECOIA, l’écart en paiement est expliqué au paragraphe 5.3.
 
@@ -20893,7 +20401,6 @@ Les engagements 2014 couvrent principalement :
 - l’adaptation des bossoirs des frégates de surveillance (pour l’accueil Ecume NG).
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 M2000D Rénovation à mi-vie Les principaux engagements 2014 recouvrent la poursuite des travaux du stade d’élaboration de la rénovation à mi-vie du M2000D. Les écarts en paiements 2014 sur M2000D Rénovation à mi-vie résultent du décalage à fin 2014 de l’engagement de certains travaux du stade d’élaboration.
 
@@ -20936,7 +20443,6 @@ La famille de systèmes sol-air futurs a pour vocation d’assurer l’autodéfe
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables du contenu physique de la sous-action.
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 505 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -20992,7 +20498,6 @@ Le décalage de la livraison des deux derniers systèmes SAMP/T résulte de reta
 - retard industriel impactant les livraisons négociées en 2014.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 V - ASPECTS FINANCIERS
 
@@ -21043,7 +20548,6 @@ I - BESOINS OPERATIONNELS
 Cette sous-action a pour objectif d’assurer la relève du système d’arme MISTRAL en dotation dans les forces, qui équipe les unités d’artillerie sol-air, les bâtiments de la marine nationale et les escadrilles d’hélicoptères.
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 507 -->
 
 <!-- tableau id=p507-t140 pages=507 -->
 - **Titre** : 1.2 - Cible
@@ -21107,7 +20611,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p508-t140 pages=508 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -21167,7 +20670,6 @@ Les programmes PAAMS et frégates Horizon sont clos.
 Conforme au projet annuel de performances 2014, il n’y a pas eu en 2014 d’évolutions notables du contenu physique de la sous-action.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 509 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -21225,7 +20727,6 @@ V - ASPECTS FINANCIERS
 Les écarts en engagement et en paiement sur les autres opérations d’armement (AOA) sont expliqués au paragraphe 5.3.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p510-t140 pages=510 -->
 - **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21273,7 +20774,6 @@ L’écart constaté en engagements s’explique principalement par le report :
 Les écarts en paiements 2014 résultent de retards industriels et de la prise en compte de la fin de gestion 2013, des ressources disponibles en 2014 et de l’application du principe de gestion mutualisée des ressources au niveau du programme 146. Ainsi, sur les AOA, une partie des paiements prévus en 2014 en PLF a basculé dans le solde sortant de la gestion 2014 et a été payé début 2015.
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 511 -->
 
 <!-- tableau id=p511-t181 pages=511 -->
 - **Titre** : ACTION N° 11 Préparation et conduite des opérations d'armement
@@ -21328,7 +20828,6 @@ Ce tableau, ayant vocation à traduire le physique réalisé au titre du program
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p512-t150 pages=512 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -21369,7 +20868,6 @@ Au cours de la gestion 2014, le montant des attributions de produits perçues es
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 513 -->
 
 L’écart entre les consommations constatées et la prévision effectuée dans le PAP 2014 s’explique de la manière suivante :
 
@@ -21418,7 +20916,6 @@ Le montant de l’indemnité compensatrice SNCF a été réactualisé pour prend
 Les dépenses de cette OB sont globalement conformes à la prévision. Leur légère diminution a été obtenue par la poursuite des mesures de réductions des dépenses relatives aux déplacements des personnels DGA.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### OB « Fonctionnement courant DGA »
 
@@ -21465,7 +20962,6 @@ Les attributions de produits ont été supérieures à la prévision :
 - 3,5 M€ environ correspondent à un raccourcissement du délai total de recouvrement des ordres d’acceptation par rapport aux années précédentes.
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 515 -->
 
 ### SOUS-ACTION N° 90 Investissements pour les opérations d'armement
 
@@ -21510,7 +21006,6 @@ La réalisation des opérations est assurée :
 SIMMAD, direction générale de la gendarmerie nationale, DIRISI, etc.).
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les travaux d’entretien et de mises aux normes, qui représentent des opérations à flux, font généralement l’objet de marchés pluriannuels passés sur appels d’offres. Le maintien en condition opérationnelle des aéronefs d’essais fait l’objet de marchés industriels ou de contrats avec le SIAé sous maîtrise d’ouvrage déléguée de la SIMMAD.
 
@@ -21574,7 +21069,6 @@ Les écarts en engagement et paiement sont expliqués au paragraphe 5.2.
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 517 -->
 
 Les principaux engagements 2014 ont concerné :
 
@@ -21617,7 +21111,6 @@ L’exécution 2014 s’inscrit en retrait de 13 M€ en engagements et de 9 M�
 En 2014, la section technique de l’armée de terre (STAT) a contribué à la conduite de près de 400 opérations d’armement et a conduit 172 EVTO, EXTO, essais et expertises diverses.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Ainsi les équipes de marque des groupements de la STAT ont conduit des EVTO/EXTO au profit du TIGRE HAD (campagne « temps chaud », tirs air-air et air-sol, navalisation), du NH 90 CAIMAN (campagne de contre-mesures électroniques et tirs MAG 58), du programme lance-roquette unique LRU) (intégration dans la chaîne ATLAS et campagne de tirs en Suède), du système de décontamination de matériel sensible (SDMS), des brouilleurs actifs et réactifs avec goniométrie (BARAGE), du système FÉLIN (version 1.3 et RIF NG), du missile moyenne portée (MMP), de la roquette nouvelle génération (NG) et du programme SCORPION (évaluation des démonstrateurs de la tourelle de l’engin blindé de reconnaissance et de combat (EBRC) et du châssis du véhicule blindé multi-rôle (VBMR)).
 
@@ -21661,7 +21154,6 @@ Ce domaine regroupe les dépenses additionnelles d’alimentation lors des expé
 Les dépenses liées aux transports de matériels et aux produits pétroliers dans le cadre des essais et des expérimentations ont été supérieures aux prévisions. Il s’explique par exemple par le transport de 2 tigres HAD en juin
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 519 -->
 
 2014 pour la campagne de tir temps chaud à Djibouti qui a été réalisé par la location d’Antonov en substitution d’un avion de l’armée de l’air prévu initialement.
 
@@ -21698,7 +21190,6 @@ L’écart constaté par rapport à la LFI s’explique en grande partie par l�
 L’écart constaté par rapport à la LFI s’explique notamment par une légère surconsommation annuelle d’énergie. La part des CP correspondants à cette surconsommation pour le mois de décembre n’interviendra qu’en 2015.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### SOUS-ACTION N° 94 Soutien - Expérimentation Marine
 
@@ -21753,7 +21244,6 @@ Dans le cadre de la construction budgétaire 2015, les crédits de cette sous-ac
 Les dépenses sont globalement conformes aux prévisions.
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 521 -->
 
 <!-- tableau id=p521-t148 pages=521 -->
 - **Titre** : OPERATION STRATEGIQUE : FONCTIONNEMENT ET ACTIVITÉS SPÉCIFIQUES
@@ -21791,7 +21281,6 @@ En 2014, les activités ont été liées principalement aux programmes A400M « 
 Dans le cadre de la construction budgétaire 2015, les crédits de cette sous-action ont été transférés à l’action 4 du programme 178 « Préparation et emploi des forces ».
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p522-t136 pages=522 -->
 - **Titre** : OPERATION STRATEGIQUE : ACTIVITÉS OPÉRATIONNELLES
@@ -21829,7 +21318,6 @@ La sous consommation en AE et CP s’explique par le report de certaines activit
 Fin 2014, compte tenu de la maîtrise du budget déplacement, le Centre d’Expériences Aériennes Militaires (CEAM) a rattrapé le retard 2013 en mettant l’accent sur l’acquisition de matériels intéressant le centre et les expérimentations.
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 523 -->
 
 <!-- tableau id=p523-t162 pages=523 -->
 - **Titre** : ACTION N° 12 Parts étrangères et programmes civils
@@ -21881,7 +21369,6 @@ Ce tableau, ayant vocation à traduire le physique réalisé au titre du program
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p524-t150 pages=524 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -21922,7 +21409,6 @@ Les travaux menés concernent principalement :
 - SGDSN : acquisition de produits de sécurité
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 525 -->
 
 Cette sous-action, créée de manière transitoire dans l’attente de la mise en œuvre de Chorus par les administrations destinataires des prestations, supporte la fin des activités déjà contractualisées et ne pouvant faire l’objet de transfert. De par sa nature, elle n’est pas dotée en LFI. Les crédits nécessaires sont mis en place en cours de gestion sur le programme 146 « Équipement des forces » par transfert de crédits entre programmes LOLF. Les crédits transférés les années de gestion précédentes et non consommés sont reportés sur l’année suivante.
 
@@ -21934,7 +21420,6 @@ Cette sous-action, créée de manière transitoire dans l’attente de la mise e
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -21949,7 +21434,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 ### SCHÉMA DE DÉVERSEMENT ANALYTIQUE DU PROGRAMME
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Équipement des forces Programme n° 146 527 -->
 
 <!-- tableau id=p527-t159 pages=527 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -22005,7 +21489,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p528-t168 pages=528 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -22052,7 +21535,6 @@ La variation entre les dépenses complètes du RAP 2013 et du RAP 2014 (- 7 %) s
 - l’action 06 « Dissuasion » (- 45,4 %) : cette diminution de 1 348 M€ s’explique principalement par une dotation exceptionnelle de 997 M€ en 2013 (pour 16 M€ en 2014) issue du compte d’affectation spéciale « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien » ;
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Équipement des forces Programme n° 146 529 -->
 
 - l’action 07 « Commandement et maîtrise de l’information » (+ 225,6 %) : cette augmentation de 943 M€ s’explique notamment par une dotation exceptionnelle, en 2014, de 1 868 M€ provenant de ressources ouvertes sur le programme 402 « Excellence technologique des industries de défense ».
 
@@ -22084,7 +21566,6 @@ Le passage des dépenses directes aux coûts directs (- 2,3 Md€) en 2014 s’e
 - la prise en compte des charges à payer 2014 du programme 146 « Équipement des forces » (185 M€). Le montant des charges à payer (CAP) sur ce programme diminue par rapport à 2013 dans la mesure où le précédent exercice était affecté par un montant important de CAP lié au financement d’opérations d’armement en coopération.
 
 <!-- p. 531 -->
-<!-- entete-page: PROGRAMME 402 -->
 
 # Excellence technologique des industries de défense
 
@@ -22102,7 +21583,6 @@ Le passage des dépenses directes aux coûts directs (- 2,3 Md€) en 2014 s’e
 <!-- /sommaire -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Excellence technologique des industries de défense Programme n° 402 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -22137,7 +21617,6 @@ Cette action a été ouverte par la LFR du 8 août 2014, au profit des opérateu
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Excellence technologique des industries de défense Programme n° 402 533 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -22166,7 +21645,6 @@ L’objectif qui vise à développer les moyens, connaissances et compétences d
 Le taux de progression dans la réalisation des investissements dans la recherche et les études au profit de la dissuasion et de l’observation spatiale dépasse de 4 points la prévision initiale. En effet, 94 % des crédits versés aux opérateurs (au titre de la LFI et de la première LFR) ont été effectivement investis sur les projets cibles en 2014. Les 6 % résiduels, ainsi que les crédits de la deuxième LFR de décembre 2014, ont été versés sur des comptes au trésor au profit des opérateurs CEA et CNES. Ils seront effectivement décaissés et investis auprès des bénéficiaires finaux en 2015, en conformité avec l’avancement des projets financés.
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Excellence technologique des industries de défense Programme n° 402 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -22207,7 +21685,6 @@ Le taux de progression dans la réalisation des investissements dans la recherch
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Excellence technologique des industries de défense Programme n° 402 535 -->
 
 <!-- tableau id=p535-t237 pages=535 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -22227,7 +21704,6 @@ Le taux de progression dans la réalisation des investissements dans la recherch
 (*) y.c. FDC et ADP
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Excellence technologique des industries de défense Programme n° 402 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -22250,7 +21726,6 @@ Le taux de progression dans la réalisation des investissements dans la recherch
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2014 Excellence technologique des industries de défense JUSTIFICATION AU PREMIER EURO Programme n° 402 537 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -22298,7 +21773,6 @@ La loi de finances rectificative n° 2014-1655 du 29 décembre 2014 a ouvert 250
 Compte tenu de son caractère spécifique, le programme 402, créé pour l’année 2014 au titre du programme d’investissements d’avenir (PIA), a été exempté de mise en réserve.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Excellence technologique des industries de défense Programme n° 402 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p538-t161 pages=538 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -22333,7 +21807,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2014 Excellence technologique des industries de défense JUSTIFICATION AU PREMIER EURO Programme n° 402 539 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -22365,7 +21838,6 @@ L’écart entre les crédits inscrits en LFI et la réalisation 2014 s’expliq
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Excellence technologique des industries de défense Programme n° 402 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p540-t162 pages=540 -->
 - **Titre** : ACTION N° 02 Maîtrise des technologies spatiales
@@ -22405,7 +21877,6 @@ Ainsi l’année 2014 a été marquée par :
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2014 Excellence technologique des industries de défense JUSTIFICATION AU PREMIER EURO Programme n° 402 541 -->
 
 <!-- tableau id=p541-t181 pages=541 -->
 - **Titre** : ACTION N° 03 Recherche civile et militaire

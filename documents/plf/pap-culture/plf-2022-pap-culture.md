@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -167,7 +166,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## CULTURE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -200,7 +198,6 @@ Ce budget traduit plus largement les ambitions suivantes :
 - des moyens humains supplémentaires et la poursuite de la remise à niveau numérique du ministère.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Culture Mission 9 -->
 
 En cohérence avec la politique de développement de l’éducation artistique et culturelle, les moyens alloués au pass Culture seront en augmentation de +140 M€ pour permettre sa généralisation sur l’ensemble du territoire national pour tout jeune adulte de 18 ans, mais également pour l’ouvrir aux lycéens et aux collégiens à partir de la classe de 4 e. En outre, en 2022, un plan global pour l’enseignement supérieur culture sera mis en place avec un effort budgétaire sans précédent de 26 M€ de mesures nouvelles visant à soutenir les étudiants pendant et après leur cursus, à soutenir et moderniser les établissements d’enseignement supérieur culture nationaux et territoriaux.
 
@@ -227,7 +224,6 @@ En 2022, la priorité sera également donnée à la modernisation du Mobilier na
 Les moyens du Mobilier national seront ainsi renforcés en 2022 à hauteur de +4,5 M€ pour accompagner sa transformation en établissement public à caractère administratif, lui donnant les moyens de développer son projet d’établissement, tourné notamment vers la valorisation et la transmission des savoir-faire, le soutien aux métiers d’art et du design, ainsi que l’entretien et la modernisation de ses équipements et bâtiments, et au titre de son schéma directeur immobilier. Dans ce cadre, le futur établissement bénéficiera également d’un renforcement de ses moyens humains à hauteur de 10 emplois.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Impact du plan de relance
 
@@ -265,7 +261,6 @@ Enfin, en favorisant l’emploi, les dispositifs de soutien destinés aux popula
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Culture Mission 11 -->
 
 ### OBJECTIF 2 : Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur (P361)
 
@@ -295,7 +290,6 @@ Enfin, en favorisant l’emploi, les dispositifs de soutien destinés aux popula
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -337,7 +331,6 @@ Enfin, en favorisant l’emploi, les dispositifs de soutien destinés aux popula
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -367,7 +360,6 @@ Enfin, en favorisant l’emploi, les dispositifs de soutien destinés aux popula
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p014-t168 pages=14 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -395,7 +387,6 @@ Enfin, en favorisant l’emploi, les dispositifs de soutien destinés aux popula
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -433,7 +424,6 @@ Enfin, en favorisant l’emploi, les dispositifs de soutien destinés aux popula
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p016-t168 pages=16 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -479,7 +469,6 @@ Enfin, en favorisant l’emploi, les dispositifs de soutien destinés aux popula
 ### MINISTRE CONCERNÉE : ROSELYNE BACHELOT, MINISTRE DE LA CULTURE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Patrimoines Programme n° 175 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -514,7 +503,6 @@ L’accompagnement des acteurs du patrimoine et le déploiement de ces moyens po
 - poursuivre la restauration et l’aménagement du château de Villers-Cotterêts qui a vocation à accueillir la cité internationale de la langue française à l’horizon de 2022. S’inscrivant dans le plan d’ensemble pour la promotion de la langue française et de la francophonie présenté par le Président de la République le 20 mars 2018, le projet vise à faire du château, propriété de l’État et classé au titre des monuments historiques (MH), un site patrimonial attractif, rayonnant sur le territoire local, national et international, ainsi qu’un laboratoire vivant de rencontres et d’expression pour tous les francophones et non-francophones ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 175 Patrimoines 19 -->
 
 - poursuivre et amplifier la mise en œuvre du plan de mise en sécurité des cathédrales pour renforcer progressivement et rapidement leur niveau de sécurité en adaptant les mesures aux spécificités de chacune d’elles, couvrant tant le domaine de la protection des personnes que celui de la préservation du patrimoine ;
 
@@ -539,7 +527,6 @@ L’année 2020 a été marquée par une crise sanitaire sans précédent affect
 Face aux conséquences majeures de la crise sanitaire et au-delà des mesures transversales prises par le Gouvernement, le ministère de la Culture déploie une réponse forte accompagnée de moyens sans précédent. L’enjeu consiste à investir massivement pour, d’une part, soutenir l’emploi et les acteurs de la filière économique du patrimoine et de l’architecture, qu’il s’agisse des propriétaires publics et privés ou des entreprises et indépendants, et d’autre part, renforcer l’attractivité et la dynamique économique des territoires. Cet effort d’investissement se traduira par des retombées indirectes dans les territoires, notamment au bénéficie des métiers du tourisme, liées aux visites du patrimoine local.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Les moyens déployés en faveur du patrimoine et de l’architecture dans la LFI 2021 et le PLF 2022 sont massifs et d’une ampleur inédite : 614 M€ dans le cadre du plan de relance au titre de 2021 et 2022 et 10,3 M€ de CP supplémentaires en 2022 pour le programme 175 par rapport à la LFI 2021. Ils permettront :
 
@@ -570,7 +557,6 @@ La politique des musées contribuera pleinement à l’objectif d’accès à la
 Les institutions patrimoniales sont enfin particulièrement engagées pour offrir des missions aux volontaires du service civique, « citoyens de la culture », dont l’action contribue à favoriser l’accès de tous à la culture et à mettre la culture au service des valeurs républicaines.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 175 Patrimoines 21 -->
 
 ### Assurer la transmission du patrimoine aux générations futures
 
@@ -603,7 +589,6 @@ L’ensemble de cette dépense publique vise à répondre aux prescriptions de l
 La conservation préventive dans le domaine des musées et des archives et la politique de protection et de numérisation et de mise en ligne des archives publiques participent également de ces objectifs.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### Œuvrer pour la cohésion et le développement des territoires à travers leur mise en valeur patrimoniale et architecturale
 
@@ -634,7 +619,6 @@ Outre la direction générale des patrimoines et de l’architecture dont la mis
 - le réseau des conservateurs de l’État mis à la disposition des départements (Archives départementales) et des ministères (Missions des archives) ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 175 Patrimoines 23 -->
 
 - le réseau des établissements publics : le Centre des monuments nationaux (CMN), la Cité de l’architecture et du patrimoine (CAPA), le Centre national d’art et de culture - Georges Pompidou (CNAC-GP), l’Établissement public du château de Fontainebleau (EPCF), l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), l’Établissement public du château, du musée et du domaine national de Versailles (EPV), l’Institut national d’histoire de l’art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le Musée national des arts asiatiques Guimet, le Musée Rodin, l’Établissement public du musée Gustave Moreau et du musée Jean-Jacques Henner, le Musée du Louvre, le Musée du Quai Branly – Jacques Chirac, le Musée Picasso-Paris, le Musée des civilisations de l’Europe et de la Méditerranée, l’Établissement public du musée d’Orsay et du musée de l’Orangerie, l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs- Élysées, le Domaine national de Chambord (DNC), l’Établissement public du palais de la Porte Dorée, l’Établissement public créé en 2019 pour assurer la conduite du chantier de restauration de la cathédrale Notre-Dame de Paris (EP-RNDP) et le nouvel Établissement public du Mont-Saint-Michel, enfin le Musée des Arts Décoratifs (MAD) qui a un statut associatif ;
 
@@ -671,7 +655,6 @@ Outre la direction générale des patrimoines et de l’architecture dont la mis
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -690,7 +673,6 @@ Suite logique de la protection, la conservation – qui consiste à garantir l�
 En matière d’archéologie préventive, deux principes guident les activités de diagnostic et de fouille  : la prévention et l’approche raisonnée. Cette dernière signifie que tout projet d’aménagement n’implique pas nécessairement une fouille. Seuls doivent être menés les diagnostics et les fouilles préventives nécessaires d’un point de vue scientifique pour préserver et améliorer la connaissance du patrimoine archéologique. Les diagnostics visent à identifier le patrimoine archéologique susceptible d’être affecté par un projet d’aménagement. Ils contribuent à préparer, le cas échéant, en fonction des impératifs de recherche et de conservation, les prescriptions de fouilles nécessaires à la sauvegarde par l’étude scientifique des sites dont la conservation physique ne peut être assurée. Certains vestiges ne sont pas de nature à produire des résultats significatifs pour la recherche et seront suffisamment documentés par le diagnostic lui-même. Enfin, pour certains sites particuliers, la mise en œuvre d’une mesure de protection forte (modification du projet, classement au titre des monuments historiques) sera plus adaptée afin d’assurer la transmission de ce patrimoine. L’indicateur 1.2 relatif à l’archéologie préventive permet de suivre les résultats de cette politique.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 25 -->
 
 Enfin, le ministère s’engage à améliorer la qualité de la maîtrise d’ouvrage État en suivant le respect des coûts des opérations réalisées pour son compte par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). L’indicateur 1.3 mesure la qualité de la maîtrise d’ouvrage déléguée à l’OPPIC sous convention de mandat.
 
@@ -746,7 +728,6 @@ N3 = nombre d’arrêtés de prescription de fouilles préventives pris par le p
 N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction archéologique au cours de l’année n + le stock restant à instruire en fin d’année n-1.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.3 – Qualité de la maîtrise d'ouvrage État
 
@@ -789,7 +770,6 @@ En matière de fréquentation, le ministère vise à développer la fréquentati
 Le premier sous-indicateur retenu mesure la fréquentation physique des institutions patrimoniales. Il convient de noter que l’essentiel de la fréquentation est concentré sur un nombre réduit d’institutions et de sites : en 2020, 6 musées réalisent plus de 80 % de la fréquentation totale des musées nationaux relevant du programme « Patrimoines » et 10 monuments nationaux réalisent, pour leur part, près de 70 % de la fréquentation totale des monuments nationaux. Par ailleurs, cet indicateur est particulièrement sensible à la conjoncture nationale et internationale. En 2020, en raison de la pandémie de Covid-19, la fréquentation des institutions patrimoniales connaît une chute historique avec une baisse de plus de 70 % par rapport à l’année 2019 avec deux périodes de fermeture totale de tous les établissements (mi-mars à juin-juillet, novembre et décembre) et de très fortes restrictions des conditions d'accueil des publics. En 2021, la fréquentation physique des institutions patrimoniales a été possible uniquement à partir du 19 mai tout en respectant un protocole sanitaire strict. Pour tenir compte des conséquences de la crise les cibles de fréquentation ont été revues fortement à la baisse. Les effets de la baisse du tourisme et de la réduction des échanges internationaux auront un effet prolongé sur les niveaux de fréquentation constatés dans les musées et les monuments nationaux.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 27 -->
 
 Si ce premier sous-indicateur mesure la fréquentation en valeur absolue, il convient également de l’analyser en valeur relative grâce à deux sous-indicateurs permettant de mesurer les pratiques culturelles des jeunes générations et l’impact des politiques de diversification qui leur sont destinées : mesures de gratuité, développement d’actions éducatives adaptées, dispensées par des professionnels de la médiation, développement d’outils d’information à destination des enseignants, etc. Le deuxième sous-indicateur mesure ainsi la part des moins de 18  ans dans la fréquentation totale et le troisième la part des 18-25 ans résidents de l’Union européenne dans la fréquentation totale.
 
@@ -822,7 +802,6 @@ Mode de calcul :
 1ère ligne : l’indicateur est égal à la somme des visites payantes et gratuites des musées nationaux, des monuments nationaux ouverts à la visite gérés par le CMN et du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) + la somme des scolaires accueillis par les services éducatifs des Archives nationales, des visiteurs reçus dans le cadre de l’offre culturelle. La fréquentation des grandes manifestations nationales (Journées Européennes du Patrimoine, nuit des musées, etc.) est intégrée.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 2ᵉ ligne : I = I1 / I2 exprimé en % avec :
 
@@ -884,7 +863,6 @@ N4 = nombre théorique d’heures d’ouverture au public.
 L’indicateur évolue en PLF 2022 pour refléter le taux de réalisation de l’objectif national relatif au nombre de vues numérisées et mises en ligne fixé annuellement par le service interministériel des archives de France (SIAF). Cela explique l’évolution de la cible en 2022. En effet, le mode de calcul de l’indicateur retenu jusque-là reflétait la part des documents mis en ligne sur le total des documents numérisés. Or, l’indicateur atteignait un plafond dans la mesure où la publication des documents comportant des données à caractère personnel est fortement contrainte par la réglementation en vigueur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 29 -->
 
 ### INDICATEUR 2.3 – Taux de satisfaction du public des institutions et des sites patrimoniaux
 
@@ -923,7 +901,6 @@ S’agissant des travaux de restauration des monuments historiques, il convient 
 Le ministère s’engage également à encourager le développement du taux de ressources propres dans le financement de ses institutions patrimoniales et architecturales (droits d’entrée, mécénat, recettes domaniales, valorisation de la marque, etc.). Les leviers d’action pour y parvenir sont la politique tarifaire dans le respect de l’objectif essentiel de démocratisation de l’accès à la culture, une promotion active des actions culturelles entreprises, la recherche de mécénat, le développement de la fréquentation (voir ci-dessus) et des activités connexes (concessions, location d’espaces, éditions, diffusions, travail approfondi sur la protection des marques et définition d’éléments de négociation pour le droit et la tarification d’utilisation de celles-ci, etc.).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 3.1 – Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
@@ -990,7 +967,6 @@ N4 = Valorisation du personnel T2
 Etablissements non soumis à la comptabilité budgétaire (musée des Arts décoratifs) :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 31 -->
 
 (N1 – N2 + N3) / (N4 – N5 + N6 – N7) avec (données issues de tableaux de situation patrimoniale (compte de résultat et tableau de financement abrégé) :
 
@@ -1009,7 +985,6 @@ N 6 = total ressources
 N7 = CAF
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1044,7 +1019,6 @@ N7 = CAF
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 33 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1077,7 +1051,6 @@ N7 = CAF
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p034-t226 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1100,7 +1073,6 @@ N7 = CAF
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 35 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1139,10 +1111,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1181,7 +1151,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1226,7 +1195,6 @@ Les transferts se décomposent comme suit :
 - 1 ETPT est transféré du programme 175 « Patrimoines » vers le programme 224 « Soutien aux politiques du ministère de la culture » dans le cadre de l’affectation d’un agent en instance du musée d’Orsay au musée Guimet (sur titre 2).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1275,7 +1243,6 @@ Les coûts du PPP se répartissent comme suit :
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 41 -->
 
 <!-- tableau id=p041-t288 pages=41 -->
 - **Titre** : Génération CPER 2021-2027
@@ -1309,7 +1276,6 @@ A partir de 2019, l’action 7 – patrimoine linguistique – du programme 175 
 Les exemples suivants peuvent être cités parmi les principales opérations qui seront financées en 2022 :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - pour les monuments historiques : l’achèvement des travaux de restauration des façades latérales de la cité de la mer à Cherbourg en Normandie, ainsi que la poursuite de la restauration des fortifications de Besançon en Bourgogne-France-Comté, du théâtre antique d’Orange en Provence-Alpes-Côte d’Azur et du familistère de Guise dans les Hauts-de-France ;
 
@@ -1340,7 +1306,6 @@ S’agissant de la génération CPER 2021-2027, les contrats sont en cours de n�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1378,7 +1343,6 @@ Le ministère de la Culture a créé un fonds incitatif et partenarial en faveur
 Les directions régionales des affaires culturelles (DRAC) et les directions des affaires culturelles (DAC) des départements ultramarins, en étroite relation avec les régions, identifient les projets pouvant être éligibles aux interventions du fonds. Ce nouveau dispositif a permis le lancement de plus de 400 opérations sur l’ensemble du territoire qui n’auraient pu démarrer faute de moyens suffisants.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les DRAC mettent également en œuvre les travaux de conservation et de mise en valeur des grands monuments appartenant à l’État affectés au ministère de la Culture tels que les 87 cathédrales ou les abbayes de Fontevraud et de Clairvaux. Le plan de mise en sécurité des cathédrales, mis en place en novembre 2019 et conforté depuis, permet de renforcer les interventions et travaux conduits en matière de sécurisation de ces monuments.
 
@@ -1415,7 +1379,6 @@ Cette mission d’ouverture à un large public est partagée par le Centre des m
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
 L’action « Monuments historiques et patrimoine monumental » se divise en deux rubriques :
 
@@ -1428,7 +1391,6 @@ Les crédits de l’action 1 progressent de 26,0 M€ en AE et de 3,2 M€ en 
 ### A) ENTRETIEN ET RESTAURATION DES MONUMENTS HISTORIQUES
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 1) CRÉDITS MONUMENTS HISTORIQUES « HORS GRANDS PROJETS »
 
@@ -1469,7 +1431,6 @@ Les dépenses de clos et couvert en faveur des Pieux Établissements à Rome, so
 À ces crédits budgétaires du ministère de la Culture peuvent s’ajouter les crédits d’autres ministères (Justice, Intérieur, Armées) pour la restauration des monuments historiques qui leur sont affectés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
 - Crédits déconcentrés : 69,13 M€ en AE et 55,77 M€ en CP
 
@@ -1496,7 +1457,6 @@ Les dépenses d’intervention déconcentrées se décomposent de la façon suiv
 Pour les monuments historiques en main privée, les crédits d’intervention de l’État sont complétés par plusieurs dispositifs fiscaux incitatifs, notamment un régime spécifique de déduction des charges foncières et des déficits fonciers en matière d’imposition sur le revenu (cf. ci-avant, partie relative aux « Dépenses fiscales »).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1529,7 +1489,6 @@ En 2022, la poursuite des travaux de restauration du quadrilatère des archives 
 - 23,2 M€ en AE et 5,8 M€ en CP (+17,4 M€ en AE) au titre du schéma directeur de Fontainebleau. Cette dotation inclut 5,8 M€ en AE/CP précédemment imputés sur les crédits MH hors grands projets.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 Pour de plus amples détails, se reporter au volet « Opérateurs » du PAP.
 
@@ -1565,7 +1524,6 @@ Les financements de l’État au bénéfice du Centre des monuments nationaux (C
 Les dépenses d’investissement s’élèvent à 0,13 M€ en AE=CP en faveur de la Médiathèque de l’architecture et du patrimoine (MAP) afin de contribuer au financement de ses investissements courants (conservation, restauration des collections et numérisation de documents d’archives).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1603,7 +1561,6 @@ L’importance du logement et de sa qualité est apparue comme un enjeu majeur l
 L’ensemble de ces réflexions vise à renforcer la reconnaissance de l’intérêt public de l’architecture, à consolider son rayonnement et sa reconnaissance comme levier de développement culturel, social, économique, environnemental et territorial ainsi qu’à renforcer encore le désir d’architecture chez tous les citoyens. Il a également pour objectif de mieux connaître et soutenir une filière économique et professionnelle, présente partout sur le territoire et aujourd’hui fragilisée.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
 Cette politique de l’architecture renforcée fera partie intégrante des trois grands axes de politique publique qui structurent l’action du ministère.
 
@@ -1634,7 +1591,6 @@ Les « sites patrimoniaux remarquables » (SPR) qui sont destinés à préserv
 Les abords des monuments historiques ont pour objectif de préserver l’environnement de ces monuments et contribuent, à ce titre, à la politique de mise en valeur du cadre de vie urbain et rural. Les périmètres délimités des abords (PDA) assurent la protection des immeubles ou ensembles d’immeubles qui forment avec un monument historique un ensemble cohérent ou qui sont susceptibles de contribuer à sa conservation ou à sa mise en valeur ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le code du patrimoine assure la protection et la préservation des 47biens français inscrits sur la Liste du patrimoine mondial. Des plans de gestion et des zones tampons doivent être mis en œuvre pour assurer la préservation de chacun de ces biens ;
 
@@ -1651,7 +1607,6 @@ Le plan national « Action cœur de ville », lancé le 17 avril 2018, est des
 Le plan national « petites villes de demain » lancé le 1er octobre 2020, vise à améliorer les conditions de vie des habitants des petites communes et des territoires alentour, en accompagnant les collectivités dans des trajectoires dynamiques et respectueuses de l’environnement.  Le programme a pour objectif de renforcer les moyens des élus des villes et leurs intercommunalités de moins de 20 000 habitants exerçant des fonctions de centralités pour bâtir et concrétiser les moyens de concrétiser leurs projets de territoire, tout au long de leur mandat, jusqu’à 2026. Parmi les plus de 1600 communes et intercommunalités lauréates du programme, 83 % sont concernées par une protection au titre des abords de monuments historiques, 16 % sont dotés d’un site patrimonial remarquable, et plus de 63 % disposent d’un fort potentiel patrimonial pour une future élaboration d’un SPR. Les Petites villes de demain retenues peuvent bénéficier des crédits de la relance pour le financement de leurs projets qui contribueront aux trois priorités du Plan que sont l’écologie, la compétitivité et la cohésion. Le patrimoine étant une action thématique prioritaire du programme et un levier de développement de la revitalisation des petites villes, le Plan PVD bénéficie de la forte mobilisation du ministère de la Culture, tant au niveau national que déconcentré, de partenaires financeurs, et de l’appui des partenaires patrimoniaux du ministère de la Culture. En particulier, une convention tripartite entre le ministère de la cohésion des territoires et des relations avec les collectivités territoriales, le ministère de la Culture et la Fondation du patrimoine a notamment pour objet l’attribution de 100 labels spécifiques dans les communes PVD.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 53 -->
 
 <!-- tableau id=p053-t160 pages=53 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1697,7 +1652,6 @@ Ces crédits sont destinés à hauteur de 0,70 M€ en AE=CP au soutien de l�
 0,20 M€ en AE=CP sont destinés à l’Atelier international du Grand Paris (AIGP). Doté d’une mission de prospective culturelle liée au territoire métropolitain, ce GIP a pour mission de favoriser débats, recherches, initiatives et propositions sur les enjeux urbains du Grand Paris.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Crédits déconcentrés : 15,80 M€ en AE=CP
 
@@ -1733,7 +1687,6 @@ Au-delà de la réponse à la crise sanitaire, la politique menée en faveur des
 Trois axes structurants relient les musées aux priorités ministérielles : l’attention portée à tous les publics, l’insertion des musées dans tous les territoires, leur rôle majeur dans l’éducation artistique et culturelle. Les actions qui seront entreprises ou poursuivies en 2022 viseront à inscrire systématiquement les musées de France dans cette dynamique, soit directement via les opérateurs du ministère de la culture soit, par l’intermédiaire des DRAC, auprès des musées territoriaux.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 La conservation des collections à des fins d’étude, de présentation au public et de transmission aux générations futures constitue le cœur de la mission des musées. L’État a trois priorités en matière de gestion des collections :
 
@@ -1768,7 +1721,6 @@ Rendre accessibles tous les chefs-d'œuvre de l'art et les témoignages insignes
 - une politique de diffusion culturelle et de médiation reposant sur le développement de services chargés des publics, sur une offre adaptée aux différents publics et sur le recours aux nouvelles technologies de l’information et de la communication.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Politique de cohésion territoriale
 
@@ -1813,7 +1765,6 @@ Les crédits de l’action 3 progressent de 9,6 M€ en AE et de 1,3 M€ en C
 - 11,83 M€ en AE et CP sont dédiés aux moyens de fonctionnement des services à compétence nationale relevant du service des musées de France, et notamment au fonctionnement des services administratifs, à la conservation et à la connaissance scientifique des œuvres d’art, à l’entretien des bâtiments et à l’accueil du public ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 - 2,90 M€ en CP sont par ailleurs consacrés à la location d’espaces pour le gardiennage des biens culturels, pour assurer la reconduction du bail.
 
@@ -1850,7 +1801,6 @@ Les missions principales de ces opérateurs sont de trois ordres :
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Transferts internes à la mission Culture :
 
@@ -1896,7 +1846,6 @@ DÉPENSES D’INVESTISSEMENT
 Les dépenses d’investissement s’élèvent à 9,26 M€ en AE et 9,46 M€ en CP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
 Les investissements des services à compétence nationale représentent 7,06 M€ en AE et 6,06 M€ en CP.
 
@@ -1931,7 +1880,6 @@ Les crédits centraux se répartissent comme suit :
 Le GIP Port-Royal est le principal bénéficiaire de ces crédits. Cette dotation permet également de poursuivre le soutien aux associations professionnelles qui contribuent au rayonnement de la communauté muséale.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Crédits déconcentrés (fonctionnement) : 11,75 M€ en AE=CP
 
@@ -1972,7 +1920,6 @@ Ces crédits permettent de financer les investissements des établissements suiv
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
 Le patrimoine archivistique est indispensable à la connaissance de l’histoire. L’action du ministère de la Culture poursuit à ce titre plusieurs objectifs :
 
@@ -2001,7 +1948,6 @@ Le cadre élaboré pour la période 2020-2024 identifie trois priorités :
 - le renforcement de l’accompagnement des agents et de l’animation des réseaux, en développant le vivier de compétences du réseau des archives, notamment dans le domaine du numérique, mais également en acculturant l’ensemble des agents à l’archivage à l’ère électronique. A ce propos une nouvelle offre de webinaires à destination des professionnels des archives sur une large échelle, a été définie en 2020 et 2021, ainsi que la mise à disposition d’espaces professionnels pour des communautés numériques.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p062-t213 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2040,7 +1986,6 @@ Les dépenses de fonctionnement courant sont réparties de la façon suivante en
 Ces crédits permettent également de poursuivre la mise en œuvre du projet de portail internet France Archives, site en lien avec les outils européens existants et permettant d’homogénéiser et d’agréger l’ensemble des données françaises actuellement réparties entre les trois services à compétence nationale d’archives (AN, ANMT, ANOM), 100  sites départementaux et 700 sites municipaux.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
 Les crédits destinés aux charges de fonctionnement courant des AN, ANMT, ANOM et du CNMN sont répartis comme suit :
 
@@ -2083,7 +2028,6 @@ Ces crédits sont majoritairement des crédits de fonctionnement consacrés à d
 7,0 M€ en AE=CP sont destinés aux services d’archives départementales (AD) et municipales (AM) afin d’aider à la construction ou à la rénovation des bâtiments notamment dans le cadre de la nouvelle génération des CPER  2021-2027.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 0,9 %
 
@@ -2117,7 +2061,6 @@ Pour remplir ces objectifs, l’État s’est doté d’un ensemble de moyens d�
 Afin de conforter l’attractivité des musées de France sur le territoire, le ministère de la Culture favorise également les politiques d’acquisition des collectivités territoriales, par des actions de veille et d’expertise technique, ainsi que par un soutien financier apporté aux projets les plus significatifs. Ce soutien passe, dans toutes les régions, par les Fonds régionaux d’acquisition pour les musées (FRAM), abondés conjointement par l’État et les Régions. Les projets d’acquisition les plus remarquables peuvent quant à eux bénéficier du soutien du Fonds du patrimoine.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
 <!-- tableau id=p065-t160 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2155,7 +2098,6 @@ Les crédits d’investissement s’élèvent à 2,55 M€ en AE=CP. Ils se com
 - le fonds du patrimoine qui bénéficie à tous les domaines d’intervention du programme (patrimoine, architecture, musées, archives). Il est réservé aux acquisitions d’œuvres qui ont une grande importance patrimoniale, en particulier les œuvres qualifiées de trésor national et les œuvres dites d’intérêt patrimonial majeur, notamment lorsque ces dernières sont destinées à intégrer les collections des musées des collectivités territoriales.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2180,7 +2122,6 @@ Les dotations en fonds propres des établissements publics au titre de l’enric
 Dans les musées nationaux ayant le statut d’opérateur, d’autres sources de financement viennent compléter ces crédits : parts des recettes de droits d’entrée, mécénat, contributions des sociétés d’amis, dons et legs, etc. qui participent à la poursuite du programme d’acquisition d’œuvres pour le compte de l’État.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
 ### ACTION 14,1 %
 
@@ -2220,7 +2161,6 @@ Le titre II du livre V du code du patrimoine organise l’archéologie préventi
 L’ensemble des informations collectées qui identifie, localise et décrit les données archéologiques contribuent à l'enrichissement permanent de la carte archéologique nationale et à la définition de stratégies territoriales de recherche et de conservation.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Dans ce cadre, les efforts de l’État en matière d’archéologie visent notamment à :
 
@@ -2267,7 +2207,6 @@ Les crédits de l’action 09 « Patrimoine archéologique » se répartissent
 Ces crédits sont destinés à financer les opérations d’archéologie préventive.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 69 -->
 
 <!-- tableau id=p069-t120 pages=69 -->
 | Tableau général des crédits dédiés aux opérations d’archéologie préventive - Par nature de crédits (en M€) | AE | CP |
@@ -2311,7 +2250,6 @@ Une dotation en fonds propres est allouée à l’INRAP pour un montant de 1,60�
 - 7,50 M€ en AE=CP sont prévus en faveur de l’INRAP en subvention pour charges de service public au titre de la compensation des charges de service public spécifiques qui lui incombent en tant qu’opérateur national d’archéologie préventive dans le champ concurrentiel, en particulier : obligation de présence sur l’ensemble du territoire ; compétence sur l’ensemble des spécialités ; traitement, exploitation et valorisation scientifique des données de fouilles.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2336,7 +2274,6 @@ Les dépenses d’intervention en investissement s’élèvent à 8,92 M€ en 
 Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP et sont destinés à soutenir des opérations de promotion et de diffusion du patrimoine archéologique (aides à l’édition).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2406,7 +2343,6 @@ Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant 2022 des subventions pour charge de service public comprend 1,72 M€ en AE et CP de crédits budgétés au titre de la réforme de la protection sociale complémentaire au sein de la fonction publique qui seront répartis en gestion entre les opérateurs en fonction des besoins effectifs au regard des textes réglementaires d'application de cette réforme.
 
@@ -2419,7 +2355,6 @@ Le montant 2022 des dotations en fonds propres comprend :
 - 2,4 M€ en AE et en CP versés au domaine national de Chambord, qui n'est plus opérateur depuis 2019.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2452,7 +2387,6 @@ Le montant 2022 des dotations en fonds propres comprend :
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p074-t140 pages=74 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2474,7 +2408,6 @@ Le montant 2022 des dotations en fonds propres comprend :
 En PLF 2022, le schéma d'emplois du programme, +20 ETP (avec un impact en 2022 de +20 ETPT) est affecté à la Cité internationale de la langue française au sein du château de Villers-Cotterêts qui ouvrira au public. Le mouvement de périmètre de +4 ETPT correspond à l'entrée dans le champs des opérateurs de l'État de l’Établissement public du Mont Saint Michel.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 75 -->
 
 ## OPÉRATEURS
 
@@ -2513,7 +2446,6 @@ Le Contrat d’objectifs et de performance (COP) couvrant la période 2019-2021 
 Le nouveau schéma pluriannuel de stratégie immobilière (SPSI) pour la période 2019-2022 a été adopté par le conseil d’administration en juillet 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 Un projet scientifique et culturel d’établissement (PSCE) sera lancé en septembre 2021.
 
@@ -2551,7 +2483,6 @@ Après l’ouverture au public en 2021 du nouveau Centre des collections et arch
 En PLF 2022, la subvention pour charges de service public est en reconduction par rapport à 2021 (17 522 k€ en AE=CP). Le niveau de la dotation en fonds propres est également reconduit (810 k€ en AE=CP).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 77 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2592,7 +2523,6 @@ Le décret n°2021-739 du 9 juin 2021 relatif à la durée du mandat du préside
 Afin de rendre applicable cette extension de la durée des mandats au président en fonction, la durée de son troisième mandat est fixée par le même décret à cinq ans ; une période de deux ans reste donc à couvrir.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 Une lettre de mission, en cours de validation, viendra confirmer les objectifs prioritaires qui guideront l’action de M. Philippe Bélaval dans ses fonctions de président du CMN pour cette dernière partie de son mandat. Elle prendra en compte la plupart des recommandations de la Cour des comptes qui figurent dans les observations définitives rendues par celle-ci à la suite de son contrôle des exercices 2010 à 2019 du CMN.
 
@@ -2619,7 +2549,6 @@ Le projet relatif à la restauration et à l’aménagement du château de Ville
 En ce qui concerne la subvention d’investissement MH de 40 M€ versée sur deux ans, quatorze opérations de restauration de monuments nationaux ont bénéficié d’une enveloppe globale de 40 M€ d’AE et 20 M€ de CP en 2021 (dont la restauration du front nord du château d’Angers, la restauration des façades du palais du Tau à Reims, l’achèvement de la restauration des façades et toitures de la « Merveille » de l’abbaye du Mont-Saint-Michel, la restauration de la dernière partie du chemin de ronde des remparts de la cité de Carcassonne, l’achèvement de la restauration de l’aile Sarcus du château de Bussy-Rabutin..). Les 20 M€ de CP restants seront versés à compter de 2022.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 79 -->
 
 <!-- tableau id=p079-t178 pages=79 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2658,7 +2587,6 @@ La dotation en fonds propres est reconduite en autorisations d’engagement (21�
 En PLF 2022, le plafond des emplois rémunérés par l’opérateur augmente de +21 ETPT par rapport à 2021 et s’établit à 1 475 ETPT, au titre, d’une part, de l’ouverture au public de la Cité internationale de la langue française au sein du château de Villers-Cotterêts (+20 ETPT) et, d’autre part, du transfert d’un agent en provenance de la commission de récolement des dépôts d’œuvre d’art (CRDOA).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 ### CNAC-GP - CENTRE NATIONAL D'ART ET DE CULTURE - GEORGES POMPIDOU
 
@@ -2689,7 +2617,6 @@ Dans ce contexte, la Commission Ministérielle pour les Projets Immobiliers (CMP
 Le Centre a passé en 2021 un marché de partenariat pour la réalisation à Massy du nouveau pôle d’accueil de ses réserves, actuellement hébergées dans des locaux pris à bail situés boulevard Ney, dans le nord de Paris, dont la saturation était imminente. L’année 2022 sera consacrée à la finalisation de la phase de dialogue compétitif pour une signature en fin d’année. L’objectif est celui d’un achèvement des nouvelles réserves fin 2025.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 81 -->
 
 ### Participation de l’opérateur au plan de relance
 
@@ -2732,7 +2659,6 @@ La dotation en fonds propres s’établit à 10 047 k€ en AE et 11 047k€ en
 En PLF 2022, le plafond des emplois rémunérés par l’opérateur augmente de +1 ETPT par rapport à 2021 à la suite du transfert d’un agent en provenance de la CRDOA. Il s’établit ainsi à 1 009 ETPT.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 ### EPMQB - ETABLISSEMENT PUBLIC DU MUSÉE DU QUAI BRANLY
 
@@ -2763,7 +2689,6 @@ Les conséquences de la crise sanitaire sur la fréquentation du musée du quai 
 La programmation culturelle de la saison 2021-2022 et le calendrier des expositions ont été remaniés à la suite de la pandémie. Sur tous les espaces temporaires du musée, des projets ont vu leur ouverture reportée de six mois à un an, en dialogue avec les nombreux partenaires du musée, en France ou à l’étranger. En 2021-2022, l’établissement proposera une riche programmation d’expositions, dont Ultime combat. Arts martiaux d’Asie (28 septembre 2021 - 16 janvier 2022), Sur la route des chefferies du Cameroun. Du visible à l’invisible (5 avril - 17 juillet 2022), Dinh Q. Lê. Le fil de la mémoire et autres photographies (8 février - 3 juillet 2022), La Part de l’ombre. Sculptures du sud-ouest congolais (14 décembre 2021 - 10 avril 2022) et Pouvoir et prestige. Art des massues du Pacifique (8 juin - 25 septembre 2022). La programmation de l’établissement sera complétée par plusieurs manifestations, événements et colloques, dont une nouvelle édition du week-end L’ethnologie va vous surprendre !
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 83 -->
 
 Après un report lié à la crise sanitaire, l’ouverture complète au public de la galerie Marc Ladreit de Lacharrière est intervenue le 19 mai 2021. Elle accueille, dans sa partie nord, les œuvres de la donation éponyme de manière permanente. Dans la partie sud sont présentées depuis 2019 des expositions temporaires.
 
@@ -2808,7 +2733,6 @@ En PLF 2022, la subvention pour charges de service public (22 659 k€) et la d
 En PLF 2022, le plafond des emplois rémunérés par l’opérateur (250 ETPT) est en reconduction par rapport à 2021.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 ### EPV - ETABLISSEMENT PUBLIC DU MUSÉE ET DU DOMAINE NATIONAL DE VERSAILLES
 
@@ -2845,7 +2769,6 @@ Comme de nombreux établissements culturels, l’EPV, qui accueille un grand nom
 L’établissement poursuivra en 2022 le développement de sa politique d’éducation artistique et culturelle, incluant notamment l’offre « Un lundi à Versailles », dispositif d’ouverture aux publics prioritaires (scolaires, publics éloignés de la culture, publics en situation de handicap) le jour de fermeture hebdomadaire de l’établissement.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 85 -->
 
 À la suite de la réouverture au public, au printemps 2019, des appartements de la Reine (corps central sud du château) après trois ans de travaux, l’EPV poursuivra en 2022 les travaux de la deuxième phase du schéma directeur. Les travaux de mise en sécurité du reste du corps central du château (centre et nord) pourraient être lancés dès la fin de l’année 2022, à l’issue des études en cours. Ces travaux devraient être phasés, afin de limiter autant que possible la fermeture au public de ces espaces prestigieux (chambre du Roi, galerie des Glaces) et de lisser leur financement.
 
@@ -2877,7 +2800,6 @@ En PLF 2022, la subvention pour charges de service public versée par le program
 La dotation en fonds propres s’établit à 15 000 k€ en AE et à 18 000 k€ CP, soit une augmentation de +3 000 k€ en CP au titre du soutien à la réalisation du schéma directeur de rénovation.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2917,7 +2839,6 @@ Un contrat d’objectif et de performance sera élaboré en 2022.
 Le conseil d’administration associe État et collectivités territoriales. Il comprend vingt-cinq membres dont neuf représentants de l’État, neuf représentants des collectivités territoriales, le président du Centre des monuments nationaux, le président d’Atout-France, la directrice du Conservatoire de l’espace littoral et des rivages lacustres, deux représentants du personnel élus et, enfin, deux personnalités qualifiées nommées par décret sur proposition du ministre chargé de la culture.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
 ### Perspectives 2022
 
@@ -2949,7 +2870,6 @@ En 2022, l’État contribuera au financement de l’EPIC du Mont-Saint-Michel �
 En 2021, la contribution de l’État a été arrêtée de la façon suivante : 1,5 M€ du ministère de la Transition écologique et solidaire au titre de l’exploitation du barrage et des aménagements hydrauliques et 2,475 M€ au titre du ministère de la Culture (dont 1,675 M€ via le CMN et 0,8 M€ versés directement à titre exceptionnel afin de couvrir des travaux de gros entretien). Le financement de l’établissement est complété par une contribution des collectivités territoriales pour un montant de 0,3 M€ au titre de 2021 du fait du versement d’une dernière contribution de ces collectivités au syndicat mixte pour cet exercice).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2985,7 +2905,6 @@ Il peut, par ailleurs, se voir confier l'aménagement de l'environnement immédi
 Le président de l’établissement, le général Jean-Louis Georgelin, a été nommé par décret du président de la République en date du 2 décembre 2019. Il dispose d’une lettre de mission du ministre de la Culture en date du 23 janvier 2020.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 Des instances de concertation avec les donateurs ont été instituées en 2020 : comité des donateurs, d’une part, et comité technique de suivi des conventions cadres conclues par l’État avec les trois fondations collectrices, d’autre part.
 
@@ -3019,7 +2938,6 @@ Enfin, la cathédrale et ses environs fédérant de nombreux acteurs (clergé af
 Conformément à l’article 9 de la loi du 20 juillet 2019, les recettes de l’établissement sont notamment constituées de subventions de l’État issues du produit des fonds de concours provenant de la souscription nationale prévue par la même loi, ainsi que de ressources propres provenant principalement de conventions de mécénat conclues en propre par l’établissement. Au regard de l’évolution du chantier, les subventions issues de la souscription seront versées à l’établissement.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 Une subvention de 195 250 € en faveur de l’établissement public est déléguée en gestion pour le financement du loyer de ses locaux, cité Martignac, à Paris.
 
@@ -3053,7 +2971,6 @@ Placé sous la tutelle du ministre chargé de la Culture, l’Établissement pub
 Les missions principales de l’établissement sont de conserver, restaurer, gérer, mettre en valeur et présenter au public le domaine, le château et les biens culturels faisant partie des collections dont il a la garde. L’établissement contribue à l’enrichissement des collections nationales par l'acquisition de biens culturels, pour le compte de l'État, à titre onéreux ou gratuit. Il veille au développement de la fréquentation du château et du domaine, et assure l'accueil du public le plus large. Il favorise la connaissance du château, de ses collections et des jardins, et en assure l'étude scientifique. Il concourt à l’éducation, à la formation et à la recherche dans les domaines de l’histoire, de l'histoire de l’art, de la muséographie, de la musique et des autres arts de la scène. Il organise des spectacles (notamment musicaux, de théâtre ou de danse) dans le château, le musée et le domaine.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -3091,7 +3008,6 @@ L’établissement continuera parallèlement à maîtriser ses dépenses de fonc
 En PLF 2022, la subvention pour charges de service public (2,7 M€ en AE=CP) versée par le programme 175 « Patrimoines » est en reconduction par rapport à 2021.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 La dotation en fonds propres s’établit à 36,7 M€ en AE et 11 M€ en CP, soit une augmentation de +24,7 M€ en AE au titre l’ouverture de l’ensemble des AE nécessaires au financement par le programme 175 de la phase 2 du schéma directeur de travaux.
 
@@ -3132,7 +3048,6 @@ Le mandat du directeur général délégué de l’Inrap, Daniel Guérin, a ét�
 L’établissement dispose d’un contrat d’objectifs et de performance couvrant la période 2019-2022 approuvé en conseil d’administration.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 93 -->
 
 L’établissement est doté d’un plan d’action achats et a présenté une programmation quadriennale pour la période 2020-2023.
 
@@ -3184,7 +3099,6 @@ Dans le cadre du plan de relance, l’INRAP bénéficie d’un soutien de 20 M�
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 En PLF 2022, le niveau de la subvention pour charges de service public augmente de 1,5 M€ en AE=CP sur le programme 175 « Patrimoines » par rapport à 2021 (soit 86 M€ en AE=CP) pour couvrir une partie de la hausse des dépenses de personnel, sur le secteur non concurrentiel, liée à la mise en œuvre de la réforme du régime indemnitaire des agents contractuels de l’établissement.
 
@@ -3227,7 +3141,6 @@ La dotation en fonds propres (1,6 M€) est en reconduction par rapport à 2021
 En PLF 2022, la subvention pour charges de services public (15 170 k€ en AE=CP) et la dotation en fonds propres (1 155 k€ en AE=CP) versées par le programme 175 « Patrimoines » sont en reconduction par rapport à 2021.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 95 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3265,7 +3178,6 @@ Le musée dispose d’un contrat d’objectifs et de performance, couvrant la p�
 Le bilan du plan d'action achats pour l’année 2020 et ses perspectives pour 2021 ont été présentés au conseil d'administration du 5 mars 2021.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 Dans le cadre de la démarche transversale pilotée par la direction de l’immobilier de l’État (DIE), le MuCEM élabore actuellement un schéma pluriannuel de stratégie immobilière (SPSI).
 
@@ -3293,7 +3205,6 @@ Enfin, dans le cadre du programme Europe créative de l’Union européenne, le 
 En PLF 2022, la subvention pour charges de service public (18 633 k€) et la dotation en fonds propres (381 k€) versées par le programme 175 « Patrimoines » sont en reconduction par rapport à 2021.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 97 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3334,7 +3245,6 @@ Le contrat d’objectifs et de performance 2018-2021 a été prolongé par avena
 L’EPMOO-VGE dispose d’un plan pluriannuel d’investissement, annexé au budget initial et actualisé chaque année. Ce programme a été révisé dans le courant de l’année 2021 afin d’identifier les projets qui pouvaient être reportés, et ainsi d’alléger l’impact de la crise sanitaire sur le budget de l’établissement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 L’établissement est doté depuis 2020 d’un plan d’actions pour la transition écologique et solidaire, qui prévoit 225 actions à poursuivre ou développer sur la période 2020-2022. Il s’est également doté en 2021 d’un plan d’actions en faveur de l’égalité professionnelle pour la période 2021-2023, destiné à garantir aux agents des droits égaux tout au long de leur carrière.
 
@@ -3359,7 +3269,6 @@ Dans le cadre du projet « Orsay Grand Ouvert », les travaux de rénovation d
 L’établissement a bénéficié en 2021 de crédits issus du plan de relance pour 12 M€ en fonctionnement. Ils s’établiront à 3 M€ en 2022. Devant soutenir la reprise d’activité de l’établissement dans le contexte de crise sanitaire, ces crédits, versés en fonctionnement, financeront une partie des dépenses courantes du musée (masse salariale surveillance, maintenance, fluides, etc.) compte tenu de la baisse des ressources propres liée à la crise sanitaire.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
 <!-- tableau id=p099-t150 pages=99 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3407,7 +3316,6 @@ L’Établissement public du musée du Louvre (EPML) a pour missions la conserva
 Le musée du Louvre comprend actuellement huit « grands départements » au sens de l'article R. 422-1 du code du patrimoine qui remplissent dans leur champ de compétences des missions d'étude, de recherche et de conseil dans les domaines de l'histoire de l'art et de la conservation des œuvres : départements des antiquités grecques, étrusques et romaines, des antiquités égyptiennes, des antiquités orientales, des peintures, des sculptures du Moyen-Age, de la
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 Renaissance et des Temps modernes, des objets d'art du Moyen-Age, de la Renaissance et des Temps modernes, des arts graphiques et des arts de l'Islam.
 
@@ -3440,7 +3348,6 @@ Le musée continuera également à transférer les œuvres dont il a la garde et
 Enfin, il poursuivra le plan décennal « Clos et couvert » sur la base de crédits Monuments Historiques.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
 ### Participation de l’opérateur au plan de relance
 
@@ -3481,7 +3388,6 @@ La dotation en fonds propres (2 200 k€ en AE=CP) est en reconduction par rapp
 (1) LFI et LFR le cas échéant
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 ### MUSÉE GUIMET
 
@@ -3523,7 +3429,6 @@ En PLF 2022, la subvention pour charges de services public (3,7 M€ en AE=CP) 
 En PLF 2022, le plafond des emplois rémunérés par l’opérateur (50 ETPT) est en baisse de 5 ETPT en raison de la baisse du nombre d'ETPT hors plafond. Le plafond des emplois rémunérés par l’État augmente de +1 ETPT à la suite du transfert d’un agent depuis un autre opérateur et s’établit à 119 ETPT.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 103 -->
 
 ### MUSÉE HENNER-MOREAU
 
@@ -3565,7 +3470,6 @@ En PLF 2022, la subvention pour charges de services public (789 k€ en AE=CP) e
 En PLF 2022, le plafond des emplois rémunérés par l’opérateur (5 ETPT) et le plafond des emplois rémunérés par l’État (31 ETPT) sont en quasi reconduction par rapport à 2021.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 ### MUSÉE PICASSO
 
@@ -3613,7 +3517,6 @@ La Réunion des musées nationaux et du Grand Palais des Champs-Elysées (Rmn-GP
 - de contribuer à la connaissance et à la diffusion des collections des musées, en premier lieu de celles des musées nationaux, en les présentant dans des expositions et évènements ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 105 -->
 
 - d’éditer et de diffuser des ouvrages et des produits dérivés liés notamment aux collections nationales et d’en assurer la diffusion commerciale ;
 
@@ -3650,7 +3553,6 @@ Seront programmées au musée du Luxembourg en 2022 les expositions Femmes pionn
 Les conséquences à moyen terme de la crise sanitaire sur le tourisme français et international devraient affecter l’établissement dans une proportion similaire en 2021 à celle constatée en 2020, ainsi que probablement en 2022. Une contraction notable des ressources propres de l’établissement (recettes des librairies-boutiques, des locations d’espaces, de la billetterie notamment) est attendue.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 Malgré ce contexte, l’établissement poursuivra en 2022 sa politique de maîtrise des dépenses et de développement de ses recettes. Il continuera le déploiement du plan d’actions relatif aux librairie-boutiques.
 
@@ -3700,7 +3602,6 @@ En PLF 2022, la subvention pour charges de service public diminue de 42 k€ com
 (1) LFI et LFR le cas échéant
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
 En PLF 2022, le plafond des emplois rémunérés par l’opérateur diminue de 23 ETPT à la suite du transfert d’un support de poste de l’établissement vers le ministère de la Culture (en faveur du SCN Musées nationaux du XX e siècle des Alpes-Maritimes) et d'une baisse du nombre d'emplois hors plafond de 22. Il s’établit à 962 ETPT. Le plafond des emplois rémunérés par l’État (18 ETPT) est en reconduction par rapport à 2021.
 
@@ -3731,7 +3632,6 @@ Le schéma pluriannuel de stratégie immobilière de l’établissement a été 
 Les conséquences de la crise sanitaire sur la fréquentation du palais de la porte Dorée ont été importantes en 2021 et pourraient encore l’être en 2022. Pour rappel, fin 2020, l’établissement avait accueilli 219 085 visiteurs, soit une diminution d'environ -63 % par rapport à 2019. La fréquentation 2021 se trouve fortement diminuée par la fermeture aux publics, liée à la crise sanitaire, durant les quatre premiers mois de l’année, ainsi que par la fermeture de l’aquarium tropical pour travaux jusqu’en juin 2021 et la fermeture pour travaux du parcours de l’exposition permanente jusqu’en septembre 2022.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Patrimoines Programme n° 175 OPÉRATEURS PLF 2022 -->
 
 En fonction de l’évolution de la situation sanitaire, une contraction des ressources propres de l’établissement pourrait être constatée, avec une vigilance particulière concernant les recettes de billetterie, de location des espaces et de mécénat. Toutefois, la réouverture en juin 2021 de l’Aquarium tropical rénové et doté d’une nouvelle scénographie, ainsi que la refonte du parcours permanent du musée national de l’histoire de l’immigration, dont la réouverture pourrait intervenir en septembre 2022, devraient soutenir la fréquentation 2022.
 
@@ -3761,7 +3661,6 @@ Après l’achèvement en 2021 des travaux de mise aux normes de sécurité et d
 En PLF 2022, la subvention pour charges de service public (4,6 M€) et la dotation en fonds propres (1,6 M€ en AE=CP) versées par le programme 175 « Patrimoines » sont en reconduction par rapport à 2021.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 175 Patrimoines 109 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3794,7 +3693,6 @@ En PLF 2022, la subvention pour charges de service public (4,6 M€) et la dota
 ### MINISTRE CONCERNÉE : ROSELYNE BACHELOT, MINISTRE DE LA CULTURE
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Création Programme n° 131 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3831,7 +3729,6 @@ Les acteurs de la création ont dû affronter une forte baisse de leurs activit�
 Afin de réduire la précarité des artistes et des techniciens intermittents, les moyens alloués au Fonds pour l’emploi pérenne dans le spectacle (FONPEPS) seront de nouveau augmentés en 2022 de 5 M€, pour atteindre un total de 27 M€. Ces moyens complémentaires permettront d’accompagner la montée en puissance du nouveau dispositif réformé fin 2019, et favorisera les embauches à durée indéterminée et l’allongement des contrats des artistes et techniciens du spectacle vivant.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 131 Création 113 -->
 
 ### La mise en œuvre du plan en faveur des artistes-auteurs
 
@@ -3864,7 +3761,6 @@ Le réengagement financier de l’État en faveur des festivals se concrétisera
 La réforme du soutien aux équipes indépendantes devrait s’achever fin 2021. Elle vise à simplifier et à assouplir le dispositif existant, pour une meilleure prise en compte du parcours de l'artiste et de son projet artistique dans sa globalité. Comme en 2021, des moyens financiers complémentaires seront déployés en 2022 pour poursuivre la mise en place de cette réforme, en veillant à assurer une diversité des esthétiques et des équipes artistiques accompagnées, à adapter les niveaux de subventionnement aux différentes étapes du parcours et de niveau de développement de la compagnie.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Création Programme n° 131 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - Développer la politique des résidences d’artistes
 
@@ -3889,7 +3785,6 @@ Dans le domaine des arts visuels, le chantier emblématique de relocalisation du
 L’État accompagnera également des projets d’investissement structurants en régions, notamment dans le cadre de la nouvelle génération 2021-2027 des contrats de plan État-Région (CPER), en cours de négociation avec les collectivités territoriales.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 131 Création 115 -->
 
 Le programme 131 a par ailleurs été retenu comme programme expérimentateur pour tester la mise en place d’un budget intégrant l’égalité (BIE). Le ministère de la Culture poursuivra ainsi la mise en œuvre de ses actions en faveur de l’égalité professionnelle des femmes et des hommes, telles que prévues dans la feuille de route Égalité 2019-2022 pour la Culture. Cette feuille de route propose un ensemble de mesures pour lutter contre les stéréotypes auprès des plus jeunes dans la formation artistique, pour faire progresser la part des femmes à la tête et dans la programmation des institutions de la création artistique, ainsi que dans l’attribution des aides déconcentrées de l’État aux équipes artistiques dirigées par des femmes.
 
@@ -3926,7 +3821,6 @@ Le programme 131 a par ailleurs été retenu comme programme expérimentateur po
 ### INDICATEUR 4.2 Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3963,7 +3857,6 @@ Cet indicateur permet de mesurer l’effort des établissements de production af
 La prévision 2022 est fixée à plus de 44 % de créations dans la programmation pour maintenir l’effort en faveur du soutien aux créations. Celui-ci devant s’articuler avec le risque d’embouteillage des créations suite à la réouverture des lieux culturels en mai 2021, la prévision 2022 progresse d’un point par rapport à la prévision actualisée 2021. La poursuite de l’impact de la crise sanitaire est à prévoir sur la fin de l’année 2021 et le début de l’année 2022 : capacité de production des partenaires, limitation des circulations d’équipes venant de toute la France voire de l’étranger, mesures sanitaires renforcées, etc. Ces éléments, ainsi que les incertitudes entourant le retour du public dans les salles, pourraient conduire les établissements à ajuster leur programmation en proposant davantage de « répertoire », plus facile à mettre en œuvre et moins risqué budgétairement.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 117 -->
 
 ### OBJECTIF
 
@@ -4013,7 +3906,6 @@ Concernant le premier sous-indicateur, les établissements poursuivent leurs eff
 Alors qu’ils étaient engagés dans une dynamique de décroissance, les établissements ont connu une progression notable du poids des dépenses supports en 2020. Ce mouvement est susceptible de se prolonger en 2021 et s’explique d’une part par les fermetures prolongées, générant des économies sur les dépenses variables artistiques, et d’autre part des éventuels surcoûts nécessaires à la reprise d’activité. Si la fermeture des établissements au premier semestre 2021, les efforts consentis afin de déployer de nouvelles modalités d’organisation du travail, pour assurer l’accueil du public notamment dans le contexte de « pass sanitaire » ainsi qu’un aménagement de la programmation pour limiter le déficit budgétaire (induisant une baisse du poids des dépenses artistiques dans les budgets) laissent à penser que la part des fonctions support devrait également s’établir au-dessus de 60 % en 2021, la prévision 2021 est toutefois actualisée à la baisse (de 65 % à 62 %) pour rendre compte d’une normalisation sur la seconde partie de l’année. La prévision 2022 est portée à 60 %, niveau constituant un point d’équilibre et une cible de référence à même d’assurer une gestion soutenable pour les structures.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Par ailleurs, les structures sont encouragées à développer la part de l’autofinancement au sein de leurs recettes, notamment en recherchant de nouveaux mécènes, afin d’améliorer leur taux de ressources propres. Cependant, certains établissements connaissent des difficultés à mobiliser de nouvelles ressources et ce pour plusieurs raisons  : la nécessité de ne pas pratiquer de trop fortes hausses de tarifs pour continuer de satisfaire aux objectifs de démocratisation culturelle, une mobilisation moins aisée du mécénat dans le secteur de la création, un plafonnement de la fréquentation et, enfin, des difficultés croissantes à lever des recettes de coproductions extérieures du fait des contraintes pesant sur les budgets artistiques des structures de production et de diffusion.
 
@@ -4055,7 +3947,6 @@ L’indicateur mesure en premier lieu la part de la masse salariale des institut
 Le niveau d’exécution 2020 de cet indicateur a chuté en raison de l’interruption de l’activité du fait de la crise sanitaire et ce malgré la contribution importante d’opérateurs avec forces artistiques permanentes au sein de l’indicateur (74  % pour l’Opéra national de Paris et la Comédie-Française). La reprise de l’activité dès la deuxième moitié de l’année
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 119 -->
 
 2021 laisse néanmoins à penser qu’une hausse modérée est à prévoir et plaide pour une prévision 2021 actualisée supérieure à 20 % et une prévision 2022 supérieure à 25 %.
 
@@ -4094,7 +3985,6 @@ Pour les arts visuels : enquêtes DGCA pour les fonds régionaux d’art contemp
 Mode de calcul :
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 1ère ligne : N1 = Nombre de places vendues au siège pour l’ensemble d’une saison (année civile n-1 pour les CDN et les Scènes nationales) dans les structures subventionnées du spectacle vivant considérées.
 
@@ -4135,7 +4025,6 @@ Pour les établissements du spectacle vivant, la prévision 2021 relative à la 
 La part du public jeune dans le spectacle vivant ayant quant à lui augmenté d’un point de 2019 à 2020, la prévision 2021 actualisée reste au même niveau que la prévision du PAP 2021 (12 %), avec une prévision ambitieuse pour 2022 (14 %).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 121 -->
 
 Dans le secteur des arts visuels, pour les mêmes raisons, la prévision 2021 relative à la part du public scolaire dans la fréquentation totale est revue à la hausse pour tenir compte de la réalisation 2020 qui n’a baissée que de 2 points par rapport à 2019. A l’instar du spectacle vivant, des actions volontaires (« Un été culturel et apprenant ») pourrait se réitérer en 2021 et 2022 dans ce même élan. La prévision 2022 est ainsi fixée à 15 %.
 
@@ -4185,7 +4074,6 @@ Le premier sous-indicateur vise à garantir qu’un tiers de l’activité des s
 N’ayant baissé que de 2 points par rapport à 2019, cet indicateur devrait connaître une légère hausse pour 2021 et 2022, comme pour 2023 qui marquera une reprise progressive vers le niveau de 2019. Il est néanmoins à prévoir que l’impact sera moins net sur les opérateurs, dont le taux de diffusion hors villes siège est globalement plus bas que les structures labellisées répondantes.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir deux de leurs missions principales, à savoir : donner à voir l'art contemporain et en faire la pédagogie sur l'ensemble du territoire national et à l'étranger. Cet équilibre respecte à la fois le souci de circulation des œuvres et le nécessaire maintien d’un travail local, notamment au regard des collectivités territoriales lorsqu’elles cofinancent ces établissements.
 
@@ -4222,7 +4110,6 @@ L’indicateur mesure la durée d’exploitation moyenne des spectacles sur une 
 Les CDN et SN portent 90 % de l’indicateur et devront fournir l’essentiel de l’effort. L’impact de la crise sanitaire pourrait être de deux ordres . D’une part, il pourrait entraîner un effet positif sur la réalisation des cibles, avec des exploitations plus longues résultant d’une nécessité de réduire le nombre de productions et de limiter les coûts techniques et budgétaires, et d’une stratégie d’amortissement sur un temps plus long de certaines productions, en cas de réduction des jauges. L’impact de la crise serait également susceptible de provoquer au contraire un effet négatif sur la réalisation des cibles car la reprise pourrait être synonyme d’engorgement avec un trop plein de spectacles, ce qui aurait pour effet d’imposer un nombre faible de représentations. Ces hypothèses sont néanmoins à apprécier au regard des stratégies des différents établissements, de l’économie des productions (ex : productions avec plateau artistique volumineux ou comprenant des artistes chers), et de la capacité de négociations des établissements. La prévision actualisée 2021 est donc fixée à 2,7 représentations par spectacle et cette baisse s’installera le temps que durera l’afflux de nouveaux spectacles.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 123 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4251,7 +4138,6 @@ Les CDN et SN portent 90 % de l’indicateur et devront fournir l’essentiel d
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4278,7 +4164,6 @@ Les CDN et SN portent 90 % de l’indicateur et devront fournir l’essentiel d
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 125 -->
 
 <!-- tableau id=p125-t226 pages=125 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4301,7 +4186,6 @@ Les CDN et SN portent 90 % de l’indicateur et devront fournir l’essentiel d
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4338,7 +4222,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 127 -->
 
 <!-- tableau id=p127-t646 pages=127-128 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -4354,10 +4237,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 129 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4400,7 +4281,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le solde des transferts concernant le programme 131 « Création » s’élève à +5 955 029 € en AE et en CP et à +47 ETPT.
 
@@ -4415,7 +4295,6 @@ Les transferts entrants dans le programme atteignent un total de 6 785 029 �
 Par ailleurs, -830 000 € en AE et en CP sont transférés vers le programme 334 « Livre et industries culturelles » de la mission « Médias, livre, industries culturelles », au titre du transfert des crédits de l’ancien centre d’information et de ressources pour les musiques actuelles (IRMA) vers le Centre national de la musique.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 131 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4456,7 +4335,6 @@ CPER 2007-2014 : Suite à l’incendie survenu lors des travaux de la rénovati
 CPER 2015-2020 : 10,55 M€ en CP en 2022 sont prévus pour continuer les opérations d’investissement.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Sur l’action 01  : 8,23 M€ en CP sont prévus pour permettre à l’État de terminer le financement des projets d’investissements structurants en région : le nouvel équipement pour le CCN de Tours en région Centre Val de Loire, la relocalisation du Cnarep Le Fourneau sur le plateau des Capucins à Brest en Bretagne. Ces crédits permettront également de poursuivre les travaux de réhabilitation de la scène nationale La Rose des Vents à Villeneuve d’Ascq dans les Hauts de France.
 
@@ -4494,7 +4372,6 @@ Les prévisions sont calculées sur les montants contractualisés à ce jour.
 Le montant du CCT 2019-2022 s’élève à 0,73 M€.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 133 -->
 
 Sur l’action 01  : 0,03 M€ en AE et 0,015 M€ en CP sont prévus pour la restauration des salles de spectacles de la Martinique
 
@@ -4528,7 +4405,6 @@ Sur l’action 02  : 0,43 M€ en CP sont prévus dont 0,3 M€ destinés à 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4558,7 +4434,6 @@ En termes de diffusion, le maillage du territoire par des réseaux de référenc
 Le ministère intervient également dans le champ du spectacle vivant par l’adaptation du cadre législatif et réglementaire national, le cas échéant en application de normes européennes ou internationales : règles de la propriété littéraire et artistique, transposition de la directive européenne sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information, transposition de la directive dite « services », etc.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 135 -->
 
 <!-- tableau id=p135-t150 pages=135 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4594,7 +4469,6 @@ En termes de diffusion, le maillage du territoire par des réseaux de référenc
 Le ministère intervient également dans le champ du spectacle vivant par l’adaptation du cadre législatif et réglementaire national, le cas échéant en application de normes européennes ou internationales : règles de la propriété littéraire et artistique, transposition de la directive européenne sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information, transposition de la directive dite « services », etc.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -4613,7 +4487,6 @@ Les dépenses d’investissement s’élèvent à 48,14 M€ en AE et 25,89 M�
 Ces crédits sont destinés à financer les opérations suivantes :
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 137 -->
 
 ### Projet Cité du théâtre Berthier-Bastille
 
@@ -4654,7 +4527,6 @@ Ces crédits ont pour objectif de renforcer les moyens des équipes artistiques 
 En 2022, ils s’établissent à 460,93 M€ en AE et 458,93 M€ en CP.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### A/ CATÉGORIE DE CRÉDITS
 
@@ -4685,7 +4557,6 @@ Les transferts aux autres collectivités concernent principalement le soutien ap
 Au-delà des seuls crédits d’intervention, un certain nombre de mesures fiscales viennent soutenir la création artistique. Parmi celles-ci, le taux de TVA de 2,1 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles permet d’encourager le secteur du spectacle vivant à travers la création de nouveaux spectacles (créations nouvelles ou nouvelles mises en scène d’œuvres classiques). Il permet d’accompagner le risque financier inhérent à une nouvelle création et plus généralement d’aider le producteur à amortir au plus vite les investissements (décors, costumes, accessoires, frais de répétition initiale, etc.) qu’entraîne une nouvelle production. A l’issue des 140 représentations, le producteur est alors en capacité d’exploiter le spectacle dans des conditions fiscales normales. En outre, ce dispositif participe pleinement au principe de démocratisation de la culture en ayant in fine un effet sur le prix payé par le consommateur final.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 139 -->
 
 Depuis la gestion 2020, les deux caisses de retraite de la Comédie française et de l’Opéra de Paris ne sont plus listées en tant qu’opérateur en titre 32 et sont considérées en tant qu’établissement public à caractère administratif avec une imputation de leur subvention en dépense d’intervention ( titre 6, catégorie 64).
 
@@ -4704,7 +4575,6 @@ Les crédits d’aides à la création et aux nouvelles écritures permettent de
 - les structures contribuant à la valorisation des écritures contemporaines dans les domaines de la musique et du théâtre, comme la Maison Antoine Vitez, Musiques nouvelles en liberté ou la Chartreuse de Villeneuve-Lez-Avignon, avec une attention particulière portée à la situation des auteurs dramatiques.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - des projets multimédia et numériques , notamment à travers le fonds de création du dispositif DICREAM.
 
@@ -4739,7 +4609,6 @@ Ces crédits permettront de soutenir les structures se distinguant comme pôles 
 ARTCENA est un centre de ressources national pour les arts du cirque, de la rue et du théâtre créé en 2016 et issu de la fusion de Hors Les Murs (HLM), centre national de ressources pour les arts du cirque et de la rue, avec le Centre national du Théâtre (CnT). Le soutien à ARTCENA permet notamment de financer la commission d'aide à la création dramatique et l’attribution des aides aux auteurs dramatiques (d’un montant total de 0,8 M€) ainsi que l’organisation des grands Prix de littérature dramatique et l’animation de la filière texte.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 141 -->
 
 ### Festivals et résidences (9,68 M€ en AE et en CP)
 
@@ -4766,7 +4635,6 @@ Une enveloppe globalisée de 1,27 M€ en AE et en CP est prévue pour soutenir
 1,5 M€ sont transférés du programme 361 sur le programme 131 au titre du fonds de sécurisation des sites et des événements culturels. Ce fonds contribuera au renforcement de la sécurité des lieux et des personnes dans un contexte de menaces élevées. Ces crédits permettront plus particulièrement d’aider les entreprises du spectacle vivant à surmonter les surcoûts de contrôle et de sécurité rencontrés du fait de la menace terroriste ainsi qu’à améliorer les dispositifs de sécurité d’accueil du public.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 3) Crédits déconcentrés – intervention – fonctionnement : 363,45 M€ en AE et en CP
 
@@ -4775,7 +4643,6 @@ Les crédits déconcentrés d’intervention en fonctionnement sont consacrés a
 Les crédits d’intervention déconcentrés en fonctionnement de l’action 1 se répartissent comme suit :
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 143 -->
 
 Des moyens complémentaires à hauteur de 18 M€ en AE et en CP viendront accompagner et consolider les différents dispositifs de soutien aux festivals, aux structures labellisées, aux équipes artistiques et aux résidences. Une attention particulière sera apportée aux structures les plus fragilisées par les impacts de la crise sanitaire.
 
@@ -4802,7 +4669,6 @@ Ces structures comprennent pour l’essentiel des salles financées majoritairem
 Ce dispositif de soutien intègre également des crédits dédiés aux ateliers de fabrique artistique (AFA), qui ont été transférés en  2020 depuis le programme 224 sur le programme 131.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Les équipes indépendantes
 
@@ -4835,7 +4701,6 @@ Les engagements prévus pour 2022 concernent le soutien à des opérations de r�
 0,36 M€ en CP sont prévus pour finaliser les travaux du théâtre du Beauvaisis dans les Hauts-de-France qui n’ont pu reprendre après l’incendie de 2020.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 145 -->
 
 #### Dans le cadre du CPER 2015-2020
 
@@ -4860,7 +4725,6 @@ Certaines opérations devraient être financées dans le cadre du CPER 2021-2027
 Ces crédits permettront de financer des opérations ayant fait l’objet d’engagements de tous les partenaires publics. Il s’agira principalement de soutenir des opérations de réhabilitation ou des mises en sécurité de lieux labellisés non retenus au titre du CPER (le CDN de Montluçon, le CDN de l’Océan indien) d’une part, ou de lieux non labellisés particulièrement innovants d’autre part (le projet d’aménagement du Lieu dénommé KompleX Kapharnaum à Villeurbanne dont l’activité artistique participe à la rénovation du quartier). Pourront également être soutenus financièrement des projets de constructions itinérantes développés par des labels pour accroître leur diffusion sur les territoires au profit des publics éloignés de l’offre.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -4886,7 +4750,6 @@ L’intervention financière de l’État se traduit par un soutien aux artistes
 En matière de soutien aux créateurs, la politique du ministère de la Culture repose non seulement sur des dispositifs d’aides directes aux artistes (ateliers, ateliers logements, résidences) et aux professionnels, mais aussi sur des commandes artistiques passées par le Centre national des arts plastiques (CNAP) ou par les collectivités territoriales, avec le soutien de l’État. Cette politique, soucieuse d’innovation et de diversité, veille au renouvellement des genres et des créateurs. Favorisant la présence des œuvres dans l’espace public, elle est essentielle pour la constitution du patrimoine de demain et pour l'appropriation de la création contemporaine par le public le plus large.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 147 -->
 
 Aux côtés de la procédure de la « commande publique » d’œuvres d'art, la politique dite du « 1 % artistique » constitue un instrument essentiel du développement de projets artistiques dans les lieux publics. Le ministère veille ainsi au respect de l’obligation réglementaire par les maîtres d'ouvrages publics qui y sont soumis, à la promotion du dispositif, et en assure l’observation sur le plan national. Il accompagne aussi les initiatives privées qui rendent possible la présence des œuvres dans l’espace public (Nouveaux commanditaires, 1 immeuble, 1 œuvre).
 
@@ -4919,7 +4782,6 @@ Le soutien aux entreprises de la création (métiers d'art, arts appliqués, des
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -4944,7 +4806,6 @@ Deux opérateurs bénéficient d’une revalorisation de leur subvention : le C
 À ces subventions s’ajoutent des dotations en fonds propres présentées dans la partie dédiée aux opérations financières.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 149 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -4973,7 +4834,6 @@ Les dépenses d’intervention de l’action 2 s’élèvent à 57,34 M€ en A
 ### A/ Présentation par catégorie de crédits
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Transferts aux ménages : 0,62 M€ en en AE et 0,59 M€ en CP
 
@@ -4998,7 +4858,6 @@ Au-delà des seuls crédits d’intervention, un certain nombre de mesures fisca
 ### 1) Crédits centraux – intervention – fonctionnement : 15,75 M€ en AE et en CP
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 151 -->
 
 #### Aides à la création et à la diffusion : 2,31 M€ en AE et en CP
 
@@ -5039,7 +4898,6 @@ Ce soutien s’exerce notamment dans le cadre d’une convention avec l’Agence
 Le design et la mode représentent des enjeux culturels et économiques forts. Tous deux sont des secteurs stratégiques et symboliques pour la France et participent à son rayonnement international. Le ministère de la Culture dont l’implication dans ces domaines n’est pas nouvelle, souhaite consolider les outils d’insertion et de professionnalisation des auteurs et des créateurs dans le domaine de la mode, du design et des métiers d’art.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 2) Crédits centraux – intervention – investissement : 4,20 M€ en en AE et en CP
 
@@ -5058,7 +4916,6 @@ Enfin une enveloppe de 0,75 M€ en AE et en CP est destinée à soutenir les b
 Les crédits d’intervention déconcentrés en fonctionnement de l’action 2 se répartissent comme suit :
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 153 -->
 
 Des moyens complémentaires à hauteur de 2 M€ en AE et en CP viendront accompagner et consolider l es différents dispositifs de soutien aux artistes, aux structures labellisées, aux résidences.
 
@@ -5087,7 +4944,6 @@ Ces dispositifs visent à territorialiser les politiques publiques dans ce secte
 L’action en faveur de la photographie est également menée en DRAC avec la consolidation des moyens pour les lieux de photographies et la mise en œuvre d’un programme expérimental de résidences intitulé « Capsules ».
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 4) Crédits déconcentrés – intervention – investissement : 7,33 M€ en AE et 5,43 M€ en CP
 
@@ -5120,7 +4976,6 @@ A l’issue des arbitrages qui seront conclus en partenariat avec les collectivi
 2,40 M€ en AE et en CP seront consacrés aux acquisitions d’œuvres pour les 22 FRAC et aux charges des collections afférentes, qui s’inscrivent pleinement dans une logique d’investissement à travers l’enrichissement des collections. Cette politique a pour objectif que chaque région de France dispose d'une collection d'art contemporain de très haut niveau, dans une perspective de soutien aux artistes et de sensibilisation du public le plus large à la création contemporaine grâce, notamment, à une diffusion en dehors des lieux institutionnels de l’art contemporain. Près de 40 000 œuvres, produites par plus de 6 000 artistes, ont déjà été acquises avec ces crédits.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 155 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -5154,7 +5009,6 @@ Il propose des solutions pérennes aux artistes et aux techniciens du spectacle 
 - d’un volet professionnel et social, géré par le groupe AUDIENS pour le compte du ministère de la Culture, destiné à conseiller et à accompagner les artistes et techniciens en difficulté par des consultants spécialisés en gestion de carrières. Il permet de financer des actions d’aide et de soutien passant par l’établissement d’un diagnostic, la construction ou l’accompagnement d’un projet professionnel.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Par ailleurs, la compensation de la hausse de la contribution sociale généralisée (CSG) pour les artistes-auteurs, prévue par le décret n° 2018-356 du 15 mai 2018 instituant une mesure de soutien au pouvoir d’achat des artistes-auteurs pour l’année pour 2018 et par le décret n° 2019-422 du 7 mai 2019 instituant des mesures de soutien au pouvoir d’achat des artistes-auteurs pour 2019 et les années suivantes, relève du budget du ministère de la Culture.
 
@@ -5188,7 +5042,6 @@ Les dépenses d’intervention de l’action 6 s’élèvent à 50,02 M€ en A
 ### A/ Présentation par catégorie de crédits
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 157 -->
 
 #### Transferts aux entreprises : 18 M€ en AE et en CP
 
@@ -5223,7 +5076,6 @@ Il permet de financer principalement des aides directes à la conclusion de CDD,
 Si la première année pleine (2018) s’est avérée être en deçà des prévisions de consommation, les années qui ont suivi ont toutes mis en évidence une croissance soutenue des principaux dispositifs. Cette croissance a mis en évidence dans le même temps une sous-budgétisation sur les exercices 2019, 2020 et 2021 nécessitant des ajustements en gestion et ce malgré une hausse des crédits de paiement (CP) depuis 2019.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Il convient de noter aussi que les différentes aides ont été simplifiées et améliorées en 2019 quelques mois avant le début de la crise sanitaire.
 
@@ -5240,7 +5092,6 @@ Ils sont au bénéfice de toutes les disciplines :
 - pour les arts visuels : Fédération des réseaux d’artistes auteurs plasticiens, structures associatives « ressources » telles que le congrès interprofessionnel de l’art contemporain (CIPAC), l’association nationale des arts de la mode, les associations PLATFORM pour les FRAC ou DCA (association française de développement des centres d’art).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 159 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5298,7 +5149,6 @@ Ils sont au bénéfice de toutes les disciplines :
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant 2022 des subventions pour charge de service public comprend 581 k€ en AE et CP de crédits budgétés au titre de la réforme de la protection sociale complémentaire au sein de la fonction publique qui seront répartis en gestion entre les opérateurs en fonction des besoins effectifs au regard des textes réglementaires d'application de cette réforme.
 
@@ -5330,7 +5180,6 @@ Le montant 2022 des subventions pour charge de service public comprend 581 k€ 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 161 -->
 
 <!-- tableau id=p161-t165 pages=161 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5350,7 +5199,6 @@ Le montant 2022 des subventions pour charge de service public comprend 581 k€ 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -5384,7 +5232,6 @@ Le volet « Opérateurs » des projets annuels de performance évolue au PLF 202
 Les crédits budgétaires du programme 361 « Transmission des savoirs et démocratisation de la culture » ont fait l’objet d’un transfert vers le programme 131. Ils s’élèvent à 5 285 k€ hors mise en réserve. La subvention pour charges de service public (4 857 k€) progresse de 40 k€ suite à l’intégration en base d’une subvention de fonctionnement annuellement dédiée au festival "Viva Villa". La dotation en fonds propres relative aux investissements est quant à elle maintenue à hauteur de 428 k€. L’établissement bénéficie également d’une dotation en fonds propres du programme 175 « Patrimoines » pour un montant de 855 k€ hors mise en réserve.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 163 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5423,7 +5270,6 @@ Les emplois sous plafond rémunérés par l’Académie de France à Rome s’é
 Au PLF 2022, la subvention pour charges de service public s’établit à 9 100 k€ hors mise en réserve. Elle connaît une progression de 100 k€ visant à sécuriser le développement du projet de l’établissement. La dotation en fonds propres relative aux investissements courants est quant à elle maintenue à hauteur de 430 k€ hors mise en réserve.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5461,7 +5307,6 @@ Patricia Barbizet a été nommée le 24 mars 2016 présidente du Conseil d’adm
 L’établissement était couvert par un contrat d’objectifs et de performance de l’établissement pour la période 2017-2020. Un nouveau contrat d’objectifs et de performance sera élaboré à l’arrivée du nouveau directeur.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 165 -->
 
 ### Perspectives 2022
 
@@ -5491,7 +5336,6 @@ L’établissement bénéficie d’un soutien de 500 k€ en 2022 au titre du pl
 Le montant de la subvention pour charges de service public est reconduit au PLF 2022. Il s’établit à 42 069 k€ hors mise en réserve. A l’instar de 2021, ce dernier n’intègre pas la dotation pour le projet Démos, pour lequel la subvention est versée dans le cadre du programme 361 « Transmission des savoirs et démocratisation de la culture ». La dotation en fonds propres relative aux investissements courants est quant à elle revalorisée de +300  k€ pour atteindre 2 450 k€ hors mise en réserve.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5530,7 +5374,6 @@ Les emplois sous plafond rémunérés par la Cité de la musique – Philharmoni
 Au PLF 2022, la subvention pour charges de service public s’établit à 7 855 k€ hors mise en réserve. Elle bénéficie d’une revalorisation de +200 k€ visant à renforcer le soutien aux artistes et aux autres professionnels du secteur. La dotation en fonds propres relative aux investissements courants est quant à elle maintenue à hauteur de 2  550 k€ hors mise en réserve.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 167 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5564,7 +5407,6 @@ La Comédie-Française dispose en permanence d'une scène sise salle Richelieu, 
 Eric Ruf, administrateur général, a été reconduit le 24 juillet 2019 à la direction de la Comédie-Française pour un second mandat de trois ans. Son action s’inscrit dans la continuité de son premier mandat de 2014-2019 et de sa lettre de mission en date du 4 mai 2021.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### Perspectives 2022
 
@@ -5594,7 +5436,6 @@ En 2022, l’établissement poursuivra ses efforts en faveur de la Relance gouve
 Au PLF 2022, la subvention pour charges de service public s’établit à 25 404 k€ hors mise en réserve. Elle bénéficie d’une revalorisation de +100 k€ visant à renforcer la marge artistique de l’établissement. La dotation en fonds propres relative aux investissements courants est quant à elle maintenue à hauteur de 356 k€ hors mise en réserve.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 169 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5633,7 +5474,6 @@ Les emplois sous plafond rémunérés par la Comédie-Française s’élèvent �
 La subvention pour charges de service public est reconduite au PLF 2022. Elle s’établit à 3 970 k€ hors mise en réserve.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5673,7 +5513,6 @@ L’établissement dispose d’un schéma pluriannuel de stratégie immobilière
 Pour 2022, l’établissement prévoit une saison pluridisciplinaire riche et diversifiée, mêlant artistes confirmés (Bartabas, Prejlocaj, Découflé) et jeunes artistes, au sein de la Grande Halle et des espaces rénovés : Espace Chapiteaux, Espace Périphérique, Glazart au sein de la Halle aux Cuirs fin 2022. Concernant les expositions, un évènement phare autour de Tinguely est programmé en coproduction avec la RMN-GP ainsi que la reconduction de «  100 % l’expo », consacrée aux artistes récemment diplômés des écoles d’art. Le programme « Initiative d’artistes », projet important du second mandat du président Didier Fusiller en matière de soutien à la création, se déploiera avec un accent porté sur la production et la diffusion de cinq compagnies labellisées.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 171 -->
 
 L’EPPGHV consolidera ses efforts en faveur de tous les publics. Il poursuivra ses parcours «  Éducation artistique et culturelle » (EAC) en partenariat avec les établissements scolaires tout en développant une offre de pédagogie à l’environnement à la faveur de l’ouverture d’une ferme pédagogique à l’automne 2022. Il souhaite en outre renforcer ses propositions « hors les murs » au bénéfice des publics spécifiques (prisons, crèches, centres sociaux) qui seront densifiées si les salles de spectacles et d’exposition devaient fermer à nouveau.
 
@@ -5701,7 +5540,6 @@ Concernant les Micro-Folies, la sécurisation des moyens nécessaires à la stru
 La subvention pour charges de service public est reconduite au PLF 2022. Elle s’élève à 21 248 k€ hors mise en réserve. A l’instar de 2021, ce montant n’intègre pas la dotation pour le projet Micro-Folies, versée par le programme 361 « Transmission des savoirs et démocratisation de la culture ». La dotation en fonds propres est quant à elle revalorisée de 500 k€ pour atteindre 3 800 k€ hors mise en réserve.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5747,7 +5585,6 @@ Dans le cadre de son projet scientifique et culturel, l'établissement public a 
 - concourir à l'éducation, à la formation et à la recherche dans le domaine de l'histoire de l'art et de la muséographie ainsi que dans le domaine des arts du feu.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 173 -->
 
 L’établissement se répartit sur trois sites : un site à Sèvres de quatre hectares et 24 bâtiments regroupant la manufacture et le musée national de céramique, un site à Paris qui accueille une galerie de vente des pièces produites par la manufacture (concession) et le site de Limoges qui accueille le musée national Adrien Dubouché.
 
@@ -5785,7 +5622,6 @@ Enfin, l’année 2022 doit voir aboutir une démarche prospective visant à opt
 Au PLF 2022, la subvention pour charges de service public s’établit à 4 154 k€ hors mise en réserve. Elle bénéficie d’une revalorisation de +100 k€ visant à sécuriser la trajectoire de l’établissement. La dotation en fonds propres relative aux investissements courants est quant à elle maintenue à hauteur de 410 k€ hors mise en réserve.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5828,7 +5664,6 @@ Une nouvelle direction est amenée à prendre ses fonctions, à la suite de la n
 La nouvelle direction de l’Opéra-Comique prendra ses fonctions à compter du 1er novembre 2021. La programmation 2022 est toutefois d’ores et déjà finalisée par Olivier Mantei. La saison 2022 comprend huit productions lyriques dont Hamlet, opéra en cinq actes d’Ambroise Thomas, mis en scène par Cyril Teste et dirigé par Louis Langrée avec l’Orchestre des Champs Élysées et le chœur Les Éléments. Cette production est une reprise de la production de 2018 qui a rencontré un vif succès auprès des professionnels et du public. Elle sera suivie de Coronis, une zarzuela composée par Sebastian Duron en 1701 puis de La Périchole de Jacques Offenbach. Dans le cadre d’un partenariat avec le Beijing festival, l’établissement présentera ensuite Madame White Snake, un opéra de Zhou Long. Enfin l’année s’achèvera à l’automne sur Lakmé de Léo Delibes, Armide de Christoph Willibald Gluck et la comédie musicale
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 175 -->
 
 La petite boutique des horreurs mise en scène en décembre par Christian Hecq et Valérie Lesort. L’Opéra-Comique porte une attention particulière à la jeunesse. En mars-avril 2022 il proposera « Mon premier festival d’Opéra », une programmation de petites formes dans les espaces de l’Opéra-Comique à destination de plusieurs classes d’âge, dont les tout-petits.
 
@@ -5871,7 +5706,6 @@ Au PLF 2022, la subvention pour charges de service public s’établit à 12 410
 Les emplois sous plafond rémunérés par l’Opéra-Comique s’élèvent à 92 ETPT, en reconduction par rapport à la LFI 2021.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### OPÉRA NATIONAL DE PARIS
 
@@ -5900,7 +5734,6 @@ Fermé au public depuis novembre 2020, l‘Opéra national de Paris a progressiv
 Dans le cadre du plan de Relance, l’établissement bénéficiera d’un soutien de 5 M€ en fonctionnement qui permettra à l’Opéra de programmer les reports des productions annulées en raison de la Covid-19. Il bénéficiera également de 20 M€ en investissement pour accélérer la transformation de l’établissement.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 177 -->
 
 <!-- tableau id=p177-t150 pages=177 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5937,7 +5770,6 @@ Au PLF 2022, la subvention pour charges de service public s’établit à 98 15
 Les emplois sous plafond rémunérés par l’Opéra national de Paris s’élèvent à 1 507 ETPT, en reconduction par rapport à la LFI 2021.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### CHAILLOT – THÉÂTRE NATIONAL DE LA DANSE
 
@@ -5976,7 +5808,6 @@ Au PLF 2022, la subvention pour charges de service public s’établit à 13 630
 Les emplois sous plafond rémunérés par Chaillot – Centre national de la Danse s’élèvent à 137 ETPT. Ils sont en reconduction par rapport à la LFI 2021.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 179 -->
 
 ### TNC - THÉÂTRE NATIONAL DE LA COLLINE
 
@@ -6015,7 +5846,6 @@ La subvention pour charges de service public est en reconduction au PLF 2022. El
 Les emplois sous plafond rémunérés par le Théâtre national de la Colline s’élèvent à 95 ETPT, en reconduction par rapport à la LFI 2021.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Création Programme n° 131 OPÉRATEURS PLF 2022 -->
 
 ### TNO - THÉÂTRE NATIONAL DE L'ODÉON
 
@@ -6054,7 +5884,6 @@ La subvention pour charges de service public est reconduite au PLF 2022. Elle s�
 Les emplois sous plafond rémunérés par le Théâtre national de l’Odéon s’établissent à 131 ETPT, en reconduction par rapport à la LFI 2021.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 131 Création 181 -->
 
 ### TNS - THÉÂTRE NATIONAL DE STRASBOURG
 
@@ -6105,7 +5934,6 @@ Les emplois sous plafond rémunérés par le Théâtre national de Strasbourg s�
 ### MINISTRE CONCERNÉE : ROSELYNE BACHELOT, MINISTRE DE LA CULTURE
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Transmission des savoirs et démocratisation de la culture Programme n° 361 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6138,7 +5966,6 @@ Les services de la DG2TDC et les directions régionales des affaires culturelles
 L’un des enjeux majeurs à relever par la délégation en 2022 concerne la mise en œuvre du pass Culture. Sa généralisation à tous les jeunes de 18 ans sur l’ensemble du territoire a connu un véritable succès : plus de 550 000 jeunes se sont inscrits entre le 21 mai et le 10 septembre 2021. Ainsi, en ajoutant les 150 000 jeunes inscrits pendant la période d’expérimentation, ce sont plus de 700 000 jeunes qui se sont inscrits et peuvent accéder aux offres proposées par plus de 10 000 acteurs culturels, répartis, au plus près des jeunes sur l’ensemble du territoire. En effet, dans chaque département métropolitain ou ultra marin, plusieurs dizaines d’acteurs (a minima) sont référencés sur le pass Culture. Ces très bons résultats doivent conduire à poursuivre les efforts pour arrimer encore davantage le pass Culture aux politiques culturelles. En 2022, il s’agira de :
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture PRÉSENTATION STRATÉGIQUE Programme n° 361 185 -->
 
 - garantir et renforcer la présence du pass sur l’ensemble du territoire avec des offres éditorialisées proposées par le plus grand nombre d’acteurs culturels ;
 
@@ -6173,7 +6000,6 @@ En 2020 et 2021, la crise sanitaire qui a frappé le pays a été particulièrem
 C’est pourquoi un effort particulier sera réalisé en 2022 pour l’enseignement supérieur culture avec une augmentation du budget dédié de plus de 19 M€.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Transmission des savoirs et démocratisation de la culture Programme n° 361 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Au-delà de cet effort lié aux conséquences de la crise, le ministère s’attachera en 2022 à :
 
@@ -6194,7 +6020,6 @@ Au-delà de cet effort lié aux conséquences de la crise, le ministère s’att
 La participation de tous les Français à la vie culturelle est un objectif prioritaire du ministère. Cette politique se traduit d’abord par un renforcement de l’éducation artistique et culturelle (EAC) à destination de la jeunesse, afin que 100  % des enfants y aient accès dans tous leur temps de vie. Cela passe aussi par des actions en direction des publics et territoires les plus éloignés de la culture (espaces urbains prioritaires, territoires ruraux et périurbains, territoires ultramarins) pour offrir à tous un accès à la culture, et notamment aux publics spécifiques. Au-delà d’un accès pour tous à l’offre culturelle, un accent sera mis sur le soutien aux pratiques amateurs, permettant à chacun de vivre et d’exprimer sa propre culture. Dans ce cadre, le plan en faveur des fanfares sera poursuivi en partenariat avec le ministère de la Cohésion des territoires.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture PRÉSENTATION STRATÉGIQUE Programme n° 361 187 -->
 
 Les dispositifs orientés vers les personnes en situation spécifique et nécessitant un accompagnement particulier s’appuient sur les établissements publics, les structures culturelles, le monde associatif, les réseaux d’éducation populaire et l’interministériel à travers les protocoles dédiés (Culture/Santé-médico social, Culture/Justice, Culture/Handicap). Suite à la crise sanitaire, un effort particulier sera déployé sur l’élargissement de la politique culture santé et médico-social en faveur des personnes âgées.
 
@@ -6221,7 +6046,6 @@ Dans cette perspective, la délégation générale à la langue française et au
 - favoriser l’appropriation et la maîtrise de la langue française, en particulier par l'action culturelle, pour améliorer l’insertion dans la vie sociale, professionnelle et culturelle ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Transmission des savoirs et démocratisation de la culture Programme n° 361 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - renforcer chez nos concitoyens le sentiment d’appartenance à la francophonie et nouer de nouvelles solidarités autour d’une langue partagée par 300 millions de locuteurs ;
 
@@ -6252,7 +6076,6 @@ Concernant la recherche culturelle, en 2022 le ministère s’attachera à :
 - encourager les acteurs de la recherche culturelle à participer au Programme européen de recherche et d’innovation « Horizon Europe » et soutenir le projet d’infrastructure E-RIHS (European Research Infrastructure for Heritage Sciences) en vue de la création juridique de l’infrastructure attendue en 2023, ainsi que l’Initiative de programmation conjointe de recherche « Patrimoine culturel et changement global : un nouveau défi pour l’Europe ».
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture PRÉSENTATION STRATÉGIQUE Programme n° 361 189 -->
 
 Concernant la diffusion de la culture scientifique et technique, en 2022 le ministère s’attachera à :
 
@@ -6287,7 +6110,6 @@ OBJECTIF 4 Renforcer l'autonomie financière des établissements publics diffusa
 ### INDICATEUR 4.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Transmission des savoirs et démocratisation de la culture Programme n° 361 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6323,7 +6145,6 @@ Pour chaque type de diplôme, une liste d’emplois considérés par les profess
 Les réponses possibles sont les suivantes : emploi en rapport avec la formation reçue, emploi sans rapport avec la formation reçue, en recherche d’emploi, autres (au foyer, en formation, en création d’entreprise, etc.).
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 361 191 -->
 
 Le taux d’insertion présenté ici calcule donc :
 
@@ -6362,7 +6183,6 @@ La politique du ministère en faveur de l'éducation artistique et culturelle (E
 Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissant de jeunes, dépassant ainsi les objectifs fixés. Ces résultats satisfaisants sont notamment permis grâce au renforcement de pratiques et d'actions partenariales qui peuvent prendre la forme de résidences d'artistes assorties de projets communs avec les étudiants, de jumelages, de conventions locales d'éducation artistique (CLEA), de contrats éducatifs locaux, des parcours, etc. Le ministère s’attache à promouvoir une politique éducative et culturelle globale et partagée.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Transmission des savoirs et démocratisation de la culture Programme n° 361 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.1 – Taux d’inscription au pass Culture
 
@@ -6403,7 +6223,6 @@ Cet indicateur présente une forte sensibilité car il permet le suivi de la mis
 Il est donc essentiel que tant l’indicateur que son mode de calcul soient le plus fiable et le plus pertinent possible. Le mode de calcul de cet indicateur s'appuie désormais sur les données de l'application Adage (système d'information du ministère de l'Education nationale, de la jeunesse et des Sports), qui recense les actions d'EAC dans les établissements scolaires. Mis en place pour la première fois en 2021, ce recensement ne sera pas immédiatement exhaustif, et nécessitera un traitement statistique des données sur un échantillon représentatif. Il faut rappeler que l’indicateur 2.2 reste très perturbé par la crise sanitaire et ses conséquences sur l’organisation du temps scolaire eu égard aux protocoles mis en place.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 361 193 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6456,7 +6275,6 @@ Une nécessaire prise en compte des conséquences de la crise sanitaire a condui
 L'établissement public du Palais de la Découverte et de la Cité des sciences et de l'industrie (CSI), dit « Universcience », créé par le décret du 3 décembre 2009, est le principal opérateur de la culture scientifique et technique. La performance de la politique de diffusion de la culture scientifique et technique peut se mesurer à la fois, sur le plan quantitatif, par le niveau de fréquentation physique, et sur le plan qualitatif, par l'intérêt et le degré de satisfaction suscités par les actions de diffusion. Il est à cet égard pertinent de mesurer la fréquentation physique des lieux.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Transmission des savoirs et démocratisation de la culture Programme n° 361 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Universcience accueille, sur ses deux sites, une part très importante de jeune public, jouant ainsi son rôle dans la démocratisation de l'accès à la culture scientifique et technique.
 
@@ -6501,7 +6319,6 @@ Universcience, délégation stratégie, prospective et grands événements (DSP-
 Mode de calcul : Conformément au COP 2017-2020, le taux de satisfaction des visiteurs est calculé sur la base d’une moyenne pondérée par la fréquentation de chacun des sites (Explora, Cité des sciences et de l’industrie, Cité des enfants et Palais de la Découverte). On calcule ici la part des visiteurs d’Universcience attribuant une note supérieure ou égale à 8 sur 10 à la qualité de la prestation offerte au cours de leur visite. Il s’agit d’un indicateur composite élaboré par l’établissement permettant de noter tous les aspects d’une visite. L’enquête est conduite par un observatoire des publics sur des échantillons représentatifs, tout au long de l’année, sur les espaces de la Cité des sciences (Explora, Cités des enfants) et du Palais de la découverte.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 361 195 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6548,7 +6365,6 @@ Les subventions de l’État correspondent aux comptes comptables suivants : 741
 Le niveau de la prévision actualisée pour 2021 comme les prévisions et cibles 2022 et 2023 traduisent l'impact majeur de la crise sanitaire sur les ressources propres de l'établissement. La trajectoire est ainsi définie selon une méthode conservatoire commune à celle employée pour les opérateurs du programme 175 « Patrimoines ». La trajectoire sera le cas échéant ajustée en fonction du rythme de reprise de la fréquentation en sortie de crise, tel qu’il sera constaté au réalisé 2021.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Transmission des savoirs et démocratisation de la culture Programme n° 361 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6579,7 +6395,6 @@ Le niveau de la prévision actualisée pour 2021 comme les prévisions et cibles
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 361 197 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6608,7 +6423,6 @@ Le niveau de la prévision actualisée pour 2021 comme les prévisions et cibles
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Transmission des savoirs et démocratisation de la culture Programme n° 361 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p198-t226 pages=198 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6631,7 +6445,6 @@ Le niveau de la prévision actualisée pour 2021 comme les prévisions et cibles
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 199 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6678,7 +6491,6 @@ Le niveau de la prévision actualisée pour 2021 comme les prévisions et cibles
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p200-t338 pages=200 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -6709,7 +6521,6 @@ Le solde des transferts entrants dans le programme concerne :
 177 000 € en AE et en CP sont transférés depuis les crédits de titre 2 du programme 224 « Soutien aux politiques du ministère de la Culture » au titre de la masse salariale et de l'emploi de 4 postes de l’ENSA Bourges.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 201 -->
 
 44 500 € en AE et en CP sont transférés depuis les crédits de titre 2 du programme 224 « Soutien aux politiques du ministère de la Culture » au titre de la masse salariale et de l'emploi d'un secrétaire de documentation de l’ENSP d’Arles.
 
@@ -6740,7 +6551,6 @@ Le solde des transferts sortants dans le programme concerne :
 689 326 € en AE et en CP sont transférés vers le titre 2 du programme 224 « Soutien aux politiques du ministère de la Culture » au titre la vague de titularisation des enseignants-chercheurs dans les ENSA de 2021.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6795,7 +6605,6 @@ En 2022, plusieurs opérations initiées au titre de la génération de contrats
 - les divers projets d’équipement en matériel numérique au service des pratiques culturelles et artistiques notamment en Guyane.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 203 -->
 
 Il est à noter qu'à ce stade, les montants d'AE et CP renseignés au 31/12/2021 sont prévisionnels et dépendent des différentes contraintes liées à la poursuite des opérations en cours.
 
@@ -6822,7 +6631,6 @@ Dans le cadre des CPER 2021-2027, en cours de finalisation, la participation pr�
 En 2022, 190 000 € en AE=CP sur l’action 1 du P361 seront consacrés à la poursuite du projet de mise en réseau des antennes de l’école martiniquaise des enseignements artistiques. Ils financeront également l’ouverture d’une galerie au sein de l’école supérieure d’art de Martinique, ainsi que la participation d’artistes locaux aux forums nationaux et internationaux.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6851,7 +6659,6 @@ En 2022, 190 000 € en AE=CP sur l’action 1 du P361 seront consacrés à la
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 205 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6885,7 +6692,6 @@ Inscrit dans un paysage national et international marqué par une évolution rap
 Les deux premiers niveaux du schéma Licence-Master-Doctorat sont largement adoptés au sein de l’ESC. L’intégration du niveau doctorat et le développement des activités de recherche, excepté pour l'architecture où ils sont déjà réalisés depuis plusieurs années, constituent désormais les enjeux les plus importants, dans un contexte de compétition aiguë aux plans national, européen et international. Les efforts déjà consentis ont permis aux établissements de l’ESC de participer à des projets lauréats des LABEX, EQUIPEX ou IDEX du Programme d’Investissements d’Avenir (PIA). Le ministère de la Culture entend continuer à soutenir la recherche, dont le développement passe par les étapes suivantes :
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - poursuivre la réforme des enseignants-chercheurs des écoles nationales supérieures d’architecture (ENSA) pour lesquels les nouvelles modalités de recrutement des futurs maîtres de conférences et professeurs intègrent une phase de qualification en amont des concours, à l’instar de ce qui existe dans l’enseignement supérieur ;
 
@@ -6914,7 +6720,6 @@ La dimension professionnelle du système de formation est confirmée par des tau
 - accompagner les étudiants et les jeunes diplômés, dans la création de leur activité. Pour ce faire, l’appel à projets « Soutien à la professionnalisation et à la création d’activités » (devenu « CulturePro » en 2018) a été lancé depuis cinq ans pour soutenir des initiatives d’écoles en matière d’ateliers de fabrication (fab labs), d’incubateurs, d’espaces de co-travail, etc. Il s’adresse aux 99 établissements de l’Enseignement supérieur Culture (ESC). En 2021, la dotation annuelle du programme a été multipliée par 2,5 (passée de 600 000 euros à 1,5 M€). Les projets soutenus dans ce cadre portent principalement sur l’accompagnement vers le monde professionnel et la mise en visibilité des travaux des jeunes diplômés des promotions ayant subi directement les conséquences de la crise sanitaire. La qualité des projets portés par les écoles, et accompagnés par les DRAC, engage à poursuivre en ce sens et garantir une pérennité pour ces dispositifs ;
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 207 -->
 
 - permettre par des mesures nouvelles consacrées à l’insertion professionnelle de favoriser et d’accompagner sur l’ensemble du territoire les incubateurs, résidences, et actions de transition vers les mondes professionnels, ainsi que la mise en place d’outils numériques de recensement des dispositifs de soutien et des structures d’accueil ;
 
@@ -6949,7 +6754,6 @@ Plusieurs mesures sont mises en œuvre :
 - la poursuite des efforts consentis pour l’amélioration de la santé étudiante.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p208-t150 pages=208 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7002,7 +6806,6 @@ Les moyens des établissements publics consolidés dans le cadre du PLF 2022 son
 - 0,08 M€ en AE et en CP transférés vers le titre 2 du programme 224 « Soutien aux politiques du ministère de la Culture » au titre de la reconnaissance de la qualité de travailleur handicapé dans les ENSA de Nancy et de Saint-Étienne ;
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 209 -->
 
 - 0,69 M€ en AE et en CP transférés vers le titre 2 du programme 224 « Soutien aux politiques du ministère de la Culture » au titre la vague de titularisation des enseignants-chercheurs dans les ENSA de 2021 ;
 
@@ -7045,7 +6848,6 @@ La répartition ces mesures nouvelles est ainsi la suivante :
 - 2 M€ en CP pour la construction de la nouvelle école supérieure d’art de Cergy.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Écoles d’architecture (hors investissement courant) : 4 M€ en CP de mesures nouvelles
 
@@ -7072,7 +6874,6 @@ La maîtrise d’ouvrage du projet est assurée par le ministère de la Culture 
 L’ENSBA connaît de nombreuses opérations de travaux sur la période dont la maîtrise d’ouvrage est assurée principalement par l’OPPIC, et ne peuvent être financées que sur la subvention de l’école compte tenu de leurs montants. Les travaux de réfection en cours de l’Hôtel de Chimay sont déjà engagés à hauteur de 1,10  M€ en AE et 0,45 M€ en CP avant 2022. 0,30 M€ sont prévus pour 2022.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 211 -->
 
 #### Remise en état de la Villa Arson (2 M€ en CP 2022)
 
@@ -7128,7 +6929,6 @@ Le coût total du chantier est de 32 M€, dont 8 M€ apportés par la Régio
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les bourses et aides correspondent à différents types d’aides :
 
@@ -7163,7 +6963,6 @@ Ces aides sont destinées à permettre à leurs bénéficiaires de développer u
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 213 -->
 
 ### Transferts aux collectivités territoriales (catégorie 63) : 28,30 M€ en AE et 26,55 M€ en CP
 
@@ -7186,7 +6985,6 @@ Dans le cadre du CPER 2021-2027, la participation du programme 361 s’élève �
 - Crédits centraux d’intervention en fonctionnement (catégorie 64) : 9,12 M€ en AE=CP Dans le domaine du spectacle vivant (3,30 M€ en AE et 3,30 M€ en CP), les principaux établissements financés à ce titre sont l’Institut international de la marionnette (IIM) à Charleville-Mézières et, s’agissant des arts de la rue, la Formation avancée et itinérante des arts de la rue (FAIAR). Des crédits sont également destinés à des établissements de formation professionnelle et/ou continue, au-delà du diplôme. La subvention la plus importante est celle du Jeune théâtre national (1 M€) pour accompagner notamment l’insertion professionnelle des diplômés du Conservatoire national supérieur d’art dramatique de Paris (CNSAD) et de l’École supérieure d'art dramatique du théâtre national de Strasbourg (TNS). Dans le domaine de la musique, l’orchestre français des jeunes (0,7 M€) participe à l'insertion et à la formation continue des musiciens classiques. C’est également la mission principale du studio des variétés dans le domaine des musiques actuelles (0,3 M€). Enfin, 1 M€ est attribué annuellement aux structures d’enseignement du spectacle vivant en fonction des projets présentés et retenus.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans le domaine des arts plastiques, 0,90 M€ en AE=CP sont destinés au financement de la validation des acquis de l’expérience par les écoles d’art, au suivi de l’insertion des diplômés et aux opérations d’animation du réseau national d’enseignement supérieur en arts plastiques (référentiels métiers, colloques, vie des instances, etc.).
 
@@ -7222,7 +7020,6 @@ Crédits destinés aux structures de formation du spectacle vivant : 28,71 M�
 Il s’agit des établissements d’enseignement supérieur en musique, en danse et en théâtre habilités par le ministère de la Culture à délivrer le diplôme national supérieur professionnel (DNSP) de musicien, de comédien, d’artistes de cirque, de danseur et/ou le diplôme d’État (DE), de professeur de musique ainsi qu’à préparer au diplôme d’État de professeur de danse. L’habilitation de ces établissements à délivrer les diplômes donne lieu à des campagnes annuelles qui permettent de constituer progressivement un réseau national cohérent de structures identifiées délivrant des diplômes nationaux au nom de l’État.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 215 -->
 
 Sur le territoire, sont habilités à délivrer des diplômes nationaux :
 
@@ -7257,7 +7054,6 @@ Les dotations en fonds propres, relatives à l’investissement courant des éta
 La dotation en fonds propre de l’Académie de France à Rome dans le cadre du PLF 2022 est impactée par le mouvement de transfert suivant : 0,43 M€ en AE et en CP vers le programme 131 « Création ».
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p216-t126 pages=216 -->
 | En € | AE=CP |
@@ -7305,7 +7101,6 @@ La politique d’accès à la culture vise ainsi à :
 - renforcer la cohésion sociale en développant les pratiques artistiques et culturelles de tous les habitants grâce à la déclinaison régionale des politiques interministérielles culture/justice, culture/santé et culture/handicap, mais également grâce à la mobilisation des fédérations d’éducation populaire et des associations de solidarité en contrat pluriannuel d’objectifs avec le ministère de la Culture.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 217 -->
 
 <!-- tableau id=p217-t150 pages=217 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7348,7 +7143,6 @@ Ainsi, « La rentrée en musique » et le « Plan choral » favorisent les p
 Les moyens des conservatoires seront maintenus en 2022 à leur niveau de 2021 afin de faciliter l’accès du plus grand nombre de jeunes à un apprentissage de la musique et du chant choral (en lien avec l’objectif d’une chorale par établissement scolaire), de la danse, du théâtre ou des arts plastiques en temps scolaire ou sur le temps de loisirs en établissements classés. 14,14 M€, montant consolidé sur la base du soutien programmé en 2021 sur l’action 2, seront destinés à renforcer les actions des conservatoires classés en faveur de la jeunesse et de la diversité.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le ministère de la Culture encourage par ailleurs le goût de la lecture dans le cadre de la politique gouvernementale faisant de la lecture une grande cause nationale, à travers le plan Bibliothèques.
 
@@ -7383,7 +7177,6 @@ Le ministère de la Culture développe des partenariats étroits avec les collec
 - l'adaptation des projets EAC aux nouvelles contraintes sanitaires.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 219 -->
 
 ### En termes d’éducation aux médias, à l’image et à l’information (7,39 M€ en AE=CP)
 
@@ -7416,7 +7209,6 @@ L’utilisation de ces 300 euros est totalement libre avec un seul plafond de 10
 Il est à noter aussi que les offres numériques ne font l’objet d’aucun remboursement aux offreurs. Ainsi, 100  % des crédits alloués au pass Culture par l’État (hors frais de structure) vont vers des acteurs culturels (librairies, musées, salles de spectacles, cinémas…), ce qui fait de ce dispositif un important levier de relance du secteur culturel au sortir de la crise sanitaire.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En matière d’offre culturelle, plus de 10 000 acteurs culturels adhèrent au pass Culture sur l’ensemble du territoire national et ultra marin. Il n’existe aucune zone blanche pour le pass Culture : plusieurs dizaines d’acteurs culturels a minima étant inscrits dans chaque département. Depuis le 21 mai 2021, date de la généralisation, environ 3,5 millions de réservations ont été effectuées par les jeunes ce qui représente un montant de plus de 35 M€.
 
@@ -7447,7 +7239,6 @@ D’autre part, à partir de la classe de seconde, ou à partir de 15 ans pour l
 L’extension du pass Culture au collège et au lycée constitue une nouvelle étape majeure et inédite de la politique d’éducation artistique et culturelle. Ce dispositif permettra une sensibilisation progressive et accompagnée de l’élève à la culture, une autonomisation progressive de ses pratiques jusqu’à sa majorité au moment de l’obtention du crédit de 300 €.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 221 -->
 
 #### 2) Priorité à la participation de tous à la vie culturelle, par les actions en faveur des publics éloignés de l’offre culturelle, de l’équité territoriale, des usages numériques et des pratiques amateurs (81,83 M€ en AE et 69,85 M€ en CP dont 23,5 M€ en AE et 11,5 M€ en CP de mesures nouvelles)
 
@@ -7476,7 +7267,6 @@ Actions en faveur des populations en territoires prioritaires
 Le ministère veille au respect de l’équité territoriale en favorisant l’accès à l’offre culturelle des personnes vivant en territoires prioritaires (politique de la ville, villes petites et moyennes en déprise, zones rurales, territoires ultramarins).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les orientations données aux DRAC/DAC en 2021 réaffirment la priorité donnée à ces territoires, notamment dans les politiques de contractualisation partenariale avec les collectivités et dans le cadre de l’été culturel en 2021.
 
@@ -7509,7 +7299,6 @@ Actions en faveur de la cohésion sociale et de l’attractivité des territoire
 En lien étroit avec le ministère de l’Europe et des Affaires étrangères (Mission de la promotion du tourisme) et le ministère de l’Économie et des Finances (Direction générale des entreprises), le ministère de la Culture fait du tourisme culturel une de ses priorités, tant comme vecteur de démocratisation culturelle que facteur d’attractivité et de rayonnement des territoires.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 223 -->
 
 La convention-cadre interministérielle entre le ministère de la Culture et les ministères en charge du Tourisme permet de soutenir et promouvoir la filière du tourisme culturel en France et d’accroître les synergies entre les deux mondes professionnels. La mobilisation de crédits centraux et déconcentrés accompagnera la structuration de nouvelles filières touristiques, le développement et la structuration de l'offre de tourisme culturel dans les territoires ultramarins et ruraux. Enfin, le ministère renforcera les liens entre tourisme culturel et tourisme social et solidaire via le partenariat renouvelé avec l’Union nationale des associations de tourisme et de plein air (UNAT), visant à favoriser un tourisme culturel de proximité et à créer des liens entre l’offre culturelle des territoires, les artistes et les bénéficiaires des centres de vacances.
 
@@ -7528,7 +7317,6 @@ Les travaux en cours avec l’ANCT et les DRAC montrent l’importance du chemin
 En outre, dans le cadre de sa politique d’action culturelle territoriale, le ministère de la Culture souhaite développer son soutien aux tiers-lieux, qui sont des espaces de vivre et faire ensemble, alliant souvent création culturelle et projets innovants pour leur territoire. Aujourd’hui, un tiers des tiers-lieux a ainsi des activités culturelles et développe un panel large d’activités : espaces de travail partagés et collaboratifs, résidences d’artiste, programmation et formation (expositions, ateliers et stages de découverte ou conférences-débats), actions de développement économique local et de médiation culturelle. Ce sont des laboratoires, des lieux décloisonnés, transdisciplinaires, ouverts à tous, où les arts et la culture se fabriquent, s’expérimentent et s’expriment. Ce sont donc des lieux ressources précieux pour les habitants et favorisant la cohésion sociale. En lien avec l’ANCT et France Tiers-Lieux, le ministère souhaite continuer à accompagner sur l'ensemble du territoire des initiatives de proximité qui ont un impact social et économique local et permettent la concrétisation de la notion de droits culturels. 1 M€ de mesures nouvelles en 2022 permettront d’accompagner ces dynamiques et de garantir la vitalité culturelle de nos territoires.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Un appel à projet national de 5 M€ sera également lancé à la fin de l’année 2021 visant à accompagner les structures et acteurs culturels dans leurs actions en faveur des territoires, des publics et de l’innovation.
 
@@ -7555,7 +7343,6 @@ Au niveau déconcentré, les DRAC/DAC apportent leur soutien aux structures acco
 Ces crédits permettent notamment de soutenir des ateliers et stages de pratique, tous domaines artistiques confondus (ateliers d’écriture, pratiques théâtrales ou musicales, création chorégraphique, etc.) ; des rencontres de praticiens amateurs, des actions de formation de l’encadrement des amateurs ; des actions pédagogiques en direction des amateurs menées notamment dans le cadre de festivals ; des formations d'animateurs aux pratiques culturelles et artistiques. Une augmentation de 0,75 M€ est prévue en 2022.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 225 -->
 
 ### D- En termes de soutien à la transition et à l’innovation numériques (8,14 M€ en AE et 7,93 M€ en CP)
 
@@ -7590,7 +7377,6 @@ Le ministère déploie désormais le forum « entreprendre dans la culture » 
 15 M€ en AE et 3 M€ en CP seront consacrés au soutien du projet d’implantation des Ateliers Médicis dans un nouveau lieu à l’horizon 2025.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le projet d’un établissement public de coopération culturelle est né après les émeutes de Clichy sous-bois en 2005. Il a été décidé de créer, à la place de la tour Utrillo, un nouveau bâtiment qui serait à la fois un lieu de résidence pour les artistes, une salle de spectacle et un lieu de pratiques artistiques et culturelles pour les habitants de ce quartier.
 
@@ -7626,7 +7412,6 @@ S’agissant de la langue française, les actions portées par la DGLFLF visent 
 - moderniser l’image de la langue française et les outils de sa diffusion : enseignée par 800 000 professeurs sur les cinq continents, la langue française réunit une communauté estimée à 300 millions de locuteurs dans le monde. Le développement d’outils numériques rénovant son image et favorisant sa diffusion doit permettre de la rendre davantage accessible au plus grand nombre.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 227 -->
 
 S’agissant du plurilinguisme, les actions mises en œuvre par la DGLFLF visent à :
 
@@ -7675,7 +7460,6 @@ Les moyens alloués à la politique linguistique contribuent à faire du frança
 - une langue moderne et présente dans l’univers numérique, en lui permettant d'évoluer et de désigner en permanence les réalités contemporaines ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - une langue maîtrisée, facteur clé de l’insertion sociale et de la réussite professionnelle, en recourant notamment aux ressources artistiques et culturelles ;
 
@@ -7723,7 +7507,6 @@ La recherche culturelle concourt à l’accomplissement des missions fondamental
 Pour sa mise en œuvre, quatre axes prioritaires, en plus d’un axe transversal couvrant la dimension de la gouvernance de la recherche culturelle, ont été identifiés : affirmer et soutenir le rôle de la recherche dans l’Enseignement Supérieur Culture ; promouvoir et valoriser la recherche et l’innovation pour la culture ; ancrer la culture dans l’espace européen et international de la recherche ; développer le dialogue entre recherche, culture et société.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 229 -->
 
 Le développement de la stratégie se décompose en trois sous actions :
 
@@ -7746,7 +7529,6 @@ Il convient de préciser que 416 985 € en AE=CP de fonds de concours sont pr
 2- La recherche en faveur de la création s’applique aux processus, à la pédagogie, à l’expérimentation de nouveaux outils dans les domaines de la création artistique, des arts visuels, de la musique, de la danse, du théâtre, du cirque, de la marionnette, du conte, du mime et des arts du geste. Elle vise à nourrir les processus de la création artistique et les méthodes d’enseignement, à sensibiliser les artistes en formation dans toutes les disciplines de la création, à l’esprit, à la méthode et aux acquis récents de la recherche, à développer de nouveaux outils au service de la création, à permettre la constitution de nouvelles connaissances sur l’histoire des disciplines artistiques et de leurs différentes esthétiques permettant ainsi leur conservation et leur transmission. Elle s'appuie sur les relations avec les organismes de recherche (universités, CNRS, etc.) qui se développent dans le cadre de la réforme LMD et de l’accord-cadre entre le Ministère et le CNRS.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les recherches financées par cette action sont menées par une diversité d’acteurs. Au sein de l’enseignement supérieur création qui compte 77 établissements, la recherche se développe dans les 44 écoles supérieures d’art et de design qui ont structuré des unités de recherche et construit des formations de 3e cycle ; ainsi que dans une majorité des 33 écoles supérieures dans le champ du spectacle vivant dont les 3 écoles nationales (CNSAD, CNSMDP et CNSMDL) qui ont créé des formations doctorales de recherche-création avec l’Université (ex : SACRE avec PSL). Les recherches dans les champs de la création sont également mises en œuvre au sein de 10 unités mixtes de recherche du CNRS dans les champs de la musicologie (IReMus, CMBV/CESR), de l’ethnomusicologie (CREM/LESC), de l’informatique musicale (STMS-IRCAM, SCRIME/LABRI), de l’acoustique, de la lutherie et de l’organologie (LAM, Musée de la Musique/Philharmonie), des arts du sonore (PRISM) et des arts numériques (GIPSA LAB, Litt&arts). Plus récemment, de nouvelles formes de recherche sont conduites par des artistes et des lieux de création dont plusieurs opérateurs nationaux (CND, CNAC, IIM).
 
@@ -7763,7 +7545,6 @@ Ces recherches participent à la construction et au soutien de pôles d'excellen
 Les recherches menées grâce au financement de cette action transversale contribuent fortement à la détermination des politiques publiques, notamment dans les domaines de l’économie, de la sociologie et des dimensions territoriales de la culture. Les recherches transversales permettent aussi d’identifier et d’explorer des questions relatives aux nouvelles pratiques culturelles, aux industries culturelles, aux besoins en statistiques ou de mettre en place des méthodes adaptées aux besoins de nouvelles enquêtes : pratiques culturelles des Français, analyses territoriales, usages numériques, étude des publics des établissements.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 231 -->
 
 ### Culture scientifique et technique
 
@@ -7803,7 +7584,6 @@ L'établissement public du Palais de la Découverte et de la Cité des sciences 
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -7836,7 +7616,6 @@ Le LRMH, soit en tant qu'institution, soit par le biais de ses chercheurs, est a
 Créé en 1998 par regroupement du laboratoire de recherche des musées de France (LRMF) et des services de restauration des musées de France, le C2RMF est un SCN du ministère de la Culture implanté sur deux sites : le palais du Louvre (laboratoires et ateliers de restauration) et la petite écurie du Roi à Versailles (ateliers de restauration). Il a pour mission de mettre en œuvre, en liaison avec les conservateurs responsables des collections, la politique du service des musées de France de la direction générale des patrimoines et de l’architecture en matière de recherche, de conservation préventive et de restauration des collections des musées de France. Il constitue et conserve une documentation sur les matériaux, les techniques et la restauration des œuvres des musées. Le C2RMF, en sa qualité de service technique compétent en matière de restauration, participe à la mise en œuvre du contrôle technique et scientifique de l'État. Il est également financé par le programme 175 « Patrimoines » de la mission Culture.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 233 -->
 
 Les crédits de fonctionnement gérés par la direction générale des patrimoines et de l’architecture (0,19  M€ en AE=CP) concernent :
 
@@ -7874,7 +7653,6 @@ Les subventions pour charges de service public s’élèvent à 100,99 M€ en 
 - des crédits alloués aux écoles nationales supérieures d’architecture (ENSA) (1,19 M€ en AE et en CP), afin de poursuivre le soutien accordé par le ministère de la Culture aux unités de recherche des écoles et de dynamiser la recherche relative à l’amélioration du cadre de vie, au devenir des villes et aux enjeux du développement durable. Le soutien renforcé aux unités de recherche et les chaires partenariales en lien avec le développement du statut d’enseignant chercheur sera poursuivi en 2022. La diffusion de la recherche produite dans les laboratoires de ces écoles sera encouragée à travers un financement augmenté de colloques et de publications de la revue « les cahiers de la recherche architecturale, urbaine et paysagère » ;
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - de la subvention pour charges de service public d’Universcience. Le détail de l’activité et de la situation financière de l’établissement est présenté dans le volet « Opérateurs » du projet annuel de performance ;
 
@@ -7924,7 +7702,6 @@ Ces crédits comprennent :
 - d’autre part une subvention de 0,21 M€ en AE et en CP au centre interrégional de conservation et de restauration du patrimoine (CICRP). Le CICRP assure des missions de service public contribuant à la connaissance, la préservation et la restauration de biens culturels. Il intervient dans les domaines de la conservation préventive, de la conservation curative et de la restauration du patrimoine culturel relevant du domaine public ou du domaine privé protégé au titre des monuments historiques. Ses missions s'exercent notamment sous forme de conseil et d'assistance scientifique et technique auprès des responsables de collections publiques et des collectivités locales. Il est géré par un groupement d'intérêt public à caractère culturel constitué de l'État (ministère de la Culture), de la Ville de Marseille, du Conseil régional de Provence-Alpes-Côte-D’azur et du Conseil départemental des Bouches-du-Rhône. Créé par décision d'un comité interministériel d'aménagement du territoire, il est implanté sur 7 500 m² des anciennes Manufactures des tabacs de Marseille et fêtera ses 10 ans en 2022, année de prorogation de la convention constitutive 2022-2027.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 235 -->
 
 ### Sous-action Recherche en faveur de la création artistique : 1,26 M€ en AE=CP
 
@@ -7951,7 +7728,6 @@ Un accord-cadre régit les relations entre le CNRS et le ministère de la Cultur
 Hors accord-cadre avec le CNRS, les crédits d’intervention en faveur de la recherche pluridisciplinaire, d’un montant de 1,32 M€ en AE=CP permettent de soutenir, d’une part, des projets transversaux s’inscrivant dans le domaine des programmes de recherche à moyen terme (deux à quatre ans) portés par le ministère de la Culture, et d’autre part, la participation de ses équipes au programme cadre de recherche et développement européen « Horizon Europe » (réseaux de recherche européen, infrastructures de recherche, initiatives de programmation conjointe de recherche…). Les actions soutenues en 2020 seront poursuivies en 2021 (soutien aux acteurs de la recherche, à des travaux de recherche en lien avec les politiques culturelles et à la veille sur les appels à projets de recherche et au montage de projets).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DEPENSES D’OPERATIONS FINANCIERES
 
@@ -7969,7 +7745,6 @@ Les dépenses d’opérations financières s’élèvent à 1,65 M€ en AE et 
 En PLF 2022, la dynamique de remise à niveau de la dotation en fonds propres de l’opérateur sera poursuivie afin de faire aux besoins croissants de l’établissement. La subvention d’investissement courant d’Universcience sera ainsi réévaluée de +0,5 M€.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 237 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -8029,7 +7804,6 @@ En PLF 2022, la dynamique de remise à niveau de la dotation en fonds propres de
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -8067,7 +7841,6 @@ Par ailleurs, au titre de la réforme de la protection sociale complémentaire a
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 239 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -8088,7 +7861,6 @@ Par ailleurs, au titre de la réforme de la protection sociale complémentaire a
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -8133,7 +7905,6 @@ La dotation en fonds propres relative aux investissements courants est égalemen
 (1) LFI et LFR le cas échéant
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 241 -->
 
 Les emplois sous plafond rémunérés par l’opérateur s’élèvent à 37 ETPT, en reconduction par rapport à la LFI 2021.
 
@@ -8179,7 +7950,6 @@ La dotation en fonds propres relative aux investissements courants est égalemen
 Les emplois sous plafond rémunérés par le Conservatoire national supérieur d’art dramatique s’élèvent à 41 ETPT, en reconduction par rapport à la LFI 2021. Il en va de même des 18 ETPT rémunérés par l’État.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 ### CNSMD LYON - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE ET DE DANSE DE LYON
 
@@ -8208,7 +7978,6 @@ La principale perspective du CNSMDL concerne la mise en œuvre du projet immobil
 Pour atteindre son objectif de réaliser l’ensemble de son activité au sein de ses locaux et offrir une formation satisfaisante, le ministre de la Culture, à l’appui des observations de la Cour des comptes, a réaffirmé, en avril 2019, le besoin de mettre en œuvre ce projet de réhabilitation immobilière (hors site du département des études chorégraphiques situé dans les locaux de la DRAC). Ce dernier s’appuie sur la création d’un campus artistique qui intégrerait deux structures lyonnaises (le Cefedem, organisme de formation à la musique et le Grame, centre national de création musicaleS’agissant des études chorégraphiques, conformément à la lettre de mission du directeur, l’établissement œuvre actuellement à étendre l’enseignement de la danse à l’ensemble du dispositif LMD. A ce titre, le CNSMDL travaille sur la mise en œuvre d’un projet de Master international pour la danse à l’instar de la musique.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 243 -->
 
 L’établissement poursuit également le développement de partenariats et de rapprochement avec le Conservatoire National Supérieur de Musique et de Danse de Paris. Une convention de partenariat a été signée par les deux établissements et a été soumise à l’approbation du conseil d’administration en date du 9 décembre 2020.
 
@@ -8238,7 +8007,6 @@ Le montant de la subvention pour charges de service public s’élève à 13 463
 La dotation en fonds propres relative aux investissements est quant à elle reconduite à hauteur de 735 k€ hors mise en réserve.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8272,7 +8040,6 @@ Au titre de ses missions et dans le cadre de l’apprentissage de la scène, le 
 De nombreuses activités d’éducation artistique et culturelle sont parallèlement menées au titre de la démocratisation culturelle. Des formations à la médiation pour les étudiants ont également été mises en place.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 245 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -8309,7 +8076,6 @@ Le plan de relance permettra de financer des projets structurants pour la strat�
 - 1 M€ assurera en outre les travaux de rénovation de l'avenue du nouveau conservatoire confronté à un risque d'effondrement.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 <!-- tableau id=p246-t179 pages=246 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8351,7 +8117,6 @@ La dotation en fonds propres est également maintenue pour un montant de 1 202 k
 Au PLF 2022, les emplois sous plafond rémunérés par l’opérateur s’élèvent à 349 ETPT, en reconduction par rapport à la LFI 2021. Les emplois hors plafond s’élèvent à 9 ETPT, dont 1 contrat aidé et 8 apprentis. Les 93 ETPT rémunérés par l’État sont également en reconduction par rapport à la LFI 2021.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 247 -->
 
 ### ÉCOLE DU LOUVRE
 
@@ -8393,7 +8158,6 @@ En PLF 2022, la subvention pour charges de services public (1 590 k€ en AE=CP)
 En PLF 2022, le plafond des emplois rémunérés par l’opérateur (31 ETPT) et le plafond des emplois rémunérés par l’État (54 ETPT) sont en reconduction par rapport à 2021.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 ### ÉCOLES D'ARCHITECTURE - ÉCOLES NATIONALES SUPÉRIEURES D'ARCHITECTURE
 
@@ -8422,7 +8186,6 @@ Elles participent activement aux politiques de site par leur participation à de
 Les écoles d’architecture sont également des acteurs scientifiques et économiques des territoires dans la mise en œuvre de la stratégie nationale pour l’architecture (SNA) et de la stratégie nationale pour le patrimoine en favorisant les rapprochements entre formation-recherche-métiers, en adaptant leur formation pour relever les défis sociétaux et en apportant leur expertise aux collectivités territoriales.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 249 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -8453,7 +8216,6 @@ S’agissant de la politique immobilière, les principaux projets en cours hors 
 Dans le cadre du plan de relance culture (programme 363), les ENSA bénéficient de crédits pour assurer la rénovation et la modernisation immobilière du réseau à hauteur de 38,6 M€, dont 34,4 M€ en AE et 15,1 M€ en CP en 2021. En 2022, les crédits à verser s’élèveront à 4,2 M€ en AE et 18,5 M€ en CP. En outre 2,6 M€ ont été prévus et versés aux 20 écoles en 2021 au titre de la digitalisation (équipements informatiques, équipements de télétravail, etc.).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 Dans le cadre de l’appel à projets du plan France Relance pour la rénovation énergétique des bâtiments de l’État et de ses établissements publics lancé le 7 septembre 2020, 8 écoles bénéficieront d’un financement 20,3 M€ sur les crédits du programme 362 « Ecologie » : 2,1 M€ pour l’ENSAP de Bordeaux (opérations sur l’amphithéâtre et le bâtiment principal) ; 0,2 M€ pour l’ENSA de Bretagne ; 1,4 M€ pour l’ENSA Normandie (menuiseries, verrières), 4,9 M€ pour l’ENSA de Montpellier (rénovation thermique du bâtiment principal), 0,1 M€ pour l’ENSA de Paris Belleville, 2,9 M€ pour l’ENSA de Paris Est ; 0,7 M€ pour l’ENSA de Saint-Étienne et 8 M€ pour l’ENSA de Versailles (restauration du clos couvert).
 
@@ -8483,7 +8245,6 @@ La dotation en fonds propres (2 950 k€) est en reconduction par rapport aux m
 La subvention pour charges de service public intègre une subvention au titre de la recherche en reconduction qui était auparavant rattachée au programme 186 « Recherche culturelle et culture scientifique ». Elle est désormais versée par le programme 361 « Transmission des savoirs et démocratisation de la culture » depuis la LFI 2021.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 251 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8537,7 +8298,6 @@ Au PLF 2022, le montant des subventions pour charges de service public des Écol
 - De l’aide à la mise-en-œuvre d’un cadre de rémunération en faveur des contractuels (350 k€).
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 La dotation en fonds propres relative aux investissements est quant à elle maintenue à hauteur de 2 990 k€ hors mise en réserve.
 
@@ -8583,7 +8343,6 @@ Au PLF 2022, la subvention pour charges de service public s’établit à 11 50
 La dotation en fonds propres relative aux investissement est quant à elle maintenue à hauteur de 418 k€ hors mise en réserve.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 253 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8620,7 +8379,6 @@ Il est à noter par ailleurs que l’école gère une collection patrimoniale de
 Jean de Loisy a été nommé directeur de l’établissement pour un premier mandat de trois ans par arrêté ministériel du 20 décembre 2018. Il a pris ses fonctions le 2 janvier 2019 et inscrit son action dans les orientations fixées dans sa lettre de mission en date du 14 février 2019.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 Le conseil d’administration est placé sous la présidence d’Eléonore Ladreit de Lacharrière depuis le 6 avril 2018, son mandat de 3 ans a été renouvelé en 2021.
 
@@ -8662,7 +8420,6 @@ Au PLF 2022, la subvention pour charges de service public s’établit à 8 770 
 - De l’aide à la mise-en-œuvre d’un cadre de rémunération harmonisé en faveur des contractuels (200 k€).
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 255 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8710,7 +8467,6 @@ Le montant de la subvention pour charges de service public est reconduit au PLF 
 La dotation en fonds propres est également maintenue pour un montant de 271 k€ hors mise en réserve.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8749,7 +8505,6 @@ Le nombre des emplois sous plafond rémunéré par l’établissement s’élèv
 L’ENSMIS ne perçoit pas de subvention pour charges de service public.Ses subventions de fonctionnement et d’investissement sont versées par le Centre national du cinéma et de l’image animée (CNC).
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 257 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8790,7 +8545,6 @@ En PLF 2022, la subvention pour charges de services public versée par le progra
 La dotation en fonds propres (98 k€ en AE=CP) versées par le programme 361 « Transmission des savoirs et démocratisation de la culture » est en reconduction par rapport à 2021.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8828,7 +8582,6 @@ L’objectif de ce rapprochement a été de renforcer la qualité et la complém
 Bruno Maquart a été renouvelé à la présidence d’Universcience le 2 décembre 2020.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2022 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 361 259 -->
 
 Le projet d’établissement 2021-2025 a été approuvé par le conseil d’administration du 13 juillet 2021. Il s’articule autour de trois piliers destinés à guider l’action de l’établissement : l’innovation, la durabilité et l’esprit critique.
 
@@ -8863,7 +8616,6 @@ Dans le cadre du plan de relance, Universcience a bénéficié d’une subventio
 L’établissement a participé à l’appel à projets pour la rénovation énergétique des bâtiments de l’État et de ses établissements publics lancé le 7 septembre 2020 dans le cadre du plan France Relance, en présentant deux opérations de rénovation. Le projet dit « Lounge 2 » vise à rationaliser des espaces tertiaires en accueillant des personnels actuellement installés dans un bâtiment modulaire. Le second projet porte sur la rénovation de la serre destinée à la production et au stockage des plantes en lien avec les expositions et activités de médiation de l'établissement. Ces projets s’inscrivent notamment dans une démarche d’économie d’énergie et de maîtrise des charges. A ce titre, Universcience a bénéficié d’un financement de 1,84 M€ sur les crédits du programme 362 « Écologie ».
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2022 -->
 
 Dans le cadre du plan de relance transformation numérique de l’État et des territoires, Universcience bénéficie d’un financement à hauteur de 70 k€ pour un projet de mise en œuvre d’un entrepôt de données relatives aux visites, permettant de mieux connaître ses visiteurs et ainsi d’apporter une meilleure réponse à leurs attentes.
 
@@ -8912,7 +8664,6 @@ Le plafond des emplois rémunérés par l'opérateur s'établit à 1034 ETPT en
 ### MINISTRE CONCERNÉE : ROSELYNE BACHELOT, MINISTRE DE LA CULTURE
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien aux politiques du ministère de la culture Programme n° 224 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8943,7 +8694,6 @@ Ces dernières thématiques seront également portées par le ministère au nive
 Le ministère poursuivra par ailleurs son soutien à la francophonie et la langue française dans le monde. Il veillera à mettre en œuvre les actions qui relèvent de sa compétence dans le plan présidentiel pour la langue française. Il soutiendra l’Organisation internationale de la Francophonie (OIF), notamment pour la mise en œuvre de la déclaration des ministres de la Culture de Tunis de septembre 2021 et de celle du Sommet des chefs d’État et de gouvernement de la Francophonie de novembre 2021, pour lesquelles il a œuvré tout au long de la deuxième partie de l’année 2021, en étroite collaboration avec le ministère des affaires étrangères et qui devrait reconnaître le rôle de la chaîne du livre pour le développement durable des pays membres de l’OIF.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture PRÉSENTATION STRATÉGIQUE Programme n° 224 263 -->
 
 Le ministère continuera par ailleurs à accompagner les acteurs culturels français dans leur stratégie internationale et à soutenir à l’export des artistes et des industries culturels français tout en poursuivant ses efforts pour mieux valoriser l’expertise culturelle française sur le marché international.
 
@@ -8968,7 +8718,6 @@ Enfin, le ministère continuera à œuvrer et à encourager ses établissements 
 Le ministère poursuit également son engagement dans le domaine de la responsabilité sociétale, sociale et environnementale des organisations (RSO). Cette démarche prend la forme depuis 2020 d’un nouveau dispositif nommé « Ministère de la Culture responsable » et visant à rapprocher et intégrer la dimension environnementale, les enjeux sociaux d’égalité femme-homme, de diversité, du handicap et de l’inclusion ainsi que la déclinaison systématique des enjeux RSO dans les politiques culturelles et les métiers de la Culture.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien aux politiques du ministère de la culture Programme n° 224 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Ce nouveau dispositif, qui associe tous les acteurs, administration centrale, services déconcentrés, services à compétence nationale, établissements publics et opérateurs, a pour finalité de développer sur le sujet une culture du suivi et de la valorisation des actions entreprises, selon des modalités nouvelles et dynamiques, aussi bien pour accompagner une montée en compétence technique que pour valoriser ces sujets sur lesquels le ministère de la Culture est volontariste. L’objectif est ainsi de faire de la responsabilité sociale un levier de performance globale et durable du ministère de la Culture, des repères annuels et pluriannuels appuyés sur des indicateurs spécifiques à chacun des champs couverts permettant de suivre la mise en œuvre globale du dispositif.
 
@@ -8991,7 +8740,6 @@ Une nouvelle organisation ministérielle est mise en place depuis janvier 2021 e
 - Améliorer la gestion des arbitrages et des priorités, et fluidifier les chaînes de décision et de traitement ;
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture PRÉSENTATION STRATÉGIQUE Programme n° 224 265 -->
 
 - Mettre en place une stratégie pour développer la politique des données du ministère ;
 
@@ -9018,7 +8766,6 @@ En parallèle, le ministère de la Culture poursuit sa participation à l’exp�
 La poursuite du plan achats lancé au dernier trimestre 2020 par la DAE, et qui a beaucoup mobilisé l’équipe de la mission achats du ministère en 2021, sera également déterminante dans le choix des orientations stratégiques et des actions à mettre en œuvre en 2022 pour poursuivre la réforme de modernisation de la fonction achats au sein du ministère.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien aux politiques du ministère de la culture Programme n° 224 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 En matière de politique de ressources humaines, le projet de loi de finances pour 2022 permet un accroissement de la rémunération d’activité de 3,7 % pour s’établir à 497 M€. Cette augmentation vise à continuer la modernisation du ministère, et combler l’écart de rémunération entre les agents rémunérés par le ministère de la Culture et la moyenne interministérielle, objectivé par la mise en place de l’indemnité de fonctions, de sujétions et d'expertise (IFSE), via la poursuite et l’amplification du plan de rattrapage indemnitaire engagé en 2018.
 
@@ -9047,7 +8794,6 @@ A noter que le ministère poursuivra le mouvement de responsabilisation des éta
 ### INDICATEUR 1.6 Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien aux politiques du ministère de la culture Programme n° 224 267 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9096,7 +8842,6 @@ NB : Avant 2016, les données relatives aux effectifs gérés étaient précis�
 Les prévisions actualisées 2021, en PAP 2022 ainsi que la cible pour 2023 sont maintenues à 8,4. En effet, l’augmentation des dépenses informatiques dans le cadre la mise en place du plan de rattrapage informatique au sein des DRAC, des SCN et de l'administration centrale qui se poursuit depuis 2019 s’inscrit dans une trajectoire constante qui n’aura pas d’impact sur le ratio en 2021 et 2022.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien aux politiques du ministère de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR transversal *
 
@@ -9159,7 +8904,6 @@ Le périmètre retenu comprend l’administration centrale et les services à co
 Source des données  : Service du numérique du ministère de la culture.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien aux politiques du ministère de la culture Programme n° 224 269 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -9200,7 +8944,6 @@ Pendant toute la durée du projet Camus, le ratio "SUN par poste de travail" est
 La trajectoire des emplois de l’administration centrale pour les annuités 2021, 2022 et 2023 n'est pas encore stabilisée. Les effets sur le nombre de postes de travail du schéma d’emploi qui sera mis en œuvre sur la période 2019-2023 seront intégrés dans le cadre du prochain SPSI d'administration centrale 2024-2028.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien aux politiques du ministère de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR transversal *
 
@@ -9255,7 +8998,6 @@ La DAE a modifié la méthode de mesure des gains début 2016, en répartissant 
 Source des données  : DAE et mission achats du ministère.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien aux politiques du ministère de la culture Programme n° 224 271 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9282,7 +9024,6 @@ Source des données  : DAE et mission achats du ministère.
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien aux politiques du ministère de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9307,7 +9048,6 @@ Source des données  : DAE et mission achats du ministère.
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien aux politiques du ministère de la culture Programme n° 224 273 -->
 
 <!-- tableau id=p273-t226 pages=273 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9330,7 +9070,6 @@ Source des données  : DAE et mission achats du ministère.
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9384,7 +9123,6 @@ Source des données  : DAE et mission achats du ministère.
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 275 -->
 
 <!-- tableau id=p275-t448 pages=275 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -9413,7 +9151,6 @@ Source des données  : DAE et mission achats du ministère.
 Le solde des transferts concernant le programme 224 « Soutien aux politiques du ministère de la Culture » s’élève à - 2 547 999 € en AE et en CP et à -20 ETPT.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les transferts entrants (T2 et hors T2) dans le programme atteignent un total de 4 427 445 € en AE et en CP et 34 ETPT ministériels, ils concernent :
 
@@ -9456,7 +9193,6 @@ Les transferts sortants (T2 et hors T2) du programme atteignent un total de -6 9
 - 100 419 € en AE et en CP et -1 ETPT sont transférés vers le programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » pour le SCN Parcoursup.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 277 -->
 
 - 143 381 € en AE et en CP et -2 ETPT sont transférés vers le programme 175 « Patrimoines » de la mission « Culture », au titre de la CRDOA (concernant le CMN et le CNAC).
 
@@ -9504,7 +9240,6 @@ Le plafond d’emploi du ministère s’établit pour 2022, 9528 ETPT, en recul 
 - le solde des transferts entrants et sortants à hauteur de -20 ETPT.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les transferts ayant une incidence sur le plafond d’emploi sont les suivants :
 
@@ -9564,7 +9299,6 @@ Les transferts entrants représentent 34 ETPT et se décomposent comme suit :
 Le schéma d’emplois du ministère pour 2022 est de -15 ETP. Il sera porté par le secrétariat général du ministère sur la filière administrative.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 279 -->
 
 ### Hypothèses de sorties
 
@@ -9610,7 +9344,6 @@ Du point de vue des sorties, celles-ci sont prévues en moyenne fin du mois de m
 La répartition de l’impact du schéma d’emplois pourra intervenir en cours de gestion 2022, afin de tenir compte des besoins et du niveau d’emploi dans les structures, après discussions entre les services et arbitrages au niveau ministériel.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p280-t120 pages=280 -->
 | Services | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont correcitons techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois | Dont impact du schéma d'emplois 2022 sur 2022 |
@@ -9664,7 +9397,6 @@ Les indicateurs de gestion des ressources humaines étant une composante du lot 
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 281 -->
 
 Le taux de cotisation employeur au titre des pensions de retraite des personnels civils est fixé pour 2022 à 74,60  %, dont 0,32 % au titre du financement des allocations temporaires d'invalidité. Le montant prévisionnel de l’allocation d’aide au retour à l’emploi (ARE) est de 1,4 M€ pour 300 bénéficiaires.
 
@@ -9714,7 +9446,6 @@ La ligne « Socle Exécution 2021 retraitée » qui correspond au socle des d�
 - des mesures de transfert pour un montant total de 3 404 047 €.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’impact du schéma d’emplois est estimé à -1 149 349 €. Ce montant comprend l’extension en année pleine du schéma d’emplois 2021 (- 792 074 €) ainsi que l'impact prévu au titre du schéma d’emplois 2022 (- 357 274 €).
 
@@ -9752,7 +9483,6 @@ Les mesures statutaires représentent 2 M€ et se décomposent de la manière 
 L’intégralité des crédits catégoriels indemnitaires est consacrée à la poursuite du plan de rattrapage indemnitaire amorcé en 2018, qui doit permettre la résorption durable des écarts de rémunérations interministérielles. L’annuité 2022 sera principalement consacrée à l’harmonisation des régimes indemnitaires avec les autres ministères, dans la continuité des efforts entrepris depuis 2018.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 283 -->
 
 <!-- tableau id=p283-t136 pages=283 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -9779,7 +9509,6 @@ La ligne « Autres » correspond aux subventions versées aux associations du 
 Les « effectifs concernés » mentionnent le nombre théorique de bénéficiaires éligibles.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -9809,7 +9538,6 @@ Les achats de prestations hors T2 destinés à compléter l’infrastructure ont
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 285 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -9835,7 +9563,6 @@ Les achats de prestations hors T2 destinés à compléter l’infrastructure ont
 Des gains sont attendus sur ce projet depuis 2021. L’évaluation des gains du projet n’a pas sensiblement évolué suite à la notification du marché. Le calcul de gain se fonde sur une durée de 15 ans, retenue dans le cadre de la demande d’avis à la DINSIC.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -9860,7 +9587,6 @@ Des gains sont attendus sur ce projet depuis 2021. L’évaluation des gains du 
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 287 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9884,7 +9610,6 @@ L’action européenne et internationale du ministère de la Culture comprend qu
 - Accueillir les professionnels de la culture et les artistes étrangers en France. Avec l’objectif de constituer des réseaux durables et de nouvelles coopérations structurantes, gage du rayonnement culturel de la France, le ministère soutient des programmes d’accueil de professionnels de la culture et d’artistes étrangers. S’agissant de l’accueil des professionnels étrangers, le programme « Courants du monde » prévoit trois types de dispositifs d’accueil : les « Itinéraires culture », séminaires d’une dizaine de jours accueillant une quinzaine de professionnels étrangers sur une thématique culturelle qui les conduit à rencontrer des acteurs de l’administration centrale et des services déconcentrés du ministère de la Culture ainsi que des opérateurs culturels nationaux et locaux ; les « Résidences Culture » qui permettent à des professionnels étrangers d’être immergés au sein d’un opérateur culturel, et les « Séjours culture » qui proposent un accueil autour d’un projet professionnel nécessitant notamment des mises en réseau. Par ailleurs, des programmes de résidence pour les artistes sont proposés comme le programme « Odyssée » en liaison avec les centres culturels de rencontres. D’autres lieux de résidence existent comme la Cité internationale des arts de Paris.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Valoriser l’expertise et le savoir-faire français, à la fois par la participation à des réseaux de professionnels susceptibles d’accroître l’influence et le rayonnement de la culture française dans le monde grâce à des organisations internationales telles que le Conseil international des monuments et des sites (ICOMOS), et par une offre d’accompagnement, de conseil et de formation des partenaires étrangers au service de projets de développement culturel. La Mission expertise culturelle internationale mise en place en 2018 au sein du ministère a en effet permis de mieux répondre à la demande grandissante de porteurs de projets étrangers, désireux de bénéficier de l’expertise culturelle française. Peuvent être mentionnés les récents projets de mise en valeur du Palais impérial du Jubilé à Addis-Abeba, en Éthiopie, et le programme d’appui au développement du tourisme culturel durable en Tunisie. Les séminaires Malraux proposés par le ministère de la Culture aux pays demandeurs d’expertise dans les différents champs de la culture s’inscrivent dans cette démarche de faire rayonner nos savoir-faire et notre expertise. Ils se matérialisent par l’envoi d’experts sur les thématiques culturelles les plus diverses.
 
@@ -9923,7 +9648,6 @@ Pour avoir une vision la plus exhaustive possible de l’ensemble des moyens bud
 - Les recettes de la contribution à l’audiovisuel public (CAP) affectées pour l’audiovisuel extérieur de la France (TV5 Monde et France Médias Monde) qui s’élèvent à 337,3 M€ en PLF 2022.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 289 -->
 
 Dans le cadre de la nouvelle organisation de l’administration centrale entrée en vigueur le 1 er janvier 2021, et afin que le ministère développe davantage encore la cohérence et la visibilité de son action européenne et internationale, le pilotage de l’action 6 du programme 224 est désormais regroupé au sein du secrétariat général, sous la responsabilité de la sous-direction des affaires européennes et internationales (SDAEI), au sein du service des affaires juridiques et internationales (SAJI). Chargée de « définir et mettre en œuvre la politique européenne et internationale du ministère » et de « veiller dans ce cadre à la cohérence de l'action des opérateurs relevant du ministère », la SDAEI a vocation à constituer un point d’entrée pour les services du ministère comme pour les partenaires extérieurs.
 
@@ -9948,7 +9672,6 @@ Le ministère s’appuie également sur ces structures telles qu’On the Move (
 Au niveau européen, le ministère soutient fortement la prise en compte des étudiants et professionnels de la Culture dans programme Erasmus+, qui favorise la mobilité des étudiants et des professionnels au sein de l’Union, notamment en participant à la gouvernance du GIP Erasmus +, auquel il contribue pour un montant de 50  000 €. Grâce à ce soutien, les étudiants des écoles d’art, entre autres, peuvent bénéficier du programme Erasmus+. Le ministère a également fortement contribué à la négociation des futurs programmes de l’UE qu’ils soient dédiés spécifiquement à la culture (Europe créative 2021-2027) ou dans lesquels elle peut avoir une place (Horizon Europe ou fonds structurels). Cette mobilisation, aux côtés de certains pays européens avec lesquels il entretient des relations fortes, a permis une augmentation très significative du programme Europe Creative pour la période 2021-2027, qu’il s’agira en 2022 de mobiliser efficacement au service des acteurs culturels français.  Pour ce faire, le ministère s’appuie sur le Relais Culture Europe, qu’il soutient à hauteur de 0,43 M€ pour accompagner les porteurs de projets culturels qui recherchent des financements communautaires. Les résultats de cette politique sont très satisfaisants puisque la France est depuis plusieurs années la première bénéficiaire du programme Europe Creative.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Soutenir l’export des industries culturelles françaises
 
@@ -9969,7 +9692,6 @@ La MECI joue un rôle de point d’entrée aisément identifiable auprès des pa
 La MECI mène aujourd’hui 7 projets dans 6 pays, pour un montant total de 73,8 M€, financés principalement par l’AFD (prêts, subventions) et l’Union européenne (appels d’offre patrimoine, création artistique, audiovisuel). Ces projets, ambitieux tant d’un point de vue scientifique que financier, concourent également à l’action culturelle extérieure de la France en appuyant le développement de projets culturels structurants dans les pays prioritaires pour la diplomatie française, notamment en Afrique. Parmi ces projets, on peut citer la réhabilitation des Palais royaux d’Abomey au Bénin, la restauration et la mise en valeur du site des églises de Lalibela en Ethiopie, la modernisation du musée et du site de Carthage ou la réhabilitation du palais du gouverneur à Gorée, au Sénégal.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 291 -->
 
 ### 2 . Contribuer à l’action culturelle extérieure de la France
 
@@ -9998,7 +9720,6 @@ Par ailleurs, le ministère de la Culture accorde une attention particulière à
 Enfin, il soutient des structures tels que l’Office international de la diffusion artistique (0,23 M€), qui apporte son soutien à la diffusion de compagnies étrangères en France, ainsi que l’Institut français pour l’organisation des Saisons croisées (saison croisée France-Portugal, de février à octobre 2022).
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Contribuer à la protection du patrimoine mondial
 
@@ -10034,7 +9755,6 @@ Les crédits hors titre 2 de l’action 7 sont des dépenses contraintes et obli
 Hors titre 2, les crédits de l’action 7 sont en progression de 4,5 M€ en AE et CP par rapport à 2021. Ces moyens nouveaux sont mobilisés afin de poursuivre le renforcement des outils informatiques et numériques du ministère.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 293 -->
 
 <!-- tableau id=p293-t150 pages=293 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10073,7 +9793,6 @@ La répartition est la suivante :
 Le tableau ci-dessous donne la répartition entre crédits centraux et crédits déconcentrés.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Crédits centraux : 63,14 M€ en AE et 61,21 M€ en CP
 
@@ -10098,7 +9817,6 @@ L’augmentation des dépenses effectuées au titre de la prise en compte de la 
 - les surcoûts des marchés d’entretiens et de travaux courants qui ont eux aussi pris en compte des protocoles renforcés ;
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 295 -->
 
 - les surcoûts propres à l’achat de fournitures (masques, plexiglass, gel hydroalcoolique…).
 
@@ -10129,7 +9847,6 @@ Cette dotation permet d’exploiter et maintenir en condition opérationnelle le
 Cette dotation inclue par ailleurs les moyens dédiés à la mise en œuvre de la feuille de route ministérielle pour favoriser la circulation, la valorisation et la réutilisation des données et des contenus culturels. Ces crédits incluent notamment le programme national de numérisation et de valorisation des contenus (PNV) en cours de généralisation et qui s’opère sous la forme de crédits décentralisés dans les directions régionales des affaires culturelles (DRAC) à hauteur de 200 000 € en AE et CP par DRAC et par an, soit un total de 2,6 M€ en AE/CP.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En 2022, les crédits de fonctionnement sur le numérique augmentent de 4,5 M€ en AE et CP de manière à poursuivre l’accélération de la transformation numérique du ministère de la Culture. Ceci permettra de faire face à l’augmentation des dépenses de matériels et outils nécessaires au travail à distance (postes nomades, clés RSA, solution de visioconférence, outils collaboratifs), et plus généralement de maîtrise et de sécurité du système d’information ministériel. Enfin, cette augmentation des crédits de fonctionnement permet de maintenir la forte dynamique d’investissement initiée en 2021, ainsi que préalablement en 2020 par des ouvertures de crédits exceptionnelles liés à la crise sanitaire. En effet, les investissements 2020 et 2021 se traduisent par des surcoûts de fonctionnement sur le long terme qui ne pourront être compensés qu’une fois les anciens systèmes décommissions et le mur d’investissement passé.
 
@@ -10154,7 +9871,6 @@ Ces crédits correspondent aux dépenses de fonctionnement courant des services 
 Les crédits informatiques destinés aux DRAC et DAC seront déconcentrés en gestion 2022 afin de poursuivre la mise en œuvre du Plan EclairSI, plan d’urgence informatique des DRAC et DAC conformément au Plan de transformation numérique ministériel (poursuite de la modernisation du socle technique et de leur SI).
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 297 -->
 
 ### 2. Subventions pour charges de service public : 12,24 M€ en AE=CP
 
@@ -10193,14 +9909,12 @@ Travaux de rénovation : 1 M€ en AE=CP
 Ces crédits correspondent au plan de rénovation du parc des logements de fonction du ministère et de ses opérateurs, soit 468 logements de fonction répartis sur de très nombreux sites tels que les châteaux de Versailles, de Fontainebleau, de Compiègne, la manufacture des Gobelins à Paris, des monuments historiques, des musées, certaines écoles d’enseignement supérieur... Compte tenu de l’état sanitaire, parfois très dégradé, des logements dans certains établissements ou services à compétence nationale, le ministère a engagé, en 2017, un plan pluriannuel de rénovation, d’accessibilité, de dépollution et de mise aux normes de ces logements. Ce plan doté d’un montant annuel d’1 M€ permet de co-financer ces travaux avec les établissements et services concernés. Plus de 300 logements ont ainsi été rénovés à ce jour. Le plan sera poursuivi en 2022.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Crédits déconcentrés : 0,34 M€ AE et en CP
 
 Ces dépenses d’investissement correspondent aux travaux de rénovation et de relocalisation des DRAC et de certains services territoriaux de l’architecture et du patrimoine qui ne sont pas pris en charge par le programme 723 « Contribution aux dépenses immobilières ».
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 299 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -10233,7 +9947,6 @@ Par ailleurs, au titre de la réforme de la protection sociale complémentaire a
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p300-t140 pages=300 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -10252,7 +9965,6 @@ Par ailleurs, au titre de la réforme de la protection sociale complémentaire a
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture OPÉRATEURS Programme n° 224 301 -->
 
 ## OPÉRATEURS
 
@@ -10293,7 +10005,6 @@ Dans le cadre du COP, l’opérateur maintient sa stratégie d’achat qui repos
 - la mise en concurrence des soumissionnaires aux commandes publiques passées dans le cadre de son activité de maîtrise d’ouvrage publique ;
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien aux politiques du ministère de la culture Programme n° 224 OPÉRATEURS PLF 2022 -->
 
 - la mise en œuvre d’une politique d’achat responsable, intégrant une action dynamique au titre des clauses d’insertion sociales, intégrées dans la commande publique ;
 
@@ -10324,7 +10035,6 @@ L’OPPIC est fortement engagé dans la mise en œuvre du plan de relance gouver
 Le plan de relance permet également de conforter des opérations déjà identifiées telles que le confortement du grand canal de Fontainebleau, le réaménagement partiel de l’école nationale supérieure de la création industrielle, les travaux de réaménagement de l’aile de Flore de l’école du Louvre, la rénovation de la toiture de l’école nationale d’art de Limoges ou encore les travaux à entreprendre sur le site Malaquais.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2022 Soutien aux politiques du ministère de la culture OPÉRATEURS Programme n° 224 303 -->
 
 <!-- tableau id=p303-t150 pages=303 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT

@@ -100,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -125,7 +124,6 @@ Ses productions emblématiques et quotidiennes concernent la publication sous un
 Dans un souci constant d’améliorer la qualité de service, les évolutions se poursuivent dans le domaine du renseignement administratif qui sera marqué en 2025 par les 25 années d’existence du site « service-public.fr » (SP). Créé par un arrêté du 6 novembre 2000, SP s’est imposé comme un site important de l’administration publique avec plus de 600 millions de visites en 2023 (cible de 660 millions en 2025). Les évolutions programmées en 2025 contribueront à améliorer encore la qualité et la robustesse du site ainsi que sa notoriété. Elles ont notamment pour objectifs le passage du site en « .gouv » pour accroître encore la confiance des usagers, l’amélioration de l’information sur des moments de vie essentiels pour les usagers et l’amélioration de l’accès aux démarches et aux dispositifs d’aide financière. Depuis 2022, le site « entreprendre.service-public.fr » est le site de référence d’information aux entrepreneurs et aux créateurs d’entreprise. Il fait l’objet lui aussi d’évolutions continues pour améliorer le service rendu en fonction des retours d’expérience des usagers, notamment en personnalisant toujours davantage l’information en fonction de la situation de l’entreprise. S’agissant de la mission d’accès au débat public, le site « vie-publique.fr » (VP) évolue pour développer des contenus utiles aux enseignants, étudiants et acteurs publics. De plus, l’intégration des publications de La Documentation française, créée en 1945 et qui fêtera donc ses 80 ans, sera notamment facilitée, par une plus forte présence dans les pages éditoriales du site.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Dans le même temps, la DILA veille à assurer l’accompagnement au changement des équipes concernées et à assurer dans les meilleures conditions la mutation de ses activités historiques d’édition et d’impression. L’imprimerie poursuit son évolution à la suite notamment de la vente de la rotative en 2023. Les travaux sont désormais orientés sur les presses numériques et feuilles. L’imprimerie de la DILA est le point d’entrée du réseau interministériel d’impression de l’État (R2IE) qui regroupe les principaux centres d’impression et de reproduction de l’État.
 
@@ -138,7 +136,6 @@ Cette trajectoire s’inscrit, en outre, dans un contexte sensible lié à la d�
 Les objectifs et indicateurs de performance de la mission n’ont pas évolué par rapport à la LFI 2024.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRESENTATIFS DE LA MISSION
 
@@ -171,7 +168,6 @@ Source des données : le nombre annuel des visites provient d’une application 
 Mode de calcul : le nombre de visites est mesuré mensuellement et extrait d’une application de marquage. Le taux de satisfaction est mesuré à partir d’un questionnaire détaillé à la fois quantitatif et qualitatif lors de l’enquête auprès des usagers.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Commentaires : C’est à la fois un indicateur de performance par la progression du nombre de visites et un indicateur de qualité par le taux de satisfaction. La dernière enquête de satisfaction a été réalisée entre novembre et décembre 2023 au moyen d’un questionnaire auto-administré en ligne sur le site. La taille de l’échantillon des internautes qui ont répondu, garantit une bonne représentation de la variété des profils de visiteurs.
 
@@ -216,7 +212,6 @@ L’audience du site Entreprendre.service-public.fr continue d’augmenter. Les 
 En complément du baromètre de satisfaction annuel, un système de notation sur chaque fiche permet d’évaluer en continu la satisfaction des usagers sur la clarté de l’information administrative pour cibler au mieux les améliorations éditoriales.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 1.2 : Diffusion de la norme juridique
 
@@ -248,7 +243,6 @@ S’agissant du sommaire électronique du Journal officiel, après les opératio
 En 2027, le volume d’abonnés au sommaire électronique ou à des services permis par le compte utilisateurs devrait augmenter de ce fait.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### Indicateur 1.3 : Transparence du débat public
 
@@ -288,7 +282,6 @@ Le site poursuit l’adaptation de ses contenus aux cibles enseignants/étudiant
 La fréquentation du catalogue de la marque « La Documentation française » sera favorisée par une intégration plus fine des publications de La Documentation française dans le site, notamment grâce au changement du nom de l’onglet « Publications » en « La Documentation française » et à une présence accrue des publications dans les pages « éditoriales » de vie-publique, ainsi que par la mise en valeur des ouvrages par thématique.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation budgétaire
 
@@ -325,7 +318,6 @@ La fréquentation du catalogue de la marque « La Documentation française » se
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 <!-- tableau id=p015-t184 pages=15 -->
 - **Titre** : Évaluation des recettes d'activité
@@ -369,7 +361,6 @@ Les recettes budgétaires du budget annexe « des publications officielles et in
 - et d’autre part, des recettes hors annonces relevant des missions d’édition publique dans les domaines politique, administratif, économique, social, juridique, international et d’information administrative. Au 31 juillet 2024, le montant total des encaissements du BAPOIA s’établit à 109,8 M€, soit 66 % de la prévision inscrite en loi de finances initiale (LFI) 2024 de 167,3 M€. Ce montant présente une hausse de 8 % (soit +7,8 M€) par rapport à l’exécution des recettes constatée au 31 juillet 2023 (102 M€). Cette hausse provient pour l’essentiel de la bonne tenue des encaissements du BODACC marquée par l’effet de rattrapage lié au manque à gagner 2023 issu des difficultés rencontrées lors de la mise en place du Guichet unique des formalités d’entreprises (GUFE), interlocuteur unique et obligatoire de toutes les entreprises qui souhaitent accomplir des formalités juridiques légales. La prévision initiale (163,9 M€), restant très prudente, devrait être réalisée, voire dépassée. Pour cette raison, une prévision de recettes supérieure (+5,32 %) est inscrite au PLF.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les recettes d’annonces légales :
 
@@ -400,7 +391,6 @@ En exécution, les recettes hors annonces, dont le montant s’élève au 31 jui
 Estimées en LFI 2024 à hauteur de 1 M€, les recettes encaissées au titre des activités éditoriales de la DILA se chiffrent à 0,4 M€ pour un taux d’exécution de 44 %. Elles reculent fortement (-44 %) par rapport aux encaissements de constatés au 31 juillet 2023 (0,8 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 Les prestations d’impression ont produit des recettes à hauteur de 0,9 M€ pour une prévision de 1,9 M€, soit un taux d’exécution de 47 %. Il convient de relever que 25 % des encaissements portent sur les prestations réalisées au profit de la délégation à l’information et à la communication de la Défense (DICoD) du ministère des Armées (soit 0,23 M€ à fin juillet 2024).
 
@@ -413,7 +403,6 @@ En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour 202
 - et des effets régulièrement constatés du cycle électoral, se traduisant par un accroissement des investissements des communes en fin de mandat et une hausse des encaissements au BOAMP (71,1 M€) d’autre part.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -441,7 +430,6 @@ En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour 202
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -499,7 +487,6 @@ En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour 202
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -532,7 +519,6 @@ La DILA mobilise également des moyens importants pour mener à bien sa mission 
 La DILA continue également d’améliorer la qualité du service de renseignement administratif. Le site « service-public.fr  » (SP), qui fêtera ses 25 années d’existence, demeure un site majeur apprécié des usagers comme l’atteste sa fréquentation en hausse continue (605 millions de visites en 2023). La DILA continue de moderniser le site en personnalisant l’information apportée et en proposant, en partenariat avec les administrations, de nouvelles démarches en ligne. Le site « entreprendre.service-public.fr », site de référence d’information et d’orientation des entreprises mis en service en février 2022, évolue aussi en fonction des retours des usagers pour enrichir les contenus (cotisations sociales, environnement, professions réglementées…) et faciliter le parcours usagers. L’accompagnement des entreprises a été renforcée avec le service « Conseillers-entreprises.service-public.fr, qui permet à partir du site à demander à être contacté par un conseiller sur une question particulière. Un partenariat avec Bercy Infos permet de diffuser chaque semaine aux entreprises une lettre d’informations conjointe. En 2025, la personnalisation de l’information selon la situation particulière de l’entreprise sera renforcée, de même que le portail d’accès aux démarches en ligne. La Documentation française ayant été créée en 1945, la DILA fêtera en 2025 les 80 ans de la marque. Conformément au plan stratégique, elle poursuit l’adaptation de l’offre éditoriale de « vie-publique.fr » (VP) et de La Documentation française aux publics cibles (jeunes et enseignants, acteurs publics) et a pour ambition l’élargissement de son lectorat. Les évolutions continues du site VP sont programmées afin d’améliorer les fonctionnalités du site au service des usagers.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 Après la vente de la rotative en 2023, l’imprimerie poursuit son évolution en réduisant ses effectifs tout en maintenant une offre de service de qualité au profit de partenaires institutionnels.
 
@@ -551,7 +537,6 @@ Les objectifs et indicateurs de performance du programme 623 n’ont pas évolu�
 ##### INDICATEUR 1.3 : Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -585,7 +570,6 @@ L’objectif de la DILA en la matière est de réduire la gâche papier en optim
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Précisions méthodologiques
 
@@ -638,7 +622,6 @@ Source des données : le nombre de rectificatifs publiés au Journal officiel im
 Mode de calcul : le nombre de rectificatifs publiés au Journal officiel imputables à la DILA fait l’objet d’un décompte manuel journalier au sein de la DILA.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Commentaires : les rectificatifs imputables à la DILA sont à mettre en relation avec le nombre total de textes publiés et au regard de l’urgence avec laquelle il faut les publier (du jour au lendemain, ce qui correspond au délai de rigueur). À noter qu’un rectificatif peut être « mixte », c’est-à-dire correspondre à plusieurs erreurs imputables à la DILA et aux ministères ; dans ce cas, ces erreurs sont également prises en compte.
 
@@ -675,14 +658,12 @@ Commentaires : la consommation papier comprend les feuilles et les bobines utili
 La gâche papier est générée principalement lors de la mise en production et la production des machines à imprimer. Elle est principalement générée lors du « calage » et du démarrage de ces machines. En effet, afin de livrer des exemplaires au niveau de qualité attendu par les clients de l’imprimerie, les exemplaires d’un niveau de qualité insuffisant sont éliminés. Afin d’optimiser ce processus de production, des actions de maintenance préventive et curative sont mises en place afin de fiabiliser et de conserver les machines de production dans un état optimal. Le processus de production est analysé en permanence avec les imprimeurs, notamment celui de la gâche papier afin de décider d’actions à mettre en place pour la réduire.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 A noter qu’à partir de 2023, une importante part de la réduction de la gâche papier est liée à l’arrêt de la rotative fin décembre 2022 qui engendrait structurellement un niveau important de pertes de papier. Les cibles 2024 à 2027 sont en lien avec le niveau d’activité envisagé et sont calibrées aux standards d’autres imprimeries et en phase avec les imprimeries du secteur privé.
 
 Afin de maintenir un taux bas de gâche issue des presses numériques, des contrôles sur les entrées et sorties de papier vont être mis en place. Une pesée du papier avant et après production sera effectuée afin d’affiner encore la mesure de la gâche. Ces performances seront également réalisées grâce au pilotage très fin des indicateurs et aux analyses des écarts constatés qui permettent de mettre en place des actions correctives au fur et à mesure des problèmes rencontrés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -715,7 +696,6 @@ Afin de maintenir un taux bas de gâche issue des presses numériques, des contr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t236 pages=29 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -756,7 +736,6 @@ Afin de maintenir un taux bas de gâche issue des presses numériques, des contr
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 ## Justification au premier euro
 
@@ -773,7 +752,6 @@ Afin de maintenir un taux bas de gâche issue des presses numériques, des contr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -828,7 +806,6 @@ Afin de maintenir un taux bas de gâche issue des presses numériques, des contr
 Lancé en janvier 2021 par le secrétariat général du Gouvernement (SGG) et la direction de l’information légale et administrative (DILA), le programme « nouveaux outils de production normative » (NOPN) vise à la transformation numérique de la chaîne de production des normes françaises, en combinant la modernisation des outils, l’évolution des métiers et la simplification des pratiques de rédaction en lien avec l’ensemble des acteurs concernés (ministères, Conseil d’État, Assemblée nationale, Sénat…).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Les gains recherchés sont de :
 
@@ -853,7 +830,6 @@ Outre l’amélioration continue des applications existantes, le premier palier 
 - l’interfaçage des applications EDILE et SOLON fin 2025 permettant d’une part aux utilisateurs (producteurs de normes) de bénéficier de nouveaux services améliorant les possibilités de collaboration interdirectionnelle ou interministérielle et, d’autre part, de fiabiliser la production des normes par le recours aux formats structurés en lieu et place du format bureautique ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 - la construction d’un nouveau référentiel permettant d’accroître significativement la qualité et la quantité de données stockées et diffusées ainsi que les échanges entre acteurs ;
 
@@ -888,7 +864,6 @@ Dans le tableau de coût détaillé supra, il n’a été ainsi rendu compte exh
 L’étude de rentabilité de la MAREVA fait état de gains sur les coûts de fonctionnement de la chaîne applicative (près de 1,26 M€ par an, soit 6,3 M€ sur 5 ans). Toutefois, la même étude précise qu’en l’absence d’investissement dans le cadre du programme NOPN, il aurait été nécessaire de faire des évolutions indispensables au maintien en état des outils existants et de leurs infrastructures (avec, comme actuellement, des pics significatifs réguliers notamment pour garantir le maintien en condition de sécurité des applications).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Ainsi les investissements directs dans le cadre du programme remplaceront des coûts récurrents permettant le fonctionnement de la chaîne, ces deux postes de dépenses étant de nature à se compenser largement. En conséquence, au-delà de cet aspect compensatoire, il n’a pas été prévu de gain lié aux seules évolutions SI (application et infrastructure).
 
@@ -901,7 +876,6 @@ La réduction partielle de la charge de travail des agents de l’administration
 Seules ont été retenues les réductions de charge de travail pour les agents de l’administration (excluant les économies et gains pour l’État non chiffrables et ceux pour les acteurs économiques). Ces gains ont été estimés une fois l’ensemble des outils déployés et utilisés, soit au plus tôt à horizon 2026. Ils sont intégrés de manière progressive afin de tenir compte de différents délais (mise en production, adhésion par les utilisateurs, réorganisation…). L’effet cumulé des espérances de gains directs et indirects, excluant les gains non chiffrables (gains dépendant de l’adhésion d’autres institutions, effets de l’amélioration de l’accessibilité du droit sur l’activité économique et donc les recettes fiscales) est évalué, selon l’annexe fournie lors de la MAREVA, à 17 ETP (répartis entre le SGG, la DILA, les ministères et toute autre administration) à l’issue de la mise en production du nouveau SI, soit en 2027, et atteindra 48 ETP à horizon 2029. Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de la charge de travail au sein de l’administration, le gain réel en termes d’ETP sera difficile à contrôler.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -937,7 +911,6 @@ Les dépenses qui seront engagées et payées dans l’année concernent princip
 En fonctionnement, la majorité des engagements pluriannuels concernent le domaine informatique. Concernant les investissements, l’échéancier tient compte de l’évolution du projet relatif aux « Nouveaux outils de production normative » (NOPN). L’échéancier de CP de ce projet s’étale jusque 2027 avec une prévision de paiements à hauteur de 3,2 M€ en 2025.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ### Justification par action
 
@@ -978,7 +951,6 @@ Les crédits relevant du titre 3 sont retracés selon les activités budgétaire
 Constituant près de 95 % des recettes du BAPOIA, les annonces légales publiées au Bulletin officiel des annonces civiles et commerciales (BODACC) ainsi qu’au Bulletin officiel des annonces des marchés publics (BOAMP) font l’objet d’opérations externalisées de collecte, de recouvrement et de facturation. Assises sur des conventions signées entre la DILA et le Conseil national des greffes des tribunaux de commerce (CNGTC) pour les annonces légales publiées au BODACC et les concentrateurs d’annonces pour les avis d’insertion au BOAMP, les crédits budgétaires, prévus à hauteur de 3 181 000 € en AE et CP, portent sur les reversements liés au nombre d’annonces publiées (BODACC) et au chiffre d’affaires (BOAMP).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 La dépense diminue de 0,4 M€ par rapport à la LFI 2024 (3,6 M€) en raison notamment de la rémunération par annonce publiée au BODACC revue à la baisse par la convention du 8 août 2023 conclue avec le CNGTC et de la fin de la procédure de secours prévue en cas de blocage empêchant la réalisation d’une formalité ou d’un dépôt d’acte sur le site du guichet unique des formalités d’entreprises au 31 décembre 2024.
 
@@ -1013,7 +985,6 @@ Les crédits en AE et CP destinés à la supervision des sites sont évalués à
 Les crédits afférents aux projets d’investissement de la sous-action n° 1 « diffusion légale » s’élèvent à 2 850 000 € en AE et 5 947 000 € en CP. Ces investissements visent notamment à moderniser les processus de production et de diffusion normatif et à renforcer et sécuriser l’infrastructure informatique de la DILA et couvrent les projets suivants :
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 - la poursuite des développements des « nouveaux outils de production normative » (NOPN) lancés en 2021, pour 3 150 000 € en CP. Ce projet structurant a pour ambition de redéfinir l’ensemble du processus métier de la chaîne régalienne de l’acquisition des données (SOLON qui va devenir le cœur de chaîne applicative) jusqu’à leur diffusion sur le site « Légifrance » avec modèle de données totalement intégré ;
 
@@ -1049,7 +1020,6 @@ Les crédits de titre 3 sont retracés selon la nomenclature des activités budg
 1°) Hébergement nu Les crédits en AE et CP mobilisés à hauteur de 800 000 € pour l’hébergement nu visent à financer les dépenses d’hébergement d’infrastructures appartenant à la DILA sur les deux datacenters de la Direction Générale de la Gendarmerie Nationale (DGGN) et les sites de Nogent-sur-Marne et Rosny-sous-Bois pour les services n’étant pas accessibles via Internet, notamment le SI de la chaîne régalienne (SOLON, STILA, REPONSES, LEGHO, Circulaires, BDJ, SIGNALE) ainsi qu’une partie des SI de gestion.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 2°) Hébergement exploitation Une enveloppe s’élevant à 6 732 089 € en AE et 6 852 089 € en CP est prévue pour couvrir les dépenses 2025 d’hébergement exploitation.
 
@@ -1076,7 +1046,6 @@ Les crédits afférents au domaine de l’intégration applicative (Cloud) sont 
 Les crédits prévus au titre des dépenses dédiées aux études et audits s’élèvent en 2025 à 593 000 € en AE et CP. Ils sont notamment consacrés au financement des audits de la SDSI, du référentiel général d’amélioration de l’accessibilité (RGAA), des enquêtes, des prestations de veille, du support modeling…
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 11°) Application d’infrastructures Inscrits au PLF 2025 à hauteur de 90 000 € en AE et CP, les dépenses d’application d’infrastructure concernent le renouvellement des licences.
 
@@ -1108,7 +1077,6 @@ Ils se répartissent entre les deux activités budgétaires suivantes :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (34,2 %)
 
@@ -1147,7 +1115,6 @@ Cette activité budgétaire finance la maintenance et le support des application
 2°) Domaine échange Les crédits relatifs au système de transmission des démarches depuis le site « service-public.fr » vers les administrations et collectivités territoriales qui doivent les traiter sont estimés à 215 000 € en AE et CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ###### 3°) Hébergement du système d’information de l’administration numérique
 
@@ -1188,7 +1155,6 @@ L’ensemble de ces crédits permettra de développer de nouveaux services et fo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits budgétaires de la sous-action n° 2 « édition publique, publications et imprimerie » du programme 623 s’élèvent à 5 084 757 € en AE et 4 744 757 € en CP et financent l’accès des citoyens à la vie et au débat publics au travers des travaux d’édition en compte propre et en compte de tiers, pour des contenus au format numérique ou papier, les contenus numériques du site « vie-publique.fr » ou encore les travaux d’imprimerie.
 
@@ -1233,7 +1199,6 @@ Justification des crédits d’investissement Le montant global des crédits de 
 - et les investissements de l’imprimerie pour 500 000 € en AE et 200 000 € en CP dans le but de maintenir et sécuriser les outils de production.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t155 pages=45 -->
 - **Titre** : Le tableau ci-après détaille les investissements inscrits sur la sous-action n° 2 pour 2025 :
@@ -1252,7 +1217,6 @@ Justification des crédits d’investissement Le montant global des crédits de 
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1277,7 +1241,6 @@ Les crédits hors titre 2 diminuent sur la trajectoire en raison d’une réduct
 La trajectoire couvre l’ensemble des besoins en crédits de fonctionnement courant et notamment ceux dédiés au pilotage et à la gestion des ressources humaines. Dans ce cadre, la DILA s’est engagée, conformément à la circulaire du 10 mars 2023 de la Première ministre relative au renforcement du recrutement des apprentis dans la fonction publique, à accroître progressivement le nombre d’apprentis. En 2025, la prévision s’établit à 0,4 M€ pour 39 apprentis conformément à la trajectoire ajustée au PLF 2024.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 Les dépenses de la SACIJO, principalement constituées de frais de personnel, sont quant à elles assimilées à des prestations de service externalisées et par conséquent à des dépenses de fonctionnement. Ces dépenses sont en baisse pour atteindre 29 M€ par an sur la trajectoire. Celle-ci ayant été révisée à la baisse compte tenu de la mise en œuvre du plan sur le modèle du CAVA qui ne génère pas de versements d’indemnités. Cette économie atteint 3,5 M€ sur les trois années.
 
@@ -1290,7 +1253,6 @@ Les investissements du programme portent sur les travaux immobiliers sur le site
 ##### INDICATEUR 1.1 : Efficience de la gestion immobilière
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1323,7 +1285,6 @@ Source des données : département de la logistique, de l’immobilier et des se
 Mode de calcul : répartition des locaux selon la nouvelle typologie de la DIE et le décompte des résidents selon les critères définis pour le calcul du ratio.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1332,7 +1293,6 @@ La DILA poursuit sa rationalisation immobilière dans un double objectif : réal
 La DILA prévoit également de rénover le 6e étage du bâtiment Desaix, qui accueille actuellement des espaces tertiaires, sociaux et de restauration, puis le 5e étage. Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adaptés aux nouveaux usages, le programme fonctionnel prévoit la création de postes de travail supplémentaires, pour poursuivre la relocalisation sur le site de « Desaix » d’agents travaillant actuellement sur le site de « Ségur ». Ces travaux, qui débuteront en novembre 2024 et s’étaleront jusqu’à mi-2026 permettront de restituer à la DSAF tous les locaux encore loués actuellement sur le site de « Ségur ». L’impact sur le ratio de la gestion immobilière se fera ressentir positivement à terme. Concomitamment à la réorganisation des espaces, la DILA engage des travaux concourant à la réduction des consommations d’énergie et à l’amélioration de l’accessibilité des locaux.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1369,7 +1329,6 @@ La DILA prévoit également de rénover le 6e étage du bâtiment Desaix, qui ac
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t236 pages=53 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1420,10 +1379,8 @@ La DILA prévoit également de rénover le 6e étage du bâtiment Desaix, qui ac
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ## Justification au premier euro
 
@@ -1464,7 +1421,6 @@ Le plafond d’emplois pour 2025 de la direction de l’information légale et a
 - sur 2025 du schéma d’emplois 2025 de +1,91 ETPT.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t166 pages=56 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1516,7 +1472,6 @@ Le plafond d’emplois pour 2025 de la direction de l’information légale et a
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ###### Le schéma d’emplois résulte de :
 
@@ -1599,7 +1554,6 @@ Le passage des agents de droit privé à un statut public a pour conséquence un
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 Les dépenses au profil atypique qui sont débasées puis rebasées sont constituées principalement des mesures de restructuration. Ces mesures correspondent aux différents plans de départ de la DILA, débasés à hauteur de 6,15 M€ au titre du plan de cessation anticipée et volontaire d’activité (CAVA) et rebasées pour 6,13 M€ au titre du plan CAVA.
 
@@ -1616,7 +1570,6 @@ La ligne « Autres variations » s’élève à 2,4 M€, composée principaleme
 Les économies dégagées par le schéma d’emplois seront de 1,76 M€ en 2025 (-1,76 M€ au titre de l’effet en année pleine du schéma d’emplois 2024 et 0 M€ au titre du schéma d’emplois 2025).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : COUTS ENTREE-SORTIE
@@ -1663,7 +1616,6 @@ Restauration : Cette dépense porte sur la participation aux frais de restaurati
 Les frais de restauration sont en augmentation pour Desaix en 2025 compte tenu des travaux réalisés au 6e étage du « bâtiment des ateliers » qui implique la mise en place temporaire d’autres dispositifs de restauration (frigos connectés et accès au RIE Suffren).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ###### Famille, vacances :
 
@@ -1682,7 +1634,6 @@ La DILA développe depuis de nombreuses années des actions en faveur de l’ég
 Certaines dépenses de santé (visites médicales, soins…) sont prises en charge pour un montant estimé à 3 000 € en AE et CP. Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emploi relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA sont estimés à 3 000 € en AE et en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ### Dépenses pluriannuelles
 
@@ -1722,7 +1673,6 @@ Le programme 624 regroupe les activités dites « supports » de la DILA, les d�
 Les engagements pluriannuels de ce programme concernent essentiellement la mise en œuvre de grands projets de travaux immobiliers destinés notamment à la rénovation énergétique des bâtiments, à la mise aux normes sécurité incendie et à partir de 2024 à la rénovation des étages supérieurs du site Desaix. En effet, une tranche fonctionnelle d’un montant de 5,4 M€ a été créée pour couvrir les besoins en AE du projet de rénovation des locaux des 5e et 6e étages du bâtiment des ateliers. Le marché forfaitaire a donc été notifié et engagé dès 2024. De plus la mise en œuvre des dispositions du décret du 23 juillet 2019 relatif aux obligations d’actions de réduction de la consommation d’énergie finale dans des bâtiments à usage tertiaire est programmée sur deux années avec près de 1 M€ en AE en 2024 et 0,6 M€ de CP en 2025. Enfin, les CP 2025 demandés pour couvrir des AE antérieures à 2025 serviront principalement aux paiements des engagements pluriannuels sur marchés relatifs à certaines prestations de gestion du parc ainsi que les conventions d’apprentissage.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ### Justification par action
 
@@ -1764,7 +1714,6 @@ Les crédits destinés au financement des coûts d’occupation qui s’élèven
 - 1 200 000 € en AE et 600 000 € en CP pour couvrir les dépenses de fourniture d’électricité. L’enveloppe en AE permet de couvrir l’engagement sur deux années conformément au marché de la direction des achats de l’État (DAE) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 - 300 000 € en AE et en CP pour payer les factures de chauffage des locaux du site de Desaix ;
 
@@ -1791,7 +1740,6 @@ Les frais de réceptions évalués à 23 000 € en AE et en CP sont destinés �
 La prévision 2025 des crédits alloués au financement des dépenses de pilotage et gestion des ressources humaines s’élève à 1 966 000 € en AE et en 1 846 000 € CP. Ils ont vocation à couvrir les activités budgétaires présentées ci-après :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Les crédits dévolus aux dépenses de formation et gestion des ressources humaines s’élèvent à 1 162 000 € en AE et 1 042 000 € en CP et financent notamment les versements aux organismes d’apprentissage (510 000 € en AE et 390 000 € en CP) et ce dans un contexte de hausse prévisionnelle du nombre d’apprentis accueillis à hauteur de 15 % par an jusqu’en 2026. Ces crédits permettent également de financer la mise en œuvre du plan de formations métiers et managériales à destination des agents de la DILA (520 000 € en AE et CP) et le versement des gratifications aux stagiaires (20 000 € en AE et CP), les prestations RH (107 000 € en AE et CP) et les prestations autres pour 5 000 € en AE et en CP. Les dépenses d’action sociale et santé pour une prévision initiale de 164 000 € en AE et en CP et regroupant les dépenses suivantes :
 
@@ -1822,7 +1770,6 @@ Le montant total des dépenses relatives aux « études générales » est, quan
 Les crédits programmés au titre des autres activités s’élèvent à 86 500 € en AE et CP et concernent principalement les dépenses liées à l’assistance à la rédaction des marché publics, à l’utilisation des cartes achats et aux frais bancaires.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 Justification des crédits d’investissement (titre 5) Les crédits d’investissement inscrits sur le programme 624 correspondent aux travaux effectués sur les bâtiments de la rue Desaix. Ces travaux permettront à la fois d’assurer la mise aux normes bâtimentaires, d’améliorer les conditions de travail et d’augmenter les surfaces de bureaux afin d’accueillir les agents en fonction sur le site de Ségur, ce qui devrait générer à terme une baisse du loyer. Ils contribuent également à améliorer les performances énergétiques du site grâce aux travaux d’isolation qui seront réalisés dans le cadre de la rénovation des 5e et 6e étages du bâtiment des ateliers et au plan de comptage des consommations électriques, de chauffage et de climatisation. Ce plan de comptage permettra de distinguer les consommations en fonction des activités, d’installer des points de mesure de températures par aile et par niveau de bâtiment, de réguler le chauffage par aile et par niveau de bâtiment et de transmettre l’ensemble des données au système de gestion technique des bâtiments (GTB) qui sera modernisé, synthétisera les informations et permettra de disposer d’une gestion centralisée des installations. La réalisation de ces travaux structurants est prévue au PAP 2025 pour un montant global de 2 122 370 € en AE et 4 625 620 € en CP.
 
@@ -1854,7 +1801,6 @@ Cette action n’a plus vocation à être utilisée en 2025.
 Les dépenses de personnel sont détaillées dans la rubrique relative aux éléments transversaux du programme.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 #### ACTION (27,3 %)
 

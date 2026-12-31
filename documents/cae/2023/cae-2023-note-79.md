@@ -50,7 +50,6 @@ effets d’évitement, les mécanismes de partage de la valeur ajoutée devraien
 #### a Insead, b London School of Economics, c UC Berkeley. Les auteurs sont tous membres du CAE.
 
 <!-- p. 2 -->
-<!-- entete-page: 2 Que faut-il attendre des mécanismes de partage de la valeur ? -->
 
 # Pourquoi s’intéresser aux mécanismes de partage de la valeur ?
 
@@ -134,7 +133,6 @@ Source : Comptes nationaux, WID, calculs des auteurs.
 Les auteurs remercient l’équipe permanente du CAE pour le suivi de cette Note, en particulier Thomas Renault, conseiller scientifique, Ariane Salem, économiste, Jeanne Astier, et Antoine Hubert de Fraisse. Ils remercient également les représentants des organisations syndicales qu’ils ont rencontrés. 1 Kaldor N. (1957) : « A model of economic growth », The Economic Journal, 67(268), p. 591-624. 2 Karabarbounis, L., & Neiman, B. (2014) : « The global decline of the labor share », The Quarterly Journal of Economics, 129(1), p. 61-103. 3 Smith M., Yagan D., Zidar O., & Zwick E. (2022) : « The rise of pass-throughs and the decline of the labor share », American Economic Review: Insights, 4(3), p. 323-340. 4 Cette G., Koehl L. et Philippon T. (2019) : « Labor shares in some advanced economies », (No. w26136), National Bureau of Economic Research. 5 Guvenen F., Mataloni Jr R. J., Rassier D. G. et Ruhl K. J. (2022) : « Offshore profit shifting and aggregate measurement: Balance of payments, foreign investment, productivity, and the labor share », American Economic Review, 112(6), p. 1848-1884. 6 Autor D., Dorn D., Katz L. F., Patterson C. et Van Reenen J. (2020) : « The fall of the labor share and the rise of superstar firms », The Quarterly Journal of Economics, 135(2), p. 645-709. 7 Grossman G. M. et Oberfield E. (2022) : « The elusive explanation for the declining labor share », Annual Review of Economics, 14, p. 93-124. 8 Bozio A., Garbinti B., Goupille-Lebret J., Guillot M. et Piketty T. (2022) : « Predistribution vs. Redistribution: Evidence from France and the US », Working Paper. 9 Blanchet T., Chancel L. et Gethin A. (2022) : « Why is Europe more equal than the United States? », American Economic Journal: Applied Economics, 14(4), p. 480-518.
 
 <!-- p. 3 -->
-<!-- entete-page: Juillet 2023 3 -->
 
 En parallèle de ces tendances macroéconomiques de long terme, les poussées inflationnistes ressenties dès la fin 2021 et exacerbées par le déclenchement de la guerre en Ukraine en février 2022 ont remis sur le devant de la scène le sujet du partage de la valeur ajoutée. Cela s’est traduit, entre autres, par des discussions autour de l’augmentation des taux de marge des entreprises en période inflationniste (« greedfla-tion ») et de la taxation des superprofits des géants pétro-liers ; puis par la mise en place de mesures d’urgence pour la protection du pouvoir d’achat en août 2022 favorisant, entre autres, le versement de primes salariales.
 
@@ -157,7 +155,6 @@ En 2021, 6,9 milliards d’euros ont été versés au titre de la participation
 10 Nimier-David E., Sraer D. et Thesmar D. (2023) : « Les effets de la participation obligatoire, les enseignement de la réforme de 1990 », CAE, Focus n°100, juillet. 11 Kraft K. (1991) : « The incentive effects of dismissals, efficiency wages, piece-rates and profit-sharing », The Review of Economics and Statistics, p. 451-459. 12 Kruse D. L. (1992) : « Profit sharing and productivity: Microeconomic evidence from the United States », The Economic Journal, 102(410), p. 24-36.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Que faut-il attendre des mécanismes de partage de la valeur ? -->
 
 ## Encadré 1 : Les mécanismes de partage des profits en France
 
@@ -196,7 +193,6 @@ Cette prime annuelle peut être versée par l’employeur à ses salariés. Elle
 La prime de partage de la VA est déductible du bénéfice imposable à l’IS et exonérée des cotisations patronales. Pour les salariés touchant moins de trois fois le salaire minimum interprofessionnel de croissance (Smic), elle est exonérée d’impôt sur le revenu et de prélèvements sociaux (y compris CSG-CRDS). À partir du 1er janvier 2024, la PPV ne sera plus exonérée de CSG-CRDS ni d’impôt sur le revenu.
 
 <!-- p. 5 -->
-<!-- entete-page: Juillet 2023 5 -->
 
 priori assis sur les performances des entreprises (Figure 3). Lorsqu’on décompose l’évolution de la valeur ajoutée, on voit que les dispositifs de partage sont non seulement modestes, et jouent un rôle quasi nul dans l’absorption des chocs sur la valeur ajoutée au niveau agrégé : ce sont les revenus du capi-tal qui absorbent la plus grande partie des chocs négatifs, tandis que les chocs positifs sont répartis à peu près égale-ment entre hausses des salaires (hors dispositifs de partage) et hausses des revenus du capital.
 
@@ -293,7 +289,6 @@ a. Fraction des salariés recevant de l’intéressement b. Part de de l’inté
 13 Notre travail montre ainsi qu’une entreprise de moins de 50 salariés qui adopte un accord de participation une année donnée (par rapport à une entreprise similaire qui n’aurait pas adopté d’accord) a 60 points de pourcentage de plus de probabilité de verser de la participation cinq ans plus tard.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Que faut-il attendre des mécanismes de partage de la valeur ? -->
 
 Constat 2. Parce qu’ils sont plus présents dans les entreprises les plus grandes et les plus rentables, la redistribution de la VA via ces dispositifs est hétérogène entre entreprises. Ils profitent plus aux salariés du haut de l’échelle des salaires.
 
@@ -318,7 +313,6 @@ En l’absence d’effet négatif sur les salaires, il est logique que la partic
 14 Nimier-David E., Sraer D. et Thesmar D. (2023) : « Les effets de la participation obligatoire, les enseignement de la réforme de 1990 », CAE, Focus n°100, juillet. 15 Pour définir l’éligibilité à la participation, l’effectif de l’entreprise est calculé tous les mois. La participation est obligatoire dès lors qu’un effectif de cent salariés a été atteint, au cours de l’exercice considéré, pendant une durée de six mois au moins, consécutifs ou non. La définition de l’emploi utilisée dans la Figure 5 reportée dans les liasses fiscales correspond à la moyenne arithmétique des effectifs à la fin de chaque trimestre civil de l’exercice comptable. Cette différence de définition conduit à sous-estimer l’effet de la participation sur le bunching observé dans les données.
 
 <!-- p. 7 -->
-<!-- entete-page: Juillet 2023 7 -->
 
 #### Figure 5. Distribution de l’emploi
 
@@ -381,7 +375,6 @@ Au-delà de ses effets redistributifs, la participation peut affec-ter les entre
 Constat 3. La participation obligatoire ne se substitue pas aux salaires, ne réduit pas l’investissement et n’améliore pas non plus la productivité des entreprises. C’est une forme coûteuse de redistribution puisqu’elle fait baisser les recettes d’impôt sur les sociétés.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Que faut-il attendre des mécanismes de partage de la valeur ? -->
 
 # Les effets des adoptions volontaires de dispositifs de partage de la valeur
 
@@ -404,7 +397,6 @@ L’adoption volontaire de dispositifs de partage ne semble pas non plus affecte
 16 Kruse D. (1993) : Profit sharing: does it make a difference? The productivity and stability effects of employee profit-sharing plans. 17 Floquet M., Guery L., Guillot-Soulez C., Laroche P. & Stévenot A. (2016) : « The relationship between profit-sharing schemes and wages: Evidence from French firms », Management revue, 27(4), p. 219-233. 18 Comme nous n’observons pas l’année d’adoption d’accord de participation dans les données FICUS, une entreprise est réputée avoir adopté un accord lorsqu’elle reporte dans sa liasse fiscale un montant strictement positif au titre de la réserve spéciale de participation pour la première fois entre 1995 et 2020. 19 Delahaie N.et Duhautois R. (2013) : L’impact des dispositifs collectifs de partage des bénéfices sur les rémunérations en France. Une analyse empirique sur la période 1999-2007. 20  Cahuc P. et Dormont B. (1997) : « Profit-sharing: Does it increase productivity and employment? A theoretical model and empirical evidence on French micro data », Labour economics, 4(3), p. 293-319. 21  Bellmann L. et Möller I. (2010) : « Profit sharing and employment stability », Schmalenbach Business Review, 62, p. 73-92.
 
 <!-- p. 9 -->
-<!-- entete-page: Juillet 2023 9 -->
 
 #### Figure 7. Adoption volontaire de dispositifs de participation dans les entreprises de moins
 
@@ -493,7 +485,6 @@ S’ils n’affectent pas les performances de l’entreprise et les comportement
 22  Weitzman M., L. et Kruse D. L. (1990) : Profit sharing and productivity. Paying for productivity: A look at the evidence, p. 95. 23  OCDE (1995). 24  Doucouliagos C. (1995) : « Worker participation and productivity in labor-managed and participatory capitalist firms: A meta-analysis », ILR Review, 49(1), p. 58-77. 25  Fakhfakh F. et Perotin V. (2000) : « The effects of profit-sharing schemes on enterprise performance in France », Economic Analysis, 3(2), p. 93-111. 26 Frel, Cazenave et Guggemps (2021) : « Prime exceptionnelle de pouvoir d’achat en 2019 : entre hausse des salaires et aubaine pour les entreprises », Insee, Insee Références, juillet.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Que faut-il attendre des mécanismes de partage de la valeur ? -->
 
 coût budgétaire total par euro de valeur ajoutée transférée effectivement dépend donc de ce taux mécanique, mais éga-lement du niveau de substitution avec les salaires induit par le dispositif. En effet, une plus forte substitution implique que l’État devra faire plus de concessions fiscales pour transférer effectivement un euro des profits vers les salariés.
 
@@ -524,7 +515,6 @@ Ce dispositif unique devrait idéalement être assis sur une for-mule simple, tr
 27 Ces chiffres sous-estiment le coût budgétaire total dans la mesure où les dispositifs de participation et d’intéressement peuvent créer un manque à gagner en termes de recettes d’impôt sur le revenu puisque les revenus issus de ces dispositifs sont exemptés d’impôt sur le revenu lorsqu’ils sont bloqués sur un compte épargne plus de 5 ans. 28 Source : ACEMO-PIPA et FARE, 2019
 
 <!-- p. 11 -->
-<!-- entete-page: Juillet 2023 11 -->
 
 La formule de participation définit les surprofits comme tous les profits réalisés au-delà de 5 % des fonds propres. Ce ren-dement espéré des fonds propres peut convenir pour les plus grandes entreprises. En revanche, pour les PME pour les-quelles le risque porté par les actionnaires est moins diver-sifié, il peut être trop faible. La formule de la participation obligatoire pourrait donc être retenue pour toutes les entre-prises, mais en modulant le rendement des fonds propres utilisé dans la formule en fonction de la taille de l’entreprise. Afin d’éviter des effets de seuil, le taux utilisé pourrait baisser graduellement avec la taille de l’entreprise.
 
@@ -547,7 +537,6 @@ Il semble donc que les réformes récentes, telles que la loi de 2013 où les am
 29 Selon une étude de Rehfeldt, U. ( Board-level employee representation in France: Recent developments and debates, 2019), si la France a mis en place une forme de codétermination au niveau du conseil d’administration ou de surveillance, ses modalités diffèrent de ce que l’on peut observer dans d’autres pays européens. Par exemple, en Allemagne, la codétermination concerne les entreprises de plus de 500 salariés et prévoit que les représentants des salariés occupent la moitié des sièges du conseil de surveillance. En Suède, la codétermination concerne les entreprises de plus de 25 salariés et prévoit que les représentants des salariés occupent un tiers des sièges du conseil d’administration. 30 Jäger S., Schoefer B., & Heining J. (2021) : « Labor in the Boardroom », The Quarterly Journal of Economics, 136(2), p. 669-725. 31 Harju J., Jäger S. & Schoefer B. (2021) : « Voice at work », No. w28522, National Bureau of Economic Research. 32 Jäger S., Noy S. & Schoefer B. (2022) : « What does codetermination do? », ILR Review, 75(4), p. 857-890.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Que faut-il attendre des mécanismes de partage de la valeur ? -->
 
 aux autres institutions, comme les négociations collectives, la syndicalisation ou la législation sociale, qui jouent un rôle prépondérant dans la détermination des conditions de travail et de rémunération des salariés.
 

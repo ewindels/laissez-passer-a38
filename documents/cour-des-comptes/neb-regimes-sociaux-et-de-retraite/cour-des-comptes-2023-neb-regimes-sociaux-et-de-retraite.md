@@ -73,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 A - Synthèse de la dépense de l’État consacrée aux retraites ..................................................................... 46 B - Suivi sur moyenne période de la dépense budgétaire de la mission ..................................................... 47
 
@@ -96,7 +95,6 @@ Il faut déduire de ce montant un transfert de crédits de 1,5 M€ intervenu en
 L’exécution de la mission s’est élevée à 5 932,3 M€, soit une sous-exécution de 203,1 M€ (- 3,3 %) par rapport à la LFI 2023 après correction du transfert du reliquat des crédits du CFA. Cette sous-exécution résulte essentiellement d’une augmentation des produits de 123 M€ et d’une baisse des charges à hauteur de 87,5 M€ pour la CPRP SNCF (soit des évolutions favorables d’un montant total de 210 M€ par rapport à la LFI) qui ont conduit à diminuer la subvention d’équilibre au régime spécial de la SNCF à 3 244,23 M€ (- 205,8 M€).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Une consommation de crédits quasi-stable à périmètre de la mission constant
 
@@ -145,7 +143,6 @@ Ce périmètre évoluera à nouveau en 2024, puisque la loi de finances pour 202
 [^1]: 1 Ce dispositif sectoriel créé par un accord du 28 mars 1997 avait pour objectif une fin d’activité des conducteurs de transports routiers et collectifs à 55 ans, pour un âge de liquidation de la retraite fixé à 60 ans à l’époque. Il était financé par des contributions patronales pour la prise en charge des bénéficiaires entre 55 ans et 57,5 ans et par des crédits budgétaires de l’État portés par le programme 198 entre 57,5 ans et 60 ans. Si les paramètres ont évolué, le principe d’un cofinancement par l’État a perduré. S’agissant d’un dispositif sectoriel ne portant pas sur le versement de pensions de retraite, la Cour estimait que les crédits budgétaires correspondant à la part du financement supportée par l’État ne devaient pas figurer dans la mission Régimes sociaux et de retraite, mais être portés par un programme budgétaire relevant du ministère chargé des transports.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Il sera profondément transformé en 2025. La loi de financement de la sécurité sociale (LFSS) pour 2024 prévoit le principe d’un schéma global de financement des régimes spéciaux fermés dont l’une des conséquences sera de mettre fin au financement direct par l’État des régimes spéciaux de la SNCF et de la RATP (programme 198), ainsi que des régimes fermés du programme 195 (mines, Seita, ORTF, etc.). Ceux-ci vont donc sortir du périmètre de la mission. À partir de 2025, leur financement sera organisé par la LFSS au titre des relations financières entre l’État et le régime général, ce dernier étant désormais chargé de l’équilibrage de l’ensemble des régimes spéciaux fermés.
 
@@ -237,7 +234,6 @@ L’enjeu de budgétisation tient donc à la robustesse des prévisions macro-é
 Enfin, des évolutions statutaires peuvent affecter les crédits de la mission. Ce sera le cas à compter de l’exercice 2025, en fonction des arbitrages qui seront pris sur le schéma de financement simplifié des régimes spéciaux fermés prévu par l’article 15 de la LFSS pour 2024.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### B - Une architecture de la mission appelée à connaître de fortes évolutions en 2024 et 2025
 
@@ -264,7 +260,6 @@ Si le regroupement des régimes spéciaux au sein de la mission va dans le sens 
 [^2]: 2 Référé n° 2017-2207 relatif aux recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances adressé au ministre de l’action et comptes publics. 3 Le périmètre de la mission a déjà évolué en 2020 dans un souci de cohérence d’ensemble de la mission. La LFI 2020 a prévu, à compter du 1er janvier 2020, de ne plus financer par des crédits budgétaires le régime complémentaire obligatoire des non-salariés agricoles qui a disparu ainsi de la maquette de la mission.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 À l’exception du programme 197 – Régimes de retraite et de sécurité sociale des marins, tous les programmes actuellement portés par la mission seront donc affectés par cette réforme. Le programme 195 ne porterait plus que les crédits des régimes spéciaux demeurant ouverts (régimes de la comédie française et de l’opéra national de Paris). L’avenir du programme 198 n’est à ce stade pas arrêté ; il pourrait porter à compter de l’exercice 2025 les crédits budgétaires destinés au régime général en couverture du financement des engagements passés de l’État à l’égard des régimes spéciaux fermés.
 
@@ -277,7 +272,6 @@ Cette évolution du périmètre de la mission apparaît nécessaire, par souci d
 [^4]: 4 Régimes de retraite de la RATP, des industries électriques et gazières (IEG), de la Banque de France, des clercs de notaire (CRPCEN) et du conseil économique, social et environnemental (Cese). 5 Assemblée nationale, Commission des finances, de l’économie générale et du contrôle budgétaire, annexe n° 38 du rapport, M. Benoît Mournet, rapporteur spécial de la mission.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### C - La budgétisation initiale 2023 a été identique au montant voté en loi de finances
 
@@ -300,7 +294,6 @@ Un transfert de crédits du programme 198 à destination du programme 203 Infras
 [^6]: 6 Loi n° 2023-1114 du 30 novembre 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 <!-- tableau id=p017-t151 pages=17 -->
 - **Titre** : Tableau n° 2 :  évolution de la réserve de précaution par programme au cours de l’exercice 2023
@@ -327,7 +320,6 @@ La direction du budget considère que la réserve de précaution permet principa
 [^7]: 7 Article 51, 4°bis : « des mesures envisagées pour assurer en exécution le respect du plafond global des dépenses […] en particulier […] le taux de mise en réserve ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t138 pages=18 -->
 - **Titre** : Tableau n° 3 : synthèse des crédits programmés en LFI et consommés
@@ -377,15 +369,12 @@ La direction du budget considère que la réserve de précaution permet principa
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 [^8]: 8 Y compris 1,48 M€ finalement affecté en cours d’année au programme 203.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 Note : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Source : responsables de programme
 
@@ -402,7 +391,6 @@ S’agissant du programme 198, 16,4 M€ n’ont pas été consommés et feront 
 [^9]: 9 Après transfert de 1,48 M€ du programme 198 au programme 203 intervenu en cours d’année.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : de la LFI à l'exécution 2023 (AE et CP, en Md€)
 
@@ -417,7 +405,6 @@ Les dépenses du programme 195 ont connu une baisse (- 3,3 %, soit - 35,9 M€),
 Pour le régime de retraite des marins (programme 197), dont le nombre d’affiliés est en constante diminution, les crédits consommés n’ont baissé que de 0,16 % (- 1,3 M€).
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 La baisse des crédits consommés par le programme 198 (- 2,6 %, soit - 110 M€) est dû à l’exclusion des crédits du CFA. À périmètre constant, les dépenses de ce programme ont augmenté de 32,5 M€ (+ 0,8 %) par rapport à 2022.
 
@@ -454,7 +441,6 @@ LFI (AE) Exécution (AE)
 Source : Cour des comptes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -478,7 +464,6 @@ La singularité du régime des marins demeure : 79 % de ses dépenses de pension
 [^10]: 10 Le régime bénéficie en outre de la compensation démographique inter-régimes. 11 Cour des comptes, L’Établissement national des invalides de la marine (Énim), septembre 2023.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t151 pages=23 -->
 - **Titre** : Tableau n° 6 :  subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2023 (en M€)
@@ -505,7 +490,6 @@ Du fait de la forte inflation au cours de l’exercice 2023, on constate une aug
 [^12]: 12 Dans le cas de la CRP RATP, la subvention correspond au besoin d’équilibre du régime estimé par la caisse. L’écart d’estimation est in fine supporté par la CRP RATP via sa trésorerie. Dans le cas de la CPRP SNCF, la subvention doit couvrir le besoin effectif d’équilibre du régime, pouvant conduire à une dette ou une créance de l’État en cas d’écart à la prévision.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t138 pages=24 -->
 - **Titre** : Tableau n° 7 : masse des pensions, prévisions 2023-2026 (en M€ constants)
@@ -542,7 +526,6 @@ La direction du budget estime que les dépenses de l’État dans le périmètre
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 #### C - Un nouveau schéma global de financement des régimes spéciaux fermés qui va profondément affecter le périmètre et le budget de la mission
 
@@ -563,7 +546,6 @@ La LFRSS du 14 avril 2023 et ses décrets d’applications16 procèdent, pour le
 [^13]: 13 Voir le rapport de la Cour remis en juin 2019 à la commission des affaires sociales de l’Assemblée Nationale, Les régimes spéciaux de retraite de la RATP, de la SNCF et des industries électriques et gazières. 14 Par comparaison avec les recettes calculées sur la base des taux de cotisation patronale de 2011. 15 Les premières générations concernées seront celles nées en 1981 pour les agents de conduite et en 1978 pour les autres agents de la SNCF. 16 Décret n° 2023-690 du 28 juillet 2023 relatif au régime spécial de retraite du personnel de la Régie autonome des transports parisiens. Décret n° 2023-967 du 20 octobre 2023 relatif au régime spécial de retraite du personnel de la société nationale SNCF et ses filiales relevant du I de l'article L. 2101-2 du code des transports. Décret n° 2023-689 du 28 juillet 2023 relatif au régime spécial de retraite des clercs et employés de notaires. Décret n° 2023-691 du 28 juillet 2023 relatif aux taux des cotisations du régime des clercs et employés de notaires. Décret n° 2023-692 du 28 juillet 2023 relatif au régime spécial de retraite des industries électriques et gazières. Décret n° 2023-693 du 28 juillet 2023 relatif au régime spécial de retraite de la Banque de France.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Ils prévoient également pour ces régimes (y compris celui de la SNCF) un décalage de deux ans des âges d’ouverture des droits, tout en maintenant les âges d’annulation de la décote inchangés, et une accélération de la hausse de la durée d’assurance nécessaire pour bénéficier d'une retraite à taux plein. Le calendrier de mise en application de ces dispositions est toutefois décalé par rapport au régime général, pour tenir compte du décalage de montée en charge des réformes précédentes (cf. supra dans le cas de la SNCF).
 
@@ -590,7 +572,6 @@ Pour ce qui concerne l’origine des financements, deux options sont actuellemen
 [^17]: 17 Voir 2.3.1 infra pour une description succincte du schéma retenu en 2020 pour la SNCF.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Les futurs équilibres du financement des régimes spéciaux seront précisés courant 2024.
 
@@ -609,7 +590,6 @@ Ce point est d’autant plus à souligner que, bien que fermés, les régimes sp
 [^18]: 18 Régimes de retraite des mines, de la Seita, des régies ferroviaires d’outre-mer, de l’ORTF, de la RATP et de la SNCF. 19 Régime de retraite des IEG, de la Banque de France, des clercs de notaire et du Cese.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 A contrario, s’il était effectué sur crédits budgétaires, le versement annuel unique de l’État au régime général serait calculé de façon à couvrir les charges qui auraient été constatées en l’absence de fermeture des régimes spéciaux fermés et demeurerait du ressort de la loi de finances. Un programme destiné à organiser la programmation, le versement et le suivi de ces crédits devrait être prévu, possiblement en remplacement de l’actuel programme 198, dont l’objet aura disparu. Ces crédits demeureraient alors dans le champ de la mission. Cette option préserverait la bonne information du Parlement dans une approche de compensation à l’euro l’euro du régime général.
 
@@ -622,7 +602,6 @@ Les dépenses de la mission n’ont pas d’impact sur l’environnement.
 [^20]: 20 La sous-exécution budgétaire constatée sur la CPRP SNCF pour l’exercice 2023 (-204 M€) montre que des erreurs sur l’assiette de cotisation ou sur le calcul de l’indexation des pensions peuvent avoir des conséquences financières importantes.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -691,7 +670,6 @@ Au total, la prévision de solde du régime de retraite des marins fait apparaî
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ### III - Programme 198 - Régimes sociaux et de retraite des transports terrestres
 
@@ -748,7 +726,6 @@ Un écart significatif entre la LFI et l’exécution provisoire (hors subventio
 En conséquence, par rapport à un montant de 3 450,1 M€ inscrit en LFI pour 2023, l’exécution de la subvention d’équilibre au régime spécial de la SNCF a été abaissée à 3 245,8 M€ (- 204,3 M€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t138 pages=34 -->
 - **Titre** : Tableau n° 12 : compte de résultat simplifié de la CPRP SNCF en 2023 (en M€)
@@ -812,7 +789,6 @@ La maquette de performance est inchangée en PLF 2024. Un travail d’harmonisat
 Dans cette attente, la Cour ne peut que réitérer ses constats et recommandations.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les indicateurs de performance utilisés dans les différents documents budgétaires préparatoires à destination des parlementaires sont pour l’essentiel des indicateurs de gestion. Ces indicateurs gagneraient à être harmonisés pour renseigner de manière plus pertinente sur l’efficience de la gestion des organismes chargés de ces régimes. Ils devraient en outre être complétés afin de mesurer la qualité du service rendu aux bénéficiaires.
 
@@ -861,7 +837,6 @@ Pour chacun des quatre principaux régimes de retraite de la mission, le RAP de 
 [^26]: 26 Le périmètre pris en compte est celui des frais directs et indirects de personnel et de fonctionnement, hors charges non décaissables.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 N, et le PAP de l’année N devrait faire apparaître les comptes de résultat simplifiés en LFI pour l’année N-1, selon les dernières prévisions en année N-1 et en PLF pour l’année N.
 
@@ -924,7 +899,6 @@ L’Énim gère l’ensemble de la protection sociale des marins (retraite, mala
 En 2023, les objectifs de la COG pour les différentes dépenses de fonctionnement de l’Énim n’ont pas été atteints, ce qui conduit à une dépense exécutée supérieure aux objectifs d’environ 1 M€. Cette sur-exécution est notamment imputable aux dépenses informatiques.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t137 pages=42 -->
 - **Titre** : Tableau n° 14 :  dépenses de fonctionnement de l’Énim 2018-2023 (en M€)
@@ -976,7 +950,6 @@ Néanmoins, les dépenses immobilières n’ont pas fait l’objet d’un cadrag
 Depuis 2012, l’État ajuste sa subvention à l’Énim en faisant appel à la trésorerie de l’opérateur pour verser ses prestations. Cette subvention demeure stable, comme indiqué supra. L’évolution de la trésorerie de la branche vieillesse de l’Énim entre 2017 et 2023 est la suivante.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t146 pages=44 -->
 - **Titre** : Tableau n° 16 :  résultat et trésorerie de l’Énim branche vieillesse, 2018-2024 (en M€ courants)
@@ -1029,7 +1002,6 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES RÉGIMES SOCIAUX ET DE R
 Pour les quatre principaux régimes de retraite financés par la mission (RATP, SNCF, mines et marins), l’État est lié par une COG, qui prévoit un suivi des coûts de gestion. Bien que ces coûts soient très inférieurs aux charges de pension, ils constituent un des déterminants de la dépense auquel l’État doit veiller.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les comparaisons des coûts de gestion des caisses sont à manier avec précaution et ne peuvent, en tout état de cause, viser à la convergence. Les différences structurelles entre les caisses sont importantes (régime ouvert ou fermé, opérations de gestion très diverses, etc.). Ainsi, la CPRP SNCF n’est pas chargée de reconstituer la carrière de ses assurés, l’entreprise assumant elle-même cette reconstitution, ce qui allège le coût des liquidations. En revanche, le travail de reconstitution des carrières des marins est une tâche longue et complexe. L’Énim sert par ailleurs une pension dite « spéciale » (quérable entre 3 mois et 15 ans d’affiliation au régime spécial) sur la base d’une durée moyenne d’affiliation courte (environ 3,5 ans). Ces pensions spéciales, dont le montant moyen est faible29, représentent la moitié des pensions liquidées par la caisse, ce qui a un effet négatif sur ses performances de gestion.
 
@@ -1064,7 +1036,6 @@ Depuis 2014, le montant total des subventions de l’État aux régimes spéciau
 [^31]: 31 4° à 10° de l’article.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : dépense budgétaire de la mission Régimes sociaux et de retraite, 2006-2023 (en Md€)
 
@@ -1099,7 +1070,6 @@ ANNEXES
 ## Annexes
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques dans le champ de la mission
 
@@ -1135,7 +1105,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- p. 53 -->
 

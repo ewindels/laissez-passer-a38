@@ -30,7 +30,6 @@ errata: []
 ## 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Outre-Mer
 
@@ -83,7 +82,6 @@ AE CP
 2,06 dépenses d’intervention
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION OUTRE-MER 3 -->
 
 1,22% 4,57% 7,22%
 
@@ -144,7 +142,6 @@ opérateurs exécutés
 [^2]: 2 000
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Synthèse
 
@@ -163,7 +160,6 @@ Les crédits consommés du programme 123 enregistrent pour leur part une diminut
 Les arbitrages consistant à faire porter 64% des annulations de crédits de paiement sur le programme 123 « Conditions de vie outre-mer » qui ne représente que 31% des crédits de la mission, pénalisent des actions comme le logement social et l’aménagement du territoire pourtant affichées comme prioritaires. De plus, ces annulations n’ont pas anticipé le contexte de fin de période des programmes opérationnels et des contrats de projets qui traditionnellement mobilisent des crédits aux fins d’éviter les dégagements d’office. En fin de gestion,  les charges à payer du programme 123 s’élèvent ainsi à 65 M€ affectant les mêmes actions prioritaires de la mission.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION OUTRE-MER 5 -->
 
 L’opérateur LADOM aborde la fin de la gestion dans la perspective du nouveau statut d’établissement public administratif. Sa situation financière est  très précaire avec  un niveau d’endettement de 32 M€, des restes à payer sur ses engagements antérieurs de 17,3 M€ et des créances s’élevant à 24 M€, dont près de 9 M€ pourraient ne pas être recouvrés. Le plan d’action prévu par la DGOM pour y faire face devra être renforcé.
 
@@ -180,7 +176,6 @@ En 2015, la DGOM a poursuivi la démarche de rationalisation des indicateurs de 
 La DGOM a renforcé ses efforts visant à fiabiliser sa dette en menant des contrôles de cohérence des AE avec les RBOP aux fins de procéder au dégagement et à la clôture des engagements qui n’étaient plus actifs. Les restes à payer de la mission outre-mer s’élèvent à 1 589 M€ au 31 décembre 2015, en diminution de 3,22%  par rapport à l’exercice 2014 (1 642 M€). Ils sont composés essentiellement des dettes du programme 123 (1 539 M€) ; la LBU et la politique contractuelle en représentent 68%. Les dettes du programme 138 s’élèvent à 50,03 M€ et se concentrent sur l’action n°2 « Aide à l’insertion et à la qualification professionnelle ».
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Toutefois, les AENE poursuivent leur progression en 2015 avec un taux de +35% par rapport à 2014.
 
@@ -207,7 +202,6 @@ La Cour incite donc la DGOM à poursuivre la fiabilisation de la comptabilité d
 \4. Pérenniser le travail de fiabilisation et de suivi des AE en lien avec la réalisation des projets.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION OUTRE-MER 7 -->
 
 ### Sommaire
 
@@ -233,7 +227,6 @@ La Cour incite donc la DGOM à poursuivre la fiabilisation de la comptabilité d
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -254,7 +247,6 @@ La deuxième priorité de la mission outre-mer concerne l’insertion socio-prof
 [^1]: 1 Depuis le 2 octobre 2013, la DéGéOM (délégation générale à l’outre-mer) est devenue la Direction Générale des Outre-mer (DGOM). Cette évolution est intervenue dans le cadre plus global de la réorganisation1 de l’administration centrale du ministère de l’intérieur, d’août 2013.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION OUTRE-MER 9 -->
 
 Le troisième axe prioritaire de la mission outre-mer est orienté vers la politique du logement social qui devrait soutenir financièrement, en 2015, la construction ou la réhabilitation de 11 600 logements sociaux dans les départements d’outre-mer.
 
@@ -273,7 +265,6 @@ Au sein de ce programme, le soutien aux entreprises sous forme d’exonération 
 Le programme 123 ne comporte pas de crédits de titre 2. Il est principalement destiné à faciliter l’accès au logement des ultra marins, à développer et rénover les logements sociaux  et à résorber les logements insalubres. Il participe également à la politique d’aménagement du territoire en contribuant au financement des équipements publics et des infrastructures. Les montants consommés sur ce programme ont été en 2015 de 649,43 M€ en AE et 619, 57 M€ en CP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Au sein de ce programme, les dépenses liées à la mise en œuvre des politiques de logement, action n°1 « Logement », ont représenté en exécution, 32% en CP, tandis que la contribution au rattrapage des équipements publics, action n°2 « Aménagement du territoire » a compté en CP pour 24,9%. L’action n°6 « Collectivités territoriales », qui concerne notamment les dotations et financements adaptés aux spécificités des collectivités territoriales représente en CP exécutés, 26,9% du programme. Le « Fonds exceptionnel d’investissement », action n°8, intervient pour sa part, à hauteur de 3,9% du programme exécuté.
 
@@ -286,7 +277,6 @@ Au sein du PLF 2016, les crédits de la mission « Outre-mer » représentent 14
 En termes de crédits d’intervention, la mission « Outre-mer » représente à elle seule 33 % des AE et 30,7 % des CP de cet effort, ce qui en fait la deuxième mission contributrice en titre 6 juste derrière la mission « Relations avec les collectivités territoriales ».
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION OUTRE-MER 11 -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -316,7 +306,6 @@ Le tableau ci-dessous présente les montants des crédits initiaux alloués à l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 1.1 L’exécution des crédits de la mission en 2015
 
@@ -339,7 +328,6 @@ L’effet de ces annulations a par ailleurs été accentué par la prise en char
 -la participation du ministère des Outre-mer aux dépenses de contentieux Etat - EDF à hauteur de 4,13 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION OUTRE-MER 13 -->
 
 Les arbitrages d’annulation de crédits intervenus entre le programme 138 « Emploi outre-mer » et le programme 123 « Conditions  de vie outre-mer » apparaissent peu cohérents avec les priorités affichées par la mission en matière de logement et d’aménagement du territoire. En effet le programme 123 porte 64% des crédits annulés en CP par décrets d’avance alors qu’il ne représente que 31% des crédits de paiement de la mission outre-mer. En conséquence, ces annulations affectent plus lourdement les axes d’action comme le logement social (-11,9% en AE et -18,7% en CP), l’aménagement du territoire (- 12,2% en AE et - 9,6% en CP), et les collectivités territoriales (-2,5% en AE et -8,6% en CP). Et pourtant le ministère des outre-mer est parvenu à faire porter une partie des annulations de crédits sur les crédits gelés du programme 138 (cf.infra).
 
@@ -356,7 +344,6 @@ Le rythme de consommation des crédits d’engagement (AE) au sein de l’action
 En 2015, les crédits consommés de l’action n°3 « Continuité territoriale » enregistrent une baisse de 29,6% en AE et de 38,1% en CP (contre +13,7% en AE et +24,1% en CP en 2014). Cette évolution s’explique par les dispositions  adoptées par  la loi de finances pour 2015 visant à contenir l’augmentation des dépenses : les critères d’éligibilité de l’aide à la continuité territoriale ont ainsi été modifiés avec la mise en place d’un délai d’au moins trois années entre le versement de deux aides et la division de leurs montants  par deux pour les foyers dont le quotient familial annuel est supérieur à 6 000 euros.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 A l’inverse du mouvement global de baisse du programme 123, l’action n°4 « sanitaire, social, culture, jeunesse et sports » voit la consommation de ses crédits augmenter ((+104,1% en AE et +107,8% en CP contre +22,4% en AE et +20% en CP en 2014), en raison d’une reprise2 de la participation de l’État au financement du régime de solidarité territorial de Polynésie française (RSPF), l’imputation de crédits correspondante s’élève à près de de 12 M € en AE/CP.
 
@@ -377,7 +364,6 @@ Les mécanismes d’exonération des cotisations sociales outre-mer (58% en AE d
 [^2]: 2 Dans le prolongement des conclusions du rapport de la Cour des comptes de février 2011 sur le système de santé de Polynésie française, l’État avait suspendu ses financements en subordonnant la reprise de cette aide à l’engagement d’actions par cette collectivité d’outre-mer pour contenir les dépenses sociales. À la suite des engagements pris par la Polynésie française, le Gouvernement a décidé de verser à nouveau une dotation (convention de financement au titre de 2015, 2016 et 2017).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION OUTRE-MER 15 -->
 
 De même les dépenses « discrétionnaires » comme celles de la ligne budgétaire unique (LBU), des cotisations aux collectivités ou encore des contrats de projet, se caractérisent par des échéances des restes à payer qui déterminent en grande partie les prévisions de la dépense.
 
@@ -394,7 +380,6 @@ Compte tenu des observations renouvelées3 de la Cour sur ce point, il conviendr
 [^3]: 3 Observations similaires formulées dans la NEB 2012,2013 et 2014.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 1.3 La gestion infra-annuelle des crédits
 
@@ -423,7 +408,6 @@ Sur les crédits mis en réserve, 47 % des AE et 8,63 % des CP ont été dégel�
 Des crédits ont été dégelés en vue de leur report sur l’année 2016 à hauteur de 18,65 M€ en CP  soit 26,84 % des CP mis en réserve. Ils sont destinés à couvrir notamment la ligne budgétaire unique, et également à effectuer des paiements au bénéfice du FEI et des contrats de projets et de développement.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION OUTRE-MER 17 -->
 
 - Les dégels effectués pour annulation
 
@@ -452,7 +436,6 @@ Des crédits à hauteur de 39,36 M€ en AE et de 34,14 M€ en CP, soit 39,52 %
 Les crédits ouverts en LFI pour 2015 pour la mission outre-mer (2 092 M€ en AE et 2 062 M€ en CP) ont été abondés au titre des reports de 2014 sur 2015, à hauteur de 28,61 M€ en AE et de 44,87 M€ en CP.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Ces montants ont par ailleurs été complétés par voie de fonds de concours et attributions de produits à hauteur de 10,57 M€ en AE/CP. Les fonds de concours se sont élevés pour le programme 123 à 0,37 M€ ; ils sont essentiellement composés de participations de l’Union européenne à l’assistance technique4 des programmes FEDER pour 0,22 M€ (AE/CP).
 
@@ -471,7 +454,6 @@ La participation du ministère des outre-mer au financement de cette provision a
 [^4]: 4 Assistance technique multirégionale FEDER A 23-02-2015 - JO 25-02-2015 5 FSE et FEDER
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION OUTRE-MER 19 -->
 
 Trois autres crédits de transfert influent sur   le programme 123 de manière moins importante :
 
@@ -482,7 +464,6 @@ Trois autres crédits de transfert influent sur   le programme 123 de manière m
 -Un décret de transfert de crédits d’un montant de 600 000 € en autorisations d’engagement (AE) et en crédits de paiement (CP), du programme 214 « Soutien de la politique de l’éducation nationale » de la mission« Enseignement scolaire » (200 000 € en AE/CP) et du programme 304 « Inclusion sociale, protection des personnes et économie sociale et solidaire » de la mission « Solidarité, insertion et égalité des chances » (400 000 € en AE/CP), à destination du programme 123 « Conditions de vie outre-mer » correspond au remboursement par les ministères des affaires sociales et de l’éducation nationale, d’une part, calculée au prorata des agents détachés par chacun de ces ministères, de la subvention exceptionnelle d’équilibre versée, au titre de l’année 2015, par le ministère des outre- mer à l’institut de formation aux carrières administratives, sanitaires et sociales (IFCASS) de Dieppe (décret n° 2015-1600  du 08-12-2015, JO du 09-12-2015).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les crédits du programme 123 ayant fait l’objet d’annulations en 2015 sont les suivants :
 
@@ -509,7 +490,6 @@ Aucune action de fongibilité asymétrique entre titres n’a été effectuée e
 Des redéploiements internes ont été effectués au cours de l’exercice 2015 afin d’optimiser les dotations au regard des rythmes de consommation inhérents à chaque dispositif, mais également en fonction des besoins exprimés par les services déconcentrés de l’Etat ou par son opérateur, LADOM.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION OUTRE-MER 21 -->
 
 ###### Programme 123 :
 
@@ -536,7 +516,6 @@ Le montant des charges à payer de fin d’exercice 2015 s’élève à 67,5 M�
 [^6]: 6 Charges à payer : il s’agit des charges qui ont donné lieu à service fait au cours de l’exercice mais qui n’ont pas été comptabilisées avant la clôture de celui-ci (dépenses non réglées aux fournisseurs au titre de l’année n).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 « Emploi outre-mer » et à 65,65 M€ pour le programme 123 « Conditions de vie outre-mer ». Le schéma de fin de gestion a arrêté un report de 20 M€ qui ne permettra pas de couvrir la totalité de ces charges au titre de l’exercice 2015.
 
@@ -566,7 +545,6 @@ A la fin de l’exercice 2015, le montant des charges à payer sur la ligne budg
 Cette situation s’explique par l’insuffisance de CP résultant du schéma de fin de gestion. Elle a été amplifiée par les arbitrages retenus par les RBOP pour le règlement de leurs factures : dans un contexte de fin de programme opérationnel (PO) européen, caractérisé par un fort risque de dégagement d’office, ils ont réservé les crédits disponibles au paiement des factures afférentes aux projets cofinancés par ces PO.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION OUTRE-MER 23 -->
 
 ###### Politique contractuelle
 
@@ -595,14 +573,12 @@ Les crédits du BOP SMA (Programme 138 emploi Outre-mer, action n° 2 aide à l�
 Les crédits correspondant aux FDC/ADP, ont été rattachés tardivement (décembre 2015) et font l’objet d’une demande de report. Il est en de même pour les AENE sous tranche fonctionnelle.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les taux de consommation des deux programmes, rapportés aux crédits ouverts dans le cadre du schéma de fin de gestion, atteignent un niveau de 99 % tant en AE qu’en CP. De fait, hors SMA, la quasi-totalité des crédits dégelés a été consommée. Les crédits résiduels portent sur des dépôts de dossiers hors délai de fin de gestion, ou excédant les montants disponibles.
 
 Enfin, certains dossiers de la réserve parlementaire dont le paiement n’a pu intervenir en 2015 font  l’objet d’une demande de report en 2016.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION OUTRE-MER 25 -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -639,7 +615,6 @@ La gestion des crédits de titre 2  du SMA a été marquée par une surconsommat
 La surconsommation a nécessité un ajustement des crédits disponibles en fin de gestion qui s’est traduit par la mobilisation des ressources mises en réserve (171 347 €), des ressources disponibles
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 « excédentaires » en CAS (174 347 €), et par l’ouverture de crédits à titre d’avance7 d’un montant de 2 156 327 €.
 
@@ -656,7 +631,6 @@ A périmètre constant, les montants des dépenses de fonctionnement (titre 3 - 
 [^7]: 7 Ouverture de crédits par décret n°2015-1545 du 27/11/2015. 8 Une mesure de correction technique a été opérée au PLF 2013 afin d’exclure du plafond d’emploi les volontaires du service civique qui y figuraient jusqu’alors. Ces derniers font toutefois l’objet d’un suivi financier particulier afin de garantir au mieux la contribution de LADOM à la maîtrise des dépenses publiques.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION OUTRE-MER 27 -->
 
 <!-- tableau id=p027-t205 pages=27 -->
 - **Titre** : Tableau n° 5 :  Evolution des dépenses de fonctionnement de la mission outre-mer
@@ -681,7 +655,6 @@ Le périmètre des interventions qui comprend onze dispositifs pour le programme
 [^9]: 9 Il est passé en 2013 de dix-huit à dix-sept dispositifs à la suite du transfert des crédits de l’agence de santé des îles Wallis et Futuna sur le programme 204 « Prévention sanitaire et offres de soins » du ministère chargé de la santé (25,9 M€ en AE/CP).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t205 pages=28 -->
 - **Titre** : Tableau n° 6 :  Evolution des crédits de titre 6 de la mission durant la période triennale 2013-2015
@@ -707,7 +680,6 @@ Les crédits d’intervention enregistrent une baisse significative sur le trien
 Les dépenses dites « de guichet » représentent 56% du total des CP consommés pour la mission outre-mer en 2015 et présentent une forte rigidité. Elles correspondent en effet à des droits ouverts aux  demandeurs remplissant les conditions requises dont l’opérateur et les services de l’Etat gestionnaires ne disposent, pas en droit, de moyens de les refuser.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION OUTRE-MER 29 -->
 
 <!-- tableau id=p029-t222 pages=29 -->
 - **Titre** : Tableau n° 7 :  Evolution des dépenses de guichet de la mission sur le triennal 2013-2015
@@ -738,7 +710,6 @@ Les trois principales dépenses discrétionnaires composant le programme 138 « 
 [^10]: 10 Dans un souci de rationalisation, l’ensemble des crédits dédiés à la formation professionnelle en mobilité des ultramarins a été regroupé, depuis la loi de finances pour 2015, au sein de la mission outre-mer, par transfert de crédits en provenance du ministère du travail en charge de la formation professionnelle.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t223 pages=30 -->
 - **Titre** : Tableau n° 8 :  Evolution des dépenses discrétionnaires  de la mission outre-mer sur le triennal 2013-2015 (en €)
@@ -768,7 +739,6 @@ Le dispositif spécifique d'allégement de charges12 a été créé en 1994 et a
 [^11]: 11 Le Pacte de responsabilité vise à abaisser le coût du travail grâce au crédit d'impôt compétitivité emploi (CICE) et à des allégements supplémentaires de charges sociales ciblées sur les très petites entreprises qui constituent 90% du tissu économique ultramarin. La loi de finances pour 2015 a ainsi porté à 7,5 % en 2015 puis à 9 % en 2016 - de la masse salariale éligible - le CICE pour ces entreprises. 12 Sa base juridique est l'article L. 752-3-2 du code de la sécurité sociale.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION OUTRE-MER 31 -->
 
 La loi de finances pour 2014 a amplifié le recentrage sur les plus bas salaires ; elle a également pris en compte la création du crédit d'impôt pour la compétitivité et l'emploi (CICE) :
 
@@ -795,7 +765,6 @@ Dans la même approche, l’impact des réductions budgétaires appliquées à c
 En première analyse, l’économie globale réalisée sur le triennal s’élève donc à 143 347 829 € ce qui représente 11,86% des crédits alloués en 2013.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 2.3.3.2 La réforme du dispositif de continuité territoriale
 
@@ -823,7 +792,6 @@ Il conviendra toutefois d’observer avec attention, au cours de l’exercice 20
 [^13]: 13 Pour les COM (notamment les territoires du Pacifique), plus encore que pour les DOM, le reste à charge pour un voyage vers la métropole est particulièrement élevé et représente une part majeure du prix du billet : dans les DOM, le reste à charge moyen oscille entre 300 et 500 € selon le DOM de départ, en revanche il dépasse les 1000 € pour les territoires du Pacifique.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION OUTRE-MER 33 -->
 
 #### 2.4 Les dépenses d’investissement
 
@@ -840,7 +808,6 @@ A ces dépenses d’infrastructures, s’ajoutent des dépenses d’équipement 
 Par rapport à 2014, les crédits d’investissement diminuent de 12,15% en AE mais augmentent de 11,2% en CP. L’augmentation observée pour les CP est conjoncturelle : en 2015, le BOP SMA a conservé l’intégralité de ses ressources. A la différence de 2014, aucun ajustement n’a été fait en fin de gestion au profit d’autres dispositifs de la mission outre-mer. Dès lors, il a été en capacité de payer les engagements pour lesquels un service avait été fait avant la date limite de fin de gestion.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t223 pages=34 -->
 - **Titre** : Tableau n° 11 :  Evolution des dépenses d’infrastructure de la mission
@@ -876,7 +843,6 @@ Source DGOM
 * : AE initiales + AE non disponibles car affectées sur tranches fonctionnelles
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION OUTRE-MER 35 -->
 
 Sur le triennal 2013-2015, les AENE enregistrent une progression notable de près de 158%. Elles sont liées au délai entre les études techniques et le démarrage des travaux. En  2015, trois opérations représentent 84% du montant des AENE (11,57 M€). Il s’agit d’opérations  pour lesquelles les études préalables ont été engagées pour des opérations de construction et de réhabilitation en Guyane, en Guadeloupe et à Mayotte (voir détail au paragraphe 2.8.2 - La gestion des AENE).
 
@@ -895,7 +861,6 @@ Au cours de l’exercice 2015, le ministère des outre-mer a mis à la dispositi
 [^14]: 14 Acquisition dans le courant du 4ème trimestre 2016 du système d’information GBCP permettant la gestion en comptabilité publique.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’ensemble des crédits s’est articulé autour de crédits de fonctionnement à hauteur de 16 721 287 € (en AE = CP) et de crédits d’intervention à hauteur de 58 487 708 € d’AE et 48 882 699 € de CP.
 
@@ -944,7 +909,6 @@ Le montant des dettes de l’opérateur LADOM s’élève à fin décembre 2015 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION OUTRE-MER 37 -->
 
 (1) les comptes 2015 ne sont pas arrêtés à ce jour. Les données présentées correspondent à une situation comptable au 18/02/2016 et sont susceptibles d’évoluer jusqu’à la clôture définitive. La direction du budget précise que les dettes contractées au titre de 2015 à l’égard des compagnies aériennes s’élèvent à 20,6 M€ au regard de la situation comptable en date du 18 mars 2016.
 
@@ -969,7 +933,6 @@ La DGOM indique qu’un plan d’action a été adopté afin de respecter ces ob
 -une remise à plat des processus comptables, - le recouvrement des créances,
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 -la mise en place vis-à-vis des collectivités régionales de conventions signées avant toutes actions avec un échéancier précis des versements15, - l’augmentation des ressources via le FSE, - un plan d’économie sur les frais de fonctionnement de l’Agence.
 
@@ -996,7 +959,6 @@ Le plan d’action pour 2016, visant le retour à l’équilibre des comptes de 
 [^15]: 15 En 2014, LADOM a reçu des subventions de la part des collectivités régionales des DOM d’un montant de 38,3 M€. Elle a de plus perçu une dotation de 7,5 M€ au titre du FSE.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION OUTRE-MER 39 -->
 
 ###### 2.5.2 Les effectifs sous plafond de LADOM
 
@@ -1026,7 +988,6 @@ Les dépenses fiscales attachées aux actions de la mission génèrent un montan
 Le nombre de dispositifs fiscaux comparé à l’exercice 2014 évolue de la manière suivante : le programme 123 « Conditions de vie outre-mer » compte vingt dispositifs générateurs de dépenses fiscales (contre dix-neuf  en 2014) tandis que le programme 138 « Emploi outre-mer » en compte six (contre sept en 2014), ce qui porte à un total de vingt-six,  le nombre de dépenses fiscales attachées à la mission outre-mer.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 2.6.1.1 Une légère tendance à la hausse
 
@@ -1053,7 +1014,6 @@ Cette économie de dépense résulte pour l’essentiel de la mesure de suppress
 En outre, dans le cadre du PLF 2015, cette dépense a été chiffrée à 377 millions d’euros (exécuté) pour l’année 2013 et évaluée à 310 millions d’euros pour les années 2014 et 2015.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION OUTRE-MER 41 -->
 
 ###### 2.6.2 Un dispositif fiscal difficile à appréhender
 
@@ -1072,7 +1032,6 @@ Par conséquent, la prévision de dépense fiscale ne peut être considérée co
 La Cour constate une nouvelle année consécutive, les imperfections des modèles prévisionnels de la dépense fiscale. Ainsi, les dépenses fiscales définitives des exercices 2012 et 2013 montrent respectivement pour les programmes 123 « Conditions de vie outre-mer » et 138 « Emploi outre-mer », des écarts aux prévisions initiales de 32,2% et 19,4% pour l’exercice 2012, de 23,7% et 2,1% pour l’exercice 2013. La direction de la législation fiscale explique ces écarts par la modification de la méthodologie de chiffrage prévisionnel pour le programme 138 « Emploi outre-mer », consécutive aux observations du comité d’évaluation des dépenses fiscales et des niches sociales dans son rapport de 2011 et par l’augmentation non anticipée du prix du pétrole dans les DOM pour le programme 123 « Conditions  de vie outre-mer ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Selon la direction du budget, pour l’exercice 2014, les écarts à la prévision initiale devraient être inférieures respectivement de 4,1% pour le programme 123 et de 3,4% pour le programme 123.
 
@@ -1091,7 +1050,6 @@ L’article 18 de la loi n° 2012-1558 du 31 décembre 2012 de programmation des
 [^16]: 16 Le plan d’évaluation du régime a fait l’objet d’un approuvé communautaire C(2015) 5375 final en date du 4 août 2015. 17 Depuis 2001, par souci de simplification, la Commission européenne a adopté des règlements qui permettent aux États membres d’accorder certaines catégories d’aides aux entreprises sans notification préalable lorsque celles-ci remplissent les critères prescrits. C’est dans ce cadre que l’État, les collectivités territoriales et les organismes publics peuvent utiliser le règlement général d’exemption par catégorie (RGEC) n° 651/2014, publié le 26 juin 2014. Ce règlement permet aux États membres d’adopter des régimes d’aides aux entreprises, sous réserve qu’ils contiennent une référence expresse au règlement et soient publiés sur internet.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION OUTRE-MER 43 -->
 
 Elle  porte sur les zones franches d’activité mises en œuvre, depuis 2010, en Guyane, à la Guadeloupe, à la Martinique et à La Réunion. Le rapport final est attendu pour le mois de juin 2016.
 
@@ -1110,7 +1068,6 @@ En outre, la démarche ne tient pas compte des emplois indirectement créés qui
 [^18]: 18 « Les dépenses fiscales, d'une part, et les réductions, exonérations ou abattements d'assiette s'appliquant aux cotisations et contributions affectées aux régimes obligatoires de base de sécurité sociale ou aux organismes concourant à leur financement, d'autre part, font l'objet d'une évaluation annuelle de leur efficience et de leur efficacité. Ces évaluations sont réalisées chaque année par cinquième des dépenses fiscales, réductions, exonérations ou abattements d'assiette et sur l'ensemble de ceux qui, aux termes du texte qui les a institués, cesseront de s'appliquer dans les douze mois. Ces évaluations sont transmises au Parlement. »
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Elle relève également le paradoxe qui consiste à suivre des indicateurs pour les deux programmes  budgétaires de la mission et à n’en suivre aucun pour des dépenses fiscales dont le montant est le double de celui des dépenses budgétaires.
 
@@ -1131,7 +1088,6 @@ Les restes à payer de la mission outre-mer s’élèvent à  1 589 M€ au 31 d
 [^19]: 19 Les restes à payer sont la différence entre les engagements juridiques souscrits sur l’exercice et les exercices passés (AE consommées sur exercice n + AE consommées sur exercices antérieurs) et les paiements de l’année en cours (CP consommés) sans considération du service fait. RESTES A PAYER = ∑(AE engagées jusqu’au 31/12/N) – ∑( CP consommés jusqu’au 31/12/N).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION OUTRE-MER 45 -->
 
 <!-- tableau id=p045-t193 pages=45 -->
 - **Titre** : Tableau n° 18 :  Evolution des restes à payer de la mission
@@ -1170,7 +1126,6 @@ Le montant des restes à payer au titre de la LBU est évalué à fin 2015 à 82
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - Politique contractuelle
 
@@ -1199,7 +1154,6 @@ Il s’agit d’AE principalement  destinées :
 -aux révisions de prix pour les marchés d’infrastructure en cours ;
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION OUTRE-MER 47 -->
 
 -aux évolutions et à la maintenance du système d’information LAGON du SMA;
 
@@ -1232,7 +1186,6 @@ Cette situation est conforme au schéma d’infrastructure du SMA établi lors d
 En 2015, le SMA a poursuivi son travail d’apurement des tranches fonctionnelles (TF) ; 32 opérations d’infrastructure, lancées avant 2015, ont ainsi été achevées. Le montant des AE affectées non engagées sous TF pour ces opérations est de 0,13M€. Ces AE n’ont pas fait l’objet d’une demande de recyclage auprès du contrôleur budgétaire et comptable ministériel. Les crédits ainsi libérés ont été bloqués par le CBCM conformément aux dispositions20 du décret du 7 novembre 2012.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### 2.9 La démarche de performance
 
@@ -1253,7 +1206,6 @@ Ainsi, pour l’indicateur de performance 138.2.2 « Taux d’insertion professi
 [^20]: 20 En cas de clôture d’une opération, seuls les engagements et affectations de l’année en cours sont rendus disponibles après un retrait, sauf exception autorisée par un arrêté du ministre chargé du budget.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION OUTRE-MER 49 -->
 
 Une première analyse des dépenses, au regard des objectifs respectifs  (LADOM a également pris en charge en 2014, 13 390 étudiants du passeport mobilité étude et 93 294 bénéficiaires du dispositif d’aide à la continuité territoriale), milite en faveur d’un indicateur  (ou sous-indicateur spécifique) permettant au responsable de la mission d’avoir une plus grande visibilité quant à l’optimisation des ressources affectées à l’insertion sociale et professionnelle des jeunes ultra-marins.
 
@@ -1277,7 +1229,6 @@ Dans le cadre des orientations interministérielles pour le triennal 2015-2017, 
 La première est la suppression de l’indicateur « coût moyen des passeports mobilité » de l’indicateur 3.1 et de l’objectif n°3 associé « Optimiser l’efficience des dispositifs favorisant la continuité territoriale ». Ce choix est justifié par la faible pertinence de cet indicateur : il s’agissait davantage d’un indicateur d’activité eu égard au fait que le ministère, à travers son opérateur LADOM, ne disposait pas de leviers d’action pour influer sur le prix des billets d’avion entrant dans le cadre du dispositif.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 La seconde suppression concerne le sous-indicateur relatif aux bonifications de prêts accordés par l’AFD aux collectivités territoriales, qui s’insérait dans l’indicateur n°2.1 « Montant de l’investissement généré par un euro de subvention du programme 123». Il était associé à l’objectif n° 2 « Accompagner les collectivités d’outre-mer dans leur action en faveur de l’aménagement et du développement durable ». La DGOM estime que ce sous-indicateur, était complexe à appréhender et ne reflétait pas de manière pertinente l’objectif  poursuivi par le ministère. Le sous-indicateur «Subventions d’investissement »,  qui permet de mieux en rendre compte est maintenu. Il voit toutefois  son périmètre légèrement modifié : les investissements mis en œuvre dans le cadre du fonds mahorais de développement économique, social et culturel (FMDESC) sortent du mode de calcul. En effet, ce dispositif conçu comme transitoire en fonction de la montée en puissance des prestations sociales à Mayotte ne donne plus lieu à engagement du ministère des outre-mer à compter de 2015.
 
@@ -1292,7 +1243,6 @@ Des travaux interministériels ont ainsi été engagés afin de créer un nouvel
 Dans la perspective du projet annuel de performance de 2017, la direction du budget pilote une démarche d’élaboration d’un indicateur synthétique par mission. Dans le principe, il devrait permettre d’offrir une vision synthétique et globale de l’activité des missions et être aisément compréhensible (Indicateur de Développement Humain, PIB par habitant, taux de scolarisation…). Pour le ministère des Outre-mer, il s’agirait de prendre en compte des dispositifs  aussi variés que le logement social, les exonérations de cotisations sociales, les contrats de plan  et de développement, le fonds exceptionnel d’investissement, l’emploi des jeunes, autant de  dispositifs qui ne revêtent ni les mêmes enjeux, ni les mêmes publics.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION OUTRE-MER 51 -->
 
 La démarche d’élaboration d’un indicateur synthétique qui représenterait la performance globale d’une mission peut paraître séduisante dans sa recherche de simplification, elle s’expose toutefois au risque d’écarter certains dispositifs majeurs gérés par les RPROG et donc de s’éloigner des objectifs de la LOLF21. De plus elle risque de mobiliser les services au détriment de la démarche de rationalisation et de fiabilisation déjà engagée avec les indicateurs existants.
 
@@ -1309,7 +1259,6 @@ Les données d’effectifs salariés sont en effet calculées en années décal�
 [^21]: 21 Une meilleure réflexion stratégique des responsables budgétaires et une meilleure information visant à renforcer le pouvoir de contrôle du Parlement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### 2.9.2.2 La mise en place de fiches-missions
 
@@ -1332,7 +1281,6 @@ Eu égard au caractère exceptionnel de l’année 2014, il a été décidé pou
 En outre, l’indicateur 1.2 « Durée moyenne de réalisation des opérations locatives » inscrit dans l’objectif n°1 du programme 123 « Mieux répondre au besoin de logement social » sera  supprimé en 2016 compte tenu des disparités observées entre territoires pour les diverses opérations immobilières  mais également pour des raisons de fiabilité.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION OUTRE-MER 53 -->
 
 ###### 2.9.3 Les résultats obtenus
 
@@ -1362,7 +1310,6 @@ Le tableau ci-après dresse les résultats en 2013, 2014 et 2015 pour les indica
 *Il s’agit de prévisions actualisées en cours de consolidation
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les résultats de performance de l’exercice 2015 n’étant pas connus, seule l’analyse de tendance peut être menée en s’appuyant sur les résultats de performance de l’exercice 2014.
 
@@ -1381,7 +1328,6 @@ S’agissant du programme 123, les résultats obtenus pour le sous-indicateur n�
 Le sous-indicateur n°2 « Taux de mobilité dans le parc social (en %) » atteint une valeur de 8,5% en 2014 qui demeure encore inférieure à la moyenne nationale de  9,7% pour la même année. Il confirme toutefois les progrès notables réalisés depuis 2013 où il avait atteint 6,8%.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION OUTRE-MER 55 -->
 
 ## 3 Les recommandations de la Cour
 
@@ -1398,7 +1344,6 @@ Quant à la préconisation relative à l’évaluation de l’efficacité des d�
 Enfin la dernière recommandation liée à la fiabilisation et au suivi des AENE est maintenue : en dépit des travaux entrepris par la DGOM visant à la mise à jour de ces engagements, le taux des AENE est en augmentation sur le triennal 2013-2015.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t238 pages=56 -->
 - **Titre** : Tableau n° 23 :  Suivi des recommandations de la NEB 2014

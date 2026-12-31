@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -112,7 +109,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Développement agricole et rural Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -139,7 +135,6 @@ Compte tenu de la réduction du chiffre d’affaires des entreprises agricoles, 
 L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour le programme 775 et de 68 539 813 € pour le programme 776.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -152,7 +147,6 @@ L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -176,7 +170,6 @@ L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -192,7 +185,6 @@ L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -208,7 +200,6 @@ L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -224,7 +215,6 @@ L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -251,7 +241,6 @@ Il faut noter comme nouvelle modalité d'intervention le dispositif des « proje
 Leur mise en place a débuté au cours de l'année 2015, encadrée par l'instruction technique DGPAAT/SDDRC/2015-124 du 10 février 2015 et s'est poursuivie en 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Développement et transfert en agriculture Programme n° 775 17 -->
 
 Conformément aux objectifs fixés cette instruction technique, les actions retenues pour les PPR ont été axées sur la diffusion de l'agro-écologie et en particulier sur le soutien à l'émergence et à l'animation de la dynamique GIEE. Sur les 20 PPR validés à l'issue de la campagne 2015, on peut distinguer la typologie suivante :
 
@@ -272,7 +261,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le
 INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -305,7 +293,6 @@ La cible 2017 qui était d'atteindre un résultat supérieur à 55 % a été ré
 L’objectif d’affecter plus de 60 % des effectifs financés par le programme 775 à des actions en faveur de l’agro-écologie traduit la volonté du ministère chargé de l’agriculture de mobiliser les moyens du programme au service du projet agro-écologique pour la France.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -344,7 +331,6 @@ L’objectif d’affecter plus de 60 % des effectifs financés par le programme 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -375,7 +361,6 @@ L’objectif d’affecter plus de 60 % des effectifs financés par le programme 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -396,7 +381,6 @@ L’objectif d’affecter plus de 60 % des effectifs financés par le programme 
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -417,7 +401,6 @@ L’objectif d’affecter plus de 60 % des effectifs financés par le programme 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -462,7 +445,6 @@ L'affectation de la recette a été effectuée à hauteur de 62 271 467 € pour
 - 72 948 551 € en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p024-t165 pages=24 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -489,7 +471,6 @@ Les financements mis en place via FranceAgriMer se ventilent sur les mesures sui
 Les financements mis en place via l'ASP portent sur le soutien à l’émergence et à l'animation de la dynamique GIEE à hauteur de 2 M€ en AE et en CP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -525,7 +506,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -575,7 +555,6 @@ Les chambres régionales d’agriculture ont bénéficié de 40 358 526 € en A
 - 12,65 % à la thématique « Anticipation et adaptation aux dynamiques globales de changement » ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 27 -->
 
 - 12,54 % à la thématique « Qualité et valorisation des produits » ;
 
@@ -620,7 +599,6 @@ Ce programme est mis en œuvre par l'intermédiaire de FranceAgriMer (FAM).
 À noter comme nouvelle modalité d'intervention, le dispositif des « projets pilotes régionaux » (PPR) qui a pour objectif de renforcer la cohérence des actions des différents acteurs du développement agricole et rural en région, de favoriser le décloisonnement entre les organismes conduisant des actions de développement agricole et rural en région, et notamment ceux relevant du CASDAR, en les mobilisant pour conduire en commun un projet concret de développement répondant à un enjeu d'intérêt régional, et en phase avec les objectifs stratégiques du PNDAR. Leur mise en place a débuté au cours de l'année 2015 et s'est poursuivie en 2016.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Conformément aux objectifs fixés par l'instruction technique, les actions retenues pour les PPR ont été axées sur la diffusion de l'agro-écologie et en particulier sur le soutien à l'émergence et à l'animation de la dynamique GIEE. Sur les 20 PPR validés à l'issue de la campagne 2015, on peut distinguer la typologie suivante :
 
@@ -670,7 +648,6 @@ Conformément aux objectifs fixés par l'instruction technique, les actions rete
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 29 -->
 
 Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
 
@@ -693,7 +670,6 @@ La fonction support du programme 775 couvre :
 - les frais relatifs à des actions de communication.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -709,7 +685,6 @@ La fonction support du programme 775 couvre :
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -736,7 +711,6 @@ En 2016, le programme a financé des actions de recherche à travers quatre vole
 - pour 19 % des dépenses, le programme d’expérimentation mis en œuvre par FranceAgriMer vise à renforcer l’efficacité économique des filières notamment en contribuant à la mise en place d’une politique de développement durable en appui au projet agro-écologique pour la France. Il comprend des actions d’expérimentations conduites dans les filières relatives aux protéagineux, fourrages séchés et cultures textiles, fruits et légumes, tabac, apicole, plantes à parfum aromatiques et médicinales, horticole, viti-vinicole et cidricole, lait, élevage ainsi que des actions en faveur de la production de données de référence à partir de réseaux de fermes dans le secteur de l’élevage. Il est conduit sous forme d’appels à projets par filière et d’un appel à projets régionalisé ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Recherche appliquée et innovation en agriculture RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 33 -->
 
 - pour 7 % des dépenses, des actions thématiques transversales (ATT), nouvelle modalité prévue par le PNDAR 2014-2020, visant à mieux coordonner les travaux conduits pour certaines thématiques prioritaires d’intérêt commun, et mise en œuvre pour la première fois en 2015. En 2016, deux ATT ont été conduites :
 
@@ -767,7 +741,6 @@ Les contrôles existent sous deux formes complémentaires : des contrôles dits 
 Les évaluations sont conduites par le CGAAER et par des consultants extérieurs. Elles peuvent porter sur des projets ou des programmes pluriannuels, sur les projets d’un organisme, ou de manière transversale sur une thématique financée par le programme. Ces évaluations se matérialisent par des rapports qui sont rendus publics, notamment à travers le site internet du ministère.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -776,7 +749,6 @@ Les évaluations sont conduites par le CGAAER et par des consultants extérieurs
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -812,7 +784,6 @@ La part des financements portant principalement sur des problématiques de déve
 La part des appels à projets impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT) progresse de 12,6 points par rapport à 2015pour atteindre73,6 % et dépasse de 17,6 points la prévision actualisée 2016. Cela traduit la qualité du travail collaboratif des RMT « nouvelle génération », agréés pour la période 2014-2018, sur les questions touchant aux modalités de soutien des projets « Innovation et partenariat ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -851,7 +822,6 @@ La part des appels à projets impliquant une unité mixte technologique (UMT) ou
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -882,7 +852,6 @@ La part des appels à projets impliquant une unité mixte technologique (UMT) ou
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -904,7 +873,6 @@ La part des appels à projets impliquant une unité mixte technologique (UMT) ou
 (*) y.c. FDC et ADP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -925,7 +893,6 @@ La part des appels à projets impliquant une unité mixte technologique (UMT) ou
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -968,7 +935,6 @@ L'affectation de la recette a été effectuée à hauteur de 68 539 813 € pour
 - 106 749 158 € en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 <!-- tableau id=p041-t165 pages=41 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -987,7 +953,6 @@ L'affectation de la recette a été effectuée à hauteur de 68 539 813 € pour
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p042-t161 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1023,7 +988,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1036,7 +1000,6 @@ Le montant des engagements non couverts par des CP au 31 décembre 2016 correspo
 - du programme « expérimentation » mis en œuvre par FranceAgriMer, qui se déroule sur un an et demi.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1084,7 +1047,6 @@ Les engagements et paiements se répartissent comme suit : 1 ) programmes pluria
 - programmes pluriannuels et annuels de développement agricole et rural : 39,54 M€ en AE. Ce mode de financement concerne les projets de recherche à moyen et long terme développés par les instituts techniques agricoles, coordonnés par l’ACTA, dont la qualification accordée par le ministère est revue tous les cinq ans. Le ministre chargé de l’agriculture approuve chaque année les opérations prévues par les instituts techniques agricoles et l’ACTA dans le cadre de leurs programmes pluriannuels. Il fixe le montant maximum de subventions accordées pour leur financement.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 - actions thématiques transversales (ATT) :4,68 M€ en AE. Il s’agit d’une mesure nouvelle prévue dans le programme national de développement agricole et rural (PNDAR) 2014-2020 et le contrat d’objectifs de l’ACTA 2014-2020, dont l’objet est de mieux coordonner les travaux conduits sur certaines thématiques prioritaires d’intérêt commun.
 
@@ -1117,7 +1079,6 @@ En 2016, cinq appels à projets ont été financés :
 - « recherche technologique pour la compétitivité et la durabilité des filières, de la production à la commercialisation » : il constitue une évolution de l’appel à projets « recherche finalisée » en ce qui concerne d’une part les thématiques, du fait d’une orientation plus marquée sur les questions technologiques (capteurs, outils d’aide à la décision, mesures…) et d’autre part, une ouverture au partenariat avec les instituts techniques agro-industriels afin de favoriser le décloisonnement des activités de recherche des instituts techniques agricoles et des instituts techniques agro-industriels. Une nouvelle modalité de projet a été introduite dans cet appel à projets (modalité B, dite « découverte », dans laquelle les projets se déroulent sur
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 18 mois ; cette modalité complète la modalité générale de projets A, dite « innovation », dont les projets se déroulent sur 3 ans et demi)  pour favoriser la prise de responsabilité de jeunes ingénieurs (moins de 40 ans), leur permettant de développer un sujet propre et leur donnant la possibilité d’exprimer rapidement leur capacité de recherche exploratoire et d’innovation de rupture ;
 
@@ -1151,7 +1112,6 @@ En 2016, cinq appels à projets ont été financés :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 47 -->
 
 <!-- tableau id=p047-t152 pages=47 -->
 - **Titre** : Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses de fonctionnement telle qu’elle aurait dû être réalisée :

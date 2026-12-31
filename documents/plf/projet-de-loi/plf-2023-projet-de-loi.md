@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # PROJET DE LOI DE FINANCES POUR 2023
 
@@ -161,7 +160,6 @@ errata: []
 # Exposé général des motifs
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 ## Orientations générales et équilibre budgétaire du projet de loi de finances pour 2023
 
@@ -184,7 +182,6 @@ L’inflation (au sens de l’IPC) s’établirait en 2022 à +5,3 % en moyenne
 L’inflation diminuerait en 2023, à +4,2 % en moyenne annuelle. Elle serait encore élevée en glissement annuel au début de l’année et refluerait ensuite progressivement, pour atteindre un niveau proche de +3  % à la fin 2023. Les prix de l’énergie ralentiraient après la forte hausse observée en 2022, ce qui refléterait la prolongation du bouclier tarifaire sur les prix du gaz et de l’électricité et le léger reflux du cours du pétrole prévu pour 2023, en cohérence avec les anticipations de marché. L’inflation sous-jacente serait stable en 2023, à +4,1 % : la hausse passée des prix des matières premières soutiendrait toujours l’inflation des produits alimentaires et manufacturés, avec un pic prévu au début 2023, alors que les prix des services resteraient dynamiques, dans le sillage de l’accélération des salaires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 9 -->
 
 ###### c. Malgré l’inflation élevée, le pouvoir d’achat serait préservé en 2022 et progresserait en 2023
 
@@ -205,7 +202,6 @@ Après avoir atteint un niveau inédit de 9,0 % du PIB en 2020, le déficit pub
 En 2023, le Gouvernement continuera de soutenir les ménages et les entreprises contre les conséquences de l’inflation. Le déficit public se maintiendrait à 5,0 % du PIB, malgré une croissance économique prévue (+1,0 %) plus faible que la croissance potentielle (+1,35 %). Cette stabilité du déficit public entre 2022 et 2023 serait due à des facteurs qui se compensent. En premier lieu, le Gouvernement continuerait de mettre en œuvre ses mesures de baisses de prélèvements obligatoires, notamment la première étape de la suppression de la CVAE, qui permettra de soutenir la compétitivité de nos entreprises. De plus, l’évolution spontanée des prélèvements obligatoires serait moins allante que l’activité, par symétrie à son fort dynamisme de 2022. A l’inverse, la quasi-disparition des dépenses de soutien d’urgence, encore élevées notamment en matière de santé en 2022 et la baisse des dépenses de relance, qui ont désormais dépassé leur pic, contribueraient à l’amélioration du déficit.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 ###### b. Un ratio de dépense publique hors crédits d’impôt qui continue de décroître, malgré les importantes mesures de soutien aux ménages et aux entreprises pour faire face à l’inflation
 
@@ -222,7 +218,6 @@ La trajectoire pluriannuelle dans laquelle s’inscrit le PLF 2023 est celle pr�
 L’écart de production, encore marqué en 2021 et 2022 (respectivement −2,4 % et −1,1 % du PIB potentiel) dans un contexte macroéconomique dégradé au niveau mondial, se résorberait progressivement à l’horizon 2027  : à partir de
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 11 -->
 
 2024, la croissance effective du PIB serait supérieure à la croissance potentielle. De ce fait, la variation conjoncturelle du solde public contribuerait au redressement des finances publiques entre 2021 et 2027 (+1,3 point de PIB potentiel).
 
@@ -241,7 +236,6 @@ Cette maîtrise de la dépense permettra, sans remettre en cause l’objectif de
 La maîtrise des dépenses publiques permettra la réduction du ratio de dette publique à partir de 2026, tout en laissant au Gouvernement des marges de manœuvre pour poursuivre la mise en œuvre de la baisse des prélèvements obligatoires.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 En 2021, le ratio d’endettement s’inscrirait à 112,8 % du PIB selon les chiffres publiés par l’Insee le 31 août 2022. Il connaîtrait une première baisse en 2022 et 2023 (à 111,5 % puis 111,2 % respectivement), en raison notamment de la vigueur de la croissance nominale en 2022 et sous l’effet des flux de créances venant réduire le ratio.
 
@@ -268,7 +262,6 @@ Le Gouvernement a par ailleurs pour objectif de baisser de 10 % le ratio entre,
 Les orientations pluriannuelles des finances publiques du Gouvernement, présentées par ailleurs dans le PLPFP, fixent l’objectif à moyen terme des administrations publiques à −0,4 % du produit intérieur brut potentiel.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 13 -->
 
 <!-- tableau id=p013-t146 pages=13 -->
 - **Titre** : Le déficit structurel serait réduit à 2,8 % du PIB potentiel en 2027 selon la trajectoire suivante :
@@ -307,7 +300,6 @@ Enfin, le solde des comptes spéciaux s’améliorerait de +0,4 Md€ par rappo
 En 2023, le solde budgétaire s’établirait à -158,5 Md€, en amélioration par rapport au révisé 2022 (+14,1 Md€), en raison de la normalisation progressive de la situation économique et sanitaire, qui conduit à une baisse des dépenses (-13,2 Md€) de l’État en 2023.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 Ainsi, les facteurs d’amélioration du solde résident notamment dans la disparition des crédits de la mission « Plan d’urgence contre la crise sanitaire » (-3,3 Md€), liée à l’extinction des dispositifs de crise, la baisse des crédits de la mission « Plan de Relance » (-8,6 Md€), et la disparition des crédits exceptionnels d’abondement du budget général au CAS PFE (-15,5 Md€), qui compense les mesures prises face à la montée des prix de l’énergie.
 
@@ -332,7 +324,6 @@ La définition de ce nouvel agrégat est fournie en annexe du présent exposé g
 Md€, CP, format 2023
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 15 -->
 
 Sur ce périmètre des dépenses de l’État, le montant des crédits est de 480 Md€ en 2023, en baisse (-10 Md€) par rapport au niveau 2022 issu de la loi de finances rectificative du 16 août 2022 qui a amplifié les mesures gouvernementales de soutien face à la hausse des prix de l’énergie.
 
@@ -359,7 +350,6 @@ En 2022, les recettes fiscales nettes sont, par rapport à la prévision de la L
 - La prévision réalisée au titre des autres recettes fiscales nettes ressort en hausse de +8,7 Md€, principalement en raison des effets de la réforme de la fiscalité locale, avec notamment un accroissement de recette dû aux rebudgétisations de la suppression progressive de la CVAE et de la taxe d’habitation sur résidence principale, en partie compensés par la prolongation du bouclier tarifaire électricité en 2023.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 En 2022, les recettes non fiscales s’élèveraient à 25,0 Md€, en plus-value de +1,3 Md€ par rapport à la LFR 1 pour 2022. Cette amélioration tient principalement au dynamisme des dividendes versés par les entreprises financières (+0,4 Md€) et des enchères carbone (+0,2 Md€). Les remboursements de prêts donnant lieu au paiement d’intérêts (+0,3 Md€) et l’actualisation des recettes issues des investissements réalisés dans le cadre des programmes d’investissement d’avenir (+0,2 Md€) contribuent également à la hausse des recettes non fiscales.
 
@@ -370,7 +360,6 @@ En 2023, les recettes non fiscales s’établiraient à 30,8 Md€, soit une ha
 En 2022, le solde des comptes spéciaux s’établirait à 0,8 Md€, soit une amélioration du solde de +0,9 Md€ par rapport à la LFI pour 2022 et de +0,4 Md€ par rapport à la LFR 1. Cette amélioration s’explique en partie par une moindre mobilisation des comptes spéciaux en faveur du financement des mesures de soutien, en lien avec l’amélioration du contexte sanitaire et économique. Cela s’illustre notamment par les moindres besoins du BACEA, améliorant le solde du compte de prêts et avances à divers services de l’État ou organismes gérant des services publics (+0,3 Md€). En outre, le remboursement anticipé de certains prêts, notamment par la Grèce, conduit à améliorer le solde du compte de concours financiers « Prêts à des États étrangers » (+0,6 Md€), malgré la hausse des dépenses actées en LFR 1 au titre de prêts réalisés en faveur de l’Ukraine. Ces améliorations sont en partie compensées par la dégradation du solde du compte d’affectation spéciale « Participations financières de l’État » de -0,8 Md€.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 17 -->
 
 En 2023, le solde des comptes spéciaux s’établirait à -3,5 Md€, soit une dégradation de -4,3 Md€ par rapport à 2022, qui s’explique principalement par la dégradation de -4,0 Md€ du solde du compte d’avances aux collectivités territoriales.
 
@@ -397,7 +386,6 @@ Le projet de loi de finances pour 2023 marque l’entrée en vigueur de l’esse
 Ainsi, à compter du PLF 2023, l’article liminaire de la loi de finances matérialise les écarts entre la trajectoire proposée et celle de référence adoptée dans la LPFP en vigueur, et contient en outre une prévision de dépenses considérées comme des dépenses d’investissements des administrations publiques, dont le champ exact est défini dans le rapport annexé de la LPFP. L’article d’équilibre des lois de finances distingue désormais les recettes et dépenses de fonctionnement et d’investissement. Les affectations de taxes sont désormais prévues par un nouvel article dédié relevant de la première partie de la loi de finances. Enfin, le contenu de la loi de finances est également complété par deux nouveaux États législatifs annexés portant respectivement sur les indicateurs de performance (état G) et sur la présentation de l’ensemble des moyens consacrés par l’État pour chacune des missions du budget général (état F)  : les crédits budgétaires, mais aussi les dépenses fiscales, les ressources affectées, les prélèvements sur recettes, ainsi que les crédits des comptes spéciaux concourant à la politique publique concernée.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 Ces dispositions concourent à améliorer l’information du Parlement, ainsi qu’à renforcer le principe d’universalité et l’effectivité du pilotage pluriannuel des finances publiques.
 
@@ -418,7 +406,6 @@ Enfin, les modalités ayant présidé à l’examen de la loi de règlement depu
 Depuis 2017, des baisses d’impôt significatives ont été décidées en faveur des entreprises. Ces baisses ont notamment concerné les impôts dits « de production » qui, plus élevés en France que dans la plupart des pays européens, pèsent sur la compétitivité des entreprises françaises, notamment les entreprises industrielles, et limitent l’attractivité du territoire. Conformément à l’engagement du Président de la République, le Gouvernement propose de poursuivre la baisse des impôts de production en supprimant la cotisation sur la valeur ajoutée des entreprises (CVAE). En cohérence avec la stratégie de maîtrise des finances publiques pour la période 2022-2027, la CVAE serait réduite de moitié en 2023 et totalement supprimée en 2024. Pour éviter tout effet de report, en particulier en défaveur du secteur industriel, le plafonnement de la contribution économique territoriale (CET) en fonction de la valeur ajoutée sera maintenu, et ajusté à due concurrence en 2023 puis 2024. La CVAE représente une charge fiscale de 8,3  Md€ pour les entreprises au titre de 2022 : la réforme se traduira, dès 2022, par un allègement des impôts de production pour les entreprises de 4 Md€ dès 2023.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 19 -->
 
 Depuis 2017, des baisses d’impôt d’une ampleur sans précédent ont également été décidées en faveur des ménages. Dans le contexte économique actuel, notamment marqué par une prévision d’inflation à 5,3  % en 2022, le Gouvernement entend protéger les ménages de toute hausse du niveau d’imposition de leurs revenus. Il est donc proposé d’indexer le barème de l’impôt sur le revenu applicable aux revenus de l’année 2022 dans les mêmes proportions que l’inflation, afin de maintenir un niveau d’imposition identique à revenus stables en euros constants. En l’absence d’une telle indexation, les impôts des Français auraient augmenté de l’ordre de 6,2  Md€. Par ailleurs la suppression de la contribution à l’audiovisuel public permet de soutenir le pouvoir d’achat de près de 23 millions de foyers à hauteur de 138 € par an en métropole et de 88 € par an pour les départements d’Outre-mer.
 
@@ -445,7 +432,6 @@ En cohérence, le volet fiscal du « bouclier tarifaire », mis en œuvre entr
 Afin de traduire l’engagement du Gouvernement en matière de lutte contre le changement climatique, la Première ministre a annoncé, le 27 août dernier, la création d’un fonds d’accélération de la transition écologique dans les territoires, aussi appelé « fonds vert », inscrit au projet de loi de finances 2023. Ce fonds, doté de 1,5 Md€ d’autorisations d’engagement pour l’année 2023, permettra de soutenir les projets des collectivités territoriales en faveur de la transition écologique. Il visera notamment à soutenir la performance environnementale des collectivités (rénovation des bâtiments publics des collectivités, modernisation de l’éclairage public, valorisation des biodéchets, etc.), l’adaptation des territoires au changement climatique (risques naturels, renaturation) et l’amélioration du cadre de vie (friches, mise en place des zones à faible émission, etc.). Il portera également le financement de la stratégie nationale pour la biodiversité à hauteur de 150 M€. Son originalité résidera également dans son fonctionnement : déconcentré, il s’adaptera aux besoins des territoires dans une logique de souplesse et de fongibilité.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 En parallèle, afin de renouveler le parc automobile français en favorisant des véhicules moins émetteurs de dioxyde de carbone et de polluants atmosphériques, des dispositifs d’aide à l’acquisition de véhicules moins polluants, notamment le bonus écologique et la prime à la conversion, ont été mis en place. S’agissant de la rénovation énergétique écologique, l’Agence nationale de l’habitat (Anah) verra ses moyens renforcés en 2023 pour la rénovation énergétique des logements privés, dans la continuité de l’effort inédit engagé par le Gouvernement.
 
@@ -472,7 +458,6 @@ Afin de faire face aux évolutions du marché du travail, le Gouvernement a mis 
 Enfin, un plan doté d’1,4 Md€ pour réduire les tensions de recrutement et accompagner les demandeurs d’emploi a été initié en septembre 2021 et se poursuit par le ciblage des besoins de formation des salariés de secteurs en transition et des demandeurs d’emploi de longue durée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 21 -->
 
 ###### b. Améliorer les conditions de vie des plus modestes
 
@@ -501,7 +486,6 @@ Enfin, en matière de protection de l’enfance, plusieurs chantiers prioritaire
 Conformément à la loi de programmation militaire (LPM) 2019-2025, les crédits alloués à la mission « Défense » augmentent de 3,0 Md€ en 2023 pour atteindre le niveau inédit de 43,9 Md€ en 2023. La LPM constitue un effort financier soutenu pour permettre aux armées de s’adapter à un contexte international stratégique dégradé et incertain, avec pour priorités l’investissement dans les équipements des forces, l’espace, le renseignement, le cyber, l’entretien des matériels (maintien en condition opérationnelle des aéronefs, en particulier). Conformément à la LPM, les crédits consacrés à l’innovation sont consolidés en 2023 à 1 Md€. Par ailleurs, les effectifs du ministère seront renforcés de 1 547 emplois et le déploiement de la nouvelle politique de rémunération des militaires (NPRM), engagé en 2021, s’achèvera en 2023 pour une LPM « à hauteur d’homme ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 La loi d’orientation et de programmation du ministère de l’intérieur (LOPMI) prévoit une augmentation inédite des moyens humains, juridiques, budgétaires et matériels, à hauteur de 15 Md€ supplémentaires sur 2023-2027 et de 8 500 postes créés au cours du quinquennat, avec pour triple objectif d’engager la transformation numérique du ministère, de rapprocher les services du citoyen et de mieux prévenir les crises futures. Une large part des moyens de la LOPMI est dédiée à la transformation numérique, en vue de renforcer la dématérialisation des démarches, les outils de travail en mobilité et les moyens d’investigation. De même, la présence de l’État sera renforcée dans les territoires, à travers la poursuite de la hausse des effectifs des forces de l’ordre et la consolidation de l’administration territoriale.
 
@@ -514,7 +498,6 @@ S’agissant des moyens de la justice, la hausse exceptionnelle des moyens dévo
 S’agissant de la suppression de la cotisation sur la valeur ajoutée, le présent projet de loi prévoit une compensation dynamique aux collectivités territoriales dès le 1er janvier 2023 des pertes de recettes induite par cette suppression par l’affectation d’une fraction de taxe sur la valeur ajoutée (TVA), égale à la moyenne de la CVAE perçue au titre des années 2020, 2021 et 2022. Par ailleurs, afin de maintenir l’incitation, pour les collectivités territoriales, à attirer de nouvelles activités économiques sur leur territoire, la dynamique annuelle de cette fraction de TVA sera affectée à un fonds national d’attractivité économique des territoires dont les modalités de répartition, tenant compte du dynamisme économique de leurs territoires respectifs, seront arrêtées à l’issue d’une concertation avec les collectivités locales.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 23 -->
 
 ##### Annexe : Application de la charte de budgétisation de la loi de programmation des finances publiques pour 2023-2027 au projet de loi de finances pour 2023
 
@@ -547,7 +530,6 @@ Dans le cadre de l’expérimentation de la recentralisation du revenu de solida
 Une mesure de périmètre de +389 M€ est positionnée sur la mission « Agriculture, alimentation, forêt et affaires rurales » au titre du dispositif transitoire d’exonération de cotisations patronales pour les travailleurs occasionnels (TO-DE). Un nouveau programme 381 « Allègements du coût du travail en agriculture » est créé pour porter les crédits budgétaires de compensation auprès de la Sécurité sociale du coût des allègements généraux concernant les travailleurs occasionnels du secteur agricole. Ce coût était auparavant compensé par l’affectation d’un montant de TVA en loi de financement de la Sécurité sociale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 Une mesure de périmètre de -264,5 M€ vient diminuer les crédits du programme 138 « Emploi outre-mer » de la mission « Outre-mer », au titre de l’évolution du mécanisme de compensation du bandeau maladie. Le « bandeau maladie » correspond à une baisse de -6 points de la cotisation maladie patronale pour les rémunérations inférieures à 2,5 SMIC, introduite au 1er janvier 2019. S’agissant des exonérations ciblées en outre-mer, le « bandeau maladie » est compensé par crédits budgétaires. Cette modalité de compensation ne correspond pas à la doctrine de compensation des dispositifs de réduction générale de cotisations sociales dont relève le « bandeau maladie ». Cette mesure vise donc à compenser le « bandeau maladie » par fraction de TVA, permettant ainsi de renforcer la cohérence et la lisibilité des relations financières entre l’État et la Sécurité sociale.
 
@@ -576,7 +558,6 @@ Une mesure de périmètre de +1,2 M€ est positionnée sur la mission « Déf
 Une mesure de périmètre de +2,5 M€ est positionnée sur la mission « Économie » au titre du transfert des activités de soutien à l’export de Natixis vers BPI Assurances export.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 25 -->
 
 Des mesures de périmètre sont enfin enregistrées sur l’estimation du retraitement du T3 CAS à intégrer dans le calcul du périmètre des dépenses de l’État pour un total de -5,4 M€, du fait de la prise en compte de l’entrée du Mobilier national en tant qu’opérateur et la sortie de l’Agence française anticorruption (AFA) du périmètre.
 
@@ -587,7 +568,6 @@ Des ajustements sont opérés sur la dotation globale de fonctionnement (DGF) et
 Enfin, une mesure de périmètre de -348 M€ sur le budget annexe « Contrôle et exploitation aériens » (BACEA) résulte d’une évolution des dispositions de la LOLF, consistant à distinguer au sein des budgets annexes les ressources et les charges budgétaires des ressources et des charges de trésorerie. Cette évolution conduit à sortir le remboursement de l’emprunt de la direction générale de l’aviation civile du périmètre budgétaire, avec un traitement équivalent des ressources liées à cette modalité de financement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances Exposé général des motifs PLF 2023 -->
 
 ## Évaluation des Recettes du budget général
 
@@ -628,7 +608,6 @@ Enfin, une mesure de périmètre de -348 M€ sur le budget annexe « Contrôl
 # Articles du projet de loi et exposé des motifs par article
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### PROJET DE LOI
 
@@ -645,7 +624,6 @@ Décrète :
 Le présent projet de loi, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’économie, des finances et de la et de la souveraineté industrielle et numérique et par le ministre délégué auprès du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, chargé des comptes publics, qui sont chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 29 -->
 
 ###### ARTICLE liminaire : Prévisions de solde structurel et de solde effectif de l’ensemble des administrations publiques de l’année 2023, prévisions d’exécution 2022 et exécution 2021
 
@@ -688,7 +666,6 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 (5) 3A champ constant, hors transferts entre administrations publiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ##### Exposé des motifs
 
@@ -717,7 +694,6 @@ La croissance potentielle retenue dans ce projet de loi de finances est cohéren
 Les incertitudes autour de ces prévisions sont particulièrement importantes. Les finances publiques sont très sensibles aux aléas sur les évolutions macroéconomiques et en particulier aux variations des prix de l’énergie, qui jouent fortement sur le coût des mesures mises en place pour protéger les Français, en premier lieu desquelles les boucliers tarifaires sur l’énergie.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 31 -->
 
 Le montant de dépenses des administrations publiques considérées comme des dépenses d’investissement au sens de l’article 1er de la LOLF repose sur la définition présentée dans le rapport annexé au projet de loi de programmation des finances publiques 2023-2027. La prévision retenue est construite sur l’agrégat et selon la méthodologie suivante : d’une part, les crédits budgétaires programmés sur la mission « Investir pour la France de 2030 », qui portent à la fois les mesures spécifiques de « France 2030 » et celles du 4e Programme d’investissements d’avenir (PIA4), soit 6,1 Md€ en PLF 2023 ; d’autre part, les crédits correspondant à titre prévisionnel à des « dépenses d’investissement » au sens du 5° du I de l’article 5 de la LOLF (crédits dits de « titre 5 » dans la nomenclature des charges budgétaires).
 
@@ -731,7 +707,6 @@ Le montant de dépenses des administrations publiques considérées comme des d�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ## PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
@@ -758,7 +733,6 @@ Le montant de dépenses des administrations publiques considérées comme des d�
 Cet article autorise la perception des impôts et produits existants pendant l’année 2023 et fixe les conditions de l’entrée en vigueur des dispositions de la présente loi qui ne comportent pas de date d’entrée en vigueur particulière.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 33 -->
 
 #### B – Mesures fiscales
 
@@ -826,7 +800,6 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (19) » ;
 
@@ -866,7 +839,6 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (24) «
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 35 -->
 
 <!-- tableau id=p035-t114 pages=35 -->
 | Base mensuelle de prélèvement | Taux proportionnel |
@@ -906,7 +878,6 @@ Le présent article prévoit également, pour les revenus perçus ou réalisés 
 Ces dispositions permettront de neutraliser les effets de l’inflation sur le niveau d’imposition des ménages. L’indexation du barème de l’IR sur le niveau de l’inflation hors tabac maintient en effet un niveau  d’imposition identique à revenus stables en euros constants.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 3 : Aménagement du prélèvement à la source de l'impôt sur le revenu
 
@@ -953,7 +924,6 @@ Ces dispositions permettront de neutraliser les effets de l’inflation sur le n
 (21) II. – Les dispositions du I s’appliquent aux revenus perçus à compter du 1er janvier 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 37 -->
 
 ##### Exposé des motifs
 
@@ -978,7 +948,6 @@ Afin de préserver les intérêts du Trésor, l’employeur étranger doit cepen
 Ces dispositions sont de nature à répondre aux difficultés rencontrées par les employeurs étrangers, en particulier les employeurs étrangers de salariés frontaliers résidents fiscaux français désireux de recourir de façon accrue au télétravail.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 4 : Aménagement du régime fiscal des grands événements sportifs
 
@@ -1019,7 +988,6 @@ Le maintien de ce régime nécessite par ailleurs les deux ajustements suivants�
 - une extension de son champ d’application aux sous-filiales dont les organismes chargés de l’organisation de compétitions sportives internationales détiennent plus de la moitié du capital par l’intermédiaire d’une chaîne de participation, dans la mesure où, comme les filiales directes de ces organismes, déjà concernées par ce régime, elles réalisent des opérations directement liées à l’organisation de la compétition ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 39 -->
 
 - une rationalisation de l’exonération de retenue à la source, qui ne doit s’appliquer qu’aux rémunérations de prestations de services, redevances et distributions perçues par les organisateurs de la compétition, à l’exclusion des entreprises tierces, tels que les partenaires commerciaux de ces organisateurs.
 
@@ -1028,7 +996,6 @@ En second lieu, le présent article permet le respect des engagements pris par l
 Dans le même objectif, le présent article étend l’exonération de participation de l’employeur à l’effort de construction (PEEC) prévue, dans le cadre des grands événements sportifs internationaux, par ce même article 1655 septies, à l’organisme désigné comme fournisseur officiel des services de chronométrage et de pointage pour les Jeux.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 5 : Suppression de la cotisation sur la valeur ajoutée des entreprises
 
@@ -1091,7 +1058,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (29) M. – Au I de l’article 1609 quinquies C, les mots : « et à la cotisation sur la valeur ajoutée des entreprises acquittées » sont remplacés par le mot : « acquittée » et les mots : « ces taxes » sont remplacés par les mots : « cette taxe. » ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 41 -->
 
 (30) N. – Au I de l’article 1609 nonies C, les mots : « et à la cotisation sur la valeur ajoutée des entreprises » sont supprimés et les mots : « ces taxes » sont remplacés par les mots : « cette taxe » ;
 
@@ -1150,7 +1116,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (57) R. – Après l’article 1647 B sexies, il est inséré un article 1647 B sexies A ainsi rédigé :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (58) « Art. 1647 B sexies A. - I. – Pour la généralité des entreprises, à l’exception de celles mentionnées aux II à V :
 
@@ -1201,7 +1166,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (81) « - les moins-values de cession d’éléments d’immobilisations corporelles et incorporelles, lorsqu’elles se rapportent à une activité normale et courante.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 43 -->
 
 (82) « 5. La valeur ajoutée des contribuables mentionnés au 2 est constituée par l’excédent du chiffre d’affaires défini au même 2 sur les dépenses de même nature que les charges admises en déduction de la valeur ajoutée en application du 4, à l’exception de la taxe sur la valeur ajoutée déductible ou décaissée.
 
@@ -1254,7 +1218,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (106) « a) D’une part, le chiffre d’affaires tel qu’il est défini au 1, majoré des rentrées sur créances amorties lorsqu’elles se rapportent au chiffre d’affaires défini au 1 ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (107) « b) Et, d’autre part, les services extérieurs mentionnés au 4 du I ; les charges financières, à l’exception des dotations aux amortissements et aux provisions ; les moins-values de cession de titres autres que les titres de participation et les pertes sur créances irrécouvrables lorsqu’elles se rapportent au chiffre d’affaires défini au 1.
 
@@ -1301,7 +1264,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (128) « 2. La valeur ajoutée est égale à la différence entre :
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 45 -->
 
 (129) « a) D’une part, le chiffre d’affaires tel qu’il est défini au 1, majoré :
 
@@ -1356,7 +1318,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (154) A. – Au 1° de l’article L. 56, dans sa rédaction résultant du 1° de l’article 6 de l’ordonnance n° 2022-883 du 14 juin 2022 relative au transfert à la direction générale des finances publiques de la gestion de la taxe d’aménagement et de la part logement de la redevance d’archéologie préventive, les mots : « de la cotisation sur la valeur ajoutée des entreprises prévue à l’article 1586 ter du code général des impôts et » sont supprimés et les mots : « du même code » sont remplacés par les mots : « du code général des impôts. » ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (155) B. – Après le mot : « montant », la fin du a bis de l’article L. 135 B est supprimée ;
 
@@ -1417,7 +1378,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (183) 1° Après les mots : « aux 1 et 2 du I bis du même article 1609 nonies C », sont insérés les mots : « et de la fraction du produit net de la taxe sur la valeur ajoutée mentionnée au XXIV de l’article X de la loi n° 2022-xxxx du xx décembre 2022 de finances pour 2023 » ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 47 -->
 
 (184) 2° Après les mots : « de ces mêmes impositions », la fin de la première phrase est ainsi rédigée : « et de la fraction du produit net de la taxe sur la valeur ajoutée mentionnée au XXIV de l’article X de la loi n° 2022-xxxx du xx décembre 2022 de finances pour 2023 constatés l’année précédente. »
 
@@ -1476,7 +1436,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (211) ii) Le deuxième alinéa est supprimé ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (212) iii) Au troisième alinéa, les mots : « et de cotisation sur la valeur ajoutée des entreprises » sont supprimés ;
 
@@ -1523,7 +1482,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (233) ii) Au a :
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 49 -->
 
 (234) - au deuxième alinéa, après les mots : « rectificative pour 2022 », sont insérés les mots : « et de la fraction de taxe sur la valeur ajoutée mentionnée au X de l’article X de la loi n° 2022-XXX du X décembre 2022 de finances pour 2023 » ;
 
@@ -1578,7 +1536,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (259) iii) Au cinquième alinéa, les mots : « ou à la modification de la fraction de cotisation sur la valeur ajoutée revenant » sont supprimés ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (260) b) Les cinquième et sixième alinéas du B sont supprimés ;
 
@@ -1641,7 +1598,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (289) A. - Au IV de l’article 59 :
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 51 -->
 
 (290) 1° Au A, l’année : « 2023 » est remplacée par l’année : « 2024 » ;
 
@@ -1684,7 +1640,6 @@ Dans le même objectif, le présent article étend l’exonération de participa
 (309) B. – Par dérogation au 6° du I de l’article 1586 du code général des impôts dans sa rédaction antérieure à la présente loi, la fraction de 47 % de la cotisation sur la valeur ajoutée des entreprises mentionnée au même 6° et versée au titre de 2023 est perçue au profit du budget général de l’État.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (310) C. – Les réclamations afférentes à la cotisation sur la valeur ajoutée des entreprises acquittée au cours des années 2022 et 2023 en application des A et B du présent XXV demeurent régies comme en matière d’impôts directs locaux.
 
@@ -1725,7 +1680,6 @@ S’agissant de la compensation aux collectivités de la perte de recettes indui
 Ainsi, pour les collectivités bénéficiant en 2022 de recettes de CVAE, une compensation correspondant à la moyenne de leurs recettes de CVAE des années 2020, 2021 et 2022 leur sera attribuée. La CVAE étant variable d’une année sur l’autre, cela justifie de se fonder sur une telle période de référence.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 53 -->
 
 Cette fraction de TVA sera divisée chaque année en deux parts :
 
@@ -1736,7 +1690,6 @@ Cette fraction de TVA sera divisée chaque année en deux parts :
 Enfin, le présent article prévoit une compensation aux régions de la perte de recettes des frais de gestion de CVAE dont elles bénéficient par l’institution d’une dotation budgétaire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 6 : Prorogation de la réduction des tarifs d'accise sur l'électricité
 
@@ -1761,7 +1714,6 @@ Ainsi, il est proposé de maintenir l’accise aux niveaux minimums permis par l
 L’intégration de la TCCFE dans l’accise n’affectera pas les ressources des collectivités locales. En effet, l’État maintiendra leurs recettes à travers les versements de la mission « Avances aux collectivités locales ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 55 -->
 
 ###### ARTICLE 7 : Adaptation du système fiscal aux exigences de la transition énergétique
 
@@ -1812,7 +1764,6 @@ L’intégration de la TCCFE dans l’accise n’affectera pas les ressources de
 (23) « Le preneur conserve l’autre exemplaire ainsi que les factures ou notes relatives aux prestations, jusqu’au 31 décembre de la cinquième année qui suit l’émission des factures.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (24) « Le preneur est solidairement tenu au paiement du complément de taxe si les mentions portées sur l’attestation s’avèrent inexactes de son fait. »
 
@@ -1875,7 +1826,6 @@ L’intégration de la TCCFE dans l’accise n’affectera pas les ressources de
 (53) C. – Le 2° de l’article L. 312-76 est ainsi rédigé :
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 57 -->
 
 (54) « 2° Elle est soumise au système communautaire d’échange de quotas de gaz à effet de serre dans l’Union. »
 
@@ -1912,7 +1862,6 @@ L’intégration de la TCCFE dans l’accise n’affectera pas les ressources de
 (70) « Cette convention prévoit l’obligation de l’établissement de crédit ou de la société de financement d’informer l’emprunteur, dans l’offre et le contrat de prêt sans intérêt, du montant de la réduction d’impôt correspondante.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (71) « IX. – Le bénéfice des dispositions du I est subordonné au respect du règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013, relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis. »
 
@@ -1951,7 +1900,6 @@ Le présent article procède ainsi :
 - à l’extension du bénéfice du dispositif d’étalement de l’imposition des aides prévu par l’article 42 septies du code général des impôts (CGI) aux sommes versées par des entreprises dans le cadre du dispositif des certificats d’économie d’énergie. En effet ces aides contribuent à financer des dépenses participant à un objectif global de transition écologique ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 59 -->
 
 - à l’actualisation et la rationalisation du champ d’application du taux réduit de la taxe sur la valeur ajoutée (TVA) de 5,5 % aux travaux de rénovation énergétique des logements ainsi que sur les travaux de pose, d’installation et d’entretien des infrastructures de recharge pour véhicules électriques dans les locaux d’habitation. La définition actuelle du périmètre des travaux de rénovation énergétique des logements éligibles au taux réduit de la TVA s’avère en effet peu lisible pour les opérateurs et apparaît obsolète au regard de l’évolution récente d’autres dispositifs de soutien à la transition énergétique (« éco-PTZ »). Cette rationalisation s’effectuera d’ici au 1er janvier 2024, avec la prise d’un arrêté après concertation avec les filières professionnelles concernées ;
 
@@ -1964,7 +1912,6 @@ Le présent article procède ainsi :
 - à l’ajustement de la réduction d’impôt dont bénéficient les établissements de crédit et les sociétés de financement en contrepartie de l’octroi d’un prêt à taux zéro en faveur des particuliers et des entreprises qui acquièrent, sous conditions de ressources et de domiciliation, un véhicule léger à faibles émissions (« PTZ mobilités »). Plus particulièrement, il précise les conditions et modalités d’utilisation de cette réduction d’impôt par les groupes fiscaux et place le dispositif sous encadrement de minimis afin d’assurer sa compatibilité avec le droit européen, afin d’assurer qu’il puisse produire tous ses effets à compter du 1er janvier 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 8 : Renforcement des incitations fiscales à l'utilisation d'énergie renouvelable dans les transports
 
@@ -2021,14 +1968,12 @@ Par ailleurs, à compter de 2024, le présent article propose de rehausser :
 - à 9,8 % l’objectif d’utilisation d’énergie renouvelable que les redevables doivent atteindre pour éviter l’imposition à cette taxe pour la catégorie fiscale des essences, soit une hausse de 0,3 point. Cette évolution est notamment portée par celle des biocarburants avancés, dont le minimum d’incorporation, introduit par la loi de finances pour 2021, est augmenté de 0,1 %, le solde pouvant être rempli par tout produit qui n’est pas en concurrence alimentaire (avancé ou non). À cet égard, il pourra notamment être rempli par une hausse de l’incorporation des égouts pauvres de deuxième extraction (EP2) et amidons résiduels dont le sur-plafond est augmenté de 0,1 % ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 61 -->
 
 - à 8,9 % l’objectif d’utilisation d’énergie renouvelable que les redevables doivent atteindre pour éviter l’imposition à cette taxe pour la catégorie fiscale des gazoles, soit une hausse de 0,3 point. Cette évolution est notamment portée par les biocarburants avancés, dont le minimum d’incorporation introduit par la loi de finances pour 2021, est augmenté de 0,1 %, le solde pouvant être rempli par tout produit qui n’est pas en concurrence alimentaire (avancé ou non). À cet égard, il pourra notamment être rempli par une hausse de l’incorporation des graisses et huiles usagées doubles-comptées, dont le plafond est augmenté de 0,1 % ;
 
 - à 1,5 % l’objectif d’utilisation d’énergie renouvelable que les redevables doivent atteindre pour éviter l’imposition à cette taxe pour la catégorie fiscale des carburéacteurs, soit une hausse de 0,5 point. Cette évolution pourra être portée par l’incorporation de tout produit qui n’est pas en concurrence alimentaire (avancé ou non).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 9 : Suppression de dépenses fiscales inefficientes
 
@@ -2081,7 +2026,6 @@ Par ailleurs, à compter de 2024, le présent article propose de rehausser :
 Conformément aux orientations de la loi de programmation des finances publiques présentée par le Gouvernement, le présent article rationalise la législation fiscale en supprimant des dépenses fiscales et des dispositifs fiscaux qui apparaissent aujourd’hui inefficients ou obsolètes.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 63 -->
 
 À cet effet, il est proposé d’abroger les six dépenses fiscales suivantes :
 
@@ -2100,7 +2044,6 @@ Conformément aux orientations de la loi de programmation des finances publiques
 Cinq de ces dépenses fiscales n’ont plus d’incidence budgétaire depuis plusieurs années.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 10 : Mise en œuvre du transfert du recouvrement de certaines impositions et amendes à la DGFiP
 
@@ -2153,7 +2096,6 @@ Cinq de ces dépenses fiscales n’ont plus d’incidence budgétaire depuis plu
 (24) 2° Après l’article L. 436-10 sont insérés des articles L. 436-11 à L. 436-13 ainsi rédigés :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 65 -->
 
 (25) « Art. L. 436-11. – La taxe est déclarée, liquidée et acquittée par le redevable à des dates déterminées par arrêté du ministre chargé du budget. La périodicité des déclarations et paiements est au plus mensuelle et au moins annuelle.
 
@@ -2208,7 +2150,6 @@ Cinq de ces dépenses fiscales n’ont plus d’incidence budgétaire depuis plu
 (50) a) Le 6° est ainsi rédigé :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (51) « 6° Pour les produits soumis à l’accise sur les énergies en application de l’article L. 312-2 du code des impositions sur les biens et services, autres que les charbons, les gaz naturels et l’électricité, tout changement de destination au sens de l’article L. 311-23 du même code qui intervient en méconnaissance des mesures déterminées en application de l’article L. 311-42 de ce code et qui est susceptible d’impliquer le paiement d’un complément d’accise ; »
 
@@ -2249,7 +2190,6 @@ Continuant la démarche d’unification du recouvrement des impositions par la 
 - de transférer à la DGFiP la gestion et le recouvrement de la taxe due par les employeurs de main-d’œuvre étrangère permanente, temporaire ou saisonnière, actuellement gérée par l’Office français de l’immigration et de l’intégration (OFII). Le dispositif est aménagé de façon à pouvoir être recouvré par la DGFiP en annexe à la déclaration de TVA ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 67 -->
 
 - de ratifier l’ordonnance du 22 décembre 2021 mentionnée ci-dessus. Cette ratification permettra d’éviter la complexité juridique résultant de la coexistence, dans les parties législatives du CIBS, du code des douanes et des autres codes affectés par la recodification, de dispositions de niveau réglementaire et de dispositions de niveau législatif ;
 
@@ -2262,7 +2202,6 @@ Continuant la démarche d’unification du recouvrement des impositions par la 
 - de ne plus prévoir le transfert des taxes gérées par le Centre national du cinéma et de l’image animée (CNC) à la DGFiP prévu au 1er janvier 2023.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 11 : Relèvement du taux de la contribution additionnelle aux primes ou cotisations afférentes aux conventions d'assurance applicable aux exploitations agricoles
 
@@ -2293,7 +2232,6 @@ Pour mettre en œuvre la réforme de la gestion des risques agricoles, à partir
 L’enveloppe de ressources nationales alimentant le FNGRA atteindra donc, en niveau, 375,5  M€ en 2023 et 415,5 M€ en 2027. Ces montants s’ajouteront à l’enveloppe annuelle de crédits européens du FEADER pour l’assurance-récolte, de 184,5 M€ en moyenne par an pour la programmation 2023 à 2027. Cela permettra d’atteindre un niveau de soutien public total de 560 M€ en 2023 et de 600 M€ - soit l’enveloppe maximale prévue pour le dispositif rénové d’assurance - à compter de 2025.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 69 -->
 
 #### II – RESSOURCES AFFECTÉES
 
@@ -2338,7 +2276,6 @@ L’enveloppe de ressources nationales alimentant le FNGRA atteindra donc, en ni
 (18) Les recettes réelles de fonctionnement correspondent aux opérations budgétaires comptabilisées dans les comptes de classe 7, à l’exception des opérations d’ordre budgétaires, et excluent en totalité les atténuations de produits et les produits des cessions d’immobilisations.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (19) Les recettes réelles de fonctionnement mentionnées au premier alinéa du présent III sont minorées des produits exceptionnels sur opérations de gestion, des mandats annulés sur exercices antérieurs ou atteints par la déchéance quadriennale, des subventions exceptionnelles et des autres produits exceptionnels, tels que constatés dans les comptes de gestion afférents à l’année 2021.
 
@@ -2359,7 +2296,6 @@ L’intégration des départements dans l’expérimentation à partir du 1er ja
 Conformément à l’article 43 de la loi de finances pour 2022, les dépenses de RSA seront prises en charge par le budget de l’État dès 2023. La compensation financière de la recentralisation s’opérera par la suspension du versement des ressources historiques et d’accompagnement qui ont été attribuées aux départements avec le transfert de cette compétence : fraction de taxe intérieure de consommation sur les produits pétroliers, les recettes du fonds de mobilisation départementale pour l’insertion et de la dotation de compensation péréquée ainsi qu’une fraction de 20  % des recettes annuelles de DMTO, cette fraction étant susceptible d’évoluer à la hausse, ou à la baisse, en fonction du produit annuel de cette taxe.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 71 -->
 
 Si le montant de la reprise des ressources mentionnées précédemment ne suffit pas à couvrir le droit à compensation de l’État, il est procédé à une réfaction de la dotation globale de fonctionnement calculée par la différence entre les dépenses de RSA constatées au cours des trois années précédant le transfert, inflation et masse salariale comprises, et le montant pour l’année 2022 des ressources récupérées pour compenser ce transfert.
 
@@ -2378,7 +2314,6 @@ Au titre du gage en 2023, les parts régionales et départementales de la dotati
 Le III du présent dispositif précise les modalités de minoration des variables d’ajustement pour 2023. Dans un souci d’équité , comme en 2021 et en 2022, la minoration des variables d’ajustement est effectuée au prorata des recettes réelles de fonctionnement de leurs bénéficiaires.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 13 : Réforme du dispositif de remboursement des frais de garde, du dispositif de compensation des frais de protection fonctionnelle des élus et de la dotation particulière relative aux conditions d’exercice des mandats locaux
 
@@ -2421,7 +2356,6 @@ Dans son article 91, elle prévoit la mise en place d’un dispositif de rembour
 Dans son article 104, la loi susmentionnée prévoit un dispositif de compensation des frais engagés par les communes de moins de 3 500 habitants pour la souscription de contrats d’assurance visant à couvrir les coûts liés à l’obligation de protection fonctionnelle à l’égard du maire et des élus. Cette dotation est actuellement versée sous la forme de la dotation budgétaire prévue à l’article 260 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Cette dotation, versée à l’ensemble des communes de moins de 3 500 habitants, suscite chaque année la création manuelle par les préfectures de près de 32 000 engagements juridiques, pour des montants individuels limités. Le présent article transforme cette dotation budgétaire en majoration de la DPEL, ce qui permet de verser cette compensation liée à l’exercice des mandats locaux sous la forme d’un prélèvement sur recettes, qui ne nécessite pas la création d’engagements juridiques. Le barème de la compensation ne sera pas modifié et le montant de la majoration correspond aux crédits prévus en 2022 pour cette dotation budgétaire. Le versement de la dotation sera ainsi grandement facilité, à coût constant pour l’État et sans impact sur les montants versés aux communes.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 14 : Évaluation des prélèvements opérés sur les recettes de l'État au profit des collectivités territoriales
 
@@ -2466,7 +2400,6 @@ Dans son article 104, la loi susmentionnée prévoit un dispositif de compensati
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 75 -->
 
 ##### Exposé des motifs
 
@@ -2487,7 +2420,6 @@ Parallèlement, la dotation globale de fonctionnement est stabilisée.
 Le versement au titre du fonds de mobilisation départemental pour l’insertion (FMDI) dévolu au département des Pyrénées-Orientales diminue également de -6,6 M€, en raison de la recentralisation du revenu de solidarité active.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 #### B – Impositions et autres ressources affectées à des tiers
 
@@ -2581,7 +2513,6 @@ Le versement au titre du fonds de mobilisation départemental pour l’insertion
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (2) II. – Le tableau du I de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est ainsi modifié :
 
@@ -2594,7 +2525,6 @@ Le versement au titre du fonds de mobilisation départemental pour l’insertion
 (6) 3° A la quatorzième ligne, le montant : « 11 250 » est remplacé par le montant : « 12 000 » ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 83 -->
 
 (7) 4° A la seizième ligne, le montant : « 172 060 » est remplacé par le montant : « 193 234 » ;
 
@@ -2667,7 +2597,6 @@ Article L. 6331-50 du code du travail France compétences 61 400
 (40) a) Le 6° est abrogé ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (41) b) Le 9° est complété par un alinéa ainsi rédigé :
 
@@ -2698,7 +2627,6 @@ Dans le cadre du budget 2023, les ressources affectées et plafonnées augmenten
 - d’autre part, de l’augmentation de la somme des plafonds de près de 1 569,8 M€ afin d’accompagner l’évolution des missions des agences concernées ou de tirer les conséquences d’une modification de leurs modalités de financement.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 85 -->
 
 ###### ARTICLE 16 : Prise en charge par Action Logement d’une partie des contributions des bailleurs sociaux au financement des aides à la pierre
 
@@ -2717,7 +2645,6 @@ Cet allègement des cotisations des bailleurs sociaux à la CGLLS participe de l
 Dans ce contexte, cet article reconduit pour 2023 la réduction du montant des cotisations CGLLS des bailleurs affecté au FNAP ainsi que la modification du dispositif de modulation des cotisations, afin de les réduire d’un montant de 300 M€. Dans l’attente de la prochaine convention quinquennale 2023-2027 entre l’État et Action Logement dans le cadre de laquelle la question du financement des aides à la pierre constituera un enjeu important, cet article prévoit symétriquement la prorogation pour une année supplémentaire de la contribution à due concurrence d’Action Logement au financement des aides à la pierre.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 #### C – Dispositions relatives aux budgets annexes et aux comptes spéciaux
 
@@ -2734,7 +2661,6 @@ Le 3° du I de l’article 34 de la même loi organique prévoit que « la loi d
 En conséquence, l’objet de cet article est de confirmer pour 2023 les affectations résultant des lois de finances antérieures, sous réserve des dispositions de la présente loi.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 87 -->
 
 ###### ARTICLE 18 : Fixation pour 2023 de la fraction du produit de la taxe sur la valeur ajoutée transférée au compte de concours financiers "Avances à l'audiovisuel public"
 
@@ -2747,7 +2673,6 @@ Le présent article fixe la fraction du produit de taxe sur la valeur ajoutée (
 Il est proposé d’affecter pour 2023 une fraction de TVA de 3 815,7 M€ aux recettes du compte de concours financiers, montant correspondant au niveau des dépenses portées par ce compte de concours financiers en faveur des entités de l’audiovisuel public. Ce montant est en augmentation de +114,4 M€ par rapport au montant prévu en loi de finances initiale pour 2022 et de +130,7 M€ par rapport au montant 2022 tel que prévu par la LFR1 pour 2022 après neutralisation de plusieurs effets fiscaux liés à la suppression de la contribution à l’audiovisuel public.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 19 : Modification du périmètre du compte de concours financiers « Avances à divers services de l'État ou organismes gérant des services publics »
 
@@ -2764,7 +2689,6 @@ Il est proposé d’affecter pour 2023 une fraction de TVA de 3 815,7 M€ aux
 Le réaménagement du compte de concours financiers « Avances à divers organismes de l’État ou organismes gérant des services publics » entend clarifier, conformément au cadre posé par l’article 24 de la loi organique n°  2001-692 du 1er août 2001 relative aux lois de finances, la distinction entre les programmes d’avances et de prêts du Trésor. Le compte de concours financiers ayant vocation à accueillir aussi bien des programmes de prêt, de durée supérieure à deux ans, que des programmes d’avances, de durée inférieure à deux ans, il convient d’en faire évoluer l’intitulé afin de traduire cette évolution. Le compte de concours financiers pourra ainsi accueillir des programmes de prêts permettant de répondre aux nouveaux besoins des opérateurs. Ce réaménagement facilitera l’octroi à l’opérateur France AgriMer de nouveaux prêts au titre du préfinancement des marchés de denrées alimentaires passés dans le cadre de la nouvelle programmation pluriannuelle du Fonds Social Européen (FSE+). Il permettra ainsi de sécuriser l’approvisionnement des associations d’aide alimentaire qui interviennent auprès des publics les plus précaires jusqu’à la fin de la programmation 2021-2027.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 89 -->
 
 ###### ARTICLE 20 : Actualisation de la définition du budget annexe « Contrôle et exploitation aériens » prévue à l’article 125 modifié de la loi de finances pour 1991
 
@@ -2791,7 +2715,6 @@ L’ordonnance instituant le CIBS avait en outre modifié partiellement l’arti
 Parachevant ainsi l’ensemble de cette réforme, le présent article permet de consolider, aux plans juridique et budgétaire, la définition et le périmètre du budget annexe « Contrôle et exploitation aériens ».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 21 : Suppression du compte de commerce "Renouvellement des concessions hydroélectriques"
 
@@ -2806,7 +2729,6 @@ Le présent article a pour objet la suppression du compte de commerce « Renouv
 Des crédits seront ouverts sur le programme 174 pour couvrir d’éventuels frais engagés par l’État au titre du renouvellement des concessions hydroélectriques. Les recettes tirées notamment du remboursement par les concessionnaires sortants des frais d’expertise et de contre-expertise engagées par l’État seront reversées au budget général.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 91 -->
 
 ###### ARTICLE 22 : Modification du compte de commerce « Approvisionnement de l’État et des forces armées en produits pétroliers, biens et services complémentaires »
 
@@ -2843,7 +2765,6 @@ Le présent article a pour objet d’adapter l’article 71 de la loi n° 84-12
 Cette transformation doit permettre aux armées de consommer moins, et d’évoluer d’un paradigme dans lequel les énergies fossiles assurent la très large majorité de l’énergie utilisée pour la mobilité vers un modèle qui intègre les énergies alternatives.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 #### D. - Autres dispositions
 
@@ -2868,7 +2789,6 @@ Enfin, le présent article procède à d’autres mesures de périmètre visant 
 Au total, les recettes de TVA affectées à la sécurité sociale représenteraient 61,24 Md€ en 2023.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 93 -->
 
 ###### ARTICLE 24 : Versement au budget général du solde du Fonds de stabilisation des changes et suppression du fonds
 
@@ -2881,7 +2801,6 @@ Au total, les recettes de TVA affectées à la sécurité sociale représenterai
 Le Fonds de stabilisation des changes a été créé par l’article 3 de la loi monétaire du 1 er octobre 1936 afin d’intervenir sur le marché des changes et ainsi réguler la valeur de la monnaie nationale par rapport aux autres monnaies. Il était doté d’une partie des réserves publiques en devises et en or afin d’effectuer ces opérations. Le fonds permettait ainsi d’acheter des francs en cas de dépréciation afin de maintenir son cours ou d’acheter des devises étrangères si la monnaie nationale s’appréciait trop. La loi a confié la gestion du Fonds à la Banque de France. Depuis l’entrée en vigueur de la monnaie unique, ce fonds est devenu obsolète et il n’a plus été mouvementé depuis 1999. Toutefois, le Fonds continue de retracer les encaissements des intérêts versés par la Banque de France et il est constaté un solde de 10 M€ au 31 décembre 2021, sans que ce solde ne soit mobilisé ou mobilisable. Il convient donc de reverser ce solde de 10 M€ au budget l’État. En conséquence, le Fonds n’ayant plus d’objet, il est procédé à l’abrogation de l’article 3 de la loi monétaire du 1er octobre 1936 l’ayant créé.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 25 : Évaluation du prélèvement opéré sur les recettes de l'État au titre de la participation de la France au budget de l'Union européenne (PSR-UE)
 
@@ -2902,7 +2821,6 @@ Le PSR-UE est évalué en fonction des prévisions de recettes et de dépenses d
 S’agissant des dépenses, l’estimation est fondée sur les crédits de paiement inscrits dans le projet de budget 2023 présenté par la Commission le 7 juin 2022, rehaussés du montant prévu au titre de la réserve d’ajustement au  Brexit, conformément à l’accord trouvé sur ce texte entre le Conseil et le Parlement européen le 17 juin 2021. S’agissant des recettes, les montants des ressources assises sur la TVA, le revenu national brut et les déchets plastiques non recyclés, reposent sur les données prévisionnelles de la Commission européenne issues du comité consultatif des ressources propres de mai 2022. Les différents mécanismes de corrections, qu’il s’agisse de ceux introduits pour la ressource plastique ou des corrections forfaitaires sur les contributions de l’Autriche, de l’Allemagne, du Danemark, des Pays-Bas et de la Suède, sont intégrés à l’estimation. Celle-ci intègre enfin l’hypothèse que le Royaume-Uni s’acquittera de ses obligations financières, ainsi que le prévoit l’accord de retrait entré en vigueur le 31 janvier 2020.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 95 -->
 
 ### TITRE II : DISPOSITIONS RELATIVES À L’ÉQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -2937,7 +2855,6 @@ S’agissant des dépenses, l’estimation est fondée sur les crédits de paiem
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 * Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
 
@@ -2988,7 +2905,6 @@ S’agissant des dépenses, l’estimation est fondée sur les crédits de paiem
 (11) 4° Le plafond de l’encours total de dette autorisé pour le budget annexe « Contrôle et exploitation aériens » pour 2023 est fixé à 2,35 milliards d’euros.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 97 -->
 
 (12) Le plafond de l’encours total de dette autorisé pour le budget annexe « Publications officielles et information administrative » pour 2023 est fixé à 0 euro.
 
@@ -3017,7 +2933,6 @@ Le tableau présente les évaluations du besoin de financement de l’État et p
 En 2023, le besoin de financement s’établit à 305,5 Md€. Il comprend les amortissements de dette à moyen et long termes, pour un montant prévisionnel total de 151,6 Md€ en valeur nominale, ainsi que l’indexation du capital des titres indexés sur l’inflation arrivant à échéance (4,9 Md€). Le déficit à financer est de 158,5 Md€. L’amortissement des dettes reprises représente 3,1 Md€. Les autres besoins de trésorerie (-12,6 Md€) se composent de décaissements au titre des programmes d’investissements d’avenir (1,3 Md€) et de l’annulation des opérations budgétaires sans impact en trésorerie (-13,9 Md€), soit principalement la neutralisation de la provision annuelle pour indexation du capital des titres indexés, inscrite en dépense dans le déficit budgétaire à financer alors qu’elle ne génère pas de besoin en trésorerie.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 Les ressources de financement proviennent principalement des émissions nouvelles de dette à moyen et long termes nettes des rachats (270,0 Md€), une contribution du compte du Trésor (18 Md€), une hausse des emprunts de court terme (10,4 Md€) et de la dotation de la caisse de la dette publique consacrée à l’amortissement de la dette Covid (6,6 Md€). Le besoin de financement sera couvert à titre subsidiaire par d’autres ressources, dont le supplément d’indexation reçu à la réémission de titres indexés (estimé à 0,5 Md€).
 
@@ -3028,7 +2943,6 @@ Le III de l’article fixe le plafond autorisé des emplois pour 2023, exprimé 
 Le IV de l’article précise, enfin, les modalités d’utilisation des éventuels surplus de recettes constatés par rapport aux évaluations de la présente loi de finances, en prévoyant l’affectation par principe de ces surplus à la réduction du déficit budgétaire.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 99 -->
 
 ## SECONDE PARTIE : MOYENS DES POLITIQUES PUBLIQUES ET DISPOSITIONS SPÉCIALES
 
@@ -3051,7 +2965,6 @@ Les tableaux de comparaison, par mission et programme, des crédits ouverts en 2
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la discussion des crédits du budget général donne lieu à un vote par mission ; les votes portent à la fois sur les autorisations d’engagement et sur les crédits de paiement.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 28 : Crédits des budgets annexes
 
@@ -3064,7 +2977,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des budgets annexes sont votés par budget annexe.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 101 -->
 
 ###### ARTICLE 29 : Crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -3079,7 +2991,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des comptes spéciaux sont votés par compte spécial.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 #### B. - Données de la performance
 
@@ -3094,7 +3005,6 @@ Le 4° bis de l’article 34 de la loi organique du 1er août 2001 relative aux 
 En conséquence, l’objet de cet article est de renvoyer à l’État G qui regroupe l’ensemble des objectifs et indicateurs présentés dans le cadre des projets annuels de performances (PAP) pour 2023 annexés à la présente loi.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 103 -->
 
 #### II – AUTORISATIONS DE DÉCOUVERT
 
@@ -3111,7 +3021,6 @@ Les autorisations de découvert au titre des comptes de commerce et des comptes 
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les découverts sont votés par compte spécial.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 #### III. – PLAFONDS DES AUTORISATIONS D'EMPLOIS
 
@@ -3159,7 +3068,6 @@ Il résulte principalement du renforcement des moyens dédiés :
 - à l’éducation nationale et à la jeunesse : création de 2000 emplois.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 105 -->
 
 Le schéma d’emplois prévu pour 2023 contribue à hauteur de +4 617 ETPT à l’évolution des plafonds annuels d’autorisations d’emplois.
 
@@ -3178,7 +3086,6 @@ Les plafonds annuels d’autorisation d’emplois augmentent au total de +19 36
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les plafonds des autorisations d’emplois font l’objet d’un vote unique.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 33 : Plafonds des emplois des opérateurs de l'État
 
@@ -3275,7 +3182,6 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ##### Exposé des motifs
 
@@ -3296,7 +3202,6 @@ Cette évolution intègre :
 - l’effet en année pleine du schéma d’emploi de l’année 2022 (-1 071 ETPT).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 109 -->
 
 ###### ARTICLE 34 : Plafonds des emplois des établissements à autonomie financière
 
@@ -3322,7 +3227,6 @@ Les EAF sont des établissements et organismes de diffusion culturelle ou de rec
 Comme en 2022, ce plafond s’applique aux seuls agents de droit local recrutés à durée indéterminée. Le plafond d’emplois des EAF pour 2023 est maintenu au niveau de 2022.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 35 : Plafonds des emplois des autorités publiques indépendantes
 
@@ -3360,7 +3264,6 @@ Le présent article fixe, pour 2023, des plafonds couvrant l’ensemble des empl
 Les plafonds des autres entités sont stables par rapport à 2022.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 111 -->
 
 #### IV. - REPORTS DE CRÉDITS DE 2022 SUR 2023
 
@@ -3391,7 +3294,6 @@ L’article 15 de la loi organique relative aux lois de finances (LOLF) prévoit
 En outre, à compter du projet de loi de finances pour 2023, avec l’entrée en vigueur de la loi organique n° 2021-1836 relative à la modernisation de la gestion des finances publiques, le montant total des crédits de paiement ainsi reportés ne peut excéder 5 % des crédits ouverts par la loi de finances de l’année.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 Le présent article fixe la liste des programmes bénéficiant d’une exception au plafond de 3  % des crédits initiaux. Il est ainsi proposé de déroger à ce plafond pour les neuf programmes suivants :
 
@@ -3414,7 +3316,6 @@ Le présent article fixe la liste des programmes bénéficiant d’une exception
 - « Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19 » de la mission « Prêts et avances à des particuliers ou à des organismes privés », compte tenu de la réflexion sur les outils de soutien aux entreprises dans le contexte de la hausse des prix de l’énergie.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 113 -->
 
 ### TITRE II: DISPOSITIONS PERMANENTES
 
@@ -3437,7 +3338,6 @@ L’octroi de la présente garantie s’inscrit dans le cadre de l’allocation 
 En autorisant la garantie de l’État, le présent article vise à permettre la mobilisation du prêt de la Banque de France en faveur de cette action.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 38 : Transfert des missions de soutien au commerce extérieur anciennement confiées à Natixis
 
@@ -3488,7 +3388,6 @@ En autorisant la garantie de l’État, le présent article vise à permettre la
 (23) 2° Au 4° de l’article L. 612-3, les mots : « d’assurance-crédit à l’exportation bénéficiant de la garantie de l’État, mentionnées au chapitre II du titre III du livre IV du code des assurances  » sont remplacés par les mots : « réalisées pour le compte de l’État par l’organisme mentionné au premier alinéa de l’article L. 432-2 du code des assurances ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 115 -->
 
 (24) III. – Au I de l’article 119 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005, la phrase : « La Caisse française de développement industriel est chargée par l’État d’émettre et de gérer ces garanties publiques sous son contrôle, pour son compte et en son nom. » est supprimée.
 
@@ -3539,7 +3438,6 @@ En autorisant la garantie de l’État, le présent article vise à permettre la
 (47) VI. – Les dispositions des deuxième et troisième alinéas de l’article L. 432-3 ainsi que celles des articles L. 432-4 et L. 432-4-1 du code des assurances s’appliquent aux missions qui incombent au titre du V du présent article à l’organisme mentionné au premier alinéa de l’article L. 432-2 du même code.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (48) La convention mentionnée au premier alinéa de l’article L. 432-4 du code des assurances emporte également mandat à l’organisme mentionné au premier alinéa de l’article L. 432-2 du même code d’assurer le versement des prêts, dons, avances et l’encaissement des remboursements, de procéder à toutes opérations de maniement des fonds issus de son activité assurée au nom et pour le compte de l’État, de procéder à des opérations de gestion courante et de déléguer tout ou partie de ses missions à des entités de son groupe d’appartenance.
 
@@ -3562,7 +3460,6 @@ En autorisant la garantie de l’État, le présent article vise à permettre la
 (57) X. – L’article 41 de la loi n° 97-1239 du 29 décembre 1997 de finances rectificative pour 1997 est abrogé.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 117 -->
 
 ##### Exposé des motifs
 
@@ -3591,7 +3488,6 @@ Le V assure ensuite le transfert des différentes missions non-assurantielles de
 \3. Les avances remboursables à l’industrialisation de technologies militaires consenties (dites « Article 90 »). La procédure de soutien financier, dite de l’article 90, a été instaurée par l’article 5 de la loi n°  63-1293 du 21 décembre 1963 de finances rectificative pour 1963, modifié par l’article 90 de la loi n°  67-1114 du 21 décembre 1967 de finances pour 1968. Elle vise à favoriser l’exportation de certains matériels d’armement en réduisant le risque supporté par les entreprises au cours de l’industrialisation ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 \4. Les prêts consentis au titre du compte : « Prêts du Fonds de développement économique et social », à l’exception des prêts exceptionnels octroyés à des très petites entreprises et petites entreprises et des prêts du Fonds pour le développement économique et social instruits de façon décentralisée par les Comités départementaux d’examen des problèmes de financement des entreprises (dispositifs non concernés par le transfert car non gérés par Natixis jusqu’ici) ;
 
@@ -3610,7 +3506,6 @@ Le IX sécurise ces opérations sur les contrats en cours, les rendant opposable
 Enfin, son paragraphe X abroge les dispositions législatives conférant la gestion à Natixis de ces missions financières de soutien au commerce extérieur, qui détaillaient les modalités de gestion, y compris les conditions de délégation d’octroi des garanties de l’État, et les dispositions comptables et droits de liquidation afférents.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 119 -->
 
 ###### ARTICLE 39 : Arrêt du soutien à l’export des hydrocarbures
 
@@ -3637,7 +3532,6 @@ De plus, s’agissant des outils de financement des exportations, ces mesures ne
 [^2]: [2] Données de la coalition E3F disponibles ici : https ://www.tresor.economie.gouv.fr/Articles/2021/04/14/la-france-lance-la-coalition-internationale-export-finance-for-future-e3f-pour-aligner-les-financements-export-avec-nos-objectifs-de-lutte-contre-le-changement-climatique
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 ###### ARTICLE 40 : Participation de l’État à l’augmentation de capital de la Banque Ouest Africaine de développement (BOAD)
 
@@ -3656,7 +3550,6 @@ La BOAD prévoit une augmentation de capital d’un montant maximal d’un milli
 Afin de maintenir son rang parmi les actionnaires, et conformément à la priorité africaine de notre aide publique au développement ainsi qu’aux engagements pris à la suite du Sommet sur le financement des économies africaines du 18 mai 2021, la France a d’ores et déjà prévu de suivre l’augmentation de capital en maintenant sa part (à 3,5 %) du capital de la banque (article 173 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022). Dans le projet de loi de finances pour 2023, il est désormais proposé d’accroître cette participation, pour la porter à environ 5  % du capital, afin de consolider la part des actionnaires européens dans cette Banque régionale. Il est donc proposé de porter la contribution française à l’augmentation de capital à hauteur de 70 millions d’euros, dont 40  % aurait vocation à être appelée, soit 28 millions d’euros, le reliquat (42 millions d’euros) étant composé de capital appelable. Les parts sujettes à appel de la souscription déjà autorisée seront appelées entre 2022 à 2025, pour un coût annuel moyen de 4,3 millions d’euros par an sur la période. Les parts sujettes à appel de la souscription complémentaire seront appelées entre 2023 et 2026, à hauteur de 2,7 millions d’euros par an. Dans le détail, la loi de finances pour 2022 a autorisé le ministre chargé de l’économie à souscrire à l’augmentation de capital dans la limite d’un montant total de 43 millions d’euros (dont 17,2 millions d’euros de capital appelé) et il est proposé que la loi de finances pour 2023 autorise le ministre à souscrire à l’augmentation de capital dans la limite de 27 millions d’euros supplémentaires (dont 10,8 millions d’euros de capital appelé), soit une augmentation totale de 70 millions d’euros (dont 28 millions d’euros de capital appelé) étalée entre 2022 et 2026.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 121 -->
 
 #### II – AUTRES MESURES
 
@@ -3677,7 +3570,6 @@ En effet, si les personnes blessées ou décédées dans une telle attaque avant
 Il convient par suite de mettre fin à cette différence de traitement.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 #### Défense
 
@@ -3700,7 +3592,6 @@ Elle maintient une équité de traitement entre les agents exerçant leurs fonct
 A l’instar du dispositif prévu par l’article 48 de la loi du 14 décembre 2020 susmentionnée, cette majoration de traitement sera également soumise à cotisation et prise en compte dans le calcul des droits à la retraite des agents bénéficiaires, ce qui impose d’utiliser un vecteur législatif.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 123 -->
 
 #### Économie
 
@@ -3729,7 +3620,6 @@ Cette politique publique d’accessibilité bancaire pourrait être plus logique
 Cette mesure entraînera une dépense d’environ 303 millions d’euros en 2023 (en vertu de l’arrêté du 9 août 2021 fixant la rémunération complémentaire de La Banque Postale au titre des obligations qui lui incombent en matière de distribution et de fonctionnement du livret A) mais sera associée à une amélioration du compte de résultat du Fonds d’épargne et, par suite, de ses fonds propres, dont les excédents seront versés à l’État, conduisant à neutraliser l’impact global de l’opération sur son solde budgétaire. Par ailleurs, l’opération aura un effet ponctuel positif lié à des reprises de provisions par le Fonds d’épargne.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 #### Justice
 
@@ -3744,7 +3634,6 @@ Cet article prolonge la mesure de tentative de médiation familiale obligatoire 
 Cette prolongation, complétée par une extension à de nouvelles juridictions par arrêté, est nécessaire pour disposer d’un recul suffisant pour une évaluation pertinente de cette mesure.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 125 -->
 
 #### Relations avec les collectivités territoriales
 
@@ -3789,7 +3678,6 @@ Cette prolongation, complétée par une extension à de nouvelles juridictions p
 (19) « A compter de 2023, les ensembles intercommunaux et les communes n’appartenant à aucun établissement public de coopération intercommunale à fiscalité propre qui cessent d’être éligibles au reversement des ressources du Fonds national de péréquation des ressources intercommunales et communales perçoivent les deux années suivant la dernière année d’éligibilité, à titre de garantie, une attribution égale, respectivement, à 75 % et 50 % du montant perçu l’année précédant celle au titre de laquelle ils ont perdu l’éligibilité. Pour déterminer la perte d’éligibilité et le montant de la garantie d’un ensemble intercommunal, une quote-part communale de l’attribution hors garantie perçue par l’ensemble intercommunal au périmètre de l’année précédant celle au titre de laquelle il a perdu l’éligibilité est calculée en fonction de l’insuffisance du potentiel financier par habitant des communes mentionné au IV de l’article L.  2334-4 et de leur population définie à l’article L. 2334-2. » ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 (20) 10° Au 2° du I de l’article L. 2334-40 :
 
@@ -3838,7 +3726,6 @@ Cette prolongation, complétée par une extension à de nouvelles juridictions p
 (42) « En 2023 et par dérogation, la première phrase du premier alinéa du présent B n’est pas applicable à l’effort fiscal mentionné à l’article L. 2334-5 du code général des collectivités territoriales. »
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 127 -->
 
 ##### Exposé des motifs
 
@@ -3857,7 +3744,6 @@ Il achève la progression de la péréquation versée aux communes des départem
 A ce titre, et pour achever en 2023 la trajectoire de rattrapage, le taux de majoration démographique permettant de fixer le montant de la DACOM est à nouveau augmenté par le présent article, passant de 56,5 % en 2022 à 63,8 % en 2023 (contre 35 % en 2019, 40,7 % en 2020 et 48,9 % en 2021). Les sommes ainsi dégagées viennent alimenter la dotation de péréquation outre-mer (DPOM) créée en loi de finances pour 2020, dont les critères de répartition ciblent les communes des départements d’outre-mer disposant des ressources les moins élevées et des charges les plus lourdes. Cette dotation de péréquation est également, comme chaque année depuis 2020, alimentée par une minoration des sommes versées aux communes au titre de l’ancienne DACOM. Il existe cependant un mécanisme de garantie grâce auquel la somme des attributions par habitant perçues par une commune d’un département d’outre-mer au titre de la DACOM « socle » et de la DPOM ne peut être inférieure au montant par habitant perçu en 2019 au titre de la DACOM.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 S’agissant de la DGF des départements, l’article reconduit les montants de l’enveloppe totale de la DGF qui leur est attribuée, ainsi que le montant de progression de la dotation de péréquation. Il pérennise les modalités de minoration de la DGF des départements expérimentant la recentralisation du revenu de solidarité active (RSA).
 
@@ -3870,7 +3756,6 @@ L’article prévoit enfin diverses mesures techniques précisant certaines date
 L’article prévoit que la fraction de correction de l’effort fiscal sera intégralement maintenue en 2023, conformément à la délibération du CFL du 6 septembre 2022, celui-ci ayant souhaité ce maintien dans l’attente de la mise en œuvre d’une solution pérenne de réforme ou de substitution de l’indicateur.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 129 -->
 
 ###### ARTICLE 46 : Augmentation de la dotation de soutien aux communes pour la protection de la biodiversité et pour la valorisation des aménités rurales
 
@@ -3899,7 +3784,6 @@ Afin de renforcer l’engagement de l’État, le présent article prévoit d’
 - +1,2 M€ pour renforcer également d’autres fractions de la dotation : +1 M€ pour la fraction « Natura 2000 » et +0,2 M€ pour la fraction « Parcs nationaux ».
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances Articles du projet de loi et exposé des motifs par article PLF 2023 -->
 
 #### Travail et emploi
 
@@ -3924,7 +3808,6 @@ Le terme de ces expérimentations est fixé au 31 décembre 2022. Le présent ar
 En effet, la crise sanitaire et économique a conduit à neutraliser une année d’expérimentation en raison de la baisse de l’activité économique et ce, malgré une dynamique croissante de demande d’habilitations sur cette même année. Une année supplémentaire d’expérimentation vise à sécuriser les entreprises adaptées, qui viennent de rentrer dans les dispositifs expérimentaux ou qui s’engageront prochainement, en leur apportant de la visibilité sur les opérations que cet engagement induit en termes d’investissements et de réorganisations des recrutements nécessaires. Par ailleurs, cette année supplémentaire permettra également l’aboutissement des différentes actions d’accompagnement des entreprises adaptées au changement et auprès des personnes déjà engagées dans les parcours de transition vers un autre employeur grâce à la mobilisation des nouvelles formes de mise en emploi ainsi ouvertes.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Articles du projet de loi et exposé des motifs par article Projet de loi de finances 131 -->
 
 Fait à Paris, le 26 septembre 2022.
 
@@ -3945,7 +3828,6 @@ Gabriel ATTAL
 # États législatifs annexés
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ## ÉTAT A (Article 26 du projet de loi) Voies et moyens
 
@@ -4108,7 +3990,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 <!-- tableau id=p138-t473 pages=138 -->
 |  |  |
@@ -4132,7 +4013,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 139 -->
 
 <!-- tableau id=p139-t119 pages=139 -->
 - **Unité** : (en euros)
@@ -4163,7 +4043,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 <!-- tableau id=p140-t194 pages=140 -->
 - **Titre** : Récapitulation des recettes du budget général
@@ -4198,7 +4077,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 141 -->
 
 <!-- tableau id=p141-t194 pages=141 -->
 - **Titre** : BUDGETS ANNEXES
@@ -4233,7 +4111,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 <!-- tableau id=p142-t194 pages=142-145 -->
 - **Titre** : COMPTES D'AFFECTATION SPÉCIALE
@@ -4344,10 +4221,8 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 145 -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 <!-- tableau id=p146-t194 pages=146-148 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -4412,10 +4287,8 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 149 -->
 
 ## ÉTAT B (Article 27 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
@@ -4650,10 +4523,8 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 155 -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ## ÉTAT C (Article 28 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
@@ -4676,7 +4547,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 157 -->
 
 ## ÉTAT D (Article 29 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -4714,7 +4584,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 <!-- tableau id=p158-t194 pages=158-159 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -4764,10 +4633,8 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 159 -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ## ÉTAT E (Article 31 du projet de loi) Répartition des autorisations de découvert
 
@@ -4804,7 +4671,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 161 -->
 
 ## ÉTAT F (Article 27 du projet de loi) Répartition des moyens globaux alloués par mission
 
@@ -5130,7 +4996,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 169 -->
 
 <!-- tableau id=p169-t711 pages=169-170 -->
 - **Titre** : Remboursements et dégrèvements 128 346 095 440
@@ -5175,7 +5040,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 <!-- tableau id=p170-t668 pages=170-172 -->
 |  |  |
@@ -5231,7 +5095,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 <!-- tableau id=p172-t279 pages=172 -->
 - **Titre** : BUDGETS ANNEXES
@@ -5270,7 +5133,6 @@ Gabriel ATTAL
 Les chiffrages présentés pour 2023 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2023. L'impact des dispositions fiscales de ce dernier sur les recettes 2023 est, pour sa part, présenté dans les tomes I et II de l'annexe «  Évaluation des
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 173 -->
 
 Voies et Moyens ». Ces chiffrages sont établis au moment du dépôt du projet de loi de finances à l’Assemblée nationale, et ne sont pas actualisés au cours des débats.
 
@@ -5281,7 +5143,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 *** Les ressources affectées prises en compte dans le présent État législatif sont constituées de l’ensemble des taxes affectées plafonnées affectées à des opérateurs de l’État ou à des tiers en charge de missions de service public.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ## ÉTAT G (Article 30 du projet de loi) Liste des objectifs et des indicateurs
 
@@ -5358,7 +5219,6 @@ Enseignement français et coopération éducative
 Présence de la culture et des idées françaises à l'étranger
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 175 -->
 
 ##### Administration générale et territoriale de l'État
 
@@ -5449,7 +5309,6 @@ Délai d'instruction des demandes de passeports talents [Stratégique]
 Délai de traitement des demandes de renouvellement de séjour [Stratégique]
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Améliorer l'efficience de l'administration territoriale de l'État [Stratégique]
 
@@ -5534,7 +5393,6 @@ Suivi de l'activité de l'ANSES
 Suivi des non-conformités constatées lors des inspections
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 177 -->
 
 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement [Stratégique]
 
@@ -5619,7 +5477,6 @@ Part de l'APD bilatérale française transitant par la société civile dans l'A
 Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ##### Anciens combattants, mémoire et liens avec la Nation
 
@@ -5694,7 +5551,6 @@ Soutenir la compétitivité et l'attractivité des territoires (112)
 Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale (112)
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 179 -->
 
 ###### 109 – Aide à l'accès au logement
 
@@ -5771,7 +5627,6 @@ Renforcer l'activité et la mixité fonctionnelle des territoires urbains priori
 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ###### 162 – Interventions territoriales de l'État
 
@@ -5854,7 +5709,6 @@ Sanctionner les irrégularités et la mauvaise gestion
 Délais de jugement
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 181 -->
 
 ###### 165 – Conseil d'État et autres juridictions administratives
 
@@ -5927,7 +5781,6 @@ Améliorer la ponctualité des vols
 Niveau de retard moyen par vol pour cause ATC
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Améliorer le taux de couverture des coûts des services de navigation aérienne outre-mer par les redevances
 
@@ -6010,7 +5863,6 @@ Effort de diffusion territoriale
 Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 183 -->
 
 Donner des bases économiques et professionnelles solides à la création
 
@@ -6091,7 +5943,6 @@ Mettre à la disposition des armées les armements et matériels nécessaires au
 Taux de réalisation des équipements (146)
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ###### 144 – Environnement et prospective de la politique de défense
 
@@ -6182,7 +6033,6 @@ Taux de reclassement du personnel militaire
 Taux de renouvellement des emplois primo-contractuels - Armées
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 185 -->
 
 ##### Développement agricole et rural (Compte d'affectation spéciale)
 
@@ -6257,7 +6107,6 @@ Optimiser le coût et la gestion des fonctions support
 Efficience de la fonction achat
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Efficience de la gestion immobilière
 
@@ -6342,7 +6191,6 @@ Apporter une aide aux ménages en situation de précarité énergétique pour pa
 Taux d'usage du chèque énergie
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 187 -->
 
 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables
 
@@ -6431,7 +6279,6 @@ Evolution de l'emploi et de la flotte de commerce maritime
 Taux des actifs maritimes (employés dans les domaines maritime et para-maritime) parmi les anciens élèves des établissements d'enseignement maritime 3 ans après l'obtention de leur diplôme de formation initiale
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Renforcer la sécurité maritime et la protection de l'environnement
 
@@ -6512,7 +6359,6 @@ Effets de levier et d’entraînement des dispositifs de garantie
 Suivi du prix de l’électricité pour les industries électro-intensives
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 189 -->
 
 ###### 220 – Statistiques et études économiques
 
@@ -6587,7 +6433,6 @@ Répondre aux besoins des entreprises en garanties du risque exportateur, tout e
 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l'équilibre de la procédure
 
@@ -6666,7 +6511,6 @@ Favoriser la poursuite d'études des jeunes à l'issue de la scolarité secondai
 Poursuite d'études des nouveaux bacheliers issus de l'enseignement public et privé
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 191 -->
 
 ###### 139 – Enseignement privé du premier et du second degrés
 
@@ -6749,7 +6593,6 @@ Nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 acad�
 Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés)
 
@@ -6826,7 +6669,6 @@ Résorption des départs mal alimentés (DMA)
 Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 193 -->
 
 ##### Gestion des finances publiques
 
@@ -6907,7 +6749,6 @@ Accompagner les entreprises en sécurisant leurs opérations douanières
 Consolider l'accompagnement des entreprises
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ##### Gestion du patrimoine immobilier de l'État (Compte d'affectation spéciale)
 
@@ -6982,7 +6823,6 @@ Rendre la gestion du PIA plus efficiente
 Coûts de gestion de France 2030
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 195 -->
 
 ###### 421 – Soutien des progrès de l'enseignement et de la recherche
 
@@ -7063,7 +6903,6 @@ Améliorer les conditions de détention des personnes sous main de justice ainsi
 Taux d'occupation des établissements pénitentiaires (107)
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Favoriser la réinsertion (107)
 
@@ -7158,7 +6997,6 @@ Délai moyen de traitement des procédures civiles, hors procédures courtes [St
 Délai moyen de traitement des procédures pénales
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 197 -->
 
 Délai théorique d'écoulement du stock des procédures
 
@@ -7245,7 +7083,6 @@ Croissance des charges
 Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
@@ -7320,7 +7157,6 @@ Veiller à l'augmentation de la valeur des participations financières de l'Éta
 Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 199 -->
 
 Suivi et maîtrise de l'endettement
 
@@ -7399,7 +7235,6 @@ Réduction des émissions moyennes de CO2 des véhicules neufs
 Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 ###### 363 – Compétitivité
 
@@ -7478,7 +7313,6 @@ Accroître la production scientifique des opérateurs de recherche et leur dynam
 Performance de la production scientifique française mesurée par la part dans le décile des publications les plus citées au monde (Top 10%) des corpus thématiques définis par les clusters du pilier 2 du programme-cadre européen Horizon Europe
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 201 -->
 
 Production scientifique des opérateurs de la mission
 
@@ -7569,7 +7403,6 @@ Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoir
 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Participer activement à la construction de l'Europe de la recherche
 
@@ -7656,7 +7489,6 @@ Adéquation de l'offre de lancement européenne avec les besoins européens
 Chiffre d'affaires à l'export de l'industrie spatiale française rapporté aux investissements des cinq dernières années
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 203 -->
 
 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
@@ -7741,7 +7573,6 @@ Contribuer à l'équilibre du régime de retraite de la SNCF, avec un objectif d
 Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Dépenses de gestion pour 100 € de prestations servies
 
@@ -7806,7 +7637,6 @@ Permettre aux usagers de bénéficier de leurs droits le plus rapidement possibl
 Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 205 -->
 
 ##### Santé
 
@@ -7893,7 +7723,6 @@ Renforcer l'activité des services pour mieux combattre la délinquance
 Délai moyen d'intervention
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Effort de formation dans la lutte contre la délinquance
 
@@ -7988,7 +7817,6 @@ Renforcer la transparence du service public de sécurité intérieure
 Délai de prise en charge de l'usager après l'arrivée au commissariat
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 207 -->
 
 Nombre de signalements externes reçus par l’IGPN via la plateforme dédiée
 
@@ -8065,7 +7893,6 @@ Accroître l'effectivité et la qualité des décisions prises au sein des MDPH
 Qualité des décisions de la commission des droits et de l'autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH) dans le cadre d'un renouvellement
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 Qualité des décisions de la commission des droits et de l'autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH) dans le cadre d'une première demande
 
@@ -8146,7 +7973,6 @@ Indépendance financière des fédérations sportives
 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 209 -->
 
 Réduire les inégalités d'accès à la pratique sportive et promouvoir l'insertion du sport dans les différentes politiques publiques [Stratégique]
 
@@ -8225,7 +8051,6 @@ Proposer une offre de service de conseil interne à l’État adaptée aux besoi
 Note d’appréciation des interventions mises en œuvre par les consultants internes de la DITP auprès des autres administrations
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
@@ -8314,7 +8139,6 @@ Contrats d'apprentissage conclus au 31 décembre de l'année considérée
 Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 211 -->
 
 Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
@@ -8377,7 +8201,6 @@ Ratio d'efficience de la gestion des ressources humaines
 # Informations annexes
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances Informations annexes PLF 2023 -->
 
 ## Présentation des recettes et dépenses budgétaires pour 2023 en une section de fonctionnement et une section d'investissement
 
@@ -8417,10 +8240,8 @@ Ratio d'efficience de la gestion des ressources humaines
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 215 -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances Informations annexes PLF 2023 -->
 
 ## Tableaux d’évolution des dépenses et observations générales
 
@@ -8467,7 +8288,6 @@ Ratio d'efficience de la gestion des ressources humaines
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 217 -->
 
 <!-- tableau id=p217-t119 pages=217 -->
 - **Unité** : (en euros)
@@ -8511,7 +8331,6 @@ Renforcement exceptionnel des participations financières de l'État dans le cad
 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire (ancien)
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p218-t119 pages=218-222 -->
 - **Unité** : (en euros)
@@ -8649,7 +8468,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p222-t384 pages=222 -->
 - **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2023 à ceux votés pour 2022 (hors fonds de concours)
@@ -8671,7 +8489,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 ###### Missions ministérielles
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 223 -->
 
 <!-- tableau id=p223-t148 pages=223-224 -->
 - **Unité** : (en euros)
@@ -8715,7 +8532,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p224-t321 pages=224 -->
 | Missions ministérielles |  |  |  |  |
@@ -8747,7 +8563,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 225 -->
 
 <!-- tableau id=p225-t119 pages=225 -->
 - **Unité** : (en euros)
@@ -8783,7 +8598,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p226-t148 pages=226-230 -->
 - **Unité** : (en euros)
@@ -8936,10 +8750,8 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 231 -->
 
 <!-- tableau id=p231-t133 pages=231 -->
 - **Unité** : (en euros)
@@ -8963,7 +8775,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p232-t142 pages=232 -->
 - **Unité** : (en euros)
@@ -9010,7 +8821,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 233 -->
 
 <!-- tableau id=p233-t128 pages=233 -->
 - **Unité** : (en euros)
@@ -9057,7 +8867,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p234-t119 pages=234 -->
 - **Unité** : (en euros)
@@ -9097,7 +8906,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 235 -->
 
 <!-- tableau id=p235-t142 pages=235 -->
 - **Unité** : (en euros)
@@ -9144,7 +8952,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p236-t119 pages=236-238 -->
 - **Unité** : (en euros)
@@ -9250,10 +9057,8 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 239 -->
 
 <!-- tableau id=p239-t134 pages=239 -->
 - **Unité** : (en euros)
@@ -9282,7 +9087,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p240-t142 pages=240 -->
 - **Unité** : (en euros)
@@ -9332,7 +9136,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 241 -->
 
 <!-- tableau id=p241-t119 pages=241 -->
 - **Unité** : (en euros)
@@ -9371,7 +9174,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p242-t207 pages=242 -->
 - **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2023 à ceux votés pour 2022 (budget général ; hors fonds de concours)
@@ -9408,7 +9210,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 243 -->
 
 <!-- tableau id=p243-t165 pages=243-245 -->
 - **Titre** : 4. Tableau d’évolution des plafonds d’emplois
@@ -9489,7 +9290,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 245 -->
 
 <!-- tableau id=p245-t400 pages=245 -->
 - **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2023 à celles de 2022
@@ -9524,7 +9324,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p246-t119 pages=246 -->
 - **Unité** : (en euros)
@@ -9571,7 +9370,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 247 -->
 
 <!-- tableau id=p247-t119 pages=247 -->
 - **Unité** : (en euros)
@@ -9613,7 +9411,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances Informations annexes PLF 2023 -->
 
 <!-- tableau id=p248-t119 pages=248 -->
 - **Unité** : (en euros)
@@ -9634,7 +9431,6 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 249 -->
 
 <!-- tableau id=p249-t196 pages=249-253 -->
 - **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2023 par programme du budget général
@@ -9792,10 +9588,8 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 253 -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances Informations annexes PLF 2023 -->
 
 ## Tableaux de synthèse des comptes spéciaux
 

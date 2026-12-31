@@ -145,7 +145,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Direction de l'action du Gouvernement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -180,7 +179,6 @@ Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité de la
 Le secrétariat général des affaires européennes (SGAE) assure la coordination des relations entre les autorités gouvernementales françaises et la représentation française auprès des institutions européennes, et suit les mesures de transposition des directives européennes. Il veille au maintien des résultats positifs obtenus ces dernières années (réduction du nombre de textes législatifs ou communautaires dépourvus de mesures d’application, réduction des délais d’élaboration des mesures réglementaires d’application des lois et des mesures de transposition des directives, etc.).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Direction de l'action du Gouvernement Mission 9 -->
 
 Le secrétariat général de la défense et de la sécurité nationale (SGDSN) poursuivra son travail de coordination interministérielle en matière de sécurité, de défense et de renforcement de la politique de sécurité des systèmes d’information.
 
@@ -207,7 +205,6 @@ L’effectif de la Commission nationale de l’informatique et des libertés (CN
 L’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), autorité publique indépendante, est compétente sur tout le champ des contenus audiovisuels et numériques. Elle assure la régulation des médias audiovisuels et la protection des œuvres et objets protégés par un droit d’auteur ou un droit voisin. L’ARCOM bénéficiera en 2024 de moyens supplémentaires pour répondre à l’élargissement de son champ d’action à de nouveaux acteurs du numérique et à de nouveaux types ou technologies de piratage.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission Présentation stratégique de la mission PLF 2024 -->
 
 - Renforcer la transparence et le respect du droit.
 
@@ -232,7 +229,6 @@ Il convient toutefois de rappeler que chaque ministère reste seul compétent po
 L’indicateur d’application des lois se décompose lui-même en quatre sous-indicateurs. Le premier est le taux d’application de l’ensemble des lois de la législature promulguées depuis plus de six mois. Les trois autres rendent compte du nombre de mesures appliquées dans un délai imparti pendant la législature.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Direction de l'action du Gouvernement Mission 11 -->
 
 ##### Secrétariat général des affaires européennes
 
@@ -268,7 +264,6 @@ Les données sont fournies par le secrétariat général du Gouvernement.
 Ce sous-indicateur vise à mesurer le taux d’application des lois promulguées depuis le début de la législature, compte tenu d’un délai raisonnable de six mois entre la promulgation d’une loi et la publication des décrets d’application.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission Présentation stratégique de la mission PLF 2024 -->
 
 Pour 2021 et 2022, ce taux est calculé au 31 décembre de l’année N sur les lois promulguées entre le début de la quinzième législature et le 30 juin de l’année N.
 
@@ -324,7 +319,6 @@ Les mesures présentant un caractère « éventuel » (notamment lorsque le te
 ##### Une cible ne peut être fixée pour le taux d’application des lois de plus de six mois promulguées depuis le début de la législature car, comme indiqué dans la présentation du taux d’application des lois, le secrétariat général du
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Direction de l'action du Gouvernement Mission 13 -->
 
 Gouvernement ne peut fournir qu’un indicateur a posteriori. Chaque ministère reste seul compétent pour évaluer la charge de la conception et de l’organisation interservices pour l’élaboration d’un texte.
 
@@ -375,7 +369,6 @@ La Commission européenne a modifié le calendrier de publication des « tablea
 Au moment de renseigner le présent PAP[1], 12 directives ont été transposées en droit interne dont 9 avant l’échéance. 14 directives restent à transposer pour le tableau de bord du marché intérieur qui sera élaboré à la date du 30 novembre 2023.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission Présentation stratégique de la mission PLF 2024 -->
 
 Dès lors qu’il ne peut, aujourd’hui, être établi que les travaux de transposition de ces 14 directives seront achevés et, en l’absence d’information, à ce stade sur le nombre total de directives qui sera en vigueur à cette date, il n’est pas possible d’annoncer précisément une prévision de résultat pour 2023.
 
@@ -414,7 +407,6 @@ L’indicateur sur le niveau de sécurité des systèmes d’information de l’
 [^1]: [1] Août 2023
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Direction de l'action du Gouvernement Mission 15 -->
 
 Précisions méthodologiques
 
@@ -463,7 +455,6 @@ La trajectoire devrait atteindre 98 % d’ici 2026. Cette hausse s’explique p
 L’OSIIC a mis en place dès sa création, en juin 2020, un schéma directeur des déploiements des systèmes d’information interministériels classifiés. Ce schéma directeur, élaboré en concertation avec l’ensemble des ministères et actualisé trimestriellement, vise à planifier le déploiement des systèmes d’information interministériels classifiés à l’échelle du trimestre sur une période de 18 mois glissants. Il permet d’aligner les objectifs et les capacités de déploiement, tant de l’OSIIC que des ministères concernés. Sa mise en œuvre a permis d’avoir un taux de réalisation à 100 %.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Direction de l'action du Gouvernement Mission Présentation stratégique de la mission PLF 2024 -->
 
 Ce taux tient compte du déploiement de nouveaux équipements (ISIS, OSIRIS, OSIRIS Visio et HORUS) et des demandes liées à l’organisation des Jeux Olympiques de Paris en 2024. Toutefois de nouveaux besoins urgents ou des impératifs de dernière minute pourraient impacter la planification initiale.
 
@@ -508,7 +499,6 @@ Depuis 2021, les dépenses de rémunération des élèves intègrent la mesure d
 Ces dépenses fléchées pour la formation initiale évoluent en 2024, 2025 et 2026 en fonction des phases de réforme des enseignements et des stages (passage de 21,5 mois à 24 mois), mais également du fait de l’intégration du coût de la revalorisation du point d’indice pour les élèves, les agents permanents et stagiaires des cycles préparatoires.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Direction de l'action du Gouvernement Mission 17 -->
 
 Le nombre d’ ETPT évolue quant à lui en fonction des effectifs (deux promotions à 60 élèves et intégration des élèves issus du concours d’Orient) retenus pour chaque promotion, mais aussi en fonction de la modification de la durée de la formation initiale.
 
@@ -555,7 +545,6 @@ En dépenses, elle prend en compte :
 Les ETPT évoluent nettement à la baisse de -20 ETPT du fait de deux promotions à 60 élèves et une promotion à 90 élèves sur 4 mois.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Direction de l'action du Gouvernement Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -609,7 +598,6 @@ Les ETPT évoluent nettement à la baisse de -20 ETPT du fait de deux promotio
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Direction de l'action du Gouvernement Mission 19 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -663,7 +651,6 @@ Les ETPT évoluent nettement à la baisse de -20 ETPT du fait de deux promotio
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Direction de l'action du Gouvernement Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -703,7 +690,6 @@ Les ETPT évoluent nettement à la baisse de -20 ETPT du fait de deux promotio
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -754,7 +740,6 @@ En 2024, plusieurs sous-indicateurs de l’objectif 7 « Optimiser le coût et 
 Enfin, l’objectif « optimiser le recrutement et la formation initiale des hauts fonctionnaires » du programme 148 « Fonction publique » a été transféré vers le programme 129 pour le compte de l’INSP.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Coordination du travail gouvernemental Présentation stratégique Programme n° 129 23 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -805,7 +790,6 @@ Enfin, l’objectif « optimiser le recrutement et la formation initiale des ha
 ##### INDICATEUR 9.1 : Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -830,7 +814,6 @@ Depuis 1997, la Commission européenne présente régulièrement (désormais tou
 Cet objectif mérite, dans le contexte actuel, une attention encore accrue. Dans une communication intitulée « Le droit de l’UE : une meilleure application pour de meilleurs résultats », publiée le 19 janvier 2017, la Commission européenne a en effet indiqué qu’elle réaliserait désormais « une évaluation plus structurée, plus systématique et plus efficace de la transposition et de la conformité des mesures nationales qui mettent en œuvre le droit de l’UE » et se fixerait désormais un délai de 12 mois pour saisir la CJUE en cas de défaut persistant de transposition d’une directive. Dans le cadre de tels recours, la Commission annonce qu’elle demandera systématiquement à la Cour d’infliger une somme forfaitaire assortie d’une demande de condamnation de l’État membre concerné à une astreinte financière.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 25 -->
 
 L’organisation du suivi de la transposition des directives au plan interne résulte notamment de la circulaire du 27 septembre 2004 relative à la procédure de transposition en droit interne des directives et décisions-cadres négociées dans le cadre des institutions européennes. Cette circulaire rappelle tout particulièrement que « chaque ministère assume, dans son domaine propre, la responsabilité de la préparation de la transposition du droit européen en droit interne ». Le secrétariat général des affaires européennes (SGAE) accompagne ce processus en assurant une mission d’impulsion et de coordination en matière de transposition des directives. Un groupe de haut niveau, coprésidé par le Secrétaire général du Gouvernement et par la Secrétaire générale des affaires européennes, se réunit à échéances régulières pour assurer le suivi des transpositions, notamment lorsqu’elles appellent un vecteur législatif.
 
@@ -870,7 +853,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 - Dénominateur : nombre total de mesures nécessaires à l’application des lois promulguées entre le début de la XVe législature et le 30 juin de l’année N.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 <!-- tableau id=p026-t128 pages=26 -->
 - **Titre** : Décomposition par ministère - Réalisé 2022
@@ -916,7 +898,6 @@ Les mesures présentant un caractère « éventuel » (notamment lorsque le te
 Une cible ne peut être fixée pour le taux d’application des lois de plus de six mois promulguées depuis le début de la législature car, comme indiqué dans la présentation du taux d’application des lois, le secrétariat général du Gouvernement ne peut fournir qu’un indicateur a posteriori. Chaque ministère reste en effet seul compétent pour évaluer la charge de la conception et de l’organisation interservices pour l’élaboration d’un texte.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 27 -->
 
 #### INDICATEUR mission
 
@@ -971,7 +952,6 @@ Au moment de renseigner le présent PAP[1], 12 directives ont été transposées
 Dès lors qu’il ne peut, aujourd’hui, être établi que les travaux de transposition de ces 14 directives seront achevés et, en l’absence d’information, il n’est pas possible à ce stade d’annoncer précisément une prévision de résultat pour 2023 du nombre total de directives qui sera en vigueur à cette date.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 Ce dernier ne pourra être connu qu’à l’issue du délai laissé par la Commission européenne pour notifier les textes nécessaires à la transposition des directives entrant dans le tableau de bord (habituellement une dizaine de jours, soit autour du 10 décembre 2023).
 
@@ -1012,7 +992,6 @@ L’importance des enjeux en termes de santé publique et de sécurité nécessi
 [^1]: [1] Août 2023
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 29 -->
 
 Cet objectif exige une coordination interministérielle confiée à la Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA), chargée d’impulser et de coordonner les actions des ministères qui concourent à la lutte contre les conduites addictives. Son champ de compétence a été modifié par le décret n° 2014-322 du 11 mars 2014 afin d’inscrire celle-ci sur l’ensemble des substances psychoactives et des addictions sans produit, qu’il s’agisse de la réduction de l’offre ou de la réduction de la demande.
 
@@ -1054,7 +1033,6 @@ La méthode de calcul, qui se base sur la technologie de mesure d’audience, co
 Les audiences ainsi fournies correspondent au nombre de visites cumulées et agrégées enregistrées, en moyenne par mois, au cours de l’année pour les sites référencés dans l’outil.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1095,7 +1073,6 @@ L’enjeu est d’adopter un discours public clair, objectif et partagé sur les
 Si les repères de consommation d’alcool à moindre risque sont mieux connus par la population française, il convient de poursuivre l’information sur les risques non seulement sanitaires mais aussi sociaux (accidents, violences, troubles à l’ordre et à la tranquillité publics) qui sont associés à l’alcool et sur l’importance d’en protéger les plus vulnérables.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 31 -->
 
 La communication sur les risques liés à la consommation de cannabis est d’autant plus importante que l’expérimentation relative à l’usage médical de cette drogue et la révision du cadre réglementaire des produits à base de CBD, conjuguées à un débat public alimenté par des tenants de la légalisation du cannabis à usage stupéfiants, ont pu engendrer de la confusion sur les effets réels de cette substance. C’est dans ce contexte qu’ont été diffusées en 2021 et 2022 des campagnes de communication gouvernementales orchestrées par le Service d’information du Gouvernement.
 
@@ -1136,7 +1113,6 @@ Modalités de calcul  : ratio exprimé en pourcentage entre le montant des cré
 Le pourcentage de ces crédits additionnels mesure la capacité de la MILDECA à mobiliser et coordonner la politique publique au niveau territorial.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1172,7 +1148,6 @@ France Stratégie apporte également son appui (gestion des ressources humaines,
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 33 -->
 
 Précisions méthodologiques
 
@@ -1205,7 +1180,6 @@ Pour 2023, la publication en mai du rapport de synthèse de la mission conduite 
 Une estimation générale à 1.825.000 visites paraît pouvoir être retenue. En 2024, France Stratégie et son réseau n’anticipent pas, actuellement, de publications à très fortes audiences, d’où une cible prudente, quoique nettement supérieure à 2018-2019
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### Sous-indicateur « Visibilité médiatique des travaux de France Stratégie et organismes rattachés »
 
@@ -1238,7 +1212,6 @@ Elle mobilise les leviers numériques et technologiques nécessaires à l’acco
 [^1]: [1] Moyenne 2018-2019 : 1 359 469 visites.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 35 -->
 
 Elle s’assure que les ressources financières et les expertises sont sollicitées au juste niveau et au bon moment sur les grands projets numériques conduits par les administrations, et que ces dernières analysent et tirent tous les bénéfices de la mutualisation. Le cas échéant, elle prend les actions adaptées pour organiser cette mutualisation.
 
@@ -1289,7 +1262,6 @@ Modalités de calcul : la valeur de ce sous-indicateur de politique transversal
 - le pourcentage de produits labellisés par l’ANSSI par rapport à des objectifs pour chaque catégorie de produits. De nouvelles catégories peuvent être ajoutées chaque année, pour suivre l’évolution des technologies et de la menace, comme ce fut le cas en 2013 avec l’ajout des sondes permettant la surveillance d’incidents de sécurité.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 Sous-indicateur : « Taux de réalisation du schéma directeur des systèmes d’information interministériels classifiés »
 
@@ -1336,7 +1308,6 @@ Sources des données :
 Système automatisé de gestion et d’information GLPi utilisé par le pôle Hypervision du département ISO de la DINUM pour la déclaration et le suivi des incidents affectant le fonctionnement du RIE.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 37 -->
 
 Mode de calcul :
 
@@ -1389,7 +1360,6 @@ En ce qui concerne l’INSP, cet indicateur correspond à un coût complet qui c
 - le coût employeur regroupe le coût de recrutement (concours) et le coût de rémunération ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 - le coût pédagogique comprend les coûts de scolarité et de stage ;
 
@@ -1434,7 +1404,6 @@ Elle intègre en dépenses :
 Le nombre d’ ETPT élèves évolue du fait du rallongement de la formation initiale et l’entrée en septembre 2025 d’une troisième promotion pour passer à 170 ETPT.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 39 -->
 
 ##### 2026 : la cible du coût élève s’établit à 107 051 €
 
@@ -1472,7 +1441,6 @@ Le sous-indicateur « Nombre d’API référencées sur API.gouv.fr » vise à
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -1538,7 +1506,6 @@ Le ratio « entretien lourd / SUB »  :
 Le périmètre correspond aux bâtiments relevant de l’attribution directe de la DSAF en matière de gestion immobilière. Le type de surface ainsi que la nature des dépenses immobilières se déclinent selon la typologie donnée par le guide méthodologique du SPSI.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 41 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1587,7 +1554,6 @@ Glissement calendaire = (SOMME (estimé du nombre de mois tous les projets du To
 Un taux global de glissement, calendaire ou budgétaire, de 20 %, est la norme aujourd’hui admise pour les grands projets numériques, y compris dans le monde de l’entreprise.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR transversal *
 
@@ -1639,7 +1605,6 @@ Le CIVEN est une autorité administrative indépendante chargée d'indemniser le
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 43 -->
 
 Précisions méthodologiques
 
@@ -1670,7 +1635,6 @@ Le délai d’instruction d’une demande d’indemnisation est conforme au dél
 La mise en place d’un réseau partagé avec la DSAF et la réduction des délais de traitement auprès du comptable assignataire ont permis de faire face à l’accroissement du nombre de dossiers traités (510 en 2022) et ont permis d’éviter un report de charge d’une année sur l’autre.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1731,7 +1695,6 @@ La mise en place d’un réseau partagé avec la DSAF et la réduction des déla
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 45 -->
 
 <!-- tableau id=p045-t374 pages=45 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1761,7 +1724,6 @@ La mise en place d’un réseau partagé avec la DSAF et la réduction des déla
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p046-t225 pages=46 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1802,7 +1764,6 @@ La mise en place d’un réseau partagé avec la DSAF et la réduction des déla
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 47 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1830,7 +1791,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1854,7 +1814,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1893,7 +1852,6 @@ Le programme 129 « Coordination du travail gouvernemental » ne connaît pas 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 51 -->
 
 Le programme 129 fait l’objet de cinq transferts entrants et d’un transfert sortant :
 
@@ -1936,7 +1894,6 @@ Le plafond d’emplois du programme 129 pour 2024 s’élève à 3 178 ETPT, e
 - un solde des transferts entrants et sortants de +16 ETPT (cf. partie relative aux transferts en ETPT).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p052-t151 pages=52 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1973,7 +1930,6 @@ Le schéma d’emplois du programme 129 s’élève à +127 ETP pour 2024 et co
 - +1 ETP pour le Comité d’indemnisation des victimes des essais nucléaires (CIVEN) afin qu’il puisse absorber le surplus d’activité.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 53 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2016,7 +1972,6 @@ Tous les agents rémunérés sur le programme sont affectés en administration c
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 Pour mémoire, par rapport au PAP 2023, la LFI 2023 intègre des amendements ayant eu pour conséquence la création de 110 ETPT, dont :
 
@@ -2035,7 +1990,6 @@ Pour mémoire, par rapport au PAP 2023, la LFI 2023 intègre des amendements aya
 En PLF 2024, un mouvement technique de 23 ETPT est réalisé pour rattacher les agents relevant de la Délégation interministérielle à l’encadrement supérieur de l’État à l’action 17 (auparavant 8 ETPT sur l’action 01 - SGG et 15 ETPT sur l’action 01 - commissions).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 55 -->
 
 <!-- tableau id=p055-t136 pages=55 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -2112,7 +2066,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale (CAS
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 La prévision d’exécution 2023 hors compte d’affectation spéciale (CAS) « Pensions » s’élève à 258,36 M€. Cette prévision constitue le socle sur lequel ont été calibrés les crédits de personnel du programme pour 2024 (258,36 M€).
 
@@ -2141,7 +2094,6 @@ L’impact de la revalorisation de 1,5 % de la valeur du point d’indice au 1e
 Le rebasage des dépenses au profil atypique hors GIPA correspond au remboursement des jours de CET d’un montant prévisionnel de 0,88 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 57 -->
 
 Les autres variations de dépenses de personnel (0,8 M€) sont principalement constituées de la variation des prestations sociales et allocations diverses. Dans la rubrique « autres », elles intègrent à hauteur de 0,2 M€ la mesure de réévaluation de 50 % à 75 % du remboursement des frais de transport, présentée dans le cadre du rendez-vous salarial 2023.
 
@@ -2181,7 +2133,6 @@ L’enveloppe prévue pour les mesures catégorielles prend en compte les mesure
 Elle permettra également de favoriser l’attractivité des métiers du programme 129 et de fidéliser les agents, notamment dans les domaines informatique et cyber.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -2200,7 +2151,6 @@ Elle permettra également de favoriser l’attractivité des métiers du program
 Les autres dépenses correspondent notamment à la salle de sport de Ségur (près de 160 abonnés) et à la conciergerie (près de 1 100 abonnés).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 59 -->
 
 ### Dépenses pluriannuelles
 
@@ -2240,7 +2190,6 @@ Le montant prévisionnel des engagements non couverts par des paiements au 31 d�
 - la Direction des services administratifs et financiers de la Première ministre (DSAF) : 230,52 M€. Ce montant correspond à plusieurs engagements pluriannuels, notamment logistique (loyer du site Ségur-Fontenoy, fluides, nettoyage, etc) et informatique ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 - le Secrétariat général de la défense de la sécurité nationale (SGDSN) : 97,39 M€. Ce montant comprend plusieurs engagements immobiliers (loyers pour le nouveau service à compétence nationale VIGINUM, pour la Tour Mercure, pour le Campus Cyber, et pour l’implantation de l’ANSSI à Rennes). Il intègre également plusieurs conventions pluriannuelles de recherche ou d’investissements et de financements dans le fonctionnement des services ou la maintenance corrective d’équipement, principalement dans le domaine des installations techniques, réseaux et systèmes d’information et de communication sécurisés interministériels et gouvernementaux ;
 
@@ -2251,7 +2200,6 @@ Le montant prévisionnel des engagements non couverts par des paiements au 31 d�
 - Enfin, 5,95 M€ correspondent à divers engagements pluriannuels pour les autres entités du programme.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 61 -->
 
 ### Justification par action
 
@@ -2295,7 +2243,6 @@ Les crédits de titre 2 inscrits sur cette sous-action permettent le financement
 - le secrétariat général à la planification écologique (créé par le décret n° 2022-990 du 7 juillet 2022) ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 - le secrétariat général de la mer (créé par le décret n° 95-1232 du 22 novembre 1995) ;
 
@@ -2341,7 +2288,6 @@ Les crédits de fonctionnement recouvrent les dépenses de l’intendance de la 
 Les crédits de fonctionnement s’élèvent à 15,1 M€ en AE et en CP, ils permettent d’assurer les missions du service selon la programmation prévisionnelle suivante :
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 63 -->
 
 - actions de communication : 7,3 M€, en AE et en CP permettront la conception, la production et la diffusion des campagnes de communication qui seront pilotées par le service au cours de l’année et dont les thématiques seront fonction des priorités politiques ;
 
@@ -2382,7 +2328,6 @@ Une enveloppe de 7,3 M€ en AE et CP est destinée aux subventions accordées 
 Une dotation de 14,9 M€ en AE et CP permettra le versement des indemnisations (activité d’indemnisation du CIVEN et contentieux associés) ainsi que les frais des missions d’expertise.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 La mise en place de l’équipe itinérante en Polynésie française dont la mission est d’aider les victimes à déposer une demande d’indemnisation, a permis au CIVEN de recevoir un nombre plus important de nouvelles demandes d’indemnisation, à savoir 328 en 2022 et 360 dossiers au cours du premier semestre 2023.
 
@@ -2420,7 +2365,6 @@ Cette mission revêt plusieurs volets :
 - coordination technologique : il veille à la cohérence des actions en matière de recherche et développement de projets technologiques intéressant la défense et la sécurité nationale, contrôle les exportations d’armement, des biens à double usage et les transferts de technologie sensible et concourt à la lutte contre la prolifération à travers la co-tutelle du conseil national consultatif pour la biosécurité ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 65 -->
 
 - sécurisation des activités spatiales : le SGDSN assure pour la France la fonction d’autorité responsable du service public réglementé ou PRS (Public Regulated Service) du programme GALILEO ainsi que celle de coordonnateur interministériel sécurité des programmes spatiaux européens. A la demande des plus hautes autorités, il peut être chargé de coordonner les échanges bilatéraux entre la France et d’autres partenaires. Il est également l’autorité chargée d’opérer le contrôle des données d’origine spatiale soumises à obligation déclarative.
 
@@ -2449,7 +2393,6 @@ Le groupement interministériel de contrôle (GIC), dont les missions sont préc
 Le GIC est adossé administrativement et financièrement au SGDSN depuis le 1er mai 2016. Cette évolution a été actée par le décret du 20 décembre 2016 portant délégation de signature, qui a fait du GIC un service à compétence nationale, rattaché à la Première ministre.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p066-t188 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2491,7 +2434,6 @@ Les crédits de fonctionnement du SGDSN hors GIC sont évalués à 87,5 M€ en
 ###### Communications électroniques sécurisées de l’État (28,5 M€ en AE et 29,2 M€ en CP)
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 67 -->
 
 - 22,3 M€ en AE et 22,9 M€ en CP sont destinés au fonctionnement des systèmes d’information sécurisés. Cela regroupe l’achat de matériels réseaux, de matériels de sécurité (firewalls notamment), de postes de travail et de petits matériels. Cela couvre également les dépenses pour le maintien en condition opérationnelle des systèmes d’information et le transfert de compétences nécessaires à leur utilisation. La modification du calendrier de certains projets a pour incidence un rehaussement du montant 2024 des AE et des CP à hauteur de 4,3 M€ ;
 
@@ -2524,7 +2466,6 @@ Les crédits de fonctionnement du SGDSN hors GIC sont évalués à 87,5 M€ en
 7,9 M€ de subvention pour charges de service public en AE et CP pour 2024 contribueront au financement de l’Institut des hautes études de défense nationale (IHEDN).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 ##### 2. Fonds spéciaux
 
@@ -2559,7 +2500,6 @@ Les crédits d’investissement prévues par le SGDSN hors GIC pour 2024 s’él
 - 0,1 M€ d’AE et CP seront consacrés à l’acquisition et au développement d’outils numériques de formation à certains enjeux de défense et de sécurité nationale.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 69 -->
 
 ###### Parc immobilier (9,3 M€ en AE et 7,9 M€ en CP)
 
@@ -2586,7 +2526,6 @@ Les dépenses d’investissement prévues par le GIC pour 2024 sont évaluées �
 Le SGDSN a prévu une dotation de 3,9 M€ en AE et CP pour les dépenses d’intervention au profit d’entités privées ou publiques qui œuvrent par la veille et la recherche dans le domaine de la défense et la sécurité nationale, ainsi que dans le champ de la cyber sécurité. Il s’agit notamment du groupement d’intérêt public pour l’assistance aux victimes d’actes de cyber malveillance (ACYMA).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 #### ACTION (2,0 %)
 
@@ -2618,7 +2557,6 @@ Le décret n° 2005-1283 du 17 octobre 2005 relatif au comité interministérie
 Le SGAE est également compétent pour connaître des questions traitées dans le cadre d’autres institutions ou organisations internationales, lorsqu’elles relèvent de la compétence communautaire et font, à ce titre, l’objet d’une coordination communautaire (Organisation mondiale du commerce – OMC –, CNUCED, etc.).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 71 -->
 
 <!-- tableau id=p071-t157 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2651,7 +2589,6 @@ La répartition prévisionnelle des 3,14 M€ de crédits de fonctionnement en 
 Le soutien financier du SGAE au Groupement d’intérêt économique « Toute l’Europe », site de référence et de diffusion de la culture européenne, se traduit par le versement d’une subvention de 0,63 M€ en AE et en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 #### ACTION (13,7 %)
 
@@ -2693,7 +2630,6 @@ Les crédits de l’action 10 s’élèvent à 70,7 M€ en AE et 101,6 M€ 
 Les crédits mis en œuvre par la délégation interministérielle à l’encadrement supérieur de l’État (DIESE), précédemment portés par l’action 10, sont en 2024 redéployés sur la nouvelle action 17 « Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’État » du programme 129.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 73 -->
 
 <!-- tableau id=p073-t157 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2750,7 +2686,6 @@ Les services soutenus dans leur fonctionnement, totalement ou partiellement, par
 Les crédits de fonctionnement prévus pour 2024 s’élèvent à 47,5 M€ en AE et 80,6 M€ en CP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 ##### Dépenses immobilières du site Ségur-Fontenoy (5,5 M€ en AE et 38,1 M€ en CP)
 
@@ -2783,7 +2718,6 @@ Les crédits alloués aux dépenses informatiques et de télécommunications per
 - les services mutualisés (0,6 M€ en AE et CP) concernent les prestations du service desk
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 75 -->
 
 Les crédits prévus pour les projets informatiques (6,1 M€ en AE et 5,7 M€ en CP) se décomposent de manière suivante :
 
@@ -2830,7 +2764,6 @@ Les dépenses d’investissement prévues pour 2024 s’élèvent à 7,5 M€ e
 - Investissements informatiques et de télécommunications : 1,9 M€ en AE et CP. Les dépenses d’acquisition de licences et matériels spécifiques liées aux différents projets techniques de la DSI sont fixées à 0,9 M€ en AE en CP pour 2023. Au-delà, 1 M€ en AE et en CP vont être consacrés à l’élaboration d’un plan de continuité de l’activité en cas de cyber-attaque.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2872,7 +2805,6 @@ Les quatre missions principales de France Stratégie sont les suivantes :
 France Stratégie est également chargé de coordonner un réseau de huit organismes : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Conseil d’orientation pour l’emploi (COE), le Haut Conseil de la famille, de l’enfance et de l’âge (HCFEA), le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS), le Haut Conseil pour le climat (HCC) et le Centre d’études prospectives et d’informations internationales (CEPII). Ces huit organismes font partie du périmètre budgétaire de l’action 11 « Stratégie et prospective ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 77 -->
 
 ##### 2. Le Conseil d’analyse économique
 
@@ -2911,7 +2843,6 @@ Les missions principales du COE sont les suivantes :
 - formuler, à partir des études et des analyses disponibles, un diagnostic sur les causes du chômage et d’établir un bilan du fonctionnement du marché du travail, ainsi que des perspectives à moyen et à long terme pour l’emploi ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 - évaluer les dispositifs existants d’aide à l’emploi, aux parcours professionnels et à la formation, en s’appuyant en particulier sur les expériences locales et les réformes menées à l’étranger, notamment dans les pays de l’Union européenne ;
 
@@ -2938,7 +2869,6 @@ Créé par décret n° 2012-428 du 29 mars 2012 le Haut Conseil du financement 
 Le Haut Conseil est chargé d’établir un état des lieux du système de financement de la protection sociale, dont une première édition a été réalisée en octobre 2013 et de formuler des propositions d’évolution de ce dernier. Il peut, en outre, être saisi de toute question relative au financement de la protection sociale par la Première ministre, le ministre chargé de la sécurité sociale ou le ministre chargé de l’économie.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 79 -->
 
 ##### 8. Le Centre d’études prospectives et d’informations internationales
 
@@ -2973,7 +2903,6 @@ Il rend chaque année un rapport sur :
 Le HCC peut rendre des avis sur des politiques déjà adoptées, et indiquer ce qui dans ces politiques a été efficace ou non vis-à-vis de l’objectif de réduction d’émissions de gaz à effet de serre que la France s’est fixé. Il peut aussi rendre des avis sur des projets de lois en cours d’élaboration (par exemple, les lois de finances), des décrets ou des projets de décret (par exemple, la Programmation pluriannuelle de l’énergie ou la Stratégie nationale bas carbone). Il peut également fournir des propositions pour informer l’ensemble des acteurs du débat politique, le gouvernement, mais aussi les parlementaires et les citoyens.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p080-t157 pages=80 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3018,7 +2947,6 @@ Dans ce cadre, 2,8 M€ sont prévus dans les domaines suivants :
 - Déplacements en métropole et à l’étranger : 0,2 M€. Ces dépenses concernent essentiellement la participation à des colloques et séminaires, (agents ou intervenants extérieurs), la présentation d’articles auprès de divers organismes de recherche.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 81 -->
 
 ##### 2. Dépenses de fonctionnement courant
 
@@ -3061,7 +2989,6 @@ Pour 2024, les prévisions de rattachement de fonds de concours et d’attributi
 - 0,24 M€ correspondant au solde des crédits attribués au CGSP en remboursement des dépenses d’étude réalisées dans le cadre de l’évaluation du Plan France Très Haut Débit. Les fonds seront versés sur le fond de concours 1-2-00388 « Investissement d’avenir ».
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 #### ACTION (3,5 %)
 
@@ -3108,7 +3035,6 @@ Placée sous l’autorité de la Première ministre, la MILDECA est chargée d
 Pour la mise en œuvre de cette action, la MILDECA s’appuie sur l’Observatoire français des drogues et des tendances addictives (OFDT), un groupement d’intérêt public (GIP) à qui elle verse une subvention pour charges de service public et qui est administré par une assemblée générale rassemblant notamment l’ensemble des ministères membres du GIP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 83 -->
 
 Son rôle est l’observation des évolutions des consommations et des comportements, la diffusion des données et l’évaluation des actions menées dans le champ des drogues et des addictions.
 
@@ -3133,7 +3059,6 @@ Les crédits de la MILDECA permettent d’initier de nouveaux projets ou d’a
 La lutte contre les drogues et les conduites addictives appelle une approche internationale qui vise à partager les acquis en impulsant au niveau européen et international une politique claire, cohérente et équilibrée, en favorisant l’échange d’informations opérationnelles, en promouvant des politiques de développement alternatif durable dans les pays producteurs. Ce volet doit permettre d’améliorer la connaissance des routes de la drogue et d’accroître la coordination entre les ministères concernés par une mutualisation des moyens et des actions.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p084-t157 pages=84 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3173,7 +3098,6 @@ Ces crédits participent à la mise en œuvre de la politique publique de lutte 
 Ces crédits financent des projets de prévention innovants pilotés par la MILDECA (par exemple, la prévention des conduites addictives des jeunes accueillis dans les établissements de l’enseignement agricole), ainsi que des projets de recherche scientifique (par exemple, l’exploitation par l’INSERM de la cohorte Constances pour caractériser finement les conduites addictives de différents publics), ainsi que des évaluations de dispositifs (par exemple, l’évaluation de programmes de renforcement des compétences psycho-sociales). Une autre partie du budget est dévolue au soutien de projets menés par des organismes internationaux, tant dans la réduction de l’offre que dans la réduction de la demande : projets de l’office des Nations unies contre la drogue et le crime (ONUDC) ou du groupe « Pompidou », groupe intergouvernemental de coopération en matière de lutte contre l’abus et le trafic illicite des stupéfiants créé en 1971, qui réunit aujourd’hui 35 États-membres.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 85 -->
 
 ##### Au niveau territorial (8,6 M€ en AE et CP)
 
@@ -3194,7 +3118,6 @@ Le fonds de concours est alimenté par les sommes en liquides et par le produit 
 Les crédits perçus tout au long d’une année par le fonds sont ouverts l’année suivante sur le budget opérationnel de programme de la MILDECA, par voie d’arrêté de report du ministre chargé du budget. Ainsi, le montant de FDC rattaché en septembre 2023 est de 35 M€ en 2023. Ils feront l’objet d’un report en 2024 pour être exécutés. Le montant des reports de fonds de concours sera ajusté des autres rattachements qui pourraient avoir lieu en fin de gestion 2023 et de l’exécution constatée en gestion 2023 sur les crédits mis à disposition. Ils sont ensuite répartis entre unités opérationnelles ministérielles selon une clef actée en réunion interministérielle en 2007 : 35 % pour la police, 25 % pour la gendarmerie, 20 % pour le ministère de la justice, 10 % pour la direction générale des douanes et droits indirects (DGDDI). 10 % des crédits sont réservés pour financer des actions de prévention pilotées par la MILDECA. Les crédits mis à disposition des administrations en 2024 devraient ainsi s’élever à 12,25 M€ pour la police nationale, 8,75 M€ pour la gendarmerie nationale, 7 M€ pour la Justice et 3,5 M€ pour la DGDDI, les actions pilotées par la MILDECA mobilisant 3,5 M€.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 L’usage de ces crédits est décliné en cinq objectifs pluriannuels principaux :
 
@@ -3242,7 +3165,6 @@ Conformément à la nouvelle feuille de route de la DINUM mise en place en 2023,
 - assurer les fonctions RH de la filière numérique en apportant des réponses aux questions d’attractivité, de pérennisation et de formation des agents du numérique de l’État.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 87 -->
 
 <!-- tableau id=p087-t174 pages=87 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3281,7 +3203,6 @@ L’évolution du budget de la DINUM est de 0,9 M€ en AE et 11,9 M€ en CP.
 Les crédits de fonctionnement de la DINUM inscrits sur le programme 129 pour 2024 s’élèvent à 33,4 M€ en AE et 35,6 M€ en CP. Ils sont répartis comme suit entre les départements de la DINUM :
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 - Infrastructures et services opérés (ISO) : 13,4 M€ en AE et 15,6 M€ en CP
 
@@ -3318,7 +3239,6 @@ Les actions du département ÉTALAB sont consacrées à l’analyse et à la v
 - promotion de la culture de valorisation, de pilotage par la donnée et de bonnes pratiques pour la gestion de projet d’intelligence artificielle et de datasciences ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 89 -->
 
 - incubation des produits interministériels d’intelligence artificielle, de datasciences et de croisement de données interministérielles ;
 
@@ -3353,7 +3273,6 @@ Les crédits d’intervention de la DINUM pour l’année 2024 s’élèvent à
 Une partie du rattachement attendu en 2024 sur le fonds de concours pour l’insertion professionnelle des personnes handicapées dans la fonction publique (FIPHFP) devrait être consommée par voie de subventions, à hauteur de 0,2 M€ AE et CP, pour financer des communs numériques à destination de collectivités locales et associations.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 ##### FONDS DE CONCOURS
 
@@ -3385,7 +3304,6 @@ Outre une stratégie de gestion des ressources humaines reposant sur les lignes 
 À ce titre, la DIESE coordonne et anime l’action des délégués ministériels à l’encadrement supérieur (DES). Elle organise annuellement des dialogues de gestion afin de mesurer les progrès accomplis par chaque employeur et déterminer les priorités d’action, comme la mise en place de plans managériaux ou le dispositif d’évaluation collégiale. La DIESE s’attache également à diffuser les bonnes pratiques, au sein de l’État ou en assurant une veille auprès des autres univers professionnels.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 91 -->
 
 <!-- tableau id=p091-t175 pages=91 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3433,7 +3351,6 @@ L’INSP participe activement à la mise en œuvre de l’action de politique de
 - la mise en place d’une tête de réseau de la formation continue des cadres supérieurs et dirigeants de l’État, en lien avec la politique stratégique interministérielle ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 - l’intégration d’apports des sciences et de la recherche sur l’action publique dans l’offre de formation initiale ;
 
@@ -3442,7 +3359,6 @@ L’INSP participe activement à la mise en œuvre de l’action de politique de
 Les principales activités de l’INSP sont détaillées dans le volet Opérateurs de ce document.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 93 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3486,7 +3402,6 @@ Il est à noter que l’INSP, jadis rattaché au programme 148, est désormais 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p094-t168 pages=94 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3507,7 +3422,6 @@ Il est à noter que l’INSP, jadis rattaché au programme 148, est désormais 
 Du fait de son rattachement au programme 129, il est à noter que l’INSP voit ses effectifs (454 ETPT), jadis présents sur le programme 148, être également rattachés au programme 129.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Coordination du travail gouvernemental Opérateurs Programme n° 129 95 -->
 
 ## Opérateurs
 
@@ -3538,7 +3452,6 @@ L’Ordre de la Légion d’honneur s’est résolument engagé dans une démarc
 Il s’agit de l’ensemble des dossiers traités par la grande chancellerie dans ses missions de proposition et de gestion des décorations : dossiers de propositions des ministères (9 451 propositions en 2022) avec seulement deux promotions spéciales (JO de Pékin et 60e anniversaire de la guerre d’Algérie. En revanche le Président de la République a continué de diminuer les contingents dans les ordres nationaux.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2024 -->
 
 La gestion des dossiers de nominations et de promotions, réalisée postérieurement à la publication des décrets de nominations et de promotions, a concerné 12 500 dossiers du fait du report des cérémonies de remise initialement prévues en 2020 et 2021.
 
@@ -3581,7 +3494,6 @@ D’autre part, l’institution poursuit ses projets relatifs à ses missions pr
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Coordination du travail gouvernemental Opérateurs Programme n° 129 97 -->
 
 Les crédits prévus pour la GCLH en 2024 s’élèvent à 31,04 M€ en AE et CP, en augmentation de 1,40 M€ par rapport à 2023. Ils sont répartis entre 1,11 M€ pour la subvention pour charges de service public (27,80 M€ en 2024 contre 26,69 M€ en 2023) et 0,29 M€ (3,24 M€ en 2024 contre 2,95 M€ en 2023) pour la subvention pour charges d’investissement destinée au financement de travaux immobiliers.
 
@@ -3622,7 +3534,6 @@ Pour mémoire, il convient de rappeler que l’ensemble des bâtiments est propr
 Ces bâtiments sont pour la plupart d’entre eux très anciens et font partie du patrimoine historique national. Leur entretien et leur rénovation sont particulièrement coûteux.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2024 -->
 
 L’Ordre de la Légion d’honneur a l’obligation de pourvoir à l’entretien de ses bâtiments. Il s’agit pour certains d’entre eux de bâtiments historiques, mais aussi d’établissements scolaires accueillant des jeunes filles en internat. Il y a également un musée qui accueille du public. L’entretien de ces lieux constitue ainsi une obligation et revêt un caractère d’importance.
 
@@ -3663,7 +3574,6 @@ Les emplois rémunérés par l’État par d’autres programmes passent de 12 e
 La formation dispensée dans le cadre de la session nationale a notamment pour objet de permettre à l’ensemble des auditeurs d’appréhender d’emblée la dimension intersectorielle, interdisciplinaire, interministérielle, mais aussi européenne et internationale, des questions de défense et de sécurité (socle commun).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Coordination du travail gouvernemental Opérateurs Programme n° 129 99 -->
 
 Le socle commun à tous les auditeurs, quelle que soit leur spécialisation, vise à forger une culture de défense commune déclinée en 5 majeures spécifiques (« Armement et économie de défense », « Défense et sécurité économiques », « Enjeux et stratégies maritimes », « Politique de défense », « Souveraineté numérique et cybersécurité ») qui répondent au besoin d’approfondissement d’auditeurs recrutés en fonction de leurs compétences propres. Par ailleurs, l’IHEDN organise des sessions en régions, des cycles jeunes, des sessions spécialisées ainsi que des sessions internationales.
 
@@ -3716,7 +3626,6 @@ En 2024, l’IHEDN consolidera le modèle de son offre de formation :
 La réhabilitation du bâtiment 10, futur bâtiment à destination de la formation des auditeurs, s’achèvera en juin 2024.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p100-t151 pages=100 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3765,7 +3674,6 @@ L’Institut national du service public (INSP), créé le 1er janvier 2022, est 
 Rattaché jusqu’alors au programme 148, l’Institut national du service public a intégré le programme 129 en 2023.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Coordination du travail gouvernemental Opérateurs Programme n° 129 101 -->
 
 ###### Recrutement
 
@@ -3812,7 +3720,6 @@ La cinquième et dernière grande mission de l’INSP est de contribuer au rayon
 - en formant des élèves du monde entier.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2024 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3864,7 +3771,6 @@ Un futur contrat d’objectifs et de performance (COP) poursuivra le développe
 L’augmentation de la subvention pour charge de service public (SCSP) entre 2023 et 2024 est de +1 M€.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Coordination du travail gouvernemental Opérateurs Programme n° 129 103 -->
 
 Elle permet :
 
@@ -3910,7 +3816,6 @@ Ces surcoûts seront en 2024 prélevés sur la trésorerie de l’INSP (niveau d
 Comme en LFI pour 2023, le nombre d’emplois rémunérés sous plafond par l’opérateur s’élève à 454 en PLF pour 2024. De plus, 15 emplois sont rémunérés hors plafond (5 contrats aidés et 3 apprentis).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2024 -->
 
 #### OPÉRATEUR OFDT - Observatoire Français des Drogues et des Tendances addictives
 
@@ -3948,7 +3853,6 @@ Suite à l’élection du nouveau directeur à l’Assemblée Générale du GIP 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Coordination du travail gouvernemental Opérateurs Programme n° 129 105 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3974,7 +3878,6 @@ Suite à l’élection du nouveau directeur à l’Assemblée Générale du GIP 
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4011,7 +3914,6 @@ Pour l’année 2024, les objectifs de performance du programme 308 se déclinen
 Toutes les entités du programme disposent d’un dispositif de performance. Le libellé des objectifs, volontairement large, permet une grande transversalité au programme. Avec les objectifs « Défendre et protéger efficacement les droits et les libertés » et « Optimiser la gestion des fonctions support », la performance de la plupart des autorités administratives indépendantes est mesurée par des indicateurs transversaux.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Protection des droits et libertés Programme n° 308 109 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4048,7 +3950,6 @@ Toutes les entités du programme disposent d’un dispositif de performance. Le 
 ##### INDICATEUR 4.1 : Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4077,7 +3978,6 @@ Les saisines sur un programme et celles relatives à des problèmes de réceptio
 Dans le cadre de la réponse graduée, l’Arcom reçoit quotidiennement des saisines de quatre ayants droit : l’Association de lutte contre le piratage audiovisuel (ALPA), la Société des auteurs, compositeurs et éditeurs de musique (Sacem), la Société civile des producteurs phonographiques (SCPP) et la Société civile des producteurs de phonogrammes en France (SPPF). Ces saisines sont adressées directement par les ayants droit via une interconnexion sécurisée.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 111 -->
 
 ###### Commission d’accès aux documents administratifs (CADA)
 
@@ -4116,7 +4016,6 @@ Il est rappelé que, selon la complexité de chaque dossier, il existe un délai
 La CNIL reçoit des plaintes, principalement de particuliers, pour non-respect du RGPD et de la loi « informatique et libertés » (plus de 12 000 en 2022, dont près de 8 000 transmises au service des plaintes). Le téléservice de « plainte en ligne », accessible sur le site cnil.fr, est utilisé par plus de 90 % des personnes qui saisissent la CNIL. Les principaux motifs de saisine sont l’opposition à figurer dans un fichier (notamment sur internet), tous secteurs d’activité confondus, et la prospection commerciale. Un nombre croissant de plaintes concerne des acteurs établis en dehors de l’Union européenne, des dispositifs technologiques innovants et des plaintes collectives émanant d’associations de défense des consommateurs ou des libertés ; plus de 12 % des plaintes reçues en 2020 concernaient des traitements transfrontaliers de données personnelles au sein de l’Union européenne nécessitant une coopération avec les homologues de la CNIL.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Les sous-indicateurs CNIL 1.3 concernent, d’une part, le délai moyen de première réponse aux saisines reçues par le service des plaintes de la CNIL et, d’autre part, le délai moyen de traitement de ces saisines (de leur réception jusqu’à leur clôture).
 
@@ -4147,7 +4046,6 @@ Le CCNE se donne comme objectif de poursuivre ses efforts en vue de la réductio
 Le délai de traitement des dossiers est calculé en tenant compte de la date de réception de la demande auprès de la CADA et de la notification des demandes d’avis et de conseil. Ce temps comprend le temps d’instruction des demandes, de plus en plus nombreuses. L’objectif est d’agir sur toutes les étapes de l’instruction afin de réduire ce délai.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 113 -->
 
 ###### Autorité publique française de régulation de la communication audiovisuelle et numérique ( ARCOM)
 
@@ -4178,7 +4076,6 @@ La Commission nationale de contrôle des techniques de renseignement (CNCTR) ren
 L’indicateur retenu permet de mesurer une partie des activités de contrôle a posteriori de la CNCTR. Outre le suivi individualisé des dossiers depuis ses locaux, la CNCTR réalise en effet des inspections au sein des services de renseignement, du premier et du second cercle, centraux et déconcentrés.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 ###### Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -4203,7 +4100,6 @@ Lorsqu’un responsable de traitement de données à caractère personnel ne res
 Le sous-indicateur CNIL 1.6 précise le niveau de suivi, par les responsables de traitements de données à caractère personnel, des mises en demeure et injonctions qui leur sont adressées, sous le contrôle du service des sanctions de la Commission.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 115 -->
 
 #### INDICATEUR
 
@@ -4260,7 +4156,6 @@ Numérateur : nombre de dossiers enregistrés par an (comprend les dossiers ins
 Dénominateur : nombre d’ ETPT « rédacteurs » consommé.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Sous-indicateur Nombre de dossiers sortants par an/ nombre d’ ETP d’agents traitants
 
@@ -4299,7 +4194,6 @@ Dans la continuité des volumes constatés en 2021,2022 et 2023, les saisines c�
 S’agissant des saisines sur un programme, la projection pour 2023 est en diminution par rapport à 2022. Pour les années suivantes, à savoir de 2024 à 2026, le nombre estimé de saisines serait stable par rapport à 2023 aux alentours de 35 000 annuellement. Cette baisse structurelle depuis 2023 s’explique par plusieurs facteurs comme la mise en place du nouveau formulaire et dès la création de l’Arcom, d’outils serviciels et pédagogiques pour répondre aux questions et remarques adressées par les téléspectateurs et auditeurs ainsi que le recours croissant des téléspectateurs aux réseaux sociaux pour exprimer leur perception d’un programme.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 117 -->
 
 Sur le 1er semestre 2023, les thématiques qui ont suscité le plus d’alertes sont les propos jugés racistes, homophobes et ceux sur la GPA (gestation pour autrui), mais dans des proportions moindres que sur le 1er semestre 2022.
 
@@ -4330,7 +4224,6 @@ Le nombre de dossiers reçus comme celui des dossiers instruits par la Commissio
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le nombre de dossiers sortants correspond aux conseils, avis et sanctions rendus par la CADA chaque année. Là encore, 2022 est une nouvelle année record, le nombre de dossiers sortants n’ayant cessé d’augmenter depuis 2018 (+32,85 % par rapport à la moyenne des quatre années précédentes, et +8,72 % par rapport à 2021). Son taux de couverture est de 104 %.
 
@@ -4375,7 +4268,6 @@ Modalités de calcul : le nombre de déclarations contrôlées correspond au no
 En 2024, à l’image des exercices précédents, la Haute Autorité ciblera ses contrôles sur les élus soumis à des obligations déclaratives. Un examen systématique sera effectué sur les déclarations déposées par les représentants français au Parlement européen élus en juin 2024. Les contrôles porteront également sur le reliquat des déclarations adressées par les sénateurs élus en 2023 dont l’échéance du dépôt est fixée à fin novembre 2023. Enfin, une attention particulière sera accordée au suivi des évolutions substantielles du patrimoine et des intérêts des responsables publics soumis au contrôle de la Haute Autorité.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 119 -->
 
 En 2023-2024, la Haute Autorité a par ailleurs décidé de contrôler davantage certains dirigeants du secteur public (responsables des autorités administratives et publiques indépendantes, titulaires d’emplois et de fonctions à la décision du Gouvernement, responsables militaires par exemple). Dans la perspective de l’organisation des Jeux olympiques et paralympiques, un focus sera également fait sur les déclarations des dirigeants des principales fédérations et instances sportives, ainsi que des responsables publics élus au sein de collectivités qui accueilleront des épreuves. L’ensemble de ces contrôles devrait représenter plus de la moitié des examens effectués en 2024.
 
@@ -4412,7 +4304,6 @@ Sources des données  : les données sont fournies par la directions de l’ins
 Modalités de calcul : cet indicateur est calculé par différence entre la date de fin d’instruction du dossier et celle de réception par l’institution. Par ailleurs, tous les dossiers sont pris en compte dans le calcul de cet indicateur, ce qui inclut les dossiers irrecevables pour lesquels l’institution apporte dans le cadre de sa mission d’accès aux droits une information/réorientation aux réclamants ainsi que les dossiers traités par les délégués présents sur l’ensemble du territoire.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -4477,7 +4368,6 @@ Sous-indicateur Délai moyen de traitement des ordonnances de la CADA
 Sources de données  : les données sont fournies par le secrétariat général de la Commission d’accès aux documents administratifs.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 121 -->
 
 Modalités de calcul : les données s’appuient sur l’utilisation d’un système automatisé de gestion et d’information dans lequel est saisi chaque événement de la procédure de traitement pour chaque demande (date d’enregistrement de la demande, date de départ de la lettre de notification). Le délai affiché correspond à la moyenne du nombre de jours entre la date d’accusé de réception et la date de notification pour les dossiers traités selon la procédure.
 
@@ -4522,7 +4412,6 @@ Après un premier niveau d’examen de la recevabilité et du caractère fondé 
 S’agissant du délai moyen de 1er traitement, la CNIL est tenue d’informer les plaignants de l’état d’avancement de leur dossier dans un délai de 3 mois correspondant à la cible fixée à 90 jours. Compte tenu du nombre à nouveau à la hausse et de la complexité croissante des plaintes, et malgré les efforts organisationnels mis en œuvre, le délai moyen de 1er traitement n’a pas vocation à être réduit en 2024.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Une réduction progressive de ce délai en 2025 (85 jours) et 2026 (80 jours) demeure toutefois un objectif.
 
@@ -4557,7 +4446,6 @@ Un délai de réponse de quarante-cinq jours lui paraît adapté, sous réserve 
 Si le volume des saisines de toute nature a baissé au cours du premier semestre de l’année 2023, le nombre de demandes d’avis portant sur le départ dans le secteur privé des responsables et agents publics se maintient toutefois à un niveau comparable à celui de l’année antérieure. En outre, les remaniements ministériels opérés en juin 2022 et juillet 2023 ont eu une incidence notable sur l’activité de la Haute autorité. L’année 2023 a par ailleurs été marquée par l’augmentation du contentieux tendant à l’annulation de décisions de la Haute Autorité, et la baisse des saisines irrecevables et erronées. Il en résulte mécaniquement une augmentation du délai moyen de traitement des dossiers et le maintien du délai d’un délai moyen de traitement de 40 jours reste un objectif ambitieux.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 123 -->
 
 S’agissant de l’année 2024, aucun élément objectif ne permet d’anticiper une diminution des demandes d’avis portant sur le départ dans le secteur privé des responsables et agents publics, pas plus que des autres domaines d’activités du service concerné. Dans un tel contexte, la cible de 40 jours est maintenue pour 2024 mais dépendra de l’évolution du nombre des demandes et des moyens que peut y consacrer l’autorité.
 
@@ -4593,7 +4481,6 @@ Le nouveau dispositif de lutte contre le piratage sportif, introduit par les dis
 Durant l’ensemble de l’année 2022, l’Arcom a reçu 85 saisines émanant de quatre titulaires de droits sportifs (deux éditeurs de programmes audiovisuels et deux ligues sportives), portant sur dix compétitions sportives, pour un total de 767 noms de domaine effectivement bloqués par les fournisseurs d’accès à internet (FAI).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Durant la période janvier-juillet 2023, le recours à ce dispositif s’est renforcé. L’Arcom a ainsi reçu 85 saisines – mais en sept mois seulement - émanant des mêmes quatre titulaires de droits sportifs (deux éditeurs de programmes audiovisuels et deux ligues sportives), portant sur dix compétitions sportives, pour un total de 1 318 noms de domaine effectivement bloqués par les FAI.
 
@@ -4620,7 +4507,6 @@ Compte tenu de ces différents éléments, le délai moyen de traitement des sai
 C’est la raison pour laquelle le délai moyen de notification des mesures de blocage des sites diffusant illicitement des manifestations et compétitions sportives ou des sites miroirs avait été fixé, de façon prévisionnelle, à 10 jours pour 2023 avec une tendance globale à la réduction de ce délai sur la période 2024-2026 avec une cible à 7 jours.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 125 -->
 
 ###### Sous-indicateur : « Délai moyen de traitement des saisines sur un programme reçues et instruites »
 
@@ -4669,7 +4555,6 @@ Modalités de calcul :
 Les résultats intègrent les missions conduites entre le 1er janvier et le 31 décembre de chaque année.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Commission nationale de contrôle des techniques de renseignement (CNCTR)
 
@@ -4704,7 +4589,6 @@ Le nombre de vérifications est directement lié au nombre de demandes d’exerc
 Néanmoins, il convient de rappeler que la CNIL n’a pas la maîtrise des demandes qu’elle reçoit. Les demandes portant sur des fichiers relevant de l’exercice des droits indirect sont en effet régulièrement motivées par des éléments de contexte indépendants des actions de la CNIL. A ce titre, elles sont difficilement prévisibles, rendant par conséquent délicat la détermination de perspectives concernant le nombre de vérifications conduites par la CNIL au titre de l’exercice des droits indirect.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 127 -->
 
 Cependant, il est d’ores et déjà possible d’anticiper pour 2023 et 2024 une augmentation du nombre de demandes d’exercice des droits indirect reçues par la CNIL pour deux raisons principales :
 
@@ -4751,7 +4635,6 @@ Modalités de calcul :
 Les résultats intègrent les missions conduites entre le 1er janvier et le 31 décembre de l’année n-1. Compte tenu de la complexité du processus d’élaboration des rapports, le délai moyen de publication des rapports de l’année n ne peut être connu de manière définitive que l’année suivante.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4796,7 +4679,6 @@ Modalités de calcul : une requête ciblée sur AGORA permet de recenser tous le
 [^1]: [1] Les résultats de cet indicateur se sont progressivement améliorés sans atteindre un niveau satisfaisant : de 25 mois en 2015 à 16 mois en 2019.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 129 -->
 
 Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -4827,7 +4709,6 @@ En complément, la formation restreinte de la CNIL (chargée de prononcer les sa
 En l’état et sous réserve du bilan de la mise en œuvre des injonctions dans le cadre de la nouvelle procédure de sanction simplifiée qui sera réalisé dans le cadre du RAP 2023, il est proposé de maintenir les cibles à 95 % pour les trois prochaines années.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 2 – Renforcer l’efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs
 
@@ -4874,7 +4755,6 @@ Les sources de données sont :
 - le fichier de suivi de dérogations d’usage de fréquences.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 131 -->
 
 Modalités de calcul :
 
@@ -4913,7 +4793,6 @@ Le nombre de fréquences de la bande FM mises en appel à candidatures dépend, 
 Les cibles indiquées pour l’indicateur « Fréquences nouvelles autorisées et nouveaux services conventionnés et déclarés » sont susceptibles d’évoluer en fonction des conclusions qui pourront être tirées du livre blanc sur l’avenir de la radio en cours d’élaboration et dont l’aboutissement est prévu en 2024.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### Pour la télévision
 
@@ -4940,7 +4819,6 @@ En 2026, l’estimation du nombre de nouvelles conventions est très en retrait 
 Le décret n° 2021-793 du 22 juin 2021 a créé un régime de conventionnement pour les services de médias audiovisuels à la demande. Les services établis en France et franchissant le seuil d’un million d’euros de chiffre d’affaires annuel net sur le territoire français sont ainsi soumis au régime du conventionnement. Pour les services qui ne sont pas établis en France mais ciblent le public français, l’éditeur dispose de la faculté de conclure une convention avec l’Arcom si le service franchit le seuil de cinq millions d’euros de chiffre d’affaires annuel net réalisé sur le territoire français et si son audience est supérieure à 0,5 % de l’audience totale en France de la catégorie de services de médias audiovisuels à la demande dont il relève. A défaut de convention, l’Arcom notifie à l’éditeur du service les obligations issues de ce nouveau cadre.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 133 -->
 
 En 2021, année de première application du décret, trois conventions ont été signées entre l’Arcom et des éditeurs de services de médias audiovisuels à la demande extra nationaux (Netflix, Disney+ et Amazon Prime Video VàDA) et l’Autorité a par ailleurs notifié trois services (Apple TV App -iTunes Store, Google Play Movies & TV & YouTube Movies and Shows et Amazon Prime Video VàD payante à l’acte).
 
@@ -4994,7 +4872,6 @@ Pour la radio, ce nombre correspond :
 - au nombre de réaménagements de radios privées et publiques en FM et RNT (DAB+) ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 - au nombre de reconductions d’autorisations hertziennes (nombre de fréquences concernées par chacune des opérations de reconductions), qu’elles relèvent de la compétence des comités territoriaux de l’audiovisuel ou de l’Autorité ;
 
@@ -5025,7 +4902,6 @@ En 2025 et 2026, l’estimation du nombre de modifications administratives a vol
 Pour les années 2024, 2025 et 2026, les estimations tiennent essentiellement compte du nombre de modifications techniques que les opérateurs de multiplex de la TNT pourraient solliciter dans le cadre de leurs renouvellements de contrats et prennent en compte l’expérience des années précédentes. Une nette augmentation du nombre de modifications de fréquences a ainsi été prévue pour 2026, année au cours de laquelle un nombre important de contrats de diffusion (d’une durée de cinq ans) devraient être renouvelés, comme cela a été le cas en 2016 et 2021.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 135 -->
 
 ##### Pour les services de médias audiovisuels à la demande (SMAD)
 
@@ -5065,7 +4941,6 @@ Données issues du système d’information de la réponse graduée.
 Données prévisionnelles 2024, 2025 et 2026 estimées
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Modalités de calcul :
 
@@ -5106,7 +4981,6 @@ Les projections en volume pour les exercices 2023 à 2026 correspondent à des e
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 137 -->
 
 Précisions méthodologiques
 
@@ -5163,7 +5037,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 Numérateur : nombre traité par an (chiffres 2022), soit 40 360 lettres de deuxième recommandation et 3 201 constats de négligence caractérisée (lettres de notification) ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Dénominateur : nombre d’ ETPT d’agents traitants (18 en 2021, 15 en 2022 et en 2023, du fait de l’élargissement des missions de lutte contre le piratage dont ces agents sont en charge : lutte contre le piratage sportif, caractérisation des atteintes aux droits d’auteur et droits voisins, lutte contre les sites miroirs).
 
@@ -5192,7 +5065,6 @@ La CSDN, créée par la loi n° 98-567 du 8 juillet 1998, est chargée de donne
 Le règlement général sur la protection des données (RGPD) et la loi « informatique et libertés » modifiée insistent sur le rôle de la CNIL en matière d’éclairage de la décision politique. Les dossiers concernés par l’indicateur 4.1 sont les demandes d’avis transmises par les administrations centrales sur des projets de texte prévoyant le traitement de données à caractère personnel ainsi que sur des projets de fichiers mis en œuvre sous leur responsabilité. Les délais d’instruction dépendent de la complétude des dossiers reçus, de leur analyse par les services compétents de la CNIL (direction de l’accompagnement juridique et direction des technologies et de l’innovation), des délais et de la qualité des réponses reçues, ainsi que de la nature des suites données (courrier ou examen en séance plénière de la Commission). Le délai de réponse maximal aujourd’hui prévu par la loi est de 90 jours à compter de la réception de la demande dans certains cas (consultation sur un projet de loi ou de décret, demande de conseil) et de 98 jours (14 semaines) s’agissant de la mise en œuvre, par l’État, de traitements automatisés de données à caractère personnel.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 139 -->
 
 ##### Commission nationale consultative des droits de l’homme (CNCDH)
 
@@ -5222,7 +5094,6 @@ Pour toutes ces missions, l’Autorité procède régulièrement à la publicati
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -5287,7 +5158,6 @@ Modalités de calcul : du 1er janvier au 31 décembre de l’année N, nombre 
 Les cibles mentionnées sont moitié inférieures au délai prévu par la loi et correspondent au temps moyen nécessaire pour instruire les demandes d’avis et permettre à la commission de délibérer.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 141 -->
 
 ##### Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -5326,7 +5196,6 @@ La capacité de la CNCDH à éclairer les pouvoirs publics n’est plus à démo
 Plus globalement, depuis 2014, l’institution fait face à une augmentation très forte de son périmètre d’action (mandat sur la Traite des êtres humains en 2014, mandat sur l’exécution des arrêts de la cour européenne des droits de l’homme en 2015, mandat de suivi des mesures de l’état d’urgence anti-terroriste en 2016, mandat sur les entreprises et les droits de l’homme en 2017, mandat sur les LGBTphobies en 2018, mandat sur les droits des personnes handicapées en 2020) qui tend progressivement à modifier la façon dont l’institution nourrit les politiques publiques. C’est tout à fait flagrant s’agissant des Plans nationaux d’action interministériels portés par la DILCRAH, le Ministère des affaires étrangères ou encore le Comité interministériel du handicap, dont les mesures s’inspirent très directement des recommandations de la CNCDH.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2024 -->
 
 Dans le cadre de sa mission d’éducation et de sensibilisation aux droits humains, la Commission envisage de mener des travaux de nature très différente en 2024 : vidéos, formation des formateurs dans les Instituts nationaux supérieurs de professorat et de l’éducation (INSPE), diffusion en 2024 de l’ouvrage intitulé « Les droits de l’Homme : 13 idées reçues à déconstruire », diverses publications, projet de CNCDH des jeunes.
 
@@ -5349,7 +5218,6 @@ Les cibles 2024 (72) et 2025 (73) sont légèrement inférieures à la cible du 
 Les cibles 2024, 2025 et 2026 sont estimées sur la base d’une moyenne des réalisations des cinq derniers exercices.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 143 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5418,7 +5286,6 @@ Les cibles 2024, 2025 et 2026 sont estimées sur la base d’une moyenne des ré
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p144-t410 pages=144 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -5448,7 +5315,6 @@ Les cibles 2024, 2025 et 2026 sont estimées sur la base d’une moyenne des ré
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 145 -->
 
 <!-- tableau id=p145-t225 pages=145 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -5485,7 +5351,6 @@ Les cibles 2024, 2025 et 2026 sont estimées sur la base d’une moyenne des ré
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -5511,7 +5376,6 @@ Les cibles 2024, 2025 et 2026 sont estimées sur la base d’une moyenne des ré
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5560,7 +5424,6 @@ Le schéma d’emplois pour 2024 s’élève +29 ETP et se répartit comme suit
 - +2 ETP au sein de la Commission nationale de contrôle des techniques de renseignement (CNCTR), en raison de la hausse de son activité liée aux récentes évolutions législatives en matière de renseignement ;
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 149 -->
 
 - +2 ETP pour le Contrôleur général des lieux de privation de liberté (CGLPL) ;
 
@@ -5613,7 +5476,6 @@ Tous les agents du programme sont affectés en administration centrale.
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p150-t136 pages=150 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5656,7 +5518,6 @@ Les indicateurs de gestion des ressources humaines sont présentés dans le vole
 Le montant des cotisations employeur au compte d’affectation spéciale (CAS) « Pensions » est de 4,39 M€ au titre des personnels civils (taux de cotisation de 74,6 %) et de 0,33 M€ au titre des personnels militaires (taux de cotisation de 126,07 %) qui concernent la commission du secret de la défense nationale, le Contrôleur général des lieux de privation de liberté, la Commission nationale de contrôle des techniques de renseignement et la Commission nationale de l’informatique et des libertés.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 151 -->
 
 <!-- tableau id=p151-t151 pages=151 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5712,7 +5573,6 @@ L’impact du schéma d’emplois de l’année 2024 est de 2,63 M€. Il corre
 Le montant des mesures catégorielles s’élève à 0,56 M€. Ces mesures sont détaillées dans la partie dédiée.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 Les mesures générales (0,37 M€) comportent 0,33 M€ au titre de l’extension en année pleine de l’augmentation de
 
@@ -5757,7 +5617,6 @@ L’enveloppe prévue pour les mesures catégorielles correspond aux mesures ann
 Elle permettra également le financement de revalorisations indemnitaires visant à tenir compte de la technicité des postes et de l’attractivité des métiers mises en œuvre par les administrations relevant du programme.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 153 -->
 
 <!-- tableau id=p153-t136 pages=153 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -5776,7 +5635,6 @@ Elle permettra également le financement de revalorisations indemnitaires visant
 Le montant global de l’action sociale relative au programme 308 s’élève à 0,54 M€. Ce montant couvre principalement la restauration collective (0,37 M€ pour 625 agents).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -5814,7 +5672,6 @@ Le montant global de l’action sociale relative au programme 308 s’élève à
 La prévision des engagements non-couverts par des paiements au 31 décembre 2023 est de 3,1 M€. Ces engagements non couverts sont en partie issus de l’exercice 2022. Les paiements sont répartis sur les exercices 2024 et 2025. Ils correspondent essentiellement à des engagements pluriannuels pris par le Défenseur des droits, la CNIL et la Haute autorité pour la transparence de la vie publique.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 155 -->
 
 ### Justification par action
 
@@ -5840,7 +5697,6 @@ La régulation des données personnelles portée par la CNIL est en constante é
 Comme indiqué, les missions de la CNIL s’étoffent donc chaque année depuis 2018, à la demande du Gouvernement et en fonction des immenses besoins sociétaux en matière de protection des données. La CNIL a ainsi créé un nouveau service dédié à l’intelligence artificielle en 2023 (le SIA).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 Concernant l’activité liée aux professionnels, qui s’approprient peu à peu les nouveaux mécanismes du RGPD, les récents exercices sont marqués par la réception et le traitement de plus de 5 000 notifications de violation de données en France, qui permettent à la CNIL d’orienter au mieux son action de conseil ainsi que son action répressive et, finalement, de jouer son rôle dans l’écosystème de la cybersécurité. Pour répondre aux enjeux numériques de la vie quotidienne des Français, la CNIL a enrichi son offre éditoriale (recommandations, fiches, vidéos, etc.) et a créé de nouveaux outils pratiques pour aider les particuliers à maîtriser leurs données personnelles et exercer leurs droits.
 
@@ -5873,7 +5729,6 @@ Pour la première fois depuis la signature du RGPD, la CNIL a traité en 2022 pl
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 157 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5902,7 +5757,6 @@ Le Règlement européen transforme la régulation nationale en régulation europ
 Les dépenses d’action sociale intègrent principalement la restauration collective, la médecine du travail, l’accès à des prêts sociaux, le déplacement des personnes à mobilité réduite et la mise en place d’un dispositif d’écoute et de soutien psychologique à destination des agents de la Commission.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 ##### Les dépenses de fonctionnement courant (1,08 M€ en AE et en CP)
 
@@ -5948,7 +5802,6 @@ L’ARCOM a repris l’ensemble des missions précédemment exercées par le CSA
 - protéger les œuvres et objets protégés par un droit d’auteur ou un droit voisin à l’égard des atteintes à ces droits commises en ligne ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 159 -->
 
 - assurer la régulation et la veille dans le domaine des mesures techniques de protection et d’identification des œuvres et objets protégés par un droit d’auteur ou un droit voisin.
 
@@ -5981,7 +5834,6 @@ En 4 ans, ce ne sont pas moins de 12 lois ou ordonnances successives qui sont ve
 - protection des mineurs à l’égard de leur utilisation des réseaux sociaux avec la loi n° 2023-566 du 7 juillet 2023 visant à instaurer une majorité numérique et à lutter contre la haine en ligne.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 En outre, le 27 octobre 2022 a été publié au Journal officiel de l’Union européenne le règlement européen sur les services numériques (RSN, ou en anglais, Digital Services Act – DSA). Cette législation définit une nouvelle norme à l’échelle européenne en matière de responsabilité des plateformes en ligne, en protégeant mieux les utilisateurs d’internet et leurs droits fondamentaux, suivant un modèle de régulation systémique de ces acteurs similaire à celui mis en place par le cadre français. Entré en vigueur dès la mi-novembre, le règlement est directement applicable dans toute l’UE : dès 2023, aux très grandes plateformes et aux très grands moteurs de recherche, puis à l’ensemble des opérateurs numériques concernés à compter de février 2024.
 
@@ -6014,7 +5866,6 @@ Le budget initial (BI) 2024 sera adopté en fin d’année 2023. Compte tenu du 
 - investissement : 2,9 M€.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 161 -->
 
 L’enjeu de ce futur budget 2024 est à la fois de consolider les équipes permanentes de l’ARCOM afin de répondre au cadre législatif et réglementaire déjà existant (avec certaines missions relativement nouvelles) et de mettre en œuvre les nouvelles missions confiées à l’ARCOM, notamment l’application du règlement sur les services numériques (RSN) dès 2023 pour les très grandes plateformes et son extension à l’ensemble des plateformes courant 2024.
 
@@ -6035,7 +5886,6 @@ L’investissement informatique se traduit mécaniquement par une hausse du nive
 S’agissant du reste des dépenses de fonctionnement, pour certaines d’entre elles, elles évolueront de manière plus importante compte tenu du niveau d’inflation. C’est notamment le cas des loyers dont la hausse globale devrait être de l’ordre de 0,3 M€ par rapport à 2023.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 #### ACTION (7,4 %)
 
@@ -6061,7 +5911,6 @@ Le contrôle s’effectue sur la base de missions dont la longueur et l’effect
 En parallèle, le CGLPL traite environ 3 200 courriers environ par an, la plupart émanant de détenus ou de leurs familles. Cette tâche est accomplie par 7 contrôleurs permanents, sous le pilotage de la directrice des affaires juridiques et de son adjointe.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 163 -->
 
 <!-- tableau id=p163-t175 pages=163 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6107,7 +5956,6 @@ L’action 06 retrace les moyens de trois autorités indépendantes : la Commis
 Cette action est désormais scindée en trois sous-actions, une par entité, afin d’améliorer la lisibilité des crédits.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p164-t175 pages=164 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6146,7 +5994,6 @@ La Commission d’accès aux documents administratifs (CADA) créée par la loi 
 - elle établit un rapport annuel public présentant ses travaux et une analyse de l’activité, où peuvent figurer des propositions de modification des dispositions législatives ou réglementaires relatives au droit d’accès aux documents administratifs ou au droit de réutilisation des informations publiques.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 165 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6171,7 +6018,6 @@ Par ailleurs, le CCNE établit et rend public un rapport annuel d’activités q
 La loi n° 2021-1017 du 2 août 2021 relative à la bioéthique contient plusieurs mesures sur la gouvernance bioéthique. Elle élargit le périmètre du CCNE aux questions soulevées par les progrès scientifiques dans d’autres domaines que ceux de la biologie, de la médecine et de la santé (par exemple le développement de l’intelligence artificielle, l’environnement). Le CCNE anime désormais tous les ans des débats publics sur des problèmes éthiques en partenariat avec les espaces éthiques régionaux. En 2022, il a piloté et/ou a participé à l’organisation de plus de 300 évènements sur le thème de la Fin de vie dans toute la France.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 Le nombre des membres du Comité est passé en 2022 de 39 à 45, en sus de son président, avec six représentants d’associations de personnes malades et d’usagers du système de santé, d’associations de personnes handicapées, d’associations familiales et d’associations œuvrant dans le domaine de la protection des droits des personnes.
 
@@ -6208,7 +6054,6 @@ Concernant les dépenses propres au CCNE (hors CNPEN), les prévisions pour 2024
 - achats d’ouvrages, abonnements spécialisés, traductions, supports de communication, conseil en communication, avis, rapport d’activité, graphisme, frais d’impression et de reprographie, etc… (0,08 M€).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 167 -->
 
 Concernant les dépenses du CNPEN (0,2 M€), avec l’augmentation de 12 membres pour arriver à un total de 34 personnes, le budget se compose de :
 
@@ -6255,7 +6100,6 @@ Les crédits de fonctionnement de la CNCDH s’élèvent à 0,37 M€ en AE et 
 Ces crédits couvrent les dépenses de fonctionnement (coûts relatifs aux services et aux bâtiments, frais liés aux missions de son personnel et de ses membres, frais de représentation, dépenses d’informatique et de télécommunication, frais d’édition des différents rapports et études, frais de communication, organisation de colloques et de séminaires, gratifications de stages, financement de la maintenance du site internet de la CNCDH et divers frais de fonctionnement courant).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 L’organisation de la remise du « Prix des Droits de l’Homme de la République française – Liberté – Égalité – Fraternité » aux lauréats, qui se tient chaque année au mois de décembre à Paris, engendre également des frais de mission et de représentation qui sont imputés sur les crédits de fonctionnement de la CNCDH.
 
@@ -6285,7 +6129,6 @@ L’institution dispose parallèlement de près de cinq cent soixante-dix délé
 L’institution du Défenseur des droits peut être saisie directement par tout citoyen ou indirectement, par l’intermédiaire d’un député, d’un sénateur, d’un député européen, du président de l’Assemblée nationale ou du Sénat dans le cas de pétitions déposées auprès de l’assemblée concernée, mais aussi du médiateur européen ou d’un homologue étranger. Elle dispose également de la faculté de se saisir d’office.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 169 -->
 
 Depuis 2022, l’institution connaît une transformation substantielle de sa mission relative à la protection et à l’orientation des lanceurs d’alerte avec l’adoption de la loi n° 2022-401 du 21 mars 2022, notamment avec l’élargissement des compétences de l’institution à la certification des lanceurs d’alerte. Enfin, l’institution devra présenter tous les deux ans un rapport public sur le fonctionnement national de la protection des lanceurs d’alerte.
 
@@ -6316,7 +6159,6 @@ La répartition prévisionnelle des dépenses, pour 2024, se décline comme suit
 - 1,2 M€ en AE et en CP consacrés au pilotage des systèmes d’information et des applicatifs de l’institution, incluant des maintenances et des développements évolutifs, des expérimentations sur de nouvelles solutions numériques pour faciliter le collectif de travail et la collaboration entre les personnels, mais aussi la mise à niveau des outils numériques de l’institution et la sécurisation des échanges avec les lanceurs d’alerte ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 - 0,6 M€ en AE et CP pour des actions de promotion de l’égalité et de l’accès au droit au travers d’études et de conventions de partenariat, sans oublier le financement du programme « Jeunes ambassadeurs des droits de l’enfant – JADE » assuré par une centaine de jeunes en service civique.
 
@@ -6350,7 +6192,6 @@ La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique a
 Si, dans la plupart des cas, c’est à l’administration elle-même de rendre un avis, le nouveau dispositif de contrôle déontologique fait intervenir directement la Haute Autorité dans les cas des emplois les plus sensibles ou stratégiques (ex. : membre de cabinet ministériel, directeur d’administration centrale, directeur général des services de région/département/commune/EPCI de plus de 40 000 habitants, etc.), et selon un principe de subsidiarité lorsque l’administration a un doute sérieux qui ne peut être levé par le référent déontologue compétent.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 171 -->
 
 La Haute Autorité a également pour mission la gestion du répertoire numérique des représentants d’intérêts. Ces derniers sont tenus de renseigner des informations sur leur organisation, leurs actions de représentations d’intérêts et les moyens qui y sont consacrés.
 
@@ -6389,7 +6230,6 @@ La répartition prévisionnelle des dépenses hors-titre 2 pour 2024 se décline
 - 0,3 M€ en AE et CP au titre des dépenses informatiques (gestion et pilotage du système d’information, développement d’applicatifs). Pour rappel, 0,85 M€ ont été consacrés au projet de refonte des outils informatiques de la HATVP. L’engagement se fait sur trois années, 0,3 M€ seront ainsi engagés pour ce projet en 2024.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 #### ACTION (2,5 %)
 
@@ -6429,7 +6269,6 @@ Depuis sa création, la compétence de la CNCTR a été étendue par plusieurs l
 - la loi n° 2021-998 du 30 juillet 2021 relative à la prévention d’actes de terrorisme et au renseignement a pérennisé la technique dite de l’« algorithme », en incluant désormais, parmi les données pouvant faire l’objet de traitements automatisés, les « adresses complètes de ressources utilisées sur internet », ainsi qu’en précisant les conditions dans lesquelles cette technique peut être mise en œuvre. Elle a également complété le cadre régissant les techniques de renseignement pour l’adapter, notamment, aux besoins des services de renseignement. Enfin, elle a modifié certaines dispositions du code de la sécurité intérieure relatives au contrôle préalable de la mise en œuvre de techniques de renseignement pour les mettre en conformité avec les exigences qu’impose le droit de l’Union européenne.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Protection des droits et libertés Programme n° 308 173 -->
 
 <!-- tableau id=p173-t227 pages=173 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6464,7 +6303,6 @@ Les activités de contrôle de la CNCTR expliquent, en proportion de l’ensembl
 Les autres crédits couvrent les frais de fonctionnement courant de la commission (énergie, entretien des locaux, entretien du véhicule, fournitures de bureaux, représentation).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,5 %)
 

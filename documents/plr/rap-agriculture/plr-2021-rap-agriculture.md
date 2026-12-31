@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -167,7 +166,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Agriculture, alimentation, forêt et affaires rurales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -196,7 +194,6 @@ Par ailleurs, outre la poursuite de la mise en œuvre du plan de relance, 2021 a
 La sortie du Royaume-Uni de l'Union européenne le 31 décembre 2020 a fortement mobilisé les services de la DGAL, à la fois en administration centrale et dans les principales régions concernées (Hauts de France, Bretagne et Normandie). La formation des agents pour assurer les contrôles sanitaires, s'est poursuivie en 2021.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Agriculture, alimentation, forêt et affaires rurales Mission 9 -->
 
 Enfin, le ministère poursuit la politique de maîtrise de ses dépenses de fonctionnement à travers des leviers tels qu’une politique volontariste de modernisation et de mutualisation des infrastructures informatiques, le regroupement et l’optimisation du parc immobilier en administration centrale, une politique des achats centrée sur la maîtrise des coûts, et la poursuite du développement systématique de la dématérialisation des procédures.
 
@@ -217,7 +214,6 @@ La future PAC sera mise en œuvre de 2023 jusqu’à fin 2027 sur la base d'un d
 Les travaux, après adoption du cadre financier pluriannuel fin juillet, s'accélèrent désormais et devront se poursuivre jusqu'à l’approbation du PSN proposé par la France par la Commission, qui doit intervenir au plus tard fin 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Agriculture, alimentation, forêt et affaires rurales Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 <!-- tableau id=p010-t149 pages=10 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU PLAN FRANCE RELANCE
@@ -262,7 +258,6 @@ Dans le processus de la mise en œuvre de la comptabilité analytique au sein du
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Agriculture, alimentation, forêt et affaires rurales Mission 11 -->
 
 ##### Indicateur 1.2 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.) (P149)
 
@@ -289,7 +284,6 @@ Dans le processus de la mise en œuvre de la comptabilité analytique au sein du
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Agriculture, alimentation, forêt et affaires rurales Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -330,7 +324,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Agriculture, alimentation, forêt et affaires rurales Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -384,7 +377,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Agriculture, alimentation, forêt et affaires rurales Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -444,7 +436,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Agriculture, alimentation, forêt et affaires rurales Mission 15 -->
 
 <!-- p. 17 -->
 
@@ -453,7 +444,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -490,7 +480,6 @@ Le programme budgétaire 149 a été ainsi fortement sollicité par la mise en �
 L’année 2021 a également été la deuxième année de mise en œuvre du plan de relance et de son volet agricole, forestier et de la pêche, doté de 1,5 milliard d’euros et centré sur la reconquête de la souveraineté alimentaire, l’accélération de la transition agro-écologique de l’agriculture et l’accompagnement de l’agriculture et de la forêt française dans l’adaptation au changement climatique.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Bilan stratégique de la pêche et de l'aquaculture Programme n° 149 19 -->
 
 L’année a enfin été intense sur le plan européen, avec la préparation de la déclinaison française de la future PAC, la gestion des conséquences de la sortie du Royaume-Uni de l'Union européenne et la préparation de la Présidence française de l'Union européenne.
 
@@ -521,7 +510,6 @@ Il y a certainement eu un rattrapage en 2021 après la diminution du nombre d'in
 L'attractivité du dispositif est confirmée par l'amélioration de l'indicateur mesurant le « poids de l'installation aidée ». Il dépasse 50 % depuis 5 ans, ce qui signifie que plus de la moitié des jeunes âgés de moins de 40 ans qui s'installent bénéficient d'un accompagnement et des aides à l'installation.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Bilan stratégique PLR 2021 -->
 
 On constate même une légère hausse entre 2019 et 2021 (52,1 % en 2019, 53,1 % en 2020 et 54,6 % en 2021).
 
@@ -570,7 +558,6 @@ Les politiques publiques en faveur de la gestion forestière et les aides publi
 ##### INDICATEUR 4.3 : Réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Objectifs et indicateurs de performance de la pêche et de l'aquaculture Programme n° 149 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -629,7 +616,6 @@ Les subventions d’exploitation sont en millions d’euros. Les montants sont e
 Service de la statistique et de la prospective (SSP), ministère de l’agriculture et de l'alimentation, Offices agricoles
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR mission
 
@@ -675,7 +661,6 @@ Construction de l’indicateur : L’indicateur traduit l'évolution des parts d
 Source des donnée s : Les données sont issues de la DGDDI (direction générale des douanes et droits indirects) et du MAA
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Objectifs et indicateurs de performance de la pêche et de l'aquaculture Programme n° 149 23 -->
 
 #### INDICATEUR
 
@@ -721,7 +706,6 @@ Cette baisse s'explique par une hausse générale de la production agricole en v
 Les données annuelles du secteur biologique français sont produites chaque année par l'Agence bio, conformément à sa mission d'observatoire national de l'agriculture biologique. Les données concernant l'année N (2021) ne seront disponibles qu'au mois de juin de l'année N+1 (2022). A cet effet l'analyse portera sur les données disponibles de l'année 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Objectifs et indicateurs de performance PLR 2021 -->
 
 En 2020, les superficies conduites en agriculture biologique continuent de progresser dans tous les territoires français (y  compris dans les Outre-mer). La SAU bio a doublé les 5 dernières années, avec près de 250 000 ha bio supplémentaires chaque année. L'année 2020 a été marquée par une croissance de près de 12  % des surfaces conduites en bio, notamment en grandes cultures (céréales, oléagineux et protéagineux avec +29 %). Fin 2020, la SAU cultivée en bio compte au total 2,55 millions d'hectares, soit 9,5 % de la surface agricole française.
 
@@ -748,7 +732,6 @@ Avec les pays tiers, les exportations progressent de 3,3 Md€ sur un an (+11 
 Avec l’Union européenne, la croissance des exportations de 4,5 Md€ sur un an (+14 %) concerne en priorité les produits transformés avec les viandes et autres produits de l’abattage et également les vins.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Objectifs et indicateurs de performance de la pêche et de l'aquaculture Programme n° 149 25 -->
 
 En effet, les exportations françaises de produits agricoles atteignent 16,5 Md€ en 2021 et progressent ainsi de près de 1,1 Md€ par rapport à 2020 (soit une hausse de 7 %).
 
@@ -769,7 +752,6 @@ Le « volume de bois récolté rapporté à la production biologique » en 202
 Les politiques publiques en faveur de la gestion forestière et les aides publiques d'accompagnement provenant du Fonds stratégique de la forêt et du bois (FSFB), du FEADER et du Fonds chaleur de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) favorisent ainsi la mobilisation du bois en France.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Investir dans les territoires ruraux et les filières d'avenir
 
@@ -829,7 +811,6 @@ données MSA correspondant
 - Nombre d'inscrits comme chefs d'exploitation depuis moins de 5 ans.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Objectifs et indicateurs de performance de la pêche et de l'aquaculture Programme n° 149 27 -->
 
 #### INDICATEUR
 
@@ -889,7 +870,6 @@ Sources des données : ASP
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -938,7 +918,6 @@ Mode de calul  : l'indicateur rapporte le volume de bois des forêts domaniales
 Source :Volumes vendus collectés mensuellement par la DG ONF à partir des données des agences territoriales.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Objectifs et indicateurs de performance de la pêche et de l'aquaculture Programme n° 149 29 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -967,7 +946,6 @@ La baisse du nombre de bénéficiaires est notamment liée à la fin de l'aide d
 A noter que l'aide compensatoire de sortie du zonage a en effet engendré une augmentation ponctuelle du nombre de bénéficiaires de l'ICHN en 2019 et 2020, ce qui pourrait expliquer le résultat élevé de l'indicateur pour la campagne 2020. Cependant l'évolution de l'indicateur reste quasi stable dans le temps en conformité avec l'objectif des politiques publiques qui est de freiner l’érosion du nombre d'exploitations agricoles en zones défavorisées par rapport aux zones de plaines.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Objectifs et indicateurs de performance PLR 2021 -->
 
 ###### Concernant la part des bénéficiaires du PCAE :
 
@@ -996,7 +974,6 @@ En forêt privée, le « nombre d’hectares cumulés de forêt privée dotées
 - Baisse des surfaces de CBPS (- 12 000 ha) qui s’explique par la non-promotion des CBPS dont la reconduction n’a été assurée qu’à l’occasion de la loi climat et résilience en août 2021. Les surfaces en RTG sont stables mais les données des coopératives et des experts forestiers sur ce document ne sont pas systématiquement transmises au CNPF.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Objectifs et indicateurs de performance de la pêche et de l'aquaculture Programme n° 149 31 -->
 
 Malgré la crise sanitaire liée à la Covid-19. La trajectoire d'évolution reste en phase avec les cibles du contrat d'objectifs CNPF 2017-2021. L’impact sur la surface de forêt privée sous garantie de gestion durable du fait de la disparition des CBPS en 2022, programmée par la loi d'avenir pour l'agriculture, l'alimentation et la forêt (LAAAF) du 13 octobre 2014, ne peut être quantifié à ce stade.
 
@@ -1030,7 +1007,6 @@ Construction de l’indicateur: les données du numérateur sont issues de l’a
 Sources des données : MAA (secrétariat général et direction générale de la performance économique et environnementale des entreprises (DGPE)) et organismes payeurs (FranceAgriMer, ODEADOM et ASP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -1073,7 +1049,6 @@ Dans le cadre de ce calendrier de paiement normal, une fraction limitée des dos
 Pour l'ensemble des dispositifs, l'objectif est de garantir la stabilité réglementaire afin de permettre aux services instructeurs d'améliorer encore leur efficacité dans le traitement des dossiers.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Objectifs et indicateurs de performance de la pêche et de l'aquaculture Programme n° 149 33 -->
 
 En 2021, l'indicateur «Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus » affiche un résultat de 99,08 contre 98,4 % en 2020, il est supérieur à la prévision 2021 (98,87). La trajectoire attendue a été respectée grâce à la mobilisation de tous les acteurs de la chaîne d'instruction et de paiement. Le résultat de cet indicateur sera toujours inférieur à 100 % car certains dossiers qui présentent des particularités nécessitent un traitement plus long.
 
@@ -1115,7 +1090,6 @@ Source des données  : Les inspections sont réalisées par les services du min
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -1154,14 +1128,12 @@ Contrairement à 2020, les objectifs de contrôle n’ont pas été modifiés en
 Cet indicateur quantitatif est complété par deux indicateurs permettant d’apprécier la qualité et l’efficacité des contrôles « 4.2 réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC) » « 4.3 ratio du nombre d’inspections en mer pilotées par le centre national de surveillance des pêches au regard des inspections déclarées dans la SATI (système automatisé de traitement des inspections)  ». Ces indicateurs permettront de vérifier l’atteinte des objectifs de contrôle fixés par espèce, d’une part, et d’analyser l’efficacité du pilotage des inspections.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Objectifs et indicateurs de performance de la pêche et de l'aquaculture Programme n° 149 35 -->
 
 Enfin, pour concernant la "réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC)", l’indicateur est fortement dépendant des moyens mis à disposition par les ministères en charge des contrôles (ministère de la transition écologique et solidaire, ministère des armées, ministère de l’action et des comptes publics, ministère de l’intérieur…). De même, comme toute activité en mer, la bonne réalisation des objectifs est soumise aux aléas climatiques et à la disponibilité des moyens.
 
 Depuis la mise en place de l’indicateur en 2018, les résultats demeurent relativement faibles. Ce niveau s’explique notamment par la difficulté d’anticipation des missions de contrôle des pêches mises en œuvre par les administrations dont ce n’est pas la mission principale. Ces dernières doivent encore passer d’une logique d’inspection « d’opportunité » à une logique d’analyse de risque et de ciblage. Cet accompagnement au changement demande du temps. Pour ce faire, la DPMA dispose d’une instance de pilotage dédiée, le CNPCP, ainsi que du CNSP, qui assure la coordination des moyens de contrôle. Il a renforcé ses outils afin d’améliorer la planification des missions de contrôle, notamment via l’accompagnement des administrations concernées (calendrier des pêcheries, …) et une application informatique permettant de faciliter le ciblage. Ces éléments expliquent en partie l’amélioration sensible constatée en 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1224,7 +1196,6 @@ Depuis la mise en place de l’indicateur en 2018, les résultats demeurent rela
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Présentation des crédits et des dépenses fiscales de la pêche et de l'aquaculture Programme n° 149 37 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1254,7 +1225,6 @@ Depuis la mise en place de l’indicateur en 2018, les résultats demeurent rela
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p038-t136 pages=38 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1305,7 +1275,6 @@ Depuis la mise en place de l’indicateur en 2018, les résultats demeurent rela
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Présentation des crédits et des dépenses fiscales de la pêche et de l'aquaculture Programme n° 149 39 -->
 
 <!-- tableau id=p039-t114 pages=39 -->
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes Consommées* en 2021 en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts Consommés* en 2021 en 2021 +949 274 281 |
@@ -1353,7 +1322,6 @@ Depuis la mise en place de l’indicateur en 2018, les résultats demeurent rela
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p040-t164 pages=40 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1405,7 +1373,6 @@ Depuis la mise en place de l’indicateur en 2018, les résultats demeurent rela
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Présentation des crédits et des dépenses fiscales de la pêche et de l'aquaculture Programme n° 149 41 -->
 
 <!-- tableau id=p041-t164 pages=41 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1416,7 +1383,6 @@ Depuis la mise en place de l’indicateur en 2018, les résultats demeurent rela
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1470,7 +1436,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Présentation des crédits et des dépenses fiscales de la pêche et de l'aquaculture Programme n° 149 45 -->
 
 <!-- tableau id=p045-t660 pages=45-46 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1488,7 +1453,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p046-t558 pages=46-47 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1506,10 +1470,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Présentation des crédits et des dépenses fiscales de la pêche et de l'aquaculture Programme n° 149 47 -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1560,7 +1522,6 @@ Les mouvements réglementaires et législatifs ayant concerné le programme 149 
 - Décret de virement n°2021-830 du 28 juin 2021 relatif à la participation de la DPMA au financement des frais de déplacement de ses agents et au financement de la mission de certification environnementale "Haute Valeur Environnementale" (HVE) exercée par l'INAO : - 90 000 € en AE=CP ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 49 -->
 
 - Décret de transfert n°2021-1509 du 19 novembre 2021 relatif au financement de l’accompagnement à la restructuration de l’Institut français du cheval et de l’équitation et au financement du Pacte biosécurité - bien-être animal : +17 496 664 € en AE et +3 313 021 € en CP ;
 
@@ -1596,7 +1557,6 @@ Afin de financer les mesures de soutien aux filières agricoles affectées par l
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p050-t164 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1630,7 +1590,6 @@ Afin de financer les mesures de soutien aux filières agricoles affectées par l
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 51 -->
 
 ### Justification par action
 
@@ -1683,7 +1642,6 @@ Ces crédits financent l'organisation de manifestations à caractère internatio
 Ce versement correspond aux paiements de différents contentieux.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : AE= 50 000 € CP= 50 000 €
 
@@ -1736,7 +1694,6 @@ Autres soutiens aux filières : AE = 3 062 972 € CP = 4 724 308 €
 Ces crédits ont notamment financé le complément veau dans les DOM. Ces crédits sont principalement issus de redéploiements depuis la sous-action 21-08.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 53 -->
 
 ##### TRANSFERTS AUX COLLECTIVITÉS : AE = 706 276 € CP = 204 764 €
 
@@ -1784,7 +1741,6 @@ Des retraits d'engagements juridiques d'années antérieures sont également à 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ##### DEPENSES D'INTERVENTION : AE = 222 009 239 € CP = 264 997 402 €
 
@@ -1819,7 +1775,6 @@ L'enveloppe allouée au FNGRA en 2021 s'articule autour de deux dispositifs. Le 
 Le second versement s'est fait suite à l'épisode de gel exceptionnel du mois d'avril 2021. 410  M€ ont ainsi été versés pour financer l’indemnisation de cette calamité. Les crédits proviennent de la provision pour aléas (92,4  M€ en AE=CP) de la loi de finances rectificative du mois de juillet (162,3 M€ en AE et 160,1 M€ en CP), du dégel de la réserve obligatoire du programme 149 (58,3 M€ en AE et 59,6 M€ en CP) et de la loi de finances rectificative de décembre 2021 (97 M€ en AE et 97,9 M€ en CP).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 55 -->
 
 <!-- tableau id=p055-t161 pages=55 -->
 - **Titre** : ACTION 23 – Appui au renouvellement et à la modernisation des exploitations agricoles
@@ -1860,7 +1815,6 @@ Ces crédits apportent un soutien à l’élevage, sous la forme d’un « Pact
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 700 000 € CP = 700 000 €
 
@@ -1901,7 +1855,6 @@ Dotation aux jeunes agriculteurs : AE = 33 349 765 €  CP = 35 570 000 €
 Ce dispositif permet d'octroyer une dotation en capital aux jeunes agriculteurs pour faciliter le démarrage de l’exploitation. Le fort écart identifié en CP entre l'exécution 2021 et la dotation LFI correspond au redéploiement traditionnel de l'enveloppe prévue en LFI sur les prêts bonifiés, qui sont principalement exécutés sur la ligne 23-01 « Prêts à l’installation ». Le reste de l'écart correspond principalement à la mise en réserve.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 57 -->
 
 Modernisation des exploitations : AE = 27 368 759 €  CP = 49 505 727 €
 
@@ -1935,7 +1888,6 @@ Un retrait d'engagement juridique est intervenu sur cette ligne à hauteur de 10
 Les montants programmés en LFI 2021, 452 690 870 € en AE et 445 910 870 € en CP, font état d'une sous-consommation de 21 316 675 € en AE et de 14 974 556 € en CP, pour s’établir respectivement à 431 374 195 € en AE et 430 936 314 € en CP. Il convient de noter que des REJB viennent porter une moindre consommation sur l’action. Ces retraits d'engagements sont d’un montant total de 7 578 441 €.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p058-t152 pages=58 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1983,7 +1935,6 @@ Le détail de ces dépenses est décrit dans la catégorie « transfert aux aut
 Suite à une erreur d'imputation de 3 266 € en AE=CP entre les actions 24 et 26 du programme 149, le montant des dépenses de fonctionnement autres que des dépenses de personnel de l'action 24 doit être minoré de 3 266€ en AE=CP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 59 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : AE = -23 186 € CP = 246 664 €
 
@@ -2024,7 +1975,6 @@ Foncier : AE = 811 000 € CP = 600 000 €
 L’exécution totale de cette sous-action, toutes catégories confondues, s’élèvent à 641 549 € en AE. Cela est notamment dû à un retrait d'engagement juridique de 309 746€. La consommation en CP est de et 841 992€. Cette ligne soutient notamment le financement des SAFER en difficulté en Outre-Mer (Guadeloupe, Martinique, La Réunion) et en Corse, mais également la contribution du ministère chargé de l’agriculture au fonctionnement de l’Agence de développement rural et d’aménagement foncier (ADRAF), dont la mission consiste à participer dans les zones rurales et sub-urbaines à la mise en œuvre de la politique d’aménagement et de développement rural dans chaque province de la Nouvelle-Calédonie.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ICHN : AE = 271 887 712 € CP = 271 887 712 €
 
@@ -2071,7 +2021,6 @@ Ces crédits correspondent aux versements effectués en faveur de la compagnie d
 Ces crédits financent la formation des travailleurs appelés à exercer des responsabilités dans des organisations syndicales ou professionnelles. Gérés par la direction générale de l'enseignement et de la recherche (DGER) du ministère de l’agriculture, ces crédits sont répartis entre les bénéficiaires dans les conditions fixées par le décret n°2002-451 du 2 avril 2002. La surconsommation de 956k€ s'explique par le redéploiement depuis la 24-14 pour financer le service de remplacement pour motif syndical.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 61 -->
 
 ##### Animation et développement rural au niveau national : AE = -3 898 912 € CP =0 €
 
@@ -2113,7 +2062,6 @@ Ces crédits financent le fonctionnement des syndicats agricoles conformément a
 Les montants programmés en LFI 2021, 207 367 110 € en AE=CP, font état d'une sous-consommation de 81 108 175 € en AE et 81 108 111 € en CP, pour s'établir à 126 258 935 € en AE=CP. Il convient de noter que des REJB viennent porter une moindre consommation sur l'action à hauteur de 64 €.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p062-t152 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2149,7 +2097,6 @@ Après des discussions nourries, le Parlement a finalement adopté un dispositif
 En 2021, la compensation au titre du dispositif TO-DE correspondant au surplus d’exonération lié au maintien d’un plateau d’exonération totale à 1,2 SMIC par rapport aux allègements généraux, opérée sur le programme 149 s'élève à 121 920 000 €, soit 127 000 000 € de crédits LFI déduction faite de la réserve de 4 %.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 63 -->
 
 2/ Le dispositif d’exonération de cotisations patronales légales de sécurité sociale pour le secteur de la viticulture pour l’année 2021
 
@@ -2189,7 +2136,6 @@ Les montants programmés en LFI 2021,  246 647 423 € en AE et  248 993 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 194 721 379 € CP = 200 266 438 €
 
@@ -2230,7 +2176,6 @@ La mise en œuvre du régime forestier dans les forêts appartenant aux collecti
 L'ONF étant opérateur de l'État, une description détaillée de ses comptes et de ses missions figure dans la partie opérateurs.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 65 -->
 
 ##### Mission d'intérêt général (ONF) : AE = 150 000 € CP= 5 308 246 €
 
@@ -2283,7 +2228,6 @@ Ces dépenses correspondent à des travaux de recherches sur l’amélioration d
 L’exécution de ces crédits est détaillée dans la catégorie intervention « transfert aux collectivités territoriales ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ##### Restauration des terrains de montagne (RTM) AE= 2 176 942 € CP = 1 853 297 €
 
@@ -2332,7 +2276,6 @@ Ce dispositif finance principalement des mesures de soutien aux investissement e
 - Les conventions relatives à l'Appel à manifestation d'intérêt (AMI) Projet de territoires, passées en fin de gestion 2019 et mises en œuvre au niveau des DRAAF ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 67 -->
 
 Cette sous-action a également été mobilisée pour mettre en œuvre une aide à la mobilisation et la commercialisation dans le cadre des scolytes. Cette ligne finance également l'animation des filière régionales, les travaux de recherche sur l’amélioration des peuplements forestiers, les projets sélectionnés dans le cadre de l’Appel à projets innovation et investissements pour l’amont forestier, le plan d'urgence Guyane.
 
@@ -2375,7 +2318,6 @@ Ces crédits ont permis principalement de financer les projets sélectionnés da
 Ce montant correspond à une erreur d’imputation.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p068-t161 pages=68 -->
 - **Titre** : ACTION 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions
@@ -2425,7 +2367,6 @@ En 2021, la contrepartie de la compensation faite sur les fonds européens au ti
 - 0,5 M€ d’apurement comptable ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 69 -->
 
 Les refus d'apurements communautaire ont été financés via la loi de finances rectificative de décembre 2021 qui a ouvert  500 M€ sur le programme 149.
 
@@ -2474,7 +2415,6 @@ Il s'agit d'une erreur d'imputation du fonds d'urgence gel.
 Ces crédits relèvent de la subvention pour charges de service public. 271 842 € ont été octroyés à l’Office du développement agricole et rural de Corse (ODARC).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ##### Provision pour aléas - Apurement communautaire : AE = 18 992 915 € CP= 18 992 915 €
 
@@ -2528,7 +2468,6 @@ Une dotation en fonds propres a été octroyée à l'établissement.
 Le montant de 34 516 522 € représente la consommation brute en AE non retraitée des REJB. Il convient de noter que des REJB viennent porter une moindre consommation sur l'action à hauteur de 71 953 €. Ces désengagements sont essentiellement imputables à des dépenses de fonctionnement autres que celles de personnel au niveau du contrôle des pêches.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 71 -->
 
 <!-- tableau id=p071-t175 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2565,7 +2504,6 @@ Les dépenses liées à la maintenance et à la réalisation d’outils informat
 Ces crédits ont, d’une part, financé les frais de formation, de déplacement, de représentation, de communication et d'assistance technique FEAMP. D’autre part, ils ont participé au paiement de la part relative au fonctionnement des frais de gestion du Fonds européens pour les affaires maritimes et la pêche (FEAMP) à destination de l’Agence de services et de paiement (ASP) qui traite les dossiers de demande de paiement des subventions du Fonds.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ##### 149-28-04 Interventions socio-économiques AE= 192 520 € CP = 192 520 €
 
@@ -2608,7 +2546,6 @@ Ce montant correspond à la participation de la DPMA pour permettre à des pêch
 La dépense est consacrée au financement de la contrepartie nationale (CPN 149) des projets examinés au cours des Commissions de Sélection Nationale (CSN) du FEAMP 2014-2020, ainsi que des crédits à hauteur de 3,11 M€ en AE = CP spécifiquement dédiées aux mesures d'urgence prises dans de cadre de la crise sanitaire du Covid-19. Cette sous-action a été concernée par un rétablissement de crédits à hauteur de 302 231 €.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 73 -->
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS : AE = 3 559 314 € CP = 3 227 705 €
 
@@ -2633,7 +2570,6 @@ Ces crédits sont consacrés au financement des opérations de repeuplement d’
 Ces dépenses relatives à la part investissement de la convention-cadre relatives des frais de gestion ASP-FEAMP 2014-2020 sont en forte diminution compte tenu de l’amorçage de la fin du fonds FEAMP 2014-2020.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2713,7 +2649,6 @@ Ces dépenses relatives à la part investissement de la convention-cadre relativ
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 75 -->
 
 - CNPF
 
@@ -2724,7 +2659,6 @@ Les transferts au CNPF sur le programme 149 correspondent à diverses convention
 Les transferts ont alimenté le fonds Avenir Bio qui a vocation à financer la structuration des filières issues de l'agriculture biologique. Il permet d'accompagner financièrement des acteurs économiques via des projets pluriannuels impliquant des partenaires à divers stades des filières de production et de transformation.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 - IFCE :
 
@@ -2771,7 +2705,6 @@ Les transferts correspondent au financement de nombreux travaux de recherche sur
 Il s'agit de crédits délégués à l'IFREMER dans le cadre de deux conventions de financement d’actions permettant de répondre à des obligations de l'UE fortes et contraignantes en terme de mise œuvre pour les États membres. La première affaire au domaine halieutique et la seconde au domaine aquacole.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, Justification au premier euro de la pêche et de l'aquaculture Programme n° 149 77 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2832,7 +2765,6 @@ Les opérateurs du programme 149 ont tous respecté leur plafond d'emplois. L'é
 Les opérateurs du programme 149 ont tous réalisé leur schéma d'emplois 2021. L'IFCE a par ailleurs réalisé des efforts de restructuration qui lui ont permis de réaliser une partie de son schéma d'emplois 2022 en avance de phase.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p078-t185 pages=78 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2851,7 +2783,6 @@ Les opérateurs du programme 149 ont tous réalisé leur schéma d'emplois 2021.
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 79 -->
 
 ## Opérateurs
 
@@ -2944,7 +2875,6 @@ Par ailleurs, la réflexion engagée en 2020 par l'ASP sur l'organisation de son
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 81 -->
 
 En 2021, l'ASP a reçu un total de 19 5340 M€ de financements État. La plupart étant gérés en compte de tiers, ils ne figurent pas dans la comptabilité budgétaire et patrimoniale de l'agence.
 
@@ -2971,7 +2901,6 @@ S'agissant du programme 113, les montants SCSP sont erronés, il s'agit d'erreur
 - 0,36M€ pour le FEAMP et la gestion de la contrepartie nationale de la DEB sur la mesure politique maritime Natura 2000 en mer et 0,15M€ pour le DCSMM (Directive Cadre Stratégie pour le Milieu Marin).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 S'agissant du programme 174, la subvention correspond :
 
@@ -3023,7 +2952,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 83 -->
 
 <!-- tableau id=p083-t141 pages=83 -->
 - **Titre** : TRÉSORERIE
@@ -3101,7 +3029,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p084-t338 pages=84 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3147,7 +3074,6 @@ Les recettes de l’établissement ne sont que partiellement en cause. La progre
 - du complément de SCSP de 20 M€ accordé par le MTEI pour le financement des dépenses de fonctionnement liées à la mise en œuvre des mesures emploi du plan de relance ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 85 -->
 
 - de l’augmentation de 8,4 M€ des autres financements publics fléchés qui correspond pour une très grande partie à la progression des encaissements réalisés dans le cadre de la gestion du droit individuel à la formation (DIF) des élus locaux ;
 
@@ -3189,7 +3115,6 @@ L'ASP respecte le plafond d'emplois fixé à 1 725 ETPT en LFI et son schéma d�
 En 2021, l'activité et les finances de l'établissement sont restés marquées par la crise sanitaire et les différentes contraintes qui en ont résulté. Mais l’année a surtout été marquée par l’élaboration du nouveau contrat d’objectifs et de performance de l’établissement et par la création d’un service d’utilité forestière destiné à porter les activités de compensation carbone de l’établissement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p086-t175 pages=86 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3226,7 +3151,6 @@ Enfin, diverses conventions sont l'objet d'un financement du programme 113, nota
 Le compte de résultat du CNPF fait cependant apparaître 16,4 M€ de crédits versés par l'État. Cette différence avec le tableau ci-dessus s'explique d’une part par la comptabilisation de produits à recevoir et, d’autre part, par des erreurs d'imputation.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 87 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3283,7 +3207,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le CNPF dégage fin 2021 un bon niveau de trésorerie, à 8,69 M€ (soit plus de 3 mois de trésorerie en mois de fonctionnement). Cette situation est néanmoins imputable à une recette exceptionnelle de 2,11 M€ ainsi qu’à des reports de dépenses.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p088-t144 pages=88 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3344,7 +3267,6 @@ Le CNPF dégage fin 2021 un bon niveau de trésorerie, à 8,69 M€ (soit plus 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 89 -->
 
 <!-- tableau id=p089-t141 pages=89 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3392,7 +3314,6 @@ Les dépenses sont également en repli par rapport au BI 2021. Cela concerne ess
 Malgré un très léger déficit budgétaire, la trésorerie de l’établissement est abondée de 0,5  M€. Cette situation résulte des opérations pour le compte de tiers (TVA, SUF Carbone, Fonds d'aide à la reconstitution de la ressource résineuse, AMI Ademe Dynamic Bois, etc...) et des autres encaissements non budgétaires.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p090-t136 pages=90 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3468,7 +3389,6 @@ L'établissement a également pu finaliser son nouveau SPSI et le faire valider 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 91 -->
 
 En 2021, FAM a bénéficié de 642,3 M€ de financements État.
 
@@ -3477,7 +3397,6 @@ Les subventions pour charges de service public se sont élevées à 97,3 M€, 
 FAM a également bénéficié de dotations en fonds propres pour un montant de 8,5 M€ dont 6,5 M€ versés par le programme 149 au titre du financement des investissements courant de l'établissement. 2 M€ ont également été versés par le programme 206 pour le financement de l'application Expadon 2, plateforme qui permet d'accéder aux informations sanitaires et phytosanitaires pour exporter ou importer les produits.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 Les transferts du MAA à FranceAgriMer au titre du programme 149 s’élèvent à 261,4 € en AE et 303,4 M€ en CP et servent notamment à financer les dispositifs d’aides de crise décidés par le ministère chargé de l'agriculture. A noter que les crédits n’ayant pas pu être engagés et payés en 2021 ont fait l’objet d’un report sur 2022.
 
@@ -3524,7 +3443,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 93 -->
 
 <!-- tableau id=p093-t164 pages=93 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3571,7 +3489,6 @@ L'établissement génère une trésorerie de 382 M€ très supérieure aux pr�
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p094-t130 pages=94 -->
 - **Unité** : (en milliers d'euros)
@@ -3628,7 +3545,6 @@ L'établissement génère une trésorerie de 382 M€ très supérieure aux pr�
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 95 -->
 
 <!-- tableau id=p095-t141 pages=95 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3674,7 +3590,6 @@ Cette amélioration très sensible du solde budgétaire résulte principalement 
 Hors intervention, le solde budgétaire de l’établissement est excédentaire de 0,7 M€, soit une amélioration de près de 5,7 M€ par rapport à la prévision. Cela découle majoritairement de la sous réalisation des dépenses. Les dépenses de personnel ont ainsi été sous-exécutées à hauteur de 2 millions d'euros en raison d'une part de la sous-exécution du plafond d'emplois et, d'autre part, la non-réalisation de mesures inscrites au budget initial telles que l'enveloppe prévue pour les indemnités de départ volontaire, la neutralisation des grilles indemnitaires des corps techniques du fait du passage au RIFSEEP et un GVT négatif plus important que prévu. La sous exécution des autres dépenses de fonctionnement concerne principalement les moyens généraux et l’informatique.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p096-t136 pages=96 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3728,7 +3643,6 @@ Au cours de cette année, l’Agence Bio a poursuivi la mise en œuvre du plan a
 Son activité générale a toutefois été contrainte par la crise sanitaire qui a conduit à des annulations et reprogrammations d'événements et salons auxquels participe l’Agence au titre de sa mission de communication.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 97 -->
 
 <!-- tableau id=p097-t175 pages=97 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3753,7 +3667,6 @@ Le transfert depuis le P149 d'un montant de 7,68 M€ en AE et 5,18 M€ en CP
 Le financement du ministère de la transition écologique et solidaire à partir du programme 159 s’élève à 170 k€, en augmentation par rapport à 2020.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3810,7 +3723,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 La trésorerie diminue de 750 k€ par rapport à la prévision mais ressort en hausse de 500 k€ par rapport à 2020. Les fluctuations sont essentiellement liés aux écarts d’encaissements et de décaissements des crédits d’intervention.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 99 -->
 
 <!-- tableau id=p099-t144 pages=99 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3871,7 +3783,6 @@ La trésorerie diminue de 750 k€ par rapport à la prévision mais ressort en 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p100-t141 pages=100 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3932,7 +3843,6 @@ En l'absence d'autres opérations liées aux enjeux de financement de l'établis
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 101 -->
 
 (1) La réalisation reprend la présentation du RAP 2020.
 
@@ -3973,7 +3883,6 @@ L’activité de l’IFCE a une nouvelle fois été fortement impactée par la c
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 Pour l'essentiel, l'État alloue à l'IFCE des moyens de fonctionnement. En 2021, les SCSP versées à l'établissement se décomposent de la manière suivante :
 
@@ -3994,7 +3903,6 @@ En 2021, s'y est ajouté une aide exceptionnelle aux centres équestres et poney
 Par ailleurs, grâce à un transfert exceptionnel du ministère des Sports d'un montant de 150 00 euros, l'IFCE a pu financer en 2021 la réfection des toitures de deux manèges sur le site de Saumur.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 103 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -4051,7 +3959,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 La trésorerie augmente de 4,1 M€ pour atteindre un niveau de 35,5 M€, supérieur aux prévisions du BI. Toutefois, cette amélioration résulte essentiellement du report de la réalisation de travaux sur les exercices ultérieurs.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p104-t164 pages=104 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4130,7 +4037,6 @@ La trésorerie augmente de 4,1 M€ pour atteindre un niveau de 35,5 M€, sup
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 105 -->
 
 <!-- tableau id=p105-t424 pages=105 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4170,7 +4076,6 @@ La trésorerie augmente de 4,1 M€ pour atteindre un niveau de 35,5 M€, sup
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 En 2021, sous l'effet d'un moindre niveau de dépenses de personnel, de fonctionnement mais surtout d'investissements immobiliers (avec des reports à prévoir sur les exercices suivants) par rapport au BI, l'IFCE enregistre un excédent budgétaire de 4,5 M €.
 
@@ -4207,7 +4112,6 @@ En 2021, l'IFCE respecte le plafond d'emplois fixé à 638 ETPT, avec une consom
 L'IFCE a mené un important effort de restructuration ayant conduit à une baisse des effectifs de 7 % par rapport à 2020, s’ajoutant à des baisses d’effectifs du même ordre de grandeur au cours des exercices antérieurs. Ceci démontre une fois de plus la capacité de l’IFCE à mener à bien les évolutions majeures de ses métiers et de ses effectifs, telles que prévues par son contrat d’objectif et de performance.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 107 -->
 
 #### OPÉRATEUR INAO - Institut national de l'origine et de la qualité
 
@@ -4249,7 +4153,6 @@ Cette année a été particulièrement marquée par :
 Les financements de l’État à l’INAO sont très majoritairement constitués par la subvention pour charges de service public versée par le programme 149. L’écart avec le montant prévu en LFI s’explique par la mise en réserve.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -4304,7 +4207,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 109 -->
 
 <!-- tableau id=p109-t144 pages=109 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4379,7 +4281,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p110-t304 pages=110 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4428,7 +4329,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 111 -->
 
 (1) La réalisation reprend la présentation du RAP 2020.
 
@@ -4464,7 +4364,6 @@ Enfin, on peut noter la poursuite des travaux de refonte de son système d’inf
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 En 2021, l'ODEADOM a perçu 97,6 M€ de transferts de l'État: 5,07M€ de SCSP, 0,263M€ de subvention d'investissement et 89,3 M€ de crédits d'intervention versés par le programme 149. L’écart à la LFI s’explique par la mise en réserve.
 
@@ -4516,7 +4415,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 113 -->
 
 <!-- tableau id=p113-t162 pages=113 -->
 - **Titre** : TRÉSORERIE
@@ -4590,7 +4488,6 @@ Au 31/12/2021, l'Odeadom dégage une trésorerie de 20,61 M€ (contre 21,04 M
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p114-t338 pages=114 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4632,7 +4529,6 @@ Au 31/12/2021, l'Odeadom dégage une trésorerie de 20,61 M€ (contre 21,04 M
 Le solde budgétaire de l'ODEADOM est excédentaire de 1,470M€. L’écart par rapport au budget initial (BI) est dû principalement aux sous-exécution en matières de dépenses d'intervention (écart de 1,2 M€) et d’investissement (écart de 1,1 M€), de nombreux projets lancés en 2021 ne seront en effet mis en production qu’en 2022.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4672,7 +4568,6 @@ Par ailleurs, l’établissement a poursuivi la modernisation de ses systèmes d
 Enfin, l’activité de l’établissement a été fortement marquée par la mise en œuvre du plan de relance aussi bien en forêt domaniale qu’en forêt des collectivités territoriales.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p116-t149 pages=116-117 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4732,7 +4627,6 @@ Enfin, l’activité de l’établissement a été fortement marquée par la mis
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 117 -->
 
 Le total des subventions de l’État est de 278,7 M€ en AE et 270,1 M€ en CP (dont 212 M€ apportés par le ministère de l’agriculture et de l’alimentation (MAA)).
 
@@ -4765,7 +4659,6 @@ Sur le programme 174, 0,3 M€ ont été versés au titre de la contribution MT
 Concernant le programme 181, 4,7 M€ en CP ont été versés à l'ONF au titre des MIG qui lui sont confiées (risques en montagne, risques littoraux, lutte contre les feux de forêts).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme n° 149 Opérateurs PLR 2021 -->
 
 Enfin, l’ONF a bénéficié en 2021 d’un financement du Fonds pour la transformation de l'action publique (P349) de plus d’1,4 M€ dans le cadre du projet « Forêt 4.0 : La gestion forestière augmentée ».
 
@@ -4815,7 +4708,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 Ce compte financier 2021 est présenté en forte détérioration par rapport à 2020 avec un résultat net comptable de l’exercice 2021 qui affiche facialement une perte de 131,1 M€, en écart de -63,3 M€ par rapport à celui de l’exercice 2020 (-67,8 M€). Cette perte apparente traduit les impacts strictement comptables liés à la fin de l’immobilisation des travaux sylvicoles de régénération et à la mise en extinction du dispositif des provisions réglementées. Ces modifications visent à retracer de manière plus fidèle l’évolution de la situation financière de l’Office. Retraité de ces éléments comptables, le résultat net de l’Office pour 2021 s’établirait à 31,8 M€, soit une amélioration de +111,7 M€, à périmètre constant par rapport à celui de l’exercice 2020.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Opérateurs Programme n° 149 119 -->
 
 L’année 2021 montre en réalité une inflexion positive, avec une amélioration globale des agrégats économiques (chiffre d'affaires bois en hausse notamment). Pour autant, si la résorption du déficit structurel de l’établissement est réelle en 2021, elle reste à consolider et repose en partie sur un renforcement du soutien financier de l’État. Par ailleurs, l’exercice 2021 est atypique du fait, d’une part, du retournement favorable de la conjoncture économique globale, laquelle ne pouvait être anticipée à l’automne 2020 au moment de la programmation du budget et, d’autre part, du reflux conjoncturel des effets du changement climatique.
 
@@ -4857,7 +4749,6 @@ Les chiffres de la réalisation 2020 des catégories d'emplois sous-plafond sont
 # PROGRAMME 206 : Sécurité et qualité sanitaires de l'alimentation
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4878,7 +4769,6 @@ L'action des services s'est également poursuivie sur le volet santé animale po
 2021 a également marqué l'avancée des projets liés au plan France Relance, plus particulièrement s'agissant des projets alimentaires territoriaux (PAT), et de l'approvisionnement des cantines scolaires des petites communes en produits sains, durables et locaux. Outre le volet alimentaire, les régions ont pu bénéficier du plan France Relance pour financer des projets de modernisation des abattoirs. Cette mesure, dotée de 115 M€, a connu un fort succès. Elle constitue l’un des trois volets du Plan abattoir annoncé en 2021 par le Ministre de l’agriculture et de l’alimentation, avec la mise en place de nouveaux contrôles généralisés et coordonnés dans l’ensemble des abattoirs d’animaux de boucherie, et la création de la force d'intervention nationale en abattoir (FINA). Cette équipe, composée de six agents, est en capacité d’intervenir à n’importe quel moment sur l’ensemble du territoire pour la gestion des cas les plus difficiles notamment à la demande des Préfets ou de la DGAL. Sur le volet bien-être animal, la mesure relative à l'accompagnement de la prise en charge des animaux de compagnie abandonnés ou en fin de vie a rencontré un vif succès, le nombre de projets déposés dépassant très largement les moyens initialement programmés. Un nouvel appel à projet doté de 15 M€ complémentaires a de ce fait été annoncé fin 2021.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Bilan stratégique Programme n° 206 123 -->
 
 Le ministère s'est engagé dans la facilitation et la simplification des démarches sanitaires des exportateurs de produits agricoles et agroalimentaires par la dématérialisation des procédures avec le développement de la plateforme numérique Expadon 2. Cela se concrétise par la dématérialisation, depuis 2017, des procédures d'agrément export requis pour certains marchés (Chine, USA, Russie, Chili, Japon…). 2021 a été l’année d’un déploiement de la certification électronique pour les secteurs lait et produits laitiers, ainsi que viandes et produits carnés.
 
@@ -4909,7 +4799,6 @@ Le déploiement du plan stratégique ambitionne, par ailleurs, une rénovation d
 ##### INDICATEUR 3.2 : Efficacité des services de contrôle sanitaire
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4954,7 +4843,6 @@ Mode de calcul de l’indicateur : L'indicateur correspond à la somme du nombr
 Pour le calcul des années antérieures, la base de données a été reconstituée avec les AMM en vigueur au 1 er janvier de l'année n+1 considérée.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 125 -->
 
 Niveau de traitement des animaux à la colistine (plan Ecoantibio) :
 
@@ -5001,7 +4889,6 @@ Le NODU 2020 s'établit à 88,3 Mha, en augmentation de 12 % par rapport au NO
 Pour rappel, pour l'élaboration du PAP 2022, une valeur calculée du NODU 2020 provisoire avait été transmise, sur la base de la variation des données relatives aux quantités de substances actives (QSA) 2020. En effet au regard de l'historique, les données de QSA et le NODU évoluent selon les mêmes ordres de grandeur. Cependant, compte tenu des variations des deux indicateurs en 2020, la différence entre la prévision et le réalisé est plus importante que prévue (soit 8,6 Mha).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Nombre d'autorisations de mise sur le marché pour l'ensemble des usages des produits contenant du glyphosate :
 
@@ -5042,7 +4929,6 @@ Un travail important de suivi des projets accompagnés financièrement par le MA
 La loi n°2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets dite loi « Climat et résilience » assigne de nouveaux objectifs aux PAT, confirme la mise en place d'un réseau national des PAT pour suivre leur déploiement, mettre en avant les bonnes pratiques et construire des outils méthodologiques au service des collectivités territoriales et reprend l'objectif d'au moins un PAT par département au plus tard le 1er janvier 2023 (article 266).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 127 -->
 
 #### OBJECTIF 2 – Evaluer, prévenir et réduire les risques sanitaires à tous les stades de la production
 
@@ -5108,7 +4994,6 @@ Mode de calcul de l’indicateur  :
 - Dénominateur : nombre d’inspections validées au cours de l'exercice dont la note globale est "non-conformité moyenne" ou "non-conformité majeure".
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5139,7 +5024,6 @@ Enfin, le domaine de la protection et santé animales (SPA) connaît une progres
 Tous domaines confondus, le taux de suites données aux inspections non conformes est stable depuis plusieurs années, atteignant 85 % en 2021 (identique à 2020). Afin de renforcer cette dynamique, un pôle « outils et méthode », valorisant les inspections et les suites de manière transversale, a été créé en avril 2021 au sein de la DGAL.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Sécurité et qualité sanitaires de l'alimentation Programme n° 206 129 -->
 
 #### OBJECTIF 3 – S'assurer de la réactivité et de l'efficience du système de contrôle sanitaire
 
@@ -5203,7 +5087,6 @@ Mode de calcul de l’indicateur  :
 - Dénominateur : nombre de prélèvements réalisés au cours de l'exercice dans le cadre des plans de surveillance et plans de contrôle.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5238,7 +5121,6 @@ Ces résultats sectoriels permettent l'obtention d'un résultat conforme à la c
 La réalisation 2021 dépasse la cible de 3 points (86 % versus 83 %). Qualiplan permet d’évaluer et d’améliorer la qualité des données issues des plans de surveillance et de contrôle (PSPC) grâce à la construction d’indicateurs de qualité pertinents retranscrits dans une application web R Shiny. Cette application permet d'identifier précisément les défauts de qualité des données collectées pour permettre leur correction au fil de l'eau. La réussite de ce projet tient à la fois à la qualité de l’outil et à celle de l’animation réalisée autour de la qualité des données auprès du réseau (LNR, SRAL).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Sécurité et qualité sanitaires de l'alimentation Programme n° 206 131 -->
 
 ## Présentation des crédits
 
@@ -5297,7 +5179,6 @@ La réalisation 2021 dépasse la cible de 3 points (86 % versus 83 %). Qualipl
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5348,7 +5229,6 @@ La réalisation 2021 dépasse la cible de 3 points (86 % versus 83 %). Qualipl
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Sécurité et qualité sanitaires de l'alimentation Programme n° 206 133 -->
 
 <!-- tableau id=p133-t427 pages=133 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5381,7 +5261,6 @@ La réalisation 2021 dépasse la cible de 3 points (86 % versus 83 %). Qualipl
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p134-t172 pages=134 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5434,7 +5313,6 @@ La réalisation 2021 dépasse la cible de 3 points (86 % versus 83 %). Qualipl
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Sécurité et qualité sanitaires de l'alimentation Programme n° 206 135 -->
 
 <!-- tableau id=p135-t296 pages=135 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -5473,7 +5351,6 @@ La réalisation 2021 dépasse la cible de 3 points (86 % versus 83 %). Qualipl
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -5513,7 +5390,6 @@ La réalisation 2021 dépasse la cible de 3 points (86 % versus 83 %). Qualipl
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 137 -->
 
 ## Justification au premier euro
 
@@ -5558,7 +5434,6 @@ La réalisation 2021 dépasse la cible de 3 points (86 % versus 83 %). Qualipl
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5593,7 +5468,6 @@ Les crédits de fonds de concours concernent, pour la plupart, les programmes v�
 - Phytofruit 2018, convention avec l’Office français de la biodiversité (OFB) : 0,05 M€ (arrêté du 22 novembre 2021)
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 139 -->
 
 ##### ACTION 2 : LUTTE CONTRE LES MALADIES ANIMALES ET PROTECTION DES ANIMAUX
 
@@ -5636,7 +5510,6 @@ Il est à noter que 0,31 M€ ont été annulés en raison d’un trop perçu e
 - Communication Ecophyto II+(OFB) : 0,015 M€ (arrêté du 2 juillet 2021).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 ##### ACTION 8 : QUALITÉ DE L'ALIMENTATION ET OFFRE ALIMENTAIRE
 
@@ -5685,7 +5558,6 @@ Il est à noter que 0,31 M€ ont été annulés en raison d’un trop perçu e
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 141 -->
 
 La consommation 2021 du plafond d'emplois du programme 206 est marquée par l’entrée en vigueur de la nouvelle relation commerciale entre le Royaume-Uni et l’Union européenne au 1er janvier 2021, et par la mise en place du transfert vers le ministère de l’Intérieur des agents concernés par la mise en place des secrétariats généraux communs (SGC) au niveau départemental. Au 31 décembre 2021, les recrutements Brexit ont correspondu à une consommation de 422 ETPT sur une dotation de 466 ETPT en raison du décalage des recrutements associés à la nouvelle réglementation « Export » dont l’entrée en vigueur est prévue en 2022.
 
@@ -5718,7 +5590,6 @@ ENTRÉES RÉALISÉES EN 2021 :
 Le nombre d'entrées s'est élevé à 551, pour 564 prévues en LFI.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5770,7 +5641,6 @@ La ligne « autres » comprend les agents de la brigade nationale d'enquêtes 
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 « Conduite et pilotage des politiques de l'agriculture ». Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 143 -->
 
 <!-- tableau id=p143-t136 pages=143 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5830,7 +5700,6 @@ Les allocations de retour à l'emploi ont concerné 220 agents pour un montant d
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 En 2021, le montant total des dépenses de personnel du programme 206 (hors CAS Pensions) est de 235,9 M€, soit une évolution de +2,8 % par rapport à l’exécution 2020 retraitée. Cette augmentation s'explique notamment par l’impact des recrutements autorisés dans le cadre du Brexit.
 
@@ -5881,7 +5750,6 @@ d'autre part, des mesures tenant compte des particularités du secteur :
 - la prise en compte de la pénibilité et du manque d'attractivité des postes en abattoir par la revalorisation des heures de nuit pour 0,85 M€ et la revalorisation de l'IFSE pour les postes en abattoir à hauteur de 0,15 M€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 145 -->
 
 <!-- tableau id=p145-t164 pages=145 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5915,14 +5783,12 @@ d'autre part, des mesures tenant compte des particularités du secteur :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 Les restes à payer correspondent notamment à des dépenses relevant des crédits spécifiques pour la gestion de foyers de maladies animales et végétales, dont certains n’ont pu être délégués fin 2021 ou bien payés par les services déconcentrés aux tiers concernés ; à des dépenses de laboratoires et de vétérinaires ; à des conventions pluriannuelles (dont les paiements sont étalés sur plusieurs années) ; à des prestations engagées en toute fin de gestion et qui feront l’objet d’un paiement sur les exercices suivants ; à des intérêts moratoires.
 
 A noter une augmentation du volume de restes à payer : de l’ordre de 61 M€ fin 2021, contre 57 M€ fin 2020. Sur ces 61 M€, on estime à environ 29,3 M€ la part de CP qui seront consommés en 2022 sur ces restes à payer comptabilisés au 31/12/2021. Cette part estimée est supérieure de 2,4 M€ à celle constatée au 31/12/2020. Elle est justifiée par de nouveaux marchés passés en administration centrale.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 147 -->
 
 ### Justification par action
 
@@ -5963,7 +5829,6 @@ Ces écarts sont essentiellement justifiés par le décalage dans la mise en œu
 Relèvent des dépenses de fonctionnement les mesures de prévention et de lutte mises en œuvre par les services déconcentrés de la DGAL, mesures qui visent à organiser une surveillance efficace du territoire (inspections, analyses). Cette surveillance permet, d’une part de détecter les organismes nuisibles réglementés ou émergents le plus précocement possible, car plus les foyers d'organismes réglementés ou émergents seront détectés tôt, plus la lutte sera efficace ; d’autre part, de déterminer avec précision le nombre et l'étendue des foyers dans lesquels une lutte collective doit être organisée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 ##### 10.01 - Gestion des risques pour la santé des végétaux
 
@@ -5986,7 +5851,6 @@ Sur le plan budgétaire, les dépenses occasionnées par Xylella fastidiosa sont
 Par ailleurs, des dépenses de fonctionnement sont aussi nécessaires pour les inspections conduites principalement dans les pépinières en vue de la délivrance du passeport phytosanitaire européen (PPE) permettant la mise sur le marché de l'Union européenne de certains végétaux (plants, semences, etc.), ou de la délivrance des certificats phytosanitaires lorsqu'ils sont exigés pour l'exportation vers les pays tiers. Ces mesures contribuent non seulement à la surveillance du territoire, mais aussi à la balance commerciale des produits agricoles et agroalimentaires.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 149 -->
 
 Enfin, des dépenses de piégeage d’organismes nuisibles aux végétaux sont effectuées dans toutes les régions, participant ainsi à la surveillance du territoire.
 
@@ -6023,7 +5887,6 @@ Les dépenses concernent essentiellement l’administration centrale (0,62 M€
 Sur cette activité, les dépenses sont globalement conformes à la LFI. Elles concernent essentiellement la lutte dans les foyers d'organismes nuisibles aux végétaux.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 ###### Transferts aux entreprises : 296 781 € en AE et 287 505 € en CP
 
@@ -6058,7 +5921,6 @@ Il s’agit de dépenses initiées en administration centrale au profit du Group
 - L'examen des variétés d'espèces fruitières commercialisées avant le 30 septembre 2012 en vue de la délivrance d'une description officiellement reconnue (0,04 en AE et 0,03 en CP).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 151 -->
 
 ##### 15.01 - Promotion des modes de production respectueux de la santé et de l'environnement
 
@@ -6100,7 +5962,6 @@ Sur cette activité, il s’agit de dépenses d’administration centrale :
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 L’action 2 du programme 206 fait état d’une surconsommation par rapport à la LFI sur l’ensemble des activités à l’exception de quelques-unes en dépenses d’intervention. Cette surconsommation s’explique notamment par l’épisode d’influenza aviaire hautement pathogène (IAHP) de l’hiver 2020-2021.
 
@@ -6140,7 +6001,6 @@ Pour ce qui concerne les dépenses d’investissement, la consommation des créd
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 153 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6167,7 +6027,6 @@ Sur le plan budgétaire, la gestion de cette crise IAHP a eu très fort impact s
 En ce qui concerne la tuberculose bovine, l’année 2021 a montré une stabilisation du nombre de foyers (99 contre 104 en 2020 La Nouvelle-Aquitaine demeure la région la plus impactée. L’’intensification de la surveillance et du dépistage sont incontournables afin de préserver le statut officiellement indemne de la France de cette maladie. Il est primordial pour assurer la continuité des mouvements de bovins sur le territoire national et européen, mais également pour les exportations d’animaux et de produits carnés et laitiers. En effet, le statut indemne est une condition de certification aux échanges et à l’export.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 Concernant la PPA, le territoire national demeure indemne mais la menace d’introduction est à un niveau élevé. En effet, plusieurs pays limitrophes de la France ont déclaré des cas qui suscitent la vigilance. En Allemagne trois foyers en élevages de porcs ont été détectés mi-juillet 2021 près de la frontière polonaise. Depuis début janvier 2022, l’inquiétude vient aussi de l’Italie du Nord où des sangliers ont été déclarés infectés à une centaine de kilomètres de nos frontières.
 
@@ -6196,7 +6055,6 @@ Il est à noter que le montant des retraits d’engagements juridiques basculés
 Les dépenses de fonctionnement imputées sur l’activité 20.02 par les services déconcentrés correspondent à des erreurs d’imputation : elles auraient dû être imputées en dépenses d’intervention car il s’agit de transferts à divers partenaires délégataires : groupements techniques vétérinaires, groupements de défense sanitaire et fédérations de chasse.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 155 -->
 
 ##### 21.01 - Gestion des encéphalopathies spongiformes subaigües transmissibles (ESST)
 
@@ -6233,7 +6091,6 @@ En administration centrale, les dépenses de fonctionnement courant sont liées 
 - La préparation, au suivi et à la valorisation des visites sanitaires obligatoires en production animale dans toutes les filières (0,22 M€ en CP).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 ##### 27.01 - Protection des animaux
 
@@ -6266,7 +6123,6 @@ Les dépenses d’investissement exécutées sur l’activité 20.01 proviennent
 En 2021, il n’y a eu aucune exécution de dépense d’investissement sur cette activité, alors qu’il avait été programmé en LFI un montant de 1,94 M€ en AE et en CP pour initier le développement du Système informatique national d’enregistrement des mouvements des animaux (SINEMA). Faute d’avoir pu conclure le marché public dans les délais escomptés, cette dépense a dû être reportée en 2022.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 157 -->
 
 ##### 24.01 - Plans d'urgence contre les épizooties et visites sanitaires
 
@@ -6311,7 +6167,6 @@ Les dépenses suivantes ont été effectuées, principalement en administration 
 - 0,1 M€ en AE et 0,07 M€ en CP à l’École Nationale Vétérinaire de Toulouse (ENVT) au titre de la convention relative à la chaire partenariale de biosécurité et santé aviaires ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 - 0,25 M€ en AE et M€ en CP à l’OFB et au Groupe de Recherches et d'Etudes pour la Gestion de l'Environnement (GREGE) au titre de la convention relative à la vaccination par voie injectable des blaireaux comme mesure complémentaire à la lutte contre la tuberculose bovine dans les zones les plus infectées ;
 
@@ -6346,7 +6201,6 @@ En administration centrale, des conventions ont été passées en lien avec l’
 Il est à noter qu’un rétablissement de crédits de 0,94 M€ en AE et en CP a été imputé en transfert sur l’activité 020602002201. Cette somme est comptabilisée comme une moindre dépense donc est déduite de la consommation réelle d’AE et de CP.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 159 -->
 
 ##### 24.01 - Plans d'urgence contre les épizooties et visites sanitaires
 
@@ -6383,7 +6237,6 @@ Il s’agit quasi exclusivement de dépenses d’administration centrale (0,17 
 L’écart entre le LFI et l’exécution s’explique par un report du prochain appel à projets Ecoantibio en 2022, notamment pour réaliser une évaluation des appels à projets précédents avant d’en lancer un nouveau.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -6421,7 +6274,6 @@ La surexécution constatée sur cette action est principalement due à l'augment
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 161 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6448,7 +6300,6 @@ Les dépenses de fonctionnement courant sur l’activité 33.01 ont été largem
 Les dépenses de fonctionnement sur cette sous-action ont été très inférieures aux prévisions (- 29 % en AE et - 30 % en CP) en raison des contraintes imposées pour la gestion de la crise COVID-19. Ces dépenses s’exécutent dans le cadre de la surveillance de la contamination des denrées et de la gestion des alertes  ; elles correspondent principalement à des frais d'analyses des prélèvements réalisées dans le cadre des plans de surveillance et des plans de contrôles des denrées alimentaires d'origine animale (PS/PC). Les plans de surveillance ont pour objectif principal l’évaluation globale de l’exposition du consommateur à des risques chimiques (contaminants chimiques environnementaux, tels les dioxines, furanes, PCB -polychlorobiphényles-, éléments-traces métalliques, etc.) ou biologiques (bactéries telles que Listeria). Les plans de contrôle, quant à eux, vont porter sur des denrées ciblées qui représentent un risque accru de contamination et vont permettre ainsi d'évaluer l'efficacité des mesures de gestion mises en œuvre, et de protéger le consommateur.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 ##### 37.01 - Appui à la gestion des risques sanitaires liés aux aliments
 
@@ -6481,7 +6332,6 @@ La hausse constatée depuis 2015 s’est confirmée en 2021 dans le contexte de 
 Ainsi, en 2021, 7,7 M€ de crédits spécifiques qui ont été délégués aux services déconcentrés, uniquement au titre de l’indemnisation des foyers de salmonelles. Cette augmentation s’explique, sur le plan épidémiologique, par un nombre plus important de cas de salmonelles dans les élevages de volailles, de surcroît au sein d’élevages très importants en nombre de volailles, en particulier de poules pondeuses. Cette augmentation concerne également des foyers dans les élevages plein air.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 163 -->
 
 ##### 35.01 - Surveillance de la contamination des denrées et gestion des alertes
 
@@ -6528,7 +6378,6 @@ Les transferts aux entreprises correspondent à trois subventions attribuées à
 - Des études sanitaires de zones de production de coquillages conduites par l’IFREMER (0,02 M€ en AE et 0,05 en CP) ;
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 Sur cette activité, l’exécution a été conforme à la LFI.
 
@@ -6568,7 +6417,6 @@ La consommation totale sur cette action s’élève à 75,46 M€ en AE et 76,5
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 165 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6605,7 +6453,6 @@ En 2021, le niveau d’exécution est globalement conforme à celui de la progra
 La brigade nationale d’enquêtes vétérinaires et phytosanitaires (BNEVP) est une unité de la Direction générale de l’alimentation ayant pour mission de mener à bien des investigations dans le cadre de la lutte contre la délinquance organisée dans les domaines sanitaire et phytosanitaire. Elle apporte aussi un appui technique aux services de contrôle sanitaire sur l’ensemble du territoire national.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 L’écart entre les dépenses de fonctionnement de la BNEVP prévues en LFI et celles exécutées est notable  : 45 %. Il s’explique par l’impact de la crise sanitaire Covid-19 sur son activité.
 
@@ -6640,7 +6487,6 @@ En administration centrale, les dépenses d’investissement (0,045 M€) conce
 En service déconcentré, la dépense (0,05 M€) concerne l’achat de deux véhicules.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 167 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -6683,7 +6529,6 @@ Cette dotation en fonds propres, au bénéfice de FranceAgriMer, correspond au f
 L’écart affiché entre la LFI et l’exécution provient d’une erreur d’imputation du million d’euros obtenu par amendement au projet de loi de finances. Celui-ci a été imputé en dépense d’intervention au lieu d’être imputé en dépense d’opération financière. Cette erreur d’imputation explique aussi une partie de la sous-consommation des crédits d’intervention de l’activité 020604004301.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p168-t161 pages=168 -->
 - **Titre** : ACTION 05 – Élimination des cadavres et des sous-produits animaux
@@ -6725,7 +6570,6 @@ Le MAA a délégué à FranceAgriMer la gestion du SPE par décret. L’opérate
 L’écart entre la prévision en LFI (4,00 M€) et la réalisation (4,90 M€) s’explique par des reports de charges de 2020 sur 2021 qui sont la conséquence de l’annulation de crédits dont a fait l’objet le programme 206 en fin de gestion 2020 (16,625 M€ en AE et 18,995 M€ en CP à l'échelle du programme, y compris l'annulation de la réserve de précaution).
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 169 -->
 
 On observe depuis quelques années une stabilisation des montants annuels nécessaires pour assurer au SPE autour de 4 M€ répartis de la manière suivante :
 
@@ -6773,7 +6617,6 @@ Les actions sanitaires et sociales menées en faveur des agents des services rel
 Ces dépenses sont exécutées par les services déconcentrés et portent pour 61 % sur la restauration, pour 21 % sur la surveillance médicale des agents (et enfin, pour 18 %, sur les autres actions sociales conduites au bénéfice des agents.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 Ces dépenses avaient connu une augmentation en 2020 en raison de la crise sanitaire liée à la COVID-19, d’où un dépassement de la programmation LFI. Notamment, davantage de visites médicales ont été réalisées. Au contraire, les frais de restauration ont été moindres en 2020 et en 2021 par rapport aux années précédentes. Le niveau d’exécution est resté pratiquement stable sur la période 2020-2021.
 
@@ -6822,7 +6665,6 @@ L'exécution de l'activité est globalement conforme à la programmation en LFI.
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 171 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6859,7 +6701,6 @@ Une partie des crédits du PNA a été dédiée à l’appel à projets national
 L'exécution 2021 est légèrement supérieure à la programmation en AE et légèrement inférieure à la programmation en CP.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 Le besoin supplémentaire en AE s’explique principalement par le fait que les projets sélectionnés ont surtout été imputés en dépenses d’intervention et pas d’investissement (il s’agit donc d’un rééquilibrage entre les deux catégories de crédits – cf supra).
 
@@ -6868,7 +6709,6 @@ La sous-exécution en CP s’explique par la minoration de soldes de convention 
 En outre, une subvention de 0,40 M€ en AE et 0,25 M€ en CP a été attribuée à l’INRAE pour le fonctionnement de l'Observatoire de l'Alimentation (OQALI). Ce dernier exerce un suivi global de la qualité nutritionnelle de l’offre alimentaire, conformément à la mission qui lui est confiée par l’article L.230-3 du Code rural et de la pêche maritime.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 173 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6930,7 +6770,6 @@ En outre, une subvention de 0,40 M€ en AE et 0,25 M€ en CP a été attribu
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 Le programme 206 apporte son concours financier à différents opérateurs de l’État. En 2021, ce concours s’est élevé à 80,12 M€ en AE et 79,34 M€ en CP réparti entre des subventions pour charges de service public (64,02  M€ en AE et 64,66 M€ en CP), des dotations en fonds propres (2,14 M€ en AE et en CP) et des transferts (13,96 M€ en AE et 12,54 M€ en CP). L’ANSES est l’opérateur qui reçoit la plus grosse contribution du programme 206 (80  % du montant total).
 
@@ -6947,7 +6786,6 @@ Cette compensation était en 2019 et 2020 d'un montant de 0,6 M€. En 2021, el
 - Deux transferts pour couvrir la part nationale des aides du programme apicole européen (PAE) dans le domaine sanitaire (0,28 M€ en AE et 0,37 M€ en CP) et pour financer le service public de l’équarrissage (4,90 M€ en AE et en CP). En LFI pour 2021, le montant attribué au service public de l’équarrissage n’était que de 4,00 M€. L’écart avec l’exécution s’explique par des reports de charges de 2020 sur 2021 dus à l’annulation de crédits dont a fait l’objet le programme 206 en fin de gestion 2020 (16,62 M€ en AE et 18,99 M€ en CP au total).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 175 -->
 
 L'INAO a reçu de la part de la DRAAF Grand Est deux subventions dans le cadre du Programme National pour l'Alimentation (PNA) pour les projets "Formation sur les signes d'identification de la qualité et de l'origine (SIQO) à destination de l'enseignement agricole et de l'enseignement hôtelier" et " Origine et qualité en Grand Est" (0,001  M€ en AE et 0,005 M€ en CP).
 
@@ -6976,7 +6814,6 @@ Une subvention de 0,07 M€ en AE et 0,05 en CP a été accordée à l’Univer
 Le CIRAD a perçu en 2021 une subvention imputée en transfert de 0,90 M€ qui vise à financer la collaboration entre cet opérateur et la DGAL dans les domaines de la santé animale, des vecteurs et certaines maladies animales à transmission vectorielle ou à hôtes intermédiaires, ainsi que, subséquemment, de l’expertise vétérinaire en France et dans les régions chaudes. Depuis 2020, cette collaboration s’est étendue dans le domaine de la santé végétale. Une SCSP de 0,001 M€ en CP a été versée au titre d’une convention de subvention engagée en 2017 sur les outils de diagnostic architectural des arbres pour le suivi de la santé des forêts.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 Le montant exécuté est quasiment égal au montant prévu en LFI.
 
@@ -7025,7 +6862,6 @@ Diverses conventions de subvention ont été conclues avec l’INRAE sur des th�
 L’écart entre la LFI et l’exécution est relativement important (+22 % en AE et +20 % en CP). Il s’explique par l’attribution de crédits à l’INRAE sur des thématiques couvertes par le programme 206 sans avoir été préalablement fléchés vers l’INRAE.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Justification au premier euro Programme n° 206 177 -->
 
 L’IRSN et la DGAL ont conclu en 2017 une convention cadre ayant pour objet de définir les domaines d’actions dans lesquels le Ministère et l’IRSN peuvent réaliser des actions communes ou mutualiser des moyens, les modalités de l’appui technique de l’IRSN au Ministère ainsi que les modalités de réalisation de ses missions en tant que laboratoire national de référence. Dans ce cadre, le Ministère a attribué une subvention de 0,03 M€ en CP à l’IRSN.
 
@@ -7065,7 +6901,6 @@ Enfin, on retrouve deux subventions imputées en SCSP. Il s’agit d’un avenan
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLR 2021 -->
 
 Les emplois rémunérés par le programme sont exclusivement les emplois de l'ANSES.
 
@@ -7097,7 +6932,6 @@ En 2021, l'ANSES a respecté son schéma d'emplois de -7 ETP. Par ailleurs, l'é
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Opérateurs Programme n° 206 179 -->
 
 ## Opérateurs
 
@@ -7155,7 +6989,6 @@ L'année a été marquée par l'avancée de grands projets structurants pour l'a
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Opérateurs PLR 2021 -->
 
 L’ANSES perçoit des SCSP de la part de quatre de ses cinq tutelles. Les écarts entre les montants perçus et les montants inscrits en LFI résultent essentiellement de la mise en réserve.
 
@@ -7168,7 +7001,6 @@ Les transferts du programme 181 intègrent quant à eux le financement d’actio
 Enfin, 0,1 M€ ont été versés par le programme 113 dans le cadre de la directive-cadre Stratégie pour le milieu marin (DCSMM).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Opérateurs Programme n° 206 181 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -7225,7 +7057,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 La trésorerie augmente de 1,7 M€ par rapport à 2020 pour atteindre 41,3 M€. Ce montant est toutefois gagé aux 2/3 par l’impact cumulé du modèle économique et des opérations pluriannuelles fléchées.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p182-t164 pages=182 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7284,7 +7115,6 @@ La trésorerie augmente de 1,7 M€ par rapport à 2020 pour atteindre 41,3 M�
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Sécurité et qualité sanitaires de l'alimentation Opérateurs Programme n° 206 183 -->
 
 <!-- tableau id=p183-t141 pages=183 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7338,7 +7168,6 @@ Les recettes ont progressé de 1,4 M€ par rapport au BI. Elles se composent d
 - 15,7 M€ de financements publics fléchés qui comprend les contrats de recherche, d’études ou de prestations qui sont contractualisés majoritairement avec l’État, l’Union européenne, des établissements publics et des collectivités locales. La diminution de 1,2 M€ par rapport au BI résulte principalement du report sur l’exercice 2022 de la perception d’une avance de l’Union européenne au titre des mandats de laboratoire de référence de l’Union européenne (LRUE).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Opérateurs PLR 2021 -->
 
 Les dépenses sont quant à elles en retrait de près de 9 M€ par rapport au BI et se décomposent de la manière suivante :
 
@@ -7389,7 +7218,6 @@ Pour mémoire, le plafond d’emploi LFI notifié à l’opérateur était de 1�
 # PROGRAMME 215 : Conduite et pilotage des politiques de l'agriculture
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7428,7 +7256,6 @@ L’année 2021 a été marquée, dans le domaine des ressources humaines, par l
 - la consolidation et la fiabilisation du système d’information RH avec le déploiement de nouveaux outils numériques au service de la formation et de la gestion prévisionnelle des emplois et des carrières (plateforme numérique de formation à distance MENTOR, RenoiRH formation et candidathèque interministérielle VINCI), de la réalisation d’une gestion de la carrière et de la paye plus intégrée (expérimentation de RenoiRH Primes), de l’accès des agents à une information et à des services numériques RH (déploiement du Self Mobile), de l’évaluation professionnelle (test d’ESTEVE, généralisé en 2022) et du renforcement des outils de pilotage (décisionnel RH) ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Bilan stratégique Programme n° 215 187 -->
 
 - la poursuite de la mise en œuvre des réformes liées à la loi de transformation de la fonction publique (lignes directrices de gestion achevées, mise en place d'un dispositif de rupture conventionnelle et rénovation du cadre du télétravail) et à la déclinaison de la loi de programmation de la recherche et du Grenelle de l’Éducation (prime d’attractivité, prime d’équipement informatique) ;
 
@@ -7475,7 +7302,6 @@ Le ministère a poursuivi ses efforts et ses investissements, conformément aux 
 ##### INDICATEUR 3.3 : Efficience de la fonction informatique
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7532,7 +7358,6 @@ La moyenne des taux individuels d’utilisation des procédures est utilisée po
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Objectifs et indicateurs de performance Programme n° 215 189 -->
 
 Commentaires techniques
 
@@ -7571,7 +7396,6 @@ L'indicateur vise à mesurer les avancées de la dématérialisation des enquêt
 Concernant la dématérialisation des enquêtes auprès des exploitants agricoles, elle a été mise en œuvre à grande échelle pour la première fois avec la collecte du recensement agricole qui s'est déroulée par internet entre octobre 2020 et mai 2021. Cette dématérialisation a été proposée à 400 000 exploitations agricoles. Le taux de réponse par internet a été de 75 %, ce qui est extrêmement élevé et encourageant. Il a été obtenu grâce à un outillage ergonomique et à la mise en place d’un dispositif d’assistance et de relance performant. S'agissant d'une enquête non périodique, elle n'entre pas dans le calcul de l'indicateur. Cependant, les enseignements tirés de cette opération permettent d’éclairer la réflexion sur les conditions de réussite d’une dématérialisation sur les enquêtes périodiques (enquêtes « cheptel » auprès des éleveurs et « terres labourables » auprès des cultivateurs) auprès des agriculteurs. Une expérimentation de la collecte par internet de l’enquête sur les cheptels a été conduite en mai et novembre 2021 auprès de 2 500 éleveurs au total dans 3 régions. L’analyse approfondie du retour d’expérience de cette opération, en termes de taux de réponse, d’outil et d’organisation est en cours et contribuera à la réflexion sur les possibilités de généralisation de ce mode de collecte à d’autres enquêtes.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLR 2021 -->
 
 Concernant le secteur forestier, une enquête dématérialisée a été conduite en 2020 auprès des groupements forestiers visant à améliorer l’univers de l’enquête sur les exploitations forestières qui sur ce périmètre semblait incomplet. L'enquête sur les exploitations forestières et scieries est dématérialisée depuis 2017 mais les taux de réponse doivent être améliorés. Les efforts se sont poursuivis en 2021 sur la simplification du questionnaire pour essayer d'accroître le taux de réponse des enquêtés par internet et réduire l'assistance nécessaire à la réponse. L’univers de cette enquête pour 2021 a intégré les groupements forestiers qui ont pu être identifiés comme répondants potentiels à la suite de l’enquête de 2020.
 
@@ -7615,7 +7439,6 @@ Commentaires techniques
 Source des données  : MAA - Bureau de l’action sanitaire et sociale
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Objectifs et indicateurs de performance Programme n° 215 191 -->
 
 Mode de calcul : Le mode de calcul retenu est celui utilisé dans le cadre de la déclaration faite au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). Le taux retenu est le taux légal qui prend en compte les travailleurs handicapés déclarés et les dépenses donnant lieu à unités déductibles.
 
@@ -7668,7 +7491,6 @@ Les ratios entretien courant / SUB et entretien lourd / SUB (surface utile brute
 Taux d'écart budgétaire : moyenne pondérée des écarts entre budgets réactualisés et budgets prévus initialement.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLR 2021 -->
 
 Taux d'écart calendaire : moyenne pondérée des écarts entre durées réactualisées et durées prévues initialement.
 
@@ -7737,7 +7559,6 @@ Ration d'efficience bureautique
 Source des données :  Secrétariat général / Service du numérique/ département de l'environnement de travail numérique des agents
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Objectifs et indicateurs de performance Programme n° 215 193 -->
 
 Mode de calcul :  le ratio d’efficience bureautique mesure le coût bureautique moyen par poste de travail pour les services d’administration centrale.
 
@@ -7788,7 +7609,6 @@ Le taux d'écart calendaire s'explique par une mise à jour du planning des trav
 Le taux d’écart budgétaire s’explique par la mise en œuvre de dispositifs visant à limiter les nuisances sonores ainsi que la décision de profiter des échafaudages en place dans le cadre des travaux pour ravaler la façade du bâtiment E.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Objectifs et indicateurs de performance PLR 2021 -->
 
 Son augmentation conséquente en 2021 résulte de l’augmentation prévisionnelle de la rénovation du dernier bâtiment (C) concerné par l’opération en cours sur le site de Varenne, compte tenu des prix pratiqués actuellement sur le marché. Il a également été décidé d’intégrer la réfection des cours et de certaines façades, fortement dégradées, dans le périmètre des travaux.
 
@@ -7823,7 +7643,6 @@ Le ministère maintien son effort d’équipement dans le cadre du déploiement 
 L'augmentation des deux sous-indicateurs « Taux d'écart » sur le réalisé 2021 est liée au fait que seuls les éléments relatifs au projet Expadon sont désormais pris en compte et que ce projet est celui dont les taux d'écart étaient les plus importants (expliquant pourquoi le ministère de l'agriculture et de l'alimentation a fait appel à la Dinum pour une mission d'accompagnement).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'agriculture Programme n° 215 195 -->
 
 ## Présentation des crédits
 
@@ -7870,7 +7689,6 @@ L'augmentation des deux sous-indicateurs « Taux d'écart » sur le réalisé 
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7909,7 +7727,6 @@ L'augmentation des deux sous-indicateurs « Taux d'écart » sur le réalisé 
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'agriculture Programme n° 215 197 -->
 
 <!-- tableau id=p197-t152 pages=197 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7950,7 +7767,6 @@ L'augmentation des deux sous-indicateurs « Taux d'écart » sur le réalisé 
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8001,7 +7817,6 @@ L'augmentation des deux sous-indicateurs « Taux d'écart » sur le réalisé 
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'agriculture Programme n° 215 199 -->
 
 <!-- tableau id=p199-t136 pages=199 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -8051,7 +7866,6 @@ L'augmentation des deux sous-indicateurs « Taux d'écart » sur le réalisé 
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p200-t136 pages=200 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8072,7 +7886,6 @@ L'augmentation des deux sous-indicateurs « Taux d'écart » sur le réalisé 
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 201 -->
 
 ## Justification au premier euro
 
@@ -8117,7 +7930,6 @@ Le passage du projet de loi de finances (PLF) à la loi de finances initiale (LF
 - Amendement n°A-1241 du 15 décembre 2020 pour un montant de – 1 013 973 € en AE et CP, afin de tenir compte des votes intervenus dans le cadre de l’examen du projet de loi de finances pour 2021.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -8170,7 +7982,6 @@ Les crédits hors titre 2 ont été abondés de la façon suivante :
 - le décret de virement du 19 novembre n°20211508 concerne le remboursement des prestations de services informatiques pour la DPMA pour un montant de 35 000 € ;
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 203 -->
 
 - le décret de transfert du 19 novembre n°20211509 concerne le financement des dépenses de type sac à dos relatives à l’action sociale des agents transférés au ministère de l’intérieur dans les secrétariats généraux communs pour un montant de 51 270 € ;
 
@@ -8218,7 +8029,6 @@ En complément, 1 699 367 € en AE et CP de fonds de concours 2020 tardifs ont
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 ##### Concernant les crédits hors titre 2 :
 
@@ -8270,7 +8080,6 @@ Le plafond d'emplois du programme 215 a été exécuté à 98,5 % avec une cons
 Une correction technique est appliquée afin de prendre en compte l’impact en ETPT des emplois non comptabilisés dans le schéma d’emplois (vacataires, apprentis, etc.).
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 205 -->
 
 Au niveau ministériel, le plafond d'emplois du MAA, réparti entre les programmes 142, 143, 206 et 215, a été consommé à hauteur de 99,2 % (29 681 ETPT consommés pour un plafond en LFI+LFR de 29 911 ETPT avec les transferts en gestion).
 
@@ -8307,7 +8116,6 @@ Le nombre d'entrées réalisées s'est élevé à 686, pour 595 prévues en LFI.
 Les primo-recrutements comprennent les seules entrées par concours.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -8362,7 +8170,6 @@ La rubrique « Autres » comprend pour une part essentielle les élèves fonct
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 207 -->
 
 L'action 01 concerne l'administration centrale : le secrétariat général, le bureau du cabinet, le Conseil général de l'alimentation, de l'agriculture et des espaces ruraux (CGAAER), le contrôle budgétaire et comptable ministériel, les services des hauts-fonctionnaires, la direction générale de l'alimentation, la direction générale de l'enseignement et de la recherche, la direction générale de la performance économique et environnementale des entreprises et la direction des pêches maritimes et de l'aquaculture.
 
@@ -8403,7 +8210,6 @@ L'action 04 regroupe les personnels des services à l'étranger, les agents mis 
 Les allocations de retour à l'emploi ont concerné 832 agents pour un montant de 3,11 M€.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p208-t149 pages=208 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8449,7 +8255,6 @@ La ligne « Autres rebasages » de la rubrique « Rebasage de dépenses au pr
 La ligne « Autres variations » de la rubrique « Autres variations des dépenses de personnel » correspond principalement à la sous-consommation de crédits de personnel liée aux emplois du fait de la crise sanitaire pour -1,15 M€.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 209 -->
 
 <!-- tableau id=p209-t136 pages=209 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -8501,7 +8306,6 @@ D'autre part , le réexamen de l'IFSE du RIFSEEP pour 0,7 M€.
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 Les chiffres présentés concernent les agents relevant des programmes 215, 142 et 143.
 
@@ -8518,7 +8322,6 @@ L’action sociale ministérielle vise à :
 A noter le versement d'une subvention exceptionnelle à hauteur de 985 997 € à l'association d'action sociale, culturelle, sportive et de loisirs du ministère de l’agriculture (ASMA) afin de lui permettre de procéder au remboursement des agents du ministère mis à sa disposition.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 211 -->
 
 ### Dépenses pluriannuelles
 
@@ -8574,7 +8377,6 @@ EXPADON 2 est un projet qui vise à permettre la demande en ligne des certificat
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -8621,7 +8423,6 @@ Les objectifs et moyens 2022-2023 ont ensuite été redéfinis afin de sécurise
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 213 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -8679,7 +8480,6 @@ Le tableau ci-dessus actualise les coûts détaillés par nature concernant OSHI
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 ##### SIRENA CYCLE 1
 
@@ -8714,7 +8514,6 @@ Le tableau ci-dessus actualise les coûts détaillés par nature concernant OSHI
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 215 -->
 
 <!-- tableau id=p215-t164 pages=215 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8748,7 +8547,6 @@ Le tableau ci-dessus actualise les coûts détaillés par nature concernant OSHI
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 Le montant estimé des engagements non couverts au 31 décembre 2021 est de  39,24 M€, soit une faible augmentation par rapport à la fin de l’année 2021 où ce montant s’élevait à 38,8 M€. Les principaux postes concernés sont :
 
@@ -8765,7 +8563,6 @@ Le montant estimé des engagements non couverts au 31 décembre 2021 est de  39
 - les conventions RICA en services déconcentrés (3,1 M€).
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 217 -->
 
 ### Justification par action
 
@@ -8812,7 +8609,6 @@ Tous titres confondus, les dépenses engagées s’élèvent à 6 539 551 € 
 - 6 430 143 € en AE et 6 246 893 € en CP en fonctionnement ;
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 - 109 408 € en AE et 1 009 408 € en CP en intervention (900 000 € en CP de transferts aux ménages, 62 030 € en AE et en CP de transferts aux collectivités territoriales et 47 378 € en AE et en CP de transferts aux autres collectivités).
 
@@ -8874,7 +8670,6 @@ Ce poste de dépenses recouvre le paiement des dépenses inéluctables (charges,
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 219 -->
 
 La sous-consommation constatée est due aux 2 M€ obtenus dans le cadre du PLF 2021 pour le relogement du Ministre qui n’a finalement pas eu lieu. 1 M€ en CP a ainsi permis de payer le bail du Ponant engagé en 2020, le solde a été redéployé vers l’action 4 pour engager et payer une partie du protocole transactionnel de la Société Hippique de l'École Vétérinaire d'Alfort (SHEVA) dans le cadre du projet Maisons-Alfort.
 
@@ -8914,7 +8709,6 @@ Les dépenses d'intervention concernent le versement de subventions aux établis
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 L’action 2 « Évaluation de l’impact des politiques publiques et information économique » comporte les postes de dépenses suivants :
 
@@ -8964,7 +8758,6 @@ L'ensemble des crédits est fléché sur les seules enquêtes et opérations sta
 Le Réseau d’Information Comptable Agricole (RICA), relevant d’une obligation européenne, a occupé, comme les années précédentes, une part prépondérante dans les dépenses, ces dernières étant exécutées en services déconcentrés.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 221 -->
 
 Elles correspondent en AE à l’engagement des conventions signées avec les offices comptables pour la collecte du RICA 2021 (qui sera collecté en 2022) et en CP au paiement du solde des conventions couvrant la collecte de l’exercice 2020 (collecté en 2021).
 
@@ -9013,7 +8806,6 @@ A titre d'exemple, ont été menées les études suivantes:
 - Alimentation durable en restauration collective (2), qui a permis de faire le point sur la mobilisation des cantines publiques en faveur des objectifs EGAlim, et de préparer le rapport transmis au Parlement (s'agissant d'un "objet de la vie quotidienne" référencée par la Présidence de la République).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 Également plusieurs évaluations:
 
@@ -9064,7 +8856,6 @@ Le montant indiqué en consommation ne prend pas en compte les retraits sur enga
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 223 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -9109,7 +8900,6 @@ Ces crédits concernent deux types de dépenses :
 - le paiement des loyers, des charges et fluides des services implantés dans les COM.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 AUTRES MOYENS
 
@@ -9166,7 +8956,6 @@ Le montant indiqué en consommation ne prend pas en compte les retraits sur enga
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 225 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -9225,7 +9014,6 @@ Les dépenses de fonctionnement, subvention pour charge de service public, engag
 Elles sont inférieures aux crédits inscrits en LFI de 96 525 € en AE et CP.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 REMBOURSEMENT DE PERSONNEL MIS A DISPOSITION DU MAA
 
@@ -9282,7 +9070,6 @@ Par ailleurs, l’École nationale vétérinaire d’Alfort (ENVA) a résilié l
 Un protocole transactionnel d’un montant de 2 M€ a été passé entre la SHEVA et l’ENVA/MAA.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 227 -->
 
 POLITIQUE INFORMATIQUE
 
@@ -9333,7 +9120,6 @@ Les dépenses d’informatique et immobilières ont été détaillées dans la r
 Les dépenses d’intervention ont porté sur la subvention programmée pour le Gouvernement de Polynésie (450 000  € en AE et en CP) au titre de la convention relative à la rémunération des fonctionnaires du cadre de l’État pour l’administration de la Polynésie française (CEAFP).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9380,7 +9166,6 @@ Le programme 215 a versé pour 1 296 k€ de SCSP à l'INFOMA. La différence av
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Justification au premier euro Programme n° 215 229 -->
 
 Les emplois en fonction au sein de l'INFOMA comprennent :
 
@@ -9411,7 +9196,6 @@ Aucun schéma d'emplois n'a été appliqué à l'INFOMA en 2021.
 Par ailleurs, comme en 2020, l'écart entre le plafond d'emplois prévisionnel et le plafond d'emplois réalisé résulte de la crise sanitaire. Les restrictions sanitaires n'ont pas permis de réaliser l'ensemble des stages initialement prévus avec un impact direct sur le nombre de vacations.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -9449,7 +9233,6 @@ Néanmoins, l'opérateur a mieux su anticiper le volume d'activités, ce qui a c
 Le montant de la subvention pour charges de service public (SCSP) inscrit en loi de finances a été minoré du montant de la réserve pour atteindre un montant net de 1,29M€.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Opérateurs Programme n° 215 231 -->
 
 S'agissant du programme 206 :
 
@@ -9503,7 +9286,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Opérateurs PLR 2021 -->
 
 Le compte de résultat présente en 2021 un résultat bénéficiaire de 171K€ contre 165 K€ en 2020.
 
@@ -9557,7 +9339,6 @@ Cette situation résulte de la crise sanitaire qui a continué à peser sur les 
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2021 Conduite et pilotage des politiques de l'agriculture Opérateurs Programme n° 215 233 -->
 
 <!-- tableau id=p233-t141 pages=233 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -9621,7 +9402,6 @@ Le solde budgétaire de l'INFOMA est excédentaire de 344,9 k€ contre un solde
 Ce solde résulte de la poursuite des effets de la crise, occasionnant une forte baisse des dépenses de la formation continue, des frais d'hébergement et de déplacement. Au total, les dépenses ont été sous-exécutées à hauteur de 16,4 %. En parallèle, les recettes ont été exécutées à hauteur de 94 %, notamment par le biais des recettes fléchées issues du Plan National de Formation qui ont progressé pour atteindre 600 k€.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage des politiques de l'agriculture Programme n° 215 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p234-t161 pages=234 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

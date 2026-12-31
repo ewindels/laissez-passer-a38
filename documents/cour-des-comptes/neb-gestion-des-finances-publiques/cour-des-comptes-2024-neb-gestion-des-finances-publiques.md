@@ -89,7 +89,6 @@ Les dépenses de personnel sont prépondérantes (81 %), suivies de celles de fo
 La maîtrise des dépenses de personnel (+ 1,2 %) s’explique notamment par la suppression de la garantie individuelle du pouvoir d’achat (GIPA) annoncée en milieu d’année. Elle a représenté une économie de l’ordre de 50 M€ sur la mission, ce qui a permis de réaliser un niveau inégalé de fongibilité asymétrique, en redistribuant des crédits de masse salariale vers d’autres titres pour compenser des annulations de crédits, tout en finançant plusieurs mesures catégorielles et primes spécifiques, comme celles liées aux jeux olympiques et paralympiques (JOP). Le recours récurrent et croissant à la fongibilité asymétrique appelle une réévaluation du titre 2 du programme 156 pour améliorer la sincérité budgétaire. Une correction a été apportée dans la LFI 2025, même si elle ne couvre pas l’intégralité de la sous-exécution structurelle.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les crédits hors dépenses de personnel augmentent de 2,1 %, contre 7,1 % prévus en LFI, avec des dépenses de fonctionnement et d’investissement concentrées sur l’informatique et immobilier. Cependant, une sous-consommation notable est observée par rapport aux crédits ouverts : hors titre 2, 95 % en autorisations d’engagement et 94,1% en crédits de paiement.
 
@@ -148,7 +147,6 @@ Par ailleurs, le programme 218 – Conduite et pilotage des politiques économiq
 [^1]: 1 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales comme la direction du budget, l’agence pour l'informatique financière de l’État (AIFE), direction des achats de l’État (DAE), inspection générale des finances (IGF), contrôle général économique et financier (CGEFi), direction des affaires juridiques (DAJ) à laquelle est désormais rattachée la mission d’appui au patrimoine immatériel de l’État (APIE), service commun des laboratoires (SCL), autorité nationale des jeux (ANJ), haut fonctionnaire de défense et de sécurité (HFDS), TRACFIN, mission interministérielle de coordination anti-fraude (MICAF), médiateur des ministères économiques et financiers et agence française anti-corruption (AFA).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t187 pages=12 -->
 - **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
@@ -243,7 +241,6 @@ La décomposition des hypothèses de programmation de la mission laisse apparaî
 Source : Secrétariat général (SG) du MESFIN
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### II - Des mouvements en gestion marqués par d’importantes annulations de crédits
 
@@ -291,7 +288,6 @@ Comme l’an passé, le besoin en crédits de titre 2 du programme 302 – Facil
 Hors titre 2, le programme 156 a effectué un virement de crédits d'un montant de 9,6 M€ en AE et 5,8 M€ en CP vers le programme 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs de la mission « Transformation et fonction publiques » et destiné au financement de l'appel à projet de la direction de l'immobilier de l'État (DIE) en faveur de la transition environnementale des bâtiments de l'État et de ses établissements publics et opérateurs. Le programme 218 – Conduite et pilotage des politiques économiques et financières a bénéficié quant à lui d’un transfert de 2,1 M€ en provenance du programme 156 pour financer le projet de facture électronique menée par l’AIFE.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Aux ouvertures de crédits s’ajoutent des rattachements de recettes externes (37,4 M€), issues de fonds de concours et d’attributions de produits à la mission, dont 22,46 M€ pour le programme 156, 7,9 M€ pour le programme 218 et 7,1 M€ pour le programme 302.
 
@@ -388,7 +384,6 @@ Par rapport à la prévision en LFI, les flux de sortie observés sur la mission
 Au total, la réduction du nombre d’emplois sur la mission est sensiblement inférieure aux années précédentes, à périmètre courant, alors que la mission contribuait jusqu’à présent de manière importante à la maîtrise de l’emploi public au sein de l’État.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### évolution des effectifs de la mission à périmètre courant (en ETP)
 
@@ -456,7 +451,6 @@ Le programme 156 contribue à hauteur de près de 80% des dépenses de personnel
 [^2]: 2 + 2,6 % de LFI 2023 à LFI 2024. 3 Un accord signé le 6 mai 2024 avec l’ensemble des organisations syndicales représentatives, relatif la reconnaissance de l’engagement des agents à travers des mesures indemnitaires pérennes (30,23 M€ hors CAS pension). De plus, la DGFIP a procédé à un versement non prévu initialement de la prime de fidélité territoriale pour un montant revalorisé (9,72 M €).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 L’harmonisation des régimes indemnitaires
 
@@ -571,7 +565,6 @@ Source : Cour des comptes
 Sur le programme 156, les crédits de paiement exécutés en 2024 s’établissent à 1 081,41 M€, en hausse de 33,2 M€ (+ 3,17 %) par rapport à l’exécution 2023, mais avec une sous-consommation de 14,91 M€ par rapport à la prévision de la loi de finances initiale. Les autorisations d’engagement atteignent 1 132,16 M€, enregistrant une progression de 49,79 M€ par rapport à 2023, portée par des ajustements budgétaires visant à financer des besoins prioritaires, notamment en immobilier et en systèmes d’information.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les dépenses immobilières s’élèvent à 289,7 M€ en AE et 276,88 M€ en CP. L’augmentation en AE (+ 23,4 M€) par rapport à la prévision en LFI 2024 s’explique par la prise à bail de nouveaux locaux, dont celui de la direction spécialisée de contrôle fiscal (DIRCOFI) Ile-de-France, tandis que la baisse en CP (- 46 M €) résulte principalement d’une moindre consommation énergétique et d’une réduction des loyers.
 
@@ -674,7 +667,6 @@ Source : Cour des comptes
 L’investissement s’est concentré principalement sur l’informatique et l’immobilier, avec des rythmes d’exécution différenciés selon les programmes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 L'ensemble des programmes de la mission présente une sous-exécution des dépenses d’investissement par rapport aux prévisions, tant en AE qu'en CP. En particulier, les programmes 218 – Conduite et pilotage des politiques économiques et financières et 302 – Facilitation et sécurisation des échanges affichent une exécution largement inférieure aux chiffres de la LFI 2024.
 
@@ -720,7 +712,6 @@ Enfin, sur le programme 218, les dépenses d’intervention s’établissent à 
 [^4]: 4 20 M€ en AE et CP par décret du 21 février 2024 complété par un gel de crédits 9 M€ en AE et 0,6 M€ en CP qui ont été annulés dans la loi de finances de fin de gestion 2024.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### IV - Une trajectoire budgétaire appelant une vigilance accrue en raison de la hausse des restes à payer
 
@@ -837,7 +828,6 @@ Parallèlement au NRP, la DGFiP poursuit une démarche de relocalisation d'emplo
 [^5]: 5 La Cour des comptes a publié le 31 janvier 2024 un rapport sur L’action de la direction générale des finances publiques auprès du bloc communal, réalisé à la demande de la commission des finances du Sénat.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Cette politique territoriale a entraîné des dépenses significatives en 2024. D’une part, la DGFiP a versé des primes et indemnités pour accompagner la mobilité des agents, notamment 7,6 M€ de prime de restructuration de service, 11,7 M€ de complément indemnitaire d’accompagnement, ainsi que des indemnités de départ volontaire et d’accompagnement à la mobilité fonctionnelle. La DGFiP indique ne pas être en mesure de distinguer la part des diverses opérations dans les totaux mentionnés ci-dessus, les primes et indemnités versées couvrant aussi bien les restructurations résultant du déploiement du nouveau réseau de proximité que des relocalisations, ou encore l’accompagnement des agents dont l’emploi est supprimé et qui sont conduits à changer de résidence administrative et/ou de fonctions. D’autre part, d’un point de vue immobilier, dix opérations de relocalisation ont été finalisées pour un montant total de 3,5 M€ en AE et 2,8 M€ en CP. En outre, des crédits d’environ 0,6 M€ ont été mobilisés pour couvrir des dépenses de fonctionnement exceptionnelles liées à 15 relocalisations.
 
@@ -866,7 +856,6 @@ En 2024, les dépenses informatiques réalisées par la DGFiP s’élèvent, en 
 [^7]: 7 Objectif 14 « consolider le système d’information tout en réussissant la transformation numérique ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t134 pages=34 -->
 - **Titre** : Tableau n° 10 : dépenses de la brique « informatique » du programme 156 (en M€)
@@ -921,7 +910,6 @@ Cette dérive des coûts et des délais, déjà identifiée par la Cour en 20191
 [^12]: 12 Cour des comptes, Gérer mes biens immobiliers - Une campagne 2023 chaotique aux très lourdes conséquences financières pour l’État, Rapport public thématique, janvier 2025. 13 Le coût complet est égal au coût d’investissement suivi de deux années de fonctionnement, considérant les dépenses de toute nature. 14 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI, Investir davantage, gérer autrement, avril 2019. 15 Inspection générale des finances, Bilan du contrat d'objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, septembre 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 La réduction de sa dette technique informatique, parallèlement à sa modernisation numérique, constitue une « priorité absolue » pour la DGFiP, formalisée au travers du chantier 14-1 de son cadre d’objectifs et de moyens 2023-2027. Cette dette technique désigne l’accumulation de produits obsolètes au plan matériel (infrastructures, architectures non maintenues) et au plan logiciel (langages de programmation anciens, versions de logiciels dépassées), qui se traduit par des coûts d’exploitation élevés et obère l’évolution vers une gestion plus agile. La DGFiP procède à des opérations (i) de modernisation à proprement parler (nouvelles applications), qui viennent résorber la dette technique sur le temps long, et (ii) de maintien en conditions techniques, qui s’inscrivent sur un temps plus court. Les premières, beaucoup plus coûteuses par point de réduction de la dette, permettent d’éviter d’accumuler une dette future ; les secondes ont un impact plus direct sur la résilience des systèmes d’information.
 
@@ -973,7 +961,6 @@ En 2023, la baisse des ETP prévue au schéma d’emplois pluriannuel a été d�
 [^17]: 17 Inspection générale des finances, Bilan du contrat d'objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, septembre 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 À cet effort de réduction s’ajoute un redéploiement d’ici 2027 de 1 500 ETP sur les missions de contrôle fiscal, la sécurité juridique et la lutte contre la fraude18.
 
@@ -1035,7 +1022,6 @@ Dans ce cadre, il a été décidé par le ministre des Comptes publics, en septe
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - Le nouveau protocole de soutien aux débitants de tabac, moins sollicité qu’anticipé
 
@@ -1088,7 +1074,6 @@ Concernant les dépenses informatiques, elles ont été moins impactées par ces
 ###### Tableau n° 16 : trajectoires d’investissements prévues dans le contrat d’objectif et de moyen des douanes et reprogrammées lors du PLF 2025
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Source : comité des investissements DGDDI, 17 décembre 2024
 
@@ -1147,7 +1132,6 @@ Les scénarios sont aujourd’hui en suspens dans le cadre de la validation du p
 La Cour constate qu’aucun nouveau schéma pluriannuel de stratégie immobilière (SPSI) n’a été adopté par le ministère alors que son précédent schéma a pris fin en 2023. Le secrétariat général des ministères économiques et financiers a indiqué en réponse aux observations provisoires qu’un nouveau SPSI était en cours de validation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### B - Les grands projets informatiques structurants
 
@@ -1186,7 +1170,6 @@ Le périmètre fonctionnel du projet a aussi été revu comme indiqué dans un c
 - La principale dépense d’intervention de la mission, les aides aux buralistes, a fait l'objet d’une revue dans le cadre du rapport sur les aides aux entreprises publié par l’inspection générale des finances en septembre 2024. Cette dernière proposait une économie de 50 M€, mais il n’apparaît pas qu’il y ait été donné suite en LFI 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1215,7 +1198,6 @@ La seconde dépense fiscale (DF n° 710109 « Exclusion de la base d’impositio
 [^19]: 19 Article 199 quater B du code général des impôts. 20 La DGFiP note une augmentation du nombre de foyers fiscaux bénéficiaires : 245 402 entreprises en 2023, contre 186 142 en 2019. 21 La DF n° 730225 Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés, a été modifiée en DF n° 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion en 2020.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le coût estimé à 95 M€ jusqu’au PLF 2023 a brusquement été revu à 25 M€ sans modification législative. La DGDDI indique que la variation résulte d’une part d’une évolution spontanée à la baisse des montants résultant des données déclaratives et, d’autre part, la fiabilisation du chiffrage de ce dispositif a conduit à ne plus avoir recours à un arrondi à 5 M€ près du coût affiché.
 
@@ -1274,7 +1256,6 @@ Source : Cour des comptes
 ## Annexes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1300,7 +1281,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t114 pages=54 -->
 |  | budgétisation en fonctionnement et en investissement (SG MEFSIN, DGFiP, DGDDI) ; | dépenses d’investissement, notamment pour les travaux de maintenance corrective ou évolutive ainsi que des crédits du fonds de transformation ministériel. Ces derniers financent des projets innovants participant à la modernisation des services des ministères économiques et financiers et sont budgétés en titre 5. Cependant, les dépenses réalisées sur le fonds l’ont été principalement en titre 3, l’amorçage des projets informatiques se traduisant essentiellement par la réalisation de prestations intellectuelles d’assistance à maîtrise d’ouvrage ou de maîtrise d’œuvre imputées en titre 3. Il en va de même pour d’autres projets du service chargé du numérique du Secrétariat général. Le responsable du P218 poursuivra ses efforts auprès des services du Secrétariat général afin d’améliorer la budgétisation de ces dépenses. Suite au rapport de la Cour des comptes d’avril 2019 traitant de son système d’information, auquel se sont ajoutées des recommandations d’un audit de l’Inspection générale des Finances conduit en 2022, la Direction générale des finances publiques a élaboré et décliné un plan d’action relatif à la résorption de sa dette technique. Ainsi, la DGFiP : - a mis en place, au sein de son service des systèmes d’information, une mission dédiée à la gouvernance stratégique et opérationnelle de cet axe d’effort ; - a conçu un « indicateur global de conformité technologique » de son système d’information, qui rend compte de son niveau de modernité, et qui s’appuie sur une grille de décote annualisée des différentes technologies présentes à la DGFIP, élaborée en accord avec l’IGF ; - a fixé une trajectoire pour cet indicateur, inscrite dans son cadre d’objectifs et de moyens 2023-2027 ; - consacre un budget annuel aux travaux de modernisation et de maintien en conditions techniques, piloté dans le cadre d’une comitologie dédiée, et comptabilisées au programme 156 « Gestion fiscale et financière de l’État et du Secteur public local ». L’indicateur global de conformité technologique s’exprime sous la forme d’un pourcentage et représente une moyenne pondérée sur les différentes technologies présentes à la DGFIP (les technologies obsolètes étant cotées à 0 % de conformité technologique, les plus récentes étant cotées à 100 % et subissant une baisse annuelle de leur cote dans le calcul de l’indicateur). Cet indicateur a atteint, fin 2023, la cible initialement prévue de 37 %. Pour fin 2024, l’objectif visé est de 49 %. L’objectif retenu pour fin 2027 est de 78 %. En 2024, les budgets dédiés aux travaux de modernisation et de maintien en conditions techniques sont respectivement de 36 465 939 € et de 31 237 395 €. | financement repose pour beaucoup sur la capacité à générer de la fongibilité asymétrique sur le titre 2. En outre, le chiffrage financier de la dette technique reste perfectible et la répartition entre fonctionnement et investissement encore trop incertaine. | Recommandation reformulée |

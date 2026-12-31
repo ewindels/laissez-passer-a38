@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -112,7 +109,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Développement agricole et rural Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -143,7 +139,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -180,7 +175,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -196,7 +190,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -212,7 +205,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -235,7 +227,6 @@ Pour la programmation 2014-2020, l’objectif stratégique poursuivi par le prog
 A cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie » et « anticipation et adaptation aux dynamiques globales de changement » du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 ».
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Développement et transfert en agriculture Programme n° 775 15 -->
 
 Il faut noter :
 
@@ -250,7 +241,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le
 INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -283,7 +273,6 @@ L’objectif d’affecter plus de 60 % des effectifs financés par le programme 
 Rappel : la cible 2015 de l'indicateur fixée à plus de 50 % a été atteinte et dépassée. Une nouvelle cible supérieure à 55 % définie pour 2017 a également été atteinte, et réévaluée à plus de 60 % dans le PAP 2018 en raison de la bonne prise en compte de l'agro-écologie par les organismes bénéficiaires du CASDAR.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -322,7 +311,6 @@ Rappel : la cible 2015 de l'indicateur fixée à plus de 50 % a été atteinte e
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -353,7 +341,6 @@ Rappel : la cible 2015 de l'indicateur fixée à plus de 50 % a été atteinte e
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -392,7 +379,6 @@ Rappel : la cible 2015 de l'indicateur fixée à plus de 50 % a été atteinte e
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -437,7 +423,6 @@ Rappel : la cible 2015 de l'indicateur fixée à plus de 50 % a été atteinte e
 L’imputation de 3 000 € de CP parmi les « subventions pour charges de service public » de l’action 02 (« Fonction support ») constitue une erreur d’imputation. Ce montant, qui a financé une étude réalisée par AgroParisTech, relève de crédits d’intervention de cette même action.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 21 -->
 
 <!-- tableau id=p021-t161 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -473,7 +458,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -536,7 +520,6 @@ Les quatre principales aides du CASDAR en 2017 sont les suivantes :
 - 4,9 % à la gouvernance du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 23 -->
 
 4) 2 118 500 € d’aides 2017 du CASDAR attribués au programme de Coop de France contribuent pour :
 
@@ -587,7 +570,6 @@ Les engagements effectués en 2017 sur la fonction support du programme 775 s’
 L’écart entre la programmation et les engagements réalisés s’explique en grande partie par une étude portant sur « Les conditions de déploiement d'un accompagnement  stratégique vers une agriculture agro-écologique à bas niveau d'intrants », initialement budgétisée sur la fonction support du programme 775, qui a finalement été retenue dans le cadre d'un appel d'offres lancé fin 2016 par le Comité d'étude et de prospective (CEP) du Ministère et financée sur les crédits du CEP pour un montant de 65 000 € sur le programme.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 La fonction support du programme 775 couvre :
 
@@ -604,7 +586,6 @@ La fonction support du programme 775 couvre :
 - le financement d'une étude relative au projet de transition agro-écologique réalisée par AgroParisTech.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -620,7 +601,6 @@ La fonction support du programme 775 couvre :
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -649,7 +629,6 @@ En 2017, le programme a financé des actions de recherche à travers trois volet
 - une ATT dont l’Institut de l’élevage est chef de file, qui s’intitule « réseaux d’élevage et acquisition de référence en élevage ». Cette action a été mise en œuvre en 2016 en vue de regrouper les activités d’acquisition de références en élevage et leur financement auparavant dispersés entre les programmes annuels de l'institut de l'élevage (Idele), de l'IFIP-lnstitut français du porc , de l'institut technique des filières avicole, cunicole et piscicole (ITAVI) et le programme « expérimentation- réseaux et outils » de FranceAgriMer (FAM). Cette ATT a pour objectif une meilleure coordination et rationalisation des actions et de leur financement ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 27 -->
 
 - une ATT « lutte contre le dépérissement du vignoble » a été mise en œuvre pour la première fois en 2017. Elle correspond à la partie « Recherche et développement » du plan national de lutte contre le dépérissement du vignoble coordonné par le Conseil national des interprofessions des vins à appellation d’origine et à indication géographique (CNIV) et l’État. Elle a pour objectif de renforcer l’unicité du pilotage des actions financées par le CASDAR et portant sur cette thématique (actions du programme annuel de l’Institut Français de la vigne et du vin et appel à propositions spécifique) sous l’égide d’un conseil scientifique dédié.
 
@@ -674,7 +653,6 @@ Les contrôles et les évaluations sont réalisés sur la base de plans d’éch
 Les évaluations sont conduites par le CGAAER et par des consultants extérieurs. Elles peuvent porter sur des projets ou des programmes pluriannuels, sur les projets d’un organisme, ou de manière transversale sur une thématique financée par le programme. Ces évaluations se matérialisent par des rapports qui sont rendus publics, notamment sur le site internet du ministère.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -683,7 +661,6 @@ Les évaluations sont conduites par le CGAAER et par des consultants extérieurs
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -715,7 +692,6 @@ Pour les travaux financés par les appels à projets, l’amélioration de la qu
 - le RMT est porté par un organisme de développement (chambre d'agriculture, institut ou centre technique, autre organisme national) et implique au minimum cinq organismes parmi lesquels figurent nécessairement des partenaires de la recherche et de la formation. Il a pour objet un thème transversal, et doit inciter ses membres à mutualiser leur expertise et leurs compétences afin de répondre à des questions d'intérêt commun. D’une durée de trois à cinq ans, son programme de travail, réactualisé régulièrement, doit notamment définir les outils à élaborer (bases de données, observatoires, outils d'aide à l'expertise ou à la décision, etc.) et les modalités de construction collective pour les projets de recherche, les programmes de formation, les actions de diffusion et de transfert.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Les RMT « nouvelle génération » ont été agréés pour la période 2014-2018 lors d’un appel à projets lancé en 2013. Ces RMT réactivent leur travail collaboratif sur les questions touchant aux modalités de soutien des projets « Innovation et partenariat ». Le nombre de projets « Innovation et partenariat » associant des RMT est stable (9 sur 11 en 2017 contre 11 sur 14 en 2016). En ce qui concerne l’appel à projets « Recherche technologique », la proportion associant une UM ou un RMT se maintient même si le nombre diminue (7 sur 11 en 2017 contre 13 sur 19 en 2016). La part des financements correspondant aux priorités retenues pour l’évolution qualitative, suivie par le premier sous-indicateur, est dans la cible, avec un niveau qui atteint maintenant  72,5 %.
 
@@ -732,7 +708,6 @@ Pour la période 2014-2020, ils ont notamment pour ambition de contribuer aux ob
 L’axe principal retenu pour l’évolution qualitative de la recherche appliquée consiste à encourager la transition agro-écologique des exploitations agricoles. Le sous-indicateur mesure la part des crédits alloués à ces priorités et atteint 93,3 %.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -771,7 +746,6 @@ L’axe principal retenu pour l’évolution qualitative de la recherche appliqu
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -802,7 +776,6 @@ L’axe principal retenu pour l’évolution qualitative de la recherche appliqu
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -842,7 +815,6 @@ L’axe principal retenu pour l’évolution qualitative de la recherche appliqu
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -879,7 +851,6 @@ La LFI 2017 prévoyait des crédits à hauteur de 147 500 000 € pour le CAS DA
 La recette effective du CAS DAR sur l’année 2017s'élève à 133 340 392 € , soit une sous-exécution de 14 159 608 € par rapport aux prévisions inscrites en LFI 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 35 -->
 
 <!-- tableau id=p035-t165 pages=35 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -902,7 +873,6 @@ La recette effective du CAS DAR sur l’année 2017s'élève à 133 340 392 € 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -938,7 +908,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -947,7 +916,6 @@ Le programme 776 finance à la fois des programmes annuels de développement agr
 Pour mémoire, un écart persiste en 2017 entre la dotation disponible en crédits de paiement et celle des autorisations d’engagement. Suite à la cessation d’activité de l’Agence de développement agricole et rural (Adar), 6,6 M€ ont été transférés au CASDAR en 2006 sans les CP associés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -985,7 +953,6 @@ Ces dépenses concernent des versements à des opérateurs. Elles sont analysée
 La programmation de la loi de finances 2017 a été effectuée, sur la même base que celle de 2016 (147,5 M€, dont 76,55 M€ pour le programme 776). Le CAS étant alimenté par taxe sur le chiffre d’affaires des exploitations agricoles de l’année N-1, et les dépenses d’un CAS ne pouvant excéder les recettes, la programmation budgétaire réelle n’est effectuée que lorsque l’INSEE publie sa prévision du chiffre d’affaires de l’agriculture de l’année écoulée, soit au mois de décembre 2016. Elle est révisée en cours d’année en fonction de la rentrée réelle de la recette et de l’affectation des reports. Ainsi, en 2017, la programmation du CAS DAR a été établie à 134,1 M€ en AE dont 69,03 M€ pour le programme 776.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 Les engagements et paiements se répartissent comme suit : 1 ) programmes pluriannuels de recherche et de développement agricole et rural des instituts techniques qualifiés, actions thématiques transversales et actions d’accompagnement, mis en œuvre dans le cadre du contrat d’objectifs 2014-2020 signé entre le Ministère de l’agriculture et de l’alimentation (MAA) et l’Association de coordination technique agricole (ACTA)  : 44,24 M€ en AE et 46,71 M€ en CP pour l'exercice 2017 :
 
@@ -1014,7 +981,6 @@ Une sixième ATT a été mise en place en 2016 pour mieux coordonner les réseau
 Une septième ATT « lutte contre le dépérissement du vignoble » a été mise en œuvre en 2017. Elle correspond à la partie « Recherche et développement » du plan national de lutte contre le dépérissement du vignoble coordonné par le Conseil national des interprofessions des vins à appellation d’origine et à indication géographique (CNIV) et l’État. Elle a pour objectif de renforcer l’unicité du pilotage des actions financées par le CAS DAR et portant sur cette thématique. Financée en 2017 à hauteur d’1,5 M€ par le CAS DAR par redéploiement de crédits alloués au programme annuel de l’IFV (0,60 M€) et au programme « expérimentations » de FAM sur la filière viticole (0,90 M€, cf  ci-après), cette ATT a pris la forme d’un appel à propositions mis en œuvre par FranceAgriMer et conduit sous l’expertise d’un comité scientifique qui a également expertisé l’action conduite par l’IFV. Le secrétariat du comité scientifique a été assuré par la DGER .
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - actions d’accompagnement portant sur des thématiques d’actualité et innovantes : 1,75 M€ en AE
 
@@ -1051,7 +1017,6 @@ En 2017, cinq appels à projets ont été financés :
 - « lutte contre le dépérissement du vignoble » : cet appel à propositions vise à lutter contre les différents facteurs qui interviennent dans le dépérissement du vignoble. Il est financé en 2017 à hauteur de 0,90 M€ par le CAS DAR par redéploiement de crédits alloués au programme « expérimentations »de FAM sur la filière viticole. Un comité scientifique spécifique, dont le secrétariat est assuré par la DGER, a été mis en place pour expertiser les projets déposés dans le cadre de cet appel à propositions.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 <!-- tableau id=p041-t175 pages=41 -->
 - **Titre** : ACTION N° 02 Fonction support

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -104,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion des finances publiques et des ressources humaines
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -140,7 +137,6 @@ La mission regroupe ainsi deux grandes catégories de programmes : 1) les progra
 - le programme 218 « Conduite et pilotage des politiques économiques et financières » regroupe les effectifs et les crédits du secrétariat général des ministères économiques et financiers (SG), mais également de la direction du budget (DB), de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction des affaires juridiques (DAJ), des cabinets des ministres et du secrétaire d’État, de l’inspection générale des finances (IGF), du contrôle général économique et financier (CGEFI), de l’autorité de régulation des jeux en ligne (ARJEL), de l’agence pour l’informatique financière de l’État (AIFE), et de plusieurs services de taille plus réduite mais porteurs d’enjeux majeurs (TRACFIN, direction des achats de l’État, centre interministériel de services informatiques relatifs aux ressources humaines - CISIRH, agence du patrimoine immatériel de l'État, délégation nationale à la lutte contre la fraude, service des laboratoires, structures de médiation). Sont également inscrits sur ce programme, depuis 2017, les effectifs et les crédits de l'agence française anti-corruption (AFA) créée par la loi n° 2016-1691 du 9 décembre 2016 sur la transparence, la lutte contre la corruption et la modernisation de la vie économique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Gestion des finances publiques et des ressources humaines Mission 9 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2018-2020
 
@@ -173,7 +169,6 @@ Enfin, tout en achevant l’adaptation des services à la nouvelle organisation 
 1Mis en ligne depuis le début de l’automne 2017 sous une forme totalement refondue.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ### 2. Poursuivre les simplifications
 
@@ -202,7 +197,6 @@ La DGDDI poursuit des objectifs similaires et devra par ailleurs adapter son org
 Dans le cadre de la transformation de l’action publique, plusieurs chantiers interministériels structurants sont pilotés par des directions et services des ministères financiers : fonction financière de l'État (DGFiP, direction du budget, AIFE), politique immobilière (DGFIP et plus particulièrement la direction de l’immobilier de l’État - DIE), politique des achats (direction des achats de l’État).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Gestion des finances publiques et des ressources humaines Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -233,7 +227,6 @@ Pour la composante coût de collecte des recettes douanières, ces éléments so
 Pour la composante coût de collecte des recettes fiscales, ces éléments sont détaillés dans le programme 156 (sous-indicateur 3.1.1 « taux d'intervention sur l'impôt »).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ### OBJECTIF MGA.2 (P156.1) : Améliorer l’efficacité du recouvrement, de la lutte contre la fraude fiscale et du traitement des dépenses publiques
 
@@ -263,7 +256,6 @@ Pour la composante coût de collecte des recettes fiscales, ces éléments sont 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 Gestion des finances publiques et des ressources humaines RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -299,7 +291,6 @@ Pour la composante coût de collecte des recettes fiscales, ces éléments sont 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -341,7 +332,6 @@ Pour la composante coût de collecte des recettes fiscales, ces éléments sont 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 Gestion des finances publiques et des ressources humaines RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -356,7 +346,6 @@ Pour la composante coût de collecte des recettes fiscales, ces éléments sont 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques et des ressources humaines Mission ANALYSE DES COÛTS PLF 2018 -->
 
 ## ANALYSE DES COÛTS
 
@@ -377,7 +366,6 @@ Les déversements du programme 218 « Conduite et pilotage des politiques écono
 - 138,5 M€ (32,6 %) sont déversés vers des programmes extérieurs à la mission : 96,4 % de ce montant se répartit entre deux missions dont 129,2 M€ sur la mission « Économie » et 4,3 M€ sur la mission « Recherche et enseignement supérieur » ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 Gestion des finances publiques et des ressources humaines ANALYSE DES COÛTS Mission 17 -->
 
 - 286,8 M€ (67,4 %) sont déversés sur trois programmes de politiques publiques de la mission : le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » pour 229,5 M€, le programme 302 « Facilitation et sécurisation des échanges » pour 50 M€, ainsi que le programme 148 « Fonction publique » pour 7,4 M€.
 
@@ -420,7 +408,6 @@ Il est à noter que le programme 302 déverse un montant de 2,2 M€ vers le pro
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques et des ressources humaines Mission ANALYSE DES COÛTS PLF 2018 -->
 
 <!-- tableau id=p018-t136 pages=18 -->
 - **Unité** : (en milliers d’euros)
@@ -454,7 +441,6 @@ Trois actions sur les quatre que compte le programme 218, font l’objet d’un 
 Il est à noter que ne sont pas déversés les crédits relatifs aux fonctions d’état-major et de pilotage : cabinets ministériels, médiateur des ministères économiques et financiers, direction du budget, direction des affaires juridiques (DAJ), service à compétence nationale TRACFIN, agence du patrimoine immatériel de l’État (APIE), délégation nationale de lutte contre la fraude (DNLF), certains services du secrétariat général des ministères économiques et financiers (SG), service du haut fonctionnaire de défense et de sécurité ainsi que le remboursement des personnels mis à disposition d’autres administrations et les subventions versées à des organismes ne contribuant pas aux programmes de politique publique des ministères économiques et financiers.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 Gestion des finances publiques et des ressources humaines ANALYSE DES COÛTS Mission 19 -->
 
 ### MODALITÉS DE DÉVERSEMENT AU SEIN DES PROGRAMMES 156 ET 302 DE LA MISSION « GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES »
 
@@ -469,7 +455,6 @@ Le fonctionnement de la direction de la législation fiscale, qui participe au p
 La clé de ce déversement est calculée à partir du nombre d'ETPT qui se consacrent à cette tâche, en appliquant le coût moyen d'un agent des unités aéromaritimes (contrôles en mer), celui d'un agent des unités terrestres (contrôle à la circulation) ou celui d'un agent chargé du dédouanement. Le coût annuel moyen d'un agent est établi, pour chaque type de service de la DGDDI (unités aéromaritimes, terrestres, services des opérations commerciales), à partir du dispositif de comptabilité analytique interne. Ce coût se décompose en charges de personnel, charges de fonctionnement et charges d’équipement. Pour mémoire, avant changement de la maquette budgétaire pour 2018, ce déversement s’effectuait au PLF2017 vers le programme 205 « Sécurité et affaires maritimes, pêche et aquaculture ».
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 156 -->
 
 # Gestion fiscale et financière de l'État et du secteur public local
 
@@ -487,7 +472,6 @@ La clé de ce déversement est calculée à partir du nombre d'ETPT qui se consa
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -508,7 +492,6 @@ L'extension progressive du traitement de la dépense publique en mode facturier 
 La Cour des Comptes vient de certifier les comptes de l’État pour 2016. En ramenant de cinq à quatre le nombre des réserves, la Cour souligne les nouveaux progrès accomplis dans l'amélioration de la qualité et de la transparence des comptes de l’État. Ce résultat conforte la place de la France dans la liste des rares pays dont les comptes sont certifiés et met en relief le caractère stratégique de cette mission pour la DGFiP. En 2018, celle-ci assistera les collectivités locales souhaitant s’engager dans une démarche expérimentale de certification des comptes, en capitalisant sur les travaux menés dans le cadre du comité national de fiabilité des comptes et de l'offre de service aux établissements publics de santé (EPS).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local PROJET ANNUEL DE PERFORMANCES Programme n° 156 23 -->
 
 Dans un environnement économique où la régularité de la dépense publique et la maîtrise des délais de paiement demeurent centraux tant pour l’État, ses établissements publics et les collectivités territoriales que pour leurs fournisseurs, notamment les petites et moyennes entreprises, la qualité des comptes publics doit aller de pair avec la célérité dans le paiement des dépenses publiques. Le traitement de ces dernières en mode facturier ( cf. supra) ainsi que le déploiement de la facturation électronique (cf. infra) devraient concourir en 2018 au maintien des délais à des niveaux sensiblement inférieurs aux seuils réglementaires.
 
@@ -527,7 +510,6 @@ En outre, la DGFiP participe à la modernisation de l'action publique au travers
 - la simplification des démarches administratives au bénéfice des particuliers et des entreprises . La phase de généralisation de la déclaration en ligne et du paiement dématérialisé se poursuit. En 2018, le montant du revenu fiscal de référence, à partir duquel la déclaration en ligne est obligatoire, sera abaissé de 28 000 € à 15 000 €. En complément, pour l’ensemble des impôts directs des particuliers, le seuil au-delà duquel le paiement dématérialisé (paiement en ligne ou prélèvement mensuel ou à l’échéance) est obligatoire, sera abaissé en 2018 à 1 000 € contre 2 000 € en 2017. Par ailleurs, la mise à disposition en 2018 d'une messagerie sécurisée « e-contact », au sein de l’espace professionnel sécurisé accessible via impots.gouv.fr, permettra de faciliter les démarches et les relations avec les services de la DGFiP. Les entreprises pourront, par exemple, formuler une demande dans le cadre juridique de la saisine par voie électronique, solliciter leur gestionnaire ou comptable pour toute demande d’information, réclamation, ou demande d’étalement des paiements.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -554,7 +536,6 @@ En outre, la DGFiP participe à la modernisation de l'action publique au travers
 ### INDICATEUR 3.1 Taux d'intervention et d'évolution de la productivité
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -589,7 +570,6 @@ Pour leur part, les sous-indicateurs évoluent dans une large majorité des cas 
 - suppression du sous-indicateur « Part du parc immobilier contrôlé par l'État évaluée sur place », compte tenu de la fin du cycle de programmation quinquennal et du niveau de performance atteint.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### Le déploiement de la nouvelle offre de service de la DGFiP :
 
@@ -628,7 +608,6 @@ Pour leur part, les sous-indicateurs évoluent dans une large majorité des cas 
 - la lutte contre la fraude fiscale. Appréhender l’ensemble des manquements à la loi fiscale permet de consolider le civisme des contribuables face à des pratiques qui fragilisent le pacte social et portent atteinte tant à la concurrence entre les acteurs économiques qu’aux recettes publiques. L’action de la DGFiP recouvre la détection et la sanction des comportements révélant une attitude de fraude caractérisée de la part de contribuables qui s’affranchissent délibérément du respect de leurs obligations en la matière. Dans le contexte de l’internationalisation et de la dématérialisation de l’économie, le contrôle des opérations internationales est un axe essentiel du contrôle fiscal. L'efficacité de la lutte contre la fraude nécessite aussi de renforcer la qualité et la professionnalisation de la chaîne du contrôle fiscal. Elle vise à dynamiser, par l’amplification des synergies entre tous les acteurs, le recouvrement offensif des créances qui constitue une finalité essentielle des procédures de contrôle fiscal. La traduction financière effective des rappels d’impôt mis à la charge des contribuables est en effet une des clés permettant de donner à l’action de l’administration une dimension réellement dissuasive. L’indicateur « Efficacité de la lutte contre la fraude fiscale » (1.2) traduit la mise en œuvre de cet objectif sous ces différents angles.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 27 -->
 
 Le traitement des dépenses publiques s'appuie sur l'optimisation des circuits de la dépense liée à la commande publique. Le développement du traitement de la dépense en mode facturier, qui relève d’une priorité fixée par les ministres, est un facteur essentiel d'efficacité. Il est mesuré à travers l'indicateur « Traitement des dépenses publiques par les services facturiers » (1.3).
 
@@ -672,7 +651,6 @@ Il se calcule selon la formule suivante :
 [(Part d’usagers professionnels s’acquittant dans le délai légal de leurs obligations déclaratives en matière de TVA) + (Taux de non-retardataires des déclarations de résultat annuel des entreprises)] /2.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - Sous-indicateur : “Taux brut de recouvrement des impôts des particuliers (hors CF)”
 
@@ -727,7 +705,6 @@ Au 30 avril 2017, le taux de paiement des impôts des particuliers, hors contrô
 En cohérence avec les résultats rétro-calculés pour 2015 et 2016, la prévision 2018 et la cible 2020 sont stabilisées à 99 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 29 -->
 
 - Sous-indicateur “Taux brut de recouvrement des impôts des professionnels (hors CF)”
 
@@ -781,7 +758,6 @@ Remarque : les résultats 2015 et 2016 indiqués dans le tableau ci-dessus ont �
 Il comprend, au dénominateur, le nombre total des opérations principales de contrôle fiscal réalisées en matière de CFE, d'examen de comptabilité et de CSP suite à programmation de contrôle fiscal. Au numérateur, seules sont retenues dans le périmètre les opérations de contrôle fiscal ayant détecté des cas de fraude les plus graves par la nature des pénalités appliquées (exclusives de bonne foi ou des amendes qualifiées de répressives répondant à un comportement frauduleux du contribuable) et leur niveau (il est nécessaire qu’elles dépassent soit un montant de 7 500 euros et  30 % des droits éludés, soit 50 % du total des pénalités appliquées, intérêts de retard compris).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Les majorations appliquées en cas de défaillances déclaratives sont désormais exclues de son périmètre. Ces défaillances ne sont, en effet,pas toujours le reflet d'un comportement frauduleux. En outre, les cas de défaillances déclaratives doivent prioritairement déboucher sur une taxation d'office réalisée du bureau, et non sur l'engagement d'un contrôle sur place. Inversement, est désormais intégrée à son périmètre la pénalité de 80 % prévue par l'article 1758 du CGI applicable en cas de taxation forfaitaire en fonction des éléments du train de vie.
 
@@ -832,7 +808,6 @@ Dans ces conditions, le cap fixé à l'horizon 2020 est celui d'un niveau de cib
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 31 -->
 
 Précisions méthodologiques
 
@@ -873,7 +848,6 @@ Pour la sphère de l’État, le “ Délai global de paiement des dépenses de 
 Pour la sphère locale, la DGFiP intervient des deux côtés de la chaîne de la dépense en maintenant ses efforts sur les délais de paiement du comptable et en poursuivant son action auprès des services ordonnateurs en vue de promouvoir la dématérialisation, source de réduction des délais de paiement. Du point de vue réglementaire, le délai global de paiement des collectivités territoriales et de leurs établissements est de 30 jours, réparti entre l’ordonnateur (acheteur public local) et le comptable public. Le premier dispose de 20 jours pour assurer l’ensemble des tâches administratives relatives à la réception et l’enregistrement de la facture, ainsi qu’à son envoi à la chaîne de paiement. Le second se voit attribuer 10 jours pour vérifier la régularité des pièces justificatives, déclencher le règlement bancaire et passer les écritures comptables correspondantes. Il est mesuré par le sous-indicateur « Délai de paiement par les comptables des dépenses du secteur local » (2.2.2).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Au service de ses usagers, la DGFiP veille à l’amélioration constante de son offre de service dématérialisée afin de la rendre à la fois complète et accessible à tous. Ce développement passe aussi bien par des évolutions fonctionnelles qui rendent chaque année ces procédures plus simples et plus attractives pour les usagers, ce dont témoigne le portail rénové impots.gouv.fr, que par la mise en œuvre d'obligations. À cet égard, le sous-indicateur « Taux de dématérialisation des demandes de paiement des fournisseurs de l’État » (2.3.1) permet de mesurer l'évolution de la dématérialisation des factures et le respect du calendrier de déploiement prévu par l'ordonnance du 26 juin 2014 relative au développement de la facture électronique. Pour sa part, le sous-indicateur « Part des budgets de collectivités mettant en œuvre la dématérialisation totale » (2.3.2) permet de mesurer l'adoption d'un mode d'échanges totalement dématérialisé par les collectivités et le respect des échéances légales s'y rapportant (loi n°2014-58 dite loi MAPTAM et loi n°2015-991 dite loi NOTRé).
 
@@ -901,7 +875,6 @@ Précisions méthodologiques
 Ce sous-indicateur conserve son libellé, mais mesure désormais le délai moyen d'apurement des comptes d'imputation provisoire (CIP) au lieu de la qualité du dispositif de contrôle interne.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 33 -->
 
 Il traduit la capacité de la DGFiP à traiter rapidement les opérations comptables en instance (recettes et dépenses), et à livrer une information fiable sur le niveau d'exécution budgétaire. Il constitue ainsi un véritable levier de la qualité comptable permettant de cibler les actions vis-à-vis des comptables. En effet, si le délai moyen d'apurement des CIP est lié au dénouement des opérations, il dépend également du correct rapprochement entre elles des pièces comptables au sein du système d'information CHORUS, rapprochement reposant aussi sur la qualité des saisies réalisées dans l'outil au titre de ces opérations pour les identifier.
 
@@ -949,7 +922,6 @@ Exprimé en jours, ce sous-indicateur mesure le temps écoulé entre la date de 
 Exprimé en jours, ce sous-indicateur mesure le temps utilisé par le comptable public pour traiter les différentes phases de la dépense lui incombant entre la réception du dossier en provenance de l’ordonnateur et le paiement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Il est calculé, de manière automatisée et exhaustive par l’application Delphes (sur l’ensemble des budgets locaux gérés, sur l’ensemble de leurs mandats et sur l’ensemble de l’année).
 
@@ -991,7 +963,6 @@ Précisions méthodologiques
 Ce sous-indicateur permet d'apprécier la proportion d'entités publiques (collectivités locales et leurs groupements, établissements publics locaux, établissements publics de santé, établissements publics sociaux et médico-sociaux, offices publics de l'habitat) mettant en œuvre la dématérialisation totale des procédures comptables.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 35 -->
 
 La dématérialisation est considérée comme totale dès lors que plus de 90 % des mandats de dépense donnant lieu à paiement sont appuyés de pièces justificatives dématérialisées et que la collectivité a adopté la signature électronique des bordereaux récapitulatifs de mandats de dépense.
 
@@ -1045,7 +1016,6 @@ Ce sous-indicateur prend en compte la refonte du référentiel interministériel
 - le taux de traitement des courriers,par une réponse au fond ou d’attente, dans le délai de deux semaines (prévision 2018 de 75 %) ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - le taux de traitement des courriels,par une réponse au fond ou d’attente, dans le délai d'une semaine (prévision 2018 de 90 %) ;
 
@@ -1098,7 +1068,6 @@ Le plein effet de l'entrée des administrations dans ce mode se traduit l'année
 - Sous-indicateur : “Taux de respect du délai d'un mois, hors délais négociés, pour la réponse aux demandes d'évaluations réglementaires adressées aux services du Domaine” La mission d'évaluation domaniale a connu une évolution importante avec la mise en place au 1 er septembre 2017 de 59 pôles d'évaluation domaniale (PED) à compétence mono ou pluri-départementale dans les directions régionales et certaines directions départementales des finances publiques. La trajectoire envisagée (prévision 2018 à 92 % et cible 2020 à 93 %) prend en considération le temps de montée en compétence des nouvelles structures. L'objectif consiste à développer une spécialisation et une expertise accrues dans le traitement des dossiers au bénéfice de l'ensemble des partenaires.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 37 -->
 
 ### OBJECTIF N° 3
 
@@ -1152,7 +1121,6 @@ Remarques :
 L’indicateur traduit l’évolution annuelle de la productivité de la DGFiP. Il rapporte les éléments de charge des services de la DGFiP aux effectifs mobilisés sur ces métiers en intégrant la quote-part des personnels affectés aux fonctions de soutien. La productivité est mesurée à partir de 11 ratios élémentaires correspondant aux missions de la DGFiP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Remarque : le résultat 2016 (4,25 %) est calculé hors déploiement du projet FIDES (Facturation Individuelle des Établissements de Santé) qui se traduit par l’émission d’un titre individuel de recette. Sans neutralisation de cette évolution particulière qui rend difficile toute comparaison avec les résultats antérieurs, le résultat 2016 aurait été de 7,4 % mais n'aurait pas précisément reflété un progrès de productivité.
 
@@ -1183,7 +1151,6 @@ La baisse modérée des coûts de gestion de la mission, corrélée à une lég�
 La prévision 2018 et la cible 2020 se fondent sur une reconduction de la prévision réalisée pour 2017 (2,9 %).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1222,7 +1189,6 @@ La prévision 2018 et la cible 2020 se fondent sur une reconduction de la prévi
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1259,7 +1225,6 @@ La prévision 2018 et la cible 2020 se fondent sur une reconduction de la prévi
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1283,7 +1248,6 @@ La prévision 2018 et la cible 2020 se fondent sur une reconduction de la prévi
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### DÉPENSES FISCALES2
 
@@ -1307,7 +1271,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1342,7 +1305,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Le programme 156 fait l’objet de plusieurs transferts entrants et sortants pour un solde de -195 397 € (en AE=CP) et +9 ETPT. Le détail de ces mouvements pour le titre 2 et les emplois est présenté dans la rubrique suivante. Pour le hors titre 2, le solde négatif de 223 66 € (AE = CP) tient compte de deux transferts sortants du programme 156, réalisés au profit du programme 105 « Action de la France en Europe et dans le monde » du ministère de l’Europe et des Affaires étrangères (MEAE). Le premier a pour objet de transférer la prise en charge des frais bancaires des régies diplomatiques et consulaires (0,15 M€). Le second correspond à la dernière vague de fermeture des trésoreries auprès des ambassades de France à l’étranger (0,1 M€).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1392,7 +1354,6 @@ Le plafond d’emplois a été construit sur :
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 45 -->
 
 <!-- tableau id=p045-t148 pages=45 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1443,7 +1404,6 @@ Les autres entrées prévues, au nombre de 1 420, sont constituées des détache
 Les dates moyennes d’entrée sont estimées comme intervenant au mois de juillet pour les agents de la catégorie A+ et C, au mois d'août pour les agents de la catégorie A et au mois de septembre pour les agents de la catégorie B.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1501,7 +1461,6 @@ La ligne « Autres » correspond aux directions et services dits « hors réseau
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 47 -->
 
 Unités de mesures : Les unités de gestionnaires sont exprimées en ETP : l'équivalent temps plein emploi prend en compte la quotité de tra - vail mais pas la durée de la période d'emploi sur l'année, ni la sur-rémunération éventuelle liée au temps partiel. Les effectifs gérés sont exprimés en effectifs physiques.
 
@@ -1534,7 +1493,6 @@ En revanche ne sont pas comptabilisés :
 4 Tribunal des conflits du 25 mars 1996.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p048-t138 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1596,7 +1554,6 @@ Le montant prévu pour l'allocation d’aide au retour à l'emploi (ARE) est de 
 La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique – hors GIPA » regroupe les crédits relatifs aux rappels sur exercices antérieurs (3,7 M€) ainsi que les effets d'une mesure ponctuelle de mensualisation indemnitaire. Ces mêmes dépenses sont déduites avec les retenues pour fait de grèves du socle d'exécution 2017 dans la ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » pour un montant de -1,9 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 49 -->
 
 Un glissement vieillesse technicité (GVT) négatif de –73,7 M€, hors CAS Pensions est prévu au titre de l’économie naturelle due à l’écart de rémunération entre les effectifs sortants et entrants, soit une diminution de 1,5 % de la masse salariale hors CAS. Les personnels du programme connaissent une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif, hors CAS Pensions, des agents présents a été provisionnée pour 70,4 M€ représentant 1,5 % de progression de masse salariale. Le GVT Solde ressort ainsi à -3,3 M€ et -0,07 % de la masse salariale hors CAS Pensions.
 
@@ -1642,7 +1599,6 @@ Le coût moyen de la catégorie A+ est supérieur au coût moyen de sortie car l
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 L’enveloppe de 22,3 M€ permet essentiellement la mise en œuvre du volet 2018 du protocole relatif aux parcours pro-fessionnels, aux carrières et aux rémunérations et à l'avenir dans la fonction publique (protocole PPCR), pour  un mon-tant de 18,6 M€. S'y ajoutent la troisième tranche de la mesure intitulée « prime de sujétion des encadrants » au bénéfice des inspec-teurs encadrant des structures comptables et non comptables pour un montant de 0,4 M€ et le plan ministériel de qua-lification en faveur des agents de la catégorie B pour un montant de 0,1 M€.
 
@@ -1665,7 +1621,6 @@ L’application SIRHIUS est actuellement déployée dans quatre directions (INSE
 La DGFiP prépare activement sa bascule prévue en juin 2018.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 51 -->
 
 À cet effet, une direction de bascule est dédiée à son déploiement au sein du réseau et au pilotage de tous les aspects informatiques. Elle mène, depuis début 2017 différentes phases de double commande : d’une part une double commande visant à simuler l’organisation RH cible et d’autre part une double commande fonctionnelle (en deux phases, prévues entre juin et décembre 2017). Cette dernière phase prend en compte l’ensemble de l’écosystème des SIRH de la direction dans l’objectif de sécuriser la bascule dans SIRHIUS.
 
@@ -1720,7 +1675,6 @@ Au niveau interministériel, les coûts de l’opération globale sont suivis su
 Pour information, la valorisation du titre 2 est faite à partir des abaques interministériels fournis par l’outil MAREVA 2 et les coûts sont suivis en AE.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### GAINS DU PROJET
 
@@ -1769,7 +1723,6 @@ La réécriture de cette application a débuté en 2015 et se poursuivra jusqu�
 La gouvernance du projet PAYSAGE conduite avec la DINSIC depuis septembre 2016 contribue à la sécurisation de sa trajectoire et de son déploiement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 53 -->
 
 ### GAINS DU PROJET
 
@@ -1812,7 +1765,6 @@ Le projet « espace numérique sécurisé de l'agent public de l'État - ENSAP �
 Le coût affiché est celui de l’ensemble du projet, investissement et fonctionnement compris, pour l’ensemble de la durée de vie du projet, c’est-à-dire jusqu’en 2028. Les coûts en dépenses de fonctionnement comprennent la maintenance et les dépenses immobilisables à la mise en service. Le coût d’investissement (dépenses de personnel et hors titre 2) du projet est de 7,6 M€ dont 2,5 M€ de titre 5 (dépenses d’investissement au sens strict).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### GAINS DU PROJET
 
@@ -1848,7 +1800,6 @@ La DGFiP privilégie une modernisation à moindre coût du socle technique de ce
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 55 -->
 
 <!-- tableau id=p055-t126 pages=55 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1894,7 +1845,6 @@ Dans ce cadre, la conception des applicatifs, la définition des besoins, la mis
 Le développement des programmes et leur insertion dans une architecture informatique adaptée impliquent également un besoin d'assistance externe en maîtrise d’œuvre pour écrire ou adapter des applicatifs, ainsi que pour faire évoluer l’architecture et l’articulation des systèmes d’information.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Cependant, si la réforme du PAS comprend un important volet informatique, le projet est de nature transverse.
 
@@ -1936,7 +1886,6 @@ Pour la DGFiP, le nombre de postes en 2016 était évalué à 132 600 (pour 107 
 La DGFiP poursuivra ses efforts pour faire baisser son ratio d’efficience bureautique en 2018 grâce à une campagne de rationalisation de son parc de poste de travail.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 57 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1976,7 +1925,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2017 con
 - immobilière (374,1 M€) : les engagements non couverts par des paiements au 31 décembre 2017 correspondent pour l’essentiel à des baux nouveaux résiliables ou à durée ferme et à des renouvellements de baux pluriannuels. En effet, pour les loyers privés, le montant tient compte de l'évolution prévisionnelle des baux résiliables dans un contexte de rationalisation des surfaces, ainsi que du stock actuel de baux à durée ferme en cours d'exécution qui donneront lieu à consommation de CP sur les années à venir.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 En matière immobilière, il peut s’agir également d’engagements liés à des opérations :
 
@@ -1997,7 +1945,6 @@ Au-delà, les engagements non couverts par des paiements en matière informatiqu
 Si la DGFiP prévoit une hausse des restes à payer à fin 2017 par rapport à la gestion précédente (les engagements non couverts par des paiements au 31 décembre 2016 se sont élevés à 390,7 M€), le montant des engagements non couverts par des paiements devrait toutefois être moins élevé que l'évaluation présentée ci-dessus au regard de projets de baux à construction (engagement pour une durée ferme) qui pourraient ne pas être conduits avant la fin de l’année 2017.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2027,7 +1974,6 @@ L’activité de contrôle stricto sensu, s’inscrit dans une stratégie nation
 - un meilleur ciblage des contrôles par la mise en place des pôles de programmation interrégionaux. Ces équipes spécialisées concentrent au sein d'une même structure des compétences en matière d’analyse fiscale, d'analyse risque et de technique de requêtage pour permettre à terme une meilleure détection des dossiers à risque et une plus grande mutualisation entre les services grâce à une animation réalisée au plan national. En complément, une cellule nationale composée de techniciens hautement qualifiés conduit des travaux d'analyse prédictive réalisés en croisant des données issues de plusieurs applications informatiques ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - l'importance du recouvrement. Afin d'accroître la réactivité des différents acteurs concernés, quatre directions spécialisées de contrôle fiscal (DIRCOFI) ont, à titre expérimental, un interlocuteur unique pour le recouvrement de certaines de leurs créances. Les premiers résultats de cette expérimentation toujours en cours sont d'ores et déjà positifs, la réduction du nombre d'interlocuteurs étant de nature à favoriser les échanges entre les services.
 
@@ -2082,7 +2028,6 @@ Ils sont consacrés :
 - enfin, pour le solde d’un montant de 1,46 M€ en AE et en CP, au fonctionnement des deux directions et notamment aux charges courantes telles que les frais de transport (0,2 M€ en AE et en CP), les dépenses de sécurité, de fourniture ou encore de formation.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 61 -->
 
 Les autres dépenses de fonctionnement concourant à cette action, comme celles qui ne sont pas directement affectées sur les actions de politique publique n° 02 à n° 08, constituent des dépenses indivises inscrites au sein de l’action n° 09 « Soutien ».
 
@@ -2112,7 +2057,6 @@ Dans le cadre de son activité de contrôle des PME, l’administration fiscale 
 La nouvelle procédure d'examen de comptabilité, qui permet un contrôle à distance, est particulièrement adaptée aux enjeux de ce type d'entreprises. Elle permet une réduction des délais et constitue un outil moins intrusif pour l'entreprise, facilitant ainsi une meilleure acceptation de la démarche.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p062-t147 pages=62 -->
 - **Titre** : EFFECTIFS
@@ -2167,7 +2111,6 @@ L’action n° 02 mobilise 22 088 ETPT qui correspondent à 22.81 % du total des
 - les dépenses immobilières des services pour 2,83 M€ en AE et 10,38 M€ en CP dont principalement les loyers (0,75 M€ en AE et 8,3 M€ en CP), les dépenses d’entretien (1,68 M€ en AE et en CP) ou encore les dépenses de fluide (0,4 M€ en AE et en CP) ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
 
 - les dépenses « métiers » qui s’élèvent à 6,78 M€ en AE et en CP. Il s’agit surtout des frais de déplacement (4 M€), des frais de justice (1,5 M€) et des dépenses d’affranchissement et d’impression (estimées à 1,28 M€) ;
 
@@ -2192,7 +2135,6 @@ Les crédits affectés financeront notamment les chantiers liés à la prise en 
 5- les frais de justice, dont ceux relatifs aux huissiers de justice engagés pour l’exercice des poursuites en matière de fiscalité des PME à hauteur de 1 M€ en AE et en CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Les attributions de produits et fonds de concours
 
@@ -2234,7 +2176,6 @@ Les standards de qualité de service sont ceux du référentiel Marianne, applic
 Les objectifs poursuivis s'inscrivent dans une politique ambitieuse de maîtrise des flux de contact et de renforcement des relations à distance avec les usagers. Cette politique consiste à expérimenter de nouveaux outils dématérialisés (assistance en ligne aux internautes) et à déployer des schémas d’organisation multicanaux (centres d'appels et de traitement des courriels) ou des pratiques innovantes au guichet. Ainsi, à l'automne 2017, sont dénombrés sept centres de contact qui répondent aux usagers particuliers de 22 départements. Afin de faciliter les échanges et de traiter au mieux des questions complexes, l'accueil personnalisé sur rendez-vous aura été déployé dans de nombreux centres des finances publiques à la fin de l'année 2017. Par ailleurs, une nouvelle structure est mise en place à l'automne
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 65 -->
 
 2017 : la direction des impôts des non-résidents (DINR). Elle a vocation à devenir l'interlocuteur de référence des contribuables éloignés et situés sur des territoires hors de la souveraineté nationale, en offrant un panel de services élargi, avec par exemple la possibilité de payer tous les impôts, y compris locaux.
 
@@ -2267,7 +2208,6 @@ Ces dernières auront une mission de contrôle des dirigeants personnes physique
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les emplois affectés à la “Fiscalité des particuliers et fiscalité directe locale” correspondent :
 
@@ -2319,7 +2259,6 @@ Avec 33 089 ETPT et compte tenu de leur structure par catégorie, l’action n°
 Ces crédits sont en augmentation en raison de la réforme du SDNC. Cette dernière a créé d’une part la brigade nationale d’intervention cadastrale (BNIC) rattachée au SDNC et transféré d’autre part la brigade nationale d’intervention en publicité foncière (BNIPF) de l'ex-DRESG au SDNC.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 67 -->
 
 Ils participent :
 
@@ -2356,7 +2295,6 @@ Ils sont destinés à financer la maintenance des applications de la sphère fon
 - du financement du portail usagers « cadastre.gouv.fr » ainsi que des applications FIDJI (fichier informatisé des données juridiques et immobilières) et TELE@CTES (transmission des formalités déposées en vue de leur publication et des demandes de renseignements hypothécaires). Ces crédits financent également l’ouverture des bases de la publicité foncière aux notaires. Ce projet vise à automatiser l’ensemble des tâches assurées par les services de publicité foncière lors du traitement des demandes de renseignement et à mettre à disposition des notaires les informations détenues dans le système d’information de la DGFiP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 4- les frais de justice, dont ceux relatifs aux huissiers de justice engagés pour l’exercice des poursuites en matière de fiscalité des particuliers à hauteur de 1 M€ en AE et en CP.
 
@@ -2396,7 +2334,6 @@ Garante de la régularité des dépenses de l’État, la DGFiP contribue au pil
 La fonction de contrôle et de paiement des dépenses s’exerce selon des méthodes rénovées, fondées sur une approche par les enjeux et par les risques, ou sur la base d’une démarche conjointe et concertée entre l’ordonnateur et le comptable. La réduction des délais de paiement s’appuie sur le développement des échanges dématérialisés entre les différents acteurs de la chaîne de la dépense, en particulier l'usage de la facturation électronique, mais aussi sur le déploiement du mode de gestion des factures par des services spécialisés, dits services facturiers, points uniques de traitement des factures d’un ou plusieurs ordonnateurs. Cette organisation, qui s’étend à de nouveaux ministères, offre une plus grande fluidité du circuit de la dépense grâce à l’adaptation des contrôles et responsabilise davantage les services gestionnaires.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 69 -->
 
 La reconfiguration des processus de la dépense porte aussi sur le circuit de la paye des agents de l’État, qui, en raison des masses financières concernées, constitue un enjeu majeur pour la qualité des comptes de l’État. À cet égard, le projet PAYSAGE de la DGFiP permettra de réaliser la paye des agents de l’État dans les meilleures conditions de qualité et de sécurité. Il s'agit de réécrire l'application actuelle (PAY) suite à la décision du 10 mars 2014 de suspendre le volet système d’information (SI Paye) du programme d’opérateur national de paye (ONP).
 
@@ -2419,7 +2356,6 @@ La direction de l'immobilier de l’État (DIE), créée au sein de la DGFiP (d�
 La DIE s'appuie, d'une part, sur un réseau de responsables régionaux de la politique immobilière de l'État en DRFiP en charge sous l'autorité des préfets de région, de la stratégie immobilière au plan régional et, d'autre part, sur les services locaux du Domaine qui sont réorganisés à compter du 1 er septembre 2017. Afin d'accroître l'expertise et la spécialisation des équipes, des pôles de gestion domaniale (PGD) sont ainsi créés pour traiter les dossiers d'opérations immobilières de l'État et les contentieux domaniaux (exceptés l'Île-de-France, la Corse et les DOM). Les directions demeurent en charge des procédures de gestion domaniale « courante ». Les services locaux du Domaine des DRFiP (hors RIF, Corse et DOM) sont renforcés pour assurer une fonction de soutien juridique et technique de premier niveau au bénéfice des services départementaux de leur ressort. Enfin, la mission d'évaluation domaniale est confiée, à compter du 1er septembre 2017, à 59 pôles d'évaluation domaniale (PED). Rattachés aux directions régionales et à certaines directions départementales des finances publiques, les PED peuvent couvrir jusqu'à quatre départements.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p070-t160 pages=70 -->
 - **Titre** : EFFECTIFS
@@ -2475,7 +2411,6 @@ Les emplois affectés à l’action n° 05 "Gestion financière de l’État hor
 ### 1- les dépenses de fonctionnement de la direction nationale des interventions domaniales - DNID (0,48 M€ en AE et 1,1 M€ en CP) et du centre amendes service - CAS de Toulouse (0,7 M€ en AE et en CP), soit au total 1,18 M€ en AE et 1,8 M€ en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 71 -->
 
 Elles se déclinent comme suit :
 
@@ -2519,7 +2454,6 @@ L’action n° 06 « Gestion des pensions » est intégralement mise en œuvre p
 Cette action correspond pour l’essentiel à l'enregistrement des droits au compte individuel de retraite (CIR), à l'information retraite, au contrôle, à la liquidation et au paiement des droits à pension des agents de l’État (fonctionnaires civils, militaires, magistrats). Les paiements sont imputés en dépense sur les programmes de la mission « Pensions » qui retracent les recettes et dépenses du compte d’affectation spéciale (CAS).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La gestion des pensions doit concilier trois finalités :
 
@@ -2542,7 +2476,6 @@ L'ouverture en 2017 de nouveaux services numériques - la demande de retraite en
 La gestion de l'ensemble du régime par la DGFiP, intégrant le SRE et le réseau des CGR, permet d’améliorer la qualité du service rendu aux agents de l’État et aux retraités, tout en contenant les coûts de gestion.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 73 -->
 
 <!-- tableau id=p073-t154 pages=73 -->
 - **Titre** : EFFECTIFS
@@ -2603,7 +2536,6 @@ La DGFiP, et plus spécifiquement le SRE pour sa mise en œuvre, pilote et anime
 - la mise en place d’un accueil multi-canal (téléphone, portail internet, courriel, courrier), par lequel les usagers actifs ou retraités peuvent obtenir des renseignements à caractère général ou plus personnalisé sur leur dossier ; et d’ici 2020, une offre complète de conseil en matière de retraite ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - la rationalisation du réseau de paiement des pensions.
 
@@ -2638,7 +2570,6 @@ Les crédits de titre 5 affectés à cette action correspondent aux dépenses im
 Il n’est pas prévu de transfert direct sur le programme 156, la prise en charge des dépenses liées à l’inter régime étant assurée sur le programme 741.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 75 -->
 
 ACTION N° 07 16,6 %
 
@@ -2666,7 +2597,6 @@ Cinq principaux axes de progrès sont poursuivis en matière de recouvrement des
 - la sélectivité des poursuites en lien avec la Cour des Comptes. L'objectif consiste à enrichir les engagements partenariaux conclus entre les ordonnateurs et les comptables de mesures spécifiques à la définition d'une politique de sélectivité des poursuites en matière de recouvrement des produits locaux. Des modèles de convention ont ainsi été diffusés en 2017 et le seuil de mise en recouvrement a été relevé par décret de cinq à 15 euros (à l'exception des créances des établissements publics de santé) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - la dématérialisation de l'envoi des avis des sommes à payer (ASAP), des actes de relance et de poursuites avec la participation aux travaux menés de concert avec la profession bancaire (opposition à tiers détenteur). À terme, le déploiement de l'avis des sommes à payer dématérialisé permettra l'inclusion des produits locaux dans l'espace numérique sécurisé unifié (ENSU). Le redevable pourra ainsi les payer en ligne grâce aux moyens modernes de paiement ;
 
@@ -2693,7 +2623,6 @@ La mission d’expertise et d’appui exercée par la DGFiP auprès des élus lo
 Cette mission de conseil s’est renforcée ces dernières années, à travers la mise en œuvre de cadres contractuels prenant la forme d'une convention de services comptable et financier (CSCF) pour les collectivités de grande taille, et d'un engagement partenarial (EP) pour les collectivités et établissements de taille plus modeste.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 77 -->
 
 <!-- tableau id=p077-t154 pages=77 -->
 - **Titre** : EFFECTIFS
@@ -2752,7 +2681,6 @@ Elles concernent principalement :
 - les dépenses dites « métiers » pour 0,43 M€. Il s’agit principalement des frais d’affranchissement (0,28 M€) et des frais liés à l’impression et à la reprographie (0,06 M€) ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - les dépenses informatiques et de télécommunication à hauteur de 0,14 M€ ;
 
@@ -2788,7 +2716,6 @@ Les crédits d’investissement affectés à cette action (0,43 M€ en AE et 0,
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 79 -->
 
 L’action n°08 « Gestion de fonds déposés » correspond aux services rendus aux organismes soumis à une obligation de dépôt auprès de l’État et à la clientèle de la Caisse des dépôts et consignations (CDC), pour laquelle la DGFiP agit en qualité de préposé.
 
@@ -2826,7 +2753,6 @@ L’action n 08 mobilise 837 ETPT et 0.77 % du total des crédits de titre 2 du 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2862,7 +2788,6 @@ L’action n° 09 « Soutien » regroupe les crédits des fonctions transversale
 Répondant à l'exigence d'efficience, la poursuite de l'adaptation des structures du réseau de la DGFiP permet, tout en rationalisant l'organisation des missions, d'offrir une qualité de service renforcée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 81 -->
 
 <!-- tableau id=p081-t155 pages=81 -->
 - **Titre** : EFFECTIFS
@@ -2908,7 +2833,6 @@ Les dépenses de l’action n° 09 sont ventilées comme suit pour l’année 20
 1- les dépenses immobilières s’élèvent à 534,23 M€ en AE et 477,04 M€ en CP et traduisent concrètement la politique immobilière de la DGFiP de rationalisation de son patrimoine et d’optimisation de ses locaux. Elles représentent 56,8 % en AE et 54,4 % en CP des dépenses indivises de fonctionnement de la DGFiP et se déclinent en :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 a- dépenses de l’occupant pour 518,33 M€ en AE et 461,14 M€ en CP qui regroupent les loyers (budgétaires et non budgétaires), les dépenses d’entretien courant, les fluides, les services et les autres dépenses :
 
@@ -2949,7 +2873,6 @@ En effet, les frais d’affranchissement constituent le deuxième poste du budge
 Si la rationalisation de la gestion du courrier est susceptible de générer de nouveaux gains (massification, édition déportée, fiabilisation des fichiers d’adresse), la maximisation des économies d’affranchissement nécessite avant tout une réduction du volume des plis postaux. Celle-ci doit reposer sur la dématérialisation des procédures et relations avec les contribuables et le secteur public local.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 83 -->
 
 Ainsi, dans le projet de loi de finances pour 2018, la trajectoire de crédits de la DGFiP est fondée notamment sur la poursuite de la dématérialisation des procédures ;
 
@@ -2988,7 +2911,6 @@ c- les dépenses de réseau qui concernent les frais d’abonnement et de connex
 d- les télécommunications qui couvrent les dépenses de téléphonie (fixe, mobile, numéros spéciaux) sont évaluées à 10,54 M€ en AE et 11,34 M€ en CP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 4- les dépenses de fonctionnement ne représentent plus aujourd'hui que 6,7 % en AE et 7,1 % en CP des dépenses indivises de fonctionnement de la DGFiP, soit 62 M€ en AE et 61,94 M€ en CP.
 
@@ -3031,7 +2953,6 @@ Ils proviennent du rattachement attendu (0,6 M€) sur l’attribution de produi
 Les dépenses du titre 5 (36,3 M€ en AE et 39,8 M€ en CP) relèvent de la notion de dépenses indivises présentée dans la justification des dépenses de fonctionnement du titre 3, ci-dessus.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 85 -->
 
 Les crédits consacrés au titre 5 correspondent :
 
@@ -3074,7 +2995,6 @@ Ces derniers nécessitent aujourd’hui des travaux de réhabilitation dans la m
 La DGFiP doit poursuivre en 2018 des opérations immobilières dans le cadre de la mise en œuvre de l’adaptation de ses structures et de son réseau.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p086-t131 pages=86 -->
 - **Titre** : Les opérations suivantes illustrent la démarche de la DGFiP sur le plan immobilier :
@@ -3114,7 +3034,6 @@ Elle maintiendra également en 2018 son fort investissement en vue d’avancées
 Au titre de ces activités, 0,34 M€ en AE et en CP sont budgétés en crédits de titre 6.
 
 <!-- p. 87 -->
-<!-- entete-page: PROGRAMME 218 -->
 
 # Conduite et pilotage des politiques économiques et financières
 
@@ -3132,7 +3051,6 @@ Au titre de ces activités, 0,34 M€ en AE et en CP sont budgétés en crédits
 <!-- /sommaire -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conduite et pilotage des politiques économiques et financières Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3157,7 +3075,6 @@ Dans l’exercice de leurs missions, les structures du programme 218 poursuivent
 - Améliorer les conditions d’emploi des personnels. L'action sociale ministérielle participe à la politique de gestion des ressources humaines. Elle se traduit par des prestations diverses (restauration, logement, loisirs et aides pour les agents en difficulté) sous conditions de ressources. L’adaptation permanente de cette offre de service aux besoins des agents constitue un enjeu important. Des travaux seront conduits en 2018 en ce sens tenant compte des enseignements d'une large enquête réalisée en 2017 auprès des agents.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières PROJET ANNUEL DE PERFORMANCES Programme n° 218 89 -->
 
 - Améliorer l’efficacité des fonctions support. La priorité sera donnée en 2018 à la réforme de la politique des achats résultant du décret du 3 mars 2016. Les objectifs poursuivis par cette réforme, confiée à la direction des achats de l’État (DAE) placée auprès du ministre de l’action et des comptes publics, sont d’amplifier les économies sur les achats réalisés chaque année par l’État et ses opérateurs, d’améliorer la politique d’achat et d’intégrer les objectifs d’intérêt général tels que la protection de l’environnement ou l’insertion des personnes éloignées de l’emploi ou en situation de handicap. La réalisation de ces objectifs repose notamment sur une gouvernance renforcée dans la décision et la mise en œuvre de la politique des achats de l’État, la rationalisation des organisations achat dans les ministères, le développement de la professionnalisation des acteurs de la fonction achat grâce à une offre de formation adaptée et à l’animation d’un réseau social professionnel, la création d’une filière achat commune aux ministères et aux établissements publics et le développement du système d’information des achats. Les ministères économiques et financiers s'inscrivent dans cette dynamique déclinée au niveau ministériel par le secrétariat général. Par ailleurs, plusieurs chantiers structurants sont déclinés pour professionnaliser et moderniser, de façon cohérente, la fonction ressources humaines au sein des ministères économiques et financiers : le déploiement du nouveau système d’information de gestion des ressources humaines (SIRH) ministériel SIRHIUS, la mise en place progressive des centres de service RH, la valorisation des compétences et des parcours professionnels des agents, la gestion prévisionnelle des emplois, des effectifs et des compétences (GPEEC) et le renforcement des dispositifs d’accompagnement de la mobilité interne et externe.
 
@@ -3190,7 +3107,6 @@ Enfin, dans le cadre des orientations interministérielles, les ministères éco
 ### INDICATEUR 3.5 Efficience de la gestion immobilière
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3227,7 +3143,6 @@ Il est proposé de poursuivre une trajectoire d'amélioration sur le prochain tr
 Des évolutions méthodologiques, notamment en ce qui concerne le périmètre de l'enquête qui aujourd’hui s’adresse aux commissions des finances, pourront être proposées pour rendre l'indicateur plus pertinent.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 91 -->
 
 ### INDICATEUR 1.2 Taux de satisfaction des commanditaires/clients
 
@@ -3285,7 +3200,6 @@ La trajectoire 2017-2020 retenue s'appuie sur une enquête de satisfaction réal
 Une actualisation de la cible pourra être envisagée en fonction de ses premiers résultats (novembre 2017).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -3324,7 +3238,6 @@ Mode de calcul des sous-indicateurs :
 L’accès des agents à des solutions de restauration collective constitue une priorité, conformément aux choix effectués dans le cadre de l’action sociale interministérielle. La restauration collective représente ainsi le budget le plus important de l’action sociale (près de la moitié). Chaque année, près de huit millions et demi de repas sont servis par environ 900 structures de restauration (dont environ 2,3 millions de repas servis par l’association pour la gestion des restaurants des administrations financières -AGRAF- en région parisienne). Le sous-indicateur relatif à la part des agents ayant accès à une solution de restauration collective traduit l’effort engagé au cours des dernières années. Son évolution attendue sur les prochaines années est stable compte tenu du niveau significatif déjà atteint.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 93 -->
 
 La politique d’aide au logement constitue également un axe important de l’action sociale ministérielle. Elle se décline en réservations de logements et diverses prestations d’aides et de prêts servies sous conditions de ressources, à l’exception du prêt pour l’amélioration du logement des personnes handicapées et du prêt sinistre immobilier qui répondent à des situations particulières et à un périmètre beaucoup plus limité. Le sous-indicateur « logement » permet de s’assurer que le parc immobilier est prioritairement dédié aux familles les plus modestes. Son objectif s’inscrit dans la politique engagée en matière d’amélioration des conditions de travail et de vie des personnels. Le taux égal ou supérieur à 60 % permet de s'assurer de l'atteinte de cet objectif tout en évitant un effet d'éviction du bénéfice de ces aides des jeunes cadres de catégorie A. C'est pourquoi il est proposé de le maintenir en cible. Le troisième sous-indicateur concerne l’accès des catégories de personnel les plus modestes aux prestations « vacances-enfants ». Ainsi, la tarification des prestations de séjours en colonies de vacances prend en compte le montant des revenus des familles pour permettre aux enfants des agents relevant des catégories les plus modestes d’accéder à des séjours à des tarifs réduits, sans pénaliser pour autant l’accès des enfants des autres catégories de personnels. La cible fixée à l’objectif du secteur vacances-enfants vise à confirmer qu’au moins 50 % des familles bénéficiaires ont un quotient familial fiscal mensuel inférieur ou égal à 1 000 euros, en euros constants base 2006.
 
@@ -3351,7 +3264,6 @@ L’indicateur d’efficience bureautique vise à mesurer l’une des dimensions
 L’indicateur relatif à l’efficience immobilière répond aux exigences fixées en matière immobilière par le Premier ministre. À cet égard, la politique ministérielle consiste à assurer aux agents de l’État un cadre de travail de qualité et fonctionnel, à faire bénéficier les usagers de bonnes conditions d’accueil et à utiliser le patrimoine public dans des conditions qui garantissent la performance immobilière et la préservation de sa valeur.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 3.1 transversal Gains relatifs aux actions achat interministérielles animées par la DAE
 
@@ -3394,7 +3306,6 @@ Source des données : Mission achat Finances
 Mode de calcul : l’indicateur 3.2 complète l’indicateur 3.1 en déclinant l’indicateur d’efficience de la fonction achat au niveau ministériel.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 95 -->
 
 La méthodologie de calcul est la même que celle définie sur le plan interministériel. L’impact des gains est mesuré une seule fois, l’année de réalisation du projet, sur une période de 12 mois, quelle que soit la durée effective de l’action. La méthode de calcul des gains est fondée sur la comparaison entre des prix ou situations « de référence » et des prix ou situations « nouveaux ». L’écart de prix ou de coût est multiplié par le volume prévisionnel annuel.
 
@@ -3428,7 +3339,6 @@ Mode de calcul de l’indicateur : le ratio d’efficience de la gestion des res
 L’organisation de la fonction RH fait l’objet d’un effort de modernisation continu et  important. La période 2018-2020 sera marquée par des avancées significatives concernant les SIRH : en termes de déploiement, la bascule de la DGFIP ainsi que le transfert de la gestion des personnels de la DG Trésor dans le SIRH de l’administration centrale sont prévus en 2018 ; par ailleurs, les fonctionnalités du SIRH vont être progressivement étendues avec l’ouverture de nouveaux services tels que le portail agents, la gestion du temps et à terme la formation. S’agissant d’opérations très lourdes, leurs effets en gains de productivité seront progressifs. En parallèle, la fonction RH doit investir de nouveaux champs pour améliorer sa réflexion stratégique, son accompagnement des projets métiers et son offre de services plus qualitatifs pour les agents et les managers avec la mise en œuvre d’une gestion plus personnalisée. Ces différents éléments, combinés avec la diminution des effectifs du ministère, conduisent, à ce stade, à prévoir une stabilisation du taux d’efficience de la fonction RH sur la période.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 <!-- tableau id=p096-t118 pages=96 -->
 - **Titre** : INDICATEUR 3.4 transversal Ratio d'efficience bureautique
@@ -3480,7 +3390,6 @@ Depuis 2015, par cohérence avec la démarche interministérielle de transparenc
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 97 -->
 
 Précisions méthodologiques
 
@@ -3503,7 +3412,6 @@ Le ratio entretien lourd / SUB est calculé en divisant le coût de l’entretie
 Afin de réduire le ratio SUN / poste de travail, et de se rapprocher de l’objectif cible de 12 m² de SUN par poste de travail, le secrétariat général des ministères économiques et financiers met en œuvre une démarche de densification des espaces de bureaux. De 15,5 m² en 2008, le ratio est passé en 2016à 13,4 m² par poste de travail, et doit poursuivre sa décroissance dans le cadre des orientations fixées par le schéma pluriannuel de stratégie immobilière (SPSI) 2014-2018.Ainsi, un objectif de 13,3 m² par poste de travail a été retenu pour 2017. L’atteinte de cet objectif, voire son dépassement, nécessite la réalisation préalable d’opérations immobilières complexes de réinstallation dans le cadre d’une stratégie privilégiant la diminution du parc locatif au profit du parc domanial. Cette baisse tient compte aussi des délais de réalisation des opérations programmées. la cible 2020 pourra être amenée à évoluer dans le cadre de l'élaboration du nouveau schéma pluriannuel de stratégie immobilière (SPSI). Le ratio entretien courant/SUB, retraçant principalement les opérations de maintenance préventive et les travaux d’aménagement légers devrait se maintenir au même niveau. Les cibles relatives au ratio entretien lourd/SUB devraient en revanche progresser dans un contexte de vieillissement naturel du parc domanial et de la réalisation d'investissements permettant d'améliorer sa sécurité et sa performance énergétique.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3534,7 +3442,6 @@ Afin de réduire le ratio SUN / poste de travail, et de se rapprocher de l’obj
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 99 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3563,7 +3470,6 @@ Afin de réduire le ratio SUN / poste de travail, et de se rapprocher de l’obj
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p100-t237 pages=100 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3589,7 +3495,6 @@ Afin de réduire le ratio SUN / poste de travail, et de se rapprocher de l’obj
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 101 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3620,7 +3525,6 @@ Afin de réduire le ratio SUN / poste de travail, et de se rapprocher de l’obj
 Les transferts de crédits de titre 2 correspondent aux transferts d’emplois mentionnés dans le tableau des transferts de la partie « Emplois rémunérés par le programme ». Les transferts de crédits hors titre 2 correspondent au transfert du commissariat aux communications électroniques de défense à la direction générale des entreprises (15 M€), à un mouvement de crédits internes entre programmes des ministères économiques et financiers au titre du contrôle général économique et financier (0,27 M€) et au transfert de la délégation interministérielle à l’économie sociale et solidaire au ministère de la transition écologique et solidaire (0,01 M€).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3667,7 +3571,6 @@ Pour 2018, le plafond d’emplois du programme s’élève à 5 503 ETPT, dont 1
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 103 -->
 
 <!-- tableau id=p103-t369 pages=103 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -3708,7 +3611,6 @@ Toutes catégories confondues, 730 départs sont prévus, dont 235 au titre des 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Toutes catégories confondues, 680 entrées sont prévues, dont 350 primo-recrutements par voie de concours, d’examen ou de contrat de plus d’un an. Les autres entrées prévues, au nombre de 330, sont constituées des détachements entrants en provenance d’une autre administration, collectivité ou établissement public ou de l’accueil d’agents du ministère dans le cadre d’une mobilité impliquant un changement de programme, des retours de détachements, des réintégrations de congés de longue durée, de congé parental et de disponibilité.
 
@@ -3771,7 +3673,6 @@ Le programme comprend 5 503 ETPT :
 - les effectifs de l’action n° 07 correspondent à 15,9 % de l’ensemble des ETPT du programme.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 105 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -3835,7 +3736,6 @@ Il est prévu le versement de 2,3 M€ au titre de l’allocation d’aide au re
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique – hors GIPA » à hauteur de -7,1 M€ comprend :
 
@@ -3871,7 +3771,6 @@ Les tableaux ci-dessus font état des estimations des coûts moyens d’entrées
 La hausse du coût d’entrée de la catégorie A+ de 7 % comparé au PLF 2017 s’explique par la mise en cohérence de ce coût avec les données constatées du RAP 2016.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 107 -->
 
 <!-- tableau id=p107-t136 pages=107 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3922,7 +3821,6 @@ Les principaux objectifs de ce projet sont les suivants :
 À partir de 2020, près de 100 millions de factures devraient être traitées par le portail Chorus Pro chaque année, en provenance d’un million de fournisseurs et à destination de 80 000 entités publiques.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le déploiement progressif de la facturation électronique dans l’ensemble du secteur public s’appuie sur l’expertise de l’AIFE en matière de conduite de grands projets informatiques et sur l’expérience acquise lors du déploiement de la facturation électronique au sein de l’État.
 
@@ -3979,7 +3877,6 @@ En 2016, RenoiRH a été déployé au ministère de la culture et de la communic
 En 2017, le CISIRH déploiera RenoiRH auprès de l’Office national des anciens combattants et des victimes de guerre.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 109 -->
 
 Les travaux pour un futur déploiement au ministère de la transition écologique et solidaire, au printemps 2019, sont lancés et les tests de reprise des données ont débuté à l’été 2017. Parallèlement, le CISIRH travaille avec le Conseil d’État, qui a confirmé récemment son souhait de se raccorder à RenoiRH, pour un déploiement avant la fin 2018. Enfin, le ministère de l’agriculture et de l’alimentation devrait confirmer son raccordement pour 2020. L’ensemble de ces raccordements amènera le CISIRH à traiter, dans le premier SIRH interministériel adapté nativement aux règles de gestion administrative et de paye de la fonction publique de l’État, plus de 150 000 dossiers agents relevant d’une dizaine de structures publiques d’État (ministères et établissements).
 
@@ -4022,7 +3919,6 @@ Les gains sont liés d’une part à la réorganisation des services induite par
 D’autre part, des gains en ETP seront permis grâce à l’utilisation d’un SIRH unique et sécurisé intégrant, à partir de 2018, la préparation de la pré-liquidation de la paye. Cette évolution de RenoiRH mettra ainsi fin, dans les ministères concernés, à la double saisie GA-Paye et conduira ainsi à des économies d’emplois dans les ministères concernés.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Enfin, le dé-commissionnement des anciennes applications de gestion de personnel et de gestion de la pré-liquidation chez les ministères clients a permis et permettra de réduire les dépenses de fonctionnement de ces ministères, selon le calendrier de déploiement propre à chaque ministère client.
 
@@ -4065,7 +3961,6 @@ L’allongement de 6 mois résulte, d’une part, d’un résultat de prototypag
 Le projet recouvre le déploiement d’une infrastructure de gestion de clés (IGC) délivrant des certificats électroniques répondant aux normes du référentiel général de sécurité (RGS)  qui permettent l’authentification, l’intégrité et la confidentialité des données et échanges numériques. Cette IGC est internalisée et mutualisée pour l’ensemble des directions des ministères économiques et financiers et couvre l’ensemble des besoins en certificats des agents et serveurs internes. Ce service s’appuie sur le projet « CYBELE RGS** » porté par la direction générale des douanes et des droits indirects. Le projet est actuellement déployé pour l’ensemble de la partie RGS au sein du secrétariat général (certificats utilisés pour CHORUS, les accès distants et le nomadisme). Dans le cadre du projet « CYBELE RGS ** », le déploiement à la Douane s’est terminé au mois de juin 2017 et a représenté 17 000 cartes. Les travaux préparatoires au raccordement du SCL (service commun des laboratoires) sont effectués et le déploiement est prévu sur le mois de septembre 2017 (450 cartes).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 111 -->
 
 <!-- tableau id=p111-t126 pages=111 -->
 | Année de lancement du projet | 2014 |
@@ -4106,7 +4001,6 @@ Une première étude MAREVA montre un gain moyen annuel d’environ 0,6 M€ par
 Ce projet vise la rénovation et le regroupement des centres pour la mise à disposition de capacités d’hébergement informatiques des ministères économiques et financiers (immobilier, électricité, climatisation). Ce projet est piloté par la direction générale des finances publiques. L’ensemble des directions bénéficiaires d’hébergement contribuent à son financement Le financement des directions se fait, s'agissant du fonctionnement, sur la base d’une facturation à la baie complétée de la consommation électrique constatée, sur la base d’une convention dont le contenu a été défini (tarif et conditions techniques) dans le cadre de travaux interministériels conduits par la direction interministérielle du numérique et du système d’information et de communication de l’État (DINSIC). Les coûts de déménagement / installation dans les centres proposant le service d’hébergement sont pris en charge par les bénéficiaires. En mai 2017, un premier cycle de facturation via des décrets de transfert ou de virement a été conduit sous pilotage de la DINSIC au profit du centre informatique douanier inscrit sur le programme 302. Le projet est toujours dans une phase d’optimisation de l’utilisation des infrastructures existantes, consistant à fermer et concentrer les 40 salles existantes en 2015 sur une dizaine de sites cibles. Dans ce mouvement, 2 centres ont été fermés fin 2016 et 4 centres supplémentaires auront été décommissionnés fin 2017. L’investissement relatif au site de secours, essentiellement immobilier, ne devrait pas intervenir avant 2018-2020 et sera amorti sur 10 à 15 ans. Le Comité stratégique ministériel des systèmes d’information du 9 juillet 2015 a retenu l’hypothèse d’un investissement de l'ordre de 9,9 M€, dont 8,4 M€ pour le secours ministériel, auquel s’ajoute 0,2 M€ par an de financement pour des études et des déménagements potentiels, ce qui porte l’estimation du coût complet du projet à 11,9 M€ hors T2.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p112-t140 pages=112 -->
 | Année de lancement du projet | 2015 |
@@ -4162,7 +4056,6 @@ Une première étude MAREVA montre un gain moyen annuel d’environ 6 M€ par a
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 113 -->
 
 Périmètre : les chiffres mentionnés concernent le périmètre des immeubles, majoritairement de bureaux, de l’administration centrale des ministères économiques et financiers -ministère de l’économie et des finances et ministère de l’action et des comptes publics - dans le cadre du schéma pluriannuel de stratégie immobilière (SPSI) 2014-2018.
 
@@ -4175,7 +4068,6 @@ Périmètre : les chiffres mentionnés concernent le périmètre des immeubles, 
 (8) Le périmètre du ratio entretien lourd / SUB s’applique au parc domanial stricto sensu, et diffère de celui retenu pour l’indicateur immobilier du volet performance de ce programme, qui s’applique à l’ensemble du parc.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4221,7 +4113,6 @@ Ce montant tient compte :
 - des conventions passées par le service du haut fonctionnaire de la défense et de sécurité (HFDS) pour permettre le financement des remboursements réalisés au profit des opérateurs de communication pour la mise en place des interceptions légales (art. D. 98-7 IV du code des postes et des communications électroniques). Suite au transfert du commissariat aux communications électroniques de défense à la direction générale de entreprises, ces dépenses seront imputées sur le programme 134 à partir de 2018.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4283,7 +4174,6 @@ __________________________
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### POLITIQUES MINISTÉRIELLES D’ACTION SOCIALE, DE SANTÉ ET SÉCURITÉ AU TRAVAIL : 148,03 M€ en AE et 148,04 m€ en CP
 
@@ -4316,7 +4206,6 @@ Crédits relatifs aux politiques d’action sociale (128,98 M€ en AE et 128,99
 - enfin, 1,35 M€ seront consacrés à l’administration générale et au fonctionnement des réseaux (locaux, fournitures, frais de missions etc.).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 117 -->
 
 Crédits relatifs à la politique en faveur de la santé et la sécurité au travail (16,75 M€ en AE et CP) La politique de santé et sécurité au travail a pour objectifs d’assurer la protection de la santé physique et mentale, ainsi que la sécurité des agents avec l’appui d’un réseau pluridisciplinaire d’inspecteurs santé et sécurité au travail, de médecins de prévention, d’infirmiers et d’ergonomes. Fondée sur un dispositif réglementaire, cette politique s’inscrit pleinement dans le dialogue social au travers des différents comités d’hygiène, de sécurité et des conditions de travail (CHSCT ministériel, central, de proximité ou spéciaux) qui disposent de crédits pour financer leurs programmes de prévention. En 2018, la poursuite soutenue de cette politique mobilisera un montant de16,75 M€. Ce financement permettra de conforter le rôle des acteurs de prévention ministériels et d’améliorer la prévention des risques professionnels. 15,6 M€ en AE et en CP seront destinés aux mesures décidées en CHSCT et 1,15 M€ en AE et en CP seront spécifiquement consacrés à la prévention médicale : financement de conventions de prestations de médecine interentreprises (lorsqu’un département ne dispose pas de médecin de prévention) et d’examens médicaux complémentaires (suivi amiante, notamment).
 
@@ -4359,7 +4248,6 @@ Le service de la communication (SIRCOM) des ministères économiques et financie
 L’essentiel du budget de communication concerne principalement : les campagnes de communication publicitaires en radio, presse ou sur internet à la demande des ministres (campagne de télédéclaration des revenus et mise en place du prélèvement à la source, campagne pour la promotion du très haut débit en France), les études et sondages, les veilles presse, audiovisuelle et internet, actions éditoriales, l’hébergement et la maintenance des portails internet et intranet, les actions événementielles et la production de supports de communication.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### DIRECTION DES AFFAIRES JURIDIQUES (DAJ) : 4,10 M€ en AE et en CP
 
@@ -4409,7 +4297,6 @@ L’action n° 02 a pour finalité de contribuer à une gestion rigoureuse et ef
 - les missions d’évaluation, d’organisations et de dispositifs publics ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 119 -->
 
 - le conseil permettant de préparer directement la prise de décision publique ;
 
@@ -4444,7 +4331,6 @@ L’action regroupe enfin les crédits et personnels de l’autorité de régula
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### DÉPENSES SPÉCIFIQUES LIÉES AUX ACTIVITÉS DES CORPS ET INSTANCES DE CONTRÔLE : 0,57 M€ en AE et en CP
 
@@ -4496,7 +4382,6 @@ Cette action a pour objet d’apporter aux services centraux et déconcentrés d
 Le service de l’environnement professionnel du secrétariat général assure l’ensemble des fonctions support de l’administration centrale et des cabinets ministériels, soit en qualité de prestataire de services dans les domaines informatique, logistique et immobilier, soit en recourant à des acteurs extérieurs qu’il pilote et contrôle. La sous-direction « ressources humaines de l’administration centrale » de la direction des ressources humaines du secrétariat général assure la gestion des personnels appartenant aux corps d’administration centrale et celle des personnels non titulaires de l’administration centrale. Elle assure ou participe à la gestion d’autres personnels. Elle élabore la politique de formation pour l’administration centrale. Elle définit les règles générales de gestion en veillant à leur respect par les directions et services. Elle favorise les évolutions professionnelles des agents. Le secrétariat général assure également des prestations financières pour les services centraux des ministères, à l'exception de la direction générale des douanes et droits indirects et de la direction générale des finances publiques, et, le cas échéant, de services à compétence nationale et autorités administratives indépendantes relevant des ministères économiques et financiers Fonctions d’appui au niveau ministériel Parallèlement, le secrétariat général exerce des fonctions d’appui au bénéfice de l’ensemble des programmes des ministères économiques et financiers, voire au bénéfice de l’ensemble des administrations de l’État. En matière immobilière, le secrétariat général assure pour le compte des directions et services des prestations de maîtrise d’ouvrage, d’assistance à la maîtrise d’ouvrage et d’expertise. En outre, il est compétent pour toutes les opérations supérieures à un million d’euros et celles intéressant plusieurs directions. L’institut de la gestion publique et du développement économique (IGPDE), service à compétence nationale rattaché à la direction des ressources humaines du secrétariat général, définit l’essentiel de l’offre de formation inter-directionnelle et ouvre un certain nombre de ses actions aux fonctionnaires des autres ministères.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 121 -->
 
 ### Fonctions de soutien spécifique
 
@@ -4531,7 +4416,6 @@ Cette action bénéficie de fonds de concours et d’attributions de produits pe
 La sous-direction informatique du service de l’environnement professionnel du secrétariat général conçoit et met en œuvre, pour les directions et services de l’administration centrale, et en concertation avec eux, la politique de développement des technologies de l’information, de l’informatique, de la téléphonie et du travail en réseau.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -4590,7 +4474,6 @@ DEPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 123 -->
 
 <!-- tableau id=p123-t257 pages=123 -->
 - **Titre** : L’IMMOBILIER ET LA LOGISTIQUE DES SERVICES CENTRAUX : 175,39 M€ en AE ET 189,28 M€ en CP
@@ -4636,7 +4519,6 @@ Les dépenses de fonctionnement courant sont essentiellement de deux natures : l
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les postes de dépenses liées aux locaux Cette activité, estimée à 13,20 M€ en AE et CP, concerne les frais relatifs à l’exploitation et à la sécurité des locaux : gardiennage, sécurisation des bâtiments et hygiène des locaux (nettoyage, traitement et évacuation des déchets).
 
@@ -4667,7 +4549,6 @@ L’IGPDE assure la quasi-totalité de l’effort de formation continue sur le c
 Les dépenses de formation proprement dites sont estimées à 2,57 M€ en AE et 2,59 M€ en CP (dont 0,54 M€ en AE et 0,53 M€ en CP pour les préparations aux concours et aux examens professionnels et 2,03 M€ en AE et 2,06 M€ en CP pour les actions de formation continue. Les dépenses de fonctionnement de l’institut sont estimées à 0,28 M€ en AE et 0,26 M€ en CP.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 125 -->
 
 <!-- tableau id=p125-t164 pages=125 -->
 - **Titre** : SERVICE COMMUN DES LABORATOIRES : 6,30 M€ en AE et 7,20 m€ en CP
@@ -4710,7 +4591,6 @@ Elles permettent également de financer la restructuration et l'aménagement d'u
 Le programme « Conduite et pilotage des politiques économiques et financières » supporte enfin diverses dépenses de fonctionnement, notamment la contribution du programme au fonds d’insertion des personnes handicapées dans la fonction publique (FIPHFP) et des crédits de fonctionnement spécifiques à divers services.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 07 19,0 %
 
@@ -4770,7 +4650,6 @@ Les dépenses de la direction du budget recouvrent principalement le développem
 L’AIFE a en charge la cohérence du système d’information financière de l’État (SIFE) dont elle définit et met en œuvre la stratégie. Elle a également pour mission le développement de la facturation électronique entre l’État, les établissements publics, les collectivités locales et les entreprises qui sont leurs fournisseurs.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 127 -->
 
 <!-- tableau id=p127-t126 pages=127 -->
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -4829,7 +4708,6 @@ Les crédits d’investissement demandés pour 2018 sont destinés à financer l
 - les travaux techniques indispensables à la montée en charge du SI.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p128-t141 pages=128 -->
 - **Titre** : L’estimation des nouveaux engagements et les crédits de paiement demandés sont répartis de la manière suivante :
@@ -4870,7 +4748,6 @@ Les moyens attribués en 2018 doivent assurer la poursuite des projets suivants 
 - la déclaration sociale nominative (DSN) répond à l’obligation législative pour l’État employeur de mettre en œuvre la déclaration des données sociales nominatives à partir du 1er janvier 2020. D’un montant global estimé à 12,5 M€, ce nouveau projet est estimé en 2018 à 4,94 M€ en AE et 4,93 M€ en CP ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2018 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 129 -->
 
 #### Ils permettront par ailleurs de couvrir les dépenses suivantes :
 
@@ -4907,7 +4784,6 @@ La dotation attribuée à ce service permettra de financer :
 Une dotation de 15 M€ en AE et CP est prévue pour financer les projets innovants participant à la modernisation des services des ministères économiques et financiers. Elle aura notamment vocation à financer les projets ministériels d’évolution des systèmes d’information nécessaires à la bonne exécution des missions de gestion des comptes publics et à l’amélioration de l’efficacité des services. Ses modalités d’utilisation seront définies, à l’issue d’une consultation interne, en s’attachant à garantir la traçabilité et l’efficience des crédits ouverts.
 
 <!-- p. 131 -->
-<!-- entete-page: PROGRAMME 302 -->
 
 # Facilitation et sécurisation des échanges
 
@@ -4925,7 +4801,6 @@ Une dotation de 15 M€ en AE et CP est prévue pour financer les projets innova
 <!-- /sommaire -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4946,7 +4821,6 @@ Enfin, le programme contribuera en 2018 au rétablissement de nos comptes public
 La douane mènera en 2018 et dans les années suivantes ses missions en adaptant son organisation aux services qu’elle rend aux citoyens et à l’économie. Elle mettra à profit les gains de productivité tirés de la modernisation de ses processus, notamment fiscaux, de la dématérialisation de ses procédures et de l’ajustement de son réseau comptable, le budget 2018 prévoyant ainsi une économie de 50 emplois à ce titre.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Facilitation et sécurisation des échanges Programme n° 302 133 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4971,7 +4845,6 @@ La douane mènera en 2018 et dans les années suivantes ses missions en adaptant
 ### INDICATEUR 3.2 Efficacité des contrôles douaniers et fiscaux
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5002,7 +4875,6 @@ La mission de la DGDDI en matière de lutte contre la fraude consiste à protég
 L’indicateur 1.2 illustre la forte mobilisation des services de la DGDDI tant en matière de protection de la propriété intellectuelle (sous-indicateur 1.2.a relatif aux saisies de contrefaçon) que de sécurité des produits importés (sous-indicateur 1.2.b relatif aux contentieux portant sur le non-respect des normes sanitaires, phytosanitaires, techniques ou de santé).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 135 -->
 
 ### INDICATEUR 1.1 Lutte contre la fraude douanière et la criminalité organisée
 
@@ -5044,7 +4916,6 @@ Le sous-indicateur « Nombre d’organisations criminelles démantelées par la 
 Cet indicateur d’impact est nouveau. La cible a été fixée en tenant compte du champ d’activité du SNDJ relevant notamment des domaines identifiés par l’évaluation de la menace d’Europol (stupéfiants, TVA, accises, blanchiment, etc). De même, la cible tient par ailleurs compte du cadre temporel, nécessairement pluriannuel que supposent l’identification et le démantèlement d’organisations criminelles.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.2 Protection des entreprises et des consommateurs
 
@@ -5088,7 +4959,6 @@ Celles-ci se concrétisent par l’appui des services douaniers aux entreprises 
 Ces différentes mesures s’inscrivent pleinement dans une démarche stratégique mise en œuvre depuis plusieurs années par le réseau douanier dédié à l’action économique, dans l’objectif d’une satisfaction des opérateurs du commerce international.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 137 -->
 
 ### INDICATEUR 2.1 mission
 
@@ -5133,7 +5003,6 @@ Source des données : Système d’information de la DGDDI
 Mode de calcul : L'indicateur est un ratio entre, d’une part, les déclarations en douane Delt@ G (application de traitement des déclarations en douane à l’exception du fret express et postal) et les documents d'accompagnement dématérialisés de ces déclarations et, d’autre part, l’ensemble des déclarations en douane Delt@ G et l’ensemble des documents d’accompagnement de ces déclarations, qu’ils aient été déposés sous format papier ou électronique. Les documents pour lesquels la DGDDI ne peut pas avoir d’action de dématérialisation (ex : factures produites par les sociétés) ne sont pas pris en compte dans l’indicateur.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5168,7 +5037,6 @@ La cible 2018 de l’indicateur mesurant la satisfaction des opérateurs du comm
 Pour cela, elle mise sur l’installation d’une solide relation partenariale avec les entreprises présentes dans le commerce international, fondée sur des principes de personnalisation des prestations offertes et de confiance. Elle doit également ajuster le niveau de ses contrôles en fonction de la réalité des risques. Elle doit enfin poursuivre l’objectif d’un dédouanement au moindre coût notamment grâce à la simplification et la dématérialisation des formalités de dédouanement.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 139 -->
 
 ### OBJECTIF N° 3
 
@@ -5214,7 +5082,6 @@ Ce bon résultat tient aux travaux de ré-ingénierie des processus fiscaux enga
 Ainsi, au terme de plusieurs vagues de centralisation opérées avec succès en 2016 et en 2017, la douane consolidera en 2018 le processus de centralisation de la gestion de la taxe sur les véhicules routiers (TSVR) et des remboursements de fiscalité énergétique au sein du service national douanier de la fiscalité routière (SNDFR) à Metz.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 En 2018, la cible est fixée à 41 centimes d’euro pour 100 euros de recettes collectées. Malgré la poursuite de l’optimisation de ressources consacrées à la gestion des fiscalités douanières, la TVA collectée par la douane (9,7 milliards d’euros en 2016 représentant 13 % des recettes douanières) diminuera fortement sous l’effet du dispositif d’auto-liquidation à l’importation. À cet égard, la stabilisation du coût de collecte en 2018 et la baisse d’un centime d’euro pour cent euros collectés en 2020 constituent une véritable ambition.
 
@@ -5263,7 +5130,6 @@ Le sous-indicateur relatif au « nombre de contentieux fiscaux à enjeu » (sous
 La cible fixée est ambitieuse et tient compte des efforts déployés par la DGDDI en matière de programmation des contrôles (hiérarchisation des thématiques de contrôle en fonction des enjeux notamment), politique complétée par la mise en place du service national d’analyse de risque et de ciblage (SARC) et par l’approfondissement de la coopération avec la DGFiP, en particulier en matière de fraude à la TVA.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 141 -->
 
 Le sous-indicateur « taux de contrôle positif en matière de dédouanement »(sous-indicateur 3.2.b) rend compte de la capacité de la DGDDI à connaître les flux de marchandises, les analyser et cibler en retour les contrôles sur les opérations à risque afin d’intervenir sur les fraudes les plus significatives. Il s’agit ainsi de procéder au renforcement des techniques d’analyse de risque et de ciblage, à l'amélioration de l’orientation, du pilotage et de l’exécution des contrôles.
 
@@ -5274,7 +5140,6 @@ La douane, qui est le principal acteur civil en matière d'action de l'État en 
 Dans ce domaine d’action, le sous-indicateur « part des contrôles des unités maritimes effectués sur ciblage »(sous-indicateur 3.2.c) mesure le pourcentage des contrôles réalisés par les unités navales de la DGDDI sur la base d'un ciblage effectué par le centre opérationnel douanier maritime (CODM). Il prend en compte la proportion du ciblage dans les contrôles effectués et permet d’illustrer les évolutions profondes engagées dans ce secteur sur le plan du renouvellement et de la modernisation des moyens aériens (avions beechcraft) et navals (moyens hauturiers et semi-hauturiers), de l’organisation et des méthodes de travail (CODM) et enfin des outils (projet SIAM). L’objectif visé consiste à améliorer progressivement la qualité du ciblage et à garantir une plus grande efficacité des interventions des moyens navals éclairés par des moyens aériens dotés d’un long rayon d’action et d’un centre opérationnel assurant un pilotage opérationnel plus efficace.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5307,7 +5172,6 @@ Dans ce domaine d’action, le sous-indicateur « part des contrôles des unité
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Facilitation et sécurisation des échanges Programme n° 302 143 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5338,7 +5202,6 @@ Dans ce domaine d’action, le sous-indicateur « part des contrôles des unité
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p144-t237 pages=144 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5364,7 +5227,6 @@ Dans ce domaine d’action, le sous-indicateur « part des contrôles des unité
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 145 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5405,7 +5267,6 @@ Les rattachements de crédits prévus au titre des attributions de produits et d
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -5446,7 +5307,6 @@ Le plafond d’emplois a été construit sur :
 - la création de 117 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, aux 200 créations d’emplois en ETP au titre de l’année 2018 destinés à permettre à la DGDDI de préparer le rétablissement d’une frontière douanière avec le Royaume-Uni dans la perspective de son retrait de l'Union européenne, - l’extension année pleine des créations d’emplois du schéma d’emploi de la LFI 2017 (+250 ETP), décidées dans le cadre du plan de lutte contre le terrorisme. Compte tenu des dates de recrutement, l’extension année pleine est évaluée à 123 ETPT, - des corrections techniques de 44 ETPT qui recouvrent notamment les promotions inter-catégorielles etles recrutements d'apprentis organisés dans le cadre du plan de développement de l'apprentissage dans la fonction publique pour 30,25 ETPT ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 147 -->
 
 - un solde des transferts de +2 ETPT résultant des mouvements suivants :
 
@@ -5500,7 +5360,6 @@ Toutes catégories confondues, 694 départs sont prévus, dont 494 au titre des 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Toutes catégories confondues, 894 entrées sont prévues, dont 749 primo-recrutements par voie de concours, d’examens ou de contrat de plus d’un an. Les autres entrées prévues, au nombre de 145, sont constituées des détachements entrants en provenance d’une autre administration, collectivité ou établissement public ou de l’accueil d’agents du ministère dans le cadre d’une mobilité impliquant un changement de programme, des retours de détachements, des réintégrations de CLD, des retours de congé de formation professionnelle, de congé parental et de disponibilité.
 
@@ -5540,7 +5399,6 @@ La rubrique « Autres » réunit les services à compétence nationale de la DGD
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 149 -->
 
 Le programme comprend 17 045 ETPT. La répartition par action est détaillée ci-après :
 
@@ -5586,7 +5444,6 @@ Descriptifs des grandes catégories d'effectifs de gestionnaires :
 - Effectifs consacrés aux conditions de travail : gestion de l'action sociale, insertion et gestion des travailleurs en situation de handicap, organisation de l'hygiène et de la sécurité, gestion de la médecine de prévention ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d'emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins en emplois et en compétences et prévision des évolutions quantitatives et qualitatives des métiers, valorisation et maintien des compétences rares, constitution d’un répertoire des métiers, anticipation des recrutements et des formations, accompagnement des projets et parcours professionnels des agents, constitution de viviers de compétences, animation de bourses aux emplois, appui méthodologique aux services dans le domaine de RH, etc. Périmètre retenu pour les effectifs gérés : Le périmètre retenu intègre :
 
@@ -5647,7 +5504,6 @@ En revanche ne sont pas comptabilisés :
 Le montant prévu pour l’allocation d’aide au retour à l’emploi (ARE) s’élève à 0,30 M€ au bénéfice de 20 agents.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 151 -->
 
 <!-- tableau id=p151-t140 pages=151 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5691,7 +5547,6 @@ L’impact du GVT positif et du GVT négatif représentent respectivement une pr
 Les montants présentés seront susceptibles d’évoluer au regard des décisions qui seront prises par le Gouvernement à l’issue du rendez-vous salarial prévu à l’automne 2017.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p152-t136 pages=152 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5733,7 +5588,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 Ce projet interministériel permet la mise en place de liaisons informatiques entre le système d’information douanier et les bases de 15 administrations partenaires délivrant les documents d’ordre public (DOP) – autorisations nécessaires à l’importation et l’exportation. L’objectif est la dématérialisation de 100 % de ces DOP et la généralisation du visa électronique de ces documents.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 153 -->
 
 L’année 2017 a permis d’intégrer l’interconnexion avec deux nouvelles administrations : l’Institut de Radioprotection et de Sûreté Nucléaire pour les radionucléides et le Service des Biens à Double usage de la Direction Générale des Entreprises pour le contrôle à l’exportation et à l’importation de tels biens (raccordement entre Delt@ et EGIDE).
 
@@ -5780,7 +5634,6 @@ Les gains attendus du projet GUN se répartissent entre tous les utilisateurs du
 La douane prépare le déploiement de l’application, qui doit se dérouler dans les derniers mois de 2017, après la vérification d’aptitude au bon fonctionnement du pilote livré en avril, par l’industriel en charge de son développement. 70 compagnies aériennes extra-UE sont actuellement raccordées au système. À terme, ce sont près de 230 compagnies qui devraient être raccordées au système.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La DGDDI travaille également à l’appropriation progressive du futur système informatique par les utilisateurs de terrain. Elle a déjà ouvert 16 accès avec 88 utilisateurs connectés. D’autres accès seront ouverts progressivement dans les prochains mois, jusqu’au complet déploiement. Il s’agit d’une expérimentation en situation réelle d’utilisation de l’application PNR.
 
@@ -5823,7 +5676,6 @@ L’augmentation des coûts et délais correspond à la deuxième phase du proje
 Les gains attendus du projet PNR consistent en un renforcement de la sécurité intérieure et au niveau international par la mise en œuvre d’un contrôle renforcé des voyageurs en transports aériens.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 155 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -5866,7 +5718,6 @@ La projection du ratio 2017 s’établit à 840 €. Il tient compte des effecti
 La prévision 2018 intègre le renforcement des effectifs dans la perspective du Brexit ainsi que de la dotation de nouveaux télétravailleurs.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5904,7 +5755,6 @@ La prévision 2018 intègre le renforcement des effectifs dans la perspective du
 Compte tenu du rythme d’apurement des engagements non couverts par des paiements et du montant des crédits de paiement alloués en 2018, 85,3 % de ces derniers seront mobilisés pour couvrir les nouvelles autorisations d’engagements.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 157 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5948,7 +5798,6 @@ Les effectifs correspondant à cette action sont ceux des brigades de surveillan
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### I) Crédits de fonctionnement : 56,67 M€ en AE et 56,48 M€ en CP
 
@@ -5989,7 +5838,6 @@ Les opérations prévues sont :
 La douane a entamé la refonte urbanisée du SI dédié à la lutte contre la fraude. Les développements seront essentiellement réalisés en interne. Le budget informatique prévisionnel de 1,46 M€ en AE permet principalement de financer un accompagnement sur l’urbanisation fonctionnelle, la définition et la mise en œuvre de la trajectoire d’évolution associée.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 159 -->
 
 ACTION N° 03 12,5 %
 
@@ -6037,7 +5885,6 @@ Ils sont destinés à financer :
 - principalement les dépenses de maintenance des moyens techniques des services aéromaritimes :19,90 M€ en AE et 20,08 M€ en CP dont 15,50 M€ en AE et 15,68 M€ en CP pour le maintien en condition opérationnelle (MCO) des flottes navales et aériennes et 4,4 M€ (en AE et CP) pour le poste carburant. En particulier, le coût de maintien en conditions opérationnelles (MCO) de la nouvelle flotte d’avions Beechcraft doit enregistrer une augmentation importante en raison de l’entrée en service opérationnel progressive des appareils à compter de 2017 ;
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - les dépenses immobilières : 5,11 M€ en AE et 5,07 M€ en CP. Ce montant couvre les loyers (2,99 M€ en AE et 3,25 M€ en CP) ainsi que les dépenses de maintenance et d’entretien des bâtiments et les fluides (2,12 M€ en AE et 1,82 M€ en CP) ;
 
@@ -6076,7 +5923,6 @@ Ces montants correspondent à la quote-part de la DGDDI dans le financement du p
 Uniquement en CP, cette dotation couvre les engagements sur exercices antérieurs des travaux immobiliers réalisés sur certains postes frontières au titre du renforcement des mesures de sécurité ainsi que ceux du réaménagement de la direction régionale de Marseille en vue de créer un Centre Opérationnel Douanier.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 161 -->
 
 ACTION N° 04 17,0 %
 
@@ -6124,7 +5970,6 @@ Ils sont ventilés comme suit :
 - 10,89 M€ en AE et 10,81 M€ en CP pour les dépenses d’immobilier dont6,38 M€ en AE et 6,93 M€ en CP au titre des loyers et 4,51 M€ en AE et 3,88 M€ en CP pour couvrir les dépenses de fluides et de maintenance technique des bâtiments ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - 4,20 M€ en AE et CP pour les dépenses de fonctionnement général dont près d’1 million alloué à la formation continue des agents ;
 
@@ -6168,7 +6013,6 @@ ACTION N° 05 16,8 %
 Cette action a pour finalité la perception des droits et taxes confiée à la DGDDI selon des procédures optimisées assurant à la fois un niveau élevé de contrôle et une qualité de service fiscal aux entreprises et aux particuliers par la dématérialisation, la simplification des procédures et la réduction des délais de traitement en lien avec les dispositifs de dédouanement. La douane dispose d’une compétence exclusive en matière de perception des droits de douane et droits anti-dumping, ressources propres traditionnelles de l’Union européenne. Elle perçoit la fiscalité sur les produits énergétiques, les tabacs, les alcools, la TVA à l’importation, au bénéfice de l’État, des collectivités territoriales et des organismes sociaux ou interprofessionnels. À travers la gestion des contributions indirectes, elle poursuit une mission de régulation des filières économiques de la viticulture, du tabac et des produits pétroliers en faisant respecter les règles de production, de stockage, de circulation et de commercialisation de ces produits.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 163 -->
 
 Elle perçoit également des taxes relevant de la fiscalité environnementale, qui évoluent progressivement vers des finalités incitatives et correctrices, telles que la taxe générale sur les activités polluantes (TGAP).
 
@@ -6214,7 +6058,6 @@ Ils assurent la prise en charge :
 - des prestations de AMOA, de développements informatiques liées aux investissements décrits infra mais relevant du titre 3, pour un montant de 0,78 M€ en AE et CP.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### II) Crédits d’investissements : 4,03 M€ en AE et 3,99 M€ en CP
 
@@ -6255,7 +6098,6 @@ Les crédits prévus pour 2018 sont évalués sur la base du coût des dispositi
 - la « remise compensatoire » est réservée aux buralistes implantés dans un département frontalier ou en difficulté. Elle vise à compenser une perte de chiffre d’affaires annuel dès lors qu’elle atteint au moins 10 % par rapport à 2012. Elle est versée annuellement et est plafonnée à 30 000 € par débit,
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 165 -->
 
 - la « prime de diversification des activités » est destinée aux buralistes, offrant 5 services, implantés dans les communes rurales, les départements en difficultés et frontaliers et les quartiers de zones urbaines prioritaires, dont le chiffre d’affaires annuel est inférieur à 300 000 €. Elle est de 2 000 € versés l’année N+1, au titre de l’année N,
 
@@ -6297,7 +6139,6 @@ Cette action vient en support des actions « métier » du programme et regroupe
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p166-t156 pages=166 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6335,7 +6176,6 @@ Pour cette action, la programmation des investissements informatiques retient :
 - 1,4 M€ (en AE et CP) pour la poursuite des travaux liés au SIRH ministériel SIRHIUS et aux téléservices RH internes, – 2,7 M€ (en AE et CP) consacrés aux chantiers de refonte des référentiels et des portails applicatifs, – 0,5 M€ (en AE et CP) finançant la mise en place d’une solution industrielle de datamining, – 0,75 M€ en AE et 0,73 M€ en CP qui permettront les travaux d’élargissement de la solution décisionnelle à d’autres domaines « métier », – 2,5 M€ (en AE et CP) correspondant au budget prévisionnel total d’une opération de consolidation du système d’information (SI) avec la conduite de travaux d’urbanisation transverse sur le SI, d’études stratégiques d’évolution du SI, de mise en place d’outils collaboratifs de type RSE, ainsi que l’intégration de la sécurité dans les projets afin d’homologuer les applications avant leur mise en production, et la mise en place d’outils de gestion.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 167 -->
 
 ### * Investissements immobiliers : 2,96 M€ en AE et 4,69 M€ en CP
 
@@ -6352,7 +6192,6 @@ b)  de plusieurs actions, liées à la réorganisation et à la restructuration 
 Les crédits d’intervention correspondent au versement des subventions versées l’Organisation mondiale des douanes à l’Organisation des douanes d’Océanie et à la Conférence douanière intercaraibes(0,6 M€) et à l’E.P.A. de la « Masse des douanes » (0,5 M€) pour le doter des moyens d’assurer sa mission de « pourvoir au logement des agents de la direction générale des douanes et droits indirects » et de gestion du parc locatif.
 
 <!-- p. 169 -->
-<!-- entete-page: PROGRAMME 148 -->
 
 # Fonction publique
 
@@ -6371,7 +6210,6 @@ Les crédits d’intervention correspondent au versement des subventions versée
 <!-- /sommaire -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6394,7 +6232,6 @@ Les moyens financiers alloués portent en effet uniquement, dans leur dimension 
 - formation des fonctionnaires · action sociale · appui RH et apprentissage
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Fonction publique Programme n° 148 171 -->
 
 S’agissant de la formation des fonctionnaires, les crédits portés par le programme correspondent essentiellement aux subventions pour charge de service public versées aux opérateurs en charge de la formation initiale des futurs cadres supérieurs de l’État - l’École nationale d’administration (ENA) ainsi que celle des futurs attachés d’administration formés dans les instituts régionaux d’administration (IRA). Une part des crédits est, par ailleurs, consacrée à la formation continue des agents afin de favoriser, notamment par l’échelon interministériel déconcentré, le développement des politiques de professionnalisation selon une logique de « métiers ». Cette politique est complétée par de nouveaux instruments de coordination de l’utilisation des crédits ministériels en matière de formation continue transverse.
 
@@ -6417,7 +6254,6 @@ A compter de 2018, l’action 3 du programme est renforcée avec la création d�
 Le décret n°2016-1804 du 22 décembre 2016 relatif à la DGAFP et au renforcement de la fonction ressources humaines confirme ses missions de pilotage et de coordination de la politique des ressources humaines commune à l’ensemble de la fonction publique et renforce son rôle, en tant que DRH de l’État, dans la fonction publique de l’État. Le décret donne le cadre d’une stratégie interministérielle des ressources humaines de l’État, qui doit donner lieu à une déclinaison ministérielle et régionale. Elle fixe les objectifs fondamentaux de la politique RH de l’État et décline les leviers à mobiliser. Sur la base de cette stratégie interministérielle, des conventions d’engagement seront préparées à partir de 2018 avec chacun des ministères.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### 3) Faire de l’innovation RH un levier d’efficacité des services publics et accompagner les transformations du service public
 
@@ -6444,7 +6280,6 @@ L’élaboration et le déploiement de plans managériaux dans chacun des minist
 Les comités d’audition pour la nomination des chefs de service des administrations de l’État ont été créés par le décret du 24 mai 2016, en même temps que les comités d’audition pour les directeurs d’administration centrale, permettant de franchir une nouvelle étape vers une plus grande professionnalisation de la procédure de nomination aux postes d’encadrement supérieur.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Fonction publique Programme n° 148 173 -->
 
 ### 7) Développer les compétences pour répondre aux besoins des politiques publiques
 
@@ -6476,7 +6311,6 @@ L’égalité professionnelle entre les femmes et les hommes est un principe con
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6521,7 +6355,6 @@ La prime de fonctions et de résultats (PFR) a constitué l’instrument de cett
 A ainsi été élaboré un régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel (RIFSEEP – décret n° 2014-513 du 20 mai 2014) qui se substitue progressivement à la PFR. Sa vocation transversale (il est, en effet, applicable à toutes les catégories statutaires ainsi qu’à toutes les filières – tandis que la PFR était réservée à la filière administrative) et englobante (il n’est pas, par principe, cumulable avec les primes et indemnités de même nature) en fait le nouvel instrument de la simplification indemnitaire.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 175 -->
 
 Au 1er janvier 2017, ce sont près de 235 000 agents, répartis dans plus de 174 corps et emplois, qui bénéficient désormais du RIFSEEP : 12 corps et emplois interministériels (administrateurs civils, attachés d’administration, adjoints techniques, emplois de responsabilité supérieure des administrations de l’État…), 162 corps et emplois ministériels.
 
@@ -6553,7 +6386,6 @@ CEI : corps et emplois interministériels CEM : corps et emplois ministériels
 En outre, la situation des corps dont l’adhésion n’est aujourd’hui pas planifiée devra être réexaminée au plus tard au 31 décembre 2019.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.2
 
@@ -6595,7 +6427,6 @@ Néanmoins, au sein de cette catégorie, la mise en œuvre de PPCR a permis de r
 - sphère administrative / culturelle : la mise en œuvre de PPCR a conduit à un alignement des corps suivants sur la structure de carrière des attachés (a minima deux premiers grades) : délégués au permis de conduire, chargés d’études documentaires, attachés des systèmes d’information et de communication, attachés économiques, bibliothécaires et chefs de travaux d’art. En outre, même si les spécificités des carrières des corps de catégorie A des directions à réseau des ministères économiques et financiers ont été maintenues (carrières rapides / lentes), certains grades ont été totalement alignés sur les grades équivalents du corps des attachés.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 177 -->
 
 - sphère technique : la mise en œuvre de PPCR s’est traduite par l’harmonisation des parcours de carrière des agents relevant de six corps d’ingénieurs (décret n° 2017-194 du 15 février 2017). Ce même schéma de carrière a été étendu aux ingénieurs d’études sanitaires, aux ingénieurs économistes de la construction et ingénieurs des services culturels et du patrimoine.
 
@@ -6633,7 +6464,6 @@ Source des données : IRA, ENA.
 Mode de calcul : pour les IRA, la méthode retenue consiste à identifier, à partir du compte financier des établissements, les charges directement imputables aux deux principales missions des établissements (formation initiale et formation continue) ainsi que celles afférentes au recrutement de l’élève suite à la déconcentration des concours et à ventiler les charges indirectes ou destination support (amortissement compris) au prorata de la répartition primaire des charges directes des deux destinations. Il s’agit donc d’un coût complet. Les éléments de rémunération des élèves représentent une part prépondérante de ce coût complet, dont l’évolution est étroitement corrélée aux mesures salariales et sociales à caractère général ainsi qu’à la variation du nombre d’élèves recrutés et formés.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 En ce qui concerne l’ENA, il s’agit d’un coût complet qui consiste, à partir des comptes financiers des opérateurs, à identifier les charges directement imputables à la formation initiale des élèves avec deux composantes : la rémunération des élèves et la scolarité comprenant les stages et les enseignements ainsi que des missions périphériques afférentes au recrutement de l’élève, puis à ventiler une quote-part des charges indirectes afférentes au support.
 
@@ -6662,7 +6492,6 @@ Le ministère en charge de la fonction publique fait appel à des prestataires e
 Les prestations d’action sociale interministérielle contribuent en particulier à faciliter la conciliation entre la vie professionnelle et la vie privée des agents. À cet égard, le coût annuel moyen de réservation d’un berceau de crèche est retenu comme indicateur de l’efficience de l’emploi des crédits d’action sociale interministérielle. Il convient de s’assurer que ce coût moyen est maîtrisé sur la durée voire en diminution en fonction des conditions de réservation obtenues par l’administration auprès de prestataires extérieurs.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 179 -->
 
 ### INDICATEUR 3.1 Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale
 
@@ -6703,14 +6532,12 @@ Pour ce nouvel indicateur créé en PAP 2017, les données antérieures ne sont 
 Source des données : DGAFP : bureau des politiques sociales, de la santé et de la sécurité au travail. Mode de calcul : le coût moyen est obtenu en effectuant le rapport du coût complet de réservation des berceaux (coût de la réservation du berceau sur toute la durée du marché, même lorsque celui-ci court d’une année civile à l’autre) sur le nombre de berceaux réservés pour l’année considérée.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 La prévision actualisée pour 2017 est basée sur les données adressées à la DGAFP par l’ensemble des services régionaux réservataires. Ces données ont permis de réviser à la baisse la prévision pour 2017. La prévision pour 2018 prévoit une poursuite de la baisse du coût moyen annuel de réservation, en cohérence avec une tendance récente de reconduction de marchés de réservation dans des conditions financières plus favorables à l’administration. Des travaux visant à renforcer le cadrage national ont été menés en 2017. Ils devraient contribuer à diminuer le coût de réservation des places en crèches et permettre d’atteindre en 2020 une cible ambitieuse à 8 000€.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonction publique Programme n° 148 181 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6739,7 +6566,6 @@ La prévision actualisée pour 2017 est basée sur les données adressées à la
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6766,7 +6592,6 @@ La prévision actualisée pour 2017 est basée sur les données adressées à la
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonction publique Programme n° 148 183 -->
 
 <!-- tableau id=p183-t237 pages=183 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6790,7 +6615,6 @@ La prévision actualisée pour 2017 est basée sur les données adressées à la
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6824,7 +6648,6 @@ La dotation de titre 2 prévue au PLF 2018 sur l’action 01 « Formation des fo
 L'adhésion d'établissements publics à l'action sociale interministérielle au titre de l'article 4-1 du décret n°2006-21 du 6 janvier 2006 a conduit à un transfert en PLF de 117 162 € en provenance de 9 programmes. Un établissement s'étant retiré, un transfert sortant a été réalisé pour 3 103 €, soit un solde positif de 114 059 €.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 185 -->
 
 <!-- tableau id=p185-t138 pages=185 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6882,7 +6705,6 @@ L'adhésion d'établissements publics à l'action sociale interministérielle au
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p186-t168 pages=186 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -6901,7 +6723,6 @@ L'adhésion d'établissements publics à l'action sociale interministérielle au
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 187 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6939,7 +6760,6 @@ Les engagements non couverts par des paiements au 31 décembre 2017 sont évalu�
 - 17,5 M€ à un marché de prestations sociales à bons de commande (CESU garde d’enfants), - 3,2 M€ à des engagements pluriannuels pour la rénovation des restaurants inter-administratif, - 13,6 M€ à la réservation des berceaux en crèches, - 0,5 M€ à un marché de chèques-vacances, - 0,05 M€ pour des opérations d’aide à l’installation des personnels de l’état, - 2,4 M€ à la réservation des logements, - 0,3 M€ concernant des opérations des sections régionales interministérielles d’action sociale (SRIAS),
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6963,7 +6783,6 @@ La direction générale de l’administration et de la fonction publique (DGAFP)
 La DGAFP assure par ailleurs la tutelle administrative, juridique et financière des écoles interministérielles de formation : l’École nationale d’administration (ENA) et les cinq Instituts régionaux d’administration (IRA). Depuis 2009, dans le prolongement des expérimentations conduites antérieurement dans les écoles du ministère de la justice et du ministère de l’intérieur (pour la police nationale), des classes préparatoires intégrées (CPI) ont été mises en place dans un grand nombre d’écoles de service public (dont l’ENA et les IRA) ; ces classes sont aujourd’hui au nombre de 27 et représentent plus de 570 élèves. Elles ont pour objet d’aider des candidats issus de milieux défavorisés à préparer les concours externes de la fonction publique en leur apportant un soutien pédagogique renforcé, un appui financier et la compétence d’un tuteur. Par ailleurs, le financement des allocations diversité gérées par les préfectures contribue à une plus grande diversité des profils. Elles constituent une part importante des actions menées en faveur de la promotion de l’égalité des chances dans la fonction publique en apportant une aide aux étudiants et aux demandeurs d’emploi, sous condition de ressources, pour la préparation aux concours de catégorie A ou B. Leur versement est également conditionné à des critères d’assiduité des candidats dans leur préparation aux concours. Elle contribue également au financement des actions de préparation aux concours mises en place à l’intention des agents de l’État par le réseau universitaire des IPAG-CPAG (instituts et centres de préparation à l’administration générale). Une part de la subvention qui leur est versée assure également depuis 2009 le financement des classes préparatoires intégrées aux IRA (CPI), mises en œuvre avec l’appui des IPAG/CPAG au moyen de conventions.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 189 -->
 
 <!-- tableau id=p189-t156 pages=189 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7004,7 +6823,6 @@ Les allocations pour la diversité dans la fonction publique seront financées a
 Les subventions aux organisations syndicales représentatives de fonctionnaires de l'État au niveau national dont l’attribution est encadrée par le décret n°2000-1215 du 11 décembre 2000 seront versées à hauteur de 2 178 483 €. 400 000 € permettront de financer en 2018 les vingt-six instituts et centres de préparation à l’administration générale dans le cadre de la formation interministérielle. Le partenariat avec les IPAG/CPAG revêt une importance du fait de leur soutien au dispositif de préparation aux concours (classes préparatoires intégrées) et à l’apprentissage. 100 000 € seront consacrés aux subventions à divers organismes dont l’Institut européen d’administration publique (IEAP) de Maastricht pour une action de formation au niveau international, le Réseau des écoles de service public (RESP) qui regroupe près de 39 écoles de service public,.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 02 50,1 %
 
@@ -7036,7 +6854,6 @@ Depuis une modification intervenue en 2012, le décret n°2006-21 du 6 janvier 2
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 191 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -7057,7 +6874,6 @@ Les principaux bénéficiaires sont issus des ministères de l’éducation nati
 Une dotation de 583 591 € en AE et en CP permettra l’accès à un logement ou un hébergement temporaire aux agents soudainement placés dans des circonstances d’urgence sociale ainsi qu’à ceux exprimant un besoin provisoire de logement sans urgence sociale.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### S.R.I.A.S. (Sections régionales interministérielles d’action sociale)
 
@@ -7080,7 +6896,6 @@ Le programme de remise aux normes et de rénovation des restaurants inter-admini
 Dans le cadre de la politique de prévention et d’accompagnement du risque dépendance des personnes socialement fragilisées, l’État employeur participe aux frais engagés par ses retraités (pensionnés civils et ouvriers de l’État de plus de 55 ans n’entrant pas dans le champ des allocataires de l’aide à l’autonomie) pour leur maintien à domicile. Versée sous condition de ressources, elle repose d’une part sur une identification sociale et ciblée de ses bénéficiaires et, d’autre part, sur une réponse appropriée et adaptée à leurs besoins.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 193 -->
 
 Les crédits versés en 2012 à la CNAV (10 M€ en AE et en CP), gestionnaire pour le compte de l’État du dispositif, ne permettront pas de couvrir la dépense 2018. En conséquence, une dotation de 500 000 € est demandée au titre de cette prestation en 2018.
 
@@ -7112,7 +6927,6 @@ Le décret du 22 décembre 2016 a conduit la DGAFP à se réorganiser, permettan
 L’enveloppe de 29,8 M€ destinée à financer le développement de l’apprentissage dans la fonction publique d’État a été imputée sur le titre 2 du programme et a vocation à couvrir des dépenses de formation et de rémunération.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Fonds d’innovation RH : 1 000 000 € en AE et en CP
 
@@ -7139,7 +6953,6 @@ Cette mesure nouvelle vise à co-financer des actions avec les porteurs de proje
 Fonds des systèmes d’information RH : 1 825 469 € en AE et 1 828 469 € en CP. Cette mesure nouvelle vise à couvrir les coûts de développement et de fonctionnement de certains projets de système d’information structurants pour la modernisation des processus de gestion des ressources humaines dans la fonction publique. Parmi d’autres projets structurants, elle sera tout particulièrement mise à contribution pour le financement des travaux de développement du portail « moncompteactivite.gouv.fr » géré par la Caisse des dépôts et consignations. Ce financement mutualisé en interministériel et inter-fonctions publiques du portail est essentiel au déploiement du compte personnel de formation des agents publics, dans les mêmes conditions que celles offertes aux salariés de droit privé. Le coût prévisionnel de fonctionnement est évalué pour 2018 à 1,3 M€, la phase projet qui a débuté en 2017 étant quant-à elle évaluée à 1,8 M€.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Fonction publique Programme n° 148 195 -->
 
 <!-- tableau id=p195-t127 pages=195 -->
 - **Titre** : OPÉRATEURS
@@ -7185,7 +6998,6 @@ Pour l’ENA , les 16 emplois « hors plafond » prévus correspondent à :
 Pour les IRA, les 5 emplois « hors plafond » correspondent à des apprentis.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Fonction publique Programme n° 148 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p196-t164 pages=196 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -7208,7 +7020,6 @@ Rappel du schéma d’emplois 2018 en ETP -29
 Le schéma d’emplois 2018 est fixé à –4 ETP pour l’ENA et à –2 ETP pour les IRA, ,en ce qui concerne les emplois permanents ; -10 ETP pour les élèves de l’ENA et -3 ETP pour les stagiaires.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Fonction publique Programme n° 148 197 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7231,7 +7042,6 @@ L’École nationale d’administration (ENA) est un établissement public admin
 - la recherche, l’expertise et la publication, notamment en prospective administrative et en droit et administration comparés. Le bilan du contrat d’objectif et de performance (COP) 2013-2015 a été présenté au Conseil d’Administration du 29 juin 2016. Le COP 2017-2019 a été signé le 16 décembre 2016 et une réflexion sur l’évolution du statut de l’Ecole vers un modèle EPSCP (grand établissement) sera engagée cet automne ainsi que la création de chaires associant d’autres établissements de formation, le renforcement des capacités de recherche et d’expertise irriguant l’ensemble de ses formations, le développement de nouveaux types de partenariats pour des enseignements conjoints avec d’autres établissements.Dans le même temps, la mise en place d’une fondation devra faire appel à de nouvelles compétences et moyens au même titre que le changement de statut. L’Ecole va s’engager dans une phase de modélisation de ses transformations. Les retours sur investissement susceptibles d’être produits par ses futures activités ne peuvent encore être mesurés L’École contribue à l’objectif n° 02 « Optimiser la formation initiale des fonctionnaires » du programme Fonction publique, au travers d’un indicateur relatif aux dépenses consacrées à la formation initiale : le coût complet de l’élève. Une réflexion entre l’ENA et la tutelle est menée dans le cadre du nouveau COP pour proposer de nouveaux indicateurs permettant de suivre de façon plus précise et comparable avec les autres écoles de service public l’objectif d’optimisation de la formation initiale des fonctionnaires à l’ENA. La contribution de l’ENA à la rénovation du management de l’État et de l’action publique implique également, à travers la déclinaison du COP, l’exemplarité de sa gestion. Dans le cadre du redressement des comptes publics, le plafond d’emplois des personnels permanents de l’École a fait l’objet d’une diminution de 38 ETP sur la période 2008-2016. Face à cette contrainte l’Ecole n’a cessé de rechercher l’adaptation et l’optimisation de ses ressources humaines en procédant à une réorientation de ses moyens afin de garantir l’exercice de ses missions. De nouvelles suppressions d’emploi nécessiteront d’arbitrer sur des missions prioritaires, limiteront les capacités pédagogiques et la qualité de l’offre et causeront un effet de plafonnement de l’activité en privant l’Ecole de leviers indispensables à ses actions sur ressources propres.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Fonction publique Programme n° 148 OPÉRATEURS PLF 2018 -->
 
 Dans le cadre du schéma pluriannuel de stratégie immobilière (SPSI) de l’ENA, l’année 2017 a vu l’aboutissement des opérations liées à la réorganisation fonctionnelle de l’École dans le cadre de l’autorisation d’engagement ouverte à la suite de la vente en 2006 de l’immeuble de l’ancien siège parisien de l’École. Les activités de l’École sont ainsi clairement réparties sur ses 2 sites. Les formations longues et actions européennes sont établies à Strasbourg, siège de l’Ecole. Les formations courtes et actions internationales sont établies à Paris. Enfin la mise en place d’un service facturier et financier, sous l’autorité de l’agent comptable et traitant, de façon centralisée, du paiement de la dépense et du recouvrement de la recette, a été un préalable utile à la mise en place de la gestion budgétaire et comptable publique (GBCP).
 
@@ -7276,7 +7086,6 @@ Les recettes globalisées, d’un montant de  37 320 K€, se composent des lign
 - la ligne « autres financements publics » correspond à la contribution de la Ville de Paris au coût de formation de ses élèves administrateurs (1 050 K€) ainsi que divers financements d’autres organismes publics.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Fonction publique Programme n° 148 199 -->
 
 Les recettes fléchées reposent sur deux axes :
 
@@ -7335,7 +7144,6 @@ Les « opérations au nom et pour le compte de tiers » concernent les flux lié
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Fonction publique Programme n° 148 OPÉRATEURS PLF 2018 -->
 
 Le plafond d’emploi de l’ENA est de 507 ETPT pour 2017 et se décompose ainsi :
 
@@ -7368,7 +7176,6 @@ Le réseau des instituts régionaux d’administration (IRA) représente le disp
 Les travaux d’élaboration de la nouvelle COP, qui couvrira la période 2018-2020, ont débuté en septembre 2017.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Fonction publique Programme n° 148 201 -->
 
 La nouvelle COP devra notamment intégrer les orientations suivantes  :
 
@@ -7415,7 +7222,6 @@ Le montant des ressources de l’État figurant aux budgets initiaux 2017 des in
 La contribution, par le biais de rétablissement de crédits, de certains ministères et établissements publics à la formation des attachés d'administration recrutés pour leurs comptes est inscrite, depuis l’exécution 2016, dans la rubrique « autres financements de l’État ».
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Fonction publique Programme n° 148 OPÉRATEURS PLF 2018 -->
 
 Les « autres financements publics » correspondent majoritairement aux subventions versées par le Commissariat général à l'égalité des territoires (CGET) au titre des classes préparatoire intégrées. Enfin les ressources propres sont majoritairement constituées par l’activité de formation continue proposée par les IRA à des commanditaires interministériels.
 

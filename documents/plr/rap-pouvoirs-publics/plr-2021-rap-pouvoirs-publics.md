@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -70,7 +69,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits Pouvoirs publics Mission 7 -->
 
 # Récapitulation des crédits
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission Présidence de la République PLR 2021 -->
 
 # Présidence de la République
 
@@ -143,7 +140,6 @@ Le référentiel comptable de la présidence de la République résulte du princ
 Le plan comptable de la présidence se distingue du plan comptable de l’État en raison des spécificités de l’action de la présidence de la République comme l’action diplomatique en France (accueil d’autorités étrangères) et à l’international ou l’activité nationale, en lien avec les élus et les citoyens.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Présidence de la République Pouvoirs publics Mission 9 -->
 
 ### PRÉSENTATION BUDGÉTAIRE
 
@@ -162,7 +158,6 @@ Pour mémoire, la LFI prévoyait un prélèvement sur trésorerie de 2,5 M€ p
 Les dépenses sont détaillées ci-après par nature de dépenses et par destination :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pouvoirs publics Mission Présidence de la République PLR 2021 -->
 
 ### A - Les dépenses de personnel (70,17 M€ en AE et en CP)
 
@@ -195,7 +190,6 @@ Les dépenses de personnel restent maîtrisées grâce à la poursuite d’une p
 En 2021, 106 déplacements ont été effectués : 77 en France (dont un outre-mer, en Polynésie) et 24 déplacements internationaux (dont 16 en Europe). Ce nombre est en nette augmentation par rapport à 2020 en raison de la reprise progressive de l’activité présidentielle à compter de la fin du 1er semestre 2021. Ce nombre est comparable à celui de l’exercice 2019 qui enregistrait un total de 108 déplacements avec une diminution des déplacements à l’étranger hors Europe : 76 en France (pour l’outre-mer, à Mayotte et La Réunion) et 32 déplacements internationaux, dont 22 en Europe.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Présidence de la République Pouvoirs publics Mission 11 -->
 
 Les dépenses liées aux déplacements ont représenté 11,52 M€ en AE (dont 5,12 M€ pour l’ET 60) et 10,39 M€ en CP (dont 4,56 M€ pour l’ET 60). Le montant de dépenses 2021, tant en AE qu’en CP, est en hausse par rapport à l’exécution 2020, respectivement de 4,53 M€ et 1,60 M€ sans pour autant consommer la totalité des crédits alloués en LFI. Les crédits budgétaires non consommés de l’enveloppe des déplacements ont ainsi pu être redéployés vers l’enveloppe dédiée aux investissements.
 
@@ -212,7 +206,6 @@ La rubrique « Action présidentielle » représente les dépenses liées aux r
 La variation à la hausse de 39,48 % en CP de cette rubrique en 2021 par rapport à 2020, soit un montant de 0,67 M€, est liée essentiellement à la reprise de l’activité en 2021 à travers notamment des réceptions. Pour mémoire, les dépenses de l’action présidentielle représentaient 2,70 M€ en 2019 en CP, soit une augmentation de seulement 0,03 M€ entre 2019 et 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics Mission Présidence de la République PLR 2021 -->
 
 La rubrique « Administration de la présidence » représente 14,66 M€ en CP, soit 86,99 % des dépenses de fonctionnement. Elle s’organise autour de postes tels que la gestion immobilière (fluides, maintenance, impôts et taxes…), les moyens généraux (parc automobile, fournitures, courrier, nettoyage…), l’informatique et les télécommunications, la sécurité, les ressources humaines et l’administration (assurances, protection fonctionnelle, formation professionnelle…) et l’action sociale (restaurant administratif, crèche principalement).
 
@@ -251,7 +244,6 @@ Les dépenses d’investissement sont sensiblement supérieures (+13,06 % en AE
 Enfin, d’autres investissements complètent ce panorama (pour un montant de 2,99 M€ en AE et 3,12 M€ en CP). Ils concernent pour l’essentiel l’acquisition de matériel de sécurité, des véhicules, du mobilier, et du matériel audiovisuel notamment pour remplacer le matériel en location
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Présidence de la République Pouvoirs publics Mission 13 -->
 
 ### EXÉCUTION EN RECETTES
 
@@ -282,7 +274,6 @@ Les participations des parents aux frais de la crèche s’élèvent à 0,07 M�
 Le poste des « Autres produits » comptabilise notamment les indemnités journalières et divers remboursements. En 2020, le versement des indemnités journalières s’élève à 0,03 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics Mission Présidence de la République PLR 2021 -->
 
 ### RÉSULTAT BUDGÉTAIRE
 
@@ -307,7 +298,6 @@ Les charges, qui ont augmenté de 4,79 % en 2021, se décomposent en deux caté
 Les charges de fonctionnement se sont élevées à 104,50 M€, contre 99,73 M€ en 2020, soit une hausse de 4,77 M€ (+4,79%). Cette variation est le reflet de la reprise de l’activité sans pour autant atteindre le niveau des charges de fonctionnement de 2019 qui s’élevait à 105,33 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Présidence de la République Pouvoirs publics Mission 15 -->
 
 En raison de la reprise de l’activité, la plupart des postes de charge de fonctionnement ont évolué à la hausse :
 
@@ -332,7 +322,6 @@ La dotation annuelle s’établissait à 105,300 M€ en loi de finances 2021 c
 Les produits propres (ou produits avec contrepartie directe) représentaient 1,49 M€ en 2021 (1,94 M€ en 2020), soit une baisse de 25,2 % par rapport à 2020. Cette diminution des recettes a pour principale origine la baisse des remboursements de dépenses liées à des événements ; ces remboursements ont été plus importants en 2020 du fait notamment de remboursement, par différents ministères, des dépenses liées à l’organisation du 14 juillet (pour 0,47 M€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pouvoirs publics Mission Présidence de la République PLR 2021 -->
 
 Le remboursement attendu des ministères et des autres organismes publics comprend les remboursements de la coordination nationale du renseignement et de la lutte contre le terrorisme (CNRLT), qui sont passés de 0,08  M€ en 2020 à 0,10 M€ en 2021.
 
@@ -355,7 +344,6 @@ L’exécution budgétaire présente un excédent de trésorerie à hauteur de 6
 L’exécution comptable présente, quant à elle, un résultat comptable bénéficiaire de 3 824 944,84 €.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Assemblée nationale Pouvoirs publics Mission 17 -->
 
 # Assemblées parlementaires
 
@@ -373,7 +361,6 @@ L’utilisation de la dotation de l'Assemblée nationale et les résultats de so
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics Mission Sénat PLR 2021 -->
 
 ## Sénat
 
@@ -391,7 +378,6 @@ L'utilisation de la dotation du Sénat et les résultats de son exécution budg�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 La Chaîne parlementaire Pouvoirs publics Mission 19 -->
 
 ## La Chaîne parlementaire
 
@@ -408,7 +394,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics Mission Conseil constitutionnel PLR 2021 -->
 
 # Conseil constitutionnel
 
@@ -445,7 +430,6 @@ Dans le cadre de la crise sanitaire, le Conseil a dû engager des dépenses de f
 Parallèlement, un certain nombre de projets prévus en section d’investissement demeurent en phase d’étude, ce qui a limité les dépenses alors qu’augmentaient les frais d’études et de recherches en section de fonctionnement
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Cour de justice de la République Pouvoirs publics Mission 21 -->
 
 # Cour de justice de la République
 

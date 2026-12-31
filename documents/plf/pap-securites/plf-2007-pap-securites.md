@@ -76,12 +76,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS SÉCURITÉ 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 SÉCURITÉ RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -94,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS SÉCURITÉ 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -117,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 SÉCURITÉ RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -146,7 +142,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Programme n° 176 Police nationale 13 -->
 
 ## PROGRAMME 176
 
@@ -167,7 +162,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -180,7 +174,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 La sécurité de nos concitoyens est une priorité de l’action gouvernementale et des pouvoirs publics : elle est le fondement de toute vie sociale et la garantie en démocratie de l’exercice des droits et des libertés. La mobilisation des services de police, au service de la sécurité des personnes et des biens et contre toutes les formes de délinquance, contribue  ainsi directement à la préservation de notre pacte républicain. Dans le cadre de la loi organique relative aux lois de finances (LOLF), cette action est identifiée sous la forme du programme “ police nationale ”, associé avec le programme “ gendarmerie nationale ” dans la mission interministérielle “ sécurité ”. Les résultats obtenus depuis 2002 par les services de police témoignent d’un net recul de la délinquance. La délinquance générale a baissé, entre 2002 et 2006, de 9,09%, soit près de 300 000 crimes et délits en moins, tandis que la délinquance de voie publique, qui importune le plus nos concitoyens dans leur vie quotidienne, a diminué de 23,37%. Dans le même temps, le taux d’élucidation, qui illustre l’efficacité de la police nationale dans le traitement des affaires, a globalement progressé de près de 7 points, passant de 23,91 % à 30,39 %. Les infractions révélées par l’action des services ont également augmenté de 36,01 %. La progression de cette dernière catégorie souligne la très forte mobilisation des policiers, qui s’est aussi traduite par un accroissement du nombre total des personnes mises en cause (+ 24,69 %) ou placées en garde à vue (+ 41,51 %). Des résultats en nette amélioration sont également observés dans le domaine de la sécurité routière, avec une forte baisse des accidents, des tués et des blessés et en matière de reconduite effective des ressortissants étrangers en situation irrégulière. Ce bilan encourageant résulte d’abord du travail et de la mobilisation de l’ensemble des fonctionnaires de police. Il souligne aussi que les moyens supplémentaires prévus par la loi d’orientation et de programmation de la sécurité intérieure (LOPSI) du 29 août 2002 étaient nécessaires et sont bien employés. Les engagements ont été tenus pendant les quatre premières années d’application de la LOPSI. Ils ont permis de renforcer en effectifs plusieurs grandes missions de police (investigation, lutte contre le terrorisme et la criminalité organisée, protection aux frontières, sécurité de proximité, sécurité routière), de lancer de grands programmes d’équipement (nouvelle tenue, nouvelle arme individuelle, déploiement du réseau ACROPOL de transmissions numériques), de livrer de nouveaux bâtiments et de mettre à niveau le parc automobile. Ils ont également accompagné le développement considérable des moyens de la police technique et scientifique, en particulier l’enrichissement et la modernisation des fichiers d’identification (FNAEG pour les empreintes génétiques, FAED pour les empreintes digitales). Ces efforts dans le domaine des technologies se prolongent aujourd’hui avec - pour ne citer que les projets les plus importants - le déploiement de la main courante informatisée (MCI) qui est un nouvel outil de pilotage de l’activité des services, la modernisation des centres de commandement et d’information (CIC), enfin l’élaboration, en commun avec la gendarmerie nationale, d’un nouveau système d’analyses et de recherches criminelles (projet ARIANE). Dans le même temps, les services de police ont amélioré l’emploi de leurs ressources, redéployant au bénéfice des missions opérationnelles les économies réalisées en gestion. La mobilisation de la police nationale doit naturellement se poursuivre en 2007 pour atteindre les objectifs opérationnels fixés par le ministre d'État, en particulier dans les domaines suivants :
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 176 Police nationale 15 -->
 
 - lutte contre la délinquance générale, et tout particulièrement les violences contre les personnes. Bien qu’elle ne représente qu’une part limitée de la délinquance générale (13%) et que la très forte hausse observée avant 2002 se soit progressivement atténuée, la progression de cette catégorie d’infractions reste inquiétante et traumatisante pour nos concitoyens ;
 
@@ -221,7 +214,6 @@ La sécurité de nos concitoyens est une priorité de l’action gouvernementale
 - INDICATEUR 7.1 : Taux de dépistage positif d’alcoolémie - INDICATEUR 7.2 : Taux de dépistage positif de produits stupéfiants - INDICATEUR 7.3 : Indice d’efficacité des opérations de contrôle de vitesse sur les infractions à la vitesse relevées dans les zones accidentogènes
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 ## OBJECTIF 8 : Mieux lutter contre l’immigration irrégulière organisée
 
@@ -240,7 +232,6 @@ La sécurité de nos concitoyens est une priorité de l’action gouvernementale
 - INDICATEUR 10.1 : Taux de réalisation des formations institutionnelles prioritaires - INDICATEUR 10.2 : Pourcentage de policiers affectés en zone couverte par ACROPOL - INDICATEUR 10.3 : Taux d’indisponibilité des véhicules de la Police Nationale - INDICATEUR 10.4 : Pourcentage du montant de l’action 6 par rapport au montant total du programme (en crédits de paiement)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 176 Police nationale 17 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -275,7 +266,6 @@ La sécurité de nos concitoyens est une priorité de l’action gouvernementale
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Police nationale Programme n° 176 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -308,7 +298,6 @@ La sécurité de nos concitoyens est une priorité de l’action gouvernementale
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 176 Police nationale 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -333,7 +322,6 @@ La sécurité de nos concitoyens est une priorité de l’action gouvernementale
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -366,7 +354,6 @@ Action n°05 (24,55%)
 Action n°06 (18,50%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 176 Police nationale 21 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -395,7 +382,6 @@ Le programme Police nationale est placé sous la responsabilité du directeur g�
 - la police aux frontières. Sept BOP sont positionnés au niveau des zones de défense et regroupent les services territoriaux généralistes ou spécialisés. Ces BOP comprennent la sécurité publique, les renseignements généraux, la police aux frontières et les compagnies républicaines de sécurité. Les secrétariats généraux pour l’administration de la police, services de soutien dans chaque zone, contribuent à l’administration des ressources humaines, des finances et de la logistique. Un BOP est consacré aux services de police de l’outre-mer. L’école nationale supérieure de police (ENSP), opérateur du programme “ Police nationale ”, contribue à sa mise en œuvre dans le cadre du volet “ formation ” de l’action 6. L'institut national de la police scientifique (INPS), également opérateur de ce programme, contribue à l'action 5. Le programme “ Police nationale ” participe, à travers son action 3 et en qualité de “ programme partenaire ” à la politique transversale de sécurité routière, dont le ministère des transports, de l’équipement, du tourisme et de la mer est chef de file. La police nationale est également associée à la politique transversale “ Action extérieure de l’État ”, dont le pilotage est assuré par le ministère des affaires étrangères ainsi qu’au document de politique transversale « politique de la ville » dont la coordination est assurée par la délégation interministérielle à la ville. Enfin, la Police nationale est associée à l'élaboration du document de politique transversale relatif à l'action de l'Etat outre-mer, sous l'égide du ministère de l'Outre-mer.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Objectifs et indicateurs du programme "Police nationale" Trois objectifs et quatre indicateurs stratégiques, communs à la Police Nationale et à la Gendarmerie Nationale, synthétisent l’objectif général de sécurité et de protection des personnes et des biens et reflètent, de manière transversale, l’ensemble des actions des deux programmes. Les indicateurs reprennent les données habituellement utilisées pour dresser le bilan de l’action des forces de l’ordre. Il convient toutefois de préciser que les résultats obtenus ne dépendent pas de la seule action des services de police et de gendarmerie ; la mise en œuvre d’autres politiques ministérielles et la mobilisation de nombreux acteurs institutionnels contribuent à ces résultats, en particulier dans le domaine de la sécurité routière. La lutte contre la délinquance (objectifs stratégiques de réduction de la délinquance générale et de réduction de la délinquance de voie publique) et les missions de sécurité routière (objectif stratégique de réduction du nombre d’accidents, de tués et de blessés) exigent une mobilisation constante des forces de police mais également une organisation efficace et des moyens adaptés. Ces objectifs de performance, confortés par la mise en place de la LOLF, ont été soulignés par les lois d’orientation relatives à la sécurité intérieure du 21 janvier 1995 (LOPS) et du 29 août 2002 (LOPSI). Ces deux lois mettent en œuvre l’impératif de modernisation de la gestion publique au sein de la police nationale. Elles fixent clairement les objectifs assignés à la politique de sécurité intérieure, précisent les axes opérationnels des services et identifient les moyens humains, financiers et juridiques nécessaires à leur fonctionnement. RÉCAPITULATION DES ACTIONS
 
@@ -412,7 +398,6 @@ ACTION n° 05 : Police judiciaire et concours à la justice
 ACTION n° 06 : Commandement, ressources humaines et logistique
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 176 Police nationale 23 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -443,7 +428,6 @@ Cette action regroupe les missions de lutte contre la délinquance (prévention 
 Activités concernées : Évacuations sanitaires, recherche et sauvetage de personnes, préparation des plans et exécution des missions de secours (par exemple, plans ORSEC, plan Rouge, plan intempéries).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Finalité recherchée : Prévenir les accidents et réagir avec célérité et efficacité à l’occasion de catastrophes et d’accidents.
 
@@ -480,7 +464,6 @@ Cette action rassemble plusieurs aspects de la police des étrangers : le contr�
 Activités concernées : contrôle aux frontières et non admission.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 176 Police nationale 25 -->
 
 Finalité recherchée : prévenir, repérer et empêcher l'entrée sur le territoire de personnes étrangères qui ne remplissent pas les conditions d’accès.
 
@@ -513,7 +496,6 @@ Ces travaux, conduits par des agents des unités de police judiciaire, impliquen
 Activités d’appui à l’administration pénitentiaire et à la justice, qui revêtent une dimension importante tant pour les forces de Police que de Gendarmerie. Activités concernées : Transfèrements et escortes de détenus (dans un cadre judiciaire, administratif ou sanitaire), garde des palais de justice, police des audiences, garde des dépôts, exécution de décisions de justice (mandats d'arrêt, notifications), remises de pièces. Finalité recherchée : Répondre efficacement aux demandes de concours présentées par la Justice.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 06 Commandement, ressources humaines et logistique
 
@@ -534,7 +516,6 @@ Cette sous-action regroupe le recrutement, la formation et la gestion des person
 Il s’agit des activités centrées sur les matériels et  les infrastructures, l'informatique et la gestion financière. Le service concerné est principalement la direction de l’administration de la police nationale (DAPN) Activités concernées : gestion des budgets de fonctionnement et d’investissement de la police nationale, équipement des services en matériels (informatique et réseaux, moyens logistiques et immobiliers, soutien technique). Finalité recherchée : Programmer et mettre à disposition les moyens nécessaires aux missions des forces de police.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 27 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -566,7 +547,6 @@ Source de données : Etat 4001 établi par la DCPJ. Le taux d’élucidation de 
 La délinquance de voie publique regroupe des infractions diverses (en particulier cambriolages, vols d’automobiles, vols à la roulotte, destructions et dégradations de biens) qui ont pour caractéristique commune d’importuner fortement les citoyens dans leur vie quotidienne. La diminution de cette délinquance reflète donc très directement la mobilisation des services de police pour garantir à nos concitoyens une meilleure sécurité dans leur cadre de vie familier.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p028-t155 pages=28 -->
 - **Titre** : INDICATEUR 2.1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police
@@ -599,7 +579,6 @@ Précisions méthodologiques : Le décompte des ATB (Accidents /Tués /Blessés)
 L’indicateur Taux d’emploi des CRS en ordre public traduit la part de l’emploi des compagnies de service général des CRS en ordre public (action 1), qui constitue leur mission première. Ce taux d’emploi dépend, pour une large part, des événements. Une gestion optimale de l’emploi des CRS en maintien de l’ordre doit néanmoins permettre, à contexte identique, de dégager des forces mobiles pour des opérations de sécurisation. Les actions de maintien de l’ordre et de sécurité générale représentant à elles deux 94% environ de l’emploi des CRS, le solde concerne pour l’essentiel des activités liées à la police des étrangers (action 4 : “ renforts frontières ” dans les aéroports ou à l’occasion d’opérations de contrôle), des actions de soutien et de formation (action 6 : formation continue), en particulier des actions de formation collective au maintien de l’ordre. L’objectif, à contexte social et international (sommets, rencontres de haut niveau) équivalent, est de faire baisser la part de l’emploi en ordre public et, de manière complémentaire, de porter la part de l’emploi des unités de CRS en sécurité générale à 44% au minimum en 2006 après un résultat de 40,37% obtenu en 2005. La déconcentration de la gestion (zonalisation) des CRS mise en place à partir de l’automne 2002 permet d’augmenter le potentiel opérationnel disponible sur le terrain notamment grâce à une diminution du temps passé en déplacement. L’indicateur Taux d’emploi des CRS en sécurité générale est directement lié à l'emploi des compagnies de service général des CRS en ordre public. L'utilisation en sécurité générale de 20 unités correspondrait à une part de 49 %, qui peut être présentée comme une valeur cible. Le choix de l’indicateur Indice de disponibilité des forces de maintien de l’ordre vise à garantir la capacité opérationnelle des CRS pour faire face, dans des conditions optimales d’efficacité et de sécurité pour les personnels, à la survenance de troubles à l’ordre public. Il rend compte de la capacité des CRS à améliorer la gestion des ressources humaines pour assurer, dans chaque compagnie de service général, une disponibilité supérieure, ou au moins égale, au minimum compatible avec la sécurité de l’intervention. Ce seuil minimum correspond aux 3/5 de ses effectifs totaux. Pour garantir une capacité opérationnelle optimale, une compagnie de service général doit en effet disposer, chaque jour de l’année, d’un effectif employable (sur le terrain) correspondant à 60% de ses effectifs. Les 2/5 restants correspondent aux personnels en mission individuelle, à ceux qui assurent la sécurité du casernement et le fonctionnement minimum des services (appelé dépôt), ainsi que les fonctionnaires indisponibles (formation, arrêts maladie, congés annuels).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 29 -->
 
 <!-- tableau id=p029-t486 pages=29 -->
 - **Titre** : INDICATEUR 4.1 : Taux d’emploi des CRS
@@ -625,7 +604,6 @@ Précisions méthodologiques : L’indicateur rapporte le nombre de fonctionnair
 - Sources des données : DCCRS
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n° 5 : Adapter la présence policière sur la voie publique aux besoins de la population et à la délinquance (du point de vue du citoyen)
 
@@ -652,7 +630,6 @@ Précisions méthodologiques : Le mode de calcul de l’indicateur, qui évite l
 Précisions méthodologiques : Les données sur les populations proviennent des enquêtes de recensement de la population menées par l’INSEE (les résultats et les prévisions présentées ci-dessus utilisent les chiffres connus au 1er janvier 2004).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 31 -->
 
 <!-- tableau id=p031-t143 pages=31 -->
 - **Titre** : INDICATEUR 5.3 : Taux d’efficacité dans le traitement procédural des violences urbaines
@@ -679,7 +656,6 @@ Précisions méthodologiques : Le calcul de cet indicateur s’appuie sur les do
 La Police Nationale est un des acteurs de la politique de sécurité routière. Elle contribue par ses missions de prévention et ses actions de contrôle, ciblées sur les zones les plus accidentogènes, à prévenir la commission d’infractions et donc à réduire le nombre d’accidents de la route. Les indicateurs retenus permettent de rendre compte de la politique menée en ce domaine et visent plus particulièrement les causes principales de l’accidentologie (la vitesse, l’alcoolémie au volant) et la conduite sous l’emprise de produits stupéfiants. La conduite en état alcoolique a un effet important sur l’accidentologie : la proportion des conducteurs qui dépassent la dose légale s’établit en 2005 à 9,5% pour les accidents corporels et à 30,7% en moyenne pour les accidents mortels. Le respect par l’ensemble des conducteurs des seuils légaux permettrait de baisser de 28% environ le nombre des tués. Le taux de conducteurs en état d’alcoolémie dépend de l’âge et du sexe de l’usager mais surtout de l’heure (la nuit) et du jour (le week-end) d’utilisation du véhicule. L’objectif recherché par les forces de police (indicateur sur le taux de dépistage positif d’alcoolémie) est donc d’améliorer le ciblage des contrôles pour lutter plus efficacement contre l’alcoolémie au volant. A court terme, cette orientation devrait se traduire par une augmentation du taux de dépistage positif. A plus long terme, l’effet conjugué des contrôles et  des opérations de prévention devrait entraîner une modification des comportements des automobilistes et donc une baisse des taux de dépistage positif. La consommation de drogues est également un enjeu important de sécurité routière. Les estimations disponibles permettent de penser qu’environ 10 à 15% des accidents mortels seraient dus à une conduite sous l’emprise de produits stupéfiants. En 2005, à titre d’information, 4901 dépistages ont été réalisés par les forces de police et 2411 d’entre eux se sont révélés positifs, soit 49,2% du total. La prise en compte de cet enjeu (indicateur sur le taux de dépistage de produits stupéfiants) résulte de la loi 2003-87 du 2 février 2003 qui a créé un nouveau délit de conduite pour usage de substances ou plantes classées comme stupéfiants. Mais hormis quelques opérations ciblées de contrôle, rendues difficiles par la complexité de la procédure (pour les automobilistes contrôlés, le dépistage est urinaire puis, en cas de résultat positif, sanguin ; les analyses urinaire et sanguine nécessitent des réquisitions à médecin et des structures adaptées), les dépistages en matière de stupéfiants ne sont, pour l’essentiel, utilisés à l’heure actuelle qu’à l’occasion d’accidents mortels ou corporels graves. L’objectif d’augmentation et de ciblage des contrôles est donc avant tout conditionné par la mise en place d’outils fiables et maniables de dépistage salivaire à disposition des forces de l’ordre. La vitesse représente la cause principale des accidents de la circulation. Même s’il est en net retrait depuis 2002, le dépassement des limitations de vitesse reste un comportement fréquent au premier quadrimestre 2006 puisqu’il concerne, tous réseaux confondus, près de 20% des automobilistes (40% en 2002), 15% des conducteurs de poids lourds (30% début 2002) et plus de 35% des motocyclistes (50% début 2002). Les taux de dépassement des limitations sont les plus élevés en ville, avec plus de 65% sur les voies d’entrées et de sorties d’agglomération par les conducteurs de véhicule de tourisme. Le renforcement de la lutte contre les accidents de la route doit se traduire par un meilleur ciblage des contrôles mobiles, automatisés ou non, sur les sites marqués par une accidentologie liée à la vitesse. L'indicateur retenu (Indice d'efficacité des opérations de contrôle de vitesse sur les infractions à la vitesse relevées dans les zones accidentogènes) rend précisément compte de l'efficacité et du ciblage du contrôle mis en œuvre par les services de police. L'interprétation de cet indicateur nécessite toutefois d'être relativisée dans la mesure où la baisse pourrait résulter d'un meilleur comportement de nos concitoyens au volant et non d'une implication moindre des services.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p032-t506 pages=32 -->
 - **Titre** : INDICATEUR 7.1 : Taux de dépistage positif d’alcoolémie
@@ -702,7 +678,6 @@ Précisions méthodologiques : Les données comprennent les dépistages d’alco
 Précisions méthodologiques : Des kits salivaires en cours d’expérimentation au ministère de l’intérieur devraient permettre à terme des dépistages beaucoup plus nombreux. Cet indicateur sera renseigné à compter du PLF 2008. Sources des données : DCSP, DCCRS, PP
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 33 -->
 
 <!-- tableau id=p033-t155 pages=33 -->
 - **Titre** : INDICATEUR 7.3 : Indice d’efficacité des opérations de contrôle de vitesse sur les infractions à la vitesse relevées dans les zones accidentogènes
@@ -717,7 +692,6 @@ Précisions méthodologiques Il s'agit de la prise en compte de tous les types d
 La lutte contre les filières d’immigration clandestine et la reconduite à la frontière des étrangers en situation irrégulière sont des missions prioritaires dans la lutte contre l’immigration clandestine et des éléments essentiels de sa cohérence. La Police Nationale contribue à la mise en œuvre des mesures d’éloignement, de l’interpellation des personnes en situation irrégulière et de leur placement en centre de rétention administrative (indicateur sur le coût moyen d’une rétention en CRA police complété par un sous-indicateur : durée moyenne de détention en centre de rétention administrative) jusqu’à l’organisation matérielle de leur reconduite (calendrier des départs, réservation des places de bateaux ou d’avions, mise en place d’escortes internationales) (indicateur sur le nombre d’éloignement effectifs). Il convient de préciser que le taux d’éloignement, qui résulte de l’action de plusieurs ministères (Affaires étrangères en particulier pour l’attribution des laissez-passer consulaires) ne peut être rattaché au seul programme de la police nationale. L’indicateur sur le taux de remise en liberté, pour vice de procédure imputable aux services de police, des personnes placées en rétention administrative par le juge des libertés et de la détention (JLD) permettra d’apprécier la qualité procédurale des services de police et de mettre en œuvre ou d’adapter les formations destinées aux services et aux agents concernés. La lutte contre les filières d'immigration clandestine est une priorité de la lutte contre l'immigration irrégulière. Ces filières représentent en effet une forme de criminalité humainement, socialement et économiquement dévastatrice. Outre les infractions liées aux règles d'entrée et de séjour des étrangers ou celles relatives à la fraude documentaire, ces filières alimentent le travail irrégulier, elles faussent les équilibres concurrentiels entre entreprises au détriment des salariés réguliers, privent de leurs ressources les organismes de sécurité sociale, encouragent la dissimulation fiscale et favorisent l'exploitation humaine dans des conditions contraires à la dignité humaine et aux règles sanitaires ou de sécurité les plus élémentaires. Ces filières nourrissent de surcroît la délinquance et les trafics les plus divers. L'indicateur relatif aux aidants (au sens de l'article L 622-1 du Code relatif à l'entrée, au séjour des étrangers et au droit d'asile : en particulier passeurs, employeurs, logeurs, fournisseurs de faux documents), malgré les apparences d'un indicateur d'activité, mesure une réelle performance, compte tenu de l'expertise et du travail en profondeur que nécessite le démantèlement des filières. La détection et le démantèlement de ces filières permettent  de mettre un terme, sur la durée, à l'immigration irrégulière. Cette mission implique la mise en place d'une véritable police de l'immigration. Tel est précisément l'objectif de la circulaire ministérielle du 23 août 2005 qui renforce l'organisation opérationnelle de lutte contre l'immigration irrégulière et accentue la coordination entre les services territoriaux et les services spécialisés. Elle a permis à la fin de l'année 2005 et dans le courant de l'année 2006, au sein de la direction centrale de la police aux frontières (DCPAF), la création de nouvelles antennes de brigades mobiles de recherche zonales spécialisées dans des missions de recherche et d'investigation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p034-t154 pages=34 -->
 - **Titre** : INDICATEUR 8.1 : Coût moyen d’une rétention en centre de rétention administrative POLICE
@@ -756,7 +730,6 @@ Précisions méthodologiques : Sont comptabilisés les étrangers effectivement 
 Précisions méthodologiques : Données de l’état 4001 (DCPJ) et de la base de données PAFISA 2 (DCPAF). L’index 70 de l’état 4001 enregistre uniquement le nombre de procédures, quel que soit le nombre de personnes mises en cause (au moins une personne par procédure) ; la base PAFISA 2 enregistre le nombre de personnes interpellées. Pour approcher au plus près le nombre d’aidants interpellés, il convient de comptabiliser les interpellations réalisées par la PAF et enregistrées dans la base PAFISA 2 et d’y ajouter le nombre de procédures réalisées par les autres services de police et obtenu, par déduction (nombre de procédures police – nombre de procédures PAF), à partir de l’état 4001. Sources des données : DCPAF, DCPJ.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 35 -->
 
 <!-- tableau id=p035-t155 pages=35 -->
 - **Titre** : INDICATEUR 8.4 : Taux de remise en liberté de personnes placées en rétention administrative par le juge des libertés et de la détention (JLD) pour vice de procédure imputable aux services de police
@@ -785,7 +758,6 @@ Le taux d’élucidation des crimes et délits est un indicateur de l’activit�
 Précisions méthodologiques : Les prévisions des taux d’élucidation des 4 grandes catégories d’infractions ont été calculées sur la base d’une part constante des catégories dans l’ensemble des faits constatés et d’une répartition également constante des taux d’élucidation des catégories concernées dans le taux global d’élucidation. Il convient, pour une analyse pertinente du taux d’élucidation, de rappeler qu’un fait constaté en 2007 ne sera pas systématiquement élucidé la même année mais peut s’intégrer dans le taux d’élucidation de l’année suivante. Source des données : la collecte des données, réalisée au niveau de chaque direction active de la police nationale, est centralisée par la direction centrale de la police judiciaire (DCPJ) et fait l’objet d’une restitution mensuelle, semestrielle et annuelle. Le taux d’élucidation en zone police s’établissait en 2005 globalement à 30,39% et, détaillé par catégories de la délinquance, à 12,37% pour les vols, 51,37% pour les escroqueries et infractions économiques et financières, 51,96% pour les violences contre les personnes et 46,13% pour les autres infractions dont les stupéfiants.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p036-t154 pages=36 -->
 - **Titre** : INDICATEUR 9.2 : Taux d’élucidation de la délinquance de voie publique
@@ -804,7 +776,6 @@ L’objectif est d’offrir aux services de police les meilleures conditions de 
 - le taux d’indisponibilité (moyenne, par trimestre, du nombre de jours d’indisponibilité d’un véhicule c’est-à-dire d’immobilisation avec prêt d’un véhicule de remplacement). L’amélioration de la disponibilité des véhicules est recherchée à travers l’amélioration de la productivité des ateliers des SGAP (un des moyens étant la certification “ QUALICERT ” des structures), la mutualisation interservices des moyens d’entretien et de réparation automobile, en particulier avec la gendarmerie nationale, enfin, quand il est économiquement avantageux, le recours à l’externalisation de l’entretien. L’indicateur Pourcentage du montant de l’action 6 par rapport au montant total du programme est un indicateur de tendance. L’objectif recherché dans un premier temps est de répartir dans les autres actions l’ensemble des moyens qui s’y rattachent et de ne conserver dans l’action soutien que les activités transversales. La stabilisation du périmètre de l’action 6 permettra, par la suite, d’axer l’indicateur sur l’efficience de gestion de l’action.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 37 -->
 
 <!-- tableau id=p037-t154 pages=37 -->
 - **Titre** : INDICATEUR 10.1 : Taux de réalisation des formations institutionnelles prioritaires
@@ -848,7 +819,6 @@ Précisions méthodologiques : Ces deux sous-indicateurs sont nationaux et font 
 Précisions méthodologiques : Les versements effectués au titre des retraites ne sont pas pris en compte. L’écart entre 2005 et 2006 s’explique par la mise en place du nouveau périmètre méthodologique qui retient les seules activités transversales. L’objectif recherché dans un premier temps, avec la mise en œuvre de la comptabilité analytique, est de répartir dans les autres actions l’ensemble des moyens qui s’y rattachent et de ne conserver dans l’action soutien que les activités transversales. La stabilisation du périmètre de l’action 6 permettra, par la suite, d’axer l’indicateur sur l’efficience de gestion de l’action. Source des données : DAPN.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -896,7 +866,6 @@ Le programme comprend 149 965 ETPT, répartis dans sept catégories par métier 
 - la catégorie "hauts fonctionnaires de police, corps de conception et de direction, corps de commandement", qui regroupe les personnels actifs de la police nationale relevant du corps de commandement (officiers de police), du corps de conception et de direction (commissaires de police) et les fonctionnaires nommés sur des emplois de contrôleurs généraux, inspecteurs généraux ou directeurs des services actifs de police ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 39 -->
 
 - la catégorie "corps d'encadrement et d'application" de la police nationale (gradés et gardiens de la paix), dont tous les fonctionnaires ont le statut actif ;
 
@@ -927,7 +896,6 @@ Le programme comprend 149 965 ETPT, répartis dans sept catégories par métier 
 Le tableau qui suit retrace les départs à la retraite constatés entre 2002 et 2005 et une estimation des départs de 2006 à 2012 pour les trois corps actifs de la Police nationale (conception et direction ; commandement ; encadrement et application). Les prévisions portant sur la période 2006-2012 prennent en compte les possibilités de départs anticipés dont bénéficient les fonctionnaires de ces corps (à partir de 50 ans dans certaines conditions).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Evolution des retraites par corps
 
@@ -974,7 +942,6 @@ Les prévisions d'entrées par catégorie pour le programme “ Police nationale
 - personnels administratifs : 880 entrées dont 268 entrées nettes suite à la transformation d'emplois de personnels actifs de la police nationale en application de la réforme des corps et carrières ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 41 -->
 
 - personnels techniques : 280 entrées assurant le remplacement des départs et les recrutements nets résultant de l’application de la LOPSI et de la réforme des corps et carrières ;
 
@@ -1003,7 +970,6 @@ Une enveloppe de 47,38 M€ est prévue pour le programme au titre des mesures s
 - de la politique gouvernementale de promotion de l’égalité des chances. Contribution majeure de la police nationale à la réforme de l'Etat, la réforme des corps et carrières présente sur la période 2004-2012 un caractère global : elle revêt des aspects statutaires, indiciaires et indemnitaires mais aussi des volets formation, action sociale et organisation du travail. La publication en juillet 2006 du nouveau Règlement général d'emploi de la Police nationale (RGEPN) constitue le point d'orgue de cette réforme. Il se substitue à celui publié en 1996. Dans ce cadre, les mesures statutaires prévues pour 2007 à hauteur de 31,18 M€ concernent, notamment, la poursuite du repyramidage du corps d’encadrement et d’application en faveur de l'encadrement intermédiaire (création de 2 300 postes de brigadiers, de 525 postes de brigadiers majors et de 50 responsables locaux d'unités de police) et des revalorisations indiciaires (corps de commandement et corps d’encadrement et d’application).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les mesures indemnitaires retenues pour 2007 à hauteur de 13,70 M€ visent, en particulier, à revaloriser le régime indemnitaire des personnels administratifs, techniques et scientifiques pour 3,50 M€, à augmenter le nombre de bénéficiaires de la prime dite « Officier de Police Judiciaire 16 » (versée aux agents du corps d’encadrement et d’application bénéficiant de l’habilitation d’officier de police judiciaire) pour 1,80 M€ ainsi qu’à accroître une nouvelle fois la dotation consacrée à la prime de résultats exceptionnels (5 M€) qui atteint 20 M€ en 2007. Ces mesures concerneront les effectifs du programme Police nationale ainsi que les personnels de la police nationale rattachés aux autres programmes du ministère de l’intérieur et de l’aménagement du territoire. Par ailleurs, le coût des réformes statutaires décidées par l’accord du 25 janvier 2006 sur l’amélioration des carrières dans la fonction publique s’élèvera à 2,50 M€.
 
@@ -1058,7 +1024,6 @@ Les pyramides des âges des fonctionnaires actifs, d’une part, et des personne
 61
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 43 -->
 
 Pyramide des âges des personnels administratifs, techniques et scientifiques de la Police nationale (au 1er janvier 2006)
 
@@ -1135,7 +1100,6 @@ Administratifs
 La ventilation par action des ETPT inscrits au programme “ Police nationale ” est fondée à titre principal sur les restitutions des systèmes de suivi de l’activité opérationnelle des services. La main courante informatisée est déployée dans les services de la sécurité publique et de la préfecture de police tandis que les compagnies républicaines de sécurité renseignent la base WinSG. La prévision 2007 prolonge les tendances constatées au cours du 1er semestre 2006. Deux actions notamment voient leur part relative augmenter. La progression de l’action 4 “ Police des étrangers et sûreté des transports internationaux ” traduit la mobilisation des forces de police autour de la priorité gouvernementale en matière de police de l’immigration et en particulier de lutte contre l’immigration irrégulière (ouverture de places en centres de rétention administrative, effets des créations en 2006 d'antennes de brigades mobiles de recherche de la PAF et de nouvelles directions départementales). Le renforcement de l’action 5 “ Police judiciaire et concours à la justice ” découle de la priorité accordée par la LOPSI à l’action judiciaire. L’augmentation de la part des effectifs qui se consacrent à cette action traduit l’effectivité de la croissance du nombre « d’OPJ 16 » dans la Police nationale (24 546 policiers « OPJ 16 » de droit ou habilitables en 2007 au lieu de 19 800 en 2002) et les renforcements dont bénéficient d’année en année la police technique et scientifique ou l’investigation (création de nouveaux offices de police judiciaire, mise en place des sûretés départementales).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Evolution des O.P.J entre 1999 et 2007
 
@@ -1168,7 +1132,6 @@ Les prestations sociales (congés de fin d’activité, congés longue durée, a
 Dans le cadre de la loi d’orientation et de programmation sur la sécurité intérieure du 29 août 2002 (LOPSI) et de la politique du ministère en matière de modernisation, le programme “ Police nationale ” développe plusieurs grands projets.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 45 -->
 
 ## ACROPOL (60,61 M€ en AE et 113,71 M€ en CP)
 
@@ -1187,7 +1150,6 @@ L'année 2007 sera celle de l'achèvement du déploiement du réseau ACROPOL de 
 Les salles d'information et de commandement de la Police nationale, conçues à l'origine comme une concentration de moyens de transmission, doivent se transformer en véritables organes de commandement pour l'accomplissement des missions de police et devenir des centres d'information et de commandement, constitués d'un centre opérationnel de commandement centralisé, d'un centre d'accueil et de traitement des appels d'urgence et d'un centre d'analyse de l'information opérationnelle. L’enjeu de ce projet est de donner aux forces de police (sécurité publique, police aux frontières, compagnies républicaines de sécurité) les outils modernes nécessaires à une gestion optimale des interventions et des ressources sur le terrain (appels 17, cartographie, radiolocalisation, interfaces radio, vidéo, enregistreur et alarmes). Une première étude a permis d’identifier 135 sites devant être équipés du système d’information (un par département pour la sécurité publique, ponctuellement pour la police aux frontières et les CRS). Un marché a été notifié, dont le lot 1 concerne une trentaine de sites. Le site pilote a été mis en place à Lyon en juin 2006 et le déploiement a commencé en septembre 2006. Il est prévu un déploiement de 8 à 10 sites dès 2006.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 En 2007, une vingtaine de départements devra être équipée (500 000 € environ par site, soit 10 M€), afin d’atteindre au moins 25 départements équipés fin 2007. Sont également prévus en 2007 des crédits pour des travaux de mise en conformité technique des sites (1,6 M€) et des crédits de maintenance (100 000 € pour la cartographie, le matériel, le logiciel). Le déploiement national devrait être terminé à l’horizon de fin 2009, après renouvellement du marché en 2007. Le projet est rattaché à l’action 6 “ Commandement, ressources humaines et logistique ”. Il est doté en 2007 de 22 135 000 € en AE et de 15 835 000 € en CP.
 
@@ -1223,7 +1185,6 @@ L'année 2007 est celle de la cinquième et dernière tranche de programmation d
 Elément essentiel du passage de la culture de l’aveu à la culture de la preuve, le FNAEG a fait l’objet d’une présentation détaillée au PAP 2006. Sa montée en puissance se poursuit puisque, alors qu'il ne comptait qu'un peu moins de 1 000 fiches début 2002, le FNAEG gère actuellement plus de 220 000 profils. Le nombre d'affaires résolues grâce à lui est passé de 3 avant mai 2002 à 2 647 en mai 2006.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 47 -->
 
 En 2006,  la création de l'INPS, établissement public administratif, est devenue effective et a entraîné le transfert  à cet établissement d'une partie des crédits consacrés par la police judiciaire au FNAEG. Au plan opérationnel, une nouvelle chaîne de génotypage est mise en service à Lyon depuis septembre 2006, un nouveau marché triennal a été notifié pour l’acquisition de kits de prélèvement et la consultation et l'alimentation des données du fichier par les officiers de police judiciaire sont désormais possibles par le biais d'une nouvelle application, plus performante. Les crédits concernant le FNAEG sont répartis entre l'action 6 “ Commandement, ressources humaines et logistique ” pour une part du budget des systèmes d'information et de communication et l'action 5 "Police judiciaire et coopération judiciaire internationale" pour une part de la subvention à l'INPS et une part du budget de la sous-direction de la police technique et scientifique de la police judiciaire. En 2007, l'amélioration des performances techniques du fichier sera poursuivie grâce à la numérisation des échanges entre les laboratoires et le fichier. Les crédits qui y seront consacrés seront de 3,07 M€ en AE et 1,27 M€ en CP au titre du développement et de la maintenance informatique du fichier. Les équipements du FNAEG ayant déjà été financés, le coût du FNAEG pour l'année 2007 correspondra essentiellement à des dépenses de fonctionnement, en hausse du fait de l'augmentation de l'activité et de la mise en service de la nouvelle chaîne de génotypage. Ainsi, les prévisions de consommation de l'INPS au titre de l'activité d'analyse génétique des laboratoires pour le FNAEG aboutissent pour 2006 à un montant de 3,89 M€. On estime de 1 à 1,5 M€ le surcoût occasionné par la mise en service de la chaîne de génotype de masse de Lyon. Le coût complet du FNAEG (hors masse salariale) en 2007, bien qu'il soit difficilement prévisible puisque dépendant étroitement de l'activité des services de gendarmerie, de police et des magistrats, pourrait donc se situer dans une fourchette de 6 M€ à 6,7 M€.
 
@@ -1236,12 +1197,10 @@ ARIANE (Application de Rapprochements, d’Identifications et d’Analyses pour 
 DIALOGUE est le système d’information en ressources humaines (SIRH) de la Police nationale. Déployé en 2003, il facilite la gestion administrative et la pré-liquidation de la paie de 150 000 fonctionnaires gérés par la DAPN, les secrétariats généraux pour l’administration de la police (SGAP) et les services administratifs et techniques de la Police (SATP). Il comprend un infocentre qui permet des restitutions en effectifs et en masse salariale conformes aux besoins induits par la LOLF. L’ensemble des services locaux de police, soit plusieurs milliers de sites répartis sur tout le territoire national, ont accès depuis le 1er semestre 2006 via la technologie Internet à l’outil DIALOGUE. Une simplification des procédures de gestion en est attendue. L'audit de modernisation conduit dans tous les ministères en 2006 sur le thème de la "gestion administrative et de la paye"  a pris la mesure de la place qu'occupe DIALOGUE dans la gestion des personnels de la Police nationale. En 2007, le SIRH verra des fonctionnalités nouvelles concerner la formation continue des fonctionnaires. Des travaux seront également engagés pour préparer l'interfaçage entre DIALOGUE et le dispositif GEOPOL de gestion des temps de travail. Le processus DIAGORA visant à faire de DIALOGUE le SIRH unique du ministère de l’intérieur sera par ailleurs poursuivi en 2007.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Développé par la DAPN, le projet figure à l’action 6 “ Commandement, ressources humaines et logistique ”. Il est doté en 2007 de 0,5 M€ d’AE et 2 M€ de CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 49 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1273,7 +1232,6 @@ Les activités qui contribuent à l’action 1 “Ordre public et protection de 
 Les crédits de fonctionnement de l’action 1 couvrent les dépenses de fonctionnement et d’équipement liées à l’activité des agents concourant à l’action (loyers, fluides, véhicules, carburants, déplacements, travaux d’aménagement et travaux d’entretien, informatique, etc.). Ces crédits se montent à 90 945 392 € d’autorisations d’engagement et de crédits de paiement, soit 7,94 % du total des crédits de paiement du programme “ Police nationale ” hors titre 2.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## Fonction “ maintien de l’ordre et protection spécialisée ” (50,36 M€ en AE=CP)
 
@@ -1292,7 +1250,6 @@ Dotée de 50 363 712 € en AE et en CP, la fonction "maintien de l'ordre et pro
 Sur cette action sont imputés des crédits d’investissement spécifiques pour le renouvellement du parc automobile lourd de la Police nationale à hauteur de 14 000 000 € en AE et en CP, soit 1,22 % du total des crédits de paiement du programme “ Police nationale ” hors titre 2. La répartition précise de cette dotation interviendra à l'issue d'un dialogue de gestion avec les services concernés, mais elle sera destinée essentiellement au renouvellement des moyens mobiles des CRS, principal service de la Police nationale à détenir un parc lourd. Pour les CRS, ces crédits devraient permettre de poursuivre le renouvellement des 140 fourgons de reconnaissance, dont le coût unitaire moyen s'établit à 60 000 €, et des camions de matériels, au coût unitaire moyen de 74 000 €, et enfin de lancer une première tranche de renouvellement des cars de brigade. Par ailleurs il est prévu d'acquérir des engins lanceurs d'eau de moyenne capacité et des fourgons de dispersion pour la préfecture de police. ACTION n° 02 : Sécurité et paix publiques
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 51 -->
 
 <!-- tableau id=p051-t202 pages=51 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -1334,7 +1291,6 @@ La fonction "lutte contre la délinquance générale" est chiffrée à 128 695 5
 - d'autre part, les dépenses d'hébergement des CRS calculées par référence au nombre de nuitées CRS réalisées par an pour cette action multipliées par le coût journalier d'une nuitée (soit 2900 € en moyenne pour une compagnie de 90 fonctionnaires).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Le ratio moyen qui prend en compte ces deux éléments est de 2 437 € par agent (sur la base de 52 809 ETPT). A titre d'illustration de la méthode de budgétisation suivie, les principaux coûts moyens pour les services de sécurité publique – sur la base d'une reconduction des coûts constatés en 2006 – sont les suivants :
 
@@ -1368,7 +1324,6 @@ L’action 3 “ Sécurité routière ” emploie 11 245 ETPT. Ces effectifs son
 Les crédits de fonctionnement de l’action 3 “ Sécurité routière ” couvrent les dépenses de fonctionnement et d’équipement liées à l’activité des agents concourant à l’action (loyers, fluides, véhicules, carburants, déplacements, travaux d’aménagement et travaux d’entretien, informatique,…). Ces crédits s’établissent à 32 520 540 € d’autorisations d’engagement et de crédits de paiement, soit 2,84 % du total des crédits de paiement du programme “ Police Nationale ” hors titre 2. Les déterminants de la dépense sont les ETPT des services concourant à l'action (CRS, préfecture de police, sécurité publique) valorisés par les coûts moyens par agent constatés en 2006 pour chacun de ces services, auxquels ont été ajoutées les dépenses d'hébergement des CRS calculées par référence au nombre de nuitées CRS réalisées par an au prorata de l'activité de sécurité routière multipliées par le coût journalier d'une nuitée (soit 2900 € en moyenne pour une compagnie de 90 fonctionnaires).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 53 -->
 
 Le ratio moyen est alors de 2 892 € par ETPT. Les ratios moyens de fonctionnement par agent et par service sont ceux qui sont retracés dans les actions 1 et 2. ACTION n° 04 : Police des étrangers et sûreté des transports internationaux
 
@@ -1412,7 +1367,6 @@ Roissy le Bourget, CRS, préfecture de police, sécurité publique) valorisés p
 - renouvellement, maintenance et carburants parc automobile : 716 €
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - loyers : 609 € - travaux d'aménagement et travaux d'entretien (TATE) : 90 € - matériels opérationnels et autres matériels techniques : 104 € - coût énergétique : 175 € - équipement informatique : 76 € - dépenses téléphoniques : 373 € - frais de déplacement : 342 € - fournitures administratives : 264 € La hausse importante par rapport à 2006 du ratio du montant des loyers par agent (+150%) découle de la forte revalorisation des loyers des locaux et parkings des PAF de Roissy et d'Orly suite au changement de statut d'Aéroports de Paris (ADP) qui a nécessité la signature d'une nouvelle convention d'occupation des sols. Le fonctionnement de la PAF Roissy a fait l'objet d'un audit interministériel de modernisation fin 2005. La plupart des préconisations émises par l'IGF et l'IGA ont été mises en œuvre ou sont en voie de l'être. Sur les aspects opérationnels, la réorganisation du service est intervenue avec notamment la création par redéploiement, d’une unité judiciaire et le renforcement de la coordination avec les autres services de l’Etat (douanes et gendarmerie). La police nationale s’est également attachée à mettre en œuvre, dans la mesure du possible et pour ce qui concerne le budget de la police nationale, les recommandations relatives aux économies budgétaires : le marché multi-services lié aux prestations hôtelières de la ZAPI de Roissy, qui permet d’adapter le volume des prestations payées au nombre effectif de personnes placées, devrait permettre une économie d’environ 3,6 M€ sur la période 2006-2008, soit un coût inférieur de 30% au marché couvrant la période 2003-2005. D’autres actions de rationalisation de la dépense ont été lancées, notamment en ce qui concerne le marché d’interprétariat, dont le coût a doublé lors de son renouvellement en mars 2006. La préparation d’un nouveau marché avec un allotissement différent est en cours, pour une entrée en vigueur prévue en mars 2007.
 
@@ -1429,7 +1383,6 @@ L'objectif gouvernemental de 28 000 reconduites (métropole uniquement) en 2007 
 - dépenses des CRA dont la gestion hôtelière est transférée du ministère de la justice en 2007, 18 000 000 € en AE et 6 000 000 € en CP ; le montant d'AE comprend 12 000 000 € destinés à couvrir les engagements pluriannuels. Conformément à la décision prise par le Comité Interministériel de Contrôle de l'Immigration (CICI), l'administration pénitentiaire transfère à la police nationale en 2007 la gestion hôtelière de 7 CRA (Bordeaux, Lyon, Nantes, Nice, Paris-Cité, Sète, Vincennes) après le transfert dès 2006 de ceux de Marseille-Le Canet, Toulouse 1 et 2 et Lille 1 et 2. Le montant de crédits transférés est de 2 770 497 € en AE et en CP, pour un coût pour la police nationale de 6 000 000 € de CP, dans la mesure où les prestations hôtelières seront externalisées par la police nationale et où certains des centres concernés font l'objet d'extensions (préconisations de l'audit de modernisation réalisé fin 2005). Cette dotation inclut également les frais d'éloignement des étrangers en situation irrégulière, pour un montant de 50 428 000 € en AE et en CP, obtenu en appliquant à l'objectif de 28 000 éloignements le coût unitaire de 1 801 €. Les services de la police aux frontières s'attacheront à engager des actions de réduction des coûts de reconduites (essentiellement sur les billets d'avion, de train ou de bateau) notamment par la recherche d'opérations groupées avec les partenaires européens. Ainsi, en juillet 2006, 22 vols groupés avaient déjà eu lieu, dont 14 organisés par la France, et 8 par d'autres Etats membres (Espagne, Pays-Bas, Royaume-Uni et Autriche).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 55 -->
 
 <!-- tableau id=p055-t141 pages=55 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1465,7 +1418,6 @@ Les crédits d'investissement de l’action 4 “ Police des étrangers et sûre
 L’action 5 “ Police judiciaire et concours à la justice ” emploie 40 302 ETPT sur des missions d'investigations, d'enquêtes et de recherche, de coopération internationale en matière judiciaire et de police technique et scientifique. Par convention, la totalité des effectifs de la direction centrale de la police judiciaire (DCPJ) et de la direction de la police judiciaire de la préfecture de police sont affectés à cette action. Une partie des effectifs de la direction centrale de la sécurité publique (DCSP) et des autres directions de la préfecture de police contribue également à cette action, sur la base des restitutions de la main courante informatisée. Figurent également sur cette action à hauteur de 528 ETPT les effectifs affectés à l'Institut National de Police Scientifique (INPS), établissement public administratif mis en place en 2005 et érigé en opérateur au PLF 2007.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1495,7 +1447,6 @@ Cette fonction a comme inducteur de coût les ETPT des services concourant à l'
 - renouvellement, maintenance et carburants parc automobile : 1 757 € - loyers : 254 € - TATE : 304 € - matériels opérationnels et autres matériels techniques : 1 984 € - coût énergétique : 231 € - équipement informatique : 244 € - dépenses téléphoniques : 624 € - frais de déplacement : 848 €
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 57 -->
 
 - fournitures administratives : 472 € ACTION n° 06 : Commandement, ressources humaines et logistique
 
@@ -1544,7 +1495,6 @@ Les crédits de fonctionnement de l’action 6 “ Commandement, ressources huma
 - la formation et l'action sociale. Les crédits de l’action 6 - investissement, fonctionnement et intervention confondus - se montent à 783 863 894 € en AE et 561 286 061 € en crédits de paiement, soit 49,02 % du total des crédits de paiement du programme “ Police nationale ” hors titre 2.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les crédits de titre 3 de l’action s’élèvent à 553 017 006 € en autorisations d’engagement (dont 245 369 286 € d’AE destinés à la couverture des engagements pluriannuels du ministère) et 316 365 482 € en crédits de paiement.
 
@@ -1565,7 +1515,6 @@ M€ d’AE et 51,37 M€ de CP (équipement des élèves, renouvellement de l�
 La fonction "formation des personnels de police" est dotée à hauteur de 53 898 191 € en AE et CP. Elle comprend une subvention pour charge de service public versée à l'école nationale supérieure de la police (ENSP), opérateur de formation pour un montant de 2 176 339 € en AE et CP et des crédits permettant de financer les formations initiales et continues des personnels et agents relevant du programme “ Police nationale ” ainsi que les budgets des écoles de formation pour un total de 51 721 852 €. Les dépenses de fonctionnement des écoles sont déterminées en multipliant le nombre d'élèves par la durée moyenne de formation et par le coût moyen d'une journée pour un agent en structure de formation. Pour l'exercice 2007, le besoin s'établit à 33 102 272 €, soit 1 175 470 jours-formation-fonctionnaires au coût unitaire de 28 €. Par ailleurs, la poursuite de l'effort en formation initiale et continue suscite un besoin évalué à 17 568 984 €. Conformément au schéma directeur (2003-2007) de formation de la police nationale, la professionnalisation des personnels de la police nationale suppose que soient poursuivies les actions de formation répondant aux besoins spécialisés ou spécifiques des directions et services, ainsi qu’à l’accompagnement de la mise en œuvre des programmes nationaux d’équipement. Les principaux domaines concernent la lutte contre le terrorisme, les violences aux personnes, la cybercriminalité, l’insécurité routière, les violences urbaines, l’économie souterraine, les formations à la communication, à l’hygiène et à la sécurité, au contrôle de gestion, à l’accueil du public et à l’assistance aux victimes, au renseignement. L’année 2007 voit également la mise en place des nouvelles formations à caractère statutaire prévues par la réforme des corps et carrières de la Police nationale. Ainsi, la formation continue des personnels requiert 616 200 jours de formation, à réaliser au coût moyen unitaire de 21,93 €, soit un montant de 13 513 266 €. Quant au coût de la formation initiale, il s'élève à 4 055 718 €. Il prend en compte la forte incorporation prévue en décembre 2006 dont l'alternance se déroulera en 2007 et des formations plus longues des personnels administratifs, techniques et scientifiques. Enfin, dans la mesure où ces éléments de justification sont des prévisions et que le coût total de la formation risque d'être supérieur en raison des besoins non prévus, 1,050 M€ a été prévu en fonction des demandes institutionnelles en cours de finalisation comme le dispositif de formation ARDOISE. Il convient enfin de signaler que les recherches d'économies structurelles, particulièrement actives pour les services de formation puisqu'à ce titre ont été fermés en 2006 les centres de formation de la police d'Aubière et de Mulhouse, seront poursuivies en 2007.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 59 -->
 
 ## Dépenses d’action sociale (6,650 M€ en AE=CP)
 
@@ -1592,7 +1541,6 @@ A l’exception de certains types de dépenses (câblage,…), la logique de pro
 A titre liminaire, il est précisé qu'une partie des dépenses d'informatique est présentée dans les crédits de l'action 4, dans la mesure où les projets concernés contribuent à la lutte contre l'immigration irrégulière et au contrôle des frontières.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Le programme "ACROPOL" doté de 60,605 M€ d’AE et de 113,709 M€ de CP, fait l’objet d’une présentation dans la partie consacrée aux “ grands projets transversaux ”. Les crédits "systèmes d'information et de communication hors ACROPOL" sont de :
 
@@ -1641,7 +1589,6 @@ Programmées dans le cadre de la LOPSI qui a défini plusieurs priorités pour l
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 61 -->
 
 Au-delà des 4,241 M€ de CP correspondants à ACROPOL souterrain présentés dans les grands projets transversaux, les crédits d’intervention de l’action 6 couvrent les subventions réglementaires aux organisations syndicales et associations de la police nationale pour un montant de 3 048 980 € et la contribution de l'État au budget spécial de la préfecture de police. La contribution au budget spécial de la préfecture de police s'élève globalement à 22 109 575 € dont :
 
@@ -1660,7 +1607,6 @@ Au-delà des 4,241 M€ de CP correspondants à ACROPOL souterrain présentés d
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -1685,7 +1631,6 @@ Au-delà des 4,241 M€ de CP correspondants à ACROPOL souterrain présentés d
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 176 Police nationale 63 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1727,7 +1672,6 @@ Le financement de l’État permet la réalisation par l’ENSP des missions de 
 Les ressources propres de l'établissement progressent grâce au développement et l'organisation de formations payantes au profit d'organismes publics (La Poste, la SNCF), de collectivités territoriales pour la formation des élus, d'organismes internationaux comme Interpol, Europol, le Collège européen de police et l'Union européenne.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p064-t146 pages=64 -->
 - **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
@@ -1769,7 +1713,6 @@ L'Institut national de police scientifique (INPS), créé par l'article 58 de la
 - Contribuer à la coordination des recherches menées par les laboratoires de police scientifique tant sur le plan national qu'à l'échelle européenne et internationale et soutenir les innovations techniques françaises et leur promotion à l'étranger ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 176 Police nationale 65 -->
 
 - Contribuer à l'élaboration et à la mise en œuvre d'accords de coopération internationale en matière de police technique et scientifique ;
 
@@ -1818,7 +1761,6 @@ L'année 2007 sera notamment marquée par le fonctionnement en année pleine de 
 Le renforcement de l'INPS constitue une des priorités de la loi d'orientation et de programmation de la sécurité intérieure d'août 2002. En juin 2006, il comptait plus de 525 fonctionnaires, le plus souvent appartenant aux corps scientifiques de la police nationale, au lieu de 460 fin 2004.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1909,7 +1851,6 @@ CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 176 Police nationale 67 -->
 
 <!-- tableau id=p067-t184 pages=67 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1945,7 +1886,6 @@ Présentation de l'action soutien du programme Police nationale. L'action « Com
 - la sous-action « Commandement, études et coopération internationale » regroupe les fonctions d'état-major (commandement, organisation des services, prospective) et les activités de coopération internationale (hors domaine judiciaire qui relève de l’action "Police judiciaire et concours à la justice") dont le Service de coopération technique Internationale de Police (SCTIP) assure la coordination. Cette sous-action inclut les activités du cabinet du directeur général de la police nationale, de l'inspection générale de la police nationale (IGPN) et de l'inspection générale des services (IGS) (audits, études et procédures disciplinaires).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 ANALYSE DES COÛTS PLF 2007 -->
 
 Activités concernées : activités d'administration centrale et de commandement non imputables à une action opérationnelle (organisation de l'institution et des services, études et prospective, transmissions) ; relations de la police nationale avec les autres administrations nationales et internationales, contacts avec les élus locaux. Finalité recherchée : Optimiser l'emploi des ressources au bénéfice des missions opérationnelles des services de police ; faire connaître la police en promouvant son image et en favorisant ses recrutements.
 
@@ -1968,7 +1908,6 @@ Activités concernées : activités d'administration centrale et de commandement
 - les crédits de masse salariale des agents assurant des fonctions relatives à la politique immobilière de la police nationale sont déversés sur les actions de politique publique par application de la clé d’objectif 2007 des services de la police nationale. Les crédits des autres titres (hors CRA) sont répartis entre actions au prorata des surfaces par services ou directions, puis par action de rattachement. Pour les services ou directions pluri-actions, la répartition est opérée à partir de la clé d’objectifs qui leur est applicable pour 2007. Les crédits immobiliers des centres de rétention administrative ne sont pas compris, ces derniers figurant directement dans l’action «Police des étrangers et sûreté des transports internationaux ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 176 Police nationale 69 -->
 
 ## LES FONCTIONS DE SOUTIEN
 
@@ -1979,7 +1918,6 @@ Le programme « Police nationale » assure une fonction de soutien en matière d
 - « Administration territoriale », - « Conduite et pilotage des politiques de l’intérieur », - « Vie politique, cultuelle et associative », - « Concours spécifiques et administration », - « Interventions des services opérationnels », - « Coordination des moyens de secours ». Les crédits sont ventilés entre ces programmes au prorata des effectifs concernés. Reversement du programme spécifique de soutien. Le ministère de l’intérieur et de l’aménagement du territoire est doté d’un programme de soutien, intitulé « Conduite et pilotage des politiques de l’intérieur » (CPPI). Ce programme regroupe les fonctions de soutien transversales, c’est-à-dire exercées au bénéfice d’au moins deux programmes. Le programme « Police nationale » reçoit, par imputation directe, les crédits immobiliers destinés au pôle du renseignement, sa part des crédits relatifs aux systèmes d’information et aux contentieux ainsi qu’un déversement représentatif de la plus grande partie des dépenses de l’INHES. Il bénéficie, de surcroît, d’un reversement du programme CPPI, au prorata de ses effectifs sur chacune de ses cinq premières actions.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 Gendarmerie nationale Programme n° 152 71 -->
 
 ## PROGRAMME 152
 
@@ -1997,7 +1935,6 @@ Le programme « Police nationale » assure une fonction de soutien en matière d
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2018,7 +1955,6 @@ La gendarmerie nationale, force de sécurité à statut militaire, assure la sé
 - les formations spécialisées comme la garde républicaine, la gendarmerie maritime, la gendarmerie de l’air, la gendarmerie des transports aériens, la gendarmerie de l’armement. La stratégie, définie conjointement avec la police nationale (« Renforcer la lutte contre l’insécurité en optimisant l’allocation des ressources»), reflète la volonté de consolider et de renforcer la sécurité des personnes et des biens. Celle-ci s’appuie sur le maintien ou la recherche permanente d’une plus grande efficacité de l’institution dans le respect des orientations politiques définies dans la LOPSI. La stratégie est assortie d’indicateurs qui permettent de comparer les résultats aux objectifs. Pour optimiser pleinement les moyens mis à la disposition de la gendarmerie, son directeur général s'appuiera sur une démarche de pilotage et sur le dialogue de gestion instauré depuis trois ans avec les régions. Ce dialogue de gestion a été considérablement renforcé à l’occasion de la réforme du commandement territorial et de la mise en œuvre de la LOLF. Il s’agit de déterminer des cibles cohérentes avec les priorités gouvernementales et les politiques transversales comme la sécurité routière, la politique de la ville ou le développement de l’outre-mer. Le projet de performances de la gendarmerie est décliné jusqu’à l’échelon départemental sous la forme d’un programme d’action. Il comprend des actions structurées dont l’objectif est d’assurer la meilleure réponse de la gendarmerie aux missions qui lui sont confiées.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 152 Gendarmerie nationale 73 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2067,7 +2003,6 @@ La gendarmerie nationale, force de sécurité à statut militaire, assure la sé
 - INDICATEUR 11.1 : Nombre de jours OPEX/nombre de jours au total
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gendarmerie nationale Programme n° 152 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -2100,7 +2035,6 @@ La gendarmerie nationale, force de sécurité à statut militaire, assure la sé
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 152 Gendarmerie nationale 75 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2131,7 +2065,6 @@ La gendarmerie nationale, force de sécurité à statut militaire, assure la sé
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gendarmerie nationale Programme n° 152 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p076-t237 pages=76 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2155,7 +2088,6 @@ La gendarmerie nationale, force de sécurité à statut militaire, assure la sé
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 152 Gendarmerie nationale 77 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2171,7 +2103,6 @@ La gendarmerie nationale, force de sécurité à statut militaire, assure la sé
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gendarmerie nationale Programme n° 152 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2201,7 +2132,6 @@ Action n°04 (35,30%)
 Action n°05 (1,62%)
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 152 Gendarmerie nationale 79 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2220,7 +2150,6 @@ Ce programme est axé sur le cœur du métier de la gendarmerie à savoir « Vei
 [^2]: 2 Décret organique du 20 mai 1903 relatif au règlement sur l’organisation et le service de la gendarmerie.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gendarmerie nationale Programme n° 152 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -2235,7 +2164,6 @@ ACTION n° 04 : Commandement, ressources humaines et logistique
 ACTION n° 05 : Exercice des missions militaires
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 152 Gendarmerie nationale 81 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -2252,7 +2180,6 @@ L'action 1 correspond au pôle général « Ordre et sécurité publics » inté
 - Le deuxième objectif est la garantie d’un même niveau de sécurité pour tous sur l’ensemble du territoire placé sous la responsabilité de la gendarmerie. Il traduit la contrainte spécifique à l’institution qui structure son organisation et justifie la densité de son maillage territorial. En effet, la gendarmerie, en charge de la sécurité publique sur 95 % du territoire, doit gérer les espaces et les voies de communication. Cet objectif reflète le souci de proximité et de rapidité dans l’intervention qui anime les élus et la population. L’action de la GD se retrouve au travers d’indicateurs comme le nombre de faits constatés de voie publique (VP) rapporté au nombre d’heures de sécurité générale par gendarme et le taux de criminalité VP d’une part, des indicateurs relatifs à la proximité et la couverture du territoire, d’autre part. Dans le souci de maintenir le caractère généraliste de l’institution et en cohérence avec les orientations relatives à l’analyse des coûts, elle regroupe en bloc un ensemble de formations : les unités de gendarmerie départementale (groupements, compagnies, brigades, unités spécialisées du niveau régional ou zonal) et deux unités de gendarmeries spécialisées (la gendarmerie des transports aériens et la gendarmerie de l’armement).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gendarmerie nationale Programme n° 152 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 02 Sécurité routière
 
@@ -2281,7 +2208,6 @@ La gendarmerie poursuit la mise en œuvre des mesures phares de 2005 :
 - Communication et actions de prévention partenariales. Elle va mettre en œuvre de nouveaux outils de description et d’analyse de l’accidentalité. Elle va enfin renforcer la filière sécurité routière et l’expertise de ses personnels : actions de formation, amélioration des outils de communication électronique, mise en œuvre d’actions partenariales avec les autres acteurs et d’audits.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 152 Gendarmerie nationale 83 -->
 
 ## ACTION n° 03 Police judiciaire et concours à la justice
 
@@ -2298,7 +2224,6 @@ L’action 3 englobe la totalité des missions judiciaires de la gendarmerie men
 - des autres infractions (dont stupéfiants). Les faits élucidés sont ceux qui peuvent être imputés à une ou plusieurs personnes mises en cause. Les données sont recueillies au niveau des enquêtes et ne tiennent pas compte des décisions de justice ultérieures. Les indicateurs utilisés sont communs à la police et à la gendarmerie. Les faits de criminalité et de délinquance constatés par les deux forces sont enregistrés dans une nomenclature comportant 107 index. Chaque fait à comptabiliser est affecté à tel ou tel index en fonction des incriminations visées dans la procédure. Les faits constatés sont les crimes et délits, commis ou tentés, portés pour la première fois à la connaissance des services. Ils sont comptabilisés par index selon une unité de compte propre à chaque index. La nomenclature des infractions utilisées a fait l’objet de réactualisations afin de tenir compte du nouveau Code pénal et du besoin de mieux connaître certains secteurs de la criminalité et de la délinquance. Elle permet donc d’avoir une bonne connaissance de la criminalité constatée et élucidée par la gendarmerie nationale. L’analyse permanente de ces informations peut conduire, dans le respect des directives gouvernementales, la direction générale de la gendarmerie nationale ou les échelons locaux à adapter leur action en matière de lutte contre la délinquance, pour faire échec au développement des formes les plus graves ou les plus préoccupantes de criminalité.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gendarmerie nationale Programme n° 152 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 04 Commandement, ressources humaines et logistique
 
@@ -2313,12 +2238,10 @@ L’action 5 permet de prendre en compte la spécificité de l’institution en 
 - le premier objectif regroupe les missions militaires de protection et de contrôle dans lequel on retrouve, par exemple, la gendarmerie de sécurité de l’armement nucléaire ; cette gendarmerie spécialisée est en effet en charge de la mission de contrôle gouvernemental de l’arme nucléaire ; 3 Au profit des forces armées.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 152 Gendarmerie nationale 85 -->
 
 - le second est dédié à l’action de la gendarmerie hors du territoire métropolitain sous commandement militaire ou civil. L’action de la gendarmerie dans les opérations de maintien de la paix s’inscrit dans une logique de continuité au sein du dispositif mis en place par la communauté internationale. Le concept d’emploi de la gendarmerie privilégie un engagement sous forme de détachements qualifiés, capables de participer à la fois aux volets militaire et civil des opérations. S’agissant de l’exercice des missions de police, la gendarmerie est en mesure de mettre en œuvre prioritairement des capacités de substitution des polices locales dans des domaines aussi variés que la sécurité générale, le maintien de l’ordre public, la lutte contre la criminalité organisée et le contre-terrorisme notamment. En outre, la mise en œuvre de missions de contrôle, de conseil, d’inspection et de formation de forces de police en état de reconstruction est activement favorisée. L’ensemble de ces missions est conduit selon les standards ONU, repris par l’UE ou l’OSCE. La Force de gendarmerie européenne (FGE) va développer, par ses capacités de réactivité et d’adaptation au théâtre, l’ensemble des missions de police quelle que soit la chaîne de commandement désignée. Dans le cadre d’une opération interarmées, nationale ou multinationale, la participation de la gendarmerie se traduit par la mise en œuvre du schéma d’engagement prévôtal prévoyant le déploiement d’un échelon de commandement ainsi que de pelotons et de brigades en appui des forces. L'ensemble des missions confiées à ces unités dépasse toutefois le cadre prévôtal et s’intègre dans la logique des actions civilo-militaires.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2357,7 +2280,6 @@ Indicateur associé : IS 12 = Taux global d’élucidation : L’indicateur est 
 Indicateur associé : IS2 = Nombre de crimes et délits constatés en DVP : Il mesure l’évolution du niveau de la délinquance de voie publique constaté par la gendarmerie. Il doit évoluer à la baisse. Depuis 2002, la lutte contre la délinquance de voie publique a permis de faire baisser cette dernière de plus de 25%. Compte tenu des cibles de performance fixées par ailleurs, l’ambition d’une baisse de 4.64% en 2006 constitue un palier qu’il convient de consolider avec une marge d’amélioration.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 87 -->
 
 ## OBJECTIF n° 3 : Réduire les accidents-tués-blessés (objectif stratégique) (du point de vue du citoyen)
 
@@ -2391,7 +2313,6 @@ Choix des indicateurs : traduire l’efficacité de l’activité de la gendarme
 Cet indicateur met en relation l’évolution de la part de la surveillance générale dans l’activité totale sur l’évolution du nombre de faits délictueux constatés sur la voie publique. Il permet de mesurer l’impact de la présence de la gendarmerie sur la voie publique en matière de délinquance et, par là, d’évaluer l’efficacité de la prévention. L’efficacité dans la lutte contre la délinquance suppose en effet d’abord d’empêcher la commission des infractions. Elle passe aussi par l’interpellation de leurs auteurs, qui fait l’objet d’indicateurs dans l’action 3.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 A part de surveillance générale quasi constante d’une année sur l’autre, il s’agit de faire diminuer ce nombre de faits constatés par gendarme : l’action de la gendarmerie ne visant pas à faire augmenter la délinquance, mais au contraire, par une présence dissuasive sur le terrain, à la faire reculer. Cet indicateur est à analyser en corrélation avec les autres indicateurs de l’action. La garantie de sa fiabilité réside dans les constatations, en matière de délinquance, faites par l’Observatoire national de la délinquance (OND). Pour que l'action de la surveillance générale ait un impact positif sur la délinquance de la voie publique, l'indicateur doit être supérieur à un. Précisions méthodologiques : Sources des données : Service des opérations et de l’emploi (SOE). Données métropole. Explications sur la construction de l'indicateur : *  Numérateur : rapport entre la part de la surveillance générale dans l'activité totale de l'année A sur celle de l'année A – 1. * Dénominateur : rapport du nombre de faits constatés annuels des index de l'agrégat "délinquance de voie publique" (DVP) de l'année A sur celui de l'année A – 1.
 
@@ -2418,7 +2339,6 @@ Choix de l’objectif : assurer une réponse identique pour tous quel que soit l
 Cet indicateur mesure le temps d’intervention moyen entre le moment où les services sont alertés et celui où ils arrivent sur les lieux de l’intervention. Il traduit la pertinence des dispositifs mis en place et de leur mise en œuvre pour faire face aux nécessités d’intervention sur le terrain. L’indicateur doit évoluer à la baisse. Cet indicateur n’est disponible que pour les interventions de nuit car les Centres opérationnels de gendarmerie (COG) ne centralisent pas encore les appels de jour. Précisions méthodologiques : Sources des données : échelon opérationnel niveau groupement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 89 -->
 
 Explications sur la construction de l'indicateur : cet indicateur s’obtient par le calcul du pourcentage des interventions effectuées dans un délai supérieur à 30 minutes (deux fois le délai moyen).
 
@@ -2447,7 +2367,6 @@ Choix de l’objectif : cet objectif rend compte de l’action de la gendarmerie
 Cet indicateur permet de mesurer l’évolution dans le temps des déplacements des escadrons de gendarmerie mobile dans l’exécution de l’ensemble de leurs activités. La cible d’un nombre moyen annuel de jours de déplacement inférieur à 180 est un point moyen entre le seuil opérationnel acceptable et la formation collective nécessaire. Il doit évoluer à la baisse. Précisions méthodologiques : Sources des données : Service des opérations et de l’emploi (SOE) Explications sur la construction de l'indicateur : cet indicateur représente la moyenne annuelle de jours de déplacements effectués par les escadrons de gendarmerie mobile (EGM). Les prévisions relatives à cet indicateur sont délicates en raison du caractère généralement imprévisible de l’activité de la gendarmerie mobile.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p090-t143 pages=90 -->
 - **Titre** : INDICATEUR 6.2 : Taux d’emploi des EGM en ordre public
@@ -2482,7 +2401,6 @@ Les indicateurs doivent permettre de mesurer l’efficacité des politiques de p
 Cet indicateur permet de mesurer la part des contrôles positifs, c’est-à-dire débouchant sur la constatation d’une infraction, sur le total des contrôles effectués sur la route en matière d’alcoolémie. L'importance du risque lié à l'alcool, ainsi que la performance des nouveaux équipements de détection et de contrôle, militent pour une politique de contrôle de masse ; en 2005 la gendarmerie a effectué plus de 9 millions de dépistages d'alcoolémie; ce choix explique les taux obtenus.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 91 -->
 
 Dans un premier temps, l’indicateur devra évoluer à la hausse afin de rendre compte de l’efficience des ciblages. Ultérieurement, la diminution du nombre des infractions constatées reflètera, à travers l’évolution du comportement des usagers, l’efficacité de la politique suivie. Précisions méthodologiques : Sources des données : Service des opérations et de l’emploi (SOE) Explications sur la construction de l'indicateur : cet indicateur s’obtient en divisant le nombre de contrôles positifs d’alcool par le nombre de contrôle total. Cette valeur doit être mise en perspective avec l’importance du réseau routier couvert par la gendarmerie (environ 95% du réseau routier national).
 
@@ -2515,7 +2433,6 @@ Cet indicateur permet de mesurer, sur une année donnée et en tendance sur plus
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Cet indicateur permet de mesurer, sur une année donnée et en tendance sur plusieurs années, la part des contrôles positifs, c’est-à-dire débouchant sur la constatation d’une infraction, sur le total des heures personnel consacrées à l’activité sécurité routière. La notion d'heures gendarmes rend compte de la réalité de l'engagement de la gendarmerie en matière de sécurité routière. Il doit évoluer à la hausse dans un premier temps puis diminuer parallèlement à la baisse des vitesses moyennes. En 2005, la gendarmerie a constaté près d'un million d'infractions à la vitesse (hors contrôle automatisé), en métropole et outre-mer. Précisions méthodologiques : Sources des données : service des opérations et de l’emploi (SOE) Explications sur la construction de l'indicateur : cet indicateur s’obtient en divisant le nombre de contrôles positifs radar (hors contrôle automatisé) par le nombre d’heures gendarmes consacrées à l’activité sécurité routière. OBJECTIF n° 8 : Améliorer le taux d’élucidation (du point de vue du citoyen)
 
@@ -2543,7 +2460,6 @@ Cet indicateur mesure le taux d’élucidation des crimes et délits constatés 
 Cet indicateur mesure le taux d’élucidation des crimes et délits constatés en matière de délinquance de voie publique. Il traduit la performance obtenue en matière de recherche et de mise en cause des auteurs de crimes et délits. Il doit évoluer à la hausse. Précisions méthodologiques : Sources des données : direction générale de la gendarmerie nationale (Service des opérations et de l’emploi)
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 93 -->
 
 Explications sur la construction de l'indicateur : cet indicateur s’obtient en divisant le nombre de faits élucidés de voie publique par le nombre de faits constatés de voie publique x 100. OBJECTIF n°9 : Optimiser l’emploi des moyens et des personnels (du point de vue du citoyen et du contribuable)
 
@@ -2581,7 +2497,6 @@ L’indicateur permet de rendre compte du pourcentage de véhicules disponibles 
 L'indicateur permet d'apprécier la rigueur dans la gestion des logements vacants. Cet indicateur prend en compte les logements dits "structurellement vacants" consécutivement aux réorganisations territoriales et aux redéploiements Police-Gendarmerie. Il doit évoluer à la baisse. Précisions méthodologiques
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Source de données : Direction générale de la gendarmerie nationale (service des plans et moyens). Mode de calcul : nombre de logements en casernes vacants plus de 24 heures / nombre total de logements en casernes.
 
@@ -2611,7 +2526,6 @@ Cet indicateur concerne la part d’activité (en heures-gendarme) consacrée à
 - garde de matériel militaire, - escorte militaire, - service FNS, - surveillance FNS, - surveillance maritime, - surveillance spécialisée militaire, - transfèrement militaire, - garde de l’îlot Saint-Germain. La forte augmentation enregistrée en 2005 est due à la prise en compte de la garde de l'ilôt Saint Germain. Précisions méthodologiques : Sources des données : échelon de commandement des formations Explications sur la construction de l'indicateur : cet indicateur est directement fourni par les systèmes informatiques de suivi de l’activité de la gendarmerie départementale et de la gendarmerie mobile. Les cibles des années à venir sont égales ou inférieures au résultat de l'année précédente (< ou = A - 1).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 95 -->
 
 ## OBJECTIF n° 11 : Contribuer à l’action civile et militaire de la France à l’étranger (du point de vue du citoyen)
 
@@ -2628,7 +2542,6 @@ Choix de l’objectif : calculer la contribution de la gendarmerie aux missions 
 Cet indicateur permet un suivi des moyens humains de la gendarmerie participant aux opérations extérieures, qu’ils soient placés sous commandement militaire ou civil (jours-gendarme). Précisions méthodologiques : Sources des données: service des opérations et de l’emploi (SOE) Explications sur la construction de l'indicateur : cet indicateur est directement extrait des bases de suivi de l’activité Compte tenu de la nature de ces services, aucune prévision fiable ne peut être faite pour 2006 et 2007.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2669,7 +2582,6 @@ Cet indicateur permet un suivi des moyens humains de la gendarmerie participant 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 97 -->
 
 ## ÉLÉMENTS SUR LES EFFETS DE STRUCTURE
 
@@ -2699,7 +2611,6 @@ Cet indicateur permet un suivi des moyens humains de la gendarmerie participant 
 Pratiquement tous les personnels militaires employés par le programme (99,98 %) sont des personnels de la gendarmerie. Seuls 12 commissaires issus des trois armées sont actuellement employés par le programme 152.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## 2 - Commentaires sur le schéma d'emplois 2007
 
@@ -2742,7 +2653,6 @@ Le schéma d'emplois, positif de 1 288,5 ETPT, se décompose en :
 (1) Cette prévision porte sur les effectifs financés sur le titre (2) Seules les prestations familiales DOM-TOM et la prise en charge trajet domicile travail sont prises en compte au titre des prestations sociales liées aux effectifs. S'agissant du personnel civil, les coûts moyens prévisionnels 2007 sont évalués à partir des coûts moyens 2006 par catégorie d'emploi en prenant en compte les évolutions salariales et indemnitaires prévues en 2007. S'agissant du personnel militaire, les coûts moyens prévisionnels 2007 sont évalués à partir des coûts moyens 2006 par corps et par grade en prenant en compte les mesures de revalorisation salariale et indemnitaire prévues en 2007.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 99 -->
 
 ## 5 - Hypothèses de sorties et d'entrées : flux et coûts moyens
 
@@ -2786,7 +2696,6 @@ Pour le personnel militaire, les sorties définitives correspondent généraleme
 Il n'a pas été possible d'établir de manière précise des prévisions de flux de sorties 2007 ; les prévisions de départ en retraite pour 2007 sont cependant présentées même s'il convient de considérer ces chiffres avec précaution compte tenu de l'incidence que peuvent avoir sur le comportement des personnels les effets de la réforme des retraites.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p100-t141 pages=100 -->
 - **Titre** : 5.3 - Flux d'entrées / Prévision 2006
@@ -2830,7 +2739,6 @@ Pour le personnel militaire, le taux du Glissement, Vieillesse, technicité (GVT
 - Fonctionnaires de catégorie A : 2,0% - Fonctionnaires de catégorie B : 1,6% - Fonctionnaires de catégorie C : 1,0% - Ouvriers de l'Etat : 1,1% 7 - Pyramide des âges Répartition des personnels militaires en activité (effectifs exprimés en ETP)
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 101 -->
 
 55-60 ans
 
@@ -2859,7 +2767,6 @@ Répartition des personnels civils en activité (effectifs exprimés en ETE)
 Les cotisations employeur relatives aux pensions des personnels militaires s'élèvent en 2007 à 2 418,7 M€. Elles résultent de l'application d'un taux de 101,05 % à une assiette prévisionnelle de 2 393,6  M€ sur le programme afin de couvrir la charge de pensions correspondante. Les cotisations employeur relatives aux pensions et aux allocations temporaires d’invalidité des personnels civils titulaires s'élèvent en 2007 à 9,6 M€. Elles résultent de l'application d'un taux de 51,05 % (dont 0,31% au titre de l’allocation temporaire d’invalidité) à une assiette prévisionnelle de 18,8 M€ sur le programme afin de couvrir la charge de pensions correspondante. La contribution du ministère de la défense au fonds spécial de pension des ouvriers des établissements industriels de l'Etat (FSPOEIE), géré par la Caisse des dépôts et consignations, était ventilée en LFI 2006  entre tous les programmes du ministère, dont 20,8 M€ sur le programme 152. Cependant, les modalités de gestion retenues pour des raisons de simplification conduisent à regrouper ces crédits sur le programme de soutien du ministère, le programme
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 212, soit 807,9 M€ en LFI 2006. Compte tenu d’une augmentation de 24,1 M€ en 2007, le montant inscrit à ce titre au PLF 2007 sur le programme 212 est de 832 M€.
 
@@ -2905,7 +2812,6 @@ Un effort particulier en matière de reconnaissance du personnel civil est engag
 - dans le cadre de la consolidation de la professionnalisation (FCP), la modification des indices sommitaux de certains sous-officiers et militaires du rang et la reconnaissance des responsabilités exercées par certains officiers du grade de colonel en élargissant l'accès à la rémunération hors échelle B.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 103 -->
 
 <!-- tableau id=p103-t141 pages=103 -->
 - **Titre** : 2.2 - Mesures indemnitaires
@@ -2955,7 +2861,6 @@ En 2006, la dotation inscrite en LFI au titre de la prime de résultat était de
 (1) Cette prévision porte sur les effectifs financés sur le titre 2 hors Berkani non budgétés  ; donnée estimative théorique calculée sur la base de la prévision 2006 connue au 31 mai 2006. La prévision 2007 sera réévaluée à l'occasion de la définition de la programmation budgétaire initiale, en tenant compte des données de gestion actualisées Ce programme est axé sur le cœur du métier de la gendarmerie à savoir "veiller à la sûreté publique, assurer le maintien de l'ordre et l'exécution des lois". Il est décomposé en 5 actions qui identifient les principaux domaines d'intervention de l'Etat, auxquels concourent l'ensemble des unités de la gendarmerie dont la vocation généraliste sur l'ensemble du territoire doit être soulignée. A ce titre, la ventilation de la prévision 2006 repose sur une double logique : prise en compte directement dans une action des unités à vocation spécialisée (exemple : unités de recherches en police judiciaire) et ventilation des ETP des unités polyvalentes selon les statistiques de service.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - La première action porte sur l'ordre et la sécurité publics qui comporte notamment la sécurité publique, la protection des personnes et des biens, le maintien de l'ordre, la protection des institutions et le renfort apporté aux unités territoriales ;
 
@@ -2982,7 +2887,6 @@ L'action sociale du ministère, répartie entre les titres 2 et 3 en fonction de
 Ces dépenses concernent notamment l'indemnité journalière d'absence temporaire – IJAT – d'un montant de 41,4 M€, le personnel de réserve (48,1 M€ hors pensions), la non activité (11,7 M€) le chômage (10,9 M€) et la provision liée aux opérations extérieures (11 M€).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 105 -->
 
 ## COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -3013,7 +2917,6 @@ Ces dépenses concernent notamment l'indemnité journalière d'absence temporair
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -3066,7 +2969,6 @@ Ces dépenses concernent notamment l'indemnité journalière d'absence temporair
 Cf. infra.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 107 -->
 
 <!-- tableau id=p107-t141 pages=107 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3116,7 +3018,6 @@ b. Commentaire "Alimentation" : Les prévisions de crédits relatifs à l'alimen
 - les militaires des corps de soutien technique et administratif à solde mensuelle, placés dans l'obligation de prendre leurs repas sur place du fait des astreintes de service. La justification de la dépense annuelle se déduit du coût de l'alimentation de ces 3 principales catégories, auquel il convient d'ajouter les prestations fournies aux personnels des formations aériennes de la gendarmerie et le coût du renouvellement des stocks de vivre conditionnés. "Formation" : Les dépenses de formation ne regroupent que des crédits directement dédiés à l'instruction et la formation. Les frais de stage et de missions afférents figurent dans la catégorie de coûts "déplacements et transports".
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les "autres dépenses liées à l'entretien du personnel" concernent pour l'essentiel des médicaments, des vaccins et du petit matériel médical pour les infirmeries. "Compensatrice SNCF" : L'indemnité compensatrice versée à la SNCF en contrepartie du quart de place dont bénéficient les militaires (quel que soit leur programme d'appartenance) représente 8 % des crédits liés à l'homme de cette fonction. 3,5 M€ de moyens nouveaux sont consacrés à cette dépense en 2007. La dotation de 46,4 M€ est issue d'une forfaitisation sur la base de la répartition des effectifs militaires ayants droit entre armées et services du ministère. La dépense globale au titre de la compensatrice SNCF est constatée a posteriori au niveau ministériel. "Changement de résidence" : Pour les changements de résidence, les agents décomptés sont uniquement ceux pour lesquels le changement de résidence est à la charge de l'État (donc hors mutations pour convenances personnelles). Ces coûts intègrent l'outre-mer et l'étranger sous budget gendarmerie. "Loyers" : S’agissant des dépenses de locations immobilières, sont liées à l’homme les dépenses relatives au logement hors parc domanial des militaires. La ventilation entre les 2 agrégats "hommes" et "structure" ne peut être effectuée en lecture directe compte tenu du fait que les loyers payés pour les casernes sont globaux : il s’agit donc de chiffres reconstitués sur la base des superficies respectives des locaux concernés. Un commentaire général sur les dépenses relatives aux loyers figure dans la rubrique consacrée aux dépenses liées à la structure. "Transformations d’emplois" : Dans le cadre des objectifs de maîtrise de la dépense publique fixés par le Premier ministre, la gendarmerie propose, en cohérence avec ses besoins fonctionnels, de poursuivre la montée en puissance de son corps de soutien par la transformation, en 2007, de 250 emplois de sous-officiers de gendarmerie (SOG) en postes de sous-officiers du corps technique et administratif de la gendarmerie (CSTAGN). Ces transformations concerneraient principalement les structures de formation. Cette mesure s’inscrit dans une démarche pluriannuelle maîtrisée, qui tient compte des capacités de formation de sous-officiers du CSTAG et de la nécessité de redéployer dans de bonnes conditions les sous-officiers de gendarmerie dont les emplois auront été transformés. Cette mesure, qui génère une économie de 1,4 M€ sur les locations immobilières, permet de financer une partie de l’augmentation des dépenses de loyers. 1.2 Crédits liés à la structure (catégorie 31) a. Coûts synthétiques
 
@@ -3139,7 +3040,6 @@ Les "autres dépenses liées à l'entretien du personnel" concernent pour l'esse
 La gendarmerie prendra en charge en 2007 les dépenses de fonctionnement des centres de rétention administrative (CRA) placés sous sa responsabilité et qui étaient jusqu'ici soutenus par le ministère de la justice (administration pénitentiaire). Un transfert de crédits au profit du programme 152, à hauteur de 1,32 M€, a été effectué à ce titre. En outre, la gendarmerie nationale participe à l'augmentation des capacités de rétention par la réalisation dès 2006 de 2 structures provisoires, dans l'attente de la réalisation de CRA définitifs. 2 structures provisoires sont en cours de réalisation à Metz (57) et à Saint Jacques de la Lande (35). Compte tenu de la budgétisation de 0,6 M€ en 2006, seul le reliquat, soit 0,4 M€ est à couvrir pour 2007, où les coûts s'appliqueront en année pleine.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 109 -->
 
 "Télécommunications et transmissions" : Ces dépenses, qui correspondent essentiellement à des mises en réseau, peuvent être rapportées au nombre des implantations. La gendarmerie dispose aujourd'hui d’un réseau filaire (Saphir 2G) qui dessert les grands commandements jusqu'au niveau groupement de GD et sert de support à l’Intranet gendarmerie. Compte tenu de l’évolution des besoins en communication, notamment au sein des unités élémentaires pour répondre à la nouvelle organisation opérationnelle (communautés de brigades), il est nécessaire d’accroître rapidement le périmètre de couverture de l’!intranet gendarmerie. Le réseau Saphir 3G ambitionne de raccorder les 4 300 sites de la gendarmerie répartis sur le territoire national (DOM-TOM compris). Ce réseau étant l’infrastructure de base pour l’ensemble des projets relatifs aux systèmes d'information et de communication de la gendarmerie, un rythme de déploiement élevé a été exigé. Il permettra de raccorder les réseaux locaux des unités élémentaires au réseau Intranet de la gendarmerie, et ainsi d’améliorer l’efficacité de la lutte contre la délinquance en permettant les échanges de données entre unités et avec les systèmes d'information nationaux et Schengen. Les connexions Internet sécurisées mises en œuvre au niveau des unités élémentaires depuis 2005, dans le cadre du projet Cassiopée, afin de satisfaire aux besoins croissants d’échange d’informations avec les autres administrations, de messagerie électronique et de communication interne, seront donc remplacées au fur et à mesure de ce déploiement. Ce raccordement Intranet des unités élémentaires constituera le socle technologique de la nouvelle organisation du service (communauté de brigades) et permettra une meilleure communication et un accès modernisé à l’ensemble des applications métiers. Il facilitera l’interopérabilité entre tous les acteurs de la sécurité intérieure (interconnexion avec l’Intranet interministériel via Ader). En 2007, 85 000 personnels de la gendarmerie disposeront ainsi d’un accès à l’Intranet. Cette opération augmentera le coût des locations de lignes, compte tenu des économies réalisées par ailleurs, de 7 M€. "Loyers" Budgétisation des loyers budgétaires La mise en place de loyers budgétaires vise à créer, sur la durée, les conditions financières d’une gestion plus rationnelle de l’ensemble du patrimoine immobilier de l’État dans le cadre posé par la LOLF d’autonomie et de responsabilité accrue des gestionnaires. Ceux-ci paieront donc un loyer à France Domaine et recevront les crédits correspondants pour assurer la neutralité de l’opération la première année. Le montant du loyer est calculé sur la base de la valeur vénale des biens concernés retenue au tableau général des propriétés de l’État. Pour le calcul des loyers, le taux retenu est celui du coût moyen apparent de la dette négociable à taux fixe à moyen et long terme de l’État. Le taux retenu pour 2007 est de 5,4 %. La charge de l’entretien de ces immeubles continue à incomber à leur gestionnaire. Pour 2007, le périmètre des immeubles retenus est composé des immeubles à activité principale de bureaux, sis en Île-de-France et abritant une activité d’administration centrale. Pour la gendarmerie nationale, 2 immeubles sont concernés : le siège de la DGGN et son annexe à Paris. Leur valeur estimée au tableau général des propriétés de l’État est respectivement de 42,4 et 4,3 M€.
 
@@ -3154,7 +3054,6 @@ La gendarmerie prendra en charge en 2007 les dépenses de fonctionnement des cen
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p110-t135 pages=110 -->
 - **Titre** : Répartition des logements en caserne par type :
@@ -3206,7 +3105,6 @@ Le "point moyen" du logement d’un militaire de la gendarmerie (50 % de T4) est
 Le parc domanial, dont plus de 70 % a plus de 25 ans, a atteint un niveau de vétusté qui marque un décalage sensible avec le parc des collectivités locales ou le parc locatif hors caserne. Ce dernier permet ponctuellement de pallier des situations d’insalubrité avérée, l’assainissement structurel de la situation passant par la remise à niveau du parc domanial.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 111 -->
 
 b) Analyse du parc locatif :
 
@@ -3227,7 +3125,6 @@ b) Analyse du parc locatif :
 - Les différents modes de financement : Les casernes neuves construites par les collectivités ou des opérateurs privés remplacent des casernes existantes ou sont consécutives à des redéploiements. A ce titre, elles n’entraînent pas une extension du parc et doivent être appréciées à la hauteur du surcoût qu'elles génèrent par rapport aux locaux qu'elles remplacent. 3 types de financement sont utilisés. Les opérations sur le support juridique du décret n°93-130 du 28 janvier 1993 Il s’agit là du mode classique de réalisation des opérations de construction de casernes par la collectivité locale. Celle-ci assure le financement de la construction (avec, dans certains cas, le bénéfice d’une subvention sur le titre 6) et voit le loyer strictement encadré : il est en effet plafonné à 6 % du coût de l’investissement, dans la limite d’un coût plafond fixé par le ministère des finances et invariable pendant 9 ans. Le coût plafond (147 400 € par UL au 26/01/06) est très inférieur au coût de l’investissement (le coût moyen de l’investissement pour la collectivité est de 220 000 €), soit un écart de l’ordre de 50 % au bénéfice de l’État. Après la sortie de la période d’invariabilité, l’augmentation du loyer est au maximum celle de l’indice INSEE du coût de la construction. En 2006 : 444,75 UL seront livrées, 941,5 UL en 2007. Les opérations sur bail emphytéotique administratif (BEA) L'article 3-III-1 de la loi n°2002-1094 du 29 août 2002 d’orientation et de programmation pour la sécurité intérieure (LOPSI) permet à la collectivité territoriale propriétaire d’un terrain de conclure un bail emphytéotique administratif de 18 à 99 ans avec un investisseur privé qui construit les bâtiments nécessaires aux besoins de la gendarmerie. Au terme de ce bail, en contrepartie d’une redevance versée à l’investisseur, la collectivité devient propriétaire des immeubles, qu’elle peut sous-louer à la gendarmerie dès leur livraison, par contrat de bail classique. La collectivité ne peut alors prétendre à aucune subvention de l’État. Le loyer versé par la gendarmerie est apprécié par les services fiscaux départementaux en fonction de la valeur locative réelle du bien loué, contrairement aux dispositions du décret du 28 janvier 1993 qui plafonne le loyer annuel à 6 % de l'investissement correspondant. Le volume du programme n’est pas limité. En 2006, le coût unitaire moyen de l’UL sur BEA est de 14 880 €, pour un coût unitaire moyen des UL abandonnées de 7 517 €, soit un surcoût unitaire moyen de 7 363 € par UL.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 En 2007, le coût unitaire moyen de l’UL BEA est évalué à 15 270 €. Au vu des opérations prévues, le coût unitaire moyen des UL abandonnées est de 5 550 €, soit un surcoût unitaire de 9 720 € par UL. Les financements classiques Il s’agit de construction de casernes par des opérateurs privés. En 2006 : 273 UL seront livrées pour un surcoût unitaire moyen de 6 038 €. En 2007 : 569 UL pour un surcoût unitaire moyen de 10 100 €. Il s'agit de montages privés. Ce montage consiste à prendre à bail un ensemble immobilier auprès d'un bailleur privé qui le réalise, sur un terrain lui appartenant, conformément aux besoins exprimés par la direction générale de la gendarmerie nationale. Le loyer est apprécié par les services fiscaux départementaux en fonction de la valeur locative réelle. Les clauses du bail type (défini par la direction générale des impôts) s'appliquent comme pour le BEA et le décret de 1993. Le recours à des bailleurs privés est mis en œuvre dans les cas où les deux procédures précitées ne peuvent aboutir, faute d'engagement de la part des collectivités territoriales. Bilan On observe depuis 2004 un très net glissement des investissements de collectivités locales du décret de 1993 vers les BEA. Ainsi, la part des différents dispositifs dans les livraisons d’UL est illustrée dans le tableau suivant :
 
@@ -3261,7 +3158,6 @@ Il y a donc, à travers la montée en puissance du dispositif BEA, conformément
 Le coût moyen annuel représente environ 30 % du coût moyen en 2ème périphérie en Île-de-France (source Immostat). La surface moyenne de bureau par personne est de 5,62 m².
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 113 -->
 
 <!-- tableau id=p113-t152 pages=113 -->
 - **Titre** : 1.3 Crédits liés à l'activité (catégorie 31) a. Coûts synthétiques
@@ -3306,7 +3202,6 @@ Dans le cadre de la budgétisation progressive des opérations extérieures, le 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p114-t113 pages=114 -->
 | Catégorie de coûts | Prévisions crédits CP 2007 en M€ › Titre 3 | Prévisions crédits CP 2007 en M€ › Titre 5 | Prévisions crédits CP 2007 en M€ › Titre 6 | Prévisions crédits CP 2007 en M€ › Total |
@@ -3334,7 +3229,6 @@ Entretien programmé du personnel : Les crédits consacrés à l’entretien pro
 - construction d’un nouveau siège pour la DGGN à Issy-les-Moulineaux (Hauts de Seine) : il s’agit de regrouper sur un même site les différents services de la DGGN, aujourd’hui dispersés sur 12 implantations souvent vétustes ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 115 -->
 
 - construction de la caserne de la région de gendarmerie à Caen (Calvados) : 162 logements et 60 hébergements pour les gendarmes adjoints volontaires (GAV), ainsi que les locaux de service et techniques de la région de gendarmerie de Basse-Normandie et du groupement de gendarmerie départementale du Calvados seront construits. Cette opération permettra l’abandon de locaux particulièrement vétustes et la résiliation de nombreuses locations immobilières hors caserne ;
 
@@ -3367,7 +3261,6 @@ GAV au profit du groupement de gendarmerie départementale de l’Indre et de l�
 2008.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p116-t143 pages=116 -->
 - **Titre** : COÛTS SYNTHÉTIQUES
@@ -3406,7 +3299,6 @@ GAV au profit du groupement de gendarmerie départementale de l’Indre et de l�
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 117 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3461,7 +3353,6 @@ Exercice des missions militaires
 Exercice des missions militaires
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p118-t184 pages=118 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3504,7 +3395,6 @@ Par delà les retraitements de soutien intra programme, toutes les actions de po
 - les crédits de logements familiaux du personnel militaire de la gendarmerie, logé par nécessité de service, sont ouverts directement à son programme (et non au programme « soutien de la politique de défense » comme pour les autres programmes comprenant des effectifs militaires) ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 119 -->
 
 - il en est de même des crédits d'investissements d’infrastructure ; toutefois la gendarmerie relève du régime d'ensemble du ministère de la défense pour ce qui concerne les rémunérations et dépenses de fonctionnement du service d'infrastructure de la défense (SID), chargé de la gestion de ces projets ; celles-ci sont imputées au programme « soutien de la politique de défense » et sont réparties entre les divers programmes relevant du ministère de la défense au prorata des crédits d’investissement les concernant. La contribution du programme « soutien de la politique de défense » représente 201,3 millions d'euros, soit 2,6% du total du programme « gendarmerie nationale » après répartition des soutiens.
 

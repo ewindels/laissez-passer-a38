@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 # N° 288
 
@@ -51,7 +50,6 @@ MME FÉLICIE GÉRARD ET M. CHARLES DE COURSON,
 Rapporteurs
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 SOMMAIRE
 
@@ -81,7 +79,6 @@ SOMMAIRE
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
   - B. LE TRAITEMENT SOCIO-FISCAL DE L’ÉPARGNE RETRAITE EST INCITATIF MAIS COMPLEXE, AUSSI BIEN POUR LES PARTICULIERS QUE POUR LES ENTREPRISES ........................................................................ — p. 54
@@ -107,7 +104,6 @@ SOMMAIRE
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
   - 2. Le cadre socio-fiscal de l’épargne retraite gagnerait à être clarifié dans un souci de cohérence et de lisibilité — p. 130
@@ -122,7 +118,6 @@ SOMMAIRE
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 # INTRODUCTION
 
@@ -137,7 +132,6 @@ Pour autant, l’épargne retraite par capitalisation demeure relativement peu d
 Ce rapport présente le traitement socio-fiscal du PER du point de vue de l’épargnant (impôt sur le revenu et prélèvements sociaux, impôt sur la fortune immobilière et droits de succession) et du point de vue de l’employeur dans le cas des PER collectifs et obligatoires, qui peuvent être créés en entreprise.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 Deux orientations principales ont été adoptées :
 
@@ -150,7 +144,6 @@ Les rapporteurs ont poursuivi un objectif d’évaluation des effets et de la po
 Après avoir entendu plus de 70 personnes dans le cadre d’une vingtaine d’auditions, les rapporteurs formulent dix-sept recommandations, dont trois font l’objet de projets d’amendement annexés au présent rapport (annexe n° 1).
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 # PROPOSITIONS DES RAPPORTEURS
 
@@ -175,7 +168,6 @@ Proposition n° 9 : Étudier les conditions de l’extension des produits d’é
 Proposition n° 10 : Développer un accès généralisé des épargnants à une information simplifiée comportant les indicateurs clés des différents PER proposés sur le marché (frais par contrat et support, performance réelle, cadre socio-fiscal, allocation des encours) et généraliser les outils interactifs et sessions d’information publiques sur l’épargne retraite ;
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Proposition n° 11 : Renforcer l’accès des épargnants à l’évaluation des marges de déductibilité restantes des revenus versés sur leur PER ;
 
@@ -192,7 +184,6 @@ Proposition n° 16 : A minima, examiner le bien-fondé de la différence de trai
 Proposition n° 17 : Évaluer l’incidence de l’exonération de forfait social des versements volontaires de l’employeur sur les PER d’entreprise dans les entreprises de moins 50 salariés et l’hypothèse d’une extension de l’exonération aux versements obligatoires de l’employeur.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 I.  LA LOI PACTE DE 2019 A SIMPLIFIÉ LE SYSTÈME D’ÉPARGNE RETRAITE
 
@@ -223,7 +214,6 @@ En premier lieu, les produits d’épargne retraite peuvent être distingués en
 (1) La conversion du capital en rente viagère est calculée par le gestionnaire du produit d’épargne retraite sur la base de tables de mortalité, qui sont des constructions statistiques permettant d’estimer l’espérance de vie d’un
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 En second lieu, les produits d’épargne retraite diffèrent selon le régime juridique du contrat :
 
@@ -242,7 +232,6 @@ Le panorama annuel sur les retraites, établi par la direction de la recherche, 
 individu en fonction de son âge et de son sexe. Le 1° du I de l’article 35 de la loi n° 2023-973 du 23 octobre 2023 relative à l’industrie verte a modifié l’article L. 111-7 du code des assurances pour supprimer la possibilité de recourir, à compter du 23 octobre 2024, à des tables de mortalité différenciée selon le sexe du titulaire d’un contrat d’épargne retraite collectif à adhésion obligatoire. L’interdiction de toute discrimination fondée sur le sexe dans la détermination du montant de la rente s’appliquait auparavant aux contrats d’épargne retraite individuels, aux termes de l’article 79 de la loi n° 2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires. (1) La dernière édition du panorama annuel Les retraités et la retraite de la DREES est parue le 16 juin 2023.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Résulte de la combinaison des quatre critères présentés supra un kaléidoscope complexe de produits d’épargne retraite, dont la reproduction ci-après du tableau récapitulatif contenu dans l’étude d’impact annexée au projet de loi dit PACTE rend compte.
 
@@ -271,7 +260,6 @@ En matière collective, les contrats dits article 83, en référence à l’arti
 (1) Les contrats dits Madelin et Madelin agricole sont définis par leurs règles spécifiques de déductibilité fiscale et sociale, établies respectivement par l’article 41 de la loi n° 94-126 du 11 février 1994 relative à l’initiative et à l’entreprise individuelle, dite Madelin, et par l’article 55 de la loi n° 97-1051 du 18 novembre 1997 d’orientation sur la pêche maritime et les cultures marines.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 le prévoyait, qu’il s’agisse de l’ensemble du personnel ou d’une catégorie objective de salariés. Les contrats « article 83 » présentaient la particularité d’être alimentés par les versements obligatoires de l’employeur. Ces derniers pouvaient être complétés par les sommes issues de l’épargne salariale, ainsi que par une participation du salarié si le règlement du contrat en disposait ainsi. À l’inverse, les plans d’épargne pour la retraite collectifs (PERCO), créés par l’article 109 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites (1), étaient des dispositifs facultatifs commercialisés par les sociétés de gestion d’actifs. Ils étaient accessibles à tous les salariés d’une entreprise, sous réserve d’une durée minimale d’ancienneté, et pouvaient accueillir les versements volontaires du titulaire du contrat, les sommes issues de l’épargne salariale et l’abondement volontaire de l’employeur.
 
@@ -292,7 +280,6 @@ D’une part, les contrats « article 83 », les contrats « Madelin » et « Ma
 (1) Créé sous le nom de plan partenarial d’épargne salariale volontaire pour la retraite (PPESVR) par la loi n° 2003-775 du 21 août 2003 portant réforme des retraites, ce dispositif a été renommé plan d’épargne pour la retraite collectif (PERCO) par le IV de l’article 82 de la loi n° 2003-1311 de finances pour 2004. (2) Le montant de la pension d’invalidité est calculé en fonction de la catégorie dans laquelle est classée la personne invalide. La deuxième catégorie de l’article L. 341-4 du code de la sécurité sociale comprend les invalides absolument incapables d’exercer une activité rémunérée, tandis que la troisième catégorie du même article rassemble les invalides absolument incapables d’exercer une profession qui sont, en outre, dans l’obligation d’avoir recours à l’assistance d’une tierce personne pour effectuer les actes ordinaires de la vie.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 D’autre part, les droits constitués sur un PERCO pouvaient être exceptionnellement liquidés avant le départ à la retraite dans les cinq cas prévus à l’article R. 3334-4 du code du travail. Seuls les cas relatifs au décès du conjoint ou du partenaire de PACS (2°), au surendettement du titulaire (4°), ainsi qu’à l’expiration des droits à l’assurance chômage (5°) étaient identiques aux produits assurantiels. Contrairement à ces derniers, le PERCO pouvait également faire l’objet d’un déblocage anticipé en cas d’invalidité des enfants, du conjoint ou du partenaire de PACS du titulaire (1°), ainsi qu’en vue de « l’affectation des sommes épargnées à l’acquisition de la résidence principale ou à la remise en état de la résidence principale endommagée à la suite d’une catastrophe naturelle reconnue par arrêté interministériel » (5°). Le motif de l’acquisition de la résidence principale était alors cohérent avec les cas de déblocage anticipé des sommes versées sur un plan partenarial d’épargne salariale volontaire (PPESV) (1), fixés à l’article L. 443-12 du code du travail. En revanche, la cessation d’activité non salariée à la suite d’un jugement de liquidation ne constituait pas un motif de déblocage anticipé du PERCO.
 
@@ -311,7 +298,6 @@ Fabius, que le PERCO remplace en substituant l’échéance du départ à la ret
 travailleurs chrétiens (CFTC).
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 i.  Le PER, une enveloppe unique et fongible indifféremment proposée par les assureurs et les gestionnaires d’actifs
 
@@ -324,7 +310,6 @@ Le compartiment n° 1 (C1) reçoit les versements volontaires du titulaire du co
 (1) Article D. 224-9 du code monétaire et financier.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 L’impossibilité pour les mineurs d’ouvrir un PER individuel
 
@@ -345,7 +330,6 @@ Le PER se démarque des produits préexistants. En effet, les contrats dits arti
 (1) Étude d’impact du projet de loi relatif à l’industrie verte, 15 mai 2023, p. 207.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 percevoir l’intégralité de son épargne retraite sous forme de capital pour acquérir une résidence principale en première accession à la propriété à compter de l’âge de départ à la retraite (1) ou 20 % de celle-ci dans les autres cas (2).
 
@@ -358,7 +342,6 @@ Par ailleurs, le PER comprend nécessairement une option de réversion de la ren
 (1) I de l’article 35 de la loi n° 2006-872 du 13 juillet 2006 portant engagement national pour le logement, dite loi ENL. (2) Article 113 de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites. (3) Aux termes de l’article A. 160-2 du code des assurances, lorsque la rente mensuelle déterminée à l’échéance d’un PER est inférieure à un montant fixé à 110 euros, le versement d’un capital peut, sous réserve de l’accord du titulaire du contrat, se substituer à cette rente. L’arrêté du 17 juillet 2023 portant soutien au pouvoir d’achat des épargnants bénéficiaires de rentes inférieures à un certain montant minimal a relevé le seuil minimal de rachat des rentes de 100 euros à 110 euros par mois afin de soutenir le pouvoir d’achat des retraités modestes. Le ministère de l’économie et des finances a indiqué, lors de la présentation de la mesure, que cet assouplissement permettrait à 700 000 nouveaux bénéficiaires d’être éligibles au versement forfaitaire unique. (4) 2° de l’article L. 224-5 du code monétaire et financier. (5) Dernier alinéa de l’article L. 224-1 du code monétaire et financier.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 <!-- tableau id=p018-t090 pages=18 -->
 - **Titre** : NATURE DE LA RENTE VIAGÈRE SELON LE TYPE DE CONTRAT (2022)
@@ -389,7 +372,6 @@ La loi PACTE harmonise les cas de déblocage anticipé autour de six motifs, qui
 (1) L’article 3 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 a créé un nouveau cas de déblocage anticipé réservé aux mineurs, codifié au 7° du I de l’article L. 224-4 du code monétaire et financier. Cette disposition tire les conséquences de l’impossibilité pour les mineurs d’ouvrir un PER individuel à compter du 1er janvier 2024 et de la création du PEAC.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 - l’expiration des droits à l’assurance chômage du titulaire ;
 
@@ -408,7 +390,6 @@ En premier lieu, le PER compte-titres est ouvert auprès d’un établissement d
 (1) Premier alinéa de l’article L. 224-3 du code monétaire et financier. (2) Article R. 224-1 du code monétaire et financier.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 diversifiée de titres financiers (obligations, actions, parts) présentant un risque de perte en capital, accessibles en direct ou par l’intermédiaire de fonds d’investissement. L’univers d’investissement du PER compte-titres ne permet pas d’affecter les sommes récoltées à l’acquisition de droits exprimés en euros, dits fonds euros, et de droits donnant lieu à la constitution d’une provision de diversification, dits fonds eurocroissance (1). Les fonds eurocroissance ont été créés par l’ordonnance n° 2014-696 du 26 juin 2014 favorisant la contribution de l'assurance vie au financement de l'économie. Ces produits sont conçus comme une voie médiane entre les fonds euros, un placement sûr dont le capital est garanti, et les unités de compte, des supports d’investissement dont la valeur est déterminée par des actifs sous-jacents exposés aux fluctuations du marché. En effet, les fonds eurocroissance sont assortis d’une garantie de capital à l’échéance du contrat, tout en étant orientés vers des investissements plus risqués et de long terme.
 
@@ -421,7 +402,6 @@ En second lieu, les PER assurantiels peuvent, à l’inverse des PER compte-titr
 (1) Article L. 134-1 du code des assurances. (2) 7° de l’article L. 621-9 du code monétaire et financier. (3) 10° de l’article L. 621-9 du code monétaire et financier. (4) Directive 2009/138/CE du Parlement européen et du Conseil du 25 novembre 2009 sur l’accès aux activités de l’assurance et de la réassurance et leur exercice. (5) Directive (UE) 2016/2341 du Parlement européen et du Conseil du 14 décembre 2016 concernant les activités et la surveillance des institutions de retraite professionnelle.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 et ses proches en cas d’accident de la vie. Concrètement, le titulaire du contrat s’acquitte de cotisations en contrepartie desquelles le gestionnaire s’engage à verser, en cas de survenance du sinistre, des prestations spécifiques au bénéfice de l’adhérent ou de ses ayants droit. Les garanties complémentaires auxquelles il est possible de souscrire dans le cadre d’un PER assurantiel sont énumérées aux 1° à 6° de l’article L. 142-3 du code des assurances :
 
@@ -444,7 +424,6 @@ Les administrations et les acteurs du secteur de l’assurance interrogés par l
 (1) Arrêté du 22 décembre 2020 relatif aux garanties complémentaires en cas de perte d’autonomie rattachées à un plan d’épargne retraite.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 des garanties complémentaires dans une logique de prévoyance est toutefois identifiée par les parties prenantes auditionnées comme un facteur d’attractivité des PER assurantiels par rapport aux PER compte-titres.
 
@@ -455,7 +434,6 @@ des garanties complémentaires dans une logique de prévoyance est toutefois ide
 (1) La gestion pilotée par défaut des fonds récoltés sur un PERCO a été introduite par l’article 151 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques, entré en vigueur le 1er janvier 2016 et codifié à l’article L. 3334-11 du code du travail. (2) L’arrêté du 7 août 2019 portant application de la réforme de l’épargne retraite définit trois profils de risque (prudent, équilibré, dynamique), qui emporte une modulation plus ou moins importante de la part des actifs à faible risque à l’approche de « la date de liquidation envisagée par le titulaire » du PER, qui peut être modifiée à tout moment par ce dernier. Sauf mention contraire et expresse du titulaire, les versements sont affectés dans le cadre d’un profil d’investissement « équilibré », soit le mode de gestion intermédiaire. (3) Article L. 224-6 du code monétaire et financier.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 La possibilité de transférer un contrat d’assurance vie
 
@@ -474,7 +452,6 @@ Le PER peut prendre la forme d’un PER individuel, d’un PER d’entreprise co
 (1) II de l’article 9 du décret n° 2019-807 du 30 juillet 2019 portant réforme de l’épargne retraite. (2) II et III de l’article 8 de l’ordonnance 2019-766 du 24 juillet 2019 portant réforme de l’épargne retraite.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 <!-- tableau id=p024-t090 pages=24 -->
 - **Titre** : CARACTÉRISTIQUES DES PER COMMERCIALISÉS DEPUIS LE 1ER OCTOBRE 2019
@@ -494,7 +471,6 @@ Le PER peut prendre la forme d’un PER individuel, d’un PER d’entreprise co
 - Le PER individuel se substitue aux anciens produits destinés aux particuliers et aux travailleurs non-salariés, tels que le contrat de retraite supplémentaire proposé par la Caisse nationale de prévoyance de la fonction publique (Préfon), le PERP et les contrats dits Madelin. La souscription du PER individuel est ouverte à toutes les personnes majeures, sans condition liée à la situation professionnelle. Le PER individuel peut être alimenté par les versements volontaires de l’assuré-souscripteur, par les transferts d’autres produits d’épargne retraite individuels antérieurs à la loi PACTE ou par d’autres PER. De la même manière que le PERECO et le PEROB, les droits acquis sur un PER individuel peuvent être liquidés sous forme de rente ou de capital, à l’exception des droits issus du compartiment n° 3 et provenant de versements obligatoires.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 La transformation du régime Préfon-Retraite en PER individuel
 
@@ -509,7 +485,6 @@ La Préfon a indiqué aux rapporteurs que le nombre d’affiliés s’élevait �
 - Le PER d’entreprise collectif (PERECO), qui succède directement au plan d’épargne pour la retraite collectif (PERCO), est un produit d’épargne retraite facultatif. Il peut être mis en place dans toute entreprise employant au moins un salarié, même à temps partiel, en sus du dirigeant lui-même. La direction de la sécurité sociale a indiqué aux rapporteurs que cette condition d’effectifs était cohérente avec les dispositions régissant les dispositifs d’intéressement (2), rappelant que les dirigeants non-salariés pouvaient en tout état de cause souscrire un PER individuel et bénéficier des règles de déductibilité applicables aux travailleurs non-salariés. (1) Le dernier alinéa du II de l’article L. 141-2 du code des assurances dispose que les conventions d’assurance conclues à compter du 1er juillet 2017 prévoient des possibilités de baisse de la valeur de service de l’unité de rente. Cette disposition résulte de l’ordonnance n° 2017-484 du 6 avril 2017 relative à la création d’organismes dédiés à l’exercice de l’activité de retraite professionnelle supplémentaire et à l’adaptation des régimes de retraite supplémentaire en unités de rente, prise sur le fondement de la loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique, dite Sapin II. (2) Article L. 3312-3 du code du travail.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 La mise en place d’un PERECO doit être négociée dans les conditions prévues aux 1° à 3° de l’article L. 3322-6 du code du travail dès lors que l’entreprise compte au moins un délégué syndical ou est dotée d’un comité social et économique (CSE) (1). Dans le cas contraire ou en cas d’échec de la négociation, le PERECO peut être institué par une décision unilatérale du chef d’entreprise ou par ratification d’un projet d’accord par deux tiers du personnel.
 
@@ -520,7 +495,6 @@ Le PERECO peut être alimenté par les versements volontaires du titulaire, sans
 (1) Les modalités énumérées aux 1° à 3° de l’article L. 332-6 du code du travail sont la convention ou l’accord collectif de travail, l’accord entre l’employeur et les représentants d’organisations syndicales représentatives dans l’entreprise, et l’accord conclu au sein du CSE. (2) Alinéa premier de l’article L. 224-17 du code monétaire et financier. (3) Article D. 224-11 du code monétaire et financier, pris en application du deuxième alinéa de l’article L. 224-17 du code monétaire et financier. (4) L’article L. 224-13 du code monétaire et financier exonère expressément les versements volontaires du salarié sur un PERECO du plafond annuel de 25 % de sa rémunération annuelle, en vigueur aussi bien pour le plan d’épargne d’entreprise (PEE) que pour le PERCO préexistant à la loi PACTE. (5) Article D. 224-10 du code monétaire et financier, pris en application de l’article L. 3332-11 du code du travail et de l’article L. 224-13 du code monétaire et financier. (6) 1° et 2° de l’article L. 224-20 du code monétaire et financier. (7) Article L. 224-18 du code monétaire et financier.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 À l’échéance du PERECO, les droits acquis peuvent être liquidés dans les mêmes conditions que le PER individuel, soit sous forme de rente ou de capital, à l’exception des droits issus du compartiment n° 3.
 
@@ -535,7 +509,6 @@ Le PEROB est le type de PER susceptible d’être alimenté par la plus grande v
 - Au titre des dispositions communes régissant le PERECO et le PEROB, les entreprises qui ont mis en place un plan d’épargne d’entreprise (PEE) depuis plus de trois ans doivent ouvrir une négociation afin de mettre en place un PER (1) Article L. 224-23 du code monétaire et financier. (2) Alinéa premier de l’article L. 224-24 du code monétaire et financier. (3) Article L. 224-25 du code monétaire et financier. (4) Troisième alinéa de l’article L. 224-6 du code monétaire et financier.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 d’entreprise obéissant aux nouvelles règles (1). Par ailleurs, l’entreprise peut choisir de réunir un PERCO et un PEROB dans un plan d’épargne retraite unique (PERU), sous réserve d’une négociation collective préalable (2). Ce regroupement permet à l’employeur d’en simplifier la gestion, de négocier dans de meilleures conditions les frais afférents auprès du gestionnaire et d’offrir un interlocuteur unique aux salariés.
 
@@ -554,7 +527,6 @@ La loi n° 92-108 du 3 février 1992 relative aux conditions d’exercice des ma
 Ce dispositif de retraite supplémentaire est ouvert aux élus municipaux (4), aux conseillers départementaux (5) et aux conseillers régionaux (6). Il a donné lieu à la mise en place de deux contrats distincts. D’une part, le Fonds de pension des élus (1) Second alinéa de l’article L. 224-9 du code monétaire et financier. (2) Article L. 224-27 du code monétaire et financier. (3) Article R. 2123-24 du code général des collectivités territoriales. (4) Article L. 2123-27 du code général des collectivités territoriales. (5) Article L. 3123-22 du code général des collectivités territoriales. (6) Article L. 4135-22 du code général des collectivités territoriales.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 locaux (Fonpel), créé en 1993 par l’Association des maires de France (AMF), propose un contrat d’assurance individuel. D’autre part, la Caisse autonome de retraite des élus locaux (Carel-Mudel), créée en 1993 par la Mutuelle des élus locaux, propose un contrat d’assurance collectif.
 
@@ -571,7 +543,6 @@ Concrètement, la rente bénéficie d’une majoration de l’État comprise ent
 (1) Par une décision de son assemblée générale en date du 28 juin 2018, le régime Carel avait introduit dans son contrat une faculté pour ses élus adhérents de retirer à tout moment, sous la forme d’un capital, tout ou partie de l’épargne. Cette possibilité a été supprimée par l’article 7 de l’ordonnance n° 2019-766 du 24 juillet 2019 portant réforme de l’épargne retraite afin d’aligner les règles applicables aux contrats Fonpel et Carel. (2) Les élus locaux ne sont plus tenus, depuis le 1er janvier 2013, de cesser leur activité professionnelle pour être affiliés en qualité d’élus locaux au régime général des salariés du secteur privé. Un seuil d’affiliation, correspondant à 50 % du PASS aux termes de l’article D. 382-34 du code de la sécurité sociale, est toutefois prévu à l’article L. 382-31 du code de la sécurité sociale.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 de la Nation. Le total formé par la rente et la majoration spéciale de l’État est limité à un plafond dit majorable fixé à 125 points d’indice des pensions militaires d’invalidité (1), soit 1 987,50 euros à compter du 1er janvier 2024. La loi de finances initiale pour 2024 (2) a ouvert 194,96 millions d’euros en autorisations d’engagement (AE) et en crédits de paiement (CP) en 2024 au titre de la majoration de la RMC, en recul de 16,46 millions d’euros par rapport à 2023 en raison de la diminution structurelle du nombre de bénéficiaires (3).
 
@@ -588,7 +559,6 @@ En pratique, les contrats « article 39 » sont essentiellement mis en place par
 d’autant plus élevés que les rémunérations sont faibles ». Il estime que le taux de remplacement net à l’âge
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 « article 39 » créent une obligation de résultat pour l’entreprise, qui s’engage sur un niveau prédéterminé de prestations. À l’inverse du PEROB, les bénéficiaires ne doivent pas relever d’une catégorie dite objective de salariés au sens de l’article L. 224-24 du code monétaire et financier.
 
@@ -603,7 +573,6 @@ d’ouverture des droits s’élève, pour la génération 1962 et pour une carr
 PACTE, a supprimé le régime des contrats à prestations définies « à droits aléatoires » établi par l’article L. 137-11 du code de la sécurité sociale. Ce régime était contraire au droit de l’Union européenne, en particulier à l’article 4 de la directive 2014/50/UE du Parlement européen et du Conseil du 16 avril 2014 relative aux prescriptions minimales visant à accroître la mobilité des travailleurs entre les États membres en améliorant l’acquisition et la préservation des droits à pension complémentaire, dite directive portabilité retraite. Communément appelés « retraites chapeau », la liquidation des droits acquis était subordonnée à la présence du bénéficiaire au sein de l’entreprise au moment de son départ à la retraite. Depuis le 4 juillet 2019, aucun nouveau contrat à droits aléatoires ne peut être ouvert et les contrats existants ne peuvent plus accueillir de nouveaux affiliés.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 cotisations et 1,1 milliard d’euros de prestations (1). À la même période, l’ensemble des produits d’épargne retraite représentait 260 milliards d’euros de provisions mathématiques, 19,9 milliards d’euros de cotisations et 18,5 milliards d’euros de prestations.
 
@@ -624,7 +593,6 @@ Selon les données communiquées par la direction générale du Trésor, l’enc
 [^31]: 31 décembre 2022 (data.drees).
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 L’ensemble des parties prenantes souligne que le dynamisme du PER contribue au développement de l’épargne retraite en France, porté par les collectes nouvelles, au-delà des seuls transferts vers les produits issus de la loi PACTE. En parallèle, le nombre de titulaires d’un PER progresse fortement et démontre, selon France Assureurs, que le dispositif « a rapidement trouvé son public ». Le nombre de titulaires d’un PER s’établit à près de 10,4 millions de bénéficiaires au 31 mars 2024. Les PER individuels comptent 3,9 millions de titulaires, contre respectivement 3,2 millions de titulaires d’un PERECO et 3,4 millions de titulaires d’un PEROB.
 
@@ -639,7 +607,6 @@ L’ensemble des parties prenantes souligne que le dynamisme du PER contribue au
 Source : réponses écrites de la direction générale du Trésor.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Par ailleurs, le PER résiste mieux à la contraction du flux des placements financiers que d’autres produits d’épargne, qui ont souffert du contexte macro-économique défavorable de l’année 2023. À titre d’exemple, l’assurance vie a subi une décollecte importante en fonds euros en raison de l’inflation dégradant la performance des contrats, compensée par le dynamisme des supports en unités de compte. La collecte nette de l’assurance vie s’établit ainsi à 3,4 milliards d’euros en 2023, contre 9,3 milliards d’euros en 2022 (1). Sur la même période, la collecte nette annuelle du PER progresse de 7,3 milliards d’euros à 8,4 milliards d’euros (2). L’épargne retraite, dont l’horizon de placement est plus long, semble moins sensible à la conjoncture économique.
 
@@ -652,7 +619,6 @@ Les rapporteurs soulignent en particulier la trajectoire dynamique du PERECO, do
 (1) Rapport annuel de performances (RAP) du programme 145 Épargne de la mission Engagements financiers de l’État annexé au projet de loi de règlement du budget et d’approbation des comptes pour 2023, p. 5. (2) La collecte nette du PER désigne la différence entre les versements et les sorties de capitaux, en intégrant les transferts.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Le développement du PEROB est moins dynamique que celui du PERECO. Le premier représente 13,1 milliards d’euros de provisions mathématiques pour 1,5 milliard d’euros de cotisations en 2022, contre 20,1 milliards d’euros pour 3,1 milliards d’euros s’agissant du second. Les organisations patronales entendues par les rapporteurs ont insisté sur le caractère « engageant » des versements obligatoires réalisés par l’employeur sur un PEROB et sur le « handicap » que constituait, pour le salarié, la sortie obligatoire en rente des sommes recueillies sur le compartiment n° 3.
 
@@ -661,7 +627,6 @@ Les données de la DREES ne portent que sur la part des salariés couverts par u
 (1) DREES, Les retraités et la retraite – édition 2023, Panoramas de la DREES, p. 272.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 <!-- tableau id=p037-t160 pages=37 -->
 - **Titre** : ÉVOLUTION DES ENCOURS DU PER ET DES PRODUITS D’ÉPARGNE RETRAITE (2019-2024)
@@ -679,7 +644,6 @@ Les données de la DREES ne portent que sur la part des salariés couverts par u
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 - L’incidence de l’extension de la sortie en capital et des cas de déblocage anticipé sur le dynamisme de l’épargne retraite est difficile à estimer, bien que l’ensemble des acteurs auditionnés estime que cette souplesse supplémentaire est attractive pour les épargnants.
 
@@ -706,7 +670,6 @@ La direction générale du Trésor se borne à indiquer que les nouveaux motifs 
 [^31]: 31 décembre 2022, data.drees.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Cet ordre de grandeur, s’il ne se veut pas représentatif, témoigne toutefois de l’ampleur probable du recours au motif de déblocage anticipé relatif à l’acquisition de la résidence principale.
 
@@ -725,7 +688,6 @@ La structure des dépenses de retraite entre le secteur public et le secteur pri
 (1) COR, Rapport annuel. Évolutions et perspectives des retraites en France, juin 2024, p. 10. (2) COR, Rapport annuel. Évolutions et perspectives des retraites en France, juin 2023, p. 73.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 dépenses publiques et des régimes obligatoires fonctionnant sur le principe de la répartition (1). À l’inverse, les régimes privés par capitalisation sont prédominants (Pays-Bas, Royaume-Uni) ou largement développés (États-Unis) dans d’autres pays.
 
@@ -759,7 +721,6 @@ Source : commission des finances, d’après les données de l’OCDE (Pensions 
 (1) Les seuls régimes obligatoires par capitalisation sont, en France, la retraite additionnelle de la fonction publique (RAFP) et le régime complémentaire des pharmaciens géré par la Caisse d’assurance vieillesse des pharmaciens (CAVP), dont les provisions s’élevaient à 37,9 milliards d’euros au 31 décembre 2022, soit 1,4 % du PIB. Par comparaison, les réserves des régimes obligatoires par répartition atteignaient 162,5 milliards d’euros, soit 6,2 % du PIB (COR, Rapport annuel. Évolutions et perspectives des retraites en France, juin 2023, p. 124).
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Le régime fiscal de l’épargne retraite, une (quasi) exception française
 
@@ -780,7 +741,6 @@ La situation financière des personnes retraitées est globalement favorable en 
 (1) COR, Rapport annuel. Évolutions et perspectives des retraites en France, juin 2023, p. 175.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 NIVEAU DE VIE RELATIF DES SENIORS PAR RAPPORT À L’ENSEMBLE DE LA POPULATION (2020)
 
@@ -811,7 +771,6 @@ La trajectoire de développement de l’épargne retraite, portée par le déplo
 - enfin, l’épargne retraite contribue au financement des surcoûts pesant sur les personnes retraitées confrontées à la dépendance (adaptation du logement, (1) COR, Rapport annuel. Évolutions et perspectives des retraites en France, juin 2023, p. 163. (2) DREES, Plus de la moitié des personnes parties à la retraite entre juillet 2019 et juin 2020 avaient mal anticipé leur montant de pension, Études et résultats, n° 1285, novembre 2023.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 hébergement dans un établissement spécialisé, etc.). Le vieillissement de la population française conduira inévitablement à accroître les dépenses relatives à la perte d’autonomie. Selon la DREES, près de 3 millions de personnes âgées pourraient être dépendantes en 2030, sur une population totale de 21 millions de personnes âgées de plus de 60 ans. Il s’agirait d’une augmentation de 384 000 personnes âgées dépendantes par rapport à 2019, fondée sur un scénario « intermédiaire » dans lequel l’espérance de vie sans perte d’autonomie augmenterait d’autant d’années que l’espérance de vie globale (1).
 
@@ -824,7 +783,6 @@ Le PER est un support d’investissement adapté au financement de l’économie
 (1) DREES, Révision des données issues du modèle Lieux de vie et autonomie (Livia), mars 2024, p. 5. (2) Dominique Libault, Grand âge, le temps d’agir, rapport issu de la concertation relative au grand âge et à l’autonomie, mars 2019, p. 135. (3) L’articleL. 224-3-1 du code monétaire et financier, issu de la loi n° 2023-973 du 23 octobre 2023 relative à l’industrie verte, a élargi la liste des titres éligibles ouverts à l’acquisition dans le cadre d’un PER aux parts
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 0,1 milliard d’euros dans des titres de dette d’entreprises non cotées, pour 0,1 milliard d’euros dans des actions et obligations de PME et d’ETI cotées et pour 0,8 milliard d’euros dans des projets d’infrastructures.
 
@@ -849,7 +807,6 @@ Enfin, la généralisation de la gestion pilotée par défaut permet également 
 de fonds d’investissement destinés aux investisseurs professionnels, dont les fonds de capital investissement relevant de la catégorie des fonds communs de placement à risques (FCPR), des fonds communs de placement dans l’innovation (FCPI) et des fonds d’investissement de proximité (FIP).
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Les perspectives incertaines d’un produit européen d’épargne retraite
 
@@ -864,7 +821,6 @@ Le rapport de M. Christian Noyer, gouverneur honoraire de la Banque de France, s
 Le ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique, M. Bruno Le Maire a appelé le 23 février 2024, dans le cadre des réunions de l’Eurogroupe et de la session informelle du Conseil de l’Union européenne pour les affaires économiques et financières (ECOFIN), à la mise en place d’un « produit d’épargne européen », dont les caractéristiques et le rendement seraient définis avec « les États volontaires qui le souhaitent ».
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 \3.  Les produits d’épargne retraite sont inégalement répartis dans la population et cohabitent avec d’autres produits d’épargne mobilisés en vue de la retraite
 
@@ -883,7 +839,6 @@ L’augmentation tout au long de la période d’activité du niveau de vie des 
 selon l’âge. Données annuelles de 1994 à 2021, 2023). Il atteint 25 850 euros en 2021, contre 23 640 euros pour les personnes de 30 à 39 ans par exemple.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Les résultats de l’enquête Histoire de vie et patrimoine 2020-2021 de l’Institut national de la statistique et des études économiques (INSEE) confirment cette appréciation. Le taux de détention des contrats de retraite supplémentaire parmi les moins de 40 ans est le plus faible des produits d’épargne à l’exception des livrets d’épargne bancaires dits non-réglementés, dont les intérêts sont soumis au prélèvement forfaitaire unique (PFU). À titre d’exemple, 5,4 % des ménages dont la personne de référence est âgée de moins de 30 ans détiennent un produit d’épargne retraite ou un plan d’épargne populaire (PEP), alors que 22,1 % de cette classe d’âge détient une assurance vie (1). Le même constat prévaut pour les personnes âgées de 30 à 39 ans, dont les taux de détention d’un produit d’épargne retraite et d’une assurance vie s’établissent respectivement à 13,5 % et 33,4 %.
 
@@ -896,7 +851,6 @@ Les rapporteurs se félicitent toutefois du rajeunissement des souscripteurs de 
 (1) INSEE, La composition du patrimoine des ménages évolue peu à la suite de la crise sanitaire, Insee Première, n° 1899, mai 2022, p. 2.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 RÉPARTITION DES NOUVEAUX ADHÉRENTS À UN PRODUIT D’ÉPARGNE RETRAITE,
 
@@ -957,7 +911,6 @@ Les catégories socioprofessionnelles précitées sont associées à des niveaux
 (1) INSEE, Revenus et patrimoine des ménages. Édition 2021, Insee Références, 2021, p. 140. (2) Parmi les actifs souscrivant régulièrement un produit d’épargne retraite, les indépendants (agriculteurs, artisans, chefs d’entreprise) sont la catégorie socioprofessionnelle la plus hétérogène. Selon l’INSEE, les 10 % les plus modestes ont un niveau de vie inférieur à 9 140 euros par an et les 10 % les plus aisés un niveau de vie supérieur à 51 820 euros par an, soit un rapport interdécile de 5,7 contre 3,3 pour l’ensemble des actifs et 3,2 pour les cadres et professions intellectuelles supérieures.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 <!-- tableau id=p049-t093 pages=49 -->
 - **Titre** : RÉPARTITION DE LA DÉTENTION D’ACTIFS PATRIMONIAUX NON PROFESSIONNELS SELON LA CATÉGORIE SOCIOPROFESSIONNELLE (2021)
@@ -983,7 +936,6 @@ Les catégories socioprofessionnelles précitées sont associées à des niveaux
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 - La retraite par capitalisation implique, par définition, que l’épargnant ait la possibilité de consacrer tout au long de sa vie professionnelle une partie de ses revenus pour compléter sa pension de retraite.
 
@@ -1002,7 +954,6 @@ Les catégories socioprofessionnelles précitées sont associées à des niveaux
 XVIe législature), p. 99.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 # b. L’épargne retraite n’est pas le principal produit mobilisé par les Français aux fins de préparation de la retraite
 
@@ -1019,7 +970,6 @@ En premier lieu, l’investissement immobilier en vue de l’acquisition de la r
 (1) AG2R La Mondiale, Amphithéa et le Cercle de l’épargne, Enquête « Les Français, l’épargne et la retraite », avril 2023, p. 8. (2) Le Cercle des épargnants, Baromètre « Les Français, l’épargne et la retraite », février 2024, p. 23.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 de 65 ans ou plus, contre 57,8 % en moyenne pour l’ensemble de la population (1). L’acquisition et la détention de la résidence principale sont assorties de divers avantages fiscaux, tels que l’abattement de 30 % sur la valeur vénale du bien au titre de l’assiette de l’impôt sur la fortune immobilière (IFI) (2). La plus-value immobilière réalisée lors de la cession de la résidence principale du cédant est exonérée d’IR (3), tandis que la plus-value réalisée à l’occasion de la cession d’un bien autre que la résidence principale est réduite d’un abattement croissant pour chaque année de détention au-delà cinquième, donnant lieu à une exonération d’IR à partir de 22 ans et à une exonération de prélèvements sociaux à partir de 30 ans (4). Les revenus des logements dont le propriétaire se réserve la jouissance sont exonérés d’IR (5). Ce principe de non-imposition des « loyers fictifs », auquel les rapporteurs soulignent leur attachement, a utilement été introduit par l’article 11 de la loi n° 64-1279 du 23 décembre 1964 de finances pour 1965 afin de soutenir l’accession à la propriété.
 
@@ -1030,7 +980,6 @@ En troisième lieu, l’assurance vie offre les mêmes garanties que les livrets
 (1) INSEE, Revenus et patrimoine des ménages. Édition 2021, Insee Références, 2021, p. 179. (2) Deuxième alinéa du I de l’article 973 du code général des impôts. (3) 1° du II de l’article 150 U du code général des impôts. (4) Article 150 VC du code général des impôts. (5) II de l’article 15 du code général des impôts. (6) L’article 120 de la loi n° 2008-1443 du 30 décembre 2008 de finances rectificative pour 2008 attribue une garantie d’État aux épargnants pour les sommes déposées sur les livrets dont les dépôts sont centralisés en tout ou partie dans le fonds d’épargne géré par la Caisse des dépôts et consignations, ainsi que pour les intérêts afférents à ces sommes dans la limite de 100 000 euros par déposant et par établissement où sont déposées ces sommes. (7) Article L. 132-12 du code des assurances. (8) I de l’article 990 I du code général des impôts.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 entendus par les rapporteurs ont indiqué que le plan d’épargne en actions (PEA) et l’épargne salariale étaient mobilisés, dans une moindre mesure, en vue du financement de la retraite. Ces produits bénéficient également d’un régime fiscal avantageux, soumis à une durée de détention minimale :
 
@@ -1043,7 +992,6 @@ Ces investissements répondent à une logique de diversification, qui permet à 
 (1) 5° bis de l’article 157 du code général des impôts. (2) Article 163 bis B du code général des impôts. (3) Article L. 3332-1 du code du travail
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 B.  LE TRAITEMENT SOCIO-FISCAL DE L’ÉPARGNE RETRAITE EST
 
@@ -1060,7 +1008,6 @@ Si la possibilité de déduire de l’impôt sur le revenu (IR) les versements v
 Le cadre socio-fiscal des revenus au regard du PER dépend de plusieurs variables. Ainsi, on distingue la fiscalité « à l’entrée » (i) qui porte sur les versements effectués sur le contrat, de la fiscalité « à la sortie » (ii) qui porte sur les versements dont bénéficie l’épargnant lorsqu’il liquide son contrat. Or, la fiscalité à l’entrée varie en fonction de la nature des versements (volontaires ou obligatoires), de la possibilité ou non de les déduire de son revenu imposable et de la nature du revenu dont ils sont déduits (global ou catégoriel), tandis que la fiscalité à la sortie dépend du mode et de la justification de la sortie (en rente, en capital, en cas de déblocage anticipé) et du choix fait initialement par l’épargnant de déduire ou non ses versements lorsque cela est possible.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 La possibilité pour l’épargnant de déduire les versements volontaires de l’assiette de l’IR a été généralisée par la réforme de 2019, qui a aussi ouvert la possibilité pour les épargnants de ne pas déduire les versements. Le choix de la déductibilité – qui fait l’objet d’un plafonnement – emporte des conséquences sur l’IR et les prélèvements sociaux appliqués à la sortie, en prévoyant une imposition réduite en cas de non-recours à la déduction. L’incidence sur les finances publiques de la déduction des versements volontaires de l’IR dû par les assurés-souscripteurs fait l’objet d’interrogations (iii).
 
@@ -1087,7 +1034,6 @@ En outre, lorsque les versements volontaires d’une année sont inférieurs à 
 (PEROB ou PERECO) ou de versements effectués sur les plans d’épargne retraite individuels, qui ne peuvent être que volontaires.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Pour les travailleurs indépendants (titulaires de bénéfices industriels et commerciaux (BIC) ou de bénéfices non commerciaux (BNC), chefs d’entreprises ou d’exploitations agricoles et dirigeants « article 62 (1) »), les articles 154 bis et 154 bis-0 A du CGI prévoient que les versements volontaires sont déductibles des BIC ou BNC, ou sur le revenu professionnel imposable des chefs d’exploitation ou d’entreprise agricole dans la limite du plus élevé des deux plafonds suivants :
 
@@ -1112,7 +1058,6 @@ Ce mode de détermination du plafond s’applique également aux versements des 
 (1) Par renvoi à l’article 62 du CGI, qui définit le traitement fiscal des rémunérations de certains dirigeants et associés de sociétés soumises à l’impôt sur les sociétés. Leurs revenus sont imposés dans la catégorie des traitements et salaires, mais ils sont affiliés au régime général de la sécurité sociale en qualité de travailleur indépendant. (2) Cet abondement est exonéré d’impôt sur le revenu et de cotisations sociales dans la limite de 16 % du PASS, soit 7 418 euros en 2024. (3) Cette possibilité est admise par le I-1-d de l’article 163 quatervicies du CGI.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Pour les non-salariés, les montants à prendre en compte sont les suivants :
 
@@ -1131,7 +1076,6 @@ Ainsi, la part des versements volontaires correspondant à la garantie « planch
 ainsi que de deux garanties réservées à certaines catégories de professionnels (garanties de prévoyance complémentaires conçues pour les travailleurs non-salariés non agricoles et garantie prévoyant le versement d’indemnités en cas de perte d’emploi subie d’un assuré exerçant une activité de chef d’exploitation ou d’entreprise agricole).
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 invalidité prévue au 2° et à la garantie perte d’autonomie prévue au 3° peuvent être, sur option, déduites du revenu global ou du revenu catégoriel de l’assuré. La situation est différente pour les versements correspondant aux garanties réservées aux travailleurs non-salariés et prévues aux 4° (1) et 5° de l’article L. 142-3 du code des assurances. Elles sont déductibles pour les titulaires de BIC et BNC et les dirigeants non-salariés (2) et ce sans possibilité de renoncer à la déduction.
 
@@ -1140,7 +1084,6 @@ En outre, les plafonds de déductibilité varient selon les garanties. Ils sont 
 (1) Soit aux termes de l’article L. 142-3 du code des assurances, la « garantie prévoyant le versement de prestations de prévoyance complémentaire à l’exclusion des garanties mentionnées aux 1° à 3° du présent article. Ces garanties peuvent notamment prévoir la prise en charge des cotisations jusqu’à l’âge de la retraite en cas d’incapacité ou d’invalidité de l’assuré ». Elle vise les assurés exerçant une activité professionnelle non salariée non agricole ou ayant exercé une telle activité et bénéficiant à ce titre d’une pension de vieillesse. (2) Elles ne sont en revanche pas déductibles pour les titulaires de BA, conformément à l’alinéa 2 de l’article 154 bis-0 A du CGI. (3) Déductibilité des versements dans la limite d’un montant égal à la somme de 7 % du montant annuel du PASS et de 3,75 % du bénéfice imposable, sans que le total ainsi obtenu puisse excéder 3 % de 8 fois le montant annuel du PASS (voir l’article 154 bis du CGI). (4) Déductibilité des versements dans une limite égale au plus élevé des deux montants suivants : 1,875 % du bénéfice imposable dans la limite de 8 fois le montant annuel du PASS ou 2,5 % du montant annuel du PASS (voir l’article 154 bis du CGI).
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 FISCALITÉ À L’ENTRÉE DES VERSEMENTS CORRESPONDANT
 
@@ -1162,7 +1105,6 @@ FISCALITÉ À L’ENTRÉE DES VERSEMENTS CORRESPONDANT
 Enfin, conformément aux règles prévues par le droit fiscal français et européen, en tenant compte également des conventions fiscales internationales en vigueur, les contribuables dont le domicile fiscal est situé à l’étranger bénéficient d’un régime spécifique en matière de déductibilité.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 L’éligibilité des non-résidents fiscaux au régime de déductibilité du PER
 
@@ -1183,7 +1125,6 @@ Enfin, certaines sommes issues de l’épargne salariale et en principe imposabl
 - les sommes versées par un salarié sur un PER collectif et provenant d’un abondement de l’employeur en temps ou en argent à un compte épargne-temps (1) Ces exonérations ne valent que pour les versements sur un PER effectués en vue de la retraite et non pour les versements faits au titre des différentes garanties complémentaires de prévoyance.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 (CET), dans la limite de 16 % du PASS et éventuellement diminuée des versements de l’entreprise sur le PER collectif et les plans d’épargne salariale ;
 
@@ -1208,7 +1149,6 @@ Les principaux paramètres déterminant le traitement socio-fiscal des prestatio
 (1) L’article 83 du CGI définit les versements obligatoires comme les cotisations ou primes versées aux régimes de retraite supplémentaire lorsqu’ils ont pour objet l’acquisition et la jouissance de droits viagers, auxquels le salarié est affilié à titre obligatoire.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 - La sortie en rente
 
@@ -1223,7 +1163,6 @@ Les versements correspondant à l’épargne salariale, qu’ils aient été ou 
 Nécessairement déduits (voir supra), les versements obligatoires donnent lieu à la sortie à l’application du régime des RVTG ainsi qu’au prélèvement de la CSG sur les revenus de remplacement (5). En conséquence, la rente issue des versements obligatoires se voit appliquer une CSG progressive, dont le taux varie en fonction du revenu du ménage (taux zéro en cas d’exonération, taux réduit de 3,8 %, taux médian de 6,6 %, taux normal de 8,3 % (6)), tandis que la rente issue des (1) Cet abattement est plafonné, à hauteur de 4 321 euros pour les revenus perçus en 2023. (2) Il s’agit des prélèvements sociaux prévus par l’article L. 136-7 du code de la sécurité sociale au titre des produits de placement. (3) Conformément au 6. de l’article 158 du CGI, la fraction taxable est fixée à 70 %, 50 %, 40 % ou 30 % selon que le crédirentier est âgé respectivement de moins de 50 ans, de 50 à 59 ans, de 60 à 69 ans ou d’au moins 70 ans. (4) Il s’agit des prélèvements sociaux prévus par l’article L. 136-6 du code de la sécurité sociale au titre des revenus du patrimoine. (5) Voir l’article L. 136-1-2, I du code de la sécurité sociale (CSS). (6) Auquel s’ajoutent la CASA et la CRDS, aboutissant aux taux globaux suivants : 4,3 %, 7,4 % et 9,1 %.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 versements volontaires ou d’épargne salariale est soumise au taux de 9,2 %, applicable sur les revenus d’activité, du patrimoine et de placements. Pour 2024, le taux applicable dépend du revenu fiscal de référence 2022.
 
@@ -1251,7 +1190,6 @@ La fiscalité des prestations versées en capital repose systématiquement, à l
 Ainsi, en cas de déduction fiscale à l’entrée, les versements en capital sont imposables selon les règles applicables aux pensions de retraite, mais sans application de l’abattement de 10 % propre à cette catégorie et sans possibilité d’opter pour le prélèvement forfaitaire libératoire de 7,5 % (1). La règle est identique pour les capitaux reçus suite au rachat de rentes de faible montant (voir supra) (2), y compris lorsqu’ils proviennent de versements obligatoires.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 En pratique, la part correspondant aux versements est imposée au barème progressif de l’impôt sur le revenu et la part correspondant aux produits de ces versements se voit appliquer le prélèvement forfaitaire unique (PFU), dont le taux est de 30 % (12,8 % au titre de l’IR et 17,2 % au titre des prélèvements sociaux), sauf option pour l’imposition au barème de l’IR (3). Cela concerne les produits issus des versements volontaires, des versements correspondant à l’affectation à un PER de sommes issues de l’épargne salariale lorsque ces versements n’ont pas été exonérés et des versements obligatoires dans le cas du rachat en capital des rentes de faible montant (4).
 
@@ -1268,7 +1206,6 @@ Si le déblocage est motivé par l’achat de la résidence principale, le trait
 (1) Le prélèvement forfaitaire libératoire (PFL) est un prélèvement fiscal qui est utilisé pour la taxation de certains produits de placement comme l’assurance vie, dont les gains peuvent être imposés au PFL dont le taux varie en fonction de la date de rachat du contrat. (2) Aux termes de l’article A. 160-2 du code des assurances, lorsque la rente mensuelle déterminée à l’échéance d’un PER est inférieure à un montant fixé à 110 euros, le versement d’un capital peut, sous réserve de l’accord du titulaire du plan, se substituer à cette rente. (3) Voir l’article 200 A du CGI. Le taux de 17,2 % correspond au cumul entre la CSG (taux de 9,2 % applicable aux revenus du patrimoine et de placement et sur les revenus d’activité), la CRDS (0,5 %) et le prélèvement de solidarité (7,5 %). (4) Les versements issus de l’épargne salariale et n’ayant pas été exonérés à l’entrée sont exonérés d’IR et de prélèvements sociaux à la sortie, mais les produits du capital sont soumis au PFU. Les versements issus de l’épargne salariale exonérés à l’entrée sont totalement exonérés d’IR, seuls des prélèvements sociaux sont dus sur les produits, en tant que produits de placement.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 prélèvements sociaux. La part du capital débloqué correspondant aux gains est imposée au PFU.
 
@@ -1279,7 +1216,6 @@ En l’absence de déduction, la part du capital débloqué correspondant aux ve
 et les jours de congé non pris.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — Sortie — 66 — -->
 
 (phase de restitution des droits)
 
@@ -1352,7 +1288,6 @@ RVTG (CGI, art. 79 et 158, 5 a)
 Source : commission des finances d’après le code général des impôts (CGI), le code monétaire et financier (Comofi) et le code de la sécurité sociale (CSS).
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 iii.  La portée discutable de l’avantage fiscal à l’entrée
 
@@ -1381,7 +1316,6 @@ En revanche, est évalué le coût budgétaire de plusieurs dispositions fiscale
 Or, la portée de cet avantage fiscal a fait l’objet d’appréciations diverses parmi les acteurs auditionnés, certains y voyant un avantage indéniable compte tenu d’une probabilité élevée de baisse de revenus à la retraite, des revenus obtenus grâce au placement des versements et de l’incidence de l’inflation, dont les effets combinés peuvent assurer une imposition des prestations inférieure à la fiscalité de la déduction, d’autres y voyant un avantage en trompe-l’œil. Selon cette deuxième approche, en dépit du gain obtenu grâce à la fructification des revenus placés sur un PER, l’opération fiscale ne serait intéressante qu’à partir d’une imposition sur le revenu atteignant a minima le taux marginal d’imposition de 30 %, sans garantie néanmoins, l’hypothèse d’une fiscalité constante rencontrant plusieurs limites. Ainsi, la diminution des revenus peut par exemple être contrebalancée par une dégradation du quotient familial par rapport à la date de la déduction, limitant ainsi la baisse d’imposition.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Du point de vue de l’épargnant, il importe ainsi d’analyser l’avantage fiscal en tenant compte d’un ensemble de paramètres (rendement de l’épargne, cumul des versements individuels et d’entreprise, situation personnelle, etc.) afin d’en mesurer au mieux la portée. Cette analyse vaut également pour la comparaison entre les avantages respectifs de la sortie en rente et de la sortie en capital, qui dépendent du recours initial à la déduction mais aussi pour beaucoup de la situation de l’épargnant (niveau de revenus, besoins de liquidité, objectifs patrimoniaux) et doivent donc être évalués par le législateur en fonction des objectifs assignés au PER (voir infra). Ainsi, en cas de déduction, la fiscalité des rentes issues des versements volontaires est plus avantageuse que celle des prestations versées en capital et issues des mêmes versements. En effet, les premières sont imposées après abattement de 10 % au barème de l’IR, tandis que les deuxièmes sont imposées dès le premier euro. En revanche, la direction de la législation fiscale fait valoir le caractère comparable de la fiscalité des prestations issues de versements non-déduits, qu’ils soient servis sous forme de rentes ou de capital. Les prestations en capital ne sont imposées qu’à hauteur du produit des versements, au PFU, tandis que les sorties en rente sont imposées selon les règles des RVTO, modalité d’imposition qui permet d’exclure du champ de l’IR la part de la rente réputée couvrir le remboursement du capital.
 
@@ -1392,7 +1326,6 @@ Celle-ci est rattachée par l’administration fiscale à la mesure particulièr
 Complémentaire retraite des hospitaliers (CRH-CGOS), qui s’adresse toujours exclusivement au personnel hospitalier dans une logique affinitaire, sont des produits d’épargne retraite individuels. Ils ont cessé d’être commercialisés dans le cadre de la mise en place du PER.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 même année a été estimée à 1,196 milliard d’euros. Les cotisations facultatives des non-salariés déduites des revenus catégoriels BIC, BNC et BA, rattachées à la mesure particulière n° 190101 (1) n’ont toutefois pas été prises en compte dans cette estimation.
 
@@ -1413,7 +1346,6 @@ Ainsi, les contrats RMC, qui permettent aux anciens combattants et victimes de g
 (1) L’ensemble des mesures particulières sont identifiées au tome II de l’évaluation des Voies et moyens, annexée à chaque projet de loi de finances (https://www.budget.gouv.fr/documentation/le-projet-de-loi-de-finances-et-les-documents-annexes-pour-2024/evaluations-des-0).
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 réserve d’avoir effectué les versements nécessaires (1), reposent sur un double avantage à l’entrée (déductibilité des versements du revenu global) et à la sortie (exonération d’IR pour les rentes perçues par les assurés ayant la qualité d’ancien combattant ou veuve, d’orphelin ou d’ascendant de militaire décédé du fait de sa participation aux opérations (2)). Ce régime dérogatoire est plus favorable que le régime applicable au PER dans la mesure où il se fonde sur le principe de reconnaissance nationale et de droit à réparation au titre des services rendus à la Nation.
 
@@ -1428,7 +1360,6 @@ Dans le cas des contrats « article 82 », les cotisations versées par l’empl
 le versement en capital est exonéré d’impôt sur le revenu. (5) http://www.retraite-elus.fonpel.com/wp-content/uploads/2022/10/202210_Annexe-fiscale.pdf sociétés. La sortie en rente est imposée à l’IR selon les règles des RVTO et les sorties en capital ne se voient imposées qu’à hauteur des seules plus-values au PFU ou au barème de l’IR, à l’instar des versements non déduits alimentant un PER. Les sorties en cas de déblocage anticipé (1) sont exonérées d’IR.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 # b. L’imposition au titre de l’IFI dépend du type de support sur lequel est adossé le PER
 
@@ -1443,7 +1374,6 @@ L’imposition à l’IFI des PER assurantiels dépend de leur caractère rachet
 (1) Expiration des droits à l’assurance chômage, invalidité, décès du conjoint, surendettement, cessation d’activité non salariée à la suite d’un jugement de liquidation judiciaire. (2) https://www.senat.fr/questions/base/2022/qSEQ220701956.html (3) Un foyer fiscal est soumis à l’IFI lorsque la valeur nette taxable de son patrimoine immobilier est supérieure à 1 300 000 euros au 1er janvier de l’année fiscale de référence. Le barème de l’impôt, progressif, est fixé par l’article 977 du CGI. (4) L’assiette de l’IFI est précisée par l’article 965 du CGI. (5) La valeur de rachat des contrats d’assurance rachetables et des bons ou contrats de capitalisation exprimés en unités de compte mentionnées au deuxième alinéa de l’article L. 131-1 du code des assurances est incluse dans le patrimoine du souscripteur à hauteur de la fraction de leur valeur représentative des unités de compte constituées des actifs immobiliers mentionnés à l’article 965 appréciée dans les conditions prévues au même article 965 et à l’article 972 bis.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 Le caractère rachetable des PER assurantiels est constaté, selon la réponse gouvernementale susmentionnée, dans ces deux cas :
 
@@ -1475,7 +1405,6 @@ AUT-60-30/03/2023 (2) À noter que dans les cas de décès du souscripteur en ph
 le contrat revient de droit au payeur de la rente, qu’il soit assureur ou gestionnaire d’actifs, si la rente n’est pas réversible et sans annuités garanties.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 i.  PER compte-titres
 
@@ -1494,7 +1423,6 @@ Si l’assuré décède en phase d’épargne, soit avant d’avoir liquidé son
 (1) L’article 777 du CGI prévoit trois barèmes : un barème de droits applicables en ligne directe, un barème de droits applicables entre époux et partenaires liés par un pacte civil de solidarité et un barème applicable en ligne collatérale et entre non-parents. Les deux premières comportent sept tranches allant des sommes n’excédant pas 8 072 euros, taxées à hauteur de 5 %, aux sommes dépassant 1 805 677 euros, taxées à hauteur de 45 %, tandis que le barème applicable en ligne collatérale et entre non parents ne prévoit que quatre tranches et des taux d’imposition plus élevés (35 ou 45 % entre frères et sœurs vivants ou représentés, 55 % entre parents jusqu’au quatrième degré et 60 % au-delà du quatrième degré et entre non-parents). (2) Ces abattements sont visés aux articles 779 et 788 du CGI. (3) L’article 796-0 ter du CGI prévoit qu’est exonérée de droits de succession, la part de chaque frère ou sœur, célibataire, veuf, divorcé, ou séparé de corps, à la double condition qu’il soit, au moment de l’ouverture de la succession, âgé de plus de cinquante ans ou atteint d’une infirmité le mettant dans l’impossibilité de subvenir par son travail aux nécessités de l’existence et qu’il ait été constamment domicilié avec le défunt pendant les cinq années ayant précédé le décès. (4) https://bofip.impots.gouv.fr/bofip/13110-PGP.html/ACTU-2021-00189 bénéficiaire(s) (1) sont assujetties au prélèvement prévu à l’article 990 I du CGI. Ainsi, chaque bénéficiaire bénéficie d’un abattement à hauteur de 152 500 euros. Un prélèvement de 20 % s’applique pour la fraction de la part taxable de chaque bénéficiaire inférieure ou égale à 700 000 euros, un prélèvement de 31,25 % est appliqué pour la fraction de la part taxable excédant cette limite. Ces bornes sont identiques aux bornes appliquées à la transmission d’une assurance vie, mais le critère d’âge fixé à 70 ans pour être éligible au régime défini par l’article 990 I du CGI est appliqué différemment : il s’agit de l’âge du souscripteur au moment du décès dans le cas du PER et de l’âge du souscripteur au moment du versement des primes dans le cas de l’assurance vie. L’abattement fiscal est applicable à chaque bénéficiaire mais pas à l’ensemble des contrats détenus par l’assuré, il ne peut donc pas être démultiplié par la possession de plusieurs PER ou assurances vie.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 En outre, lorsque l’assuré décède avant 70 ans, les sommes correspondant aux primes versées sur un contrat d’assurance vie avant le 13 octobre 1998 et ayant fait l’objet d’un transfert sur un PER ouvert à compter du 1er octobre 2019 ne sont pas taxées (2).
 
@@ -1509,7 +1437,6 @@ Ainsi, comme pour le PER compte-titres, les règles générales d’exonération
 entre parents en ligne directe ou au profit du conjoint survivant ne sont pas assujetties au prélèvement institué par le I de l’article 990 I du CGI (débats Sénat, séance du 25 novembre 1998, JO du 26 novembre 1998, p. 4990). Cela étant, cette mesure ne concerne que les reversions de rente qui a été intégrée dans le calcul de la rente servie à l’assuré de son vivant. Elle ne s’applique pas, en revanche, en cas d’option effectuée après le s’applique que dans les cas où la réversion de la rente a fait l’objet d’un choix de l’assuré préalablement à son décès et n’est pas valable lorsque le bénéficiaire a choisi de se voir reverser les sommes transmises sous la forme d’une rente plutôt que d’un capital.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 Par ailleurs, conformément au deuxième alinéa du I de l’article 990 du CGI, la transmission d’un PER assurantiel individuel en phase d’épargne ou de réversion peut être exonérée du prélèvement prévu à l’article 990 I du CGI applicable lorsque l’assuré décède avant 70 ans, si les primes ont fait l’objet de versements régulièrement échelonnés dans leur montant (1) et leur périodicité (2) pendant une durée d’au moins quinze ans (3) et sont entrées en jouissance au plus tôt, à compter de la date de liquidation de la pension du redevable dans un régime obligatoire d’assurance vieillesse ou à l’âge légal de départ à la retraite fixé en application de l’article 351-1 du CSS. Cette exonération vaut de façon générale pour « les sommes, rentes ou valeurs quelconques dues à raison des rentes viagères constituées dans le cadre d’une activité professionnelle (4) ».
 
@@ -1520,7 +1447,6 @@ décès de l’assuré par le bénéficiaire à titre gratuit pour le service d�
 20230330#Assiette_du_prelevement_0673 versement, ce choix est sans incidence sur l’assiette dès lors qu’il ne s’agit que d’une modalité de paiement de la prestation. Dans ce cas, les rentes versées, qui n’ont pas été intégrées au calcul de la rente servie à l’assuré de son vivant, ne bénéficient pas de l’exonération du prélèvement prévu par l’article 990 I du CGI.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 <!-- tableau id=p076-t148 pages=76 -->
 - **Titre** : LA FISCALITÉ DU PER À LA TRANSMISSION
@@ -1540,7 +1466,6 @@ décès de l’assuré par le bénéficiaire à titre gratuit pour le service d�
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 # d. La fiscalité comparative des principaux produits d’épargne individuels reflète les différents objectifs assignés aux contrats (PER, assurance vie, PEA).
 
@@ -1551,7 +1476,6 @@ D’un point de vue comparatif, le principal constat concernant la fiscalité de
 L’application du régime des rentes viagères à titre onéreux aux sorties en rente de l’assurance vie et du PEA, de même qu’aux sorties en rente d’un PER correspondant à des versements non déduits, présente une cohérence d’ensemble entre des versements n’ayant bénéficié d’aucun avantage à l’entrée.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 COMPARAISON DE L’IMPOSITION DES REVENUS ISSUS DES VERSEMENTS VOLONTAIRES
 
@@ -1576,7 +1500,6 @@ COMPARAISON DE L’IMPOSITION DES REVENUS ISSUS DES VERSEMENTS VOLONTAIRES
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 COMPARAISON DE L’IMPOSITION DES REVENUS ISSUS DES VERSEMENTS VOLONTAIRES
 
@@ -1598,7 +1521,6 @@ COMPARAISON DE L’IMPOSITION DES REVENUS ISSUS DES VERSEMENTS VOLONTAIRES
 (1) Pour simplifier la lecture comparative, le présent tableau se limite aux versements volontaires, seul type de versements possible sur un PER comme sur un contrat d’assurance vie individuel, et au cas de contrats qui seraient ouverts aujourd’hui. En effet, la fiscalité des produits issus de l’assurance vie dépend à la fois de la date d’ouverture du contrat et de la date des versements. Apparus dans l’entre-deux-guerres, les contrats d’assurance vie n’ont subi aucune fiscalité jusqu’à la loi de finances pour 1983 qui a posé le principe de l’imposition des produits issus de ces contrats, tout en maintenant une exonération complète des contrats souscrits antérieurement, y compris au titre des primes versées par la suite. La loi de finances pour 2020 a mis fin à l’exonération complète des produits des contrats d’assurance vie souscrits avant le 1er janvier 1983, les produits perçus à compter du 1er janvier 2020 et se rattachant à des primes versées depuis le 10 octobre 2019 étant désormais taxables. En outre, en instaurant le PFU, la loi de finances pour 2018 l’a appliqué pour les produits des primes versées depuis le 27 septembre 2017 avec possibilité d’option pour le barème progressif de l’IR. Une présentation complète de la fiscalité des gains de l’assurance vie est fournie à la page 93 du rapport d’information remis par MM. Mattei et Sansu sur la fiscalité du patrimoine : https://www.assemblee-nationale.fr/dyn/16/rapports/cion_fin/l16b1678_rapport-information.pdf. (2) Conformément au 6. de l’article 158 du CGI, la fraction taxable est fixée à 70 %, 50 %, 40 % ou 30 % selon que le crédirentier est âgé respectivement de moins de 50 ans, de 50 à 59 ans, de 60 à 69 ans ou d’au moins 70 ans. (3) Certains PEA anciens sont soumis, selon leur maturité et la date de constatation des gains, à une application des prélèvements sociaux « par strates » aux taux en vigueur lors de la constatation du gain dits taux historiques. Pour un PEA ouvert en 2013, 2014, 2015, 2016 ou en 2017, soit d’une durée au 31 décembre 2017 de moins de cinq ans, deux modes de calcul des prélèvements sociaux sont applicables, selon la date de constatation du gain : prélèvements sociaux aux taux historiques pendant les cinq premières années du plan, soit 15,5 % pour la fraction du gain net constatée jusqu’au 31 décembre 2017 et 17,2 % à compter du 1er janvier 2018, prélèvements sociaux en vigueur au jour du retrait sur la part de gains générés à partir du cinquième anniversaire du plan, soit 17,2 % actuellement. Pour les PEA les plus anciens, deux modes de calcul des prélèvements sociaux coexistent également, selon la date de constatation du gain : maintien des prélèvements sociaux aux taux historiques par strates selon la date de constatation du gain pour tous les gains réalisés jusqu’au 31 décembre 2017, pour tout gain net réalisé depuis le 1er janvier 2018, application des prélèvements en vigueur au jour de la sortie, soit 17,2 % actuellement, sur l’intégralité du gain.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 17,20 % ou taux historiques (en fonction de la date de constatation du gain) Produits Prélèvements sociaux sur les produits de placement
 
@@ -1627,7 +1549,6 @@ Comparativement à l’assurance vie, la fiscalité du PER à la transmission es
 (1) Conformément au 6. de l’article 158 du CGI, la fraction taxable est fixée à 70 %, 50 %, 40 % ou 30 % selon que le crédirentier est âgé respectivement de moins de 50 ans, de 50 à 59 ans, de 60 à 69 ans ou d’au moins 70 ans.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 TABLEAU COMPARATIF DE LA FISCALITÉ DE L’ASSURANCE VIE
 
@@ -1652,7 +1573,6 @@ Pour rappel, les contrats d’assurance vie ouverts avant le 20 novembre 1991 pe
 respectées : versement de primes régulièrement échelonnées dans leur montant et leur périodicité pendant une durée d’au moins quinze ans.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 \2.  Pour les entreprises, le cadre socio-fiscal du plan d’épargne retraite est comparable à celui de l’épargne salariale
 
@@ -1673,7 +1593,6 @@ De même, les sommes versées sur un PEROB sont exclues de l’assiette des coti
 de son épargne salariale et est limité par un plafond fixé à 16 % du PASS pour les PER, tandis que le montant de l’abondement unilatéral peut être modulé chaque année de 0 à 2 % du PASS.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 par le code de la sécurité sociale et portant sur les organismes débiteurs des prestations et les modalités de mise en place du régime (1). L’exonération en elle-même ne fait pas l’objet d’un plafonnement, mais les versements sont plafonnés dans la limite la plus élevée des deux valeurs suivantes :
 
@@ -1692,7 +1611,6 @@ Ainsi, les versements de l’employeur sur un PERECO ou un PEROB exonérés de c
 dressé dans le rapport d’information de la commission des finances de l’Assemblée nationale sur l’évaluation des outils fiscaux et sociaux de partage de la valeur dans l’entreprise (M. Louis Margueritte et Mme Eva Sas), qui peut être consulté en ligne.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 d’un taux réduit de 16 % sous conditions (1). Ainsi, ce taux réduit est applicable lorsque le PER d’entreprise prévoit que l’allocation de l’épargne permettant une réduction progressive des risques pour le titulaire est affectée à l’acquisition de fonds comportant au moins 10 % de titres susceptibles d’être employés dans un PEA destiné au financement des PME ou ETI. Cela concerne les sommes versées sur un PER et issues de l’intéressement ou la participation, l’abondement éventuel de l’employeur, les droits issus d’un CET ou sommes correspondant à des jours de repos non pris, ainsi que les versements obligatoires de l’employeur.
 
@@ -1719,7 +1637,6 @@ L’APPLICATION DU FORFAIT SOCIAL AUX VERSEMENTS VOLONTAIRES DES
 (1) Défini à l’article L. 137-16 du code de la sécurité sociale, le forfait social au taux minoré de 16 % continue à bénéficier aux anciens PERCO à compter du 1er octobre 2022, dès lors que le pourcentage de titres PEA-PME dans l’allocation est au moins égal à 10 %. (2) Dans le cas des primes d’intéressement, l’exonération de forfait social est également appliquée aux entreprises employant au moins 50 et moins de 250 salariés. (3) Sauf pour les entreprises appartenant à une Unité Économique et Sociale (UES) de plus de 50 salariés. (4) Par tolérance, toutes les entreprises de moins de 250 salariés parties prenantes ou non d’une UES de plus de 250 salariés bénéficient de la suppression du forfait social. (5) Un employeur peut choisir de verser un abondement à ses salariés sur l’investissement de leur prime d’intéressement ou de participation, dès lors que celui-ci est prévu au règlement du plan d’épargne salariale. (6) Investissement en actions ou parts de fonds commun de placement d’entreprise (FCPE) relevant de l’article L. 214-165 du CMF du salarié. FCPE investi en actions ou certificats d’investissement émis par l’entreprise ou par une entreprise incluse dans le même périmètre de consolidation. (7) Depuis 2021, le forfait social au taux de 10 % est applicable au versement unilatéral de l’employeur destiné à l’acquisition de titres de l’entreprise ou d’une entreprise liée, lorsqu’il respecte les conditions suivantes : le versement unilatéral de l’employeur bénéficie à l’ensemble des adhérents au plan et le montant annuel
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 LE CADRE SOCIO-FISCAL DES VERSEMENTS DE L’EMPLOYEUR
 
@@ -1737,7 +1654,6 @@ LE CADRE SOCIO-FISCAL DES VERSEMENTS DE L’EMPLOYEUR
 total de ce versement n’excède pas 2 % du PASS. Ce versement unilatéral est pris en compte pour apprécier le plafond d’abondement global (versement unilatéral et abondement complétant le versement du salarié) de 8 % du PASS majoré de 80 %.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Le régime socio-fiscal des contrats « article 39 »
 
@@ -1764,7 +1680,6 @@ Le salarié titulaire du contrat bénéficie également d’un traitement socio-
 (1) Ces conditions sont prévues par l’article L 137-11-2 du code de la sécurité sociale. (2) Pour 2024, le taux de 7 % s’applique à la fraction de la rente comprise entre 638 et 1 276 euros pour les retraites liquidées avant le 1er janvier 2011 et à la fraction comprise entre 511 et 765 euros pour les retraites liquidées postérieurement. La fraction comprise en deçà de ce montant est exonérée et la fraction le dépassant se voit appliquer le taux de 14 %.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 II.  LA FISCALITÉ CONSTITUE L’UN DES LEVIERS UTILISABLES POUR
 
@@ -1791,7 +1706,6 @@ i.  Un risque caractérisé d’optimisation de la fiscalité successorale dans 
 Si l’ampleur de l’avantage fiscal à l’entrée peut être discutée, celui-ci est au moins indiscutable – mais malaisé à mesurer – dès lors que le titulaire d’un PER alimenté par des versements ayant fait l’objet de la déduction décède avant la liquidation de son contrat.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Dans ce cas de figure, les sommes accumulées sur un PER et transmises aux ayants droit sont imposées au titre des successions selon les règles présentées dans la première partie du présent rapport, mais sans jamais être imposées au titre du revenu. Le décès de l’assuré-souscripteur avant la liquidation de son PER fait ainsi obstacle au rattrapage fiscal censé intervenir à la sortie pour neutraliser la déduction à l’entrée. Cette faille apparente avait déjà été identifiée par MM. Jean-Paul Mattei et Nicolas Sansu dans leur rapport d’information sur la fiscalité du patrimoine (1), dont les rapporteurs se permettent de reproduire l’analyse dans l’encadré ci-dessous.
 
@@ -1818,7 +1732,6 @@ Si le risque d’optimisation fiscale aux fins de planification successorale n�
 XVIe législature).
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 délibérée d’optimisation fiscale (1). Les administrations et les acteurs du marché de l’épargne retraite interrogés par les rapporteurs n’ont pas été en mesure d’indiquer si un ressaut des souscriptions de PER était constaté parmi les personnes déjà retraitées. Les données de la DREES indiquent simplement que la classe d’âge des personnes de 60 ans ou plus représentent 9 % des nouveaux adhérents à un produit d’épargne retraite, dont 11 % des nouveaux adhérents à un PER individuel. Ces données témoignent de la forte attractivité du PER à l’approche de l’âge d’ouverture des droits à retraite, sans toutefois permettre d’identifier une éventuelle « sursouscription » de PER par les personnes ayant liquidé leur retraite.
 
@@ -1833,7 +1746,6 @@ Le régime fiscal du PER à la sortie n’exclut pas une éventuelle niche « tr
 (1) Les sources disponibles en ligne recommandant le recours à un PER aux fins de transmission sont, en pratique, abondantes. Voir en ce sens un article publié sur le site du magazine Capital, présentant les avantages associés à la conservation et à l’ouverture d’un PER après l’âge de la retraite. (2) II de l’article 757 B du code général des impôts. (3) Article 777 du code général des impôts.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 - Dans ces conditions, le rapporteur M. Charles de Courson estime qu’il est nécessaire de légiférer afin de corriger le point de fuite créé par la déduction à l’entrée. À cet effet, un projet d’amendement est annexé au présent rapport (annexe n° 2).
 
@@ -1848,7 +1760,6 @@ Il préconise ainsi de neutraliser la niche « transmission » en soumettant à 
 épargne retraite (PER) : plus de 10,4 millions de titulaires et 108,8 milliards d’euros d’encours au premier trimestre 2024, communiqué de presse n° 1960, 26 juillet 2024.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 - les sommes transmises seraient soumises à l’IR pour leur fraction correspondant aux versements ayant fait l’objet d’une déduction à l’entrée ;
 
@@ -1869,7 +1780,6 @@ La mise en place d’une double borne d’âge consistant, d’une part, à rend
 Cette mesure contribuerait à réorienter l’épargne retraite vers l’objectif prioritaire de financement de la retraite, les motifs conduisant un épargnant à ouvrir tardivement un PER, au-delà de l’âge de la retraite, étant d’autant plus douteux que la niche « transmission » peut être utilisée aux fins de planification successorale. Par ailleurs, l’établissement d’une limite d’âge favoriserait la circulation du capital dans l’économie en régulant la durée de détention de l’épargne. Au surplus, un tel dispositif ne serait pas inédit au regard des initiatives étrangères visant à réorienter l’épargne retraite vers sa vocation première, le financement d’un complément de revenu à la retraite.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 Les incitations au dénouement des produits d’épargne retraite
 
@@ -1890,7 +1800,6 @@ Il ressort du commentaire administratif des dispositions fiscales applicables au
 (1) Section 107 du SECURE 2.0 Act du 29 décembre 2022. (2) La borne d’âge proposée correspond à l’âge d’annulation de la décote à partir duquel les assurés nés à compter de 1955 peuvent liquider leur pension au taux plein, prévu au 1° de l’article L. 351-8 du code de la sécurité sociale. (3) La borne d’âge proposée est cohérente avec le cadre avantageux dont bénéficient la transmission de l’assurance vie pour les primes versées avant l’âge de 70 ans et la transmission du PER assurantiel en cas de décès du titulaire avant l’âge de 70 ans. En application du dernier alinéa de l’article L. 1237-5 du code du travail, il s’agit également de l’âge à partir duquel l’employeur peut mettre un salarié à la retraite d’office.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 « règle pratique » mentionnée dans le Bofip ne sont toutefois pas précisées. À titre d’hypothèse, le cabinet CSM Francis Lefebvre suggère dans ses réponses écrites qu’un écart à l’âge limite pourrait en théorie conduire à la suspension de la déductibilité des versements sur le PERP ou au dénouement automatique du plan.
 
@@ -1911,7 +1820,6 @@ Les situations de cumul emploi-retraite, régulièrement évoquées lors des aud
 cette mesure ne lui semblant « pas nécessaire dans la grande majorité des cas » puisque près des deux tiers des affiliés de la Préfon liquident leurs droits avant 64 ans.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 ressort des données de la DREES que les effectifs cumulant emploi et retraite au-delà des âges de référence proposés sont modestes. Seuls 5 % des retraités de 65 à 69 ans déclarent cumuler un emploi avec une pension de retraite en 2021, cette proportion se limitant à 1,3 % des retraités de 70 ans ou plus (1).
 
@@ -1926,7 +1834,6 @@ iv.  Le renforcement des dispositifs de lutte contre la déshérence des contrat
 L’ampleur du phénomène de déshérence des contrats d’épargne retraite est malaisée à évaluer, puisque certains assurés peuvent délibérément choisir de ne pas liquider leur plan une fois arrivé à l’âge de la retraite. Dans le cadre d’une enquête menée auprès de dix-sept organismes d’assurance, représentant 80 % des encours du marché de l’épargne retraite en France, l’Autorité de contrôle prudentiel et de résolution (ACPR) a toutefois estimé que les contrats d’épargne retraite de nature assurantielle non liquidés après 62 ans représentaient 10,6 milliards d’euros d’encours à la fin de l’année 2016 (2). Les stocks de contrats présumés en déshérence s’élevaient à 5,4 milliards d’euros pour les assurés âgés de plus de 65 ans et à 1,8 milliard d’euros pour les assurés de plus de 70 ans. Il ressort de l’analyse des stocks d’épargne retraite non liquidés que les contrats collectifs d’entreprise à adhésion obligatoire sont fortement exposés au risque de déshérence. Outre la problématique générale de la diversification des parcours professionnels, qui induit une « perte de contact avec l’assuré lorsqu’il quitte l’entreprise » (3), les contrats à adhésion obligatoire se caractérisent par l’absence d’acte volontaire et positif d’adhésion de la part des salariés, qui ne sont pas conscients des droits à retraite ainsi générés. (1) DREES, Les retraités et la retraite – édition 2023, Panoramas de la DREES, p. 192. (2) Rapport de l’ACPR au Parlement, Contrats d’assurance vie dont les prestations sont liées à la cessation d’activité professionnelle, mai 2018, p. 11. (3) Réponses écrites de l’Autorité de contrôle prudentiel et de résolution.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Le législateur a significativement renforcé les dispositifs de lutte contre la déshérence des contrats d’épargne retraite et le non-recours aux droits à retraite. À compter de la cinquième année précédant son départ en retraite, le titulaire d’un PER peut ainsi interroger par tout moyen le gestionnaire de son plan afin de s’informer sur ses droits et sur les modalités de restitution de son épargne. Six mois avant l’âge de départ à la retraite, le gestionnaire du plan informe automatiquement le titulaire du plan de la possibilité d’obtenir les informations susmentionnées (1). Par ailleurs, la loi n° 2021-219 du 26 février 2021 relative à la déshérence des contrats de retraite supplémentaire, issue d’une initiative du député M. Daniel Labaronne, a autorisé la mise en place d’un nouveau service en ligne permettant à toute personne d’accéder gratuitement aux informations relatives aux produits d’épargne retraite auxquels elle a souscrit au cours de sa vie, celles-ci étant mises à disposition par les gestionnaires (2). En application de cette disposition, le groupement d’intérêt public « Union Retraite », dit GIP Union Retraite, a lancé le 6 juillet 2022 un service « Mes contrats d’épargne retraite » accessible depuis le portail numérique Info Retraite. Les assurés peuvent ainsi bénéficier d’une vision consolidée des produits d’épargne retraite dont ils sont titulaires ainsi que d’une estimation des encours afférents, à l’exception des contrats dits « article 39 ». Enfin, le 3° de l’article 35 de la loi n° 2023-973 du 23 octobre 2023 relative à l’industrie verte a organisé l’échange des informations d’identification des assurés entre le GIP Union Retraite et les gestionnaires de PER. À compter du 24 octobre 2024, cette disposition introduite par un amendement de M. Daniel Labaronne (3) et codifiée à l’article L. 224-7-1 du code monétaire et financier permettra au GIP Union Retraite de communiquer aux organismes gestionnaires la date de liquidation par le titulaire d’un PER de sa pension dans un régime obligatoire d’assurance vieillesse. Cette mesure permettra aux gestionnaires d’identifier les assurés dont le PER est liquidable et de les informer de leurs droits à retraite.
 
@@ -1935,7 +1842,6 @@ Interrogée par les rapporteurs sur l’efficacité des dispositifs de lutte con
 (1) Ces obligations d’information sont prévues, d’une part, à l’article L. 224-10 du code monétaire et financier pour le PERECO et le PEROB, et d’autre part, à l’article L. 224-30 du code monétaire et financier pour le PER individuel. (2) Article L. 224-7-1 du code monétaire et financier. (3) Amendement n° CS1 de M. Daniel Labaronne.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 personnel » au sens du 1) de l’article 4 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016, dit RGPD (1). Une vigilance particulière devra être apportée à la protection des données ainsi transférées, spécialement si les organismes destinataires sont situés dans un pays tiers.
 
@@ -1954,7 +1860,6 @@ Les rapporteurs s’accordent sur le nécessaire maintien de l’obligation de s
 - Les parties prenantes auditionnées par les rapporteurs ont présenté des positions contrastées en la matière, entre adeptes de la généralisation de la faculté de sortie en capital et partisans de la stabilité du droit en vigueur, parmi lesquels les acteurs du marché de l’assurance. Les premiers estiment que la règle de liquidation obligatoire en rente applicable aux sommes issues des versements obligatoires constitue une exception à la liberté de choix consacrée par la loi PACTE de 2019, réduisant l’intérêt pour l’employeur de mettre en place un PEROB. À cet égard, l’U2P appelle dans ses réponses écrites à « maintenir le choix pour l’épargnant entre sortie en rente ou en capital, y compris sur le PER obligatoire », tandis que (1) Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 l’Association française de la gestion financière (AFG) recommande « d’aligner les modes de sortie [des versements obligatoires] avec ceux des versements volontaires ». Les seconds font valoir, à l’inverse, que l’obligation de dénouement en rente du PEROB est conforme à l’objectif premier du PER, à savoir la constitution d’un complément de revenu régulier à la retraite, quelle que soit la durée de vie de l’assuré-souscripteur. En réalité, les modalités de sortie des sommes issues des versements obligatoires ont a priori une incidence limitée sur l’incitation à la mise en place d’un PEROB par l’employeur, qui n’est pas directement concerné par celles-ci. Les préférences des salariés sont relativement sans objet, puisqu’ils n’ont pas la maîtrise des flux de versements obligatoires abondant le compartiment n° 3 d’un PER.
 
@@ -1967,7 +1872,6 @@ Par ailleurs, il apparaît que l’extension de la faculté de sortie en capital
 (1) 2° de l’article 83 du code général des impôts.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 - Les rapporteurs rappellent que les droits inscrits dans un PER issus de versements obligatoires peuvent d’ores et déjà être libérés sous forme de capital. Cette option peut intervenir de manière anticipée dans les circonstances visées limitativement au I de l’article L. 224-4 du code monétaire et financier, mais également lorsque le dénouement du contrat à l’échéance donne lieu à des petites rentes. En effet, le distributeur d’un PEROB peut, avec l’accord du bénéficiaire, procéder au rachat de la rente sous la forme d’un versement forfaitaire unique (VFU) lorsque les quittances d’arrérages mensuelles ne dépassent pas 110 euros, soit 1 320 euros par an. Or près de 42 % des bénéficiaires de rentes viagères perçoivent un montant inférieur à 1 000 euros par an, 26 % d’entre eux se situant dans une tranche de rente annuelle comprise entre 1 000 euros et 1 999 euros selon la DREES (1). Comme le précise la direction de la sécurité sociale dans ses réponses écrites, la faculté de recourir au VFU pour les petites rentes « représente donc la grande majorité des PER » et tempère en pratique les restrictions apportées à la sortie en capital des sommes issues de versements obligatoires. En tout état de cause, la circonstance qu’un PER contienne un compartiment composé de versements obligatoires ne compromet pas la sortie en capital à l’échéance pour les autres compartiments du produit.
 
@@ -1984,7 +1888,6 @@ En revanche, la libération des sommes issues des versements obligatoires, qui a
 [^31]: 31 décembre 2022 (data.drees). (2) 4° du I de l’article L. 136-7 du code de la sécurité sociale. (3) b) du I de l’article L. 136-6 du code de la sécurité sociale. (4) b) du I de l’article L. 136-6 du code de la sécurité sociale. (5) I de l’article L. 136-1-2 du code de la sécurité sociale.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 Les rapporteurs estiment que cette différence de traitement est infondée. Selon le compartiment d’origine des fonds, les rentes sont alternativement soumises à un taux forfaitaire de 17,2 % après l’abattement du régime des RVTO, calculé en fonction de l’âge du crédirentier lors de l’entrée en jouissance de la rente, et à un taux maximal de 10,1 % après abattement de 10 % du régime des RVTG. Interrogés quant à l’opportunité d’assujettir les rentes viagères à des prélèvements sociaux différents, les interlocuteurs auditionnés n’ont pas davantage été en mesure de le justifier. La direction de la sécurité sociale se borne à indiquer dans ses réponses écrites que « les motivations du législateur n’apparaissent pas nettement dans les travaux préparatoires concernant la distinction de régime social à la sortie sur les PER selon le type de versement », appréciation que les rapporteurs ne peuvent que partager.
 
@@ -1995,7 +1898,6 @@ Les rapporteurs invitent la direction de la législation fiscale à évaluer l�
 (1) Aux termes de l’article L. 136-8 du code de la sécurité sociale, les revenus de remplacement peuvent être exonérés de CSG, assujettis au taux de réduit de 3,8 %, assujettis au taux médian de 6,6 % ou assujettis au taux normal de 8,3 % selon le revenu fiscal de référence du foyer fiscal.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 Recommandation : évaluer l’intérêt fiscal pour les contribuables modestes et le coût budgétaire d’un alignement du taux de CSG applicable aux rentes viagères, sans distinction de l’origine des fonds alimentant un PER.
 
@@ -2014,7 +1916,6 @@ Les sommes investies dans un PEE peuvent toutefois être liquidées avant l’ex
 (1) Article L. 3324-10 du code du travail.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 10 février 2023 relatif au partage de la valeur au sein de l’entreprise (1), dont les stipulations ont été transposées par voie réglementaire (2).
 
@@ -2047,7 +1948,6 @@ Le rapporteur M. Charles de Courson estime que l’alignement des cas de débloc
 (1) Article 33 de l’accord national interprofessionnel du 10 février 2023 relatif au partage de la valeur au sein de l’entreprise. (2) Article 3 du décret n° 2024-690 du 5 juillet 2024 portant transposition de diverses mesures prévues par l’accord national interprofessionnel du 10 février 2023 relatif au partage de la valeur au sein de l’entreprise.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 - À l’inverse, la rapporteure Mme Félicie Gérard privilégie la stabilité des cas de déblocage anticipé du PER afin de préserver l’objectif prioritaire de constitution d’un complément de revenu à la retraite.
 
@@ -2066,7 +1966,6 @@ La rapporteure Mme Félicie Gérard accueille avec intérêt les diverses propos
 (OECD/Legal/0467), 23 février 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 financement des dépenses afférentes à la dépendance du titulaire du PER ou de ses proches. Il apparaît toutefois que le risque de perte d’autonomie se matérialise principalement après l’âge légal de départ à la retraite à partir duquel l’intéressé peut en tout état de cause liquider son PER. À titre d’exemple, seules 1,5 % des femmes et 1,3 % des hommes entre 65 ans et 69 ans bénéficient de l’allocation personnalisée d’autonomie (APA) permettant, aux termes de l’article L. 232-1 du code de la sécurité sociale, à toute personne âgée résidant en France « une prise en charge adaptée à ses besoins » (1). Au surplus, le cas de déblocage anticipé relatif à une situation d’invalidité couvre partiellement le risque de dépendance de l’intéressé, de ses enfants, de son conjoint ou de son partenaire de PACS (2), y compris dans le cas particulier d’un invalide retraité, dès lors que celui bénéficie d’une pension pour inaptitude au travail se substituant à la pension d’invalidité. Il est à noter, enfin, que les PER assurantiels peuvent comporter une garantie complémentaire prévoyant le versement d’une rente ou d’un capital en cas de perte d’autonomie de l’assuré-souscripteur (3). La création d’un nouveau cas de déblocage anticipé au titre de la dépendance ne constitue dès lors pas une voie privilégiée pour financer les dépenses engagées à ce titre.
 
@@ -2085,7 +1984,6 @@ La mise en place d’une subvention ou d’un crédit d’impôt susceptible d�
 (1) INSEE, France, portrait social, Insee Références, décembre 2020, p. 263. (2) 2° du I de l’article L. 224-4 du code monétaire et financier. (3) 3° de l’article L. 142-3 du code des assurances.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 Un abondement de l’État permettrait de rééquilibrer l’avantage fiscal à l’entrée dont bénéficient les titulaires d’un PER redevables de l’IR. Celui-ci peut être proportionnel aux versements effectués par l’intéressé dans le cadre d’un dispositif dit de matching contribution, comme c’est le cas en Turquie (25 %), en Hongrie (20 %), en Colombie (20 %) ou en Autriche (4,25 %). L’Australie et la Nouvelle-Zélande proposent également une subvention équivalente à 50 % des versements volontaires sur un produit d’épargne retraite, celle-ci étant réservée aux ménages à faible revenu (Australie) ou ouverte à l’ensemble des assurés alimentant leur contrat (Nouvelle-Zélande). L’abondement public peut également prendre la forme d’une aide forfaitaire, les épargnants éligibles percevant le même montant de subvention quel que soit leur niveau de revenu. Selon l’OCDE, seuls cinq pays avaient instauré une telle aide forfaitaire en 2018 (Allemagne, Chili, Lituanie, Mexique, Turquie). Tel que présenté infra, le soutien public à la constitution d’une épargne retraite se distingue en Allemagne par la possibilité pour les ménages redevables de l’impôt sur le revenu de cumuler la déductibilité des versements et l’abondement de l’État dénommé « prime Riester ».
 
@@ -2098,12 +1996,10 @@ En tout état de cause, les mesures envisagées seraient coûteuses pour les fin
 (1) OCDE, Financial Incentives and Retirement Savings, 2018, p. 176. (2) Dans le cadre de la mise en place du prélèvement à la source, les contribuables perçoivent un acompte égal à 60 % du montant des réductions et crédits d’impôt suivants qui leur ont été accordés au titre de l’avant-dernière année précédant celle du versement de l’acompte, automatiquement versé par virement bancaire. Aux termes de l’article 1665 bis du code général des impôts, sont concernés les principaux avantages fiscaux dont bénéficient les particuliers, tels que le crédit d’impôt en faveur des dépenses de frais de garde de jeunes enfants et le crédit d’impôt accordé au titre des sommes versées pour l’emploi d’un salarié à domicile.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 s’élevant à 112,3 % du PIB. Invitée par les rapporteurs à réaliser une estimation du coût d’un crédit d’impôt égal à 10 % ou 20 % des versements volontaires réalisés sur un PER, la direction de la législation fiscale a répondu ne pas être en mesure de chiffrer une telle proposition, « les données disponibles ne [permettant] pas de distinguer entre versements volontaires et obligatoires ».
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 Le bilan contrasté des plans « Riester » en Allemagne
 
@@ -2122,7 +2018,6 @@ Le bilan de la mise en place des plans « Riester » est contrasté. L’abondem
 (1) OCDE, Annual survey on financial incentives for retirement savings, OECD Country Profiles 2023, décembre 2023, p. 43.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 Au surplus, le coût budgétaire des plans « Riester » pour l’État fédéral n’est pas négligeable. Le ministère fédéral du travail et des affaires sociales évalue à près de 3,93 milliards d’euros le coût de la « subvention totale » associée à ces produits en 2020, dernière année pour laquelle des données complètes sont disponibles (5). Ce montant, qui représente 33,3 % des versements réalisés sur les plans « Riester » en 2020, se décompose entre la perte de recettes associée aux versements déductibles (1,16 milliard d’euros) et les subventions au titre de la prime « Riester » (2,77 milliards d’euros).
 
@@ -2139,7 +2034,6 @@ Le plafond annuel de déduction prévu à l’article 163 quatervicies du code g
 p. 3.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 termes « coût budgétaire » dans ses réponses écrites est révélatrice de la fragilité de la thèse de la neutralité fiscale de la déductibilité.
 
@@ -2162,7 +2056,6 @@ Lorsque les versements volontaires d’une année sont inférieurs à la limite 
 (1) b) du 2. du I de l’article 163 quatervicies du code général des impôts.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 Or le caractère tardif de la préparation de la retraite en France est largement documenté. Le pic de souscription des PER intervient entre 50 et 59 ans, cette classe d’âge représentant 29 % des nouveaux adhérents en 2022 selon la DREES. La Chambre nationale des conseils en gestion de patrimoine (CNCGP) résume ainsi, dans ses réponses écrites, l’intérêt de la mesure : « le contribuable n’aurait pas l’impression de “perdre” des années de plafonds non utilisés et il pourrait y recourir de manière plus souple grâce à un délai allongé ».
 
@@ -2181,7 +2074,6 @@ Cette option, qui peut être exercée dans les conditions prévues au deuxième 
 - en cas de sortie en capital, la part de ce capital correspondant au montant des versements volontaires non déduits est totalement exonérée d’IR. Seule la part des produits de ce capital est fiscalisée dans les conditions de droit commun, c’est-à-dire au PFU de 12,8 % auquel s’ajoutent 17,2 % de prélèvements sociaux ou, alternativement sur option, est soumise au barème progressif de l’IR. Cette fraction peut, de ce fait, échapper à toute imposition à l’IR.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 part correspondante, tandis que les produits de ces mêmes versements sont soumis au prélèvement forfaitaire unique.
 
@@ -2192,7 +2084,6 @@ L’Autorité des marchés financiers (AMF) alerte en particulier sur la fiscali
 (1) AMF, Versement volontaire dans un Plan d’épargne retraite (PER) : les salariés doivent être mieux renseignés sur les conséquences fiscales de leur choix, blog du médiateur, 4 avril 2024.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 La déficience d’information sur l’option de la non-déductibilité,
 
@@ -2217,7 +2108,6 @@ En complément des initiatives préconisées infra quant au développement de l�
 Les contrats conseillés doivent être conformes aux besoins et aux exigences de l’épargnant, dont la situation financière et fiscale de celui-ci. Aux termes du premier alinéa de l’article L. 224-29 du code monétaire et financier, les gestionnaires et les distributeurs PER sont tenus à un devoir de conseil leur imposant de proposer à l’épargnant un produit approprié « au vu de la situation du titulaire éventuel, de ses connaissances et de son expérience en matière financière, de son horizon de placement de long terme, de son espérance de rendement, de ses objectifs d’investissement, y compris ceux concernant ses éventuelles préférences en matière de durabilité, et de ses besoins de préparation de sa retraite ». Il est fait spécifiquement mention de l’obligation de conseil en cas de décision de l’intéressé d’opter pour la liquidation de son PER en rente viagère, qui doit alors être « informé expressément des conséquences de ce choix et du caractère irrévocable de son engagement » en vertu du troisième alinéa du même article. Une disposition similaire pourrait être insérée au sujet de l’incidence fiscale de la stratégie de versements volontaires retenue par l’épargnant.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Recommandation : renforcer le devoir de conseil en matière fiscale des intermédiaires de la chaîne de distribution du PER, en présentant notamment les avantages de l’option de la non-déduction pour les particuliers aux revenus modestes.
 
@@ -2232,7 +2122,6 @@ i.  La généralisation de la couverture des salariés par un PERECO dans les en
 - La mise en place d’un PER d’entreprise collectif (PERECO) par l’employeur pourrait être rendue obligatoire afin d’augmenter le taux de couverture des salariés, en particulier dans les PME. Les rapporteurs préconisent une solution inspirée de l’auto-enrollment britannique présenté infra, sans toutefois (1) DREES, Les retraités et la retraite – édition 2023, Panoramas de la DREES, p. 259.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 que l’employeur ou l’épargnant ne soient tenus d’effectuer des versements sur le PER. Les rapporteurs partagent l’analyse de l’Association française de la gestion financière (AFG), pour qui « le fait de disposer d’un accès effectif à l’enveloppe [du PER] semble être à même de pouvoir inciter davantage d’épargnants à utiliser cet outil ». La simple faculté ouverte au plus grand nombre de salariés d’adhérer à un PERECO créerait un « effet signal » propice au développement de l’épargne retraite.
 
@@ -2241,7 +2130,6 @@ que l’employeur ou l’épargnant ne soient tenus d’effectuer des versements
 (1) Loi n° 2023-1107 du 29 novembre 2023 portant transposition de l’accord national interprofessionnel relatif au partage de la valeur au sein de l’entreprise.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 La souscription obligatoire d’un produit d’épargne retraite dans le cadre professionnel : le cas de l’auto-enrollment britannique
 
@@ -2254,7 +2142,6 @@ Le Royaume-Uni a institué un dispositif d’affiliation automatique (auto-enrol
 - Concrètement, la généralisation de la couverture des salariés par un PER d’entreprise pourrait intervenir progressivement sur le modèle de la complémentaire « santé ». Depuis le 1er janvier 2016, les entreprises du secteur privé ont l’obligation de proposer une complémentaire « santé » à leurs salariés et d’en financer au moins la moitié (3). À compter de cette date, en l’absence d’accords de branche ou d’entreprise, les employeurs sont tenus d’offrir une couverture en matière de remboursement complémentaire de frais occasionnés par une maladie, une maternité ou un accident à leurs salariés par voie unilatérale. Une priorité a toutefois été donnée à la négociation d’accords de branche et, de manière subsidiaire, à la conclusion d’accords d’entreprise afin que les entreprises se conforment à l’obligation de couverture effective. Cette mesure a été introduite par l’article 1er de la loi n° 2013-504 du 14 juin 2013 relative à la sécurisation de l’emploi, transposant l’accord national interprofessionnel (ANI) du 11 janvier (1) OCDE, Financial Incentives and Retirement Savings, 2018, p. 78. (2) Sont éligibles au dispositif d’affiliation automatique les salariés âgés d’au moins 22 ans, qui n’ont pas déjà souscrit à un produit d’épargne retraite et dont les revenus annuels sont supérieurs à 10 000 livres par an. (3) Article L. 911-7 du code de la sécurité sociale.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 2013 (1). Le nombre de personnes couvertes par un contrat d’entreprise a progressé de 5 % entre 2014 et 2017, la généralisation de la couverture collective bénéficiant principalement aux salariés les plus précaires, tels que les jeunes de moins de 26 ans et les salariés en contrat à durée déterminée (CDD) (2).
 
@@ -2265,7 +2152,6 @@ Conscients des inquiétudes légitimes suscitées par leur proposition, les rapp
 - La généralisation des PERECO ne serait assortie d’aucune obligation de versement afin de ne pas grever le budget des ménages ou la compétitivité des entreprises. Cette considération conduit les rapporteurs à ne pas préconiser la (1) Article 1er de l’accord national interprofessionnel du 11 janvier 2013 pour un nouveau modèle économique et social au service de la compétitivité des entreprises et de la sécurisation de l’emploi et des parcours professionnels des salariés. (2) DREES, Une hausse modérée de la couverture de la population après la généralisation de la complémentaire santé d’entreprise, Études et résultats, n° 1166, octobre 2020. (3) Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012. (4) Avenant du 10 février 2022 à l’accord du 2 octobre 2019 relatif à la création d’un PEI/PERCOI. (5) Avenant n° 1 du 30 mars 2022 à l’accord du 18 juillet 2016 relatif à la création d’un plan d’épargne retraite collectif interentreprises (PERCOI). (6) Avenant n° 1 du 11 avril 2023 à l’accord du 12 avril 2022 relatif à l’épargne salariale. (7) Ministère du travail, du plein-emploi et de l’insertion, La négociation collective en 2022 – édition 2023, p. 229.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 généralisation du PEROB, dont la mise en place conduit au versement de cotisations obligatoires par l’employeur et, si le règlement du contrat le prévoit, par le salarié. Selon les acteurs de l’intermédiation en assurance entendus par les rapporteurs, les frais d’adhésion et de gestion supportés par l’employeur en raison de la souscription d’un PER d’entreprise sont modestes. Le syndicat Planète CSCA estime ce coût à trois euros par salarié et par an. En tout état de cause, le seuil de 11 salariés retenu pour la généralisation des dispositifs de partage de valeur pourrait s’appliquer à cette nouvelle obligation. Les plus petites entreprises en seraient dispensées au vu de leur relative fragilité économique et financière.
 
@@ -2282,7 +2168,6 @@ Pour que l’abondement de l’employeur soit exonéré de cotisations sociales,
 (1) 1° de l’article R. 242-1-2 du code de la sécurité sociale. (2) 4° de l’article R. 242-1-1 du code de la sécurité sociale. (3) 5° de l’article R. 242-1-1 du code de la sécurité sociale.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 conditions d’adhésion à un PEROB. Le périmètre et l’appartenance desdites catégories sont susceptibles d’être appréciés différemment par l’employeur et l’administration, exposant le premier à un redressement de l’Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales (Urssaf) si le PEROB mis en place ne respecte pas le caractère collectif.
 
@@ -2297,7 +2182,6 @@ Il ressort des travaux des rapporteurs que les agents publics, dont le nombre s�
 (1) Direction générale de l’administration et de la fonction publique, Rapport annuel sur l’état de la fonction publique. Faits et chiffres – édition 2023, décembre 2023, p. 15. (2) Aux termes de l’article L. 224-17 du code monétaire et financier, « Lorsqu’un plan d’épargne retraite d’entreprise collectif a été mis en place, tous les salariés de l’entreprise peuvent bénéficier de ses dispositions ». De même, l’article L. 224-24 du même code dispose que « Le plan d’épargne retraite obligatoire est mis en place au bénéfice de l’ensemble des salariés de l’entreprise ou bien d’une ou plusieurs catégories de salariés ».
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 La situation des fonctionnaires en mobilité dans des organismes parapublics
 
@@ -2318,7 +2202,6 @@ Les rapporteurs considèrent que les employeurs publics qui le souhaitent devrai
 Lebon. (4) Article L. 512-6 du code général de la fonction publique. (5) Cour de cassation, 2e chambre civile, 24 mai 2005, n° 01-43094, publié au Bulletin.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 un établissement public local. Selon la Préfon, cette mesure « permettrait à certains employeurs de répondre aux enjeux d’attractivité de la fonction publique » et de favoriser les mobilités professionnelles, aussi bien entre les secteurs public et privé qu’entre les trois versants de la fonction publique. Les difficultés de recrutement y sont largement documentées, la Cour des comptes estimant, dans son bilan d’étape de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique, que celle-ci se trouve devant un paradoxe (1) : « alors que la part de seniors y est élevée et en croissance constante, elle est à la recherche de jeunes talents et rencontre de sérieuses difficultés à pourvoir l’ensemble des postes proposés ».
 
@@ -2339,7 +2222,6 @@ Si la fiscalité constitue un paramètre et un élément d’analyse incontourna
 (1) Cour des comptes, La loi de transformation de la fonction publique : bilan d’étape, Rapport public thématique, novembre 2023, p. 69.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 au mieux l’attractivité, les atouts et les points d’amélioration de cet outil de préparation de la retraite.
 
@@ -2358,7 +2240,6 @@ En 2021, un rapport remis par la présidente du Comité consultatif du secteur f
 (1) Le rapport peut être consulté en ligne : https://www.ccsfin.fr/sites/default/files/medias/documents/rapport_per-2021.pdf
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 PANORAMA DES FRAIS APPLIQUÉS SUR UN PER ASSURANTIEL (1)
 
@@ -2369,7 +2250,6 @@ Les trois recommandations formulées conséquemment par le rapport ont été dan
 (1) À noter que les données figurant dans son tableau datent de 2021 et ne sont pas nécessairement représentatives des frais observés en 2024.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 Source : direction générale du Trésor.
 
@@ -2380,7 +2260,6 @@ En outre, l’article 35 de la loi du 23 octobre 2023 relative à l’industrie 
 (1) Article L. 614-1 du code monétaire et financier, dont l’entrée en vigueur est prévue le 24 octobre 2024. (2) Il s’agit des contrats visés à l’article L. 522-1 du code des assurances.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 - si le contrat n’a fait l’objet d’aucune opération – hors opérations programmées – au cours d’une durée précisée par arrêté du ministre chargé de l’économie, il procède, à moins d’un refus ou d’une absence de réponse de l’épargnant, à une actualisation des informations recueillies afin de s’assurer que le contrat demeure approprié ou adéquat aux exigences et besoins exprimés, et informe l’épargnant si ce n’est plus le cas ;
 
@@ -2393,7 +2272,6 @@ En plus de l’accord de place signé le 2 février 2022 sous l’égide du mini
 (1) Soit « de ses connaissances et de son expérience en matière financière, de son horizon de placement de long terme, de son espérance de rendement, de ses objectifs d’investissement, y compris ceux concernant ses éventuelles préférences en matière de durabilité, et de ses besoins de préparation de sa retraite ». (2) https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045299785 (3) https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047428690 (4) Les frais de rétrocession, aussi appelés rétrocommissions, correspondent aux sommes qu’une société d’assurance rétrocède à l’intermédiaire chargé de la commercialisation de son produit. Cela ne concerne que les PER assurantiels dans la mesure où les gestionnaires d’actifs qui gèrent les PER comptes-titres ont l’interdiction de percevoir une rétrocession sur les fonds gérés pour leurs clients au travers d’un mandat, afin d’éviter tout conflit d’intérêt défavorable au client. Selon les représentants d’InterInvest entendus en audition par les rapporteurs, cette situation peut jouer en défaveur des PER comptes-titres, dont les frais de gestion peuvent être supérieurs à ceux des PER assurantiels qui peuvent aussi donner lieu à une rémunération au titre des rétrocommissions et proposer en conséquence des frais de gestion plus faibles.
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 De façon générale, si des améliorations ont été obtenues pour les épargnants depuis l’entrée en vigueur de la loi PACTE (1), les frais prélevés sur les PER et leur incidence sur le rendement et sur l’avantage fiscal potentiellement obtenu demeurent un sujet de vigilance pour les associations d’épargnants auditionnées par les rapporteurs. Les travaux menés par le CCSF en vue de la mise en place de l’Observatoire susmentionné permettront de renforcer plus encore la transparence du marché et d’objectiver l’évaluation des frais. En outre, le projet de directive de la Commission européenne visant à mettre en œuvre la Retail Investment Strategy (RIS) a d’ores et déjà donné lieu à un renforcement de l’examen des unités de compte référencées dans les produits d’épargne, afin d’identifier les frais nettement supérieurs à la moyenne des frais prélevés dans la même catégorie et minant en conséquence le rendement des produits.
 
@@ -2402,7 +2280,6 @@ De façon générale, si des améliorations ont été obtenues pour les épargna
 PACTE qu’en « ce qui concerne les frais de gestion des PER, leur plafonnement dans certains cas et le renforcement de la transparence autour de ces frais sont à l’origine d’une baisse significative des saisines du médiateur de l’AMF liées à l’épargne salariale qui ne sont plus, pour la première fois, la première source de saisines en 2021 ». Le rapport peut être consulté en ligne : https://www.strategie.gouv.fr/publications/comite-de-suivi-devaluation-de-loi-pacte-troisieme-rapport
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 La Retail Investment Strategy for Europe (RIS)
 
@@ -2423,7 +2300,6 @@ En outre, plusieurs interlocuteurs dont l’Association française d’épargne 
 (UE) 2016/97 en ce qui concerne les règles de l’Union en matière de protection des investisseurs de détail.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 fiscal du PER pour l’épargnant. De même, des outils interactifs et sessions d’information publiques, pilotés par les distributeurs de PER, gagneraient à être généralisés.
 
@@ -2438,7 +2314,6 @@ En outre, l’information personnalisée des épargnants ayant déjà souscrit u
 (1) Créé en 2016, le label ISR est un label d’État qui identifie pour les épargnants les supports d’épargne qui intègrent dans leur gestion des principes environnementaux, sociaux et de gouvernance. Le label a été revu au 1er mars 2024 afin d’en renforcer les exigences relatives à l’impact climatique des investissements. (2) Le label Greenfin ou « France finance verte » a été créé par le ministère en charge de la transition écologique dans le but de garantir la qualité verte des fonds d’investissement (https://www.ecologie.gouv.fr/label-greenfin). (3) Cette mesure impose de référencer dans les contrats au moins une unité de compte composée de 5 à 10 % de titres émis issus des labels d’État ISR et Greenfin, comme précisé par le décret n° 2023-1180 du 13 décembre 2023 fixant la liste, les modalités de délivrance et les critères des labels mentionnés à l’article L. 131-1-2 du code des assurances.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 Dans le cas des travailleurs non-salariés, la détermination du plafond disponible peut également être difficile, tout particulièrement pour la déduction imputée sur les revenus catégoriels, qui ne fait pas l’objet du même niveau d’information dispensé par l’administration fiscale que la déductibilité sur le revenu global. L’accès à cette information pourrait être renforcé par l’administration fiscale, sur demande des épargnants.
 
@@ -2459,7 +2334,6 @@ Si la culture financière des Français s’améliore progressivement, selon les
 (1) https://www.banque-france.fr/fr/communiques-de-presse/la-culture-financiere-des-francais-sameliore- progressivement-dapres-de-nouvelles-etudes-menees-par (2) L’enquête se décompose en trois niveaux d’analyse : enquête grand public, enquête jeunes (15-17 ans) et enquête « entrepreneurs ».
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 - un score de comportement, évaluant les réactions face aux situations pratiques et également en progression depuis 2021 (5,49/9, soit une hausse de 0,12 point), attestant à la fois d’une approche globalement avisée (76 % des Français déclarant surveiller leur situation financière) mais de marges de progression sur l’anticipation, tout particulièrement en matière de retraite, seuls 45 % des Français déclarant se fixer des objectifs financiers à long terme en s’efforçant de les atteindre, dont 13 % pour préparer leur retraite.
 
@@ -2472,7 +2346,6 @@ En outre, des acteurs comme la Banque de France et l’AMF déploient une série
 (1) https://www.economie.gouv.fr/strategie-education-financiere les jeunes publics (MOOC, webinaires, « Mon Zoom épargne (1) »), tandis que le site la Finance pour tous (2), développé par l’Institut d’éducation financière du public (IEFP) est parvenu à toucher un public large. Pour les rapporteurs, des moyens accrus devraient être alloués au renforcement des outils pédagogiques déployés par la Banque de France et l’AMF, en mettant également en place des formations consacrées spécifiquement à la préparation de la retraite.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 Recommandation : promouvoir l’éducation financière, en réunissant un nouveau comité stratégique afin d’envisager une actualisation de la Stratégie d’éducation financière du Gouvernement, en renforçant les moyens alloués aux outils pédagogiques déployés par la Banque de France et l’AMF, et en développant des formations consacrées spécifiquement à l’épargne retraite.
 
@@ -2487,7 +2360,6 @@ La loi relative à l’industrie verte a ainsi prévu une série de mesures visa
 (1) Mon Zoom épargne est un outil permettant aux épargnants de faire le point sur leurs placements https://www.amf-france.org/fr/actualites-publications/actualites/mon-zoom-epargne-un-nouvel-outil-pour-permettre-aux-epargnants-de-faire-le-point-sur-leurs (2) https://www.lafinancepourtous.com/qui-sommes-nous/nos-actions/partenaire-de-la-strategie-nationale- deducation-financiere/ (3) Voir page 225 de l’étude d’impact, disponible en ligne : https://www.legifrance.gouv.fr/contenu/Media/files/autour-de-la-loi/legislatif-et-reglementaire/etudes-d-impact-des-lois/ei_art_39_2023/ei_ecox2310860l_cm_16.05.2023.pdf
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 Les dispositions de la loi relative à l’industrie verte visant à renforcer la
 
@@ -2512,7 +2384,6 @@ Les travaux conduits par les rapporteurs ont permis de mettre en évidence plusi
 (1) Il s’agit des titres éligibles aux contrats PEA-PME, mentionnés à l’article L. 221-32 du CMF. (2) Arrêté du 1er juillet 2024 instaurant une gestion pilotée profilée en ce qui concerne les contrats de capitalisation et certains contrats d'assurance vie et arrêté du 1er juillet 2024 modifiant l'arrêté du 7 août 2019 portant application de la réforme de l'épargne retraite.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 Au cours des auditions, de nombreux interlocuteurs ont déploré l’absence d’une doctrine fiscale actualisée et globale concernant le PER tel que redéfini par la réforme entrée en vigueur en 2019. Certains points ont fait l’objet d’une prise de position officielle, via le Bulletin officiel des finances publiques (Bofip) ou des réponses ministérielles comme dans le cas d’imposition à l’IFI (voir supra). Ainsi, le régime fiscal applicable en cas de décès de l’assuré a été précisé dans le Bofip le 30 mars 2023 (1), tandis que certains points comme les règles relatives à la déductibilité peuvent être éclairées par des publications précédentes (2).
 
@@ -2533,7 +2404,6 @@ Ainsi, l’ordonnance n° 2019-766 du 24 juillet 2019 portant réforme de l’é
 IR-BASE-20-50-20-20170711 ; https://bofip.impots.gouv.fr/bofip/2216-PGP.html/identifiant=BOI-RSA-BASE-30-20120912 (3) Article 158, 5. b bis) du CGI.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 En réponse aux questions des rapporteurs, la DLF a indiqué que les rentes versées aux ayants droit en cas de décès, la rente d’invalidité versée au titre de la garantie « invalidité » et la rente versée au titre de la garantie « perte d’autonomie » sont, « en principe, imposables dans les conditions de droit commun des pensions ». Il conviendrait de publier une confirmation écrite de l’administration fiscale sur ce point. En outre, les rapporteurs ont été alertés par le cabinet d’avocats CMS Francis Lefebvre sur une incertitude concernant le traitement de la garantie plancher prévue au 6° de l’article L. 142-3 du code des assurances et dont les versements correspondants à l’entrée ne peuvent être déduits. De ce fait, il semblerait cohérent que les prestations ne soient pas imposables à la sortie, or, ce point n’a pas été confirmé par l’administration. De même, une confirmation de la doctrine de la direction de la sécurité sociale sur le traitement social de ces prestations serait utile.
 
@@ -2550,7 +2420,6 @@ Les rapporteurs plaident pour une modification a minima de la doctrine fiscale e
 (1) Conformément à l’article L. 114-1 du code des assurances.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 Recommandation : revoir la doctrine fiscale et le code général des impôts afin de limiter le caractère rachetable du PER assurantiel aux cas de liquidation effective par le titulaire ou d’atteinte de l’âge d’ouverture du droit à pension de retraite.
 
@@ -2567,7 +2436,6 @@ Du point de vue de l’employeur, le traitement socio-fiscal des versements effe
 L’instabilité et la complexité du forfait social – qui ne s’applique pas uniquement au PER – ont ainsi été déplorées par de nombreux intervenants entendus par les rapporteurs.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 <!-- tableau id=p134-t087 pages=134 -->
 - **Titre** : SYNTHÈSE DES TAUX ET ASSIETTES DU FORFAIT SOCIAL
@@ -2593,7 +2461,6 @@ Recommandation : évaluer l’incidence de l’exonération de forfait social de
 (1) Comme cela a été indiqué en réponse au questionnaire transmis par les rapporteurs à la direction de la sécurité sociale, « Nous ne disposons pas du chiffrage de cette mesure pour l’audition mais pourrons l’affiner avec les données URSSAF si vous le souhaitez. Toutefois, en première analyse, la mesure peut représenter un coût très important puisqu’elle impliquerait, pour suivre la logique de l’intéressement qui va au-delà du sujet des PER, d’exonérer du forfait social une assiette de participation représentant en 2022 plus de 8 milliards d’euros, à quoi s’ajouterait l’exonération de l’abondement obligatoire ».
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -2614,7 +2481,6 @@ Le maintien, en parallèle, de quelques produits ne figurant pas dans le champ u
 Trois interrogations principales ont guidé notre réflexion.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 Premièrement, le cadre socio-fiscal du PER est-il cohérent selon l’origine des versements et les modalités de liquidation, ainsi qu’au regard d’autres produits utilisés par les Français pour préparer leur retraite ?
 
@@ -2637,7 +2503,6 @@ Cette organisation en compartiments représente une source de complexité pour l
 Notons toutefois que la loi Pacte a sensiblement simplifié l’architecture de l’épargne retraite en France, ce dont les acteurs auditionnés se félicitent globalement. Parmi les principales avancées liées au PER, nous saluons particulièrement le décloisonnement du marché de l’épargne retraite. Le recours à un tel produit peut donner lieu indifféremment à l’ouverture soit d’un compte-titres, soit d’un contrat d’assurance, respectivement surnommés PER bancaire et PER assurantiel.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 D’autres flexibilités ont été introduites, telles que la liberté de choix entre la sortie en rente et la sortie en capital, ou encore l’harmonisation des cas de déblocage anticipé, avec la définition de six motifs parmi lesquels figure l’achat d’une résidence principale. Cette souplesse tempère en partie le caractère illiquide du PER, qui est un produit « tunnel » dont le dénouement ne peut, en principe, intervenir avant l’âge de la retraite.
 
@@ -2656,7 +2521,6 @@ Cependant, si ces chiffres sont encourageants, le développement de l’épargne
 En tout état de cause, l’épargne retraite n’est pas un produit financier accessible à tous. À ce titre, les données de l’Insee sur la répartition socio-économique des personnes qui y recourent sont éclairantes. La part des cadres détenant un produit d’épargne retraite s’élevait en effet à 34 % en 2021, contre 16 % en moyenne pour l’ensemble des ménages.
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 La faible diffusion de l’épargne retraite parmi les ménages les plus modestes s’explique aisément. Ces derniers ont une capacité d’épargne limitée et privilégient, dans une logique de précaution, les produits les plus liquides, afin de se protéger contre les coups durs et les aléas de la vie. De plus, un contribuable non imposable n’a, par définition, aucun intérêt à opter pour la déduction fiscale des versements à l’entrée que permet le PER ; nous y reviendrons.
 
@@ -2675,7 +2539,6 @@ Même si la loi Pacte visait à simplifier le dispositif, force est de constater
 La fiscalité de ce produit est souvent réduite à ce qui apparaît comme un argument de vente majeur pour les distributeurs, à savoir la possibilité de déduire ses versements volontaires de l’assiette de l’impôt sur le revenu, dans une limite annuelle qui correspond au plus élevé des deux plafonds suivants. Le premier correspond à
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 10 % des revenus professionnels de l’année N-1, dans la limite de huit fois le plafond annuel de la sécurité sociale de la même année, soit 35 194 euros pour les versements réalisés en 2023. Le second correspond à 10 % du plafond annuel de la sécurité sociale, soit, toujours pour les versements effectués en 2023, 4 399 euros – cette option étant destinée aux salariés modestes voulant cotiser davantage. Je précise que les plafonds se calculent différemment pour les travailleurs non salariés, ce qui peut constituer une source de complexité pour les personnes concernées.
 
@@ -2694,7 +2557,6 @@ Concernant la fiscalité des revenus, deux points ont particulièrement retenu n
 Premièrement, si les sorties en capital sont perçues comme une forme de flexibilité, les sorties en rente semblent davantage conformes à l’objectif de constitution d’un revenu complémentaire à la retraite.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 Deuxièmement, si l’administration fiscale considère l’avantage fiscal à l’entrée comme un simple sursis d’imposition dans le temps et ne l’évalue donc pas comme une dépense fiscale – nous y reviendrons en présentant nos propositions –, les auditions ont montré que la portée de cet avantage suscite un débat important. En effet, de l’aveu même de l’administration, on ne peut exclure l’existence d’un écart entre les sommes déduites et celles perçues, en raison du différentiel entre les taux marginaux d’imposition supportés par le contribuable à l’entrée et à la sortie.
 
@@ -2711,7 +2573,6 @@ En ce qui concerne l’IFI, la différence de traitement entre les deux types de
 Dans le cas des PER compte-titres, ils sont automatiquement intégrés à l’IFI dès lors qu’ils contiennent des actifs compris dans l’assiette de cet impôt et que l’épargnant y est assujetti, mais dans la limite de la fraction de la valeur correspondant à des actifs imposables. Pour le dire simplement, il s’agit des actifs immobiliers et fonciers.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 À l’inverse, les PER assurantiels ne sont incorporés dans le calcul de l’IFI que s’ils sont considérés comme rachetables, soit lorsque l’épargnant a atteint l’âge légal l’autorisant à liquider son PER, soit lorsque survient l’un des six événements de la vie permettant le déblocage anticipé du contrat, parmi lesquels figurent l’achat d’une maison ou encore le décès du conjoint.
 
@@ -2730,7 +2591,6 @@ Pour cela, il convient au préalable de prévenir les risques de détournement e
 Un point de fuite a été identifié : le décès, avant la liquidation de son contrat, du titulaire d’un PER alimenté par des versements préalablement déduits. Dans ce cas de figure, les sommes accumulées et transmises aux ayants droit sont imposées au titre des successions, mais sans jamais l’avoir été au titre de l’impôt sur le revenu, initialement dû par le défunt. Dans leur rapport d’information sur la fiscalité du patrimoine, présenté lors de la précédente législature, nos collègues Jean-Paul Mattei et Nicolas Sansu avaient déjà alerté sur l’échec du rattrapage fiscal à la sortie, en cas de décès de l’assuré. La direction générale du Trésor, dont nous avons auditionné les représentants, reconnaît une perte sèche pour le budget de l’État, sans être capable d’en évaluer le montant. Il existe donc une niche fiscale liée à la transmission du PER qui ne dit pas son nom.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 Deux mesures sont envisagées pour colmater cette brèche, tant pour la bonne maîtrise des finances publiques qu’au nom de l’équité fiscale.
 
@@ -2745,7 +2605,6 @@ Par ailleurs, la capacité de l’épargne retraite à assurer efficacement un c
 De fait, le droit existant est peu lisible. Les rentes servies ne sont pas soumises aux mêmes prélèvements sociaux selon qu’elles sont issues, soit des deux premiers compartiments, qui correspondent aux versements volontaires de l’assuré et à son épargne salariale, soit du troisième, qui accueille ses versements obligatoires et ceux de son employeur.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 Concrètement, les sommes recueillies dans les deux premiers compartiments sont assujetties à la contribution sociale généralisée (CSG) sur les revenus du patrimoine au taux de 9,2 %, pour un taux global de prélèvements sociaux de 17,2 %, sachant que l’abattement au titre de la RVTO, croissant en fonction de l’âge du crédirentier, est applicable. À l’inverse, les sommes recueillies dans le troisième compartiment sont frappées de la CSG au titre des revenus de remplacement, dont le barème est légèrement progressif selon le revenu fiscal de référence du contribuable. Le taux de prélèvements sociaux ne peut alors être supérieur à 10,1 %, mais il est assorti d’un abattement nettement inférieur, appliqué de manière forfaitaire à hauteur de 10 % du revenu imposable.
 
@@ -2762,7 +2621,6 @@ Nous sommes défavorables à cette mesure, dont le coût budgétaire est pourtan
 La voie des PER collectifs apparaît comme la plus prometteuse pour accroître la diffusion de l’épargne retraite parmi les Français. Souscrits dans le cadre de l’entreprise, ces produits peuvent accueillir les versements facultatifs ou obligatoires de l’employeur. La capacité d’épargne du salarié est par conséquent augmentée par celle d’abondement de l’employeur.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 Nos propositions en matière de développement des PER collectifs partent d’un double constat.
 
@@ -2777,7 +2635,6 @@ En effet, plusieurs aspects de la réforme de 2019 n’ont toujours pas fait l�
 Parmi les points nécessitant des précisions et sur lesquels nous avons été alertés, on peut citer le traitement socio-fiscal des prestations correspondant aux garanties complémentaires proposées par des PER, comme la garantie perte d’autonomie ou la garantie invalidité. Parmi les points sensibles, on compte aussi l’application de l’IFI, qui vous a été exposée dans la première partie de notre intervention.
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 Tout d’abord, il conviendrait de limiter le caractère rachetable des PER assurantiels aux cas de déblocage effectif et non à la seule survenance d’un des aléas de la vie qui autorisent sa liquidation – et qui, je le rappelle, sont des évènements difficiles, comme un décès ou une situation d’invalidité.
 
@@ -2794,7 +2651,6 @@ Enfin, il nous est rapidement apparu que la fiscalité du PER ne pouvait être a
 Sur ce sujet, on peut se féliciter d’avancées récentes, permises notamment par un accord de place signé le 2 février 2022 par les professionnels du secteur, sous l’égide du ministre de l’économie et des finances. Par ailleurs, la loi relative à l’industrie verte du 23 octobre 2023 a confié au Comité consultatif du secteur financier une nouvelle mission consistant à suivre l’évolution des frais et de la performance des contrats grâce à la mise en place d’un Observatoire des produits d’épargne financière qui devrait être mis en place très prochainement. Il permettra de renforcer la transparence sur les différents contrats proposés – dont les PER. La loi relative à l’industrie verte a aussi consacré un devoir de conseil obligatoire trouvant à s’appliquer postérieurement à l’adhésion de l’épargnant à un contrat, ce qui est de nature à améliorer l’accès à l’information des épargnants. Je ne doute pas que notre commission s’attachera à contrôler la mise en œuvre de ces différentes mesures.
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 Tous ces efforts doivent s’accompagner selon nous d’un renforcement de l’éducation financière des Français. Cela serait particulièrement utile pour les épargnants les plus modestes, qui ont plus difficilement accès à des conseils personnalisés et adaptés à leur profil.
 
@@ -2809,7 +2665,6 @@ Le deuxième problème réside dans l’optimisation fiscale liée au PER, puisq
 Lors de leur placement, les fonds investis dans un PER ne sont pas intégralement soumis à l’impôt sur le revenu. L’avantage fiscal accordé aux contribuables qui choisissent d’investir dans les PER individuels est donc très coûteux pour les finances publiques, mais il ne profite pas aux plus modestes, qui ne sont pas redevables de l’impôt sur le revenu – soit plus de vingt-deux millions de foyers. A contrario, plus les ménages sont imposés – donc aisés –, plus l’avantage est intéressant.
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 Pourtant, l’administration ne considère pas qu’il s’agit d’une niche fiscale, un impôt étant acquitté lorsque le contribuable retire ses fonds du PER. Cependant, le différé d’imposition peut parfois atteindre plusieurs dizaines d’années. Cela entraîne donc bien une perte de recettes publiques, dont le coût réel n’est pas connu. Mais, selon une estimation figurant dans le rapport, il pourrait être compris entre 3 et 4 milliards d’euros. Compte tenu de l’importance de cette somme, ne serait-il pas pertinent de modifier la loi afin que ce coût soit établi de façon précise et communiqué à la représentation nationale chaque année ?
 
@@ -2824,7 +2679,6 @@ M. Charles de Courson, rapporteur. Votre deuxième question est très précise, 
 Nous pensons que lorsque le décès intervient avant la retraite, il s’agit d’un événement subi, qu’il faut distinguer d’un choix. Il n’est donc pas absurde d’opérer une distinction. En revanche, lorsque l’on se situe après le départ à la retraite, on peut avoir certains cas où le PER devient de fait un plan d’épargne.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 Les propositions que nous faisons ne sont pas alternatives. Elles peuvent être cumulatives.
 
@@ -2845,7 +2699,6 @@ Enfin, votre rapport montre de manière frappante combien les dispositifs en vig
 Mme Félicie Gérard, rapporteure. La proposition n° 6 prévoit précisément de renforcer le devoir de conseil et la proposition n° 10 de développer un accès généralisé des épargnants à une information simplifiée. Nous voulons améliorer la culture financière des Français et renforcer les efforts en matière de transparence des professionnels.
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 M. Charles de Courson, rapporteur. Le PER avait initialement été présenté comme un produit très simple à comprendre. Or, comme le montre notre rapport, c’est un peu plus compliqué en réalité. Le traitement, notamment fiscal, de ces produits doit en effet s’adapter à l’extrême diversité des situations.
 
@@ -2864,7 +2717,6 @@ M. Charles Sitzenstuhl (EPR). Notre groupe félicite les rapporteurs pour leur t
 Selon la direction générale du Trésor, l’encours des PER a augmenté de près de 64 % entre 2022 et 2024. C’est donc une dynamique positive qui montre que ce qui a été fait dans la loi Pacte n’a pas été vain. Néanmoins, le montant de cet encours reste très inférieur à celui des contrats d’assurance vie, qui a atteint plus de 1 800 milliards d’euros à la fin de l’année 2022.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 Vous préconisez d’établir deux bornes d’âge rendant impossible la souscription d’un PER à partir de 67 ans et imposant un dénouement automatique à 70 ans. Pouvez-vous nous expliquer davantage cette double limitation ?
 
@@ -2881,7 +2733,6 @@ Nous proposons de rendre obligatoire la mise en place d’un Pereco dans les ent
 Cela n’entraînerait aucune contrainte pour le salarié – lequel pourra évidemment décliner la proposition – ni pour l’entreprise – qui n’aura aucune obligation d’effectuer des versements, mais pourra volontairement abonder ceux de ses salariés dans le cadre de l’accord national interprofessionnel (ANI) sur le partage de la valeur conclu en février 2023.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 M. Charles de Courson, rapporteur. J’avais déposé un « amendement Préfon » lors des débats sur la loi Pacte, car le Gouvernement avait proposé un dispositif qui concernait les salariés et les indépendants mais qui oubliait les agents publics. Le ministre l’avait reconnu et les agents publics ont pu bénéficier du Préfon-retraite, dispositif éligible au PER. C’est l’équivalent du compartiment « versement individuel déductible », alimenté par des contributions individuelles qui bénéficie de la déduction fiscale de droit commun.
 
@@ -2894,7 +2745,6 @@ La question de la retraite n’est donc pas individuelle. Elle est le révélate
 Le rapport met en lumière de quelle manière un dispositif tel que le plan d’épargne retraite constitue une attaque contre l’intérêt général. Au moment où le combat contre le déficit est en passe de devenir la grande cause nationale, le dispositif du plan d’épargne retraite est de plus en plus indécent, puisqu’il permet aux plus riches de totaliser 1,2 milliard d’exonérations fiscales. Ce sont les plus aisés qui en bénéficient : des PER sont détenus par 34 % des cadres et 49 % des professions libérales, contre à peine plus de 10 % des employés et des ouvriers non qualifiés. Par ailleurs, ces milliards non perçus en impôts constituent un financement direct des retraites des plus aisés sur le dos du reste des contribuables, qui en paient le prix en compensant par leurs impôts ou des coupes dans les services publics. Et comme la cupidité des plus riches a rarement de limites, le rapport met en évidence le risque d’utilisation du dispositif par les plus aisés pour faire de l’optimisation fiscale : vous montrez à juste titre qu’il peut être utilisé par ceux-ci non pour financer leur retraite mais pour soustraire leurs revenus à l’impôt en vue d’une succession.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 Si la démonstration est faite que ce produit sert principalement la partie la plus privilégiée de la population, qui pourrait en abuser et risquer de le détourner à d’autres fins, pourquoi ne pas questionner son existence même ?
 
@@ -2907,7 +2757,6 @@ Les Perob, les PER obligatoires au sein des entreprises, correspondent à un acc
 M. Mickaël Bouloux (SOC). Les débats relatifs à la loi Pacte, qui a créé les PER en 2019, portaient sur un ensemble de dispositifs, dont l’intéressement et la participation. Notre crainte était que ces mesures, en particulier certaines d’entre elles, finissent par se substituer au mode de rémunération qui, à nos yeux, doit rester le principal, à savoir le salaire, notamment du fait du développement, réalisé depuis les gouvernements Macron, de modes de rémunération alternatifs – je pense avant tout à la prime dite Macron – et de leur lot de défiscalisation et de désocialisation qui a conduit à un décrochage des salaires, donc des cotisations et impositions, avant d’aboutir à la situation actuelle – nous avions bien mis le doigt sur le problème.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 S’agissant des PER, que constate-t-on six ans plus tard ? Le paysage actuel, qui reste complexe, permet aux classes les plus aisées et les plus informées d’avoir accès à des produits d’épargne à la fiscalité très avantageuse, essentiellement parce que les PER peuvent être débloqués bien avant la retraite pour acquérir une résidence principale. Combien existe-t-il de PER dont les fonds sont réellement bloqués jusqu’à la retraite ? Si j’ai bien compris la page 38 du rapport, on compterait plus de 60 % de déblocages liés à l’achat d’un bien immobilier, ce qui signifie que les PER servant réellement à la retraite ne sont finalement que la portion congrue. Au niveau du financement de l’économie, par ailleurs, les investissements dans lesquels partent les fonds des PER sont essentiellement les mêmes que ceux de l’assurance vie classique. En clair, il s’agit d’une niche fiscale qui ne dit pas son nom.
 
@@ -2918,7 +2767,6 @@ M. Charles de Courson, rapporteur. Selon les statistiques pour l’année 2022, 
 Mme Félicie Gérard, rapporteure. Monsieur Bouloux, nous avons une différence d’appréciation. Les entreprises n’ont pas toujours la possibilité d’augmenter les salaires, mais elles peuvent se servir de certains outils de partage de la valeur. Il ne s’agit pas d’une lubie de notre part : cela correspond à ce que veulent les organisations patronales et syndicales, comme elles l’ont redit en signant l’ANI de février dernier.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 M. le président Éric Coquerel. C’est peut-être un peu plus compliqué du côté des organisations syndicales.
 
@@ -2941,7 +2789,6 @@ M. Charles de Courson, rapporteur. S’agissant de la déshérence, nous précon
 S’agissant du forfait social, tout le monde dénonce son caractère antisocial, mais il faut garder en tête son produit. Nous restons assez modestes : alors que ce forfait n’est pas appliqué, aujourd’hui, sur les sommes apportées par les entreprises comptant jusqu’à cinquante salariés, nous proposons de remonter le seuil à 250 pour élargir la mesure aux PME. Nous ne préconisons pas, dans un esprit de responsabilité, une suppression totale du forfait social – ce serait très coûteux.
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 Notre collègue Jean-Philippe Tanguy a déjà posé la question de la simplification. Comment simplifier un dispositif qui essaie de couvrir un ensemble extrêmement complexe de situations ? La simplification consisterait plutôt à aller dans le sens d’une meilleure transparence, d’une meilleure information, notamment des gens modestes. Nous proposons de rendre le Pereco obligatoire dans les entreprises de plus de onze salariés pour offrir à ceux qui le souhaitent une possibilité de se constituer une retraite surcomplémentaire.
 
@@ -2958,7 +2805,6 @@ La stratégie d’éducation financière est conduite par le Gouvernement. On no
 Mme Christine Arrighi (EcoS). Merci aux rapporteurs de nous avoir éclairés sur ce dispositif extrêmement complexe : on ne peut pas prétendre, à moins de verser dans la démagogie, qu’il se comprend en deux minutes. Je n’entrerai pas dans la question de savoir si un tel dispositif est dans l’intérêt du pays, des salariés, du moins ceux qui pourraient cotiser, ou des organisations syndicales, qui représentent les intérêts de leurs adhérents. Je rappelle en revanche que le Gouvernement refuse obstinément d’organiser une grande conférence sociale pour traiter de l’augmentation des salaires, laquelle pourrait recevoir une large approbation de ces mêmes organisations syndicales, en lieu et place du type de mesures dont nous parlons. Tout cela relève d’un débat beaucoup large sur la retraite et la façon dont nous cotisons, au titre de la solidarité, tout au long de notre vie.
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 S’agissant de l’affectation des fonds de l’épargne retraite par capitalisation, il ne m’avait pas semblé, mais cela pourrait peut-être changer avec le nouveau gouvernement, que M. Le Maire était très enclin à établir une corrélation entre les placements des retraites alternatives par capitalisation et une exigence d’utilité sociale et environnementale accentuée. Pensez-vous que cette question pourrait faire l’objet d’une évaluation ?
 
@@ -2973,7 +2819,6 @@ M. Jean-Paul Mattei (Dem). Vos propositions sont toutes pertinentes, mais j’ai
 Cela étant, il ne faut pas critiquer ce type de placement. La nature ayant horreur du vide, on cherchera toujours à constituer de l’épargne, à mettre un peu d’argent de côté pour assurer ses vieux jours, par l’intermédiaire de ce produit ou d’un autre.
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 Je voudrais savoir si vous avez eu connaissance, lors de vos travaux, de dispositifs beaucoup plus simples et beaucoup plus transparents dans d’autres pays européens. N’avons-nous pas le don de complexifier les dispositifs ?
 
@@ -2990,7 +2835,6 @@ M. François Jolivet (HOR). Monsieur le président, vous me pardonnerez cette am
 Les orateurs précédents ont rappelé le maquis fiscal actuel et les difficultés de compréhension, qui donnent peu envie à ceux qui souhaitent s’engager dans cette voie. Nous avons donc besoin d’une simplification.
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 S’agissant de la proposition n° 7, qui vise à rendre obligatoire la mise en place d’un Pereco à partir de onze salariés, je trouve aussi qu’il ne serait pas très juste que l’employeur ne contribue pas. Par ailleurs, pourquoi ne pas commencer au premier salarié ?
 
@@ -3007,7 +2851,6 @@ M. Jean-Pierre Bataille (LIOT). Tout a été dit. Le groupe LIOT demande la susp
 Notre système par répartition rencontre un problème structurel en raison du vieillissement de la population, or il n’y a pas d’issue, en raison de l’absence de développement d’un système complémentaire et, peut-être, du manque de dialogue. Il convient donc de relancer le système par capitalisation, qui en est un complément indispensable. Par ailleurs, réformer la fiscalité de l'épargne par capitalisation peut réduire les dépenses fiscales et alléger la charge administrative des entreprises.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 La publication trimestrielle de l’Insee relative à la dette publique est prévue vendredi 27 septembre, mais nous savons déjà que la dette de l’État a progressé de 1 000 milliards d’euros depuis 2017. Cette envolée est notamment liée au financement des retraites. L’amélioration du système par capitalisation pourrait-elle contribuer à diminuer la dette publique d’ici à 2027 et à combler les failles structurelles du système en vigueur ?
 
@@ -3024,7 +2867,6 @@ On dit souvent que la démographie posera problème à la répartition. Mais plu
 Le rapport propose d’introduire dans toutes les entreprises une épargne retraite par capitalisation facultative. Il faut se méfier : le risque est fort qu’on force ensuite la main aux salariés pour qu’ils y souscrivent. Or il faut dire la vérité, la capitalisation n’est pas pour les classes les plus modestes ; tous les exemples étrangers et historiques montrent qu’elle sert les cadres et les salariés les plus aisés. On veut réorienter la faible épargne des classes populaires, mais ce sera au détriment des livrets, comme le livret A, auquel nos concitoyens sont très attachés.
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 Le débat n’est pas seulement technique et financier ; c’est un débat de société. J’invite à la prudence.
 
@@ -3041,7 +2883,6 @@ Mme Félicie Gérard, rapporteure. Nous vivons de plus en plus vieux et nous fai
 M. Gérault Verny (UDR). Il faut regarder la réalité en face : la faillite du système par répartition est annoncée. Les chiffres sont sans appel. Les pensions représentent 380 milliards d’euros par an, soit 13,6 % du PIB. Pire, elles sont responsables de la moitié de l’envolée que la dette publique a connue depuis 2017, soit 438 milliards d’euros en six ans seulement. Principal facteur de notre endettement, ce système autrefois efficace est devenu trop lourd, trop cher et trop fragile. D’ici à 2070, il n’y aura plus que 1,4 cotisant pour 1 retraité : nous remplissons un seau percé. Chaque jour qui passe nous entraîne un peu plus vers un désastre annoncé. Que faire ?
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 Le rapport dessine une voie de sortie : un système mixte. Pourquoi ne pas garantir un socle de sécurité par répartition, tout en introduisant une part de capitalisation qui responsabilise les citoyens et leur permet de préparer leur propre avenir ? Les résultats du PER, 108 milliards d’euros d’encours en quatre ans, sont prometteurs, mais ce produit est encore trop complexe et inégalement utilisé. Allons plus loin.
 
@@ -3062,7 +2903,6 @@ Vous proposez d’étendre les produits d’épargne retraite collectifs aux emp
 Vous recommandez de rendre le Pereco obligatoire dans les entreprises de plus de onze salariés ; cela ne risque-t-il pas d’être trop complexe pour elles ?
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 M. Charles de Courson, rapporteur. Vous trouverez, page 44, une estimation relative aux PER assurantiels, qui vous donnera un ordre de grandeur : sur 32 milliards d’euros environ, 15 seraient placés en actions, 13 en obligations et 3 en immobilier d’entreprise. En revanche, nous ne possédons pas les chiffres pour les PER bancaires.
 
@@ -3077,7 +2917,6 @@ La commission autorise, en application de l’alinéa 7 de l’article 145 du r�
 * *     *
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES
 
@@ -3124,7 +2963,6 @@ La commission autorise, en application de l’alinéa 7 de l’article 145 du r�
 - M. Guillaume Mars, adjoint au chef du bureau des marchés et des produits d’assurance
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 # Mouvement des entreprises de France (MEDEF)*
 
@@ -3169,7 +3007,6 @@ La commission autorise, en application de l’alinéa 7 de l’article 145 du r�
 - M. Pierre-Yves Chanu, conseiller confédéral
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 # Force ouvrière
 
@@ -3220,7 +3057,6 @@ La commission autorise, en application de l’alinéa 7 de l’article 145 du r�
 - Mme Florence Duprat-Cerri, avocate
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 # Comité consultatif du secteur financier
 
@@ -3271,7 +3107,6 @@ La commission autorise, en application de l’alinéa 7 de l’article 145 du r�
 - M. Nebojsa Sreckovic, président
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 - Mme Valéria Faure-Muntian, déléguée générale
 
@@ -3318,7 +3153,6 @@ La commission autorise, en application de l’alinéa 7 de l’article 145 du r�
 * Ces représentants d’intérêts ont procédé à leur inscription sur le registre de la Haute Autorité pour la transparence de la vie publique.
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 # ANNEXES
 
@@ -3341,7 +3175,6 @@ ARTICLE ADDITIONNEL I. – À la fin du b du 2 du I de l’article 163 quatervic
 Exposé des motifs Cet amendement, issu des travaux présentés par M. Charles de Courson et Mme Félicie Gérard dans leur rapport sur la fiscalité de l’épargne retraite par capitalisation étend de trois à cinq ans la période de référence permettant à un contribuable de recourir à la fraction non utilisée du plafond de déduction des versements volontaires réalisés sur un plan d’épargne retraite (PER). Aux termes du b) du 2. du I de l’article 163 quatervicies du code général des impôts, lorsque les versements volontaires d’une année sont inférieurs à la limite de déduction de l’année en question, la capacité de déduction inexploitée peut aujourd’hui être utilisée au cours de l’une des trois années suivantes. Une extension de trois à cinq ans de la période de référence accroîtrait utilement la capacité de déduction à l’entrée des contribuables qui souscrivent tardivement un PER, par exemple lorsqu’ils ne disposent pas des marges de manœuvre suffisantes pour épargner à un plus jeune âge. Le caractère tardif de la préparation de la retraite en France est largement documenté. Selon les données figurant dans le rapport Les retraités et la retraite – édition 2023 de la DREES, le pic de souscription des PER intervient entre 50 et 59 ans, cette classe d’âge représentant 29 % des nouveaux adhérents en 2022.
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 N° XXX
 
@@ -3362,7 +3195,6 @@ Exposé des motifs
 Cet amendement, issu des travaux présentés par M. Charles de Courson et Mme Félicie Gérard dans leur rapport sur la fiscalité de l’épargne retraite par capitalisation, vise à réorienter le plan d’épargne retraite (PER) vers l’objectif prioritaire de financement de la retraite. En effet, le PER est un instrument d’optimisation de la fiscalité successorale bien identifié par l’administration, les professionnels et les contribuables. Conformément aux articles 154 bis, 154 bis-0 A et 163 quatervicies du code général des impôts (CGI), toute personne titulaire d’un PER peut déduire ses versements volontaires dans la limite d’un plafond de déduction. À la sortie du plan, les prestations correspondant aux versements déduits se voient appliquer le régime dit des rentes viagères à titre gratuit (RVTG), qui repose sur un prélèvement de l’impôt sur le revenu dans les conditions de droit commun appliquées aux pensions, soit une application du barème progressif après abattement de 10 %. Il s’agit d’un régime fiscal moins favorable que pour les versements non déduits, qui bénéficient du régime dit des rentes viagères à titre onéreux (RVTO). Or lorsque le titulaire d’un PER alimenté par des versements ayant fait l’objet de la déduction à l’entrée décède avant la liquidation de son contrat, les sommes accumulées sur le plan et transmises aux ayants droit sont imposées au titre des successions, sans jamais être imposées au titre du revenu. Le décès de l’assuré avant la liquidation de son PER fait ainsi obstacle au rattrapage fiscal censé intervenir à la sortie pour neutraliser la déduction à l’entrée. L’existence du point de fuite créé par la déduction à l’entrée a été confirmée aux rapporteurs par les administrations interrogées, sans toutefois que son coût budgétaire ne soit précisément évalué. Le présent amendement vise ainsi à mettre en place une double borne d’âge consistant, d’une part, à rendre impossible la souscription d’un PER à partir de 67 ans et, d’autre part, à prévoir le dénouement automatique du PER à l’âge de 70 ans, limiterait le risque d’optimisation fiscale. Cette mesure s’inspire des incitations au dénouement des produits d’épargne retraite en vigueur dans plusieurs pays de l’Organisation de coopération et de développement économiques (OCDE), tels que le Royaume-Uni et les États-Unis. La borne d’âge de 67 ans correspond à l’âge d’annulation de la décote à partir duquel les assurés nés à compter de 1955 peuvent liquider leur pension au taux plein, tandis que la borne d’âge de 70 ans est cohérente avec le cadre fiscal avantageux dont bénéficie la transmission de l’assurance vie et du PER de nature assurantielle. Par conséquent, le 2° du I du présent amendement met en cohérence les dispositions relatives au dénouement du PER, prévues à l’article L. 224-5 du code monétaire et financier, avec l’introduction d’une double borne d’âge.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 N° XXX
 
@@ -3383,12 +3215,10 @@ Exposé des motifs
 Cet amendement, issu des travaux présentés par M. Charles de Courson et Mme Félicie Gérard dans leur rapport sur la fiscalité de l’épargne retraite par capitalisation, vise à accroître la souscription de contrats d’épargne retraite dans le cadre professionnel, levier le plus efficace pour diffuser le plan d’épargne retraite (PER) parmi tous les épargnants. Les principaux produits collectifs susceptibles d’être commercialisés à l’issue de la réforme de l’épargne retraite portée par la loi PACTE de 2019 sont le plan d’épargne retraite d’entreprise collectif (PERECO) et le plan d’épargne retraite obligatoire (PEROB). Selon les données figurant dans le rapport Les retraités et la retraite – édition 2023 de la DREES, 25 % des salariés sont couverts en 2020 par un PERECO ou un plan d’épargne pour la collectif (PERCO), produit auquel le PERECO succède. Seulement 7 % des salariés épargnent effectivement sur lesdits contrats. La part des salariés couverts par un PERECO ou un PERCO varie fortement selon la taille de l’entreprise, entre 7 % pour les entreprises comptant de 1 à 9 salariés et 56 % pour les entreprises de 1 000 salariés et plus. La généralisation des PERECO créerait un « effet signal » propice au développement de l’épargne retraite, les salariés de l’entreprise étant fortement incités à adhérer au contrat proposé par l’employeur. Cette mesure n’est assortie d’aucune obligation de versement, ni de la part de l’employeur, ni de la part du salarié afin que ceux-ci puissent abonder librement le PERECO. Le seuil de 11 salariés dispense les plus petites entreprises de l’obligation de mise en place d’un PERECO compte tenu de leur relative fragilité économique et financière.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 L’échéance du 1er janvier 2029 témoigne de la priorité donnée au dialogue social, les partenaires sociaux étant susceptibles de négocier, dans le délai imparti, des accords de branche et des accords d’entreprise tendant à mettre en place des produits d’épargne retraite collectifs.
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 II.  ANNEXE 2 : AMENDEMENTS PROPOSÉS PAR M. LE RAPPORTEUR CHARLES DE COURSON
 
@@ -3407,7 +3237,6 @@ Présenté par
 ARTICLE ADDITIONNEL I. – Le I de l’article L. 224-4 du code monétaire et financier est ainsi modifié : 1° Après le mot « acquisition », est ainsi rédigée la fin du 6° : « ou l’agrandissement de la résidence principale emportant création de surface habitable nouvelle, sous réserve de l’existence d’un permis de construire ou d’une déclaration préalable de travaux, ou à la remise en état de la résidence principale endommagée à la suite d’une catastrophe naturelle reconnue par arrêté ministériel ; » ; 2° Après le 6°, il est inséré un 6° bis ainsi rédigé : « 6° bis L’affectation des sommes épargnées à des travaux de rénovation énergétique de la résidence principale. « Les droits correspondants aux sommes mentionnées au 3° de l’article L. 224-2 du présent code ne peuvent être liquidés ou rachetés pour les motifs visés aux 6° et 6° bis ; » ; 3° Il est complété par douze alinéas ainsi rédigés : « 8° Le mariage du titulaire ou la conclusion par ce dernier d’un pacte civil de solidarité ; « 9° La naissance ou l’arrivée au foyer, en vue de son adoption, d’un enfant, dès lors que le foyer compte déjà au moins deux enfants à la charge du titulaire ; « 10° Le divorce, la séparation ou la dissolution d’un pacte civil de solidarité du titulaire lorsqu’ils sont assortis d’une convention ou d’une décision judiciaire prévoyant la résidence habituelle unique ou partagée d’au moins un enfant au domicile de ce dernier ; « 11° Les violences commises contre le titulaire par son conjoint, son concubin ou son partenaire lié par un pacte civil de solidarité, ou son ancien conjoint, son ancien concubin ou son ancien partenaire :
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 « a) Soit lorsqu’une ordonnance de protection est délivrée au profit du titulaire en application de l’article 515-9 du code civil ; « b) Soit lorsque les faits relèvent de l’article 132-80 du code pénal et donnent lieu à une alternative aux poursuites, à une composition pénale, à l’ouverture d’une information par le procureur de la République, à la saisine du tribunal correctionnel par le procureur de la République ou le juge d’instruction, à une mise en examen ou à une condamnation pénale, même non définitive ; « 12° La rupture du contrat de travail du titulaire, la cessation de son activité d’’entrepreneur individuel, la fin du mandat social, la perte du statut de conjoint collaborateur ou de conjoint associé, la cessation d’activité non salariée du titulaire à la suite d’un jugement de liquidation judiciaire en application du titre IV du livre VI du code de commerce ou toute situation justifiant ce retrait ou ce rachat selon le président du tribunal de commerce auprès duquel est instituée une procédure de conciliation mentionnée à l’article L. 611-4 du même code, qui en effectue la demande avec l’accord du titulaire ; « 13° L’affectation des sommes épargnées à la création ou à la reprise, par le titulaire, ses enfants, son conjoint ou son partenaire lié par un pacte civil de solidarité, d’une entreprise industrielle, commerciale, artisanale ou agricole, soit à titre individuel, soit sous la forme d’une société, à condition d’en exercer effectivement le contrôle, à l’installation en vue de l’exercice d’une autre profession non salariée ou à l’acquisition de parts sociales d’une société coopérative de production ; « 14° L’exercice de l'activité de proche aidant par le titulaire, son conjoint ou son partenaire lié par un pacte civil de solidarité auprès d’un proche tel que défini aux articles L. 3142-16 et L. 3142-17 du code du travail ; « 15° L’achat par le titulaire d’un véhicule qui répond à l’une des deux conditions suivantes : « a) Il appartient à la catégorie des camionnettes ou à la catégorie des véhicules à moteurs à deux ou trois roues et quadricycles à moteur, et il utilise l’électricité, l’hydrogène ou une combinaison des deux comme source exclusive d’énergie ; « b) Il est un cycle à pédalage assisté, neuf. » II. – La perte de recettes pour l’État est compensée à due concurrence par la création d’une taxe additionnelle à l’accise sur les tabacs prévue au chapitre IV du titre Ier du livre III du code des impositions sur les biens et services. III. – La perte de recettes pour les organismes de sécurité sociale est compensée à due concurrence par la création d’une taxe additionnelle à l’accise sur les tabacs prévue au chapitre IV du titre Ier du livre III du code des impositions sur les biens et services.
 
@@ -3416,7 +3245,6 @@ Exposé des motifs
 Le présent amendement est issu d’une recommandation formulée à titre individuel par M. Charles de Courson dans le cadre du rapport sur la fiscalité de l’épargne retraite par capitalisation, présenté avec Mme Félicie Gérard. Il vise à aligner les cas de déblocage anticipé du plan d’épargne retraite (PER) sur ceux du plan d’épargne entreprise (PEE) afin de renforcer l’attractivité du premier tout en renforçant la cohérence du paysage des produits d’épargne susceptibles d’être mobilisés aux fins de préparation de la retraite. L’ensemble des cas de déblocage anticipé du PEE répond à des motifs d’intérêt général, tels que la création d’entreprise ou la prise en charge des dépenses engagées en tant que proche aidant, dont il est regrettable de priver les titulaires d’un PER. Ces derniers sont les plus à même de décider de l’allocation de leur épargne au regard des contraintes, des aléas et des projets de la vie quotidienne.
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 N° XXX
 
@@ -3437,6 +3265,5 @@ Exposé des motifs
 Le présent amendement est issu d’une recommandation formulée à titre individuel par M. Charles de Courson dans le cadre du rapport sur la fiscalité de l’épargne retraite par capitalisation, présenté avec Mme Félicie Gérard. Le PER est un instrument d’optimisation de la fiscalité successorale bien identifié par l’administration, les professionnels et les contribuables. Ce détournement de l’objectif prioritaire du PER, c’est-à-dire la préparation de la retraite, implique de neutraliser la niche implicite « transmission du PER » créée par la déduction à l’entrée. En effet, conformément aux articles 154 bis, 154 bis-0 A et 163 quatervicies du code général des impôts (CGI), toute personne titulaire d’un PER peut déduire ses versements volontaires dans la limite d’un plafond de déduction. À la sortie du plan, les prestations correspondant aux versements déduits se voient appliquer le régime dit des rentes viagères à titre gratuit (RVTG), qui repose sur un prélèvement de l’impôt sur le revenu dans les conditions de droit commun appliquées aux pensions, soit une application du barème progressif après abattement de 10 %. Il s’agit d’un régime fiscal moins favorable que pour les versements non déduits, qui bénéficient du régime dit des rentes viagères à titre onéreux (RVTO).
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 Or lorsque le titulaire d’un PER alimenté par des versements ayant fait l’objet de la déduction à l’entrée décède avant la liquidation de son contrat, les sommes accumulées sur le plan et transmises aux ayants droit sont imposées au titre des successions, sans jamais être imposées au titre du revenu. Le décès de l’assuré avant la liquidation de son PER fait ainsi obstacle au rattrapage fiscal censé intervenir à la sortie pour neutraliser la déduction à l’entrée. Le présent amendement instaure un mécanisme de neutralisation du risque d’optimisation fiscale permis par le régime fiscal du PER. Il s’agit d’assurer le rattrapage fiscal des sommes déduites à l’entrée en les intégrant à l’assiette de l’impôt sur le revenu dû par les ayants droit de l’assuré-souscripteur à son décès. Les sommes ainsi acquittées par les bénéficiaires ou héritiers de l’assuré-souscripteur du PER seraient déduites de l’assiette des droits de mutation à titre gratuit afin d’éviter que les mêmes sommes ne soient imposées deux fois, et seraient éligibles au dispositif prévu par l’article 163-0 A du code général des impôts sur les revenus exceptionnels, permettant au contribuable de lisser son imposition sur le revenu.

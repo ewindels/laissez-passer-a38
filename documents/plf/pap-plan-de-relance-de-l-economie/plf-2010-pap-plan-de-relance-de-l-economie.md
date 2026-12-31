@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -85,7 +84,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Plan de relance de l’économie Mission 7 -->
 
 ### MISSION
 
@@ -96,7 +94,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan de relance de l’économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -115,7 +112,6 @@ La mission « Plan de relance de l’économie » a été créée par la loi n°
 - enfin, un soutien ciblé au pouvoir d’achat et donc à la consommation, via des financements (prime de solidarité active, prime familles modestes) pour partie reconduits en 2010 (revenu supplémentaire temporaire d’activité pour les salariés d’outre-mer), dont l’efficacité en termes de soutien à l’activité est garantie par leur caractère redistributif et par la forte propension marginale à consommer des bénéficiaires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Plan de relance de l’économie 9 -->
 
 ### PRÉSENTATION DE L’ÉVOLUTION PLURIANNUELLE DES CRÉDITS POUR 2009-2011
 
@@ -134,7 +130,6 @@ Ce programme ne devait initialement bénéficier d’aucune ouverture en 2010, d
 - la volonté d’organiser une sortie progressive de deux dispositifs mis en place au titre du plan de relance, pour lesquels un « effet couperet » au 31 décembre 2009 pourrait s’avérer particulièrement pénalisant, voire déstabilisant, pour l’activité économique et pour l’emploi. Sont ouverts à ce titre 240 M€ pour l’achèvement « en sifflet » de l’aide au remplacement de véhicules anciens, et 410 M€ pour la prolongation de l’aide à l’embauche dans les très petites entreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan de relance de l’économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ### Programme 317 « Effort exceptionnel en faveur du logement et de la solidarité »
 
@@ -154,7 +149,6 @@ Ce programme est doté de 290 M€ en autorisations d’engagement et de 598 M�
 (1) Ce montant correspond au plafond 2010 du budget triennal actualisé pour le PLF 2010 qui figure dans le rapport préparatoire au débat d'orientation des finances publiques. (2) Ce montant tient compte des modifications de périmètre impactant la mission : transferts de crédits entre missions du budget général et budgétisation ou débudgétisation de crédits (comme par exemple les loyers budgétaires ou la décentralisation).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Plan de relance de l’économie 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -187,7 +181,6 @@ Ce programme est doté de 290 M€ en autorisations d’engagement et de 598 M�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan de relance de l’économie Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -215,7 +208,6 @@ Ce programme est doté de 290 M€ en autorisations d’engagement et de 598 M�
 # PROGRAMME 315
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Programme exceptionnel d’investissement public Programme n° 315 15 -->
 
 ### PROGRAMME 315
 
@@ -232,7 +224,6 @@ Ce programme est doté de 290 M€ en autorisations d’engagement et de 598 M�
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Programme exceptionnel d’investissement public Programme n° 315 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -253,7 +244,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 - enfin, les travaux d’entretien et d’investissement relatifs au patrimoine de l’État. Les objectifs assignés au programme déclinent les principes du plan de relance. Le premier d’entre eux mesure la rapidité de la mise en œuvre, caractérisée par le taux de consommation des autorisations d’engagement et des crédits de paiement à la fin de chaque trimestre ; la rapidité de mise en œuvre est la condition de l’efficacité du plan de relance de l’économie pour contrebalancer l’impact de la conjoncture, et éviter que les mesures de relance n’interviennent à contretemps, ce qui minerait leur effet contracyclique. Le deuxième des objectifs est relatif à l’effet d’entraînement sur l’économie, mesuré par l’estimation du nombre d’emplois créés ou sauvegardés grâce aux mesures financées par le programme. Le troisième des objectifs reflète l’impact des mesures du plan de relance en matière d’amélioration de la qualité des infrastructures et du patrimoine publics : le choix français d’un plan de relance privilégiant l’investissement public, au-delà de l’impact immédiat sur l’économie, a pour justification l’enrichissement de « l’actif » de l’État et l’effet d’entraînement que l’amélioration des infrastructures induira à terme sur la croissance potentielle de notre économie ; c’est à cette fin que les indicateurs retenus retracent les résultats physiques obtenus sur quelques-unes des mesures emblématiques financées par le programme. Enfin, le quatrième objectif ne sera cité que pour mémoire puisqu’il concerne une mesure spécifique à l’année 2009. Il évalue en effet le succès de la mesure relative au remboursement anticipé en 2009 du fonds de compensation pour la taxe à la valeur ajoutée au bénéfice des collectivités territoriales qui s’engagent à accroître leur effort d’investissement en 2009 par rapport à la moyenne de la période 2004-2007. En 2009, cette mesure poursuit les mêmes finalités que le programme n°315 – le soutien à l’investissement public, en l’occurrence local – mais n’est pas financée par ses crédits, son impact sur le budget de l’État s’effectuant par le biais d’un prélèvement sur recettes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 315 Programme exceptionnel d’investissement public 17 -->
 
 <!-- tableau id=p017-t189 pages=17 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -277,7 +267,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -323,10 +312,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 315 Programme exceptionnel d’investissement public 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p020-t254 pages=20-21 -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -368,10 +355,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 315 Programme exceptionnel d’investissement public 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -416,10 +401,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 315 Programme exceptionnel d’investissement public 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p024-t254 pages=24-25 -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -462,10 +445,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 315 Programme exceptionnel d’investissement public 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -485,7 +466,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 315 Programme exceptionnel d’investissement public 27 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -502,7 +482,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -529,7 +508,6 @@ ACTION n° 03 : Equipements de défense et de sécurité
 ACTION n° 04 : Patrimoine
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 315 Programme exceptionnel d’investissement public 29 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -568,7 +546,6 @@ Le volet ferroviaire des contrats de projets État Régions prévoit la réalisa
 - des travaux nécessaires à l’arrivée des TGV en Aquitaine (capacité Bordeaux-Espagne), en Bretagne (Rennes-Brest, Rennes-Quimper) et en Alsace (raccordement court de Mulhouse) ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 - des travaux de développement en Rhône-Alpes (sillon Alpin Sud), en PACA (Antibes-Cagnes-Nice et Marseille-Aubagne-Toulon) en Poitou-Charentes (Angoulême-Saintes) et en région Centre (électrification de Bourges-Saincaize) ;
 
@@ -613,7 +590,6 @@ Il s’agit d’une part d’accélérer la réalisation d’opérations d’inv
 Le plan de relance permet le lancement d’un vaste plan d’investissement dans l’énergie en agriculture destiné à développer les équipements de production d’énergie renouvelable et les dispositifs d’économie d’énergie afin d’améliorer la performance énergétique des entreprises agricoles. Ces crédits viennent compléter les financements déjà prévus en 2009 (répartis entre l’État et le Fonds européen agricole pour le développement rural - FEADER -), afin de financer plusieurs milliers d’installations dynamisant le marché des équipements énergétiques en agriculture (bancs d’essais des tracteurs, récupérateurs de chaleur, capteurs thermiques, installations de séchage solaire…).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 315 Programme exceptionnel d’investissement public 31 -->
 
 Les investissements prévus dans le plan de relance devaient être répartis de la manière suivante : Achat de bancs d’essai de tracteurs (20 bancs d’essai mobiles, soit un par région) Aides à l’investissement (40 % de part État) :
 
@@ -652,7 +628,6 @@ Il s’agit d’accélérer le rythme de travaux d’urgence de mise en sécurit
 L’article 32 de la loi n° 2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités (loi LRU) prévoit la possibilité de transférer aux établissements publics à caractère scientifique, culturel et professionnel (EPSCP) qui en font la demande, la pleine propriété du patrimoine immobilier appartenant à l’État qui leur est affecté ou mis à leur disposition. Avant de procéder à cette dévolution, il est nécessaire d’entreprendre un plan visant à la mise en sécurité du patrimoine universitaire. Plusieurs universités pourront, dès 2009, bénéficier de ces moyens.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### Mise en sécurité de divers organismes
 
@@ -693,7 +668,6 @@ Elle porte sur les projets présentés par les établissements suivants :
 Il s’agit d’accélérer les investissements dans le secteur des nanotechnologies, appuyés sur des clusters notamment à Saclay, au sud de Paris, à Grenoble et à Toulouse, et de favoriser l’intensification du partenariat entre les meilleurs laboratoires et les industriels.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 315 Programme exceptionnel d’investissement public 33 -->
 
 ### Technologies de défense
 
@@ -728,7 +702,6 @@ Les acquisitions anticipées relevant de ce secteur concernent, notamment, le pr
 Parmi les acquisitions anticipées relevant de ce secteur, on peut citer, notamment, cinq hélicoptères Caracal et l’accélération de la production de deux avions Rafale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### Secteur de l’électronique de défense
 
@@ -769,7 +742,6 @@ Les opérations du ministère de la culture et de ka communication concernées p
 - grands projets. L’enveloppe consacrée aux monuments historiques se partage entre le Plan Cathédrales, les crédits dédiés aux monuments emblématiques, et les crédits consacrés au patrimoine des petites communes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 315 Programme exceptionnel d’investissement public 35 -->
 
 La dotation consacrée aux équipements culturels en région permet d’atteindre deux objectifs :
 
@@ -800,7 +772,6 @@ Il s’agit de financer des tranches conditionnelles ou optionnelles de marchés
 La préparation du 90e anniversaire du 11 novembre 1918 a été l'occasion de constater que les nécropoles et hauts lieux de mémoire mériteraient un plan ambitieux de rénovation et de présentation au public, à l'image de ce qui a été réalisé par la Grande Bretagne et l'Allemagne pour leurs propres cimetières militaires. Actuellement, moins de 2 M€ sont consacrés chaque année à des travaux d'aménagement. La réalisation de ces travaux favorise également dans un second temps l'externalisation de l'entretien des sites qui est prévue après transfert à l’Office national des anciens combattants (ONAC) des moyens correspondants du programme « Mémoire, reconnaissance et réparation en faveur du monde combattant ». Les travaux de dépollution préalable portent sur des sites qui seront cédés et dont les dossiers sont d’ores et déjà prêts (plateau des Capucins à Brest, Nantes, dépollution des atolls Pacifique, etc.). Un plan ministériel de rénovation énergétique se traduit par la pose de compteurs de consommation d’énergie (électricité et chauffage) et eau sur bâtiments de plus de 1 000 m² ; l’achat de ces compteurs se fait auprès de PME sur tout le territoire et leur pose est assurée par des artisans. Ces compteurs permettront de mener une véritable politique d’économies d’énergie.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Programme exceptionnel d’investissement public Programme n° 315 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### État exemplaire Audit énergétique du parc de bâtiments de l’État
 
@@ -811,7 +782,6 @@ L’objectif assigné en matière de rénovation énergétique du parc existant 
 De nombreux sites ayant accueilli des activités polluantes par le passé (notamment les petites activités industrielles de travail des métaux, peinture, stations services désaffectées,...) se retrouvent aujourd'hui en zone urbaine et entravent les projets d'aménagement urbain ou de développement économique du fait des coûts potentiels que représente leur dépollution et de l'incertitude qui pèse bien souvent sur l’estimation a priori de ces coûts. Pour faciliter la reconversion de ces friches, l’État prend en charge une partie du coût de la dépollution. Ces aides complètent et renforcent sensiblement le dispositif d'aide aux études préalables mis en place par l'ADEME. Elles ont pour effet d’accélérer la réalisation des travaux de dépollution (chiffre d’affaires actuel de 170 M€), avec la recherche d’un effet de levier d’au moins 1 à 3 sur les travaux directs de réaménagement voire nettement supérieur si l’on tient compte des travaux de construction débloqués par la suite.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 315 Programme exceptionnel d’investissement public 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -856,7 +826,6 @@ Il sera rendu compte de ces indicateurs dans le RAP 2009. Au 31 mars, le montant
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Programme exceptionnel d’investissement public Programme n° 315 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 1.4 : Taux de consommation des CP pour les opérateurs
 
@@ -915,7 +884,6 @@ Précisions méthodologiques
 Le nombre de kilomètres de voies rénovés s’élevait, au 30 septembre 2009, à 122,5.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 315 Programme exceptionnel d’investissement public 39 -->
 
 ### INDICATEUR 3.3 : Nombre d’établissements universitaires mis aux normes de sécurité / d’accessibilité grâce à la mise en oeuvre du plan de relance (volet universitaire)
 
@@ -962,7 +930,6 @@ Précisions méthodologiques
 Cet engagement concerne 17.183 communes sur 36.779, 90 départements sur 100 et 23 régions sur 26.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1006,10 +973,8 @@ Cet engagement concerne 17.183 communes sur 36.779, 90 départements sur 100 et 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 41 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p042-t170 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1042,7 +1007,6 @@ non couverts par des paiements au 31/12/2008
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les opérations menées au titre du plan de relance sur le programme n° 315 ont vocation à être intégralement menées à bien à la fin de l’année 2010 et ne génèrent aucun reste à payer des années antérieures.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1078,7 +1042,6 @@ Ces ouvertures correspondent à la couverture en crédits de paiement (CP) d’o
 30 M€ de CP sont proposés pour couvrir les restes à payer résultant de l’ouverture en 2009, au titre du plan de relance de l’économie, de 90 M€ en AE et 60 M€ en CP, destinés à des programmes d’investissement sur le réseau routier national relatifs à l’entretien préventif et aux grosses réparations des chaussées ainsi qu’à la mise à niveau des matériels et moyens dédiés aux interventions (sous-action 01-01).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p044-t154 pages=44 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1115,7 +1078,6 @@ d’une part  90 M€ de CP affectés au « fonds exceptionnel d’investissemen
 Les dépenses de fonctionnement autres que celles de personnel correspondent à une ouverture proposée de 19 M€ en CP consacrée à la mise en sécurité, aux travaux lourds de rénovation et d’accessibilité des établissements de recherche et d’enseignement supérieur (sous-action 02-02). Dotée au terme de la première loi de finances rectificative pour 2009 de 220 M€ en AE et de 194 M€ en CP, cette sous-action a en effet connu des redéploiements, d’où le montant du reste à payer à couvrir par les ouvertures proposées en 2010. Les subventions pour charge de service public recouvrent, pour 16,676 M€ en CP, l’ouverture proposée au bénéfice du Centre National des Œuvres Universitaires et Scolaires (CNOUS) au titre du logement étudiant (sous-action 02-05). De la même manière, cette sous-action, initialement dotée de 30 M€ en AE=CP en 2009, s’est vue finalement attribuer 26,93 M€ en AE et 10,26 M€ en CP, d’où le montant du reste à payer qu’il est proposé de couvrir par des ouvertures 2010.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 45 -->
 
 <!-- tableau id=p045-t253 pages=45 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1146,7 +1108,6 @@ Les ouvertures proposées concernent pour 20,324 M€ en CP des opérations enga
 Ces crédits correspondent à la couverture en CP des engagements pris au titre des équipements de défense (sous-action 03-01) pour lesquels 1 425 M€ en AE et 725 M€ en CP avaient été ouverts dans le cadre de la première loi de finances rectificative pour 2009.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p046-t151 pages=46 -->
 - **Titre** : ACTION n° 04 : Patrimoine
@@ -1186,7 +1147,6 @@ Il est proposé 1,292 M€ en CP au bénéfice des établissements (Bibliothèqu
 # PROGRAMME 316
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 49 -->
 
 ### PROGRAMME 316
 
@@ -1203,7 +1163,6 @@ Il est proposé 1,292 M€ en CP au bénéfice des établissements (Bibliothèqu
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1230,7 +1189,6 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 ### INDICATEUR 2.1 Nombre d’emplois créés ou sauvegardés
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi PROJET ANNUEL DE PERFORMANCES Programme n° 316 51 -->
 
 <!-- tableau id=p051-t123 pages=51 -->
 |  |  |
@@ -1252,7 +1210,6 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1289,7 +1246,6 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 53 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1324,7 +1280,6 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p054-t237 pages=54 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1341,7 +1296,6 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 55 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1365,7 +1319,6 @@ Action n°04 (20,00%)
 Action n°05 (68,29%)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1401,7 +1354,6 @@ ACTION n° 06 : Fonds stratégique d’investissement
 ACTION n° 07 : Distribution de chèques emploi-services universels préfinancés par l’Etat
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 57 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1432,7 +1384,6 @@ Cette mesure prévoit l’aménagement du « super bonus » instauré par le dé
 - pour l’acquisition d’un véhicule utilitaire léger neuf accompagné de la mise à la casse d’un véhicule de plus de 10 ans. Cette prime sera ramenée de 1.000 € en 2009 à 700 € au premier semestre 2010 puis à 500 € au second semestre 2010.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### ACTION n° 04 Aide à l’embauche dans les très petites entreprises
 
@@ -1449,7 +1400,6 @@ Les crédits ouverts sur cette action constituent la contribution de l’État �
 Afin de soutenir la demande dans un secteur d’activité fortement créateur d’emploi, des bons d’achat de services à la personne, préfinancés par l’État, ont été versés à certaines catégories de ménages à la fin du premier semestre 2009, pour un montant équivalent à 200 € par foyer.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 59 -->
 
 Les ménages éligibles à cette aide versée sous forme de chèques emploi-services universels sont les bénéficiaires des prestations sociales :
 
@@ -1460,7 +1410,6 @@ Les ménages éligibles à cette aide versée sous forme de chèques emploi-serv
 - les foyers ayant un enfant handicapé et bénéficiant de l'allocation d'éducation de l'enfant handicapé (AEH) ou de la prestation de compensation du handicap ; Par ailleurs, des demandeurs d’emploi avec enfants, en formation ou reprenant un emploi ont pu bénéficier de ce dispositif.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1486,7 +1435,6 @@ Il sera rendu compte de ces indicateurs dans le RAP 2009. Au 31 mars, le montant
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 61 -->
 
 ### INDICATEUR 1.4 : Taux de consommation des CP pour les opérateurs
 
@@ -1530,7 +1478,6 @@ Il sera rendu compte de cet indicateur dans le RAP 2009. Au 30 septembre, 13 128
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### OBJECTIF n° 4 : Contribuer à améliorer la situation de trésorerie des entreprises et plus spécialement des PME
 
@@ -1583,7 +1530,6 @@ véhicule
 immatriculés entre 2008 et 2009 (en glissement trimestriel)
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 63 -->
 
 ### OBJECTIF n° 6 : Favoriser l’emploi dans les très petites entreprises
 
@@ -1630,7 +1576,6 @@ Précisions méthodologiques
 Il s’agit des seuls dispositifs financés dans le cadre du FISO (Fonds d’investissement social). Il n’est pas tenu compte pour cet indicateur de l’impact de l’aide à l’embauche dans les très petites entreprises (dite « zéro charge TPE ») dont le suivi est assuré par l’indicateur 6.1. Est prise en compte, pour la construction de l’indicateur, la date du paiement de la prime, s’il s’agit d’une prime unique, ou la date de premier paiement si la mesure est étalée dans le temps. Les prévisions s’appuient sur les objectifs d’entrées relatées dans la partie justification au premier euro du présent projet annuel de performance.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### OBJECTIF n° 8 : Mettre en place via la création du Fonds stratégique d’investissement (FSI) un instrument d’intervention en fonds propres ayant pour objectif de soutenir le développement des entreprises de taille moyenne et de sécuriser le capital des entreprises stratégiques
 
@@ -1647,7 +1592,6 @@ Il sera rendu compte de cet indicateur dans le RAP 2009. Au 30 septembre, le FSI
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1667,7 +1611,6 @@ Il sera rendu compte de cet indicateur dans le RAP 2009. Au 30 septembre, le FSI
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p066-t126 pages=66 -->
 | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS |  |  |  |  |
@@ -1691,7 +1634,6 @@ Il sera rendu compte de cet indicateur dans le RAP 2009. Au 30 septembre, le FSI
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1731,7 +1673,6 @@ La dotation nécessaire à la réalisation de cette action a été ouverte en 20
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1775,7 +1716,6 @@ Calculée selon les mêmes modalités que les allégements de charges patronales
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 69 -->
 
 <!-- tableau id=p069-t160 pages=69 -->
 - **Titre** : ACTION n° 05 : Politiques actives de l’emploi
@@ -1814,7 +1754,6 @@ Le Président de la République a annoncé le 18 février 2009 la mise en place 
 Cette mesure fait partie du « Plan d’urgence pour l’emploi des jeunes ». Elle représente, en 2010, un coût total de 144,5 M€ et s’ajoute aux dispositifs destinés à développer le contrat de professionnalisation, pour atteindre l’objectif de 170.000 contrats de professionnalisation entre le 1er juin 2009 et le 1er juin 2010. Tout employeur qui embauche un jeune de moins de 26 ans en contrat de professionnalisation pour une durée supérieure à un mois entre le 24 avril 2009 et le 30 juin 2010 ou qui transforme un contrat de professionnalisation à durée déterminée conclu avant le 24 avril 2009 en contrat de professionnalisation à durée indéterminée peut recevoir une aide à l’embauche d’un montant de 1000 euros, qui est portée à 2000 euros pour les embauches des jeunes ayant un niveau d’études inférieur au baccalauréat. Annoncée par le Président de la République le 24 avril 2009, et créée par le décret n° 2009-694 du 15 juin 2009, cette aide est gérée par Pôle emploi, avec lequel l’État a conclu une convention. La moitié de l’aide est versée à l’issue des deux premiers mois d’exécution du contrat ; le solde est versé à l’issue du sixième mois d’exécution du contrat. La demande d’aide est adressée à Pôle emploi dans un délai de trois mois suivant l’embauche. Le chiffrage s’appuie sur l’entrée en contrat de professionnalisation de 170 000 jeunes au second semestre 2009 et premier semestre 2010 avec l’hypothèse qu’un tiers d’entre eux sont éligibles à une prime à 2 000 €.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p070-t188 pages=70 -->
 | Entrées prévues | Nombre équivalent de prime à verser (1) | Coût unitaire moyen prévisionnel (2) | Taux de rupture (3) | Coût total en 2010 (1) x (2) x (100% - (3)) |
@@ -1833,7 +1772,6 @@ Cette mesure fait partie du « Plan d’urgence pour l’emploi des jeunes ». A
 Cette mesure fait partie du « Plan d’urgence pour l’emploi des jeunes ». Elle représente, en 2010, un coût total de 55,3 M€. Les employeurs de moins de 10 salariés sont exonérés, pour leurs apprentis, de toutes cotisations et contributions sociales patronales. En revanche, les employeurs de plus de 10 salariés restent redevables, pour leurs apprentis, des charges relatives à la retraite complémentaire et à l’assurance chômage. Annoncé par le Président de la République le 24 avril 2009, le dispositif « zéro charge » consiste en un remboursement des charges précitées, pour une période de douze mois, pour toutes les embauches d’apprentis réalisées dans des entreprises de plus de 10 salariés entre le 24 avril 2009 et le 30 juin 2010 et dont la durée effective du contrat d’apprentissage est supérieure à deux mois. La mesure a été créée par le décret n°2009-695 du 15 juin 2009 instituant une aide à l’embauche d’apprentis pour les employeurs de 11 salariés et plus. L’aide est gérée par Pôle emploi, avec lequel l’État a conclu une convention. La demande tendant au bénéfice de l’aide est adressée à Pôle emploi dans un délai de trois mois qui suivent l’embauche. L’aide est versée pour une durée de 12 mois, au titre des gains et rémunérations versées à compter du 1er mai 2009 aux apprentis embauchés entre le 24 avril 2009 et le 30 juin 2010. Le coût total de la mesure est évalué sur la base de 120 000 recrutements en apprentissage dans des entreprises de plus de 10 salariés entre avril 2009 et juin 2010. La prime mensuelle est calculée sur la base de 14% de l’assiette forfaitaire moyenne de cotisations. L’assiette moyenne est évaluée à 32% du SMIC brut sur 151,67 heures mensuelles. Le coût moyen mensuel de l’aide est ainsi estimé à 60,2 €.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 71 -->
 
 <!-- tableau id=p071-t126 pages=71 -->
 | Entrées prévues | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Taux de rupture (3) | Coût total en 2010 (1) x (2) x (100% - (3)) x 12 |
@@ -1862,7 +1800,6 @@ Cette mesure fait partie du « Plan d’urgence pour l’emploi des jeunes ». E
 Cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### 6 – CONTRAT D’ACCOMPAGNEMENT DANS L’EMPLOI (CAE) « PASSERELLE »
 
@@ -1897,7 +1834,6 @@ Cette mesure fait partie du « Plan d’urgence pour l’emploi des jeunes ». E
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 73 -->
 
 Cette dépense constitue un transfert aux ménages.
 
@@ -1924,7 +1860,6 @@ Cette mesure constitue un transfert aux ménages.
 Un montant de 65,2 M€ en AE et CP est prévu pour cette mesure en 2010. Le décret n° 2009-458 du 22 avril 2009 institue une allocation en faveur des demandeurs d'emploi en formation (AFDEF) qui prend le relais, le cas échéant, de l’assurance chômage pour des demandeurs d’emplois en formation, et ce jusqu’à l’achèvement de leur formation, dans la limite de 3 années d’indemnisation chômage plus AFDEF. Cette allocation se substitue exceptionnellement, en 2009, à l’allocation de fin de formation (AFF) supprimée au 31 décembre 2008. L’ouverture des droits à l’AFDEF est liée à la validation d’un stage de formation professionnelle par Pôle emploi entre le 1er janvier et le 31 décembre 2009. L’entrée en formation intervient peu de temps après cette validation. En revanche, l’entrée en AFDEF n’intervient au cours de la période de formation que lorsque les droits à indemnisation chômage sont épuisés. Dès lors, l’entrée en AFDEF au titre de la validation d’un stage en 2009 peut intervenir non seulement en 2009 mais également au cours de l’année 2010. Le coût de la mesure, cofinancée à 50% par le Fonds unique de péréquation (FUP), repose sur l’hypothèse d’un effectif moyen mensuel de 14 000 bénéficiaires tout au long de l’année. Les autres éléments de chiffrage (coût des allocations, durée moyenne dans le dispositif de 9 mois) sont équivalents à ceux de l’ancienne allocation de fin de formation (AFF).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p074-t131 pages=74 -->
 - **Titre** : AFDEF : coût en 2010 de la cohorte 2009 – AE = CP
@@ -1967,7 +1902,6 @@ Le PLF 2010 prévoit 334,58 M€ au titre de la majoration du taux d’aide des 
 Le décret du 27 mars 2009 instituant une prime exceptionnelle pour certains salariés privés d'emploi a créé une prime forfaitaire de 500 € attribuée aux salariés perdant involontairement leur emploi entre le 1er avril 2009 et le 31 mars 2010, aptes au travail et résidant sur le territoire national, dès lors qu’ils ne peuvent avoir droit aux indemnités de l’allocation d’assurance chômage. Elle est accordée, et versée en une fois, dès lors que le salarié justifie, au cours des 28 mois qui précèdent la date de sa perte involontaire d’emploi, d’une période d’activité salariée au moins égale à 2 mois à temps plein et inférieure à 4 mois, qui est la durée d’affiliation minimale au régime d’assurance chômage ouvrant droit à l’allocation d’assurance chômage. Il est prévu en 2010 le versement de 30 000 primes soit un coût total de la mesure en 2010 de 15 M€. Cette dépense constitue un transfert aux ménages.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 75 -->
 
 ### 13 – CONVENTION DE RECLASSEMENT PERSONNALISÉ (CRP)
 
@@ -1988,7 +1922,6 @@ Cette mesure constitue un transfert aux ménages.
 Un montant de 68,1 M€ en AE et CP est prévu pour cette mesure en 2010. Institué par l’ordonnance du 13 avril 2006 et actuellement expérimenté sur 21 bassins d’emploi particulièrement défavorisés, le contrat de transition professionnelle (CTP) est un dispositif destiné aux salariés dont le licenciement économique est envisagé dans les entreprises de moins de mille salariés et dans celles en redressement ou liquidation judiciaires. D’une durée maximale de 12 mois, le CTP vise à aider aux transitions professionnelles et accélérer le retour en emploi de ces salariés. Pour cela, il associe un meilleur taux d’indemnisation du chômage (conservation du salaire net moyen perçu au cours des douze derniers mois), un accompagnement immédiat et renforcé, des phases de formation et des périodes de travail dans des entreprises privées ou des organismes publics. Dans le cadre du projet de loi relatif à l’orientation professionnelle tout au long de la vie actuellement débattu au Parlement, l’expérimentation de ce dispositif, dont la fin est actuellement fixée au 1er décembre 2009, devrait être reconduite jusqu’au 1er décembre 2010, et étendue à 19 nouveaux bassins d’emploi, ce qui porterait à 40 le nombre total de zones d’application du dispositif. Le chiffrage s’appuie sur une prévision de 18 650 bénéficiaires en 2010 sur 40 bassins par extension des effectifs constatés sur les premiers bassins expérimentaux. L’État contribue au financement du CTP au titre de l’appui à la construction de parcours de formation ; de l’appui à la validation des acquis de l’expérience ; des parcours qualifiants ; des actions d’accompagnement vers et dans l’emploi ; des allocations spécifiques de CTP ; de la prime de retour rapide en emploi. Le financement est également assuré par l’assurance chômage, les OPCA, les régions, l’employeur et le salarié par apport de son indemnité de licenciement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p076-t144 pages=76 -->
 - **Titre** : CTP : coût en 2010 – AE = CP
@@ -2030,7 +1963,6 @@ A la demande du Président de la République, le Haut commissaire à la jeunesse
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 77 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2056,7 +1988,6 @@ L'action a été réalisée au cours de l'exercice 2009. Elle ne donne donc lieu
 # PROGRAMME 317
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2010 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 79 -->
 
 ### PROGRAMME 317
 
@@ -2073,7 +2004,6 @@ L'action a été réalisée au cours de l'exercice 2009. Elle ne donne donc lieu
 <!-- /sommaire -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2092,7 +2022,6 @@ La mission « Plan de relance de l’économie » a été créée par la loi n°
 Le logement joue un rôle déterminant à la fois pour l’emploi, mais également pour les équilibres sociaux. Pour contribuer au retour à l’équilibre entre l’offre et la demande de logements et afin de conforter l’emploi dans le secteur du bâtiment, ce programme soutient de manière exceptionnelle la construction de logements et la resolvabilisation des ménages. Le programme 317 « Effort exceptionnel en faveur du logement et de la solidarité » agit selon les quatre axes complémentaires que sont la construction de logements sociaux et intermédiaires et l’accession à la propriété, l’accélération des opérations de rénovation urbaine, l’amélioration de l’habitat privé et le renforcement de l’hébergement d’urgence. Construction de logements sociaux et intermédiaires Sur 2009-2010, un programme exceptionnel de construction de 70 000 logements sociaux, complémentaire de l’achat par les bailleurs sociaux de 30 000 logements en VEFA (vente en état futur d’achèvement), permet d’accroître le nombre de logements sociaux (30 000 PLUS et PLAI 30 000 PLS « privés ») dans le cadre d’opérations d’investissement locatif.  Par ailleurs, 10 000 logements intermédiaires doivent être réalisés par la Caisse des dépôts et consignations. Ces mesures exceptionnelles en faveur de la construction de 100 000 logements supplémentaires ont un impact direct sur l’économie. Conjointement avec les crédits de la mission « Ville et logement », elles permettent la construction de plus de 125 000 nouveaux logements locatifs sociaux en 2009 et devraient permettre de porter ce nombre à 140 000 en 2010. Ces mesures permettent également de soutenir le secteur du logement outre-mer, et notamment de répondre à la pénurie de foncier disponible et aménagé en créant des réserves foncières destinées à la construction de logements sociaux.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2010 Effort exceptionnel en faveur du logement et de la solidarité PROJET ANNUEL DE PERFORMANCES Programme n° 317 81 -->
 
 Accession à la propriété L’accession à la propriété est facilitée par une action volontariste sur le Pass foncier étendu en 2009 aux logements collectifs (appartements). Afin de permettre aux ménages modestes d’accéder à la propriété, la contribution obligatoire des collectivités territoriales à ce dispositif a été réduite en 2009 par un effort exceptionnel de l’État pour que l’effort des collectivités soit limité à 2 000 € par opération, ce qui permettra d’accroître le nombre de Passfoncier tout en maintenant les avantages financiers pour les accédants. Ce dispositif complète l’évolution du prêt à taux zéro (PTZ), dont les paramètres ont été revus pour le doubler jusqu’au premier semestre 2010 et le majorer de +50 % au second semestre 2010. Cette mesure a permis à de plus nombreux ménages de bénéficier d’un prêt de montant plus élevé et mieux ajusté à l’évolution des prix des logements selon les différents territoires en 2009, elle accompagnera le retour de la croissance tout au long de 2010. Accélération des opérations de rénovation urbaine Par ailleurs, la mise en œuvre du programme national de rénovation urbaine (PNRU), qui concerne plus de 4 millions d’habitants et mobilise d’ores et déjà plus de 42 Md€ de travaux, a été accélérée et complétée à hauteur de 350 M€ apportés par l’État. L’Agence nationale pour la rénovation urbaine (ANRU) a préaffecté la totalité de cette enveloppe nouvelle sur des opérations prêtes à démarrer, générant ainsi à terme 4 Mds€ de travaux commencés dès 2009. Son action se répartit sur tout le territoire français et permet notamment de consacrer 20 M€ supplémentaires aux projets de rénovation urbaine ultramarins. Amélioration de l’habitat privé L’amélioration de l’habitat privé est également renforcée par la mobilisation d’un fonds de lutte contre l’habitat indigne et les dépenses d’énergie géré par l’Agence nationale de l’habitat (Anah). Celui-ci permet une action exceptionnelle en faveur des propriétaires occupants les plus modestes et des copropriétés dégradées. Il permet aussi de lutter contre l’habitat indigne dans les quartiers anciens dégradés et de résorber la précarité énergétique. Renforcement de l’hébergement d’urgence S’agissant de l’hébergement d’urgence, pour répondre efficacement aux demandes d’hébergement des personnes sans abri ou rencontrant ponctuellement des difficultés pour se loger, des actions sont menées dans trois directions, se concrétisant en 2009 par :
 
@@ -2103,7 +2032,6 @@ Accession à la propriété L’accession à la propriété est facilitée par u
 Pour anticiper la généralisation du revenu de solidarité active (RSA), effective à compter du 1er juin 2009, ce programme a financé le versement d’une prime de solidarité active au mois d’avril 2009. Cette prime, d’un montant unique de 200 €, a été versée à 4,3 millions de ménages bénéficiaires qui avaient vocation à être éligibles au revenu de solidarité active (RSA). Répondant à un impératif de solidarité nationale complémentaire avec la logique économique du plan de relance, elle a permis d’atténuer les conséquences de la crise actuelle sur les personnes les plus vulnérables. Enfin, ce programme continuera de porter les crédits du revenu supplémentaire temporaire d’activité (RSTA), dispositif de soutien au pouvoir d’achat des populations ultramarines initié en 2009, et reconduit en 2010 pour un montant de 280 M€ en AE=CP. Ce montant correspond à la prise en charge par l’État du versement d’un revenu complémentaire limité à 100 € mensuels, pour tous les salariés de droit privé et les agents non titulaires de droit public des
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ### départements d’outre-mer, de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon percevant un salaire inférieur ou égal à 1,4 SMIC. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2132,7 +2060,6 @@ Pour anticiper la généralisation du revenu de solidarité active (RSA), effect
 ### INDICATEUR 4.1 Montant des travaux de rénovation urbaine engagés grâce au plan de relance
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 83 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2169,7 +2096,6 @@ Pour anticiper la généralisation du revenu de solidarité active (RSA), effect
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2204,7 +2130,6 @@ Pour anticiper la généralisation du revenu de solidarité active (RSA), effect
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 85 -->
 
 <!-- tableau id=p085-t237 pages=85 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2218,7 +2143,6 @@ Pour anticiper la généralisation du revenu de solidarité active (RSA), effect
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### DÉPENSES FISCALES1
 
@@ -2243,7 +2167,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 87 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2270,7 +2193,6 @@ Action n°03 (0,00%)
 Action n°07 (96,55%)
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2306,7 +2228,6 @@ ACTION n° 06 : Prime aux familles modestes ayant des enfants scolarisés
 ACTION n° 07 : Revenu supplémentaire temporaire d’activité
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 89 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2331,7 +2252,6 @@ Le dispositif Pass foncier mis en place par les partenaires sociaux et la Caisse
 Le programme national de rénovation urbaine (PNRU), dont la mise en œuvre est assurée, depuis 2003, par l’Agence nationale pour la rénovation urbaine (ANRU) vise à rénover, dans un objectif de mixité sociale et de développement durable, certains quartiers prioritaires de la politique de la ville. Une enveloppe de 12 Md€ y est  consacrée, permettant la réalisation de plus de 40 Md€ de travaux. L’action en faveur de la rénovation menée dans le cadre du plan de relance consiste à abonder les subventions accordées aux projets jugés essentiels et gelés pour des raisons financières, notamment en raison de l’augmentation du coût réel des travaux. Cette subvention a un effet de levier important puisqu’elle s’accompagne de financements mobilisés par les autres cofinanceurs locaux que sont le maître d’ouvrage lui-même et les collectivités territoriales. Les projets financés par cette enveloppe exceptionnelle sont exemplaires en termes de qualité urbaine et environnementale et tendant à favoriser la mixité sociale, à la fois d’un point de vue géographique et au sein des immeubles reconstruits en favorisant l’accession sociale à la propriété. Ils sont sélectionnés pour démarrer avant la fin de l’année 2009. ACTION n° 03 Lutte contre l’habitat indigne et rénovation thermique du parc privé
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Pour lutter contre l’habitat indigne et la précarité énergétique, un « fonds de lutte contre l’habitat indigne et les dépenses d’énergie » est créé dans les comptes de l’opérateur ayant compétence sur le logement privé, l’Agence nationale de l’habitat (Anah). Ce fonds permet la mise en œuvre d’actions en direction de trois catégories de logements privés :
 
@@ -2366,7 +2286,6 @@ Il s’agit de :
 - 800 places en CHRS, dont 600 en métropole et 200 dans les départements d’Outre mer.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 91 -->
 
 ### Renforcement de l’accompagnement vers et dans le logement
 
@@ -2394,7 +2313,6 @@ Il s’agit d’aider les différentes associations qui versent l’aide aliment
 Il s’agit d’une mesure de soutien du revenu des travailleurs à bas salaire Outre-mer, à l’instar du revenu de solidarité active (RSA) qui est entré en vigueur le 1er juin en métropole. Le RSTA est une allocation forfaitaire mensuelle de 100 € payée par l’État aux salariés travaillant à temps plein qui ont une rémunération horaire inférieure ou égale à 1,4 SMIC. Pour les salariés à temps partiel, il est proratisé. Le bénéfice de cette prestation est ouvert aux salariés du secteur privé et aux agents non-titulaires de droit public. Les droits au RSTA sont ouverts depuis le 1er mars 2009.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2483,7 +2401,6 @@ Taux de consommation des AE pour les
 opérateurs au 30 septembre 2009
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 93 -->
 
 ### INDICATEUR 1.4 : Taux de consommation des CP pour les opérateurs
 
@@ -2542,7 +2459,6 @@ Précisions méthodologiques
 Cet indicateur porte sur les trois catégories de logements privés pour lesquels l’Anah conduit une action : les logements des propriétaires occupants impécunieux, les copropriétés dégradées et les logements faisant l’objet d’opérations programmées de lutte contre l’habitat indigne dans les quartiers dégradés.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### OBJECTIF n° 4 : Soutenir le secteur du bâtiment en accélérant l’effort de rénovation urbaine
 
@@ -2561,7 +2477,6 @@ Précisions méthodologiques
 Il s’agit du montant total des travaux effectués dans le cadre d’une convention ayant bénéficié de crédits du plan de relance.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 95 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2581,7 +2496,6 @@ Il s’agit du montant total des travaux effectués dans le cadre d’une conven
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p096-t173 pages=96 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2604,7 +2518,6 @@ Il s’agit du montant total des travaux effectués dans le cadre d’une conven
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 97 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2649,7 +2562,6 @@ Il s’agit du montant total des travaux effectués dans le cadre d’une conven
 Cette ouverture permet de solder la couverture en crédits de paiement (CP) d’opérations engagées par l’Agence nationale pour la rénovation urbaine (ANRU) sur les autorisations d’engagement (AE) ouvertes à son bénéfice en 2009 au titre du plan de relance de l’économie. En 2009, 350 M€ d’AE et 200 M€ de CP ont été ouverts sur cette action.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p098-t160 pages=98 -->
 - **Titre** : ACTION n° 03 : Lutte contre l’habitat indigne et rénovation thermique du parc privé
@@ -2692,7 +2604,6 @@ Cette ouverture permet de solder la couverture en crédits de paiement (CP) d’
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 99 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

@@ -185,7 +185,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Investir pour la France de 2030
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Investir pour la France de 2030 Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -224,7 +223,6 @@ L’innovation est un axe majeur des politiques publiques d’investissement. Po
 - Investir le champ des fonds marins.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Investir pour la France de 2030 Mission 11 -->
 
 ##### Ces dix objectifs s’accompagnent de conditions indispensables à leur réalisation :
 
@@ -255,7 +253,6 @@ Les 10 Md€ du PIA 3 répondent à trois priorités : soutenir les progrès d
 Pour mémoire, à la différence des premiers PIA, dont les objectifs et les enveloppes étaient définis ab initio, France 2030 fait le choix de la souplesse, pour permettre à l’État de déployer ses outils financiers au service de stratégies d’investissement et d’objectifs de long terme, à travers une gouvernance interministérielle simplifiée. De même, son architecture juridique repose dorénavant sur un nombre restreint de conventions État-Opérateurs prises en application de l’article 8 de la loi précitée et publiées au Journal officiel de la République française. Là où les 3 précédents programmes étaient régis par plus de 110 conventions et presque autant de comités de pilotage, France 2030 repose sur une dizaine de textes juridiques. A cette date, l’ensemble du cadre juridique permettant la mise en œuvre des projets de France 2030 a été adopté pour la partie subventionnelle. Les conventions plus spécifiques encadrant les fonds propres sont élaborées au fur et à mesure de la définition des instruments d’intervention. Enfin, les conventions financières par opérateur permettent de les rémunérer pour leurs activités.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Investir pour la France de 2030 Mission Présentation stratégique de la mission PLF 2024 -->
 
 Celle de l’ANR est en cours de finalisation. Ce cadre plus souple et plus simple a permis de rendre le PIA 4 opérationnel dès le printemps 2021 et de faire toutes les adaptations nécessaires en début 2022 pour France 2030.
 
@@ -294,7 +291,6 @@ Objectifs et leviers FR30 en millions d’euros
 Total 19 524
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Investir pour la France de 2030 Mission 13 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -327,7 +323,6 @@ Dans leur conception, les actions du PIA etd e France 2030 visent à financer de
 Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu’en 2023 jusqu’à épuisement des fonds. En revanche, les engagements du PIA 4 et France 2030 connaissent des niveaux très élevés en 2023 et 2024 pour ralentir en 2025 et 2026. En 2023, la contribution à l’effort de R&D devrait atteindre 0,8 % du PIB en raison d’un niveau d’engagement net très élevé pour cette année au titre de France 2030.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Investir pour la France de 2030 Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -390,10 +385,8 @@ Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Investir pour la France de 2030 Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Investir pour la France de 2030 Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -467,10 +460,8 @@ Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Investir pour la France de 2030 Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Investir pour la France de 2030 Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -500,7 +491,6 @@ Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -519,7 +509,6 @@ Les actions « Territoires d’innovation pédagogique » et « Nouveaux curs
 Depuis 2017, la mise en œuvre des actions du programme 421 est très satisfaisante, 95 % de l’enveloppe disponible à date a fait l’objet d’un engagement du Premier ministre, les décaissements auprès des bénéficiaires se poursuivent. Les crédits de paiement (CP) proposés s’élèvent ainsi à hauteur de 255 M€ pour 2023. La trajectoire pluriannuelle des CP restera relativement stable jusqu’en 2027 de l’ordre du montant annuel des dotations décennales prévues.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Présentation stratégique Programme n° 421 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -538,7 +527,6 @@ Depuis 2017, la mise en œuvre des actions du programme 421 est très satisfaisa
 ##### INDICATEUR 3.1 : Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -576,7 +564,6 @@ Les données relatives à ces actions sont rapportées au nombre total d’élè
 Cet indicateur vise avant tout à témoigner du fait que les actions du PIA 3 orientées vers l’innovation pédagogique et la transformation de l’enseignement supérieur accompagnent un nombre substantiel d’élèves, d’étudiants et de personnel enseignant. Les cibles fixées initialement en 2025 sont étendues à 2026 et sont rapportées au nombre d’élèves du second degré et d’étudiants (8,5 M€) et de personnel enseignant (env 558 k€) de la rentrée scolaire 2023.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Objectifs et indicateurs de performance Programme n° 421 23 -->
 
 #### OBJECTIF 2 – Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
 
@@ -608,7 +595,6 @@ Le second indicateur pour l’année n donne la part des diplômes de licence, d
 L’ensemble des universités françaises classées dans le Top 200 a bénéficié de financements dans le cadre des différents programmes investissements d’avenir (IDEX ou ISITE, Labex, Équipex…) depuis plus de 10 ans. Ces financements ont contribué à la transformation structurelle de ces établissements et à la définition de leur signature scientifique. Du point de vue du volume d’étudiants diplômés, le classement intègre désormais les établissements publics expérimentaux. L’évolution de ces derniers ainsi que les efforts des établissements français dans la compétition internationale permet d’envisager un maintien de la part des étudiants diplômés en France par l’une des deux cents premières universités mondiales (2.1.2). En revanche, le pic démographique est désormais au niveau master : le volume d’étudiants est en baisse pour le niveau L pour les années à venir. Avec Sorbonne Université, Paris Saclay, Paris Cité, PSL et Aix Marseille Université, la France compte cinq établissements parmi les 200 premières universités mondiales du point de vue de l’impact des publications. Cela permet un scénario de maintien quant à l’évolution des indicateurs 2.1.1 et 2.2 pour 2024 à 2026, évitant une régression liée à la compétition exacerbée entre grandes universités de recherche. Les évolutions de méthodologies de classement, mais surtout les modalités de fonctionnement de France 2030, notamment l’investissement massif qu’il a permis sur les ONR (difficilement perceptible au travers de ces données), incitent par ailleurs à une révision des différents indicateurs quant à la mesure du soutien à l’enseignement supérieur et à la recherche.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -657,14 +643,12 @@ Source des données : Système d’information du SGPI (SISE)
 Mode de calcul : montant des cofinancements (publics et privés) rapporté au montant du financement total en dotations consommables des EQUIPEX
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Objectifs et indicateurs de performance Programme n° 421 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA rapporté à leur financement total (montant contractualisé en dotations consommables au titre des équipements +cofinancements). Ils se stabilisent à 1/3 (400 M€ de cofinancements pour 1,2 Md€ contractualisés). L’ensemble des projets étant à présent contractualisés, la cible devrait se maintenir sur la durée du PIA 3.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -713,7 +697,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Soutien des progrès de l'enseignement et de la recherche Programme n° 421 27 -->
 
 <!-- tableau id=p027-t227 pages=27 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -744,7 +727,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -766,7 +748,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 29 -->
 
 ### Dépenses pluriannuelles
 
@@ -806,7 +787,6 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’État de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -830,7 +810,6 @@ Deux vagues d’appels à projets ont été lancées en 2017 et 2018 (clôturée
 L’appel à projets intitulé « Hybridation des formations de l’enseignement supérieur » avait pour objectif de répondre aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la COVID 19 et ce, afin de développer de nouveaux modes d’enseignement à la fois en présentiel et en distanciel. 15 lauréats ont été sélectionnés pour un montant total d’aide de 21,7 M€. Les projets, d’une durée initiale de 18 mois, ont tous demandé une prolongation d’a minima 6 mois (soit des termes échelonnés entre le 16 juillet et le 16 novembre 2022). Le second semestre 2022 a vu la clôture de tous les projets Hybridation des formations. Un colloque de clôture a été organisé les 18 et 19 janvier 2023 en collaboration entre le MESR, le SGPI et l’ANR. Ces deux journées ont permis des synthétiser les travaux menés par ces 15 équipes mais aussi les 19 qui avaient été soutenues par le MESR dans le cadre du plan de relance.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 31 -->
 
 La première évaluation à 3 ans des projets NCU par le jury international était prévue initialement pour le dernier trimestre 2021 (vague 1) et le premier semestre 2022 (vague 2). La persistance de la crise sanitaire nous a amenés à repousser ces évaluations au premier semestre 2022 (vague 1) et au premier semestre 2023 (vague 2).
 
@@ -880,7 +859,6 @@ L’action « Programmes prioritaires de recherche » vise à construire ou à
 - permettre l’émergence ou le renforcement d’un leadership français.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2024 -->
 
 Elle est encadrée par la convention du 21 septembre 2017 entre l’État et l’ANR et a été dotée de 310 M€ (50 M€ de subventions et 260 M€ de dotations décennales) après redéploiements.
 
@@ -917,7 +895,6 @@ Dans le cadre du programme national pour l’intelligence artificielle (IA) anno
 Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, avec une contribution de 88 M€ depuis les PPR.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 33 -->
 
 ##### Autres dispositifs en cours de mise en œuvre
 
@@ -936,7 +913,6 @@ Le bilan du PPR Sport de Très Haute Performance pour l’année 2022 a été ma
 - Un PPR « Autonomie : vieillissement et situations de handicap » qui a pour objectif de renforcer et structurer la recherche française dans le champ de l’autonomie à travers le financement de projets de recherche (AAP ; budget dédié de 26,5 M€) et l’animation des communautés (budget dédié de 3,5 M€) avec le soutien d’une équipe projet. Piloté par le CNRS, le PPR a été doté de 30 M€ se déclinera en plusieurs AAP pour répondre à 4 grands défis : 1/ définition, périmètre et mesures de l’autonomie ; 2/ politiques publiques en matière d’autonomie ; 3/ situations et expériences d’autonomisation et de réduction de l’autonomie et 4/ conception, réception et usages des dispositifs et expérimentations innovants. Le premier AAP couvre les 2 premiers défis ; il a donné lieu à la sélection de 4 projets pour un montant d’aide de 6 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2024 -->
 
 Lancé le 7 novembre 2022 et clôturé le 17 mars 2023, le deuxième AAP est doté d’un budget de 19M € doit couvrir les 2 derniers défis : réuni entre avril et juin 2023, le jury a proposé le financement 9 projets sur les 30 déposés, dont 7 ont finalement été retenus pour financement par l’État afin de respecter l’enveloppe de l’aide. Ces projets lauréats seront contractualisés dans le courant de l’automne 2023.
 
@@ -970,7 +946,6 @@ L’action « Équipements structurants pour la recherche » vise à doter la 
 L’utilisation d’équipements scientifiques de qualité, régulièrement renouvelés, conformes aux plus hauts standards internationaux en termes de performance, est une condition de compétitivité de la recherche française. Leur impact sur la production scientifique et la génération de propriété intellectuelle est majeur. Elles en constituent également un important facteur de structuration : ces équipements favorisent les synergies entres les équipes, entre les disciplines, mais également entre recherche publique et privée, et sont autant d’atouts dans un contexte de concurrence internationale accrue.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 35 -->
 
 L’action budgétaire est encadrée par la convention du 22 décembre 2017 entre l’État et l’ANR, est dotée de 434 M€ après redéploiements en 2021 (266 M€ en subventions et 168 M€ en dotations décennales).
 
@@ -997,7 +972,6 @@ Au 30 juin 2022, l’intégralité de l’enveloppe avait été engagé et 84 M
 Les CP proposés pour 2024 s’élèvent à 50 M€ pour couvrir les besoins de décaissements des bénéficiaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p036-t157 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1031,7 +1005,6 @@ Elle apporte également un soutien à l’initiative européenne « Université
 Les CP demandés pour 2024 s’élèvent à 90 M€ conformément à la trajectoire prévue en dotations décennales.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 37 -->
 
 <!-- tableau id=p037-t157 pages=37 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1067,7 +1040,6 @@ Pour 296 M€ engagés sur 53 projets, 122 M€ avaient été versés aux bén
 Les CP demandés pour 2024 s’élèvent à 30 M€ en dotations décennales.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p038-t174 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1106,7 +1078,6 @@ Les redéploiements initiés sur cette action depuis 2020 seront finalisés à l
 L’action « Territoires d’innovation pédagogique », encadrée par la convention du 29 décembre 2017 modifiée entre l’État et la Caisse des dépôts et consignations, était initialement dotée de 500 M€ (400 M€ en subventions et 100 M€ en dotations décennales) ouverts en loi de finances pour 2017.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 39 -->
 
 Après redéploiements et transferts, elle est à ce jour dotée de 295 M€ (195 M€ en subventions et 100 M€ en dotations décennales). Cette action vise à financer des innovations dans le domaine éducatif, principalement pour l’enseignement scolaire et la transition avec l’enseignement supérieur. Elle se décline à travers plusieurs dispositifs :
 
@@ -1125,7 +1096,6 @@ Un bilan à mi-parcours est initié à la rentrée scolaire de 2023 et permettra
 \4. L’appel à projets « Campus connectés » doté de 25 M€ avait pour ambition de rapprocher l’enseignement supérieur dans tous les territoires et vise à soutenir financièrement des tiers-lieux dont les modalités d’enseignement à distance et de tutorat permettront aux étudiants de dépasser les difficultés de mobilité auxquels ils peuvent être confrontés, de réussir des études qu’ils n’auraient pas forcément entreprises et/ou de leur servir de tremplin pour la poursuite d’études sur un site universitaire. L’objectif est de réduire l’impact négatif des barrières géographiques ou urbaines sur l’égalité des chances en matière d’accès à l’enseignement supérieur, et ce, grâce aux opportunités offertes par les nouvelles technologies de l’information et les possibilités qu’elles apportent d’apprendre et d’enseigner à distance. Aujourd’hui, le dispositif porte 86 Campus Connectés conventionnés dont 85 ouverts et 1 en cours d’ouverture. Au 30 juin 2023, l’opérateur a demandé à l’ensemble des 86 Campus Connectés, de compléter le bilan d’activité. L’Opérateur a reçu en juillet 65 bilans complétés au 24 juillet. Ainsi, sur les 65 projets ayant remis leur bilan d’activité, tous sont en activité et ont accueilli un total de 1 160 étudiants, soit une augmentation de 66 % par rapport à la promotion de l’année dernière. Depuis l’ouverture du dispositif, 2 193 étudiants ont été accueillis au sein des différents campus, soit 40 % de l’objectif des 5 000 étudiants au bout de 5 ans. Une démarche de bilan mi-parcours débutera dès septembre 2023, pour une durée prévisionnelle de 18 mois.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2024 -->
 
 ##### 5. Les « Territoires numériques éducatifs »
 
@@ -1158,7 +1128,6 @@ Les CP demandés pour 2024 s’élèvent à 20 M€, dont 10 M€ de dotations
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 41 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1187,7 +1156,6 @@ Cette section fait uniquement apparaître les dotations en subventions et en dot
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Valorisation de la recherche Programme n° 422 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1220,7 +1188,6 @@ Les crédits de paiement (CP) proposés s’élèvent ainsi à hauteur de 88,2 
 ##### INDICATEUR 2.1 : Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Valorisation de la recherche Programme n° 422 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1267,7 +1234,6 @@ S’agissant du premier indicateur, il vise à établir un lien entre la partici
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Valorisation de la recherche Programme n° 422 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -1312,14 +1278,12 @@ Mode de calcul : le taux de remboursement des avances remboursables traduit la 
 Formule de calcul = Cumul avances remboursables remboursées au 31-12-N / Cumul avances remboursables versées au 31-12-N. Le périmètre porte désormais sur les actions « Démonstrateurs » des 3 PIA, « Véhicules du futur » des PIA 1 et 2 ainsi que « Transports et mobilité durable » pour le PIA 3, concourant aux objectifs de transition écologique.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Valorisation de la recherche Programme n° 422 47 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Un retour cumulé de 283 M€ est attendu pour fin 2023 pour les actions « Démonstrateurs » pour les 3 PIA ainsi que « Véhicules du futur » des PIA 1 et 2 et « Transports et mobilité durable » du PIA 3 pour un montant d’avances versées cumulées attendu de 800 M€. Les prévisions jusqu’en 2026 indiquent une tendance légèrement à la hausse du rapport entre le versement des avances et les retours financiers attendus.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Valorisation de la recherche Programme n° 422 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1352,7 +1316,6 @@ Un retour cumulé de 283 M€ est attendu pour fin 2023 pour les actions « D�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 49 -->
 
 <!-- tableau id=p049-t227 pages=49 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1390,7 +1353,6 @@ Un retour cumulé de 283 M€ est attendu pour fin 2023 pour les actions « D�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Valorisation de la recherche Programme n° 422 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1410,7 +1372,6 @@ Un retour cumulé de 283 M€ est attendu pour fin 2023 pour les actions « D�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Valorisation de la recherche Programme n° 422 51 -->
 
 ### Dépenses pluriannuelles
 
@@ -1450,7 +1411,6 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 Sur les 3,5 Mds d’engagements ouverts sur le programme 422, au 31/12/2022, il restera 385,7 Md€ à couvrir sur l’enveloppe. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Valorisation de la recherche Programme n° 422 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1474,7 +1434,6 @@ Le développement de start-up ambitieuses à forte intensité technologique (dee
 Aucun CP n’est proposé pour cette action en 2023.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Valorisation de la recherche Programme n° 422 53 -->
 
 <!-- tableau id=p053-t161 pages=53 -->
 - **Titre** : ACTION 02 – Fonds national post-maturation "Frontier venture"
@@ -1509,7 +1468,6 @@ Il n’est pas prévu d’ouvrir de CP en 2024 sur cette action.
 Cette action, initialement dotée de 1 500 M€ (1 779,8 M€ après redéploiements), comporte trois volets : territoires d’innovation, démonstrateurs et nucléaire de demain.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Valorisation de la recherche Programme n° 422 Justification au premier euro PLF 2024 -->
 
 Elle est encadrée respectivement par la convention du 10 mai 2017 modifiée entre l’État et la Caisse des dépôts et consignations relative au volet « Territoires d’innovation de grande ambition », la convention du 29 décembre 2017 entre l’État et l’Agence de l’environnement et de la maîtrise de l’énergie relative au volet « Démonstrateurs » et la convention du 29 décembre 2017 entre l’État et l’Agence nationale de la recherche relative au volet « Nucléaire de demain ».
 
@@ -1538,7 +1496,6 @@ Ce volet vise à financer des projets de démonstration de solutions et technolo
 Ce volet s’inscrit par ailleurs dans un objectif de neutralité carbone à l’horizon 2050 et de valorisation du potentiel français de développement de l’économie verte, tout en préservant la biodiversité, la qualité de l’air, les ressources en matières, en énergie et en eau, en cohérence avec la Stratégie Nationale Bas Carbone (SNBC) et le Plan national d’adaptation au changement climatique (PNACC).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Valorisation de la recherche Programme n° 422 55 -->
 
 Pour atteindre ces objectifs, un accompagnement financier est proposé à des projets de démonstrateurs innovants, portés par une ou plusieurs entreprises, pour développer de nouvelles solutions dans le cadre de la transition écologique et énergétique. Les solutions proposées doivent apporter une plus-value environnementale étayée, répondre à la demande d’un marché (le niveau de maturité doit permettre une commercialisation ou industrialisation à l’issue du projet), être reproductible rendant ainsi possible leur diffusion dans des contextes similaires.
 
@@ -1557,7 +1514,6 @@ Ce volet de l’action vise à terminer la construction du réacteur Jules Horow
 Aucun CP n’est proposé en 2023 sur ce volet du PIA 3. Le projet fera l’objet d’un abondement à hauteur de 66 M€ dans le cadre de France 2030.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Valorisation de la recherche Programme n° 422 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p056-t157 pages=56 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1595,7 +1551,6 @@ A l’issue du processus de sélection, les 65 M€ sont mobilisés pour cette 
 Un nouvel appel à projets (AAP) IHU (IHU3) avait été lancé le 18 mars 2022 visant à financer jusqu’à six instituts hospitalo-universitaires supplémentaires à hauteur de 50 M€ maximum chacun, soit 300 M€ maximum au total. A l’issue du processus de sélection, sur 21 candidatures reçues, 12 projets ont obtenu un financement (5 à hauteur de 30 à 40 M€, 5 à hauteur de 20 M€ et deux « IHU émergents » à hauteur de 5 + 5 M€) ainsi qu’il a été annoncé par la Présidence de la République le 16 mai 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Valorisation de la recherche Programme n° 422 57 -->
 
 S’agissant du volet relatif aux SATT, l’avenant n° 5 du 27 décembre 2017 à la convention du 29 juillet 2010 entre l’État et l’ANR relative au « Fonds national de valorisation » doit permettre d’assurer une couverture plus large du territoire national, notamment les territoires d’outre-mer, par un nombre limité d’expérimentations complémentaires des SATT. 30 M€ au titre du PIA 3 y sont consacrés.
 
@@ -1625,7 +1580,6 @@ Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage
 \1. Le volet « Accélération des SATT », régi par l’avenant n° 6 du 28 décembre 2017 à la convention du 29 juillet 2010 entre l’État et l’ANR relative à l’action « Fonds national de valorisation ». En 2022, à la suite des résultats de l’AAP dédié, 182,7 M€ ont été octroyés par décision du Premier ministre afin de permettre à 12 SATT de poursuivre leur autonomisation financière progressive après échéance du PIA 1 et de mener à bien leur mission de valorisation des inventions issues des laboratoires de recherche (maturation, transfert, prestations…).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Valorisation de la recherche Programme n° 422 Justification au premier euro PLF 2024 -->
 
 \2. Le volet « recherche hospitalo-universitaire 2 » doté de 146,683 M€ à la suite des redéploiements opérés en 2019. La vague 4 est close depuis fin 2018 et permet de financer des projets de recherche innovants, d’excellence et de grande ampleur dans le domaine de la santé, portés par des équipes hospitalo-universitaires situés dans un établissement de santé. Proposant un modèle de recherche « translationnelle », les projets RHU associent secteurs académique, hospitalier et entreprises. Cette action étant régie par une convention commune avec le PIA 2. 15 projets ont été retenus pour la vague 4 lancée au titre du PIA 3 pour un montant d’aide de 121 M€ à partir de 67 dossiers examinés par le jury international.
 
@@ -1650,7 +1604,6 @@ Un avenant n° 1 du 27 juillet 2020 à la convention permet (i) d’élargir le
 Au 30 juin 2023, l’action était engagée à hauteur de 115 M€ et décaissée à hauteur de 62 M€. Un montant de 5 M€ est demandé sur 2024 en crédits de paiement pour poursuivre le versement des subventions.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Valorisation de la recherche Programme n° 422 59 -->
 
 <!-- tableau id=p059-t174 pages=59 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1663,7 +1616,6 @@ Au 30 juin 2023, l’action était engagée à hauteur de 115 M€ et décaiss�
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Valorisation de la recherche Programme n° 422 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1694,7 +1646,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accélération de la modernisation des entreprises Programme n° 423 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1717,7 +1668,6 @@ En 2022, la majorité des dispositifs au sein des actions est programmée et tou
 Au 30 juin 2023, le volet subventionnel du programme a été engagé à hauteur de 90 % auprès de bénéficiaires et décaissé à hauteur de 45 %. Le volet fonds propres était déployé à hauteur de 45 %.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Accélération de la modernisation des entreprises Présentation stratégique Programme n° 423 63 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1732,7 +1682,6 @@ Au 30 juin 2023, le volet subventionnel du programme a été engagé à hauteur 
 ##### INDICATEUR 2.1 : Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC et I-DEMO)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accélération de la modernisation des entreprises Programme n° 423 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1777,7 +1726,6 @@ S’agissant du premier indicateur, le programme French Tech 120 est un disposit
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Accélération de la modernisation des entreprises Programme n° 423 65 -->
 
 Précisions méthodologiques
 
@@ -1814,7 +1762,6 @@ Mode de calcul : Nombre de partenaires impliqués dans des projets PSPC en N-1 
 Les décisions du Premier ministre mentionnent tous les partenaires qui sont liés par un accord de consortium dans le cadre de cette action PIA. Bpifrance contractualise ensuite avec chacun des partenaires. La cible « partenaire privé » inclut les EPIC, les associations et tout autre partenaire ayant une activité similaire à celle d’une entreprise
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accélération de la modernisation des entreprises Programme n° 423 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1851,7 +1798,6 @@ Les décisions du Premier ministre mentionnent tous les partenaires qui sont li�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Accélération de la modernisation des entreprises Programme n° 423 67 -->
 
 <!-- tableau id=p067-t227 pages=67 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1892,7 +1838,6 @@ Les décisions du Premier ministre mentionnent tous les partenaires qui sont li�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1916,7 +1861,6 @@ Les décisions du Premier ministre mentionnent tous les partenaires qui sont li�
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 69 -->
 
 ### Dépenses pluriannuelles
 
@@ -1956,7 +1900,6 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1991,7 +1934,6 @@ Au 30 juin 2023, la totalité de cette enveloppe a été engagée auprès de lau
 Le soutien public aux filières a pour objectifs de garantir la pérennité du tissu industriel par la consolidation ou le renouvellement de ses activités, de répondre aux besoins du marché national et de conquérir des positions fortes à l’exportation tout en favorisant la prise en compte de la transition écologique et énergétique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 71 -->
 
 L’action « Accompagnement et transformation des filières » est dotée de 1506,3 M€ après redéploiements 2021.
 
@@ -2018,7 +1960,6 @@ Au 30 juin 2023, l’action était engagée à 80 % sur son volet subventionnel
 Enfin, cette action comprend également une partie en fonds propres à hauteur de 715,527 M€ après redéploiements. Ces fonds propres initialement rattachés au fonds SPI (Société de projets industriels) créé par la convention du 27 novembre 2014 entre l’État et Bpifrance relative à l’action « Projets industriels d’avenir » (PIAVE)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLF 2024 -->
 
 seront mobilisés dans le cadre du SPI 2, faisant l’objet d’une nouvelle convention en date du 31 mars 2022 entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »). Le Fonds est également abondé par France 2030 pour atteindre un volume total d’1 Md €. Une première souscription a été effectuée en 2022. Au 30 juin 2023, le Fonds avait permis d’effectuer 12 transactions pour un montant total de 193 M€ et décaissé 78,5 M€. Il n’y a pas de CP prévu au titre du PIA 3 en 2024 sur ce fonds.
 
@@ -2048,7 +1989,6 @@ L’action « Industrie du futur », encadrée par la convention du 29 décemb
 En outre, les crédits du volet « Industrie du futur », initialement doté de 200 M€, avaient été intégralement redéployés en faveur du plan « Nano 2022 » du programme 422 en 2018.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 73 -->
 
 <!-- tableau id=p073-t161 pages=73 -->
 - **Titre** : ACTION 04 – Adaptation et qualification de la main d'oeuvre
@@ -2078,7 +2018,6 @@ Il est proposé de verser 4,6 M€ de CP en 2024 afin de poursuivre la mise en 
 Le volet « French Tech ticket et diversité », rebaptisé « tremplin » dans le cadre d’un avenant n° 1 à la convention, a objectif de favoriser une plus grande diversité sociale dans l’écosystème de la French Tech et des start-ups en France, en soutenant des projets présentés par des entrepreneurs issus de la diversité sociale. L’appel à projets intitulé « French Tech tremplin », lancé en 2019, s’est déroulé en deux temps pour aider les porteurs de projets à démarrer leur entreprise ou à l’accélérer. Une première édition (2019-2020) du concours a permis de mobiliser, dans 18 capitales et communautés French Tech, 400 candidats en phase « prépa » et 800 en phase « incubation », principalement issus de quartiers dits « politique de la ville », moins diplômés en moyenne. Parmi les projets, certains ont rencontré un certain succès (par exemple 2 projets classé parmi les « 100 start-up où investir en 2021 » du magazine Challenges). Au total, 331 entrepreneurs ont obtenu des financements pour un montant total de 10,5 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLF 2024 -->
 
 Une deuxième édition, lancée à l’été 2021, a donné lieu à la sélection de 328 projets, sur 500 dossiers déposés pour la phase prépa et 266 projets pour la phase « incubation » pour un montant total d’aide 11,2 M€.
 
@@ -2114,7 +2053,6 @@ Le Concours d’innovation vise à favoriser l’émergence accélérée d’ent
 L’action a vocation à accompagner des startups et PME dans leurs projets d’innovation en élargissant les champs proposés par les actions des précédents PIA. Par ailleurs, la part de l’action « Concours d’innovation » opérée par Bpifrance est ouverte à la territorialisation sous la dénomination de « Projets d’innovation ». Dans ce cadre, l’octroi des financements est co-décidé : 124,8 M€ (après redéploiements) sont dédiés à la création de guichets, à parité avec les Conseils régionaux, pour financer les projets demandant moins de 500 k€ d’aide et s’inscrivant dans les priorités des SRDEII (schémas régionaux de développement économique, d’innovation et d’internationalisation). Au 30 juin 2023, 947 entreprises pour 993 projets ont été soutenues à parité entre l’État et les Régions, pour un montant d’aide décidé (part État) de 124,62 M€. Les contrats actuellement signés représentent un total de 48,2 M€ en avance récupérable et de 76,14 M€ en subvention.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 75 -->
 
 Le concours national finance des projets allant jusqu’à 2 M€ d’aide. Au total, 7 sessions ont été organisées depuis début 2018, avec une priorisation thématique pour chaque session. Au 30 juin 2023, l’action avait été décaissée à plus de 75 %. L’intégralité des CP a d’ores et déjà été versée à l’opérateur pour la mise en œuvre de cette action. Les projets au-delà de la vague 7 en 2022 et 2023 sont financés dans le cadre de l’action 02 du P425.
 
@@ -2138,7 +2076,6 @@ Tous les CP ont été versés sur cette action.
 Une troisième génération du Fonds national d’amorçage devrait être lancée fin 2023 et financé par des crédits du programme 424.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p076-t161 pages=76 -->
 - **Titre** : ACTION 07 – Fonds à l'internationalisation des PME
@@ -2169,7 +2106,6 @@ Le fonds MC3 a vocation à investir dans des fonds d’investissement intervenan
 Il poursuit la stratégie initiée par le premier fonds Multicap Croissance, qui a permis à des fonds d’augmenter significativement leur taille et l’émergence de fonds thématiques et d’équipes nouvelles. La poursuite de l’action du PIA en fonds de fonds via l’action du MC3 ne vise pas seulement à apporter des fonds propres supplémentaires aux entreprises mais doit aussi permettre de consolider les sociétés de gestion privées de capital innovation. Le soutien aux investisseurs privés permet l’émergence d’équipes de gestion couvrant de façon intégrée l’ensemble des segments de financement. Ajouté au volume des tickets, l’action permet de suivre une entreprise sur plusieurs tours de table. Cette stratégie doit permettre à moyen terme un passage de relais aux acteurs privés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 77 -->
 
 A l’instar de son prédécesseur, MC3 a rencontré un fort succès dès son lancement ce qui a conduit à accélérer son rythme de financement pour atteindre en 2021 la capacité d’investissement totale de 600 M€.
 
@@ -2199,7 +2135,6 @@ L’action « Grands défis » est à présent dotée de deux volets :
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Financement des investissements stratégiques Programme n° 424 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2224,7 +2159,6 @@ Enfin, cette approche également unifiée sous une seule et même gouvernance «
 - Sur le plan budgétaire : (i) 90 % des autorisations d’engagement ouvertes en 2021 et 2022 sur le PIA 4/FR2030 et reportés en 2023 ont été consommées sur le volet subventionnel et confiés aux opérateurs. (ii) le volet fonds propres est à présent doté de 3,5 Md€ a été abondé et consommé à hauteur de 1,55 Md€ au 30 juin 2023. Les nouveaux fonds seront élaborés au fil de l’eau en cohérence avec les objectifs fixés pour le plan France 2030.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Financement des investissements stratégiques Présentation stratégique Programme n° 424 81 -->
 
 - Sur le plan juridique : toutes les conventions encadrant les règles de mise en œuvre des actions au service de France 2030 sont en vigueur.
 
@@ -2255,7 +2189,6 @@ Enfin, des dépenses de fonctionnement, indispensables à la mise en œuvre de F
 ##### INDICATEUR 4.1 : Création de nouveaux sites industriels
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Financement des investissements stratégiques Programme n° 424 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2300,7 +2233,6 @@ Précisions méthodologiques
 Source : objectif France 2030 de 1 169 310 apprenants d’ici 2030 / ANR et CDC pour les apprenants formés aux métiers d’avenir. Le périmètre de calcul a été restreint à un objectif de 400 000 formations diplômantes.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Financement des investissements stratégiques Programme n° 424 83 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2333,7 +2265,6 @@ L’objectif de cet indicateur est de pouvoir mesurer l’efficience des finance
 Les cibles proposées sont estimées à 0,8 et 0,9 en début de programmation. En 2026, un ratio de 1 pourrait être envisagé.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Financement des investissements stratégiques Programme n° 424 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 3 – Accélérer les démonstrateurs et le déploiement des innovations technologiques
 
@@ -2373,7 +2304,6 @@ Les premiers retours financiers sur les actions du programme 424 de l’ADEME et
 De la même manière, le deuxième sous-indicateur est un taux de réussite. L’interprétation se décompose en une réussite technologique des projets soutenus et donne un aperçu du risque pris par l’État sur ces projets. Les premiers résultats significatifs ne seront possibles qu’après la clôture des premiers projets financés. Aucun projet n’ayant pu être terminé à ce stade, les cibles ne peuvent être renseignées sans aucun référentiel connu à ce stade. Les premières réalisations seront présentées dans le cadre du RAP 2023.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Financement des investissements stratégiques Programme n° 424 85 -->
 
 #### OBJECTIF 4 – Soutenir l'industrialisation dans les filières d'avenir
 
@@ -2398,7 +2328,6 @@ Source  : Bpifrance et NextSISE. Périmètre : action 6 Industrialisation et d
 En cohérence avec les impacts attendus dans le cadre des « politiques prioritaires du Gouvernement », l’objectif visé est celui d’une croissance de 20 % en 4 ans dans la construction de nouveaux industriels, notamment avec les financements France 2030, le plan start-up et PME industrielles et le plan Deeptech.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Financement des investissements stratégiques Programme n° 424 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2447,7 +2376,6 @@ En cohérence avec les impacts attendus dans le cadre des « politiques priorit
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Financement des investissements stratégiques Programme n° 424 87 -->
 
 <!-- tableau id=p087-t227 pages=87 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2489,7 +2417,6 @@ En cohérence avec les impacts attendus dans le cadre des « politiques priorit
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -2510,7 +2437,6 @@ En cohérence avec les impacts attendus dans le cadre des « politiques priorit
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Financement des investissements stratégiques Justification au premier euro Programme n° 424 89 -->
 
 ### Dépenses pluriannuelles
 
@@ -2548,7 +2474,6 @@ Totaux 5 691 750 000 6 552 500 000 6 064 750 000 13 126 000 000
 Les autorisations d’engagement correspondant à l’ensemble de France ont été ouvertes en 2021 et 2022, soit 40,4 Md€. Les CP destinés à couvrir les AE sont ouverts depuis la LFI 2021 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 4 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Fin 2023, il restera un montant de 31,5 Md€ à couvrir sur l’enveloppe des actions du P424.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2578,7 +2503,6 @@ Les PEPR sont mis en œuvre à 2 niveaux :
 \1. Pour chaque stratégie, un PEPR a été confié par l’État à un pilote ou à plusieurs co-pilotes en fonction des programmes. Le PEPR doit alors permettre la levée de barrière ou de verrous scientifiques ou technologiques liés à cette stratégie. Le pilotage est assuré par un ou plusieurs organismes nationaux de recherche (ONR) qui a remis à l’État un document de cadrage visant à structurer le programme pour l’ensemble de la communauté nationale de recherche sur cette thématique et pour la décennie à venir. Ce document est évaluation par un comité scientifique et technique de programme (CSTP) constitué d’experts académiques internationaux de haut niveau. Après validation par l’État, le ou les pilotes lancent les différentes actions proposées par leur document de cadrage. 609 M€ avaient été engagés au 30 juin 2023 (cf. infra)
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Financement des investissements stratégiques Justification au premier euro Programme n° 424 91 -->
 
 <!-- tableau id=p091-t118 pages=91 -->
 |  |  |  |
@@ -2615,7 +2539,6 @@ Cette action, dotée initialement dotée d’1,5 Md€, a été portée à 3 M
 - un effort particulier de transfert technologique dans les domaines stratégiques prioritaires ciblés, à travers des programmes d’accompagnement portés par les organismes et structures de valorisation.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLF 2024 -->
 
 A ce jour, des projets de maturation ont été particulièrement soutenus dans le secteur de la cybersécurité par le biais des dispositifs suivants :
 
@@ -2675,7 +2598,6 @@ En 2023, il a été décidé de financer 17 projets couvrant 16 stratégies pour
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Financement des investissements stratégiques Justification au premier euro Programme n° 424 93 -->
 
 Le versement de 640 M€ de CP est demandé sur l’exercice 2024 au titre de l’action « Maturation de technologies, R&D, valorisation de la recherche ».
 
@@ -2716,7 +2638,6 @@ Ces démonstrations en conditions réelles sont essentielles pour :
 - consolider les points qui le nécessitent avant de déployer vers des échelles plus larges.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLF 2024 -->
 
 Avec France 2030, en plus des stratégies nationales déjà lancées, l’action viendra soutenir les premières réalisations industrielles de projets innovants dans différents domaines, comme les énergies renouvelables, les industries culturelles, les puces électroniques, le bois de construction, soit de nouveaux domaines, comme l’espace ou les robots industriels.
 
@@ -2758,7 +2679,6 @@ Au 30 juin 2023, 2,3 Md € ont d’ores et déjà été formellement engagés
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Financement des investissements stratégiques Justification au premier euro Programme n° 424 95 -->
 
 <!-- tableau id=p095-t161 pages=95 -->
 - **Titre** : ACTION 04 – Soutien au déploiement
@@ -2784,7 +2704,6 @@ Les CP proposés pour 2024 à hauteur de 1873 M€ seront répartis par opérat
 Au 30 juin 2023, 3,2 Md€ avaient été formellement engagés auprès de 702 bénéficiaires finaux.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p096-t128 pages=96 -->
 - **Titre** : Engagements (M€) par objectifs et leviers France 2030
@@ -2831,7 +2750,6 @@ Elle se décompose des instruments suivants :
 - La recharge du dispositif « French tech Souveraineté » initié dans le PIA 3 : 500 M€ en AE et en CP ont été ajoutés, dont 300 M€ en 2022.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Financement des investissements stratégiques Justification au premier euro Programme n° 424 97 -->
 
 - 300 M€ en AE en 2022 ont été mobilisés pour le fonds SPI-Société de projets industriels n° 2. Il est encadré par la convention en date du 31 mars 2022 entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »).
 
@@ -2860,7 +2778,6 @@ Ainsi, 210 M€ sont demandés en crédits de paiement sur l’action « Accé
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p098-t161 pages=98 -->
 - **Titre** : ACTION 06 – Industrialisation et déploiement
@@ -2908,7 +2825,6 @@ Au 30 juin 2023, les crédits de l’action « Industrialisation et déploiemen
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Financement des investissements stratégiques Justification au premier euro Programme n° 424 99 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2939,7 +2855,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Financement structurel des écosystèmes d'innovation Programme n° 425 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2964,7 +2879,6 @@ Une enveloppe de 6 Md€ d’AE a ainsi été ouverte en 2022 pour abonder les 
 S’agissant du volet subventionnel, toutes les conventions entre l’État et les opérateurs chargés de la mise en œuvre des 2 actions et de ses différents volets ont été publiées au Journal officiel de la République française et ont été ajustées en fonction des besoins avec la mise en place des mesures pour France 2030. Les dotations correspondantes ont été consommées en 2021 lors de la mise en place du cadre juridique. S’agissant des autorisations d’engagement elles seront quasiment totalement consommées à la fin de l’exercice 2023 et confiés aux opérateurs. Les CP 2023 devraient être intégralement versés aux opérateurs d’ici la fin de l’année. En outre, 2,8 Md€ ont été formellement engagés auprès de 600 projets représentant environ 700 bénéficiaires uniques (hors fonds propres, DNC et FII).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Financement structurel des écosystèmes d'innovation Présentation stratégique Programme n° 425 103 -->
 
 Au titre de l’action 3, la convention Scale Up Europe a été publiée au Journal officiel et a permis d’engager 1 Md€ pour alimenter un fonds de fonds européen lui-même destiné à investir dans des fonds de capital-risque européens et ainsi à renforcer la souveraineté technologique européenne.
 
@@ -2983,7 +2897,6 @@ En crédits de paiement pour 2024, 947,5 M€ sont demandés en subventions et 
 ##### INDICATEUR 2.2 : Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Financement structurel des écosystèmes d'innovation Programme n° 425 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3026,7 +2939,6 @@ L’effet de levier est à mettre en lumière avec le montant total contractuali
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Financement structurel des écosystèmes d'innovation Objectifs et indicateurs de performance Programme n° 425 105 -->
 
 Précisions méthodologiques
 
@@ -3075,12 +2987,10 @@ L’indicateur est égal à la différence entre le taux de croissance de la pop
 Le dispositif des aides à l’innovation de Bpifrance était anciennement porté par le programme 192. L’ancien périmètre de ces aides est à présent couvert par le volet « aides guichet » du volet structurel du PIA 4 dans la logique de simplification du paysage des aides à l’innovation. L’indicateur est solide statistiquement, stable et permet un suivi des politiques publiques d’innovation sur le long terme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Financement structurel des écosystèmes d'innovation Programme n° 425 Objectifs et indicateurs de performance PLF 2024 -->
 
 C’est pourquoi, il est pertinent de reprendre cet indicateur au sein du PIA 4 pour ce volet. Un taux de croissance des entreprises soutenues supérieur à celui des entreprises similaires est un objectif raisonnable de politique publique, qui permet de s’assurer de l’efficacité économique du soutien à l’innovation sur le long terme. En effet, une analyse approfondie des résultats de cet indicateur montre cependant sa grande sensibilité aux variations d’activité des entreprises industrielles du fait de leur poids significatif (50 %) dans l’ensemble des entreprises aidées, entraînant une réaction forte aux phénomènes conjoncturels. Par ailleurs, le développement des politiques d’innovation étant une activité structurellement de long terme, la valeur de l’indicateur est la conséquence des politiques publiques menées dans toutes les années précédentes, rendant sa prédiction complexe. Cet indicateur ne permet donc pas de prendre des engagements chiffrés plus ambitieux en prévision.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Financement structurel des écosystèmes d'innovation Programme n° 425 107 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3117,7 +3027,6 @@ C’est pourquoi, il est pertinent de reprendre cet indicateur au sein du PIA 4 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Financement structurel des écosystèmes d'innovation Programme n° 425 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p108-t227 pages=108 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3157,7 +3066,6 @@ C’est pourquoi, il est pertinent de reprendre cet indicateur au sein du PIA 4 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 109 -->
 
 ## Justification au premier euro
 
@@ -3175,7 +3083,6 @@ C’est pourquoi, il est pertinent de reprendre cet indicateur au sein du PIA 4 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -3213,7 +3120,6 @@ C’est pourquoi, il est pertinent de reprendre cet indicateur au sein du PIA 4 
 Les autorisations d’engagement correspondent aux AE disponibles au titre de France 2030, soit 10,2 Md€. Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2021 pour être versés sur les comptes au Trésor des quatre opérateurs de France 2030 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). A fin 2023, il restera un montant de 6 Md€ à couvrir sur l’enveloppe des actions du P425
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 111 -->
 
 ### Justification par action
 
@@ -3245,7 +3151,6 @@ Initialement, le volume cible d’aide s’élevait à 4,25 Md€ sur 5 ans, d�
 Au regard de la programmation définie à ce jour, l’ANR devrait gérer une enveloppe de 2,85 Md€ et la Caisse des dépôts et consignations une enveloppe de 250 M€ correspondant à l’AAP détaillée infra.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLF 2024 -->
 
 Les nouveaux dispositifs en cours de mise en œuvre sont les suivants :
 
@@ -3278,7 +3183,6 @@ Les CP proposés pour 2024 s’élèvent à 220 M€ seront répartis par opér
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 113 -->
 
 <!-- tableau id=p113-t161 pages=113 -->
 - **Titre** : ACTION 02 – Aides à l'innovation « bottom-up » (subventions et prêts)
@@ -3306,7 +3210,6 @@ A ce jour, 139,2 M€ ont été engagés au profit de 233 bénéficiaires (163 
 - le soutien aux projets structurants de R&D dans tous les secteurs, pour accompagner des projets collaboratifs associant des grandes entreprises avec des PME et ETI, avec une incitation forte aux travaux avec les laboratoires de recherche et aux projets issus des Comités stratégiques de filière. Ces projets sont conduits par un consortium qui rassemble des partenaires industriels ou de services et des partenaires de recherche, en vue de créer des synergies et de favoriser le transfert de connaissances. Ils permettent ainsi de renforcer la profondeur et l’intensité technologique de nouveaux produits ou services innovants, dans une perspective de création de valeur sur notre territoire.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLF 2024 -->
 
 La première édition baptisée « i-Démo » avait été lancée le 17 mai 2021 et avait pour objectif le développement d’entreprises industrielles et de services sur les marchés porteurs, créateurs de valeur et de compétitivité pour notre économie et contribuant aux transitions énergétiques, écologique et numérique. Cet appel à projets est générique ; d’autres appels à projets thématiques ont été lancés en fonction des priorités gouvernementales afin de soutenir des projets issus des filières ou contribuant à des appels à projets du plan de relance :
 
@@ -3331,7 +3234,6 @@ Les CP demandés pour 2023 s’élèvent à 120 M€ pour la mise en œuvre du 
 Au total, les CP demandés au titre de l’action « Aides à l’innovation «  bottom-up » (subventions et prêts) » s’élèvent à 727,5 M€ pour 2024.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 115 -->
 
 <!-- tableau id=p115-t157 pages=115 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3375,7 +3277,6 @@ Les fonds propres de France 2030 sont souscrits par tranche et transitent par le
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

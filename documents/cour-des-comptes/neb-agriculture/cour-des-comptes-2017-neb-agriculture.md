@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Agriculture, alimentation, forêt et affaires rurales
 
@@ -41,7 +40,6 @@ errata: []
 ###### Programme 215 – Conduite et pilotage des politiques de l’agriculture
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 3 -->
 
 ## Synthèse
 
@@ -50,7 +48,6 @@ errata: []
 ###### 1,4 % du budget général hors R & D
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 5 -->
 
 ###### Nombre de dépenses fiscales : 36
 
@@ -62,7 +59,6 @@ errata: []
 - Anses
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -79,7 +75,6 @@ Ces éléments ont contribué au dépassement de la LFI à hauteur de 1,2 Md€ 
 Comme en 2015 et en 2016, les sommes exigibles au titre des refus d’apurement communautaires continuent de peser lourdement sur l’équilibre et la soutenabilité de la mission. Après 357,5 M€ payés en 2016 au titre des décisions ad hoc 47, 49, 50 et 51, plus de 721 M€ ont été réglés en 2017 et financés intégralement par ouverture de crédits en LFR de fin d’année. La troisième tranche et dernière de la décision ad hoc 47 n’avait en effet pas été inscrite en LFI pour 2017. Environ 200 M€ sont d’ores et déjà anticipés sur l’exercice 2018.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 7 -->
 
 Ces montants sont en augmentation sensible depuis 2014 et pèsent lourdement sur le programme 149. Le plan FEAGA, mis en place en 2015 avec l’objectif de réviser les modalités de versement des aides agricoles, poursuit donc son déploiement.
 
@@ -96,7 +91,6 @@ Sur le programme 206, les dépenses d’intervention augmentent sensiblement par
 [^1]: 1 L’exécution du dispositif TO-DE est conditionnée par le niveau de l’emploi saisonnier, lui-même affecté par l’évolution des cycles économiques et les aléas climatiques et sanitaires. Il est donc difficile d’évaluer précisément les crédits nécessaires pour un exercice donné au moment de l’élaboration du PLF. Les montants remboursés à la CCMSA se fondent par ailleurs sur des estimations provisoires en fin d’année, le montant effectivement remboursé aux exploitants étant notifié par la CCMSA après la fin de l’exercice (en mars 2018 s’agissant des dépenses 2017).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Des dépenses de fonctionnement des opérateurs en hausse
 
@@ -117,7 +111,6 @@ Recommandation n° 3 : mise en œuvre partielle. L’évaluation des dépenses f
 Recommandation n° 4 : absence de mise en œuvre. Le programme 149 est toujours adopté en anticipant la levée de la réserve de précaution (dégel intégral en 2017, maintien de sous-budgétisations importantes voire absences de budgétisation).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 9 -->
 
 ##### Les recommandations formulées au titre de la gestion 2017
 
@@ -132,7 +125,6 @@ Recommandation n° 4 : adopter une programmation budgétaire qui n’anticipe pa
 Recommandation n° 5 : poursuivre l’évaluation des dépenses fiscales de la mission (recommandation réitérée).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -155,7 +147,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 40 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 41
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 11 -->
 
 ## Introduction
 
@@ -182,7 +173,6 @@ Si, contrairement à l’année 2016, les crédits de la mission intègrent dés
 La réforme de la politique agricole commune a permis à la mission de réaliser des économies, par la prise en charge par le budget européen de certains dispositifs et une amélioration des taux de cofinancement communautaire pour d’autres. La mission reste toutefois marquée par l’occurrence de crises, qui continuent de peser sur son exécution : crise de l’élevage (plan de soutien à l’élevage, fonds d’allègement des charges), crises sanitaires (influenza aviaire, FCO) ou crise climatique (sécheresse, inondations). L’équilibre de la mission est également lourdement impacté par les refus d’apurement, en particulier par la décision ad hoc 47 qui a contraint la France à rembourser 1 078 M€ entre 2015 et 2017.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -197,7 +187,6 @@ La mission voit surtout le rattachement de 477,5 M€, attribués au programme 1
 Entre 2016 et 2017, les crédits ouverts en LFI progressent donc fortement, passant de 2 717,2 M€ à 3 346,3 M€, soit une hausse de 23 %. Cette augmentation de 629,1 M€ est principalement portée par le programme 149 (+ 618,9 M€ soit + 39 %) et découle à 78 % de la réintégration des exonérations de cotisations.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 13 -->
 
 <!-- tableau id=p013-t205 pages=13 -->
 - **Titre** : Tableau n° 1 : Tableau de passage de la LFI 2016 à la LFI 2017
@@ -228,7 +217,6 @@ Sur le programme 206, la hausse des ouvertures par rapport à la LFI 2016 s’é
 [^2]: 2 Hors allègements de cotisations sociales (soit 480 M€). 3 Mesure d’accompagnement de la fin des quotas sucriers à compter du 1er octobre 2017.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Ces évolutions de LFI 2016 à LFI 2017 ne suffisent toutefois pas à apprécier la sincérité de l’exercice de programmation initiale des crédits pour 2017.
 
@@ -248,7 +236,6 @@ D’autre part, et comme en 2015 et en 2016, la LFI pour 2017 n’a prévu aucun
 [^4]: 4 Voir NEB AAFAR 2016. Il s’agit notamment des MAEC (225 M€ en 2015), des prêts bonifiés (53 M€) ou de la 2e tranche de la décision ad hoc 47 (59,4 M€ + 300 M€ payés en LFR 2015). 5 Aucun crédit n’a été ouvert en LFI au titre du FNGRA en 2015, 2016 et 2017. L’exécution du FNGRA s’était pourtant établie à 104 M€ en 2015 et 86,1 M€ en 2016. 6 Voir rapport décret d’avance 2017.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 15 -->
 
 Enfin, d’autres dispositifs ont été, comme pour les exercices de programmation précédents, sous calibrés. Malgré un rebasage de 39 M€, le dispositif TO-DE continue d’être sous-budgétisé, notamment au vu de son exécution passée : 430 M€ ont été ouverts en LFI 2017 avant mise en réserve, tandis le dispositif a été exécuté à hauteur de 462,5 M€ en 2015 et 465 M€ en 2016. C’est également le cas du Fonds d’allègement des charges (FAC), budgétisé à hauteur de 1,6 M€ de CP et qui, en raison des mesures de soutien à l’élevage notamment, avait été exécuté à hauteur de 51,6 puis 120 M€ en 2015 et 2016 respectivement.
 
@@ -263,7 +250,6 @@ La gestion infra-annuelle des crédits au cours de l’exercice 2017 a été sim
 L’exécution 2017 s’établit à 4 616,5 M€ d’AE et à 4 636,4 M€ de CP, soit un dépassement des crédits ouverts en LFI de 1,2 Md€ d’AE et 1,3 Md€ de CP. Ce niveau de sur-exécution n’avait été atteint ni en 2015 ni en 2016, années pourtant déjà particulièrement tendues. Au niveau de la mission, les crédits consommés représentent ainsi 137 % des AE et 139 % des CP ouverts en LFI (contre 118,6 % et 116,2 % des AE et CP en 2016).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t193 pages=16 -->
 - **Titre** : Tableau n° 3 : Synthèse de l’exécution de la mission
@@ -289,7 +275,6 @@ Le programme a surtout été mis sous tension au titre du financement des refus 
 [^7]: 7 La facturation définitive de la CCMSA sur ces deux dispositifs pour 2017 s’élève à 959,8 M€ (516,4 pour le TO-DE et 447,4 M€ au titre des exonérations de cotisations maladie), inférieure aux 975 M€ versés par le MAA sur l’exercice 2017. La dette envers la CCMSA s’inscrit donc en recul de 19 %, à 64,2 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 17 -->
 
 était exigible au 8 janvier 2018. Elle a toutefois été payée par anticipation par ouverture de crédits en LFR pour 2017.
 
@@ -306,7 +291,6 @@ L’audit des finances publiques de juin 2017 avait identifié plusieurs impasse
 [^8]: 8 Plan initié à la suite des importants refus d’apurement communautaire notifiés en 2015, qui vise notamment à revoir les modalités d’attribution des aides surfaciques (révision du registre parcellaire graphique, etc.). Ce plan a été validé par la Commission européenne le 28 novembre 2013. 9 Ils portent sur les aides grippe aviaires H5N8 (29 M€) dont le décaissement interviendra en 2018, le solde de la convention promotion viande bovine de qualité (3,5 M€) également attendu en 2018, le financement des dossiers FEADER 2007-2013 de l'ONF (1,4 M€) et les restes à payer ASP sur les PB et l'accompagnement à l'installation.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le dépassement de la LFI à hauteur de 1,3 Md€ de CP s’établit ainsi à 87 % de l’hypothèse basse10. Les risques identifiés se sont matérialisés sur les refus d’apurement (+721 M€), le dispositif TO-DE et les dispositifs sociaux dans leur globalité (+71,5 M€, voire + 144,7 avec la mise en réserve), ou sur l’épidémie d’IAHP (+ 234 M€).
 
@@ -335,7 +319,6 @@ Ce dégel intégral n’a pas permis de financer les impasses constatées en cou
 [^10]: 10 Ce dépassement ne prend pas en compte les reports de charges du TO-DE (reste à compenser à la MSA) de 79 M€. 11 Programme 149 : Sur le volet agricole, exonération totale de gel pour les actions internationales, le fonds avenir bio et pour les crédits d’intervention des Offices (ODEADOM et CIOM) ; sur le volet forêt, exonération totale pour les missions d’intérêt général et le versement compensateur ONF (leur mise en réserve a été reportée sur la subvention exceptionnelle) et exonération partielle du gel pour le centre technique de la filière bois (FCBA).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 19 -->
 
 Les crédits ouverts en décret d’avance ont, sur le programme 206, été destinés à financer les actions relatives à l’épidémie d’Influenza aviaire (pour 73,6 M€ d’AE et 76,1 M€ de CP), à l’épidémie de tuberculose (12 M€ d’AE et de CP) ou encore aux salmonelles aviaires en élevage (5,9 M€ d’AE et de CP).
 
@@ -354,7 +337,6 @@ Les dispositifs présentant les augmentations les plus significatives entre 2016
 [^12]: 12 Ce report avait minoré l’exécution 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Parmi les crédits en diminution par rapport à 2016, il convient de relever le FNGRA (passant de 86,2 à 9,3 M€), les prêts à l’installation (en cours d’extinction) ou, d’une manière générale, les crédits relatifs aux actions « forêt » de l’ancien programme 149, qui diminuent de 0,1 % en AE et de 1 % en CP.
 
@@ -373,7 +355,6 @@ L’exécution 2017 (4,64 Md€ de CP dont 0,24 Md€ au titre du CAS pension et
 [^13]: 13 300 M€ correspondant à la tranche 2016 de la décision ad hoc 47 avait toutefois été réglés par anticipation en LFR 2015, minorant l’exécution 2016 d’autant.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 21 -->
 
 <!-- tableau id=p021-t188 pages=21 -->
 |  | En CP (Md€) | 2017 |
@@ -401,7 +382,6 @@ Le MAA indique, en outre, que 30,4 M€ d’AE et 89,9 M€ de CP ont été ouve
 Après avoir très fortement augmenté entre 2015 et 2016, les restes à payer se stabilisent, en particulier sur le programme 149. Ils progressent toutefois nettement sur le programme 206 (+ 9 M€ soit 18 %). Dans son avis sur la soutenabilité du programme 206, le CBCM avait relevé la progression constante des RAP sur ce programme (+20,3 M€ entre 2012 et
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 2016 et + 29 M€ entre 2012 et 2017). Le CBCM avait alors demandé qu’un « nettoyage des restes à payer soit effectué afin d’identifier la part correspondant à des engagements juridiques qui ne seront jamais soldés ». Cette demande a également été faite pour le programme 149, sur lequel le montant de restes à payer issus de l’ancien programme 154 est important (cf. tableau n° 5).
 
@@ -421,7 +401,6 @@ Depuis 2014, les restes à payer sont orientés à la hausse sur l’ensemble de
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 23 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -436,7 +415,6 @@ L’enveloppe de crédits titre 2 ouverte en LFI (868,5 M€, en hausse de 1 % p
 [^14]: 14 Les missions MIES et MIRES, dotées de 2 788 ETPT pour le programme 142 et de 15 274 ETPT pour le programme 143, relèvent également du plafond d’emplois ministériel.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Si la masse salariale s’établit à 643,9 M€, en recul de 0,6 % par rapport à l’exécution 2016, les facteurs structurels sont orientés légèrement à la hausse, les effets du schéma d’emploi (- 8,5 M€) ne compensant pas ceux des mesures générales (+ 4,2 M€, dont 4,1 M€ liés au point d’indice), catégorielles (+ 4,4 M€, dont 4,1 relevant du protocole PPCR) et du GVT solde (+ 3,1 M€, en hausse après + 0,9 M€ en 2016). La sur-exécution de 3 % provient principalement des mesures diverses (+ 25,7 M€, dont 17 M€ d’indemnisation des vétérinaires et 7 M€ dans le cadre du plan FEAGA).
 
@@ -459,7 +437,6 @@ Les autres dépenses de fonctionnement concernent essentiellement les programmes
 Les autres dépenses de fonctionnement de l’État s’inscrivent en hausse en LFI 2017 par rapport à 2016 (+ 10 % en AE et + 6 % en CP) et connaissent à nouveau une sur-exécution importante (+ 34 % en CP, après + 37 % lors de l’exercice 2016). Cette évolution s’explique principalement par les dépenses portées par le programme 206 dans le cadre de la gestion des crises sanitaires survenues en 2017 dont les crédits sont en augmentation de 11,4 % en AE et 10,7 % en CP en LFI et connaissent une sur-exécution de 49,7 % en AE et 46,9 en CP.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 25 -->
 
 Les crédits de fonctionnement du programme 215 connaissent, au contraire, une nouvelle baisse en AE (- 4,5 % entre l’exécution 2017 et 201615) et une légère hausse en CP (+ 0,84 %).
 
@@ -480,7 +457,6 @@ Par rapport à 2016, les crédits exécutés progressent de 1 197 Md€ (soit + 
 [^15]: 15 Cette diminution marquée en AE s’explique par l’évolution des coûts de référencement des mutuelles, revu à la baisse lors du nouveau conventionnement survenu après l’élaboration de la LFI. 16 Intégration de 256,2 M€ à l’exécution 2016 et retrait d’autant à l’exécution 2017.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t194 pages=26 -->
 - **Titre** : Tableau n° 6 :  Dépenses d’intervention par catégorie (en M€)
@@ -503,7 +479,6 @@ Le FAC présente notamment une sur-exécution de 132 M€17 par rapport au DRICE
 [^17]: 17 Dont 120 M€ au titre des épidémies de H5N1 (20 M€) et H5N8 (100 M€).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 27 -->
 
 Les dispositifs les plus préoccupants concernent toutefois les allègements de cotisations sociales, et en particulier le TO-DE. Dotés de 915,5 M€ en LFI, dont 477,5 M€ au titre des allègements « maladie » et 430 M€ pour le TO-DE, ces dispositifs ont été exécutés à hauteur de 987 M€, soit un dépassement de 144,7 M€ en tenant compte de l’ensemble des dispositifs d’exonération de cotisations et en incluant la mise en réserve initiale de 73,24 M€. En ce qui concerne le TO-DE, la sur-exécution s’établit à 71,5 M€, en dépit d’un rebasage de 39 M€ intervenu en LFI 2017 par rapport à la LFI 2016 (cf. supra). À ce jour, les reports de charges de ce dispositif, c’est-à-dire le montant non compensé à la MSA, s’établissent à 64,2 M€18, en recul de 15,2 M€ par rapport à la fin 201619.
 
@@ -514,7 +489,6 @@ Sur le programme 206, les dépenses d’intervention augmentent sensiblement par
 [^18]: 18 Le MAA indique qu’au cours de l'année 2017, compte tenu des fortes contraintes de gestion, une première tranche de 334 M€ a été payée à la CCMSA au titre des mesures TODE et AMEXA au cours de l'été 2017. Le reste de l'enveloppe dédié aux dispositifs sociaux a été engagé et payé après la loi de finances rectificative (LFR). Ce décalage de l'échéancier de paiement a été rendu nécessaire pour permettre de financer les impasses du programme de manière temporaire dans l'attente de l'ouverture des crédits correspondants en LFR. 19 Pour l’exercice 2017, la facturation définitive par la CCMSA sur ces deux dispositifs, à 959,8 M€, est en effet inférieure au montant de 975 M€ que lui a versé le MAA à ce titre. Si le montant du dispositif TO-DE s’élève à 512,4 M€, celui des compensations de cotisations maladie, à 447,4 M€, est inférieur aux 477,5 M€ prévus en LFI.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
@@ -539,7 +513,6 @@ Ces dépenses connaissent cette année encore un taux d’exécution faible (58,
 Les 10 opérateurs relevant de la mission AAFAR en sont une composante essentielle, tant en termes de crédits hors T2 (20,6 % en LFI) que d’effectifs : le plafond d’emplois (14 439 ETPT en LFI 2017) et la masse salariale (917,4 M€) sont en effet supérieurs à ceux de la mission. Les quatre principaux opérateurs reçoivent 84,9 % des SCSP versées en 2017. Parmi eux, les trois principaux opérateurs du programme 149 (ONF, ASP, FranceAgriMer) représentent 17 % des crédits HT2 du programme 149 en LFI, alors que 28,9 % des crédits HT2 du programme 206 sont dédiés à l’Anses.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 29 -->
 
 ##### 2.5.1 Une hausse des moyens contenue
 
@@ -560,7 +533,6 @@ Cette stabilité recouvre des évolutions diverses, et les trois principaux opé
 [^20]: 20 Dont 12,3 M€ de dotations en capital. 21 Outre une augmentation d’1,3 % de sa SCSP, elle bénéficie à ce titre d’une subvention d’investissement d’un montant de 11,3 M€, contre 10,4 M€ en 2016. 22 FAM a également bénéficié d’une SCSP imputée sur le programme 206 au titre du service public de l’équarrissage de 2,6 M€, en diminution de 40 % par rapport à 2016. 23 La hausse porte sur la composante « missions d’intérêt général » de la SCSP, qui s’établit à 22,3 M€. 24 La SCSP de base diminue de 2,6 % par rapport à 2016, mais est majorée en exécution d’1 M€ versés au titre de la SCSP 2018, et d’une subvention exceptionnelle d’1 M€ engagée en décembre 2016. Enfin, une subvention exceptionnelle d’1,44 M€ a été versée au titre de conventions portant sur les autres actions du programme 206 (influenza, plateforme d’épidémiosurveillance, plan éco-antibio).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t194 pages=30 -->
 - **Titre** : Tableau n° 9 :  Ressources affectées aux opérateurs de la mission
@@ -585,7 +557,6 @@ Les principaux contributeurs à la baisse du schéma d’emploi sont FAM (- 37 E
 [^25]: 25 Il s’agit de la rémunération due au titre de l’autorisation de mise sur le marché des substances et produits biocides (4 M€ prévus en 2017) et de la taxe sur les déclarations et notifications de produit du tabac (4 M€), toutes deux affectées à l’Anses. 26 Engagement du remplacement de 100 % des départs à la retraite.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 31 -->
 
 Les emplois hors plafond progressent de 5 % à 930 ETPT en LFI 2017, en raison notamment de la hausse des contrats aidés prévus pour l’ONF (+ 50 ETPT)27.
 
@@ -622,7 +593,6 @@ Cette hausse s’explique principalement par l’augmentation des dépenses de f
 [^29]: 29 0,5 % hors programme de développement de l’apprentissage.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t245 pages=32 -->
 - **Titre** : Tableau n° 12 :  Dépenses de fonctionnement des opérateurs
@@ -647,7 +617,6 @@ La partie agricole du PIA2, soit 120 M€ entre 2015 et 2017, est gérée en com
 [^30]: 30 Cette évolution globale s’accompagne d’une augmentation des dépenses de fonctionnement liées au développement du bois façonné et des activités concurrentielles, source de valeur ajoutée.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 33 -->
 
 Les appels à projet gérés dans ce cadre par FranceAgriMer sont tous clos et la sélection des derniers lauréats est en cours. Selon les dernières prévisions disponibles, 112,9 M€ ont été engagés depuis 2015, et 39 M€ consommés lors de l’exercice 2017.
 
@@ -662,7 +631,6 @@ Les deux dépenses fiscales liées à la taxe intérieure de consommation des pr
 [^31]: 31 Elle instaure notamment un comité de pilotage composé, entre autres, de la DGPE et du commissariat général à l’investissement (CGI). L’évaluation de l’action et de la réalisation des projets est supervisée par le CGI et pilotée par le COPIL. 32 La mesure supprimée autorisait depuis 2006 à titre expérimental l’usage des huiles végétales pures (HVP) comme carburant pour les flottes captives des collectivités locales ou de leurs groupements ayant signé avec l’État un protocole permettant d’encadrer cet usage à un taux réduit jusqu’au 31 décembre 2015. Son montant annuel était inférieur à 0,5 M€. 33 L’augmentation du montant du remboursement, prévu par la loi sur la transition énergétique afin de compenser l’augmentation progressive de la charge de la contribution climat énergie entre 2014 et 2017, explique cette hausse qui se poursuivra en 2018 au titre des consommations de carburant 2017.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’exonération des coopératives, sous certaines conditions, de l'impôt sur les sociétés est stable à 150 M€34.
 
@@ -677,7 +645,6 @@ Le périmètre des dépenses fiscales relevant de la mission AAFAR n’ayant pas
 Le pilotage des dépenses fiscales de la mission est marqué par les difficultés récurrentes de prévision en partie liés à la grande variabilité des sous-jacents de ces dispositifs, exposés aux crises sanitaires et à la volatilité des marchés agricoles. Elles se traduisent par des écarts parfois importants 34 Cet avantage, qui s’applique également aux coopératives artisanales ou maritimes, se justifie par leurs obligations spécifiques (règle de l'exclusivisme, fonctionnement démocratique, caractère non partageable des réserves ...). 35 Dans sa communication au Parlement du 29 septembre 2016 sur l'efficience des dépenses fiscales en faveur du développement durable, la Cour prend ainsi pour exemple cette dépense fiscale pour illustrer les incohérences entre les programmes de rattachement des dispositifs et les politiques publiques qu’ils concernent, qui nuisent à l’efficacité des conférences fiscales. 36 La communication de la Cour des comptes au Parlement du 7 novembre 2014 sur les soutiens à la filière forêt bois estimait en particulier que « le maintien d’exonérations anciennes, dont le bien-fondé est aujourd’hui discutable, dont le coût est élevé et qui ne contribuent pas à une politique forestière tournée vers la mise en valeur économique, est peu justifiable ».
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 35 -->
 
 entre l’exécution et les prévisions, ainsi que par l’absence d’évaluation ex ante dans le cadre du PLF 2017 pour 7 dépenses, qui représentent 141 M€ en 201637.
 
@@ -686,7 +653,6 @@ Sept dépenses fiscales ont fait l’objet d’une évaluation en 2017 afin d’
 [^37]: 37 Les deux principales sont la déduction d’impôt sur le revenu pour investissements et l’abattement d’impôt sur le revenu sur les bénéfices réalisés par les jeunes agriculteurs (respectivement 78 M€ et 35 M€ en 2016). 38 Réductions d'impôt sur le revenu pour les acquisitions de bois et forêts et sur les cotisations d'assurance versées pour couvrir les domaines forestiers ; crédit d'impôt sur le revenu portant sur les travaux forestiers et sur les rémunérations dans le cadre d'un contrat de gestion. 39 Il s’agit de la majoration du taux d'amortissement dégressif pour certains matériels des entreprises de première transformation du bois, non reconduite en 2018 en raison d’effets d’aubaine jugés trop importants.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -705,7 +671,6 @@ Si les aléas conjoncturels peuvent expliquer que la mission AAFAR soit, d’une
 Cela renforce en outre son insoutenabilité structurelle, relevée par le CBCM depuis 2015. Au-delà du dégel systématique de l’intégralité de la réserve de précaution du programme 149, les ouvertures de crédits intervenues en gestion (décret d’avance ou LFR) s’établissent à 951,6 M€ d’AE et 1 130,5 M€ de CP. Ces ouvertures représentent respectivement
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 37 -->
 
 20,6 % et 24,4 % des AE et CP ouverts en LFI, soit un niveau exceptionnel par rapport aux autres missions du budget général de l’État.
 
@@ -726,7 +691,6 @@ Enfin, la décision ad hoc 55 (refus d’apurement communautaire), notifiée à 
 La maquette de performance de la mission est stabilisée jusqu’en 2017, sa dernière évolution liée à la réforme de la PAC étant intervenue en 2015. Des évolutions majeures sont introduites en LFI 2018, pour le programme 149 dont huit indicateurs sont créés, modifiés ou supprimés et qui voit les objectifs réduits de six à quatre, ainsi que le programme 206 doté de deux nouveaux indicateurs relatifs au risque sanitaire.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### 3.2.1 Une couverture des crédits imparfaite, des indicateurs perfectibles et excessivement optimistes
 
@@ -741,7 +705,6 @@ Enfin, deux domaines restent insuffisamment couverts par la maquette modifiée. 
 [^40]: 40 En diminution toutefois, le taux de couverture en 2016 s’élevant à 92 % sur ce programme 41 La cohérence du dispositif avec la programmation pluriannuelle de l’énergie concernant la filière bois et le plan national forêt-bois parait toutefois insuffisante 42 Lors de l’élaboration du PAP 2017, les dernières données disponibles portaient sur l’exercice 2014.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 39 -->
 
 ##### 3.2.2 Un impact réel sur la budgétisation, quoique limité aux moyens des services déconcentrés
 
@@ -752,7 +715,6 @@ Les effets de la démarche de performance sur la programmation des crédits d’
 [^43]: 43 Ratio rapprochant l’évolution des concours publics à l’agriculture à celle de l’excédent brut d’exploitation des entreprises agricoles. 44 Coût de mise en œuvre des aides rapportés aux montants des soutiens reçus pour le 1er et le 2nd pilier, qui différenciera à compter de 2018 les aides surfaciques et non surfaciques. 45 L’objectif 3 de la maquette adoptée en LFI 2018 vise ainsi « renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques ». 46 Au niveau départemental et au niveau régional, une régression mathématique est effectuée pour mesurer la corrélation entre l’activité réelle constatée dans chaque service sur les missions liées à l’économie agricole et les effectifs effectivement consacrés à la mise en œuvre de ces missions.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -771,7 +733,6 @@ Recommandation n° 4 : Absence de mise en œuvre. L’adoption d’un programme 
 [^47]: 47 La provision pour aléas budgétée en 2018 sur le programme 149 est une nouveauté. Il n'existe pas de dispositifs comparables à cette réserve dans le passé.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 41 -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017
 
@@ -786,7 +747,6 @@ Recommandation n° 4 : Adopter une programmation budgétaire qui n’anticipe pa
 Recommandation n° 5 : Poursuivre l’évaluation des dépenses fiscales de la mission (recommandation réitérée).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t216 pages=42 -->
 - **Titre** : Annexe n° 1 :  Changements de périmètre hors allègements de cotisations maladie
@@ -817,7 +777,6 @@ Recommandation n° 5 : Poursuivre l’évaluation des dépenses fiscales de la m
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 43 -->
 
 ##### Annexe n° 2 : Les refus d’apurement communautaire
 
@@ -832,7 +791,6 @@ Lorsque, à l’issue de ses contrôles, la Commission estime que les paiements 
 La plupart du temps, les services de la Commission se rendent sur place afin de vérifier le fonctionnement des systèmes de gestion et de contrôle. La Commission fait ensuite part de ses observations à l’État membre en cause. Un échange d’informations, suivi d’une réunion bilatérale, intervient alors entre cet État et la Commission. Un État membre peut, avant l’adoption de la décision d’apurement de conformité, soumettre toute correction importante à un organe de conciliation, qui tente de rapprocher les positions de la Commission et de l’État membre. La Commission peut accepter ou rejeter les propositions de l’organe de conciliation. La dernière étape de la procédure consiste en l’adoption d’une décision de la Commission, à laquelle les États membres peuvent s’opposer en formant un recours devant le Tribunal de première instance de l’Union européenne.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les organismes payeurs font l’avance des dépenses. Les dépenses réalisées par les organismes payeurs sont ensuite remboursées aux États membres par la Commission, tous les mois dans le cas du FEAGA, tous les trimestres dans celui du FEADER. Les corrections financières résultant de l’apurement de conformité sont imputées sur ces remboursements plusieurs années après l’irrégularité détectée, et elles sont imputées sur l’ensemble des dépenses remboursées à l’État-membre.
 
@@ -855,7 +813,6 @@ La tranche 2015 a été payée en LFR pour 2015, ainsi que la majeure partie (30
 Le montant du refus d’apurement communautaire engagé et payé en 2017 est de 721,1 M€, soit le 2e plus important sur la période 2009 - 2017. Ce montant intègre la tranche 2017 de la décision ad hoc 47 (359,4 M€) ainsi que trois nouvelles décisions notifiées en cours d’année et devenues exécutoires :
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 45 -->
 
 <!-- tableau id=p045-t205 pages=45 -->
 - **Titre** : Tableau n° 14 :  Refus d’apurement réglés en 2017

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -39,7 +38,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 3 -->
 
 # Mission interministérielle
 
@@ -52,7 +50,6 @@ errata: []
 ## Programme 195 – Régime de retraites des mines, de la SEITA et divers
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 5 -->
 
 ## SOMMAIRE
 
@@ -77,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 7 -->
 
 <!-- tableau id=p007-t216 pages=7 -->
 - **Titre** : Synthèse
@@ -104,7 +100,6 @@ Enfin, le recours de plus en plus systématique aux contributions exceptionnelle
 Le premier budget triennal (2009-2012) a été construit sur la base de deux principales hypothèses insuffisamment réalistes. Si les lois de finances initiales 2010 et 2011 ont rapidement tiré les conséquences des défauts de construction du premier budget triennal, s’écartant sensiblement de la trajectoire initiale, l’exécution des dépenses marque des écarts de plus en plus faibles par rapport aux budgétisations annuelles. Dans un contexte d’incertitude sur l’adaptation des comportements de départ en retraite des personnels concernés par les réformes de certains régimes spéciaux, le calibrage des LFI a été plus prudent que par le passé. La compréhension fine des écarts en exécution sur l’année N serait à cet égard plus immédiate si les volets « justification au premier euro » (JPE) des projets annuels de performance (PAP) et des rapports annuels de performance (RAP) détaillaient en particulier l’effet des mises à jour des valeurs N-1 des paramètres des régimes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Pour autant, l’évolution des dépenses de la mission reste tributaire des évolutions non anticipées de l’inflation et de la dégradation non prévue de la situation de certaines caisses.
 
@@ -119,7 +114,6 @@ La définition des trajectoires initiales du deuxième triennal, comme la limita
 Malgré quelques améliorations, les indicateurs retenus dans les PLF 2011 et 2012 ne constituent pas encore un dispositif satisfaisant de mesure de la performance. Ils demeurent en particulier relatifs à des enjeux budgétaires marginaux par rapport aux crédits de la mission et n’entretiennent pratiquement pas de lien avec l’objet principal des dépenses.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 9 -->
 
 La Cour insiste à nouveau sur la nécessité de définir des objectifs et des indicateurs relatifs à la capacité des responsables des crédits à effectivement assurer l’équilibre des régimes subventionnés. Ces indicateurs pourraient prendre la forme d’un suivi dans les PAP et les RAP soit des dettes et créances des régimes vis-à-vis de l’Etat soit de la situation nette et de la trésorerie des caisses. ___________ PRINCIPALES RECOMMANDATIONS  __________
 
@@ -134,7 +128,6 @@ La Cour formule au titre de l’exercice 2011 quatre recommandations principales
 -Clarifier la situation du responsable du programme 198-Régimes sociaux et de retraite des transports terrestres.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # INTRODUCTION
 
@@ -151,7 +144,6 @@ La Cour s’est interrogée de façon récurrente sur la logique de rattachement
 [^1]: 1 Cf. en annexe la liste des régimes de retraite et des dispositifs subventionnés par les crédits de la mission.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 11 -->
 
 Le renforcement de la logique sectorielle supposerait par exemple l’inscription au programme 197 des crédits finançant les cessations anticipées d’activités des gens de mer et les charges de retraite des personnels sédentaires de l’ancienne compagnie générale maritime3, d’une part, ainsi que l’inscription au programme 195 du financement des pensions anticipées servies par la caisse de retraite des mines4, d’autre part.
 
@@ -162,7 +154,6 @@ Enfin, la gouvernance budgétaire du programme 198 souffre toujours du défaut d
 [^2]: 2 Notamment la subvention aux caisses de retraite de la Comédie française et de l’Opéra de Paris, inscrite sur le programme 131-Création de la mission Culture. 3 Crédits actuellement inscrits au programme 205-Sécurité et affaires maritimes de la mission Ecologie, développement et aménagement durables. 4 Crédits actuellement inscrits au programme 174-Energie, climat et après-mines de la mission Ecologie, développement et aménagement durables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## I- LA PROGRAMMATION ET L’EXECUTION
 
@@ -196,7 +187,6 @@ L’exécution 2011 des crédits de la mission s’inscrit en hausse de 333 M€
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 13 -->
 
 Par rapport à 2010, l’exécution 2011 s’inscrit en hausse de 13,2 % (+744 M€). Toutefois, là encore, hors dépenses « exceptionnelles », la progression est de 9 % (+505 M€), soit une progression légèrement inférieure à celle constatée entre 2009 et 2010.
 
@@ -224,7 +214,6 @@ En outre, cette dépense est de nature fondamentalement différente des autres d
 [^5]: 5 Décret n°2011-1897 du 19 décembre 2011.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La direction du budget voit dans le déséquilibre démographique du régime de retraite des fonctionnaires de l’Etat un motif de proximité entre ces contributions « exceptionnelles » et les autres dépenses de la mission. Elle souligne par ailleurs que, dans le passé, au-delà de l’ajustement des taux de contribution employeur, des modulations de versement des soultes de France Télécom et de la Poste et la mobilisation du solde cumulé du CAS ont déjà contribué à l’équilibrage du financement des pensions.
 
@@ -235,7 +224,6 @@ En tout état de cause, les paramètres susceptibles de conduire le Gouvernement
 [^6]: 6 Cette possibilité a été utilisée en 2009, le gouvernement ayant réduit le taux de contribution employeur des fonctionnaires civils de l’Etat sur les traitements du seul mois de décembre par décret n°2009-1599 du 18 décembre 2009. 7 La LFI pour 2012 prévoit déjà 250 M€ de crédits à ce titre sur le programme 195, visant à compenser d’emblée l’écart entre le taux de contribution employeur calculé au printemps 2011, qui s’appliquera tel quel en 2012, et le taux qui aurait équilibré le CAS Pensions en fonction des assiettes issues des ultimes arbitrages sur la masse salariale du PLF 2012.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 15 -->
 
 b) Le financement de la caisse de retraite des fonctionnaires de Mayotte : une solution mise en œuvre sur instruction du Ministre.
 
@@ -246,7 +234,6 @@ La mise en œuvre de cette solution pragmatique sous la forme d’une subvention
 Enfin, le statut de ces versements au regard des normes de dépenses est ambigu : comme substitut à des dépenses du CAS Pensions, 8 Instruction en date du 24 mars 2011. 9 L’instruction du ministre demandait la création, dans la nomenclature par destination du programme 195, d’une action dédiée.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 la part de dépense correspondante aurait dû être neutralisée au moins vis-à-vis de la norme « zéro valeur » (elle doublonne par ailleurs au sein de la norme « zéro volume » avec les cotisations des agents déjà intégrés qui ont donné lieu à dépense sur le titre 2 du budget de l’Etat) ; comme avance à la CNRACL, son statut devrait être lié aux modalités budgétaires de remboursement.
 
@@ -261,7 +248,6 @@ A grands traits cependant, il apparaît que les écarts d’exécution imputable
 Par ailleurs, la budgétisation initiale 2011 a dû faire une hypothèse forte sur la reprise du programme des cessions immobilières de la caisse des mines et le déblocage d’une situation conflictuelle au sein de la caisse, qui avait interrompu ce programme dès 2010. Cette hypothèse a d’ailleurs conduit l’autorité chargée du contrôle financier à émettre un avis favorable avec réserve sur le projet de BOP du programme 195. Si la solution à cette situation est intervenue trop tard pour permettre aux produits de cessions d’atteindre le niveau attendu en LFI, le montant de la subvention finalement versée par l’Etat n’a pas été ajusté au besoin de financement ainsi créé, ce qui appelle des observations d’un autre ordre (cf. III.B.3). Au total, sur 190 M€ de produits de cessions manquant par rapport aux hypothèses de budgétisation des LFI 2010 et 2011, seuls
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 17 -->
 
 40 M€ ont donné lieu à un ajustement de la subvention10. Ces décisions conduisent à limiter l’écart global observé sur les deux derniers exercices entre LFI et exécution. L’écart supplémentaire qui aurait résulté d’un ajustement, chaque année, de la subvention de l’Etat, n’aurait cependant pas été de nature à remettre en cause la qualité de la budgétisation initiale.
 
@@ -280,7 +266,6 @@ Les annulations portées sur les crédits de la mission par ce premier collectif
 [^10]: 10 Crédits ouverts en LFR 2010.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### C - Les dépenses de l’exercice
 
@@ -297,7 +282,6 @@ En valeur absolue, l’écart entre crédits initiaux et exécution imputable à
 Le dépassement aurait cependant pu être nettement plus élevé en 2011 si la subvention versée à la caisse des mines avait été ajustée au besoin de financement de la branche vieillesse, tenant compte de l’absence de produits de cessions immobilières sur cet exercice. La subvention finalement versée par l’Etat (1 223 M€) laisserait en effet un déficit de près de 70 M€ pour la branche vieillesse du régime au titre de
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 19 -->
 
 \2011. Pour la deuxième année consécutive l’Etat choisit ainsi de ne pas compenser le retard pris à partir de 2010 dans le programme des cessions immobilières. En 2010, le déficit induit, soit plus de 85 M€, recouvrait majoritairement les excédents cumulés sur 2008-2009 à la faveur du programme de cession (soit 73 M€). En 2011, le déficit induit a vocation à voir à court terme ses effets sur les fonds propres du régime compensés par les excédents qu’induiront en 2012 et 2013 les produits des cessions du parc immobilier résiduel. Ceux-ci sont évalués aujourd’hui à plus de 230 M€. Ils s’ajouteront aux subventions 2012 et 2013, calibrées dans le cadre du dernier budget triennal et de la LFI 2012 sur la base de produits annuels de cessions de respectivement 95 M€ et 0 M€.
 
@@ -314,7 +298,6 @@ La revalorisation des pensions au 1er avril de chaque année sur la base de la p
 [^11]: 11 Cette baisse résulte principalement de la réduction du niveau de la prestation de référence utilisée dans les calculs de compensation inter-régime, conséquence indirecte mais mécanique de la prise en charge d’une partie du coût du « minimum contributif » par le FSV.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUES A
 
@@ -335,7 +318,6 @@ Par ailleurs, au regard de la régularité de la gestion, les crédits ouverts e
 L’action 09 « contributions exceptionnelles au compte d’affectation spéciale Pensions » du programme 195, a fait l’objet d’un abondement de crédits par décret de transfert, à hauteur de 155,744 M€, en provenance des titres 2 de 22 programmes répartis sur 12 missions du budget général. Il a été complété par une ouverture de crédits en LFR de fin d’année à hauteur de 70 M€. Les raisons de ces abondements ont été exposées plus haut. L’existence de deux vecteurs, décret de transfert et LFR, résulte de la situation différenciée des différents programmes : ceux sur lesquels les moindres dépenses de contribution employeur au CAS Pensions n’avaient pas été déjà recyclées au sein du titre 2 ont fait l’objet du transfert, les autres ont été mis à contribution sur l’ensemble de leurs crédits dans le cadre global de la LFR de fin d’année.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 21 -->
 
 A cet égard, les dispositions du II de l’article 12 de la LOLF, encadrant les transferts de crédits, limitent ceux-ci aux cas où l’emploi des crédits transférés correspond à des actions des programmes d’origine. Ces dispositions renvoient donc à la destination des dépenses et non à leur nature. Or, la conservation de la nature de la dépense, soit ici des crédits de titre 2 destinés à alimenter le CAS Pensions, ne permet pas à elle seule de garantir la conservation de la destination de la dépense, déterminée par le libellé des actions des programmes d’origine. En l’occurrence, le versement de contributions exceptionnelles au CAS Pensions à partir du programme 195 ne correspond pas aux finalités des politiques publiques portées par les actions des programmes d’origine de ces transferts. De façon corollaire, les actions des programmes en question n’ont pas pour finalité de financer une politique publique relative aux pensions. Les transferts opérés par le décret n°2011-1897 du 19 décembre 2011 ne respectent donc pas la lettre de la LOLF. Les mouvements correspondant auraient dû être opérés soit en décret d’avance, si l’urgence le justifiait, soit en LFR.
 
@@ -350,7 +332,6 @@ Le rythme de la dépense en AE et en CP, au-delà des ajustements nécessaires e
 [^12]: 12 Ce dispositif a été partiellement étendu à la CRP-RATP en 2011 : un engagement équivalent à un trimestre a été réalisé en début d’année mais les versements mensuels se sont calés en montant sur les appels de fonds de la caisse.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 4 - L’imputation budgétaire des dépenses du programme 197
 
@@ -365,7 +346,6 @@ Si le dispositif de performance des programmes de la mission n’a pas évolué 
 [^13]: 13 Délai moyen de traitement des aides financières, coût des fonctions informatiques et RH, taux des restes à recouvrer « toutes branches ».
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 23 -->
 
 Il demeure toutefois que ces indicateurs sont relatifs à des enjeux budgétaires marginaux par rapport aux crédits de la mission : moins de 1,5 % pour les coûts de gestion et moins de 1 % pour le recouvrement des indus.
 
@@ -382,7 +362,6 @@ La nature particulière des crédits de la mission justifie aux yeux de l’admi
 [^14]: 14 A titre illustratif, l’explication portée au PAP 2012 de la baisse prévisible du niveau de l’indicateur représentatif de la mission concerne la mise en œuvre par l’ENIM d’une nouvelle application informatique. 15 Ils sont financés par une cotisation spécifique à la charge de la RATP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ## III - ANALYSES SPECIFIQUES
 
@@ -413,7 +392,6 @@ Le budget triennal 2009-2011 prévu par l’article 6 de la loi 2009-135 du 9 f�
 Les LFI 2010 puis 2011 ont tiré correctement les conséquences de la révision en profondeur de ces hypothèses. D’où une trajectoire plus dynamique que prévue. A contrario, l’effet d’une inflation nettement plus modérée que prévue en 2009 et, surtout, l’impact sur les volumes de départs en retraite 2009-2010 des réforme de 2008 sur les régimes spéciaux de la SNCF et de la RATP ont atténué, à partir de l’exercice 2010, d’une part l’écart entre lois de finances initiales et triennal et d’autre part l’écart entre l’exécution 2010 et le plafond correspondant du triennal. L’inversion de ces deux effets en 2011, avec un tassement des effets de la réforme sur l’évolution du rapport démographique du régime SNCF et une reprise relative de l’inflation, accroît en revanche l’écart entre le plafond du triennal et l’exécution, même sans tenir compte de la contribution « exceptionnelle » au CAS Pensions.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 25 -->
 
 <!-- tableau id=p025-t317 pages=25 -->
 - **Titre** : Explications des écarts à l'exécution du budget triennal 2009-2011
@@ -433,7 +411,6 @@ Enfin, l’exécution 2011 est marquée par l’apparition de besoins de finance
 Le réalisme de la budgétisation pluriannuelle présentée en février 2009 n’est pas davantage remis en cause par les évolutions des comportements de départ en retraite des agents relevant des régimes spéciaux dont l’ampleur était difficilement prévisible à la fin de l’année 2008, ni encore moins par les effets de l’inflation. En revanche, les hypothèses retenues pour l’évolution du taux de compensation spécifique vieillesse, sous forme d’une séquence très défavorable à la CNRACL, ressemblent plus à une position tactique de court terme de la part de l’Etat qu’à une prévision du scénario de moyen terme le plus probable. De la même manière, les hypothèses relatives au produit global des cessions immobilières du régime minier s’avèrent aujourd’hui surévaluées de plus de 10 %16.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Or, la programmation pluriannuelle accroît les exigences de réalisme des hypothèses retenues. En effet, la pause dans la baisse du taux de compensation spécifique, si elle peut « tenir » dans le cadre d’une budgétisation à un an (et ce fut le cas pour 2009), conduit en revanche nécessairement à une budgétisation irréaliste à moyen terme. De même, à quelques années du terme d’un programme de cessions immobilières, la budgétisation annuelle peut masquer un écart de valorisation globale du patrimoine. Ce n’est plus le cas quand l’horizon de la budgétisation pluriannuelle intègre le terme du programme.
 
@@ -446,7 +423,6 @@ Le deuxième budget triennal (2011-2013) est fondé sur des hypothèses plus ré
 Par rapport aux hypothèses sous-tendant le triennal 2011-2013, en matière d’évolution des ratios démographiques et d’inflation, les risques d’écart en exécution sont dès lors faibles, soit moins de 2 %, par rapport aux écarts constatés sur le 1er triennal. En revanche s’y ajoutent les risques de survenance d’évènements imprévus, dont certains ont d’ores et déjà impacté la dépense de l’année 2011 et des années suivantes : l’effet de la réduction des montants de compensation démographique généralisée s’accroît en base en 2012 et la nécessité d’équilibrer le financement de l’ex-CAMR demeure pour les années à venir. Sauf nouveaux évènements 16 Le cumul prévisionnel des produits de cession, à terme, atteint aujourd’hui un montant situé entre 850 et 900 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 27 -->
 
 non prévus, dans l’hypothèse notamment d’une éventuelle réforme des mécanismes de transfert de la compensation démographique généralisée, les dépenses de la mission excèdent ainsi déjà de 75 M€ les plafonds 2012 et 2013 du triennal. A ce montant s’ajoute l’effet, en base, de l’inflation 2011 supérieure aux prévisions, et d’une stabilisation du ratio démographique du régime de la SNCF, pour un surcoût annuel de près de 50 M€.
 
@@ -461,7 +437,6 @@ Cette situation illustre l’extrême degré de contrainte pesant sur les dépen
 La mission regroupe les crédits de l’Etat concourant au financement des dépenses de retraite de certains régimes spéciaux ou au financement de certains dispositifs de pré-retraite. S’agissant des régimes spéciaux, ce financement prend la forme d’une subvention d’équilibre finançant le solde annuel entre dépenses de pensions et autres recettes perçues par les organismes gestionnaires de ces régimes. Selon les régimes concernés, le financement de ce solde annuel par l’Etat constitue soit une obligation règlementaire (CPRP-SNCF, CRP-RATP) prévue explicitement, soit un objectif en pratique (ENIM, CANSSM). En tout état de cause, la mission comporte quasi-exclusivement des crédits de titre 6.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 1 -  L’évolution des dépenses repose tendanciellement sur les paramètres d’évolution démographique des régimes subventionnés et les paramètres de revalorisation des pensions mais peut être fortement perturbée par toute mesure portant sur
 
@@ -480,7 +455,6 @@ Sur un périmètre stabilisé de régimes subventionnés17, le montant de la dé
 [^17]: 17 tel n’a pas été le cas en 2011 avec le financement nouveau de la caisse de retraite des fonctionnaires de Mayotte.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 29 -->
 
 L’intervention d’autres paramètres, comme l’évolution des compensations démographiques inter-régimes ou encore la vente d’actifs immobiliers ou financiers, est par ailleurs de nature à perturber un peu plus l’exercice de budgétisation annuelle autour des tendances de long terme gouvernées par la démographie des régimes. Ces éléments sont illustrés ci-après (cf. III.B.3) par l’évolution comparée des besoins de financement effectifs et tendanciels et des subventions versées sur la période 2006-2011 pour les  trois principaux régimes financés par les crédits de la mission.
 
@@ -495,7 +469,6 @@ Dès lors, la Cour recommande que le volet JPE des PAP présente non seulement l
 La Cour relève par ailleurs le progrès que représentent les éléments fournis dans le RAP 2010 au titre de la justification au premier euro de la subvention versée à la CPRP-SNCF. Ils fournissent, en prévision initiale et en exécution la valeur des différents facteurs déterminant le besoin de subvention, y compris le socle de pensions 2009. La Cour invite l’administration à généraliser ces informations pour toutes les dépenses des programmes de la mission.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Enfin, la JPE des PAP ne donne pas d’information sur le bilan des régimes subventionnés, alors même que le calibrage des crédits inscrits peut intégrer des reprises sur les réserves des caisses. L’indication, pour les régimes concernés, de l’état des dettes et créances réciproques envers l’Etat ou du niveau des réserves ou de la situation nette pour la dernière année connue serait pourtant déterminante pour apprécier à la fois la budgétisation initiale et l’exécution des crédits de la mission. La Cour recommande d’améliorer le volet JPE en ce sens, en complément des nouveaux indicateurs de performance proposés ci-après (III.B.4).
 
@@ -510,7 +483,6 @@ Dans le premier cas, la dépense budgétaire annuelle doit correspondre au besoi
 [^18]: 18 Cf. article 9 de la loi de finances rectificative du 30 décembre 2008.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 31 -->
 
 ##### Evolution 2006-2011 du besoin de financement de la CPRP SNCF et
 
@@ -547,7 +519,6 @@ besoin de financement - corrigé de la modification comptable 2009 subvention ve
 Dans le second cas, la dépense budgétaire annuelle a pu être pilotée dans un simple objectif d’équilibrage pluriannuel de moyen terme. C’est particulièrement le cas pour la subvention au régime minier, qui n’a pas été ajustée en fonction des montants erratiques de produits de cessions immobilières enregistrés par la caisse ces dernières années. Ainsi, à un excédent 2008 ont succédé trois années de déficits, cumulant sur 2008-2011 un montant de près de 80 M€ que la direction du budget prévoit de résorber par des résultats 2012 et 2013 rendus excédentaires grâce à l’achèvement du programme de cessions. Pour autant, dans l’intervalle, aucune charge à payer ne sera constatée par l’Etat au titre du déficit cumulé. A ce titre, la position de l’administration, qui  considère que les exécutions 2010 et 2011 du programme 195 n’ont pas donné lieu à report de charge au motif que la subvention versée à la caisse des mines n’est pas une subvention d’équilibre, si elle est juridiquement fondée, fait l’impasse sur la nécessité en pratique pour l’Etat d’intervenir tôt ou tard pour restaurer la situation nette du régime. Du reste, la présentation de l’action 01 du programme 195 précise que « la participation de l’Etat au régime de retraite des mines […] prend la forme du versement d’une subvention d’équilibre à la CANSSM ». Ce point rejoint la recommandation de la Cour d’intégrer au volet JPE et au volet performance les éléments pertinents relatifs au bilan des organismes subventionnés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Evolution  2006-2011 du besoin de financement de la CANSSM et de la
 
@@ -584,7 +555,6 @@ Cette observation s’applique également, dans une moindre mesure, à la subven
 [^19]: 19 L’augmentation des taux courts entre 2010 et 2011, sur un encours d’emprunt accru par le déficit creusé en 2011, a déjà conduit à plus qu’un doublement des frais financiers supportés par la CANSSM, passés de 3,7 M€ en 2010 à 8,4 M€ en 2011.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 33 -->
 
 Evolution 2006-2011 du besoin de financement de l’ENIM et de la
 
@@ -621,7 +591,6 @@ Pourtant, les subventions versées à la CPRP-SNCF et la CRP-RATP répondent san
 S’agissant des subventions aux autres régimes, l’introduction de l’objectif de « contribuer à l’équilibre des régimes » permettrait de réorienter le volet performance vers le cœur des dépenses de la mission. La mise sous tension du volet performance de ces programmes supposerait dès lors d’associer à cet objectif un indicateur faisant figurer d’une part le résultat annuel du régime, ou une fourchette-cible pour ce résultat, et d’autre part un indicateur relatif à la situation nette des régimes en fin d’année et au niveau de leur trésorerie.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Un tel indicateur permettrait, en complément de l’éclairage en JPE sur la portée de la budgétisation annuelle au regard de la situation patrimoniale des régimes subventionnés, de bénéficier d’un suivi pluriannuel, rétrospectif et prospectif, de l’évolution des dettes/créances et des situations nettes. En revanche, limiter l’introduction de ces éléments au seul volet JPE, comme le propose la direction du budget, continuerait à faire échapper l’essentiel des crédits de la mission à la démarche de performance.
 
@@ -636,7 +605,6 @@ La question de l’évolution des dépenses de fonctionnement de l’ENIM est ai
 [^20]: 20 Ces baisses s’entendent hors coût ponctuel lié au déménagement du siège de l’ENIM à la Rochelle, soit notamment 2 M€ pris en charge par l’Etat en 2012 sur la subvention pour charges de service public.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 35 -->
 
 Sur l’actuel triennal, les réductions prévues équivalent à un rythme de diminution annuelle de 1,1  %.
 
@@ -657,7 +625,6 @@ mission Régimes sociaux et de retraites des dépenses relevant au premier chef 
 le volet JPE des PAP, en suggérant une présentation du détail de l’actualisation des paramètres retenues pour l’année en cours. A cet égard, le PAP 2012 présente bien une estimation mise à jour de la dépense de pensions 2011 de la caisse des mines, mais il s’agit du seul organisme, sur l’ensemble de ceux subventionnés par la mission, pour lequel cette avancée est faite. Les deux autres recommandations n’ont été suivies à ce jour d’aucun effet. La première, déjà plusieurs fois formulée par la Cour auparavant, concerne la mise en place d’objectifs et d’indicateurs relatifs à la capacité d’assurer effectivement l’équilibre des régimes subventionnés. La seconde concerne la clarification de la situation du responsable du programme 198, pour laquelle rien n’a changé.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### B - Récapitulatif des recommandations de la Cour
 
@@ -676,7 +643,6 @@ secteur de la pêche qui ont pris la forme de modification de barème des cotisa
 Enfin, la Cour invite le gouvernement à clarifier au plus vite les conditions de reprise par l’Etat et la CNRACL du service des pensions des anciens fonctionnaires de Mayotte.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 37 -->
 
 ## V - ANNEXE
 

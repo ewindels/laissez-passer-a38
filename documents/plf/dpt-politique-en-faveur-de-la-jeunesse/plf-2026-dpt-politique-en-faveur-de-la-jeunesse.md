@@ -137,7 +137,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -158,7 +157,6 @@ En quelques dizaines d’années, les conditions de passage de l’enfance à l�
 À partir de 2008, les conséquences de la crise économique et financière ont rendu plus aiguës les difficultés que rencontrent les jeunes dans la société française, aggravant leurs conditions d’accès à l’emploi, déjà dégradées. Les jeunes âgés de 18 à 29 ans connaissent ainsi une précarisation caractérisée par un taux de pauvreté de 17,5 % en 20233 (contre 15,4 % pour la population générale). Pour mémoire, le seuil de pauvreté correspond à 60 % du niveau de vie médian de la population, ce dernier étant fixé à 1 288 € par mois pour une personne seule en 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 Dans ce cadre, les aspirations et les revendications des jeunes concernent en priorité l’accès à un emploi stable, une information accessible sur leurs droits, des conditions de vie au moins aussi favorables que celles des générations précédentes, notamment à travers le logement, ainsi qu’une reconnaissance de leur valeur, de leurs capacités et de leur place de citoyens.
 
@@ -187,7 +185,6 @@ La mise en œuvre de la stratégie européenne pour la jeunesse 2019-2027 doit s
 En 2023, la Commission européenne a lancé une évaluation intermédiaire de sa stratégie en faveur de la jeunesse, ainsi que du programme Erasmus + et du Corps européen de solidarité afin d’évaluer leur efficacité globale ainsi que la performance, l’efficience, la pertinence, la cohérence et la valeur ajoutée européenne de la stratégie et de ces programmes. L’évaluation relative à la stratégie a été publiée le 11 avril 2024. L’évaluation concernant le programme du Corps européen de solidarité a été publiée le 1er avril 2025 et celle concernant Erasmus + en juillet 2025. Elles ont confirmé la valeur ajoutée de ces deux programmes. Le programme Erasmus + est l’un des outils européens clés pour développer la mobilité des jeunes et renforcer leur citoyenneté européenne. Selon une enquête Eurobaromètre réalisée en 2022 auprès de jeunes Européens de 15 à 30 ans que 15 % des répondants avaient participé à des études, à des formations ou à des apprentissages dans un autre pays de l’UE. Pour renforcer cette dynamique, une recommandation du Conseil de l’Union Européenne « L’Europe en mouvement -Des possibilités de mobilité à des fins d’éducation et de formation offertes à tous », adoptée le 13 mai 2024, vise à permettre à davantage de jeunes d’entreprendre des études, une formation ou un apprentissage non formel hors de leur pays d’origine, et fixe des objectifs ambitieux, notamment que 20 % des apprenants soient des personnes qui ont généralement moins d’opportunités d’étudier, de s’éduquer ou de se former à l’étranger. Par ailleurs, une recommandation du Conseil de l’Union Européenne du 22 avril 2013 a établi la garantie pour la jeunesse, qui était l’une des recommandations issues du dialogue de l’UE en faveur de la jeunesse.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Celle-ci a été remplacée en 2020, par la recommandation intitulée « Un pont vers l’emploi – Renforcer la garantie pour la jeunesse » a été adoptée le 30 octobre 2020. Cette nouvelle recommandation vise à garantir une solution pérenne pour chaque jeune, en privilégiant un retour dans le système d’éducation ou de formation chaque fois que cela est possible et en insistant sur la qualité de l’offre d’emploi ou de stage, et invite également à évaluer les compétences numériques de tous les jeunes « NEET » (ni en emploi, ni en éducation, ni en formation) afin de leur proposer « une formation préparatoire spécifique pour renforcer leurs compétences numériques ». En raison du prolongement des difficultés d’insertion professionnelle des jeunes au-delà de 25 ans, la tranche d’âge fixée en 2013 de 15-24 ans est portée à 15-29 ans, le taux de NEET étant plus élevé parmi les 25-29 ans que chez les 15-24 ans.
 
@@ -208,7 +205,6 @@ Dans le cadre du dialogue UE–Jeunesse, onze objectifs pour la jeunesse ont ét
 - Santé mentale et bien-être : atteindre un meilleur niveau de bien-être mental et mettre un terme à la stigmatisation des problèmes de santé mentale, en promouvant l’inclusion sociale de tous les jeunes ;
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 - Soutenir la jeunesse rurale : créer des conditions favorables à l’accomplissement des jeunes et de leur potentiel dans les zones rurales ;
 
@@ -237,7 +233,6 @@ Il est doté de deux commissions thématiques chargées respectivement de l’é
 Au niveau territorial, la loi « Égalité et Citoyenneté » du 27 janvier 2017 (article 54) a instauré la mise en place d’un processus annuel de « dialogue structuré territorial » entre les jeunes, les représentants de la société civile et les pouvoirs publics (État et collectivités locales). Le dialogue structuré territorial est une méthode visant à améliorer l’efficacité des politiques publiques en faveur de la jeunesse en incitant, dans les territoires, le dialogue avec les jeunes citoyens qui en sont les bénéficiaires directs et la société civile (notamment le monde associatif). Le dialogue porte sur les orientations stratégiques et transversales des politiques publiques en faveur de la jeunesse ainsi que sur la coordination de ces stratégies entre les différents niveaux territoriaux.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### LA POLITIQUE TRANSVERSALE JEUNESSE
 
@@ -254,7 +249,6 @@ En parallèle, l’engagement des jeunes en faveur de l’intérêt général co
 Depuis plusieurs années, le sport reste de loin le domaine d’implication privilégié des jeunes. 26 % indiquent donner régulièrement (au moins une fois par mois) de leur temps dans une association ou organisation dans ce domaine. Ils sont également nombreux à s’engager dans le domaine de la jeunesse et de l’éducation, dans les champs de la santé et la recherche médicale, de la culture et des loisirs et du domaine social et de la solidarité (respectivement 16 %)5. Cet investissement est un vecteur de citoyenneté fort et favorise le vivre-ensemble, de solidarité. Il permet également d’acquérir de nombreux savoir-être et compétences, qui sont de mieux en mieux reconnues et valorisées (notamment au sein des établissements d’enseignement supérieur).
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 Outre l’engagement bénévole, l’engagement des jeunes dans le cadre d’activités volontaires se développe également. Ainsi en 2024, 149 878 jeunes ont réalisé une mission d’engagement de service civique. Près de 1,4 millions de jeunes ont réalisé un service civique depuis son lancement en 2010. Il est déployé très largement sur l’ensemble du territoire et représente l’une des politiques de jeunesse qui n’est ni réparatrice, ni répressive. L’existence du service civique ne semble plus à justifier au regard du nombre de jeunes bénéficiaires et des retours très positifs qu’ils en font, notamment dans l’acquisition de compétences sociales, devenues essentielles aujourd’hui pour leur insertion sociale et professionnelle.
 
@@ -267,7 +261,6 @@ La Direction de la Jeunesse, de l’Éducation populaire et de la Vie associativ
 La DJEPVA a lancé au printemps 2024 une démarche de coordination interministérielle sur l’engagement, couvrant le volontariat, le bénévolat et les réserves citoyennes et opérationnelles. L’objectif est de permettre une meilleure connaissance entre les nombreux dispositifs publics d’engagement et de créer des synergies. L’ambition est in fine d’accroître le nombre d’engagés, notamment parmi les jeunes, et de renforcer l’adéquation entre les offres d’engagement et le profil des engagés. Dans le même temps, cette démarche interministérielle a permis de présenter aux partenaires un dispositif numérique piloté par la start-up d’État Engagement civique hébergée à la DJEPVA : l’API Engagement. Cette API permet de mettre en relation des annonceurs (c’est-à-dire des plateformes numériques qui proposent des offres de volontariat ou de bénévolat) et des diffuseurs (c’est-à-dire des plateformes de diffusion de ces offres, telles LinkedIn…), permettant ainsi d’amplifier la diffusion d’offres d’engagement. Au-delà, cette API permet de créer des parcours d’engagés et de suivre ces parcours. La DJEPVA propose actuellement cette API à davantage de partenaires publics. Le Fonds d’expérimentation pour la jeunesse (FEJ) est un laboratoire de l’innovation sociale au service des décideurs publics et des acteurs locaux des politiques publiques de jeunesse. Il a été créé par l’article 25 de la Loi du 1er décembre 2008 et a pour objet de soutenir des « expérimentations en faveur des jeunes et de leur engagement pour des causes d’intérêt général. Ce fonds est doté de contributions de l’État et de toute personne morale de droit public ou privé qui s’associent pour définir, financer et piloter un ou plusieurs programmes expérimentaux visant à favoriser la réussite scolaire des élèves, développer la mobilisation des jeunes au service de causes d’intérêt général et améliorer l’insertion sociale et professionnelle des jeunes de moins de vingt-cinq ans ». Depuis 2009, ce sont plus de 900 projets expérimentaux qui ont été soutenus et suivis par le FEJ dans le cadre de plus de 30 appels à projets thématiques nationaux. Les programmes d’expérimentation font l’objet d’une évaluation extérieure et indépendante en vue de produire des résultats scientifiques et des enseignements pour les politiques publiques.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2023, trois nouveaux appels à projets ont été lancés : le premier concernant la prévention et la lutte contre le décrochage scolaire et la lutte contre l’illettrisme et l’illectronisme des jeunes ultramarins, le deuxième concernant la promotion de l’égalité filles-garçons lors des temps péri et extra-scolaires, et le troisième en faveur de l’accompagnement des jeunes réalisant le Service national universel dans leur parcours d’engagement.
 
@@ -302,7 +295,6 @@ Les axes stratégiques retenus constituent les lignes de conduite de l’action 
 [^5]: [5] Baromètre DJEPVA sur la jeunesse 2023
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 #### RECAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -339,7 +331,6 @@ supérieur des différentes classes sociales
 OBJECTIF DPT-112 : Protéger les jeunes dans toutes leurs activités quotidiennes OBJECTIF DPT-111 : Promouvoir la santé et la qualité de vie au cours du parcours scolaire et universitaire
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -522,14 +513,12 @@ OBJECTIF DPT-112 : Protéger les jeunes dans toutes leurs activités quotidienne
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 #### AUTRES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
 P192 Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
@@ -550,7 +539,6 @@ P192 Recherche et enseignement supérieur en matière économique et industriell
 # AXE 1 : Agir pour les jeunes, leur ouverture au monde, au sport, à la culture et à l’engagement citoyen
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -565,7 +553,6 @@ Au regard de cette évolution de la société, le Gouvernement désire favoriser
 En 2024, 149 878 jeunes ont pu réaliser une mission au service de l’intérêt général dans le cadre du service civique. Les engagés sont en moyenne âgés de 21 ans, ce sont principalement des femmes (61,5 %) et 40,1 % des engagés disposent d’une formation de niveau Bac. 34,5 % se déclarent demandeurs d’emploi au moment de démarrer leur mission. Ils s’engagent principalement dans des missions relevant des thématiques de l’éducation pour tous (32,8 %), de la solidarité (25,6 %) et des sports (15,9 %).
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 Par ailleurs, au 18 juillet 2025, 175 000 jeunes ont fait un SNU et 59 000 ont réalisé une mission d’intérêt général. Le dispositif Classes et Lycées Engagés, destiné aux élèves des classes de Seconde et de 1re année de CAP, adossé à un séjour permet de mettre en œuvre concrètement les éléments constitutifs du « parcours citoyen », de mobiliser et construire des compétences en lien avec l’enseignement moral et civique (EMC). Il vise à faciliter et valoriser l’engagement des jeunes sur le temps scolaire et extra-scolaire, y compris lors de l’année de Première (mission d’intérêt général) et à l’issue des années lycée (bénévolat, service civique, réserves). Il permet également le renforcement liaison collège-lycée (avec l’intervention de lycéens ambassadeurs en collège).
 
@@ -590,7 +577,6 @@ Dans ce contexte, la DJEPVA a lancé au printemps 2024 une démarche de coordina
 L’impact de la mobilité internationale est également significatif sur le parcours des jeunes, comme le montrent nombre d’études nationales et internationales : renforcement des compétences linguistiques, autonomie et développement des capacités d’adaptation, estime de soi, (re)mobilisation dans un parcours d’insertion sociale et ouverture interculturelle en sont les principaux bénéfices. La participation à ces programmes, en permettant la rencontre d’autres cultures, contribue également à la cohésion sociale et au vivre-ensemble, et pour les programmes européens, au développement de la citoyenneté européenne.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Plusieurs initiatives et outils concourent à renforcer ainsi qu’à rendre plus lisible et accessible l’offre de mobilité et à l’adapter aux besoins des jeunes quels que soient leurs parcours scolaire ou professionnel. On peut citer le programme européen phare de soutien de la mobilité européenne Erasmus+2021/2027 (dont le budget s’élève à 26,2 milliards d’euros au niveau européen sur la période) qui présente quatre volets : éducation, formation, jeunesse et sports et le programme européen Corps européen de solidarité (CES) 2021-2027, dispositif d’engagement qui soutient des activités de solidarité et de volontariat (doté d’un budget spécifique au niveau européen de 1,009 milliard d’euros pour la période 2021-2027). L’évaluation à mi-parcours des deux programmes s’appuie notamment sur les évaluations nationales. Celle concernant le programme du Corps européen de solidarité a été publiée le 1er avril 2025 et celle concernant Erasmus + en juillet 2025. Elles ont confirmé la valeur ajoutée de ces deux programmes.
 
@@ -613,7 +599,6 @@ Plusieurs dispositifs ont été mis en œuvre dont les colos apprenantes. En 202
 - Culturel par la découverte de territoires et d’activités proposées dans le cadre sécurisé des accueils collectifs de mineurs.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 En dépit de certaines idées reçues, les jeunes ont une vie culturelle plus intense que les adultes. Par exemple, début 2025, 50 % des 15-24 ans ont fréquenté une bibliothèque ou une médiathèque, c’est le cas de 37 % de l’ensemble des personnes âgées de 15 ans et plus ; 77 % des 15-24 ans sont allés au cinéma et 53 % ont visité un musée ou une exposition. C’est le cas respectivement de 60 % et 39 % de l’ensemble des personnes âgées de 15 ans et plus4. Les vecteurs qu’ils utilisent pour l’accès à la culture ont cependant évolué et font aujourd’hui une grande part aux outils numériques. Leur consommation s’est modifiée, passant par un usage « à la demande » qui questionne les modes traditionnels de transmission de la culture.
 
@@ -632,7 +617,6 @@ L’engagement sportif, lui aussi, a évolué au sein du public jeune : l’âge
 [^6]: [6] Source : Recensement des licences et clubs, INJEP-MEDES
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -657,7 +641,6 @@ Le service civique à vocation à faire émerger une génération de citoyens en
 En 2024, le dispositif a mobilisé 149 878 jeunes. La loi de finances initiale pour 2025 avait confirmé l’objectif d’accueil de 150 000 volontaires en service civique. Suite au décret n° 2025-374 du 25 avril 2025 portant annulation de crédits et d’un gel complémentaire de crédits, le Gouvernement a notifié une cible revue à 135 000 jeunes L’objectif de mixité sociale assigné au service civique suppose de permettre aux jeunes, quel que soit leur niveau de qualification, de pouvoir vivre cette expérience d’engagement.
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 29 -->
 
 Pour rendre ce principe d’accessibilité effectif, l’Agence développe une stratégie de mobilisation des jeunes moins diplômés. Ainsi, la mission Sport, jeunesse et vie associative retient au nombre de ses indicateurs la mesure de la part des jeunes de 18 à 24 ans en mission de service civique au cours d’une année n étant sorti du système scolaire sans aucun diplôme.
 
@@ -702,7 +685,6 @@ Aussi bien en lycée d’enseignement général et technologique (LEGT) qu’en 
 Cette dynamique est soutenue par une série de dispositifs structurants. Le Conseil de la vie lycéenne favorise la participation des élèves à la vie de l’établissement. Les élections des délégués lycéens au conseil de la vie lycéenne et le fonctionnement de cette instance préparent les élèves aux enjeux d’une société démocratique. L’investissement des lycéens est également encouragé par des temps forts tels que les semaines de l’engagement, durant lesquelles les principaux bénéficiaires, les élèves de seconde nouvellement arrivés, prennent connaissance de leurs droits et devoirs, découvrent le fonctionnement des instances lycéennes ainsi que la vie de l’établissement. Des intervenants externes, comme des associations partenaires de l’école, participent à ces événements et invitent les élèves à l’engagement dans et hors du lycée. La semaine de la vie scolaire a lieu la sixième semaine suivant la rentrée scolaire, durant laquelle se déroulent les élections des représentants des parents d’élèves au conseil d’école et au conseil d’administration, ainsi que les élections aux conseils des délégués pour la vie lycéenne (CVL).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Elle s’inscrit dans une démarche de valorisation de la participation des acteurs au processus de décision dans un esprit démocratique. Enfin, une formation destinée aux élus lycéens, spécifique en inter-CVL (droits, devoirs, conduite de réunion, élaboration de projets et financements, etc.) est mise en œuvre au niveau académique ou départemental, sous la responsabilité du délégué académique à la vie lycéenne (DAVL).
 
@@ -752,7 +734,6 @@ Source des données : données issues du logiciel MOPATE restituées dans QLIKSE
 Mode de calcul : en fin de JDC, il est demandé aux jeunes de réagir à la question suivante : « La JDC a amélioré l’image que j’avais de la défense et des armées ? » : « d’accord ; plutôt d’accord ; plutôt pas d’accord ; pas d’accord ». Les réponses « tout à fait d’accord  » et « plutôt d’accord  » sont prises en compte au numérateur de l’indicateur. Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -801,7 +782,6 @@ Un taux inférieur à 100 % signifie que les jeunes en QPV sont sous-représent�
 Un taux supérieur à 100 % signifie que les jeunes en QPV sont surreprésentés dans les séjours SNU.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -830,7 +810,6 @@ La définition en est donnée dans le guide du programme européen Erasmus+ Jeun
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 Précisions méthodologiques
 
@@ -859,7 +838,6 @@ La direction générale de la création artistique (DGCA) veille par ailleurs à
 La loi du 7 juillet 2016 relative à la liberté de création, à l’architecture et au patrimoine marque une étape importante dans le développement de la politique en faveur de la création artistique. Rappelant à son article 1er le principe de liberté de création artistique, elle fixe pour la première fois un cadre législatif clair à la politique de labellisation qui structure le paysage culturel français.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La loi et ses textes d’application reconnaissent ainsi les institutions de référence nationale dans le domaine du spectacle vivant et des arts visuels (scènes nationales, centres dramatiques nationaux, centres chorégraphiques nationaux, centres de développement chorégraphique nationaux, fonds régionaux d’art contemporain, centres d’art contemporain d’intérêt national, pôles nationaux du cirque, centres nationaux des arts de la rue et de l’espace public, scènes de musiques actuelles, orchestres nationaux en région, opéras nationaux en région et centres nationaux de création musicale) en instaurant une procédure de labellisation pour ces structures qui s’attachent au quotidien à poursuivre des objectifs de développement et de renouvellement de la qualité et de la diversité artistiques, de démocratisation et de traitement équitable des territoires. Dans ce cadre, la politique de soutien aux scènes conventionnées d’intérêt national a été renforcée. Une mention « Art, Enfance, Jeunesse » est ainsi destinée à reconnaître et conforter les lieux qui accompagnent la production d’œuvres en faveur des enfants et des jeunes et leur diffusion auprès de ce public et leurs familles.
 
@@ -876,7 +854,6 @@ L’indicateur 2.1, donnant le ratio de comptes ouverts par la population éligi
 [^1]: [1] Périmètre pris en compte : musées nationaux relevant du P175 (opérateurs et SCN), monuments nationaux (ouverts à la visite gérés par le centre des monuments nationaux (CMN) et Domaine national de Chambord et Cité de l’Architecture et du Patrimoine (CAPA) Programme 361 : Transmission des savoirs et démocratisation de la culture Les contributions du programme 361 à la réalisation de l’objectif « Favoriser un accès équitable à la culture et encourager les pratiques artistiques et culturelles » sont mesurées par trois indicateurs, se déclinant de la manière suivante : l’indicateur 2.1 mesure le taux d’inscription au pass Culture, l’indicateur 2.2 mesure la part des enfants et des adolescents ayant bénéficié d’au moins une action d’éducation artistique et culturelle annuellement, et l’indicateur 2.3 mesure l’effort en faveur des territoires prioritaires.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 L’indicateur 2.2 mesure la part des enfants et des adolescents ayant bénéficié d’au moins une action d’éducation artistique et culturelle annuellement. La politique du ministère de la Culture en faveur de l’éducation artistique et culturelle (EAC) vise à renforcer la capacité d’intervention des structures artistiques et culturelles qu’il subventionne en matière d’action éducative et culturelle. Elle s’exerce dans le cadre d’un partenariat renforcé avec les collectivités territoriales. Il ne s’agit pas uniquement de la formation de futurs spectateurs ou amateurs d’art mais de la formation des enfants et des jeunes dans son acception la plus large, pendant comme en dehors du temps scolaire. Les résultats obtenus en termes d’éducation artistique et culturelle (EAC) ont pu être atteints et ne pourront être maintenus à l’avenir que grâce à un important travail de proximité (introduction d’un volet EAC dans les conventions avec les structures culturelles, travail de sensibilisation de ces structures) qui associe également les collectivités territoriales. Une grande majorité des actions menées en faveur de l’EAC sont réalisées en partenariat avec une ou plusieurs structures culturelles, qu’il s’agisse des musées (ateliers, visites scolaires, etc.), de théâtres, de scènes nationales, etc. L’enseignement de l’histoire des arts, notamment, désormais obligatoire à l’école primaire, au collège et au lycée, renforce le développement du partenariat entre établissements scolaires et structures culturelles. L’éducation artistique et culturelle trouve dans ce cadre désormais toute sa place à l’école. Enfin, l’indicateur 2.3 mesure l’effort en faveur des territoires prioritaires. Cet indicateur consiste à mesurer l’effort des DRAC en faveur des territoires prioritaires tels que définis par le Gouvernement et également l’effort en faveur des territoires listés par les DRAC elles-mêmes, c’est-à-dire les territoires ciblés comme prioritaires dans leur région. La définition des territoires prioritaires s’appuie sur :
 
@@ -905,7 +882,6 @@ L’indicateur 2.2 mesure la part des enfants et des adolescents ayant bénéfic
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -958,7 +934,6 @@ Concernant le spectacle vivant, l’augmentation significative pour 2024 s’exp
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 Précisions méthodologiques
 
@@ -989,7 +964,6 @@ I2 = somme des visites payantes et gratuites (collections permanentes, expositio
 En matière de fréquentation, le ministère a pour objectif de développer la fréquentation de ses institutions patrimoniales en recherchant la diversification de ses publics, en garantissant une place importante au jeune public et en améliorant constamment les conditions d’accueil et la qualité de la visite. Sa mesure s’effectue grâce à trois sous-indicateurs. Le premier sous-indicateur retenu mesure la fréquentation physique des institutions patrimoniales qui est particulièrement sensible à la conjoncture nationale et internationale. Compte tenu de la fréquentation observée au dernier trimestre 2024 et durant les premiers mois de l’année 2025, la cible pour 2026 reste inchangée. Si ce premier sous-indicateur mesure la fréquentation en valeur absolue, il convient également de l’analyser en valeur relative grâce à deux sous-indicateurs permettant de mesurer les pratiques culturelles des jeunes générations et l’impact des politiques de diversification qui leur sont destinées : mesures de gratuité, développement d’actions éducatives adaptées, dispensées par des professionnels de la médiation, développement d’outils d’information à destination des enseignants, etc. Le deuxième sous-indicateur mesure ainsi la part des moins de 18 ans dans la fréquentation totale et le troisième la part des 18-25 ans résidents de l’Union européenne dans la fréquentation totale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P361-155-17280
 
@@ -1028,7 +1002,6 @@ Cet indicateur présente une forte sensibilité car il permet le suivi de la mis
 Les cibles pour 2026 et suivantes ont été revues à la baisse afin de mieux correspondre à la réalité des politiques actuellement portées en propre par le ministère de la culture.
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 ### INDICATEUR P361-155-159
 
@@ -1077,7 +1050,6 @@ Le ministère des Sports, de la Jeunesse et de la Vie associative soutient activ
 L’organisation réussie des Jeux olympiques et paralympiques (JOP) en 2024, également année de la Grande cause nationale dédiée au sport, se conjugue avec l’ambition de laisser un héritage utile et durable pour faire de la France une nation sportive. L’objectif du programme « Sport » est de promouvoir et d’accompagner, dans un cadre sécurisé et de qualité, la pratique physique et sportive pour tous, à tout niveau et sur l’ensemble du territoire. La politique nationale du sport s’inscrit dans le cadre d’un partenariat étroit avec les collectivités territoriales, le mouvement sportif, les associations et le monde économique. Le ministère s’appuie sur son réseau de services régionaux et départementaux (DRAJES/SDJES), d’établissements (INSEP, écoles nationales et CREPS) et de directeurs techniques nationaux et conseillers techniques sportifs qui exercent leurs missions auprès des fédérations sportives.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cette stratégie volontariste, suivie depuis plusieurs années, se traduit par un appui humain, matériel et financier aux fédérations et aux clubs sportifs, avec pour objectif prioritaire de réduire les inégalités d’accès à la pratique sportive et de développer une pratique physique et sportive régulière, porteuse de valeurs (essentielles dans la « construction » des jeunes) et outil d’émancipation, de « mixité sociale » et de santé. Dans ce cadre, l’association sportive est un vecteur de lutte contre les déterminismes en constituant un espace de rencontres entre des individus que rien ne prédestinait à se côtoyer et en permettant à certains publics qui en sont éloignés d’accéder à des responsabilités. Le soutien financier aux fédérations et aux associations sportives ou socio-sportives est désormais assuré par l’Agence nationale du sport, créée en avril 2019. La convention d’objectifs passée entre l’État et l’Agence nationale du sport détermine les actions de cette politique en faveur de la pratique sportive des jeunes, fixe des objectifs et les moyens publics mis à sa disposition dans un cadre pluriannuel.
 
@@ -1116,7 +1088,6 @@ Enfin, et pour information, le nombre de licences annuelles pour 100 habitants s
 # AXE 2 : Réaffirmer la priorité à l’éducation, à l’orientation et à la formation
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -1137,7 +1108,6 @@ Au lycée général, depuis la rentrée 2023, les élèves qui ne choisissent pa
 Le travail en français et en mathématiques est renforcé dès la seconde afin de garantir la consolidation des savoirs fondamentaux.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 Depuis 2023, chaque lycée professionnel s’est doté d’un bureau des entreprises, permettant notamment de renforcer les partenariats et les interactions avec les acteurs économiques (rencontres, découverte des métiers, recherche de lieu d’accueil pour les stages, etc.) ainsi que de suivre le parcours professionnel et d’insertion des lycéens formés.
 
@@ -1168,7 +1138,6 @@ En France, en 2020, 10 millions de jeunes de moins de 20 ans grandissent dans le
 L’orientation des élèves est un facteur d’égalité des chances. La concertation sur l’orientation lancée en novembre 2024 a souligné les inégalités rencontrées par les élèves dans leur orientation scolaire en fonction de leur genre et de leur origine sociale ou géographique. Afin de combattre ces inégalités, le plan Avenir a pour ambition de faire de l’orientation un levier d’ascension sociale et d’épanouissement personnel. À la rentrée 2025, ce plan se met en place en engageant une transformation de l’accompagnement à l’orientation, pensé comme un processus continu de la classe de sixième à la classe de terminale.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le dispositif interministériel des Cordées de la réussite poursuit son déploiement pour faciliter l’accès et la réussite dans l’enseignement supérieur ainsi que l’insertion des jeunes. 162 259 élèves encordés étaient dénombrées durant l’année scolaire 2023-2024. En 2024-2025, l’objectif de 200 000 élèves bénéficiaires des Cordées a été maintenu.
 
@@ -1185,7 +1154,6 @@ Une dynamique interservices a été organisée par le directeur de la DJEPVA. El
 Parmi les actualités fortes du plan « 1 jeune 1 mentor » figure l’évaluation de ce plan, conduite par l’INJEP, dont le rapport de l’évaluation finale a été publié en juin 2025. Ce rapport comporte notamment 10 préconisations pour permettre une meilleure mise en œuvre du dispositif, qui ont pu être intégrée à la rédaction des nouvelles conventions 2025 et 2025-2027. Un processus de contrôle et d’évaluation du déploiement du mentorat par les structures a également été instauré. Les autres sujets d’actualité sont le développement du mentorat à destination des jeunes pris en charge par l’aide sociale à l’enfance et des jeunes en lycée professionnel.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1202,7 +1170,6 @@ L’objectif de réduire le retard à l’entrée au collège (indicateurs 5.1 e
 L’amélioration de l’inclusion scolaire des élèves en situation de handicap (indicateur 5.3) est notamment mesurée par la capacité de l’éducation nationale à répondre aux besoins spécifiques de scolarisation notifiés par les Commissions des droits et de l’autonomie des personnes handicapées (CDAPH), au sein des Maisons départementales des personnes handicapées (MDPH), en particulier pour les affectations dans un dispositif de scolarisation qui assure une prise en compte plus personnalisée des besoins de chacun de ces élèves, notamment les ULIS école (unité localisée pour l’inclusion scolaire) ou les unités pour les élèves présentant des troubles autistiques. La scolarisation au sein de l’école, en classe ou dans un dispositif à temps plein ou partiel, permet aussi aux autres élèves d’acquérir un regard positif sur la différence.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 Des pôles d’accès à la scolarité (PAS), avec des professionnels du secteur médico-social, sont expérimentés depuis la rentrée 2024. Dans chaque direction des services départementaux de l’éducation nationale (DSDEN), le service de l’école inclusive apporte des réponses aux questions des parents.
 
@@ -1252,7 +1219,6 @@ L’application du décret n° 2014-1377 du 18 novembre 2014 relatif au suivi et
 Depuis 2021 et encore en 2024, les résultats font état d’une augmentation du taux de retard à l’entrée en 6e, tous secteurs confondus. Le discours institutionnel sur le redoublement a évolué avec le décret n° 2018-119 du 20 février 2018. Avant 2018, seules les « ruptures dans les apprentissages » justifiaient un redoublement. Après 2018, un élève peut redoubler s’il ne progresse pas malgré l’accompagnement pédagogique. L’avis de l’IEN, auparavant obligatoire, est désormais consultatif, le conseil des maîtres proposant le redoublement aux parents qui ont la possibilité d’un recours.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Afin de rehausser le niveau d’exigence et d’ambition pour tous les élèves, l’accompagnement pédagogique et les modalités du redoublement évoluent du fait de la publication du décret n° 2024-228 du 16 mars 2024 relatif à l’accompagnement pédagogique des élèves et au redoublement. Ce décret précise les modalités de prise en charge des élèves identifiés en difficulté, la nécessaire participation des élèves aux dispositifs d’accompagnement ainsi que les modalités relatives au redoublement. Des dispositifs d’accompagnement pédagogique spécifiques pendant le temps scolaire ainsi que dans le cadre des stages de réussite sont proposés durant l’année scolaire aux élèves rencontrant des difficultés importantes d’apprentissage. Dans le cas où ces dispositifs ne permettent pas de pallier les difficultés, l’équipe pédagogique peut décider du redoublement. L’avis de l’IEN est obligatoire en cas de second redoublement ou de situation de handicap. Le dialogue avec la famille est privilégié, sans que son avis sur la décision finale ne soit requis. La famille a un droit de recours auprès de la commission départementale d’appel comme prévu précédemment. Il est important de souligner que cette réglementation ne conduit pas nécessairement à une augmentation du nombre de redoublements. Les élèves concernés bénéficieront d’un soutien intensif et ciblé, augmentant ainsi leurs chances de réussir sans avoir à redoubler. Il s’agit aussi de permettre à tout élève de réussir sa scolarité suite à un redoublement en évitant d’accumuler des difficultés d’apprentissage non résolues pendant son parcours.
 
@@ -1289,7 +1255,6 @@ Cet indicateur apprécie globalement la fluidité des parcours scolaires en éco
 La proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard a connu une baisse continue et progressive entre 2018 et 2020 (5,3 % en 2018, 4,5 % en 2019 et 3,8 % en 2020). La réalisation 2021 a fait état d’une hausse de cette proportion (+0,3 point entre les années 2020 et 2021). Si la réalisation 2022 a confirmé cette hausse (+0,5 point par rapport à l’année 2021), l’année 2023 (-0,9 point soit 3,7 %) montre un retour à la tendance structurelle à la baisse initiée en 2018. La réalisation de l’année 2024 (3,6 %) confirme cette tendance. Il apparaît réaliste de maintenir une cible optimiste de 2 % pour l’année 2027.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 Le maintien et le renforcement des actions et des dispositifs d’accompagnement, ainsi que la mise en place des conseils académiques de savoirs fondamentaux et des évaluations nationales de CM1 à la rentrée 2023 visant à prévenir les difficultés scolaires, devraient continuer à contribuer à réduire le retard scolaire dans les prochaines années.
 
@@ -1335,7 +1300,6 @@ Cet indicateur, issu de l’enquête « Postes » de la DGESCO auprès des servi
 Le nombre d’élèves en situation de handicap scolarisés en milieu ordinaire, dans le premier et le second degrés publics et privés, a plus que doublé depuis 2012. À la rentrée 2024, 247 076 élèves en situation de handicap étaient scolarisés dans le 1er degré dont 90,6 % d’élèves scolarisés dans le public.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les élèves orientés dans les unités localisées pour l’inclusion scolaire (ULIS), dont le handicap ne permet pas d’envisager une scolarisation individuelle continue dans une classe ordinaire, nécessitent un enseignement adapté dans le cadre de regroupements.
 
@@ -1352,7 +1316,6 @@ L’enseignement du second degré doit permettre à chaque élève de développe
 Afin que tous les élèves puissent maîtriser les savoirs fondamentaux, le déploiement au collège d’un enseignement explicite, structuré et progressif, s’appuie sur des repères annuels de progression et des attendus de fin d’année en français et en mathématiques. La pratique quotidienne de la lecture doit se poursuivre jusqu’au cycle 4 (cycle des approfondissements correspondant aux classes de 5e, 4e et 3e) pour tous les élèves. Depuis la rentrée 2024, des groupes de besoins sont constitués pour les niveaux 6e et 5e, afin de permettre aux enseignants d’adapter plus efficacement leur action pédagogique et de faire davantage progresser tous les élèves. Le domaine des langages pour penser et communiquer permet l’accès à des savoirs et à une culture rendant possible l’exercice de l’esprit critique, l’insertion sociale et professionnelle. C’est pourquoi la maîtrise des compétences de ce domaine fait l’objet d’un suivi et d’une évaluation à la fin de l’école primaire et du collège, sur la base des indicateurs suivants : « proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e  » (6.1 et 6.2) et « Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB » (6.3 et 6.4). Pour permettre aux équipes pédagogiques d’identifier le niveau de maîtrise de leurs élèves et d’adapter leur pédagogie en fonction de leurs besoins, des évaluations nationales sont organisées en 6e et en 4e, ainsi qu’en seconde professionnelle et en première année de CAP. Depuis la rentrée 2024, les établissements peuvent également organiser l’évaluation des acquis des élèves en 5e et en 3e. Afin de mieux accompagner les élèves, renforcer leurs acquis et favoriser leur autonomie, le dispositif Devoirs faits est obligatoire pour tous les élèves de 6e depuis la rentrée 2023 et reste largement déployé au bénéfice des élèves du cycle 4. Près de 60 % des collégiens en REP+ et de 50 % en REP en bénéficient.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 L’accompagnement pédagogique des élèves, leur suivi par des évaluations régulières, revêt en effet une importance particulière en éducation prioritaire (EP), afin de réduire les écarts de performance « EP-hors EP », en termes de fluidité des parcours au collège et de réussite au DNB (indicateur 6.5). Pour consolider le diplôme national du brevet et sanctionner plus fidèlement la maîtrise des compétences, les correctifs académiques ont été supprimés dès la session 2024 et ses conditions d’obtention ont été modifiées pour la session 2025.
 
@@ -1361,7 +1324,6 @@ Au lycée, les élèves de CAP et de Baccalauréat professionnel bénéficient d
 Le renforcement de l’accompagnement personnalisé à l’orientation, avec la mise en place d’heures dédiées dans l’emploi du temps des élèves, de la classe de 4e à la terminale, la Découverte des métiers dès la classe de 5e depuis la rentrée 2023 et le stage de 2de, obligatoire pour tous les élèves de la voie générale et technologique depuis juin 2024, doivent permettre à chaque élève d’élaborer de façon progressive son projet d’orientation. La réforme du lycée général et technologique, avec un baccalauréat rénové depuis la session 2021, y contribue, les lycéens effectuant des choix de spécialités adaptés à leur projet dans l’enseignement supérieur, qu’ils peuvent affiner entre les classes de première et de terminale. Dans la voie professionnelle, des mesures renforcées sont mises en place pour accompagner les lycéens dans l’identification d’entreprises d’accueil, avec notamment la création d’un bureau des entreprises dans chaque lycée professionnel. Les périodes de formation en milieu professionnel donnent désormais lieu au versement par l’État d’une allocation. La lutte contre le décrochage scolaire reste une priorité. Le maintien en formation est encouragé en permettant aux candidats qui échouent à l’examen du baccalauréat de rester scolarisés dans leur établissement d’origine et, depuis la session 2018, de conserver le bénéfice de leurs notes en cas de changement de série ou de spécialité. Le droit au retour en formation initiale conduit en outre à proposer des solutions diversifiées aux jeunes souhaitant reprendre des études. Depuis la rentrée 2020, cet accompagnement s’inscrit dans le cadre de la mise en œuvre de l’obligation de formation des jeunes de 16 à 18 ans. Trois indicateurs de la mission de l’enseignement scolaire mesurent la performance globale de l’objectif « conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants ». D’une part, l’évolution des taux d’accès au diplôme préparé, par les élèves ou apprentis inscrits en première année d’un cycle de formation, ainsi que la proportion d’une classe d’âge accédant au baccalauréat (près de 80 % en 2022 et 2023). D’autre part, la proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et ne poursuivant ni études ni formation (7,6 % en 2022, contre 9,8 % en 2013).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Enfin l’amélioration de l’inclusion scolaire des élèves en situation de handicap (indicateurs 6.7 et 6.8) est notamment appréciée par la capacité de l’institution à répondre aux besoins spécifiques de scolarisation notifiés par les Commissions des droits et de l’autonomie des personnes handicapées (CDAPH), au sein des Maisons départementales des personnes handicapées (MDPH), en particulier pour les affectations en unités localisées pour l’inclusion scolaire (ULIS collège ou ULIS lycée). Ces unités, qui sont parties intégrantes de l’établissement, permettent une scolarisation à temps partiel en classe ordinaire. La création de nouvelles ULIS se poursuit dans le second degré, car les parcours scolaires des élèves en situation de handicap s’allongent et se diversifient. Des pôles d’accès à la scolarité (PAS), avec des professionnels du secteur médico-social, sont expérimentés depuis la rentrée 2024. Dans chaque direction des services départementaux de l’éducation nationale (DSDEN), le service de l’école inclusive apporte des réponses aux questions des parents. Une commission départementale spécifique d’affectation est chargée de proposer une affectation aux élèves sans solution de scolarisation.
 
@@ -1414,7 +1376,6 @@ Les sous-indicateurs « pour information » donnent des indications sur le pourc
 La version 2026 du socle commun de connaissances, de compétences et de culture mettra encore davantage l’accent sur l’importance des apprentissages fondamentaux de français et de mathématiques. Les évaluations nationales portent sur ces deux domaines essentiels. Depuis la rentrée 2024, elles sont positionnées à chaque niveau de l’école élémentaire, ainsi qu’en classe de 6e et de 4e, ce qui permet aux professeurs de mieux suivre les élèves tout au long de leur scolarité et d’ajuster leurs interventions pédagogiques au plus près des besoins dans le cadre d’un pilotage académique assuré par le Conseil académique des savoirs fondamentaux (CASF).
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 Les évaluations précédentes ont mis en évidence d’importants écarts entre les filles et les garçons et entre les élèves scolarisés hors éducation prioritaire et ceux scolarisés en éducation prioritaire (EP). Ces écarts ont confirmé le besoin de promouvoir l’égalité entre les filles et les garçons, ainsi que de poursuivre le renforcement de l’apprentissage des fondamentaux, en s’appuyant notamment sur les CASF. Pour prolonger les actions engagées dans le premier degré et portées par le programme 140 « Enseignement scolaire public du premier degré », aux groupes de besoins en français et en mathématiques pour les élèves de 6e et de 5e mis en place depuis la rentrée 2024, s’ajoute la formalisation d’une stratégie de réussite dans chaque collège pour les élèves de 4e et de 3e à compter de la rentrée 2025. Le dispositif « Devoirs faits », obligatoire en classe de 6e, permet aussi de donner davantage d’autonomie aux élèves et ainsi de réduire les inégalités face aux apprentissages. Enfin, les dispositifs « Vacances apprenantes » et « École ouverte » permettent aux élèves de profiter d’un programme de renforcement scolaire, de consolider leurs apprentissages ainsi que de bénéficier d’activités culturelles et sportives encadrées par des professionnels. Tous ces dispositifs concourent à la consolidation des acquis, tout particulièrement en français et en mathématiques, et permettent aux jeunes d’être accompagnés vers la réussite. C’est pourquoi les cibles 2026 à 2028 sont volontaristes et traduisent l’ambition d’élévation générale du niveau des élèves, mais aussi la réduction des écarts entre les filles et les garçons et entre les élèves scolarisés en éducation prioritaire et ceux scolarisés hors éducation prioritaire.
 
@@ -1452,7 +1413,6 @@ Les sous-indicateurs « pour information » donnent des indications sur le pourc
 Cet indicateur est construit à partir des évaluations nationales annuelles en français et en mathématiques se déroulant en début d’année scolaire de 6e. Ces évaluations nationales standardisées permettent de rendre compte de la maîtrise des élèves du socle commun de connaissances, de compétences et de culture à la sortie de l’école élémentaire et d’assurer la continuité école-collège.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les résultats restitués portent sur les domaines « résolution de problèmes » en mathématiques et « fluence » en français, pour l’ensemble des élèves puis sont déclinés selon le genre. Il apparaît que les performances des élèves de l’enseignement privé sous contrat à la sortie de l’école primaire se sont améliorées depuis 2022 dans le domaine « fluence » : la proportion d’élèves en ayant une maîtrise suffisante est passée de 68,40 % en 2023 à 70,70 % en 2024.
 
@@ -1505,7 +1465,6 @@ Les sous-indicateurs « pour information » donnent des indications sur le pourc
 Le diplôme national du brevet (DNB) évalue les connaissances et les compétences acquises à la fin du collège. Son obtention dépend de la maîtrise du socle commun de connaissances, de compétences et de culture (par le biais du contrôle continu) et des résultats obtenus aux épreuves de l’examen final (comportant 5 épreuves : français, mathématiques, histoire-géographie et enseignement moral et civique, sciences, et oral). Jusqu’à présent, la répartition entre contrôle continu et épreuves finales était strictement équilibrée (50 % et 50 %). À partir de la session 2026, les épreuves finales pèseront davantage (60 %) que le contrôle continu (40 %) et ce dernier sera calculé à partir des notes réelles obtenues par les élèves tout au long de l’année (plutôt qu’à partir d’une échelle de compétences structurée en 4 niveaux). De plus, depuis la session 2024, les correctifs académiques sont supprimés. Alors que les taux de réussite au DNB entre 2023 et 2024 montraient une baisse marquée (-3,4 points) due à la suppression des correctifs académiques, les résultats provisoires de la session 2025 font apparaître une stabilisation des résultats (-0,1 point entre les résultats provisoires 2024 et 2025). La réussite des filles reste plus importante que celle des garçons, tant en série générale qu’en série professionnelle, l’écart étant moins important dans ce second cas. Néanmoins, la mise en œuvre du « choc des savoirs » aura un impact positif sur les résultats du DNB à partir de la session 2027, avec la mise en place à la rentrée 2024 de groupes de besoins en classe de 6e et 5e et à la rentrée 2025 la formalisation d’une stratégie de réussite dans chaque collège en classe de 4e et de 3e, et devrait ainsi nettement améliorer le taux d’élèves obtenant une note supérieure ou égale à 10/20 en français et en mathématiques.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 C’est pourquoi les cibles affichées pour les trois années à venir sont volontaristes et traduisent une trajectoire ambitieuse pour les élèves.
 
@@ -1570,7 +1529,6 @@ Parmi les dispositifs d’accompagnement déployés dans le second degré à par
 Pour toutes ces raisons, les prévisions établies jusqu’en 2028 sont ambitieuses malgré le fait que les résultats des élèves de l’enseignement privé sous contrat aux épreuves de mathématiques et de français du DNB soient en baisse entre les années 2023 et 2024 et que la proportion d’élèves ayant eu la moyenne en français ait diminué d’environ deux points quand celle de ceux ayant eu la moyenne en mathématiques a diminué de près de 5 points. On note que l’écart entre les résultats des filles et ceux des garçons ne s’amoindrit pas en français mais se resserre en mathématiques.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La révision du mode de notation aux épreuves du DNB qui interviendra à compter de la session de juin 2026 permettra de mieux rendre compte de l’acquisition des compétences du socle commun par les élèves et d’affiner cette analyse.
 
@@ -1616,7 +1574,6 @@ Le diplôme national du brevet (DNB) comporte deux séries : la série général
 Entre 2023 et 2024, la baisse du taux de réussite au DNB est plus marquée en Rep et en Rep+ que hors éducation prioritaire (EP), ainsi l’écart entre EP et hors EP se creuse, ce qui démontre que l’origine sociale pèse toujours sur la réussite au DNB. Les leviers d’action en faveur de la réduction de cet écart existent, tant sur le plan pédagogique que sur celui des conditions de travail et d’apprentissage. Le dispositif « accueil élargi de 8h à 18h » mis en place dans les collèges de l’éducation prioritaire constitue une valeur ajoutée pédagogique et éducative certaine pour les élèves volontaires au regard de l’offre riche d’activités périscolaires proposée, notamment par les personnels de l’éducation nationale, à laquelle s’ajoute l’ensemble des mesures en faveur de la stabilité des équipes pédagogiques et éducatives. Par ailleurs, le développement du nombre de cités éducatives et d’internats d’excellence, la richesse des formations dispensées en collège en éducation prioritaire et l’automatisation de l’étude du droit à bourse ou encore les mesures en faveur de la mixité sociale, contribuent à tenir la promesse républicaine de cohésion des territoires.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 Le renforcement et la mise en place de ces différents dispositifs justifient les cibles de diminution des écarts observés entre les élèves scolarisés en éducation prioritaire et ceux scolarisés hors éducation prioritaire.
 
@@ -1664,7 +1621,6 @@ Cet indicateur est renseigné par l’enquête « Postes » de la DGESCO auprès
 L’accueil des élèves en situation de handicap dans les EPLE est en augmentation continue. Les unités localisées pour l’inclusion scolaire (ULIS) offrent aux élèves qui y sont accueillis une organisation pédagogique et des enseignements adaptés, et permettent la mise en œuvre de leur projet personnalisé de scolarisation. Elles sont parties intégrantes de l’établissement scolaire dans lequel elles sont implantées. Les créations régulières d’ULIS répondent au besoin croissant de continuité des parcours des élèves en situation de handicap afin de leur permettre d’accéder à un diplôme ou une attestation de compétences.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le nombre de notifications d’affectation en ULIS par les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) est en augmentation significative et continue depuis plusieurs années (+6,2 % en 2024 par rapport à 2023) et, par voie de conséquence, la proportion d’élèves en situation de handicap également. Il est à noter un facteur qui tend à réduire les places disponibles pour les élèves avec une notification ULIS et complique l’anticipation des besoins lors de la préparation de la carte scolaire : sont également scolarisés en ULIS des élèves qui devraient relever d’une scolarisation en établissement médico-social ou des élèves dont la notification a expiré dans l’attente du renouvellement des droits. Ceci explique la difficulté de couverture des notifications d’affectation en ULIS.
 
@@ -1700,7 +1656,6 @@ Mode de calcul  :
 Les taux de couverture des notifications d’affectation en unités localisées pour l’inclusion scolaire (ULIS) écoles et en ULIS des commissions des droits et de l’autonomie des personnes handicapées (CDAPH) sont calculés à partir d’une enquête en ligne DEPP – DGESCO sur la scolarisation des élèves handicapés, renseignée par les enseignants référents de ces élèves. Cette enquête est arrêtée au 15 novembre de l’année n.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 Le nombre de notifications d’affectation en ULIS école ou en ULIS est donné pour information, de manière à pouvoir interpréter l’évolution du taux de couverture ; il est disponible en janvier n+1 pour l’année scolaire n/n+1.
 
@@ -1723,7 +1678,6 @@ Le renforcement de l’école inclusive incite à des cibles ambitieuses mais r�
 L’enseignement scolaire et l’enseignement supérieur portent conjointement l’objectif de conduire au moins 50 % d’une classe d’âge à un diplôme de l’enseignement supérieur, sur la base du principe de continuité « bac-3 / bac+3 ».Le lycée général et technologique, dont la réforme a été engagée à la rentrée 2019, permet aux lycéens d’affiner progressivement leurs choix d’orientation à partir de la classe de première, parmi un ensemble de spécialités, notamment pour améliorer leur réussite dans l’enseignement supérieur. La préparation de l’épreuve terminale orale du baccalauréat général ou technologique permet aussi à l’élève d’acquérir une compétence importante pour réussir ses études.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La réforme de la voie professionnelle pour assurer aux lycéens professionnels le parcours qui leur convient le mieux organise dorénavant l’année de terminale en lien avec le projet de l’élève. Pour ceux qui envisagent une insertion dans l’emploi dès l’obtention du diplôme, un stage de six semaines est ajouté ; ce dernier stage de l’année ayant vocation à favoriser une insertion directe dans l’emploi. Pour ceux qui souhaitent poursuivre leurs études après le diplôme, ils suivent six semaines de cours intensifs d’enseignements généraux et professionnels adaptés pour leur permettre d’acquérir les compétences nécessaires à la réussite dans l’enseignement supérieur Par ailleurs, l’accompagnement à l’orientation a été renforcé avec la mise en place d’heures dédiées dans l’emploi du temps des élèves : au lycée général et technologique, 54 heures à titre indicatif sont prévues chaque année ; au lycée professionnel, un horaire global de 265 heures sur trois années pour l’accompagnement personnalisé des élèves inclut leur accompagnement à l’orientation.
 
@@ -1752,7 +1706,6 @@ Ces politiques s’enrichissent d’outils mis à disposition des proviseurs dep
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 Précisions méthodologiques
 
@@ -1791,7 +1744,6 @@ Dès la rentrée scolaire 2025, la mise en œuvre du « Plan Avenir » amplifie 
 Le « taux de poursuite d’études des nouveaux bacheliers » dans l’enseignement supérieur est resté stable entre 2023 et 2024. Le « taux de poursuite dans les quatre filières de l’enseignement supérieur des nouveaux bacheliers issus de familles appartenant à des PCS défavorisées » marque en 2024 un arrêt dans sa progression. L’obligation de formation pour les jeunes de 16 à 18 ans et le développement des dispositifs d’accompagnement à l’orientation soutiennent la trajectoire volontariste retenue. La « proportion d’élèves de familles appartenant aux PCS défavorisées parmi les élèves de CPGE », en baisse depuis 2020, progresse de 0,7 points entre 2023 et 2024. Les enjeux d’égalité des chances et l’intensification du dispositif des « Cordées de la réussite » invitent à un ciblage volontariste. Après une progression continue depuis 2018, le taux de poursuite des bacheliers professionnels vers une STS diminue en 2024. Le soutien à la poursuite d’études organisé en terminale depuis la rentrée 2024 dans le cadre de la réforme du lycée professionnel et les dispositions d’accompagnement à l’orientation du « Plan Avenir » contribueront à renforcer le taux d’accès vers les STS. Le « taux de poursuite des bacheliers technologiques vers un BUT » progresse de 0,5 point en 2024. Le renforcement de l’information sur l’orientation permettra de mieux accompagner les bacheliers technologiques vers les BUT particulièrement adapté à la poursuite de leur formation.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR MRA-586-2816
 
@@ -1836,7 +1788,6 @@ Afin de favoriser l’obtention d’un diplôme de l’enseignement supérieur e
 - la loi du 8 mars 2018 est fondée sur deux piliers : orientation progressive des lycéens et accompagnement à la réussite par les établissements, notamment en licence, en aval. Mis en œuvre pour la rentrée 2018, son premier volet se caractérise par la refonte complète du processus d’entrée dans l’enseignement supérieur avec la mise en place de la plateforme nationale de préinscription dans l’enseignement supérieur Parcoursup. Le second volet se déploie en 2018 et 2019 avec deux textes de référence : l’arrêté sur le cadre national des formations de 2014 (revu et publié le 30 juillet 2018) et l’arrêté du 30 juillet 2018 relatif au diplôme national de licence, qui crée les dispositifs d’accompagnement (contrat pédagogique, directeur d’études, etc.) ;
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 - le décret du 8 février 2024 relatif aux modalités d’admission dans une section de techniciens supérieurs ou dans une section de techniciens supérieurs agricoles et portant modification du code de l’éducation et du code rural et de la pêche maritime généralise l’expérimentation conduite de 2017 à 2023 et prévoit que l’admission des bacheliers professionnels dans une section de techniciens supérieurs fait l’objet d’un examen prioritaire. Les candidatures des bacheliers professionnels ayant reçu un avis positif du chef d’établissement pour la poursuite d’études en section de techniciens supérieurs doivent être classées par les commissions d’admission en section de techniciens supérieurs. C’est sur la base de ces éléments, complétés par la volonté d’amélioration des réorientations, que les cibles 2025, 2026 et 2027 ont été fixées.
 
@@ -1885,7 +1836,6 @@ La part des néo-bacheliers inscrits en L1 ayant obtenu 60 ECTS à l’issue de 
 La réussite en 1er cycle commence dès le processus d’orientation en lycée. La loi ORE a ainsi prévu de faciliter l’accès des bacheliers là où ils ont le plus de chance de réussir, c’est-à-dire :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - en BTS pour les bacheliers professionnels ;
 
@@ -1902,7 +1852,6 @@ Les mesures d’accompagnement personnalisées (« oui-si », tutorats, séminai
 # AXE 3 : Favoriser l'emploi et l'insertion professionnelle
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -1925,7 +1874,6 @@ Plus précisément, elles assurent des fonctions d’accueil, d’information et
 Les missions locales déploient une gamme d’outils diversifiés au service d’un parcours de formation et d’insertion des jeunes. Leur mobilisation répond à la situation du jeune telle qu’elle a été préalablement évaluée par les conseillers dans le cadre d’un diagnostic (besoins de formations, apprentissage, E2C, EPIDE, etc.). Elles mobilisent en outre des moyens qui leur sont propres, notamment en matière d’accompagnement, et qui sont adaptés à la situation particulière des jeunes éloignés du marché du travail.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 A ce titre, le contrat d’engagement jeune (CEJ) et le PACEA constituent les cadres contractuels de l’accompagnement des jeunes mis en œuvre par les missions locales, en application de l’article L. 5131-4 du code du travail. On comptabilise plus d’un million de jeunes accompagnés en 2024.
 
@@ -1944,7 +1892,6 @@ S’agissant d’accompagnement et d’insertion durable dans l’emploi, le pub
 Par ailleurs, les Écoles de la deuxième chance (E2C) et l’établissement pour l’insertion dans l’emploi (EPIDE) ont pour mission d’accueillir des jeunes sans diplôme ni qualification professionnelle, dans un parcours visant la construction d’un projet d’insertion sociale et professionnelle.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Des efforts considérables ont également été menés en faveur de l’apprentissage qui constitue une voie complémentaire à la voie de la formation professionnelle sous statut scolaire.
 
@@ -1961,7 +1908,6 @@ Depuis septembre 2020, l’instauration de l’obligation de formation pour tous
 A compter de septembre 2025, le dispositif AvenirPro est généralisé et fusionné avec « Ambition Emploi » qui constitue désormais une seconde phase du dispositif, dénommée « AvenirPro+ ». Il permet à chaque élève en dernière année de lycée professionnel (CAP et baccalauréat professionnel), ou préparant un Brevet des Métiers d’Art (BMA) ou un Diplôme de Technicien des Métiers du Spectacle (DTMS), souhaitant s’insérer sur le marché du travail après son diplôme, de bénéficier des services d’accompagnement de France Travail ou d’une mission locale. L’accompagnement a d’abord lieu tout au long de la période scolaire, par France Travail et les missions locales. Il peut, dans un second temps, se prolonger durant quatre mois à partir de la rentrée scolaire suivante pour les élèves sans solution.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 Enfin, la loi du 18 décembre 2023 pour le plein emploi a conduit à la mise en place de nouvelles gouvernances nationale et territoriale pour intensifier la coopération des acteurs du réseau pour l’emploi au sein duquel le réseau des missions locales tient une place importante. En outre, le Comité national pour l’emploi et les comités territoriaux pour l’emploi ont vocation à réunir de manière transverse les acteurs travaillant pour l’emploi des jeunes.
 
@@ -1972,7 +1918,6 @@ L’organisme référent vers lequel est orienté le jeune a ensuite la charge d
 En vue de renforcer la coordination entre les acteurs et la fluidité des parcours, la loi prévoit par ailleurs la mise en place d’un patrimoine commun aux membres du réseau pour l’emploi, portant sur les critères d’orientation, des outils d’accompagnement comme le diagnostic, des référentiels métiers, ainsi que l’interopérabilité des systèmes d’information et des services numériques. L’année 2026 sera consacrée à la poursuite de la mise en œuvre opérationnelle de cette réforme.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1993,7 +1938,6 @@ Les jeunes qui sortent du lycée et ne poursuivent pas d’études doivent être
 L’enseignement agricole vise à former chaque année de plus en plus de futurs professionnels de l’agriculture de l’agroalimentaire et des services à la personne en territoire rural pour contribuer notamment au renouvellement des générations en agriculture. Avec de bons taux de réussite aux examens, les apprenants de l’enseignement agricole bénéficient du cadre pédagogique et institutionnel de l’enseignement agricole et connaissent de taux d’insertion professionnelle supérieurs à ceux de l’éducation nationale. Ces résultats particulièrement satisfaisants confirment que plus le niveau de diplôme est élevé, meilleure est l’insertion professionnelle.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 ### INDICATEUR P141-336-17291
 
@@ -2031,7 +1975,6 @@ Le taux d’emploi des sortants d’un niveau de formation donné est le ratio e
 L’indicateur « Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé » s’appuie sur le dispositif « InserJeunes », qui permet de rendre compte de l’insertion professionnelle des sortants de formation professionnelle en lycée. Outre les taux d’emploi après la sortie de formation, ce dispositif « InserJeunes » permet aux jeunes de mieux préparer leur projet de formation, en mettant à disposition pour chaque établissement - sous réserve d’effectifs suffisants - des indicateurs relatifs aux taux de poursuite d’études, d’interruption en cours de formation et à la valeur ajoutée de l’établissement sur le taux d’emploi.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les résultats agrégés d’InserJeunes témoignent du caractère déterminant du niveau d’études et de l’obtention d’un diplôme sur l’insertion professionnelle. Ainsi, les élèves ayant préparé un bac professionnel, qu’ils l’aient obtenu ou non, ont un taux d’emploi supérieur à ceux sortant de CAP.
 
@@ -2073,7 +2016,6 @@ Lecture : réalisation 2025 correspond au taux d’emploi 6 mois après leur sor
 Source des données : DARES-DEPP-InserJeunes. L’indicateur se base sur le dispositif InserJeunes qui permet de rendre compte de l’insertion professionnelle des sortants de formation professionnelle en lycée ou en apprentissage. Par l’appariement de fichiers de suivi des scolarités et des Déclarations Sociales Nominatives, il permet de déterminer si les élèves inscrits en année terminale d’une formation professionnelle sont sortis du système éducatif ou s’ils poursuivent leurs études, que ce soit en apprentissage ou en voie scolaire, dans le secondaire ou le supérieur en France.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 Sont considérés comme sortants les élèves qui ne sont plus inscrits en formation l’année suivante. Puis, pour les sortants, il permet de déterminer s’ils occupent un emploi salarié 6 mois après la sortie (CDI, fonctionnaires, CDD, contrat de professionnalisation, autres (stage, service civique, intermittence).
 
@@ -2100,7 +2042,6 @@ La formation diplômante, s’appuyant sur le savoir-faire des établissements d
 Depuis la crise sanitaire et le développement de ressources numériques, la formation touche un public plus large.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les établissements de l’enseignement supérieur agricole sont organisés autour de trois formations principales dites « cursus de référence » préparant aux diplômes d’ingénieur agronome, de docteur vétérinaire et de paysagiste (DEP).
 
@@ -2123,7 +2064,6 @@ Chaque année, il réalise une enquête sur le devenir des diplômés trois ans 
 - 85 % pour les arts visuels ;
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 - 95 % pour le spectacle vivant, le cinéma et l’audiovisuel.
 
@@ -2165,7 +2105,6 @@ Source des données :
 - Source docteurs : l’enquête IPDOC 2019 du SIES/MESR interroge tous les docteurs diplômés d’une école doctorale française en 2016 (établissements d’enseignement supérieur de France métropolitaine + DOM + TOM).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Mode de calcul :
 
@@ -2206,7 +2145,6 @@ Tous ces sous-indicateurs sont sensibles à la conjoncture économique. Les jeun
 Les cibles sont fixées en cohérence avec l’ambition d’améliorer les résultats d’insertion professionnelle des jeunes diplômés, mais avec prudence néanmoins s’agissant d’un indicateur très sensible aux aléas de la conjoncture économique. Si la crise sanitaire liée à la Covid-19 a créé une situation d’incertitude exceptionnelle et a nourri l’anticipation d’une détérioration du marché du travail justifiant un effort sans précédent de la part du Gouvernement (mesures d’urgence, puis plan de relance, d’une part, plan « 1 jeune 1solution », d’autre part), de nombreux secteurs économiques sont en phase de recrutement. Cet engagement gouvernemental sans précèdent, conjugué à des situations de tensions fortes sur certains métiers, permet d’anticiper une insertion professionnelle meilleure que les années précédentes.
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 L’inflation et le contexte mondial conduisent toutefois à une approche prudentielle même si le très fort développement de l’apprentissage dans l’enseignement supérieur contribue également à l’amélioration continue de l’insertion professionnelle à tous les niveaux, du BTS au master. Par ailleurs, l’indicateur d’insertion professionnelle des diplômés de BTS est affecté par le changement de la source de données (abandon des enquêtes insertion dans la vie active -IVA IPA et passage à Inserjeunes), qui entraîne une rupture de la série de données et un décalage de la date d’observation. Néanmoins, la conjoncture économique très favorable sur le niveau de technicien ainsi que le fort développement de l’alternance en BTS devraient contribuer à l’amélioration de l’insertion des diplômés de BTS à 24 mois.
 
@@ -2242,7 +2180,6 @@ Les diplômés élèves-fonctionnaires sont exclus du calcul.
 Les formations de l’enseignement supérieur agronomique, vétérinaire et de paysage sont reconnues et attractives grâce à leurs excellents taux d’insertion professionnelle et les places obtenues dans les classements thématiques internationaux. Les taux nets d’emploi, 24 mois après la diplomation, dépassent les 95 %. Les cibles pour les prochaines années visent à stabiliser et consolider ces taux d’insertion.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P192-675-11582
 
@@ -2298,7 +2235,6 @@ Le calcul est le suivant :
 - au dénominateur : nombre de diplômés (n-3) ayant un emploi + nombre de diplômés (n-3) en recherche d’emploi + les diplômés se trouvant dans d’autres situations.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 Sont donc laissés hors du dénominateur les diplômés (n-3) en formation au moment de l’enquête ou ayant obtenu en second diplôme entre 2021 et 2024.
 
@@ -2329,7 +2265,6 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel 
 La stratégie de développement de l’apprentissage s’est également appuyée sur la généralisation d’une aide à l’embauche d’un apprenti dans le cadre du plan « 1 jeune 1 solution ». Cette aide était initialement d’un montant de 5 000 euros maximum pour l’embauche d’un mineur et de 8 000 euros maximum pour un majeur, versée uniquement pour la 1ere année de contrat et pour tous les diplômes et les titres à finalités professionnelles de niveau inférieur ou égal au niveau 7.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’objectif du Gouvernement était de faciliter la prise en charge du montant des salaires des apprentis, notamment dans les entreprises les plus petites.
 
@@ -2356,7 +2291,6 @@ Précisions méthodologiques
 Source des données : InserJeunes, système d’information réalisé par la Direction de l’évaluation, de la prospective et de la performance (Depp) du ministère chargé de l’éducation nationale et par la Direction de l’animation de la recherche et des études statistiques (Dares) du ministère chargé du travail. InserJeunes mesure l’insertion des apprentis (ayant suivi une formation professionnelle de niveau CAP à bac+2, y compris agricole, dispensée dans un Organisme de Formation par Apprentissage (OFA)) et des lycéens professionnels après leur sortie d’études. InserJeunes couvre l’ensemble du l’emploi salarié en France dans le secteur privé et public à l’exception de certains emplois salariés agricoles et des emplois salariés relevant de particuliers employeurs. L’emploi non salarié, ou à l’étranger, n’est pas couvert.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 Mode de calcul :
 
@@ -2383,7 +2317,6 @@ Les taux d’insertion dans l’emploi des apprentis des niveaux CAP à BTS sont
 Des travaux sont également en cours pour élargir ces indicateurs aux niveaux 6 et 7 de l’enseignement supérieur qui sont d’ores et déjà publiés au niveau des établissements pour les licences et les masters.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P103-933-17018
 
@@ -2423,7 +2356,6 @@ Afin de favoriser le développement de l’apprentissage tout en conciliant l’
 Si l’apprentissage s’est fortement développé dans l’enseignement supérieur (61 % des apprentis préparent un diplôme ou un titre à finalité professionnelle de niveau 5 ou supérieur en 2024 contre 39 % en 2018), les premiers niveaux de formation ont également profité, dans une moindre mesure, de cette augmentation (le nombre d’entrées en contrat d’apprentissage pour préparer un diplôme ou titre de niveaux 3 et 4 progresse de 77 % entre 2018 et 2024 passant de 195 500 à 345 500). Les études montrent que pour les niveaux bac et infra-bac, la plus-value de l’apprentissage reste la plus forte en termes d’insertion professionnelle. Ainsi, la cible optimiste de 2025 à 2028 de la part d’apprentis sur ces niveaux s’explique par une politique volontariste de ciblage des premiers niveaux de qualification et par le développement de l’orientation dès le collège vers l’apprentissage.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 ### OBJECTIF DPT-107 Promouvoir l'accès des jeunes à l'emploi par des parcours d'accompagnement adaptés
 
@@ -2448,7 +2380,6 @@ Les contrats aidés, qu’ils soient ouverts à l’ensemble des publics ou rés
 Insertion par l’activité économique : En 2024, 66 059 jeunes de moins de 26 ans rencontrant des difficultés ont été accompagnés en parcours d’insertion au sein d’une structure d’insertion par l’activité économique, en vue d’acquérir des compétences et préparer leur sortie vers l’emploi grâce à l’accompagnement socio-professionnel mis en œuvre par la structure. Ils représentaient ainsi 22 % des 300 269 personnes en parcours IAE.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P102-903-14814
 
@@ -2498,7 +2429,6 @@ Deux différences méthodologiques importantes par rapport à l’indicateur pr�
 S’agissant du contrat d’engagement jeune et du PACEA, aucune cible n’est définie. Ces deux dispositifs interviennent en complémentarité au bénéfice de l’accompagnement des jeunes vers l’emploi. Le principe du contrat d’engagement jeune réside dans l’accompagnement intensif de jeunes très éloignés de l’emploi en vue de favoriser leur insertion professionnelle durable et donc in fine leur accès à l’emploi, quand le PACEA permet une modalité plus souple de mise en œuvre. La fixation de cibles nécessite au préalable un certain recul, dans un contexte de mise en œuvre de la réforme pour le plein emploi, et de profonde rénovation des étapes d’inscription, d’orientation et d’accompagnement des demandeurs d’emploi.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 ### INDICATEUR P102-903-2341
 
@@ -2541,7 +2471,6 @@ Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes 
 Point d’attention : Les données de « réalisation » affichées chaque année correspondent aux données de l’année N-1. Cette modification a pour but de tenir compte du calendrier des PAP/RAP et de mettre fin aux problèmes de disponibilité de la donnée.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -2579,7 +2508,6 @@ Note : Sorties prises en compte : salariés restés plus de 3 mois (ACI/EI) ou p
 Les taux de présence en emploi et en emploi durable sont plus élevés dans les entreprises de travail temporaire (ETTI) et les associations intermédiaires (AI) que dans les entreprises d’insertion (EI) et les ateliers et chantiers d’insertion (ACI). Ces structures emploient des publics moins éloignés de l’emploi et souvent plus autonomes.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 L’étude publiée par la DARES en janvier 2024, intitulée « Quelle situation professionnelle après un parcours en insertion par l’activité économique ? », tend à confirmer cet effet. L’étude met en évidence que 6 mois après être sortis en parcours d’IAE en 2021, 45 % des bénéficiaires sont en emploi, chiffre en augmentation et s’expliquant a priori plutôt par l’amélioration de la conjoncture du marché du travail que par des variations dans le profil des bénéficiaires ou par les caractéristiques de leurs parcours d’insertion. Elle montre également des taux plus élevés pour les sortants d’AI et d’ETTI que pour ceux d’EI et d’ACI. Si une partie de cet écart peut s’expliquer par le profil des bénéficiaires (les ACI et les EI employant une part plus importante d’anciens demandeurs d’emploi de longue durée ou d’anciens bénéficiaires de minima sociaux) ou par le secteur d’activité (les AI sont par exemple davantage positionnées sur les métiers relevant de l’hôtellerie, du tourisme ou des services à la personne, associés à une meilleure insertion), le meilleur taux de présence en emploi des AI et ETTI s’observe y compris à caractéristiques observées de profil et métier équivalentes. L’écart qui subsiste peut s’expliquer par des différences de profil inobservables dans les données (mobilité, état de santé, littéracie…), par le fonctionnement même des différents types de structures (les structures d’AI et ETTI conduisant les bénéficiaires à travailler dans des établissements et/ou sur des missions proches du marché du travail conventionnel), ou encore par un potentiel effet stigmate du passage en IAE, moins puissant en intérim en raison d’une dimension « insertion » rendue moins visible par le fonctionnement intérimaire. Au regard des taux de présence en emploi dans les différents types de structures en 2023 et 2024, les cibles sont légèrement revues à la baisse en 2026 afin d’être rendues plus réalistes en tenant compte des moyens contraints, tout en restant ambitieuses et en augmentation par rapport à 2023, et, dans la plupart des cas, par rapport aux cibles 2024 telles que fixées par le PAP 2024. Elles sont revues à la hausse en 2027 et 2028 pour marquer l’ambition, partagée avec le secteur et travaillée dans le cadre des travaux de concertation qui se sont tenus en 2024 et 2025 d’amélioration de la qualité des parcours et d’accroissement de l’efficacité de l’accompagnement, tout en veillant au ciblage des publics les plus éloignés du marché du travail ainsi qu’au maintien du contact avec les entreprises hors IAE. La circulaire de 2026 relative au fond d’inclusion dans l’emploi pourra traduire ces orientations.
 
@@ -2588,7 +2516,6 @@ L’étude publiée par la DARES en janvier 2024, intitulée « Quelle situation
 # AXE 4 : Garantir une égalité des chances pour tous les jeunes
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -2609,7 +2536,6 @@ Annoncé en septembre 2023 et mise en place à partir de janvier 2024, le Pacte 
 - L’obligation de formation pour les jeunes de 16 à 18 ans, instaurée par la loi du 26 juillet 2019 pour une école de la confiance, est entrée en vigueur à la rentrée scolaire 2020. Elle était inscrite comme l’une des mesures de la stratégie nationale de prévention et de lutte contre la pauvreté (2018-2022) et se déploie désormais dans le cadre du Pacte des solidarités.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 Par ailleurs, dans le cadre des contrats locaux des solidarités signés en 2024 par l’État et les Conseils départementaux d’une part et les Métropoles d’autre part et qui se déploient jusqu’en 2027, sont soutenues, par des financements au titre du programme 304, des actions contribuant à prévenir et traiter le décrochage scolaire des adolescents entre 11 et 15 ans, ainsi que des actions visant à accompagner l’autonomie des jeunes (16 à 25 ans) en développant les modalités d’accueil de proximité, de repérage et d’aller vers les jeunes sans solution (renforcer le travail de rue en soutenant la prévention spécialisée, soutien des points d’accueil écoute jeunes) et en développant des actions de remobilisation pour inscrire les jeunes dans des parcours personnalisés (soutien des chantiers éducatifs et des séjours éducatifs).
 
@@ -2624,7 +2550,6 @@ En 2024, 46 % de jeunes ayant moins d’opportunité (JAMO) ont participé à un
 Par ailleurs, l’Office franco-allemand pour la Jeunesse pérennise et étend sa stratégie intitulée « Diversité et Participation » qui vise à diversifier le public de bénéficiaires en portant la part à au moins 20 % des jeunes ayant moins d’opportunités soutenus dans leur projet de mobilité. En 2024, cet objectif a été de nouveau atteint et dépassé avec 22,3 % des participants aux échanges. Enfin, l’Office franco-québécois pour la Jeunesse est également attentif à garantir une dimension inclusive dans ces programmes, et ce sont 30 % de jeunes ayant moins d’opportunité qui ont bénéficié en 2024 d’une mobilité vers le Québec ou un pays partenaire. La stratégie de prévention et de lutte contre la pauvreté fait de la fin des sorties sèches de l’Aide sociale à l’enfance, un objectif majeur. Le 14 février 2019, le référentiel « Accompagner les sorties de l’Aide sociale à l’enfance » a été remis par des jeunes, anciens de l’ASE, au Délégué interministériel à la prévention et la lutte contre la pauvreté et aux Secrétaires d’État auprès de la ministre des Solidarités et de la Santé. Ce référentiel est intégré dans la contractualisation avec les départements, autour de 4 axes : logement - ressources et accès aux droits - insertion sociale, professionnelle, formation et mobilité - santé, accès aux soins. Afin de mettre fin aux sorties « sèches » de l’ASE à la majorité du jeune, la loi du 7 février 2022 relative à la protection des enfants, dite loi « Taquet », garantit un accompagnement pour les jeunes de 18 à 21 ans qui ne bénéficient pas de ressources ou d’un soutien familial suffisant, lorsqu’ils ont été confiés à l’ASE avant leur majorité, y compris lorsqu’ils ne bénéficient plus d’aucune prise en charge par l’ASE. Le programme 304 finance ce dispositif à hauteur de 50 M€ en AE et CP inscrit au PLF 2025.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Elle prévoit que le contrat d’engagement jeune, mis en œuvre depuis le 1er mars 2022 par France Travail et les missions locales est systématiquement proposé à ces jeunes majeurs ainsi qu’aux mineurs émancipés qui ne bénéficient pas de ressources ou d’un soutien familial suffisants, dès lors qu’ils ont besoin d’un accompagnement et qu’ils remplissent les conditions d’accès à ce dispositif.
 
@@ -2643,7 +2568,6 @@ Aux côtés du mentorat, le dispositif « Parrainage vers et dans l’emploi » 
 Il vise ainsi à lutter contre toutes formes de discrimination, à renforcer la solidarité intergénérationnelle ainsi que l’engagement citoyen. Le parrainage est déployé au niveau régional par des structures associatives. En 2024, plus de 27 000 personnes, dont 72 % de jeunes de 18 à 25 ans, ont été accompagnées par 456 associations, dont 295 missions locales.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -2664,14 +2588,12 @@ Le ministère chargé de l’enseignement supérieur et de la recherche a mis en
 - La loi ORE a encouragé la mobilité étudiante concernant les licences. Les recteurs fixent des taux plafonds de candidats non-résidents dans le secteur de chaque formation non sélective en tension. L’objectif donné aux recteurs est d’encourager la mobilité en évitant les distorsions trop fortes entre académies. Les projets de mobilité des lycéens boursiers sont également soutenus via l’aide à la mobilité Parcoursup de 500 € mise en place via le réseau des œuvres universitaires pour ceux d’entre eux qui souhaitent s’inscrire dans une formation située hors de leur académie de résidence A titre complémentaire, elle peut être accordée aux candidats qui acceptent une proposition d’admission dans un établissement situé dans leur académie de résidence suite à l’examen de leur situation par la commission d’accès à l’enseignement supérieur lorsque l’attribution de l’aide permet, compte tenu de la situation du candidat, de faciliter l’inscription dans un établissement. Une politique volontariste de quotas de bacheliers professionnels pour l’accès aux sections de techniciens supérieurs (STS). La fixation de taux dans les formations STS et le nouveau dispositif qui consiste à suivre l’avis du conseil de classe du lycée d’origine pour les vœux en STS permet à ces candidats de figurer parmi les candidats classés dans ces STS, formations dans lesquelles ils réussissent le mieux. En 2024, les taux de bacheliers professionnels en STS s’applique à plus de 5 100 formations. Pour l’année 2024 : 91 129 bacheliers professionnels ont confirmé au moins un vœu en STS. 68 570 bacheliers professionnels ont reçu au moins une proposition en STS, soit 75,2 % d’entre eux. 37 839 bacheliers professionnels ont accepté une proposition d’admission en STS, soit 55,1 %. Par ailleurs, grâce à l’action engagée dans les établissements scolaires pour favoriser l’orientation des lycéens professionnels qui souhaitent poursuivre des études supérieures, on observe que parmi les 43 122 lycéens professionnels ayant bénéficié d’un avis positif pour la poursuite d’études supérieures en BTS de leur conseil de classe de Terminale, 93 % ont reçu une proposition d’admission en STS.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Concernant les bacheliers technologiques, la réforme des IUT avec la création des BUT en 2021, permet désormais de garantir un taux minimal moyen de 50 % de bacheliers technologiques dans chacun des IUT. Un taux minimal de 50 % de bacheliers technologiques apprécié à l’échelle de l’IUT a été fixé dans plus de 800 formations par les autorités académiques au terme d’une concertation avec les présidents d’université et directeurs d’IUT. Pour l’année 2024 : 82 875 bacheliers technologiques ont confirmé au moins un vœu en BUT, s ; 41 459 bacheliers technologiques ont reçu au moins une proposition en IUT (soit 50 % d’entre eux) et 21 408 bacheliers technologiques ont accepté une proposition d’admission en IUT (soit 51,6 %).
 
 L’accompagnement vers le supérieur. Les Cordées de la réussite visent à faire de l’accompagnement à l’orientation un réel levier d’égalité des chances. Destinées en priorité aux élèves scolarisés en éducation prioritaire ou dans les quartiers prioritaires politique de la ville (QPV), aux collégiens et lycéens de zone rurale et isolée et aux lycéens professionnels, elles ont pour objectif de lutter contre l’autocensure, de susciter l’ambition scolaire des élèves par un continuum d’accompagnement de la classe de 4e au lycée et jusqu’à l’enseignement supérieur. La loi du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 (LPR) permet aux établissements de l’enseignement supérieur de tenir compte de la participation aux cordées de la réussite dans les critères pris en compte pour l’examen des candidatures sur Parcoursup. Le dispositif Cordées de la réussite connait une croissance continue depuis 2020. Le nombre d’élèves bénéficiaires a doublé par rapport à 2019 : 162 000 élèves en 2024 contre 80 000 en 2019. Plus de 1 000 Cordées nouent un partenariat entre plus de 3 600 établissements scolaires (soit près de 30 % de l’ensemble des établissements publics et privés) et près de 850 établissements d’enseignement supérieur (les « Têtes de cordée »). Par ailleurs, près de 22 000 étudiants tuteurs se sont engagés dans une Cordée, l’accompagnement des élèves bénéficiaires par des étudiants jouant un rôle central dans le dispositif. Depuis la loi du 24 décembre 2020, concernant l’accès à l’enseignement supérieur, les lycéens de terminale candidats sur Parcoursup sont identifiés lorsqu’ils ont participé à une Cordée de la réussite. Ils étaient près de 36 000 en 2024, soit une progression de 10 % par rapport à la session 2023. 35,4 % d’entre eux étaient boursiers. Les formations présentes sur Parcoursup peuvent retenir cette participation parmi les critères d’analyse et de classement des dossiers (Article 37 de la loi de programmation de la recherche). En 2024, près de 40 % des formations sous statut étudiant ont pris en compte la participation à une Cordée de la réussite dans leur analyse des candidatures sur Parcoursup, soit presque 3 points de plus qu’en 2023. Parmi les lycéens qui ont participé à une Cordée de la réussite durant leur scolarité au lycée et qui ont souhaité en 2024 que cette caractéristique figure dans leur dossier, 95,6 % d’entre eux ont reçu une proposition et 84,2 % d’entre eux l’ont acceptée. Les candidats dont le parcours dans les Cordées de la réussite a été mentionné, avec leur accord, dans leur dossier disposent ainsi d’un taux de proposition d’admission sensiblement supérieur au reste de la population lycéenne de terminale : 92,8 %, soit +2,8 points d’écart.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 Dans le détail, ce gain est particulièrement important pour les lycéens issus de la voie professionnelle avec un écart positif de 6 points par rapport aux autres lycéens de cette voie n’ayant pas participé à une Cordée ou n’ayant pas signalé cette caractéristique dans leur dossier. Ce gain est également notable pour les lycéens de la voie technologique avec 3,7 points. Il est de +1,4 point pour les lycéens de la voie générale.
 
@@ -2708,7 +2630,6 @@ Les valeurs définitives ne sont disponibles pour une année n qu’à partir du
 Mode de calcul : pourcentage de jeunes suivant ou ayant suivi des études supérieures, parmi l’ensemble des jeunes âgés de 20-21 ans à la date de l’enquête dont le parent 1 relève de telle ou telle catégorie socioprofessionnelle (nomenclature INSEE). Si la PCS du parent 1 n’est pas codée, c’est la PCS du parent 2 qui est prise en compte, si celui-ci est en emploi.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -2741,7 +2662,6 @@ Depuis la loi du 24 décembre 2020 concernant l’accès à l’enseignement sup
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 Précisions méthodologiques
 
@@ -2762,7 +2682,6 @@ L’insertion scolaire et professionnelle des jeunes qui lui sont confiés est a
 Au-delà du dispositif d’insertion, des supports pédagogiques et éducatifs sont à la disposition de l’ensemble des professionnels de la DPJJ, quel que soit leur lieu d’exercice, pour conforter l’activité comme l’une des modalités essentielles à l’intervention éducative et s’adressant à l’ensemble du public pris en charge. L’organisation d’activités au sein des établissements et services permet en effet de médiatiser la relation éducative et de favoriser l’assimilation des codes sociaux et l’intégration dans la société.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’intervention de la DPJJ dans les parcours d’insertion des mineurs auprès desquels elle intervient, en complémentarité avec les acteurs de droit commun, permet ainsi de prévenir les ruptures et de garantir la continuité des parcours des mineurs .
 
@@ -2803,7 +2722,6 @@ Les situations d’insertion prises en compte concernent les jeunes scolarisés,
 TIG : travail d’intérêt général
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 TNR : travail non rémunéré
 
@@ -2828,7 +2746,6 @@ L’indicateur 14.1 mesure le taux d’insertion dans l’emploi des salariés a
 L’insertion professionnelle des jeunes représente un enjeu essentiel des politiques publiques menées par l’État dans les départements et collectivités d’outre-mer. L’objectif n° 2 du programme 138 vise à mesurer l’efficacité socio-économique des dispositifs mis en œuvre dans le cadre de l’action n° 2 « Aide à l’insertion et à la qualification professionnelle ». Deux acteurs principaux du programme sont mobilisés pour assurer l’insertion durable des jeunes sur le marché du travail : le service militaire adapté (SMA) et l’agence de l’outre-mer pour la mobilité (LADOM). L’action du SMA se caractérise par deux démarches complémentaires concourant à un même objectif, celui de la lutte contre l’exclusion du marché du travail des publics les plus éloignés de l’emploi :
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 \1. la première vise la délivrance d’une formation à caractère éducatif et citoyen, nécessaire à l’acquisition d’un référentiel de comportement favorable à l’inclusion sociale ;
 
@@ -2857,7 +2774,6 @@ Source des données  : L’indicateur était calculé à partir d’une enquête
 La part des contrats de professionnalisation débutants auprès de bénéficiaires de 26 ans ou plus augmente fortement depuis 2018 : ils représentent 53 % des nouveaux contrats en 2024 contre 21 % en 2018. Ce sont aussi les plus de 25 ans qui ont le meilleur taux dans l’emploi après leur formation. Les nouveaux contrats de professionnalisation sont en hausse auprès des certificats de qualification professionnelle (CQP) et les qualifications reconnues dans une convention collective nationale restent bien représentées démontrant l’intérêt de ce type de contrat pour l’acquisition de compétences centrées sur les besoins à court terme des entreprises. La hausse du nombre de nouveaux contrats de professionnalisation expérimentaux s’inscrit également dans cette dynamique, favorisant l’élaboration de parcours sur mesure, ils préparent notamment à des blocs de compétences (partie de certification inscrite au RNCP). Cette expérimentation a fait l’objet d’une reconduction jusqu’à la fin de l’année 2024. Les cibles définies pour les années 2026 à 2028 tiennent compte des caractéristiques du public de ce dispositif, souvent particulièrement éloigné de l’emploi, des tensions de recrutement persistant sur le marché de l’emploi. Les projections à 2028 sont assez identiques à celles de 2025.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 ### INDICATEUR P138-541-541
 
@@ -2906,7 +2822,6 @@ Les taux d’insertion du SMA sont logiquement et directement corrélés à la c
 La multiplicité d’évènements ayant un impact sur l’économie des territoires ultramarins en 2024 et 2025 (passage des cyclones Chido sur Mayotte et Garance sur La Réunion, épidémie de Chikungunya à La Réunion, émeutes de 2024 en Nouvelle-Calédonie), ainsi qu’une conjoncture économique structurellement baissière depuis 3 ans, ne permettent pas d’envisager à court terme un maintien du niveau de performance d’insertion (84 %). Maintenir malgré la conjoncture économique et le durcissement du marché de l’emploi un taux d’insertion à 80 % semble plus réaliste et constituerait une performance pour le SMA.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### Taux d’insertion des volontaires féminines du SMA :
 
@@ -2947,7 +2862,6 @@ Après avoir connu un bond en 2022 suite à la sortie de crise sanitaire liée �
 Le taux d’insertion 2024 des jeunes bénéficiaires féminines s’élève à 69,5 %, soit le niveau constaté en 2021, et stable au regard de 2023. Afin de prendre en compte cette évolution, il est proposé de rehausser les cibles pour 2025 à 2028.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 Un nouvel accord-cadre a été signé entre LADOM et France Travail le 25 avril 2024, dans le prolongement de la stratégie déclinée depuis 2022. Il marque la fin de la période transitoire de prescription partagée des formations en mobilité pour les demandeurs d’emploi ultramarins et intègre le recentrage des deux opérateurs sur leurs compétences respectives :
 
@@ -2962,7 +2876,6 @@ La mise en œuvre d’un partenariat aussi structurant pour les deux opérateurs
 # AXE 5 : Améliorer les conditions de vie
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -2977,7 +2890,6 @@ Par ailleurs, l’alcool reste, comme au collège, le produit le plus diffusé a
 Les politiques de santé en faveur des jeunes tendent à la prévention des conduites et comportements défavorables à la santé, mais aussi à un meilleur accès à l’information et au soutien et au renforcement de leurs compétences psychosociales (CPS) facteurs inhérents à cette prévention. Ces compétences psychosociales doivent se développer dès le plus jeune âge, et tout au long de la vie, grâce à un effort collectif. L’éducation nationale joue un rôle essentiel en la matière, notamment avec la mise en œuvre du parcours éducatif de santé et en contribuant activement au programme de réussite éducative dans les quartiers prioritaires de la politique de la ville, mais aussi en déployant des programmes probants et des interventions prometteuses financés par les ARS dans les établissements scolaires.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 L’instruction interministérielle de 2022 relative au développement des compétences psychosociales, chez les enfants et les jeunes, signée par neuf administrations, atteste de la volonté de déploiement plus large que les seuls domaines de la santé et de l’éducation, afin d’irriguer tous les temps de vie de l’enfant. La première feuille de route quinquennale de la DGESCO ambitionne d’accroître les connaissances et les attitudes favorables au développement des CPS auprès des professionnels qui agissent avec les jeunes. La DJEPVA s’inscrit également dans ces objectifs.
 
@@ -2990,7 +2902,6 @@ L’axe 1 de la stratégie nationale de santé 2018-2022 a mis en évidence la n
 Les couvertures vaccinales (CV) du vaccin contre les HPV ont ainsi augmenté sur l’ensemble de la cible vaccinale (11-14 ans) : +6,8 points en 1 an chez les filles et +13,1 points en 1 an chez les garçons. Compte tenu des résultats positifs de cette campagne, cette dernière est renouvelée pour l’année scolaire 2024-2025, en étant élargie aux adolescents en situation de handicap résidant et/ou scolarisés dans les établissements médico-sociaux.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La politique de santé de l’enfant doit faire l’objet d’une attention particulière compte tenu de ses effets de long terme sur le développement de l’enfant et sa réussite éducative. Elle doit couvrir l’ensemble des problématiques spécifiques aux différentes périodes du développement en se focalisant sur l’accompagnement des parents dès la période prénatale, l’amélioration du suivi de la santé globale de l’enfant dès sa naissance afin de repérer et dépister en vue d’une prise en charge rapide et adaptée le plus précocement possible, la prévention des violences et des maltraitances, l’accompagnement et l’insertion sociale des enfants en situation de handicap, l’accompagnement des enfants vulnérables en général, l’amélioration de la santé des étudiants, ou encore l’adaptation de l’offre de soins aux situations spécifiques des enfants. En définitive, il s’agit de favoriser l’éducation en santé dès le plus jeune âge, la prise en charge précoce et adaptée des pathologies et la prévention des risques spécifiques à l’enfance et à l’adolescence. La feuille de route 2024-2030 des Assises de la pédiatrie et santé de l’enfant présentée en mai 2024 identifie de nombreuses actions qui concourent à ces objectifs.
 
@@ -3009,7 +2920,6 @@ La politique de santé de l’enfant doit faire l’objet d’une attention part
 [^7]: [7] INJEP, Les chiffres clés de la jeunesse 2024
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -3030,7 +2940,6 @@ La santé des étudiants constitue une dimension importante de l’intégration 
 Les services de santé étudiante, au nombre de 63, dont 31 centres de santé, sont appelés à répondre aux besoins des étudiants en matière de santé et fondent leur action sur 3 axes : la prévention, l’accès aux soins de premier recours et la veille sanitaire. La réforme des SSE opérée en 2023 a permis de créer une offre socle commun et une offre territorialisée, propre à chaque SSE, pour répondre aux besoins spécifiques des étudiants sur un territoire donné. De plus, la réforme rend les SSE compétents pour les étudiants de leur territoire dont l’établissement a établi une convention (et non seulement ceux inscrits à l’université). Elle élargit leurs compétences réglementaires aux domaines de santé concernant particulièrement les étudiants. Les nouvelles missions des SSE concernent la santé mentale, la santé sexuelle, la prévention des addictions, le sport-santé et l’équilibre alimentaire. L’enquête 2024 relative à la mise en place de la réforme montre que la totalité des services proposent l’offre socle aux étudiants. En outre, certains services développent une offre spécifique à leur territoire en lien avec des besoins de santé spécifiques. Cette réforme des SSE a été assortie de moyens supplémentaires à hauteur de 8,2 M € en 2023 et augmentés à 9,49 M€ en 2024. Les 64 SSE portés par les universités ont augmenté leurs effectifs en faveur de la santé des étudiants en 2023 et 2024 créant une dynamique propice à l’appropriation des nouvelles missions. Afin d’accompagner la DGESIP du MESR accompagne cette dynamique par une animation spécifique et structurante dont le cadre est prévu par la circulaire de mars 2023 relative à la réforme des services de santé étudiante.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 231 subventionne également chaque année des associations qui mènent des actions de prévention en faveur des étudiants. En 2025, près de 3,3 M€ ont été alloués à des partenaires qui assurent des actions de communication et de prévention. Ce financement soutient, notamment, l’association Avenir Santé France qui oriente son action notamment sur la prévention des risques festifs, l’association Nightline qui propose une ligne d’écoute en santé mentale dédiée aux étudiants, l’association « Dites je suis là » sur la prévention du suicide ou encore la Fédération des associations générales étudiantes (FAGE) qui met en place des dispositifs pour promouvoir la santé mentale, physique et sexuelle des étudiants. Le comité national contre le bizutage bénéficie également d’un soutien depuis de nombreuses années pour ses actions de communication et de formation. Enfin, la MESR se mobilise depuis plusieurs années en faveur de la santé mentale des étudiants. D’une part, la « CNAé » qui est une ligne d’écoute destinée aux étudiants en situation de mal-être, a été ouverte via l’attribution d’un marché public financé entièrement sur le P231. Cette ligne téléphonique offre une écoute attentive par des professionnels qui permet d’orienter les étudiants selon leurs besoins.
 
@@ -3061,7 +2970,6 @@ Mode de calcul :
 Les deux premiers sous-indicateurs - seul le premier est ciblé -, sont établis en rapportant le nombre d’élèves dans leur 6e année ayant bénéficié d’une visite médicale par un médecin, à l’effectif des élèves dont l’âge se situe entre 5 et 6 ans, en distinguant les écoles en éducation prioritaire (EP) et hors EP. Cet âge correspond pour la plupart des élèves à la grande section de maternelle.
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 Le troisième sous-indicateur - le second ciblé -, est établi en rapportant le nombre d’élèves dans leur 12e année ayant bénéficié d’un dépistage par un infirmier de l’éducation nationale à l’effectif total des élèves entre 11 et 12 ans. Cet âge correspond pour la plupart des élèves à la classe de sixième.
 
@@ -3100,7 +3008,6 @@ Mode de calcul : les résultats de l’année n sont calculés par rapport à l�
 Nombre moyen de consultation en SSE par étudiant inscrit à l’université
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Numérateur (1)  : Nombre de rendez-vous réalisés durant l’année universitaire 2022/2023 (53 services sur 62)
 
@@ -3125,7 +3032,6 @@ En outre, 2024 a été marquée par la création d’un nouveau service à Avign
 Enfin, des mesures d’urgence mises en place pendant la crise sanitaire ont été maintenues, en particulier le dispositif « santé psy étudiant » qui permet de consulter un psychologue et qui propose depuis le 1er juillet 2024 jusqu’à 12 séances de consultation psychologique par année universitaire (au lieu de 8 comme c’était le cas précédemment). Plus de 120 000 étudiants ont pu en bénéficier.
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 ### OBJECTIF DPT-112 Protéger les jeunes dans toutes leurs activités quotidiennes
 
@@ -3144,7 +3050,6 @@ L’évolution du nombre de contrôles et d’évaluations effectués par les se
 Selon les données fournies par les synthèses des remontées des programme régionaux et interdépartementaux d’inspection, contrôle d’évaluation transmis par les délégations régionales académiques à la jeunesse, à l’engagement et aux sports, 4092 contrôles et évaluations d’ACM ont été réalisés entre le 1er septembre 2021 et le
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 31 août 2022 puis 4 725 entre le 1er septembre 2022 et le 31 août 2023. Malgré cette nouvelle tendance observée à la hausse en 2022-2023, le nombre de contrôle est passé de 9532 en 2012 à moins de 7000 en 2019 avec aujourd’hui, un nouveau pallier de moins de 5000 contrôles réalisés. Le nombre de contrôle a diminué ainsi de moitié entre 2014 et 2022. Dans ce contexte, afin de renforcer les moyens des services déconcentrés dans la réalisation de cette mission d’évaluation et de contrôle des ACM, 35.5 équivalents temps plein (ETP) sont créés en 2024. En outre, la DJEPVA accompagne les services déconcentrés afin d’améliorer la qualité du contrôle des ACM et soutenir ces activités, plus que jamais nécessaires à l’éducation et à l’épanouissement des enfants.
 
@@ -3163,7 +3068,6 @@ Ainsi, à compter de 2026 l’indicateur « taux d’appels traités par un éco
 Le taux d’appels transmis aux conseils départementaux : Toute information préoccupante relative à un mineur en danger ou en risque de l’être reçue par le 119 est transmise aux conseils départementaux ; La cellule de Recueil des informations préoccupantes (CRIP) évalue et analyse ces situations pour déclencher des mesures de protection et, selon la gravité, transmettre un signalement auprès du Procureur de la République. L’évolution de cet indicateur dépend de plusieurs leviers : la notoriété du 119 auprès du grand public, la capacité à repérer les situations préoccupantes, et le fait d’oser appeler, même en cas de doute.
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 ### INDICATEUR P230-11408-346
 
@@ -3208,7 +3112,6 @@ En outre, la détérioration du climat scolaire, et notamment le harcèlement sc
 Le renforcement de l’école inclusive permettra également de réduire l’absentéisme de certains publics. Les élèves en situation de handicap et à besoins particuliers bénéficieront d’une meilleure intégration scolaire grâce au déploiement des Pôles d’appui à la scolarité (PAS) qui offriront des réponses de premier niveau, en première intention, pour la prise en charge d’éventuelles difficultés d’adaptation rencontrées par les élèves, sans reconnaissance de trouble ou de handicap.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La réforme en cours de la voie professionnelle, notamment l’allocation destinée aux périodes de formation en milieu professionnel (PFMP), contribuera à la réduction du taux d’absentéisme, toujours plus élevé au lycée professionnel.
 
@@ -3252,7 +3155,6 @@ La prévention des violences scolaires est étroitement liée au climat scolaire
 En appui à l’amélioration du climat scolaire, le développement des compétences psycho-sociales chez les élèves encourage des attitudes positives envers autrui, adulte et élève et à l’école. L’éducation à la citoyenneté, à l’égalité, et la lutte contre les discriminations renforcent la prévention des violences en favorisant la compréhension des mécanismes de rejet. La lutte contre l’échec scolaire y contribue également. L’enseignement moral et civique (EMC), dont le nouveau programme est déployé de 2024 à 2026, ainsi que le parcours citoyen et l’engagement des élèves
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 (CVC, CVL, éco-délégués), soutiennent cette dynamique. Enfin, la pause numérique à l’école et au collège contribue à limiter les risques de cyberharcèlement.
 
@@ -3315,7 +3217,6 @@ Les accueils collectifs de mineurs sont ceux définis à l’article R.227-1 du 
 Le périmètre couvert par l’indicateur a évolué en 2025. Il valorise désormais le nombre de contrôles opérés dans tous les types d’accueils collectifs de mineurs (et non plus uniquement les accueils avec hébergement), en calculant le rapport entre le nombre de contrôles et d’évaluations réalisés sur place et le nombre d’accueils déclarés ou autorisés. Il concerne les accueils avec hébergement, sans hébergement et les accueils de scoutisme.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’ajustement de cet indicateur permet de mieux rendre compte de la mise en œuvre des plans départementaux de protection des mineurs en accueil collectif de mineurs (ACM) identifiant les priorités départementales et les objectifs à atteindre en matière d’évaluation et de contrôle.
 
@@ -3356,7 +3257,6 @@ En 2023 et 2024 le taux s’établissait à 44,8 %. Un plan d’action du SNATED
 Le taux d’appels transmis aux conseils départementaux : Toute information préoccupante relative à un mineur en danger ou en risque de l’être reçue par le 119 est transmise aux conseils départementaux ; La cellule de Recueil des informations préoccupantes (CRIP) évalue et analyse ces situations pour déclencher des mesures de protection et, selon la gravité, transmettre un signalement auprès du Procureur de la République.
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 L’évolution de cet indicateur dépend de plusieurs leviers : la notoriété du 119 auprès du grand public, la capacité à repérer les situations préoccupantes, et le fait d’oser appeler, même en cas de doute.
 
@@ -3365,7 +3265,6 @@ L’évolution de cet indicateur dépend de plusieurs leviers : la notoriété d
 # Présentation des crédits par programme
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P163 – Jeunesse et vie associative
 
@@ -3397,7 +3296,6 @@ Ce continuum de l’engagement s’appuie notamment sur les plateformes numériq
 L’éducation populaire est une démarche qui vise à assurer à chacun une formation initiale ou continue, en dehors des institutions de formation classique, en complément de l’enseignement formel. Elle ouvre l’accès à l’autonomie, développe la citoyenneté et repose sur un enseignement par les pairs.
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 Le MSJVA assure un soutien à l’emploi salarié des associations agréées Jeunesse et éducation populaire (JEP), par le biais du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP). Cela permet aux associations de financer des emplois dans une perspective de développement de leurs actions et de structuration de leurs projets.
 
@@ -3420,7 +3318,6 @@ Le développement d’une offre éducative de qualité le mercredi implique un e
 En contrepartie de l’engagement d’une collectivité dans un PEdT/Plan mercredi, l’État apporte un soutien technique et financier à la formation des acteurs ainsi qu’à la conception, la mise en œuvre et l’évaluation des projets.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’enveloppe dédiée à la continuité éducative est de 3,6 M€. Elle s’adresse en priorité aux communes les plus démunies en matière d’offres périscolaires, permet aux services déconcentrés de renforcer l’accompagnement de ces collectivités et de répondre à leurs besoins de structuration du temps périscolaire pour s’orienter vers la signature d’un PEdT et d’un Plan mercredi.
 
@@ -3443,7 +3340,6 @@ Le mentorat permet de mettre en relation des jeunes de moins de 30 ans, avec des
 Il est essentiel d’informer gratuitement les jeunes sur tous les sujets les concernant (formation, emploi, vie quotidienne, loisirs, santé, etc.), de les accompagner dans leurs recherches d’information, ainsi que dans l’élaboration de leurs projets, et de contribuer ainsi au développement de leur autonomie. Plus de 5 millions de jeunes par an (de 11 à 30 ans) demandent de l’information auprès des structures labellisées « information jeunesse » et 10 millions se connectent sur leurs sites dédiés.
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 Afin de garantir aux jeunes une information de qualité et objective tout en participant à leur éducation à l’information , le ministère soutient la structuration du réseau « Information jeunesse (IJ) » composé d’une tête de réseau nationale, Info Jeunes France (IJF), d’un centre de ressources nationales, le Centre d’information et de documentation jeunesse (CIDJ) et de centres régionaux d’information jeunesse (CRIJ) qui animent un réseau de proximité constitué d’un millier de structures infrarégionales (SIJ). Au niveau national, le CIDJ élabore l’information de niveau national diffusée dans le réseau. En 2026, le ministère lui accordera une subvention de 2,9 M€ pour financer le plan d’actions pluriannuel du centre, le fonctionnement de l’association et les missions spécifiques telles que l’animation technique documentaire nationale du réseau Information jeunesse, l’actualisation et le développement d’une base de données documentaire. Cette subvention finance également les missions du CIDJ au titre du centre régional de l’information jeunesse (CRIJ) Île-de-France.
 
@@ -3462,7 +3358,6 @@ La politique française de coopération internationale en matière de jeunesse s
 La coopération européenne en matière de jeunesse intègre les aspects spécifiques de la politique de jeunesse (information, participation, volontariat, métiers de l’animation), mais aussi les aspects transversaux (éducation et formation, insertion sociale et professionnelle).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cette stratégie européenne est soutenue par le programme européen Erasmus + qui a un rôle déterminant dans le domaine éducatif : permettre au citoyen d’acquérir les compétences et la créativité dont il a besoin, s’adapter aux nouvelles méthodes d’enseignement et d’apprentissage.
 
@@ -3485,7 +3380,6 @@ Depuis 60 ans, l’Office Franco-allemand pour la jeunesse (OFAJ) favorise les �
 En 2020, suite au traité d’Aix-La-Chapelle du 22 janvier 2019 entre la France et l’Allemagne, l’OFAJ s’est vu confier la gestion du Fonds citoyen franco-allemand pour une durée de 3 ans. En janvier 2023, cette phase pilote a été prolongée d’une durée de 3 ans renouvelable une fois. Le Fonds citoyen franco-allemand soutient les initiatives citoyennes bénévoles, les associations ou encore les jumelages. Il permet à des citoyennes et citoyens engagés de développer des projets franco-allemands communs et intergénérationnels. Des projets de rencontre et d’échange favorisant la mise en place, l’approfondissement ou le renouvellement des relations franco-allemandes sont encouragés afin de renforcer le processus d’unification européenne et de permettre à de nouveaux groupes cibles de participer à un échange entre les deux pays. La contribution française de 2,5 M€, qui est comprise dans le montant versé à l’OFAJ, est reconduite en 2026 pour une prévision de 700 projets.
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 L’office franco-québécois pour la Jeunesse (OFQJ) a pour mission de développer les relations entre les jeunesses française et québécoise, de favoriser l’ouverture de ces relations à l’ensemble de la francophonie et de contribuer à sa promotion. Il participe à la mise en œuvre des politiques de mobilité jeunesse menées par les deux gouvernements. Ainsi, l’OFQJ développe des échanges de jeunes porteurs de projets (18-35 ans) par le biais de stages individuels, de missions de service civique ou par l’organisation de missions de coopération professionnelle (collectives ou individuelles ; initiées ou non par l’OFQJ ; dans les domaines de la culture, de l’économie et de l’engagement citoyen) ; la caractéristique commune est de lier cette mobilité à une formation qualifiante, à l’acquisition ou au renforcement de compétences professionnelles et sociales, ainsi qu’à l’accès à l’emploi ou à la création d’entreprise. En 2026, la contribution de la France aux actions de l’OFQJ est de 2 164 860 € pour accompagner 2600 jeunes/mobilités.
 
@@ -3513,7 +3407,6 @@ Le P163 regroupe l’ensemble des crédits des actions 2 et 4. Il n’y a plus d
 Le ministère de l’Éducation nationale (MEN) a pour ambition de bâtir une École qui tienne sa promesse républicaine de réussite pour tous les élèves. Elle est une école exigeante qui vise à « conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire » (objectif 1), socle commun dont l’acquisition est le préalable à la construction d’une vie professionnelle et de citoyen réussie. Elle est aussi une école juste et attentive aux plus fragiles, qui permette à chaque élève de développer au maximum ses potentialités pour atteindre l’excellence et qui vise à « promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués » (objectif 2) pour lutter contre les inégalités sociales et territoriales. Les enquêtes nationales et internationales qui mesurent les acquis des élèves dans le premier degré montrent qu’en France près d’un élève sur cinq connaît des difficultés scolaires importantes à l’entrée au collège. Face à ce constat, la maîtrise des savoirs fondamentaux – lire, écrire, compter et respecter autrui – est un impératif qui mobilise pleinement le ministère.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le montant de ce programme en LFI 2025 est de 27 469 millions d’euros. 99,6 % des dépenses de ce programme sont des dépenses de personnel (T2).
 
@@ -3534,7 +3427,6 @@ Les communes, propriétaires des locaux des écoles publiques établies sur son 
 Elles gèrent les personnels non enseignants, en particulier les agents territoriaux spécialisés des écoles maternelles (ATSEM) et peuvent organiser des activités éducatives, sportives et culturelles complémentaires au sein de l’école. Par ailleurs, le conseil municipal détermine la sectorisation scolaire.
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 ### PROGRAMME P141 – Enseignement scolaire public du second degré
 
@@ -3577,7 +3469,6 @@ Les cinq objectifs du programme sont les suivants :
 Le montant de ce programme en LFI 2025 est de 39 454 millions d’euros. 98,9 % des dépenses de ce programme sont des dépenses de personnel (T2).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTES (REPRENANT LES ACTIONS CONCOURANT A LA POLITIQUE TRANSVERSALE)
 
@@ -3598,7 +3489,6 @@ La mise en œuvre de ce programme est fortement déconcentrée et conduite au ni
 Les collectivités locales (départements et régions) qui ont la charge respective des collèges et des lycées, dont ils ont la propriété, sont les principaux partenaires des services déconcentrés du MEN.
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 ### PROGRAMME P139 – Enseignement privé du premier et du second degrés
 
@@ -3635,7 +3525,6 @@ Comme dans l’enseignement public, la contribution de l’enseignement privé s
 La contribution est répartie sur les actions n° 1 « enseignement pré-élémentaire », n° 2 « enseignement élémentaire », n° 3 « enseignement au collège », n° 4 « enseignement général et technologique en lycée », n° 5 « enseignement professionnel sous statut scolaire », n° 6 « Enseignement professionnel sous statut scolaire », n° 7 « dispositifs spécifiques de scolarisation » et n° 8 « actions sociales en faveur des élèves ».
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PARTENAIRES PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3669,7 +3558,6 @@ Le montant de ce programme en LFI 2025 est de 8 120 millions d’euros. 85,6 % d
 Les crédits du programme 230 sont imputés sur les sept actions suivantes : 01 – Vie scolaire et éducation à la responsabilité
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 02 – Santé scolaire
 
@@ -3688,7 +3576,6 @@ A l’occasion de l’organisation des Jeux olympiques et paralympiques à Paris
 Dans le domaine de l’éducation artistique et culturelle, le pilotage territorial est basé sur un partenariat actif qui associe le recteur, les directions régionales de l’action culturelle et les acteurs éducatifs et culturels d’un même territoire.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P214 – Soutien de la politique de l'éducation nationale
 
@@ -3720,7 +3607,6 @@ En 2026, 3,02 Mds€ en AE et 3,06 Mds€ en CP sont consacrés à ce programme,
 Les crédits sont imputés sur toutes les actions du programme 214.
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 #### PARTENAIRES PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3763,7 +3649,6 @@ Le programme 150 « Formations supérieures et recherche universitaire » rassem
 - la réforme de l’accès à l’enseignement supérieur, adossée à la plateforme interministérielle Parcoursup, qui propose plus de 25 000 formations, dont plus de 11 000 par la voie de l’apprentissage ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - l’articulation avec la politique d’accompagnement à l’orientation dans l’enseignement secondaire ;
 
@@ -3794,7 +3679,6 @@ Le cursus doctoral forme des spécialistes et des chercheurs de haut niveau qui 
 La France comptait, en 2024-2025, 69 400 doctorants, pour plus de 14 700 thèses soutenues en 2024. Un grand nombre de doctorants bénéficient d’un contrat doctoral qui constitue un contrat de travail et permet à son titulaire de mener à bien sa recherche dans de bonnes conditions. La qualité scientifique de l’offre de formation est garantie par un processus d’accréditation qui vérifie, après évaluation du Haut conseil de l’évaluation de la recherche et de l’enseignement (HCERES) et dans le cadre du contrat pluriannuel de site, la qualité des équipes et de l’encadrement des doctorants.
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
 #### Action 04 : Établissements d’enseignement privés
 
@@ -3831,7 +3715,6 @@ Le programme 231 contribue dans son intégralité, par ses aides directes et ind
 - les aides à la mobilité internationale en faveur d’étudiants boursiers souhaitant suivre une formation ou un stage à l’étranger ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - les aides spécifiques, composées d’aides ponctuelles en faveur d’étudiants rencontrant momentanément de graves difficultés et des allocations annuelles pour les étudiants rencontrant des difficultés pérennes ;
 
@@ -3862,7 +3745,6 @@ L’action 3 concerne la santé des étudiants et les activités sportives et cu
 L’action 4 correspond au pilotage et à l’animation du programme et aux moyens alloués au réseau des œuvres universitaires pour son fonctionnement et l’exercice de ses missions.
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 #### PARTENAIRES PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3890,7 +3772,6 @@ L’objectif de l’enseignement agricole est de former toujours plus de citoyen
 La spécificité de l’enseignement technique agricole, outre sa mission de formation initiale et continue, réside dans la mise en œuvre de cinq autres missions, inscrites dans la loi (Code rural et de la pêche maritime) : la participation à l’animation et au développement des territoires ; la contribution à l’insertion scolaire, sociale et professionnelle ; la contribution à l’innovation et à l’expérimentation agricole et alimentaire et la participation aux actions de coopération internationale. Sa 6e mission, créée par la loi d’orientation agricole promulguée le 24 mars 2025, vise à assurer le développement des connaissances et des compétences en matière de transitions climatique et environnementale, enjeu fondamental en termes de renouvellement des générations en agriculture auquel l’enseignement agricole contribue pleinement.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTES (REPRENANT LES ACTIONS CONCOURANT A LA POLITIQUE TRANSVERSALE)
 
@@ -3921,7 +3802,6 @@ Enfin, l’ambition du MASA est de permettre à chaque apprenant de bénéficier
 L’ensemble des crédits du programme 143 concourent à la politique en faveur de la jeunesse, hormis les crédits de fonctionnement de l’inspection de l’enseignement agricole et ceux destinés à la formation et information des syndicats agricoles sur l’action 5.
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 141 -->
 
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
@@ -3949,7 +3829,6 @@ L’ensemble des crédits de l’action 1 « Enseignement supérieur » du progr
 Des réformes structurantes des formations ont été conduites par le MASA, avec notamment la modernisation de la formation vétérinaire, adaptée aux nouveaux métiers et aux enjeux de sécurité sanitaire, de développement rural et de compétitivité européenne ainsi que la mise en place d’un recrutement post-bac dès la rentrée 2021. Les réformes engagées ont pour objectif de permettre une augmentation de vétérinaires formés de +75 % entre 2017 et 2030, conformément à la loi d’orientation agricole. Par ailleurs, les effectifs en formation ingénieur ont augmenté de 20 % depuis 2015. La voie de l’apprentissage a connu un net essor sur la même période (+212 %), représentant aujourd’hui 18 % des effectifs en formation ingénieur et paysage.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’offre de formation est renforcée avec la création d’un diplôme Bac +3 « Bachelor agro » par la loi d’orientation agricole, contribuant à l’élévation du niveau de diplôme moyen des futurs actifs agricoles. Les premières cohortes d’étudiants sont prévues à la rentrée 2026 pour une généralisation à la rentrée 2027.
 
@@ -3984,7 +3863,6 @@ L’effectif d’élèves, toutes formations confondues, est de 30 719 pour l’
 Toutes les écoles de ce programme ont en commun la diversité de leurs activités, tant de formation que de recherche, au service du développement des entreprises, dans le cadre d’une ouverture et de partenariats internationaux sans cesse renforcés. Le monde de l’entreprise est étroitement associé aux écoles, pour orienter l’évolution de l’enseignement et de la recherche, participer aux enseignements et développer l’accueil des élèves en apprentissage et en formation continue diplômante, qui concerne désormais 35 % des ingénieurs et managers diplômés du Groupe Mines-Télécom.
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 143 -->
 
 Les écoles sont aussi des acteurs de l’ouverture sociale avec, dans leurs filières sous statut d’étudiant, près de 32 % d’élèves ingénieurs et managers bénéficiant d’une bourse sociale dans le Groupe Mines-Télécom, et près de 25 % pour les écoles du GENES.
 
@@ -4014,7 +3892,6 @@ Le programme 102 a pour objectif de favoriser l’accès ou le retour à l’emp
 Le programme 102 soutient une offre de services adaptée aux besoins des demandeurs d’emploi, notamment de longue durée, comme à ceux des entreprises, en prenant en compte leurs caractéristiques spécifiques. L’action du ministère s’appuie à ces fins sur le service public de l’emploi constitué des DREETS, des DDETS et des opérateurs présents sur l’ensemble du territoire, à savoir France Travail, les missions locales et les Cap emploi. Cet écosystème a fait l’objet d’évolutions significatives puisque la loi pour le plein emploi du 18 décembre 2023 porte la transformation en profondeur du service public de l’emploi, avec la création du réseau pour l’emploi comprenant les principaux acteurs du champ de l’emploi et de l’insertion. Un des principaux enjeux de l’année 2026 sera la poursuite de la mise en œuvre opérationnelle de la loi pour le plein emploi, en particulier l’accompagnement rénové des demandeurs d’emploi, dont les allocataires du RSA, pour un retour plus rapide vers l’emploi, et le renforcement de l’offre de services aux employeurs. Par ailleurs, l’opérateur France Travail poursuivra sa transformation en assurant ses nouvelles missions pour le compte commun du réseau pour l’emploi, notamment un appui à la gouvernance du réseau et la maîtrise d’œuvre des objets du patrimoine commun (mise à disposition d’outils SI, orientation des demandeurs d’emploi, …). Accompagnement des personnes les plus éloignées du marché du travail - Fonds d’inclusion dans l’emploi
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le fonds d’inclusion dans l’emploi (FIE) regroupe, au niveau régional, les moyens d’intervention relatifs aux contrats aidés, ainsi qu’à l’insertion par l’activité économique (IAE) et aux entreprises adaptées (EA). En 2026, les travaux entamés en étroite concertation avec le secteur de l’IAE autour de l’amélioration de la qualité de l’accompagnement socio-professionnel, de l’accès au marché du travail et du renforcement du lien avec les entreprises classiques pourront trouver une traduction opérationnelle. A la suite du Pacte d’ambition pour l’IAE, le ministère mettra l’accent sur les objectifs qualitatifs et l’efficacité des parcours d’accompagnement ouverts par ces structures, en cohérence avec les évolutions de la loi du 18 décembre 2023 pour le plein emploi.
 
@@ -4029,7 +3906,6 @@ Les apprentissages organisationnels en matière d’accompagnement renforcé et 
 Enfin, à compter du 1er janvier 2026, les financements de l’emploi accompagné sont transférés du programme 157 vers le programme 102. La Délégation générale à l’emploi et la formation professionnelle (DGEFP) sera responsable du pilotage de l’emploi accompagné. Une convention nationale pluriannuelle de cadrage de l’emploi accompagné conclue entre la DGEFP, la DGCS, la CNSA, France Travail, l’Agefiph, le FIPHFP, Chéops, l’UNML, et le CFEA en définira les orientations stratégiques. L’emploi accompagné se singularise, en effet, par le fait que l’accompagnement intervient au bénéfice à la fois de la personne et de son employeur (ou collectif de travail), sans durée prédéterminée, durant l’ensemble du parcours professionnel ou hors parcours professionnel, avec une intensité évolutive selon les besoins exprimés. Le nouveau cadre de gouvernance devra veiller à maintenir une logique de subsidiarité par rapport à toute autre forme d’accompagnement relevant du droit commun. Expérimentation « Territoire zéro chômeur de longue durée »
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 145 -->
 
 La montée en charge de l’expérimentation « Territoire zéro chômeur de longue durée » s’est poursuivie en 2025, de sorte que depuis la publication du décret en Conseil d’État du 21 mars 2025, 83 territoires sont habilités à conduire l’expérimentation. Au 21 août 2025, 3 168 personnes sont salariées en entreprise à but d’emploi. L’évaluation de l’expérimentation conduite sous l’égide d’un comité scientifique, a été présentée en septembre 2025. En 2026, le ministère travaillera à une meilleure inscription du dispositif dans le réseau pour l’emploi.
 
@@ -4048,7 +3924,6 @@ En 2026, l’augmentation du taux d’emploi des 16-25 ans, priorité du quinque
 - Les Écoles de la 2e chance proposent un parcours de formation personnalisé aux 16-25 ans dépourvus de qualification professionnelle ou de diplômes ainsi qu’aux jeunes diplômés de niveau 4 (bac) présentant un risque de non-accès à l’emploi.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
@@ -4071,7 +3946,6 @@ Le programme 103 vise à accompagner les actifs et les entreprises dans leurs ph
 Les dispositifs d’appui aux mutations économiques permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences. Dans ce cadre, les engagements de développement de l’emploi et des compétences permettent, en lien avec les partenaires sociaux des branches professionnelles, d’anticiper les effets des mutations économiques et des grandes transitions, sociales, technologiques, environnementales et démographiques sur l’emploi et les compétences, et d’adapter les formations et les certifications à ces évolutions. Plusieurs projets nationaux portés par les partenaires sociaux sont en cours de négociation ou envisagés pour 2026, en particulier dans les filières du nucléaire, des industries de la mer, de l’électronique, ainsi que dans les branches Hôtels Cafés Restaurants, du ferroviaire et du transport urbain de voyageurs. Ces projets répondent à des enjeux majeurs pour ces secteurs qui soulèvent des problématiques en matière d’emploi, de compétences, de certification et de formation professionnelle. Sur le champ de la préservation de l’emploi, le dispositif d’activité partielle peut être mobilisé rapidement par les entreprises qui subissent des baisses d’activité afin de permettre de réduire l’horaire de travail ou de fermer temporairement tout ou partie de l’établissement, s’il rencontre des difficultés ponctuelles exceptionnelles. En parallèle, l’activité partielle de longue durée (APLD), applicable jusqu’au 31 décembre 2026, pour les entreprises ayant intégré le dispositif avant le 1er janvier 2023, demeure mobilisé par celles subissant des difficultés économiques durables afin de leur permettre de maintenir les emplois et les compétences. Dans le contexte de tensions macroéconomiques et d’extinction progressive de l’APLD, le dispositif d’activité partielle de longue durée rebond, institué par l’article 193 de la loi de finances 2025, permet de soutenir les entreprises subissant des difficultés durables qui ne sont pas de nature à compromettre leur pérennité. Il prévoit une plus grande conditionnalité des aides versées, via la prise d’engagements renforcés de l’employeur en matière de maintien dans l’emploi et de formation professionnelle et un renforcement du pouvoir de contrôle et de sanction de l’autorité administrative. L’entrée dans ce dispositif est possible jusqu’au 28 février 2026. Lorsque les licenciements ne peuvent être évités, les dispositifs de reclassement (cellules d’appui à la sécurisation professionnelle, prestations grands licenciements) contribuent à en limiter les conséquences notamment au bénéfice des salariés des entreprises en grande difficulté.
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 147 -->
 
 #### Développement des compétences des salariés
 
@@ -4096,7 +3970,6 @@ L’Agence nationale pour la formation professionnelle des adultes (Afpa), pour 
 La formation en alternance est un outil d’insertion durable dans l’emploi, chez les jeunes choisissant l’apprentissage et chez les personnes éloignées de l’emploi optant pour le contrat de professionnalisation. La réforme portée par la loi du 5 septembre 2018 a conduit à une augmentation des entrées en contrat d’apprentissage, de 305 000 en 2017 à plus de 885 000 en 2024, aboutissant à plus d’1 million d’apprentis en contrat cette même année. Cette dynamique s’est accompagnée d’une augmentation du nombre de centres de formation d’apprentis (moins de 1 000 en 2018 à plus de 3 700 fin 2024). En parallèle, l’État poursuivra la mise en place des mesures visant à renforcer la qualité du dispositif, à consolider l’écosystème, à prévenir et lutter contre la fraude et à réguler le financement de l’apprentissage, afin de se rapprocher du coût réel de la formation et d’orienter les fonds vers les publics prioritaires : les premiers niveaux de qualification et les très petites et petites entreprises. La loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale prévoit un élargissement des modes d’alternance via la possibilité d’effectuer une partie de leur formation, pratique ou théorique, dans un pays frontalier de la France. Le premier accord bilatéral sur l’apprentissage transfrontalier a été signé entre la France et l’Allemagne en juillet 2023 et préfigure une série d’autres accords en préparation pour construire un véritable « Espace européen de l’apprentissage ». La loi du 27 décembre 2023 visant à faciliter la mobilité internationale des alternants, pour un « Erasmus de l’apprentissage » fait évoluer le cadre de la mobilité internationale afin de favoriser son développement. Consolider l’action de régulation de France compétences
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Depuis 2022, dans le contexte de fort développement de l’apprentissage, l’opérateur a renforcé la régulation de l’écosystème de l’alternance par ses travaux sur la réévaluation des niveaux de prise en charge menés à partir de l’analyse des comptes analytiques des centres de formation d’apprentis. De son côté, l’État a pris en 2024 et 2025 des mesures de régulation de l’offre de formation et des prises en charge au titre du compte personnel de formation financé par l’opérateur. Cette politique de régulation devra se poursuivre en 2026 également dans le cadre de l’objectif de l’équilibre financier de l’établissement. Abaisser le coût du travail
 
@@ -4116,7 +3989,6 @@ Les exonérations de cotisations sociales visent à réduire le niveau des prél
 Depuis 2025, l’ensemble des moyens de fonctionnement et de personnel en administration centrale et en services déconcentrés (crédits et emplois) des administrations relevant du ministère en charge du travail, de la santé, des solidarités et des familles est regroupé sur le programme 155 « Soutien des ministères sociaux ». Au sein des directions régionales de l’économie de l’emploi du travail et des solidarités (DREETS), des agents mettent en œuvre les politiques d’accès à l’emploi et d’insertion des jeunes.
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 149 -->
 
 #### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTES (REPRENANT LES ACTIONS CONCOURANT A LA POLITIQUE TRANSVERSALE)
 
@@ -4136,7 +4008,6 @@ Exécution 2024 : la contribution du programme 155 s’élève à 13,17 M€ en 
 Utilisation des données relatives aux ETPT dédiés aux politiques en faveur de la jeunesse en services déconcentrés, issues de la situation au 31/12/2024. Ces données ont été converties en crédits de Titre 2 au regard des coûts moyens constatés dans les services. Les données de l’exécution 2024 sont reportées sur les annuités suivantes.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P304 – Inclusion sociale et protection des personnes
 
@@ -4169,7 +4040,6 @@ Des actions spécifiques de lutte contre la précarité alimentaire des étudian
 - Les Mineurs non accompagnés : l’État apporte un appui financier aux départements dans l’évaluation et la mise à l’abri des personnes se présentant comme mineurs non accompagnés (MNA). S’ajoute à cette prise en charge un financement exceptionnel, reconduit depuis 2018, pour la prise en charge des MNA confiés aux départements sur décisions de justice. A cette fin, des crédits à hauteur de plus de 100 M€ ont été ouverts en LFI 2025 sur le P 304. La contribution de l’État à la mise à l’abri et l’évaluation de la minorité et de l’isolement des personnes se présentant comme mineurs non accompagnés résulte des dispositions des articles L.221-2-4 et R.221-12 du code de l’action sociale et des familles. Cette contribution forfaitaire s’élève, pour la mise à l’abri, de 90 € par jeune et par jour pendant 14 jours et de 20 € par jeune et par jour dans la limite de 9 jours supplémentaires. S’agissant de l’aide exceptionnelle apportée par l’État à la prise en charge des MNA confiés à l’aide sociale de l’enfance, celle-ci est calculée à hauteur de 6.000 € pour 75 % des jeunes supplémentaires pris en charge entre le 31 décembre de l’année N-1 et de l’année N-2. Au 31 décembre 2024, 29.694 mineurs non accompagnés étaient confiés aux services d’aide sociale à l’enfance sur décision de justice ;
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 151 -->
 
 - L’État compense à hauteur d’un peu moins de 50 M€ les départements pour les dépenses engagées dans la prise en charge des jeunes majeurs sans ressources ou soutien familial suffisants jusqu’à 21 ans ;
 
@@ -4200,7 +4070,6 @@ Des actions spécifiques de lutte contre la précarité alimentaire des étudian
 \1. Le plan de lutte contre la violence faites aux enfants 2024-2027 s’articulant autour de 6 axes visant à protéger les enfants et promouvoir des actions bientraitantes, prévenir le passage à l’acte et la récidive, améliorer la prise en charge des enfants victimes, soutenir les parents, sensibiliser et mobiliser la société civile, outiller et soutenir les professionnels et développer les données et les connaissances pour améliorer la prévention des violences et la protection des enfants ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Annexe au projet de loi de finances : Document de politique transversale -->
 
 \2. Les Unités d’accueil pédiatrique enfance en danger (UAPED), financées à ce titre, permettent une prise en charge globale de ces enfants et de leur famille ainsi que le recueil de la parole dans un lieu unique, adapté et sécurisant. Le programme 304 finance plus spécifiquement les postes d’écoutants de ces UAPED (122 postes financés) en complément des crédits santé qui financent les équipes soignantes ;
 
@@ -4246,7 +4115,6 @@ Associations, collectivités territoriales, départements, métropoles, ARS, bra
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 153 -->
 
 ### PROGRAMME P137 – Égalité entre les femmes et les hommes
 
@@ -4268,7 +4136,6 @@ Le programme 137 « Égalité entre les femmes et les hommes », piloté par la 
 - Actions en faveur de la prévention et de la lutte contre les violences faites aux femmes
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Actions, qui visent à assurer le repérage et la prise en charge des femmes victimes via des dispositifs de droit commun ouverts à tout âge, et des dispositifs spécifiques destinés aux jeunes.
 
@@ -4299,7 +4166,6 @@ Il s’agit du financement ou du co-financement, avec les ministères chargés d
 - Le co-financement, avec l’Agence du service civique, du Grand programme Ambassadeurs-ambassadrices de l’égalité filles-garçons piloté par l’Afev. Ce programme sur trois ans pour un montant total de 400k € (dont 150 k€ sur le P137) permet à des volontaires en service civique spécifiquement formés aux enjeux d’égalité, d’intervenir au sein établissements scolaires partenaires pour sensibiliser les élèves à ces questions.
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 155 -->
 
 - Actions en faveur de l’égalité économique des femmes et des filles La mixité des métiers et des orientations professionnelles représente un levier de réduction des inégalités liées aux effets des parcours scolaires différenciés selon les sexes, notamment en raison de stéréotypes de sexes, et au fonctionnement du marché du travail. Le P137 y contribue via :
 
@@ -4320,7 +4186,6 @@ L’ensemble des dépenses d’intervention du P137 (titre 6) relevant des actio
 S’agissant de l’action 26 « Aide universelle d’urgence », nouvellement valorisée à partir de 2026, la prévision de dépense pour 2026 est effectuée par une proratisation de la prévision de dépense globale au regard de la part des dépenses constatée à destination du public jeune depuis la mise en œuvre de l’aide.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
@@ -4347,7 +4212,6 @@ Par ailleurs, des mineurs pris en charge avec leurs parents dans le secteur Accu
 Le pilotage du programme ainsi que l’élaboration, la mise en œuvre et l’animation interministérielle et partenariale de la politique de lutte contre le sans-abrisme, sont confiés depuis 2021 à la Délégation interministérielle à l’hébergement et à l’accès au logement (Dihal). Elle travaille en étroite coordination avec la direction générale de la cohésion sociale (DGCS), la délégation interministérielle à la prévention et la lutte contre la pauvreté (DIPLP), la direction de l’habitat, de l’urbanisme et des paysages (DHUP), la direction générale des étrangers en France (DGEF), la délégation interministérielle à l’accueil et à l’intégration des réfugiés (DIAIR), la délégation générale à l’emploi et à la formation professionnelle (DGEFP) et les autres administrations compétentes en matière d’insertion et de lutte contre les exclusions.
 
 <!-- p. 157 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 157 -->
 
 #### PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D’ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -4377,7 +4241,6 @@ Le programme 157 participe à cette action par le versement :
 - D’une subvention à l’Institut national supérieur de formation et de recherche pour l’éducation inclusive (INSEI) qui assure la formation initiale et continue des enseignants des établissements médico-sociaux publics et prives accueillant les jeunes déficients sensoriels. L’action 13 assure aussi l’accompagnement de l’ensemble des dispositifs du programme au travers du pilotage et de l’animation d’un grand nombre d’acteurs nationaux et locaux, ainsi que la mise en œuvre des différentes actions du programme nécessitant également le développement d’outils d’observation, d’évaluation et d’études. Ainsi, le programme 157 participe au financement :
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Des centres régionaux d’études, d’actions et d’information en faveur des personnes en situation de vulnérabilité (CREAI, crédits complétés par des crédits de la Caisse nationale de solidarité pour l’autonomie). Créées en 1964, ces structures sont reconnues dans leur rôle régional d’observation sociale, d’évaluation et d’étude car elles possèdent une technicité et une connaissance fine du secteur social et médico-social. Les CREAI sont sollicités fréquemment par l’ensemble des acteurs (services de l’État, associations et institutions) en appui notamment à des projets de modernisation.
 
@@ -4419,7 +4282,6 @@ Ce programme de solidarité concourt au financement :
 - des aides accordées à des associations qui jouent un rôle important dans la mise en œuvre du droit au logement, en facilitant l’accès des ménages à l’information, au droit et à la gouvernance dans le domaine du logement (action 2).
 
 <!-- p. 159 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 159 -->
 
 Certaines mesures néanmoins sont spécifiquement applicables aux jeunes, afin de tenir compte de la situation dans laquelle ils se trouvent (étudiants boursiers et non boursiers). Outre les concours financiers qu’il apporte, l’État s’assure de l’efficacité de ses actions via notamment la réglementation sur les APL (conditions d’octroi, barèmes), et plus généralement dans les domaines de l’accès à un logement décent. Il veille également à la cohérence de ses actions et à leur articulation avec celles des collectivités locales et des autres acteurs du secteur.
 
@@ -4448,7 +4310,6 @@ Les montants renseignés dans la maquette budgétaire intègrent deux ruptures p
 - Par ailleurs, la rebudgétisation à partir de 2025 des taxes précédemment affectées au Fonds national d’aide au logement (taxe sur les bureaux et cotisation employeur), pour un montant de 3 Md€, a engendré une augmentation symétrique des crédits budgétaires alloués à l’action 1 du programme 109 et, en conséquence, une hausse mécanique des crédits budgétaires en faveur de la jeunesse.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P147 – Politique de la ville
 
@@ -4489,7 +4350,6 @@ En 2024, 250 projets ont été soutenus au bénéfice de 2 800 jeunes pour un mo
 Initié en 2020, le dispositif a été depuis reconduit chaque année. Le montant financé au titre des Quartiers d’été s’est établi à 35,6 M€ pour 2024. Plus de 1,67 million d’habitants ont participé à l’opération Quartiers d’été et 54,2 % du public concerne les jeunes âgés de 0 à 25 ans. Plus de 6 141 actions dont 758 séjours ont été organisés par les associations et collectivités territoriales partenaires.
 
 <!-- p. 161 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 161 -->
 
 En 2024, le dispositif est axé sur les priorités suivantes : la promotion de l’activité physique et sportive et l’articulation avec les orientations du ministère de la culture pour l’été culturel.
 
@@ -4520,7 +4380,6 @@ Ce dispositif repose au niveau local sur un partenariat institutionnel et associ
 L’ANCT pilote au niveau national le programme, qui constitue l’axe principal du volet « éducation – enfance » des contrats de ville. En 2024, les PRE ont été financés à hauteur de 61,9 M € au titre du programme 147.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Annexe au projet de loi de finances : Document de politique transversale -->
 
 \3. Cordées de la réussite. Les Cordées de la réussite visent à promouvoir l’égalité des chances et à faciliter l’accès des jeunes à l’enseignement supérieur, et notamment aux filières d’excellence.
 
@@ -4551,7 +4410,6 @@ Les écoles de la deuxième chance (E2C) sont des structures partenariales de st
 - la mise en œuvre d’une démarche partenariale, en amont, avec les entreprises et les organismes de formation qualifiante.
 
 <!-- p. 163 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 163 -->
 
 Depuis 2021, le réseau est composé de 55 écoles réparties sur 146 sites dans 12 régions, 64 départements et 5 territoires ultramarins. Il accueille annuellement près de 15.000 jeunes. La part des jeunes résidant en QPV dans les écoles s’établit à 28 %.
 
@@ -4572,7 +4430,6 @@ De plus, suite aux annonces du Comité interministériel des villes (CIV) du 27 
 Le contrat d’objectifs et de performance (COP), en vigueur depuis avril 2022 et jusqu’à la fin de 2024, avait déjà affirmé l’importance d’accueillir les jeunes des QPV, avec un objectif de 40 % en 2024. Le prochain COP s’articulera autour de cette priorité fondamentale, en cohérence avec l’élargissement des infrastructures, tout en maintenant une attention particulière sur l’intégration des mineurs et des jeunes femmes.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PARTENAIRES PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -4610,7 +4467,6 @@ L’engagement en faveur de la jeunesse est une priorité gouvernementale qui tr
 L’action n° 2 apporte son soutien à l’amélioration des conditions de vie des jeunes ultramarins grâce à des opérations financées dans le cadre des contrats de convergence et de transformation (CCT) et des contrats de développement (CDEV).
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 165 -->
 
 2,63 M€ d’AE et 0,51 M€ de CP ont été consommés à ce titre en 2024. Les principales opérations financées concernent :
 
@@ -4647,7 +4503,6 @@ En LFI 2025, ont été inscrits dans ce domaine 115,16 M€ en AE et 58,67 M€ 
 Enfin, l’action n° 8 finance le fonds exceptionnel d’investissement. Celui-ci a pour objet d’apporter une aide financière de l’État aux collectivités publiques qui réalisent dans les départements et collectivités d’outre-mer des investissements portant sur des équipements publics collectifs, lorsque ces investissements participent de manière déterminante au développement économique, social, environnemental et énergétique local. Ainsi, au titre de l’exercice 2024, 31,24 M€ en AE et 20,98 M€ en CP ont été consacrés à la construction, à la réhabilitation, ou à la remise aux norme des établissements scolaires, ainsi que des équipements de proximité à destination de la jeunesse, dont 21,71 M€ en AE et 12,22 M€ en CP pour le seul territoire de Mayotte.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PARTENAIRES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -4681,7 +4536,6 @@ De plus, afin de mener à bien les missions qui lui sont confiées, LADOM béné
 En outre, le dispositif « Cadres d’avenir » vise à promouvoir, en faveur des territoires ultramarins où le besoin d’un programme de formation de cadres est reconnu, la formation de cadres pour soutenir leur développement économique et social. Les étudiants sont sélectionnés pour effectuer une formation de l’enseignement supérieur en mobilité dans l’hexagone. Le programme prévoit un encadrement et des soutiens financiers dont la durée est limitée à cinq années. En contrepartie, les étudiants s’engagent à retourner dans leur territoire de départ à l’issue de leurs études afin d’y exercer leur activité professionnelle.
 
 <!-- p. 167 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 167 -->
 
 En 2024, 7,40 M€ en AE et 6,48 M€ en CP ont été consommés sur ce dispositif, dont 5,52 M€ en AE=CP au titre du groupement d’intérêt public Formation – Cadres Avenir en Nouvelle-Calédonie. 10,15 M€ en AE et 7,16 M€ en CP ont été ouverts en LFI 2025.
 
@@ -4698,7 +4552,6 @@ Enfin, concernant les dispositifs des jeunes stagiaires du développement (JSD) 
 \1. Le service militaire adapté (SMA, au sein de la DGOM) ; 2. L’agence de l’outre-mer pour la mobilité (LADOM) ; 3. Les services déconcentrés de l’État dans les COM
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
@@ -4741,7 +4594,6 @@ Il poursuit notamment les finalités générales suivantes :
 En France, les adolescents et les jeunes adultes sont globalement en bonne santé, avec peu de maladies chroniques. Toutefois, en 2015, 17 % des enfants et adolescents étaient en surpoids dont 4 % en situation d’obésité. Dans une étude menée par l’Inserm en 2020, il était observé que le taux d’obésité chez les 18-24 ans avait été multiplié par quatre entre 1997 et 2020. Des inquiétudes persistent par ailleurs concernant la santé mentale des jeunes. Les jeunes en particulier les plus vulnérables d’entre eux (jeunes suivis par les missions locales, la protection Judiciaire de la Jeunesse, ou pris en charge au titre de l’aide sociale à l’enfance, etc.), restent en effet particulièrement exposés à divers comportements à risques. L’action de la direction générale de la santé (DGS) dans le champ de la santé des jeunes vise ainsi à permettre un accès facilité à des informations adaptées et fiables, ainsi qu’à des lieux d’accueil, de prévention et de promotion de la santé dédiés. Cela implique par exemple de soutenir et d’outiller les professionnels de l’enseignement agricole, des centres de formation d’apprentis et des porteurs de projets d’habitat jeunes pour qu’ils diffusent des ressources d’éducation à la santé en direction des jeunes dont ils ont la charge et mettent en œuvre des actions de prévention et de promotion de la santé, comme le développement des compétences psychosociales (CPS). C’est dans cet objectif et pour exemple qu’une subvention est versée par la DGS dans le cadre de conventions pluriannuelles d’objectifs à l’Union Nationale pour l’Habitat des Jeunes (UNHAJ) et l’Institut national d’enseignement supérieur pour l’agriculture, l’alimentation et l’environnement. 1.2. Santé mentale des jeunes
 
 <!-- p. 169 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 169 -->
 
 La crise sanitaire de la COVID 19 a montré la vulnérabilité spécifique des adolescents et des jeunes concernant la santé mentale avec une tendance qui se poursuit depuis. Des études et communications sont nécessaires pour renforcer la surveillance de l’état de santé mentale des enfants et des adolescents, ainsi que la compréhension de cette évolution.
 
@@ -4760,7 +4612,6 @@ La lutte contre les cancers de l’enfant et de l’adolescent, priorité engag�
 Promouvoir la vaccination HPV ciblant les adolescents de 11 ans et plus est l’une des mesures de cette stratégie (action I.6.1). La vaccination contre les infections à HPV permet de prévenir les infections génitales à HPV à l’origine d’environ 90 % des cancers du col de l’utérus et des autres cancers d’origine HPV (cancers de la vulve, du vagin, de la bouche/gorge, du pénis et de l’anus).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En effet, 80 % de la population a été en contact avec ces virus. Dans la plupart des cas asymptomatiques, ces infections sont à l’origine de lésions précancéreuses et/ou de cancers du col de l’utérus, de la vulve, du vagin et de l’anus (plus de 30 000 lésions précancéreuses du col de l’utérus dépistées et traitées et 6 400 nouveaux cas de cancers dont 2 900 cancers du col de l’utérus). La vaccination contre les infections à papillomavirus humains HPV prévient jusqu’à 90 % des infections HPV à l’origine de ces lésions précancéreuses et/ou de ces cancers. En France, la vaccination contre les infections à papillomavirus humains (HPV) a été recommandée chez les filles en 2007 et chez les garçons en 2021. Elle repose sur un schéma vaccinal à deux doses de Gardasil 9® espacées de 5 à 13 mois pour les jeunes de 11 à 14 ans.
 
@@ -4783,7 +4634,6 @@ Pour l’année scolaire 2024-2025, le budget de cette campagne a été estimé 
 Compte tenu des résultats positifs de la campagne de vaccination 2023-2024, cette dernière a été renouvelée pour l’année scolaire 2024-2025 en étant élargie aux adolescents en situation de handicap résidant et/ou scolarisés dans les établissements médico-sociaux (ESMS). Les résultats de cette deuxième année de campagne de vaccination sont attendus en octobre 2025.
 
 <!-- p. 171 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 171 -->
 
 La campagne sera renouvelée en 2025-2026 dans les collèges et dans les ESMS. Il sera proposé aux jeunes, la vaccination contre les méningocoques ACWY en plus de la vaccination contre les HPV.
 
@@ -4814,7 +4664,6 @@ Ces dernières viennent en complément de mesures à destination de toutes et to
 Enfin, Santé publique France déploie également des outils d’information adaptés, dont les sites QuestionSexualité et OnSEXprime.fr. Ce dernier, créé en 2009, s’adresse aux adolescents de 11 à 18 ans et propose des contenus scientifiquement validés, avec un vocabulaire accessible et adapté, en cohérence avec la vision globale et positive portée par la SNSS.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### 1.5. Consommations et pratiques addictives à risque (tabac, alcool, jeux d’argent et de hasard)
 
@@ -4823,7 +4672,6 @@ Les actions d’information, de prévention et d’accompagnement vers la réduc
 Le tabac, avec plus de 200 morts par jour, est la première cause de la mortalité évitable et la première cause de cancer. Depuis 2014, avec les mesures mises en place par les programmes de lutte contre le tabac, la consommation du tabac a baissé chez les adultes et de manière très nette chez les jeunes, passant de 25 % en 2017 à environ 16 % en 2022. Les prévalences chez les adultes (23,1 % de fumeurs quotidiens en 2023) et chez les jeunes restent toutefois très élevées. Le programme national de lutte contre le tabac 2023-2027 se fixe comme objectif de parvenir à une première génération sans tabac d’ici 2032, c’est-à-dire de faire en sorte que les enfants nés en 2014 deviennent la première génération d’adultes non-fumeurs (moins de 5 % de fumeurs). Dans ce contexte, l’État a développé un arsenal de 26 mesures cohérentes, multisectorielles avec un axe prioritaire pour « Prévenir l’entrée dans le tabagisme, en particulier chez les jeunes ». En 2025, pour prévenir l’exposition au tabagisme et dénormaliser la consommation de tabac dans notre société, un décret étend à de nouveaux espaces, notamment ceux fréquentés par les enfants (plages bordant les eaux de baignades, parcs et jardins publics, zones affectées à l’attente de voyageurs, etc.), l’interdiction de fumer. La DGS contribue, avec le programme 204, aux actions des associations qui portent spécifiquement sur la lutte contre le tabac comme le Comité national contre le tabagisme (CNCT) et Demain sera non-fumeur (DNF). Le CNCT mène une action « observatoires des lieux de vente de tabac et magasins spécialisés du vapotage » qui objective le développement des produits nicotinés et du tabac mis à la vente et leur marketing, avec pour certains un grand impact chez les jeunes (puffs jetables, « bonbons » nicotine par exemple). DNF a des campagnes d’informations via les réseaux sociaux utilisés par les jeunes, appuyées par des influenceurs. Ils créent des contenus sur des sujets qui les intéressent particulièrement afin de contrecarrer l’influence de l’industrie du tabac et du vapotage qui les cible sur ces plateformes. La consommation globale d’alcool dans la population française est au-dessus de la moyenne européenne, et les chiffres de la consommation d’alcool par les plus jeunes s’améliorent mais restent préoccupants. Les résultats de l’Enquête nationale en Collège et en Lycée chez les Adolescents sur la Santé et les Substances (EnCLASS), édition 2022, montrent un recul de l’âge d’expérimentation : 43,4 % des collégiens déclarent avoir expérimenté l’alcool en 2022, contre 60 % en 2018. Malgré une baisse continue des consommations d’alcool chez les plus jeunes, notamment avec l’usage régulier d’alcool qui a été divisé par trois, des comportements très préjudiciables à la santé sont observés. En 2022, les épisodes d’alcoolisation ponctuelle importante (API – au moins 6 verres en une occasion) mesurés pour la première fois parmi les élèves de 3e et 4e, montrent la place encore spécifique de l’alcool chez les plus jeunes avec des API dans le mois qui concernent 14,6 % des élèves de 4e et 3e. Chez les lycéens, les API dans le mois concernent 34,5 % d’entre eux, donnée très élevée même si en en baisse par rapport à 2018. Des actions de prévention et d’information sont menées avec Santé publique France (campagne de communication à destination des jeunes : « C’est la base »), les associations nationales et locales de prévention à destination des personnes les plus vulnérables et en particulier des jeunes, afin de limiter les risques liés à la consommation d’alcool et d’accompagner les personnes ayant des troubles de leur consommation d’alcool et leur entourage. L’association Avenir Santé est chargée de réaliser un observatoire relatif aux publications alcool et aux jeux d’argent et de hasard qui seraient illégales, publications qui peuvent avoir un impact chez les jeunes par ailleurs. Ces signalements d’Avenir Santé sont transmis à Addictions France qui peut enclencher des démarches juridiques ou pédagogiques
 
 <!-- p. 173 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 173 -->
 
 ##### 2.1. Nutrition
 
@@ -4836,7 +4684,6 @@ La loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement clim
 Le groupe de travail « nutrition » du Conseil National de la Restauration Collective (CNRC) a la charge de l’accompagnement des actions liées à la nutrition en restauration collective. Présidé par la DGS et par l’Association nationale des directeurs de la restauration collective (AGORES), il réunit l’ensemble des parties prenantes sur le sujet sous le secrétariat de la DGAL. Dans ce cadre, l’arrêté du 30 septembre 2011 relatif à la qualité nutritionnelle des repas servis en restauration scolaire est en cours de révision afin de prendre en compte les nouvelles recommandations nutritionnelles sur la base scientifique des avis de l’Anses (2019) et du HCSP (2020) ainsi que les avis de l’Anses sur les menus végétariens en restauration scolaire. Des travaux sont également en cours pour élaborer une règlementation sur la qualité nutritionnelle des repas servis en établissements de la petite enfance.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le parcours éducatif de santé inclut la dimension d’éducation à l’alimentation. Sur la base des avis de l’Anses et du Haut Conseil de la santé publique, Santé publique France a publié les nouvelles recommandations nutritionnelles pour les enfants de 0 à 3 ans en octobre 2021 et celles pour les enfants de 4 à 17 ans en juillet 2023, afin d’encourager l’adoption de comportements nutritionnels favorables à la santé. En septembre 2024, Santé publique France a lancé une campagne d’information à destination du grand public pour promouvoir ces recommandations, une brochure ainsi que des supports pédagogiques et pratiques sont mis à disposition sur mangerbouger.fr pour accompagner les parents d’enfants de 4 à 11 ans. Sur la base des recommandations alimentaires actualisées pour les enfants de moins de trois ans, il est prévu de développer une offre de formation sur l’alimentation, l’activité physique et la sédentarité à destination des professionnels de la petite enfance.
 
@@ -4855,7 +4702,6 @@ La communication a également été renforcée : Santé publique France a mis en
 Un vade-mecum a été mis à disposition des universités en 2024 pour les aider à développer une politique sport-santé, favorable à la pratique d’AP et luttant contre la sédentarité. Le déploiement des maisons sport-santé (543 MSS habilitées en juin 2025) contribue à la promotion de l’AP auprès des publics qui en sont les plus éloignés et peut accueillir des jeunes en besoin d’accompagnement spécifique.
 
 <!-- p. 175 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 175 -->
 
 La future SNSS 2, en cours d’élaboration pour 2025-2030, poursuivra cette volonté d’agir auprès des publics jeunes notamment au travers du renforcement et de l’amélioration des dispositifs existants mais aussi en renforçant la sensibilisation de tous et de toutes.
 
@@ -4874,7 +4720,6 @@ Dans le volet « santé » du Plan Chlordécone IV, une mesure vise à protéger
 En 2022, à l’occasion de la journée mondiale de l’audition, l’OMS alertait que plus d’un milliard de personnes âgées de 12 à 35 ans risquent de souffrir de déficience auditive du fait d’une exposition prolongée et excessive à de la musique forte et à d’autres sons récréatifs. Cette exposition croissante des jeunes à des niveaux sonores élevés est une préoccupation de santé publique compte tenu de son impact potentiel sur l’audition (surdité, acouphènes, etc.) avec des conséquences parfois graves sur le bien-être et le développement intellectuel (retard à l’apprentissage, etc.), ainsi que d’autres impacts sur la santé (effets cardio-vasculaires, etc.). La prévention des risques auditifs fait l’objet d’un volet réglementaire avec le décret du 7 août 2017 (accompagné d’un arrêté du 17 avril 2023, d’une note d’information à destination des ARS et des Préfets, ainsi qu’un guide pratique pour les professionnels disponible sur le site internet du Centre d’information et de documentation sur le bruit) et de mesures dans le plan national santé environnement (PNSE4) afin en particulier de renforcer la communication vers les jeunes sur les risques auditifs.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### 2.4. Noyades
 
@@ -4912,7 +4757,6 @@ Une information et une éducation à l’alimentation et à la lutte contre le g
 - Projet « essaimage de l’outil le Livret du petit goûteur »
 
 <!-- p. 177 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 177 -->
 
 - Subvention à la semaine du goût et aux « Journées nationales de l’agriculture », 79 195 € payé en 2025
 
@@ -4949,7 +4793,6 @@ DGESCO, DGER, DGS, Collectivités, CNFPT, Association pour l’éducation au go�
 La sous-consommation 2024 par rapport à la cible d’1,3 M€ en AE correspond à l’abandon d’un lauréat. En CP, la surconsommation fait suite à un changement du taux d’avance (passant de 30 % à 50 %).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P219 – Sport
 
@@ -4987,7 +4830,6 @@ Seuls les dispositifs impactant les crédits mobilisables sont présentés ici c
 - 14 à 17 ans révolus pour les bénéficiaires de l’allocation de rentrée scolaire ;
 
 <!-- p. 179 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 179 -->
 
 - 6 à 19 ans pour les bénéficiaires de l’allocation d’éducation de l’enfant handicapé ;
 
@@ -5014,7 +4856,6 @@ Le dispositif SESAME a été créé suite au Comité interministériel à l’é
 Pour l’année 2025, une cible de 1 579 jeunes bénéficiaires a été retenue, eu égard notamment à la baisse de crédits de l’ordre de 45 % par rapport à l’année précédente (5,6 M€ en 2024 et 3,1 M€ en 2025). Pour l’année 2026, le co-financement entre le P219 et le P163 perdure. Le montant de PLF 2026 pour le P219 est établi à 2,4 M€.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PARTENAIRES PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -5048,7 +4889,6 @@ Outre ces dépenses budgétaires renseignées supra, il convient de signaler cel
 - 15 fédérations avec au moins une action partiellement dédiée à la thématique pour un total de 593 900 €.
 
 <!-- p. 181 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 181 -->
 
 \2. Les crédits de l’Agence nationale du sport au plan territorial attribués à des actions menées en faveur des jeunes (mineurs, collégiens et élèves du primaire) représentaient, en 2024, 43,8 M€ (dont 5,2 M€ pour les seules fédérations scolaires et universitaires), soit 29,9 % de ses crédits d’intervention déconcentrés (hors Corse, Polynésie Française et Wallis et Futuna).
 
@@ -5083,7 +4923,6 @@ L’Agence nationale du sport et l’équipementier Nike portent une ambition co
 - après un appel à candidatures lancée en 2023, 1 246 filles âgées de 7 à 14 ans et habitant à Pantin ou dans le 19e arrondissement de Paris ont été recrutées pour participer à ce programme. Ce panel de jeunes filles en Île-de-France permettant d’identifier les raisons de cette faible activité sportive et de co-construire avec elles le projet. Le projet Team Go Girls a pour ambition de développer une pratique sportive pour les filles et par les filles. Cette compréhension des attentes des jeunes filles est complétée par une série d’entretiens auprès de spécialistes de l’enfance et du sport ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - plusieurs objectifs sont associés à ce projet :
 
@@ -5112,7 +4951,6 @@ En 2024, l’Agence a abondé la dotation de 0,5 M€ afin de financer 1 350 kit
 L’Agence nationale du sport, le ministère des Sports, le ministère de l’Éducation nationale, de l’enseignement supérieur et de la recherche et le comité d’organisation Paris 2024, ont conjointement lancé, en 2023, un plan visant à accompagner le déploiement de programme des « cours d’école actives » au sein des établissements scolaires du 1er degré.
 
 <!-- p. 183 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 183 -->
 
 L’appel à projet doté d’une enveloppe de 1 M€ a permis de financer l’aménagement de 170 cours d’école sur tout le territoire en 2023. Il a notamment permis la réalisation de tracés ludiques et sportifs favorisant la pratique sportive pour tous.
 
@@ -5139,7 +4977,6 @@ S’agissant plus précisément des actions en faveur de la jeunesse, 116 projet
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 361 « Transmission des savoirs et démocratisation de la culture », créé en PLF 2021, regroupe l’ensemble des crédits liés à l’action culturelle, au soutien à la langue française et aux langues de France ainsi qu’aux politiques d’enseignement supérieur et de recherche, auparavant répartis sur deux programmes budgétaires.
 
@@ -5170,7 +5007,6 @@ S’agissant de la santé et du bien-être, le ministère conduit une action vol
 Le ministère de la Culture mène également une politique volontariste en faveur de la diversité : programmes favorisant la diversité sociale des étudiants avec la Fondation Culture et diversité et dans le cadre des « cordées de la réussite », stratégie visant à améliorer le dispositif existant des classes préparatoires au sens large (ante et post bac), développement de l’apprentissage.
 
 <!-- p. 185 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 185 -->
 
 En matière d’insertion professionnelle et de diversification des profils des étudiants, le ministère de la culture mène une politique de développement d’une offre de formation en alternance en soutenant ses établissements pour la préfiguration de programme accessible à l’apprentissage.
 
@@ -5199,7 +5035,6 @@ Au titre de l’action 2 (soutien à la démocratisation et à l’éducation ar
 L’action 4 « Recherche culturelle et culture scientifique et technique » du programme 361 porte les crédits alloués à l’accord-cadre entre le ministère de la Culture et le CNRS (1,2 M€/an), les crédits d’Universcience (113,4 M€ en AE=CP en 2026), les crédits aux établissements culturels ou associations de culture scientifique déployant des projets à l’échelle nationale et des actions de valorisations de l’enseignement supérieur et de la recherche Culture. L’action 4 du programme 361 porte des crédits dédiés à l’accord-cadre entre le ministère de la Culture et le CNRS. Celui-ci permet chaque année de financer des projets de recherche dans plus de 40 unités mixtes de recherche pour un montant total d’1,2 M€. Parallèlement à cette enveloppe, 150 000 € sont versés à certaines unités de recherche pour permettre des recrutements en contrats courts d’accompagnement à la recherche. Dans le cadre de France 2030, le CNRS est par ailleurs pilote du Programme national de recherche ICCARE pour les industries culturelles et créatives. L’objectif de cette stratégie d’accélération, dotée de 25 M€, est de mener une action constante entre la recherche (SHS/STIC) et les ICC dans une démarche de co-construction, de coréalisation et de covalorisation. L’ambition est de positionner les ICC françaises au premier rang mondial.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le ministère de la Culture est également impliqué dans les programmes d’Horizon Europe tels que la Joint Programming Initiative Cultural Heritage et le futur Partnership Resilient Cultural Heritage via lesquels des appels à projets permettent de financer, à l’échelle européenne, des projets de recherche interdisciplinaires dans le domaine du patrimoine culturel et du changement climatique.
 
@@ -5240,7 +5075,6 @@ En matière d’éducation artistique et culturelle, le ministère de la Culture
 Le souci de travailler de façon transversale sur tous les temps de la vie des enfants et des jeunes sous-tend également le travail mené avec les services en charge de la jeunesse, de la vie associative et de l’éducation populaire, notamment dans le cadre des dispositifs interministériels favorisant l’engagement des jeunes, les échanges autour de la filière animation, du COJ mais également au travers de sa participation aux activités du Fonjep.
 
 <!-- p. 187 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 187 -->
 
 Depuis la signature conjointe avec le ministère des Solidarités et de la Santé du protocole en faveur de l’éveil artistique et culturel des jeunes enfants, le ministère de la Culture poursuit sa mobilisation dans la mise en œuvre de cette politique, contribue à la stratégie des 1000 premiers jours comme aux travaux liés à la qualité des lieux d’accueil du jeune enfant. Les travaux engagés autour du renouvellement du protocole Culture/Santé/médico-social font une place importante au développement d’une éducation artistique et culturelle inclusive. Une attention particulière est également apportée au levier que peuvent constituer les actions soutenues par le ministère en direction de l’enfance et de la jeunesse pour le développement des compétences psycho-sociales.
 
@@ -5259,7 +5093,6 @@ La généralisation de l’éducation artistique ne peut se réaliser sans un pa
 Le programme 361 étant par essence dédié à la démocratisation de la culture, la jeunesse y occupe une part prépondérante. L’action 1 incarne le volet « transmission des savoirs », en étant consacrée au financement de l’enseignement supérieur culturel. Dès lors, l’ensemble de ses crédits sont pris en compte.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sont également concernés, au sein de l’action 2, les crédits dédiés au pass Culture, outil privilégié de l’accès à la culture pour jeunes, ainsi que l’ensemble des crédits dédiés à l’Éducation artistique et culturelle (EAC), et les crédits des politiques d’accès à la culture à destination de l’enfance et de la jeunesse.
 
@@ -5303,7 +5136,6 @@ Certains établissements, comme Chaillot – Théâtre de la Danse, ont instaur�
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 189 -->
 
 ### PROGRAMME P175 – Patrimoines
 
@@ -5328,7 +5160,6 @@ Le programme 175 Patrimoines finance les politiques publiques destinées à cons
 - Développement et diversification de la fréquentation des établissements tout en veillant au respect de l’équilibre entre ouverture au plus grand nombre et nécessité de préserver les patrimoines, éducation artistique et culturelle, renforcement des dispositifs d’accueil de toutes les catégories de scolaires (offres spécifiques pour les familles propres à générer de la co-éducation), renforcement et démultiplication des dispositifs.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Politique active en faveur des jeunes, qui s’appuie notamment sur 7 axes majeurs :
 
@@ -5374,7 +5205,6 @@ Calcul Ratio R (déterminant le % de population estimée « jeune » soit compri
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 191 -->
 
 Le programme 334 « Livre et industries culturelles » regroupe, au sein de la mission « Médias, livre et industries culturelles », les crédits spécifiquement attribués par l’État, d’une part, à sa politique en faveur du livre et de la lecture (action 1) et, d’autre part, aux priorités du ministère de la Culture en matière d’industries culturelles, et plus spécialement dans le domaine de la musique enregistrée notamment via les crédits budgétaires alloués au Centre national de la musique (action 2). S’agissant du livre et de la lecture, la politique de l’État consiste à favoriser le développement de la création littéraire et la diffusion la plus large possible du livre et des pratiques de lecture, à travers l’action des différents acteurs concernés : auteurs, éditeurs, libraires, collectivités territoriales, bibliothèques. Ce programme finance notamment les opérateurs du livre et de la lecture que sont la Bibliothèque nationale de France (BnF), la Bibliothèque publique d’information (Bpi) et le Centre national du livre (CNL).
 
@@ -5399,7 +5229,6 @@ Bibliothèques territoriales pour les actions d’EAC en bibliothèques « Premi
 Au regard des baisses de crédits prévues au PLF 2026 au programme, l’estimation pour cet exercice est indicative. Une programmation fine sera réalisée en début de gestion 2026 pour déterminer précisément les moyens qui pourront être consacrés à cette politique transversale l’an prochain.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
@@ -5421,7 +5250,6 @@ La direction de la protection judiciaire de la jeunesse (DPJJ) est chargée de l
 - 379 habilités et contrôlés par le ministère de la justice et relevant du secteur associatif (SAH). La DPJJ joue un rôle central dans la politique de protection de l’enfance. Elle a ainsi collaboré à l’élaboration de la loi du 7 février 2022 relative à la protection des enfants3 et a rédigé le décret d’application du 2 octobre 2023 relatif à l’assistance éducative4. Elle s’investit dans la conception et le suivi de grands plans nationaux en matière de protection de l’enfance. La mission nationale mineurs non accompagnés (MNA) de la DPJJ coordonne le dispositif national d’évaluation et d’orientation des MNA5. Elle assure, sur saisine de l’autorité judiciaire, un travail opérationnel d’aide à la décision des magistrats favorisant la répartition des MNA dans les services départementaux (ASE). La DPJJ exerce une fonction d’expertise et d’animation du réseau des acteurs œuvrant pour l’accueil et la prise en charge des MNA. La mission travaille à une harmonisation des pratiques, afin que chaque jeune bénéficie des mêmes conditions de mise à l’abri, d’évaluation et de prise en charge quel que soit le département. La DPJJ est chargée d’accompagner la mise en œuvre de la politique du ministère de la Justice relative aux MNA, incluant la lutte contre la traite des êtres humains et la prise en charge des MNA en conflit avec la loi. Dans le champ de la santé, la DPJJ développe depuis 2013 la démarche « PJJ promotrice de santé » qui vise à améliorer la santé globale des jeunes pris en charge. Une charte 2022-2026 a été signée avec la direction générale de la santé afin de renforcer les collaborations avec les ARS, tandis qu’une convention avec l’association nationale des maisons des adolescents vise à développer les partenariats locaux a été signée en 2023. La DPJJ poursuit son investissement dans la feuille de route 2023-2027 pour le développement des compétences psychosociales chez les enfants sous protection (ASE-PJJ). Une étude sur la santé des jeunes PJJ, ciblant différentes thématiques (santé générale, mentale, consommation, sexualité, violences, harcèlement, etc.), sera publiée à l’automne 2025. La DPJJ s’est également engagée dans l’expérimentation « santé protégée » pilotée par la DGCS : alors que des réflexions sont en cours pour son éventuelle généralisation, la DPJJ demeurera mobilisée aux côtés de la DGCS pour étudier dans quelles conditions les jeunes qui lui sont confiés pourraient bénéficier du dispositif. Enfin, la DPJJ porte des actions dédiées auprès des jeunes et des professionnels dans le cadre de la « santé mentale, grande cause nationale 2025 ».
 
 <!-- p. 193 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 193 -->
 
 La DPJJ contribue activement aux travaux portés par le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisationet participe au plan national de prévention de la radicalisation 2025-2027. En outre, la DPJJ participe à l’évaluation de l’ensemble du dispositif relatif à la prise en charge des mineurs de retour de zone irako-syrienne dans le cadre d’un comité interministériel de suivi copiloté par les ministères de la Justice (DPJJ), des Solidarités et de la Santé (SG) et de l’Intérieur (SG-CIPDR), qui se réunit tous les quatre mois.
 
@@ -5453,7 +5281,6 @@ La totalité des crédits du programme 182 " Protection judiciaire de la jeuness
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 207 « Sécurité et Éducation routières » vise à lutter contre l’insécurité routière afin de réduire le nombre de personnes tuées et blessées sur les routes de France. Il retrace les actions et les moyens mis en œuvre par le ministère de l’intérieur en matière de sécurité routière (observation et analyse des causes de l’insécurité routière, communication, actions locales et éducation routière). Le programme 207 est un outil privilégié à la disposition des pouvoirs publics pour mener à bien une politique de pédagogie à destination de tous les usagers de la route.
 
@@ -5472,7 +5299,6 @@ Les conducteurs de 18-24 ans sont plus fréquemment présumés responsables dans
 - Le programme met en œuvre la formation à la sécurité routière dans le cadre d’un continuum éducatif à tous les âges de la vie, dès la maternelle. Des actions éducatives sont menées dans les établissements scolaires préalablement à la délivrance des attestations de première éducation à la route (APER) et des attestations scolaires de sécurité routière (ASSR). Le programme finance l’organisation des attestations de sécurité routière (ASR) destinées aux jeunes qui n’ont pu passer les ASSR dans le cadre scolaire.
 
 <!-- p. 195 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 195 -->
 
 - Le « permis à un euro par jour », mis en œuvre par l’État depuis le 3 octobre 2005, permet aux jeunes de 15 à 25 ans révolus de lisser le coût de la formation au permis de conduire à raison d’un euro par jour, sur une durée maximale de 40 mois au moyen d’un prêt à taux zéro (selon quatre tranches de prêts existantes : 600, 800, 1 000 ou 1 200 €) délivré par un établissement de crédit ou une société de financement dont les intérêts sont pris en charge par l’État. Depuis 2016, en cas d’échec à l’épreuve pratique, le jeune peut souscrire un prêt supplémentaire de 300 € pour financer une formation complémentaire en vue de l’obtention de la même catégorie de permis. Dès lors, le montant total du prêt peut désormais atteindre 1 500 €.
 
@@ -5503,7 +5329,6 @@ Plusieurs associations partenaires de la DSR, mènent des actions de sensibilisa
 Enfin, dans le cadre de l’appel à projet national, une nouvelle association partenaire, Applicatifs collaboratifs, a mis en place un jeu de rôle sur mobile, Safe Roads, pour sensibiliser les scolaires à la sécurité sur les routes.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉCISIONS CONCERNANT LE MODE DE CALCUL ET D’ÉVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
@@ -5533,7 +5358,6 @@ Placé sous la responsabilité du Secrétaire Général du Gouvernement, le prog
 - 22 % des usagers de cannabis présentent un risque d’usage problématique ou de dépendance.
 
 <!-- p. 197 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 197 -->
 
 Concernant les jeunes, la politique publique de lutte contre les drogues et les conduites addictives se fonde sur une approche intégrée, combinant en particulier :
 
@@ -5572,7 +5396,6 @@ Pour l’exécution 2024, les pourcentages ont été calculés à partir des ré
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » retrace l’ensemble des actions et interventions réalisées au profit des anciens combattants et des victimes de guerre en témoignage de la reconnaissance de la Nation ainsi que les actions liées à la journée défense et citoyenneté (JDC) et à la politique de mémoire.
 
@@ -5613,7 +5436,6 @@ En 2024, le montant des subventions accordées par la DSNJ aux classes de défen
 Plébiscitées pour leur souplesse et leur potentiel, les classes de défense se sont multipliées depuis la signature en décembre 2021 d’un protocole entre les ministères de l’Éducation nationale et des armées. Au 2e trimestre 2025, on dénombre plus de 1 000 classes de défense. Le dispositif bénéficie à près de 27 000 élèves. Il s’adresse à des jeunes scolarisés entre 14 et 18 ans (collégiens et lycéens). 15 % des classes de défense des collèges publics appartiennent au réseau d’éducation prioritaire (REP et REP+).
 
 <!-- p. 199 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 199 -->
 
 Hormis Saint-Pierre-et-Miquelon, les départements et territoires métropolitains et ultramarins disposent tous d’une ou de plusieurs classes de défense. Depuis septembre 2022, six classes sont ouvertes dans des lycées français à l’étranger, membres du réseau de l’Agence pour l’enseignement français à l’étranger (AEFE).
 
@@ -5644,7 +5466,6 @@ En vue de faire connaître leurs métiers et leurs savoir-faire, les armées, di
 La JDM était organisée par la DSNJ avec la contribution des armées et de la gendarmerie nationale dans le cadre des séjours de cohésion du SNU pour des volontaires âgés de 15 à 17 ans. Elle permettait de les sensibiliser aux enjeux de défense, aux missions des armées et de leur faire découvrir les métiers. Au bilan, depuis les premiers séjours de cohésion SNU en 2019, plus de 1 500 JDM ont été organisées au profit de plus de 173 000 jeunes.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### 3 - Phase « Préparer son engagement »
 
@@ -5677,7 +5498,6 @@ Les six lycées de la défense concourent à l’aide aux familles (classes du s
 - les classes préparatoires à l’enseignement supérieur (CPES), passerelles entre la terminale et les classes préparatoires aux grandes écoles (CPGE) pour des élèves qui souhaitent devenir officier ou ingénieur militaire et dont le niveau ne leur permet pas d’intégrer directement une CPGE. Le ministère des armées propose également aux jeunes un premier contact avec les armées via des activités sportives (programmes « Aux sports jeunes citoyens ! » puis « Sports armées-jeunesse » depuis la rentrée de septembre 2024).
 
 <!-- p. 201 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 201 -->
 
 Enfin, la Commission armées-jeunesse (CAJ) favorise la connaissance mutuelle entre les organisations s’intéressant à la jeunesse et les forces armées. L’un des évènements emblématiques organisés par la CAJ est le « Prix armées-jeunesse », qui récompense chaque année les unités militaires et leurs partenaires (écoles, associations notamment) ayant mené une action spécifique auprès des jeunes hors de leurs missions classiques.
 
@@ -5714,7 +5534,6 @@ Dans le cadre du partenariat avec le ministère chargé de l’agriculture, le m
 [^4]: 4 Plus de 800 000 jeunes participent à la JDC chaque année.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au sein de la mission « Défense », le programme 212 « Soutien de la politique de la défense », placé sous la responsabilité du secrétaire général pour l’administration (SGA), rassemble les fonctions transversales de direction et de soutien mutualisé. Une partie de leurs finalités se concrétise au travers des politiques RH financées par le BOP « Accompagnement de la politique des ressources humaines » (APRH).
 
@@ -5743,7 +5562,6 @@ Enfin, le taux de recrutement des apprentis est estimé à 17 % à l’issue de 
 En 2025, l’effort financier augmente au profit notamment de la formation continue qui intègre en particulier le déploiement du catalogue des stages associés à la professionnalisation de la chaîne RH, la formation d’intégration du personnel civil ainsi que l’apprentissage – le ministère étant devenu l’un des plus gros recruteurs d’apprentis en France.
 
 <!-- p. 203 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 203 -->
 
 La cible de recrutement annuelle pour l’ensemble du MINARM est élargie de 4 % pour atteindre 2 765 apprentis pour l’année 2025.
 
@@ -5777,7 +5595,6 @@ Des dispositifs de sécurité et de protection de la jeunesse Les 101 Maisons de
 Dans le milieu scolaire, la gendarmerie met en œuvre le dispositif SAGES (SAnctuarisation Globale de l’Espace Scolaire) en partenariat avec les élus locaux et les responsables d’établissements scolaires. Ce dispositif définit notamment une manœuvre globale de sécurisation des emprises, de leurs abords et prévient ainsi la commission d’infractions.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au sein des établissements, des actions de prévention ciblées sont conduites par les MPF et les référents scolaires des unités. Ces sensibilisations portent sur différents thèmes : le harcèlement, la violence, le racisme, l’antisémitisme, les risques liés au numérique, etc. Des interventions sur les risques liés à la toxicomanie sont également réalisées par les 474 formateurs relais antidrogues (FRAD) et 130 nouveaux formateurs relais anti-addictions (FRAd). En 2024 les FRAD ont sensibilisé 62 318 élèves du primaire et du secondaire ou étudiants sur les risques et les dangers de la consommation de produits stupéfiants. Les militaires de la gendarmerie ont aussi sensibilisé 428 932 jeunes de primaire, collège et lycée en matière de prévention des violences. 20 282 élèves ont également été rencontrés dans les « points écoute gendarmerie ». Ces points constituent, au sein des établissements scolaires, des lieux d’échange privilégiés avec les gendarmes.
 
@@ -5796,7 +5613,6 @@ La gendarmerie recrute par voie de concours et de sélection. Les inscriptions a
 - Les Classes Prépas Talents (CPT), dont le bilan est particulièrement positif. Initialement ce dispositif d’une classe a été étendu à 4 classes en 2022 (Amiens, Clermont-Ferrand, Montpellier, Paris) et monte en puissance, avec un total de 116 jeunes de moins de 26 ans accueillis pendant 2 ans en qualité de gendarme adjoint volontaire - emploi particulier (GAV-EP), et 75 élèves admis pour le cycle 2024/2025. La préparation, alternant formation militaire/professionnalisante et formation académique, a permis à 93 % des élèves de réussir un concours de catégorie A ou B à l’issue (dont 25 ayant intégré l’Académie militaire de la gendarmerie (AMGN)). Les épreuves de sélection de juin 2025 ont permis d’admettre 75 élèves en liste principale et 16 en liste complémentaire pour le cycle 2025-2026.
 
 <!-- p. 205 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 205 -->
 
 - Le dispositif des classes préparatoires au concours de sous-officiers et aux concours administratifs 2025-2026 (CPSO/COCA qui est un dispositifs ultra-marins) permet d’accueillir 120 élèves dont 17 classes dans une classe « service militaire adapté » à Mayotte en 2024.
 
@@ -5819,7 +5635,6 @@ Pour la promotion de la citoyenneté, la gendarmerie s’inscrit pleinement dans
 Par ailleurs, la gendarmerie est forte de sa réserve opérationnelle : au 31 mai 2025, 31 % des 37 670 réservistes opérationnels de 1er niveau et qui renforcent la capacité opérationnelle des unités, étaient âgés de moins de 30 ans. En appui quotidien des unités opérationnelles, en renfort individuel ou en unité constituée autonome, le réserviste réalise plus de 75 % de leur activité opérationnelle en présence de voie publique, au contact de la population. Elle offre à ce titre un renfort très précieux et conséquent au profit des militaires d’active de la gendarmerie. Le service dans la réserve permet d’une part un engagement souple et moderne, d’autre part, la découverte de métiers potentiels au sein de la gendarmerie et permet in fine une insertion sociale et professionnelle.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P176 – Police nationale
 
@@ -5848,7 +5663,6 @@ Pour remplir ses missions, l’OFMIN est composé de 54 ETP au 1er juin 2025 et 
 La police nationale possède 26 centres de loisirs des jeunes (CLJ), permanents, actifs tout au long de l’année, et 2 CLJ saisonniers, uniquement actifs pendant la période estivale. Elle a accueilli près de 95 141 jeunes tout au long de l’année 2024. Ils ont permis d’améliorer la relation entre la police et la jeunesse tout en concourant à la prévention de la délinquance et à l’éducation civique.
 
 <!-- p. 207 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 207 -->
 
 Toujours dans le but de favoriser les relations avec les jeunes, sont organisés annuellement « Les rendez-vous du Préfet de police avec la jeunesse » qui réunissent annuellement une centaine de jeunes accompagnés par des associations qui interviennent en QPV, afin de poser des questions sur la thématique des relations police-population. Cette action permet de promouvoir des espaces de dialogues entre le Préfet de police et une partie de la jeunesse et constitue un enjeu majeur pour réduire les représentations négatives de la jeunesse envers la police et ainsi de modifier favorablement sa perception de l’action vis-à-vis des forces de l’ordre.
 
@@ -5877,7 +5691,6 @@ Les effectifs valorisés correspondent principalement :
 - aux apprentis de la police nationale ;
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - aux policiers formateurs antidrogues ;
 
@@ -5915,7 +5728,6 @@ Les bourses scolaires sont versées, sous conditions d’éligibilité et de res
 Ce dispositif fait l’objet d’une attention marquée afin d’assurer le meilleur niveau d’accompagnement des familles. En PLF 2026, 104,52 M€ sont prévus pour les bourses scolaires.
 
 <!-- p. 209 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 209 -->
 
 - Un dispositif de soutien à l’accompagnement des enfants français en situation de handicap scolarisés dans le réseau de l’AEFE
 
@@ -5946,7 +5758,6 @@ Les crédits de l’aide à la scolarité et de soutien à la langue française 
 Le programme 209 « Solidarité à l’égard des pays en développement » participe, avec le programme 110 « Aide économique et financière au développement » géré par le ministère de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique, à la mission budgétaire « Aide publique au développement ». Ces deux programmes budgétaires sont au cœur de la politique de développement de la France, qui participe à l’atteinte des Objectifs de développement durable (ODD) et à la mise en œuvre de l’Accord de Paris sur le climat.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au sein de la mission « Aide publique au développement », le programme 209 concentre les moyens d’intervention en dons – dons projet AFD, aide-projet du MEAE (Fonds Équipe France - FEF), crédits de gestion et sortie de crise (Fonds d’urgence humanitaire et de stabilisation - FUHS, initiative française pour la sécurité alimentaire et la nutrition - IFSAN), volontariat, soutien aux projets d’organisations de la société civile – permettant d’améliorer les conditions de vie des populations les plus vulnérables et de préserver les biens publics mondiaux (climat, biodiversité, santé, égalité femmes-hommes, gouvernance, éducation).
 
@@ -5969,7 +5780,6 @@ Action 2 – Coopération bilatérale
 Le programme de « Mobilités croisées » est l’un des livrables du nouveau Sommet Afrique-France de 2021. Il permet aux étudiants des pays d’Afrique subsaharienne de suivre un semestre d’études en France, mais également aux étudiants français de suivre une partie de leur cursus sur le continent. Il vise ainsi à favoriser les liens entre les jeunesses française et africaines. Après une phase pilote sur 6 pays, le programme, aujourd’hui à sa troisième édition, concerne toute l’Afrique subsaharienne. Il est doté d’une enveloppe de 450 k€. En 2025, 130 k€ sont consacrés aux programmes jeunesse et sports de la Conférence des ministres de la Jeunesse et des Sports de la Francophonie (CONFEJES), qui œuvre pour le développement de la pratique sportive, la formation et l’entrepreneuriat des jeunes dans l’espace francophone. Les programmes internationaux et francophones de l’Office franco-québécois pour la jeunesse (OFQJ), qui facilitent la mobilité et l’insertion professionnelle des jeunes de 18 à 35 ans entre la France, le Québec et d’autres territoires francophones, bénéficient d’une enveloppe de 100 k€. De plus, les programmes tri nationaux de l’OFAJ bénéficient de 75 k€ sur le Fonds Maghreb, somme exempte de variations entre 2024 et 2025. Les échanges et projets de solidarité internationale de jeunes portés par les dispositifs JSI – VVVSI et Initiatives de Solidarité Internationale (ISI) représentent un autre axe fort : en 2025, 2,3 M€ sont mobilisés pour permettre à des jeunes de 15 à 25 ans de s’impliquer dans des actions concrètes de solidarité, de développement local et d’éducation à la citoyenneté mondiale, en France et à l’étranger.
 
 <!-- p. 211 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 211 -->
 
 En fonction des dispositifs, les dépenses suivantes sont couvertes :
 
@@ -5994,7 +5804,6 @@ Le MEAE travaille de manière coordonnée avec le MSJVA sur ces politiques et, m
 Le MEAE travaille également en réseau avec le global european network for education (GENE) et ses membres européens sur les sujets d’éducation à la citoyenneté et à la solidarité internationale.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P185 – Diplomatie culturelle et d'influence
 
@@ -6029,7 +5838,6 @@ Dans le cadre de ces programmes, les coûts pris en charge sont généralement :
 - Coût de l’action sur place (variable selon le projet) : achat de matériel, ressources humaines, communication.
 
 <!-- p. 213 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 213 -->
 
 Université franco-allemande, financée à hauteur de 3,407 M€/an par le MEAE (ajustée à 3,2 M€ en 2025) : projet emblématique du MEAE en faveur de la jeunesse, l’Université franco-allemande (UFA) est l’une des premières universités binationales créées. Elle se démarque des autres établissements franco-étrangers par sa taille (plus de 200 grandes écoles/écoles, universités et Fachhochschulen en France, en Allemagne et en Europe), par le nombre d’étudiants inscrits (plus de 6 000 chaque année depuis 2019 aux niveaux licence et master) et par la diversité des programmes de cours offerts. Elle permet aux étudiants d’acquérir, en plus de compétences linguistiques et interculturelles très appréciées sur le marché international du travail, un double-diplôme à l’issue d’un séjour supérieur à deux ans passés dans le pays partenaire. L’UFA est financée à parité par les parties françaises (MEAE, MESR) et allemandes. Les crédits du MEAE visent à octroyer des bourses aux étudiants de l’UFA et à accompagner la création de nouveaux programmes.
 
@@ -6060,7 +5868,6 @@ Le ministère de l’Europe et des Affaires étrangères propose chaque année :
 800 postes de volontaires internationaux en administration (VIA) dans le réseau diplomatique et consulaire (ambassades, consulats, instituts français, agences locales de l’agence française de développement (AFD), etc.), 50 postes de jeunes experts ou volontaires au sein de l’Union européenne, des Nations unies et de l’organisation pour la sécurité et la coopération en Europe (OSCE).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Chacun de ces dispositifs doit permettre aux jeunes Français de valoriser et étoffer leurs compétences à l’international, en fonction de leur niveau d’études et de leurs aspirations professionnelles.
 
@@ -6092,7 +5899,6 @@ Le programme 203 (P203) « Infrastructures et services de transports » finance 
 La sous-action 44-03 « Tarifs sociaux ferroviaires » au sein de l’action 44 « Transports collectifs » du programme 203 porte les dispositifs sociaux nationaux concernant les services ferroviaires prévus par l’article L2151-4 du code des transports. Ces dispositifs prévoient que l’État attribue une compensation financière versée à l’exploitant ferroviaire (SNCF Voyageurs) au titre des tarifications spécifiques pratiquées vis-à-vis de certaines catégories d’usagers pour les services d’intérêt national et les services librement organisés. Cette compensation est versée l’année N au titre des trafics de l’année N-1. Parmi ces dispositifs, l’accompagnement économique et social des élèves, des étudiants et des apprentis (EEA) concerne spécifiquement la jeunesse. Cet abonnement est dédié aux voyageurs réalisant très régulièrement un trajet donné entre leur lieu de domicile et leur lieu de scolarité, d’études ou d’apprentissage. Après inscription au dispositif et délivrance d’une attestation annuelle, les billets doivent être achetés par lot de dix minimum en guichet SNCF pour des trajets à réaliser dans les deux mois après l’achat. Ce tarif EEA est complémentaire aux solutions commerciales alternatives de SNCF Voyageurs ciblant le même public (carte jeune, TGV Max, abonnement fréquence).
 
 <!-- p. 215 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 215 -->
 
 Les dépenses sur le tarif EEA ont été de 0,6 M€ de CP en 2024 et sont de 1,2 M€ de CP en 2025. Des dépenses connexes au dispositif pour la gestion des inscriptions ont été faites pour 70 k€ de CP en 2024. La même somme est prévue en 2025. En 2024, la sous-action 44-03 du P203 a également contribué à la mobilité des jeunes avec le « Passe France – Allemagne », lancé à l’été 2023, qui a permis la distribution de 30 000 billets gratuits pour des Français âgés de 18 à 27 ans. 0,7 M€ de CP ont été payés sur ce dispositif ponctuel.
 

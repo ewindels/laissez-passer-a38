@@ -74,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ANNEXE ............................................................................................................................................................... 57
 
@@ -95,7 +94,6 @@ Contrairement aux trois exercices précédents, les reports sont davantage maitr
 Le volume des dépenses, à 3,8 Md€, affiche une baisse significative par rapport aux deux années précédentes, où il dépassait les 5 Md€. Il est légèrement supérieur au montant voté en LFI (+ 1,5 %) du fait des reports et des mouvements de crédits intervenus en cours de gestion. Cependant, alors que les NEB soulignent depuis 2023 une perte de lisibilité de l’autorisation parlementaire, particulièrement sur le programme 134, ce retour à une forme de normalité budgétaire mérite d’être souligné.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’essentiel de la baisse porte sur les dépenses d’intervention (- 1,3 Md€), principalement en raison de la fin des aides exceptionnelles versées aux entreprises pour le paiement des factures de gaz et d’électricité. Les dépenses d’intervention représentent encore 59 % du total des dépenses de la mission, contre 39 % en 2020, les dépenses liées à la « compensation carbone » expliquant ce maintien à un niveau élevé. Seules les dépenses de masse salariale progressent (+ 2 %, après + 3 % en 2024).
 
@@ -160,7 +158,6 @@ S’y ajoutent des crédits s’inscrivant dans une logique de projet au sein du
 Avec 3,73 Md€ de crédits de paiement inscrits en loi de finances initiale pour 2025 et une exécution très proche (3,78 Md€), la mission Économie tend à revenir aux niveaux de budgétisation et d’exécution observés avant la crise sanitaire. Elle ne retrouve toutefois pas son niveau pré-crise, le maintien et l’élargissement de certains dispositifs d’aides exceptionnelles aux entreprises continuant de peser sur son volume de dépenses.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Mission Économie
 
@@ -302,7 +299,6 @@ Le montant des crédits de paiement inscrit en loi de finances initiale (LFI) po
 Source : Cour des comptes * Autres : décrets de virement et décrets de transfert
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### I - La programmation initiale
 
@@ -387,7 +383,6 @@ Les dépenses nouvelles concernent principalement le programme 134 - Développem
 Les amendements adoptés lors des débats parlementaires et finalement retenus par le gouvernement ont contribué à réduire significativement le montant des CP (- 155,6 M€), tout en augmentant massivement le niveau des AE (+ 1,4 Md€, principalement sur le programme 134).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t149 pages=18 -->
 - **Titre** : Tableau n° 3 :  principales évolutions des crédits adoptées par amendement au PLF pour 2025 concernant la mission Économie
@@ -442,7 +437,6 @@ Seul le programme 367 a bénéficié de la dérogation à l’article 15 de la L
 [^9]: 9 Ces crédits ont été finalement rétablis en loi de fin de gestion. 10 Amendement II-849. 11 Amendement II-2224. 12 Projet de loi de finances rectificative n° 1 pour 2022, p 98.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Par ailleurs, la suppression du programme 364 – Cohésion du plan de relance a conduit à un report – lui aussi déplafonné – de 120 M€ vers le programme 343 pour les restes à payer du projet « généralisation de la fibre optique à l’horizon 2025 ».
 
@@ -532,7 +526,6 @@ Source : Cour des comptes. Note* : les subventions et rémunérations versées �
 Les subventions et rémunérations versées à La Poste s’établissent à 927,5 M€, en baisse de 22,3 M€ par rapport à 2024. Les montants versés au titre du transport postal de la presse et pour les missions d’accessibilité bancaire sont conformes aux trajectoires pluriannuelles prévues pour ces dispositifs17. S’agissant du transport postal de presse, les prévisions établies en 2021 sur les coûts ne sont pas réalisées (volumes de presse, notamment de presse dite « urgente », plus importants que prévus, inflation non répercutée du fait du plafonnement des tarifs, augmentation des tarifs des réseaux de portage qui n’ont pas pris le relai). Les effets attendus de l’accord avec les opérateurs de presse et de portage ne se sont pas produits. Malgré la compensation publique, l’activité reste structurellement déficitaire (-593,2 M€ en 2024 après compensation), et nécessite, selon l’Arcep dans son avis de 2025, des évolutions structurelles.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Concernant le service postal universel, le contrat d’entreprise prévoit que le montant de la dotation est modulé en fonction de la proportion de Lettres vertes distribuées en J+318. Comme en 2024, le montant versé n’intègre pas la part variable malgré l’atteinte par la Poste des objectifs de qualité de service (95 %), du fait des contraintes budgétaires de l’État19.
 
@@ -579,7 +572,6 @@ Le plafond d’emplois en LFI avait été fixé à 10 883 ETPT pour 2025, soit -
 [^21]: 21 Contrat de présence postale territoriale 2023-2025 conclu entre l’État, l’Association des maires de France et des présidents d’intercommunalité et La Poste le 15 février 2023. 22 Abattement prévu au 3° du II de l’article 1635 sexies du code général des impôts. 23 Y compris 10,75 M€ au titre des aides au cas par cas pour la Nouvelle-Calédonie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution des emplois et des effectifs de la mission Économie entre 2018 et 2025
 
@@ -665,7 +657,6 @@ Par ailleurs, la hausse du taux de la contribution employeur au CAS Pension à 7
 Dans le détail, le programme 134 affiche des mesures catégorielles exécutées pour un montant de 1,15 M€ au titre de l’année 2025. Cette exécution recouvre des mesures nouvelles présentées en PAP 2025, à hauteur de 0,59 M€, ainsi que l’extension en année pleine (EAP) mises en œuvre en 2024 pour un montant de 0,29 M€, soit 0,88 M€ au total.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les mesures nouvelles mises en œuvre en 2025 concernent la révision des grilles de rémunérations de l’Autorité de la Concurrence pour une consommation totale de 0,68 M€, dépassant les crédits alloués en LFI 2025 à hauteur de 0,5 M€. Ce dépassement est dû à l’évolution de la population concernée par la réforme entre le moment de la présentation du projet et la finalisation des grilles à mettre en œuvre, à la durée des négociations avec les représentants des personnels et à la multiplication des recours internes (contestation du niveau de reclassement).
 
@@ -716,7 +707,6 @@ Le montant des crédits de paiement inscrits en LFI (3,73 Md€) comme celui ex�
 Par ailleurs, l’adoption d’un dispositif de soutien à la décarbonation de l’industrie fait peser une charge significative sur les exercices 2028 et suivants. L’enveloppe d’AE ouverte en
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 LFI s’élève à 1 600 M€, dont 1 550 M€ d’AE adoptés par amendement25 sans crédits de paiement en 2025. La trajectoire de décaissement des crédits correspondants constituera un enjeu majeur pour le pilotage pluriannuel de la mission dans les années à venir.
 
@@ -759,7 +749,6 @@ L’adoption de la loi de finances de fin de gestion, le 8 décembre 2025, a aut
 Parallèlement, le programme 134 a continué de prendre en charge des dépenses non prévues en LFI, notamment des aides pour la Nouvelle Calédonie, pour un total de 11,45 M€ (dont 0,7 M€ au titre du fonds de solidarité et 10,75 M€ au titre des aides au cas par cas), ainsi que pour Mayotte à hauteur de 23,8 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### A - Une baisse du coût global des aides relatives à la consommation d’énergie des entreprises
 
@@ -802,7 +791,6 @@ Toutefois, si la compensation carbone comporte des paramètres incitant les entr
 Les dépenses de la mission Économie intègrent ainsi depuis la LFI 2025 un guichet d’aide à la consommation de gazole non routier (GNR) pour les entreprises du secteur du BTP (23 M€ de crédits budgétés en 2025 pour une exécution constatée fin 2025 de 2,79 M€). Cette aide provisoire n’est pas cohérente avec la trajectoire d’augmentation du taux d’accise sur le GNR du BTP, prévue depuis 2020, pour inciter à la transition énergétique du secteur, mais repoussée à de nombreuses reprises depuis lors. Deux dépenses fiscales (n° 230105 et 230106), rattachées au programme 134, avaient été créées en 2019 pour inciter ces entreprises à recourir à des carburants alternatifs au gazole. Même si leur montant est limité (respectivement 3 M€ et moins de 0,5 M€), le programme 134 finance donc deux objectifs contradictoires : une aide à la consommation de GNR, d’une part et des aides visant à l’abandon du GNR, d’autre part.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le périmètre des entreprises concernées par ces aides devrait dorénavant moins se recouper au regard des mesures de ciblages adoptées en 2025. L’administration indique qu’elle n’est cependant pas en mesure d’identifier directement les entreprises aidées par les tarifs réduits d’accise sur l’électricité, car les consommations éligibles à cette aide lui sont déclarées par les fournisseurs d’énergie.
 
@@ -839,7 +827,6 @@ Au total, les dépenses réalisées au profit de la Banque Postale, de la Banque
 [^29]: 29 Voir l’audit flash Le guichet unique électronique des formalités des entreprises, un projet à sécuriser. Cour des comptes, audit flash, décembre 2023. 30 Inspection générale de l’INSEE, inspection générale des finances et conseil général de l’économie. 31 Institut d’émission des départements d’outre-mer, société filiale de la Banque de France qui assure, par délégation de cette dernière, les missions de banque centrale dans les départements et collectivités d'outre-mer dont la monnaie est l'euro. 32 Institut d’émission d’outre-mer, établissement public rattaché à la Banque de France qui assure le rôle de banque centrale dans les collectivités ayant pour monnaie le franc Pacifique.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : Tableau n° 8 : ventilation des crédits du programme 305 (en exécution)
@@ -901,7 +888,6 @@ Les crédits consommés sont constitués à 99 % de dépenses d’intervention. 
 [^34]: 34 Sénat N° II-849.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### IV - Programme n° 343 – Plan France très haut débit
 
@@ -953,7 +939,6 @@ La Caisse des dépôts et consignations a continué d’assurer quant à elle la
 L’action 2 recouvre les appels à projet Cohésion numérique des territoires (CNT), destinés à faciliter l’équipement en solution d’accès Internet sans fil de foyers ne bénéficiant pas de bon haut débit filaire, et « Continuité territoriale numérique » (CTN) en outre-mer. La commission européenne a approuvé le régime légal d’aide d’État encadrant le dispositif CNT le 9 janvier 2025, ce qui a permis des décaissements de 6,3 M€ qui n’avaient pas pu être réalisés en 2024 faute de cadre juridique suffisant. En outre, l’action 2 finance, à partir de 2025, une expérimentation relative aux raccordements complexes à la fibre nécessitant des travaux lourds en domaine privé, dont la mise en œuvre en deux ans s’étalera jusqu’en 2027. 16 M€ sont dédiés à ce dispositif (AE intégralement engagée en 2025) dont la gestion est confiée à l’agence de service et de paiement (ASP). 1,4 M€ ont été exécutés à ce titre (dont 400 000 € de frais de gestion), l’essentiel des versements intervenant en 2026.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’action 3 « projet inclusion numérique », qui finance les conseillers numériques France service, fait l’objet d’une convention tripartite entre l’État (DGE), l’ANCT et la CDC39. 36,9 M€ ont été versés à la CDC pour l’attribution de subventions aux collectivités territoriales (dépenses liées aux rémunérations des conseillers numériques France Services, dépenses de formation et de certification des conseillers numériques, dépenses liées aux frais de gestion de la CDC). 3 M€ de subvention pour charge de service public ont été versés à l’ANCT pour mettre en œuvre la « feuille de route France Numérique Ensemble » (FNE) et les dépenses d’ingénierie liées notamment au développement de l’outillage numérique des conseillers numériques. Le PLF prévoyait une diminution des crédits attribués à cette action et un transfert de la responsabilité financière vers les collectivités territoriales mais, à la suite de la publication d’une lettre ouverte des collectivités40, un amendement parlementaire a ajouté 13,9 M€ à cette action.
 
@@ -1012,7 +997,6 @@ Le PLF 2026, élaboré à l’automne 2025, prévoit un nouveau report des 1,19 
 [^45]: 45 Cf. Note d’exécution budgétaire du CAS Participation financière de l’État 2025 – tableau n°9.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : prévision et exécution des crédits du programme 367 sur l’année 2025 (M€)
 
@@ -1055,7 +1039,6 @@ Cet écart résulte principalement de la réévaluation des dépenses du Pacte D
 [^48]: 48 Rapport annuel de performances 2026 – Mission Économie – pages 37 et suivantes soit 12 197 M€ 49 Projet annuel de performance 2025 – Mission Économie – page 30. 50 Rapport public thématique Le pacte Dutreil - Un dispositif fiscal en forte croissance à mieux cibler, évaluation de politique publique, rapport public thématique, novembre 2025. 51 Cette évolution résulte d’un changement de méthode de calcul entre 2025 et 2026, évolution qui concerne aussi rétroactivement les années 2024 et 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Au total, ces trois réévaluations sur les coûts constatés en 2024 représentent 4,59 Md€ soit 89 % des 4,75 Md€ d’écart entre le coût 2024 prévu au PLF 2025 et le coût 2024 constaté en PLF 2026. Le coût des autres mesures fiscales est relativement stable comparativement.
 
@@ -1101,7 +1084,6 @@ La DLF estime que le report du dernier coût connu pour la présentation des co�
 Les indicateurs de fiabilité, qui ont été introduit en PLF 2026, pour les coûts constatés doivent permettre d’améliorer ces lacunes. L’inscription d’une estimation, dont l’indice de fiabilité indique la robustesse, reste préférable à l’absence de chiffrage, qui fragilise de facto l’ensemble de la prévision et la sincérité des dépenses présentées en PLF53. L’absence de chiffrage à hauteur de 25 % du montant des dépenses fiscales de la mission Économie en PLF 2026 doit interpeler de ce point de vue. L’inscription de montants évaluatifs qui pourraient, dans le meilleur des cas, être minorés en année n+2, plutôt que l’absence de chiffrage de mesures qui constituent une dépense certaine contrevient aux bonnes pratiques en matière de préparation d’un budget prévisionnel.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La Cour estime que des efforts significatifs sont nécessaires sur ce point pour améliorer le chiffrage de la prévision du PLF ainsi que la qualité et la sincérité des données présentées.
 
@@ -1144,7 +1126,6 @@ Le secrétariat général des ministères économiques et financier et la direct
 La mission finance quatre opérateurs : l’Agence nationale des fréquences (ANFR), Business France, l’Institut national de la propriété intellectuelle (INPI) et, depuis la LFI 2023 et le rattachement des crédits en faveur du tourisme au programme 134, Atout France.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Sur le programme 134, 148 M€ de crédits de paiement ont été attribués aux opérateurs, dont 146 M€ de subventions pour charges de service public (SCSP), soit une baisse de 17 % par rapport à 2024. Les recettes de l’INPI proviennent presqu’exclusivement de redevances pour services rendus, cet opérateur ne percevant pas de SCSP.
 
@@ -1196,7 +1177,6 @@ Les recettes de Business France proviennent de ressources propres (529,2 M€ pr
 [^55]: 55 Discours de politique général du 1er octobre 2024. 56 Mission pilotée par le Préfet Pascal Sanjuan et l’inspecteur général des finances Jean-François Verdier. 57 Données Budget rectificatif 2025 n° 3. 58 Dont 83,7 M€ de SCSP et 0,5 M€ de dépenses de fonctionnement pour financer « l’amplification à l’international de la marque French Tech » et financer le dispositif « Welcome to la French Tech ». Données Chorus.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La SCSP allouée au titre du programme 134 a baissé de 12,7 % par rapport à 2024 et se situe à un niveau inférieur à la trajectoire définie dans le contrat d’objectifs et de moyens couvrant la période 2023-2026. Le COM établissait la SCSP issue du programme 134 à 100,7 M€ avant mise en réserve pour les années 2023 à 2026. L’excédent brut d’exploitation devrait, pour la première fois, être négatif (- 2,8 M€), mais la trésorerie prévisionnelle reste élevée (109 M€, majoritairement constituée des dépôts versés par les entreprises dans le cadre du dispositif VIE).
 
@@ -1247,7 +1227,6 @@ Les CTI et organismes assimilés rattachés à la mission sont financés essenti
 [^63]: 63 La Cour des comptes a publié en avril 2025 un rapport public thématique intitulé « les taxes à faible rendement, une rationalisation à poursuivre ». 64 Droits et contributions pour frais de contrôle. 65 Contributions pour frais de contrôle. 66 L’INPI figure dans le tableau relatif aux organismes bénéficiaires de taxes affectées dans le tome 1 de l’évaluation des voies et moyens établi par la direction du budget. Il s’agit en réalité d’une redevance pour service rendu. 67 4,2 M€ versés à l’institut français du textile habillement, 1,8 M€ à l’institut français de la mode et 0,4 M€ au centre technique teinture et nettoyage. 68 Il s’agit de l’institut technologique Forêt Cellulose Bois-construction Ameublement (FCBA).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les CCI bénéficient de la taxe pour frais de chambre69 (TFC), composée de deux taxes additionnelles à la cotisation foncière des entreprises (TA-CFE) et à la cotisation sur la valeur ajoutée des entreprises (TA-CVAE). La TFC finance tout ou partie des missions d’intérêt général exercées par le réseau des CCI, selon les priorités stratégiques définies entre l’État et CCI France dans le cadre du contrat d’objectifs et de performance 2023-2027. Le versement de la TFC est plafonné à 525 M€ depuis 202270. En contrepartie de l’abandon d’une baisse supplémentaire de ce plafond, la LFI 2025 a prévu un prélèvement sur les fonds de roulement des CCI de 20 M€71, après 40 M€ en 2024.
 
@@ -1278,7 +1257,6 @@ Le secrétariat général des ministères économiques et financier et la DB sou
 Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024 .............. 58
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t161 pages=58 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
@@ -1302,7 +1280,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t114 pages=60 -->
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
@@ -1326,7 +1303,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t114 pages=62 -->
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |

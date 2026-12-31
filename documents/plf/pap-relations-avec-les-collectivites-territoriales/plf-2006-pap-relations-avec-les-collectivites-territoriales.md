@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNRC.doc 30/09/05 09:07 -->
 
 # Projet de loi de finances
 
@@ -111,12 +110,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -132,7 +129,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -156,7 +152,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -187,14 +182,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 # Programme 119 :
 
 # Concours financiers aux communes et groupements de communes
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -221,7 +214,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -250,7 +242,6 @@ Totaux 762.973.909
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -263,7 +254,6 @@ Totaux 762.973.909
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -284,7 +274,6 @@ Action n°01 (73,79%)
 Action n°02 (26,21%)
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 ### Présentation du programme
 
@@ -327,7 +316,6 @@ Les crédits affectés à la dotation globale d’équipement des communes (DGE)
 Leur efficacité présente un enjeu particulier dans la mesure où les communes sont le principal investisseur public, d’une part, et où les règles d’attribution de ces dotations privilégient les collectivités de taille modeste ou moyenne, d’autre part.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 ###### Dotation globale d’équipement
 
@@ -375,7 +363,6 @@ Pour illustrer cet objectif, trois indicateurs complémentaires ont été retenu
 Précisions méthodologiques : Sources des données : Préfectures. Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de mesurer le volume des investissements ayant bénéficié de subventions. Le taux d'évolution de la formation brute de capital fixe  (FBCF) correspond au taux d'investissement des administrations publiques. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 3 ans.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 <!-- tableau id=p016-t097 pages=16 -->
 - **Titre** : Indicateur n° 2 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%.
@@ -411,7 +398,6 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 prévoit de fusionner le concours particulier des bibliothèques municipales et le concours particulier des bibliothèques départementales de prêts. Ce nouveau concours sera ouvert tant aux départements qu’aux communes pour le financement de leurs dépenses réalisées dans les bibliothèques. Finalité : compensation des charges résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 ## Projet annuel de performances :
 
@@ -450,7 +436,6 @@ L’ensemble des effectifs et des crédits du titre 2 de la mission « relations
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -487,7 +472,6 @@ Conformément aux dispositions de l'article L. 2334-40 du code général des col
 Le montant des autorisations d’engagement pour 2006 est donc obtenu en appliquant au montant des autorisations de programme inscrites en loi de finances pour 2005 un taux d’indexation de 4%. Il est proposé de retenir un montant égal en crédits de paiement.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 <!-- tableau id=p019-t078 pages=19 -->
 |  | Dotation de développement rural | Titre 6 – catégorie 3 |
@@ -539,7 +523,6 @@ Les concours particuliers de la DGD mettent en œuvre des modalités spécifique
 - l’extension de compétences. La nature et le montant de la ressource sont également déterminés par la loi.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 
 Ainsi, pour les communes, les transferts de compétences ont été compensés dans les domaines suivants :
 
@@ -582,14 +565,12 @@ La dotation générale de décentralisation progresse annuellement comme la DGF.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 # Programme 120 :
 
 # Concours financiers aux départements
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -616,7 +597,6 @@ La dotation générale de décentralisation progresse annuellement comme la DGF.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -645,7 +625,6 @@ Totaux 934.804.050
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 <!-- tableau id=p024-t131 pages=24 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -658,7 +637,6 @@ Totaux 934.804.050
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -679,7 +657,6 @@ Action n°01 (80,02%)
 Action n°02 (19,98%)
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 ### Présentation du programme
 
@@ -720,7 +697,6 @@ Cette action reprend les actuelles dotation départementale d’équipement des 
 prorata des dépenses directes d’investissement effectuées durant l’année en cours par les départements. La DDEC est quant à elle destinée à compenser les charges d’investissement liées au transfert de la gestion des collèges aux départements. Le législateur a prévu qu'elle évolue obligatoirement selon le taux de progression de la formation brute de capital fixe des administrations publiques.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 - Dotation globale d’équipement Activités concernées : Investissements réalisés par les départements faisant l’objet d’une subvention au titre de la DGE.
 
@@ -756,7 +732,6 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 crédits budgétaires en vue de procéder aux ajustements de gestion nécessaires. L’ensemble de ces crédits concourt plus globalement à l’objectif de prévisibilité et de stabilité des budgets locaux. Activités concernées : opérations de la section “fonctionnement” du budget des départements. Finalité : compenser les charges globales de fonctionnement des départements résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 ## Projet annuel de performances :
 
@@ -784,7 +759,6 @@ crédits budgétaires en vue de procéder aux ajustements de gestion nécessaire
 L’ensemble des effectifs et des crédits de titre 2 de la mission « relations avec les collectivités territoriales » sont regroupés sur l’action 2 du programme « concours spécifiques et administration ».
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 ### Justification par action
 
@@ -824,7 +798,6 @@ Le projet de loi de finances pour 2006 prévoit la suppression de la première p
 S’agissant de la seconde part, les besoins en AE s’élèvent à 212 603 000 € (le montant des AP 2005 indexé à 4%) . Selon la clé de couverture des autorisations de programme ou d’engagement présentée ci-dessus, les besoins de crédits de paiement au titre de la seconde part s’élèvent à 206 860 000 €.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 <!-- tableau id=p030-t078 pages=30 -->
 |  | DGE des départements | Titre 6 – catégorie 3 |
@@ -866,7 +839,6 @@ Le projet de loi de finances pour 2006 prévoit la suppression de la première p
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -913,7 +885,6 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 120 : Concours financiers aux départements -->
 
 <!-- tableau id=p032-t125 pages=32 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -928,14 +899,12 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 # Programme 121 :
 
 # Concours financiers aux régions
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -962,7 +931,6 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -987,7 +955,6 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 <!-- tableau id=p036-t131 pages=36 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1000,7 +967,6 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1021,7 +987,6 @@ Action n°01 (45,85%)
 Action n°02 (54,15%)
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 ### Présentation du programme
 
@@ -1060,7 +1025,6 @@ Cette action reprend l’actuelle dotation régionale d’équipement scolaire (
 Activités concernées : opérations d’investissement des régions.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 Finalité : Soutenir l’investissement des régions.
 
@@ -1077,7 +1041,6 @@ Activités concernées : opérations de la section “ fonctionnement ” des bu
 Finalité : compenser les charges globales de fonctionnement des régions résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 ## Projet annuel de performances :
 
@@ -1116,7 +1079,6 @@ L’ensemble des effectifs et des crédits de titre 2 de la mission « relations
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1161,7 +1123,6 @@ Afin d'assurer à chaque région une évolution positive de sa dotation, l’art
 Ce dispositif constitue un transfert aux collectivités territoriales.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 <!-- tableau id=p042-t078 pages=42 -->
 |  | Dotation régionale d’équipement scolaire - régions | Titre 6 – catégorie 3 |
@@ -1215,7 +1176,6 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 121 : Concours financiers aux régions -->
 
 <!-- tableau id=p043-t125 pages=43 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -1230,14 +1190,12 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 # Programme 122 :
 
 # Concours spécifiques et administration
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1264,7 +1222,6 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1289,7 +1246,6 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 <!-- tableau id=p048-t131 pages=48 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1317,7 +1273,6 @@ La DGD prend également en compte les mouvements financiers résultant de l’ap
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1338,7 +1293,6 @@ Action n°01 (56,03%)
 Action n°02 (43,97%)
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ### Présentation du programme
 
@@ -1373,7 +1327,6 @@ Activités concernées : Subventions en faveur des collectivités locales, notam
 Finalité : Soutenir les collectivités en cas de circonstances particulières appelant un effort de solidarité nationale.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 <!-- tableau id=p051-t078 pages=51 -->
 |  |
@@ -1426,7 +1379,6 @@ Compétente pour l’ensemble des questions de nature économique et financière
 Organisée autour de quatre bureaux, elle élabore les règles juridiques relatives au fonctionnement et  aux compétences des institutions locales.  Particulièrement investie dans la mise en œuvre de l’intercommunalité, la sous-direction CIL anime le réseau des préfectures  sur le contrôle de légalité notamment dans le cadre du pôle interrégional de Lyon travaillant sous son autorité. Le projet de dématérialisation du contrôle de légalité se développe sous son contrôle. La sous-direction est par ailleurs investie dans le champ interministériel dès lors que les collectivités locales se trouvent concernées. Il en va de même pour le champ communautaire. Enfin, elle  intervient dans les domaines de la coopération transfrontalière et de la coopération décentralisée.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 Les bureaux qui la composent se déclinent comme suit  :
 
@@ -1485,7 +1437,6 @@ En ce qui concerne les textes réglementaires dont elle est responsable en propr
 Ce délai ne devra pas excéder 6 mois à compter de la publication de la loi.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 <!-- tableau id=p053-t097 pages=53 -->
 - **Titre** : Indicateur n° 1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL.
@@ -1542,7 +1493,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL. Le
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ###### Précisions méthodologiques :
 
@@ -1595,7 +1545,6 @@ Sources des données : mode de collecte des données de base : à partir du syst
 Cet indicateur est renseigné annuellement.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 <!-- tableau id=p055-t107 pages=55 -->
 - **Titre** : Indicateur n° 2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
@@ -1611,7 +1560,6 @@ Précisions méthodologiques :
 Sources des données : mode de collecte des données de base : à partir du logiciel Webtrend. Cet indicateur est renseigné mensuellement.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ## Projet annuel de performances :
 
@@ -1652,7 +1600,6 @@ Le programme comprend 162 agents, soit 158 ETPT, dont 64 agents de catégorie A,
 Le coût moyen indiciaire et indemnitaire hors charges sociales s’élève à 33 338 € pour les personnels administratifs et à 34 025 € pour les personnels techniques.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ##### HYPOTHÈSES DE SORTIES
 
@@ -1701,7 +1648,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 Une enveloppe pour les mesures catégorielles de 55 521 € a été prévue pour le programme. Cette enveloppe vise, notamment, à financer la mise en œuvre des réformes statutaires et des revalorisations indemnitaires pour les personnels administratifs et techniques, détaillées dans le programme « Conduite et pilotage des politique de l’intérieur ».
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 <!-- tableau id=p058-t122 pages=58 -->
 - **Titre** : Effectifs et activité des services
@@ -1745,7 +1691,6 @@ L’action « Aides exceptionnelles aux collectivités territoriales » regroupe
 Les communes minières des bassins houillers bénéficient d'une aide au fonctionnement versée par l'Etat en raison de l'accroissement de leurs charges d'entretien résultant de l'intégration, dans leur patrimoine, d'équipements appartenant aux houillères de bassin. L'aide, d'abord instaurée en faveur des communes minières du bassin houiller du Nord-Pas-de-Calais par décision du comité interministériel du 9 février 1981, a ensuite été étendue aux bassins houillers de la Lorraine et du Centre Midi par décisions respectives des 19 novembre 1981 et 6 mai 1982.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 Pour qu'une collectivité soit éligible à l'aide, le transfert d'un équipement doit être effectif et constaté dans le cadre d'une convention passée entre la collectivité bénéficiaire et la houillère concernée. L'aide est alors versée à compter de l'année suivant ce transfert effectif, sur la base de ratios par catégories d’équipements. Les catégories d'équipements éligibles sont la voirie (avec un ratio en €/km), les espaces verts (ratio : €/ha), les places (€/ha), les espaces sportifs extérieurs (€/ha) et les bâtiments(€/m²).
 
@@ -1784,7 +1729,6 @@ En application d’une convention signée le 23 décembre 2004 avec le Fonds Soc
 Le financement des réparations des dégâts causés par les calamités publiques est destiné à compenser partiellement les dépenses que les collectivités locales ont à engager à la suite de dégâts liés aux catastrophes naturelles. Ces aides ponctuelles sont décidées à l'issue d'une commission interministérielle qui constate préalablement l'état de catastrophe naturelle et qui, permet l'octroi de subventions sous forme de subventions d'équipement déléguées au département concerné. Ces subventions ne peuvent être attribuées que pour la réparation de dommages concernant la réhabilitation de biens communaux non assurables ou encore la voirie communale et départementale. Les taux de ces subventions peuvent varier de 15% à 80% (selon le nombre d’habitants de la commune et le montant des dégâts occasionnés par la calamité publique). Le préfet du département dispose d'une marge d'appréciation pour tenir compte de la situation financière ou de la taille de la commune bénéficiaire, et donc de la part que les réparations peuvent prendre dans le budget municipal. Aucun crédit n’est inscrit en PLF dans la mesure où ces subventions, dépendent de la survenance de catastrophes naturelles et sont traditionnellement ouvertes en LFR.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ###### Subventions pour travaux divers d’intérêt local
 
@@ -1834,7 +1778,6 @@ Les dépenses de titre 3 de l’action « administration des relations avec les 
 - le programme de publications de la direction générale des collectivités locales : 246 000 € ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 - l’équipement courant des agents : 105 000 € ;
 
@@ -1885,7 +1828,6 @@ L’équipement courant des agents (travaux de rénovation des bureaux, matérie
 Les dépenses de loyer, d’entretien, de nettoyage, d’énergie … sont budgétées sur le programme «  conduite et pilotage des politiques de l’intérieur ». Elles font l’objet d’une répartition dans le cadre de la comptabilité d’analyse des coûts.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ##### DÉPENSES D’INFORMATIQUE
 
@@ -1918,7 +1860,6 @@ Le projet “ Colbert 2 ” comporte deux étapes : la première étape doit ré
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 <!-- tableau id=p063-t078 pages=63 -->
 | COLBERT (titre 5) | En million d’euros |
@@ -1943,7 +1884,6 @@ Le projet “ Colbert 2 ” comporte deux étapes : la première étape doit ré
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1998,7 +1938,6 @@ DE L’INTÉRIEUR
 DE L’INTÉRIEUR
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 122 : Concours spécifiques et administration -->
 
 <!-- tableau id=p065-t136 pages=65 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2049,12 +1988,10 @@ A la marge, l’action « Commandement, ressources humaines et logistique » du 
 Après application du schéma et des règles de déversement analytique du programme «Concours spécifiques et administration » le coût complet de celui-ci ressort à 33,03 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 # Annexes
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 ### Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -2093,7 +2030,6 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 Le CIF mesure l’intégration d’un EPCI à travers le rapport entre la fiscalité qu’il lève et la totalité de la fiscalité levée sur son territoire. Cet indicateur est renseigné annuellement. La loi de finances pour 2005 a simplifié le CIF en supprimant les dépenses de transfert pour les communautés de communes à fiscalité additionnelle. Pour les communautés de communes à TPU et les communautés d’agglomération, la définition des dépenses de transfert est désormais concentrée sur les deux dépenses de transfert les plus importantes : l’attribution de compensation (AC) et la dotation de solidarité communautaire (DSC) prise en compte à hauteur de 50%.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 La loi de finances pour 2005 a également prévu que les dépenses de transfert soient prises en compte à hauteur de 75% dès 2005 – contre 60% prévus pour 2005 avant la réforme – et à hauteur de 100% en 2006, Cette nouvelle disposition explique la baisse enregistrée par le niveau du CIF moyen des communautés d’agglomération en 2005. En conséquence, l’objectif fixé est de maintenir le niveau du CIF malgré la prise en compte des dépenses de transfert à hauteur de 100% en 2006, ce qui traduirait une amélioration du niveau d’intégration des communautés d’agglomération
 
@@ -2149,7 +2085,6 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 - Une étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre communes.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 <!-- tableau id=p070-t091 pages=70 -->
 - **Titre** : Indicateur n° 1 Volumes financiers relatifs consacrés à la péréquation.
@@ -2200,7 +2135,6 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 - Une étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre départements.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 <!-- tableau id=p071-t091 pages=71 -->
 - **Titre** : Indicateur n°1: Volumes financiers relatifs consacrés à la péréquation.
@@ -2249,7 +2183,6 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 - Une étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 <!-- tableau id=p072-t091 pages=72 -->
 - **Titre** : Indicateur n°1: Volumes financiers relatifs consacrés à la péréquation.
@@ -2280,7 +2213,6 @@ La méthodologie appliquée est celle retenue par le Commissariat Général du P
 Le taux de correction global des inégalités s’établissait à 54% en 2001.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 ### État annexe faisant ressortir les dépenses incombant antérieurement aux collectivités locales et prises en charge par l’État sous forme d’ajustement de la Dotation générale de décentralisation (DGD)
 
@@ -2304,7 +2236,6 @@ Le taux de correction global des inégalités s’établissait à 54% en 2001.
 1 Les mouvements positifs viennent en déduction des crédits de la dotation générale de décentralisation (DGD), tandis que les mouvements négatifs viennent en majoration des crédits de la même DGD.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 <!-- tableau id=p074-t131 pages=74 -->
 - **Titre** : Effort financier de l’État en faveur des collectivités locales
@@ -2359,7 +2290,6 @@ Le taux de correction global des inégalités s’établissait à 54% en 2001.
 Fiscalité transférée (pour mémoire) Loi n°83-8 du 7 janvier 1983 7.686 7.994 Loi n°2003-1200 du 18 décembre 2003 et art 2 de la loi de finances rectificative pour 2004 4.941 4.949 Art 53 de la loi de finances pour 2005 874 890 Loi n°2004-809 du 13 août 2004 533 1.057 dont TIPP 401 940 dont TSCA 132 117 Total 14.034 14.890
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 ### Produit des impôts transférés aux collectivités locales
 
@@ -2394,7 +2324,6 @@ Par exception et en application de la loi n° 91-428 du 13 mai 1991 portant stat
 2 Source : DGCP et Préfectures.
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 ###### Tableau 2
 
@@ -2408,7 +2337,6 @@ Par exception et en application de la loi n° 91-428 du 13 mai 1991 portant stat
 3 Source : DGCL et DGI.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 ###### Tableau 3
 
@@ -2422,7 +2350,6 @@ Par exception et en application de la loi n° 91-428 du 13 mai 1991 portant stat
 4 Source : DGI.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 ###### Tableau 4
 
@@ -2439,7 +2366,6 @@ Par exception et en application de la loi n° 91-428 du 13 mai 1991 portant stat
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Mission : Relations avec les collectivités territoriales : annexes -->
 
 ### Ressources spécifiques attribuées à la collectivité territoriale de Corse
 
